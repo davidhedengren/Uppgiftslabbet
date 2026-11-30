@@ -168,3 +168,45 @@ utan figur är kontrollräknade med skript, och alla stämmer. Ändringar i 37 u
   - ”Antag” → ”Anta” i 14 uppgifter.
 - **Står kvar:** luftens densitet i 5.22 och 5.554 (gas), avloppsvattnets densitet i 5.594 och bensinens data i
   5.599 (uppgiftens egna material).
+
+### Kapitel 6 Tryck (klart 2026-11-30) – `tools/fy1-granskning-kap6-2026-11-30.py`
+
+Tryck, vätsketryck, Arkimedes princip och gaslagen är lästa. Alla svar som går att räkna fram utan figur är
+kontrollräknade med skript. Alla lagrade svar stämmer med uppgiftens egna konstanter. Ändringar i 103 uppgifter:
+
+- **Rättningsfel med konstanter:** gaslagsuppgifterna har facit räknat med R = 8,31 eller k = 1,38·10⁻²³.
+  - Kunskapsgymmet underkände svar räknade med formelsamlingens 8,314 J/(mol·K) eller k = 1,381·10⁻²³ (R/N_A) vid
+    fyra värdesiffror, till exempel 1471 kg (6.212), 0,4009 mol (6.347), 22,82 m³ (6.202 b) och 4,143 (6.209).
+  - Beslutet 2026-10-25 säger att vanliga konstantvärden ska godtas. Därför har 18 uppgifter (6.196, 6.202–6.205,
+    6.207–6.210, 6.212, 6.347, 6.349, 6.540, 6.543–6.547) fått `svarTabell` med svaret för R ∈ {8,31; 8,314; 8,3145},
+    k ∈ {1,38; 1,381; 1,3806}·10⁻²³ och R/N_A samt 1 atm = 101,3 eller 101,325 kPa. 6.201 a, 6.337 och 6.338 hade
+    redan detta.
+  - `rättSvar` och facit är oförändrade. Prövat i `kg-sjalvrattning-kontroll.cjs`.
+  - 6.201 b och 6.543 b beror inte på R, eftersom gaslagen ger samma temperatur oavsett konstant. De underkänner bara
+    svar där två olika R har blandats.
+- **Densiteter och tabellvärden ur frågetexterna:**
+  - Gäller vattnets, havsvattnets, blyets, volframets, stålets, aluminiumets och järnets densitet samt g på Mars (6.439).
+  - Kvar står oljor, sirap, bete, frigolit och andra av uppgiftens egna material, gasernas densitet, listor där ämnen
+    jämförs (6.5, 6.13, 6.43) och havsvattnet i 6.437 och 6.490, där ämnet annars inte framgår (beslut 2026-11-23).
+  - Saknade värden har lagts till i `kgInstruktion` (6.155, 6.436, 6.440 a, 6.439).
+  - Saltvatten som stod som ”Vattnets densitet” heter nu ”Saltvattnets densitet” (6.273, 6.456, 6.480), och dubbletter
+    är borttagna (6.458, 6.507).
+- **Hydraulik:** ”Vätskan kan inte pressas ihop. Bortse från friktion, läckage och kolvarnas massa. Tryckökningen är
+  densamma under båda kolvarna.” är både modelljargong och själva principen som prövas.
+  - Nu står ”Bortse från friktion och läckage.”, som i 6.246 (6.10, 6.57, 6.102, 6.449).
+  - Där kolvens rörelse efterfrågas står ”Vätskan kan inte pressas ihop.” kvar (6.58, 6.367, 6.448).
+- **Fel i texten:**
+  - 6.28 slutade med ”lägre än.”
+  - 6.466 b och 6.483 b hade en dubblerad eller trasig mening i delkortet.
+  - 6.362 sade inte ”i kelvin”, så frågan gav samma tal tillbaka.
+  - 6.87, 6.183, 6.181, 6.535 och 6.537 lät som frågor (”Används flaskan tills …”).
+  - 6.528 nämnde syltburken två gånger.
+  - 6.88 hade ”Trycken är absoluta.” två gånger.
+- **Svarsinstruktioner:**
+  - 2.20: ”Ange två decimaler.” flyttad till `kgInstruktion`.
+  - 6.511 ”Svara i m.” och 6.98 ”med m = F/g” är borttagna.
+  - Underförstådda enheter är borttagna i 6.56, 6.58, 6.99, 6.100 och 6.356.
+  - ”Antag” → ”Anta” i 38 uppgifter.
+- **Står kvar:** molmassorna (4,00 g/mol för helium osv.), som atommassor för en viss nuklid.
+- **Fanns före ändringen:** rättningskontrollen anmärker på 4.30 d (”3”) och 5.591 b (”2660” för det exakta antalet
+  2664). Båda gäller facitets visningsform, inte elevsvar.
