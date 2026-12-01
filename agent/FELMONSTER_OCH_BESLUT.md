@@ -3956,3 +3956,7 @@ AI-labyrinter ska visa hela kvadratiska rutor. Varje gångruta, även terräng o
 ### Ma2 · grafer utan svarsprickar och med synligt rutnät (2026-12-01)
 
 Grafer i uppgiftstexten ska inte ha prickar eller etiketter vid punkter som eleven ska läsa av (nollställen, vertex). Rutnätet ska synas vid kopiering (minst #A29EA8, bredd 1,2), och kurvan klipps vid rutnätets kant. Ren grafavläsning har `miniräknare: false`. Uppgifter med `miniräknare: false` ska ha heltal eller enkla tal i pq-formeln. [Logg](FELRAPPORTER_2026-12-01_0848.md), skydd `tools/felrapporter-ul-2026-12-01-0848.test.js`.
+
+### Ma1a · lärarens repetitionsblad i algebra (VVS & ventilation), 2026-12-01
+
+189 uppgifter (1.1705–1.1893) från lärarens blad, kurs 1a, källa i `kallaBlad`. Lärarens facit är kontrollerat; trasiga exponenter (x^{3y2}, x^{2y}) är rättade och plåtdetaljen i ”Lösa problem med ekvationer” 4 har nya mått så att figuren går ihop. Förklaringsfrågor har klickbara alternativ i Kunskapsgymmet. [Logg](MA1_VVS_ALGEBRA_2026-12-01.md), skydd `tools/ma1-vvs-algebra-2026-12-01.test.js`.

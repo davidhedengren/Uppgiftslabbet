@@ -1,0 +1,185 @@
+"""Grund, blad 7: Multiplikation av flera parenteser (20 uppgifter)."""
+from .figurer import rektangel
+from .hjalp import KE, Alt, D, M, Poly, S, U
+
+B = ('g', 'Multiplikation av flera parenteser')
+TP, ID = 'Multiplicera två parenteser', 'Uttryck och identiteter med parenteser'
+MU = 'multiplicera_uttryck'
+KV_PLUS = r'Kvadreringsregeln: \((a+b)^2=a^2+2ab+b^2\)'
+KV_MINUS = r'Kvadreringsregeln: \((a-b)^2=a^2-2ab+b^2\)'
+KONJ = r'Konjugatregeln: \((a+b)(a-b)=a^2-b^2\)'
+
+
+def en(nr, familj, uttr, tex, svar, steg, svartex, ledtrad, tn=2, t='Förenkla \\({}\\) så långt som möjligt.'):
+    return U(B + (nr,), MU, familj, 'E', '1/0/0', f'<p>{t.format(tex)}</p>', Poly(svar), steg, f'\\({svartex}\\)',
+             ledtrad, tn, kontroll=KE(uttr, svar))
+
+
+def del_(et, uttr, tex, svar, steg, svartex, ledtrad, tn=2):
+    return D(et, f'\\({tex}\\)', Poly(svar), steg, f'\\({svartex}\\)', ledtrad, tn, kontroll=KE(uttr, svar))
+
+
+def lika_med(nr, uttr_tex, ratt, alt, steg, svartex, ledtrad):
+    return U(B + (nr,), MU, ID, 'E', '1/0/0',
+             f'<p>Vilket av nedanstående uttryck är lika med \\({uttr_tex}\\)? <em>Endast svar fordras.</em></p>',
+             Alt(alt), steg, svartex, ledtrad, 2, formaga=('begrepp',))
+
+
+UPPG = [
+    U(B + (1,), MU, TP, 'E', '2/0/0', None, intro='<p>Utveckla följande uttryck.</p>',
+      ledtrad='Varje term i den första parentesen ska multipliceras med varje term i den andra.',
+      delar=[
+          del_('a', '(2x+3)(x+7)', r'(2x+3)(x+7)', '2x^2+17x+21',
+               [S(r'Multiplicera varje term i \((2x+3)\) med varje term i \((x+7)\)',
+                  M(r'2x\cdot x+2x\cdot 7+3\cdot x+3\cdot 7'), M(r'=2x^2+14x+3x+21')),
+                S(r'Samla \(x\)-termerna: \(14x+3x=17x\)', M(r'2x^2+17x+21'))], r'2x^2+17x+21',
+               r'Det blir fyra produkter: \(2x\cdot x\), \(2x\cdot 7\), \(3\cdot x\) och \(3\cdot 7\).'),
+          del_('b', '(x-5)^2', r'(x-5)^2', 'x^2-10x+25',
+               [S(KV_MINUS + r' med \(a=x\) och \(b=5\)', M(r'(x-5)^2=x^2-2\cdot x\cdot 5+5^2')),
+                S('Räkna ut produkten och kvadraten', M(r'x^2-10x+25'))], r'x^2-10x+25',
+               r'\((x-5)^2=(x-5)(x-5)\). Glöm inte dubbla produkten \(-10x\).')]),
+    lika_med(2, r'(x+4)(x+4)', 'B',
+             [(r'\(x^2-8x+16\)', False, r'Båda parenteserna innehåller \(+4\), så mittentermen blir \(+8x\).'),
+              (r'\(x^2+8x+16\)', True, r'\(x\cdot x+4x+4x+16=x^2+8x+16\).'),
+              (r'\(x^2-16\)', False, r'Det är konjugatregeln, som gäller för \((x+4)(x-4)\).'),
+              (r'\(x^2+16\)', False, r'Mittentermen \(4x+4x=8x\) saknas.'),
+              (r'\(x^2-4x\)', False, r'Konstanten \(4\cdot 4=16\) saknas och mittentermen är fel.'),
+              (r'\(x^2+4x\)', False, r'Bara en av produkterna \(4x\) och konstanten 16 saknas.')],
+             [S(r'Multiplicera varje term i \((x+4)\) med varje term i \((x+4)\)', M(r'x\cdot x+4x+4x+16')),
+              S(r'\(4x+4x=8x\)', M(r'x^2+8x+16'))], r'\(x^2+8x+16\)',
+             r'Multiplicera ut. Hur många \(x\)-termer får du?'),
+    en(3, ID, '(x+6)(x-6)+36', r'(x+6)(x-6)+36', 'x^2',
+       [S(KONJ + r' med \(a=x\) och \(b=6\)', M(r'(x+6)(x-6)=x^2-36')),
+        S(r'\(-36+36=0\)', M(r'x^2-36+36=x^2'))], r'x^2', r'Använd konjugatregeln på produkten och addera sedan 36.'),
+    U(B + (4,), MU, ID, 'E', '2/0/0', None, intro='<p>Förenkla följande uttryck så långt som möjligt.</p>',
+      ledtrad='Multiplicera ut parenteserna först. Var noga med minustecken framför en parentes eller term.',
+      delar=[
+          del_('a', '16+(x+4)(x-4)', r'16+(x+4)(x-4)', 'x^2',
+               [S(KONJ, M(r'(x+4)(x-4)=x^2-16')), S(r'\(16-16=0\)', M(r'16+x^2-16=x^2'))], r'x^2',
+               'Använd konjugatregeln på produkten.'),
+          del_('b', '3(2+x)-x(3+2x)', r'3(2+x)-x(3+2x)', '6-2x^2',
+               [S(r'Multiplicera in 3 och \(-x\)', M(r'6+3x-3x-2x^2')),
+                S(r'\(3x\) och \(-3x\) tar ut varandra', M(r'6-2x^2'))], r'6-2x^2',
+               r'Multiplicera in \(-x\) i den andra parentesen. Vilka termer tar ut varandra?')]),
+    en(5, TP, '(3x-2)(x+5)', r'(3x-2)(x+5)', '3x^2+13x-10',
+       [S(r'Multiplicera varje term i \((3x-2)\) med varje term i \((x+5)\)', M(r'3x\cdot x+3x\cdot 5-2\cdot x-2\cdot 5'),
+          M(r'=3x^2+15x-2x-10')),
+        S(r'Samla \(x\)-termerna: \(15x-2x=13x\)', M(r'3x^2+13x-10'))], r'3x^2+13x-10',
+       r'Fyra produkter. Tänk på att \(-2\) är negativ när du multiplicerar.', t='Utveckla \\({}\\) och förenkla uttrycket så långt som möjligt.'),
+    U(B + (6,), MU, ID, 'E', '2/0/0', None, intro='<p>Förenkla följande uttryck så långt som möjligt.</p>',
+      ledtrad='Multiplicera ut parenteserna och samla sedan termer av samma sort.',
+      delar=[
+          del_('a', '(x-2)(x+2)+7', r'(x-2)(x+2)+7', 'x^2+3',
+               [S(KONJ, M(r'(x-2)(x+2)=x^2-4')), S(r'\(-4+7=3\)', M(r'x^2-4+7=x^2+3'))], r'x^2+3',
+               'Produkten är en konjugatprodukt.'),
+          del_('b', 'x(x+5)-3(2+4x)', r'x(x+5)-3(2+4x)', 'x^2-7x-6',
+               [S(r'Multiplicera in \(x\) och \(-3\)', M(r'x^2+5x-6-12x')),
+                S(r'\(5x-12x=-7x\)', M(r'x^2-7x-6'))], r'x^2-7x-6', r'Multiplicera in \(-3\) i båda termerna 2 och \(4x\).')]),
+    U(B + (7,), MU, ID, 'E', '2/0/0', None, intro='<p>Förenkla så långt som möjligt.</p>',
+      ledtrad='Multiplicera ut först och samla sedan ihop termerna.',
+      delar=[
+          del_('a', '(4x-1)(x+3)-11x', r'(4x-1)(x+3)-11x', '4x^2-3',
+               [S(r'Multiplicera varje term i \((4x-1)\) med varje term i \((x+3)\)', M(r'4x^2+12x-x-3-11x')),
+                S(r'\(12x-x-11x=0\)', M(r'4x^2-3'))], r'4x^2-3', r'Efter utvecklingen: vad blir \(12x-x-11x\)?'),
+          del_('b', '(x+2)^2-2(2+x)', r'(x+2)^2-2(2+x)', 'x^2+2x',
+               [S(KV_PLUS + r' med \(a=x\) och \(b=2\)', M(r'(x+2)^2=x^2+4x+4')),
+                S(r'Multiplicera in \(-2\) och samla', M(r'x^2+4x+4-4-2x=x^2+2x'))], r'x^2+2x',
+               r'Använd kvadreringsregeln och multiplicera sedan in \(-2\).')]),
+    U(B + (8,), MU, ID, 'E', '2/0/0', None, intro='<p><em>Endast svar fordras.</em></p>',
+      ledtrad='Kvadreringsregeln ger tre termer. I b) multiplicerar du in \\(-3\\).',
+      delar=[
+          D('a', r'Utveckla \((x+5)^2\).', Poly('x^2+10x+25'),
+            [S(KV_PLUS + r' med \(a=x\) och \(b=5\)', M(r'x^2+2\cdot x\cdot 5+5^2=x^2+10x+25'))],
+            r'\(x^2+10x+25\)', r'Mittentermen är dubbla produkten \(2\cdot x\cdot 5\).', 1,
+            kontroll=KE('(x+5)^2', 'x^2+10x+25')),
+          D('b', r'Förenkla \(x^2+16-3(x+2)\) så långt som möjligt.', Poly('x^2-3x+10'),
+            [S(r'Multiplicera in \(-3\)', M(r'x^2+16-3x-6')), S(r'\(16-6=10\)', M(r'x^2-3x+10'))],
+            r'\(x^2-3x+10\)', r'Multiplicera in \(-3\) i parentesen.', 2, kontroll=KE('x^2+16-3(x+2)', 'x^2-3x+10'))]),
+    en(9, TP, '(3x-x*y)(3x-y)', r'(3x-xy)(3x-y)', '9x^2-3xy-3x^2y+xy^2',
+       [S(r'Multiplicera varje term i \((3x-xy)\) med varje term i \((3x-y)\)',
+          M(r'3x\cdot 3x+3x\cdot(-y)'), M(r'-xy\cdot 3x-xy\cdot(-y)')),
+        S('Räkna ut varje produkt; minus gånger minus ger plus', M(r'9x^2-3xy-3x^2y+xy^2')),
+        S('Inga termer är av samma sort', M(r'9x^2-3xy-3x^2y+xy^2'))], r'9x^2-3xy-3x^2y+xy^2',
+       r'Fyra produkter. \(-xy\cdot(-y)=xy^2\). Kontrollera om några termer har exakt samma variabler och exponenter.',
+       t='Utveckla och förenkla uttrycket \\({}\\) så långt som möjligt.'),
+    U(B + (10,), MU, ID, 'E', '2/0/0', None, intro='<p>Förenkla så långt som möjligt.</p>',
+      ledtrad=r'\((2a)^2\) betyder \(2a\cdot 2a\).',
+      delar=[
+          del_('a', '(x+3)(x-3)+3(x+5)', r'(x+3)(x-3)+3(x+5)', 'x^2+3x+6',
+               [S(KONJ, M(r'(x+3)(x-3)=x^2-9')), S('Multiplicera in 3 och samla', M(r'x^2-9+3x+15=x^2+3x+6'))],
+               r'x^2+3x+6', 'Använd konjugatregeln på den första produkten.'),
+          del_('b', '(2a)^2-2a^2', r'(2a)^2-2a^2', '2a^2',
+               [S(r'\((2a)^2=2a\cdot 2a=4a^2\)', M(r'4a^2-2a^2')), S(r'\(4a^2-2a^2=2a^2\)', M(r'2a^2'))], r'2a^2',
+               r'Både 2 och \(a\) ska kvadreras.')]),
+    U(B + (11,), MU, ID, 'E', '2/0/0', None, intro='<p>Förenkla följande uttryck så långt som möjligt.</p>',
+      ledtrad='Utveckla parenteserna först och samla sedan ihop termerna.',
+      delar=[
+          del_('a', '(x+3)^2-6x', r'(x+3)^2-6x', 'x^2+9',
+               [S(KV_PLUS + r' med \(a=x\) och \(b=3\)', M(r'x^2+6x+9-6x')), S(r'\(6x-6x=0\)', M(r'x^2+9'))],
+               r'x^2+9', r'Kvadreringsregeln ger en \(x\)-term. Vad händer med den?'),
+          del_('b', 'x(x+4)-3(2+5x)', r'x(x+4)-3(2+5x)', 'x^2-11x-6',
+               [S(r'Multiplicera in \(x\) och \(-3\)', M(r'x^2+4x-6-15x')), S(r'\(4x-15x=-11x\)', M(r'x^2-11x-6'))],
+               r'x^2-11x-6', r'Multiplicera in \(-3\) i båda termerna.')]),
+    U(B + (12,), MU, ID, 'E', '2/0/0', None, intro='<p>Förenkla följande uttryck så långt som möjligt.</p>',
+      ledtrad='Utveckla parenteserna först och samla sedan ihop termerna.',
+      delar=[
+          del_('a', '(x-3)^2-9', r'(x-3)^2-9', 'x^2-6x',
+               [S(KV_MINUS + r' med \(a=x\) och \(b=3\)', M(r'x^2-6x+9-9')), S(r'\(9-9=0\)', M(r'x^2-6x'))],
+               r'x^2-6x', 'Använd kvadreringsregeln och subtrahera sedan 9.'),
+          del_('b', 'x(3x+2)-2(4+x)', r'x(3x+2)-2(4+x)', '3x^2-8',
+               [S(r'Multiplicera in \(x\) och \(-2\)', M(r'3x^2+2x-8-2x')), S(r'\(2x-2x=0\)', M(r'3x^2-8'))],
+               r'3x^2-8', r'Multiplicera in \(-2\) i den andra parentesen.')]),
+    en(13, ID, '(3x-1)(x-2)-(5-x)', r'(3x-1)(x-2)-(5-x)', '3x^2-6x-3',
+       [S(r'Multiplicera varje term i \((3x-1)\) med varje term i \((x-2)\)', M(r'3x^2-6x-x+2')),
+        S('Minustecken framför \\((5-x)\\): båda termerna byter tecken', M(r'3x^2-6x-x+2-5+x')),
+        S(r'Samla: \(-6x-x+x=-6x\) och \(2-5=-3\)', M(r'3x^2-6x-3'))], r'3x^2-6x-3',
+       r'Utveckla produkten. Minustecknet framför \((5-x)\) byter tecken på både 5 och \(-x\).',
+       t='Förenkla \\({}\\) så långt som möjligt.'),
+    U(B + (14,), MU, ID, 'E', '2/0/0', None, intro='<p>Förenkla följande uttryck så långt som möjligt.</p>',
+      ledtrad='Multiplicera först, addera sedan. Samla termer av samma sort.',
+      delar=[
+          del_('a', '2a*2a+2a+2a', r'2a\cdot 2a+2a+2a', '4a^2+4a',
+               [S(r'\(2a\cdot 2a=4a^2\)', M(r'4a^2+2a+2a')), S(r'\(2a+2a=4a\)', M(r'4a^2+4a'))], r'4a^2+4a',
+               r'Multiplikationen först: vad blir \(2a\cdot 2a\)?', 1),
+          del_('b', '(x+3)(x-3)+2(x^2-5)', r'(x+3)(x-3)+2(x^2-5)', '3x^2-19',
+               [S(KONJ, M(r'(x+3)(x-3)=x^2-9')), S('Multiplicera in 2 och samla', M(r'x^2-9+2x^2-10=3x^2-19'))],
+               r'3x^2-19', 'Konjugatregeln på produkten, och multiplicera in 2.')]),
+    lika_med(15, r'(x-3)(x+3)', 'D',
+             [(r'\(x^2-6x+9\)', False, r'Det är \((x-3)^2\). Här har parenteserna olika tecken.'),
+              (r'\(x^2+6x+9\)', False, r'Det är \((x+3)^2\).'),
+              (r'\(x^2+9\)', False, r'\((-3)\cdot 3=-9\), inte \(+9\).'),
+              (r'\(x^2-9\)', True, r'Konjugatregeln: \(x^2-3^2=x^2-9\).'),
+              (r'\(x^2+3x\)', False, r'\(3x\) och \(-3x\) tar ut varandra, och konstanten \(-9\) saknas.'),
+              (r'\(x^2-3x\)', False, r'\(x\)-termerna tar ut varandra, och konstanten \(-9\) saknas.')],
+             [S(KONJ + r' med \(a=x\) och \(b=3\)', M(r'(x-3)(x+3)=x^2-3^2=x^2-9'))], r'\(x^2-9\)',
+             'Parenteserna har samma termer men olika tecken. Vilken regel passar?'),
+    U(B + (16,), MU, TP, 'E', '1/0/0',
+      r'<p>Tvärsnittet av en ventilationskanal är rektangulärt med sidorna \((x+2)\) cm och \((x+4)\) cm. Skriv ett '
+      r'uttryck för arean och förenkla det så långt som möjligt.</p>{FIG}', Poly('x^2+6x+8', 'cm²'),
+      [S('Arean är längd gånger bredd', M(r'(x+2)(x+4)')),
+       S(r'Multiplicera varje term i \((x+2)\) med varje term i \((x+4)\)', M(r'x^2+4x+2x+8')),
+       S(r'\(4x+2x=6x\)', M(r'x^2+6x+8'))], r'\((x^2+6x+8)\) cm²',
+      'Rektangelns area är sida gånger sida. Multiplicera ut parenteserna.', 2,
+      fig=rektangel(r'<tspan font-style="italic">x</tspan> + 2', r'<tspan font-style="italic">x</tspan> + 4',
+                    'Rektangulärt tvärsnitt av en ventilationskanal med sidorna x plus 2 och x plus 4 centimeter.'),
+      kontroll=KE('(x+2)(x+4)', 'x^2+6x+8')),
+    en(17, ID, '(x+4)^2-2(5+x)', r'(x+4)^2-2(5+x)', 'x^2+6x+6',
+       [S(KV_PLUS + r' med \(a=x\) och \(b=4\)', M(r'(x+4)^2=x^2+8x+16')),
+        S(r'Multiplicera in \(-2\)', M(r'x^2+8x+16-10-2x')),
+        S(r'Samla: \(8x-2x=6x\) och \(16-10=6\)', M(r'x^2+6x+6'))], r'x^2+6x+6',
+       r'Kvadreringsregeln på \((x+4)^2\), sedan \(-2\) gånger båda termerna i den andra parentesen.'),
+    en(18, ID, '(x-1)^2+(2-x)(x-3)', r'(x-1)^2+(2-x)(x-3)', '3x-5',
+       [S(KV_MINUS + r' med \(a=x\) och \(b=1\)', M(r'(x-1)^2=x^2-2x+1')),
+        S(r'Multiplicera varje term i \((2-x)\) med varje term i \((x-3)\)', M(r'(2-x)(x-3)=2x-6-x^2+3x')),
+        S(r'Lägg ihop; \(x^2\) och \(-x^2\) tar ut varandra', M(r'x^2-2x+1+2x-6-x^2+3x'), M(r'=3x-5'))], r'3x-5',
+       r'Utveckla båda delarna var för sig. Var noga med tecknet på \(-x\cdot x\).', t='Förenkla uttrycket \\({}\\) så långt som möjligt.'),
+    en(19, ID, '(2x+1)^2+3(x-1)', r'(2x+1)^2+3(x-1)', '4x^2+7x-2',
+       [S(KV_PLUS + r' med \(a=2x\) och \(b=1\)', M(r'(2x+1)^2=4x^2+4x+1')),
+        S('Multiplicera in 3 och samla', M(r'4x^2+4x+1+3x-3=4x^2+7x-2'))], r'4x^2+7x-2',
+       r'\((2x)^2=4x^2\) och dubbla produkten är \(2\cdot 2x\cdot 1\).'),
+    en(20, ID, '(x-5)^2-(x-5)', r'(x-5)^2-(x-5)', 'x^2-11x+30',
+       [S(KV_MINUS + r' med \(a=x\) och \(b=5\)', M(r'(x-5)^2=x^2-10x+25')),
+        S(r'Minustecken framför \((x-5)\): båda termerna byter tecken', M(r'x^2-10x+25-x+5')),
+        S(r'Samla: \(-10x-x=-11x\) och \(25+5=30\)', M(r'x^2-11x+30'))], r'x^2-11x+30',
+       r'Använd kvadreringsregeln. Minustecknet framför \((x-5)\) gör \(-5\) till \(+5\).'),
+]
