@@ -97,13 +97,10 @@ test('BFS och DFS i labyrinter och sökträd',()=>{
  for(const[n,qq]of r13.snaps)has('1.13','<td style="text-align:left">'+n+'</td><td style="text-align:left">'+(qq.join(' ')||'tom')+'</td>');
  const kids={S:['A','B','C'],A:['D','E'],B:['F'],C:['G','H']},qq=['S'],out=[];while(qq.length){const n=qq.shift();out.push(n);if(n==='F')break;qq.push(...(kids[n]||[]));}
  a.deepEqual(out,['S','A','B','C','D','E','F']);a.deepEqual(qq,['G','H']);has('1.14','2 noder, G och H.');
- const m15=['S.#.','.#..','...#','#..G'],d15=dist(m15,[0,0]);a.deepEqual(Object.keys(d15).filter(k=>d15[k]===4).sort(),['C3','D2']);a.equal(d15.D4,6);a.equal(d15.A4,7);
- a.ok(!bfs(m15).out.includes('A4'));a.equal(q('1.15').spelDelar[2].alternativ.find(x=>x.ratt).txt,'A4');
+ // 1.15 ritades om som gånglabyrinter 2026-12-01; svaren räknas om ur figuren i ai-gangar-2026-12-01.test.js.
  const m16=['S...','.##.','...G'];a.equal(bfs(m16).path.join(' → '),'A1 → A2 → A3 → A4 → B4 → C4');a.equal(bfs(m16).out.length,10);
  a.equal(bfs(m16,[L,D,R,U]).path.join(' → '),'A1 → B1 → C1 → C2 → C3 → C4');a.equal(q('1.16').spelDelar[2].alternativ.find(x=>x.ratt).txt,'A1 → B1 → C1 → C2 → C3 → C4');
- const r17=dfs(['S.#.','..#.','#...','.#.G']);a.equal(r17.out.join(', '),'A1, A2, B2, C2, C3, C4, B4, A4, D4');has('1.17',r17.out.join(', '));has('1.17',r17.path.join(' → '));
- const m18=['S...','.#..','.#.#','...G'],a18=dfs(m18),b18=dfs(m18,[D,R,U,L]);a.equal(a18.path.length-1,8);a.equal(b18.path.length-1,6);a.equal(a18.out.length,9);a.equal(b18.out.length,7);a.equal(bfs(m18).path.length-1,6);
- has('1.18',a18.path.join(' → ')+', 8 steg.');has('1.18',b18.path.join(' → ')+', 6 steg.');
+ // 1.17 och 1.18 ritades om som gånglabyrinter 2026-12-01; svaren räknas om ur figuren i ai-gangar-2026-12-01.test.js.
  const m19=['S..#.','.#...','.#.#.','...#G'],r19=dfs(m19);a.equal(r19.out.join(', '),'A1, A2, A3, B3, B4, B5, A5, C5, D5');
  a.equal(m19.join('').replace(/#/g,'').length-r19.out.length,6);a.equal(r19.out[r19.out.indexOf('A5')+1],'C5');
 });

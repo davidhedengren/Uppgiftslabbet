@@ -43,10 +43,8 @@ test('köer, stackar, BFS och DFS',()=>{
  const k46={S:['A','B','C'],A:['D','E'],C:['F','G']},q46=['S'];for(let i=0;i<2;i++){const n=q46.shift();q46.push(...(k46[n]||[]));}eq('1.46',[q46.length,q46[0]]);
  const k47={S:['A','B'],A:['C','D'],B:['E'],D:['F','G']},s47=['S'],o47=[];while(s47.length){const n=s47.pop();o47.push(n);if(n==='G')break;s47.push(...[...(k47[n]||[])].reverse());}eq('1.47',[o47[3],s47.length]);
  const r48=bfs(['S..','.#.','..G']);eq('1.48',['A3',r48.snaps[2].length]);
- const m49=['.S..#','.#...','...#.','.#..G'],r49=bfs(m49);eq('1.49',[Object.values(dist(m49,find(m49,'S'))).filter(v=>v===1).length,r49.out[2],r49.path.length-1]);
- const m50=['S.#..','.##..','....#','#...G'],r50=bfs(m50);eq('1.50',[r50.out[6],Object.values(dist(m50,find(m50,'S'))).filter(v=>v===2).length,r50.out.length]);
- const r51=bfs(['S...','.##.','.#G.','....']);eq('1.51',[r51.path.length-1,r51.out[r51.out.length-2]]);
- for(const[id,m,k]of [['1.52',['S..#.','.#...','.#.#.','...#G'],4],['1.53',['S.#...','..#.#.','......','.#.#.G'],7]]){const r=dfs(m),b=bfs(m);eq(id,[r.out[k-1],r.out.length,r.path.length-1,r.path.length===b.path.length?'Ja':'Nej']);}
+ // 1.49, 1.50, 1.51 och 1.53 ritades om som gånglabyrinter 2026-12-01; svaren räknas om ur figuren i ai-gangar-2026-12-01.test.js.
+ for(const[id,m,k]of [['1.52',['S..#.','.#...','.#.#.','...#G'],4]]){const r=dfs(m),b=bfs(m);eq(id,[r.out[k-1],r.out.length,r.path.length-1,r.path.length===b.path.length?'Ja':'Nej']);}
  const k54={S:['A','B'],A:['C','D'],B:['E','F']},o54=[];const go=n=>{o54.push(n);return n==='D'||[...(k54[n]||[])].reverse().some(go);};go('S');eq('1.54',[o54[2],o54.length]);
 });
 test('A*, girig bäst först och g/h/f',()=>{

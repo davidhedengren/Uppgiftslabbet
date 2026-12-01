@@ -205,6 +205,10 @@ Kort text i kapitel 1 (användarbeslut 2026-12-01, `agent/AI_KAP1_KORTARE_2026-1
 köer, stackar och uttagsordning bara där frågan kräver det. Labyrinternas grannordning står i delkortens
 `kgInstruktion` och i en rad först i huvudfacit, inte i uppgiften. Uppgiftslabbet har öppna frågor; flervalen finns
 bara i Kunskapsgymmets delkort. Inget ”Att fundera på” i uppgiften (jämförelsen står i facit).
+Labyrinterna i kapitel 1 är gångar med några avstickare, utan öppna 2 × 2-block av vita rutor (användarbeslut
+2026-12-01, `agent/AI_GANGAR_2026-12-01.md`); bara 1.105 och 1.106 är öppna rutnät med flit. Nya kartor läggs i
+`tools/ai-labyrintval.json`, och `tools/ai-gangar-2026-12-01.test.js` stoppar öppna block. Jämförelser mellan
+algoritmer i samma labyrint är det mest värdefulla (BFS mot DFS: antal undersökta rutor och väglängd).
 Kapitel 4 Maskininlärning (2026-11-12, `agent/AI_MASKININLARNING_2026-11-12.md`) har fem kort:
 grunder, klassificeringsmatris, regression och gradientnedstigning, kNN och k-means, och en enkel
 fördjupning om neurala nätverk (viktad summa, bias, stegfunktion och ReLU). Uppgifterna ska vara

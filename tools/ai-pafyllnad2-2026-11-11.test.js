@@ -51,11 +51,9 @@ test('BFS, DFS och köer i träd och grafer',()=>{
  const ali=['S','A','C','D','B','F'];a.equal(ali.indexOf('F'),5);a.equal(o.indexOf('F'),6);a.equal(q('1.22').spelDelar[0].alternativ.find(x=>x.ratt).txt,'A');
  const adj={S:['A','B'],A:['C','S'],B:['C','S'],C:['A','B','G'],G:['C']},q2=['S'],seen=new Set(['S']),o2=[];let addC=0;while(q2.length){const n=q2.shift();o2.push(n);if(n==='G')break;for(const v of [...adj[n]].sort())if(!seen.has(v)){seen.add(v);q2.push(v);if(v==='C')addC++;}}
  a.equal(o2.join(''),'SABCG');a.equal(addC,1);
- const r24=bfs(['S.#..','..#.#','.....','#.##.','...#G']);a.equal(r24.out.slice(0,6).join(', '),'A1, A2, B1, B2, C1, C2');a.equal(r24.path.length-1,8);a.equal(r24.out.length,18);has('1.24','A1, A2, B1, B2, C1, C2.');
- const r25=bfs(['..#..','.....','#.S.#','..#..','G....']);a.equal(r25.snaps[0].join(', '),'B3, C4, C2');a.equal(r25.path.length-1,4);
+ // 1.24, 1.25 och 1.27 ritades om som gånglabyrinter 2026-12-01; svaren räknas om ur figuren i ai-gangar-2026-12-01.test.js.
  const k6={S:['A','B'],A:['C','D'],B:['G'],C:['E','F']},d6=[];const go=n=>{d6.push(n);if(n==='G')return true;return(k6[n]||[]).some(go);};go('S');a.equal(d6.join(''),'SACEFDBG');
  const q6=['S'],b6=[];while(q6.length){const n=q6.shift();b6.push(n);if(n==='G')break;q6.push(...(k6[n]||[]));}a.equal(b6.join(''),'SABCDG');
- const r27=dfs(['S.#','..#','#.G']);a.equal(r27.out.join(' '),'A1 A2 B2 C2 C3');a.equal(q('1.27').spelDelar[0].alternativ.find(x=>x.ratt).txt,r27.out[2]);
 });
 test('g, h och f samt girig bäst först och A*',()=>{
  // 2.25, 2.27, 2.28 och 2.29: labyrinten byggdes om med väggar 2026-11-26; svaren räknas om ur figuren i ai-labyrinter-2026-11-26.test.js.

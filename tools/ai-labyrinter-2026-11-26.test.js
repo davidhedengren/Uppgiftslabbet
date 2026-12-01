@@ -235,15 +235,17 @@ test('de markerade öppna listorna kan återskapas från start, även när sökr
  }
 });
 
-test('de 54 omritade kartorna har sammanhängande gångar med få öppna ytor', () => {
+// 2026-12-01: ai-labyrintval.json har också de 26 gånglabyrinter i kapitel 1 som ritades om utan öppna 2 × 2-block
+// (bygg-ai-gangar-2026-12-01.py, ai-gangar-2026-12-01.test.js). I kapitel 1 får ingen öppen kvadrat finnas kvar.
+test('de 80 omritade kartorna har sammanhängande gångar med få öppna ytor', () => {
  const omritade=Object.keys(JSON.parse(fs.readFileSync(require('node:path').join(__dirname,'ai-labyrintval.json'),'utf8')));
- a.equal(omritade.length,54);
+ a.equal(omritade.length,80);
  for(const id of omritade){
   const L=labyrint(q(id));
   let öppnaKvadrater=0;
   for(let r=1;r<L.rows.length;r++)for(let k=1;k<L.rows[r].length;k++){
    if([L.rows[r][k],L.rows[r-1][k],L.rows[r][k-1],L.rows[r-1][k-1]].every(c=>c!=='#'))öppnaKvadrater++;
   }
-  a.ok(öppnaKvadrater<=2,id+' för stor öppen yta');
+  a.ok(öppnaKvadrater<=(q(id).kap===1?0:2),id+' för stor öppen yta');
  }
 });

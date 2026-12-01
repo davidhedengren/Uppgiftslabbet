@@ -82,6 +82,8 @@ test('BFS och DFS i labyrinter räknas om ur figuren',()=>{
    else if(/exakt (\d+) steg/.test(f)){const n=+f.match(/exakt (\d+) steg/)[1];a.equal(d.rättSvar,Object.values(avstånd(Lab,Lab.s)).filter(v=>v===n).length,id+d.etikett);}
    else if(/Hur stor är skillnaden mellan antalet rutor som BFS och DFS/.test(f))a.equal(d.rättSvar,Math.abs(bfs(Lab).ut.length-dfs(Lab).ut.length),id);
    else if(/Hur många fler steg har vägen som DFS/.test(f))a.equal(d.rättSvar,dfs(Lab).väg.length-bfs(Lab).väg.length,id);
+   // 2026-12-01 (bygg-ai-gangar-2026-12-01.py): vilken sökning undersöker flest rutor fram till målet.
+   else if(/Vilken av sökningarna undersöker flest rutor/.test(f))a.equal(rätt(d)[0],bfs(Lab).ut.length>dfs(Lab).ut.length?'BFS':'DFS',id);
    else if(/Hur många steg har vägen/.test(f))a.equal(d.rättSvar,r.väg.length-1,id+d.etikett);
    else if(/Hur många rutor (tas ut|besöker)/.test(f))a.equal(d.rättSvar,r.ut.length,id+d.etikett);
    else if(/en av de kortaste/.test(f))a.equal(rätt(d)[0],r.väg.length===bv.length?'Ja':'Nej',id+d.etikett);

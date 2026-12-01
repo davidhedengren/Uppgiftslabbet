@@ -53,8 +53,7 @@ test('nivåer: E för begrepp, C för förklaringar, A för att värdera heurist
  for(const k of ['2.71a','2.71b'])a.equal(lv(k),'A',k);
 });
 test('beräkningsuppgifternas svar',()=>{
- const m61=['S...#.','.##...','...#..','.#...G'],r61=bfs(m61);eq('1.61',[Object.values(dist(m61,[0,0])).filter(v=>v===3).length,r61.out[7],r61.path.length-1]);
- for(const[id,m,k]of [['1.62',['.S.#','.#..','...#','#..G'],3],['1.63',['S..#..','.#....','.#.##.','...#.G'],8]]){const r=dfs(m),b=bfs(m);eq(id,[r.out[k-1],r.out.length,r.path.length-1,r.path.length===b.path.length?'Ja':'Nej']);}
+ // 1.61, 1.62 och 1.63 ritades om som gånglabyrinter 2026-12-01; svaren räknas om ur figuren i ai-gangar-2026-12-01.test.js.
  const kids={S:['A','B'],A:['C','D'],B:['E'],C:['F'],E:['G']},qq=['S'],o=[],par={};while(qq.length){const n=qq.shift();o.push(n);if(n==='G')break;for(const k of kids[n]||[]){par[k]=n;qq.push(k);}}eq('1.64',[o.length,par.G]);
  const r74=search(['S....','.##..','...#.','.#..G'],'astar');eq('2.74',[r74.out[5],r74.out.length,r74.cost]);
  // 2.75: labyrinten byggdes om med väggar 2026-11-26; svaren räknas om ur figuren i ai-labyrinter-2026-11-26.test.js.

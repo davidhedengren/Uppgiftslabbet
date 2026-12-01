@@ -58,8 +58,8 @@ test('köer och stackar under sökning i träd och labyrinter',()=>{
 test('BFS och DFS i labyrinter',()=>{
  const r38=bfs(['S..#.','.#...','...#.','.#..G']);eq('1.38',[r38.path.length-1,r38.out[4],r38.out.length]);
  const m39=['.#...','S..#.','.#...','...#G'],r39=bfs(m39),d39=dist(m39,find(m39,'S'));eq('1.39',[Object.values(d39).filter(v=>v===2).length,r39.path.length-1,r39.out[3]]);
- const m40=['S.#.','...#','#...','..#G'],r40=bfs(m40),d40=dist(m40,find(m40,'S'));eq('1.40',[r40.out[5],r40.out.length,Object.values(d40).filter(v=>v===3).length]);
- for(const[id,m,k]of [['1.41',['S..#','.#..','.#.#','...G'],5],['1.43',['S.#..','.....','#.##.','...#G'],6]]){const r=dfs(m),b=bfs(m);eq(id,[r.out[k-1],r.out.length,r.path.length-1,r.path.length===b.path.length?'Ja':'Nej']);}
+ // 1.40 och 1.43 ritades om som gånglabyrinter 2026-12-01; svaren räknas om ur figuren i ai-gangar-2026-12-01.test.js.
+ for(const[id,m,k]of [['1.41',['S..#','.#..','.#.#','...G'],5]]){const r=dfs(m),b=bfs(m);eq(id,[r.out[k-1],r.out.length,r.path.length-1,r.path.length===b.path.length?'Ja':'Nej']);}
  const k42={S:['A','B'],A:['C','D'],B:['E','F'],D:['G','H']},o42=[];const go=n=>{o42.push(n);return n==='F'||(k42[n]||[]).some(go);};go('S');eq('1.42',[o42[4],o42.length]);
 });
 test('g, h och f samt A*',()=>{

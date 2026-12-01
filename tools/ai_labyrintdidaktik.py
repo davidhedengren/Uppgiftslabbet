@@ -106,7 +106,8 @@ def sokbredd(rows, id_):
         skillnad = bryt
     else:
         fraga = "Markera rutorna som undersöks och ringa sedan in själva vägen. Hur mycket arbete gör sökningarna utanför vägen?"
-        skillnad = f"BFS tar ut {nb - lb - 1} rutor utanför sin slutliga väg. För DFS är antalet {nd - ld - 1}."
+        utanfor = nb - lb - 1
+        skillnad = f"BFS tar ut {utanfor} {'ruta' if utanfor == 1 else 'rutor'} utanför sin slutliga väg. För DFS är antalet {nd - ld - 1}."
     return (
         fraga,
         f"{skillnad} BFS tar ut {nb} rutor och hittar en väg på {lb} steg. DFS besöker {nd} rutor och hittar en väg på {ld} steg. Start och mål ingår i båda antalen.",
@@ -365,8 +366,10 @@ def tillampning(u):
     )
     papper = inledning + fraga + '</p><p class="labyrintforklaring">' + svar + "</p>"
 
-    djup = u["id"] in kartval() and u["kap"] == 1
     kost = any(ch.isdigit() for row in rows for ch in row)
+    # Kapitel 1: BFS och DFS sida vid sida. 1.104 har terräng och jämför i stället girig bäst först och A*
+    # (gånglabyrinterna 2026-12-01, bygg-ai-gangar-2026-12-01.py).
+    djup = u["id"] in kartval() and u["kap"] == 1 and not kost
     bild = (
         vagbild(rows, djup)
         if djup or (kost and A.greedy(rows)["cost"] > A.ucs_grid(rows)[0])
