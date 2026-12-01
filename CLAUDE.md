@@ -191,12 +191,14 @@ automaträttning och inga påklistrade alternativ. Allt som rättningen behöver
 `namnordning` och `namnmangd`, samt alternativ som bara finns i Kunskapsgymmet. Se
 `agent/AI_KUNSKAPSGYMMET_KURS_2026-11-11.md`.
 
-Struktur sedan 2026-11-11 (`agent/AI_OMGRUPPERING_2026-11-11.md`): kapitel 1 Oinformerad
-sökning (köer och stackar, BFS, DFS, i labyrinter, träd och grafer) och kapitel 2
-Informerad sökning (prioritetsköer, heuristik och f-värden, girig bäst först och A*,
-viktade vägar). Placeringen av varje uppgift står i `tools/bygg-ai-omgruppering-2026-11-11.py`,
-som också skriver `strukturai.js` och sorterar banken. Varje kort har två delmoment, även i
-kapitel 3. Nya AI-uppgifter måste läggas in där, annars stoppar skriptet.
+Kapitel enligt lärarens kurs (användarbeslut 2026-12-01, `agent/AI_AGENTER_MILJOER_2026-12-01.md`): kapitel 2
+”Agenter, miljöer och sökalgoritmer” har områdena Agenter och miljöer (id 0.xx), köer och stackar, BFS, DFS,
+prioritetsköer, heuristik, A*, viktade vägar, minimax och alfa–beta; kapitel 3 är maskininlärning. Id:na är
+oförändrade, så id-prefixet (0.–4.) är det gamla kapitlet, och byggskript och tester som menar det använder prefixet,
+inte `kap`. PEAS och prestationsmått hör inte till kapitlet. Placeringen av varje uppgift står i
+`tools/bygg-ai-omgruppering-2026-11-11.py`, som sätter `kap` efter området, skriver `strukturai.js` och sorterar
+banken (kapitel, id-prefix, nummer). Varje kort har två delmoment. Nya AI-uppgifter måste läggas in där, annars
+stoppar skriptet.
 Notation i A* och girig bäst först (användarbeslut 2026-11-24): skriv f(n), g(n) och h(n), aldrig bara f, g
 och h, i text, facit, ledtrådar, alternativ, tabellrubriker och svarsetiketter. För en bestämd nod skrivs
 nodens namn: f(P), g(C1). Figurernas nodetiketter ”h = 2” står kvar. De äldre byggskripten (`bygg-ai-*.py`)

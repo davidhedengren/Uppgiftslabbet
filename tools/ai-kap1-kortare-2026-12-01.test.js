@@ -3,7 +3,7 @@
 const {test}=require('node:test'),a=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
 const K1=require('./ai-kap1-kortare-2026-12-01.cjs');
 const c={window:{}};vm.runInNewContext(fs.readFileSync('uppgifterai.js','utf8'),c);
-const bank=c.window.BANKAI,kap1=bank.filter(u=>u.kap===1),q=id=>bank.find(u=>u.id===id);
+const bank=c.window.BANKAI,kap1=bank.filter(u=>u.id.startsWith('1.')),q=id=>bank.find(u=>u.id===id);
 const utanFigur=h=>h.replace(/<svg[\s\S]*?<\/svg>/g,'').replace(/<table[\s\S]*?<\/table>/g,'');
 const labyrint=u=>u.spelIntro.includes('Labyrint med');
 

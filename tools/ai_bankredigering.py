@@ -242,7 +242,7 @@ def revise(u):
         )
         new = new.replace(", och den använder Manhattanavståndet som h(n)", "")
         assert "Manhattanavstånd" not in new, u["id"]
-    if heuristic and u["kap"] == 2 and 123 <= ix <= 152:
+    if heuristic and u["id"].startswith("2.") and 123 <= ix <= 152:
         label = re.search(r"för rutan ([A-Z])", u["spelDelar"][0]["fraga"])[1]
         new = re.sub(
             r"<p>[^<]*A\*[^<]*</p>",

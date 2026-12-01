@@ -7,7 +7,7 @@ const a=require('node:assert/strict');
 const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
 const c={window:{}};vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../uppgifterai.js'),'utf8'),c);
 const B=c.window.BANKAI;
-const NYA=B.filter(q=>q.kap===3&&+q.id.split('.')[1]>=81&&+q.id.split('.')[1]<=255);
+const NYA=B.filter(q=>q.id.startsWith('3.')&&+q.id.split('.')[1]>=81&&+q.id.split('.')[1]<=255);
 const TILL=NYA.filter(q=>+q.id.split('.')[1]>=216);
 const nr=q=>+q.id.split('.')[1];
 
@@ -98,9 +98,10 @@ test('Placering i omgrupperingen och nivåskriptet',()=>{
  const omg=fs.readFileSync(path.join(__dirname,'bygg-ai-omgruppering-2026-11-11.py'),'utf8');
  a.match(omg,/range\(81, 141\), \*range\(216, 232\)/);a.match(omg,/range\(141, 216\), \*range\(232, 256\)/);
  const niv=fs.readFileSync(path.join(__dirname,'bygg-ai-nivaer-2026-11-11.py'),'utf8');
- a.match(niv,/81 <= int\(u\['id'\]\.split\('\.'\)\[1\]\) <= 255/);
+ a.match(niv,/del_ == 3 and 81 <= nr <= 255/); // id-prefixet 3. i stället för kap (2026-12-01)
  // banken ligger i kapitel- och nummerordning
- const ord=B.map(q=>[q.kap,nr(q)]);for(let i=1;i<ord.length;i++)a.ok(ord[i-1][0]<ord[i][0]||(ord[i-1][0]===ord[i][0]&&ord[i-1][1]<ord[i][1]),B[i].id);
+ // Ordning: kapitel, id-prefix (det gamla kapitlet) och nummer (bygg-ai-omgruppering, 2026-12-01).
+ const ord=B.map(q=>[q.kap,+q.id.split('.')[0],nr(q)]),före=(x,y)=>x[0]-y[0]||x[1]-y[1]||x[2]-y[2];for(let i=1;i<ord.length;i++)a.ok(före(ord[i-1],ord[i])<0,B[i].id);
 });
 
 test('Tillämpningar: vem som är MAX och MIN, vad talen betyder och tolkning i facit',()=>{

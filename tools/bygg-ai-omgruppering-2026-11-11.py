@@ -21,13 +21,18 @@ import json
 BANK = 'uppgifterai.js'
 STRUKTUR = 'strukturai.js'
 
-KAPITEL = {'1': 'Oinformerad sökning', '2': 'Informerad sökning', '3': 'Spelträd och beskärning', '4': 'Maskininlärning'}
+# Kapitel enligt lärarens kurs (användarbeslut 2026-12-01): kapitel 2 är agenter, miljöer och alla sökalgoritmer
+# (tidigare bankens kapitel 1–3), kapitel 3 är maskininlärning (tidigare kapitel 4). Id:na är oförändrade, så id:ts
+# prefix (1., 2., 3., 4.) anger fortfarande det gamla kapitlet; byggskript och tester som menar det använder prefixet.
+# kap sätts här efter området. Det nya området Agenter och miljöer har id 0.xx och ligger först i kapitel 2.
+KAPITEL = {'2': 'Agenter, miljöer och sökalgoritmer', '3': 'Maskininlärning'}
 OMRADEN = {
-    '1': {'ko_stack': 'Köer och stackar', 'bfs': 'Bredden först (BFS)', 'dfs': 'Djupet först (DFS)'},
-    '2': {'prioritetsko': 'Prioritetsköer', 'astar_varden': 'Heuristik och f-värden',
-          'astar_sokning': 'Girig bäst först och A*', 'viktade_vagar': 'Viktade vägar'},
-    '3': {'minimax': 'Minimax', 'alfa_beta': 'Alfa–beta-beskärning'},
-    '4': {'ml_grunder': 'Grunder i maskininlärning', 'klassmatris': 'Klassificeringsmatris och utvärdering',
+    '2': {'agenter_miljoer': 'Agenter och miljöer',
+          'ko_stack': 'Köer och stackar', 'bfs': 'Bredden först (BFS)', 'dfs': 'Djupet först (DFS)',
+          'prioritetsko': 'Prioritetsköer', 'astar_varden': 'Heuristik och f-värden',
+          'astar_sokning': 'Girig bäst först och A*', 'viktade_vagar': 'Viktade vägar',
+          'minimax': 'Minimax', 'alfa_beta': 'Alfa–beta-beskärning'},
+    '3': {'ml_grunder': 'Grunder i maskininlärning', 'klassmatris': 'Klassificeringsmatris och utvärdering',
           'regression': 'Linjär regression och gradientnedstigning', 'knn_kmeans': 'kNN och k-means', 'neurala': 'Fördjupning: neurala nätverk'},
 }
 
@@ -91,6 +96,12 @@ DELMOMENT.update({
     'Aktiveringsfunktioner': ('neurala', _ids(88, 95)),
 })
 
+# Agenter och miljöer (bygg-ai-agenter-miljoer-2026-12-01.py), först i kapitel 2.
+DELMOMENT.update({
+    'Algoritmer och agenter': ('agenter_miljoer', ' '.join(f'0.{i:02d}' for i in range(1, 11))),
+    'Miljöns egenskaper': ('agenter_miljoer', ' '.join(f'0.{i:02d}' for i in range(11, 45))),
+})
+
 
 def struktur_js():
     def obj(d, ind):
@@ -117,7 +128,7 @@ def main():
     for u in bank:
         assert u['id'] in plats, u['id'] + ' saknar plats'
         omr, fam = plats.pop(u['id'])
-        assert kap_for[omr] == u['kap'], u['id']
+        u['kap'] = kap_for[omr]
         n += 1
         if u['omr'] != omr:
             u.setdefault('omrTidigare', u['omr'])
@@ -129,7 +140,7 @@ def main():
     assert not plats, sorted(plats)
     # Fast ordning efter kapitel och nummer. Flera äldre byggskript lägger sina uppgifter sist
     # vid omkörning, så utan sortering beror ordningen på vilken fil kedjan startar från.
-    bank.sort(key=lambda u: (u['kap'], int(u['id'].split('.')[1])))
+    bank.sort(key=lambda u: (u['kap'], *map(int, u['id'].split('.'))))
     with open(BANK, 'w', encoding='utf-8', newline='') as fh:
         fh.write(src[:i] + json.dumps(bank, ensure_ascii=False, indent=2) + src[j + 1:])
     with open(STRUKTUR, 'w', encoding='utf-8', newline='') as fh:

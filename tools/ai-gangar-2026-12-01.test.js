@@ -18,7 +18,7 @@ const rätt=d=>d.svarstyp==='alternativ'?(Array.isArray(d.rättSvar)?d.rättSvar
 const L=xs=>xs.join(', ');
 // Banken lever i en egen vm-kontext; jämför därför via JSON (deepEqual kräver samma prototyper).
 const same=(x,y,msg)=>a.equal(JSON.stringify(x),JSON.stringify(y),msg);
-const kap1=bank.filter(u=>u.kap===1&&u.spelIntro.includes('Labyrint med'));
+const kap1=bank.filter(u=>u.id.startsWith('1.')&&u.spelIntro.includes('Labyrint med'));
 
 function labyrint(u){const svg=u.spelIntro.match(/<svg[\s\S]*?<\/svg>/)[0],celler=[...svg.matchAll(/<rect data-cell="([A-Z])(\d+)" x="(\d+)" y="(\d+)"[^>]*fill="([^"]+)"/g)];
  a.ok(celler.length,u.id+' rutor med data-cell');

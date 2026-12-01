@@ -7,15 +7,16 @@ const {test}=require('node:test'),a=require('node:assert/strict'),fs=require('no
 const c={window:{}};vm.runInNewContext(fs.readFileSync('uppgifterai.js','utf8'),c);vm.runInNewContext(fs.readFileSync('strukturai.js','utf8'),c);
 const bank=c.window.BANKAI,q=id=>bank.find(u=>u.id===id);
 const del=k=>{const u=q(k.slice(0,-1)),d=u.spelDelar.find(x=>x.etikett===k.slice(-1));a.ok(d,k);return d;};
-const ml=bank.filter(u=>u.kap===4);
+const ml=bank.filter(u=>u.id.startsWith('4.')); // kap 3 sedan 2026-12-01; id-prefixet är oförändrat
 const r3=x=>Math.round(x*1000)/1000;
 
 test('struktur: fem kort med två delmoment och minst åtta uppgifter per delmoment',()=>{
- a.equal(c.window.KAPNAMNAI[4],'Maskininlärning');
- a.deepEqual(Object.keys(c.window.OMRAI[4]),['ml_grunder','klassmatris','regression','knn_kmeans','neurala']);
- a.equal(c.window.OMRAI[4].neurala,'Fördjupning: neurala nätverk');
+ // Maskininlärning är kapitel 3 sedan 2026-12-01 (lärarens kursindelning); id:na börjar fortfarande med 4.
+ a.equal(c.window.KAPNAMNAI[3],'Maskininlärning');
+ a.equal(JSON.stringify(Object.keys(c.window.OMRAI[3])),JSON.stringify(['ml_grunder','klassmatris','regression','knn_kmeans','neurala']));
+ a.equal(c.window.OMRAI[3].neurala,'Fördjupning: neurala nätverk');
  a.equal(ml.length,84);
- const fam={};for(const u of ml){a.ok(c.window.OMRAI[4][u.omr],u.id);((fam[u.omr]??={})[u.familj]??=[]).push(u.id);}
+ const fam={};for(const u of ml){a.ok(c.window.OMRAI[u.kap][u.omr],u.id);a.equal(u.kap,3,u.id);((fam[u.omr]??={})[u.familj]??=[]).push(u.id);}
  for(const [omr,f] of Object.entries(fam)){a.equal(Object.keys(f).length,2,omr);for(const [n,ids] of Object.entries(f))a.ok(ids.length>=8,omr+' '+n);}
  a.ok(fam.klassmatris['Beräkna utvärderingsmått'].length>=10,'många klassificeringsmatriser');
 });

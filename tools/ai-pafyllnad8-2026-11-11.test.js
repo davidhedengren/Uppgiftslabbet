@@ -62,7 +62,7 @@ test('girig bäst först och A* räknas om',()=>{
 });
 
 test('kapitel 3: två delmoment per kort, gamla delmoment sparade',()=>{
- const fam={};for(const u of bank.filter(u=>u.kap===3)){(fam[u.omr]??=new Set()).add(u.familj);a.ok(u.familjTidigare===undefined||u.familjTidigare!==u.familj);}
+ const fam={};for(const u of bank.filter(u=>u.id.startsWith('3.'))){(fam[u.omr]??=new Set()).add(u.familj);a.ok(u.familjTidigare===undefined||u.familjTidigare!==u.familj);}
  a.equal(JSON.stringify([...fam.minimax].sort()),JSON.stringify(['Minimaxvärden och bästa drag','Tolka och resonera om minimax']));
  a.equal(JSON.stringify([...fam.alfa_beta].sort()),JSON.stringify(['Beskärningens idé','Rotvärde och beskurna löv']));
  // Begreppsfrågorna och beskärning med stöd ligger i Beskärningens idé.

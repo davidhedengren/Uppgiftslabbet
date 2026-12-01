@@ -4,7 +4,7 @@
 // öppna frågor på papper (flervalen finns i Kunskapsgymmet) och ”Motivera.” på ja/nej-frågor.
 const {test}=require('node:test'),a=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
 const c={window:{}};vm.runInNewContext(fs.readFileSync('uppgifterai.js','utf8'),c);
-const bank=c.window.BANKAI,q=id=>bank.find(u=>u.id===id),k3=bank.filter(u=>u.kap===3);
+const bank=c.window.BANKAI,q=id=>bank.find(u=>u.id===id),k3=bank.filter(u=>u.id.startsWith('3.'));
 const ren=h=>String(h).replace(/<(svg|table)[\s\S]*?<\/\1>/g,' ').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();
 const MINIMAX='Spelträdet söks igenom med minimax.',ALFABETA='Spelträdet söks igenom med alfa–beta-beskärning (vänster gren först).';
 const GAMLA=['Utgå från slutlägena.','Analysera spelarnas val med minimax.','Läs poängen i löven ur MAX:s perspektiv.',

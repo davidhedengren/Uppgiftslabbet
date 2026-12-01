@@ -21,11 +21,11 @@ const L=xs=>xs.join(', ');
 
 test('struktur: oinformerad och informerad sökning, två delmoment per område',()=>{
  // Kapitel 4 Maskininlärning tillkom 2026-11-12 (ai-maskininlarning-2026-11-12.test.js).
- a.equal(JSON.stringify(c.window.KAPNAMNAI),JSON.stringify({1:'Oinformerad sökning',2:'Informerad sökning',3:'Spelträd och beskärning',4:'Maskininlärning'}));
- a.equal(JSON.stringify(Object.keys(c.window.OMRAI[1])),JSON.stringify(['ko_stack','bfs','dfs']));
- a.equal(JSON.stringify(Object.keys(c.window.OMRAI[2])),JSON.stringify(['prioritetsko','astar_varden','astar_sokning','viktade_vagar']));
+ // 2026-12-01: kapitel 2 är agenter, miljöer och alla sökalgoritmer, kapitel 3 maskininlärning (lärarens kursindelning).
+ a.equal(JSON.stringify(c.window.KAPNAMNAI),JSON.stringify({2:'Agenter, miljöer och sökalgoritmer',3:'Maskininlärning'}));
+ a.equal(JSON.stringify(Object.keys(c.window.OMRAI[2])),JSON.stringify(['agenter_miljoer','ko_stack','bfs','dfs','prioritetsko','astar_varden','astar_sokning','viktade_vagar','minimax','alfa_beta']));
  a.ok(!bank.some(u=>u.omr==='ko_sokning'),'kortet Kön under sökningen finns inte längre');
- const fam={};for(const u of bank.filter(u=>u.kap<3)){a.ok(c.window.OMRAI[u.kap][u.omr],u.id);(fam[u.omr]??=new Set()).add(u.familj);}
+ const fam={};for(const u of bank.filter(u=>/^[12]\./.test(u.id))){a.ok(c.window.OMRAI[u.kap][u.omr],u.id);(fam[u.omr]??=new Set()).add(u.familj);}
  for(const [omr,f] of Object.entries(fam))a.equal(f.size,2,omr);
  // Uppgifterna från Kön under sökningen hör nu till BFS eller DFS efter algoritm.
  const fran=bank.filter(u=>u.omrTidigare==='ko_sokning');a.equal(fran.length,17);

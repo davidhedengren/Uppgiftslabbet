@@ -352,7 +352,8 @@ def tillampning(u):
     gammal = re.sub(r'<p class="labyrintfokus">.*?</p>', "", intro)
     # Kapitel 1 ska ha så lite text som möjligt (användarbeslut 2026-12-01, ai-kap1-kortare-2026-12-01.py):
     # frågan står bara i facit (”Pröva på kartan”), inte i uppgiften.
-    nytt = gammal if u["kap"] == 1 else gammal + prompt
+    # id-prefixet 1. är det gamla kapitel 1 (kap är 2 sedan omstruktureringen 2026-12-01)
+    nytt = gammal if u["id"].startswith("1.") else gammal + prompt
     assert intro in u["t"], u["id"]
     u["t"] = u["t"].replace(intro, nytt, 1)
     u["spelIntro"] = nytt
@@ -369,7 +370,7 @@ def tillampning(u):
     kost = any(ch.isdigit() for row in rows for ch in row)
     # Kapitel 1: BFS och DFS sida vid sida. 1.104 har terräng och jämför i stället girig bäst först och A*
     # (gånglabyrinterna 2026-12-01, bygg-ai-gangar-2026-12-01.py).
-    djup = u["id"] in kartval() and u["kap"] == 1 and not kost
+    djup = u["id"] in kartval() and u["id"].startswith("1.") and not kost
     bild = (
         vagbild(rows, djup)
         if djup or (kost and A.greedy(rows)["cost"] > A.ucs_grid(rows)[0])

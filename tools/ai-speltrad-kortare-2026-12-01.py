@@ -129,7 +129,7 @@ def main():
     bank = json.loads(src[i:j])
     logg = []
     for u in bank:
-        if u.get("kap") == 3:
+        if u["id"].startswith("3."):  # id-prefixet är det gamla kapitlet (kap är 2 sedan 2026-12-01)
             bearbeta(u, logg)
     print(len(logg), "uppgifter ändrade")
     ut = src[:i] + json.dumps(bank, ensure_ascii=False, indent=2) + src[j:]

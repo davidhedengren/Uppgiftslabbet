@@ -89,7 +89,7 @@ def byt_obj(o):
 
 
 def i_omfang(u):
-    return u['kap'] == 2 or bool(re.search(r'A\*|[Gg]irig', json.dumps(u, ensure_ascii=False)))
+    return u['id'].startswith('2.') or bool(re.search(r'A\*|[Gg]irig', json.dumps(u, ensure_ascii=False)))
 
 
 def main():

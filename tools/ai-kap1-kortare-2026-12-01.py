@@ -330,7 +330,7 @@ def main():
     fore = json.dumps(bank, ensure_ascii=False)
     logg = []
     for u in bank:
-        if u.get("kap") == 1:
+        if u["id"].startswith("1."):  # id-prefixet är det gamla kapitlet (kap är 2 sedan 2026-12-01)
             bearbeta(u, logg)
     print(len(logg), "uppgifter ändrade")
     if skriv and json.dumps(bank, ensure_ascii=False) != fore:

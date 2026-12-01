@@ -180,7 +180,7 @@ test('tillämpningen finns i båda uppgiftsvyerna och kan följas upp i facit', 
  for (const u of kartor) {
   const fokus = u.spelIntro.match(/<p class="labyrintfokus">([^<]+)<\/p>/);
   // Kapitel 1 har ingen ”Att fundera på” i uppgiften sedan 2026-12-01 (ai-kap1-kortare); jämförelsen står i facit.
-  if (u.kap === 1) a.ok(!fokus && !u.t.includes('labyrintfokus'), u.id);
+  if (u.id.startsWith('1.')) a.ok(!fokus && !u.t.includes('labyrintfokus'), u.id);
   else a.ok(fokus && u.t.includes(fokus[0]), u.id);
   a.match(u.s, /<p class="labyrintforklaring">/, u.id);
   for (const d of u.spelDelar) a.match(d.s, /<details class="labyrintforklaring">/, u.id+d.etikett);
@@ -246,6 +246,6 @@ test('de 80 omritade kartorna har sammanhängande gångar med få öppna ytor', 
   for(let r=1;r<L.rows.length;r++)for(let k=1;k<L.rows[r].length;k++){
    if([L.rows[r][k],L.rows[r-1][k],L.rows[r][k-1],L.rows[r-1][k-1]].every(c=>c!=='#'))öppnaKvadrater++;
   }
-  a.ok(öppnaKvadrater<=(q(id).kap===1?0:2),id+' för stor öppen yta');
+  a.ok(öppnaKvadrater<=(id.startsWith('1.')?0:2),id+' för stor öppen yta');
  }
 });
