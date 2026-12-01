@@ -3960,3 +3960,7 @@ Grafer i uppgiftstexten ska inte ha prickar eller etiketter vid punkter som elev
 ### Ma1a · lärarens repetitionsblad i algebra (VVS & ventilation), 2026-12-01
 
 189 uppgifter (1.1705–1.1893) från lärarens blad, kurs 1a, källa i `kallaBlad`. Lärarens facit är kontrollerat; trasiga exponenter (x^{3y2}, x^{2y}) är rättade och plåtdetaljen i ”Lösa problem med ekvationer” 4 har nya mått så att figuren går ihop. Förklaringsfrågor har klickbara alternativ i Kunskapsgymmet. [Logg](MA1_VVS_ALGEBRA_2026-12-01.md), skydd `tools/ma1-vvs-algebra-2026-12-01.test.js`.
+
+### Ma2/Fy1 · uppföljning av Carolin Brinks rapporter: rutnät, prickar, miniräknare (2026-12-01)
+
+Rutnät i alla Ma2- och Fy1-figurer är #A29EA8 (stödlinjer #BDB9C2), så att de syns vid kopiering. Avläsningsgrafer har inga prickar eller etiketter vid punkterna eleven ska läsa av. Ren grafavläsning med högst ett enkelt räknesteg i heltal har `miniräknare: false` (ersätter ”Avläsningskort får miniräknare” för sådana kort); algebraiska flerstegsproblem och decimalräkning behåller miniräknaren. [Logg](FELRAPPORTER_2026-12-01_UPPFOLJNING.md), skydd `tools/felrapporter-ul-2026-12-01-uppfoljning.test.js`.

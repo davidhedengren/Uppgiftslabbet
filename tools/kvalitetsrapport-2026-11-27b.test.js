@@ -14,7 +14,8 @@ test('Ma3c 1.980 har miniräknare (175/40 m görs inte snabbt i huvudet)', () =>
 
 test('Flaggade etiketter har vit kant (paint-order="stroke")', () => {
   const lista = JSON.parse(fs.readFileSync(path.join(__dirname, 'svg-etikettkant-2026-11-27.json'), 'utf8'));
-  assert.equal(lista.length, 119);
+  // 2026-12-01: 2.361 (0,2) borttagen, den var svaret på a) (tools/grafprickar-2026-12-01.py)
+  assert.equal(lista.length, 118);
   let antal = 0;
   for (const { bank, id, etiketter } of lista) {
     const s = JSON.stringify(hitta(bank, id)).replace(/\\"/g, '"');
@@ -26,7 +27,7 @@ test('Flaggade etiketter har vit kant (paint-order="stroke")', () => {
       antal++;
     }
   }
-  assert.equal(antal, 172);
+  assert.equal(antal, 171);
 });
 
 test('Flyttade etiketter', () => {

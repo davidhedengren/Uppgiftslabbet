@@ -12,8 +12,10 @@ const innehall=t=>t.replace(/^<text[^>]*>|<\/text>$/g,'').replace(/<[^>]+>/g,'')
 const attr=(tag,n)=>{const m=tag.match(new RegExp(`\\s${n}="([^"]*)"`));return m?m[1]:null;};
 const texter=svg=>[...svg.matchAll(/<text\b[\s\S]*?<\/text>/g)].map(m=>({raw:m[0],i:m.index,tag:m[0].match(/<text\b[^>]*>/)[0],txt:innehall(m[0])}));
 const lum=h=>{if(!h||!/^#[0-9a-f]{6}$/i.test(h))return 0;const v=[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)/255);return 0.2126*v[0]+0.7152*v[1]+0.0722*v[2];};
+/* 2026-12-01: rutnätet är mörkare (tools/rutnat-morkare-2026-12-01.py) men räknas fortfarande som rutnät */
+const RUTNAT=new Set(['#A29EA8','#BDB9C2']);
 function strackor(svg){const ut=[];
-  for(const m of svg.matchAll(/<(line|polyline|polygon|path)\b[^>]*>/g)){const tag=m[0],st=attr(tag,'stroke');if(!st||st==='none'||lum(st)>0.8||/transform=/.test(tag))continue;
+  for(const m of svg.matchAll(/<(line|polyline|polygon|path)\b[^>]*>/g)){const tag=m[0],st=attr(tag,'stroke');if(!st||st==='none'||lum(st)>0.8||RUTNAT.has(st.toUpperCase())||/transform=/.test(tag))continue;
     let p=[];
     if(m[1]==='line')p=[[+attr(tag,'x1'),+attr(tag,'y1')],[+attr(tag,'x2'),+attr(tag,'y2')]];
     else if(m[1]==='path'){const d=attr(tag,'d')||'';if(!/^[\sMLHVZ\d.,-]+$/.test(d))continue;let x=0,y=0,s=null;
