@@ -1,0 +1,85 @@
+"""Grund, blad 3: Uttryck med parenteser (12 uppgifter)."""
+from .hjalp import KE, D, M, Poly, S, U
+
+B = ('g', 'Uttryck med parenteser')
+UP, MI, UR = 'Uttryck med parenteser', 'Multiplicera in i en parentes', 'Uttryck i resonemang och problem'
+
+
+def forenkla(nr, omr, familj, uttr, tex, svar, steg, svartex, ledtrad, tn=2):
+    return U(B + (nr,), omr, familj, 'E', '1/0/0', f'<p>Förenkla uttrycket \\({tex}\\) så långt som möjligt.</p>',
+             Poly(svar), steg, f'\\({svartex}\\)', ledtrad, tn, kontroll=KE(uttr, svar))
+
+
+UPPG = [
+    forenkla(1, 'forenkla_uttryck', UP, 'x+5+3(2x+1)', r'x+5+3(2x+1)', '7x+8',
+             [S(r'Multiplicera in 3 i parentesen: \(3\cdot 2x\) och \(3\cdot 1\)', M(r'x+5+6x+3')),
+              S(r'Samla \(x\)-termerna \(x+6x\) och talen \(5+3\)', M(r'7x+8'))], r'7x+8',
+             'Multiplicera in trean i parentesen först. Lägg sedan ihop termer av samma sort.', 1),
+    forenkla(2, 'multiplicera_uttryck', MI, '5x^2+2x(x+3)', r'5x^2+2x(x+3)', '7x^2+6x',
+             [S(r'Multiplicera in \(2x\): \(2x\cdot x=2x^2\) och \(2x\cdot 3=6x\)', M(r'5x^2+2x^2+6x')),
+              S(r'Lägg ihop \(x^2\)-termerna \(5x^2+2x^2\)', M(r'7x^2+6x'))], r'7x^2+6x',
+             r'\(x\cdot x=x^2\). Vilka termer är sedan av samma sort?'),
+    forenkla(3, 'multiplicera_uttryck', MI, '3x(x+4)-x', r'3x(x+4)-x', '3x^2+11x',
+             [S(r'Multiplicera in \(3x\): \(3x\cdot x=3x^2\) och \(3x\cdot 4=12x\)', M(r'3x^2+12x-x')),
+              S(r'\(12x-x=11x\)', M(r'3x^2+11x'))], r'3x^2+11x',
+             r'Multiplicera \(3x\) med båda termerna i parentesen. Glöm inte \(-x\) på slutet.'),
+    U(B + (4,), 'forenkla_uttryck', UP, 'E', '4/0/0', None, intro='<p>Förenkla uttrycken.</p>',
+      ledtrad='Titta på tecknet framför parentesen. Ett minustecken byter tecken på varje term inuti.',
+      delar=[
+          D('a', r'\(7+(3x-2)\)', Poly('3x+5'),
+            [S('Plustecken framför parentesen: tecknen inuti ändras inte', M(r'7+3x-2')),
+             S(r'\(7-2=5\)', M(r'3x+5'))], r'\(3x+5\)', 'Vad händer med tecknen inuti när det står plus framför?', 1,
+            kontroll=KE('7+(3x-2)', '3x+5')),
+          D('b', r'\(7-(3x-2+y)\)', Poly('9-3x-y'),
+            [S('Minustecken framför parentesen: varje term inuti byter tecken', M(r'7-3x+2-y')),
+             S(r'\(7+2=9\)', M(r'9-3x-y'))], r'\(9-3x-y\)',
+            r'Alla tre termerna \(3x\), \(-2\) och \(y\) byter tecken.', 2, kontroll=KE('7-(3x-2+y)', '9-3x-y')),
+          D('c', r'\(7-2(3x+5)\)', Poly('-6x-3'),
+            [S(r'Multiplicera in \(-2\): \(-2\cdot 3x=-6x\) och \(-2\cdot 5=-10\)', M(r'7-6x-10')),
+             S(r'\(7-10=-3\)', M(r'-6x-3'))], r'\(-6x-3\)',
+            r'Multiplicera in \(-2\), alltså talet med minustecknet framför.', 2, kontroll=KE('7-2(3x+5)', '-6x-3')),
+          D('d', r'\(7-3xy^2(x^2-2y)\)', Poly('7-3x^3y^2+6xy^3'),
+            [S(r'Multiplicera \(-3xy^2\) med \(x^2\)', M(r'-3xy^2\cdot x^2=-3x^3y^2')),
+             S(r'Multiplicera \(-3xy^2\) med \(-2y\): minus gånger minus blir plus', M(r'-3xy^2\cdot(-2y)=6xy^3')),
+             S('Skriv ihop med 7', M(r'7-3x^3y^2+6xy^3'))], r'\(7-3x^3y^2+6xy^3\)',
+            r'Multiplicera \(-3xy^2\) med varje term. Räkna ihop exponenterna för \(x\) för sig och för \(y\) för sig.',
+            2, kontroll=KE('7-3x*y^2*(x^2-2y)', '7-3x^3y^2+6xy^3'))]),
+    forenkla(5, 'multiplicera_uttryck', MI, '6x^2-4x(x+3)', r'6x^2-4x(x+3)', '2x^2-12x',
+             [S(r'Multiplicera in \(-4x\); minustecknet följer med till båda termerna', M(r'6x^2-4x^2-12x')),
+              S(r'\(6x^2-4x^2=2x^2\)', M(r'2x^2-12x'))], r'2x^2-12x',
+             r'Multiplicera in \(-4x\) i parentesen. Båda nya termerna blir negativa.'),
+    forenkla(6, 'forenkla_uttryck', UP, '4(x+2)-3(x-5)', r'4(x+2)-3(x-5)', 'x+23',
+             [S(r'Multiplicera in 4 och \(-3\); \(-3\cdot(-5)=+15\)', M(r'4x+8-3x+15')),
+              S(r'Samla: \(4x-3x=x\) och \(8+15=23\)', M(r'x+23'))], r'x+23',
+             r'Multiplicera in \(-3\) i den andra parentesen. Vad blir \(-3\cdot(-5)\)?'),
+    forenkla(7, 'forenkla_uttryck', UP, '2(3x-1)-(x-4)', r'2(3x-1)-(x-4)', '5x+2',
+             [S('Multiplicera in 2 och ta bort minusparentesen, där tecknen byts', M(r'6x-2-x+4')),
+              S(r'Samla: \(6x-x=5x\) och \(-2+4=2\)', M(r'5x+2'))], r'5x+2',
+             'Minustecknet framför den andra parentesen byter tecken på både \\(x\\) och \\(-4\\).'),
+    U(B + (8,), 'forenkla_uttryck', UR, 'E', '1/0/0',
+      r'<p>Ett rör är \(x\) meter långt. Ett annat rör är 2 meter längre. Skriv ett uttryck för hur långa 3 rör av '
+      r'den första sorten och 2 rör av den andra sorten är tillsammans, och förenkla uttrycket.</p>',
+      Poly('5x+4', 'm'),
+      [S(r'Det andra röret är \((x+2)\) m. Tre rör av första sorten och två av andra sorten', M(r'3x+2(x+2)')),
+       S(r'Multiplicera in 2 och lägg ihop \(3x+2x\)', M(r'3x+2x+4=5x+4'))], r'\((5x+4)\) m',
+      r'Hur långt är det andra röret, uttryckt med \(x\)? Ta tre av det första och två av det andra.', 2,
+      formaga=('modellering', 'procedur'), kontroll=KE('3x+2(x+2)', '5x+4')),
+    forenkla(9, 'multiplicera_uttryck', MI, 'x(x+2)-x(x-3)', r'x(x+2)-x(x-3)', '5x',
+             [S(r'Multiplicera in \(x\) och \(-x\); \(-x\cdot(-3)=+3x\)', M(r'x^2+2x-x^2+3x')),
+              S(r'\(x^2\) och \(-x^2\) tar ut varandra', M(r'2x+3x=5x'))], r'5x',
+             r'Multiplicera in \(-x\) i den andra parentesen. Vilka termer tar ut varandra?'),
+    U(B + (10,), 'forenkla_uttryck', UR, 'E', '1/0/0',
+      r'<p>En rektangulär plåt är \(x\) cm bred och \((x+7)\) cm lång. Skriv ett uttryck för plåtens omkrets och '
+      r'förenkla det.</p>', Poly('4x+14', 'cm'),
+      [S('Omkretsen består av två bredder och två längder', M(r'2x+2(x+7)')),
+       S(r'Multiplicera in 2 och samla \(2x+2x\)', M(r'2x+2x+14=4x+14'))], r'\((4x+14)\) cm',
+      'En rektangel har två lika långa bredder och två lika långa längder.', 2, kontroll=KE('2x+2(x+7)', '4x+14')),
+    forenkla(11, 'forenkla_uttryck', UP, '5x-2(x-4)', r'5x-2(x-4)', '3x+8',
+             [S(r'Multiplicera in \(-2\): \(-2\cdot x=-2x\) och \(-2\cdot(-4)=+8\)', M(r'5x-2x+8')),
+              S(r'\(5x-2x=3x\)', M(r'3x+8'))], r'3x+8',
+             r'Multiplicera in \(-2\). Vad blir \(-2\) gånger \(-4\)?', 1),
+    forenkla(12, 'multiplicera_uttryck', MI, '3(x^2+2x)-2x(x+1)', r'3(x^2+2x)-2x(x+1)', 'x^2+4x',
+             [S(r'Multiplicera in 3 och \(-2x\)', M(r'3x^2+6x-2x^2-2x')),
+              S(r'Samla \(3x^2-2x^2=x^2\) och \(6x-2x=4x\)', M(r'x^2+4x'))], r'x^2+4x',
+             r'Multiplicera in båda parenteserna. \(-2x\) multipliceras med både \(x\) och 1.'),
+]

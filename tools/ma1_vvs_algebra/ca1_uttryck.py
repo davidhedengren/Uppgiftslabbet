@@ -1,0 +1,87 @@
+"""C–A, blad 1: Uttryck och förenkling (11 uppgifter, nivå C–A)."""
+from fractions import Fraction as F
+
+from .hjalp import KE, KV, Alt, D, Expr, M, Num, P, Poly, S, U
+
+B = ('ca', 'Blad 1 – Uttryck och förenkling')
+VU, TT, FU, BI = 'Värdet av ett uttryck', 'Teckna och tolka uttryck', 'Förenkla uttryck', 'Bråk i uttryck'
+C1, A1 = '0/1/0', '0/0/1'
+
+UPPG = [
+    U(B + (1,), 'algebraiska_uttryck', VU, 'C', C1, r'<p>Beräkna värdet av \(a^3-2a\) då \(a=4\).</p>', Num(56),
+      [S(r'Sätt in \(a=4\)', M(r'4^3-2\cdot 4')), S(r'Potensen först: \(4^3=4\cdot 4\cdot 4=64\)', M(r'64-8=56'))],
+      r'\(56\)', r'\(a^3\) betyder \(a\cdot a\cdot a\). Räkna potensen före multiplikationen och subtraktionen.', 3,
+      kontroll=KV('a^3-2a', {'a': 4}, 56)),
+    U(B + (2,), 'algebraiska_uttryck', TT, 'C', C1, r'<p>Vilket uttryck är lika med en femtedel av \(a\)?</p>',
+      Alt([(r'\(a-\frac{1}{5}\)', False, r'Det är \(a\) minskat med en femtedel, inte en femtedel av \(a\).'),
+           (r'\(\frac{5}{a}\)', False, r'Det är 5 delat med \(a\).'),
+           (r'\(\frac{1}{5a}\)', False, r'Det är 1 delat med \(5a\), alltså en femtedel av \(\frac{1}{a}\).'),
+           (r'\(0{,}2a\)', True, r'En femtedel är \(\frac{1}{5}=0{,}2\), så en femtedel av \(a\) är \(0{,}2a\).'),
+           (r'\(\frac{a}{0{,}2}\)', False, r'Att dela med 0,2 är samma sak som att multiplicera med 5, alltså \(5a\).')]),
+      [S(r'En femtedel av \(a\) är \(\frac{1}{5}\cdot a\)', M(r'\frac{1}{5}\cdot a=\frac{a}{5}=0{,}2a')),
+       S('Jämför med de andra uttrycken', P(r'\(\frac{a}{0{,}2}=5a\) och \(\frac{1}{5a}\) är 1 delat med \(5a\). '
+                                           r'Ingen av dem är en femtedel av \(a\).'))],
+      r'\(0{,}2a\)', r'Skriv en femtedel som decimaltal. Pröva gärna med \(a=10\).', 3, formaga=('begrepp',)),
+    U(B + (3,), 'algebraiska_uttryck', TT, 'C', C1, r'<p>Du vet att \(a=b+3\). Vad är då \(a-2\)?</p>', Poly('b+1'),
+      [S(r'Ersätt \(a\) med \(b+3\)', M(r'a-2=(b+3)-2')), S(r'\(3-2=1\)', M(r'b+1'))], r'\(b+1\)',
+      r'Byt ut \(a\) mot \(b+3\) och räkna ihop talen.', 3, kontroll=KE('(b+3)-2', 'b+1')),
+    U(B + (4,), 'algebraiska_uttryck', TT, 'C', C1,
+      r'<p>Ett VVS-företag köper 4 radiatorer som kostar \(a\) kr per styck och en pump för \(b\) kr. Företaget betalar '
+      r'med 10 000 kr. Teckna ett uttryck för hur mycket pengar som blir över.</p>', Poly('10000-4a-b', 'kr'),
+      [S(r'Det kostar \(4a\) kr för radiatorerna och \(b\) kr för pumpen', M(r'4a+b')),
+       S('Dra bort hela kostnaden från 10 000 kr', M(r'10\,000-(4a+b)=10\,000-4a-b'))],
+      r'\((10\,000-4a-b)\) kr', 'Skriv först vad allt kostar tillsammans. Dra sedan bort det från 10 000.', 3,
+      formaga=('modellering',), kontroll=KE('10000-(4a+b)', '10000-4a-b')),
+    U(B + (5,), 'algebraiska_uttryck', VU, 'C', C1, r'<p>Du vet att \(3x+2y=14\). Hur mycket är då \(9x+6y\)?</p>',
+      Num(42), [S(r'\(9x+6y\) är 3 gånger \(3x+2y\)', M(r'9x+6y=3(3x+2y)')),
+                S(r'Byt ut \(3x+2y\) mot 14', M(r'3\cdot 14=42'))], r'\(42\)',
+      r'Jämför koefficienterna: hur många gånger större är 9 än 3 och 6 än 2?', 3, formaga=('begrepp',)),
+    U(B + (6,), 'algebraiska_uttryck', VU, 'C', C1,
+      r'<p>Bestäm värdet av uttrycket \(\dfrac{30-x}{x}\) om \(x=-5\).</p>', Num(-7),
+      [S(r'Sätt in \(x=-5\); minus minus fem blir plus fem', M(r'\frac{30-(-5)}{-5}=\frac{35}{-5}')),
+       S('Positivt delat med negativt blir negativt', M(r'\frac{35}{-5}=-7'))], r'\(-7\)',
+      r'Sätt parentes runt \(-5\) i täljaren. Vad blir \(30-(-5)\)?', 3, kontroll=KV('(30-x)/x', {'x': -5}, -7)),
+    U(B + (7,), 'algebraiska_uttryck', TT, 'A', A1,
+      r'<p>\(n\) är ett heltal. Vilket eller vilka av uttrycken ger alltid ett udda tal?</p>',
+      Alt([(r'\(n+1\)', False, r'Udda bara när \(n\) är jämnt. \(n=1\) ger 2.'),
+           (r'\(2n+1\)', True, r'\(2n\) är alltid jämnt, och ett jämnt tal plus 1 är alltid udda.'),
+           (r'\(n+2\)', False, r'Udda bara när \(n\) är udda. \(n=2\) ger 4.'),
+           (r'\(2(n+2)\)', False, 'Två gånger ett heltal är alltid jämnt.'),
+           (r'\(n-3\)', False, r'Udda bara när \(n\) är jämnt. \(n=3\) ger 0.')]),
+      [S(r'\(2n\) är alltid jämnt, så \(2n+1\) är alltid udda', M(r'n=1:\ 3\qquad n=2:\ 5')),
+       S(r'\(n+1\), \(n+2\) och \(n-3\) beror på om \(n\) är jämnt eller udda',
+         P(r'Pröva \(n=1\) och \(n=2\): \(n+1\) ger 2 och 3, \(n+2\) ger 3 och 4, \(n-3\) ger \(-2\) och \(-1\).')),
+       S(r'\(2(n+2)\) är 2 gånger ett heltal', P('Det är alltid jämnt.'))],
+      r'Bara \(2n+1\)', r'Pröva varje uttryck med ett jämnt och ett udda värde på \(n\).', 4,
+      formaga=('resonemang', 'begrepp')),
+    U(B + (8,), 'algebraiska_uttryck', TT, 'A', A1,
+      r'<p>Om Lisa tjänade 1 500 kr mer skulle hennes månadslön vara en och en halv gång så hög som Kalles. Skriv ett '
+      r'uttryck för Lisas månadslön då Kalles månadslön är \(x\) kr.</p>', Expr('1.5x-1500', 'kr'),
+      [S(r'Lisas lön plus 1 500 kr är \(1{,}5x\)', M(r'\text{Lisas lön}+1500=1{,}5x')),
+       S('Subtrahera 1 500 från båda leden', M(r'\text{Lisas lön}=1{,}5x-1500'))], r'\((1{,}5x-1500)\) kr',
+      'Skriv det som en ekvation: Lisas lön + 1 500 = 1,5 gånger Kalles lön.', 4, formaga=('modellering',)),
+    U(B + (9,), 'ekv_brak', BI, 'A', '0/0/2', None, intro='<p>Förenkla uttrycken så långt som möjligt.</p>',
+      ledtrad='Bryt ut en gemensam faktor i täljaren och förkorta.',
+      delar=[
+          D('a', r'\(\dfrac{4x^2+8}{6}\)', Expr('2(x^2+2)/3'),
+            [S('Bryt ut 4 i täljaren', M(r'\frac{4(x^2+2)}{6}')), S('Förkorta med 2', M(r'\frac{2(x^2+2)}{3}'))],
+            r'\(\dfrac{2(x^2+2)}{3}\)', 'Både täljaren och nämnaren är delbara med 2. Bryt ut i täljaren först.', 4,
+            poang=A1, kontroll=KE('(4x^2+8)/6', '2(x^2+2)/3')),
+          D('b', r'\(\dfrac{5x+10}{x+2}\)', Num(5),
+            [S('Bryt ut 5 i täljaren', M(r'\frac{5(x+2)}{x+2}')),
+             S(r'Förkorta med \(x+2\) (\(x\neq -2\))', M(r'5'))], r'\(5\) (för \(x\neq -2\))',
+            r'Kan täljaren skrivas som ett tal gånger \(x+2\)?', 4, poang=A1, kontroll=KE('(5x+10)/(x+2)', '5'))]),
+    U(B + (10,), 'ekv_brak', BI, 'A', A1, r'<p>Förenkla uttrycket så långt som möjligt.</p>'
+      r'<p>\[\frac{3}{\frac{x}{4}+\frac{x}{2}}\]</p>', Expr('4/x'),
+      [S(r'Lägg ihop bråken i nämnaren med gemensam nämnare 4', M(r'\frac{x}{4}+\frac{2x}{4}=\frac{3x}{4}')),
+       S(r'Att dela med \(\frac{3x}{4}\) är att multiplicera med \(\frac{4}{3x}\)', M(r'3\cdot\frac{4}{3x}=\frac{4}{x}'))],
+      r'\(\dfrac{4}{x}\) (för \(x\neq 0\))', r'Börja med nämnaren: \(\frac{x}{2}=\frac{2x}{4}\).', 5,
+      kontroll=KE('3/(x/4+x/2)', '4/x')),
+    U(B + (11,), 'algebraiska_uttryck', VU, 'A', A1,
+      r'<p>Låt \(x=-2\) och \(y=-3\). Beräkna värdet av uttrycket.</p><p>\[\frac{x^3+y}{x^2}-xy\]</p>', Num(F(-35, 4)),
+      [S(r'Sätt in \(x=-2\) och \(y=-3\) med parenteser', M(r'\frac{(-2)^3+(-3)}{(-2)^2}-(-2)(-3)')),
+       S(r'\((-2)^3=-8\), \((-2)^2=4\) och \((-2)(-3)=6\)', M(r'\frac{-8-3}{4}-6=\frac{-11}{4}-6')),
+       S(r'Skriv 6 som fjärdedelar: \(6=\frac{24}{4}\)', M(r'-\frac{11}{4}-\frac{24}{4}=-\frac{35}{4}=-8{,}75'))],
+      r'\(-\frac{35}{4}=-8{,}75\)', 'Sätt in värdena med parenteser. En udda potens av ett negativt tal blir negativ.', 4,
+      kontroll=KV('(x^3+y)/x^2-x*y', {'x': -2, 'y': -3}, F(-35, 4))),
+]
