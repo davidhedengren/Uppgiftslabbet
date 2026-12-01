@@ -3964,3 +3964,7 @@ Grafer i uppgiftstexten ska inte ha prickar eller etiketter vid punkter som elev
 ### Ma2/Fy1 · uppföljning av Carolin Brinks rapporter: rutnät, prickar, miniräknare (2026-12-01)
 
 Rutnät i alla Ma2- och Fy1-figurer är #A29EA8 (stödlinjer #BDB9C2), så att de syns vid kopiering. Avläsningsgrafer har inga prickar eller etiketter vid punkterna eleven ska läsa av. Ren grafavläsning med högst ett enkelt räknesteg i heltal har `miniräknare: false` (ersätter ”Avläsningskort får miniräknare” för sådana kort); algebraiska flerstegsproblem och decimalräkning behåller miniräknaren. [Logg](FELRAPPORTER_2026-12-01_UPPFOLJNING.md), skydd `tools/felrapporter-ul-2026-12-01-uppfoljning.test.js`.
+
+### Fy2 · rättSvar lagras oavrundat (2026-12-01)
+
+Fy2 rättar med tolerans. Ett avrundat `rättSvar` (1,2 med toleransen 0,018) underkänner korrekt avrundade svar med en siffra till (felrapport 3.8). 58 uppgifter har fått oavrundade svar, omräknade från uppgiftens data och kontrollerade mot de lagrade avrundningarna. Nya Fy2-uppgifter lagrar `rättSvar` oavrundat. [Logg](FY2_OAVRUNDADE_SVAR_2026-12-01.md), skydd `tools/fy2-oavrundade-svar-2026-12-01.test.js`.
