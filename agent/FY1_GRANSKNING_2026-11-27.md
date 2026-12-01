@@ -210,3 +210,27 @@ kontrollräknade med skript. Alla lagrade svar stämmer med uppgiftens egna kons
 - **Står kvar:** molmassorna (4,00 g/mol för helium osv.), som atommassor för en viss nuklid.
 - **Fanns före ändringen:** rättningskontrollen anmärker på 4.30 d (”3”) och 5.591 b (”2660” för det exakta antalet
   2664). Båda gäller facitets visningsform, inte elevsvar.
+
+### Kapitel 7 Värme (klart 2026-12-01) – `tools/fy1-granskning-kap7-2026-12-01.py`
+
+Värme (128 uppgifter) och fasövergångar (104) är lästa. Alla svar som går att räkna fram utan figur är
+kontrollräknade med skript. Alla lagrade svar stämmer och är lagrade oavrundade. Svar i J/(kg·K) utan
+`svarVardesiffror` godtar rätt avrundade svar (3840 och 3,84 kJ/(kg·K) i 7.20, prövat). Ändringar i 37 uppgifter:
+
+- **Rättningsfel med g:** uppgifter där g ingår är räknade med g = 9,82 m/s².
+  - Kunskapsgymmet underkände svar räknade med 9,81 eller 9,8 m/s² vid vissa precisioner, till exempel 85,2 m
+    (7.42 b), 0,0554 K (7.151), 0,000727 kg (7.214), 3,52·10⁻⁷ kg (7.217) och 34 050 m (7.207).
+  - Som i 3.72 och 8.732 har 7.42, 7.146, 7.151, 7.162, 7.207, 7.214 och 7.217 fått `svarTabell` med svaret för
+    g = 9,81 och 9,8 m/s². `rättSvar` och facit är oförändrade. 7.157 ger samma avrundning med alla tre värdena.
+- **Tabellvärden ur frågetexterna:**
+  - Vattnets och isens värden som stod i LaTeX eller som ”Materialdata: …” och därför inte fångades av
+    `tabell_till_kg.py`: 7.8, 7.10, 7.20, 7.29, 7.32, 7.39, 7.47, 7.50, 7.53, 7.63 och 7.118.
+  - Metallvärden: 7.194 (silver och guld, även i delkorten), 7.196 (järn) och 7.206 (bly).
+  - Allt står i `kgInstruktion`, i 7.194 med silver på delkort a och guld på delkort b.
+  - Kvar står värden som inte är tabellvärden i `tabell_till_kg.py`: luft (7.8, 7.10, 7.36), kvicksilver (7.140 b,
+    7.144, 7.170), glas, granit, metanol, terpentin och syre (7.193). Även uppgiftens egna antaganden står kvar (kaffe,
+    soppa, dryck, läsk och melon, kroppen), liksom tabellvärdena som 7.120 c ska jämföra med och 7.160, som är undantagen sedan 2026-11-23.
+- **Fel i texten:** 7.63 angav värmarens effekt två gånger, 7.155 skrev ”ett aluminiumkärl med massorna 52 g och
+  20 g vatten”.
+- ”Antag” → ”Anta” i 19 uppgifter.
+- Skydd: `tools/fy1-granskning-kap7-2026-12-01.test.js`.
