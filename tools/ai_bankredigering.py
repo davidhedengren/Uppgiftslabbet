@@ -144,16 +144,8 @@ def corridors(u, svg):
 
 
 INTROS = {
-    "Spelträdet söks igenom med minimax.": [
-        "Utgå från slutlägena. Vilka värden förs upp genom trädet när båda spelarna använder minimax?",
-        "Analysera spelarnas val med minimax. Läs poängen i löven ur MAX:s perspektiv.",
-        "Börja i den nedersta förgreningen och arbeta mot roten med minimax.",
-    ],
-    "Spelträdet söks igenom med alfa–beta-beskärning (vänster gren först).": [
-        "Följ alfa–beta från vänster till höger. Håll reda på vilka slutlägen sökningen faktiskt behöver läsa.",
-        "Undersök den vänstra grenen först. Fortsätt genom trädet med alfa–beta-beskärning.",
-        "Gå igenom dragen från vänster till höger med alfa–beta. Använd gränserna från de drag som redan har prövats.",
-    ],
+    # Spelträdens varianter är borttagna 2026-12-01: uppgiften har en kort mening om sökmetoden
+    # (tools/ai-speltrad-kortare-2026-12-01.py), och nivåskriptet ska inte byta ut den igen.
     "Labyrinten söks igenom med BFS (ordning ↑ → ↓ ←).": [
         "Följ kön från den gröna startrutan. BFS prövar grannarna i ordningen ↑ → ↓ ←.",
         "Utgå från start och spåra BFS genom gångarna. Pröva upp, höger, ned och vänster i den ordningen.",

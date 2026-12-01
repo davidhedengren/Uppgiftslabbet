@@ -5,9 +5,11 @@
 //   utom påståendelistor och 1.15 c och 1.30 c, där en öppen fråga kan ha flera rätta svar;
 // - labyrinternas grannordning står i delkortens kgInstruktion och i en rad först i huvudfacit.
 const PAPPERSFLERVAL = new Set(['1.08a', '1.11c', '1.18c', '1.15c', '1.30c']);
-const kgFlerval = (id, et) => /^1\./.test(id) && !PAPPERSFLERVAL.has(id + et);
+// Spelträden (kap 3) har samma regel sedan 2026-12-01 (ai-speltrad-kortare-2026-12-01.cjs).
+const K3 = require('./ai-speltrad-kortare-2026-12-01.cjs');
+const kgFlerval = (id, et) => (/^1\./.test(id) && !PAPPERSFLERVAL.has(id + et)) || K3.kgFlerval(id, et);
 const KG_ORDNING = 'Grannarna prövas i ordningen ↑ → ↓ ←.';
 // Delkortsfrågor som är omskrivna bara på papperet (öppen fråga i stället för flerval)
 const PAPPERSFRAGA = new Set(['1.58b', '1.60a', '1.60b', '1.97a', '1.97b', '1.98c', '1.99c', '1.104c', '1.105c',
-  '1.68c', '1.14b', '1.08a', '1.11c', '1.18c', '1.108c']);
+  '1.68c', '1.14b', '1.08a', '1.11c', '1.18c', '1.108c', ...K3.PAPPERSFRAGA]);
 module.exports = { PAPPERSFLERVAL, kgFlerval, KG_ORDNING, PAPPERSFRAGA };

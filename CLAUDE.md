@@ -205,6 +205,10 @@ Kort text i kapitel 1 (användarbeslut 2026-12-01, `agent/AI_KAP1_KORTARE_2026-1
 köer, stackar och uttagsordning bara där frågan kräver det. Labyrinternas grannordning står i delkortens
 `kgInstruktion` och i en rad först i huvudfacit, inte i uppgiften. Uppgiftslabbet har öppna frågor; flervalen finns
 bara i Kunskapsgymmets delkort. Inget ”Att fundera på” i uppgiften (jämförelsen står i facit).
+Samma korta text gäller spelträden i kap 3 (läraren kallar dem ”kapitel 2”; 2026-12-01,
+`agent/AI_SPELTRAD_KORTARE_2026-12-01.md`): en mening om sökmetoden (”Spelträdet söks igenom med minimax.” eller
+”… med alfa–beta-beskärning (vänster gren först).”), sammanhanget med MAX, MIN och talens betydelse, och öppna frågor
+på papper med ”Motivera.” på ja/nej-frågor. `ai_bankredigering.INTROS` har inte längre varianter för spelträd.
 Labyrinterna i kapitel 1 är gångar med några avstickare, utan öppna 2 × 2-block av vita rutor (användarbeslut
 2026-12-01, `agent/AI_GANGAR_2026-12-01.md`); bara 1.105 och 1.106 är öppna rutnät med flit. Nya kartor läggs i
 `tools/ai-labyrintval.json`, och `tools/ai-gangar-2026-12-01.test.js` stoppar öppna block. Jämförelser mellan
