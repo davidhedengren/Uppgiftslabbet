@@ -3,6 +3,7 @@
 // (12 alfa–beta-träd i tre svårighetsgrader, 4 minimaxträd och 8 övriga). Svaren kontrolleras
 // med egna simuleringar, oberoende av Python-koden i byggskripten.
 const {test}=require('node:test'),a=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+const K1=require('./ai-kap1-kortare-2026-12-01.cjs'); // kortare kapitel 1 (2026-12-01)
 const c={window:{}};vm.runInNewContext(fs.readFileSync('uppgifterai.js','utf8'),c);
 const bank=c.window.BANKAI,q=id=>bank.find(u=>u.id===id),has=(id,s)=>a.ok(q(id).s.includes(s),id+': '+s);
 const AB={'3.15':[[[3,7],[2,9]],true,3,'L4'],'3.16':[[[6,8],[7,9],[4,5]],true,7,'L6'],'3.17':[[[4,6],[7,2,9]],false,6,'L4,L5'],
@@ -47,7 +48,7 @@ test('24 nya uppgifter med fullständiga delar och unika texter',()=>{
  for(const id of NYA){const u=q(id);a.ok(u,id);a.equal(u.spel,true);a.equal(u['självrättning'],true);a.equal(u['miniräknare'],true);a.equal(u.geogebra,false);a.match(u.s,/facit-steglista/);
   a.doesNotMatch(JSON.stringify(u),/UCS|Dijkstra/);
   for(const d of u.spelDelar){a.ok(d.fraga&&d.ledtrad&&d.s);a.match(d.s,/facit-rubrik/);a.match(d.s,/facit-svar/);
-   for(const x of d.alternativ||[]){a.ok(x.kommentar.length>15,id);a.ok(u.t.includes('</strong> '+x.txt+'</p>'),id);}}}
+   for(const x of d.alternativ||[]){a.ok(x.kommentar.length>15,id);a.ok((K1.kgFlerval(id,d.etikett)||u.t.includes('</strong> '+x.txt+'</p>')),id);}}}
  // Svårighetsgraden står i det ursprungliga delmomentet (familjTidigare sedan omgrupperingen 2026-11-11).
  const f0=u=>u.familjTidigare||u.familj,fam={};for(const id of Object.keys(AB))fam[f0(q(id))]=(fam[f0(q(id))]||0)+1;
  a.deepEqual(Object.values(fam),[4,4,4]);

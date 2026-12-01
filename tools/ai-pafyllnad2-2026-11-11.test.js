@@ -2,6 +2,7 @@
 // AI-banken 2026-11-11, fjärde omgången: 20 nya uppgifter (två per område) utan UCS.
 // Svaren kontrolleras med egna simuleringar, oberoende av byggskriptens Python-kod.
 const {test}=require('node:test'),a=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+const K1=require('./ai-kap1-kortare-2026-12-01.cjs'); // kortare kapitel 1 (2026-12-01)
 const c={window:{}};vm.runInNewContext(fs.readFileSync('uppgifterai.js','utf8'),c);
 // Efterbearbetningen 2026-11-12 skriver ensamma namn som ”Noden B”/”Rutan P” (och 1.22a ”Efter uttaget av A”).
 // Testerna nedan räknar fram bokstäverna, så prefixet tas bort här. Själva prefixen kontrolleras i
@@ -34,7 +35,7 @@ test('20 nya uppgifter, två per område, med fullständiga delar',()=>{
  for(const id of NYA){const u=q(id);a.ok(u,id);omr[u.omrTidigare||u.omr]=(omr[u.omrTidigare||u.omr]||0)+1;a.equal(u.spel,true);a.equal(u['självrättning'],true);a.equal(u['miniräknare'],true);a.equal(u.geogebra,false);a.match(u.s,/facit-steglista/);
   a.doesNotMatch(JSON.stringify(u),/UCS|Dijkstra/);a.equal(u.traningsniva,Math.max(...u.spelDelar.map(d=>d.traningsniva)));
   for(const d of u.spelDelar){a.ok(d.fraga&&d.ledtrad&&d.s);a.match(d.s,/facit-rubrik/);a.match(d.s,/facit-svar/);a.equal(d.visaAlternativ,d.alternativ.length>0);
-   if(d.alternativ.length){a.equal(d.alternativ.filter(x=>x.ratt).length>1,/Välj alla som stämmer/.test(d.fraga),id);a.equal(new Set(d.alternativ.map(x=>x.txt)).size,d.alternativ.length);for(const x of d.alternativ){a.ok(x.kommentar.length>15,id);a.ok(u.t.includes('</strong> '+x.txt+'</p>'),id);}}}}
+   if(d.alternativ.length){a.equal(d.alternativ.filter(x=>x.ratt).length>1,/Välj alla som stämmer/.test(d.fraga),id);a.equal(new Set(d.alternativ.map(x=>x.txt)).size,d.alternativ.length);for(const x of d.alternativ){a.ok(x.kommentar.length>15,id);a.ok((K1.kgFlerval(id,d.etikett)||u.t.includes('</strong> '+x.txt+'</p>')),id);}}}}
  a.equal(JSON.stringify(omr),JSON.stringify({ko_stack:2,ko_sokning:2,bfs:2,dfs:2,prioritetsko:2,astar_varden:2,astar_sokning:2,viktade_vagar:2,minimax:2,alfa_beta:2}));
 });
 test('köer, stackar och prioritetsköer',()=>{

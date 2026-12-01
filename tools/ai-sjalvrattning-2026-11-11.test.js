@@ -3,6 +3,7 @@
 // (tools/bygg-ai-sjalvrattning-2026-11-11.py). Uppgiftslabbet visar bara t och s, som inte
 // får innehålla något som är anpassat för automaträttning.
 const {test}=require('node:test'),a=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+const K1=require('./ai-kap1-kortare-2026-12-01.cjs'); // kortare kapitel 1 (2026-12-01)
 const c={window:{}};vm.runInNewContext(fs.readFileSync('uppgifterai.js','utf8'),c);
 // Efterbearbetningen 2026-11-12 skriver ensamma namn som ”Noden B”/”Rutan P” (och 1.22a ”Efter uttaget av A”).
 // Testerna nedan räknar fram bokstäverna, så prefixet tas bort här. Själva prefixen kontrolleras i
@@ -49,7 +50,7 @@ test('Uppgiftslabbets text och facit är orörda: inga svarsinstruktioner eller 
   a.doesNotMatch(u.t,instr,id);a.doesNotMatch(u.s,instr,id);a.doesNotMatch(u.spelIntro,instr,id);
   for(const d of u.spelDelar){
    const fraga=d.fraga.replace(' (h(n) är Manhattanavståndet till målet)','').replace(/ \([^)]*\)(?=<\/p>)/,'').replace(KG_FLERVAL.includes(id+d.etikett)?' Välj ett alternativ.':'\u0000','');
-   a.ok(strip(u.t).includes(strip(fraga).replace(/ Fyll i[\s\S]*$/,'').slice(0,40)),id+d.etikett);
+   a.ok(K1.PAPPERSFRAGA.has(id+d.etikett)||strip(u.t).includes(strip(fraga).replace(/ Fyll i[\s\S]*$/,'').slice(0,40)),id+d.etikett);
   }}
  for(const k of KG_FLERVAL){const d=del(k),u=q(k.slice(0,-1));
   a.equal(d.svarstyp,'alternativ');for(const x of d.alternativ)a.ok(!u.t.includes(x.txt),k+': alternativen visas inte i Uppgiftslabbet');}

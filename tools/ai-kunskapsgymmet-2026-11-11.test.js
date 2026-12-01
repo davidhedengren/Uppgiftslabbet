@@ -3,6 +3,7 @@
 // AI-banken 2026-11-11, sjätte omgången: 30 självrättande uppgifter i Kunskapsgymmets format.
 // Testet kontrollerar formatet och räknar om varje svar med egna simuleringar.
 const {test}=require('node:test'),a=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+const K1=require('./ai-kap1-kortare-2026-12-01.cjs'); // kortare kapitel 1 (2026-12-01)
 const c={window:{}};vm.runInNewContext(fs.readFileSync('uppgifterai.js','utf8'),c);
 // Efterbearbetningen 2026-11-12 skriver ensamma namn som ”Noden B”/”Rutan P” (och 1.22a ”Efter uttaget av A”).
 // Testerna nedan räknar fram bokstäverna, så prefixet tas bort här. Själva prefixen kontrolleras i
@@ -39,7 +40,7 @@ test('Kunskapsgymmets format: självrättande delar med entydiga svar',()=>{
   u.spelDelar.forEach((d,i)=>{a.equal(d.spel,true);a.equal(d['självrättning'],true);a.equal(u.rättSvar[i],d.rättSvar,id);a.ok(Number.isInteger(d.traningsniva));a.match(d.s,/facit-svar/);a.ok(d.ledtrad.length>20);
    if(d.svarstyp==='numeriskt'){a.ok(Number.isInteger(d.rättSvar),id);a.equal(d.tolerans,0);a.equal(d.svarFormat,'numeriskt');a.equal(d.alternativ.length,0);a.ok(d.s.includes('<strong>Svar:</strong> '+String(d.rättSvar).replace('-','−')+'.'),id);}
    else{a.equal(d.svarstyp,'alternativ',id);const r=d.alternativ.filter(x=>x.ratt);a.equal(r.length,1,id);a.equal(d.rättSvar,r[0].txt);a.equal(d.visaAlternativ,true);a.doesNotMatch(d.fraga,/Välj ett alternativ/);
-    a.equal(new Set(d.alternativ.map(x=>x.txt)).size,d.alternativ.length,id);for(const x of d.alternativ){a.ok(x.kommentar.length>12,id+x.txt);a.ok(u.t.includes('</strong> '+x.txt+'</p>'),id);}}});}
+    a.equal(new Set(d.alternativ.map(x=>x.txt)).size,d.alternativ.length,id);for(const x of d.alternativ){a.ok(x.kommentar.length>12,id+x.txt);a.ok((K1.kgFlerval(id,d.etikett)||u.t.includes('</strong> '+x.txt+'</p>')),id);}}});}
  // Områdena räknas som när omgången byggdes; omgrupperingen 2026-11-11 sparar dem i omrTidigare.
  const o0=u=>u.omrTidigare||u.omr,omr={};for(const id of NYA)omr[o0(q(id))]=(omr[o0(q(id))]||0)+1;a.ok(Object.values(omr).every(n=>n===3));a.equal(Object.keys(omr).length,10);
 });

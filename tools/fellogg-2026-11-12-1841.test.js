@@ -59,7 +59,9 @@ test('AI 1.14 b och grannordning: frågan säger vad som ska skrivas', () => {
   assert.match(b.fraga + ' ' + (b.kgInstruktion || ''), /Skriv noderna i ordning, åtskilda med kommatecken/); // i kgInstruktion sedan 2026-11-23
   assert.equal(b.rättSvar, 'B, C, D, E, F');
   for (const id of ['1.60', '1.18', '1.99']) {
+    // Förklaringen står kvar i kortare form efter kortningen av kapitel 1 (2026-12-01)
     for (const f of ['t', 'spelIntro']) assert.match(q(ai, id)[f], /Grannordningen är den ordning som grannarna till en ruta prövas i\./, id);
+    if (id === '1.60') for (const f of ['t', 'spelIntro']) assert.match(q(ai, id)[f], /↑ → ↓ ← betyder upp, höger, ned, vänster/, id);
   }
 });
 

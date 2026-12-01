@@ -201,6 +201,10 @@ Notation i A* och girig bäst först (användarbeslut 2026-11-24): skriv f(n), g
 och h, i text, facit, ledtrådar, alternativ, tabellrubriker och svarsetiketter. För en bestämd nod skrivs
 nodens namn: f(P), g(C1). Figurernas nodetiketter ”h = 2” står kvar. De äldre byggskripten (`bygg-ai-*.py`)
 skriver den gamla notationen; kör `tools/sprak/ai_fgh_n.py` efter en ombyggnad.
+Kort text i kapitel 1 (användarbeslut 2026-12-01, `agent/AI_KAP1_KORTARE_2026-12-01.md`): förebild 1.92. Beskriv
+köer, stackar och uttagsordning bara där frågan kräver det. Labyrinternas grannordning står i delkortens
+`kgInstruktion` och i en rad först i huvudfacit, inte i uppgiften. Uppgiftslabbet har öppna frågor; flervalen finns
+bara i Kunskapsgymmets delkort. Inget ”Att fundera på” i uppgiften (jämförelsen står i facit).
 Kapitel 4 Maskininlärning (2026-11-12, `agent/AI_MASKININLARNING_2026-11-12.md`) har fem kort:
 grunder, klassificeringsmatris, regression och gradientnedstigning, kNN och k-means, och en enkel
 fördjupning om neurala nätverk (viktad summa, bias, stegfunktion och ReLU). Uppgifterna ska vara

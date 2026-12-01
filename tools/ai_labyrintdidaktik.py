@@ -349,7 +349,9 @@ def tillampning(u):
         fokus += " Girig bäst först sorterar efter h och därefter rutnamn. A* sorterar efter f, sedan h och sist rutnamn."
     prompt = '<p class="labyrintfokus">Att fundera på. ' + fokus + "</p>"
     gammal = re.sub(r'<p class="labyrintfokus">.*?</p>', "", intro)
-    nytt = gammal + prompt
+    # Kapitel 1 ska ha så lite text som möjligt (användarbeslut 2026-12-01, ai-kap1-kortare-2026-12-01.py):
+    # frågan står bara i facit (”Pröva på kartan”), inte i uppgiften.
+    nytt = gammal if u["kap"] == 1 else gammal + prompt
     assert intro in u["t"], u["id"]
     u["t"] = u["t"].replace(intro, nytt, 1)
     u["spelIntro"] = nytt

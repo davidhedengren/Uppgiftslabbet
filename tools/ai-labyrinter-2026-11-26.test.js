@@ -179,7 +179,9 @@ test('tillämpningen finns i båda uppgiftsvyerna och kan följas upp i facit', 
  const kartor = bank.filter(u => u.spelIntro.includes('Labyrint med'));
  for (const u of kartor) {
   const fokus = u.spelIntro.match(/<p class="labyrintfokus">([^<]+)<\/p>/);
-  a.ok(fokus && u.t.includes(fokus[0]), u.id);
+  // Kapitel 1 har ingen ”Att fundera på” i uppgiften sedan 2026-12-01 (ai-kap1-kortare); jämförelsen står i facit.
+  if (u.kap === 1) a.ok(!fokus && !u.t.includes('labyrintfokus'), u.id);
+  else a.ok(fokus && u.t.includes(fokus[0]), u.id);
   a.match(u.s, /<p class="labyrintforklaring">/, u.id);
   for (const d of u.spelDelar) a.match(d.s, /<details class="labyrintforklaring">/, u.id+d.etikett);
  }
