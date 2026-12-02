@@ -16,6 +16,10 @@ självrättade kort inte bedömer den. En uppgift med flera förmågor räknas f
 huvuduppgiftens förmågor. Färg (bra/mellan/svag: 75 % och 55 %) visas först vid minst 5 svar. Fysik och AI har
 ogranskade taggar och visas inte.
 
+- **Gruppens flik ”Förmågor per elev”** (tillagd samma dag på användarens ”Ja, gör det”): välj en matematikkurs och se
+  hela gruppens andel rätt per förmåga och en tabell elev × förmåga, räknat på varje elevs senaste svar i kursen
+  (upp till 300), alltså all träning och inte bara pass. Klick på ett namn öppnar elevsidan.
+
 ## Teknik
 
 - Klienten räknar förmågorna i passet lokalt (`provLokal(...).formaga`) och skickar dem med
@@ -27,4 +31,7 @@ ogranskade taggar och visas inte.
   förut (404 från databasen ignoreras).
 - SQL-filen är provkörd två gånger mot PostgreSQL 16 med en minimal stomme: filtrering av skräp, tak, behörighet
   och sammanställning per grupp och elev.
+- `sql/2026-12-02-formagor-grupp.sql` lägger till `kg_lar_grupp_svar(p_grupp, p_kurs)` (alla gruppmedlemmars senaste
+  svar i kursen; samma behörighet som `kg_lar_grupp_omraden`). Saknas funktionen säger fliken vilken fil som ska köras.
+  Provkörd två gånger mot PostgreSQL 16.
 - Test: `tools/formagor-statistik-2026-12-02.browser.cjs` (Kunskapsgymmet).
