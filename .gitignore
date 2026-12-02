@@ -1,3 +1,6 @@
 # Reproducerbara SVG-validatorrapporter
 SVG_GRANSKNING.html
 SVG_GRANSKNING.json
+
+# Pythons cache från hjälpskripten
+__pycache__/
