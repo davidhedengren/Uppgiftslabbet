@@ -208,7 +208,8 @@ skriver den gamla notationen; kör `tools/sprak/ai_fgh_n.py` efter en ombyggnad.
 Kort text i kapitel 1 (användarbeslut 2026-12-01, `agent/AI_KAP1_KORTARE_2026-12-01.md`): förebild 1.92. Beskriv
 köer, stackar och uttagsordning bara där frågan kräver det. Labyrinternas grannordning står i delkortens
 `kgInstruktion` och i en rad först i huvudfacit, inte i uppgiften. Uppgiftslabbet har öppna frågor; flervalen finns
-bara i Kunskapsgymmets delkort. Inget ”Att fundera på” i uppgiften (jämförelsen står i facit).
+bara i Kunskapsgymmets delkort. Inget ”Att fundera på” i uppgiften och inget ”Pröva på kartan” i facit (borttaget 2026-12-02). Jämförelsen
+mellan algoritmer visas som bild eller en kort rad sist i facit.
 Samma korta text gäller spelträden i kap 3 (läraren kallar dem ”kapitel 2”; 2026-12-01,
 `agent/AI_SPELTRAD_KORTARE_2026-12-01.md`): en mening om sökmetoden (”Spelträdet söks igenom med minimax.” eller
 ”… med alfa–beta-beskärning (vänster gren först).”), sammanhanget med MAX, MIN och talens betydelse, och öppna frågor

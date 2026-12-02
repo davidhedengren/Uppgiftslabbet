@@ -21,7 +21,7 @@ Texten följer beslutet om korta uppgifter (agent/AI_KAP1_KORTARE_2026-12-01.md)
 delkortens kgInstruktion och i en rad först i huvudfacit, och flervalen finns bara i Kunskapsgymmets
 delkort (utom 1.15 c och 1.18 c, som har kvar sina alternativ på papper).
 
-Kör därefter bygg-ai-nivaer-2026-11-11.py, som lägger in ”Pröva på kartan” och jämförelsebilden i facit
+Kör därefter bygg-ai-nivaer-2026-11-11.py, som lägger in jämförelsebilden i facit
 (ai_labyrintdidaktik.tillampning). Torrkörning utan --skriv. Idempotent.
 Test: tools/ai-gangar-2026-12-01.test.js.
 """

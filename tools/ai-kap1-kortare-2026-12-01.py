@@ -8,7 +8,7 @@ Flerval passar bäst i Kunskapsgymmet; i Uppgiftslabbet får det gärna vara öp
 
 Vad skriptet gör (bara kap 1):
 1. Tar bort stycket ”Att fundera på …” (labyrintfokus) ur t och spelIntro. Svaret på jämförelsen står kvar i
-   facit (”Pröva på kartan”). ai_labyrintdidaktik.tillampning lägger inte längre in stycket i kapitel 1.
+   facit (jämförelsebild eller jämförelserad). ai_labyrintdidaktik.tillampning lägger inte längre in stycket.
 2. Labyrinter: grannordningen ↑ → ↓ ← tas bort ur uppgiftstexten. Kunskapsgymmet får den först i varje delkorts
    kgInstruktion, och Uppgiftslabbets facit inleds med en rad om att ordningen beror på hur algoritmen är
    programmerad. Undantag där ordningen är själva frågan: 1.16, 1.18, 1.99 (och 1.105, där ordningen inte påverkar).

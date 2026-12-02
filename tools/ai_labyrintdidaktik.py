@@ -65,197 +65,6 @@ def vagval(p, q):
     return None
 
 
-def sokbredd(rows, id_):
-    start, goal = A.parse(rows)
-    b, d = A.bfs(rows), A.dfs(rows)
-    nb, nd = len(b["order"]), len(d["order"])
-    lb, ld = len(b["path"]) - 1, len(d["path"]) - 1
-    if id_ in ("1.105", "1.106"):
-        avstand = A.dist_all(rows, start)
-        lager = [sum(v == n for v in avstand.values()) for n in range(lb + 1)]
-        return (
-            "Rita en ring runt alla rutor på samma avstånd från start. Hur ändras ringarnas storlek på andra sidan mitten?",
-            f"Från {A.cname(start)} till {A.cname(goal)} innehåller avståndslagren {', '.join(map(str, lager))} rutor. "
-            "Fram till mitten växer nästa lager. Efter mitten begränsar rutnätets kanter hur många nya rutor kön kan få.",
-        )
-    if id_ in ("1.18", "1.99"):
-        omvand = A.dfs(rows, order=A.STD[::-1])
-        forgrening = vagval(d["path"], omvand["path"])
-        extra = (
-            f" Vägarna delar sig vid {forgrening[0]} och fortsätter till {forgrening[1]} respektive {forgrening[2]}."
-            if forgrening
-            else ""
-        )
-        return (
-            "Pröva att vända DFS grannordning från ↑ → ↓ ← till ← ↓ → ↑. Påverkas besöksordningen, vägen eller båda?",
-            f"Med ↑ → ↓ ← besöker DFS {nd} rutor och hittar en väg på {ld} steg. Med ← ↓ → ↑ blir det {len(omvand['order'])} besök och {len(omvand['path']) - 1} steg.{extra}",
-        )
-    forgrening = vagval(b["path"], d["path"])
-    for i, (x, y) in enumerate(zip(b["order"], d["order"]), 1):
-        if x != y:
-            bryt = f"Vid besök {i} tar BFS ut {A.cname(x)} ur kön medan DFS besöker {A.cname(y)}."
-            break
-    else:
-        bryt = "Metoderna följer samma besöksordning tills den första når målet."
-    if forgrening:
-        plats, bval, dval = forgrening
-        fraga = f"Följ vägarna från {plats}. Vilken gren ingår i BFS-vägen och vilken ingår i DFS-vägen?"
-        skillnad = f"BFS-vägen fortsätter genom {bval}, DFS-vägen genom {dval}."
-    elif nd != nb:
-        fraga = "För bok över rutorna fram till mål med BFS och DFS. Vilken metod undersöker färre rutor när båda prövar ↑ → ↓ ←?"
-        skillnad = bryt
-    else:
-        fraga = "Markera rutorna som undersöks och ringa sedan in själva vägen. Hur mycket arbete gör sökningarna utanför vägen?"
-        utanfor = nb - lb - 1
-        skillnad = f"BFS tar ut {utanfor} {'ruta' if utanfor == 1 else 'rutor'} utanför sin slutliga väg. För DFS är antalet {nd - ld - 1}."
-    return (
-        fraga,
-        f"{skillnad} BFS tar ut {nb} rutor och hittar en väg på {lb} steg. DFS besöker {nd} rutor och hittar en väg på {ld} steg. Start och mål ingår i båda antalen.",
-    )
-
-
-def prioriteter(rows, algoritm):
-    start, goal = A.parse(rows)
-    kostnad, oppna = {start: 0}, {start}
-    for n in algoritm(rows)["order"]:
-        yield n, {c: kostnad[c] for c in oppna}
-        oppna.remove(n)
-        for c in A.neigh(rows, n):
-            alt = kostnad[n] + A.cost(rows, c)
-            if c not in kostnad or (algoritm is A.astar and alt < kostnad[c]):
-                oppna.add(c)
-                kostnad[c] = alt
-
-
-def exempel(u, rows, mark):
-    start, goal = A.parse(rows)
-    id_, familj = u["id"], u["familj"]
-    h = lambda c: A.manhattan(c, goal)
-    if familj in ("BFS i labyrinter", "DFS i labyrinter") and id_ != "1.104":
-        return sokbredd(rows, id_)
-    if id_ in kartval() and 173 <= int(id_.split(".")[1]) <= 188:
-        kandidater = set(mark.values())
-        tidigare = None
-        for n, oppna in prioriteter(rows, A.greedy):
-            if set(oppna) == kandidater:
-                namn = {c: b for b, c in mark.items()}
-                vinnare = min(oppna, key=lambda c: (oppna[c] + h(c), h(c), A.cname(c)))
-                if len(oppna) == 2:
-                    return (
-                        f"Följ girig bäst först tills {A.cname(tidigare)} har tagits ut och dess grannar har lagts in. Vad händer om du byter från girig bäst först till A* just där?",
-                        f"Med den givna listan väljer girig bäst först {namn[n]} ({A.cname(n)}) med h({namn[n]}) = {h(n)}. A* väljer {namn[vinnare]} ({A.cname(vinnare)}) med f({namn[vinnare]}) = {oppna[vinnare]} + {h(vinnare)} = {oppna[vinnare] + h(vinnare)}. Den andra kandidatens f-värde är {oppna[n] + h(n)}.",
-                    )
-                return (
-                    f"Spåra girig bäst först tills grannarna till {A.cname(tidigare)} har lagts in. Hur rangordnas de tre kandidater som då ligger öppna?",
-                    "I ordning efter h-värde ligger "
-                    + ", ".join(
-                        f"{namn[c]} ({A.cname(c)}, h = {h(c)})"
-                        for c in sorted(oppna, key=h)
-                    )
-                    + f". Nästa uttag blir {A.cname(n)}.",
-                )
-            tidigare = n
-        raise ValueError(f"{id_}: kandidaterna förekommer aldrig samtidigt")
-    a, g = A.astar(rows), A.greedy(rows)
-    pa, pg = a["path"], g["path"]
-    ca, cg = A.path_cost(rows, pa), g["cost"]
-    la, lg = len(pa) - 1, len(pg) - 1
-    kostkarta = any(ch.isdigit() for row in rows for ch in row)
-    if ca < cg and (kostkarta or familj != "g, h och f för en ruta"):
-        gren, av, gv = vagval(pa, pg)
-        ordval = (
-            "räkna både steg och kostnad" if kostkarta else "räkna stegen till målet"
-        )
-        return (
-            f"Följ de två vägarna från {gren} och {ordval}. Vilken fortsättning får girig bäst först respektive A*?",
-            f"Vid {gren} går den väg som girig bäst först hittar genom {gv}. Den har {lg} steg och kostar {cg}. A*:s väg går genom {av}, har {la} steg och kostar {ca}.",
-        )
-    if kostkarta:
-        # En lokaliserad kostnad visar vad en enskild terrängruta gör med ett vägval.
-        terrang = [
-            (r, c)
-            for r, row in enumerate(rows)
-            for c, ch in enumerate(row)
-            if ch.isdigit()
-        ]
-        for c in sorted(terrang, key=lambda c: (c not in pg, c)):
-            r, k = c
-            vanliga = rows.copy()
-            vanliga[r] = rows[r][:k] + "." + rows[r][k + 1 :]
-            billig, _ = A.ucs_grid(vanliga)
-            if billig < ca:
-                return (
-                    f"Pröva att göra {A.cname(c)} till en vanlig gångruta. Hur förändras den lägsta möjliga kostnaden till mål?",
-                    f"Det kostar {A.cost(rows, c)} att gå in i {A.cname(c)}. Med kartans terräng är lägsta kostnaden {ca}. När just den rutan kostar 1 blir lägsta kostnaden {billig}.",
-                )
-        vana = A.bfs(rows)["path"]
-        terr = next((c for c in vana[1:] if A.cost(rows, c) > 1), terrang[0])
-        via = A.bfs(rows, start=start, goal=terr)["path"]
-        return (
-            f"Summera priset på färden från start till {A.cname(terr)} längs en väg med så få steg som möjligt. Hur mycket av kostnaden kommer från terrängen?",
-            f"En sådan väg är {' → '.join(map(A.cname, via))}. Den har {len(via) - 1} steg och kostar {A.path_cost(rows, via)}. Att gå in i {A.cname(terr)} kostar {A.cost(rows, terr)}.",
-        )
-    if mark and familj in ("g, h och f för en ruta", "Heuristiken h"):
-        avstand = A.dist_all(rows, goal)
-        ds = A.dist_all(rows, start)
-        namn, c = max(
-            mark.items(),
-            key=lambda x: (
-                avstand[x[1]] - h(x[1]),
-                ds[x[1]] - A.manhattan(start, x[1]),
-            ),
-        )
-        rest = avstand[c]
-        if len(mark) > 1 and familj == "g, h och f för en ruta":
-            kandidater = sorted(mark.items(), key=lambda x: (h(x[1]), x[0]))
-            par = next(
-                (
-                    (i, j)
-                    for i in kandidater
-                    for j in kandidater
-                    if h(i[1]) < h(j[1]) and ds[i[1]] + h(i[1]) >= ds[j[1]] + h(j[1])
-                ),
-                None,
-            )
-            if par:
-                (x, px), (y, py) = par
-                return (
-                    f"Jämför {x} och {y} som tänkbara nästa rutor. Räcker det att välja den som ser ut att ligga närmast målet?",
-                    f"{x} har h({x}) = {h(px)} och f({x}) = {ds[px]} + {h(px)} = {ds[px] + h(px)}. För {y} blir h({y}) = {h(py)} och f({y}) = {ds[py]} + {h(py)} = {ds[py] + h(py)}. "
-                    + (
-                        f"Girig bäst först föredrar {x}. Med dessa vägkostnader ger A* företräde åt {y}."
-                        if ds[px] + h(px) > ds[py] + h(py)
-                        else f"Girig bäst först väljer {x}. A* får lika f-värden och behöver då regeln om lägst h."
-                    ),
-                )
-        if ds[c] > A.manhattan(start, c) and int(id_.split(".")[1]) % 2 == 0:
-            rak = A.manhattan(start, c)
-            return (
-                f"Rita vägen från start till {namn} ({A.cname(c)}). Var på vägen tvingar en vägg dig att lämna den raka rutvägen?",
-                f"Utan väggar skulle {rak} steg räcka. En kortaste gångväg är {' → '.join(map(A.cname, A.bfs(rows, goal=c)['path']))}. Den har {ds[c]} steg, alltså {ds[c] - rak} extra.",
-            )
-        return (
-            f"Stanna vid {namn} ({A.cname(c)}). Uppskatta först hur långt det är kvar och följ sedan en kortaste gångväg till målet.",
-            f"Från {A.cname(c)} ger rad- och kolumnskillnaden h({namn}) = {h(c)}. En kortaste fortsättning är {' → '.join(map(A.cname, A.bfs(rows, start=c, goal=goal)['path']))}, alltså {rest} steg. "
-            + (
-                f"Väggarna gör vägen {rest - h(c)} steg längre än uppskattningen."
-                if rest > h(c)
-                else "Här går det att nå målet utan ett enda steg bort från det, så uppskattningen är exakt."
-            ),
-        )
-    for v, oppna in prioriteter(rows, A.astar):
-        for w in sorted(oppna):
-            if w != v and oppna[v] + h(v) == oppna[w] + h(w) and h(v) < h(w):
-                return (
-                    f"Jämför {A.cname(v)} och {A.cname(w)} när båda ligger öppna. Vilken regel avgör nästa uttag med A*?",
-                    f"Båda har f-värdet {oppna[v] + h(v)}. {A.cname(v)} har h-värdet {h(v)} och {A.cname(w)} har {h(w)}. Regeln om lägst h vid lika f ger uttaget {A.cname(v)}.",
-                )
-    return (
-        "Jämför hur mycket av kartan BFS och A* söker igenom på väg till mål. Markera gärna de rutor som bara BFS tar ut.",
-        f"På den här kartan tar BFS ut {len(A.bfs(rows)['order'])} rutor och A* tar ut {len(a['order'])}. En kortaste väg har {la} steg. I jämförelsen räknas både start och mål.",
-    )
-
-
 def vagbild(rows, jamfor_djup):
     """Två kartor med samma orientering. På sökkartorna syns även besök utanför vägen."""
     start, mal = A.parse(rows)
@@ -333,41 +142,38 @@ def vagbild(rows, jamfor_djup):
 
 
 def tillampning(u):
+    """Jämförelsebild eller jämförelserad i facit. Inga extra frågor: ”Att fundera på” i uppgiften och ”Pröva på kartan” i
+    facit var malltext och är borttagna (användarbeslut 2026-12-01 och 2026-12-02)."""
     intro = u["spelIntro"]
     if "Labyrint med" not in intro:
         return
-    svg = re.search(r"<svg.*?</svg>", intro)[0]
-    rows, mark = las_karta(svg)
-    fraga, svar = exempel(u, rows, mark)
-    # Frågan och svaret står bara i facit (”Pröva på kartan”). Uppgiften ska ha så lite text som möjligt, i alla
-    # labyrinter (användarbeslut 2026-12-01 för BFS och DFS, 2026-12-02 för A*, heuristik och viktade vägar).
-    # Native details fungerar även i fristående HTML. Pappersfacit har svaret utskrivet.
+    rows, _ = las_karta(re.search(r"<svg.*?</svg>", intro)[0])
     nytt = re.sub(r'<p class="labyrintfokus">.*?</p>', "", intro)
     assert intro in u["t"], u["id"]
     u["t"] = u["t"].replace(intro, nytt, 1)
     u["spelIntro"] = nytt
-    inledning = '<p class="labyrintprov"><strong>Pröva på kartan.</strong> '
-    deltext = (
-        inledning
-        + fraga
-        + '</p><details class="labyrintforklaring"><summary>Visa förklaring</summary><p>'
-        + svar
-        + "</p></details>"
-    )
-    papper = inledning + fraga + '</p><p class="labyrintforklaring">' + svar + "</p>"
 
     kost = any(ch.isdigit() for row in rows for ch in row)
-    # Kapitel 1: BFS och DFS sida vid sida. 1.104 har terräng och jämför i stället girig bäst först och A*
+    # BFS och DFS sida vid sida. 1.104 har terräng och jämför i stället girig bäst först och A*
     # (gånglabyrinterna 2026-12-01, bygg-ai-gangar-2026-12-01.py).
-    djup = u["id"] in kartval() and u["id"].startswith("1.") and not kost
-    bild = (
-        vagbild(rows, djup)
-        if djup or (kost and A.greedy(rows)["cost"] > A.ucs_grid(rows)[0])
-        else ""
-    )
+    bfsdfs = u["id"].startswith("1.") and not kost
+    djup = u["id"] in kartval() and bfsdfs
+    block = ""
+    if djup or (kost and A.greedy(rows)["cost"] > A.ucs_grid(rows)[0]):
+        block = vagbild(rows, djup)
+    elif bfsdfs and u["id"] not in ("1.105", "1.106"):  # öppna rutnät, frågorna handlar om R · C och avstånd
+        delar = [
+            f"{namn}: {len(x['order'])} undersökta rutor, {len(x['path']) - 1} steg."
+            for namn, x in (("BFS", A.bfs(rows)), ("DFS", A.dfs(rows)))
+        ]
+        block = '<p class="labyrintjamforelse">' + " ".join(delar) + "</p>"
 
     def placera(html, block):
-        html = re.sub(r'<figure class="labyrintvagar".*?</figure>', "", html)
+        html = re.sub(
+            r'<figure class="labyrintvagar".*?</figure>|<p class="labyrintjamforelse">.*?</p>',
+            "",
+            html,
+        )
         html = re.sub(
             r'<p class="labyrintprov">.*?</p>(?:<details class="labyrintforklaring">.*?</details>|<p class="labyrintforklaring">.*?</p>)',
             "",
@@ -378,11 +184,7 @@ def tillampning(u):
         pos = svar[-1].end()
         return html[:pos] + block + html[pos:]
 
+    # Bara sist: ett tidigare delkorts facit får inte avslöja svaret på en senare fråga.
     for d in u["spelDelar"]:
-        text = (
-            deltext.replace("</details>", bild + "</details>")
-            if d is u["spelDelar"][-1]
-            else deltext
-        )
-        d["s"] = placera(d["s"], text)
-    u["s"] = placera(u["s"], papper + bild)
+        d["s"] = placera(d["s"], block if d is u["spelDelar"][-1] else "")
+    u["s"] = placera(u["s"], block)

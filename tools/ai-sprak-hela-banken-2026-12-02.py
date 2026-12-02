@@ -5,7 +5,7 @@
 2. Malltext: maskininlärningens inledningar och metodförklaringar, A–D på papper i hela 4.*, upprepat ”Motivera.”.
 3. Enhetligt språk: ”Vilket värde får roten?”, ”hittar” i stället för ”returnerar”, ”falskt positivt”, ”8-pusslet”,
    mellanslag kring likhetstecken. Spelträden som då fick samma text har fått egna korta sammanhang.
-”Pröva på kartan” i facit är inte ändrat. Idempotent.
+”Pröva på kartan” i facit togs bort samma dag, i ai_labyrintdidaktik.tillampning. Idempotent.
   python tools/ai-sprak-hela-banken-2026-12-02.py [--skriv]     därefter bygg-ai-nivaer-2026-11-11.py
 """
 import json

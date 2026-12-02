@@ -175,14 +175,18 @@ test('Rapport 27 november: gångar, elevkort och arbetsblad',()=>{
  a.doesNotMatch(q('1.98').t+q('1.98').spelIntro,/Varje gång läggs en nods barn/);
 });
 
-test('tillämpningen finns i båda uppgiftsvyerna och kan följas upp i facit', () => {
+test('ingen malltext i labyrintuppgifter eller facit, jämförelsen bara sist', () => {
  const kartor = bank.filter(u => u.spelIntro.includes('Labyrint med'));
  for (const u of kartor) {
   const fokus = u.spelIntro.match(/<p class="labyrintfokus">([^<]+)<\/p>/);
   // Kapitel 1 har ingen ”Att fundera på” i uppgiften sedan 2026-12-01 (ai-kap1-kortare); jämförelsen står i facit.
   a.ok(!fokus && !u.t.includes('labyrintfokus'), u.id); // alla labyrinter sedan 2026-12-02
-  a.match(u.s, /<p class="labyrintforklaring">/, u.id);
-  for (const d of u.spelDelar) a.match(d.s, /<details class="labyrintforklaring">/, u.id+d.etikett);
+  // ”Pröva på kartan” är borttaget sedan 2026-12-02. Jämförelsebilden eller jämförelseraden står bara sist i facit,
+  // så att ett tidigare delkorts facit inte avslöjar en senare fråga.
+  a.doesNotMatch(u.s + u.spelDelar.map(d => d.s).join(''), /labyrintprov|labyrintforklaring|Pröva på kartan/, u.id);
+  const jämförelse = /labyrintvagar|labyrintjamforelse/;
+  a.equal(jämförelse.test(u.s), jämförelse.test(u.spelDelar.at(-1).s), u.id);
+  for (const d of u.spelDelar.slice(0, -1)) a.doesNotMatch(d.s, jämförelse, u.id+d.etikett);
  }
 });
 

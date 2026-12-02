@@ -2,7 +2,7 @@
 // AI-banken 2026-12-01 (tools/bygg-ai-gangar-2026-12-01.py): labyrinterna i kapitel 1 är gångar med några
 // avstickare, utan öppna 2 × 2-block av vita rutor (1.105 och 1.106 är öppna rutnät med flit). 30 labyrinter är
 // omritade, och tio uppgifter har fått en jämförelse mellan BFS och DFS i samma labyrint. Alla svar räknas om här
-// ur figuren som eleven ser, oberoende av byggskriptet: rättSvar, alternativ, facit och ”Pröva på kartan”.
+// ur figuren som eleven ser, oberoende av byggskriptet: rättSvar, alternativ, facit och jämförelsebild.
 const {test}=require('node:test'),a=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
 const c={window:{}};vm.runInNewContext(fs.readFileSync('uppgifterai.js','utf8'),c);
 const bank=c.window.BANKAI,q=id=>bank.find(u=>u.id===id);
@@ -151,13 +151,9 @@ test('facit: delkortens svar står i huvudfacit, och flervalen finns bara i Kuns
  d.alternativ.forEach((x,i)=>a.ok(u.t.includes(`<p class="ul-alt"><strong>${String.fromCharCode(65+i)}.</strong> ${x.txt}</p>`),'1.18 '+x.txt));
 });
 
-test('”Pröva på kartan” och jämförelsebilden i facit stämmer med kartan',()=>{
+test('jämförelsebilden i facit stämmer med kartan',()=>{
  for(const id of OMRITADE){const u=q(id),Lb=labyrint(u),B=bfs(Lb),D=dfs(Lb),viktad=/[345]/.test(Lb.rows.join(''));
-  const förkl=u.s.match(/<p class="labyrintforklaring">(.*?)<\/p>/);a.ok(förkl,id);
-  if(!viktad&&!['1.18','1.99'].includes(id)){a.ok(förkl[1].includes(`BFS tar ut ${B.ut.length} rutor och hittar en väg på ${B.väg.length-1} steg`),id);
-   a.ok(förkl[1].includes(`DFS besöker ${D.ut.length} rutor och hittar en väg på ${D.väg.length-1} steg`),id);}
-  a.doesNotMatch(förkl[1],/\b1 rutor\b/,id);
-  for(const d of u.spelDelar)a.match(d.s,/<details class="labyrintforklaring">/,id+d.etikett);
+  a.doesNotMatch(u.s+u.spelDelar.map(d=>d.s).join(''),/labyrintprov|labyrintforklaring|Pröva på kartan/,id); // borttaget 2026-12-02
   const bild=u.s.match(/<figure class="labyrintvagar".*?<\/figure>/);a.ok(bild,id+' jämförelsebild');
   const titlar=[...bild[0].matchAll(/<title>([^<]+)<\/title>/g)].map(m=>m[1]);
   if(viktad)a.deepEqual(titlar.map(t=>t.split(' · ')[0]),['Girig bäst först','A*'],id);

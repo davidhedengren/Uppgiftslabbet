@@ -9,7 +9,7 @@ const labyrint=u=>u.spelIntro.includes('Labyrint med');
 
 test('ingen ”Att fundera på” i uppgiften, men jämförelsen finns kvar i facit',()=>{
  for(const u of kap1){a.doesNotMatch(u.t+u.spelIntro,/labyrintfokus|Att fundera på/,u.id);a.ok(u.t.includes(u.spelIntro),u.id);}
- for(const u of kap1.filter(labyrint))if(u.s.includes('labyrintprov'))a.match(u.s,/Pröva på kartan/,u.id);
+ for(const u of kap1.filter(labyrint))if(!['1.105','1.106'].includes(u.id))a.match(u.s,/labyrintvagar|labyrintjamforelse/,u.id);
 });
 
 test('grannordningen står i Kunskapsgymmets instruktion och i facit, inte i labyrintuppgiften',()=>{

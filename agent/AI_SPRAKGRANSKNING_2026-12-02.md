@@ -19,5 +19,11 @@ Test: `tools/ai-sprak-hela-banken-2026-12-02.test.js`. 235 uppgifter ändrade.
   sammanhang. ”Hittar” i stället för ”returnerar”, ”falskt positivt”, ”8-pusslet”, ”Anta”, mellanslag kring likhetstecken.
 - **”Motivera.”** står en gång per uppgift i 0.*, och sökmetoderna räknas upp en gång i 0.57–0.60.
 - Papperstexten i maskininlärningen: i snitt 541 → 343 tecken per uppgift.
-- Inte ändrat: ”Pröva på kartan” i facit (egen fråga till användaren). Det enda ändrade svaret är ordformen i 4.30 a,
-  ”Falskt negativt (FN)”.
+- Det enda ändrade svaret är ordformen i 4.30 a, ”Falskt negativt (FN)”.
+
+## ”Pröva på kartan” borttaget (användarbeslut samma dag)
+
+Stycket ställde och besvarade en extra fråga sist i facit till 187 labyrintuppgifter och på varje delkort. Det är borttaget, och
+`ai_labyrintdidaktik.tillampning` skapar det inte längre. De 60 jämförelsebilderna (BFS/DFS eller girig bäst först/A*) är
+oförändrade. De elva BFS- och DFS-labyrinter som saknar bild har i stället raden ”BFS: 11 undersökta rutor, 8 steg. DFS: …”.
+Bild och rad står bara sist i huvudfacit och på sista delkortet, så att de inte avslöjar en senare delfråga.
