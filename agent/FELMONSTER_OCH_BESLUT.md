@@ -3980,3 +3980,7 @@ Kraftpilen mg börjar i lådans tyngdpunkt, beräknad ur lådans rotation (felra
 ### Matematik · förmågor, tredje omgången: modellering och problemlösning på E (2026-12-02)
 
 Modellering kräver att eleven själv formulerar, väljer, tolkar eller värderar ett samband i en verklig situation. Given formel eller modell, rak amortering, ränta, recept, enhetsbyten och trigonometri i vardagsfigurer är procedur. Problemlösning på E kräver en enkel egen idé, inte bara en standardmetod. Beslut per uppgift: `tools/fixtures/matematik-formagor-2026-12-02.json`. [Logg](MATEMATIK_FORMAGOR_2026-12-02.md), skydd `tools/matematik-formagor-2026-12-02.test.js`. Ma1, Ma2 och Ma3c klara; Ma4 och Ma5 i tur och ordning. Ma3c: derivata och integral i given modell är procedur, egen funktion för ett verkligt föremål är modellering. Ma2: normalfördelning och given modell är procedur, geometriska textproblem på C/A får problemlösning.
+
+### Kunskapsgymmet · förmågor i lärarens statistik (2026-12-02)
+
+Träningspassets sammanställning och elevsidan i lärarvyn visar andel rätt per förmåga i matematik, för gruppen och per elev. Kommunikation räknas inte; fysik och AI visas inte. Kräver att `sql/2026-12-02-formagor-statistik.sql` körs i Supabase. [Logg](KG_FORMAGOR_STATISTIK_2026-12-02.md).
