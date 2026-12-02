@@ -3972,3 +3972,7 @@ Fy2 rättar med tolerans. Ett avrundat `rättSvar` (1,2 med toleransen 0,018) un
 ### Alla banker · inget ”schematisk” i figurer (2026-12-02)
 
 Figurer har ingen notis om att de är schematiska (”Schematisk figur”, ”Schematisk bild” …), inte heller i verktygstips (`<title>`), skärmläsartext (`aria-label`) eller facit (felrapport Ma3c 1.939). Behövs en skalupplysning skrivs vad som gäller, till exempel ”Ej skalenlig” bara när eleven annars skulle mäta, eller ”Sett ovanifrån”. [Logg](FELRAPPORTER_2026-12-02_0829.md), skydd `tools/schematisk-bort-2026-12-02.test.js`.
+
+### Fy1 · tyngdkraften i tyngdpunkten i roterade lådor (2026-12-02)
+
+Kraftpilen mg börjar i lådans tyngdpunkt, beräknad ur lådans rotation (felrapport 3.634, 3.635, 3.673, 3.714, 3.716: mallen hade fel tecken på 17·sin θ). [Logg](FELRAPPORTER_2026-12-02_0858.md), skydd `tools/fy1-tyngdkraft-lada-2026-12-02.test.js`.
