@@ -3968,3 +3968,7 @@ Rutnät i alla Ma2- och Fy1-figurer är #A29EA8 (stödlinjer #BDB9C2), så att d
 ### Fy2 · rättSvar lagras oavrundat (2026-12-01)
 
 Fy2 rättar med tolerans. Ett avrundat `rättSvar` (1,2 med toleransen 0,018) underkänner korrekt avrundade svar med en siffra till (felrapport 3.8). 58 uppgifter har fått oavrundade svar, omräknade från uppgiftens data och kontrollerade mot de lagrade avrundningarna. Nya Fy2-uppgifter lagrar `rättSvar` oavrundat. [Logg](FY2_OAVRUNDADE_SVAR_2026-12-01.md), skydd `tools/fy2-oavrundade-svar-2026-12-01.test.js`.
+
+### Alla banker · inget ”schematisk” i figurer (2026-12-02)
+
+Figurer har ingen notis om att de är schematiska (”Schematisk figur”, ”Schematisk bild” …), inte heller i verktygstips (`<title>`), skärmläsartext (`aria-label`) eller facit (felrapport Ma3c 1.939). Behövs en skalupplysning skrivs vad som gäller, till exempel ”Ej skalenlig” bara när eleven annars skulle mäta, eller ”Sett ovanifrån”. [Logg](FELRAPPORTER_2026-12-02_0829.md), skydd `tools/schematisk-bort-2026-12-02.test.js`.
