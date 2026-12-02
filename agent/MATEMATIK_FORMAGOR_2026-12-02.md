@@ -32,6 +32,14 @@ given lösning i en ekvation eller att lösa en ekvation med givna prisuttryck.
 **Resonemang tas bort** där uppgiften inte ber om någon motivering och ett svar räcker (vanligast i E-uppgifter som
 hade taggen problemlösning/resonemang). Den läggs till där eleven ska förklara varför eller bedöma ett påstående.
 
+**Tillägg för Ma2.** Normalfördelning med givna parametrar, en given andragrads- eller exponentialmodell, logaritmformler
+(pH, dB) och Pythagoras, likformighet eller kordasatsen i vardagsfigurer är procedur. Regression av en tabell utan
+sammanhang är procedur och begrepp; modellering står kvar när eleven väljer modelltyp, tolkar en parameter i
+sammanhanget, bedömer en prognos utanför mätintervallet eller jämför modellernas antaganden. Linjära modeller ur två
+mätvärden i ett sammanhang behåller modellering, medan en förändringsfaktor ur två värden är procedur. Geometriska
+textproblem på C- och A-nivå där eleven själv bygger ekvationen ur en beskrivning (ram runt ett foto, gång runt en
+gräsyta, skugga från en gatlampa) får problemlösning i stället för modellering.
+
 Taggarna styr förmågefiltret på övningsbladet. Ingen fråga, inget facit, ingen nivå, poäng eller självrättning är
 ändrad.
 
@@ -153,4 +161,99 @@ Taggarna styr förmågefiltret på övningsbladet. Ingen fråga, inget facit, in
 | Överslag i vardagen | 0.1009, 0.1011, 0.1013, 0.1055, 0.1056, 0.1057, 0.1058, 0.921 | – | – |
 | Överslag med angiven avrundning | 0.197 | – | – |
 | Överslag och rimlighet | 0.1059, 0.203, 0.210, 0.923, 0.924, 0.929 | – | – |
+
+### ma2
+
+664 granskade uppgifter, 387 ändrade. Modellering 634 → 255. Nya taggar per uppgift finns i fixturen.
+
+| Delmoment | Modellering bort | Problemlösning bort (E) | Annan ändring |
+|---|---|---|---|
+| Andel i ett intervall | 4.286, 4.06, 4.07, 4.105, 4.115, 4.122, 4.155, 4.177, 4.181, 4.184, 4.44, 4.51, 4.66, 4.69, 4.80, 4.94, 4.99, 4.08, 4.106, 4.176, 4.38, 4.72, 4.253, 4.254, 4.255, 4.259, 4.264 | – | – |
+| Andragradsekvationer i geometri | 2.102, 2.1082, 2.113, 2.152, 2.21, 2.285, 2.286, 2.287, 2.289, 2.290, 2.292, 2.34, 2.342, 2.503, 2.569, 2.570, 2.61, 2.704, 2.706, 2.709, 2.717, 2.73 | – | – |
+| Antal lösningar och tillämpningar med grafer | 2.790, 2.791 | – | – |
+| Areaskala | 3.2014, 3.412 | – | – |
+| Areor i sammansatta figurer | 3.653 | – | – |
+| Avläsa egenskaper ur grafen | 2.740 | – | – |
+| Avläsa lådagram | 4.270 | – | – |
+| Avläsa skärningspunkt | 1.1178, 1.675, 1.678 | – | – |
+| Avstånd, mittpunkt och villkor i koordinatsystem | 3.2111, 3.413 | – | – |
+| Avståndsformeln och kombinerade problem | 3.683 | – | – |
+| Beräkna lägesmått | 4.240, 4.96 | – | – |
+| Beräkna och tolka exponentialfunktioner | 2.1116, 2.1117 | – | – |
+| Beräkna och tolka standardavvikelse | – | 4.283 | – |
+| Beräkna sidor i rätvinkliga trianglar | 3.2148, 3.2149, 3.635, 3.2154 | – | – |
+| Beräkna vinklar med yttervinkelsatsen | 3.2064 | – | – |
+| Bestämma exponenter och tillämpningar | 2.679, 2.688 | – | – |
+| Bestämma exponentialmodell | 2.1113 | – | – |
+| Bestämma gränsvärde och percentil | 4.295, 4.2093, 4.2094, 4.2126, 4.104, 4.116, 4.13, 4.151, 4.153, 4.2090, 4.2123, 4.53, 4.57, 4.70 | – | – |
+| Bestämma logaritmvärden | 2.1102, 2.714 | – | – |
+| Bestämma och använda regressionsmodellen | 4.136, 4.138, 4.139, 4.141, 4.2099, 4.2104, 4.2119, 4.2059, 4.2101, 4.2116, 4.2117 | – | – |
+| Bevis och tillämpningar med likformighet | 3.2087, 3.441, 3.483, 3.2102, 3.485 | – | – |
+| Bisektrissatsen | 3.2115 | – | – |
+| Blandnings-, rörelse- och talproblem | 1.956 | – | – |
+| Diagonaler och tillämpningar | 3.139, 3.2150, 3.2151, 3.349, 3.455, 3.460, 3.461, 3.628, 3.629, 3.630, 3.632, 3.2002, 3.456, 3.503 | – | – |
+| Ekonomi: modeller, ekvationssystem och geometri | 5.02, 5.06, 5.16, 5.18, 5.20, 5.21, 5.30, 5.61, 5.63 | – | – |
+| Ekonomi: statistik | 5.03, 5.07, 5.10, 5.12, 5.14, 5.17, 5.177, 5.24, 5.28 | – | – |
+| Ekonomiska problem med ekvationssystem | 1.960, 1.963 | – | – |
+| Ekvationer av typen (x + a)² = b | 2.1135 | – | – |
+| Ekvationer av typen x² = a | 2.1137 | – | – |
+| Ekvationssystem i text och med parametrar | 1.140, 1.306, 1.940 | – | – |
+| Extrempunkt och ekvationer via kvadratkomplettering | 2.1231, 2.718 | – | – |
+| Faktorisera och lösa ekvationer med konjugatregeln | 1.22 | – | – |
+| Faktorisera och lösa med nollproduktmetoden | 2.1144, 2.1145 | – | – |
+| Flera randvinklar på samma båge | 3.2131 | – | – |
+| Förenkla och bestämma konstanter | 1.1097, 1.1100 | – | – |
+| Förändringsfaktor och procent | 2.457, 2.51, 2.597 | – | – |
+| Grafisk lösning med digitalt verktyg | 1.217 | – | – |
+| Indirekt mätning | 3.486, 3.2013, 3.2169, 3.399, 3.400, 3.403, 3.411, 3.477, 3.481, 3.643, 3.644 | – | – |
+| Isolera potensen och ta roten | 2.1152, 2.1156, 2.625 | – | – |
+| Isolera roten och kvadrera | 2.1127, 2.1128, 2.1216, 2.624 | – | – |
+| Jämföra och rita lådagram | 4.277 | – | – |
+| Jämföra och tolka exponentialgrafer | 2.1224, 2.780, 2.784 | – | – |
+| Jämföra spridning och förändring | 4.241 | – | – |
+| Klassificera funktionstyp | 2.447 | – | – |
+| Kordasatsen i tillämpningar | 3.2024, 3.2118, 3.449, 3.453, 3.617, 3.618, 3.623 | – | – |
+| Kvadreringsregler med parametrar och rötter | 1.1110 | – | – |
+| Linjär funktion från villkor | 1.138 | – | 1.202 (P/M) |
+| Linjära modeller ur två mätningar | – | 1.704 | – |
+| Logaritm som invers till exponentialfunktion | 2.1104, 2.754 | – | – |
+| Längder i en cirkel | 3.2160 | – | – |
+| Lösa exponentialekvationer digitalt eller grafiskt | 2.15 | – | – |
+| Lösa med pq-formeln | 2.1217, 2.746 | – | – |
+| Mittpunktsformeln | 3.680 | – | – |
+| Motsvarande sidor och längdskala | 3.504 | – | – |
+| Olikheter och intervall | 2.156, 2.166, 2.24, 2.267, 2.334, 2.35, 2.452, 2.65, 2.708, 2.710, 2.80 | – | – |
+| Omvändning, bevis och resonemang | 3.2155, 3.463 | – | – |
+| Optimering | 2.1089, 2.1090, 2.1093, 2.155, 2.31, 2.337, 2.340, 2.341, 2.615, 2.619 | – | – |
+| Procent och jämförelser i tabeller och diagram | 4.2067 | 4.2006 | – |
+| Radier, kordor och tangenter | 3.2104 | – | – |
+| Randvinklar i bevis och problemlösning | 3.425 | – | – |
+| Räta linjer i grafer | 1.1236, 1.687 | – | – |
+| Rörelse- och höjdmodeller | 2.120, 2.338, 2.343, 2.453, 2.517, 2.703 | – | – |
+| Samhällsvetenskap: modeller, ekvationssystem och geometri | 5.112, 5.114, 5.116, 5.117, 5.118, 5.121, 5.126, 5.130, 5.134, 5.135 | – | – |
+| Samhällsvetenskap: statistik | 5.107, 5.110, 5.115, 5.123, 5.124, 5.125, 5.127, 5.128, 5.136, 5.178 | – | – |
+| Sannolikhet över, under och i intervall | 4.100, 4.110, 4.123, 4.124, 4.152, 4.58, 4.81, 4.89, 4.117, 4.178, 4.26, 4.27, 4.45, 4.87, 4.95, 4.2089, 4.2091, 4.2092, 4.2095, 4.2122, 4.2124, 4.288 | – | – |
+| Skalning med potensfunktioner | 2.358, 2.758 | – | – |
+| Ställa upp ekvationssystem | 1.958 | – | – |
+| Ställa upp ekvationssystem i sammanhang | 1.696, 1.697, 1.700, 1.939, 1.945 | 1.698, 1.701 | – |
+| Största och minsta area | 3.538 | – | – |
+| Svansar och standardavvikelse | 4.285, 4.2051, 4.107, 4.154, 4.20, 4.39, 4.50, 4.2044 | – | – |
+| Talproblem och villkor | 2.1079, 2.288, 2.291, 2.501, 2.502 | – | – |
+| Textproblem med tre obekanta | 1.345, 1.975, 1.979, 1.980 | – | – |
+| Tillämpa logaritmlagarna | 2.626 | – | – |
+| Tillämpade exponentialekvationer | 2.510, 2.622, 2.662, 2.665, 2.702, 2.712, 2.713, 2.715 | – | – |
+| Tolka grafisk lösning | 1.1175 | 1.1231 | – |
+| Tolka och jämföra korrelationskoefficienter | 4.150 | – | – |
+| Tolka regressionsmodellen | 4.137, 4.158, 4.160, 4.24 | – | – |
+| Tolka tillväxt och avtagande | 2.1228 | – | – |
+| Topptriangelsatsen | 3.2019, 3.2140, 3.2142, 3.498, 3.601, 3.605 | – | – |
+| Transversalsatsen och delningsförhållanden | 3.2143, 3.610 | – | – |
+| Utveckla produkter av parenteser | 1.1092 | – | – |
+| VVS och fastighet: modeller, ekvationssystem och geometri | 5.73, 5.79, 5.80, 5.81, 5.85, 5.90, 5.164, 5.69, 5.75, 5.77, 5.82, 5.96, 5.97, 5.99, 5.76, 5.95, 5.101, 5.88 | – | – |
+| VVS och fastighet: statistik | 5.70, 5.74, 5.94, 5.71, 5.93, 5.72 | – | – |
+| Viktat medelvärde och saknade värden | 4.206, 4.239 | – | – |
+| Välja regressionsmodell | 2.112, 2.240, 2.373, 2.370, 2.775 | – | – |
+| Växla mellan text, graf och formel | – | 1.1238 | – |
+| Vård och omsorg: modeller, ekvationssystem och geometri | 5.146, 5.32, 5.34, 5.37, 5.42, 5.44, 5.45, 5.58, 5.55, 5.68 | – | – |
+| Vård och omsorg: statistik | 5.38, 5.41, 5.48, 5.53, 5.65, 5.66, 5.175, 5.180, 5.46, 5.64, 5.47 | – | – |
 
