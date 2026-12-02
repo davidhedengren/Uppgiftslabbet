@@ -27,7 +27,7 @@ STRUKTUR = 'strukturai.js'
 # kap sätts här efter området. Det nya området Agenter och miljöer har id 0.xx och ligger först i kapitel 2.
 KAPITEL = {'2': 'Agenter, miljöer och sökalgoritmer', '3': 'Maskininlärning'}
 OMRADEN = {
-    '2': {'agenter_miljoer': 'Agenter och miljöer',
+    '2': {'agenter_miljoer': 'Agenter och miljöer', 'sokproblem': 'Sökproblem och val av algoritm',
           'ko_stack': 'Köer och stackar', 'bfs': 'Bredden först (BFS)', 'dfs': 'Djupet först (DFS)',
           'prioritetsko': 'Prioritetsköer', 'astar_varden': 'Heuristik och f-värden',
           'astar_sokning': 'Girig bäst först och A*', 'viktade_vagar': 'Viktade vägar',
@@ -100,6 +100,9 @@ DELMOMENT.update({
 DELMOMENT.update({
     'Algoritmer och agenter': ('agenter_miljoer', ' '.join(f'0.{i:02d}' for i in range(1, 11))),
     'Miljöns egenskaper': ('agenter_miljoer', ' '.join(f'0.{i:02d}' for i in range(11, 45))),
+    # Sökproblem och val av algoritm (bygg-ai-sokproblem-2026-12-01.py), efter Agenter och miljöer.
+    'Formulera ett sökproblem': ('sokproblem', ' '.join(f'0.{i}' for i in range(45, 57))),
+    'Välj och jämför sökalgoritmer': ('sokproblem', ' '.join(f'0.{i}' for i in range(57, 68))),
 })
 
 

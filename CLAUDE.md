@@ -192,10 +192,12 @@ automaträttning och inga påklistrade alternativ. Allt som rättningen behöver
 `agent/AI_KUNSKAPSGYMMET_KURS_2026-11-11.md`.
 
 Kapitel enligt lärarens kurs (användarbeslut 2026-12-01, `agent/AI_AGENTER_MILJOER_2026-12-01.md`): kapitel 2
-”Agenter, miljöer och sökalgoritmer” har områdena Agenter och miljöer (id 0.xx), köer och stackar, BFS, DFS,
+”Agenter, miljöer och sökalgoritmer” har områdena Agenter och miljöer (0.01–0.44), Sökproblem och val av algoritm (0.45–0.67,
+`agent/AI_SOKPROBLEM_2026-12-01.md`), köer och stackar, BFS, DFS,
 prioritetsköer, heuristik, A*, viktade vägar, minimax och alfa–beta; kapitel 3 är maskininlärning. Id:na är
 oförändrade, så id-prefixet (0.–4.) är det gamla kapitlet, och byggskript och tester som menar det använder prefixet,
-inte `kap`. PEAS och prestationsmått hör inte till kapitlet. Placeringen av varje uppgift står i
+inte `kap`. PEAS och prestationsmått hör inte till kapitlet. Användaren valde 2026-12-01 också bort agenttyper
+(inte genomgånget än), spelträd i praktiken och att konstruera heuristiker. Placeringen av varje uppgift står i
 `tools/bygg-ai-omgruppering-2026-11-11.py`, som sätter `kap` efter området, skriver `strukturai.js` och sorterar
 banken (kapitel, id-prefix, nummer). Varje kort har två delmoment. Nya AI-uppgifter måste läggas in där, annars
 stoppar skriptet.

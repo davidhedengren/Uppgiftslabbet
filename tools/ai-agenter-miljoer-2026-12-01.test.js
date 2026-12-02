@@ -17,7 +17,8 @@ test('struktur: 44 uppgifter i två delmoment, först i kapitel 2',()=>{
  a.equal(am.length,44);same(am.map(u=>u.id),Array.from({length:44},(_,i)=>'0.'+String(i+1).padStart(2,'0')));
  same(c.window.KAPNAMNAI,{2:'Agenter, miljöer och sökalgoritmer',3:'Maskininlärning'});
  a.equal(Object.keys(c.window.OMRAI[2])[0],'agenter_miljoer');a.equal(c.window.OMRAI[2].agenter_miljoer,'Agenter och miljöer');
- a.equal(bank[0].id,'0.01');a.equal(bank.findIndex(u=>u.id==='1.01'),44,'området ligger före Oinformerad sökning');
+ a.equal(bank[0].id,'0.01');// Sökproblem och val av algoritm (0.45–0.67) ligger mellan området och Köer och stackar (2026-12-01).
+ a.ok(bank.findIndex(u=>u.id==='0.45')===44&&bank.findIndex(u=>u.id==='1.01')>44,'området ligger före Oinformerad sökning');
  const fam={};for(const u of am){a.equal(u.kap,2);(fam[u.familj]??=[]).push(u.id);}
  same(Object.keys(fam),['Algoritmer och agenter','Miljöns egenskaper']);a.equal(fam['Algoritmer och agenter'].length,10);
  for(const ids of Object.values(fam))a.ok(ids.length>=8);

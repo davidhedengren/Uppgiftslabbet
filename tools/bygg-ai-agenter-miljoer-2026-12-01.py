@@ -267,7 +267,8 @@ def val(fraga, alts, steg, led, niva='E', tn=1, papper=None, kg=None, svar=None)
     ratta = [a['txt'] for a in alts if a['ratt']]
     assert ratta and len({a['txt'] for a in alts}) == len(alts), fraga
     ratt = ratta if len(ratta) > 1 else ratta[0]
-    svar = svar or (' och '.join(f'”{x.rstrip(".")}”' for x in ratta) + '.' if len(ratta) > 1 else ratta[0].rstrip('.') + '.')
+    ett = ratta[0] if ratta[0].endswith('?') else ratta[0].rstrip('.') + '.'  # en fråga som svar slutar på ?
+    svar = svar or (' och '.join(f'”{x.rstrip(".")}”' for x in ratta) + '.' if len(ratta) > 1 else ett)
     d = {'fraga': p(fraga), 'ledtrad': p(led), 'alternativ': alts, 'visaAlternativ': True, **bas(niva, tn),
          'svarstyp': 'alternativ', 'rättSvar': ratt, 'tolerans': None, 'svarFormat': None, 'svarEnhet': None}
     if kg:
@@ -296,7 +297,7 @@ def para(fraga, etiketter, ratt, steg, led, niva='E', tn=1, papper=None):
     return dict(d=d, steg=steg, svar=svar, papper=papper or fraga)
 
 
-def uppgift(id_, familj, intro, delar, ledtrad, formaga):
+def uppgift(id_, familj, intro, delar, ledtrad, formaga, omr=OMR):
     t, s = intro, '<div class="facit-v2 facit-stegvis">'
     spelDelar = []
     for i, x in enumerate(delar):
@@ -311,7 +312,7 @@ def uppgift(id_, familj, intro, delar, ledtrad, formaga):
     s += '</div>'
     nivaer = [d['niva'] for d in spelDelar]
     return {
-        'id': id_, 'kap': 2, 'omr': OMR, 'niva': max(nivaer, key=RANK.get),
+        'id': id_, 'kap': 2, 'omr': omr, 'niva': max(nivaer, key=RANK.get),
         'poang': '/'.join(str(sum(int(d['poang'].split('/')[k]) for d in spelDelar)) for k in range(3)),
         'familj': familj, 'formaga': formaga, 'traningsniva': max(d['traningsniva'] for d in spelDelar),
         'arbetsinsats': 2 if len(spelDelar) > 1 else 1, 'miniräknare': True, 'geogebra': False, 'spel': True,

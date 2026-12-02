@@ -23,7 +23,7 @@ test('struktur: oinformerad och informerad sökning, två delmoment per område'
  // Kapitel 4 Maskininlärning tillkom 2026-11-12 (ai-maskininlarning-2026-11-12.test.js).
  // 2026-12-01: kapitel 2 är agenter, miljöer och alla sökalgoritmer, kapitel 3 maskininlärning (lärarens kursindelning).
  a.equal(JSON.stringify(c.window.KAPNAMNAI),JSON.stringify({2:'Agenter, miljöer och sökalgoritmer',3:'Maskininlärning'}));
- a.equal(JSON.stringify(Object.keys(c.window.OMRAI[2])),JSON.stringify(['agenter_miljoer','ko_stack','bfs','dfs','prioritetsko','astar_varden','astar_sokning','viktade_vagar','minimax','alfa_beta']));
+ a.equal(JSON.stringify(Object.keys(c.window.OMRAI[2])),JSON.stringify(['agenter_miljoer','sokproblem','ko_stack','bfs','dfs','prioritetsko','astar_varden','astar_sokning','viktade_vagar','minimax','alfa_beta']));
  a.ok(!bank.some(u=>u.omr==='ko_sokning'),'kortet Kön under sökningen finns inte längre');
  const fam={};for(const u of bank.filter(u=>/^[12]\./.test(u.id))){a.ok(c.window.OMRAI[u.kap][u.omr],u.id);(fam[u.omr]??=new Set()).add(u.familj);}
  for(const [omr,f] of Object.entries(fam))a.equal(f.size,2,omr);
