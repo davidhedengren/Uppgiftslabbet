@@ -55,6 +55,15 @@ ur en beskrivning eller en graf av en verklig situation, bygger en funktion för
 kabel, livräddare) eller jämför och värderar modeller. Rotationsvolymer och geometriska optimeringar utan verkligt
 föremål får procedur, med problemlösning på C och A.
 
+**Tillägg för Ma5.** En given differentialekvation eller en namngiven modell (Newtons avsvalningslag, logistisk
+tillväxt med given bärförmåga, y' = ky) är procedur, och begrepp när jämvikt, bärförmåga eller en konstant tolkas.
+Modellering står kvar när eleven själv ställer upp differentialekvationen ur en beskrivning (”proportionell mot”,
+blandningstankar, fjäder med yttre kraft), skriver en rekursionsformel eller ett uttryck för ett verkligt förlopp, tolkar
+en digital lösning i sammanhanget eller värderar modellens antaganden. Relaterade förändringshastigheter och aritmetiska
+och geometriska talföljder med given regel är procedur, med problemlösning kvar på C och A.
+
+Granskningen är nu klar i alla fem matematikbankerna.
+
 Taggarna styr förmågefiltret på övningsbladet. Ingen fråga, inget facit, ingen nivå, poäng eller självrättning är
 ändrad.
 
@@ -379,4 +388,33 @@ Taggarna styr förmågefiltret på övningsbladet. Ingen fråga, inget facit, in
 | Tolka sneda asymptoter i grafer och tillämpningar | 2.627 | – | – |
 | Trigonometriska ekvationer med multipel vinkel och fas | 1.532, 1.530 | – | – |
 | Volym som integral av flöde | 3.183, 3.209, 3.497, 3.498, 3.61, 3.83, 3.105, 3.120, 3.121, 3.424, 3.427, 3.87, 3.95, 3.106, 3.189, 3.202, 3.231, 3.51, 3.81, 3.10, 3.225, 4.632 | – | – |
+
+### matf1
+
+246 granskade uppgifter, 187 ändrade. Modellering 229 → 45. Nya taggar per uppgift finns i fixturen.
+
+| Delmoment | Modellering bort | Problemlösning bort (E) | Annan ändring |
+|---|---|---|---|
+| Ansatser, superposition och långsiktigt beteende | 4.601 | – | – |
+| Begynnelsevärdesproblem | 4.121 | – | – |
+| Eulers metod | 4.139 | – | – |
+| Grundläggande analys av differentialekvationer | 4.16, 4.66 | – | – |
+| Inhomogena differentialekvationer av andra ordningen | 4.42, 4.650 | – | – |
+| Integraler med e, ln, sinus och tabeller | 3.348, 3.350 | – | – |
+| Jämviktslösningar, ansatser och grafer | 4.594 | – | – |
+| Kombinatorisk sannolikhet | 1.719, 1.722, 1.725, 1.473 | – | – |
+| Linjär approximation med derivata | 3.316, 3.317 | – | – |
+| Logistisk tillväxt | 4.466, 4.527, 4.528, 4.529, 4.530, 4.532, 4.533, 4.534, 4.535, 4.309, 4.492, 4.493, 4.494, 4.495, 4.496, 4.497, 4.498, 4.499, 4.663, 4.359 | – | – |
+| Lösa inhomogena ekvationer av första ordningen | 4.521, 4.517 | – | – |
+| Lösa y' = ky och begynnelsevärdesproblem | 4.515, 4.520, 4.556, 4.558, 4.559, 4.560, 4.615 | – | – |
+| Modellering med differentialekvationer | 4.24, 4.176, 4.164, 4.467, 4.308, 4.310, 4.487, 4.555, 4.566, 4.508, 4.509, 4.510, 4.511, 4.513, 4.96 | – | – |
+| Negation, lådprincip och bevissteg | – | 2.718 | – |
+| Rekursiva talföljder och modeller | 2.648, 2.700, 2.15, 2.203 | – | – |
+| Relaterade förändringshastigheter | 3.09, 3.10, 3.100, 3.11, 3.112, 3.114, 3.115, 3.19, 3.47, 3.68, 3.191, 3.261, 3.262, 3.263, 3.264, 3.265, 3.266, 3.289, 3.290, 3.291, 3.292, 3.293, 3.294, 3.299, 3.300, 3.301, 3.305, 3.307, 3.308, 3.309, 3.244, 3.245, 3.302, 3.303, 3.311, 3.193, 3.205, 3.267, 3.268 | – | – |
+| Största gemensamma delare och minsta gemensamma multipel | 2.516, 2.524, 2.556, 2.585 | – | – |
+| Talföljder i ekonomi, natur och samhälle | 2.441, 2.442, 2.592, 2.594, 2.595, 2.596, 2.598, 2.599, 2.602, 2.604, 2.606, 2.06, 2.104, 2.443, 2.582, 2.605, 2.632, 2.630, 2.631, 2.635, 2.637, 2.607, 2.608, 2.610, 2.616, 2.617, 2.619, 2.620, 2.623, 2.624, 2.627, 2.633, 2.634, 2.636, 2.638, 2.609, 2.612, 2.615 | – | – |
+| Talföljder och sigmanotation | 2.698 | – | – |
+| Tillväxt, sönderfall och avsvalning med differentialekvationer | 4.324, 4.325, 4.538, 4.539, 4.540, 4.541, 4.547, 4.549, 4.550, 4.551, 4.116, 4.165, 4.166, 4.175, 4.93, 4.500, 4.501, 4.502, 4.503, 4.504, 4.505, 4.507, 4.542, 4.543, 4.544, 4.553, 4.17, 4.52, 4.360, 4.506 | 4.113, 4.86 | – |
+| Tolka och kontrollera digitala differentialekvationslösningar | 4.118, 4.167, 4.60, 4.25, 4.26, 4.45, 4.87 | – | – |
+| Tolka y' = ky i grafer och sammanhang | 4.611 | – | – |
 
