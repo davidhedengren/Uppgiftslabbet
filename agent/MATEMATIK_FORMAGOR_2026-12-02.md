@@ -48,6 +48,13 @@ fönster, ränna) eller ett linjärt optimeringsproblem ur en beskrivning. Rena 
 en parabel, två tal med given summa, en tråd till kvadrat och cirkel) och trianglar i vardagsfigurer får procedur,
 med problemlösning på C och A. Sinus-, cosinus- och areasatsen i tillämpningar är procedur.
 
+**Tillägg för Ma4.** Samband mellan förändringshastigheter (ballong, oljefläck), integraler av effekt, flöde och
+hastighet, täthetsfunktioner och en given trigonometrisk modell (pariserhjul, tidvatten, temperatur) är procedur, och
+begrepp när amplitud, period eller medellinje tolkas. Modellering står kvar när eleven själv ställer upp en sinusmodell
+ur en beskrivning eller en graf av en verklig situation, bygger en funktion för ett verkligt föremål (låda, burk, hage,
+kabel, livräddare) eller jämför och värderar modeller. Rotationsvolymer och geometriska optimeringar utan verkligt
+föremål får procedur, med problemlösning på C och A.
+
 Taggarna styr förmågefiltret på övningsbladet. Ingen fråga, inget facit, ingen nivå, poäng eller självrättning är
 ändrad.
 
@@ -333,4 +340,43 @@ Taggarna styr förmågefiltret på övningsbladet. Ingen fråga, inget facit, in
 | Trigonometri i rätvinkliga trianglar | 4.102, 4.104, 4.114, 4.118, 4.18, 4.250, 4.308, 4.313, 4.43, 4.48, 4.487, 4.488, 4.489, 4.53, 4.585, 4.68, 4.485, 4.490, 4.586, 4.589 | – | – |
 | Välja metod | 4.108, 4.23, 4.249, 4.314, 4.63, 4.73 | – | – |
 | Återskapa funktion från derivata | 3.1258, 3.898, 3.899, 3.1261 | – | – |
+
+### mato2
+
+265 granskade uppgifter, 211 ändrade. Modellering 251 → 41. Nya taggar per uppgift finns i fixturen.
+
+| Delmoment | Modellering bort | Problemlösning bort (E) | Annan ändring |
+|---|---|---|---|
+| Areor och integraler ur grafer | 4.581 | – | – |
+| Bestäm trigonometrisk funktion från graf och egenskaper | 1.14, 1.292 | – | – |
+| Båglängd, sektorarea och radianer | 1.462, 1.471, 1.472, 1.474, 1.118, 1.456, 2.561, 2.573 | – | – |
+| Derivering av trigonometriska funktioner | 2.72, 2.477, 2.574 | – | – |
+| Derivering med produktregeln | 3.533, 3.534, 3.535, 3.536 | – | – |
+| Energi som integral av effekt | 3.08, 3.137, 3.17, 3.210, 3.476, 3.477, 3.478, 3.499, 3.69, 3.76, 3.84, 4.631, 3.125, 3.425 | – | – |
+| Fasförskjutning i trigonometriska funktioner | 1.545 | – | – |
+| Geometrisk area och area från graf med integral | 3.522, 3.462 | – | – |
+| Geometrisk optimering med derivata | 2.529, 2.173, 2.498 | – | 2.139 (P/PL) |
+| Kedjeregeln för trigonometriska och exponentiella funktioner | 2.485 | – | – |
+| Omvandling mellan grader och radianer | 2.575, 2.559 | – | – |
+| Parameterproblem med area och integral | 3.405 | – | – |
+| Period och asymptoter för tangensfunktioner | 1.527 | – | – |
+| Rotationsvolymer | 6.09, 3.151, 3.152, 3.153, 3.154, 3.155, 3.46, 3.59 | – | – |
+| Räkna med komplexa tal som vektorer | 4.570 | – | – |
+| Samband mellan förändringshastigheter | 2.100, 2.125, 2.179, 2.180, 2.181, 2.182, 2.183, 2.184, 2.188, 2.206, 2.231, 2.248, 2.249, 2.26, 2.456, 2.458, 3.525, 3.528, 2.523, 2.526, 2.527, 2.556, 2.19, 3.526, 3.527, 3.529 | – | – |
+| Sannolikhet och kvantiler från täthetsfunktion | 4.534, 4.535, 4.536, 4.537, 4.543, 3.132, 3.159, 3.160, 3.162, 3.223, 3.257, 3.161 | – | – |
+| Skriva om kombinationer av sinus och cosinus | 2.590, 2.594, 1.551 | – | – |
+| Sträcka som integral av hastighet | 3.182, 3.214, 3.221, 3.26, 3.495, 3.496, 3.502, 4.629, 3.423, 3.426, 3.428 | – | – |
+| Summor av svängningar i grafer | 2.639 | – | – |
+| Tangenter och optimering med trigonometriska funktioner | 2.132 | – | – |
+| Tangentproblem i tillämpningar | 2.490, 2.524, 2.489, 2.491 | – | – |
+| Tidpunkter och intervall i trigonometriska modeller | 1.310, 1.338, 1.493, 1.496, 1.606, 1.02, 1.265, 1.336, 1.314, 1.340, 1.88, 1.492, 1.504, 1.505 | – | – |
+| Tillämpa integraler i modeller | 3.117, 3.135, 3.244, 3.245, 3.246, 3.247, 3.469, 3.500, 3.501, 4.630, 3.470, 3.472, 3.248, 3.471 | – | – |
+| Tillämpad optimering med derivata | 2.525, 2.528, 2.530, 2.97, 2.269, 2.272, 2.273, 2.455, 2.58, 2.459 | – | – |
+| Tillämpningar med trigonometriska formler | 1.686, 1.692, 1.685 | – | – |
+| Tolka förskjutna kurvor i grafer | 2.619 | – | – |
+| Tolka och använda tangenskurvan | 2.611, 2.703, 2.704 | – | – |
+| Tolka och bestämma trigonometriska modeller | 1.176, 1.337, 1.128, 1.174, 1.279, 1.175, 1.311, 1.328, 1.127, 1.177, 1.283, 1.486, 1.497, 1.600, 1.601, 1.602, 1.603, 1.604, 1.605, 1.607, 1.500, 1.501, 1.502, 1.503, 1.506, 1.507, 1.339, 1.487, 1.655, 1.76 | – | – |
+| Tolka sneda asymptoter i grafer och tillämpningar | 2.627 | – | – |
+| Trigonometriska ekvationer med multipel vinkel och fas | 1.532, 1.530 | – | – |
+| Volym som integral av flöde | 3.183, 3.209, 3.497, 3.498, 3.61, 3.83, 3.105, 3.120, 3.121, 3.424, 3.427, 3.87, 3.95, 3.106, 3.189, 3.202, 3.231, 3.51, 3.81, 3.10, 3.225, 4.632 | – | – |
 
