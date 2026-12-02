@@ -339,21 +339,10 @@ def tillampning(u):
     svg = re.search(r"<svg.*?</svg>", intro)[0]
     rows, mark = las_karta(svg)
     fraga, svar = exempel(u, rows, mark)
-    # Tillämpningen visas i facit, där eleven först kan pröva den på samma karta.
+    # Frågan och svaret står bara i facit (”Pröva på kartan”). Uppgiften ska ha så lite text som möjligt, i alla
+    # labyrinter (användarbeslut 2026-12-01 för BFS och DFS, 2026-12-02 för A*, heuristik och viktade vägar).
     # Native details fungerar även i fristående HTML. Pappersfacit har svaret utskrivet.
-    fokus = fraga
-    if u["id"] in kartval() and u["familj"] == "Heuristiken h":
-        fokus += " Vid lika h väljs den ruta som kommer först i bokstavsordning."
-    elif (
-        any(ch.isdigit() for row in rows for ch in row) and "girig bäst först" in fraga
-    ):
-        fokus += " Girig bäst först sorterar efter h och därefter rutnamn. A* sorterar efter f, sedan h och sist rutnamn."
-    prompt = '<p class="labyrintfokus">Att fundera på. ' + fokus + "</p>"
-    gammal = re.sub(r'<p class="labyrintfokus">.*?</p>', "", intro)
-    # Kapitel 1 ska ha så lite text som möjligt (användarbeslut 2026-12-01, ai-kap1-kortare-2026-12-01.py):
-    # frågan står bara i facit (”Pröva på kartan”), inte i uppgiften.
-    # id-prefixet 1. är det gamla kapitel 1 (kap är 2 sedan omstruktureringen 2026-12-01)
-    nytt = gammal if u["id"].startswith("1.") else gammal + prompt
+    nytt = re.sub(r'<p class="labyrintfokus">.*?</p>', "", intro)
     assert intro in u["t"], u["id"]
     u["t"] = u["t"].replace(intro, nytt, 1)
     u["spelIntro"] = nytt

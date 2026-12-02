@@ -62,7 +62,7 @@ test('lärarkommentarer: färgade start- och målnoder samt snygga tabeller',()=
  for(const u of bank){for(const h of [u.t,u.s,...u.spelDelar.flatMap(d=>[d.fraga,d.s])]){a.doesNotMatch(h,/<table>/,u.id);a.doesNotMatch(h,/<ol type="A">/,u.id);}}
  a.match(q('1.04').spelDelar[0].fraga,/<td style="text-align:left">Från början<\/td><td style="text-align:left">S<\/td>/);
  a.match(q('1.05').t,/Stacken efter uttaget/);a.match(q('1.05').spelDelar[1].fraga,/kvar i stacken/);
- a.match(q('1.03').spelIntro,/Noder läggs in och tas ut enligt följande/);a.match(q('2.04').spelIntro,/Noder läggs in i och tas ut ur en prioritetskö/);
+ a.match(q('1.03').spelIntro,/Noder läggs in och tas ut enligt följande/);a.match(q('2.04').spelIntro,/I prioritetskön tas noden med lägst värde/);
  for(const id of ['1.03','1.04','1.05','2.04','2.05'])a.doesNotMatch(q(id).ledtrad,/upptäckte varje ny ruta/,id);
 });
 test('26 nya uppgifter med fullständiga och självständiga delar',()=>{
@@ -107,9 +107,10 @@ test('BFS och DFS i labyrinter och sökträd',()=>{
 test('h, g och f samt A* jämfört med BFS',()=>{
  const g215=[1,5];a.deepEqual([[0,1],[3,4],[2,4]].map(x=>man(x,g215)),[5,3,2]);has('2.15','P: h = 5, Q: h = 3, R: h = 2.');
  const m16=['S....','.###.','.#G#.','.#...','.....'];a.equal(man([0,2],[2,2]),2);a.equal(dist(m16,[0,0]).A3,2);a.equal(dist(m16,[2,2]).A3,8);
- const m17=['#..#G','#.#..','.....','S...#'],r17=astar(m17);a.equal(r17.out.join(', '),'D1, C1, C2, B2, A2, A3, C3, C4, B4, B5, A5');has('2.17',r17.out.join(', '));
- a.deepEqual(r17.out.filter(x=>!r17.path.includes(x)),['B2','A2','A3']);
- const m19=['S....','.....','..##.','....G'];a.equal(bfs(m19).out.length,18);a.equal(astar(m19).out.join(', '),'A1, A2, A3, A4, A5, B5, C5, D5');has('2.19','A1, A2, A3, A4, A5, B5, C5, D5.');
+ // 2.17 och 2.19 har gånglabyrinter utan öppna block sedan 2026-12-02 (bygg-ai-gangar-astar-2026-12-02.py)
+ const m17=['##.#G','.#...','.#.#.','S....'],r17=astar(m17);a.equal(r17.out.join(', '),'D1, C1, B1, D2, D3, C3, B3, A3, B4, B5, A5');has('2.17',r17.out.join(', '));
+ a.deepEqual(r17.out.filter(x=>!r17.path.includes(x)),['C1','B1','A3']);
+ const m19=['S....','.#.#.','...#.','.#..G'];a.equal(bfs(m19).out.length,16);a.equal(astar(m19).out.join(', '),'A1, A2, A3, A4, A5, B5, C5, D5');has('2.19','A1, A2, A3, A4, A5, B5, C5, D5.');
 });
 test('viktade vägar',()=>{
  const r20=ucs([['S','A',2],['S','B',5],['A','B',2],['A','C',6],['B','C',3],['B','D',3],['C','M',1],['D','M',4]],'S','M');a.equal(r20.cost,8);a.equal(r20.path.join(' → '),'S → A → B → C → M');has('2.20','S → A → B → C → M.');

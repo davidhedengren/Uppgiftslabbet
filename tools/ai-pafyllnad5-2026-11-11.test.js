@@ -57,7 +57,7 @@ test('beräkningsuppgifternas svar',()=>{
  const kids={S:['A','B'],A:['C','D'],B:['E'],C:['F'],E:['G']},qq=['S'],o=[],par={};while(qq.length){const n=qq.shift();o.push(n);if(n==='G')break;for(const k of kids[n]||[]){par[k]=n;qq.push(k);}}eq('1.64',[o.length,par.G]);
  const r74=search(['S....','.##..','...#.','.#..G'],'astar');eq('2.74',[r74.out[5],r74.out.length,r74.cost]);
  // 2.75: labyrinten byggdes om med väggar 2026-11-26; svaren räknas om ur figuren i ai-labyrinter-2026-11-26.test.js.
- const g76={P:5,Q:6,R:4},c76={P:[0,5],Q:[2,3],R:[3,2]},G76=[3,5],f76=k=>g76[k]+man(c76[k],G76);eq('2.76',[Object.keys(g76).sort((x,y)=>f76(x)-f76(y))[0],f76('Q')]);
+ const g76={P:7,Q:9,R:5},c76={P:[0,5],Q:[2,3],R:[3,2]},G76=[3,5],f76=k=>g76[k]+man(c76[k],G76);eq('2.76',[Object.keys(g76).sort((x,y)=>f76(x)-f76(y))[0],f76('Q')]);
  eq('2.77',[10,2+3+2,10-(2+3+2)]);
  eq('3.47',[Math.max(1,7),mm([[[3,-2],[4,1]],[[-5,6],[2,0]],[[1,7],[-3,8]]],true),'Draget till C']);
  eq('3.48',[Math.min(7,0),mm([[[5,2],[1,4]],[[3,6],[7,0]]],false),'Draget till A']);

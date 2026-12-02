@@ -17,8 +17,8 @@ test('1. delkortens facit nämner alternativen med text, huvudfacit behåller bo
   const rader=[...m[1].matchAll(/<li><strong>(.*?):<\/strong> (.*?)<\/li>/g)];a.equal(rader.length,al.length,u.id+d.etikett);
   rader.forEach((r,i)=>{a.equal(r[1],al[i].txt.replace(/\.$/,''),u.id+d.etikett);a.equal(r[2],al[i].kommentar,u.id+d.etikett);});}
  a.ok(listor>=250,'minst 250 delkort har en kommentarlista');
- // Pappersfacit (t och s) använder bokstäverna A–D, i samma ordning som i uppgiftstexten.
- const u=q('2.85');a.match(u.t,/<strong>A\.<\/strong> Noden B/);a.match(u.s,/<li><strong>A:<\/strong> B har lägst h/);
+ // 2.85 har öppna frågor på papper sedan 2026-12-02. Påståendelistorna har kvar bokstäverna A–D.
+ const u=q('2.16');a.match(u.t,/<strong>A\.<\/strong> h\(n\) tar hänsyn till väggarna/);a.match(u.s,/<li><strong>A:<\/strong>/);
 });
 
 test('4. inga ensamma bokstäver som alternativ, och texten på papper stämmer med alternativen',()=>{

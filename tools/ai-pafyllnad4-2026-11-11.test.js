@@ -36,7 +36,7 @@ test('format, nivåer och områden',()=>{
  const o0=u=>u.omrTidigare||u.omr,omr={};for(const id of NYA)omr[o0(q(id))]=(omr[o0(q(id))]||0)+1;
  a.equal(JSON.stringify(omr),JSON.stringify({ko_stack:2,ko_sokning:3,bfs:3,dfs:3,astar_sokning:5,astar_varden:3,viktade_vagar:3,prioritetsko:2,minimax:3,alfa_beta:3}));
  const parts=NYA.flatMap(id=>q(id).spelDelar);a.ok(parts.filter(d=>d.niva==='E').length/parts.length>=0.7,'mest E');
- for(const id of ['1.48','1.49','2.54'])a.match(q(id).spelIntro,/En robot startar i den gröna rutan/);
+ for(const id of ['1.48','1.49'])a.match(q(id).spelIntro,/En robot startar i den gröna rutan/);a.match(q('2.54').spelIntro,/En lagerrobot ska hämta en låda/); // kortare 2026-12-02
 });
 test('köer, stackar, BFS och DFS',()=>{
  eq('1.44',['skriv text',2]);eq('1.45',['Bild',3]);eq('2.65',['Dana',1]);
