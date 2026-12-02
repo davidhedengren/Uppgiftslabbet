@@ -34,7 +34,7 @@ test('klassificeringsmatriser 4.20–4.29: alla mått räknas om ur tabellen',()
   const cells=[...u.spelIntro.matchAll(/<td[^>]*>(\d+)<\/td>/g)].map(m=>+m[1]);a.equal(cells.length,4,u.id);
   const [tp,fn,fp,tn]=cells,n=tp+fn+fp+tn,P=tp/(tp+fp),R=tp/(tp+fn);
   for(const d of u.spelDelar){const f=d.fraga,k=u.id+d.etikett;let v;
-   if(/träffsäkerheten/.test(f))v=r3((tp+tn)/n);else if(/precisionen,/.test(f))v=r3(P);else if(/recall \(täckningen\)/.test(f))v=r3(R);
+   if(/träffsäkerheten/.test(f))v=r3((tp+tn)/n);else if(/precisionen[,.]/.test(f))v=r3(P);else if(/recall \(täckningen\)/.test(f))v=r3(R);
    else if(/F1-värdet/.test(f)){v=Math.round(2*P*R/(P+R)*100)/100;a.equal(d.tolerans,0.005,k);a.ok(Math.abs(2*P*R/(P+R)-v)<=0.005);}
    else if(/klassade modellen fel/.test(f))v=fp+fn;else if(/var verkligen|hade verkligen|sades orden verkligen/.test(f))v=tp+fn;else if(/fast de egentligen (inte )?var|fast det egentligen var/.test(f))v=fp;else if(/missade modellen/.test(f))v=fn;
    if(v===undefined){a.equal(d.svarstyp,'alternativ',k);continue;}
@@ -162,7 +162,7 @@ test('Kunskapsgymmet och papper: decimalsvar, förklaringsfrågor och ordval',()
  for(const k of ['4.09c','4.12c','4.21e','4.30c','4.41c','4.48b','4.64c']){const u=q(k.slice(0,-1)),e=k.slice(-1);
   a.match(u.t,new RegExp(`<p>${e}\\) [^<]*</p>`),k);a.doesNotMatch(u.t,new RegExp(`<p>${e}\\) [^<]*Välj ett alternativ`),k);a.ok(del(k).alternativ.length===4,k);}
  // flervalsfrågor med A–D på papper
- a.match(q('4.01').t,/<p class="ul-alt"><strong>A\.<\/strong>/);
+ a.doesNotMatch(q('4.01').t,/ul-alt/); // öppna frågor på papper sedan 2026-12-02 (ai-sprak-hela-banken)
 });
 
 test('förenklade begrepp (användaren 2026-11-12)',()=>{

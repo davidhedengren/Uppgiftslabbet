@@ -221,6 +221,10 @@ Båda reglerna (kort text och gånglabyrinter utan öppna block) gäller sedan 2
 girig/A* och viktade vägar, alltså hela lärarens kapitel 2 (`agent/AI_INFORMERAD_KORTARE_2026-12-02.md`). Skriv ”Bestäm
 g(P).”, inga mallmeningar, och lägg regeln vid lika värden i `kgInstruktion` och i en rad först i huvudfacit. Kartorna
 står i `tools/ai-gangar-astar.json`.
+Språk i hela AI-banken (användarbeslut 2026-12-02, `agent/AI_SPRAKGRANSKNING_2026-12-02.md`): även maskininlärningen (4.*) har
+öppna frågor på papper och inga upprepade metodförklaringar. Skriv ”Vilket värde får roten?”, ”hittar” (inte ”returnerar”),
+”falskt positivt”, ”8-pusslet” och ”f(n) = 7” med mellanslag. ”Motivera” en gång per uppgift. En pappersfråga får inte hänvisa
+till alternativ som bara finns i Kunskapsgymmet eller avslöja en tidigare dels svar.
 Kapitel 4 Maskininlärning (2026-11-12, `agent/AI_MASKININLARNING_2026-11-12.md`) har fem kort:
 grunder, klassificeringsmatris, regression och gradientnedstigning, kNN och k-means, och en enkel
 fördjupning om neurala nätverk (viktad summa, bias, stegfunktion och ReLU). Uppgifterna ska vara

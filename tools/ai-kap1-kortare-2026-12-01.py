@@ -93,12 +93,12 @@ E = {
              (TABELL, TABELL + " Skriv stacken med den översta noden längst till höger.", "alla")],
     "1.36": [("Trädet söks igenom med DFS (vänster gren först). Noderna sparas i en stack, och barnen läggs in så att "
               "det vänstra barnet hamnar överst.",
-              "Trädet söks igenom med DFS (vänster gren först) med en stack.", "alla")],
+              "Trädet söks igenom med DFS och en stack (vänster gren först).", "alla")],
     "1.45": [("En skrivare skriver ut dokument i den ordning de skickas. Dokumenten väntar i en FIFO-kö.",
               "Dokumenten till en skrivare väntar i en FIFO-kö.", "alla")],
     "1.47": [("Trädet söks igenom med DFS (vänster gren först). Noderna sparas i en stack, och barnen läggs in så att "
               "det vänstra barnet hamnar överst.",
-              "Trädet söks igenom med DFS (vänster gren först) med en stack.", "alla")],
+              "Trädet söks igenom med DFS och en stack (vänster gren först).", "alla")],
     "1.54": [("Trädet söks igenom med DFS, men här undersöks den högra grenen först.",
               "Trädet söks igenom med DFS (höger gren först).", "alla")],
     "1.55": [("Vilken datastruktur använder BFS för att hålla reda på rutorna som ska undersökas?",
@@ -130,7 +130,7 @@ E = {
              ("Är vägen som BFS hittar då säkert den snabbaste?</p>",
               "Är vägen som BFS hittar då säkert den snabbaste? Motivera.</p>", "t")],
     "1.69": [("Trädet har två mål, P och Q. Sökningen stoppar när ett mål tas ut. Barnen tas från vänster till höger.",
-              "Trädet har två mål, P och Q. Sökningen stoppar när ett mål hittas (vänster gren först).", "alla"),
+              "Trädet har två mål, P och Q. Vänster gren undersöks först, och sökningen stoppar när ett mål hittas.", "alla"),
              ("Vilket mål hittar DFS (vänster gren först)?", "Vilket mål hittar DFS?", "alla")],
     "1.70": [("Varje nod är en mapp på en dator. Ett program letar efter en fil, som ligger i mappen G. Programmet "
               "söker med BFS och öppnar undermapparna från vänster till höger.",
@@ -138,7 +138,7 @@ E = {
               "först).", "alla")],
     "1.72": [("Trädet söks igenom med DFS och en stack. En nods barn läggs på stacken så att det vänstra barnet hamnar "
               "överst. Nästa nod som tas ut är den översta.",
-              "Trädet söks igenom med DFS (vänster gren först) med en stack.", "alla")],
+              "Trädet söks igenom med DFS och en stack (vänster gren först).", "alla")],
     "1.73": [("Grafen söks igenom med DFS. Grannarna tas i bokstavsordning, och en nod som redan har besökts besöks "
               "inte igen.", "Grafen söks igenom med DFS (grannar i bokstavsordning).", "alla")],
     "1.74": [("En robot planerar hur den ska ta sig ur ett rum. Varje nod i trädet är ett läge, och barnen är lägen den "

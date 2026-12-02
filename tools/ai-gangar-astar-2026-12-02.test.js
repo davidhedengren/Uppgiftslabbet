@@ -110,7 +110,7 @@ test('vägar och summor i facit stämmer med figuren',()=>{
    const p=m[1].split(' → ');kontrolleraVäg(L,p,u.id);vägar++;
    if(m[2])a.equal(p.length-1,+m[2],u.id+' '+m[0]);if(m[4]){a.equal(vägkost(L,p),+m[4],u.id+' '+m[0]);a.equal(m[3].trim(),p.slice(1).map(x=>L.k(cell(x))).join(' + '),u.id);a.equal(+m[4],D[p.at(-1)],u.id);}
    if(m[6]){a.equal(p.length-1,+m[5],u.id);a.equal(vägkost(L,p),+m[6],u.id);}}
-  for(const m of t.matchAll(/(\d+(?: \+ \d+)+) = (\d+)/g)){summor++;a.equal(m[1].split(' + ').reduce((s,x)=>s+ +x,0),+m[2],u.id+' '+m[0]);}
+  for(const m of t.matchAll(/(?<!· )(?<!\d)(\d+(?: \+ \d+)+) = (\d+)/g)){summor++;a.equal(m[1].split(' + ').reduce((s,x)=>s+ +x,0),+m[2],u.id+' '+m[0]);}
   for(const m of t.matchAll(/([A-Z]\d: \d+(?:, [A-Z]\d: \d+){3,})/g)){if(/[A-Z]\d: (?:[6-9]|\d\d)/.test(m[1]))continue;for(const x of m[1].split(', ')){const[n,k]=x.split(': ');a.equal(L.k(cell(n)),+k,u.id+' '+m[0]);}}
  }}
  a.ok(vägar>=300&&summor>=300,`${vägar} vägar, ${summor} summor`);

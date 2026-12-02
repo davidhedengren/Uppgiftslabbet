@@ -188,7 +188,7 @@ E.update({
                'restider i minuter, och h(n) är fågelvägen till M omräknad till minuter.', 'alla')],
     '2.121': [('I åttapusslet flyttar man brickorna en i taget till den tomma rutan, tills de står i ordning 1–8. En AI löser '
                'pusslet med A*. Varje drag kostar 1, och h(n) är antalet brickor som står på fel plats (den tomma rutan räknas '
-               'inte).', 'Åttapusslet löses med A*. Varje drag kostar 1, och h(n) är antalet brickor som står på fel plats.',
+               'inte).', '8-pusslet löses med A*. Varje drag kostar 1, och h(n) är antalet brickor som står på fel plats.',
                'alla'),
               ('Bilden visar startläget och de fyra lägen som nås med ett drag: läge 1 när den tomma rutan flyttas uppåt, läge '
                '2 åt höger, läge 3 nedåt och läge 4 åt vänster.',
