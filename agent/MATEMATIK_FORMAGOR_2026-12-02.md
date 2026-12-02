@@ -40,6 +40,14 @@ mätvärden i ett sammanhang behåller modellering, medan en förändringsfaktor
 textproblem på C- och A-nivå där eleven själv bygger ekvationen ur en beskrivning (ram runt ett foto, gång runt en
 gräsyta, skugga från en gatlampa) får problemlösning i stället för modellering.
 
+**Tillägg för Ma3c.** Derivata, integral och extremvärden i en given modell (höjd, vinst, flöde, hastighet) är
+procedur, och begrepp när derivatans eller integralens betydelse prövas. Modellering står kvar när eleven tolkar
+\(f'(a)\), en integral eller en definitionsmängd i sammanhanget, bestämmer en exponentialmodell ur mätvärden,
+värderar modellens giltighet eller själv bygger en funktion för ett verkligt föremål (låda, burk, hage, affisch,
+fönster, ränna) eller ett linjärt optimeringsproblem ur en beskrivning. Rena geometriska optimeringar (rektangel under
+en parabel, två tal med given summa, en tråd till kvadrat och cirkel) och trianglar i vardagsfigurer får procedur,
+med problemlösning på C och A. Sinus-, cosinus- och areasatsen i tillämpningar är procedur.
+
 Taggarna styr förmågefiltret på övningsbladet. Ingen fråga, inget facit, ingen nivå, poäng eller självrättning är
 ändrad.
 
@@ -256,4 +264,73 @@ Taggarna styr förmågefiltret på övningsbladet. Ingen fråga, inget facit, in
 | Växla mellan text, graf och formel | – | 1.1238 | – |
 | Vård och omsorg: modeller, ekvationssystem och geometri | 5.146, 5.32, 5.34, 5.37, 5.42, 5.44, 5.45, 5.58, 5.55, 5.68 | – | – |
 | Vård och omsorg: statistik | 5.38, 5.41, 5.48, 5.53, 5.65, 5.66, 5.175, 5.180, 5.46, 5.64, 5.47 | – | – |
+
+### mato1
+
+535 granskade uppgifter, 381 ändrade. Modellering 522 → 143. Nya taggar per uppgift finns i fixturen.
+
+| Delmoment | Modellering bort | Problemlösning bort (E) | Annan ändring |
+|---|---|---|---|
+| Ackumulerad mängd från förändringshastighet | 3.777, 3.431, 3.48 | – | – |
+| Analysera funktioner med digitalt verktyg | 2.320, 2.321 | – | – |
+| Andraderivatans tecken och grafens form | 3.1180 | – | – |
+| Använda cosinussatsen | 4.309, 4.312 | – | – |
+| Använda sinussatsen | 4.273, 4.310 | – | – |
+| Area med integraler | 3.280 | – | – |
+| Areasatsen | 4.311, 4.567 | – | – |
+| Areasatsen i sammansatta figurer och omvända problem | 4.508 | – | – |
+| Areor i tillämpningar | 4.110, 4.13, 4.274, 4.315, 4.78, 4.83, 4.98 | – | – |
+| Avstånd och triangulering | 4.03, 4.08, 4.106, 4.116, 4.126, 4.248, 4.275, 4.58, 4.480, 4.598 | – | – |
+| Beräkna derivatans värde | 2.1262 | – | – |
+| Beräkna geometriska summor | 4.80 | – | – |
+| Bestämma primitiva funktioner | 3.1014, 3.1016 | – | – |
+| Derivata i exponentialmodeller | 2.544, 2.720, 2.721, 2.790, 2.794, 2.795 | – | – |
+| Derivata som förändringshastighet | 2.601, 2.620, 2.708, 2.736, 3.1044, 3.649, 3.956, 2.814 | – | – |
+| Derivatan är proportionell mot funktionsvärdet | 2.1120 | – | – |
+| Derivatans definition | 2.808 | – | – |
+| Derivera a^x | 2.1265, 2.1270 | – | – |
+| Derivera e^kx | 2.757, 3.1079, 3.1080 | – | – |
+| Ekonomisk optimering | 3.348, 3.350, 3.373, 3.378, 3.384, 3.400, 3.409, 3.414, 3.436, 3.453, 3.521, 3.527, 3.563, 3.811, 3.98, 3.68 | 3.38 | – |
+| Ekvationer med absolutbelopp | 1.1001 | – | – |
+| Exponentialmodeller med e och ln | 2.164, 2.240, 2.588, 2.733, 2.734, 2.781, 2.783, 2.784, 3.655, 3.656, 2.793, 2.796, 2.798, 3.454 | – | – |
+| Extrempunkter med parameter | 3.775 | – | – |
+| Extremvärden och värdemängd | 3.1001, 3.1048, 3.1091, 3.892, 3.896, 3.912, 3.917 | – | – |
+| Fördjupad linjär optimering | 4.34 | – | – |
+| Fördjupade tangentproblem | 3.774, 3.776 | – | – |
+| Genomsnittlig förändringshastighet i sammanhang | 2.1271, 2.1273, 2.551, 2.385 | – | – |
+| Geometriska summor i tillämpningar | 4.602, 4.170, 4.173, 4.179, 4.228, 4.229, 4.230, 4.234, 4.235, 4.236, 4.299, 4.30, 4.35, 4.75, 4.95, 4.233 | – | – |
+| Geometriska talföljder | 4.231 | – | – |
+| Grafisk optimering | 4.172, 4.19, 4.255, 4.307, 5.17 | – | – |
+| Gränsvärden med parameter | – | 1.436 | – |
+| Integral som area under en graf | 3.1255 | – | – |
+| Integraler med digitalt verktyg | 3.590, 3.592 | – | – |
+| Integralkalkylens huvudsats | 3.1100 | – | – |
+| Läsa av sekanter och tangenter i grafer | 1.828 | – | – |
+| Lådor, burkar och volymer | 3.271, 3.393, 3.442, 3.230, 3.446 | – | – |
+| Lösa ekvationer med derivata | 2.1188 | – | – |
+| Lösa trigonometriska ekvationer | 4.582, 4.607 | – | – |
+| Naturliga logaritmer och ekvationer | 2.144, 2.149, 2.234, 2.543 | – | – |
+| Optimering i givna modeller | 3.165, 3.349, 3.371, 3.372, 3.374, 3.377, 3.379, 3.381, 3.382, 3.439, 3.441, 3.456, 3.460, 3.561, 3.570, 3.821, 3.438, 3.445, 3.529, 3.383, 3.523, 3.576, 3.736, 3.797 | – | – |
+| Polynom i figurer och begrepp | 1.861, 1.986, 1.893 | – | – |
+| Primitiv funktion genom en given punkt | 3.944 | – | – |
+| Rationella uttryck i problemlösning | 1.141, 1.492, 1.510 | – | – |
+| Rationella uttryck i tillämpningar och grafer | 1.851, 1.854 | – | – |
+| Rektanglar och trianglar i figurer | 2.689, 3.153, 3.20, 3.169, 3.177, 3.181, 3.189, 3.193, 3.296, 3.297, 3.341, 3.342, 3.344, 3.398, 3.437, 3.26, 3.401, 3.406, 3.415, 3.450, 3.451, 3.558, 3.568, 3.569, 3.571, 3.62, 3.787, 3.86, 3.234, 3.394, 3.395, 3.455, 3.524 | – | – |
+| Räkna med rationella uttryck | 1.973 | – | – |
+| Rörelse och hastighet | 2.351, 3.1250, 3.447, 3.522, 3.526, 3.560, 3.564, 3.578, 3.650, 3.652, 3.653, 3.266, 3.294 | – | – |
+| Sekant, tangent och gränsvärde | 1.572 | – | – |
+| Sinussatsen med två fall | 4.38 | – | – |
+| Skriva a^x med basen e | 2.04 | – | – |
+| Sträcka och förflyttning från hastighet | 3.06, 3.102, 3.108, 3.114, 3.124, 3.128, 3.136, 3.140, 3.144, 3.148, 3.164, 3.176, 3.180, 3.188, 3.248, 3.252, 3.264, 3.270, 3.12, 3.132, 3.152, 3.18, 3.24, 3.256, 3.172, 3.192, 3.290, 3.291, 3.293, 3.30, 3.325, 3.326, 3.329, 3.330, 3.331, 3.36, 3.433, 3.435, 3.481, 3.482, 3.483, 3.484, 3.488, 3.490, 3.492, 3.493, 3.494, 3.495, 3.496, 3.498, 3.499, 3.546, 3.549, 3.550, 3.593, 3.594, 3.595, 3.596, 3.597, 3.598, 3.60, 3.600, 3.601, 3.603, 3.604, 3.605, 3.608, 3.609, 3.66, 3.72, 3.783, 3.796, 3.806, 3.90, 3.96, 3.292, 3.432, 3.542, 3.332, 3.434, 3.735, 3.794 | – | – |
+| Ställa upp optimeringsproblem | 4.181, 4.220, 4.222, 4.253, 4.254, 4.258, 4.259, 4.260, 4.266, 4.267, 4.268, 4.269, 4.187 | – | – |
+| Stängsel och inhägnader | 3.272 | – | – |
+| Största och minsta värde på ett intervall | 3.1263, 3.380, 3.197, 3.403, 3.452 | – | – |
+| Talet e i grafer och modeller | 2.1284 | – | – |
+| Teckenstudium | 3.1055, 3.877, 3.888, 3.971, 3.980 | – | – |
+| Tolka derivata i modeller | 3.651, 3.654 | – | – |
+| Tolka integraler i tillämpningar | 3.168, 3.42, 3.485, 3.486, 3.487, 3.491, 3.500, 3.602, 3.606, 3.607, 3.815, 3.200, 3.78 | – | – |
+| Tolka och jämföra funktioner | 1.269, 1.270, 1.273 | – | – |
+| Trigonometri i rätvinkliga trianglar | 4.102, 4.104, 4.114, 4.118, 4.18, 4.250, 4.308, 4.313, 4.43, 4.48, 4.487, 4.488, 4.489, 4.53, 4.585, 4.68, 4.485, 4.490, 4.586, 4.589 | – | – |
+| Välja metod | 4.108, 4.23, 4.249, 4.314, 4.63, 4.73 | – | – |
+| Återskapa funktion från derivata | 3.1258, 3.898, 3.899, 3.1261 | – | – |
 
