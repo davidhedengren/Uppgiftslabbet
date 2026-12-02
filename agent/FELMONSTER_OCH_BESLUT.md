@@ -3976,3 +3976,7 @@ Figurer har ingen notis om att de är schematiska (”Schematisk figur”, ”Sc
 ### Fy1 · tyngdkraften i tyngdpunkten i roterade lådor (2026-12-02)
 
 Kraftpilen mg börjar i lådans tyngdpunkt, beräknad ur lådans rotation (felrapport 3.634, 3.635, 3.673, 3.714, 3.716: mallen hade fel tecken på 17·sin θ). [Logg](FELRAPPORTER_2026-12-02_0858.md), skydd `tools/fy1-tyngdkraft-lada-2026-12-02.test.js`.
+
+### Matematik · förmågor, tredje omgången: modellering och problemlösning på E (2026-12-02)
+
+Modellering kräver att eleven själv formulerar, väljer, tolkar eller värderar ett samband i en verklig situation. Given formel eller modell, rak amortering, ränta, recept, enhetsbyten och trigonometri i vardagsfigurer är procedur. Problemlösning på E kräver en enkel egen idé, inte bara en standardmetod. Beslut per uppgift: `tools/fixtures/matematik-formagor-2026-12-02.json`. [Logg](MATEMATIK_FORMAGOR_2026-12-02.md), skydd `tools/matematik-formagor-2026-12-02.test.js`. Ma1 klar; övriga banker i tur och ordning.
