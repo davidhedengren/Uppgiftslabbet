@@ -24,3 +24,9 @@ R.update({
                        r'Bestäm båda lösningarna.')],
               'kg': 'Skriv först lösningen med det största \\(x\\)-värdet.'},
 })
+R.update({
+    # rata_linjens_ekvation
+    '1.66': {'ers': [(r'<strong>Endast svar.</strong>', r'<strong>Endast svar krävs.</strong>')]},
+    '1.58': {'ers': [(r'Bestäm alla möjliga värden på \(k\). Motivera.</p>', r'Bestäm alla möjliga värden på \(k\). Motivera ditt svar.</p>')]},
+    '1.1083': {'ers': [(r'på linjen \(y=2x-1\)?</p>', r'på linjen \(y=2x-1\)? Motivera ditt svar.</p>')]},
+})
