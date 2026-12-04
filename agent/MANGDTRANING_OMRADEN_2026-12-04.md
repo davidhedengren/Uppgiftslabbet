@@ -259,3 +259,22 @@ Området hade redan flera sammanhang (kyrktorn, lian, pendelur). De nya korten t
 | 2.645 | Pendlar på 0,25 m och 1,0 m: svängningar för den korta | period | 1 | 20 svängningar |
 
 Svaren blir desamma med g = 9,81. Kontroll: KaTeX gav 0 fel i 239 uttryck, två figurer justerades efter skärmdumpen och bankvalidatorn har inga anmärkningar.
+
+## Fy 2, Elektriska fält (`elektriska_falt`, 28 → 38 kort i elevträningen)
+
+Kondensatorerna är pausade i Kunskapsgymmet (beslut 2026-11-20). Därför handlar alla tio uppgifter om fält, kraft, potential och arbete, i familjen Elektrisk kraft och fältstyrka. Ett första utkast med sju kondensatoruppgifter ersattes innan det skrevs till banken. Området har nu 23 kort på nivå 1–2 (tidigare 13).
+
+| Id | Sammanhang och vad som söks | Nivå | Svar |
+|---|---|---:|---|
+| 3.613 | Jordens fält vid marken: spänningen mellan huvud och fötter | 1 | 270 V |
+| 3.614 | Elektrofilter, 40 kV över 10 cm: kraften på ett dammkorn | 2 | \(8{,}0\cdot10^{-10}\) N |
+| 3.615 | Elektron accelereras från vila genom 500 V: farten | 2 | \(1{,}3\cdot10^7\) m/s |
+| 3.616 | Väteatomen: kraften mellan proton och elektron | 2 | \(8{,}2\cdot10^{-8}\) N |
+| 3.617 | Flerval: kraftens riktning på en elektron mellan plattor | 1 | uppåt, mot den positiva plattan |
+| 3.618 | Dubbel laddning och dubbelt avstånd: nya kraften | 2 | 0,18 N |
+| 3.619 | Heliumkärna genom 4,0 kV: rörelseenergin | 1 | \(1{,}3\cdot10^{-15}\) J |
+| 3.620 | Oscilloskop: fältstyrkan som ger accelerationen \(10^{15}\) m/s² | 2 | \(5{,}7\cdot10^3\) V/m |
+| 3.621 | Flerval: var fältet runt en punktladdning är starkast | 1 | punkten A |
+| 3.622 | Arbetet från A till C när en del av vägen är vinkelrät mot fältet | 2 | \(2{,}4\cdot10^{-4}\) J |
+
+Inga konstanter står i texten. Svaren blir desamma med e = 1,60·10⁻¹⁹ C och mₑ = 9,11·10⁻³¹ kg. Kontroll: KaTeX gav 0 fel, en figur justerades efter skärmdumpen (etiketten krockade med en fältlinje) och bankvalidatorn har inga anmärkningar. Regressionstest: `tools/mangdtraning-omraden-2026-12-04.test.js` (kontrollerar också att inga kondensatorer kommit in).

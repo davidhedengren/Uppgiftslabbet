@@ -446,3 +446,33 @@ test('Fy2 pendlar: 2.638–2.645 räknas om med T = 2π√(L/g) och tål g = 9,8
   assert.equal(qf('2.645').svarVardesiffror, undefined);
   assert.equal(qf('2.642').alternativ.find((a) => a.ratt).txt, 'Den blir kortare.');
 });
+
+test('Fy2 elektriska fält: 3.613–3.622 utan kondensatorer, räknas om och tål avrundade konstanter', () => {
+  const qf = (id) => FY2V.find((x) => x.id === id);
+  for (let n = 613; n <= 622; n++) {
+    const q = qf(`3.${n}`);
+    assert.equal(q.omr, 'elektriska_falt', q.id);
+    assert.equal(q.familj, 'Elektrisk kraft och fältstyrka', q.id);
+    assert.notEqual(q.spel, false, q.id);
+    assert.doesNotMatch(q.t + q.s, /kondensator|kapacitans/i, `${q.id}: kondensatorer är pausade i Kunskapsgymmet`);
+    assert.equal(q.tillagd, 'mängdträning 2026-12-04');
+    assert.ok([1, 2].includes(q.traningsniva), q.id);
+    assert.doesNotMatch(q.t, /10\^\{-19\}|10\^\{-31\}|8\{,\}99/, `${q.id}: konstanter ska inte stå i texten`);
+  }
+  const tva = (x) => Number(Number(x).toPrecision(2));
+  const ok = (id, v) => assert.equal(tva(qf(id).rättSvar), tva(v), id);
+  ok('3.613', 150 * 1.8);
+  ok('3.614', 2.0e-15 * (40e3 / 0.1));
+  ok('3.618', (0.36 * 2) / 2 ** 2);
+  ok('3.622', 4.0e-6 * 2.0e3 * 0.03);
+  for (const e of [1.602e-19, 1.6e-19]) {
+    ok('3.616', (8.99e9 * e * e) / 5.3e-11 ** 2);
+    ok('3.619', 2 * e * 4.0e3);
+    for (const m of [9.109e-31, 9.11e-31]) {
+      ok('3.615', Math.sqrt((2 * e * 500) / m));
+      ok('3.620', (m * 1.0e15) / e);
+    }
+  }
+  assert.equal(qf('3.617').alternativ.find((a) => a.ratt).txt, 'Uppåt, mot den positiva plattan.');
+  assert.equal(qf('3.621').alternativ.find((a) => a.ratt).txt, 'Punkten A');
+});
