@@ -4022,3 +4022,5 @@ Räkna spelbara huvuduppgifter per elevsynligt område och kursspår vid påfyll
 Vid påfyllnad kan samma uppgift återkomma med nya tal och en annan inledning. Jämför vad eleven får veta, vilken storhet som söks och vilka beslut lösningen kräver. Bland tangentuppgifterna ersattes ett sådant utkast med en fråga om hur en kurva och ett linjestycke kan fogas ihop utan hörn. [Uppgifter och verifiering](MANGDTRANING_SJU_DELMOMENT_2026-12-04.md)
 
 I Ma 1a gav de tre ursprungliga skaluppgifterna samma två sidlängdsberäkningar. Vid påfyllnaden valdes även skalstock, area och val av ritningsskala. Ma 1a räknades separat eftersom just detta delmoment är knutet till spåret. [Fördelning och uppgiftsnummer](MANGDTRANING_FEM_DELMOMENT_2026-12-04.md)
+
+Vid påfyllnad av en viss träningsnivå ska antalet beräknas efter nivåfiltret för varje områdeskort och spår. I Ma 2c ingår exempelvis lådagram i samma kort som kvartiler och percentiler, vilket ger ett annat utgångsläge än i 2a och 2b. [Inventering för träningsnivå 3](TRANINGSNIVA3_FEM_OMRADEN_2026-12-04.md)

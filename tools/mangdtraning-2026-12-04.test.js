@@ -91,3 +91,37 @@ test('LC-kretsens energi och reaktans ger rätt maskinsvar i angivna enheter', (
   assert.equal(spole.svarEnhet, 'mH');
   assert.ok(Math.abs(2 * Math.PI * 400 * spole.rättSvar / 1000 - 50) < 1e-12);
 });
+
+test('De 24 nya nivå 3-uppgifterna kan väljas som egna träningsuppgifter', () => {
+  const serier = [
+    ['uppgifterma1.js', 2, 651, 655],
+    ['uppgifterma2.js', 4, 2156, 2159],
+    ['uppgiftermato2.js', 2, 738, 743],
+    ['uppgiftermatf1.js', 2, 726, 731],
+    ['uppgifter2.js', 4, 542, 544]
+  ];
+  for (const [fil, prefix, forsta, sista] of serier) {
+    const bank = uppgifter(fil);
+    for (let i = forsta; i <= sista; i++) {
+      const id = prefix + '.' + i;
+      const task = bank.find(q => q.id === id);
+      assert.equal(task.traningsniva, 3, id);
+      assert.equal(task.spel, true, id);
+      assert.equal(task.självrättning, true, id);
+    }
+  }
+});
+
+test('Ma 2 räknar om kvartilavståndet efter att det ändrade värdet sorterats om', () => {
+  const task = uppgifter('uppgifterma2.js').find(q => q.id === '4.2158');
+  function kvartilavstand(varden) {
+    const sorterade = [...varden].sort((a, b) => a - b);
+    const undre = (sorterade[1] + sorterade[2]) / 2;
+    const ovre = (sorterade[6] + sorterade[7]) / 2;
+    return ovre - undre;
+  }
+  const ovriga = [10, 12, 14, 16, 18, 20, 25, 30];
+  assert.equal(task.rättSvar, kvartilavstand([...ovriga, 35]) - kvartilavstand([...ovriga, 21]));
+  assert.equal(task.geogebra, true);
+  assert.equal(task.miniräknare, true);
+});
