@@ -65,3 +65,19 @@ R.update({
     '1.1195': {'ers': [(r'Om man tar femdubbla det första talet och drar bort det andra får man 23.',
                         r'Fem gånger det första talet minus det andra talet är 23.')]},
 })
+R.update({
+    # substitutionsmetoden
+    '1.60': {'ers': [(r'avgör sedan om systemet har någon annan lösning.</p>', r'avgör sedan om systemet har någon annan lösning. Motivera ditt svar.</p>')]},
+    '1.318': {'ers': [(r'Bestäm k.</p>', r'Bestäm \(k\).</p>')]},
+    '1.320': {'ers': [(r'saknar lösning för alla värden på b utom ett. För vilket värde på b har',
+                       r'saknar lösning för alla värden på \(b\) utom ett. För vilket värde på \(b\) har')]},
+    '1.904': {'ers': [(r'när hon sätter in y = 2x i den andra ekvationen?', r'när hon sätter in \(y=2x\) i den andra ekvationen?')]},
+    '1.905': {'ers': [(r'<p>Bestäm x i lösningen till systemet.</p>', r'<p>Bestäm \(x\) i lösningen till systemet.</p>')]},
+    '1.909': {'ers': [(r'<p>Vilket värde har y?</p>', r'<p>Vilket värde har \(y\)?</p>')]},
+    '1.911': {'ers': [(r'<p>Vad blir y när du löser ut y ur ekvationen', r'<p>Vad blir \(y\) när du löser ut \(y\) ur ekvationen')]},
+    '1.913': {'ers': [(r'<p>Bestäm den punkt (x, y) som uppfyller båda ekvationerna. Använd substitution.</p>',
+                       r'<p>Bestäm den punkt \((x,y)\) som uppfyller båda ekvationerna. Använd substitutionsmetoden.</p>')]},
+    '1.915': {'ers': [(r'<p>Bestäm a.</p>', r'<p>Bestäm \(a\).</p>')]},
+    '1.916': {'ers': [(r'en lösning till systemet?</p>', r'en lösning till systemet? Motivera ditt svar.</p>')]},
+    '1.1210': {'ers': [(r'<p>Bestäm x-koordinaterna för', r'<p>Bestäm \(x\)-koordinaterna för')]},
+})
