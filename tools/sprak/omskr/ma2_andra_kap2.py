@@ -131,3 +131,18 @@ R.update({
                        r'<p>En punkt \(P=(x,0)\) ligger på \(x\)-axeln. Avståndet från \(P\) till \(A=(1,3)\) är exakt 2 längdenheter större än avståndet från \(P\) till \(B=(7,3)\).</p><p>Bestäm \(x\)-koordinaten för \(P\).</p>')]},
     '2.1211': {'ers': [(r'en lösning till \(\sqrt{x+2}=x-4\)?</p>', r'en lösning till \(\sqrt{x+2}=x-4\)? Motivera ditt svar.</p>')]},
 })
+R.update({
+    # kvadratkomplettering
+    '2.718': {'ers': [(r'för alla x mellan −3 och 3.', r'för alla \(x\) mellan −3 och 3.'),
+                      (r'Vilket är det minsta möjliga k? I vilken punkt nuddar linjen då kurvan? Ange först k och sedan punktens x- och y-koordinat. Lös uppgiften utan derivata.',
+                       r'Vilket är det minsta möjliga \(k\)? I vilken punkt nuddar linjen då kurvan? Lös uppgiften utan derivata.'),
+                      (r'Jasmin kontrollerar bara vid x = −3 och x = 3 och får att k = 6 räcker.', r'Jasmin kontrollerar bara vid \(x=-3\) och \(x=3\) och får att \(k=6\) räcker.'),
+                      (r'Hur långt under kurvan ligger linjen som mest när k = 6?', r'Hur långt under kurvan ligger linjen som mest när \(k=6\)?'),
+                      (r'Bestäm det minsta k som gör att linjen', r'Bestäm det minsta \(k\) som gör att linjen'),
+                      (r'Ange först k och sedan beröringspunktens x- och y-koordinat.', r'Ange först \(k\) och sedan beröringspunktens \(x\)- och \(y\)-koordinat.'),
+                      (r'<p>När k = 6, hur långt', r'<p>När \(k=6\), hur långt')]},
+    '2.1003': {'ers': [(r'<p>Kvadratkomplettera \(x^2+2x+5\), alltså skriv uttrycket som en jämn kvadrat plus ett tal.</p>', r'<p>Skriv \(x^2+2x+5\) som en jämn kvadrat plus ett tal.</p>')]},
+    '2.1004': {'ers': [(r'<p>Uttrycket \(x^2-4x+7\) ska skrivas på kvadratkompletterad form. Hur ser det ut då?</p>', r'<p>Skriv \(x^2-4x+7\) på kvadratkompletterad form.</p>')]},
+    '2.1006': {'ers': [(r'så att x bara finns på ett ställe, i en kvadrat.', r'så att \(x\) bara finns på ett ställe, i en kvadrat.')]},
+    '2.1233': {'ers': [(r'<p>Grafen visar funktionen \(f(x)=x^2+bx+c\). Grafens minimipunkt är markerad.</p>', r'<p>Figuren visar grafen till funktionen \(f(x)=x^2+bx+c\), där minimipunkten är markerad.</p>')]},
+})
