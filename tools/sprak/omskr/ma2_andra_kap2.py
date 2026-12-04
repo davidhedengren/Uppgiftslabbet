@@ -146,3 +146,323 @@ R.update({
     '2.1006': {'ers': [(r'så att x bara finns på ett ställe, i en kvadrat.', r'så att \(x\) bara finns på ett ställe, i en kvadrat.')]},
     '2.1233': {'ers': [(r'<p>Grafen visar funktionen \(f(x)=x^2+bx+c\). Grafens minimipunkt är markerad.</p>', r'<p>Figuren visar grafen till funktionen \(f(x)=x^2+bx+c\), där minimipunkten är markerad.</p>')]},
 })
+
+# funktionsskrivsatt_rep
+R.update({
+    '2.176': {'ers': [
+        (r'Grafen visar \(y=f(x)\).',
+         r'Figuren visar grafen till funktionen \(f\).'),
+    ]},
+    '2.177': {'ers': [
+        (r'<p>För \(f(x)=x^2-2x\), jämför \(f(-2)\) och \(f(2)\).</p>',
+         r'<p>För funktionen \(f\) gäller att \(f(x)=x^2-2x\). Jämför \(f(-2)\) och \(f(2)\).</p>'),
+    ]},
+    '2.178': {'ers': [
+        (r'Grafen visar \(y=f(x)\).',
+         r'Figuren visar grafen till funktionen \(f\).'),
+    ]},
+    '2.179': {'ers': [
+        (r'Funktionen \(f\) ges av \(f(x)=',
+         r'För funktionen \(f\) gäller att \(f(x)='),
+        (r'<p>\(f(x)=3x^2-2\).</p>',
+         r'<p>För funktionen \(f\) gäller att \(f(x)=3x^2-2\).</p>'),
+    ]},
+    '2.180': {'ers': [
+        (r'<p>Tabellen visar ',
+         r'<p>I tabellen visas '),
+    ]},
+    '2.205': {'ers': [
+        (r'<p>För \(g(x)=x^2+4x-5\):</p>',
+         r'<p>För funktionen \(g\) gäller att \(g(x)=x^2+4x-5\).</p>'),
+        (r'<p>\(g(x)=x^2+4x-5\).</p>',
+         r'<p>För funktionen \(g\) gäller att \(g(x)=x^2+4x-5\).</p>'),
+    ]},
+    '2.206': {'ers': [
+        (r'Funktionerna \(f\) och \(g\) ges av',
+         r'För funktionerna \(f\) och \(g\) gäller att'),
+        (r'<p>\(f(x)=3x-5\) och \(g(x)=2x+4\).</p>',
+         r'<p>För funktionerna \(f\) och \(g\) gäller att \(f(x)=3x-5\) och \(g(x)=2x+4\).</p>'),
+    ]},
+    '2.207': {'ers': [
+        (r'<p>För \(f(x)=2x^2-3x+1\):</p>',
+         r'<p>För funktionen \(f\) gäller att \(f(x)=2x^2-3x+1\).</p>'),
+        (r'<p>\(f(x)=2x^2-3x+1\).</p>',
+         r'<p>För funktionen \(f\) gäller att \(f(x)=2x^2-3x+1\).</p>'),
+    ]},
+    '2.209': {'ers': [
+        (r'Funktionen \(g\) ges av \(g(x)=',
+         r'För funktionen \(g\) gäller att \(g(x)='),
+    ]},
+    '2.210': {'ers': [
+        (r'Funktionen \(f\) ges av \(f(x)=',
+         r'För funktionen \(f\) gäller att \(f(x)='),
+    ]},
+    '2.255': {'ers': [
+        (r'Bestäm x då',
+         r'Bestäm \(x\) då'),
+        (r'<p>För \(f(x)=3x-5\):</p>',
+         r'<p>För funktionen \(f\) gäller att \(f(x)=3x-5\).</p>'),
+        (r'<p>\(f(x)=3x-5\).</p>',
+         r'<p>För funktionen \(f\) gäller att \(f(x)=3x-5\).</p>'),
+    ]},
+    '2.383': {'ers': [
+        (r'Funktionen \(f\) ges av \(f(x)=',
+         r'För funktionen \(f\) gäller att \(f(x)='),
+        (r' Grafen visas nedan.',
+         r' Figuren visar grafen.'),
+    ]},
+    '2.385': {'ers': [
+        (r'Grafen visar \(y=f(x)\).',
+         r'Figuren visar grafen till funktionen \(f\).'),
+    ]},
+    '2.386': {'ers': [
+        (r'<p>För \(f(x)=x^2-9\), bestäm alla \(x\) där \(f(x)=0\).</p>',
+         r'<p>För funktionen \(f\) gäller att \(f(x)=x^2-9\). Bestäm alla \(x\) där \(f(x)=0\).</p>'),
+    ]},
+    '2.387': {'ers': [
+        (r'<p>Grafen visar höjden \(H(t)\) meter för ett föremål \(t\) sekunder efter start.</p>',
+         r'<p>Figuren visar höjden \(H(t)\) meter för ett föremål \(t\) sekunder efter start.</p>'),
+        (r'<p>Grafen visar höjden H(t) i meter, t sekunder efter start.</p>',
+         r'<p>Figuren visar höjden \(H(t)\) meter för ett föremål \(t\) sekunder efter start.</p>'),
+    ]},
+    '2.388': {'ers': [
+        (r'Funktionen \(g\) ges av \(g(x)=',
+         r'För funktionen \(g\) gäller att \(g(x)='),
+    ]},
+    '2.389': {'ers': [
+        (r'när x ökar med 1',
+         r'när \(x\) ökar med 1'),
+        (r'<p>För \(f(x)=3x+1\), lös \(f(2x)=f(x)+15\).</p>',
+         r'<p>För funktionen \(f\) gäller att \(f(x)=3x+1\). Lös \(f(2x)=f(x)+15\).</p>'),
+    ]},
+    '2.390': {'ers': [
+        (r'<p>För \(g(x)=2x^2-x+4\):</p>',
+         r'<p>För funktionen \(g\) gäller att \(g(x)=2x^2-x+4\).</p>'),
+        (r'<p>För \(g(x)=2x^2-x+4\), bestäm \(g(-2)\).</p>',
+         r'<p>För funktionen \(g\) gäller att \(g(x)=2x^2-x+4\). Bestäm \(g(-2)\).</p>'),
+        (r'<p>För \(g(x)=2x^2-x+4\), bestäm \(g(1)\).</p>',
+         r'<p>För funktionen \(g\) gäller att \(g(x)=2x^2-x+4\). Bestäm \(g(1)\).</p>'),
+    ]},
+    '2.391': {'ers': [
+        (r'a) Är kostnaden en funktion av parkeringstiden?<br>b) Är parkeringstiden en funktion av kostnaden? Motivera båda svaren.',
+         r'a) Avgör om kostnaden är en funktion av parkeringstiden.<br>b) Avgör om parkeringstiden är en funktion av kostnaden.<br>Motivera dina svar.'),
+    ]},
+    '2.392': {'ers': [
+        (r'<p>För \(f(x)=x^2+2x\), bestäm \(f(3)-f(1)\).</p>',
+         r'<p>För funktionen \(f\) gäller att \(f(x)=x^2+2x\). Bestäm \(f(3)-f(1)\).</p>'),
+    ]},
+    '2.393': {'ers': [
+        (r'Grafen visar \(y=f(x)\).',
+         r'Figuren visar grafen till funktionen \(f\).'),
+    ]},
+    '2.395': {'ers': [
+        (r'Grafen visar \(y=f(x)\).',
+         r'Figuren visar grafen till funktionen \(f\).'),
+    ]},
+    '2.397': {'ers': [
+        (r'Grafen visar \(y=f(x)\).',
+         r'Figuren visar grafen till funktionen \(f\).'),
+    ]},
+    '2.398': {'ers': [
+        (r'<p>För \(h(x)=x^2-16\), bestäm alla \(x\) där \(h(x)=0\).</p>',
+         r'<p>För funktionen \(h\) gäller att \(h(x)=x^2-16\). Bestäm alla \(x\) där \(h(x)=0\).</p>'),
+    ]},
+    '2.399': {'ers': [
+        (r'Grafen visar \(y=f(x)\).',
+         r'Figuren visar grafen till funktionen \(f\).'),
+    ]},
+    '2.401': {'ers': [
+        (r'Funktionen \(f\) ges av \(f(x)=',
+         r'För funktionen \(f\) gäller att \(f(x)='),
+        (r'<p>För \(f(x)=x^2+2\), bestäm \(f(4)\).</p>',
+         r'<p>För funktionen \(f\) gäller att \(f(x)=x^2+2\). Bestäm \(f(4)\).</p>'),
+        (r'<p>För \(f(x)=x^2+2\), lös \(f(x)=18\).</p>',
+         r'<p>För funktionen \(f\) gäller att \(f(x)=x^2+2\). Lös \(f(x)=18\).</p>'),
+    ]},
+    '2.402': {'ers': [
+        (r'Grafen visar \(y=f(x)\).',
+         r'Figuren visar grafen till funktionen \(f\).'),
+    ]},
+    '2.403': {'ers': [
+        (r'<p>Följande par av x- och y-värden är givna:</p>',
+         r'<p>Följande par av \(x\)- och \(y\)-värden är givna:</p>'),
+        (r'<p>Finns det något värde på \(a\) som gör att \(y\) kan beskrivas som en funktion av \(x\)? Motivera.</p>',
+         r'<p>Undersök om det finns något värde på \(a\) som gör att \(y\) kan beskrivas som en funktion av \(x\). Motivera ditt svar.</p>'),
+    ]},
+    '2.404': {'ers': [
+        (r'Grafen visar \(y=f(x)\).',
+         r'Figuren visar grafen till funktionen \(f\).'),
+    ]},
+    '2.406': {'ers': [
+        (r'<p>Beskriver sambandet en funktion av det första talet?</p>',
+         r'<p>Avgör om sambandet är en funktion av det första talet. Motivera ditt svar.</p>'),
+    ]},
+    '2.407': {'ers': [
+        (r'. Det gäller att \(f(g(2))=11\)',
+         r'. Dessutom är \(f(g(2))=11\)'),
+        (r'<p>\(f(x)=ax+b\), \(g(x)=2x-1\), \(f(g(2))=11\) och \(g(f(1))=9\). Bestäm',
+         r'<p>För funktionerna \(f\) och \(g\) gäller att \(f(x)=ax+b\) och \(g(x)=2x-1\). Dessutom är \(f(g(2))=11\) och \(g(f(1))=9\). Bestäm'),
+        (r'<p>För \(f(x)=3x+2\) och \(g(x)=2x-1\), beräkna',
+         r'<p>För funktionerna \(f\) och \(g\) gäller att \(f(x)=3x+2\) och \(g(x)=2x-1\). Beräkna'),
+        (r'Funktionerna \(f\) och \(g\) ges av',
+         r'För funktionerna \(f\) och \(g\) gäller att'),
+    ]},
+    '2.411': {'ers': [
+        (r'Grafen visar \(y=f(x)\).',
+         r'Figuren visar grafen till funktionen \(f\).'),
+    ]},
+    '2.413': {'ers': [
+        (r'Funktionen \(f\) ges av \(f(x)=',
+         r'För funktionen \(f\) gäller att \(f(x)='),
+        (r' Grafen visar bara \(-2\le x\le2\).',
+         r' Figuren visar grafen för \(-2\le x\le2\).'),
+        (r'<p>För \(f(x)=x^2-1\), bestäm \(f(f(0))\).</p>',
+         r'<p>För funktionen \(f\) gäller att \(f(x)=x^2-1\). Bestäm \(f(f(0))\).</p>'),
+        (r'<p>För \(f(x)=x^2-1\), bestäm \(f(f(2))\).</p>',
+         r'<p>För funktionen \(f\) gäller att \(f(x)=x^2-1\). Bestäm \(f(f(2))\).</p>'),
+    ]},
+    '2.414': {'ers': [
+        (r'Grafen visar \(y=f(x)\).',
+         r'Figuren visar grafen till funktionen \(f\).'),
+    ]},
+    '2.416': {'ers': [
+        (r'Grafen visar funktionen \(y=f(x)\).',
+         r'Figuren visar grafen till funktionen \(f\).'),
+    ]},
+    '2.417': {'ers': [
+        (r'Har Omar rätt? Motivera.</p>',
+         r'Har Omar rätt? Motivera ditt svar.</p>'),
+    ]},
+    '2.419': {'ers': [
+        (r'<p>\(f(x)=2x-1\), \(g(x)=-x+5\). ',
+         r'<p>För funktionerna \(f\) och \(g\) gäller att \(f(x)=2x-1\) och \(g(x)=-x+5\). '),
+        (r'Funktionerna \(f\) och \(g\) ges av',
+         r'För funktionerna \(f\) och \(g\) gäller att'),
+        (r' Graferna visas nedan.',
+         r' Figuren visar graferna.'),
+    ]},
+    '2.420': {'ers': [
+        (r'Funktionen \(f\) ges av \(f(x)=',
+         r'För funktionen \(f\) gäller att \(f(x)='),
+        (r' En del av grafen visas.',
+         r' Figuren visar en del av grafen.'),
+        (r'<p>För \(f(x)=2x-1\), bestäm \(f(4)\).</p>',
+         r'<p>För funktionen \(f\) gäller att \(f(x)=2x-1\). Bestäm \(f(4)\).</p>'),
+    ]},
+    '2.421': {'ers': [
+        (r'=2,5\)',
+         r'=2{,}5\)'),
+        (r'Grafen visar \(y=f(x)\).',
+         r'Figuren visar grafen till funktionen \(f\).'),
+    ]},
+    '2.422': {'ers': [
+        (r'<p>För funktionen \(f(x)=3x+2\), skriv',
+         r'<p>För funktionen \(f\) gäller att \(f(x)=3x+2\). Skriv'),
+    ]},
+    '2.423': {'ers': [
+        (r'Grafen visar \(y=f(x)\).',
+         r'Figuren visar grafen till funktionen \(f\).'),
+    ]},
+    '2.425': {'ers': [
+        (r'Grafen visar \(y=f(x)\).',
+         r'Figuren visar grafen till funktionen \(f\).'),
+    ]},
+    '2.426': {'ers': [
+        (r'Funktionen \(f\) ges av \(f(x)=',
+         r'För funktionen \(f\) gäller att \(f(x)='),
+        (r'<p>För \(f(x)=-4x+9\), bestäm \(f(2)\).</p>',
+         r'<p>För funktionen \(f\) gäller att \(f(x)=-4x+9\). Bestäm \(f(2)\).</p>'),
+        (r'<p>För \(f(x)=-4x+9\), bestäm \(f(-1)\).</p>',
+         r'<p>För funktionen \(f\) gäller att \(f(x)=-4x+9\). Bestäm \(f(-1)\).</p>'),
+        (r'<p>För \(f(x)=-4x+9\), lös \(f(x)=5\).</p>',
+         r'<p>För funktionen \(f\) gäller att \(f(x)=-4x+9\). Lös \(f(x)=5\).</p>'),
+    ]},
+    '2.427': {'ers': [
+        (r'Grafen visar funktionen \(y=f(x)\).',
+         r'Figuren visar grafen till funktionen \(f\).'),
+    ]},
+    '2.428': {'ers': [
+        (r'Bestäm f(3).</p>',
+         r'Bestäm \(f(3)\).</p>'),
+        (r'<p>Vilket x-värde ger f(x) = 4?</p>',
+         r'<p>Vilket \(x\)-värde ger \(f(x)=4\)?</p>'),
+        (r'<p>Tabellen visar värden för funktionen f.</p>',
+         r'<p>I tabellen visas några värden för funktionen \(f\).</p>'),
+        (r'<p>Tabellen visar ',
+         r'<p>I tabellen visas '),
+    ]},
+    '2.429': {'ers': [
+        (r'Grafen visar \(y=f(x)\).',
+         r'Figuren visar grafen till funktionen \(f\).'),
+    ]},
+    '2.430': {'ers': [
+        (r'Funktionen \(f\) ges av \(f(x)=',
+         r'För funktionen \(f\) gäller att \(f(x)='),
+        (r' Grafen visar bara en del av funktionen.',
+         r' Figuren visar bara en del av grafen.'),
+        (r'<p>För \(f(x)=3x-1\), bestäm \(f(4)\).</p>',
+         r'<p>För funktionen \(f\) gäller att \(f(x)=3x-1\). Bestäm \(f(4)\).</p>'),
+    ]},
+    '2.431': {'ers': [
+        (r'Grafen visar \(y=f(x)\).',
+         r'Figuren visar grafen till funktionen \(f\).'),
+    ]},
+    '2.433': {'ers': [
+        (r'Funktionen \(f\) ges av \(f(x)=',
+         r'För funktionen \(f\) gäller att \(f(x)='),
+        (r'<p>För \(f(x)=5-3x\), bestäm \(f(-2)\).</p>',
+         r'<p>För funktionen \(f\) gäller att \(f(x)=5-3x\). Bestäm \(f(-2)\).</p>'),
+        (r'<p>För \(f(x)=5-3x\), bestäm \(f(4)\).</p>',
+         r'<p>För funktionen \(f\) gäller att \(f(x)=5-3x\). Bestäm \(f(4)\).</p>'),
+        (r'<p>För \(f(x)=5-3x\), lös \(f(x)=2\).</p>',
+         r'<p>För funktionen \(f\) gäller att \(f(x)=5-3x\). Lös \(f(x)=2\).</p>'),
+    ]},
+    '2.434': {'ers': [
+        (r'Grafen visar \(y=f(x)\).',
+         r'Figuren visar grafen till funktionen \(f\).'),
+    ]},
+    '2.435': {'ers': [
+        (r'<p>Kan motståndet i tabellen ses som en funktion av temperaturen?</p>',
+         r'<p>Avgör om motståndet kan ses som en funktion av temperaturen. Motivera ditt svar.</p>'),
+        (r'<p>Tabellen visar ',
+         r'<p>I tabellen visas '),
+    ]},
+    '2.436': {'ers': [
+        (r'Ange x- och y-koordinat.',
+         r'Ange \(x\)- och \(y\)-koordinat.'),
+        (r'<p>Tabellen visar ',
+         r'<p>I tabellen visas '),
+    ]},
+    '2.437': {'ers': [
+        (r'Grafen visar \(y=f(x)\).',
+         r'Figuren visar grafen till funktionen \(f\).'),
+    ]},
+    '2.439': {'ers': [
+        (r'Grafen visar \(y=f(x)\).',
+         r'Figuren visar grafen till funktionen \(f\).'),
+    ]},
+    '2.530': {'ers': [
+        (r'Funktionen \(f\) ges av \(f(x)=',
+         r'För funktionen \(f\) gäller att \(f(x)='),
+    ]},
+    '2.550': {'ers': [
+        (r'Funktionen \(f\) ges av \(f(x)=',
+         r'För funktionen \(f\) gäller att \(f(x)='),
+    ]},
+    '2.589': {'ers': [
+        (r'Funktionen \(f\) ges av \(f(x)=',
+         r'För funktionen \(f\) gäller att \(f(x)='),
+    ]},
+    '2.591': {'ers': [
+        (r'<p>Tabellen visar ',
+         r'<p>I tabellen visas '),
+    ]},
+    '2.592': {'ers': [
+        (r'Funktionen \(f\) ges av \(f(x)=',
+         r'För funktionen \(f\) gäller att \(f(x)='),
+    ]},
+    '2.593': {'ers': [
+        (r'<p>\(f(x)=x+3\) och \(g(x)=2x\).</p>',
+         r'<p>För funktionerna \(f\) och \(g\) gäller att \(f(x)=x+3\) och \(g(x)=2x\).</p>'),
+    ]},
+})
