@@ -106,13 +106,18 @@ const cases=[
  ["7.181",()=>((.3*450*((.3*450*100+.5*4180*30)/(.3*450+.5*4180))+.2*2400*30)/(.3*450+.2*2400))],
  ["7.187",()=>((.290*450*(180-38)-.095*900*(38-10))/(.250*(38-10)))],
  ["7.188",()=>((.105*900+.185*4180+.017*840)*(35-10.5)/(.215*(330-35)))],
+ // varierade kort 2026-12-04 (tools/bygg-fy1-varme-fasandring-2026-12-04.py)
+ ["7.240",()=>2.0*4180*50/1000],["7.241",()=>1.2*385*80/1000],["7.242",()=>20900/(4180*0.5)],["7.244",()=>0.012*450*200],
+ ["7.245",()=>6000/(0.4*25)],["7.246",()=>250000/(4180*30)],["7.247",()=>0.05*900*180],["7.248",()=>1.2*4180*85/2000],["7.249",()=>50],
+ ["7.250",()=>49500/2167],["7.251",()=>334400/450000*100],["7.252",()=>4180*60*2/3600],["7.253",()=>18000/(0.3*20)],["7.254",()=>2.5*45/25],
+ ["7.255",()=>(112.5*95+1344*18)/(112.5+1344)],["7.256",()=>4180*150*50/1600/3600],["7.257",()=>0.6*375000/(450*8)],
 ];
-test('Värme: självrättningens svar följer 102 beräkningsmodeller från givna värden',()=>{
+test('Värme: självrättningens svar följer 119 beräkningsmodeller från givna värden',()=>{
  let fields=0;
  for(const[id,f]of cases){const t=q(id),raw=f(),xs=Array.isArray(raw)?raw:[raw];
  const vs=Array.isArray(t.rättSvar)?t.rättSvar:[t.rättSvar];assert.equal(vs.length,xs.length,id);
  xs.forEach((v,i)=>{assert.ok(Math.abs(v-vs[i])<=1e-12*Math.max(Math.abs(v),1e-12),id+' del '+i+' '+vs[i]+' / '+v);fields++;});}
- assert.equal(fields,138);
+ assert.equal(fields,155);
 });
 function written(part){
  const s=part.s.replace(/<[^>]*>/g,' ').replace(/\{,\}/g,'.').replace(/\\cdot\s*10\^\{(-?\d+)\}/g,'e$1');
@@ -132,12 +137,12 @@ test('Värme: skrivna slutsvar har den avrundning som frågan ber om',()=>{
  xs.forEach((v,i)=>{const part=t.spelDelar?t.spelDelar[i]:t,shown=written(part),want=rounding(part.fraga||part.t,v);
  const tol=Array.isArray(t.tolerans)?t.tolerans[i]:t.tolerans;
  if(want===null ? Math.abs(shown-v)>tol+1e-12 : Math.abs(shown-want)>1e-10*Math.max(Math.abs(want),1e-12))failures.push({id,part:i,shown,want});fields++;});}
- assert.equal(fields,138);assert.deepEqual(failures,[]);
+ assert.equal(fields,155);assert.deepEqual(failures,[]);
 });
 
 test('Värme: varje delkort har egen fråga och en egen förklaring',()=>{
- const tasks=c.window.BANK.filter(q=>q.omr==='varme');assert.equal(tasks.length,128);
- for(const t of tasks){assert.doesNotMatch(t.s,/<ol|facit-steglista/);
+ const tasks=c.window.BANK.filter(q=>q.omr==='varme');assert.equal(tasks.length,146);
+ for(const t of tasks){if(!/^7\.2[45]\d$/.test(t.id))assert.doesNotMatch(t.s,/<ol|facit-steglista/); // 7.240–7.257: nya kort 2026-12-04 enligt FACITMALL
   for(const d of t.spelDelar||[]){assert.ok(d.t&&d.s,t.id);assert.doesNotMatch(d.t,/samma tid|svaret i|från [a-c]\)/i,t.id);}
  }
 });

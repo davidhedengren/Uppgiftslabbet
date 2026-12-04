@@ -88,13 +88,18 @@ const cases=[
  ["7.223",()=>([(0.2*4.18*35-0.065*(2.2*8+334))/((0.2+0.065)*4.18),.065*(2.2*8+334)/(4.18*35)])],
  ["7.224",()=>([.056*(105+.235*(962-20))/(4.18*(20-10)),.056*(105+.235*(962-100))/(4.18*(100-10)+2260)])],
  ["7.131",()=>(0)],
+ // varierade kort 2026-12-04 (tools/bygg-fy1-varme-fasandring-2026-12-04.py)
+ ["7.260",()=>334*0.25],["7.261",()=>2260*0.4],["7.262",()=>50/334],["7.264",()=>90],["7.265",()=>1130/2260],["7.266",()=>46],
+ ["7.268",()=>2.1*0.3*10+334*0.3],["7.269",()=>4.18*0.5*80+2260*0.5],["7.270",()=>2260*0.4*1000/2200],["7.271",()=>334*0.04+4.18*0.04*8],
+ ["7.272",()=>2260*0.02+4.18*0.02*60],["7.273",()=>334*0.2*1000/600],["7.274",()=>-(120-334*0.3)/(2.1*0.3)],["7.275",()=>41.8/(334+4.18*5)],
+ ["7.276",()=>4.18*2*45/(2260+4.18*40)],["7.277",()=>1.5*(2.1*20+334+4.18*100+2260)],
 ];
 test('Fasändring: självrättningens svar följer 86 beräkningsmodeller från givna värden',()=>{
  let fields=0;
  for(const[id,f]of cases){const t=q(id),raw=f(),xs=Array.isArray(raw)?raw:[raw];
  const vs=Array.isArray(t.rättSvar)?t.rättSvar:[t.rättSvar];assert.equal(vs.length,xs.length,id);
  xs.forEach((v,i)=>{assert.ok(Math.abs(v-vs[i])<=1e-12*Math.max(Math.abs(v),1e-12),id+' del '+i+' '+vs[i]+' / '+v);fields++;});}
- assert.equal(fields,115);
+ assert.equal(fields,131);
 });
 function written(part){
  const s=part.s.replace(/<[^>]*>/g,' ').replace(/\{,\}/g,'.').replace(/\\cdot\s*10\^\{(-?\d+)\}/g,'e$1');
@@ -114,13 +119,14 @@ test('Fasändring: skrivna slutsvar har den avrundning som frågan ber om',()=>{
  xs.forEach((v,i)=>{const part=t.spelDelar?t.spelDelar[i]:t,shown=written(part),want=rounding(part.fraga||part.t,v);
  const tol=Array.isArray(t.tolerans)?t.tolerans[i]:t.tolerans;
  if(want===null ? Math.abs(shown-v)>tol+1e-12 : Math.abs(shown-want)>1e-10*Math.max(Math.abs(want),1e-12))failures.push({id,part:i,shown,want});fields++;});}
- assert.equal(fields,115);assert.deepEqual(failures,[]);
+ assert.equal(fields,131);assert.deepEqual(failures,[]);
 });
 
 test('Fasändring: varje delkort har egen fråga och en egen förklaring',()=>{
- const tasks=c.window.BANK.filter(q=>q.omr==='fasandring');assert.equal(tasks.length,104);
+ const tasks=c.window.BANK.filter(q=>q.omr==='fasandring');assert.equal(tasks.length,122);
  // 7.221 (fellogg 2026-11-11), 7.231 och 7.129–7.130 (korta facit 2026-11-22) följer agent/FACITMALL.md (steglista), som är standard sedan 2026-11-04. Äldre fasändringsfacit görs om efter hand.
- for(const t of tasks){if(['7.221','7.231','7.129','7.130'].includes(t.id))assert.match(t.s,/facit-steglista/);else assert.doesNotMatch(t.s,/<ol|facit-steglista/);
+ for(const t of tasks){if(['7.221','7.231','7.129','7.130'].includes(t.id)||/^7\.2[67]\d$/.test(t.id)) // 7.260–7.277: nya kort 2026-12-04 enligt FACITMALL
+ assert.match(t.s,/facit-steglista/);else assert.doesNotMatch(t.s,/<ol|facit-steglista/);
   for(const d of t.spelDelar||[]){assert.ok(d.t&&d.s,t.id);assert.doesNotMatch(d.t,/samma tid|svaret i|från [a-c]\)/i,t.id);}
  }
 });
