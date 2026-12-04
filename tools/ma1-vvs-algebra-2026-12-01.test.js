@@ -46,10 +46,11 @@ test('Plåtdetaljen (grund, lösa problem 4) går ihop geometriskt',()=>{
   assert.equal(q.rättSvar[0],'3x+14');assert.equal(q.rättSvar[1],12);
 });
 
-test('Miniräknare enligt lärarens märkning',()=>{
+test('Miniräknare enligt lärarens märkning och decemberbeslutet om produkter och flerstegsberäkningar',()=>{
   const med=Array.from(ny.filter(q=>q.miniräknare)).map(q=>q.kallaBlad.blad+' '+q.kallaBlad.uppgift).sort();
-  assert.deepEqual(med,['Blad 4 – Mönster, formler och problemlösning 7','Blad 4 – Mönster, formler och problemlösning 8',
+  assert.deepEqual(med,['Blad 4 – Mönster, formler och problemlösning 1','Blad 4 – Mönster, formler och problemlösning 7','Blad 4 – Mönster, formler och problemlösning 8',
     'Formler 11','Formler 12','Formler 13','Formler 14','Formler 15','Formler 17','Formler 9',
-    'Förenkla och tolka uttryck 15','Lösa problem med ekvationer 3','Lösa problem med ekvationer 5','Uppgifter på C–A-nivå 14']);
+    'Förenkla och tolka uttryck 15','Lösa ekvationer 14','Lösa ekvationer 18','Lösa ekvationer 5','Lösa ekvationer 7',
+    'Lösa problem med ekvationer 3','Lösa problem med ekvationer 5','Mönster och talföljder 2','Uppgifter på C–A-nivå 14']);
   assert.ok(ny.every(q=>q.geogebra===false));
 });

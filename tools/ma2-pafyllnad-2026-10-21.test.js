@@ -28,7 +28,7 @@ test('Standardavvikelse: Sx (n−1) och GeoGebra där data beräknas',()=>{
  assert.match(ratt('4.392')[0],/Spelare B/);
  assert.equal(q('4.388').rättSvar,0);
  for(const id of ['4.390','4.391','4.392','4.393'])assert.equal(q(id).geogebra,true,id);
- for(let i=384;i<=395;i++){const t=q('4.'+i);assert.equal(t.omr,'standardavvikelse');assert.equal(t.miniräknare,true);
+ for(let i=384;i<=395;i++){const t=q('4.'+i);assert.equal(t.omr,'standardavvikelse');assert.equal(t.miniräknare,i!==384 && i!==385);
   assert.ok(!/SD\(/.test(JSON.stringify(t)),'4.'+i);}
  for(let i=384;i<=389;i++)assert.ok(q('4.'+i).t.includes('<svg'),'figur 4.'+i);
 });

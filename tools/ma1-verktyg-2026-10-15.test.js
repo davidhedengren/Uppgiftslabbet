@@ -24,10 +24,10 @@ test('Hela Ma1 motsvarar de manuellt bedömda verktygsbesluten, inklusive egna d
 });
 test('Digital undersökning tillåts, men direkt insättning och potensskalning behöver inte GeoGebra',()=>{
  for(const id of ['2.548','2.547','6.77','6.81','6.88','6.419'])assert.deepEqual(tools(q(id)),[true,true],id);
- for(const id of ['2.41','2.43','2.193','2.413','3.07','3.39','3.88','6.38','6.76'])assert.deepEqual(tools(q(id)),[true,false],id);
+ for(const id of ['2.41','2.43','2.193','2.413','3.07','3.39','3.88','6.38'])assert.deepEqual(tools(q(id)),[true,false],id);
 });
 test('Metodundantag för överslag och exakta potenslagar bevaras, numeriska kontroller tillåts',()=>{
- for(const id of ['0.285','0.855','0.1064','3.118','3.177','4.555','7.112'])assert.deepEqual(tools(q(id)),[false,false],id);
+ for(const id of ['0.285','0.855','0.1064','3.118','3.177','4.555','7.112','6.76'])assert.deepEqual(tools(q(id)),[false,false],id);
  for(const id of ['0.928','7.104','7.105','7.541'])assert.deepEqual(tools(q(id)),[true,false],id);
 });
 test('Blandade uppgifter får olika behörigheter för sina olika lärandemål',()=>{

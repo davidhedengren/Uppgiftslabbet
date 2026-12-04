@@ -12,5 +12,5 @@ test('Alla fem jämförelseuppgifter har korrekta heltalsfacit och samma avgrän
  }
 });
 test('Rapportuppgiftens lösning förklarar antalet val utan ledning i frågan',()=>{
- const q=qs.get('1.136');assert.match(q.s,/6\\cdot5\\cdot4\\cdot3\\cdot2\\cdot1=6!=720/);assert.match(q.s,/5 personer kvar/);assert.doesNotMatch(q.t,/720|6!/);assert.equal(q.niva,'E');assert.equal(q.traningsniva,1);assert.equal(q.miniräknare,false);
+ const q=qs.get('1.136');assert.match(q.s,/6\\cdot5\\cdot4\\cdot3\\cdot2\\cdot1=6!=720/);assert.match(q.s,/5 personer kvar/);assert.doesNotMatch(q.t,/720|6!/);assert.equal(q.niva,'E');assert.equal(q.traningsniva,1);assert.equal(q.miniräknare,true);assert.equal(q.geogebra,false);
 });

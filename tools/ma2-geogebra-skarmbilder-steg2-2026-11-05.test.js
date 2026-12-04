@@ -27,7 +27,7 @@ test('Varje omarbetat facit visar GeoGebra steg för steg med riktiga bilder', (
     const x = q(id);
     // 4.212, 4.384 och 4.385 kräver ingen beräkning; GeoGebra visas bara som kontroll och flaggan behålls.
     if (!['4.212', '4.384', '4.385'].includes(id)) assert.equal(x.geogebra, true, id);
-    assert.equal(x.miniräknare, true, id);
+    assert.equal(x.miniräknare, !['4.212', '4.384', '4.385'].includes(id), id);
     const fac = [x.s, ...delar.filter(Boolean).map((e) => del(id, e).s)];
     for (const s of fac) {
       assert.match(s, /Envariabelanalys/, id);

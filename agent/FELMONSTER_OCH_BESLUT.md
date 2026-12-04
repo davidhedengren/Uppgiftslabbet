@@ -3984,3 +3984,7 @@ Modellering kräver att eleven själv formulerar, väljer, tolkar eller värdera
 ### Kunskapsgymmet · förmågor i lärarens statistik (2026-12-02)
 
 Träningspassets sammanställning och elevsidan i lärarvyn visar andel rätt per förmåga i matematik, för gruppen och per elev. Kommunikation räknas inte; fysik och AI visas inte. Kräver att `sql/2026-12-02-formagor-statistik.sql` körs i Supabase. [Logg](KG_FORMAGOR_STATISTIK_2026-12-02.md).
+
+### Matematik · miniräknare och GeoGebra i Ma 1–5 (2026-12-04)
+
+Tillåt vanlig miniräknare när en elev annars rimligen behöver ställa upp beräkningen. Lämna enkla tabellprodukter, direkt avläsning och ren symbolisk träning utan verktyg. Digital grafundersökning, regression och numerisk integrering kan kräva GeoGebra. Bedöm varje del för sig. Ma 1 uppgift 1.1835 och Ma 3 uppgift 3.466 visar hur verktygsbehovet kan växla inom en uppgift. [Granskningslogg, arbetsbok och beslut per ID](verktyg-ma1-ma5-2026-12-04/README.md)

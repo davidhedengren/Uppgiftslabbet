@@ -288,10 +288,11 @@ inte något som får lämnas till en separat framtida kontroll.
    till exempel multiplikation med stora tal utanför enkla tabellfakta (ungefär
    upp till 11:ans tabell), besvärliga divisioner, potenser, rötter, logaritmer
    och numeriska värden av sinus, cosinus och tangens.
-3. Fråga: **Gör miniräknaren uppgiften för lätt eller tar den bort det som ska
-   prövas?** Om svaret är nej får miniräknare gärna tillåtas även när den inte
-   är absolut nödvändig. Gymnasiematematiken ska normalt inte pröva huvudräkning
-   eller hur väl eleven ställer upp aritmetiska algoritmer för hand.
+3. I matematik lämnas miniräknaren avstängd när resonemang, exakt algebra
+   eller snabb huvudräkning räcker. Tillåt den när en elev annars rimligen
+   skulle behöva en uppställning, till exempel för att räkna ut 12 · 35.
+   Utgå från den enklaste avsedda lösningen. En elev kan till exempel se
+   att 25 · 4 är 100 direkt.
 4. Tillåt GeoGebra när arbetet kräver digitala verktyg: digital grafanalys,
    grafritning/undersökning, statistiska mått från data, regression, numerisk
    lösning av ekvationer och mer avancerade integraler/derivator där ett digitalt

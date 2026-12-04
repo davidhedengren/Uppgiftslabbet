@@ -5812,7 +5812,7 @@ window.BANKMA1 = [
       "1c"
     ],
     "geogebra": false,
-    "miniräknare": false,
+    "miniräknare": true,
     "t": "<p>Ange ett bråk i enklaste form som ligger mellan \\(\\frac{11}{13}\\) och \\(\\frac67\\). Visa att ditt bråk verkligen ligger mellan de två givna talen.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> \\(\\frac{11}{13}&lt;\\frac{17}{20}\\) eftersom \\(11\\cdot20=220&lt;221=17\\cdot13\\).</p></li><li><p>\\(\\frac{17}{20}&lt;\\frac67\\) eftersom \\(17\\cdot7=119&lt;120=6\\cdot20\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>Ett möjligt svar är alltså \\(\\frac{17}{20}\\).</strong></p></div>",
     "ledtrad": "<p>Skriv gränserna med samma nämnare. Kan du sedan förlänga för att få plats med en täljare mellan dem?</p>",
@@ -24183,7 +24183,7 @@ window.BANKMA1 = [
       "1c"
     ],
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
     "t": "<p>a) Förenkla \\(3(x+2)+2(x-1)\\).</p><p>b) Förenkla \\(4(x-3)-2(x+5)\\).</p><p>c) Förenkla \\(5(2x+1)+3(1-x)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[3(x+2)+2(x-1)=3x+6+2x-2=5x+4.\\]</div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[4(x-3)-2(x+5)=4x-12-2x-10=2x-22.\\]</div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[5(2x+1)+3(1-x)=10x+5+3-3x=7x+8.\\]</div></li></ol></div></div></div>",
     "ledtrad": "<p>Arbeta med en del i taget. Kontrollera vilket uttryck och vilka variabler som används.</p>",
@@ -24449,7 +24449,7 @@ window.BANKMA1 = [
       "1c"
     ],
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
     "t": "<p>a) Förenkla \\(7x+5+3x-2\\).</p><p>b) Förenkla \\(9a-4a+6-11\\).</p><p>c) Förenkla \\(4y+8-2y+3-y\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[7x+5+3x-2=(7+3)x+(5-2)=10x+3.\\]</div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[9a-4a+6-11=(9-4)a+(6-11)=5a-5.\\]</div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[4y+8-2y+3-y=(4-2-1)y+(8+3)=y+11.\\]</div></li></ol></div></div></div>",
     "ledtrad": "<p>Arbeta med en del i taget. Kontrollera vilket uttryck och vilka variabler som används.</p>",
@@ -24832,7 +24832,7 @@ window.BANKMA1 = [
       "1c"
     ],
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
     "t": "<p>a) Förenkla \\(7(x-4)\\).</p><p>b) Förenkla \\(9(x+3)\\).</p><p>c) Förenkla \\(-4(x-6)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[7(x-4)=7x-7\\cdot4=7x-28\\]</div></li><li><p class=\"facit-rubrik\">b) Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[9(x+3)=9x+9\\cdot3=9x+27\\]</div></li><li><p class=\"facit-rubrik\">c) Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[-4(x-6)=-4x+(-4)\\cdot(-6)=-4x+24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(7x-28\\) b) \\(9x+27\\) c) \\(-4x+24\\)</p></div>",
     "ledtrad": "<p>Arbeta med en del i taget. Kontrollera vilket uttryck och vilka variabler som används.</p>",
@@ -26952,7 +26952,8 @@ window.BANKMA1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[3a+2b+5a-b=(3+5)a+(2-1)b=8a+b.\\]</div></li></ol></div>",
         "ledtrad": "<p>Samla a-termer och b-termer var för sig.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "miniräknare": false
       },
       {
         "etikett": "b",
@@ -26960,7 +26961,8 @@ window.BANKMA1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[7x-2y-3x+5y=(7-3)x+(-2+5)y=4x+3y.\\]</div></li></ol></div>",
         "ledtrad": "<p>Minustecknet hör till koefficienten för varje term.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "miniräknare": false
       },
       {
         "etikett": "c",
@@ -27033,7 +27035,7 @@ window.BANKMA1 = [
       "1c"
     ],
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
     "t": "<p>a) Förenkla \\(-2(3x-4)\\).</p><p>b) Förenkla \\(-5(2-x)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[-2(3x-4)=-6x+8\\]</div></li><li><p class=\"facit-rubrik\">b) Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[-5(2-x)=-10+5x=5x-10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(-6x+8\\) b) \\(5x-10\\)</p></div>",
     "ledtrad": "<p>Multiplicera faktorn framför parentesen med båda termerna. Var särskilt noga när båda faktorerna är negativa.</p>",
@@ -27268,7 +27270,7 @@ window.BANKMA1 = [
       "1c"
     ],
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
     "t": "<p>a) Förenkla \\(-3(2a+5)\\).</p><p>b) Förenkla \\(-2(4a-3)\\).</p><p>c) Förenkla \\(-(5a-2)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[-3(2a+5)=-6a-15.\\]</div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[-2(4a-3)=-8a+6.\\]</div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[-(5a-2)=-1\\cdot5a+(-1)\\cdot(-2)=-5a+2.\\]</div></li></ol></div></div></div>",
     "ledtrad": "<p>Multiplicera faktorn framför parentesen med båda termerna och behåll varje terms tecken.</p>",
@@ -29372,7 +29374,7 @@ window.BANKMA1 = [
       "1c"
     ],
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
     "t": "<p>a) Förenkla \\(7a-2b-3a+5b\\).</p><p>b) Förenkla \\(5a+4b-8a-4b\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Samla variabeltermerna för sig och konstanterna för sig</p><div class=\"facit-matte\">\\[7a-3a-2b+5b=4a+3b\\]</div></li><li><p class=\"facit-rubrik\">b) Samla variabeltermerna för sig och konstanterna för sig</p><div class=\"facit-matte\">\\[5a-8a+4b-4b=-3a\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(4a+3b\\) b) \\(-3a\\)</p></div>",
     "ledtrad": "<p>Samla termer med samma variabel och räkna konstanterna för sig. Behåll varje terms tecken.</p>",
@@ -29463,7 +29465,7 @@ window.BANKMA1 = [
       "1c"
     ],
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
     "t": "<p>a) Förenkla \\(6x-4+3x+9\\).</p><p>b) Förenkla \\(2x+7-5x-3\\).</p><p>c) Förenkla \\(4x-9-4x+9\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[6x-4+3x+9=(6+3)x+(-4+9)=9x+5.\\]</div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[2x+7-5x-3=(2-5)x+(7-3)=-3x+4.\\]</div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[4x-9-4x+9=(4-4)x+(-9+9)=0.\\]</div></li></ol></div></div></div>",
     "ledtrad": "<p>Samla termer med samma variabel och räkna konstanterna för sig. Behåll varje terms tecken.</p>",
@@ -29724,7 +29726,7 @@ window.BANKMA1 = [
       "1c"
     ],
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
     "arbetsinsats": 2,
     "t": "<p>Förenkla \\(3x^2+2x(x+4)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[3x^2+2x(x+4)=3x^2+2x^2+8x\\]</div></li><li><p class=\"facit-rubrik\">Samla variabeltermerna för sig och konstanterna för sig</p><div class=\"facit-matte\">\\[5x^2+8x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5x^2+8x\\)</p></div>",
@@ -29756,7 +29758,7 @@ window.BANKMA1 = [
       "1c"
     ],
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
     "arbetsinsats": 2,
     "t": "<p>Förenkla \\((2x+1)(x-4)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera varje term i den första parentesen med varje term i den andra</p><div class=\"facit-matte\">\\[(2x+1)(x-4)=2x^2-8x+x-4\\]</div></li><li><p class=\"facit-rubrik\">Samla variabeltermerna för sig och konstanterna för sig</p><div class=\"facit-matte\">\\[2x^2-7x-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x^2-7x-4\\)</p></div>",
@@ -29854,7 +29856,7 @@ window.BANKMA1 = [
       "1c"
     ],
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
     "t": "<p>a) Förenkla \\(3x\\cdot4\\).</p><p>b) Förenkla \\(5a\\cdot2b\\).</p><p>c) Förenkla \\(-2x\\cdot6x\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[3x\\cdot4=(3\\cdot4)x=12x.\\]</div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[5a\\cdot2b=(5\\cdot2)ab=10ab.\\]</div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[-2x\\cdot6x=(-2\\cdot6)x^2=-12x^2.\\]</div></li></ol></div></div></div>",
     "ledtrad": "<p>Multiplicera talfaktorerna för sig och variablerna för sig.</p>",
@@ -32218,7 +32220,7 @@ window.BANKMA1 = [
       "1c"
     ],
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
     "t": "<p>Förenkla \\(4a+3b-2a+5b-6\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samla variabeltermerna för sig och konstanterna för sig</p><div class=\"facit-matte\">\\[4a-2a+3b+5b-6=2a+8b-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2a+8b-6\\)</p></div>",
     "ledtrad": "<p>Vilka termer kan räknas ihop med 3b?</p>",
@@ -34524,7 +34526,7 @@ window.BANKMA1 = [
       "1c"
     ],
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
     "arbetsinsats": 2,
     "t": "<p>Förenkla \\((x+3)(x-5)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera varje term i den första parentesen med varje term i den andra</p><div class=\"facit-matte\">\\[(x+3)(x-5)=x^2-5x+3x-15\\]</div></li><li><p class=\"facit-rubrik\">Samla variabeltermerna för sig och konstanterna för sig</p><div class=\"facit-matte\">\\[x^2-2x-15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-2x-15\\)</p></div>",
@@ -34556,7 +34558,7 @@ window.BANKMA1 = [
       "1c"
     ],
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
     "arbetsinsats": 2,
     "t": "<p>Förenkla \\((2x-1)^2\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv kvadraten som en produkt</p><div class=\"facit-matte\">\\[(2x-1)^2=(2x-1)(2x-1)\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera varje term i den första parentesen med varje term i den andra</p><div class=\"facit-matte\">\\[4x^2-2x-2x+1=4x^2-4x+1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4x^2-4x+1\\)</p></div>",
@@ -34588,7 +34590,7 @@ window.BANKMA1 = [
       "1c"
     ],
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
     "t": "<p>Förenkla \\(3(x-5)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[3(x-5)=3x-3\\cdot5=3x-15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x-15\\)</p></div>",
     "ledtrad": "<p>Vilka två termer får du när trean multipliceras in?</p>",
@@ -34620,7 +34622,7 @@ window.BANKMA1 = [
       "1c"
     ],
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
     "t": "<p>Förenkla \\(-4(2x+3)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[-4(2x+3)=(-4)\\cdot2x+(-4)\\cdot3=-8x-12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-8x-12\\)</p></div>",
     "ledtrad": "<p>Vilket tecken får vardera produkten?</p>",
@@ -34652,7 +34654,7 @@ window.BANKMA1 = [
       "1c"
     ],
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
     "t": "<p>Förenkla \\(5(3a-2)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[5(3a-2)=15a-10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(15a-10\\)</p></div>",
     "ledtrad": "<p>Femman multiplicerar även termen −2.</p>",
@@ -34890,7 +34892,7 @@ window.BANKMA1 = [
       "1c"
     ],
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
     "arbetsinsats": 2,
     "t": "<p>Förenkla \\((2x-3)(x+5)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera varje term i den första parentesen med varje term i den andra</p><div class=\"facit-matte\">\\[(2x-3)(x+5)=2x^2+10x-3x-15\\]</div></li><li><p class=\"facit-rubrik\">Samla variabeltermerna för sig och konstanterna för sig</p><div class=\"facit-matte\">\\[2x^2+7x-15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x^2+7x-15\\)</p></div>",
@@ -34922,7 +34924,7 @@ window.BANKMA1 = [
       "1c"
     ],
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
     "arbetsinsats": 2,
     "t": "<p>Förenkla \\((3a+2)^2\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv kvadraten som en produkt</p><div class=\"facit-matte\">\\[(3a+2)^2=(3a+2)(3a+2)\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera varje term i den första parentesen med varje term i den andra</p><div class=\"facit-matte\">\\[9a^2+6a+6a+4=9a^2+12a+4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9a^2+12a+4\\)</p></div>",
@@ -35270,7 +35272,7 @@ window.BANKMA1 = [
       "1c"
     ],
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
     "t": "<p>En trapets har positiva baslängder a och b. Arean ges av \\(A=(a+b)h/2\\). Lös ut höjden h och visa dina steg.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Multiplicera med 2:</p><div class=\"facit-matte\">\\[2 A=\\left(a+b\\right) h\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Dividera med a + b:</p><div class=\"facit-matte\">\\[h=\\frac{2 A}{a+b}\\]</div></div></li><li><p>Eftersom baserna är positiva är a + b &gt; 0.</p></li><li><p>Hela summan måste stå i nämnaren.</p></li></ol></div>",
     "ledtrad": "<p>Vilken hel faktor multipliceras höjden med?</p>",
@@ -35750,7 +35752,7 @@ window.BANKMA1 = [
       "1c"
     ],
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
     "t": "<p>Förenkla \\(-4(3-2a)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[-4(3-2a)=-12+8a=8a-12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8a-12\\)</p></div>",
     "ledtrad": "<p>Kontrollera särskilt produkten av −4 och −2a.</p>",
@@ -35782,7 +35784,7 @@ window.BANKMA1 = [
       "1c"
     ],
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
     "arbetsinsats": 1,
     "t": "<p>Förenkla \\(2x(x+4)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[2x(x+4)=2x\\cdot x+2x\\cdot4=2x^2+8x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x^2+8x\\)</p></div>",
@@ -35814,7 +35816,7 @@ window.BANKMA1 = [
       "1c"
     ],
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
     "arbetsinsats": 2,
     "t": "<p>Förenkla \\(x(3x-2)+2(x^2+x)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[x(3x-2)+2(x^2+x)=3x^2-2x+2x^2+2x\\]</div></li><li><p class=\"facit-rubrik\">Samla variabeltermerna för sig och konstanterna för sig</p><div class=\"facit-matte\">\\[5x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5x^2\\)</p></div>",
@@ -35846,7 +35848,7 @@ window.BANKMA1 = [
       "1c"
     ],
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
     "arbetsinsats": 1,
     "t": "<p>Förenkla \\(5-2(3x-4)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[5-2(3x-4)=5-6x+8\\]</div></li><li><p class=\"facit-rubrik\">Samla variabeltermerna för sig och konstanterna för sig</p><div class=\"facit-matte\">\\[13-6x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(13-6x\\)</p></div>",
@@ -35878,7 +35880,7 @@ window.BANKMA1 = [
       "1c"
     ],
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
     "arbetsinsats": 2,
     "t": "<p>Förenkla \\(-(2x-7)-(3-x)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett minustecken framför en parentes byter tecken på alla termer i den</p><div class=\"facit-matte\">\\[-(2x-7)-(3-x)=-2x+7-3+x\\]</div></li><li><p class=\"facit-rubrik\">Samla variabeltermerna för sig och konstanterna för sig</p><div class=\"facit-matte\">\\[-x+4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-x+4\\)</p></div>",
@@ -35910,7 +35912,7 @@ window.BANKMA1 = [
       "1c"
     ],
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
     "arbetsinsats": 2,
     "t": "<p>Förenkla \\(-2(x-3)+x(4-x)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[-2(x-3)+x(4-x)=-2x+6+4x-x^2\\]</div></li><li><p class=\"facit-rubrik\">Samla variabeltermerna för sig och konstanterna för sig</p><div class=\"facit-matte\">\\[-x^2+2x+6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-x^2+2x+6\\)</p></div>",
@@ -35986,7 +35988,7 @@ window.BANKMA1 = [
       "1c"
     ],
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
     "arbetsinsats": 2,
     "t": "<p>Förenkla \\((2x-3)^2\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv kvadraten som en produkt</p><div class=\"facit-matte\">\\[(2x-3)^2=(2x-3)(2x-3)\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera varje term i den första parentesen med varje term i den andra</p><div class=\"facit-matte\">\\[4x^2-6x-6x+9=4x^2-12x+9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4x^2-12x+9\\)</p></div>",
@@ -36755,7 +36757,7 @@ window.BANKMA1 = [
       "1c"
     ],
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
     "t": "<p>Förenkla \\(3x+5x\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samla variabeltermerna för sig och konstanterna för sig</p><div class=\"facit-matte\">\\[3x+5x=(3+5)x=8x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8x\\)</p></div>",
     "ledtrad": "<p>Hur många x har du sammanlagt?</p>",
@@ -36788,7 +36790,7 @@ window.BANKMA1 = [
       "1c"
     ],
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
     "t": "<p>Förenkla \\(7a-2a\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samla variabeltermerna för sig och konstanterna för sig</p><div class=\"facit-matte\">\\[7a-2a=(7-2)a=5a\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5a\\)</p></div>",
     "ledtrad": "<p>Hur många a återstår?</p>",
@@ -36821,7 +36823,7 @@ window.BANKMA1 = [
       "1c"
     ],
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
     "t": "<p>Förenkla \\(4x+3+2x+1\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samla variabeltermerna för sig och konstanterna för sig</p><div class=\"facit-matte\">\\[4x+3+2x+1=(4+2)x+(3+1)=6x+4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6x+4\\)</p></div>",
     "ledtrad": "<p>Vilka termer är av samma slag?</p>",
@@ -36854,7 +36856,7 @@ window.BANKMA1 = [
       "1c"
     ],
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
     "t": "<p>Förenkla \\(9y-y\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samla variabeltermerna för sig och konstanterna för sig</p><div class=\"facit-matte\">\\[9y-y=(9-1)y=8y\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8y\\)</p></div>",
     "ledtrad": "<p>Vad betyder det att det inte står något tal framför y?</p>",
@@ -37676,7 +37678,7 @@ window.BANKMA1 = [
       "1c"
     ],
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
     "t": "<p>Lös ut x ur y = 2x. Vilket uttryck är rätt?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ut den sökta storheten genom att göra samma sak i båda leden</p><div class=\"facit-matte\">\\[y=2x\\quad\\Rightarrow\\quad x=\\frac y2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=\\frac y2\\)</p></div>",
     "ledtrad": "<p>Hur kan du kontrollera ett förslag genom att multiplicera det med 2?</p>",
@@ -38701,7 +38703,7 @@ window.BANKMA1 = [
       "1c"
     ],
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
     "t": "<p>Förenkla \\(2(x+3)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[2(x+3)=2x+2\\cdot3=2x+6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x+6\\)</p></div>",
     "ledtrad": "<p>Båda termerna i parentesen ingår två gånger.</p>",
@@ -38733,7 +38735,7 @@ window.BANKMA1 = [
       "1c"
     ],
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
     "arbetsinsats": 1,
     "t": "<p>Förenkla \\(5(x+1)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[5(x+1)=5x+5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5x+5\\)</p></div>",
@@ -38765,7 +38767,7 @@ window.BANKMA1 = [
       "1c"
     ],
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
     "arbetsinsats": 1,
     "t": "<p>Förenkla \\(3(2x+4)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[3(2x+4)=6x+12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6x+12\\)</p></div>",
@@ -38831,7 +38833,7 @@ window.BANKMA1 = [
       "1c"
     ],
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
     "t": "<p>Förenkla \\(-(x+2)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett minustecken framför en parentes byter tecken på alla termer i den</p><div class=\"facit-matte\">\\[-(x+2)=-x-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-x-2\\)</p></div>",
     "ledtrad": "<p>Vilken faktor motsvarar minustecknet framför parentesen?</p>",
@@ -38863,7 +38865,7 @@ window.BANKMA1 = [
       "1c"
     ],
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
     "t": "<p>Förenkla \\(-2(x+1)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[-2(x+1)=-2x-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2x-2\\)</p></div>",
     "ledtrad": "<p>Multiplicera båda termerna med hela faktorn −2.</p>",
@@ -38960,7 +38962,7 @@ window.BANKMA1 = [
       "1c"
     ],
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
     "arbetsinsats": 1,
     "t": "<p>Förenkla \\(2x\\cdot3\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera talen för sig</p><div class=\"facit-matte\">\\[2x\\cdot3=(2\\cdot3)x=6x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6x\\)</p></div>",
@@ -38992,7 +38994,7 @@ window.BANKMA1 = [
       "1c"
     ],
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
     "arbetsinsats": 2,
     "t": "<p>Förenkla \\((x+1)(x+2)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera varje term i den första parentesen med varje term i den andra</p><div class=\"facit-matte\">\\[(x+1)(x+2)=x^2+2x+x+2\\]</div></li><li><p class=\"facit-rubrik\">Samla variabeltermerna för sig och konstanterna för sig</p><div class=\"facit-matte\">\\[x^2+3x+2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+3x+2\\)</p></div>",
@@ -41403,7 +41405,7 @@ window.BANKMA1 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samla variabeltermerna för sig och konstanterna för sig</p><div class=\"facit-matte\">\\[5x-2x+3+4=3x+7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x+7\\)</p></div>",
     "familj": "Förenkla uttryck",
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
     "svarstyp": "uttryck",
     "rättSvar": "3x+7",
     "tolerans": null,
@@ -41436,7 +41438,7 @@ window.BANKMA1 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samla variabeltermerna för sig och konstanterna för sig</p><div class=\"facit-matte\">\\[4a+a-7-2=5a-9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5a-9\\)</p></div>",
     "familj": "Förenkla uttryck",
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
     "svarstyp": "uttryck",
     "rättSvar": "5a-9",
     "tolerans": null,
@@ -41469,7 +41471,7 @@ window.BANKMA1 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samla variabeltermerna för sig och konstanterna för sig</p><div class=\"facit-matte\">\\[2y-6y+8-3=-4y+5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-4y+5\\)</p></div>",
     "familj": "Förenkla uttryck",
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
     "svarstyp": "uttryck",
     "rättSvar": "-4y+5",
     "tolerans": null,
@@ -61460,7 +61462,7 @@ window.BANKMA1 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Gå längs den streckade linjen y = 5 tills den möter grafen till f.</p></li><li><p>Läs sedan av x-koordinaten i skärningspunkten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(x=3\\)</strong></p></div></div>",
     "familj": "Lösa f(x) = a grafiskt",
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
     "svarstyp": "numeriskt",
     "rättSvar": 3,
     "tolerans": 1e-09,
@@ -114426,7 +114428,7 @@ window.BANKMA1 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ekvationen frågar när uttrycket \\(3x+2\\) har värdet 20.</p></li><li><p>Det syns där graferna \\(y=3x+2\\) och \\(y=20\\) skär varandra.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Rita \\(y=3x+2\\) och \\(y=20\\) och läs av skärningens x-koordinat.</strong> Skärningens x-koordinat är 6.</p></div>",
     "familj": "Rita grafer med digitala verktyg",
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
     "svarstyp": "alternativ",
     "rättSvar": null,
     "tolerans": null,
@@ -137374,7 +137376,7 @@ window.BANKMA1 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Skriv båda bråken med nämnaren</p><div class=\"facit-matte\">\\[100\\cdot99=9\\,900\\]:</div></div></li><li><p>\\[\\frac{99}{100}-\\frac{98}{99}=\\frac{99\\cdot99-98\\cdot100}{9\\,900}=\\frac{9\\,801-9\\,800}{9\\,900}=\\frac{1}{9\\,900}\\]</p></li><li><p>En genväg: \\(\\frac{99}{100}=1-\\frac1{100}\\) och \\(\\frac{98}{99}=1-\\frac1{99}\\).</p></li><li><div class=\"facit-berakning\"><p>Skillnaden är</p><div class=\"facit-matte\">\\[\\frac1{99}-\\frac1{100}=\\frac1{9\\,900}\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1/9900</p></div></div>",
     "familj": "Jämföra och ordna bråk",
     "geogebra": false,
-    "miniräknare": false,
+    "miniräknare": true,
     "svarstyp": "bråk",
     "rättSvar": "1/9900",
     "tolerans": null,
@@ -156128,7 +156130,7 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -162328,7 +162330,7 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -183874,7 +183876,7 @@ window.BANKMA1 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop de kända talen \\(5{,}12+3{,}38\\)</p><div class=\"facit-matte\">\\[5{,}12+3{,}38=8{,}50\\]</div></li><li><p class=\"facit-rubrik\">Rutan är det som fattas från \\(8{,}50\\) upp till \\(11{,}70\\)</p><div class=\"facit-matte\">\\[\\square=11{,}70-8{,}50=3{,}20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}20\\)</p></div>",
     "familj": "Förstå ekvationer och lösningar",
     "geogebra": false,
-    "miniräknare": false,
+    "miniräknare": true,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -183938,7 +183940,7 @@ window.BANKMA1 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop de kända talen \\(0{,}25+0{,}36\\)</p><div class=\"facit-matte\">\\[0{,}25+0{,}36=0{,}61\\]</div></li><li><p class=\"facit-rubrik\">Rutan är det som fattas från \\(0{,}61\\) upp till \\(4{,}00\\)</p><div class=\"facit-matte\">\\[\\square=4{,}00-0{,}61=3{,}39\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}39\\)</p></div>",
     "familj": "Förstå ekvationer och lösningar",
     "geogebra": false,
-    "miniräknare": false,
+    "miniräknare": true,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -184219,7 +184221,7 @@ window.BANKMA1 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop de kända talen \\(7{,}06+4{,}44\\)</p><div class=\"facit-matte\">\\[7{,}06+4{,}44=11{,}50\\]</div></li><li><p class=\"facit-rubrik\">Rutan är det som fattas från \\(11{,}50\\) upp till \\(14{,}80\\)</p><div class=\"facit-matte\">\\[\\square=14{,}80-11{,}50=3{,}30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}30\\)</p></div>",
     "familj": "Förstå ekvationer och lösningar",
     "geogebra": false,
-    "miniräknare": false,
+    "miniräknare": true,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -184381,7 +184383,7 @@ window.BANKMA1 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop de kända talen \\(6{,}40+2{,}75\\)</p><div class=\"facit-matte\">\\[6{,}40+2{,}75=9{,}15\\]</div></li><li><p class=\"facit-rubrik\">Rutan är det som fattas från \\(9{,}15\\) upp till \\(13{,}00\\)</p><div class=\"facit-matte\">\\[\\square=13{,}00-9{,}15=3{,}85\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}85\\)</p></div>",
     "familj": "Förstå ekvationer och lösningar",
     "geogebra": false,
-    "miniräknare": false,
+    "miniräknare": true,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -188863,7 +188865,7 @@ window.BANKMA1 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Figur \\(n\\) har \\(n\\) rader med \\(n+3\\) rör, alltså \\(n(n+3)\\) rör</p><div class=\"facit-matte\">\\[5\\cdot(5+3)=5\\cdot 8=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 rör</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontrollera regeln för figur 12</p><div class=\"facit-matte\">\\[12\\cdot 15=180\\]</div></li><li><p class=\"facit-rubrik\">Figur 13 har 13 rader med 16 rör</p><div class=\"facit-matte\">\\[13\\cdot 16=208\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 208 rör</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva figurerna nära 300</p><div class=\"facit-matte\">\\[15\\cdot 18=270\\qquad 16\\cdot 19=304\\]</div></li><li><p class=\"facit-rubrik\">Antalet ökar för varje figur och hoppar från 270 till 304</p><p>Därför finns ingen figur med exakt 300 rör.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej. Figur 15 har 270 rör och figur 16 har 304 rör.</p></div></div>",
     "familj": "Figurmönster i bilder",
     "geogebra": false,
-    "miniräknare": false,
+    "miniräknare": true,
     "självrättning": [
       true,
       true,
@@ -188899,7 +188901,8 @@ window.BANKMA1 = [
         "ledtrad": "<p>Figur 5 har 5 rader. Hur många rör har varje rad?</p>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1
+        "traningsniva": 1,
+        "miniräknare": false
       },
       {
         "etikett": "b",
@@ -190426,7 +190429,7 @@ window.BANKMA1 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fortsätt mönstret med 16 cm per rör</p><div class=\"facit-matte\">\\[22,\\ 38,\\ 54,\\ 70,\\ 86\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 86 cm</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det första röret ger 22 cm och de \\(n-1\\) andra ger 16 cm var</p><div class=\"facit-matte\">\\[h=22+16(n-1)\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in 16 och räkna \\(22-16=6\\)</p><div class=\"facit-matte\">\\[h=22+16n-16=16n+6\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera med tre rör</p><div class=\"facit-matte\">\\[16\\cdot 3+6=54\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h=16n+6\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">3 m = 300 cm. Höjden får vara högst 300 cm</p><div class=\"facit-matte\">\\[16n+6\\le 300\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 6 och dela med 16</p><div class=\"facit-matte\">\\[n\\le\\frac{294}{16}=18{,}375\\]</div></li><li><p class=\"facit-rubrik\">Antalet rör är ett heltal</p><p>18 rör ger \\(16\\cdot 18+6=294\\) cm, men 19 rör ger 310 cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 rör</p></div></div>",
     "familj": "Upptäcka och uttrycka generella samband",
     "geogebra": false,
-    "miniräknare": false,
+    "miniräknare": true,
     "självrättning": [
       true,
       true,
@@ -190463,7 +190466,8 @@ window.BANKMA1 = [
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3,
-        "svarEnhet": "cm"
+        "svarEnhet": "cm",
+        "miniräknare": false
       },
       {
         "etikett": "b",
@@ -190472,7 +190476,8 @@ window.BANKMA1 = [
         "ledtrad": "<p>Hur många av de \\(n\\) rören ger 16 cm var?</p>",
         "niva": "C",
         "poang": "0/1/0",
-        "traningsniva": 3
+        "traningsniva": 3,
+        "miniräknare": false
       },
       {
         "etikett": "c",
