@@ -101,3 +101,11 @@ R.update({
     '1.1181': {'ers': [(r'tillsammans med x-axeln en triangel.', r'tillsammans med \(x\)-axeln en triangel.')]},
     '1.1232': {'ers': [(r'i en punkt på x-axeln.', r'i en punkt på \(x\)-axeln.')]},
 })
+R.update({
+    # speciella_ekvationssystem
+    '1.89': {'ers': [(r'<p>Betrakta ekvationssystemet</p>', r'<p>Ekvationssystemet nedan innehåller konstanten \(a\).</p>')]},
+    '1.323': {'ers': [(r'<p>För vilket värde på a saknar systemet', r'<p>För vilket värde på \(a\) saknar systemet')]},
+    '1.324': {'ers': [(r'Vilket värde har c?</p>', r'Vilket värde har \(c\)?</p>')]},
+    '1.693': {'ers': [(r'Kan man bestämma priset på ett äpple?</p>', r'Kan man bestämma priset på ett äpple? Motivera ditt svar.</p>')]},
+    '1.1163': {'ers': [(r'men olika m-värden.', r'men olika \(m\)-värden.')]},
+})
