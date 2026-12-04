@@ -669,3 +669,45 @@ R.update({
     '2.1152': {'ers': [(r'<p>Ett klot har volymen 1 000 cm³. Volymen är \(V=\dfrac{4\pi r^3}{3}\). Bestäm radien.</p>',
                         r'<p>För ett klot med radien \(r\) gäller att volymen är \(V=\dfrac{4\pi r^3}{3}\). Bestäm radien för ett klot med volymen 1 000 cm³.</p>')]},
 })
+
+# potensfunktioner
+_I2463 = r'<p>En testdel skrivs ut med en 3D-skrivare i olika storlekar. Materialåtgången \(m\) gram kan beskrivas med modellen \(m(s)=Cs^a\), där \(s\) är skalan. Vid \(s=2\) går det åt 18 g material och vid \(s=4\) går det åt 144 g.</p>'
+_F2464 = r'<p>För funktionen \(f\) gäller att \(f(x)=2{,}5x^3\).</p>'
+R.update({
+    '2.277': {'ers': [(r'<p>Tabellen beskriver en potensfunktion \(y=ax^n\).</p>', r'<p>I tabellen visas värden för en potensfunktion \(y=ax^n\).</p>')]},
+    '2.1179': {'ers': [(r'<p>Tabellen visar en potensfunktion \(y=ax^n\).</p>', r'<p>I tabellen visas värden för en potensfunktion \(y=ax^n\).</p>')]},
+    '2.356': {'ers': [(r'har formen \(y=ax^n\). Tabellen visar:</p>', r'har formen \(y=ax^n\). I tabellen visas några av funktionens värden.</p>')]},
+    '2.351': {'ers': [(r'vilken som är störst för stora x.</p>', r'vilken som är störst för stora \(x\).</p>')]},
+    '2.352': {'ers': [(r'<p>Funktionen \(f\) ges av \(f(x)=3x^2\).</p>', r'<p>För funktionen \(f\) gäller att \(f(x)=3x^2\).</p>')]},
+    '2.553': {'ers': [(r'<p>Funktionen \(f\) ges av \(f(x)=4x^3\).', r'<p>För funktionen \(f\) gäller att \(f(x)=4x^3\).')]},
+    '2.1174': {'ers': [(r'<p>Funktionen \(f\) ges av \(f(x)=0{,}5x^4\).', r'<p>För funktionen \(f\) gäller att \(f(x)=0{,}5x^4\).')]},
+    '2.1175': {'ers': [(r'<p>Funktionen \(f\) ges av \(f(x)=2x^2\), där \(x\gt 0\). För vilket \(x\) är \(f(x)=50\)?</p>',
+                        r'<p>För funktionen \(f\) gäller att \(f(x)=2x^2\), där \(x\gt 0\). Lös ekvationen \(f(x)=50\).</p>')]},
+    '2.354': {'ers': [(r'Bestäm det positiva x-värdet som ger', r'Bestäm det positiva \(x\)-värdet som ger')]},
+    '2.355': {'ers': [(r'När x ökar från 4 till 12 blir y nio gånger så stort.', r'När \(x\) ökar från 4 till 12 blir \(y\) nio gånger så stort.')]},
+    '2.357': {'ers': [(r'<p>En kvadrat har sida x och area \(A=x^2\). En likformig kub har sida x och volym \(V=x^3\).</p><p>Jämför hur A och V förändras när x ökar med 50 %.</p>',
+                       r'<p>En kvadrat har sidan \(x\) och arean \(A=x^2\). En kub har kanten \(x\) och volymen \(V=x^3\).</p><p>Jämför hur \(A\) och \(V\) förändras när \(x\) ökar med 50 %.</p>')]},
+    '2.358': {'ers': [(r'fördubblas blir Q åtta gånger så stor.</p><p>Alice hävdar att Q därför', r'fördubblas blir \(Q\) åtta gånger så stor.</p><p>Alice hävdar att \(Q\) därför')]},
+    '2.463': {'ers': [
+        (r'<p>För en geometriskt likformig 3D-utskriven testdel används modellen \(m(s)=Cs^a\), där \(s\) är längdskalan. Vid \(s=2\) används 18 g material och vid \(s=4\) används 144 g.</p>', _I2463),
+        (r'<p>En likformig testdel använder 18 g vid längdskala 2 och 144 g vid längdskala 4. I modellen \(m=Cs^a\), bestäm \(a\).</p>',
+         _I2463 + r'<p>Bestäm exponenten \(a\).</p>'),
+        (r'<p>I modellen \(m=Cs^3\) används 18 g när \(s=2\). Bestäm \(C\).</p>',
+         _I2463 + r'<p>Exponenten är \(a=3\). Bestäm konstanten \(C\).</p>'),
+        (r'<p>Modellen är \(m(s)=2{,}25s^3\). Vilket \(s\) ger 80 g?</p>',
+         _I2463 + r'<p>Modellen är \(m(s)=2{,}25s^3\). Uppskatta vilket \(s\) som ger 80 g material.</p>'),
+    ]},
+    '2.464': {'ers': [
+        (r'<p>En potensfunktion är \(f(x)=2{,}5x^3\).</p>', _F2464),
+        (r'b) Hur förändras funktionsvärdet om x fördubblas?</p>', r'b) Bestäm med vilken faktor funktionsvärdet ändras om \(x\) fördubblas.</p>'),
+        (r'<p>För \(f(x)=2{,}5x^3\), bestäm \(f(2)\).</p>', _F2464 + r'<p>Bestäm \(f(2)\).</p>'),
+        (r'<p>För en potensfunktion proportionell mot \(x^3\): med vilken faktor ändras funktionsvärdet när \(x\) fördubblas?</p>',
+         _F2464 + r'<p>Bestäm med vilken faktor funktionsvärdet ändras om \(x\) fördubblas.</p>'),
+    ]},
+    '2.573': {'ers': [(r'<p>Potensfunktionen är \(f(x)=2x^3\).', r'<p>För funktionen \(f\) gäller att \(f(x)=2x^3\).')]},
+    '2.574': {'ers': [(r'Med vilken faktor förändras y när x fördubblas?</p>', r'Med vilken faktor förändras \(y\) när \(x\) fördubblas?</p>')]},
+    '2.595': {'ers': [(r'<p>För \(f(x)=x^2\): hur många gånger större blir funktionsvärdet när x fördubblas?</p>',
+                       r'<p>För funktionen \(f\) gäller att \(f(x)=x^2\). Hur många gånger större blir funktionsvärdet när \(x\) fördubblas?</p>')]},
+    '2.1176': {'ers': [(r'<p>För \(f(x)=3x^2\): hur många gånger större blir funktionsvärdet när \(x\) tredubblas?</p>',
+                        r'<p>För funktionen \(f\) gäller att \(f(x)=3x^2\). Hur många gånger större blir funktionsvärdet när \(x\) tredubblas?</p>')]},
+})
