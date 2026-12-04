@@ -21,3 +21,4 @@ att texterna flyter naturligt och inte känns maskinskrivna (stilguiden i
 | Datum | Område | Ändrade | Anmärkning |
 |---|---|---:|---|
 | 2026-12-04 | strom | 9 av 48 | Mallen ”Genom en ledning går den konstanta strömmen …” fick egna sammanhang (dammsugarrobot, cykellampa, mobilladdare, leksaksbil; 8.83, 8.110, 8.197, 8.199), ”Beräkna …” i stället för ännu en ”Hur stor …?” (8.26, 8.466), ”Förklara med ord” bort (8.86), meningar som började med ett tal eller en parentes (8.464 c, 8.471). |
+| 2026-12-04 | laddning | 5 av 52 | Mening som började med ett tal (8.174), mallen ”Ett oladdat föremål får … extra elektroner” fick ett sammanhang (kam, 8.298), förbehållet ”Laddning flyttas bara mellan föremålen” bort (8.299), ”dessutom” bort (8.497), ”står på isolerande stativ” i stället för ”är isolerade från omgivningen” (8.518). Övriga uppgifter låter naturliga. |
