@@ -97,10 +97,14 @@ const cases=[
  ["6.554",(10000 * 0.03)],
  ["6.555",(100 / 500)],
  ["6.556",((20 / 0.01) * 0.1)],
+ // varierade kort 2026-12-04 (tools/bygg-fy1-tryck-gaslagen-2026-12-04.py)
+ ["6.740",5400*g/0.4],["6.741",40/0.20e-6],["6.742",200*1.5],["6.743",45*g/0.0008],["6.745",2500*0.6],["6.746",900/15000],["6.747",30/0.050e-6],
+ ["6.748",12*g/0.12],["6.749",90*g/2/400000*1e4],["6.750",150*400/4.0],["6.751",200*0.05/0.001/g],["6.752",2.5*g/0.00715],["6.753",5.0*20/250],
+ ["6.754",7870*0.001*g/0.01],["6.755",5e6/(2400*g)],
 ];
 test('Tryck: alla numeriska uppgifter räknas från givna värden',()=>{
  const tasks=c.window.BANK.filter(t=>t.kap===6&&t.omr==='tryck'&&(typeof t.rättSvar==='number'||Array.isArray(t.rättSvar)));
- assert.equal(tasks.length,90);assert.deepEqual(new Set(cases.map(x=>x[0])),new Set(tasks.map(x=>x.id)));
+ assert.equal(tasks.length,105);assert.deepEqual(new Set(cases.map(x=>x[0])),new Set(tasks.map(x=>x.id)));
  for(const[id,values]of cases){const t=q(id),want=Array.isArray(values)?values:[values],got=Array.isArray(t.rättSvar)?t.rättSvar:[t.rättSvar];assert.equal(want.length,got.length,id);
  want.forEach((v,i)=>assert.ok(Math.abs(v-got[i])<=1e-10*Math.max(1,Math.abs(v)),`${id} del ${i}: ${v} mot ${got[i]}`));}
 });
@@ -113,7 +117,7 @@ test('De skrivna numeriska slutsvaren stämmer med beräkningarna',()=>{
  if(m&&m[2])shown*=10**Number(m[2]);
  const tol=Array.isArray(t.tolerans)?t.tolerans[i]:t.tolerans;
  if(!(Math.abs(shown-v)<=tol+1e-10*Math.max(1,Math.abs(v))))failures.push(`${id} del ${i}: skrivet ${shown}, beräknat ${v} ± ${tol}`);checked++;
- });}assert.equal(checked,120);assert.deepEqual(failures,[]);
+ });}assert.equal(checked,135);assert.deepEqual(failures,[]);
 });
 
 test('Tryck: gränsvärden, fysikmodeller och delkort har tillräckliga egna data',()=>{

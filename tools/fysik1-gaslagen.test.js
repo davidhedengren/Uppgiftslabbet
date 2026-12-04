@@ -165,6 +165,10 @@ const cases=[
  ["6.538",k=>[((5.5 * (101300 + ((1000 * g) * 9))) / 101300), ((((100 * 1000) * g) * 4.5) / 100000), ((((((4 / 3) * Math.PI) * (0.12 ** 3)) * 1000) * 101000) / (101000 + ((1000 * g) * 15)))]],
  ["6.542",k=>(1 / ((28 / 2) + 1))],
  ["6.181",k=>[((15000000.0 * 0.017) / 101300), ((((15000000.0 / 101300) - 1) * 17) / (8 * 60))]],
+ // varierade kort 2026-12-04 (tools/bygg-fy1-tryck-gaslagen-2026-12-04.py)
+ ["6.760",k=>100*30/12],["6.761",k=>101*2.0/202],["6.763",k=>3.0*400/300],["6.764",k=>300*348/290],["6.765",k=>120*4.0/80],["6.766",k=>100*0.5/0.25],
+ ["6.767",k=>300*(40+k)/(10+k)],["6.768",k=>5*(-10+k)/(20+k)],["6.769",k=>100*2/1.5*400/300],["6.770",k=>280],["6.771",k=>(101000+1000*g*20)/101000],
+ ["6.772",k=>2*(15+k)-k],["6.773",k=>4*100/50*(-20+k)/(15+k)],["6.774",k=>10],["6.775",k=>298],
 ];
 test('Gaslagen: 273 och 273,15 ger var sitt korrekt beräknat svar',()=>{
  let fields=0;
@@ -174,7 +178,7 @@ test('Gaslagen: 273 och 273,15 ger var sitt korrekt beräknat svar',()=>{
  es.forEach((v,i)=>{assert.ok(Math.abs(values[i]-v)<=1e-12*Math.max(1,Math.abs(v)),id+' exakt '+i);
   if(Math.abs(v-as[i])>1e-12*Math.max(1,Math.abs(v)))assert.ok(Math.abs(aliases[i]-as[i])<=1e-12*Math.max(1,Math.abs(as[i])),id+' 273 '+i);
   fields++;
- });}assert.equal(fields,224);
+ });}assert.equal(fields,239);
 });
 test('Gaslagen: de skrivna slutsvaren följer den efterfrågade avrundningen',()=>{
  const failures=[];let fields=0;
@@ -185,5 +189,5 @@ test('Gaslagen: de skrivna slutsvaren följer den efterfrågade avrundningen',()
  const tol=Array.isArray(t.tolerans)?t.tolerans[i]:t.tolerans;
  if(!(Math.abs(shown-v)<=tol+1e-10*Math.max(1,Math.abs(v))))failures.push(id+' del '+i+': skrivet '+shown+', beräknat '+v+' ± '+tol);
  fields++;
- });}assert.equal(fields,224);assert.deepEqual(failures,[]);
+ });}assert.equal(fields,239);assert.deepEqual(failures,[]);
 });
