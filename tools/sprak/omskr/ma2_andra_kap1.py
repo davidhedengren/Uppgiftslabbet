@@ -30,3 +30,11 @@ R.update({
     '1.58': {'ers': [(r'Bestäm alla möjliga värden på \(k\). Motivera.</p>', r'Bestäm alla möjliga värden på \(k\). Motivera ditt svar.</p>')]},
     '1.1083': {'ers': [(r'på linjen \(y=2x-1\)?</p>', r'på linjen \(y=2x-1\)? Motivera ditt svar.</p>')]},
 })
+R.update({
+    # bestamma_linjara_funktioner
+    '1.1071': {'ers': [(r'För funktionen \(f\) gäller \(f(1)=7\) och \(f(4)=1\). Funktionen är linjär. Ta fram ett uttryck för \(f(x)\).',
+                        r'För den linjära funktionen \(f\) gäller att \(f(1)=7\) och \(f(4)=1\). Bestäm \(f(x)\).')]},
+    '1.138': {'ers': [(r'b) Vilket abonnemang är billigast om man ringer mer än så? Motivera.</p>',
+                       r'b) Vilket abonnemang är billigast om man ringer mer än så? Motivera ditt svar.</p>')]},
+    '1.1067': {'ers': [(r'Priset är ett linjärt samband med sträckan.', r'Priset beror linjärt på sträckan.')]},
+})
