@@ -22,3 +22,24 @@ Uppgifterna skrivs för hand i `tools/mangd_2026_12_04/<modul>.py`, med egna fac
 Delmomenten fick 26 respektive 14 uppgifter (”Sinussatsen med två fall”, ”Antal möjliga trianglar”). Alla uppgifter utom flervalet har en SVG-figur som byggs ur uppgiftens egna värden. Svar i grader har `svarFormat: "grader"`. 4.616 har `svarsstruktur: "mängd"`, så vinklarna godtas i valfri ordning. Avrundning och svarsform står i `kgInstruktion`.
 
 Kontroll: KaTeX gav 0 fel i 484 uttryck i området. Fråga, ledtråd och facit renderades i 390 px och lästes igenom, och figurernas etiketter hamnar utanför linjerna. Den första renderingen visade att `h<a<b` i facit tolkades som en HTML-tagg. Därför skrivs `<` och `>` i matematik som `&lt;` och `&gt;`, och testet stoppar råa tecken. Två allmänna rubriker (”Beräkna” och ”Den spetsiga lösningen”) skrevs om så att de beskriver steget.
+
+## Ma 4, Tillämpningar och problemlösning – trigonometri och formler (`trig_problemlosning_1`, 25 → 35)
+
+Området hade bara åtta uppgifter på träningsnivå 1–2, och nästan alla parameteruppgifter gällde \(\sin x=a\) eller \(\cos x=a\) utan sammanhang.
+
+| Id | Sammanhang och vad som söks | Nivå | Svar | Räknare |
+|---|---|---:|---|---|
+| 1.708 | \(\cos2v\) när \(\sin v=0{,}3\) (formeln där bara \(\sin v\) ingår) | 1 | 0,82 | nej |
+| 1.709 | Rullstolsramp, \(\sin v=0{,}28\): sträckan längs marken via trigonometriska ettan | 2 | 2,4 m | ja |
+| 1.710 | Gavelröste med areasatsen: båda takvinklarna som ger 10 m² | 2 | 53,1° och 126,9° | ja |
+| 1.711 | Rektangel i en halvcirkel, \(A=32\sin v\cos v\): vinkeln som ger 8 cm² | 2 | 15° och 75° | nej |
+| 1.712 | Två växelspänningar \(\sin t\) och \(2\cos t\): när de är lika (\(\tan t=2\)) | 2 | 63,4° och 243,4° | ja |
+| 1.713 | Kastformeln: den andra kastvinkeln med samma kastlängd som 20° | 1 | 70° | nej |
+| 1.714 | Vindkraftverk: hur många gånger per varv bladspetsen är 16 m upp | 1 | 2 | nej |
+| 1.715 | Tidvatten, graf för 12 h: hur många gånger per dygn djupet är 5,0 m | 2 | 4 | nej |
+| 1.716 | \(2\cos x=a\) med ofylld ändpunkt i 360°: värdena som ger exakt en lösning | 2 | −2 och 2 | nej |
+| 1.717 | Flerval: \(\sin x=k\) på \(0^\circ\le x\le180^\circ\) med exakt två lösningar | 2 | \(0\le k&lt;1\) | nej |
+
+Delmomenten har nu 21 (parameterproblem) och 14 (tillämpningar med formler) uppgifter. Alla utom 1.708 har en figur, och graferna ritas ur uppgiftens egen funktion. 1.708 är en ren formeluppgift där en figur inte tillför något. Svar med flera vinklar har `svarsstruktur: "mängd"`.
+
+Kontroll: KaTeX gav 0 fel i 386 uttryck i området. Fråga, ledtråd och facit renderades i 390 px. Den första renderingen hade tre för breda formelrader (delades upp), krockande etiketter i gavelfiguren, en kastbana under marken och tomma grafer när funktionen var odefinierad. Grafhjälparen delar nu kurvan vid odefinierade värden.

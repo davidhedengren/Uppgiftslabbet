@@ -93,3 +93,41 @@ class Lage:
 
     def fot(self):
         return (self.c[0], self.a0[1])
+
+
+def graf(w, h, x0, x1, y0, y1, kurvor=(), xtick=(), ytick=(), hlinjer=(), punkter=(), xnamn='x', ynamn='y',
+         marg=(44, 22, 22, 34), etikett='Graf', extra=''):
+    """Koordinatsystem med kurvor [(f, färg)], vågräta linjer [(y, färg, text)] och punkter [(x, y, fylld, färg)]."""
+    l, r, t, b = marg
+    X = lambda x: l + (x - x0) / (x1 - x0) * (w - l - r)  # noqa: E731
+    Y = lambda y: t + (y1 - y) / (y1 - y0) * (h - t - b)  # noqa: E731
+    ya = Y(0) if y0 <= 0 <= y1 else Y(y0)
+    ut = []
+    for v, s in xtick:
+        ut.append(linje((X(v), t), (X(v), h - b), '#e3e9f0', 1))
+        ut.append(text(X(v), ya + 18, s, 13, fill='#4a5b6a'))
+    for v, s in ytick:
+        ut.append(linje((l, Y(v)), (w - r, Y(v)), '#e3e9f0', 1))
+        ut.append(text(l - 6, Y(v) + 4, s, 13, 'end', '#4a5b6a'))
+    ut.append(linje((l, ya), (w - r + 8, ya), INK, 1.6) + text(w - r + 4, ya - 8, xnamn, 14, 'end'))
+    ut.append(linje((l, h - b + 4), (l, t - 8), INK, 1.6) + text(l + 8, t + 2, ynamn, 14, 'start'))
+    for yv, farg, s in hlinjer:
+        ut.append(linje((l, Y(yv)), (w - r, Y(yv)), farg, 2, '7 5'))
+        if s:
+            ut.append(text(w - r - 2, Y(yv) - 7, s, 14, 'end', farg))
+    for f, farg in kurvor:
+        n = 360
+        delar, akt = [], []
+        for i in range(n + 1):
+            x = x0 + (x1 - x0) * i / n
+            y = f(x)
+            if y is None or not math.isfinite(y):
+                delar, akt = delar + [akt] if akt else delar, []
+                continue
+            akt.append(f'{X(x):.1f},{Y(y):.1f}')
+        for d in delar + [akt]:
+            if len(d) > 1:
+                ut.append(f'<polyline points="{" ".join(d)}" fill="none" stroke="{farg}" stroke-width="2.6" stroke-linejoin="round"/>')
+    for x, y, fylld, farg in punkter:
+        ut.append(f'<circle cx="{X(x):.1f}" cy="{Y(y):.1f}" r="4.5" fill="{farg if fylld else "#fff"}" stroke="{farg}" stroke-width="2"/>')
+    return svg(w, h, etikett, ''.join(ut) + extra(X, Y) if callable(extra) else ''.join(ut) + extra)

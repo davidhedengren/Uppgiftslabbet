@@ -64,3 +64,61 @@ test('Ma3c sinussatsen_tva_fall: miniräknare bara där sinusvärdet inte är ex
   for (const id of ['4.611', '4.612', '4.616']) assert.equal(q1(id).miniräknare, false, id);
   for (const id of ['4.613', '4.614', '4.615', '4.617']) assert.equal(q1(id).miniräknare, true, id);
 });
+
+const MATO2 = bank('uppgiftermato2.js', 'BANKMATO2');
+const q2 = (id) => MATO2.find((x) => x.id === id);
+const sorterad = (a) => [...a].sort((x, y) => x - y);
+// Antal lösningar till f(x) = y0 på [a, b) genom teckenbyten i ett fint rutnät (förskjutet för att undvika exakta träffar).
+function rotter(f, y0, a, b, n = 200000) {
+  let k = 0;
+  for (let i = 0; i < n; i++) {
+    const x1 = a + ((b - a) * (i + 0.37)) / n, x2 = a + ((b - a) * (i + 1.37)) / n;
+    if ((f(x1) - y0) * (f(x2) - y0) < 0) k++;
+  }
+  return k;
+}
+
+test('Ma4 trig_problemlosning_1: 1.708–1.717 finns med rätt område och markering', () => {
+  for (let n = 708; n <= 717; n++) {
+    const q = q2(`1.${n}`);
+    assert.ok(q, `1.${n}`);
+    assert.equal(q.omr, 'trig_problemlosning_1');
+    assert.equal(q.tillagd, 'mängdträning 2026-12-04');
+    assert.ok([1, 2].includes(q.traningsniva), q.id);
+    for (const k of ['t', 's', 'ledtrad']) {
+      assert.ok(!q[k].includes('<p></p>'), `${q.id} ${k}`);
+      for (const m of q[k].matchAll(/\\\((.+?)\\\)|\\\[(.+?)\\\]/g)) assert.ok(!/[<>]/.test(m[0]), `${q.id} ${k} ${m[0]}`);
+    }
+  }
+});
+
+test('Ma4 trig_problemlosning_1: svaren stämmer', () => {
+  const s = (v) => Math.sin(rad(v)), c = (v) => Math.cos(rad(v));
+  near(q2('1.708').rättSvar, 1 - 2 * 0.3 ** 2, 1e-12, '1.708');
+  near(q2('1.709').rättSvar, 2.5 * Math.sqrt(1 - 0.28 ** 2), 1e-12, '1.709');
+  const v = deg(Math.asin(10 / 12.5));
+  assert.deepEqual(sorterad(q2('1.710').rättSvar), [Math.round(v * 10) / 10, Math.round((180 - v) * 10) / 10]);
+  assert.deepEqual(sorterad(q2('1.711').rättSvar), [15, 75]);
+  for (const x of q2('1.711').rättSvar) near(32 * s(x) * c(x), 8, 1e-9, '1.711');
+  const t = deg(Math.atan(2));
+  assert.deepEqual(sorterad(q2('1.712').rättSvar), [Math.round(t * 10) / 10, Math.round((t + 180) * 10) / 10]);
+  assert.equal(rotter((x) => s(x) - 2 * c(x), 0, 0, 360), 2);
+  assert.equal(q2('1.713').rättSvar, 70);
+  near(s(2 * 70), s(2 * 20), 1e-12, '1.713');
+  assert.equal(q2('1.714').rättSvar, rotter((x) => 12 + 8 * s(x), 16, 0, 360));
+  assert.equal(q2('1.715').rättSvar, rotter((x) => 4 + 1.5 * s(30 * x), 5, 0, 24));
+  // 2cos x = a på [0°, 360°): a = 2 bara i x = 0, a = -2 bara i x = 180°; andra a i (-2, 2) ger två lösningar.
+  assert.deepEqual(sorterad(q2('1.716').rättSvar), [-2, 2]);
+  assert.equal(rotter((x) => 2 * c(x), 1.3, 0, 360), 2);
+  const ratt = q2('1.717').alternativ.filter((a) => a.ratt);
+  assert.equal(ratt.length, 1);
+  assert.equal(q2('1.717').rättSvar, ratt[0].txt);
+  assert.match(ratt[0].txt, /0\\le k&lt;1/);
+  assert.equal(rotter(s, 0.5, 0, 180), 2);
+  for (const a of q2('1.717').alternativ) assert.ok(a.kommentar, a.txt);
+});
+
+test('Ma4 trig_problemlosning_1: miniräknare bara när arcsin eller arctan behövs numeriskt', () => {
+  for (const id of ['1.709', '1.710', '1.712']) assert.equal(q2(id).miniräknare, true, id);
+  for (const id of ['1.708', '1.711', '1.713', '1.714', '1.715', '1.716', '1.717']) assert.equal(q2(id).miniräknare, false, id);
+});
