@@ -166,3 +166,22 @@ test('Vändningen vid fotocellen använder hastigheter med motsatta tecken', () 
   assert.equal(kort.svarEnhet, 'm/s²');
   assert.equal(kort.traningsniva, 3);
 });
+
+test('Konjugeringens inverkan på produktens realdel är oberoende av realdelen hos w', () => {
+  const kort = uppgifter('uppgiftermato2.js').find(q => q.id === '4.661');
+  for (const a of [-5, 0, 7]) {
+    const realdelMedKonjugat = 3 * a - 2 * (-4);
+    const realdelUtanKonjugat = 3 * a - 2 * 4;
+    assert.equal(kort.rättSvar, realdelMedKonjugat - realdelUtanKonjugat);
+  }
+});
+
+test('Vagnens båda fjädrar bidrar till den återförande kraften', () => {
+  const kort = uppgifter('uppgifter.js').find(q => q.id === '4.1214');
+  assert.equal(kort.svarEnhet, 'cm');
+  const meter = kort.rättSvar / 100;
+  const ursprungligDragkraft = 5;
+  const vanster = ursprungligDragkraft + 24 * meter;
+  const hoger = ursprungligDragkraft - 36 * meter;
+  assert.ok(Math.abs(vanster - hoger - 1.8) < 1e-12);
+});

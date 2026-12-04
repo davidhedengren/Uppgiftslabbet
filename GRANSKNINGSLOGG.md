@@ -1130,3 +1130,5 @@ Av 1 133 uppgifter märkta med både procedur och problemlösning fick 409 tagge
 - 2026-12-04 · [23 nya uppgifter på träningsnivå 3 i samhällsvetenskapliga tillämpningar, polynomdivision, differentialekvationer, medicinska metoder och kosmologi](agent/TRANINGSNIVA3_FLER_OMRADEN_2026-12-04.md)
 
 - 2026-12-04 · [21 nya uppgifter på träningsnivå 3 om funktioner, imaginära tal, mängder, acceleration och elektromagnetiska vågor](agent/TRANINGSNIVA3_MATEMATIK_OCH_FYSIK_2026-12-04.md)
+
+- 2026-12-04 · [17 nya uppgifter på träningsnivå 3 om förändringsfaktor, komplexa tal, mängdoperatorer och Hookes lag](agent/TRANINGSNIVA3_FYRA_OMRADEN_2026-12-04.md)
