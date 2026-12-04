@@ -104,10 +104,15 @@ const cases=[
  ["5.629",2.0*3.0],["5.631",0.50*3.0+0.50*(-3.0)],["5.632",0-12],["5.633",(50*1.5)/50],["5.635",12],
  // A-uppgift 2026-11-10 (agent/A_UPPGIFTER_2026-11-10.md)
  ["5.638",[(2*0.20*g*1.6)**0.5, ((0.60*(2*0.20*g*1.6)**0.5/0.40)**2)/(2*0.20*g), 60]],
+ // varierade kort 2026-12-04 (tools/bygg-fy1-energi-kollisioner-2026-12-04.py)
+ ["5.720",12*2.0/20],["5.721",.030*60/1.53],["5.722",25*5.0/150],["5.723",6.0*300/900],["5.724",1.5*6.0/75],["5.726",1.0*1.8/3.0],
+ ["5.727",1000*15/2500],["5.728",1000*15**2/2-2500*6.0**2/2],["5.729",.50*2.4/.80-.50],["5.730",(50*3.0-70*1.5)/120],
+ ["5.731",2100*8.0/1200],["5.732",3.5*2.4/.010],["5.734",2.008*Math.sqrt(2*g*.12)/.0080],["5.735",(2.0*3.0-2.0*1.0)/1.0],
+ ["5.736",(2.0*1.5-.25*3.0)/2.25],["5.737",6.0/2.0*80/135],
 ];
 test('Kollisioner: alla numeriska uppgifter räknas från givna värden',()=>{
  const tasks=c.window.BANK.filter(t=>t.kap===5&&t.omr==='kollisioner'&&(typeof t.rättSvar==='number'||Array.isArray(t.rättSvar)));
- assert.equal(tasks.length,100);assert.deepEqual(new Set(cases.map(x=>x[0])),new Set(tasks.map(x=>x.id)));
+ assert.equal(tasks.length,116);assert.deepEqual(new Set(cases.map(x=>x[0])),new Set(tasks.map(x=>x.id)));
  for(const[id,values]of cases){const t=q(id),want=Array.isArray(values)?values:[values],got=Array.isArray(t.rättSvar)?t.rättSvar:[t.rättSvar];assert.equal(want.length,got.length,id);
  want.forEach((v,i)=>{
   // Exakta halvsteg: maskinmålet är rätt avrundat grannvärde, med fullvärdet på toleransgränsen.
@@ -127,7 +132,7 @@ test('De skrivna numeriska slutsvaren stämmer med beräkningarna',()=>{
  if(m&&m[2]){const digits={'⁻':'-','⁰':'0','¹':'1','²':'2','³':'3','⁴':'4','⁵':'5','⁶':'6','⁷':'7','⁸':'8','⁹':'9'};shown*=10**Number([...m[2]].map(c=>digits[c]).join(''));}
  const tol=Array.isArray(t.tolerans)?t.tolerans[i]:t.tolerans;
  if(!(Math.abs(shown-v)<=tol+1e-10*Math.max(1,Math.abs(v))))failures.push(`${id} del ${i}: skrivet ${shown}, beräknat ${v} ± ${tol}`);checked++;
- });}assert.equal(checked,142);assert.deepEqual(failures,[]);
+ });}assert.equal(checked,158);assert.deepEqual(failures,[]);
 });
 
 test('Delkortens avrundade givna värden och kollisionsmodeller är konsekventa',()=>{
