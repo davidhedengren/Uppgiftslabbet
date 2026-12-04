@@ -1,0 +1,2 @@
+# Korpusarna innehåller text ur lärarens egna filer och ur nationella prov. De ska inte versionshanteras.
+*.json
