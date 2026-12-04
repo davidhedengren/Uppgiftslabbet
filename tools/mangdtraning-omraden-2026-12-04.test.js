@@ -367,3 +367,28 @@ test('Fy2 vagrorelser: 2.628–2.637 räknas om från vågekvationen, s = vt och
   assert.match(ratt('2.632'), /Frekvensen är densamma och våglängden blir kortare/);
   assert.match(ratt('2.634'), /våglängd är ungefär lika stor som dörröppningen/);
 });
+
+test('Ma4 areor_mellan_kurvor: 4.649–4.656 räknas om med numerisk integration', () => {
+  const MATO2A = bank('uppgiftermato2.js', 'BANKMATO2');
+  const qa = (id) => MATO2A.find((x) => x.id === id);
+  const integ = (f, a, b, n = 20000) => { let s = 0; const h = (b - a) / n; for (let i = 0; i < n; i++) s += f(a + (i + 0.5) * h); return s * h; };
+  const tal = (v) => (typeof v === 'string' && v.includes('/') ? v.split('/').reduce((p, q) => Number(p) / Number(q)) : Number(v));
+  for (let n = 649; n <= 656; n++) {
+    const q = qa(`4.${n}`);
+    assert.equal(q.omr, 'areor_mellan_kurvor', q.id);
+    assert.equal(q.tillagd, 'mängdträning 2026-12-04');
+    assert.ok([1, 2].includes(q.traningsniva), q.id);
+  }
+  const ok = (id, v, t = 1e-4) => near(tal(qa(id).rättSvar), v, t, id);
+  ok('4.650', integ((x) => x * x + 2 - 1, 0, 3));
+  ok('4.651', integ((x) => 6 - x - x, 0, 3));
+  ok('4.652', integ((t) => 10 - 2 * t, 0, 5));
+  ok('4.653', integ((t) => 8 - 2 * t, 0, 4));
+  ok('4.654', integ((x) => Math.sqrt(x) - x / 2, 0, 4));
+  ok('4.655', integ((x) => 4 * x - x ** 3, 0, 2));
+  ok('4.656', integ((x) => 20 - 0.05 * x * x, -20, 20), 0.01);
+  assert.equal(qa('4.653').svarEnhet, 'liter');
+  // 4.649: rätt alternativ har gränserna −1 och 2 och linjen överst.
+  near(integ((x) => x + 2 - x * x, -1, 2), 4.5, 1e-6, '4.649');
+  assert.match(qa('4.649').alternativ.find((a) => a.ratt).txt, /\\int_\{-1\}\^\{2\}\\big\(x\+2-x\^2\\big\)/);
+});

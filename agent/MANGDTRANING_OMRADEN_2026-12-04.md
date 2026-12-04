@@ -206,3 +206,20 @@ Området hade inga kort på nivå 1–2 i delmomenten om superposition och om re
 | 2.637 | Slinky, 3,0 Hz och 25 cm mellan förtätningar: hastigheten | form | 1 | 0,75 m/s |
 
 Varje kort har en figur. Kontroll: KaTeX gav 0 fel i 238 uttryck, bankvalidatorn har inga anmärkningar och två figuretiketter flyttades efter skärmdumpen.
+
+## Ma 4, Area mellan kurvor (`areor_mellan_kurvor`, 38 → 46)
+
+Området hade nästan bara uppgifter av typen ”Bestäm arean mellan kurvorna …” utan sammanhang, och bara 12 kort på nivå 1–2. De nya korten har ett skuggat område i en figur och ändrar vad som söks (rätt integral, försprång, vattenmängd, gräsyta) och hur svaret kontrolleras.
+
+| Id | Sammanhang och vad som söks | Nivå | Svar |
+|---|---|---:|---|
+| 4.649 | Flerval: integralen till ett skuggat område mellan \(y=x+2\) och \(y=x^2\) | 1 | \(\int_{-1}^{2}(x+2-x^2)\,dx\) |
+| 4.650 | \(y=x^2+2\) ovanför \(y=1\), \(0\le x\le3\) | 1 | 12 |
+| 4.651 | Triangel mellan y-axeln, \(y=6-x\) och \(y=x\), kontroll med \(bh/2\) | 1 | 9 |
+| 4.652 | Två bilars hastighetsgrafer: hur långt före bil B är efter 5,0 s | 2 | 25 m |
+| 4.653 | Tank med tillflöde 8 l/min och utflöde \(2t\) l/min: ökningen på 4 min | 2 | 16 liter |
+| 4.654 | \(y=\sqrt x\) och \(y=x/2\) | 2 | \(4/3\) |
+| 4.655 | \(y=4x\) och \(y=x^3\) i första kvadranten | 2 | 4 |
+| 4.656 | Gräsmatta mellan gången \(y=20\) och rabattkanten \(y=0{,}05x^2\) | 2 | 533 m² |
+
+Ingen uppgift behöver räknare utom 4.656, och GeoGebra behövs inte. Grafhjälpen `figurer.graf` ritar nu y-axeln vid \(x=0\) när x-intervallet går över noll, i stället för vid vänsterkanten. Det påverkar bara figurer som byggs från och med nu, inte figurer som redan ligger i bankerna. Kontroll: KaTeX gav 0 fel i 465 uttryck, två för breda rader delades upp och bankvalidatorn har inga anmärkningar. `granska-svg.test.js` gav samma tre fel före ändringen.

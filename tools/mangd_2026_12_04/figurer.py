@@ -102,15 +102,16 @@ def graf(w, h, x0, x1, y0, y1, kurvor=(), xtick=(), ytick=(), hlinjer=(), punkte
     X = lambda x: l + (x - x0) / (x1 - x0) * (w - l - r)  # noqa: E731
     Y = lambda y: t + (y1 - y) / (y1 - y0) * (h - t - b)  # noqa: E731
     ya = Y(0) if y0 <= 0 <= y1 else Y(y0)
+    xa = X(0) if x0 < 0 < x1 else l  # y-axeln vid x = 0 när intervallet går över noll
     ut = []
     for v, s in xtick:
         ut.append(linje((X(v), t), (X(v), h - b), '#e3e9f0', 1))
         ut.append(text(X(v), ya + 18, s, 13, fill='#4a5b6a'))
     for v, s in ytick:
         ut.append(linje((l, Y(v)), (w - r, Y(v)), '#e3e9f0', 1))
-        ut.append(text(l - 6, Y(v) + 4, s, 13, 'end', '#4a5b6a'))
+        ut.append(text(xa - 6, Y(v) + 4, s, 13, 'end', '#4a5b6a'))
     ut.append(linje((l, ya), (w - r + 8, ya), INK, 1.6) + text(w - r + 4, ya - 8, xnamn, 14, 'end'))
-    ut.append(linje((l, h - b + 4), (l, t - 8), INK, 1.6) + text(l + 8, t + 2, ynamn, 14, 'start'))
+    ut.append(linje((xa, h - b + 4), (xa, t - 8), INK, 1.6) + text(xa + 8, t + 2, ynamn, 14, 'start'))
     for yv, farg, s in hlinjer:
         ut.append(linje((l, Y(yv)), (w - r, Y(yv)), farg, 2, '7 5'))
         if s:
