@@ -105,3 +105,22 @@ R.update({
     '2.712': {'ers': [(r'Hur många körningar får Arvid då som svar?', r'Hur många körningar får hon då som svar?')]},
     '2.713': {'ers': [(r'Tiden t mäts i veckor', r'Tiden \(t\) mäts i veckor')]},
 })
+R.update({
+    # regressionsanalys_olika_modeller
+    '2.17': {'ers': [(r'vid \(x=50\)? Motivera.</p>', r'vid \(x=50\)? Motivera ditt svar.</p>')]},
+    '2.58': {'ers': [(r'<p>Följande värden är 4, 8, 16, 32, 64 när x ökar med 1.</p>', r'<p>Följande värden är 4, 8, 16, 32, 64 när \(x\) ökar med 1.</p>')]},
+    '2.92': {'ers': [(r'linjär eller exponentiell? Motivera.</p>', r'linjär eller exponentiell? Motivera ditt svar.</p>')]},
+    '2.367': {'ers': [(r'<p>Vilken modell verkar bäst? Motivera.</p>', r'<p>Vilken modell verkar bäst? Motivera ditt svar.</p>')]},
+    '2.370': {'ers': [(r'Hur mycket ökar modellens y-värde när x ökar med 1?', r'Hur mycket ökar modellens \(y\)-värde när \(x\) ökar med 1?')]},
+    '2.374': {'ers': [(r'<p>Avgör om en linjär eller andragradsmodell är rimligast.</p>', r'<p>Avgör om en linjär modell eller en andragradsmodell är rimligast. Motivera ditt svar.</p>')]},
+    '2.581': {'ers': [(r'Hur mycket ökar modellens y-värde när x ökar med 1?', r'Hur mycket ökar modellens \(y\)-värde när \(x\) ökar med 1?')]},
+    '2.582': {'ers': [(r'En tabell har y-värdena 5, 8, 11, 14, 17 när x ökar med 1 varje gång.', r'En tabell har \(y\)-värdena 5, 8, 11, 14, 17 när \(x\) ökar med 1 varje gång.')]},
+    '2.583': {'ers': [(r'En tabell har y-värdena 10, 15, 22,5, 33,75 när x ökar med 1 varje gång.', r'En tabell har \(y\)-värdena 10; 15; 22,5 och 33,75 när \(x\) ökar med 1 varje gång.')]},
+    '2.600': {'ers': [(r'<p>För y-värdena 2, 6, 12, 20, 30 är', r'<p>För \(y\)-värdena 2, 6, 12, 20, 30 är')]},
+    '2.711': {'ers': [(r'I ett försök har man mätt värdena y = 1, 2 och 4 när x = 0, 1 respektive 2.', r'I ett försök har man mätt \(y\)-värdena 1, 2 och 4 när \(x\) är 0, 1 respektive 2.'),
+                      (r'Bestäm a, b och c så att Q stämmer med alla tre mätpunkterna.', r'Bestäm \(a\), \(b\) och \(c\) så att \(Q\) stämmer med alla tre mätpunkterna.'),
+                      (r'Vad ger modellerna för värden när x = 3?', r'Vad ger modellerna för värden när \(x=3\)?'),
+                      (r'<p>Bestäm a, b och c så att andragradsmodellen', r'<p>Bestäm \(a\), \(b\) och \(c\) så att andragradsmodellen'),
+                      (r'<p>Anpassa Q till de tre givna punkterna och beräkna sedan E(3) och Q(3).', r'<p>Anpassa \(Q\) till de tre givna punkterna och beräkna sedan \(E(3)\) och \(Q(3)\).')]},
+    '2.769': {'ers': [(r'hur livslängden \(y\) km beror av trycket', r'hur livslängden \(y\) km beror på trycket')]},
+})
