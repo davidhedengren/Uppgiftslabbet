@@ -3996,3 +3996,7 @@ Vid en böjd ledare i ett homogent fält adderas krafterna längs ledaren. I 3.5
 ### Fysik 2 · homogent magnetfält vid ledaren (2026-12-04)
 
 I 3.170–3.172, 3.462, 3.464 och 3.465 såg fältet svagare ut i mitten därför att figurens fältpilar eller fältsymboler hade större mellanrum runt ledaren. Samma mall används i 3.161–3.172 och 3.460–3.467. Alla 20 figurer visar nu parallella fältlinjer med konstant avstånd eller ett regelbundet rutnät av kryss och punkter. Ledaren ritas framför fältet. Kontrollera avstånd, pilriktning och att fältet fortsätter på båda sidor om ledaren när liknande figurer konstrueras. [De sex rapporterade figurerna](fy2-kraft-pa-ledare/Homogena-magnetfalt.svg)
+
+## Ma 3 – NP-nivå för modellprövning och verkliga dubbletter (2026-12-04)
+
+2.545 ger en E-poäng för att pröva en tillväxtmodell vid en gymnasieålder. En fristående fråga måste ange vad variablerna betyder. Kontrollera givna värden, tecken, figurer och svarsalternativ innan träffar från en dubblettsökning ersätts. Uppföljning och testfall finns i [granskningen av modeller och extremvärden](MA3_MODELLER_OCH_EXTREMVARDEN_2026-12-04.md).
