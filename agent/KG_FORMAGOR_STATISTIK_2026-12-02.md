@@ -20,6 +20,11 @@ ogranskade taggar och visas inte.
   hela gruppens andel rätt per förmåga och en tabell elev × förmåga, räknat på varje elevs senaste svar i kursen
   (upp till 300), alltså all träning och inte bara pass. Klick på ett namn öppnar elevsidan.
 
+- **Elevens egen vy** (2026-12-04, användarens önskan att eleverna ska kunna se själva): i ”Min utveckling” finns
+  rutan ”Förmågor” för matematikkurser, med andel rätt per förmåga bland elevens senaste svar i kursen (högst 300),
+  starkast/svagast och en kort förklaring av varje förmåga. Räknas i webbläsaren ur elevens egen historik, så ingen
+  databasändring behövs och rutan fungerar även utan inloggning.
+
 ## Teknik
 
 - Klienten räknar förmågorna i passet lokalt (`provLokal(...).formaga`) och skickar dem med
