@@ -768,3 +768,288 @@ R.update({
         ],
     },
 })
+
+# topptriangel_transversal
+R.update({
+    '3.323': {
+        'ers': [
+            ('<p>I en triangel gäller \\(DE\\parallel BC\\). Punkten D är mittpunkt på AB och \\(DE=5\\). Bestäm \\(BC\\).</p>',
+             '<p>I en triangel gäller \\(DE\\parallel BC\\). Punkten \\(D\\) är mittpunkt på \\(AB\\) och \\(DE=5\\). Bestäm \\(BC\\).</p>'),
+        ],
+    },
+    '3.393': {
+        'ers': [
+            ('<p>I triangeln ABC ligger D på AC och E på BC. DE är parallell med AB. CD = 4 cm, DA = 6 cm och AB = 15 cm.</p>',
+             '<p>I triangeln \\(ABC\\) ligger \\(D\\) på \\(AC\\) och \\(E\\) på \\(BC\\). \\(DE\\) är parallell med \\(AB\\). \\(CD=4\\) cm, \\(DA=6\\) cm och \\(AB=15\\) cm.</p>'),
+            ('<p>Beräkna DE.</p>',
+             '<p>Beräkna \\(DE\\).</p>'),
+        ],
+    },
+    '3.394': {
+        'ers': [
+            ('<p>I triangeln ABC är DE parallell med AB. D ligger på AC och E på BC. CD = 5 cm, DA = 3 cm och CE = 7,5 cm.</p>',
+             '<p>I triangeln \\(ABC\\) är \\(DE\\) parallell med \\(AB\\). \\(D\\) ligger på \\(AC\\) och \\(E\\) på \\(BC\\). \\(CD=5\\) cm, \\(DA=3\\) cm och \\(CE=7{,}5\\) cm.</p>'),
+            ('<p>Beräkna EB.</p>',
+             '<p>Beräkna \\(EB\\).</p>'),
+        ],
+    },
+    '3.395': {
+        'ers': [
+            ('<p>D och E ligger på sidorna AC respektive BC i triangeln ABC. DE är parallell med AB. CD = 9 cm, DA = 6 cm och EB = 8 cm.</p>',
+             '<p>\\(D\\) och \\(E\\) ligger på sidorna \\(AC\\) respektive \\(BC\\) i triangeln \\(ABC\\). \\(DE\\) är parallell med \\(AB\\). \\(CD=9\\) cm, \\(DA=6\\) cm och \\(EB=8\\) cm.</p>'),
+            ('<p>Beräkna CE.</p>',
+             '<p>Beräkna \\(CE\\).</p>'),
+        ],
+    },
+    '3.396': {
+        'ers': [
+            ('<p>Triangeln ABC är rätvinklig i A. AB = 15 cm, AC = 20 cm och BC = 25 cm. D ligger på AB och E på AC. AD = 6 cm och DE är parallell med BC.</p>',
+             '<p>Triangeln \\(ABC\\) är rätvinklig i \\(A\\). \\(AB=15\\) cm, \\(AC=20\\) cm och \\(BC=25\\) cm. \\(D\\) ligger på \\(AB\\) och \\(E\\) på \\(AC\\). \\(AD=6\\) cm och \\(DE\\) är parallell med \\(BC\\).</p>'),
+            ('<p>a) Beräkna DE.</p>',
+             '<p>a) Beräkna \\(DE\\).</p>'),
+            ('<p>b) Beräkna EC.</p>',
+             '<p>b) Beräkna \\(EC\\).</p>'),
+            ('<p>Beräkna DE.</p>',
+             '<p>Beräkna \\(DE\\).</p>'),
+            ('<p>Beräkna EC.</p>',
+             '<p>Beräkna \\(EC\\).</p>'),
+        ],
+    },
+    '3.397': {
+        'ers': [
+            ('<p>I triangeln ABC är AB parallell med DE. E ligger på AC och D på BC. AE = 2x cm, EC = x cm och AB = 9 cm, där x &gt; 0.</p>',
+             '<p>I triangeln \\(ABC\\) är \\(AB\\) parallell med \\(DE\\). \\(E\\) ligger på \\(AC\\) och \\(D\\) på \\(BC\\). \\(AE=2x\\) cm, \\(EC=x\\) cm och \\(AB=9\\) cm, där \\(x&gt;0\\).</p>'),
+            ('<p>Beräkna DE och förklara varför svaret inte beror på värdet på x.</p>',
+             '<p>Beräkna \\(DE\\) och förklara varför svaret inte beror på värdet på \\(x\\).</p>'),
+            ('<p>Beräkna DE i centimeter.</p>',
+             '<p>Beräkna \\(DE\\) i centimeter.</p>'),
+        ],
+    },
+    '3.405': {
+        'ers': [
+            ('<p>I triangeln ABC ligger punkterna i ordningen C–D–F–A på AC och C–E–G–B på BC. DE, FG och AB är parallella. CD = 4 cm, DF = 3 cm, FA = 5 cm och DE = 6 cm.</p>',
+             '<p>I triangeln \\(ABC\\) ligger punkterna i ordningen \\(C\\), \\(D\\), \\(F\\), \\(A\\) på \\(AC\\) och \\(C\\), \\(E\\), \\(G\\), \\(B\\) på \\(BC\\). \\(DE\\), \\(FG\\) och \\(AB\\) är parallella. \\(CD=4\\) cm, \\(DF=3\\) cm, \\(FA=5\\) cm och \\(DE=6\\) cm.</p>'),
+            ('<p>a) Beräkna FG.</p>',
+             '<p>a) Beräkna \\(FG\\).</p>'),
+            ('<p>b) Beräkna AB.</p>',
+             '<p>b) Beräkna \\(AB\\).</p>'),
+            ('<p>Beräkna FG.</p>',
+             '<p>Beräkna \\(FG\\).</p>'),
+            ('<p>Beräkna AB.</p>',
+             '<p>Beräkna \\(AB\\).</p>'),
+        ],
+    },
+    '3.407': {
+        'ers': [
+            ('<p>I triangeln ABC är DE parallell med AB. D ligger på AC och E på BC. CD = 3 cm, DA = 6 cm och AB = 12 cm. Felix skriver: ”DE/12 = 3/6, alltså är DE = 6 cm.”</p>',
+             '<p>I triangeln \\(ABC\\) är \\(DE\\) parallell med \\(AB\\). \\(D\\) ligger på \\(AC\\) och \\(E\\) på \\(BC\\). \\(CD=3\\) cm, \\(DA=6\\) cm och \\(AB=12\\) cm. Felix skriver: ”\\(\\dfrac{DE}{12}=\\dfrac{3}{6}\\), alltså är \\(DE=6\\) cm.”</p>'),
+            ('<p>b) Beräkna det korrekta värdet på DE.</p>',
+             '<p>b) Beräkna det korrekta värdet på \\(DE\\).</p>'),
+            ('<p>Beräkna det korrekta värdet på DE.</p>',
+             '<p>Beräkna det korrekta värdet på \\(DE\\).</p>'),
+        ],
+    },
+    '3.408': {
+        'ers': [
+            ('<p>I triangeln ABC är DE parallell med AB. D ligger på AC och E på BC. CD = 6 cm, DA = (x + 2) cm, CE = 3 cm och EB = (x − 1) cm. Alla sträckor har positiv längd.</p>',
+             '<p>I triangeln \\(ABC\\) är \\(DE\\) parallell med \\(AB\\). \\(D\\) ligger på \\(AC\\) och \\(E\\) på \\(BC\\). \\(CD=6\\) cm, \\(DA=(x+2)\\) cm, \\(CE=3\\) cm och \\(EB=(x-1)\\) cm. Alla sträckor har positiv längd.</p>'),
+            ('<p>b) Bestäm AC och BC.</p>',
+             '<p>b) Bestäm \\(AC\\) och \\(BC\\).</p>'),
+            ('<p>Bestäm AC och BC.</p>',
+             '<p>Bestäm \\(AC\\) och \\(BC\\).</p>'),
+            ('<p>a) Bestäm x.</p>',
+             '<p>a) Bestäm \\(x\\).</p>'),
+            ('<p>Bestäm x.</p>',
+             '<p>Bestäm \\(x\\).</p>'),
+        ],
+    },
+    '3.101': {
+        'ers': [
+            ('Är \\(DE\\) parallell med \\(BC\\)? Motivera.</p>',
+             'Avgör om \\(DE\\) är parallell med \\(BC\\). Motivera ditt svar.</p>'),
+        ],
+    },
+    '3.102': {
+        'ers': [
+            ('Hur lång är \\(BC\\) om \\(AD=4\\), \\(DB=6\\) och \\(DE=5\\)?</p>',
+             'Det gäller att \\(AD=4\\), \\(DB=6\\) och \\(DE=5\\). Bestäm \\(BC\\).</p>'),
+        ],
+    },
+    '3.131': {
+        'ers': [
+            ('Hur lång är \\(BC\\)?</p>',
+             'Bestäm \\(BC\\).</p>'),
+        ],
+    },
+    '3.185': {
+        'ers': [
+            ('Hur lång är \\(BC\\)?</p>',
+             'Bestäm \\(BC\\).</p>'),
+        ],
+    },
+    '3.259': {
+        'ers': [
+            ('<p>Om \\(AD=3\\), \\(AB=9\\) och \\(DE=4\\), bestäm \\(BC\\).</p>',
+             '<p>Det gäller att \\(AD=3\\), \\(AB=9\\) och \\(DE=4\\). Bestäm \\(BC\\).</p>'),
+        ],
+    },
+    '3.260': {
+        'ers': [
+            ('Var på \\(AC\\) ligger \\(E\\)? Bestäm \\(AE\\).</p>',
+             'Bestäm \\(AE\\).</p>'),
+        ],
+    },
+    '3.262': {
+        'ers': [
+            ('Hur lång är \\(DE\\)?</p>',
+             'Bestäm \\(DE\\).</p>'),
+        ],
+    },
+    '3.298': {
+        'ers': [
+            ('Det gäller \\(AD=3\\)',
+             'Det gäller att \\(AD=3\\)'),
+        ],
+    },
+    '3.313': {
+        'ers': [
+            ('Hur lång är \\(BC\\)?</p>',
+             'Bestäm \\(BC\\).</p>'),
+        ],
+    },
+    '3.338': {
+        'ers': [
+            ('Hur lång är hela sidan \\(AC\\)?</p>',
+             'Bestäm hela sidan \\(AC\\).</p>'),
+        ],
+    },
+    '3.482': {
+        'ers': [
+            ('<p>Hur långt från toppen sitter staget, mätt längs benet? Kalla sträckan \\(x\\).</p>',
+             '<p>Bestäm avståndet \\(x\\) från toppen till staget, mätt längs benet.</p>'),
+        ],
+    },
+    '3.488': {
+        'ers': [
+            ('<p>Hur lång är sträckan \\(CD\\)?</p>',
+             '<p>Bestäm sträckan \\(CD\\).</p>'),
+        ],
+    },
+    '3.498': {
+        'ers': [
+            ('<strong>a)</strong> Hur högt sitter lampan?</p>',
+             '<strong>a)</strong> Bestäm lampans höjd över marken.</p>'),
+            ('Hur lång blir skuggan nu?</p>',
+             'Bestäm skuggans nya längd.</p>'),
+        ],
+    },
+    '3.513': {
+        'ers': [
+            ('Hur långt är bandet \\(DE\\)?',
+             'Bestäm längden av bandet \\(DE\\).'),
+        ],
+    },
+    '3.600': {
+        'ers': [
+            ('<p>Hur lång är \\(DE\\)?</p>',
+             '<p>Bestäm \\(DE\\).</p>'),
+        ],
+    },
+    '3.601': {
+        'ers': [
+            ('<p>Hur lång är tvärslån?</p>',
+             '<p>Bestäm tvärslåns längd.</p>'),
+        ],
+    },
+    '3.603': {
+        'ers': [
+            ('<p>Vilket förhållande stämmer enligt topptriangelsatsen?</p>',
+             '<p>Avgör vilket av förhållandena nedan som stämmer enligt topptriangelsatsen.</p>'),
+        ],
+        'extra': {'visaAlternativ': True},
+    },
+    '3.605': {
+        'ers': [
+            ('<p>Hur lång är stödlinan?</p>',
+             '<p>Bestäm stödlinans längd.</p>'),
+        ],
+    },
+    '3.607': {
+        'ers': [
+            ('<p>Hur stort är \\(x\\)?</p>',
+             '<p>Bestäm \\(x\\).</p>'),
+        ],
+    },
+    '3.608': {
+        'ers': [
+            ('<p>Vilken kvot är lika med \\(\\dfrac{AD}{DB}\\)?</p>',
+             '<p>Teckna den kvot av sträckor på sidan \\(AC\\) som är lika med \\(\\dfrac{AD}{DB}\\).</p>'),
+        ],
+    },
+    '3.609': {
+        'ers': [
+            ('<p>Hur lång är \\(EC\\)?</p>',
+             '<p>Bestäm \\(EC\\).</p>'),
+        ],
+    },
+    '3.610': {
+        'ers': [
+            ('<p>Hur lång är vägsträckan \\(EC\\)?</p>',
+             '<p>Bestäm vägsträckan \\(EC\\).</p>'),
+        ],
+    },
+    '3.2019': {
+        'ers': [
+            ('Hur lång är personens skugga?</p>',
+             'Bestäm längden av personens skugga.</p>'),
+        ],
+    },
+    '3.2020': {
+        'ers': [
+            ('Hur lång blir bjälken?</p>',
+             'Bestäm bjälkens längd.</p>'),
+        ],
+    },
+    '3.2022': {
+        'ers': [
+            ('Vilken likhet stämmer?</p>',
+             'Avgör vilken likhet som stämmer.</p>'),
+        ],
+    },
+    '3.2140': {
+        'ers': [
+            ('Hur lång är randen?</p>',
+             'Bestäm randens längd.</p>'),
+        ],
+    },
+    '3.2141': {
+        'ers': [
+            ('Hur lång är \\(DE\\)?</p>',
+             'Bestäm \\(DE\\).</p>'),
+        ],
+    },
+    '3.2143': {
+        'ers': [
+            ('Hur lång är \\(EC\\)?</p>',
+             'Bestäm \\(EC\\).</p>'),
+        ],
+    },
+    '3.2145': {
+        'ers': [
+            ('Vilken av proportionerna är <strong>fel</strong>?</p>',
+             'Avgör vilken av proportionerna som är <strong>fel</strong>.</p>'),
+        ],
+    },
+    '3.2146': {
+        'ers': [
+            ('Hur lång är \\(BC\\)?</p>',
+             'Bestäm \\(BC\\).</p>'),
+        ],
+    },
+    '3.2172': {
+        'ers': [
+            ('Vilket samband mellan \\(a\\) och \\(b\\) stämmer?</p>',
+             'Avgör vilket samband mellan \\(a\\) och \\(b\\) som stämmer.</p>'),
+        ],
+    },
+})
