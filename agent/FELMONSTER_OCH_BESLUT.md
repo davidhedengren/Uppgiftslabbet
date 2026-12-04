@@ -4024,3 +4024,5 @@ Vid påfyllnad kan samma uppgift återkomma med nya tal och en annan inledning. 
 I Ma 1a gav de tre ursprungliga skaluppgifterna samma två sidlängdsberäkningar. Vid påfyllnaden valdes även skalstock, area och val av ritningsskala. Ma 1a räknades separat eftersom just detta delmoment är knutet till spåret. [Fördelning och uppgiftsnummer](MANGDTRANING_FEM_DELMOMENT_2026-12-04.md)
 
 Vid påfyllnad av en viss träningsnivå ska antalet beräknas efter nivåfiltret för varje områdeskort och spår. I Ma 2c ingår exempelvis lådagram i samma kort som kvartiler och percentiler, vilket ger ett annat utgångsläge än i 2a och 2b. [Inventering för träningsnivå 3](TRANINGSNIVA3_FEM_OMRADEN_2026-12-04.md)
+
+Vid granskning av polynomdivision behöver även restens grad kontrolleras. En riktig likhet mellan täljaren och produkten plus resten räcker inte för att divisionen ska vara färdig. [Ma 4, uppgift 4.640](TRANINGSNIVA3_FLER_OMRADEN_2026-12-04.md)

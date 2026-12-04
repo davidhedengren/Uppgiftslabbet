@@ -125,3 +125,26 @@ test('Ma 2 räknar om kvartilavståndet efter att det ändrade värdet sorterats
   assert.equal(task.geogebra, true);
   assert.equal(task.miniräknare, true);
 });
+
+test('Ma 2b tar med provprenumerationer som löper ut vid första månadsskiftet', () => {
+  const task = uppgifter('uppgifterma2.js').find(q => q.id === '5.184');
+  let antal = 2500;
+  let manad = 0;
+  while (antal < 3000) {
+    manad++;
+    antal *= 1.08;
+    if (manad === 1) antal -= 200;
+  }
+  assert.equal(task.rättSvar, manad);
+  assert.deepEqual([...task.kurs], ['2b']);
+  assert.equal(task.traningsniva, 3);
+});
+
+test('PET-kamerans tidsskillnad ger dubbla avståndet från mittpunkten', () => {
+  const task = uppgifter('uppgifter.js').find(q => q.id === '9.589');
+  const avstandMeter = task.rättSvar / 100;
+  const tidsskillnadNs = 2 * avstandMeter / 299792458 * 1e9;
+  assert.ok(Math.abs(tidsskillnadNs - 0.40) < 1e-10);
+  assert.equal(task.svarEnhet, 'cm');
+  assert.equal(task.traningsniva, 3);
+});
