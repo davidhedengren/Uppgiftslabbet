@@ -592,3 +592,20 @@ R.update({
     '2.696': {'ers': [(r'<p>Om \(\lg(5a)=4\), bestäm \(\lg(500a)\).</p>', r'<p>Det gäller att \(\lg(5a)=4\). Bestäm \(\lg(500a)\).</p>')]},
     '2.698': {'ers': [(r'<p>Lös systemet för positiva \(x\) och \(y\):</p>', r'<p>Lös ekvationssystemet, där \(x>0\) och \(y>0\).</p>')]},
 })
+
+# jamfora_exponential_potens
+R.update({
+    '2.202': {'ers': [(r'<p>Vilken modell ger störst värde när \(t=5\) respektive \(t=15\)?</p>',
+                       r'<p>Avgör vilken modell som ger störst värde när \(t=5\) respektive \(t=15\).</p>')]},
+    '2.444': {'ers': [(r'<p>Lös ekvationerna och avrunda till en decimal:</p>', r'<p>Lös ekvationerna.</p>')],
+              'kg': 'Avrunda till en decimal.'},
+    '2.512': {'ers': [(r'<p>Vilken växer snabbast på lång sikt: \(x^4\) eller \(1{,}5^x\)? Förklara.</p>',
+                       r'<p>Avgör vilken av \(x^4\) och \(1{,}5^x\) som växer snabbast på lång sikt. Motivera ditt svar.</p>')]},
+    '2.757': {'ers': [(r'<p>Bestäm det intervall där \(x^3&gt;2^x\). Ange gränserna med två decimaler.</p>',
+                       r'<p>Bestäm det intervall där \(x^3&gt;2^x\).</p>')],
+              'kg': 'Avrunda gränserna till två decimaler.'},
+    '2.798': {'ers': [(r'<p>Figuren visar \(y=x^2\) och \(y=2^x\). För vilka \(x\) i intervallet \(0\le x\le6\) gäller \(2^x\lt x^2\)?</p>',
+                       r'<p>Figuren visar graferna till \(y=x^2\) och \(y=2^x\). Bestäm för vilka \(x\) i intervallet \(0\le x\le6\) som \(2^x\lt x^2\).</p>')]},
+    '2.799': {'ers': [(r'<p>Tabellen visar tre funktioner A, B och C. En av dem är en exponentialfunktion. Vilken?</p>',
+                       r'<p>I tabellen visas värden för tre funktioner A, B och C. En av dem är en exponentialfunktion. Avgör vilken.</p>')]},
+})
