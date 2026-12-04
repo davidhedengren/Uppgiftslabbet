@@ -38,3 +38,12 @@ R.update({
                        r'b) Vilket abonnemang är billigast om man ringer mer än så? Motivera ditt svar.</p>')]},
     '1.1067': {'ers': [(r'Priset är ett linjärt samband med sträckan.', r'Priset beror linjärt på sträckan.')]},
 })
+R.update({
+    # linjara_representationer
+    '1.123': {'ers': [(r'och ange funktionens formel. Motivera.</p>', r'och ange funktionens formel. Motivera ditt svar.</p>')]},
+    '1.232': {'ers': [(r'<p>Funktionen \(f\) är linjär.</p>', r'<p>Tabellen visar några värden för den linjära funktionen \(f\).</p>')]},
+    '1.1058': {'ers': [(r'Tabellen visar hur y beror av x. Sambandet är linjärt.', r'Tabellen visar hur \(y\) beror på \(x\). Sambandet är linjärt.'),
+                       (r'Bestäm en formel för y.', r'Bestäm en formel för \(y\).')]},
+    '1.1238': {'ers': [(r'hur många timmar brinner det sammanlagt?', r'hur många timmar brinner det totalt?')]},
+    '1.1240': {'ers': [(r'Funktionen \(g\) är \(g(x)=x+1\).', r'Funktionen \(g\) ges av \(g(x)=x+1\).')]},
+})
