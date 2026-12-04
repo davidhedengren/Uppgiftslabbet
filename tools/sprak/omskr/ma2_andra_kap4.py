@@ -418,3 +418,268 @@ R.update({
         ],
     },
 })
+
+# ladagram
+R.update({
+    '4.34': {
+        'ers': [
+            ('<p>Vad kan man säga om spridningen? Förklara vad som går och inte går att avgöra.</p>',
+             '<p>Beskriv vad man kan säga om spridningen. Förklara vad som går och inte går att avgöra.</p>'),
+        ],
+    },
+    '4.52': {
+        'ers': [
+            ('Vilken grupp har minst spridning bland de mittersta 50 procenten av värdena?</p>',
+             'Avgör vilken grupp som har minst spridning bland de mittersta 50 procenten av värdena.</p>'),
+        ],
+    },
+    '4.79': {
+        'ers': [
+            ('<p>Ge ett möjligt värde på det nya talet och visa att det fungerar.</p>',
+             '<p>Ange ett möjligt värde på det nya talet och visa att det fungerar.</p>'),
+        ],
+    },
+    '4.103': {
+        'ers': [
+            ('<p>Vilken klass har de mest samlade tiderna bland de mittersta 50 %?</p>',
+             '<p>Avgör vilken klass som har de mest samlade tiderna bland de mittersta 50 %.</p>'),
+        ],
+    },
+    '4.166': {
+        'ers': [
+            ('<p>Vilken klass har större spridning i de mittersta 50 % av resultaten?</p>',
+             '<p>Avgör vilken klass som har större spridning i de mittersta 50 % av resultaten.</p>'),
+        ],
+    },
+    '4.194': {
+        'ers': [
+            ('<p>Hur många böcker lånade eleverna i mitten av materialet, alltså vilken är medianen?</p>',
+             '<p>Bestäm medianen, det vill säga det mittersta värdet.</p>'),
+        ],
+    },
+    '4.209': {
+        'ers': [
+            ('<p>Vilken är medianen?</p>',
+             '<p>Bestäm medianen.</p>'),
+        ],
+    },
+    '4.245': {
+        'ers': [
+            ('Vilket påstående stämmer? Med spridning menas',
+             'Avgör vilket påstående som stämmer. Med spridning menas'),
+        ],
+    },
+    '4.246': {
+        'ers': [
+            ('Vilket värde har lådans vänstra kant, alltså den nedre kvartilen?</p>',
+             'Bestäm den nedre kvartilen, det vill säga värdet vid lådans vänstra kant.</p>'),
+        ],
+    },
+    '4.247': {
+        'ers': [
+            ('Vad betyder det?</p>',
+             'Förklara vad det betyder.</p>'),
+        ],
+    },
+    '4.268': {
+        'ers': [
+            ('<p>Vilka värden har \\(x\\) och \\(y\\)? Träna även på att motivera svaret.</p>',
+             '<p>Bestäm \\(x\\) och \\(y\\). Motivera ditt svar.</p>'),
+        ],
+    },
+    '4.269': {
+        'ers': [
+            ('<p>Mellan vilka värden ligger den mittersta hälften av reaktionstiderna?</p>',
+             '<p>Ange mellan vilka värden den mittersta hälften av reaktionstiderna ligger.</p>'),
+        ],
+    },
+    '4.271': {
+        'ers': [
+            ('<p>Hur många procent av eleverna i klass A sprang snabbare än medianen i klass B?</p>',
+             '<p>Bestäm hur många procent av eleverna i klass A som sprang snabbare än medianen i klass B.</p>'),
+        ],
+    },
+    '4.272': {
+        'ers': [
+            ('<p>Vilket lådagram hör till datamaterialet?</p>',
+             '<p>Avgör vilket lådagram som hör till datamaterialet.</p>'),
+        ],
+    },
+    '4.274': {
+        'ers': [
+            ('Vilka av måtten median, kvartilavstånd och variationsbredd ändras?</p>',
+             'Avgör vilka av måtten median, kvartilavstånd och variationsbredd som ändras.</p>'),
+        ],
+    },
+    '4.275': {
+        'ers': [
+            ('Kan det stämma? Träna även på att motivera svaret.</p>',
+             'Avgör om det kan stämma. Motivera ditt svar.</p>'),
+        ],
+    },
+    '4.277': {
+        'ers': [
+            ('<p>I vilket av storleksintervallen finns flest kunder per storlek? Träna även på att motivera svaret.</p>',
+             '<p>Avgör i vilket av storleksintervallen nedan det finns flest kunder per storlek. Motivera ditt svar.</p>'),
+        ],
+        'extra': {'visaAlternativ': True},
+    },
+    '4.278': {
+        'ers': [
+            ('<p>Hur många procent av dagarna var temperaturen mellan 13 °C och 24 °C?</p>',
+             '<p>Bestäm hur många procent av dagarna som temperaturen låg mellan 13 °C och 24 °C.</p>'),
+        ],
+    },
+    '4.296': {
+        'ers': [
+            ('Ge ett exempel och motivera.</p>',
+             'Ange ett exempel och motivera ditt svar.</p>'),
+            ('<p>Bestäm nedre kvartilen (Q₁) och övre kvartilen (Q₃). Rita sedan',
+             '<p>Bestäm den nedre kvartilen \\(Q_1\\) och den övre kvartilen \\(Q_3\\). Rita sedan'),
+            ('Ge ett exempel. Motivera varför lådagrammet förblir detsamma.</p>',
+             'Ange ett exempel och motivera varför lådagrammet förblir detsamma.</p>'),
+        ],
+    },
+    '4.316': {
+        'ers': [
+            ('<p>a) Vilken grupp har lägst median?</p>',
+             '<p>a) Ange vilken grupp som har lägst median.</p>'),
+            ('<p>b) Hur många minuter skiljer det mellan gruppernas kvartilavstånd?</p>',
+             '<p>b) Bestäm skillnaden mellan gruppernas kvartilavstånd.</p>'),
+            ('<p>Vilken grupp har lägst median?</p>',
+             '<p>Ange vilken grupp som har lägst median.</p>'),
+            ('<p>Hur många minuter skiljer det mellan gruppernas kvartilavstånd?</p>',
+             '<p>Bestäm skillnaden mellan gruppernas kvartilavstånd.</p>'),
+        ],
+    },
+    '4.356': {
+        'ers': [
+            ('<p>a) Vilken förening har störst andel medlemmar under 30 år?</p>',
+             '<p>a) Avgör vilken förening som har störst andel medlemmar under 30 år.</p>'),
+            ('<p>Vilken förening har störst andel medlemmar under 30 år?</p>',
+             '<p>Avgör vilken förening som har störst andel medlemmar under 30 år.</p>'),
+        ],
+    },
+    '4.357': {
+        'ers': [
+            ('<p>a) Vilket företag har högst median?</p>',
+             '<p>a) Ange vilket företag som har högst median.</p>'),
+            ('<p>b) Vilket företag har störst kvartilavstånd?</p>',
+             '<p>b) Ange vilket företag som har störst kvartilavstånd.</p>'),
+            ('<p>c) Kan leveranstidernas medelvärden bestämmas exakt ur lådagrammen?</p>',
+             '<p>c) Avgör om leveranstidernas medelvärden kan bestämmas exakt ur lådagrammen. Motivera ditt svar.</p>'),
+            ('<p>Vilket företag har högst median?</p>',
+             '<p>Ange vilket företag som har högst median.</p>'),
+            ('<p>Vilket företag har störst kvartilavstånd?</p>',
+             '<p>Ange vilket företag som har störst kvartilavstånd.</p>'),
+            ('<p>Kan leveranstidernas medelvärden bestämmas exakt ur lådagrammen?</p>',
+             '<p>Avgör om leveranstidernas medelvärden kan bestämmas exakt ur lådagrammen. Motivera ditt svar.</p>'),
+        ],
+    },
+    '4.359': {
+        'ers': [
+            ('<p>Tabellen beskriver ett datamaterial.</p>',
+             '<p>I tabellen beskrivs ett datamaterial.</p>'),
+        ],
+    },
+    '4.361': {
+        'ers': [
+            ('<p>Tabellen visar två sorterade datamaterial.',
+             '<p>I tabellen visas två sorterade datamaterial.'),
+            ('<p>b) Får materialen samma lådagram?</p>',
+             '<p>b) Avgör om materialen får samma lådagram. Motivera ditt svar.</p>'),
+            ('<p>Får materialen samma lådagram?</p>',
+             '<p>Avgör om materialen får samma lådagram. Motivera ditt svar.</p>'),
+        ],
+    },
+    '4.362': {
+        'ers': [
+            ('<p>Ett tal har tagits bort. Vilka två tal kan det vara? Ange båda möjligheterna.</p>',
+             '<p>Ett tal har tagits bort. Det finns två möjliga tal. Bestäm båda.</p>'),
+        ],
+    },
+    '6.11': {
+        'ers': [
+            ('Hur stort är kvartilavståndet?</p>',
+             'Bestäm kvartilavståndet.</p>'),
+        ],
+    },
+    '4.2032': {
+        'ers': [
+            ('Vilken är medianen?</p>',
+             'Bestäm medianen.</p>'),
+        ],
+    },
+    '4.2033': {
+        'ers': [
+            ('Mellan vilka två längder ligger den mittersta hälften av plantorna?</p>',
+             'Ange mellan vilka två längder den mittersta hälften av plantorna ligger.</p>'),
+        ],
+    },
+    '4.2034': {
+        'ers': [
+            ('Hur mycket större är kvartilavståndet i klass B än i klass A?</p>',
+             'Bestäm hur mycket större kvartilavståndet är i klass B än i klass A.</p>'),
+        ],
+    },
+    '4.2035': {
+        'ers': [
+            ('Vilka påståenden stämmer?</p>',
+             'Avgör vilka påståenden som stämmer.</p>'),
+        ],
+    },
+    '4.2082': {
+        'ers': [
+            ('Vilka påståenden stämmer?</p>',
+             'Avgör vilka påståenden som stämmer.</p>'),
+        ],
+    },
+    '4.2143': {
+        'ers': [
+            ('Vilka påståenden stämmer?</p>',
+             'Avgör vilka påståenden som stämmer.</p>'),
+        ],
+    },
+    '4.2040': {
+        'ers': [
+            ('Vilket av materialen kan det vara?</p>',
+             'Avgör vilket av materialen det kan vara.</p>'),
+        ],
+    },
+    '4.2083': {
+        'ers': [
+            ('Vilka värden ska användas när man ritar ett lådagram?',
+             'Avgör vilka värden som ska användas när man ritar ett lådagram.'),
+        ],
+    },
+    '4.2084': {
+        'ers': [
+            ('Vilka av måtten ändras?</p>',
+             'Avgör vilka av måtten som ändras.</p>'),
+        ],
+    },
+    '4.2085': {
+        'ers': [
+            ('Ungefär hur stor andel av eleverna på skola A har längre restid än medianen på skola B?</p>',
+             'Bestäm ungefär hur stor andel av eleverna på skola A som har längre restid än medianen på skola B.</p>'),
+        ],
+    },
+    '4.2142': {
+        'ers': [
+            ('Vilket värde har den övre kvartilen i lådagrammet?</p>',
+             'Bestäm den övre kvartilen.</p>'),
+        ],
+    },
+    '4.2144': {
+        'ers': [
+            ('Vilket påstående stämmer?</p>',
+             'Avgör vilket påstående som stämmer.</p>'),
+        ],
+    },
+    '4.2147': {
+        'ers': [
+            ('Vad kostar kaffet på det dyraste kaféet?</p>',
+             'Bestäm vad kaffet kostar på det dyraste kaféet.</p>'),
+        ],
+    },
+})
