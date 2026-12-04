@@ -54,7 +54,7 @@ R = {
         ('Löpare A startar 10.00 med 4,2 m/s. Löpare B startar från samma ställe 5,0 minuter senare med 5,0 m/s.',
          'Löpare A startar klockan 10.00 och springer med farten 4,2 m/s. Löpare B startar från samma ställe 5,0 minuter senare och springer med 5,0 m/s.'),
         ('De springer åt samma håll. Efter att B har börjat springa: hur många minuter efter 10.00 är B 1,0 km bakom A?',
-         'De springer åt samma håll. När B har startat minskar avståndet mellan dem. Hur många minuter efter 10.00 är B 1,0 km bakom A?')]},
+         'De springer åt samma håll. Efter att B har börjat springa minskar avståndet mellan dem. Hur många minuter efter 10.00 är B 1,0 km bakom A?')]},
     '2.309': {'ers': [('Åke startar 08.00 och kör 360 km med 85 km/h. Sanna startar 09.00 och kör',
                        'Åke startar klockan 08.00 och kör 360 km med 85 km/h. Sanna startar klockan 09.00 och kör')]},
     '2.310': {'ers': [
