@@ -148,3 +148,21 @@ test('PET-kamerans tidsskillnad ger dubbla avståndet från mittpunkten', () => 
   assert.equal(task.svarEnhet, 'cm');
   assert.equal(task.traningsniva, 3);
 });
+
+test('Ma 5 räknar sammanfallande element bara en gång i mängden {a, a², 2}', () => {
+  const kort = uppgifter('uppgiftermatf1.js').find(q => q.id === '1.815');
+  const losningar = [];
+  for (let a = -10; a <= 10; a++) {
+    if (new Set([a, a * a, 2]).size === 2) losningar.push(a);
+  }
+  assert.equal(kort.rättSvar, '{' + losningar.join(',') + '}');
+  assert.equal(kort.svarFormat, 'mängd');
+});
+
+test('Vändningen vid fotocellen använder hastigheter med motsatta tecken', () => {
+  const kort = uppgifter('uppgifter.js').find(q => q.id === '3.750');
+  const sluthastighet = 2.4 + kort.rättSvar * 2;
+  assert.ok(Math.abs(sluthastighet + 0.8) < 1e-12);
+  assert.equal(kort.svarEnhet, 'm/s²');
+  assert.equal(kort.traningsniva, 3);
+});

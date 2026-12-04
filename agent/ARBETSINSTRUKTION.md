@@ -23,6 +23,10 @@ Kompletterande regler:
 9. Ändra endast det användaren har godkänt. Gör inga närliggande städningar eller massändringar utan uttryckligt uppdrag.
 10. Vid osäkerhet som kan påverka matematiskt innehåll eller innebära att en version väljs framför en annan ska agenten stoppa och begära ett redaktionellt beslut.
 
+### Områden vid påfyllnad av träningsbankerna
+
+Vid fortsatt mängdträning ska medicinska metoder, kosmologi, växelström och kondensatorer samt matematikens programspecifika tillämpningsområden hoppas över (användarbeslut 2026-12-04). Välj allmänna matematikområden och kontrollera vilka spår som innehåller dem i kursstrukturen.
+
 ## 2. Start av varje arbetsomgång
 
 Före redigering:
