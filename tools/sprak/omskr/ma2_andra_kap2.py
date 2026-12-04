@@ -31,3 +31,15 @@ R.update({
     '2.1162': {'ers': [(r'x-axeln?</p>', r'\(x\)-axeln?</p>')]},
     '2.1163': {'ers': [(r'på grafen till \(y=x^2-1\)?</p>', r'på grafen till \(y=x^2-1\)? Motivera ditt svar.</p>')]},
 })
+R.update({
+    # andragradsfunktion_graf
+    '2.45': {'ers': [(r'<p>En parabel skär x-axeln vid \(x=-3\) och \(x=5\). Dess maximipunkt har y-koordinaten 16.</p>',
+                      r'<p>En parabel skär \(x\)-axeln vid \(x=-3\) och \(x=5\). Dess maximipunkt har \(y\)-koordinaten 16.</p>')]},
+    '2.83': {'ers': [(r'<p>Utgå från grafen till \(f\) i uppgiften.</p>', r'<p>Utgå från grafen till \(f\).</p>')]},
+    '2.139': {'ers': [(r'i förhållande till x-axeln.</p>', r'i förhållande till \(x\)-axeln.</p>')]},
+    '2.239': {'ers': [(r'från varandra i x-led.</p>', r'från varandra i \(x\)-led.</p>')]},
+    '2.244': {'ers': [(r'och de x-värden där funktionen är positiv.</p>', r'och de \(x\)-värden där funktionen är positiv.</p>'),
+                      (r'<p>För vilka x-värden är funktionen positiv?</p>', r'<p>För vilka \(x\)-värden är funktionen positiv?</p>')]},
+    '2.310': {'ers': [(r'b) Bestäm x-koordinaten för maximipunkten.</p>', r'b) Bestäm \(x\)-koordinaten för maximipunkten.</p>'),
+                      (r'<p>Bestäm maximipunktens x-koordinat.</p>', r'<p>Bestäm maximipunktens \(x\)-koordinat.</p>')]},
+})
