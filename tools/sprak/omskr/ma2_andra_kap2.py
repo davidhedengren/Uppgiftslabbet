@@ -51,3 +51,13 @@ R.update({
     '2.1058': {'ers': [(r'Vilket x-värde har parabelns symmetrilinje?', r'Vilket \(x\)-värde har parabelns symmetrilinje?')]},
     '2.1059': {'ers': [(r'Den skär y-axeln i 8.', r'Den skär \(y\)-axeln i 8.')]},
 })
+R.update({
+    # symmetrilinje_extrempunkt
+    '2.319': {'ers': [(r'<p>Bestäm symmetrilinjens x-värde.</p>', r'<p>Bestäm symmetrilinjens \(x\)-värde.</p>')]},
+    '2.735': {'ers': [(r'Bestäm \(b\) och \(c\) för båda. Ange först den där \(b\) är positivt.</p>', r'Bestäm \(b\) och \(c\) för båda.</p>')],
+              'kg': 'Ange först funktionen där \\(b\\) är positivt.'},
+    '2.1061': {'ers': [(r'Vilket x-värde har symmetrilinjen?', r'Vilket \(x\)-värde har symmetrilinjen?')]},
+    '2.1069': {'ers': [(r'som skär x-axeln i', r'som skär \(x\)-axeln i'),
+                       (r'<p>Vilken x-koordinat har parabelns lägsta punkt?</p>', r'<p>Vilken \(x\)-koordinat har parabelns lägsta punkt?</p>')]},
+    '2.1070': {'ers': [(r'Vilket x-värde har symmetrilinjen?', r'Vilket \(x\)-värde har symmetrilinjen?')]},
+})
