@@ -130,3 +130,20 @@ Nästan alla uppgifter var hela lösningar ”Lös ekvationen …” på tränin
 | 1.725 | Antal skärningar mellan \(\sin2x\) och \(\sin x\) i en figur | identiteter | 1 | 4 |
 
 1.718 har `geogebra: true` och en SVG-graf i facit där nollställena läses av. Ingen av de andra uppgifterna kräver räknare. Rena omskrivningar (1.720, 1.722, 1.723 och 1.724) har ingen figur. Kontroll: KaTeX gav 0 fel i 869 uttryck i området, och två för breda rader delades upp.
+
+## Fy 2, Relativistisk energi (`relativistisk_energi`, 37 → 45)
+
+Området handlade nästan bara om elektroner och protoner med given fart. De nya uppgifterna har andra sammanhang. Inga konstanter står i texten (c, viloenergier och 1 eV slås upp), och precisionen ligger i `svarVardesiffror: 2`.
+
+| Id | Sammanhang och vad som söks | Delmoment | Nivå | Svar |
+|---|---|---|---:|---|
+| 6.358 | Mobilbatteri som får \(3{,}6\cdot10^4\) J: massökningen | vilo | 1 | \(4{,}0\cdot10^{-13}\) kg |
+| 6.359 | Solen, \(3{,}8\cdot10^{26}\) W: massförlust per sekund | vilo | 1 | \(4{,}2\cdot10^9\) kg |
+| 6.360 | Fusion D + T: energin i MeV ur massminskningen | vilo | 2 | 18 MeV |
+| 6.361 | Proton med totala energin 1876 MeV: farten | total | 2 | \(0{,}87c\) |
+| 6.362 | Proton med totala energin 1,5 GeV: rörelseenergin | total | 1 | 560 MeV |
+| 6.363 | Elektron vid \(0{,}90c\): relativistisk delat med klassisk rörelseenergi | total | 2 | 3,2 |
+| 6.364 | Flerval: totala energin när farten går från \(0{,}40c\) till \(0{,}80c\) | total | 2 | ökar ungefär 1,5 gånger |
+| 6.365 | Rörelseenergin lika stor som viloenergin: \(\gamma\) | total | 1 | 2 |
+
+Talen är valda så att svar räknade med \(c=2{,}998\cdot10^8\) eller \(3{,}00\cdot10^8\) m/s och protonens viloenergi 938 eller 938,3 MeV avrundas till samma två värdesiffror. Batteriet fick därför \(3{,}6\cdot10^4\) J i stället för \(4{,}0\cdot10^4\) J, där de två c-värdena ger 4,4 respektive \(4{,}5\cdot10^{-13}\) kg. Testet prövar det på samma sätt som Kunskapsgymmet rättar: facit avrundat till elevens antal värdesiffror. Kontroll: KaTeX gav 0 fel i 317 uttryck, och två för breda rader delades upp.

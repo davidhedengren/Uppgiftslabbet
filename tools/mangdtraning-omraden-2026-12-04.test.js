@@ -249,3 +249,33 @@ test('Ma4 trig_ekv_formler: 1.718–1.725 och svaren stämmer', () => {
   near(s(2 * q2('1.724').rättSvar), 2 * s(q2('1.724').rättSvar) ** 2, 1e-12, '1.724');
   assert.equal(q2('1.725').rättSvar, 4);
 });
+
+test('Fy2 relativistisk_energi: 6.358–6.365, svaren godtas med vanliga tabellvärden', () => {
+  const FY2 = bank('uppgifter2.js', 'BANK2');
+  const qf = (id) => FY2.find((x) => x.id === id);
+  const g = (b) => 1 / Math.sqrt(1 - b * b);
+  for (let n = 358; n <= 365; n++) {
+    const q = qf(`6.${n}`);
+    assert.equal(q.omr, 'relativistisk_energi', q.id);
+    assert.equal(q.tillagd, 'mängdträning 2026-12-04');
+    assert.ok([1, 2].includes(q.traningsniva), q.id);
+    assert.ok(!/2,998|3,00\s*·\s*10|1,602|938,3|0,511/.test(q.t), `${q.id} konstant i texten`);
+  }
+  // Kunskapsgymmet rättar fysik med svarVardesiffror genom att avrunda facit till elevens antal värdesiffror.
+  // Ett svar räknat med vilket tabellvärde som helst ska därför avrundas till samma tal som facit.
+  const tva = (x) => Number(x.toPrecision(2));
+  const ok = (id, v) => assert.equal(tva(qf(id).rättSvar), v, `${id}: ${v} mot ${qf(id).rättSvar}`);
+  for (const c of [2.998e8, 3.0e8]) {
+    ok('6.358', tva(3.6e4 / c ** 2));
+    ok('6.359', tva(3.8e26 / c ** 2));
+    ok('6.360', tva((3.13e-29 * c ** 2) / 1.602e-19 / 1e6));
+  }
+  for (const e0 of [938.3, 938]) {
+    ok('6.361', tva(Math.sqrt(1 - (e0 / 1876) ** 2)));
+    ok('6.362', tva(1500 - e0));
+  }
+  ok('6.363', tva((g(0.9) - 1) / (0.5 * 0.81)));
+  assert.equal(Math.round((g(0.8) / g(0.4)) * 10) / 10, 1.5);
+  assert.match(qf('6.364').alternativ.find((a) => a.ratt).txt, /1,5 gånger/);
+  ok('6.365', 2);
+});
