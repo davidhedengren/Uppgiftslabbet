@@ -500,3 +500,271 @@ R.update({
         ],
     },
 })
+
+# likformighet
+R.update({
+    '3.398': {
+        'ers': [
+            ('<p>Trianglarna PQR och KLM är likformiga med P ↔ K, Q ↔ L och R ↔ M. PQ = 4 cm, QR = 6 cm, RP = 8 cm, KL = 10 cm och LM = 15 cm.</p>',
+             '<p>Trianglarna \\(PQR\\) och \\(KLM\\) är likformiga med \\(P\\leftrightarrow K\\), \\(Q\\leftrightarrow L\\) och \\(R\\leftrightarrow M\\). \\(PQ=4\\) cm, \\(QR=6\\) cm, \\(RP=8\\) cm, \\(KL=10\\) cm och \\(LM=15\\) cm.</p>'),
+            ('<p>a) Beräkna MK.</p>',
+             '<p>a) Beräkna \\(MK\\).</p>'),
+            ('<p>Beräkna MK.</p>',
+             '<p>Beräkna \\(MK\\).</p>'),
+        ],
+    },
+    '3.400': {
+        'ers': [
+            ('<p>Åns raka strandlinjer är parallella. C ligger på den bortre stranden och D på den närmare, så CD är vinkelrät mot strandlinjerna och är åns bredd. A och B ligger på land. A, D och C ligger på en rät linje, och likaså B, E och C. AB och DE är parallella. AD = 8 m, AB = 15 m och DE = 9 m.</p>',
+             '<p>Åns raka strandlinjer är parallella. \\(C\\) ligger på den bortre stranden och \\(D\\) på den närmare, så \\(CD\\) är vinkelrät mot strandlinjerna och är åns bredd. \\(A\\) och \\(B\\) ligger på land. \\(A\\), \\(D\\) och \\(C\\) ligger på en rät linje, och likaså \\(B\\), \\(E\\) och \\(C\\). \\(AB\\) och \\(DE\\) är parallella. \\(AD=8\\) m, \\(AB=15\\) m och \\(DE=9\\) m.</p>'),
+            ('<p>Bestäm åns bredd CD.</p>',
+             '<p>Bestäm åns bredd \\(CD\\).</p>'),
+        ],
+    },
+    '3.401': {
+        'ers': [
+            ('<p>I ett lodrätt tvärsnitt av ett tak är AB vågrät och AC lodrät. Taklinjen CB är rak. Två lodräta stöd står på AB: stödet DE går från E upp till D på taklinjen, och stödet FG går från F upp till G på taklinjen. AE = 4 m, EB = 6 m, EF = 3 m och DE = 3,6 m.</p>',
+             '<p>I ett lodrätt tvärsnitt av ett tak är \\(AB\\) vågrät och \\(AC\\) lodrät. Taklinjen \\(CB\\) är rak. Två lodräta stöd står på \\(AB\\): stödet \\(DE\\) går från \\(E\\) upp till \\(D\\) på taklinjen, och stödet \\(FG\\) går från \\(F\\) upp till \\(G\\) på taklinjen. \\(AE=4\\) m, \\(EB=6\\) m, \\(EF=3\\) m och \\(DE=3{,}6\\) m.</p>'),
+            ('<p>a) Beräkna takhöjden AC.</p>',
+             '<p>a) Beräkna takhöjden \\(AC\\).</p>'),
+            ('<p>b) Beräkna längden på det kortare stödet FG.</p>',
+             '<p>b) Beräkna längden på det kortare stödet \\(FG\\).</p>'),
+            ('<p>Beräkna takhöjden AC.</p>',
+             '<p>Beräkna takhöjden \\(AC\\).</p>'),
+            ('<p>Beräkna längden på det kortare stödet FG.</p>',
+             '<p>Beräkna längden på det kortare stödet \\(FG\\).</p>'),
+        ],
+    },
+    '3.402': {
+        'ers': [
+            ('<p>Ett snedtak visas i ett lodrätt tvärsnitt. AB är vågrät, AC och DE är lodräta, E ligger på AB och C, D, B ligger på samma raka taklinje. AC = 2,4 m, DE = 1,5 m och CD = 1,2 m. Måtten CD och DB mäts längs taklinjen.</p>',
+             '<p>Ett snedtak visas i ett lodrätt tvärsnitt. \\(AB\\) är vågrät, \\(AC\\) och \\(DE\\) är lodräta, \\(E\\) ligger på \\(AB\\) och \\(C\\), \\(D\\), \\(B\\) ligger på samma raka taklinje. \\(AC=2{,}4\\) m, \\(DE=1{,}5\\) m och \\(CD=1{,}2\\) m. Måtten \\(CD\\) och \\(DB\\) mäts längs taklinjen.</p>'),
+            ('<p>a) Beräkna DB.</p>',
+             '<p>a) Beräkna \\(DB\\).</p>'),
+            ('<p>b) Bestäm taklinjens hela längd CB.</p>',
+             '<p>b) Bestäm taklinjens hela längd \\(CB\\).</p>'),
+            ('<p>Beräkna DB.</p>',
+             '<p>Beräkna \\(DB\\).</p>'),
+            ('<p>Bestäm taklinjens hela längd CB.</p>',
+             '<p>Bestäm taklinjens hela längd \\(CB\\).</p>'),
+        ],
+    },
+    '3.404': {
+        'ers': [
+            ('<p>I triangeln ABC är DE parallell med AB. D ligger på AC och E på BC. CD = 6 cm och DA = 3 cm. Arean av triangeln CDE är 24 cm².</p>',
+             '<p>I triangeln \\(ABC\\) är \\(DE\\) parallell med \\(AB\\). \\(D\\) ligger på \\(AC\\) och \\(E\\) på \\(BC\\). \\(CD=6\\) cm och \\(DA=3\\) cm. Arean av triangeln \\(CDE\\) är 24 cm².</p>'),
+            ('<p>a) Beräkna arean av triangeln ABC.</p>',
+             '<p>a) Beräkna arean av triangeln \\(ABC\\).</p>'),
+            ('<p>b) Beräkna arean av fyrhörningen ADEB.</p>',
+             '<p>b) Beräkna arean av fyrhörningen \\(ADEB\\).</p>'),
+            ('<p>Beräkna arean av triangeln ABC.</p>',
+             '<p>Beräkna arean av triangeln \\(ABC\\).</p>'),
+            ('<p>Beräkna arean av fyrhörningen ADEB.</p>',
+             '<p>Beräkna arean av fyrhörningen \\(ADEB\\).</p>'),
+        ],
+    },
+    '3.409': {
+        'ers': [
+            ('<p>I triangeln ABC ska DE dras parallellt med AB så att triangeln CDE och fyrhörningen ADEB får lika stor area. D ligger på AC och E på BC. AC = 18 cm.</p>',
+             '<p>I triangeln \\(ABC\\) ska \\(DE\\) dras parallellt med \\(AB\\) så att triangeln \\(CDE\\) och fyrhörningen \\(ADEB\\) får lika stor area. \\(D\\) ligger på \\(AC\\) och \\(E\\) på \\(BC\\). \\(AC=18\\) cm.</p>'),
+            ('<p>a) Selma föreslår att D och E ska vara sidornas mittpunkter. Förklara varför det inte ger två lika stora areor.</p>',
+             '<p>a) Selma föreslår att \\(D\\) och \\(E\\) ska vara sidornas mittpunkter. Förklara varför det inte ger två lika stora areor.</p>'),
+            ('<p>b) Beräkna CD när areorna är lika.</p>',
+             '<p>b) Beräkna \\(CD\\) när areorna är lika.</p>'),
+            ('<p>c) Antag mer allmänt att fyrhörningens area ska vara m gånger den lilla triangelns area, där m &gt; 0. Härled ett uttryck för CD/CA.</p>',
+             '<p>c) Antag mer allmänt att fyrhörningens area ska vara \\(m\\) gånger den lilla triangelns area, där \\(m&gt;0\\). Härled ett uttryck för \\(CD/CA\\).</p>'),
+            ('<p>Selma föreslår att D och E ska vara sidornas mittpunkter. Förklara varför det inte ger två lika stora areor.</p>',
+             '<p>Selma föreslår att \\(D\\) och \\(E\\) ska vara sidornas mittpunkter. Förklara varför det inte ger två lika stora areor.</p>'),
+            ('<p>Beräkna CD när areorna är lika.</p>',
+             '<p>Beräkna \\(CD\\) när areorna är lika.</p>'),
+            ('<p>Antag mer allmänt att fyrhörningens area ska vara m gånger den lilla triangelns area, där m &gt; 0. Härled ett uttryck för CD/CA.</p>',
+             '<p>Antag mer allmänt att fyrhörningens area ska vara \\(m\\) gånger den lilla triangelns area, där \\(m&gt;0\\). Härled ett uttryck för \\(CD/CA\\).</p>'),
+        ],
+    },
+    '3.411': {
+        'ers': [
+            ('<p>Två parallella, lodräta väggar står 6,0 m från varandra på ett vågrätt golv. En rak stötta går från punkten A på den vänstra väggen, 8,0 m över golvet, ned till punkten B där den högra väggen möter golvet. En annan rak stötta går från punkten D där den vänstra väggen möter golvet, upp till punkten C på den högra väggen, 4,5 m över golvet. Stöttorna korsas i P.</p>',
+             '<p>Två parallella, lodräta väggar står 6,0 m från varandra på ett vågrätt golv. En rak stötta går från punkten \\(A\\) på den vänstra väggen, 8,0 m över golvet, ned till punkten \\(B\\) där den högra väggen möter golvet. En annan rak stötta går från punkten \\(D\\) där den vänstra väggen möter golvet, upp till punkten \\(C\\) på den högra väggen, 4,5 m över golvet. Stöttorna korsas i \\(P\\).</p>'),
+            ('<p>a) Beräkna höjden h från golvet till P.</p>',
+             '<p>a) Beräkna höjden \\(h\\) från golvet till \\(P\\).</p>'),
+            ('<p>Beräkna höjden h från golvet till P.</p>',
+             '<p>Beräkna höjden \\(h\\) från golvet till \\(P\\).</p>'),
+            ('<p>b) Visa att höjden inte beror på avståndet mellan väggarna om stöttornas höjder på väggarna, a och b, är oförändrade. Härled ett uttryck för h.</p>',
+             '<p>b) Visa att höjden inte beror på avståndet mellan väggarna om stöttornas höjder på väggarna, \\(a\\) och \\(b\\), är oförändrade. Härled ett uttryck för \\(h\\).</p>'),
+            ('<p>Visa att höjden inte beror på avståndet mellan väggarna om stöttornas höjder på väggarna, a och b, är oförändrade. Härled ett uttryck för h.</p>',
+             '<p>Visa att höjden inte beror på avståndet mellan väggarna om stöttornas höjder på väggarna, \\(a\\) och \\(b\\), är oförändrade. Härled ett uttryck för \\(h\\).</p>'),
+        ],
+    },
+    '3.412': {
+        'ers': [
+            ('<p>Triangeln ABC har basen AB = 12 cm och den vinkelräta höjden 9 cm. En rektangel PQRS placeras med PQ på AB, S på AC och R på BC. Rektangelns bredd är x cm och höjden y cm, där 0 &lt; y &lt; 9. Figuren visar en möjlig placering. Rektangelns area ska vara 24 cm².</p>',
+             '<p>Triangeln \\(ABC\\) har basen \\(AB=12\\) cm och den vinkelräta höjden 9 cm. En rektangel \\(PQRS\\) placeras med \\(PQ\\) på \\(AB\\), \\(S\\) på \\(AC\\) och \\(R\\) på \\(BC\\). Rektangelns bredd är \\(x\\) cm och höjden \\(y\\) cm, där \\(0&lt;y&lt;9\\). Figuren visar en möjlig placering. Rektangelns area ska vara 24 cm².</p>'),
+            ('Uttryck rektangelns bredd x med hjälp av höjden y.</p>',
+             'Uttryck rektangelns bredd \\(x\\) med hjälp av höjden \\(y\\).</p>'),
+            ('Bestäm alla möjliga höjder y som ger arean 24 cm². Ange höjderna i stigande ordning.</p>',
+             'Bestäm alla möjliga höjder \\(y\\) som ger arean 24 cm².</p>'),
+            ('<p>Bestäm rektangelns bredd när höjden är 3 cm respektive 6 cm. Ange bredderna i denna ordning i centimeter.</p>',
+             '<p>Bestäm rektangelns bredd när höjden är 3 cm respektive 6 cm.</p>'),
+        ],
+        'd': {'b': {'kg': 'Ange höjderna i stigande ordning.'}, 'c': {'kg': 'Ange bredderna i denna ordning i centimeter.'}},
+    },
+    '3.639': {
+        'ers': [
+            ('<p>Bestäm längden av sidan EF.</p>',
+             '<p>Bestäm längden av sidan \\(EF\\).</p>'),
+        ],
+    },
+    '3.29': {
+        'ers': [
+            (' i den större triangeln exakt.</p>',
+             ' i den större triangeln.</p>'),
+        ],
+    },
+    '3.35': {
+        'ers': [
+            ('Hur lång är motsvarande sida i den stora triangeln?',
+             'Bestäm längden av motsvarande sida i den stora triangeln.'),
+        ],
+    },
+    '3.48': {
+        'ers': [
+            ('Hur lång blir motsvarande sida på den stora skylten?',
+             'Bestäm längden av motsvarande sida på den stora skylten.'),
+        ],
+    },
+    '3.245': {
+        'ers': [
+            ('Hur lång är motsvarande sida i den stora?',
+             'Bestäm längden av motsvarande sida i den stora triangeln.'),
+        ],
+    },
+    '3.297': {
+        'ers': [
+            ('Hur lång är motsvarande sida \\(PQ\\)?',
+             'Bestäm längden av motsvarande sida \\(PQ\\).'),
+        ],
+    },
+    '3.311': {
+        'ers': [
+            ('Hur lång är motsvarande sida \\(DF\\)?',
+             'Bestäm längden av motsvarande sida \\(DF\\).'),
+        ],
+    },
+    '3.312': {
+        'ers': [
+            ('Hur stor är areaskalan?',
+             'Bestäm areaskalan.'),
+        ],
+    },
+    '3.354': {
+        'ers': [
+            ('Hur lång är motsvarande sida i den större?',
+             'Bestäm längden av motsvarande sida i den större triangeln.'),
+        ],
+    },
+    '3.403': {
+        'ers': [
+            ('Hur lång är personens skugga?',
+             'Bestäm längden av personens skugga.'),
+            ('Hur lång blir skuggan då?',
+             'Bestäm skuggans längd då.'),
+        ],
+    },
+    '3.468': {
+        'ers': [
+            ('<p>Vilken sida motsvarar vilken? Bestäm \\(x\\).</p>',
+             '<p>Avgör vilka sidor som motsvarar varandra och bestäm \\(x\\).</p>'),
+        ],
+    },
+    '3.504': {
+        'ers': [
+            ('hos ett A4-ark i millimeter, avrundat till heltal.</p>',
+             'hos ett A4-ark i millimeter.</p>'),
+        ],
+        'kg': 'Svara i millimeter. Avrunda till heltal.',
+    },
+    '3.638': {
+        'ers': [
+            ('Hur hög blir förstoringen?',
+             'Bestäm förstoringens höjd.'),
+        ],
+    },
+    '3.640': {
+        'ers': [
+            ('Hur långt är rummet i verkligheten?',
+             'Bestäm rummets längd i verkligheten.'),
+        ],
+    },
+    '3.641': {
+        'ers': [
+            ('Hur lång är den stora rektangeln?',
+             'Bestäm den stora rektangelns längd.'),
+        ],
+    },
+    '3.642': {
+        'ers': [
+            ('Hur stor är det stora landets omkrets?',
+             'Bestäm det stora landets omkrets.'),
+        ],
+    },
+    '3.643': {
+        'ers': [
+            ('Hur hög är flaggstången?',
+             'Bestäm flaggstångens höjd.'),
+        ],
+    },
+    '3.644': {
+        'ers': [
+            ('Hur högt är trädet?',
+             'Bestäm trädets höjd.'),
+        ],
+    },
+    '3.645': {
+        'ers': [
+            ('<p>Är trianglarna likformiga?</p>',
+             '<p>Avgör om trianglarna är likformiga. Motivera ditt svar.</p>'),
+        ],
+    },
+    '3.646': {
+        'ers': [
+            ('Hur stor är den stora figurens area?',
+             'Bestäm den stora figurens area.'),
+        ],
+    },
+    '6.08': {
+        'ers': [
+            ('Hur högt är trädet?',
+             'Bestäm trädets höjd.'),
+        ],
+    },
+    '3.2009': {
+        'ers': [
+            ('Hur hög är flaggstången?',
+             'Bestäm flaggstångens höjd.'),
+        ],
+    },
+    '3.2011': {
+        'ers': [
+            ('Hur lång är sidan \\(x\\)?',
+             'Bestäm sidan \\(x\\).'),
+        ],
+    },
+    '3.2013': {
+        'ers': [
+            ('Hur högt är trädet?',
+             'Bestäm trädets höjd.'),
+        ],
+    },
+    '3.2015': {
+        'ers': [
+            ('Hur lång är den verkliga bilen?',
+             'Bestäm den verkliga bilens längd.'),
+        ],
+    },
+    '3.2016': {
+        'ers': [
+            ('Hur lång är motsvarande sida i den större triangeln?',
+             'Bestäm längden av motsvarande sida i den större triangeln.'),
+        ],
+    },
+})
