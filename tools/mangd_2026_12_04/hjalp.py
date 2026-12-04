@@ -1,0 +1,50 @@
+"""Uppgiftsmall för mängdträningen 2026-12-04. Facit och svarstyper återanvänds från ma1_vvs_algebra.hjalp."""
+import math
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from ma1_vvs_algebra.hjalp import Alt, Flera, M, Num, P, S, facit_html  # noqa: E402,F401
+
+
+class Grad(Num):
+    def falt(self):
+        d = super().falt()
+        d['svarFormat'] = 'grader'
+        return d
+
+
+class Mangd(Flera):
+    """Flera svar i valfri ordning, t.ex. två möjliga vinklar."""
+
+    def falt(self):
+        d = super().falt()
+        d['svarsstruktur'] = 'mängd'
+        enh = [s.enhet for s in self.svar]
+        if any(enh):
+            d['svarEnhet'] = enh
+        return d
+
+
+def U(typ, familj, t, svar, steg, svartext, ledtrad, tn, fig=None, raknare=True, formaga=('procedur',), kg=None,
+      niva='E', poang='1/0/0', kontroll=None, geogebra=False, arbetsinsats=None):
+    return dict(typ=typ, familj=familj, t=t, svar=svar, steg=steg, svartext=svartext, ledtrad=ledtrad, tn=tn,
+                fig=fig, raknare=raknare, formaga=list(formaga), kg=kg, niva=niva, poang=poang, kontroll=kontroll,
+                geogebra=geogebra, arbetsinsats=arbetsinsats)
+
+
+def nara(a, b, tol=1e-6):
+    assert abs(a - b) <= tol, (a, b)
+    return True
+
+
+def sind(v):
+    return math.sin(math.radians(v))
+
+
+def cosd(v):
+    return math.cos(math.radians(v))
+
+
+def asind(x):
+    return math.degrees(math.asin(x))

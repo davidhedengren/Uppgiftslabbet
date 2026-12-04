@@ -1,0 +1,74 @@
+"""Mängdträning på nivå 1–2 i tunna områden, 2026-12-04 (användarbeslut: fler unika uppgifter med varierade
+sammanhang och olika saker att bestämma, inga malluppgifter, inte i de programinriktade områdena).
+
+Uppgifterna står för hand i tools/mangd_2026_12_04/<modul>.py med egna facitsteg, ledtrådar och figurer.
+Varje modul anger bank, kapitel, kurs och område. Id:n tas efter det högsta id:t i kapitlet.
+Logg: agent/MANGDTRANING_2026-12-04.md.
+
+  python tools/bygg-mangdtraning-2026-12-04.py <modul> [--skriv]
+"""
+import importlib
+import json
+import tempfile
+import sys
+from pathlib import Path
+
+HAR = Path(__file__).resolve().parent
+sys.path.insert(0, str(HAR))
+from mangd_2026_12_04.hjalp import facit_html  # noqa: E402
+
+MARK = 'mängdträning 2026-12-04'
+
+
+def bygg(m, u, uid):
+    o = {'id': uid, 'kap': m.KAP, 'omr': m.OMR, 'kurs': list(m.KURS), 'niva': u['niva'], 'poang': u['poang'],
+         'typ': u['typ']}
+    fig = f'<span class="fig">{u["fig"]}</span>' if u['fig'] else ''
+    t = u['t'].replace('{FIG}', fig)
+    assert '{FIG}' not in t and (not fig or fig in t), uid
+    o['t'] = t
+    if u['kg']:
+        o['kgInstruktion'] = u['kg']
+    o['s'] = facit_html(u['steg'], u['svartext'])
+    o.update(familj=u['familj'], formaga=u['formaga'], miniräknare=u['raknare'] or u['geogebra'],
+             geogebra=u['geogebra'], spel=True, självrättning=True)
+    f = u['svar'].falt()
+    o.update(f)
+    if f.get('svarstyp') == 'flera_delar':
+        o['självrättning'] = [True] * len(f['rättSvar'])
+    o['traningsniva'] = u['tn']
+    o['arbetsinsats'] = u['arbetsinsats'] or (1 if u['tn'] <= 2 else 2)
+    o['ledtrad'] = f'<p>{u["ledtrad"]}</p>'
+    o['tillagd'] = MARK
+    for k in ('t', 's', 'ledtrad'):
+        assert '<p></p>' not in o[k] and 'None' not in o[k], (uid, k)
+    assert u['tn'] in (1, 2, 3), uid
+    return o
+
+
+def main():
+    modul = sys.argv[1]
+    m = importlib.import_module(f'mangd_2026_12_04.{modul}')
+    fil = HAR.parent / m.BANK
+    src = fil.read_text(encoding='utf-8')
+    bank = json.loads(src[src.index('['):src.rindex(']') + 1])
+    if any(q.get('tillagd') == MARK and q.get('omr') == m.OMR for q in bank):
+        print('redan inlagda:', m.OMR)
+        return []
+    nr = max(int(q['id'].split('.')[1]) for q in bank if q['id'].startswith(f'{m.KAP}.'))
+    nya = [bygg(m, u, f'{m.KAP}.{nr + 1 + i}') for i, u in enumerate(m.UPPG)]
+    assert not {q['id'] for q in bank} & {q['id'] for q in nya}
+    print(len(nya), 'uppgifter', f'{nya[0]["id"]}–{nya[-1]["id"]}', m.BANK, m.OMR)
+    if '--skriv' in sys.argv:
+        slut = src.rindex(']')
+        fore = src[:slut].rstrip()
+        assert fore.endswith('}')
+        tillagg = ''.join(',\n  ' + json.dumps(q, ensure_ascii=False, indent=2).replace('\n', '\n  ') for q in nya)
+        fil.write_text(fore + tillagg + '\n' + src[slut:], encoding='utf-8', newline='')
+    else:
+        (Path(tempfile.gettempdir()) / f'mangd_{modul}.json').write_text(json.dumps(nya, ensure_ascii=False, indent=1), encoding='utf-8')
+    return nya
+
+
+if __name__ == '__main__':
+    main()
