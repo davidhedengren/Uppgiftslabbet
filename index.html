@@ -5190,6 +5190,14 @@ table.data th,table.data td{border-color:var(--x-line)!important}
   padding-bottom:9pt;
 }
 /* Dokumentets lösningssteg använder siffror; a), b) hör till deluppgifterna. */
+/* Den inbyggda listräknaren följer även start och value när en figur eller
+   ett nytt villkor delar upp deluppgifterna i två listor. */
+:is(.kroppen,.ru-preview,.lr-papper,#utskrift) ol:not(.facit-steglista)>li{
+  display:list-item!important;list-style:none
+}
+:is(.kroppen,.ru-preview,.lr-papper,#utskrift) ol:not(.facit-steglista)>li::before{
+  counter-increment:none;content:counter(list-item,lower-alpha) ")"
+}
 #utskrift .fu .facit-stegvis,.lr-papper .fu .facit-stegvis{font-family:var(--las);font-size:10pt;line-height:1.65}
 #utskrift .facit-steglista,.lr-papper .facit-steglista{counter-reset:facit-steg;margin:0;padding:0}
 #utskrift .facit-steglista > li,.lr-papper .facit-steglista > li{counter-increment:facit-steg;padding-left:28pt;margin:9pt 0}
@@ -6912,7 +6920,7 @@ const BANK_VERSION=(()=>{
   const d=new Date(document.lastModified);
   if(Number.isNaN(d.getTime())) return 'auto';
   const två=n=>String(n).padStart(2,'0');
-  return `${d.getFullYear()}-${två(d.getMonth()+1)}-${två(d.getDate())}-${två(d.getHours())}${två(d.getMinutes())}-2026-12-04-ma5-sprak-facit`;
+  return `${d.getFullYear()}-${två(d.getMonth()+1)}-${två(d.getDate())}-${två(d.getHours())}${två(d.getMinutes())}-2026-12-04-ma5-delkort`;
 })();
 const skriptLöften=new Map();
 function laddaSkript(src){
@@ -9513,6 +9521,13 @@ async function wordHtmlTillParagrapher(html,docx,{indent=0}={}){
 
       if(tag==='ul'||tag==='ol'){
         const lis=[...node.children].filter(x=>x.tagName?.toLowerCase()==='li');
+        let nummer=node.start||1;
+        const markorer=lis.map(li=>{
+          if(tag==='ul') return '•';
+          if(li.hasAttribute('value')) nummer=li.value;
+          const n=nummer++;
+          return node.type==='a'?bladDelbokstav(n-1)+')':n+'.';
+        });
         if(node.closest('.facit-stegvis')){
           /* Lösningssteg och deluppgifter behåller sina egna stycken.
              Formeln får vara ett separat Word-objekt efter förklaringen. */
@@ -9520,12 +9535,12 @@ async function wordHtmlTillParagrapher(html,docx,{indent=0}={}){
             const letter=node.getAttribute('type')==='a';
             if(letter){
               const heading=root.ownerDocument.createElement('p');
-              heading.textContent=String.fromCharCode(97+j)+')';
+              heading.textContent=markorer[j];
               blocks.push(heading);
             }
             const start=blocks.length;
             for(const ch of [...li.childNodes]) addBlock(ch);
-            const prefix=tag==='ol'?(letter?`${String.fromCharCode(97+j)}) `:`${j+1}. `):'• ';
+            const prefix=markorer[j]+' ';
             if(!letter&&blocks.length>start){
               const first=blocks[start];
               first.insertBefore(root.ownerDocument.createTextNode(prefix),first.firstChild);
@@ -9535,7 +9550,7 @@ async function wordHtmlTillParagrapher(html,docx,{indent=0}={}){
         }
         lis.forEach((li,j)=>{
           const q=root.ownerDocument.createElement('p');
-          const prefix=tag==='ol'?`${j+1}. `:'• ';
+          const prefix=markorer[j]+' ';
           q.appendChild(root.ownerDocument.createTextNode(prefix));
           for(const ch of [...li.childNodes]) q.appendChild(ch.cloneNode(true));
           blocks.push(q);

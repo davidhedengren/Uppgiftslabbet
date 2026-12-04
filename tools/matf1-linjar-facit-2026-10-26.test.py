@@ -5,7 +5,7 @@ import sympy as s
 ROOT = Path(__file__).resolve().parents[1]
 raw = subprocess.check_output(['node', '-e', "const fs=require('fs'),vm=require('vm'),c={window:{}};vm.runInNewContext(fs.readFileSync('uppgiftermatf1.js','utf8'),c);console.log(JSON.stringify(Object.values(c.window).find(Array.isArray)));"], cwd=ROOT, text=True)
 parents = {q['id']: q for q in json.loads(raw) if q['omr']=='linjar_approximation'}
-assert len(parents)==39
+assert len(parents)==42
 x=s.symbols('x', positive=True)
 def tangent(f,a):
     return s.expand(f.subs(x,a)+s.diff(f,x).subs(x,a)*(x-a))
@@ -75,5 +75,13 @@ for q in parents.values():
         assert q['svarEnhet']==['°C/h','°C']
         assert '18,93' in parts[1]['t'] and '1,01' in parts[1]['t']
 for id in ['3.07','3.42','3.192','3.196','3.316','3.317']:assert parents[id]['miniräknare']
-assert cards==48
-print('39 huvuduppgifter / 48 kort: tangentberäkningar, konkavitet, precision, självständiga delkort och verktyg godkända.')
+# Potensfunktionens andraderivata har samma tecken som p(p-1) för x>0.
+p=s.symbols('p', real=True)
+assert s.solve_univariate_inequality(p*(p-1)<=0,p,relational=False)==s.Interval(0,1)
+assert parents['3.358']['rättSvar']=='0<=p<=1'
+upper=tangent(s.sqrt(x),9).subs(x,10)
+assert [s.Rational(v) for v in parents['3.359']['rättSvar']]==[10/upper,upper]
+assert 10/upper<s.sqrt(10)<upper
+assert parents['3.360']['rättSvar']==[40*6//10,min(7*6,40+2*(6-10))]
+assert cards==51
+print('42 huvuduppgifter / 51 kort: tangentberäkningar, konkavitet, precision, självständiga delkort och verktyg godkända.')

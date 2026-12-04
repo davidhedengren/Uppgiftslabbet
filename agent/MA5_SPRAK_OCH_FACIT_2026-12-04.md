@@ -24,3 +24,16 @@ Av de 1 846 befintliga JavaScript-testerna i masterrepot föll samma 96 före oc
 ## Variation på högre nivå
 
 Det finns 131 A-märkta uppgifter. De 39 uppgifterna om linjär approximation och de 29 om primitiva funktioner, integraler och area är fördelade på E och C. E- och C-uppgifterna fyller en funktion som mängdträning. Ett sätt att bredda just dessa områden vore att låta eleven avgöra när två tangentapproximationer ger över- och underskattningar eller ställa upp och motivera en area där en parameter avgör vilka kurvor som avgränsar området.
+
+## Uppföljning med fem A-uppgifter och granskning av deluppgifterna
+
+3.358–3.360 breddar linjär approximation. Eleven avgör för vilka exponenter tangenten ligger över en potenskurva, härleder exakta gränser för en kvadratrot och använder två tangenter och en sekant för att avgränsa energin i ett batteri. Beräkningarna är valda för handräkning. I 3.361 och 3.362 styr en parameter var en integral ska delas respektive vilken del av ett område som ska integreras. Miniräknare är tillåten i de båda areauppgifterna. Alla fem kräver en motivering. Kunskapsgymmet rättar slutvärdet eller de namngivna gränserna och låter sedan eleven jämföra sitt resonemang med lösningen.
+
+I 15 äldre huvuduppgifter förtydligades frågan eller de uppgifter som eleven behöver i varje del. I 1.727 står antal skott och träffsannolikheter kvar i alla tre delarna. I 2.160 får varje del en fråga och en lösning med rätt delbarhetsregel. I 4.487 framgår när trädgårdsägaren börjar ta bort sniglar och vilket begynnelsevillkor som gäller. Övriga berörda uppgifter är 1.36, 1.657, 2.55, 2.110, 2.131, 2.153, 2.178, 2.185, 2.470, 3.316, 4.134 och 4.172.
+
+### Verifiering
+
+- I Uppgiftslabbets bladvy renderades samtliga 1 708 Ma 5-uppgifter med facit i Chromium vid 390 och 1 280 pixlars fönsterbredd. Kontrollen omfattade synlig frågetext, facit, listor, matematik och textbredd. I utskriven PDF och exporterad Word-fil kontrollerades att den fortsatta listan i 4.487 börjar med c).
+- I Kunskapsgymmet renderades 668 spelbara vyer per skärmbredd, inklusive samtliga 604 kort i Ma 5-kedjorna. Aktuell del, bokstav, svarsfält eller alternativ, figurer och visat facit kontrollerades. Skidskytteuppgiften och snigelmodellen granskades också som återupptagna pass på mobil. Alla fem nya uppgifter prövades med rätt och fel inmatning. Det korrekta svaret följdes genom den manuella jämförelsen av motiveringen.
+- I de åtta gemensamma bankerna jämfördes text, figurer och tabeller i 11 286 delkort med innehållet i den gemensamma inledningen och den aktuella delen. Uppgiftslabbets bladbyggare kontrollerades också för 6 896 uppgifter med delkort, listor eller flera svar.
+- Ma 5-validatorn gav noll fel och de två tidigare beskrivna likhetsvarningarna. De matematiska testerna för integraler och linjär approximation kontrollerar även de fem nya svaren. I Kunskapsgymmets äldre testfiler `delkort.test.js` och `dolda-delkort.test.js` föll samma sju av 41 tester före och efter ändringen.

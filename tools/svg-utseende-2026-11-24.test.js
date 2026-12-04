@@ -40,13 +40,13 @@ test('figurtext förstorad för mobil (exempel som var 6 px)', () => {
   assert.ok(svgs(ma4).length > 0);
 });
 
-const KG = path.join(ROOT, '..', 'kunskapsgymmet', 'index.html');
+const KG = path.join(process.env.KG_ROOT || path.join(ROOT, '..', 'kunskapsgymmet'), 'index.html');
 test('Kunskapsgymmet: typsnitt, svarsrutor, verktygsrad, listor och facit i mobil', { skip: !fs.existsSync(KG) }, () => {
   const h = fs.readFileSync(KG, 'utf8');
   assert.match(h, /family=IBM\+Plex\+Mono/);
   assert.match(h, /\.ainputs\{[^}]*grid-template-columns:minmax\(0,1fr\)/);
   assert.match(h, /\.hm-grupp\{flex:1 0 100%;flex-wrap:wrap/);
-  assert.match(h, /\.tbody ol:not\(\.facit-steglista\)>li::before\{counter-increment:kgdel;content:counter\(kgdel,lower-alpha\) "\)"/);
+  assert.match(h, /\.tbody ol:not\(\.facit-steglista\)>li::before\{content:counter\(list-item,lower-alpha\) "\)"/);
   assert.match(h, /\.facit-del\{display:block\}/);
   assert.match(h, /svg\[style\*="min-width:420px"\]\{min-width:0!important\}/);
 });

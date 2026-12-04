@@ -1,4 +1,4 @@
-"""Oberoende integralberäkningar, delkort och figurkoordinater för 29 uppgifter."""
+"""Oberoende integralberäkningar, delkort och figurkoordinater för 31 uppgifter."""
 import json,subprocess,re,math,xml.etree.ElementTree as E,importlib.util
 from pathlib import Path
 import sympy as s
@@ -31,7 +31,14 @@ assert s.solve(s.sqrt(x)-x/2,x)==[0,4];val('3.288',integ(s.sqrt(x)-x/2,0,4))
 val('3.347',integ(s.exp(x),0,s.log(3)));val('3.348',integ(3*x*x,0,2))
 val('3.349',integ(s.sin(x),0,s.pi));val('3.350',integ(20+4*s.sin(s.pi*x/12),0,12)/12)
 val('3.351',sum((u+v)/2 for u,v in zip([2,3,5],[3,5,8])));val('3.352',integ(1/x,1,s.E))
-assert seen==set(q) and len(q)==29
+A=integ(k-x*x,0,s.sqrt(k))+integ(x*x-k,s.sqrt(k),2)
+assert s.simplify(s.diff(A,k)-(2*s.sqrt(k)-2))==0
+assert q['3.361']['rättSvar']==[1,A.subs(k,1)] and A.subs(k,0)>2 and A.subs(k,4)>2
+seen.add('3.361')
+slope=s.sympify(q['3.362']['rättSvar'].replace('^','**'))
+assert 0<slope<2 and s.simplify(integ(2*x-x*x-slope*x,0,2-slope)-integ(2*x-x*x,0,2)/2)==0
+seen.add('3.362')
+assert seen==set(q) and len(q)==31
 for id,v in q.items():
  assert 'facit-rubrik' in v['s'] and 'facit-svar' in v['s'] and v['ledtrad'],id
  assert v['miniräknare'] and not v['geogebra'],id
@@ -59,4 +66,4 @@ for id,cfg in figs.SPECS.items():
  for polygon in svg.findall('s:polygon',ns):
   ps=[tuple(map(float,p.split(','))) for p in polygon.get('points').split()]
   assert all(63.99<=px<=504.01 and 85.99<=py<=306.01 for px,py in ps)
-print('29 uppgifter: oberoende integraler, exakta/numeriska mål, delkort och sju figurgeometrier OK.')
+print('31 uppgifter: oberoende integraler, exakta/numeriska mål, delkort och sju figurgeometrier OK.')
