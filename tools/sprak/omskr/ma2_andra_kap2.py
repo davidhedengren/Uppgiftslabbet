@@ -649,3 +649,11 @@ R.update({
     '2.1146': {'ers': [(r'som inte är 0. Vilka värden kan \(a\) ha?</p>', r'som inte är 0. Bestäm vilka värden \(a\) kan ha.</p>')]},
     '2.1148': {'ers': [(r'eller \(x-3=5\). Vad är fel?</p>', r'eller \(x-3=5\). Förklara vad Sara gör fel.</p>')]},
 })
+
+# potensregler
+R.update({
+    '2.684': {'ers': [(r'<p>Man vet att \(x^3=5\) och \(x>0\). Bestäm exakt värdet av</p>', r'<p>Det gäller att \(x^3=5\) och \(x>0\). Bestäm värdet av</p>')]},
+    '2.689': {'ers': [(r'<p>Positiva tal \(a\) och \(b\) uppfyller</p>', r'<p>De positiva talen \(a\) och \(b\) uppfyller</p>')]},
+    '2.690': {'ers': [(r'<p>Positiva tal \(a\) och \(b\) uppfyller</p>', r'<p>De positiva talen \(a\) och \(b\) uppfyller</p>')]},
+    '2.691': {'ers': [(r'<p>Positiva tal \(x\) och \(y\) uppfyller</p>', r'<p>De positiva talen \(x\) och \(y\) uppfyller</p>')]},
+})
