@@ -128,3 +128,11 @@ R.update({
     '1.963': {'ers': [(r'månadskostnaden y kr för två mobilabonnemang när man använder x GB data.', r'månadskostnaden \(y\) kr för två mobilabonnemang när man använder \(x\) GB data.')]},
     '1.966': {'ers': [(r'Vad betyder x?</p>', r'Vad betyder \(x\)?</p>')]},
 })
+R.update({
+    # faktorisering
+    '1.280': {'ers': [(r'<strong>Endast svar.</strong>', r'<strong>Endast svar krävs.</strong>')]},
+    '1.307': {'ers': [(r'Lös uppgiften utan miniräknare.</p>', r'Lös uppgiften utan räknare.</p>')]},
+    '1.1040': {'ers': [(r'genom att bryta ut x.</p>', r'genom att bryta ut \(x\).</p>')]},
+    '1.1045': {'ers': [(r'utan miniräknare genom att faktorisera', r'utan räknare genom att faktorisera')]},
+    '1.1131': {'ers': [(r'\(3\cdot17^2-3\cdot13^2\) utan miniräknare.', r'\(3\cdot17^2-3\cdot13^2\) utan räknare.')]},
+})
