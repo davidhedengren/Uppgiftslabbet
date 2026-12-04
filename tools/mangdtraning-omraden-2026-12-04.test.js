@@ -476,3 +476,36 @@ test('Fy2 elektriska fält: 3.613–3.622 utan kondensatorer, räknas om och tå
   assert.equal(qf('3.617').alternativ.find((a) => a.ratt).txt, 'Uppåt, mot den positiva plattan.');
   assert.equal(qf('3.621').alternativ.find((a) => a.ratt).txt, 'Punkten A');
 });
+
+test('Ma4 grafiska_metoder: 4.662–4.669 räknas om med areor och numerisk integration', () => {
+  const integ = (f, a, b, n = 20000) => {
+    const h = (b - a) / n;
+    let s = 0;
+    for (let i = 0; i < n; i++) s += f(a + (i + 0.5) * h);
+    return s * h;
+  };
+  for (let n = 662; n <= 669; n++) {
+    const q = q2(`4.${n}`);
+    assert.equal(q.omr, 'grafiska_metoder', q.id);
+    assert.equal(q.tillagd, 'mängdträning 2026-12-04');
+    assert.ok([1, 2].includes(q.traningsniva), q.id);
+  }
+  near(q2('4.662').rättSvar, integ((t) => (t <= 4 ? 30 : 30 - 5 * (t - 4)), 0, 10), 1e-6, '4.662');
+  near(q2('4.663').rättSvar, 5 - 2, 0, '4.663');
+  const sol = [0.4, 1.6, 3.0, 4.2, 5.0, 5.4];
+  near(q2('4.664').rättSvar, sol.slice(1).reduce((s, p, i) => s + (sol[i] + p) / 2, 0), 1e-9, '4.664');
+  assert.equal(q2('4.665').alternativ.find((a) => a.ratt).txt, 'Den blir för stor.');
+  near(integ((x) => x, 0, q2('4.666').rättSvar), 12.5, 1e-9, '4.666');
+  near(q2('4.667').rättSvar, 12 - 5, 0, '4.667');
+  near(q2('4.669').rättSvar, integ((x) => Math.abs(2 - x), 0, 5), 1e-6, '4.669');
+  const pts = [[0, 0], [2, 2], [8, 2], [10, 0], [11, 0], [12, -1.5], [15, -1.5], [16, 0]];
+  const v = (t) => {
+    for (let i = 1; i < pts.length; i++) {
+      const [a, va] = pts[i - 1];
+      const [b, vb] = pts[i];
+      if (t <= b) return va + ((vb - va) * (t - a)) / (b - a);
+    }
+    return 0;
+  };
+  near(q2('4.668').rättSvar, integ(v, 0, 16, 64000), 1e-3, '4.668');
+});

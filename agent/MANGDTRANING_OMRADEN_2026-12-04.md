@@ -278,3 +278,20 @@ Kondensatorerna är pausade i Kunskapsgymmet (beslut 2026-11-20). Därför handl
 | 3.622 | Arbetet från A till C när en del av vägen är vinkelrät mot fältet | 2 | \(2{,}4\cdot10^{-4}\) J |
 
 Inga konstanter står i texten. Svaren blir desamma med e = 1,60·10⁻¹⁹ C och mₑ = 9,11·10⁻³¹ kg. Kontroll: KaTeX gav 0 fel, en figur justerades efter skärmdumpen (etiketten krockade med en fältlinje) och bankvalidatorn har inga anmärkningar. Regressionstest: `tools/mangdtraning-omraden-2026-12-04.test.js` (kontrollerar också att inga kondensatorer kommit in).
+
+## Ma4, Grafiska metoder (`grafiska_metoder`, 13 → 21 kort på nivå 1–2)
+
+Området hade mest ”beräkna arean under linjen …” utan sammanhang. De nya korten tolkar integraler som areor med olika representationer: flödesgraf, givna areor, tabell med trapetsmetoden, rektangelsumma, okänd gräns, uppdelad integral, hastighetsgraf med tecken och geometrisk area mot integral.
+
+| Id | Sammanhang och vad som söks | Delmoment | Nivå | Svar |
+|---|---|---|---:|---|
+| 4.662 | Flödesgraf för en pool: vattnet efter 10 minuter | ur grafer | 1 | 210 liter |
+| 4.663 | Givna areor 5 ovanför och 2 under x-axeln: integralen | geometrisk area | 1 | 3 |
+| 4.664 | Solcellernas effekt i en tabell: energin med trapetsmetoden | ur grafer | 2 | 16,7 kWh |
+| 4.665 | Flerval: rektangelsumma med vänstra kanten för en avtagande funktion | geometrisk area | 1 | för stor |
+| 4.666 | Arean under \(y=x\) från 0 till \(b\) är 12,5: bestäm \(b\) (figur utan skala) | geometrisk area | 2 | 5 |
+| 4.667 | Integralen från 2 till 7 är 12 och från 2 till 4 är 5: delen från 4 till 7 | geometrisk area | 1 | 7 |
+| 4.668 | Hiss som åker upp och ner: läget efter 16 s | ur grafer | 2 | 10 m |
+| 4.669 | Geometrisk area mellan \(y=2-x\) och x-axeln, \(0\le x\le5\) | geometrisk area | 2 | 6,5 |
+
+Inga svar krockar med andra kort i området (4.666 ändrades från \(b=6\) av det skälet). Kontroll: KaTeX gav 0 fel, tre figurer justerades efter skärmdumpen (kurvor som fortsatte förbi området, skalan som avslöjade \(b\)) och bankvalidatorn har inga anmärkningar.
