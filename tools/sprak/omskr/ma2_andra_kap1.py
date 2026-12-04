@@ -47,3 +47,11 @@ R.update({
     '1.1238': {'ers': [(r'hur många timmar brinner det sammanlagt?', r'hur många timmar brinner det totalt?')]},
     '1.1240': {'ers': [(r'Funktionen \(g\) är \(g(x)=x+1\).', r'Funktionen \(g\) ges av \(g(x)=x+1\).')]},
 })
+R.update({
+    # kvadreringsreglerna
+    '1.222': {'ers': [(r'<strong>Endast svar.</strong>', r'<strong>Endast svar krävs.</strong>')]},
+    '1.1021': {'ers': [(r'Beräkna \(31^2\) utan miniräknare.', r'Beräkna \(31^2\) utan räknare.')]},
+    '1.1022': {'ers': [(r'\(49\cdot51\) utan miniräknare', r'\(49\cdot51\) utan räknare')]},
+    '1.1023': {'ers': [(r'Beräkna \(19^2\) utan miniräknare.', r'Beräkna \(19^2\) utan räknare.')]},
+    '1.1106': {'ers': [(r'\(1001^2\) utan miniräknare', r'\(1001^2\) utan räknare')]},
+})
