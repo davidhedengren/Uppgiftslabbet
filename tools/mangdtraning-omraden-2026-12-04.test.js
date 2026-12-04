@@ -550,3 +550,25 @@ test('Ma3c derivatans_definition: 2.1292–2.1299 räknas om med differenskvoter
   assert.match(ratt('2.1297'), /\(-1\+h\)\^2-1\}\{h\}/);
   assert.match(ratt('2.1299'), /^Hela/);
 });
+
+test('Ma3c trig_ekvationer: 4.619–4.626 löser rätt ekvationer i grader', () => {
+  const sin = (v) => Math.sin(rad(v));
+  const cos = (v) => Math.cos(rad(v));
+  for (let n = 619; n <= 626; n++) {
+    const q = q1(`4.${n}`);
+    assert.equal(q.omr, 'trig_ekvationer', q.id);
+    assert.equal(q.tillagd, 'mängdträning 2026-12-04');
+    assert.ok([1, 2].includes(q.traningsniva), q.id);
+  }
+  near(sin(q1('4.619').rättSvar), 0.8, 5e-4, '4.619');
+  near(q1('4.619').rättSvar, 180 - 53.1, 1e-9, '4.619');
+  near(cos(q1('4.620').rättSvar), 0.3, 1e-3, '4.620');
+  assert.equal(q1('4.621').rättSvar, [30, 150, 390, 510].filter((v) => v < 720 && Math.abs(sin(v) - 0.5) < 1e-9).length);
+  for (const v of q1('4.622').rättSvar) near(35 - 30 * cos(v), 35, 1e-9, '4.622');
+  for (const v of q1('4.623').rättSvar) near(sin(v), -0.6, 5e-4, '4.623');
+  assert.deepEqual(sorterad(q1('4.624').rättSvar), [225, 315]);
+  for (const v of q1('4.624').rättSvar) near(2 * sin(v), -Math.SQRT2, 1e-9, '4.624');
+  assert.equal(q1('4.625').alternativ.find((a) => a.ratt).txt, 'I andra och tredje kvadranten');
+  near(sin(q1('4.626').rättSvar), 0.5, 1e-9, '4.626');
+  assert.ok(q1('4.626').rättSvar >= 90 && q1('4.626').rättSvar <= 270);
+});

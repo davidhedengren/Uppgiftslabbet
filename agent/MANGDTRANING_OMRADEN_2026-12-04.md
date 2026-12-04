@@ -329,3 +329,20 @@ Området hade mest ”Använd derivatans definition för att bestämma f′(a) n
 | 2.1299 | Flerval: elevens fel \(f(3+h)=3+h^2\) | definitionen | 2 | hela \(3+h\) ska kvadreras |
 
 Figur saknas med flit i 2.1296 (bara ett uttryck) och 2.1299 (felanalys av en rad). Svaren krockar inte med andra kort i området. Kontroll: KaTeX gav 0 fel, tre breda formelrader bröts för mobil och bankvalidatorn har inga anmärkningar.
+
+## Ma3c, Trigonometriska ekvationer (`trig_ekvationer`, 14 → 22 kort på nivå 1–2)
+
+Området hade nästan bara ”Lös sin x = exakt värde i 0° ≤ x < 360°”. De nya korten tränar ett tankesteg i taget med enhetscirkeln, grafer och ett sammanhang.
+
+| Id | Sammanhang och vad som söks | Nivå | Svar |
+|---|---|---:|---|
+| 4.619 | Enhetscirkeln: andra lösningen till \(\sin x=0{,}8\) när \(53{,}1^\circ\) är given | 1 | \(126{,}9^\circ\) |
+| 4.620 | Cosinusgraf: andra lösningen till \(\cos x=0{,}3\) när \(72{,}5^\circ\) är given | 1 | \(287{,}5^\circ\) |
+| 4.621 | Graf över två varv: antalet lösningar till \(\sin x=0{,}5\) | 1 | 4 |
+| 4.622 | Ventilen på ett cykelhjul, \(h(v)=35-30\cos v\): lika högt som navet | 2 | \(90^\circ\) och \(270^\circ\) |
+| 4.623 | \(\sin36{,}9^\circ\approx0{,}6\) given: lös \(\sin x=-0{,}6\) | 2 | \(216{,}9^\circ\) och \(323{,}1^\circ\) |
+| 4.624 | \(2\sin x=-\sqrt2\) | 2 | \(225^\circ\) och \(315^\circ\) |
+| 4.625 | Flerval: i vilka kvadranter ligger lösningarna till \(\cos x=-0{,}7\)? | 1 | andra och tredje |
+| 4.626 | \(\sin x=\frac12\) i intervallet \(90^\circ\le x\le270^\circ\) | 2 | \(150^\circ\) |
+
+Svaret på 4.622 är detsamma som på 4.46 (\(\cos x=0\)), men 4.622 är en tillämpning där ekvationen först ska ställas upp. Kontroll: KaTeX gav 0 fel, fyra figurer justerades efter skärmdumpen (etiketter som krockade) och bankvalidatorn har inga anmärkningar.
