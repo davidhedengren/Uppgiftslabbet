@@ -86,9 +86,14 @@ const cases=[
  ["6.463",()=>[(0.0001 / 0.0005), ((((0.0001 / 0.0005) * 1000) / 13600) / (1 + (10 / 5)))]],
  ["6.464",()=>[(101300 + ((13600 * G0) * 0.18)), (101300 - ((13600 * G0) * 0.055)), ((175000 - 101300) / (13600 * G0))]],
  ["6.465",()=>((115000 - 96000) / (G0 * 0.55))],
+ // varierade kort 2026-12-04 (tools/bygg-fy1-vatsketryck-arkimedes-2026-12-04.py)
+ ["6.700",()=>1000*G0*2.5],["6.701",()=>1000*G0*18],["6.702",()=>50000/(1000*G0)],["6.704",()=>101000+1000*G0*4],
+ ["6.705",()=>850*G0*3],["6.706",()=>1000*G0*3*0.2],["6.707",()=>1000*G0*30],["6.708",()=>2.0],["6.709",()=>1025*G0*120],
+ ["6.710",()=>1000*G0*0.12],["6.711",()=>101000/(1000*G0)],["6.712",()=>8000/(1000*G0)],["6.713",()=>1000*G0*0.12*0.003],
+ ["6.714",()=>1000*G0*2*12],["6.715",()=>2.0],["6.716",()=>346500/101000],["6.717",()=>850*G0*0.2+1000*G0*0.5],
 ];
 
-test('Vätsketryck: självrättningens svar följer 80 oberoende fysikmodeller',()=>{
+test('Vätsketryck: självrättningens svar följer 97 oberoende fysikmodeller',()=>{
  let fields=0;
  for(const[id,f]of cases){const t=q(id),raw=f(),xs=Array.isArray(raw)?raw:[raw];
  const vs=Array.isArray(t.rättSvar)?t.rättSvar:[t.rättSvar];assert.equal(vs.length,xs.length,id);
@@ -98,7 +103,7 @@ test('Vätsketryck: självrättningens svar följer 80 oberoende fysikmodeller',
   if(id==='6.457'&&i===1)assert.ok(Math.abs(v-245.5)<1e-10);
   assert.ok(Math.abs(target-vs[i])<=1e-12*Math.max(Math.abs(target),1e-12),id+' del '+i+' '+vs[i]+' / '+target);fields++;
  });}
- assert.equal(fields,124);
+ assert.equal(fields,141);
 });
 function written(part){
  const s=part.s.replace(/<[^>]*>/g,' ').replace(/\{,\}/g,'.').replace(/\\cdot\s*10\^\{(-?\d+)\}/g,'e$1');
@@ -118,7 +123,7 @@ test('Vätsketryck: skrivna slutsvar har den avrundning som frågan ber om',()=>
  xs.forEach((v,i)=>{const part=t.spelDelar?t.spelDelar[i]:t,shown=written(part),want=rounding(part.fraga||part.t,v);
  const tol=Array.isArray(t.tolerans)?t.tolerans[i]:t.tolerans;
  if(want===null ? Math.abs(shown-v)>tol+1e-12 : Math.abs(shown-want)>1e-10*Math.max(Math.abs(want),1e-12))failures.push({id,part:i,shown,want});fields++;});}
- assert.equal(fields,124);assert.deepEqual(failures,[]);
+ assert.equal(fields,141);assert.deepEqual(failures,[]);
 });
 test('Vätsketryck: nya enkla kort tränar omvandling och djupjämförelse',()=>{
  const unit=q('6.354');assert.equal(unit.traningsniva,1);assert.equal(unit.rättSvar,9820);assert.equal(unit.svarEnhet,'Pa');

@@ -117,6 +117,11 @@ const cases=[
  ["6.510",()=>((((((19300 - 1000) * 0.25) * 0.06) * 0.04) + 0.75) / (1.29 - 0.179))],
  ["6.511",()=>(0.5 * (((((1.29 * 0.035) / (0.003 + (0.09 * 0.035))) - 1) * G0) - ((((1.29 * 0.035) / (0.003 + (0.179 * 0.035))) - 1) * G0)))],
  ["6.512",()=>[(((((2 * 1.29) * S(0.5)) / (0.8 + ((0.09 + 0.179) * S(0.5)))) - 1) * G0), (((1.29 * S(0.5)) * G0) - ((0.4 + (0.09 * S(0.5))) * (G0 + (((((2 * 1.29) * S(0.5)) / (0.8 + ((0.09 + 0.179) * S(0.5)))) - 1) * G0))))]],
+ // varierade kort 2026-12-04 (tools/bygg-fy1-vatsketryck-arkimedes-2026-12-04.py)
+ ["6.720",()=>0.0008*1000*G0],["6.721",()=>0.006*1000*G0],["6.723",()=>5.4],["6.724",()=>0.35],["6.726",()=>1.29*0.014*G0],
+ ["6.727",()=>30-0.002*1000*G0],["6.728",()=>0.85/0.11*1000],["6.729",()=>64],["6.730",()=>(1-917/1025)*100],["6.731",()=>6000],
+ ["6.732",()=>(1.29-0.18)*3],["6.733",()=>(2700-1000)*4/3*Math.PI*0.05**3*G0],["6.734",()=>800/0.9],["6.735",()=>0.3],
+ ["6.736",()=>G0*(1-1000/7800)],["6.737",()=>750],
 ];
 
 test('Arkimedes: självrättningens svar följer 111 oberoende fysikmodeller',()=>{
@@ -124,7 +129,7 @@ test('Arkimedes: självrättningens svar följer 111 oberoende fysikmodeller',()
  for(const[id,f]of cases){const t=q(id),raw=f(),xs=Array.isArray(raw)?raw:[raw];
  const vs=Array.isArray(t.rättSvar)?t.rättSvar:[t.rättSvar];assert.equal(vs.length,xs.length,id);
  xs.forEach((v,i)=>{assert.ok(Math.abs(v-vs[i])<=1e-12*Math.max(Math.abs(v),1e-12),id+' del '+i+' '+vs[i]+' / '+v);fields++;});}
- assert.equal(fields,176);
+ assert.equal(fields,192);
 });
 function written(part){
  const s=part.s.replace(/<[^>]*>/g,' ').replace(/\{,\}/g,'.').replace(/\\cdot\s*10\^\{(-?\d+)\}/g,'e$1');
@@ -144,7 +149,7 @@ test('Arkimedes: skrivna slutsvar har den avrundning som frågan ber om',()=>{
  xs.forEach((v,i)=>{const part=t.spelDelar?t.spelDelar[i]:t,shown=written(part),want=rounding(part.fraga||part.t,v);
  const tol=Array.isArray(t.tolerans)?t.tolerans[i]:t.tolerans;
  if(want===null ? Math.abs(shown-v)>tol+1e-12 : Math.abs(shown-want)>1e-10*Math.max(Math.abs(want),1e-12))failures.push({id,part:i,shown,want});fields++;});}
- assert.equal(fields,176);assert.deepEqual(failures,[]);
+ assert.equal(fields,192);assert.deepEqual(failures,[]);
 });
 test('Arkimedes: givna mellanvärden på separata kort ger samma avrundade slutsvar',()=>{
  const values=[
