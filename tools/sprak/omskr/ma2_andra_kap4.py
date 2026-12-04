@@ -683,3 +683,511 @@ R.update({
         ],
     },
 })
+
+# standardavvikelse
+R.update({
+    '4.04': {
+        'ers': [
+            ('<p>Vilken löpare är mest jämn? Förklara',
+             '<p>Avgör vilken löpare som är jämnast. Förklara'),
+        ],
+    },
+    '4.05': {
+        'ers': [
+            ('Vilket material, 1 eller 2, har minst standardavvikelse? Använd Sx.</p>',
+             'Ange vilket material, 1 eller 2, som har minst standardavvikelse. Använd Sx.</p>'),
+        ],
+    },
+    '4.14': {
+        'ers': [
+            ('Vilket värde ska tas bort för att standardavvikelsen ska minska så mycket som möjligt?</p>',
+             'Avgör vilket värde som ska tas bort för att standardavvikelsen ska minska så mycket som möjligt.</p>'),
+        ],
+    },
+    '4.35': {
+        'ers': [
+            ('<p>Vilken maskin är ”bäst”? Förklara varför frågan inte kan avgöras enbart genom att jämföra standardavvikelserna.</p>',
+             '<p>Förklara varför man inte kan avgöra vilken maskin som är ”bäst” enbart genom att jämföra standardavvikelserna.</p>'),
+        ],
+    },
+    '4.36': {
+        'ers': [
+            ('<p>Vilket material har observationerna mest samlade kring medelvärdet?</p>',
+             '<p>Avgör i vilket material observationerna är mest samlade kring medelvärdet.</p>'),
+        ],
+    },
+    '4.49': {
+        'ers': [
+            ('<p>Vad blir standardavvikelsen efter tillägget?</p>',
+             '<p>Bestäm standardavvikelsen efter tillägget.</p>'),
+        ],
+    },
+    '4.56': {
+        'ers': [
+            ('Varje värde x i ett material ersätts med y = −4x + 10.',
+             'Varje värde \\(x\\) i ett material ersätts med \\(y=-4x+10\\).'),
+        ],
+    },
+    '4.65': {
+        'ers': [
+            ('Vilket material har troligen störst standardavvikelse?</p>',
+             'Avgör vilket material som troligen har störst standardavvikelse.</p>'),
+        ],
+    },
+    '4.75': {
+        'ers': [
+            ('<p>Hur påverkas standardavvikelsen för de visade vikterna?</p>',
+             '<p>Beskriv hur standardavvikelsen för de visade vikterna påverkas.</p>'),
+        ],
+    },
+    '4.84': {
+        'ers': [
+            ('<p>Hur många gånger så stor är standardavvikelsen i material B?</p>',
+             '<p>Bestäm hur många gånger så stor standardavvikelsen är i material B som i material A.</p>'),
+        ],
+    },
+    '4.86': {
+        'ers': [
+            ('<p>Hur påverkas standardavvikelsen för avstånden mätta på kartan?</p>',
+             '<p>Beskriv hur standardavvikelsen för avstånden mätta på kartan påverkas.</p>'),
+        ],
+    },
+    '4.93': {
+        'ers': [
+            ('<p>Hur påverkas medelvärdet och standardavvikelsen för ingrediensmängderna?</p>',
+             '<p>Beskriv hur medelvärdet och standardavvikelsen för ingrediensmängderna påverkas.</p>'),
+        ],
+    },
+    '4.102': {
+        'ers': [
+            ('Ungefär hur stor blir standardavvikelsen Sx?</p>',
+             'Avgör ungefär hur stor standardavvikelsen Sx blir.</p>'),
+        ],
+    },
+    '4.114': {
+        'ers': [
+            ('Hur blir standardavvikelsen för det sammanslagna materialet?</p>',
+             'Avgör hur stor standardavvikelsen för det sammanslagna materialet blir jämfört med 5.</p>'),
+        ],
+    },
+    '4.156': {
+        'ers': [
+            ('Vilken klass har jämnast resultat, och vad kan man inte avgöra enbart med denna information?</p>',
+             'Avgör vilken klass som har jämnast resultat och förklara vad man inte kan avgöra enbart med denna information.</p>'),
+        ],
+    },
+    '4.173': {
+        'ers': [
+            ('<p>Vilket av materialen har standardavvikelsen 0?</p>',
+             '<p>Avgör vilket av materialen som har standardavvikelsen 0.</p>'),
+        ],
+    },
+    '4.174': {
+        'ers': [
+            (' Tabellen visar ',
+             ' I tabellen visas '),
+        ],
+    },
+    '4.195': {
+        'ers': [
+            ('<p>Vilken fyllnadsmängd ligger mer än två standardavvikelser från medelvärdet?</p>',
+             '<p>Avgör vilken fyllnadsmängd som ligger mer än två standardavvikelser från medelvärdet.</p>'),
+        ],
+    },
+    '4.201': {
+        'ers': [
+            ('Vem presterade bäst jämfört med sin klass?</p>',
+             'Avgör vem som presterade bäst jämfört med sin klass.</p>'),
+        ],
+    },
+    '4.211': {
+        'ers': [
+            ('<p>Vilka påståenden om standardavvikelsen stämmer?</p>',
+             '<p>Avgör vilka påståenden om standardavvikelsen som stämmer.</p>'),
+        ],
+    },
+    '4.212': {
+        'ers': [
+            ('Vilket material har störst standardavvikelse?</p>',
+             'Avgör vilket material som har störst standardavvikelse.</p>'),
+        ],
+    },
+    '4.213': {
+        'ers': [
+            ('<p>Vilken buss ger minst sannolikhet att förseningen överstiger 8 minuter?</p>',
+             '<p>Avgör vilken buss som ger minst sannolikhet att förseningen överstiger 8 minuter.</p>'),
+        ],
+    },
+    '4.236': {
+        'ers': [
+            ('Hur många standardavvikelser över medelvärdet ligger längden 190 cm?</p>',
+             'Bestäm hur många standardavvikelser över medelvärdet längden 190 cm ligger.</p>'),
+        ],
+    },
+    '4.241': {
+        'ers': [
+            ('variationsbredden för varje skrivare. Ange först A:s medelvärde och variationsbredd, sedan B:s medelvärde och variationsbredd.</p>',
+             'variationsbredden för varje skrivare.</p>'),
+            ('för båda skrivarna. Ange först A och sedan B med två decimaler. Vilken skrivare har minst spridning i testet? Varför räcker inte svaren i a för att avgöra det?</p>',
+             'för båda skrivarna. Avgör vilken skrivare som har minst spridning i testet och förklara varför svaren i a inte räcker för att avgöra det.</p>'),
+            ('för varje skrivare. Ange i ordningen A:s medelvärde, A:s variationsbredd, B:s medelvärde och B:s variationsbredd.</p>',
+             'för varje skrivare.</p>'),
+            ('med Sx. Ange först A och sedan B med två decimaler i mm. Vilken skrivare har minst spridning i testet? Förklara varför',
+             'med Sx. Avgör vilken skrivare som har minst spridning i testet och förklara varför'),
+        ],
+        'd': {'a': {'kg': 'Ange i ordningen A:s medelvärde, A:s variationsbredd, B:s medelvärde och B:s variationsbredd.'}, 'b': {'kg': 'Ange först A och sedan B. Svara i mm. Avrunda till två decimaler.'}},
+    },
+    '4.283': {
+        'ers': [
+            (' Tabellen visar ',
+             ' I tabellen visas '),
+        ],
+    },
+    '4.284': {
+        'ers': [
+            ('Vilka två av dem ger samma standardavvikelse som ursprungsmaterialet, avrundat till två decimaler?</p>',
+             'Avgör vilka två av dem som ger samma standardavvikelse som ursprungsmaterialet, avrundat till två decimaler.</p>'),
+        ],
+    },
+    '4.299': {
+        'ers': [
+            ('ange medelvärdet med två decimaler.<br>b)',
+             'ange medelvärdet.<br>b)'),
+            ('tider i tabellen. Använd Sx och avrunda till två decimaler.<br>c)',
+             'tider i tabellen.<br>c)'),
+            ('Vem väljer tränaren? Motivera ditt svar.',
+             'Avgör vem tränaren väljer. Motivera ditt svar.'),
+            ('Har Bea rätt? Motivera ditt svar. Beräkna standardavvikelsen med Sx.</p>',
+             'Beräkna standardavvikelsen med Sx och avgör om Bea har rätt. Motivera ditt svar.</p>'),
+            ('Har Bea rätt? Motivera ditt svar.',
+             'Avgör om Bea har rätt. Motivera ditt svar.'),
+            ('ange medelvärdet i sekunder med två decimaler.</p>',
+             'ange medelvärdet.</p>'),
+            ('tider i tabellen. Använd Sx och avrunda till två decimaler.</p>',
+             'tider i tabellen.</p>'),
+        ],
+        'd': {'a': {'kg': 'Svara i sekunder. Avrunda till två decimaler.'}, 'b': {'kg': 'Avrunda till två decimaler.'}},
+    },
+    '4.302': {
+        'ers': [
+            ('den nya standardavvikelsen, med två decimaler, och förklara',
+             'den nya standardavvikelsen och förklara'),
+            ('den nya standardavvikelsen med två decimaler. Förklara',
+             'den nya standardavvikelsen. Förklara'),
+        ],
+        'd': {'b': {'kg': 'Avrunda till två decimaler.'}},
+    },
+    '4.328': {
+        'ers': [
+            ('<p>Tabellen visar ',
+             '<p>I tabellen visas '),
+        ],
+    },
+    '4.334': {
+        'ers': [
+            ('<p>Tabellen visar ',
+             '<p>I tabellen visas '),
+        ],
+    },
+    '4.337': {
+        'ers': [
+            ('<p>Tabellen visar ',
+             '<p>I tabellen visas '),
+        ],
+    },
+    '4.339': {
+        'ers': [
+            ('<p>Tabellen visar ',
+             '<p>I tabellen visas '),
+        ],
+    },
+    '4.342': {
+        'ers': [
+            ('<p>Tabellen visar ',
+             '<p>I tabellen visas '),
+        ],
+    },
+    '4.344': {
+        'ers': [
+            ('<p>Tabellen visar ',
+             '<p>I tabellen visas '),
+        ],
+    },
+    '4.371': {
+        'ers': [
+            ('<p>Tabellen visar ',
+             '<p>I tabellen visas '),
+            ('Blir standardavvikelsen Sx större, mindre eller oförändrad?</p>',
+             'Avgör om standardavvikelsen Sx blir större, mindre eller oförändrad. Motivera ditt svar.</p>'),
+        ],
+    },
+    '4.390': {
+        'ers': [
+            ('<p>Tabellen visar ',
+             '<p>I tabellen visas '),
+        ],
+        'kg': 'Svara i °C. Avrunda till en decimal.',
+    },
+    '6.09': {
+        'ers': [
+            ('<p>Tabellen visar ',
+             '<p>I tabellen visas '),
+        ],
+    },
+    '4.332': {
+        'ers': [
+            (' Tabellen visar ',
+             ' I tabellen visas '),
+        ],
+    },
+    '4.335': {
+        'ers': [
+            (' Tabellen visar ',
+             ' I tabellen visas '),
+        ],
+    },
+    '4.340': {
+        'ers': [
+            (' Tabellen visar ',
+             ' I tabellen visas '),
+        ],
+    },
+    '4.343': {
+        'ers': [
+            (' Tabellen visar ',
+             ' I tabellen visas '),
+        ],
+    },
+    '4.364': {
+        'ers': [
+            (' Tabellen visar ',
+             ' I tabellen visas '),
+        ],
+    },
+    '4.391': {
+        'ers': [
+            ('<p>Tabellen visar ',
+             '<p>I tabellen visas '),
+        ],
+    },
+    '4.452': {
+        'ers': [
+            ('<p>Tabellen visar ',
+             '<p>I tabellen visas '),
+        ],
+    },
+    '4.454': {
+        'ers': [
+            (' Tabellen visar ',
+             ' I tabellen visas '),
+        ],
+    },
+    '4.456': {
+        'ers': [
+            (' Tabellen visar ',
+             ' I tabellen visas '),
+        ],
+    },
+    '4.346': {
+        'ers': [
+            ('<p>c) Vilken maskin har minst spridning?</p>',
+             '<p>c) Avgör vilken maskin som har minst spridning.</p>'),
+            ('<p>Vilken maskin har minst spridning?</p>',
+             '<p>Avgör vilken maskin som har minst spridning.</p>'),
+            ('för de visade värdena. Avrunda vid behov till två decimaler.</p>',
+             'för de visade värdena.</p>'),
+        ],
+        'd': {'a': {'kg': 'Svara i mm. Avrunda vid behov till två decimaler.'}, 'b': {'kg': 'Svara i mm. Avrunda vid behov till två decimaler.'}},
+    },
+    '4.347': {
+        'ers': [
+            ('Vilket lägesmått påverkas minst om gåvan på 400 kr höjs till 4 000 kr: medelvärdet eller medianen?</p>',
+             'Avgör vilket lägesmått, medelvärdet eller medianen, som påverkas minst om gåvan på 400 kr höjs till 4 000 kr.</p>'),
+        ],
+    },
+    '4.348': {
+        'ers': [
+            ('Hur mycket förändras variationsbredden från A till B?</p>',
+             'Bestäm hur mycket variationsbredden förändras från A till B.</p>'),
+            ('för de visade värdena. Avrunda vid behov till två decimaler.</p>',
+             'för de visade värdena.</p>'),
+        ],
+        'd': {'a': {'kg': 'Avrunda vid behov till två decimaler.'}, 'b': {'kg': 'Avrunda vid behov till två decimaler.'}},
+    },
+    '4.349': {
+        'ers': [
+            ('<p>Tabellen visar sträckor A och de dubbla sträckorna B.</p>',
+             '<p>I tabellen visas sträckorna A och de dubbla sträckorna B.</p>'),
+            ('Hur många gånger så stor är standardavvikelsen i B som i A?</p>',
+             'Bestäm hur många gånger så stor standardavvikelsen är i B som i A.</p>'),
+            ('för de visade värdena. Avrunda vid behov till två decimaler.</p>',
+             'för de visade värdena.</p>'),
+        ],
+        'd': {'a': {'kg': 'Svara i m. Avrunda vid behov till två decimaler.'}, 'b': {'kg': 'Svara i m. Avrunda vid behov till två decimaler.'}},
+    },
+    '4.350': {
+        'ers': [
+            (' Tabellen visar ',
+             ' I tabellen visas '),
+            ('Båda grupperna har samma variationsbredd. Vilken grupp har ändå störst standardavvikelse?</p>',
+             'Båda grupperna har samma variationsbredd. Avgör vilken grupp som ändå har störst standardavvikelse.</p>'),
+            ('för de visade värdena. Avrunda vid behov till två decimaler.</p>',
+             'för de visade värdena.</p>'),
+        ],
+        'd': {'a': {'kg': 'Avrunda vid behov till två decimaler.'}, 'b': {'kg': 'Avrunda vid behov till två decimaler.'}},
+    },
+    '4.351': {
+        'ers': [
+            (' Tabellen visar ',
+             ' I tabellen visas '),
+            ('Ska varje rad väga lika mycket?</p>',
+             'Avgör om varje rad ska väga lika mycket. Motivera ditt svar.</p>'),
+        ],
+    },
+    '4.365': {
+        'ers': [
+            ('Kan det exakta medelvärdet för lådorna bestämmas ur histogrammet?</p>',
+             'Avgör om det exakta medelvärdet för lådorna kan bestämmas ur histogrammet. Motivera ditt svar.</p>'),
+        ],
+    },
+    '4.372': {
+        'ers': [
+            ('Tabellen beskriver de ursprungliga värdena.</p>',
+             'I tabellen beskrivs de ursprungliga värdena.</p>'),
+        ],
+    },
+    '4.374': {
+        'ers': [
+            ('<p>Vilka mått har samma värde i A och B?</p>',
+             '<p>Avgör vilka mått som har samma värde i A och B.</p>'),
+        ],
+    },
+    '4.384': {
+        'ers': [
+            ('Vilket diagram har störst standardavvikelse?</p>',
+             'Avgör vilket diagram som har störst standardavvikelse.</p>'),
+        ],
+    },
+    '4.385': {
+        'ers': [
+            ('Ungefär hur stor är standardavvikelsen? Du behöver inte räkna. Vilket värde är rimligast?</p>',
+             'Avgör utan att räkna vilket av värdena nedan som bäst stämmer med standardavvikelsen.</p>'),
+        ],
+        'extra': {'visaAlternativ': True},
+    },
+    '4.386': {
+        'ers': [
+            ('Hur påverkas medelvärdet och standardavvikelsen?</p>',
+             'Avgör hur medelvärdet och standardavvikelsen påverkas.</p>'),
+        ],
+    },
+    '4.387': {
+        'ers': [
+            ('Vilket histogram hör till standardavvikelsen 16?</p>',
+             'Avgör vilket histogram som hör till standardavvikelsen 16.</p>'),
+        ],
+    },
+    '4.388': {
+        'ers': [
+            ('Vad är standardavvikelsen?</p>',
+             'Bestäm standardavvikelsen.</p>'),
+        ],
+    },
+    '4.389': {
+        'ers': [
+            ('Hur påverkas standardavvikelsen Sx?</p>',
+             'Avgör hur standardavvikelsen Sx påverkas.</p>'),
+        ],
+    },
+    '4.392': {
+        'ers': [
+            (' Tabellen visar ',
+             ' I tabellen visas '),
+            ('Vilken spelare ska väljas?</p>',
+             'Avgör vilken spelare som ska väljas.</p>'),
+        ],
+    },
+    '4.393': {
+        'ers': [
+            (' Tabellen visar vikterna i gram. Uppfylls kravet?</p>',
+             ' I tabellen visas vikterna i gram. Avgör om kravet uppfylls. Motivera ditt svar.</p>'),
+        ],
+    },
+    '4.394': {
+        'ers': [
+            ('Vilken enhet har standardavvikelsen?</p>',
+             'Ange vilken enhet standardavvikelsen har.</p>'),
+        ],
+    },
+    '4.395': {
+        'ers': [
+            ('Vilken slutsats är riktig?</p>',
+             'Avgör vilken slutsats som är riktig.</p>'),
+        ],
+    },
+    '4.458': {
+        'ers': [
+            ('<p>Talen 2, 4 och x har',
+             '<p>Talen 2, 4 och \\(x\\) har'),
+            ('<p>Vilket av talen 8, 9,71 och 11 kan x vara?',
+             '<p>Avgör vilket av talen 8; 9,71 och 11 som \\(x\\) kan vara.'),
+        ],
+    },
+    '4.460': {
+        'ers': [
+            ('<p>Vad beskriver standardavvikelsen för ett datamaterial?</p>',
+             '<p>Beskriv vad standardavvikelsen anger för ett datamaterial.</p>'),
+        ],
+    },
+    '4.461': {
+        'ers': [
+            ('<p>Vilket påstående stämmer?</p>',
+             '<p>Avgör vilket av påståendena nedan som stämmer.</p>'),
+        ],
+        'extra': {'visaAlternativ': True},
+    },
+    '4.462': {
+        'ers': [
+            ('<p>Varför ger standardavvikelsen ofta en bättre bild',
+             '<p>Förklara varför standardavvikelsen ofta ger en bättre bild'),
+            ('än variationsbredden?</p>',
+             'än variationsbredden.</p>'),
+        ],
+    },
+    '4.463': {
+        'ers': [
+            ('<p>Vilken förklaring är troligast?</p>',
+             '<p>Förklara vad som troligast är orsaken till skillnaden.</p>'),
+        ],
+    },
+    '4.464': {
+        'ers': [
+            ('<p>Vilken beskrivning passar bäst?</p>',
+             '<p>Beskriv vad standardavvikelsen säger om väntetiderna.</p>'),
+        ],
+    },
+    '4.480': {
+        'ers': [
+            ('<p>Vilket spridningsmått påverkas minst när Natalies resultat läggs till?</p>',
+             '<p>Avgör vilket spridningsmått som påverkas minst när Natalies resultat läggs till.</p>'),
+        ],
+    },
+    '4.2152': {
+        'ers': [
+            ('Vilken är standardavvikelsen efter korrigeringen?</p>',
+             'Bestäm standardavvikelsen efter korrigeringen.</p>'),
+        ],
+    },
+    '4.2153': {
+        'ers': [
+            ('Vilken ändring behåller medelvärdet och minskar standardavvikelsen?</p>',
+             'Avgör vilken ändring som behåller medelvärdet och minskar standardavvikelsen.</p>'),
+        ],
+    },
+    '4.2154': {
+        'ers': [
+            ('Hur stor är standardavvikelsen?</p>',
+             'Bestäm standardavvikelsen.</p>'),
+        ],
+    },
+})
