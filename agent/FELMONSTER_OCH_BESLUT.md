@@ -4000,3 +4000,7 @@ I 3.170–3.172, 3.462, 3.464 och 3.465 såg fältet svagare ut i mitten därfö
 ## Ma 3 – NP-nivå för modellprövning och verkliga dubbletter (2026-12-04)
 
 2.545 ger en E-poäng för att pröva en tillväxtmodell vid en gymnasieålder. En fristående fråga måste ange vad variablerna betyder. Kontrollera givna värden, tecken, figurer och svarsalternativ innan träffar från en dubblettsökning ersätts. Uppföljning och testfall finns i [granskningen av modeller och extremvärden](MA3_MODELLER_OCH_EXTREMVARDEN_2026-12-04.md).
+
+## Ma 5 – avrundade sannolikheter och argument för konvergens (2026-12-04)
+
+Skriv likhetstecken endast mellan exakt lika tal i sannolikhetsfacit. När frågan uttryckligen kräver ett gränsvärdesargument ska lösningen visa den ändliga integralen och gränsövergången. På provbladet får en senare fråga inte ge svaret på en tidigare del. Samma mellanvärde kan behövas på ett fristående träningskort. Exempel, inklusive 1.198, 3.157 och 4.523, finns i [granskningen av Ma 5](MA5_SPRAK_OCH_FACIT_2026-12-04.md).
