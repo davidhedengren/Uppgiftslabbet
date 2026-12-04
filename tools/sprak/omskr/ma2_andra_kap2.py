@@ -657,3 +657,15 @@ R.update({
     '2.690': {'ers': [(r'<p>Positiva tal \(a\) och \(b\) uppfyller</p>', r'<p>De positiva talen \(a\) och \(b\) uppfyller</p>')]},
     '2.691': {'ers': [(r'<p>Positiva tal \(x\) och \(y\) uppfyller</p>', r'<p>De positiva talen \(x\) och \(y\) uppfyller</p>')]},
 })
+
+# potensekvationer
+R.update({
+    '2.265': {'ers': [(r'har exakt två reella lösningar som skiljer 10 från varandra.', r'har exakt två reella lösningar vars skillnad är 10.')]},
+    '2.349': {'ers': [(r'<p>Lös ekvationen \(x^8=16x^4\) och svara exakt.</p>', r'<p>Lös ekvationen \(x^8=16x^4\).</p>')]},
+    '2.601': {'ers': [(r'har arean 72 m². Hur lång är en sida?</p>', r'har arean 72 m². Bestäm tomtens sidlängd.</p>')]},
+    '2.625': {'ers': [(r'<br>c) Vilket är det minsta antalet kulor som ger en total yta som är minst 2,5 gånger så stor som den stora kulans yta?</p>',
+                       r'<br>c) Bestäm det minsta antalet kulor som ger en total yta som är minst 2,5 gånger så stor som den stora kulans yta.</p>')]},
+    '2.1151': {'ers': [(r'<p>Vilket x uppfyller \(2(x-1)^3=-16\)?</p>', r'<p>Lös ekvationen \(2(x-1)^3=-16\).</p>')]},
+    '2.1152': {'ers': [(r'<p>Ett klot har volymen 1 000 cm³. Volymen är \(V=\dfrac{4\pi r^3}{3}\). Bestäm radien.</p>',
+                        r'<p>För ett klot med radien \(r\) gäller att volymen är \(V=\dfrac{4\pi r^3}{3}\). Bestäm radien för ett klot med volymen 1 000 cm³.</p>')]},
+})
