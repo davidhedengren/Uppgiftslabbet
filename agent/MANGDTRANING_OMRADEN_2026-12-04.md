@@ -113,3 +113,20 @@ Området hade tio uppgifter med uttrycklig träningsnivå 1–2, och de flesta r
 | 6.357 | Tiden för en sond att passera en station, i sondens system | 2 | 8,9 µs |
 
 6.357 godtar svar räknade med både \(c=2{,}998\cdot10^8\) och \(3{,}00\cdot10^8\) m/s, och testet prövar båda. Alla uppgifter har figur. Kontroll: KaTeX gav 0 fel i 255 uttryck, och renderingen i 390 px gav inga för breda rader. Äldre facit i området skriver enheter som `\mathrm{år}`, och KaTeX varnar för å i matematikläge. Fy2 5.40 och 5.43 har tomma `<p></p>` sedan tidigare. Inget av detta ändrades här.
+
+## Ma 4, Trigonometriska ekvationer med formler (`trig_ekv_formler`, 42 → 50)
+
+Nästan alla uppgifter var hela lösningar ”Lös ekvationen …” på träningsnivå 3–5. De nya uppgifterna tränar ett steg i taget och har två tillämpningar.
+
+| Id | Vad som tränas | Delmoment | Nivå | Svar |
+|---|---|---|---:|---|
+| 1.718 | Andragradsekvationen efter \(t=\sin x\), grafiskt med pq-formeln som alternativ | substitution | 1 | 0,5 och 2 |
+| 1.719 | \(\sin x=-3\) eller \(\frac12\): antal lösningar | substitution | 1 | 2 |
+| 1.720 | Flerval: skriva om \(2\cos^2x+\sin x-1=0\) med trigonometriska ettan | substitution | 2 | \(2\sin^2x-\sin x-1=0\) |
+| 1.721 | Polarisationsfilter, \(I=I_0\cos^2v=0{,}25I_0\) | substitution | 2 | 60° och 120° |
+| 1.722 | Nollproduktmetoden: \(\sin x(2\cos x-1)=0\) | identiteter | 2 | 0°, 60°, 180°, 300° |
+| 1.723 | Flerval: faktorisera \(\sin2x-\sin x\) | identiteter | 1 | \(\sin x(2\cos x-1)=0\) |
+| 1.724 | Kastvinkeln där kastlängden är fyra gånger maxhöjden | identiteter | 2 | 45° |
+| 1.725 | Antal skärningar mellan \(\sin2x\) och \(\sin x\) i en figur | identiteter | 1 | 4 |
+
+1.718 har `geogebra: true` och en SVG-graf i facit där nollställena läses av. Ingen av de andra uppgifterna kräver räknare. Rena omskrivningar (1.720, 1.722, 1.723 och 1.724) har ingen figur. Kontroll: KaTeX gav 0 fel i 869 uttryck i området, och två för breda rader delades upp.

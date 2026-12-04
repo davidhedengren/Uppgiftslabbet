@@ -226,3 +226,26 @@ test('Fy2 langdkontraktion: 6.350–6.357, svaren stämmer med båda värdena p�
   ok('6.356', (160 / kv(0.6)) * kv(0.8));
   for (const c of [2.998e8, 3.0e8]) ok('6.357', ((2000 * kv(0.6)) / (0.6 * c)) * 1e6);
 });
+
+test('Ma4 trig_ekv_formler: 1.718–1.725 och svaren stämmer', () => {
+  const s = (v) => Math.sin(rad(v)), c = (v) => Math.cos(rad(v));
+  for (let n = 718; n <= 725; n++) {
+    const q = q2(`1.${n}`);
+    assert.equal(q.omr, 'trig_ekv_formler', q.id);
+    assert.equal(q.tillagd, 'mängdträning 2026-12-04');
+    assert.ok([1, 2].includes(q.traningsniva), q.id);
+  }
+  for (const t of q2('1.718').rättSvar) near(2 * t * t - 5 * t + 2, 0, 1e-12, `t=${t}`);
+  assert.equal(q2('1.718').geogebra, true);
+  assert.match(q2('1.718').s, /<svg/, 'grafisk lösning i facit');
+  assert.equal(q2('1.719').rättSvar, rotter(s, 0.5, 0, 360));
+  for (let x = 0; x < 360; x += 7) near(2 * c(x) ** 2 + s(x) - 1, -(2 * s(x) ** 2 - s(x) - 1), 1e-12, '1.720');
+  assert.match(q2('1.720').alternativ.find((a) => a.ratt).txt, /2\\sin\^2x-\\sin x-1=0/);
+  assert.deepEqual(sorterad(q2('1.721').rättSvar), [60, 120]);
+  for (const v of q2('1.721').rättSvar) near(c(v) ** 2, 0.25, 1e-12, '1.721');
+  assert.deepEqual(sorterad(q2('1.722').rättSvar), [0, 60, 180, 300]);
+  for (const x of q2('1.722').rättSvar) near(s(x) * (2 * c(x) - 1), 0, 1e-12, '1.722');
+  assert.match(q2('1.723').alternativ.find((a) => a.ratt).txt, /\\sin x\\,\(2\\cos x-1\)/);
+  near(s(2 * q2('1.724').rättSvar), 2 * s(q2('1.724').rättSvar) ** 2, 1e-12, '1.724');
+  assert.equal(q2('1.725').rättSvar, 4);
+});
