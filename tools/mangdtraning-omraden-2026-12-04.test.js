@@ -531,3 +531,22 @@ test('Ma4 avlasa_rita: 4.670–4.677 räknas om med avstånd i komplexa talplane
   for (const b of q2('4.676').rättSvar) near(abs(-3, b), 5, 1e-12, '4.676');
   assert.match(ratt('4.677'), /\|z\+1-3i\|=2/);
 });
+
+test('Ma3c derivatans_definition: 2.1292–2.1299 räknas om med differenskvoter och är nivå 1–2', () => {
+  const kvot = (f, a, h) => (f(a + h) - f(a)) / h;
+  for (let n = 1292; n <= 1299; n++) {
+    const q = q1(`2.${n}`);
+    assert.equal(q.omr, 'derivatans_definition', q.id);
+    assert.equal(q.tillagd, 'mängdträning 2026-12-04');
+    assert.ok([1, 2].includes(q.traningsniva), q.id);
+  }
+  near(q1('2.1292').rättSvar, kvot((t) => 12 - 0.5 * t, 4, 1e-6), 1e-6, '2.1292');
+  near(q1('2.1293').rättSvar, kvot((s) => s * s, 7, 1e-7), 1e-5, '2.1293');
+  near(q1('2.1294').rättSvar, kvot((x) => x * x, -1, 4), 1e-12, '2.1294');
+  near(q1('2.1295').rättSvar, kvot((x) => x ** 3, 2, 1e-7), 1e-5, '2.1295');
+  near(q1('2.1296').rättSvar, kvot((t) => 4 * t * t, 3, 1e-7), 1e-5, '2.1296');
+  near(q1('2.1298').rättSvar, kvot((t) => 5 * t * t, 2, 0.1), 1e-9, '2.1298');
+  const ratt = (id) => q1(id).alternativ.find((a) => a.ratt).txt;
+  assert.match(ratt('2.1297'), /\(-1\+h\)\^2-1\}\{h\}/);
+  assert.match(ratt('2.1299'), /^Hela/);
+});

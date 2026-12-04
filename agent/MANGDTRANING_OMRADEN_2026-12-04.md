@@ -312,3 +312,20 @@ Området hade nästan bara ”Beskriv mängden \(|z-c|=r\)”. De nya korten tol
 | 4.677 | Flerval: cirkeln \(\lvert z\rvert=2\) flyttas till medelpunkten \(-1+3i\) | tolka figurer | 2 | \(\lvert z+1-3i\rvert=2\) |
 
 Alla flerval har en kommentar till varje felaktigt alternativ (fel tecken på medelpunkten, saknat hål, radien i kvadrat, summan av koordinatskillnaderna). Kontroll: KaTeX gav 0 fel och bankvalidatorn har inga anmärkningar. Svaret 5 på 4.674 delas med 4.589, som är en annan uppgiftstyp (största värdet av \(\lvert z+3\rvert\)).
+
+## Ma3c, Derivatans definition (`derivatans_definition`, 14 → 22 kort på nivå 1–2)
+
+Området hade mest ”Använd derivatans definition för att bestämma f′(a) när f(x) = …”. Enligt beslutet 2026-11-20 är insättning med flera termer och kvadreringsregeln nivå 3, så korten använder bara linjära funktioner och en enda kvadratterm. Kuben i 2.1295 utvecklas bara som kontroll i facit.
+
+| Id | Sammanhang och vad som söks | Delmoment | Nivå | Svar |
+|---|---|---|---:|---|
+| 2.1292 | Stearinljus \(L(t)=12-0{,}5t\): \(L'(4)\) med definitionen | definitionen | 1 | −0,5 cm/h |
+| 2.1293 | Kvadratisk platta som värms, \(A(s)=s^2\): \(A'(7)\) | definitionen | 2 | 14 |
+| 2.1294 | Sekant genom \((-1,1)\) och \((3,9)\) på \(y=x^2\) ur en graf | tolka | 1 | 2 |
+| 2.1295 | Tabell med differenskvoter för \(x^3\) och \(h=0{,}1;\ 0{,}01;\ 0{,}001\) | tolka | 1 | 12 |
+| 2.1296 | Bil med \(s(t)=4t^2\): farten efter 3 s med definitionen | definitionen | 2 | 24 m/s |
+| 2.1297 | Flerval: rätt differenskvot för \(x^2\) i \(a=-1\) | definitionen | 2 | \(\frac{(-1+h)^2-1}{h}\) |
+| 2.1298 | Sten som faller \(5t^2\) m: medelfarten mellan 2 och 2,1 s | tolka | 1 | 20,5 m/s |
+| 2.1299 | Flerval: elevens fel \(f(3+h)=3+h^2\) | definitionen | 2 | hela \(3+h\) ska kvadreras |
+
+Figur saknas med flit i 2.1296 (bara ett uttryck) och 2.1299 (felanalys av en rad). Svaren krockar inte med andra kort i området. Kontroll: KaTeX gav 0 fel, tre breda formelrader bröts för mobil och bankvalidatorn har inga anmärkningar.
