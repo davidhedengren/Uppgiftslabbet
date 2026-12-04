@@ -572,3 +572,26 @@ test('Ma3c trig_ekvationer: 4.619–4.626 löser rätt ekvationer i grader', () 
   near(sin(q1('4.626').rättSvar), 0.5, 1e-9, '4.626');
   assert.ok(q1('4.626').rättSvar >= 90 && q1('4.626').rättSvar <= 270);
 });
+
+test('Fy2 cirkel: 1.138–1.145 räknas om med v = 2πr/T, a = v²/r och F = mv²/r', () => {
+  const qf = (id) => FY2V.find((x) => x.id === id);
+  for (let n = 138; n <= 145; n++) {
+    const q = qf(`1.${n}`);
+    assert.equal(q.omr, 'cirkel', q.id);
+    assert.equal(q.tillagd, 'mängdträning 2026-12-04');
+    assert.ok([1, 2].includes(q.traningsniva), q.id);
+    assert.doesNotMatch(q.t, /9,8|[Vv]ågrät|[Ll]odrät/, q.id);
+  }
+  const tva = (x) => Number(Number(x).toPrecision(2));
+  const ok = (id, v) => assert.equal(tva(qf(id).rättSvar), tva(v), id);
+  ok('1.138', 2 * Math.PI * 0.25 * (1200 / 60));
+  ok('1.139', (7.26 * 25 ** 2) / 1.8);
+  const T = 27.3 * 24 * 3600;
+  ok('1.140', (4 * Math.PI ** 2 * 3.84e8) / T ** 2);
+  ok('1.141', (1200 * 8 ** 2) / 15);
+  ok('1.142', ((2 * Math.PI * 0.12) / 3600) * 1000);
+  ok('1.144', (210 * 12) / 8);
+  ok('1.145', 4 * Math.PI ** 2 * 0.11 * 4 ** 2);
+  assert.match(qf('1.143').alternativ.find((a) => a.ratt).txt, /^Pil A/);
+  assert.match(qf('1.143').t, /medurs/);
+});

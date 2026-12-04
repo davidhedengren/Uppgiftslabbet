@@ -346,3 +346,20 @@ Området hade nästan bara ”Lös sin x = exakt värde i 0° ≤ x < 360°”. 
 | 4.626 | \(\sin x=\frac12\) i intervallet \(90^\circ\le x\le270^\circ\) | 2 | \(150^\circ\) |
 
 Svaret på 4.622 är detsamma som på 4.46 (\(\cos x=0\)), men 4.622 är en tillämpning där ekvationen först ska ställas upp. Kontroll: KaTeX gav 0 fel, fyra figurer justerades efter skärmdumpen (etiketter som krockade) och bankvalidatorn har inga anmärkningar.
+
+## Fy 2, Cirkelrörelse (`cirkel`, 10 → 18 kort på nivå 1–2)
+
+Området hade många karuseller, centrifuger och bilar. De nya korten har egna sammanhang och tränar fart ur varvtal, centripetalacceleration, centripetalkraft, proportionalitet och tröghetslagen.
+
+| Id | Sammanhang och vad som söks | Delmoment | Nivå | Svar |
+|---|---|---|---:|---|
+| 1.138 | Tvättmaskinstrumma, 1200 varv/min: klädernas fart | fart | 1 | 31 m/s |
+| 1.139 | Släggkastning, 7,26 kg i 25 m/s: kraften i vajern | kraft | 1 | 2,5 kN |
+| 1.140 | Månen runt jorden: centripetalaccelerationen | fart | 2 | \(2{,}7\cdot10^{-3}\) m/s² |
+| 1.141 | Bil i en rondell: kraften in mot mitten | kraft | 1 | 5,1 kN |
+| 1.142 | Spetsen på en minutvisare: farten | fart | 1 | 0,21 mm/s |
+| 1.143 | Flerval: bollens bana när snöret går av | kraft | 1 | längs tangenten |
+| 1.144 | Cyklist i en snävare kurva med samma fart: friktionskraften | kraft | 2 | 320 N |
+| 1.145 | Salladsslunga, 4,0 varv/s: centripetalaccelerationen | fart | 2 | 69 m/s² |
+
+Inga naturkonstanter behövs. Kontroll: KaTeX gav 0 fel (två äldre varningar finns kvar i området), tre figurer justerades efter skärmdumpen (rörelseriktningen i 1.143 ska vara medurs för att tangenten ska peka åt höger, och etiketter som krockade) och bankvalidatorn har inga anmärkningar på de nya id:na.
