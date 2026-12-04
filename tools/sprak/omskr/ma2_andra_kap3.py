@@ -1753,9 +1753,7 @@ R.update({
     '3.269': {
         'ers': [
             ('<p>Punkterna \\(A=(2,3)\\) och \\(B=(8,3)\\) är två hörn i en rektangel. Hur lång är sidan AB?</p>',
-             '<p>Punkterna \\(A=(2,3)\\) och \\(B=(8,3)\\) är två hörn i en rektangel. Hur lång är sidan \\(AB\\)?</p>'),
-            ('Hur lång är sidan \\(AB\\)?</p>',
-             'Bestäm längden av sidan \\(AB\\).</p>'),
+             '<p>Punkterna \\(A=(2,3)\\) och \\(B=(8,3)\\) är två hörn i en rektangel. Bestäm längden av sidan \\(AB\\).</p>'),
         ],
     },
     '3.289': {
@@ -1909,6 +1907,371 @@ R.update({
         'ers': [
             ('Är vinkeln vid \\(B\\) rät?</p>',
              'Avgör om vinkeln vid \\(B\\) är rät. Motivera ditt svar.</p>'),
+        ],
+    },
+})
+
+# bevis_likformighet
+R.update({
+    '3.22': {
+        'ers': [
+            ('<p>I triangeln ABC ligger D på AB och E på AC. Det gäller att DE är parallell med BC. Sätt \\(k=AD/AB\\). Visa att arean av fyrhörningen DBCE är \\((1-k^2)\\) gånger arean av triangeln ABC.</p>',
+             '<p>I triangeln \\(ABC\\) ligger \\(D\\) på \\(AB\\) och \\(E\\) på \\(AC\\). Det gäller att \\(DE\\) är parallell med \\(BC\\). Sätt \\(k=AD/AB\\). Visa att arean av fyrhörningen \\(DBCE\\) är \\((1-k^2)\\) gånger arean av triangeln \\(ABC\\).</p>'),
+        ],
+    },
+    '3.52': {
+        'ers': [
+            ('<p>De markerade vinklarna vid A och D är lika stora. I triangeln ABC är AB = 6 och AC = 10. I triangeln DEF är DE = 9 och DF = 15.</p>',
+             '<p>De markerade vinklarna vid \\(A\\) och \\(D\\) är lika stora. I triangeln \\(ABC\\) är \\(AB=6\\) och \\(AC=10\\). I triangeln \\(DEF\\) är \\(DE=9\\) och \\(DF=15\\).</p>'),
+            ('<p>Visa att trianglarna är likformiga. Förklara också varför du inte behöver veta hur långa sidorna BC och EF är.</p>',
+             '<p>Visa att trianglarna är likformiga. Förklara också varför du inte behöver veta hur långa sidorna \\(BC\\) och \\(EF\\) är.</p>'),
+        ],
+    },
+    '3.148': {
+        'ers': [
+            ('<p>I triangeln \\(ABC\\) ligger D på AB och E på AC. Det är känt att \\(AD/AB=AE/AC=0,6\\). Visa att \\(DE\\parallel BC\\).</p>',
+             '<p>I triangeln \\(ABC\\) ligger \\(D\\) på \\(AB\\) och \\(E\\) på \\(AC\\). Det är känt att \\(AD/AB=AE/AC=0{,}6\\). Visa att \\(DE\\parallel BC\\).</p>'),
+        ],
+    },
+    '3.151': {
+        'ers': [
+            ('<p>Triangel ABC har sidorna 6, 8 och 10. Triangel DEF har sidorna 9, 12 och 15.</p>',
+             '<p>Triangel \\(ABC\\) har sidorna 6, 8 och 10. Triangel \\(DEF\\) har sidorna 9, 12 och 15.</p>'),
+            ('<p>Bestäm längdskalan från ABC till DEF.</p>',
+             '<p>Bestäm längdskalan från \\(ABC\\) till \\(DEF\\).</p>'),
+            ('<p>Är trianglarna likformiga?</p>',
+             '<p>Avgör om trianglarna är likformiga.</p>'),
+        ],
+    },
+    '3.152': {
+        'ers': [
+            ('<p>I triangeln \\(ABC\\) ligger D på AB och E på AC. Det gäller att \\(DE\\parallel BC\\).</p>',
+             '<p>I triangeln \\(ABC\\) ligger \\(D\\) på \\(AB\\) och \\(E\\) på \\(AC\\). Det gäller att \\(DE\\parallel BC\\).</p>'),
+        ],
+    },
+    '3.254': {
+        'ers': [
+            ('<p>I triangeln ABC ligger D på AB och E på AC. Det gäller att DE är parallell med BC. Vilken vinkel i den stora triangeln är lika stor som den markerade vinkeln \\(\\angle ADE\\)?</p>',
+             '<p>I triangeln \\(ABC\\) ligger \\(D\\) på \\(AB\\) och \\(E\\) på \\(AC\\). Det gäller att \\(DE\\) är parallell med \\(BC\\). Ange den vinkel i den stora triangeln som är lika stor som den markerade vinkeln \\(\\angle ADE\\).</p>'),
+        ],
+    },
+    '3.255': {
+        'ers': [
+            ('<p>I triangeln ABC ligger D på AB och E på AC, och \\(DE\\parallel BC\\). Vilket påstående är korrekt?</p>',
+             '<p>I triangeln \\(ABC\\) ligger \\(D\\) på \\(AB\\) och \\(E\\) på \\(AC\\), och \\(DE\\parallel BC\\). Avgör vilket av påståendena nedan som är korrekt.</p>'),
+        ],
+        'extra': {'visaAlternativ': True},
+    },
+    '3.256': {
+        'ers': [
+            ('<p>Trianglarna ABC och DEF är likformiga. Sidorna AB och DE motsvarar varandra, liksom AC och DF. Vilken proportion är korrekt?</p>',
+             '<p>Trianglarna \\(ABC\\) och \\(DEF\\) är likformiga. Sidorna \\(AB\\) och \\(DE\\) motsvarar varandra, liksom \\(AC\\) och \\(DF\\). Teckna en proportion mellan de fyra sidorna.</p>'),
+        ],
+    },
+    '3.284': {
+        'ers': [
+            ('<p>Trianglarna ABC och DEF är likformiga med \\(A\\leftrightarrow D\\), \\(B\\leftrightarrow E\\) och \\(C\\leftrightarrow F\\). Vilken sida motsvarar BC?</p>',
+             '<p>Trianglarna \\(ABC\\) och \\(DEF\\) är likformiga med \\(A\\leftrightarrow D\\), \\(B\\leftrightarrow E\\) och \\(C\\leftrightarrow F\\). Ange den sida i triangeln \\(DEF\\) som motsvarar \\(BC\\).</p>'),
+        ],
+    },
+    '3.406': {
+        'ers': [
+            ('<p>Sträckorna AC och BD korsar varandra i P. AB är parallell med CD. AB = 5 cm, CD = 12,5 cm och AP = 4 cm.</p>',
+             '<p>Sträckorna \\(AC\\) och \\(BD\\) korsar varandra i \\(P\\). \\(AB\\) är parallell med \\(CD\\). \\(AB=5\\) cm, \\(CD=12{,}5\\) cm och \\(AP=4\\) cm.</p>'),
+            ('<p>a) Visa att trianglarna PAB och PCD är likformiga.</p>',
+             '<p>a) Visa att trianglarna \\(PAB\\) och \\(PCD\\) är likformiga.</p>'),
+            ('<p>b) Beräkna PC.</p>',
+             '<p>b) Beräkna \\(PC\\).</p>'),
+            ('<p>Visa att trianglarna PAB och PCD är likformiga.</p>',
+             '<p>Visa att trianglarna \\(PAB\\) och \\(PCD\\) är likformiga.</p>'),
+            ('<p>Beräkna PC.</p>',
+             '<p>Beräkna \\(PC\\).</p>'),
+        ],
+    },
+    '3.410': {
+        'ers': [
+            ('<p>ABCD är en parallelltrapets med AB parallell med CD. AB = 18 cm och CD = 8 cm. Diagonalerna AC och BD skär varandra i P. Triangeln ABP har arean 81 cm².</p>',
+             '<p>\\(ABCD\\) är en parallelltrapets med \\(AB\\) parallell med \\(CD\\). \\(AB=18\\) cm och \\(CD=8\\) cm. Diagonalerna \\(AC\\) och \\(BD\\) skär varandra i \\(P\\). Triangeln \\(ABP\\) har arean 81 cm².</p>'),
+            ('<p>a) Visa att AP/PC = 9/4.</p>',
+             '<p>a) Visa att \\(AP/PC=9/4\\).</p>'),
+            ('<p>b) Beräkna arean av triangeln CDP.</p>',
+             '<p>b) Beräkna arean av triangeln \\(CDP\\).</p>'),
+            ('<p>Visa att AP/PC = 9/4.</p>',
+             '<p>Visa att \\(AP/PC=9/4\\).</p>'),
+            ('<p>Beräkna arean av triangeln CDP.</p>',
+             '<p>Beräkna arean av triangeln \\(CDP\\).</p>'),
+        ],
+    },
+    '3.438': {
+        'ers': [
+            ('<p>I triangeln ABC är AD bisektris till vinkeln A. Den delar alltså vinkeln A i två lika stora vinklar \\(v\\).</p>',
+             '<p>I triangeln \\(ABC\\) är \\(AD\\) bisektris till vinkeln \\(A\\). Den delar vinkeln \\(A\\) i två lika stora vinklar \\(v\\).</p>'),
+            ('<p>Ledning: dra en linje genom B som är parallell med AC. Den möter förlängningen av AD i punkten E (streckat i figuren).</p>',
+             '<p>Ledning: dra en linje genom \\(B\\) som är parallell med \\(AC\\). Den möter förlängningen av \\(AD\\) i punkten \\(E\\) (streckat i figuren).</p>'),
+        ],
+    },
+    '3.439': {
+        'ers': [
+            ('<p>I triangeln ABC är \\(AB=12\\) cm, \\(AC=8\\) cm och \\(BC=15\\) cm. Bisektrisen till vinkeln A möter BC i D. Bisektrisen till vinkeln B möter AD i I.</p>',
+             '<p>I triangeln \\(ABC\\) är \\(AB=12\\) cm, \\(AC=8\\) cm och \\(BC=15\\) cm. Bisektrisen till vinkeln \\(A\\) möter \\(BC\\) i \\(D\\). Bisektrisen till vinkeln \\(B\\) möter \\(AD\\) i \\(I\\).</p>'),
+            ('<p>a) Bestäm BD.<br>b) Bestäm förhållandet \\(\\frac{AI}{ID}\\).</p>',
+             '<p>a) Bestäm \\(BD\\).<br>b) Bestäm förhållandet \\(\\frac{AI}{ID}\\).</p>'),
+            ('<p>Bestäm BD.</p>',
+             '<p>Bestäm \\(BD\\).</p>'),
+        ],
+    },
+    '3.440': {
+        'ers': [
+            ('<p>ABCD är en parallellogram. En rät linje genom A skär sidan DC i E och förlängningen av sidan BC i F.</p>',
+             '<p>\\(ABCD\\) är en parallellogram. En rät linje genom \\(A\\) skär sidan \\(DC\\) i \\(E\\) och förlängningen av sidan \\(BC\\) i \\(F\\).</p>'),
+            ('<p>a) Visa att trianglarna ADE och FBA är likformiga, och använd det för att visa att \\(DE\\cdot BF=AB\\cdot AD\\).<br>b) Antag att \\(AB=10\\) cm, \\(AD=6\\) cm och \\(DE=8\\) cm. Bestäm BF.</p>',
+             '<p>a) Visa att trianglarna \\(ADE\\) och \\(FBA\\) är likformiga, och använd det för att visa att \\(DE\\cdot BF=AB\\cdot AD\\).<br>b) Antag att \\(AB=10\\) cm, \\(AD=6\\) cm och \\(DE=8\\) cm. Bestäm \\(BF\\).</p>'),
+            ('<p>Visa att trianglarna ADE och FBA är likformiga, och använd det för att visa att \\(DE\\cdot BF=AB\\cdot AD\\).</p>',
+             '<p>Visa att trianglarna \\(ADE\\) och \\(FBA\\) är likformiga, och använd det för att visa att \\(DE\\cdot BF=AB\\cdot AD\\).</p>'),
+            ('<p>Antag att \\(AB=10\\) cm, \\(AD=6\\) cm och \\(DE=8\\) cm. Bestäm BF.</p>',
+             '<p>Antag att \\(AB=10\\) cm, \\(AD=6\\) cm och \\(DE=8\\) cm. Bestäm \\(BF\\).</p>'),
+        ],
+    },
+    '3.443': {
+        'ers': [
+            ('<p>I triangeln ABC är D mittpunkt på BC och E mittpunkt på AC. Sträckorna AD och BE kallas medianer. De skär varandra i punkten T.</p>',
+             '<p>I triangeln \\(ABC\\) är \\(D\\) mittpunkt på \\(BC\\) och \\(E\\) mittpunkt på \\(AC\\). Sträckorna \\(AD\\) och \\(BE\\) kallas medianer. De skär varandra i punkten \\(T\\).</p>'),
+            ('<p>Visa att T delar medianen AD i förhållandet \\(2:1\\), alltså att \\(AT=2\\cdot TD\\).</p>',
+             '<p>Visa att \\(T\\) delar medianen \\(AD\\) i förhållandet \\(2:1\\), det vill säga att \\(AT=2\\cdot TD\\).</p>'),
+        ],
+    },
+    '3.444': {
+        'ers': [
+            ('<p>ABCD är en kvadrat och M är mittpunkten på sidan BC. Diagonalen AC och sträckan DM skär varandra i P.</p>',
+             '<p>\\(ABCD\\) är en kvadrat och \\(M\\) är mittpunkten på sidan \\(BC\\). Diagonalen \\(AC\\) och sträckan \\(DM\\) skär varandra i \\(P\\).</p>'),
+            ('<p>a) Visa att P delar diagonalen AC i förhållandet \\(2:1\\), alltså att \\(AP:PC=2:1\\).<br>b) Kvadratens sida är 6 cm. Bestäm arean av den markerade triangeln APD.</p>',
+             '<p>a) Visa att \\(P\\) delar diagonalen \\(AC\\) i förhållandet \\(2:1\\), det vill säga att \\(AP:PC=2:1\\).<br>b) Kvadratens sida är 6 cm. Bestäm arean av den markerade triangeln \\(APD\\).</p>'),
+            ('<p>Visa att P delar diagonalen AC i förhållandet \\(2:1\\), alltså att \\(AP:PC=2:1\\).</p>',
+             '<p>Visa att \\(P\\) delar diagonalen \\(AC\\) i förhållandet \\(2:1\\), det vill säga att \\(AP:PC=2:1\\).</p>'),
+            ('<p>Kvadratens sida är 6 cm. Bestäm arean av den markerade triangeln APD.</p>',
+             '<p>Kvadratens sida är 6 cm. Bestäm arean av den markerade triangeln \\(APD\\).</p>'),
+        ],
+    },
+    '3.445': {
+        'ers': [
+            ('<p><em>”I trianglarna ABC och DEF är \\(\\frac{AB}{DE}=\\frac{AC}{DF}=2\\) och \\(\\angle B=\\angle E\\). Alltså är trianglarna likformiga.”</em></p>',
+             '<p><em>”I trianglarna \\(ABC\\) och \\(DEF\\) är \\(\\frac{AB}{DE}=\\frac{AC}{DF}=2\\) och \\(\\angle B=\\angle E\\). Alltså är trianglarna likformiga.”</em></p>'),
+            ('<p>Vilket alternativ bedömer Novas slutsats rätt?</p>',
+             '<p>Avgör vilket alternativ som bedömer Novas slutsats rätt.</p>'),
+        ],
+    },
+    '3.446': {
+        'ers': [
+            ('<p>I triangeln ABC är CH höjd mot sidan AB, och H ligger mellan A och B. Sätt \\(AH=p\\), \\(HB=q\\) och \\(CH=h\\).</p>',
+             '<p>I triangeln \\(ABC\\) är \\(CH\\) höjd mot sidan \\(AB\\), och \\(H\\) ligger mellan \\(A\\) och \\(B\\). Sätt \\(AH=p\\), \\(HB=q\\) och \\(CH=h\\).</p>'),
+            ('<p><em>Om \\(h^2=pq\\), så är vinkeln vid C rät.</em></p>',
+             '<p><em>Om \\(h^2=pq\\), så är vinkeln vid \\(C\\) rät.</em></p>'),
+            ('om h är höjden mot hypotenusan.',
+             'om \\(h\\) är höjden mot hypotenusan.'),
+        ],
+    },
+    '3.480': {
+        'ers': [
+            ('<p>Ett strykbräde står på golvet. Benen AC och BD är raka och korsar varandra i leden P. Brädan är parallell med golvet. Under brädan är benen fästa i A och B, 40 cm från varandra. Fötterna C och D står 60 cm från varandra. Benet BD är 110 cm långt.</p>',
+             '<p>Ett strykbräde står på golvet. Benen \\(AC\\) och \\(BD\\) är raka och korsar varandra i leden \\(P\\). Brädan är parallell med golvet. Under brädan är benen fästa i \\(A\\) och \\(B\\), 40 cm från varandra. Fötterna \\(C\\) och \\(D\\) står 60 cm från varandra. Benet \\(BD\\) är 110 cm långt.</p>'),
+            ('<p>Hur långt från fästpunkten B sitter leden? Bestäm \\(x=BP\\).</p>',
+             '<p>Bestäm avståndet \\(x=BP\\) från fästpunkten \\(B\\) till leden.</p>'),
+        ],
+    },
+    '3.487': {
+        'ers': [
+            ('<p>I triangeln ABC ligger punkten D på sidan AC. De markerade vinklarna \\(\\angle ABD\\) och \\(\\angle ACB\\) är lika stora. Det är givet att AD = 4 och AC = 9.</p>',
+             '<p>I triangeln \\(ABC\\) ligger punkten \\(D\\) på sidan \\(AC\\). De markerade vinklarna \\(\\angle ABD\\) och \\(\\angle ACB\\) är lika stora. Det är givet att \\(AD=4\\) och \\(AC=9\\).</p>'),
+        ],
+    },
+    '3.177': {
+        'ers': [
+            ('trapezoiden',
+             'parallelltrapetsen'),
+            ('<p>b) Om \\(AB=15\\) cm, bestäm \\(AD\\).</p>',
+             '<p>b) Det gäller att \\(AB=15\\) cm. Bestäm \\(AD\\).</p>'),
+            ('är 0,4. Om \\(AB=15\\) cm, bestäm \\(AD\\).</p>',
+             'är 0,4 och \\(AB=15\\) cm. Bestäm \\(AD\\).</p>'),
+        ],
+    },
+    '3.253': {
+        'ers': [
+            ('Vilken likformighetsidé visar direkt att trianglarna är likformiga?</p>',
+             'Ange det likformighetsfall som direkt visar att trianglarna är likformiga.</p>'),
+        ],
+    },
+    '3.257': {
+        'ers': [
+            ('Är trianglarna likformiga?</p>',
+             'Avgör om trianglarna är likformiga. Motivera ditt svar.</p>'),
+        ],
+    },
+    '3.258': {
+        'ers': [
+            ('Behöver du kontrollera den tredje vinkeln för att kunna avgöra om trianglarna är likformiga?</p>',
+             'Undersök om du behöver kontrollera den tredje vinkeln för att kunna avgöra om trianglarna är likformiga. Motivera ditt svar.</p>'),
+        ],
+    },
+    '3.282': {
+        'ers': [
+            ('Vilken sats räcker för att visa att de är likformiga?</p>',
+             'Ange det likformighetsfall som räcker för att visa att de är likformiga.</p>'),
+        ],
+    },
+    '3.283': {
+        'ers': [
+            ('Vilken vinkel är lika stor som den markerade vinkeln \\(\\angle AED\\)?</p>',
+             'Ange den vinkel i triangeln \\(ABC\\) som är lika stor som den markerade vinkeln \\(\\angle AED\\).</p>'),
+        ],
+    },
+    '3.285': {
+        'ers': [
+            ('Hur lång är motsvarande sida i den större?</p>',
+             'Bestäm längden av motsvarande sida i den större triangeln.</p>'),
+        ],
+    },
+    '3.286': {
+        'ers': [
+            ('Vad behöver du dessutom visa om vinklarna?</p>',
+             'Beskriv vad du dessutom behöver visa om vinklarna.</p>'),
+        ],
+    },
+    '3.314': {
+        'ers': [
+            ('Vilket kriterium visar direkt att trianglarna är likformiga?</p>',
+             'Ange det likformighetsfall som direkt visar att trianglarna är likformiga.</p>'),
+        ],
+    },
+    '3.441': {
+        'ers': [
+            ('Hur lång är skuggan när personen står 6 m från lampan?',
+             'Bestäm skuggans längd när personen står 6 m från lampan.'),
+        ],
+    },
+    '3.471': {
+        'ers': [
+            ('<p>Är trianglarna likformiga?</p>',
+             '<p>Avgör om trianglarna är likformiga.</p>'),
+        ],
+    },
+    '3.472': {
+        'ers': [
+            ('<p>Är trianglarna likformiga?</p>',
+             '<p>Avgör om trianglarna är likformiga.</p>'),
+        ],
+    },
+    '3.483': {
+        'ers': [
+            ('<p>Hur lång kan lådans sida \\(x\\) högst vara?</p>',
+             '<p>Bestäm den största möjliga längden av lådans sida \\(x\\).</p>'),
+        ],
+    },
+    '3.686': {
+        'ers': [
+            ('<p>Är trianglarna likformiga?</p>',
+             '<p>Avgör om trianglarna är likformiga. Motivera ditt svar.</p>'),
+        ],
+    },
+    '3.687': {
+        'ers': [
+            ('<p>Är trianglarna likformiga?</p>',
+             '<p>Avgör om trianglarna är likformiga. Motivera ditt svar.</p>'),
+        ],
+    },
+    '3.688': {
+        'ers': [
+            ('<p>Är trianglarna likformiga?</p>',
+             '<p>Avgör om trianglarna är likformiga. Motivera ditt svar.</p>'),
+        ],
+    },
+    '3.693': {
+        'ers': [
+            ('<p>Är trianglarna likformiga?</p>',
+             '<p>Avgör om trianglarna är likformiga. Motivera ditt svar.</p>'),
+        ],
+    },
+    '3.696': {
+        'ers': [
+            ('<p>Är trianglarna likformiga?</p>',
+             '<p>Avgör om trianglarna är likformiga. Motivera ditt svar.</p>'),
+        ],
+    },
+    '3.689': {
+        'ers': [
+            (' Kan det stora seglet vara en förstoring av det lilla?</p>',
+             '</p>'),
+            ('<p>Är de två seglen likformiga?</p>',
+             '<p>Avgör om det stora seglet kan vara en förstoring av det lilla. Motivera ditt svar.</p>'),
+        ],
+    },
+    '3.690': {
+        'ers': [
+            ('<p>Varför är vinklarna vid \\(S\\) i de två trianglarna lika stora?</p>',
+             '<p>Förklara varför vinklarna vid \\(S\\) i de två trianglarna är lika stora.</p>'),
+        ],
+    },
+    '3.691': {
+        'ers': [
+            ('<p>Hur lång är \\(DF\\)?</p>',
+             '<p>Bestäm \\(DF\\).</p>'),
+        ],
+    },
+    '3.692': {
+        'ers': [
+            ('<p>Hur stor är vinkeln \\(Q\\)?</p>',
+             '<p>Bestäm vinkeln \\(Q\\).</p>'),
+        ],
+    },
+    '3.695': {
+        'ers': [
+            ('<p>Vilken sida i \\(XYZ\\) motsvarar sidan \\(BC\\)?</p>',
+             '<p>Avgör vilken sida i \\(XYZ\\) som motsvarar sidan \\(BC\\).</p>'),
+        ],
+    },
+    '3.697': {
+        'ers': [
+            ('<p>Hur lång är den stora triangelns hypotenusa?</p>',
+             '<p>Bestäm den stora triangelns hypotenusa.</p>'),
+        ],
+    },
+    '3.2082': {
+        'ers': [
+            ('Vilket likformighetsfall visar att trianglarna är likformiga?</p>',
+             'Avgör vilket likformighetsfall som visar att trianglarna är likformiga.</p>'),
+        ],
+    },
+    '3.2085': {
+        'ers': [
+            ('Vilket påstående är korrekt?</p>',
+             'Avgör vilket av påståendena nedan som är korrekt.</p>'),
+        ],
+        'extra': {'visaAlternativ': True},
+    },
+    '3.2087': {
+        'ers': [
+            ('Hur hög blir bilden av personen?</p>',
+             'Bestäm bildens höjd.</p>'),
+        ],
+    },
+    '3.2088': {
+        'ers': [
+            ('Vad saknas i beviset?</p>',
+             'Avgör vad som saknas i beviset.</p>'),
+        ],
+    },
+    '3.2092': {
+        'ers': [
+            ('<p>Vilka av villkoren räcker för att trianglarna',
+             '<p>Avgör vilka av villkoren nedan som räcker för att trianglarna'),
+            ('och \\(C\\leftrightarrow F\\)?</p>',
+             'och \\(C\\leftrightarrow F\\).</p>'),
+        ],
+        'extra': {'visaAlternativ': True},
+    },
+    '3.2093': {
+        'ers': [
+            ('Hur stor är vinkeln \\(D\\)?</p>',
+             'Bestäm vinkeln \\(D\\).</p>'),
         ],
     },
 })
