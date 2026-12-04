@@ -12834,7 +12834,7 @@ window.BANKMATF1 = [
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
-        "miniräknare": false
+        "miniräknare": true
       },
       {
         "etikett": "b",
@@ -12845,7 +12845,7 @@ window.BANKMATF1 = [
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
-        "miniräknare": false
+        "miniräknare": true
       },
       {
         "etikett": "c",
@@ -12856,7 +12856,7 @@ window.BANKMATF1 = [
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
-        "miniräknare": false
+        "miniräknare": true
       },
       {
         "etikett": "d",
@@ -12867,7 +12867,7 @@ window.BANKMATF1 = [
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
-        "miniräknare": false
+        "miniräknare": true
       },
       {
         "etikett": "e",
@@ -29892,7 +29892,7 @@ window.BANKMATF1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Det absoluta felet är avståndet mellan det numeriska och det exakta värdet:</p></li><li><p>\\[|7{,}82-8{,}00|=0{,}18.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}18\\)</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "miniräknare": false
+        "miniräknare": true
       },
       {
         "etikett": "b",
@@ -44178,7 +44178,7 @@ window.BANKMATF1 = [
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
-        "miniräknare": false
+        "miniräknare": true
       },
       {
         "etikett": "b",
@@ -44189,7 +44189,7 @@ window.BANKMATF1 = [
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
-        "miniräknare": false
+        "miniräknare": true
       },
       {
         "etikett": "c",
@@ -45548,7 +45548,7 @@ window.BANKMATF1 = [
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
-        "miniräknare": false
+        "miniräknare": true
       },
       {
         "etikett": "b",
@@ -45559,7 +45559,7 @@ window.BANKMATF1 = [
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
-        "miniräknare": false
+        "miniräknare": true
       },
       {
         "etikett": "c",

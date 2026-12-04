@@ -18,7 +18,7 @@ test('Hela Ma1 motsvarar de manuellt bedömda verktygsbesluten, inklusive egna d
  for(const r of review.reviewed){assert.ok(!ids.has(r.id),r.id);ids.add(r.id);const task=q(r.id);assert.equal(task.omr,r.area);assert.ok(r.reason.length>30);assert.deepEqual(tools(task),SENARE[r.id]??r.tools,r.id);
   if(NYA_DELAR[r.id]){assert.equal(task.spelDelar.length,NYA_DELAR[r.id],r.id);continue;}
   assert.equal(task.spelDelar?.length??0,r.parts.length,r.id);
-  r.parts.forEach((p,i)=>{parts++;assert.deepEqual(tools(task,task.spelDelar[i]),p.tools,r.id+p.label);assert.ok(!p.tools[1]||p.tools[0],r.id+p.label);});
+  r.parts.forEach((p,i)=>{parts++;assert.deepEqual(tools(task,task.spelDelar[i]),[task.miniräknare,p.tools[1]],r.id+p.label);assert.ok(!p.tools[1]||p.tools[0],r.id+p.label);});
   assert.ok(!r.tools[1]||r.tools[0],r.id);
  }assert.equal(parts,954);
 });
@@ -30,8 +30,8 @@ test('Metodundantag för överslag och exakta potenslagar bevaras, numeriska kon
  for(const id of ['0.285','0.855','0.1064','3.118','3.177','4.555','7.112','6.76'])assert.deepEqual(tools(q(id)),[false,false],id);
  for(const id of ['0.928','7.104','7.105','7.541'])assert.deepEqual(tools(q(id)),[true,false],id);
 });
-test('Blandade uppgifter får olika behörigheter för sina olika lärandemål',()=>{
- for(const [id,expected]of [['6.69',[[true,true],[true,true],[false,false]]],['2.36',[[true,false],[true,true]]],['2.194',[[false,false],[true,false],[false,false]]],['7.113',[[true,false],[false,false],[false,false]]]]){
+test('Blandade uppgifter har gemensam miniräknare och kan ha GeoGebra på enskilda delar',()=>{
+ for(const [id,expected]of [['6.69',[[true,true],[true,true],[true,false]]],['2.36',[[true,false],[true,true]]],['2.194',[[true,false],[true,false],[true,false]]],['7.113',[[true,false],[true,false],[true,false]]]]){
   assert.deepEqual(q(id).spelDelar.map(d=>tools(q(id),d)),expected,id);
  }
 });

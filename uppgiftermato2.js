@@ -21153,7 +21153,7 @@ window.BANKMATO2 = [
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1,
-        "miniräknare": false
+        "miniräknare": true
       },
       {
         "etikett": "b",
@@ -21163,7 +21163,7 @@ window.BANKMATO2 = [
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1,
-        "miniräknare": false
+        "miniräknare": true
       },
       {
         "etikett": "c",
@@ -21173,7 +21173,7 @@ window.BANKMATO2 = [
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1,
-        "miniräknare": false
+        "miniräknare": true
       },
       {
         "etikett": "d",
@@ -28437,7 +28437,7 @@ window.BANKMATO2 = [
         "poang": "1/0/0",
         "traningsniva": 2,
         "arbetsinsats": 1,
-        "miniräknare": false
+        "miniräknare": true
       },
       {
         "etikett": "b",
@@ -28456,7 +28456,7 @@ window.BANKMATO2 = [
         "poang": "1/0/0",
         "traningsniva": 2,
         "arbetsinsats": 1,
-        "miniräknare": false
+        "miniräknare": true
       }
     ],
     "familjNyckel": "produktregeln__derivering_med_produktregeln",
@@ -30934,7 +30934,7 @@ window.BANKMATO2 = [
         "poang": "1/0/0",
         "traningsniva": 2,
         "arbetsinsats": 1,
-        "miniräknare": false
+        "miniräknare": true
       },
       {
         "etikett": "b",
@@ -30944,7 +30944,7 @@ window.BANKMATO2 = [
         "poang": "1/0/0",
         "traningsniva": 2,
         "arbetsinsats": 1,
-        "miniräknare": false
+        "miniräknare": true
       },
       {
         "etikett": "c",
@@ -36380,7 +36380,7 @@ window.BANKMATO2 = [
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1,
-        "miniräknare": false
+        "miniräknare": true
       },
       {
         "etikett": "b",
@@ -36399,7 +36399,7 @@ window.BANKMATO2 = [
         "poang": "1/0/0",
         "traningsniva": 2,
         "arbetsinsats": 1,
-        "miniräknare": false
+        "miniräknare": true
       },
       {
         "etikett": "d",
@@ -36409,7 +36409,7 @@ window.BANKMATO2 = [
         "poang": "1/0/0",
         "traningsniva": 2,
         "arbetsinsats": 1,
-        "miniräknare": false
+        "miniräknare": true
       }
     ],
     "familjNyckel": "exp_log_derivata__derivering_av_specialfunktioner",

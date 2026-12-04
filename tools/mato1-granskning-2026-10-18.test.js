@@ -38,7 +38,7 @@ test('Variation i linjär optimering har självständigt kontrollerade svar',()=
  for(const id of ['4.432','4.437','4.444','4.452','4.454','4.458'])assert.doesNotMatch(q(id).t,/<polygon/);
 });
 test('Verktyg och avrundningskontrakt gäller också blandade delkort',()=>{
- assert.equal(q('4.158').spelDelar[0].miniräknare,false);assert.equal(q('4.158').spelDelar[1].miniräknare,true);
+ assert.equal(q('4.158').spelDelar[0].miniräknare,true);assert.equal(q('4.158').spelDelar[1].miniräknare,true);
  for(const t of [q('4.241'),flyttat('1.272')])assert.ok(t.geogebra&&t.miniräknare);
  for(const [id,exact,rounded,wrong]of [['3.819',16/3,5.33,5.34],['3.820',4/3,1.33,1.34]]){const t=q(id);assert.equal(t.rättSvar,exact);assert.ok(Math.abs(rounded-exact)<t.tolerans);assert.ok(Math.abs(wrong-exact)>t.tolerans);assert.equal(t.miniräknare,true);}
 });

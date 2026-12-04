@@ -26,10 +26,15 @@ for (const [course, suffix] of Object.entries(banks)) {
         assert.deepEqual(permissions(question, part), expected, id + ' ' + key);
       }
     }
+    for (const question of questions.values()) {
+      for (const part of question.spelDelar ?? []) {
+        assert.equal(permissions(question, part)[0], question.miniräknare, question.id);
+      }
+    }
     const mixed = course === 'Ma1'
-      ? { '1.1835': [[false, false], [true, false], [true, false]] }
+      ? { '1.1835': [[true, false], [true, false], [true, false]] }
       : course === 'Ma3'
-        ? { '3.466': [[false, false], [true, true]], '3.470': [[false, false], [true, true]] }
+        ? { '3.466': [[true, false], [true, true]], '3.470': [[true, false], [true, true]] }
         : {};
     for (const [id, expected] of Object.entries(mixed)) {
       const question = questions.get(id);

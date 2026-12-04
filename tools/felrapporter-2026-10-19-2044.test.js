@@ -9,7 +9,7 @@ test('Radianfacit är matematiskt korrekta och har rad på rätt del',()=>{
  }
  assert.deepEqual(q('1.27').svarEnhet,['rad','rad','°','°']);
  assert.equal(q('1.27').rättSvar[3],1.4*180/Math.PI);assert.equal(q('1.27').tolerans[3],.05);
- assert.deepEqual(q('1.27').spelDelar.map(p=>p.miniräknare),[false,false,false,true]);
+ assert.deepEqual(q('1.27').spelDelar.map(p=>p.miniräknare),[true,true,true,true]);
 });
 test('Avrundning utgår från räknat fullvärde med frågans noggrannhet',()=>{
  for(const [id,answer,tol,unit,precision]of [

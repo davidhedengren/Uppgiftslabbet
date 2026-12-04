@@ -23532,7 +23532,7 @@ window.BANKMATO1 = [
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
-        "miniräknare": false
+        "miniräknare": true
       },
       {
         "etikett": "b",
@@ -47835,7 +47835,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Betrakta</p><p>\\[I=\\int_0^5 1{,}2^x\\,dx.\\]</p><p>a) Vilket påstående kan du avgöra utan räknare?</p><p>A. \\(I&gt;5\\)<br>B. \\(I=5\\)<br>C. \\(0&lt;I&lt;5\\)<br>D. \\(I&lt;0\\)</p><p>b) Beräkna sedan \\(I\\) med tre decimaler.</p>",
+    "t": "<p>Betrakta</p><p>\\[I=\\int_0^5 1{,}2^x\\,dx.\\]</p><p>a) Vilket påstående kan du motivera utan att beräkna integralen?</p><p>A. \\(I&gt;5\\)<br>B. \\(I=5\\)<br>C. \\(0&lt;I&lt;5\\)<br>D. \\(I&lt;0\\)</p><p>b) Beräkna sedan \\(I\\) med tre decimaler.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(1{,}2^x\\gt1\\) när \\(x\\gt0\\)</p><p>Grafen ligger över linjen \\(y=1\\) på hela intervallet.</p></li><li><p class=\"facit-rubrik\">Jämför med rektangeln under \\(y=1\\)</p><div class=\"facit-matte\">\\[I\\gt\\int_0^51\\,dx=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A: \\(I\\gt5\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Numerisk integral med verktyget</p><p>Skriv Integral(1.2^x, 0, 5).</p><div class=\"facit-matte\">\\[I\\approx8{,}163\\]</div><p>Det stämmer med att \\(I\\gt5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8,163</p></div></div>",
     "familj": "Integraler med digitalt verktyg",
     "geogebra": true,
@@ -47874,7 +47874,7 @@ window.BANKMATO1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Betrakta</p><p>\\[I=\\int_0^5 1{,}2^x\\,dx.\\]</p><p>Vilket påstående kan du avgöra utan räknare?</p>",
+        "t": "<p>Betrakta</p><p>\\[I=\\int_0^5 1{,}2^x\\,dx.\\]</p><p>Vilket påstående kan du motivera utan att beräkna integralen?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(1{,}2^x\\gt1\\) när \\(x\\gt0\\)</p><p>Grafen ligger över linjen \\(y=1\\) på hela intervallet.</p></li><li><p class=\"facit-rubrik\">Jämför med rektangeln under \\(y=1\\)</p><div class=\"facit-matte\">\\[I\\gt\\int_0^51\\,dx=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A: \\(I\\gt5\\)</p></div>",
         "ledtrad": "<p>Jämför grafen \\(y=1{,}2^x\\) med den horisontella linjen \\(y=1\\) för \\(0\\le x\\le5\\).</p>",
         "alternativ": [
@@ -47900,7 +47900,7 @@ window.BANKMATO1 = [
         ],
         "traningsniva": 2,
         "arbetsinsats": 1,
-        "miniräknare": false,
+        "miniräknare": true,
         "geogebra": false
       },
       {
@@ -48112,7 +48112,7 @@ window.BANKMATO1 = [
         ],
         "traningsniva": 2,
         "arbetsinsats": 1,
-        "miniräknare": false,
+        "miniräknare": true,
         "geogebra": false
       },
       {
@@ -61487,7 +61487,7 @@ window.BANKMATO1 = [
         "ledtrad": "<p>Beräkna kvoten mellan två följande termer. Om samma kvot återkommer är följden geometrisk; använd den för att skriva nästa term eller den allmänna termen.</p>",
         "niva": "E",
         "poang": "1/0/0",
-        "miniräknare": false
+        "miniräknare": true
       },
       {
         "etikett": "b",

@@ -273,8 +273,8 @@ Senaste användarbeslutet 2026-10-14 ersätter den tidigare spärren för vanlig
 miniräknare: standardavvikelseberäkningar tillåter GeoGebra **och** miniräknare.
 Sätt `geogebra:true` och `miniräknare:true`. GeoGebra behövs för statistikfunktionen,
 men tillståndet att använda den vanliga miniräknaren får inte dras in.
-Separata korts uttryckliga verktygsmetadata går före förälderns, med det
-överordnade kravet att tillåten GeoGebra alltid innebär tillåten miniräknare.
+Ett separat kort kan ha en egen GeoGebra-tagg. Om GeoGebra är tillåtet i en
+del av en matematikuppgift får eleven använda miniräknare i hela uppgiften.
 
 ## Verktygsval i varje granskning
 
@@ -307,9 +307,11 @@ inte något som får lämnas till en separat framtida kontroll.
    användning av potenslagar, exakt symbolisk algebra eller en kvalitativ
    förutsägelse före digital beräkning. Motivera undantaget i granskningsloggen;
    ett stort tal eller ordet ”graf” räcker inte ensamt som beslutsgrund.
-7. Kontrollera särskilt blandade uppgifter. En del som ska lösas utan digitalt
-   verktyg och en annan som kräver det behöver skilda delkort/behörigheter.
-   Hela uppgiftens tillstånd får inte blint användas för alla delar.
+7. I Ma 1–5 gäller samma miniräknartillstånd för hela uppgiften. Om någon
+   deluppgift tillåter miniräknare ska huvuduppgiften och samtliga delkort
+   tillåta den. Bara uppgifter där alla delar kan ges utan miniräknare ska
+   kunna väljas med filtret ”utan miniräknare”. Bedöm GeoGebra för varje del
+   utifrån den metod eleven behöver.
 
 Fysikens tidigare regel gäller fortsatt: miniräknare är alltid tillåten i
 Fysik 1 och 2. GeoGebra bedöms efter behovet av digitala funktioner.

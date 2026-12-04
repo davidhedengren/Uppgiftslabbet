@@ -15,8 +15,8 @@ test('Energin och sannolikheterna lagras före avrundning',()=>{
  const e=integral(t=>2.5+1.2*Math.sin(Math.PI*t/6)+.08*t*t,0,8);assert.ok(Math.abs(e-q('3.245').rättSvar)<1e-10);assert.equal(q('3.245').svarEnhet,'kWh');
  assert.equal(q('3.132').rättSvar[0],1-Math.exp(-1.25));assert.equal(q('3.132').rättSvar[1],Math.exp(-1.5));assert.deepEqual(q('3.132').svarFormat,['sannolikhet','sannolikhet']);assert.deepEqual(q('3.132').tolerans,[null,null]);
 });
-test('B-kortet för symmetrilinjen spärrar räknare oberoende av huvuduppgiften',()=>{
- const q=bank('ma2').find(q=>q.id==='2.88');assert.equal(q.spelDelar[1].miniräknare,false);assert.equal(q.spelDelar[1].geogebra,false);assert.equal(q.rättSvar[1],2);assert.match(q.spelDelar[1].t,/2\(x-2\)\^2-5/);
+test('Del b om symmetrilinjen tillåter uppgiftens miniräknare',()=>{
+ const q=bank('ma2').find(q=>q.id==='2.88');assert.equal(q.spelDelar[1].miniräknare,true);assert.equal(q.spelDelar[1].geogebra,false);assert.equal(q.rättSvar[1],2);assert.match(q.spelDelar[1].t,/2\(x-2\)\^2-5/);
 });
 test('Fem analoga energifrågor har rätt enhet och fullprecisionsmål',()=>{
  for(const [id,power,hours]of [['3.69',600,12],['3.84',600,12],['3.125',600,6],['3.137',1200,6]]){assert.ok(Math.abs(integral(t=>power*Math.sin(Math.PI*t/hours),0,hours)/1000-q(id).rättSvar)<1e-10);assert.equal(q(id).svarEnhet,'kWh');}

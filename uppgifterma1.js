@@ -26953,7 +26953,7 @@ window.BANKMA1 = [
         "ledtrad": "<p>Samla a-termer och b-termer var för sig.</p>",
         "niva": "E",
         "poang": "1/0/0",
-        "miniräknare": false
+        "miniräknare": true
       },
       {
         "etikett": "b",
@@ -26962,7 +26962,7 @@ window.BANKMA1 = [
         "ledtrad": "<p>Minustecknet hör till koefficienten för varje term.</p>",
         "niva": "E",
         "poang": "1/0/0",
-        "miniräknare": false
+        "miniräknare": true
       },
       {
         "etikett": "c",
@@ -47314,7 +47314,7 @@ window.BANKMA1 = [
         "ledtrad": "<p>I a sätter du \\(n=8\\). I b är \\(n=0\\), vilket visar vilken kostnad som finns även utan extra användningar.</p>",
         "traningsniva": 2,
         "arbetsinsats": 2,
-        "miniräknare": false
+        "miniräknare": true
       }
     ],
     "omrTidigare": "funktionsvarden",
@@ -51611,7 +51611,7 @@ window.BANKMA1 = [
         "ledtrad": "<p>Använd \\(V=s^3\\). I b söker du den positiva kantlängden vars kub är 343. I c jämför du \\((2s)^3\\) med \\(s^3\\).</p>",
         "traningsniva": 2,
         "arbetsinsats": 2,
-        "miniräknare": false
+        "miniräknare": true
       },
       {
         "etikett": "b",
@@ -51632,7 +51632,7 @@ window.BANKMA1 = [
         "ledtrad": "<p>Använd \\(V=s^3\\). I b söker du den positiva kantlängden vars kub är 343. I c jämför du \\((2s)^3\\) med \\(s^3\\).</p>",
         "traningsniva": 2,
         "arbetsinsats": 2,
-        "miniräknare": false
+        "miniräknare": true
       }
     ]
   },
@@ -81111,7 +81111,7 @@ window.BANKMA1 = [
         "ledtrad": "<p>Tolka \\(\\tan v=8/15\\) som ett förhållande mellan två kateter. Välj först ett par katetlängder som har just det förhållandet.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2,
-        "miniräknare": false
+        "miniräknare": true
       },
       {
         "etikett": "b",
@@ -86132,7 +86132,7 @@ window.BANKMA1 = [
         "ledtrad": "<p>Vektorns absolutbelopp är dess längd. På formelbladet finns \\(|\\vec u|=\\sqrt{a_x^2+a_y^2}\\) när \\(\\vec u=(a_x,a_y)\\).</p>",
         "niva": "C",
         "poang": "0/1/0",
-        "miniräknare": false
+        "miniräknare": true
       }],
     "ledtrad": "<p>Beräkna \\(\\sqrt{x^2+y^2}\\) för varje vektor. Var noga med att även negativa komponenter kvadreras.</p>",
     "traningsniva": 2,
@@ -87314,7 +87314,7 @@ window.BANKMA1 = [
         "ledtrad": "<p>Förhållandet 5:12 anger formen men inte storleken. Börja med triangeln vars kateter är 5 och 12.</p>",
         "traningsniva": 4,
         "arbetsinsats": 2,
-        "miniräknare": false
+        "miniräknare": true
       }
     ],
     "familjTidigare": [
@@ -114192,7 +114192,7 @@ window.BANKMA1 = [
         "ledtrad": "<p>Skriv ekvationen korrekt i verktyget och använd en lösnings- eller grafmetod. Kontrollera den digitala lösningen genom att sätta in värdet i den ursprungliga ekvationen eller jämföra grafernas y-värden.</p>",
         "niva": "C",
         "poang": "0/1/0",
-        "miniräknare": false,
+        "miniräknare": true,
         "geogebra": false
       }
     ],
@@ -121960,7 +121960,7 @@ window.BANKMA1 = [
         "ledtrad": "<p>Översätt situationen till de matematiska storheter som ska jämföras. Håll isär absoluta tal, andelar och procentuella förändringar innan du drar slutsatsen.</p>",
         "niva": "E",
         "poang": "1/0/0",
-        "miniräknare": false
+        "miniräknare": true
       }
     ],
     "ledtrad": "<p>Multiplicera maxvärdet med den tillåtna andelen i varje del.</p>",
@@ -123510,7 +123510,7 @@ window.BANKMA1 = [
         "ledtrad": "<p>Medelvärde beskriver centrum. Variationsbredd beskriver hur långt det är mellan största och minsta observationen.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2,
-        "miniräknare": false
+        "miniräknare": true
       },
       {
         "etikett": "c",
@@ -123521,7 +123521,7 @@ window.BANKMA1 = [
         "ledtrad": "<p>Medelvärde beskriver centrum. Variationsbredd beskriver hur långt det är mellan största och minsta observationen.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2,
-        "miniräknare": false
+        "miniräknare": true
       }
     ],
     "familjTidigare": [
@@ -188902,7 +188902,7 @@ window.BANKMA1 = [
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
-        "miniräknare": false
+        "miniräknare": true
       },
       {
         "etikett": "b",
@@ -190467,7 +190467,7 @@ window.BANKMA1 = [
         "poang": "0/1/0",
         "traningsniva": 3,
         "svarEnhet": "cm",
-        "miniräknare": false
+        "miniräknare": true
       },
       {
         "etikett": "b",
@@ -190477,7 +190477,7 @@ window.BANKMA1 = [
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3,
-        "miniräknare": false
+        "miniräknare": true
       },
       {
         "etikett": "c",
