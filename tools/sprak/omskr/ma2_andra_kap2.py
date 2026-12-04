@@ -466,3 +466,41 @@ R.update({
          r'<p>För funktionerna \(f\) och \(g\) gäller att \(f(x)=x+3\) och \(g(x)=2x\).</p>'),
     ]},
 })
+
+# andragradsekvationer_tillampningar
+R.update({
+    '2.286': {'ers': [(r'En rektangel har area 180 cm²', r'En rektangel har arean 180 cm²')]},
+    '2.488': {'ers': [(r'En rektangel har area 48 cm\(^2\).', r'En rektangel har arean 48 cm².')]},
+    '2.569': {'ers': [(r'<p>Vilket uttryck beskriver arean?</p>', r'<p>Teckna ett uttryck för rektangelns area.</p>')]},
+    '2.706': {'ers': [
+        (r'Ramens bredd är x cm.</p>', r'Ramens bredd är \(x\) cm.</p>'),
+        (r'<strong>a)</strong> Hur bred ska ramen vara? Ställ upp en ekvation och kontrollera att ditt svar ger rätt area.',
+         r'<strong>a)</strong> Ställ upp en ekvation och bestäm ramens bredd.'),
+        (r'Förklara varför den större lösningen inte fungerar för ramen, trots att den stämmer i ekvationen.',
+         r'Förklara varför den större lösningen inte kan vara ramens bredd.'),
+        (r'<p>Bestäm den geometriskt möjliga bredden på ramen.</p>', r'<p>Bestäm ramens bredd.</p>'),
+    ]},
+    '2.709': {'ers': [
+        (r'<strong>a)</strong> Bestäm seglets tre sidlängder. Ange dem från kortast till längst. Visa hur du använder arean, omkretsen och Pythagoras sats.',
+         r'<strong>a)</strong> Bestäm seglets tre sidlängder.'),
+        (r'<p>Bestäm det rätvinkliga seglets tre sidlängder från arean och omkretsen. Ange dem i stigande ordning i meter.</p><p>Visa hur du använder arean, omkretsen och Pythagoras sats.</p>',
+         r'<p>Bestäm seglets tre sidlängder.</p>'),
+        (r'<p>Tillverkaren vill öka alla längder med samma skalfaktor så att arean blir 45 m². Hur mycket kantband behövs då?</p>',
+         r'<p>Seglet ska förstoras så att arean blir 45 m². Alla sidlängder ska multipliceras med samma tal. Hur mycket band behövs runt det större seglet?</p>'),
+    ], 'd': {'a': {'kg': 'Ange sidlängderna i meter, från kortast till längst.'}}},
+    '2.717': {'ers': [
+        (r'<strong>a)</strong> Bestäm kvadratens sida och cirkelns radie. Ange först sidan och sedan radien med två decimaler i cm.',
+         r'<strong>a)</strong> Bestäm kvadratens sida och cirkelns radie.'),
+        (r'<p>Bestäm kvadratens sida och cirkelns radie. Ange först sidan och sedan radien med två decimaler i cm.</p>',
+         r'<p>Bestäm kvadratens sida och cirkelns radie.</p>'),
+        (r'Gustav delar i stället tråden i två lika långa delar och säger att formerna då får lika stor area. Vilken form får störst area? Med hur många procent är den större än den mindre? Förklara.',
+         r'Gustav delar i stället tråden i två lika långa delar. Han säger att formerna då får lika stor area. Undersök om Gustav har rätt och bestäm med hur många procent den större arean är större än den mindre.'),
+    ], 'd': {'a': {'kg': 'Ange först sidan och sedan radien i cm, med två decimaler.'}}},
+    '6.19': {'ers': [(r'Hur bred är gången?</p>', r'Bestäm gångens bredd.</p>')]},
+    '2.1073': {'ers': [(r'Hur lång är sidan?</p>', r'Bestäm mattans sidlängd.</p>')]},
+    '2.1075': {'ers': [(r'<p>Ett tal i kvadrat är 81. Vilka tal kan det vara?</p>', r'<p>Kvadraten av ett tal är 81. Bestäm vilka värden talet kan ha.</p>')]},
+    '2.1076': {'ers': [(r'är 40. Vilket kan talet vara?</p>', r'är 40. Bestäm vilka värden talet kan ha.</p>')]},
+    '2.1077': {'ers': [(r'Hur stor är radien?</p>', r'Bestäm radien.</p>')]},
+    '2.1081': {'ers': [(r'får man 10. Vilket kan talet vara?</p>', r'får man 10. Bestäm vilka värden talet kan ha.</p>')]},
+    '2.1084': {'ers': [(r'Hur lång är sidan?</p>', r'Bestäm dukens sidlängd.</p>')]},
+})
