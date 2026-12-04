@@ -2048,3 +2048,304 @@ R.update({
         ],
     },
 })
+
+# korrelation_koefficient
+R.update({
+    '4.127': {
+        'ers': [
+            ('<p>Vilket värde är rimligast för korrelationskoefficienten: −0,94, −0,34 eller 0,91?</p>',
+             '<p>Avgör vilket av värdena −0,94, −0,34 och 0,91 som är rimligast för korrelationskoefficienten.</p>'),
+        ],
+    },
+    '4.133': {
+        'ers': [
+            ('<p>Vilket värde är rimligast för korrelationskoefficienten: 0,05, 0,55 eller 0,96?</p>',
+             '<p>Avgör vilket av värdena 0,05, 0,55 och 0,96 som är rimligast för korrelationskoefficienten.</p>'),
+        ],
+    },
+    '4.185': {
+        'ers': [
+            ('<p>Vilket värde är rimligast för korrelationskoefficienten: 0,18, 0,58 eller −0,86?</p>',
+             '<p>Avgör vilket av värdena 0,18, 0,58 och −0,86 som är rimligast för korrelationskoefficienten.</p>'),
+        ],
+    },
+    '4.186': {
+        'ers': [
+            ('<p>Vilket värde är rimligast för korrelationskoefficienten: −0,54, 0,09 eller 0,88?</p>',
+             '<p>Avgör vilket av värdena −0,54, 0,09 och 0,88 som är rimligast för korrelationskoefficienten.</p>'),
+        ],
+    },
+    '4.128': {
+        'ers': [
+            ('<p>Jämför sambanden. Vad är lika och vad är olika?</p>',
+             '<p>Jämför sambanden och beskriv vad som är lika och vad som är olika.</p>'),
+        ],
+    },
+    '4.129': {
+        'ers': [
+            ('en avvikande punkt P.</p>',
+             'en avvikande punkt \\(P\\).</p>'),
+            ('förändras mycket om P tas bort',
+             'förändras mycket om \\(P\\) tas bort'),
+        ],
+    },
+    '4.131': {
+        'ers': [
+            ('<p>a) Vilket diagram visar starkast linjärt samband?</p>',
+             '<p>a) Avgör vilket diagram som visar starkast linjärt samband.</p>'),
+            ('Är sambandet i diagram A positivt eller negativt?</p>',
+             'Avgör om sambandet i diagram A är positivt eller negativt.</p>'),
+            ('<p>Vilket diagram, A eller B, visar starkast linjärt samband?</p>',
+             '<p>Avgör vilket diagram, A eller B, som visar starkast linjärt samband.</p>'),
+        ],
+    },
+    '4.132': {
+        'ers': [
+            ('<p>Vilken beskrivning är bäst?</p>',
+             '<p>Beskriv vad värdet säger om sambandet.</p>'),
+        ],
+    },
+    '4.161': {
+        'ers': [
+            ('<p>Vilket av talen \\(0{,}28\\), \\(0{,}91\\) och \\(-0{,}77\\) visar det starkaste positiva linjära sambandet?</p>',
+             '<p>Avgör vilket av talen \\(0{,}28\\), \\(0{,}91\\) och \\(-0{,}77\\) som visar det starkaste positiva linjära sambandet.</p>'),
+        ],
+    },
+    '4.167': {
+        'ers': [
+            ('<p>Vilket av talen \\(-0{,}12\\), \\(-0{,}85\\) och \\(0{,}63\\) visar det starkaste negativa linjära sambandet?</p>',
+             '<p>Avgör vilket av talen \\(-0{,}12\\), \\(-0{,}85\\) och \\(0{,}63\\) som visar det starkaste negativa linjära sambandet.</p>'),
+        ],
+    },
+    '4.169': {
+        'ers': [
+            ('en avvikande punkt P.</p>',
+             'en avvikande punkt \\(P\\).</p>'),
+            ('linjen kan P nästan inte',
+             'linjen kan \\(P\\) nästan inte'),
+        ],
+    },
+    '4.170': {
+        'ers': [
+            ('<p>Vilket värde ligger närmast korrelationskoefficienten?</p>',
+             '<p>Avgör vilket av värdena nedan som ligger närmast korrelationskoefficienten.</p>'),
+        ],
+        'extra': {'visaAlternativ': True},
+    },
+    '4.179': {
+        'ers': [
+            ('<p>a) Vilket material bör ha korrelationskoefficienten som ligger närmast 1?</p>',
+             '<p>a) Avgör vilket material som bör ha en korrelationskoefficient närmast 1.</p>'),
+        ],
+    },
+    '4.180': {
+        'ers': [
+            ('<p>Kan man därför säga att ökad glassförsäljning orsakar fler räddningsinsatser? Förklara och',
+             '<p>Avgör om man därför kan säga att ökad glassförsäljning orsakar fler räddningsinsatser. Förklara och'),
+        ],
+    },
+    '4.199': {
+        'ers': [
+            (' Vilket värde på korrelationskoefficienten \\(r\\) är mest rimligt?</p>',
+             ' Ange ett rimligt värde på korrelationskoefficienten \\(r\\).</p>'),
+        ],
+    },
+    '4.219': {
+        'ers': [
+            ('<p>Vilket värde är rimligast för korrelationskoefficienten?</p>',
+             '<p>Uppskatta korrelationskoefficienten.</p>'),
+        ],
+    },
+    '4.238': {
+        'ers': [
+            ('<p>Vilket värde är rimligast för korrelationskoefficienten?</p>',
+             '<p>Uppskatta korrelationskoefficienten.</p>'),
+        ],
+    },
+    '4.220': {
+        'ers': [
+            (' Vilken beskrivning passar bäst?</p>',
+             ' Beskriv vad värdet säger om sambandet.</p>'),
+        ],
+    },
+    '4.221': {
+        'ers': [
+            ('<p>Vilket påstående är korrekt?</p>',
+             '<p>Jämför de två sambanden.</p>'),
+        ],
+    },
+    '4.227': {
+        'ers': [
+            (' Är det linjära sambandet positivt eller negativt?</p>',
+             ' Avgör om det linjära sambandet är positivt eller negativt.</p>'),
+        ],
+    },
+    '4.228': {
+        'ers': [
+            ('<p>Vilket samband är starkast: \\(r=0{,}42\\) eller \\(r=-0{,}81\\)?</p>',
+             '<p>Avgör vilket samband som är starkast, \\(r=0{,}42\\) eller \\(r=-0{,}81\\).</p>'),
+        ],
+    },
+    '4.300': {
+        'ers': [
+            ('<p>Tabellen visar ',
+             '<p>I tabellen visas '),
+            ('Bestäm korrelationskoefficienten med två decimaler och tolka',
+             'Bestäm korrelationskoefficienten och tolka'),
+            ('Ändras korrelationskoefficienten om priserna anges i kronor i stället för i tusentals kronor? Motivera ditt svar.',
+             'Avgör om korrelationskoefficienten ändras om priserna anges i kronor i stället för i tusentals kronor. Motivera ditt svar.'),
+        ],
+        'd': {'a': {'kg': 'Avrunda till två decimaler.'}},
+    },
+    '4.376': {
+        'ers': [
+            (' Tabellen visar ',
+             ' I tabellen visas '),
+            ('<p>Varför blir sambandet negativt när klasserna slås ihop?</p>',
+             '<p>Förklara varför sambandet blir negativt när klasserna slås ihop.</p>'),
+        ],
+    },
+    '4.377': {
+        'ers': [
+            ('” Vilken bedömning stämmer?</p>',
+             '” Avgör vilken bedömning som stämmer.</p>'),
+        ],
+    },
+    '4.378': {
+        'ers': [
+            ('armspann, alltså avståndet',
+             'armspann, det vill säga avståndet'),
+            ('Vilken elev gäller det? Motivera med ett punktdiagram.',
+             'Avgör vilken elev det gäller. Motivera med ett punktdiagram.'),
+            ('Vilken elev gäller det?</p>',
+             'Avgör vilken elev det gäller.</p>'),
+            ('<p>Hur bör man hantera elev 7:s mätvärde?</p>',
+             '<p>Diskutera hur man bör hantera elev 7:s mätvärde.</p>'),
+        ],
+    },
+    '4.379': {
+        'ers': [
+            (' Tabellen visar ',
+             ' I tabellen visas '),
+            ('svagare i b). Kan man dra slutsatsen att temperaturen inte påverkar elförbrukningen?</p>',
+             'svagare i b). Avgör också om man kan dra slutsatsen att temperaturen inte påverkar elförbrukningen.</p>'),
+            ('<p>Varför är sambandet så mycket svagare för maj–september?</p>',
+             '<p>Förklara varför sambandet är så mycket svagare för maj–september.</p>'),
+        ],
+    },
+    '4.380': {
+        'ers': [
+            ('en linjär modell är lämplig. Motivera.</p>',
+             'en linjär modell är lämplig. Motivera ditt svar.</p>'),
+            ('<p>I vilket försök är en linjär modell lämplig?</p>',
+             '<p>Avgör i vilket försök en linjär modell är lämplig.</p>'),
+        ],
+    },
+    '4.381': {
+        'ers': [
+            ('<p>Vilka värden kan höjden för vecka 6 ha haft? Ange det minsta och det största möjliga värdet.</p>',
+             '<p>Bestäm det minsta och det största möjliga värdet för höjden vecka 6.</p>'),
+        ],
+    },
+    '4.382': {
+        'ers': [
+            ('<p>Tabellen visar ',
+             '<p>I tabellen visas '),
+            ('” Har politikern stöd i siffrorna?</p>',
+             '” Avgör om politikern har stöd i siffrorna.</p>'),
+        ],
+    },
+    '4.383': {
+        'ers': [
+            (', alltså B − A.</p>',
+             ', det vill säga B − A.</p>'),
+            ('” Har Linus rätt?</p>',
+             '” Avgör om Linus har rätt.</p>'),
+        ],
+        'kg': 'Avrunda a till två decimaler och b till en decimal.',
+    },
+    '4.2052': {
+        'ers': [
+            ('<p>Vilket värde på korrelationskoefficienten \\(r\\) passar bäst till punktdiagrammet?</p>',
+             '<p>Avgör vilket värde på korrelationskoefficienten \\(r\\) som passar bäst till punktdiagrammet.</p>'),
+        ],
+    },
+    '4.2053': {
+        'ers': [
+            (' Vilken slutsats är rimligast?</p>',
+             ' Avgör vilken slutsats som är rimligast.</p>'),
+        ],
+    },
+    '4.2054': {
+        'ers': [
+            ('<p>Vilket värde på korrelationskoefficienten beskriver ett svagt positivt samband?</p>',
+             '<p>Avgör vilket värde på korrelationskoefficienten som beskriver ett svagt positivt samband.</p>'),
+        ],
+    },
+    '4.2055': {
+        'ers': [
+            (' Vilket påstående är korrekt?</p>',
+             ' Avgör vilket påstående som är korrekt.</p>'),
+        ],
+    },
+    '4.2106': {
+        'ers': [
+            (' Vilket värde på korrelationskoefficienten är rimligast?</p>',
+             ' Avgör vilket värde på korrelationskoefficienten som är rimligast.</p>'),
+        ],
+    },
+    '4.2128': {
+        'ers': [
+            (' Vilket värde på korrelationskoefficienten är rimligast?</p>',
+             ' Avgör vilket värde på korrelationskoefficienten som är rimligast.</p>'),
+        ],
+    },
+    '4.2108': {
+        'ers': [
+            (' Vad händer med \\(r\\)?</p>',
+             ' Avgör vad som händer med \\(r\\).</p>'),
+        ],
+    },
+    '4.2109': {
+        'ers': [
+            ('<p>För vilket av följande par kan man vänta sig en negativ korrelation?</p>',
+             '<p>Avgör för vilket av följande par man kan vänta sig en negativ korrelation.</p>'),
+        ],
+    },
+    '4.2110': {
+        'ers': [
+            (' Punkten P avviker från de andra. Hur ändras korrelationskoefficienten om P tas bort?</p>',
+             ' Punkten \\(P\\) avviker från de andra. Avgör hur korrelationskoefficienten ändras om \\(P\\) tas bort.</p>'),
+        ],
+    },
+    '4.2111': {
+        'ers': [
+            ('<p>Vilket par av korrelationskoefficienter passar bäst till diagram A och B?</p>',
+             '<p>Avgör vilket par av korrelationskoefficienter som passar bäst till diagram A och B.</p>'),
+        ],
+    },
+    '4.2129': {
+        'ers': [
+            ('<p>Tabellen visar ',
+             '<p>I tabellen visas '),
+        ],
+    },
+    '4.2130': {
+        'ers': [
+            (' Vilken förklaring är rimligast?</p>',
+             ' Avgör vilken förklaring som är rimligast.</p>'),
+        ],
+    },
+    '4.2131': {
+        'ers': [
+            (' Vad kan man säga om det?</p>',
+             ' Avgör vad man kan säga om det.</p>'),
+        ],
+    },
+    '4.2132': {
+        'ers': [
+            (' Vad blir den nya korrelationskoefficienten?</p>',
+             ' Bestäm den nya korrelationskoefficienten.</p>'),
+        ],
+    },
+})
