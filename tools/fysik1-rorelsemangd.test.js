@@ -93,11 +93,15 @@ const cases=[
  ["5.606",40 * 0.1 - 20 * 0.2],
  ["5.607",30 * 0.2 / 2],
  ["5.641",[900*0.002/2+900*0.004+900*0.002/2, -18+(900*0.002/2+900*0.004+900*0.002/2)/0.170, 2+(0.170*18-900*0.002/2)/900*1000]],
+ // varierade kort 2026-12-04 (tools/bygg-fy1-arbete-rorelsemangd-2026-12-04.py)
+ ["5.800",9000*20],["5.801",9.0/.43],["5.802",.0080*900],["5.803",3600/8.0],["5.804",12/3.0],["5.805",25*.40],["5.807",.058*40],
+ ["5.808",75*15/.15],["5.809",.046*70/.00050],["5.810",.60*(8.0+10)],["5.811",400000*(25-15)/50],["5.812",1.5+4.0*.50/2.0],
+ ["5.813",1200*5.0/300],["5.814",70*(Math.sqrt(2*g*1.25)/.25+g)],["5.815",.060*(Math.sqrt(2*g*1.0)/.10+g)],["5.816",12*2500],["5.817",500*.0020*8.0],
 ];
 
 test('Rörelsemängd: alla numeriska uppgifter räknas från givna värden',()=>{
  const tasks=c.window.BANK.filter(t=>t.kap===5&&t.omr==='rorelsemangd'&&(typeof t.rättSvar==='number'||Array.isArray(t.rättSvar)));
- assert.equal(tasks.length,86);assert.deepEqual(new Set(cases.map(x=>x[0])),new Set(tasks.map(x=>x.id)));
+ assert.equal(tasks.length,103);assert.deepEqual(new Set(cases.map(x=>x[0])),new Set(tasks.map(x=>x.id)));
  for(const[id,values]of cases){const t=q(id),want=Array.isArray(values)?values:[values],got=Array.isArray(t.rättSvar)?t.rättSvar:[t.rättSvar];assert.equal(want.length,got.length,id);
  want.forEach((v,i)=>{
   // Kontrollera både fysikens fullvärde och rätt avrundningscentrum vid exakt halvsteg.
@@ -117,7 +121,7 @@ test('De skrivna numeriska slutsvaren stämmer med beräkningarna',()=>{
  if(m&&m[2]){const digits={'⁻':'-','⁰':'0','¹':'1','²':'2','³':'3','⁴':'4','⁵':'5','⁶':'6','⁷':'7','⁸':'8','⁹':'9'};shown*=10**Number([...m[2]].map(c=>digits[c]).join(''));}
  const tol=Array.isArray(t.tolerans)?t.tolerans[i]:t.tolerans;
  if(!(Math.abs(shown-v)<=tol+1e-10*Math.max(1,Math.abs(v))))failures.push(`${id} del ${i}: skrivet ${shown}, beräknat ${v} ± ${tol}`);checked++;
- });}assert.equal(checked,125);assert.deepEqual(failures,[]);
+ });}assert.equal(checked,142);assert.deepEqual(failures,[]);
 });
 test('Kortens förutsättningar, riktningar och ändrade frågetyper hänger ihop',()=>{
  assert.equal(q('5.365').spelDelning,'deluppgifter');assert.equal(q('5.365').spelDelar.length,2);

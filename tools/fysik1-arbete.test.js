@@ -88,11 +88,15 @@ const cases=[
  ["5.535",[((0.5*32)*(0.38**2)),((0.5*150)*((0.3**2)-(0.1**2))),((2*13.4)/(0.0237**2))]],
  ["5.619",(-6*3)],
  ["5.621",0],
- ["5.622",(20*(5-2))]
+ ["5.622",(20*(5-2))],
+ // varierade kort 2026-12-04 (tools/bygg-fy1-arbete-rorelsemangd-2026-12-04.py)
+ ["5.780",40*25],["5.781",15*g*1.8],["5.782",3600/120],["5.784",2000/250],["5.785",2.4*g*6.5],["5.786",450*g*20],["5.787",60*50*cos(30)],
+ ["5.788",.30*40*g*6.0],["5.789",800*.050**2/2],["5.790",65*g*120],["5.791",40*.50/2],["5.792",1.2e6/(70*g)],["5.793",30*g*2.2],
+ ["5.794",25*g*(sin(20)+.25*cos(20))*4.0],["5.795",1200*20**2/2],["5.796",500*(.10**2-.040**2)/2],["5.797",1200*g*18/300000*100]
 ];
 function check(id,expected){const t=q(id),want=Array.isArray(expected)?expected:[expected],got=Array.isArray(t.rättSvar)?t.rättSvar:[t.rättSvar];assert.equal(want.length,got.length,id);want.forEach((v,i)=>{const tol=Array.isArray(t.tolerans)?t.tolerans[i]:t.tolerans;assert.ok(Math.abs(v-got[i])<=tol+Number.EPSILON*32*Math.max(Math.abs(v),Math.abs(got[i])),`${id} del ${i}: ${v} jämfört med ${got[i]} ± ${tol}`);});}
 test('Arbete: samtliga 84 numeriska uppgifter räknas självständigt',()=>{
- const tasks=c.window.BANK.filter(t=>t.kap===5&&t.omr==='arbete'&&(typeof t.rättSvar==='number'||Array.isArray(t.rättSvar)));assert.equal(tasks.length,84);assert.deepEqual(new Set(cases.map(x=>x[0])),new Set(tasks.map(x=>x.id)));for(const[id,v]of cases)check(id,v);
+ const tasks=c.window.BANK.filter(t=>t.kap===5&&t.omr==='arbete'&&(typeof t.rättSvar==='number'||Array.isArray(t.rättSvar)));assert.equal(tasks.length,101);assert.deepEqual(new Set(cases.map(x=>x[0])),new Set(tasks.map(x=>x.id)));for(const[id,v]of cases)check(id,v);
 });
 test('Enskilda energikort har rätt egna givens och frågar efter ett entydigt svar',()=>{
  assert.doesNotMatch(q('5.4').spelDelar[2].t,/vågrätt|Samma anordning/);
@@ -115,5 +119,5 @@ test('Alla 151 numeriska slutsvar i lösningsförslagen stämmer med beräkninga
    assert.ok(Math.abs(shown-v)<=tol+Number.EPSILON*32*Math.max(Math.abs(v),Math.abs(shown)),`${cardId}: facit visar ${shown}, fysisk beräkning ${v} ± ${tol}`);checked++;
   });
  }
- assert.equal(checked,151);
+ assert.equal(checked,168);
 });
