@@ -1,0 +1,23 @@
+# Fysik 1, andra språkgenomläsningen (från 2026-12-04)
+
+Användaren 2026-12-04: ”börja med fysik 1”, efter korpusjämförelsen med lärarens filer och frisläppta NP. Målet är
+att texterna flyter naturligt och inte känns maskinskrivna (stilguiden i
+[SPRAKOMSKRIVNING_INSTRUKTION.md](SPRAKOMSKRIVNING_INSTRUKTION.md), avsnittet ”Korpusjämförelse … (2026-12-04)”).
+
+## Arbetssätt
+
+- Ett område (`omr`) i taget, elläran (kapitel 8) först. Varje uppgift och delkort läses för hand med
+  `tools/sprak/dump.py fy1 <område>`.
+- Bara det som låter maskinskrivet ändras: samma mallmening i många uppgifter, meningar som börjar med ett tal,
+  parentesbeteckningar i stället för ord, stela formuleringar, onödiga förbehåll och ”Hur stor …?” i varje uppgift.
+  Uppgifter som redan låter naturliga lämnas.
+- Ändringarna står per uppgift i `tools/sprak/omskr/fy1_andra_kap<n>.py` (nyckeln `ers`: exakta delsträngsbyten i
+  `t`, `spelIntro` och delkortens text) och förs in med `tools/sprak/apply.py`. Facit, svar, nivåer och ID:n ändras
+  inte. Facit kontrolleras när ett sammanhang byts (facit i elläran är allmänt skrivna).
+- Skydd: `tools/sprak-2026-11-17.test.js`.
+
+## Läge
+
+| Datum | Område | Ändrade | Anmärkning |
+|---|---|---:|---|
+| 2026-12-04 | strom | 9 av 48 | Mallen ”Genom en ledning går den konstanta strömmen …” fick egna sammanhang (dammsugarrobot, cykellampa, mobilladdare, leksaksbil; 8.83, 8.110, 8.197, 8.199), ”Beräkna …” i stället för ännu en ”Hur stor …?” (8.26, 8.466), ”Förklara med ord” bort (8.86), meningar som började med ett tal eller en parentes (8.464 c, 8.471). |
