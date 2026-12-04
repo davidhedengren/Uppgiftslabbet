@@ -3984,3 +3984,11 @@ Modellering kräver att eleven själv formulerar, väljer, tolkar eller värdera
 ### Kunskapsgymmet · förmågor i lärarens statistik (2026-12-02)
 
 Träningspassets sammanställning och elevsidan i lärarvyn visar andel rätt per förmåga i matematik, för gruppen och per elev. Kommunikation räknas inte; fysik och AI visas inte. Kräver att `sql/2026-12-02-formagor-statistik.sql` körs i Supabase. [Logg](KG_FORMAGOR_STATISTIK_2026-12-02.md).
+
+### Fysik 2 · kraft på ledare i magnetfält (2026-12-04)
+
+De 44 befintliga uppgifterna under ”Magnetism” handlar om kraft på strömförande ledare. Området visas nu som ”Kraft på ledare i magnetfält” och behåller nyckeln `magnetism`. Uppgifterna 3.568–3.581 kompletterar området med bland annat sneda ledare, jordfältets lutning, en böjd ledare och mätningar med kraftgivare. Uppgifterna 3.582–3.584 behandlar magnetfältens riktning och vektorsumma och finns under ”Magnetfält kring strömledare”.
+
+Vid en böjd ledare i ett homogent fält adderas krafterna längs ledaren. I 3.573 ligger ledaren i ett plan vinkelrätt mot fältet, och avståndet mellan ändpunkterna kan läsas av med figurens skalstreck. I 3.576 är skillnaden mellan dynamometerns avläsningar vid strömvändning dubbla den magnetiska kraften. I 3.571 medföljer fältbredd, flödestäthet och figur till båda träningskorten.
+
+[Uppgifter och facit för utskrift](fy2-kraft-pa-ledare/Kraft-pa-ledare.pdf) · [Regressionstest](../tools/fy2-kraft-pa-ledare-2026-12-04.test.js)
