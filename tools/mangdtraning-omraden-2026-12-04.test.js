@@ -648,3 +648,30 @@ test('Ma4 andragradsekv_komplexa: 4.678–4.685 löser rätt ekvationer med komp
   assert.equal(q2('4.684').alternativ.find((a) => a.ratt).txt, 'A och C');
   assert.equal(rotter(2, q2('4.685').rättSvar)[1], 5);
 });
+
+test('Ma4 integraler_areor: 3.546–3.553 räknas om med numerisk integration', () => {
+  for (let n = 546; n <= 553; n++) {
+    const q = q2(`3.${n}`);
+    assert.equal(q.omr, 'integraler_areor', q.id);
+    assert.equal(q.tillagd, 'mängdträning 2026-12-04');
+    assert.ok([1, 2].includes(q.traningsniva), q.id);
+  }
+  const integ = (f, a, b, n = 20000) => {
+    const h = (b - a) / n;
+    let s = 0;
+    for (let i = 0; i < n; i++) s += f(a + (i + 0.5) * h);
+    return s * h;
+  };
+  assert.match(q2('3.546').alternativ.find((a) => a.ratt).txt, /int_1\^4 f\(x\)/);
+  near(q2('3.547').rättSvar, integ((x) => x * x + 1, 0, 3), 1e-6, '3.547');
+  near(q2('3.548').rättSvar, -integ((x) => (4 / 3) * (x - 1) * (x - 4), 1, 4), 1e-6, '3.548');
+  const [i549, a549] = q2('3.549').rättSvar;
+  near(i549, integ((x) => 6 - 2 * x, 0, 5), 1e-6, '3.549 integral');
+  near(a549, integ((x) => Math.abs(6 - 2 * x), 0, 5), 1e-4, '3.549 area');
+  near(q2('3.550').rättSvar, integ((x) => 0.5 * (6 * x - x * x), 0, 6), 1e-6, '3.550');
+  near(integ((x) => 3 * x * x, 0, q2('3.551').rättSvar), 125, 1e-5, '3.551');
+  assert.equal(q2('3.552').rättSvar, '2*ln(5)');
+  near(2 * Math.log(5), integ((x) => 2 / x, 1, 5), 1e-6, '3.552');
+  assert.equal(q2('3.553').rättSvar, 'pi+2');
+  near(Math.PI + 2, integ((x) => Math.sin(x) + 1, 0, Math.PI), 1e-6, '3.553');
+});

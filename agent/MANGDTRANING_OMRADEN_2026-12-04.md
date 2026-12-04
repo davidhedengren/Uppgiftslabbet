@@ -397,3 +397,20 @@ Området hade nästan bara ”Lös ekvationen \(z^2+pz+q=0\)”. De nya korten t
 | 4.685 | \(z^2+2z+q=0\) med imaginärdelarna \(\pm5\): bestäm \(q\) | ekvationer | 2 | 26 |
 
 Inga svar krockar med områdets äldre svar. Ingen uppgift kräver räknare. Kontroll: KaTeX gav 0 fel, tre långa facitrader bröts för mobil och bankvalidatorn har inga anmärkningar på de nya id:na.
+
+## Ma 4, Integraler och areor (`integraler_areor`, 13 → 21 kort på nivå 1–2)
+
+Området hade mest ”Bestäm arean mellan kurvan och x-axeln” utan figur och parameterproblem på nivå 3. De nya korten tränar att välja integral till ett skuggat område, skillnaden mellan integralens värde och arean, en tillämpning med enhet, en okänd gräns och primitiva funktioner till \(\frac1x\) och \(\sin x\). Sex av åtta har figur.
+
+| Id | Sammanhang och vad som söks | Delmoment | Nivå | Svar |
+|---|---|---|---:|---|
+| 3.546 | Flerval med figur: vilken integral som ger det skuggade områdets area | x-axeln | 1 | \(\int_1^4 f(x)\,dx\) |
+| 3.547 | Arean under \(y=x^2+1\) från 0 till 3, med figur | x-axeln | 1 | 12 |
+| 3.548 | \(\int_1^4 f(x)\,dx=-6\) och grafen under x-axeln: arean | x-axeln | 1 | 6 |
+| 3.549 | \(y=6-2x\) från 0 till 5: integralen och arean | x-axeln | 2 | 5 och 13 |
+| 3.550 | En rabatt under \(y=0{,}5(6x-x^2)\) i meter | x-axeln | 2 | 18 m² |
+| 3.551 | Arean under \(y=3x^2\) från 0 till \(a\) är 125: bestäm \(a\) | parameter | 2 | 5 |
+| 3.552 | Arean under \(y=\frac2x\) från 1 till 5 | x-axeln | 2 | \(2\ln5\) |
+| 3.553 | Arean under \(y=\sin x+1\) från 0 till \(\pi\), med figur | x-axeln | 2 | \(\pi+2\) |
+
+Inga svar krockar med områdets äldre svar. Ingen uppgift kräver räknare. Kontroll: KaTeX gav 0 fel, tre figurer justerades efter skärmdumpen (kurvor som gick utanför bilden och en etikett som klipptes) och bankvalidatorn har inga anmärkningar på de nya id:na.
