@@ -1739,3 +1739,176 @@ R.update({
         ],
     },
 })
+
+# koordinatgeometri_problemlosning
+R.update({
+    '3.53': {
+        'ers': [
+            ('<p>Punkten \\(A=(2,-1)\\) är ena ändpunkten på en sträcka AB som är 10 längdenheter lång. Mittpunkten på AB ligger på linjen \\(y=x\\). Punkten B ligger ovanför A.</p>',
+             '<p>Punkten \\(A=(2,-1)\\) är ena ändpunkten på en sträcka \\(AB\\) som är 10 längdenheter lång. Mittpunkten på \\(AB\\) ligger på linjen \\(y=x\\). Punkten \\(B\\) ligger ovanför \\(A\\).</p>'),
+            ('<p>Bestäm koordinaterna för B.</p>',
+             '<p>Bestäm koordinaterna för \\(B\\).</p>'),
+        ],
+    },
+    '3.269': {
+        'ers': [
+            ('<p>Punkterna \\(A=(2,3)\\) och \\(B=(8,3)\\) är två hörn i en rektangel. Hur lång är sidan AB?</p>',
+             '<p>Punkterna \\(A=(2,3)\\) och \\(B=(8,3)\\) är två hörn i en rektangel. Hur lång är sidan \\(AB\\)?</p>'),
+            ('Hur lång är sidan \\(AB\\)?</p>',
+             'Bestäm längden av sidan \\(AB\\).</p>'),
+        ],
+    },
+    '3.289': {
+        'ers': [
+            ('<p>Sträckan AB har ändpunkterna \\(A=(-3,4)\\) och \\(B=(5,4)\\). Bestäm mittpunkten.</p>',
+             '<p>Sträckan \\(AB\\) har ändpunkterna \\(A=(-3,4)\\) och \\(B=(5,4)\\). Bestäm mittpunkten.</p>'),
+        ],
+    },
+    '3.290': {
+        'ers': [
+            ('<p>Punkterna \\(A=(0,0)\\), \\(B=(6,0)\\) och \\(C=(3,4)\\) bildar en triangel. Bestäm triangelns höjd mot basen AB.</p>',
+             '<p>Punkterna \\(A=(0,0)\\), \\(B=(6,0)\\) och \\(C=(3,4)\\) bildar en triangel. Bestäm triangelns höjd mot basen \\(AB\\).</p>'),
+        ],
+    },
+    '3.2109': {
+        'ers': [
+            ('<p>Koordinaterna är angivna i km. Linnea bor i \\((1,\\ 2)\\). Butik A ligger i \\((7,\\ 5)\\) och butik B i \\((-3,\\ 8)\\). Hur mycket närmare fågelvägen ligger den närmaste butiken?</p>',
+             '<p>Koordinaterna är angivna i km. Linnea bor i \\((1,\\ 2)\\). Butik \\(A\\) ligger i \\((7,\\ 5)\\) och butik \\(B\\) i \\((-3,\\ 8)\\). Hur mycket närmare fågelvägen ligger den närmaste butiken?</p>'),
+        ],
+    },
+    '3.88': {
+        'ers': [
+            ('<p>Tre hörn i en parallellogram är A=(1,2), B=(7,2) och C=(9,6). Punkterna ligger i ordningen A-B-C-D.</p>',
+             '<p>Tre hörn i en parallellogram är \\(A=(1,2)\\), \\(B=(7,2)\\) och \\(C=(9,6)\\). Hörnen kommer i ordningen \\(A\\), \\(B\\), \\(C\\), \\(D\\).</p>'),
+            ('<p>Bestäm koordinaterna för D.</p>',
+             '<p>Bestäm koordinaterna för \\(D\\).</p>'),
+        ],
+    },
+    '3.126': {
+        'ers': [
+            ('<p>En punkt P ligger på linjen \\(y=x+1\\). Punkten ska ligga lika långt från A=(1,7) som från B=(7,3). Bestäm koordinaterna för P.</p>',
+             '<p>En punkt \\(P\\) ligger på linjen \\(y=x+1\\). Punkten ska ligga lika långt från \\(A=(1,7)\\) som från \\(B=(7,3)\\). Bestäm koordinaterna för \\(P\\).</p>'),
+        ],
+    },
+    '3.319': {
+        'ers': [
+            ('<p>Hur stor är poolens yta?</p>',
+             '<p>Bestäm poolens area.</p>'),
+        ],
+    },
+    '3.344': {
+        'ers': [
+            ('Är triangeln likbent?</p>',
+             'Avgör om triangeln är likbent. Motivera ditt svar.</p>'),
+        ],
+    },
+    '3.413': {
+        'ers': [
+            ('<p>På en karta finns två sändare i punkterna A = (0,0) och B = (8,0). Koordinaterna mäts i meter. En mottagare finns i en punkt P som ligger exakt 5 m från båda sändarna.</p>',
+             '<p>På en karta finns två sändare i punkterna \\(A=(0,0)\\) och \\(B=(8,0)\\). Koordinaterna mäts i meter. En mottagare finns i en punkt \\(P\\) som ligger exakt 5 m från båda sändarna.</p>'),
+            ('<p><strong>a)</strong> Vilka koordinater kan P ha? Ange alla möjliga punkter. Skriv först punkten med negativ y-koordinat och sedan punkten med positiv y-koordinat.</p>',
+             '<p><strong>a)</strong> Bestäm alla möjliga koordinater för \\(P\\).</p>'),
+            ('<p><strong>b)</strong> En tredje sändare finns i C = (4,8). Avståndet från P till C är 11 m. Vilken punkt är då rätt? Förklara varför det nu bara finns ett möjligt svar.</p>',
+             '<p><strong>b)</strong> En tredje sändare finns i \\(C=(4,8)\\). Avståndet från \\(P\\) till \\(C\\) är 11 m. Bestäm vilken punkt som då är rätt och förklara varför det nu bara finns ett möjligt svar.</p>'),
+            ('<p>Bestäm alla möjliga koordinater för P. Ange punkten med negativ y-koordinat först och punkten med positiv y-koordinat sedan.</p>',
+             '<p>Bestäm alla möjliga koordinater för \\(P\\).</p>'),
+            ('<p>Bestäm mottagarens koordinater när även avståndet till C = (4,8) är 11 m.</p>',
+             '<p>Bestäm mottagarens koordinater när även avståndet till \\(C=(4,8)\\) är 11 m.</p>'),
+        ],
+        'd': {'a': {'kg': 'Ange punkten med negativ y-koordinat först och punkten med positiv y-koordinat sedan.'}},
+    },
+    '3.515': {
+        'ers': [
+            ('Hur lång blir promenaden om hon hämtar vattnet i punkten \\(P=(4,0)\\)?',
+             'Bestäm promenadens längd om hon hämtar vattnet i punkten \\(P=(4,0)\\).'),
+            ('ger den kortaste promenaden, och hur lång den promenaden blir i meter.',
+             'ger den kortaste promenaden och promenadens längd i meter.'),
+        ],
+    },
+    '3.662': {
+        'ers': [
+            ('<p>Hur stor är rektangelns area?</p>',
+             '<p>Bestäm rektangelns area.</p>'),
+        ],
+    },
+    '3.663': {
+        'ers': [
+            ('på y-axeln och \\(C=(7,0)\\) på x-axeln.',
+             'på \\(y\\)-axeln och \\(C=(7,0)\\) på \\(x\\)-axeln.'),
+        ],
+    },
+    '3.666': {
+        'ers': [
+            ('<p>Triangeln har basen längs x-axeln',
+             '<p>Triangeln har basen längs \\(x\\)-axeln'),
+            ('<p>Hur stor är triangelns höjd mot basen?</p>',
+             '<p>Bestäm triangelns höjd mot basen.</p>'),
+        ],
+    },
+    '3.667': {
+        'ers': [
+            ('<p>Vilken av punkterna ligger på y-axeln?</p>',
+             '<p>Ange vilken av punkterna i figuren som ligger på \\(y\\)-axeln.</p>'),
+        ],
+    },
+    '3.668': {
+        'ers': [
+            ('<p>Hur långt är det från \\(P\\) till x-axeln?</p>',
+             '<p>Bestäm avståndet från \\(P\\) till \\(x\\)-axeln.</p>'),
+        ],
+    },
+    '3.669': {
+        'ers': [
+            ('<p>I vilken kvadrant ligger punkten?</p>',
+             '<p>Ange vilken kvadrant punkten ligger i.</p>'),
+        ],
+    },
+    '3.670': {
+        'ers': [
+            ('<p>Hur lång är sträckan \\(AB\\)?</p>',
+             '<p>Bestäm längden av sträckan \\(AB\\).</p>'),
+        ],
+    },
+    '3.672': {
+        'ers': [
+            ('<p>Hur stor är parallellogrammets area?</p>',
+             '<p>Bestäm parallellogrammets area.</p>'),
+        ],
+    },
+    '3.673': {
+        'ers': [
+            ('<p>Är triangeln rätvinklig?</p>',
+             '<p>Avgör om triangeln är rätvinklig. Motivera ditt svar.</p>'),
+        ],
+    },
+    '3.2043': {
+        'ers': [
+            ('Bestäm triangelns area exakt.</p>',
+             'Bestäm triangelns area.</p>'),
+        ],
+    },
+    '3.2107': {
+        'ers': [
+            ('Hur långt är det fågelvägen mellan dem?</p>',
+             'Bestäm avståndet fågelvägen mellan dem.</p>'),
+        ],
+    },
+    '3.2110': {
+        'ers': [
+            ('Ligger punkten \\((5,\\ 3)\\) på cirkeln?</p>',
+             'Avgör om punkten \\((5,\\ 3)\\) ligger på cirkeln. Motivera ditt svar.</p>'),
+        ],
+    },
+    '3.2111': {
+        'ers': [
+            ('Hur lång är promenaden?</p>',
+             'Bestäm promenadens längd.</p>'),
+        ],
+    },
+    '3.2114': {
+        'ers': [
+            ('Är vinkeln vid \\(B\\) rät?</p>',
+             'Avgör om vinkeln vid \\(B\\) är rät. Motivera ditt svar.</p>'),
+        ],
+    },
+})
