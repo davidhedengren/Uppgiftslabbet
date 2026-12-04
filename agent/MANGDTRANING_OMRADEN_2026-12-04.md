@@ -363,3 +363,20 @@ Området hade många karuseller, centrifuger och bilar. De nya korten har egna s
 | 1.145 | Salladsslunga, 4,0 varv/s: centripetalaccelerationen | fart | 2 | 69 m/s² |
 
 Inga naturkonstanter behövs. Kontroll: KaTeX gav 0 fel (två äldre varningar finns kvar i området), tre figurer justerades efter skärmdumpen (rörelseriktningen i 1.143 ska vara medurs för att tangenten ska peka åt höger, och etiketter som krockade) och bankvalidatorn har inga anmärkningar på de nya id:na.
+
+## Ma 5, Partiell integration (`partiell_integration`, 14 → 22 kort på nivå 1–2, varav 3 på nivå 1)
+
+Området hade inga kort på nivå 1, och korten på nivå 2 var nästan bara ”Bestäm \(\int xe^{kx}\,dx\)”. De nya korten tränar valet av \(u\) och \(v'\), integralen som återstår efter ett steg, kontroll genom derivering och tillämpningar med figur.
+
+| Id | Sammanhang och vad som söks | Nivå | Svar |
+|---|---|---:|---|
+| 3.363 | Flerval: vilken faktor som ska deriveras i \(\int xe^{3x}\,dx\) | 1 | \(u=x\), \(v'=e^{3x}\) |
+| 3.364 | Flerval: valet i \(\int x\ln x\,dx\) | 1 | \(u=\ln x\), \(v'=x\) |
+| 3.365 | Fyll i integralen som återstår i \(\int x\cos x\,dx=x\sin x-\int\square\,dx\) | 1 | \(\sin x\) |
+| 3.366 | Läkemedel i blodet, \(c(t)=8te^{-t}\): AUC från 0 till 4 h | 2 | \(8-40e^{-4}\approx7{,}27\) |
+| 3.367 | Flerval: primitiv funktion till \(xe^{-2x}\), kontroll genom derivering | 2 | \(-\left(\frac x2+\frac14\right)e^{-2x}\) |
+| 3.368 | Partikel med \(v(t)=t\sin t\): sträckan från 0 till \(\pi\) | 2 | \(\pi\) m |
+| 3.369 | Arean under \(y=\ln x\) från 1 till \(e^2\) | 2 | \(e^2+1\) |
+| 3.370 | Bestäm \(a\) och \(b\) så att \((ax+b)e^x\) är en primitiv funktion till \(xe^x\) | 2 | \(a=1\), \(b=-1\) |
+
+Inga svar krockar med områdets äldre svar. Kontroll: KaTeX gav 0 fel, två figurer justerades efter skärmdumpen (kurvan i 3.368 slutar vid \(\pi\), etiketterna i 3.369 krockade) och långa facitrader bröts för mobil. Bankvalidatorn har inga anmärkningar på de nya id:na.

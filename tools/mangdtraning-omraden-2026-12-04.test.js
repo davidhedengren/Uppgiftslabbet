@@ -595,3 +595,34 @@ test('Fy2 cirkel: 1.138–1.145 räknas om med v = 2πr/T, a = v²/r och F = mv�
   assert.match(qf('1.143').alternativ.find((a) => a.ratt).txt, /^Pil A/);
   assert.match(qf('1.143').t, /medurs/);
 });
+
+test('Ma5 partiell_integration: 3.363–3.370 räknas om med numerisk integration och derivering', () => {
+  const MATF1 = bank('uppgiftermatf1.js', 'BANKMATF1');
+  const q5 = (id) => MATF1.find((x) => x.id === id);
+  for (let n = 363; n <= 370; n++) {
+    const q = q5(`3.${n}`);
+    assert.equal(q.omr, 'partiell_integration', q.id);
+    assert.equal(q.tillagd, 'mängdträning 2026-12-04');
+    assert.ok([1, 2].includes(q.traningsniva), q.id);
+  }
+  const integ = (f, a, b, n = 20000) => {
+    const h = (b - a) / n;
+    let s = 0;
+    for (let i = 0; i < n; i++) s += f(a + (i + 0.5) * h);
+    return s * h;
+  };
+  near(q5('3.366').rättSvar, integ((t) => 8 * t * Math.exp(-t), 0, 4), 1e-6, '3.366');
+  near(q5('3.368').rättSvar, integ((t) => t * Math.sin(t), 0, Math.PI), 1e-6, '3.368');
+  assert.equal(q5('3.369').rättSvar, 'e^2+1');
+  near(Math.E ** 2 + 1, integ(Math.log, 1, Math.E ** 2), 1e-5, '3.369');
+  assert.equal(q5('3.365').rättSvar, 'sin(x)');
+  // (ax + b)e^x med a = 1, b = −1 ska ha derivatan x·e^x.
+  const [a, b] = q5('3.370').rättSvar;
+  for (const x of [0.3, 1.2, 2.5]) {
+    const F = (t) => (a * t + b) * Math.exp(t);
+    near((F(x + 1e-6) - F(x - 1e-6)) / 2e-6, x * Math.exp(x), 1e-5, '3.370');
+  }
+  assert.match(q5('3.367').alternativ.find((x) => x.ratt).txt, /dfrac x2\+\\dfrac14\\right\)e\^\{-2x\}/);
+  assert.match(q5('3.363').alternativ.find((x) => x.ratt).txt, /u=x\\\)/);
+  assert.match(q5('3.364').alternativ.find((x) => x.ratt).txt, /u=\\ln x/);
+});
