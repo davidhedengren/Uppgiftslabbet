@@ -3984,3 +3984,7 @@ Modellering kräver att eleven själv formulerar, väljer, tolkar eller värdera
 ### Kunskapsgymmet · förmågor i lärarens statistik (2026-12-02)
 
 Träningspassets sammanställning och elevsidan i lärarvyn visar andel rätt per förmåga i matematik, för gruppen och per elev. Kommunikation räknas inte; fysik och AI visas inte. Kräver att `sql/2026-12-02-formagor-statistik.sql` körs i Supabase. [Logg](KG_FORMAGOR_STATISTIK_2026-12-02.md).
+
+### Fysik 2 · homogent magnetfält vid ledaren (2026-12-04)
+
+I 3.170–3.172, 3.462, 3.464 och 3.465 såg fältet svagare ut i mitten därför att figurens fältpilar eller fältsymboler hade större mellanrum runt ledaren. Samma mall används i 3.161–3.172 och 3.460–3.467. Alla 20 figurer visar nu parallella fältlinjer med konstant avstånd eller ett regelbundet rutnät av kryss och punkter. Ledaren ritas framför fältet. Kontrollera avstånd, pilriktning och att fältet fortsätter på båda sidor om ledaren när liknande figurer konstrueras. [De sex rapporterade figurerna](fy2-kraft-pa-ledare/Homogena-magnetfalt.svg)
