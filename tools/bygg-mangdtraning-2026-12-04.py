@@ -21,8 +21,10 @@ MARK = 'mängdträning 2026-12-04'
 
 
 def bygg(m, u, uid):
-    o = {'id': uid, 'kap': m.KAP, 'omr': m.OMR, 'kurs': list(m.KURS), 'niva': u['niva'], 'poang': u['poang'],
-         'typ': u['typ']}
+    o = {'id': uid, 'kap': m.KAP, 'omr': m.OMR}
+    if m.KURS:  # Ma5-banken har inget kursfält
+        o['kurs'] = list(m.KURS)
+    o.update(niva=u['niva'], poang=u['poang'], typ=u['typ'])
     fig = f'<span class="fig">{u["fig"]}</span>' if u['fig'] else ''
     t = u['t'].replace('{FIG}', fig)
     assert '{FIG}' not in t and (not fig or fig in t), uid

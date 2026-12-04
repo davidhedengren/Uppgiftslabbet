@@ -176,3 +176,29 @@ test('Ma3c deriverbarhet: 3.1280–3.1287 och svaren stämmer', () => {
   assert.match(ratt[0].txt, /^Nej, grafen gör ett hopp/);
   assert.equal(q1('3.1287').rättSvar, ratt[0].txt);
 });
+
+test('Ma5 induktionsbevis: 2.732–2.739 och svaren stämmer', () => {
+  const MATF1 = bank('uppgiftermatf1.js', 'BANKMATF1');
+  const q5 = (id) => MATF1.find((x) => x.id === id);
+  for (let n = 732; n <= 739; n++) {
+    const q = q5(`2.${n}`);
+    assert.equal(q.omr, 'induktionsbevis', q.id);
+    assert.equal(q.tillagd, 'mängdträning 2026-12-04');
+    assert.equal(q.kurs, undefined, 'Ma5-banken har inget kursfält');
+    assert.ok([1, 2].includes(q.traningsniva), q.id);
+  }
+  const H = (n) => (n * (n - 1)) / 2;
+  assert.equal(q5('2.732').rättSvar, H(11) - H(10));
+  for (const k of [2, 5, 9]) assert.equal(H(k) + k, ((k + 1) * k) / 2);
+  assert.match(q5('2.733').alternativ.find((a) => a.ratt).txt, /\(k\+1\)k/);
+  assert.match(q5('2.734').alternativ.find((a) => a.ratt).txt, /\(k\+1\)\^2/);
+  assert.equal(q5('2.735').rättSvar, 1 * 2 + 2 * 3 + 3 * 4);
+  assert.equal(q5('2.735').rättSvar, (3 * 4 * 5) / 3);
+  assert.equal(q5('2.736').rättSvar, (4 ** 3 - 1) / 3);
+  let T = 1;
+  for (let n = 1; n < 5; n++) T = 2 * T + 1;
+  assert.equal(q5('2.737').rättSvar, T);
+  for (let k = 1; k < 8; k++) assert.equal(6 ** (k + 1) - 1 - 6 * (6 ** k - 1), q5('2.738').rättSvar);
+  assert.match(q5('2.739').alternativ.find((a) => a.ratt).txt, /^Nej, basfallet/);
+  for (const id of ['2.733', '2.734', '2.739']) for (const a of q5(id).alternativ) assert.ok(a.kommentar, `${id} ${a.txt}`);
+});

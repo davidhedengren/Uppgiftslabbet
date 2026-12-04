@@ -79,3 +79,20 @@ Vid genomgången av området syntes ”Svara i n/s” och ”Svara i k/s” (Ma4
 | 3.1287 | Flerval: hopp trots samma lutning på båda sidor | deriverbarhet | 2 | Nej, grafen gör ett hopp |
 
 Ingen uppgift kräver räknare. Graferna har skalvärden just vid de punkter som facit läser av. Kontroll: KaTeX gav 0 fel i 348 uttryck i området. Den första renderingen hade fyra för breda formelrader och en tabell med sju kolumner, som nu är lodrät.
+
+## Ma 5, Induktionsbevis (`induktionsbevis`, 26 → 34)
+
+De flesta uppgifterna i området är hela bevis på nivå 3–5. De nya tränar delarna i ett bevis i olika sammanhang. Ingen av dem kräver räknare.
+
+| Id | Sammanhang och vad som söks | Delmoment | Nivå | Svar |
+|---|---|---|---:|---|
+| 2.732 | Handskakningar: nya handskakningar när den elfte personen kommer | delar | 1 | 10 |
+| 2.733 | Flerval: algebran \(\frac{k(k-1)}{2}+k\) i handskakningssteget | delar | 2 | \(\frac{(k+1)k}{2}\) |
+| 2.734 | Flerval: kubtorn, antal kuber i det nya lagret | delar | 1 | \((k+1)^2\) |
+| 2.735 | Kontroll av \(\sum k(k+1)=\frac{n(n+1)(n+2)}{3}\) för \(n=3\) | delar | 1 | 20 |
+| 2.736 | L-brickor på ett \(2^n\cdot2^n\)-golv med en ruta borttagen, \(n=3\) | bevis | 2 | 21 |
+| 2.737 | Hanois torn: \(T_5\) ur \(T_{n+1}=2T_n+1\) | bevis | 1 | 31 |
+| 2.738 | Konstanten \(c\) i \(6^{k+1}-1=6(6^k-1)+c\) | delar | 2 | 5 |
+| 2.739 | Flerval: steget fungerar men basfallet inte (\(n^2+n+1\) är jämnt) | delar | 2 | Nej, basfallet stämmer inte |
+
+Figurer finns till handskakningarna, kubtornet, L-brickorna och Hanois torn. De algebraiska delarna (2.733, 2.735, 2.738 och 2.739) har ingen figur, eftersom en bild inte hjälper där. Ma5-banken har inget `kurs`-fält, så byggskriptet lägger bara till fältet när modulen anger en kurs. Kontroll: KaTeX gav 0 fel i 380 uttryck, och två för breda formelrader delades upp.
