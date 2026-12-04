@@ -81,3 +81,14 @@ R.update({
     '1.916': {'ers': [(r'en lösning till systemet?</p>', r'en lösning till systemet? Motivera ditt svar.</p>')]},
     '1.1210': {'ers': [(r'<p>Bestäm x-koordinaterna för', r'<p>Bestäm \(x\)-koordinaterna för')]},
 })
+R.update({
+    # additionsmetoden
+    '1.145': {'ers': [(r'<p>Betrakta systemet</p>', r'<p>Ahmed och Sara ska lösa systemet</p>')]},
+    '1.920': {'ers': [(r'<p>Vilka värden på x och y gör att', r'<p>Vilka värden på \(x\) och \(y\) gör att')]},
+    '1.923': {'ers': [(r'för att x ska försvinna när', r'för att \(x\) ska försvinna när')]},
+    '1.926': {'ers': [(r'<p>Eliminera y genom att addera', r'<p>Eliminera \(y\) genom att addera')]},
+    '1.930': {'ers': [(r'för att y ska försvinna när', r'för att \(y\) ska försvinna när')]},
+    '1.933': {'ers': [(r'<p>Hitta talen x och y som uppfyller båda villkoren.</p>', r'<p>Bestäm \(x\) och \(y\) så att båda ekvationerna stämmer.</p>')]},
+    '1.935': {'ers': [(r'<p>Summan av två tal x och y är 0, och skillnaden x − y är 6.</p>', r'<p>Summan av två tal \(x\) och \(y\) är 0, och skillnaden \(x-y\) är 6.</p>'),
+                      (r'<p>Bestäm x och y.</p>', r'<p>Bestäm \(x\) och \(y\).</p>')]},
+})
