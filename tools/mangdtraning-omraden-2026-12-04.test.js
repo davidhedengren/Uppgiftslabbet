@@ -341,3 +341,29 @@ test('Fy2 vaxelstrom: 3.603–3.612 räknas om, och antal rättas exakt utan vä
   assert.equal(Math.round(Math.SQRT2 * 120), 170);
   assert.equal(ratt('3.610'), 'Båda fördubblas.');
 });
+
+test('Fy2 vagrorelser: 2.628–2.637 räknas om från vågekvationen, s = vt och superpositionen', () => {
+  const qf = (id) => FY2V.find((x) => x.id === id);
+  for (let n = 628; n <= 637; n++) {
+    const q = qf(`2.${n}`);
+    assert.equal(q.omr, 'vagrorelser', q.id);
+    assert.equal(q.tillagd, 'mängdträning 2026-12-04');
+    assert.ok([1, 2].includes(q.traningsniva), q.id);
+    assert.ok(!/[Ll]odrät|[Vv]ågrät/.test(q.t), q.id);
+  }
+  const ok = (id, v, enhet) => { near(qf(id).rättSvar, v, 1e-9, id); assert.equal(qf(id).svarEnhet, enhet, id); };
+  // Rutnätet i 2.630: pulserna går en ruta per sekund; efter 3 s täcker båda rutorna 3–5, där P (ruta 4) ligger.
+  const vanster = (x, t) => (x >= 0 + t && x <= 2 + t ? 3.0 : 0);
+  const hoger = (x, t) => (x >= 6 - t && x <= 8 - t ? -1.0 : 0);
+  ok('2.630', vanster(4, 3) + hoger(4, 3), 'cm');
+  ok('2.631', (0.6 * 5.0) / 2, 'm');
+  ok('2.633', (0.25 / (0.40 / 0.080)) * 100, 'cm');
+  ok('2.635', 30 / 2, 'cm');
+  ok('2.636', 120 / 6.0, 'm/s');
+  ok('2.637', 3.0 * 0.25, 'm/s');
+  const ratt = (id) => qf(id).alternativ.find((a) => a.ratt).txt;
+  assert.equal(ratt('2.628'), 'Linan är helt rak.');
+  assert.match(ratt('2.629'), /^Som före mötet, och de fortsätter/);
+  assert.match(ratt('2.632'), /Frekvensen är densamma och våglängden blir kortare/);
+  assert.match(ratt('2.634'), /våglängd är ungefär lika stor som dörröppningen/);
+});

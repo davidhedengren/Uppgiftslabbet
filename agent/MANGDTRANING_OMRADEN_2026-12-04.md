@@ -187,3 +187,22 @@ Området hade många nästan likadana kort (toppvärde 325 V → effektivvärde,
 | 3.612 | Glödlampa 230 V, 60 W: största momentana effekten | sinus | 2 | 120 W |
 
 Antal (3.608 och 3.611) rättas exakt: byggskriptet hoppar över `svarVardesiffror` för den nya svarstypen `Antal`, och korten har ordenheten `varv` respektive `gånger` precis som tidigare Fy2-kort. Kontroll: KaTeX gav 0 fel i 377 uttryck, bankvalidatorn har inga anmärkningar och figurerna är granskade i skärmdumpar (två etiketter flyttades). `fy2-niva12-2026-10-25` och `sprak-2026-11-17` gav samma fel före och efter ändringen.
+
+## Fy 2, Vågrörelser (`vagrorelser`, 39 → 49)
+
+Området hade inga kort på nivå 1–2 i delmomenten om superposition och om reflektion, brytning och diffraktion. Nu har de det. De nya korten byter sökt storhet (utslag i en punkt, avstånd ur ett eko, ny våglängd, amplitud) och sammanhang (kaj, vågtank, klassrumsdörr, arena, slinky).
+
+| Id | Sammanhang och vad som söks | Delmoment | Nivå | Svar |
+|---|---|---|---:|---|
+| 2.628 | Flerval: lika stora pulser uppåt och nedåt ligger över varandra | superposition | 1 | linan är rak |
+| 2.629 | Flerval: pulser av olika höjd efter mötet | superposition | 1 | som före, samma håll |
+| 2.630 | Rutnät: utslaget i P efter 3,0 s | superposition | 2 | 2,0 cm |
+| 2.631 | Våg från en boj till en kaj och tillbaka på 5,0 s: avståndet | reflektion/brytning | 2 | 1,5 m |
+| 2.632 | Flerval: frekvens och våglängd på grunt vatten | reflektion/brytning | 1 | samma f, kortare λ |
+| 2.633 | Vågtank, 8,0 cm och 0,40 m/s till 0,25 m/s: ny våglängd | reflektion/brytning | 2 | 5,0 cm |
+| 2.634 | Flerval: ljud böjer av runt en dörr men inte ljus | reflektion/brytning | 2 | våglängden jämfört med öppningen |
+| 2.635 | Figur, topp till dal 30 cm: amplituden | form | 2 | 15 cm |
+| 2.636 | Publikvågen, 120 m på 6,0 s: hastigheten | form | 1 | 20 m/s |
+| 2.637 | Slinky, 3,0 Hz och 25 cm mellan förtätningar: hastigheten | form | 1 | 0,75 m/s |
+
+Varje kort har en figur. Kontroll: KaTeX gav 0 fel i 238 uttryck, bankvalidatorn har inga anmärkningar och två figuretiketter flyttades efter skärmdumpen.
