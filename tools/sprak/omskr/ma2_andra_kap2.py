@@ -635,3 +635,17 @@ R.update({
     '2.1042': {'ers': [(r'<p>För vilka x blir produkten \((2x-1)(x+3)\) lika med noll?</p>', r'<p>Bestäm för vilka \(x\) produkten \((2x-1)(x+3)\) är lika med noll.</p>')]},
     '2.1045': {'ers': [(r'nudda x-axeln', r'nudda \(x\)-axeln')]},
 })
+
+# nollproduktmetoden
+R.update({
+    '2.122': {'ers': [(r'<p>Funktionen ges av \(f(x)=2(x+3)(x-5)\).</p>', r'<p>För funktionen \(f\) gäller att \(f(x)=2(x+3)(x-5)\).</p>'),
+                      (r'<p>\(f(x)=2(x+3)(x-5)\).</p>', r'<p>För funktionen \(f\) gäller att \(f(x)=2(x+3)(x-5)\).</p>')]},
+    '2.126': {'ers': [(r'<p>Vilken faktoriserad andragradsekvation har lösningarna \(x=-2\) och \(x=7\) och koefficienten 1 framför \(x^2\)?</p>',
+                       r'<p>Bestäm en andragradsekvation i faktoriserad form som har lösningarna \(x=-2\) och \(x=7\) och koefficienten 1 framför \(x^2\).</p>')]},
+    '2.1140': {'ers': [(r'<p>Ange alla x som gör att \((3x-6)(x+2)=0\).</p>', r'<p>Lös ekvationen \((3x-6)(x+2)=0\).</p>')]},
+    '2.1142': {'ers': [(r'Hjälp henne att hitta alla lösningar utan att dela båda leden med \(x-2\).</p>',
+                        r'Bestäm alla lösningar utan att dividera båda leden med \(x-2\).</p>')]},
+    '2.1145': {'ers': [(r'Arean är lika stor som \(4x\) cm².', r'Arean är \(4x\) cm².')]},
+    '2.1146': {'ers': [(r'som inte är 0. Vilka värden kan \(a\) ha?</p>', r'som inte är 0. Bestäm vilka värden \(a\) kan ha.</p>')]},
+    '2.1148': {'ers': [(r'eller \(x-3=5\). Vad är fel?</p>', r'eller \(x-3=5\). Förklara vad Sara gör fel.</p>')]},
+})
