@@ -92,3 +92,12 @@ R.update({
     '1.935': {'ers': [(r'<p>Summan av två tal x och y är 0, och skillnaden x − y är 6.</p>', r'<p>Summan av två tal \(x\) och \(y\) är 0, och skillnaden \(x-y\) är 6.</p>'),
                       (r'<p>Bestäm x och y.</p>', r'<p>Bestäm \(x\) och \(y\).</p>')]},
 })
+R.update({
+    # grafisk_losning_ekvationssystem
+    '1.225': {'ers': [(r'skärningspunkten har y-koordinaten 82. Bestäm \(k\) utan att läsa av x-koordinaten från grafen.',
+                       r'skärningspunkten har \(y\)-koordinaten 82. Bestäm \(k\) utan att läsa av \(x\)-koordinaten från grafen.')]},
+    '1.992': {'ers': [(r'<p>Stämmer avläsningen?</p>', r'<p>Stämmer avläsningen? Motivera ditt svar.</p>')]},
+    '1.1179': {'ers': [(r'Bestäm x-koordinaten exakt.', r'Bestäm \(x\)-koordinaten exakt.')]},
+    '1.1181': {'ers': [(r'tillsammans med x-axeln en triangel.', r'tillsammans med \(x\)-axeln en triangel.')]},
+    '1.1232': {'ers': [(r'i en punkt på x-axeln.', r'i en punkt på \(x\)-axeln.')]},
+})
