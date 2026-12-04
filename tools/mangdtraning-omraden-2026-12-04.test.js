@@ -122,3 +122,32 @@ test('Ma4 trig_problemlosning_1: miniräknare bara när arcsin eller arctan beh�
   for (const id of ['1.709', '1.710', '1.712']) assert.equal(q2(id).miniräknare, true, id);
   for (const id of ['1.708', '1.711', '1.713', '1.714', '1.715', '1.716', '1.717']) assert.equal(q2(id).miniräknare, false, id);
 });
+
+test('Ma4 forandringshastigheter: 3.538–3.545 och svaren stämmer', () => {
+  for (let n = 538; n <= 545; n++) {
+    const q = q2(`3.${n}`);
+    assert.equal(q.omr, 'forandringshastigheter', q.id);
+    assert.equal(q.tillagd, 'mängdträning 2026-12-04');
+    assert.ok([1, 2].includes(q.traningsniva), q.id);
+    assert.ok(q.svarEnhet, q.id);
+  }
+  near(q2('3.538').rättSvar, 0.8 / (10 * 4), 1e-12, '3.538 pool');
+  near(q2('3.539').rättSvar, -0.0065 * 8, 1e-12, '3.539 flygplan');
+  near(q2('3.540').rättSvar, 1.8 * 4, 1e-12, '3.540 Fahrenheit');
+  // Vasen i figuren: V = h^3/6, så dV/dh = h^2/2 = 50 vid h = 10.
+  near(q2('3.541').rättSvar, (10 ** 2 / 2) * 0.4, 1e-12, '3.541 vas');
+  near(q2('3.542').rättSvar, 1.6 * 1.4, 1e-12, '3.542 skuggans spets');
+  near(q2('3.543').rättSvar, (-1200 / 16) * -0.5, 1e-12, '3.543 cykelpump');
+  near(q2('3.544').rättSvar, ((Math.PI * 30) / 2) * 2, 1e-12, '3.544 pizza');
+  near(q2('3.545').rättSvar, ((2 * 10) / 20) * 0.5, 1e-12, '3.545 effekt');
+  assert.match(q2('3.539').kgInstruktion, /negativt/);
+});
+
+test('Enheter i Kunskapsgymmets svarsinstruktioner har rätt skiftläge (2026-12-04)', () => {
+  const MA2 = bank('uppgifterma2.js', 'BANKMA2');
+  const alla = [...MATO1, ...MATO2, ...MA2];
+  const kg = alla.map((q) => q.kgInstruktion || '').join('\n');
+  for (const fel of ['Svara i °c', 'Svara i °f', 'Svara i kwh', 'Svara i n/s', 'Svara i k/s']) assert.ok(!kg.includes(fel), fel);
+  assert.match(q2('3.528').kgInstruktion, /N\/s/);
+  assert.match(q2('3.529').kgInstruktion, /K\/s/);
+});

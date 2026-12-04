@@ -43,3 +43,24 @@ Området hade bara åtta uppgifter på träningsnivå 1–2, och nästan alla pa
 Delmomenten har nu 21 (parameterproblem) och 14 (tillämpningar med formler) uppgifter. Alla utom 1.708 har en figur, och graferna ritas ur uppgiftens egen funktion. 1.708 är en ren formeluppgift där en figur inte tillför något. Svar med flera vinklar har `svarsstruktur: "mängd"`.
 
 Kontroll: KaTeX gav 0 fel i 386 uttryck i området. Fråga, ledtråd och facit renderades i 390 px. Den första renderingen hade tre för breda formelrader (delades upp), krockande etiketter i gavelfiguren, en kastbana under marken och tomma grafer när funktionen var odefinierad. Grafhjälparen delar nu kurvan vid odefinierade värden.
+
+## Ma 4, Samband mellan förändringshastigheter (`forandringshastigheter`, 41 → 49)
+
+Området hade fem uppgifter på träningsnivå 1–2. Nästan alla uppgifter på nivå 3 handlar om ballonger, cirklar, kuber och cylindrar. De nya uppgifterna har andra sammanhang, och flera av dem frågar efter något annat än hur snabbt volymen eller arean ökar.
+
+| Id | Sammanhang och vad som söks | Nivå | Svar | Räknare |
+|---|---|---:|---|---|
+| 3.538 | Pool 10 m × 4 m fylls med 0,8 m³/min: hur snabbt nivån stiger | 1 | 0,02 m/min | ja |
+| 3.539 | Temperaturen \(T=15-0{,}0065h\) utanför ett stigande flygplan (negativt svar) | 1 | −0,052 °C/s | ja |
+| 3.540 | Ugnen värms 4 °C/min: hastigheten i °F/min, graf över \(F=1{,}8C+32\) | 1 | 7,2 °F/min | nej |
+| 3.541 | Vas: \(dV/dh\) läses som tangentens lutning i en graf | 1 | 20 cm³/s | nej |
+| 3.542 | Gatlykta: skuggans spets när \(s=0{,}6x\) är given | 2 | 2,24 m/s | nej |
+| 3.543 | Cykelpump, \(p=1200/V\), volymen minskar: två negativa faktorer | 2 | 37,5 kPa/s | ja |
+| 3.544 | Pizzadeg där diametern växer med 2 cm/min | 2 | \(30\pi\approx94{,}2\) cm²/min | ja |
+| 3.545 | Effekten \(P=U^2/20\) när spänningen höjs med 0,5 V/s | 2 | 0,5 W/s | nej |
+
+Alla åtta har figur: pool, flygplan, tre grafer, gatlykta, pizza och krets. Kontroll: KaTeX gav 0 fel i 469 uttryck i området, och renderingen i 390 px gav inga för breda rader. Flygplansfiguren visade först farten längs en sned bana. Texten och figuren säger nu att det är höjden som ökar med 8 m/s.
+
+### Enheter med fel skiftläge i svarsinstruktionerna
+
+Vid genomgången av området syntes ”Svara i n/s” och ”Svara i k/s” (Ma4 3.528 och 3.529). En sökning i alla banker hittade också ”°c” (Ma2 5.110), ”°f” (Ma3 2.1257) och ”kwh” (Ma4 3.69). Alla fem ändrades till N/s, K/s, °C, °F och kWh. Bara `kgInstruktion` ändrades. Testet stoppar att de kommer tillbaka.
