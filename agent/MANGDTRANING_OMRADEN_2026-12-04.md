@@ -242,3 +242,20 @@ Nästan alla uppgifter i området räknade med väteatomens nivåformel. De nya 
 | 4.558 | Elektron med 11,0 eV exciterar väte till \(n=2\): rörelseenergin kvar | väte | 2 | 0,8 eV |
 
 Testet prövar att 4.549, 4.554 och 4.557 avrundas till samma två värdesiffror med \(h\) = 6,626 eller 6,63·10⁻³⁴ Js, \(c\) = 2,998 eller 3,00·10⁸ m/s och 1 eV = 1,602 eller 1,60·10⁻¹⁹ J. Kontroll: KaTeX gav 0 fel i 402 uttryck, två för breda rader delades upp, tre figurer justerades efter skärmdumpen och bankvalidatorn har inga anmärkningar.
+
+## Fy 2, Pendlar (`pendlar`, 36 → 44)
+
+Området hade redan flera sammanhang (kyrktorn, lian, pendelur). De nya korten tränar sådant som saknades: att läsa en period ur en graf eller video, en halv period, vilken längd som räknas och hur perioden skalar.
+
+| Id | Sammanhang och vad som söks | Delmoment | Nivå | Svar |
+|---|---|---|---:|---|
+| 2.638 | Gunga med 2,4 m långa kedjor: periodtiden | period | 1 | 3,1 s |
+| 2.639 | Graf över läget, period 1,2 s: längden | period | 2 | 0,36 m |
+| 2.640 | Video, vändläge till vändläge på 0,75 s: längden | period | 2 | 0,56 m |
+| 2.641 | Gunga med 3,0 m/s i lägsta läget: höjden i vändläget | energi | 1 | 0,46 m |
+| 2.642 | Flerval: barnet ställer sig upp på gungan | period | 2 | kortare period |
+| 2.643 | Rivningskula i 12 m vajer: vändläge till vändläge | period | 2 | 3,5 s |
+| 2.644 | Kula släpps från 12 cm och vänder vid 10 cm: förlorad andel | energi | 2 | 17 % |
+| 2.645 | Pendlar på 0,25 m och 1,0 m: svängningar för den korta | period | 1 | 20 svängningar |
+
+Svaren blir desamma med g = 9,81. Kontroll: KaTeX gav 0 fel i 239 uttryck, två figurer justerades efter skärmdumpen och bankvalidatorn har inga anmärkningar.

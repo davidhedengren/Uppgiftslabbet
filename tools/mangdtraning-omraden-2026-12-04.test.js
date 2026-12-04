@@ -420,3 +420,29 @@ test('Fy2 atomstruktur: 4.549–4.558 ger samma två värdesiffror med vanliga t
   assert.match(ratt('4.555'), /^Ultraviolett/);
   assert.ok((6.626e-34 * 2.998e8) / (10.2 * 1.602e-19) < 400e-9);
 });
+
+test('Fy2 pendlar: 2.638–2.645 räknas om med T = 2π√(L/g) och tål g = 9,81', () => {
+  const qf = (id) => FY2V.find((x) => x.id === id);
+  for (let n = 638; n <= 645; n++) {
+    const q = qf(`2.${n}`);
+    assert.equal(q.omr, 'pendlar', q.id);
+    assert.equal(q.tillagd, 'mängdträning 2026-12-04');
+    assert.ok([1, 2].includes(q.traningsniva), q.id);
+    assert.ok(!/9,8/.test(q.t), `${q.id}: g ska inte stå i texten`);
+  }
+  const tva = (x) => Number(Number(x).toPrecision(2));
+  const ok = (id, v) => assert.equal(tva(qf(id).rättSvar), tva(v), id);
+  for (const g of [9.82, 9.81]) {
+    const T = (L) => 2 * Math.PI * Math.sqrt(L / g);
+    const L = (t) => (g * t * t) / (4 * Math.PI ** 2);
+    ok('2.638', T(2.4));
+    ok('2.639', L(1.2));
+    ok('2.640', L(2 * 0.75));
+    ok('2.641', 3.0 ** 2 / (2 * g));
+    ok('2.643', T(12) / 2);
+  }
+  ok('2.644', (100 * (12 - 10)) / 12);
+  assert.equal(qf('2.645').rättSvar, 10 * Math.sqrt(1.0 / 0.25));
+  assert.equal(qf('2.645').svarVardesiffror, undefined);
+  assert.equal(qf('2.642').alternativ.find((a) => a.ratt).txt, 'Den blir kortare.');
+});
