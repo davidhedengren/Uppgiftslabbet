@@ -1306,3 +1306,436 @@ R.update({
         ],
     },
 })
+
+# sats_bevis
+R.update({
+    '3.51': {
+        'ers': [
+            ('<p>A: \\(x^2=a^2\\)</p>',
+             '<p>\\(A\\): \\(x^2=a^2\\)</p>'),
+            ('<p>B: \\(x=a\\)</p>',
+             '<p>\\(B\\): \\(x=a\\)</p>'),
+            ('<p>är ekvivalenta för reella \\(x\\).</p>',
+             '<p>är ekvivalenta för reella \\(x\\). Motivera ditt svar.</p>'),
+        ],
+    },
+    '3.104': {
+        'ers': [
+            ('<p>A: \\(x\\gt 4\\) och B: \\(x^2\\gt 16\\).</p>',
+             '<p>\\(A\\): \\(x\\gt 4\\) och \\(B\\): \\(x^2\\gt 16\\).</p>'),
+            ('<p>Vilken eller vilka av implikationerna \\(A\\Rightarrow B\\) och \\(B\\Rightarrow A\\) är sanna?</p>',
+             '<p>Avgör vilken eller vilka av implikationerna \\(A\\Rightarrow B\\) och \\(B\\Rightarrow A\\) som är sanna.</p>'),
+        ],
+    },
+    '3.106': {
+        'ers': [
+            ('<p>A: \\(x\\gt 5\\) och B: \\(x\\gt 2\\).</p>',
+             '<p>\\(A\\): \\(x\\gt 5\\) och \\(B\\): \\(x\\gt 2\\).</p>'),
+            ('<p>Hur hänger A och B ihop?</p>',
+             '<p>Avgör hur \\(A\\) och \\(B\\) hänger ihop.</p>'),
+        ],
+    },
+    '3.124': {
+        'ers': [
+            ('<p>A: \\(x^2-6x+c=0\\)</p>',
+             '<p>\\(A\\): \\(x^2-6x+c=0\\)</p>'),
+            ('<p>B: \\(x=3\\)</p>',
+             '<p>\\(B\\): \\(x=3\\)</p>'),
+        ],
+    },
+    '3.125': {
+        'ers': [
+            ('<p>Fyrhörningen ABCD är delad med diagonalen AC.</p>',
+             '<p>Fyrhörningen \\(ABCD\\) är delad med diagonalen \\(AC\\).</p>'),
+        ],
+    },
+    '3.229': {
+        'ers': [
+            ('<p>CD är vinkelbisektris i triangeln. Bestäm vinkeln \\(\\angle CDB\\).</p>',
+             '<p>\\(CD\\) är vinkelbisektris i triangeln. Bestäm vinkeln \\(\\angle CDB\\).</p>'),
+        ],
+    },
+    '3.250': {
+        'ers': [
+            ('<p>P: \\(x=-3\\) och Q: \\(x^2=9\\).</p>',
+             '<p>\\(P\\): \\(x=-3\\) och \\(Q\\): \\(x^2=9\\).</p>'),
+            ('Vem har rätt?</p>',
+             'Avgör vem som har rätt.</p>'),
+        ],
+    },
+    '3.428': {
+        'ers': [
+            ('<p>Så här kan man bevisa att vinkelsumman i en triangel är \\(180^\\circ\\). Genom C dras linjen \\(l\\) parallell med AB.</p>',
+             '<p>Så här kan man bevisa att vinkelsumman i en triangel är \\(180^\\circ\\). Genom \\(C\\) dras linjen \\(l\\) parallell med \\(AB\\).</p>'),
+        ],
+    },
+    '3.430': {
+        'ers': [
+            ('<p>Linjerna \\(l_1\\) och \\(l_2\\) är parallella. Punkten P ligger mellan linjerna.</p>',
+             '<p>Linjerna \\(l_1\\) och \\(l_2\\) är parallella. Punkten \\(P\\) ligger mellan linjerna.</p>'),
+        ],
+    },
+    '3.431': {
+        'ers': [
+            ('<p>Vinklarna \\(u\\) och \\(v\\) är sidovinklar: de har vinkelbenet OC gemensamt, och deras andra vinkelben bildar en rät linje. OD är bisektris till \\(u\\), och OE är bisektris till \\(v\\). En bisektris delar en vinkel i två lika stora delar.</p>',
+             '<p>Vinklarna \\(u\\) och \\(v\\) är sidovinklar: de har vinkelbenet \\(OC\\) gemensamt, och deras andra vinkelben bildar en rät linje. \\(OD\\) är bisektris till \\(u\\), och \\(OE\\) är bisektris till \\(v\\). En bisektris delar en vinkel i två lika stora delar.</p>'),
+        ],
+    },
+    '3.432': {
+        'ers': [
+            ('<p>I triangeln ABC är \\(\\angle A=(x+20)^\\circ\\) och \\(\\angle B=2x^\\circ\\). Sidan BC är förlängd förbi C, och yttervinkeln vid C är \\(110^\\circ\\).</p>',
+             '<p>I triangeln \\(ABC\\) är \\(\\angle A=(x+20)^\\circ\\) och \\(\\angle B=2x^\\circ\\). Sidan \\(BC\\) är förlängd förbi \\(C\\), och yttervinkeln vid \\(C\\) är \\(110^\\circ\\).</p>'),
+            ('<p>a) Bestäm \\(x\\).<br>b) Bestäm triangelns vinkel vid C.</p>',
+             '<p>a) Bestäm \\(x\\).<br>b) Bestäm triangelns vinkel vid \\(C\\).</p>'),
+            ('<p>Bestäm triangelns vinkel vid C.</p>',
+             '<p>Bestäm triangelns vinkel vid \\(C\\).</p>'),
+        ],
+    },
+    '3.434': {
+        'ers': [
+            ('<p>Femhörningen ABCDE är konvex. Från hörnet A dras alla diagonaler som går att dra.</p>',
+             '<p>Femhörningen \\(ABCDE\\) är konvex. Från hörnet \\(A\\) dras alla diagonaler som går att dra.</p>'),
+        ],
+    },
+    '3.435': {
+        'ers': [
+            ('<p>ABCD är en parallellogram, alltså är \\(AB\\parallel DC\\) och \\(AD\\parallel BC\\).</p>',
+             '<p>\\(ABCD\\) är en parallellogram, det vill säga \\(AB\\parallel DC\\) och \\(AD\\parallel BC\\).</p>'),
+            ('<p>Visa att motstående vinklar är lika stora, alltså att \\(\\angle A=\\angle C\\). Motivera varje steg.</p>',
+             '<p>Visa att motstående vinklar är lika stora, det vill säga att \\(\\angle A=\\angle C\\). Motivera varje steg.</p>'),
+        ],
+    },
+    '3.11': {
+        'ers': [
+            ('<p>Är det omvända påståendet sant? Förklara.</p>',
+             '<p>Avgör om det omvända påståendet är sant. Motivera ditt svar.</p>'),
+        ],
+    },
+    '3.21': {
+        'ers': [
+            ('<p>Är påståendet sant?</p><p>”Om en fyrhörning är en kvadrat, så är den en rektangel.”</p>',
+             '<p>Påståendet är: ”Om en fyrhörning är en kvadrat, så är den en rektangel.”</p><p>Avgör om påståendet är sant. Motivera ditt svar.</p>'),
+        ],
+    },
+    '3.40': {
+        'ers': [
+            ('<p>Vilket samband gäller mellan påståendena',
+             '<p>Avgör vilket samband som gäller mellan påståendena'),
+        ],
+    },
+    '3.71': {
+        'ers': [
+            ('<p>Är det omvända påståendet också alltid sant?</p>',
+             '<p>Avgör om det omvända påståendet också alltid är sant. Motivera ditt svar.</p>'),
+        ],
+    },
+    '3.72': {
+        'ers': [
+            ('Vad kan han säkert säga?</p>',
+             'Avgör vad han säkert kan säga.</p>'),
+        ],
+    },
+    '3.83': {
+        'ers': [
+            ('<p>Vilken symbol gör påståendet korrekt?</p>',
+             '<p>Avgör vilken av symbolerna \\(\\Rightarrow\\), \\(\\Leftarrow\\) och \\(\\Leftrightarrow\\) som gör påståendet korrekt.</p>'),
+        ],
+    },
+    '3.105': {
+        'ers': [
+            ('är ekvivalenta för reella \\(x\\). Motivera.</p>',
+             'är ekvivalenta för reella \\(x\\). Motivera ditt svar.</p>'),
+        ],
+    },
+    '3.107': {
+        'ers': [
+            ('<p>Är påståendet sant?</p><p>”Om ett heltal är delbart med 6, så är det delbart med 3.”</p>',
+             '<p>Påståendet är: ”Om ett heltal är delbart med 6, så är det delbart med 3.”</p><p>Avgör om påståendet är sant. Motivera ditt svar.</p>'),
+        ],
+    },
+    '3.117': {
+        'ers': [
+            ('<p>Vilket alternativ beskriver bäst ett matematiskt bevis?</p>',
+             '<p>Avgör vilket alternativ som bäst beskriver ett matematiskt bevis.</p>'),
+            ('<p>A) Man mäter noggrant i en figur.<br>B) Man kontrollerar många exempel.<br>C) Man utgår från givna fakta och kända satser och visar steg för steg varför slutsatsen följer.<br>D) Man väljer det svar som verkar rimligast.</p>',
+             ''),
+        ],
+    },
+    '3.118': {
+        'ers': [
+            ('<p>Motivera.</p>',
+             '<p>Motivera ditt svar.</p>'),
+        ],
+    },
+    '3.136': {
+        'ers': [
+            ('<p>Är Adams slutsats korrekt? Motivera.</p>',
+             '<p>Avgör om Adams slutsats är korrekt. Motivera ditt svar.</p>'),
+        ],
+    },
+    '3.137': {
+        'ers': [
+            ('<p>Varför räcker inte det som bevis?</p>',
+             '<p>Förklara varför det inte räcker som bevis.</p>'),
+        ],
+    },
+    '3.196': {
+        'ers': [
+            ('<p>Vad är satsens <em>antagande</em>?</p>',
+             '<p>Ange satsens <em>antagande</em>.</p>'),
+        ],
+    },
+    '3.207': {
+        'ers': [
+            ('<p>Är följande påstående en ekvivalens?</p>',
+             '<p>Avgör om följande påstående är en ekvivalens. Motivera ditt svar.</p>'),
+        ],
+    },
+    '3.231': {
+        'ers': [
+            ('<p>Du ska bestämma alla vinklar i en triangel. Vilken information är i sig tillräcklig?</p>',
+             '<p>Du ska bestämma alla vinklar i en triangel. Avgör vilken av uppgifterna nedan som räcker för det.</p>'),
+        ],
+        'extra': {'visaAlternativ': True},
+    },
+    '3.236': {
+        'ers': [
+            ('Vilket samband använder du för att bestämma den tredje vinkeln?</p>',
+             'Ange det samband som du använder för att bestämma den tredje vinkeln.</p>'),
+        ],
+    },
+    '3.237': {
+        'ers': [
+            ('<p>Vilka heltalsvärden kan \\(x\\) ha? Motivera.</p>',
+             '<p>Bestäm vilka heltalsvärden \\(x\\) kan ha. Motivera ditt svar.</p>'),
+        ],
+    },
+    '3.248': {
+        'ers': [
+            ('<p>Är påståendet sant eller falskt?</p><p>”Om två vinklar är vertikalvinklar, så är de lika stora.”</p>',
+             '<p>Påståendet är: ”Om två vinklar är vertikalvinklar, så är de lika stora.”</p><p>Avgör om påståendet är sant eller falskt. Motivera ditt svar.</p>'),
+        ],
+    },
+    '3.249': {
+        'ers': [
+            ('Är det omvända påståendet sant?</p>',
+             'Avgör om det omvända påståendet är sant. Motivera ditt svar.</p>'),
+        ],
+    },
+    '3.251': {
+        'ers': [
+            ('<p>Vilken symbol passar?</p>',
+             '<p>Avgör vilken av symbolerna \\(\\Rightarrow\\), \\(\\Leftarrow\\) och \\(\\Leftrightarrow\\) som passar på den tomma platsen.</p>'),
+            ('<p>Välj \\(\\Rightarrow\\), \\(\\Leftarrow\\) eller \\(\\Leftrightarrow\\).</p>',
+             ''),
+        ],
+    },
+    '3.252': {
+        'ers': [
+            ('Vilken del är <em>antagandet</em>?</p>',
+             'Ange påståendets <em>antagande</em>.</p>'),
+        ],
+    },
+    '3.277': {
+        'ers': [
+            ('<p>Vilken symbol betyder <em>medför</em>?</p>',
+             '<p>Ange den symbol som betyder <em>medför</em>.</p>'),
+        ],
+    },
+    '3.278': {
+        'ers': [
+            ('<p>Vilken symbol betyder <em>om och endast om</em>?</p>',
+             '<p>Ange den symbol som betyder <em>om och endast om</em>.</p>'),
+        ],
+    },
+    '3.279': {
+        'ers': [
+            ('<p>Vilket samband är sant för alla heltal \\(n\\)?</p>',
+             '<p>Avgör vilket av sambanden nedan som är sant för alla heltal \\(n\\).</p>'),
+        ],
+        'extra': {'visaAlternativ': True},
+    },
+    '3.280': {
+        'ers': [
+            ('<p>För reella tal gäller \\(x=5\\). Vilket påstående följer säkert?</p>',
+             '<p>För ett reellt tal gäller att \\(x=5\\). Avgör vilket av påståendena nedan som säkert följer.</p>'),
+        ],
+        'extra': {'visaAlternativ': True},
+    },
+    '3.281': {
+        'ers': [
+            ('<p>Är påståendena \\(x^2=4x\\) och \\(x=4\\) ekvivalenta för reella \\(x\\)?</p>',
+             '<p>Avgör om påståendena \\(x^2=4x\\) och \\(x=4\\) är ekvivalenta för reella \\(x\\). Motivera ditt svar.</p>'),
+        ],
+    },
+    '3.300': {
+        'ers': [
+            ('<p>Är påståendet sant?</p><p>”Om ett heltal slutar på siffran 0, så är det delbart med 5.”</p>',
+             '<p>Påståendet är: ”Om ett heltal slutar på siffran 0, så är det delbart med 5.”</p><p>Avgör om påståendet är sant. Motivera ditt svar.</p>'),
+        ],
+    },
+    '3.304': {
+        'ers': [
+            ('<p>Vad räcker för att visa att ett generellt påstående av typen ”alla ...” är falskt?</p>',
+             '<p>Beskriv vad som räcker för att visa att ett generellt påstående av typen ”alla …” är falskt.</p>'),
+        ],
+    },
+    '3.305': {
+        'ers': [
+            ('<p>Är påståendet sant?</p><p>”Om \\(x=2\\), så är \\(x^2=4\\).”</p>',
+             '<p>Påståendet är: ”Om \\(x=2\\), så är \\(x^2=4\\).”</p><p>Avgör om påståendet är sant. Motivera ditt svar.</p>'),
+        ],
+    },
+    '3.324': {
+        'ers': [
+            ('<p>Är implikationen sann för reella \\(x\\)?</p>',
+             '<p>Avgör om implikationen nedan är sann för reella \\(x\\). Motivera ditt svar.</p>'),
+        ],
+    },
+    '3.328': {
+        'ers': [
+            ('<p>Vilket av följande skulle räcka för att motbevisa påståendet',
+             '<p>Avgör vilket av följande som skulle räcka för att motbevisa påståendet'),
+            ('fyra lika stora sidor”?</p>',
+             'fyra lika stora sidor”.</p>'),
+        ],
+    },
+    '3.329': {
+        'ers': [
+            ('Har hon rätt?</p>',
+             'Avgör om hon har rätt. Motivera ditt svar.</p>'),
+        ],
+    },
+    '3.348': {
+        'ers': [
+            ('Vilket är det minsta positiva heltal \\(n\\) som är ett motexempel till hennes påstående?</p>',
+             'Bestäm det minsta positiva heltal \\(n\\) som är ett motexempel till hennes påstående.</p>'),
+        ],
+    },
+    '3.356': {
+        'ers': [
+            ('<p>Är följande implikation sann för reella \\(x\\)?</p>',
+             '<p>Avgör om följande implikation är sann för reella \\(x\\). Motivera ditt svar.</p>'),
+        ],
+    },
+    '3.426': {
+        'ers': [
+            ('<p>Vilket alternativ anger satsens omvändning och avgör rätt om omvändningen är sann?</p>',
+             '<p>Avgör vilket alternativ som anger satsens omvändning och samtidigt bedömer rätt om omvändningen är sann.</p>'),
+        ],
+    },
+    '3.427': {
+        'ers': [
+            ('a) Vilken höjd måste triangel 2 ha för att få samma area som triangel 1?',
+             'a) Bestäm den höjd som triangel 2 måste ha för att få samma area som triangel 1.'),
+            ('<p>Vilken höjd måste triangel 2 ha för att få samma area som triangel 1?</p>',
+             '<p>Bestäm den höjd som triangel 2 måste ha för att få samma area som triangel 1.</p>'),
+        ],
+    },
+    '3.433': {
+        'ers': [
+            ('för varje konvex n-hörning.',
+             'för varje konvex \\(n\\)-hörning.'),
+            ('vinkelsumman i en n-hörning är',
+             'vinkelsumman i en \\(n\\)-hörning är'),
+        ],
+    },
+    '3.436': {
+        'ers': [
+            ('<p>Vilket alternativ ger rätt motivering till att',
+             '<p>Avgör vilket alternativ som ger rätt motivering till att'),
+            ('\\(\\angle 1=\\angle 2\\)?</p>',
+             '\\(\\angle 1=\\angle 2\\).</p>'),
+        ],
+    },
+    '3.437': {
+        'ers': [
+            ('<p>Vilket alternativ är ett motexempel som visar att påståendet är falskt?</p>',
+             '<p>Avgör vilket alternativ som är ett motexempel som visar att påståendet är falskt.</p>'),
+        ],
+    },
+    '3.506': {
+        'ers': [
+            ('a) Är påstående I sant eller falskt?<br>b) Är påstående II sant eller falskt? Ge ett motexempel om påståendet är falskt.<br>c) Formulera omvändningen till påstående I. Är omvändningen sann? Motivera ditt svar.',
+             'a) Avgör om påstående I är sant eller falskt.<br>b) Avgör om påstående II är sant eller falskt. Ge ett motexempel om påståendet är falskt.<br>c) Formulera omvändningen till påstående I och avgör om den är sann. Motivera ditt svar.'),
+            ('<p>Är påstående I sant eller falskt?</p>',
+             '<p>Avgör om påstående I är sant eller falskt.</p>'),
+            ('<p>Är påstående II sant eller falskt? Ge ett motexempel om påståendet är falskt.</p>',
+             '<p>Avgör om påstående II är sant eller falskt. Ge ett motexempel om påståendet är falskt.</p>'),
+            ('<p>Formulera omvändningen till påstående I. Är omvändningen sann? Motivera ditt svar.</p>',
+             '<p>Formulera omvändningen till påstående I och avgör om den är sann. Motivera ditt svar.</p>'),
+        ],
+    },
+    '3.2122': {
+        'ers': [
+            ('Vilket tal är ett motexempel som visar att påståendet är falskt?</p>',
+             'Avgör vilket av talen som är ett motexempel som visar att påståendet är falskt.</p>'),
+        ],
+    },
+    '3.2123': {
+        'ers': [
+            ('Vilket är det omvända påståendet?</p>',
+             'Avgör vilket som är det omvända påståendet.</p>'),
+        ],
+    },
+    '3.2124': {
+        'ers': [
+            ('Vilken fyrhörning är ett motexempel till det omvända påståendet?</p>',
+             'Avgör vilken fyrhörning som är ett motexempel till det omvända påståendet.</p>'),
+        ],
+    },
+    '3.2125': {
+        'ers': [
+            ('Vilket steg avslutar beviset?</p>',
+             'Avgör vilket steg som avslutar beviset.</p>'),
+        ],
+    },
+    '3.2126': {
+        'ers': [
+            ('Vilket alternativ är ett bevis för påståendet?</p>',
+             'Avgör vilket alternativ som är ett bevis för påståendet.</p>'),
+        ],
+    },
+    '3.2127': {
+        'ers': [
+            ('<p>Villkoret är att en fyrhörning har fyra räta vinklar. Vad gäller om villkoret när frågan är om fyrhörningen är en kvadrat?</p>',
+             '<p>Villkoret är att en fyrhörning har fyra räta vinklar. Avgör om villkoret är nödvändigt eller tillräckligt för att fyrhörningen ska vara en kvadrat.</p>'),
+        ],
+    },
+    '3.2128': {
+        'ers': [
+            ('Hur stor är vinkelsumman i en sexhörning?</p>',
+             'Bestäm vinkelsumman i en sexhörning.</p>'),
+        ],
+    },
+    '3.2129': {
+        'ers': [
+            ('Vilket av alternativen ger ett korrekt bevis?</p>',
+             'Avgör vilket av alternativen som ger ett korrekt bevis.</p>'),
+        ],
+    },
+    '3.2130': {
+        'ers': [
+            ('<p>I vilket steg blir det fel?</p>',
+             '<p>Avgör i vilket steg det blir fel.</p>'),
+        ],
+    },
+    '3.2166': {
+        'ers': [
+            ('<p>Hur ska beviset bedömas?</p>',
+             '<p>Avgör hur beviset ska bedömas.</p>'),
+        ],
+    },
+    '3.2167': {
+        'ers': [
+            ('<p>Vilken pil ska stå mellan de två påståendena, där det vänstra står först?</p>',
+             '<p>Avgör vilken pil som ska stå mellan de två påståendena, där det vänstra står först.</p>'),
+        ],
+    },
+    '3.2168': {
+        'ers': [
+            ('Vem har rätt?</p>',
+             'Avgör vem som har rätt.</p>'),
+        ],
+    },
+})
