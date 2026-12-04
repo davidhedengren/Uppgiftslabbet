@@ -22,3 +22,4 @@ förmågorna är korrekt taggade i varje uppgift.” Ordning: Ma2 först (underv
 | Datum | Bank | Område | Språk | Förmågor | Anmärkning |
 |---|---|---|---:|---:|---|
 | 2026-12-04 | ma2 | multiplicera_parenteser | 5 | 5 av 46 | Endast svar krävs (1.83), x-termen som direkt fråga (1.1004), enhet ur frågan (1.1007, 1.1092), ramen utan parentes (1.1100). Resonemang bort där ingen motivering efterfrågas (1.02, 1.04, 1.244, 1.330), procedur till i beviset 1.331. 1.1096 och 1.1099 behåller problemlösning (2026-11-24). |
+| 2026-12-04 | ma2 | konjugatregeln | 11 | 8 av 45 | ”miniräknare” heter ”räknare” (1.338, 1.339, 1.1115, 1.1117), 1.1219 är en direkt uppmaning, svarsordningen i 1.333 står i kgInstruktion. Resonemang bort där ingen motivering efterfrågas (2.666, 2.670, 2.672, 1.1119, 1.333, 1.338); procedur till i problemlösningsuppgifterna 1.333, 1.338, 1.339 och 1.1120. |

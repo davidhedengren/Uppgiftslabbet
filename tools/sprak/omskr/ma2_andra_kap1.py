@@ -12,3 +12,15 @@ R = {
     '1.1100': {'ers': [(r'Teckna ramens area (bara ramen) som ett förenklat polynom.',
                         r'Teckna ett förenklat polynom för arean av bara ramen, utan tavlan.')]},
 }
+R.update({
+    # konjugatregeln
+    '1.338': {'ers': [(r'<p>Beräkna utan miniräknare</p>', r'<p>Beräkna utan räknare</p>')]},
+    '1.339': {'ers': [(r'Bestäm de två primtalen utan miniräknare.', r'Bestäm de två primtalen utan räknare.')]},
+    '1.1115': {'ers': [(r'utan miniräknare med hjälp av konjugatregeln.', r'utan räknare med hjälp av konjugatregeln.')]},
+    '1.1117': {'ers': [(r'\(2026^2-2024^2\) utan miniräknare.', r'\(2026^2-2024^2\) utan räknare.')]},
+    '1.1219': {'ers': [(r'Hur kan du snabbt räkna ut \(1{,}1\cdot0{,}9\) med konjugatregeln? Ange produkten.',
+                        r'Beräkna \(1{,}1\cdot0{,}9\) med hjälp av konjugatregeln.')]},
+    '1.333': {'ers': [(r'Bestäm båda lösningarna. Ange först lösningen med det största \(x\)-värdet.',
+                       r'Bestäm båda lösningarna.')],
+              'kg': 'Skriv först lösningen med det största \\(x\\)-värdet.'},
+})
