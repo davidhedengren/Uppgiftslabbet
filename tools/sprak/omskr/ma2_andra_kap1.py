@@ -120,3 +120,11 @@ R.update({
                        r'<p>Tre tal \(a\), \(b\) och \(c\) har summan 24. Talet \(b\) är 8, och \(c\) är 4 större än \(a\). Bestäm \(a\) och \(c\).</p>')]},
     '1.1183': {'ers': [(r'<p>I systemet nedan är x och z kända. Bestäm y.</p>', r'<p>I systemet nedan är \(x\) och \(z\) kända. Bestäm \(y\).</p>')]},
 })
+R.update({
+    # ekvationssystem_tillampningar
+    '1.38': {'ers': [(r'fortfarande ska vara 18 liter? Motivera.</p>', r'fortfarande ska vara 18 liter? Motivera ditt svar.</p>')]},
+    '1.951': {'ers': [(r'Låt x vara antalet vuxenbiljetter och y antalet barnbiljetter.', r'Låt \(x\) vara antalet vuxenbiljetter och \(y\) antalet barnbiljetter.')]},
+    '1.960': {'ers': [(r'Kostnaden y kr för x besök ges av', r'Kostnaden \(y\) kr för \(x\) besök ges av')]},
+    '1.963': {'ers': [(r'månadskostnaden y kr för två mobilabonnemang när man använder x GB data.', r'månadskostnaden \(y\) kr för två mobilabonnemang när man använder \(x\) GB data.')]},
+    '1.966': {'ers': [(r'Vad betyder x?</p>', r'Vad betyder \(x\)?</p>')]},
+})
