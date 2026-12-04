@@ -97,3 +97,11 @@ R.update({
     '2.1101': {'ers': [(r'utan miniräknare.', r'utan räknare.')]},
     '2.1103': {'ers': [(r'utan miniräknare.', r'utan räknare.')]},
 })
+R.update({
+    # exponentialekvationer
+    '2.261': {'ers': [(r'<p>a) Bestäm startvärdet C.</p><p>b) Bestäm förändringsfaktorn a.</p>', r'<p>a) Bestäm startvärdet \(C\).</p><p>b) Bestäm förändringsfaktorn \(a\).</p>')]},
+    '2.622': {'ers': [(r'samtidigt?</p><p>Avrunda tider till tiondels minuter och temperaturen till hela grader.</p>', r'samtidigt?</p>')],
+              'kg': 'Avrunda tider till tiondels minuter och temperaturen till hela grader.'},
+    '2.712': {'ers': [(r'Hur många körningar får Arvid då som svar?', r'Hur många körningar får hon då som svar?')]},
+    '2.713': {'ers': [(r'Tiden t mäts i veckor', r'Tiden \(t\) mäts i veckor')]},
+})
