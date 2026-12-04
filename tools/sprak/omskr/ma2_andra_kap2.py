@@ -43,3 +43,11 @@ R.update({
     '2.310': {'ers': [(r'b) Bestäm x-koordinaten för maximipunkten.</p>', r'b) Bestäm \(x\)-koordinaten för maximipunkten.</p>'),
                       (r'<p>Bestäm maximipunktens x-koordinat.</p>', r'<p>Bestäm maximipunktens \(x\)-koordinat.</p>')]},
 })
+R.update({
+    # fran_graf_till_formel
+    '2.47': {'ers': [(r'och skär x-axeln vid \(x=0\).', r'och skär \(x\)-axeln vid \(x=0\).')]},
+    '2.327': {'ers': [(r'Grafen skär y-axeln i punkten', r'Grafen skär \(y\)-axeln i punkten')]},
+    '2.329': {'ers': [(r'skär y-axeln vid 6', r'skär \(y\)-axeln vid 6')]},
+    '2.1058': {'ers': [(r'Vilket x-värde har parabelns symmetrilinje?', r'Vilket \(x\)-värde har parabelns symmetrilinje?')]},
+    '2.1059': {'ers': [(r'Den skär y-axeln i 8.', r'Den skär \(y\)-axeln i 8.')]},
+})
