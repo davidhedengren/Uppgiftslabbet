@@ -504,3 +504,30 @@ R.update({
     '2.1081': {'ers': [(r'får man 10. Vilket kan talet vara?</p>', r'får man 10. Bestäm vilka värden talet kan ha.</p>')]},
     '2.1084': {'ers': [(r'Hur lång är sidan?</p>', r'Bestäm dukens sidlängd.</p>')]},
 })
+
+# samband_roter_koefficienter
+R.update({
+    '2.75': {'ers': [(r'har heltalsrötter som skiljer 3 från varandra.', r'har två heltalsrötter vars skillnad är 3.')]},
+    '2.104': {'ers': [(r'har två positiva heltalsrötter som skiljer 5 från varandra.', r'har två positiva heltalsrötter vars skillnad är 5.')]},
+    '2.114': {'ers': [(r'har två positiva heltalsrötter som skiljer 2 från varandra.', r'har två positiva heltalsrötter vars skillnad är 2.')]},
+    '2.272': {'ers': [(r'har heltalsrötter som skiljer 1 från varandra.', r'har två heltalsrötter vars skillnad är 1.')]},
+    '2.492': {'ers': [(r'har två rötter som skiljer sig med 2 och tillsammans har summan 10.', r'har två rötter vars skillnad är 2 och vars summa är 10.')]},
+    '2.154': {'ers': [(r'<p>Visa att symmetrilinjen alltid ligger mitt emellan nollställena, alltså vid</p>', r'<p>Visa att symmetrilinjen ligger mitt emellan nollställena, det vill säga att den är</p>')]},
+    '2.610': {'ers': [(r'<p>Vilken andragradsekvation har rötterna 2 och 5?</p>', r'<p>Bestäm en andragradsekvation som har rötterna 2 och 5.</p>')]},
+    '2.793': {'ers': [(r'<p>Figuren visar \(y=x^2+px+q\). Grafen', r'<p>Figuren visar grafen till \(y=x^2+px+q\). Grafen')]},
+    '2.794': {'ers': [(r'Vilken \(x\)-koordinat har parabelns symmetrilinje (mitt emellan rötterna)? Lös utan att bestämma rötterna.</p>',
+                       r'Bestäm, utan att lösa ekvationen, symmetrilinjens \(x\)-koordinat för grafen till \(y=x^2-10x+21\).</p>')]},
+    '2.795': {'ers': [(r'Vad kan du säga om rötterna utan att lösa ekvationen?</p>',
+                       r'Avgör, utan att lösa ekvationen, om rötterna är positiva eller negativa. Motivera ditt svar.</p>')]},
+    '2.796': {'ers': [(r'<p>Figuren visar \(y=x^2-6x+5\) (heldragen)', r'<p>Figuren visar graferna till \(y=x^2-6x+5\) (heldragen)')]},
+    '2.1027': {'ers': [(r'har dubbelroten 3, alltså bara lösningen \(x=3\).', r'har dubbelroten 3, det vill säga bara lösningen \(x=3\).')]},
+    '2.1028': {'ers': [(r'<p>Vad är produkten av rötterna till \(x^2+3x-10=0\)? (Lös inte ekvationen.)</p>',
+                        r'<p>Bestäm produkten av rötterna till ekvationen \(x^2+3x-10=0\) utan att lösa den.</p>')]},
+    '2.1029': {'ers': [(r'<p>Vad är summan av rötterna till \(x^2+5x+2=0\)? (Lös inte ekvationen.)</p>',
+                        r'<p>Bestäm summan av rötterna till ekvationen \(x^2+5x+2=0\) utan att lösa den.</p>')]},
+    '2.1030': {'ers': [(r'har två rötter. Vilken är deras produkt?</p>', r'har två rötter. Bestäm rötternas produkt.</p>')]},
+    '2.1031': {'ers': [(r'<p>Vilken ekvation har rötterna \(-2\) och \(-5\)?</p>', r'<p>Bestäm en ekvation på formen \(x^2+px+q=0\) som har rötterna \(-2\) och \(-5\).</p>')]},
+    '2.1034': {'ers': [(r'skär x-axeln i', r'skär \(x\)-axeln i'), (r'<p>Vilket värde har \(q\)?</p>', r'<p>Bestäm \(q\).</p>')]},
+    '2.1035': {'ers': [(r'har två rötter. Vad kan du säga om dem utan att lösa ekvationen?</p>',
+                        r'har två rötter. Avgör, utan att lösa ekvationen, om rötterna är positiva eller negativa. Motivera ditt svar.</p>')]},
+})
