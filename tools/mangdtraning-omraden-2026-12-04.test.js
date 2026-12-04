@@ -626,3 +626,25 @@ test('Ma5 partiell_integration: 3.363–3.370 räknas om med numerisk integratio
   assert.match(q5('3.363').alternativ.find((x) => x.ratt).txt, /u=x\\\)/);
   assert.match(q5('3.364').alternativ.find((x) => x.ratt).txt, /u=\\ln x/);
 });
+
+test('Ma4 andragradsekv_komplexa: 4.678–4.685 löser rätt ekvationer med komplexa rötter', () => {
+  for (let n = 678; n <= 685; n++) {
+    const q = q2(`4.${n}`);
+    assert.equal(q.omr, 'andragradsekv_komplexa', q.id);
+    assert.equal(q.tillagd, 'mängdträning 2026-12-04');
+    assert.ok([1, 2].includes(q.traningsniva), q.id);
+    assert.equal(q.miniräknare, false, q.id);
+  }
+  // pq-formeln: (p/2)² − q < 0 ger rötterna −p/2 ± i·√(q − (p/2)²).
+  const rotter = (p, q) => [-p / 2, Math.sqrt(q - (p / 2) ** 2)];
+  assert.equal(q2('4.678').alternativ.find((a) => a.ratt).txt, '\\(z^2+2z+5=0\\)');
+  assert.equal(q2('4.679').rättSvar, '7*i');
+  assert.match(q2('4.680').alternativ.find((a) => a.ratt).txt, /^Ja/);
+  assert.deepEqual(sorterad(q2('4.681').rättSvar), ['3+4*i', '3-4*i']);
+  assert.equal(q2('4.682').rättSvar, -rotter(-2, 17)[1]);
+  assert.deepEqual(rotter(6, 13), [-3, 2]);
+  assert.match(q2('4.683').alternativ.find((a) => a.ratt).txt, /-3\\pm2i/);
+  assert.deepEqual(rotter(2, 10), [-1, 3]);
+  assert.equal(q2('4.684').alternativ.find((a) => a.ratt).txt, 'A och C');
+  assert.equal(rotter(2, q2('4.685').rättSvar)[1], 5);
+});

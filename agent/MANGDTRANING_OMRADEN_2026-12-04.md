@@ -380,3 +380,20 @@ Området hade inga kort på nivå 1, och korten på nivå 2 var nästan bara ”
 | 3.370 | Bestäm \(a\) och \(b\) så att \((ax+b)e^x\) är en primitiv funktion till \(xe^x\) | 2 | \(a=1\), \(b=-1\) |
 
 Inga svar krockar med områdets äldre svar. Kontroll: KaTeX gav 0 fel, två figurer justerades efter skärmdumpen (kurvan i 3.368 slutar vid \(\pi\), etiketterna i 3.369 krockade) och långa facitrader bröts för mobil. Bankvalidatorn har inga anmärkningar på de nya id:na.
+
+## Ma 4, Andragradsekvationer med komplexa lösningar (`andragradsekv_komplexa`, 14 → 22 kort på nivå 1–2)
+
+Området hade nästan bara ”Lös ekvationen \(z^2+pz+q=0\)”. De nya korten tränar när lösningarna inte är reella, roten ur ett negativt tal, prövning genom insättning, en ekvation som löses utan pq-formeln, rötternas läge i talplanet, felsökning i en elevlösning och att bestämma \(q\) baklänges.
+
+| Id | Sammanhang och vad som söks | Delmoment | Nivå | Svar |
+|---|---|---|---:|---|
+| 4.678 | Flerval: vilken av fyra ekvationer som saknar reella lösningar | ekvationer | 1 | \(z^2+2z+5=0\) |
+| 4.679 | Skriv \(\sqrt{-49}\) med \(i\) | ekvationer | 1 | \(7i\) |
+| 4.680 | Flerval: är \(2-i\) en lösning till \(z^2-4z+5=0\)? | ekvationer | 1 | ja |
+| 4.681 | \((z-3)^2=-16\) utan pq-formeln | ekvationer | 2 | \(3\pm4i\) |
+| 4.682 | \(z^2-2z+17=0\): imaginärdelen hos roten under den reella axeln | talplanet | 2 | \(-4\) |
+| 4.683 | Flerval: felet i Jonas lösning av \(z^2+6z+13=0\) | ekvationer | 2 | \(9-13\) räknat som 4 |
+| 4.684 | Flerval med figur: vilka två av fem punkter som är rötterna till \(z^2+2z+10=0\) | talplanet | 2 | A och C |
+| 4.685 | \(z^2+2z+q=0\) med imaginärdelarna \(\pm5\): bestäm \(q\) | ekvationer | 2 | 26 |
+
+Inga svar krockar med områdets äldre svar. Ingen uppgift kräver räknare. Kontroll: KaTeX gav 0 fel, tre långa facitrader bröts för mobil och bankvalidatorn har inga anmärkningar på de nya id:na.
