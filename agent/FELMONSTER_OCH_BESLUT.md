@@ -3992,3 +3992,7 @@ De 44 befintliga uppgifterna under ”Magnetism” handlar om kraft på strömf�
 Vid en böjd ledare i ett homogent fält adderas krafterna längs ledaren. I 3.573 ligger ledaren i ett plan vinkelrätt mot fältet, och avståndet mellan ändpunkterna kan läsas av med figurens skalstreck. I 3.576 är skillnaden mellan dynamometerns avläsningar vid strömvändning dubbla den magnetiska kraften. I 3.571 medföljer fältbredd, flödestäthet och figur till båda träningskorten.
 
 [Uppgifter och facit för utskrift](fy2-kraft-pa-ledare/Kraft-pa-ledare.pdf) · [Regressionstest](../tools/fy2-kraft-pa-ledare-2026-12-04.test.js)
+
+### Fysik 2 · homogent magnetfält vid ledaren (2026-12-04)
+
+I 3.170–3.172, 3.462, 3.464 och 3.465 såg fältet svagare ut i mitten därför att figurens fältpilar eller fältsymboler hade större mellanrum runt ledaren. Samma mall används i 3.161–3.172 och 3.460–3.467. Alla 20 figurer visar nu parallella fältlinjer med konstant avstånd eller ett regelbundet rutnät av kryss och punkter. Ledaren ritas framför fältet. Kontrollera avstånd, pilriktning och att fältet fortsätter på båda sidor om ledaren när liknande figurer konstrueras. [De sex rapporterade figurerna](fy2-kraft-pa-ledare/Homogena-magnetfalt.svg)
