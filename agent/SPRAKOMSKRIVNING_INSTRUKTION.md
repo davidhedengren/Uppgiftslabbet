@@ -35,11 +35,10 @@ lärarens egna prov:
 Gör så här:
 
 - Skriv ”med massan 2,0 kg” eller ”som väger 2,0 kg”, aldrig ”en kloss på 2,0 kg”.
-- Skriv ”horisontell/vertikal” i stället för ”vågrät/lodrät”, och ”står stilla”, ”från stillastående” eller
-  ”släpps” i stället för ”från vila”. (Obs, korpusjämförelsen 2026-12-04: läraren skriver själv ”från vila” när
-  något startar, ”till stillastående” när något stannar och ”står stilla en stund”. Banken har nu ”från
-  stillastående” 9 gånger per 10 000 ord mot lärarens 0,4. Regeln står kvar tills användaren har tagit ställning,
-  eftersom `tools/sprak-2026-11-17.test.js` och `tools/sprak/apply.py` stoppar ”från vila”.)
+- Skriv ”horisontell/vertikal” i stället för ”vågrät/lodrät”. Variera hur en start och ett stopp beskrivs, som
+  läraren gör: ”släpps”, ”startar från vila”, ”börjar åka”, ”bromsar till stillastående”, ”står stilla en
+  stund”. (Ändrat 2026-12-04: ”från vila” är inte längre förbjudet. Den gamla regeln gav banken ”från
+  stillastående” 9 gånger per 10 000 ord mot lärarens 0,4, vilket låter mekaniskt.)
 - Ställ frågan med ”Hur stor …?”, ”Vilken fart får …?”, ”Beräkna …” eller ”Hur lång tid …?”. Variera, och
   använd inte ”Bestäm” överallt.
 - Använd högst ett förbehåll, och sätt det sist: ”Bortse från luftmotståndet.” Ta bort förbehåll som inte ändrar
@@ -124,8 +123,24 @@ fysikfiler, B = banken):
 | ”från stillastående” (fysik) | – | 0,4 | 9 |
 | ”alltså” i uppgiftstexten | 0,4 | 0,2 / 0,3 | 3 / 2 |
 
-Bankens texter är alltså kortare och mer hackiga än lärarens och NP:s, ställer fler direkta frågor och har
-färre hänvisningar till figuren. Stilguiden ovan gäller fortfarande. Detta läggs till:
+Bankens texter är kortare och mer hackiga än lärarens och NP:s, ställer fler direkta frågor och har färre
+hänvisningar till figuren.
+
+**Det viktigaste är flytet (användarbeslut 2026-12-04).** Texten ska kännas naturlig och skriven av en lärare,
+inte maskinskriven eller AI-genererad. Punkterna nedan är tendenser att sträva mot och vanor att tona ned, inte
+förbud: en enstaka ”Hur många …?” eller ”Bestäm …” är helt i sin ordning. Det som avslöjar maskintext är
+upprepningen, när samma mening, samma byggnad eller samma förklarande ord kommer i uppgift efter uppgift. Läs
+varje omskriven uppgift högt och fråga dig: skulle läraren ha skrivit just så här på ett prov? Kännetecken på
+maskintext i banken:
+
+- korta staccatomeningar som radar upp data (”En bil kör 20 m/s. Den bromsar. Bromssträckan är 40 m.”);
+- samma meningsbyggnad i alla uppgifter i ett område, till exempel ”Bestäm …” eller ”Hur många …?” i varannan;
+- förklaringar som NP låter eleven se själv (”alltså”, ”dessutom”, ”i stället”, ”båda” och ”samma” i varje mening);
+- överdrivet exakta förbehåll och precisering av sådant som är självklart i sammanhanget;
+- ett namn som upprepas i varje mening i stället för ”hon/han”;
+- formuleringar som är korrekta men stela, där en lärare hade skrivit ett vardagligare ord.
+
+Stilguiden ovan gäller fortfarande. Detta läggs till:
 
 1. **Skriv hela meningar, inte telegramstil.** En situation beskrivs i en eller två sammanhängande meningar på
    10–15 ord, gärna med ”där”, ”som” och ”och”: ”Värdeminskningen för en personbil kan beskrivas med
@@ -153,13 +168,13 @@ färre hänvisningar till figuren. Stilguiden ovan gäller fortfarande. Detta l�
    tänker” när en motivering efterfrågas. ”Förklara …” används när själva förklaringen är uppgiften.
 7. **Fysik.** ”Bortse från luftmotstånd.” bara när det påverkar svaret och högst en gång per uppgift, sist (läraren
    skriver det sju gånger mer sällan än banken). Variera föremålen: låda, vagn, bil, sten, boll, namngivna saker;
-   ”kloss” sparsamt. Om ”från vila”, se anmärkningen i stilguiden ovan.
+   ”kloss” sparsamt. Variera beskrivningen av start och stopp (se stilguiden ovan).
 8. **Bankens egna vanor att dra ned på:** ”alltså”, ”ungefär/cirka” i frågan, ”i stället”, ”dessutom”, ”båda”
    och ”samma” i varje mening. De förklarar eller upprepar sådant som NP låter eleven se själv.
-9. **Svarsform i lärarens prov.** ”Endast svar krävs.”, ”Svara exakt.” och ”Svara med minst tre värdesiffror.”
-   är mycket vanliga i NP (33, 7 och 2 per 10 000 ord) och i lärarens prov. Beslutet 2026-11-23 att flytta sådana
-   instruktioner till `kgInstruktion` gäller ändå, med undantagen där (bland annat när svarsformen är det som
-   tränas). Ta upp med användaren innan detta ändras.
+9. **Svarsform.** ”Endast svar krävs.”, ”Svara exakt.” och ”Svara med minst tre värdesiffror.” är vanliga i NP
+   (33, 7 och 2 per 10 000 ord). Användaren 2026-12-04: tona ned dem; ytterst få uppgifter behöver ”Endast svar
+   krävs”. Beslutet 2026-11-23 att lägga svarsinstruktioner i `kgInstruktion` gäller alltså fortfarande, med
+   undantagen där (bland annat när svarsformen är det som tränas).
 
 Ändra inte banken bara utifrån tabellen. Fynden är heuristiska och ska verkställas för hand, område för område,
 enligt arbetsgången nedan.
