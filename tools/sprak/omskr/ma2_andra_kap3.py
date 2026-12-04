@@ -2275,3 +2275,243 @@ R.update({
         ],
     },
 })
+
+# geometri_problemlosning
+R.update({
+    '3.484': {
+        'ers': [
+            ('<p>Hur långt från den vänstra änden av bjälken står stödet? Kalla sträckan \\(x\\).</p>',
+             '<p>Bestäm avståndet \\(x\\) från bjälkens vänstra ände till stödet.</p>'),
+        ],
+    },
+    '3.531': {
+        'ers': [
+            ('<p>Hur lång är sidan \\(BC\\)?</p>',
+             '<p>Bestäm sidan \\(BC\\).</p>'),
+        ],
+    },
+    '3.532': {
+        'ers': [
+            ('<p>Hur stor är vinkeln \\(ADC\\)?</p>',
+             '<p>Bestäm vinkeln \\(ADC\\).</p>'),
+        ],
+    },
+    '3.534': {
+        'ers': [
+            ('<p>Hur lång är höjden \\(AH\\)?</p>',
+             '<p>Bestäm höjden \\(AH\\).</p>'),
+        ],
+    },
+    '3.535': {
+        'ers': [
+            ('<p>Hur lång är sträckan \\(BD\\)?</p>',
+             '<p>Bestäm sträckan \\(BD\\).</p>'),
+        ],
+    },
+    '3.536': {
+        'ers': [
+            ('<p>Hur långt är det från \\(O\\) till sidan \\(CD\\)? Avståndet mäts vinkelrätt mot \\(CD\\).</p>',
+             '<p>Bestäm det vinkelräta avståndet från \\(O\\) till sidan \\(CD\\).</p>'),
+        ],
+    },
+    '3.537': {
+        'ers': [
+            ('<p>Hur stor är vinkeln \\(OAB\\)?</p>',
+             '<p>Bestäm vinkeln \\(OAB\\).</p>'),
+        ],
+    },
+    '3.538': {
+        'ers': [
+            ('<p>Vilken är den största area rektangeln kan ha?</p>',
+             '<p>Bestäm den största area som rektangeln kan ha.</p>'),
+        ],
+    },
+    '3.539': {
+        'ers': [
+            ('<p>Hur stor är vinkeln \\(ACB\\)?</p>',
+             '<p>Bestäm vinkeln \\(ACB\\).</p>'),
+        ],
+    },
+    '3.540': {
+        'ers': [
+            ('<p>Hur långt är avståndet \\(OH\\)?</p>',
+             '<p>Bestäm avståndet \\(OH\\).</p>'),
+        ],
+    },
+    '3.541': {
+        'ers': [
+            ('<p>Hur lång är hela kordan \\(CD\\)?</p>',
+             '<p>Bestäm längden av hela kordan \\(CD\\).</p>'),
+        ],
+    },
+    '3.543': {
+        'ers': [
+            ('<p>Hur stor är rektangelns area?</p>',
+             '<p>Bestäm rektangelns area.</p>'),
+        ],
+    },
+    '3.544': {
+        'ers': [
+            ('<p>Hur stor är cirkelns radie?</p>',
+             '<p>Bestäm cirkelns radie.</p>'),
+        ],
+    },
+    '3.545': {
+        'ers': [
+            ('<p>Hur stor är vinkeln \\(BAT\\), markerad med \\(x\\)?</p>',
+             '<p>Bestäm vinkeln \\(x=\\angle BAT\\).</p>'),
+        ],
+    },
+    '3.546': {
+        'ers': [
+            ('<p>Hur stor är arean av den färgade trapetsen?</p>',
+             '<p>Bestäm arean av den färgade trapetsen.</p>'),
+        ],
+    },
+    '3.548': {
+        'ers': [
+            ('<p>Hur stor är rombens area?</p>',
+             '<p>Bestäm rombens area.</p>'),
+        ],
+    },
+    '3.549': {
+        'ers': [
+            ('<p>Hur stor är arean av den färgade triangeln \\(ABD\\)?</p>',
+             '<p>Bestäm arean av den färgade triangeln \\(ABD\\).</p>'),
+        ],
+    },
+    '3.550': {
+        'ers': [
+            ('<p>Hur stor är cirkelns radie?</p>',
+             '<p>Bestäm cirkelns radie.</p>'),
+        ],
+    },
+    '3.551': {
+        'ers': [
+            ('\\(A=(-2;1)\\), \\(B=(6;1)\\) och \\(C=(2;7)\\)',
+             '\\(A=(-2,1)\\), \\(B=(6,1)\\) och \\(C=(2,7)\\)'),
+        ],
+    },
+    '3.552': {
+        'ers': [
+            ('<p>Hur stor är vinkeln \\(AIB\\), markerad med \\(x\\)?</p>',
+             '<p>Bestäm vinkeln \\(x=\\angle AIB\\).</p>'),
+        ],
+    },
+    '3.554': {
+        'ers': [
+            ('<p>Hur lång är sträckan \\(AE\\)?</p>',
+             '<p>Bestäm sträckan \\(AE\\).</p>'),
+        ],
+    },
+    '3.650': {
+        'ers': [
+            ('<p>Hur stor är vinkeln vid \\(B\\)?</p>',
+             '<p>Bestäm vinkeln vid \\(B\\).</p>'),
+        ],
+    },
+    '3.651': {
+        'ers': [
+            ('<p>Hur stor är randvinkeln \\(x\\)?</p>',
+             '<p>Bestäm randvinkeln \\(x\\).</p>'),
+        ],
+    },
+    '3.652': {
+        'ers': [
+            ('<p>En rät linje rör cirkeln i punkten \\(A\\). Linjen är alltså en tangent.',
+             '<p>En rät linje rör cirkeln i punkten \\(A\\), det vill säga linjen är en tangent.'),
+            ('<p>Hur stor är vinkeln mellan radien \\(OA\\) och tangenten?</p>',
+             '<p>Bestäm vinkeln mellan radien \\(OA\\) och tangenten.</p>'),
+        ],
+    },
+    '3.653': {
+        'ers': [
+            ('<p>Hur stor är tomtens area?</p>',
+             '<p>Bestäm tomtens area.</p>'),
+        ],
+    },
+    '3.654': {
+        'ers': [
+            ('<p>Hur stor är arean av den färgade triangeln \\(ABC\\)?</p>',
+             '<p>Bestäm arean av den färgade triangeln \\(ABC\\).</p>'),
+        ],
+    },
+    '3.655': {
+        'ers': [
+            ('<p>Hur stor är en basvinkel \\(x\\)?</p>',
+             '<p>Bestäm basvinkeln \\(x\\).</p>'),
+        ],
+    },
+    '3.656': {
+        'ers': [
+            ('<p>Hur stor är den fjärde vinkeln \\(x\\)?</p>',
+             '<p>Bestäm den fjärde vinkeln \\(x\\).</p>'),
+        ],
+    },
+    '3.657': {
+        'ers': [
+            ('<p>Hur stor är vinkeln \\(x\\)?</p>',
+             '<p>Bestäm vinkeln \\(x\\).</p>'),
+        ],
+    },
+    '3.659': {
+        'ers': [
+            ('<p>Vilken sats är enklast att använda?</p>',
+             '<p>Ange vilken sats som är enklast att använda.</p>'),
+        ],
+    },
+    '3.660': {
+        'ers': [
+            ('<p>Vilken sats ska du använda?</p>',
+             '<p>Ange vilken sats du ska använda.</p>'),
+        ],
+    },
+    '3.661': {
+        'ers': [
+            ('<p>Hur lång är rektangelns diagonal?</p>',
+             '<p>Bestäm rektangelns diagonal.</p>'),
+        ],
+    },
+    '3.2052': {
+        'ers': [
+            ('Vilken sats använder du?</p>',
+             'Ange vilken sats du använder.</p>'),
+        ],
+    },
+    '3.2097': {
+        'ers': [
+            ('Hur stor är vinkeln \\(x\\) i nocken, högst upp?</p>',
+             'Bestäm vinkeln \\(x\\) i nocken, högst upp.</p>'),
+        ],
+    },
+    '3.2098': {
+        'ers': [
+            ('Hur stor är drakens area?</p>',
+             'Bestäm drakens area.</p>'),
+        ],
+    },
+    '3.2100': {
+        'ers': [
+            ('Hur stor är glasytan?</p>',
+             'Bestäm glasytans area.</p>'),
+        ],
+    },
+    '3.2101': {
+        'ers': [
+            ('Skivan får alltså inte lutas bakåt genom dörren. Går det?</p>',
+             'Skivan får inte lutas bakåt genom dörren. Avgör om det går. Motivera ditt svar.</p>'),
+        ],
+    },
+    '3.2157': {
+        'ers': [
+            ('<p>Hur stor är den minsta vinkeln mellan timvisaren och minutvisaren när klockan är exakt 5?</p>',
+             '<p>Bestäm den minsta vinkeln mellan timvisaren och minutvisaren när klockan är exakt 5.</p>'),
+        ],
+    },
+    '3.2159': {
+        'ers': [
+            ('Hur stor är triangelns area?</p>',
+             'Bestäm triangelns area.</p>'),
+        ],
+    },
+})
