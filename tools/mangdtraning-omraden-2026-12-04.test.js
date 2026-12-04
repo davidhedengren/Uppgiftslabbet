@@ -509,3 +509,25 @@ test('Ma4 grafiska_metoder: 4.662–4.669 räknas om med areor och numerisk inte
   };
   near(q2('4.668').rättSvar, integ(v, 0, 16, 64000), 1e-3, '4.668');
 });
+
+test('Ma4 avlasa_rita: 4.670–4.677 räknas om med avstånd i komplexa talplanet', () => {
+  const abs = (a, b) => Math.hypot(a, b);
+  for (let n = 670; n <= 677; n++) {
+    const q = q2(`4.${n}`);
+    assert.equal(q.omr, 'avlasa_rita', q.id);
+    assert.equal(q.kap, 5, q.id);
+    assert.equal(q.tillagd, 'mängdträning 2026-12-04');
+    assert.ok([1, 2].includes(q.traningsniva), q.id);
+  }
+  const ratt = (id) => q2(id).alternativ.find((a) => a.ratt).txt;
+  assert.match(ratt('4.670'), /\|z\|\\le4/);
+  near(q2('4.671').rättSvar, abs(7 - 1, 10 - 2), 1e-12, '4.671');
+  assert.ok(abs(1 - -1, 4 - 2) < 3);
+  assert.match(ratt('4.672'), /^Ja, avståndet är ungefär 2,8 km/);
+  near(q2('4.673').rättSvar, (2 + 6) / 2, 0, '4.673');
+  near(q2('4.674').rättSvar, abs(3, -4), 1e-12, '4.674');
+  assert.match(ratt('4.675'), /1\\le\|z-2i\|\\le3/);
+  assert.deepEqual(sorterad(q2('4.676').rättSvar), [-4, 4]);
+  for (const b of q2('4.676').rättSvar) near(abs(-3, b), 5, 1e-12, '4.676');
+  assert.match(ratt('4.677'), /\|z\+1-3i\|=2/);
+});

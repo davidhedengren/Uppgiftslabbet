@@ -295,3 +295,20 @@ Området hade mest ”beräkna arean under linjen …” utan sammanhang. De nya
 | 4.669 | Geometrisk area mellan \(y=2-x\) och x-axeln, \(0\le x\le5\) | geometrisk area | 2 | 6,5 |
 
 Inga svar krockar med andra kort i området (4.666 ändrades från \(b=6\) av det skälet). Kontroll: KaTeX gav 0 fel, tre figurer justerades efter skärmdumpen (kurvor som fortsatte förbi området, skalan som avslöjade \(b\)) och bankvalidatorn har inga anmärkningar.
+
+## Ma4, Avläsa och rita i komplexa talplanet (`avlasa_rita`, 11 → 19 kort i elevträningen på nivå 1–2)
+
+Området hade nästan bara ”Beskriv mängden \(|z-c|=r\)”. De nya korten tolkar absolutbeloppet som avstånd i figurer och sammanhang. Området ligger i kapitel 5 men har id:n 4.x, så byggskriptet fick en valfri `IDPREFIX` i modulen.
+
+| Id | Sammanhang och vad som söks | Delmoment | Nivå | Svar |
+|---|---|---|---:|---|
+| 4.670 | Flerval: villkoret för en skuggad cirkelskiva kring origo | tolka figurer | 1 | \(\lvert z\rvert\le4\) |
+| 4.671 | Fyr och segelbåt på en karta: avståndet | ortslinjer | 1 | 10 km |
+| 4.672 | Flerval: ser båten fyrens ljus (räckvidd 3 km)? | ortslinjer | 2 | ja, ungefär 2,8 km |
+| 4.673 | Två mobilmaster i 2 och 6: realdelen för punkterna lika långt från båda | ortslinjer | 2 | 4 |
+| 4.674 | Cirkel med medelpunkten \(3-4i\) genom origo: radien | ortslinjer | 1 | 5 |
+| 4.675 | Flerval: ring kring \(2i\) med radierna 1 och 3 | tolka figurer | 2 | \(1\le\lvert z-2i\rvert\le3\) |
+| 4.676 | Cirkeln \(\lvert z-3\rvert=5\) skär den imaginära axeln: imaginärdelarna | ortslinjer | 2 | 4 och −4 |
+| 4.677 | Flerval: cirkeln \(\lvert z\rvert=2\) flyttas till medelpunkten \(-1+3i\) | tolka figurer | 2 | \(\lvert z+1-3i\rvert=2\) |
+
+Alla flerval har en kommentar till varje felaktigt alternativ (fel tecken på medelpunkten, saknat hål, radien i kvadrat, summan av koordinatskillnaderna). Kontroll: KaTeX gav 0 fel och bankvalidatorn har inga anmärkningar. Svaret 5 på 4.674 delas med 4.589, som är en annan uppgiftstyp (största värdet av \(\lvert z+3\rvert\)).

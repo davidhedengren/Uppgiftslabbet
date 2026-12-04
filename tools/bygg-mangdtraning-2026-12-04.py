@@ -59,8 +59,9 @@ def main():
     if any(q.get('tillagd') == MARK and q.get('omr') == m.OMR for q in bank):
         print('redan inlagda:', m.OMR)
         return []
-    nr = max(int(q['id'].split('.')[1]) for q in bank if q['id'].startswith(f'{m.KAP}.'))
-    nya = [bygg(m, u, f'{m.KAP}.{nr + 1 + i}') for i, u in enumerate(m.UPPG)]
+    pre = getattr(m, 'IDPREFIX', m.KAP)  # id-prefixet är det gamla kapitlet när området har flyttats
+    nr = max(int(q['id'].split('.')[1]) for q in bank if q['id'].startswith(f'{pre}.'))
+    nya = [bygg(m, u, f'{pre}.{nr + 1 + i}') for i, u in enumerate(m.UPPG)]
     assert not {q['id'] for q in bank} & {q['id'] for q in nya}
     print(len(nya), 'uppgifter', f'{nya[0]["id"]}–{nya[-1]["id"]}', m.BANK, m.OMR)
     if '--skriv' in sys.argv:
