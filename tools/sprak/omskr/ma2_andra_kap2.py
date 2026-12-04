@@ -609,3 +609,29 @@ R.update({
     '2.799': {'ers': [(r'<p>Tabellen visar tre funktioner A, B och C. En av dem är en exponentialfunktion. Vilken?</p>',
                        r'<p>I tabellen visas värden för tre funktioner A, B och C. En av dem är en exponentialfunktion. Avgör vilken.</p>')]},
 })
+
+# mer_om_andragradsekvationer
+R.update({
+    '2.153': {'ers': [(r'<p>För vilka värden på konstanten \(a\) har ekvationen</p>', r'<p>Bestäm för vilka värden på konstanten \(a\) som ekvationen</p>'),
+                      (r'<p>två olika positiva rötter?</p>', r'<p>har två olika positiva rötter.</p>')]},
+    '2.168': {'ers': [(r'<p>För vilket värde på \(a\) har ekvationen \(x^2-6x+a=0\) exakt en reell lösning?</p>',
+                       r'<p>Bestäm \(a\) så att ekvationen \(x^2-6x+a=0\) har exakt en reell lösning.</p>')]},
+    '2.451': {'ers': [(r'<p>För vilka heltal \(k\) har ekvationen \(x^2-kx+12=0\) två positiva heltalsrötter?</p>',
+                       r'<p>Bestäm alla heltal \(k\) för vilka ekvationen \(x^2-kx+12=0\) har två positiva heltalsrötter.</p>')]},
+    '2.620': {'ers': [(r'<p>Bestäm deras lutningar \(k\) exakt. Börja med att sätta linjens och parabelns uttryck lika.</p>',
+                       r'<p>Bestäm de två linjernas lutningar \(k\).</p>')],
+              'd': {'c': {'kg': 'Svara exakt.'}}},
+    '2.630': {'ers': [(r'<p>Funktionerna</p><p>\[f(x)=x^2-6x+5\]</p><p>och</p><p>\[g(x)=kx-4\]</p><p>beror på parametern \(k\).</p>',
+                       r'<p>För funktionerna \(f\) och \(g\) gäller att \(f(x)=x^2-6x+5\) och \(g(x)=kx-4\), där \(k\) är en konstant.</p>'),
+                      (r'<p>\(f(x)=x^2-6x+5\) och \(g(x)=kx-4\).</p>',
+                       r'<p>För funktionerna \(f\) och \(g\) gäller att \(f(x)=x^2-6x+5\) och \(g(x)=kx-4\), där \(k\) är en konstant.</p>')]},
+    '2.787': {'ers': [(r'<p>Figuren visar \(y=x^2-4x+1\) med vertex i \((2,\,-3)\). För vilka värden på \(k\) har ekvationen \(x^2-4x+1=k\) två lösningar?</p>',
+                       r'<p>Figuren visar grafen till \(y=x^2-4x+1\), som har sin minimipunkt i \((2,\,-3)\). Bestäm för vilka värden på \(k\) som ekvationen \(x^2-4x+1=k\) har två lösningar.</p>')]},
+    '2.789': {'ers': [(r'och får \(x=6\). Vad är fel?</p>', r'och får \(x=6\). Förklara vad Viktor gör fel.</p>')]},
+    '2.791': {'ers': [(r'Vid vilka tidpunkter är bollen 16 m över marken?</p>', r'Bestäm vid vilka tidpunkter bollen är 16 m över marken.</p>')]},
+    '6.14': {'ers': [(r'<p>Vilket värde ska \(k\) ha för att \(x^2-8x+k=0\) ska ha exakt en reell lösning?</p>',
+                      r'<p>Bestäm \(k\) så att ekvationen \(x^2-8x+k=0\) har exakt en reell lösning.</p>')]},
+    '2.1041': {'ers': [(r'<p>Vilka värden på x uppfyller \((x+2)^2=25\)?</p>', r'<p>Lös ekvationen \((x+2)^2=25\).</p>')]},
+    '2.1042': {'ers': [(r'<p>För vilka x blir produkten \((2x-1)(x+3)\) lika med noll?</p>', r'<p>Bestäm för vilka \(x\) produkten \((2x-1)(x+3)\) är lika med noll.</p>')]},
+    '2.1045': {'ers': [(r'nudda x-axeln', r'nudda \(x\)-axeln')]},
+})
