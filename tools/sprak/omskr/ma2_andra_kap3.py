@@ -1053,3 +1053,256 @@ R.update({
         ],
     },
 })
+
+# kordasatsen_biskarningssatsen
+R.update({
+    '3.59': {
+        'ers': [
+            ('<p>Två kordor skär varandra i punkten P.</p>',
+             '<p>Två kordor skär varandra i punkten \\(P\\).</p>'),
+            ('<p>Bestäm x exakt och förklara varför bara en lösning kan användas i figuren.</p>',
+             '<p>Bestäm \\(x\\) och förklara varför bara en lösning kan användas i figuren.</p>'),
+        ],
+        'kg': 'Svara exakt.',
+    },
+    '3.70': {
+        'ers': [
+            ('<p>Två kordor skär varandra i punkten P.</p>',
+             '<p>Två kordor skär varandra i punkten \\(P\\).</p>'),
+            ('<p>Bestäm x.</p>',
+             '<p>Bestäm \\(x\\).</p>'),
+        ],
+    },
+    '3.122': {
+        'ers': [
+            ('<p>Två kordor skär varandra i punkten P. Längderna är markerade i figuren.</p>',
+             '<p>Två kordor skär varandra i punkten \\(P\\). Längderna är markerade i figuren.</p>'),
+            ('<p>Bestäm x. Redovisa varför bara en av ekvationens lösningar är möjlig som längd.</p>',
+             '<p>Bestäm \\(x\\). Redovisa varför bara en av ekvationens lösningar är möjlig som längd.</p>'),
+        ],
+    },
+    '3.166': {
+        'ers': [
+            ('<p>Två kordor skär varandra i punkten P.</p>',
+             '<p>Två kordor skär varandra i punkten \\(P\\).</p>'),
+            ('<p>Bestäm x.</p>',
+             '<p>Bestäm \\(x\\).</p>'),
+        ],
+    },
+    '3.179': {
+        'ers': [
+            ('<p>Två kordor skär varandra i en punkt P inne i en cirkel. På den ena kordan är de två delarna \\(x\\) och \\(x+5\\). På den andra kordan är delarna 6 och 14.</p>',
+             '<p>Två kordor skär varandra i en punkt \\(P\\) inne i en cirkel. På den ena kordan är de två delarna \\(x\\) och \\(x+5\\). På den andra kordan är delarna 6 och 14.</p>'),
+        ],
+    },
+    '3.204': {
+        'ers': [
+            ('<p>Två kordor skär varandra i punkten P. Längderna är markerade i figuren.</p>',
+             '<p>Två kordor skär varandra i punkten \\(P\\). Längderna är markerade i figuren.</p>'),
+            ('<p>Bestäm x med en algebraisk metod och förklara vilken lösning som är rimlig.</p>',
+             '<p>Bestäm \\(x\\) med en algebraisk metod och förklara vilken lösning som är rimlig.</p>'),
+        ],
+    },
+    '3.447': {
+        'ers': [
+            ('<p>Kordorna AB och CD i en cirkel skär varandra i punkten P.</p>',
+             '<p>Kordorna \\(AB\\) och \\(CD\\) i en cirkel skär varandra i punkten \\(P\\).</p>'),
+            ('<p>Ledning: dra kordorna AC och DB och visa att trianglarna APC och DPB är likformiga.</p>',
+             '<p>Ledning: dra kordorna \\(AC\\) och \\(DB\\) och visa att trianglarna \\(APC\\) och \\(DPB\\) är likformiga.</p>'),
+        ],
+    },
+    '3.448': {
+        'ers': [
+            ('<p>Punkten P ligger utanför en cirkel. Från P dras två räta linjer (sekanter) som skär cirkeln. Den ena skär cirkeln i A och B, den andra i C och D, där A och C ligger närmast P.</p>',
+             '<p>Punkten \\(P\\) ligger utanför en cirkel. Från \\(P\\) dras två räta linjer (sekanter) som skär cirkeln. Den ena skär cirkeln i \\(A\\) och \\(B\\), den andra i \\(C\\) och \\(D\\), där \\(A\\) och \\(C\\) ligger närmast \\(P\\).</p>'),
+            ('<p>a) Visa att \\(PA\\cdot PB=PC\\cdot PD\\). Använd trianglarna PAD och PCB.<br>b) Antag att \\(PA=4\\) cm, \\(AB=5\\) cm och \\(PC=3\\) cm. Bestäm längden av kordan CD.</p>',
+             '<p>a) Visa att \\(PA\\cdot PB=PC\\cdot PD\\). Använd trianglarna \\(PAD\\) och \\(PCB\\).<br>b) Antag att \\(PA=4\\) cm, \\(AB=5\\) cm och \\(PC=3\\) cm. Bestäm längden av kordan \\(CD\\).</p>'),
+            ('<p>Visa att \\(PA\\cdot PB=PC\\cdot PD\\). Använd trianglarna PAD och PCB.</p>',
+             '<p>Visa att \\(PA\\cdot PB=PC\\cdot PD\\). Använd trianglarna \\(PAD\\) och \\(PCB\\).</p>'),
+            ('<p>Antag att \\(PA=4\\) cm, \\(AB=5\\) cm och \\(PC=3\\) cm. Bestäm längden av kordan CD.</p>',
+             '<p>Antag att \\(PA=4\\) cm, \\(AB=5\\) cm och \\(PC=3\\) cm. Bestäm längden av kordan \\(CD\\).</p>'),
+        ],
+    },
+    '3.449': {
+        'ers': [
+            ('<p>Vid en utgrävning hittas en bit av en rund tallrik. Arkeologen mäter kordan AB till 24 cm. Från kordans mittpunkt M är det 8 cm vinkelrätt ut till tallrikens kant.</p>',
+             '<p>Vid en utgrävning hittas en bit av en rund tallrik. Arkeologen mäter kordan \\(AB\\) till 24 cm. Från kordans mittpunkt \\(M\\) är det 8 cm vinkelrätt ut till tallrikens kant.</p>'),
+        ],
+    },
+    '3.450': {
+        'ers': [
+            ('<p>En cirkel har medelpunkten O och radien 10 cm. Punkten P ligger inne i cirkeln, 6 cm från O. Genom P dras en korda AB.</p>',
+             '<p>En cirkel har medelpunkten \\(O\\) och radien 10 cm. Punkten \\(P\\) ligger inne i cirkeln, 6 cm från \\(O\\). Genom \\(P\\) dras en korda \\(AB\\).</p>'),
+            ('<p>a) Bestäm produkten \\(PA\\cdot PB\\). Förklara varför den blir densamma för alla kordor genom P.<br>b) Hur lång är den kortaste kordan genom P?<br>c) En korda genom P har \\(PA=5\\) cm. Hur lång är kordan?</p>',
+             '<p>a) Bestäm produkten \\(PA\\cdot PB\\). Förklara varför den blir densamma för alla kordor genom \\(P\\).<br>b) Bestäm längden av den kortaste kordan genom \\(P\\).<br>c) En korda genom \\(P\\) har \\(PA=5\\) cm. Bestäm kordans längd.</p>'),
+            ('<p>Bestäm produkten \\(PA\\cdot PB\\). Förklara varför den blir densamma för alla kordor genom P.</p>',
+             '<p>Bestäm produkten \\(PA\\cdot PB\\). Förklara varför den blir densamma för alla kordor genom \\(P\\).</p>'),
+            ('<p>Det gäller att \\(PA\\cdot PB=64\\ \\text{cm}^2\\) för varje korda AB genom P.</p>',
+             '<p>Det gäller att \\(PA\\cdot PB=64\\ \\text{cm}^2\\) för varje korda \\(AB\\) genom \\(P\\).</p>'),
+            ('<p>Hur lång är den kortaste kordan genom P?</p>',
+             '<p>Bestäm längden av den kortaste kordan genom \\(P\\).</p>'),
+            ('<p>En korda genom P har \\(PA=5\\) cm. Hur lång är kordan?</p>',
+             '<p>En korda genom \\(P\\) har \\(PA=5\\) cm. Bestäm kordans längd.</p>'),
+        ],
+    },
+    '3.451': {
+        'ers': [
+            ('<p>Kordorna AB och CD skär varandra i punkten P. Kordan AB är 14 cm lång. På den andra kordan är \\(PC=3\\) cm och \\(PD=15\\) cm.</p>',
+             '<p>Kordorna \\(AB\\) och \\(CD\\) skär varandra i punkten \\(P\\). Kordan \\(AB\\) är 14 cm lång. På den andra kordan är \\(PC=3\\) cm och \\(PD=15\\) cm.</p>'),
+            ('<p>Bestäm längderna av de två delar som P delar kordan AB i.</p>',
+             '<p>Bestäm längderna av de två delar som \\(P\\) delar kordan \\(AB\\) i.</p>'),
+        ],
+    },
+    '3.452': {
+        'ers': [
+            ('<p>Två kordor AB och CD i en cirkel är vinkelräta mot varandra och skär varandra i P. Det gäller att \\(PA=2\\), \\(PB=6\\), \\(PC=3\\) och \\(PD=4\\) (längdenheter).</p>',
+             '<p>Två kordor \\(AB\\) och \\(CD\\) i en cirkel är vinkelräta mot varandra och skär varandra i \\(P\\). Det gäller att \\(PA=2\\), \\(PB=6\\), \\(PC=3\\) och \\(PD=4\\) (längdenheter).</p>'),
+        ],
+    },
+    '3.453': {
+        'ers': [
+            ('<p>En bro har formen av en cirkelbåge med radien 25 m. Avståndet mellan brofästena A och B är 40 m. Bågen är mindre än en halvcirkel.</p>',
+             '<p>En bro har formen av en cirkelbåge med radien 25 m. Avståndet mellan brofästena \\(A\\) och \\(B\\) är 40 m. Bågen är mindre än en halvcirkel.</p>'),
+        ],
+    },
+    '3.454': {
+        'ers': [
+            ('<p>Från punkten P utanför en cirkel dras en tangent som tangerar cirkeln i T. En linje från P genom medelpunkten O skär cirkeln i A och B. Det gäller att \\(PT=12\\) cm och \\(PA=8\\) cm.</p>',
+             '<p>Från punkten \\(P\\) utanför en cirkel dras en tangent som tangerar cirkeln i \\(T\\). En linje från \\(P\\) genom medelpunkten \\(O\\) skär cirkeln i \\(A\\) och \\(B\\). Det gäller att \\(PT=12\\) cm och \\(PA=8\\) cm.</p>'),
+        ],
+    },
+    '3.30': {
+        'ers': [
+            ('\\(a=4,5\\) cm och \\(b=8,0\\) cm',
+             '\\(a=4{,}5\\) cm och \\(b=8{,}0\\) cm'),
+        ],
+    },
+    '3.79': {
+        'ers': [
+            ('<p>Hur lång är den andra sömmens längre del \\(x\\)?</p>',
+             '<p>Bestäm längden \\(x\\) av den andra sömmens längre del.</p>'),
+        ],
+    },
+    '3.167': {
+        'ers': [
+            ('Är påståendet korrekt?</p>',
+             'Avgör om påståendet är korrekt. Motivera ditt svar.</p>'),
+        ],
+    },
+    '3.171': {
+        'ers': [
+            ('<p>Två kordor skär varandra i en cirkel. Vilken ekvation använder kordasatsen om delsträckorna på den ena kordan är 4 och \\(x\\), och på den andra 6 och 8?</p>',
+             '<p>Två kordor skär varandra i en cirkel. Delsträckorna på den ena kordan är 4 och \\(x\\), och på den andra 6 och 8. Teckna den ekvation som kordasatsen ger.</p>'),
+        ],
+    },
+    '3.315': {
+        'ers': [
+            ('<p>Hur lång är den längre delen \\(x\\)?</p>',
+             '<p>Bestäm längden \\(x\\) av den längre delen.</p>'),
+        ],
+    },
+    '3.340': {
+        'ers': [
+            ('<p>Vad har Sara gjort fel? Bestäm \\(x\\).</p>',
+             '<p>Förklara vad Sara har gjort fel och bestäm \\(x\\).</p>'),
+        ],
+    },
+    '3.360': {
+        'ers': [
+            ('Segmenten på den ena kordan är 2 och 6. På den andra är segmenten 3 och \\(x\\).',
+             'Delarna på den ena kordan är 2 och 6. På den andra är delarna 3 och \\(x\\).'),
+        ],
+    },
+    '3.510': {
+        'ers': [
+            ('<p>Hur lång är bron \\(AB\\)?</p>',
+             '<p>Bestäm längden av bron \\(AB\\).</p>'),
+        ],
+    },
+    '3.524': {
+        'ers': [
+            ('<p>Hur långt från \\(B\\) når stigen vägen?</p>',
+             '<p>Bestäm avståndet \\(BD\\) längs vägen.</p>'),
+        ],
+    },
+    '3.525': {
+        'ers': [
+            ('<p>Är \\(AD\\) bisektris till vinkeln \\(A\\)? Motivera ditt svar.</p>',
+             '<p>Avgör om \\(AD\\) är bisektris till vinkeln \\(A\\). Motivera ditt svar.</p>'),
+        ],
+    },
+    '3.613': {
+        'ers': [
+            ('<p>Hur stor är produkten \\(PC\\cdot PD\\)?</p>',
+             '<p>Bestäm produkten \\(PC\\cdot PD\\).</p>'),
+        ],
+    },
+    '3.614': {
+        'ers': [
+            ('<p>Vilken likhet gäller enligt kordasatsen?</p>',
+             '<p>Teckna den likhet som gäller enligt kordasatsen.</p>'),
+        ],
+    },
+    '3.617': {
+        'ers': [
+            ('<p>Hur lång är den okända delen \\(x\\)?</p>',
+             '<p>Bestäm \\(x\\).</p>'),
+        ],
+    },
+    '3.618': {
+        'ers': [
+            ('<p>Hur lång är delen \\(x\\)?</p>',
+             '<p>Bestäm \\(x\\).</p>'),
+        ],
+    },
+    '3.619': {
+        'ers': [
+            ('<p>När gäller kordasatsen \\(PA\\cdot PB=PC\\cdot PD\\)?</p>',
+             '<p>Figuren visar kordasatsen \\(PA\\cdot PB=PC\\cdot PD\\).</p>'),
+            ('<p>Vilket påstående stämmer?</p>',
+             '<p>Beskriv när kordasatsen gäller.</p>'),
+        ],
+    },
+    '3.621': {
+        'ers': [
+            ('<p>Hur lång är \\(BD\\)?</p>',
+             '<p>Bestäm \\(BD\\).</p>'),
+        ],
+    },
+    '3.622': {
+        'ers': [
+            ('<p>Hur lång är \\(AC\\)?</p>',
+             '<p>Bestäm \\(AC\\).</p>'),
+        ],
+    },
+    '3.2115': {
+        'ers': [
+            ('Staket träffar \\(BC\\) i \\(D\\). Hur lång är \\(BD\\)?</p>',
+             'Staketet träffar \\(BC\\) i \\(D\\). Bestäm \\(BD\\).</p>'),
+        ],
+    },
+    '3.2116': {
+        'ers': [
+            ('Vilken likhet ger bisektrissatsen?</p>',
+             'Avgör vilken likhet som bisektrissatsen ger.</p>'),
+        ],
+    },
+    '3.2118': {
+        'ers': [
+            ('Hur stor var bordsskivans radie?</p>',
+             'Bestäm bordsskivans radie.</p>'),
+        ],
+    },
+    '3.2119': {
+        'ers': [
+            ('Hur lång är kordan \\(AB\\)?</p>',
+             'Bestäm längden av kordan \\(AB\\).</p>'),
+        ],
+    },
+    '3.2121': {
+        'ers': [
+            ('Hur lång är kordan?</p>',
+             'Bestäm kordans längd.</p>'),
+        ],
+    },
+})
