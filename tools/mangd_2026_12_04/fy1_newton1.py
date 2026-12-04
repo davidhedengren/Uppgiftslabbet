@@ -83,7 +83,7 @@ def fig_gunga():
             + linje((180, 120), (146, 112), BLA, 2.2) + linje((180, 120), (214, 112), BLA, 2.2)
             + linje((180, 146), (196, 172), BLA, 2.2) + linje((180, 146), (166, 172), BLA, 2.2)
             + text(250, 92, 'kedja', 14, 'start', INK) + text(250, 160, '28 kg', 15, 'start', BLA, True))
-    return svg(340, 195, 'Ett barn med massan 28 kilogram sitter på en gunga som hänger i två lodräta kedjor.', inre)
+    return svg(340, 195, 'Ett barn med massan 28 kilogram sitter på en gunga som hänger i två vertikala kedjor.', inre)
 
 
 def fig_klatter():
@@ -175,21 +175,21 @@ UPPG = [
       'Rullmotståndet är 18 kN.', 'Farten är konstant. Vilka krafter bakåt måste tillsammans vara lika stora som kraften framåt?', 2,
       fig_tag(), raknare=False, formaga=('procedur', 'begrepp'), kg='Svara i kN.'),
     U('kraften i gungans kedjor', SNORE,
-      '<p>Ett barn med massan 28 kg sitter stilla på en gunga. Gungan hänger i två lodräta kedjor. Bortse från gungans egen massa.</p>{FIG}'
+      '<p>Ett barn med massan 28 kg sitter stilla på en gunga. Gungan hänger i två vertikala kedjor. Bortse från gungans egen massa.</p>{FIG}'
       '<p>Hur stor kraft verkar i varje kedja?</p>',
       Num(GUNGA, 'N', 0.01),
-      [givet('\\(m=28\\) kg, två lodräta kedjor som drar lika mycket. Sökt: kraften \\(F_k\\) i en kedja.'),
+      [givet('\\(m=28\\) kg, två vertikala kedjor som drar lika mycket. Sökt: kraften \\(F_k\\) i en kedja.'),
        S(FG, M('F_g=28\\ \\text{kg}\\cdot9{,}82\\ \\text{m/s}^2\\approx275\\ \\text{N}')),
-       S('Jämvikt lodrätt, kedjorna bär tyngden: \\(2F_k=F_g\\)', M('F_k=\\frac{275\\ \\text{N}}{2}\\approx1{,}4\\cdot10^2\\ \\text{N}'),
-         P('Kedjorna är lodräta, så hela deras kraft verkar uppåt och bär barnet tillsammans.'))],
+       S('Jämvikt i vertikal led, kedjorna bär tyngden: \\(2F_k=F_g\\)', M('F_k=\\frac{275\\ \\text{N}}{2}\\approx1{,}4\\cdot10^2\\ \\text{N}'),
+         P('Kedjorna är vertikala, så hela deras kraft verkar uppåt och bär barnet tillsammans.'))],
       'Kraften i varje kedja är ungefär 140 N.', 'Två kedjor delar på att bära barnets tyngd.', 2,
       fig_gunga(), formaga=('procedur',)),
     U('kraften på karbinhaken vid topprepsklättring', SNORE,
       '<p>En klättrare med massan 62 kg hänger stilla i ett rep. Repet går upp genom en karbinhake i taket och ner till en kompis '
-      'som säkrar. Båda repdelarna är lodräta. Bortse från friktionen i karbinhaken.</p>{FIG}'
+      'som säkrar. Båda repdelarna är vertikala. Bortse från friktionen i karbinhaken.</p>{FIG}'
       '<p>Hur stor kraft verkar på karbinhaken från repet?</p>',
       Num(KLATTER, 'N', 0.05),
-      [givet('\\(m=62\\) kg, klättraren hänger stilla, två lodräta repdelar. Sökt: kraften \\(F\\) från repet på karbinhaken.'),
+      [givet('\\(m=62\\) kg, klättraren hänger stilla, två vertikala repdelar. Sökt: kraften \\(F\\) från repet på karbinhaken.'),
        S('Klättraren hänger stilla, så repet bär tyngden: \\(F_{\\text{rep}}=mg\\)', M('F_{\\text{rep}}=62\\ \\text{kg}\\cdot9{,}82\\ \\text{m/s}^2\\approx609\\ \\text{N}'),
          P('Utan friktion är kraften lika stor i hela repet, även i delen ner till kompisen.')),
        S('Båda repdelarna drar karbinhaken nedåt: \\(F=2F_{\\text{rep}}\\)', M('F=2\\cdot609\\ \\text{N}\\approx1{,}2\\cdot10^3\\ \\text{N}'))],
@@ -217,13 +217,13 @@ UPPG = [
     U('krafterna på en låda på ett lastbilsflak', RITA,
       '<p>En låda står på flaket till en lastbil. Lastbilen kör med konstant fart på en rak och plan väg, och lådan glider inte. '
       'Bortse från luftmotstånd.</p>{FIG}<p>Vilka krafter verkar på lådan?</p>',
-      Alt([('Tyngdkraft och normalkraft.', True, 'Lådan har konstant fart. Två lodräta krafter som tar ut varandra räcker.'),
+      Alt([('Tyngdkraft och normalkraft.', True, 'Lådan har konstant fart. Två vertikala krafter som tar ut varandra räcker.'),
            ('Tyngdkraft, normalkraft och en friktionskraft framåt.', False, 'En friktionskraft framåt skulle ge en resultant framåt, och då skulle lådans fart öka.'),
            ('Tyngdkraft, normalkraft och en kraft framåt från rörelsen.', False, 'Det finns ingen kraft från rörelsen. En kraft kommer alltid från något annat föremål.'),
            ('Bara tyngdkraften.', False, 'Flaket trycker upp på lådan med en normalkraft, annars skulle lådan falla.')]),
       [S(NEWTON1, P('Lådan rör sig med konstant fart i en rak linje, så kraftresultanten är noll.')),
-       S('Lodrätt: \\(F_N=F_g\\)', P('Jorden drar lådan nedåt och flaket trycker den uppåt lika mycket.')),
-       S('Vågrätt: ingen kraft behövs', P('Inget försöker ändra lådans fart. Friktion uppstår först när lastbilen bromsar eller ökar farten.'))],
+       S('Vertikalt: \\(F_N=F_g\\)', P('Jorden drar lådan nedåt och flaket trycker den uppåt lika mycket.')),
+       S('Horisontellt: ingen kraft behövs', P('Inget försöker ändra lådans fart. Friktion uppstår först när lastbilen bromsar eller ökar farten.'))],
       'Bara tyngdkraften och normalkraften verkar på lådan.', 'Behövs det en kraft framåt för att lådan ska fortsätta med samma fart?', 1,
       fig_flak(), raknare=False, formaga=('begrepp',)),
     U('bollen i sitt högsta läge', RES,

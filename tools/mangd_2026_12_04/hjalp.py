@@ -14,6 +14,14 @@ class Grad(Num):
         return d
 
 
+class Antal(Num):
+    """Ett antal i en fysikuppgift: rättas exakt, utan svarVardesiffror."""
+    exakt = True
+
+    def __init__(self, v, enhet=None):
+        super().__init__(v, enhet, 0)
+
+
 class Mangd(Flera):
     """Flera svar i valfri ordning, t.ex. två möjliga vinklar."""
 

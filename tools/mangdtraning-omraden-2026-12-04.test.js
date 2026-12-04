@@ -282,6 +282,7 @@ test('Fy2 relativistisk_energi: 6.358–6.365, svaren godtas med vanliga tabellv
 
 const FY1 = bank('uppgifter.js', 'BANK');
 const qn = (id) => FY1.find((x) => x.id === id);
+const FY2V = bank('uppgifter2.js', 'BANK2');
 
 test('Fy1 newton1: 4.1150–4.1159 räknas om från kraftjämvikten med g = 9,82 och tål g = 9,81', () => {
   for (let n = 1150; n <= 1159; n++) {
@@ -312,4 +313,31 @@ test('Fy1 newton1: 4.1150–4.1159 räknas om från kraftjämvikten med g = 9,82
     assert.equal(qn(id).rättSvar, ratt(id), id);
     for (const a of qn(id).alternativ.filter((x) => !x.ratt)) assert.ok(a.kommentar || a.forklaring || a.fel, `${id}: kommentar saknas`);
   }
+});
+
+test('Fy2 vaxelstrom: 3.603–3.612 räknas om, och antal rättas exakt utan värdesiffror', () => {
+  const qf = (id) => FY2V.find((x) => x.id === id);
+  for (let n = 603; n <= 612; n++) {
+    const q = qf(`3.${n}`);
+    assert.equal(q.omr, 'vaxelstrom', q.id);
+    assert.equal(q.tillagd, 'mängdträning 2026-12-04');
+    assert.ok([1, 2].includes(q.traningsniva), q.id);
+  }
+  const tva = (x) => Number(x.toPrecision(2));
+  const ok = (id, v) => assert.equal(tva(qf(id).rättSvar), tva(v), id);
+  ok('3.603', 1 / 4.0e-3);
+  ok('3.604', 15 / Math.SQRT2);
+  ok('3.605', (1600 / 230) * Math.SQRT2);
+  ok('3.607', 325 * Math.sin(100 * Math.PI * 2.5e-3));
+  ok('3.609', (230 * 4.0) / 20);
+  ok('3.612', 2 * 60);
+  for (const [id, v] of [['3.608', 2300 * 5 / 230], ['3.611', 2 * 50]]) {
+    assert.equal(qf(id).rättSvar, v, id);
+    assert.equal(qf(id).tolerans, 0, id);
+    assert.equal(qf(id).svarVardesiffror, undefined, `${id}: antal ska rättas exakt`);
+  }
+  const ratt = (id) => qf(id).alternativ.find((a) => a.ratt).txt;
+  assert.match(ratt('3.606'), /170\\sin\(120\\pi t\)/);
+  assert.equal(Math.round(Math.SQRT2 * 120), 170);
+  assert.equal(ratt('3.610'), 'Båda fördubblas.');
 });

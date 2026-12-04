@@ -166,3 +166,24 @@ Området hade bara 5 kort på nivå 1 och nästan bara rituppgifter och snörkra
 | 4.1159 | Flerval: är en boll i kraftjämvikt i sitt högsta läge? | resultant | 2 | nej |
 
 Varje kort har en figur, och flervalens felaktiga alternativ bygger på vanliga missuppfattningar (kraft i rörelseriktningen, kastkraft, ”farten noll betyder jämvikt”). Svaren blir desamma med g = 9,81. I samma arbete fick 4.1005 (från `PASSVARIATION_2026-12-04.md`) formeln \(F_{\text{res}}=0\) i sin rubrik, så att den följer facitmallen. `fysik1-kapitel4.test.js` räknar nu även 4.1005 och de nya numeriska korten, och flervalen undantas där eftersom de kontrolleras i `mangdtraning-omraden-2026-12-04.test.js`. Kontroll: KaTeX gav 0 fel i 403 uttryck, en för bred rad delades upp och bankvalidatorn har inga anmärkningar på de nya korten.
+
+Tillägg samma dag: 4.1154, 4.1155 och 4.1158 skriver ”vertikal/horisontell” i stället för ”lodrät/vågrät” enligt stilguiden (`sprak-2026-11-17.test.js`).
+
+## Fy 2, Växelström (`vaxelstrom`, 34 → 44)
+
+Området hade många nästan likadana kort (toppvärde 325 V → effektivvärde, frekvensen ur \(u(t)\)) och få på nivå 1–2. De nya korten läser av grafer, använder märkningar på apparater och frågar efter andra storheter.
+
+| Id | Sammanhang och vad som söks | Delmoment | Nivå | Svar |
+|---|---|---|---:|---|
+| 3.603 | Tongenerator, oscilloskopbild: frekvensen ur periodtiden | sinus | 1 | 250 Hz |
+| 3.604 | Graf med toppvärdet 15 V: effektivvärdet | sinus | 1 | 11 V |
+| 3.605 | Hårtork 230 V, 1600 W: strömmens toppvärde | sinus | 2 | 9,8 A |
+| 3.606 | Flerval: uttrycket för det amerikanska elnätet (120 V, 60 Hz) | sinus | 2 | \(u=170\sin(120\pi t)\) V |
+| 3.607 | \(u=325\sin(100\pi t)\): spänningen vid 2,5 ms | sinus | 2 | 230 V |
+| 3.608 | Mobilladdare 230 V → 5,0 V: varv i sekundärlindningen | transformator | 1 | 50 varv |
+| 3.609 | Svetsaggregat 230 V → 20 V, 4,0 A in: strömmen ut | transformator | 2 | 46 A |
+| 3.610 | Flerval: dynamon snurrar dubbelt så fort, toppvärde och frekvens | generatorn | 1 | båda fördubblas |
+| 3.611 | Elnätet 50 Hz: riktningsbyten per sekund | sinus | 1 | 100 gånger |
+| 3.612 | Glödlampa 230 V, 60 W: största momentana effekten | sinus | 2 | 120 W |
+
+Antal (3.608 och 3.611) rättas exakt: byggskriptet hoppar över `svarVardesiffror` för den nya svarstypen `Antal`, och korten har ordenheten `varv` respektive `gånger` precis som tidigare Fy2-kort. Kontroll: KaTeX gav 0 fel i 377 uttryck, bankvalidatorn har inga anmärkningar och figurerna är granskade i skärmdumpar (två etiketter flyttades). `fy2-niva12-2026-10-25` och `sprak-2026-11-17` gav samma fel före och efter ändringen.

@@ -1125,6 +1125,6 @@ Av 1 133 uppgifter märkta med både procedur och problemlösning fick 409 tagge
 
 - 2026-12-04 · [26 nya uppgifter om ritningar, optimering, differentialekvationer, elektrisk potential och resonans](agent/MANGDTRANING_FEM_DELMOMENT_2026-12-04.md)
 
-- 2026-12-04 · [Mängdträning i tunna områden: Ma3c sinussatsens två fall, Ma4 trigonometriska tillämpningar och förändringshastigheter, Ma3c deriverbarhet, Ma5 induktionsbevis, Fy2 längdkontraktion, Ma4 trigonometriska ekvationer med formler, Fy2 relativistisk energi, Fy1 Newtons första lag](agent/MANGDTRANING_OMRADEN_2026-12-04.md)
+- 2026-12-04 · [Mängdträning i tunna områden: Ma3c sinussatsens två fall, Ma4 trigonometriska tillämpningar och förändringshastigheter, Ma3c deriverbarhet, Ma5 induktionsbevis, Fy2 längdkontraktion, Ma4 trigonometriska ekvationer med formler, Fy2 relativistisk energi, Fy1 Newtons första lag, Fy2 växelström](agent/MANGDTRANING_OMRADEN_2026-12-04.md)
 
 - 2026-12-04 · [23 nya uppgifter på träningsnivå 3 i samhällsvetenskapliga tillämpningar, polynomdivision, differentialekvationer, medicinska metoder och kosmologi](agent/TRANINGSNIVA3_FLER_OMRADEN_2026-12-04.md)
