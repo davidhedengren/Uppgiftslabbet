@@ -384,3 +384,119 @@ R.update({
         ],
     },
 })
+
+# avstandsformeln_mittpunktsformeln
+R.update({
+    '3.06': {
+        'ers': [
+            ('<p>Punkterna är \\(A=(-2,5)\\) och \\(B=(6,1)\\). Punkten \\(P\\) ligger på \\(x\\)-axeln och har lika långt till A som till B.</p>',
+             '<p>Punkterna är \\(A=(-2,5)\\) och \\(B=(6,1)\\). Punkten \\(P\\) ligger på \\(x\\)-axeln och har lika långt till \\(A\\) som till \\(B\\).</p>'),
+        ],
+    },
+    '3.84': {
+        'ers': [
+            ('<p>Punkten M=(4,1) är mittpunkt på sträckan AB. Ena ändpunkten är A=(-2,5). Bestäm koordinaterna för B.</p>',
+             '<p>Punkten \\(M=(4,1)\\) är mittpunkt på sträckan \\(AB\\). Den ena ändpunkten är \\(A=(-2,5)\\). Bestäm koordinaterna för \\(B\\).</p>'),
+        ],
+    },
+    '3.265': {
+        'ers': [
+            ('<p>Punkten \\(M=(3,5)\\) är mittpunkt på AB. Om \\(A=(1,2)\\), bestäm B.</p>',
+             '<p>Punkten \\(M=(3,5)\\) är mittpunkt på sträckan \\(AB\\). Den ena ändpunkten är \\(A=(1,2)\\). Bestäm koordinaterna för \\(B\\).</p>'),
+        ],
+    },
+    '6.15': {
+        'ers': [
+            ('<p>Punkten \\(M=(4,2)\\) är mittpunkt på sträckan AB. Punkten \\(A=(1,-3)\\). Bestäm koordinaterna för B.</p>',
+             '<p>Punkten \\(M=(4,2)\\) är mittpunkt på sträckan \\(AB\\). Den ena ändpunkten är \\(A=(1,-3)\\). Bestäm koordinaterna för \\(B\\).</p>'),
+        ],
+    },
+    '3.263': {
+        'ers': [
+            ('och \\(B=(8,10)\\). Ange koordinaterna som (x, y).</p>',
+             'och \\(B=(8,10)\\).</p>'),
+        ],
+        'kg': 'Ange koordinaterna som \\((x,y)\\).',
+    },
+    '3.295': {
+        'ers': [
+            ('<p>Mittpunkten ligger mellan \\(A=(2,1)\\) och \\(B=(8,5)\\).</p>',
+             '<p>Punkterna \\(A=(2,1)\\) och \\(B=(8,5)\\) är givna.</p>'),
+            ('<p>Bestäm mittpunktens x-koordinat.</p>',
+             '<p>Bestäm \\(x\\)-koordinaten för mittpunkten på sträckan \\(AB\\).</p>'),
+        ],
+    },
+    '3.326': {
+        'ers': [
+            ('<p>Vad har Elin gjort fel? Bestäm avståndet.</p>',
+             '<p>Förklara vad Elin har gjort fel och bestäm avståndet.</p>'),
+        ],
+    },
+    '3.343': {
+        'ers': [
+            ('Var hamnar hon?</p>',
+             'Bestäm koordinaterna för den punkt där hon hamnar.</p>'),
+        ],
+    },
+    '3.508': {
+        'ers': [
+            ('<p>Visa att triangeln är likbent. Ange längden av de två lika långa sidorna exakt.</p>',
+             '<p>Visa att triangeln är likbent och bestäm längden av de två lika långa sidorna.</p>'),
+        ],
+        'kg': 'Svara exakt.',
+    },
+    '3.675': {
+        'ers': [
+            ('<p>Hur långt är det mellan \\(A\\) och \\(B\\)?</p>',
+             '<p>Bestäm avståndet mellan \\(A\\) och \\(B\\).</p>'),
+        ],
+    },
+    '3.677': {
+        'ers': [
+            ('<p>Hur långt från origo ligger punkten \\(P=(9,12)\\)?</p>',
+             '<p>Bestäm avståndet från origo till punkten \\(P=(9,12)\\).</p>'),
+        ],
+    },
+    '3.679': {
+        'ers': [
+            ('på y-axeln till \\(B=(6,0)\\) på x-axeln.</p>',
+             'på \\(y\\)-axeln till \\(B=(6,0)\\) på \\(x\\)-axeln.</p>'),
+            ('<p>Var ligger sträckans mittpunkt?</p>',
+             '<p>Bestäm sträckans mittpunkt.</p>'),
+        ],
+    },
+    '3.681': {
+        'ers': [
+            ('<p>Vilken formel ger avståndet \\(d\\) mellan punkterna',
+             '<p>Ange en formel för avståndet \\(d\\) mellan punkterna'),
+            ('och \\((x_2,y_2)\\)?</p>',
+             'och \\((x_2,y_2)\\).</p>'),
+        ],
+    },
+    '3.682': {
+        'ers': [
+            ('<p>Hur beräknas mittpunkten \\(M\\) på sträckan mellan \\((x_1,y_1)\\) och \\((x_2,y_2)\\)?</p>',
+             '<p>Ange en formel för mittpunkten \\(M\\) på sträckan mellan \\((x_1,y_1)\\) och \\((x_2,y_2)\\).</p>'),
+        ],
+    },
+    '3.684': {
+        'ers': [
+            ('<p>Hur stor är cirkelns radie?</p>',
+             '<p>Bestäm cirkelns radie.</p>'),
+        ],
+    },
+    '3.2035': {
+        'ers': [
+            ('<p>Punkten \\(P\\) ligger på x-axeln',
+             '<p>Punkten \\(P\\) ligger på \\(x\\)-axeln'),
+            ('Bestäm \\(P\\):s x-koordinat.</p>',
+             'Bestäm \\(x\\)-koordinaten för \\(P\\).</p>'),
+        ],
+    },
+    '3.2036': {
+        'ers': [
+            ('Vilken typ av triangel är det?</p>',
+             'Avgör vilken typ av triangel det är.</p>'),
+        ],
+    },
+})
