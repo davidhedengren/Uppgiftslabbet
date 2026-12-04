@@ -1805,3 +1805,246 @@ R.update({
         'kg': 'Svara som ett decimaltal. Avrunda till tre decimaler.',
     },
 })
+
+# linjar_regression
+R.update({
+    '4.137': {
+        'ers': [
+            ('a) Hur mycket ökar modellens y-värde när x ökar med 1?</p>',
+             'a) Bestäm hur mycket modellens \\(y\\)-värde ökar när \\(x\\) ökar med 1.</p>'),
+            ('b) Vilket värde förutsäger modellen när \\(x=5\\)?</p>',
+             'b) Bestäm modellens värde när \\(x=5\\).</p>'),
+            ('<p>Hur mycket ökar modellens \\(y\\)-värde när \\(x\\) ökar med 1?</p>',
+             '<p>Bestäm hur mycket modellens \\(y\\)-värde ökar när \\(x\\) ökar med 1.</p>'),
+        ],
+    },
+    '4.138': {
+        'ers': [
+            ('<p>Tabellen visar ',
+             '<p>I tabellen visas '),
+        ],
+    },
+    '4.139': {
+        'ers': [
+            ('<p>Tabellen visar ',
+             '<p>I tabellen visas '),
+        ],
+    },
+    '4.140': {
+        'ers': [
+            ('Vilken höjd ger modellen efter 20 veckor?</p>',
+             'Bestäm vilken höjd modellen ger efter 20 veckor.</p>'),
+            ('Kan man lita på prognosen efter 20 veckor? Motivera.</p>',
+             'Avgör om man kan lita på prognosen efter 20 veckor. Motivera ditt svar.</p>'),
+        ],
+    },
+    '4.143': {
+        'ers': [
+            ('b) Vilket resultat förutsäger modellen efter 10 träningspass?</p>',
+             'b) Bestäm vilket resultat modellen förutsäger efter 10 träningspass.</p>'),
+            ('<p>Hur mycket ökar det modellerade resultatet per extra träningspass?</p>',
+             '<p>Bestäm hur mycket det modellerade resultatet ökar per extra träningspass.</p>'),
+        ],
+    },
+    '4.144': {
+        'ers': [
+            ('b) Ligger \\(x=40\\) inom eller utanför dataintervallet?</p>',
+             'b) Avgör om \\(x=40\\) ligger inom eller utanför dataintervallet.</p>'),
+        ],
+    },
+    '4.146': {
+        'ers': [
+            ('<p>Tabellen visar antal timmars träning',
+             '<p>I tabellen visas antalet timmars träning'),
+        ],
+    },
+    '4.158': {
+        'ers': [
+            ('b) Vad betyder talet 1,8 i modellen?</p>',
+             'b) Förklara vad talet 1,8 i modellen betyder.</p>'),
+        ],
+    },
+    '4.198': {
+        'ers': [
+            ('<p>Vilken typ av linjärt samband visar punktdiagrammet?</p>',
+             '<p>Beskriv vilken typ av linjärt samband punktdiagrammet visar.</p>'),
+        ],
+    },
+    '4.223': {
+        'ers': [
+            ('<p>Vad betyder talet 1,8?</p>',
+             '<p>Förklara vad talet 1,8 betyder.</p>'),
+        ],
+    },
+    '4.225': {
+        'ers': [
+            ('<p>Vad betyder konstanten 45?</p>',
+             '<p>Förklara vad konstanten 45 betyder.</p>'),
+        ],
+    },
+    '4.291': {
+        'ers': [
+            ('\\(y=kF+m\\). Ange \\(k\\) med två decimaler och \\(m\\) med en decimal.</p>',
+             '\\(y=kF+m\\).</p>'),
+        ],
+        'kg': 'Avrunda k till två decimaler och m till en decimal.',
+    },
+    '4.396': {
+        'ers': [
+            ('<p>Vilket av punktdiagrammen visar en korrelationskoefficient nära \\(r=-0{,}9\\)?</p>',
+             '<p>Avgör vilket av punktdiagrammen som visar en korrelationskoefficient nära \\(r=-0{,}9\\).</p>'),
+        ],
+    },
+    '4.397': {
+        'ers': [
+            (' Vad betyder det?</p>',
+             ' Avgör vilken tolkning som är riktig.</p>'),
+        ],
+    },
+    '4.398': {
+        'ers': [
+            (' Vilken slutsats är rimligast?</p>',
+             ' Avgör vilken slutsats som är rimligast.</p>'),
+        ],
+    },
+    '4.399': {
+        'ers': [
+            (' Hur ändras linjens lutning om den avvikande punkten',
+             ' Avgör hur linjens lutning ändras om den avvikande punkten'),
+        ],
+    },
+    '4.400': {
+        'ers': [
+            ('Gör en linjär regression för datan i tabellen.',
+             'Gör en linjär regression för värdena i tabellen.'),
+        ],
+    },
+    '4.401': {
+        'ers': [
+            ('korrelationskoefficienten \\(r\\) för datan i tabellen.',
+             'korrelationskoefficienten \\(r\\) för värdena i tabellen.'),
+        ],
+    },
+    '4.2056': {
+        'ers': [
+            (' Vilken vikt förutsäger modellen efter 10 dagar?</p>',
+             ' Bestäm vilken vikt modellen förutsäger efter 10 dagar.</p>'),
+        ],
+    },
+    '4.2057': {
+        'ers': [
+            (' Vad betyder talet 2,4?</p>',
+             ' Avgör vilken tolkning av talet 2,4 som är riktig.</p>'),
+        ],
+    },
+    '4.2058': {
+        'ers': [
+            (' Hur många gram mer vägde den än modellen förutsäger?</p>',
+             ' Bestäm hur många gram mer den vägde än modellen förutsäger.</p>'),
+        ],
+    },
+    '4.2059': {
+        'ers': [
+            (' Vid vilken temperatur förutsäger modellen 220 besökare?</p>',
+             ' Bestäm vid vilken temperatur modellen förutsäger 220 besökare.</p>'),
+        ],
+        'kg': 'Svara i °C.',
+    },
+    '4.2060': {
+        'ers': [
+            (' Vad ger modellen vid 40 °C, och hur ska resultatet bedömas?</p>',
+             ' Avgör vad modellen ger vid 40 °C och hur resultatet ska bedömas.</p>'),
+        ],
+    },
+    '4.2096': {
+        'ers': [
+            (' Vilken elförbrukning ger modellen när det är −5 °C?</p>',
+             ' Bestäm vilken elförbrukning modellen ger när det är −5 °C.</p>'),
+        ],
+        'kg': 'Svara i kWh.',
+    },
+    '4.2097': {
+        'ers': [
+            (' Vad betyder talet 62?</p>',
+             ' Avgör vilken tolkning av talet 62 som är riktig.</p>'),
+        ],
+    },
+    '4.2098': {
+        'ers': [
+            ('<p>Tabellen visar ',
+             '<p>I tabellen visas '),
+            ('Hur många kronor ökar priset per år enligt modellen?</p>',
+             'Bestäm hur många kronor priset ökar per år enligt modellen.</p>'),
+        ],
+    },
+    '4.2100': {
+        'ers': [
+            (' Efter hur många veckor är sorterna lika höga enligt modellerna?</p>',
+             ' Bestäm efter hur många veckor sorterna är lika höga enligt modellerna.</p>'),
+        ],
+    },
+    '4.2101': {
+        'ers': [
+            (' Efter hur många minuter är laddningsnivån 20 % enligt modellen?</p>',
+             ' Bestäm efter hur många minuter laddningsnivån är 20 % enligt modellen.</p>'),
+        ],
+    },
+    '4.2104': {
+        'ers': [
+            ('<p>Tabellen visar ',
+             '<p>I tabellen visas '),
+            (' Efter hur många år når klubben 300 medlemmar enligt modellen?</p>',
+             ' Bestäm efter hur många år klubben når 300 medlemmar enligt modellen.</p>'),
+        ],
+    },
+    '4.2105': {
+        'ers': [
+            (' Vad gäller för den punkten?</p>',
+             ' Avgör vad som gäller för den punkten.</p>'),
+        ],
+    },
+    '4.2112': {
+        'ers': [
+            (' Vilken längd ger modellen för ett barn som är 8 år?</p>',
+             ' Bestäm vilken längd modellen ger för ett barn som är 8 år.</p>'),
+        ],
+    },
+    '4.2113': {
+        'ers': [
+            (' Vad betyder talet \\(-1{,}5\\)?</p>',
+             ' Avgör vilken tolkning av talet \\(-1{,}5\\) som är riktig.</p>'),
+        ],
+    },
+    '4.2115': {
+        'ers': [
+            ('<p>Tabellen visar ',
+             '<p>I tabellen visas '),
+            (' Med hur många minuter per vecka minskar tiden enligt modellen?</p>',
+             ' Bestäm med hur många minuter per vecka tiden minskar enligt modellen.</p>'),
+        ],
+    },
+    '4.2116': {
+        'ers': [
+            (' Vilket värde ger modellen när \\(x=14\\)?</p>',
+             ' Bestäm modellens värde när \\(x=14\\).</p>'),
+        ],
+    },
+    '4.2117': {
+        'ers': [
+            (' Hur många år efter 1950 är glaciären 10 km lång enligt modellen?</p>',
+             ' Bestäm hur många år efter 1950 glaciären är 10 km lång enligt modellen.</p>'),
+        ],
+    },
+    '4.2118': {
+        'ers': [
+            (' Hur pålitlig är en prognos med modellen?</p>',
+             ' Avgör hur pålitlig en prognos med modellen är.</p>'),
+        ],
+    },
+    '4.2119': {
+        'ers': [
+            (' Vid vilken ålder är pojkarna i genomsnitt 3,5 cm längre än flickorna enligt modellerna?</p>',
+             ' Bestäm vid vilken ålder pojkarna i genomsnitt är 3,5 cm längre än flickorna enligt modellerna.</p>'),
+        ],
+    },
+})
