@@ -36,3 +36,4 @@ att texterna flyter naturligt och inte känns maskinskrivna (stilguiden i
 | kap 7 (del 2) | varme, fasandring | 89 | Meningar som började med ett tal (”0,40 kg vatten värms …”) fick subjekt, person eller sammanhang, skrivna för hand. Tal och facit oförändrade. |
 | kap 2 | densitet, enheter, medelhastighet | 32 | Talförst-meningar fick subjekt, densitetsomvandlingarna varierades, telegramstilen i 2.291–2.319 skrevs som hela meningar och 2.291:s avbrutna inledning lagades. matnogg utan ändring. |
 | kap 6 | arkimedes, gaslagen, vatsketryck | 57 | Telegramstil med data i parenteser (6.466–6.512, 6.513–6.548) skrevs som hela meningar, tomma <p></p> och <br> städades. tryck utan ändring. |
+| kap 9 | aktivitet, fission, straldoser | 12 | Sex klonade aktivitetskort fick egna sammanhang, talförst-meningar fick subjekt. Övriga områden utan ändring; viktfaktorn i straldoser står kvar i frågan. |
