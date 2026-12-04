@@ -264,3 +264,123 @@ R.update({
         ],
     },
 })
+
+# pythagoras
+R.update({
+    '3.456': {
+        'ers': [
+            ('<p>En myra sitter i hörnet A på en tegelsten som är 24 cm lång, 12 cm bred och 6 cm hög. Den vill gå till det motsatta hörnet G. Myran kan bara gå på stenens yta.</p>',
+             '<p>En myra sitter i hörnet \\(A\\) på en tegelsten som är 24 cm lång, 12 cm bred och 6 cm hög. Den vill gå till det motsatta hörnet \\(G\\). Myran kan bara gå på stenens yta.</p>'),
+        ],
+    },
+    '3.457': {
+        'ers': [
+            ('<p>År 1876 hittade James Garfield, som senare blev USA:s president, ett eget bevis för Pythagoras sats. Det bygger på figuren nedan. Två likadana rätvinkliga trianglar med kateterna \\(a\\) och \\(b\\) och hypotenusan \\(c\\) läggs så att de tillsammans med en tredje triangel bildar en parallelltrapets.</p>',
+             '<p>År 1876 hittade James Garfield, som senare blev \\(USA\\):s president, ett eget bevis för Pythagoras sats. Det bygger på figuren nedan. Två likadana rätvinkliga trianglar med kateterna \\(a\\) och \\(b\\) och hypotenusan \\(c\\) läggs så att de tillsammans med en tredje triangel bildar en parallelltrapets.</p>'),
+            ('<p>a) Visa att vinkeln vid M i den mittersta triangeln är rät.<br>b) Beräkna parallelltrapetsens area på två sätt och visa att \\(a^2+b^2=c^2\\).</p>',
+             '<p>a) Visa att vinkeln vid \\(M\\) i den mittersta triangeln är rät.<br>b) Beräkna parallelltrapetsens area på två sätt och visa att \\(a^2+b^2=c^2\\).</p>'),
+        ],
+    },
+    '3.459': {
+        'ers': [
+            ('<p>Triangeln ABC har sidorna \\(AB=14\\) cm, \\(AC=13\\) cm och \\(BC=15\\) cm. Höjden från C träffar AB i punkten H.</p>',
+             '<p>Triangeln \\(ABC\\) har sidorna \\(AB=14\\) cm, \\(AC=13\\) cm och \\(BC=15\\) cm. Höjden från \\(C\\) träffar \\(AB\\) i punkten \\(H\\).</p>'),
+        ],
+    },
+    '3.62': {
+        'ers': [
+            ('<p><strong>Endast svar.</strong></p>',
+             '<p><strong>Endast svar krävs.</strong></p>'),
+        ],
+    },
+    '3.142': {
+        'ers': [
+            ('<p>Hur lång är hypotenusan \\(c\\)?</p>',
+             '<p>Bestäm hypotenusan \\(c\\).</p>'),
+        ],
+    },
+    '3.302': {
+        'ers': [
+            ('Hur lång är den tredje sidan?</p>',
+             'Bestäm den tredje sidans längd.</p>'),
+        ],
+    },
+    '3.2001': {
+        'ers': [
+            ('Hur lång är hypotenusan?</p>',
+             'Bestäm hypotenusans längd.</p>'),
+        ],
+    },
+    '3.2007': {
+        'ers': [
+            ('Hur lång är kvadratens diagonal?</p>',
+             'Bestäm kvadratens diagonal.</p>'),
+        ],
+    },
+    '3.2152': {
+        'ers': [
+            ('Hur stor är tomtens area?</p>',
+             'Bestäm tomtens area.</p>'),
+        ],
+    },
+    '3.334': {
+        'ers': [
+            ('<p>Har en triangel med sidlängderna 7, 24 och 25 en rät vinkel?</p>',
+             '<p>Avgör om en triangel med sidlängderna 7, 24 och 25 har en rät vinkel. Motivera ditt svar.</p>'),
+        ],
+    },
+    '3.464': {
+        'ers': [
+            ('och 15 cm. Är den rätvinklig?</p>',
+             'och 15 cm. Avgör om triangeln är rätvinklig. Motivera ditt svar.</p>'),
+        ],
+    },
+    '3.465': {
+        'ers': [
+            ('mäter diagonalen till 99 cm. Är hörnen räta?</p>',
+             'mäter diagonalen till 99 cm. Avgör om hörnen är räta. Motivera ditt svar.</p>'),
+        ],
+    },
+    '3.633': {
+        'ers': [
+            ('<p>Är triangeln rätvinklig?</p>',
+             '<p>Avgör om triangeln är rätvinklig. Motivera ditt svar.</p>'),
+        ],
+    },
+    '3.634': {
+        'ers': [
+            ('<p>Blir triangeln rätvinklig?</p>',
+             '<p>Avgör om triangeln blir rätvinklig. Motivera ditt svar.</p>'),
+        ],
+    },
+    '3.2003': {
+        'ers': [
+            ('Vad kan hon dra för slutsats om vinkeln i hörnet?</p>',
+             'Vilken slutsats kan hon dra om vinkeln i hörnet? Motivera ditt svar.</p>'),
+        ],
+    },
+    '3.2008': {
+        'ers': [
+            ('<p>Vilka av trianglarna med de angivna sidlängderna är rätvinkliga?</p>',
+             '<p>Avgör vilka av trianglarna med sidlängderna nedan som är rätvinkliga.</p>'),
+        ],
+    },
+    '3.455': {
+        'ers': [
+            ('Hur lång är bottendiagonalen, alltså den streckade sträckan',
+             'Hur lång är bottendiagonalen, det vill säga den streckade sträckan'),
+        ],
+    },
+    '3.462': {
+        'ers': [
+            ('Sidorna kan alltså skrivas',
+             'Sidorna kan därför skrivas'),
+        ],
+    },
+    '3.627': {
+        'ers': [
+            ('<p>Vilken likhet stämmer enligt Pythagoras sats?</p>',
+             '<p>Teckna sambandet mellan \\(p\\), \\(q\\) och \\(r\\) enligt Pythagoras sats.</p>'),
+        ],
+    },
+})
