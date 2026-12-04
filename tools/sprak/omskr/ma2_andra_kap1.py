@@ -109,3 +109,14 @@ R.update({
     '1.693': {'ers': [(r'Kan man bestämma priset på ett äpple?</p>', r'Kan man bestämma priset på ett äpple? Motivera ditt svar.</p>')]},
     '1.1163': {'ers': [(r'men olika m-värden.', r'men olika \(m\)-värden.')]},
 })
+R.update({
+    # ekvationssystem_tre_obekanta
+    '1.131': {'ers': [(r'<p>Betrakta systemet</p>', r'<p>Ekvationssystemet nedan innehåller konstanten \(c\).</p>')]},
+    '1.272': {'ers': [(r'<p>Lös systemet med algebraisk metod.</p>', r'<p>Lös systemet algebraiskt.</p>')]},
+    '1.972': {'ers': [(r'en lösning till systemet?</p>', r'en lösning till systemet? Motivera ditt svar.</p>')]},
+    '1.973': {'ers': [(r'en lösning till systemet?</p>', r'en lösning till systemet? Motivera ditt svar.</p>')]},
+    '1.976': {'ers': [(r'<p>Bestäm z i lösningen till systemet.</p>', r'<p>Bestäm \(z\) i lösningen till systemet.</p>')]},
+    '1.979': {'ers': [(r'<p>Tre tal a, b och c har summan 24. Talet b är 8, och c är 4 större än a. Bestäm a och c.</p>',
+                       r'<p>Tre tal \(a\), \(b\) och \(c\) har summan 24. Talet \(b\) är 8, och \(c\) är 4 större än \(a\). Bestäm \(a\) och \(c\).</p>')]},
+    '1.1183': {'ers': [(r'<p>I systemet nedan är x och z kända. Bestäm y.</p>', r'<p>I systemet nedan är \(x\) och \(z\) kända. Bestäm \(y\).</p>')]},
+})
