@@ -66,12 +66,15 @@ const cases=[
  ['4.725',Math.sqrt(2*350*1.7/7)],['4.726',125/500*5],['4.727',95*(265/3.6)**2/(2*90)],['4.728',1/(1/5+1/3)],['4.729',[62.5/(25/2),15/(25**2/(2*62.5))]],
  ['4.730',4/(16-4)],['4.731',[1/(1/3-1/12),1/(1/3+1/12)]],['4.732',[.0018*500**2/(2*.06),.06/2]],['4.733',[.355*2*1.5/1.55**2,1.55*Math.sqrt(.722/.355)]],['4.734',1700*cos(20)/86*.32],
  // A-uppgift 2026-11-10 (agent/A_UPPGIFTER_2026-11-10.md)
- ['4.910',[12*g/70, 12*g/70*2.5, (12*g/70)*2.5**2/2+(12*g/70*2.5)*6.0+(12*g/70*2.5)**2/(2*(9*g/70))]]
+ ['4.910',[12*g/70, 12*g/70*2.5, (12*g/70)*2.5**2/2+(12*g/70*2.5)*6.0+(12*g/70*2.5)**2/(2*(9*g/70))]],
+ // varierade nivå 1-kort 2026-12-04 (tools/bygg-fy1-newton-variation-2026-12-04.py)
+ ['4.1080',27/18],['4.1081',.17*240],['4.1082',126/1.4],['4.1083',.058*3500],['4.1084',36000/12000],['4.1085',75000*2.2],
+ ['4.1088',(50-20)/6.0],['4.1089',(9.0-5.0)/(5.0/g)],['4.1090',80*.60],['4.1091',7.26*55],['4.1092',1700/850],['4.1093',320*4.5],['4.1094',4050/1350]
 ];
 function check(id,expected){const t=q(id),want=Array.isArray(expected)?expected:[expected],got=Array.isArray(t.rättSvar)?t.rättSvar:[t.rättSvar];assert.equal(want.length,got.length,id);want.forEach((v,i)=>{const tol=Array.isArray(t.tolerans)?t.tolerans[i]:t.tolerans;assert.ok(Math.abs(v-got[i])<=(tol||0)+Number.EPSILON*32*Math.max(Math.abs(v),Math.abs(got[i])),`${id} del ${i}: ${v} jämfört med ${got[i]} ± ${tol}`);});}
-test('Newtons andra lag: alla 136 numeriska huvuduppgifter räknas från de givna värdena',()=>{
+test('Newtons andra lag: alla 149 numeriska huvuduppgifter räknas från de givna värdena',()=>{
  // Delmomentet ”Kopplade klossar med snören och trissor” (4.979–4.1004, 2026-11-20) räknas om i fy1-kopplade-klossar-2026-11-20.test.js.
- const tasks=c.window.BANK.filter(t=>t.kap===4&&t.omr==='newton2'&&t.rättSvar!=null&&t.familj!=='Kopplade klossar med snören och trissor');assert.equal(tasks.length,136);assert.deepEqual(new Set(cases.map(v=>v[0])),new Set(tasks.map(t=>t.id)));
+ const tasks=c.window.BANK.filter(t=>t.kap===4&&t.omr==='newton2'&&t.rättSvar!=null&&t.familj!=='Kopplade klossar med snören och trissor');assert.equal(tasks.length,149);assert.deepEqual(new Set(cases.map(v=>v[0])),new Set(tasks.map(t=>t.id)));
  for(const[id,expected]of cases)check(id,expected);
 });
 test('Förenklade elevkort räknas också med kortets egna givna, ibland avrundade, värden',()=>{
