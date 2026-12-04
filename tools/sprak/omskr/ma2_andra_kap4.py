@@ -1191,3 +1191,364 @@ R.update({
         ],
     },
 })
+
+# normalfordelat_material
+R.update({
+    '4.06': {
+        'ers': [
+            ('<p>Ungefär hur stor andel av personerna hade ett systoliskt blodtryck över 130 mmHg?</p>',
+             '<p>Bestäm ungefär hur stor andel av personerna som hade ett systoliskt blodtryck över 130 mmHg.</p>'),
+        ],
+    },
+    '4.07': {
+        'ers': [
+            ('<p>Ungefär hur stor andel av plommonen vägde mer än 76 g?</p>',
+             '<p>Bestäm ungefär hur stor andel av plommonen som vägde mer än 76 g.</p>'),
+        ],
+    },
+    '4.08': {
+        'ers': [
+            ('Mellan vilka två resultat ligger ungefär de mittersta 95,4 % av alla som gör testet?',
+             'Bestäm mellan vilka två resultat ungefär de mittersta 95,4 % av alla som gör testet ligger.'),
+        ],
+    },
+    '4.38': {
+        'ers': [
+            ('Mellan vilka två längder ligger de mittersta 95,4 % av makrillarna?',
+             'Bestäm mellan vilka två längder de mittersta 95,4 % av makrillarna ligger.'),
+        ],
+    },
+    '4.50': {
+        'ers': [
+            ('<p>Vilken mankhöjd ligger två standardavvikelser över medelvärdet?</p>',
+             '<p>Bestäm den mankhöjd som ligger två standardavvikelser över medelvärdet.</p>'),
+        ],
+    },
+    '4.66': {
+        'ers': [
+            ('Ungefär hur stor andel av eleverna höll andan mellan 40 s och 80 s?',
+             'Bestäm ungefär hur stor andel av eleverna som höll andan mellan 40 s och 80 s.'),
+        ],
+    },
+    '4.72': {
+        'ers': [
+            ('Mellan vilka två poäng ligger de mittersta 68,2 % av resultaten?',
+             'Bestäm mellan vilka två poäng de mittersta 68,2 % av resultaten ligger.'),
+        ],
+    },
+    '4.80': {
+        'ers': [
+            ('<p>Ungefär hur stor andel väger mellan 488 g och 524 g?</p>',
+             '<p>Bestäm ungefär hur stor andel som väger mellan 488 g och 524 g.</p>'),
+        ],
+    },
+    '4.94': {
+        'ers': [
+            ('Cirka hur stor andel av plantorna var mellan 66 cm och 74 cm höga?</p>',
+             'Bestäm ungefär hur stor andel av plantorna som var mellan 66 cm och 74 cm höga.</p>'),
+        ],
+    },
+    '4.105': {
+        'ers': [
+            ('<p>Ungefär hur stor andel väger mellan 480 g och 520 g?</p>',
+             '<p>Bestäm ungefär hur stor andel som väger mellan 480 g och 520 g.</p>'),
+        ],
+    },
+    '4.107': {
+        'ers': [
+            ('<p>Vilken har minst standardavvikelse?</p>',
+             '<p>Avgör vilken kurva som har minst standardavvikelse.</p>'),
+            ('<p><strong>Endast svar.</strong></p>',
+             '<p>Endast svar krävs.</p>'),
+        ],
+    },
+    '4.122': {
+        'ers': [
+            ('<p>Ungefär hur stor andel av bilarna körde mellan 65 km/h och 75 km/h?</p>',
+             '<p>Bestäm ungefär hur stor andel av bilarna som körde mellan 65 km/h och 75 km/h.</p>'),
+        ],
+    },
+    '4.154': {
+        'ers': [
+            ('Vilket antal besökare ligger två standardavvikelser under medelvärdet?</p>',
+             'Bestäm det antal besökare som ligger två standardavvikelser under medelvärdet.</p>'),
+        ],
+    },
+    '4.176': {
+        'ers': [
+            ('Mellan vilka två temperaturer ligger de mittersta 95,4 % av julidagarnas högsta temperaturer?',
+             'Bestäm mellan vilka två temperaturer de mittersta 95,4 % av julidagarnas högsta temperaturer ligger.'),
+        ],
+    },
+    '4.177': {
+        'ers': [
+            ('Mellan vilka två sluttider ligger de mittersta 68 % av löparna?',
+             'Bestäm mellan vilka två sluttider de mittersta 68 % av löparna ligger.'),
+        ],
+    },
+    '4.184': {
+        'ers': [
+            ('Ungefär hur stor andel av portionerna vägde mer än 112 g?</p>',
+             'Bestäm ungefär hur stor andel av portionerna som vägde mer än 112 g.</p>'),
+        ],
+    },
+    '4.196': {
+        'ers': [
+            ('<p>Vilket antal chokladknappar ligger en standardavvikelse över medelvärdet?</p>',
+             '<p>Bestäm det antal chokladknappar som ligger en standardavvikelse över medelvärdet.</p>'),
+        ],
+    },
+    '4.197': {
+        'ers': [
+            ('Mellan vilka två kastlängder ligger ungefär de mittersta 68,2 % av kasten?',
+             'Bestäm mellan vilka två kastlängder ungefär de mittersta 68,2 % av kasten ligger.'),
+        ],
+    },
+    '4.214': {
+        'ers': [
+            ('vingbredden, alltså avståndet',
+             'vingbredden, det vill säga avståndet'),
+            ('<p>Vilken vingbredd ligger en standardavvikelse över medelvärdet?</p>',
+             '<p>Bestäm den vingbredd som ligger en standardavvikelse över medelvärdet.</p>'),
+        ],
+    },
+    '4.215': {
+        'ers': [
+            ('Mellan vilka två antal ligger de mittersta 68,2 % av askarna?',
+             'Bestäm mellan vilka två antal de mittersta 68,2 % av askarna ligger.'),
+        ],
+    },
+    '4.216': {
+        'ers': [
+            ('Mellan vilka två vikter ligger de mittersta 95,4 % av påsarna?',
+             'Bestäm mellan vilka två vikter de mittersta 95,4 % av påsarna ligger.'),
+        ],
+    },
+    '4.226': {
+        'ers': [
+            ('<p>Vilken kurva har minst standardavvikelse?</p>',
+             '<p>Avgör vilken kurva som har minst standardavvikelse.</p>'),
+        ],
+    },
+    '4.231': {
+        'ers': [
+            ('Mellan vilka två vikter ligger de mittersta 68,2 % av äggen?',
+             'Bestäm mellan vilka två vikter de mittersta 68,2 % av äggen ligger.'),
+        ],
+    },
+    '4.232': {
+        'ers': [
+            (', alltså medelvärdet plus en standardavvikelse,',
+             ', det vill säga medelvärdet plus en standardavvikelse,'),
+            ('<p>Ungefär hur stor andel av deltagarna fick mer än 84 poäng?</p>',
+             '<p>Bestäm ungefär hur stor andel av deltagarna som fick mer än 84 poäng.</p>'),
+        ],
+    },
+    '4.248': {
+        'ers': [
+            ('<p>Hur många procent av de normalfördelade observationerna ligger inom det blåfärgade området?</p>',
+             '<p>Bestäm hur många procent av de normalfördelade observationerna som ligger inom det blåfärgade området.</p>'),
+        ],
+    },
+    '4.249': {
+        'ers': [
+            ('<p>Ungefär hur många procent av de normalfördelade observationerna ligger inom det blåfärgade området?</p>',
+             '<p>Bestäm ungefär hur många procent av de normalfördelade observationerna som ligger inom det blåfärgade området.</p>'),
+        ],
+    },
+    '4.250': {
+        'ers': [
+            ('<p>Ungefär hur många procent av observationerna ligger inom det blåfärgade området?</p>',
+             '<p>Bestäm ungefär hur många procent av observationerna som ligger inom det blåfärgade området.</p>'),
+        ],
+    },
+    '4.253': {
+        'ers': [
+            ('<p>Ungefär hur många procent av degbitarna väger mer än 512 g?</p>',
+             '<p>Bestäm ungefär hur många procent av degbitarna som väger mer än 512 g.</p>'),
+        ],
+    },
+    '4.254': {
+        'ers': [
+            ('<p>Hur många procent av paketen innehåller mindre än utlovat?</p>',
+             '<p>Bestäm hur många procent av paketen som innehåller mindre än utlovat.</p>'),
+        ],
+    },
+    '4.256': {
+        'ers': [
+            ('<p>Hur stor är standardavvikelsen?</p>',
+             '<p>Bestäm standardavvikelsen.</p>'),
+        ],
+    },
+    '4.258': {
+        'ers': [
+            ('Hur många procent av eleverna i klass A fick mer än medelvärdet i klass B?',
+             'Bestäm hur många procent av eleverna i klass A som fick mer än medelvärdet i klass B.'),
+            ('Hur många procent av eleverna i klass B fick mindre än medelvärdet i klass A?',
+             'Bestäm hur många procent av eleverna i klass B som fick mindre än medelvärdet i klass A.'),
+        ],
+    },
+    '4.259': {
+        'ers': [
+            ('<p>Hur många procent av bultarna kasseras?</p>',
+             '<p>Bestäm hur många procent av bultarna som kasseras.</p>'),
+        ],
+    },
+    '4.261': {
+        'ers': [
+            ('<p>Ungefär vilket är det lägsta medelvärde som maskinen kan ställas in på?</p>',
+             '<p>Bestäm ungefär det lägsta medelvärde som maskinen kan ställas in på.</p>'),
+        ],
+    },
+    '4.262': {
+        'ers': [
+            ('<p>Hur många procent av hela gruppen är längre än 173 cm?</p>',
+             '<p>Bestäm hur många procent av hela gruppen som är längre än 173 cm.</p>'),
+        ],
+    },
+    '4.285': {
+        'ers': [
+            ('Vilket är det nya medelvärdet?</p>',
+             'Bestäm det nya medelvärdet.</p>'),
+            ('Hur många färre påsar kasseras per dag efter omställningen?</p>',
+             'Bestäm hur många färre påsar som kasseras per dag efter omställningen.</p>'),
+            ('Hur många kilogram mer mjöl går åt per dag efter omställningen?</p>',
+             'Bestäm hur många kilogram mer mjöl som går åt per dag efter omställningen.</p>'),
+        ],
+    },
+    '4.286': {
+        'ers': [
+            ('Hur stor är sannolikheten att det kommer från maskin A?</p>',
+             'Bestäm sannolikheten att det kommer från maskin A.</p>'),
+        ],
+        'kg': 'Svara i procent. Avrunda till heltal.',
+    },
+    '4.298': {
+        'ers': [
+            ('Hur stor andel av korna ger mellan 26 och 38 liter per dag?',
+             'Bestäm hur stor andel av korna som ger mellan 26 och 38 liter per dag.'),
+            ('Ungefär hur mycket mjölk per dag ger den ko som ligger på den 84:e percentilen?',
+             'Bestäm ungefär hur mycket mjölk per dag den ko som ligger på den 84:e percentilen ger.'),
+        ],
+    },
+    '4.301': {
+        'ers': [
+            ('Hur stor andel av eleverna i klass A fick mellan 20 och 28 poäng?',
+             'Bestäm hur stor andel av eleverna i klass A som fick mellan 20 och 28 poäng.'),
+            ('Vem presterade bäst i förhållande till sin egen klass?',
+             'Avgör vem som presterade bäst i förhållande till sin egen klass.'),
+        ],
+    },
+    '4.306': {
+        'ers': [
+            ('Hur stor andel av vinnarna i stickprovet hamnar inom en stickprovsstandardavvikelse s från medelvärdet? Använd Sx.',
+             'Bestäm hur stor andel av vinnarna i stickprovet som hamnar inom en standardavvikelse från medelvärdet. Använd Sx.'),
+            ('b) Tyder detta på att antalet slag är normalfördelat? Ange ett argument för och ett argument emot.',
+             'b) Ange, utifrån svaret i a, ett argument för och ett argument emot att antalet slag är normalfördelat.'),
+            ('Tyder detta på att antalet slag är normalfördelat? Ange ett argument för och ett argument emot.',
+             'Ange ett argument för och ett argument emot att antalet slag är normalfördelat.'),
+        ],
+    },
+    '4.475': {
+        'ers': [
+            ('<p>Vilket histogram visar troligen ett material som är ungefär normalfördelat?</p>',
+             '<p>Avgör vilket histogram som troligen visar ett material som är ungefär normalfördelat.</p>'),
+        ],
+    },
+    '4.476': {
+        'ers': [
+            ('<p>Vilken av storheterna nedan är troligen ungefär normalfördelad?</p>',
+             '<p>Avgör vilken av storheterna nedan som troligen är ungefär normalfördelad.</p>'),
+        ],
+        'extra': {'visaAlternativ': True},
+    },
+    '4.477': {
+        'ers': [
+            ('<p>Ungefär hur stor andel av pojkarna är mellan 165 cm och 175 cm långa?</p>',
+             '<p>Bestäm ungefär hur stor andel av pojkarna som är mellan 165 cm och 175 cm långa.</p>'),
+        ],
+    },
+    '4.478': {
+        'ers': [
+            ('<p>Vilken slutsats är rimligast?</p>',
+             '<p>Avgör vilken av slutsatserna nedan som är rimligast.</p>'),
+        ],
+        'extra': {'visaAlternativ': True},
+    },
+    '4.479': {
+        'ers': [
+            ('<p>Vilket påstående stämmer bäst?</p>',
+             '<p>Avgör vilket av påståendena nedan som stämmer bäst.</p>'),
+        ],
+        'extra': {'visaAlternativ': True},
+    },
+    '6.10': {
+        'ers': [
+            ('Ungefär hur många procent har en livslängd mellan 56 och 64 månader?</p>',
+             'Bestäm ungefär hur många procent som har en livslängd mellan 56 och 64 månader.</p>'),
+        ],
+    },
+    '4.2043': {
+        'ers': [
+            ('Mellan vilka två längder ligger ungefär de mittersta 95 % av männen?',
+             'Bestäm mellan vilka två längder ungefär de mittersta 95 % av männen ligger.'),
+        ],
+    },
+    '4.2047': {
+        'ers': [
+            ('Hur många procent av värdena ligger mellan',
+             'Bestäm hur många procent av värdena som ligger mellan'),
+        ],
+    },
+    '4.2048': {
+        'ers': [
+            ('<p>Vilket av histogrammen A, B och C visar ett material som kan vara normalfördelat?</p>',
+             '<p>Avgör vilket av histogrammen A, B och C som visar ett material som kan vara normalfördelat.</p>'),
+        ],
+    },
+    '4.2049': {
+        'ers': [
+            ('Vilken reaktionstid har Noa?</p>',
+             'Bestäm Noas reaktionstid.</p>'),
+        ],
+    },
+    '4.2050': {
+        'ers': [
+            ('Vem presterade bäst i förhållande till sin grupp?</p>',
+             'Avgör vem som presterade bäst i förhållande till sin grupp.</p>'),
+        ],
+    },
+    '4.2051': {
+        'ers': [
+            ('Ungefär hur stor får standardavvikelsen högst vara?</p>',
+             'Bestäm ungefär hur stor standardavvikelsen högst får vara.</p>'),
+        ],
+    },
+    '4.2148': {
+        'ers': [
+            ('<p>Vilka två ungefärliga medelvärden är möjliga? Ange båda i mm.</p>',
+             '<p>Bestäm de två ungefärliga medelvärden som är möjliga.</p>'),
+        ],
+        'kg': 'Ange båda medelvärdena. Svara i mm.',
+    },
+    '4.2149': {
+        'ers': [
+            ('<p>Bestäm ungefär medelvikten i gram.</p>',
+             '<p>Bestäm ungefär medelvikten.</p>'),
+        ],
+        'kg': 'Svara i gram.',
+    },
+    '4.2150': {
+        'ers': [
+            ('Ungefär hur mycket kan medelvärdet som mest sänkas?</p>',
+             'Bestäm ungefär hur mycket medelvärdet som mest kan sänkas.</p>'),
+        ],
+    },
+    '4.2151': {
+        'ers': [
+            ('<p>Bestäm ungefär medelrestiden i minuter.</p>',
+             '<p>Bestäm ungefär medelrestiden.</p>'),
+        ],
+        'kg': 'Svara i minuter.',
+    },
+})
