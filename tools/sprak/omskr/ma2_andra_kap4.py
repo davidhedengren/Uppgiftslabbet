@@ -1552,3 +1552,256 @@ R.update({
         'kg': 'Svara i minuter.',
     },
 })
+
+# normalfordelning_digitala_verktyg
+R.update({
+    '4.13': {
+        'ers': [
+            ('Den 10:e percentilen är alltså 42 min och den 90:e percentilen 58 min.</p>',
+             'Det betyder att den 10:e percentilen är 42 min och den 90:e percentilen 58 min.</p>'),
+        ],
+    },
+    '4.27': {
+        'ers': [
+            ('<p>Hur många procent av produkterna väger mer än 90,0 g om standardavvikelsen är 3,0 g?</p>',
+             '<p>Standardavvikelsen är 3,0 g. Bestäm hur många procent av produkterna som väger mer än 90,0 g.</p>'),
+        ],
+    },
+    '4.53': {
+        'ers': [
+            (' percentilen, alltså det antal situps',
+             ' percentilen, det vill säga det antal situps'),
+        ],
+    },
+    '4.70': {
+        'ers': [
+            ('<p>Vilket resultat krävs ungefär för att hamna bland de 10 % bästa? Beskriv också',
+             '<p>Bestäm ungefär vilket resultat som krävs för att hamna bland de 10 % bästa. Beskriv också'),
+        ],
+    },
+    '4.87': {
+        'ers': [
+            ('a) Hur stor andel ligger utanför intervallet 47,0–53,0 mm?',
+             'a) Bestäm hur stor andel som ligger utanför intervallet 47,0–53,0 mm.'),
+        ],
+    },
+    '4.89': {
+        'ers': [
+            ('<p>Hur stor andel av bladen som är kortare än 62 mm?</p>',
+             '<p>Bestäm hur stor andel av bladen som är kortare än 62 mm.</p>'),
+        ],
+    },
+    '4.95': {
+        'ers': [
+            ('<p>c) Hur stor andel av batterierna har en körtid mellan dessa gränser?</p>',
+             '<p>c) Bestäm hur stor andel av batterierna som har en körtid mellan dessa gränser.</p>'),
+            ('<p>Hur stor andel av batterierna har en körtid mellan gränserna?</p>',
+             '<p>Bestäm hur stor andel av batterierna som har en körtid mellan gränserna.</p>'),
+        ],
+    },
+    '4.100': {
+        'ers': [
+            ('<p>Hur stor andel av plantorna som är lägre än 120 cm?</p>',
+             '<p>Bestäm hur stor andel av plantorna som är lägre än 120 cm.</p>'),
+        ],
+        'kg': 'Svara som ett decimaltal. Avrunda till tre decimaler.',
+    },
+    '4.104': {
+        'ers': [
+            ('<p>Vilket medelvärde har fördelningen?</p>',
+             '<p>Bestäm fördelningens medelvärde.</p>'),
+        ],
+    },
+    '4.110': {
+        'ers': [
+            ('Hur stor andel av potatisarna är mellanstora?</p>',
+             'Bestäm hur stor andel av potatisarna som är mellanstora.</p>'),
+        ],
+    },
+    '4.116': {
+        'ers': [
+            ('<p>Bestäm 10:e percentilen, alltså gränsen',
+             '<p>Bestäm den 10:e percentilen, det vill säga gränsen'),
+            ('<p>Bestäm 90:e percentilen, alltså gränsen',
+             '<p>Bestäm den 90:e percentilen, det vill säga gränsen'),
+        ],
+    },
+    '4.117': {
+        'ers': [
+            ('<p>Intervallet slutar nedåt vid den tid som bara de 10 % snabbaste monteringarna understiger. Hur lång tid är det?</p>',
+             '<p>Intervallets nedre gräns är den tid som bara de 10 % snabbaste monteringarna understiger. Bestäm den nedre gränsen.</p>'),
+            ('<p>Intervallet slutar uppåt vid den tid som bara de 10 % långsammaste monteringarna överstiger. Hur lång tid är det?</p>',
+             '<p>Intervallets övre gräns är den tid som bara de 10 % långsammaste monteringarna överstiger. Bestäm den övre gränsen.</p>'),
+        ],
+    },
+    '4.151': {
+        'ers': [
+            (' percentilen, alltså den poäng',
+             ' percentilen, det vill säga den poäng'),
+        ],
+    },
+    '4.178': {
+        'ers': [
+            ('b) Vilken poänggräns i skola B har lika stor andel av eleverna över sig?',
+             'b) Bestäm den poänggräns i skola B som har lika stor andel av eleverna över sig.'),
+        ],
+    },
+    '4.217': {
+        'ers': [
+            ('\\), alltså sannolikheten',
+             '\\), det vill säga sannolikheten'),
+        ],
+    },
+    '4.218': {
+        'ers': [
+            (' percentilen, alltså den vikt',
+             ' percentilen, det vill säga den vikt'),
+        ],
+    },
+    '4.288': {
+        'ers': [
+            (' mm, alltså mellan 24,5 mm och 25,5 mm.',
+             ' mm, det vill säga mellan 24,5 mm och 25,5 mm.'),
+            ('Hur många procent av axlarna hamnar utanför toleransen?</p>',
+             'Bestäm hur många procent av axlarna som hamnar utanför toleransen.</p>'),
+            ('Hur stor får standardavvikelsen då högst vara för att högst 1 % av axlarna ska hamna utanför toleransen?</p>',
+             'Bestäm hur stor standardavvikelsen då högst får vara för att högst 1 % av axlarna ska hamna utanför toleransen.</p>'),
+        ],
+        'kg': 'Svara i procent i a och i mm i b. Avrunda a till två decimaler och b till tre decimaler.',
+    },
+    '4.295': {
+        'ers': [
+            ('Hur många väskor väger i genomsnitt mer än 23 kg per flygning?</p>',
+             'Bestäm hur många väskor per flygning som i genomsnitt väger mer än 23 kg.</p>'),
+            ('Var ska gränsen ligga?</p>',
+             'Bestäm var gränsen ska ligga.</p>'),
+        ],
+    },
+    '4.523': {
+        'ers': [
+            ('<p>Hur stor andel av limporna väger mer än 820 g?</p>',
+             '<p>Bestäm hur stor andel av limporna som väger mer än 820 g.</p>'),
+        ],
+    },
+    '4.524': {
+        'ers': [
+            ('<p>Hur stor andel är kortare än 160 cm?</p>',
+             '<p>Bestäm hur stor andel som är kortare än 160 cm.</p>'),
+        ],
+    },
+    '4.525': {
+        'ers': [
+            ('<p>Hur stor andel av muggarna får mindre än 195 ml?</p>',
+             '<p>Bestäm hur stor andel av muggarna som får mindre än 195 ml.</p>'),
+        ],
+    },
+    '4.526': {
+        'ers': [
+            ('<p>Hur stor andel av förpackningarna innehåller mellan 990 ml och 1010 ml?</p>',
+             '<p>Bestäm hur stor andel av förpackningarna som innehåller mellan 990 ml och 1010 ml.</p>'),
+        ],
+    },
+    '4.527': {
+        'ers': [
+            ('<p>Hur stor andel sprang på kortare tid än 8,5 s?</p>',
+             '<p>Bestäm hur stor andel som sprang på kortare tid än 8,5 s.</p>'),
+        ],
+    },
+    '4.528': {
+        'ers': [
+            ('<p>Vilka värden ska du skriva in i GeoGebras sannolikhetskalkylator för att beskriva fördelningen?</p>',
+             '<p>Ange vilka värden du ska skriva in i GeoGebras sannolikhetskalkylator för att beskriva fördelningen.</p>'),
+        ],
+    },
+    '4.529': {
+        'ers': [
+            ('<p>Vad betyder \\(P(X\\le 60)\\)?</p>',
+             '<p>Förklara vad \\(P(X\\le 60)\\) betyder.</p>'),
+        ],
+    },
+    '4.530': {
+        'ers': [
+            ('<p>Hur stor är sannolikheten att en resa tar mer än 32 minuter?</p>',
+             '<p>Bestäm sannolikheten att en resa tar mer än 32 minuter.</p>'),
+        ],
+    },
+    '4.2087': {
+        'ers': [
+            ('<p>Hur stor andel av lamporna lyser i mer än 9 000 timmar?</p>',
+             '<p>Bestäm hur stor andel av lamporna som lyser i mer än 9 000 timmar.</p>'),
+        ],
+    },
+    '4.2088': {
+        'ers': [
+            ('<p>Hur stor andel av resorna tar mindre än 19 min?</p>',
+             '<p>Bestäm hur stor andel av resorna som tar mindre än 19 min.</p>'),
+        ],
+    },
+    '4.2090': {
+        'ers': [
+            ('Under vilken vikt säljs en limpa billigare?</p>',
+             'Bestäm den vikt som de 5 % lättaste limporna väger mindre än.</p>'),
+        ],
+    },
+    '4.2091': {
+        'ers': [
+            ('Hur stor andel av skruvarna kasseras?</p>',
+             'Bestäm hur stor andel av skruvarna som kasseras.</p>'),
+        ],
+    },
+    '4.2092': {
+        'ers': [
+            ('<p>Hur många procentenheter lägre är andelen kasserade påsar för maskin B än för maskin A?</p>',
+             '<p>Bestäm hur många procentenheter lägre andelen kasserade påsar är för maskin B än för maskin A.</p>'),
+        ],
+    },
+    '4.2093': {
+        'ers': [
+            ('Vilket är det minsta medelvärde maskinen kan ställas in på?</p>',
+             'Bestäm det minsta medelvärde som maskinen kan ställas in på.</p>'),
+        ],
+    },
+    '4.2094': {
+        'ers': [
+            ('Hur stor får standardavvikelsen högst vara?</p>',
+             'Bestäm hur stor standardavvikelsen högst får vara.</p>'),
+        ],
+    },
+    '4.2126': {
+        'ers': [
+            ('Hur stor får standardavvikelsen högst vara?</p>',
+             'Bestäm hur stor standardavvikelsen högst får vara.</p>'),
+        ],
+    },
+    '4.2120': {
+        'ers': [
+            ('<p>Hur stor andel är längre än 190 cm?</p>',
+             '<p>Bestäm hur stor andel som är längre än 190 cm.</p>'),
+        ],
+    },
+    '4.2121': {
+        'ers': [
+            ('<p>Hur stor andel får ett resultat mellan 85 och 120?</p>',
+             '<p>Bestäm hur stor andel som får ett resultat mellan 85 och 120.</p>'),
+        ],
+    },
+    '4.2123': {
+        'ers': [
+            ('Över vilken reaktionstid måste man göra om testet?</p>',
+             'Bestäm den reaktionstid som de 15 % långsammaste ligger över.</p>'),
+        ],
+    },
+    '4.2127': {
+        'ers': [
+            ('Hur stor andel av värdena ligger mer än 1,5 standardavvikelser från medelvärdet, alltså under',
+             'Bestäm hur stor andel av värdena som ligger mer än 1,5 standardavvikelser från medelvärdet, det vill säga under'),
+            ('eller över \\(\\mu+1{,}5\\sigma\\)?</p>',
+             'eller över \\(\\mu+1{,}5\\sigma\\).</p>'),
+        ],
+    },
+    '4.123': {
+        'ers': [
+        ],
+        'kg': 'Svara som ett decimaltal. Avrunda till tre decimaler.',
+    },
+})
