@@ -170,8 +170,8 @@ R.update({
     },
     '4.370': {
         'ers': [
-            ('<p>Tabellen visar ',
-             '<p>I tabellen visas '),
+            (' Tabellen visar två av deras lägesmått.',
+             ' I tabellen visas två av deras lägesmått.'),
             ('<p>Hur stort kan det största talet som mest vara?</p>',
              '<p>Bestäm det största möjliga värdet på det största talet.</p>'),
         ],
