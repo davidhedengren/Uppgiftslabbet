@@ -2584,6 +2584,9 @@ body.password-locked > :not(#passwordGate){visibility:hidden}
 }
 .pdf-uppgiftstext p{margin:.16em 0!important}
 .pdf-uppgiftstext .fig{display:block!important;max-width:100%!important;margin:.45em auto!important}
+.pdf-uppgiftstext svg:not(.fig svg,.katex svg),.pdf-uppgiftstext img:not(.fig img){
+  max-width:100%;height:auto
+}
 .pdf-uppgiftstext .fig svg,.pdf-uppgiftstext .fig img{max-width:100%!important;height:auto!important}
 
 /* Export: håll matematik proportionerlig mot brödtexten */
@@ -6920,7 +6923,7 @@ const BANK_VERSION=(()=>{
   const d=new Date(document.lastModified);
   if(Number.isNaN(d.getTime())) return 'auto';
   const två=n=>String(n).padStart(2,'0');
-  return `${d.getFullYear()}-${två(d.getMonth()+1)}-${två(d.getDate())}-${två(d.getHours())}${två(d.getMinutes())}-2026-12-04-ma5-delkort`;
+  return `${d.getFullYear()}-${två(d.getMonth()+1)}-${två(d.getDate())}-${två(d.getHours())}${två(d.getMinutes())}-2026-12-04-delkort-alla`;
 })();
 const skriptLöften=new Map();
 function laddaSkript(src){

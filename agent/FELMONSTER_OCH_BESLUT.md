@@ -4008,3 +4008,7 @@ Skriv likhetstecken endast mellan exakt lika tal i sannolikhetsfacit. När fråg
 ## Deluppgifter med hopfälld historik och avbrutna listor (2026-12-04)
 
 Elevens aktuella fråga och den synliga inledningen ska tillsammans innehålla frågans samtliga givna värden, figurer och villkor. Pröva även att återuppta uppgiften i del b eller c. När ett nytt villkor delar en bokstaverad lista i två ska nästa bokstav följa med till utskrift och Word. Ett facit för hela resonemanget får visas vid självbedömningen efter sista svarsfältet. [Exempel och verifiering i Ma 5](MA5_SPRAK_OCH_FACIT_2026-12-04.md#uppföljning-med-fem-a-uppgifter-och-granskning-av-deluppgifterna)
+
+## Delkort med gemensamt underlag och flera svarsfält, 2026-12-04
+
+Låt en tabell eller figur som behövs senare ligga kvar när föregående del fälls ihop. När ett delkort efterfrågar olika storheter ska fältens etiketter och rättningsordning motsvara storheterna. En gemensam motivering hör till det sista svaret. Vid kontroll av provblad ska även fristående figurer utan omslutande figurelement rymmas i textkolumnen. [Exempel och verifiering i samtliga banker](DELUPPGIFTER_ALLA_BANKER_2026-12-04.md)

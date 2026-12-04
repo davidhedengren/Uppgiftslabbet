@@ -1114,3 +1114,5 @@ Av 1 133 uppgifter märkta med både procedur och problemlösning fick 409 tagge
 - 2026-11-27 · [Pedagogiska vägval på 187 labyrintkartor, med 19 nya självrättande deluppgifter](agent/AI_FELRAPPORTER_2026-11-27.md#uppföljning--vad-visar-sökningen-på-kartan)
 
 - 2026-12-04 · [Fem nya A-uppgifter i Ma 5 och kontroll av deluppgifter i båda tjänsterna](agent/MA5_SPRAK_OCH_FACIT_2026-12-04.md#uppföljning-med-fem-a-uppgifter-och-granskning-av-deluppgifterna)
+
+- 2026-12-04 · [Deluppgifternas visning i samtliga banker, med 124 rättade uppgifter](agent/DELUPPGIFTER_ALLA_BANKER_2026-12-04.md)
