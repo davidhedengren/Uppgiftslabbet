@@ -414,3 +414,20 @@ Området hade mest ”Bestäm arean mellan kurvan och x-axeln” utan figur och 
 | 3.553 | Arean under \(y=\sin x+1\) från 0 till \(\pi\), med figur | x-axeln | 2 | \(\pi+2\) |
 
 Inga svar krockar med områdets äldre svar. Ingen uppgift kräver räknare. Kontroll: KaTeX gav 0 fel, tre figurer justerades efter skärmdumpen (kurvor som gick utanför bilden och en etikett som klipptes) och bankvalidatorn har inga anmärkningar på de nya id:na.
+
+## Ma 4, Sneda asymptoter (`sneda_asymptoter`, 17 → 25 kort på nivå 1–2)
+
+Området hade mest ”Bestäm den sneda asymptoten” med polynomdivision, och flervalet ”vilken funktion har en sned asymptot” och genomsnittskostnaden fanns redan. De nya korten tränar avläsning när funktionen redan är uppdelad, den lodräta asymptoten, division term för term, division med negativ ledande koefficient, att bestämma resten, en hage med given area och varför gradskillnaden två inte ger någon sned asymptot.
+
+| Id | Sammanhang och vad som söks | Delmoment | Nivå | Svar |
+|---|---|---|---:|---|
+| 2.744 | \(f(x)=3x-2+\frac6{x+4}\): båda asymptoterna | polynomdivision | 1 | \(y=3x-2\), \(x=-4\) |
+| 2.745 | Den lodräta asymptoten till \(\frac{x^2+3}{x+5}\) | polynomdivision | 1 | \(x=-5\) |
+| 2.746 | \(\frac{4x^2-3x+2}{x}\), dela term för term | polynomdivision | 1 | \(y=4x-3\) |
+| 2.747 | \(\frac{x^2-5x+9}{x-2}\) med graf | polynomdivision | 2 | \(y=x-3\) |
+| 2.748 | \(\frac{3-2x^2}{x+1}\), negativ ledande koefficient | polynomdivision | 2 | \(y=-2x+2\) |
+| 2.749 | Bestäm \(c\) i \(2x+1+\frac{c}{x+1}\) | polynomdivision | 2 | 5 |
+| 2.750 | Hage med arean 50 m²: omkretsens sneda asymptot, med figur | tolka | 2 | \(y=2x\) |
+| 2.751 | Flerval: har \(\frac{x^3+1}{x-1}\) en sned asymptot? | tolka | 2 | nej, en parabel |
+
+Svaret 5 på 2.749 krockar inte med något äldre svar. Ingen uppgift kräver räknare. Kontroll: KaTeX gav 0 fel, tre långa facitrader bröts för mobil och bankvalidatorn har inga anmärkningar på de nya id:na.

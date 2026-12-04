@@ -675,3 +675,29 @@ test('Ma4 integraler_areor: 3.546–3.553 räknas om med numerisk integration', 
   assert.equal(q2('3.553').rättSvar, 'pi+2');
   near(Math.PI + 2, integ((x) => Math.sin(x) + 1, 0, Math.PI), 1e-6, '3.553');
 });
+
+test('Ma4 sneda_asymptoter: 2.744–2.751 räknas om med polynomdivision', () => {
+  for (let n = 744; n <= 751; n++) {
+    const q = q2(`2.${n}`);
+    assert.equal(q.omr, 'sneda_asymptoter', q.id);
+    assert.equal(q.tillagd, 'mängdträning 2026-12-04');
+    assert.ok([1, 2].includes(q.traningsniva), q.id);
+  }
+  // Division med (x − a): kvot och rest med Hornerschemat.
+  const div = (t, a) => {
+    const k = [t[0]];
+    for (const c of t.slice(1)) k.push(c + a * k[k.length - 1]);
+    return [k.slice(0, -1), k[k.length - 1]];
+  };
+  assert.deepEqual([...q2('2.744').rättSvar], ['y=3x-2', 'x=-4']);
+  assert.equal(q2('2.745').rättSvar, 'x=-5');
+  assert.equal(q2('2.746').rättSvar, 'y=4x-3');
+  assert.deepEqual(div([1, -5, 9], 2), [[1, -3], 3]);
+  assert.equal(q2('2.747').rättSvar, 'y=x-3');
+  assert.deepEqual(div([-2, 0, 3], -1), [[-2, 2], 1]);
+  assert.equal(q2('2.748').rättSvar, 'y=-2x+2');
+  assert.equal(q2('2.749').rättSvar, div([2, 3, 6], -1)[1]);
+  assert.equal(q2('2.750').rättSvar, 'y=2x');
+  assert.deepEqual(div([1, 0, 0, 1], 1), [[1, 1, 1], 2]);
+  assert.match(q2('2.751').alternativ.find((a) => a.ratt).txt, /^Nej\. Kvoten/);
+});
