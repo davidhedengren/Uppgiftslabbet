@@ -392,3 +392,31 @@ test('Ma4 areor_mellan_kurvor: 4.649–4.656 räknas om med numerisk integration
   near(integ((x) => x + 2 - x * x, -1, 2), 4.5, 1e-6, '4.649');
   assert.match(qa('4.649').alternativ.find((a) => a.ratt).txt, /\\int_\{-1\}\^\{2\}\\big\(x\+2-x\^2\\big\)/);
 });
+
+test('Fy2 atomstruktur: 4.549–4.558 ger samma två värdesiffror med vanliga tabellvärden', () => {
+  const qf = (id) => FY2V.find((x) => x.id === id);
+  for (let n = 549; n <= 558; n++) {
+    const q = qf(`4.${n}`);
+    assert.equal(q.omr, 'atomstruktur', q.id);
+    assert.equal(q.tillagd, 'mängdträning 2026-12-04');
+    assert.ok([1, 2].includes(q.traningsniva), q.id);
+    assert.ok(!/6,626|2,998|3,00\s*·\s*10|1,602/.test(q.t), `${q.id}: konstant i texten`);
+  }
+  const tva = (x) => Number(Number(x).toPrecision(2));
+  const ok = (id, v) => assert.equal(tva(qf(id).rättSvar), tva(v), id);
+  for (const h of [6.626e-34, 6.63e-34]) for (const c of [2.998e8, 3.0e8]) for (const e of [1.602e-19, 1.60e-19]) {
+    ok('4.549', ((h * c) / (2.10 * e)) * 1e9);
+    ok('4.554', (h * c) / 405e-9 / e);
+    ok('4.557', (h * c) / 640e-9);
+  }
+  ok('4.551', -1.51 - -13.6);
+  ok('4.556', 4.9 - 2.3);
+  ok('4.558', 11.0 - (-3.4 - -13.6));
+  assert.equal(qf('4.550').rättSvar, 6);
+  assert.equal(qf('4.550').svarVardesiffror, undefined);
+  const ratt = (id) => qf(id).alternativ.find((a) => a.ratt).txt;
+  assert.match(ratt('4.552'), /5,0 eV/);
+  assert.match(ratt('4.553'), /mörka linjer/);
+  assert.match(ratt('4.555'), /^Ultraviolett/);
+  assert.ok((6.626e-34 * 2.998e8) / (10.2 * 1.602e-19) < 400e-9);
+});

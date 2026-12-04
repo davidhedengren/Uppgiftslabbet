@@ -223,3 +223,22 @@ Området hade nästan bara uppgifter av typen ”Bestäm arean mellan kurvorna �
 | 4.656 | Gräsmatta mellan gången \(y=20\) och rabattkanten \(y=0{,}05x^2\) | 2 | 533 m² |
 
 Ingen uppgift behöver räknare utom 4.656, och GeoGebra behövs inte. Grafhjälpen `figurer.graf` ritar nu y-axeln vid \(x=0\) när x-intervallet går över noll, i stället för vid vänsterkanten. Det påverkar bara figurer som byggs från och med nu, inte figurer som redan ligger i bankerna. Kontroll: KaTeX gav 0 fel i 465 uttryck, två för breda rader delades upp och bankvalidatorn har inga anmärkningar. `granska-svg.test.js` gav samma tre fel före ändringen.
+
+## Fy 2, Atomens struktur (`atomstruktur`, 32 → 42)
+
+Nästan alla uppgifter i området räknade med väteatomens nivåformel. De nya korten har andra atomer och ljuskällor och frågar efter våglängd, foton, strålningsslag eller energi efter en krock. Inga konstanter står i texten.
+
+| Id | Sammanhang och vad som söks | Delmoment | Nivå | Svar |
+|---|---|---|---:|---|
+| 4.549 | Natriumlampa, nivån 2,10 eV: våglängden | spektrum | 2 | 590 nm |
+| 4.550 | Väte från \(n=4\): antal spektrallinjer (schematiskt diagram) | väte | 1 | 6 linjer |
+| 4.551 | Väte från \(n=3\) direkt till \(n=1\): fotonens energi | väte | 1 | 12 eV |
+| 4.552 | Flerval: vilken foton en tänkt atom i grundtillståndet kan absorbera | spektrum | 2 | 5,0 eV |
+| 4.553 | Flerval: vitt ljus genom kall natriumgas | spektrum | 1 | mörka linjer |
+| 4.554 | Blå laser 405 nm: fotonens energi i eV | spektrum | 1 | 3,1 eV |
+| 4.555 | Flerval: vilken sorts strålning en foton på 10,2 eV är | spektrum | 2 | ultraviolett |
+| 4.556 | Lysrör, 4,9 eV i två steg, ena fotonen 2,3 eV: den andra | spektrum | 1 | 2,6 eV |
+| 4.557 | Neonskylt 640 nm: fotonens energi i J | spektrum | 1 | \(3{,}1\cdot10^{-19}\) J |
+| 4.558 | Elektron med 11,0 eV exciterar väte till \(n=2\): rörelseenergin kvar | väte | 2 | 0,8 eV |
+
+Testet prövar att 4.549, 4.554 och 4.557 avrundas till samma två värdesiffror med \(h\) = 6,626 eller 6,63·10⁻³⁴ Js, \(c\) = 2,998 eller 3,00·10⁸ m/s och 1 eV = 1,602 eller 1,60·10⁻¹⁹ J. Kontroll: KaTeX gav 0 fel i 402 uttryck, två för breda rader delades upp, tre figurer justerades efter skärmdumpen och bankvalidatorn har inga anmärkningar.
