@@ -54,3 +54,213 @@ R.update({
                         r'<p>Avgör om en yttervinkel i en triangel kan vara mindre än en av de två motstående inre vinklarna. Motivera ditt svar.</p>')]},
     '3.2165': {'ers': [(r'<p>Utgå från figuren. Vilket samband mellan \(u\) och \(v\) stämmer?</p>', r'<p>Teckna med hjälp av figuren ett samband mellan \(u\) och \(v\).</p>')]},
 })
+
+# randvinkel_medelpunkt
+R.update({
+    '3.33': {
+        'ers': [
+            ('<p>AB är en diameter i en cirkel och C ligger på cirkeln.</p>',
+             '<p>\\(AB\\) är en diameter i en cirkel och \\(C\\) ligger på cirkeln.</p>'),
+        ],
+    },
+    '3.78': {
+        'ers': [
+            ('<p>I en cirkel är \\(AB\\) en diameter och \\(\\angle BAC=34^\\circ\\). M är cirkelns medelpunkt.</p>',
+             '<p>I en cirkel är \\(AB\\) en diameter och \\(\\angle BAC=34^\\circ\\). \\(M\\) är cirkelns medelpunkt.</p>'),
+        ],
+    },
+    '3.114': {
+        'ers': [
+            ('<p>Punkterna A, B, C och D ligger på cirkelns rand.</p>',
+             '<p>Punkterna \\(A\\), \\(B\\), \\(C\\) och \\(D\\) ligger på cirkelns rand.</p>'),
+            ('<p>Visa med hjälp av randvinkelsatsen att de motstående vinklarna i fyrhörningen ABCD tillsammans är \\(180^\\circ\\).</p>',
+             '<p>Visa med hjälp av randvinkelsatsen att de motstående vinklarna i fyrhörningen \\(ABCD\\) tillsammans är \\(180^\\circ\\).</p>'),
+        ],
+    },
+    '3.158': {
+        'ers': [
+            ('<p>AB är en diameter i en cirkel och C är en annan punkt på cirkeln. Vinkeln \\(\\angle BAC=34^\\circ\\). Bestäm vinklarna \\(\\angle ACB\\) och \\(\\angle ABC\\).</p>',
+             '<p>\\(AB\\) är en diameter i en cirkel och \\(C\\) är en annan punkt på cirkeln. Vinkeln \\(\\angle BAC=34^\\circ\\). Bestäm vinklarna \\(\\angle ACB\\) och \\(\\angle ABC\\).</p>'),
+        ],
+    },
+    '3.208': {
+        'ers': [
+            ('<p>I figuren är M cirkelns medelpunkt. De två medelpunktsvinklarna är \\(138^\\circ\\) och \\(76^\\circ\\).</p>',
+             '<p>I figuren är \\(M\\) cirkelns medelpunkt. De två medelpunktsvinklarna är \\(138^\\circ\\) och \\(76^\\circ\\).</p>'),
+        ],
+    },
+    '3.308': {
+        'ers': [
+            ('<p>AB är en diameter i en cirkel och C ligger på cirkeln. Bestäm \\(\\angle ACB\\).</p>',
+             '<p>\\(AB\\) är en diameter i en cirkel och \\(C\\) ligger på cirkeln. Bestäm \\(\\angle ACB\\).</p>'),
+        ],
+    },
+    '3.414': {
+        'ers': [
+            ('<p>I figuren är M cirkelns medelpunkt och medelpunktsvinkeln \\(\\angle AMB=110^\\circ\\). Punkten C ligger på den mindre bågen AB.</p>',
+             '<p>I figuren är \\(M\\) cirkelns medelpunkt och medelpunktsvinkeln \\(\\angle AMB=110^\\circ\\). Punkten \\(C\\) ligger på den mindre bågen \\(AB\\).</p>'),
+        ],
+    },
+    '3.415': {
+        'ers': [
+            ('<p>Fyrhörningen ABCD är inskriven i en cirkel, alltså ligger alla fyra hörnen på cirkeln. \\(\\angle A=72^\\circ\\) och \\(\\angle B=95^\\circ\\).</p>',
+             '<p>Fyrhörningen \\(ABCD\\) är inskriven i en cirkel, det vill säga alla fyra hörnen ligger på cirkeln. \\(\\angle A=72^\\circ\\) och \\(\\angle B=95^\\circ\\).</p>'),
+        ],
+    },
+    '3.416': {
+        'ers': [
+            ('<p>I figuren är M cirkelns medelpunkt. Punkterna A, B och C ligger på cirkeln och \\(\\angle MAB=22^\\circ\\).</p>',
+             '<p>I figuren är \\(M\\) cirkelns medelpunkt. Punkterna \\(A\\), \\(B\\) och \\(C\\) ligger på cirkeln och \\(\\angle MAB=22^\\circ\\).</p>'),
+        ],
+    },
+    '3.417': {
+        'ers': [
+            ('<p>Punkterna A, B, C och D ligger på en cirkel med medelpunkten M. C och D ligger på samma sida om kordan AB, så randvinklarna \\(\\angle ACB\\) och \\(\\angle ADB\\) står på samma båge AB.</p>',
+             '<p>Punkterna \\(A\\), \\(B\\), \\(C\\) och \\(D\\) ligger på en cirkel med medelpunkten \\(M\\). \\(C\\) och \\(D\\) ligger på samma sida om kordan \\(AB\\), så randvinklarna \\(\\angle ACB\\) och \\(\\angle ADB\\) står på samma båge \\(AB\\).</p>'),
+            ('<p>Punkterna A, B och C ligger på en cirkel med medelpunkten M. Randvinkeln \\(\\angle ACB=58^\\circ\\) står på den mindre bågen AB.</p>',
+             '<p>Punkterna \\(A\\), \\(B\\) och \\(C\\) ligger på en cirkel med medelpunkten \\(M\\). Randvinkeln \\(\\angle ACB=58^\\circ\\) står på den mindre bågen \\(AB\\).</p>'),
+            ('b) Hur stor är medelpunktsvinkeln \\(\\angle AMB\\)?</p>',
+             'b) Bestäm medelpunktsvinkeln \\(\\angle AMB\\).</p>'),
+        ],
+    },
+    '3.418': {
+        'ers': [
+            ('<p>I figuren är AB en diameter i cirkeln med medelpunkten M. Punkterna C och D ligger på cirkeln och \\(\\angle CAB=36^\\circ\\).</p>',
+             '<p>I figuren är \\(AB\\) en diameter i cirkeln med medelpunkten \\(M\\). Punkterna \\(C\\) och \\(D\\) ligger på cirkeln och \\(\\angle CAB=36^\\circ\\).</p>'),
+        ],
+    },
+    '3.419': {
+        'ers': [
+            ('<p>En fotbollsspelare står i punkten P och ser målet AB under vinkeln \\(\\angle APB=28^\\circ\\). Cirkeln går genom A, B och P. Punkten Q ligger på samma cirkelbåge som P, och punkten R ligger innanför cirkeln, på samma sida om målet.</p>',
+             '<p>En fotbollsspelare står i punkten \\(P\\) och ser målet \\(AB\\) under vinkeln \\(\\angle APB=28^\\circ\\). Cirkeln går genom \\(A\\), \\(B\\) och \\(P\\). Punkten \\(Q\\) ligger på samma cirkelbåge som \\(P\\), och punkten \\(R\\) ligger innanför cirkeln, på samma sida om målet.</p>'),
+            ('<p>a) Under hur stor vinkel ser en spelare i Q målet?<br>b) Visa att en spelare i R ser målet under en vinkel som är större än \\(28^\\circ\\).</p>',
+             '<p>a) Bestäm vinkeln under vilken en spelare i \\(Q\\) ser målet.<br>b) Visa att en spelare i \\(R\\) ser målet under en vinkel som är större än \\(28^\\circ\\).</p>'),
+            ('<p>Under hur stor vinkel ser en spelare i Q målet?</p>',
+             '<p>Under hur stor vinkel ser en spelare i \\(Q\\) målet?</p>'),
+            ('<p>Visa att en spelare i R ser målet under en vinkel som är större än \\(28^\\circ\\).</p>',
+             '<p>Visa att en spelare i \\(R\\) ser målet under en vinkel som är större än \\(28^\\circ\\).</p>'),
+        ],
+    },
+    '3.420': {
+        'ers': [
+            ('<p>Femhörningen ABCDE är regelbunden, alltså är alla sidor lika långa och alla vinklar lika stora. Den är inskriven i en cirkel med medelpunkten M. I figuren är diagonalerna AC och AD utritade.</p>',
+             '<p>Femhörningen \\(ABCDE\\) är regelbunden, det vill säga alla sidor är lika långa och alla vinklar lika stora. Den är inskriven i en cirkel med medelpunkten \\(M\\). I figuren är diagonalerna \\(AC\\) och \\(AD\\) utritade.</p>'),
+        ],
+    },
+    '3.421': {
+        'ers': [
+            ('<p>I figuren är M cirkelns medelpunkt och BC en diameter. Punkten A ligger på cirkeln. Randvinkeln \\(\\angle ABC=v\\) och medelpunktsvinkeln \\(\\angle AMC=w\\) står på samma båge AC.</p>',
+             '<p>I figuren är \\(M\\) cirkelns medelpunkt och \\(BC\\) en diameter. Punkten \\(A\\) ligger på cirkeln. Randvinkeln \\(\\angle ABC=v\\) och medelpunktsvinkeln \\(\\angle AMC=w\\) står på samma båge \\(AC\\).</p>'),
+        ],
+    },
+    '3.422': {
+        'ers': [
+            ('<p>Fyrhörningen ABCD är inskriven i en cirkel. Vinklarna är \\(\\angle A=(2x+10)^\\circ\\), \\(\\angle B=(x+60)^\\circ\\) och \\(\\angle C=(3x-5)^\\circ\\).</p>',
+             '<p>Fyrhörningen \\(ABCD\\) är inskriven i en cirkel. Vinklarna är \\(\\angle A=(2x+10)^\\circ\\), \\(\\angle B=(x+60)^\\circ\\) och \\(\\angle C=(3x-5)^\\circ\\).</p>'),
+        ],
+    },
+    '3.423': {
+        'ers': [
+            ('<p>I figuren är AB en diameter i cirkeln med medelpunkten M, och C ligger på cirkeln. Sträckan MC är utritad.</p>',
+             '<p>I figuren är \\(AB\\) en diameter i cirkeln med medelpunkten \\(M\\), och \\(C\\) ligger på cirkeln. Sträckan \\(MC\\) är utritad.</p>'),
+            ('<p>Visa att \\(\\angle ACB=90^\\circ\\) utan att använda randvinkelsatsen. Använd i stället att MA, MB och MC är radier.</p>',
+             '<p>Visa att \\(\\angle ACB=90^\\circ\\) utan att använda randvinkelsatsen. Använd i stället att \\(MA\\), \\(MB\\) och \\(MC\\) är radier.</p>'),
+        ],
+    },
+    '3.424': {
+        'ers': [
+            ('<p>Punkterna A, B, C och D ligger på en cirkel. Kordorna AC och BD skär varandra i punkten P. Det gäller att \\(\\angle DAC=25^\\circ\\) och \\(\\angle ADB=35^\\circ\\).</p>',
+             '<p>Punkterna \\(A\\), \\(B\\), \\(C\\) och \\(D\\) ligger på en cirkel. Kordorna \\(AC\\) och \\(BD\\) skär varandra i punkten \\(P\\). Det gäller att \\(\\angle DAC=25^\\circ\\) och \\(\\angle ADB=35^\\circ\\).</p>'),
+        ],
+    },
+    '3.61': {
+        'ers': [
+            ('<p>Vilket alternativ stämmer?</p>',
+             '<p>Avgör vilka av beskrivningarna nedan som är korrekta.</p>'),
+        ],
+    },
+    '3.91': {
+        'ers': [
+            ('<p>Vilken beskrivning stämmer för en <strong>diameter</strong>?</p>',
+             '<p>Beskriv vad som menas med en <strong>diameter</strong>.</p>'),
+        ],
+    },
+    '3.95': {
+        'ers': [
+            ('<p>Vilken beskrivning stämmer för en <strong>korda</strong>?</p>',
+             '<p>Beskriv vad som menas med en <strong>korda</strong>.</p>'),
+        ],
+    },
+    '3.92': {
+        'ers': [
+            ('<p>Vilken mening använder begreppen korrekt?</p>',
+             '<p>Avgör vilken av meningarna som använder begreppen korrekt.</p>'),
+        ],
+    },
+    '3.180': {
+        'ers': [
+            ('där \\(M\\) är cirkelns medelpunkt. Motivera.</p>',
+             'där \\(M\\) är cirkelns medelpunkt. Motivera dina svar.</p>'),
+        ],
+    },
+    '3.293': {
+        'ers': [
+            ('<p>Hur stor är randvinkeln \\(x\\) i figuren? \\(M\\) är cirkelns medelpunkt.</p>',
+             '<p>\\(M\\) är cirkelns medelpunkt. Bestäm randvinkeln \\(x\\) i figuren.</p>'),
+        ],
+    },
+    '3.331': {
+        'ers': [
+            ('Hur stor är vinkeln \\(ACB\\)?</p>',
+             'Bestäm vinkeln \\(ACB\\).</p>'),
+        ],
+    },
+    '3.332': {
+        'ers': [
+            ('Hur stor är vinkeln mittemot diametern?</p>',
+             'Bestäm vinkeln mittemot diametern.</p>'),
+        ],
+    },
+    '3.345': {
+        'ers': [
+            ('Hur stor är medelpunktsvinkeln som står på samma båge?</p>',
+             'Bestäm medelpunktsvinkeln som står på samma båge.</p>'),
+        ],
+    },
+    '3.361': {
+        'ers': [
+            ('Hur stora blir vinklarna \\(ACB\\), \\(ADB\\) och \\(AEB\\)?</p>',
+             'Bestäm vinklarna \\(ACB\\), \\(ADB\\) och \\(AEB\\).</p>'),
+        ],
+    },
+    '3.366': {
+        'ers': [
+            ('Hur stora är vinklarna \\(x\\) och \\(y\\) i figuren?</p>',
+             'Bestäm vinklarna \\(x\\) och \\(y\\) i figuren.</p>'),
+        ],
+    },
+    '3.371': {
+        'ers': [
+            ('Hur stora är vinklarna \\(x\\) och \\(y\\)?</p>',
+             'Bestäm vinklarna \\(x\\) och \\(y\\).</p>'),
+        ],
+    },
+    '3.369': {
+        'ers': [
+            ('Hur stor är vinkeln \\(x\\) mellan gångarna från \\(D\\), och hur stor är vinkeln \\(y\\) vid fontänen?</p>',
+             'Bestäm vinkeln \\(x\\) mellan gångarna från \\(D\\) och vinkeln \\(y\\) vid fontänen.</p>'),
+        ],
+    },
+    '3.372': {
+        'ers': [
+            ('Bestäm \\(x\\) och \\(y\\). Vad har Kim gjort fel?</p>',
+             'Bestäm \\(x\\) och \\(y\\). Förklara vad Kim har gjort fel.</p>'),
+        ],
+    },
+    '3.2132': {
+        'ers': [
+            ('Hur stor är vinkeln \\(x\\) vid 5?</p>',
+             'Bestäm vinkeln \\(x\\) vid 5.</p>'),
+        ],
+    },
+})
