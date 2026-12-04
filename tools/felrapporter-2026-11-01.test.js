@@ -10,7 +10,8 @@ test('Definitionsmängd är mängden tillåtna värden och korten har egna lösn
  }
  for(const x of [-4,0,3,4]) assert.ok(Math.abs(((x*x-4)/(x*x-x-2))/((x+2)/(x-1))-(x-1)/(x+1))<1e-10);
  for(const x of [-4,0,3,4]) assert.ok(Math.abs(2/(x-1)+3/(x+2)-(5*x+1)/((x-1)*(x+2)))<1e-10);
- for(const id of ['1.135','1.211'])assert.match(q(ma3,id).t,/x-värden som inte ingår/);
+ // Formuleringen ändrad 2026-12-02 (felrapport Ma3 1.28): ”Ange för vilka x uttrycket inte är definierat.”
+ for(const id of ['1.135','1.211'])assert.match(q(ma3,id).t,/Ange för vilka \\\(x\\\) uttrycket inte är definierat\./);
 });
 test('Nivåer, radianvinkel och trigonometrisk avrundning motsvarar uppgifterna',()=>{
  assert.equal(q(ma3,'1.66').traningsniva,4);assert.equal(q(ma3,'1.216').traningsniva,5);
