@@ -27,3 +27,30 @@ R.update({
     '3.2073': {'ers': [(r'Hur stor är vinkelsumman i en femhörning?</p>', r'Bestäm vinkelsumman i en femhörning.</p>')]},
     '3.2079': {'ers': [(r'Hur stor är vinkeln \(x\) mellan bisektriserna?</p>', r'Bestäm vinkeln \(x\) mellan bisektriserna.</p>')]},
 })
+
+# yttervinkelsatsen
+R.update({
+    '3.16': {'ers': [(r'<p><strong>Endast svar.</strong></p>', r'<p><strong>Endast svar krävs.</strong></p>')]},
+    '3.32': {'ers': [(r'De två motstående inre vinklarna skiljer 22°.</p>', r'Skillnaden mellan de två motstående inre vinklarna är 22°.</p>')]},
+    '3.276': {'ers': [(r'<p>Vilket påstående beskriver yttervinkelsatsen för en triangel?</p>', r'<p>Beskriv vad yttervinkelsatsen säger om en triangel.</p>')]},
+    '3.292': {'ers': [(r'är 55°. Bestäm den andra.</p>', r'är 55°. Bestäm den andra motstående inre vinkeln.</p>')]},
+    '3.346': {'ers': [(r'är \(50^\circ\). Bestäm den andra.</p>', r'är \(50^\circ\). Bestäm den andra motstående inre vinkeln.</p>')]},
+    '3.306': {'ers': [(r'<p>Hur stor är vinkeln \(x\) mellan förlängningen och sidan \(GI\)?</p>', r'<p>Bestäm vinkeln \(x\) mellan förlängningen och sidan \(GI\).</p>')]},
+    '3.322': {'ers': [(r'<p>I triangeln är vinkeln vid A 45°. Yttervinkeln vid B är 120°. Hur stor är vinkeln vid C?</p>',
+                       r'<p>I triangeln är vinkeln vid \(A\) 45° och yttervinkeln vid \(B\) 120°. Bestäm vinkeln vid \(C\).</p>')]},
+    '3.383': {'ers': [(r'<p>Hur stor är vinkeln \(x\) i tältets topp?</p>', r'<p>Bestäm vinkeln \(x\) i tältets topp.</p>')]},
+    '3.389': {'ers': [(r'Bestäm \(x\) och yttervinkelns storlek. Vilken sorts triangel är det?</p>', r'Bestäm \(x\) och yttervinkelns storlek. Avgör också vilken sorts triangel det är.</p>')]},
+    '3.555': {'ers': [(r'<p>Punkten D ligger på sidan BC.', r'<p>Punkten \(D\) ligger på sidan \(BC\).')]},
+    '3.559': {'ers': [(r'<p>Punkten D ligger på sidan BC.', r'<p>Punkten \(D\) ligger på sidan \(BC\).')]},
+    '3.556': {'ers': [(r'<p>Punkten D ligger inne i triangeln ABC.', r'<p>Punkten \(D\) ligger inne i triangeln \(ABC\).')]},
+    '3.560': {'ers': [(r'<p>Punkten D ligger inne i triangeln ABC.', r'<p>Punkten \(D\) ligger inne i triangeln \(ABC\).')]},
+    '3.557': {'ers': [(r'<p>Sidan CA är förlängd förbi A. Bestäm yttervinkeln \(x\) vid A.</p>', r'<p>Sidan \(CA\) är förlängd förbi \(A\). Bestäm yttervinkeln \(x\) vid \(A\).</p>')]},
+    '3.558': {'ers': [(r'<p>Bestäm yttervinkeln \(x\) vid B.</p>', r'<p>Bestäm yttervinkeln \(x\) vid \(B\).</p>')]},
+    '3.562': {'ers': [(r'<p>Bestäm vinkeln \(x\) vid A.</p>', r'<p>Bestäm vinkeln \(x\) vid \(A\).</p>')]},
+    '3.2053': {'ers': [(r'Hur stor är yttervinkeln \(x\) vid \(C\)?</p>', r'Bestäm yttervinkeln \(x\) vid \(C\).</p>')]},
+    '3.2056': {'ers': [(r'Hur stor är yttervinkeln \(x\) vid \(A\)?</p>', r'Bestäm yttervinkeln \(x\) vid \(A\).</p>')]},
+    '3.2060': {'ers': [(r'Hur stor är den största av de två inre vinklarna?</p>', r'Bestäm den större av de två inre vinklarna.</p>')]},
+    '3.2061': {'ers': [(r'<p>Kan en yttervinkel i en triangel vara mindre än en av de två motstående inre vinklarna?</p>',
+                        r'<p>Avgör om en yttervinkel i en triangel kan vara mindre än en av de två motstående inre vinklarna. Motivera ditt svar.</p>')]},
+    '3.2165': {'ers': [(r'<p>Utgå från figuren. Vilket samband mellan \(u\) och \(v\) stämmer?</p>', r'<p>Teckna med hjälp av figuren ett samband mellan \(u\) och \(v\).</p>')]},
+})
