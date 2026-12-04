@@ -257,3 +257,164 @@ R.update({
         ],
     },
 })
+
+# kvartiler_percentiler
+R.update({
+    '4.09': {
+        'ers': [
+            ('Vilken slutsats är säker?</p>',
+             'Avgör vilken slutsats som är säker.</p>'),
+        ],
+        'extra': {'visaAlternativ': True},
+    },
+    '4.22': {
+        'ers': [
+            ('<p>Vad betyder det?</p>',
+             '<p>Förklara vad det betyder.</p>'),
+        ],
+    },
+    '4.120': {
+        'ers': [
+            ('<p>Vad betyder det?</p>',
+             '<p>Förklara vad det betyder.</p>'),
+        ],
+    },
+    '4.193': {
+        'ers': [
+            ('<p>Vad betyder det?</p>',
+             '<p>Förklara vad det betyder.</p>'),
+        ],
+    },
+    '4.520': {
+        'ers': [
+            ('<p>Vad betyder det?</p>',
+             '<p>Förklara vad det betyder.</p>'),
+        ],
+    },
+    '4.207': {
+        'ers': [
+            ('<p>Vad betyder det bäst?</p>',
+             '<p>Förklara vad det betyder.</p>'),
+        ],
+    },
+    '4.2075': {
+        'ers': [
+            ('Vad betyder det?</p>',
+             'Avgör vilken tolkning som är riktig.</p>'),
+        ],
+    },
+    '4.33': {
+        'ers': [
+            ('<p>Bestäm första kvartilen Q1.</p>',
+             '<p>Bestäm första kvartilen \\(Q_1\\).</p>'),
+            ('<p>Bestäm tredje kvartilen Q3.</p>',
+             '<p>Bestäm tredje kvartilen \\(Q_3\\).</p>'),
+        ],
+    },
+    '4.63': {
+        'ers': [
+            ('<p>Tabellen visar åtta värden.</p>',
+             '<p>I tabellen visas åtta värden.</p>'),
+            ('Bestäm nedre kvartilen Q1.</p>',
+             'Bestäm nedre kvartilen \\(Q_1\\).</p>'),
+            ('Bestäm övre kvartilen Q3.</p>',
+             'Bestäm övre kvartilen \\(Q_3\\).</p>'),
+        ],
+    },
+    '4.78': {
+        'ers': [
+            ('<p>Vilken tolkning är riktig?</p>',
+             '<p>Avgör vilken tolkning som är riktig.</p>'),
+        ],
+    },
+    '4.98': {
+        'ers': [
+            ('<p>Tabellen visar kvartiler för en grupp resultat.</p>',
+             '<p>I tabellen visas kvartiler för en grupp resultat.</p>'),
+            ('<p>Vilket värde har den 25:e percentilen?</p>',
+             '<p>Ange värdet för den 25:e percentilen.</p>'),
+        ],
+    },
+    '4.163': {
+        'ers': [
+            ('Efter att varje värde omvandlas enligt \\(y=1{,}5x-10\\), bestäm de nya kvartilerna',
+             'Varje värde \\(x\\) omvandlas enligt \\(y=1{,}5x-10\\). Bestäm de nya kvartilerna'),
+        ],
+    },
+    '4.171': {
+        'ers': [
+            (' Tabellen visar en percentil för deras tider.',
+             ' I tabellen visas en percentil för deras tider.'),
+        ],
+    },
+    '4.352': {
+        'ers': [
+            (' Tabellen visar några percentiler för månadslönen.',
+             ' I tabellen visas några percentiler för månadslönen.'),
+            ('<p>a) Vilken är medianlönen?</p>',
+             '<p>a) Ange medianlönen.</p>'),
+            ('<p>Vilken är medianlönen?</p>',
+             '<p>Ange medianlönen.</p>'),
+        ],
+    },
+    '4.355': {
+        'ers': [
+            ('Ungefär vilket percentiltal är n?</p>',
+             'Ungefär vilket percentiltal är \\(n\\)?</p>'),
+        ],
+    },
+    '4.358': {
+        'ers': [
+            ('Är 15 minuter säkert den kortaste tiden?</p>',
+             'Avgör om 15 minuter säkert är den kortaste tiden. Motivera ditt svar.</p>'),
+        ],
+    },
+    '4.363': {
+        'ers': [
+            ('<p>Måste Elias därför ligga på den 62,5:e percentilen?</p>',
+             '<p>Avgör om Elias därför måste ligga på den 62,5:e percentilen. Motivera ditt svar.</p>'),
+        ],
+    },
+    '4.514': {
+        'ers': [
+            ('<p>Vilken är medianlängden?</p>',
+             '<p>Bestäm medianlängden.</p>'),
+        ],
+    },
+    '4.519': {
+        'ers': [
+            ('<p>Vilken percentil är medianen?</p>',
+             '<p>Ange vilken percentil medianen motsvarar.</p>'),
+        ],
+    },
+    '4.2024': {
+        'ers': [
+            ('Vilket blir det nya kvartilavståndet?</p>',
+             'Bestäm det nya kvartilavståndet.</p>'),
+        ],
+    },
+    '4.2026': {
+        'ers': [
+            ('<p>Vad kallas den 50:e percentilen?</p>',
+             '<p>Ange vad den 50:e percentilen kallas.</p>'),
+        ],
+    },
+    '4.2027': {
+        'ers': [
+            ('Vilka ordningsnummer har de två resultaten?</p>',
+             'Bestäm vilka ordningsnummer de två resultaten har.</p>'),
+        ],
+    },
+    '4.2029': {
+        'ers': [
+            ('Vad händer med kvartilavståndet?</p>',
+             'Avgör vad som händer med kvartilavståndet.</p>'),
+        ],
+    },
+    '4.2031': {
+        'ers': [
+            ('På vilken percentil hamnade Adams tid?</p>',
+             'Bestäm på vilken percentil Adams tid hamnade.</p>'),
+        ],
+    },
+})
