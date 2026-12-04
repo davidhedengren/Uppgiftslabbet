@@ -55,3 +55,13 @@ R.update({
     '1.1023': {'ers': [(r'Beräkna \(19^2\) utan miniräknare.', r'Beräkna \(19^2\) utan räknare.')]},
     '1.1106': {'ers': [(r'\(1001^2\) utan miniräknare', r'\(1001^2\) utan räknare')]},
 })
+R.update({
+    # linjara_ekvationssystem
+    '1.198': {'ers': [(r'<p>Har Maja rätt? Motivera.</p>', r'<p>Har Maja rätt? Motivera ditt svar.</p>')]},
+    '1.936': {'ers': [(r'en lösning till systemet?</p>', r'en lösning till systemet? Motivera ditt svar.</p>')]},
+    '1.937': {'ers': [(r'en lösning till systemet?</p>', r'en lösning till systemet? Motivera ditt svar.</p>')]},
+    '1.946': {'ers': [(r'<p>Bestäm x och y så att', r'<p>Bestäm \(x\) och \(y\) så att')]},
+    '1.1194': {'ers': [(r'<p>Vilka värden på x och y uppfyller', r'<p>Vilka värden på \(x\) och \(y\) uppfyller')]},
+    '1.1195': {'ers': [(r'Om man tar femdubbla det första talet och drar bort det andra får man 23.',
+                        r'Fem gånger det första talet minus det andra talet är 23.')]},
+})
