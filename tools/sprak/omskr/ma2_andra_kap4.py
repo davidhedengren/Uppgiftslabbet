@@ -2349,3 +2349,248 @@ R.update({
         ],
     },
 })
+
+# tabeller_diagram
+R.update({
+    '4.307': {
+        'ers': [
+            ('<p>Tabellen visar ',
+             '<p>I tabellen visas '),
+        ],
+    },
+    '4.506': {
+        'ers': [
+            ('<p>Tabellen visar ',
+             '<p>I tabellen visas '),
+        ],
+    },
+    '4.509': {
+        'ers': [
+            ('<p>Tabellen visar ',
+             '<p>I tabellen visas '),
+        ],
+    },
+    '4.2002': {
+        'ers': [
+            ('<p>Tabellen visar ',
+             '<p>I tabellen visas '),
+        ],
+    },
+    '4.2061': {
+        'ers': [
+            ('<p>Tabellen visar ',
+             '<p>I tabellen visas '),
+        ],
+    },
+    '4.309': {
+        'ers': [
+            ('<p>Vilken dag hade biblioteket flest besök?</p>',
+             '<p>Ange vilken dag biblioteket hade flest besök.</p>'),
+        ],
+    },
+    '4.312': {
+        'ers': [
+            ('Vilken klass har störst andel elever som cyklar?</p>',
+             'Avgör vilken klass som har störst andel elever som cyklar.</p>'),
+            ('Hur många procentenheter skiljer det mellan klassernas andelar som cyklar?</p>',
+             'Bestäm skillnaden i procentenheter mellan klassernas andelar som cyklar.</p>'),
+        ],
+    },
+    '4.318': {
+        'ers': [
+            ('<p>Vilken slutsats är riktig?</p>',
+             '<p>Avgör vilken slutsats som är riktig.</p>'),
+        ],
+    },
+    '4.320': {
+        'ers': [
+            (' Har A också störst andel när båda passen räknas ihop?</p>',
+             ' Avgör om A också har störst andel när båda passen räknas ihop. Motivera ditt svar.</p>'),
+        ],
+    },
+    '4.502': {
+        'ers': [
+            ('<p>Vilken temperatur var det klockan 12?</p>',
+             '<p>Ange temperaturen klockan 12.</p>'),
+        ],
+        'kg': 'Svara i °C.',
+    },
+    '4.503': {
+        'ers': [
+            ('<p>Vid vilken tid var det flest besökare?</p>',
+             '<p>Ange vid vilken tid det var flest besökare.</p>'),
+        ],
+    },
+    '4.505': {
+        'ers': [
+            ('<p>Vilken användning står för mest el?</p>',
+             '<p>Ange vilken användning som står för mest el.</p>'),
+        ],
+    },
+    '4.508': {
+        'ers': [
+            ('<p>Hur mycket steg priset från 2020 till 2024?</p>',
+             '<p>Bestäm hur mycket priset steg från 2020 till 2024.</p>'),
+        ],
+    },
+    '4.510': {
+        'ers': [
+            ('<p>Vilken dag läste Noah minst?</p>',
+             '<p>Ange vilken dag Noah läste minst.</p>'),
+        ],
+    },
+    '4.2001': {
+        'ers': [
+            (' Hur många procent större var försäljningen år 2 än år 1?</p>',
+             ' Bestäm hur många procent större försäljningen var år 2 än år 1.</p>'),
+        ],
+    },
+    '4.2005': {
+        'ers': [
+            ('<p>Tabellen visar ',
+             '<p>I tabellen visas '),
+            ('<p>Vilket år ökade antalet medlemmar mest i procent jämfört med året innan? Svara med årtalet.</p>',
+             '<p>Avgör vilket år antalet medlemmar ökade mest i procent jämfört med året innan.</p>'),
+        ],
+        'kg': 'Svara med årtalet.',
+    },
+    '4.2007': {
+        'ers': [
+            (' Vilken diagramtyp passar bäst?</p>',
+             ' Avgör vilken diagramtyp som passar bäst.</p>'),
+        ],
+    },
+    '4.2008': {
+        'ers': [
+            (' Hur många procent av alla svarande hade ett gymkort?</p>',
+             ' Bestäm hur många procent av alla svarande som hade ett gymkort.</p>'),
+        ],
+    },
+    '4.2009': {
+        'ers': [
+            (' Hur många procent av eleverna är kortare än 170 cm?</p>',
+             ' Bestäm hur många procent av eleverna som är kortare än 170 cm.</p>'),
+        ],
+    },
+    '4.2010': {
+        'ers': [
+            ('där y-axeln börjar på 0',
+             'där \\(y\\)-axeln börjar på 0'),
+            (' Hur hög ska stapeln för 3,6 miljoner vara?</p>',
+             ' Bestäm hur hög stapeln för 3,6 miljoner ska vara.</p>'),
+        ],
+    },
+    '4.2011': {
+        'ers': [
+            (' Hur många procent minskade andelen rökare?</p>',
+             ' Bestäm hur många procent andelen rökare minskade.</p>'),
+        ],
+    },
+    '4.2063': {
+        'ers': [
+            ('<p>Tabellen visar ',
+             '<p>I tabellen visas '),
+            ('<p>Hur många procent av eleverna åker buss?</p>',
+             '<p>Bestäm hur många procent av eleverna som åker buss.</p>'),
+        ],
+    },
+    '4.2064': {
+        'ers': [
+            ('<p>Tabellen visar ',
+             '<p>I tabellen visas '),
+            (' Vad kostar biljetterna för hela familjen?</p>',
+             ' Bestäm vad biljetterna kostar för hela familjen.</p>'),
+        ],
+    },
+    '4.2065': {
+        'ers': [
+            ('<p>Tabellen visar ',
+             '<p>I tabellen visas '),
+            ('<p>Hur många procent av eleverna som har körkort går i årskurs 3?</p>',
+             '<p>Bestäm hur många procent av eleverna med körkort som går i årskurs 3.</p>'),
+        ],
+    },
+    '4.2066': {
+        'ers': [
+            (' Med hur många procent ökade invånarantalet från 2019 till 2023?</p>',
+             ' Bestäm med hur många procent invånarantalet ökade från 2019 till 2023.</p>'),
+        ],
+    },
+    '4.2067': {
+        'ers': [
+            ('<p>Tabellen visar ',
+             '<p>I tabellen visas '),
+            (' Vad kostade den år 2024 om priset följde indexet?</p>',
+             ' Bestäm vad den kostade år 2024 om priset följde indexet.</p>'),
+        ],
+    },
+    '4.2069': {
+        'ers': [
+            (' Hur stor andel av eleverna hade en reaktionstid på minst 0,4 s?</p>',
+             ' Bestäm hur stor andel av eleverna som hade en reaktionstid på minst 0,4 s.</p>'),
+        ],
+    },
+    '4.2070': {
+        'ers': [
+            (' Tabellen visar den relativa frekvensen',
+             ' I tabellen visas den relativa frekvensen'),
+        ],
+    },
+    '4.2071': {
+        'ers': [
+            (' Vilket påstående stämmer?</p>',
+             ' Avgör vilket påstående som stämmer.</p>'),
+        ],
+    },
+    '4.2073': {
+        'ers': [
+            ('<p>Tabellen visar ',
+             '<p>I tabellen visas '),
+            (' Hur många procent av alla besök under januari–juli gjordes i juli?</p>',
+             ' Bestäm hur många procent av alla besök under januari–juli som gjordes i juli.</p>'),
+        ],
+    },
+    '4.2133': {
+        'ers': [
+            ('<p>Tabellen visar ',
+             '<p>I tabellen visas '),
+            ('<p>Hur många procent av avgångarna var försenade den månad',
+             '<p>Bestäm hur många procent av avgångarna som var försenade den månad'),
+            ('då andelen försenade var störst?</p>',
+             'då andelen försenade var störst.</p>'),
+        ],
+    },
+    '4.2134': {
+        'ers': [
+            (' Hur många grader skiljer det mellan dagens högsta och lägsta uppmätta temperatur?</p>',
+             ' Bestäm skillnaden mellan dagens högsta och lägsta uppmätta temperatur.</p>'),
+        ],
+        'kg': 'Svara i °C.',
+    },
+    '4.2135': {
+        'ers': [
+            (' Hur stor vinkel ska sektorn för hyran ha?</p>',
+             ' Bestäm hur stor vinkel sektorn för hyran ska ha.</p>'),
+        ],
+    },
+    '4.2136': {
+        'ers': [
+            ('<p>Tabellen visar ',
+             '<p>I tabellen visas '),
+            ('<p>Med hur många procentenheter ökade elcyklarnas andel av alla sålda cyklar?</p>',
+             '<p>Bestäm med hur många procentenheter elcyklarnas andel av alla sålda cyklar ökade.</p>'),
+        ],
+    },
+    '4.2137': {
+        'ers': [
+            (' Vad blir problemet med bilden?</p>',
+             ' Förklara vad som är problemet med bilden.</p>'),
+        ],
+    },
+    '4.2138': {
+        'ers': [
+            (' Hur många procent av killarna spelar ett instrument?</p>',
+             ' Bestäm hur många procent av killarna som spelar ett instrument.</p>'),
+        ],
+    },
+})
