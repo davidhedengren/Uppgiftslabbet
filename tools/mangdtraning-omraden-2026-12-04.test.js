@@ -151,3 +151,28 @@ test('Enheter i Kunskapsgymmets svarsinstruktioner har rätt skiftläge (2026-12
   assert.match(q2('3.528').kgInstruktion, /N\/s/);
   assert.match(q2('3.529').kgInstruktion, /K\/s/);
 });
+
+test('Ma3c deriverbarhet: 3.1280–3.1287 och svaren stämmer', () => {
+  for (let n = 1280; n <= 1287; n++) {
+    const q = q1(`3.${n}`);
+    assert.equal(q.omr, 'deriverbarhet', q.id);
+    assert.equal(q.tillagd, 'mängdträning 2026-12-04');
+    assert.ok([1, 2].includes(q.traningsniva), q.id);
+  }
+  const taxi = (x) => (x <= 10 ? 45 + 15 * x : 195 + 12 * (x - 10));
+  near(q1('3.1280').rättSvar, (taxi(14.01) - taxi(13.99)) / 0.02, 1e-9, '3.1280 taxi');
+  assert.equal(q1('3.1281').rättSvar, 0);
+  near(q1('3.1282').rättSvar, (2.8 - 1.2) / 4, 1e-12, '3.1282 cyklist');
+  assert.equal(q1('3.1283').rättSvar, 3);
+  const d = (t) => Math.abs(2 * t - 6), der = (f, x) => (f(x + 1e-6) - f(x - 1e-6)) / 2e-6;
+  near(q1('3.1284').rättSvar[0], der(d, 1), 1e-6, "d'(1)");
+  near(q1('3.1284').rättSvar[1], der(d, 5), 1e-6, "d'(5)");
+  const k = q1('3.1285').rättSvar;
+  near(1 ** 3, k * 1 - 2, 1e-12, '3.1285 kontinuitet');
+  near(3 * 1 ** 2, k, 1e-12, '3.1285 samma lutning');
+  near(q1('3.1286').rättSvar, ((2 + 1e-7) ** 2 - 4) / 1e-7, 1e-6, '3.1286');
+  const ratt = q1('3.1287').alternativ.filter((a) => a.ratt);
+  assert.equal(ratt.length, 1);
+  assert.match(ratt[0].txt, /^Nej, grafen gör ett hopp/);
+  assert.equal(q1('3.1287').rättSvar, ratt[0].txt);
+});

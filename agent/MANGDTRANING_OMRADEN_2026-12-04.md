@@ -64,3 +64,18 @@ Alla åtta har figur: pool, flygplan, tre grafer, gatlykta, pizza och krets. Kon
 ### Enheter med fel skiftläge i svarsinstruktionerna
 
 Vid genomgången av området syntes ”Svara i n/s” och ”Svara i k/s” (Ma4 3.528 och 3.529). En sökning i alla banker hittade också ”°c” (Ma2 5.110), ”°f” (Ma3 2.1257) och ”kwh” (Ma4 3.69). Alla fem ändrades till N/s, K/s, °C, °F och kWh. Bara `kgInstruktion` ändrades. Testet stoppar att de kommer tillbaka.
+
+## Ma 3c, Deriverbarhet (`deriverbarhet`, 26 → 34)
+
+| Id | Sammanhang och vad som söks | Delmoment | Nivå | Svar |
+|---|---|---|---:|---|
+| 3.1280 | Taxitaxa som byter kilometerpris vid 10 km: \(K'(14)\) ur grafen | grafer | 1 | 12 kr/km |
+| 3.1281 | Porto som trappstegsfunktion: \(P'(30)\) på en vågrät del | grafer | 1 | 0 |
+| 3.1282 | Cyklist som stannar vid rödljus: \(s'(8)\) ur sträcka–tid-grafen | grafer | 1 | 0,4 km/min |
+| 3.1283 | Termostat som slår på värmen: tidpunkten då \(T\) inte är deriverbar | grafer | 1 | 3 h |
+| 3.1284 | Hiss som passerar en våning, \(d(t)=|2t-6|\): \(d'(1)\) och \(d'(5)\) | deriverbarhet | 2 | −2 och 2 m/s |
+| 3.1285 | \(x^3\) och \(kx-2\): \(k\) så att grafen hänger ihop (facit visar att lutningen också stämmer) | deriverbarhet | 2 | 3 |
+| 3.1286 | Lodrät tabell med differenskvoter från båda hållen: \(f'(2)\) | grafer | 2 | 4 |
+| 3.1287 | Flerval: hopp trots samma lutning på båda sidor | deriverbarhet | 2 | Nej, grafen gör ett hopp |
+
+Ingen uppgift kräver räknare. Graferna har skalvärden just vid de punkter som facit läser av. Kontroll: KaTeX gav 0 fel i 348 uttryck i området. Den första renderingen hade fyra för breda formelrader och en tabell med sju kolumner, som nu är lodrät.
