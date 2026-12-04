@@ -279,3 +279,37 @@ test('Fy2 relativistisk_energi: 6.358–6.365, svaren godtas med vanliga tabellv
   assert.match(qf('6.364').alternativ.find((a) => a.ratt).txt, /1,5 gånger/);
   ok('6.365', 2);
 });
+
+const FY1 = bank('uppgifter.js', 'BANK');
+const qn = (id) => FY1.find((x) => x.id === id);
+
+test('Fy1 newton1: 4.1150–4.1159 räknas om från kraftjämvikten med g = 9,82 och tål g = 9,81', () => {
+  for (let n = 1150; n <= 1159; n++) {
+    const q = qn(`4.${n}`);
+    assert.equal(q.omr, 'newton1', q.id);
+    assert.equal(q.tillagd, 'mängdträning 2026-12-04');
+    assert.ok([1, 2].includes(q.traningsniva), q.id);
+    assert.ok(!/9,8/.test(q.t), `${q.id}: g ska inte stå i texten`);
+  }
+  const tva = (x) => Number(x.toPrecision(2));
+  for (const g of [9.82, 9.81]) {
+    const ok = (id, v) => assert.equal(tva(qn(id).rättSvar), tva(v), `${id} med g = ${g}`);
+    ok('4.1150', 1250 - 1180);
+    ok('4.1152', 1.2 * g);
+    ok('4.1153', 48 - 30);
+    ok('4.1154', (28 * g) / 2);
+    ok('4.1155', 2 * 62 * g);
+    ok('4.1156', Math.sqrt(36 ** 2 + 15 ** 2));
+    ok('4.1157', 0.05e-3 * g * 1e3);
+  }
+  assert.equal(qn('4.1153').svarEnhet, 'kN');
+  assert.equal(qn('4.1157').svarEnhet, 'mN');
+  const ratt = (id) => qn(id).alternativ.find((a) => a.ratt).txt;
+  assert.match(ratt('4.1151'), /Lika stor/);
+  assert.match(ratt('4.1158'), /^Tyngdkraft och normalkraft\.$/);
+  assert.match(ratt('4.1159'), /^Nej/);
+  for (const id of ['4.1151', '4.1158', '4.1159']) {
+    assert.equal(qn(id).rättSvar, ratt(id), id);
+    for (const a of qn(id).alternativ.filter((x) => !x.ratt)) assert.ok(a.kommentar || a.forklaring || a.fel, `${id}: kommentar saknas`);
+  }
+});

@@ -147,3 +147,22 @@ Området handlade nästan bara om elektroner och protoner med given fart. De nya
 | 6.365 | Rörelseenergin lika stor som viloenergin: \(\gamma\) | total | 1 | 2 |
 
 Talen är valda så att svar räknade med \(c=2{,}998\cdot10^8\) eller \(3{,}00\cdot10^8\) m/s och protonens viloenergi 938 eller 938,3 MeV avrundas till samma två värdesiffror. Batteriet fick därför \(3{,}6\cdot10^4\) J i stället för \(4{,}0\cdot10^4\) J, där de två c-värdena ger 4,4 respektive \(4{,}5\cdot10^{-13}\) kg. Testet prövar det på samma sätt som Kunskapsgymmet rättar: facit avrundat till elevens antal värdesiffror. Kontroll: KaTeX gav 0 fel i 317 uttryck, och två för breda rader delades upp.
+
+## Fy 1, Newtons första lag och kraftjämvikt (`newton1`, 55 → 65)
+
+Området hade bara 5 kort på nivå 1 och nästan bara rituppgifter och snörkrafter med vinklar. De nya korten är vardagliga jämviktslägen där eleven ska bestämma en kraft eller välja rätt kraftbild. g står inte i texten (9,82 m/s² i facit), och precisionen ligger i `svarVardesiffror: 2`.
+
+| Id | Sammanhang och vad som söks | Delmoment | Nivå | Svar |
+|---|---|---|---:|---|
+| 4.1150 | Dragkamp, 1250 N mot 1180 N: kraftresultanten på repet | resultant | 1 | 70 N |
+| 4.1151 | Flerval: hisslinans kraft när hissen åker uppåt med konstant fart | snörkrafter | 1 | lika stor som tyngdkraften |
+| 4.1152 | Drönare (1,2 kg) som svävar: lyftkraften | resultant | 1 | 12 N |
+| 4.1153 | Godståg med konstant fart: rullmotståndet (farten behövs inte) | resultant | 2 | 18 kN |
+| 4.1154 | Barn (28 kg) på gunga i två lodräta kedjor: kraften i varje kedja | snörkrafter | 2 | 140 N |
+| 4.1155 | Klättrare (62 kg) i topprep: kraften på karbinhaken | snörkrafter | 2 | 1,2 kN |
+| 4.1156 | Två hundar drar vinkelrätt, 36 N och 15 N: hur hårt du måste hålla | resultant | 2 | 39 N |
+| 4.1157 | Regndroppe (0,050 g) med konstant fart: luftmotståndet | resultant | 2 | 0,49 mN |
+| 4.1158 | Flerval: krafterna på en låda på ett lastbilsflak med konstant fart | rita krafter | 1 | tyngdkraft och normalkraft |
+| 4.1159 | Flerval: är en boll i kraftjämvikt i sitt högsta läge? | resultant | 2 | nej |
+
+Varje kort har en figur, och flervalens felaktiga alternativ bygger på vanliga missuppfattningar (kraft i rörelseriktningen, kastkraft, ”farten noll betyder jämvikt”). Svaren blir desamma med g = 9,81. I samma arbete fick 4.1005 (från `PASSVARIATION_2026-12-04.md`) formeln \(F_{\text{res}}=0\) i sin rubrik, så att den följer facitmallen. `fysik1-kapitel4.test.js` räknar nu även 4.1005 och de nya numeriska korten, och flervalen undantas där eftersom de kontrolleras i `mangdtraning-omraden-2026-12-04.test.js`. Kontroll: KaTeX gav 0 fel i 403 uttryck, en för bred rad delades upp och bankvalidatorn har inga anmärkningar på de nya korten.
