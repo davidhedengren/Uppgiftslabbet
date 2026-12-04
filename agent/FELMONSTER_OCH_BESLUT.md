@@ -4016,3 +4016,7 @@ Låt en tabell eller figur som behövs senare ligga kvar när föregående del f
 ## Upprepning mellan områdespass, 2026-12-04
 
 Räkna spelbara huvuduppgifter per elevsynligt område och kursspår vid påfyllnad. Flera delar med samma inledning ger inte lika många nya uppgiftssituationer. Pröva två pass i följd med samma områdesval, även efter omladdning och när ett annat delkort ur en tidigare uppgift ligger på den nya nivån. [Inventering, avgränsningar och kontroll av urvalet](PASSVARIATION_2026-12-04.md)
+
+## Likartade frågor inom samma delmoment, 2026-12-04
+
+Vid påfyllnad kan samma uppgift återkomma med nya tal och en annan inledning. Jämför vad eleven får veta, vilken storhet som söks och vilka beslut lösningen kräver. Bland tangentuppgifterna ersattes ett sådant utkast med en fråga om hur en kurva och ett linjestycke kan fogas ihop utan hörn. [Uppgifter och verifiering](MANGDTRANING_SJU_DELMOMENT_2026-12-04.md)
