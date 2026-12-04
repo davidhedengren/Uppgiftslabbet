@@ -56,3 +56,38 @@ test('Fy 2 skiljer mellan spänningsomsättning, minskad förlust och verkningsg
     assert.equal(q.miniräknare, true);
   }
 });
+
+test('Ma 3 ger rätt optimum för de antal och tider som modellen tillåter', () => {
+  const bank = uppgifter('uppgiftermato1.js');
+  const svar = id => bank.find(t => t.id === id).rättSvar;
+  const heltal = (min, max) => Array.from({length: max - min + 1}, (_, i) => min + i);
+  const extraKostnader = [120, 210, 340, 450];
+  const vinst = heltal(0, 4).map(n =>
+    n * 300 - extraKostnader.slice(0, n).reduce((summa, kr) => summa + kr, 0)
+  );
+  assert.equal(svar('3.1274'), vinst.indexOf(Math.max(...vinst)));
+  const styckkostnader = heltal(10, 60).map(x => 12 + x / 5 + 180 / x);
+  assert.equal(svar('3.1275'), Math.min(...styckkostnader));
+  const tider = [0, 2, 6, 7];
+  const overskott = tider.map(t => t ** 3 - 12 * t ** 2 + 36 * t + 60);
+  assert.equal(svar('3.1276'), tider[overskott.indexOf(Math.max(...overskott))]);
+  const hyra = [10, 20, 30, 40].map(n => 1900 - 4 * (n - 25) ** 2);
+  assert.equal(svar('3.1277'), Math.max(...hyra));
+  const kostnader = heltal(0, 24).map(x => {
+    const y = 24 - x;
+    return x * x + 4 * x + 2 * y * y + 4 * y;
+  });
+  assert.equal(svar('3.1278'), kostnader.indexOf(Math.min(...kostnader)));
+  const bastaVinst = kapacitet => Math.max(...heltal(0, kapacitet).map(x => 72 * x - 2 * x * x - 300));
+  assert.equal(svar('3.1279'), bastaVinst(22) - bastaVinst(14));
+});
+
+test('LC-kretsens energi och reaktans ger rätt maskinsvar i angivna enheter', () => {
+  const bank = uppgifter('uppgifter2.js');
+  const strom = bank.find(t => t.id === '3.601');
+  const spole = bank.find(t => t.id === '3.602');
+  assert.equal(strom.svarEnhet, '%');
+  assert.ok(Math.abs((strom.rättSvar / 100) ** 2 - 0.64) < 1e-12);
+  assert.equal(spole.svarEnhet, 'mH');
+  assert.ok(Math.abs(2 * Math.PI * 400 * spole.rättSvar / 1000 - 50) < 1e-12);
+});

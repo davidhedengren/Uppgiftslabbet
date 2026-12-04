@@ -4020,3 +4020,5 @@ Räkna spelbara huvuduppgifter per elevsynligt område och kursspår vid påfyll
 ## Likartade frågor inom samma delmoment, 2026-12-04
 
 Vid påfyllnad kan samma uppgift återkomma med nya tal och en annan inledning. Jämför vad eleven får veta, vilken storhet som söks och vilka beslut lösningen kräver. Bland tangentuppgifterna ersattes ett sådant utkast med en fråga om hur en kurva och ett linjestycke kan fogas ihop utan hörn. [Uppgifter och verifiering](MANGDTRANING_SJU_DELMOMENT_2026-12-04.md)
+
+I Ma 1a gav de tre ursprungliga skaluppgifterna samma två sidlängdsberäkningar. Vid påfyllnaden valdes även skalstock, area och val av ritningsskala. Ma 1a räknades separat eftersom just detta delmoment är knutet till spåret. [Fördelning och uppgiftsnummer](MANGDTRANING_FEM_DELMOMENT_2026-12-04.md)

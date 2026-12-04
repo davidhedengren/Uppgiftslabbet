@@ -1120,3 +1120,5 @@ Av 1 133 uppgifter märkta med både procedur och problemlösning fick 409 tagge
 - 2026-12-04 · [43 nya uppgifter i nio träningsområden och kontroll av variationen mellan två pass](agent/PASSVARIATION_2026-12-04.md)
 
 - 2026-12-04 · [31 nya mängdträningsuppgifter i sju delmoment i matematik och fysik](agent/MANGDTRANING_SJU_DELMOMENT_2026-12-04.md)
+
+- 2026-12-04 · [26 nya uppgifter om ritningar, optimering, differentialekvationer, elektrisk potential och resonans](agent/MANGDTRANING_FEM_DELMOMENT_2026-12-04.md)
