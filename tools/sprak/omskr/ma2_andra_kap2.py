@@ -582,3 +582,13 @@ R.update({
     '2.1093': {'ers': [(r'Hur stor kan arean bli som mest?</p>', r'Bestäm den största möjliga arean.</p>')]},
     '2.1095': {'ers': [(r'Mellan vilka tidpunkter är bollen högre än 15 m?</p>', r'Bestäm mellan vilka tidpunkter bollen är högre än 15 m.</p>')]},
 })
+
+# logaritmlagar
+R.update({
+    '2.94': {'ers': [(r'\(\lg20+\lg5\) utan miniräknare.', r'\(\lg20+\lg5\) utan räknare.')]},
+    '2.471': {'ers': [(r'\(2\lg2+\lg25\) utan miniräknare.', r'\(2\lg2+\lg25\) utan räknare.')]},
+    '2.602': {'ers': [(r'\(\lg4+\lg25\) utan miniräknare.', r'\(\lg4+\lg25\) utan räknare.')]},
+    '2.468': {'ers': [(r'<p><strong>Endast svar.</strong></p>', r'<p><strong>Endast svar krävs.</strong></p>')]},
+    '2.696': {'ers': [(r'<p>Om \(\lg(5a)=4\), bestäm \(\lg(500a)\).</p>', r'<p>Det gäller att \(\lg(5a)=4\). Bestäm \(\lg(500a)\).</p>')]},
+    '2.698': {'ers': [(r'<p>Lös systemet för positiva \(x\) och \(y\):</p>', r'<p>Lös ekvationssystemet, där \(x>0\) och \(y>0\).</p>')]},
+})
