@@ -124,3 +124,10 @@ R.update({
                       (r'<p>Anpassa Q till de tre givna punkterna och beräkna sedan E(3) och Q(3).', r'<p>Anpassa \(Q\) till de tre givna punkterna och beräkna sedan \(E(3)\) och \(Q(3)\).')]},
     '2.769': {'ers': [(r'hur livslängden \(y\) km beror av trycket', r'hur livslängden \(y\) km beror på trycket')]},
 })
+R.update({
+    # rotekvationer
+    '2.70': {'ers': [(r'Ange x exakt.</p>', r'Ange \(x\) exakt.</p>')]},
+    '2.515': {'ers': [(r'<p>En punkt \(P=(x,0)\) ligger på x-axeln. Avståndet från P till \(A=(1,3)\) är exakt 2 längdenheter större än avståndet från P till \(B=(7,3)\).</p><p>Bestäm x-koordinaten för P.</p>',
+                       r'<p>En punkt \(P=(x,0)\) ligger på \(x\)-axeln. Avståndet från \(P\) till \(A=(1,3)\) är exakt 2 längdenheter större än avståndet från \(P\) till \(B=(7,3)\).</p><p>Bestäm \(x\)-koordinaten för \(P\).</p>')]},
+    '2.1211': {'ers': [(r'en lösning till \(\sqrt{x+2}=x-4\)?</p>', r'en lösning till \(\sqrt{x+2}=x-4\)? Motivera ditt svar.</p>')]},
+})
