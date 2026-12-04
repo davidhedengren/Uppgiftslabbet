@@ -1116,3 +1116,5 @@ Av 1 133 uppgifter märkta med både procedur och problemlösning fick 409 tagge
 - 2026-12-04 · [Fem nya A-uppgifter i Ma 5 och kontroll av deluppgifter i båda tjänsterna](agent/MA5_SPRAK_OCH_FACIT_2026-12-04.md#uppföljning-med-fem-a-uppgifter-och-granskning-av-deluppgifterna)
 
 - 2026-12-04 · [Deluppgifternas visning i samtliga banker, med 124 rättade uppgifter](agent/DELUPPGIFTER_ALLA_BANKER_2026-12-04.md)
+
+- 2026-12-04 · [43 nya uppgifter i nio träningsområden och kontroll av variationen mellan två pass](agent/PASSVARIATION_2026-12-04.md)

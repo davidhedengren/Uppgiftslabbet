@@ -4012,3 +4012,7 @@ Elevens aktuella fråga och den synliga inledningen ska tillsammans innehålla f
 ## Delkort med gemensamt underlag och flera svarsfält, 2026-12-04
 
 Låt en tabell eller figur som behövs senare ligga kvar när föregående del fälls ihop. När ett delkort efterfrågar olika storheter ska fältens etiketter och rättningsordning motsvara storheterna. En gemensam motivering hör till det sista svaret. Vid kontroll av provblad ska även fristående figurer utan omslutande figurelement rymmas i textkolumnen. [Exempel och verifiering i samtliga banker](DELUPPGIFTER_ALLA_BANKER_2026-12-04.md)
+
+## Upprepning mellan områdespass, 2026-12-04
+
+Räkna spelbara huvuduppgifter per elevsynligt område och kursspår vid påfyllnad. Flera delar med samma inledning ger inte lika många nya uppgiftssituationer. Pröva två pass i följd med samma områdesval, även efter omladdning och när ett annat delkort ur en tidigare uppgift ligger på den nya nivån. [Inventering, avgränsningar och kontroll av urvalet](PASSVARIATION_2026-12-04.md)
