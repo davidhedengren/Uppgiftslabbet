@@ -48,11 +48,16 @@ const cases=[
  ["4.513",atan((1.2/2.2))],
  ["4.515",(((2.5*g)*Math.sqrt(((0.34**2)-((0.34-0.12)**2))))/(0.34-0.12))],
  ["4.869",40*0.30],["4.872",300*2.0/400],["4.875",4.0/2],["4.876",200/2],
- ["4.908",[15*cos(10)-3*sin(10),15*cos(10)+3*sin(10),(100*15.29)/14.25]]
+ ["4.908",[15*cos(10)-3*sin(10),15*cos(10)+3*sin(10),(100*15.29)/14.25]],
+ // varierade kort 2026-12-04 (tools/bygg-fy1-gravitation-moment-2026-12-04.py)
+ ["4.1240",60*.25],["4.1241",18*.80],["4.1242",400*.17],["4.1243",30/.40],["4.1245",28*2.1/42],["4.1246",450*.20/1.2],["4.1247",12000*8.0],
+ ["4.1248",80*.35*sin(60)],["4.1249",70*g-g*(20*2+50*1)/4],["4.1250",50*20/8],["4.1251",35*.40-20*.50],["4.1252",25*g*1.6],
+ ["4.1253",600*.45/1.4],["4.1254",2*60/8],["4.1255",.20*.60/.50*100],["4.1256",8*(1.5-1.2)/4],["4.1257",70*g*.30/1.5],
+ ["4.1258",15*g*2*cos(70)/(4*sin(70))],["4.1259",5*g*.35/.040]
 ];
 function check(id,expected){const t=q(id),want=Array.isArray(expected)?expected:[expected],got=Array.isArray(t.rättSvar)?t.rättSvar:[t.rättSvar];assert.equal(want.length,got.length,id);want.forEach((v,i)=>{const tol=Array.isArray(t.tolerans)?t.tolerans[i]:t.tolerans;assert.ok(Math.abs(v-got[i])<=tol+Number.EPSILON*32*Math.max(Math.abs(v),Math.abs(got[i])),`${id} del ${i}: ${v} jämfört med ${got[i]} ± ${tol}`);});}
-test('Kraftmoment: samtliga 47 numeriska uppgifter räknas självständigt',()=>{
- const tasks=c.window.BANK.filter(t=>t.kap===4&&t.omr==='moment'&&(typeof t.rättSvar==='number'||Array.isArray(t.rättSvar)));assert.equal(tasks.length,47);assert.deepEqual(new Set(cases.map(x=>x[0])),new Set(tasks.map(x=>x.id)));for(const[id,v]of cases)check(id,v);
+test('Kraftmoment: samtliga 66 numeriska uppgifter räknas självständigt',()=>{
+ const tasks=c.window.BANK.filter(t=>t.kap===4&&t.omr==='moment'&&(typeof t.rättSvar==='number'||Array.isArray(t.rättSvar)));assert.equal(tasks.length,66);assert.deepEqual(new Set(cases.map(x=>x[0])),new Set(tasks.map(x=>x.id)));for(const[id,v]of cases)check(id,v);
 });
 test('Kortets givna avrundade stödkraft ger ett godkänt eget svar',()=>{check('4.508',[f508,95*g-393]);});
 test('Momentkort har egna förutsättningar, rätt enheter och nödvändig geometri',()=>{
@@ -72,5 +77,5 @@ test('Alla 82 numeriska slutsvar i lösningsförslagen stämmer med beräkningar
    assert.ok(Math.abs(shown-v)<=tol+Number.EPSILON*32*Math.max(Math.abs(v),Math.abs(shown)),`${cardId}: facit visar ${shown}, fysisk beräkning ${v} ± ${tol}`);checked++;
   });
  }
- assert.equal(checked,82);
+ assert.equal(checked,101); // +19 varierade kort 2026-12-04
 });
