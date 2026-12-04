@@ -1,0 +1,24 @@
+# Andra språkgenomläsningen och förmågekontroll i matematikbankerna (från 2026-12-04)
+
+Användaren 2026-12-04: ”Fortsätt granska språket och uppgifterna i matematikbankerna, gör även en extra kontroll att
+förmågorna är korrekt taggade i varje uppgift.” Ordning: Ma2 först (undervisas nu), sedan Ma1, Ma3c, Ma4 och Ma5.
+
+## Arbetssätt
+
+- Ett område (`omr`) i taget. Varje uppgift och delkort läses för hand med text, nivå och förmågor samtidigt.
+- **Språk** följer stilguiden i [SPRAKOMSKRIVNING_INSTRUKTION.md](SPRAKOMSKRIVNING_INSTRUKTION.md). Ändringarna står
+  per uppgift i `tools/sprak/omskr/<bank>_andra_kap<n>.py` (nyckeln `ers`: exakta delsträngsbyten i `t`,
+  `spelIntro` och delkortens text) och förs in med `tools/sprak/apply.py`. Facit, svar, nivåer och ID:n ändras inte.
+- **Förmågor** följer [förmågoreglerna](PEDAGOGISKA_REGLER.md#förmågor-och-provpoäng-i-matematik) och bedömningsgrunderna
+  i [MATEMATIK_FORMAGOR_2026-12-02.md](MATEMATIK_FORMAGOR_2026-12-02.md). Den här omgången gäller alla taggar:
+  resonemang bara där uppgiften ber om en motivering, ett bevis eller en bedömning; begrepp där en tolkning eller ett
+  begrepp prövas; procedur där eleven räknar (även i bevis och problemlösning). Besluten står i
+  `tools/fixtures/matematik-formagor-2026-12-04.json` och förs in med `tools/matematik-formagor-2026-12-04.py`.
+  Problemlösning tas inte bort där granskningen 2026-11-24 behöll den, och kommunikation rörs inte.
+- Skydd: `tools/sprak-2026-11-17.test.js` och `tools/matematik-formagor-2026-12-04.test.js`.
+
+## Läge
+
+| Datum | Bank | Område | Språk | Förmågor | Anmärkning |
+|---|---|---|---:|---:|---|
+| 2026-12-04 | ma2 | multiplicera_parenteser | 5 | 5 av 46 | Endast svar krävs (1.83), x-termen som direkt fråga (1.1004), enhet ur frågan (1.1007, 1.1092), ramen utan parentes (1.1100). Resonemang bort där ingen motivering efterfrågas (1.02, 1.04, 1.244, 1.330), procedur till i beviset 1.331. 1.1096 och 1.1099 behåller problemlösning (2026-11-24). |

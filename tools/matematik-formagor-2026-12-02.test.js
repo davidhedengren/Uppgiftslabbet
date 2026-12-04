@@ -4,10 +4,13 @@ const {test}=require('node:test'),assert=require('node:assert/strict'),fs=requir
 const FIL={ma1:['uppgifterma1.js','BANKMA1'],ma2:['uppgifterma2.js','BANKMA2'],mato1:['uppgiftermato1.js','BANKMATO1'],mato2:['uppgiftermato2.js','BANKMATO2'],matf1:['uppgiftermatf1.js','BANKMATF1']};
 const AB={B:'begrepp',P:'procedur',R:'resonemang',M:'modellering',PL:'problemlösning',K:'kommunikation'};
 const BESLUT=JSON.parse(fs.readFileSync('tools/fixtures/matematik-formagor-2026-12-02.json','utf8'));
+// Fjärde omgången (2026-12-04) bedömer alla förmågor igen; uppgifter som den har beslutat om kontrolleras där i stället.
+const SENARE=(()=>{try{return JSON.parse(fs.readFileSync('tools/fixtures/matematik-formagor-2026-12-04.json','utf8'));}catch(_){return {};}})();
 const bank=b=>{const c={window:{}};vm.runInNewContext(fs.readFileSync(FIL[b][0],'utf8'),c);return c.window[FIL[b][1]]||Object.values(c.window)[0];};
 for(const [b,dec] of Object.entries(BESLUT)) test(`${b}: förmågorna enligt granskningen 2026-12-02`,()=>{
   const B=new Map(bank(b).map(q=>[q.id,q]));
   for(const [id,kod] of Object.entries(dec)){
+    if(SENARE[b]&&id in SENARE[b]) continue;
     const q=B.get(id);assert.ok(q,id);
     assert.deepEqual([...q.formaga].sort(),kod.split('/').map(x=>AB[x]).sort(),id);
   }
