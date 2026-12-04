@@ -202,3 +202,27 @@ test('Ma5 induktionsbevis: 2.732–2.739 och svaren stämmer', () => {
   assert.match(q5('2.739').alternativ.find((a) => a.ratt).txt, /^Nej, basfallet/);
   for (const id of ['2.733', '2.734', '2.739']) for (const a of q5(id).alternativ) assert.ok(a.kommentar, `${id} ${a.txt}`);
 });
+
+test('Fy2 langdkontraktion: 6.350–6.357, svaren stämmer med båda värdena på c', () => {
+  const FY2 = bank('uppgifter2.js', 'BANK2');
+  const qf = (id) => FY2.find((x) => x.id === id);
+  const kv = (v) => Math.sqrt(1 - v * v);
+  for (let n = 350; n <= 357; n++) {
+    const q = qf(`6.${n}`);
+    assert.equal(q.omr, 'langdkontraktion', q.id);
+    assert.equal(q.tillagd, 'mängdträning 2026-12-04');
+    assert.equal(q.svarVardesiffror, 2, q.id);
+    assert.ok([1, 2].includes(q.traningsniva), q.id);
+    // Inga naturkonstanter i frågan (c slås upp i formelsamlingen).
+    assert.ok(!/10\^8|10\^\{8\}|2,998|3,00\s*·/.test(q.t), `${q.id} konstant i texten`);
+  }
+  const ok = (id, varde) => assert.ok(Math.abs(qf(id).rättSvar - varde) <= qf(id).tolerans, `${id}: ${varde}`);
+  ok('6.350', 20);
+  ok('6.351', 60 * kv(0.6));
+  ok('6.352', 1e5 / 1e7);
+  ok('6.353', 10 * 10 * kv(0.6));
+  ok('6.354', 3.0 / kv(0.99));
+  ok('6.355', kv(0.99));
+  ok('6.356', (160 / kv(0.6)) * kv(0.8));
+  for (const c of [2.998e8, 3.0e8]) ok('6.357', ((2000 * kv(0.6)) / (0.6 * c)) * 1e6);
+});

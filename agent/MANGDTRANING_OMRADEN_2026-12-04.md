@@ -96,3 +96,20 @@ De flesta uppgifterna i området är hela bevis på nivå 3–5. De nya tränar 
 | 2.739 | Flerval: steget fungerar men basfallet inte (\(n^2+n+1\) är jämnt) | delar | 2 | Nej, basfallet stämmer inte |
 
 Figurer finns till handskakningarna, kubtornet, L-brickorna och Hanois torn. De algebraiska delarna (2.733, 2.735, 2.738 och 2.739) har ingen figur, eftersom en bild inte hjälper där. Ma5-banken har inget `kurs`-fält, så byggskriptet lägger bara till fältet när modulen anger en kurs. Kontroll: KaTeX gav 0 fel i 380 uttryck, och två för breda formelrader delades upp.
+
+## Fy 2, Längdkontraktion (`langdkontraktion`, 34 → 42)
+
+Området hade tio uppgifter med uttrycklig träningsnivå 1–2, och de flesta räknar ett skepps längd ur egenlängd och fart. Facit följer [FACITMALL](FACITMALL.md) för fysik: givet och sökt, formeln i rubriken och insättning med enheter. Precisionen ligger i `svarVardesiffror: 2`, och inga naturkonstanter står i texten.
+
+| Id | Sammanhang och vad som söks | Nivå | Svar |
+|---|---|---:|---|
+| 6.350 | Skeppets bredd vinkelrätt mot rörelsen | 1 | 20 m |
+| 6.351 | Två skepp som passerar varandra: B:s längd enligt A (symmetri) | 1 | 48 m |
+| 6.352 | Vintergatans diameter för en kosmisk proton med \(\gamma=1{,}0\cdot10^7\) | 1 | 0,010 ljusår |
+| 6.353 | Area av ett kvadratiskt solsegel i rörelse | 2 | 80 m² |
+| 6.354 | Partikelpaket i en accelerator: egenlängd ur uppmätt längd vid \(0{,}99c\) | 2 | 21 mm |
+| 6.355 | Fart som ger en procents kontraktion | 2 | \(0{,}14c\) |
+| 6.356 | Samma tåg vid \(0{,}60c\) och \(0{,}80c\) (egenlängden först) | 2 | 120 m |
+| 6.357 | Tiden för en sond att passera en station, i sondens system | 2 | 8,9 µs |
+
+6.357 godtar svar räknade med både \(c=2{,}998\cdot10^8\) och \(3{,}00\cdot10^8\) m/s, och testet prövar båda. Alla uppgifter har figur. Kontroll: KaTeX gav 0 fel i 255 uttryck, och renderingen i 390 px gav inga för breda rader. Äldre facit i området skriver enheter som `\mathrm{år}`, och KaTeX varnar för å i matematikläge. Fy2 5.40 och 5.43 har tomma `<p></p>` sedan tidigare. Inget av detta ändrades här.

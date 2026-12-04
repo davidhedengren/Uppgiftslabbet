@@ -36,6 +36,8 @@ def bygg(m, u, uid):
              geogebra=u['geogebra'], spel=True, självrättning=True)
     f = u['svar'].falt()
     o.update(f)
+    if getattr(m, 'VARDESIFFROR', None) and f.get('svarstyp') == 'numeriskt':  # fysik: precisionen ligger här, inte i texten
+        o['svarVardesiffror'] = m.VARDESIFFROR
     if f.get('svarstyp') == 'flera_delar':
         o['självrättning'] = [True] * len(f['rättSvar'])
     o['traningsniva'] = u['tn']
