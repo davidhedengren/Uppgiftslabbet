@@ -35,10 +35,7 @@ lärarens egna prov:
 Gör så här:
 
 - Skriv ”med massan 2,0 kg” eller ”som väger 2,0 kg”, aldrig ”en kloss på 2,0 kg”.
-- Skriv ”horisontell/vertikal” i stället för ”vågrät/lodrät”. Variera hur en start och ett stopp beskrivs, som
-  läraren gör: ”släpps”, ”startar från vila”, ”börjar åka”, ”bromsar till stillastående”, ”står stilla en
-  stund”. (Ändrat 2026-12-04: ”från vila” är inte längre förbjudet. Den gamla regeln gav banken ”från
-  stillastående” 9 gånger per 10 000 ord mot lärarens 0,4, vilket låter mekaniskt.)
+- Skriv ”horisontell/vertikal” i stället för ”vågrät/lodrät”.
 - Ställ frågan med ”Hur stor …?”, ”Vilken fart får …?”, ”Beräkna …” eller ”Hur lång tid …?”. Variera, och
   använd inte ”Bestäm” överallt.
 - Använd högst ett förbehåll, och sätt det sist: ”Bortse från luftmotståndet.” Ta bort förbehåll som inte ändrar
@@ -168,7 +165,7 @@ Stilguiden ovan gäller fortfarande. Detta läggs till:
    tänker” när en motivering efterfrågas. ”Förklara …” används när själva förklaringen är uppgiften.
 7. **Fysik.** ”Bortse från luftmotstånd.” bara när det påverkar svaret och högst en gång per uppgift, sist (läraren
    skriver det sju gånger mer sällan än banken). Variera föremålen: låda, vagn, bil, sten, boll, namngivna saker;
-   ”kloss” sparsamt. Variera beskrivningen av start och stopp (se stilguiden ovan).
+   ”kloss” sparsamt.
 8. **Bankens egna vanor att dra ned på:** ”alltså”, ”ungefär/cirka” i frågan, ”i stället”, ”dessutom”, ”båda”
    och ”samma” i varje mening. De förklarar eller upprepar sådant som NP låter eleven se själv.
 9. **Svarsform.** ”Endast svar krävs.”, ”Svara exakt.” och ”Svara med minst tre värdesiffror.” är vanliga i NP
