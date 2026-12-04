@@ -74,3 +74,18 @@ R.update({
     '2.557': {'ers': [(r'I en tabell ökar y-värdena så här: 6, 12, 24, 48 när x ökar med 1 varje gång.',
                        r'I en tabell ökar \(y\)-värdena så här: 6, 12, 24, 48 när \(x\) ökar med 1 varje gång.')]},
 })
+R.update({
+    # exponentialgraf
+    '2.52': {'ers': [(r'närmar sig en horisontell linje när x minskar.', r'närmar sig en horisontell linje när \(x\) minskar.')]},
+    '2.90': {'ers': [(r'<p>Bestäm exakt y-koordinaten för grafens skärningspunkt med y-axeln.</p>',
+                      r'<p>Bestäm exakt \(y\)-koordinaten för grafens skärningspunkt med \(y\)-axeln.</p>')]},
+    '2.101': {'ers': [(r'för att avgöra när f blir större än g.</p>', r'för att avgöra när \(f\) blir större än \(g\).</p>')]},
+    '2.365': {'ers': [(r'Bestäm y-koordinaten där grafen skär y-axeln.', r'Bestäm \(y\)-koordinaten där grafen skär \(y\)-axeln.')]},
+    '2.493': {'ers': [(r'<p>Betrakta funktionen \(f(x)=3\cdot 1{,}5^x\).</p><ol><li>Bestäm \(f(0)\).</li><li>Avgör om funktionen är växande eller avtagande.</li></ol>',
+                       r'<p>Funktionen \(f\) ges av \(f(x)=3\cdot 1{,}5^x\).</p><p>a) Bestäm \(f(0)\).<br>b) Är funktionen växande eller avtagande?</p>'),
+                      (r'<p>För \(f(x)=3\cdot1{,}5^x\), bestäm \(f(0)\).</p>', r'<p>Funktionen \(f\) ges av \(f(x)=3\cdot1{,}5^x\). Bestäm \(f(0)\).</p>')]},
+    '2.495': {'ers': [(r'<p>Betrakta funktionen \(g(x)=8\cdot0{,}75^x\).</p>', r'<p>Funktionen \(g\) ges av \(g(x)=8\cdot0{,}75^x\).</p>'),
+                      (r'<p>För \(g(x)=8\cdot0{,}75^x\), bestäm \(g(0)\).</p>', r'<p>Funktionen \(g\) ges av \(g(x)=8\cdot0{,}75^x\). Bestäm \(g(0)\).</p>')]},
+    '2.1198': {'ers': [(r'skär y-axeln i 3.', r'skär \(y\)-axeln i 3.')]},
+    '2.1223': {'ers': [(r'de markerade punkterna (0, 400) och (2, 289), där', r'de markerade punkterna \((0,\ 400)\) och \((2,\ 289)\), där')]},
+})
