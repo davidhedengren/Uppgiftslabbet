@@ -61,3 +61,16 @@ R.update({
                        (r'<p>Vilken x-koordinat har parabelns lägsta punkt?</p>', r'<p>Vilken \(x\)-koordinat har parabelns lägsta punkt?</p>')]},
     '2.1070': {'ers': [(r'Vilket x-värde har symmetrilinjen?', r'Vilket \(x\)-värde har symmetrilinjen?')]},
 })
+R.update({
+    # exponentialfunktioner
+    '2.459': {'ers': [(r'Skriv en modell \(V(t)\), där t är antalet år från start och V(t) värdet i kronor.',
+                       r'Skriv en modell \(V(t)\), där \(t\) är antalet år från start och \(V(t)\) värdet i kronor.')]},
+    '2.460': {'ers': [(r'Skriv modellen \(N(t)\), där t är antalet tidsenheter från start.',
+                       r'Skriv modellen \(N(t)\), där \(t\) är antalet tidsenheter från start.')]},
+    '2.461': {'ers': [(r'<p>För \(P(t)=850\cdot1{,}04^t\): bestäm startvärdet.</p>',
+                       r'<p>En mängd beskrivs av \(P(t)=850\cdot1{,}04^t\). Bestäm startvärdet.</p>'),
+                      (r'<p>För \(P(t)=850\cdot1{,}04^t\): hur många procent ökar värdet per tidsenhet?</p>',
+                       r'<p>En mängd beskrivs av \(P(t)=850\cdot1{,}04^t\). Hur många procent ökar värdet per tidsenhet?</p>')]},
+    '2.557': {'ers': [(r'I en tabell ökar y-värdena så här: 6, 12, 24, 48 när x ökar med 1 varje gång.',
+                       r'I en tabell ökar \(y\)-värdena så här: 6, 12, 24, 48 när \(x\) ökar med 1 varje gång.')]},
+})
