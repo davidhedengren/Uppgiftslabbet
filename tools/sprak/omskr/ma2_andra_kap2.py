@@ -8,3 +8,26 @@ R.update({
               'kg': 'Svara exakt.'},
     '2.1015': {'ers': [(r'<p>Bestäm alla x som uppfyller', r'<p>Bestäm alla \(x\) som uppfyller')]},
 })
+R.update({
+    # andragradsfunktioner
+    '2.05': {'ers': [(r'<p>För \(g(x)=-x^2+8x-12\):</p>', r'<p>Funktionen \(g\) ges av \(g(x)=-x^2+8x-12\).</p>')]},
+    '2.48': {'ers': [(r'<p>För \(f(x)=-x^2+6x+7\):</p><p>a) bestäm \(f(0)\),<br>b) bestäm \(f(3)\),<br>c) avgör om punkten \((7,0)\) ligger på grafen.</p>',
+                      r'<p>Funktionen \(f\) ges av \(f(x)=-x^2+6x+7\).</p><p>a) Bestäm \(f(0)\).<br>b) Bestäm \(f(3)\).<br>c) Ligger punkten \((7,0)\) på grafen?</p>')]},
+    '2.148': {'ers': [(r'<p>För \(f(x)=-x^2+2x+8\):</p><p>a) bestäm \(f(0)\),<br>b) bestäm \(f(3)\),<br>c) avgör om punkten \((4,0)\) ligger på grafen.</p>',
+                       r'<p>Funktionen \(f\) ges av \(f(x)=-x^2+2x+8\).</p><p>a) Bestäm \(f(0)\).<br>b) Bestäm \(f(3)\).<br>c) Ligger punkten \((4,0)\) på grafen?</p>'),
+                      (r'<p>\(f(x)=-x^2+2x+8\).</p>', r'<p>Funktionen \(f\) ges av \(f(x)=-x^2+2x+8\).</p>')]},
+    '2.245': {'ers': [(r'<p>För \(f(x)=x^2-5x+6\):</p>', r'<p>Funktionen \(f\) ges av \(f(x)=x^2-5x+6\).</p>'),
+                      (r'<p>\(f(x)=x^2-5x+6\).</p>', r'<p>Funktionen \(f\) ges av \(f(x)=x^2-5x+6\).</p>')]},
+    '2.137': {'ers': [(r'<p>Funktionen har nollställena −4 och 3 och ledande koefficient 1.</p>',
+                       r'<p>En andragradsfunktion har nollställena −4 och 3, och koefficienten framför \(x^2\) är 1.</p>')]},
+    '2.295': {'ers': [(r'<p>För \(g(x)=-x^2+6x-5\), bestäm alla \(x\) där \(g(x)=3\).</p>',
+                       r'<p>Funktionen \(g\) ges av \(g(x)=-x^2+6x-5\). Bestäm alla \(x\) där \(g(x)=3\).</p>')]},
+    '2.302': {'ers': [(r'<p>För \(f(x)=x^2-6x+8\): bestäm nollställena, symmetrilinjen och det minsta värdet.</p><p>Ange nollställena i stigande ordning.</p>',
+                       r'<p>Funktionen \(f\) ges av \(f(x)=x^2-6x+8\). Bestäm nollställena, symmetrilinjen och det minsta värdet.</p>')],
+              'kg': 'Ange nollställena i stigande ordning.'},
+    '2.723': {'ers': [(r'Bestäm a.</p>', r'Bestäm \(a\).</p>')]},
+    '2.724': {'ers': [(r'<p>För vilka värden på c har', r'<p>För vilka värden på \(c\) har')]},
+    '2.1161': {'ers': [(r'y-axeln? Ange y-värdet.</p>', r'\(y\)-axeln? Ange \(y\)-värdet.</p>')]},
+    '2.1162': {'ers': [(r'x-axeln?</p>', r'\(x\)-axeln?</p>')]},
+    '2.1163': {'ers': [(r'på grafen till \(y=x^2-1\)?</p>', r'på grafen till \(y=x^2-1\)? Motivera ditt svar.</p>')]},
+})
