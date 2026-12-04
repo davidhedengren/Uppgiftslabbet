@@ -89,3 +89,11 @@ R.update({
     '2.1198': {'ers': [(r'skär y-axeln i 3.', r'skär \(y\)-axeln i 3.')]},
     '2.1223': {'ers': [(r'de markerade punkterna (0, 400) och (2, 289), där', r'de markerade punkterna \((0,\ 400)\) och \((2,\ 289)\), där')]},
 })
+R.update({
+    # logaritmbegreppet
+    '2.186': {'ers': [(r'<strong>Endast svar.</strong>', r'<strong>Endast svar krävs.</strong>')]},
+    '2.216': {'ers': [(r'<p>Bestäm \(\lg(0,001)\).</p><p><strong>Endast svar.</strong></p>', r'<p>Bestäm \(\lg 0{,}001\).</p><p><strong>Endast svar krävs.</strong></p>')]},
+    '2.739': {'ers': [(r'\]</p><p>Svara med lg.</p>', r'\]</p>')], 'kg': 'Skriv lösningarna med lg.'},
+    '2.1101': {'ers': [(r'utan miniräknare.', r'utan räknare.')]},
+    '2.1103': {'ers': [(r'utan miniräknare.', r'utan räknare.')]},
+})
