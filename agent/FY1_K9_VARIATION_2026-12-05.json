@@ -6,7 +6,7 @@
   "niva": "E",
   "typ": "trådlös dörrklocka",
   "poang": "(1/0/0)",
-  "t": "<p>En trådlös dörrklocka sänder radiovågor med frekvensen 433 MHz. Bestäm våglängden.</p>",
+  "t": "<p>En trådlös dörrklocka sänder radiovågor med frekvensen 433 MHz. Beräkna våglängden.</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vågekvationen: \\(c=f\\lambda\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{c}{f}=\\frac{3{,}00\\cdot10^{8}}{433\\cdot10^{6}}\\ \\mathrm m\\approx0{,}69\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,69 m.</p></div>",
   "familj": "Det elektromagnetiska spektrumet",
   "formaga": [
@@ -33,7 +33,7 @@
   "niva": "E",
   "typ": "fjärrkontrollens infraröda strålning",
   "poang": "(1/0/0)",
-  "t": "<p>En fjärrkontroll sänder infraröd strålning med våglängden 940 nm. Bestäm frekvensen.</p>",
+  "t": "<p>En fjärrkontroll sänder infraröd strålning med våglängden 940 nm. Vilken frekvens har strålningen?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vågekvationen: \\(c=f\\lambda\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{c}{\\lambda}=\\frac{3{,}00\\cdot10^{8}}{940\\cdot10^{-9}}\\ \\mathrm{Hz}\\approx3{,}2\\cdot10^{14}\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,2·10¹⁴ Hz.</p></div>",
   "familj": "Det elektromagnetiska spektrumet",
   "formaga": [
@@ -66,7 +66,7 @@
   "formaga": [
    "begrepp"
   ],
-  "ledtrad": "<p>Vilken strålning sänder föremål ut när de har ungefär rumstemperatur?</p>",
+  "ledtrad": "<p>Vilken strålning sänder föremål i rumstemperatur ut?</p>",
   "traningsniva": 1,
   "arbetsinsats": 1,
   "miniräknare": true,
@@ -134,7 +134,7 @@
   "niva": "E",
   "typ": "gatlampans gula ljus",
   "poang": "(1/0/0)",
-  "t": "<p>Gatlampor med natrium ger gult ljus med våglängden 589 nm. Bestäm energin hos en foton.</p>",
+  "t": "<p>Gatlampor med natrium ger gult ljus med våglängden 589 nm. Hur stor energi har en foton av det ljuset?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=hf=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{hc}{\\lambda}=\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^{8}}{589\\cdot10^{-9}}\\ \\mathrm J\\approx3{,}4\\cdot10^{-19}\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,4·10⁻¹⁹ J.</p></div>",
   "familj": "Fotonenergi",
   "formaga": [
@@ -258,7 +258,7 @@
   "typ": "antal fotoner i en joule",
   "poang": "(1/0/0)",
   "t": "<p>Hur många fotoner med våglängden 600 nm behövs för att de tillsammans ska ha energin 1,0 J?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=hf=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E_{\\text{foton}}=\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^{8}}{600\\cdot10^{-9}}\\ \\mathrm J\\approx3{,}315\\cdot10^{-19}\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Antal fotoner: \\(N=\\dfrac{E}{E_{\\text{foton}}}\\)</p><div class=\"facit-matte\">\\[N=\\frac{1{,}0}{3{,}315\\cdot10^{-19}}\\approx3{,}0\\cdot10^{18}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,0·10¹⁸ fotoner.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}\\lambda=600\\ \\mathrm{nm}=600\\cdot10^{-9}\\ \\mathrm m\\\\E=1{,}0\\ \\mathrm J\\\\\\text{Sökt: antalet fotoner }N\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=hf=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E_{\\text{foton}}=\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^{8}}{600\\cdot10^{-9}}\\ \\mathrm J\\approx3{,}315\\cdot10^{-19}\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Antal fotoner: \\(N=\\dfrac{E}{E_{\\text{foton}}}\\)</p><div class=\"facit-matte\">\\[N=\\frac{1{,}0}{3{,}315\\cdot10^{-19}}\\approx3{,}0\\cdot10^{18}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,0·10¹⁸ fotoner.</p></div>",
   "familj": "Fotonenergi",
   "formaga": [
    "procedur",
@@ -285,7 +285,7 @@
   "typ": "radar och flygplan",
   "poang": "(1/0/0)",
   "t": "<p>En radar sänder ut en kort puls av radiovågor. Pulsen reflekteras mot ett flygplan och kommer tillbaka till radarn efter 0,40 ms. Hur långt bort är flygplanet?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträcka vid konstant fart: \\(s=ct\\)</p><p>Pulsen går fram och tillbaka, alltså dubbla avståndet.</p><div class=\"facit-matte\">\\[2d=3{,}00\\cdot10^{8}\\cdot0{,}40\\cdot10^{-3}\\ \\mathrm m=1{,}2\\cdot10^{5}\\ \\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Avståndet är halva sträckan: \\(d=\\dfrac{s}{2}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1{,}2\\cdot10^{5}}{2}\\ \\mathrm m=6{,}0\\cdot10^{4}\\ \\mathrm m=60\\ \\mathrm{km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 km.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}t=0{,}40\\ \\mathrm{ms}=0{,}40\\cdot10^{-3}\\ \\mathrm s\\ \\text{(fram och tillbaka)}\\\\\\text{Sökt: avståndet }d\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Sträcka vid konstant fart: \\(s=ct\\)</p><p>Pulsen går fram och tillbaka, alltså dubbla avståndet.</p><div class=\"facit-matte\">\\[2d=3{,}00\\cdot10^{8}\\cdot0{,}40\\cdot10^{-3}\\ \\mathrm m=1{,}2\\cdot10^{5}\\ \\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Avståndet är halva sträckan: \\(d=\\dfrac{s}{2}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1{,}2\\cdot10^{5}}{2}\\ \\mathrm m=6{,}0\\cdot10^{4}\\ \\mathrm m=60\\ \\mathrm{km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 km.</p></div>",
   "familj": "Det elektromagnetiska spektrumet",
   "formaga": [
    "procedur",
@@ -313,7 +313,7 @@
   "typ": "solcell av kisel",
   "poang": "(1/0/0)",
   "t": "<p>En foton måste ha minst energin 1,1 eV för att en solcell av kisel ska ge ström. Vilken är den längsta våglängd ljuset kan ha för att solcellen ska fungera?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elektronvolt: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E=1{,}1\\cdot1{,}602\\cdot10^{-19}\\ \\mathrm J\\approx1{,}762\\cdot10^{-19}\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=hf=\\dfrac{hc}{\\lambda}\\), lös ut \\(\\lambda\\)</p><p>Längre våglängd ger mindre energi, så den längsta våglängden hör till den minsta energin.</p><div class=\"facit-matte\">\\[\\lambda=\\frac{hc}{E}=\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^{8}}{1{,}762\\cdot10^{-19}}\\ \\mathrm m\\approx1{,}1\\cdot10^{-6}\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,1·10⁻⁶ m, alltså ungefär 1100 nm (infraröd strålning).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}E_{\\min}=1{,}1\\ \\mathrm{eV}\\\\\\text{Sökt: längsta våglängden }\\lambda_{\\max}\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Elektronvolt: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E=1{,}1\\cdot1{,}602\\cdot10^{-19}\\ \\mathrm J\\approx1{,}762\\cdot10^{-19}\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=hf=\\dfrac{hc}{\\lambda}\\), lös ut \\(\\lambda\\)</p><p>Längre våglängd ger mindre energi, så den längsta våglängden hör till den minsta energin.</p><div class=\"facit-matte\">\\[\\lambda=\\frac{hc}{E}=\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^{8}}{1{,}762\\cdot10^{-19}}\\ \\mathrm m\\approx1{,}1\\cdot10^{-6}\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,1·10⁻⁶ m, alltså ungefär 1100 nm (infraröd strålning).</p></div>",
   "familj": "Fotonenergi",
   "formaga": [
    "procedur",
@@ -340,7 +340,7 @@
   "niva": "E",
   "typ": "radioteleskop och vätgas",
   "poang": "(1/0/0)",
-  "t": "<p>Ett radioteleskop tar emot strålning från vätgas i rymden. Strålningen har våglängden 21 cm. Bestäm frekvensen i MHz.</p>",
+  "t": "<p>Ett radioteleskop tar emot strålning från vätgas i rymden. Strålningen har våglängden 21 cm. Beräkna frekvensen i MHz.</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vågekvationen: \\(c=f\\lambda\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{c}{\\lambda}=\\frac{3{,}00\\cdot10^{8}}{0{,}21}\\ \\mathrm{Hz}\\approx1{,}4\\cdot10^{9}\\ \\mathrm{Hz}=1{,}4\\cdot10^{3}\\ \\mathrm{MHz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,4·10³ MHz.</p></div>",
   "familj": "Det elektromagnetiska spektrumet",
   "formaga": [
@@ -368,7 +368,7 @@
   "typ": "UV-lampans strålningseffekt",
   "poang": "(1/0/0)",
   "t": "<p>En UV-lampa sänder ut 3,0·10¹⁶ fotoner per sekund. Varje foton har energin 4,9 eV. Hur stor strålningseffekt sänder lampan ut?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elektronvolt: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E_{\\text{foton}}=4{,}9\\cdot1{,}602\\cdot10^{-19}\\ \\mathrm J\\approx7{,}85\\cdot10^{-19}\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Effekt: \\(P=\\dfrac{E}{t}\\), energin som sänds ut på en sekund</p><div class=\"facit-matte\">\\[P=3{,}0\\cdot10^{16}\\cdot7{,}85\\cdot10^{-19}\\ \\mathrm W\\approx0{,}024\\ \\mathrm W\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,024 W, alltså 24 mW.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}N=3{,}0\\cdot10^{16}\\ \\text{fotoner per sekund}\\\\E_{\\text{foton}}=4{,}9\\ \\mathrm{eV}\\\\\\text{Sökt: effekten }P\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Elektronvolt: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E_{\\text{foton}}=4{,}9\\cdot1{,}602\\cdot10^{-19}\\ \\mathrm J\\approx7{,}85\\cdot10^{-19}\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Effekt: \\(P=\\dfrac{E}{t}\\), energin som sänds ut på en sekund</p><div class=\"facit-matte\">\\[P=3{,}0\\cdot10^{16}\\cdot7{,}85\\cdot10^{-19}\\ \\mathrm W\\approx0{,}024\\ \\mathrm W\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,024 W, alltså 24 mW.</p></div>",
   "familj": "Fotonenergi",
   "formaga": [
    "procedur",
@@ -396,7 +396,7 @@
   "typ": "fotoner från en mobilmast",
   "poang": "(0/1/0)",
   "t": "<p>En mobilmast sänder ut radiovågor med effekten 20 W och frekvensen 900 MHz. Hur många fotoner sänder masten ut varje sekund?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=hf\\)</p><div class=\"facit-matte\">\\[E_{\\text{foton}}=6{,}63\\cdot10^{-34}\\cdot900\\cdot10^{6}\\ \\mathrm J\\approx5{,}97\\cdot10^{-25}\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Antal fotoner per sekund: \\(N=\\dfrac{P}{E_{\\text{foton}}}\\)</p><div class=\"facit-matte\">\\[N=\\frac{20}{5{,}97\\cdot10^{-25}}\\approx3{,}4\\cdot10^{25}\\]</div><p>Varje foton har mycket liten energi, så det krävs väldigt många.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,4·10²⁵ fotoner per sekund.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}P=20\\ \\mathrm W\\\\f=900\\ \\mathrm{MHz}=900\\cdot10^{6}\\ \\mathrm{Hz}\\\\\\text{Sökt: fotoner per sekund }N\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=hf\\)</p><div class=\"facit-matte\">\\[E_{\\text{foton}}=6{,}63\\cdot10^{-34}\\cdot900\\cdot10^{6}\\ \\mathrm J\\approx5{,}97\\cdot10^{-25}\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Antal fotoner per sekund: \\(N=\\dfrac{P}{E_{\\text{foton}}}\\)</p><div class=\"facit-matte\">\\[N=\\frac{20}{5{,}97\\cdot10^{-25}}\\approx3{,}4\\cdot10^{25}\\]</div><p>Varje foton har mycket liten energi, så det krävs väldigt många.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,4·10²⁵ fotoner per sekund.</p></div>",
   "familj": "Fotonenergi",
   "formaga": [
    "procedur",
@@ -422,8 +422,8 @@
   "niva": "C",
   "typ": "våglängd ur antalet fotoner",
   "poang": "(0/1/0)",
-  "t": "<p>En laser har effekten 1,0 mW och sänder ut 3,0·10¹⁵ fotoner per sekund. Bestäm ljusets våglängd.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi per foton: \\(E_{\\text{foton}}=\\dfrac{P}{N}\\)</p><div class=\"facit-matte\">\\[E_{\\text{foton}}=\\frac{1{,}0\\cdot10^{-3}}{3{,}0\\cdot10^{15}}\\ \\mathrm J\\approx3{,}33\\cdot10^{-19}\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=hf=\\dfrac{hc}{\\lambda}\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{hc}{E}=\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^{8}}{3{,}33\\cdot10^{-19}}\\ \\mathrm m\\approx6{,}0\\cdot10^{-7}\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,0·10⁻⁷ m, alltså 600 nm (orange ljus).</p></div>",
+  "t": "<p>En laser har effekten 1,0 mW och sänder ut 3,0·10¹⁵ fotoner per sekund. Vilken våglängd har ljuset?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}P=1{,}0\\ \\mathrm{mW}=1{,}0\\cdot10^{-3}\\ \\mathrm W\\\\N=3{,}0\\cdot10^{15}\\ \\text{fotoner per sekund}\\\\\\text{Sökt: våglängden }\\lambda\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Energi per foton: \\(E_{\\text{foton}}=\\dfrac{P}{N}\\)</p><div class=\"facit-matte\">\\[E_{\\text{foton}}=\\frac{1{,}0\\cdot10^{-3}}{3{,}0\\cdot10^{15}}\\ \\mathrm J\\approx3{,}33\\cdot10^{-19}\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=hf=\\dfrac{hc}{\\lambda}\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{hc}{E}=\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^{8}}{3{,}33\\cdot10^{-19}}\\ \\mathrm m\\approx6{,}0\\cdot10^{-7}\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,0·10⁻⁷ m, alltså 600 nm (orange ljus).</p></div>",
   "familj": "Fotonenergi",
   "formaga": [
    "procedur",
@@ -451,7 +451,7 @@
   "typ": "gammastrålning jämförd med synligt ljus",
   "poang": "(0/1/0)",
   "t": "<p>En gammafoton har energin 1,0 MeV. Synligt ljus har våglängden 500 nm. Hur många gånger högre frekvens har gammastrålningen än ljuset?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elektronvolt: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E=1{,}0\\cdot10^{6}\\cdot1{,}602\\cdot10^{-19}\\ \\mathrm J=1{,}602\\cdot10^{-13}\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=hf\\)</p><div class=\"facit-matte\">\\[f_\\gamma=\\frac{E}{h}=\\frac{1{,}602\\cdot10^{-13}}{6{,}63\\cdot10^{-34}}\\ \\mathrm{Hz}\\approx2{,}42\\cdot10^{20}\\ \\mathrm{Hz}\\]</div></li><li><p class=\"facit-rubrik\">Vågekvationen: \\(c=f\\lambda\\)</p><div class=\"facit-matte\">\\[f_{\\text{ljus}}=\\frac{c}{\\lambda}=\\frac{3{,}00\\cdot10^{8}}{500\\cdot10^{-9}}\\ \\mathrm{Hz}=6{,}0\\cdot10^{14}\\ \\mathrm{Hz}\\]</div></li><li><p class=\"facit-rubrik\">Jämför frekvenserna</p><div class=\"facit-matte\">\\[\\frac{2{,}42\\cdot10^{20}}{6{,}0\\cdot10^{14}}\\approx4{,}0\\cdot10^{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,0·10⁵ gånger.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}E_\\gamma=1{,}0\\ \\mathrm{MeV}\\\\\\lambda_{\\text{ljus}}=500\\ \\mathrm{nm}=500\\cdot10^{-9}\\ \\mathrm m\\\\\\text{Sökt: }\\dfrac{f_\\gamma}{f_{\\text{ljus}}}\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Elektronvolt: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E=1{,}0\\cdot10^{6}\\cdot1{,}602\\cdot10^{-19}\\ \\mathrm J=1{,}602\\cdot10^{-13}\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=hf\\)</p><div class=\"facit-matte\">\\[f_\\gamma=\\frac{E}{h}=\\frac{1{,}602\\cdot10^{-13}}{6{,}63\\cdot10^{-34}}\\ \\mathrm{Hz}\\approx2{,}42\\cdot10^{20}\\ \\mathrm{Hz}\\]</div></li><li><p class=\"facit-rubrik\">Vågekvationen: \\(c=f\\lambda\\)</p><div class=\"facit-matte\">\\[f_{\\text{ljus}}=\\frac{c}{\\lambda}=\\frac{3{,}00\\cdot10^{8}}{500\\cdot10^{-9}}\\ \\mathrm{Hz}=6{,}0\\cdot10^{14}\\ \\mathrm{Hz}\\]</div></li><li><p class=\"facit-rubrik\">Jämför frekvenserna</p><div class=\"facit-matte\">\\[\\frac{2{,}42\\cdot10^{20}}{6{,}0\\cdot10^{14}}\\approx4{,}0\\cdot10^{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,0·10⁵ gånger.</p></div>",
   "familj": "Det elektromagnetiska spektrumet",
   "formaga": [
    "procedur",
@@ -478,7 +478,7 @@
   "typ": "två lampor med samma effekt",
   "poang": "(0/1/0)",
   "t": "<p>Lampa A och lampa B sänder ut lika stor ljuseffekt. Ljuset från A har dubbelt så lång våglängd som ljuset från B. Hur många gånger fler fotoner per sekund sänder lampa A ut än lampa B?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=hf=\\dfrac{hc}{\\lambda}\\)</p><p>Dubbelt så lång våglängd ger hälften så stor energi per foton.</p></li><li><p class=\"facit-rubrik\">Antal fotoner per sekund: \\(N=\\dfrac{P}{E_{\\text{foton}}}\\)</p><p>Samma effekt och hälften så stor energi per foton betyder att lampa A sänder ut dubbelt så många fotoner varje sekund.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 gånger fler.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}P_A=P_B\\\\\\lambda_A=2\\lambda_B\\\\\\text{Sökt: }\\dfrac{N_A}{N_B}\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=hf=\\dfrac{hc}{\\lambda}\\)</p><p>Dubbelt så lång våglängd ger hälften så stor energi per foton.</p></li><li><p class=\"facit-rubrik\">Antal fotoner per sekund: \\(N=\\dfrac{P}{E_{\\text{foton}}}\\)</p><p>Samma effekt och hälften så stor energi per foton betyder att lampa A sänder ut dubbelt så många fotoner varje sekund.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 gånger fler.</p></div>",
   "familj": "Fotonenergi",
   "formaga": [
    "begrepp",
@@ -732,7 +732,7 @@
   "typ": "neutroner efter beta-plus",
   "poang": "(1/0/0)",
   "t": "<p>Fluor-18 har atomnumret 9 och beta-plus-sönderfaller. Hur många neutroner har dotterkärnan?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beta-plus-sönderfall: \\(\\mathrm p\\to\\mathrm n+\\mathrm e^++\\nu\\)</p><p>Masstalet är kvar 18 och atomnumret minskar till 8 (syre-18).</p></li><li><p class=\"facit-rubrik\">Antal neutroner: \\(N=A-Z\\)</p><div class=\"facit-matte\">\\[N=18-8=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 neutroner.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}\\text{Fluor-18: }A=18,\\quad Z=9\\\\\\text{Sökt: antalet neutroner i dotterkärnan}\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Beta-plus-sönderfall: \\(\\mathrm p\\to\\mathrm n+\\mathrm e^++\\nu\\)</p><p>Masstalet är kvar 18 och atomnumret minskar till 8 (syre-18).</p></li><li><p class=\"facit-rubrik\">Antal neutroner: \\(N=A-Z\\)</p><div class=\"facit-matte\">\\[N=18-8=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 neutroner.</p></div>",
   "familj": "Beta-plus-sönderfall, elektroninfångning och gamma",
   "familjNyckel": "karnreaktioner__beta_plus_sonderfall",
   "formaga": [
@@ -758,7 +758,7 @@
   "typ": "protoner och neutroner efter beta-minus",
   "poang": "(1/0/0)",
   "t": "<p>Magnesium-27 har atomnumret 12 och beta-minus-sönderfaller. Hur många protoner och hur många neutroner har dotterkärnan?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beta-minus-sönderfall: \\(\\mathrm n\\to\\mathrm p+\\mathrm e^-+\\bar\\nu\\)</p><p>En neutron blir en proton. Masstalet är kvar 27 och atomnumret blir 13 (aluminium-27).</p></li><li><p class=\"facit-rubrik\">Antal neutroner: \\(N=A-Z\\)</p><div class=\"facit-matte\">\\[N=27-13=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13 protoner och 14 neutroner.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}\\text{Magnesium-27: }A=27,\\quad Z=12\\\\\\text{Sökt: antalet protoner och neutroner i dotterkärnan}\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Beta-minus-sönderfall: \\(\\mathrm n\\to\\mathrm p+\\mathrm e^-+\\bar\\nu\\)</p><p>En neutron blir en proton. Masstalet är kvar 27 och atomnumret blir 13 (aluminium-27).</p></li><li><p class=\"facit-rubrik\">Antal neutroner: \\(N=A-Z\\)</p><div class=\"facit-matte\">\\[N=27-13=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13 protoner och 14 neutroner.</p></div>",
   "familj": "Beta-minus-sönderfall",
   "familjNyckel": "karnreaktioner__beta_minus_sonderfall",
   "formaga": [
@@ -804,8 +804,8 @@
   "niva": "E",
   "typ": "elektronens energi vid kol-14-sönderfall",
   "poang": "(1/0/0)",
-  "t": "<p>Vid ett beta-minus-sönderfall av kol-14 frigörs 0,156 MeV. Energin delas mellan elektronen och antineutrinon. I ett visst sönderfall får antineutrinon 0,100 MeV. Hur mycket rörelseenergi får elektronen? Bortse från dotterkärnans rörelseenergi.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energins bevarande: \\(E=E_{\\mathrm e}+E_{\\bar\\nu}\\)</p><div class=\"facit-matte\">\\[E_{\\mathrm e}=0{,}156-0{,}100=0{,}056\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,056 MeV.</p></div>",
+  "t": "<p>När kol-14 beta-minus-sönderfaller frigörs 0,156 MeV, som delas mellan elektronen och antineutrinon. I ett visst sönderfall får antineutrinon 0,100 MeV. Hur stor rörelseenergi får elektronen? Bortse från dotterkärnans rörelseenergi.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}E=0{,}156\\ \\mathrm{MeV}\\\\E_{\\bar\\nu}=0{,}100\\ \\mathrm{MeV}\\\\\\text{Sökt: elektronens energi }E_{\\mathrm e}\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Energins bevarande: \\(E=E_{\\mathrm e}+E_{\\bar\\nu}\\)</p><div class=\"facit-matte\">\\[E_{\\mathrm e}=0{,}156-0{,}100=0{,}056\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,056 MeV.</p></div>",
   "familj": "Beta-minus-sönderfall",
   "familjNyckel": "karnreaktioner__beta_minus_sonderfall",
   "formaga": [
@@ -833,7 +833,7 @@
   "typ": "energi vid kobolt-60-sönderfall",
   "poang": "(1/0/0)",
   "t": "<p>Kobolt-60 beta-minus-sönderfaller till nickel-60. De neutrala atommassorna är 59,933822 u och 59,930786 u. Hur mycket energi frigörs?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><p>Vid beta-minus tar elektronmassorna ut varandra när man räknar med neutrala atommassor.</p><div class=\"facit-matte\">\\[\\Delta m=59{,}933822-59{,}930786=0{,}003036\\ \\mathrm u\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}003036\\cdot931{,}5\\ \\mathrm{MeV}\\approx2{,}83\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,83 MeV.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}m_{\\text{före}}=59{,}933822\\ \\mathrm u\\ \\text{(kobolt-60)}\\\\m_{\\text{efter}}=59{,}930786\\ \\mathrm u\\ \\text{(nickel-60)}\\\\\\text{Sökt: frigjord energi }E\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><p>Vid beta-minus tar elektronmassorna ut varandra när man räknar med neutrala atommassor.</p><div class=\"facit-matte\">\\[\\Delta m=59{,}933822-59{,}930786=0{,}003036\\ \\mathrm u\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}003036\\cdot931{,}5\\ \\mathrm{MeV}\\approx2{,}83\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,83 MeV.</p></div>",
   "familj": "Beta-minus-sönderfall",
   "familjNyckel": "karnreaktioner__beta_minus_sonderfall",
   "formaga": [
@@ -887,7 +887,7 @@
   "typ": "elektroninfångning i kalcium-41",
   "poang": "(1/0/0)",
   "t": "<p>Kalcium-41 sönderfaller genom elektroninfångning till kalium-41. De neutrala atommassorna är 40,962278 u och 40,961826 u. Hur mycket energi frigörs?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elektroninfångning: \\(\\mathrm p+\\mathrm e^-\\to\\mathrm n+\\nu\\)</p><p>Elektronen som fångas in kommer från atomens eget elektronskal. Med neutrala atommassor tar elektronmassorna därför ut varandra.</p><div class=\"facit-matte\">\\[\\Delta m=40{,}962278-40{,}961826=0{,}000452\\ \\mathrm u\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}000452\\cdot931{,}5\\ \\mathrm{MeV}\\approx0{,}421\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,421 MeV.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}m_{\\text{före}}=40{,}962278\\ \\mathrm u\\ \\text{(kalcium-41)}\\\\m_{\\text{efter}}=40{,}961826\\ \\mathrm u\\ \\text{(kalium-41)}\\\\\\text{Sökt: frigjord energi }E\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Elektroninfångning: \\(\\mathrm p+\\mathrm e^-\\to\\mathrm n+\\nu\\)</p><p>Elektronen som fångas in kommer från atomens eget elektronskal. Med neutrala atommassor tar elektronmassorna därför ut varandra.</p><div class=\"facit-matte\">\\[\\Delta m=40{,}962278-40{,}961826=0{,}000452\\ \\mathrm u\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}000452\\cdot931{,}5\\ \\mathrm{MeV}\\approx0{,}421\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,421 MeV.</p></div>",
   "familj": "Beta-plus-sönderfall, elektroninfångning och gamma",
   "familjNyckel": "karnreaktioner__beta_plus_sonderfall",
   "formaga": [
@@ -915,7 +915,7 @@
   "typ": "energi vid beta-plus i kol-11",
   "poang": "(0/1/0)",
   "t": "<p>Kol-11 beta-plus-sönderfaller till bor-11. De neutrala atommassorna är 11,011434 u och 11,009305 u. Hur mycket energi frigörs?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beta-plus-sönderfall: \\(\\mathrm p\\to\\mathrm n+\\mathrm e^++\\nu\\)</p><p>Med neutrala atommassor ska två elektronmassor dras bort: dotteratomen har en elektron för mycket, och dessutom bildas en positron.</p></li><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}-2m_{\\mathrm e}\\)</p><div class=\"facit-matte\">\\[\\begin{gathered}\\Delta m=11{,}011434-11{,}009305\\\\-2\\cdot0{,}000549=0{,}001031\\ \\mathrm u\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}001031\\cdot931{,}5\\ \\mathrm{MeV}\\approx0{,}96\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,96 MeV.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}m_{\\text{före}}=11{,}011434\\ \\mathrm u\\ \\text{(kol-11)}\\\\m_{\\text{efter}}=11{,}009305\\ \\mathrm u\\ \\text{(bor-11)}\\\\\\text{Sökt: frigjord energi }E\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Beta-plus-sönderfall: \\(\\mathrm p\\to\\mathrm n+\\mathrm e^++\\nu\\)</p><p>Med neutrala atommassor ska två elektronmassor dras bort: dotteratomen har en elektron för mycket, och dessutom bildas en positron.</p></li><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}-2m_{\\mathrm e}\\)</p><div class=\"facit-matte\">\\[\\begin{gathered}\\Delta m=11{,}011434-11{,}009305\\\\-2\\cdot0{,}000549=0{,}001031\\ \\mathrm u\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}001031\\cdot931{,}5\\ \\mathrm{MeV}\\approx0{,}96\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,96 MeV.</p></div>",
   "familj": "Beta-plus-sönderfall, elektroninfångning och gamma",
   "familjNyckel": "karnreaktioner__beta_plus_sonderfall",
   "formaga": [
@@ -943,8 +943,8 @@
   "niva": "C",
   "typ": "radon-222 i flera steg",
   "poang": "(0/1/0)",
-  "t": "<p>Radon-222 (atomnummer 86) sönderfaller genom tre alfasönderfall och två beta-minus-sönderfall. Bestäm masstal och atomnummer för slutkärnan.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) minskar med 2</p><div class=\"facit-matte\">\\[A=222-3\\cdot4=210\\]</div></li><li><p class=\"facit-rubrik\">Beta-minus-sönderfall: \\(A\\) är oförändrat och \\(Z\\) ökar med 1</p><div class=\"facit-matte\">\\[Z=86-3\\cdot2+2\\cdot1=82\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bly-210: masstal 210 och atomnummer 82.</p></div>",
+  "t": "<p>Radon-222 (atomnummer 86) sönderfaller genom tre alfasönderfall och två beta-minus-sönderfall. Vilket masstal och vilket atomnummer får slutkärnan?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}\\text{Radon-222: }A=222,\\quad Z=86\\\\\\text{tre alfasönderfall och två beta-minus-sönderfall}\\\\\\text{Sökt: }A\\text{ och }Z\\text{ för slutkärnan}\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) minskar med 2</p><div class=\"facit-matte\">\\[A=222-3\\cdot4=210\\]</div></li><li><p class=\"facit-rubrik\">Beta-minus-sönderfall: \\(A\\) är oförändrat och \\(Z\\) ökar med 1</p><div class=\"facit-matte\">\\[Z=86-3\\cdot2+2\\cdot1=82\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bly-210: masstal 210 och atomnummer 82.</p></div>",
   "familj": "Beta-minus-sönderfall",
   "familjNyckel": "karnreaktioner__beta_minus_sonderfall",
   "formaga": [
@@ -992,7 +992,7 @@
   "typ": "antineutrinons energi vid fosfor-32",
   "poang": "(0/1/0)",
   "t": "<p>Fosfor-32 beta-minus-sönderfaller till svavel-32. De neutrala atommassorna är 31,973907 u och 31,972071 u. I ett visst sönderfall får elektronen rörelseenergin 0,85 MeV. Hur mycket energi får antineutrinon? Bortse från dotterkärnans rörelseenergi.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[\\Delta m=31{,}973907-31{,}972071=0{,}001836\\ \\mathrm u\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}001836\\cdot931{,}5\\ \\mathrm{MeV}\\approx1{,}710\\ \\mathrm{MeV}\\]</div></li><li><p class=\"facit-rubrik\">Energins bevarande: \\(E=E_{\\mathrm e}+E_{\\bar\\nu}\\)</p><div class=\"facit-matte\">\\[E_{\\bar\\nu}=1{,}710-0{,}85\\approx0{,}86\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,86 MeV.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}m_{\\text{före}}=31{,}973907\\ \\mathrm u,\\quad m_{\\text{efter}}=31{,}972071\\ \\mathrm u\\\\E_{\\mathrm e}=0{,}85\\ \\mathrm{MeV}\\\\\\text{Sökt: antineutrinons energi }E_{\\bar\\nu}\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[\\Delta m=31{,}973907-31{,}972071=0{,}001836\\ \\mathrm u\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}001836\\cdot931{,}5\\ \\mathrm{MeV}\\approx1{,}710\\ \\mathrm{MeV}\\]</div></li><li><p class=\"facit-rubrik\">Energins bevarande: \\(E=E_{\\mathrm e}+E_{\\bar\\nu}\\)</p><div class=\"facit-matte\">\\[E_{\\bar\\nu}=1{,}710-0{,}85\\approx0{,}86\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,86 MeV.</p></div>",
   "familj": "Beta-minus-sönderfall",
   "familjNyckel": "karnreaktioner__beta_minus_sonderfall",
   "formaga": [
@@ -1020,7 +1020,7 @@
   "niva": "E",
   "typ": "okänd partikel vid deuteriumfusion",
   "poang": "(1/0/0)",
-  "t": "<p>Två deuteriumkärnor kan också reagera så här: \\[{}^{2}_{1}\\mathrm H+{}^{2}_{1}\\mathrm H\\rightarrow{}^{3}_{1}\\mathrm H+X.\\] Vilken partikel är \\(X\\)?</p>",
+  "t": "<p>Två deuteriumkärnor kan reagera på flera sätt. Ett av dem är \\[{}^{2}_{1}\\mathrm H+{}^{2}_{1}\\mathrm H\\rightarrow{}^{3}_{1}\\mathrm H+X.\\] Vilken partikel är \\(X\\)?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bevarade tal: summan av \\(A\\) och summan av \\(Z\\) är lika före och efter</p><div class=\"facit-matte\">\\[A_X=2+2-3=1,\\qquad Z_X=1+1-1=1\\]</div><p>Masstalet 1 och laddningen 1 ger en proton.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En proton.</p></div>",
   "familj": "Fusion och energi",
   "familjNyckel": "fusion__fusion_och_energi",
@@ -1144,7 +1144,7 @@
   "niva": "E",
   "typ": "heliumkärnans energi vid D–T-fusion",
   "poang": "(1/0/0)",
-  "t": "<p>Vid en D–T-fusion frigörs 17,6 MeV. Energin blir rörelseenergi hos heliumkärnan och neutronen som bildas. Neutronen får 14,1 MeV. Hur mycket rörelseenergi får heliumkärnan?</p>",
+  "t": "<p>Vid en D–T-fusion frigörs 17,6 MeV, som blir rörelseenergi hos heliumkärnan och neutronen som bildas. Neutronen får 14,1 MeV. Hur stor rörelseenergi får heliumkärnan?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energins bevarande: \\(E=E_{\\mathrm{He}}+E_{\\mathrm n}\\)</p><div class=\"facit-matte\">\\[E_{\\mathrm{He}}=17{,}6-14{,}1=3{,}5\\ \\mathrm{MeV}\\]</div></li><li><p class=\"facit-rubrik\">Den lätta neutronen får mest</p><p>Neutronen har ungefär en fjärdedel av heliumkärnans massa och får ungefär fyra femtedelar av energin.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,5 MeV.</p></div>",
   "familj": "Fusion och energi",
   "familjNyckel": "fusion__fusion_och_energi",
@@ -1173,7 +1173,7 @@
   "typ": "solens effekt ur massförlusten",
   "poang": "(1/0/0)",
   "t": "<p>Solen omvandlar 4,3·10⁹ kg massa till energi varje sekund. Hur stor effekt strålar solen ut?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massa och energi: \\(E=mc^2\\)</p><div class=\"facit-matte\">\\[E=4{,}3\\cdot10^{9}\\cdot(3{,}00\\cdot10^{8})^2\\ \\mathrm J\\approx3{,}9\\cdot10^{26}\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Effekt: \\(P=\\dfrac{E}{t}\\)</p><div class=\"facit-matte\">\\[P=\\frac{3{,}9\\cdot10^{26}\\ \\mathrm J}{1\\ \\mathrm s}=3{,}9\\cdot10^{26}\\ \\mathrm W\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,9·10²⁶ W.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}\\Delta m=4{,}3\\cdot10^{9}\\ \\mathrm{kg}\\ \\text{varje sekund}\\\\\\text{Sökt: effekten }P\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=mc^2\\)</p><div class=\"facit-matte\">\\[E=4{,}3\\cdot10^{9}\\cdot(3{,}00\\cdot10^{8})^2\\ \\mathrm J\\approx3{,}9\\cdot10^{26}\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Effekt: \\(P=\\dfrac{E}{t}\\)</p><div class=\"facit-matte\">\\[P=\\frac{3{,}9\\cdot10^{26}\\ \\mathrm J}{1\\ \\mathrm s}=3{,}9\\cdot10^{26}\\ \\mathrm W\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,9·10²⁶ W.</p></div>",
   "familj": "Fusion och energi",
   "familjNyckel": "fusion__fusion_och_energi",
   "formaga": [
@@ -1202,7 +1202,7 @@
   "poang": "(1/0/0)",
   "t": "<p>En D–T-reaktion frigör 17,6 MeV. Hur många reaktioner behövs för att värma 1,0 kg vatten så att temperaturen ökar 1,0 °C?</p>",
   "kgInstruktion": "Vattnets specifika värmekapacitet är 4180 J/(kg·K).",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E=4180\\cdot1{,}0\\cdot1{,}0\\ \\mathrm J=4180\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Elektronvolt: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E_{\\text{reaktion}}=17{,}6\\cdot10^{6}\\cdot1{,}602\\cdot10^{-19}\\ \\mathrm J\\approx2{,}82\\cdot10^{-12}\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Antal reaktioner: \\(N=\\dfrac{E}{E_{\\text{reaktion}}}\\)</p><div class=\"facit-matte\">\\[N=\\frac{4180}{2{,}82\\cdot10^{-12}}\\approx1{,}5\\cdot10^{15}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,5·10¹⁵ reaktioner.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}E_{\\text{reaktion}}=17{,}6\\ \\mathrm{MeV}\\\\m=1{,}0\\ \\mathrm{kg},\\quad\\Delta T=1{,}0\\ \\mathrm K\\\\\\text{Sökt: antalet reaktioner }N\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E=4180\\cdot1{,}0\\cdot1{,}0\\ \\mathrm J=4180\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Elektronvolt: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E_{\\text{reaktion}}=17{,}6\\cdot10^{6}\\cdot1{,}602\\cdot10^{-19}\\ \\mathrm J\\approx2{,}82\\cdot10^{-12}\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Antal reaktioner: \\(N=\\dfrac{E}{E_{\\text{reaktion}}}\\)</p><div class=\"facit-matte\">\\[N=\\frac{4180}{2{,}82\\cdot10^{-12}}\\approx1{,}5\\cdot10^{15}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,5·10¹⁵ reaktioner.</p></div>",
   "familj": "Fusion och energi",
   "familjNyckel": "fusion__fusion_och_energi",
   "formaga": [
@@ -1230,7 +1230,7 @@
   "typ": "tritium tillverkas ur litium",
   "poang": "(1/0/0)",
   "t": "<p>I en fusionsreaktor kan tritium tillverkas när neutroner träffar litium: \\[{}^{6}\\mathrm{Li}+\\mathrm n\\rightarrow{}^{4}\\mathrm{He}+{}^{3}\\mathrm H.\\] Atommassorna är 6,015123 u för litium-6, 1,008665 u för neutronen, 4,002603 u för helium-4 och 3,016049 u för tritium. Hur mycket energi frigörs?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[\\begin{gathered}\\Delta m=(6{,}015123+1{,}008665)\\\\-(4{,}002603+3{,}016049)\\ \\mathrm u\\\\=0{,}005136\\ \\mathrm u\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}005136\\cdot931{,}5\\ \\mathrm{MeV}\\approx4{,}78\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,78 MeV.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}m_{\\text{före}}:\\ 6{,}015123\\ \\mathrm u\\ \\text{och}\\ 1{,}008665\\ \\mathrm u\\\\m_{\\text{efter}}:\\ 4{,}002603\\ \\mathrm u\\ \\text{och}\\ 3{,}016049\\ \\mathrm u\\\\\\text{Sökt: frigjord energi }E\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[\\begin{gathered}\\Delta m=(6{,}015123+1{,}008665)\\\\-(4{,}002603+3{,}016049)\\ \\mathrm u\\\\=0{,}005136\\ \\mathrm u\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}005136\\cdot931{,}5\\ \\mathrm{MeV}\\approx4{,}78\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,78 MeV.</p></div>",
   "familj": "Fusion och energi",
   "familjNyckel": "fusion__fusion_och_energi",
   "formaga": [
@@ -1258,7 +1258,7 @@
   "typ": "energi ur ett kilogram väte",
   "poang": "(1/0/0)",
   "t": "<p>När väte fusionerar till helium i solen omvandlas 0,7 % av vätets massa till energi. Hur mycket energi frigörs när 1,0 kg väte fusionerar?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan som omvandlas till energi</p><div class=\"facit-matte\">\\[\\Delta m=0{,}007\\cdot1{,}0\\ \\mathrm{kg}=0{,}007\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=mc^2\\)</p><div class=\"facit-matte\">\\[E=0{,}007\\cdot(3{,}00\\cdot10^{8})^2\\ \\mathrm J\\approx6{,}3\\cdot10^{14}\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,3·10¹⁴ J.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}m=1{,}0\\ \\mathrm{kg}\\\\0{,}7\\,\\%\\ \\text{av massan blir energi}\\\\\\text{Sökt: energin }E\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Massan som omvandlas till energi</p><div class=\"facit-matte\">\\[\\Delta m=0{,}007\\cdot1{,}0\\ \\mathrm{kg}=0{,}007\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=mc^2\\)</p><div class=\"facit-matte\">\\[E=0{,}007\\cdot(3{,}00\\cdot10^{8})^2\\ \\mathrm J\\approx6{,}3\\cdot10^{14}\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,3·10¹⁴ J.</p></div>",
   "familj": "Fusion och energi",
   "familjNyckel": "fusion__fusion_och_energi",
   "formaga": [
@@ -1286,7 +1286,7 @@
   "typ": "beryllium-7 bildas i solen",
   "poang": "(1/0/0)",
   "t": "<p>I solen kan helium-3 och helium-4 slås ihop: \\[{}^{3}\\mathrm{He}+{}^{4}\\mathrm{He}\\rightarrow{}^{7}\\mathrm{Be}+\\gamma.\\] Atommassorna är 3,016029 u för helium-3, 4,002603 u för helium-4 och 7,016929 u för beryllium-7. Hur mycket energi frigörs?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[\\Delta m=3{,}016029+4{,}002603-7{,}016929=0{,}001703\\ \\mathrm u\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}001703\\cdot931{,}5\\ \\mathrm{MeV}\\approx1{,}59\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,59 MeV.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}m_{\\text{före}}:\\ 3{,}016029\\ \\mathrm u\\ \\text{och}\\ 4{,}002603\\ \\mathrm u\\\\m_{\\text{efter}}=7{,}016929\\ \\mathrm u\\\\\\text{Sökt: frigjord energi }E\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[\\Delta m=3{,}016029+4{,}002603-7{,}016929=0{,}001703\\ \\mathrm u\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}001703\\cdot931{,}5\\ \\mathrm{MeV}\\approx1{,}59\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,59 MeV.</p></div>",
   "familj": "Fusion och energi",
   "familjNyckel": "fusion__fusion_och_energi",
   "formaga": [
@@ -1313,8 +1313,8 @@
   "niva": "E",
   "typ": "kol och väte i stora stjärnor",
   "poang": "(1/0/0)",
-  "t": "<p>I stora stjärnor sker bland annat reaktionen \\[{}^{12}\\mathrm C+{}^{1}\\mathrm H\\rightarrow{}^{13}\\mathrm N+\\gamma.\\] Kol-12 har atommassan 12,000000 u, väte 1,007825 u och kväve-13 13,005739 u. Bestäm den frigjorda energin.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[\\Delta m=12{,}000000+1{,}007825-13{,}005739=0{,}002086\\ \\mathrm u\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}002086\\cdot931{,}5\\ \\mathrm{MeV}\\approx1{,}94\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,94 MeV.</p></div>",
+  "t": "<p>I stora stjärnor sker bland annat reaktionen \\[{}^{12}\\mathrm C+{}^{1}\\mathrm H\\rightarrow{}^{13}\\mathrm N+\\gamma.\\] Kol-12 har atommassan 12,000000 u, väte 1,007825 u och kväve-13 13,005739 u. Beräkna den energi som frigörs.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}m_{\\text{före}}:\\ 12{,}000000\\ \\mathrm u\\ \\text{och}\\ 1{,}007825\\ \\mathrm u\\\\m_{\\text{efter}}=13{,}005739\\ \\mathrm u\\\\\\text{Sökt: frigjord energi }E\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[\\Delta m=12{,}000000+1{,}007825-13{,}005739=0{,}002086\\ \\mathrm u\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}002086\\cdot931{,}5\\ \\mathrm{MeV}\\approx1{,}94\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,94 MeV.</p></div>",
   "familj": "Fusion och energi",
   "familjNyckel": "fusion__fusion_och_energi",
   "formaga": [
@@ -1342,7 +1342,7 @@
   "typ": "fusionsreaktorns massminskning per dygn",
   "poang": "(1/0/0)",
   "t": "<p>En fusionsreaktor ger värmeeffekten 2,0 GW under ett dygn. Hur mycket minskar bränslets massa under dygnet?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi: \\(E=Pt\\)</p><div class=\"facit-matte\">\\[E=2{,}0\\cdot10^{9}\\cdot24\\cdot3600\\ \\mathrm J\\approx1{,}73\\cdot10^{14}\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=mc^2\\), lös ut \\(m\\)</p><div class=\"facit-matte\">\\[m=\\frac{E}{c^2}=\\frac{1{,}73\\cdot10^{14}}{(3{,}00\\cdot10^{8})^2}\\ \\mathrm{kg}\\approx1{,}9\\cdot10^{-3}\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,9·10⁻³ kg, alltså ungefär 2 gram.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}P=2{,}0\\ \\mathrm{GW}=2{,}0\\cdot10^{9}\\ \\mathrm W\\\\t=24\\ \\mathrm h=24\\cdot3600\\ \\mathrm s\\\\\\text{Sökt: massminskningen }m\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Energi: \\(E=Pt\\)</p><div class=\"facit-matte\">\\[E=2{,}0\\cdot10^{9}\\cdot24\\cdot3600\\ \\mathrm J\\approx1{,}73\\cdot10^{14}\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=mc^2\\), lös ut \\(m\\)</p><div class=\"facit-matte\">\\[m=\\frac{E}{c^2}=\\frac{1{,}73\\cdot10^{14}}{(3{,}00\\cdot10^{8})^2}\\ \\mathrm{kg}\\approx1{,}9\\cdot10^{-3}\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,9·10⁻³ kg, alltså ungefär 2 gram.</p></div>",
   "familj": "Fusion och energi",
   "familjNyckel": "fusion__fusion_och_energi",
   "formaga": [
@@ -1371,7 +1371,7 @@
   "typ": "tritium som går åt i ett kraftverk",
   "poang": "(0/1/0)",
   "t": "<p>Ett fusionskraftverk ska ge värmeeffekten 500 MW med D–T-reaktioner. Varje reaktion frigör 17,6 MeV och förbrukar en tritiumkärna med massan 3,016049 u. Hur stor massa tritium går åt under ett dygn?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elektronvolt: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E_{\\text{reaktion}}=17{,}6\\cdot10^{6}\\cdot1{,}602\\cdot10^{-19}\\ \\mathrm J\\approx2{,}82\\cdot10^{-12}\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Antal reaktioner på ett dygn: \\(N=\\dfrac{Pt}{E_{\\text{reaktion}}}\\)</p><div class=\"facit-matte\">\\[N=\\frac{500\\cdot10^{6}\\cdot24\\cdot3600}{2{,}82\\cdot10^{-12}}\\approx1{,}53\\cdot10^{25}\\]</div></li><li><p class=\"facit-rubrik\">Massa: \\(m=N\\cdot m_{\\text{tritium}}\\)</p><div class=\"facit-matte\">\\[\\begin{gathered}m=1{,}53\\cdot10^{25}\\cdot3{,}016049\\cdot1{,}6605\\cdot10^{-27}\\ \\mathrm{kg}\\\\\\approx0{,}077\\ \\mathrm{kg}\\end{gathered}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,077 kg, alltså ungefär 77 g.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}P=500\\ \\mathrm{MW}=500\\cdot10^{6}\\ \\mathrm W,\\quad t=24\\cdot3600\\ \\mathrm s\\\\E_{\\text{reaktion}}=17{,}6\\ \\mathrm{MeV},\\quad m_{\\text{tritium}}=3{,}016049\\ \\mathrm u\\\\\\text{Sökt: massan tritium }m\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Elektronvolt: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E_{\\text{reaktion}}=17{,}6\\cdot10^{6}\\cdot1{,}602\\cdot10^{-19}\\ \\mathrm J\\approx2{,}82\\cdot10^{-12}\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Antal reaktioner på ett dygn: \\(N=\\dfrac{Pt}{E_{\\text{reaktion}}}\\)</p><div class=\"facit-matte\">\\[N=\\frac{500\\cdot10^{6}\\cdot24\\cdot3600}{2{,}82\\cdot10^{-12}}\\approx1{,}53\\cdot10^{25}\\]</div></li><li><p class=\"facit-rubrik\">Massa: \\(m=N\\cdot m_{\\text{tritium}}\\)</p><div class=\"facit-matte\">\\[\\begin{gathered}m=1{,}53\\cdot10^{25}\\cdot3{,}016049\\cdot1{,}6605\\cdot10^{-27}\\ \\mathrm{kg}\\\\\\approx0{,}077\\ \\mathrm{kg}\\end{gathered}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,077 kg, alltså ungefär 77 g.</p></div>",
   "familj": "Fusion och energi",
   "familjNyckel": "fusion__fusion_och_energi",
   "formaga": [
@@ -1400,7 +1400,7 @@
   "typ": "solens väteförbrukning",
   "poang": "(0/1/0)",
   "t": "<p>I solen omvandlas fyra väteatomer till en heliumatom. Atommassan är 1,007825 u för väte och 4,002603 u för helium-4. Solen strålar ut effekten 3,85·10²⁶ W. Hur mycket väte förbrukar solen varje sekund?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=4m_{\\mathrm H}-m_{\\mathrm{He}}\\)</p><div class=\"facit-matte\">\\[\\Delta m=4\\cdot1{,}007825-4{,}002603=0{,}028697\\ \\mathrm u\\]</div></li><li><p class=\"facit-rubrik\">Andel av vätets massa som blir energi</p><div class=\"facit-matte\">\\[\\frac{0{,}028697}{4\\cdot1{,}007825}\\approx0{,}00712\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=mc^2\\), massan som blir energi varje sekund</p><div class=\"facit-matte\">\\[\\Delta m=\\frac{P\\cdot1\\ \\mathrm s}{c^2}=\\frac{3{,}85\\cdot10^{26}}{(3{,}00\\cdot10^{8})^2}\\ \\mathrm{kg}\\approx4{,}28\\cdot10^{9}\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Väte som förbrukas varje sekund</p><div class=\"facit-matte\">\\[m_{\\mathrm H}=\\frac{4{,}28\\cdot10^{9}}{0{,}00712}\\ \\mathrm{kg}\\approx6{,}0\\cdot10^{11}\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,0·10¹¹ kg per sekund.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}P=3{,}85\\cdot10^{26}\\ \\mathrm W\\\\m_{\\mathrm H}=1{,}007825\\ \\mathrm u,\\quad m_{\\mathrm{He}}=4{,}002603\\ \\mathrm u\\\\\\text{Sökt: väte som förbrukas varje sekund}\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=4m_{\\mathrm H}-m_{\\mathrm{He}}\\)</p><div class=\"facit-matte\">\\[\\Delta m=4\\cdot1{,}007825-4{,}002603=0{,}028697\\ \\mathrm u\\]</div></li><li><p class=\"facit-rubrik\">Andel av vätets massa som blir energi</p><div class=\"facit-matte\">\\[\\frac{0{,}028697}{4\\cdot1{,}007825}\\approx0{,}00712\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=mc^2\\), massan som blir energi varje sekund</p><div class=\"facit-matte\">\\[\\Delta m=\\frac{P\\cdot1\\ \\mathrm s}{c^2}=\\frac{3{,}85\\cdot10^{26}}{(3{,}00\\cdot10^{8})^2}\\ \\mathrm{kg}\\approx4{,}28\\cdot10^{9}\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Väte som förbrukas varje sekund</p><div class=\"facit-matte\">\\[m_{\\mathrm H}=\\frac{4{,}28\\cdot10^{9}}{0{,}00712}\\ \\mathrm{kg}\\approx6{,}0\\cdot10^{11}\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,0·10¹¹ kg per sekund.</p></div>",
   "familj": "Fusion och energi",
   "familjNyckel": "fusion__fusion_och_energi",
   "formaga": [
@@ -1476,8 +1476,8 @@
   "niva": "E",
   "typ": "energi per nukleon i fission och fusion",
   "poang": "(1/0/0)",
-  "t": "<p>Vid en fission av uran-235 frigörs ungefär 200 MeV, och 236 nukleoner är med i reaktionen. Vid en D–T-fusion frigörs 17,6 MeV, och 5 nukleoner är med. Hur många gånger mer energi per nukleon ger fusionen?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi per nukleon: \\(\\dfrac{E}{A}\\)</p><div class=\"facit-matte\">\\[\\begin{gathered}\\text{fission: }\\frac{200}{236}\\approx0{,}847\\ \\mathrm{MeV}\\\\\\text{fusion: }\\frac{17{,}6}{5}=3{,}52\\ \\mathrm{MeV}\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Jämför</p><div class=\"facit-matte\">\\[\\frac{3{,}52}{0{,}847}\\approx4{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 4,2 gånger mer.</p></div>",
+  "t": "<p>Vid en fission av uran-235 frigörs 200 MeV, och 236 nukleoner är med i reaktionen. Vid en D–T-fusion frigörs 17,6 MeV, och 5 nukleoner är med. Hur många gånger mer energi per nukleon ger fusionen?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}\\text{fission: }200\\ \\mathrm{MeV}\\ \\text{och}\\ 236\\ \\text{nukleoner}\\\\\\text{fusion: }17{,}6\\ \\mathrm{MeV}\\ \\text{och}\\ 5\\ \\text{nukleoner}\\\\\\text{Sökt: kvoten mellan energierna per nukleon}\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Energi per nukleon: \\(\\dfrac{E}{A}\\)</p><div class=\"facit-matte\">\\[\\begin{gathered}\\text{fission: }\\frac{200}{236}\\approx0{,}847\\ \\mathrm{MeV}\\\\\\text{fusion: }\\frac{17{,}6}{5}=3{,}52\\ \\mathrm{MeV}\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Jämför</p><div class=\"facit-matte\">\\[\\frac{3{,}52}{0{,}847}\\approx4{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 4,2 gånger mer.</p></div>",
   "familj": "Fusion och energi",
   "familjNyckel": "fusion__fusion_och_energi",
   "formaga": [

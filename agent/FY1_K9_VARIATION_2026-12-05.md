@@ -21,3 +21,16 @@ Byggskript `tools/bygg-fy1-k9-variation-2026-12-05.py`, korten också i `agent/F
 - Svaren räknas om oberoende i `fysik1-stralning`, `fysik1-sonderfall` och `fysik1-fusion` (nya fall sist med
   kommentaren ”varierade kort 2026-12-05”). Hela Fy1-testsviten har inga nya fel, och bankvalidatorn har inga
   anmärkningar på de nya korten.
+
+## Språkgenomgång samma dag
+
+Efter användarens påminnelse (”ser du till så alla språkkrav osv stämmer med alla nya uppgifter du gör?”) gicks
+alla 47 kort igenom mot `agent/SPRAKOMSKRIVNING_INSTRUKTION.md`, `FORBJUDET` och `agent/FACITMALL.md`. 33 kort
+ändrades:
+
+- ”Bestäm” byttes mot varierade frågor (9.700, 9.701, 9.704, 9.711, 9.714, 9.733, 9.749).
+- Korta meningar slogs ihop (9.728, 9.743, 9.740), och ”ungefär” togs bort (9.702 ledtråd, 9.754).
+- Givet och sökt lades först i facit i alla flerstegsuppgifter (26 kort).
+
+Ändringarna görs i byggskriptet. Korten sattes om i banken med `tools/sprak/objektredigering.py` och har
+oförändrade ID:n. Testerna för kapitel 9 är gröna.

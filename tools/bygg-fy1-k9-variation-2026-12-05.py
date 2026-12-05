@@ -46,8 +46,42 @@ CWAT = 'Vattnets specifika värmekapacitet är 4180 J/(kg·K).'
 
 ROBUST = []
 
+# Givet och sökt (agent/FACITMALL.md) först i facit för flerstegsuppgifterna; läggs in av kort().
+GS = {
+    '9.716': [r'P_A=P_B', r'\lambda_A=2\lambda_B', r'\text{Sökt: }\dfrac{N_A}{N_B}'],
+    '9.726': [r'\text{Fluor-18: }A=18,\quad Z=9', r'\text{Sökt: antalet neutroner i dotterkärnan}'],
+    '9.727': [r'\text{Magnesium-27: }A=27,\quad Z=12', r'\text{Sökt: antalet protoner och neutroner i dotterkärnan}'],
+    '9.733': [r'\text{Radon-222: }A=222,\quad Z=86', r'\text{tre alfasönderfall och två beta-minus-sönderfall}', r'\text{Sökt: }A\text{ och }Z\text{ för slutkärnan}'],
+    '9.708': [r'\lambda=600\ \mathrm{nm}=600\cdot10^{-9}\ \mathrm m', r'E=1{,}0\ \mathrm J', r'\text{Sökt: antalet fotoner }N'],
+    '9.709': [r't=0{,}40\ \mathrm{ms}=0{,}40\cdot10^{-3}\ \mathrm s\ \text{(fram och tillbaka)}', r'\text{Sökt: avståndet }d'],
+    '9.710': [r'E_{\min}=1{,}1\ \mathrm{eV}', r'\text{Sökt: längsta våglängden }\lambda_{\max}'],
+    '9.712': [r'N=3{,}0\cdot10^{16}\ \text{fotoner per sekund}', r'E_{\text{foton}}=4{,}9\ \mathrm{eV}', r'\text{Sökt: effekten }P'],
+    '9.713': [r'P=20\ \mathrm W', r'f=900\ \mathrm{MHz}=900\cdot10^{6}\ \mathrm{Hz}', r'\text{Sökt: fotoner per sekund }N'],
+    '9.714': [r'P=1{,}0\ \mathrm{mW}=1{,}0\cdot10^{-3}\ \mathrm W', r'N=3{,}0\cdot10^{15}\ \text{fotoner per sekund}', r'\text{Sökt: våglängden }\lambda'],
+    '9.715': [r'E_\gamma=1{,}0\ \mathrm{MeV}', r'\lambda_{\text{ljus}}=500\ \mathrm{nm}=500\cdot10^{-9}\ \mathrm m', r'\text{Sökt: }\dfrac{f_\gamma}{f_{\text{ljus}}}'],
+    '9.728': [r'E=0{,}156\ \mathrm{MeV}', r'E_{\bar\nu}=0{,}100\ \mathrm{MeV}', r'\text{Sökt: elektronens energi }E_{\mathrm e}'],
+    '9.729': [r'm_{\text{före}}=59{,}933822\ \mathrm u\ \text{(kobolt-60)}', r'm_{\text{efter}}=59{,}930786\ \mathrm u\ \text{(nickel-60)}', r'\text{Sökt: frigjord energi }E'],
+    '9.731': [r'm_{\text{före}}=40{,}962278\ \mathrm u\ \text{(kalcium-41)}', r'm_{\text{efter}}=40{,}961826\ \mathrm u\ \text{(kalium-41)}', r'\text{Sökt: frigjord energi }E'],
+    '9.732': [r'm_{\text{före}}=11{,}011434\ \mathrm u\ \text{(kol-11)}', r'm_{\text{efter}}=11{,}009305\ \mathrm u\ \text{(bor-11)}', r'\text{Sökt: frigjord energi }E'],
+    '9.734': [r'm_{\text{före}}=31{,}973907\ \mathrm u,\quad m_{\text{efter}}=31{,}972071\ \mathrm u', r'E_{\mathrm e}=0{,}85\ \mathrm{MeV}', r'\text{Sökt: antineutrinons energi }E_{\bar\nu}'],
+    '9.744': [r'\Delta m=4{,}3\cdot10^{9}\ \mathrm{kg}\ \text{varje sekund}', r'\text{Sökt: effekten }P'],
+    '9.745': [r'E_{\text{reaktion}}=17{,}6\ \mathrm{MeV}', r'm=1{,}0\ \mathrm{kg},\quad\Delta T=1{,}0\ \mathrm K', r'\text{Sökt: antalet reaktioner }N'],
+    '9.746': [r'm_{\text{före}}:\ 6{,}015123\ \mathrm u\ \text{och}\ 1{,}008665\ \mathrm u', r'm_{\text{efter}}:\ 4{,}002603\ \mathrm u\ \text{och}\ 3{,}016049\ \mathrm u', r'\text{Sökt: frigjord energi }E'],
+    '9.747': [r'm=1{,}0\ \mathrm{kg}', r'0{,}7\,\%\ \text{av massan blir energi}', r'\text{Sökt: energin }E'],
+    '9.748': [r'm_{\text{före}}:\ 3{,}016029\ \mathrm u\ \text{och}\ 4{,}002603\ \mathrm u', r'm_{\text{efter}}=7{,}016929\ \mathrm u', r'\text{Sökt: frigjord energi }E'],
+    '9.749': [r'm_{\text{före}}:\ 12{,}000000\ \mathrm u\ \text{och}\ 1{,}007825\ \mathrm u', r'm_{\text{efter}}=13{,}005739\ \mathrm u', r'\text{Sökt: frigjord energi }E'],
+    '9.750': [r'P=2{,}0\ \mathrm{GW}=2{,}0\cdot10^{9}\ \mathrm W', r't=24\ \mathrm h=24\cdot3600\ \mathrm s', r'\text{Sökt: massminskningen }m'],
+    '9.751': [r'P=500\ \mathrm{MW}=500\cdot10^{6}\ \mathrm W,\quad t=24\cdot3600\ \mathrm s', r'E_{\text{reaktion}}=17{,}6\ \mathrm{MeV},\quad m_{\text{tritium}}=3{,}016049\ \mathrm u', r'\text{Sökt: massan tritium }m'],
+    '9.752': [r'P=3{,}85\cdot10^{26}\ \mathrm W', r'm_{\mathrm H}=1{,}007825\ \mathrm u,\quad m_{\mathrm{He}}=4{,}002603\ \mathrm u', r'\text{Sökt: väte som förbrukas varje sekund}'],
+    '9.754': [r'\text{fission: }200\ \mathrm{MeV}\ \text{och}\ 236\ \text{nukleoner}', r'\text{fusion: }17{,}6\ \mathrm{MeV}\ \text{och}\ 5\ \text{nukleoner}', r'\text{Sökt: kvoten mellan energierna per nukleon}'],
+}
+
 
 def kort(id_, omr, fam, typ, tn, t, s, hl, formaga, svar=None, alt=None, kg=None, delar=None, rob=None):
+    if id_ in GS:
+        rad = '\\\\'.join(GS[id_])
+        s = s.replace('<ol class="facit-steglista" role="list">', '<ol class="facit-steglista" role="list"><li><p class="facit-rubrik">Givet och sökt</p>'
+                      f'<div class="facit-matte">\\[\\begin{{gathered}}{rad}\\end{{gathered}}\\]</div></li>', 1)
     NV.kort(id_, omr, fam[0], fam[1], typ, tn, t, s, hl, formaga, svar=svar, alt=alt, kg=kg, delar=delar)
     u = NY[-1]
     u['kap'] = 9
@@ -67,11 +101,11 @@ def kort(id_, omr, fam, typ, tn, t, s, hl, formaga, svar=None, alt=None, kg=None
 
 # ======================== Elektromagnetisk strålning ========================
 kort('9.700', 'em_stralning', SP, 'trådlös dörrklocka', 1,
-     '<p>En trådlös dörrklocka sänder radiovågor med frekvensen 433 MHz. Bestäm våglängden.</p>',
+     '<p>En trådlös dörrklocka sänder radiovågor med frekvensen 433 MHz. Beräkna våglängden.</p>',
      facit([(CFL + r', lös ut \(\lambda\)', r'$$\lambda=\frac{c}{f}=\frac{3{,}00\cdot10^{8}}{433\cdot10^{6}}\ \mathrm m\approx0{,}69\ \mathrm m')], '0,69 m.'),
      '<p>Radiovågor rör sig med ljusets fart. Gör om MHz till Hz.</p>', P, svar=(c / 433e6, 'm', 2), rob=C2 / 433e6)
 kort('9.701', 'em_stralning', SP, 'fjärrkontrollens infraröda strålning', 1,
-     '<p>En fjärrkontroll sänder infraröd strålning med våglängden 940 nm. Bestäm frekvensen.</p>',
+     '<p>En fjärrkontroll sänder infraröd strålning med våglängden 940 nm. Vilken frekvens har strålningen?</p>',
      facit([(CFL + r', lös ut \(f\)', r'$$f=\frac{c}{\lambda}=\frac{3{,}00\cdot10^{8}}{940\cdot10^{-9}}\ \mathrm{Hz}\approx3{,}2\cdot10^{14}\ \mathrm{Hz}')], '3,2·10¹⁴ Hz.'),
      '<p>Gör om nm till m innan du sätter in.</p>', P, svar=(c / 940e-9, 'Hz', 2), rob=C2 / 940e-9)
 kort('9.702', 'em_stralning', SP, 'värmekamera', 1,
@@ -79,7 +113,7 @@ kort('9.702', 'em_stralning', SP, 'värmekamera', 1,
      facit([(r'Strålning från föremål i rumstemperatur: mest kring \(\lambda\approx10\ \mu\mathrm m\)',
              'Väggar, fönster och människor har temperaturer mellan ungefär 0 °C och 40 °C. Vid sådana temperaturer sänds nästan all strålning ut som infraröd strålning, och det är den som kameran registrerar. Varmare ytor strålar mer.')],
            'Infraröd strålning.'),
-     '<p>Vilken strålning sänder föremål ut när de har ungefär rumstemperatur?</p>', B,
+     '<p>Vilken strålning sänder föremål i rumstemperatur ut?</p>', B,
      alt=[A('Ultraviolett strålning', False, 'UV-strålning sänds ut av mycket heta föremål, till exempel solen, inte av en husvägg.'),
           A('Infraröd strålning', True, 'Rätt. Föremål i rumstemperatur sänder ut infraröd strålning.'),
           A('Röntgenstrålning', False, 'Röntgenstrålning bildas inte av varma väggar.'),
@@ -89,7 +123,7 @@ kort('9.703', 'em_stralning', FE, 'elektronvolt till joule', 1,
      facit([(EV, r'$$E=3{,}0\cdot1{,}602\cdot10^{-19}\ \mathrm J\approx4{,}8\cdot10^{-19}\ \mathrm J')], '4,8·10⁻¹⁹ J.'),
      '<p>Slå upp hur många joule en elektronvolt är.</p>', P, svar=(3.0 * e, 'J', 2))
 kort('9.704', 'em_stralning', FE, 'gatlampans gula ljus', 1,
-     '<p>Gatlampor med natrium ger gult ljus med våglängden 589 nm. Bestäm energin hos en foton.</p>',
+     '<p>Gatlampor med natrium ger gult ljus med våglängden 589 nm. Hur stor energi har en foton av det ljuset?</p>',
      facit([(EHF, r'$$E=\frac{hc}{\lambda}=\frac{6{,}63\cdot10^{-34}\cdot3{,}00\cdot10^{8}}{589\cdot10^{-9}}\ \mathrm J\approx3{,}4\cdot10^{-19}\ \mathrm J')], '3,4·10⁻¹⁹ J.'),
      '<p>Använd sambandet mellan fotonens energi och våglängden.</p>', P, svar=(h * c / 589e-9, 'J', 2), rob=H2 * C2 / 589e-9)
 kort('9.705', 'em_stralning', FE, 'frekvens ur fotonenergi', 1,
@@ -130,7 +164,7 @@ kort('9.710', 'em_stralning', FE, 'solcell av kisel', 2,
            '1,1·10⁻⁶ m, alltså ungefär 1100 nm (infraröd strålning).'),
      '<p>Längre våglängd ger mindre energi per foton.</p>', PL, svar=(h * c / (1.1 * e), 'm', 2), rob=H2 * C2 / (1.1 * e))
 kort('9.711', 'em_stralning', SP, 'radioteleskop och vätgas', 2,
-     '<p>Ett radioteleskop tar emot strålning från vätgas i rymden. Strålningen har våglängden 21 cm. Bestäm frekvensen i MHz.</p>',
+     '<p>Ett radioteleskop tar emot strålning från vätgas i rymden. Strålningen har våglängden 21 cm. Beräkna frekvensen i MHz.</p>',
      facit([(CFL + r', lös ut \(f\)', r'$$f=\frac{c}{\lambda}=\frac{3{,}00\cdot10^{8}}{0{,}21}\ \mathrm{Hz}\approx1{,}4\cdot10^{9}\ \mathrm{Hz}=1{,}4\cdot10^{3}\ \mathrm{MHz}')],
            '1,4·10³ MHz.'),
      '<p>Gör om våglängden till meter.</p>', P, svar=(c / 0.21 / 1e6, 'MHz', 2), rob=C2 / 0.21 / 1e6)
@@ -149,7 +183,7 @@ kort('9.713', 'em_stralning', FE, 'fotoner från en mobilmast', 3,
      '<p>Bestäm energin hos en foton och jämför med energin som sänds ut på en sekund.</p>', PL,
      svar=(20 / (h * 900e6), None, 2), rob=20 / (H2 * 900e6))
 kort('9.714', 'em_stralning', FE, 'våglängd ur antalet fotoner', 3,
-     '<p>En laser har effekten 1,0 mW och sänder ut 3,0·10¹⁵ fotoner per sekund. Bestäm ljusets våglängd.</p>',
+     '<p>En laser har effekten 1,0 mW och sänder ut 3,0·10¹⁵ fotoner per sekund. Vilken våglängd har ljuset?</p>',
      facit([(r'Energi per foton: \(E_{\text{foton}}=\dfrac{P}{N}\)', r'$$E_{\text{foton}}=\frac{1{,}0\cdot10^{-3}}{3{,}0\cdot10^{15}}\ \mathrm J\approx3{,}33\cdot10^{-19}\ \mathrm J'),
             (EHF + r', lös ut \(\lambda\)', r'$$\lambda=\frac{hc}{E}=\frac{6{,}63\cdot10^{-34}\cdot3{,}00\cdot10^{8}}{3{,}33\cdot10^{-19}}\ \mathrm m\approx6{,}0\cdot10^{-7}\ \mathrm m')],
            '6,0·10⁻⁷ m, alltså 600 nm (orange ljus).'),
@@ -230,7 +264,7 @@ kort('9.727', 'sonderfall', BM, 'protoner och neutroner efter beta-minus', 2,
      '<p>Vilken partikel i kärnan omvandlas till vilken?</p>', P,
      delar=[(13, None, None, 'Protoner'), (14, None, None, 'Neutroner')])
 kort('9.728', 'sonderfall', BM, 'elektronens energi vid kol-14-sönderfall', 2,
-     '<p>Vid ett beta-minus-sönderfall av kol-14 frigörs 0,156 MeV. Energin delas mellan elektronen och antineutrinon. I ett visst sönderfall får antineutrinon 0,100 MeV. Hur mycket rörelseenergi får elektronen? Bortse från dotterkärnans rörelseenergi.</p>',
+     '<p>När kol-14 beta-minus-sönderfaller frigörs 0,156 MeV, som delas mellan elektronen och antineutrinon. I ett visst sönderfall får antineutrinon 0,100 MeV. Hur stor rörelseenergi får elektronen? Bortse från dotterkärnans rörelseenergi.</p>',
      facit([(r'Energins bevarande: \(E=E_{\mathrm e}+E_{\bar\nu}\)', r'$$E_{\mathrm e}=0{,}156-0{,}100=0{,}056\ \mathrm{MeV}')],
            '0,056 MeV.'),
      '<p>Den frigjorda energin delas mellan de två partiklarna.</p>', P, svar=(0.156 - 0.100, 'MeV', 2))
@@ -265,7 +299,7 @@ kort('9.732', 'sonderfall', BPF, 'energi vid beta-plus i kol-11', 3,
      '<p>Hur många elektronmassor ska dras bort vid beta-plus-sönderfall?</p>', PL,
      svar=((11.011434 - 11.009305 - 2 * 0.000549) * 931.5, 'MeV', 2), rob=(11.011434 - 11.009305 - 2 * 0.00054858) * 931.49)
 kort('9.733', 'sonderfall', BM, 'radon-222 i flera steg', 3,
-     '<p>Radon-222 (atomnummer 86) sönderfaller genom tre alfasönderfall och två beta-minus-sönderfall. Bestäm masstal och atomnummer för slutkärnan.</p>',
+     '<p>Radon-222 (atomnummer 86) sönderfaller genom tre alfasönderfall och två beta-minus-sönderfall. Vilket masstal och vilket atomnummer får slutkärnan?</p>',
      facit([(r'Alfasönderfall: \(A\) minskar med 4 och \(Z\) minskar med 2', r'$$A=222-3\cdot4=210'),
             (r'Beta-minus-sönderfall: \(A\) är oförändrat och \(Z\) ökar med 1', r'$$Z=86-3\cdot2+2\cdot1=82')],
            'Bly-210: masstal 210 och atomnummer 82.'),
@@ -282,7 +316,7 @@ kort('9.734', 'sonderfall', BM, 'antineutrinons energi vid fosfor-32', 3,
 
 # ======================== Fusion ========================
 kort('9.740', 'fusion', FU, 'okänd partikel vid deuteriumfusion', 1,
-     r'<p>Två deuteriumkärnor kan också reagera så här: \[{}^{2}_{1}\mathrm H+{}^{2}_{1}\mathrm H\rightarrow{}^{3}_{1}\mathrm H+X.\] Vilken partikel är \(X\)?</p>',
+     r'<p>Två deuteriumkärnor kan reagera på flera sätt. Ett av dem är \[{}^{2}_{1}\mathrm H+{}^{2}_{1}\mathrm H\rightarrow{}^{3}_{1}\mathrm H+X.\] Vilken partikel är \(X\)?</p>',
      facit([(BEV, [r'$$A_X=2+2-3=1,\qquad Z_X=1+1-1=1', 'Masstalet 1 och laddningen 1 ger en proton.'])], 'En proton.'),
      '<p>Summan av masstalen och summan av atomnumren är desamma före och efter.</p>', B,
      alt=[A('En neutron', False, 'En neutron har laddningen 0, men här behövs laddningen 1.'),
@@ -305,7 +339,7 @@ kort('9.742', 'fusion', FU, 'vilken reaktion som är fusion', 1,
           A(r'\({}^{14}\mathrm C\rightarrow{}^{14}\mathrm N+\mathrm e^-+\bar\nu\)', False, 'Det är ett beta-minus-sönderfall. Bara en kärna finns med från början.'),
           A(r'\({}^{226}\mathrm{Ra}\rightarrow{}^{222}\mathrm{Rn}+{}^{4}\mathrm{He}\)', False, 'Det är ett alfasönderfall, där en kärna delar sig.')])
 kort('9.743', 'fusion', FU, 'heliumkärnans energi vid D–T-fusion', 1,
-     '<p>Vid en D–T-fusion frigörs 17,6 MeV. Energin blir rörelseenergi hos heliumkärnan och neutronen som bildas. Neutronen får 14,1 MeV. Hur mycket rörelseenergi får heliumkärnan?</p>',
+     '<p>Vid en D–T-fusion frigörs 17,6 MeV, som blir rörelseenergi hos heliumkärnan och neutronen som bildas. Neutronen får 14,1 MeV. Hur stor rörelseenergi får heliumkärnan?</p>',
      facit([(r'Energins bevarande: \(E=E_{\mathrm{He}}+E_{\mathrm n}\)', r'$$E_{\mathrm{He}}=17{,}6-14{,}1=3{,}5\ \mathrm{MeV}'),
             ('Den lätta neutronen får mest', 'Neutronen har ungefär en fjärdedel av heliumkärnans massa och får ungefär fyra femtedelar av energin.')],
            '3,5 MeV.'),
@@ -345,7 +379,7 @@ kort('9.748', 'fusion', FU, 'beryllium-7 bildas i solen', 2,
      '<p>Gammafotonen har ingen massa.</p>', P,
      svar=((3.016029 + 4.002603 - 7.016929) * 931.5, 'MeV', 3), rob=(3.016029 + 4.002603 - 7.016929) * 931.49)
 kort('9.749', 'fusion', FU, 'kol och väte i stora stjärnor', 2,
-     r'<p>I stora stjärnor sker bland annat reaktionen \[{}^{12}\mathrm C+{}^{1}\mathrm H\rightarrow{}^{13}\mathrm N+\gamma.\] Kol-12 har atommassan 12,000000 u, väte 1,007825 u och kväve-13 13,005739 u. Bestäm den frigjorda energin.</p>',
+     r'<p>I stora stjärnor sker bland annat reaktionen \[{}^{12}\mathrm C+{}^{1}\mathrm H\rightarrow{}^{13}\mathrm N+\gamma.\] Kol-12 har atommassan 12,000000 u, väte 1,007825 u och kväve-13 13,005739 u. Beräkna den energi som frigörs.</p>',
      facit([(DM, r'$$\Delta m=12{,}000000+1{,}007825-13{,}005739=0{,}002086\ \mathrm u'),
             (UMEV, r'$$E=0{,}002086\cdot931{,}5\ \mathrm{MeV}\approx1{,}94\ \mathrm{MeV}')],
            '1,94 MeV.'),
@@ -390,7 +424,7 @@ kort('9.753', 'fusion', FU, 'kraften som måste övervinnas vid fusion', 1,
           A('Den starka kärnkraften', False, 'Den starka kraften drar ihop nukleonerna när de väl är mycket nära varandra.'),
           A('Den magnetiska kraften', False, 'Kärnorna stöter bort varandra för att de har positiv laddning, inte på grund av magnetism.')])
 kort('9.754', 'fusion', FU, 'energi per nukleon i fission och fusion', 2,
-     '<p>Vid en fission av uran-235 frigörs ungefär 200 MeV, och 236 nukleoner är med i reaktionen. Vid en D–T-fusion frigörs 17,6 MeV, och 5 nukleoner är med. Hur många gånger mer energi per nukleon ger fusionen?</p>',
+     '<p>Vid en fission av uran-235 frigörs 200 MeV, och 236 nukleoner är med i reaktionen. Vid en D–T-fusion frigörs 17,6 MeV, och 5 nukleoner är med. Hur många gånger mer energi per nukleon ger fusionen?</p>',
      facit([(r'Energi per nukleon: \(\dfrac{E}{A}\)', r'$$\begin{gathered}\text{fission: }\frac{200}{236}\approx0{,}847\ \mathrm{MeV}\\\text{fusion: }\frac{17{,}6}{5}=3{,}52\ \mathrm{MeV}\end{gathered}'),
             ('Jämför', r'$$\frac{3{,}52}{0{,}847}\approx4{,}2')],
            'Ungefär 4,2 gånger mer.'),
