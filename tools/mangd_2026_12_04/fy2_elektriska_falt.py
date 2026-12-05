@@ -74,7 +74,7 @@ def fig_helium():
             + text(100, 35, '+', 18, fill=ROD, bold=True) + text(280, 35, '−', 18, fill=BLA, bold=True)
             + laddning(118, 105, 8, ROD, '') + pil((130, 105), (350, 105), ROD, 1.6) + text(124, 138, 'heliumkärna', 13, 'start', ROD, True)
             + text(190, 186, 'U = 4,0 kV', 15, fill=INK, bold=True))
-    return svg(420, 200, 'En heliumkärna accelereras från vila mellan två plattor med spänningen 4,0 kilovolt.', inre)
+    return svg(420, 200, 'En heliumkärna accelereras från stillastående mellan två plattor med spänningen 4,0 kilovolt.', inre)
 
 
 def fig_osc():
@@ -128,7 +128,7 @@ def fig_kanon():
             + f'<circle cx="100" cy="105" r="5" fill="{BLA}"/>' + pil((110, 105), (330, 105), BLA, 1.6)
             + text(90, 40, '−', 18, fill=BLA, bold=True) + text(260, 40, '+', 18, fill=ROD, bold=True) + text(175, 180, '500 V', 15, fill=ROD, bold=True)
             + text(340, 92, 'v = ?', 14, 'start', BLA, True))
-    return svg(420, 195, 'En elektron accelereras från vila mellan två plattor med spänningen 500 volt.', inre)
+    return svg(420, 195, 'En elektron accelereras från stillastående mellan två plattor med spänningen 500 volt.', inre)
 
 
 # ------------------------------------------------------------------ uppgifter
@@ -152,7 +152,7 @@ UPPG = [
       'Kraften är \\(8{,}0\\cdot10^{-10}\\) N.', 'Bestäm först fältstyrkan mellan plattorna.', 2,
       fig_filter(), formaga=('procedur',)),
     U('farten för en elektron efter 500 V', FALT,
-      '<p>En elektron startar från vila och accelereras mellan två plattor med spänningen 500 V.</p>{FIG}'
+      '<p>En elektron startar från stillastående och accelereras mellan två plattor med spänningen 500 V.</p>{FIG}'
       '<p>Hur stor fart får elektronen?</p>',
       Num(V_E, 'm/s', 0.001e7),
       [givet('\\(U=500\\) V, startfart 0. Elektronens laddning \\(e=1{,}602\\cdot10^{-19}\\) C och massa \\(m=9{,}109\\cdot10^{-31}\\) kg. Sökt: \\(v\\).'),
@@ -190,14 +190,14 @@ UPPG = [
       'Kraften blir 0,18 N.', 'Hur påverkar laddningen och avståndet kraften i Coulombs lag? Ta en ändring i taget.', 2,
       fig_dubbel(), formaga=('procedur', 'begrepp')),
     U('rörelseenergin för en heliumkärna', FALT,
-      '<p>En heliumkärna, med två protoner, startar från vila och accelereras genom spänningen 4,0 kV.</p>{FIG}'
+      '<p>En heliumkärna, med två protoner, startar från stillastående och accelereras genom spänningen 4,0 kV.</p>{FIG}'
       '<p>Hur stor rörelseenergi får heliumkärnan?</p>',
       Num(2 * 1.602e-19 * 4000, 'J', 0.001e-15),
       [givet('Laddningen \\(Q=2e=2\\cdot1{,}602\\cdot10^{-19}\\) C, \\(U=4{,}0\\cdot10^3\\) V, startfart 0. Sökt: rörelseenergin \\(W_k\\).'),
        S('Fältets arbete blir rörelseenergi: \\(W_k=QU\\)', M('W_k=2\\cdot1{,}602\\cdot10^{-19}\\ \\text{C}\\cdot4{,}0\\cdot10^3\\ \\text{V}'),
          M('W_k\\approx1{,}3\\cdot10^{-15}\\ \\text{J}'), P('Det är 8,0 keV, eftersom laddningen är \\(2e\\) och spänningen 4,0 kV.'))],
       'Heliumkärnan får rörelseenergin ungefär \\(1{,}3\\cdot10^{-15}\\) J.', 'Hur stor laddning har heliumkärnan? Hur stort arbete uträttar fältet på den?', 1,
-      fig_helium(), formaga=('procedur',), kg='Svara i J.'),
+      fig_helium(), formaga=('procedur',)),
     U('fältstyrkan som ger en viss acceleration', FALT,
       '<p>I ett oscilloskop ska en elektron få accelerationen \\(1{,}0\\cdot10^{15}\\) m/s² mellan två plattor.</p>{FIG}'
       '<p>Hur stor fältstyrka behövs?</p>',

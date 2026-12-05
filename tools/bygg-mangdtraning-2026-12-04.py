@@ -9,6 +9,7 @@ Logg: agent/MANGDTRANING_2026-12-04.md.
 """
 import importlib
 import json
+import re
 import tempfile
 import sys
 from pathlib import Path
@@ -18,6 +19,28 @@ sys.path.insert(0, str(HAR))
 from mangd_2026_12_04.hjalp import facit_html  # noqa: E402
 
 MARK = 'mängdträning 2026-12-04'
+
+# Språkspärr (2026-12-05, efter språkkontrollen i tools/sprak/mangd_sprak_2026-12-05.py): stilguiden i
+# agent/SPRAKOMSKRIVNING_INSTRUKTION.md och ”Rena uppgifter i Uppgiftslabbet” i CLAUDE.md.
+FORBJUDET_I_T = ['En elev', 'en elev', 'digitalt verktyg', 'Svara ', 'Avrunda', 'decimal', 'värdesiffr', 'Sätt in']
+FYSIKBANKER = ('uppgifter.js', 'uppgifter2.js')
+MATTE = re.compile(r'\\\((.*?)\\\)|\\\[(.*?)\\\]', re.S)
+
+
+def sprakkoll(o, bank):
+    """Stoppar formuleringar som stilguiden förbjuder och ”<bokstav” i formler (läses som en HTML-tagg)."""
+    uid, t = o['id'], o['t']
+    for f in FORBJUDET_I_T + (['från vila'] if bank in FYSIKBANKER else []):
+        assert f not in t, (uid, 'uppgiftstexten', f)
+    kg = o.get('kgInstruktion', '')
+    enh = o.get('svarEnhet')
+    if enh and (any(enh) if isinstance(enh, list) else True):
+        # Kunskapsgymmet skriver redan ”Svara i <enhet>” vid svarsrutan.
+        assert 'Svara i' not in kg and 'Ange temperaturen i' not in kg, (uid, 'kgInstruktion dubblerar svarEnhet', kg)
+    texter = [t, o['s'], o.get('ledtrad', '')] + [a.get(k, '') for a in o.get('alternativ', []) for k in ('txt', 'kommentar')]
+    for x in texter:
+        for m in MATTE.finditer(x):
+            assert not re.search(r'<[A-Za-z]', m.group(1) or m.group(2) or ''), (uid, 'skriv \\lt i formeln', m.group(0)[:60])
 
 
 def bygg(m, u, uid):
@@ -47,6 +70,7 @@ def bygg(m, u, uid):
     for k in ('t', 's', 'ledtrad'):
         assert '<p></p>' not in o[k] and 'None' not in o[k], (uid, k)
     assert u['tn'] in (1, 2, 3), uid
+    sprakkoll(o, m.BANK)
     return o
 
 

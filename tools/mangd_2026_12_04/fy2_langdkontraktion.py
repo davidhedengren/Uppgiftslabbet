@@ -146,7 +146,7 @@ UPPG = [
        S('Längdkontraktion med gammafaktorn: \\(L=\\dfrac{L_0}{\\gamma}\\)', M('L=\\frac{1{,}0\\cdot10^5}{1{,}0\\cdot10^7}=1{,}0\\cdot10^{-2}\\ \\text{ljusår}'),
          P('Det är ungefär 600 gånger avståndet mellan jorden och solen.'))],
       'Diametern är \\(0{,}010\\) ljusår i protonens vilosystem.', 'Hur hänger \\(\\sqrt{1-v^2/c^2}\\) ihop med gammafaktorn?', 1,
-      fig_galax(), formaga=('procedur',), kg='Svara i ljusår.'),
+      fig_galax(), formaga=('procedur',)),
     U('arean av ett solsegel i rörelse', EGEN,
       '<p>Ett kvadratiskt solsegel har sidan 10 m i vila. Det rör sig med farten \\(0{,}60c\\) parallellt med en av sidorna.</p>{FIG}'
       '<p>Hur stor är seglets area mätt från jorden?</p>',
@@ -165,7 +165,7 @@ UPPG = [
        S('Sätt in', M('L_0=\\frac{3{,}0}{0{,}141}\\approx21\\ \\text{mm}'),
          P('Egenlängden är den längsta längden. I labbet ser paketet sju gånger kortare ut.'))],
       'Paketet är ungefär 21 mm långt i sitt vilosystem.', 'Labbets 3,0 mm är den kontraherade längden. Är egenlängden längre eller kortare?', 2,
-      fig_paket(), formaga=('procedur', 'begrepp'), kg='Svara i mm.'),
+      fig_paket(), formaga=('procedur', 'begrepp')),
     U('fart för en procents kontraktion', EGEN,
       '<p>En rymdstation är 100 m lång i vila. Ett skepp passerar stationen, och besättningen mäter stationen till 99 m.</p>{FIG}'
       '<p>Vilken fart har skeppet relativt stationen?</p>',
@@ -194,5 +194,5 @@ UPPG = [
        S('Tid med konstant fart: \\(t=\\dfrac{L}{v}\\)', M('t=\\frac{1{,}6\\cdot10^3\\ \\text{m}}{0{,}60\\cdot3{,}00\\cdot10^8\\ \\text{m/s}}\\approx8{,}9\\cdot10^{-6}\\ \\text{s}'),
          P('Det är 8,9 µs. Från stationen sett tar passagen \\(\\dfrac{2{,}0\\ \\text{km}}{0{,}60c}\\approx11\\) µs.'))],
       'Passagen tar ungefär 8,9 µs enligt sonden.', 'I sondens system är det stationen som rör sig. Hur lång är den då?', 2,
-      fig_sond(), formaga=('procedur', 'modellering'), kg='Svara i µs.'),
+      fig_sond(), formaga=('procedur', 'modellering')),
 ]

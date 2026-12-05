@@ -96,7 +96,7 @@ def fig_kast():
     def extra(X, Y):
         return (text(X(6), Y(3.2), '20°', 14, fill=BLA, bold=True) + text(X(4.2), Y(13), '?', 18, fill=ROD, bold=True)
                 + f'<circle cx="{X(25):.1f}" cy="{Y(0):.1f}" r="4.5" fill="{INK}"/>')
-    return graf(420, 210, 0, 27, 0, 20, [(bana(20, 25), BLA), (bana(70, 25), ROD)],
+    return graf(420, 210, 0, 30, 0, 20, [(bana(20, 25), BLA), (bana(70, 25), ROD)],
                 [(5, '5'), (10, '10'), (15, '15'), (20, '20'), (25, '25')], [(5, '5'), (10, '10'), (15, '15'), (20, '20')],
                 xnamn='x (m)', ynamn='y (m)', etikett='Två kastbanor från samma punkt som landar 25 meter bort. '
                 'Den flacka har kastvinkeln 20 grader och den branta har okänd vinkel.', extra=extra)
@@ -165,7 +165,7 @@ UPPG = [
        S('Sträckan längs marken är närliggande katet: \\(\\cos v=\\dfrac{x}{2{,}5}\\)', M('x=2{,}5\\cdot0{,}96=2{,}4\\ \\text{m}'))],
       'Rampen sträcker sig 2,4 m längs marken.',
       'Sträckan längs marken hör ihop med \\(\\cos v\\). Hur får du \\(\\cos v\\) när du vet \\(\\sin v\\)?', 2,
-      fig_ramp(), formaga=('procedur', 'begrepp'), kg='Svara i meter.'),
+      fig_ramp(), formaga=('procedur', 'begrepp')),
     U('två möjliga takvinklar', TF,
       '<p>Ett gavelröste har formen av en likbent triangel. Takbjälkarna är 5,0 m långa och möts i toppen med vinkeln '
       '\\(v\\). Gavelröstets area är 10 m².</p>{FIG}<p>Bestäm alla möjliga värden på \\(v\\).</p>',
@@ -226,7 +226,7 @@ UPPG = [
       [S('Sätt höjden till 16 m', M('12+8\\sin v=16\\quad\\Rightarrow\\quad\\sin v=0{,}5')),
        S('\\(\\sin v=0{,}5\\) har två lösningar under ett varv', M('v=30^\\circ\\quad\\text{eller}\\quad v=150^\\circ'),
          P('I figuren skär den streckade linjen spetsens cirkel i två punkter, en på väg upp och en på väg ned.'))],
-      'Två gånger.', 'Lös ut \\(\\sin v\\). Hur många vinklar under ett varv har det sinusvärdet?', 1,
+      '2 gånger.', 'Lös ut \\(\\sin v\\). Hur många vinklar under ett varv har det sinusvärdet?', 1,
       fig_vindkraft(), raknare=False, formaga=('begrepp',), kg='Svara med ett heltal.'),
     U('tidvatten under ett dygn', PA,
       '<p>I en hamn är vattendjupet \\(d=4+1{,}5\\sin(30^\\circ\\cdot t)\\) meter, där \\(t\\) är tiden i timmar efter '
@@ -239,7 +239,7 @@ UPPG = [
        S('Djupet 5,0 m nås två gånger per period', M('4+1{,}5\\sin(30^\\circ\\cdot t)=5'), M('\\sin(30^\\circ\\cdot t)=\\tfrac{2}{3}'),
          P('Grafen skär linjen \\(d=5{,}0\\) två gånger under de första tolv timmarna.')),
        S('Två perioder ger dubbelt så många skärningar', M('2\\cdot2=4'))],
-      'Fyra gånger.', 'Hur lång är en period? Hur många perioder ryms på ett dygn?', 2,
+      '4 gånger.', 'Hur lång är en period? Hur många perioder ryms på ett dygn?', 2,
       fig_tidvatten(), raknare=False, formaga=('begrepp', 'procedur'), kg='Svara med ett heltal.'),
     U('ändpunkterna och exakt en lösning', PA,
       '<p>Figuren visar \\(y=2\\cos x\\) i intervallet \\(0^\\circ\\le x&lt;360^\\circ\\).</p>{FIG}'

@@ -93,7 +93,7 @@ UPPG = [
        S(IND, M('|e|=1\\cdot\\frac{9{,}0\\cdot10^{-3}\\ \\text{Wb}}{0{,}30\\ \\text{s}}=0{,}030\\ \\text{V}'),
          P('Spänningen är grafens lutning. Efter 0,30 s är flödet konstant och spänningen noll.'))],
       'Spänningen är 0,030 V (30 mV).', 'Spänningen beror på hur snabbt flödet ändras. Läs av lutningen.', 1,
-      fig_flodesgraf(), formaga=('procedur', 'begrepp'), kg='Svara i mV.'),
+      fig_flodesgraf(), formaga=('procedur', 'begrepp')),
     U('en spole som dras ut ur ett fält', FAR,
       '<p>En kvadratisk spole med sidan 10 cm och 20 varv ligger helt inne i ett magnetfält på 0,50 T, vinkelrätt mot fältet. '
       'Spolen dras ut ur fältet på 0,40 s.</p>{FIG}<p>Hur stor är den inducerade medelspänningen?</p>',
@@ -123,7 +123,7 @@ UPPG = [
        S(IND + ', lös ut \\(\\Delta t\\)', M('\\Delta t=\\frac{N\\,\\Delta\\Phi}{|e|}')),
        S('Sätt in värdena', M('\\Delta t=\\frac{400\\cdot2{,}5\\cdot10^{-4}\\ \\text{Wb}}{4{,}0\\ \\text{V}}=0{,}025\\ \\text{s}'))],
       'Ändringen måste ske på 0,025 s (25 ms).', 'Lös ut tiden ur induktionslagen.', 2,
-      None, formaga=('procedur',), kg='Svara i ms.'),
+      None, formaga=('procedur',)),
     U('en magnet som faller genom en kopparring', LENZ,
       '<p>En stavmagnet släpps med nordpolen nedåt rakt ovanför en kopparring som ligger horisontellt.</p>{FIG}'
       '<p>Hur påverkar ringen magnetens fall medan magneten närmar sig ringen?</p>',
@@ -154,5 +154,5 @@ UPPG = [
        S(IND, M('|e|=\\frac{2{,}4\\cdot10^{-3}\\ \\text{Wb}}{0{,}25\\ \\text{s}}=9{,}6\\cdot10^{-3}\\ \\text{V}'),
          P('Fältet är konstant, men flödet ändras ändå eftersom arean ändras.'))],
       'Medelspänningen är \\(9{,}6\\cdot10^{-3}\\) V (9,6 mV).', 'Flödet ändras fast fältet är konstant. Varför?', 2,
-      None, formaga=('procedur', 'begrepp'), kg='Svara i mV.'),
+      None, formaga=('procedur', 'begrepp')),
 ]

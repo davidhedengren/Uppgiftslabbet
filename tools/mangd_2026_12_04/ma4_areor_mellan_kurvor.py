@@ -119,11 +119,11 @@ def fig_kub():
 
 def fig_gras():
     return med_skugga(420, 230, -25, 25, -2, 26, [(lambda x: 20, INK), (lambda x: 0.05 * x * x, GRON)],
-                      [(-20, '−20'), (-10, '−10'), (10, '10'), (20, '20')], [(10, '10'), (20, '20')],
+                      [(-20, '−20'), (-10, '−10'), (10, '10'), (20, '20')], [(10, '10')],
                       lambda x: 20, lambda x: 0.05 * x * x, -20, 20,
                       'En gräsmatta mellan en rak gång längs y = 20 och en rabattkant y = 0,05x². Måtten är i meter.',
                       xnamn='x (m)', ynamn='y (m)',
-                      extra2=lambda X, Y: text(X(-10), Y(20) - 8, 'gång', 14, fill=INK, bold=True)
+                      extra2=lambda X, Y: text(X(-10), Y(20) - 8, 'gång y = 20', 14, fill=INK, bold=True)
                       + text(X(0), Y(6), 'gräs', 15, fill=GRON, bold=True) + text(X(13), Y(7), 'rabattkant', 13, 'start', GRON))
 
 

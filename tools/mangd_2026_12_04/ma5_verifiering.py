@@ -190,7 +190,7 @@ UPPG = [
        S('Temperaturen när teet hälls upp är \\(T(0)\\)', M('T(0)=22+68e^{0}=22+68=90'))],
       '\\(k=-0{,}04\\) och teet är 90 °C när det hälls upp.',
       'Vad blir \\(T-22\\)? Jämför med derivatan. Vad är \\(e^0\\)?', 1,
-      None, raknare=False, formaga=('procedur',), kg='Ange temperaturen i °C.'),
+      None, raknare=False, formaga=('procedur',)),
     U('fjäder: fjäderkonstanten ur rörelsen, med figur', VER,
       '<p>En vikt med massan 0,50 kg hänger i en fjäder och svänger upp och ned. Vikten är \\(x\\) cm från jämviktsläget, '
       'där</p><p>\\[x(t)=4\\cos5t\\]</p><p>och \\(t\\) är tiden i sekunder.</p>{FIG}'
@@ -205,7 +205,7 @@ UPPG = [
        S('Enheten', P('\\(c=m\\cdot25\\) har enheten kg/s², det vill säga N/m. Svaret beror inte på att \\(x\\) mäts i cm.'))],
       'Fjäderkonstanten är 12,5 N/m.',
       "Bestäm \\(x''\\) och se hur många gånger \\(x\\) det är.", 2,
-      fig_fjader(), raknare=True, formaga=('procedur', 'modellering'), kg='Svara i N/m.'),
+      fig_fjader(), raknare=True, formaga=('procedur', 'modellering')),
     U('vilken kurva löser y′ = x + y, med figur', PRO,
       "<p>Figuren visar tre kurvor som alla börjar i punkten \\((0,\\,1)\\).</p>{FIG}"
       "<p>En av dem är lösningen till \\(y'=x+y\\), \\(y(0)=1\\). Vilken?</p>",
@@ -231,7 +231,7 @@ UPPG = [
        S('Sätt in \\(N=200\\)', M("N'=0{,}1\\cdot200\\left(1-\\frac{200}{500}\\right)=20\\cdot0{,}6=12"))],
       'Populationen växer med 12 kaniner per år när den är 200 kaniner.',
       "Vad betyder \\(N'\\)? Du behöver inte lösa ekvationen.", 1,
-      None, raknare=False, formaga=('procedur', 'modellering'), kg='Svara i kaniner/år.'),
+      None, raknare=False, formaga=('procedur', 'modellering')),
     U('y = Cx³ genom en given punkt, med figur', VER,
       "<p>Alla funktioner \\(y=Cx^3\\) löser differentialekvationen \\(xy'=3y\\). Figuren visar den lösning som går "
       'genom punkten \\(P=(2,\\,4)\\).</p>{FIG}<p>Bestäm \\(C\\).</p>',
@@ -253,7 +253,7 @@ UPPG = [
        S('Leden ska vara lika för alla \\(t\\)', M('4e^{-0{,}5t}=a-4+4e^{-0{,}5t}\\ \\Rightarrow\\ a-4=0'), M('a=4'))],
       '\\(a=4\\) mg/l per timme.',
       'Derivera \\(c(t)\\), förenkla högerledet och jämför de termer som inte innehåller \\(e^{-0{,}5t}\\).', 2,
-      None, raknare=False, formaga=('procedur', 'modellering'), kg='Svara i mg/l per timme.'),
+      None, raknare=False, formaga=('procedur', 'modellering')),
     U('flerval: löser y = sin 3x + 2 ekvationen y″ + 9y = 18', PRO,
       "<p>Löser funktionen \\(y=\\sin3x+2\\) differentialekvationen \\(y''+9y=18\\)?</p>",
       Alt([('Ja, för alla \\(x\\)', True, "\\(y''=-9\\sin3x\\) och \\(9y=9\\sin3x+18\\). Summan är 18 för alla \\(x\\)."),

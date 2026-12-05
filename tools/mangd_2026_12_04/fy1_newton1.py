@@ -173,7 +173,7 @@ UPPG = [
        S(NEWTON1 + ' längs rälsen', M('F_{\\text{drag}}=F_{\\text{luft}}+F_{\\text{rull}}')),
        S('Lös ut \\(F_{\\text{rull}}=F_{\\text{drag}}-F_{\\text{luft}}\\)', M('F_{\\text{rull}}=48\\ \\text{kN}-30\\ \\text{kN}=18\\ \\text{kN}'))],
       'Rullmotståndet är 18 kN.', 'Farten är konstant. Vilka krafter bakåt måste tillsammans vara lika stora som kraften framåt?', 2,
-      fig_tag(), raknare=False, formaga=('procedur', 'begrepp'), kg='Svara i kN.'),
+      fig_tag(), raknare=False, formaga=('procedur', 'begrepp')),
     U('kraften i gungans kedjor', SNORE,
       '<p>Ett barn med massan 28 kg sitter stilla på en gunga. Gungan hänger i två vertikala kedjor. Bortse från gungans egen massa.</p>{FIG}'
       '<p>Hur stor kraft verkar i varje kedja?</p>',
@@ -213,7 +213,7 @@ UPPG = [
        S(FG, M('F_{\\text{luft}}=5{,}0\\cdot10^{-5}\\ \\text{kg}\\cdot9{,}82\\ \\text{m/s}^2'), M('F_{\\text{luft}}\\approx4{,}9\\cdot10^{-4}\\ \\text{N}'),
          M('F_{\\text{luft}}\\approx0{,}49\\ \\text{mN}'))],
       'Luftmotståndet är ungefär 0,49 mN.', 'Vad betyder konstant fart för krafterna på droppen? Tänk på att massan står i gram.', 2,
-      fig_droppe(), formaga=('procedur', 'begrepp'), kg='Svara i mN.'),
+      fig_droppe(), formaga=('procedur', 'begrepp')),
     U('krafterna på en låda på ett lastbilsflak', RITA,
       '<p>En låda står på flaket till en lastbil. Lastbilen kör med konstant fart på en rak och plan väg, och lådan glider inte. '
       'Bortse från luftmotstånd.</p>{FIG}<p>Vilka krafter verkar på lådan?</p>',

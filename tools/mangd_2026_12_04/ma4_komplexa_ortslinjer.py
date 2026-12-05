@@ -63,7 +63,7 @@ def fig_fyr():
 
 
 def fig_ljus():
-    return plan(-5, 3, -2, 6, lambda X, Y: cirkel(X, Y, -1, 2, 3, ROD, None, '6 4', 1.8) + prick(X, Y, -1, 2, 'fyr', 8, 16, ROD)
+    return plan(-5, 3, -2, 6, lambda X, Y: cirkel(X, Y, -1, 2, 3, ROD, None, '6 4', 1.8) + prick(X, Y, -1, 2, 'fyr', -8, 16, ROD, 'end')
                 + prick(X, Y, 1, 4, 'båt 1 + 4i', 8, -8, BLA),
                 'En fyr i punkten −1 + 2i med en streckad cirkel med radien 3 och en båt i punkten 1 + 4i.')
 

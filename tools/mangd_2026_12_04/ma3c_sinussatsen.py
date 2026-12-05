@@ -140,7 +140,7 @@ UPPG = [
        S('Jämför radien med \\(h\\) och med \\(AC\\)', M('4{,}6&lt;6{,}0&lt;8{,}0'),
          P('Radien är större än \\(h\\), så bågen når vinkelbenet. Radien är mindre än \\(AC\\), så båda skärningspunkterna '
            'ligger på samma sida om \\(A\\) som vinkelbenet.'))],
-      'Två punkter, det vill säga två olika trianglar.',
+      '2 punkter, det vill säga två olika trianglar.',
       'Bestäm det kortaste avståndet från \\(C\\) till vinkelbenet. Jämför det och \\(AC\\) med radien.', 2,
       fig_passare(), formaga=('begrepp', 'procedur'), kg='Svara med ett heltal.'),
     U('mobilmast som inte når vägen', ANT,
@@ -152,7 +152,7 @@ UPPG = [
        S('Närmaste punkten ligger längre bort än räckvidden \\(3{,}0\\) km', M('3{,}2&gt;3{,}0'),
          P('Vägen kommer aldrig närmare masten än 3,2 km. Ingen punkt på vägen ligger exakt 3,0 km från masten, '
            'och sinussatsen skulle här ge \\(\\sin B&gt;1\\).'))],
-      'Ingen punkt.', 'Hur nära masten kommer vägen som närmast?', 2,
+      '0 punkter. Cirkelbågen når inte vinkelbenet.', 'Hur nära masten kommer vägen som närmast?', 2,
       fig_mast(), formaga=('begrepp', 'procedur'), kg='Svara med ett heltal.'),
     U('den trubbiga vinkeln fungerar inte', TV,
       '<p>I triangeln \\(ABC\\) är \\(A=48^\\circ\\), \\(a=11\\) cm och \\(b=6{,}2\\) cm.</p>{FIG}<p>Bestäm vinkeln \\(B\\).</p>',
@@ -181,7 +181,7 @@ UPPG = [
        S('Slå in \\(9{,}0\\cdot\\sin42^\\circ\\) på räknaren', M('BC\\approx6{,}0\\ \\text{cm}'),
          P('Med en kortare sida når \\(BC\\) inte fram, och med en något längre sida finns det två lägen för \\(B\\).'))],
       '\\(BC\\approx6{,}0\\) cm', 'Sidan \\(BC\\) är då det kortaste avståndet från \\(C\\) till vinkelbenet.', 2,
-      fig_rat(), formaga=('begrepp', 'procedur'), kg='Svara i cm. Avrunda till en decimal.'),
+      fig_rat(), formaga=('begrepp', 'procedur'), kg='Avrunda till en decimal.'),
     U('vilka mått som ger två trianglar', ANT,
       '<p>I fyra uppgifter är vinkeln \\(A\\), sidan \\(b\\) och sidan \\(a\\) mitt emot vinkeln \\(A\\) givna.</p>'
       '<p>Avgör vilket av fallen nedan som ger två olika trianglar.</p>',

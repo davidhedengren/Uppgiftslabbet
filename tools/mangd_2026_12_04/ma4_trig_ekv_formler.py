@@ -73,7 +73,7 @@ UPPG = [
       Num(2),
       [S('\\(\\sin x\\) ligger alltid mellan \\(-1\\) och 1', P('\\(\\sin x=-3\\) är omöjligt och ger inga lösningar.')),
        S('\\(\\sin x=\\dfrac12\\) ger två vinklar i ett varv', M('x=30^\\circ\\quad\\text{eller}\\quad x=180^\\circ-30^\\circ=150^\\circ'))],
-      'Två lösningar: \\(x=30^\\circ\\) och \\(x=150^\\circ\\).', 'Kan \\(\\sin x\\) vara \\(-3\\)? Hur många vinklar i ett varv har sinusvärdet \\(\\frac12\\)?', 1,
+      '2 lösningar: \\(x=30^\\circ\\) och \\(x=150^\\circ\\).', 'Kan \\(\\sin x\\) vara \\(-3\\)? Hur många vinklar i ett varv har sinusvärdet \\(\\frac12\\)?', 1,
       raknare=False, formaga=('begrepp',), kg='Svara med ett heltal.'),
     U('skriva om till bara sin x', AS,
       '<p>Ekvationen \\(2\\cos^2x+\\sin x-1=0\\) ska skrivas om så att bara \\(\\sin x\\) ingår.</p>'
@@ -139,6 +139,6 @@ UPPG = [
                                                  '\\(360^\\circ\\). Den sista ingår inte i intervallet.')),
        S('Kontroll med faktorisering', M('\\sin x\\,(2\\cos x-1)=0'),
          P('\\(\\sin x=0\\) ger \\(0^\\circ\\) och \\(180^\\circ\\), och \\(\\cos x=\\frac12\\) ger \\(60^\\circ\\) och \\(300^\\circ\\).'))],
-      'Fyra lösningar.', 'Räkna skärningspunkterna. Ingår \\(x=360^\\circ\\)?', 1,
+      '4 lösningar.', 'Räkna skärningspunkterna. Ingår \\(x=360^\\circ\\)?', 1,
       fig_tva_grafer(), raknare=False, formaga=('begrepp',), kg='Svara med ett heltal.'),
 ]

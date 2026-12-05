@@ -100,7 +100,7 @@ UPPG = [
       [S(LUT, M("T'=-0{,}1\\cdot(80-20)=-0{,}1\\cdot60=-6")),
        S('Tolka tecknet', P('Temperaturen sjunker med 6 °C per minut just då. Ju närmare rummets 20 °C, desto långsammare svalnar kaffet.'))],
       'Temperaturen ändras med \\(-6\\) °C/min (den sjunker 6 °C per minut).', 'Sätt in \\(T=80\\) i högerledet.', 1,
-      None, raknare=False, formaga=('procedur', 'modellering'), kg='Svara i °C/min. En temperatur som sjunker har negativ ändringstakt.'),
+      None, raknare=False, formaga=('procedur', 'modellering'), kg='En temperatur som sjunker har negativ ändringstakt.'),
     U('ett Eulersteg för en befolkning', EULER,
       "<p>En befolkning \\(P\\) växer enligt \\(P'=0{,}02P\\), där \\(t\\) mäts i år. Vid \\(t=0\\) är \\(P=500\\).</p>"
       '<p>Använd ett Eulersteg med steglängden 1 år för att uppskatta befolkningen efter ett år.</p>',
@@ -117,7 +117,7 @@ UPPG = [
        S('Första steget, från \\(t=0\\)', M("V'=20-0{,}1\\cdot100=10"), M('V(2)\\approx100+2\\cdot10=120')),
        S('Andra steget, från \\(t=2\\)', M("V'=20-0{,}1\\cdot120=8"), M('V(4)\\approx120+2\\cdot8=136'))],
       'Volymen är ungefär 136 liter efter 4 minuter.', 'Räkna ny lutning i början av varje steg.', 2,
-      None, raknare=False, formaga=('procedur', 'modellering'), kg='Svara i liter.'),
+      None, raknare=False, formaga=('procedur', 'modellering')),
     U('antal steg från x = 1 till x = 3', EULER,
       '<p>Med Eulers metod ska man gå från \\(x=1\\) till \\(x=3\\) med steglängden \\(h=0{,}25\\).</p><p>Hur många steg behövs?</p>',
       Antal(8),
@@ -153,5 +153,5 @@ UPPG = [
       [S("Farten slutar ändras när \\(v'=0\\)", M('10-0{,}2v=0\\ \\Rightarrow\\ v=\\frac{10}{0{,}2}=50')),
        S('Tolka riktningsfältet', P("När \\(v&lt;50\\) är \\(v'&gt;0\\), så farten ökar mot 50 m/s. Riktningsstrecken är vågräta längs linjen \\(v=50\\)."))],
       'Farten närmar sig 50 m/s.', "Vad gäller för \\(v'\\) när farten inte längre ändras?", 2,
-      None, raknare=False, formaga=('begrepp', 'modellering'), kg='Svara i m/s.'),
+      None, raknare=False, formaga=('begrepp', 'modellering')),
 ]

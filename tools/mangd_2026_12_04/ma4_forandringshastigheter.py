@@ -133,7 +133,7 @@ UPPG = [
          P('Det är 2 cm per minut.'))],
       'Vattennivån stiger med 0,02 m/min, det vill säga 2 cm/min.',
       'Skriv volymen som bottenarea gånger höjd. Hur hänger \\(dV/dt\\) ihop med \\(dh/dt\\)?', 1,
-      fig_pool(), formaga=('procedur',), kg='Svara i m/min eller cm/min.'),
+      fig_pool(), formaga=('procedur',)),
     U('temperaturen utanför ett flygplan', F,
       '<p>Upp till 11 km höjd kan temperaturen beskrivas med \\(T=15-0{,}0065h\\), där \\(T\\) är i °C och \\(h\\) är '
       'höjden i meter. Ett flygplan stiger så att höjden ökar med 8 m/s.</p>{FIG}<p>Bestäm hur snabbt temperaturen utanför flygplanet ändras.</p>',
@@ -143,7 +143,7 @@ UPPG = [
          P('Minustecknet betyder att det blir kallare, ungefär 3 °C per minut.'))],
       '\\(\\dfrac{dT}{dt}=-0{,}052\\) °C/s, det vill säga temperaturen sjunker med 0,052 °C per sekund.',
       'Hur mycket ändras temperaturen per meter? Hur många meter stiger planet per sekund?', 1,
-      fig_flyg(), formaga=('procedur', 'begrepp'), kg='Svara i °C/s. Ange tecken: negativt om temperaturen sjunker.'),
+      fig_flyg(), formaga=('procedur', 'begrepp'), kg='En temperatur som sjunker har negativ ändringstakt.'),
     U('ugnens uppvärmning i Fahrenheit', F,
       '<p>Temperaturen i en ugn stiger med 4 °C per minut. Ugnens display kan också visa temperaturen i grader Fahrenheit, '
       'och sambandet är \\(F=1{,}8C+32\\).</p>{FIG}<p>Bestäm hur snabbt temperaturen stiger i °F per minut.</p>',
@@ -153,7 +153,7 @@ UPPG = [
        S('Kedjeregeln: \\(\\dfrac{dF}{dt}=\\dfrac{dF}{dC}\\cdot\\dfrac{dC}{dt}\\)', M('\\frac{dF}{dt}=1{,}8\\cdot4=7{,}2\\ \\text{°F/min}'))],
       'Temperaturen stiger med 7,2 °F per minut.',
       'Lutningen i grafen säger hur många °F en ändring på 1 °C motsvarar.', 1,
-      fig_fahrenheit(), raknare=False, formaga=('procedur', 'begrepp'), kg='Svara i °F/min.'),
+      fig_fahrenheit(), raknare=False, formaga=('procedur', 'begrepp')),
     U('volymökning i en vas ur en graf', F,
       '<p>Grafen visar hur volymen \\(V\\) cm³ av vattnet i en vas beror på vattennivån \\(h\\) cm. Den röda linjen är '
       'tangenten då \\(h=10\\) och har lutningen 50 cm³/cm.</p>{FIG}'
@@ -164,7 +164,7 @@ UPPG = [
          P('Lutningen 50 betyder att en centimeter till av nivån rymmer ungefär 50 cm³ just där.'))],
       'Vatten hälls i med 20 cm³/s.',
       'Vad betyder tangentens lutning i den här grafen? Kombinera den med hur snabbt nivån stiger.', 1,
-      fig_vas(), raknare=False, formaga=('begrepp', 'procedur'), kg='Svara i cm³/s.'),
+      fig_vas(), raknare=False, formaga=('begrepp', 'procedur')),
     U('skuggans spets vid en gatlykta', F,
       '<p>En person går rakt bort från en gatlykta med farten 1,4 m/s. Med likformiga trianglar får man att skuggans längd är '
       '\\(s=0{,}6x\\), där \\(x\\) är personens avstånd till stolpen.</p>{FIG}'
@@ -175,7 +175,7 @@ UPPG = [
          P('Skuggan själv växer med \\(0{,}6\\cdot1{,}4=0{,}84\\) m/s, och den följer dessutom med personen.'))],
       'Skuggans spets rör sig med 2,24 m/s.',
       'Spetsen ligger längre bort än personen. Uttryck spetsens avstånd till stolpen med \\(x\\).', 2,
-      fig_skugga(), raknare=False, formaga=('procedur', 'problemlösning'), kg='Svara i m/s.'),
+      fig_skugga(), raknare=False, formaga=('procedur', 'problemlösning')),
     U('trycket i en cykelpump', F,
       '<p>I en cykelpump trycks luften ihop så långsamt att temperaturen inte ändras. Då gäller \\(p=\\dfrac{1200}{V}\\), där '
       '\\(p\\) är trycket i kPa och \\(V\\) är volymen i liter.</p>{FIG}'
@@ -187,7 +187,7 @@ UPPG = [
          P('Två negativa faktorer ger en positiv ökning av trycket, som väntat när luften trycks ihop.'))],
       'Trycket ökar med 37,5 kPa/s.',
       'Skriv \\(p=1200V^{-1}\\) och derivera. Vilket tecken har \\(dV/dt\\)?', 2,
-      fig_pump(), formaga=('procedur',), kg='Svara i kPa/s.'),
+      fig_pump(), formaga=('procedur',)),
     U('pizzadeg där diametern växer', F,
       '<p>En rund pizzadeg kavlas ut så att diametern ökar med 2 cm per minut.</p>{FIG}'
       '<p>Bestäm hur snabbt degens area ökar när diametern är 30 cm.</p>',
@@ -199,7 +199,7 @@ UPPG = [
          P('Samma svar fås med radien: \\(r=15\\) cm ökar med 1 cm/min, och \\(2\\pi r\\cdot1=30\\pi\\).'))],
       '\\(30\\pi\\approx94{,}2\\) cm²/min',
       'Skriv arean med diametern \\(d\\) i stället för radien, eller räkna om allt till radien först.', 2,
-      fig_pizza(), formaga=('procedur',), kg='Svara i cm²/min. Avrunda till en decimal.'),
+      fig_pizza(), formaga=('procedur',), kg='Avrunda till en decimal.'),
     U('effekten när spänningen ökar', F,
       '<p>Effekten i ett motstånd på 20 Ω är \\(P=\\dfrac{U^2}{20}\\), där \\(P\\) är i watt och \\(U\\) är spänningen i volt. '
       'Spänningen höjs med 0,5 V per sekund.</p>{FIG}<p>Bestäm hur snabbt effekten ökar när spänningen är 10 V.</p>',
@@ -209,5 +209,5 @@ UPPG = [
          P('Vid högre spänning ökar effekten snabbare, eftersom \\(dP/dU\\) växer med \\(U\\).'))],
       'Effekten ökar med 0,5 W/s.',
       'Hur mycket ändras effekten per volt just vid 10 V? Multiplicera med hur snabbt spänningen ändras.', 2,
-      fig_krets(), raknare=False, formaga=('procedur',), kg='Svara i W/s.'),
+      fig_krets(), raknare=False, formaga=('procedur',)),
 ]

@@ -84,7 +84,7 @@ UPPG = [
       "\\(u=\\ln x\\) och \\(v'=x\\).", 'Vilken av faktorerna går inte lätt att integrera?', 1,
       None, raknare=False, formaga=('begrepp',)),
     U('integralen som återstår efter ett steg', F,
-      '<p>En elev beräknar \\(\\displaystyle\\int x\\cos x\\,dx\\) med partiell integration och har kommit så här långt:</p>'
+      '<p>Leo beräknar \\(\\displaystyle\\int x\\cos x\\,dx\\) med partiell integration och har kommit så här långt:</p>'
       '<p>\\[\\int x\\cos x\\,dx=x\\sin x-\\int\\boxed{\\phantom{xx}}\\,dx\\]</p><p>Vilken funktion ska stå i rutan?</p>',
       Expr('sin(x)'),
       [S(PI, M("u=x,\\quad u'=1"), M("v'=\\cos x,\\quad v=\\sin x")),

@@ -140,7 +140,7 @@ test('Ma4 forandringshastigheter: 3.538–3.545 och svaren stämmer', () => {
   near(q2('3.543').rättSvar, (-1200 / 16) * -0.5, 1e-12, '3.543 cykelpump');
   near(q2('3.544').rättSvar, ((Math.PI * 30) / 2) * 2, 1e-12, '3.544 pizza');
   near(q2('3.545').rättSvar, ((2 * 10) / 20) * 0.5, 1e-12, '3.545 effekt');
-  assert.match(q2('3.539').kgInstruktion, /negativt/);
+  assert.match(q2('3.539').kgInstruktion, /negativ ändringstakt/);
 });
 
 test('Enheter i Kunskapsgymmets svarsinstruktioner har rätt skiftläge (2026-12-04)', () => {
@@ -1004,4 +1004,43 @@ test('Ma4 asinx_bcosx: 2.770–2.779 räknas om', () => {
   near(2 * s(60 + q('2.778').rättSvar), 2, 1e-12, '2.778');
   near(s(15) + c(15), Math.sqrt(6) / 2, 1e-12, '2.779');
   assert.equal(q('2.779').rättSvar, 'sqrt(6)/2');
+});
+
+test('Språk och figurer i alla mängduppgifter (kontroll 2026-12-05)', () => {
+  const banker = [['uppgifter.js', 'BANK'], ['uppgifter2.js', 'BANK2'], ['uppgiftermatf1.js', 'BANKMATF1'],
+    ['uppgiftermato1.js', 'BANKMATO1'], ['uppgiftermato2.js', 'BANKMATO2']];
+  let n = 0;
+  for (const [fil, namn] of banker) {
+    const B = bank(fil, namn);
+    assert.ok(Array.isArray(B), fil);
+    for (const q of B.filter((x) => x.tillagd === 'mängdträning 2026-12-04')) {
+      n++;
+      for (const f of ['En elev', 'digitalt verktyg', 'Svara ', 'Avrunda', 'decimal', 'värdesiffr', 'Sätt in']) {
+        assert.ok(!q.t.includes(f), `${fil} ${q.id}: ”${f}” i uppgiftstexten`);
+      }
+      if (fil.startsWith('uppgifter.') || fil === 'uppgifter2.js') assert.ok(!/från vila/.test(q.t), `${q.id} från vila`);
+      const enh = Array.isArray(q.svarEnhet) ? q.svarEnhet.some(Boolean) : Boolean(q.svarEnhet);
+      // Kunskapsgymmet skriver redan ”Svara i <enhet>” vid svarsrutan.
+      if (enh) assert.ok(!/Svara i|Ange temperaturen i/.test(q.kgInstruktion || ''), `${fil} ${q.id}: ${q.kgInstruktion}`);
+      for (const k of ['t', 's', 'ledtrad']) {
+        for (const m of (q[k] || '').matchAll(/\\\((.+?)\\\)|\\\[(.+?)\\\]/gs)) assert.ok(!/<[A-Za-z]/.test(m[0]), `${q.id} ${k} ${m[0]}`);
+      }
+    }
+  }
+  assert.ok(n >= 300, `mängduppgifter: ${n}`);
+  const MATO1 = bank('uppgiftermato1.js', 'BANKMATO1');
+  const MATO2 = bank('uppgiftermato2.js', 'BANKMATO2');
+  const MATF1 = bank('uppgiftermatf1.js', 'BANKMATF1');
+  const hit = (B, id) => B.find((x) => x.id === id && x.tillagd === 'mängdträning 2026-12-04');
+  // Ny text efter språkkontrollen.
+  assert.match(hit(MATF1, '3.379').t, /Använd GeoGebra\./);
+  assert.equal(hit(MATF1, '3.379').kgInstruktion, 'Avrunda till två decimaler.');
+  assert.ok(!('kgInstruktion' in hit(MATF1, '4.688')));
+  assert.ok(!hit(MATO2, '2.773').t.includes('Sätt in'));
+  // y-axeln ritas vid x = 0 när intervallet går över noll (gamla figurer hade den vid vänsterkanten).
+  assert.match(hit(MATO1, '3.1285').t, /<text x="169\.2" y="166\.6"[^>]*>−2<\/text>/);
+  assert.match(hit(MATO2, '1.718').s, /<text x="85\.6" y="161\.5"[^>]*>−1<\/text>/);
+  // Etiketter som krockade (granska-svg): 20 på y-axeln togs bort, gången fick ”y = 20”.
+  assert.match(hit(MATO2, '4.656').t, /gång y = 20/);
+  assert.match(hit(MATF1, '2.732').s, /Svar:<\/strong> 10 nya handskakningar/);
 });

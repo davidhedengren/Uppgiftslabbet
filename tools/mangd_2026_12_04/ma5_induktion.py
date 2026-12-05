@@ -88,7 +88,7 @@ UPPG = [
       [S('Den nya personen skakar hand med alla som redan är där', P('Det står tio personer i ringen, så det blir tio nya handskakningar.')),
        S('Kontroll med formeln: \\(H(11)-H(10)\\)', M('\\frac{11\\cdot10}{2}-\\frac{10\\cdot9}{2}=55-45=10'),
          P('Det är just detta som används i induktionssteget: \\(H(k+1)=H(k)+k\\).'))],
-      'Tio nya handskakningar.', 'Vilka skakar den nya personen hand med?', 1,
+      '10 nya handskakningar.', 'Vilka skakar den nya personen hand med?', 1,
       fig_hand(), raknare=False, formaga=('begrepp',), kg='Svara med ett heltal.'),
     U('algebran i handskakningssteget', DEL,
       '<p>Formeln \\(H(n)=\\dfrac{n(n-1)}{2}\\) för antalet handskakningar ska visas med induktion. I steget antar man att '

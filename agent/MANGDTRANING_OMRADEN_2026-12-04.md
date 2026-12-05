@@ -631,3 +631,26 @@ Området hade mest ”Bestäm amplituden” och ”Skriv på formen \(R\sin(x+v)
 | 2.779 | \(\sin15^\circ+\cos15^\circ\) exakt med \(\sqrt2\sin(x+45^\circ)\) | 2 | \(\frac{\sqrt6}2\) |
 
 2.772 och 2.773 tillåter räknare. Inga svar krockar med områdets äldre svar. Kontroll: KaTeX gav 0 fel och bankvalidatorn har inga anmärkningar på de nya id:na. Efter skärmdumpen bröts sju breda facitrader. Tre av dem klipptes av i bilden utan att den gamla breddkontrollen märkte det, och kontrollen mäter nu om formeln går utanför sin ruta. Dessutom skrevs \(0^\circ<v<90^\circ\) om med `\lt`, eftersom `<v` lästes som en HTML-tagg. Facit och ledtrådar är lästa i renderingen.
+
+## Full kontroll av alla mängduppgifter (2026-12-05)
+
+Användarens fråga: ”gör du alla kontroller med figurer, språk osv i de nya uppgifterna också?” Svar: tidigare inte fullt ut. Rendering, breddkontroll, KaTeX, validatorn och regressionstester kördes för varje område. Språkverktygen (`tools/sprak/konstigt.py`, `kvar.py`), stilguiden, `tools/granska-svg.js` och en vy i det riktiga Kunskapsgymmet kördes inte. Nu har alla 303 mängduppgifter gått igenom dem.
+
+**Språk** (`tools/sprak/mangd_sprak_2026-12-05.py`, 70 ändringar):
+- ”Svara i X.” stod i `kgInstruktion` fast kortet har `svarEnhet`. Kunskapsgymmet skriver redan ”Svara i X” vid svarsrutan, så raden dubblerades. Raden togs bort, ”… med två decimaler” blev ”Avrunda till två decimaler.” och 4.688 (Ma5) förlorade ”Ange temperaturen i °C.” Gradsvar utan `svarEnhet` behåller ”Svara i grader.”
+- ”En elev” fick namn (Fy2 2.637, 2.640; Ma5 3.365; Ma3c 2.1295, 2.1299). ”Digitalt verktyg” blev GeoGebra (Ma5 3.379, 3.380; Ma3c 2.1304, 2.1306, 2.1307). ”Från vila” blev ”från stillastående” i Fy2 3.615 och 3.619, även i figurernas beskrivning. Metodanvisningen ”Sätt in x = 0° …” togs bort ur frågan i Ma4 2.773.
+- Svarsrader med antal skrivs med siffror, så att de stämmer med `rättSvar`: Ma3c 4.613, 4.614, Ma4 1.714, 1.715, 1.719, 1.725, Ma5 2.732.
+- `kvar.py` flaggar ”lodrät asymptot” (2.744, 2.745, 2.765), men det är matematikens term och står kvar.
+
+**Figurer** (`granska-svg.js` med Chromium, 107 mängdfigurer med heuristiska fynd, alla bedömda i en bild):
+- Ma3c 3.1285 och Ma4 1.718 (facit) byggdes innan graffunktionen ritade y-axeln vid x = 0. y-axeln stod vid vänsterkanten fast intervallet går över noll, och det var fel. Figurerna byggdes om.
+- Ma4 4.672: ”fyr” krockade med ”2i” och ligger nu till vänster om punkten. Ma4 3.548: ”y = f(x)” låg på skalsiffran 5. Ma4 4.656: gånglinjen gick genom skalsiffran 20, som togs bort, och gången heter nu ”gång y = 20”. Ma4 1.713: ”x (m)” låg på landningspunkten, och x-axeln går nu till 30.
+- Övriga fynd är falsklarm: ljudvågor, rotationspilar och cirkelbanor tolkas som vinkelbågar (Fy2 2.634, 3.610, 1.143), etiketter korsar rutnätslinjer och kurvor går ut till grafens kant. Vinkelbågarna i Ma3c 4.611 och 4.616 sitter rätt.
+
+**Kunskapsgymmet:** 2.768, 2.773, 2.777, 4.688, 3.379 och 6.370 visades i den riktiga appen (index.html med kursens bank). ”Svara i …” står en gång vid rutan, kg-raden visar bara avrundningen och sidan har inga fel.
+
+**Skydd mot återfall:**
+- Byggskriptet har en språkspärr (`sprakkoll`). Den stoppar ”En elev”, ”digitalt verktyg”, svarsinstruktioner och ”Sätt in” i uppgiftstexten, och ”från vila” i fysik. Den stoppar också ”Svara i” i `kgInstruktion` när `svarEnhet` finns, och `<bokstav` i formler.
+- Modulerna har fått samma rättelser. En ombyggnad av varje modul ger nu exakt bankens uppgifter, vilket är kontrollerat för alla 303.
+- Regressionstest: ”Språk och figurer i alla mängduppgifter” i `tools/mangdtraning-omraden-2026-12-04.test.js`.
+- Rutinen för varje nytt område omfattar från och med nu också `konstigt.py`, `kvar.py`, `granska-svg.js`, klippkontrollen och vyn i Kunskapsgymmet.

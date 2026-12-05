@@ -154,7 +154,7 @@ UPPG = [
          P("\\(c'(t)>0\\) när \\(t<2\\) och \\(c'(t)<0\\) när \\(t>2\\). Grafen vänder alltså nedåt vid \\(t=2\\), som i figuren."))],
       'Koncentrationen är som högst efter 2 timmar.',
       'Derivera med produktregeln och bryt ut \\(e^{-0{,}5t}\\).', 2,
-      fig_lak(), raknare=False, formaga=('procedur', 'modellering'), kg='Svara i timmar.'),
+      fig_lak(), raknare=False, formaga=('procedur', 'modellering')),
     U('kaniner: startantal och antal på lång sikt', KAN,
       '<p>Antalet kaniner på en ö \\(t\\) år efter att de släpptes ut är</p>'
       '<p>\\[N(t)=\\frac{800}{1+7e^{-0{,}4t}}.\\]</p>'
@@ -248,7 +248,7 @@ UPPG = [
          P("\\(K'(v)<0\\) när \\(v<50\\) och \\(K'(v)>0\\) när \\(v>50\\). Kostnaden är då \\(K(50)=5+5=10\\) kr/km."))],
       'Kostnaden per km är lägst vid 50 km/h.',
       'Derivera och sätt derivatan lika med 0. Skriv \\(\\dfrac{250}{v}\\) som \\(250v^{-1}\\).', 2,
-      None, raknare=True, geogebra=True, formaga=('procedur', 'modellering'), kg='Svara i km/h.'),
+      None, raknare=True, geogebra=True, formaga=('procedur', 'modellering')),
     U('spegling mellan e^x och ln x, med figur', KAN,
       '<p>Graferna till \\(y=e^x\\) och \\(y=\\ln x\\) är spegelbilder av varandra i linjen \\(y=x\\). '
       'Punkten \\((2;\\,7{,}39)\\) ligger på grafen till \\(y=e^x\\).</p>{FIG}'

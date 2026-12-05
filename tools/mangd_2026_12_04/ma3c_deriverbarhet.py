@@ -110,7 +110,7 @@ UPPG = [
        S('Tolka svaret', P('Varje extra kilometer kostar 12 kr när resan är längre än 10 km. Vid 10 km själv är \\(K\\) inte '
                            'deriverbar, eftersom grafen har ett hörn där.'))],
       '\\(K\'(14)=12\\) kr/km', 'Derivatan på en rät sträcka är sträckans lutning.', 1,
-      fig_taxi(), raknare=False, formaga=('begrepp', 'procedur'), kg='Svara i kr/km.'),
+      fig_taxi(), raknare=False, formaga=('begrepp', 'procedur')),
     U('derivatan av en trappstegsfunktion', G,
       '<p>Grafen visar portot \\(P(x)\\) kronor för ett brev som väger \\(x\\) gram. Ofyllda punkter hör inte till grafen.</p>{FIG}'
       '<p>Bestäm \\(P\'(30)\\).</p>',
@@ -130,7 +130,7 @@ UPPG = [
        S('Tolka svaret', P('Cyklisten har farten 0,4 km/min, det vill säga 24 km/h. Under stoppet är \\(s\'(t)=0\\), och i '
                            '\\(t=4\\) och \\(t=6\\) har grafen hörn där \\(s\\) inte är deriverbar.'))],
       '\\(s\'(8)=0{,}4\\) km/min', 'Läs av två punkter på den räta sträcka som \\(t=8\\) ligger på.', 1,
-      fig_cykel(), raknare=False, formaga=('begrepp', 'procedur'), kg='Svara i km/min.'),
+      fig_cykel(), raknare=False, formaga=('begrepp', 'procedur')),
     U('när termostaten slår på värmen', G,
       '<p>Grafen visar temperaturen \\(T(t)\\) i ett rum \\(t\\) timmar efter midnatt. Vid en viss tidpunkt slår termostaten på '
       'värmen.</p>{FIG}<p>Bestäm den tidpunkt då \\(T\\) inte är deriverbar.</p>',
@@ -150,7 +150,7 @@ UPPG = [
                             'spets och \\(d\\) är inte deriverbar.'))],
       '\\(d\'(1)=-2\\) m/s och \\(d\'(5)=2\\) m/s',
       'Skriv \\(d(t)\\) utan absolutbelopp på var sida om den tidpunkt då hissen är vid våningen.', 2,
-      fig_hiss(), raknare=False, formaga=('procedur', 'begrepp'), kg='Svara i m/s.'),
+      fig_hiss(), raknare=False, formaga=('procedur', 'begrepp')),
     U('kontinuitet med en kubisk del', D,
       '<p>Funktionen \\(f\\) ges av \\(f(x)=x^3\\) för \\(x\\le1\\) och \\(f(x)=kx-2\\) för \\(x&gt;1\\).</p>{FIG}'
       '<p>Bestäm \\(k\\) så att grafen hänger ihop i \\(x=1\\).</p>',

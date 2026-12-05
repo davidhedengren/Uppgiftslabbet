@@ -123,7 +123,7 @@ UPPG = [
        S('Tolka tecknet och enheten', P('Efter 10 minuter sjunker temperaturen med ungefär 2,1 °C per minut.'))],
       "\\(T'(10)\\approx-2{,}12\\) °C/min. Temperaturen sjunker med ungefär 2,1 °C per minut efter 10 minuter.",
       'Vilken derivata har \\(e^{kt}\\)? Glöm inte att 20 är en konstant.', 1,
-      None, raknare=True, formaga=('procedur', 'modellering'), kg='Svara i °C/min med två decimaler.'),
+      None, raknare=True, formaga=('procedur', 'modellering'), kg='Avrunda till två decimaler.'),
     U('produktregeln i x = e', REG,
       '<p>Bestäm lutningen för tangenten till kurvan \\(y=x\\ln x\\) i punkten där \\(x=e\\).</p>',
       Num(2),
@@ -149,7 +149,7 @@ UPPG = [
        S('Sätt in \\(t=1\\)', M("c'(1)=\\frac{40-10}{5^2}=\\frac{30}{25}=1{,}2")),
        S('Tolka', P('En timme efter tabletten ökar koncentrationen med ungefär 1,2 mg/l per timme.'))],
       "\\(c'(1)=1{,}2\\) mg/l per timme.", 'Funktionen är en kvot. Vad är \\(u\\) och vad är \\(v\\)?', 2,
-      None, raknare=True, formaga=('procedur',), kg='Svara i mg/l per timme.'),
+      None, raknare=True, formaga=('procedur',)),
     U('maximipunkt ur grafen till derivatan', REG,
       "<p>Figuren visar grafen till derivatan \\(f'\\), inte till \\(f\\).</p>{FIG}<p>För vilket \\(x\\) har \\(f\\) en lokal maximipunkt?</p>",
       Num(4),
@@ -192,10 +192,10 @@ UPPG = [
          P('Ändpunkterna ger mindre vinst: \\(V(0)=-500\\) och \\(V(120)=-1580\\), medan \\(V(70)=3420\\).')),
        S('Med digitalt verktyg', P('Rita \\(V\\) i GeoGebra för \\(0\\le x\\le120\\) och använd Extrempunkt. Toppen ligger i \\((70,\\,3420)\\).'))],
       'Sågverket ska sälja 70 ton i månaden.', "Var är \\(V'(x)=0\\)? Ett digitalt verktyg kan också hitta grafens högsta punkt.", 2,
-      None, raknare=True, geogebra=True, formaga=('procedur', 'problemlösning'), kg='Svara i ton.'),
+      None, raknare=True, geogebra=True, formaga=('procedur', 'problemlösning')),
     U('när två bakteriekulturer är lika stora', DIG,
       '<p>Två bakteriekulturer växer i ett laboratorium. Efter \\(t\\) timmar innehåller den ena \\(N(t)=e^{0{,}5t}\\) tusen bakterier '
-      'och den andra \\(L(t)=t+3\\) tusen bakterier.</p>{FIG}<p>Efter hur lång tid är de lika stora? Använd ett digitalt verktyg.</p>',
+      'och den andra \\(L(t)=t+3\\) tusen bakterier.</p>{FIG}<p>Efter hur lång tid är de lika stora? Använd GeoGebra.</p>',
       Num(BAKT, 'h', 0.006),
       [S('Ställ upp ekvationen \\(N(t)=L(t)\\)', M('e^{0{,}5t}=t+3'),
          P('Ekvationen går inte att lösa exakt med logaritmer, eftersom \\(t\\) finns både i exponenten och utanför.')),
@@ -204,10 +204,10 @@ UPPG = [
        S('Kontroll', M('e^{0{,}5\\cdot3{,}85}\\approx6{,}85,\\qquad 3{,}85+3=6{,}85'),
          P('Det stämmer med figuren, där kurvan går förbi linjen mellan \\(t=3\\) och \\(t=4\\).'))],
       'De är lika stora efter ungefär 3,85 timmar.', 'Sätt \\(N(t)=L(t)\\) och låt verktyget hitta skärningspunkten.', 2,
-      fig_bakt(), raknare=True, geogebra=True, formaga=('procedur', 'modellering'), kg='Svara i timmar med två decimaler.'),
+      fig_bakt(), raknare=True, geogebra=True, formaga=('procedur', 'modellering'), kg='Avrunda till två decimaler.'),
     U('hur snabbt ett träd växer, logistisk modell', DIG,
       '<p>Höjden av ett träd \\(t\\) år efter planteringen beskrivs av</p><p>\\[h(t)=\\frac{25}{1+9e^{-0{,}3t}}\\ \\text{m}.\\]</p>'
-      '<p>Hur snabbt växer trädet 5 år efter planteringen? Använd ett digitalt verktyg.</p>',
+      '<p>Hur snabbt växer trädet 5 år efter planteringen? Använd GeoGebra.</p>',
       Num(TRAD, 'm/år', 0.006),
       [S("Tillväxthastigheten är derivatan \\(h'(5)\\)", P("Skriv in \\(h(t)\\) i GeoGebra och beräkna \\(h'(5)\\), till exempel med kommandot h'(5)."),
          M("h'(5)\\approx1{,}66")),
@@ -216,7 +216,7 @@ UPPG = [
          M("h'(t)=\\frac{25\\cdot2{,}7e^{-0{,}3t}}{(1+9e^{-0{,}3t})^2}=\\frac{67{,}5e^{-0{,}3t}}{(1+9e^{-0{,}3t})^2}"),
          M("h'(5)=\\frac{67{,}5e^{-1{,}5}}{(1+9e^{-1{,}5})^2}\\approx1{,}66"))],
       'Trädet växer ungefär 1,66 m per år efter 5 år.', 'Hur snabbt något växer är derivatan. Låt verktyget räkna ut den.', 1,
-      None, raknare=True, geogebra=True, formaga=('procedur', 'modellering'), kg='Svara i m/år med två decimaler.'),
+      None, raknare=True, geogebra=True, formaga=('procedur', 'modellering'), kg='Avrunda till två decimaler.'),
 ]
 
 # Tabellen i kedjeregeluppgiften läggs in i texten.

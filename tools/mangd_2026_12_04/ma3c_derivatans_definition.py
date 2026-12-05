@@ -115,7 +115,7 @@ UPPG = [
       'Sekantens lutning är 2.', 'Läs av koordinaterna för P och Q. Hur räknar du lutningen för en linje genom två punkter?', 1,
       fig_sekant(), raknare=False, formaga=('procedur', 'begrepp')),
     U('differenskvoter med allt mindre h', TOLK,
-      '<p>En elev räknar differenskvoten för \\(f(x)=x^3\\) i \\(a=2\\) med allt mindre \\(h\\) i ett kalkylprogram.</p>' + TAB
+      '<p>Nora räknar differenskvoten för \\(f(x)=x^3\\) i \\(a=2\\) med allt mindre \\(h\\) i ett kalkylprogram.</p>' + TAB
       + "<p>Vilket värde har \\(f'(2)\\)?</p>",
       Num(12),
       [S(DEFF.replace('(a', '(2').replace('f(a+h)-f(a)', 'f(2+h)-f(2)'),
@@ -156,7 +156,7 @@ UPPG = [
       'Medelfarten är 20,5 m/s.', 'Hur långt faller stenen mellan \\(t=2\\) och \\(t=2{,}1\\)? Dela med tiden.', 1,
       fig_sten(), raknare=True, formaga=('procedur', 'modellering')),
     U('ett vanligt fel vid insättningen', DEF,
-      "<p>En elev ska bestämma \\(f'(3)\\) för \\(f(x)=x^2\\) med derivatans definition. Eleven skriver \\(f(3+h)=3+h^2\\).</p>"
+      "<p>Hugo ska bestämma \\(f'(3)\\) för \\(f(x)=x^2\\) med derivatans definition. Eleven skriver \\(f(3+h)=3+h^2\\).</p>"
       '<p>Vad är fel?</p>',
       Alt([('Hela \\(3+h\\) ska kvadreras: \\((3+h)^2=9+6h+h^2\\).', True, 'Man sätter in \\(x=3+h\\) i \\(x^2\\), så hela summan kvadreras.'),
            ('Det ska vara \\(f(3)+f(h)=9+h^2\\).', False, 'Funktionsvärdet av en summa är inte summan av funktionsvärdena.'),

@@ -142,7 +142,7 @@ UPPG = [
        S(FOTON + ', lös ut \\(\\lambda=\\dfrac{hc}{E}\\)',
          M('\\lambda=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^{8}}{3{,}36\\cdot10^{-19}}\\ \\text{m}'), M('\\lambda\\approx5{,}9\\cdot10^{-7}\\ \\text{m}=590\\ \\text{nm}'))],
       'Våglängden är ungefär 590 nm.', 'Gör om energin till joule. Vilket samband kopplar fotonens energi till våglängden?', 2,
-      fig_natrium(), formaga=('procedur',), kg='Svara i nm.'),
+      fig_natrium(), formaga=('procedur',)),
     U('spektrallinjer från nivån n = 4', VATE,
       '<p>En väteatom är exciterad till nivån \\(n=4\\). Elektronen kan falla tillbaka till grundtillståndet i ett eller flera steg.</p>{FIG}'
       '<p>Hur många olika spektrallinjer kan bildas?</p>',
@@ -189,7 +189,7 @@ UPPG = [
        S(FOTON, M('E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^{8}}{4{,}05\\cdot10^{-7}}\\ \\text{J}'), M('E\\approx4{,}90\\cdot10^{-19}\\ \\text{J}')),
        S('Till elektronvolt: \\(1\\ \\text{eV}=1{,}602\\cdot10^{-19}\\) J', M('E=\\frac{4{,}90\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\ \\text{eV}\\approx3{,}1\\ \\text{eV}'))],
       'Fotonen har energin ungefär 3,1 eV.', 'Räkna först energin i joule och gör sedan om till elektronvolt.', 1,
-      fig_laser(), formaga=('procedur',), kg='Svara i eV.'),
+      fig_laser(), formaga=('procedur',)),
     U('vilken strålning en foton på 10,2 eV är', SPEKTRUM,
       '<p>När en väteatom faller från \\(n=2\\) till \\(n=1\\) sänds en foton med energin 10,2 eV ut.</p>'
       '<p>Vilken sorts strålning är det?</p>',

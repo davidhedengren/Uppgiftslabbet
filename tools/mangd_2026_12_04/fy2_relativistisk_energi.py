@@ -139,7 +139,7 @@ UPPG = [
        S('Omvandla till elektronvolt: \\(1\\ \\text{eV}=1{,}602\\cdot10^{-19}\\) J',
          M('E=\\frac{2{,}81\\cdot10^{-12}}{1{,}602\\cdot10^{-19}}\\ \\text{eV}\\approx1{,}8\\cdot10^7\\ \\text{eV}'), M('E\\approx18\\ \\text{MeV}'))],
       'Ungefär 18 MeV frigörs.', 'Räkna först energin i joule. Hur många joule är en elektronvolt?', 2,
-      fig_fusion(), formaga=('procedur',), kg='Svara i MeV.'),
+      fig_fusion(), formaga=('procedur',)),
     U('protonens fart ur totala energin', TOT,
       '<p>En proton i en accelerator har totala energin 1876 MeV.</p>{FIG}<p>Vilken fart har protonen?</p>',
       Num(math.sqrt(1 - (938.3 / 1876) ** 2), None, 0.006),
@@ -155,7 +155,7 @@ UPPG = [
        S(ETOT + ', lös ut \\(E_k=E-E_0\\)', M('E_k=1500-938{,}3\\approx560\\ \\text{MeV}'),
          P('Totala energin är viloenergin plus rörelseenergin.'))],
       'Rörelseenergin är ungefär 560 MeV.', 'Vilka två delar består totala energin av?', 1,
-      fig_proton_E(), formaga=('procedur', 'begrepp'), kg='Svara i MeV.'),
+      fig_proton_E(), formaga=('procedur', 'begrepp')),
     U('relativistisk mot klassisk rörelseenergi', TOT,
       '<p>En elektron har farten \\(0{,}90c\\).</p>{FIG}'
       '<p>Hur många gånger större är den relativistiska rörelseenergin än den klassiska \\(\\dfrac{mv^2}{2}\\)?</p>',

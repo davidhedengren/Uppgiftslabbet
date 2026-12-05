@@ -199,7 +199,7 @@ UPPG = [
        S(VAGEKV + ' på det djupa vattnet', M('f=\\frac{v_1}{\\lambda_1}=\\frac{0{,}40\\ \\text{m/s}}{0{,}080\\ \\text{m}}=5{,}0\\ \\text{Hz}')),
        S('Samma frekvens på det grunda vattnet: \\(\\lambda_2=\\dfrac{v_2}{f}\\)', M('\\lambda_2=\\frac{0{,}25\\ \\text{m/s}}{5{,}0\\ \\text{Hz}}=0{,}050\\ \\text{m}=5{,}0\\ \\text{cm}'))],
       'Våglängden på det grunda vattnet är 5,0 cm.', 'Vilken storhet är densamma på båda sidor om gränsen?', 2,
-      fig_tank(), formaga=('procedur',), kg='Svara i cm.'),
+      fig_tank(), formaga=('procedur',)),
     U('ljud runt ett hörn men inte ljus', BRYT,
       '<p>Du står i korridoren bredvid en öppen dörr. Inne i klassrummet spelar en högtalare musik. Du hör musiken men kan inte se högtalaren.</p>{FIG}'
       '<p>Varför böjer ljudet av runt dörröppningen men inte ljuset?</p>',
@@ -219,7 +219,7 @@ UPPG = [
        S('Amplitud: \\(A=\\dfrac{\\text{topp till dal}}{2}\\)', P('Amplituden är största utslaget från jämviktsläget, alltså från mitten till toppen.'),
          M('A=\\frac{30\\ \\text{cm}}{2}=15\\ \\text{cm}'))],
       'Amplituden är 15 cm.', 'Amplituden räknas från jämviktsläget, inte från dalen.', 2,
-      fig_amplitud(), raknare=False, formaga=('begrepp',), kg='Svara i cm.'),
+      fig_amplitud(), raknare=False, formaga=('begrepp',)),
     U('publikvågen på en arena', FORM,
       '<p>På en fotbollsarena gör publiken vågen. Vågen går 120 m runt läktaren på 6,0 s.</p>{FIG}<p>Bestäm vågens hastighet.</p>',
       Num(20, 'm/s', 0),
@@ -229,12 +229,12 @@ UPPG = [
       'Vågen har hastigheten 20 m/s.', 'Vågen flyttar sig en viss sträcka på en viss tid.', 1,
       fig_arena(), raknare=False, formaga=('procedur',)),
     U('hastigheten för en våg i en slinky', FORM,
-      '<p>En elev för handen fram och tillbaka i ena änden av en slinky 3,0 gånger per sekund. Avståndet mellan två förtätningar '
+      '<p>Sara för handen fram och tillbaka i ena änden av en slinky 3,0 gånger per sekund. Avståndet mellan två förtätningar '
       'är 25 cm.</p>{FIG}<p>Bestäm vågens hastighet.</p>',
       Num(0.75, 'm/s', 0),
       [givet('\\(f=3{,}0\\) Hz, \\(\\lambda=0{,}25\\) m (avståndet mellan två förtätningar). Sökt: \\(v\\).'),
        S(VAGEKV, M('v=3{,}0\\ \\text{Hz}\\cdot0{,}25\\ \\text{m}=0{,}75\\ \\text{m/s}'),
          P('Vågen är longitudinell: slingorna rör sig fram och tillbaka längs slinkyn.'))],
       'Vågen har hastigheten 0,75 m/s.', 'Vad motsvarar våglängden i en longitudinell våg?', 1,
-      fig_slinky(), formaga=('procedur',), kg='Svara i m/s.'),
+      fig_slinky(), formaga=('procedur',)),
 ]

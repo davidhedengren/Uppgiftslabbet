@@ -80,7 +80,7 @@ UPPG = [
       [givet('Egentid \\(\\Delta t_0=4{,}0\\) ns (mätt i sonden, där pulserna skickas ut), \\(v=0{,}50c\\). Sökt: \\(\\Delta t\\) enligt jorden.'),
        S(TD, M('\\Delta t=\\frac{4{,}0\\ \\text{ns}}{\\sqrt{1-0{,}50^2}}=\\frac{4{,}0\\ \\text{ns}}{0{,}866}\\approx4{,}6\\ \\text{ns}'))],
       'Det går ungefär 4,6 ns mellan pulserna enligt jorden.', 'Vilken klocka är i vila i förhållande till pulserna?', 1,
-      fig_sond(), formaga=('procedur',), kg='Svara i ns.'),
+      fig_sond(), formaga=('procedur',)),
     U('vilken tid jorden kan mäta', TOLKA,
       '<p>En astronaut i ett rymdskepp som rör sig snabbt förbi jorden mäter att hon kokar ägg i 10 minuter. '
       'Från jorden mäts hur länge äggkokningen pågår.</p><p>Vilket värde kan man få från jorden?</p>',
@@ -101,7 +101,7 @@ UPPG = [
        S('Tidsdilatation med gammafaktorn: \\(\\Delta t=\\gamma\\,\\Delta t_0\\)', M('\\Delta t=29{,}3\\cdot2{,}2\\ \\mu\\text{s}\\approx64\\ \\mu\\text{s}'),
          P('Myonerna lever nästan 30 gånger längre i laboratoriet än i vila.'))],
       'Medellivslängden är ungefär 64 µs i laboratoriet.', 'Gammafaktorn är kvoten mellan de två tiderna.', 1,
-      fig_ring(), formaga=('procedur',), kg='Svara i µs.'),
+      fig_ring(), formaga=('procedur',)),
     U('farten ur en film som tar längre tid', GAMMA,
       '<p>En astronaut tittar på en film som är 60 minuter lång. Enligt klockor på jorden tar filmen 90 minuter.</p>'
       '<p>Vilken fart har rymdskeppet i förhållande till jorden?</p>',
@@ -121,7 +121,7 @@ UPPG = [
        S(TD + ', lös ut \\(\\Delta t_0\\)', P('Besättningen är med vid både avfärd och ankomst och mäter egentiden.'),
          M('\\Delta t_0=\\Delta t\\sqrt{1-0{,}90^2}'), M('=4{,}67\\ \\text{år}\\cdot0{,}436\\approx2{,}0\\ \\text{år}'))],
       'a) Ungefär 4,7 år enligt jorden. b) Ungefär 2,0 år enligt besättningen.', 'Räkna först tiden enligt jorden med \\(t=s/v\\).', 2,
-      fig_resa(), formaga=('procedur', 'modellering'), kg='Svara i år.'),
+      fig_resa(), formaga=('procedur', 'modellering')),
     U('hur långt pioner hinner i en stråle', EGEN,
       '<p>Pioner bildas i ett strålrör och rör sig med farten \\(0{,}95c\\). En pion i vila har medellivslängden 26 ns.</p>{FIG}'
       '<p>Hur lång sträcka hinner en pion i genomsnitt färdas i röret innan den sönderfaller?</p>',
@@ -142,7 +142,7 @@ UPPG = [
        S('Puls: antal slag delat med tiden', M('\\frac{60\\ \\text{slag}}{1{,}67\\ \\text{min}}=36\\ \\text{slag/min}'),
          P('Allt i skeppet går långsammare sett från jorden, även hjärtat.'))],
       'Pulsen är 36 slag per minut enligt jorden.', 'Hur lång tid tar 60 hjärtslag enligt jorden?', 2,
-      None, formaga=('procedur', 'begrepp'), kg='Svara i slag per minut.'),
+      None, formaga=('procedur', 'begrepp')),
     U('en timme ombord vid 0,10c', GAMMA,
       '<p>Ett rymdskepp rör sig med farten \\(0{,}10c\\) i förhållande till jorden. Ombord går det 1,0 timme.</p>'
       '<p>Hur många sekunder längre än en timme går det enligt klockor på jorden?</p>',

@@ -86,7 +86,7 @@ UPPG = [
        S('Skillnaden är \\(2R\\)', M('33-7=26'), P('Det är hjulets diameter.'))],
       'Skillnaden är 26 m, vilket är hjulets diameter.',
       'Skriv \\(12\\sin x-5\\cos x\\) som \\(R\\sin(x+v)\\). Du behöver bara \\(R\\).', 2,
-      None, raknare=False, formaga=('procedur', 'modellering'), kg='Svara i meter.'),
+      None, raknare=False, formaga=('procedur', 'modellering')),
     U('vattennivå: när är den högst, omskrivning given', OM,
       '<p>Vattennivån i en hamn i förhållande till medelnivån är \\(h(x)=12\\sin x+5\\cos x\\) dm, där \\(x\\) är en vinkel '
       'i grader som växer med tiden. Det gäller att</p><p>\\[12\\sin x+5\\cos x=13\\sin(x+22{,}6^\\circ).\\]</p>'
@@ -108,8 +108,7 @@ UPPG = [
       'Använd additionsformeln för \\(\\sin(x+v)\\).', 2,
       None, raknare=True, formaga=('procedur',), kg='Ange a och b med två decimaler.'),
     U('flerval: pröva omskrivningar med x = 0', OM,
-      '<p>Moa har skrivit om \\(3\\sin x+4\\cos x\\) på fyra sätt. Vilken omskrivning stämmer? '
-      'Sätt in \\(x=0^\\circ\\) i båda uttrycken och jämför.</p>',
+      '<p>Moa har skrivit om \\(3\\sin x+4\\cos x\\) på fyra sätt. Vilken omskrivning stämmer?</p>',
       Alt([('\\(5\\sin(x+53{,}1^\\circ)\\)', True, '\\(5\\sin53{,}1^\\circ\\approx4{,}00\\), samma som \\(3\\sin0^\\circ+4\\cos0^\\circ=4\\).'),
            ('\\(5\\sin(x+36{,}9^\\circ)\\)', False, '\\(5\\sin36{,}9^\\circ\\approx3{,}00\\), men värdet ska vara 4. Vinkeln hör till \\(4\\sin x+3\\cos x\\).'),
            ('\\(5\\sin(x-53{,}1^\\circ)\\)', False, '\\(5\\sin(-53{,}1^\\circ)\\approx-4{,}00\\). Tecknet blir fel.'),
@@ -154,7 +153,7 @@ UPPG = [
        S('Jämför med figuren', P('Kurvans lägsta punkter ligger strax under 0,75 m.'))],
       'Det minsta avståndet är 0,7 m.',
       'Skriv \\(0{,}3\\sin x-0{,}4\\cos x\\) som \\(R\\sin(x+v)\\). Vilket är det minsta värdet av sinus?', 2,
-      fig_gunga(), raknare=False, formaga=('procedur', 'modellering'), kg='Svara i meter.'),
+      fig_gunga(), raknare=False, formaga=('procedur', 'modellering')),
     U('växthus: största och minsta temperatur', SUM,
       '<p>Temperaturen i ett växthus är \\(T(x)=22+4\\sin(x+25^\\circ)\\) °C, där \\(x\\) är en vinkel i grader som växer '
       'med tiden under dygnet. Bestäm den högsta och den lägsta temperaturen.</p>',
@@ -164,7 +163,7 @@ UPPG = [
          P('Fasvinkeln \\(25^\\circ\\) påverkar bara när det är varmast, inte hur varmt det blir.'))],
       'Högsta temperaturen är 26 °C och lägsta 18 °C.',
       'Vilket är det största och det minsta värdet av sinus?', 1,
-      None, raknare=False, formaga=('begrepp',), kg='Svara i °C.'),
+      None, raknare=False, formaga=('begrepp',)),
     U('fasvinkeln ur en graf, med figur', SUM,
       '<p>Figuren visar grafen till \\(y=2\\sin(x+v)\\), där \\(0^\\circ\\lt v\\lt90^\\circ\\). '
       'Grafen har sitt största värde i punkten \\((60^\\circ,\\,2)\\).</p>{FIG}<p>Bestäm \\(v\\).</p>',

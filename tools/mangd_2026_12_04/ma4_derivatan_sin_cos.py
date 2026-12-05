@@ -89,7 +89,7 @@ UPPG = [
       [S(KEDJA, M("h'(t)=1{,}2\\cdot0{,}5\\cos(0{,}5t)=0{,}6\\cos(0{,}5t)")),
        S('Sätt in \\(t=0\\)', M("h'(0)=0{,}6\\cos0=0{,}6"), P('Vid midnatt stiger vattnet med 0,6 m per timme.'))],
       'Vattnet stiger med 0,6 m/h vid midnatt.', 'Förändringshastigheten är derivatan. Glöm inte den inre derivatan 0,5.', 1,
-      None, raknare=False, formaga=('procedur', 'modellering'), kg='Svara i m/h.'),
+      None, raknare=False, formaga=('procedur', 'modellering')),
     U('tangenten till sin x i x = π', F,
       '<p>Figuren visar grafen till \\(y=\\sin x\\) och tangenten i punkten \\((\\pi,\\ 0)\\).</p>{FIG}<p>Bestäm tangentens ekvation.</p>',
       Expr('y=-x+pi'),
@@ -120,5 +120,5 @@ UPPG = [
       [S(KEDJA, M("h'(t)=-18\\cdot(-0{,}2\\sin(0{,}2t))"), M("=3{,}6\\sin(0{,}2t)")),
        S('Sätt in \\(t=5\\) (räknaren i radianer)', M("h'(5)=3{,}6\\sin1\\approx3{,}6\\cdot0{,}841\\approx3{,}03"))],
       'Gondolen stiger med ungefär 3,03 m/s.', 'Derivera höjden. Ställ räknaren i radianer.', 2,
-      None, raknare=True, formaga=('procedur', 'modellering'), kg='Svara i m/s med två decimaler.'),
+      None, raknare=True, formaga=('procedur', 'modellering'), kg='Avrunda till två decimaler.'),
 ]

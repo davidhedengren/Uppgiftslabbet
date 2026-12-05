@@ -168,7 +168,7 @@ UPPG = [
       [givet('\\(r=0{,}12\\) m. Minutvisaren går ett varv på en timme: \\(T=3600\\) s. Sökt: farten \\(v\\).'),
        S(VF, M('v=\\frac{2\\pi\\cdot0{,}12\\ \\text{m}}{3600\\ \\text{s}}\\approx2{,}1\\cdot10^{-4}\\ \\text{m/s}'), M('v\\approx0{,}21\\ \\text{mm/s}'))],
       'Spetsen har farten ungefär 0,21 mm/s.', 'Hur lång tid tar ett varv för minutvisaren?', 1,
-      fig_klocka(), formaga=('procedur', 'modellering'), kg='Svara i mm/s.'),
+      fig_klocka(), formaga=('procedur', 'modellering')),
     U('när snöret går av', KRAFT,
       '<p>En boll svängs runt i ett snöre i en horisontell cirkel. Figuren visar rörelsen uppifrån, och bollen rör sig medurs. I punkten \\(P\\) går snöret av.</p>{FIG}'
       '<p>Vilken av banorna följer bollen, sedd uppifrån?</p>',

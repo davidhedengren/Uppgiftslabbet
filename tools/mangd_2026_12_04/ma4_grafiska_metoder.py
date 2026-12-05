@@ -172,7 +172,7 @@ UPPG = [
          P('Bredden är 1 h i alla trapets, så varje term multipliceras med 1.')),
        S('Summera trapetsen', M('E\\approx1{,}0+2{,}3+3{,}6+4{,}6+5{,}2=16{,}7'))],
       'Anläggningen ger ungefär 16,7 kWh.', 'Vad blir arean under en graf som visar kW mot tid i timmar? Vilken form har området mellan två mätpunkter?', 2,
-      fig_sol(), raknare=True, formaga=('procedur', 'modellering'), kg='Svara i kWh.'),
+      fig_sol(), raknare=True, formaga=('procedur', 'modellering')),
     U('för stor eller för liten rektangelsumma', GEO,
       '<p>Figuren visar en avtagande funktion \\(f\\). Arean under grafen mellan \\(x=0\\) och \\(x=4\\) uppskattas med fyra rektanglar. '
       'Varje rektangels höjd är funktionsvärdet i rektangelns vänstra kant.</p>{FIG}<p>Blir uppskattningen för stor eller för liten?</p>',

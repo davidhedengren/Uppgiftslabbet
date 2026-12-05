@@ -53,7 +53,7 @@ def fig_parabel():
 def fig_negativ():
     f = lambda x: 4 / 3 * (x - 1) * (x - 4)  # noqa: E731
     def extra(X, Y):
-        return text(X(5.15), Y(-1.2), 'y = f(x)', 14, 'end', BLA, True)
+        return text(X(4.2), Y(2.4), 'y = f(x)', 14, 'end', BLA, True)
     return med_skugga(380, 230, 0, 5.2, -3.6, 3.2, [(lambda x: f(x) if f(x) < 3.2 else None, BLA)], [(1, '1'), (2, '2'), (3, '3'), (4, '4'), (5, '5')],
                       [(-3, '−3'), (-2, '−2'), (-1, '−1'), (1, '1'), (2, '2'), (3, '3')], f, lambda x: 0, 1, 4,
                       'Grafen till y = f(x) ligger under x-axeln mellan x = 1 och x = 4. Området mellan grafen och x-axeln där är skuggat.', extra2=extra)

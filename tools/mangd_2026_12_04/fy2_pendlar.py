@@ -137,7 +137,7 @@ UPPG = [
       'Pendeln är ungefär 0,36 m lång.', 'Läs av hur lång tid det tar innan kurvan upprepar sig.', 2,
       fig_graf(), formaga=('procedur',)),
     U('längden ur en video med en halv period', PER,
-      '<p>En elev filmar en pendel. I videon går pendeln från det ena vändläget till det andra på 0,75 s.</p>{FIG}'
+      '<p>Oskar filmar en pendel. I videon går pendeln från det ena vändläget till det andra på 0,75 s.</p>{FIG}'
       '<p>Bestäm pendelns längd.</p>',
       Num(L(1.5), 'm', 0.001),
       [givet('Från ena vändläget till det andra är en halv period: \\(\\dfrac T2=0{,}75\\) s, så \\(T=1{,}5\\) s. Sökt: \\(L\\).'),
@@ -182,7 +182,7 @@ UPPG = [
        S('Lägesenergi: \\(E_p=mgh\\)', P('I vändlägena är farten noll, så all mekanisk energi är lägesenergi. Den är proportionell mot höjden.')),
        S('Andelen som försvunnit: \\(\\dfrac{h_1-h_2}{h_1}\\)', M('\\frac{12-10}{12}\\approx0{,}17=17\\ \\%'))],
       'Ungefär 17 % av energin har gått förlorad.', 'I vändlägena är all mekanisk energi lägesenergi. Hur beror den på höjden?', 2,
-      fig_hojder(), formaga=('procedur', 'begrepp'), kg='Svara i procent.'),
+      fig_hojder(), formaga=('procedur', 'begrepp')),
     U('svängningar för en kort och en lång pendel', PER,
       '<p>Två pendlar är 0,25 m och 1,0 m långa och svänger med små utslag. Den långa pendeln gör 10 hela svängningar.</p>{FIG}'
       '<p>Hur många hela svängningar gör den korta pendeln under samma tid?</p>',
