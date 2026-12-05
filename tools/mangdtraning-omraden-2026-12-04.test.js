@@ -753,3 +753,25 @@ test('Ma5 riktningsfalt_euler: 4.678–4.685 räknas om med Eulers metod och lut
   near(q5('4.684').rättSvar, euler((x, y) => x + y, 1, 3, 0.2, 1), 1e-9, '4.684');
   near(q5('4.685').rättSvar, 10 / 0.2, 1e-9, '4.685');
 });
+
+test('Fy2 induktion: 3.623–3.630 räknas om med Φ = BA och |e| = NΔΦ/Δt', () => {
+  const qf = (id) => FY2V.find((x) => x.id === id);
+  for (let n = 623; n <= 630; n++) {
+    const q = qf(`3.${n}`);
+    assert.equal(q.omr, 'induktion', q.id);
+    assert.equal(q.tillagd, 'mängdträning 2026-12-04');
+    assert.ok([1, 2].includes(q.traningsniva), q.id);
+    assert.doesNotMatch(q.t, /[Vv]ågrät|[Ll]odrät/, q.id);
+  }
+  const ok = (id, v) => near(qf(id).rättSvar, v, qf(id).tolerans, id);
+  ok('3.623', 0.05 * Math.PI * 0.04 ** 2);
+  ok('3.624', ((1 * 9.0e-3) / 0.3) * 1000);
+  ok('3.625', (20 * 0.5 * 0.1 ** 2) / 0.4);
+  ok('3.626', (10 * 0.4e-3 * 8.0e-4) / 2.5e-6);
+  ok('3.627', ((400 * 2.5e-4) / 4.0) * 1000);
+  assert.match(qf('3.628').alternativ.find((a) => a.ratt).txt, /^Magneten bromsas/);
+  ok('3.629', (50 * 4.0e-4) / 0.1 / 2.0);
+  ok('3.630', ((0.8 * 30e-4) / 0.25) * 1000);
+  assert.equal(qf('3.624').svarEnhet, 'mV');
+  assert.equal(qf('3.627').svarEnhet, 'ms');
+});

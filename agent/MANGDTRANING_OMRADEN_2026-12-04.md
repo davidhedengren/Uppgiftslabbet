@@ -465,3 +465,20 @@ Området hade mest ”Använd Eulers metod med h = … för \(y'=x\pm y\)” och
 | 4.685 | Fallande föremål, \(v'=10-0{,}2v\): gränsfarten | riktningsfält | 2 | 50 m/s |
 
 Inga svar krockar med områdets äldre svar. Ingen uppgift kräver räknare. Kontroll: KaTeX gav 0 fel, riktningsfältet gjordes mörkare efter skärmdumpen och bankvalidatorn har inga anmärkningar på de nya id:na.
+
+## Fy 2, Induktion (`induktion`, 16 → 24 kort på nivå 1–2)
+
+Området hade många slingor där bara strömriktningen efterfrågas och flera ”flödet ändras med … på … s”. De nya korten tränar flöde genom en cirkulär yta, spänning ur en flödesgraf, en spole som dras ut ur ett fält, en trådlös mobilladdare, att lösa ut tiden, Lenz lag för en fallande magnet, inducerad ström med Ohms lag och en area som ändras i ett konstant fält.
+
+| Id | Sammanhang och vad som söks | Delmoment | Nivå | Svar |
+|---|---|---|---:|---|
+| 3.623 | Cirkulär ring, \(r=4{,}0\) cm, i 0,050 T: flödet | Faraday | 1 | \(2{,}5\cdot10^{-4}\) Wb |
+| 3.624 | Flödesgraf 0 → 9,0 mWb på 0,30 s: spänningen | Faraday | 1 | 30 mV |
+| 3.625 | Spole med 20 varv dras ut ur 0,50 T på 0,40 s | Faraday | 2 | 0,25 V |
+| 3.626 | Trådlös laddare: 10 varv, 8,0 cm², 0,40 mT på 2,5 µs | Faraday | 2 | 1,3 V |
+| 3.627 | 400 varv, \(\Delta\Phi=2{,}5\cdot10^{-4}\) Wb, 4,0 V: tiden | Faraday | 2 | 25 ms |
+| 3.628 | Flerval med figur: magnet som faller mot en kopparring | Lenz | 1 | bromsas |
+| 3.629 | 50 varv och 2,0 Ω: den inducerade strömmen | Faraday | 2 | 0,10 A |
+| 3.630 | Elastisk slinga i 0,80 T, 50 → 20 cm² på 0,25 s | Faraday | 2 | 9,6 mV |
+
+Svaren i mV och ms lagras i den enheten (`svarEnhet`) och enheten står i `kgInstruktion`. Inga svar krockar med områdets äldre svar. Kontroll: KaTeX gav 0 fel (en äldre varning finns kvar), två figurer justerades efter skärmdumpen (etiketter som krockade med fältprickarna) och bankvalidatorn har inga anmärkningar på de nya id:na.
