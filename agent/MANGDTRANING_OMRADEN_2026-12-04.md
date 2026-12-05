@@ -500,7 +500,7 @@ Området bestod nästan bara av ”Derivera …”. De nya korten tränar deriva
 
 Bara 2.759 kräver räknare (sinus i radianer). Inga svar krockar med områdets äldre svar. Kontroll: KaTeX gav 0 fel, två figurer justerades efter skärmdumpen (kurvan kapad vid \(2\pi\) och en etikett som krockade med tangenten), två långa facitrader bröts för mobil och bankvalidatorn har inga anmärkningar på de nya id:na.
 
-## Ma 3c, Numerisk derivering (`numerisk_derivering`, 28 → 36 kort på nivå 1–2)
+## Ma 3c, Numerisk derivering (`numerisk_derivering`, 16 → 24 kort på nivå 1–2)
 
 Området hade mest uppgifter av typen ”beräkna en differenskvot ur givna funktionsvärden”. De nya korten tränar symmetrisk differenskvot ur en tabell i två sammanhang (ugn och radiostyrd bil), val av bästa differenskvot (flerval), tangentens lutning avläst i en figur, derivatan med digitalt verktyg i en exponentiell tillväxt och ett avtagande förlopp, jämförelse mellan framåt- och symmetrisk kvot samt tolkning av ett negativt derivatavärde.
 
@@ -537,7 +537,7 @@ Området bestod nästan bara av ”Beräkna \(i^n\)”. Lektionen tar också upp
 
 Ingen uppgift kräver räknare. Inga svar krockar med områdets äldre svar. Kontroll: KaTeX gav 0 fel, två facitrubriker som bara var en formel fick text efter skärmdumpen och bankvalidatorn har inga anmärkningar på de nya id:na.
 
-## Ma 5, Repetition derivator (`repetition_derivator`, 18 → 28 kort på nivå 1–2)
+## Ma 5, Repetition derivator (`repetition_derivator`, 16 → 26 kort på nivå 1–2)
 
 Området hade mest abstrakta ”Funktionen \(f\) ges av … Bestäm …”. De nya korten har egna sammanhang och olika representationer: formel, figur, graf till derivatan, tabell och flerval. De tränar kedjeregeln, produktregeln och kvotregeln, tangentens ekvation, att läsa en extrempunkt ur grafen till \(f'\), störst vinst och två uppgifter med digitalt verktyg.
 
