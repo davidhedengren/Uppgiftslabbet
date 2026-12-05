@@ -941,3 +941,39 @@ test('flerdelssvar med enhet har svarEnhet per fält (6.370, 3.1284; rättat 202
   assert.deepEqual([...FY2.find((x) => x.id === '6.370').svarEnhet], ['år', 'år']);
   assert.deepEqual([...MATO1.find((x) => x.id === '3.1284').svarEnhet], ['m/s', 'm/s']);
 });
+
+test('Ma4 olika_grafer: 2.760–2.769 räknas om', () => {
+  const MATO2 = bank('uppgiftermato2.js', 'BANKMATO2');
+  const q = (id) => MATO2.find((x) => x.id === id);
+  for (let n = 760; n <= 769; n++) {
+    const u = q(`2.${n}`);
+    assert.equal(u.omr, 'olika_grafer', u.id);
+    assert.equal(u.tillagd, 'mängdträning 2026-12-04');
+    assert.ok([1, 2].includes(u.traningsniva), u.id);
+  }
+  const c = (t) => 20 * t * Math.exp(-0.5 * t);
+  let best = 0;
+  for (let i = 0; i <= 1000; i++) if (c(i / 100) > c(best)) best = i / 100;
+  near(best, q('2.760').rättSvar, 1e-9, '2.760');
+  const N = (t) => 800 / (1 + 7 * Math.exp(-0.4 * t));
+  assert.deepEqual([...q('2.761').rättSvar], [N(0), 800]);
+  const [antal, grans] = q('2.762').rättSvar;
+  assert.equal(80 + 4000 / antal, 100);
+  assert.equal(grans, 80);
+  const f = (x) => 2 + 1 / (x + 1);
+  assert.equal(f(0), 3);
+  assert.equal(q('2.763').alternativ.find((a) => a.ratt).txt, '\\(f(x)=2+\\dfrac{1}{x+1}\\)');
+  const [a, b] = q('2.764').rättSvar;
+  near(a * Math.exp(2 * b), 12, 1e-9, '2.764');
+  assert.equal(a, 3);
+  near(q('2.765').rättSvar[1], Math.log(3), 1e-12, '2.765');
+  assert.equal(q('2.765').rättSvar[0], -3);
+  for (const x of q('2.766').rättSvar) assert.ok(Math.abs((x * x - 4) / (x - 1)) < 1e-12, String(x));
+  assert.ok(q('2.767').alternativ.find((a2) => a2.ratt).txt.startsWith('\\(y=5e^{-0{,}2t}\\)'));
+  const K = (v) => v / 10 + 250 / v;
+  let vb = 30;
+  for (let v = 30; v <= 90; v += 0.01) if (K(v) < K(vb)) vb = v;
+  near(vb, q('2.768').rättSvar, 0.01, '2.768');
+  const [x9, y9] = q('2.769').rättSvar;
+  near(Math.log(x9), y9, 1e-3, '2.769');
+});

@@ -593,3 +593,22 @@ Området hade mest ”Alla funktioner … löser … Bestäm \(a\)”. De nya ko
 Bara 4.689 kräver räknare. Svaren 2, 12, 0,5 och 4 finns också i områdets äldre uppgifter (4.571, 4.321, 4.586, 4.570), men frågorna är olika. Flerdelssvar med enhet får sedan detta pass `svarEnhet` per fält (klassen `Flera` i `tools/mangd_2026_12_04/hjalp.py`), så att ”90 °C” godkänns i 4.688. Kontroll: KaTeX gav 0 fel och bankvalidatorn har inga anmärkningar på de nya id:na. Efter skärmdumpen bröts två breda facitrader, och i figuren i 4.692 flyttades en etikett och ett skalstreck som krockade med kurvan. Facit och ledtrådar är lästa i renderingen.
 
 **Rättelse 2026-12-05, enhet i flerdelssvar.** Kunskapsgymmet underkänner ett svar med enhet, till exempel ”2 m/s”, när kortet saknar `svarEnhet` (`enhetsJamforelse` returnerar då `false`). Två tidigare kort i passet hade enhet i frågan men inte i fälten: Fy2 6.370 (”år”) och Ma3c 3.1284 (”m/s”). De har fått `svarEnhet` per fält. Gradsvaren i flerdelskorten rättas med formatet `grader` och behövde ingen ändring.
+
+## Ma 4, Olika typer av grafer (`olika_grafer`, 16 → 26 kort på nivå 1–2)
+
+Området hade mest abstrakta ”Funktionen ges av … Bestäm extrempunkterna” på nivå 3. De nya korten har egna sammanhang och representationer: graf, två asymptoter i en figur, punkter på en exponentialkurva, en dämpad svängning och spegling i \(y=x\). De tränar extrempunkter med derivata, vågräta och lodräta asymptoter, nollställen och att känna igen en graf.
+
+| Id | Sammanhang och vad som söks | Nivå | Svar |
+|---|---|---:|---|
+| 2.760 | Läkemedel \(c(t)=20te^{-0{,}5t}\): när koncentrationen är högst, med figur | 2 | 2 h |
+| 2.761 | Kaniner \(N(t)=\frac{800}{1+7e^{-0{,}4t}}\): startantal och antal på lång sikt | 1 | 100 och 800 |
+| 2.762 | Medelkostnad per tröja \(K(x)=80+\frac{4000}x\): antal för 100 kr och gränsvärdet | 1 | 200 tröjor och 80 kr |
+| 2.763 | Flerval: graf med asymptoterna \(x=-1\) och \(y=2\), med figur | 2 | \(2+\frac1{x+1}\) |
+| 2.764 | \(f(x)=ae^{bx}\) genom \((0,3)\) och \((2,12)\), med figur | 2 | \(a=3,\ b=\ln2\approx0{,}693\) |
+| 2.765 | \(\ln(x+3)\): lodrät asymptot och skärning med \(y\)-axeln | 1 | \(x=-3\) och \(\ln3\approx1{,}10\) |
+| 2.766 | Nollställen till \(\frac{x^2-4}{x-1}\) | 1 | \(\pm2\) |
+| 2.767 | Flerval: kurvorna som begränsar en bilfjädrings svängning, med figur | 2 | \(y=\pm5e^{-0{,}2t}\) |
+| 2.768 | Lastbil \(K(v)=\frac v{10}+\frac{250}v\): billigaste farten (digitalt verktyg) | 2 | 50 km/h |
+| 2.769 | Spegling av \((2;\,7{,}39)\) från \(e^x\) till \(\ln x\), med figur | 1 | \((7{,}39;\,2)\) |
+
+2.764, 2.765 och 2.768 tillåter räknare; 2.768 har `geogebra: true`. Svaret 2 i 2.760 finns också i 2.636 (antal lösningar), men frågorna är olika. Kontroll: KaTeX gav 0 fel och bankvalidatorn har inga anmärkningar på de nya id:na. Efter skärmdumpen bröts en bred facitrad, läkemedelskurvan kortades så att den inte krockar med axelnamnet, skalsiffran −1 som låg på asymptoten togs bort och två etiketter i speglingsfiguren flyttades. Facit och ledtrådar är lästa i renderingen.
