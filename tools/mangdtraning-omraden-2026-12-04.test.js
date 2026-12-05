@@ -775,3 +775,24 @@ test('Fy2 induktion: 3.623–3.630 räknas om med Φ = BA och |e| = NΔΦ/Δt', 
   assert.equal(qf('3.624').svarEnhet, 'mV');
   assert.equal(qf('3.627').svarEnhet, 'ms');
 });
+
+test('Ma4 derivatan_sin_cos: 2.752–2.759 räknas om med derivatorna av sin och cos', () => {
+  for (let n = 752; n <= 759; n++) {
+    const q = q2(`2.${n}`);
+    assert.equal(q.omr, 'derivatan_sin_cos', q.id);
+    assert.equal(q.tillagd, 'mängdträning 2026-12-04');
+    assert.ok([1, 2].includes(q.traningsniva), q.id);
+  }
+  const P = Math.PI;
+  const pkt = { A: P / 4, B: P / 2, C: (3 * P) / 4, D: (7 * P) / 4 };
+  assert.deepEqual(Object.keys(pkt).filter((k) => Math.cos(pkt[k]) < -1e-9), [q2('2.752').alternativ.find((a) => a.ratt).txt]);
+  near(q2('2.753').rättSvar, -3 * Math.sin(P / 2), 1e-12, '2.753');
+  assert.equal(q2('2.754').alternativ.find((a) => a.ratt).txt, '\\(f(x)=\\sin x+\\cos x\\)');
+  near(q2('2.755').rättSvar, 1.2 * 0.5 * Math.cos(0), 1e-12, '2.755');
+  assert.equal(q2('2.756').rättSvar, 'y=-x+pi');
+  assert.equal(q2('2.757').rättSvar, '-sqrt(3)');
+  near(3 * Math.cos(P / 2) - 2 * Math.sin(P / 3), -Math.sqrt(3), 1e-12, '2.757');
+  assert.deepEqual([...q2('2.758').rättSvar].sort(), ['5*pi/6', 'pi/6']);
+  for (const x of [P / 6, (5 * P) / 6]) near(1 - 2 * Math.sin(x), 0, 1e-12, '2.758');
+  near(q2('2.759').rättSvar, 3.6 * Math.sin(1), 1e-9, '2.759');
+});

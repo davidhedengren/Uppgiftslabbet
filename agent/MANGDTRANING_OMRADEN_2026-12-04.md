@@ -482,3 +482,20 @@ Området hade många slingor där bara strömriktningen efterfrågas och flera �
 | 3.630 | Elastisk slinga i 0,80 T, 50 → 20 cm² på 0,25 s | Faraday | 2 | 9,6 mV |
 
 Svaren i mV och ms lagras i den enheten (`svarEnhet`) och enheten står i `kgInstruktion`. Inga svar krockar med områdets äldre svar. Kontroll: KaTeX gav 0 fel (en äldre varning finns kvar), två figurer justerades efter skärmdumpen (etiketter som krockade med fältprickarna) och bankvalidatorn har inga anmärkningar på de nya id:na.
+
+## Ma 4, Derivatan av sin och cos (`derivatan_sin_cos`, 16 → 24 kort på nivå 1–2)
+
+Området bestod nästan bara av ”Derivera …”. De nya korten tränar derivatans tecken i en graf, derivatans värde i en punkt, att känna igen en primitiv (flerval), förändringshastighet i två sammanhang (tidvatten och pariserhjul), tangentens ekvation med figur, exakta värden med inre derivata och nollställen till derivatan.
+
+| Id | Sammanhang och vad som söks | Nivå | Svar |
+|---|---|---:|---|
+| 2.752 | Flerval med graf: i vilken punkt på \(y=\sin x\) derivatan är negativ | 1 | C |
+| 2.753 | \(f(x)=3\cos x\): \(f'(\pi/2)\) | 1 | −3 |
+| 2.754 | Flerval: vilken funktion har derivatan \(\cos x-\sin x\) | 1 | \(\sin x+\cos x\) |
+| 2.755 | Tidvatten \(h(t)=1{,}2\sin(0{,}5t)\): hur snabbt vattnet stiger vid midnatt | 1 | 0,6 m/h |
+| 2.756 | Tangenten till \(y=\sin x\) i \((\pi,0)\), med figur | 2 | \(y=-x+\pi\) |
+| 2.757 | \(f(x)=\sin3x+\cos2x\): \(f'(\pi/6)\) exakt | 2 | \(-\sqrt3\) |
+| 2.758 | \(f(x)=x+2\cos x\): var \(f'(x)=0\) i \([0,\pi]\) | 2 | \(\pi/6\) och \(5\pi/6\) |
+| 2.759 | Pariserhjul \(h(t)=20-18\cos(0{,}2t)\): hur snabbt gondolen stiger vid \(t=5\) s | 2 | 3,03 m/s |
+
+Bara 2.759 kräver räknare (sinus i radianer). Inga svar krockar med områdets äldre svar. Kontroll: KaTeX gav 0 fel, två figurer justerades efter skärmdumpen (kurvan kapad vid \(2\pi\) och en etikett som krockade med tangenten), två långa facitrader bröts för mobil och bankvalidatorn har inga anmärkningar på de nya id:na.
