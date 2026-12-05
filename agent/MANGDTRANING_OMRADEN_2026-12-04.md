@@ -612,3 +612,22 @@ Området hade mest abstrakta ”Funktionen ges av … Bestäm extrempunkterna”
 | 2.769 | Spegling av \((2;\,7{,}39)\) från \(e^x\) till \(\ln x\), med figur | 1 | \((7{,}39;\,2)\) |
 
 2.764, 2.765 och 2.768 tillåter räknare; 2.768 har `geogebra: true`. Svaret 2 i 2.760 finns också i 2.636 (antal lösningar), men frågorna är olika. Kontroll: KaTeX gav 0 fel och bankvalidatorn har inga anmärkningar på de nya id:na. Efter skärmdumpen bröts en bred facitrad, läkemedelskurvan kortades så att den inte krockar med axelnamnet, skalsiffran −1 som låg på asymptoten togs bort och två etiketter i speglingsfiguren flyttades. Facit och ledtrådar är lästa i renderingen.
+
+## Ma 4, a sin x + b cos x (`asinx_bcosx`, 16 → 26 kort på nivå 1–2)
+
+Området hade mest ”Bestäm amplituden” och ”Skriv på formen \(R\sin(x+v)\)”. De nya korten använder omskrivningen till något: skillnaden mellan högsta och lägsta läge, var ett maximum ligger, en ekvation, ett exakt värde och fasvinkeln i en graf. De tränar också att gå baklänges med additionsformeln, att pröva en omskrivning genom att sätta in \(x=0^\circ\) och att perioden för \(3\sin2x+4\cos2x\) är \(180^\circ\).
+
+| Id | Sammanhang och vad som söks | Nivå | Svar |
+|---|---|---:|---|
+| 2.770 | Pariserhjul \(h=20+12\sin x-5\cos x\): skillnad mellan högsta och lägsta höjd | 2 | 26 m |
+| 2.771 | Vattennivå \(13\sin(x+22{,}6^\circ)\) given: \(x\) där den är högst | 2 | \(67{,}4^\circ\) |
+| 2.772 | \(10\sin(x+36{,}87^\circ)\) på formen \(a\sin x+b\cos x\) | 2 | \(a=8,\ b=6\) |
+| 2.773 | Flerval: pröva fyra omskrivningar av \(3\sin x+4\cos x\) med \(x=0^\circ\) | 1 | \(5\sin(x+53{,}1^\circ)\) |
+| 2.774 | \(\sqrt3\sin x+\cos x=1\) med given omskrivning \(2\sin(x+30^\circ)\) | 2 | \(0^\circ\) och \(120^\circ\) |
+| 2.775 | Amplitud och period för \(3\sin2x+4\cos2x\) | 2 | 5 och \(180^\circ\) |
+| 2.776 | Gunga \(d=1{,}2+0{,}3\sin x-0{,}4\cos x\): lägsta läget, med figur | 2 | 0,7 m |
+| 2.777 | Växthus \(T=22+4\sin(x+25^\circ)\): högsta och lägsta temperatur | 1 | 26 °C och 18 °C |
+| 2.778 | Graf till \(2\sin(x+v)\) med maximum i \((60^\circ,2)\): \(v\), med figur | 1 | \(30^\circ\) |
+| 2.779 | \(\sin15^\circ+\cos15^\circ\) exakt med \(\sqrt2\sin(x+45^\circ)\) | 2 | \(\frac{\sqrt6}2\) |
+
+2.772 och 2.773 tillåter räknare. Inga svar krockar med områdets äldre svar. Kontroll: KaTeX gav 0 fel och bankvalidatorn har inga anmärkningar på de nya id:na. Efter skärmdumpen bröts sju breda facitrader. Tre av dem klipptes av i bilden utan att den gamla breddkontrollen märkte det, och kontrollen mäter nu om formeln går utanför sin ruta. Dessutom skrevs \(0^\circ<v<90^\circ\) om med `\lt`, eftersom `<v` lästes som en HTML-tagg. Facit och ledtrådar är lästa i renderingen.

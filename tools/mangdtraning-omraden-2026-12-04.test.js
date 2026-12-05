@@ -977,3 +977,31 @@ test('Ma4 olika_grafer: 2.760–2.769 räknas om', () => {
   const [x9, y9] = q('2.769').rättSvar;
   near(Math.log(x9), y9, 1e-3, '2.769');
 });
+
+test('Ma4 asinx_bcosx: 2.770–2.779 räknas om', () => {
+  const MATO2 = bank('uppgiftermato2.js', 'BANKMATO2');
+  const q = (id) => MATO2.find((x) => x.id === id);
+  for (let n = 770; n <= 779; n++) {
+    const u = q(`2.${n}`);
+    assert.equal(u.omr, 'asinx_bcosx', u.id);
+    assert.equal(u.tillagd, 'mängdträning 2026-12-04');
+    assert.ok([1, 2].includes(u.traningsniva), u.id);
+  }
+  const s = (v) => Math.sin(rad(v));
+  const c = (v) => Math.cos(rad(v));
+  assert.equal(q('2.770').rättSvar, 2 * Math.hypot(12, -5));
+  near(q('2.771').rättSvar, 90 - deg(Math.atan2(5, 12)), 0.05, '2.771');
+  const [a, b] = q('2.772').rättSvar;
+  near(a, 10 * c(36.87), 0.01, '2.772'); near(b, 10 * s(36.87), 0.01, '2.772');
+  near(5 * s(53.1), 3 * 0 + 4 * 1, 0.01, '2.773');
+  assert.equal(q('2.773').alternativ.find((x) => x.ratt).txt, '\\(5\\sin(x+53{,}1^\\circ)\\)');
+  for (const x of q('2.774').rättSvar) near(Math.sqrt(3) * s(x) + c(x), 1, 1e-12, '2.774');
+  assert.deepEqual([...q('2.775').rättSvar], [Math.hypot(3, 4), 360 / 2]);
+  let m = Infinity;
+  for (let i = 0; i < 3600; i++) m = Math.min(m, 1.2 + 0.3 * s(i / 10) - 0.4 * c(i / 10));
+  near(m, q('2.776').rättSvar, 1e-4, '2.776');
+  assert.deepEqual([...q('2.777').rättSvar], [22 + 4, 22 - 4]);
+  near(2 * s(60 + q('2.778').rättSvar), 2, 1e-12, '2.778');
+  near(s(15) + c(15), Math.sqrt(6) / 2, 1e-12, '2.779');
+  assert.equal(q('2.779').rättSvar, 'sqrt(6)/2');
+});
