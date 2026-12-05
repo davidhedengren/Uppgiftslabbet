@@ -431,3 +431,20 @@ Området hade mest ”Bestäm den sneda asymptoten” med polynomdivision, och f
 | 2.751 | Flerval: har \(\frac{x^3+1}{x-1}\) en sned asymptot? | tolka | 2 | nej, en parabel |
 
 Svaret 5 på 2.749 krockar inte med något äldre svar. Ingen uppgift kräver räknare. Kontroll: KaTeX gav 0 fel, tre långa facitrader bröts för mobil och bankvalidatorn har inga anmärkningar på de nya id:na.
+
+## Fy 2, Tidsdilatation (`tidsdilatation`, 34 → 42 kort, 8 nya på nivå 1–2)
+
+Området hade många rymdskepp som mäter sömn eller uppdragstid och myoner i atmosfären. De nya korten har egna sammanhang och tränar egentid, tidsdilatation med och utan given gammafaktor, farten ur två tider, en resa med både jordtid och egentid, sträckan som en partikel hinner och en frekvens (puls) sedd från jorden.
+
+| Id | Sammanhang och vad som söks | Delmoment | Nivå | Svar |
+|---|---|---|---:|---|
+| 6.366 | Laserpulser var 4,0 ns från en sond i \(0{,}50c\): tiden enligt jorden | egentid | 1 | 4,6 ns |
+| 6.367 | Flerval: äggkokning på 10 min ombord, vad kan jorden mäta? | tolka | 1 | 12 min |
+| 6.368 | Myoner i en lagringsring med \(\gamma=29{,}3\) | egentid | 1 | 64 µs |
+| 6.369 | En film på 60 min tar 90 min enligt jorden: farten | gammafaktorn | 2 | \(0{,}75c\) |
+| 6.370 | Resa till en stjärna 4,2 ljusår bort med \(0{,}90c\): tid på jorden och ombord | tolka | 2 | 4,7 år och 2,0 år |
+| 6.371 | Pioner i \(0{,}95c\) med livslängden 26 ns: sträckan i strålröret | egentid | 2 | 24 m |
+| 6.372 | Astronautens puls 60 slag/min vid \(0{,}80c\) sedd från jorden | tolka | 2 | 36 slag/min |
+| 6.373 | En timme ombord vid \(0{,}10c\): hur många sekunder längre på jorden | gammafaktorn | 2 | 18 s |
+
+Inga naturkonstanter står i texten, och 6.371 godtar både \(c=2{,}998\cdot10^8\) och \(3{,}00\cdot10^8\) m/s. Alla kort har `miniräknare: true` som resten av området (`tools/fy2-tidsdilatation-facit-2026-11-10.test.js`, där antalet höjdes från 34 till 42). Kontroll: KaTeX gav 0 fel (en äldre varning finns kvar), två långa facitrader bröts för mobil och bankvalidatorn har inga anmärkningar på de nya id:na.

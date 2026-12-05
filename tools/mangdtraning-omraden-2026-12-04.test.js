@@ -701,3 +701,26 @@ test('Ma4 sneda_asymptoter: 2.744–2.751 räknas om med polynomdivision', () =>
   assert.deepEqual(div([1, 0, 0, 1], 1), [[1, 1, 1], 2]);
   assert.match(q2('2.751').alternativ.find((a) => a.ratt).txt, /^Nej\. Kvoten/);
 });
+
+test('Fy2 tidsdilatation: 6.366–6.373 räknas om med Δt = Δt0/√(1 − v²/c²) och tål c = 3,00·10⁸', () => {
+  const qf = (id) => FY2V.find((x) => x.id === id);
+  for (let n = 366; n <= 373; n++) {
+    const q = qf(`6.${n}`);
+    assert.equal(q.omr, 'tidsdilatation', q.id);
+    assert.equal(q.tillagd, 'mängdträning 2026-12-04');
+    assert.ok([1, 2].includes(q.traningsniva), q.id);
+    assert.doesNotMatch(q.t, /2,99|3,00\s*·|10\^8|10⁸/, q.id);
+  }
+  const g = (b) => 1 / Math.sqrt(1 - b * b);
+  const ok = (id, v, t) => near(qf(id).rättSvar, v, t, id);
+  ok('6.366', 4.0 * g(0.5), 0.01);
+  assert.equal(qf('6.367').alternativ.find((a) => a.ratt).txt, '12 minuter');
+  ok('6.368', 2.2 * 29.3, 0.01);
+  ok('6.369', Math.sqrt(1 - (60 / 90) ** 2), 1e-6);
+  const [jord, ombord] = qf('6.370').rättSvar;
+  near(jord, 4.2 / 0.9, 1e-6, '6.370 jorden');
+  near(ombord, (4.2 / 0.9) * Math.sqrt(1 - 0.81), 1e-6, '6.370 ombord');
+  for (const c of [2.998e8, 3.0e8]) near(qf('6.371').rättSvar, 0.95 * c * 26e-9 * g(0.95), qf('6.371').tolerans, '6.371');
+  ok('6.372', 60 * Math.sqrt(1 - 0.64), 1e-9);
+  ok('6.373', 3600 * (g(0.1) - 1), 1e-6);
+});
