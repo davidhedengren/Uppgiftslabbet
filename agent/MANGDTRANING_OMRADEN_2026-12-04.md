@@ -536,3 +536,22 @@ Området bestod nästan bara av ”Beräkna \(i^n\)”. Lektionen tar också upp
 | 4.696 | \(i^{-1}\) | 2 | \(-i\) |
 
 Ingen uppgift kräver räknare. Inga svar krockar med områdets äldre svar. Kontroll: KaTeX gav 0 fel, två facitrubriker som bara var en formel fick text efter skärmdumpen och bankvalidatorn har inga anmärkningar på de nya id:na.
+
+## Ma 5, Repetition derivator (`repetition_derivator`, 18 → 28 kort på nivå 1–2)
+
+Området hade mest abstrakta ”Funktionen \(f\) ges av … Bestäm …”. De nya korten har egna sammanhang och olika representationer: formel, figur, graf till derivatan, tabell och flerval. De tränar kedjeregeln, produktregeln och kvotregeln, tangentens ekvation, att läsa en extrempunkt ur grafen till \(f'\), störst vinst och två uppgifter med digitalt verktyg.
+
+| Id | Sammanhang och vad som söks | Nivå | Svar |
+|---|---|---:|---|
+| 3.371 | Te som svalnar, \(T(t)=20+70e^{-0{,}05t}\): \(T'(10)\) | 1 | −2,12 °C/min |
+| 3.372 | Tangentens lutning till \(y=x\ln x\) i \(x=e\) | 1 | 2 |
+| 3.373 | Tangenten till \(y=\sqrt x\) i \((4,2)\), med figur | 2 | \(y=\frac x4+1\) |
+| 3.374 | Läkemedel \(c(t)=\frac{10t}{t^2+4}\): \(c'(1)\) | 2 | 1,2 mg/l per timme |
+| 3.375 | Graf till \(f'\): var \(f\) har en lokal maximipunkt | 2 | \(x=4\) |
+| 3.376 | Flerval: derivatan av \(xe^{2x}\) | 1 | \((1+2x)e^{2x}\) |
+| 3.377 | Tabell med \(f, f', g, g'\): \(h'(1)\) för \(h=f(g(x))\) | 2 | −8 |
+| 3.378 | Sågverk, vinst \(V(x)\): antal ton för störst vinst | 2 | 70 ton |
+| 3.379 | Bakteriekulturer \(e^{0{,}5t}=t+3\), med figur (digitalt verktyg) | 2 | 3,85 h |
+| 3.380 | Logistisk trädhöjd: \(h'(5)\) (digitalt verktyg) | 1 | 1,66 m/år |
+
+3.378–3.380 har `geogebra: true`; 3.372, 3.373 och 3.375–3.377 kräver ingen räknare. Svaret 2 i 3.372 finns också i 3.339, men frågorna är olika (tangentens lutning mot läget för ett maximum). Kontroll: KaTeX gav 0 fel, två etiketter som krockade med kurvorna flyttades efter skärmdumpen, en bred formelrad kortades och bankvalidatorn har inga anmärkningar på de nya id:na.

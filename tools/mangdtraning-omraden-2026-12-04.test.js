@@ -836,3 +836,29 @@ test('Ma4 imaginara_tal: 4.686–4.696 talmängder, realdel/imaginärdel och pot
   assert.equal(q2('4.695').alternativ.find((a) => a.ratt).txt, 'Punkten D'); // i^15 = i^3 = −i
   assert.equal(q2('4.696').rättSvar, '-i');
 });
+
+test('Ma5 repetition_derivator: 3.371–3.380 räknas om med deriveringsreglerna', () => {
+  const MATF1 = bank('uppgiftermatf1.js', 'BANKMATF1');
+  const q5 = (id) => MATF1.find((x) => x.id === id);
+  for (let n = 371; n <= 380; n++) {
+    const q = q5(`3.${n}`);
+    assert.equal(q.omr, 'repetition_derivator', q.id);
+    assert.equal(q.tillagd, 'mängdträning 2026-12-04');
+    assert.ok([1, 2].includes(q.traningsniva), q.id);
+  }
+  near(q5('3.371').rättSvar, -3.5 * Math.exp(-0.5), 1e-9, '3.371');
+  near(q5('3.372').rättSvar, Math.log(Math.E) + 1, 1e-12, '3.372');
+  assert.equal(q5('3.373').rättSvar, 'y=x/4+1');
+  near(q5('3.374').rättSvar, (40 - 10) / 25, 1e-12, '3.374');
+  assert.equal(q5('3.375').rättSvar, 4);
+  assert.equal(q5('3.376').alternativ.find((a) => a.ratt).txt, '\\((1+2x)e^{2x}\\)');
+  assert.equal(q5('3.377').rättSvar, -4 * 2);
+  const V = (x) => -0.01 * x ** 3 + 0.6 * x ** 2 + 63 * x - 500;
+  assert.equal(q5('3.378').rättSvar, 70);
+  assert.ok(V(70) > V(69.9) && V(70) > V(70.1));
+  const t = q5('3.379').rättSvar;
+  near(Math.exp(0.5 * t), t + 3, 1e-9, '3.379');
+  const h = (x) => 25 / (1 + 9 * Math.exp(-0.3 * x));
+  near(q5('3.380').rättSvar, (h(5 + 1e-6) - h(5 - 1e-6)) / 2e-6, 1e-6, '3.380');
+  for (const id of ['3.378', '3.379', '3.380']) assert.equal(q5(id).geogebra, true, id);
+});
