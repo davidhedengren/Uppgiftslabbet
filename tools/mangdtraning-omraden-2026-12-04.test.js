@@ -724,3 +724,32 @@ test('Fy2 tidsdilatation: 6.366–6.373 räknas om med Δt = Δt0/√(1 − v²/
   ok('6.372', 60 * Math.sqrt(1 - 0.64), 1e-9);
   ok('6.373', 3600 * (g(0.1) - 1), 1e-6);
 });
+
+test('Ma5 riktningsfalt_euler: 4.678–4.685 räknas om med Eulers metod och lutningar', () => {
+  const MATF1 = bank('uppgiftermatf1.js', 'BANKMATF1');
+  const q5 = (id) => MATF1.find((x) => x.id === id);
+  for (let n = 678; n <= 685; n++) {
+    const q = q5(`4.${n}`);
+    assert.equal(q.omr, 'riktningsfalt_euler', q.id);
+    assert.equal(q.tillagd, 'mängdträning 2026-12-04');
+    assert.ok([1, 2].includes(q.traningsniva), q.id);
+  }
+  const euler = (f, x, y, h, n) => {
+    for (let i = 0; i < n; i++) {
+      y += h * f(x, y);
+      x += h;
+    }
+    return y;
+  };
+  const lut = { A: [1, 2], B: [2, 1], C: [0, 1], D: [2, 3] };
+  const noll = Object.keys(lut).filter((k) => lut[k][1] - 2 * lut[k][0] === 0);
+  assert.deepEqual(noll, [q5('4.678').alternativ.find((a) => a.ratt).txt]);
+  near(q5('4.679').rättSvar, -0.1 * (80 - 20), 1e-9, '4.679');
+  near(q5('4.680').rättSvar, euler((t, p) => 0.02 * p, 0, 500, 1, 1), 1e-9, '4.680');
+  near(q5('4.681').rättSvar, euler((t, v) => 20 - 0.1 * v, 0, 100, 2, 2), 1e-9, '4.681');
+  assert.equal(q5('4.682').rättSvar, (3 - 1) / 0.25);
+  assert.match(q5('4.683').alternativ.find((a) => a.ratt).txt, /^För liten/);
+  assert.ok(euler((x, y) => y, 0, 1, 1, 1) < Math.E);
+  near(q5('4.684').rättSvar, euler((x, y) => x + y, 1, 3, 0.2, 1), 1e-9, '4.684');
+  near(q5('4.685').rättSvar, 10 / 0.2, 1e-9, '4.685');
+});

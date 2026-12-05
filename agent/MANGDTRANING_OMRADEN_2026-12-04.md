@@ -448,3 +448,20 @@ Området hade många rymdskepp som mäter sömn eller uppdragstid och myoner i a
 | 6.373 | En timme ombord vid \(0{,}10c\): hur många sekunder längre på jorden | gammafaktorn | 2 | 18 s |
 
 Inga naturkonstanter står i texten, och 6.371 godtar både \(c=2{,}998\cdot10^8\) och \(3{,}00\cdot10^8\) m/s. Alla kort har `miniräknare: true` som resten av området (`tools/fy2-tidsdilatation-facit-2026-11-10.test.js`, där antalet höjdes från 34 till 42). Kontroll: KaTeX gav 0 fel (en äldre varning finns kvar), två långa facitrader bröts för mobil och bankvalidatorn har inga anmärkningar på de nya id:na.
+
+## Ma 5, Riktningsfält och Eulers metod (`riktningsfalt_euler`, 19 → 27 kort på nivå 1–2)
+
+Området hade mest ”Använd Eulers metod med h = … för \(y'=x\pm y\)” och lutningar utan sammanhang. De nya korten har tillämpningar (kaffe, befolkning, tank, fallande föremål), två figurer och tränar lutning, ett och två Eulersteg, antal steg, Eulers fel för en konvex kurva, felsökning och jämviktsläge.
+
+| Id | Sammanhang och vad som söks | Delmoment | Nivå | Svar |
+|---|---|---|---:|---|
+| 4.678 | Flerval med riktningsfält: i vilken punkt lutningen är 0 för \(y'=y-2x\) | riktningsfält | 1 | A |
+| 4.679 | Kaffe som svalnar, \(T'=-0{,}1(T-20)\), vid 80 °C | riktningsfält | 1 | −6 °C/min |
+| 4.680 | Befolkning \(P'=0{,}02P\): ett Eulersteg på ett år | Euler | 1 | 510 |
+| 4.681 | Tank \(V'=20-0{,}1V\): två Eulersteg på 2 min | Euler | 2 | 136 liter |
+| 4.682 | Antal steg från \(x=1\) till \(x=3\) med \(h=0{,}25\) | Euler | 1 | 8 |
+| 4.683 | Flerval med figur: blir Eulers värde för \(y'=y\) för litet eller för stort? | Euler | 2 | för litet |
+| 4.684 | Felet i Saras Eulersteg för \(y'=x+y\) | Euler | 2 | 3,8 |
+| 4.685 | Fallande föremål, \(v'=10-0{,}2v\): gränsfarten | riktningsfält | 2 | 50 m/s |
+
+Inga svar krockar med områdets äldre svar. Ingen uppgift kräver räknare. Kontroll: KaTeX gav 0 fel, riktningsfältet gjordes mörkare efter skärmdumpen och bankvalidatorn har inga anmärkningar på de nya id:na.
