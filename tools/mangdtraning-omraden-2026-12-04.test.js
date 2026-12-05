@@ -862,3 +862,30 @@ test('Ma5 repetition_derivator: 3.371–3.380 räknas om med deriveringsreglerna
   near(q5('3.380').rättSvar, (h(5 + 1e-6) - h(5 - 1e-6)) / 2e-6, 1e-6, '3.380');
   for (const id of ['3.378', '3.379', '3.380']) assert.equal(q5(id).geogebra, true, id);
 });
+
+test('Ma4 eulers_formel: 4.697–4.704 räknas om med Eulers formel', () => {
+  for (let n = 697; n <= 704; n++) {
+    const q = q2(`4.${n}`);
+    assert.equal(q.omr, 'eulers_formel', q.id);
+    assert.equal(q.tillagd, 'mängdträning 2026-12-04');
+    assert.ok([1, 2].includes(q.traningsniva), q.id);
+    assert.equal(q.miniräknare, false, q.id);
+  }
+  const P = Math.PI;
+  const ex = (r, v) => [r * Math.cos(v), r * Math.sin(v)];
+  assert.deepEqual([...q2('4.697').rättSvar], [2, '3*pi/4']);
+  let [a, b] = ex(3, 5 * P / 6 - P / 3); // 6e^{i5π/6} / 2e^{iπ/3}
+  near(a, 0, 1e-12, '4.698'); near(b, 3, 1e-12, '4.698');
+  assert.equal(q2('4.698').rättSvar, '3*i');
+  [a, b] = ex(4, P / 3);
+  near(a, 2, 1e-12, '4.699'); near(b, 2 * Math.sqrt(3), 1e-12, '4.699');
+  assert.equal(q2('4.699').rättSvar, '2+2*sqrt(3)*i');
+  near(13 * P / 6 - 2 * P, P / 6, 1e-12, '4.700');
+  assert.equal(q2('4.700').rättSvar, 'pi/6');
+  assert.equal(q2('4.701').alternativ.find((x) => x.ratt).txt, '\\(e^{5i}\\)');
+  assert.equal(q2('4.702').rättSvar, '-1+i');
+  assert.equal(q2('4.703').rättSvar, 4);
+  [a, b] = ex(10, P / 2 - (P * 20) / 30);
+  near(a, 5 * Math.sqrt(3), 1e-12, '4.704'); near(b, -5, 1e-12, '4.704');
+  assert.equal(q2('4.704').rättSvar, '5*sqrt(3)-5*i');
+});

@@ -555,3 +555,20 @@ Området hade mest abstrakta ”Funktionen \(f\) ges av … Bestäm …”. De n
 | 3.380 | Logistisk trädhöjd: \(h'(5)\) (digitalt verktyg) | 1 | 1,66 m/år |
 
 3.378–3.380 har `geogebra: true`; 3.372, 3.373 och 3.375–3.377 kräver ingen räknare. Svaret 2 i 3.372 finns också i 3.339, men frågorna är olika (tangentens lutning mot läget för ett maximum). Kontroll: KaTeX gav 0 fel, två etiketter som krockade med kurvorna flyttades efter skärmdumpen, en bred formelrad kortades och bankvalidatorn har inga anmärkningar på de nya id:na.
+
+## Ma 4, Eulers formel (`eulers_formel`, 17 → 25 kort på nivå 1–2)
+
+Området hade mest ”Skriv \(e^{i\pi/3}\) på formen \(a+bi\)”. De nya korten tränar att läsa av \(r\) och \(v\) i en figur, division i exponentiell form, vridning som multiplikation med \(e^{iv}\) (robotarm och minutvisare, båda med figur), argument utanför ett varv, enhetscirkeln (flerval), att en summa måste skrivas om till formen \(a+bi\) och minsta exponent som ger \(-1\).
+
+| Id | Sammanhang och vad som söks | Nivå | Svar |
+|---|---|---:|---|
+| 4.697 | Figur: skriv \(z\) som \(re^{iv}\) | 1 | \(r=2,\ v=\frac{3\pi}4\) |
+| 4.698 | \(\frac{6e^{i5\pi/6}}{2e^{i\pi/3}}\) på formen \(a+bi\) | 2 | \(3i\) |
+| 4.699 | Robotarm 4 dm vrids \(\frac\pi3\), med figur | 2 | \(2+2\sqrt3\,i\) |
+| 4.700 | \(e^{i13\pi/6}=e^{iv}\) med \(0\le v<2\pi\) | 1 | \(\frac\pi6\) |
+| 4.701 | Flerval: vilket tal som ligger på enhetscirkeln | 1 | \(e^{5i}\) |
+| 4.702 | \(e^{i\pi/2}+e^{i\pi}\) | 1 | \(-1+i\) |
+| 4.703 | \(z=e^{i\pi/4}\): minsta \(n\) med \(z^n=-1\) | 2 | 4 |
+| 4.704 | Minutvisare \(z(t)=10e^{i(\pi/2-\pi t/30)}\) efter 20 min, med figur | 2 | \(5\sqrt3-5i\) |
+
+Ingen uppgift kräver räknare. Inga svar krockar med områdets äldre svar. Kontroll: KaTeX gav 0 fel, klockfiguren gjordes om efter skärmdumpen (siffrorna krockade med axlarna), en etikett i robotfiguren flyttades, en lång facitrad bröts för mobil och bankvalidatorn har inga anmärkningar på de nya id:na.
