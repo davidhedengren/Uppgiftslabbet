@@ -572,3 +572,24 @@ Området hade mest ”Skriv \(e^{i\pi/3}\) på formen \(a+bi\)”. De nya korten
 | 4.704 | Minutvisare \(z(t)=10e^{i(\pi/2-\pi t/30)}\) efter 20 min, med figur | 2 | \(5\sqrt3-5i\) |
 
 Ingen uppgift kräver räknare. Inga svar krockar med områdets äldre svar. Kontroll: KaTeX gav 0 fel, klockfiguren gjordes om efter skärmdumpen (siffrorna krockade med axlarna), en etikett i robotfiguren flyttades, en lång facitrad bröts för mobil och bankvalidatorn har inga anmärkningar på de nya id:na.
+
+## Ma 5, Verifiering av en lösning (`verifiering`, 16 → 26 kort på nivå 1–2)
+
+Området hade mest ”Alla funktioner … löser … Bestäm \(a\)”. De nya korten prövar lösningar på flera sätt: en tabell, tre kurvor, en kurva med tangent, flerval och sammanhang med te, fjäder, kaniner och läkemedel. De tränar också att derivatan kan läsas direkt ur ekvationen och att en konstant bestäms ur en punkt.
+
+| Id | Sammanhang och vad som söks | Nivå | Svar |
+|---|---|---:|---|
+| 4.686 | Tabell med \(y\) och \(y'\): var \(y'=0{,}5y\) inte stämmer | 1 | \(x=2\) |
+| 4.687 | Flerval: vilken ekvation \(y=e^{x^2}\) löser | 2 | \(y'=2xy\) |
+| 4.688 | Te \(T=22+68e^{-0{,}04t}\): \(k\) i \(T'=k(T-22)\) och \(T(0)\) | 1 | −0,04 och 90 °C |
+| 4.689 | Fjäder \(x=4\cos5t\), \(m=0{,}50\) kg: \(c\) i \(mx''=-cx\), med figur | 2 | 12,5 N/m |
+| 4.690 | Tre kurvor genom \((0,1)\): vilken löser \(y'=x+y\), med figur | 2 | Kurva A |
+| 4.691 | Kaniner \(N'=0{,}1N(1-N/500)\): \(N'\) när \(N=200\) | 1 | 12 kaniner/år |
+| 4.692 | \(y=Cx^3\) genom \((2,4)\), med figur | 1 | 0,5 |
+| 4.693 | Dropp \(c=8(1-e^{-0{,}5t})\): \(a\) i \(c'=a-0{,}5c\) | 2 | 4 mg/l per timme |
+| 4.694 | Flerval: löser \(y=\sin3x+2\) ekvationen \(y''+9y=18\)? | 2 | Ja, för alla \(x\) |
+| 4.695 | Kurva med tangent genom \((2,3)\) och \((4,6)\): vilken ekvation, med figur | 2 | \(y'=0{,}5y\) |
+
+Bara 4.689 kräver räknare. Svaren 2, 12, 0,5 och 4 finns också i områdets äldre uppgifter (4.571, 4.321, 4.586, 4.570), men frågorna är olika. Flerdelssvar med enhet får sedan detta pass `svarEnhet` per fält (klassen `Flera` i `tools/mangd_2026_12_04/hjalp.py`), så att ”90 °C” godkänns i 4.688. Kontroll: KaTeX gav 0 fel och bankvalidatorn har inga anmärkningar på de nya id:na. Efter skärmdumpen bröts två breda facitrader, och i figuren i 4.692 flyttades en etikett och ett skalstreck som krockade med kurvan. Facit och ledtrådar är lästa i renderingen.
+
+**Rättelse 2026-12-05, enhet i flerdelssvar.** Kunskapsgymmet underkänner ett svar med enhet, till exempel ”2 m/s”, när kortet saknar `svarEnhet` (`enhetsJamforelse` returnerar då `false`). Två tidigare kort i passet hade enhet i frågan men inte i fälten: Fy2 6.370 (”år”) och Ma3c 3.1284 (”m/s”). De har fått `svarEnhet` per fält. Gradsvaren i flerdelskorten rättas med formatet `grader` och behövde ingen ändring.

@@ -4,7 +4,19 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from ma1_vvs_algebra.hjalp import Alt, Flera, M, Num, P, S, facit_html  # noqa: E402,F401
+from ma1_vvs_algebra.hjalp import Alt, M, Num, P, S, facit_html  # noqa: E402,F401
+from ma1_vvs_algebra.hjalp import Flera as _Flera  # noqa: E402
+
+
+class Flera(_Flera):
+    """Flera svarsfält. Sedan 2026-12-05 får fält med enhet svarEnhet, så att t.ex. ”90 °C” godkänns."""
+
+    def falt(self):
+        d = super().falt()
+        enh = [getattr(s, 'enhet', None) for s in self.svar]
+        if any(enh):
+            d['svarEnhet'] = enh
+        return d
 
 
 class Grad(Num):
@@ -28,9 +40,6 @@ class Mangd(Flera):
     def falt(self):
         d = super().falt()
         d['svarsstruktur'] = 'mängd'
-        enh = [s.enhet for s in self.svar]
-        if any(enh):
-            d['svarEnhet'] = enh
         return d
 
 

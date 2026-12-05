@@ -889,3 +889,55 @@ test('Ma4 eulers_formel: 4.697–4.704 räknas om med Eulers formel', () => {
   near(a, 5 * Math.sqrt(3), 1e-12, '4.704'); near(b, -5, 1e-12, '4.704');
   assert.equal(q2('4.704').rättSvar, '5*sqrt(3)-5*i');
 });
+
+test('Ma5 verifiering: 4.686–4.695 prövas mot differentialekvationerna', () => {
+  const MATF1 = bank('uppgiftermatf1.js', 'BANKMATF1');
+  const q = (id) => MATF1.find((x) => x.id === id);
+  for (let n = 686; n <= 695; n++) {
+    const u = q(`4.${n}`);
+    assert.equal(u.omr, 'verifiering', u.id);
+    assert.equal(u.tillagd, 'mängdträning 2026-12-04');
+    assert.ok([1, 2].includes(u.traningsniva), u.id);
+  }
+  const d = (f, x, h = 1e-5) => (f(x + h) - f(x - h)) / (2 * h);
+  const d2 = (f, x, h = 1e-4) => (f(x + h) - 2 * f(x) + f(x - h)) / h ** 2;
+  // 4.686: bara x = 2 bryter mot y' = 0,5y i tabellen
+  const Y = [4, 6, 10, 14], D = [2, 3, 6, 7];
+  assert.deepEqual([0, 1, 2, 3].filter((i) => D[i] !== 0.5 * Y[i]), [q('4.686').rättSvar]);
+  // 4.687: y = e^{x²} löser y' = 2xy
+  const e2 = (x) => Math.exp(x * x);
+  for (const x of [0.3, 1.1]) near(d(e2, x), 2 * x * e2(x), 1e-5, '4.687');
+  // 4.688: T' = k(T − 22) och T(0)
+  const T = (t) => 22 + 68 * Math.exp(-0.04 * t);
+  const [k, T0] = q('4.688').rättSvar;
+  for (const t of [0, 12]) near(d(T, t), k * (T(t) - 22), 1e-8, '4.688');
+  assert.equal(T0, T(0));
+  assert.deepEqual([...q('4.688').svarEnhet], [null, '°C']);
+  // 4.689: m x'' = −c x med m = 0,50 kg
+  const x = (t) => 4 * Math.cos(5 * t);
+  near(0.5 * d2(x, 0.3) / -x(0.3), q('4.689').rättSvar, 1e-3, '4.689');
+  // 4.690: lutningen i (0, 1) ska vara 0 + 1 = 1, vilket bara kurva A har
+  const A = (t) => 2 * Math.exp(t) - t - 1;
+  near(d(A, 0), 1, 1e-8, '4.690');
+  for (const t of [0.4, 1]) near(d(A, t), t + A(t), 1e-6, '4.690');
+  assert.equal(q('4.690').alternativ.find((a) => a.ratt).txt, 'Kurva A');
+  // 4.691–4.693
+  near(q('4.691').rättSvar, 0.1 * 200 * (1 - 200 / 500), 1e-12, '4.691');
+  assert.equal(q('4.692').rättSvar, 4 / 2 ** 3);
+  const c = (t) => 8 * (1 - Math.exp(-0.5 * t));
+  for (const t of [0, 2]) near(d(c, t), q('4.693').rättSvar - 0.5 * c(t), 1e-8, '4.693');
+  // 4.694: y = sin 3x + 2 ger y'' + 9y = 18
+  const s = (t) => Math.sin(3 * t) + 2;
+  for (const t of [0.2, 1.3]) near(d2(s, t) + 9 * s(t), 18, 1e-3, '4.694');
+  assert.ok(q('4.694').alternativ.find((a) => a.ratt).txt.startsWith('Ja'));
+  // 4.695: tangentens lutning (6 − 3)/(4 − 2) = 1,5 = 0,5 · 3
+  assert.equal((6 - 3) / (4 - 2), 0.5 * 3);
+  assert.equal(q('4.695').alternativ.find((a) => a.ratt).txt, "\\(y'=0{,}5y\\)");
+});
+
+test('flerdelssvar med enhet har svarEnhet per fält (6.370, 3.1284; rättat 2026-12-05)', () => {
+  const FY2 = bank('uppgifter2.js', 'BANK2');
+  const MATO1 = bank('uppgiftermato1.js', 'BANKMATO1');
+  assert.deepEqual([...FY2.find((x) => x.id === '6.370').svarEnhet], ['år', 'år']);
+  assert.deepEqual([...MATO1.find((x) => x.id === '3.1284').svarEnhet], ['m/s', 'm/s']);
+});
