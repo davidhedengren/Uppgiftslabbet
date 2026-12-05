@@ -499,3 +499,20 @@ Området bestod nästan bara av ”Derivera …”. De nya korten tränar deriva
 | 2.759 | Pariserhjul \(h(t)=20-18\cos(0{,}2t)\): hur snabbt gondolen stiger vid \(t=5\) s | 2 | 3,03 m/s |
 
 Bara 2.759 kräver räknare (sinus i radianer). Inga svar krockar med områdets äldre svar. Kontroll: KaTeX gav 0 fel, två figurer justerades efter skärmdumpen (kurvan kapad vid \(2\pi\) och en etikett som krockade med tangenten), två långa facitrader bröts för mobil och bankvalidatorn har inga anmärkningar på de nya id:na.
+
+## Ma 3c, Numerisk derivering (`numerisk_derivering`, 28 → 36 kort på nivå 1–2)
+
+Området hade mest uppgifter av typen ”beräkna en differenskvot ur givna funktionsvärden”. De nya korten tränar symmetrisk differenskvot ur en tabell i två sammanhang (ugn och radiostyrd bil), val av bästa differenskvot (flerval), tangentens lutning avläst i en figur, derivatan med digitalt verktyg i en exponentiell tillväxt och ett avtagande förlopp, jämförelse mellan framåt- och symmetrisk kvot samt tolkning av ett negativt derivatavärde.
+
+| Id | Sammanhang och vad som söks | Nivå | Svar |
+|---|---|---:|---|
+| 2.1300 | Ugn: temperaturtabell kring \(t=10\) min, \(T'(10)\) | 1 | 9 °C/min |
+| 2.1301 | Flerval: vilken differenskvot som bäst uppskattar \(f'(3)\) | 1 | \(\frac{f(3{,}01)-f(2{,}99)}{0{,}02}\) |
+| 2.1302 | Tangenten i figur genom två rutnätspunkter: \(f'(5)\) | 2 | 2,5 |
+| 2.1303 | Radiostyrd bil: sträcktabell, farten vid 2,0 s | 2 | 12,01 m/s |
+| 2.1304 | Algmatta \(A(t)=3\cdot1{,}2^t\): tillväxthastigheten efter 4 dygn (GeoGebra) | 2 | 1,13 m²/dygn |
+| 2.1305 | \(f(x)=x^2\): symmetrisk kvot jämförd med framåtkvoten 6,1 | 2 | 6,0 |
+| 2.1306 | Läkemedel \(c(t)=50e^{-0{,}2t}\): \(c'(5)\) (GeoGebra) | 2 | −3,68 mg/l per h |
+| 2.1307 | Flerval: vad \(f'(2)=-0{,}75\) betyder | 1 | grafen lutar nedåt |
+
+2.1304 och 2.1306 har `geogebra: true`; 2.1301, 2.1302 och 2.1307 kräver ingen räknare. Svaret 6 i 2.1305 finns också i 2.659, men frågorna är olika (tabellvärden mot jämförelse av kvoter). Kontroll: KaTeX gav 0 fel, tre långa facitrader bröts för mobil, skärmdumparna av figur och tabeller granskades och bankvalidatorn har inga anmärkningar på de nya id:na.

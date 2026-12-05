@@ -796,3 +796,22 @@ test('Ma4 derivatan_sin_cos: 2.752–2.759 räknas om med derivatorna av sin och
   for (const x of [P / 6, (5 * P) / 6]) near(1 - 2 * Math.sin(x), 0, 1e-12, '2.758');
   near(q2('2.759').rättSvar, 3.6 * Math.sin(1), 1e-9, '2.759');
 });
+
+test('Ma3c numerisk_derivering: 2.1300–2.1307 räknas om med symmetrisk differenskvot', () => {
+  for (let n = 1300; n <= 1307; n++) {
+    const q = q1(`2.${n}`);
+    assert.equal(q.omr, 'numerisk_derivering', q.id);
+    assert.equal(q.tillagd, 'mängdträning 2026-12-04');
+    assert.ok([1, 2].includes(q.traningsniva), q.id);
+  }
+  near(q1('2.1300').rättSvar, (189 - 180) / (10.5 - 9.5), 1e-12, '2.1300');
+  assert.equal(q1('2.1301').alternativ.find((a) => a.ratt).txt, '\\(\\dfrac{f(3{,}01)-f(2{,}99)}{0{,}02}\\)');
+  near(q1('2.1302').rättSvar, (5 - 0) / (4.5 - 2.5), 1e-12, '2.1302');
+  near(q1('2.1303').rättSvar, (2.1 ** 3 - 1.9 ** 3) / 0.2, 1e-9, '2.1303');
+  near(q1('2.1304').rättSvar, 3 * Math.log(1.2) * 1.2 ** 4, 1e-9, '2.1304');
+  near(q1('2.1305').rättSvar, (3.1 ** 2 - 2.9 ** 2) / 0.2, 1e-9, '2.1305');
+  near(q1('2.1306').rättSvar, -10 * Math.exp(-1), 1e-9, '2.1306');
+  assert.ok(q1('2.1307').alternativ.find((a) => a.ratt).txt.includes('-0{,}75'));
+  assert.equal(q1('2.1304').geogebra, true);
+  assert.equal(q1('2.1306').geogebra, true);
+});
