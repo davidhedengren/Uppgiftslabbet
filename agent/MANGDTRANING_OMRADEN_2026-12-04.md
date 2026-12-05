@@ -516,3 +516,23 @@ Området hade mest uppgifter av typen ”beräkna en differenskvot ur givna funk
 | 2.1307 | Flerval: vad \(f'(2)=-0{,}75\) betyder | 1 | grafen lutar nedåt |
 
 2.1304 och 2.1306 har `geogebra: true`; 2.1301, 2.1302 och 2.1307 kräver ingen räknare. Svaret 6 i 2.1305 finns också i 2.659, men frågorna är olika (tabellvärden mot jämförelse av kvoter). Kontroll: KaTeX gav 0 fel, tre långa facitrader bröts för mobil, skärmdumparna av figur och tabeller granskades och bankvalidatorn har inga anmärkningar på de nya id:na.
+
+## Ma 4, De reella talen och imaginära tal (`imaginara_tal`, 16 → 27 kort på nivå 1–2)
+
+Området bestod nästan bara av ”Beräkna \(i^n\)”. Lektionen tar också upp talmängderna och realdel och imaginärdel, så ett nytt delmoment, ”Talmängder, realdel och imaginärdel”, har fått åtta kort. Dessutom finns tre nya potenser av \(i\) med andra frågeformer: en potens av en produkt, en potens som ska hittas som punkt i talplanet och en negativ exponent.
+
+| Id | Sammanhang och vad som söks | Nivå | Svar |
+|---|---|---:|---|
+| 4.686 | Flerval: vilket tal som är irrationellt | 1 | \(\sqrt{20}\) |
+| 4.687 | Figur med N ⊂ Z ⊂ Q ⊂ R ⊂ C: minsta talmängd för \(-4\) | 1 | heltalen, Z |
+| 4.688 | Skriv \(z\) när Re = −2 och Im = 5 | 1 | \(-2+5i\) |
+| 4.689 | \(x^2+36=0\) | 1 | \(\pm6i\) |
+| 4.690 | Flerval: vilket tal som är reellt | 1 | \((2i)^2\) |
+| 4.691 | \((a-3)+4i\) på den imaginära axeln: \(a\) | 2 | 3 |
+| 4.692 | \(2x+6i=8+3yi\): \(x\) och \(y\) | 2 | 4 och 2 |
+| 4.693 | Flerval: ”Alla reella tal är också komplexa tal.” | 1 | ja, \(a=a+0i\) |
+| 4.694 | \((-3i)^3\) | 2 | \(27i\) |
+| 4.695 | Flerval med figur: vilken punkt som är \(i^{15}\) | 2 | punkten D (\(-i\)) |
+| 4.696 | \(i^{-1}\) | 2 | \(-i\) |
+
+Ingen uppgift kräver räknare. Inga svar krockar med områdets äldre svar. Kontroll: KaTeX gav 0 fel, två facitrubriker som bara var en formel fick text efter skärmdumpen och bankvalidatorn har inga anmärkningar på de nya id:na.

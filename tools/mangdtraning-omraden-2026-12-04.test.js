@@ -815,3 +815,24 @@ test('Ma3c numerisk_derivering: 2.1300–2.1307 räknas om med symmetrisk differ
   assert.equal(q1('2.1304').geogebra, true);
   assert.equal(q1('2.1306').geogebra, true);
 });
+
+test('Ma4 imaginara_tal: 4.686–4.696 talmängder, realdel/imaginärdel och potenser av i', () => {
+  for (let n = 686; n <= 696; n++) {
+    const q = q2(`4.${n}`);
+    assert.equal(q.omr, 'imaginara_tal', q.id);
+    assert.equal(q.tillagd, 'mängdträning 2026-12-04');
+    assert.ok([1, 2].includes(q.traningsniva), q.id);
+    assert.equal(q.miniräknare, false, q.id);
+  }
+  for (let n = 686; n <= 693; n++) assert.equal(q2(`4.${n}`).familj, 'Talmängder, realdel och imaginärdel');
+  assert.equal(q2('4.686').alternativ.find((a) => a.ratt).txt, '\\(\\sqrt{20}\\)');
+  assert.equal(q2('4.687').alternativ.find((a) => a.ratt).txt, 'Heltalen, Z');
+  assert.equal(q2('4.688').rättSvar, '-2+5*i');
+  assert.deepEqual([...q2('4.689').rättSvar].sort(), ['-6*i', '6*i']);
+  assert.equal(q2('4.690').alternativ.find((a) => a.ratt).txt, '\\((2i)^2\\)');
+  assert.equal(q2('4.691').rättSvar, 3);
+  assert.deepEqual([...q2('4.692').rättSvar], [4, 2]);
+  assert.equal(q2('4.694').rättSvar, '27*i'); // (−3i)³ = −27·i³ = 27i
+  assert.equal(q2('4.695').alternativ.find((a) => a.ratt).txt, 'Punkten D'); // i^15 = i^3 = −i
+  assert.equal(q2('4.696').rättSvar, '-i');
+});
