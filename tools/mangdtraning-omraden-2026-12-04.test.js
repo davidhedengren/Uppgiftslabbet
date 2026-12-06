@@ -1103,3 +1103,42 @@ test('Ma4 polynomekv_hogre: 4.705–4.714 räknas om', () => {
   assert.equal(p([1, -3, 4, -12], [2, 0])[0], -8);
   assert.match(q('4.714').alternativ.find((x) => x.ratt).txt, /^Nej/);
 });
+
+test('Ma4 grafer_derivator: 2.780–2.789 räknas om', () => {
+  const MATO2 = bank('uppgiftermato2.js', 'BANKMATO2');
+  const q = (id) => MATO2.find((x) => x.id === id && x.tillagd === 'mängdträning 2026-12-04');
+  for (let n = 780; n <= 789; n++) {
+    const u = q(`2.${n}`);
+    assert.ok(u, `2.${n}`);
+    assert.equal(u.omr, 'grafer_derivator', u.id);
+    assert.equal(u.kap, 3, u.id);
+    assert.ok([1, 2].includes(u.traningsniva), u.id);
+  }
+  const ratt = (id) => q(id).alternativ.find((x) => x.ratt).txt;
+  assert.equal(ratt('2.780'), 'En minimipunkt');
+  const h = (t) => t ** 3 - 12 * t + 20;
+  let tmin = 0;
+  for (let i = 0; i <= 400; i++) if (h(i / 100) < h(tmin)) tmin = i / 100;
+  assert.deepEqual([...q('2.781').rättSvar], [tmin, h(tmin)]);
+  // f(x) = x³ − 3x: f' = 3x² − 3 < 0 och f'' = 6x > 0 bara i C (x = 0,5).
+  const ok = [['A', -1.5], ['B', -0.5], ['C', 0.5], ['D', 1.5]].filter(([, x]) => 3 * x * x - 3 < 0 && 6 * x > 0).map(([k]) => k);
+  assert.deepEqual(ok, ['C']);
+  assert.equal(ratt('2.782'), 'Punkten C');
+  assert.deepEqual([...q('2.783').rättSvar], [1, 1 - 3 + 3 + 1]);
+  let tmax = 0;
+  const dN = (t) => -3 * t * t + 24 * t;
+  for (let i = 0; i <= 800; i++) if (dN(i / 100) > dN(tmax)) tmax = i / 100;
+  assert.equal(q('2.784').rättSvar, tmax);
+  const fp = (x) => (x + 2) ** 2 * (x - 3);
+  const extrem = [-2, 3].filter((x) => Math.sign(fp(x - 0.1)) !== Math.sign(fp(x + 0.1)));
+  assert.deepEqual(extrem, [q('2.785').rättSvar]);
+  assert.equal(ratt('2.786'), '\\(f(-1)\\)');
+  let Vmax = 0;
+  for (let i = 1; i < 600; i++) Vmax = Math.max(Vmax, (i / 100) * (12 - 2 * i / 100) ** 2);
+  near(Vmax, q('2.787').rättSvar, 1e-9, '2.787');
+  assert.equal(ratt('2.788'), 'En maximipunkt');
+  const f = (x) => x ** 3 - 3 * x ** 2;
+  let lo = Infinity; let hi = -Infinity;
+  for (let i = 0; i <= 5000; i++) { const y = f(-1 + i / 1000); lo = Math.min(lo, y); hi = Math.max(hi, y); }
+  near(hi, q('2.789').rättSvar[0], 1e-9, '2.789'); near(lo, q('2.789').rättSvar[1], 1e-9, '2.789');
+});

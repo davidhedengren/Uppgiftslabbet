@@ -710,3 +710,31 @@ Kontroller, med den utökade rutinen:
 - `granska-svg.js` gav bara krockar med rutnätet, och kurvnamnen flyttades mellan linjerna.
 - I Kunskapsgymmet syntes att ”Skriv en rot i varje fält.” upprepade appens egen rad, så den togs bort.
 - Facit och ledtrådar är lästa i renderingen.
+
+## Ma 4, grafer och derivator (`grafer_derivator`, 2026-12-06)
+
+Området hade 40 uppgifter, mest ”Grafen visar \(f'\) – ange intervallen” och ”Bestäm extrempunkterna till …”. Bara tre kort låg på nivå 1. De tio nya korten använder fler representationer (teckentabell, graf till \(f\), graf till \(f'\), plåt) och fler slags frågor: punktens typ, ett lägsta värde i ett sammanhang, \(f'\) och \(f''\) i en punkt, största ökningstakt, största och minsta värde på ett slutet intervall och att jämföra två funktionsvärden.
+
+| Id | Sammanhang och vad som söks | Nivå | Svar |
+|---|---|---:|---|
+| 2.780 | Teckentabell för \(f'\): punktens typ i \(x=3\) (flerval) | 1 | Minimipunkt |
+| 2.781 | Damm \(h(t)=t^3-12t+20\): när nivån är lägst och hur låg | 2 | 2 dygn, 4 dm |
+| 2.782 | Graf till \(f\) med punkterna A–D: var \(f'\lt0\) och \(f''\gt0\) (flerval, figur) | 2 | Punkten C |
+| 2.783 | Terrasspunkten hos \(x^3-3x^2+3x+1\) | 2 | \((1,\ 2)\) |
+| 2.784 | Spelförsäljning \(N(t)=-t^3+12t^2+20\): när den ökar snabbast | 2 | 4 veckor |
+| 2.785 | \(f'(x)=(x+2)^2(x-3)\): var \(f\) har extrempunkter | 2 | \(x=3\) |
+| 2.786 | Graf till \(f'\): är \(f(-1)\) eller \(f(2)\) störst? (flerval, figur) | 2 | \(f(-1)\) |
+| 2.787 | Öppen låda av en plåt 12 × 12 cm, \(V(x)=x(12-2x)^2\): största volym, med figur | 2 | 128 cm³ |
+| 2.788 | Vågrät tangent i \((2,\ 5)\) och \(f''(2)=-4\): punktens typ (flerval) | 1 | Maximipunkt |
+| 2.789 | Största och minsta värde av \(x^3-3x^2\) för \(-1\le x\le4\) | 2 | 16 och −4 |
+
+Området har nu 31 kort på nivå 1–2 (tidigare 21). Ingen ekvation kräver pq-formeln, eftersom derivatorna går att faktorisera.
+
+Kontroller, med den utökade rutinen:
+- KaTeX gav 0 fel, och bankvalidatorn och språkspärren i byggskriptet har inga anmärkningar.
+- `konstigt.py` flaggade 2.783 och 2.788 för en saknad figur. Det är falsklarm: frågan nämner ”Grafen till \(f\)” utan att hänvisa till en figur.
+- `kvar.py` flaggade ”vågrät tangent” i 2.788. Det är matematikens term och står kvar.
+- Breddkontrollen hittade två breda facitrader, som bröts.
+- I renderingen flyttades kurvnamnen i 2.782 och 2.786, och skalsiffran −1 togs bort från kurvan i 2.786.
+- 2.780, 2.781, 2.782 och 2.784 visades i Kunskapsgymmet, och enheterna dygn, dm och veckor fungerar där.
+- Facit och ledtrådar är lästa i renderingen.
