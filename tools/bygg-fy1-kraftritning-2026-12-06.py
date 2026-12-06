@@ -102,8 +102,8 @@ def fig_berg(med):
     pl = Plan(30, 290, 18)
     f = Fig(480, 330)
     f.beskar(70, 260)
-    f.poly([pl.P(-40, 0), pl.P(480, 0), (pl.P(480, 0)[0], 330), (pl.P(-40, 0)[0], 330)], fyll='#f3f7fa', farg=KF.MARK)
-    f.linje(*pl.P(-40, 0), *pl.P(480, 0), '#7a5230', 4)
+    f.poly([pl.P(-40, 0), pl.P(480, 0), (pl.P(480, 0)[0], 330), (pl.P(-40, 0)[0], 330)], fyll='#f3f7fa', farg=KF.MARK, klipp=True)
+    f.linje(*pl.P(-40, 0), *pl.P(480, 0), '#7a5230', 4, klipp=True)
     f.poly([pl.P(170, 14), pl.P(280, 14), pl.P(286, 64), pl.P(176, 64)], fyll='#e2574c')
     for u in (190, 260):
         x, y = pl.P(u, 7)

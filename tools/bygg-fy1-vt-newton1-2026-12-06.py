@@ -363,14 +363,14 @@ def fig_rullband(med_krafter):
 def fig_kalke(med_krafter):
     pl = Plan(40, 250, 20)
     f = Fig(460, 320)
-    f.poly([pl.P(-60, 0), pl.P(420, 0), (pl.P(420, 0)[0], 320), (pl.P(-60, 0)[0], 320)], fyll='#f3f7fa', farg=KF.MARK)
+    f.poly([pl.P(-60, 0), pl.P(420, 0), (pl.P(420, 0)[0], 320), (pl.P(-60, 0)[0], 320)], fyll='#f3f7fa', farg=KF.MARK, klipp=True)
     # kälke: medar och sits
     f.bana('M {:.1f} {:.1f} L {:.1f} {:.1f} Q {:.1f} {:.1f} {:.1f} {:.1f}'.format(*pl.P(120, 2), *pl.P(220, 2), *pl.P(238, 2), *pl.P(236, 16)), w=3)
     f.poly([pl.P(126, 10), pl.P(222, 10), pl.P(222, 34), pl.P(126, 34)], fyll='#c97b4a')
     # träd högre upp i backen
     tx, ty = pl.P(380, 0)
     f.add(f'<rect x="{tx - 7:.1f}" y="{ty - 70:.1f}" width="14" height="72" fill="#8a6a4a"/>'
-          f'<circle cx="{tx:.1f}" cy="{ty - 92:.1f}" r="30" fill="#7fb07a" stroke="#203746" stroke-width="1.5"/>')
+          f'<circle cx="{tx:.1f}" cy="{ty - 84:.1f}" r="30" fill="#7fb07a" stroke="#203746" stroke-width="1.5"/>')
     rx, ry = pl.P(222, 26)
     ex, ey = pl.P(373, 26)
     f.linje(rx, ry, ex, ey, '#203746', 2)
@@ -450,7 +450,7 @@ def fig_bat_krafter():
     f.add('<rect x="0" y="82" width="460" height="58" fill="#dbeefa"/>')
     f.poly([(120, 46), (330, 46), (310, 90), (140, 90)])
     f.lada(170, 14, 90, 32, fyll='#dfe6ec')
-    f.kraft('2,4 kN', 330, 62, 96, 0, KF.FX, 430, 52, 'middle')
+    f.kraft('2,4 kN', 330, 62, 96, 0, KF.FX, 420, 46, 'middle')
     f.kraft('1,9 kN', 120, 62, -76, 0, KF.FF, 60, 52, 'middle')
     return f
 

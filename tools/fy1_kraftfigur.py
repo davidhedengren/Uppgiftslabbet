@@ -44,11 +44,19 @@ class Fig:
     def lada(self, x, y, b, h, fyll=FYLL, rx=3):
         return self.add(f'<rect x="{x}" y="{y}" width="{b}" height="{h}" rx="{rx}" fill="{fyll}" stroke="{LINJE}" stroke-width="2"/>')
 
-    def linje(self, x1, y1, x2, y2, farg=LINJE, w=2, streck=None):
+    def linje(self, x1, y1, x2, y2, farg=LINJE, w=2, streck=None, klipp=False):
+        if klipp:
+            (x1, y1), (x2, y2) = klipp_linje(x1, y1, x2, y2, *self.ruta())
         d = f' stroke-dasharray="{streck}"' if streck else ''
         return self.add(f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{farg}" stroke-width="{w}" stroke-linecap="round"{d}/>')
 
-    def poly(self, pts, fyll=FYLL, farg=LINJE, w=2):
+    def ruta(self):
+        return 0, self.y0, self.b, self.y0 + self.h
+
+    def poly(self, pts, fyll=FYLL, farg=LINJE, w=2, klipp=False):
+        """Polygon; med klipp=True klipps den mot den synliga ytan (granska-svg varnar annars)."""
+        if klipp:
+            pts = klipp_polygon(pts, *self.ruta())
         return self.add(f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in pts)}" fill="{fyll}" stroke="{farg}" stroke-width="{w}" stroke-linejoin="round"/>')
 
     def cirkel(self, x, y, r, fyll=FYLL, farg=LINJE, w=2):
@@ -100,6 +108,49 @@ class Fig:
         return (f'<{tag} class="fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 {self.y0} {self.b} {self.h}" width="{self.b}" height="{self.h}" '
                 f'role="img" aria-label="{alt}" style="max-width:100%;height:auto"><title>{alt}</title>'
                 f'<rect y="{self.y0}" width="{self.b}" height="{self.h}" fill="#fff"/>{inre}</svg></{tag}>')
+
+
+def klipp_polygon(pts, xa, ya, xb, yb):
+    """Sutherland–Hodgman mot rektangeln [xa, xb] × [ya, yb]."""
+    def kant(pts, inne, skarn):
+        ut = []
+        for i, q in enumerate(pts):
+            p = pts[i - 1]
+            if inne(q):
+                if not inne(p):
+                    ut.append(skarn(p, q))
+                ut.append(q)
+            elif inne(p):
+                ut.append(skarn(p, q))
+        return ut
+
+    def x_skarn(x):
+        return lambda p, q: (x, p[1] + (q[1] - p[1]) * (x - p[0]) / (q[0] - p[0]))
+
+    def y_skarn(y):
+        return lambda p, q: (p[0] + (q[0] - p[0]) * (y - p[1]) / (q[1] - p[1]), y)
+
+    for inne, skarn in ((lambda q: q[0] >= xa, x_skarn(xa)), (lambda q: q[0] <= xb, x_skarn(xb)),
+                        (lambda q: q[1] >= ya, y_skarn(ya)), (lambda q: q[1] <= yb, y_skarn(yb))):
+        pts = kant(pts, inne, skarn)
+    return pts
+
+
+def klipp_linje(x1, y1, x2, y2, xa, ya, xb, yb):
+    """Liang–Barsky mot rektangeln [xa, xb] × [ya, yb]."""
+    dx, dy = x2 - x1, y2 - y1
+    t0, t1 = 0.0, 1.0
+    for p, q in ((-dx, x1 - xa), (dx, xb - x1), (-dy, y1 - ya), (dy, yb - y1)):
+        if p == 0:
+            assert q >= 0
+            continue
+        t = q / p
+        if p < 0:
+            t0 = max(t0, t)
+        else:
+            t1 = min(t1, t)
+    assert t0 <= t1
+    return (x1 + t0 * dx, y1 + t0 * dy), (x1 + t1 * dx, y1 + t1 * dy)
 
 
 def pil_svg(x1, y1, x2, y2, farg, w=3, streckad=False):
