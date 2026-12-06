@@ -22,8 +22,14 @@ def text(x, y, s, farg='#203746', stl=17, anchor='middle', bakgrund=True, vikt='
 class Fig:
     def __init__(self, b, h):
         self.b, self.h = b, h
+        self.y0 = 0         # viewBox börjar i y0 (beskär tom yta överst)
         self.scen = []
         self.krafter = []   # (namn, x, y, dx, dy, färg, etikett-svg, streckad)
+
+    def beskar(self, y0, h):
+        """Visa bara y0 … y0 + h (koordinaterna i figuren ändras inte)."""
+        self.y0, self.h = y0, h
+        return self
 
     def add(self, s):
         self.scen.append(s)
@@ -32,7 +38,7 @@ class Fig:
     # ---------------------------------------------------------------- scenelement
     def mark(self, y, x0=0, x1=None):
         x1 = self.b if x1 is None else x1
-        return self.add(f'<rect x="{x0}" y="{y}" width="{x1 - x0}" height="{self.h - y}" fill="#f3f7fa"/>'
+        return self.add(f'<rect x="{x0}" y="{y}" width="{x1 - x0}" height="{self.y0 + self.h - y}" fill="#f3f7fa"/>'
                         f'<line x1="{x0}" y1="{y}" x2="{x1}" y2="{y}" stroke="{MARK}" stroke-width="2"/>')
 
     def lada(self, x, y, b, h, fyll=FYLL, rx=3):
@@ -91,9 +97,9 @@ class Fig:
                          + pil_svg(x, y, x + dx, y + dy, farg, 3.2, streck) + f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3" fill="{farg}"/></g>')
             inre += ''.join(k[6] for k in self.krafter)
         tag = 'div' if facit else 'span'
-        return (f'<{tag} class="fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {self.b} {self.h}" width="{self.b}" height="{self.h}" '
+        return (f'<{tag} class="fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 {self.y0} {self.b} {self.h}" width="{self.b}" height="{self.h}" '
                 f'role="img" aria-label="{alt}" style="max-width:100%;height:auto"><title>{alt}</title>'
-                f'<rect width="{self.b}" height="{self.h}" fill="#fff"/>{inre}</svg></{tag}>')
+                f'<rect y="{self.y0}" width="{self.b}" height="{self.h}" fill="#fff"/>{inre}</svg></{tag}>')
 
 
 def pil_svg(x1, y1, x2, y2, farg, w=3, streckad=False):
