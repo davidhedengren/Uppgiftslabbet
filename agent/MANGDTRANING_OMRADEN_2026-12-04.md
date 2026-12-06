@@ -654,3 +654,31 @@ Användarens fråga: ”gör du alla kontroller med figurer, språk osv i de nya
 - Modulerna har fått samma rättelser. En ombyggnad av varje modul ger nu exakt bankens uppgifter, vilket är kontrollerat för alla 303.
 - Regressionstest: ”Språk och figurer i alla mängduppgifter” i `tools/mangdtraning-omraden-2026-12-04.test.js`.
 - Rutinen för varje nytt område omfattar från och med nu också `konstigt.py`, `kvar.py`, `granska-svg.js`, klippkontrollen och vyn i Kunskapsgymmet.
+
+## Ma 4, trigonometriska identiteter (`trig_identiteter`, 2026-12-06)
+
+Området hade 29 uppgifter, nästan bara ”Förenkla …” och ”sin v är givet, bestäm cos v”. De tio nya korten använder trigonometriska ettan på nya sätt: att pröva ett påstående, att läsa en graf, i en stege och en flaggstångs skugga, på enhetscirkeln och när kvadranten är okänd. Dessutom finns konjugatregeln, \(\tan x\cdot\cos x\) och summan av två kvadrater.
+
+| Id | Sammanhang och vad som söks | Nivå | Svar |
+|---|---|---:|---|
+| 1.726 | Flerval: vilket uttryck är lika med \(\cos^2x\) för alla \(x\) | 1 | \(1-\sin^2x\) |
+| 1.727 | Ella påstår \(\sin v=0{,}5\) och \(\cos v=0{,}8\): kan det stämma? | 1 | Nej, \(0{,}89\ne1\) |
+| 1.728 | Skärningspunkterna mellan \(y=\sin^2x\) och \(y=\cos^2x\), med graf | 2 | \(y=\frac12\) |
+| 1.729 | Stege 2,5 m med \(\cos v=\frac7{25}\): hur högt den når, med figur | 2 | 2,4 m |
+| 1.730 | P på enhetscirkeln i andra kvadranten med \(y=0{,}28\): \(\cos v\), med figur | 2 | −0,96 |
+| 1.731 | \((1-\cos x)(1+\cos x)\) | 2 | \(\sin^2x\) |
+| 1.732 | \(\tan x\cdot\cos x\) | 1 | \(\sin x\) |
+| 1.733 | \((\sin x+\cos x)^2+(\sin x-\cos x)^2\) | 2 | 2 |
+| 1.734 | Flaggstång 6 m, solhöjd med \(\sin v=0{,}8\): skuggans längd, med figur | 2 | 4,5 m |
+| 1.735 | \(\cos x=-0{,}4\), okänd kvadrant: \(\sin^2x\) | 1 | 0,84 |
+
+Området har nu 27 kort på nivå 1–2 (tidigare 17). 1.729 och 1.730 tillåter räknare. Svaren krockar inte med områdets äldre svar.
+
+Kontroller, med den utökade rutinen:
+- KaTeX gav 0 fel, och bankvalidatorn, `konstigt.py` och språkspärren i byggskriptet har inga anmärkningar.
+- `kvar.py` flaggade ”den vågräta marken” i 1.734, som nu heter ”marken”.
+- Två breda facitrader bröts efter bredd- och klippkontrollen.
+- I renderingen flyttades kurvnamnen i 1.728 bort från kurvorna, och solen i 1.734 lades på solstrålens förlängning.
+- `granska-svg.js` hittade att ”y = cos²x” i 1.728 krockade med y-axelns namn, så kurvnamnet flyttades till höger. Vinkelbågarna i 1.729 och 1.730 flaggades också, men det är falsklarm.
+- 1.727, 1.729, 1.731 och 1.735 visades i Kunskapsgymmet.
+- Facit och ledtrådar är lästa i renderingen.

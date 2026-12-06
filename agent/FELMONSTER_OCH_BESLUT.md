@@ -3844,6 +3844,8 @@ På lärarens begäran är 30 uppgifter pausade tills vidare med `spel: false`. 
 
 De tio uppgifterna som enbart behandlar spolar i det gemensamma växelströmsavsnittet ingår fortfarande i elevträningen.
 
+Tillägg 2026-12-06 (användarbeslut): kondensatoruppgifterna 3.586 och 3.589–3.602, som lades till 2026-12-04 med `spel: true` trots pausen, får vara kvar i Kunskapsgymmet. Inga fler kondensatoruppgifter görs just nu.
+
 ## Begreppet ”diskret funktion” används inte, 2026-11-20
 
 [Ma3c Funktioner utan ”diskret”](MA3C_FUNKTIONER_UTAN_DISKRET_2026-11-20.md). Läraren vill inte ha begreppet diskret funktion i uppgifter, facit eller ledtrådar. Beskriv i stället att variabeln bara kan anta heltal. Fyra klonade summauppgifter (1.545, 1.546, 1.551, 1.552) är ersatta med egna sammanhang, tabell, graf och funktionsuttryck.

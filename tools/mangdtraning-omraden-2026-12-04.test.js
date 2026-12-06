@@ -1044,3 +1044,30 @@ test('Språk och figurer i alla mängduppgifter (kontroll 2026-12-05)', () => {
   assert.match(hit(MATO2, '4.656').t, /gång y = 20/);
   assert.match(hit(MATF1, '2.732').s, /Svar:<\/strong> 10 nya handskakningar/);
 });
+
+test('Ma4 trig_identiteter: 1.726–1.735 räknas om', () => {
+  const MATO2 = bank('uppgiftermato2.js', 'BANKMATO2');
+  const q = (id) => MATO2.find((x) => x.id === id && x.tillagd === 'mängdträning 2026-12-04');
+  for (let n = 726; n <= 735; n++) {
+    const u = q(`1.${n}`);
+    assert.ok(u, `1.${n}`);
+    assert.equal(u.omr, 'trig_identiteter', u.id);
+    assert.ok([1, 2].includes(u.traningsniva), u.id);
+  }
+  const s = (v) => Math.sin(rad(v));
+  const c = (v) => Math.cos(rad(v));
+  assert.equal(q('1.726').alternativ.find((x) => x.ratt).txt, '\\(1-\\sin^2x\\)');
+  near(0.5 ** 2 + 0.8 ** 2, 0.89, 1e-12, '1.727');
+  assert.match(q('1.727').alternativ.find((x) => x.ratt).txt, /^Nej/);
+  assert.equal(q('1.728').rättSvar, '1/2');
+  near(s(45) ** 2, c(45) ** 2, 1e-12, '1.728');
+  const v = deg(Math.acos(7 / 25));
+  near(2.5 * s(v), q('1.729').rättSvar, 1e-9, '1.729');
+  near(c(180 - deg(Math.asin(0.28))), q('1.730').rättSvar, 1e-9, '1.730');
+  assert.equal(q('1.731').rättSvar, 'sin(x)^2');
+  assert.equal(q('1.732').rättSvar, 'sin(x)');
+  for (const x of [10, 100, 200]) near((s(x) + c(x)) ** 2 + (s(x) - c(x)) ** 2, q('1.733').rättSvar, 1e-12, '1.733');
+  near(6 / Math.tan(Math.asin(0.8)), q('1.734').rättSvar, 1e-9, '1.734');
+  near(s(deg(Math.acos(-0.4))) ** 2, q('1.735').rättSvar, 1e-12, '1.735');
+  assert.ok(!q('1.734').t.includes('vågrät'));
+});
