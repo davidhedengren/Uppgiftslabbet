@@ -1071,3 +1071,35 @@ test('Ma4 trig_identiteter: 1.726–1.735 räknas om', () => {
   near(s(deg(Math.acos(-0.4))) ** 2, q('1.735').rättSvar, 1e-12, '1.735');
   assert.ok(!q('1.734').t.includes('vågrät'));
 });
+
+test('Ma4 polynomekv_hogre: 4.705–4.714 räknas om', () => {
+  const MATO2 = bank('uppgiftermato2.js', 'BANKMATO2');
+  const q = (id) => MATO2.find((x) => x.id === id && x.tillagd === 'mängdträning 2026-12-04');
+  for (let n = 705; n <= 714; n++) {
+    const u = q(`4.${n}`);
+    assert.ok(u, `4.${n}`);
+    assert.equal(u.omr, 'polynomekv_hogre', u.id);
+    assert.equal(u.kap, 5, u.id);
+    assert.ok([1, 2].includes(u.traningsniva), u.id);
+  }
+  // Komplexa tal som [re, im]; p(z) med Horners metod.
+  const mul = ([a, b], [c, d]) => [a * c - b * d, a * d + b * c];
+  const p = (k, z) => k.reduce((acc, c) => { const m = mul(acc, z); return [m[0] + c, m[1]]; }, [0, 0]);
+  const noll = (k, z, m) => { const v = p(k, z); assert.ok(Math.hypot(v[0], v[1]) < 1e-9, `${m}: ${z}`); };
+  for (const z of [[3, 0], [0, 3], [0, -3]]) noll([1, -3, 9, -27], z, '4.705');
+  assert.deepEqual([...q('4.705').rättSvar], ['3', '3*i', '-3*i']);
+  for (const z of [[1, 0], [0, 2], [0, -2]]) noll([1, -1, 4, -4], z, '4.706');
+  for (const z of [[4, 0], [-1, Math.sqrt(7)], [-1, -Math.sqrt(7)]]) noll([1, -2, 0, -32], z, '4.707');
+  assert.equal(q('4.708').rättSvar, 5 - 4);
+  for (const z of [[1, 0], [-1, 0], [0, 2], [0, -2]]) noll([1, 0, 3, 0, -4], z, '4.709');
+  assert.equal(q('4.710').alternativ.find((x) => x.ratt).txt, '\\(x^3-x^2+x-1\\)');
+  for (const z of [[1, 0], [0, 1], [0, -1]]) noll([1, -1, 1, -1], z, '4.710');
+  assert.deepEqual([...q('4.711').rättSvar], [2, 2]);
+  let x = 1;
+  for (let i = 0; i < 60; i++) x -= (x ** 3 + x ** 2 + x + 1 - 4.2) / (3 * x ** 2 + 2 * x + 1);
+  near((x - 1) * 100, q('4.712').rättSvar, 0.05, '4.712');
+  assert.equal(q('4.712').svarEnhet, '%');
+  for (const z of [[0, 0], [1, 1], [1, -1]]) noll([1, -2, 2, 0], z, '4.713');
+  assert.equal(p([1, -3, 4, -12], [2, 0])[0], -8);
+  assert.match(q('4.714').alternativ.find((x) => x.ratt).txt, /^Nej/);
+});

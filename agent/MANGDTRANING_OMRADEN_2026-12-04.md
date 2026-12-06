@@ -682,3 +682,31 @@ Kontroller, med den utökade rutinen:
 - `granska-svg.js` hittade att ”y = cos²x” i 1.728 krockade med y-axelns namn, så kurvnamnet flyttades till höger. Vinkelbågarna i 1.729 och 1.730 flaggades också, men det är falsklarm.
 - 1.727, 1.729, 1.731 och 1.735 visades i Kunskapsgymmet.
 - Facit och ledtrådar är lästa i renderingen.
+
+## Ma 4, polynomekvationer av högre grad (`polynomekv_hogre`, 2026-12-06)
+
+Området hade 42 uppgifter. De flesta var ”Bestäm polynomet med rötterna …” eller ”Lös … när en rot är känd” på nivå 2–4, och bara två kort låg på nivå 1. De tio nya korten har egna sammanhang och representationer: en graf, en låda, ett sparande, flerval och ett påstående att pröva.
+
+| Id | Sammanhang och vad som söks | Nivå | Svar |
+|---|---|---:|---|
+| 4.705 | \((x-3)(x^2+9)=0\), nollproduktmetoden | 1 | \(3,\ \pm3i\) |
+| 4.706 | \(x^3-x^2+4x-4=0\) när grafen visar den enda reella roten, med figur | 2 | \(1,\ \pm2i\) |
+| 4.707 | Lisas låda, \(x^3-2x^2-32=0\): visa \(x=4\) och bestäm de andra lösningarna, med figur | 2 | \(-1\pm i\sqrt7\) |
+| 4.708 | Femtegradspolynom med rötterna \(2i\) och \(1-i\): antal reella rötter | 2 | 1 |
+| 4.709 | \(z^4+3z^2-4=0\) med \(t=z^2\) | 2 | \(\pm1,\ \pm2i\) |
+| 4.710 | Flerval: polynomet med nollställena \(1,\ \pm i\) | 1 | \(x^3-x^2+x-1\) |
+| 4.711 | Fjärdegradspolynom: reella och icke-reella rötter ur en graf, med figur | 1 | 2 och 2 |
+| 4.712 | Miras sparande, \(10\,000(x^3+x^2+x+1)=42\,000\): räntan med GeoGebra | 2 | 3,3 % |
+| 4.713 | \(z^3-2z^2+2z=0\): bryt ut \(z\) | 2 | \(0,\ 1\pm i\) |
+| 4.714 | Faktorsatsen: är \(x-2\) en faktor i \(x^3-3x^2+4x-12\)? | 1 | Nej, \(p(2)=-8\) |
+
+Andragradsekvationer med icke-reella rötter löses med pq-formeln. De kan inte lösas grafiskt i facit, eftersom rötterna inte syns i en graf. 4.712 har `geogebra: true`. Svaret 1 i 4.708 finns också i 4.602 (”minst en reell rot”), men 4.708 kräver konjugatparen. Området har nu 28 kort på nivå 1–2 (tidigare 18).
+
+Kontroller, med den utökade rutinen:
+- KaTeX gav 0 fel, och bankvalidatorn, `kvar.py` och språkspärren i byggskriptet har inga anmärkningar.
+- `konstigt.py` flaggade att svarsraden i 4.708 saknade siffran, och den har nu en.
+- Breddkontrollen hittade att formeln i 4.712 var för bred, och den skrivs nu med en gemensam faktor.
+- I renderingen togs skalsiffran −5 bort från kurvan i 4.706, och kurvnamnet i 4.711 flyttades.
+- `granska-svg.js` gav bara krockar med rutnätet, och kurvnamnen flyttades mellan linjerna.
+- I Kunskapsgymmet syntes att ”Skriv en rot i varje fält.” upprepade appens egen rad, så den togs bort.
+- Facit och ledtrådar är lästa i renderingen.
