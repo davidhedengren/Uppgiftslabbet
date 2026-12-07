@@ -1272,3 +1272,41 @@ test('Ma4 komplexa_vektorer: 4.725–4.734 räknas om', () => {
   assert.notDeepEqual(svar733[0], svar733[1]);
   assert.deepEqual(ratt('4.734'), ['\\(4+2i\\)']);
 });
+
+test('Ma4 additionsformler: 1.746–1.755 räknas om', () => {
+  const MATO2 = bank('uppgiftermato2.js', 'BANKMATO2');
+  const q = (id) => MATO2.find((x) => x.id === id && x.tillagd === 'mängdträning 2026-12-04');
+  for (let n = 746; n <= 755; n++) {
+    const u = q(`1.${n}`);
+    assert.ok(u, `1.${n}`);
+    assert.equal(u.omr, 'additionsformler', u.id);
+    assert.equal(u.kap, 1, u.id);
+    assert.ok([1, 2].includes(u.traningsniva), u.id);
+  }
+  const r = Math.PI / 180;
+  const sin = (v) => Math.sin(v * r);
+  const cos = (v) => Math.cos(v * r);
+  const ev = (s, x = 0) => new Function('x', `const sqrt=Math.sqrt, sin=(v)=>Math.sin(v);return ${s};`)(x);
+  const ratt = (id) => [...q(id).alternativ.filter((x) => x.ratt).map((x) => x.txt)];
+  assert.deepEqual(ratt('1.746'), ['\\(\\sin x\\cos y+\\cos x\\sin y\\)']);
+  // 1.747: u ur 3-4-5, v ur 8-15-17
+  const u = Math.atan2(3, 4) / r;
+  const v = Math.atan2(8, 15) / r;
+  near(ev(q('1.747').rättSvar), sin(u + v), 1e-12, '1.747');
+  // 1.748: arm (8, 6) vrids 45°
+  const [x748, y748] = q('1.748').rättSvar.map((s) => ev(s));
+  near(x748, 10 * cos(u + 45), 1e-12, '1.748 x');
+  near(y748, 10 * sin(u + 45), 1e-12, '1.748 y');
+  near(q('1.749').rättSvar, cos(50) * cos(10) - sin(50) * sin(10), 1e-12, '1.749');
+  const a = Math.atan2(5, 12) / r;
+  near(ev(q('1.750').rättSvar), cos(a - u), 1e-12, '1.750');
+  assert.deepEqual(ratt('1.751'), ['\\(\\sin(x+60^\\circ)\\)']);
+  near(sin(30 + 60), 1, 1e-12, '1.751 max i 30°');
+  for (const x of [0.3, 1.2, 4]) near(ev(q('1.752').rättSvar, x), Math.sin(x + Math.PI / 4) + Math.sin(x - Math.PI / 4), 1e-12, '1.752');
+  assert.deepEqual(ratt('1.753'), ['Det ska vara minus mellan termerna.']);
+  assert.notEqual(cos(180), cos(90) * cos(90) + sin(90) * sin(90));
+  const losn = []; for (let x = 0; x < 360; x++) if (Math.abs(sin(x) * cos(20) + cos(x) * sin(20) - 1) < 1e-12) losn.push(x);
+  assert.deepEqual(losn, [q('1.754').rättSvar]);
+  // 1.755: sin u = 0,6 och v = 90° − u
+  near(q('1.755').rättSvar, cos(90 - Math.asin(0.6) / r), 1e-12, '1.755');
+});

@@ -849,3 +849,32 @@ Kontroller, med den utökade rutinen:
 - Alla tio korten visades i Kunskapsgymmet, även flervalet med två rätt i 4.728 och de två svarsfälten i valfri ordning i 4.733.
 - Facit och ledtrådar är lästa i renderingen.
 - Regressionstest: ”Ma4 komplexa_vektorer: 4.725–4.734 räknas om” i `tools/mangdtraning-omraden-2026-12-04.test.js`.
+
+## Ma 4, additionsformler (`additionsformler`, 2026-12-07)
+
+Området hade 32 uppgifter. 21 av dem låg på nivå 1–2, och de flesta var av typen ”bestäm \(\sin75^\circ\) exakt”, ”utveckla \(\sin(x+30^\circ)\)” eller ”visa identiteten”. De tio nya korten (byggda i `tools/mangd_2026_12_04/ma4_additionsformler.py`) tränar formlerna i andra former: att känna igen formeln, att se ett teckenfel, att använda formeln baklänges, att läsa av sinus och cosinus i figurer, en robotarm, en graf, en ekvation och komplementvinklar.
+
+| Id | Sammanhang och vad som söks | Nivå | Svar |
+|---|---|---:|---|
+| 1.746 | Vilket uttryck är \(\sin(x+y)\)? (flerval) | 1 | \(\sin x\cos y+\cos x\sin y\) |
+| 1.747 | \(\sin(u+v)\) ur två rätvinkliga trianglar, 3-4-5 och 8-15-17 (figur) | 2 | \(\frac{77}{85}\) |
+| 1.748 | En robotarm som pekar mot \((8,\ 6)\) vrids \(45^\circ\) moturs (figur) | 2 | \((\sqrt2,\ 7\sqrt2)\) |
+| 1.749 | \(\cos50^\circ\cos10^\circ-\sin50^\circ\sin10^\circ\), formeln baklänges | 1 | \(\frac12\) |
+| 1.750 | \(\cos(a-b)\) ur givna sinus- och cosinusvärden | 1 | \(\frac{63}{65}\) |
+| 1.751 | Vilken sinusfunktion visar grafen? (flerval, graf) | 2 | \(\sin(x+60^\circ)\) |
+| 1.752 | Förenkla \(\sin(x+45^\circ)+\sin(x-45^\circ)\) | 2 | \(\sqrt2\sin x\) |
+| 1.753 | Hugos teckenfel i \(\cos(x+y)\) (flerval) | 1 | Det ska vara minus |
+| 1.754 | \(\sin x\cos20^\circ+\cos x\sin20^\circ=1\) | 2 | \(x=70^\circ\) |
+| 1.755 | Komplementvinklar i en rätvinklig triangel: \(\cos v\) när \(\sin u=0{,}6\) (figur) | 1 | \(0{,}6\) |
+
+Området har nu 31 kort på nivå 1–2 (tidigare 21) och 7 kort på nivå 1 (tidigare 2). Fem nya kort hör till delmomentet ”Visa och förenkla med additionsformler”, som hade åtta kort.
+
+Kontroller, med den utökade rutinen:
+- KaTeX gav 0 fel, och språkspärren i byggskriptet, `konstigt.py` och `kvar.py` har inga anmärkningar.
+- Bankvalidatorn saknade 0,5 i svarsraden i 1.749. Svarsraden är nu ”\(\frac12=0{,}5\)”.
+- Breddkontrollen hittade fyra breda rader (1.747, 1.749, 1.750 och 1.753), som nu är delade på två rader.
+- Triangeln i 1.755 ritades om med sidorna 3:4:5, så att \(\sin u=0{,}6\) stämmer i figuren.
+- SVG-granskningen: i 1.747 rörde etiketten v vid hypotenusan och flyttades längre ut längs bisektrisen. I 1.748 låg v, 45° och ”efter” på rutnätslinjen x = 2, så den linjen och skalsiffran 2 togs bort och ”efter” flyttades ner. I 1.751 korsade skalsiffrorna 90°–360° sina rutnätslinjer, eftersom x-axeln ligger mitt i grafen. De står nu under grafen. Kvar är bara falsklarm: i 1.748 parar granskaren 45°-bågen med x-axeln, fast bågen sitter mellan armens två lägen. I 1.747 och 1.755 finns INFO om små vinkelbågar.
+- Alla tio korten visades i Kunskapsgymmet, även de två svarsfälten x och y i 1.748.
+- Facit och ledtrådar är lästa i renderingen.
+- Regressionstest: ”Ma4 additionsformler: 1.746–1.755 räknas om” i `tools/mangdtraning-omraden-2026-12-04.test.js`.
