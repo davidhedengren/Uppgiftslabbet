@@ -1210,3 +1210,31 @@ test('Ma4 dubbla_vinkeln: 1.736–1.745 räknas om', () => {
   for (const x of [0, 30, 111]) near((sin(x) + cos(x)) ** 2, 1 + sin(2 * x), 1e-12, '1.745');
   assert.equal(q('1.745').rättSvar, '1+sin(2x)');
 });
+
+test('Ma4 kort_om_derivator: 2.790–2.799 räknas om', () => {
+  const MATO2 = bank('uppgiftermato2.js', 'BANKMATO2');
+  const q = (id) => MATO2.find((x) => x.id === id && x.tillagd === 'mängdträning 2026-12-04');
+  for (let n = 790; n <= 799; n++) {
+    const u = q(`2.${n}`);
+    assert.ok(u, `2.${n}`);
+    assert.equal(u.omr, 'kort_om_derivator', u.id);
+    assert.equal(u.kap, 3, u.id);
+    assert.ok([1, 2].includes(u.traningsniva), u.id);
+  }
+  const d = (f, x, h = 1e-6) => (f(x + h) - f(x - h)) / (2 * h);
+  const ratt = (id) => q(id).alternativ.filter((x) => x.ratt).map((x) => x.txt);
+  near(q('2.790').rättSvar, d((x) => x ** 2 - 4 * x + 5, 3), 1e-6, '2.790');
+  near(q('2.791').rättSvar, d((t) => 20 + 15 * t - 0.5 * t ** 2, 4), 1e-6, '2.791');
+  assert.deepEqual([...ratt('2.792')], ['\\(f(x)=2x^3\\)', '\\(f(x)=2x^3+5\\)']);
+  near(q('2.793').rättSvar, d((t) => 500 * Math.exp(0.2 * t), 0), 1e-5, '2.793');
+  near(q('2.794').rättSvar, d((t) => 0.3 * Math.sin(2 * t), 0), 1e-6, '2.794');
+  const [k, m] = q('2.795').rättSvar;
+  near(k, d(Math.sqrt, 4), 1e-6, '2.795');
+  near(k * 4 + m, Math.sqrt(4), 1e-12, '2.795');
+  const f796 = (x) => (x ** 2 + 3) / x;
+  for (const x of [0.5, 2, -3]) near(d(f796, x), 1 - 3 / x ** 2, 1e-5, '2.796');
+  assert.equal(q('2.796').rättSvar, '1-3/x^2');
+  assert.deepEqual([...q('2.797').rättSvar].sort((a, b) => a - b), [-2, 2].filter((x) => 3 * x * x === 12));
+  assert.ok(ratt('2.798')[0].startsWith('Hon har glömt att multiplicera med 2'));
+  near(q('2.799').rättSvar, d((x) => 4 * Math.cos(x), Math.PI / 2), 1e-6, '2.799');
+});

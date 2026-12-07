@@ -793,3 +793,31 @@ Kontroller, med den utökade rutinen:
 - Alla tio korten visades i Kunskapsgymmet, även de två svarsfälten i 1.740 och 1.741 med enheten m.
 - Facit och ledtrådar är lästa i renderingen.
 - Regressionstest: ”Ma4 dubbla_vinkeln: 1.736–1.745 räknas om” i `tools/mangdtraning-omraden-2026-12-04.test.js`.
+
+## Ma 4, kort om derivator (`kort_om_derivator`, 2026-12-07)
+
+Området hade 24 uppgifter, nästan bara ”Derivera …” i listor med a–d. De tio nya korten (byggda i `tools/mangd_2026_12_04/ma4_kort_om_derivator.py`) har två grafer med tangenter, tre sammanhang med enheter (ugn, bakterier, gunga) och två flerval om begrepp. De repeterar potensregeln, \(e^{kx}\), \(\sin kx\) och \(\cos x\).
+
+| Id | Sammanhang och vad som söks | Nivå | Svar |
+|---|---|---:|---|
+| 2.790 | Graf till \(x^2-4x+5\) med tangent i \(x=3\): tangentens lutning (figur) | 1 | 2 |
+| 2.791 | Ugn \(T(t)=20+15t-0{,}5t^2\): hur snabbt temperaturen stiger efter 4 min | 1 | 11 °C/min |
+| 2.792 | Vilka funktioner har derivatan \(6x^2\)? (flerval, två rätt) | 1 | \(2x^3\) och \(2x^3+5\) |
+| 2.793 | Bakterier \(N(t)=500e^{0{,}2t}\): ökningstakten vid start | 2 | 100 bakterier/h |
+| 2.794 | Gunga \(x(t)=0{,}3\sin2t\): hastigheten när \(t=0\) | 2 | 0,6 m/s |
+| 2.795 | Tangenten till \(y=\sqrt x\) i \((4,\ 2)\) (figur) | 2 | \(y=0{,}25x+1\) |
+| 2.796 | Derivera \(\frac{x^2+3}{x}\) efter att ha delat upp kvoten | 2 | \(1-\frac{3}{x^2}\) |
+| 2.797 | Var har \(y=x^3\) lutningen 12? | 2 | \(x=\pm2\) |
+| 2.798 | Sara får \(D(3e^{2x})=3e^{2x}\): vad är fel? (flerval) | 1 | Faktorn 2 saknas |
+| 2.799 | \(f(x)=4\cos x\): \(f'\left(\frac\pi2\right)\) | 1 | \(-4\) |
+
+Området har nu 30 kort på nivå 1–2 (tidigare 20). Ingen uppgift tillåter miniräknare, eftersom alla värden blir exakta.
+
+Kontroller, med den utökade rutinen:
+- KaTeX gav 0 fel, och bankvalidatorn, språkspärren i byggskriptet, `konstigt.py` och `kvar.py` har inga anmärkningar.
+- Breddkontrollen hittade en bred facitrad, som bröts.
+- I renderingen gick parabeln i 2.790 utanför ritytan och tangenten genom skalsiffran 2, och etiketten y = f(x) låg på tangenten. Kurvan och tangenten kortades, skalsiffran 2 togs bort och etiketten flyttades. I 2.795 gick tangenten genom skalsiffran 1 och börjar nu vid y-axeln.
+- SVG-granskningen: tre etiketter korsade rutnätets linjer. I 2.795 står nu bara jämna skalsiffror på x-axeln, och etiketterna flyttades. Ingen anmärkning är kvar.
+- Alla tio korten visades i Kunskapsgymmet, även enheterna °C/min, bakterier/h och m/s och de två fälten i 2.795 och 2.797.
+- Facit och ledtrådar är lästa i renderingen.
+- Regressionstest: ”Ma4 kort_om_derivator: 2.790–2.799 räknas om” i `tools/mangdtraning-omraden-2026-12-04.test.js`.
