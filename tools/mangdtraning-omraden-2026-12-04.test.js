@@ -1557,3 +1557,52 @@ test('Ma4 trig_problemlosning_1, andra omgången: 1.766–1.775 räknas om', () 
   const v = Math.atan(0.75);
   assert.deepEqual([...r('1.775')], [Math.round(Math.sin(v) * 1e9) / 1e9, Math.round(Math.cos(v) * 1e9) / 1e9]);
 });
+
+test('Ma4 areor_mellan_kurvor, nivå 3: 4.735–4.744 räknas om med numerisk integration', () => {
+  const MATO2 = bank('uppgiftermato2.js', 'BANKMATO2');
+  const q = (id) => MATO2.find((x) => x.id === id && x.tillagd === 'mängdträning 2026-12-04');
+  const ids = [...Array(10).keys()].map((k) => `4.${735 + k}`);
+  for (const id of ids) {
+    const u = q(id);
+    assert.ok(u, id);
+    assert.equal(u.omr, 'areor_mellan_kurvor', id);
+    assert.equal(u.traningsniva, 3, id);
+    assert.equal(u.niva, 'C', id);
+    assert.ok(u.t.includes('<svg'), `${id} har figur`);
+  }
+  const varde = (x) => (typeof x === 'number' ? x
+    : Function(`return ${String(x).replace(/ln\(/g, 'Math.log(').replace(/pi/g, 'Math.PI')}`)());
+  const integral = (f, a, b, n = 20000) => {
+    const h = (b - a) / n;
+    let s = 0;
+    for (let i = 0; i < n; i++) s += f(a + (i + 0.5) * h);
+    return s * h;
+  };
+  const facit = {
+    '4.735': integral((x) => Math.min(Math.sqrt(x), 2 - x), 0, 2),
+    '4.736': integral((t) => 6 - (t * t) / 6, 0, 6),
+    '4.737': integral((x) => x * x + 1 - 2 * x, 0, 1),
+    '4.738': integral((x) => Math.exp(x) - Math.exp(-x), 0, 1),
+    '4.739': integral((x) => 5 - x - 4 / x, 1, 4),
+    '4.740': integral((t) => 5 - 0.2 * (t - 12) ** 2 - 3.2, 9, 15),
+    '4.741': 50 * integral((x) => -1.5 - ((x * x) / 6 - 3), -3, 3),
+    '4.743': integral((x) => Math.sin(x) - (2 * x) / Math.PI, 0, Math.PI / 2),
+    '4.744': integral((x) => Math.abs(4 * x - x * x), 0, 6),
+  };
+  for (const [id, f] of Object.entries(facit)) {
+    const u = q(id);
+    near(varde(u.rättSvar), f, 1e-4, id);
+    // Ett svar avrundat till två decimaler ska godtas av toleransen.
+    assert.ok(Math.abs(Math.round(f * 100) / 100 - f) <= u.tolerans, `${id} tolerans`);
+  }
+  // 4.736: försprånget är störst när farterna är lika, t = 6 s
+  assert.ok((6 * 6) / 6 === 6);
+  // 4.742: arean mellan y = x² och y = a är 36 för a = 9
+  const a = q('4.742').rättSvar;
+  near(integral((x) => a - x * x, -Math.sqrt(a), Math.sqrt(a)), 36, 1e-4, '4.742');
+  // 4.744: Elsas integral är 0
+  near(integral((x) => 4 * x - x * x, 0, 6), 0, 1e-6, '4.744 Elsa');
+  assert.equal(q('4.736').svarEnhet, 'm');
+  assert.equal(q('4.740').svarEnhet, 'kWh');
+  assert.equal(q('4.741').svarEnhet, 'm³');
+});

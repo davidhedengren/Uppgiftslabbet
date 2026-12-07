@@ -1106,3 +1106,31 @@ Kontroller, med den utökade rutinen:
 - Alla tio korten visades i Kunskapsgymmet, 1.771 med enheten m².
 - Facit och ledtrådar är lästa i renderingen.
 - Regressionstest: ”Ma4 trig_problemlosning_1, andra omgången: 1.766–1.775 räknas om” i `tools/mangdtraning-omraden-2026-12-04.test.js`.
+
+## Ma 4, area mellan kurvor, nivå 3 (`areor_mellan_kurvor`, 2026-12-07)
+
+Användaren bad om fler nivå 3-kort i området. De befintliga nivå 3-korten var nästan alla av samma slag: ”Bestäm arean mellan \(y=x^2\) och \(y=4-x^2\)” och liknande par av parabler och linjer. Den nya omgången är byggd i `tools/mangd_2026_12_04/ma4_areor_mellan_kurvor_3.py` och ger tio kort på nivå 3 (C). Varje kort har figur, eget sammanhang eller en egen svårighet, och inget svar upprepar ett svar som redan finns i området.
+
+| Id | Sammanhang och vad som är svårt | Svar | Räknare |
+|---|---|---|---|
+| 4.735 | \(y=\sqrt x\), \(y=2-x\) och x-axeln: den övre gränsen byter, så arean delas i två integraler | \(\frac76\) | nej |
+| 4.736 | En cyklists största försprång före en buss som startar: farterna är lika när försprånget är störst | 24 m | ja |
+| 4.737 | Parabeln \(y=x^2+1\), tangenten i \(x=1\) och y-axeln: tangenten tas fram först | \(\frac13\) | nej |
+| 4.738 | \(e^x\), \(e^{-x}\) och \(x=1\) | \(e+\frac1e-2\) | ja |
+| 4.739 | \(y=\frac4x\) och \(y=5-x\): skärningar med pq-formeln, logaritm i svaret | \(\frac{15}{2}-8\ln2\) | ja |
+| 4.740 | Solcellernas överskott (kWh): när effekten är större än förbrukningen, sedan arean mellan graferna | 7,2 kWh | ja |
+| 4.741 | Vattnet i ett 50 m långt dike: tvärsnittsarean gånger längden | 300 m³ | ja |
+| 4.742 | Bestäm \(a\) när området mellan \(y=x^2\) och \(y=a\) har arean 36 | \(a=9\) | nej |
+| 4.743 | \(\sin x\) och linjen \(y=\frac{2x}{\pi}\): pröva skärningen \(x=\frac\pi2\) | \(1-\frac\pi4\) | ja |
+| 4.744 | Elsa får integralen 0 och säger att arean är 0: förklara felet och bestäm arean | \(\frac{64}{3}\) | nej |
+
+Exakta svar godtas i Kunskapsgymmet. Toleransen är satt så att svar avrundade till två decimaler också godtas, till exempel 1,17, 1,09, 1,95, 0,21 och 21,3. Toleransen i 4.744 höjdes till 0,05 efter kontrollen, så att 21,3 godtas.
+
+Kontroller:
+- KaTeX gav 0 fel, och bankvalidatorn, `konstigt.py`, `kvar.py` och breddkontrollen har inga anmärkningar på de nya korten. Långa facitrader är radbrutna för mobil.
+- Etiketterna i figurerna är flyttade från kurvor och axlar i 4.735, 4.738, 4.739, 4.740, 4.741 och 4.744. Skalsiffran 1 togs bort där den hamnade på en skärningspunkt (4.737, 4.738).
+- SVG-granskningen hittade först etiketter på stödlinjer och kurvor (4.735, 4.737, 4.738, 4.740, 4.743, 4.744) och en linje utanför figuren i 4.735. De är flyttade eller kortade, och den sista körningen har inga anmärkningar på korten.
+- `facit-enhet-2026-11-06.test.js` läste `\dfrac1e-2` i svarsraden för 4.738 som e-notation. Svarsraden skriver nu `\dfrac{1}{e}`.
+- Alla tio korten visades i Kunskapsgymmet, med enheterna m, kWh och m³ i 4.736, 4.740 och 4.741.
+- Facit och ledtrådar är lästa i renderingen.
+- Regressionstest: ”Ma4 areor_mellan_kurvor, nivå 3: 4.735–4.744 räknas om med numerisk integration” i `tools/mangdtraning-omraden-2026-12-04.test.js`.
