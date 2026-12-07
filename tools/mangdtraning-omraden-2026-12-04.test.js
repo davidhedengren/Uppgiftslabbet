@@ -2004,3 +2004,27 @@ test('Fy1 blandat energi: 5.818–5.827 med figurer och grafer, fem på nivå 1 
   assert.equal(ratt('5.819'), 'I B');
   assert.equal(ratt('5.822'), 'Den totala rörelsemängden');
 });
+
+test('Fy1 s–t-diagram: 3.879–3.888, sex på nivå 1 och fyra på nivå 2, nya frågeformer (2026-12-07)', () => {
+  const qs = (id) => FY1.find((x) => x.id === id && x.omr === 'st_diagram');
+  const niva = { 1: 0, 2: 0 };
+  for (let n = 879; n <= 888; n++) {
+    const q = qs(`3.${n}`);
+    assert.ok(q, `3.${n}`);
+    assert.equal(q.miniräknare, true, q.id);
+    niva[q.traningsniva]++;
+  }
+  assert.deepEqual(niva, { 1: 6, 2: 4 });
+  for (let n = 879; n <= 888; n++) if (n !== 880) assert.match(qs(`3.${n}`).t, /<svg/, `3.${n}`);
+  assert.match(qs('3.880').t, /<table class="data">/);
+  // 3.887 har både ett s–t-diagram och fyra v–t-diagram att välja bland.
+  assert.equal((qs('3.887').t.match(/<svg/g) || []).length, 2);
+  assert.match(qs('3.887').t, /−3/);
+  assert.equal(qs('3.885').svarEnhet, 'km/h');
+  assert.ok(Math.abs(qs('3.886').rättSvar - (100 - 6 * 12.5)) < 1e-9);
+  const ratt = (id) => qs(id).alternativ.find((a) => a.ratt).txt;
+  assert.equal(ratt('3.879'), 'Diagram B');
+  assert.equal(ratt('3.883'), 'Diagram C');
+  assert.equal(ratt('3.887'), 'Diagram B');
+  assert.match(ratt('3.888'), /medelhastigheten/);
+});

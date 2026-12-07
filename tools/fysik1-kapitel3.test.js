@@ -32,6 +32,8 @@ const accel=[
  ,['3.440',(8-2)/3],['3.441',(-2-(-6))/2],['3.445',(-1.5-(-3))/3]
  // varierade kort 2026-12-05
  ,['3.840',75/30],['3.842',(25-15)/20],['3.843',6/1.5],['3.844',2*1.5],['3.854',1.2],['3.846',100/3.6/4],['3.847',70/3.5],['3.848',6-1.5*6],['3.849',10.8/(9/2.5)],['3.850',(54/3.6+2*5)*3.6],['3.851',4+2.5*4/2],['3.852',(-1-2)/4]
+ // nivå 3, 2026-12-04 (omräknade 2026-12-07)
+ ,['3.750',(-0.8-2.4)/2.0],['3.751',1.2*4.0/0.40-4.0],['3.752',(0.50-0.80*2.5)/1.5]
 ];
 const vectors=[
  ['3.231',[(210+150)/(126/3.6-72/3.6),(126/3.6)*24,(600+210)/(72/3.6)-24]],
@@ -135,6 +137,8 @@ const konstacc=[
  ,['3.446',-64/24],['3.448',2+Math.sqrt(28)],
  // A-uppgift 2026-11-10 (agent/A_UPPGIFTER_2026-11-10.md)
  ['3.746',[600-(30-10)*1.0,(30-10)**2/(2*580)]]
+ // nivå 5, 2026-12-04 (omräknad 2026-12-07): farten mitt i varje passage ger a, tåglängden är medelfarten 0–4 s gånger 4 s
+ ,['3.748',(()=>{const v3=84/6,v65=84/5,a=(v65-v3)/(6.5-3);return (v3-a*1)*4;})()]
 ];
 
 const vt_diagram=[
@@ -168,6 +172,8 @@ const st_diagram=[
  ,['3.449',5+5*3],['3.450',5-2],['3.451',4],['3.452',(10-(-20))/6],['3.453',Math.abs(8-0)+Math.abs(-4-8)],['3.454',4]
  // varierade kort 2026-12-05
  ,['3.800',16/8],['3.801',2+1*6],['3.802',400],['3.804',100/(120/30)],['3.814',15],['3.805',(0-30)/10],['3.806',36/10],['3.807',(30-10)/(12-8)],['3.808',5*(40/(5+3))],['3.809',40/8],['3.810',16/4],['3.812',(16-4)/4],['3.813',20/(6-2)]
+ // varierade kort 2026-12-07
+ ,['3.880',36/6.0],['3.884',300],['3.885',6/(10/60)],['3.886',100-(60/10)*12.5]
 ];
 const at_diagram=[
  ['3.15',[3*4,4+3*4/2,(3*4)*4/2+(3*4)*(3*4/2)/2]],['3.140',[12,12*5,12*5+0*5]],
@@ -182,13 +188,16 @@ const at_diagram=[
  ['3.733',(0+10)/2*4+10*4+(10+4)/2*4],['3.734',-6*8+2*8**2/2],['3.735',2+6*4/2],['3.736',2+(15-3*2)/1.2],['3.738',(1.5*2)/2*2*2+1.5*2*5]
  // varierade kort 2026-12-05
  ,['3.820',-0.5],['3.821',1.5*4],['3.823',1+0.25*8],['3.824',2*3+1*4],['3.825',10/2],['3.826',4*4/2],['3.827',15/2.5],['3.829',4+1.5*4-2*3],['3.833',-1*3],['3.830',(0+10)/2*5+10*5],['3.831',(0-1.5*4)/(12-4)]
+ // nivå 5, 2026-12-04 (omräknad 2026-12-07): starthastigheten u ur återkomstvillkoret, sedan båda vändpunkterna
+ ,['3.749',(()=>{const u=-40/8,t1=-u/2,t2=6+(u+8)/4,bak=t1*(-u)/2+(8-t2)*(-u)/2;return 2*bak;})()]
 ];
 
 for(const[name,cases]of [['acceleration',accel],['vektorer',vectors],['konstacc',konstacc],['vt_diagram',vt_diagram],['st_diagram',st_diagram],['at_diagram',at_diagram]])test(`Kapitel 3 ${name}: varje numeriskt facit stämmer med oberoende beräkningar`,()=>{
  const ids=new Set(cases.map(x=>x[0]));
  // 2026-11-18: kraftuppgifterna i vektorer flyttades till kraftvektorer (kap 4) men räknas fortfarande om här.
  const flyttad=x=>name==='vektorer'&&x.omr==='kraftvektorer'&&(x.omrTidigare||[]).includes('vektorer')&&String(x.familjNyckelTidigare||'').startsWith('vektorer__');
- const tasks=c.window.BANK.filter(x=>((x.kap===3&&x.omr===name)||flyttad(x))&&x.rättSvar!=null);assert.equal(ids.size,tasks.length);
+ // Flervalskort från mängdträningen (2026-12-07) har rätt alternativ som text i rättSvar; de räknas inte här.
+ const tasks=c.window.BANK.filter(x=>((x.kap===3&&x.omr===name)||flyttad(x))&&x.rättSvar!=null&&x.svarstyp!=='alternativ');assert.equal(ids.size,tasks.length);
  for(const[id,expected]of cases){const task=q(id),a=Array.isArray(expected)?expected:[expected],b=Array.isArray(task.rättSvar)?task.rättSvar:[task.rättSvar];assert.equal(a.length,b.length,id);
  a.forEach((n,i)=>{const tol=Array.isArray(task.tolerans)?task.tolerans[i]:task.tolerans;assert.ok(Math.abs(n-b[i])<=(tol||0)+1e-10*Math.max(1,Math.abs(n)),`${id} del ${i}: ${n} jämfört med ${b[i]}`);});}
 });

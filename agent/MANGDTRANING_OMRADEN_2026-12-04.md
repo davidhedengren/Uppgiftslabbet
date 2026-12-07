@@ -1540,3 +1540,32 @@ Kontroller:
   besluten, räknar om 2.36, 2.220 och de åtta nya talkorten, och är grönt. Hela testsviten har nu 62 kända fel i stället för 63.
 - Rundade svar har toleransen ungefär 1 % som de äldre korten, så att svarsraden (4,9 m/s, 440 W, 74 %, 7,1 m/s, 17,6 m/s) stämmer med testet.
 - Regressionstest: ”Fy1 blandat energi: 5.818–5.827 med figurer och grafer, fem på nivå 1 och fem på nivå 2 (2026-12-07)”.
+
+## Fy1 s–t-diagram (st_diagram), 2026-12-07
+
+Området hade 43 kort på nivå 1–2, men bara åtta på nivå 1, och nästan alla frågade efter en hastighet ur en given graf.
+Modulen `tools/mangd_2026_12_04/fy1_st_diagram.py` lägger till tio kort med nya frågeformer: välja graf, jämföra två
+linjer, tolka riktningen och gå från s–t-diagram till v–t-diagram. Nio har figur och ett har en tabell.
+
+| Id | Sammanhang | Nivå | Svar |
+|---|---|---:|---|
+| 3.879 | Vilket diagram visar ett föremål som står still? (flerval, fyra små grafer) | 1 | Diagram B |
+| 3.880 | Cyklist: läget i en tabell var sjätte sekund | 1 | 6,0 m/s |
+| 3.881 | Två löpare i samma diagram: vem är snabbast? (flerval) | 1 | Löpare A |
+| 3.882 | Kanotens avstånd från stranden: vad händer efter 15 s? (flerval) | 1 | tillbaka mot stranden |
+| 3.883 | Ella väntar på bussen och åker sedan (flerval, fyra små grafer) | 1 | Diagram C |
+| 3.884 | Sara: hur långt från skolan startar hon? | 1 | 300 m |
+| 3.885 | Buss, s i km och t i min | 2 | 36 km/h |
+| 3.886 | Två löpare på 100 m: hur långt efter är B när A går i mål? | 2 | 25 m |
+| 3.887 | Från s–t-diagram till rätt v–t-diagram (flerval, två figurer) | 2 | Diagram B |
+| 3.888 | Sekant och tangent i en krökt graf: vad visar den streckade linjen? (flerval) | 2 | medelhastigheten |
+
+Området har nu 53 kort på nivå 1–2, varav 18 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `konstigt.py`, `kvar.py fy1 omr:st_diagram` och breddkontrollen har inga anmärkningar.
+- SVG-granskningen hittade tre etiketter på en rutnätslinje (A i 3.881, B i 3.886 och talet 4 mot ramen i 3.887). De är flyttade,
+  och den nya granskningen är ren.
+- `fysik1-kapitel3.test.js` var rött före omgången. Det tog med flervalskort i talkontrollen och saknade omräkning för 3.748–3.752.
+  Testet hoppar nu över flervalskort, räknar om de fem korten och de fyra nya talkorten, och är grönt. Hela testsviten har nu 61 kända fel.
+- Regressionstest: ”Fy1 s–t-diagram: 3.879–3.888, sex på nivå 1 och fyra på nivå 2, nya frågeformer (2026-12-07)”.
