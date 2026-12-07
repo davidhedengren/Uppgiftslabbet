@@ -1782,3 +1782,34 @@ test('Fy1 seriekoppling: 8.866–8.875 räknas om och har figurer', () => {
   assert.equal(qf('8.868').alternativ.find((a) => a.ratt).txt, 'Över R₃, som har störst resistans');
   assert.equal(qf('8.875').alternativ.find((a) => a.ratt).txt, 'Strömmen minskar och spänningen över R₁ minskar.');
 });
+
+test('Fy1 kretsar: 8.876–8.885 räknas om, har figurer och tabellvärden bara i kgInstruktion', () => {
+  const qf = (id) => FY1.find((x) => x.id === id && x.omr === 'kretsar');
+  for (let n = 876; n <= 885; n++) {
+    const q = qf(`8.${n}`);
+    assert.ok(q, `8.${n}`);
+    assert.ok(['Resistivitet och ledarresistans', 'Ohms lag'].includes(q.familj), q.id);
+    assert.equal(q.tillagd, 'mängdträning 2026-12-04');
+    assert.ok([1, 2].includes(q.traningsniva), q.id);
+    assert.ok(/<svg/.test(q.t), `${q.id}: figur saknas`);
+    assert.doesNotMatch(q.t.replace(/<svg[\s\S]*?<\/svg>/g, ''), /10⁻⁸|10⁻⁷|resistiviteten är/i, `${q.id}: tabellvärde i uppgiftstexten`);
+  }
+  const ok = (id, v, enh) => {
+    assert.ok(Math.abs(qf(id).rättSvar - v) <= 1e-9 * Math.max(1, Math.abs(v)), id);
+    assert.equal(qf(id).svarEnhet, enh, id);
+  };
+  ok('8.876', 12 / 0.40, 'Ω');
+  ok('8.877', 12 / 1.5, 'A');
+  ok('8.878', 6.0 / (2.0 / 0.050), 'A');
+  ok('8.879', 10 * 0.30, 'V');
+  ok('8.880', 0.80 / 50 * 20, 'Ω');
+  ok('8.882', 1.7e-8 * 1.2 / 0.050e-6, 'Ω');
+  ok('8.885', 10 * 0.10e-6 / 2.0, 'Ωm');
+  // Svaret med 1,72·10⁻⁸ Ωm avrundas till samma två värdesiffror.
+  assert.equal((1.72e-8 * 1.2 / 0.050e-6).toFixed(2), (1.7e-8 * 1.2 / 0.050e-6).toFixed(2));
+  assert.match(qf('8.882').kgInstruktion, /koppar/i);
+  assert.match(qf('8.883').kgInstruktion, /volfram/);
+  assert.equal(qf('8.881').alternativ.find((a) => a.ratt).txt, 'Tråd B');
+  assert.equal(qf('8.883').alternativ.find((a) => a.ratt).txt, 'Volfram');
+  assert.equal(qf('8.884').alternativ.find((a) => a.ratt).txt, 'B, eftersom den ger minst ström vid samma spänning');
+});

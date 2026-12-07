@@ -1302,3 +1302,31 @@ Kontroller:
 - Åtta kort visades i Kunskapsgymmet med enheterna V och Ω och båda flervalen.
 - Facit och ledtrådar är lästa i renderingen.
 - Regressionstest: ”Fy1 seriekoppling: 8.866–8.875 räknas om och har figurer”.
+
+## Fy 1, resistans och Ohms lag (`kretsar`, 2026-12-07)
+
+Området hade 47 kort på nivå 1–2 men bara 9 på nivå 1, och nästan alla var textuppgifter om resistivitet. Omgången är byggd i `tools/mangd_2026_12_04/fy1_kretsar.py` och ger tio kort, alla med figur, och tre av dem med graf och ett med mättabell. Resistiviteterna är tabellvärden och står bara i `kgInstruktion`. Graferna har det mörkare rutnätet #A29EA8.
+
+| Id | Sammanhang | Familj | Nivå | Svar |
+|---|---|---|---:|---|
+| 8.876 | Resistansen ur en I–U-graf (12 V, 0,40 A) | Ohms lag | 1 | 30 Ω |
+| 8.877 | Bakrutevärme 1,5 Ω på bilbatteriet 12 V | Ohms lag | 1 | 8,0 A |
+| 8.878 | Saknat värde i en mättabell U–I | Ohms lag | 1 | 0,15 A |
+| 8.879 | Spänningen över en ficklampas glödtråd, 10 Ω och 0,30 A | Ohms lag | 1 | 3,0 V |
+| 8.880 | 20 m av en kabelrulle där 50 m har 0,80 Ω | resistivitet | 1 | 0,32 Ω |
+| 8.881 | Vilken av fyra trådar har minst resistans? (flerval) | resistivitet | 1 | den korta, tjocka B |
+| 8.882 | En ledare i en hörlurssladd, koppar 1,2 m och 0,050 mm² | resistivitet | 2 | 0,41 Ω |
+| 8.883 | Vilken metall är tråden av? 2,0 m, 0,20 mm², 0,56 Ω (flerval) | resistivitet | 2 | volfram |
+| 8.884 | Vilken av två komponenter har störst resistans i en I–U-graf? (flerval) | Ohms lag | 2 | B |
+| 8.885 | Resistiviteten ur en graf över resistans mot längd | resistivitet | 2 | 5,0·10⁻⁷ Ωm |
+
+Området har nu 57 kort på nivå 1–2, varav 15 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `konstigt.py`, `kvar.py` och breddkontrollen har inga anmärkningar på de nya korten.
+- Figurerna är granskade i rendering. Ficklampan hade två batterisymboler med överlappande plus- och minustecken och har nu ett batteri. I 8.884 räknar facit vid 10 V, så axeln har fått ett eget streck vid 10. A och B står utanför rutnätet.
+- Svaret i 8.882 blir 0,41 Ω både med 1,7·10⁻⁸ och 1,72·10⁻⁸ Ωm.
+- SVG-granskningen har inga anmärkningar på korten.
+- Sex kort visades i Kunskapsgymmet, med enheterna Ω, A och Ωm, med två flerval och med resistiviteterna i `kgInstruktion`.
+- Facit och ledtrådar är lästa i renderingen.
+- Regressionstest: ”Fy1 kretsar: 8.876–8.885 räknas om, har figurer och tabellvärden bara i kgInstruktion”.
