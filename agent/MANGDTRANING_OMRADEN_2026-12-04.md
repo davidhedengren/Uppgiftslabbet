@@ -991,3 +991,33 @@ Kontroller, med den utökade rutinen:
 - Alla tio korten visades i Kunskapsgymmet med enheterna Ω och fiskar/år.
 - Facit och ledtrådar är lästa i renderingen.
 - Regressionstest: ”Ma4 kvotregeln: 2.810–2.819 räknas om” i `tools/mangdtraning-omraden-2026-12-04.test.js`.
+
+## Ma 4, tangenskurvan (`tan_kurvan`, 2026-12-07)
+
+Området hade 21 kort på nivå 1–2. De flesta var ”Bestäm perioden för …” i grader eller avläsningar i samma graf av \(y=\tan x\). Den nya omgången är byggd i `tools/mangd_2026_12_04/ma4_tan_kurvan.py`. Den använder tabell, enhetscirkel, radianer, flera varv och tillämpningar.
+
+| Id | Sammanhang och vad som söks | Nivå | Svar |
+|---|---|---:|---|
+| 2.820 | \(\tan220^\circ\) ur en tabell med perioden \(180^\circ\) | 1 | 0,839 |
+| 2.821 | Varför \(\tan90^\circ\) inte är definierat (flerval) | 1 | \(\cos90^\circ=0\) |
+| 2.822 | Solens vinkel ur en flaggstångs skugga (figur) | 1 | \(36{,}9^\circ\) |
+| 2.823 | Tangens som höjden där strålen träffar linjen \(x=1\) vid enhetscirkeln (figur) | 2 | 0,70 |
+| 2.824 | Asymptoterna till \(\tan x\) för \(0\le x\le2\pi\) | 1 | \(\frac\pi2\), \(\frac{3\pi}2\) |
+| 2.825 | Alla lösningar till \(\tan x=3\) på två varv (graf) | 2 | \(71{,}6^\circ+n\cdot180^\circ\), fyra lösningar |
+| 2.826 | En fyrs ljusfläck \(s=200\tan v\) när \(v\) närmar sig \(90^\circ\) (graf, flerval) | 2 | utan gräns |
+| 2.827 | Nollstället till \(\tan x+2\) (graf) | 2 | \(-63{,}4^\circ\) |
+| 2.828 | Perioden för \(\tan2x\) i radianer | 1 | \(\frac\pi2\) |
+| 2.829 | Vilken formel har en tangenskurva med asymptoter vid \(\pm180^\circ\) (graf, flerval) | 2 | \(\tan\frac x2\) |
+
+Området har nu 31 kort på nivå 1–2 (tidigare 21) och 13 kort på nivå 1.
+
+Kontroller, med den utökade rutinen:
+- KaTeX gav 0 fel, och bankvalidatorn, språkspärren, `kvar.py` och breddkontrollen har inga anmärkningar.
+- `konstigt.py` läste ”Grafen till …” utan figur i 2.821 och 2.824 som en hänvisning till en figur som saknas. Frågorna säger nu ”Funktionen …” och ”Var har \(y=\tan x\) asymptoter …”.
+- I skuggfiguren 2.822 låg solen först bredvid strålen och står nu på dess förlängning. I 2.827 gick kurvan utanför grafen och över etiketterna. Kurvorna klipps nu vid grafens kant, och etiketten 2 på y-axeln, som låg på kurvan, är borttagen. I 2.826 låg etiketten ”v = 90°” på kurvan.
+- Olikheterna i 2.825 och 2.827 bröts mitt i och står nu i en grupp. I 2.828 stod ”ett helt varv för tangens”, och det står nu ”en hel period”.
+- Toleranserna godtar korrekt avrundade svar: 0,839 ± 0,0005 (tabellvärdet), 0,70 ± 0,005 och grader ± 0,05.
+- SVG-granskningen: i 2.825 och 2.829 låg axelnamnet x på kurvans slut, och i 2.829 låg etiketten ”(90°, 1)” över asymptoten och ett axelstreck. Kurvorna slutar nu på x-axeln, och punkten i 2.829 avläses med rutnätslinjen y = 1 (koordinaterna står i texten). Kvar finns bara informationen ANGLE_ARC_REVIEW om vinkelbågen v i 2.823. Bågen sitter mellan x-axeln och strålen, så noteringen är falsk.
+- Alla tio korten visades i Kunskapsgymmet. 2.824 och 2.828 har `kgInstruktion` om π.
+- Facit och ledtrådar är lästa i renderingen.
+- Regressionstest: ”Ma4 tan_kurvan: 2.820–2.829 räknas om” i `tools/mangdtraning-omraden-2026-12-04.test.js`.

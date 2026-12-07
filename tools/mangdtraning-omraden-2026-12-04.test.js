@@ -1434,3 +1434,34 @@ test('Ma4 kvotregeln: 2.810–2.819 räknas om', () => {
   assert.ok(ratt('2.819')[0].startsWith('Ja'));
   for (const x of [-2.9, -1, 0, 5, 100]) assert.ok(d((t) => t / (t + 3), x) > 0);
 });
+
+test('Ma4 tan_kurvan: 2.820–2.829 räknas om', () => {
+  const MATO2 = bank('uppgiftermato2.js', 'BANKMATO2');
+  const q = (id) => MATO2.find((x) => x.id === id && x.tillagd === 'mängdträning 2026-12-04');
+  for (let n = 820; n <= 829; n++) {
+    const u = q(`2.${n}`);
+    assert.ok(u, `2.${n}`);
+    assert.equal(u.omr, 'tan_kurvan', u.id);
+    assert.equal(u.kap, 2, u.id);
+    assert.ok([1, 2].includes(u.traningsniva), u.id);
+  }
+  const tan = (v) => Math.tan((v * Math.PI) / 180);
+  const atan = (x) => (Math.atan(x) * 180) / Math.PI;
+  const r = (id) => q(id).rättSvar;
+  const ratt = (id) => [...q(id).alternativ.filter((a) => a.ratt).map((a) => a.txt)];
+  near(r('2.820'), tan(220), 0.0005, '2.820');
+  assert.ok(ratt('2.821')[0].includes('\\cos90^\\circ=0'));
+  near(r('2.822'), atan(6 / 8), 0.05, '2.822');
+  near(r('2.823'), tan(35), 0.005, '2.823');
+  assert.deepEqual([...r('2.824')], ['pi/2', '3*pi/2']);
+  const l = [...r('2.825')];
+  assert.equal(l.length, 4);
+  l.forEach((x, i) => near(x, atan(3) + 180 * i, 0.05, `2.825 ${i}`));
+  assert.ok(atan(3) + 720 > 720);
+  assert.ok(ratt('2.826')[0].startsWith('Den hamnar allt längre bort'));
+  near(r('2.827'), atan(-2), 0.05, '2.827');
+  near(tan(r('2.827')) + 2, 0, 0.01, '2.827 nollställe');
+  assert.equal(r('2.828'), 'pi/2');
+  assert.deepEqual(ratt('2.829'), ['\\(y=\\tan\\dfrac x2\\)']);
+  near(tan(90 / 2), 1, 1e-12, '2.829 punkten');
+});
