@@ -1843,3 +1843,33 @@ test('Fy1 elektriskt fält: 8.886–8.895 räknas om, har figurer och mest nivå
   assert.equal(ratt('8.892'), 'Lika stor men motsatt riktad');
   assert.equal(ratt('8.893'), 'Figur B');
 });
+
+test('Fy1 de fyra fundamentala krafterna: 9.755–9.764 räknas om, fem på nivå 1 och fem på nivå 2', () => {
+  const qf = (id) => FY1.find((x) => x.id === id && x.omr === 'fyra_krafterna');
+  const niva = { 1: 0, 2: 0 };
+  for (let n = 755; n <= 764; n++) {
+    const q = qf(`9.${n}`);
+    assert.ok(q, `9.${n}`);
+    assert.equal(q.familj, 'De fyra fundamentala krafterna');
+    assert.equal(q.tillagd, 'mängdträning 2026-12-04');
+    niva[q.traningsniva]++;
+  }
+  assert.deepEqual(niva, { 1: 5, 2: 5 });
+  const ok = (id, v, enh) => {
+    assert.ok(Math.abs(qf(id).rättSvar - v) <= 1e-9 * Math.abs(v), id);
+    assert.equal(qf(id).svarEnhet ?? null, enh, id);
+  };
+  ok('9.757', 1e-15 / 1e-18, null);
+  ok('9.759', 8.2e-8 / 2.3e39, 'N');
+  ok('9.764', 58 * (2.0 / 1.0) ** 2, 'N');
+  const ratt = (id) => qf(id).alternativ.find((a) => a.ratt).txt;
+  assert.equal(ratt('9.755'), 'Gravitationen');
+  assert.equal(ratt('9.756'), 'Gravitationen');
+  assert.equal(ratt('9.758'), 'Den elektromagnetiska kraften');
+  assert.equal(ratt('9.760'), 'Den starka – den elektromagnetiska – den svaga – gravitationen');
+  assert.match(ratt('9.761'), /atomkärna/);
+  assert.equal(ratt('9.762'), 'Den elektriska kraften');
+  assert.equal(ratt('9.763'), 'Den elektromagnetiska kraften');
+  for (const id of ['9.755', '9.756', '9.758', '9.759', '9.762', '9.763', '9.764']) assert.ok(/<svg/.test(qf(id).t), `${id}: figur saknas`);
+  assert.ok(/<table/.test(qf('9.757').t));
+});

@@ -1359,3 +1359,32 @@ Kontroller:
 - Fem kort visades i Kunskapsgymmet med enheterna V/m, mN och N/C och ett flerval.
 - Facit och ledtrådar är lästa i renderingen.
 - Regressionstest: ”Fy1 elektriskt fält: 8.886–8.895 räknas om, har figurer och mest nivå 1”.
+
+## Fy1 De fyra fundamentala krafterna (fyra_krafterna), 2026-12-07
+
+Området var Fy1:s tunnaste räknat i kort: 17 på nivå 1–2 (10 + 7), nästan bara korta frågor av typen ”Vilken kraft …?” utan
+figur. Modulen `tools/mangd_2026_12_04/fy1_fyra_krafterna.py` lägger till tio kort med egna sammanhang, sju figurer och en
+tabell. Familjen är densamma som tidigare (”De fyra fundamentala krafterna”). Inga konstanter står i frågorna.
+
+| Id | Sammanhang | Nivå | Svar |
+|---|---|---:|---|
+| 9.755 | Vad håller ihop solens gas? (flerval, figur) | 1 | gravitationen |
+| 9.756 | Tidvattnet vid kusten (flerval, figur) | 1 | gravitationen |
+| 9.757 | Räckvidderna i en tabell: stark mot svag | 1 | 1000 gånger |
+| 9.758 | Ballongen som lyfter håret (flerval, figur) | 1 | den elektromagnetiska |
+| 9.759 | Gravitationskraften i väteatomen ur den elektriska kraften (figur) | 1 | 3,6·10⁻⁴⁷ N |
+| 9.760 | Krafterna i ordning från starkast till svagast (flerval) | 2 | stark, em, svag, gravitation |
+| 9.761 | Varför märks inte den starka kraften i vardagen? (flerval) | 2 | kort räckvidd |
+| 9.762 | Kraft mellan protonerna men inte neutronerna i en heliumkärna (flerval, figur) | 2 | den elektriska |
+| 9.763 | Luftmotståndet på en fallskärm (flerval, figur) | 2 | den elektromagnetiska |
+| 9.764 | Två protoner, 58 N vid 2,0 fm, avståndet 1,0 fm (figur) | 2 | 230 N |
+
+Området har nu 37 kort på nivå 1–2, varav 15 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `konstigt.py fy1 fyra_krafterna`, `kvar.py fy1 omr:fyra_krafterna` och breddkontrollen har inga anmärkningar på de nya korten.
+- Figurerna är granskade i rendering. En hjälptext i solfiguren (”Vad drar gasen inåt?”) togs bort, eftersom pilarna räcker.
+- SVG-granskningen ger bara att minustecknet i 9.759 ligger inuti elektronens cirkel, vilket är avsiktligt.
+- Sex kort visades i Kunskapsgymmet: tre flerval, tabellen och två talsvar i N.
+- Facit och ledtrådar är lästa i renderingen. Hela testsviten har samma 64 kända fel som före ändringen.
+- Regressionstest: ”Fy1 de fyra fundamentala krafterna: 9.755–9.764 räknas om, fem på nivå 1 och fem på nivå 2”.
