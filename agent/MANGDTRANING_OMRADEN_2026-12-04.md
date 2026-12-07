@@ -1448,3 +1448,34 @@ Kontroller:
 - SVG-granskningen har inga anmärkningar på korten. Tre kort visades i Kunskapsgymmet.
 - `fysik1-standardmodellen-2026-10-21.test.js` räknar nu med 41 kort. `fysik1-partiklar-medicin.test.js` var rött i baslinjen, eftersom 9.587–9.589 (medicinska metoder) saknade oberoende omräkning. De är nu omräknade (2520 pulser, 25 procentenheter, 6,0 cm) tillsammans med de nya talkorten i fyra krafterna och standardmodellen, och testet är grönt. Hela testsviten har nu 63 kända fel i stället för 64.
 - Regressionstest: ”Fy1 standardmodellen: 9.775–9.784 på nivå 1–2, laddningar bara i facit”.
+
+## Fy1 Fission och energiutvinning (fission), 2026-12-07
+
+Området hade 24 kort på nivå 1–2 men bara två figurer, och nästan alla beräkningar utgick från 200 MeV per klyvning.
+Modulen `tools/mangd_2026_12_04/fy1_fission.py` lägger till tio kort, fyra med figur, i familjen
+”Fission och energiutvinning”.
+
+| Id | Sammanhang | Nivå | Svar |
+|---|---|---:|---|
+| 9.785 | Kokvattenreaktor med bokstäver: vad bromsar kedjereaktionen? (flerval, figur) | 1 | del B, styrstavarna |
+| 9.786 | En av tre neutroner klyver nästa kärna (flerval, figur) | 2 | konstant effekt |
+| 9.787 | Energin per klyvning ur bindningsenergikurvan (figur) | 2 | ≈ 210 MeV |
+| 9.788 | Uran jämfört med stenkol | 2 | 2,8·10³ kg |
+| 9.789 | Grundämnet X i en klyvning till cesium-137 (flerval) | 1 | rubidium |
+| 9.790 | Ett dygns el från en reaktor räcker till villor | 2 | 1 320 |
+| 9.791 | Verkningsgraden ur ett energiflöde (figur) | 1 | 34 % |
+| 9.792 | Massminskningen vid 200 MeV, i u | 1 | 0,21 u |
+| 9.793 | Vad är mindre efter klyvningen? (flerval) | 1 | massan |
+| 9.794 | Varför klyvningsprodukterna är radioaktiva (flerval) | 2 | för många neutroner, beta |
+
+Området har nu 34 kort på nivå 1–2, varav 17 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `konstigt.py`, `kvar.py fy1 omr:fission` och breddkontrollen har inga anmärkningar.
+- Bindningsenergikurvan är räknad med den semiempiriska massformeln (7,62 MeV vid A = 235 och 8,51 MeV vid A = 118). Punkternas
+  värden står i figuren, så uppskattningen 235 · 0,9 MeV blir entydig.
+- SVG-granskningen hittade textkrockar i kedjereaktionen (”klyvning” mot neutronpilen och förklaringen mot en styrstav) och i
+  bindningsenergikurvan (etiketterna mot rutnätet). De är flyttade eller har vit bakgrund. Bokstäverna i ringar i reaktorbilden är avsiktliga.
+- 1 u = 931,5 MeV står bara i `kgInstruktion` på 9.792.
+- `fysik1-fission.test.js` räknar om de fem nya talkorten oberoende. Hela testsviten har samma 63 kända fel som före omgången.
+- Regressionstest: ”Fy1 fission: tio kort med reaktorbild, kedjereaktion, bindningsenergikurva och energiflöde (2026-12-07)”.

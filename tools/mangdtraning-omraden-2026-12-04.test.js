@@ -1932,3 +1932,29 @@ test('Fy1 standardmodellen: 9.775–9.784 på nivå 1–2, laddningar bara i fac
   assert.equal(ratt('9.782'), 'ddd');
   assert.ok(Math.abs(3 * d + 1) < 1e-12);
 });
+
+test('Fy1 fission: tio kort med reaktorbild, kedjereaktion, bindningsenergikurva och energiflöde (2026-12-07)', () => {
+  const qf = (id) => FY1.find((x) => x.id === id && x.omr === 'fission');
+  const niva = { 1: 0, 2: 0 };
+  for (let n = 785; n <= 794; n++) {
+    const q = qf(`9.${n}`);
+    assert.ok(q, `9.${n}`);
+    assert.equal(q.familj, 'Fission och energiutvinning');
+    assert.equal(q.tillagd, 'mängdträning 2026-12-04');
+    assert.doesNotMatch(q.t, /931|1,602|Svara |Avrunda/, `${q.id}: konstant eller svarsinstruktion i frågan`);
+    niva[q.traningsniva]++;
+  }
+  assert.deepEqual(niva, { 1: 5, 2: 5 });
+  for (const id of ['9.785', '9.786', '9.787', '9.791']) assert.match(qf(id).t, /<svg/, id);
+  assert.ok(Math.abs(qf('9.787').rättSvar - 235 * 0.9) < 1e-9);
+  assert.ok(Math.abs(qf('9.790').rättSvar - 1320) < 1e-9);
+  assert.ok(Math.abs(qf('9.791').rättSvar - 100000 / 2900) < 1e-9);
+  assert.match(qf('9.792').kgInstruktion, /931,5/);
+  const ratt = (id) => qf(id).alternativ.find((a) => a.ratt).txt;
+  assert.equal(ratt('9.785'), 'Del B');
+  assert.match(ratt('9.786'), /konstant/);
+  assert.equal(ratt('9.789'), 'Rubidium (Rb)');
+  assert.equal(ratt('9.793'), 'Massan');
+  assert.match(ratt('9.794'), /för många neutroner/);
+  assert.equal(92 - 55, 37);
+});
