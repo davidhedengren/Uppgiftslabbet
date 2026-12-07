@@ -1527,3 +1527,33 @@ test('Ma4 forskjutna_kurvor: 2.840–2.849 räknas om', () => {
   assert.equal([...Array(24).keys()].reduce((a, b) => (P(b) > P(a) ? b : a)), r('2.848'));
   assert.deepEqual([...r('2.849')], varv.filter((x) => Math.abs(sin(x) - sin(x - 90)) < 1e-12));
 });
+
+test('Ma4 trig_problemlosning_1, andra omgången: 1.766–1.775 räknas om', () => {
+  const MATO2 = bank('uppgiftermato2.js', 'BANKMATO2');
+  const q = (id) => MATO2.find((x) => x.id === id && x.tillagd === 'mängdträning 2026-12-04');
+  for (let n = 766; n <= 775; n++) {
+    const u = q(`1.${n}`);
+    assert.ok(u, `1.${n}`);
+    assert.equal(u.omr, 'trig_problemlosning_1', u.id);
+    assert.ok([1, 2].includes(u.traningsniva), u.id);
+  }
+  const sin = (v) => Math.sin((v * Math.PI) / 180);
+  const cos = (v) => Math.cos((v * Math.PI) / 180);
+  const r = (id) => q(id).rättSvar;
+  const ratt = (id) => [...q(id).alternativ.filter((a) => a.ratt).map((a) => a.txt)];
+  assert.equal(r('1.766'), [...Array(1080).keys()].filter((x) => Math.abs(sin(x) - 0.5) < 1e-12).length);
+  assert.deepEqual(ratt('1.767'), ['\\(\\sin x\\) är aldrig större än 1.']);
+  assert.ok(ratt('1.768')[0].startsWith('Två lösningar, för alla'));
+  assert.deepEqual([...r('1.769')], [-4, 4]);
+  // 1.770: sin x = a har exakt en lösning i 0 ≤ x < 180° för a = 0 och a = 1
+  const halv = [...Array(1800).keys()].map((x) => x / 10);
+  const antal = (a) => halv.filter((x) => Math.abs(sin(x) - a) < 1e-9).length;
+  assert.deepEqual([antal(0), antal(1), antal(0.5), antal(-0.5)], [1, 1, 2, 0]);
+  assert.deepEqual([...r('1.770')], [0, 1]);
+  near(r('1.771'), 0.5 * 5 * 8 * sin(30), 1e-12, '1.771');
+  near(r('1.772'), 0.8 ** 2 - 0.6 ** 2, 1e-12, '1.772');
+  near(300 * cos(r('1.773')), 150, 1e-9, '1.773');
+  near(9 + 25 - 30 * cos(r('1.774')), 49, 1e-9, '1.774');
+  const v = Math.atan(0.75);
+  assert.deepEqual([...r('1.775')], [Math.round(Math.sin(v) * 1e9) / 1e9, Math.round(Math.cos(v) * 1e9) / 1e9]);
+});

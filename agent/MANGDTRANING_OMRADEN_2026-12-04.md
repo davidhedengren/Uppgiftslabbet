@@ -1078,3 +1078,31 @@ Kontroller, med den utökade rutinen:
 - Alla tio korten visades i Kunskapsgymmet.
 - Facit och ledtrådar är lästa i renderingen.
 - Regressionstest: ”Ma4 forskjutna_kurvor: 2.840–2.849 räknas om” i `tools/mangdtraning-omraden-2026-12-04.test.js`.
+
+## Ma 4, trigonometrisk problemlösning, andra omgången (`trig_problemlosning_1`, 2026-12-07)
+
+Efter första omgången hade området 18 kort på nivå 1–2. Den andra omgången är byggd i `tools/mangd_2026_12_04/ma4_trig_problemlosning_2.py`. Den blandar antal lösningar (tre varv, ett halvt varv, tangens och en parameter) med tillämpningar av areasatsen, dubbla vinkeln, cosinussatsen och sambandet mellan tangens, sinus och cosinus. Inget svar upprepar ett svar som redan finns i området.
+
+| Id | Sammanhang och vad som söks | Nivå | Svar |
+|---|---|---:|---|
+| 1.766 | Antal lösningar till \(\sin x=0{,}5\) på tre varv (graf) | 1 | 6 |
+| 1.767 | Varför \(\sin x=1{,}2\) saknar lösning (flerval) | 1 | \(\sin x\le1\) |
+| 1.768 | Antal lösningar till \(\tan x=a\) på ett varv (flerval) | 2 | två för alla \(a\) |
+| 1.769 | För vilka \(k\) har \(4\cos x+k=0\) lösningar | 2 | \(-4\) och 4 |
+| 1.770 | Exakt en lösning till \(\sin x=a\) för \(0^\circ\le x<180^\circ\) (graf) | 2 | \(a=0\), \(a=1\) |
+| 1.771 | Arean av ett trädgårdsland med areasatsen (figur) | 1 | 10 m² |
+| 1.772 | \(\cos2v\) i en 3-4-5-triangel (figur) | 1 | 0,28 |
+| 1.773 | En solpanel, \(300\cos v=150\) | 1 | \(60^\circ\) |
+| 1.774 | Vinkeln mellan klockans visare med cosinussatsen (figur) | 2 | \(120^\circ\) |
+| 1.775 | \(\sin v\) och \(\cos v\) ur lutningen \(\tan v=0{,}75\) | 2 | 0,6 och 0,8 |
+
+Området har nu 28 kort på nivå 1–2 (tidigare 18) och 9 kort på nivå 1.
+
+Kontroller, med den utökade rutinen:
+- KaTeX gav 0 fel, och bankvalidatorn, språkspärren, `konstigt.py`, `kvar.py` och breddkontrollen har inga anmärkningar.
+- Klockfiguren i 1.774 visade först fel klockslag: timvisaren pekade på 12 och minutvisaren på 4. Nu visar den klockan 4 med rätt längdförhållande, och vinkelns etikett ligger innanför den streckade sträckan \(d\).
+- I Kunskapsgymmet bröts olikheter och ”5 cm” mitt i (1.766, 1.773 och 1.774). Instruktionen ”Skriv ett värde i varje fält.” i 1.770 är borttagen, eftersom Kunskapsgymmet redan visar en egen instruktion för mängdsvar.
+- SVG-granskningen hittade först ett tolkningsfel i 1.770: tecknet `<` stod i bildtexten (aria-label). Bildtexten är omskriven. Den sista körningen gav bara två INFO-noteringar (`ANGLE_ARC_REVIEW`) i 1.771 och 1.772, där vinkelbenen är triangelns sidor.
+- Alla tio korten visades i Kunskapsgymmet, 1.771 med enheten m².
+- Facit och ledtrådar är lästa i renderingen.
+- Regressionstest: ”Ma4 trig_problemlosning_1, andra omgången: 1.766–1.775 räknas om” i `tools/mangdtraning-omraden-2026-12-04.test.js`.
