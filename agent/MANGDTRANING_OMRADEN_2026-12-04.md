@@ -1134,3 +1134,32 @@ Kontroller:
 - Alla tio korten visades i Kunskapsgymmet, med enheterna m, kWh och m³ i 4.736, 4.740 och 4.741.
 - Facit och ledtrådar är lästa i renderingen.
 - Regressionstest: ”Ma4 areor_mellan_kurvor, nivå 3: 4.735–4.744 räknas om med numerisk integration” i `tools/mangdtraning-omraden-2026-12-04.test.js`.
+
+## Ma 4, grafiska metoder, andra omgången (`grafiska_metoder`, 2026-12-07)
+
+Området hade 21 kort på nivå 1–2. Den nya omgången är byggd i `tools/mangd_2026_12_04/ma4_grafiska_metoder_2.py` och ger tio kort, alla med figur. De tränar att läsa integraler som areor i olika sorters grafer och upprepar inget som redan finns i området.
+
+| Id | Sammanhang och grafisk metod | Nivå | Svar |
+|---|---|---:|---|
+| 4.745 | En elbil laddas, trappstegsgraf med tre rektanglar | 1 | 8,2 kWh |
+| 4.746 | \(\int_0^3(x-3)\,dx\): en triangel under x-axeln ger en negativ integral | 1 | −4,5 |
+| 4.747 | En rät linje och en kvartscirkel | 2 | \(4+\pi\) |
+| 4.748 | \(\int_0^3(0{,}5x+1)\,dx\) som en parallelltrapets | 1 | 5,25 |
+| 4.749 | Farten ur en accelerationsgraf, med startfart | 2 | 16 m/s |
+| 4.750 | Räkna rutor under \(y=0{,}25x^2+1\) (kontroll med integral) | 1 | ≈ 9–10 |
+| 4.751 | Graf som är symmetrisk kring y-axeln | 2 | 8,4 |
+| 4.752 | Vilken integral är störst? (flerval, areor med tecken) | 2 | \(\int_0^3\) |
+| 4.753 | Vattennivån i en damm, area med tecken | 2 | 3,5 cm |
+| 4.754 | Ett tåg som bromsar in (km/h och h) | 1 | 195 km |
+
+Området har nu 31 kort på nivå 1–2 (tidigare 21).
+
+Kontroller:
+- KaTeX gav 0 fel, och bankvalidatorn, `konstigt.py`, `kvar.py` och breddkontrollen har inga anmärkningar på de nya korten.
+- Etiketterna ligger inte på linjer. Där en graf korsar x-axeln står skalvärdet på den sida där grafen inte går (4.746, 4.752, 4.753).
+- Allmänna rubriker (”Lägg ihop”, ”Uppskattning”) är utbytta mot rubriker för just uppgiften.
+- Språkkontrollen i området flaggade också äldre kort. I 3.177 är ”vågrät” borttaget, eftersom ”linjen \(y=a\)” räcker, och bildtexten är ändrad på samma sätt. Flaggorna ”figur saknas” för 3.04, 3.11, 3.463, 3.464 och 3.522 är falsklarm, eftersom ”grafen” där betyder funktionens graf. De korten är oförändrade.
+- SVG-granskningen hittade först etiketter på stödlinjer (4.745, 4.746, 4.748–4.751). Stödlinjer som inte behövs är borttagna, skalvärdena står med små streck och etiketterna är flyttade. Den sista körningen har inga anmärkningar på korten. Figuren i 3.177 har kvar tre äldre anmärkningar (”0” och ”y = x²” på linjer, en ram nära kanten), som inte ingår i den här omgången.
+- Alla tio korten visades i Kunskapsgymmet, med enheterna kWh, m/s, cm och km.
+- Facit och ledtrådar är lästa i renderingen.
+- Regressionstest: ”Ma4 grafiska_metoder, andra omgången: 4.745–4.754 räknas om med numerisk integration”.

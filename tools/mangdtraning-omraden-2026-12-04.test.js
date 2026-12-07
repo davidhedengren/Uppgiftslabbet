@@ -1606,3 +1606,37 @@ test('Ma4 areor_mellan_kurvor, nivå 3: 4.735–4.744 räknas om med numerisk in
   assert.equal(q('4.740').svarEnhet, 'kWh');
   assert.equal(q('4.741').svarEnhet, 'm³');
 });
+
+test('Ma4 grafiska_metoder, andra omgången: 4.745–4.754 räknas om med numerisk integration', () => {
+  const MATO2 = bank('uppgiftermato2.js', 'BANKMATO2');
+  const q = (id) => MATO2.find((x) => x.id === id && x.tillagd === 'mängdträning 2026-12-04');
+  for (let n = 745; n <= 754; n++) {
+    const u = q(`4.${n}`);
+    assert.ok(u, `4.${n}`);
+    assert.equal(u.omr, 'grafiska_metoder', u.id);
+    assert.ok([1, 2].includes(u.traningsniva), u.id);
+    assert.ok(u.t.includes('<svg'), `${u.id} har figur`);
+  }
+  const integral = (f, a, b, n = 20000) => {
+    const h = (b - a) / n;
+    let s = 0;
+    for (let i = 0; i < n; i++) s += f(a + (i + 0.5) * h);
+    return s * h;
+  };
+  const varde = (x) => (typeof x === 'number' ? x : Function(`return ${String(x).replace(/pi/g, 'Math.PI')}`)());
+  const r = (id) => varde(q(id).rättSvar);
+  near(r('4.745'), integral((t) => (t < 2 ? 3 : t < 3.5 ? 1.2 : 0.4), 0, 4.5), 1e-3, '4.745');
+  near(r('4.746'), integral((x) => x - 3, 0, 3), 1e-6, '4.746');
+  near(r('4.747'), integral((x) => (x <= 2 ? 2 : Math.sqrt(Math.max(4 - (x - 2) ** 2, 0))), 0, 4), 1e-3, '4.747');
+  near(r('4.748'), integral((x) => 0.5 * x + 1, 0, 3), 1e-6, '4.748');
+  near(r('4.749'), 5 + integral((t) => (t <= 4 ? 2 : 2 - (2 * (t - 4)) / 3), 0, 7), 1e-6, '4.749');
+  // 4.750: rutuppskattningen 10 och det exakta värdet 28/3 ska båda godtas
+  const u50 = q('4.750');
+  for (const svar of [28 / 3, 9, 10]) assert.ok(Math.abs(svar - u50.rättSvar) <= u50.tolerans, `4.750 ${svar}`);
+  near(integral((x) => 0.25 * x * x + 1, 0, 4), 28 / 3, 1e-6, '4.750 exakt');
+  near(r('4.751'), 2 * integral((x) => 2 - 0.2 * x * x, 0, 3), 1e-6, '4.751');
+  assert.ok(q('4.752').alternativ.find((a) => a.ratt).txt.includes('\\int_0^3'));
+  near(r('4.753'), integral((t) => (t <= 3 ? 2 : 2 - (t - 3)), 0, 8), 1e-6, '4.753');
+  near(r('4.754'), integral((t) => (t <= 1.5 ? 120 : Math.max(120 - 480 * (t - 1.5), 0)), 0, 1.75), 1e-2, '4.754');
+  assert.deepEqual(['4.745', '4.749', '4.753', '4.754'].map((id) => q(id).svarEnhet), ['kWh', 'm/s', 'cm', 'km']);
+});
