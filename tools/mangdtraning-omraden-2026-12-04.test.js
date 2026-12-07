@@ -1873,3 +1873,34 @@ test('Fy1 de fyra fundamentala krafterna: 9.755–9.764 räknas om, fem på niv�
   for (const id of ['9.755', '9.756', '9.758', '9.759', '9.762', '9.763', '9.764']) assert.ok(/<svg/.test(qf(id).t), `${id}: figur saknas`);
   assert.ok(/<table/.test(qf('9.757').t));
 });
+
+test('Fy1 strålning och materia: 9.765–9.774 räknas om, fem på nivå 1 och fem på nivå 2', () => {
+  const qf = (id) => FY1.find((x) => x.id === id && x.omr === 'stralning_materia');
+  const niva = { 1: 0, 2: 0 };
+  for (let n = 765; n <= 774; n++) {
+    const q = qf(`9.${n}`);
+    assert.ok(q, `9.${n}`);
+    assert.ok(['Skärmning och halveringstjocklek', 'Joniserande strålning och genomträngning'].includes(q.familj), q.id);
+    assert.equal(q.tillagd, 'mängdträning 2026-12-04');
+    niva[q.traningsniva]++;
+  }
+  assert.deepEqual(niva, { 1: 5, 2: 5 });
+  const ok = (id, v, enh) => {
+    assert.ok(Math.abs(qf(id).rättSvar - v) <= 1e-9 * Math.abs(v), id);
+    assert.equal(qf(id).svarEnhet ?? null, enh, id);
+  };
+  ok('9.770', 1.5, 'cm');
+  ok('9.771', 800 / 2 ** (12 / 4), null);
+  ok('9.772', 640 / 2 ** 3, null);
+  ok('9.773', (4.8 / 1.2) * 11, 'cm');
+  ok('9.774', 0.5 / 2, 'mm');
+  const ratt = (id) => qf(id).alternativ.find((a) => a.ratt).txt;
+  assert.match(ratt('9.765'), /luft/);
+  assert.equal(ratt('9.766'), 'Betastrålning');
+  assert.equal(ratt('9.767'), 'Gammastrålning');
+  assert.equal(ratt('9.768'), 'Pil 2');
+  assert.equal(ratt('9.769'), 'Synligt ljus');
+  for (const id of ['9.765', '9.766', '9.768', '9.770', '9.771', '9.772', '9.774']) assert.ok(/<svg/.test(qf(id).t), `${id}: figur saknas`);
+  for (const id of ['9.767', '9.773']) assert.ok(/<table/.test(qf(id).t), id);
+  for (const id of ['9.770', '9.771', '9.772']) assert.doesNotMatch(qf(id).t, /#e3e9f0/, `${id}: ljust rutnät`);
+});

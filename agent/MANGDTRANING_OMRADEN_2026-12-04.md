@@ -1388,3 +1388,34 @@ Kontroller:
 - Sex kort visades i Kunskapsgymmet: tre flerval, tabellen och två talsvar i N.
 - Facit och ledtrådar är lästa i renderingen. Hela testsviten har samma 64 kända fel som före ändringen.
 - Regressionstest: ”Fy1 de fyra fundamentala krafterna: 9.755–9.764 räknas om, fem på nivå 1 och fem på nivå 2”.
+
+## Fy1 Strålningens växelverkan med materia (stralning_materia), 2026-12-07
+
+Området hade 34 kort på nivå 1–2, och nästan alla halveringstjockleksuppgifter var samma mening med nya tal och utan figur
+(”För en viss strålning är halveringstjockleken … Hur många procent passerar …?”). Modulen
+`tools/mangd_2026_12_04/fy1_stralning_materia.py` lägger till tio kort med sju figurer (två grafer med mörkt rutnät och ett
+stapeldiagram) och två tabeller.
+
+| Id | Sammanhang | Familj | Nivå | Svar |
+|---|---|---|---:|---|
+| 9.765 | Rökdetektorns alfakälla i taket (flerval, figur) | joniserande | 1 | hölje och luft stoppar |
+| 9.766 | Strålkälla som mäter papperstjocklek (flerval, figur) | joniserande | 2 | beta |
+| 9.767 | Mätserie med papper, aluminium och bly (flerval, tabell) | joniserande | 2 | gamma |
+| 9.768 | Tre pilar genom papper, aluminium och bly (flerval, figur) | joniserande | 1 | pil 2 |
+| 9.769 | Vilken strålning är inte joniserande? (flerval) | joniserande | 1 | synligt ljus |
+| 9.770 | Halveringstjockleken i stål ur en graf | skärmning | 1 | 1,5 cm |
+| 9.771 | Pulser bakom 12 cm betong ur en graf som slutar vid 8 cm | skärmning | 2 | 100 pulser/min |
+| 9.772 | Stapeldiagram med noll, en och två blyplattor | skärmning | 1 | 80 pulser/min |
+| 9.773 | Vatten i stället för 4,8 cm bly (tabell) | skärmning | 2 | 44 cm |
+| 9.774 | Tandläkarens blyförkläde, 0,50 mm och 25 % | skärmning | 2 | 0,25 mm |
+
+Området har nu 44 kort på nivå 1–2, varav 22 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `konstigt.py fy1 stralning_materia`, `kvar.py fy1 omr:stralning_materia` och breddkontrollen har inga anmärkningar på de nya korten.
+- Figurerna är granskade i rendering. Pilarna i 9.768 utgår nu från källan, och gammapilen går snett genom alla tre skikten.
+- SVG-granskningen hittade först axelnamnen inne i rutnätet (9.770, 9.771) och stapelvärden på en rutnätslinje (9.772). Axelnamnen står nu utanför rutnätet och värdena inne i staplarna. Den sista körningen har inga anmärkningar på korten.
+- `fysik1-stralning.test.js` kräver en oberoende omräkning av alla numeriska kort i området; de fem nya är tillagda där.
+- Tre kort visades i Kunskapsgymmet (tabellflerval, graf utan enhet och svar i mm).
+- Facit och ledtrådar är lästa i renderingen. Hela testsviten har samma 64 kända fel som före ändringen.
+- Regressionstest: ”Fy1 strålning och materia: 9.765–9.774 räknas om, fem på nivå 1 och fem på nivå 2”.
