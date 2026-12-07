@@ -878,3 +878,31 @@ Kontroller, med den utökade rutinen:
 - Alla tio korten visades i Kunskapsgymmet, även de två svarsfälten x och y i 1.748.
 - Facit och ledtrådar är lästa i renderingen.
 - Regressionstest: ”Ma4 additionsformler: 1.746–1.755 räknas om” i `tools/mangdtraning-omraden-2026-12-04.test.js`.
+
+## Ma 4, problemlösning med derivata (`derivata_problemlosning`, 2026-12-07)
+
+Området hade 57 uppgifter men bara 20 på nivå 1–2. Många av dem var rektanglar med given omkrets, lådor av kartong eller modeller av typen \(te^{-kt}\). De tio nya korten (byggda i `tools/mangd_2026_12_04/ma4_derivata_problemlosning.py`, id 2.800–2.809 eftersom området har id-prefixet 2) använder andra funktioner (\(\ln x\), \(e^x\), \(\sin v\), \(1/v\)) och andra representationer (graf, tabell, flerval och figur).
+
+| Id | Sammanhang och vad som söks | Nivå | Svar |
+|---|---|---:|---|
+| 2.800 | Tangenten till \(x^3/4\) i \((2,\ 2)\) (graf) | 2 | \(y=3x-4\) |
+| 2.801 | Lisa lämnar en skateramp \(y=0{,}25x^2\) vid kanten: vinkeln mot marken (figur) | 2 | \(63{,}4^\circ\) |
+| 2.802 | Vilken av tre linjer är tangent till \(\ln x\) i \((1,\ 0)\)? (flerval, graf) | 1 | Linje B, lutningen 1 |
+| 2.803 | Punkten där \(e^x\) har lutningen 3 | 2 | \((\ln3,\ 3)\) |
+| 2.804 | Melkers armband: största vinst ur en tabell med \(V'(x)\) | 1 | 30 armband |
+| 2.805 | Pris på cykeluthyrning, \(I(p)=p(120-2p)\) | 2 | 30 kr |
+| 2.806 | Lastbilens kostnad per mil, \(K(v)=0{,}5v+2450/v\) | 2 | 70 km/h |
+| 2.807 | Ronjas gödsling, \(V(x)=300\ln x-6x\) | 2 | 50 kg |
+| 2.808 | Altan i det räta hörnet av en triangelformad tomt (figur) | 2 | 12 m² |
+| 2.809 | Solsegel med två kanter 5 m och 8 m, \(A=20\sin v\) (figur) | 1 | \(90^\circ\) och 20 m² |
+
+Området har nu 30 kort på nivå 1–2 (tidigare 20) och 8 kort på nivå 1 (tidigare 5). Fyra nya kort hör till ”Tangentproblem i tillämpningar”, fyra till ”Tillämpad optimering med derivata” och två till ”Geometrisk optimering med derivata”.
+
+Kontroller, med den utökade rutinen:
+- KaTeX gav 0 fel, och bankvalidatorn, språkspärren i byggskriptet och `konstigt.py` har inga anmärkningar om de nya korten.
+- `kvar.py` invände mot ”mot det vågräta” i 2.801, som nu säger ”mot marken”.
+- Breddkontrollen hittade fyra breda rader i facit till 2.804, 2.806 och 2.807. I Kunskapsgymmet klipptes formeln i 2.807 på mobil. Definitionsmängderna i 2.806, 2.807 och 2.809 står nu efter formeln.
+- SVG-granskningen: i 2.800 korsade tangenten skalsiffran 1, som togs bort. I 2.801 låg ”kanten” och ”x (m)” på rutnätslinjer, så ”kanten” står nu under punkten och skalsteget 5 är borttaget. I 2.802 låg A, B, C och ”y = ln x” på rutnätslinjerna y = 2, y = 1 och x = 4, så de linjerna togs bort och etiketten flyttades. Kvar är bara en INFO om den lilla vinkelbågen i 2.809.
+- Alla tio korten visades i Kunskapsgymmet: flervalet i 2.802, tabellen i 2.804, enheterna kr, km/h, kg och m² samt de två svarsfälten i 2.803 och 2.809.
+- Facit och ledtrådar är lästa i renderingen.
+- Regressionstest: ”Ma4 derivata_problemlosning: 2.800–2.809 räknas om” i `tools/mangdtraning-omraden-2026-12-04.test.js`.

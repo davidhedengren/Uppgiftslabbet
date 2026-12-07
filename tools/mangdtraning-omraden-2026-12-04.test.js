@@ -1310,3 +1310,38 @@ test('Ma4 additionsformler: 1.746–1.755 räknas om', () => {
   // 1.755: sin u = 0,6 och v = 90° − u
   near(q('1.755').rättSvar, cos(90 - Math.asin(0.6) / r), 1e-12, '1.755');
 });
+
+test('Ma4 derivata_problemlosning: 2.800–2.809 räknas om', () => {
+  const MATO2 = bank('uppgiftermato2.js', 'BANKMATO2');
+  const q = (id) => MATO2.find((x) => x.id === id && x.tillagd === 'mängdträning 2026-12-04');
+  for (let n = 800; n <= 809; n++) {
+    const u = q(`2.${n}`);
+    assert.ok(u, `2.${n}`);
+    assert.equal(u.omr, 'derivata_problemlosning', u.id);
+    assert.equal(u.kap, 3, u.id);
+    assert.ok([1, 2].includes(u.traningsniva), u.id);
+  }
+  const d = (f, x, h = 1e-6) => (f(x + h) - f(x - h)) / (2 * h);
+  const argmax = (f, a, b, n = 100000) => { let bx = a; for (let i = 0; i <= n; i++) { const x = a + (b - a) * i / n; if (f(x) > f(bx)) bx = x; } return bx; };
+  // 2.800: tangent till x³/4 i (2, 2)
+  const k800 = d((x) => x ** 3 / 4, 2);
+  near(k800, 3, 1e-6, '2.800');
+  assert.equal(q('2.800').rättSvar, `y=${Math.round(k800)}*x-${Math.round(k800 * 2 - 2)}`);
+  near(q('2.801').rättSvar, Math.atan(d((x) => 0.25 * x * x, 4)) * 180 / Math.PI, 0.05, '2.801');
+  assert.deepEqual([...q('2.802').alternativ.filter((a) => a.ratt).map((a) => a.txt)], [`Linje B, som har lutningen ${Math.round(d(Math.log, 1))}`]);
+  const [x803, y803] = q('2.803').rättSvar;
+  near(d(Math.exp, Math.log(3)), 3, 1e-6, '2.803');
+  assert.equal(x803, 'ln(3)');
+  assert.equal(y803, 3);
+  const Vp = [[10, 6], [20, 3], [30, 0], [40, -2], [50, -5]];
+  const byte = Vp.filter(([, v], i) => v === 0 && Vp[i - 1][1] > 0 && Vp[i + 1][1] < 0).map(([x]) => x);
+  assert.deepEqual(byte, [q('2.804').rättSvar]);
+  near(argmax((p) => p * (120 - 2 * p), 0, 60), q('2.805').rättSvar, 1e-3, '2.805');
+  near(argmax((v) => -(0.5 * v + 2450 / v), 30, 90), q('2.806').rättSvar, 1e-3, '2.806');
+  near(argmax((x) => 300 * Math.log(x) - 6 * x, 1, 100), q('2.807').rättSvar, 1e-3, '2.807');
+  const A808 = (x) => x * (8 - 4 * x / 3);
+  near(A808(argmax(A808, 0, 6)), q('2.808').rättSvar, 1e-6, '2.808');
+  const A809 = (v) => 0.5 * 5 * 8 * Math.sin(v * Math.PI / 180);
+  const v809 = argmax(A809, 0, 180, 18000);
+  assert.deepEqual([...q('2.809').rättSvar], [Math.round(v809), Math.round(A809(v809))]);
+});
