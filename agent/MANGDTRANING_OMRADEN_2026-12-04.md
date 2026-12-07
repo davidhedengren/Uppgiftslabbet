@@ -962,3 +962,32 @@ Kontroller, med den utökade rutinen:
 - Alla tio korten visades i Kunskapsgymmet med enheterna l/h, kPa/s, m²/s, kg/s, s/min, cm²/s, m/s och W.
 - Facit och ledtrådar är lästa i renderingen.
 - Regressionstest: ”Ma4 forandringshastigheter, andra omgången: 3.554–3.563 räknas om” i `tools/mangdtraning-omraden-2026-12-04.test.js`.
+
+## Ma 4, derivering med kvotregeln (`kvotregeln`, 2026-12-07)
+
+Området hade 18 kort på nivå 1–2. Nästan alla var ”Derivera …” med liknande kvoter, till exempel \(\frac{x}{x+1}\) flera gånger. Den nya omgången är byggd i `tools/mangd_2026_12_04/ma4_kvotregeln.py`. Uppgifterna har id-prefix 2 som resten av området men ligger i kapitel 3. De ger kvotregeln i tabell-, graf- och tillämpningsform.
+
+| Id | Sammanhang och vad som söks | Nivå | Svar |
+|---|---|---:|---|
+| 2.810 | Kvotregeln ur en tabell med \(u(2)\), \(u'(2)\), \(v(2)\) och \(v'(2)\) | 1 | \(\frac23\) |
+| 2.811 | Sara skriver plus i kvotregelns täljare (flerval) | 1 | minus i täljaren |
+| 2.812 | Lutningen i origo för \(\frac{4x}{x^2+1}\) (graf) | 1 | 4 |
+| 2.813 | Belysningen \(E=\frac{200}{x^2+4}\) under en lampa | 1 | \(-12{,}5\) |
+| 2.814 | Läkemedel i blodet, \(C=\frac{20t}{t^2+4}\) | 2 | 2,4 |
+| 2.815 | Bildavståndet för en lins, \(b=\frac{10a}{a-10}\) (figur) | 2 | \(-1\) |
+| 2.816 | Effekten \(P=\frac{144R}{(R+2)^2}\) i en lampa, \(P'(R)=0\) | 2 | 2 Ω |
+| 2.817 | Tangenten till \(\frac{x+3}{x-1}\) i \((3,\ 3)\) (graf) | 2 | \(y=-x+6\) |
+| 2.818 | Fiskbeståndet \(N=\frac{600t}{t+2}\) (graf) | 2 | 75 fiskar/år |
+| 2.819 | Är \(\frac{x}{x+3}\) växande för \(x>-3\)? (flerval) | 2 | ja, \(f'(x)>0\) |
+
+Området har nu 28 kort på nivå 1–2 (tidigare 18) och 9 kort på nivå 1.
+
+Kontroller, med den utökade rutinen:
+- KaTeX gav 0 fel, och bankvalidatorn, språkspärren och `kvar.py` har inga anmärkningar.
+- `konstigt.py` tolkade ”bilden” i 2.815 som en hänvisning till en figur som saknas. Uppgiften har därför fått en figur med ljus, lins, bild och avstånden \(a\) och \(b\).
+- Breddkontrollen hittade två breda rader i facit, i 2.813 och 2.816. De är nu delade på två rader.
+- I figuren till 2.817 låg etiketten −2 på den vänstra grenen, och tangenten gick genom etiketten 7. Etiketten −2 är borttagen och tangenten är kortare. I 2.819 bröts \(x>-3\) mitt i olikheten, så den står nu i en grupp.
+- SVG-granskningen: i 2.812 låg ”y = f(x)” på rutnätslinjerna och i 2.818 låg ”N = 600” och ”t (år)” på linjen t = 20. Etiketterna är flyttade och t-axeln är längre. Efter det finns inga fynd i de fyra figurerna.
+- Alla tio korten visades i Kunskapsgymmet med enheterna Ω och fiskar/år.
+- Facit och ledtrådar är lästa i renderingen.
+- Regressionstest: ”Ma4 kvotregeln: 2.810–2.819 räknas om” i `tools/mangdtraning-omraden-2026-12-04.test.js`.

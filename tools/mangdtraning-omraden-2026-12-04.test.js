@@ -1403,3 +1403,34 @@ test('Ma4 forandringshastigheter, andra omgången: 3.554–3.563 räknas om', ()
   near(r('3.562'), d((v) => 20 - 18 * Math.cos(v), Math.PI / 6) * 0.1, 1e-6, '3.562');
   near(r('3.563'), d((v) => 40 * v * v, 6) * 0.5, 1e-6, '3.563');
 });
+
+test('Ma4 kvotregeln: 2.810–2.819 räknas om', () => {
+  const MATO2 = bank('uppgiftermato2.js', 'BANKMATO2');
+  const q = (id) => MATO2.find((x) => x.id === id && x.tillagd === 'mängdträning 2026-12-04');
+  for (let n = 810; n <= 819; n++) {
+    const u = q(`2.${n}`);
+    assert.ok(u, `2.${n}`);
+    assert.equal(u.omr, 'kvotregeln', u.id);
+    assert.equal(u.kap, 3, u.id);
+    assert.ok([1, 2].includes(u.traningsniva), u.id);
+  }
+  const d = (f, x, h = 1e-6) => (f(x + h) - f(x - h)) / (2 * h);
+  const r = (id) => q(id).rättSvar;
+  const ratt = (id) => [...q(id).alternativ.filter((a) => a.ratt).map((a) => a.txt)];
+  assert.equal(r('2.810'), '2/3');
+  near((4 * 3 - 6 * 1) / 3 ** 2, 2 / 3, 1e-12, '2.810');
+  assert.deepEqual(ratt('2.811'), ['Det ska vara minus i täljaren.']);
+  near(r('2.812'), d((x) => (4 * x) / (x * x + 1), 0), 1e-6, '2.812');
+  near(r('2.813'), d((x) => 200 / (x * x + 4), 2), 1e-6, '2.813');
+  near(r('2.814'), d((t) => (20 * t) / (t * t + 4), 1), 1e-6, '2.814');
+  near(r('2.815'), d((a) => (10 * a) / (a - 10), 20), 1e-6, '2.815');
+  near(parseFloat(r('2.816')), 2, 1e-12, '2.816');
+  near(d((R) => (144 * R) / (R + 2) ** 2, 2), 0, 1e-6, '2.816 derivatan');
+  // 2.817: tangenten till (x+3)/(x−1) i (3, 3) är y = −x + 6
+  const g = (x) => (x + 3) / (x - 1);
+  near(d(g, 3), -1, 1e-6, '2.817 lutning');
+  assert.equal(r('2.817'), 'y=-x+6');
+  near(parseFloat(r('2.818')), d((t) => (600 * t) / (t + 2), 2), 1e-6, '2.818');
+  assert.ok(ratt('2.819')[0].startsWith('Ja'));
+  for (const x of [-2.9, -1, 0, 5, 100]) assert.ok(d((t) => t / (t + 3), x) > 0);
+});
