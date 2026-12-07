@@ -28,7 +28,7 @@ test('Lådans modell: båda möjliga lådor, tredje algebraiska roten är omöjl
  const V=x=>x*(20-2*x)*(16-2*x),q=get(911);assert.deepEqual([...q.rättSvar],[2,4]);
  for(const x of [2,4,12])assert.equal(V(x),384);for(const x of q.rättSvar)assert.ok(x>0&&x<8);
  for(const x of [0,1,2,4,6,12])assert.equal(V(x)-384+0,4*(x-2)*(x-4)*(x-12)+0);
- assert.match(q.t,/GeoGebra/);assert.equal(q.svarsstruktur,'mängd');assert.deepEqual([...q.svarEnhet],['cm','cm']);
+ assert.equal(q.geogebra,true);assert.doesNotMatch(q.t,/GeoGebra/); /* taggen räcker (språkgenomläsning 2026-12-07) */assert.equal(q.svarsstruktur,'mängd');assert.deepEqual([...q.svarEnhet],['cm','cm']);
  // Sheet is drawn to a consistent 15 px/cm scale, including square cuts.
  assert.match(q.t,/x="80" y="55" width="300" height="240"/);assert.match(q.t,/width="45" height="45"/);
 });
