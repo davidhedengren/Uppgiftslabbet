@@ -1958,3 +1958,28 @@ test('Fy1 fission: tio kort med reaktorbild, kedjereaktion, bindningsenergikurva
   assert.match(ratt('9.794'), /för många neutroner/);
   assert.equal(92 - 55, 37);
 });
+
+test('Fy1 blandat kraft: 4.1367–4.1376 med grafer, tabeller och figurer, fem på nivå 1 och fem på nivå 2 (2026-12-07)', () => {
+  const g = 9.82;
+  const qb = (id) => FY1.find((x) => x.id === id && x.omr === 'blandat_kraft');
+  const niva = { 1: 0, 2: 0 };
+  for (let n = 1367; n <= 1376; n++) {
+    const q = qb(`4.${n}`);
+    assert.ok(q, `4.${n}`);
+    assert.equal(q.familj, 'Blandat – rörelse och kraft');
+    assert.doesNotMatch(q.t.replace(/<svg[\s\S]*?<\/svg>/g, ''), /9,82|positiv riktning|från vila|Svara |Avrunda/, q.id);
+    niva[q.traningsniva]++;
+  }
+  assert.deepEqual(niva, { 1: 5, 2: 5 });
+  for (const id of ['4.1367', '4.1368', '4.1369', '4.1371', '4.1372', '4.1373', '4.1375']) assert.match(qb(id).t, /<svg/, id);
+  for (const id of ['4.1370', '4.1376']) assert.match(qb(id).t, /<table class="data">/, id);
+  // 4.1376 ersatte en fallskärmsuppgift som var samma som 4.1286 (nivå 3).
+  assert.doesNotMatch(qb('4.1376').t, /fallskärm/);
+  const near = (id, v) => assert.ok(Math.abs(qb(id).rättSvar - v) < 1e-9, id);
+  near('4.1367', 80 * 6.0 / 4.0); near('4.1369', 500 * (g + 1.5)); near('4.1370', 0.80); near('4.1371', 3.0);
+  near('4.1374', 19 * 4.0 / 14); near('4.1375', 600); near('4.1376', 4800);
+  const ratt = (id) => qb(id).alternativ.find((a) => a.ratt).txt;
+  assert.equal(ratt('4.1368'), 'Mellan 2 s och 6 s');
+  assert.equal(ratt('4.1372'), 'Farten minskar');
+  assert.equal(ratt('4.1373'), 'Bara tyngdkraften, riktad nedåt');
+});

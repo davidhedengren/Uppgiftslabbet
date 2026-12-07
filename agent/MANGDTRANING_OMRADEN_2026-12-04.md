@@ -1479,3 +1479,34 @@ Kontroller:
 - 1 u = 931,5 MeV står bara i `kgInstruktion` på 9.792.
 - `fysik1-fission.test.js` räknar om de fem nya talkorten oberoende. Hela testsviten har samma 63 kända fel som före omgången.
 - Regressionstest: ”Fy1 fission: tio kort med reaktorbild, kedjereaktion, bindningsenergikurva och energiflöde (2026-12-07)”.
+
+## Fy1 Blandat – rörelse och kraft (blandat_kraft), 2026-12-07
+
+Området hade 23 kort på nivå 1–2, nästan alla i textform med en vagn eller bil och utan figur. Modulen
+`tools/mangd_2026_12_04/fy1_blandat_kraft.py` lägger till tio kort som kopplar Newtons andra lag till grafer, tabeller och
+figurer: sju har figur och två har tabell.
+
+| Id | Sammanhang | Nivå | Svar |
+|---|---|---:|---|
+| 4.1367 | Cyklistens start i ett v–t-diagram | 1 | 120 N |
+| 4.1368 | Hissens tre faser i ett v–t-diagram: när är den resulterande kraften noll? (flerval) | 1 | mellan 2 s och 6 s |
+| 4.1369 | Kraften i hisskabeln när hissen startar (v–t-diagram) | 2 | 5,7 kN |
+| 4.1370 | Vagnens massa ur en mätserie på ett luftspår (tabell) | 1 | 0,80 kg |
+| 4.1371 | Kraften på en vagn ur ett s–t-diagram | 2 | 3,0 N |
+| 4.1372 | Låda som dras med 30 N mot friktionen 45 N (flerval, figur) | 1 | farten minskar |
+| 4.1373 | Kraften på en boll i banans högsta punkt (flerval, figur) | 1 | bara tyngdkraften |
+| 4.1374 | Curlingsten som glider 28 m på 14 s | 2 | 5,4 N |
+| 4.1375 | Traktor med två släpvagnar: kraften i kopplingen mellan vagnarna (figur) | 2 | 600 N |
+| 4.1376 | Bromskraften ur en tabell med farter | 2 | 4,8 kN |
+
+Området har nu 33 kort på nivå 1–2, varav 14 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `konstigt.py`, `kvar.py fy1 omr:blandat_kraft`, breddkontrollen och SVG-granskningen har inga anmärkningar.
+- 4.1376 var först en fallskärm som bromsas från 50 till 6,0 m/s på 2,0 s. Den var samma uppgift som 4.1286 (nivå 3) och är ersatt
+  med bromskraften ur en tabell.
+- `fysik1-blandade-krafter.test.js` räknar om de sju nya talkorten oberoende och kräver att facits sista tal stämmer med svaret
+  (nu 61 uppgifter och 109 slutsvar). Därför slutar 4.1369 och 4.1376 i N (5,66·10³ N och 4,8·10³ N), och 4.1374 har
+  toleransen 1 % som de äldre korten.
+- Hela testsviten har samma 63 kända fel som före omgången.
+- Regressionstest: ”Fy1 blandat kraft: 4.1367–4.1376 med grafer, tabeller och figurer, fem på nivå 1 och fem på nivå 2 (2026-12-07)”.
