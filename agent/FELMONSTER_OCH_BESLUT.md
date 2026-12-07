@@ -4032,3 +4032,5 @@ Vid granskning av polynomdivision behöver även restens grad kontrolleras. En r
 Urvalet vid fortsatt mängdträning följer den [nya områdesavgränsningen](ARBETSINSTRUKTION.md#områden-vid-påfyllnad-av-träningsbankerna). [Första påfyllnaden med avgränsningen](TRANINGSNIVA3_MATEMATIK_OCH_FYSIK_2026-12-04.md) omfattar fem områdeskort.
 
 När två motriktade fjädrar drar i en vagn ska båda kraftändringarna räknas med efter en förskjutning från jämviktsläget. Förspänningen försvinner ur differensen. [Fy 1, uppgift 4.1214](TRANINGSNIVA3_FYRA_OMRADEN_2026-12-04.md)
+
+En ledtråd får inte innehålla den förklaring som frågan ber eleven ge. I Ma 4, uppgift 1.116 sade ledtråden att villkoret \(-\pi<v\le\pi\) gör att bara ett \(v\) passar, och facit (gammal form med ”Metod”) förklarade inte varför. Det saknade också att \(A>0\) behövs, eftersom \(A=-2\), \(v=\frac{2\pi}{3}\) annars ger samma graf. Ledtråden pekar nu bara på metoden, och facit följer facitmallen (2026-12-07, användarens ”om det står konstigt ändra det”). Skydd: `tools/ma4-kurvor-1116-2026-12-07.test.js`.
