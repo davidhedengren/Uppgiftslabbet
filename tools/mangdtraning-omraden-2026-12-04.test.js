@@ -1813,3 +1813,33 @@ test('Fy1 kretsar: 8.876–8.885 räknas om, har figurer och tabellvärden bara 
   assert.equal(qf('8.883').alternativ.find((a) => a.ratt).txt, 'Volfram');
   assert.equal(qf('8.884').alternativ.find((a) => a.ratt).txt, 'B, eftersom den ger minst ström vid samma spänning');
 });
+
+test('Fy1 elektriskt fält: 8.886–8.895 räknas om, har figurer och mest nivå 1', () => {
+  const qf = (id) => FY1.find((x) => x.id === id && x.omr === 'falt');
+  const fam = ['Fältstyrka och kraft (E = F/q)', 'Punktladdningens fält', 'Homogent fält mellan plattor (E = U/d)', 'Laddade partiklar i elektriska fält'];
+  let n1 = 0;
+  for (let n = 886; n <= 895; n++) {
+    const q = qf(`8.${n}`);
+    assert.ok(q, `8.${n}`);
+    assert.ok(fam.includes(q.familj), q.id);
+    assert.equal(q.tillagd, 'mängdträning 2026-12-04');
+    assert.ok(/<svg/.test(q.t), `${q.id}: figur saknas`);
+    if (q.traningsniva === 1) n1++;
+  }
+  assert.equal(n1, 9);
+  const ok = (id, v, enh) => {
+    assert.ok(Math.abs(qf(id).rättSvar - v) <= 1e-9 * Math.max(1, Math.abs(v)), id);
+    assert.equal(qf(id).svarEnhet, enh, id);
+  };
+  ok('8.886', 4000 * 2, 'V/m');
+  ok('8.887', 3.0 * 2, 'mN');
+  ok('8.890', 1200 / 2 ** 2, 'N/C');
+  ok('8.894', 6.0e-6 / 2.0e-9, 'N/C');
+  ok('8.895', 50e6 / 1000, 'V/m');
+  const ratt = (id) => qf(id).alternativ.find((a) => a.ratt).txt;
+  assert.equal(ratt('8.888'), 'I punkten A');
+  assert.equal(ratt('8.889'), 'Kula A');
+  assert.equal(ratt('8.891'), 'Uppåt, mot den positiva plattan');
+  assert.equal(ratt('8.892'), 'Lika stor men motsatt riktad');
+  assert.equal(ratt('8.893'), 'Figur B');
+});

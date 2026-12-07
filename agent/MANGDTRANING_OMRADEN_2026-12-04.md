@@ -1330,3 +1330,32 @@ Kontroller:
 - Sex kort visades i Kunskapsgymmet, med enheterna Ω, A och Ωm, med två flerval och med resistiviteterna i `kgInstruktion`.
 - Facit och ledtrådar är lästa i renderingen.
 - Regressionstest: ”Fy1 kretsar: 8.876–8.885 räknas om, har figurer och tabellvärden bara i kgInstruktion”.
+
+## Fy 1, elektriskt fält (`falt`, 2026-12-07)
+
+Området hade 54 kort på nivå 1–2 men bara 3 på nivå 1, och många kort var samma mening med nya tal (”En positiv laddning på … påverkas av kraften … Bestäm fältstyrkan.”). Omgången är byggd i `tools/mangd_2026_12_04/fy1_falt.py` och ger tio kort, nio på nivå 1, alla med figur. Sex av dem är begreppsfrågor med fältlinjer och plattor. Inga konstanter behövs i frågorna.
+
+| Id | Sammanhang | Familj | Nivå | Svar |
+|---|---|---|---:|---|
+| 8.886 | Plattavståndet halveras vid samma spänning (4000 V/m) | homogent fält | 1 | 8000 V/m |
+| 8.887 | Dubbel laddning i samma fält (3,0 mN) | fältstyrka och kraft | 1 | 6,0 mN |
+| 8.888 | Var är fältet starkast enligt fältlinjerna? (flerval) | punktladdning | 1 | A, närmast |
+| 8.889 | Vilken kula är positiv enligt fältlinjerna? (flerval) | punktladdning | 1 | A |
+| 8.890 | Fältet på dubbla avståndet (1200 N/C vid 10 cm) | punktladdning | 2 | 300 N/C |
+| 8.891 | Elektronen mellan två plattor (flerval) | laddade partiklar | 1 | uppåt, mot plus |
+| 8.892 | Kraften på en proton och en elektron i samma fält (flerval) | fältstyrka och kraft | 1 | lika stor, motsatt riktad |
+| 8.893 | Rätt fältbild mellan två plattor (flerval, fyra figurer) | homogent fält | 1 | figur B |
+| 8.894 | Fältstyrkan vid ett laddat dammkorn i en luftrenare | fältstyrka och kraft | 1 | 3000 N/C |
+| 8.895 | Fältet mellan ett åskmoln och marken (50 MV, 1,0 km) | homogent fält | 1 | 5,0·10⁴ V/m |
+
+Området har nu 64 kort på nivå 1–2, varav 12 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `konstigt.py fy1 falt`, `kvar.py fy1 omr:falt` och breddkontrollen har inga anmärkningar på de nya korten. (Tidigare loggrader i dag om `konstigt.py` och `kvar.py` är kontrollerade på nytt med bankkoden `fy1`; verktygen tar inte filnamnet.)
+- Figurerna är granskade i rendering. Punkternas namn i 8.888 låg nära en fältlinje och står nu under punkterna. En formelrad i 8.886 var för bred och är delad.
+- Facitrubriken i 8.895 heter ”Homogent fält”, eftersom det inte finns några plattor.
+- `fysik1-niva3-tunna-2026-10-25.test.js` kräver olika svar inom området. 8.890 gav först 200 N/C som 8.666 och har nu 1200 N/C vid 10 cm (300 N/C vid 20 cm).
+- SVG-granskningen hittade först etiketten A på en fältlinje i 8.888. Punkterna ligger nu på en fältlinje med namnen ovanför, och den sista körningen har inga anmärkningar på korten.
+- Fem kort visades i Kunskapsgymmet med enheterna V/m, mN och N/C och ett flerval.
+- Facit och ledtrådar är lästa i renderingen.
+- Regressionstest: ”Fy1 elektriskt fält: 8.886–8.895 räknas om, har figurer och mest nivå 1”.
