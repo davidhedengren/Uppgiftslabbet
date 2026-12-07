@@ -934,3 +934,31 @@ Kontroller, med den utökade rutinen:
 - Alla tio korten visades i Kunskapsgymmet, även flervalet med två rätt i 1.759 och svarsfälten i valfri ordning.
 - Facit och ledtrådar är lästa i renderingen.
 - Regressionstest: ”Ma4 trig_ekv_formler, andra omgången: 1.756–1.765 räknas om” i `tools/mangdtraning-omraden-2026-12-04.test.js`.
+
+## Ma 4, samband mellan förändringshastigheter, andra omgången (`forandringshastigheter`, 2026-12-07)
+
+Efter första omgången (3.538–3.545) hade området 13 kort på nivå 1–2. Resten var mest ballonger, cirklar, kuber och cylindrar på nivå 3. Den andra omgången är byggd i `tools/mangd_2026_12_04/ma4_forandringshastigheter_2.py`. Den har nya sammanhang och använder andra deriveringsregler: rot, \(e^{kx}\), cosinus, potens och produktregeln.
+
+| Id | Sammanhang och vad som söks | Nivå | Svar |
+|---|---|---:|---|
+| 3.554 | Emir kör i 90 km/h och bilen drar 0,06 l/km | 1 | 5,4 l/h |
+| 3.555 | Eva dyker 0,4 m/s, och trycket på olika djup står i en tabell | 1 | 4 kPa/s |
+| 3.556 | Lovas rullgardin, 1,2 m bred, dras ner 0,15 m/s (figur) | 1 | 0,18 m²/s |
+| 3.557 | Sand i en hink, och massan som funktion av volymen står i en graf | 1 | 0,48 kg/s |
+| 3.558 | Hur \(\frac{dV}{dh}\) och \(\frac{dh}{dt}\) ger \(\frac{dV}{dt}\) (flerval) | 1 | produkten |
+| 3.559 | Perioden \(T=2\sqrt L\) när kranens lina förlängs | 2 | 0,3 s/min |
+| 3.560 | Lufttrycket \(101e^{-0{,}00012h}\) utanför ett stigande flygplan | 2 | 0,068 kPa/s |
+| 3.561 | Hamids fönster på skärmen, där bredden ökar och höjden minskar (produktregeln) | 2 | 0,9 cm²/s |
+| 3.562 | Gondol i ett pariserhjul, \(h=20-18\cos v\) (figur) | 2 | 0,9 m/s |
+| 3.563 | Idas rörelseenergi \(E=40v^2\) | 2 | 240 W |
+
+Området har nu 23 kort på nivå 1–2 (tidigare 13) och 12 kort på nivå 1.
+
+Kontroller, med den utökade rutinen:
+- KaTeX gav 0 fel, och bankvalidatorn, språkspärren, `konstigt.py` och `kvar.py` har inga anmärkningar.
+- Breddkontrollen hittade inga breda rader.
+- I 3.562 krockade ”18 m” med vinkeln v och står nu på andra sidan radien. I Kunskapsgymmet blev bråken i flervalet 3.558 för små, så alternativen använder nu `\dfrac`.
+- SVG-granskningen: i 3.557 låg axelnamnen och punkternas etiketter på rutnätslinjer. x-axeln är nu längre, ”m (kg)” står till vänster om y-axeln, och punkternas etiketter står utanför rutnätet. Efter det finns inga fynd i de tio figurerna.
+- Alla tio korten visades i Kunskapsgymmet med enheterna l/h, kPa/s, m²/s, kg/s, s/min, cm²/s, m/s och W.
+- Facit och ledtrådar är lästa i renderingen.
+- Regressionstest: ”Ma4 forandringshastigheter, andra omgången: 3.554–3.563 räknas om” i `tools/mangdtraning-omraden-2026-12-04.test.js`.

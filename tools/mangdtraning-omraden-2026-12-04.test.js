@@ -1377,3 +1377,29 @@ test('Ma4 trig_ekv_formler, andra omgången: 1.756–1.765 räknas om', () => {
   assert.ok(ratt('1.764')[0].startsWith('Ja'));
   assert.deepEqual(svar('1.765'), los((x) => cos(x) ** 2 - sin(x) ** 2));
 });
+
+test('Ma4 forandringshastigheter, andra omgången: 3.554–3.563 räknas om', () => {
+  const MATO2 = bank('uppgiftermato2.js', 'BANKMATO2');
+  const q = (id) => MATO2.find((x) => x.id === id && x.tillagd === 'mängdträning 2026-12-04');
+  for (let n = 554; n <= 563; n++) {
+    const u = q(`3.${n}`);
+    assert.ok(u, `3.${n}`);
+    assert.equal(u.omr, 'forandringshastigheter', u.id);
+    assert.equal(u.kap, 3, u.id);
+    assert.ok([1, 2].includes(u.traningsniva), u.id);
+    assert.ok(u.svarEnhet || u.alternativ, u.id);
+  }
+  const d = (f, x, h = 1e-6) => (f(x + h) - f(x - h)) / (2 * h);
+  const r = (id) => q(id).rättSvar;
+  near(r('3.554'), 0.06 * 90, 1e-12, '3.554');
+  near(r('3.555'), ((301 - 101) / 20) * 0.4, 1e-12, '3.555');
+  near(r('3.556'), d((h) => 1.2 * h, 1) * 0.15, 1e-9, '3.556');
+  near(r('3.557'), ((8.5 - 0.5) / 5) * 0.3, 1e-12, '3.557');
+  assert.deepEqual([...q('3.558').alternativ.filter((a) => a.ratt).map((a) => a.txt)], ['\\(\\dfrac{dV}{dt}=\\dfrac{dV}{dh}\\cdot\\dfrac{dh}{dt}\\)']);
+  near(r('3.559'), d((L) => 2 * Math.sqrt(L), 4) * 0.6, 1e-6, '3.559');
+  near(r('3.560'), -d((h) => 101 * Math.exp(-0.00012 * h), 3000) * 8, 0.0005, '3.560');
+  // produktregeln: A(t) = b(t)h(t) med b = 8 + 0,5t och h = 5 − 0,2t
+  near(r('3.561'), d((t) => (8 + 0.5 * t) * (5 - 0.2 * t), 0), 1e-6, '3.561');
+  near(r('3.562'), d((v) => 20 - 18 * Math.cos(v), Math.PI / 6) * 0.1, 1e-6, '3.562');
+  near(r('3.563'), d((v) => 40 * v * v, 6) * 0.5, 1e-6, '3.563');
+});
