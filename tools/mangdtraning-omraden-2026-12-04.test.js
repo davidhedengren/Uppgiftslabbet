@@ -1729,3 +1729,29 @@ test('Fy2 induktion_ledare: 3.651–3.660 räknas om, fallet tål g = 9,81 och 9
   assert.equal(qf('3.652').alternativ.find((a) => a.ratt).txt, 'Åt vänster, mot rörelsen');
   assert.equal(qf('3.659').alternativ.find((a) => a.ratt).txt, 'Staven A');
 });
+
+test('Fy1 multimeter: 8.856–8.865 räknas om och har figurer', () => {
+  const qf = (id) => FY1.find((x) => x.id === id && x.omr === 'multimeter');
+  for (let n = 856; n <= 865; n++) {
+    const q = qf(`8.${n}`);
+    assert.ok(q, `8.${n}`);
+    assert.ok(['Välja funktion och mätområde', 'Koppla in multimetern i kretsen'].includes(q.familj), q.id);
+    assert.equal(q.tillagd, 'mängdträning 2026-12-04');
+    assert.ok([1, 2].includes(q.traningsniva), q.id);
+    assert.ok(/<svg/.test(q.t), `${q.id}: figur saknas`);
+  }
+  const ok = (id, v, enh) => {
+    assert.ok(Math.abs(qf(id).rättSvar - v) < 1e-9, id);
+    assert.equal(qf(id).svarEnhet, enh, id);
+  };
+  ok('8.856', 32, 'mA');
+  ok('8.858', 0.3 + 0.45, 'A');
+  ok('8.859', 4.5, 'V');
+  ok('8.860', 6.0 / 0.25, 'Ω');
+  ok('8.862', (12 / 3) * 2, 'V');
+  ok('8.863', 87.0e-3, 'A');
+  ok('8.865', 0.9 - 0.35, 'A');
+  assert.equal(qf('8.857').alternativ.find((a) => a.ratt).txt, 'Så att nästan ingen ström går genom voltmetern och kretsen inte påverkas');
+  assert.equal(qf('8.861').alternativ.find((a) => a.ratt).txt, 'Glödtråden är av, så det går ingen ström genom lampan.');
+  assert.equal(qf('8.864').alternativ.find((a) => a.ratt).txt, 'M₁');
+});

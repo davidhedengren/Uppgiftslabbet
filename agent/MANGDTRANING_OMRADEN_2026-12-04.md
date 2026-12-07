@@ -1244,3 +1244,31 @@ Kontroller:
 - Fem kort visades i Kunskapsgymmet med enheterna N och V och flervalet.
 - Facit och ledtrådar är lästa i renderingen.
 - Regressionstest: ”Fy2 induktion_ledare: 3.651–3.660 räknas om, fallet tål g = 9,81 och 9,82”.
+
+## Fy 1, multimetern (`multimeter`, 2026-12-07)
+
+Området hade 41 kort på nivå 1–2, varav 19 på nivå 1, och de flesta var flerval om uttag, vred och inkoppling. Omgången är byggd i `tools/mangd_2026_12_04/fy1_multimeter.py` och ger tio kort, alla med figur. Här används mätarna också för att få fram värden. Kretsfigurerna ritar ledningarna fram till symbolernas kant, inte bakom dem.
+
+| Id | Sammanhang | Familj | Nivå | Svar |
+|---|---|---|---:|---|
+| 8.856 | Avläsning av en analog amperemeter (0–50 mA) | funktion och mätområde | 1 | 32 mA |
+| 8.857 | Varför har en voltmeter stor resistans? (flerval) | koppla in | 1 | nästan ingen ström genom mätaren |
+| 8.858 | Strömmen i huvudledningen ur två grenströmmar | koppla in | 1 | 0,75 A |
+| 8.859 | Spänningen över två olika parallellkopplade lampor | koppla in | 1 | 4,5 V |
+| 8.860 | Resistansen ur voltmeter och amperemeter | koppla in | 2 | 24 Ω |
+| 8.861 | En glödlampa där multimetern visar OL (flerval) | funktion och mätområde | 1 | glödtråden är av |
+| 8.862 | Voltmetern över två av tre lika motstånd på 12 V | koppla in | 2 | 8,0 V |
+| 8.863 | Displayen 87.0 med vredet på mA, i ampere | funktion och mätområde | 1 | 0,087 A |
+| 8.864 | Vilken mätare är amperemetern? (flerval) | koppla in | 1 | M₁ |
+| 8.865 | Strömmen i grenen som saknar mätvärde | koppla in | 2 | 0,55 A |
+
+Området har nu 51 kort på nivå 1–2, varav 26 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `konstigt.py`, `kvar.py` och breddkontrollen har inga anmärkningar på de nya korten.
+- Figurerna är granskade i rendering. Etiketten ”mA” låg på visaren i 8.856 och ”6,0 V” på en ledning i 8.860; båda är flyttade.
+- SVG-granskningen hittade först etiketten L₁ för nära lampsymbolen i 8.859. Etiketten är flyttad, och den sista körningen har inga anmärkningar på korten.
+- Fem kort visades i Kunskapsgymmet med enheterna mA, V och A och flervalet.
+- Facit och ledtrådar är lästa i renderingen.
+- Regressionstest: ”Fy1 multimeter: 8.856–8.865 räknas om och har figurer”.
+- De äldre multimetertesterna kräver att alla multimeterkort tillåter miniräknare och att rätt alternativ är jämnt fördelat. Alla tio kort har därför `miniräknare: true`, och de rätta alternativen i 8.857, 8.861 och 8.864 står på plats 2, 3 och 4. `multimeter-inkoppling-2026-10-21.test.js` räknar nu 62 kort.
