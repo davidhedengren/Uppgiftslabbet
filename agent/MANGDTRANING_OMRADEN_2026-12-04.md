@@ -765,3 +765,31 @@ Kontroller, med den utökade rutinen:
 - Alla tio korten visades i Kunskapsgymmet. De två svarsfälten i 4.715 och 4.723 och svarstangentbordet med i fungerar.
 - Facit och ledtrådar är lästa i renderingen.
 - Regressionstest: ”Ma4 de_moivre: 4.715–4.724 räknas om” i `tools/mangdtraning-omraden-2026-12-04.test.js`.
+
+## Ma 4, formler för dubbla vinkeln (`dubbla_vinkeln`, 2026-12-07)
+
+Området hade 48 uppgifter, mest ”Förenkla …”, ”Visa att …” och ”\(\sin v\) är givet, bestäm \(\cos2v\)”. Hälften låg på nivå 3 eller högre. De tio nya korten (byggda i `tools/mangd_2026_12_04/ma4_dubbla_vinkeln.py`) använder figurer, en graf, flerval om begrepp och två sammanhang.
+
+| Id | Sammanhang och vad som söks | Nivå | Svar |
+|---|---|---:|---|
+| 1.736 | Vilket uttryck är lika med \(\cos2x\)? (flerval) | 1 | \(1-2\sin^2x\) |
+| 1.737 | Tim påstår att \(\sin2x=2\sin x\): vilket \(x\) är ett motexempel? (flerval) | 1 | \(x=90^\circ\) |
+| 1.738 | Vilket uttryck är lika med \(\sin80^\circ/\sin40^\circ\)? (flerval) | 2 | \(2\cos40^\circ\) |
+| 1.739 | Romb med diagonalerna 8 cm och 6 cm, vinkeln \(2v\) vid A: \(\cos2v\) (figur) | 2 | \(\frac{7}{25}\) |
+| 1.740 | P = (0,6; 0,8) på enhetscirkeln: koordinaterna för punkten med vinkeln \(2v\) (figur) | 2 | \((-0{,}28;\ 0{,}96)\) |
+| 1.741 | Kastlängden \(L(v)=20\sin v\cos v\): bästa utkastvinkel och längsta kast | 2 | \(45^\circ\), 10 m |
+| 1.742 | Tält med benen 2 m och toppvinkeln \(2v\): arean när \(v=15^\circ\) (figur) | 2 | 1 m² |
+| 1.743 | Tre grafer: vilken är \(y=1-2\sin^2x\)? (flerval, graf) | 2 | Graf C |
+| 1.744 | \(\sin x\cos x=0{,}2\): bestäm \(\sin2x\) | 1 | 0,4 |
+| 1.745 | Förenkla \((\sin x+\cos x)^2\) | 2 | \(1+\sin2x\) |
+
+Området har nu 28 kort på nivå 1–2 (tidigare 18). Fem kort hör till vart och ett av de två delmomenten. Ingen uppgift tillåter miniräknare. I 1.742 skulle miniräknaren ta bort poängen, och 1.738 har exakta alternativ.
+
+Kontroller, med den utökade rutinen:
+- KaTeX gav 0 fel, och bankvalidatorn, språkspärren i byggskriptet, `konstigt.py` och `kvar.py` har inga anmärkningar.
+- Breddkontrollen hittade tre breda facitrader, som bröts.
+- I renderingen hamnade måtten 2 m i tältet inne i triangeln och flyttades ut. Skalsiffran 1 på y-axeln låg nära Q i 1.740 och togs bort.
+- SVG-granskningen: i 1.739 korsade måttet 6 cm sidan BC, och i 1.743 låg skalsiffrorna och bokstäverna A–C på kurvorna eller rutnätet. Etiketterna flyttades, och skalsiffrorna står nu under grafen. Kvar är en varning för bågen \(2v\) i 1.740, som går förbi strålen OP. Den är ett falsklarm: bågen ska gå från x-axeln till OQ.
+- Alla tio korten visades i Kunskapsgymmet, även de två svarsfälten i 1.740 och 1.741 med enheten m.
+- Facit och ledtrådar är lästa i renderingen.
+- Regressionstest: ”Ma4 dubbla_vinkeln: 1.736–1.745 räknas om” i `tools/mangdtraning-omraden-2026-12-04.test.js`.

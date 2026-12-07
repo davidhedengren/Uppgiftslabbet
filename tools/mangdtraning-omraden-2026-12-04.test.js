@@ -1174,3 +1174,39 @@ test('Ma4 de_moivre: 4.715–4.724 räknas om', () => {
   assert.ok(v > 0 && v < 90);
   assert.equal(ratt('4.724'), 'De går runt origo och kommer allt närmare origo.');
 });
+
+test('Ma4 dubbla_vinkeln: 1.736–1.745 räknas om', () => {
+  const MATO2 = bank('uppgiftermato2.js', 'BANKMATO2');
+  const q = (id) => MATO2.find((x) => x.id === id && x.tillagd === 'mängdträning 2026-12-04');
+  for (let n = 736; n <= 745; n++) {
+    const u = q(`1.${n}`);
+    assert.ok(u, `1.${n}`);
+    assert.equal(u.omr, 'dubbla_vinkeln', u.id);
+    assert.equal(u.kap, 1, u.id);
+    assert.ok([1, 2].includes(u.traningsniva), u.id);
+  }
+  const rad = (g) => (g * Math.PI) / 180;
+  const sin = (g) => Math.sin(rad(g));
+  const cos = (g) => Math.cos(rad(g));
+  const ratt = (id) => q(id).alternativ.find((x) => x.ratt).txt;
+  assert.equal(ratt('1.736'), '\\(1-2\\sin^2x\\)');
+  for (const x of [0, 17, 90, 200]) near(cos(2 * x), 1 - 2 * sin(x) ** 2, 1e-12, '1.736');
+  assert.deepEqual([0, 90, 180, 360].filter((x) => Math.abs(sin(2 * x) - 2 * sin(x)) > 1e-9), [90]);
+  assert.equal(ratt('1.737'), '\\(x=90^\\circ\\)');
+  near(sin(80) / sin(40), 2 * cos(40), 1e-12, '1.738');
+  assert.equal(ratt('1.738'), '\\(2\\cos40^\\circ\\)');
+  const vR = Math.atan2(3, 4); // halva vinkeln i romben med diagonalerna 8 och 6
+  near(Math.cos(2 * vR), Function(`return ${q('1.739').rättSvar}`)(), 1e-12, '1.739');
+  const vP = Math.atan2(0.8, 0.6);
+  near(q('1.740').rättSvar[0], Math.cos(2 * vP), 1e-12, '1.740');
+  near(q('1.740').rättSvar[1], Math.sin(2 * vP), 1e-12, '1.740');
+  let vBast = 1;
+  for (let v = 1; v < 90; v++) if (20 * sin(v) * cos(v) > 20 * sin(vBast) * cos(vBast)) vBast = v;
+  assert.deepEqual([...q('1.741').rättSvar], [vBast, 20 * sin(45) * cos(45)].map((x) => Math.round(x * 1e9) / 1e9));
+  near(q('1.742').rättSvar, (4 * sin(15) * 2 * cos(15)) / 2, 1e-12, '1.742');
+  assert.equal(ratt('1.743'), 'Graf C');
+  near(1 - 2 * sin(90) ** 2, cos(180), 1e-12, '1.743');
+  assert.equal(q('1.744').rättSvar, 2 * 0.2);
+  for (const x of [0, 30, 111]) near((sin(x) + cos(x)) ** 2, 1 + sin(2 * x), 1e-12, '1.745');
+  assert.equal(q('1.745').rättSvar, '1+sin(2x)');
+});
