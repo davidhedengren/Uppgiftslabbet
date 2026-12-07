@@ -4,7 +4,7 @@ const c={window:{}};vm.runInNewContext(fs.readFileSync(__dirname+'/../uppgifterm
 const q=id=>c.window.BANKMATO1.find(q=>q.id===id);
 test('Grafavläsningens numeriska svar bevarar grafens stationära punkter',()=>{
   const cases=[['2.85',[-1,1]],['2.90',[-1,1]],['2.95',[-Math.sqrt(2),0,Math.sqrt(2)]],['2.100',[-Math.sqrt(2),0,Math.sqrt(2)]],['2.105',[0,2]],['2.110',[-2,0]],['2.115',[2]],['2.120',[1]]];
-  for(const [id,roots] of cases){const t=q(id),actual=[t.rättSvar[0]].flat();assert.equal(actual.length,roots.length);roots.forEach((r,i)=>assert.ok(Math.abs(actual[i]-r)<.001));assert.match(t.s,/tangenten är vågrät/);assert.match(t.s,/visade området/);assert.doesNotMatch(t.s,/f\(x\)=/);}
+  for(const [id,roots] of cases){const t=q(id),actual=[t.rättSvar[0]].flat();assert.equal(actual.length,roots.length);roots.forEach((r,i)=>assert.ok(Math.abs(actual[i]-r)<.001));assert.match(t.s,/tangenten är (vågrät|horisontell)/);assert.match(t.s,/visade området/);assert.doesNotMatch(t.s,/f\(x\)=/);}
 });
 test('Derivatagrafen ger både konkreta intervall och rätt extrema',()=>{
   const t=q('2.380');assert.match(t.s,/x\\lt-1/);assert.match(t.s,/x\\gt1/);assert.match(t.s,/-1\\lt x\\lt1/);

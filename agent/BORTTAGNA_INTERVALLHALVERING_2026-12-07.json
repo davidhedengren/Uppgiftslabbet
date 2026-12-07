@@ -1,0 +1,109 @@
+[
+  {
+    "id": "1.31",
+    "kap": 1,
+    "omr": "polynomekvationer",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Man vill approximera ett nollställe till</p><p>\\[f(x)=x^3-x-1\\]</p><p>med <strong>intervallhalvering</strong>. Man börjar med intervallet \\(1\\le x\\le 2\\). I varje steg beräknas mittpunkten och därefter behålls den halva där funktionsvärdena har olika tecken.</p><p>a) Varför är \\(1\\le x\\le 2\\) ett lämpligt startintervall?<br>b) Genomför de två första stegen och ange intervallet efter varje steg.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Funktionen är kontinuerlig och</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[f(1)=1-1-1=-1,\\qquad f(2)=8-2-1=5.\\]</p></li><li><p>Värdena har olika tecken, alltså finns minst ett nollställe mellan 1 och 2.</p></li><li><div class=\"facit-berakning\"><p><strong>b) Varv 1:</strong> Mittpunkten är</p><div class=\"facit-matte\">\\[m=1,5\\].</div></div></li><li><p>\\[f(1,5)=1{,}5^3-1{,}5-1=0{,}875&gt;0.\\]</p></li><li><p>Eftersom \\(f(1)&lt;0\\) och \\(f(1,5)&gt;0\\) ligger nollstället i intervallet <strong>\\(1\\le x\\le1{,}5\\)</strong>.</p></li><li><div class=\"facit-berakning\"><p><strong>Varv 2:</strong> Mittpunkten blir</p><div class=\"facit-matte\">\\[m=1{,}25\\].</div></div></li><li><p>\\[f(1,25)=1{,}25^3-1{,}25-1=-0{,}296875&lt;0.\\]</p></li><li><p>Teckenbytet finns nu mellan 1,25 och 1,5.</p></li><li><p>Intervallet efter två varv är därför <strong>\\(1{,}25\\le x\\le1{,}5\\)</strong>.</p></li><li><p><strong>Tänk så här:</strong> Varje varv behåller den halva där funktionsvärdena har olika tecken.</p></li><li><p>Intervallängden halveras därför varje gång.</p></li></ol></div>",
+    "familj": "Lösa polynomekvationer",
+    "geogebra": false,
+    "miniräknare": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": null,
+    "tolerans": null,
+    "självrättning": false,
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "familjTidigare": [
+      "Polynomrötter, faktorisering och polynomekvationer",
+      "Faktorisera och lösa polynomekvationer"
+    ],
+    "ledtrad": "<p>Leta först efter en gemensam faktor. Om ingen finns, kontrollera om uttrycket passar en kvadreringsregel, konjugatregel eller kan faktoriseras via sina nollställen.</p>",
+    "traningsniva": 1,
+    "arbetsinsats": 2,
+    "spel": false,
+    "omrTidigare": [
+      "polynom"
+    ]
+  },
+  {
+    "id": "1.91",
+    "kap": 1,
+    "omr": "polynomekvationer",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För funktionen \\(f(x)=x^3-x-2\\) vet man att ett nollställe ligger i intervallet \\(1\\le x\\le 2\\).</p><p>Halvera intervallet en gång och välj den halva där funktionsvärdena har olika tecken. Ange det nya intervallet.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intervallets mittpunkt</p><div class=\"facit-matte\">\\[m=\\frac{1+2}{2}=1{,}5\\]</div></li><li><p class=\"facit-rubrik\">Funktionsvärden i ändpunkten 1 och i mittpunkten</p><div class=\"facit-matte\">\\[f(1)=1-1-2=-2\\]</div><div class=\"facit-matte\">\\[f(1{,}5)=3{,}375-1{,}5-2=-0{,}125\\]</div></li><li><p class=\"facit-rubrik\">Båda är negativa – inget teckenbyte i vänstra halvan</p><p>\\(f(2)=8-2-2=4\\) är positivt, så teckenbytet och nollstället ligger mellan 1,5 och 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\([1{,}5;\\,2]\\)</p></div>",
+    "familj": "Lösa polynomekvationer",
+    "geogebra": false,
+    "miniräknare": true,
+    "svarstyp": "intervall",
+    "rättSvar": "[1,5;2]",
+    "tolerans": null,
+    "självrättning": true,
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "svarFormat": "intervall",
+    "familjTidigare": [
+      "Polynomrötter, faktorisering och polynomekvationer",
+      "Faktorisera och lösa polynomekvationer"
+    ],
+    "ledtrad": "<p>Räkna ut \\(f\\) i mittpunkten 1,5. I vilken halva byter funktionsvärdet tecken?</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "omrTidigare": [
+      "polynom"
+    ]
+  },
+  {
+    "id": "1.96",
+    "kap": 1,
+    "omr": "polynomekvationer",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För funktionen \\(f(x)=x^3+x-4\\) vet man att ett nollställe ligger i intervallet \\(1\\le x\\le 2\\).</p><p>Halvera intervallet en gång och välj den halva där funktionsvärdena har olika tecken. Ange det nya intervallet.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mittpunkten delar intervallet i två halvor</p><div class=\"facit-matte\">\\[m=\\frac{1+2}{2}=1{,}5\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut funktionsvärdena</p><div class=\"facit-matte\">\\[f(1)=1+1-4=-2\\]</div><div class=\"facit-matte\">\\[f(1{,}5)=3{,}375+1{,}5-4=0{,}875\\]</div></li><li><p class=\"facit-rubrik\">Teckenbyte mellan 1 och 1,5</p><p>\\(f(1)\\lt0\\) och \\(f(1{,}5)\\gt0\\). Grafen måste korsa x-axeln där emellan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\([1;\\,1{,}5]\\)</p></div>",
+    "familj": "Lösa polynomekvationer",
+    "geogebra": false,
+    "miniräknare": true,
+    "svarstyp": "intervall",
+    "rättSvar": "[1;1,5]",
+    "tolerans": null,
+    "självrättning": true,
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "svarFormat": "intervall",
+    "familjTidigare": [
+      "Polynomrötter, faktorisering och polynomekvationer",
+      "Faktorisera och lösa polynomekvationer"
+    ],
+    "ledtrad": "<p>Beräkna \\(f(1)\\) och \\(f(1{,}5)\\). Har de olika tecken ligger nollstället i den vänstra halvan.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "omrTidigare": [
+      "polynom"
+    ]
+  }
+]
