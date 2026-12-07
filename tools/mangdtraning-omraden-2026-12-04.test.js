@@ -1495,3 +1495,35 @@ test('Ma4 sinusformad_kurva: 2.830–2.839 räknas om', () => {
   assert.equal(r('2.838'), max.length);
   assert.ok(ratt('2.839')[0].startsWith('Största värdet är 5'));
 });
+
+test('Ma4 forskjutna_kurvor: 2.840–2.849 räknas om', () => {
+  const MATO2 = bank('uppgiftermato2.js', 'BANKMATO2');
+  const q = (id) => MATO2.find((x) => x.id === id && x.tillagd === 'mängdträning 2026-12-04');
+  for (let n = 840; n <= 849; n++) {
+    const u = q(`2.${n}`);
+    assert.ok(u, `2.${n}`);
+    assert.equal(u.omr, 'forskjutna_kurvor', u.id);
+    assert.equal(u.kap, 2, u.id);
+    assert.ok([1, 2].includes(u.traningsniva), u.id);
+  }
+  const sin = (v) => Math.sin((v * Math.PI) / 180);
+  const cos = (v) => Math.cos((v * Math.PI) / 180);
+  const r = (id) => q(id).rättSvar;
+  const ratt = (id) => [...q(id).alternativ.filter((a) => a.ratt).map((a) => a.txt)];
+  const varv = [...Array(360).keys()];
+  assert.deepEqual(ratt('2.840'), ['\\(y=\\cos(x-60^\\circ)+2\\)']);
+  near(sin(75 - r('2.841')), 0, 1e-12, '2.841');
+  assert.deepEqual(varv.filter((x) => Math.abs(sin(x + 50) + 1) < 1e-12), [r('2.842')]);
+  assert.equal(r('2.843'), 75 - 40);
+  assert.equal(r('2.844'), 1 - 4);
+  const L = (t) => 12 + 7.5 * sin(0.986 * (t - 80));
+  const best = [...Array(365).keys()].map((t) => t + 1).reduce((a, b) => (L(b) > L(a) ? b : a));
+  near(r('2.845'), best, 0.5, '2.845');
+  assert.deepEqual([...r('2.846')], [20, 3 * 1 - 1]);
+  assert.deepEqual(ratt('2.847').sort(), ['\\(y=\\cos(x-60^\\circ)\\)', '\\(y=\\sin(x+30^\\circ)\\)']);
+  near(sin(60 + 30), 1, 1e-12, '2.847 sin');
+  near(cos(60 - 60), 1, 1e-12, '2.847 cos');
+  const P = (t) => 500 + 150 * sin(15 * (t - 8));
+  assert.equal([...Array(24).keys()].reduce((a, b) => (P(b) > P(a) ? b : a)), r('2.848'));
+  assert.deepEqual([...r('2.849')], varv.filter((x) => Math.abs(sin(x) - sin(x - 90)) < 1e-12));
+});

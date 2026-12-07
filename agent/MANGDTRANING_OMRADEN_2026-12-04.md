@@ -1049,3 +1049,32 @@ Kontroller, med den utökade rutinen:
 - Alla tio korten visades i Kunskapsgymmet med enheterna s och cm.
 - Facit och ledtrådar är lästa i renderingen.
 - Regressionstest: ”Ma4 sinusformad_kurva: 2.830–2.839 räknas om” i `tools/mangdtraning-omraden-2026-12-04.test.js`.
+
+## Ma 4, förskjutna kurvor (`forskjutna_kurvor`, 2026-12-07)
+
+Området hade 21 kort på nivå 1–2. Många var avläsningar av hur långt en sinuskurva har flyttats. Den nya omgången är byggd i `tools/mangd_2026_12_04/ma4_forskjutna_kurvor.py`. Den kombinerar förskjutning i sidled och höjdled och flyttar minimi- och maximipunkter. Den har också en okänd funktion \(f(x+40^\circ)\), två sammanhang (dagslängd och elförbrukning) och skärningen mellan två förskjutna vågor. Svaren skiljer sig från de tidigare korten i området, som `tools/ma4-kurvor-2026-10-24.test.js` kräver.
+
+| Id | Sammanhang och vad som söks | Nivå | Svar |
+|---|---|---:|---|
+| 2.840 | \(\cos x\) flyttad \(60^\circ\) åt höger och 2 uppåt (flerval) | 1 | \(\cos(x-60^\circ)+2\) |
+| 2.841 | Fasförskjutningen ur ett markerat nollställe (graf) | 1 | \(75^\circ\) |
+| 2.842 | Minimipunkten för \(\sin(x+50^\circ)\) | 1 | \(220^\circ\) |
+| 2.843 | En okänd funktion med maximum vid \(75^\circ\), \(g(x)=f(x+40^\circ)\) | 1 | \(35^\circ\) |
+| 2.844 | Största värdet för \(\sin x-4\) | 1 | \(-3\) |
+| 2.845 | Den längsta dagen i Umeå, \(L=12+7{,}5\sin(0{,}986(t-80))\) | 2 | dag 171 |
+| 2.846 | Maximipunkten till \(3\cos(x-20^\circ)-1\) | 2 | \((20^\circ,\ 2)\) |
+| 2.847 | Vilka kurvor har maximum vid \(60^\circ\) (flerval, två rätt) | 2 | \(\sin(x+30^\circ)\), \(\cos(x-60^\circ)\) |
+| 2.848 | Elförbrukningen \(P=500+150\sin(15(t-8))\) (graf) | 2 | 14 h |
+| 2.849 | Där \(\sin x\) och \(\sin(x-90^\circ)\) skär varandra (graf) | 2 | \(135^\circ\), \(315^\circ\) |
+
+Området har nu 31 kort på nivå 1–2 (tidigare 21) och 16 kort på nivå 1.
+
+Kontroller, med den utökade rutinen:
+- KaTeX gav 0 fel, och bankvalidatorn, språkspärren och `kvar.py` har inga anmärkningar.
+- `konstigt.py` läste ”Grafen till …” utan figur i 2.840, 2.842 och 2.844 som en hänvisning till en figur som saknas. Där står nu ”Kurvan …”.
+- Breddkontrollen hittade en bred kontrollrad i 2.847, som nu står på två rader. I Kunskapsgymmet klipptes formeln i 2.845 vid ”timmar”, så enheten står nu i texten. Uttryck som bröts mitt i (2.842, 2.843, 2.846, 2.847 och 2.849) står i grupper.
+- I 2.841 låg etiketten 75° på den streckade kurvan och står nu under x-axeln. Huvudfacit i 2.849 har fått formeln för förskjutning i sidled som rubrik.
+- SVG-granskningen: i 2.848 korsade axelnamnet ”t (h)” kurvans slut. t-axeln är nu längre än kurvan, och efter det finns inga fynd i de tre figurerna.
+- Alla tio korten visades i Kunskapsgymmet.
+- Facit och ledtrådar är lästa i renderingen.
+- Regressionstest: ”Ma4 forskjutna_kurvor: 2.840–2.849 räknas om” i `tools/mangdtraning-omraden-2026-12-04.test.js`.
