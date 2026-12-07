@@ -1163,3 +1163,57 @@ Kontroller:
 - Alla tio korten visades i Kunskapsgymmet, med enheterna kWh, m/s, cm och km.
 - Facit och ledtrådar är lästa i renderingen.
 - Regressionstest: ”Ma4 grafiska_metoder, andra omgången: 4.745–4.754 räknas om med numerisk integration”.
+
+## Fy 2, kaströrelse i elektriska fält (`kast_elfalt`, 2026-12-07)
+
+Området hade 25 kort på nivå 1–2, varav 11 på nivå 1. Omgången är byggd i `tools/mangd_2026_12_04/fy2_kast_elfalt.py` och ger tio kort, alla med figur. Sex av dem ligger i den mindre familjen ”Banor och samband i elektriska fält”. Inga konstanter står i texten. Svaren ger samma två värdesiffror med e = 1,602 eller 1,60·10⁻¹⁹ C, mₑ = 9,109 eller 9,11·10⁻³¹ kg, mₚ = 1,673 eller 1,67·10⁻²⁷ kg och g = 9,81 eller 9,82 m/s².
+
+| Id | Sammanhang | Familj | Nivå | Svar |
+|---|---|---|---:|---|
+| 3.631 | En aluminiumjon (+3e) genom 800 V, energin i eV | accelereras | 1 | 2 400 eV |
+| 3.632 | Protonens acceleration mellan plattor, 200 V och 2,0 cm | accelereras | 2 | 9,6·10¹¹ m/s² |
+| 3.633 | Spänningen som stoppar en elektron med farten 5,0·10⁶ m/s | accelereras | 2 | 71 V |
+| 3.634 | En elektron dras 2,0 cm i ett fält på 5,0 kV/m | accelereras | 2 | 5,9·10⁶ m/s |
+| 3.635 | Banan böjs nedåt: vilken platta är positiv? (flerval) | banor | 1 | den undre |
+| 3.636 | Vilken storhet är oförändrad mellan plattorna? (flerval) | banor | 1 | farten parallellt med plattorna |
+| 3.637 | Farten vinkelrätt mot plattorna, \(v_\perp=at\) | banor | 1 | 1,5·10⁶ m/s |
+| 3.638 | Vinkeln mot plattorna när elektronen lämnar dem | banor | 2 | 11° |
+| 3.639 | Elektron och proton genom samma spänning (flerval) | banor | 1 | samma energi, elektronen snabbast |
+| 3.640 | Antalet extra elektroner på ett svävande plastkorn | banor | 2 | 2 (exakt) |
+
+Området har nu 35 kort på nivå 1–2, varav 16 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `konstigt.py`, `kvar.py` och breddkontrollen har inga anmärkningar på de nya korten.
+- Figurerna är granskade i rendering. I 3.633 stod farten på plattan och i 3.635 krockade ett ”?” med banan; båda är flyttade.
+- SVG-granskningen hittade först ett ”θ” på hastighetspilen (3.638) och ”+” i för små laddningscirklar (3.632, 3.639). Vinkeletiketten är flyttad, och cirklarna är större med mindre tecken. Den sista körningen har inga anmärkningar på korten.
+- Fem kort visades i Kunskapsgymmet med enheterna eV, V och °, flervalet och antalsfältet.
+- Facit och ledtrådar är lästa i renderingen.
+- Regressionstest: ”Fy2 kast_elfalt: 3.631–3.640 räknas om och tål avrundade konstanter”.
+
+## Fy 2, växelström i spole (`vaxelstrom_spole_kondensator`, 2026-12-07)
+
+Området hade 16 kort på nivå 1–2 i elevträningen, varav 7 på nivå 1. Användaren vill inte ha fler kondensatoruppgifter, så alla tio nya kort handlar om spolar. Omgången är byggd i `tools/mangd_2026_12_04/fy2_spole.py`, och alla kort har figur (graf eller kretsschema).
+
+| Id | Sammanhang | Familj | Nivå | Svar |
+|---|---|---|---:|---|
+| 3.641 | Reaktansen vid 320 Hz ur en graf | grafer och kretsar | 1 | 80 Ω |
+| 3.642 | Induktansen ur lutningen i en graf | grafer och kretsar | 2 | 0,020 H |
+| 3.643 | Strömmen när frekvensen fördubblas (flerval) | grafer och kretsar | 1 | halveras |
+| 3.644 | Vilken av fyra grafer hör till en spole? (flerval) | grafer och kretsar | 1 | rät linje genom origo |
+| 3.645 | Spolen i en bashögtalares delningsfilter, 0,80 mH vid 2,0 kHz | reaktans | 1 | 10 Ω |
+| 3.646 | Drosseln i en lysrörsarmatur, 1,2 H, 160 V, 50 Hz | reaktans | 2 | 0,42 A |
+| 3.647 | Frekvensen där en spole på 25 mH har reaktansen 100 Ω | reaktans | 2 | 640 Hz |
+| 3.648 | Batteri eller växelspänning genom samma spole (flerval) | grafer och kretsar | 1 | batteriet |
+| 3.649 | Reaktansen ur voltmeter och amperemeter | reaktans | 1 | 120 Ω |
+| 3.650 | Frekvensen som ger strömmen 50 mA | reaktans | 2 | 250 Hz |
+
+Området har nu 26 kort på nivå 1–2, varav 13 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `konstigt.py`, `kvar.py` och breddkontrollen har inga anmärkningar på de nya korten.
+- Figurerna är granskade i rendering. Voltmeterns värde i 3.649 låg på en ledning och är flyttat.
+- SVG-granskningen hittade först symbolerna ”~” och ”A” på ledningar som gick bakom källan och amperemetern, och axelnamnet ”f (Hz)” på den sista stödlinjen (3.641, 3.642). Ledningarna slutar nu vid symbolerna, och det sista skalvärdet har ett litet streck i stället för en stödlinje. Den sista körningen har inga anmärkningar på korten.
+- Fem kort visades i Kunskapsgymmet med enheterna Ω, H, A och Hz samt flervalen.
+- Facit och ledtrådar är lästa i renderingen.
+- Regressionstest: ”Fy2 vaxelstrom_spole_kondensator: spoleuppgifterna 3.641–3.650 räknas om, inga kondensatorer”.

@@ -1640,3 +1640,66 @@ test('Ma4 grafiska_metoder, andra omgången: 4.745–4.754 räknas om med numeri
   near(r('4.754'), integral((t) => (t <= 1.5 ? 120 : Math.max(120 - 480 * (t - 1.5), 0)), 0, 1.75), 1e-2, '4.754');
   assert.deepEqual(['4.745', '4.749', '4.753', '4.754'].map((id) => q(id).svarEnhet), ['kWh', 'm/s', 'cm', 'km']);
 });
+
+test('Fy2 kast_elfalt: 3.631–3.640 räknas om och tål avrundade konstanter', () => {
+  const qf = (id) => FY2V.find((x) => x.id === id && x.omr === 'kast_elfalt');
+  const fam = {
+    acc: 'Laddningar som accelereras och böjs av i elektriska fält',
+    bana: 'Banor och samband i elektriska fält',
+  };
+  for (let n = 631; n <= 640; n++) {
+    const q = qf(`3.${n}`);
+    assert.ok(q, `3.${n}`);
+    assert.ok([fam.acc, fam.bana].includes(q.familj), q.id);
+    assert.equal(q.tillagd, 'mängdträning 2026-12-04');
+    assert.ok([1, 2].includes(q.traningsniva), q.id);
+    assert.ok(/<svg/.test(q.t), `${q.id}: figur saknas`);
+    assert.doesNotMatch(q.t, /10\^\{-19\}|10\^\{-31\}|10\^\{-27\}|9\{,\}8[12]/, `${q.id}: konstanter ska inte stå i texten`);
+    assert.doesNotMatch(q.t + q.s, /kondensator|vågrät|lodrät/i, q.id);
+  }
+  const tva = (x) => Number(Number(x).toPrecision(2));
+  const ok = (id, v) => assert.equal(tva(qf(id).rättSvar), tva(v), id);
+  ok('3.631', 3 * 800);
+  ok('3.637', 5.0e14 * 3.0e-9);
+  ok('3.638', (Math.atan(4.0e6 / 2.0e7) * 180) / Math.PI);
+  for (const e of [1.602e-19, 1.6e-19]) {
+    for (const mp of [1.673e-27, 1.67e-27]) ok('3.632', (e * (200 / 0.02)) / mp);
+    for (const m of [9.109e-31, 9.11e-31]) {
+      ok('3.633', (m * 5.0e6 ** 2) / (2 * e));
+      ok('3.634', Math.sqrt((2 * e * 5.0e3 * 0.02) / m));
+    }
+    for (const g of [9.81, 9.82]) assert.equal(Math.round((4.9e-15 * g) / 1.5e5 / e), qf('3.640').rättSvar);
+  }
+  assert.equal(qf('3.640').rättSvar, 2);
+  assert.equal(qf('3.640').svarVardesiffror, undefined);
+  assert.equal(qf('3.635').alternativ.find((a) => a.ratt).txt, 'Den undre plattan');
+  assert.equal(qf('3.636').alternativ.find((a) => a.ratt).txt, 'Farten parallellt med plattorna');
+  assert.equal(qf('3.639').alternativ.find((a) => a.ratt).txt, 'De får lika stor rörelseenergi, men elektronen får störst fart.');
+});
+
+test('Fy2 vaxelstrom_spole_kondensator: spoleuppgifterna 3.641–3.650 räknas om, inga kondensatorer', () => {
+  const qf = (id) => FY2V.find((x) => x.id === id && x.omr === 'vaxelstrom_spole_kondensator');
+  for (let n = 641; n <= 650; n++) {
+    const q = qf(`3.${n}`);
+    assert.ok(q, `3.${n}`);
+    assert.ok(['Induktiv och kapacitiv reaktans', 'Reaktans och frekvens i grafer och kretsar'].includes(q.familj), q.id);
+    assert.equal(q.tillagd, 'mängdträning 2026-12-04');
+    assert.ok([1, 2].includes(q.traningsniva), q.id);
+    assert.notEqual(q.spel, false, q.id);
+    assert.ok(/<svg/.test(q.t), `${q.id}: figur saknas`);
+    assert.doesNotMatch(q.t + q.s + JSON.stringify(q.alternativ || []), /kondensator|kapacit/i, `${q.id}: inga kondensatoruppgifter`);
+  }
+  const tva = (x) => Number(Number(x).toPrecision(2));
+  const ok = (id, v) => assert.equal(tva(qf(id).rättSvar), tva(v), id);
+  const XL = (f, L) => 2 * Math.PI * f * L;
+  ok('3.641', 50 * (320 / 200));
+  ok('3.642', 50 / (2 * Math.PI * 400));
+  ok('3.645', XL(2000, 0.8e-3));
+  ok('3.646', 160 / XL(50, 1.2));
+  ok('3.647', 100 / (2 * Math.PI * 0.025));
+  ok('3.649', 3.0 / 0.025);
+  ok('3.650', 12 / 0.05 / (2 * Math.PI * 0.15));
+  assert.equal(qf('3.643').alternativ.find((a) => a.ratt).txt, 'Strömmen halveras.');
+  assert.equal(qf('3.644').alternativ.find((a) => a.ratt).txt, 'Graf A');
+  assert.equal(qf('3.648').alternativ.find((a) => a.ratt).txt, 'I kretsen med batteriet');
+});
