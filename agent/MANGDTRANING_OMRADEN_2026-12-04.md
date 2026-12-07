@@ -1021,3 +1021,31 @@ Kontroller, med den utökade rutinen:
 - Alla tio korten visades i Kunskapsgymmet. 2.824 och 2.828 har `kgInstruktion` om π.
 - Facit och ledtrådar är lästa i renderingen.
 - Regressionstest: ”Ma4 tan_kurvan: 2.820–2.829 räknas om” i `tools/mangdtraning-omraden-2026-12-04.test.js`.
+
+## Ma 4, sinusformade kurvor (`sinusformad_kurva`, 2026-12-07)
+
+Området hade 21 kort på nivå 1–2. Många var graf- och modelluppgifter med pariserhjul, hamnar och temperatur. Den nya omgången är byggd i `tools/mangd_2026_12_04/ma4_sinusformad_kurva.py`. Den har andra sammanhang: en boj, en cykelpedal, andning och växelspänning. Den använder också tabell och flerval.
+
+| Id | Sammanhang och vad som söks | Nivå | Svar |
+|---|---|---:|---|
+| 2.830 | Perioden ur en tabell med värden var \(45^\circ\) | 1 | \(180^\circ\) |
+| 2.831 | Vilken funktion har amplituden 3 och medellinjen \(y=-1\) (flerval) | 1 | \(3\sin x-1\) |
+| 2.832 | En boj på vågor, \(h=0{,}4\sin90t\): första gången högst upp (figur) | 1 | 1 s |
+| 2.833 | En cykelpedal, \(h=32+17\sin v\): lägsta höjden (figur) | 1 | 15 cm |
+| 2.834 | Perioden för \(5\sin\frac x2\) | 1 | \(720^\circ\) |
+| 2.835 | Andetag per minut, \(V=2{,}5+0{,}4\sin72t\) (graf) | 2 | 12 |
+| 2.836 | Växelspänningen \(325\sin18\,000t\): svängningar per sekund | 2 | 50 |
+| 2.837 | Den första maximipunkten till \(2\sin3x+1\) | 2 | \(30^\circ\) |
+| 2.838 | Antalet maximipunkter för \(4\sin4x\) på ett varv | 2 | 4 |
+| 2.839 | Elin tror att största värdet är amplituden (flerval) | 2 | 5 |
+
+Området har nu 31 kort på nivå 1–2 (tidigare 21) och 14 kort på nivå 1.
+
+Kontroller, med den utökade rutinen:
+- KaTeX gav 0 fel, och bankvalidatorn, språkspärren, `konstigt.py`, `kvar.py` och breddkontrollen har inga anmärkningar.
+- I bojfiguren 2.832 ritades en kant runt vattnets högra sida, och ”medelnivå” låg på vågen. Ytan ritas nu utan kant, etiketten står till vänster ovanför linjen och höjden h har en hjälplinje från bojen.
+- I Kunskapsgymmet bröts uttrycket för \(y\) i 2.838 mitt i, så det står nu i en grupp. Svaret var först 3 (\(4\sin3x\)), samma som 2.694. Det stoppades av testet i `tools/ma4-kurvor-2026-10-24.test.js` som kräver olika facit i området, så uppgiften gäller nu \(4\sin4x\) med 4 maximipunkter.
+- SVG-granskningen hittar inget i de tre figurerna.
+- Alla tio korten visades i Kunskapsgymmet med enheterna s och cm.
+- Facit och ledtrådar är lästa i renderingen.
+- Regressionstest: ”Ma4 sinusformad_kurva: 2.830–2.839 räknas om” i `tools/mangdtraning-omraden-2026-12-04.test.js`.

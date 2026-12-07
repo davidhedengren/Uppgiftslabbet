@@ -1465,3 +1465,33 @@ test('Ma4 tan_kurvan: 2.820–2.829 räknas om', () => {
   assert.deepEqual(ratt('2.829'), ['\\(y=\\tan\\dfrac x2\\)']);
   near(tan(90 / 2), 1, 1e-12, '2.829 punkten');
 });
+
+test('Ma4 sinusformad_kurva: 2.830–2.839 räknas om', () => {
+  const MATO2 = bank('uppgiftermato2.js', 'BANKMATO2');
+  const q = (id) => MATO2.find((x) => x.id === id && x.tillagd === 'mängdträning 2026-12-04');
+  for (let n = 830; n <= 839; n++) {
+    const u = q(`2.${n}`);
+    assert.ok(u, `2.${n}`);
+    assert.equal(u.omr, 'sinusformad_kurva', u.id);
+    assert.equal(u.kap, 2, u.id);
+    assert.ok([1, 2].includes(u.traningsniva), u.id);
+  }
+  const sin = (v) => Math.sin((v * Math.PI) / 180);
+  const r = (id) => q(id).rättSvar;
+  const ratt = (id) => [...q(id).alternativ.filter((a) => a.ratt).map((a) => a.txt)];
+  // 2.830: tabellen är f(x) = 2 sin 2x + 1, och perioden är 180°
+  const f = (x) => 2 * sin(2 * x) + 1;
+  for (let x = 0; x <= 180; x += 45) near(f(x), f(x + r('2.830')), 1e-9, `2.830 ${x}`);
+  assert.ok(Math.abs(f(45) - f(135)) > 1);
+  assert.deepEqual(ratt('2.831'), ['\\(y=3\\sin x-1\\)']);
+  near(0.4 * sin(90 * r('2.832')), 0.4, 1e-12, '2.832');
+  assert.equal(r('2.833'), 32 - 17);
+  near(r('2.834'), 360 / 0.5, 1e-12, '2.834');
+  assert.equal(r('2.835'), 60 / (360 / 72));
+  assert.equal(r('2.836'), 1 / (360 / 18000));
+  near(2 * sin(3 * r('2.837')) + 1, 3, 1e-12, '2.837');
+  const max = [...Array(720).keys()].map((x) => x / 2).filter((x) => Math.abs(sin(4 * x) - 1) < 1e-12);
+  assert.deepEqual(max, [22.5, 112.5, 202.5, 292.5]);
+  assert.equal(r('2.838'), max.length);
+  assert.ok(ratt('2.839')[0].startsWith('Största värdet är 5'));
+});
