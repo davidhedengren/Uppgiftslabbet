@@ -1142,3 +1142,35 @@ test('Ma4 grafer_derivator: 2.780–2.789 räknas om', () => {
   for (let i = 0; i <= 5000; i++) { const y = f(-1 + i / 1000); lo = Math.min(lo, y); hi = Math.max(hi, y); }
   near(hi, q('2.789').rättSvar[0], 1e-9, '2.789'); near(lo, q('2.789').rättSvar[1], 1e-9, '2.789');
 });
+
+test('Ma4 de_moivre: 4.715–4.724 räknas om', () => {
+  const MATO2 = bank('uppgiftermato2.js', 'BANKMATO2');
+  const q = (id) => MATO2.find((x) => x.id === id && x.tillagd === 'mängdträning 2026-12-04');
+  for (let n = 715; n <= 724; n++) {
+    const u = q(`4.${n}`);
+    assert.ok(u, `4.${n}`);
+    assert.equal(u.omr, 'de_moivre', u.id);
+    assert.equal(u.kap, 5, u.id);
+    assert.ok([1, 2].includes(u.traningsniva), u.id);
+  }
+  // de Moivre: (r(cos v + i sin v))^n med v i grader → [re, im]
+  const pot = (r, v, n) => [r ** n * Math.cos(n * v * Math.PI / 180), r ** n * Math.sin(n * v * Math.PI / 180)];
+  // rättSvar på formen a + b*i: uttrycket är linjärt i i, så a = f(0) och b = f(1) − f(0)
+  const abi = (s) => { const f = new Function('i', 'sqrt', `return ${s};`); return [f(0, Math.sqrt), f(1, Math.sqrt) - f(0, Math.sqrt)]; };
+  const lika = (a, b, id) => { near(a[0], b[0], 1e-9, id); near(a[1], b[1], 1e-9, id); };
+  assert.deepEqual([...q('4.715').rättSvar], [3 ** 2, 2 * 25]);
+  lika(abi(q('4.716').rättSvar), pot(Math.SQRT2, 180 / 8, 4), '4.716');
+  lika([q('4.717').rättSvar, 0], pot(1, 90, 50), '4.717');
+  const ratt = (id) => q(id).alternativ.find((x) => x.ratt).txt;
+  const v718 = (5 * 50) % 360;
+  assert.ok(v718 > 180 && v718 < 270);
+  assert.equal(ratt('4.718'), 'Tredje kvadranten');
+  assert.ok(ratt('4.719').startsWith('Hon har multiplicerat absolutbeloppet'));
+  lika(abi(q('4.720').rättSvar), pot(2, 30, 4), '4.720');
+  lika(abi(q('4.721').rättSvar), pot(Math.SQRT2, 45, 4), '4.721');
+  lika(abi(q('4.722').rättSvar), pot(2, 20, 6), '4.722');
+  const [r, v] = q('4.723').rättSvar;
+  lika(pot(r, v, 3), pot(8, 120, 1), '4.723');
+  assert.ok(v > 0 && v < 90);
+  assert.equal(ratt('4.724'), 'De går runt origo och kommer allt närmare origo.');
+});

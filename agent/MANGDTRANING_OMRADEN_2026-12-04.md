@@ -738,3 +738,30 @@ Kontroller, med den utökade rutinen:
 - I renderingen flyttades kurvnamnen i 2.782 och 2.786, och skalsiffran −1 togs bort från kurvan i 2.786.
 - 2.780, 2.781, 2.782 och 2.784 visades i Kunskapsgymmet, och enheterna dygn, dm och veckor fungerar där.
 - Facit och ledtrådar är lästa i renderingen.
+
+## Ma 4, de Moivres formel (`de_moivre`, 2026-12-07)
+
+Området hade 32 uppgifter, mest ”Beräkna \((1+i)^8\) med de Moivres formel”. Delmomentet ”Potenser i polär form och i talplanet” hade bara sju kort. De tio nya korten (byggda i `tools/mangd_2026_12_04/ma4_de_moivre.py`) använder figurer i talplanet, flerval om begrepp och ett sammanhang. De frågar också efter olika saker: polär form, formen \(a+bi\), kvadrant, ett vanligt fel, vad som händer när \(|z|\lt1\) och ett tal som bestäms ur sin kub.
+
+| Id | Sammanhang och vad som söks | Nivå | Svar |
+|---|---|---:|---|
+| 4.715 | \(z=3(\cos25^\circ+i\sin25^\circ)\): \(z^2\) i polär form | 1 | \(r=9\), \(v=50^\circ\) |
+| 4.716 | \(\left(\sqrt2(\cos\frac\pi8+i\sin\frac\pi8)\right)^4\) på formen \(a+bi\) | 1 | \(4i\) |
+| 4.717 | \(i^{50}\) | 2 | \(-1\) |
+| 4.718 | Kvadranten för \((\cos50^\circ+i\sin50^\circ)^5\) (flerval) | 1 | Tredje |
+| 4.719 | Lisa får \(6(\cos120^\circ+i\sin120^\circ)\) i stället för 8: vad är fel? (flerval) | 1 | Absolutbeloppet multiplicerat med 3 |
+| 4.720 | \(z\) avläst i figur (\(r=2\), \(v=\frac\pi6\)): \(z^4\) | 2 | \(-8+8\sqrt3\,i\) |
+| 4.721 | Figur med \(z\), \(z^2\) och \(z^3\): var ligger \(z^4\)? | 2 | \(-4\) |
+| 4.722 | Ritprogram, punkten multipliceras med \(2(\cos20^\circ+i\sin20^\circ)\) per tryck: läget efter sex tryck (figur) | 2 | \(-32+32\sqrt3\,i\) |
+| 4.723 | \(z^3=8(\cos120^\circ+i\sin120^\circ)\) och \(0^\circ\lt\arg z\lt90^\circ\): \(|z|\) och \(\arg z\) | 2 | 2 och \(40^\circ\) |
+| 4.724 | \(z=0{,}9(\cos30^\circ+i\sin30^\circ)\): hur ligger \(z, z^2, z^3, \ldots\)? (flerval) | 1 | Spiral in mot origo |
+
+Området har nu 29 kort på nivå 1–2 (tidigare 19). Fem kort hör till vart och ett av de två delmomenten. Bara 4.724 tillåter miniräknare (\(0{,}9^{10}\) i facit); övriga har exakta värden.
+
+Kontroller, med den utökade rutinen:
+- KaTeX gav 0 fel, och bankvalidatorn, språkspärren i byggskriptet, `konstigt.py` och `kvar.py` har inga anmärkningar.
+- Breddkontrollen hittade åtta breda facitrader, som bröts.
+- I renderingen krockade etiketten ”start” med skalsiffran 1 i 4.722. Skalsiffran 1 togs bort.
+- Alla tio korten visades i Kunskapsgymmet. De två svarsfälten i 4.715 och 4.723 och svarstangentbordet med i fungerar.
+- Facit och ledtrådar är lästa i renderingen.
+- Regressionstest: ”Ma4 de_moivre: 4.715–4.724 räknas om” i `tools/mangdtraning-omraden-2026-12-04.test.js`.
