@@ -1419,3 +1419,32 @@ Kontroller:
 - Tre kort visades i Kunskapsgymmet (tabellflerval, graf utan enhet och svar i mm).
 - Facit och ledtrådar är lästa i renderingen. Hela testsviten har samma 64 kända fel som före ändringen.
 - Regressionstest: ”Fy1 strålning och materia: 9.765–9.774 räknas om, fem på nivå 1 och fem på nivå 2”.
+
+## Fy1 Standardmodellen (standardmodellen), 2026-12-07
+
+Området hade 25 kort på nivå 1–2. Läraren vill inte ha fler nivå 3-kort här (beslut 2026-10-25), så alla nya kort ligger
+på nivå 1–2. Modulen `tools/mangd_2026_12_04/fy1_standardmodellen.py` lägger till tio kort, fyra med figur. Kvarkarnas
+laddningar står bara i facit; eleverna slår upp dem i formelsamlingen.
+
+| Id | Sammanhang | Familj | Nivå | Svar |
+|---|---|---|---:|---|
+| 9.775 | Protonens antipartikel (flerval) | elementarpartiklar | 1 | antiprotonen |
+| 9.776 | Elektron och positron möts (flerval, figur) | elementarpartiklar | 1 | förintas, fotoner |
+| 9.777 | En oladdad lepton (flerval) | elementarpartiklar | 1 | neutrinon |
+| 9.778 | Fotonens grupp i standardmodellen (flerval) | elementarpartiklar | 1 | kraftförmedlande |
+| 9.779 | Uppkvarkar i en heliumkärna (figur) | elementarpartiklar | 2 | 6 |
+| 9.780 | Vilken kombination kan vara en meson? (flerval) | elementarpartiklar | 2 | u och anti-d |
+| 9.781 | Leptoner bland sex partiklar (figur) | elementarpartiklar | 2 | 3 |
+| 9.782 | Baryon av u och d med laddningen −e (flerval) | kvarkarnas laddning | 2 | ddd |
+| 9.783 | Negativ pion, d och anti-u | kvarkarnas laddning | 2 | −1 e |
+| 9.784 | Kvarkar och leptoner i en väteatom (figur) | elementarpartiklar | 2 | 4 |
+
+Området har nu 35 kort på nivå 1–2, varav 17 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `kvar.py fy1 omr:standardmodellen` och breddkontrollen har inga anmärkningar. `konstigt.py` flaggade först svarsraderna i 9.781 och 9.783, som nu innehåller talen 3 och −1.
+- 9.783 rättas exakt (tolerans 0, inga värdesiffror) som det äldre laddningskortet 9.264. Kunskapsgymmet visade först ”Rekommenderat: 2 värdesiffror”.
+- Två allmänna facitrubriker (”Fotonen”, ”Leptoner”) är ersatta med rubriker som säger vad steget visar.
+- SVG-granskningen har inga anmärkningar på korten. Tre kort visades i Kunskapsgymmet.
+- `fysik1-standardmodellen-2026-10-21.test.js` räknar nu med 41 kort. `fysik1-partiklar-medicin.test.js` var rött i baslinjen, eftersom 9.587–9.589 (medicinska metoder) saknade oberoende omräkning. De är nu omräknade (2520 pulser, 25 procentenheter, 6,0 cm) tillsammans med de nya talkorten i fyra krafterna och standardmodellen, och testet är grönt. Hela testsviten har nu 63 kända fel i stället för 64.
+- Regressionstest: ”Fy1 standardmodellen: 9.775–9.784 på nivå 1–2, laddningar bara i facit”.

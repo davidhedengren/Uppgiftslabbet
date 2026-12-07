@@ -1904,3 +1904,31 @@ test('Fy1 strålning och materia: 9.765–9.774 räknas om, fem på nivå 1 och 
   for (const id of ['9.767', '9.773']) assert.ok(/<table/.test(qf(id).t), id);
   for (const id of ['9.770', '9.771', '9.772']) assert.doesNotMatch(qf(id).t, /#e3e9f0/, `${id}: ljust rutnät`);
 });
+
+test('Fy1 standardmodellen: 9.775–9.784 på nivå 1–2, laddningar bara i facit', () => {
+  const qf = (id) => FY1.find((x) => x.id === id && x.omr === 'standardmodellen');
+  const niva = { 1: 0, 2: 0 };
+  for (let n = 775; n <= 784; n++) {
+    const q = qf(`9.${n}`);
+    assert.ok(q, `9.${n}`);
+    assert.ok(['Elementarpartiklar och kvarkar', 'Kvarkarnas laddning'].includes(q.familj), q.id);
+    assert.equal(q.tillagd, 'mängdträning 2026-12-04');
+    assert.doesNotMatch(q.t, /2\/3|1\/3|\\tfrac|\\frac/, `${q.id}: kvarkladdning i frågan`);
+    niva[q.traningsniva]++;
+  }
+  assert.deepEqual(niva, { 1: 4, 2: 6 });
+  const u = 2 / 3, d = -1 / 3;
+  assert.equal(qf('9.779').rättSvar, 2 * 2 + 2 * 1);
+  assert.equal(qf('9.781').rättSvar, ['elektron', 'myon', 'neutrino'].length);
+  assert.ok(Math.abs(qf('9.783').rättSvar - (d - u)) < 1e-12);
+  assert.equal(qf('9.783').tolerans, 0);
+  assert.equal(qf('9.784').rättSvar, 3 + 1);
+  const ratt = (id) => qf(id).alternativ.find((a) => a.ratt).txt;
+  assert.equal(ratt('9.775'), 'Antiprotonen');
+  assert.match(ratt('9.776'), /förintar/);
+  assert.equal(ratt('9.777'), 'Neutrinon');
+  assert.equal(ratt('9.778'), 'Kraftförmedlande partiklar');
+  assert.equal(ratt('9.780'), 'u och anti-d');
+  assert.equal(ratt('9.782'), 'ddd');
+  assert.ok(Math.abs(3 * d + 1) < 1e-12);
+});
