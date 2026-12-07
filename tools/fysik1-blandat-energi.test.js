@@ -50,23 +50,27 @@ const cases=[
  ["5.740",20*.20],["5.741",400/80],["5.742",500*g*12/20],["5.743",.20*15],["5.745",Math.sqrt(2*g*2.0)],["5.746",2000*180],
  ["5.747",Math.sqrt(2*220000/1100)],["5.748",.16*30/.012],["5.749",.40*(4.0+6.0)],["5.750",.30*g*(1.8-1.2)],["5.751",650*g*1.5],
  ["5.752",(2.0*3.0**2/2-3.0*2.0**2/2)/(2.0*3.0**2/2)*100],["5.753",.010*(500-200)/1.0],["5.754",1200*20**2/2/30000],["5.755",(1.0*6.0+1.0*3.0)/3.0],
+ ["2.36",[0.58*10,0.58*10*9.7,null]],["2.220",0.45e6/1e-3],
+ ["5.818",Math.sqrt(2*g*1.25)],["5.820",60*g*3.0/4.0],["5.821",50*3.0/75],["5.823",400*g*15/20/4000*100],
+ ["5.824",Math.sqrt(2*(50*10+50*10/2)/30)],["5.825",.20*5.0**2/2-(.20+.80)*(.20*5.0/(.20+.80))**2/2],["5.826",Math.sqrt(4.0**2+2*g*(20-5.0))],["5.827",400*.010/2/.25],
 ];
 test('Blandad energi: alla numeriska uppgifter räknas från givna värden',()=>{
  const tasks=c.window.BANK.filter(t=>t.kap===5&&t.omr==='blandat_energi'&&(typeof t.rättSvar==='number'||Array.isArray(t.rättSvar)));
- assert.equal(tasks.length,53);assert.deepEqual(new Set(cases.map(x=>x[0])),new Set(tasks.map(x=>x.id)));
+ assert.equal(tasks.length,63);assert.deepEqual(new Set(cases.map(x=>x[0])),new Set(tasks.map(x=>x.id)));
  for(const[id,values]of cases){const t=q(id),want=Array.isArray(values)?values:[values],got=Array.isArray(t.rättSvar)?t.rättSvar:[t.rättSvar];assert.equal(want.length,got.length,id);
  want.forEach((v,i)=>assert.ok(Math.abs(v-got[i])<=1e-10*Math.max(1,Math.abs(v)),`${id} del ${i}: ${v} mot ${got[i]}`));}
 });
 test('De skrivna numeriska slutsvaren stämmer med beräkningarna',()=>{
  let checked=0;const failures=[];
  for(const[id,values]of cases){const t=q(id),vs=Array.isArray(values)?values:[values];
- vs.forEach((v,i)=>{const p=t.spelDelar?t.spelDelar[i]:t,plain=p.s.replace(/<[^>]*>/g,' ').replace(/&nbsp;/g,' '),answer=plain.split('Svar:').at(-1);
+ if(id.startsWith('2.'))continue; // 2.36 och 2.220 (enheter) har svarsrad i LaTeX; de räknas i första testet.
+ vs.forEach((v,i)=>{if(v===null)return;const p=t.spelDelar?t.spelDelar[i]:t,plain=p.s.replace(/<[^>]*>/g,' ').replace(/&nbsp;/g,' '),answer=plain.split('Svar:').at(-1);
  const m=answer.match(/([−+-]?\d+(?:[ \u00a0]\d{3})*(?:[,.]\d+)?)(?:\s*[·×]\s*10([⁻⁰¹²³⁴⁵⁶⁷⁸⁹]+))?/);
  let shown=m?Number(m[1].replace(/\s/g,'').replace('−','-').replace(',','.')):NaN;
  if(m&&m[2]){const digits={'⁻':'-','⁰':'0','¹':'1','²':'2','³':'3','⁴':'4','⁵':'5','⁶':'6','⁷':'7','⁸':'8','⁹':'9'};shown*=10**Number([...m[2]].map(c=>digits[c]).join(''));}
  const tol=Array.isArray(t.tolerans)?t.tolerans[i]:t.tolerans;
  if(!(Math.abs(shown-v)<=tol+1e-10*Math.max(1,Math.abs(v))))failures.push(`${id} del ${i}: skrivet ${shown}, beräknat ${v} ± ${tol}`);checked++;
- });}assert.equal(checked,98);assert.deepEqual(failures,[]);
+ });}assert.equal(checked,106);assert.deepEqual(failures,[]);
 });
 
 test('Energimodeller, delkort och lärare har samma fullständiga givna värden',()=>{
@@ -74,19 +78,21 @@ test('Energimodeller, delkort och lärare har samma fullständiga givna värden'
  assert.match(q('5.124').s,/\\frac\{\\Delta E_\{\\mathrm\{k\}\}\}\{\\Delta t\}/);
  assert.doesNotMatch(q('5.104').t+q('5.104').s,/fjäder|Fjäder/);
  for(const text of ['25 m/s','22 kW','60 m'])assert.ok(q('5.133').t.includes(text),text);
- assert.match(q('5.108').t,/Vid ett lodrätt skott/);
- assert.match(q('5.108').spelDelar[2].t,/lodrätt/);
+ // Felrapport 2026-11-27 (885c4ca): inledningen gäller ett vågrätt skott, del c skjuter kulan rakt uppåt.
+ assert.match(q('5.108').t,/Vid ett horisontellt skott/);
+ assert.match(q('5.108').spelDelar[2].t,/rakt uppåt/);
  assert.match(q('5.95').t,/3667,2 J/);assert.match(q('5.95').spelDelar[2].t,/3667,2 J/);
  assert.match(q('5.114').t,/1914,9 W/);assert.match(q('5.114').spelDelar[1].t,/1914,9 W/);
  assert.match(q('5.118').t,/1,00 m\/s/);assert.match(q('5.118').spelDelar[3].t,/1,00 m\/s/);
  assert.doesNotMatch(q('5.118').spelDelar[0].s,/20\\,000/);
  assert.match(q('5.132').spelDelar[2].s,/\+0\{,\}045\\cdot9\{,\}82/);
  assert.equal(q('5.166').spelDelning,'deluppgifter');assert.equal(q('5.166').spelDelar.length,4);
- assert.doesNotMatch(q('5.166').spelDelar[2].t,/1000 kg/);
+ // Sedan felrapport Fy1 2.52 (2026-11-27) börjar alla delkort med samma inledning, även massan.
+ for(const p of q('5.166').spelDelar)assert.ok(p.t.startsWith(q('5.166').spelIntro),p.etikett);
  for(const p of q('5.166').spelDelar)assert.match(p.t,/<svg/);
  for(const[id,i]of [['5.95',0],['5.97',0],['5.118',0],['5.131',0]])assert.equal(q(id).spelDelar[i].traningsniva,1);
  for(const t of c.window.BANK.filter(t=>t.omr==='blandat_energi')) {
-  if(t.spelDelar)assert.match(t.t,/<ol type="a">/);
+  if(t.spelDelar&&!t.id.startsWith('2.'))assert.match(t.t,/<ol type="a">/); // 2.36 kommer från enhetskapitlet och har <p>a) …</p>
   for(const p of [t,...(t.spelDelar||[])]) {
    assert.match(p.s,/facit-steglista/);assert.doesNotMatch(p.s,/facit-numero|facit-stegnummer/); // facitmallen sedan 2026-11-06 (agent/FY1_ENERGI_FACIT_2026-11-06.md)
    assert.doesNotMatch(p.t,/en antal|under den perioden|innan det stannar|m_\{\\mathrm\{Au\}\}/);

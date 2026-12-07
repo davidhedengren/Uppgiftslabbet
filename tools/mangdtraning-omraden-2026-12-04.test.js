@@ -1983,3 +1983,24 @@ test('Fy1 blandat kraft: 4.1367–4.1376 med grafer, tabeller och figurer, fem p
   assert.equal(ratt('4.1372'), 'Farten minskar');
   assert.equal(ratt('4.1373'), 'Bara tyngdkraften, riktad nedåt');
 });
+
+test('Fy1 blandat energi: 5.818–5.827 med figurer och grafer, fem på nivå 1 och fem på nivå 2 (2026-12-07)', () => {
+  const qe = (id) => FY1.find((x) => x.id === id && x.omr === 'blandat_energi');
+  const niva = { 1: 0, 2: 0 };
+  for (let n = 818; n <= 827; n++) {
+    const q = qe(`5.${n}`);
+    assert.ok(q, `5.${n}`);
+    assert.equal(q.familj, 'Blandat – energi och rörelsemängd');
+    assert.doesNotMatch(q.t.replace(/<svg[\s\S]*?<\/svg>/g, ''), /9,82|positiv riktning|Svara |Avrunda|en elev/, q.id);
+    niva[q.traningsniva]++;
+  }
+  assert.deepEqual(niva, { 1: 5, 2: 5 });
+  for (const id of ['5.818', '5.819', '5.820', '5.821', '5.824', '5.825', '5.826', '5.827']) assert.match(qe(id).t, /<svg/, id);
+  // 5.818 får inte vara samma fall som äpplet i 5.745 (2,0 m).
+  assert.match(qe('5.818').t, /ramp/);
+  assert.ok(Math.abs(qe('5.825').rättSvar - 2.0) < 1e-9);
+  assert.ok(Math.abs(qe('5.827').rättSvar - 8.0) < 1e-9);
+  const ratt = (id) => qe(id).alternativ.find((a) => a.ratt).txt;
+  assert.equal(ratt('5.819'), 'I B');
+  assert.equal(ratt('5.822'), 'Den totala rörelsemängden');
+});

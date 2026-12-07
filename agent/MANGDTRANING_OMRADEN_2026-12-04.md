@@ -1510,3 +1510,33 @@ Kontroller:
   toleransen 1 % som de äldre korten.
 - Hela testsviten har samma 63 kända fel som före omgången.
 - Regressionstest: ”Fy1 blandat kraft: 4.1367–4.1376 med grafer, tabeller och figurer, fem på nivå 1 och fem på nivå 2 (2026-12-07)”.
+
+## Fy1 Blandat – energi och rörelsemängd (blandat_energi), 2026-12-07
+
+Området hade 22 kort på nivå 1–2, varav åtta på nivå 1, och de flesta var korta textuppgifter. Modulen
+`tools/mangd_2026_12_04/fy1_blandat_energi.py` lägger till tio kort, åtta med figur eller graf.
+
+| Id | Sammanhang | Nivå | Svar |
+|---|---|---:|---|
+| 5.818 | Skateboard i en U-ramp, 1,25 m (figur) | 1 | 4,9 m/s |
+| 5.819 | Pendel med lägena A, B och C: störst rörelseenergi (flerval, figur) | 1 | i B |
+| 5.820 | Nora springer uppför skoltrappan (figur) | 1 | 440 W |
+| 5.821 | Två skridskoåkare skjuter ifrån varandra (figur) | 1 | 2,0 m/s |
+| 5.822 | Vad bevaras när två bilar krockar och fastnar? (flerval) | 1 | rörelsemängden |
+| 5.823 | Hissmotorns verkningsgrad | 2 | 74 % |
+| 5.824 | Pulkans fart ur ett F–s-diagram | 2 | 7,1 m/s |
+| 5.825 | Lerklump som fastnar på en vagn: förlorad rörelseenergi (figur) | 2 | 2,0 J |
+| 5.826 | Berg-och-dalbana från 20 m till 5,0 m med startfarten 4,0 m/s (figur) | 2 | 17,6 m/s |
+| 5.827 | Bollens fart ur ett F–t-diagram | 2 | 8,0 m/s |
+
+Området har nu 32 kort på nivå 1–2, varav 13 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `konstigt.py`, `kvar.py fy1 omr:blandat_energi`, breddkontrollen och SVG-granskningen har inga anmärkningar.
+- Byggverktyget stoppade först ”eleven” i 5.820 (”en elev” är förbjudet i uppgiftstexten). Eleven heter nu Nora.
+- `fysik1-blandat-energi.test.js` var rött före omgången. Tre saker var inaktuella: 2.36 och 2.220 hade flyttats till området utan
+  omräkning, 5.108 väntades ha ”Vid ett lodrätt skott” fast felrapporten 2026-11-27 gjorde inledningen vågrät (del c skjuter rakt uppåt),
+  och 5.166:s delkort fick inte nämna massan fast alla delkort sedan 2026-11-27 börjar med samma inledning. Testet följer nu de
+  besluten, räknar om 2.36, 2.220 och de åtta nya talkorten, och är grönt. Hela testsviten har nu 62 kända fel i stället för 63.
+- Rundade svar har toleransen ungefär 1 % som de äldre korten, så att svarsraden (4,9 m/s, 440 W, 74 %, 7,1 m/s, 17,6 m/s) stämmer med testet.
+- Regressionstest: ”Fy1 blandat energi: 5.818–5.827 med figurer och grafer, fem på nivå 1 och fem på nivå 2 (2026-12-07)”.
