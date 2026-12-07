@@ -76539,7 +76539,6 @@ window.BANKMATO1 = [
     "kap": 3,
     "omr": "deriverbarhet",
     "kurs": [
-      "1b",
       "1c"
     ],
     "niva": "A",
@@ -99796,7 +99795,6 @@ window.BANKMATO1 = [
   "kap": 3,
   "omr": "deriverbarhet",
   "kurs": [
-    "1b",
     "1c"
   ],
   "niva": "E",
@@ -99927,7 +99925,6 @@ window.BANKMATO1 = [
   "kap": 3,
   "omr": "deriverbarhet",
   "kurs": [
-    "1b",
     "1c"
   ],
   "niva": "E",
@@ -110460,7 +110457,6 @@ window.BANKMATO1 = [
     "kap": 3,
     "omr": "deriverbarhet",
     "kurs": [
-      "1b",
       "1c"
     ],
     "familj": "Deriverbarhet i grafer, tabeller och tillämpningar",
@@ -110489,7 +110485,6 @@ window.BANKMATO1 = [
     "kap": 3,
     "omr": "deriverbarhet",
     "kurs": [
-      "1b",
       "1c"
     ],
     "familj": "Deriverbarhet i grafer, tabeller och tillämpningar",
@@ -110639,7 +110634,6 @@ window.BANKMATO1 = [
     "kap": 3,
     "omr": "deriverbarhet",
     "kurs": [
-      "1b",
       "1c"
     ],
     "familj": "Deriverbarhet i grafer, tabeller och tillämpningar",
@@ -120520,7 +120514,6 @@ window.BANKMATO1 = [
   "kap": 3,
   "omr": "deriverbarhet",
   "kurs": [
-    "1b",
     "1c"
   ],
   "niva": "C",
@@ -131782,7 +131775,6 @@ window.BANKMATO1 = [
     "kap": 3,
     "omr": "deriverbarhet",
     "kurs": [
-      "1b",
       "1c"
     ],
     "niva": "E",
