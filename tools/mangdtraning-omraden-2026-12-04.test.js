@@ -1703,3 +1703,29 @@ test('Fy2 vaxelstrom_spole_kondensator: spoleuppgifterna 3.641–3.650 räknas o
   assert.equal(qf('3.644').alternativ.find((a) => a.ratt).txt, 'Graf A');
   assert.equal(qf('3.648').alternativ.find((a) => a.ratt).txt, 'I kretsen med batteriet');
 });
+
+test('Fy2 induktion_ledare: 3.651–3.660 räknas om, fallet tål g = 9,81 och 9,82', () => {
+  const qf = (id) => FY2V.find((x) => x.id === id && x.omr === 'induktion_ledare');
+  for (let n = 651; n <= 660; n++) {
+    const q = qf(`3.${n}`);
+    assert.ok(q, `3.${n}`);
+    assert.ok(['Inducerad spänning i en rörlig ledare', 'Induktion i grafer, riktningar och tillämpningar'].includes(q.familj), q.id);
+    assert.equal(q.tillagd, 'mängdträning 2026-12-04');
+    assert.ok([1, 2].includes(q.traningsniva), q.id);
+    assert.ok(/<svg/.test(q.t), `${q.id}: figur saknas`);
+    assert.doesNotMatch(q.t + q.s, /vågrät|lodrät/i, q.id);
+    assert.doesNotMatch(q.t, /från vila|9\{?,\}?8[12]/, `${q.id}: konstanter och ”från vila” hör inte hemma i texten`);
+  }
+  const tva = (x) => Number(Number(x).toPrecision(2));
+  const ok = (id, v) => assert.equal(tva(qf(id).rättSvar), tva(v), id);
+  ok('3.651', 0.4 * 0.5 * 0.3);
+  ok('3.653', 0.4 * (1 / 2) * 2);
+  ok('3.654', 0.25 * 0.8 * 6.0);
+  for (const g of [9.81, 9.82]) ok('3.655', 0.3 * 0.5 * Math.sqrt(2 * g * 1.8));
+  ok('3.656', 0.6 / 2.0);
+  ok('3.657', 0.8 / (1.5 + 0.5));
+  ok('3.658', 15e-6 * 0.8 * 20);
+  ok('3.660', (0.9 ** 2 / 4.5) * 10);
+  assert.equal(qf('3.652').alternativ.find((a) => a.ratt).txt, 'Åt vänster, mot rörelsen');
+  assert.equal(qf('3.659').alternativ.find((a) => a.ratt).txt, 'Staven A');
+});

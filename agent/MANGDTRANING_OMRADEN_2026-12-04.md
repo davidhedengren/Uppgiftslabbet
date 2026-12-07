@@ -1217,3 +1217,30 @@ Kontroller:
 - Fem kort visades i Kunskapsgymmet med enheterna Ω, H, A och Hz samt flervalen.
 - Facit och ledtrådar är lästa i renderingen.
 - Regressionstest: ”Fy2 vaxelstrom_spole_kondensator: spoleuppgifterna 3.641–3.650 räknas om, inga kondensatorer”.
+
+## Fy 2, induktion i rörliga ledare (`induktion_ledare`, 2026-12-07)
+
+Området hade 29 kort på nivå 1–2, varav 16 på nivå 1, och många av dem satte bara in värden i \(e=Blv\). Omgången är byggd i `tools/mangd_2026_12_04/fy2_induktion_ledare.py` och ger tio kort, alla med figur. Fallet räknas med g = 9,81 eller 9,82 m/s² och ger samma två värdesiffror.
+
+| Id | Sammanhang | Familj | Nivå | Svar |
+|---|---|---|---:|---|
+| 3.651 | Kraften på staven när strömmen är given, \(F=BIl\) | rörlig ledare | 1 | 0,060 N |
+| 3.652 | Kraftens riktning enligt Lenz lag (flerval) | tillämpningar | 1 | åt vänster, mot rörelsen |
+| 3.653 | Halverat fält och dubbel fart | tillämpningar | 2 | 0,40 V (oförändrad) |
+| 3.654 | En stång som faller genom ett fält | rörlig ledare | 1 | 1,2 V |
+| 3.655 | Samma sak efter fallhöjden 1,8 m | rörlig ledare | 2 | 0,89 V |
+| 3.656 | Tiden en stav är i ett 0,60 m brett fältområde | tillämpningar | 1 | 0,30 s |
+| 3.657 | Strömmen när staven själv har resistans | rörlig ledare | 2 | 0,40 A |
+| 3.658 | Spänningen i en bilantenn i jordens fält | tillämpningar | 2 | 0,24 mV |
+| 3.659 | Vilken av tre stavar får störst spänning? (flerval) | tillämpningar | 1 | staven A |
+| 3.660 | Värmen i motståndet på 10 s | tillämpningar | 2 | 1,8 J |
+
+Området har nu 39 kort på nivå 1–2, varav 21 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `konstigt.py`, `kvar.py` och breddkontrollen har inga anmärkningar på de nya korten.
+- Bygget stoppade ”från vila” i 3.655. Texten säger nu att stången släpps, och ”lodrät” om antennen är utbytt mot ”står rakt upp”.
+- Fältkryssen ritas inte under stavar, pilar och etiketter (`kryss(..., undvik=...)`). SVG-granskningen har inga anmärkningar på korten.
+- Fem kort visades i Kunskapsgymmet med enheterna N och V och flervalet.
+- Facit och ledtrådar är lästa i renderingen.
+- Regressionstest: ”Fy2 induktion_ledare: 3.651–3.660 räknas om, fallet tål g = 9,81 och 9,82”.
