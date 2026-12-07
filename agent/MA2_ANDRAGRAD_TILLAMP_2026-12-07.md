@@ -26,3 +26,16 @@ Området hade 48 uppgifter men bara 9 på träningsnivå 1 och 8 på nivå 2. 29
 Alla svar är omräknade i skriptet med `assert`. Regelkontroll och granska-uppgifter gav inga fynd. Fråga, ledtråd och
 facit är renderade och lästa för 2.1263, 2.1265, 2.1274, 2.1275, 2.1276, 2.1279, 2.1282, 2.1284 och 2.1286. Efter
 renderingen förlängdes x-axeln i 2.1263, eftersom kurvan låg mot axeletiketten.
+
+## Rättning samma dag: dubblettfacit mot äldre kort
+
+`tools/ma2-omgang-2-2026-10-24.test.js` kräver att korten 2.1000–2.1096 inte delar facit med något annat kort i samma område. Fyra av de nya korten krockade, och 2.1275 var dessutom samma uppgift som 2.1093 (omkretsen 24 cm, största arean 36 cm²). Byggskriptet är ändrat, och de fyra korten i banken är synkade fält för fält mot dess utdata. Övriga 25 kort är oförändrade.
+
+| Id | Krock | Före | Efter |
+|---|---|---|---|
+| 2.1269 | 2.1094 (8 m) | \(h(t)=-4{,}9t^2+39{,}2t\), 8 s | \(h(t)=-4{,}9t^2+34{,}3t\), 7 s |
+| 2.1273 | 2.1090 (20 enheter) | toppen efter 2 s, \(b=20\) | toppen efter 1,4 s, \(b=14\) |
+| 2.1275 | 2.1093 (36 cm²) | omkretsen 24 cm, 36 cm² | omkretsen 32 cm, 64 cm² (ny graf) |
+| 2.1277 | 2.1094 (8) | \(A(2)=8\) m² | \(A(2{,}5)=8{,}75\) m² |
+
+Facit, ledtrådar och grafen är renderade och lästa. Regressionstest finns i `tools/ma2-andragrad-tillamp-2026-12-07.test.js`.

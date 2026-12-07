@@ -23,6 +23,11 @@ test('facit och svar stämmer (stickprov räknat om)', () => {
   const h = (t) => -5 * t * t + 10 * t;
   assert.strictEqual(id('2.1262').rättSvar, h(0.5));
   assert.strictEqual(id('2.1270').rättSvar, -5 * 9 + 30 * 3);
+  // Ändrade 2026-12-07 efter krock med äldre facit (2.1090, 2.1093, 2.1094) i ma2-omgang-2-testet
+  assert.ok(Math.abs(-4.9 * 7 * 7 + 34.3 * 7) < 1e-9 && id('2.1269').rättSvar === 7);
+  assert.strictEqual(id('2.1273').rättSvar, 14); // toppen vid t = b/10 = 1,4
+  assert.strictEqual(id('2.1275').rättSvar, 8 * (16 - 8));
+  assert.strictEqual(id('2.1277').rättSvar, 2.5 * (6 - 2.5));
   const x2 = 4.5 + Math.sqrt(4.5 ** 2 - 10.5);
   assert.ok(Math.abs(id('2.1274').rättSvar - x2) < 0.05);
   assert.strictEqual(id('2.1281').rättSvar, 30 + (-30 + 40) / 2);

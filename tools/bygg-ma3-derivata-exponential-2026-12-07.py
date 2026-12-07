@@ -67,7 +67,7 @@ def bygg():
     K(FP, 1, p(r'Funktionen \(f(x)=4^x\) uppfyller \(f' + D + r'(x)\approx1{,}39\cdot f(x)\).')
       + p(r'Hur stor är lutningen för tangenten till grafen där \(x=0\)?'),
       [li(r'Tangentens lutning är \(f' + D + r'(0)\approx1{,}39\cdot f(0)\)', mt(r'f(0)=4^0=1')),
-       li('Sätt in', mt(r'f' + D + r'(0)\approx1{,}39\cdot1=1{,}39'))],
+       li(r'Multiplicera 1,39 med \(f(0)=1\)', mt(r'f' + D + r'(0)\approx1{,}39\cdot1=1{,}39'))],
       r'Lutningen är \(1{,}39\).', r'Tangentens lutning är derivatans värde. Räkna först ut \(f(0)=4^0\).', 1.39, tol=0.005)
 
     # A3: bakterier

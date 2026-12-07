@@ -148,14 +148,14 @@ def bygg():
       formaga=('modellering', 'procedur'))
 
     # R8 nivå 2: raket, tid i luften
-    hr = lambda t: -4.9 * t * t + 39.2 * t
-    assert abs(hr(8)) < 1e-9
-    K(FR, 2, p(r'En modellraket skjuts upp från marken. Höjden är \(h(t)=-4{,}9t^2+39{,}2t\) meter efter \(t\) sekunder.')
+    hr = lambda t: -4.9 * t * t + 34.3 * t  # 7 s (8 s krockade med 2.1094)
+    assert abs(hr(7)) < 1e-9
+    K(FR, 2, p(r'En modellraket skjuts upp från marken. Höjden är \(h(t)=-4{,}9t^2+34{,}3t\) meter efter \(t\) sekunder.')
       + p('Hur länge är raketen i luften?'),
-      [li(r'Raketen landar när \(h(t)=0\): bryt ut \(t\)', al(r'-4{,}9t^2+39{,}2t=0', r't(-4{,}9t+39{,}2)=0')),
-       li('Nollproduktmetoden', al(r't=0\quad\text{eller}\quad -4{,}9t+39{,}2=0', r't=\frac{39{,}2}{4{,}9}=8')),
-       li('Tolka', p(r'\(t=0\) är uppskjutningen, så raketen landar efter 8 s.'))],
-      '8 s.', 'Vilken höjd har raketen när den landar? Bryt ut t ur uttrycket.', 8, enhet='s', mr=True,
+      [li(r'Raketen landar när \(h(t)=0\): bryt ut \(t\)', al(r'-4{,}9t^2+34{,}3t=0', r't(-4{,}9t+34{,}3)=0')),
+       li('Nollproduktmetoden', al(r't=0\quad\text{eller}\quad -4{,}9t+34{,}3=0', r't=\frac{34{,}3}{4{,}9}=7')),
+       li('Tolka', p(r'\(t=0\) är uppskjutningen, så raketen landar efter 7 s.'))],
+      '7 s.', 'Vilken höjd har raketen när den landar? Bryt ut t ur uttrycket.', 7, enhet='s', mr=True,
       formaga=('procedur', 'modellering'))
 
     # R8b nivå 2: vattenraket, högsta höjd
@@ -194,14 +194,14 @@ def bygg():
       formaga=('problemlösning', 'modellering'))
 
     # R12 nivå 3: bestäm b
-    assert -5 * 2 * 2 + 20 * 2 == 20
+    assert abs(-5 * 1.4 ** 2 + 14 * 1.4 - 9.8) < 1e-12  # b = 14 (b = 20 krockade med 2.1090)
     K(FR, 3, p(r'En boll sparkas rakt upp från marken. Höjden kan beskrivas med \(h(t)=-5t^2+bt\), där \(h\) är höjden i '
-               r'meter och \(t\) tiden i sekunder. Bollen är som högst efter 2 s.') + p(r'Bestäm konstanten \(b\).'),
+               r'meter och \(t\) tiden i sekunder. Bollen är som högst efter 1,4 s.') + p(r'Bestäm konstanten \(b\).'),
       [li(r'Nollställen: bryt ut \(t\)', al(r'-5t^2+bt=t(-5t+b)=0', r't_1=0,\quad t_2=\frac{b}{5}')),
        li(r'Symmetrilinjen ligger mitt emellan nollställena: \(t=\frac{t_1+t_2}{2}\)', mt(r'\frac{0+\frac{b}{5}}{2}=\frac{b}{10}')),
-       li('Toppen ska ligga vid 2 s', al(r'\frac{b}{10}=2', 'b=20')),
-       li('Kontroll', p(r'\(h(t)=-5t^2+20t\) har nollställena 0 och 4, och mitt emellan ligger \(t=2\).'))],
-      m('b=20'), 'Uttryck nollställena med b. Var ligger toppen i förhållande till nollställena?', 20,
+       li('Toppen ska ligga vid 1,4 s', al(r'\frac{b}{10}=1{,}4', 'b=14')),
+       li('Kontroll', p(r'\(h(t)=-5t^2+14t\) har nollställena 0 och 2,8, och mitt emellan ligger \(t=1{,}4\).'))],
+      m('b=14'), 'Uttryck nollställena med b. Var ligger toppen i förhållande till nollställena?', 14,
       formaga=('problemlösning', 'begrepp'))
 
     # I8 nivå 3 (höjdmodell): basketkorg, välj rätt rot
@@ -220,15 +220,16 @@ def bygg():
 
     # ============================================================ Optimering
     # O1 nivå 1: graf över arean
-    A = lambda x: x * (12 - x)
-    Pl = Plot(0, 12.5, 0, 42, W=380, H=270).axlar(xt=range(0, 13, 2), yt=range(0, 43, 6), xlabel='x (cm)', ylabel='A (cm²)')
-    Pl.kurva(A, 0, 12).text(10.6, 38, 'A(x)', BLA, 14)
-    svg_o1 = Pl.svg('Grafen till arean A i kvadratcentimeter som funktion av sidan x centimeter, med högsta punkten i (6, 36)')
-    K(FO, 1, p(r'Grafen visar arean \(A(x)\) cm² för en rektangel med omkretsen 24 cm, där \(x\) cm är längden på den ena '
+    A = lambda x: x * (16 - x)  # omkrets 32 cm (24 cm och 36 cm² fanns redan i 2.1093)
+    assert A(8) == 64 and all(A(x / 10) <= 64 for x in range(161))
+    Pl = Plot(0, 18, 0, 72, W=380, H=270).axlar(xt=range(0, 17, 2), yt=range(0, 73, 8), xlabel='x (cm)', ylabel='A (cm²)')
+    Pl.kurva(A, 0, 16).text(14.4, 66, 'A(x)', BLA, 14)
+    svg_o1 = Pl.svg('Grafen till arean A i kvadratcentimeter som funktion av sidan x centimeter, med högsta punkten i (8, 64)')
+    K(FO, 1, p(r'Grafen visar arean \(A(x)\) cm² för en rektangel med omkretsen 32 cm, där \(x\) cm är längden på den ena '
                'sidan.') + svg_o1 + p('Hur stor är den största möjliga arean?'),
-      [li(r'Läs av grafens högsta punkt: \((x,\ A)=(6,\ 36)\)', p('Kurvan vänder där.')),
-       li('Tolka', p(r'När sidan är 6 cm är arean 36 cm², och ingen annan sida ger större area.'))],
-      '36 cm².', 'Leta upp kurvans högsta punkt. Vilken koordinat är arean?', 36, enhet='cm²', formaga=('begrepp',))
+      [li(r'Läs av grafens högsta punkt: \((x,\ A)=(8,\ 64)\)', p('Kurvan vänder där.')),
+       li('Tolka', p(r'När sidan är 8 cm är arean 64 cm², och ingen annan sida ger större area. Rektangeln är då en kvadrat.'))],
+      '64 cm².', 'Leta upp kurvans högsta punkt. Vilken koordinat är arean?', 64, enhet='cm²', formaga=('begrepp',))
 
     # O2 nivå 1: tabell över intäkt
     I = lambda pris: pris * (200 - 2 * pris)
@@ -244,11 +245,11 @@ def bygg():
       formaga=('begrepp',))
 
     # O3 nivå 1: beräkna arean
-    assert 2 * (6 - 2) == 8
+    assert 2.5 * (6 - 2.5) == 8.75  # x = 2,5 (A(2) = 8 krockade med 2.1094)
     K(FO, 1, p(r'Noor har 12 m kantsten till ett rektangulärt odlingsland. Om ena sidan är \(x\) m blir arean '
-               r'\(A(x)=x(6-x)\) m².') + p(r'Beräkna arean när \(x=2\).'),
-      [li(r'Sätt in \(x=2\) i \(A(x)=x(6-x)\)', mt(r'A(2)=2\cdot(6-2)=2\cdot4=8'))],
-      '8 m².', 'Sätt in 2 på båda ställena där x står.', 8, enhet='m²', formaga=('procedur',))
+               r'\(A(x)=x(6-x)\) m².') + p(r'Beräkna arean när \(x=2{,}5\).'),
+      [li(r'Sätt in \(x=2{,}5\) i \(A(x)=x(6-x)\)', mt(r'A(2{,}5)=2{,}5\cdot(6-2{,}5)=2{,}5\cdot3{,}5=8{,}75'))],
+      '8,75 m².', 'Sätt in 2,5 på båda ställena där x står.', 8.75, enhet='m²', formaga=('procedur',))
 
     # O4 nivå 2: vinst, symmetri via V(0) = V(80)
     V = lambda x: -0.5 * x * x + 40 * x - 200
