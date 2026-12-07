@@ -1238,3 +1238,37 @@ test('Ma4 kort_om_derivator: 2.790–2.799 räknas om', () => {
   assert.ok(ratt('2.798')[0].startsWith('Hon har glömt att multiplicera med 2'));
   near(q('2.799').rättSvar, d((x) => 4 * Math.cos(x), Math.PI / 2), 1e-6, '2.799');
 });
+
+test('Ma4 komplexa_vektorer: 4.725–4.734 räknas om', () => {
+  const MATO2 = bank('uppgiftermato2.js', 'BANKMATO2');
+  const q = (id) => MATO2.find((x) => x.id === id && x.tillagd === 'mängdträning 2026-12-04');
+  for (let n = 725; n <= 734; n++) {
+    const u = q(`4.${n}`);
+    assert.ok(u, `4.${n}`);
+    assert.equal(u.omr, 'komplexa_vektorer', u.id);
+    assert.equal(u.kap, 5, u.id);
+    assert.ok([1, 2].includes(u.traningsniva), u.id);
+  }
+  // komplexa tal som [re, im]
+  const add = (...zs) => zs.reduce((s, z) => [s[0] + z[0], s[1] + z[1]], [0, 0]);
+  const mul = (a, b) => [a[0] * b[0] - a[1] * b[1], a[0] * b[1] + a[1] * b[0]];
+  const abs = (z) => Math.hypot(z[0], z[1]);
+  // rättSvar a + b*i är linjärt i i
+  const abi = (s) => { const f = new Function('i', `return ${s.replace(/(\d)i/g, '$1*i')};`); return [f(0), f(1) - f(0)]; };
+  const ratt = (id) => [...q(id).alternativ.filter((x) => x.ratt).map((x) => x.txt)];
+  assert.ok(ratt('4.725')[0].includes('180'));
+  assert.deepEqual(abi(q('4.726').rättSvar), mul([0, -1], [3, 1]));
+  assert.deepEqual(abi(q('4.727').rättSvar), add([5, 2], [-2, 1]));
+  const lika5 = [['\\(5i\\)', [0, 5]], ['\\(-4+3i\\)', [-4, 3]], ['\\(1+7i\\)', [1, 7]], ['\\(3+3i\\)', [3, 3]]]
+    .filter(([, z]) => abs(z) === abs([3, 4])).map(([t]) => t);
+  assert.deepEqual(ratt('4.728'), lika5);
+  assert.deepEqual(abi(q('4.729').rättSvar), add([4, 1], [-1, -3]));
+  assert.deepEqual(abi(q('4.730').rättSvar), [1, 2]);
+  const z = [3, 1];
+  assert.deepEqual(abi(q('4.731').rättSvar), add(z, mul([0, 1], z)));
+  assert.deepEqual(abi(q('4.732').rättSvar), add([1, 1], [3, 2], [-1, 4], [-2, -3]));
+  const svar733 = [...q('4.733').rättSvar].map(abi);
+  for (const w of svar733) { assert.equal(w[0], 3); assert.equal(abs(w), 5); }
+  assert.notDeepEqual(svar733[0], svar733[1]);
+  assert.deepEqual(ratt('4.734'), ['\\(4+2i\\)']);
+});

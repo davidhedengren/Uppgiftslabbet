@@ -821,3 +821,31 @@ Kontroller, med den utökade rutinen:
 - Alla tio korten visades i Kunskapsgymmet, även enheterna °C/min, bakterier/h och m/s och de två fälten i 2.795 och 2.797.
 - Facit och ledtrådar är lästa i renderingen.
 - Regressionstest: ”Ma4 kort_om_derivator: 2.790–2.799 räknas om” i `tools/mangdtraning-omraden-2026-12-04.test.js`.
+
+## Ma 4, komplexa tal som vektorer (`komplexa_vektorer`, 2026-12-07)
+
+Området hade 28 uppgifter, och redan 21 kort på nivå 1–2 med figurer: avstånd, mittpunkter, parallellogram, multiplikation med \(i\) och förflyttning av en triangel. De tio nya korten (byggda i `tools/mangd_2026_12_04/ma4_komplexa_vektorer.py`) tar upp det som saknades: multiplikation med \(-1\) och \(-i\), skalning, riktning, kvadrat med ett hörn i origo, och förflyttningar i ett sammanhang och i en tabell.
+
+| Id | Sammanhang och vad som söks | Nivå | Svar |
+|---|---|---:|---|
+| 4.725 | Vad gör multiplikation med \(-1\) i talplanet? (flerval) | 1 | Vridning \(180^\circ\) kring origo |
+| 4.726 | \(z=3+i\) vrids \(90^\circ\) medurs (figur) | 2 | \(1-3i\) |
+| 4.727 | Lova seglar till ön \(5+2i\) när strömmen flyttar båten \(2-i\) | 1 | \(3+3i\) |
+| 4.728 | Vilka tal ligger lika långt från origo som \(3+4i\)? (flerval, två rätt) | 1 | \(5i\) och \(-4+3i\) |
+| 4.729 | \(z\) och \(w\) som pilar: bestäm \(z-w\) (figur) | 2 | \(3-2i\) |
+| 4.730 | Mitt på sträckan från origo till \(2+4i\) | 1 | \(1+2i\) |
+| 4.731 | Kvadrat med hörnen 0, \(z=3+i\) och \(iz\): fjärde hörnet (figur) | 2 | \(2+4i\) |
+| 4.732 | Spelpjäs i \(1+i\) med tre drag i en tabell | 1 | \(1+4i\) |
+| 4.733 | Realdelen 3 och avståndet 5 till origo | 2 | \(3\pm4i\) |
+| 4.734 | Vilket tal pekar åt samma håll som \(2+i\)? (flerval) | 1 | \(4+2i\) |
+
+Området har nu 31 kort på nivå 1–2 (tidigare 21). Sex nya kort hör till delmomentet ”Räkna med komplexa tal som vektorer”, som hade åtta kort.
+
+Kontroller, med den utökade rutinen:
+- KaTeX gav 0 fel, och bankvalidatorn, språkspärren i byggskriptet, `konstigt.py` och `kvar.py` har inga anmärkningar.
+- Breddkontrollen hittade inga breda rader.
+- I renderingen krockade etiketten 0 vid origo med axlarna i 4.731 och togs bort. I Kunskapsgymmet bröts den liggande tabellen i 4.732 på mobil, så den står nu med en rad per drag.
+- SVG-granskningen: i 4.731 gick sidan till \(iz\) förbi skalsiffran i, så skalsiffrorna i och 2i togs bort. Kvar är bara skaletiketter (”2i”, ”Re”, ”Im”) mot sina egna rutnätslinjer. Det är ett falsklarm: granskaren undantar bara rent numeriska skaletiketter i rutnät. Samma fynd finns i alla äldre figurer i det komplexa talplanet (till exempel 4.613 och 4.720–4.722).
+- Alla tio korten visades i Kunskapsgymmet, även flervalet med två rätt i 4.728 och de två svarsfälten i valfri ordning i 4.733.
+- Facit och ledtrådar är lästa i renderingen.
+- Regressionstest: ”Ma4 komplexa_vektorer: 4.725–4.734 räknas om” i `tools/mangdtraning-omraden-2026-12-04.test.js`.
