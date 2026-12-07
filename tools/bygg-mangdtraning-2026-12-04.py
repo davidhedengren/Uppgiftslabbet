@@ -80,12 +80,15 @@ def main():
     fil = HAR.parent / m.BANK
     src = fil.read_text(encoding='utf-8')
     bank = json.loads(src[src.index('['):src.rindex(']') + 1])
-    if any(q.get('tillagd') == MARK and q.get('omr') == m.OMR for q in bank):
-        print('redan inlagda:', m.OMR)
-        return []
     pre = getattr(m, 'IDPREFIX', m.KAP)  # id-prefixet är det gamla kapitlet när området har flyttats
     nr = max(int(q['id'].split('.')[1]) for q in bank if q['id'].startswith(f'{pre}.'))
     nya = [bygg(m, u, f'{pre}.{nr + 1 + i}') for i, u in enumerate(m.UPPG)]
+    # Ett område kan få flera omgångar (t.ex. ma4_trig_ekv_formler_2, 2026-12-07). Spärren gäller därför modulens egna
+    # uppgifter: finns någon av dem redan i banken är modulen inlagd.
+    finns = {q['t'][:120] for q in bank if q.get('tillagd') == MARK and q.get('omr') == m.OMR}
+    if any(q['t'][:120] in finns for q in nya):
+        print('redan inlagda:', modul, m.OMR)
+        return []
     assert not {q['id'] for q in bank} & {q['id'] for q in nya}
     print(len(nya), 'uppgifter', f'{nya[0]["id"]}–{nya[-1]["id"]}', m.BANK, m.OMR)
     if '--skriv' in sys.argv:

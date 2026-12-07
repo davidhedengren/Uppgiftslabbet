@@ -1345,3 +1345,35 @@ test('Ma4 derivata_problemlosning: 2.800–2.809 räknas om', () => {
   const v809 = argmax(A809, 0, 180, 18000);
   assert.deepEqual([...q('2.809').rättSvar], [Math.round(v809), Math.round(A809(v809))]);
 });
+
+test('Ma4 trig_ekv_formler, andra omgången: 1.756–1.765 räknas om', () => {
+  const MATO2 = bank('uppgiftermato2.js', 'BANKMATO2');
+  const q = (id) => MATO2.find((x) => x.id === id && x.tillagd === 'mängdträning 2026-12-04');
+  for (let n = 756; n <= 765; n++) {
+    const u = q(`1.${n}`);
+    assert.ok(u, `1.${n}`);
+    assert.equal(u.omr, 'trig_ekv_formler', u.id);
+    assert.equal(u.kap, 1, u.id);
+    assert.ok([1, 2].includes(u.traningsniva), u.id);
+  }
+  const r = Math.PI / 180;
+  const sin = (v) => Math.sin(v * r);
+  const cos = (v) => Math.cos(v * r);
+  const los = (f, xs = [...Array(360).keys()]) => xs.filter((x) => Math.abs(f(x)) < 1e-9);
+  const svar = (id) => [...q(id).rättSvar].sort((a, b) => a - b);
+  const ratt = (id) => [...q(id).alternativ.filter((a) => a.ratt).map((a) => a.txt)];
+  assert.deepEqual(svar('1.756'), los((x) => (cos(x) - 0.5) * (cos(x) + 1)));
+  assert.deepEqual(svar('1.757'), los((x) => sin(x) + 0.5));
+  assert.deepEqual(svar('1.758'), los((x) => sin(x) ** 2 - 3 * cos(x) ** 2)); // tan²x = 3 ⇔ sin²x = 3cos²x
+  assert.deepEqual(ratt('1.759'), ['\\(2\\sin^2x+\\sin x=1\\)', '\\(\\cos^2x+\\sin x=1\\)']);
+  assert.deepEqual(svar('1.760'), los((x) => 2 * sin(x) ** 2 - sin(x) - 1, [0, 90, 150, 210, 270, 330]));
+  // 1.761: sin x cos x = sin x har 0° och 180°, cos x = 1 bara 0°
+  const alla = los((x) => sin(x) * cos(x) - sin(x));
+  const kvar = los((x) => cos(x) - 1);
+  assert.deepEqual(alla.filter((x) => !kvar.includes(x)), [q('1.761').rättSvar]);
+  assert.deepEqual(svar('1.762'), los((x) => 0.5 * 10 * cos(x) * 10 * sin(x) - 12.5, [...Array(89).keys()].map((x) => x + 1)));
+  assert.deepEqual(svar('1.763'), los((x) => cos(2 * x) - 0.5));
+  assert.ok(Math.abs(cos(60) + sin(30) - 1) < 1e-12);
+  assert.ok(ratt('1.764')[0].startsWith('Ja'));
+  assert.deepEqual(svar('1.765'), los((x) => cos(x) ** 2 - sin(x) ** 2));
+});

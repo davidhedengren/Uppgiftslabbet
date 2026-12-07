@@ -906,3 +906,31 @@ Kontroller, med den utökade rutinen:
 - Alla tio korten visades i Kunskapsgymmet: flervalet i 2.802, tabellen i 2.804, enheterna kr, km/h, kg och m² samt de två svarsfälten i 2.803 och 2.809.
 - Facit och ledtrådar är lästa i renderingen.
 - Regressionstest: ”Ma4 derivata_problemlosning: 2.800–2.809 räknas om” i `tools/mangdtraning-omraden-2026-12-04.test.js`.
+
+## Ma 4, trigonometriska ekvationer med formler, andra omgången (`trig_ekv_formler`, 2026-12-07)
+
+Efter första omgången (1.718–1.725) hade området fortfarande bara 13 kort på nivå 1–2, det minsta i Ma4. De flesta uppgifterna var ”Lös ekvationen …” på nivå 3–4, och flera var nästan lika (\(\sin2x=\cos x\) fanns tre gånger). Andra omgången är byggd i `tools/mangd_2026_12_04/ma4_trig_ekv_formler_2.py`. Byggskriptet stoppar nu bara en modul vars egna uppgifter redan finns i banken, så ett område kan få flera omgångar med samma markering.
+
+| Id | Sammanhang och vad som söks | Nivå | Svar |
+|---|---|---:|---|
+| 1.756 | Alva har fått \(t=\cos x=\frac12\) eller \(-1\): alla \(x\) | 1 | 60°, 180°, 300° |
+| 1.757 | \(\sin x=-0{,}5\) på enhetscirkeln: punkterna P och Q (figur) | 1 | 210°, 330° |
+| 1.758 | \(\tan^2x=3\) | 2 | 60°, 120°, 240°, 300° |
+| 1.759 | Vilka ekvationer blir andragradsekvationer i \(\sin x\)? (flerval, två rätt) | 1 | \(2\sin^2x+\sin x=1\), \(\cos^2x+\sin x=1\) |
+| 1.760 | Vilka vinklar i en tabell löser \(2\sin^2x-\sin x=1\)? | 2 | 90°, 210°, 330° |
+| 1.761 | Linnea delar med \(\sin x\): vilken lösning tappar hon? | 2 | 180° |
+| 1.762 | Rätvinklig triangel med hypotenusan 10 cm och arean 12,5 cm², \(A=25\sin2x\) (figur) | 2 | 15°, 75° |
+| 1.763 | \(\cos2x=0{,}5\) med graf | 2 | 30°, 150°, 210°, 330° |
+| 1.764 | Är \(x=30^\circ\) en lösning till \(\cos2x+\sin x=1\)? (flerval) | 1 | Ja |
+| 1.765 | \(\cos^2x-\sin^2x=0\) som \(\cos2x=0\) | 2 | 45°, 135°, 225°, 315° |
+
+Området har nu 23 kort på nivå 1–2 (tidigare 13) och 8 på nivå 1. Hälften av korten hör till varje delmoment. Ingen uppgift kräver räknare.
+
+Kontroller, med den utökade rutinen:
+- KaTeX gav 0 fel, och bankvalidatorn, språkspärren, `konstigt.py` och `kvar.py` har inga anmärkningar.
+- Breddkontrollen hittade inga breda rader. Två facitrader i 1.759 bröts klumpigt och är omskrivna.
+- I 1.757 krockade etiketten ”y = −0,5” med cirkeln. Linjen är nu längre och etiketten står utanför cirkeln. I 1.763 står linjens etikett där kurvan ligger under linjen.
+- SVG-granskningen: etiketten ”y = 0,5” i 1.763 låg på rutnätslinjen vid 90° och står nu vid 115°. Kvar är bara en INFO om den lilla vinkelbågen i 1.762.
+- Alla tio korten visades i Kunskapsgymmet, även flervalet med två rätt i 1.759 och svarsfälten i valfri ordning.
+- Facit och ledtrådar är lästa i renderingen.
+- Regressionstest: ”Ma4 trig_ekv_formler, andra omgången: 1.756–1.765 räknas om” i `tools/mangdtraning-omraden-2026-12-04.test.js`.
