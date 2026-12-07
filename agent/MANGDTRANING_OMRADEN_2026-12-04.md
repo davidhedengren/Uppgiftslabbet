@@ -1272,3 +1272,33 @@ Kontroller:
 - Facit och ledtrådar är lästa i renderingen.
 - Regressionstest: ”Fy1 multimeter: 8.856–8.865 räknas om och har figurer”.
 - De äldre multimetertesterna kräver att alla multimeterkort tillåter miniräknare och att rätt alternativ är jämnt fördelat. Alla tio kort har därför `miniräknare: true`, och de rätta alternativen i 8.857, 8.861 och 8.864 står på plats 2, 3 och 4. `multimeter-inkoppling-2026-10-21.test.js` räknar nu 62 kort.
+
+## Fy 1, seriekoppling (`seriekoppling`, 2026-12-07)
+
+Området hade 41 kort på nivå 1–2, varav 17 på nivå 1, och många av dem gav två resistorer och frågade efter ersättningsresistans, ström och spänning. Omgången är byggd i `tools/mangd_2026_12_04/fy1_seriekoppling.py` och ger tio kort, alla med figur, i de två befintliga delmomenten. Sammanhangen och representationerna är nya: en ljusslinga, en U–I-graf, ett volymreglage och en terrarievärmare. Kretssymbolerna lånas från multimetermodulen.
+
+| Id | Sammanhang | Familj | Nivå | Svar |
+|---|---|---|---:|---|
+| 8.866 | Ljusslinga med 16 lampor på 15 Ω | ersättningsresistans | 1 | 240 Ω |
+| 8.867 | Den andra voltmetern ur batteriets 9,0 V | spänningsdelning | 1 | 3,5 V |
+| 8.868 | Över vilken av 10, 20 och 30 Ω är spänningen störst? (flerval) | spänningsdelning | 1 | R₃ |
+| 8.869 | Resistor framför en lampa för 6,0 V på 9,0 V | spänningsdelning | 1 | 3,0 V |
+| 8.870 | Eluppvärmd handske, trådar 1,6 och 2,4 Ω på 7,2 V | ersättningsresistans | 2 | 1,8 A |
+| 8.871 | Seriekoppling avläst i en U–I-graf vid 0,20 A | ersättningsresistans | 2 | 10 V |
+| 8.872 | Volymreglage (potentiometer) 6,0 + 4,0 kΩ på 5,0 V | spänningsdelning | 2 | 2,0 V |
+| 8.873 | Okänd R₂ ur voltmetrarna 1,6 V och 4,0 V, R₁ = 100 Ω | spänningsdelning | 2 | 250 Ω |
+| 8.874 | Resistor som minskar strömmen i en terrarievärmare till 0,050 A | ersättningsresistans | 2 | 180 Ω |
+| 8.875 | R₂ byts mot en större: ström och spänning över R₁ (flerval) | ersättningsresistans | 2 | båda minskar |
+
+Området har nu 51 kort på nivå 1–2, varav 21 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `konstigt.py`, `kvar.py` och breddkontrollen har inga anmärkningar på de nya korten.
+- Figurerna är granskade i rendering. Ett överflödigt streck vid 0,35 A i grafen till 8.871 är borttaget.
+- Grafen i 8.871 fick först det ljusa rutnätet. Fy1-figurer ska ha det mörkare rutnätet #A29EA8 (`felrapporter-ul-2026-12-01-uppfoljning.test.js`), så färgen är bytt. Etiketterna A och B står nu utanför rutnätet.
+- `fysik1-kopplingsscheman-2026-11-02.test.js` kräver olika svar inom området. Handsken och potentiometern gav först 1,5 som 8.684. Handsken har nu trådarna 1,6 och 2,4 Ω (1,8 A) och potentiometern delningen 6,0/4,0 kΩ (2,0 V).
+- I Kunskapsgymmet klipptes formelraden \(U=U_A+U_B=6{,}0+4{,}0=10\) V i 8.871. Den och motsvarande rader i 8.867 och 8.869 är delade på två rader.
+- SVG-granskningen hittade först etiketten A på rutnätslinjen vid 10 V i 8.871. Etiketterna är flyttade, och den sista körningen har inga anmärkningar på korten.
+- Åtta kort visades i Kunskapsgymmet med enheterna V och Ω och båda flervalen.
+- Facit och ledtrådar är lästa i renderingen.
+- Regressionstest: ”Fy1 seriekoppling: 8.866–8.875 räknas om och har figurer”.

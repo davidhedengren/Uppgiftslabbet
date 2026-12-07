@@ -1755,3 +1755,30 @@ test('Fy1 multimeter: 8.856–8.865 räknas om och har figurer', () => {
   assert.equal(qf('8.861').alternativ.find((a) => a.ratt).txt, 'Glödtråden är av, så det går ingen ström genom lampan.');
   assert.equal(qf('8.864').alternativ.find((a) => a.ratt).txt, 'M₁');
 });
+
+test('Fy1 seriekoppling: 8.866–8.875 räknas om och har figurer', () => {
+  const qf = (id) => FY1.find((x) => x.id === id && x.omr === 'seriekoppling');
+  for (let n = 866; n <= 875; n++) {
+    const q = qf(`8.${n}`);
+    assert.ok(q, `8.${n}`);
+    assert.ok(['Ersättningsresistans och ström i serie', 'Spänningsdelning i seriekoppling'].includes(q.familj), q.id);
+    assert.equal(q.tillagd, 'mängdträning 2026-12-04');
+    assert.ok([1, 2].includes(q.traningsniva), q.id);
+    assert.ok(/<svg/.test(q.t), `${q.id}: figur saknas`);
+    assert.equal(q.miniräknare, true, q.id);
+  }
+  const ok = (id, v, enh) => {
+    assert.ok(Math.abs(qf(id).rättSvar - v) < 1e-9, id);
+    assert.equal(qf(id).svarEnhet, enh, id);
+  };
+  ok('8.866', 16 * 15, 'Ω');
+  ok('8.867', 9.0 - 5.5, 'V');
+  ok('8.869', 9.0 - 6.0, 'V');
+  ok('8.870', 7.2 / (1.6 + 2.4), 'A');
+  ok('8.871', 30 * 0.2 + 20 * 0.2, 'V');
+  ok('8.872', (5.0 / 10000) * 4000, 'V');
+  ok('8.873', 4.0 / (1.6 / 100), 'Ω');
+  ok('8.874', 12 / 0.05 - 60, 'Ω');
+  assert.equal(qf('8.868').alternativ.find((a) => a.ratt).txt, 'Över R₃, som har störst resistans');
+  assert.equal(qf('8.875').alternativ.find((a) => a.ratt).txt, 'Strömmen minskar och spänningen över R₁ minskar.');
+});
