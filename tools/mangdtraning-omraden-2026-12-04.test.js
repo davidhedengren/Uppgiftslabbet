@@ -2110,3 +2110,25 @@ test('Fy1 elektromagnetisk strålning: 9.815–9.824 med figurer, tabell och gra
   assert.equal(ratt('9.817'), 'Mikrovågor');
   assert.match(ratt('9.820'), /mycket mindre än mikrovågornas våglängd/);
 });
+
+test('Fy1 acceleration: 3.889–3.898, sju på nivå 1 och tre på nivå 2 (2026-12-08)', () => {
+  const qa = (id) => FY1.find((x) => x.id === id && x.omr === 'acceleration');
+  const niva = { 1: 0, 2: 0 };
+  for (let n = 889; n <= 898; n++) {
+    const q = qa(`3.${n}`);
+    assert.ok(q, `3.${n}`);
+    niva[q.traningsniva]++;
+  }
+  assert.deepEqual(niva, { 1: 7, 2: 3 });
+  for (const id of ['3.890', '3.892', '3.895', '3.896']) assert.match(qa(id).t, /<svg/, id);
+  for (const id of ['3.889', '3.891']) assert.match(qa(id).t, /<table class="data">/, id);
+  assert.equal(qa('3.889').rättSvar, 2.5);
+  assert.equal(qa('3.897').svarEnhet, 'km/h');
+  // Tecknet tränas i 3.896, så riktningen står kvar men utan mallfrasen ”positiv riktning”.
+  assert.match(qa('3.896').t, /Hastigheter åt höger räknas positiva/);
+  assert.doesNotMatch(qa('3.896').t.replace(/<svg[\s\S]*?<\/svg>/g, ''), /[Pp]ositiva? riktning/);
+  const ratt = (id) => qa(id).alternativ.find((a) => a.ratt).txt;
+  assert.equal(ratt('3.891'), 'Bilen');
+  assert.equal(ratt('3.895'), 'Farten minskar');
+  assert.equal(ratt('3.896'), 'Positivt');
+});

@@ -1663,3 +1663,34 @@ Kontroller:
   1,46, så att svarsraden stämmer med rättningen.
 - Konstanterna (c, h, e) står bara i facit. `fysik1-stralning.test.js` räknar om de sju nya talkorten. Regressionstest:
   ”Fy1 elektromagnetisk strålning: 9.815–9.824 …”. Hela testsviten har 60 kända fel, som förut.
+
+## Fy1 Acceleration (acceleration), 2026-12-08
+
+Området hade 47 kort på nivå 1–2 men bara tio på nivå 1, och nästan alla var textuppgifter av typen ”ökar farten från … till
+… på …”. Modulen `tools/mangd_2026_12_04/fy1_acceleration.py` lägger till tio kort, sju på nivå 1, med fyra figurer och två tabeller.
+
+| Id | Sammanhang | Nivå | Svar |
+|---|---|---:|---|
+| 3.889 | Leksaksbilens fart i en mätserie (tabell) | 1 | 2,5 m/s² |
+| 3.890 | Skateboardåkare i två lägen (figur) | 1 | 1,0 m/s² |
+| 3.891 | Fyra fordon i en tabell: störst medelacceleration (flerval) | 1 | bilen |
+| 3.892 | Äpplet som faller från trädet (figur) | 1 | 5,9 m/s |
+| 3.893 | Berg-och-dalbanans start i antal g | 1 | 3,0 |
+| 3.894 | Hunden Charlie springer ikapp en ekorre | 1 | 2,0 s |
+| 3.895 | Hastighetspil åt höger, accelerationspil åt vänster: vad händer med farten? (figur) | 1 | farten minskar |
+| 3.896 | Bil som kör åt vänster och bromsar: accelerationens tecken (figur) | 2 | positivt |
+| 3.897 | Tunnelbanetåget efter 15 s, svar i km/h | 2 | 65 km/h |
+| 3.898 | Fotbollsspark på 8,0 ms | 2 | \(3{,}1\cdot10^{3}\) m/s² |
+
+Området har nu 57 kort på nivå 1–2, varav 17 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `konstigt.py`, breddkontrollen och SVG-granskningen har inga anmärkningar.
+- Tre figurer justerades efter första renderingen. Skateboardåkarens pil gick utanför bilden, äppelpilen krockade med texten
+  och accelerationsetiketten låg på bilens tak.
+- `kvar.py` flaggade ”Positiv riktning är åt höger” i 3.896. Tecknet är det som tränas, så riktningen står kvar som ”Hastigheter
+  åt höger räknas positiva”. De två kvarvarande träffarna är ”från vila” i 3.844 och 3.851, som är tillåtet sedan 2026-12-04.
+- Facit i 3.893 sa först att åkarna ”trycks bakåt i sätet med en kraft”. Nu står det att sätet skjuter dem framåt med ungefär
+  tre gånger deras tyngd.
+- `fysik1-kapitel3.test.js` räknar om de sju nya talkorten. Regressionstest: ”Fy1 acceleration: 3.889–3.898, sju på nivå 1 och
+  tre på nivå 2 (2026-12-08)”. Hela testsviten har 60 kända fel, som förut.
