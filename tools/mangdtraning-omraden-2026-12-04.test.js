@@ -2084,3 +2084,29 @@ test('Fy1 strålning i medicin: 9.805–9.814, bara nivå 1–2 enligt lärarens
   assert.equal(ratt('9.814'), 'Röntgen, CT och PET');
   for (const id of ['9.805', '9.812', '9.813']) assert.match(qm(id).t, /<svg/, id);
 });
+
+test('Fy1 elektromagnetisk strålning: 9.815–9.824 med figurer, tabell och grafer, fem på nivå 1 och fem på nivå 2 (2026-12-08)', () => {
+  const qe = (id) => FY1.find((x) => x.id === id && x.omr === 'em_stralning');
+  const niva = { 1: 0, 2: 0 };
+  for (let n = 815; n <= 824; n++) {
+    const q = qe(`9.${n}`);
+    assert.ok(q, `9.${n}`);
+    assert.ok(['Det elektromagnetiska spektrumet', 'Fotonenergi'].includes(q.familj), q.id);
+    niva[q.traningsniva]++;
+  }
+  assert.deepEqual(niva, { 1: 5, 2: 5 });
+  for (const id of ['9.815', '9.816', '9.819', '9.821', '9.823']) assert.match(qe(id).t, /<svg/, id);
+  assert.match(qe('9.817').t, /<table class="data">/);
+  assert.equal(qe('9.815').rättSvar, 2.0);
+  assert.equal(qe('9.818').svarEnhet, 'min');
+  assert.equal(qe('9.821').svarEnhet, 'GHz');
+  assert.ok(Math.abs(qe('9.822').rättSvar - 3.5 / 2.4) < 1e-12);
+  // Konstanterna slås upp i formelsamlingen och står inte i frågorna.
+  for (let n = 815; n <= 824; n++) assert.doesNotMatch(qe(`9.${n}`).t.replace(/<svg[\s\S]*?<\/svg>/g, ''), /6[,.]6[23]|2[,.]998|3[,.]00\s*·/, `9.${n}`);
+  // Ledtråden i 9.823 ger inte den färdiga formeln.
+  assert.doesNotMatch(qe('9.823').ledtrad, /hc/);
+  const ratt = (id) => qe(id).alternativ.find((a) => a.ratt).txt;
+  assert.equal(ratt('9.816'), 'Våg B');
+  assert.equal(ratt('9.817'), 'Mikrovågor');
+  assert.match(ratt('9.820'), /mycket mindre än mikrovågornas våglängd/);
+});

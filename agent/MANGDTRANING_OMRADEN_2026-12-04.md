@@ -1634,3 +1634,32 @@ Kontroller:
   hade tillkommit. Testet räknar nu 51 kort och är grönt. Hela testsviten har nu 60 kända fel. `fysik1-partiklar-medicin.test.js`
   räknar om de fem nya talkorten.
 - Regressionstest: ”Fy1 strålning i medicin: 9.805–9.814, bara nivå 1–2 enligt lärarens beslut (2026-12-08)”.
+
+## Fy1 Elektromagnetisk strålning (em_stralning), 2026-12-08
+
+Området hade 43 kort på nivå 1–2. Nästan alla var ”Bestäm våglängden/frekvensen/energin” utan figur, och bara 9.474 hade en
+figur. Modulen `tools/mangd_2026_12_04/fy1_em_stralning.py` lägger till tio kort, fem med figur eller graf och ett med tabell.
+
+| Id | Sammanhang | Nivå | Svar |
+|---|---|---:|---|
+| 9.815 | Våglängden avläst i en figur av en radiovåg | 1 | 2,0 m |
+| 9.816 | Två vågor över lika lång sträcka: vilken har högst frekvens? (figur) | 1 | våg B |
+| 9.817 | Tabell över spektrumet: strålning med våglängden 12 cm | 1 | mikrovågor |
+| 9.818 | Mätdata från en robotbil på Mars | 1 | 12,5 min |
+| 9.819 | Fotonens energi som funktion av våglängden: vilken våglängd ger 2,5 eV? (graf) | 1 | 500 nm |
+| 9.820 | Gallret i mikrovågsugnens lucka | 2 | hålen är mindre än mikrovågornas våglängd |
+| 9.821 | Chokladförsöket i mikrovågsugnen, fläckar 6,1 cm isär (figur) | 2 | 2,46 GHz |
+| 9.822 | Fotoner från Bluetooth (2,4 GHz) och 5G (3,5 GHz) | 2 | 1,46 gånger |
+| 9.823 | Våglängden från en grön lysdiod ur ett stapeldiagram | 2 | 540 nm |
+| 9.824 | Avståndet till Proxima Centauri, 4,2 ljusår, i meter | 2 | \(4{,}0\cdot10^{16}\) m |
+
+Området har nu 53 kort på nivå 1–2, varav 27 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `kvar.py fy1 omr:em_stralning` och SVG-granskningen har inga anmärkningar.
+- `konstigt.py` flaggade först 9.818 för ordet ”bild” (robotbilen skickade en bild). Nu skickar den mätdata. Breddkontrollen
+  hittade en lång rad i 9.824, som nu är delad i två.
+- Ledtråden i 9.823 gav först formeln \(E=hc/\lambda\). Nu frågar den hur energin hänger ihop med våglängden. 9.822 svarar
+  1,46, så att svarsraden stämmer med rättningen.
+- Konstanterna (c, h, e) står bara i facit. `fysik1-stralning.test.js` räknar om de sju nya talkorten. Regressionstest:
+  ”Fy1 elektromagnetisk strålning: 9.815–9.824 …”. Hela testsviten har 60 kända fel, som förut.
