@@ -2284,3 +2284,35 @@ Kontroller:
 - Självrättningen godkänner 39 N (inte 23), 0,18 N, 330 N, 0,33 kN och båda fälten i 4.1406 (700 N och 300 N).
 - `fysik1-kapitel4.test.js` räknar de sju numeriska korten oberoende.
 - Regressionstest: ”Fy1 newton1, andra omgången: 4.1397–4.1406, sex på nivå 1 och fyra på nivå 2 (2026-12-08)”.
+
+## Fy1 Fjädrar och Hookes lag (fjadrar), 2026-12-08
+
+Området hade 52 kort på nivå 1–2 men bara 18 på nivå 1, och de flesta räknade \(F=kx\) med en given fjäderkonstant.
+Modulen `tools/mangd_2026_12_04/fy1_fjadrar.py` ger tio kort, sex på nivå 1 och fyra på nivå 2. Tre har en figur eller ett
+diagram och ett har en tabell.
+
+| Id | Sammanhang | Nivå | Svar |
+|---|---|---:|---|
+| 4.1407 | Mätserie i en tabell: förlängningen med 500 g | 1 | 10 cm |
+| 4.1408 | Diagram där Hookes lag slutar gälla | 1 | 6 cm |
+| 4.1409 | Stötdämparfjäder, 30 kN/m | 1 | 600 N |
+| 4.1410 | Tre fjädrar med samma vikt: störst fjäderkonstant (flerval, figur) | 1 | fjäder A |
+| 4.1411 | Fjäderkonstant i N/cm omräknad till N/m | 1 | 25 N/m |
+| 4.1412 | Två fjädrar med samma kraft: förhållandet mellan k | 1 | 2 |
+| 4.1413 | Bungeelina efter hoppet | 2 | 4,9 m |
+| 4.1414 | Fjäder som klipps på mitten | 2 | 400 N/m |
+| 4.1415 | Fjäderns hela längd mot kraften: obelastad längd och k (diagram) | 2 | 12 cm och 50 N/m |
+| 4.1416 | Bil på fyra fjädrar | 2 | 0,12 m |
+
+Området har nu 62 kort på nivå 1–2, varav 24 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel och bankvalidatorn har inga anmärkningar. `kvar.py` flaggade ”en vikt på 500 g”, som nu är ”en vikt
+  med massan 500 g”. `fysik1-prosa.test.js` saknade en formel i rubrikerna i 4.1411, som nu har \(k=\dfrac{F}{x}\).
+- I figuren med tre fjädrar korsade en streckad linje för obelastad längd etiketterna. Den är borttagen, eftersom texten
+  säger att fjädrarna är lika långa obelastade. Tabellen i 4.1407 står lodrätt.
+- Självrättningen godkänner 10 cm och 0,10 m, 0,12 m och 12 cm, 25 N/m och båda fälten i 4.1415 (12 cm, 50 N/m och
+  0,5 N/cm). ”2 gånger” underkändes i 4.1412, som därför har `kgInstruktion` ”Svara med ett tal.”.
+- `fysik1-kapitel4.test.js` räknar de nio numeriska korten oberoende (60 → 69). SVG-granskningen har inga anmärkningar,
+  och testsviten har samma 61 kända fel som före omgången.
+- Regressionstest: ”Fy1 fjädrar: 4.1407–4.1416, sex på nivå 1 och fyra på nivå 2 (2026-12-08)”.

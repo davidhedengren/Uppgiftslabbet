@@ -2543,3 +2543,22 @@ test('Fy1 newton1, andra omgången: 4.1397–4.1406, sex på nivå 1 och fyra p�
   assert.match(ratt('4.1400'), /^Elias fortsätter framåt/);
   assert.equal(ratt('4.1402'), 'Bilen och segelbåten');
 });
+
+test('Fy1 fjädrar: 4.1407–4.1416, sex på nivå 1 och fyra på nivå 2 (2026-12-08)', () => {
+  const qb = (id) => FY1.find((x) => x.id === id && x.omr === 'fjadrar');
+  const niva = { 1: 0, 2: 0 };
+  for (let n = 1407; n <= 1416; n++) {
+    const id = `4.${n}`;
+    const q = qb(id);
+    assert.ok(q, id);
+    niva[q.traningsniva]++;
+    assert.doesNotMatch(q.t.replace(/<svg[\s\S]*?<\/svg>/g, ''), /Svara i|Svara med|9,82/, id);
+  }
+  assert.deepEqual(niva, { 1: 6, 2: 4 });
+  for (const id of ['4.1408', '4.1410', '4.1415']) assert.match(qb(id).t, /<svg/, id);
+  assert.equal(qb('4.1407').rättSvar, 10);
+  assert.equal(qb('4.1414').rättSvar, 400);
+  assert.deepEqual([...qb('4.1415').rättSvar], [12, 50]);
+  assert.equal(qb('4.1412').kgInstruktion, 'Svara med ett tal.');
+  assert.equal(qb('4.1410').alternativ.find((a) => a.ratt).txt, 'Fjäder A');
+});
