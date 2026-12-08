@@ -2811,3 +2811,27 @@ test('Fy1 s–t-diagram: 3.928–3.936, sex på nivå 1 och tre på nivå 2 (202
   assert.ok(Math.abs(qs('3.934').rättSvar - 500 / 140) < 1e-9);
   assert.equal(qs('3.933').alternativ.find((a) => a.ratt).txt, 'Diagram B');
 });
+
+test('Fy1 kraftmoment: 4.1425–4.1433, sex på nivå 1 och tre på nivå 2 (2026-12-08)', () => {
+  const qm = (id) => FY1.find((x) => x.id === id && x.omr === 'moment');
+  const niva = { 1: 0, 2: 0 };
+  for (let n = 1425; n <= 1433; n++) {
+    const id = `4.${n}`;
+    const q = qm(id);
+    assert.ok(q, id);
+    assert.match(q.t, /<svg/, id);
+    niva[q.traningsniva]++;
+    assert.doesNotMatch(q.t.replace(/<svg[\s\S]*?<\/svg>/g, ''), /9,82|[Ss]ammanlagd|[Vv]ågrät|en vikt på|Svara |Avrunda/, id);
+    assert.match(q.s, /<p class="facit-rubrik">[^<]*\\\([^<]*\\\)/, id);
+  }
+  assert.deepEqual(niva, { 1: 6, 2: 3 });
+  // Delmomenten med minst kort på nivå 1 får nya kort.
+  assert.equal(['4.1425', '4.1426', '4.1433'].filter((id) => qm(id).familj === 'Stödkrafter och balkar').length, 3);
+  assert.equal(qm('4.1427').familj, 'Tyngdpunkt och tippning');
+  // Momentarmen är det vinkelräta avståndet (0,20 m), inte nyckelns längd (0,30 m).
+  assert.equal(qm('4.1431').rättSvar, 10);
+  assert.equal(qm('4.1433').rättSvar, 100);
+  const ratt = (id) => qm(id).alternativ.find((a) => a.ratt).txt;
+  assert.equal(ratt('4.1426'), 'Den vänstra stolen');
+  assert.equal(ratt('4.1427'), 'Punkten C');
+});

@@ -2598,3 +2598,36 @@ Kontroller:
 - `fysik1-kapitel3.test.js` räknar de åtta numeriska korten oberoende (47 → 55).
 - SVG-granskningen har inga anmärkningar på 3.928–3.936. Hela testsviten har samma 61 baslinjefel som förut.
 - Regressionstest: ”Fy1 s–t-diagram: 3.928–3.936, sex på nivå 1 och tre på nivå 2 (2026-12-08)”.
+
+## Fy1 Kraftmoment och jämvikt (moment), 2026-12-08
+
+Området hade 19 kort på nivå 1, men bara ett i ”Stödkrafter och balkar” och tre i ”Tyngdpunkt och tippning”. Modulen
+`tools/mangd_2026_12_04/fy1_moment.py` ger nio kort, sex på nivå 1 och tre på nivå 2, i alla fyra delmomenten. Alla kort har
+en figur med skalenliga avstånd. Facit följer `agent/FACITMALL.md` med momentjämvikten skriven som
+\(\sum M_\text{medurs}=\sum M_\text{moturs}\), som i områdets övriga facit.
+
+| Id | Sammanhang | Formel | Nivå | Svar |
+|---|---|---|---:|---|
+| 4.1425 | Parkbänk med två personer | \(F_\text{upp}=F_\text{ned}\) | 1 | 1600 N |
+| 4.1426 | Katt på en bräda mellan två stolar (flerval) | momentjämvikt | 1 | den vänstra stolen |
+| 4.1427 | Hammarens tyngdpunkt (flerval) | balanspunkt | 1 | punkten C |
+| 4.1428 | Skottkärra med last | momentjämvikt | 1 | 200 N |
+| 4.1429 | Mobil i taket | momentjämvikt | 1 | 0,20 N |
+| 4.1430 | Parkeringsbom | \(M=F\cdot l\) | 1 | 240 Nm |
+| 4.1431 | Skiftnyckel som dras snett | \(M=F\cdot l\), vinkelrät momentarm | 2 | 10 Nm |
+| 4.1432 | Hantel med 2,0 kg och 6,0 kg | momentjämvikt | 2 | 0,10 m |
+| 4.1433 | Planka med en låda nära ena stödet | momentjämvikt | 2 | 100 N |
+
+Området har nu 61 kort på nivå 1–2, varav 25 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn och `konstigt.py` har inga anmärkningar. `kvar.py` flaggade först ”sammanlagd”,
+  ”vågrätt” och ”en vikt på 2,0 kg”, som skrevs om (”tillsammans”, ”i balans”, ”Vikten … har massan 2,0 kg”).
+- Skiftnyckelns kraft ritades först i en vinkel som gav 0,26 m i stället för 0,20 m. Kraftens riktning räknades om så att det
+  vinkelräta avståndet i figuren är exakt 2/3 av nyckelns längd. Skottkärrans last och lådan på plankan flyttades så att
+  avstånden stämmer med skalan.
+- Parkeringsbommens tyngd är 160 N så att svaret blir 240 Nm, ett tal som går att avrunda till två värdesiffror.
+- Självrättningen prövades: ”2,4·10^2 Nm”, ”10 cm” och ”1,6 kN” godtas, medan 480 Nm (hela bommen som momentarm) underkänns.
+- `fysik1-moment.test.js` räknar de sju numeriska korten oberoende (66 → 73 uppgifter, 101 → 108 kontrollerade slutsvar).
+- SVG-granskningen har inga anmärkningar på 4.1425–4.1433. Hela testsviten har samma 61 baslinjefel som förut.
+- Regressionstest: ”Fy1 kraftmoment: 4.1425–4.1433, sex på nivå 1 och tre på nivå 2 (2026-12-08)”.
