@@ -2028,3 +2028,31 @@ test('Fy1 s–t-diagram: 3.879–3.888, sex på nivå 1 och fyra på nivå 2, ny
   assert.equal(ratt('3.887'), 'Diagram B');
   assert.match(ratt('3.888'), /medelhastigheten/);
 });
+
+test('Fy1 de fyra fundamentala krafterna, andra omgången: 9.795–9.804, fem på nivå 1 och fem på nivå 2 (2026-12-08)', () => {
+  const qf = (id) => FY1.find((x) => x.id === id && x.omr === 'fyra_krafterna');
+  const niva = { 1: 0, 2: 0 };
+  for (let n = 795; n <= 804; n++) {
+    const q = qf(`9.${n}`);
+    assert.ok(q, `9.${n}`);
+    assert.equal(q.familj, 'De fyra fundamentala krafterna');
+    niva[q.traningsniva]++;
+  }
+  assert.deepEqual(niva, { 1: 5, 2: 5 });
+  assert.equal(qf('9.797').rättSvar, 2.0e20);
+  assert.equal(qf('9.797').svarEnhet, 'N');
+  assert.ok(Math.abs(qf('9.802').rättSvar - 6.674e-11 * 70 * 60) < 1e-15);
+  // G står inte i frågan eller ledtråden, eleven slår upp den.
+  assert.doesNotMatch(qf('9.802').t.replace(/<svg[\s\S]*?<\/svg>/g, ''), /6[,.]67/);
+  assert.match(qf('9.801').t, /\\mathrm C\\rightarrow/);
+  const ratt = (id) => qf(id).alternativ.find((a) => a.ratt).txt;
+  assert.equal(ratt('9.795'), 'Den elektromagnetiska kraften');
+  assert.match(ratt('9.796'), /^Pil 1: den starka kraften/);
+  assert.equal(ratt('9.798'), 'Kraften som får stenen att falla');
+  assert.equal(ratt('9.799'), 'Gravitationen och den elektromagnetiska kraften');
+  assert.equal(ratt('9.800'), 'Den elektromagnetiska kraften');
+  assert.equal(ratt('9.801'), 'Den svaga kraften');
+  assert.equal(ratt('9.803'), 'En elektron och en proton');
+  assert.match(ratt('9.804'), /faller fritt/);
+  for (const id of ['9.795', '9.796', '9.797', '9.802', '9.804']) assert.match(qf(id).t, /<svg/, id);
+});

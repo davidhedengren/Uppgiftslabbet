@@ -1569,3 +1569,35 @@ Kontroller:
 - `fysik1-kapitel3.test.js` var rött före omgången. Det tog med flervalskort i talkontrollen och saknade omräkning för 3.748–3.752.
   Testet hoppar nu över flervalskort, räknar om de fem korten och de fyra nya talkorten, och är grönt. Hela testsviten har nu 61 kända fel.
 - Regressionstest: ”Fy1 s–t-diagram: 3.879–3.888, sex på nivå 1 och fyra på nivå 2, nya frågeformer (2026-12-07)”.
+
+## Fy1 De fyra fundamentala krafterna, andra omgången (fyra_krafterna), 2026-12-08
+
+Området hade 27 kort på nivå 1–2, flest av de undervisade Fy1-områdena, och nästan alla var flerval av typen
+”Vilken kraft ligger bakom …?”. Modulen `tools/mangd_2026_12_04/fy1_fyra_krafterna_2.py` lägger till tio kort med nya
+sammanhang och frågeformer. Första omgången (9.755–9.764) ligger kvar i `fy1_fyra_krafterna.py`.
+
+| Id | Sammanhang | Nivå | Svar |
+|---|---|---:|---|
+| 9.795 | Geckon på glasrutan (figur) | 1 | den elektromagnetiska kraften |
+| 9.796 | Heliumatom med förstorad kärna: vilka krafter visar pil 1 och pil 2? (figur) | 1 | stark resp. elektromagnetisk |
+| 9.797 | Jorden drar månen med \(2{,}0\cdot10^{20}\) N: månens kraft på jorden (figur) | 1 | \(2{,}0\cdot10^{20}\) N |
+| 9.798 | Fyra vardagliga krafter: vilken är inte elektromagnetisk? | 1 | stenen som faller |
+| 9.799 | De två krafter vi märker i vardagen | 1 | gravitationen och den elektromagnetiska |
+| 9.800 | Kraften som både drar och stöter bort | 2 | den elektromagnetiska kraften |
+| 9.801 | Kol-14-datering, reaktionsformeln given | 2 | den svaga kraften |
+| 9.802 | Gravitationen mellan två personer 1,0 m från varandra (figur) | 2 | \(2{,}8\cdot10^{-7}\) N |
+| 9.803 | Vilket par påverkas inte av den starka kraften? | 2 | en elektron och en proton |
+| 9.804 | Astronauterna i ISS svävar (figur) | 2 | gravitationen verkar, alla faller fritt |
+
+Området har nu 37 kort på nivå 1–2, varav 20 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `kvar.py fy1 omr:fyra_krafterna` och breddkontrollen har inga anmärkningar. `konstigt.py`
+  flaggar bara de äldre 9.431 och 9.435 (svar i tiopotensform, falsklarm).
+- I första utkastet syntes det inte att pil 1 går mellan två partiklar i kärnan. Kärnan är nu förstorad i en egen cirkel.
+  400 km-strecket i ISS-figuren går nu från banan till jordytan.
+- SVG-granskningen: siffrorna 1 och 2 står i sina egna ringar i 9.796, och jorden i 9.804 går ut till bildkanten med flit.
+  Båda är falsklarm.
+- G står bara i facit, inte i frågan eller ledtråden. Facit i 9.802 jämför med tyngdkraften för att visa varför vi inte märker kraften.
+- `fysik1-partiklar-medicin.test.js` räknar om 9.797 och 9.802. Regressionstest: ”Fy1 de fyra fundamentala krafterna, andra
+  omgången: 9.795–9.804 …”. Hela testsviten har 61 kända fel, som förut.
