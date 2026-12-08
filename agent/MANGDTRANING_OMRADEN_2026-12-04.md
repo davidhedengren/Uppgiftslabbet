@@ -2316,3 +2316,35 @@ Kontroller:
 - `fysik1-kapitel4.test.js` räknar de nio numeriska korten oberoende (60 → 69). SVG-granskningen har inga anmärkningar,
   och testsviten har samma 61 kända fel som före omgången.
 - Regressionstest: ”Fy1 fjädrar: 4.1407–4.1416, sex på nivå 1 och fyra på nivå 2 (2026-12-08)”.
+
+## Fy1 Rörelse med konstant acceleration (konstacc), 2026-12-08
+
+Området hade 67 kort på nivå 1–2 men bara 5 på nivå 1, det lägsta i Fy1. Modulen `tools/mangd_2026_12_04/fy1_konstacc.py`
+ger tio kort, nio på nivå 1 och ett på nivå 2. Nivå 1 är ett steg med en formel. Facit följer
+`agent/FY1_KONSTACC_FACIT_2026-11-04.md`: givet och sökt på egna rader (med vald positiv riktning där tecknet spelar roll),
+formeln i en rubrik, insättning och en svarsrad. Ingen uppgift leder till en andragradsekvation. Två kort har en tabell.
+Övriga kort är korta textuppgifter med ett tal att räkna fram, och där tillför en figur inget.
+
+| Id | Sammanhang | Formel | Nivå | Svar |
+|---|---|---|---:|---|
+| 3.909 | Elsparkcykel som startar | \(v=v_0+at\) | 1 | 6,0 m/s |
+| 3.910 | Pendeltåg som lämnar en station | \(v=v_0+at\) | 1 | 0,30 m/s² |
+| 3.911 | Kula i en lutande ränna | sträckformeln | 1 | 4,0 m |
+| 3.912 | Sten som släpps i en brunn | sträckformeln | 1 | 11 m |
+| 3.913 | Boll som kastas uppåt: tid till högsta punkten | \(v=v_0+at\) | 1 | 0,50 s |
+| 3.914 | Hiss som startar | tidlösa formeln | 1 | 2,5 m |
+| 3.915 | Tabell över en vagns fart | \(v=v_0+at\) | 1 | 0,40 m/s² |
+| 3.916 | Dubbelt så lång tid: hur lång sträcka? (flerval) | sträckformeln | 1 | fyra gånger så lång |
+| 3.917 | Flygplan som landar | medelhastighet | 1 | 1 225 m |
+| 3.918 | Bil som bromsar från 72 km/h | tidlösa formeln | 2 | 33 m |
+
+Området har nu 77 kort på nivå 1–2, varav 14 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `konstigt.py` och `kvar.py fy1 omr:konstacc` har inga anmärkningar.
+- Flervalet i 3.916 hade först alternativen ”4s” och ”2s”, som kan läsas som sekunder. De är nu skrivna i ord.
+- Självrättningen godkänner bland annat 0,30 m/s^2, 0,5 s, 1,2 km och 1200 m, 33 m och 11 m.
+- `fysik1-kapitel3.test.js` räknar de nio numeriska korten oberoende (109 → 118), och `fysik1-konstacc-facit-2026-11-04.test.js`
+  räknar 147 kort i området, alla med steglista och formelrubrik.
+- Regressionstest: ”Fy1 konstacc: 3.909–3.918, nio på nivå 1 och ett på nivå 2 (2026-12-08)”.
+- SVG-granskningen har inga anmärkningar på de nya figurerna, och testsviten har samma 61 kända fel som före omgången.

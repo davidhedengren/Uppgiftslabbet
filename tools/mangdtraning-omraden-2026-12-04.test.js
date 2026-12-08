@@ -2562,3 +2562,24 @@ test('Fy1 fjädrar: 4.1407–4.1416, sex på nivå 1 och fyra på nivå 2 (2026-
   assert.equal(qb('4.1412').kgInstruktion, 'Svara med ett tal.');
   assert.equal(qb('4.1410').alternativ.find((a) => a.ratt).txt, 'Fjäder A');
 });
+
+test('Fy1 konstacc: 3.909–3.918, nio på nivå 1 och ett på nivå 2 (2026-12-08)', () => {
+  const qb = (id) => FY1.find((x) => x.id === id && x.omr === 'konstacc');
+  const niva = { 1: 0, 2: 0 };
+  for (let n = 909; n <= 918; n++) {
+    const id = `3.${n}`;
+    const q = qb(id);
+    assert.ok(q, id);
+    niva[q.traningsniva]++;
+    assert.doesNotMatch(q.t, /Svara i|9,82|likformig/, id);
+    // Facitmallen för konstacc: givet och sökt, formel i en rubrik och svarsrad.
+    assert.match(q.s, /Givet och sökt|Sträckformeln/, id);
+    assert.match(q.s, /<p class="facit-rubrik">[^<]*\\\([^<]*\\\)[^<]*<\/p>/, id);
+    assert.match(q.s, /facit-svar/, id);
+  }
+  assert.deepEqual(niva, { 1: 9, 2: 1 });
+  assert.equal(qb('3.909').rättSvar, 6);
+  assert.equal(qb('3.917').rättSvar, 1225);
+  assert.ok(Math.abs(qb('3.918').rättSvar - 400 / 12) < 1e-9);
+  assert.equal(qb('3.916').alternativ.find((a) => a.ratt).txt, 'Fyra gånger så lång');
+});
