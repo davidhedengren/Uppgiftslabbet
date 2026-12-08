@@ -2001,3 +2001,33 @@ Kontroller:
   ”Alla fyra … påverkar inte alla partiklar” (9.893).
 - `fysik1-partiklar-medicin.test.js` har ett nytt räknat fall (9.893).
 - Regressionstest: ”Fy1 fyra krafterna, tredje omgången: 9.885–9.894, sex på nivå 1 och fyra på nivå 2 (2026-12-08)”.
+
+## Fy1 Blandat – energi och rörelsemängd (blandat_energi), andra omgången, 2026-12-08
+
+Området hade 32 kort på nivå 1–2, varav 13 på nivå 1, och var det tunnaste i Fy1. Modulen heter
+`fy1_blandat_energi_2.py`, eftersom `fy1_blandat_energi.py` är första omgången (5.818–5.827). Elcykelns batteri ligger
+i delmomentet Enhetsomvandling och övriga kort i Blandat – energi och rörelsemängd. g = 9,82 m/s².
+
+| Id | Sammanhang | Nivå | Svar |
+|---|---|---:|---|
+| 5.828 | Stavhopparens energiomvandlingar (flerval) | 1 | rörelseenergi → elastisk → lägesenergi |
+| 5.829 | Tabell över storheter och enheter, en saknas (flerval) | 1 | kg·m/s |
+| 5.830 | Elcykelns batteri, 500 Wh i MJ | 1 | 1,8 MJ |
+| 5.831 | Effekten ur ett E–t-diagram (figur) | 1 | 30 W |
+| 5.832 | Krockkudden (flerval) | 1 | Kraften blir mindre |
+| 5.833 | Tyngdkraftens arbete på en bok som faller 0,80 m | 1 | 9,4 J |
+| 5.834 | Arbetet när man bär en väska horisontellt (flerval) | 2 | 0 J |
+| 5.835 | Bromssträckan vid dubbel fart | 2 | 56 m |
+| 5.836 | Pumpen som lyfter 120 kg vatten per minut 8,0 m | 2 | 157 W |
+| 5.837 | Skidliften, 300 m backe och 60 m höjd (figur) | 2 | 295 W |
+
+Området har nu 42 kort på nivå 1–2, varav 19 på nivå 1.
+
+Kontroller:
+- KaTeX gav först ett fel: ”kg·m/s” inne i `\text{}` i 5.829. Nu skrivs det med `\cdot`. Bankvalidatorn, `konstigt.py`,
+  `kvar.py`, breddkontrollen och SVG-granskningen har inga anmärkningar.
+- Tabellen i 5.829 listade först bara storheterna. Nu visar den enheterna och ett frågetecken för rörelsemängd. I
+  skidliftsfiguren låg en streckad linje under backen utan förklaring, och den är borttagen.
+- `fysik1-blandat-energi.test.js` räknar numeriska kort (63 → 69) och kontrollerade slutsvar (106 → 112), och det har sex
+  nya oberoende fall. Testet kräver att svarsraden stämmer inom 1 %, så 5.836 och 5.837 svarar med tre siffror.
+- Regressionstest: ”Fy1 blandat energi, andra omgången: 5.828–5.837, sex på nivå 1 och fyra på nivå 2 (2026-12-08)”.

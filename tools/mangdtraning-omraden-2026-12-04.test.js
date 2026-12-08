@@ -2349,3 +2349,23 @@ test('Fy1 fyra krafterna, tredje omgången: 9.885–9.894, sex på nivå 1 och f
   assert.equal(ratt('9.891'), 'Den elektromagnetiska kraften');
   assert.match(ratt('9.894'), /^Fortfarande/);
 });
+
+test('Fy1 blandat energi, andra omgången: 5.828–5.837, sex på nivå 1 och fyra på nivå 2 (2026-12-08)', () => {
+  const qb = (id) => FY1.find((x) => x.id === id && x.omr === 'blandat_energi');
+  const niva = { 1: 0, 2: 0 };
+  for (let n = 828; n <= 837; n++) {
+    const q = qb(`5.${n}`);
+    assert.ok(q, `5.${n}`);
+    niva[q.traningsniva]++;
+  }
+  assert.deepEqual(niva, { 1: 6, 2: 4 });
+  for (const id of ['5.831', '5.837']) assert.match(qb(id).t, /<svg/, id);
+  assert.match(qb('5.829').t, /<table/);
+  assert.equal(qb('5.830').svarEnhet, 'MJ');
+  assert.equal(qb('5.835').rättSvar, 56);
+  const ratt = (id) => qb(id).alternativ.find((a) => a.ratt).txt;
+  assert.match(ratt('5.828'), /^rörelseenergi → elastisk/);
+  assert.equal(ratt('5.829'), 'kg·m/s');
+  assert.match(ratt('5.832'), /^Kraften på föraren/);
+  assert.equal(ratt('5.834'), '0 J');
+});
