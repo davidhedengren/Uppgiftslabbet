@@ -2767,3 +2767,24 @@ test('Fy1 acceleration: 3.919–3.927, sju på nivå 1 och två på nivå 2 (202
   assert.equal(ratt('3.923'), 'Bilen kör med samma fart hela tiden');
   assert.equal(ratt('3.924'), 'Föremålet B');
 });
+
+test('Fy1 Newtons andra lag: 4.1417–4.1424, sex på nivå 1 och två på nivå 2 (2026-12-08)', () => {
+  const qn = (id) => FY1.find((x) => x.id === id && x.omr === 'newton2');
+  const niva = { 1: 0, 2: 0 };
+  for (let n = 1417; n <= 1424; n++) {
+    const id = `4.${n}`;
+    const q = qn(id);
+    assert.ok(q, id);
+    assert.match(q.t, /<svg/, id);
+    niva[q.traningsniva]++;
+    assert.doesNotMatch(q.t.replace(/points="[^"]*"/g, ''), /9,82|[Pp]ositiva? riktning|från vila|Svara |Avrunda/, id);
+    assert.match(q.s, /<p class="facit-rubrik">[^<]*\\\([^<]*\\\)/, id);
+  }
+  assert.deepEqual(niva, { 1: 6, 2: 2 });
+  assert.equal(qn('4.1419').rättSvar, 2000);
+  assert.equal(qn('4.1422').familj, 'Kopplade klossar med snören och trissor');
+  assert.equal(qn('4.1421').familj, 'Rita krafter vid acceleration');
+  const ratt = (id) => qn(id).alternativ.find((a) => a.ratt).txt;
+  assert.equal(ratt('4.1420'), 'Hopparen faller med konstant fart');
+  assert.equal(ratt('4.1421'), 'Kraften från linan är större än tyngdkraften');
+});

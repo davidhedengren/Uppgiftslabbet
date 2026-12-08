@@ -2541,3 +2541,31 @@ Kontroller:
 - `fysik1-kapitel3.test.js` räknar de sju numeriska korten oberoende (65 → 72).
 - SVG-granskningen fann först textkrockar i 3.924 (etiketterna A och C låg på rutnätslinjer) och 3.927 (”uppför räknas +” på den streckade linjen). Etiketterna flyttades och SVG-granskningen är nu ren för 3.919–3.927. Hela testsviten har samma 61 baslinjefel som förut.
 - Regressionstest: ”Fy1 acceleration: 3.919–3.927, sju på nivå 1 och två på nivå 2 (2026-12-08)”.
+
+## Fy1 Newtons andra lag (newton2), 2026-12-08
+
+Området hade 18 kort på nivå 1, och nästan alla var en insättning i \(F=ma\) med en text som började ”En … med massan …”.
+Modulen `tools/mangd_2026_12_04/fy1_newton2.py` ger åtta kort, sex på nivå 1 och två på nivå 2, i alla fyra delmomenten.
+Korten har andra representationer: en a–F-graf, en v–t-graf, kraftpilar i figur och två flerval om vad den resulterande kraften
+betyder. Alla kort har en figur. Facit följer `agent/FACITMALL.md`: givet och sökt, Newtons andra lag i en rubrik och en svarsrad.
+
+| Id | Sammanhang | Formel | Nivå | Svar |
+|---|---|---|---:|---|
+| 4.1417 | Vagnens massa ur en a–F-graf | \(m=F_\text{res}/a\) | 1 | 4,0 kg |
+| 4.1418 | Låda som dras över ett golv med friktion | \(F_\text{res}=ma\) | 1 | 4,0 m/s² |
+| 4.1419 | Drivande kraft på en bil med motstånd | \(F_\text{res}=ma\) | 2 | 2000 N |
+| 4.1420 | Fallskärmshoppare, krafterna lika stora (flerval) | \(F_\text{res}=0\Rightarrow a=0\) | 1 | konstant fart |
+| 4.1421 | Hiss som startar uppåt (flerval) | \(F_\text{res}=ma\) | 1 | linan drar mer än tyngdkraften |
+| 4.1422 | Två kopplade vagnar | \(F_\text{res}=ma\) | 1 | 2,0 m/s² |
+| 4.1423 | Resulterande kraft ur en v–t-graf | \(a=\Delta v/\Delta t\), \(F_\text{res}=ma\) | 2 | 0,75 N |
+| 4.1424 | Curlingsten som bromsas av friktionen | \(F_\text{res}=ma\) | 1 | 0,20 m/s² |
+
+Området har nu 91 kort på nivå 1–2, varav 24 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `konstigt.py` och `kvar.py fy1 omr:newton2` har inga anmärkningar på de nya korten.
+- Självrättningen prövades i Kunskapsgymmet: till exempel godtas ”2,0 kN” i 4.1419 och ”0,8” i 4.1423, medan ”1200” och ”−0,2” underkänns.
+- `fysik1-newton2.test.js` räknar de fem numeriska korten oberoende (149 → 154). Testet räknar nu bara numeriska svar, så att
+  flervalens textsvar inte kommer med.
+- SVG-granskningen har inga anmärkningar på 4.1417–4.1424. Hela testsviten har samma 61 baslinjefel som förut.
+- Regressionstest: ”Fy1 Newtons andra lag: 4.1417–4.1424, sex på nivå 1 och två på nivå 2 (2026-12-08)”.
