@@ -2958,3 +2958,34 @@ test('Fy1 blandat rörelse och kraft: 4.1452–4.1460, sex på nivå 1 och tre p
   assert.equal(ratt('4.1456'), 'Hälften så stor');
   assert.equal(ratt('4.1457'), 'Den är noll');
 });
+
+test('Fy1 parallellkoppling: 8.945–8.953, sex på nivå 1 och tre på nivå 2 (2026-12-08)', () => {
+  const qf = (id) => FY1.find((x) => x.id === id && x.omr === 'parallellkoppling');
+  const niva = { 1: 0, 2: 0 };
+  for (let n = 945; n <= 953; n++) {
+    const id = `8.${n}`;
+    const q = qf(id);
+    assert.ok(q, id);
+    niva[q.traningsniva]++;
+    assert.match(q.t, /<svg/, id);
+    assert.doesNotMatch(q.t.replace(/<svg[\s\S]*?<\/svg>/g, ''), /Svara |Avrunda|sammanlagd|kondensator/i, id);
+    assert.match(q.s, /<p class="facit-rubrik">[^<]*\\\([^<]*\\\)/, id);
+  }
+  assert.deepEqual(niva, { 1: 6, 2: 3 });
+  const familj = (f) => [...Array(9).keys()].map((i) => qf(`8.${945 + i}`)).filter((q) => q.familj === f).length;
+  assert.equal(familj('Ersättningsresistans vid parallellkoppling'), 4);
+  assert.equal(familj('Strömfördelning i parallellkoppling'), 5);
+  // Svaren är unika i området, som de äldre testerna för området kräver.
+  const alla = FY1.filter((x) => x.omr === 'parallellkoppling');
+  for (let n = 945; n <= 953; n++) {
+    const q = qf(`8.${n}`);
+    if (typeof q.rättSvar !== 'number') continue;
+    assert.deepEqual([...alla.filter((w) => w.id !== q.id && JSON.stringify(w.rättSvar) === JSON.stringify(q.rättSvar)).map((w) => w.id)], [], q.id);
+  }
+  assert.equal(qf('8.945').rättSvar, 18);
+  assert.equal(qf('8.952').rättSvar, 48);
+  const ratt = (id) => qf(id).alternativ.find((a) => a.ratt).txt;
+  assert.equal(ratt('8.947'), 'Den minskar');
+  assert.equal(ratt('8.949'), 'Genom resistorn på 10 Ω');
+  assert.equal(ratt('8.950'), 'Den minskar');
+});

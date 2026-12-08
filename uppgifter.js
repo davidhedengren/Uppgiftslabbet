@@ -276620,5 +276620,322 @@ window.BANK = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Tyngdkraften drar nedåt medan vattnet trycker uppåt.</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.945",
+    "kap": 8,
+    "omr": "parallellkoppling",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "två värmetrådar i en hårtork",
+    "t": "<p>En hårtork har två värmetrådar som är parallellkopplade. Den ena tråden har resistansen 30 Ω och den andra 45 Ω.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 235\" role=\"img\" aria-label=\"Två värmetrådar parallellkopplade. Tråd 1 har resistansen 30 ohm och tråd 2 har 45 ohm.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"233\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"42.0\" y1=\"129.0\" x2=\"78.0\" y2=\"129.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"51.0\" y1=\"141.0\" x2=\"69.0\" y2=\"141.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"82.0\" y=\"125.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">+</text><text x=\"82.0\" y=\"157.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><line x1=\"60.0\" y1=\"129.0\" x2=\"60.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"141.0\" x2=\"60.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"60.0\" x2=\"360.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"210.0\" x2=\"360.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"220.0\" y1=\"60.0\" x2=\"220.0\" y2=\"115.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"213.0\" y=\"115.0\" width=\"14\" height=\"40\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"220.0\" y1=\"155.0\" x2=\"220.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"206.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">tråd 1</text><text x=\"234.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">30 Ω</text><line x1=\"360.0\" y1=\"60.0\" x2=\"360.0\" y2=\"115.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"353.0\" y=\"115.0\" width=\"14\" height=\"40\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"360.0\" y1=\"155.0\" x2=\"360.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"346.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">tråd 2</text><text x=\"374.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">45 Ω</text></svg></span><p>Hur stor är ersättningsresistansen för de två trådarna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&R_1=30\\ \\Omega\\\\&R_2=45\\ \\Omega\\\\&\\text{parallellkopplade}\\end{aligned}\\]</div><p>Sökt: ersättningsresistansen \\(R\\).</p></li><li><p class=\"facit-rubrik\">Parallellkoppling: \\(\\dfrac{1}{R}=\\dfrac{1}{R_1}+\\dfrac{1}{R_2}\\)</p><div class=\"facit-matte\">\\[\\dfrac{1}{R}=\\dfrac{1}{30\\ \\Omega}+\\dfrac{1}{45\\ \\Omega}\\]</div><div class=\"facit-matte\">\\[\\dfrac{1}{R}=\\dfrac{3}{90\\ \\Omega}+\\dfrac{2}{90\\ \\Omega}=\\dfrac{5}{90\\ \\Omega}\\]</div></li><li><p class=\"facit-rubrik\">Vänd på bråket för att få \\(R\\)</p><div class=\"facit-matte\">\\[R=\\dfrac{90\\ \\Omega}{5}=18\\ \\Omega\\]</div><p>Ersättningsresistansen är mindre än den minsta av de två resistanserna, som den ska vara.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 Ω.</p></div>",
+    "familj": "Ersättningsresistans vid parallellkoppling",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 18,
+    "tolerans": 1e-06,
+    "svarEnhet": "Ω",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Trådarna är parallellkopplade. Vilken formel gäller då för ersättningsresistansen?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.946",
+    "kap": 8,
+    "omr": "parallellkoppling",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "tre lampor i en lampslinga",
+    "t": "<p>Tre likadana lampor är parallellkopplade till ett batteri. Varje lampa har resistansen 12 Ω.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 235\" role=\"img\" aria-label=\"Tre likadana lampor parallellkopplade till ett batteri. Varje lampa har resistansen 12 ohm.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"233\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"42.0\" y1=\"129.0\" x2=\"78.0\" y2=\"129.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"51.0\" y1=\"141.0\" x2=\"69.0\" y2=\"141.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"82.0\" y=\"125.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">+</text><text x=\"82.0\" y=\"157.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><line x1=\"60.0\" y1=\"129.0\" x2=\"60.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"141.0\" x2=\"60.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"60.0\" x2=\"380.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"210.0\" x2=\"380.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"180.0\" y1=\"60.0\" x2=\"180.0\" y2=\"123.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"180\" cy=\"135.0\" r=\"12\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"171.6\" y1=\"126.6\" x2=\"188.4\" y2=\"143.4\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"171.6\" y1=\"143.4\" x2=\"188.4\" y2=\"126.6\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"180.0\" y1=\"147.0\" x2=\"180.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"198.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">12 Ω</text><line x1=\"280.0\" y1=\"60.0\" x2=\"280.0\" y2=\"123.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"280\" cy=\"135.0\" r=\"12\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"271.6\" y1=\"126.6\" x2=\"288.4\" y2=\"143.4\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"271.6\" y1=\"143.4\" x2=\"288.4\" y2=\"126.6\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"280.0\" y1=\"147.0\" x2=\"280.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"298.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">12 Ω</text><line x1=\"380.0\" y1=\"60.0\" x2=\"380.0\" y2=\"123.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"380\" cy=\"135.0\" r=\"12\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"371.6\" y1=\"126.6\" x2=\"388.4\" y2=\"143.4\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"371.6\" y1=\"143.4\" x2=\"388.4\" y2=\"126.6\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"380.0\" y1=\"147.0\" x2=\"380.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"398.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">12 Ω</text></svg></span><p>Hur stor är ersättningsresistansen för de tre lamporna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&R_1=R_2=R_3=12\\ \\Omega\\\\&\\text{parallellkopplade}\\end{aligned}\\]</div><p>Sökt: ersättningsresistansen \\(R\\).</p></li><li><p class=\"facit-rubrik\">Parallellkoppling: \\(\\dfrac{1}{R}=\\dfrac{1}{R_1}+\\dfrac{1}{R_2}+\\dfrac{1}{R_3}\\)</p><div class=\"facit-matte\">\\[\\dfrac{1}{R}=\\dfrac{1}{12\\ \\Omega}+\\dfrac{1}{12\\ \\Omega}+\\dfrac{1}{12\\ \\Omega}=\\dfrac{3}{12\\ \\Omega}\\]</div></li><li><p class=\"facit-rubrik\">Vänd på bråket för att få \\(R\\)</p><div class=\"facit-matte\">\\[R=\\dfrac{12\\ \\Omega}{3}=4{,}0\\ \\Omega\\]</div><p>Tre lika grenar ger en tredjedel av en lampas resistans.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,0 Ω.</p></div>",
+    "familj": "Ersättningsresistans vid parallellkoppling",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 4.0,
+    "tolerans": 1e-06,
+    "svarEnhet": "Ω",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Lägg ihop \\(\\dfrac{1}{R}\\) för de tre lamporna.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.947",
+    "kap": 8,
+    "omr": "parallellkoppling",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "en tredje resistor kopplas in",
+    "t": "<p>Två resistorer på 100 Ω är parallellkopplade. Sedan kopplas en tredje resistor på 100 Ω in parallellt med dem.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 235\" role=\"img\" aria-label=\"Två resistorer på 100 ohm parallellkopplade till ett batteri. En tredje resistor på 100 ohm, ritad streckad, kopplas in parallellt.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"233\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"42.0\" y1=\"129.0\" x2=\"78.0\" y2=\"129.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"51.0\" y1=\"141.0\" x2=\"69.0\" y2=\"141.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"82.0\" y=\"125.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">+</text><text x=\"82.0\" y=\"157.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><line x1=\"60.0\" y1=\"129.0\" x2=\"60.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"141.0\" x2=\"60.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"60.0\" x2=\"380.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"210.0\" x2=\"380.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"180.0\" y1=\"60.0\" x2=\"180.0\" y2=\"115.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"173.0\" y=\"115.0\" width=\"14\" height=\"40\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"180.0\" y1=\"155.0\" x2=\"180.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"194.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">100 Ω</text><line x1=\"280.0\" y1=\"60.0\" x2=\"280.0\" y2=\"115.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"273.0\" y=\"115.0\" width=\"14\" height=\"40\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"280.0\" y1=\"155.0\" x2=\"280.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"294.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">100 Ω</text><line x1=\"380.0\" y1=\"60.0\" x2=\"380.0\" y2=\"115.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"373.0\" y=\"115.0\" width=\"14\" height=\"40\" fill=\"#fff\" stroke=\"#c8372d\" stroke-dasharray=\"5 3\" stroke-width=\"2\"/><line x1=\"380.0\" y1=\"155.0\" x2=\"380.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"394.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">100 Ω</text><text x=\"380.0\" y=\"40.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">kopplas in</text></svg></span><p>Hur ändras ersättningsresistansen när den tredje resistorn kopplas in?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallellkoppling med två resistorer: \\(\\dfrac{1}{R}=\\dfrac{1}{R_1}+\\dfrac{1}{R_2}\\)</p><div class=\"facit-matte\">\\[\\dfrac{1}{R}=\\dfrac{2}{100\\ \\Omega}\\quad\\Rightarrow\\quad R=50\\ \\Omega\\]</div></li><li><p class=\"facit-rubrik\">Med en tredje resistor: \\(\\dfrac{1}{R}=\\dfrac{1}{R_1}+\\dfrac{1}{R_2}+\\dfrac{1}{R_3}\\)</p><div class=\"facit-matte\">\\[\\dfrac{1}{R}=\\dfrac{3}{100\\ \\Omega}\\quad\\Rightarrow\\quad R\\approx33\\ \\Omega\\]</div><p>Varje ny gren ger strömmen ytterligare en väg, så ersättningsresistansen minskar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den minskar.</p></div>",
+    "familj": "Ersättningsresistans vid parallellkoppling",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Den minskar",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Den ökar",
+        "ratt": false,
+        "kommentar": "I en seriekoppling ökar resistansen när fler resistorer kopplas in, men här blir det ytterligare en väg för strömmen."
+      },
+      {
+        "txt": "Den minskar",
+        "ratt": true,
+        "kommentar": "Strömmen får ytterligare en väg att gå, så det blir lättare för den att ta sig fram."
+      },
+      {
+        "txt": "Den är oförändrad",
+        "ratt": false,
+        "kommentar": "Den tredje grenen leder också ström, så den påverkar ersättningsresistansen."
+      },
+      {
+        "txt": "Den blir 300 Ω",
+        "ratt": false,
+        "kommentar": "300 Ω vore ersättningsresistansen om de tre resistorerna var seriekopplade."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Blir det lättare eller svårare för strömmen när den får ytterligare en väg?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.948",
+    "kap": 8,
+    "omr": "parallellkoppling",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "säkringen när två köksapparater används samtidigt",
+    "t": "<p>I ett kök sitter en vattenkokare och en brödrost i samma vägguttag. De är parallellkopplade, och båda strömmarna går genom samma säkring. Vattenkokaren drar 8,7 A och brödrosten 3,5 A.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 235\" role=\"img\" aria-label=\"En säkring på 10 ampere i ledningen från elnätet på 230 volt. Efter säkringen är en vattenkokare som drar 8,7 ampere och en brödrost som drar 3,5 ampere parallellkopplade.\" style=\"width:100%;max-width:460px\"><rect x=\"1\" y=\"1\" width=\"458\" height=\"233\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"84\" cy=\"135.0\" r=\"18\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><path d=\"M75 135.0 q 4.5 -8 9 0 t 9 0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"58.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">230 V</text><line x1=\"84.0\" y1=\"117.0\" x2=\"84.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"84.0\" y1=\"60.0\" x2=\"110.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"110\" y=\"51\" width=\"50\" height=\"18\" fill=\"#f6e7c8\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"135.0\" y=\"44.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">säkring 10 A</text><line x1=\"160.0\" y1=\"60.0\" x2=\"370.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"84.0\" y1=\"153.0\" x2=\"84.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"84.0\" y1=\"210.0\" x2=\"370.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"60.0\" x2=\"210.0\" y2=\"115.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"188\" y=\"115.0\" width=\"44\" height=\"40\" rx=\"6\" fill=\"#dfe8f3\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"210.0\" y1=\"155.0\" x2=\"210.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"182.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#4a5b6a\" font-weight=\"bold\">vattenkokare</text><text x=\"238.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">8,7 A</text><line x1=\"370.0\" y1=\"60.0\" x2=\"370.0\" y2=\"115.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"348\" y=\"115.0\" width=\"44\" height=\"40\" rx=\"6\" fill=\"#dfe8f3\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"370.0\" y1=\"155.0\" x2=\"370.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"342.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#4a5b6a\" font-weight=\"bold\">brödrost</text><text x=\"398.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">3,5 A</text></svg></span><p>Hur stor ström går genom säkringen när båda används samtidigt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&I_1=8{,}7\\ \\text{A}\\ \\text{(vattenkokaren)}\\\\&I_2=3{,}5\\ \\text{A}\\ \\text{(brödrosten)}\\end{aligned}\\]</div><p>Sökt: strömmen \\(I\\) genom säkringen.</p></li><li><p class=\"facit-rubrik\">Strömmen i huvudledningen: \\(I=I_1+I_2\\)</p><p>Säkringen sitter före förgreningen, så strömmarna i båda grenarna går genom den.</p><div class=\"facit-matte\">\\[I=8{,}7\\ \\text{A}+3{,}5\\ \\text{A}=12{,}2\\ \\text{A}\\]</div><p>Det är mer än 10 A, så säkringen löser ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12,2 A.</p></div>",
+    "familj": "Strömfördelning i parallellkoppling",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 12.2,
+    "tolerans": 1e-06,
+    "svarEnhet": "A",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Säkringen sitter före förgreningen. Vilka strömmar går genom den?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.949",
+    "kap": 8,
+    "omr": "parallellkoppling",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "grenen som får störst ström",
+    "t": "<p>Tre resistorer på 10 Ω, 20 Ω och 30 Ω är parallellkopplade till ett batteri.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 235\" role=\"img\" aria-label=\"Tre resistorer parallellkopplade till ett batteri: R1 är 10 ohm, R2 är 20 ohm och R3 är 30 ohm.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"233\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"42.0\" y1=\"129.0\" x2=\"78.0\" y2=\"129.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"51.0\" y1=\"141.0\" x2=\"69.0\" y2=\"141.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"82.0\" y=\"125.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">+</text><text x=\"82.0\" y=\"157.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><line x1=\"60.0\" y1=\"129.0\" x2=\"60.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"141.0\" x2=\"60.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"60.0\" x2=\"380.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"210.0\" x2=\"380.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"180.0\" y1=\"60.0\" x2=\"180.0\" y2=\"115.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"173.0\" y=\"115.0\" width=\"14\" height=\"40\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"180.0\" y1=\"155.0\" x2=\"180.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"166.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">R₁</text><text x=\"194.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">10 Ω</text><line x1=\"280.0\" y1=\"60.0\" x2=\"280.0\" y2=\"115.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"273.0\" y=\"115.0\" width=\"14\" height=\"40\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"280.0\" y1=\"155.0\" x2=\"280.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"266.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">R₂</text><text x=\"294.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">20 Ω</text><line x1=\"380.0\" y1=\"60.0\" x2=\"380.0\" y2=\"115.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"373.0\" y=\"115.0\" width=\"14\" height=\"40\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"380.0\" y1=\"155.0\" x2=\"380.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"366.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">R₃</text><text x=\"394.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">30 Ω</text></svg></span><p>Genom vilken resistor går störst ström?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spänningen i en parallellkoppling</p><p>Alla grenar är kopplade direkt till batteriet, så spänningen \\(U\\) är lika stor över alla tre resistorerna.</p></li><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\) ger \\(I=\\dfrac{U}{R}\\)</p><p>Med samma \\(U\\) blir strömmen störst där \\(R\\) är minst, alltså i resistorn på 10 Ω.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Genom resistorn på 10 Ω.</p></div>",
+    "familj": "Strömfördelning i parallellkoppling",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Genom resistorn på 10 Ω",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Genom resistorn på 10 Ω",
+        "ratt": true,
+        "kommentar": "Alla grenar har samma spänning, och minst resistans ger störst ström."
+      },
+      {
+        "txt": "Genom resistorn på 20 Ω",
+        "ratt": false,
+        "kommentar": "Spänningen är lika stor över alla tre. Då avgör resistansen strömmen."
+      },
+      {
+        "txt": "Genom resistorn på 30 Ω",
+        "ratt": false,
+        "kommentar": "Störst resistans ger minst ström när spänningen är lika stor."
+      },
+      {
+        "txt": "Strömmen är lika stor genom alla tre",
+        "ratt": false,
+        "kommentar": "Det gäller i en seriekoppling. Här delar strömmen upp sig olika i grenarna."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad är lika stort för alla tre resistorerna?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.950",
+    "kap": 8,
+    "omr": "parallellkoppling",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "strömmen när en lampa skruvas ur",
+    "t": "<p>Tre lampor är parallellkopplade till ett batteri. En amperemeter sitter i huvudledningen. Sedan skruvas lampa L₃ ur.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 235\" role=\"img\" aria-label=\"Tre lampor L1, L2 och L3 parallellkopplade till ett batteri. En amperemeter sitter i huvudledningen. Lampa L3, ritad streckad, skruvas ur.\" style=\"width:100%;max-width:500px\"><rect x=\"1\" y=\"1\" width=\"498\" height=\"233\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"42.0\" y1=\"129.0\" x2=\"78.0\" y2=\"129.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"51.0\" y1=\"141.0\" x2=\"69.0\" y2=\"141.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"82.0\" y=\"125.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">+</text><text x=\"82.0\" y=\"157.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><line x1=\"60.0\" y1=\"129.0\" x2=\"60.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"141.0\" x2=\"60.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"60.0\" x2=\"116.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"130.0\" cy=\"60\" r=\"14\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"130.0\" y=\"65.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><line x1=\"144.0\" y1=\"60.0\" x2=\"400.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"210.0\" x2=\"400.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"60.0\" x2=\"200.0\" y2=\"123.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"200\" cy=\"135.0\" r=\"12\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"191.6\" y1=\"126.6\" x2=\"208.4\" y2=\"143.4\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"191.6\" y1=\"143.4\" x2=\"208.4\" y2=\"126.6\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"147.0\" x2=\"200.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"182.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">L₁</text><line x1=\"300.0\" y1=\"60.0\" x2=\"300.0\" y2=\"123.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"300\" cy=\"135.0\" r=\"12\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"291.6\" y1=\"126.6\" x2=\"308.4\" y2=\"143.4\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"291.6\" y1=\"143.4\" x2=\"308.4\" y2=\"126.6\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"300.0\" y1=\"147.0\" x2=\"300.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"282.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">L₂</text><line x1=\"400.0\" y1=\"60.0\" x2=\"400.0\" y2=\"123.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"400\" cy=\"135.0\" r=\"12\" fill=\"#fff\" stroke=\"#c8372d\" stroke-dasharray=\"5 3\" stroke-width=\"2\"/><line x1=\"391.6\" y1=\"126.6\" x2=\"408.4\" y2=\"143.4\" stroke=\"#c8372d\" stroke-dasharray=\"5 3\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"391.6\" y1=\"143.4\" x2=\"408.4\" y2=\"126.6\" stroke=\"#c8372d\" stroke-dasharray=\"5 3\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"400.0\" y1=\"147.0\" x2=\"400.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"382.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">L₃</text><text x=\"418.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">skruvas ur</text></svg></span><p>Vad händer med strömmen som amperemetern visar?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Strömmen i huvudledningen: \\(I=I_1+I_2+I_3\\)</p><p>Före: alla tre grenarna leder ström.</p></li><li><p class=\"facit-rubrik\">När L₃ skruvas ur</p><p>Grenen med L₃ bryts, så \\(I_3=0\\). L₁ och L₂ har kvar batteriets spänning, så \\(I_1\\) och \\(I_2\\) ändras inte.</p><div class=\"facit-matte\">\\[I=I_1+I_2\\]</div><p>Summan blir mindre, så amperemetern visar mindre ström.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den minskar.</p></div>",
+    "familj": "Strömfördelning i parallellkoppling",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Den minskar",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Den ökar",
+        "ratt": false,
+        "kommentar": "L₁ och L₂ har kvar samma spänning och samma ström. Ingen gren får mer ström."
+      },
+      {
+        "txt": "Den minskar",
+        "ratt": true,
+        "kommentar": "Strömmen genom L₃ försvinner, men strömmarna genom L₁ och L₂ är oförändrade."
+      },
+      {
+        "txt": "Den är oförändrad",
+        "ratt": false,
+        "kommentar": "Strömmen i huvudledningen är summan av grenarnas strömmar, och en av dem försvinner."
+      },
+      {
+        "txt": "Den blir noll",
+        "ratt": false,
+        "kommentar": "L₁ och L₂ sitter i egna grenar och lyser fortfarande."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilka grenar leder ström efteråt? Ändras strömmen i dem?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.951",
+    "kap": 8,
+    "omr": "parallellkoppling",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "strömmen från batteriet till två grenar",
+    "t": "<p>Två resistorer på 3,0 Ω och 8,0 Ω är parallellkopplade till ett batteri på 12 V.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 235\" role=\"img\" aria-label=\"Två resistorer på 3,0 och 8,0 ohm parallellkopplade till ett batteri på 12 volt. Amperemetern i huvudledningen visar ett okänt värde.\" style=\"width:100%;max-width:460px\"><rect x=\"1\" y=\"1\" width=\"458\" height=\"233\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"42.0\" y1=\"129.0\" x2=\"78.0\" y2=\"129.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"51.0\" y1=\"141.0\" x2=\"69.0\" y2=\"141.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"82.0\" y=\"125.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">+</text><text x=\"82.0\" y=\"157.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><text x=\"36.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">12 V</text><line x1=\"60.0\" y1=\"129.0\" x2=\"60.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"141.0\" x2=\"60.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"60.0\" x2=\"126.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"140.0\" cy=\"60\" r=\"14\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"140.0\" y=\"65.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><line x1=\"154.0\" y1=\"60.0\" x2=\"360.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"140.0\" y=\"38.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">? A</text><line x1=\"60.0\" y1=\"210.0\" x2=\"360.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"220.0\" y1=\"60.0\" x2=\"220.0\" y2=\"115.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"213.0\" y=\"115.0\" width=\"14\" height=\"40\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"220.0\" y1=\"155.0\" x2=\"220.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"206.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">R₁</text><text x=\"234.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">3,0 Ω</text><line x1=\"360.0\" y1=\"60.0\" x2=\"360.0\" y2=\"115.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"353.0\" y=\"115.0\" width=\"14\" height=\"40\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"360.0\" y1=\"155.0\" x2=\"360.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"346.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">R₂</text><text x=\"374.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">8,0 Ω</text></svg></span><p>Hur stor ström går i huvudledningen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&U=12\\ \\text{V}\\ \\text{över båda grenarna}\\\\&R_1=3{,}0\\ \\Omega\\\\&R_2=8{,}0\\ \\Omega\\end{aligned}\\]</div><p>Sökt: strömmen \\(I\\) i huvudledningen.</p></li><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\) för varje gren: \\(I=\\dfrac{U}{R}\\)</p><div class=\"facit-matte\">\\[I_1=\\dfrac{12\\ \\text{V}}{3{,}0\\ \\Omega}=4{,}0\\ \\text{A}\\]</div><div class=\"facit-matte\">\\[I_2=\\dfrac{12\\ \\text{V}}{8{,}0\\ \\Omega}=1{,}5\\ \\text{A}\\]</div></li><li><p class=\"facit-rubrik\">Strömmen i huvudledningen: \\(I=I_1+I_2\\)</p><div class=\"facit-matte\">\\[I=4{,}0\\ \\text{A}+1{,}5\\ \\text{A}=5{,}5\\ \\text{A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,5 A.</p></div>",
+    "familj": "Strömfördelning i parallellkoppling",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 5.5,
+    "tolerans": 1e-06,
+    "svarEnhet": "A",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken spänning ligger över varje resistor?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.952",
+    "kap": 8,
+    "omr": "parallellkoppling",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "en okänd resistor ur en ohmmeter",
+    "t": "<p>Två resistorer är parallellkopplade. R₁ har resistansen 24 Ω, och R₂ är okänd. En ohmmeter som kopplas över båda visar 16 Ω.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 235\" role=\"img\" aria-label=\"Två resistorer parallellkopplade. R1 har resistansen 24 ohm och R2 är okänd. En ohmmeter kopplad över båda visar 16 ohm.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"233\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"200.0\" y1=\"70.0\" x2=\"340.0\" y2=\"70.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"210.0\" x2=\"340.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"70.0\" x2=\"200.0\" y2=\"120.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"193.0\" y=\"120.0\" width=\"14\" height=\"40\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"200.0\" y1=\"160.0\" x2=\"200.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"340.0\" y1=\"70.0\" x2=\"340.0\" y2=\"120.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"333.0\" y=\"120.0\" width=\"14\" height=\"40\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"340.0\" y1=\"160.0\" x2=\"340.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"186.0\" y=\"145.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">R₁</text><text x=\"214.0\" y=\"145.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">24 Ω</text><text x=\"326.0\" y=\"145.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">R₂</text><text x=\"354.0\" y=\"145.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">?</text><circle cx=\"200\" cy=\"70\" r=\"4\" fill=\"#172b3a\"/><circle cx=\"200\" cy=\"210\" r=\"4\" fill=\"#172b3a\"/><line x1=\"200.0\" y1=\"70.0\" x2=\"90.0\" y2=\"70.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"90.0\" y1=\"70.0\" x2=\"90.0\" y2=\"126.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"90\" cy=\"140.0\" r=\"14\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"90.0\" y=\"145.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">Ω</text><line x1=\"90.0\" y1=\"154.0\" x2=\"90.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"90.0\" y1=\"210.0\" x2=\"200.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"70.0\" y=\"145.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#2f6fca\" font-weight=\"bold\">16 Ω</text></svg></span><p>Hur stor är resistansen R₂?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&R=16\\ \\Omega\\ \\text{(ersättningsresistansen)}\\\\&R_1=24\\ \\Omega\\end{aligned}\\]</div><p>Sökt: resistansen \\(R_2\\).</p></li><li><p class=\"facit-rubrik\">Parallellkoppling: \\(\\dfrac{1}{R}=\\dfrac{1}{R_1}+\\dfrac{1}{R_2}\\), lös ut \\(\\dfrac{1}{R_2}\\)</p><div class=\"facit-matte\">\\[\\dfrac{1}{R_2}=\\dfrac{1}{R}-\\dfrac{1}{R_1}\\]</div><div class=\"facit-matte\">\\[\\dfrac{1}{R_2}=\\dfrac{1}{16\\ \\Omega}-\\dfrac{1}{24\\ \\Omega}\\]</div><div class=\"facit-matte\">\\[\\dfrac{1}{R_2}=\\dfrac{3}{48\\ \\Omega}-\\dfrac{2}{48\\ \\Omega}=\\dfrac{1}{48\\ \\Omega}\\]</div></li><li><p class=\"facit-rubrik\">Vänd på bråket för att få \\(R_2\\)</p><div class=\"facit-matte\">\\[R_2=48\\ \\Omega\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48 Ω.</p></div>",
+    "familj": "Ersättningsresistans vid parallellkoppling",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 48,
+    "tolerans": 1e-06,
+    "svarEnhet": "Ω",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Ohmmetern visar ersättningsresistansen. Sätt in den och R₁ i formeln för parallellkoppling.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.953",
+    "kap": 8,
+    "omr": "parallellkoppling",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "strömmen i den ena grenen ur den andra",
+    "t": "<p>Två resistorer på 30 Ω och 5,0 Ω är parallellkopplade till ett batteri. Strömmen genom resistorn på 30 Ω är 0,30 A.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 250\" role=\"img\" aria-label=\"Två resistorer på 30 och 5,0 ohm parallellkopplade till ett batteri. Amperemetern i grenen med 30 ohm visar 0,30 ampere. Strömmen i grenen med 5,0 ohm är okänd.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"42.0\" y1=\"134.0\" x2=\"78.0\" y2=\"134.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"51.0\" y1=\"146.0\" x2=\"69.0\" y2=\"146.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"82.0\" y=\"130.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">+</text><text x=\"82.0\" y=\"162.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><line x1=\"60.0\" y1=\"134.0\" x2=\"60.0\" y2=\"50.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"146.0\" x2=\"60.0\" y2=\"230.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"50.0\" x2=\"360.0\" y2=\"50.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"230.0\" x2=\"360.0\" y2=\"230.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"220.0\" y1=\"50.0\" x2=\"220.0\" y2=\"120.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"213.0\" y=\"120.0\" width=\"14\" height=\"40\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"220.0\" y1=\"160.0\" x2=\"220.0\" y2=\"186.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"220\" cy=\"200\" r=\"14\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"220.0\" y=\"205.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><line x1=\"220.0\" y1=\"214.0\" x2=\"220.0\" y2=\"230.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"240.0\" y=\"205.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">0,30 A</text><text x=\"234.0\" y=\"145.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">30 Ω</text><line x1=\"360.0\" y1=\"50.0\" x2=\"360.0\" y2=\"120.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"353.0\" y=\"120.0\" width=\"14\" height=\"40\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"360.0\" y1=\"160.0\" x2=\"360.0\" y2=\"186.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"360\" cy=\"200\" r=\"14\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"360.0\" y=\"205.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><line x1=\"360.0\" y1=\"214.0\" x2=\"360.0\" y2=\"230.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"380.0\" y=\"205.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">?</text><text x=\"374.0\" y=\"145.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">5,0 Ω</text></svg></span><p>Hur stor ström går genom resistorn på 5,0 Ω?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&R_1=30\\ \\Omega,\\ I_1=0{,}30\\ \\text{A}\\\\&R_2=5{,}0\\ \\Omega\\end{aligned}\\]</div><p>Sökt: strömmen \\(I_2\\).</p></li><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\) för grenen med 30 Ω</p><div class=\"facit-matte\">\\[U=30\\ \\Omega\\cdot0{,}30\\ \\text{A}=9{,}0\\ \\text{V}\\]</div><p>Grenarna är parallellkopplade, så spänningen över resistorn på 5,0 Ω är också 9,0 V.</p></li><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\) för grenen med 5,0 Ω: \\(I=\\dfrac{U}{R}\\)</p><div class=\"facit-matte\">\\[I_2=\\dfrac{9{,}0\\ \\text{V}}{5{,}0\\ \\Omega}=1{,}8\\ \\text{A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,8 A.</p></div>",
+    "familj": "Strömfördelning i parallellkoppling",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 1.8,
+    "tolerans": 1e-06,
+    "svarEnhet": "A",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna först ut spänningen över resistorn på 30 Ω. Vilken spänning har den andra grenen?</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

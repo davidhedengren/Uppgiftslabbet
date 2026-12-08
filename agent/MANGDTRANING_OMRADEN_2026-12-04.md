@@ -2784,3 +2784,30 @@ Kontroller:
 - `fysik1-blandade-krafter.test.js` räknar de sex numeriska korten oberoende.
 - SVG-granskningen har inga anmärkningar på 4.1452–4.1460. Hela testsviten har samma 61 baslinjefel som förut.
 - Regressionstest: ”Fy1 blandat rörelse och kraft: 4.1452–4.1460, sex på nivå 1 och tre på nivå 2 (2026-12-08)”.
+
+## Fy1 Parallellkoppling (parallellkoppling), 2026-12-08
+
+Området hade 20 kort på nivå 1, men bara fem gällde ersättningsresistans, och de flesta frågade efter strömmen i en
+förgrening. Modulen `tools/mangd_2026_12_04/fy1_parallellkoppling.py` ger nio kort, sex på nivå 1 och tre på nivå 2.
+Alla har ett kopplingsschema, och facit följer `agent/FACITMALL.md`.
+
+| Id | Sammanhang | Formel | Nivå | Svar |
+|---|---|---|---:|---|
+| 8.945 | Två värmetrådar i en hårtork | \(1/R=1/R_1+1/R_2\) | 1 | 18 Ω |
+| 8.946 | Tre likadana lampor | \(1/R=1/R_1+1/R_2+1/R_3\) | 1 | 4,0 Ω |
+| 8.947 | En tredje resistor kopplas in (flerval) | \(1/R=1/R_1+1/R_2\) | 1 | minskar |
+| 8.948 | Säkringen när vattenkokare och brödrost används samtidigt | \(I=I_1+I_2\) | 1 | 12,2 A |
+| 8.949 | Grenen som får störst ström (flerval) | \(U=RI\) | 1 | 10 Ω |
+| 8.950 | Strömmen när en lampa skruvas ur (flerval) | \(I=I_1+I_2+I_3\) | 1 | minskar |
+| 8.951 | Strömmen från ett batteri till två grenar | \(U=RI\), \(I=I_1+I_2\) | 2 | 5,5 A |
+| 8.952 | En okänd resistor ur en ohmmeter | \(1/R=1/R_1+1/R_2\) | 2 | 48 Ω |
+| 8.953 | Strömmen i den ena grenen ur den andra | \(U=RI\) | 2 | 1,8 A |
+
+Området har nu 59 kort på nivå 1–2, varav 26 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `konstigt.py` och `kvar.py fy1 omr:parallellkoppling` har inga anmärkningar på de nya korten.
+- De äldre testerna för området kräver unika svar. Första versionen gav 24 Ω, 5,0 A, 30 Ω och 1,2 A, som redan fanns.
+  Talen byttes så att alla nya svar är unika i området.
+- SVG-granskningen anmärkte på etiketten ”230 V”, som låg vid figurkanten i 8.948. Spänningskällan flyttades åt höger, och därefter har 8.945–8.953 inga anmärkningar. Hela testsviten har samma 61 baslinjefel som förut.
+- Regressionstest: ”Fy1 parallellkoppling: 8.945–8.953, sex på nivå 1 och tre på nivå 2 (2026-12-08)”.
