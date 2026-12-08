@@ -7,6 +7,7 @@ nivå 5 niva A och poäng 0/1/2. Byggskripten anropar `Omgang.main()`, som numre
 kapitlet och skriver dem med --skriv.
 """
 import collections
+import json
 import importlib.util
 import sys
 from pathlib import Path
@@ -59,6 +60,13 @@ class Omgang:
         fam = {q['familj'] for q in bank if q.get('omr') == self.omr}
         assert {q['familj'] for q in self.U} <= fam, ({q['familj'] for q in self.U} - fam, fam)
         nya = [O.rutnat(q) for q in O.numrera(bank, self.kap, self.U)]
+        # Som tools/ma2-omgang-6-2026-10-25.test.js: inget kort får ha samma rättSvar som ett annat kort i området.
+        sv = lambda q: json.dumps(q.get('rättSvar'), ensure_ascii=False)  # noqa: E731
+        ovr = [q for q in bank if q.get('omr') == self.omr and q.get('svarstyp') != 'alternativ' and q.get('rättSvar') is not None]
+        for q in nya:
+            if q['svarstyp'] != 'alternativ':
+                krock = [w['id'] for w in ovr + nya if w['id'] != q['id'] and w.get('svarstyp') != 'alternativ' and sv(w) == sv(q)]
+                assert not krock, f"{q['id']} har samma svar {sv(q)} som {krock}"
         for q in nya:
             print(q['id'], 'n', q['traningsniva'], q['niva'], q['poang'], q['familj'][:14], q['svarstyp'],
                   str(q['rättSvar'])[:40], q.get('svarEnhet', ''), 'MR' if q['miniräknare'] else '')
