@@ -2479,3 +2479,24 @@ test('Fy1 v–t-diagram: 3.899–3.908, sju på nivå 1 och tre på nivå 2, all
   assert.equal(ratt('3.900'), 'A');
   assert.equal(ratt('3.905'), 'A');
 });
+
+test('Fy1 blandat energi, tredje omgången: 5.848–5.857, sex på nivå 1 och fyra på nivå 2 (2026-12-08)', () => {
+  const qb = (id) => FY1.find((x) => x.id === id && x.omr === 'blandat_energi');
+  const niva = { 1: 0, 2: 0 };
+  for (let n = 848; n <= 857; n++) {
+    const id = `5.${n}`;
+    const q = qb(id);
+    assert.ok(q, id);
+    niva[q.traningsniva]++;
+    assert.doesNotMatch(q.t, /Svara i|9,82/, id);
+  }
+  assert.deepEqual(niva, { 1: 6, 2: 4 });
+  for (const id of ['5.854', '5.855', '5.856']) assert.match(qb(id).t, /<svg/, id);
+  assert.equal(qb('5.848').rättSvar, 420);
+  assert.equal(qb('5.849').rättSvar, 40);
+  assert.equal(qb('5.852').svarEnhet, 'Ns');
+  assert.equal(qb('5.855').rättSvar, 2);
+  const ratt = (id) => qb(id).alternativ.find((a) => a.ratt).txt;
+  assert.equal(ratt('5.850'), 'Lastbilen');
+  assert.match(ratt('5.853'), /^Inre energi/);
+});

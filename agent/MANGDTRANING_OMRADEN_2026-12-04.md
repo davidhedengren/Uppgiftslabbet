@@ -2189,3 +2189,33 @@ Kontroller:
 - SVG-granskningen hittade att etiketten B i 3.905 krockade med en stödlinje. Den står nu mellan linjerna.
 - `fysik1-kapitel3.test.js` räknar de sju numeriska korten oberoende (49 → 56 för vt_diagram).
 - Regressionstest: ”Fy1 v–t-diagram: 3.899–3.908, sju på nivå 1 och tre på nivå 2, alla med figur (2026-12-08)”.
+
+## Fy1 Blandat – energi och rörelsemängd (blandat_energi), tredje omgången, 2026-12-08
+
+Området hade 42 kort på nivå 1–2, det lägsta i Fy1. Modulen `tools/mangd_2026_12_04/fy1_blandat_energi_3.py` ger tio kort,
+sex på nivå 1 och fyra på nivå 2. Sammanhangen skiljer sig från de två tidigare omgångarna (5.818–5.837), och
+representationerna är två tabeller, ett p–t-diagram och två ritade situationer.
+
+| Id | Sammanhang | Nivå | Svar |
+|---|---|---:|---|
+| 5.848 | Rutschkana: energitabell, rörelseenergin en bit ned | 1 | 420 J |
+| 5.849 | LED-lampans verkningsgrad | 1 | 40 % |
+| 5.850 | Fyra föremål i en tabell: störst rörelsemängd (flerval) | 1 | lastbilen |
+| 5.851 | Elbil som laddas, energi i kWh | 1 | 44 kWh |
+| 5.852 | Impulsen från en modellraketmotor | 1 | 18 N·s |
+| 5.853 | Cykel som bromsar: vad blir rörelseenergin? (flerval) | 1 | inre energi |
+| 5.854 | Stuntperson som hoppar ned på en madrass (figur) | 2 | 14 m/s |
+| 5.855 | Resulterande kraft ur ett p–t-diagram | 2 | 2,0 N |
+| 5.856 | Gunga: hur högt över lägsta punkten (figur) | 2 | 0,81 m |
+| 5.857 | Boll som kastas uppåt från en balkong | 2 | 4,8 m |
+
+Området har nu 52 kort på nivå 1–2, varav 25 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `konstigt.py` och `kvar.py fy1 omr:blandat_energi` har inga anmärkningar.
+- Etiketten ”vänder” i gungfiguren låg först på repet och står nu till vänster om sätet. SVG-granskningen hittade att
+  ”12 m” i stuntfiguren låg delvis utanför bilden (huset är flyttat åt höger) och tolkade gungans bana som en vinkelbåge
+  (banan ritas nu som en streckad polylinje). Testsviten har samma 61 kända fel som före omgången.
+- Självrättningen i Kunskapsgymmet godkänner bland annat 40 %, 18 N·s, 18 Ns, 44 kWh, 0,81 m och 81 cm.
+- `fysik1-blandat-energi.test.js` räknar de åtta numeriska korten oberoende (69 → 77 uppgifter, 112 → 120 svarsrader).
+- Regressionstest: ”Fy1 blandat energi, tredje omgången: 5.848–5.857, sex på nivå 1 och fyra på nivå 2 (2026-12-08)”.

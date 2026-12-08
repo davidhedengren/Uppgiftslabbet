@@ -54,10 +54,12 @@ const cases=[
  ["5.818",Math.sqrt(2*g*1.25)],["5.820",60*g*3.0/4.0],["5.821",50*3.0/75],["5.823",400*g*15/20/4000*100],
  ["5.824",Math.sqrt(2*(50*10+50*10/2)/30)],["5.825",.20*5.0**2/2-(.20+.80)*(.20*5.0/(.20+.80))**2/2],["5.826",Math.sqrt(4.0**2+2*g*(20-5.0))],["5.827",400*.010/2/.25],
  ["5.830",500*3600/1e6],["5.831",750/25],["5.833",1.2*g*0.80],["5.835",14*(100/50)**2],["5.836",120*g*8.0/60],["5.837",75*g*60/150],
+ ["5.848",720-300],["5.849",3.2/8.0*100],["5.851",11*4.0],["5.852",12*1.5],["5.854",Math.sqrt(2*g*(12-2.0))],
+ ["5.855",(10-2)/(4-0)],["5.856",4.0**2/(2*g)],["5.857",1.5+8.0**2/(2*g)],
 ];
 test('Blandad energi: alla numeriska uppgifter räknas från givna värden',()=>{
  const tasks=c.window.BANK.filter(t=>t.kap===5&&t.omr==='blandat_energi'&&(typeof t.rättSvar==='number'||Array.isArray(t.rättSvar)));
- assert.equal(tasks.length,69);assert.deepEqual(new Set(cases.map(x=>x[0])),new Set(tasks.map(x=>x.id)));
+ assert.equal(tasks.length,77);assert.deepEqual(new Set(cases.map(x=>x[0])),new Set(tasks.map(x=>x.id)));
  for(const[id,values]of cases){const t=q(id),want=Array.isArray(values)?values:[values],got=Array.isArray(t.rättSvar)?t.rättSvar:[t.rättSvar];assert.equal(want.length,got.length,id);
  want.forEach((v,i)=>assert.ok(Math.abs(v-got[i])<=1e-10*Math.max(1,Math.abs(v)),`${id} del ${i}: ${v} mot ${got[i]}`));}
 });
@@ -71,7 +73,7 @@ test('De skrivna numeriska slutsvaren stämmer med beräkningarna',()=>{
  if(m&&m[2]){const digits={'⁻':'-','⁰':'0','¹':'1','²':'2','³':'3','⁴':'4','⁵':'5','⁶':'6','⁷':'7','⁸':'8','⁹':'9'};shown*=10**Number([...m[2]].map(c=>digits[c]).join(''));}
  const tol=Array.isArray(t.tolerans)?t.tolerans[i]:t.tolerans;
  if(!(Math.abs(shown-v)<=tol+1e-10*Math.max(1,Math.abs(v))))failures.push(`${id} del ${i}: skrivet ${shown}, beräknat ${v} ± ${tol}`);checked++;
- });}assert.equal(checked,112);assert.deepEqual(failures,[]);
+ });}assert.equal(checked,120);assert.deepEqual(failures,[]);
 });
 
 test('Energimodeller, delkort och lärare har samma fullständiga givna värden',()=>{
