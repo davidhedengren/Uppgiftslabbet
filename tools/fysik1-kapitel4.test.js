@@ -133,10 +133,12 @@ const friction=[
  ['4.1130',.30*45*g],['4.1131',72/240],['4.1133',.010*20*g],['4.1134',180],['4.1136',.80*62*g],['4.1137',.085/.050],
  ['4.1138',.45*1300*g],['4.1139',.12*25*g],['4.1140',1.9/(.50*g)],['4.1141',(150-.35*30*g)/30],['4.1142',34/70],
  ['4.1143',330/(85*g)],['4.1144',30*Math.cos(35*Math.PI/180)],['4.1145',3.0**2/(2*.015*g)],['4.1146',1.2*g/.40],
- ['4.1147',.35*g],['4.1148',30*2.0/(2.0+3.0)],['4.1149',20**2/(2*.75*g)]
+ ['4.1147',.35*g],['4.1148',30*2.0/(2.0+3.0)],['4.1149',20**2/(2*.75*g)],
+ // mängdträning 2026-12-08 (tools/mangd_2026_12_04/fy1_friktion.py)
+ ['4.1434',(90-30)/30],['4.1435',200],['4.1439',1.5/5.0],['4.1440',400/2000],['4.1441',.70*g],['4.1442',30-12*.50]
 ];
 test('Kapitel 4 friktion: samtliga numeriska svar kontrolleras från givna värden utan mellanavrundning',()=>{
- const tasks=c.window.BANK.filter(x=>x.kap===4&&x.omr==='friktion'&&x.rättSvar!=null);assert.equal(new Set(friction.map(x=>x[0])).size,tasks.length);
+ const tasks=c.window.BANK.filter(x=>x.kap===4&&x.omr==='friktion'&&x.rättSvar!=null&&typeof x.rättSvar!=='string');assert.equal(new Set(friction.map(x=>x[0])).size,tasks.length);
  for(const[id,expected]of friction){const t=q(id),want=Array.isArray(expected)?expected:[expected],actual=Array.isArray(t.rättSvar)?t.rättSvar:[t.rättSvar];assert.equal(actual.length,want.length,id);
  want.forEach((v,i)=>{const tol=Array.isArray(t.tolerans)?t.tolerans[i]:t.tolerans;assert.ok(Math.abs(v-actual[i])<=(tol||0)+Number.EPSILON*16*Math.max(Math.abs(v),Math.abs(actual[i])),`${id} del ${i}: ${v} jämfört med ${actual[i]}`);});}
 });

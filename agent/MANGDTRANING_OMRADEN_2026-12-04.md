@@ -2698,3 +2698,33 @@ Kontroller:
   402 kg. Det är äldre innehåll som inte ändras här. Slutsvarskontrollen (198 → 205) går igenom.
 - SVG-granskningen har inga anmärkningar på 5.867–5.875. Hela testsviten har samma 61 baslinjefel som förut.
 - Regressionstest: ”Fy1 effekt: 5.867–5.875, sju på nivå 1 och två på nivå 2 (2026-12-08)”.
+
+## Fy1 Friktion (friktion), 2026-12-08
+
+Området hade 20 kort på nivå 1, men 16 av dem låg i ”Vilo- och glidfriktion”, och nästan alla handlade om en låda på ett golv.
+Modulen `tools/mangd_2026_12_04/fy1_friktion.py` ger nio kort, sex på nivå 1 och tre på nivå 2. ”Friktion och Newtons andra lag”
+och ”Rita krafter med friktion” får tre kort var. Sju kort har en figur och ett har en tabell. Facit följer `agent/FACITMALL.md`.
+
+| Id | Sammanhang | Formel | Nivå | Svar |
+|---|---|---|---:|---|
+| 4.1434 | Hund som drar en kälke | \(F_\text{res}=ma\) | 1 | 2,0 m/s² |
+| 4.1435 | Soffa som skjuts med konstant fart | kraftjämvikt | 1 | 200 N |
+| 4.1436 | Bok som ligger still (flerval) | kraftjämvikt | 1 | noll |
+| 4.1437 | Låda på ett lastbilsflak som startar (flerval) | \(F_\text{res}=ma\) | 2 | framåt |
+| 4.1438 | Tegelsten på två olika sidor (flerval) | \(F_f=\mu F_N\) | 1 | lika stor |
+| 4.1439 | Friktionstalet ur en tabell | \(F_f=\mu F_N\) | 1 | 0,30 |
+| 4.1440 | Häst som drar en släde | \(F_f=\mu F_N\) | 1 | 0,20 |
+| 4.1441 | Bil som tvärbromsar | \(a=\mu g\) | 2 | 6,9 m/s² |
+| 4.1442 | Friktionen på en kälke ur accelerationen | \(F_\text{res}=ma\) | 2 | 24 N |
+
+Området har nu 67 kort på nivå 1–2, varav 26 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `konstigt.py` och `kvar.py fy1 omr:friktion` har inga anmärkningar på de nya korten.
+- Soffans friktionspil pekade först åt samma håll som skjutkraften. Den pekar nu bakåt, och figurbeskrivningen följer med.
+- 4.1441 lagrades först som 0,70 · 9,82 = 6,874, och då underkändes 6,86 (g = 9,8). Svaret lagras nu som 6,9, så att 6,86,
+  6,87 och 6,874 godtas, medan 7,0 underkänns.
+- `fysik1-kapitel4.test.js` räknar de sex numeriska korten oberoende. Testet räknar nu bara numeriska svar, så att
+  flervalens textsvar inte kommer med.
+- SVG-granskningen har inga anmärkningar på 4.1434–4.1442. Hela testsviten har samma 61 baslinjefel som förut.
+- Regressionstest: ”Fy1 friktion: 4.1434–4.1442, sex på nivå 1 och tre på nivå 2 (2026-12-08)”.

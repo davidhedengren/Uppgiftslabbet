@@ -2882,3 +2882,28 @@ test('Fy1 effekt: 5.867–5.875, sju på nivå 1 och två på nivå 2 (2026-12-0
   assert.equal(ratt('5.868'), 'Kran A har dubbelt så stor effekt som kran B');
   assert.equal(ratt('5.871'), 'Lampa B');
 });
+
+test('Fy1 friktion: 4.1434–4.1442, sex på nivå 1 och tre på nivå 2 (2026-12-08)', () => {
+  const qf = (id) => FY1.find((x) => x.id === id && x.omr === 'friktion');
+  const niva = { 1: 0, 2: 0 };
+  for (let n = 1434; n <= 1442; n++) {
+    const id = `4.${n}`;
+    const q = qf(id);
+    assert.ok(q, id);
+    niva[q.traningsniva]++;
+    assert.doesNotMatch(q.t.replace(/<svg[\s\S]*?<\/svg>/g, ''), /9,82|Svara |Avrunda|[Vv]ågrät/, id);
+    assert.match(q.s, /<p class="facit-rubrik">[^<]*\\\([^<]*\\\)/, id);
+  }
+  assert.deepEqual(niva, { 1: 6, 2: 3 });
+  const familj = (f) => [...Array(9).keys()].map((i) => qf(`4.${1434 + i}`)).filter((q) => q.familj === f).length;
+  assert.equal(familj('Rita krafter med friktion'), 3);
+  assert.equal(familj('Friktion och Newtons andra lag'), 3);
+  // Retardationen lagras avrundad så att g = 9,8, 9,81 och 9,82 godtas.
+  assert.equal(qf('4.1441').rättSvar, 6.9);
+  for (const g of [9.8, 9.81, 9.82]) assert.ok(Math.abs(0.70 * g - 6.9) < 0.05);
+  assert.match(qf('4.1439').t, /<table class="data">/);
+  const ratt = (id) => qf(id).alternativ.find((a) => a.ratt).txt;
+  assert.equal(ratt('4.1436'), 'Noll');
+  assert.equal(ratt('4.1437'), 'Framåt');
+  assert.equal(ratt('4.1438'), 'Den är lika stor i båda lägena');
+});
