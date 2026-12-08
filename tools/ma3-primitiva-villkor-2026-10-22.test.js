@@ -9,7 +9,7 @@ test('Punktvillkor, parameter och integralvillkor räknas oberoende',()=>{
 });
 test('Två nivå 1, en nivå 2 och tre nivå 3 med fristående svar och rätt verktyg',()=>{
  const levels={1:0,2:0,3:0};for(const id of ids){const t=q(id);levels[t.traningsniva]++;assert.equal(t.omr,'primitiva_villkor');assert.equal(t.kap,3);assert.deepEqual(Array.from(t.kurs),['1b','1c']);assert.equal(t.spel,true);assert.equal(t.självrättning,true);assert.equal(t.miniräknare,true);assert.equal(t.geogebra,false);assert.match(t.s,/facit-svar/);assert.ok(['Primitiv funktion genom en given punkt','Återskapa funktion från derivata'].includes(t.familj));assert.doesNotMatch(t.t+t.s,/[\u0000-\u0008\u000b-\u001f]|<p><\/p>/);}
- assert.deepEqual(levels,{1:2,2:1,3:3});for(const id of ids.slice(0,4))assert.match(q(id).t,/<svg /);assert.match(q('3.1200').t,/<table/);assert.equal(new Set(bank.map(q=>q.id)).size,bank.length);
+ assert.deepEqual(levels,{1:2,2:1,3:3});for(const id of ids.slice(0,4))assert.match(q(id).t,/<svg /);assert.match(q('3.1200').t,/F\(2\)-F\(0\)=4/);/* tabellen ersatt av en mening 2026-12-08 (MA3_PRIMITIVA_VILLKOR) */assert.equal(new Set(bank.map(q=>q.id)).size,bank.length);
 });
 test('Grafalternativens faktiska koordinater är rätt parabelfamilj',()=>{
  const curves=[...q('3.1195').t.matchAll(/<path d="([^"]+)"/g)].map(m=>m[1]).filter(d=>d.length>1000);assert.equal(curves.length,3);

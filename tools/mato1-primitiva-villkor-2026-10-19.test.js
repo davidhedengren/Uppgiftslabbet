@@ -15,6 +15,6 @@ test('Avrundning och exakt tangentvillkor har olika svarskontrakt',()=>{
  const tang=q('3.1147');assert.equal(tang.svarFormat,'uttryck');assert.equal(tang.rättSvar,'4/3');assert.equal(tang.tolerans,null);assert.ok(Math.abs(3*(2/3)**2-4*(2/3)+4/3)<1e-12);assert.equal(6*(2/3)-4,0);
 });
 test('Tidigare variationssvar och uttrycksrättning bevaras',()=>{
- assert.equal(q('3.1074').rättSvar,6);for(const id of ['3.22','3.28','3.34','3.154','3.166','3.310','3.354']){assert.equal(q(id).svarFormat,'uttryck');assert.match(q(id).ledtrad,/Sätt sedan in villkoret/);assert.equal(q(id).miniräknare,true);assert.equal(q(id).geogebra,false);}
+ assert.equal(q('3.1074').rättSvar,6);for(const id of ['3.22','3.28','3.34','3.154','3.166','3.310','3.354']){assert.equal(q(id).svarFormat,'uttryck');assert.ok(q(id).ledtrad.replace(/<[^>]+>/g,'').length>=25);/* egna ledtrådar i stället för mallen 2026-12-08 */assert.equal(q(id).miniräknare,true);assert.equal(q(id).geogebra,false);}
  assert.doesNotMatch(q('3.186').ledtrad,/x\^n|potens/);
 });
