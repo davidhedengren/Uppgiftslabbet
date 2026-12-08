@@ -2416,3 +2416,33 @@ Kontroller:
   ”1,5 cm” i 2.406 (sockerbitens kant) och ”luft” i 2.407 (vattenlinjen). De är flyttade, och granskningen har inga
   anmärkningar. Testsviten har samma 61 kända fel som före omgången.
 - Regressionstest: ”Fy1 densitet: 2.401–2.411, nio på nivå 1 och två på nivå 2 (2026-12-08)”.
+
+## Fy1 Resistans och Ohms lag (kretsar), andra omgången, 2026-12-08
+
+Området hade 15 kort på nivå 1. Modulen `tools/mangd_2026_12_04/fy1_kretsar_2.py` ger nio kort, sex på nivå 1 och tre på
+nivå 2, i båda delmomenten. Sammanhangen skiljer sig från första omgången (8.876–8.885). Resistiviteterna står bara i
+`kgInstruktion`. Inga kort handlar om kondensatorer. Sju kort har en figur. Tabellkortet och flervalet om koppar och järn
+har ingen, eftersom en bild inte tillför något där.
+
+| Id | Sammanhang | Formel | Nivå | Svar |
+|---|---|---|---:|---|
+| 8.927 | Värmetråden i en brödrost | \(U=RI\) | 1 | 230 V |
+| 8.928 | Glödlampa i en mättabell | \(R=U/I\) | 1 | 24 Ω |
+| 8.929 | Spänningen tredubblas (flerval) | \(I=U/R\) | 1 | tre gånger så stor ström |
+| 8.930 | Akvarievärmare | \(R=U/I\) | 1 | 1,0 kΩ |
+| 8.931 | Glödlampans I–U-graf (flerval) | \(R=U/I\) i två punkter | 2 | resistansen ökar |
+| 8.932 | Tre gånger så lång tråd | \(R=\rho l/A\) | 1 | 6,0 Ω |
+| 8.933 | Tråd med dubbla diametern | \(A=\pi d^2/4\), \(R=\rho l/A\) | 2 | 2,0 Ω |
+| 8.934 | Ledningen till ett vägguttag | \(R=\rho l/A\) | 2 | 0,082 Ω |
+| 8.935 | Varför elledningar är av koppar (flerval) | \(R=\rho l/A\) | 1 | lägre resistivitet |
+
+Området har nu 74 kort på nivå 1–2, varav 21 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `konstigt.py` och `kvar.py fy1 omr:kretsar` har inga anmärkningar på de nya korten.
+- Längden *l* i 8.932 såg ut som ett stort I i Arial. Storhetsbeteckningarna i figurerna står nu i kursiv antikva.
+- Självrättningen godkänner bland annat 229,6, 0,23 kV, 24 ohm, 1045 och 1,0 kΩ, 82 mΩ och \(8{,}2\cdot10^{-2}\).
+- SVG-granskningen hittade två krockar: strömmen ”I = 0,22 A” låg på sladden i 8.930, och axelnamnet ”U (V)” överlappade
+  skalsiffran 12 i 8.931. Båda är flyttade, och granskningen har inga anmärkningar. Testsviten har samma 61 kända fel som
+  före omgången.
+- Regressionstest: ”Fy1 kretsar: 8.927–8.935, sex på nivå 1 och tre på nivå 2 (2026-12-08)”.

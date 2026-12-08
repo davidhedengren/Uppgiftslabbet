@@ -2651,3 +2651,35 @@ test('Fy1 densitet: 2.401–2.411, nio på nivå 1 och två på nivå 2 (2026-12
   assert.match(ratt('2.407'), /fyllt med luft/);
   assert.equal(ratt('2.411'), 'Densiteten minskar');
 });
+
+test('Fy1 kretsar: 8.927–8.935, sex på nivå 1 och tre på nivå 2 (2026-12-08)', () => {
+  const qk = (id) => FY1.find((x) => x.id === id && x.omr === 'kretsar');
+  const niva = { 1: 0, 2: 0 };
+  for (let n = 927; n <= 935; n++) {
+    const id = `8.${n}`;
+    const q = qk(id);
+    assert.ok(q, id);
+    niva[q.traningsniva]++;
+    const t = q.t.replace(/<svg[\s\S]*?<\/svg>/g, '');
+    // Resistiviteter är tabellvärden och står bara i kgInstruktion.
+    assert.doesNotMatch(t, /Svara i|Ωm|resistiviteten är|kondensator/i, id);
+    if (!['8.928', '8.935'].includes(id)) assert.match(q.t, /<svg/, id);
+  }
+  assert.deepEqual(niva, { 1: 6, 2: 3 });
+  const ok = (id, v, enh) => {
+    assert.ok(Math.abs(qk(id).rättSvar - v) <= 1e-9 * Math.abs(v), id);
+    assert.equal(qk(id).svarEnhet, enh, id);
+  };
+  ok('8.927', 28 * 8.2, 'V');
+  ok('8.928', 12 / 0.5, 'Ω');
+  ok('8.930', 230 / 0.22, 'Ω');
+  ok('8.932', 3 * 2.0, 'Ω');
+  ok('8.933', 8.0 / 4, 'Ω');
+  ok('8.934', 1.7e-8 * 12 / 2.5e-6, 'Ω');
+  assert.match(qk('8.934').kgInstruktion, /1,7·10⁻⁸ Ωm/);
+  assert.match(qk('8.935').kgInstruktion, /järn/);
+  const ratt = (id) => qk(id).alternativ.find((a) => a.ratt).txt;
+  assert.equal(ratt('8.929'), 'Strömmen blir tre gånger så stor');
+  assert.equal(ratt('8.931'), 'Resistansen ökar');
+  assert.match(ratt('8.935'), /lägre resistivitet/);
+});
