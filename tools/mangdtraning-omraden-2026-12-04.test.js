@@ -2266,3 +2266,26 @@ test('Fy1 fission, andra omgången: 9.845–9.854, sju på nivå 1 och tre på n
   assert.match(ratt('9.847'), /^Andelen uran-235/);
   assert.match(ratt('9.851'), /^kärnenergi → värme/);
 });
+
+test('Fy1 standardmodellen, andra omgången: 9.855–9.864, sju på nivå 1 och tre på nivå 2 (2026-12-08)', () => {
+  const qs = (id) => FY1.find((x) => x.id === id && x.omr === 'standardmodellen');
+  const niva = { 1: 0, 2: 0 };
+  for (let n = 855; n <= 864; n++) {
+    const q = qs(`9.${n}`);
+    assert.ok(q, `9.${n}`);
+    niva[q.traningsniva]++;
+  }
+  // Läraren vill inte ha nivå 3 i standardmodellen.
+  assert.deepEqual(niva, { 1: 7, 2: 3 });
+  for (const id of ['9.855', '9.856']) assert.match(qs(id).t, /<svg/, id);
+  assert.match(qs('9.863').t, /<table/);
+  // Kvarkarnas laddningar slås upp och står inte i frågorna.
+  for (const id of ['9.860', '9.862']) assert.doesNotMatch(qs(id).t, /tfrac|⅓|⅔/, id);
+  assert.equal(qs('9.860').rättSvar, 0);
+  assert.equal(qs('9.864').rättSvar, 54);
+  const ratt = (id) => qs(id).alternativ.find((a) => a.ratt).txt;
+  assert.equal(ratt('9.855'), 'Gluoner');
+  assert.equal(ratt('9.859'), 'En antiproton och en positron');
+  assert.equal(ratt('9.862'), 'Två uppkvarkar');
+  assert.equal(ratt('9.863'), 'Reaktion 4');
+});

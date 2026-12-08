@@ -1881,3 +1881,33 @@ Kontroller:
   I 9.851 kokade vattnet i reaktorn, vilket inte stämmer för tryckvattenreaktorer. Nu står det att det bildas ånga.
 - `fysik1-fission.test.js` har sju nya oberoende räknade fall.
 - Regressionstest: ”Fy1 fission, andra omgången: 9.845–9.854, sju på nivå 1 och tre på nivå 2 (2026-12-08)”.
+
+## Fy1 Standardmodellen (standardmodellen), andra omgången, 2026-12-08
+
+Området hade 35 kort på nivå 1–2, varav 17 på nivå 1. Läraren vill inte ha nivå 3 här. Modulen heter
+`fy1_standardmodellen_2.py`, eftersom `fy1_standardmodellen.py` är första omgången (9.775–9.784). Kvarkarnas laddningar
+står bara i facit, eftersom eleverna slår upp dem.
+
+| Id | Sammanhang | Nivå | Svar |
+|---|---|---:|---|
+| 9.855 | Gluonerna mellan kvarkarna i en proton (figur, flerval) | 1 | Gluoner |
+| 9.856 | Standardmodellens tabell: vilka partiklar bygger upp atomerna? (figur, flerval) | 1 | u, d och elektroner |
+| 9.857 | Higgsbosonen vid CERN 2012: vad förklarar higgsfältet? (flerval) | 1 | Varför partiklarna har massa |
+| 9.858 | 65 miljarder solneutriner per sekund och cm²: varför märks de inte? (flerval) | 1 | Oladdade, bara svag kraft |
+| 9.859 | Antiväte vid CERN (flerval) | 1 | Antiproton och positron |
+| 9.860 | Lambdapartikeln uds | 1 | 0 |
+| 9.861 | Myoner från kosmisk strålning: vilken grupp? (flerval) | 1 | Leptonerna |
+| 9.862 | Baryon med laddningen +e och en s-kvark (flerval) | 2 | Två uppkvarkar |
+| 9.863 | Tabell med fyra reaktioner, en bryter mot laddningens bevarande (flerval) | 2 | Reaktion 4 |
+| 9.864 | Kvarkar i en vattenmolekyl | 2 | 54 |
+
+Området har nu 45 kort på nivå 1–2, varav 24 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `konstigt.py`, `kvar.py`, breddkontrollen och SVG-granskningen har inga anmärkningar.
+- Frågetecknet i 9.855 pekade först på d-kvarken. Det pekar nu på den nedre fjädern.
+- I 9.863 stod först att ”tecknet upptill” visar laddningen, men p och n saknar tecken. Texten räknar nu upp partiklarna.
+- `konstigt.py` krävde att svaret 0 står i svarsraden i 9.860.
+- `fysik1-standardmodellen-2026-10-21.test.js` räknar korten i området (41 → 51), och `fysik1-partiklar-medicin.test.js`
+  har två nya räknade fall (9.860 och 9.864).
+- Regressionstest: ”Fy1 standardmodellen, andra omgången: 9.855–9.864, sju på nivå 1 och tre på nivå 2 (2026-12-08)”.
