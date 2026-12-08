@@ -490,17 +490,17 @@ kort('4.1364', 'normalkraft', VILA, 'låda som trycks mot en ramp', 2,
      fig_ramp_tryck().svg('En låda på en ramp som lutar 30 grader. En hand trycker lådan vinkelrätt in mot rampen med 20 N.') +
      p('Hur stor är normalkraften från rampen på lådan?'),
      facit([gs(r'm=5{,}0\ \mathrm{kg},\quad\alpha=30^\circ', r'F=20\ \mathrm N\ \text{vinkelrätt mot rampen}', r'\text{Sökt: normalkraften }N'),
-            (r'Tyngdkraftens komposant vinkelrätt mot rampen: \(F_{g\perp}=mg\cos\alpha\)', r'$$F_{g\perp}=5{,}0\cdot9{,}82\cdot\cos30^\circ\ \mathrm N\approx 42{,}5\ \mathrm N'),
-            (N1 + r' vinkelrätt mot rampen: \(N=F_{g\perp}+F\)', r'$$N=42{,}5+20\ \mathrm N\approx 63\ \mathrm N')], '63 N.'),
+            (r'Tyngdkraftens komposant vinkelrätt mot rampen: \(F_{gy}=mg\cos\alpha\)', r'$$F_{gy}=5{,}0\cdot9{,}82\cdot\cos30^\circ\ \mathrm N\approx 42{,}5\ \mathrm N'),
+            (N1 + r' vinkelrätt mot rampen: \(N=F_{gy}+F\)', r'$$N=42{,}5+20\ \mathrm N\approx 63\ \mathrm N')], '63 N.'),
      '<p>Två krafter trycker lådan mot rampen. Vilka?</p>', PL, svar=(5.0 * G * math.cos(math.radians(30)) + 20, 'N', 2))
 kort('4.1365', 'normalkraft', VILA, 'låda på en ramp som hålls med en horisontell kraft', 3,
      p('En låda med massan 10 kg står stilla på en ramp som lutar 20°. Du trycker på lådan med en horisontell kraft på 50 N, som figuren visar.') +
      fig_ramp_horisontell().svg('En låda på en ramp som lutar 20 grader. En hand trycker lådan vågrätt in mot rampen med 50 N.') +
      p('Hur stor är normalkraften från rampen på lådan?'),
      facit([gs(r'm=10\ \mathrm{kg},\quad\alpha=20^\circ', r'F=50\ \mathrm N\ \text{horisontellt}', r'\text{Sökt: normalkraften }N'),
-            (r'Tyngdkraftens komposant vinkelrätt mot rampen: \(F_{g\perp}=mg\cos\alpha\)', r'$$F_{g\perp}=10\cdot9{,}82\cdot\cos20^\circ\ \mathrm N\approx 92{,}3\ \mathrm N'),
-            (r'Den horisontella kraftens komposant mot rampen: \(F_\perp=F\sin\alpha\)', ['Den horisontella kraften bildar vinkeln 20° med rampen. Komposanten in mot rampen blir därför', r'$$F_\perp=50\cdot\sin20^\circ\ \mathrm N\approx 17{,}1\ \mathrm N']),
-            (N1 + r' vinkelrätt mot rampen: \(N=F_{g\perp}+F_\perp\)', r'$$N=92{,}3+17{,}1\ \mathrm N\approx 109\ \mathrm N')], '110 N.'),
+            (r'Tyngdkraftens komposant vinkelrätt mot rampen: \(F_{gy}=mg\cos\alpha\)', r'$$F_{gy}=10\cdot9{,}82\cdot\cos20^\circ\ \mathrm N\approx 92{,}3\ \mathrm N'),
+            (r'Den horisontella kraftens komposant mot rampen: \(F_y=F\sin\alpha\)', ['Den horisontella kraften bildar vinkeln 20° med rampen. Komposanten in mot rampen blir därför', r'$$F_y=50\cdot\sin20^\circ\ \mathrm N\approx 17{,}1\ \mathrm N']),
+            (N1 + r' vinkelrätt mot rampen: \(N=F_{gy}+F_y\)', r'$$N=92{,}3+17{,}1\ \mathrm N\approx 109\ \mathrm N')], '110 N.'),
      '<p>Dela upp både tyngdkraften och den horisontella kraften i komposanter vinkelrätt mot rampen.</p>', PL,
      svar=(10 * G * math.cos(math.radians(20)) + 50 * math.sin(math.radians(20)), 'N', 2))
 kort('4.1366', 'normalkraft', VILA, 'person som drar i ett rep fäst i en låda', 3,

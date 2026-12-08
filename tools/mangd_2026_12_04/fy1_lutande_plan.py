@@ -6,7 +6,7 @@ Området hade 20 kort på nivå 1, men 13 av dem låg i ”Krafter på lutande p
 en parkerad bil i en backe, en låda som börjar glida när rampen lutas och en flyttkartong på en lastramp. Ett kort om
 normalkraften i en rutschkana hör till ”Krafter på lutande plan”.
 
-Facit följer agent/FACITMALL.md och områdets beteckning \\(F_\\parallel=mg\\sin\\alpha\\). g = 9,82 m/s².
+Facit följer agent/FACITMALL.md och områdets beteckning \\(F_x=mg\\sin\\alpha\\). g = 9,82 m/s².
 Alla figurer ritas med rätt lutningsvinkel.
 """
 import math
@@ -24,8 +24,8 @@ GRON = '#2f7d4a'
 GLID = 'Glidning på lutande plan'
 KRAFT = 'Krafter på lutande plan'
 VILO = 'Vilofriktion och friktionsgräns på lutande plan'
-PAR = 'Tyngdkraftens komposant längs planet: \\(F_\\parallel=mg\\sin\\alpha\\)'
-VINK = 'Tyngdkraftens komposant vinkelrätt mot planet: \\(F_\\perp=mg\\cos\\alpha\\)'
+PAR = 'Tyngdkraftens komposant längs planet: \\(F_x=mg\\sin\\alpha\\)'
+VINK = 'Tyngdkraftens komposant vinkelrätt mot planet: \\(F_y=mg\\cos\\alpha\\)'
 N2 = 'Newtons andra lag: \\(F_\\text{res}=ma\\)'
 
 
@@ -198,9 +198,9 @@ def uppgifter():
       '<p>En skidåkare med massan 30 kg glider nedför en backe. Tyngdkraftens komposant längs backen är 120 N, '
       'och friktionen och luftmotståndet är tillsammans 30 N.</p>{FIG}<p>Hur stor är skidåkarens acceleration?</p>',
       Num(3.0, 'm/s²', 1e-9),
-      [givet(['m=30\\ \\text{kg}', 'F_\\parallel=120\\ \\text{N}\\ \\text{(nedför)}', 'F_\\text{mot}=30\\ \\text{N}\\ \\text{(uppför)}'],
+      [givet(['m=30\\ \\text{kg}', 'F_x=120\\ \\text{N}\\ \\text{(nedför)}', 'F_\\text{mot}=30\\ \\text{N}\\ \\text{(uppför)}'],
              'accelerationen \\(a\\).'),
-       S('Resulterande kraft längs backen: \\(F_\\text{res}=F_\\parallel-F_\\text{mot}\\)', M('F_\\text{res}=120\\ \\text{N}-30\\ \\text{N}=90\\ \\text{N}')),
+       S('Resulterande kraft längs backen: \\(F_\\text{res}=F_x-F_\\text{mot}\\)', M('F_\\text{res}=120\\ \\text{N}-30\\ \\text{N}=90\\ \\text{N}')),
        S(N2, M('a=\\dfrac{90\\ \\text{N}}{30\\ \\text{kg}}=3{,}0\\ \\text{m/s}^2'))],
       '3,0 m/s².', 'Vilka krafter verkar längs backen, och åt vilket håll?', 1,
       fig_skidor(), raknare=False, formaga=('procedur',)),
@@ -219,8 +219,8 @@ def uppgifter():
       '<p>Hur stor är pulkans acceleration?</p>',
       Num(2.1, 'm/s²', 0.05),
       [givet(['m=8{,}0\\ \\text{kg}', '\\alpha=20^\\circ', 'F_f=10\\ \\text{N}\\ \\text{(uppför)}'], 'accelerationen \\(a\\).'),
-       S(PAR, M('F_\\parallel=8{,}0\\ \\text{kg}\\cdot9{,}82\\ \\text{m/s}^2\\cdot\\sin20^\\circ\\approx26{,}9\\ \\text{N}')),
-       S('Resulterande kraft längs backen: \\(F_\\text{res}=F_\\parallel-F_f\\)', M('F_\\text{res}\\approx26{,}9\\ \\text{N}-10\\ \\text{N}=16{,}9\\ \\text{N}')),
+       S(PAR, M('F_x=8{,}0\\ \\text{kg}\\cdot9{,}82\\ \\text{m/s}^2\\cdot\\sin20^\\circ\\approx26{,}9\\ \\text{N}')),
+       S('Resulterande kraft längs backen: \\(F_\\text{res}=F_x-F_f\\)', M('F_\\text{res}\\approx26{,}9\\ \\text{N}-10\\ \\text{N}=16{,}9\\ \\text{N}')),
        S(N2, M('a=\\dfrac{16{,}9\\ \\text{N}}{8{,}0\\ \\text{kg}}\\approx2{,}1\\ \\text{m/s}^2'))],
       'Ungefär 2,1 m/s².', 'Räkna först ut tyngdkraftens komposant längs backen.', 2,
       fig_pulka(), formaga=('procedur',)),
@@ -228,7 +228,7 @@ def uppgifter():
       '<p>En mobiltelefon med tyngden 2,0 N ligger still i ett ställ som lutar 15°.</p>{FIG}<p>Hur stor är vilofriktionen på mobilen?</p>',
       Num(0.52, 'N', 0.005),
       [givet(['mg=2{,}0\\ \\text{N}', '\\alpha=15^\\circ', '\\text{mobilen ligger still}'], 'vilofriktionen \\(F_f\\).'),
-       S('Jämvikt längs stället: \\(F_f=F_\\parallel=mg\\sin\\alpha\\)', P('Mobilen ligger still, så friktionen tar ut tyngdkraftens komposant längs stället.'),
+       S('Jämvikt längs stället: \\(F_f=F_x=mg\\sin\\alpha\\)', P('Mobilen ligger still, så friktionen tar ut tyngdkraftens komposant längs stället.'),
          M('F_f=2{,}0\\ \\text{N}\\cdot\\sin15^\\circ\\approx0{,}52\\ \\text{N}'))],
       'Ungefär 0,52 N.', 'Mobilen ligger still. Vilken kraft tar friktionen ut?', 1,
       fig_mobil(), formaga=('procedur',)),
@@ -237,7 +237,7 @@ def uppgifter():
       '<p>Hur stor friktionskraft från vägen behövs för att bilen ska stå still?</p>',
       Num(2.0, 'kN', 0.05),
       [givet(['m=1200\\ \\text{kg}', '\\alpha=10^\\circ'], 'friktionen \\(F_f\\).'),
-       S('Jämvikt längs backen: \\(F_f=F_\\parallel=mg\\sin\\alpha\\)',
+       S('Jämvikt längs backen: \\(F_f=F_x=mg\\sin\\alpha\\)',
          M('F_f=1200\\ \\text{kg}\\cdot9{,}82\\ \\text{m/s}^2\\cdot\\sin10^\\circ'), M('F_f\\approx2046\\ \\text{N}\\approx2{,}0\\ \\text{kN}'))],
       'Ungefär 2,0 kN.', 'Bilen står still. Friktionen måste ta ut en av tyngdkraftens komposanter. Vilken?', 1,
       fig_bil(), formaga=('procedur',)),
@@ -246,7 +246,7 @@ def uppgifter():
       '<p>Hur stor är vilofriktionen på kartongen?</p>',
       Num(38.8, 'N', 0.05),
       [givet(['mg=150\\ \\text{N}', '\\alpha=15^\\circ'], 'vilofriktionen \\(F_f\\).'),
-       S('Jämvikt längs rampen: \\(F_f=F_\\parallel=mg\\sin\\alpha\\)', M('F_f=150\\ \\text{N}\\cdot\\sin15^\\circ\\approx38{,}8\\ \\text{N}'))],
+       S('Jämvikt längs rampen: \\(F_f=F_x=mg\\sin\\alpha\\)', M('F_f=150\\ \\text{N}\\cdot\\sin15^\\circ\\approx38{,}8\\ \\text{N}'))],
       'Ungefär 38,8 N.', 'Kartongen står still. Vilken komposant av tyngdkraften måste friktionen ta ut?', 1,
       fig_lastramp(), formaga=('procedur',)),
     U('lådan som börjar glida', VILO,

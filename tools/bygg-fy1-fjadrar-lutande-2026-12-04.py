@@ -29,7 +29,7 @@ KR = ('Krafter på lutande plan', 'lutande_plan__krafter_pa_lutande_plan')
 GL = ('Glidning på lutande plan', 'lutande_plan__glidning_pa_lutande_plan')
 VF = ('Vilofriktion och friktionsgräns på lutande plan', 'lutande_plan__vilofriktion_och_friktionsgrans_pa_lutande_plan')
 HOOKE = 'Hookes lag: \\(F=kx\\)'
-PAR = 'Tyngdkraftens komposant längs planet: \\(F_{\\parallel}=mg\\sin\\alpha\\)'
+PAR = 'Tyngdkraftens komposant längs planet: \\(F_x=mg\\sin\\alpha\\)'
 VIN = 'Normalkraft på planet: \\(F_N=mg\\cos\\alpha\\)'
 N2L = 'Newtons andra lag: \\(F_{\\text{res}}=ma\\)'
 
@@ -203,7 +203,7 @@ kort('4.1190', 'lutande_plan', *KR, 'barnvagn på en ramp', 1,
      '<p>En barnvagn med massan 14 kg står på en ramp som lutar 8,0°.</p>'
      + fig_ramp(8, '14 kg', 'En barnvagn med massan 14 kg på en ramp som lutar 8,0°.')
      + '<p>Hur stor är tyngdkraftens komposant längs rampen?</p>',
-     facit([(PAR, '$$F_{\\parallel}=14\\cdot9{,}82\\cdot\\sin8{,}0^\\circ\\approx19{,}1\\ \\mathrm N')], '19,1 N.'),
+     facit([(PAR, '$$F_x=14\\cdot9{,}82\\cdot\\sin8{,}0^\\circ\\approx19{,}1\\ \\mathrm N')], '19,1 N.'),
      '<p>Längs planet används sinus av lutningsvinkeln.</p>', P, svar=(14 * G * sin(8), 'N', 3))
 kort('4.1191', 'lutande_plan', *KR, 'resväska på ett lutande rullband', 1,
      '<p>En resväska med massan 20 kg ligger på ett rullband som lutar 12°. Hur stor är normalkraften från rullbandet?</p>',
@@ -236,7 +236,7 @@ kort('4.1195', 'lutande_plan', *GL, 'skateboard på en ramp', 1,
      '<p>Bara tyngdkraftens komposant längs rampen accelererar skateboarden.</p>', P, svar=(G * sin(6), 'm/s²', 3))
 kort('4.1196', 'lutande_plan', *KR, 'hålla en låda på en friktionsfri ramp', 1,
      '<p>Hur stor kraft längs rampen behövs för att hålla en låda med massan 35 kg stilla på en friktionsfri ramp som lutar 20°?</p>',
-     facit([(PAR, '$$F_{\\parallel}=35\\cdot9{,}82\\cdot\\sin20^\\circ\\approx118\\ \\mathrm N'),
+     facit([(PAR, '$$F_x=35\\cdot9{,}82\\cdot\\sin20^\\circ\\approx118\\ \\mathrm N'),
             ('Kraftjämvikt längs rampen', 'Din kraft ska vara lika stor som komposanten, riktad uppför.')], '118 N.'),
      '<p>Du ska ta ut tyngdkraftens komposant längs rampen.</p>', P, svar=(35 * G * sin(20), 'N', 3))
 kort('4.1197', 'lutande_plan', *KR, 'rampens lutning ur längd och höjd', 1,
@@ -245,7 +245,7 @@ kort('4.1197', 'lutande_plan', *KR, 'rampens lutning ur längd och höjd', 1,
      '<p>Rita en rätvinklig triangel med rampen som hypotenusa.</p>', P, svar=(math.degrees(math.asin(0.3)), '°', 3))
 kort('4.1198', 'lutande_plan', *KR, 'cyklist som står still i en uppförsbacke', 1,
      '<p>En cyklist och cykeln har massan 85 kg tillsammans och står stilla i en uppförsbacke som lutar 5,0°. Hur stor är tyngdkraftens komposant nedför backen?</p>',
-     facit([(PAR, '$$F_{\\parallel}=85\\cdot9{,}82\\cdot\\sin5{,}0^\\circ\\approx72{,}7\\ \\mathrm N')], '72,7 N.'),
+     facit([(PAR, '$$F_x=85\\cdot9{,}82\\cdot\\sin5{,}0^\\circ\\approx72{,}7\\ \\mathrm N')], '72,7 N.'),
      '<p>Vilken del av tyngdkraften är riktad längs backen?</p>', P, svar=(85 * G * sin(5), 'N', 3))
 kort('4.1199', 'lutande_plan', *KR, 'massa ur komposanten längs planet', 2,
      '<p>Tyngdkraftens komposant längs ett plan som lutar 25° är 30 N för en låda. Vilken massa har lådan?</p>',
@@ -267,7 +267,7 @@ kort('4.1202', 'lutande_plan', *GL, 'snowboardåkare med konstant fart', 2,
      '<p>Vad säger Newtons första lag när farten är konstant?</p>', P, svar=(68 * G * sin(9), 'N', 3))
 kort('4.1203', 'lutande_plan', *GL, 'låda som skjuts uppför en ramp', 2,
      '<p>Du skjuter en låda med massan 25 kg uppför en ramp som lutar 15°. Lådan rör sig med konstant fart och friktionstalet är 0,30. Hur stor kraft parallell med rampen skjuter du med?</p>',
-     facit([(PAR, '$$F_{\\parallel}=25\\cdot9{,}82\\cdot\\sin15^\\circ\\approx63{,}5\\ \\mathrm N'),
+     facit([(PAR, '$$F_x=25\\cdot9{,}82\\cdot\\sin15^\\circ\\approx63{,}5\\ \\mathrm N'),
             ('Friktionskraft: \\(F_f=\\mu mg\\cos\\alpha\\)', '$$F_f=0{,}30\\cdot25\\cdot9{,}82\\cdot\\cos15^\\circ\\approx71{,}1\\ \\mathrm N'),
             ('Kraftjämvikt längs rampen', '$$F=63{,}5+71{,}1\\approx135\\ \\mathrm N')], '135 N.'),
      '<p>Både komposanten och friktionen är riktade nedför rampen.</p>', P, svar=(25 * G * (sin(15) + 0.3 * cos(15)), 'N', 3))
@@ -278,7 +278,7 @@ kort('4.1204', 'lutande_plan', *VF, 'parkerad bil i en backe', 2,
      '<p>Bilen står still. Vilken kraft tar ut komposanten längs backen?</p>', P, svar=(1400 * G * sin(7), 'N', 3))
 kort('4.1205', 'lutande_plan', *VF, 'glider lådan eller inte', 2,
      '<p>En låda med massan 10 kg ligger på ett plan som lutar 25°. Vilofriktionstalet är 0,50. Börjar lådan glida?</p>',
-     facit([(PAR, '$$F_{\\parallel}=10\\cdot9{,}82\\cdot\\sin25^\\circ\\approx41{,}5\\ \\mathrm N'),
+     facit([(PAR, '$$F_x=10\\cdot9{,}82\\cdot\\sin25^\\circ\\approx41{,}5\\ \\mathrm N'),
             ('Största vilofriktion: \\(F_f=\\mu mg\\cos\\alpha\\)', '$$F_f=0{,}50\\cdot10\\cdot9{,}82\\cdot\\cos25^\\circ\\approx44{,}5\\ \\mathrm N'),
             ('Jämför', 'Friktionen kan bli större än komposanten, så lådan ligger kvar.')], 'Nej, lådan ligger kvar.'),
      '<p>Jämför komposanten längs planet med den största vilofriktionen.</p>', ['procedur', 'begrepp'],
@@ -308,8 +308,8 @@ kort('4.1209', 'lutande_plan', *VF, 'brantaste rampen för en låda', 3,
      '<p>Vid den brantaste lutningen är vilofriktionen som störst.</p>', PL, svar=(math.degrees(math.atan(0.45)), '°', 3))
 kort('4.1210', 'lutande_plan', *KR, 'bil som hålls med en vajer i en backe', 3,
      '<p>En bil med massan 1 100 kg och lossad handbroms hålls stilla i en backe som lutar 6,0°. En vajer parallell med backen håller bilen. Rullmotståndet hjälper till att hålla bilen med 150 N. Hur stor är kraften i vajern?</p>',
-     facit([(PAR, '$$F_{\\parallel}=1\\,100\\cdot9{,}82\\cdot\\sin6{,}0^\\circ\\approx1\\,129\\ \\mathrm N'),
-            ('Kraftjämvikt längs backen: \\(S+F_r=F_{\\parallel}\\)', '$$S=1\\,129-150\\approx979\\ \\mathrm N')], '979 N.'),
+     facit([(PAR, '$$F_x=1\\,100\\cdot9{,}82\\cdot\\sin6{,}0^\\circ\\approx1\\,129\\ \\mathrm N'),
+            ('Kraftjämvikt längs backen: \\(S+F_r=F_x\\)', '$$S=1\\,129-150\\approx979\\ \\mathrm N')], '979 N.'),
      '<p>Både vajern och rullmotståndet håller emot komposanten längs backen.</p>', PL, svar=(1100 * G * sin(6) - 150, 'N', 3))
 
 NY = NV.NY
