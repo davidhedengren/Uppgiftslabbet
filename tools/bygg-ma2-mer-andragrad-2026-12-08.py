@@ -312,7 +312,7 @@ def bygg():
            li(r'\(k^2\lt36\) när \(k\) ligger mellan \(-6\) och 6', p(r'Till exempel \(k=7\) ger \(k^2=49\gt36\), men \(k=-5\) ger \(25\lt36\).')),
            li('Gränsfallen', p(r'\(k=\pm6\) ger \((x\pm3)^2=0\) med exakt en lösning, så gränserna ingår inte.'))],
           r'\(-6\lt k\lt6\)', r'Rotuttrycket ska vara negativt. Tänk på att både positiva och negativa \(k\) kan ge ett stort \(k^2\).',
-          '-6<k<6', fmt='text', formaga=('begrepp', 'resonemang'), kg='Skriv svaret som en olikhet, till exempel -2<k<2.')
+          '-6<k<6', fmt='text', formaga=('begrepp', 'resonemang'), kg='Skriv svaret som en olikhet, till exempel -2&lt;k&lt;2.')
     olikhet(q, '-6<k<6')
 
     for k in (-8, 8):
