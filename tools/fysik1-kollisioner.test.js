@@ -109,10 +109,12 @@ const cases=[
  ["5.727",1000*15/2500],["5.728",1000*15**2/2-2500*6.0**2/2],["5.729",.50*2.4/.80-.50],["5.730",(50*3.0-70*1.5)/120],
  ["5.731",2100*8.0/1200],["5.732",3.5*2.4/.010],["5.734",2.008*Math.sqrt(2*g*.12)/.0080],["5.735",(2.0*3.0-2.0*1.0)/1.0],
  ["5.736",(2.0*1.5-.25*3.0)/2.25],["5.737",6.0/2.0*80/135],
+ // Mängdträning 2026-12-08 (fy1_kollisioner.py)
+ ["5.839",6-2],["5.840",2.0],["5.841",5.0*8.0/6.0],["5.842",0.10*10/2.0],["5.844",(64*2.0+4.0*4.0)/60],["5.846",2.0*3.0**2/2-3.0*(2.0*3.0/3.0)**2/2],["5.847",(0.50*10-3.0*1.0)/3.5],
 ];
 test('Kollisioner: alla numeriska uppgifter räknas från givna värden',()=>{
  const tasks=c.window.BANK.filter(t=>t.kap===5&&t.omr==='kollisioner'&&(typeof t.rättSvar==='number'||Array.isArray(t.rättSvar)));
- assert.equal(tasks.length,116);assert.deepEqual(new Set(cases.map(x=>x[0])),new Set(tasks.map(x=>x.id)));
+ assert.equal(tasks.length,123);assert.deepEqual(new Set(cases.map(x=>x[0])),new Set(tasks.map(x=>x.id)));
  for(const[id,values]of cases){const t=q(id),want=Array.isArray(values)?values:[values],got=Array.isArray(t.rättSvar)?t.rättSvar:[t.rättSvar];assert.equal(want.length,got.length,id);
  want.forEach((v,i)=>{
   // Exakta halvsteg: maskinmålet är rätt avrundat grannvärde, med fullvärdet på toleransgränsen.
@@ -132,7 +134,7 @@ test('De skrivna numeriska slutsvaren stämmer med beräkningarna',()=>{
  if(m&&m[2]){const digits={'⁻':'-','⁰':'0','¹':'1','²':'2','³':'3','⁴':'4','⁵':'5','⁶':'6','⁷':'7','⁸':'8','⁹':'9'};shown*=10**Number([...m[2]].map(c=>digits[c]).join(''));}
  const tol=Array.isArray(t.tolerans)?t.tolerans[i]:t.tolerans;
  if(!(Math.abs(shown-v)<=tol+1e-10*Math.max(1,Math.abs(v))))failures.push(`${id} del ${i}: skrivet ${shown}, beräknat ${v} ± ${tol}`);checked++;
- });}assert.equal(checked,158);assert.deepEqual(failures,[]);
+ });}assert.equal(checked,165);assert.deepEqual(failures,[]);
 });
 
 test('Delkortens avrundade givna värden och kollisionsmodeller är konsekventa',()=>{

@@ -2439,3 +2439,23 @@ test('Fy1 Coulombs lag: 8.896–8.905, åtta på nivå 1 och två på nivå 2 (2
   assert.match(ratt('8.898'), /samma slag/);
   assert.match(ratt('8.899'), /jämnas ut/);
 });
+
+test('Fy1 kollisioner: 5.838–5.847, sex på nivå 1 och fyra på nivå 2 (2026-12-08)', () => {
+  const qb = (id) => FY1.find((x) => x.id === id && x.omr === 'kollisioner');
+  const niva = { 1: 0, 2: 0 };
+  for (let n = 838; n <= 847; n++) {
+    const q = qb(`5.${n}`);
+    assert.ok(q, `5.${n}`);
+    niva[q.traningsniva]++;
+  }
+  assert.deepEqual(niva, { 1: 6, 2: 4 });
+  for (const id of ['5.839', '5.845', '5.847']) assert.match(qb(id).t, /<svg/, id);
+  assert.match(qb('5.838').t, /<table/);
+  assert.equal(qb('5.839').svarEnhet, 'kg·m/s');
+  assert.equal(qb('5.844').rättSvar, 2.4);
+  assert.equal(qb('5.846').rättSvar, 3.0);
+  const ratt = (id) => qb(id).alternativ.find((a) => a.ratt).txt;
+  assert.equal(ratt('5.838'), 'personbilen');
+  assert.match(ratt('5.843'), /^Stålkulans stöt är nästan elastisk/);
+  assert.match(ratt('5.845'), /^Ja, rörelseenergin är 6,0 J/);
+});

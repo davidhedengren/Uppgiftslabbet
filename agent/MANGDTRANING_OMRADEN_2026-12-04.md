@@ -2125,3 +2125,38 @@ Kontroller:
   rubriken där den används.
 - Regressionstestet räknar 8.900–8.905 oberoende med k = 8,99·10⁹ och 9,0·10⁹, e = 1,602·10⁻¹⁹ och 1,6·10⁻¹⁹ samt
   g = 9,81 och 9,82: ”Fy1 Coulombs lag: 8.896–8.905, åtta på nivå 1 och två på nivå 2 (2026-12-08)”.
+
+## Fy1 Kollisioner (kollisioner), 2026-12-08
+
+Området hade 47 kort på nivå 1–2, varav 17 på nivå 1, och nästan alla hade vagnar, skridskoåkare eller gevär. Modulen
+`tools/mangd_2026_12_04/fy1_kollisioner.py` ger tio kort med andra sammanhang och representationer. Den äldre byggaren
+för området är `bygg-fy1-energi-kollisioner-2026-12-04.py`.
+
+| Id | Sammanhang | Nivå | Svar |
+|---|---|---:|---|
+| 5.838 | Vilket fordon har störst rörelsemängd? (tabell, flerval) | 1 | personbilen |
+| 5.839 | Stapeldiagram över rörelsemängd före och efter, en stapel saknas (figur) | 1 | 4 kg·m/s |
+| 5.840 | Curlingsten som stannar när den träffar en likadan sten | 1 | 2,0 m/s |
+| 5.841 | Örnen som griper en fisk vid ytan | 1 | 6,7 m/s |
+| 5.842 | Bläckfisken som sprutar vatten bakåt | 1 | 0,50 m/s |
+| 5.843 | Stålkula och lerklump mot ett stålgolv (flerval) | 1 | elastisk mot oelastisk stöt |
+| 5.844 | Moa kastar en medicinboll bakåt från skateboarden | 2 | 2,4 m/s |
+| 5.845 | Är stöten elastisk? Vagnar före och efter (figur, flerval) | 2 | ja, 6,0 J före och efter |
+| 5.846 | Rörelseenergin som försvinner när vagnarna fastnar | 2 | 3,0 J |
+| 5.847 | Snöboll som fastnar i en mötande pulka (figur) | 2 | 0,57 m/s åt höger |
+
+Området har nu 57 kort på nivå 1–2, varav 23 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn och `konstigt.py` har inga anmärkningar. `kvar.py` flaggade ”vågrätt” i 5.841 och
+  5.847, och meningarna är omskrivna.
+- I vagnfiguren i 5.845 krockade massetiketterna med kanten och fartetiketterna med pilarna. Vagnarna är högre nu och
+  etiketterna står efter pilarna.
+- SVG-granskningen hittade att frågetecknet i stapeldiagrammet (5.839) krockade med en stödlinje. Det står nu mellan
+  linjerna.
+- 5.844 hade först Moa 60 kg och boll 3,0 kg (2,28 m/s), men svarsraden 2,3 låg utanför testets 1 %. Med 55 kg, 5,0 kg
+  och 4,0 kg blir svaret 2,4 m/s exakt.
+- Kunskapsgymmets rättning godtar 4, 4 kg·m/s, 4 kgm/s och 4 Ns i 5.839.
+- `fysik1-kollisioner.test.js` räknar numeriska kort (116 → 123) och kontrollerade slutsvar (158 → 165), och det har
+  sju nya oberoende fall.
+- Regressionstest: ”Fy1 kollisioner: 5.838–5.847, sex på nivå 1 och fyra på nivå 2 (2026-12-08)”.
