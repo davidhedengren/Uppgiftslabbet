@@ -2389,3 +2389,25 @@ test('Fy1 blandat kraft, andra omgången: 4.1387–4.1396, sex på nivå 1 och f
   assert.match(ratt('4.1391'), /^Klara trycker båten bakåt/);
   assert.equal(ratt('4.1392'), 'De når marken samtidigt');
 });
+
+test('Fy1 sönderfall: 9.895–9.904, sex på nivå 1 och fyra på nivå 2 (2026-12-08)', () => {
+  const qb = (id) => FY1.find((x) => x.id === id && x.omr === 'sonderfall');
+  const niva = { 1: 0, 2: 0 };
+  for (let n = 895; n <= 904; n++) {
+    const q = qb(`9.${n}`);
+    assert.ok(q, `9.${n}`);
+    niva[q.traningsniva]++;
+    assert.doesNotMatch(q.t, /931,5|1,602|0,511|9,109/, `9.${n}`);
+  }
+  assert.deepEqual(niva, { 1: 6, 2: 4 });
+  for (const id of ['9.896', '9.901', '9.902', '9.903']) assert.match(qb(id).t, /<svg/, id);
+  assert.equal(qb('9.896').rättSvar, 0.662);
+  assert.equal(qb('9.902').rättSvar, 1.2);
+  assert.deepEqual([...qb('9.903').rättSvar], [2.75, 1.37]);
+  const ratt = (id) => qb(id).alternativ.find((a) => a.ratt).txt;
+  assert.equal(ratt('9.895'), 'kol-14');
+  assert.match(ratt('9.897'), /\{\}\^\{90\}_\{39\}\\mathrm\{Y\}\+e\^-\+\\bar\\nu/);
+  assert.match(ratt('9.898'), /förintas/);
+  assert.equal(ratt('9.899'), 'Med beta-plus');
+  assert.match(ratt('9.901'), /antineutrino/);
+});

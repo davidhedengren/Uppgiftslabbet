@@ -2065,3 +2065,33 @@ Kontroller:
   sex nya oberoende fall. Testet läser nu tal med tusentalsavstånd (`2\,400`) och svar med flera delar utan delkort
   (4.1396).
 - Regressionstest: ”Fy1 blandat kraft, andra omgången: 4.1387–4.1396, sex på nivå 1 och fyra på nivå 2 (2026-12-08)”.
+
+## Fy1 Sönderfall (sonderfall), 2026-12-08
+
+Området hade 45 kort på nivå 1–2, varav 25 på nivå 1. Nästan hälften frågade ”Vilket atomnummer får dotterkärnan?” med
+ett nytt grundämne. Modulen `tools/mangd_2026_12_04/fy1_sonderfall.py` ger tio kort med nya representationer:
+sönderfallsscheman, ett betaspektrum och val av reaktionsformel. Inga konstanter står i texten.
+
+| Id | Sammanhang | Nivå | Svar |
+|---|---|---:|---|
+| 9.895 | Moderkärnan till kväve-14 vid beta-minus (flerval) | 1 | kol-14 |
+| 9.896 | Gammafotonen i sönderfallsschemat för cesium-137 (figur) | 1 | 0,662 MeV |
+| 9.897 | Rätt reaktionsformel för strontium-90 (flerval) | 1 | Sr-90 → Y-90 + e⁻ + antineutrino |
+| 9.898 | Positronen vid en PET-undersökning (flerval) | 1 | förintas med en elektron, två gammafotoner |
+| 9.899 | Kol-10 har för få neutroner (flerval) | 1 | beta-plus |
+| 9.900 | Varför positronen måste vara positiv (flerval) | 1 | laddningen bevaras |
+| 9.901 | Varför betaelektronerna får olika energi (flerval, betaspektrum) | 2 | energin delas med en antineutrino |
+| 9.902 | Antineutrinons energi ur betaspektrumet för fosfor-32 (figur) | 2 | 1,2 MeV |
+| 9.903 | Två gammafotoner i sönderfallsschemat för magnesium-24 (figur) | 2 | 2,75 MeV och 1,37 MeV |
+| 9.904 | Röntgenstrålning efter elektroninfångning i järn-55 (flerval) | 2 | en yttre elektron fyller hålet |
+
+Området har nu 55 kort på nivå 1–2, varav 31 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `konstigt.py`, `kvar.py fy1 omr:sonderfall` och breddkontrollen har inga anmärkningar.
+- Betaspektrumet fick först ett tätt rutnät som blev för mörkt. Nu har axeln små skalstreck var 0,1 MeV och en punkt
+  där kurvan når noll, så att 1,7 MeV går att läsa av.
+- Fakta: cesium-137 ger barium-137 på 0,662 MeV, natrium-24 ger magnesium-24 på 4,12 MeV med gammafotonerna 2,75 och
+  1,37 MeV, och fosfor-32 har den största betaenergin 1,71 MeV.
+- `fysik1-sonderfall.test.js` räknar 9.896, 9.902 och 9.903 oberoende.
+- Regressionstest: ”Fy1 sönderfall: 9.895–9.904, sex på nivå 1 och fyra på nivå 2 (2026-12-08)”.
