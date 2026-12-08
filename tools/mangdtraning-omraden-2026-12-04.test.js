@@ -2522,3 +2522,24 @@ test('Fy1 potential: 8.906–8.915, sju på nivå 1 och tre på nivå 2 (2026-12
   assert.match(ratt('8.911'), /^Nej/);
   assert.equal(ratt('8.912'), 'Resistorn mellan B och C');
 });
+
+test('Fy1 newton1, andra omgången: 4.1397–4.1406, sex på nivå 1 och fyra på nivå 2 (2026-12-08)', () => {
+  const qb = (id) => FY1.find((x) => x.id === id && x.omr === 'newton1');
+  const niva = { 1: 0, 2: 0 };
+  for (let n = 1397; n <= 1406; n++) {
+    const id = `4.${n}`;
+    const q = qb(id);
+    assert.ok(q, id);
+    niva[q.traningsniva]++;
+    assert.doesNotMatch(q.t, /Svara i|9,82/, id);
+  }
+  assert.deepEqual(niva, { 1: 6, 2: 4 });
+  for (const id of ['4.1397', '4.1398', '4.1403', '4.1404', '4.1406']) assert.match(qb(id).t, /<svg/, id);
+  // 4.1403: 120° mellan vajrarna ger 60° mot lodlinjen, alltså mg/(2 cos 60°) och inte mg/(2 cos 30°).
+  assert.ok(Math.abs(qb('4.1403').rättSvar - 4.0 * 9.82) < 1e-9);
+  assert.deepEqual([...qb('4.1406').rättSvar], [700, 300]);
+  const ratt = (id) => qb(id).alternativ.find((a) => a.ratt).txt;
+  assert.match(ratt('4.1399'), /^Farten är 15 km\/s/);
+  assert.match(ratt('4.1400'), /^Elias fortsätter framåt/);
+  assert.equal(ratt('4.1402'), 'Bilen och segelbåten');
+});

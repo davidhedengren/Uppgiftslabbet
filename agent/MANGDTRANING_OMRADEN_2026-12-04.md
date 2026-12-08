@@ -2250,3 +2250,37 @@ Kontroller:
 - `fysik1-elektricitet.test.js` räknar de sex numeriska korten oberoende. SVG-granskningen har inga anmärkningar, och
   testsviten har samma 61 kända fel som före omgången.
 - Regressionstest: ”Fy1 potential: 8.906–8.915, sju på nivå 1 och tre på nivå 2 (2026-12-08)”.
+
+## Fy1 Newtons första lag (newton1), andra omgången, 2026-12-08
+
+Området hade 53 kort på nivå 1–2 men bara 16 på nivå 1. Modulen `tools/mangd_2026_12_04/fy1_newton1_2.py` ger tio kort,
+sex på nivå 1 och fyra på nivå 2, med andra sammanhang än första omgången (4.1150–4.1159). Fem kort har en figur med
+kraftpilar och ett har en tabell.
+
+| Id | Sammanhang | Nivå | Svar |
+|---|---|---:|---|
+| 4.1397 | Heliumballong i ett snöre (figur) | 1 | 0,18 N |
+| 4.1398 | Kälke med fyra krafter (figur) | 1 | 20 N åt höger |
+| 4.1399 | Rymdsond med avstängda motorer (flerval) | 1 | farten är konstant |
+| 4.1400 | Passagerare i en buss som bromsar (flerval) | 1 | fortsätter framåt |
+| 4.1401 | Cyklist med luftmotstånd och rullmotstånd | 1 | 33 N |
+| 4.1402 | Tabell över krafter: vilka kan ha konstant hastighet? (flerval) | 1 | bilen och segelbåten |
+| 4.1403 | Gatlykta i två vajrar med 120° mellan sig (figur) | 2 | 39 N |
+| 4.1404 | Låda som dras med ett snett rep (figur) | 2 | 69 N |
+| 4.1405 | Varmluftsballong som sjunker med konstant fart | 2 | 330 N |
+| 4.1406 | Bil som drar två släp, krafterna i kopplingarna (figur) | 2 | 700 N och 300 N |
+
+Området har nu 63 kort på nivå 1–2, varav 22 på nivå 1.
+
+Kontroller:
+- `konstigt.py` hittade att `rättSvar` i 4.1403 först räknades med cos 30°, medan figur och facit har 60° mot lodlinjen.
+  Svaret är nu 39 N i både facit och självrättning. `kvar.py` flaggade ”Snöret är lodrätt.” i 4.1397, som är borttaget
+  eftersom figuren visar snöret.
+- `fysik1-prosa.test.js` saknade en formel i rubrikerna i 4.1398. Rubriken visar nu \(F_{\text{res}}=F_1-F_2\).
+- KaTeX gav 0 fel och bankvalidatorn har inga anmärkningar. Vajrarna i gatlyktsfiguren når nu fram till husväggarna.
+- SVG-granskningen läste de två halvbågarna (60° mot den streckade lodlinjen) som en ofullständig båge för vinkeln mellan
+  vajrarna. Figuren visar nu en båge med 120° mellan vajrarna, och facit har ett eget steg som delar vinkeln mitt itu.
+  Granskningen är därefter ren, och testsviten har samma 61 kända fel som före omgången.
+- Självrättningen godkänner 39 N (inte 23), 0,18 N, 330 N, 0,33 kN och båda fälten i 4.1406 (700 N och 300 N).
+- `fysik1-kapitel4.test.js` räknar de sju numeriska korten oberoende.
+- Regressionstest: ”Fy1 newton1, andra omgången: 4.1397–4.1406, sex på nivå 1 och fyra på nivå 2 (2026-12-08)”.
