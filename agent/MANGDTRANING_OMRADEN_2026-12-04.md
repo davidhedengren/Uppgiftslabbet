@@ -1849,3 +1849,35 @@ Kontroller:
   frågan säger ”protaktinium-234 (Pa-234)”. Breddkontrollen flaggade sex mass- och Δm-rader i 9.843 och 9.844, som nu är delade.
 - `fysik1-karnreaktioner.test.js` kräver ett oberoende räknat fall för varje numeriskt svar; sex fall är tillagda.
 - Regressionstest: ”Fy1 karnreaktioner: 9.835–9.844, sju på nivå 1 och tre på nivå 2 (2026-12-08)”.
+
+## Fy1 Fission (fission), andra omgången, 2026-12-08
+
+Området hade 34 kort på nivå 1–2, varav 17 på nivå 1. Många räknade energi per klyvning eller antal klyvningar för
+uran-235. Modulen heter `fy1_fission_2.py`, eftersom `fy1_fission.py` är första omgången
+(9.785–9.794). Allt ligger i det enda delmomentet, Fission och energiutvinning.
+
+| Id | Sammanhang | Nivå | Svar |
+|---|---|---:|---|
+| 9.845 | Klyvning av plutonium-239: masstalet för den okända kärnan | 1 | 103 |
+| 9.846 | Fria neutroner per generation i tre reaktorer (graf, flerval) | 1 | Reaktor B |
+| 9.847 | Vad betyder anrikat uran? (flerval) | 1 | Högre andel uran-235 |
+| 9.848 | Ett kilogram uran-235 i kWh | 1 | \(2{,}3\cdot10^{7}\) kWh |
+| 9.849 | Energi per nukleon vid klyvning | 1 | 0,85 MeV |
+| 9.850 | En reaktor på 1 200 MW el under ett dygn | 1 | 29 GWh |
+| 9.851 | Energikedjan i ett kärnkraftverk (flerval) | 1 | kärnenergi → värme → rörelseenergi → el |
+| 9.852 | Uran-235 som klyvs på ett dygn i en reaktor på 3 000 MW | 2 | 3,2 kg |
+| 9.853 | Massminskningen under ett år vid 2 800 MW | 2 | 0,98 kg |
+| 9.854 | Frigjord energi ur en tabell över bindningsenergi per nukleon | 2 | 170 MeV |
+
+Området har nu 44 kort på nivå 1–2, varav 24 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `konstigt.py`, `kvar.py`, breddkontrollen och SVG-granskningen har inga anmärkningar.
+- Kurvorna i 9.846 fortsatte först förbi generation 5, så att A gick utanför rutnätet och B och C korsade sina etiketter.
+  De slutar nu vid generation 5.
+- Bygget stoppade ”Svara i GWh” i 9.850. Frågan lyder nu ”Hur många GWh elektrisk energi …”. `kvar.py` flaggade
+  ”sammanlagda massan” i 9.853, som nu är ”Hur mycket har massan … minskat”.
+- Facit i 9.848 jämförde först kärnenergin med villornas el som om all värme blev el. Nu jämförs bara energimängden.
+  I 9.851 kokade vattnet i reaktorn, vilket inte stämmer för tryckvattenreaktorer. Nu står det att det bildas ånga.
+- `fysik1-fission.test.js` har sju nya oberoende räknade fall.
+- Regressionstest: ”Fy1 fission, andra omgången: 9.845–9.854, sju på nivå 1 och tre på nivå 2 (2026-12-08)”.

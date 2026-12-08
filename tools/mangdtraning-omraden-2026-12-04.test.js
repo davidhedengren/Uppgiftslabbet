@@ -2244,3 +2244,25 @@ test('Fy1 karnreaktioner: 9.835–9.844, sju på nivå 1 och tre på nivå 2 (20
   assert.equal(ratt('9.835'), 'Alfasönderfall');
   assert.equal(ratt('9.838'), 'Reaktion 4');
 });
+
+test('Fy1 fission, andra omgången: 9.845–9.854, sju på nivå 1 och tre på nivå 2 (2026-12-08)', () => {
+  const qf = (id) => FY1.find((x) => x.id === id && x.omr === 'fission');
+  const niva = { 1: 0, 2: 0 };
+  for (let n = 845; n <= 854; n++) {
+    const q = qf(`9.${n}`);
+    assert.ok(q, `9.${n}`);
+    assert.equal(q.familj, 'Fission och energiutvinning', q.id);
+    niva[q.traningsniva]++;
+  }
+  assert.deepEqual(niva, { 1: 7, 2: 3 });
+  assert.match(qf('9.846').t, /<svg/);
+  assert.match(qf('9.854').t, /<table/);
+  assert.equal(qf('9.845').rättSvar, 103);
+  assert.equal(qf('9.850').svarEnhet, 'GWh');
+  // Ljusets fart slås upp i formelsamlingen och står inte i frågan.
+  assert.doesNotMatch(qf('9.853').t, /10\^\{?8/);
+  const ratt = (id) => qf(id).alternativ.find((a) => a.ratt).txt;
+  assert.equal(ratt('9.846'), 'Reaktor B');
+  assert.match(ratt('9.847'), /^Andelen uran-235/);
+  assert.match(ratt('9.851'), /^kärnenergi → värme/);
+});
