@@ -2788,3 +2788,26 @@ test('Fy1 Newtons andra lag: 4.1417–4.1424, sex på nivå 1 och två på nivå
   assert.equal(ratt('4.1420'), 'Hopparen faller med konstant fart');
   assert.equal(ratt('4.1421'), 'Kraften från linan är större än tyngdkraften');
 });
+
+test('Fy1 s–t-diagram: 3.928–3.936, sex på nivå 1 och tre på nivå 2 (2026-12-08)', () => {
+  const qs = (id) => FY1.find((x) => x.id === id && x.omr === 'st_diagram');
+  const niva = { 1: 0, 2: 0 };
+  for (let n = 928; n <= 936; n++) {
+    const id = `3.${n}`;
+    const q = qs(id);
+    assert.ok(q, id);
+    assert.match(q.t, /<svg/, id);
+    niva[q.traningsniva]++;
+    assert.doesNotMatch(q.t.replace(/points="[^"]*"/g, ''), /[Pp]ositiva? riktning|Svara |Avrunda|likformig/, id);
+    assert.match(q.s, /<p class="facit-rubrik">[^<]*\\\([^<]*\\\)/, id);
+  }
+  assert.deepEqual(niva, { 1: 6, 2: 3 });
+  // Sträckan som arean under en v–t-graf (delmomentet hade bara åtta kort).
+  assert.equal(qs('3.935').familj, 'Lutning och area i rörelsediagram');
+  assert.equal(qs('3.935').rättSvar, 100);
+  assert.equal(qs('3.936').rättSvar, 36);
+  // Vandraren startar 2 km från parkeringen: svaret är 6 km / 1,5 h, inte 8 km / 1,5 h.
+  assert.equal(qs('3.931').rättSvar, 4);
+  assert.ok(Math.abs(qs('3.934').rättSvar - 500 / 140) < 1e-9);
+  assert.equal(qs('3.933').alternativ.find((a) => a.ratt).txt, 'Diagram B');
+});

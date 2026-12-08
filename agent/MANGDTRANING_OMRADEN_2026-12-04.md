@@ -2569,3 +2569,32 @@ Kontroller:
   flervalens textsvar inte kommer med.
 - SVG-granskningen har inga anmärkningar på 4.1417–4.1424. Hela testsviten har samma 61 baslinjefel som förut.
 - Regressionstest: ”Fy1 Newtons andra lag: 4.1417–4.1424, sex på nivå 1 och två på nivå 2 (2026-12-08)”.
+
+## Fy1 s–t-diagram (st_diagram), andra omgången, 2026-12-08
+
+Området hade 18 kort på nivå 1. Modulen `tools/mangd_2026_12_04/fy1_st_diagram_2.py` ger nio kort, sex på nivå 1 och tre på
+nivå 2, med andra sammanhang än första omgången (3.879–3.886). Delmomentet ”Lutning och area i rörelsediagram” hade bara åtta
+kort och får två kort där sträckan är arean under en v–t-graf. Alla kort har en figur. Facit följer `agent/FACITMALL.md`.
+
+| Id | Sammanhang | Formel | Nivå | Svar |
+|---|---|---|---:|---|
+| 3.928 | Robotdammsugare | \(v=\Delta s/\Delta t\) | 1 | 0,30 m/s |
+| 3.929 | Simmare som vänder i bassängen | \(v=\Delta s/\Delta t\) | 1 | 1,0 m/s |
+| 3.930 | Hund som springer tillbaka till sin ägare | avläsning | 1 | 6,0 m |
+| 3.931 | Vandrare som startar 2 km från parkeringen | \(v=\Delta s/\Delta t\) | 1 | 4,0 km/h |
+| 3.932 | Bil som kör om en annan | skärningspunkt | 1 | 12 s |
+| 3.933 | Tåg som bromsar in (flerval) | lutningen minskar | 2 | diagram B |
+| 3.934 | Budcyklist med paus, medelfart | \(v_m=\Delta s/\Delta t\) | 2 | 3,6 m/s |
+| 3.935 | Cyklist, rektangel under v–t-graf | \(s=vt\) | 1 | 100 m |
+| 3.936 | Bil som startar, triangel under v–t-graf | \(s=bh/2\) | 2 | 36 m |
+
+Området har nu 62 kort på nivå 1–2, varav 24 på nivå 1, och delmomentet om lutning och area har tio kort.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `konstigt.py` och `kvar.py fy1 omr:st_diagram` har inga anmärkningar på de nya korten.
+- Vandrarens fråga skrevs om till ”Hur många kilometer i timmen går vandraren?” (som bussen i 3.885) i stället för en
+  svarsinstruktion, och inledningen förenklades. Bilkortets kontroll visar nu farterna som lutningar.
+- Självrättningen prövades: ”4” och ”4,0 km/h” godtas i 3.931, ”3,6” och ”3,57” i 3.934, medan 8/1,5 ≈ 5,3 underkänns.
+- `fysik1-kapitel3.test.js` räknar de åtta numeriska korten oberoende (47 → 55).
+- SVG-granskningen har inga anmärkningar på 3.928–3.936. Hela testsviten har samma 61 baslinjefel som förut.
+- Regressionstest: ”Fy1 s–t-diagram: 3.928–3.936, sex på nivå 1 och tre på nivå 2 (2026-12-08)”.
