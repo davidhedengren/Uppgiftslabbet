@@ -2382,3 +2382,37 @@ Kontroller:
 - SVG-granskningen läste en glansbåge på såpbubblan i 8.923 som en vinkelbåge. Glansen är nu en liten prick, och granskningen
   har inga anmärkningar. Testsviten har samma 61 kända fel som före omgången.
 - Regressionstest: ”Fy1 elektriskt fält: 8.916–8.926, nio på nivå 1 och två på nivå 2 (2026-12-08)”.
+
+## Fy1 Densitet (densitet), 2026-12-08
+
+Området hade 73 kort på nivå 1–2 men bara 15 på nivå 1, och många av dem var samma mening med nya tal. Modulen
+`tools/mangd_2026_12_04/fy1_densitet.py` ger elva kort, nio på nivå 1 och två på nivå 2, i alla fem delmomenten. Facit har
+givet och sökt, formeln \(\rho=m/V\) i en rubrik och en svarsrad. Vattnets densitet i 2.410 står bara i `kgInstruktion`.
+Alla kort utom tabellkortet har en figur.
+
+| Id | Sammanhang | Formel | Nivå | Svar |
+|---|---|---|---:|---|
+| 2.401 | Guldtacka | \(\rho=m/V\) | 1 | 19 g/cm³ |
+| 2.402 | Isbit | \(\rho=m/V\) | 1 | 0,92 g/cm³ |
+| 2.403 | Vätskor i skikt (flerval) | densitet och läge | 1 | vätskan längst ned |
+| 2.404 | Två material i ett m–V-diagram (flerval) | lutningen | 1 | material A |
+| 2.405 | Diskmedel, mättabell | \(\rho=m/V\) | 1 | 1,04 g/cm³ |
+| 2.406 | Sockerbit | \(V=lbh\), \(\rho=m/V\) | 2 | 1,6 g/cm³ |
+| 2.407 | Fartyg av stål som flyter (flerval) | medeldensitet | 1 | luften inuti |
+| 2.408 | Hammare av järn och trä | medeldensitet | 2 | 2,3 g/cm³ |
+| 2.409 | Betongblock på en gata | \(\rho=m/V\) | 1 | 2400 kg/m³ |
+| 2.410 | Vattnet i ett akvarium | \(m=\rho V\) | 1 | 60 kg |
+| 2.411 | Luften i en varmluftsballong (flerval) | \(\rho=m/V\) | 1 | densiteten minskar |
+
+Området har nu 84 kort på nivå 1–2, varav 24 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `konstigt.py` och `kvar.py fy1 omr:densitet` har inga anmärkningar på de nya korten.
+- Figurtexten ”m = … V = …” var först en textrad med flera mellanslag, som SVG slår ihop. Massan och volymen står nu var för sig.
+  Felalternativet ”Luften får negativ densitet” i 2.411 var orimligt och är utbytt mot ”Densiteten blir noll”.
+- Självrättningen godkänner bland annat 19,2, 19 230 kg/m³, 920 kg/m³, 1,0 g/cm3, 2,30 och 2,4 g/cm³ (i 2.409) och 60 000 g.
+- `fysik1-densitet-facit-2026-11-04.test.js` räknar nu 204 kort i området (193 → 204), alla med steglista och slutsvar.
+- SVG-granskningen hittade tre etiketter som krockade med linjer: ”A” i diagrammet i 2.404 (rutnätslinjen vid 80 g),
+  ”1,5 cm” i 2.406 (sockerbitens kant) och ”luft” i 2.407 (vattenlinjen). De är flyttade, och granskningen har inga
+  anmärkningar. Testsviten har samma 61 kända fel som före omgången.
+- Regressionstest: ”Fy1 densitet: 2.401–2.411, nio på nivå 1 och två på nivå 2 (2026-12-08)”.

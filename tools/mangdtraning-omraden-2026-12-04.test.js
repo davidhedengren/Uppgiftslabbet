@@ -2617,3 +2617,37 @@ test('Fy1 elektriskt fält: 8.916–8.926, nio på nivå 1 och två på nivå 2 
   assert.equal(ratt('8.923'), 'Negativt laddad');
   assert.equal(ratt('8.926'), 'Fältet finns kvar och är lika starkt');
 });
+
+test('Fy1 densitet: 2.401–2.411, nio på nivå 1 och två på nivå 2 (2026-12-08)', () => {
+  const qd = (id) => FY1.find((x) => x.id === id && x.omr === 'densitet');
+  const niva = { 1: 0, 2: 0 };
+  for (let n = 401; n <= 411; n++) {
+    const id = `2.${n}`;
+    const q = qd(id);
+    assert.ok(q, id);
+    niva[q.traningsniva]++;
+    const t = q.t.replace(/<svg[\s\S]*?<\/svg>/g, '');
+    // Tabellvärden som vattnets densitet står bara i kgInstruktion.
+    assert.doesNotMatch(t, /Svara i|1000 kg\/m³|1,00 g\/cm³/, id);
+    if (id !== '2.405') assert.match(q.t, /<svg/, id);
+    assert.match(q.s, /<p class="facit-rubrik">[^<]*\\\([^<]*\\\)/, id);
+  }
+  assert.deepEqual(niva, { 1: 9, 2: 2 });
+  const ok = (id, v, enh) => {
+    assert.ok(Math.abs(qd(id).rättSvar - v) <= 1e-9 * Math.abs(v), id);
+    assert.equal(qd(id).svarEnhet, enh, id);
+  };
+  ok('2.401', 1000 / 52, 'g/cm³');
+  ok('2.402', 18.4 / 20, 'g/cm³');
+  ok('2.405', 104 / 100, 'g/cm³');
+  ok('2.406', 4.8 / (2.0 * 1.5 * 1.0), 'g/cm³');
+  ok('2.408', (600 + 150) / (76 + 250), 'g/cm³');
+  ok('2.409', 1200 / 0.5, 'kg/m³');
+  ok('2.410', 60, 'kg');
+  assert.match(qd('2.410').kgInstruktion, /1,00 g\/cm³/);
+  const ratt = (id) => qd(id).alternativ.find((a) => a.ratt).txt;
+  assert.equal(ratt('2.403'), 'Vätskan C, som ligger längst ned');
+  assert.equal(ratt('2.404'), 'Material A');
+  assert.match(ratt('2.407'), /fyllt med luft/);
+  assert.equal(ratt('2.411'), 'Densiteten minskar');
+});
