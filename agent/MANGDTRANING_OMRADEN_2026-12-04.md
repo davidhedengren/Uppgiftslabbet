@@ -2728,3 +2728,59 @@ Kontroller:
   flervalens textsvar inte kommer med.
 - SVG-granskningen har inga anmärkningar på 4.1434–4.1442. Hela testsviten har samma 61 baslinjefel som förut.
 - Regressionstest: ”Fy1 friktion: 4.1434–4.1442, sex på nivå 1 och tre på nivå 2 (2026-12-08)”.
+
+## Fy1 Lutande plan (lutande_plan), 2026-12-08
+
+Området hade 20 kort på nivå 1. De flesta var lådor på ramper med friktionstal, och nästan inga kort handlade om föremål
+som står still eller om vardagliga sammanhang. Modulen `tools/mangd_2026_12_04/fy1_lutande_plan.py` ger nio kort, sex på
+nivå 1 och tre på nivå 2. Alla har en figur, och facit följer `agent/FACITMALL.md`.
+
+| Id | Sammanhang | Formel | Nivå | Svar |
+|---|---|---|---:|---|
+| 4.1443 | Två barn i samma rutschkana (flerval) | \(a=g\sin\alpha\) | 1 | lika stor |
+| 4.1444 | Skidåkare med given komposant och friktion | \(F_\text{res}=ma\) | 1 | 3,0 m/s² |
+| 4.1445 | Vagn som rullar uppför en ramp | \(a=g\sin\alpha\) | 1 | 1,7 m/s² |
+| 4.1446 | Pulka med friktion | \(F_\parallel=mg\sin\alpha\), \(F_\text{res}=ma\) | 2 | 2,1 m/s² |
+| 4.1447 | Mobil i ett ställ | \(F_f=mg\sin\alpha\) | 1 | 0,52 N |
+| 4.1448 | Parkerad bil i en backe | \(F_f=mg\sin\alpha\) | 1 | 2,0 kN |
+| 4.1449 | Flyttkartong på en lastramp | \(F_f=mg\sin\alpha\) | 1 | 38,8 N |
+| 4.1450 | Låda som börjar glida vid 30° | \(\mu_s=\tan\alpha\) | 2 | 0,58 |
+| 4.1451 | Normalkraften i en rutschkana | \(F_N=mg\cos\alpha\) | 2 | 204,8 N |
+
+Området har nu 60 kort på nivå 1–2, varav 26 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `konstigt.py` och `kvar.py fy1 omr:lutande_plan` har inga anmärkningar på de nya korten.
+- 4.1451 gav barnets massa först. Då underkändes 200,9 N (g = 9,81) när 201 lagrades. Uppgiften ger nu tyngden 250 N, så
+  svaret beror inte på g, och 200, 205 och 204,8 N godtas. 4.1448 lagras som 2,0 kN, så att både g = 9,81 och 9,82 godtas.
+- `fysik1-lutande-plan.test.js` räknar de åtta numeriska korten oberoende. Facits svarsrader börjar med talet, som testet
+  läser. Testet räknar nu bara numeriska svar, så att flervalets textsvar inte kommer med.
+- SVG-granskningen anmärkte först på vinkeletiketterna, som låg för nära lutningen vid små vinklar, och på några kraftetiketter. `ramp` sätter nu etiketten där planet är minst 20 px högt, och vid 10–12° strax under basen. Benen ritas som egna linjer. Därefter har 4.1443–4.1451 inga anmärkningar. Hela testsviten har samma 61 baslinjefel som förut.
+- Regressionstest: ”Fy1 lutande plan: 4.1443–4.1451, sex på nivå 1 och tre på nivå 2 (2026-12-08)”.
+
+## Fy1 Blandat – rörelse och kraft (blandat_kraft), tredje omgången, 2026-12-08
+
+Området hade 43 kort på nivå 1–2 och var det tunnaste i Fy1. De flesta kombinerade F = ma med v = at för en bil, en hiss
+eller en sprinter. Modulen `tools/mangd_2026_12_04/fy1_blandat_kraft_3.py` ger nio kort, sex på nivå 1 och tre på nivå 2.
+Åtta har en figur och ett har en tabell. Facit följer `agent/FACITMALL.md`.
+
+| Id | Sammanhang | Formel | Nivå | Svar |
+|---|---|---|---:|---|
+| 4.1452 | Rymdsond med avstängd motor (flerval) | \(F_\text{res}=ma\) | 1 | samma fart och riktning |
+| 4.1453 | Skateboard som rullar ut | \(F_\text{res}=ma\), \(v=v_0+at\) | 1 | 8,0 s |
+| 4.1454 | Mätserie i en tabell | \(a=\Delta v/\Delta t\), \(F_\text{res}=ma\) | 1 | 0,24 N |
+| 4.1455 | Leksaksbil med friktion | \(F_\text{res}=ma\), \(v=v_0+at\) | 1 | 4,0 m/s |
+| 4.1456 | Två vagnar med olika massa (flerval) | \(a=F/m\), \(v=at\) | 1 | hälften så stor |
+| 4.1457 | Bil uppför en backe med konstant fart (flerval) | \(F_\text{res}=ma\) | 1 | noll |
+| 4.1458 | Cyklistens bromssträcka | \(F_\text{res}=ma\), \(v^2=v_0^2+2as\) | 2 | 9,0 m |
+| 4.1459 | Kraften i en lyftkrans vajer | \(F-mg=ma\) | 2 | 20,6 kN |
+| 4.1460 | Vattenraket | \(F-mg=ma\) | 2 | 14,2 m/s² |
+
+Området har nu 52 kort på nivå 1–2, varav 26 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `konstigt.py` och `kvar.py fy1 omr:blandat_kraft` har inga anmärkningar på de nya korten.
+- Kranen och raketen lagras som 20,6 kN och 14,2 m/s², så att svar med g = 9,8, 9,81 och 9,82 godtas.
+- `fysik1-blandade-krafter.test.js` räknar de sex numeriska korten oberoende.
+- SVG-granskningen har inga anmärkningar på 4.1452–4.1460. Hela testsviten har samma 61 baslinjefel som förut.
+- Regressionstest: ”Fy1 blandat rörelse och kraft: 4.1452–4.1460, sex på nivå 1 och tre på nivå 2 (2026-12-08)”.

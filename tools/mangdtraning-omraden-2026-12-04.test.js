@@ -2907,3 +2907,54 @@ test('Fy1 friktion: 4.1434–4.1442, sex på nivå 1 och tre på nivå 2 (2026-1
   assert.equal(ratt('4.1437'), 'Framåt');
   assert.equal(ratt('4.1438'), 'Den är lika stor i båda lägena');
 });
+
+test('Fy1 lutande plan: 4.1443–4.1451, sex på nivå 1 och tre på nivå 2 (2026-12-08)', () => {
+  const qf = (id) => FY1.find((x) => x.id === id && x.omr === 'lutande_plan');
+  const niva = { 1: 0, 2: 0 };
+  for (let n = 1443; n <= 1451; n++) {
+    const id = `4.${n}`;
+    const q = qf(id);
+    assert.ok(q, id);
+    niva[q.traningsniva]++;
+    assert.match(q.t, /<svg/, id);
+    assert.doesNotMatch(q.t.replace(/<svg[\s\S]*?<\/svg>/g, ''), /9,82|Svara |Avrunda|[Vv]ågrät|Positiv riktning/, id);
+    assert.match(q.s, /<p class="facit-rubrik">[^<]*\\\([^<]*\\\)/, id);
+  }
+  assert.deepEqual(niva, { 1: 6, 2: 3 });
+  const familj = (f) => [...Array(9).keys()].map((i) => qf(`4.${1443 + i}`)).filter((q) => q.familj === f).length;
+  assert.equal(familj('Glidning på lutande plan'), 4);
+  assert.equal(familj('Vilofriktion och friktionsgräns på lutande plan'), 4);
+  // Svar som inte beror på g, eller som lagras avrundat så att g = 9,81 och 9,82 ger samma svar.
+  assert.equal(qf('4.1448').rättSvar, 2.0);
+  assert.equal(qf('4.1448').svarEnhet, 'kN');
+  for (const g of [9.81, 9.82]) assert.ok(Math.abs(1200 * g * Math.sin(Math.PI / 18) / 1000 - 2.0) < 0.05);
+  assert.equal(qf('4.1451').rättSvar, 204.8);
+  assert.match(qf('4.1451').t, /tyngden 250 N|tyngden 250 N/);
+  assert.equal(qf('4.1443').alternativ.find((a) => a.ratt).txt, 'Lika stor');
+});
+
+test('Fy1 blandat rörelse och kraft: 4.1452–4.1460, sex på nivå 1 och tre på nivå 2 (2026-12-08)', () => {
+  const qf = (id) => FY1.find((x) => x.id === id && x.omr === 'blandat_kraft');
+  const niva = { 1: 0, 2: 0 };
+  for (let n = 1452; n <= 1460; n++) {
+    const id = `4.${n}`;
+    const q = qf(id);
+    assert.ok(q, id);
+    niva[q.traningsniva]++;
+    assert.doesNotMatch(q.t.replace(/<svg[\s\S]*?<\/svg>/g, ''), /9,82|Svara |Avrunda|[Vv]ågrät|sammanlagd|från vila/, id);
+    assert.match(q.s, /<p class="facit-rubrik">[^<]*\\\([^<]*\\\)/, id);
+  }
+  assert.deepEqual(niva, { 1: 6, 2: 3 });
+  // Kran och raket lagras avrundade, så att g = 9,8, 9,81 och 9,82 ger samma svar.
+  assert.equal(qf('4.1459').rättSvar, 20.6);
+  assert.equal(qf('4.1460').rättSvar, 14.2);
+  for (const g of [9.8, 9.81, 9.82]) {
+    assert.ok(Math.abs(2000 * (g + 0.5) / 1000 - 20.6) < 0.05);
+    assert.ok(Math.abs((12 - 0.5 * g) / 0.5 - 14.2) < 0.05);
+  }
+  assert.match(qf('4.1454').t, /<table class="data">/);
+  const ratt = (id) => qf(id).alternativ.find((a) => a.ratt).txt;
+  assert.equal(ratt('4.1452'), 'Den fortsätter med samma fart i samma riktning');
+  assert.equal(ratt('4.1456'), 'Hälften så stor');
+  assert.equal(ratt('4.1457'), 'Den är noll');
+});
