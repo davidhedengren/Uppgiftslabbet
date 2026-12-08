@@ -1940,3 +1940,32 @@ Kontroller:
   halveras ungefär för varje decimeter vatten, så åtta meter är omkring 80 halveringar.
 - `fysik1-stralning.test.js` har fem nya oberoende räknade fall.
 - Regressionstest: ”Fy1 strålning möter materia, andra omgången: 9.865–9.874, sju på nivå 1 och tre på nivå 2 (2026-12-08)”.
+
+## Fy1 Strålning i medicin (medicinska_metoder), andra omgången, 2026-12-08
+
+Området hade 42 kort på nivå 1–2, varav 23 på nivå 1, de flesta om halveringstid, dos och bilder. Läraren vill inte ha
+nivå 3 här. Modulen heter `fy1_medicinska_metoder_2.py`, eftersom `fy1_medicinska_metoder.py` är första omgången
+(9.805–9.814).
+
+| Id | Sammanhang | Nivå | Svar |
+|---|---|---:|---|
+| 9.875 | Jodkorn i prostatan (flerval) | 1 | Hög dos i tumören, låg runt om |
+| 9.876 | Sterilisering av förpackade sprutor med gammastrålning (flerval) | 1 | Går igenom, inte radioaktiva |
+| 9.877 | 60 Gy uppdelat på 2 Gy om dagen (flerval) | 1 | Frisk vävnad hinner reparera |
+| 9.878 | Röntgenröret (figur, flerval) | 1 | Bromsstrålning |
+| 9.879 | Varför jod till sköldkörteln? (flerval) | 1 | Sköldkörteln tar upp jod |
+| 9.880 | Masken vid strålbehandling av halsen (flerval) | 1 | Strålen träffar tumören |
+| 9.881 | Råd efter behandling med jod-131 (flerval) | 1 | Gammastrålning når andra |
+| 9.882 | Kobolt-60-källan efter 10,6 år | 2 | 8,0 min |
+| 9.883 | Molybdengeneratorn byts vid en fjärdedel | 2 | 5,5 dygn |
+| 9.884 | Absorberad dos i en sköldkörtel | 2 | 3,0 mGy |
+
+Området har nu 52 kort på nivå 1–2, varav 30 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `konstigt.py`, `kvar.py`, breddkontrollen och SVG-granskningen har inga anmärkningar.
+- I röntgenröret i 9.878 stod plus- och minustecknen först fritt ovanför röret. De står nu i etiketterna ”katod (−)” och
+  ”anod (+)”.
+- `fysik1-medicinska-metoder-2026-10-21.test.js` räknar korten i området (51 → 61), och `fysik1-partiklar-medicin.test.js`
+  har tre nya räknade fall.
+- Regressionstest: ”Fy1 medicinska metoder, andra omgången: 9.875–9.884, sju på nivå 1 och tre på nivå 2 (2026-12-08)”.

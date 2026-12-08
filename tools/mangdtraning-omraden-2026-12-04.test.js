@@ -2308,3 +2308,25 @@ test('Fy1 strålning möter materia, andra omgången: 9.865–9.874, sju på niv
   assert.match(ratt('9.867'), /^Avståndet till källan/);
   assert.match(ratt('9.870'), /^Den joniserar gasen/);
 });
+
+test('Fy1 medicinska metoder, andra omgången: 9.875–9.884, sju på nivå 1 och tre på nivå 2 (2026-12-08)', () => {
+  const qm = (id) => FY1.find((x) => x.id === id && x.omr === 'medicinska_metoder');
+  const niva = { 1: 0, 2: 0 };
+  for (let n = 875; n <= 884; n++) {
+    const q = qm(`9.${n}`);
+    assert.ok(q, `9.${n}`);
+    niva[q.traningsniva]++;
+  }
+  // Läraren vill inte ha nivå 3 i medicinska metoder.
+  assert.deepEqual(niva, { 1: 7, 2: 3 });
+  assert.match(qm('9.878').t, /<svg/);
+  assert.equal(qm('9.882').rättSvar, 8);
+  assert.equal(qm('9.883').svarEnhet, 'dygn');
+  assert.equal(qm('9.884').svarEnhet, 'mGy');
+  // Elementarladdningen slås upp i formelsamlingen och står inte i frågan.
+  assert.doesNotMatch(qm('9.884').t, /1,602/);
+  const ratt = (id) => qm(id).alternativ.find((a) => a.ratt).txt;
+  assert.match(ratt('9.877'), /^Frisk vävnad hinner reparera/);
+  assert.match(ratt('9.878'), /^Elektronerna bromsas in/);
+  assert.match(ratt('9.879'), /^Sköldkörteln tar upp jod/);
+});
