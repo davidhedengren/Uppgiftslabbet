@@ -2741,3 +2741,29 @@ test('Fy1 rörelseenergi: 5.858–5.866, sju på nivå 1 och två på nivå 2 (2
   assert.equal(ek.indexOf(Math.max(...ek)), 0);
   assert.ok(ek[0] - ek[1] < 10);
 });
+
+test('Fy1 acceleration: 3.919–3.927, sju på nivå 1 och två på nivå 2 (2026-12-08)', () => {
+  const qa = (id) => FY1.find((x) => x.id === id && x.omr === 'acceleration');
+  const niva = { 1: 0, 2: 0 };
+  for (let n = 919; n <= 927; n++) {
+    const id = `3.${n}`;
+    const q = qa(id);
+    assert.ok(q, id);
+    niva[q.traningsniva]++;
+    assert.doesNotMatch(q.t, /9,82|[Pp]ositiva? riktning|från vila|Svara |Avrunda|likformig/, id);
+    assert.match(q.s, /Givet och sökt|Medelacceleration/, id);
+    assert.match(q.s, /<p class="facit-rubrik">[^<]*\\\([^<]*\\\)/, id);
+  }
+  assert.deepEqual(niva, { 1: 7, 2: 2 });
+  for (const id of ['3.919', '3.924', '3.926', '3.927']) assert.match(qa(id).t, /<svg/, id);
+  // Negativt svar: frågan säger vilket håll som räknas positivt och frågar inte ”Hur stor”.
+  assert.equal(qa('3.927').rättSvar, -2);
+  assert.match(qa('3.927').t, /Hastigheter uppför backen räknas positiva/);
+  assert.doesNotMatch(qa('3.927').t.replace(/<svg[\s\S]*?<\/svg>/g, ''), /Hur stor/);
+  // Stenen lagras med tre värdesiffror så att både g = 9,82 och 9,81 godtas.
+  assert.equal(qa('3.926').rättSvar, 1.53);
+  for (const g of [9.82, 9.81]) assert.ok(Math.abs(15 / g - 1.53) < 0.005);
+  const ratt = (id) => qa(id).alternativ.find((a) => a.ratt).txt;
+  assert.equal(ratt('3.923'), 'Bilen kör med samma fart hela tiden');
+  assert.equal(ratt('3.924'), 'Föremålet B');
+});

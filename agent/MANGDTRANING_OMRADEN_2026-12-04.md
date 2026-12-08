@@ -2510,3 +2510,34 @@ Kontroller:
 - `fysik1-rorelseenergi.test.js` räknar de sju numeriska korten oberoende (121 → 128 uppgifter, 231 → 238 slutsvar).
 - SVG-granskningen har inga anmärkningar, och testsviten har samma 61 kända fel som före omgången.
 - Regressionstest: ”Fy1 rörelseenergi: 5.858–5.866, sju på nivå 1 och två på nivå 2 (2026-12-08)”.
+
+## Fy1 Acceleration (acceleration), andra omgången, 2026-12-08
+
+Området hade 17 kort på nivå 1. Modulen `tools/mangd_2026_12_04/fy1_acceleration_2.py` ger nio kort, sju på nivå 1 och två
+på nivå 2, i båda delmomenten. Sammanhangen skiljer sig från första omgången (3.889–3.898). Facit följer
+`agent/FY1_KONSTACC_FACIT_2026-11-04.md`: givet och sökt på egna rader, formeln i en rubrik och en svarsrad. Fyra kort har en
+figur. Övriga är korta textuppgifter med ett tal att räkna fram, och där tillför en bild inget.
+
+| Id | Sammanhang | Formel | Nivå | Svar |
+|---|---|---|---:|---|
+| 3.919 | Cyklist, v–t-graf | \(a=\Delta v/\Delta t\) | 1 | 1,5 m/s² |
+| 3.920 | Bob som skjuts iväg | \(a=\Delta v/\Delta t\) | 1 | 2,5 m/s² |
+| 3.921 | Motorbåt som ökar farten | \(v=v_0+at\) | 1 | 6,0 m/s |
+| 3.922 | Tunnelbanetåg som startar | \(v=v_0+at\) | 1 | 15 s |
+| 3.923 | Accelerationen noll (flerval) | \(a=\Delta v/\Delta t\) | 1 | samma fart hela tiden |
+| 3.924 | Tre v–t-grafer (flerval) | lutningen | 1 | föremålet B |
+| 3.925 | Elbil från 0 till 100 km/h | \(a=\Delta v/\Delta t\) | 2 | 6,9 m/s² |
+| 3.926 | Sten som släpps från en bro | \(v=v_0+at\) | 1 | 1,5 s |
+| 3.927 | Boll som rullar uppför och stannar | \(v=v_0+at\) | 2 | −2,0 m/s² |
+
+Området har nu 66 kort på nivå 1–2, varav 24 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `konstigt.py` och `kvar.py fy1 omr:acceleration` har inga anmärkningar på de nya korten.
+- Byggspärren stoppade ”från vila” i figurbeskrivningen i 3.926. 3.927 hade först ”Positiv riktning är uppför backen” och
+  ”Hur stor är …” med ett negativt svar. Texten är nu ”Hastigheter uppför backen räknas positiva” och ”Vilken acceleration
+  har bollen?”, som i 3.896.
+- 3.926 lagras med tre värdesiffror (1,53 s), så att både 1,527 (g = 9,82) och 1,529 (g = 9,81) godtas.
+- `fysik1-kapitel3.test.js` räknar de sju numeriska korten oberoende (65 → 72).
+- SVG-granskningen fann först textkrockar i 3.924 (etiketterna A och C låg på rutnätslinjer) och 3.927 (”uppför räknas +” på den streckade linjen). Etiketterna flyttades och SVG-granskningen är nu ren för 3.919–3.927. Hela testsviten har samma 61 baslinjefel som förut.
+- Regressionstest: ”Fy1 acceleration: 3.919–3.927, sju på nivå 1 och två på nivå 2 (2026-12-08)”.
