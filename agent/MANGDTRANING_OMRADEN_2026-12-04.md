@@ -1726,3 +1726,36 @@ Kontroller:
   ”Fy1 medelhastighet: 2.381–2.390, sju på nivå 1 och tre på nivå 2 (2026-12-08)”.
   Hela testsviten har 61 kända fel. De två nya (`ai-nivaer-2026-11-11` och `mato2-4322-2026-10-27`) gäller AI-banken
   (4.96–4.111 saknar `spelDelar`) och Ma4 och kommer från en annan sessions ändringar, inte från denna omgång.
+
+## Fy1 Gravitation (gravitation), 2026-12-08
+
+Området hade 43 kort på nivå 1–2, varav 15 på nivå 1. Nästan alla var av typen ”bestäm gravitationskraften mellan …”.
+Modulen `tools/mangd_2026_12_04/fy1_gravitation.py` lägger till tio kort, sju på nivå 1, med fem figurer och två tabeller.
+
+| Id | Sammanhang | Nivå | Svar |
+|---|---|---:|---|
+| 4.1377 | Jorden drar i en sten med 15 N: hur hårt drar stenen i jorden? (figur) | 1 | 15 N |
+| 4.1378 | Tabell med kraften vid avstånden 1, 2 och 3 m | 1 | 4,0 nN |
+| 4.1379 | Graf över g på olika höjd: var är g hälften så stor? (figur) | 1 | ca 2 600 km |
+| 4.1380 | Astronauten Sara på månen: massa och tyngd (flerval) | 1 | massan densamma, tyngden mindre |
+| 4.1381 | Fyra klotpar i en tabell: störst kraft (flerval) | 1 | par 3 |
+| 4.1382 | Ett berg drar i en vandrare (figur) | 1 | \(1{,}2\cdot10^{-3}\) N |
+| 4.1383 | Komet i en ellipsbana: var är kraften störst? (figur, flerval) | 1 | punkt A |
+| 4.1384 | Två satelliter på 2R och 4R med olika massor (figur) | 2 | 2,0 gånger |
+| 4.1385 | Höjden där g är en fjärdedel av den vid ytan | 2 | ca 6 400 km |
+| 4.1386 | En satellits avstånd från jordens mitt ur kraften 2,0 kN | 2 | \(1{,}3\cdot10^{7}\) m |
+
+Området har nu 53 kort på nivå 1–2, varav 22 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `konstigt.py`, `kvar.py` och SVG-granskningen har inga anmärkningar.
+- Tre figurer justerades efter första renderingen. Den blå etiketten i 4.1377 nådde bildkanten, kometen i 4.1383 låg
+  nästan i solen och ”jorden” i 4.1384 låg på den streckade linjen. Grafen i 4.1379 har mörkt rutnät (#A29EA8), och
+  SVG-granskningen fick axelnamnen flyttade utanför rutnätet.
+- Breddkontrollen flaggade två formelrader i 4.1379 och 4.1385, som nu är delade.
+- Facit i 4.1382 sa först att bergets dragning var ”en halv miljondel” av tyngden. Kvoten är ungefär 1 på 600 000, och
+  det står nu.
+- Jordens massa och radie står bara i `kgInstruktion` (4.1385 och 4.1386).
+- `fysik1-kapitel4.test.js` räknar om de sju nya talkorten och hoppar nu över flerval (`svarstyp: 'alternativ'`), som i
+  testet för newton1. Regressionstest: ”Fy1 gravitation: 4.1377–4.1386, sju på nivå 1 och tre på nivå 2 (2026-12-08)”. Hela
+  testsviten har 61 kända fel, som förut.

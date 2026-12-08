@@ -82,9 +82,12 @@ const gravity=[
  ['4.1231',Math.sqrt(G*5*8/2e-9)],['4.1232',1.5e-4*2000**2/(G*600)],['4.1233',3**2],['4.1234',G*5.97e24*7.35e22/3.84e8**2],
  ['4.1235',g*2/1.5**2],['4.1236',(Math.sqrt(G*5.97e24/9)-6.371e6)/1000],['4.1237',(5.97e24/6.371e6**2)/(1.989e30/1.496e11**2)],
  ['4.1238',3600*(6371/(6371+6000))**2],['4.1239',Math.sqrt(1/G)],
+ // mängdträning 2026-12-08 (tools/mangd_2026_12_04/fy1_gravitation.py); flervalen 4.1380, 4.1381 och 4.1383 räknas inte
+ ['4.1377',15],['4.1378',36/3**2],['4.1379',(Math.SQRT2-1)*6371],['4.1382',G*70*1e12/2e3**2],
+ ['4.1384',(500/2**2)/(1000/4**2)],['4.1385',6371],['4.1386',Math.sqrt(G*5.97e24*800/2e3)],
 ];
 for(const[area,cases]of [['fjadrar',springs],['gravitation',gravity]])test(`Kapitel 4 ${area}: varje numeriskt svar kontrolleras från uppgiftens givna värden`,()=>{
- const tasks=c.window.BANK.filter(x=>x.kap===4&&x.omr===area&&x.rättSvar!=null);assert.equal(new Set(cases.map(x=>x[0])).size,tasks.length);
+ const tasks=c.window.BANK.filter(x=>x.kap===4&&x.omr===area&&x.rättSvar!=null&&x.svarstyp!=='alternativ');assert.equal(new Set(cases.map(x=>x[0])).size,tasks.length);
  for(const[id,expect]of cases){const t=q(id),a=Array.isArray(expect)?expect:[expect],b=Array.isArray(t.rättSvar)?t.rättSvar:[t.rättSvar];assert.equal(a.length,b.length,id);
  a.forEach((v,i)=>{const tol=Array.isArray(t.tolerans)?t.tolerans[i]:t.tolerans;assert.ok(Math.abs(v-b[i])<=(tol||0)+Number.EPSILON*16*Math.max(Math.abs(v),Math.abs(b[i])),`${id} del ${i}: ${v} jämfört med ${b[i]}`);});}
 });

@@ -2154,3 +2154,30 @@ test('Fy1 medelhastighet: 2.381–2.390, sju på nivå 1 och tre på nivå 2 (20
   assert.equal(ratt('2.383'), 'Cleo');
   assert.equal(ratt('2.387'), 'Cyklisten');
 });
+
+test('Fy1 gravitation: 4.1377–4.1386, sju på nivå 1 och tre på nivå 2 (2026-12-08)', () => {
+  const qg = (id) => FY1.find((x) => x.id === id && x.omr === 'gravitation');
+  const niva = { 1: 0, 2: 0 };
+  for (let n = 1377; n <= 1386; n++) {
+    const q = qg(`4.${n}`);
+    assert.ok(q, `4.${n}`);
+    niva[q.traningsniva]++;
+  }
+  assert.deepEqual(niva, { 1: 7, 2: 3 });
+  for (const id of ['4.1377', '4.1379', '4.1382', '4.1383', '4.1384']) assert.match(qg(id).t, /<svg/, id);
+  for (const id of ['4.1378', '4.1381']) assert.match(qg(id).t, /<table class="data">/, id);
+  // Jordens massa och radie är tabellvärden och står bara i Kunskapsgymmets instruktion.
+  for (const id of ['4.1385', '4.1386']) {
+    assert.doesNotMatch(qg(id).t, /6 371|5,97/, id);
+    assert.match(qg(id).kgInstruktion, /6 371 km/, id);
+  }
+  assert.equal(qg('4.1377').rättSvar, 15);
+  assert.equal(qg('4.1378').svarEnhet, 'nN');
+  assert.ok(Math.abs(qg('4.1384').rättSvar - 2) < 1e-9);
+  // Grafens rutnät får inte vara ljust (felrapport 2026-12-01).
+  assert.doesNotMatch(qg('4.1379').t, /#e3e9f0/i);
+  const ratt = (id) => qg(id).alternativ.find((a) => a.ratt).txt;
+  assert.match(ratt('4.1380'), /^Massan är 80 kg/);
+  assert.equal(ratt('4.1381'), 'Par 3');
+  assert.equal(ratt('4.1383'), 'I punkt A');
+});
