@@ -2160,3 +2160,32 @@ Kontroller:
 - `fysik1-kollisioner.test.js` räknar numeriska kort (116 → 123) och kontrollerade slutsvar (158 → 165), och det har
   sju nya oberoende fall.
 - Regressionstest: ”Fy1 kollisioner: 5.838–5.847, sex på nivå 1 och fyra på nivå 2 (2026-12-08)”.
+
+## Fy1 v–t-diagram (vt_diagram), 2026-12-08
+
+Området hade 51 kort på nivå 1–2 men bara 15 på nivå 1. Modulen `tools/mangd_2026_12_04/fy1_vt_diagram.py` ger tio kort,
+alla med figur, varav sju på nivå 1. Sammanhangen är nya, och två flerval visar flera små diagram där eleven känner
+igen en rörelse.
+
+| Id | Sammanhang | Nivå | Svar |
+|---|---|---:|---|
+| 3.899 | Fyra små diagram: vilket visar konstant fart? (flerval) | 1 | B |
+| 3.900 | Tåget som står stilla, startar och kör jämnt: vilket diagram? (flerval) | 1 | A |
+| 3.901 | Resväska på ett rullband, area av rektangel | 1 | 30 m |
+| 3.902 | Drönare som lyfter, lutningen | 1 | 2,0 m/s² |
+| 3.903 | Kundvagn som rullar och stannar, area av triangel | 1 | 1,8 m |
+| 3.904 | Hästens högsta fart: hur länge? | 1 | 20 s |
+| 3.905 | Två löpare: vem accelererar mest? (flerval) | 1 | A |
+| 3.906 | Tunnelbana mellan två stationer, tre delytor | 2 | 640 m |
+| 3.907 | Sprinterns medelfart ur arean | 2 | 8,3 m/s |
+| 3.908 | Flygplan som taxar, farten i km/h | 2 | 0,50 m/s² |
+
+Området har nu 61 kort på nivå 1–2, varav 22 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `konstigt.py` och `kvar.py fy1 omr:vt_diagram` har inga anmärkningar. Breddkontrollen
+  hittade två formler på samma rad i 3.905, som nu står på var sin rad.
+- Flygplanets 36 km/h låg först mellan stödlinjerna. Axeln har nu steget 12 km/h.
+- SVG-granskningen hittade att etiketten B i 3.905 krockade med en stödlinje. Den står nu mellan linjerna.
+- `fysik1-kapitel3.test.js` räknar de sju numeriska korten oberoende (49 → 56 för vt_diagram).
+- Regressionstest: ”Fy1 v–t-diagram: 3.899–3.908, sju på nivå 1 och tre på nivå 2, alla med figur (2026-12-08)”.

@@ -2459,3 +2459,23 @@ test('Fy1 kollisioner: 5.838–5.847, sex på nivå 1 och fyra på nivå 2 (2026
   assert.match(ratt('5.843'), /^Stålkulans stöt är nästan elastisk/);
   assert.match(ratt('5.845'), /^Ja, rörelseenergin är 6,0 J/);
 });
+
+test('Fy1 v–t-diagram: 3.899–3.908, sju på nivå 1 och tre på nivå 2, alla med figur (2026-12-08)', () => {
+  const qb = (id) => FY1.find((x) => x.id === id && x.omr === 'vt_diagram');
+  const niva = { 1: 0, 2: 0 };
+  for (let n = 899; n <= 908; n++) {
+    const id = `3.${n}`;
+    const q = qb(id);
+    assert.ok(q, id);
+    niva[q.traningsniva]++;
+    assert.match(q.t, /<svg/, id);
+  }
+  assert.deepEqual(niva, { 1: 7, 2: 3 });
+  assert.equal(qb('3.901').rättSvar, 30);
+  assert.equal(qb('3.906').rättSvar, 637.5);
+  assert.equal(qb('3.908').rättSvar, 0.5);
+  const ratt = (id) => qb(id).alternativ.find((a) => a.ratt).txt;
+  assert.equal(ratt('3.899'), 'B');
+  assert.equal(ratt('3.900'), 'A');
+  assert.equal(ratt('3.905'), 'A');
+});
