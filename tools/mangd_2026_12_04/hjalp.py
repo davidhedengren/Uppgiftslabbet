@@ -4,8 +4,30 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from ma1_vvs_algebra.hjalp import Alt, M, Num, P, S, facit_html  # noqa: E402,F401
+from ma1_vvs_algebra.hjalp import Alt, M, Num, P, S  # noqa: E402,F401
 from ma1_vvs_algebra.hjalp import Flera as _Flera  # noqa: E402
+
+
+def F(svg):
+    """En figur i ett facitsteg, t.ex. en graf med en avläst skärningspunkt (2026-12-08)."""
+    return ('f', svg)
+
+
+def facit_html(steg, svar):
+    """Som ma1_vvs_algebra.hjalp.facit_html, men raden ('f', svg) blir en <div class="facit-figur">, inte en <p>."""
+    ut = ['<div class="facit-v2 facit-stegvis"><ol class="facit-steglista" role="list">']
+    for st in steg:
+        ut.append(f'<li><p class="facit-rubrik">{st["rubrik"]}</p>')
+        for typ, x in st['rader']:
+            if typ == 'm':
+                ut.append(f'<div class="facit-matte">\\[{x}\\]</div>')
+            elif typ == 'f':
+                ut.append(f'<div class="facit-figur">{x}</div>')
+            else:
+                ut.append(f'<p>{x}</p>')
+        ut.append('</li>')
+    ut.append(f'</ol><p class="facit-svar"><strong>Svar:</strong> {svar}</p></div>')
+    return ''.join(ut)
 
 
 class Flera(_Flera):

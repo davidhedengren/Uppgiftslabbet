@@ -2835,3 +2835,29 @@ test('Fy1 kraftmoment: 4.1425–4.1433, sex på nivå 1 och tre på nivå 2 (202
   assert.equal(ratt('4.1426'), 'Den vänstra stolen');
   assert.equal(ratt('4.1427'), 'Punkten C');
 });
+
+test('Fy1 konstant acceleration: 3.937–3.945, sju på nivå 1 och två på nivå 2 (2026-12-08)', () => {
+  const qk = (id) => FY1.find((x) => x.id === id && x.omr === 'konstacc');
+  const niva = { 1: 0, 2: 0 };
+  for (let n = 937; n <= 945; n++) {
+    const id = `3.${n}`;
+    const q = qk(id);
+    assert.ok(q, id);
+    niva[q.traningsniva]++;
+    assert.doesNotMatch(q.t.replace(/<svg[\s\S]*?<\/svg>/g, ''), /9,82|[Pp]ositiva? riktning|från vila|Svara |Avrunda|likformig/, id);
+    assert.match(q.s, /<p class="facit-rubrik">[^<]*\\\([^<]*\\\)/, id);
+    assert.doesNotMatch(q.s, /<p\b[^>]*>(?:(?!<\/p>)[\s\S])*<(?:div|svg)\b/, id);
+  }
+  assert.deepEqual(niva, { 1: 7, 2: 2 });
+  for (const id of ['3.937', '3.943', '3.945']) assert.match(qk(id).t, /<svg/, id);
+  // Ikappkörningen är en andragradsekvation: grafisk lösning i facit (figur i en egen div) och pq-formeln som alternativ.
+  const ikapp = qk('3.945');
+  assert.equal(ikapp.familj, 'Möte och ikapp');
+  assert.equal(ikapp.geogebra, true);
+  assert.match(ikapp.s, /<div class="facit-figur"><svg/);
+  assert.match(ikapp.s, /pq-formeln/);
+  assert.equal(ikapp.rättSvar, 10);
+  // Tidlösa formeln och bromssträckan fick kort på nivå 1.
+  assert.equal(['3.937', '3.938'].filter((id) => qk(id).familj === 'Tidlösa formeln' && qk(id).traningsniva === 1).length, 2);
+  assert.equal(qk('3.943').alternativ.find((a) => a.ratt).txt, 'Båda slår i golvet samtidigt');
+});

@@ -26,7 +26,7 @@ test('Omskrivna konstacc-facit: steglista, formel i en rubrik och svarsrad',()=>
 });
 
 test('Hela området konstacc har nya facit (steglista med formelrubrik)',()=>{
-  const alla=B.filter(x=>x.omr==='konstacc');assert.equal(alla.length,147); // 137 + tio nivå 1-kort 2026-12-08 (3.909–3.918)
+  const alla=B.filter(x=>x.omr==='konstacc');assert.equal(alla.length,156); // 137 + tio nivå 1-kort 2026-12-08 (3.909–3.918) + nio kort 2026-12-08 (3.937–3.945)
   for(const t of alla)assert.match(t.s,/facit-steglista/,t.id);
   assert.doesNotMatch(q('3.120').spelDelar[2].s,/None/);
 });

@@ -2631,3 +2631,39 @@ Kontroller:
 - `fysik1-moment.test.js` räknar de sju numeriska korten oberoende (66 → 73 uppgifter, 101 → 108 kontrollerade slutsvar).
 - SVG-granskningen har inga anmärkningar på 4.1425–4.1433. Hela testsviten har samma 61 baslinjefel som förut.
 - Regressionstest: ”Fy1 kraftmoment: 4.1425–4.1433, sex på nivå 1 och tre på nivå 2 (2026-12-08)”.
+
+## Fy1 Rörelse med konstant acceleration (konstacc), andra omgången, 2026-12-08
+
+Området hade 14 kort på nivå 1, det lägsta i Fy1. Första omgången (3.909–3.918) gav mest kort om hastighetsformeln. Modulen
+`tools/mangd_2026_12_04/fy1_konstacc_2.py` ger nio kort, sju på nivå 1 och två på nivå 2, och fyller på de delmoment som hade
+minst på nivå 1: tidlösa formeln, reaktions- och bromssträcka och möte och ikapp. Facit följer
+`agent/FY1_KONSTACC_FACIT_2026-11-04.md`. Ikappkörningen leder till en andragradsekvation och löses grafiskt i facit (graferna
+\(s=20t\) och \(s=2t^2\) med skärningspunkten markerad), med pq-formeln som alternativ och `geogebra: true`. Tre kort har en
+figur i uppgiften. De andra är korta textuppgifter med en formel, och där tillför en bild inget.
+
+| Id | Sammanhang | Formel | Nivå | Svar |
+|---|---|---|---:|---|
+| 3.937 | Skidåkare i en backe | \(v^2=v_0^2+2as\) | 1 | 1,0 m/s² |
+| 3.938 | Pil i en pilbåge | \(v^2=v_0^2+2as\) | 1 | 3000 m/s² |
+| 3.939 | Reaktionstid ur en sträcka | \(s=vt\) | 1 | 0,80 s |
+| 3.940 | Moped som bromsar | \(v^2=v_0^2+2as\) | 1 | 10 m |
+| 3.941 | Bil på en påfart | \(s=\frac{v_0+v}{2}t\) | 1 | 120 m |
+| 3.942 | Flygplan på startbanan | \(s=v_0t+\frac{at^2}{2}\) | 1 | 900 m |
+| 3.943 | Två kulor som släpps samtidigt (flerval) | \(a=g\) | 1 | samtidigt |
+| 3.944 | Boll som kastas rakt upp | \(v^2=v_0^2+2as\) | 2 | 4,9 m |
+| 3.945 | Polisbil som kör ikapp en bil | grafisk lösning, pq-formeln | 2 | 10 s |
+
+Området har nu 86 kort på nivå 1–2, varav 21 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `konstigt.py` och `kvar.py fy1 omr:konstacc` har inga anmärkningar på de nya korten.
+- Grafen i ikappkortets facit låg först i en `<p>`, och validatorn fick en INFO-anmärkning till (SUSPECT_HTML). Mängdträningens
+  `hjalp.py` har nu en egen `facit_html` med radtypen `F(svg)`, som ger `<div class="facit-figur">`. Den ger exakt samma facit
+  som förut för alla andra rader (kontrollerat).
+- 3.939 hade en givet-rad som var för bred i mobilvisning. Den är kortare nu. Skidbacken fick en måttlinje längs backen för 30 m.
+- Självrättningen prövades: ”3,0·10^3 m/s^2” och ”3 km/s^2” godtas i 3.938, ”4,89” och ”4,90” i 3.944 (g = 9,82 eller 9,81),
+  medan 1500 m/s² (glömd tvåa) och 5 s (halva tiden) underkänns.
+- `fysik1-kapitel3.test.js` räknar de åtta numeriska korten oberoende (118 → 126), och `fysik1-konstacc-facit-2026-11-04.test.js`
+  räknar 156 kort med nya facit.
+- SVG-granskningen fann först att etiketterna i facitgrafen till 3.945 korsade rutnätet. De heter nu ”bil”, ”polis” och ”t = 10” och står i tomma rutor. SVG-granskningen är nu ren för 3.937–3.945. Hela testsviten har samma 61 baslinjefel som förut.
+- Regressionstest: ”Fy1 konstant acceleration: 3.937–3.945, sju på nivå 1 och två på nivå 2 (2026-12-08)”.
