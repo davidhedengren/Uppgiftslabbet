@@ -2411,3 +2411,31 @@ test('Fy1 sönderfall: 9.895–9.904, sex på nivå 1 och fyra på nivå 2 (2026
   assert.equal(ratt('9.899'), 'Med beta-plus');
   assert.match(ratt('9.901'), /antineutrino/);
 });
+
+test('Fy1 Coulombs lag: 8.896–8.905, åtta på nivå 1 och två på nivå 2 (2026-12-08)', () => {
+  const qb = (id) => FY1.find((x) => x.id === id && x.omr === 'coulomb');
+  const niva = { 1: 0, 2: 0 };
+  for (let n = 896; n <= 905; n++) {
+    const q = qb(`8.${n}`);
+    assert.ok(q, `8.${n}`);
+    niva[q.traningsniva]++;
+    assert.doesNotMatch(q.t, /8,99|1,602|9,82|kondensator/, `8.${n}`);
+  }
+  assert.deepEqual(niva, { 1: 8, 2: 2 });
+  for (const id of ['8.896', '8.897', '8.898', '8.902', '8.903', '8.904', '8.905']) assert.match(qb(id).t, /<svg/, id);
+  // Oberoende beräkningar, både med k = 8,99·10⁹ och 9,0·10⁹ samt g = 9,81 och 9,82.
+  const near = (id, v) => { const q = qb(id); assert.ok(Math.abs(q.rättSvar - v) <= q.tolerans, `${id}: ${v} / ${q.rättSvar}`); };
+  for (const k of [8.99e9, 9.0e9]) {
+    near('8.902', k * 2.0e-6 * 5.0e-6 / 0.30 ** 2);
+    near('8.904', k * (4.0e-9 + 2.0e-9) * 1.0e-9 / 0.03 ** 2);
+    for (const g of [9.81, 9.82]) near('8.905', 0.05 * Math.sqrt(1.0e-3 * g / k));
+  }
+  for (const e of [1.602e-19, 1.6e-19]) near('8.900', 3.2e-9 / e);
+  near('8.901', 0.36 / 9);
+  near('8.903', 3.0 - 1.0);
+  const ratt = (id) => qb(id).alternativ.find((a) => a.ratt).txt;
+  assert.equal(ratt('8.896'), 'Par 1 och par 3');
+  assert.equal(ratt('8.897'), 'Bild 1');
+  assert.match(ratt('8.898'), /samma slag/);
+  assert.match(ratt('8.899'), /jämnas ut/);
+});

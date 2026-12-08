@@ -2095,3 +2095,33 @@ Kontroller:
   1,37 MeV, och fosfor-32 har den största betaenergin 1,71 MeV.
 - `fysik1-sonderfall.test.js` räknar 9.896, 9.902 och 9.903 oberoende.
 - Regressionstest: ”Fy1 sönderfall: 9.895–9.904, sex på nivå 1 och fyra på nivå 2 (2026-12-08)”.
+
+## Fy1 Coulombs lag (coulomb), 2026-12-08
+
+Området hade 49 kort på nivå 1–2 men bara 6 på nivå 1, och de flesta var Coulombs lag med två kulor och omräkning av nC
+och cm. Modulen `tools/mangd_2026_12_04/fy1_coulomb.py` ger åtta grundkort på nivå 1 och två på nivå 2, sju med figur.
+Inga kondensatorer ingår (användarbeslut). Konstanterna k, e och g står inte i texten.
+
+| Id | Sammanhang | Nivå | Svar |
+|---|---|---:|---|
+| 8.896 | Tre par av laddade kulor: vilka stöter bort varandra? (flerval, figur) | 1 | par 1 och par 3 |
+| 8.897 | Kraftpilar på +2 nC och −6 nC, tre elevers bilder (flerval, figur) | 1 | bild 1, lika långa pilar mot varandra |
+| 8.898 | Elektroskopets blad slår ut (flerval, figur) | 1 | samma slags laddning, stöter bort varandra |
+| 8.899 | Stöten från dörrhandtaget (flerval) | 1 | laddningen jämnas ut |
+| 8.900 | Extra elektroner i en kam med −3,2 nC | 1 | 2,0·10¹⁰ |
+| 8.901 | Ballonger som flyttas till tre gånger avståndet | 1 | 0,040 mN |
+| 8.902 | Coulombs lag för +2,0 µC och +5,0 µC på 0,30 m (figur) | 1 | 1,0 N |
+| 8.903 | Resulterande kraft ur två motriktade pilar (figur) | 1 | 2,0 mN |
+| 8.904 | Laddning mellan en positiv och en negativ laddning (figur) | 2 | 6,0·10⁻⁵ N |
+| 8.905 | Kula som svävar 5,0 cm ovanför en annan (figur) | 2 | 5,2·10⁻⁸ C |
+
+Området har nu 59 kort på nivå 1–2, varav 14 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn och `kvar.py fy1 omr:coulomb` har inga anmärkningar. `konstigt.py` läser inte upphöjda
+  tiopotenser (¹⁰), så svarsraderna i 8.900 och 8.904 skrivs med KaTeX.
+- Elektroskopets laddade stav stack först ut ur bilden och nådde inte kulan. I bild 2 i 8.897 gick pilarna in i
+  varandra. Breddkontrollen hittade för breda formelrader i 8.904, som nu är delade. I 8.905 står Coulombs lag i
+  rubriken där den används.
+- Regressionstestet räknar 8.900–8.905 oberoende med k = 8,99·10⁹ och 9,0·10⁹, e = 1,602·10⁻¹⁹ och 1,6·10⁻¹⁹ samt
+  g = 9,81 och 9,82: ”Fy1 Coulombs lag: 8.896–8.905, åtta på nivå 1 och två på nivå 2 (2026-12-08)”.
