@@ -2667,3 +2667,34 @@ Kontroller:
   räknar 156 kort med nya facit.
 - SVG-granskningen fann först att etiketterna i facitgrafen till 3.945 korsade rutnätet. De heter nu ”bil”, ”polis” och ”t = 10” och står i tomma rutor. SVG-granskningen är nu ren för 3.937–3.945. Hela testsviten har samma 61 baslinjefel som förut.
 - Regressionstest: ”Fy1 konstant acceleration: 3.937–3.945, sju på nivå 1 och två på nivå 2 (2026-12-08)”.
+
+## Fy1 Effekt och verkningsgrad (effekt), 2026-12-08
+
+Området hade 20 kort på nivå 1, och de flesta var en ren insättning om ”en maskin” eller ”en motor”. Modulen
+`tools/mangd_2026_12_04/fy1_effekt.py` ger nio kort, sju på nivå 1 och två på nivå 2, i de fyra stora delmomenten. Sammanhangen
+är vardagliga, och fem kort har en figur. Facit följer `agent/FACITMALL.md`: givet och sökt, formeln i en rubrik och en svarsrad.
+
+| Id | Sammanhang | Formel | Nivå | Svar |
+|---|---|---|---:|---|
+| 5.867 | Mixer | \(E=P\cdot t\) | 1 | 15 000 J |
+| 5.868 | Två kranar som lyfter samma last (flerval) | \(P=W/t\) | 1 | A har dubbelt så stor effekt |
+| 5.869 | Cyklist | \(P=F\cdot v\) | 1 | 50 N |
+| 5.870 | Tåg | \(P=F\cdot v\) | 1 | 2,0 MW |
+| 5.871 | Två lampor i ett stapeldiagram (flerval) | \(\eta=P_\text{nyttig}/P_\text{tillförd}\) | 1 | lampa B |
+| 5.872 | Solcellspanel | \(\eta=P_\text{nyttig}/P_\text{tillförd}\) | 1 | 20 % |
+| 5.873 | Elbil som laddas | \(E=P\cdot t\) | 1 | 44 kWh |
+| 5.874 | Noor springer uppför en trappa | \(W=F_g h\), \(P=W/t\) | 2 | 480 W |
+| 5.875 | Vad det kostar att bada bastu | \(E=P\cdot t\) | 2 | 18 kr |
+
+Området har nu 68 kort på nivå 1–2, varav 27 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `konstigt.py` och `kvar.py fy1 omr:effekt` har inga anmärkningar på de nya korten.
+- Byggspärren stoppade ”En elev” i trappfigurens beskrivning och en kgInstruktion som upprepade svarsenheten %. Svarsenheterna
+  MW och kWh står i frågorna (”Hur många megawatt …”, ”Hur många kWh …”) i stället för som svarsinstruktion.
+- Självrättningen prövades: ”15 kJ”, ”2000000 W” och ”18 kr” godtas, medan 500 J, 2000 MW och 9 kr underkänns.
+- `fysik1-effekt.test.js` räknar de sju numeriska korten oberoende. Testets första del var rött redan före omgången och är det
+  fortfarande: 2.209, 2.29 och 2.362 saknar oberoende beräkning, och 5.272 har `rättSvar` 402,23 medan facit avrundar nedåt till
+  402 kg. Det är äldre innehåll som inte ändras här. Slutsvarskontrollen (198 → 205) går igenom.
+- SVG-granskningen har inga anmärkningar på 5.867–5.875. Hela testsviten har samma 61 baslinjefel som förut.
+- Regressionstest: ”Fy1 effekt: 5.867–5.875, sju på nivå 1 och två på nivå 2 (2026-12-08)”.

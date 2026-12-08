@@ -2861,3 +2861,24 @@ test('Fy1 konstant acceleration: 3.937–3.945, sju på nivå 1 och två på niv
   assert.equal(['3.937', '3.938'].filter((id) => qk(id).familj === 'Tidlösa formeln' && qk(id).traningsniva === 1).length, 2);
   assert.equal(qk('3.943').alternativ.find((a) => a.ratt).txt, 'Båda slår i golvet samtidigt');
 });
+
+test('Fy1 effekt: 5.867–5.875, sju på nivå 1 och två på nivå 2 (2026-12-08)', () => {
+  const qe = (id) => FY1.find((x) => x.id === id && x.omr === 'effekt');
+  const niva = { 1: 0, 2: 0 };
+  for (let n = 867; n <= 875; n++) {
+    const id = `5.${n}`;
+    const q = qe(id);
+    assert.ok(q, id);
+    niva[q.traningsniva]++;
+    assert.doesNotMatch(q.t.replace(/<svg[\s\S]*?<\/svg>/g, ''), /9,82|Svara |Avrunda|[Ee]n maskin|[Ee]n elev/, id);
+    assert.match(q.s, /<p class="facit-rubrik">[^<]*\\\([^<]*\\\)/, id);
+  }
+  assert.deepEqual(niva, { 1: 7, 2: 2 });
+  for (const id of ['5.868', '5.869', '5.871', '5.872', '5.874']) assert.match(qe(id).t, /<svg/, id);
+  assert.equal(qe('5.867').rättSvar, 15000);
+  assert.equal(qe('5.872').svarEnhet, '%');
+  assert.equal(qe('5.875').rättSvar, 18);
+  const ratt = (id) => qe(id).alternativ.find((a) => a.ratt).txt;
+  assert.equal(ratt('5.868'), 'Kran A har dubbelt så stor effekt som kran B');
+  assert.equal(ratt('5.871'), 'Lampa B');
+});
