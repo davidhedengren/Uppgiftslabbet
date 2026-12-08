@@ -2132,3 +2132,25 @@ test('Fy1 acceleration: 3.889–3.898, sju på nivå 1 och tre på nivå 2 (2026
   assert.equal(ratt('3.895'), 'Farten minskar');
   assert.equal(ratt('3.896'), 'Positivt');
 });
+
+test('Fy1 medelhastighet: 2.381–2.390, sju på nivå 1 och tre på nivå 2 (2026-12-08)', () => {
+  const qm = (id) => FY1.find((x) => x.id === id && x.omr === 'medelhastighet');
+  const niva = { 1: 0, 2: 0 };
+  for (let n = 381; n <= 390; n++) {
+    const q = qm(`2.${n}`);
+    assert.ok(q, `2.${n}`);
+    assert.equal(q.miniräknare, true, q.id);
+    niva[q.traningsniva]++;
+  }
+  assert.deepEqual(niva, { 1: 7, 2: 3 });
+  for (const id of ['2.381', '2.386', '2.388', '2.389', '2.390']) assert.match(qm(id).t, /<svg/, id);
+  assert.match(qm('2.383').t, /<table/);
+  // Ljudets fart är ett tabellvärde och står bara i Kunskapsgymmets instruktion.
+  assert.doesNotMatch(qm('2.384').t, /340/);
+  assert.match(qm('2.384').kgInstruktion, /340 m\/s/);
+  assert.equal(qm('2.389').rättSvar, 30);
+  assert.ok(Math.abs(qm('2.390').rättSvar - 4 / 6) < 1e-9);
+  const ratt = (id) => qm(id).alternativ.find((a) => a.ratt).txt;
+  assert.equal(ratt('2.383'), 'Cleo');
+  assert.equal(ratt('2.387'), 'Cyklisten');
+});

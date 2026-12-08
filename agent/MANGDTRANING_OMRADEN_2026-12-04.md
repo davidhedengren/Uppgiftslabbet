@@ -1694,3 +1694,35 @@ Kontroller:
   tre gånger deras tyngd.
 - `fysik1-kapitel3.test.js` räknar om de sju nya talkorten. Regressionstest: ”Fy1 acceleration: 3.889–3.898, sju på nivå 1 och
   tre på nivå 2 (2026-12-08)”. Hela testsviten har 60 kända fel, som förut.
+
+## Fy1 Medelhastighet (medelhastighet), 2026-12-08
+
+Området hade 44 kort på nivå 1–2, varav 16 på nivå 1. De flesta var textuppgifter med bil, tåg eller löpare. Modulen
+`tools/mangd_2026_12_04/fy1_medelhastighet.py` lägger till tio kort, sju på nivå 1, med fem figurer och en tabell.
+
+| Id | Sammanhang | Nivå | Svar |
+|---|---|---:|---|
+| 2.381 | Emmas löparapp visar distans och tid (figur) | 1 | 11 km/h |
+| 2.382 | Snigel som kryper 12 cm på en minut | 1 | 0,20 cm/s |
+| 2.383 | Fyra löpare i en tabell: högst medelfart (flerval) | 1 | Cleo |
+| 2.384 | Åskan: blixt och muller 6,0 s senare | 1 | 2,0 km |
+| 2.385 | Sköldpaddan på 2,0 minuter | 1 | 30 m |
+| 2.386 | Amirs cykeltur, klockan vid start och framme (figur) | 1 | 18 km/h |
+| 2.387 | Moped i 36 km/h eller cyklist i 12 m/s (flerval) | 1 | cyklisten |
+| 2.388 | Vägen till badplatsen på en karta i skala 1 : 50 000 (figur) | 2 | 4,5 km/h |
+| 2.389 | Resenär som går på ett rullband (figur) | 2 | 30 s |
+| 2.390 | Biet som flyger en krokig väg: medelhastighet och medelfart (figur) | 2 | 0,67 m/s |
+
+Området har nu 54 kort på nivå 1–2, varav 23 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `konstigt.py`, `kvar.py`, breddkontrollen och SVG-granskningen har inga anmärkningar.
+- Två figurer justerades efter första renderingen. Biets streckade väg gick ovanför bilden, och ”9,0 km” låg på mätlinjen i
+  klockfiguren. SVG-granskningen hittade sedan att ”blomma A” låg på rutnätets nedersta linje, så etiketterna står nu under
+  rutnätet. Rutnätet har färgen #BDB9C2 enligt `felrapporter-ul-2026-12-01-uppfoljning.test.js` (inga ljusa rutnät i Fy1).
+- Området kräver `miniräknare: true` på alla kort, så de fem kort som först saknade räknare fick den.
+- Ljudets fart (340 m/s) i 2.384 står bara i `kgInstruktion`.
+- `fysik1-medelhastighet-facit-2026-11-04.test.js` räknar nu 103 kort och kontrollerar de åtta nya talnycklarna. Regressionstest:
+  ”Fy1 medelhastighet: 2.381–2.390, sju på nivå 1 och tre på nivå 2 (2026-12-08)”.
+  Hela testsviten har 61 kända fel. De två nya (`ai-nivaer-2026-11-11` och `mato2-4322-2026-10-27`) gäller AI-banken
+  (4.96–4.111 saknar `spelDelar`) och Ma4 och kommer från en annan sessions ändringar, inte från denna omgång.
