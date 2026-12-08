@@ -1759,3 +1759,34 @@ Kontroller:
 - `fysik1-kapitel4.test.js` räknar om de sju nya talkorten och hoppar nu över flerval (`svarstyp: 'alternativ'`), som i
   testet för newton1. Regressionstest: ”Fy1 gravitation: 4.1377–4.1386, sju på nivå 1 och tre på nivå 2 (2026-12-08)”. Hela
   testsviten har 61 kända fel, som förut.
+
+## Fy1 Fusion (fusion), 2026-12-08
+
+Området hade 38 kort på nivå 1–2, varav 17 på nivå 1, men ingen figur och ingen tabell. De flesta frågade efter
+massminskning eller frigjord energi i en reaktionsformel. Modulen `tools/mangd_2026_12_04/fy1_fusion.py` lägger till tio
+kort, sju på nivå 1, med två figurer och två tabeller.
+
+| Id | Sammanhang | Nivå | Svar |
+|---|---|---:|---|
+| 9.825 | Bindningsenergikurvan: för vilka kärnor ger fusion energi? (figur, flerval) | 1 | de lätta kärnorna |
+| 9.826 | Vad håller ihop plasmat i solen? (flerval) | 1 | gravitationen |
+| 9.827 | Tokamak: varför får plasmat inte ligga mot väggarna? (figur, flerval) | 1 | väggarna kyler plasmat och skadas |
+| 9.828 | Energi per kilogram för stenkol, uran och fusionsbränsle (tabell) | 1 | \(1{,}1\cdot10^{7}\) gånger |
+| 9.829 | JET:s rekord 2021: 59 MJ på 5,0 s | 1 | 12 MW |
+| 9.830 | Solens utstrålade energi på en timme | 1 | \(1{,}4\cdot10^{30}\) J |
+| 9.831 | Laserförsöket i USA 2022: 3,15 MJ ut, 2,05 MJ in | 1 | 1,5 gånger |
+| 9.832 | Bindningsenergi per nukleon i en tabell: två deuteriumkärnor blir helium-4 | 2 | 24 MeV |
+| 9.833 | Antal D–T-reaktioner per sekund i ett kraftverk på 500 MW | 2 | \(1{,}8\cdot10^{20}\) |
+| 9.834 | Deuterium i en liter havsvatten jämfört med bensin | 2 | 340 liter |
+
+Området har nu 48 kort på nivå 1–2, varav 24 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `konstigt.py`, `kvar.py`, breddkontrollen och SVG-granskningen har inga anmärkningar.
+- Etiketten ”helium-4” i bindningsenergikurvan låg först på kurvans branta del och sedan på en rutnätslinje. Den behövs
+  inte för frågan och är borttagen. Grafens rutnät är mörkt (#A29EA8) och axelnamnen står utanför rutnätet.
+- Facit i 9.834 avrundade först energin till \(1{,}2\cdot10^{10}\) J och räknade sedan med \(1{,}16\cdot10^{10}\) J. Båda
+  stegen har nu \(1{,}16\cdot10^{10}\) J.
+- Elementarladdningen i 9.833 står bara i facit och slås upp i formelsamlingen.
+- `fysik1-fusion.test.js` räknar om de sju nya talkorten. Regressionstest: ”Fy1 fusion: 9.825–9.834, sju på nivå 1 och tre
+  på nivå 2 (2026-12-08)”.

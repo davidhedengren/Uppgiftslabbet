@@ -2181,3 +2181,25 @@ test('Fy1 gravitation: 4.1377–4.1386, sju på nivå 1 och tre på nivå 2 (202
   assert.equal(ratt('4.1381'), 'Par 3');
   assert.equal(ratt('4.1383'), 'I punkt A');
 });
+
+test('Fy1 fusion: 9.825–9.834, sju på nivå 1 och tre på nivå 2 (2026-12-08)', () => {
+  const qf = (id) => FY1.find((x) => x.id === id && x.omr === 'fusion');
+  const niva = { 1: 0, 2: 0 };
+  for (let n = 825; n <= 834; n++) {
+    const q = qf(`9.${n}`);
+    assert.ok(q, `9.${n}`);
+    niva[q.traningsniva]++;
+  }
+  assert.deepEqual(niva, { 1: 7, 2: 3 });
+  // Området hade ingen figur och ingen tabell på nivå 1–2.
+  for (const id of ['9.825', '9.827']) assert.match(qf(id).t, /<svg/, id);
+  for (const id of ['9.828', '9.832']) assert.match(qf(id).t, /<table class="data">/, id);
+  assert.doesNotMatch(qf('9.825').t, /#e3e9f0/i);
+  // Elementarladdningen slås upp i formelsamlingen och står inte i frågan.
+  assert.doesNotMatch(qf('9.833').t, /1,602/);
+  assert.equal(qf('9.829').svarEnhet, 'MW');
+  const ratt = (id) => qf(id).alternativ.find((a) => a.ratt).txt;
+  assert.match(ratt('9.825'), /^De lätta kärnorna/);
+  assert.match(ratt('9.826'), /^Gravitationen/);
+  assert.match(ratt('9.827'), /^Väggarna skulle kyla plasmat/);
+});
