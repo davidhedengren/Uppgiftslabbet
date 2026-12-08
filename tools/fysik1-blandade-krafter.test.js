@@ -48,11 +48,13 @@ const cases=[
  ["4.1283",8000*15/20+1200],["4.1284",5.0/(g*Math.sin(25*Math.PI/180))],["4.1285",500*15/10],["4.1286",80*(g+(50-6.0)/2.0)],
  ["4.1287",(600-55*g)/55*2.0],
  ["4.1367",80*6.0/4.0],["4.1369",500*(g+3.0/2.0)],["4.1370",0.20/0.25],["4.1371",3.0*2*2.0/2.0**2],["4.1374",19*(2*28/14)/14],
- ["4.1375",500*1200/(2*500)],["4.1376",1200*(20-8.0)/3.0]
+ ["4.1375",500*1200/(2*500)],["4.1376",1200*(20-8.0)/3.0],
+ // Andra omgången 2026-12-08 (fy1_blandat_kraft_2.py)
+ ["4.1387",(45-15)/30],["4.1390",400e3*0.25/1000],["4.1393",(80*9.82-250)/80],["4.1394",60e3*60**2/(2*900)/1000],["4.1395",(2500-500)/1000],["4.1396",[400+1000*20/10,400]]
 ];
 function check(id,expected){const t=q(id),want=Array.isArray(expected)?expected:[expected],got=Array.isArray(t.rättSvar)?t.rättSvar:[t.rättSvar];assert.equal(want.length,got.length,id);want.forEach((v,i)=>{const tol=Array.isArray(t.tolerans)?t.tolerans[i]:t.tolerans;assert.ok(Math.abs(v-got[i])<=tol+Number.EPSILON*32*Math.max(Math.abs(v),Math.abs(got[i])),`${id} del ${i}: ${v} jämfört med ${got[i]} ± ${tol}`);});}
-test('Blandade krafter: samtliga 61 numeriska uppgifter räknas självständigt',()=>{
- const tasks=c.window.BANK.filter(t=>t.kap===4&&t.omr==='blandat_kraft'&&(typeof t.rättSvar==='number'||Array.isArray(t.rättSvar)));assert.equal(tasks.length,61);assert.deepEqual(new Set(cases.map(x=>x[0])),new Set(tasks.map(x=>x.id)));for(const[id,v]of cases)check(id,v);
+test('Blandade krafter: samtliga 67 numeriska uppgifter räknas självständigt',()=>{
+ const tasks=c.window.BANK.filter(t=>t.kap===4&&t.omr==='blandat_kraft'&&(typeof t.rättSvar==='number'||Array.isArray(t.rättSvar)));assert.equal(tasks.length,67);assert.deepEqual(new Set(cases.map(x=>x[0])),new Set(tasks.map(x=>x.id)));for(const[id,v]of cases)check(id,v);
 });
 test('Självständiga kort använder sina egna givna data och rätt enheter',()=>{
  assert.equal(q('4.164').svarEnhet[1],'s');assert.equal(q('4.201').svarEnhet[2],'s');
@@ -62,16 +64,17 @@ test('Självständiga kort använder sina egna givna data och rätt enheter',()=
  assert.match(q('4.225').spelDelar[2].t,/48 m\/s²/);assert.match(q('4.284').spelDelar[3].s,/0\{,\}60/);
  for(const id of ['4.153','4.286'])assert.match(q(id).spelDelar[0].s,/\\d?frac\{\\Delta v\}\{\\Delta t\}/);
 });
-test('Alla 109 numeriska slutsvar i lösningsförslagen stämmer med beräkningarna',()=>{
+test('Alla 116 numeriska slutsvar i lösningsförslagen stämmer med beräkningarna',()=>{
  let checked=0;
  for(const[id,expected]of cases){const t=q(id),vs=Array.isArray(expected)?expected:[expected];
   vs.forEach((v,i)=>{const part=t.spelDelar?t.spelDelar[i]:t,cardId=t.spelDelar?id+String.fromCharCode(97+i):id;
-   const math=[...part.s.matchAll(/\\\[([\s\S]*?)\\\]/g)].map(x=>x[1]).join(' ');const hits=[...math.matchAll(/(?:\\approx|=)\s*([-+]?\d+(?:\{,\}\d+)?)(?:\\cdot10\^\{?([-+]?\d+)\}?)?/g)];
-   const last=hits.at(-1),shown=last?Number(last[1].replace('{,}','.'))*10**Number(last[2]||0):NaN;
+   const math=[...part.s.matchAll(/\\\[([\s\S]*?)\\\]/g)].map(x=>x[1]).join(' ');const hits=[...math.matchAll(/(?:\\approx|=)\s*([-+]?\d+(?:\\,\d{3})*(?:\{,\}\d+)?)(?:\\cdot10\^\{?([-+]?\d+)\}?)?/g)];
+   // Flera svar utan delkort (4.1396): de sista träffarna i facit, i svarens ordning.
+   const last=t.spelDelar?hits.at(-1):hits.at(i-vs.length),shown=last?Number(last[1].replace(/\\,/g,'').replace('{,}','.'))*10**Number(last[2]||0):NaN;
    const tol=Array.isArray(t.tolerans)?t.tolerans[i]:t.tolerans;
    assert.ok(Number.isFinite(shown),`Ingen kontrollerbar slutsiffra i ${cardId}`);
    assert.ok(Math.abs(shown-v)<=tol+Number.EPSILON*32*Math.max(Math.abs(v),Math.abs(shown)),`${cardId}: facit visar ${shown}, fysisk beräkning ${v} ± ${tol}`);checked++;
   });
  }
- assert.equal(checked,109);
+ assert.equal(checked,116);
 });

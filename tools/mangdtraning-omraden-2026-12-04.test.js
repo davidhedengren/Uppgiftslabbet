@@ -2369,3 +2369,23 @@ test('Fy1 blandat energi, andra omgången: 5.828–5.837, sex på nivå 1 och fy
   assert.match(ratt('5.832'), /^Kraften på föraren/);
   assert.equal(ratt('5.834'), '0 J');
 });
+
+test('Fy1 blandat kraft, andra omgången: 4.1387–4.1396, sex på nivå 1 och fyra på nivå 2 (2026-12-08)', () => {
+  const qb = (id) => FY1.find((x) => x.id === id && x.omr === 'blandat_kraft');
+  const niva = { 1: 0, 2: 0 };
+  for (let n = 1387; n <= 1396; n++) {
+    const q = qb(`4.${n}`);
+    assert.ok(q, `4.${n}`);
+    niva[q.traningsniva]++;
+  }
+  assert.deepEqual(niva, { 1: 6, 2: 4 });
+  for (const id of ['4.1387', '4.1389', '4.1396']) assert.match(qb(id).t, /<svg/, id);
+  assert.equal(qb('4.1387').rättSvar, 1.0);
+  assert.equal(qb('4.1394').rättSvar, 120);
+  assert.deepEqual([...qb('4.1396').rättSvar], [2400, 400]);
+  const ratt = (id) => qb(id).alternativ.find((a) => a.ratt).txt;
+  assert.match(ratt('4.1388'), /^Drivkraften är lika stor/);
+  assert.equal(ratt('4.1389'), 'Del B och del D');
+  assert.match(ratt('4.1391'), /^Klara trycker båten bakåt/);
+  assert.equal(ratt('4.1392'), 'De når marken samtidigt');
+});

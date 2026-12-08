@@ -2031,3 +2031,37 @@ Kontroller:
 - `fysik1-blandat-energi.test.js` räknar numeriska kort (63 → 69) och kontrollerade slutsvar (106 → 112), och det har sex
   nya oberoende fall. Testet kräver att svarsraden stämmer inom 1 %, så 5.836 och 5.837 svarar med tre siffror.
 - Regressionstest: ”Fy1 blandat energi, andra omgången: 5.828–5.837, sex på nivå 1 och fyra på nivå 2 (2026-12-08)”.
+
+## Fy1 Blandat – rörelse och kraft (blandat_kraft), andra omgången, 2026-12-08
+
+Området hade 33 kort på nivå 1–2, varav 14 på nivå 1, och var det tunnaste i Fy1. Många kort handlade om vagnar och
+hissar. Modulen heter `fy1_blandat_kraft_2.py`, eftersom `fy1_blandat_kraft.py` är första omgången (4.1367–4.1376).
+g = 9,82 m/s².
+
+| Id | Sammanhang | Nivå | Svar |
+|---|---|---:|---|
+| 4.1387 | Hunden som drar en pulka, dragkraft och friktion (figur) | 1 | 1,0 m/s² |
+| 4.1388 | Bil med konstant fart på motorvägen (flerval) | 1 | drivkraften = motståndskrafterna |
+| 4.1389 | Fallskärmshopparens v–t-diagram: när är luftmotståndet lika stort som tyngdkraften? (flerval, figur) | 1 | del B och del D |
+| 4.1390 | Godståg på 400 ton som startar | 1 | 100 kN |
+| 4.1391 | Hopp från en båt upp på bryggan, Newtons tredje lag (flerval) | 1 | Klara trycker båten bakåt |
+| 4.1392 | En tung och en lätt kula släpps samtidigt (flerval) | 1 | samtidigt |
+| 4.1393 | Fallskärmshopparens acceleration vid luftmotståndet 250 N | 2 | 6,7 m/s² |
+| 4.1394 | Flygplanet på startbanan: 60 m/s efter 900 m | 2 | 120 kN |
+| 4.1395 | Bogsering med ett rep som tål 2,5 kN | 2 | 2,0 m/s² |
+| 4.1396 | Drivkraften ur ett v–t-diagram, under och efter accelerationen (figur) | 2 | 2 400 N och 400 N |
+
+Området har nu 43 kort på nivå 1–2, varav 20 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `konstigt.py`, `kvar.py fy1 omr:blandat_kraft`, breddkontrollen och SVG-granskningen
+  har inga anmärkningar.
+- Pulkans pilar fick namnen dragkraft och friktion. Fallskärmskurvan planar nu ut tydligt i del B, och SVG-granskningen
+  hittade först att B, C och D krockade med rutnätet. Bokstäverna står nu mellan linjerna och y-axeln har steget 20. Talen i 4.1395
+  har hårt mellanslag (2 500 N bröts förut över två rader).
+- Flygplanet hade först 70 m/s efter 1 200 m (122,5 kN), men svarsraden 120 kN låg utanför testets 1 %. Med 60 m/s och
+  900 m blir a = 2,0 m/s² och F = 120 kN exakt.
+- `fysik1-blandade-krafter.test.js` räknar numeriska kort (61 → 67) och kontrollerade slutsvar (109 → 116), och det har
+  sex nya oberoende fall. Testet läser nu tal med tusentalsavstånd (`2\,400`) och svar med flera delar utan delkort
+  (4.1396).
+- Regressionstest: ”Fy1 blandat kraft, andra omgången: 4.1387–4.1396, sex på nivå 1 och fyra på nivå 2 (2026-12-08)”.
