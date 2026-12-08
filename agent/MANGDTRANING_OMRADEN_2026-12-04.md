@@ -1969,3 +1969,35 @@ Kontroller:
 - `fysik1-medicinska-metoder-2026-10-21.test.js` räknar korten i området (51 → 61), och `fysik1-partiklar-medicin.test.js`
   har tre nya räknade fall.
 - Regressionstest: ”Fy1 medicinska metoder, andra omgången: 9.875–9.884, sju på nivå 1 och tre på nivå 2 (2026-12-08)”.
+
+## Fy1 De fyra fundamentala krafterna (fyra_krafterna), tredje omgången, 2026-12-08
+
+Området hade 37 kort på nivå 1–2, varav 20 på nivå 1. Modulen heter `fy1_fyra_krafterna_3.py`. De tidigare omgångarna är
+`fy1_fyra_krafterna.py` (9.755–9.764) och `fy1_fyra_krafterna_2.py` (9.795–9.804). Flera kort frågar fortfarande vilken
+kraft det handlar om, men med nya sammanhang. Två kort jämför krafterna och ett räknar vilka krafter som verkar på två
+partiklar.
+
+| Id | Sammanhang | Nivå | Svar |
+|---|---|---:|---|
+| 9.885 | Bindningen i en vattenmolekyl (flerval) | 1 | Elektromagnetisk |
+| 9.886 | Kylskåpsmagneten mot hela jordens gravitation (flerval) | 1 | EM är mycket starkare |
+| 9.887 | Ett svart hål håller kvar ljuset (flerval) | 1 | Gravitationen |
+| 9.888 | Vattendroppen under kranen med två krafter (figur, flerval) | 1 | \(F_1\) EM, \(F_2\) gravitation |
+| 9.889 | Elektricitet och magnetism som en kraft (flerval) | 1 | Den elektromagnetiska |
+| 9.890 | Norrsken (flerval) | 1 | Elektromagnetisk |
+| 9.891 | Klyvningsprodukterna flyger isär (flerval) | 2 | Elektromagnetisk |
+| 9.892 | Raketmotorn (flerval) | 2 | Elektromagnetisk |
+| 9.893 | Antal krafter som påverkar en proton och en elektron | 2 | 4 och 3 |
+| 9.894 | Kvoten elektrisk kraft/gravitation vid dubbelt avstånd (flerval) | 2 | Fortfarande \(10^{36}\) |
+
+Området har nu 47 kort på nivå 1–2, varav 26 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `konstigt.py`, `kvar.py`, breddkontrollen och SVG-granskningen har inga anmärkningar.
+- I 9.888 gick pilen \(F_1\) först in i kranen, och pilarna var olika långa fast droppen hänger stilla. Nu börjar båda
+  i droppen och är lika långa. SVG-granskningen läste droppens rundade botten (en båge i sökvägen) som en vinkelbåge, så
+  botten ritas nu med två kurvor.
+- Tre formuleringar i facit och fråga skrevs om: ”tar ut sig själv” (9.887), ”Avståndet tar ut sig” (9.894) och
+  ”Alla fyra … påverkar inte alla partiklar” (9.893).
+- `fysik1-partiklar-medicin.test.js` har ett nytt räknat fall (9.893).
+- Regressionstest: ”Fy1 fyra krafterna, tredje omgången: 9.885–9.894, sex på nivå 1 och fyra på nivå 2 (2026-12-08)”.

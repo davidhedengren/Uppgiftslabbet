@@ -2330,3 +2330,22 @@ test('Fy1 medicinska metoder, andra omgången: 9.875–9.884, sju på nivå 1 oc
   assert.match(ratt('9.878'), /^Elektronerna bromsas in/);
   assert.match(ratt('9.879'), /^Sköldkörteln tar upp jod/);
 });
+
+test('Fy1 fyra krafterna, tredje omgången: 9.885–9.894, sex på nivå 1 och fyra på nivå 2 (2026-12-08)', () => {
+  const qk = (id) => FY1.find((x) => x.id === id && x.omr === 'fyra_krafterna');
+  const niva = { 1: 0, 2: 0 };
+  for (let n = 885; n <= 894; n++) {
+    const q = qk(`9.${n}`);
+    assert.ok(q, `9.${n}`);
+    niva[q.traningsniva]++;
+  }
+  assert.deepEqual(niva, { 1: 6, 2: 4 });
+  assert.match(qk('9.888').t, /<svg/);
+  assert.deepEqual([...qk('9.893').rättSvar], [4, 3]);
+  const ratt = (id) => qk(id).alternativ.find((a) => a.ratt).txt;
+  assert.equal(ratt('9.885'), 'Den elektromagnetiska kraften');
+  assert.equal(ratt('9.887'), 'Gravitationen');
+  assert.match(ratt('9.888'), /F_1\\\) är elektromagnetisk/);
+  assert.equal(ratt('9.891'), 'Den elektromagnetiska kraften');
+  assert.match(ratt('9.894'), /^Fortfarande/);
+});
