@@ -1822,3 +1822,30 @@ Kontroller:
 - `fysik1-kap23-facit-2026-11-04.test.js` kräver att alla enhetskort har miniräknare och en formel i en facitrubrik. De nya
   korten är anpassade efter det. Testet var rött redan före omgången (antal kort och delkort), och det felet står kvar.
 - Regressionstest: ”Fy1 enheter: 2.391–2.400, sju på nivå 1 och tre på nivå 2 (2026-12-08)”.
+
+## Fy1 Kärnreaktioner (karnreaktioner), 2026-12-08
+
+Området hade 46 kort på nivå 1–2, varav 18 på nivå 1. Tre delmoment får nya kort: reaktionsformler och bevarandelagar,
+alfasönderfall och energi i kärnreaktioner. Massorna i 9.843 och 9.844 är uppgifternas egna data; 931,5 MeV/u slås upp.
+
+| Id | Sammanhang | Nivå | Svar |
+|---|---|---:|---|
+| 9.835 | Pil i ett N–Z-diagram: vilket sönderfall? (figur, flerval) | 1 | Alfasönderfall |
+| 9.836 | Sönderfallskedjan U-238 → Th-234 → Pa-234 → U-234 (figur) | 1 | Z = 91 |
+| 9.837 | Radium-226 → radon-222: hur ändras antalet neutroner? (flerval) | 1 | Minskar med 2 |
+| 9.838 | Tabell med fyra reaktionsformler, en är fel (flerval) | 1 | Reaktion 4 |
+| 9.839 | 4,8 MeV frigörs: hur stor är massminskningen? | 1 | \(5{,}2\cdot10^{-3}\) u |
+| 9.840 | Vart tar den saknade massan vägen vid alfasönderfall? (flerval) | 1 | Frigjord energi |
+| 9.841 | Fluor-18 till PET: \(^{18}_{8}\mathrm{O}+p\to{}^{18}_{9}\mathrm{F}+X\) | 1 | A = 1, Z = 0 |
+| 9.842 | Torium-232 → bly-208: antal α och β⁻ | 2 | 6 och 4 |
+| 9.843 | Rutherfords kväve-försök 1919: energi som krävs | 2 | 1,2 MeV |
+| 9.844 | Neutrondetektor med bor-10 | 2 | 2,8 MeV |
+
+Området har nu 56 kort på nivå 1–2, varav 25 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `konstigt.py`, `kvar.py`, breddkontrollen och SVG-granskningen har inga anmärkningar.
+- Kedjefiguren i 9.836 visade först bara atomnummer. Rutorna har nu nuklidsymboler (U-238, Th-234, Pa-234, U-234) och
+  frågan säger ”protaktinium-234 (Pa-234)”. Breddkontrollen flaggade sex mass- och Δm-rader i 9.843 och 9.844, som nu är delade.
+- `fysik1-karnreaktioner.test.js` kräver ett oberoende räknat fall för varje numeriskt svar; sex fall är tillagda.
+- Regressionstest: ”Fy1 karnreaktioner: 9.835–9.844, sju på nivå 1 och tre på nivå 2 (2026-12-08)”.

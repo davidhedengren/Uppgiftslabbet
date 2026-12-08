@@ -2225,3 +2225,22 @@ test('Fy1 enheter: 2.391–2.400, sju på nivå 1 och tre på nivå 2 (2026-12-0
   assert.equal(ratt('2.397'), '0,1 mm');
   assert.match(ratt('2.400'), /at\^2/);
 });
+
+test('Fy1 karnreaktioner: 9.835–9.844, sju på nivå 1 och tre på nivå 2 (2026-12-08)', () => {
+  const qk = (id) => FY1.find((x) => x.id === id && x.omr === 'karnreaktioner');
+  const niva = { 1: 0, 2: 0 };
+  for (let n = 835; n <= 844; n++) {
+    const q = qk(`9.${n}`);
+    assert.ok(q, `9.${n}`);
+    niva[q.traningsniva]++;
+  }
+  assert.deepEqual(niva, { 1: 7, 2: 3 });
+  for (const id of ['9.835', '9.836']) assert.match(qk(id).t, /<svg/, id);
+  assert.equal(qk('9.836').rättSvar, 91);
+  assert.deepEqual([...qk('9.842').rättSvar], [6, 4]);
+  // Atommassor är uppgiftens egna data, men 931,5 MeV/u slås upp och står inte i frågan.
+  for (const id of ['9.839', '9.843', '9.844']) assert.doesNotMatch(qk(id).t, /931/, id);
+  const ratt = (id) => qk(id).alternativ.find((a) => a.ratt).txt;
+  assert.equal(ratt('9.835'), 'Alfasönderfall');
+  assert.equal(ratt('9.838'), 'Reaktion 4');
+});
