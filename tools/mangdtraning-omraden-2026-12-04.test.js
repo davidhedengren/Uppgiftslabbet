@@ -2203,3 +2203,25 @@ test('Fy1 fusion: 9.825–9.834, sju på nivå 1 och tre på nivå 2 (2026-12-08
   assert.match(ratt('9.826'), /^Gravitationen/);
   assert.match(ratt('9.827'), /^Väggarna skulle kyla plasmat/);
 });
+
+test('Fy1 enheter: 2.391–2.400, sju på nivå 1 och tre på nivå 2 (2026-12-08)', () => {
+  const qe = (id) => FY1.find((x) => x.id === id && x.omr === 'enheter');
+  const niva = { 1: 0, 2: 0 };
+  for (let n = 391; n <= 400; n++) {
+    const q = qe(`2.${n}`);
+    assert.ok(q, `2.${n}`);
+    // Området har miniräknare på alla kort och en formel i minst en facitrubrik (fysik1-kap23-facit).
+    assert.equal(q.miniräknare, true, q.id);
+    assert.match(q.s, /<p class="facit-rubrik">[^<]*\\\([^<]*\\\)[^<]*<\/p>/, q.id);
+    niva[q.traningsniva]++;
+  }
+  assert.deepEqual(niva, { 1: 7, 2: 3 });
+  for (const id of ['2.391', '2.394', '2.398', '2.399']) assert.match(qe(id).t, /<svg/, id);
+  assert.equal(qe('2.392').rättSvar, 7235);
+  assert.equal(qe('2.395').svarEnhet, 'pm');
+  assert.equal(qe('2.398').rättSvar, 300);
+  const ratt = (id) => qe(id).alternativ.find((a) => a.ratt).txt;
+  assert.equal(ratt('2.396'), '1,4 m/s');
+  assert.equal(ratt('2.397'), '0,1 mm');
+  assert.match(ratt('2.400'), /at\^2/);
+});

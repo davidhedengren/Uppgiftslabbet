@@ -1790,3 +1790,35 @@ Kontroller:
 - Elementarladdningen i 9.833 står bara i facit och slås upp i formelsamlingen.
 - `fysik1-fusion.test.js` räknar om de sju nya talkorten. Regressionstest: ”Fy1 fusion: 9.825–9.834, sju på nivå 1 och tre
   på nivå 2 (2026-12-08)”.
+
+## Fy1 Storheter och enheter (enheter), 2026-12-08
+
+Området hade 45 kort på nivå 1–2, varav 15 på nivå 1. Många var listor av typen ”Omvandla … till …”, och delmomentet
+Rimlighet och enhetskontroll hade bara tolv kort. Modulen `tools/mangd_2026_12_04/fy1_enheter.py` lägger till tio kort,
+sju på nivå 1, med fyra figurer. Tre av korten hör till rimlighet och enhetskontroll.
+
+| Id | Sammanhang | Nivå | Svar |
+|---|---|---:|---|
+| 2.391 | Hastighetsmätaren visar 90 km/h (figur) | 1 | 25 m/s |
+| 2.392 | Kelvin Kiptums maraton 2023 på 2 h 0 min 35 s | 1 | 7 235 s |
+| 2.393 | Avståndet till solen i meter i grundpotensform | 1 | \(1{,}5\cdot10^{11}\) m |
+| 2.394 | Sprutan visar 3,5 ml: hur många cm³? (figur) | 1 | 3,5 cm³ |
+| 2.395 | Avståndet mellan kopparatomer, 0,26 nm i pikometer | 1 | 260 pm |
+| 2.396 | Rimlig promenadfart (flerval) | 1 | 1,4 m/s |
+| 2.397 | 500 papper är 5 cm: hur tjockt är ett papper? (flerval) | 1 | 0,1 mm |
+| 2.398 | Kakelplattor på ett golv på 4,0 m × 3,0 m (figur) | 2 | 300 |
+| 2.399 | Akvariet 60 × 30 × 40 cm i liter (figur) | 2 | 72 liter |
+| 2.400 | Vilken sträckformel har rätt enhet? (flerval) | 2 | \(s=\tfrac12at^2\) |
+
+Området har nu 55 kort på nivå 1–2, varav 22 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `konstigt.py`, `kvar.py`, breddkontrollen och SVG-granskningen har inga anmärkningar.
+- I hastighetsmätaren hamnade 0 och 160 först utanför den mörka urtavlan och ”km/h” låg under nålen. Sprutans kolvstång gick
+  utanför bilden. Breddkontrollen flaggade två formelrader i 2.393 och 2.399, som nu är delade.
+- `felrapporter-ul-2026-12-01-uppfoljning.test.js` räknade mätarens 17 ljusa skalstreck (#E6EDF3) som ett ljust rutnät.
+  Strecken har nu färgen #C8D0D8 och syns fortfarande tydligt på den mörka urtavlan.
+- Kommentaren till fel alternativ 0,14 km/h i 2.396 sa först ”14 cm per minut”. Det rätta är drygt 2 meter per minut.
+- `fysik1-kap23-facit-2026-11-04.test.js` kräver att alla enhetskort har miniräknare och en formel i en facitrubrik. De nya
+  korten är anpassade efter det. Testet var rött redan före omgången (antal kort och delkort), och det felet står kvar.
+- Regressionstest: ”Fy1 enheter: 2.391–2.400, sju på nivå 1 och tre på nivå 2 (2026-12-08)”.
