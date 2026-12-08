@@ -2989,3 +2989,80 @@ test('Fy1 parallellkoppling: 8.945–8.953, sex på nivå 1 och tre på nivå 2 
   assert.equal(ratt('8.949'), 'Genom resistorn på 10 Ω');
   assert.equal(ratt('8.950'), 'Den minskar');
 });
+
+// Gemensam kontroll för de tre omgångarna 2026-12-08 (ström, seriekoppling andra omgången, arbete).
+function omgang(omr, prefix, fran, till, figurUtan) {
+  const qf = (id) => FY1.find((x) => x.id === id && x.omr === omr);
+  const niva = { 1: 0, 2: 0 };
+  for (let n = fran; n <= till; n++) {
+    const id = `${prefix}.${n}`;
+    const q = qf(id);
+    assert.ok(q, id);
+    niva[q.traningsniva]++;
+    if (!figurUtan.includes(id)) assert.match(q.t, /<svg/, id);
+    assert.doesNotMatch(q.t.replace(/<svg[\s\S]*?<\/svg>/g, ''), /Svara |Avrunda|sammanlagd|kondensator|F_\\parallel|F_\\perp/i, id);
+    assert.match(q.s, /<p class="facit-rubrik">[^<]*\\\([^<]*\\\)/, id);
+    assert.equal(q.tillagd, 'mängdträning 2026-12-04', id);
+  }
+  assert.deepEqual(niva, { 1: 6, 2: 4 });
+  return qf;
+}
+
+test('Fy1 ström: 8.954–8.963, sex på nivå 1 och fyra på nivå 2 (2026-12-08)', () => {
+  const qf = omgang('strom', 8, 954, 963, ['8.955']);
+  assert.match(qf('8.955').t, /<table class="data">/);
+  const ratt = (id) => qf(id).alternativ.find((a) => a.ratt).txt;
+  assert.equal(ratt('8.954'), 'Laddningen 2,0 C passerar amperemetern varje sekund.');
+  // Tabellen: laddning / tid för varje apparat. Hårtorken drar störst ström.
+  const I = { Elvisp: 120 / 60, Hårtork: 1600 / 200, Brödrost: 900 / 300, Dammsugare: 1200 / 240 };
+  assert.equal(ratt('8.955'), Object.entries(I).sort((a, b) => b[1] - a[1])[0][0]);
+  assert.equal(qf('8.956').rättSvar, 120 * 15);
+  near(qf('8.957').rättSvar, 2.6 / 13, 1e-12, '8.957');
+  near(qf('8.958').rättSvar, 180 / 1.5, 1e-9, '8.958');
+  near(qf('8.959').rättSvar, 0.26 + 0.10 + 0.45, 1e-12, '8.959');
+  near(qf('8.960').rättSvar, 30 / 10 - 12 / 10, 1e-12, '8.960');
+  near(qf('8.961').rättSvar, (10 / 5.0) * 20, 1e-12, '8.961');
+  // Svaret godtas både med e = 1,60·10⁻¹⁹ och 1,602·10⁻¹⁹ C: båda ger 5,3 s med två värdesiffror.
+  for (const e of [1.6e-19, 1.602e-19]) near(qf('8.962').rättSvar, (1.0e20 * e) / 3.0, 0.05, '8.962');
+  assert.equal(qf('8.963').rättSvar, ((4000 - (300 * 6 + 20 * 18)) / 4000) * 100);
+});
+
+test('Fy1 seriekoppling: 8.964–8.973, andra omgången (2026-12-08)', () => {
+  const qf = omgang('seriekoppling', 8, 964, 973, []);
+  const ratt = (id) => qf(id).alternativ.find((a) => a.ratt).txt;
+  assert.equal(qf('8.964').rättSvar, 10 * 3.6);
+  assert.equal(ratt('8.965'), 'Den minskar');
+  assert.equal(qf('8.966').rättSvar, 2200 + 470);
+  assert.equal(qf('8.967').rättSvar, 8 + 8);
+  assert.equal(qf('8.968').rättSvar, (3 * 28) / 4);
+  near(qf('8.969').rättSvar, 12 / 2.4, 1e-12, '8.969');
+  assert.equal(qf('8.969').svarVardesiffror, undefined);
+  near(qf('8.970').rättSvar, 24 / (150 + 330), 1e-12, '8.970');
+  near(qf('8.971').rättSvar, 12 / 0.125 - 56, 1e-9, '8.971');
+  near(qf('8.972').rättSvar, (10 * 15) / (15 + 45), 1e-12, '8.972');
+  near(qf('8.973').rättSvar, (9.0 - 3.0) / 0.2, 1e-9, '8.973');
+});
+
+test('Fy1 arbete: 5.876–5.885, Fx och Fy, tabell, F–s-diagram och lyft (2026-12-08)', () => {
+  const qf = omgang('arbete', 5, 876, 885, ['5.877', '5.878']);
+  const ratt = (id) => qf(id).alternativ.find((a) => a.ratt).txt;
+  // Bara Fx längs rörelsen uträttar arbete.
+  assert.equal(qf('5.876').rättSvar, 120 * 4.0);
+  assert.match(qf('5.876').t, /F_x=120/);
+  assert.match(qf('5.876').t, /F_y=50/);
+  assert.equal(qf('5.876').familj, 'Arbete när kraften lutar');
+  assert.equal(ratt('5.877'), 'Bollen faller från ett bord till golvet.');
+  const W = { Alva: 200 * 3, Bo: 100 * 7, Cleo: 300 * 2, Dani: 50 * 12 };
+  assert.equal(ratt('5.878'), Object.entries(W).sort((a, b) => b[1] - a[1])[0][0]);
+  // Svar med g = 9,8, 9,81 och 9,82 ger samma tal med två värdesiffror.
+  for (const g of [9.8, 9.81, 9.82]) {
+    near(qf('5.879').rättSvar, 0.15 * g * 3.0, 0.05, '5.879');
+    near(qf('5.883').rättSvar, (60 * g * 18 * 0.17) / 1000, 0.05, '5.883');
+    near(qf('5.884').rättSvar, 55e3 / (1250 * g), 0.05, '5.884');
+  }
+  assert.equal(qf('5.883').svarEnhet, 'kJ');
+  assert.equal(qf('5.880').rättSvar, 1600 * 4.5);
+  near(qf('5.881').rättSvar, 120 * 0.8, 1e-9, '5.881');
+  near(qf('5.882').rättSvar, (180 * 0.5) / 2, 1e-12, '5.882');
+  assert.equal(ratt('5.885'), 'Arbetet är lika stort i A och B.');
+});

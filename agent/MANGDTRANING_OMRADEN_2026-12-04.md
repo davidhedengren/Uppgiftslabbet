@@ -2811,3 +2811,82 @@ Kontroller:
   Talen byttes så att alla nya svar är unika i området.
 - SVG-granskningen anmärkte på etiketten ”230 V”, som låg vid figurkanten i 8.948. Spänningskällan flyttades åt höger, och därefter har 8.945–8.953 inga anmärkningar. Hela testsviten har samma 61 baslinjefel som förut.
 - Regressionstest: ”Fy1 parallellkoppling: 8.945–8.953, sex på nivå 1 och tre på nivå 2 (2026-12-08)”.
+
+## Fy1 Ström (strom), 2026-12-08
+
+Området hade nästan bara kort av typen ”laddningen passerar på tiden …, beräkna strömmen”. Modulen
+`tools/mangd_2026_12_04/fy1_strom.py` ger tio kort, sex på nivå 1 och fyra på nivå 2, med andra representationer:
+tabell, I–t- och Q–t-diagram, batterietiketter i mAh och kopplingsscheman.
+
+| Id | Sammanhang | Formel | Nivå | Svar |
+|---|---|---|---:|---|
+| 8.954 | Vad 2,0 A betyder (flerval) | \(I=Q/t\) | 1 | 2,0 C per sekund |
+| 8.955 | Köksapparaten som drar störst ström, tabell (flerval) | \(I=Q/t\) | 1 | hårtorken |
+| 8.956 | Laddningen vid svetsning ur ett I–t-diagram | \(Q=I\cdot t\) | 1 | 1 800 C |
+| 8.957 | Strömmen i en pannlampa ur 2 600 mAh och 13 h | \(I=Q/t\) | 1 | 0,20 A |
+| 8.958 | Hur länge ett hörapparatsbatteri räcker | \(t=Q/I\) | 1 | 120 h |
+| 8.959 | Strömmen i sladden till ett grenuttag | \(I=I_1+I_2+I_3\) | 1 | 0,81 A |
+| 8.960 | Skillnaden i ström ur två linjer i ett Q–t-diagram | \(I=Q/t\) | 2 | 1,8 A |
+| 8.961 | Räckvidden för en elsparkcykel | \(t=Q/I\), \(s=vt\) | 2 | 40 km |
+| 8.962 | Tiden för \(1{,}0\cdot10^{20}\) elektroner i en USB-kabel | \(Q=Ne\), \(t=Q/I\) | 2 | 5,3 s |
+| 8.963 | Hur mycket som är kvar i ett mobilbatteri efter ett dygn | \(Q=I\cdot t\) | 2 | 46 % |
+
+Området har nu 59 kort på nivå 1–2, varav 27 på nivå 1. Tabelluppgiften 8.955 har ingen figur, eftersom tabellen
+är representationen.
+
+## Fy1 Seriekoppling (seriekoppling), andra omgången 2026-12-08
+
+Modulen `tools/mangd_2026_12_04/fy1_seriekoppling_2.py` ger tio kort, sex på nivå 1 och fyra på nivå 2. Alla har
+ett kopplingsschema, som ritas av hjälpfunktionen `serie()` ur uppgiftens egna värden.
+
+| Id | Sammanhang | Formel | Nivå | Svar |
+|---|---|---|---:|---|
+| 8.964 | Battericeller i serie i en elcykel | \(U=U_1+\dots+U_{10}\) | 1 | 36 V |
+| 8.965 | Spänningen över en lampa när en fjärde lampa kopplas in (flerval) | \(U=U_1+U_2+\dots\) | 1 | minskar |
+| 8.966 | Ersättningsresistans med kΩ och Ω | \(R=R_1+R_2\) | 1 | 2 670 Ω |
+| 8.967 | Två högtalare i serie till en förstärkare | \(R=R_1+R_2\) | 1 | 16 Ω |
+| 8.968 | Voltmetern över tre av fyra lika resistorer | \(U=U_1+\dots+U_4\) | 1 | 21 V |
+| 8.969 | Hur många lampor en adapter på 12 V räcker till | \(U=n\cdot U_\text{lampa}\) | 1 | 5 |
+| 8.970 | Strömmen i en eluppvärmd bilstol | \(R=R_1+R_2\), \(U=RI\) | 2 | 0,050 A |
+| 8.971 | Vad en reglerbar resistor är inställd på | \(U=RI\), \(R=R_1+R_2\) | 2 | 40 Ω |
+| 8.972 | Spänningen över en leksaksmotor | \(U=RI\) | 2 | 2,5 V |
+| 8.973 | Resistorn som ger en lampa rätt spänning | \(U=U_1+U_2\), \(U=RI\) | 2 | 30 Ω |
+
+Området har nu 61 kort på nivå 1–2, varav 27 på nivå 1.
+
+## Fy1 Arbete (arbete), 2026-12-08
+
+Delmomentet ”Arbete när kraften lutar” hade bara en uppgift, och de flesta korten på nivå 1 var ”kraften är … och
+sträckan …”. Modulen `tools/mangd_2026_12_04/fy1_arbete.py` ger tio kort, sex på nivå 1 och fyra på nivå 2.
+Komposanterna skrivs \(F_x\) och \(F_y\) enligt användarbeslutet 2026-12-08.
+
+| Id | Sammanhang | Formel | Nivå | Svar |
+|---|---|---|---:|---|
+| 5.876 | Dragkraft uppdelad i \(F_x\) och \(F_y\) | \(W=F_x\cdot s\) | 1 | 480 J |
+| 5.877 | När tyngdkraften uträttar ett positivt arbete (flerval) | \(W=F\cdot s\) | 1 | bollen faller |
+| 5.878 | Vem som uträttar störst arbete, tabell (flerval) | \(W=F\cdot s\) | 1 | Bo |
+| 5.879 | Hur mycket lägesenergin minskar när ett äpple faller | \(W_p=mgh\) | 1 | 4,4 J |
+| 5.880 | En vinsch drar upp en båt längs en ramp | \(W=F\cdot s\) | 1 | 7,2 kJ |
+| 5.881 | En hink med given tyngd hissas upp ur en brunn | \(W=F\cdot s\) | 1 | 96 J |
+| 5.882 | Arbetet ur ett F–s-diagram när en pilbåge spänns | arean under grafen | 2 | 45 J |
+| 5.883 | Lyftarbetet i en trappa med 18 steg | \(W=mgh\) | 2 | 1,8 kJ |
+| 5.884 | Hur högt en kran lyfter en betongbalk | \(h=W/(mg)\) | 2 | 4,5 m |
+| 5.885 | Sparar en ramp arbete? (flerval) | \(W=mgh\) | 2 | lika stort |
+
+Området har nu 97 kort på nivå 1–2, varav 26 på nivå 1. Flervalen 5.877 och 5.878 har ingen figur. Bollens fyra
+situationer står i alternativen och tabellen är representationen.
+
+Kontroller för de tre omgångarna:
+- Fråga, ledtråd och facit är renderade i 390 px och genomlästa. Den första renderingen hade en för bred facitrad i
+  8.963 och 5.883 (delades upp), etiketter som krockade i grenuttaget, mobildiagrammet, äpplet och rampen, och en
+  båt som låg under rampen. Allt är rättat.
+- Självrättningen är prövad i Kunskapsgymmets sida med 60 svar. Kunskapsgymmet godtar fler siffror än facit bara när
+  facit är lagrat som ett avrundat decimaltal. Därför valdes talen så att svar med g = 9,8, 9,81 och 9,82 och med
+  e = 1,60 eller 1,602·10⁻¹⁹ C ger samma svar med två värdesiffror (4,4 J, 1,8 kJ, 4,5 m, 5,3 s). 5.883 rättas i kJ, så
+  ett tal utan enhet läses som kJ.
+- `konstigt.py` har inga anmärkningar på de nya korten. De äldre testerna för seriekoppling kräver unika svar i området;
+  första versionen gav 15 V och 6 lampor, som redan fanns, så talen byttes.
+- SVG-granskningen anmärkte först på åtta etiketter (axelnamnet ”t (s)” på grafen, ”180 mAh”, minustecknen i
+  elektronerna, ”vila”, ”0,15 kg” och A/B vid rutnätet). De flyttades, och därefter har de 30 korten inga anmärkningar.
+  Testsviten har samma fel som före påfyllnaden (AI-banken och SVG-testets testmiljö).
+- Regressionstest: tre tester sist i `tools/mangdtraning-omraden-2026-12-04.test.js` (2026-12-08).
