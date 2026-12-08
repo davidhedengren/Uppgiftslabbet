@@ -2219,3 +2219,34 @@ Kontroller:
 - Självrättningen i Kunskapsgymmet godkänner bland annat 40 %, 18 N·s, 18 Ns, 44 kWh, 0,81 m och 81 cm.
 - `fysik1-blandat-energi.test.js` räknar de åtta numeriska korten oberoende (69 → 77 uppgifter, 112 → 120 svarsrader).
 - Regressionstest: ”Fy1 blandat energi, tredje omgången: 5.848–5.857, sex på nivå 1 och fyra på nivå 2 (2026-12-08)”.
+
+## Fy1 Elektrisk potential (potential), 2026-12-08
+
+Området hade 52 kort på nivå 1–2 men bara 19 på nivå 1. De flesta räknade \(W=qU\) eller elektronvolt utan figur, och
+potentialvandring i kretsar fanns nästan bara på nivå 2. Modulen `tools/mangd_2026_12_04/fy1_potential.py` ger tio kort,
+sju på nivå 1 och tre på nivå 2. Sju har en kretsfigur eller ett diagram och ett har en tabell. Kondensatorer används inte.
+
+| Id | Sammanhang | Nivå | Svar |
+|---|---|---:|---|
+| 8.906 | Två lika resistorer, minuspolen jordad: potentialen mitt emellan (figur) | 1 | 6,0 V |
+| 8.907 | Potentialen längs en ledning utan resistans (figur) | 1 | 9,0 V |
+| 8.908 | Lampa och resistor: punkten med lägst potential (flerval, figur) | 1 | punkten C |
+| 8.909 | Potentialskala med A på +5 V och B på −3 V (figur) | 1 | 8,0 V |
+| 8.910 | Vad jordning betyder (flerval) | 1 | nollnivå, 0 V |
+| 8.911 | Samma potential i båda ändarna: ingen ström (flerval) | 1 | nej |
+| 8.912 | Tabell över potentialer: störst spänning (flerval) | 1 | mellan B och C |
+| 8.913 | Tre resistorer, potentialen efter två av dem (figur) | 2 | 6,0 V |
+| 8.914 | Pluspolen jordad: negativ potential mitt emellan (figur) | 2 | −4,5 V |
+| 8.915 | Potentialen ett varv runt kretsen: resistansen R₂ (diagram) | 2 | 40 Ω |
+
+Området har nu 62 kort på nivå 1–2, varav 26 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `konstigt.py` och `kvar.py fy1 omr:potential` har inga anmärkningar.
+- Potentialskalan i 8.909 blev för stor i den första versionen och jordsymbolen i 8.914 låg för nära batteriets etikett.
+  Båda är omritade. Tabellen i 8.912 står lodrätt så att värdena inte trängs.
+- Självrättningen i Kunskapsgymmet godkänner −4,5 V både med bindestreck (-4,5) och med minustecken (−4,5 V), men inte 4,5. I 8.915 godtas
+  40 Ω, 40 ohm och 0,04 kΩ.
+- `fysik1-elektricitet.test.js` räknar de sex numeriska korten oberoende. SVG-granskningen har inga anmärkningar, och
+  testsviten har samma 61 kända fel som före omgången.
+- Regressionstest: ”Fy1 potential: 8.906–8.915, sju på nivå 1 och tre på nivå 2 (2026-12-08)”.

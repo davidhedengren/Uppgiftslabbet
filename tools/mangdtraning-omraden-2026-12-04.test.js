@@ -2500,3 +2500,25 @@ test('Fy1 blandat energi, tredje omgången: 5.848–5.857, sex på nivå 1 och f
   assert.equal(ratt('5.850'), 'Lastbilen');
   assert.match(ratt('5.853'), /^Inre energi/);
 });
+
+test('Fy1 potential: 8.906–8.915, sju på nivå 1 och tre på nivå 2 (2026-12-08)', () => {
+  const qb = (id) => FY1.find((x) => x.id === id && x.omr === 'potential');
+  const niva = { 1: 0, 2: 0 };
+  for (let n = 906; n <= 915; n++) {
+    const id = `8.${n}`;
+    const q = qb(id);
+    assert.ok(q, id);
+    niva[q.traningsniva]++;
+    assert.doesNotMatch(q.t, /Svara i|kondensator/i, id);
+  }
+  assert.deepEqual(niva, { 1: 7, 2: 3 });
+  for (const id of ['8.906', '8.907', '8.908', '8.909', '8.913', '8.914', '8.915']) assert.match(qb(id).t, /<svg/, id);
+  assert.equal(qb('8.906').rättSvar, 6);
+  assert.equal(qb('8.914').rättSvar, -4.5);
+  assert.equal(qb('8.915').rättSvar, 40);
+  const ratt = (id) => qb(id).alternativ.find((a) => a.ratt).txt;
+  assert.equal(ratt('8.908'), 'Punkten C');
+  assert.match(ratt('8.910'), /^Punkten har valts som nollnivå/);
+  assert.match(ratt('8.911'), /^Nej/);
+  assert.equal(ratt('8.912'), 'Resistorn mellan B och C');
+});
