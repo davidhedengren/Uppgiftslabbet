@@ -2056,3 +2056,31 @@ test('Fy1 de fyra fundamentala krafterna, andra omgången: 9.795–9.804, fem p�
   assert.match(ratt('9.804'), /faller fritt/);
   for (const id of ['9.795', '9.796', '9.797', '9.802', '9.804']) assert.match(qf(id).t, /<svg/, id);
 });
+
+test('Fy1 strålning i medicin: 9.805–9.814, bara nivå 1–2 enligt lärarens beslut (2026-12-08)', () => {
+  const qm = (id) => FY1.find((x) => x.id === id && x.omr === 'medicinska_metoder');
+  const niva = { 1: 0, 2: 0 };
+  for (let n = 805; n <= 814; n++) {
+    const q = qm(`9.${n}`);
+    assert.ok(q, `9.${n}`);
+    assert.equal(q.familj, 'Strålning i medicin');
+    niva[q.traningsniva]++;
+  }
+  assert.deepEqual(niva, { 1: 5, 2: 5 });
+  assert.equal(qm('9.807').rättSvar, 100);
+  assert.match(qm('9.807').t, /<table class="data">/);
+  assert.equal(qm('9.810').svarEnhet, '%');
+  assert.match(qm('9.810').t, /Hur många procent/);
+  assert.equal(qm('9.811').svarEnhet, 'mSv');
+  // Viktningsfaktorn är ett tabellvärde och står bara i kgInstruktion.
+  assert.doesNotMatch(qm('9.811').t, /viktningsfaktor/i);
+  assert.match(qm('9.811').kgInstruktion, /gammastrålning är 1/);
+  assert.equal(qm('9.813').rättSvar, 9);
+  const ratt = (id) => qm(id).alternativ.find((a) => a.ratt).txt;
+  assert.equal(ratt('9.805'), 'Område A');
+  assert.match(ratt('9.806'), /^Bly absorberar/);
+  assert.match(ratt('9.808'), /^Barium absorberar/);
+  assert.match(ratt('9.812'), /rakt underifrån/);
+  assert.equal(ratt('9.814'), 'Röntgen, CT och PET');
+  for (const id of ['9.805', '9.812', '9.813']) assert.match(qm(id).t, /<svg/, id);
+});

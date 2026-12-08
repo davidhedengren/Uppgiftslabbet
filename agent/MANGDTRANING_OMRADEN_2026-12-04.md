@@ -1601,3 +1601,36 @@ Kontroller:
 - G står bara i facit, inte i frågan eller ledtråden. Facit i 9.802 jämför med tyngdkraften för att visa varför vi inte märker kraften.
 - `fysik1-partiklar-medicin.test.js` räknar om 9.797 och 9.802. Regressionstest: ”Fy1 de fyra fundamentala krafterna, andra
   omgången: 9.795–9.804 …”. Hela testsviten har 61 kända fel, som förut.
+
+## Fy1 Strålning i medicin (medicinska_metoder), 2026-12-08
+
+Området hade 32 kort på nivå 1–2. De flesta handlade om halveringstid och dos. Läraren vill inte ha nivå 3 här, så alla nya
+kort är på nivå 1–2. Modulen `tools/mangd_2026_12_04/fy1_medicinska_metoder.py` lägger till tio kort med nya undersökningar
+och strålskydd.
+
+| Id | Sammanhang | Nivå | Svar |
+|---|---|---:|---|
+| 9.805 | Röntgenbild av en arm med metallplatta: var gick mest strålning igenom? (figur) | 1 | område A, luften |
+| 9.806 | Blyförkläde hos tandläkaren | 1 | bly absorberar röntgenstrålning |
+| 9.807 | Teknetium-99m i en tabell: aktiviteten efter 18 h | 1 | 100 MBq |
+| 9.808 | Bariumsulfat som kontrastmedel vid röntgen av magen | 1 | barium absorberar röntgenstrålning |
+| 9.809 | En CT av buken jämförd med bakgrundsstrålningen | 1 | 2,7 år |
+| 9.810 | Personaldosimeter mot gränsvärdet 20 mSv per år | 2 | 9 % |
+| 9.811 | Ekvivalent dos i levern från gammastrålning | 2 | 40 mSv |
+| 9.812 | Gammakamerans blyplatta med raka hål (figur) | 2 | släpper bara igenom strålning rakt underifrån |
+| 9.813 | Längre från röntgenröret, från 1,0 m till 3,0 m (figur) | 2 | 9 gånger mindre |
+| 9.814 | Vilka undersökningar ger joniserande strålning? | 2 | röntgen, CT och PET |
+
+Området har nu 42 kort på nivå 1–2, varav 23 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `konstigt.py`, `kvar.py fy1 omr:medicinska_metoder` och breddkontrollen har inga anmärkningar.
+- Röntgenbildens hänvisningslinjer korsade först flera områden. Nu är de korta och har en prick i det område de pekar på.
+  I SVG-granskningen var ”bly med” och ”raka hål” för tätt, och raderna är nu glesare. Bokstäverna A–D står i egna ringar
+  (falsklarm).
+- 9.810 frågar ”Hur många procent av gränsvärdet …”, eftersom svaret rättas i %. Viktningsfaktorn för gamma står bara i
+  `kgInstruktion` för 9.811.
+- `fysik1-medicinska-metoder-2026-10-21.test.js` var rött före omgången, eftersom det väntade sig 38 kort i området fast 9.587–9.589
+  hade tillkommit. Testet räknar nu 51 kort och är grönt. Hela testsviten har nu 60 kända fel. `fysik1-partiklar-medicin.test.js`
+  räknar om de fem nya talkorten.
+- Regressionstest: ”Fy1 strålning i medicin: 9.805–9.814, bara nivå 1–2 enligt lärarens beslut (2026-12-08)”.
