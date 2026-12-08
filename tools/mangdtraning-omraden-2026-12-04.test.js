@@ -2583,3 +2583,37 @@ test('Fy1 konstacc: 3.909–3.918, nio på nivå 1 och ett på nivå 2 (2026-12-
   assert.ok(Math.abs(qb('3.918').rättSvar - 400 / 12) < 1e-9);
   assert.equal(qb('3.916').alternativ.find((a) => a.ratt).txt, 'Fyra gånger så lång');
 });
+
+test('Fy1 elektriskt fält: 8.916–8.926, nio på nivå 1 och två på nivå 2 (2026-12-08)', () => {
+  const qf = (id) => FY1.find((x) => x.id === id && x.omr === 'falt');
+  const niva = { 1: 0, 2: 0 };
+  for (let n = 916; n <= 926; n++) {
+    const id = `8.${n}`;
+    const q = qf(id);
+    assert.ok(q, id);
+    niva[q.traningsniva]++;
+    const t = q.t.replace(/<svg[\s\S]*?<\/svg>/g, '');
+    // Inga konstanter i frågan: elektronens laddning slås upp i formelsamlingen.
+    assert.doesNotMatch(t, /Svara i|1,602|1,60|8,99|kondensator/, id);
+    if (id !== '8.917') assert.match(q.t, /<svg/, id);
+  }
+  assert.deepEqual(niva, { 1: 9, 2: 2 });
+  const ok = (id, v, enh) => {
+    assert.ok(Math.abs(qf(id).rättSvar - v) <= 1e-9 * Math.abs(v), id);
+    assert.equal(qf(id).svarEnhet, enh, id);
+  };
+  ok('8.916', 400 / 2.0e-3, 'V/m');
+  ok('8.917', 60 / 1500, 'm');
+  ok('8.918', 12e-6 / 4.0e-9, 'N/C');
+  ok('8.919', 2.0e-9 * 120, 'N');
+  ok('8.922', 2 * 4.0e-15, 'N');
+  ok('8.924', 1.602e-19 * 2.0e6, 'N');
+  ok('8.925', 70e-3 / 7.0e-9, 'V/m');
+  // Små svar får en tolerans som är liten jämfört med svaret, inte 1e-6.
+  for (const id of ['8.919', '8.922', '8.924']) assert.ok(qf(id).tolerans < 0.02 * qf(id).rättSvar, id);
+  const ratt = (id) => qf(id).alternativ.find((a) => a.ratt).txt;
+  assert.equal(ratt('8.920'), 'Pil A');
+  assert.equal(ratt('8.921'), 'Fältet är noll');
+  assert.equal(ratt('8.923'), 'Negativt laddad');
+  assert.equal(ratt('8.926'), 'Fältet finns kvar och är lika starkt');
+});

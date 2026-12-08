@@ -2348,3 +2348,37 @@ Kontroller:
   räknar 147 kort i området, alla med steglista och formelrubrik.
 - Regressionstest: ”Fy1 konstacc: 3.909–3.918, nio på nivå 1 och ett på nivå 2 (2026-12-08)”.
 - SVG-granskningen har inga anmärkningar på de nya figurerna, och testsviten har samma 61 kända fel som före omgången.
+
+## Fy1 Elektriskt fält (falt), andra omgången, 2026-12-08
+
+Området hade 12 kort på nivå 1, näst lägst i Fy1. Modulen `tools/mangd_2026_12_04/fy1_falt_2.py` ger elva kort, nio på
+nivå 1 och två på nivå 2, i alla fyra delmomenten. Sammanhangen skiljer sig från första omgången (8.886–8.895). Inga
+konstanter står i frågorna (elektronens laddning slås upp), och inga uppgifter handlar om kondensatorer. Alla kort utom
+tabellkortet har en figur.
+
+| Id | Sammanhang | Formel | Nivå | Svar |
+|---|---|---|---:|---|
+| 8.916 | Plattorna i en bläckstråleskrivare | \(E=U/d\) | 1 | \(2{,}0\cdot10^5\) V/m |
+| 8.917 | Plattavståndet ur en mättabell | \(d=U/E\) | 1 | 0,040 m |
+| 8.918 | Graf över kraft mot laddning | \(E=F/Q\) | 2 | 3000 N/C |
+| 8.919 | Spindel som svävar i luftens fält | \(F=QE\) | 1 | \(2{,}4\cdot10^{-7}\) N |
+| 8.920 | Fältets riktning nära en negativ laddning (flerval) | fältets riktning | 1 | pil A, mot laddningen |
+| 8.921 | Fältet mitt emellan två lika laddningar (flerval) | \(E=kQ/r^2\) | 2 | noll |
+| 8.922 | Alfapartikel jämfört med proton | \(F=QE\) | 1 | \(8{,}0\cdot10^{-15}\) N |
+| 8.923 | Såpbubbla som svävar mellan plattor (flerval) | \(\vec F=Q\vec E\) | 1 | negativt laddad |
+| 8.924 | Elektronerna i ett röntgenrör | \(F=QE\) | 1 | \(3{,}2\cdot10^{-13}\) N |
+| 8.925 | Fältet i en nervcells membran | \(E=U/d\) | 1 | \(1{,}0\cdot10^7\) V/m |
+| 8.926 | Fältet när testladdningen tas bort (flerval) | \(E=F/Q\) | 1 | finns kvar, lika starkt |
+
+Området har nu 75 kort på nivå 1–2, varav 21 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `konstigt.py` och `kvar.py fy1 omr:falt` har inga anmärkningar.
+- Facitraden i 8.924 var för bred för mobil och är nu delad på två rader.
+- Byggverktygets `tolerans` är absolut. De små svaren (8.919, 8.922, 8.924) har därför en tolerans som är liten jämfört
+  med svaret, så att till exempel 0 eller \(2{,}4\cdot10^{-6}\) underkänns. I 8.924 godkänns både \(e=1{,}602\cdot10^{-19}\) och
+  \(1{,}6\cdot10^{-19}\) C.
+- Självrättningen godkänner bland annat 200 kV/m, 4,0 cm och 0,04, 3 kN/C, 2,4e-7 och \(1{,}0\cdot10^7\) V/m.
+- SVG-granskningen läste en glansbåge på såpbubblan i 8.923 som en vinkelbåge. Glansen är nu en liten prick, och granskningen
+  har inga anmärkningar. Testsviten har samma 61 kända fel som före omgången.
+- Regressionstest: ”Fy1 elektriskt fält: 8.916–8.926, nio på nivå 1 och två på nivå 2 (2026-12-08)”.
