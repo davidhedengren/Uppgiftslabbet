@@ -2289,3 +2289,22 @@ test('Fy1 standardmodellen, andra omgången: 9.855–9.864, sju på nivå 1 och 
   assert.equal(ratt('9.862'), 'Två uppkvarkar');
   assert.equal(ratt('9.863'), 'Reaktion 4');
 });
+
+test('Fy1 strålning möter materia, andra omgången: 9.865–9.874, sju på nivå 1 och tre på nivå 2 (2026-12-08)', () => {
+  const qs = (id) => FY1.find((x) => x.id === id && x.omr === 'stralning_materia');
+  const niva = { 1: 0, 2: 0 };
+  for (let n = 865; n <= 874; n++) {
+    const q = qs(`9.${n}`);
+    assert.ok(q, `9.${n}`);
+    // Omgången räknar inte med halveringstjocklek i flera steg; läraren vill inte ha nivå 3 här.
+    niva[q.traningsniva]++;
+  }
+  assert.deepEqual(niva, { 1: 7, 2: 3 });
+  assert.match(qs('9.865').t, /<svg/);
+  assert.equal(qs('9.872').rättSvar, 1.5);
+  assert.equal(qs('9.873').rättSvar, 430);
+  const ratt = (id) => qs(id).alternativ.find((a) => a.ratt).txt;
+  assert.match(ratt('9.866'), /^Metall absorberar/);
+  assert.match(ratt('9.867'), /^Avståndet till källan/);
+  assert.match(ratt('9.870'), /^Den joniserar gasen/);
+});

@@ -1911,3 +1911,32 @@ Kontroller:
 - `fysik1-standardmodellen-2026-10-21.test.js` räknar korten i området (41 → 51), och `fysik1-partiklar-medicin.test.js`
   har två nya räknade fall (9.860 och 9.864).
 - Regressionstest: ”Fy1 standardmodellen, andra omgången: 9.855–9.864, sju på nivå 1 och tre på nivå 2 (2026-12-08)”.
+
+## Fy1 Strålning möter materia (stralning_materia), andra omgången, 2026-12-08
+
+Området hade 38 kort på nivå 1–2, varav 20 på nivå 1, och nästan hälften räknade med halveringstjocklek. Läraren vill inte
+ha nivå 3 här. Den här omgången har inga beräkningar med halveringstjocklek. Modulen heter `fy1_stralning_materia_2.py`,
+eftersom `fy1_stralning_materia.py` är första omgången (9.765–9.774).
+
+| Id | Sammanhang | Nivå | Svar |
+|---|---|---:|---|
+| 9.865 | Alfapartiklarnas räckvidd i luft ur en graf över pulser och avstånd (figur) | 1 | 4–4,5 cm |
+| 9.866 | Metall i bagagekontrollens röntgenbild (flerval) | 1 | Metall absorberar mer |
+| 9.867 | Lång tång när en strålkälla flyttas (flerval) | 1 | Större avstånd |
+| 9.868 | Jonpar längs en alfapartikels väg, 5,0 MeV och 34 eV per jonisation | 1 | \(1{,}5\cdot10^{5}\) |
+| 9.869 | Bassängen med använt kärnbränsle (flerval) | 1 | Skärmar och kyler |
+| 9.870 | Geigerröret (flerval) | 1 | Joniserar gasen |
+| 9.871 | Varför gammastrålningen avtar med avståndet (flerval) | 1 | Sprids över större yta |
+| 9.872 | Avståndet där dosraten sjunker från 90 till 10 µSv/h | 2 | 1,5 m |
+| 9.873 | Bakgrundsstrålning och en halveringstjocklek bly | 2 | 430 pulser/min |
+| 9.874 | Energi per centimeter för alfa och beta i luft | 2 | 500 gånger |
+
+Området har nu 48 kort på nivå 1–2, varav 27 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `konstigt.py`, `kvar.py`, breddkontrollen och SVG-granskningen har inga anmärkningar.
+- Facit i 9.866 sa först att röntgenbilden blir ljus där strålningen stoppas. Skannrar visar det på olika sätt, så facit
+  talar nu om en skugga. I 9.869 sa en mening bara att en halveringstjocklek halverar. Nu står det att gammastrålningen
+  halveras ungefär för varje decimeter vatten, så åtta meter är omkring 80 halveringar.
+- `fysik1-stralning.test.js` har fem nya oberoende räknade fall.
+- Regressionstest: ”Fy1 strålning möter materia, andra omgången: 9.865–9.874, sju på nivå 1 och tre på nivå 2 (2026-12-08)”.
