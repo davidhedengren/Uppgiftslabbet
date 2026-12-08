@@ -2446,3 +2446,35 @@ Kontroller:
   skalsiffran 12 i 8.931. Båda är flyttade, och granskningen har inga anmärkningar. Testsviten har samma 61 kända fel som
   före omgången.
 - Regressionstest: ”Fy1 kretsar: 8.927–8.935, sex på nivå 1 och tre på nivå 2 (2026-12-08)”.
+
+## Fy1 Coulombs lag (coulomb), andra omgången, 2026-12-08
+
+Området hade 14 kort på nivå 1, lägst i Fy1 tillsammans med konstacc. Modulen `tools/mangd_2026_12_04/fy1_coulomb_2.py`
+ger nio kort, sju på nivå 1 och två på nivå 2, i de tre stora delmomenten. Sammanhangen skiljer sig från första omgången
+(8.896–8.905). Konstanterna k och e står inte i frågorna. Fem kort har en figur. Tabellkortet och tre flerval om begrepp
+har ingen, eftersom en bild inte tillför något där.
+
+| Id | Sammanhang | Formel | Nivå | Svar |
+|---|---|---|---:|---|
+| 8.936 | Den ena laddningen fördubblas | Coulombs lag | 1 | 0,48 N |
+| 8.937 | Båda laddningarna halveras (flerval) | Coulombs lag | 2 | en fjärdedel |
+| 8.938 | Protonen och elektronen i en väteatom | Coulombs lag | 1 | \(8{,}2\cdot10^{-8}\) N |
+| 8.939 | Ballongen och metallskeden (flerval) | ledare och isolatorer | 1 | metallen leder bort laddningen |
+| 8.940 | Ballongen som fastnar på väggen (flerval) | influens | 1 | positiv laddning närmast |
+| 8.941 | Två kulor med olika tecken nuddar varandra | \(Q_1+Q_2=2Q\) | 1 | +3,0 nC |
+| 8.942 | Laddning mellan +Q och −Q (flerval) | \(F_\text{tot}=F_1+F_2\) | 1 | åt höger |
+| 8.943 | Kraften ur en mättabell | \(F\sim1/r^2\) | 2 | 0,30 N |
+| 8.944 | Vad kraften inte beror på (flerval) | Coulombs lag | 1 | kulornas massor |
+
+Området har nu 68 kort på nivå 1–2, varav 21 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `konstigt.py` och `kvar.py fy1 omr:coulomb` har inga anmärkningar.
+- Influensbilden i 8.940 visade först både plus och minus på väggens sida närmast ballongen. Nu står plus närmast och
+  minus längst bort.
+- 8.938 underkände först 8,19·10⁻⁸ N, som är svaret med e = 1,60·10⁻¹⁹ C. Kunskapsgymmet jämför ett svar med fler
+  siffror än facit mot facits egen precision, så `rättSvar` lagras nu avrundat som 8,2·10⁻⁸. Då godtas 8,19, 8,21 och
+  8,214, men inte 8,1 eller 8,3.
+- Självrättningen godkänner bland annat 480 mN, +3 nC, \(3\cdot10^{-9}\) C och 300 mN, och underkänner −3 nC.
+- SVG-granskningen har inga anmärkningar, och testsviten har samma 61 kända fel som före omgången.
+- Regressionstest: ”Fy1 Coulombs lag: 8.936–8.944, sju på nivå 1 och två på nivå 2 (2026-12-08)”.

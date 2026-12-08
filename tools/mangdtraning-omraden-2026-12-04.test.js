@@ -2683,3 +2683,35 @@ test('Fy1 kretsar: 8.927–8.935, sex på nivå 1 och tre på nivå 2 (2026-12-0
   assert.equal(ratt('8.931'), 'Resistansen ökar');
   assert.match(ratt('8.935'), /lägre resistivitet/);
 });
+
+test('Fy1 Coulombs lag: 8.936–8.944, sju på nivå 1 och två på nivå 2 (2026-12-08)', () => {
+  const qc = (id) => FY1.find((x) => x.id === id && x.omr === 'coulomb');
+  const niva = { 1: 0, 2: 0 };
+  for (let n = 936; n <= 944; n++) {
+    const id = `8.${n}`;
+    const q = qc(id);
+    assert.ok(q, id);
+    niva[q.traningsniva]++;
+    const t = q.t.replace(/<svg[\s\S]*?<\/svg>/g, '');
+    // k och e slås upp i formelsamlingen.
+    assert.doesNotMatch(t, /Svara i|8,99|1,602|1,60·|kondensator/, id);
+  }
+  assert.deepEqual(niva, { 1: 7, 2: 2 });
+  const ok = (id, v, enh) => {
+    assert.ok(Math.abs(qc(id).rättSvar - v) <= 1e-9 * Math.abs(v), id);
+    assert.equal(qc(id).svarEnhet, enh, id);
+  };
+  ok('8.936', 2 * 0.24, 'N');
+  ok('8.941', (8.0 - 2.0) / 2, 'nC');
+  ok('8.943', 1.2 / 4, 'N');
+  // Väteatomen: facit lagras avrundat så att både e = 1,602·10⁻¹⁹ och 1,60·10⁻¹⁹ C godtas.
+  const vate = (e) => 8.99e9 * e ** 2 / 5.3e-11 ** 2;
+  assert.equal(qc('8.938').rättSvar, 8.2e-8);
+  for (const e of [1.602e-19, 1.6e-19]) assert.ok(Math.abs(vate(e) - 8.2e-8) < 0.05e-8);
+  const ratt = (id) => qc(id).alternativ.find((a) => a.ratt).txt;
+  assert.equal(ratt('8.937'), 'En fjärdedel så stor');
+  assert.match(ratt('8.939'), /leder bort laddningen/);
+  assert.match(ratt('8.940'), /positiv laddning hamnar närmast/);
+  assert.equal(ratt('8.942'), 'Åt höger');
+  assert.equal(ratt('8.944'), 'Kulornas massor');
+});
