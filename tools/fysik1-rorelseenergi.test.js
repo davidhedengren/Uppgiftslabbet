@@ -116,12 +116,14 @@ const cases=[
  ['5.706',.45*g*3.2],['5.708',Math.sqrt(2*g*20)],['5.709',1200*(20**2-10**2)/2],['5.710',Math.sqrt(2*6.0*1.5/2.0)],
  ['5.711',Math.sqrt(2*g*.45)],['5.712',12**2/(2*g)],['5.713',1300*20**2/2],['5.714',20*g*8.0-20*10**2/2],
  ['5.715',(85*g*12+85*4.0**2/2-85*13**2/2)/150],['5.716',.20*g*2.05/.050],['5.717',Math.sqrt(5.0**2+2*g*25)],['5.718',Math.sqrt(25**2-2*g*15)],
+ // mängdträning 2026-12-08 (tools/mangd_2026_12_04/fy1_rorelseenergi.py)
+ ['5.858',900-400],['5.859',40*2.0**2/2],['5.860',2.0*(0.75*4)**2/2],['5.862',120*(100/50)**2],['5.863',500*g*20],['5.864',1200-900],['5.865',18/(1.5*g)],
  ['5.639',[1500*(50/3.6)**2/(2*11200),50/3.6*0.80+1500*(50/3.6)**2/(2*11200),3.6*Math.sqrt((70/3.6)**2-2*(11200/1500)*(50/3.6*0.80+1500*(50/3.6)**2/(2*11200)-70/3.6*0.80))]],
 ];
 function check(id,expected){const t=q(id),want=Array.isArray(expected)?expected:[expected],got=Array.isArray(t.rättSvar)?t.rättSvar:[t.rättSvar];assert.equal(want.length,got.length,id);want.forEach((v,i)=>{const tol=Array.isArray(t.tolerans)?t.tolerans[i]:t.tolerans;assert.ok(Math.abs(v-got[i])<=tol+Number.EPSILON*32*Math.max(Math.abs(v),Math.abs(got[i])),`${id} del ${i}: ${v} jämfört med ${got[i]} ± ${tol}`);});}
 
-test('Rörelseenergi: samtliga 121 numeriska uppgifter räknas självständigt',()=>{const tasks=c.window.BANK.filter(t=>t.kap===5&&t.omr==='rorelseenergi'&&(typeof t.rättSvar==='number'||Array.isArray(t.rättSvar)));assert.equal(tasks.length,121);assert.deepEqual(new Set(cases.map(x=>x[0])),new Set(tasks.map(x=>x.id)));for(const[id,v]of cases)check(id,v);});
-test('Alla 231 numeriska slutsvar är förenliga med de oberoende beräkningarna',()=>{
+test('Rörelseenergi: samtliga 128 numeriska uppgifter räknas självständigt',()=>{const tasks=c.window.BANK.filter(t=>t.kap===5&&t.omr==='rorelseenergi'&&(typeof t.rättSvar==='number'||Array.isArray(t.rättSvar)));assert.equal(tasks.length,128);assert.deepEqual(new Set(cases.map(x=>x[0])),new Set(tasks.map(x=>x.id)));for(const[id,v]of cases)check(id,v);});
+test('Alla 238 numeriska slutsvar är förenliga med de oberoende beräkningarna',()=>{
  let checked=0; const failures=[];
  for(const[id,expected]of cases){const t=q(id),vs=Array.isArray(expected)?expected:[expected];
   vs.forEach((v,i)=>{const part=t.spelDelar?t.spelDelar[i]:t,cardId=t.spelDelar?id+String.fromCharCode(97+i):id;
@@ -132,7 +134,7 @@ test('Alla 231 numeriska slutsvar är förenliga med de oberoende beräkningarna
    if(!(Math.abs(shown-v)<=tol+Number.EPSILON*32*Math.max(Math.abs(v),Math.abs(shown)))) failures.push(`${cardId}: facit visar ${shown}, fysisk beräkning ${v} ± ${tol}`); checked++;
   });
  }
- assert.equal(checked,231); assert.deepEqual(failures,[]);
+ assert.equal(checked,238); assert.deepEqual(failures,[]);
 });
 test('Fristående kort behåller sina givna värden och fysikaliska modeller',()=>{
  assert.match(q('5.488').spelDelar[1].t,/tyngdpunkten/);assert.match(q('5.488').spelDelar[1].t,/konstant retardation/);

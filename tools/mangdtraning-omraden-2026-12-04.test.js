@@ -2715,3 +2715,29 @@ test('Fy1 Coulombs lag: 8.936–8.944, sju på nivå 1 och två på nivå 2 (202
   assert.equal(ratt('8.942'), 'Åt höger');
   assert.equal(ratt('8.944'), 'Kulornas massor');
 });
+
+test('Fy1 rörelseenergi: 5.858–5.866, sju på nivå 1 och två på nivå 2 (2026-12-08)', () => {
+  const qe = (id) => FY1.find((x) => x.id === id && x.omr === 'rorelseenergi');
+  const niva = { 1: 0, 2: 0 };
+  const fam = new Set();
+  for (let n = 858; n <= 866; n++) {
+    const id = `5.${n}`;
+    const q = qe(id);
+    assert.ok(q, id);
+    niva[q.traningsniva]++;
+    fam.add(q.familj);
+    assert.doesNotMatch(q.t.replace(/<svg[\s\S]*?<\/svg>/g, ''), /Svara i|9,82|9,81/, id);
+    assert.match(q.s, /<p class="facit-rubrik">[^<]*\\\([^<]*\\\)/, id);
+  }
+  assert.deepEqual(niva, { 1: 7, 2: 2 });
+  // Alla tre delmomenten får kort, inte bara insättning i Ek = mv²/2.
+  assert.equal(fam.size, 3);
+  assert.equal(qe('5.858').rättSvar, 500);
+  assert.equal(qe('5.864').rättSvar, 300);
+  assert.equal(qe('5.861').alternativ.find((a) => a.ratt).txt, 'En fotboll');
+  assert.equal(qe('5.866').alternativ.find((a) => a.ratt).txt, 'Graf B');
+  // Fotbollen har störst rörelseenergi, men katten ligger nära: eleven måste räkna.
+  const ek = [[0.43, 25], [4.0, 8.0], [0.058, 50], [70, 1.5]].map(([m, v]) => m * v * v / 2);
+  assert.equal(ek.indexOf(Math.max(...ek)), 0);
+  assert.ok(ek[0] - ek[1] < 10);
+});

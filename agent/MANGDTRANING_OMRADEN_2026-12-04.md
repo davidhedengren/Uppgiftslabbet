@@ -2478,3 +2478,35 @@ Kontroller:
 - Självrättningen godkänner bland annat 480 mN, +3 nC, \(3\cdot10^{-9}\) C och 300 mN, och underkänner −3 nC.
 - SVG-granskningen har inga anmärkningar, och testsviten har samma 61 kända fel som före omgången.
 - Regressionstest: ”Fy1 Coulombs lag: 8.936–8.944, sju på nivå 1 och två på nivå 2 (2026-12-08)”.
+
+## Fy1 Rörelseenergi och energiprincipen (rorelseenergi), 2026-12-08
+
+Området hade 17 kort på nivå 1, och nästan alla var en insättning i \(E_k=mv^2/2\). Modulen
+`tools/mangd_2026_12_04/fy1_rorelseenergi.py` ger nio kort, sju på nivå 1 och två på nivå 2, fördelade på alla tre
+delmomenten. Facit har givet och sökt, formeln i en rubrik och en svarsrad. Tyngdfaktorn g står bara i facit. Sju kort
+har en figur. Tabellkortet och bilen som kör dubbelt så fort har ingen, eftersom en bild inte tillför något där.
+
+| Id | Sammanhang | Formel | Nivå | Svar |
+|---|---|---|---:|---|
+| 5.858 | Skateboardåkare i en ramp | energiprincipen | 1 | 500 J |
+| 5.859 | Arbetet för att dra igång en kälke | \(W=\Delta E_k\) | 1 | 80 J |
+| 5.860 | Rörelseenergin ur en v–t-graf | \(E_k=mv^2/2\) | 1 | 9,0 J |
+| 5.861 | Vilket av fyra föremål har störst \(E_k\) (tabell, flerval) | \(E_k=mv^2/2\) | 2 | fotbollen |
+| 5.862 | Bilen som kör dubbelt så fort | \(E_k\sim v^2\) | 1 | 480 kJ |
+| 5.863 | Berg-och-dalbana | \(E_p=mgh\) | 1 | 98 kJ |
+| 5.864 | Kälke nedför en backe (stapeldiagram) | energiprincipen | 1 | 300 J |
+| 5.865 | Hur högt en vagn rullar upp | \(mgh=E_k\) | 2 | 1,2 m |
+| 5.866 | Grafen för \(E_k\) mot fart (flerval) | \(E_k\sim v^2\) | 1 | graf B |
+
+Området har nu 70 kort på nivå 1–2, varav 24 på nivå 1.
+
+Kontroller:
+- KaTeX gav 0 fel. Bankvalidatorn, `konstigt.py` och `kvar.py fy1 omr:rorelseenergi` har inga anmärkningar på de nya korten.
+- I renderingen pekade kälkens rep bakåt, etiketten vid B låg på rampen, höjdmåttet ”20 m” hamnade utanför bilden och
+  tabellen visade 4 och 8 i stället för 4,0 och 8,0. Allt är rättat.
+- I 5.863 prövades att lagra facit avrundat (98 000 J) för att också godta g = 9,81 N/kg. Kunskapsgymmet behandlar ett
+  heltalsfacit strängare, så då underkändes 98 200 J. Facit är därför det exakta värdet med g = 9,82 N/kg, som i övriga
+  energikort. Självrättningen godkänner 98 kJ, 98 200 J och \(9{,}8\cdot10^4\).
+- `fysik1-rorelseenergi.test.js` räknar de sju numeriska korten oberoende (121 → 128 uppgifter, 231 → 238 slutsvar).
+- SVG-granskningen har inga anmärkningar, och testsviten har samma 61 kända fel som före omgången.
+- Regressionstest: ”Fy1 rörelseenergi: 5.858–5.866, sju på nivå 1 och två på nivå 2 (2026-12-08)”.
