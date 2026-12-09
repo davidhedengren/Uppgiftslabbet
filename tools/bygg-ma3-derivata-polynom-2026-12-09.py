@@ -76,7 +76,7 @@ def bygg():
 
     K(FE, 1, p(r'För funktionen \(f\) gäller att \(f(x)=3x^2+12x\).') + p('För vilket \\(x\\) har grafen en horisontell tangent?'),
       [li(HT, mt(r'f^{\prime}(x)=6x+12')),
-       li('Lös ekvationen', al('6x+12=0', '6x=-12', 'x=-2'))],
+       li(r'Sätt \(6x+12=0\) och lös ut \(x\)', al('6x+12=0', '6x=-12', 'x=-2'))],
       r'\(x=-2\)', r'En horisontell tangent har lutningen 0. Sätt \(f^{\prime}(x)=0\).', -2, tol=0)
 
     r3 = 'Avtagande'
@@ -115,7 +115,7 @@ def bygg():
 
     K(FE, 1, p(r'För funktionen \(f\) gäller att \(f(x)=x^3-12x\).') + p(r'Lös ekvationen \(f^{\prime}(x)=0\).'),
       [li(DR, mt(r'f^{\prime}(x)=3x^2-12')),
-       li('Lös ekvationen', al('3x^2-12=0', 'x^2=4', r'x=\pm2'))],
+       li(r'Sätt \(3x^2-12=0\) och lös ut \(x^2\)', al('3x^2-12=0', 'x^2=4', r'x=\pm2'))],
       r'\(x=-2\) och \(x=2\)', r'Derivatan blir \(3x^2-12\). Glöm inte den negativa roten.', [-2, 2], tol=0, mangd='x')
 
     r8 = r'\(f(x)=x^2-4x\)'
@@ -130,7 +130,7 @@ def bygg():
 
     K(FE, 1, p(r'För funktionen \(f\) gäller att \(f(x)=5x^2-20x+3\).') + p('För vilket \\(x\\) har grafen en horisontell tangent?'),
       [li(HT, mt(r'f^{\prime}(x)=10x-20')),
-       li('Lös ekvationen', al('10x-20=0', 'x=2'))],
+       li(r'Sätt \(10x-20=0\) och lös ut \(x\)', al('10x-20=0', 'x=2'))],
       r'\(x=2\)', 'Konstanten 3 påverkar inte derivatan. Sätt derivatan lika med noll.', 2, tol=0)
 
     K(FP, 1, p(r'För funktionen \(f\) gäller att \(f(x)=x^2+kx\).') + p(r'Bestäm \(k\) om \(f^{\prime}(0)=5\).'),
@@ -215,7 +215,7 @@ def bygg():
 
     K(FE, 2, p(r'För funktionen \(f\) gäller att \(f(x)=x^3-3x\).') + p('I vilka punkter har grafen lutningen 24? Ange \\(x\\)-värdena.'),
       [li(r'Lutningen är \(f^{\prime}(x)\)', mt(r'f^{\prime}(x)=3x^2-3')),
-       li('Lös ekvationen', al('3x^2-3=24', '3x^2=27', 'x^2=9', r'x=\pm3'))],
+       li(r'Sätt \(3x^2-3=24\) och lös ut \(x^2\)', al('3x^2-3=24', '3x^2=27', 'x^2=9', r'x=\pm3'))],
       r'\(x=-3\) och \(x=3\)', 'Sätt derivatan lika med 24, inte lika med 0.', [-3, 3], tol=0, mangd='x')
 
     K(FE, 2, p(r'Funktionerna \(f(x)=x^2\) och \(g(x)=4x-x^2\) har samma lutning för ett visst \(x\).') + p('Bestäm detta \\(x\\).'),
