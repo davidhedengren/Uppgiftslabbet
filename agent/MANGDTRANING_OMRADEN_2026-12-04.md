@@ -2890,3 +2890,93 @@ Kontroller för de tre omgångarna:
   elektronerna, ”vila”, ”0,15 kg” och A/B vid rutnätet). De flyttades, och därefter har de 30 korten inga anmärkningar.
   Testsviten har samma fel som före påfyllnaden (AI-banken och SVG-testets testmiljö).
 - Regressionstest: tre tester sist i `tools/mangdtraning-omraden-2026-12-04.test.js` (2026-12-08).
+
+## Fy1 Fission (fission), 2026-12-09
+
+Modulen `tools/mangd_2026_12_04/fy1_fission_3.py` ger åtta kort, fem på nivå 1 och tre på nivå 2. Alla utom flervalet
+9.905 har figur.
+
+| Id | Sammanhang | Formel | Nivå | Svar |
+|---|---|---|---:|---|
+| 9.905 | Vad fission och fusion har gemensamt (flerval) | \(E=mc^2\) | 1 | massan minskar |
+| 9.906 | Moderatorn bromsar en neutron från 2 MeV till 0,025 eV | kvot | 1 | \(8{,}0\cdot10^7\) |
+| 9.907 | Uran-235 i en bränslekuts | delen = andelen · det hela | 1 | 0,20 g |
+| 9.908 | Massminskningen 0,12 mg när en provbit klyvs | \(E=mc^2\) | 1 | \(1{,}08\cdot10^{10}\) J |
+| 9.909 | Energin som inte blir fragmentens rörelseenergi | delen = andelen · det hela | 1 | 30 MeV |
+| 9.910 | Energin i en hel bränslestav i kWh | \(E=m\cdot8{,}2\cdot10^{10}\) J/g | 2 | \(1{,}6\cdot10^6\) kWh |
+| 9.911 | Effekten ur antalet klyvningar per sekund | \(P=N\cdot E/t\) | 2 | 0,96 MW |
+| 9.912 | Generationen då kedjereaktionen passerar 1 000 klyvningar | \(N=2^{g-1}\) | 2 | 11 |
+
+Området har nu 52 kort på nivå 1–2.
+
+## Fy1 Standardmodellen (standardmodellen), 2026-12-09
+
+Modulen `tools/mangd_2026_12_04/fy1_standardmodellen_3.py` ger åtta kort, fem på nivå 1 och tre på nivå 2, ingen nivå 3
+(lärarens beslut). Kvarkarnas laddningar står bara i facit.
+
+| Id | Sammanhang | Nivå | Svar |
+|---|---|---:|---|
+| 9.913 | Laddningen hos en antiuppkvark (flerval, figur) | 1 | \(-\tfrac23e\) |
+| 9.914 | Tauonens massa jämförd med myonens (stapeldiagram) | 1 | 17 gånger |
+| 9.915 | Laddningen hos en kaon, u och anti-s (flerval, figur) | 1 | \(+e\) |
+| 9.916 | s-kvarkens generation i standardmodellens tabell | 1 | generation 2 |
+| 9.917 | Varför toppkvarkar inte finns i vanlig materia (tabell) | 1 | tunga, sönderfaller |
+| 9.918 | W-partikelns laddning vid beta-minus-sönderfall (figur) | 2 | \(-e\) |
+| 9.919 | Grundämnet ur 20 uppkvarkar och 19 nedkvarkar (figur) | 2 | kväve |
+| 9.920 | Leptoner i en egenskapstabell | 2 | Q och S |
+
+Området har nu 53 kort på nivå 1–2. Användaren bad 2026-12-09 att inte fylla på standardmodellen och liknande
+områden mer, utan i stället de vanligaste områdena.
+
+## Fy1 De fyra fundamentala krafterna (fyra_krafterna), 2026-12-09
+
+Modulen `tools/mangd_2026_12_04/fy1_fyra_krafterna_4.py` ger sju kort, fem på nivå 1 och två på nivå 2.
+
+| Id | Sammanhang | Nivå | Svar |
+|---|---|---:|---|
+| 9.921 | Största kraften mellan två protoner 1 mm ifrån varandra | 1 | elektromagnetiska |
+| 9.922 | Den starka kraften är 100 gånger den elektriska (230 N) | 1 | 23 000 N |
+| 9.923 | Urankärnans diameter jämförd med den starka kraftens räckvidd | 1 | 5 |
+| 9.924 | Kraften som saknas i standardmodellen (utan figur) | 1 | gravitationen |
+| 9.925 | Kraften som rör högtalarens membran | 1 | elektromagnetiska |
+| 9.926 | Lyftkraften på en båt | 2 | elektromagnetiska |
+| 9.927 | Två dammkorn med var sin extra elektron | 2 | elektriska, ungefär 3,5 gånger |
+
+Området har nu 54 kort på nivå 1–2.
+
+## Fy1 a–t-diagram (at_diagram), 2026-12-09
+
+Området hade 49 kort på nivå 1–2, nästan alla av typen ”arean ger hastighetsändringen”. Modulen
+`tools/mangd_2026_12_04/fy1_at_diagram.py` ger åtta kort, tre på nivå 1 och fem på nivå 2, med andra frågeformer.
+Tabelluppgiften 3.949 har ingen figur, eftersom tabellen är representationen. När accelerationen kan vara negativ står
+tidsetiketterna under diagrammet, inte vid t-axeln mitt i grafen.
+
+| Id | Sammanhang | Formel | Nivå | Svar |
+|---|---|---|---:|---|
+| 3.946 | Vilket v–t-diagram som hör till ett a–t-diagram (fyra små diagram) | \(\Delta v=a\cdot t\) | 2 | A |
+| 3.947 | Vilket a–t-diagram som hör till en cyklist som bromsar | \(a=\Delta v/\Delta t\) | 1 | A |
+| 3.948 | Farten före ett krocktest i km/h | \(\Delta v=a\cdot t\) | 2 | 72 km/h |
+| 3.949 | Elcykel, accelerationen i en tabell | \(\Delta v=a\cdot t\) | 1 | 6,0 m/s |
+| 3.950 | När golvet trycker hårdast i en hiss | \(F_N=m(g+a)\) | 2 | 0–2 s |
+| 3.951 | Sprinter med jämnt avtagande acceleration | triangelns area | 2 | 9,0 m/s |
+| 3.952 | En bil som backar med positiv acceleration | tecken på \(v\) och \(a\) | 2 | farten minskar |
+| 3.953 | Farten efter 2,0 s fritt fall | \(\Delta v=a\cdot t\) | 1 | 19,6 m/s |
+
+Området har nu 57 kort på nivå 1–2.
+
+Kontroller för de fyra omgångarna 2026-12-09:
+- Fråga, ledtråd och facit är renderade i 390 px och genomlästa. Tidsetiketterna i a–t-diagrammen med negativa värden
+  flyttades under grafen. SVG-granskningen anmärkte på ”urankärna” mot cirkeln och minustecknen i dammkornens
+  elektroner; båda är rättade. Högtalarens ljudbågar (9.925) tolkas som vinkelbågar, men är avsiktliga.
+  I a–t-diagrammen låg ”−300” mot tidsetiketten ”0,00” (3.948, axeln går nu till −330) och ”a = −g” på en
+  rutnätslinje (3.953, etiketten ligger nu ovanför linjen).
+- Självrättningen är prövad i Kunskapsgymmets sida. Två fel hittades och rättades: 9.909 frågade först efter 170 MeV,
+  och då godtogs 200 (170 avrundat till en värdesiffra är just hela energin), och 9.908 godtog inte svaret räknat med
+  c = 3,00·10⁸ (8,19 mot 8,18). Nu är massminskningen 0,12 mg, så att båda värdena på c ger 1,08·10¹⁰ J.
+  3.953 godtar 19,6, 19,64 och 20 m/s men inte 19,62 (g = 9,81 med fyra värdesiffror), eftersom svaret jämförs med
+  facit avrundat till elevens precision. Det gäller alla uppgifter med g och lämnas som det är.
+- Språk: ”sammanlagd” är bytt mot ”tillsammans” enligt stilguiden, och ”Schematisk” är borta ur en figurtext.
+  `konstigt.py` har inga anmärkningar på de nya korten.
+- Testerna `fysik1-fission`, `fysik1-partiklar-medicin` och `fysik1-standardmodellen-2026-10-21` räknar de nya svaren
+  självständigt. Hjälpfunktionen `omgang` i `mangdtraning-omraden-2026-12-04.test.js` tar nu nivåfördelningen som
+  parameter, och flerval om begrepp behöver ingen formel i en rubrik.

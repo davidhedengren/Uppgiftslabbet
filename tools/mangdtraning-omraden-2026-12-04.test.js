@@ -2991,7 +2991,7 @@ test('Fy1 parallellkoppling: 8.945–8.953, sex på nivå 1 och tre på nivå 2 
 });
 
 // Gemensam kontroll för de tre omgångarna 2026-12-08 (ström, seriekoppling andra omgången, arbete).
-function omgang(omr, prefix, fran, till, figurUtan) {
+function omgang(omr, prefix, fran, till, figurUtan, fordelning = { 1: 6, 2: 4 }) {
   const qf = (id) => FY1.find((x) => x.id === id && x.omr === omr);
   const niva = { 1: 0, 2: 0 };
   for (let n = fran; n <= till; n++) {
@@ -3001,10 +3001,11 @@ function omgang(omr, prefix, fran, till, figurUtan) {
     niva[q.traningsniva]++;
     if (!figurUtan.includes(id)) assert.match(q.t, /<svg/, id);
     assert.doesNotMatch(q.t.replace(/<svg[\s\S]*?<\/svg>/g, ''), /Svara |Avrunda|sammanlagd|kondensator|F_\\parallel|F_\\perp/i, id);
-    assert.match(q.s, /<p class="facit-rubrik">[^<]*\\\([^<]*\\\)/, id);
+    // Formeln i en rubrik krävs för räkneuppgifter. Flerval om begrepp förklaras med ord.
+    if (q.svarstyp !== 'alternativ') assert.match(q.s, /<p class="facit-rubrik">[^<]*\\\([^<]*\\\)/, id);
     assert.equal(q.tillagd, 'mängdträning 2026-12-04', id);
   }
-  assert.deepEqual(niva, { 1: 6, 2: 4 });
+  assert.deepEqual(niva, fordelning);
   return qf;
 }
 
@@ -3065,4 +3066,70 @@ test('Fy1 arbete: 5.876–5.885, Fx och Fy, tabell, F–s-diagram och lyft (2026
   near(qf('5.881').rättSvar, 120 * 0.8, 1e-9, '5.881');
   near(qf('5.882').rättSvar, (180 * 0.5) / 2, 1e-12, '5.882');
   assert.equal(ratt('5.885'), 'Arbetet är lika stort i A och B.');
+});
+
+test('Fy1 fission: 9.905–9.912, fem på nivå 1 och tre på nivå 2 (2026-12-09)', () => {
+  const qf = omgang('fission', 9, 905, 912, ['9.905'], { 1: 5, 2: 3 });
+  assert.equal(qf('9.905').alternativ.find((a) => a.ratt).txt, 'Massan minskar totalt, och skillnaden frigörs som energi.');
+  near(qf('9.906').rättSvar, 2e6 / 0.025, 1e-6, '9.906');
+  near(qf('9.907').rättSvar, 0.040 * 5.0, 1e-12, '9.907');
+  // E = mc² med c = 2,998·10⁸ och 3,00·10⁸ ger samma tre värdesiffror (1,08·10¹⁰ J).
+  for (const c of [2.998e8, 3.00e8]) assert.equal((0.12e-6 * c * c / 1e10).toFixed(2), '1.08');
+  near(qf('9.908').rättSvar, 0.12e-6 * 2.998e8 ** 2, 1, '9.908');
+  // 30 MeV och inte 170 MeV: en värdesiffra av 170 blir 200, som är hela energin.
+  near(qf('9.909').rättSvar, 0.15 * 200, 1e-9, '9.909');
+  near(qf('9.910').rättSvar, (2000 * 0.035 * 8.2e10) / 3.6e6, 1e-3, '9.910');
+  for (const e of [1.60e-19, 1.602e-19]) near(3.0e16 * 200e6 * e / 1e6, 0.96, 0.005, '9.911 e');
+  assert.equal(qf('9.911').rättSvar, 0.96);
+  assert.equal(qf('9.912').rättSvar, Math.ceil(Math.log2(1000)) + 1);
+  assert.equal(qf('9.912').tolerans, 0);
+});
+
+test('Fy1 standardmodellen: 9.913–9.920, ingen nivå 3 (2026-12-09)', () => {
+  const qf = omgang('standardmodellen', 9, 913, 920, ['9.917', '9.920'], { 1: 5, 2: 3 });
+  const ratt = (id) => qf(id).alternativ.find((a) => a.ratt).txt;
+  assert.equal(ratt('9.913'), '\\(-\\tfrac23e\\)');
+  near(qf('9.914').rättSvar, 1777 / 106, 1e-12, '9.914');
+  assert.equal(ratt('9.915'), '\\(+e\\)');
+  assert.equal(ratt('9.916'), 'Generation 2');
+  assert.match(qf('9.917').t, /<table class="data">/);
+  assert.equal(ratt('9.918'), '\\(-e\\)');
+  // 2Z + N = 20 uppkvarkar och Z + 2N = 19 nedkvarkar ger Z = 7 (kväve).
+  const Z = (2 * 20 - 19) / 3;
+  assert.equal(Z, 7);
+  assert.equal(ratt('9.919'), 'Kväve');
+  assert.equal(ratt('9.920'), 'Q och S');
+  assert.ok(qf('9.913').t.match(/<svg/));
+});
+
+test('Fy1 fyra krafterna: 9.921–9.927 (2026-12-09)', () => {
+  const qf = omgang('fyra_krafterna', 9, 921, 927, ['9.924'], { 1: 5, 2: 2 });
+  const ratt = (id) => qf(id).alternativ.find((a) => a.ratt).txt;
+  assert.equal(ratt('9.921'), 'Den elektromagnetiska kraften');
+  assert.equal(qf('9.922').rättSvar, 230 * 100);
+  assert.equal(qf('9.923').rättSvar, 15 / 3);
+  assert.equal(ratt('9.924'), 'Gravitationen');
+  // Dammkornen: Fe/Fg ≈ 3,5 med k, e och G ur formelsamlingen.
+  const kvot = (8.99e9 * 1.602e-19 ** 2) / (6.674e-11 * 1e-18);
+  near(kvot, 3.46, 0.01, '9.927');
+  assert.match(ratt('9.927'), /bara några gånger större/);
+});
+
+test('Fy1 a–t-diagram: 3.946–3.953, nya frågeformer (2026-12-09)', () => {
+  const qf = omgang('at_diagram', 3, 946, 953, ['3.949'], { 1: 3, 2: 5 });
+  const ratt = (id) => qf(id).alternativ.find((a) => a.ratt).txt;
+  assert.equal(ratt('3.946'), 'A');
+  assert.equal(ratt('3.947'), 'A');
+  // Två figurer i 3.946 och 3.947: grafen och de fyra små diagrammen.
+  for (const id of ['3.946', '3.947']) assert.equal((qf(id).t.match(/<svg/g) || []).length, 2, id);
+  near(qf('3.948').rättSvar, 250 * 0.080 * 3.6, 1e-9, '3.948');
+  assert.equal(qf('3.948').svarEnhet, 'km/h');
+  assert.match(qf('3.949').t, /<table class="data">/);
+  near(qf('3.949').rättSvar, 2.0 * 3, 1e-12, '3.949');
+  assert.equal(ratt('3.950'), '0–2 s');
+  near(qf('3.951').rättSvar, (3 * 6) / 2, 1e-12, '3.951');
+  assert.equal(ratt('3.952'), 'Farten minskar');
+  // Fritt fall: g = 9,8, 9,81 och 9,82 ger 19,6 m/s med tre värdesiffror.
+  for (const g of [9.8, 9.81, 9.82]) assert.equal((g * 2.0).toFixed(1), '19.6');
+  assert.doesNotMatch(qf('3.953').t.replace(/<svg[\s\S]*?<\/svg>/g, ''), /9[,.]8/);
 });
