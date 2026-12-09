@@ -3187,3 +3187,30 @@ test('Fy1 gaslagen: 6.786–6.795, sex på nivå 1 och fyra på nivå 2 (2026-12
   // R står inte i texten.
   assert.doesNotMatch(qf('6.795').t, /8[,.]31/);
 });
+
+test('Fy1 laddning: 8.974–8.983, sex på nivå 1 och fyra på nivå 2 (2026-12-09)', () => {
+  const qf = omgang('laddning', 8, 974, 983, ['8.980', '8.983']);
+  const ratt = (id) => qf(id).alternativ.find((a) => a.ratt).txt;
+  const e = 1.602e-19;
+  near(qf('8.974').rättSvar, (9 - 10) * e, 1e-30, '8.974');
+  assert.equal(qf('8.975').rättSvar, 14 - 10);
+  assert.match(ratt('8.976'), /^Positiv/);
+  // e = 1,60·10⁻¹⁹ och 1,602·10⁻¹⁹ C ger samma svar med tre värdesiffror.
+  for (const ee of [1.6e-19, 1.602e-19]) {
+    assert.equal((0.40e-6 / ee / 1e12).toFixed(2), '2.50');
+    assert.equal((0.40e-9 / ee / 1e9).toFixed(2), '2.50');
+    assert.equal((8.0e-9 / ee / 2.7e23 / 1e-13).toFixed(2), '1.85');
+  }
+  near(qf('8.977').rättSvar, 0.40e-6 / e, 1, '8.977');
+  assert.match(ratt('8.978'), /^Båda bladen har fått negativ/);
+  assert.match(ratt('8.979'), /^Laddning som bildas/);
+  // Bara 5,6·10⁻¹⁹ C ger inget heltal av elementarladdningar.
+  const Q = { 'Droppe A': 3.2, 'Droppe B': 8.0, 'Droppe C': 5.6, 'Droppe D': 9.6 };
+  const fel = Object.entries(Q).filter(([, q]) => Math.abs(q / 1.6 - Math.round(q / 1.6)) > 0.1).map(([n]) => n);
+  assert.deepEqual(fel, [ratt('8.980')]);
+  assert.equal(ratt('8.981'), 'Positiv');
+  near(qf('8.982').rättSvar, 0.40e-9 / e, 1, '8.982');
+  near(qf('8.983').rättSvar, 8.0e-9 / e / 2.7e23, 1e-18, '8.983');
+  // Elementarladdningen står inte i texten.
+  for (let n = 974; n <= 983; n++) assert.doesNotMatch(qf(`8.${n}`).t, /1[,.]60?2?\s*·\s*10⁻¹⁹/, `8.${n}`);
+});

@@ -3035,3 +3035,31 @@ en vit bakgrund) och på flaskans kork vid överkanten. Självrättningen är pr
 först efter temperaturen vid 100 kPa (250 K), och då godtogs 300 eftersom 250 avrundat till en värdesiffra är 300. Nu är
 svaret 200 K. Klassrummet var först 9,0 × 7,0 × 3,0 m, vilket gav 7,75·10³ eller 7,76·10³ mol beroende på R och 273,15.
 Testet står i `mangdtraning-omraden-2026-12-04.test.js`. Området har nu 65 kort på nivå 1–2.
+
+## Fy1 Elektrisk laddning (laddning), 2026-12-09
+
+Laddning hade 55 kort på nivå 1–2. De flesta var omräkningar av typen ”får … extra elektroner. Bestäm laddningen.”, och
+få hade figur. Modulen `tools/mangd_2026_12_04/fy1_laddning.py` ger tio kort, sex på nivå 1 och fyra på nivå 2.
+Elementarladdningen står inte i texten (formelsamlingen). Talen är valda så att e = 1,60·10⁻¹⁹ och 1,602·10⁻¹⁹ C ger
+samma svar med tre värdesiffror. Tabellen med oljedroppar (8.980) och andelen extra elektroner (8.983) har ingen figur;
+i 8.980 är tabellen representationen, och i 8.983 skulle en bild av en kula inte tillföra något.
+
+| Id | Sammanhang | Formel | Nivå | Svar |
+|---|---|---|---:|---|
+| 8.974 | Jon ritad med 9 protoner och 10 elektroner | \(Q=(N_p-N_e)e\) | 1 | −1,6·10⁻¹⁹ C |
+| 8.975 | Metallplatta med 14 plus- och 10 minustecken | \(Q=(N_+-N_-)e\) | 1 | 4 elektroner |
+| 8.976 | Marken under ett åskmoln (flerval) | influens | 1 | positiv |
+| 8.977 | Gnista vid ett dörrhandtag, 0,40 µC | \(Q=Ne\) | 1 | 2,5·10¹² |
+| 8.978 | Elektroskop som nuddas av en negativ stav (flerval) | lika laddningar | 1 | båda bladen negativa |
+| 8.979 | Tankbil som jordas med en kabel (flerval) | laddningsutjämning | 1 | ingen gnista |
+| 8.980 | Fyra oljedroppar, vilket mätvärde som måste vara fel (flerval) | \(Q=Ne\), \(N\) heltal | 2 | droppe C |
+| 8.981 | Fyra hängande kulor, tecknet på D (flerval) | bortstötning och dragning | 2 | positiv |
+| 8.982 | Kammens laddning mot antalet drag (diagram) | \(Q=Ne\) | 2 | 2,5·10⁹ per drag |
+| 8.983 | Andelen extra elektroner i en kopparkula | \(Q=Ne\) | 2 | 1,8·10⁻¹³ |
+
+Kontroller: fråga, ledtråd och facit är renderade i 390 px och genomlästa. SVG-granskningen anmärkte på plus- och
+minustecken skrivna som text i små ringar (8.974–8.976), trådarna genom bokstäverna i kulorna (8.981), ”gnista” mot
+dörren (8.977) och axeltexterna mot rutnätet (8.982). Tecknen ritas nu som linjer, trådarna slutar vid kulans kant och
+axeltexterna har vit bakgrund. Byggskriptet stoppade ”En elev” i 8.980, som nu har ett namn. Självrättningen är prövad i
+Kunskapsgymmets sida. `konstigt.py` läser inte svar skrivna med upphöjda siffror (2,5·10¹²) och flaggar dem därför; det
+är falska fynd. Området har nu 65 kort på nivå 1–2.
