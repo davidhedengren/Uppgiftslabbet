@@ -91,7 +91,7 @@ def bygg():
     P.axlar(range(-4, 3), range(-2, 5), 'x', 'y')
     bruten(P, [(-4, 2), (-1, -1), (1.5, 4)])
     P.text(0.25, -1.55, 'y = f(x)', BLA, 14, 'start', True)
-    K(FG, 1, p(r'Grafen till \(f\) består av två räta delar.')
+    K(FG, 1, p(r'Figuren visar grafen till \(f\), som består av två räta delar.')
       + P.svg('En bruten linje från (−4, 2) ner till (−1, −1) och sedan upp genom (0, 1) och (1, 3)')
       + p(r'a) Bestäm \(f^{\prime}(-2)\).') + p(r'b) Bestäm \(f^{\prime}(1)\).') + p(r'c) För vilket \(x\) saknar \(f\) derivata?'),
       [li(r'a) Den vänstra delen går genom \((-4,\,2)\) och \((-2,\,0)\). Lutning: \(k=\frac{\Delta y}{\Delta x}\)',
@@ -106,7 +106,7 @@ def bygg():
     P = H.Plot(0, 6, 0, 160, 360, 300, 46, 18, 18, 40)
     P.axlar(range(0, 7), range(0, 161, 20), 't', 'K')
     bruten(P, [(0, 0), (2, 40), (6, 160)])
-    K(FG, 1, p(r'Grafen visar avgiften \(K(t)\) kronor för att stå \(t\) timmar i ett parkeringshus. Avgiften räknas per minut.')
+    K(FG, 1, p(r'Figuren visar avgiften \(K(t)\) kronor för att stå \(t\) timmar i ett parkeringshus. Avgiften räknas per minut.')
       + P.svg('Två räta sträckor: från (0, 0) till (2, 40) och från (2, 40) till (6, 160)')
       + p(r'Bestäm \(K^{\prime}(3)\).'),
       [li(r'\(t=3\) ligger på den andra sträckan. Lutning: \(k=\frac{\Delta y}{\Delta x}\)',
@@ -118,7 +118,7 @@ def bygg():
     P = H.Plot(0, 14, 0, 12, 420, 280, 40, 18, 18, 40)
     P.axlar(range(0, 15), range(0, 13, 2), 't', 'h')
     bruten(P, [(0, 0), (5, 10), (8, 10), (14, 4)])
-    K(FG, 1, p(r'En drönare stiger, står still i luften en stund och sjunker sedan. Grafen visar höjden \(h(t)\) meter efter '
+    K(FG, 1, p(r'En drönare stiger, står still i luften en stund och sjunker sedan. Figuren visar höjden \(h(t)\) meter efter '
                r'\(t\) sekunder.')
       + P.svg('Tre räta sträckor: från (0, 0) till (5, 10), från (5, 10) till (8, 10) och från (8, 10) till (14, 4)')
       + p(r'För vilka \(t\) i intervallet \(0\lt t\lt14\) är \(h\) inte deriverbar?'),
@@ -152,7 +152,7 @@ def bygg():
     P = H.Plot(0, 8, 150, 400, 380, 290, 50, 18, 18, 40)
     P.axlar(range(0, 9), range(150, 401, 50), 'x', 'h')
     bruten(P, [(0, 200), (3, 350), (5, 350), (8, 200)])
-    K(FG, 1, p(r'Grafen visar höjden \(h(x)\) meter över havet när man har gått \(x\) km längs en vandringsled.')
+    K(FG, 1, p(r'Figuren visar höjden \(h(x)\) meter över havet när man har gått \(x\) km längs en vandringsled.')
       + P.svg('Tre räta sträckor: från (0, 200) till (3, 350), från (3, 350) till (5, 350) och från (5, 350) till (8, 200)')
       + p(r'Bestäm \(h^{\prime}(6)\).'),
       [li(r'\(x=6\) ligger på den sista sträckan. Lutning: \(k=\frac{\Delta y}{\Delta x}\)',
@@ -162,7 +162,7 @@ def bygg():
       enhet='m/km', formaga=('begrepp', 'procedur'))
 
     r8 = 'Nej, differenskvoten närmar sig olika värden från vänster och från höger'
-    K(FG, 1, p(r'Tabellen visar differenskvoten för en funktion \(f\) i punkten där \(x=2\), för några små värden på \(h\).')
+    K(FG, 1, p(r'I tabellen visas differenskvoten för en funktion \(f\) i punkten där \(x=2\), för några små värden på \(h\).')
       + tabell(r'\frac{f(2+h)-f(2)}{h}', ['-0{,}1', '-0{,}01', '-0{,}001', '0{,}001', '0{,}01', '0{,}1'],
                ['0,9', '0,99', '0,999', '3,001', '3,01', '3,1'])
       + p(r'Är \(f\) deriverbar där \(x=2\)?'),

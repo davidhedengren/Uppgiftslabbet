@@ -80,9 +80,9 @@ def bygg():
       r'\(x=-2\)', r'En horisontell tangent har lutningen 0. Sätt \(f^{\prime}(x)=0\).', -2, tol=0)
 
     r3 = 'Avtagande'
-    K(FT, 1, p(r'Derivatan till en funktion är \(f^{\prime}(x)=4x-8\).') + p(r'Är \(f\) växande eller avtagande där \(x=1\)?'),
+    K(FT, 1, p(r'För funktionen \(f\) gäller att \(f^{\prime}(x)=4x-8\).') + p(r'Är \(f\) växande eller avtagande där \(x=1\)?'),
       [li(r'Derivatans tecken avgör: \(f^{\prime}(x)\lt0\) ger avtagande', mt(r'f^{\prime}(1)=4\cdot1-8=-4')),
-       li('Tolka tecknet', p('Derivatan är negativ, så grafen lutar nedåt där. Funktionen är avtagande.'))],
+       li('\(f^{\prime}(1)=-4\lt0\): grafen lutar nedåt där \(x=1\)', p('Derivatan är negativ, så grafen lutar nedåt där. Funktionen är avtagande.'))],
       r'\(f\) är avtagande där \(x=1\).', r'Sätt in \(x=1\) i derivatan. Är värdet positivt eller negativt?', r3, fmt='text',
       formaga=('begrepp',),
       alt=[('Växande', r'\(f^{\prime}(1)=-4\) är negativ. En växande funktion har positiv derivata.'),
@@ -179,9 +179,9 @@ def bygg():
       tol=0, mangd='x')
 
     r16 = r'\(-2\lt x\lt 2\)'
-    K(FT, 2, p(r'Derivatan till en funktion är \(f^{\prime}(x)=x^2-4\).') + p(r'För vilka \(x\) är \(f\) avtagande?'),
+    K(FT, 2, p(r'För funktionen \(f\) gäller att \(f^{\prime}(x)=x^2-4\).') + p(r'För vilka \(x\) är \(f\) avtagande?'),
       [li(r'Avtagande där \(f^{\prime}(x)\lt0\)', mt(r'x^2-4\lt0\quad\Leftrightarrow\quad x^2\lt4')),
-       li('Tolka med grafen till derivatan',
+       li('Parabeln \(y=x^2-4\) ligger under x-axeln mellan nollställena',
           p(r'\(y=x^2-4\) är en parabel med nollställena \(-2\) och \(2\). Den ligger under x-axeln mellan dem.'))],
       r'\(f\) är avtagande då \(-2\lt x\lt2\).', r'Var är \(x^2-4\) negativt? Tänk på parabeln \(y=x^2-4\).', r16, fmt='text',
       formaga=('begrepp', 'procedur'),
@@ -191,9 +191,9 @@ def bygg():
            (r'\(x\lt-4\)', r'Gränserna är derivatans nollställen \(\pm2\), inte \(-4\).')])
 
     r17 = 'Avtagande'
-    K(FT, 2, p(r'Derivatan till en funktion är \(f^{\prime}(x)=(x-1)(x-5)\).') + p(r'Är \(f\) växande eller avtagande där \(x=3\)?'),
+    K(FT, 2, p(r'För funktionen \(f\) gäller att \(f^{\prime}(x)=(x-1)(x-5)\).') + p(r'Är \(f\) växande eller avtagande där \(x=3\)?'),
       [li(r'Derivatans tecken: \(f^{\prime}(3)\)', mt(r'f^{\prime}(3)=(3-1)(3-5)=2\cdot(-2)=-4')),
-       li('Tolka tecknet', p(r'Derivatan är negativ, så \(f\) är avtagande där \(x=3\).'))],
+       li('\(f^{\prime}(3)=-4\lt0\) ger avtagande', p(r'Derivatan är negativ, så \(f\) är avtagande där \(x=3\).'))],
       r'\(f\) är avtagande där \(x=3\).', r'Sätt in \(x=3\) i båda parenteserna. Vilket tecken får produkten?', r17, fmt='text',
       formaga=('begrepp',),
       alt=[('Växande', r'\(3-5\) är negativt, så produkten \(2\cdot(-2)\) är negativ.'),
@@ -232,7 +232,7 @@ def bygg():
       + P2.svg('En rät linje genom (0, −3) och (3, 0). Den visar derivatan f′(x)')
       + p(r'För vilka \(x\) är \(f\) växande?'),
       [li(r'\(f\) är växande där \(f^{\prime}(x)\gt0\)', p('Det är där grafen till derivatan ligger ovanför x-axeln.')),
-       li('Läs av i figuren', p(r'Linjen skär x-axeln i \(x=3\) och ligger ovanför den till höger om 3.'))],
+       li('Derivatans graf skär x-axeln i \(x=3\)', p(r'Linjen skär x-axeln i \(x=3\) och ligger ovanför den till höger om 3.'))],
       r'\(f\) är växande då \(x\gt3\).', 'Grafen visar derivatan. Var ligger den ovanför x-axeln?', r22, fmt='text', formaga=('begrepp',),
       alt=[(r'\(x\lt3\)', 'Där ligger derivatans graf under x-axeln. Då är \\(f\\) avtagande.'),
            (r'\(x\gt0\)', r'För \(0\lt x\lt3\) är derivatan negativ, så \(f\) avtar där.'),
