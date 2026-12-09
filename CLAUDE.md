@@ -68,6 +68,7 @@ Eleverna är gymnasieelever; texten ska vara enkel och konkret.
 - Allmänt: internt utvecklarspråk i elevtext, kryssprodukter, och nya uppgifter som är massproducerade. Användaren vill ha relativt unika uppgifter med egna sammanhang.
 - Rationella uttryck: ”Ange för vilka \(x\) uttrycket inte är definierat.”, i ett eget stycke efter uttrycket. Inte ”vilka x-värden som måste uteslutas”, ”inte är tillåtna i originaluttrycket” eller ”förbjudna x-värden” (felrapport Ma3 1.28, 2026-12-02).
 - Kraftkomposanter vid lutande plan och liknande uppdelningar skrivs \(F_x\) (längs planet eller riktningen) och \(F_y\) (vinkelrätt mot den), aldrig \(F_\parallel\) eller \(F_\perp\). Resultantens komposanter skrivs \(R_x\) och \(R_y\). Säg i rubriken med ord vilken riktning det gäller (användarbeslut 2026-12-08, `tools/sprak/fy1_fx_fy.py`).
+- Diagram med mätpunkter och en redan anpassad linje (fysik): punkterna sprids tydligt runt linjen, och linjen går exakt genom ett rutkryss långt ut, så att eleven måste läsa av en punkt på linjen och inte ett mätvärde (användarbeslut 2026-12-09, felrapport Fy1 2.8, `tools/fy-anpassad-linje-rutkryss-2026-12-09.py`).
 - Begreppen interpolation och extrapolation används inte i uppgifter, facit eller ledtrådar (användarbeslut 2026-10-22, begreppen tas inte upp på gymnasiet). Skriv i stället vardagligt, till exempel ”inom det undersökta intervallet” och ”långt utanför mätvärdena”. Ma2 4.142 och 4.224 togs bort av detta skäl.
 
 ## Kurser och planeringar

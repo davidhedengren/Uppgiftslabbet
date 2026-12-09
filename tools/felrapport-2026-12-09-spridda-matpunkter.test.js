@@ -1,5 +1,7 @@
 // Felrapport Fy1 2.8 (2026-12-09): mätpunkterna får inte ligga på den anpassade linjen.
 // Eleven ska behöva läsa av punkter på linjen som inte är mätvärden. Logg: agent/FELRAPPORTER_2026-12-09_0937.md
+// Samma dag kompletterat: linjen går genom ett rutkryss, nya lutningar i 2.8, 2.173, 2.174 och 5.464
+// (agent/FY_ANPASSAD_LINJE_RUTKRYSS_2026-12-09.md, tools/fy-anpassad-linje-rutkryss-2026-12-09.test.js).
 const test = require('node:test');
 const assert = require('node:assert');
 const fs = require('fs');
@@ -23,19 +25,19 @@ function strangar(o, ut = []) {
 
 // id: linjens lutning och skärning i diagrammets enheter, största axelvärden.
 const FY1 = {
-  '2.8': [8.5, 0],
+  '2.8': [8.0, 0],
   '2.39': [2.0, 0],
   '2.171': [0.4, 0],
   '2.172': [0.9, 0],
-  '2.173': [140, 50],
-  '2.174': [7.8, 0],
+  '2.173': [140, 100],
+  '2.174': [7.2, 0],
 };
 
 function data(svg) {
-  const xt = [...svg.matchAll(/x="([\d.]+)" y="[\d.]+" text-anchor="middle">([\d,.]+)<\/text>/g)]
-    .map((m) => [Number(m[1]), Number(m[2].replace(',', '.'))]);
-  const yt = [...svg.matchAll(/x="[\d.]+" y="([\d.]+)" text-anchor="end">([\d,.]+)<\/text>/g)]
-    .map((m) => [Number(m[1]) - 4, Number(m[2].replace(',', '.'))]);
+  const xt = [...svg.matchAll(/x="([\d.]+)" y="[\d.]+" text-anchor="middle">([\d,. ]+)<\/text>/g)]
+    .map((m) => [Number(m[1]), Number(m[2].replace(/ /g, '').replace(',', '.'))]);
+  const yt = [...svg.matchAll(/x="[\d.]+" y="([\d.]+)" text-anchor="end">([\d,. ]+)<\/text>/g)]
+    .map((m) => [Number(m[1]) - 4, Number(m[2].replace(/ /g, '').replace(',', '.'))]);
   const kx = (xt[1][0] - xt[0][0]) / xt[1][1];
   const ky = (yt[0][0] - yt[1][0]) / yt[1][1];
   const punkter = [...svg.matchAll(/<circle cx="([\d.]+)" cy="([\d.]+)" r="4" class="matpunkt"\/>/g)]
@@ -69,20 +71,18 @@ for (const [id, [k, m0]] of Object.entries(FY1)) {
   });
 }
 
-test('Fy1 2.8: facit och svar är oförändrade', () => {
+test('Fy1 2.8: facit läser av rutkrysset på linjen', () => {
   const q = hitta(fy1, '2.8');
-  assert.strictEqual(q.rättSvar, 8.5);
-  assert.match(q.s, /\(20 cm³, 170 g\) på den anpassade röda linjen/);
+  assert.strictEqual(q.rättSvar, 8.0);
+  assert.match(q.s, /\(20 cm³, 160 g\), där linjen går genom ett\s+rutkryss/);
 });
 
-test('Fy2 5.464: galaxerna ligger inte på linjen och P är ingen galax', () => {
+test('Fy2 5.464: galaxerna ligger inte på linjen, och ingen punkt P är given', () => {
   const q = hitta(fy2, '5.464');
-  const pkt = [...q.t.matchAll(/<circle cx="([\d.]+)" cy="([\d.]+)" r="5" fill="#216d87"\/>/g)]
-    .map((m) => [(Number(m[1]) - 72) / 1.24, (264 - Number(m[2])) * 21000 / 230]);
-  assert.strictEqual(pkt.length, 7);
-  for (const [d, v] of pkt) {
-    assert.ok(Math.abs(v - 68 * d) >= 400, `galaxen (${d}, ${v}) ligger på linjen`);
-    assert.ok(Math.hypot(d - 250, (v - 17000) / 68) > 15, 'en galax sammanfaller med P');
-  }
-  assert.strictEqual(q.rättSvar, 68.0);
+  const svg = q.t.match(/<svg[^]*?<\/svg>/)[0];
+  const {punkter} = data(svg);
+  assert.strictEqual(punkter.length, 7);
+  for (const [d, v] of punkter) assert.ok(Math.abs(v - 75 * d) >= 700, `galaxen (${d}, ${v}) ligger på linjen`);
+  assert.doesNotMatch(q.t, /markerade punkten/);
+  assert.strictEqual(q.rättSvar, 75.0);
 });

@@ -49,7 +49,7 @@ test('Flytgräns, blandningsantagande och mätfel förklaras utan fel slutsats',
  for(const id of ['2.102','2.174'])assert.match(q(id).s,/bubbl/i,id);
  // A bubble raises apparent V and lowers rho; it cannot explain a point above the m(V) line.
  assert.ok(100/(20+2)<100/20);
- assert.match(q('2.173').s,/700/);assert.match(q('2.173').s,/50/);
+ assert.match(q('2.173').s,/700/);assert.match(q('2.173').s,/flaska\}\}=100\\ /);
 });
 
 test('Oavrundade mellanled i hålkub, sammansatt kula och stålfat',()=>{
