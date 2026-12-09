@@ -3133,3 +3133,31 @@ test('Fy1 a–t-diagram: 3.946–3.953, nya frågeformer (2026-12-09)', () => {
   for (const g of [9.8, 9.81, 9.82]) assert.equal((g * 2.0).toFixed(1), '19.6');
   assert.doesNotMatch(qf('3.953').t.replace(/<svg[\s\S]*?<\/svg>/g, ''), /9[,.]8/);
 });
+
+test('Fy1 arkimedes: 6.776–6.785, sex på nivå 1 och fyra på nivå 2 (2026-12-09)', () => {
+  const qf = omgang('arkimedes', 6, 776, 785, ['6.782']);
+  const ratt = (id) => qf(id).alternativ.find((a) => a.ratt).txt;
+  const g = 9.82;
+  // 200 ml: g = 9,81 och 9,82 ger båda 1,96 N med tre värdesiffror.
+  for (const gg of [9.81, 9.82]) assert.equal((1000 * 0.20e-3 * gg).toFixed(2), '1.96');
+  near(qf('6.776').rättSvar, 1000 * 0.20e-3 * g, 1e-9, '6.776');
+  near(qf('6.777').rättSvar, 0.060 * g, 1e-12, '6.777');
+  assert.equal(ratt('6.778'), 'Lyftkraften är lika stor på alla tre');
+  assert.match(ratt('6.779'), /^Den sjunker, eftersom tyngdkraften ökar/);
+  near(qf('6.780').rättSvar, 2.6 + 1.9, 1e-12, '6.780');
+  assert.match(ratt('6.781'), /^Djupare, eftersom sötvatten/);
+  // Tabellen: tyngd delat med lyftkraft = föremålets densitet i förhållande till vattnets.
+  const kvot = { 'Föremål A': 5.0 / 2.0, 'Föremål B': 4.0 / 0.5, 'Föremål C': 2.4 / 1.0 };
+  assert.equal(ratt('6.782'), Object.entries(kvot).sort((a, b) => b[1] - a[1])[0][0]);
+  assert.match(qf('6.782').t, /<table class="data">/);
+  // Diagrammet: 6,0 N i luft och 4,5 N helt under vatten. Samma svar med g = 9,81 och 9,82.
+  for (const gg of [9.81, 9.82]) near(qf('6.783').rättSvar, (1.5 / (1000 * gg)) * 1e6, 0.5, '6.783');
+  const perBallong = 1.29 * 0.012 - (0.18 * 0.012 + 0.002);
+  assert.equal(qf('6.784').rättSvar, Math.ceil(0.025 / perBallong));
+  near(qf('6.785').rättSvar, 1000 * 0.18 - 3.0, 1e-9, '6.785');
+  // Vattnets densitet står bara i kgInstruktion, inte i frågetexten.
+  for (const id of ['6.776', '6.783', '6.785']) {
+    assert.doesNotMatch(qf(id).t, /1000\s*kg\/m|1,00\s*g\/cm/, id);
+    assert.match(qf(id).kgInstruktion || '', /1000 kg\/m³/, id);
+  }
+});

@@ -2980,3 +2980,31 @@ Kontroller för de fyra omgångarna 2026-12-09:
 - Testerna `fysik1-fission`, `fysik1-partiklar-medicin` och `fysik1-standardmodellen-2026-10-21` räknar de nya svaren
   självständigt. Hjälpfunktionen `omgang` i `mangdtraning-omraden-2026-12-04.test.js` tar nu nivåfördelningen som
   parameter, och flerval om begrepp behöver ingen formel i en rubrik.
+
+## Fy1 Arkimedes princip (arkimedes), 2026-12-09
+
+Användaren bad 2026-12-09 om mängdträning i de vanligaste områdena i stället för modern fysik. Arkimedes hade 59 kort
+på nivå 1–2, och många var samma mening med nya tal (”Ett föremål är helt nedsänkt … Bestäm lyftkraften.”). Modulen
+`tools/mangd_2026_12_04/fy1_arkimedes.py` ger tio kort, sex på nivå 1 och fyra på nivå 2, med nya sammanhang och
+representationer. Vattnets densitet står bara i kgInstruktion. Luftens och heliumets densitet är gasdensiteter och står
+i texten (6.784). Mättabellen i 6.782 har ingen figur, eftersom tabellen är representationen.
+
+| Id | Sammanhang | Formel | Nivå | Svar |
+|---|---|---|---:|---|
+| 6.776 | Bräddkärl, 200 ml rinner över i ett mätglas | \(F_L=\rho Vg\) | 1 | 2,0 N |
+| 6.777 | Ägg som svävar i saltvatten | \(F_L=mg\) | 1 | 0,59 N |
+| 6.778 | Tre lika stora kulor av trä, aluminium och bly (flerval) | \(F_L=\rho Vg\) | 1 | lika stor |
+| 6.779 | Ubåt som pumpar in vatten i en tank (flerval) | \(mg>F_L\) | 1 | sjunker |
+| 6.780 | Kraftmätaren i luft när den visar 2,6 N under vatten | \(F_{\text{mätare}}+F_L=mg\) | 1 | 4,5 N |
+| 6.781 | Lastfartyg från havet upp i en flod (flerval) | \(F_L=\rho Vg\) | 1 | djupare |
+| 6.782 | Mättabell med tre föremål, störst densitet (flerval) | \(mg/F_L=\rho_{\text{f}}/\rho_{\text{v}}\) | 2 | föremål B |
+| 6.783 | Kraftmätarens utslag mot sänkdjupet, cylinderns volym | \(V=F_L/(\rho g)\) | 2 | 150 cm³ |
+| 6.784 | Heliumballonger som ska lyfta en leksak på 25 g | \(F_L=\rho_{\text{luft}}Vg\) | 2 | 3 st |
+| 6.785 | Flotte av cellplast, största last | \(F_L=(m_1+m_2)g\) | 2 | 180 kg |
+
+Kontroller: fråga, ledtråd och facit är renderade i 390 px och genomlästa. Långa formelrader är delade för mobilen.
+SVG-granskningen hade ett fynd (”vatten pumpas in” mot pilen i 6.779), som är rättat. Självrättningen är prövad i
+Kunskapsgymmets sida. Bräddkärlet hade först 300 ml, och då gav g = 9,81 svaret 2,94 N, som underkändes mot 2,95 N. Med
+200 ml ger både 9,81 och 9,82 svaret 1,96 N. I 6.784 skiljer 3 ballonger rätt svar från 2, som man får om man glömmer
+gummit. Språktestet underkände ”en leksak på 25 g”, som är omskrivet. Testet står i
+`mangdtraning-omraden-2026-12-04.test.js`. Området har nu 69 kort på nivå 1–2.
