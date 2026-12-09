@@ -3008,3 +3008,30 @@ Kunskapsgymmets sida. Bräddkärlet hade först 300 ml, och då gav g = 9,81 sva
 200 ml ger både 9,81 och 9,82 svaret 1,96 N. I 6.784 skiljer 3 ballonger rätt svar från 2, som man får om man glömmer
 gummit. Språktestet underkände ”en leksak på 25 g”, som är omskrivet. Testet står i
 `mangdtraning-omraden-2026-12-04.test.js`. Området har nu 69 kort på nivå 1–2.
+
+## Fy1 Gaslagen (gaslagen), 2026-12-09
+
+Gaslagen hade 55 kort på nivå 1–2, och många var formelinsättningar med en instängd gas (spruta, ballong, däck,
+bubbla). Modulen `tools/mangd_2026_12_04/fy1_gaslagen.py` ger tio kort, sex på nivå 1 och fyra på nivå 2. R står inte
+i texten (formelsamlingen). Talen är valda så att 273 och 273,15 K samt R = 8,31 och 8,314 ger samma svar med tre
+värdesiffror. Temperaturkorten i 6.788 och kolvtabellen i 6.791 har ingen figur, eftersom tabellen är representationen.
+
+| Id | Sammanhang | Formel | Nivå | Svar |
+|---|---|---|---:|---|
+| 6.786 | p–T-diagram för en stel behållare, avläsning | \(p/T\) konstant | 1 | 200 K |
+| 6.787 | Vilket av fyra p–V-diagram som visar Boyles lag (flerval) | \(p_1V_1=p_2V_2\) | 1 | diagram A |
+| 6.788 | Högst temperatur av 300 K, 20 °C, 30 °C och 290 K (flerval) | \(T=t+273\) | 1 | 30 °C |
+| 6.789 | PET-flaska som skruvas igen på en fjälltopp | \(p_1V_1=p_2V_2\) | 1 | 1,1 liter |
+| 6.790 | Ballong i frysen (flerval) | \(V_1/T_1=V_2/T_2\) | 1 | krymper |
+| 6.791 | Cylinder med kolv, tre tillfällen i en tabell | \(pV\) konstant | 1 | 60 kPa |
+| 6.792 | Syltburk som stängs vid 90 °C och svalnar | \(p_1/T_1=p_2/T_2\) | 2 | 81 kPa |
+| 6.793 | Väderballong från marken till 26 kPa och −50 °C | \(p_1V_1/T_1=p_2V_2/T_2\) | 2 | 12 m³ |
+| 6.794 | p–V-diagram med en markerad punkt | \(p_1V_1=p_2V_2\) | 2 | 1,2 liter |
+| 6.795 | Luften i ett klassrum, 8,0 × 6,0 × 3,0 m | \(pV=nRT\) | 2 | 5,9·10³ mol |
+
+Kontroller: fråga, ledtråd och facit är renderade i 390 px och genomlästa. `·` inne i `\text{}` renderades som ett
+fel och är bytt mot `\cdot` mellan två `\text`. SVG-granskningen anmärkte på punktetiketten i p–V-diagrammet (den har nu
+en vit bakgrund) och på flaskans kork vid överkanten. Självrättningen är prövad i Kunskapsgymmets sida. 6.786 frågade
+först efter temperaturen vid 100 kPa (250 K), och då godtogs 300 eftersom 250 avrundat till en värdesiffra är 300. Nu är
+svaret 200 K. Klassrummet var först 9,0 × 7,0 × 3,0 m, vilket gav 7,75·10³ eller 7,76·10³ mol beroende på R och 273,15.
+Testet står i `mangdtraning-omraden-2026-12-04.test.js`. Området har nu 65 kort på nivå 1–2.

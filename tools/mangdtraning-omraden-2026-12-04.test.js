@@ -3161,3 +3161,29 @@ test('Fy1 arkimedes: 6.776–6.785, sex på nivå 1 och fyra på nivå 2 (2026-1
     assert.match(qf(id).kgInstruktion || '', /1000 kg\/m³/, id);
   }
 });
+
+test('Fy1 gaslagen: 6.786–6.795, sex på nivå 1 och fyra på nivå 2 (2026-12-09)', () => {
+  const qf = omgang('gaslagen', 6, 786, 795, ['6.788', '6.791']);
+  const ratt = (id) => qf(id).alternativ.find((a) => a.ratt).txt;
+  near(qf('6.786').rättSvar, 80 / (200 / 500), 1e-9, '6.786');
+  assert.equal(ratt('6.787'), 'Diagram A');
+  // 300 K = 27 °C, 20 °C = 293 K, 30 °C = 303 K, 290 K = 17 °C.
+  const T = { 'Kort 1: 300 K': 300, 'Kort 2: 20 °C': 293, 'Kort 3: 30 °C': 303, 'Kort 4: 290 K': 290 };
+  assert.equal(ratt('6.788'), Object.entries(T).sort((a, b) => b[1] - a[1])[0][0]);
+  near(qf('6.789').rättSvar, (72 * 1.5) / 100, 1e-12, '6.789');
+  assert.match(ratt('6.790'), /^Den krymper/);
+  near(qf('6.791').rättSvar, (2.0 * 150) / 5.0, 1e-12, '6.791');
+  assert.match(qf('6.791').t, /<table class="data">/);
+  // 273 och 273,15 K samt R = 8,31 och 8,314 ger samma svar med tre värdesiffror.
+  for (const k of [273, 273.15]) {
+    assert.equal(((100 * (20 + k)) / (90 + k)).toFixed(1), '80.7');
+    assert.equal((4.0 * (100 / 26) * ((-50 + k) / (15 + k))).toFixed(1), '11.9');
+    for (const R of [8.31, 8.314]) assert.equal(Math.round((100e3 * 144) / (R * (20 + k)) / 10), 591);
+  }
+  near(qf('6.792').rättSvar, (100 * 293) / 363, 0.05, '6.792');
+  near(qf('6.793').rättSvar, 4.0 * (100 / 26) * (223.15 / 288.15), 1e-9, '6.793');
+  near(qf('6.794').rättSvar, 300 / 250, 1e-12, '6.794');
+  near(qf('6.795').rättSvar, (100e3 * 8.0 * 6.0 * 3.0) / (8.314 * 293.15), 1e-6, '6.795');
+  // R står inte i texten.
+  assert.doesNotMatch(qf('6.795').t, /8[,.]31/);
+});
