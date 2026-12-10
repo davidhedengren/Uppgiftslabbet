@@ -41,8 +41,13 @@ function skapaSida(send, opts) {
   };
   const keyboard = {
     async type(text, o = {}) { for (const ch of String(text)) { await send('Input.dispatchKeyEvent', {type: 'keyDown', key: ch, text: ch, unmodifiedText: ch}); await send('Input.dispatchKeyEvent', {type: 'keyUp', key: ch}); if (o.delay) await vila(o.delay); } },
+    async insertText(text) { await send('Input.insertText', {text: String(text)}); },
     async press(key) {
-      const K = {Enter: {key: 'Enter', code: 'Enter', windowsVirtualKeyCode: 13, text: '\r'}, Escape: {key: 'Escape', code: 'Escape', windowsVirtualKeyCode: 27}}[key];
+      const K = {Enter: {key: 'Enter', code: 'Enter', windowsVirtualKeyCode: 13, text: '\r'}, Escape: {key: 'Escape', code: 'Escape', windowsVirtualKeyCode: 27},
+        Backspace: {key: 'Backspace', code: 'Backspace', windowsVirtualKeyCode: 8},
+        End: {key: 'End', code: 'End', windowsVirtualKeyCode: 35},
+        'Control+A': {key: 'a', code: 'KeyA', windowsVirtualKeyCode: 65, modifiers: 2, commands: ['selectAll']},
+        'Control+C': {key: 'c', code: 'KeyC', windowsVirtualKeyCode: 67, modifiers: 2, commands: ['copy']}}[key];
       if (!K) throw new Error('Okänd tangent ' + key);
       await send('Input.dispatchKeyEvent', {type: 'keyDown', ...K}); await send('Input.dispatchKeyEvent', {type: 'keyUp', ...K, text: undefined});
     },
@@ -91,6 +96,7 @@ const chromium = {
         await send('Page.enable'); await send('Runtime.enable');
         await send('Emulation.setDeviceMetricsOverride', {width: viewport.width, height: viewport.height, deviceScaleFactor, mobile: false});
         await send('Emulation.setFocusEmulationEnabled', {enabled: true}).catch(() => {});
+        await send('Browser.grantPermissions', {permissions: ['clipboardReadWrite', 'clipboardSanitizedWrite'], origin: 'https://www.geogebra.org'}).catch(() => {});
         const sida = skapaSida(send, {viewport});
         sida.close = async () => { try { ws.close(); await fetch(bas + '/json/close/' + t.id); } catch (_) {} };
         sidor.push(sida);

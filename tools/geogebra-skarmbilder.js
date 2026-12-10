@@ -141,8 +141,18 @@ async function shoot(page, file, clip) {
 }
 
 async function openMainMenuPerspektiv(page) {
-  await page.locator('.rightButtonPanel button').last().click();
-  await page.waitForTimeout(1000);
+  // geogebra.org laddar ibland klart först efter några sekunder: försök öppna menyn igen om Perspektiv saknas.
+  for (let forsok = 1; ; forsok++) {
+    await page.locator('.rightButtonPanel button').last().click();
+    await page.waitForTimeout(1500);
+    try {
+      await page.waitForSelector('button.gwt-StackPanelItem:has-text("Perspektiv")', { timeout: 5000 });
+      break;
+    } catch (e) {
+      if (forsok >= 4) throw e;
+      await page.waitForTimeout(3000);
+    }
+  }
   await page.click('button.gwt-StackPanelItem:has-text("Perspektiv")');
   await page.waitForTimeout(1000);
 }
@@ -293,12 +303,14 @@ async function job(browser, port, outDir, j, log) {
 // ---- Sannolikhetskalkylatorn (normalfördelning) ----
 const NVIEW = { width: +(process.env.NVIEW_W || 520), height: +(process.env.NVIEW_H || 630) };
 const MODE = { vanster: 'Öppet åt vänster', intervall: 'Intervall', hoger: 'Öppet åt höger' };
+const KNAPP = (m) => (WEBB ? `button[aria-label="${MODE[m]}"]` : `button[title="${MODE[m]}"]`);
 let urklippsLas = Promise.resolve();
 
 async function openProbability(page) {
   await openMainMenuPerspektiv(page);
   await page.click('li.gwt-MenuItem[role=menuitem]:has-text("Sannolikhet")');
-  await page.waitForSelector('.comboDistribution', { timeout: 20000 });
+  // geogebra.org har sedan december 2026 en ny Sannolikhetskalkylator (distributionPanel, knappar med aria-label).
+  await page.waitForSelector(WEBB ? '.distributionPanel' : '.comboDistribution', { timeout: 20000 });
   await page.waitForTimeout(1500);
 }
 
@@ -313,7 +325,17 @@ async function fillField(page, k, txt) {
   await page.mouse.click(f.x + f.w / 2, f.y + f.h / 2);
   await page.waitForTimeout(250);
   await page.keyboard.press('Control+A'); await page.keyboard.press('Backspace');
-  await page.keyboard.type(String(txt), { delay: 30 });
+  if (WEBB) {
+    // Nya kalkylatorn räknar om efter varje tangent och tappar då fokus: klicka i rutan igen före varje tecken.
+    for (const ch of String(txt)) {
+      const g = (await probFields(page))[k];
+      await page.mouse.click(g.x + g.w - 4, g.y + g.h / 2);
+      await page.waitForTimeout(150);
+      await page.keyboard.press('End');
+      await page.keyboard.type(ch);
+      await page.waitForTimeout(250);
+    }
+  } else await page.keyboard.type(String(txt), { delay: 30 });
   await page.keyboard.press('Enter');
   await page.waitForTimeout(900);
 }
@@ -357,6 +379,15 @@ async function sharedProbability(browser, port, outDir) {
   } finally { await page.close(); }
 }
 
+// GeoGebra räknar om vid varje tangent och godtar inte en övre gräns under den undre. När 1020 skrivs efter
+// den undre gränsen 1000 stannar fältet på 1. Sätt därför först den undre gränsen till 0, sedan den övre
+// och sist den undre (förutsätter 0 < a < b och b ≥ 1).
+async function fillInterval(page, a, b) {
+  await fillField(page, 2, 0);
+  await fillField(page, 3, b);
+  await fillField(page, 2, a);
+}
+
 async function normalJob(browser, port, outDir, j, log) {
   const page = await newApp(browser, port, NVIEW);
   try {
@@ -364,11 +395,11 @@ async function normalJob(browser, port, outDir, j, log) {
     await page.evaluate(() => document.querySelectorAll('.snackbarComponent').forEach((e) => e.remove()));
     await fillField(page, 0, j.mu);
     await fillField(page, 1, j.sigma);
-    await page.click(`button[title="${MODE[j.mode]}"]`);
+    await page.click(KNAPP(j.mode));
     await page.waitForTimeout(900);
     const n = (await probFields(page)).length; // μ, σ, gräns(er), sannolikhet
     if (j.p !== undefined) await fillField(page, n - 1, j.p);
-    else if (j.mode === 'intervall') { await fillField(page, 2, j.a); await fillField(page, 3, j.b); }
+    else if (j.mode === 'intervall') { await fillInterval(page, j.a, j.b); }
     else await fillField(page, 2, j.mode === 'hoger' ? j.a : j.b);
     await page.click('.closeTabbedKeyboardButton').catch(() => {});
     const vals = await readFields(page);
@@ -376,7 +407,8 @@ async function normalJob(browser, port, outDir, j, log) {
     const etikett = await page.evaluate(() => {
       const ls = [...document.querySelectorAll('.gwt-Label')].filter((l) => l.offsetParent !== null);
       const k = ls.findIndex((l) => l.textContent.trim() === ') =');
-      const l = k >= 0 ? ls[k + 1] : null;
+      const ny = ls.filter((l) => l.parentElement && l.parentElement.classList.contains('probabilityResultRow') && /^-?[0-9.]+$/.test(l.textContent.trim()));
+      const l = k >= 0 ? ls[k + 1] : ny[ny.length - 1] || null;
       if (!l || !/^-?[0-9.]+$/.test(l.textContent.trim())) return null;
       const r = l.getBoundingClientRect();
       return { text: l.textContent.trim(), x: r.x, y: r.y + 8, w: r.width, h: r.height - 16 };
@@ -385,7 +417,7 @@ async function normalJob(browser, port, outDir, j, log) {
     // Avläsningen fokuserar varje fält, och GeoGebra räknar då om från det fält som lämnades sist.
     // Skriv därför in elevens indata igen så att bilden visar exakt det som eleven skriver.
     if (j.p !== undefined) await fillField(page, n - 1, j.p);
-    else if (j.mode === 'intervall') { await fillField(page, 2, j.a); await fillField(page, 3, j.b); }
+    else if (j.mode === 'intervall') { await fillInterval(page, j.a, j.b); }
     else await fillField(page, 2, j.mode === 'hoger' ? j.a : j.b);
     {
       const efter = await readFields(page, j.p !== undefined ? [n - 1] : (j.mode === 'intervall' ? [2, 3] : [2]));
@@ -404,7 +436,7 @@ async function normalJob(browser, port, outDir, j, log) {
       throw new Error(`${j.slug}: GeoGebra visar ${vals}, förväntat ${j.expect}`);
     }
     const f = await probFields(page);
-    const btn = await box(page, page.locator(`button[title="${MODE[j.mode]}"]`));
+    const btn = await box(page, page.locator(KNAPP(j.mode)));
     const items = [
       { ...f[0], n: 1, side: 'corner', pad: 2 },
       { ...f[1], n: 2, side: 'corner', pad: 2 },
@@ -416,13 +448,14 @@ async function normalJob(browser, port, outDir, j, log) {
     if (j.p !== undefined) {
       items.push({ ...sann, n: 4, side: 'corner', pad: 2 });
       // Svaret står i gränsrutan. Etiketten läggs under rutan, så att den inte ser ut att höra till sannolikheten.
-      for (const g of grans) items.push({ ...g, n: 5, label: 'Svaret', side: 'below', pad: 2 });
+      // I nya kalkylatorn ligger fälten längst ner i bilden: då får siffran 5 stå i hörnet som de andra.
+      for (const g of grans) items.push(WEBB ? { ...g, n: 5, side: 'corner', pad: 2 } : { ...g, n: 5, label: 'Svaret', side: 'below', pad: 2 });
     } else {
       for (const [k, g] of grans.entries()) items.push({ ...g, n: 4, side: 'corner', pad: 2, dx: k ? 0 : 0 });
       items.push({ ...sann, n: 5, label: 'Svaret', side: 'right', pad: 2 });
     }
     await annotate(page, items);
-    await shoot(page, path.join(outDir, `geogebra-${j.slug}.png`), { x: 0, y: 85, w: NVIEW.width, h: NVIEW.height - 85 });
+    await shoot(page, path.join(outDir, `geogebra-${j.slug}.png`), { x: 0, y: WEBB ? 52 : 85, w: NVIEW.width, h: NVIEW.height - (WEBB ? 52 : 85) });
   } finally { await page.close(); }
 }
 

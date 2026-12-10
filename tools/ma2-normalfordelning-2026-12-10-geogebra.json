@@ -1,0 +1,278 @@
+{
+ "jobs": [
+  {
+   "slug": "ma2-nf-solros",
+   "typ": "normal",
+   "mu": 180,
+   "sigma": 20,
+   "mode": "hoger",
+   "expect": 0.0668,
+   "a": 210
+  },
+  {
+   "slug": "ma2-nf-mjolk",
+   "typ": "normal",
+   "mu": 1010,
+   "sigma": 6,
+   "mode": "intervall",
+   "expect": 0.9044,
+   "a": 1000,
+   "b": 1020
+  },
+  {
+   "slug": "ma2-nf-kassa",
+   "typ": "normal",
+   "mu": 4,
+   "sigma": 1.2,
+   "mode": "vanster",
+   "expect": 0.7977,
+   "b": 5
+  },
+  {
+   "slug": "ma2-nf-abborre",
+   "typ": "normal",
+   "mu": 40,
+   "sigma": 5,
+   "mode": "vanster",
+   "expect": 35.7919,
+   "p": 0.2
+  },
+  {
+   "slug": "ma2-nf-lopp",
+   "typ": "normal",
+   "mu": 12.5,
+   "sigma": 1.5,
+   "mode": "vanster",
+   "expect": 0.0478,
+   "b": 10
+  },
+  {
+   "slug": "ma2-nf-skruv",
+   "typ": "normal",
+   "mu": 12,
+   "sigma": 0.15,
+   "mode": "intervall",
+   "expect": 0.9545,
+   "a": 11.7,
+   "b": 12.3
+  },
+  {
+   "slug": "ma2-nf-simning",
+   "typ": "normal",
+   "mu": 52,
+   "sigma": 4,
+   "mode": "vanster",
+   "expect": 45.4206,
+   "p": 0.05
+  },
+  {
+   "slug": "ma2-nf-langd",
+   "typ": "normal",
+   "mu": 170,
+   "sigma": 8,
+   "mode": "vanster",
+   "expect": 156.8412,
+   "p": 0.05
+  },
+  {
+   "slug": "ma2-nf-klassA",
+   "typ": "normal",
+   "mu": 50,
+   "sigma": 8,
+   "mode": "hoger",
+   "expect": 0.1056,
+   "a": 60
+  },
+  {
+   "slug": "ma2-nf-klassB",
+   "typ": "normal",
+   "mu": 54,
+   "sigma": 4,
+   "mode": "hoger",
+   "expect": 0.0668,
+   "a": 60
+  },
+  {
+   "slug": "ma2-nf-banan",
+   "typ": "normal",
+   "mu": 180,
+   "sigma": 25,
+   "mode": "intervall",
+   "expect": 0.7699,
+   "a": 150,
+   "b": 210
+  },
+  {
+   "slug": "ma2-nf-batteri",
+   "typ": "normal",
+   "mu": 9.5,
+   "sigma": 0.8,
+   "mode": "hoger",
+   "expect": 0.0521,
+   "a": 10.8
+  },
+  {
+   "slug": "ma2-nf-elin",
+   "typ": "normal",
+   "mu": 62,
+   "sigma": 9,
+   "mode": "vanster",
+   "expect": 0.9088,
+   "b": 74
+  },
+  {
+   "slug": "ma2-nf-garanti",
+   "typ": "normal",
+   "mu": 6,
+   "sigma": 1.2,
+   "mode": "vanster",
+   "expect": 3.5355,
+   "p": 0.02
+  },
+  {
+   "slug": "ma2-nf-z03",
+   "typ": "normal",
+   "mu": 0,
+   "sigma": 1,
+   "mode": "vanster",
+   "expect": -1.8808,
+   "p": 0.03
+  },
+  {
+   "slug": "ma2-nf-z95",
+   "typ": "normal",
+   "mu": 0,
+   "sigma": 1,
+   "mode": "vanster",
+   "expect": 1.6449,
+   "p": 0.95
+  },
+  {
+   "slug": "ma2-nf-vanta",
+   "typ": "normal",
+   "mu": 3,
+   "sigma": 4,
+   "mode": "vanster",
+   "expect": 0.2266,
+   "b": 0
+  },
+  {
+   "slug": "ma2-nf-paketA",
+   "typ": "normal",
+   "mu": 500,
+   "sigma": 4,
+   "mode": "vanster",
+   "expect": 0.1056,
+   "b": 495
+  },
+  {
+   "slug": "ma2-nf-paketB",
+   "typ": "normal",
+   "mu": 503,
+   "sigma": 3,
+   "mode": "vanster",
+   "expect": 0.0038,
+   "b": 495
+  },
+  {
+   "slug": "ma2-nf-c40",
+   "typ": "normal",
+   "mu": 48,
+   "sigma": 12,
+   "mode": "vanster",
+   "expect": 44.9598,
+   "p": 0.4
+  },
+  {
+   "slug": "ma2-nf-c70",
+   "typ": "normal",
+   "mu": 48,
+   "sigma": 12,
+   "mode": "vanster",
+   "expect": 54.2928,
+   "p": 0.7
+  },
+  {
+   "slug": "ma2-nf-z10",
+   "typ": "normal",
+   "mu": 0,
+   "sigma": 1,
+   "mode": "vanster",
+   "expect": -1.2816,
+   "p": 0.1
+  },
+  {
+   "slug": "ma2-nf-z75",
+   "typ": "normal",
+   "mu": 0,
+   "sigma": 1,
+   "mode": "hoger",
+   "expect": 0.6745,
+   "p": 0.25
+  },
+  {
+   "slug": "ma2-nf-z99",
+   "typ": "normal",
+   "mu": 0,
+   "sigma": 1,
+   "mode": "vanster",
+   "expect": 2.3263,
+   "p": 0.99
+  },
+  {
+   "slug": "ma2-nf-sigma4",
+   "typ": "normal",
+   "mu": 500,
+   "sigma": 4,
+   "mode": "vanster",
+   "expect": 0.0228,
+   "b": 492
+  },
+  {
+   "slug": "ma2-nf-sigma3",
+   "typ": "normal",
+   "mu": 500,
+   "sigma": 3,
+   "mode": "vanster",
+   "expect": 0.0038,
+   "b": 492
+  },
+  {
+   "slug": "ma2-nf-z85",
+   "typ": "normal",
+   "mu": 0,
+   "sigma": 1,
+   "mode": "vanster",
+   "expect": -1.0364,
+   "p": 0.15
+  },
+  {
+   "slug": "ma2-nf-z10h",
+   "typ": "normal",
+   "mu": 0,
+   "sigma": 1,
+   "mode": "hoger",
+   "expect": 1.2816,
+   "p": 0.1
+  },
+  {
+   "slug": "ma2-nf-prov",
+   "typ": "normal",
+   "mu": 52.4,
+   "sigma": 21.6,
+   "mode": "intervall",
+   "expect": 0.1818,
+   "a": 50,
+   "b": 60
+  },
+  {
+   "slug": "ma2-nf-z98",
+   "typ": "normal",
+   "mu": 0,
+   "sigma": 1,
+   "mode": "vanster",
+   "expect": 2.0537,
+   "p": 0.98
+  }
+ ]
+}
