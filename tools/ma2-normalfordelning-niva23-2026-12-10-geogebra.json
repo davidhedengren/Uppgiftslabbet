@@ -1,0 +1,382 @@
+{
+ "jobs": [
+  {
+   "slug": "ma2-nf2-apple",
+   "typ": "normal",
+   "mu": 150,
+   "sigma": 20,
+   "mode": "intervall",
+   "expect": 0.7745,
+   "a": 130,
+   "b": 180
+  },
+  {
+   "slug": "ma2-nf2-laddtid",
+   "typ": "normal",
+   "mu": 95,
+   "sigma": 12,
+   "mode": "hoger",
+   "expect": 0.1056,
+   "a": 110
+  },
+  {
+   "slug": "ma2-nf2-kor",
+   "typ": "normal",
+   "mu": 28,
+   "sigma": 4,
+   "mode": "vanster",
+   "expect": 0.0668,
+   "b": 22
+  },
+  {
+   "slug": "ma2-nf2-langdhopp",
+   "typ": "normal",
+   "mu": 4.2,
+   "sigma": 0.4,
+   "mode": "hoger",
+   "expect": 4.7126,
+   "p": 0.1
+  },
+  {
+   "slug": "ma2-nf2-matkasse",
+   "typ": "normal",
+   "mu": 38,
+   "sigma": 7,
+   "mode": "vanster",
+   "expect": 46.9709,
+   "p": 0.9
+  },
+  {
+   "slug": "ma2-nf2-reaktion",
+   "typ": "normal",
+   "mu": 250,
+   "sigma": 45,
+   "mode": "vanster",
+   "expect": 0.1333,
+   "b": 200
+  },
+  {
+   "slug": "ma2-nf2-buss",
+   "typ": "normal",
+   "mu": 3,
+   "sigma": 1.5,
+   "mode": "hoger",
+   "expect": 0.0228,
+   "a": 6
+  },
+  {
+   "slug": "ma2-nf2-lampa",
+   "typ": "normal",
+   "mu": 1000,
+   "sigma": 80,
+   "mode": "hoger",
+   "expect": 0.8944,
+   "a": 900
+  },
+  {
+   "slug": "ma2-nf2-dorr",
+   "typ": "normal",
+   "mu": 180,
+   "sigma": 7,
+   "mode": "vanster",
+   "expect": 191.514,
+   "p": 0.95
+  },
+  {
+   "slug": "ma2-nf2-godis",
+   "typ": "normal",
+   "mu": 205,
+   "sigma": 3,
+   "mode": "vanster",
+   "expect": 0.0478,
+   "b": 200
+  },
+  {
+   "slug": "ma2-nf2-flaska",
+   "typ": "normal",
+   "mu": 331,
+   "sigma": 2,
+   "mode": "hoger",
+   "expect": 0.0228,
+   "a": 335
+  },
+  {
+   "slug": "ma2-nf2-lamm",
+   "typ": "normal",
+   "mu": 4.5,
+   "sigma": 0.6,
+   "mode": "vanster",
+   "expect": 4.0953,
+   "p": 0.25
+  },
+  {
+   "slug": "ma2-nf2-somn",
+   "typ": "normal",
+   "mu": 7.6,
+   "sigma": 0.8,
+   "mode": "vanster",
+   "expect": 8.1396,
+   "p": 0.75
+  },
+  {
+   "slug": "ma2-nf2-tag",
+   "typ": "normal",
+   "mu": 48,
+   "sigma": 3,
+   "mode": "intervall",
+   "expect": 0.5889,
+   "a": 45,
+   "b": 50
+  },
+  {
+   "slug": "ma2-nf2-katt",
+   "typ": "normal",
+   "mu": 4.8,
+   "sigma": 0.7,
+   "mode": "hoger",
+   "expect": 5.1671,
+   "p": 0.3
+  },
+  {
+   "slug": "ma2-nf2-tomat",
+   "typ": "normal",
+   "mu": 85,
+   "sigma": 9,
+   "mode": "intervall",
+   "expect": 0.663,
+   "a": 80,
+   "b": 100
+  },
+  {
+   "slug": "ma2-nf2-kyl",
+   "typ": "normal",
+   "mu": 4.0,
+   "sigma": 0.7,
+   "mode": "hoger",
+   "expect": 0.0161,
+   "a": 5.5
+  },
+  {
+   "slug": "ma2-nf2-vatten",
+   "typ": "normal",
+   "mu": 140,
+   "sigma": 25,
+   "mode": "intervall",
+   "expect": 0.6006,
+   "a": 100,
+   "b": 150
+  },
+  {
+   "slug": "ma2-nf2-maskinA",
+   "typ": "normal",
+   "mu": 250,
+   "sigma": 3,
+   "mode": "vanster",
+   "expect": 0.0478,
+   "b": 245
+  },
+  {
+   "slug": "ma2-nf2-maskinB",
+   "typ": "normal",
+   "mu": 252,
+   "sigma": 5,
+   "mode": "vanster",
+   "expect": 0.0808,
+   "b": 245
+  },
+  {
+   "slug": "ma2-nf2-betygA",
+   "typ": "normal",
+   "mu": 58,
+   "sigma": 14,
+   "mode": "hoger",
+   "expect": 72.5101,
+   "p": 0.15
+  },
+  {
+   "slug": "ma2-nf2-betygF",
+   "typ": "normal",
+   "mu": 58,
+   "sigma": 14,
+   "mode": "vanster",
+   "expect": 48.5571,
+   "p": 0.25
+  },
+  {
+   "slug": "ma2-nf2-bulle",
+   "typ": "normal",
+   "mu": 60,
+   "sigma": 4,
+   "mode": "vanster",
+   "expect": 0.0668,
+   "b": 54
+  },
+  {
+   "slug": "ma2-nf2-garanti",
+   "typ": "normal",
+   "mu": 3.2,
+   "sigma": 0.6,
+   "mode": "vanster",
+   "expect": 0.0228,
+   "b": 2
+  },
+  {
+   "slug": "ma2-nf2-agg",
+   "typ": "normal",
+   "mu": 62,
+   "sigma": 4,
+   "mode": "hoger",
+   "expect": 0.2266,
+   "a": 65
+  },
+  {
+   "slug": "ma2-nf2-paket1",
+   "typ": "normal",
+   "mu": 1002,
+   "sigma": 5,
+   "mode": "intervall",
+   "expect": 0.937,
+   "a": 990,
+   "b": 1010
+  },
+  {
+   "slug": "ma2-nf2-paket2",
+   "typ": "normal",
+   "mu": 1000,
+   "sigma": 5,
+   "mode": "intervall",
+   "expect": 0.9545,
+   "a": 990,
+   "b": 1010
+  },
+  {
+   "slug": "ma2-nf2-q1",
+   "typ": "normal",
+   "mu": 70,
+   "sigma": 10,
+   "mode": "vanster",
+   "expect": 63.2551,
+   "p": 0.25
+  },
+  {
+   "slug": "ma2-nf2-q3",
+   "typ": "normal",
+   "mu": 70,
+   "sigma": 10,
+   "mode": "vanster",
+   "expect": 76.7449,
+   "p": 0.75
+  },
+  {
+   "slug": "ma2-nf2-ifjol",
+   "typ": "normal",
+   "mu": 52,
+   "sigma": 10,
+   "mode": "hoger",
+   "expect": 0.8849,
+   "a": 40
+  },
+  {
+   "slug": "ma2-nf2-iar",
+   "typ": "normal",
+   "mu": 56,
+   "sigma": 9,
+   "mode": "hoger",
+   "expect": 0.9623,
+   "a": 40
+  },
+  {
+   "slug": "ma2-nf2-antagning",
+   "typ": "normal",
+   "mu": 210,
+   "sigma": 30,
+   "mode": "hoger",
+   "expect": 244.5105,
+   "p": 0.125
+  },
+  {
+   "slug": "ma2-nf2-z15",
+   "typ": "normal",
+   "mu": 0,
+   "sigma": 1,
+   "mode": "intervall",
+   "expect": 0.8664,
+   "a": -1.5,
+   "b": 1.5
+  },
+  {
+   "slug": "ma2-nf2-lena1",
+   "typ": "normal",
+   "mu": 45,
+   "sigma": 8,
+   "mode": "intervall",
+   "expect": 0.468,
+   "a": 40,
+   "b": 50
+  },
+  {
+   "slug": "ma2-nf2-lena2",
+   "typ": "normal",
+   "mu": 45,
+   "sigma": 8,
+   "mode": "intervall",
+   "expect": 0.2356,
+   "a": 50,
+   "b": 60
+  },
+  {
+   "slug": "ma2-nf2-flickor",
+   "typ": "normal",
+   "mu": 165,
+   "sigma": 6,
+   "mode": "hoger",
+   "expect": 0.0062,
+   "a": 180
+  },
+  {
+   "slug": "ma2-nf2-pojkar",
+   "typ": "normal",
+   "mu": 178,
+   "sigma": 7,
+   "mode": "hoger",
+   "expect": 0.3875,
+   "a": 180
+  },
+  {
+   "slug": "ma2-nf2-ali",
+   "typ": "normal",
+   "mu": 14.0,
+   "sigma": 0.8,
+   "mode": "vanster",
+   "expect": 0.0668,
+   "b": 12.8
+  },
+  {
+   "slug": "ma2-nf2-bea",
+   "typ": "normal",
+   "mu": 15.2,
+   "sigma": 1.0,
+   "mode": "vanster",
+   "expect": 0.0968,
+   "b": 13.9
+  },
+  {
+   "slug": "ma2-nf2-pizza",
+   "typ": "normal",
+   "mu": 32,
+   "sigma": 6,
+   "mode": "hoger",
+   "expect": 44.3225,
+   "p": 0.02
+  },
+  {
+   "slug": "ma2-nf2-pizzaT",
+   "typ": "normal",
+   "mu": 32,
+   "sigma": 6,
+   "mode": "hoger",
+   "expect": 0.0151,
+   "a": 45
+  }
+ ]
+}
