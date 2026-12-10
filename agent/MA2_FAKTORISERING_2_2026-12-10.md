@@ -10,7 +10,7 @@ Området `faktorisering` (Ma2a/2b/2c, kapitel 1) hade 82 kort. Omgången lägger
 
 - Bryta ut: \(8x-12\) (faktorn 4, inte 2), \(3x^2+x\) (1 blir kvar), \(10ab-15b\), \(x^2y-xy^2\).
 - Konjugatregeln och kvadreringsreglerna baklänges: \(4x^2-1\), \(81-x^2\), \(x^2-8x+16\), \(9x^2+30x+25\) och flerval för
-  \(x^2+6x+9\). Dessutom faktorn som saknas i \(x^2-25=(x-5)(\ \ )\).
+  \(x^2+6x+9\). Ett kort frågar efter faktorn som saknas i \(x^2-25=(x-5)(\ \ )\).
 - Flera steg: \(2x^3-50x\), \(2x^2-8x+8\), \(16x^4-1\) och \(x^4-5x^2+4\) med \(t=x^2\).
 - Faktorisera med nollställen: avläsning av nollställena i en graf till \(x^2+x-12\), \(x^2-x-20\) med pq-formeln och en rektangel
   med arean \(x^2+9x+14\).
