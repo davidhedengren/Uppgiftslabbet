@@ -78,7 +78,8 @@ test('faktoriseringarna är lika med originaluttrycken', () => {
     '1.1445': '4x^2-20x+25', '1.1446': '5x^2-45', '1.1447': 'x^3-10x^2+25x', '1.1451': 'x^2-2x-15', '1.1455': 'x^2+7x+12',
     '1.1456': 'x^4-16', '1.1459': 'x^2-4', '1.1462': '3x^3-12x^2-15x' };
   for (const [id, orig] of Object.entries(fak)) {
-    assert.equal(Q(id).svarFormat, 'faktoriserat', id);
+    // 1.1435 bryter ut största gemensamma faktor och har formatet största_faktor sedan felrapporten 2026-12-11.
+    assert.equal(Q(id).svarFormat, id === '1.1435' ? 'största_faktor' : 'faktoriserat', id);
     assert.match(Q(id).rättSvar, /\(/, id);
     lika(Q(id).rättSvar, orig);
   }
