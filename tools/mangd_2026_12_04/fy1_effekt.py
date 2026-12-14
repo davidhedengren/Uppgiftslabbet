@@ -39,8 +39,7 @@ def fig_kranar():
                 + f'<rect x="{x}" y="40" width="110" height="10" fill="{GUL}" stroke="{INK}" stroke-width="1.4"/>'
                 + linje((x + 96, 50), (x + 96, 120), INK, 1.4)
                 + f'<rect x="{x + 80}" y="120" width="32" height="26" fill="#c99a63" stroke="{INK}" stroke-width="1.4"/>'
-                + pil((x + 130, 150), (x + 130, 90), GRON, 2) + text(x + 6, 30, namn, 15, 'middle', INK, True)
-                + text(x + 60, 235, f'lyfter på {tid}{NB}s', 13, 'middle', GRA, True))
+                + pil((x + 130, 150), (x + 130, 90), GRON, 2) + text(x + 6, 30, namn, 15, 'middle', INK, True))
     inre = linje((20, 210), (420, 210), INK, 2) + kran(40, 'A', 20) + kran(250, 'B', 40)
     return svg(440, 250, 'Två byggkranar, A och B, lyfter likadana lådor lika högt. Kran A gör det på 20 sekunder och kran B på 40 sekunder.', inre)
 
@@ -55,8 +54,7 @@ def fig_cyklist():
             + f'<circle cx="214" cy="42" r="10" fill="#fff" stroke="{INK}" stroke-width="2"/>'
             + linje((206, 52), (180, 98), INK, 2.6) + linje((198, 64), (252, 94), INK, 2.4)
             + linje((180, 98), (212, 126), INK, 2.6) + linje((212, 126), (205, 160), INK, 2.6)
-            + pil((300, 70), (380, 70), GRON, 2.2) + text(340, 58, f'5,0{NB}m/s', 14, 'middle', GRON, True)
-            + text(340, 100, f'P = 250{NB}W', 14, 'middle', BLA, True))
+            + pil((300, 70), (380, 70), GRON, 2.2) + text(340, 58, 'v', 15, 'middle', GRON, True))
     return svg(440, 205, 'En cyklist som cyklar åt höger med farten 5,0 meter per sekund. Cyklistens effekt är 250 watt.', inre)
 
 
@@ -81,10 +79,10 @@ def fig_solcell():
     inre = (f'<circle cx="60" cy="50" r="24" fill="{GUL}" stroke="#d99a2b" stroke-width="2"/>'
             + ''.join(linje((60 + 32 * c, 50 + 32 * s), (60 + 42 * c, 50 + 42 * s), '#d99a2b', 2)
                       for c, s in ((1, 0), (0.7, 0.7), (0, 1), (-0.7, 0.7), (-1, 0), (-0.7, -0.7), (0, -1), (0.7, -0.7)))
-            + pil((100, 80), (180, 130), '#d99a2b', 2) + text(118, 128, f'1000{NB}W', 13, 'middle', '#b07a12', True)
+            + pil((100, 80), (180, 130), '#d99a2b', 2) + text(118, 128, 'solljus', 13, 'middle', '#b07a12', True)
             + '<polygon points="190,170 330,110 350,140 210,200" fill="#2f4f7a" stroke="' + INK + '" stroke-width="1.6"/>'
             + linje((236, 150), (256, 180), '#6f8fb8', 1) + linje((283, 130), (303, 160), '#6f8fb8', 1)
-            + linje((260, 200), (380, 200), INK, 2) + pil((340, 180), (410, 180), BLA, 2) + text(400, 170, f'el 200{NB}W', 13, 'end', BLA, True))
+            + linje((260, 200), (380, 200), INK, 2) + pil((340, 180), (410, 180), BLA, 2) + text(400, 170, 'el', 13, 'end', BLA, True))
     return svg(440, 215, 'Solljus med effekten 1000 watt träffar en solcellspanel. Panelen ger elektrisk effekt 200 watt.', inre)
 
 
@@ -93,12 +91,10 @@ def fig_trappa():
                    for i in range(8))
     inre = (linje((20, 200), (420, 200), INK, 2) + steg
             + linje((110, 200), (110, 40), GRA, 1.3) + linje((104, 200), (116, 200), GRA, 1.3) + linje((104, 40), (116, 40), GRA, 1.3)
-            + text(102, 100, f'4,0{NB}m', 14, 'end', GRA, True)
             + f'<circle cx="48" cy="142" r="8" fill="#fff" stroke="{INK}" stroke-width="2"/>'
             + linje((50, 150), (54, 174), INK, 2.4) + linje((54, 174), (66, 186), INK, 2.4) + linje((66, 186), (62, 199), INK, 2.4)
             + linje((54, 174), (44, 186), INK, 2.4) + linje((44, 186), (34, 196), INK, 2.4)
-            + linje((51, 158), (64, 166), INK, 2.2) + linje((51, 158), (40, 168), INK, 2.2)
-            + text(48, 124, f'600{NB}N', 13, 'middle', ROD, True))
+            + linje((51, 158), (64, 166), INK, 2.2) + linje((51, 158), (40, 168), INK, 2.2))
     return svg(440, 215, 'En trappa som är 4,0 meter hög. Noor, som har tyngden 600 newton, springer upp till toppen.', inre)
 
 

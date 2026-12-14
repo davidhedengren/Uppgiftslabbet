@@ -3063,3 +3063,92 @@ dörren (8.977) och axeltexterna mot rutnätet (8.982). Tecknen ritas nu som lin
 axeltexterna har vit bakgrund. Byggskriptet stoppade ”En elev” i 8.980, som nu har ett namn. Självrättningen är prövad i
 Kunskapsgymmets sida. `konstigt.py` läser inte svar skrivna med upphöjda siffror (2,5·10¹²) och flaggar dem därför; det
 är falska fynd. Området har nu 65 kort på nivå 1–2.
+
+## Fy1 Fasövergångar (fasandring), 2026-12-14
+
+Modulen `tools/mangd_2026_12_04/fy1_fasandring.py` ger tio kort, sex på nivå 1 och fyra på nivå 2. Smältvärme,
+ångbildningsvärme och specifik värmekapacitet står bara i `kgInstruktion`, aldrig i uppgiftstexten (formelsamlingen).
+
+| Id | Sammanhang | Formel/begrepp | Nivå | Svar |
+|---|---|---|---:|---|
+| 7.278 | Paraffin som svalnar, temperatur–tid-diagram | platå = stelningspunkt | 1 | 55 °C |
+| 7.279 | Fasschema med numrerade pilar (flerval) | kondensation | 1 | pil 4 |
+| 7.280 | Vatten på bastustenar | \(Q=l_å m\) | 1 | 678 kJ |
+| 7.281 | Kylklamp med is | \(Q=l_s m\) | 1 | 134 kJ |
+| 7.282 | Brännskada av ånga och vatten (flerval) | kondensationsvärme | 1 | ångan avger energi när den kondenserar |
+| 7.283 | Okänt ämne, 40 g tar upp 8,2 kJ (flerval) | \(l_s=Q/m\) | 1 | koppar |
+| 7.284 | Temperatur mot tillförd energi | platåns bredd \(/m\) | 2 | 80 kJ/kg |
+| 7.285 | Isbitar i saft | värmebalans | 2 | 10 isbitar |
+| 7.286 | Svett som avdunstar under löpning | \(Pt=l_å m\) | 2 | 0,40 kg |
+| 7.287 | Kylskåpets kylmedel (flerval) | förångning tar upp energi | 2 | kylmedlet tar upp energi när det förångas |
+
+I 7.283 står de fyra smältvärmena bara i `kgInstruktion`. På papper slår eleven upp dem i formelsamlingen.
+Regressionstest: `tools/fysik1-fasandring.test.js` och sista testet för fasändring i `mangdtraning-omraden-2026-12-04.test.js`.
+
+## Rensning av Fy1:s mängdträning: tabellvärden och dubbla data, 2026-12-14
+
+Användaren påpekade att några mängdkort hade konstanter och densiteter i texten och att figurerna upprepade data
+från texten (”m = …”, ”V = …”). Alla 609 Fy1-kort med `tillagd: 'mängdträning 2026-12-04'` är genomgångna.
+
+**Regel.** Tabellvärden (densiteter, smältvärme, ångbildningsvärme, specifik värmekapacitet) och naturkonstanter står
+bara i `kgInstruktion`. Ett värde står antingen i texten eller i figuren, inte på båda ställena. Figuren behåller
+namn och symboler (R₁, v, F, d, ”friktion”) men inte talen. När figuren är själva representationen (momentuppgifter,
+komposanter, stapeldiagram, displayer, märkningar, kvarkar och protoner att räkna) står talen i figuren, och texten
+säger ”Figuren visar …”. Vid lutande plan visas vinkeln bara i texten (`ramp(..., vinkel_txt='')`).
+
+**Verktyg.** `tools/bygg-mangdtraning-ersatt-2026-12-09.py <moduler> [--skriv]` bygger om befintliga kort med samma id
+enligt `tools/mangd_2026_12_04/idkarta.json` och byter bara kortets block i banken. Utan `--skriv` listar skriptet vilka
+fält som skiljer. Kartan gav exakt samma bank för alla moduler innan rensningen.
+
+**Ändrade kort (155):**
+
+- acceleration 3.892, 3.927
+- arbete 5.876, 5.879–5.881, 5.883–5.885
+- arkimedes 6.784, 6.785
+- blandat_energi 5.856
+- blandat_kraft 4.1453, 4.1455, 4.1456, 4.1458–4.1460
+- coulomb 8.897, 8.905, 8.936, 8.938, 8.941
+- densitet 2.401, 2.402, 2.406, 2.408–2.410
+- effekt 5.868, 5.869, 5.872, 5.874
+- falt 8.886, 8.887, 8.890, 8.895, 8.916, 8.919, 8.924, 8.925
+- fission 9.906–9.911
+- fjadrar 4.1410
+- friktion 4.1434, 4.1435, 4.1440
+- fyra_krafterna 9.759, 9.764, 9.797, 9.804, 9.921, 9.923, 9.927
+- gaslagen 6.789, 6.792, 6.793, 6.795
+- gravitation 4.1377, 4.1384
+- konstacc 3.937, 3.943–3.945
+- kretsar 8.877, 8.879, 8.880, 8.882, 8.883, 8.927, 8.930, 8.932–8.934
+- laddning 8.974, 8.977
+- lutande_plan 4.1443–4.1451
+- medelhastighet 2.386
+- moment 4.1425, 4.1428–4.1433
+- multimeter 8.858–8.860, 8.862, 8.863, 8.865
+- newton1 4.1150, 4.1152–4.1157
+- newton2 4.1418, 4.1419, 4.1422, 4.1424
+- parallellkoppling 8.945–8.949, 8.951–8.953
+- potential 8.906, 8.907, 8.913, 8.914
+- rorelseenergi 5.859, 5.863–5.865
+- seriekoppling 8.866–8.870, 8.872–8.874, 8.964, 8.966–8.973
+- standardmodellen 9.914, 9.919
+- stralning_materia 9.774
+- strom 8.954, 8.957, 8.958, 8.961, 8.962
+
+Särskilt:
+
+- 6.784: luftens och heliumets densitet flyttade till `kgInstruktion`.
+- 7.283: tabellen med smältvärmen borttagen ur texten. Frågan räknar upp de fyra ämnena, och värdena står i `kgInstruktion`.
+- 3.944: med 9,8 m/s i texten liknade utkastfarten tyngdaccelerationen, så farten är nu 8,0 m/s. Svaret är \(h=v_0^2/(2g)\approx3{,}3\) m (tolerans 0,04 m), och facit är omräknat.
+- 8.963: felrapportens rättelse (20 mA-streck med streckad linje) är införd i modulen `fy1_strom.py`, så att en ombyggnad inte tar bort den.
+
+**Lämnat orört.** 9.813 behåller avståndsaxeln (1,0 m och 3,0 m), eftersom figuren är en skala. Grafernas axeltal,
+nuklidnamn och ord som eleven behöver i frågan räknas inte som dubbla data.
+
+**Kontroller.**
+
+- JSON giltig, `node --check`, `git diff --check`.
+- SVG-granskningen av de ändrade korten: ERROR 0. Kvarstående varningar finns sedan tidigare (4.1157 vinkelbåge, 9.759 och 9.804).
+- 6.793: etiketten ”högre upp” flyttad innanför bilden.
+- Urval renderat och genomläst. 8.868 har hårda mellanslag före Ω.
+- Regressionstest sist i `mangdtraning-omraden-2026-12-04.test.js`: inga tabellvärden och inga data dubbelt i text och figur, med 9.813 som enda undantag.
+- `fysik1-kapitel3.test.js` har nytt värde för 3.944 och de fyra a–t-korten 3.948, 3.949, 3.951 och 3.953, som saknades sedan 2026-12-09.

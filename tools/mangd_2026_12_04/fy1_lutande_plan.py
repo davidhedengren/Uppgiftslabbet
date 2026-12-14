@@ -49,13 +49,13 @@ def ramp(vinkel, etikett, objekt=None, extra='', w=440, h=230, x0=40, x1=400, fy
     # Etiketten står innanför planet där det är minst 20 px högt, så att den inte korsar lutningen.
     # Vid små vinklar får den inte plats där; då står den strax under basen, i bågens riktning.
     r = max(40, 20 / math.tan(math.radians(vinkel)) - 6)
-    etikett_v = vinkel_txt or f'{vinkel:g}°'.replace('.', ',')
+    etikett_v = f'{vinkel:g}°'.replace('.', ',') if vinkel_txt is None else vinkel_txt  # '' = ingen vinkeltext
     ut = (f'<polygon points="{x0},{y0} {top[0]:.1f},{top[1]:.1f} {x1},{y0}" fill="{fyll}" stroke="{INK}" stroke-width="2"/>'
           + linje((x0, y0), (x1, y0), INK, 2) + linje((x0, y0), top, INK, 2))
     if r <= 0.36 * min(w, h):
-        ut += vinkelbage((x0, y0), round(r), 0, vinkel) + text(x0 + r + 8, y0 - 5, etikett_v, 13, 'start', INK)
+        ut += vinkelbage((x0, y0), round(r), 0, vinkel) + (text(x0 + r + 8, y0 - 5, etikett_v, 13, 'start', INK) if etikett_v else '')
     else:
-        ut += vinkelbage((x0, y0), 60, 0, vinkel) + text(x0 + 120, y0 + 14, etikett_v, 13, 'middle', INK)
+        ut += vinkelbage((x0, y0), 60, 0, vinkel) + (text(x0 + 120, y0 + 14, etikett_v, 13, 'middle', INK) if etikett_v else '')
     d = (cosd(vinkel), -sind(vinkel))
     n = (-sind(vinkel), -cosd(vinkel))
     if objekt:
@@ -102,8 +102,7 @@ def fig_rutschkana():
                     + linje((f[0] + n[0] * 4, f[1] + n[1] * 4), (h[0] - n[0] * 7 * skal, h[1] - n[1] * 7 * skal), INK, 2.4)
                     + linje((f[0] + n[0] * 4, f[1] + n[1] * 4), (f[0] + d[0] * 18 * skal + n[0] * 4, f[1] + d[1] * 18 * skal + n[1] * 4), INK, 2.4))
         f2 = (fot[0] - d[0] * 120, fot[1] - d[1] * 120)
-        return (figur(fot, 1.0) + figur(f2, 1.35) + text(fot[0] + n[0] * 50, fot[1] + n[1] * 50, f'20{NB}kg', 13, 'middle', ROD, True)
-                + text(f2[0] + n[0] * 60, f2[1] + n[1] * 60, f'40{NB}kg', 13, 'middle', ROD, True))
+        return (figur(fot, 1.0) + figur(f2, 1.35))
     return ramp(30, 'En rutschkana som lutar 30 grader. Två barn sitter på rutschkanan. Det ena har massan 20 kilogram och det andra 40 kilogram.',
                 barn, x0=40, x1=400, h=260)
 
@@ -111,7 +110,7 @@ def fig_rutschkana():
 def fig_skidor():
     def obj(fot, d, n):
         return (lada_pa(fot, d, n, 40, 22, '#7fa7cf')
-                + pil_langs(fot, d, n, False, 80, ROD, 46, f'120{NB}N', 1) + pil_langs(fot, d, n, True, 40, BLA, 46, f'30{NB}N', 1))
+                + pil_langs(fot, d, n, False, 80, ROD, 46, 'Fₓ', 1) + pil_langs(fot, d, n, True, 40, BLA, 46, 'motstånd', 1))
     return ramp(25, 'En skidåkare i en backe. Tyngdkraftens komposant längs backen är 120 newton nedför. Friktionen och luftmotståndet är 30 newton uppför.',
                 obj, h=250)
 
@@ -119,19 +118,19 @@ def fig_skidor():
 def fig_vagn():
     def obj(fot, d, n):
         return vagn_pa(fot, d, n) + pil_langs(fot, d, n, True, 70, GRON, 50, 'rullar uppför', 1)
-    return ramp(10, 'En vagn rullar uppför en ramp som lutar 10 grader.', obj, h=170)
+    return ramp(10, 'En vagn rullar uppför en ramp.', obj, h=170, vinkel_txt='')
 
 
 def fig_pulka():
     def obj(fot, d, n):
-        return lada_pa(fot, d, n, 60, 30, '#d9534f', f'8,0{NB}kg') + pil_langs(fot, d, n, True, 50, BLA, 50, f'10{NB}N', 1)
-    return ramp(20, 'En pulka med massan 8,0 kilogram glider nedför en backe som lutar 20 grader. Friktionen 10 newton verkar uppför backen.', obj, h=220)
+        return lada_pa(fot, d, n, 60, 30, '#d9534f') + pil_langs(fot, d, n, True, 50, BLA, 50, 'friktion', 1)
+    return ramp(20, 'En pulka glider nedför en backe. Friktionen 10 newton verkar uppför backen.', obj, h=220, vinkel_txt='')
 
 
 def fig_mobil():
     def obj(fot, d, n):
         return lada_pa(fot, d, n, 40, 70, '#2f3b46') + lada_pa((fot[0] + n[0] * 5, fot[1] + n[1] * 5), d, n, 32, 60, '#8fb5d9')
-    return ramp(15, 'En mobiltelefon ligger still i ett ställ som lutar 15 grader.', obj, x0=60, x1=380, h=200, fyll='#dfe3e8')
+    return ramp(15, 'En mobiltelefon ligger still i ett lutande ställ.', obj, x0=60, x1=380, h=200, vinkel_txt='', fyll='#dfe3e8')
 
 
 def fig_bil():
@@ -142,20 +141,20 @@ def fig_bil():
             c = (fot[0] + d[0] * kk + n[0] * 8, fot[1] + d[1] * kk + n[1] * 8)
             k += f'<circle cx="{c[0]:.1f}" cy="{c[1]:.1f}" r="9" fill="{INK}"/>'
         return k
-    return ramp(10, 'En bil står parkerad i en backe som lutar 10 grader.', obj, h=180)
+    return ramp(10, 'En bil står parkerad i en backe.', obj, h=180, vinkel_txt='')
 
 
 def fig_tippa():
     def obj(fot, d, n):
         return lada_pa(fot, d, n, 60, 40, '#c99a63', 'låda')
-    return ramp(30, 'En låda på en ramp. Rampen lutas långsamt mer och mer. När lutningen är 30 grader börjar lådan glida.', obj, h=260,
-                vinkel_txt='30°')
+    return ramp(30, 'En låda på en ramp. Rampen lutas långsamt mer och mer. Vid en viss lutning börjar lådan glida.', obj, h=260,
+                vinkel_txt='')
 
 
 def fig_lastramp():
     def obj(fot, d, n):
-        return lada_pa(fot, d, n, 60, 50, '#c99a63', f'150{NB}N')
-    return ramp(15, 'En flyttkartong med tyngden 150 newton står still på en lastramp som lutar 15 grader.', obj, h=200)
+        return lada_pa(fot, d, n, 60, 50, '#c99a63')
+    return ramp(15, 'En flyttkartong står still på en lastramp.', obj, vinkel_txt='', h=200)
 
 
 def fig_barn_normal():
@@ -164,8 +163,8 @@ def fig_barn_normal():
         ut = (f'<circle cx="{h[0]:.1f}" cy="{h[1]:.1f}" r="9" fill="#fff" stroke="{INK}" stroke-width="2"/>'
               + linje((fot[0] + n[0] * 4, fot[1] + n[1] * 4), (h[0] - n[0] * 9, h[1] - n[1] * 9), INK, 2.6)
               + linje((fot[0] + n[0] * 4, fot[1] + n[1] * 4), (fot[0] + d[0] * 24 + n[0] * 4, fot[1] + d[1] * 24 + n[1] * 4), INK, 2.6))
-        return ut + text(h[0] - 34, h[1] - 6, f'250{NB}N', 13, 'middle', ROD, True)
-    return ramp(35, 'Ett barn med tyngden 250 newton sitter i en rutschkana som lutar 35 grader.', obj, x0=60, x1=360, h=260)
+        return ut
+    return ramp(35, 'Ett barn sitter i en rutschkana.', obj, vinkel_txt='', x0=60, x1=360, h=260)
 
 
 # ------------------------------------------------------------------ uppgifter

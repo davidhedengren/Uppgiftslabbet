@@ -30,10 +30,9 @@ def vitruta(x, y, b, h):
 def fig_black():
     droppar = ''.join(f'<circle cx="{x}" cy="110" r="5" fill="{BLA}"/>' for x in (30, 55, 80, 105))
     inre = (plattpar(150, 330, 60, 160, 5) + droppar + text(68, 140, 'bläckdroppar', 13, fill=GRA, bold=True)
-            + dubbelpil(365, 64, 156) + text(376, 115, '2,0 mm', 13, 'start', GRA, True)
-            + text(240, 38, 'U = 400 V', 14, fill=BLA, bold=True))
+            + dubbelpil(365, 64, 156) + text(376, 115, 'd', 15, 'start', GRA, True))
     return svg(440, 190, 'Bläckdroppar på väg in mellan två parallella plattor, den övre positiv och den undre negativ. '
-               'Avståndet mellan plattorna är 2,0 millimeter och spänningen 400 volt.', inre)
+               'Avståndet d mellan plattorna är utmärkt.', inre)
 
 
 def fig_fq():
@@ -52,7 +51,7 @@ def fig_spindel():
     inre = (f'<rect x="20" y="215" width="320" height="12" fill="#9cbf8a"/>' + linje((20, 215), (340, 215), INK, 1.6)
             + '<path d="M150 152 C 160 110, 150 80, 175 50 S 200 20, 215 12" fill="none" stroke="#7d8b97" stroke-width="1.4"/>'
             + ben + f'<circle cx="150" cy="160" r="8" fill="{INK}"/>'
-            + text(172, 182, 'Q = 2,0 nC', 13, 'start', BLA, True) + text(30, 40, 'E = 120 N/C', 14, 'start', GRA, True)
+            + text(30, 40, 'E', 15, 'start', GRA, True)
             + text(180, 248, 'mark', 13, fill=GRA, bold=True))
     return svg(360, 260, 'En liten spindel svävar i luften på en lång silkestråd ovanför marken. Spindeln med tråden har laddningen 2,0 nanocoulomb '
                'och fältstyrkan i luften är 120 newton per coulomb.', inre)
@@ -98,7 +97,7 @@ def fig_rontgen():
     katod = f'<rect x="40" y="50" width="14" height="110" fill="{BLA}" opacity="0.85"/>'
     anod = f'<rect x="386" y="50" width="14" height="110" fill="{ROD}" opacity="0.85"/>'
     inre = (katod + anod + text(47, 40, '−', 18, fill=BLA, bold=True) + text(393, 40, '+', 18, fill=ROD, bold=True)
-            + ''.join(pil((376, y), (64, y), '#7d8b97', 1.4, 8) for y in (65, 145)) + text(220, 186, 'E = 2,0·10⁶ N/C', 14, fill=GRA, bold=True)
+            + ''.join(pil((376, y), (64, y), '#7d8b97', 1.4, 8) for y in (65, 145)) + text(220, 186, 'E', 15, fill=GRA, bold=True)
             + vitruta(150, 88, 140, 34) + laddning(170, 105, 'e⁻', 14, BLA) + text(194, 110, 'elektron', 13, 'start', GRA, True))
     return svg(440, 200, 'Två elektroder i ett röntgenrör, den vänstra negativ och den högra positiv. Fältet mellan dem pekar åt vänster '
                'och har fältstyrkan 2,0 gånger 10 upphöjt till 6 newton per coulomb. En elektron befinner sig mellan elektroderna.', inre)
@@ -110,8 +109,7 @@ def fig_membran():
     inre = (f'<rect x="40" y="70" width="300" height="60" fill="#f3e2c4"/>' + linje((40, 70), (340, 70), INK, 1.6) + linje((40, 130), (340, 130), INK, 1.6)
             + plus + minus + text(40, 30, 'utsidan', 13, 'start', GRA, True) + text(40, 182, 'insidan', 13, 'start', GRA, True)
             + text(190, 106, 'membran', 13, fill=GRA, bold=True)
-            + dubbelpil(360, 72, 128) + text(372, 104, '7,0 nm', 13, 'start', GRA, True)
-            + text(250, 30, 'U = 70 mV', 14, fill=BLA, bold=True))
+            + dubbelpil(360, 72, 128))
     return svg(440, 195, 'Ett tvärsnitt av membranet runt en nervcell. Utsidan är positiv och insidan negativ. '
                'Membranet är 7,0 nanometer tjockt och spänningen över det är 70 millivolt.', inre)
 

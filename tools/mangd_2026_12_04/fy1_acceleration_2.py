@@ -61,7 +61,7 @@ def fig_boll():
     inre = ('<path d="M20 200 L 400 60" fill="none" stroke="' + INK + '" stroke-width="3"/>'
             + linje((20, 200), (400, 200), '#c9d3dc', 1.2, '5 4')
             + f'<circle cx="130" cy="146" r="14" fill="#f3c06b" stroke="{INK}" stroke-width="1.6"/>'
-            + pil((152, 128), (222, 102), BLA) + text(176, 96, f'v₀ = 4,0{NB}m/s', 14, 'middle', BLA, True)
+            + pil((152, 128), (222, 102), BLA) + text(176, 96, 'v₀', 15, 'middle', BLA, True)
             + pil((280, 170), (350, 144), INK, 2) + text(340, 180, '+', 18, 'middle', INK, True)
             + text(320, 220, 'uppför räknas +', 13, 'middle', GRA, True))
     return svg(440, 232, 'En boll rullar uppför en backe med farten 4,0 meter per sekund. En pil visar att hastigheter uppför backen räknas positiva.', inre)

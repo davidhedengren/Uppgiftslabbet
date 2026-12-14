@@ -68,7 +68,7 @@ def fig_apple():
           + linje((120, 108), (120, 194), GRA, 1.2, '4 4')
           + f'<circle cx="120" cy="204" r="9" fill="#c8372d" stroke="{INK}" stroke-width="1"/>'
           + pil((140, 194), (140, 232), BLA, 2.2, 9) + text(150, 226, 'v = ?', 13, 'start', BLA, True)
-          + text(130, 94, 't = 0', 13, 'start', INK, True) + text(150, 202, 't = 0,60 s', 13, 'start', INK, True)
+          + text(130, 94, 't = 0', 13, 'start', INK, True)
           + linje((10, 240), (300, 240), GRA, 1.6))
     return svg(310, 252, 'Ett äpple lossnar från en gren vid t = 0 och faller rakt ned. Farten efter 0,60 s är okänd.', ut)
 

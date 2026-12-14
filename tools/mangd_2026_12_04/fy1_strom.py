@@ -35,10 +35,8 @@ def ljusare(s):
 def fig_tva_ampere():
     yt, yb = 60, 190
     ut = (batteri_v(70, 125) + trad([(70, 119), (70, yt), (186, yt)]) + matare(200, yt, 'A') + trad([(214, yt), (330, yt), (330, 113)])
-          + lampa(330, 125) + trad([(330, 137), (330, yb), (70, yb), (70, 131)])
-          + f'<rect x="168" y="{yt - 50}" width="64" height="26" rx="4" fill="#e8f0e4" stroke="{INK}" stroke-width="1.6"/>'
-          + text(200, yt - 31, '2,0 A', 15, fill=INK, bold=True))
-    return svg(400, 215, 'En krets med ett batteri, en amperemeter och en lampa. Amperemetern visar 2,0 ampere.', ut)
+          + lampa(330, 125) + trad([(330, 137), (330, yb), (70, yb), (70, 131)]))
+    return svg(400, 215, 'En krets med ett batteri, en amperemeter och en lampa.', ut)
 
 
 def fig_svets():
@@ -101,9 +99,8 @@ def fig_sparkcykel():
     ut = (batteri_v(80, 125, '36 V') + trad([(80, 119), (80, yt), (186, yt)]) + matare(200, yt, 'A') + trad([(214, yt), (330, yt), (330, 107)])
           + f'<circle cx="330" cy="125" r="18" fill="#fff" stroke="{INK}" stroke-width="2"/>' + text(330, 131, 'M', 16, fill=INK, bold=True)
           + trad([(330, 143), (330, yb), (80, yb), (80, 131)])
-          + text(200, yt - 24, '5,0 A', 14, fill=BLA, bold=True) + text(352, 130, 'motor', 13, 'start', GRA)
-          + text(120, 155, '10 Ah', 14, 'start', BLA, True))
-    return svg(420, 215, 'Elsparkcykelns krets: ett batteri märkt 36 volt och 10 amperetimmar, en amperemeter som visar 5,0 ampere och motorn.', ut)
+          + text(352, 130, 'motor', 13, 'start', GRA))
+    return svg(420, 215, 'Elsparkcykelns krets: ett batteri märkt 36 volt, en amperemeter och motorn.', ut)
 
 
 def fig_elektroner():
@@ -113,8 +110,8 @@ def fig_elektroner():
                     for x, dy in ((80, -8), (125, 7), (170, -6), (215, 8), (260, -7), (295, 6)))
           + linje((300, y + 40), (110, y + 40), BLA, 2) + f'<path d="M100 {y + 40} L112 {y + 34} L112 {y + 46} Z" fill="{BLA}"/>'
           + text(205, y + 60, 'elektronerna', 13, fill=BLA, bold=True)
-          + trad([(320, y), (346, y)]) + matare(360, y, 'A') + text(360, y - 24, '3,0 A', 14, fill=INK, bold=True))
-    return svg(420, 170, 'En ledning i en USB-kabel med elektroner som rör sig åt vänster. En amperemeter i ledningen visar 3,0 ampere.', ut)
+          + trad([(320, y), (346, y)]) + matare(360, y, 'A'))
+    return svg(420, 170, 'En ledning i en USB-kabel med elektroner som rör sig åt vänster. En amperemeter sitter i ledningen.', ut)
 
 
 def fig_mobil():
@@ -122,10 +119,15 @@ def fig_mobil():
         return (linje((X(0), Y(300)), (X(6), Y(300)), BLA, 2.6) + linje((X(6), Y(300)), (X(6), Y(20)), BLA, 2.6)
                 + linje((X(6), Y(20)), (X(24), Y(20)), BLA, 2.6)
                 + text(X(3), Y(300) + 20, 'skärmen på', 13, fill=GRA) + text(X(15), Y(20) - 26, 'vila', 13, fill=GRA))
+    # Felrapport 2026-12-14 08:04: 20 mA utsatt på strömaxeln med en streckad stödlinje fram till kurvan.
+    stod = ('<line x1="48.0" y1="212.4" x2="128.4" y2="212.4" stroke="#2f6fca" stroke-width="1.2" stroke-dasharray="4 3"/>'
+            '<line x1="43.0" y1="212.4" x2="48.0" y2="212.4" stroke="#172b3a" stroke-width="1.6"/>'
+            '<text x="42.0" y="216.4" font-family="Arial,sans-serif" font-size="13" text-anchor="end" fill="#2f6fca" '
+            'font-weight="600">20</text></svg>')
     return ljusare(graf(440, 260, 0, 27, 0, 340, [], [(v, str(v)) for v in (6, 12, 18, 24)], [(v, str(v)) for v in (50, 100, 150, 200, 250, 300)],
                         xnamn='t (h)', ynamn='I (mA)', marg=(48, 30, 26, 36), extra=extra,
                         etikett='Strömmen från ett mobilbatteri under ett dygn. Strömmen är 300 milliampere de första 6 timmarna '
-                                'och 20 milliampere de följande 18 timmarna.'))
+                                'och 20 milliampere de följande 18 timmarna.')).replace('</svg>', stod)
 
 
 # ------------------------------------------------------------------ uppgifter
@@ -178,7 +180,7 @@ def uppgifter():
       '1 800 C.', 'Hur länge är strömmen på, och hur stor är den? Laddningen är arean under grafen.', 1,
       fig_svets(), formaga=('procedur',)),
     U('strömmen i en pannlampa ur batteriets mAh', LADD,
-      '<p>En pannlampa har ett batteri märkt 2 600 mAh. På högsta läget räcker ett fulladdat batteri i 13 timmar.</p>{FIG}'
+      '<p>Figuren visar märkningen på batteriet i en pannlampa. På högsta läget räcker ett fulladdat batteri i 13 timmar.</p>{FIG}'
       '<p>Hur stor ström drar pannlampan på högsta läget?</p>',
       Num(0.20, 'A', 1e-6),
       [givet(['Q=2\\,600\\ \\text{mAh}', 't=13\\ \\text{h}'], 'strömmen \\(I\\).'),
@@ -187,7 +189,7 @@ def uppgifter():
       '0,20 A (200 mA).', 'mAh betyder milliampere gånger timmar. Dela med tiden i timmar.', 1,
       fig_batteri_etikett('2 600 mAh', 'pannlampa'), formaga=('procedur',)),
     U('hur länge ett hörapparatsbatteri räcker', LADD,
-      '<p>Ett batteri till en hörapparat är märkt 180 mAh. Hörapparaten drar strömmen 1,5 mA.</p>{FIG}'
+      '<p>Figuren visar märkningen på batteriet till en hörapparat. Hörapparaten drar strömmen 1,5 mA.</p>{FIG}'
       '<p>Hur många timmar räcker batteriet?</p>',
       Num(120, 'h', 1e-6),
       [givet(['Q=180\\ \\text{mAh}', 'I=1{,}5\\ \\text{mA}'], 'tiden \\(t\\) i timmar.'),

@@ -48,19 +48,19 @@ def pkt(x, y, namn, dx=0, dy=-12, farg=ROD):
 
 # ------------------------------------------------------------------ figurer
 def fig_mitt():
-    ut = (batteri_v(70, 140, '12 V') + trad([(70, 134), (70, 80), (130, 80)]) + motstand_h(150, 80)
+    ut = (batteri_v(70, 140) + trad([(70, 134), (70, 80), (130, 80)]) + motstand_h(150, 80)
           + trad([(170, 80), (230, 80)]) + motstand_h(250, 80) + trad([(270, 80), (340, 80), (340, 200), (70, 200), (70, 146)])
           + text(150, 106, 'R', 14, fill=INK, bold=True) + text(250, 106, 'R', 14, fill=INK, bold=True)
           + pkt(200, 80, 'P') + jord_ned(70, 200))
-    return svg(400, 240, 'Ett batteri på 12 volt med minuspolen jordad. Två lika stora resistorer R sitter i serie. Punkten P '
+    return svg(400, 240, 'Ett batteri med minuspolen jordad. Två lika stora resistorer R sitter i serie. Punkten P '
                          'ligger mellan resistorerna.', ut)
 
 
 def fig_trad():
-    ut = (batteri_v(70, 140, '9,0 V') + trad([(70, 134), (70, 80), (340, 80), (340, 128)]) + lampa(340, 140)
+    ut = (batteri_v(70, 140) + trad([(70, 134), (70, 80), (340, 80), (340, 128)]) + lampa(340, 140)
           + trad([(340, 152), (340, 200), (70, 200), (70, 146)])
           + pkt(120, 80, 'A') + pkt(300, 80, 'B') + jord_ned(70, 200))
-    return svg(400, 240, 'Ett batteri på 9,0 volt med minuspolen jordad är kopplat till en lampa. Punkten A sitter på '
+    return svg(400, 240, 'Ett batteri med minuspolen jordad är kopplat till en lampa. Punkten A sitter på '
                          'ledningen nära batteriets pluspol och punkten B på samma ledning nära lampan.', ut)
 
 
@@ -86,22 +86,22 @@ def fig_skala():
 
 
 def fig_tre():
-    ut = (batteri_v(70, 140, '12 V') + trad([(70, 134), (70, 80), (130, 80)]) + motstand_h(150, 80)
+    ut = (batteri_v(70, 140) + trad([(70, 134), (70, 80), (130, 80)]) + motstand_h(150, 80)
           + trad([(170, 80), (230, 80)]) + motstand_h(250, 80) + trad([(270, 80), (340, 80), (340, 120)])
           + motstand_v(340, 140) + trad([(340, 160), (340, 200), (70, 200), (70, 146)])
           + text(150, 106, f'2,0{NB}Ω', 13, fill=INK, bold=True) + text(250, 106, f'4,0{NB}Ω', 13, fill=INK, bold=True)
           + text(356, 145, f'6,0{NB}Ω', 13, 'start', INK, True) + pkt(305, 80, 'P') + jord_ned(70, 200))
-    return svg(420, 240, 'Ett batteri på 12 volt med minuspolen jordad. Tre resistorer i serie: 2,0 ohm och 4,0 ohm på den '
+    return svg(420, 240, 'Ett batteri med minuspolen jordad. Tre resistorer i serie: 2,0 ohm och 4,0 ohm på den '
                          'övre ledningen och 6,0 ohm på högra sidan. Punkten P ligger mellan 4,0-ohmsresistorn och '
                          '6,0-ohmsresistorn.', ut)
 
 
 def fig_plusjord():
-    ut = (batteri_v(120, 140, '9,0 V') + trad([(120, 134), (120, 80), (180, 80)]) + motstand_h(200, 80)
+    ut = (batteri_v(120, 140) + trad([(120, 134), (120, 80), (180, 80)]) + motstand_h(200, 80)
           + trad([(220, 80), (280, 80)]) + motstand_h(300, 80) + trad([(320, 80), (390, 80), (390, 200), (120, 200), (120, 146)])
           + text(200, 106, 'R', 14, fill=INK, bold=True) + text(300, 106, 'R', 14, fill=INK, bold=True)
           + pkt(250, 80, 'Q') + jord_vanster(120, 80))
-    return svg(430, 230, 'Ett batteri på 9,0 volt där pluspolen är jordad. Två lika stora resistorer R sitter i serie. '
+    return svg(430, 230, 'Ett batteri där pluspolen är jordad. Två lika stora resistorer R sitter i serie. '
                          'Punkten Q ligger mellan resistorerna.', ut)
 
 

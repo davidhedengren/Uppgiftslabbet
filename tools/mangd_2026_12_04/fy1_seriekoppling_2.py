@@ -65,7 +65,7 @@ def serie(el, batt=None, amp=None, volt=(), w=440, h=200, yt=70, yb=170, xb=70, 
     ut += trad([(x_fore, yt), (xh, yt), (xh, yb)])
     if amp:
         xa, s, farg = amp
-        ut += trad([(xh, yb), (xa + 14, yb)]) + matare(xa, yb, 'A') + trad([(xa - 14, yb), (xb, yb)]) + text(xa, yb - 22, s, 13, fill=farg, bold=True)
+        ut += trad([(xh, yb), (xa + 14, yb)]) + matare(xa, yb, 'A') + trad([(xa - 14, yb), (xb, yb)]) + (text(xa, yb - 22, s, 13, fill=farg, bold=True) if s else '')
     else:
         ut += trad([(xh, yb), (xb, yb)])
     for xa, xbv, s, farg in volt:
@@ -82,12 +82,11 @@ def fig_celler():
     xs = [70, 120, 170, 290, 340]
     for i, x in enumerate(xs):
         ut += (f'<rect x="{x - 20}" y="{y - 30}" width="40" height="60" rx="6" fill="#eef4fc" stroke="{INK}" stroke-width="2"/>'
-               + f'<rect x="{x - 6}" y="{y - 36}" width="12" height="6" fill="{INK}"/>' + text(x, y + 5, '3,6 V', 12, fill=INK, bold=True))
+               + f'<rect x="{x - 6}" y="{y - 36}" width="12" height="6" fill="{INK}"/>')
         if i < len(xs) - 1 and xs[i + 1] - x < 60:
             ut += trad([(x + 20, y), (xs[i + 1] - 20, y)])
     ut += trad([(190, y), (205, y)]) + text(230, y + 5, '• • •', 15, fill=INK, bold=True) + trad([(255, y), (270, y)])
-    ut += text(205, y + 62, '10 celler i serie', 14, fill=BLA, bold=True)
-    return svg(410, 170, 'Ett elcykelbatteri med 10 likadana celler på 3,6 volt kopplade efter varandra i serie. Figuren visar fem av cellerna '
+    return svg(410, 140, 'Ett elcykelbatteri med likadana celler kopplade efter varandra i serie. Figuren visar fem av cellerna '
                'och tre punkter för de celler som inte är ritade.', ut)
 
 
@@ -97,8 +96,8 @@ def fig_fjarde():
 
 
 def fig_k_ohm():
-    return serie([('R', 'R₁', '2,2 kΩ', BLA, False), ('R', 'R₂', '470 Ω', BLA, False)], x0=160, x1=300, w=420,
-                 etikett='Två resistorer i serie med ett batteri. R1 har resistansen 2,2 kiloohm och R2 har 470 ohm.')
+    return serie([('R', 'R₁', None, BLA, False), ('R', 'R₂', None, BLA, False)], x0=160, x1=300, w=420,
+                 etikett='Två resistorer R1 och R2 i serie med ett batteri.')
 
 
 def fig_hogtalare():
@@ -109,49 +108,47 @@ def fig_hogtalare():
     ut = (f'<rect x="30" y="{yt + 20}" width="90" height="70" rx="8" fill="#dfe8f3" stroke="{INK}" stroke-width="2"/>'
           + text(75, yt + 60, 'förstärkare', 12, fill=INK, bold=True)
           + trad([(120, yt + 35), (150, yt + 35), (150, yt), (190, yt)]) + hogtalare(200, yt) + trad([(220, yt), (290, yt)])
-          + hogtalare(300, yt) + trad([(320, yt), (380, yt), (380, yb), (150, yb), (150, yt + 75), (120, yt + 75)])
-          + text(205, yt + 52, '8 Ω', 13, fill=BLA, bold=True) + text(305, yt + 52, '8 Ω', 13, fill=BLA, bold=True))
-    return svg(420, 225, 'En förstärkare och två högtalare på 8 ohm vardera kopplade i serie.', ut)
+          + hogtalare(300, yt) + trad([(320, yt), (380, yt), (380, yb), (150, yb), (150, yt + 75), (120, yt + 75)]))
+    return svg(420, 225, 'En förstärkare och två högtalare kopplade i serie.', ut)
 
 
 def fig_tre_av_fyra():
-    return serie([('R', None, 'R', BLA, False)] * 4, batt='28 V', volt=[(195, 405, '?', ROD)], x0=160, x1=380, w=470, h=240, yt=120, yb=215,
-                 etikett='Fyra likadana resistorer i serie med ett batteri på 28 volt. En voltmeter är kopplad över de tre högra resistorerna '
+    return serie([('R', None, 'R', BLA, False)] * 4, volt=[(195, 405, '?', ROD)], x0=160, x1=380, w=470, h=240, yt=120, yb=215,
+                 etikett='Fyra likadana resistorer i serie med ett batteri. En voltmeter är kopplad över de tre högra resistorerna '
                          'och visar ett okänt värde.')
 
 
 def fig_adapter():
-    return serie([('L', None, '2,4 V', BLA, False), ('L', None, '2,4 V', BLA, False), ('L', None, '2,4 V', BLA, False)], batt='12 V',
+    return serie([('L', None, None, BLA, False), ('L', None, None, BLA, False), ('L', None, None, BLA, False)],
                  x0=150, x1=300, w=440,
-                 etikett='En adapter på 12 volt och några lampor gjorda för 2,4 volt i serie. Figuren visar tre lampor, men antalet är okänt.'
+                 etikett='En adapter och några likadana lampor i serie. Figuren visar tre lampor, men antalet är okänt.'
                  ).replace('</svg>', text(343, 58, '• • •', 14, fill=INK, bold=True) + '</svg>')
 
 
 def fig_bilstol():
-    return serie([('R', 'sits', '150 Ω', BLA, False), ('R', 'rygg', '330 Ω', BLA, False)], batt='24 V', amp=(260, '?', ROD), x0=170, x1=320,
-                 w=430, etikett='Två värmeslingor i en bilstol i serie: sitsen har 150 ohm och ryggen 330 ohm. Batteriet ger 24 volt. '
+    return serie([('R', 'sits', None, BLA, False), ('R', 'rygg', None, BLA, False)], amp=(260, '?', ROD), x0=170, x1=320,
+                 w=430, etikett='Två värmeslingor i en bilstol i serie, en i sitsen och en i ryggen, med ett batteri. '
                                 'En amperemeter i kretsen visar ett okänt värde.')
 
 
 def fig_reglerbar():
-    ut = serie([('L', 'lampa', '56 Ω', BLA, False), ('R', 'R', '?', ROD, False)], batt='12 V', amp=(260, '0,125 A', BLA), x0=170, x1=320, w=430,
-               etikett='En lampa på 56 ohm i serie med en reglerbar resistor R med okänd resistans och ett batteri på 12 volt. '
-                       'Amperemetern visar 0,125 ampere.')
+    ut = serie([('L', 'lampa', None, BLA, False), ('R', 'R', '?', ROD, False)], amp=(260, '', BLA), x0=170, x1=320, w=430,
+               etikett='En lampa i serie med en reglerbar resistor R med okänd resistans, ett batteri och en amperemeter.')
     # Pilen genom resistorn visar att den är reglerbar.
     return ut.replace('</svg>', f'<line x1="300" y1="84" x2="338" y2="56" stroke="{INK}" stroke-width="2"/>'
                                 f'<path d="M343 52 L332 55 L338 63 Z" fill="{INK}"/></svg>')
 
 
 def fig_motor():
-    return serie([('M', 'motor', '15 Ω', BLA, False), ('R', 'R', '45 Ω', BLA, False)], batt='10 V', volt=[(140, 210, 'U = ?', ROD)],
+    return serie([('M', 'motor', None, BLA, False), ('R', 'R', None, BLA, False)], volt=[(140, 210, 'U = ?', ROD)],
                  x0=175, x1=320, w=430, h=240, yt=120, yb=215,
-                 etikett='En leksaksmotor på 15 ohm och en resistor på 45 ohm i serie med ett batteri på 10 volt. En voltmeter är kopplad '
+                 etikett='En leksaksmotor och en resistor R i serie med ett batteri. En voltmeter är kopplad '
                          'över motorn och visar ett okänt värde.')
 
 
 def fig_lampa_r():
-    return serie([('L', 'lampa', '3,0 V, 0,20 A', BLA, False), ('R', 'R', '?', ROD, False)], batt='9,0 V', x0=170, x1=320, w=440,
-                 etikett='En lampa märkt 3,0 volt och 0,20 ampere i serie med en resistor R med okänd resistans och ett batteri på 9,0 volt.')
+    return serie([('L', 'lampa', None, BLA, False), ('R', 'R', '?', ROD, False)], x0=170, x1=320, w=440,
+                 etikett='En lampa i serie med en resistor R med okänd resistans och ett batteri.')
 
 
 # ------------------------------------------------------------------ uppgifter

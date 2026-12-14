@@ -101,8 +101,8 @@ UPPG = [
       'Antiuppkvarken har laddningen \\(-\\tfrac23e\\).', 'Vad ändras när man går från en partikel till dess antipartikel?',
       1, fig_antiupp(), raknare=False, formaga=('begrepp',)),
     U('tauleptonens massa', ELEM,
-      f'<p>Myonen och tauonen är tyngre släktingar till elektronen. Myonens massa är {MYON} MeV/c², och tauonens massa är '
-      f'1 777 MeV/c².</p>{{FIG}}<p>Hur många gånger större massa har tauonen än myonen?</p>',
+      '<p>Myonen och tauonen är tyngre släktingar till elektronen. Diagrammet visar deras massor.</p>{FIG}'
+      f'<p>Hur många gånger större massa har tauonen än myonen?</p>',
       Num(TAU / MYON, None, 0.17),
       [S('Givet och sökt', P(f'\\(m_\\mu={MYON}\\) MeV/c², \\(m_\\tau=1\\,777\\) MeV/c². Sökt: kvoten \\(m_\\tau/m_\\mu\\).')),
        S('Kvot mellan massorna: \\(\\dfrac{m_\\tau}{m_\\mu}\\)', M(f'\\frac{{m_\\tau}}{{m_\\mu}}=\\frac{{1\\,777}}{{{MYON}}}'
@@ -166,7 +166,7 @@ UPPG = [
       'W-partikeln har laddningen \\(-e\\). Den kallas \\(\\mathrm W^-\\).', 'Laddningen före ska vara lika stor som '
       'laddningen efter.', 2, fig_beta(), raknare=False, formaga=('procedur', 'begrepp')),
     U('grundämnet ur antalet kvarkar', LADD,
-      '<p>En atomkärna innehåller 20 uppkvarkar och 19 nedkvarkar.</p>{FIG}<p>Vilket grundämne är det?</p>',
+      '<p>Figuren visar hur många uppkvarkar och nedkvarkar en atomkärna innehåller.</p>{FIG}<p>Vilket grundämne är det?</p>',
       Alt([('Kväve', True, 'Kärnan har 7 protoner och 6 neutroner. Atomnummer 7 är kväve.'),
            ('Kol', False, 'Kol har 6 protoner. Här är det neutronerna som är 6.'),
            ('Syre', False, 'Syre har 8 protoner. Det ger 8 · 2 + 5 = 21 uppkvarkar med 13 kärnpartiklar.'),

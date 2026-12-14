@@ -52,7 +52,8 @@ def krets(grenar, batt=None, matare_huvud=None, yt=60, yb=210, xb=60, w=440, h=2
             el = el.replace(f'stroke="{INK}"', f'stroke="{ROD}" stroke-dasharray="5 3"')
         if mg:
             ut += trad([(x, yt), (x, topp)]) + el + trad([(x, botten), (x, yb - 44)]) + matare(x, yb - 30, 'A') + trad([(x, yb - 16), (x, yb)])
-            ut += text(x + 20, yb - 25, mg[0], 13, 'start', mg[1], True)
+            if mg[0]:
+                ut += text(x + 20, yb - 25, mg[0], 13, 'start', mg[1], True)
         else:
             ut += trad([(x, yt), (x, topp)]) + el + trad([(x, botten), (x, yb)])
         if namn:
@@ -64,21 +65,21 @@ def krets(grenar, batt=None, matare_huvud=None, yt=60, yb=210, xb=60, w=440, h=2
 
 # ------------------------------------------------------------------ figurer
 def fig_hartork():
-    return krets([(220, 'R', 'tråd 1', '30 Ω', BLA, False, None), (360, 'R', 'tråd 2', '45 Ω', BLA, False, None)],
-                 etikett='Två värmetrådar parallellkopplade. Tråd 1 har resistansen 30 ohm och tråd 2 har 45 ohm.')
+    return krets([(220, 'R', 'tråd 1', None, BLA, False, None), (360, 'R', 'tråd 2', None, BLA, False, None)],
+                 etikett='Två värmetrådar, tråd 1 och tråd 2, parallellkopplade.')
 
 
 def fig_tre_lampor():
-    return krets([(180, 'L', None, '12 Ω', BLA, False, None), (280, 'L', None, '12 Ω', BLA, False, None),
-                  (380, 'L', None, '12 Ω', BLA, False, None)],
-                 etikett='Tre likadana lampor parallellkopplade till ett batteri. Varje lampa har resistansen 12 ohm.')
+    return krets([(180, 'L', None, None, BLA, False, None), (280, 'L', None, None, BLA, False, None),
+                  (380, 'L', None, None, BLA, False, None)],
+                 etikett='Tre likadana lampor parallellkopplade till ett batteri.')
 
 
 def fig_tredje():
-    return krets([(180, 'R', None, '100 Ω', BLA, False, None), (280, 'R', None, '100 Ω', BLA, False, None),
-                  (380, 'R', None, '100 Ω', ROD, True, None)],
+    return krets([(180, 'R', None, None, BLA, False, None), (280, 'R', None, None, BLA, False, None),
+                  (380, 'R', None, None, ROD, True, None)],
                  extra=text(380, 40, 'kopplas in', 12, 'middle', ROD, True),
-                 etikett='Två resistorer på 100 ohm parallellkopplade till ett batteri. En tredje resistor på 100 ohm, ritad streckad, kopplas in parallellt.')
+                 etikett='Två likadana resistorer parallellkopplade till ett batteri. En tredje likadan resistor, ritad streckad, kopplas in parallellt.')
 
 
 def fig_sakring():
@@ -91,17 +92,17 @@ def fig_sakring():
           + f'<rect x="110" y="{yt - 9}" width="50" height="18" fill="#f6e7c8" stroke="{INK}" stroke-width="2"/>'
           + text(135, yt - 16, 'säkring 10 A', 12, 'middle', INK, True)
           + trad([(160, yt), (370, yt)]) + trad([(xk, ym + 18), (xk, yb), (370, yb)]))
-    for x, namn, strom in ((210, 'vattenkokare', '8,7 A'), (370, 'brödrost', '3,5 A')):
+    for x, namn in ((210, 'vattenkokare'), (370, 'brödrost')):
         ut += (trad([(x, yt), (x, ym - 20)]) + f'<rect x="{x - 22}" y="{ym - 20}" width="44" height="40" rx="6" fill="#dfe8f3" stroke="{INK}" stroke-width="2"/>'
-               + trad([(x, ym + 20), (x, yb)]) + text(x - 28, ym + 5, namn, 12, 'end', GRA, True) + text(x + 28, ym + 5, strom, 13, 'start', BLA, True))
-    return svg(460, 235, 'En säkring på 10 ampere i ledningen från elnätet på 230 volt. Efter säkringen är en vattenkokare som drar 8,7 ampere '
-               'och en brödrost som drar 3,5 ampere parallellkopplade.', ut)
+               + trad([(x, ym + 20), (x, yb)]) + text(x - 28, ym + 5, namn, 12, 'end', GRA, True))
+    return svg(460, 235, 'En säkring på 10 ampere i ledningen från elnätet på 230 volt. Efter säkringen är en vattenkokare och en brödrost '
+               'parallellkopplade.', ut)
 
 
 def fig_storst():
-    return krets([(180, 'R', 'R₁', '10 Ω', BLA, False, None), (280, 'R', 'R₂', '20 Ω', BLA, False, None),
-                  (380, 'R', 'R₃', '30 Ω', BLA, False, None)],
-                 etikett='Tre resistorer parallellkopplade till ett batteri: R1 är 10 ohm, R2 är 20 ohm och R3 är 30 ohm.')
+    return krets([(180, 'R', None, None, BLA, False, None), (280, 'R', None, None, BLA, False, None),
+                  (380, 'R', None, None, BLA, False, None)],
+                 etikett='Tre resistorer parallellkopplade till ett batteri.')
 
 
 def fig_skruva_ur():
@@ -112,9 +113,9 @@ def fig_skruva_ur():
 
 
 def fig_batteri_tva():
-    return krets([(220, 'R', 'R₁', '3,0 Ω', BLA, False, None), (360, 'R', 'R₂', '8,0 Ω', BLA, False, None)],
-                 batt='12 V', matare_huvud=('? A', ROD), w=460,
-                 etikett='Två resistorer på 3,0 och 8,0 ohm parallellkopplade till ett batteri på 12 volt. Amperemetern i huvudledningen visar ett okänt värde.')
+    return krets([(220, 'R', None, None, BLA, False, None), (360, 'R', None, None, BLA, False, None)],
+                 matare_huvud=('? A', ROD), w=460,
+                 etikett='Två resistorer parallellkopplade till ett batteri. Amperemetern i huvudledningen visar ett okänt värde.')
 
 
 def fig_ohmmeter():
@@ -123,19 +124,17 @@ def fig_ohmmeter():
     ut = (trad([(200, yt), (340, yt)]) + trad([(200, yb), (340, yb)])
           + trad([(200, yt), (200, ym - 20)]) + motstand_v(200, ym) + trad([(200, ym + 20), (200, yb)])
           + trad([(340, yt), (340, ym - 20)]) + motstand_v(340, ym) + trad([(340, ym + 20), (340, yb)])
-          + text(186, ym + 5, 'R₁', 14, 'end', INK, True) + text(214, ym + 5, '24 Ω', 13, 'start', BLA, True)
+          + text(186, ym + 5, 'R₁', 14, 'end', INK, True)
           + text(326, ym + 5, 'R₂', 14, 'end', INK, True) + text(354, ym + 5, '?', 15, 'start', ROD, True)
           + f'<circle cx="200" cy="{yt}" r="4" fill="{INK}"/><circle cx="200" cy="{yb}" r="4" fill="{INK}"/>'
-          + trad([(200, yt), (90, yt), (90, ym - 14)]) + matare(90, ym, 'Ω') + trad([(90, ym + 14), (90, yb), (200, yb)])
-          + text(70, ym + 5, '16 Ω', 13, 'end', BLA, True))
-    return svg(440, 235, 'Två resistorer parallellkopplade. R1 har resistansen 24 ohm och R2 är okänd. En ohmmeter kopplad över båda visar 16 ohm.', ut)
+          + trad([(200, yt), (90, yt), (90, ym - 14)]) + matare(90, ym, 'Ω') + trad([(90, ym + 14), (90, yb), (200, yb)]))
+    return svg(440, 235, 'Två resistorer R1 och R2 parallellkopplade. R2 är okänd. En ohmmeter är kopplad över båda.', ut)
 
 
 def fig_grenstrom():
-    return krets([(220, 'R', None, '30 Ω', BLA, False, ('0,30 A', BLA)), (360, 'R', None, '5,0 Ω', BLA, False, ('?', ROD))],
+    return krets([(220, 'R', None, None, BLA, False, ('', BLA)), (360, 'R', None, None, BLA, False, ('?', ROD))],
                  yt=50, yb=230, h=250,
-                 etikett='Två resistorer på 30 och 5,0 ohm parallellkopplade till ett batteri. Amperemetern i grenen med 30 ohm visar 0,30 ampere. '
-                         'Strömmen i grenen med 5,0 ohm är okänd.')
+                 etikett='Två resistorer parallellkopplade till ett batteri, med en amperemeter i varje gren. Strömmen i den högra grenen är okänd.')
 
 
 # ------------------------------------------------------------------ uppgifter

@@ -49,7 +49,7 @@ def fig_tre():
     for x, langd, namn, farg in ((110, 60, 'A', BLA), (220, 150, 'B', ROD), (330, 100, 'C', GRON)):
         ut += fjader(x, 30, 30 + langd, 7, 11, farg)
         ut += f'<rect x="{x - 18}" y="{30 + langd}" width="36" height="28" rx="3" fill="#dfe5ea" stroke="{INK}" stroke-width="1.8"/>'
-        ut += text(x, 30 + langd + 19, '1 kg', 12, 'middle', INK, True) + text(x - 26, 30 + langd / 2 + 5, namn, 16, 'end', farg, True)
+        ut += text(x - 26, 30 + langd / 2 + 5, namn, 16, 'end', farg, True)
     return svg(420, 230, 'Tre fjädrar A, B och C hänger från samma bom med var sin vikt på 1 kilogram. De är lika långa '
                          'obelastade. Fjäder A är kortast med vikten, B är längst och C är mitt emellan.', ut)
 

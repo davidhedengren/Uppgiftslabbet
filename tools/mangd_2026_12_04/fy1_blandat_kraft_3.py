@@ -39,7 +39,7 @@ def tabell(rubriker, rader):
 def vagn(x, y, b, h, namn, fyll='#dfe8f3'):
     """Vagn med nederkant (hjulens underkant) vid y."""
     return (f'<rect x="{x}" y="{y - h - 14}" width="{b}" height="{h}" fill="{fyll}" stroke="{INK}" stroke-width="1.8"/>'
-            + text(x + b / 2, y - 14 - h / 2 + 5, namn, 14, 'middle', INK, True)
+            + (text(x + b / 2, y - 14 - h / 2 + 5, namn, 14, 'middle', INK, True) if namn else '')
             + f'<circle cx="{x + 18}" cy="{y - 7}" r="7" fill="{INK}"/><circle cx="{x + b - 18}" cy="{y - 7}" r="7" fill="{INK}"/>')
 
 
@@ -60,23 +60,23 @@ def fig_sond():
 
 def fig_skejt():
     ut = (linje((20, 190), (420, 190), GRA, 1.6) + skejtare(200, 190)
-          + pil((240, 80), (330, 80), GRON, 2.4) + text(285, 68, f'v = 4,0{NB}m/s', 13, 'middle', GRON, True)
-          + pil((168, 176), (100, 176), BLA, 2.4) + text(110, 162, f'30{NB}N', 14, 'middle', BLA, True)
+          + pil((240, 80), (330, 80), GRON, 2.4) + text(285, 68, 'v', 15, 'middle', GRON, True)
+          + pil((168, 176), (100, 176), BLA, 2.4)
           + text(110, 210, 'friktion och luftmotstånd', 12, 'middle', GRA, True))
     return svg(440, 222, 'Alva rullar åt höger på en skateboard med farten 4,0 meter per sekund. En bromsande kraft på 30 newton verkar åt vänster.', ut)
 
 
 def fig_leksaksbil():
-    ut = (linje((20, 160), (420, 160), GRA, 1.6) + vagn(150, 160, 90, 36, f'0,50{NB}kg', '#f3c06b')
-          + linje((240, 130), (300, 130), INK, 1.6) + pil((300, 130), (390, 130), ROD, 2.4) + text(345, 118, f'1,5{NB}N', 14, 'middle', ROD, True)
-          + pil((150, 150), (80, 150), BLA, 2.4) + text(115, 138, f'0,50{NB}N', 14, 'middle', BLA, True)
+    ut = (linje((20, 160), (420, 160), GRA, 1.6) + vagn(150, 160, 90, 36, '', '#f3c06b')
+          + linje((240, 130), (300, 130), INK, 1.6) + pil((300, 130), (390, 130), ROD, 2.4)
+          + pil((150, 150), (80, 150), BLA, 2.4)
           + text(345, 150, 'dragkraft', 12, 'middle', GRA, True) + text(115, 182, 'friktion', 12, 'middle', GRA, True))
     return svg(440, 195, 'En leksaksbil med massan 0,50 kilogram dras åt höger i ett snöre med kraften 1,5 newton. Friktionen 0,50 newton verkar åt vänster.', ut)
 
 
 def fig_tva_vagnar():
     ut = ''
-    for y, namn, m, b in ((90, 'A', f'1,0{NB}kg', 70), (190, 'B', f'2,0{NB}kg', 110)):
+    for y, namn, m, b in ((90, 'A', '', 70), (190, 'B', '', 110)):
         ut += (linje((20, y), (420, y), GRA, 1.6) + vagn(110, y, b, 34, m)
                + text(60, y - 26, namn, 17, 'middle', INK, True)
                + pil((110 + b, y - 31), (110 + b + 80, y - 31), ROD, 2.4) + text(110 + b + 40, y - 40, 'F', 15, 'middle', ROD, True))
@@ -106,8 +106,8 @@ def fig_cykel():
           + f'<circle cx="200" cy="44" r="10" fill="#fff" stroke="{INK}" stroke-width="2.2"/>'
           + linje((198, 54), (184, 102), INK, 2.6) + linje((194, 66), (234, 94), INK, 2.6)
           + linje((184, 102), (204, 124), INK, 2.6) + linje((204, 124), (195, 150), INK, 2.6)
-          + pil((290, 60), (380, 60), GRON, 2.4) + text(335, 48, f'v = 6,0{NB}m/s', 13, 'middle', GRON, True)
-          + pil((110, 170), (40, 170), BLA, 2.4) + text(75, 158, f'170{NB}N', 14, 'middle', BLA, True))
+          + pil((290, 60), (380, 60), GRON, 2.4) + text(335, 48, 'v', 15, 'middle', GRON, True)
+          + pil((110, 170), (40, 170), BLA, 2.4) + text(75, 158, 'bromskraft', 13, 'middle', BLA, True))
     return svg(440, 200, 'En cyklist som rör sig åt höger med farten 6,0 meter per sekund. En bromskraft på 170 newton verkar åt vänster.', ut)
 
 
@@ -115,11 +115,10 @@ def fig_kran():
     ut = (linje((200, 10), (200, 96), INK, 2) + f'<path d="M192 96 L208 96 L204 110 L196 110 Z" fill="{GRA}"/>'
           + linje((200, 110), (150, 140), INK, 1.4) + linje((200, 110), (250, 140), INK, 1.4)
           + '<rect x="130" y="140" width="140" height="60" fill="#c8372d" fill-opacity="0.8" stroke="' + INK + '" stroke-width="1.8"/>'
-          + text(200, 176, f'2,0{NB}ton', 14, 'middle', '#fff', True)
           + pil((290, 120), (290, 50), ROD, 2.6) + text(300, 80, 'F = ?', 14, 'start', ROD, True)
           + text(300, 98, 'från vajern', 12, 'start', GRA, True)
           + pil((110, 170), (110, 240), BLA, 2.6) + text(100, 220, 'mg', 15, 'end', BLA, True)
-          + pil((350, 200), (350, 150), GRON, 2.2) + text(358, 180, f'a = 0,50{NB}m/s²', 13, 'start', GRON, True))
+          + pil((350, 200), (350, 150), GRON, 2.2) + text(358, 180, 'a', 15, 'start', GRON, True))
     return svg(480, 255, 'En container med massan 2,0 ton hänger i en vajer. Kraften F från vajern är riktad uppåt och är okänd. '
                'Tyngdkraften mg är riktad nedåt. Accelerationen 0,50 meter per sekundkvadrat är riktad uppåt.', ut)
 
@@ -130,8 +129,7 @@ def fig_raket():
           + '<path d="M182 140 L164 176 L182 170 Z" fill="#7fa7cf" stroke="' + INK + '" stroke-width="1.4"/>'
           + '<path d="M218 140 L236 176 L218 170 Z" fill="#7fa7cf" stroke="' + INK + '" stroke-width="1.4"/>'
           + '<path d="M192 172 L186 214 M200 172 L200 220 M208 172 L214 214" stroke="#5aa0e0" stroke-width="3" fill="none"/>'
-          + pil((260, 130), (260, 40), ROD, 2.6) + text(270, 80, f'12{NB}N', 14, 'start', ROD, True)
-          + text(270, 98, 'från vattnet', 12, 'start', GRA, True)
+          + pil((260, 130), (260, 40), ROD, 2.6) + text(270, 86, 'från vattnet', 12, 'start', GRA, True)
           + pil((140, 110), (140, 160), BLA, 2.6) + text(130, 140, 'mg', 15, 'end', BLA, True))
     return svg(440, 245, 'En vattenraket med massan 0,50 kilogram. Vattnet som sprutar ut trycker raketen uppåt med kraften 12 newton. '
                'Tyngdkraften mg är riktad nedåt.', ut)

@@ -3049,8 +3049,10 @@ test('Fy1 arbete: 5.876–5.885, Fx och Fy, tabell, F–s-diagram och lyft (2026
   const ratt = (id) => qf(id).alternativ.find((a) => a.ratt).txt;
   // Bara Fx längs rörelsen uträttar arbete.
   assert.equal(qf('5.876').rättSvar, 120 * 4.0);
-  assert.match(qf('5.876').t, /F_x=120/);
-  assert.match(qf('5.876').t, /F_y=50/);
+  // Komposanterna står bara i figuren (rensning 2026-12-14: inga dubbla data i text och figur).
+  assert.match(qf('5.876').t, /<tspan[^>]*>x<\/tspan> = 120 N/);
+  assert.match(qf('5.876').t, /<tspan[^>]*>y<\/tspan> = 50 N/);
+  assert.doesNotMatch(qf('5.876').t.replace(/<svg[\s\S]*?<\/svg>/g, ''), /120|50/);
   assert.equal(qf('5.876').familj, 'Arbete när kraften lutar');
   assert.equal(ratt('5.877'), 'Bollen faller från ett bord till golvet.');
   const W = { Alva: 200 * 3, Bo: 100 * 7, Cleo: 300 * 2, Dani: 50 * 12 };
@@ -3213,4 +3215,56 @@ test('Fy1 laddning: 8.974–8.983, sex på nivå 1 och fyra på nivå 2 (2026-12
   near(qf('8.983').rättSvar, 8.0e-9 / e / 2.7e23, 1e-18, '8.983');
   // Elementarladdningen står inte i texten.
   for (let n = 974; n <= 983; n++) assert.doesNotMatch(qf(`8.${n}`).t, /1[,.]60?2?\s*·\s*10⁻¹⁹/, `8.${n}`);
+});
+
+test('Fy1 fasändring: 7.278–7.287, sex på nivå 1 och fyra på nivå 2 (2026-12-09)', () => {
+  const qf = omgang('fasandring', 7, 278, 287, ['7.283', '7.286']);
+  const ratt = (id) => qf(id).alternativ.find((a) => a.ratt).txt;
+  assert.equal(qf('7.278').rättSvar, 55);
+  assert.equal(ratt('7.279'), 'Pil 4');
+  near(qf('7.280').rättSvar, 0.30 * 2260, 1e-9, '7.280');
+  near(qf('7.281').rättSvar, 0.40 * 334, 1e-9, '7.281');
+  assert.match(ratt('7.282'), /kondenserar/);
+  // 8,2 kJ / 0,040 kg = 205 kJ/kg, närmast koppar i tabellen.
+  const ls = { Bly: 23, Koppar: 205, Is: 334, Aluminium: 397 };
+  assert.equal(ratt('7.283'), Object.entries(ls).sort((a, b) => Math.abs(a[1] - 8.2 / 0.040) - Math.abs(b[1] - 8.2 / 0.040))[0][0]);
+  near(qf('7.284').rättSvar, (70 - 30) / 0.50, 1e-12, '7.284');
+  // Nio isbitar räcker inte, tio gör det, även med c = 4,19 och l = 333.
+  for (const [c, l] of [[4.18, 334], [4.19, 333]]) assert.equal(Math.ceil((c * 0.30 * 25) / (l * 0.010)), qf('7.285').rättSvar);
+  assert.equal(qf('7.285').rättSvar, 10);
+  near(qf('7.286').rättSvar, (500 * 1800) / 2260e3, 1e-12, '7.286');
+  assert.match(ratt('7.287'), /^Kylmedlet tar upp energi/);
+  // Smältvärme, ångbildningsvärme och specifik värmekapacitet står bara i kgInstruktion.
+  for (const id of ['7.280', '7.281', '7.285', '7.286']) {
+    assert.doesNotMatch(qf(id).t.replace(/<svg[\s\S]*?<\/svg>/g, ''), /334|2260|4,18/, id);
+    assert.match(qf(id).kgInstruktion || '', /kJ\/kg/, id);
+  }
+});
+
+// Rensning 2026-12-14: inga tabellvärden eller konstanter i texten, och samma data står
+// inte både i texten och i figuren. 9.813 behåller avståndsaxeln med flit.
+test('Fy1 mängdträning: inga tabellvärden i texten och inga data dubbelt i text och figur (2026-12-14)', () => {
+  const ENH = '(?:kg/m³|g/cm³|kJ/kg|kg|g|m³|cm³|dm³|ml|mL|liter|kPa|MPa|Pa|°C|K|N|µC|nC|C|kJ|MJ|J|min|s|h|W|kW|km/h|m/s|m|cm|mm|V|A|Ω|%|MeV|eV)';
+  const TAL = new RegExp('(\\d+(?:[\\u00a0\\u202f ]\\d{3})*(?:,\\d+)?(?:·10[⁰¹²³⁴⁵⁶⁷⁸⁹⁻]+)?)[\\u00a0\\u202f ]?(' + ENH + ')(?![A-Za-zåäö])', 'g');
+  const KONST = /kg\/m³|g\/cm³|kJ\/kg|kJ\/\(kg|J\/\(kg|J\/\(mol|9[,.]8[12]?\s*(?:m\/s|N\/kg)|1[,.]60?2?\s*·\s*10⁻¹⁹|2[,.]998|6[,.]67\d*\s*·\s*10⁻¹¹|8[,.]31|8[,.]99|6[,.]02\d*\s*·\s*10²³|6[,.]626/;
+  const ent = (x) => x.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+  const tal = (s) => new Set([...s.matchAll(TAL)].map((m) => m[1].replace(/[   ]/g, '') + m[2]));
+  const kort = FY1.filter((x) => x.tillagd === 'mängdträning 2026-12-04');
+  assert.ok(kort.length >= 600);
+  const fel = [];
+  for (const x of kort) {
+    const svgs = x.t.match(/<svg[\s\S]*?<\/svg>/g) || [];
+    const fig = svgs.map((s) => [...s.matchAll(/<(?:text|t[dh])[^>]*>([^<]*)<\/(?:text|t[dh])>/g)].map((m) => ent(m[1])).join(' | ')).join(' | ');
+    const text = ent(x.t.replace(/<svg[\s\S]*?<\/svg>/g, ' ').replace(/<[^>]+>/g, ' '));
+    if (KONST.test(text + ' ' + fig)) fel.push(x.id + ' tabellvärde');
+    const f = tal(fig);
+    const dubbel = [...tal(text)].filter((v) => f.has(v));
+    if (dubbel.length && x.id !== '9.813') fel.push(x.id + ' dubbelt ' + dubbel.join(','));
+  }
+  assert.deepEqual(fel, []);
+  // Densiteterna och smältvärmena ligger i kgInstruktion.
+  assert.match(FY1.find((x) => x.id === '6.784').kgInstruktion, /1,29 kg\/m³.*0,18 kg\/m³/);
+  assert.match(FY1.find((x) => x.id === '7.283').kgInstruktion, /205 kJ\/kg för koppar/);
+  // 3.944: v0 = 8,0 m/s ger h = v0²/(2g) ≈ 3,3 m.
+  near(FY1.find((x) => x.id === '3.944').rättSvar, 8.0 ** 2 / (2 * 9.82), 1e-9, '3.944');
 });

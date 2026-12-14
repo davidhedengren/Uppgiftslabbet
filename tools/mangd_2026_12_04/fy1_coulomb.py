@@ -124,9 +124,8 @@ def fig_svav():
     ut = linje((120, 210), (330, 210), GRA, 2) + linje((225, 210), (225, 186), GRA, 3)
     ut += kula(225, 170, '+', 16) + kula(225, 66, '+', 16)
     ut += linje((280, 66), (280, 170), GRA, 1.3) + linje((272, 66), (288, 66), GRA, 1.2) + linje((272, 170), (288, 170), GRA, 1.2)
-    ut += text(292, 123, '5,0 cm', 14, 'start', GRA)
-    ut += text(200, 70, '1,0 g', 14, 'end', INK, True) + text(200, 174, 'fast', 14, 'end', GRA)
-    return svg(450, 230, 'En kula med massan 1,0 g svävar 5,0 cm rakt ovanför en fastsatt kula. Båda är positivt laddade.', ut)
+    ut += text(200, 174, 'fast', 14, 'end', GRA)
+    return svg(450, 230, 'En kula svävar rakt ovanför en fastsatt kula. Båda är positivt laddade.', ut)
 
 
 def uppgifter():
@@ -147,7 +146,7 @@ def uppgifter():
       'Par 1 och par 3 stöter bort varandra.', 'Vilka par har laddningar av samma slag?', 1,
       fig_par(), raknare=False, formaga=('begrepp',)),
     U('kraftpilarna mellan två laddningar', CL,
-      '<p>Kulorna har laddningarna +2 nC och −6 nC. I figuren har tre elever ritat kraftpilarna på kulorna.</p>{FIG}'
+      '<p>Figuren visar två laddade kulor. Tre elever har ritat kraftpilarna på kulorna på olika sätt.</p>{FIG}'
       '<p>I vilken bild är pilarna rätt ritade?</p>',
       Alt([('Bild 1', True, 'Kulorna dras mot varandra, och krafterna är lika stora.'),
            ('Bild 2', False, 'Krafterna är lika stora fast laddningarna är olika. Det är Newtons tredje lag.'),

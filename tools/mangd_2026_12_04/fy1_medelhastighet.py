@@ -48,7 +48,7 @@ def klocka(x, y, tid, rubrik):
 
 def fig_klockor():
     ut = (klocka(100, 46, '14:05', 'start') + klocka(320, 46, '14:35', 'framme')
-          + pil((180, 72), (240, 72), GRA, 2) + text(210, 144, '9,0 km', 15, 'middle', INK, True)
+          + pil((180, 72), (240, 72), GRA, 2)
           + linje((40, 120), (380, 120), GRA, 1.2) + linje((40, 114), (40, 126), GRA, 1.2) + linje((380, 114), (380, 126), GRA, 1.2))
     return svg(420, 156, 'Klockan visar 14:05 vid starten och 14:35 vid framkomsten. Sträckan är 9,0 km.', ut)
 

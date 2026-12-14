@@ -19,7 +19,7 @@ K, E, G = 8.99e9, 1.602e-19, 6.674e-11
 
 def matt(x1, x2, y, s, farg=INK):
     return (linje((x1, y), (x2, y), farg, 1.4) + linje((x1, y - 6), (x1, y + 6), farg, 1.4)
-            + linje((x2, y - 6), (x2, y + 6), farg, 1.4) + text((x1 + x2) / 2, y - 8, s, 14, fill=farg))
+            + linje((x2, y - 6), (x2, y + 6), farg, 1.4) + (text((x1 + x2) / 2, y - 8, s, 14, fill=farg) if s else ''))
 
 
 def proton(x, y, r=16):
@@ -29,9 +29,9 @@ def proton(x, y, r=16):
 
 # ------------------------------------------------------------------ figurer
 def fig_mm():
-    ut = proton(80, 80) + proton(340, 80) + matt(80, 340, 130, '1 mm')
+    ut = proton(80, 80) + proton(340, 80) + matt(80, 340, 130, '')
     ut += text(210, 40, 'två fria protoner', 14, fill=GRA)
-    return svg(420, 160, 'Två protoner på avståndet 1 mm från varandra.', ut)
+    return svg(420, 160, 'Två protoner en bit från varandra.', ut)
 
 
 def fig_helium():
@@ -45,9 +45,9 @@ def fig_helium():
 
 def fig_uran():
     ut = f'<circle cx="150" cy="124" r="90" fill="#eef2f6" stroke="{GRA}" stroke-width="1.8"/>'
-    ut += matt(60, 240, 236, '15 fm')
+    ut += matt(60, 240, 236, '')
     ut += (f'<circle cx="150" cy="124" r="4" fill="{INK}"/>')
-    ut += matt(290, 326, 124, '3 fm', ROD)
+    ut += matt(290, 326, 124, '', ROD)
     ut += text(308, 154, 'den starka', 13, fill=ROD) + text(308, 170, 'kraftens räckvidd', 13, fill=ROD)
     ut += text(150, 22, 'urankärna', 14, bold=True)
     return svg(420, 262, 'En urankärna ritad som en cirkel med diametern 15 femtometer. Bredvid en sträcka på 3 '
@@ -81,10 +81,8 @@ def fig_damm():
     for x in (90, 330):
         ut += f'<circle cx="{x}" cy="80" r="22" fill="#c9b49a" stroke="{INK}" stroke-width="1.4"/>'
         ut += f'<circle cx="{x + 8}" cy="72" r="6" fill="{BLA}"/>' + linje((x + 5, 72), (x + 11, 72), '#fff', 1.8)
-    ut += matt(90, 330, 140, '1,0 cm')
-    ut += text(210, 40, 'massa 1,0 · 10⁻⁹ kg var', 13, fill=GRA)
-    return svg(420, 165, 'Två dammkorn med massan en miljarddels kilogram var, på avståndet 1,0 centimeter. Varje '
-                         'dammkorn har en extra elektron.', ut)
+    ut += matt(90, 330, 140, '')
+    return svg(420, 165, 'Två dammkorn en bit från varandra. Varje dammkorn har en extra elektron.', ut)
 
 
 # ------------------------------------------------------------------ uppgifter

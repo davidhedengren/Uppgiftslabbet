@@ -114,12 +114,12 @@ def fig_staplar():
 
 
 def fig_forklade():
-    ut = (pil((30, 90), (150, 90), ROD, 5, 14) + text(80, 74, '100 %', 14, fill=ROD, bold=True)
+    ut = (pil((30, 90), (150, 90), ROD, 5, 14)
           + f'<rect x="160" y="30" width="22" height="120" rx="4" fill="#5d6874" stroke="{INK}" stroke-width="1.4"/>'
-          + text(171, 172, 'blyförkläde, 0,50 mm', 13, fill=INK, bold=True)
-          + pil((192, 90), (320, 90), ROD, 2, 9) + text(260, 74, '25 %', 14, fill=ROD, bold=True)
+          + text(171, 172, 'blyförkläde', 13, fill=INK, bold=True)
+          + pil((192, 90), (320, 90), ROD, 2, 9)
           + text(390, 95, 'patient', 13, 'end', GRA, True))
-    return svg(420, 190, 'Röntgenstrålning träffar ett blyförkläde som är 0,50 millimeter tjockt. 100 procent kommer in och 25 procent passerar.', ut)
+    return svg(420, 190, 'Röntgenstrålning träffar ett blyförkläde. En mindre del av strålningen passerar.', ut)
 
 
 MATSERIE = ('<table class="data"><tr><th>Mellan källan och detektorn</th><th>Pulser per minut</th></tr>'

@@ -76,7 +76,7 @@ def fig_gunga():
     ut += f'<rect x="{hog[0] - 18:.1f}" y="{hog[1] - 4:.1f}" width="36" height="8" rx="3" fill="{ROD}"/>'
     ut += linje((hog[0] + 20, hog[1]), (low[0] + 60, hog[1]), GRA, 1, '3 3') + linje((low[0] + 20, low[1]), (low[0] + 60, low[1]), GRA, 1, '3 3')
     ut += matt(low[0] + 50, hog[1], low[1], 'h', 'start')
-    ut += text(low[0], low[1] + 26, 'lägsta punkten', 13, 'middle', GRA) + text(low[0], low[1] + 44, '4,0 m/s', 14, 'middle', BLA, True)
+    ut += text(low[0], low[1] + 26, 'lägsta punkten', 13, 'middle', GRA)
     ut += text(hog[0] - 26, hog[1] + 5, 'vänder', 13, 'end', ROD)
     return svg(340, 240, 'En gunga hänger från en bom. Gungan är i lägsta punkten med farten 4,0 m/s och svänger upp till '
                          'ett läge där den vänder. Höjdskillnaden mellan lägena är markerad med h.', ut)

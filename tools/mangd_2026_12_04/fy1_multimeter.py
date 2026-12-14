@@ -86,8 +86,8 @@ def fig_grenar():
             + trad([(60, 136), (60, 210), (330, 210)]) + text(120, 36, '? A', 13, fill=ROD, bold=True)
             + trad([(220, 60), (220, 98)]) + lampa(220, 110) + trad([(220, 122), (220, 146)]) + matare(220, 160, 'A') + trad([(220, 174), (220, 210)])
             + trad([(330, 60), (330, 98)]) + lampa(330, 110) + trad([(330, 122), (330, 146)]) + matare(330, 160, 'A') + trad([(330, 174), (330, 210)])
-            + text(240, 165, '0,30 A', 13, 'start', BLA, True) + text(350, 165, '0,45 A', 13, 'start', BLA, True))
-    return svg(420, 230, 'Två lampor parallellkopplade till ett batteri. Amperemetrarna i grenarna visar 0,30 och 0,45 ampere. En amperemeter i huvudledningen visar okänd ström.', inre)
+            )
+    return svg(420, 230, 'Två lampor parallellkopplade till ett batteri med en amperemeter i varje gren. En amperemeter i huvudledningen visar okänd ström.', inre)
 
 
 def fig_parlampor():
@@ -95,16 +95,16 @@ def fig_parlampor():
             + trad([(190, 60), (190, 118)]) + lampa(190, 130) + trad([(190, 142), (190, 200)])
             + trad([(190, 90), (250, 90), (250, 116)]) + matare(250, 130, 'V') + trad([(250, 144), (250, 170), (190, 170)])
             + trad([(330, 60), (330, 118)]) + lampa(330, 130) + trad([(330, 142), (330, 200)])
-            + text(168, 135, 'L₁', 14, 'end', INK, True) + text(346, 135, 'L₂', 14, 'start', INK, True) + text(270, 135, '4,5 V', 13, 'start', BLA, True))
-    return svg(420, 220, 'Två lampor L1 och L2 parallellkopplade till ett batteri. En voltmeter över L1 visar 4,5 volt.', inre)
+            + text(168, 135, 'L₁', 14, 'end', INK, True) + text(346, 135, 'L₂', 14, 'start', INK, True) )
+    return svg(420, 220, 'Två lampor L1 och L2 parallellkopplade till ett batteri. En voltmeter är kopplad över L1.', inre)
 
 
 def fig_ohm():
     inre = (batteri_v(70, 130) + trad([(70, 124), (70, 70), (180, 70)]) + motstand_h(200, 70) + trad([(220, 70), (330, 70), (330, 116)])
             + matare(330, 130, 'A') + trad([(330, 144), (330, 200), (70, 200), (70, 136)])
             + trad([(170, 70), (170, 30), (186, 30)]) + matare(200, 30, 'V') + trad([(214, 30), (230, 30), (230, 70)])
-            + text(200, 100, 'R', 15, fill=INK, bold=True) + text(242, 24, '6,0 V', 13, 'start', BLA, True) + text(350, 135, '0,25 A', 13, 'start', BLA, True))
-    return svg(420, 220, 'Ett motstånd R i serie med en amperemeter. Voltmetern över motståndet visar 6,0 volt och amperemetern 0,25 ampere.', inre)
+            + text(200, 100, 'R', 15, fill=INK, bold=True))
+    return svg(420, 220, 'Ett motstånd R i serie med en amperemeter. En voltmeter är kopplad över motståndet.', inre)
 
 
 def fig_ol():
@@ -124,12 +124,12 @@ def fig_ol():
 
 
 def fig_tre_r():
-    inre = (batteri_v(60, 140, '12 V') + trad([(60, 134), (60, 90), (110, 90)]) + motstand_h(130, 90) + trad([(150, 90), (190, 90)])
+    inre = (batteri_v(60, 140) + trad([(60, 134), (60, 90), (110, 90)]) + motstand_h(130, 90) + trad([(150, 90), (190, 90)])
             + motstand_h(210, 90) + trad([(230, 90), (270, 90)]) + motstand_h(290, 90) + trad([(310, 90), (350, 90), (350, 200), (60, 200), (60, 146)])
             + text(130, 120, 'R', 14, fill=INK, bold=True) + text(210, 120, 'R', 14, fill=INK, bold=True) + text(290, 120, 'R', 14, fill=INK, bold=True)
             + trad([(170, 90), (170, 40), (236, 40)]) + matare(250, 40, 'V') + trad([(264, 40), (330, 40), (330, 90)])
             + text(250, 74, 'U = ?', 13, fill=ROD, bold=True))
-    return svg(420, 220, 'Tre lika motstånd i serie med ett batteri på 12 volt. En voltmeter är kopplad över det andra och tredje motståndet tillsammans.', inre)
+    return svg(420, 220, 'Tre lika motstånd i serie med ett batteri. En voltmeter är kopplad över det andra och tredje motståndet tillsammans.', inre)
 
 
 def fig_display():
@@ -152,11 +152,11 @@ def fig_vilken():
 
 def fig_saknad():
     inre = (batteri_v(60, 130) + trad([(60, 124), (60, 60), (106, 60)]) + matare(120, 60, 'A') + trad([(134, 60), (330, 60)])
-            + trad([(60, 136), (60, 210), (330, 210)]) + text(120, 36, '0,90 A', 13, fill=BLA, bold=True)
+            + trad([(60, 136), (60, 210), (330, 210)])
             + trad([(220, 60), (220, 98)]) + lampa(220, 110) + trad([(220, 122), (220, 146)]) + matare(220, 160, 'A') + trad([(220, 174), (220, 210)])
             + trad([(330, 60), (330, 90)]) + motstand_v(330, 110) + trad([(330, 130), (330, 146)]) + matare(330, 160, 'A') + trad([(330, 174), (330, 210)])
-            + text(240, 165, '0,35 A', 13, 'start', BLA, True) + text(350, 165, '?', 15, 'start', ROD, True))
-    return svg(420, 230, 'En lampa och ett motstånd parallellkopplade. Amperemetern i huvudledningen visar 0,90 ampere och den i lampans gren 0,35 ampere. Strömmen i motståndets gren är okänd.', inre)
+            + text(350, 165, '?', 15, 'start', ROD, True))
+    return svg(420, 230, 'En lampa och ett motstånd parallellkopplade, med en amperemeter i huvudledningen och en i varje gren. Strömmen i motståndets gren är okänd.', inre)
 
 
 # ------------------------------------------------------------------ uppgifter
@@ -227,7 +227,7 @@ UPPG = [
       'Voltmetern visar 8,0 V.', 'Hur delas batteriets spänning mellan tre lika motstånd i serie?', 2,
       fig_tre_r(), formaga=('procedur',)),
     U('displayen i mA omräknad till ampere', FUNK,
-      '<p>En multimeter mäter strömmen genom en lysdiod. Vredet står på mA, och displayen visar 87.0.</p>{FIG}'
+      '<p>En multimeter mäter strömmen genom en lysdiod. Figuren visar multimeterns display och vred.</p>{FIG}'
       '<p>Hur stor är strömmen i ampere?</p>',
       Num(0.087, 'A', 1e-6),
       [givet('Displayen visar 87,0 med vredet på mA. Sökt: strömmen i A.'),

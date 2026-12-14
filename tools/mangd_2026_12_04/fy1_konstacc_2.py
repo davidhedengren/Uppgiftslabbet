@@ -30,10 +30,10 @@ def fig_skidor():
             + f'<circle cx="101" cy="55" r="8" fill="#fff" stroke="{INK}" stroke-width="2"/>'
             + linje((103, 63), (106, 74), INK, 2.4) + linje((106, 74), (112, 90), INK, 2.4) + linje((106, 74), (100, 86), INK, 2.4)
             + linje((104, 68), (120, 74), INK, 2.2) + linje((82, 82), (136, 103.6), BLA, 2.2)
-            + pil((140, 70), (190, 90), BLA) + text(150, 60, f'2,0{NB}m/s', 14, 'start', BLA, True)
-            + f'<circle cx="330" cy="184" r="5" fill="{ROD}"/>' + pil((345, 160), (395, 180), ROD) + text(352, 150, f'8,0{NB}m/s', 14, 'start', ROD, True)
+            + pil((140, 70), (190, 90), BLA) + text(150, 60, 'v₀', 15, 'start', BLA, True)
+            + f'<circle cx="330" cy="184" r="5" fill="{ROD}"/>' + pil((345, 160), (395, 180), ROD) + text(352, 150, 'v', 15, 'start', ROD, True)
             + linje((101.8, 116.4), (321.8, 204.4), GRA, 1.3) + linje((104.1, 110.8), (99.6, 122.0), GRA, 1.3) + linje((324.1, 198.8), (319.6, 210.0), GRA, 1.3)
-            + text(206, 180, f'30{NB}m', 14, 'middle', GRA, True))
+            + text(206, 180, 's', 15, 'middle', GRA, True))
     return svg(440, 235, 'En skidåkare åker nedför en backe. Överst är farten 2,0 meter per sekund. 30 meter längre ned är farten 8,0 meter per sekund.', inre)
 
 
@@ -41,7 +41,6 @@ def fig_kulor():
     inre = (f'<rect x="60" y="20" width="320" height="16" fill="#9aa6b2" stroke="{INK}" stroke-width="1.4"/>'
             + f'<circle cx="160" cy="60" r="20" fill="#5f6b76" stroke="{INK}" stroke-width="1.6"/>'
             + f'<circle cx="280" cy="60" r="12" fill="#f3c06b" stroke="{INK}" stroke-width="1.6"/>'
-            + text(160, 105, f'5,0{NB}kg', 14, fill=INK, bold=True) + text(280, 105, f'0,50{NB}kg', 14, fill=INK, bold=True)
             + linje((160, 120), (160, 200), '#c9d3dc', 1.2, '5 4') + linje((280, 120), (280, 200), '#c9d3dc', 1.2, '5 4')
             + linje((40, 210), (400, 210), INK, 2) + text(220, 232, 'golvet', 13, fill=GRA, bold=True))
     return svg(440, 245, 'Två kulor hålls på samma höjd över golvet. Den vänstra har massan 5,0 kilogram och den högra 0,50 kilogram.', inre)
@@ -51,8 +50,8 @@ def fig_polis():
     inre = (linje((20, 120), (420, 120), INK, 2) + linje((20, 90), (420, 90), '#c9d3dc', 1.2, '10 8')
             + bil(110, 120) + bil(300, 120)
             + text(110, 60, 'polisbil', 13, fill=BLA, bold=True) + text(300, 60, 'bil', 13, fill=ROD, bold=True)
-            + pil((330, 40), (400, 40), ROD) + text(335, 30, f'20{NB}m/s', 13, 'start', ROD, True)
-            + text(110, 150, f'startar: a = 4,0{NB}m/s²', 13, fill=BLA, bold=True))
+            + pil((330, 40), (400, 40), ROD) + text(335, 30, 'konstant fart', 13, 'start', ROD, True)
+            + text(110, 150, 'startar', 13, fill=BLA, bold=True))
     return svg(440, 165, 'En polisbil står vid vägkanten. En bil passerar med den konstanta farten 20 meter per sekund. '
                'I samma ögonblick startar polisbilen med accelerationen 4,0 meter per sekundkvadrat.', inre)
 
@@ -139,14 +138,14 @@ def uppgifter():
       'Båda slår i golvet samtidigt.', 'Beror tyngdaccelerationen på massan?', 1,
       fig_kulor(), formaga=('begrepp',)),
     U('bollen som kastas rakt upp', FALL,
-      '<p>Liv kastar en boll rakt uppåt med farten 9,8 m/s. Bortse från luftmotståndet.</p>'
+      '<p>Liv kastar en boll rakt uppåt med farten 8,0 m/s. Bortse från luftmotståndet.</p>'
       '<p>Hur högt över utkastet kommer bollen?</p>',
-      Num(4.9, 'm', 0.05),
-      [givet(['v_0=9{,}8\\ \\mathrm{m/s}\\ \\text{(uppåt)}', 'v=0\\ \\text{(högsta punkten)}', 'a=-9{,}82\\ \\mathrm{m/s^2}'],
+      Num(64 / 19.64, 'm', 0.04),
+      [givet(['v_0=8{,}0\\ \\mathrm{m/s}\\ \\text{(uppåt)}', 'v=0\\ \\text{(högsta punkten)}', 'a=-9{,}82\\ \\mathrm{m/s^2}'],
              'höjden \\(s\\). Uppåt räknas positivt.'),
        S(TIDLOSA, P('I högsta punkten är farten 0. Tiden är inte given. Lös ut sträckan: \\(s=\\dfrac{v^2-v_0^2}{2a}\\).'),
-         M('s=\\dfrac{0-9{,}8^2}{2\\cdot(-9{,}82)}\\approx4{,}9\\ \\mathrm m'))],
-      'Bollen kommer ungefär \\(4{,}9\\ \\mathrm m\\) över utkastet.', 'Vilken fart har bollen i den högsta punkten?', 2,
+         M('s=\\dfrac{0-8{,}0^2}{2\\cdot(-9{,}82)}\\approx3{,}3\\ \\mathrm m'))],
+      'Bollen kommer ungefär \\(3{,}3\\ \\mathrm m\\) över utkastet.', 'Vilken fart har bollen i den högsta punkten?', 2,
       None, formaga=('procedur',)),
     U('polisbilen som kör ikapp', MOTE,
       '<p>En bil kör förbi en polisbil som står vid vägkanten. Bilen håller den konstanta farten 20 m/s. I samma ögonblick startar polisbilen '

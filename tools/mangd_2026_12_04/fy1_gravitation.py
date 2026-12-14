@@ -47,7 +47,7 @@ def fig_sten():
           + f'<circle cx="210" cy="62" r="14" fill="#9aa3ad" stroke="{INK}" stroke-width="1.6"/>'
           + text(234, 52, 'sten', 14, 'start', INK, True)
           + pil((210, 80), (210, 140), ROD, 2.8)
-          + text(222, 120, 'jorden drar i stenen: 15 N', 13, 'start', ROD, True)
+          + text(222, 120, 'jorden drar i stenen', 13, 'start', ROD, True)
           + pil((160, 218), (160, 162), BLA, 2.8)
           + text(150, 172, 'stenen drar', 13, 'end', BLA, True) + text(150, 189, 'i jorden: ?', 13, 'end', BLA, True))
     return svg(420, 252, 'En sten ovanför jordytan. En röd pil från stenen nedåt är märkt: jorden drar i stenen, 15 N. '
@@ -90,7 +90,7 @@ def fig_satelliter():
         x = x0 + k * 77
         ut += (f'<rect x="{x - 9}" y="{y0 - 7}" width="18" height="14" rx="2" fill="#9aa3ad" stroke="{INK}" stroke-width="1.4"/>'
                + linje((x - 22, y0), (x - 10, y0), INK, 1.4) + linje((x + 10, y0), (x + 22, y0), INK, 1.4)
-               + text(x, y0 - 18, f'{namn}: {m}', 14, 'middle', INK, True))
+               + text(x, y0 - 18, namn, 14, 'middle', INK, True))
     yA, yB = 168, 196
     xa, xb = x0 + 2 * 77, x0 + 4 * 77
     ut += (linje((x0, y0), (x0, yB + 6), GRA, 1.2, '4 4')

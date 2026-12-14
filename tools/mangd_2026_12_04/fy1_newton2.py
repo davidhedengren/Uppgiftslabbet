@@ -48,9 +48,9 @@ def fig_af():
 
 
 def fig_lada():
-    inre = (linje((20, 160), (420, 160), INK, 2) + lada(170, 100, 90, 60, f'10{NB}kg')
-            + pil((260, 130), (380, 130), ROD) + text(320, 118, f'60{NB}N', 14, fill=ROD, bold=True)
-            + pil((170, 150), (90, 150), BLA) + text(120, 140, f'20{NB}N', 14, fill=BLA, bold=True)
+    inre = (linje((20, 160), (420, 160), INK, 2) + lada(170, 100, 90, 60)
+            + pil((260, 130), (380, 130), ROD)
+            + pil((170, 150), (90, 150), BLA)
             + text(120, 182, 'friktion', 13, fill=GRA, bold=True) + text(320, 150, 'dragkraft', 13, fill=GRA, bold=True))
     return svg(440, 195, 'En låda med massan 10 kilogram på ett golv. En dragkraft på 60 newton verkar åt höger och friktionen 20 newton åt vänster.', inre)
 
@@ -58,9 +58,9 @@ def fig_lada():
 def fig_bil():
     inre = (linje((20, 170), (420, 170), INK, 2) + bil(220, 170)
             + pil((290, 120), (390, 120), ROD) + text(340, 108, 'F = ?', 14, fill=ROD, bold=True)
-            + pil((150, 120), (70, 120), BLA) + text(110, 108, f'800{NB}N', 14, fill=BLA, bold=True)
+            + pil((150, 120), (70, 120), BLA)
             + text(110, 142, 'motstånd', 13, fill=GRA, bold=True) + text(340, 142, 'drivande kraft', 13, fill=GRA, bold=True)
-            + pil((190, 40), (250, 40), GRON, 2.2) + text(260, 45, f'a = 1,0{NB}m/s²', 14, 'start', GRON, True))
+            + pil((190, 40), (250, 40), GRON, 2.2) + text(260, 45, 'a', 15, 'start', GRON, True))
     return svg(440, 190, 'En bil som accelererar åt höger med 1,0 meter per sekundkvadrat. Den drivande kraften åt höger är okänd. '
                'Luftmotstånd och rullmotstånd är tillsammans 800 newton åt vänster.', inre)
 
@@ -85,10 +85,10 @@ def fig_hiss():
 
 def fig_vagnar():
     def vagn(x, m):
-        return (lada(x, 110, 90, 40, f'{m}{NB}kg', '#dfe8f3') + f'<circle cx="{x + 20}" cy="156" r="7" fill="{INK}"/>'
+        return (lada(x, 110, 90, 40, None, '#dfe8f3') + f'<circle cx="{x + 20}" cy="156" r="7" fill="{INK}"/>'
                 + f'<circle cx="{x + 70}" cy="156" r="7" fill="{INK}"/>')
     inre = (linje((20, 163), (420, 163), INK, 2) + vagn(60, '2,0') + vagn(190, '4,0') + linje((150, 130), (190, 130), INK, 2.4)
-            + pil((280, 130), (390, 130), ROD) + text(335, 118, f'12{NB}N', 14, fill=ROD, bold=True))
+            + pil((280, 130), (390, 130), ROD) + text(335, 118, 'F', 15, fill=ROD, bold=True))
     return svg(440, 185, 'Två vagnar som är kopplade till varandra. Den vänstra har massan 2,0 kilogram och den högra 4,0 kilogram. '
                'Den högra vagnen dras åt höger med kraften 12 newton.', inre)
 
@@ -110,7 +110,7 @@ def fig_curling():
             + linje((176, 118), (176, 140), INK, 1.8) + linje((264, 118), (264, 140), INK, 1.8)
             + f'<rect x="208" y="96" width="24" height="12" rx="4" fill="{ROD}"/>'
             + pil((280, 70), (360, 70), GRON, 2.2) + text(320, 58, 'rörelseriktning', 13, fill=GRON, bold=True)
-            + pil((176, 146), (100, 146), BLA) + text(130, 182, f'friktion 4,0{NB}N', 13, fill=BLA, bold=True))
+            + pil((176, 146), (100, 146), BLA) + text(130, 182, 'friktion', 13, fill=BLA, bold=True))
     return svg(440, 200, 'En curlingsten som glider åt höger på isen. Friktionen 4,0 newton verkar åt vänster, motsatt rörelsen.', inre)
 
 

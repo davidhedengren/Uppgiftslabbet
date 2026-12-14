@@ -157,14 +157,13 @@ def fig_graf():
 def fig_ballong():
     ut = (f'<ellipse cx="210" cy="70" rx="44" ry="54" fill="#f2c94c" stroke="{INK}" stroke-width="1.8"/>'
           + '<path d="M204 123 L216 123 L210 131 Z" fill="#f2c94c" stroke="#172b3a" stroke-width="1.4"/>'
-          + text(210, 66, 'helium', 14, 'middle', INK, True) + text(210, 86, f'12{NB}liter', 14, 'middle', INK, True)
+          + text(210, 76, 'helium', 14, 'middle', INK, True)
           + '<path d="M210 131 C 200 160 222 180 210 206" fill="none" stroke="#172b3a" stroke-width="1.4"/>'
           # leksaken
           + rekt(186, 206, 48, 40, '#e87ba0', INK, 1.8, 8)
           + f'<circle cx="200" cy="222" r="3" fill="{INK}"/><circle cx="220" cy="222" r="3" fill="{INK}"/>'
-          + text(250, 232, f'leksak 25{NB}g', 14, 'start', INK, True)
-          + text(262, 40, f'ballongens gummi 2,0{NB}g', 13, 'start', GRA, True))
-    return svg(420, 260, 'En heliumballong på 12 liter med en tråd ned till en leksak på 25 g. Ballongens gummi väger 2,0 g.', ut)
+          + text(250, 232, 'leksak', 14, 'start', INK, True))
+    return svg(420, 260, 'En heliumballong med en tråd ned till en leksak.', ut)
 
 
 def fig_flotte():
@@ -173,10 +172,8 @@ def fig_flotte():
           + rekt(90, 104, 240, 40, '#f4f4f0', INK, 2, 4)
           + text(210, 129, 'cellplast', 14, 'middle', GRA, True)
           + rekt(130, 64, 50, 40, '#c99a5b', INK, 1.6) + rekt(184, 64, 50, 40, '#c99a5b', INK, 1.6)
-          + rekt(157, 26, 50, 38, '#c99a5b', INK, 1.6) + text(286, 60, 'last ?', 15, 'start', ROD, True)
-          + text(210, 176, f'flotten: V = 0,18{NB}m³, m = 3,0{NB}kg', 14, 'middle', INK, True))
-    return svg(420, 240, 'En flotte av cellplast med lådor ovanpå flyter i vatten. Flottens volym är 0,18 m³ och dess massa '
-                         'är 3,0 kg.', ut)
+          + rekt(157, 26, 50, 38, '#c99a5b', INK, 1.6) + text(286, 60, 'last ?', 15, 'start', ROD, True))
+    return svg(420, 240, 'En flotte av cellplast med lådor ovanpå flyter i vatten.', ut)
 
 
 MATDATA = tabell(['Föremål', 'Kraftmätaren i luft', 'Kraftmätaren helt under vatten'],
@@ -300,8 +297,7 @@ UPPG = [
       fig_graf(), formaga=('procedur', 'modellering'), kg=KG_VATTEN),
     U('heliumballonger som lyfter en leksak', BALL,
       '<p>En leksak med massan 25 g ska lyftas med heliumballonger. Varje ballong rymmer 12 liter helium, och gummit i '
-      'varje ballong väger 2,0 g. '
-      'Luften har densiteten 1,29 kg/m³ och heliumet 0,18 kg/m³.</p>{FIG}'
+      'varje ballong väger 2,0 g.</p>{FIG}'
       '<p>Hur många ballonger behövs minst för att leksaken ska lyfta?</p>',
       Antal(3),
       [givet('\\(V=12\\ \\text{liter}=0{,}012\\ \\text{m}^3\\) per ballong, \\(\\rho_{\\text{luft}}=1{,}29\\ \\text{kg/m}^3\\), '
@@ -316,7 +312,8 @@ UPPG = [
          M('\\dfrac{0{,}246\\ \\text{N}}{0{,}111\\ \\text{N}}\\approx2{,}2'),
          P('Två ballonger räcker inte. Det behövs tre.'))],
       'Det behövs minst 3 ballonger.', 'Hur mycket mer än sin egen tyngd kan en ballong lyfta?', 2,
-      fig_ballong(), formaga=('problemlösning', 'modellering')),
+      fig_ballong(), formaga=('problemlösning', 'modellering'),
+      kg='Luftens densitet är 1,29 kg/m³ och heliumets 0,18 kg/m³.'),
     U('flotten av cellplast', BALL,
       '<p>En flotte av cellplast har volymen 0,18 m³ och massan 3,0 kg. Lådor lastas på flotten, som flyter i en sjö.</p>{FIG}'
       '<p>Hur stor massa kan lasten högst ha innan flotten hamnar helt under vattenytan?</p>',

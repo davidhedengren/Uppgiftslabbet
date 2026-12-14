@@ -123,9 +123,9 @@ test('Fasändring: skrivna slutsvar har den avrundning som frågan ber om',()=>{
 });
 
 test('Fasändring: varje delkort har egen fråga och en egen förklaring',()=>{
- const tasks=c.window.BANK.filter(q=>q.omr==='fasandring');assert.equal(tasks.length,122);
+ const tasks=c.window.BANK.filter(q=>q.omr==='fasandring');assert.equal(tasks.length,132);
  // 7.221 (fellogg 2026-11-11), 7.231 och 7.129–7.130 (korta facit 2026-11-22) följer agent/FACITMALL.md (steglista), som är standard sedan 2026-11-04. Äldre fasändringsfacit görs om efter hand.
- for(const t of tasks){if(['7.221','7.231','7.129','7.130'].includes(t.id)||/^7\.2[67]\d$/.test(t.id)) // 7.260–7.277: nya kort 2026-12-04 enligt FACITMALL
+ for(const t of tasks){if(['7.221','7.231','7.129','7.130'].includes(t.id)||/^7\.2([67]\d|8[0-7])$/.test(t.id)) // 7.260–7.277: nya kort 2026-12-04 och 7.278–7.287: 2026-12-09, enligt FACITMALL
  assert.match(t.s,/facit-steglista/);else assert.doesNotMatch(t.s,/<ol|facit-steglista/);
   for(const d of t.spelDelar||[]){assert.ok(d.t&&d.s,t.id);assert.doesNotMatch(d.t,/samma tid|svaret i|från [a-c]\)/i,t.id);}
  }

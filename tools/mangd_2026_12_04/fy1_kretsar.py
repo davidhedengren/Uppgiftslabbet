@@ -51,9 +51,9 @@ def fig_bakruta():
     pkt = pkt[:-1]
     slinga = '<polyline points="' + ' '.join(f'{x},{y}' for x, y in pkt) + f'" fill="none" stroke="{ROD}" stroke-width="2"/>'
     xs, ys = pkt[-1]
-    inre = (ruta + slinga + batteri_v(60, 110, '12 V') + trad([(60, 104), (60, 60), (170, 60)]) + trad([(xs, ys), (xs, 195), (60, 195), (60, 116)])
-            + text(260, 30, 'bakruta', 13, fill=GRA, bold=True) + text(404, 110, '1,5 Ω', 13, 'start', ROD, True))
-    return svg(460, 215, 'En bils bakruta med en slingrande värmetråd på 1,5 ohm som är kopplad till bilens batteri på 12 volt.', inre)
+    inre = (ruta + slinga + batteri_v(60, 110) + trad([(60, 104), (60, 60), (170, 60)]) + trad([(xs, ys), (xs, 195), (60, 195), (60, 116)])
+            + text(260, 30, 'bakruta', 13, fill=GRA, bold=True))
+    return svg(460, 215, 'En bils bakruta med en slingrande värmetråd som är kopplad till bilens batteri.', inre)
 
 
 def fig_mat():
@@ -68,18 +68,18 @@ def fig_ficklampa():
     yt, yb = 70, 190
     inre = (batteri_v(80, 130) + trad([(80, 124), (80, yt), (238, yt)]) + lampa(250, yt)
             + trad([(262, yt), (350, yt), (350, yb), (80, yb), (80, 136)])
-            + text(250, yt - 22, 'glödtråd 10 Ω', 13, fill=BLA, bold=True) + text(370, 135, 'I = 0,30 A', 13, 'start', BLA, True)
+            + text(250, yt - 22, 'glödtråd', 13, fill=BLA, bold=True)
             + text(56, 136, 'U = ?', 13, 'end', ROD, True))
-    return svg(460, 215, 'En ficklampa med ett batteri och en lampa. Glödtrådens resistans är 10 ohm och strömmen 0,30 ampere.', inre)
+    return svg(460, 215, 'En ficklampa med ett batteri och en lampa. Spänningen över glödtråden är okänd.', inre)
 
 
 def fig_kabel():
     x0, s = 40, 6.4  # 6,4 px per meter
     inre = (f'<rect x="{x0}" y="50" width="{50 * s}" height="10" rx="5" fill="#f0a35e" stroke="{INK}" stroke-width="1.6"/>'
-            + text(x0 + 25 * s, 40, '50 m: 0,80 Ω', 13, fill=BLA, bold=True)
+            + text(x0 + 25 * s, 40, 'hela kabeln', 13, fill=BLA, bold=True)
             + f'<rect x="{x0}" y="120" width="{20 * s}" height="10" rx="5" fill="#f0a35e" stroke="{INK}" stroke-width="1.6"/>'
-            + text(x0 + 10 * s, 110, '20 m: R = ?', 13, fill=ROD, bold=True))
-    return svg(420, 160, 'Två bitar av samma kabel. Den långa biten är 50 meter och har resistansen 0,80 ohm. Den korta biten är 20 meter, och dess resistans är okänd.', inre)
+            + text(x0 + 10 * s, 110, 'avklippt bit: R = ?', 13, fill=ROD, bold=True))
+    return svg(420, 160, 'Hela kabeln och en kortare avklippt bit av samma kabel. Den avklippta bitens resistans är okänd.', inre)
 
 
 def fig_fyra():
@@ -98,16 +98,16 @@ def fig_horlur():
             + f'<rect x="44" y="110" width="32" height="46" rx="10" fill="{GRA}"/><rect x="184" y="110" width="32" height="46" rx="10" fill="{GRA}"/>'
             + f'<path d="M200 156 C 210 200, 300 190, 330 130 L 395 130" fill="none" stroke="#c98a3d" stroke-width="3"/>'
             + f'<rect x="395" y="122" width="22" height="16" rx="3" fill="{INK}"/>'
-            + text(300, 112, '1,2 m', 13, fill=BLA, bold=True) + text(300, 200, 'koppar, 0,050 mm²', 13, fill=BLA, bold=True))
-    return svg(440, 220, 'Hörlurar med en 1,2 meter lång sladd. Varje ledare i sladden är av koppar och har tvärsnittsarean 0,050 kvadratmillimeter.', inre)
+            + text(300, 112, 'sladd', 13, fill=BLA, bold=True))
+    return svg(440, 220, 'Hörlurar med en sladd.', inre)
 
 
 def fig_material():
     inre = (f'<rect x="60" y="60" width="24" height="40" fill="{GRA}"/><rect x="336" y="60" width="24" height="40" fill="{GRA}"/>'
-            + linje((84, 80), (336, 80), '#9aa4ad', 3) + text(210, 66, '2,0 m', 13, fill=BLA, bold=True) + text(210, 104, '0,20 mm²', 13, fill=BLA, bold=True)
+            + linje((84, 80), (336, 80), '#9aa4ad', 3) + text(210, 66, 'metalltråd', 13, fill=BLA, bold=True)
             + trad([(72, 100), (72, 160), (190, 160)]) + f'<rect x="190" y="142" width="60" height="36" rx="6" fill="#c9d8c2" stroke="{INK}" stroke-width="1.6"/>'
-            + text(220, 166, '0,56 Ω', 14, fill=INK, bold=True) + trad([(250, 160), (348, 160), (348, 100)]))
-    return svg(420, 200, 'En 2,0 meter lång metalltråd med tvärsnittsarean 0,20 kvadratmillimeter mellan två klämmor. En resistansmätare visar 0,56 ohm.', inre)
+            + text(220, 166, 'Ω', 14, fill=INK, bold=True) + trad([(250, 160), (348, 160), (348, 100)]))
+    return svg(420, 200, 'En metalltråd mellan två klämmor kopplad till en resistansmätare.', inre)
 
 
 def fig_tva_iu():

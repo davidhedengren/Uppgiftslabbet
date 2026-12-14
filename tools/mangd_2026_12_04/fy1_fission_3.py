@@ -44,14 +44,14 @@ def karna(x, y, r=16, fyll='#f6d6c8'):
 def fig_moderator():
     ut = (f'<rect x="130" y="40" width="160" height="110" rx="10" fill="#dceaf7" stroke="{BLA}" stroke-width="2"/>'
           + text(210, 170, 'moderator (vatten)', 13, fill=BLA, bold=True)
-          + neutron(40, 95) + pil((50, 95), (124, 95), ROD, 3) + text(80, 76, '2 MeV', 14, fill=ROD, bold=True)
+          + neutron(40, 95) + pil((50, 95), (124, 95), ROD, 3)
           + text(80, 122, 'snabb', 12, fill=GRA, bold=True)
           + ''.join(f'<path d="M{a} {b} L{c} {d}" stroke="{INK}" stroke-width="1.4" stroke-dasharray="4 3" fill="none"/>'
                     for a, b, c, d in ((130, 95, 170, 70), (170, 70, 205, 115), (205, 115, 245, 80), (245, 80, 290, 100)))
-          + neutron(330, 100) + pil((340, 100), (380, 100), BLA, 2) + text(345, 80, '0,025 eV', 14, fill=BLA, bold=True)
+          + neutron(330, 100) + pil((340, 100), (380, 100), BLA, 2)
           + text(345, 128, 'långsam', 12, fill=GRA, bold=True))
-    return svg(400, 190, 'En snabb neutron med rörelseenergin 2 MeV går in i en moderator av vatten, studsar mot kärnor och kommer ut '
-               'som en långsam neutron med rörelseenergin 0,025 eV.', ut)
+    return svg(400, 190, 'En snabb neutron går in i en moderator av vatten, studsar mot kärnor och kommer ut som en långsam '
+               'neutron.', ut)
 
 
 def fig_kuts():
@@ -59,9 +59,8 @@ def fig_kuts():
           + f'<rect x="150" y="55" width="100" height="85" fill="#a7acb2" stroke="none"/>'
           + linje((150, 55), (150, 140), INK, 2) + linje((250, 55), (250, 140), INK, 2)
           + f'<ellipse cx="200" cy="55" rx="50" ry="14" fill="#c4c8cd" stroke="{INK}" stroke-width="2"/>'
-          + text(270, 92, 'massa 5,0 g', 14, 'start', INK, True) + text(270, 114, '4,0 % uran-235', 14, 'start', BLA, True)
           + text(200, 178, 'bränslekuts av uran', 13, fill=GRA, bold=True))
-    return svg(420, 195, 'En bränslekuts av uran med massan 5,0 gram. 4,0 procent av massan är uran-235.', ut)
+    return svg(420, 195, 'En bränslekuts av uran.', ut)
 
 
 def fig_massa():
@@ -69,9 +68,9 @@ def fig_massa():
         return (f'<rect x="{x - 60}" y="120" width="120" height="16" rx="4" fill="#dfe2e6" stroke="{INK}" stroke-width="2"/>'
                 + f'<rect x="{x - 44}" y="86" width="88" height="34" rx="6" fill="#f6d6c8" stroke="{INK}" stroke-width="2"/>'
                 + text(x, 108, etikett, 13, fill=INK, bold=True) + text(x, 160, under, 13, fill=GRA, bold=True))
-    return svg(420, 185, 'Före klyvningen är massan 0,13 gram uran-235. Efter klyvningen är den samlade massan av alla produkter 0,12 milligram mindre.',
-               vag(100, '0,13 g', 'före klyvningen') + pil((180, 103), (240, 103), ROD, 3) + text(210, 86, 'klyvs', 13, fill=ROD, bold=True)
-               + vag(320, '0,13 g − 0,12 mg', 'efter klyvningen').replace('font-size="13" text-anchor="middle" fill="#172b3a" font-weight="bold">0,13 g − 0,12 mg', 'font-size="11" text-anchor="middle" fill="#172b3a" font-weight="bold">0,13 g − 0,12 mg'))
+    return svg(420, 185, 'Uran-235 på en våg före klyvningen och produkterna på en våg efter klyvningen.',
+               vag(100, 'uran-235', 'före klyvningen') + pil((180, 103), (240, 103), ROD, 3) + text(210, 86, 'klyvs', 13, fill=ROD, bold=True)
+               + vag(320, 'produkterna', 'efter klyvningen'))
 
 
 def fig_fordelning():
@@ -80,28 +79,23 @@ def fig_fordelning():
           + f'<rect x="{x0 + w * 0.85}" y="60" width="{w * 0.15}" height="40" fill="#dfe8f3" stroke="{INK}" stroke-width="2"/>'
           + text(x0 + w * 0.425, 85, '85 %', 15, fill=INK, bold=True) + text(x0 + w * 0.925, 85, '15 %', 13, fill=INK, bold=True)
           + text(x0 + w * 0.425, 125, 'fragmentens rörelseenergi', 13, fill=INK, bold=True)
-          + text(x0 + w * 0.925, 125, 'övrigt', 13, fill=GRA, bold=True)
-          + text(x0 + w / 2, 40, 'energi per klyvning: 200 MeV', 14, fill=ROD, bold=True))
-    return svg(420, 150, 'En stapel som visar hur energin 200 MeV från en klyvning fördelas: 85 procent blir de två fragmentens rörelseenergi '
+          + text(x0 + w * 0.925, 125, 'övrigt', 13, fill=GRA, bold=True))
+    return svg(420, 150, 'En stapel som visar hur energin från en klyvning fördelas: 85 procent blir de två fragmentens rörelseenergi '
                'och 15 procent blir annan energi.', ut)
 
 
 def fig_stav():
     ut = (f'<rect x="30" y="60" width="360" height="40" rx="18" fill="#c4c8cd" stroke="{INK}" stroke-width="2"/>'
           + ''.join(linje((x, 64), (x, 96), '#8f949a', 1.4) for x in range(70, 360, 30))
-          + text(210, 40, 'bränslestav', 14, fill=INK, bold=True)
-          + text(210, 130, '2,0 kg uran, varav 3,5 % uran-235', 14, fill=BLA, bold=True))
-    return svg(420, 150, 'En bränslestav fylld med urankutsar. Den innehåller 2,0 kilogram uran, och 3,5 procent av massan är uran-235.', ut)
+          + text(210, 40, 'bränslestav', 14, fill=INK, bold=True))
+    return svg(420, 150, 'En bränslestav fylld med urankutsar.', ut)
 
 
 def fig_reaktor():
     ut = (f'<rect x="120" y="30" width="180" height="130" rx="18" fill="#eef1f4" stroke="{INK}" stroke-width="2.2"/>'
           + ''.join(f'<rect x="{x}" y="60" width="10" height="80" fill="#a7acb2" stroke="{INK}" stroke-width="1"/>' for x in range(150, 280, 25))
-          + text(210, 52, 'reaktorhärd', 13, fill=INK, bold=True)
-          + text(210, 185, '3,0·10¹⁶ klyvningar per sekund', 14, fill=ROD, bold=True)
-          + text(210, 205, '200 MeV per klyvning', 14, fill=BLA, bold=True))
-    return svg(420, 220, 'En reaktorhärd i en forskningsreaktor. Där sker 3,0 gånger tio upphöjt till 16 klyvningar per sekund, och varje '
-               'klyvning frigör 200 MeV.', ut)
+          + text(210, 52, 'reaktorhärd', 13, fill=INK, bold=True))
+    return svg(420, 180, 'En reaktorhärd i en forskningsreaktor.', ut)
 
 
 def fig_kedja():

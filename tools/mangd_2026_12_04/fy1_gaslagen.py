@@ -76,11 +76,11 @@ def flaska(x, y, hoptryckt):
 
 
 def fig_flaska():
-    ut = (flaska(105, 10, False) + text(105, 206, f'fjälltoppen: 72{NB}kPa', 13, 'middle', INK, True)
-          + flaska(315, 10, True) + text(315, 206, f'dalen: 100{NB}kPa', 13, 'middle', INK, True)
-          + text(105, 226, f'1,5{NB}liter luft', 13, 'middle', BLA, True) + text(315, 226, '? liter luft', 13, 'middle', BLA, True))
-    return svg(420, 240, 'Till vänster en stängd PET-flaska på en fjälltopp där lufttrycket är 72 kPa. Den innehåller 1,5 '
-                         'liter luft. Till höger samma flaska nere i dalen där lufttrycket är 100 kPa. Flaskan är hoptryckt.', ut)
+    ut = (flaska(105, 10, False) + text(105, 206, 'på fjälltoppen', 13, 'middle', INK, True)
+          + flaska(315, 10, True) + text(315, 206, 'nere i dalen', 13, 'middle', INK, True)
+          + text(315, 226, 'V = ?', 13, 'middle', BLA, True))
+    return svg(420, 240, 'Till vänster en stängd PET-flaska på en fjälltopp. Till höger samma flaska nere i dalen. '
+                         'Där är flaskan hoptryckt.', ut)
 
 
 def fig_frys():
@@ -98,27 +98,21 @@ def fig_burk():
           + f'<path d="M150 66 L150 210 Q150 226 166 226 L254 226 Q270 226 270 210 L270 66 Z" fill="#f6e3e8" stroke="{INK}" stroke-width="1.8"/>'
           + f'<path d="M152 120 L268 120 L268 210 Q268 224 254 224 L166 224 Q152 224 152 210 Z" fill="#b8324f"/>'
           + text(210, 102, 'luft', 14, 'middle', INK, True) + text(210, 180, 'sylt', 14, 'middle', '#fff', True)
-          + text(300, 70, f'stängd vid 90{NB}°C', 13, 'start', INK, True)
-          + text(300, 90, f'och 100{NB}kPa', 13, 'start', INK, True)
-          + text(300, 200, f'svalnar till 20{NB}°C', 13, 'start', BLA, True))
-    return svg(420, 240, 'En syltburk med lock. Ovanför sylten finns luft. Locket skruvades på vid 90 °C och 100 kPa, och '
-                         'burken svalnar till 20 °C.', ut)
+          + text(300, 102, 'p = ?', 14, 'start', BLA, True))
+    return svg(420, 240, 'En syltburk med lock. Ovanför sylten finns luft.', ut)
 
 
 def fig_vaderballong():
     ut = (f'<rect x="10" y="200" width="400" height="30" fill="#dfe6d8"/>'
           + f'<ellipse cx="100" cy="150" rx="26" ry="32" fill="#f4f4f0" stroke="{INK}" stroke-width="1.8"/>'
           + linje((100, 182), (100, 200), INK, 1.4)
-          + text(100, 56, 'marken', 13, 'middle', INK, True)
-          + text(100, 74, f'100{NB}kPa, 15{NB}°C', 13, 'middle', INK)
-          + text(100, 92, f'4,0{NB}m³', 13, 'middle', BLA, True)
+          + text(100, 92, 'på marken', 13, 'middle', INK, True)
           + f'<ellipse cx="300" cy="80" rx="58" ry="66" fill="#f4f4f0" stroke="{INK}" stroke-width="1.8"/>'
           + linje((300, 146), (300, 170), INK, 1.4) + rekt(292, 170, 16, 12, GRA, INK, 1.2)
           + text(300, 76, 'V = ?', 16, 'middle', BLA, True)
-          + text(372, 172, f'26{NB}kPa', 13, 'start', INK) + text(372, 190, f'−50{NB}°C', 13, 'start', INK)
+          + text(226, 60, 'högre upp', 13, 'end', INK, True)
           + linje((160, 160), (230, 110), GRA, 1.6, '5 4'))
-    return svg(420, 240, 'En väderballong på marken har volymen 4,0 kubikmeter vid 100 kPa och 15 °C. Högre upp är trycket '
-                         '26 kPa och temperaturen −50 °C. Där är ballongen större, och volymen är okänd.', ut)
+    return svg(420, 240, 'En väderballong på marken och samma ballong högre upp, där den är större och volymen är okänd.', ut)
 
 
 def fig_pV():
@@ -138,9 +132,9 @@ def fig_pV():
 
 def fig_klassrum():
     ut = lada(80, 70, 220, 90, 110, '#eef4fc', '#dfeaf7', '#cddff3')
-    ut += (text(190, 184, f'8,0{NB}m', 14, 'middle', INK, True) + text(352, 140, f'6,0{NB}m', 14, 'start', INK, True)
-           + text(70, 120, f'3,0{NB}m', 14, 'end', INK, True) + text(190, 120, 'klassrummet', 14, 'middle', GRA, True))
-    return svg(420, 200, 'Ett klassrum som ett rätblock. Längden är 8,0 m, bredden 6,0 m och höjden 3,0 m.', ut)
+    ut += (text(190, 184, 'längd', 14, 'middle', INK, True) + text(352, 140, 'bredd', 14, 'start', INK, True)
+           + text(70, 120, 'höjd', 14, 'end', INK, True) + text(190, 120, 'klassrummet', 14, 'middle', GRA, True))
+    return svg(420, 200, 'Ett klassrum som ett rätblock med längd, bredd och höjd utmärkta.', ut)
 
 
 TEMPERATURER = tabell(['Kort', 'Temperatur'], [['1', f'300{NB}K'], ['2', f'20{NB}°C'], ['3', f'30{NB}°C'], ['4', f'290{NB}K']])

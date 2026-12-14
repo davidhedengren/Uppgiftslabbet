@@ -156,7 +156,7 @@ def fig_planka():
 # ------------------------------------------------------------------ uppgifter
 UPPG = [
     U('parkbänken med två personer', STOD,
-      '<p>Två personer sitter på en parkbänk. Den ena har tyngden 600 N och den andra 750 N. Bänken har tyngden 250 N.</p>{FIG}'
+      '<p>Två personer sitter på en parkbänk. Figuren visar personernas och bänkens tyngd.</p>{FIG}'
       '<p>Hur stor kraft verkar från marken på bänkens två ben tillsammans?</p>',
       Num(1600, 'N', 1e-9),
       [givet(['F_1=600\\ \\text{N}', 'F_2=750\\ \\text{N}', 'F_\\text{bänk}=250\\ \\text{N}'], 'stödkraften \\(N\\) från marken på båda benen.'),
@@ -190,8 +190,8 @@ UPPG = [
       'Punkten C ligger närmast tyngdpunkten.', 'Var skulle du sätta fingret för att balansera hammaren?', 1,
       fig_hammare(), formaga=('begrepp',)),
     U('skottkärran med last', HAV,
-      '<p>En skottkärra är lastad med sand. Lastens tyngd är 600 N och verkar 0,40 m från hjulets axel. Handtagen är 1,2 m från axeln. '
-      'Bortse från skottkärrans egen tyngd.</p>{FIG}<p>Hur stor kraft uppåt behövs vid handtagen för att lyfta skottkärran?</p>',
+      '<p>En skottkärra är lastad med sand. Figuren visar lastens tyngd och avstånden från hjulets axel till lasten och till '
+      'handtagen. Bortse från skottkärrans egen tyngd.</p>{FIG}<p>Hur stor kraft uppåt behövs vid handtagen för att lyfta skottkärran?</p>',
       Num(200, 'N', 1e-9),
       [givet(['F_\\text{last}=600\\ \\text{N}', 'l_\\text{last}=0{,}40\\ \\text{m}', 'l_F=1{,}2\\ \\text{m}'], 'kraften \\(F\\) vid handtagen.'),
        S(JMV + ' kring hjulets axel', P('Lasten vrider skottkärran nedåt, kraften vid handtagen vrider den uppåt.'),
@@ -200,8 +200,8 @@ UPPG = [
       'Det behövs kraften 200 N.', 'Välj hjulets axel som vridpunkt.', 1,
       fig_skottkarra(), formaga=('procedur',)),
     U('mobilen som hänger i taket', HAV,
-      '<p>En mobil hänger i taket. En stjärna med tyngden 0,30 N hänger 12 cm till vänster om tråden, och en gran hänger 18 cm till höger. '
-      'Pinnen väger nästan ingenting och är i balans.</p>{FIG}<p>Vilken tyngd har granen?</p>',
+      '<p>En mobil hänger i taket. En stjärna hänger till vänster om tråden och en gran till höger. Figuren visar stjärnans '
+      'tyngd och avstånden. Pinnen väger nästan ingenting och är i balans.</p>{FIG}<p>Vilken tyngd har granen?</p>',
       Num(0.20, 'N', 1e-9),
       [givet(['F_\\text{stjärna}=0{,}30\\ \\text{N}', 'l_\\text{stjärna}=12\\ \\text{cm}', 'l_\\text{gran}=18\\ \\text{cm}'], 'granens tyngd \\(F\\).'),
        S(JMV + ' kring tråden', M('F\\cdot18\\ \\text{cm}=0{,}30\\ \\text{N}\\cdot12\\ \\text{cm}'),
@@ -210,7 +210,8 @@ UPPG = [
       'Granen har tyngden 0,20 N.', 'Granen sitter längre ut än stjärnan. Ska den vara tyngre eller lättare?', 1,
       fig_mobil(), formaga=('procedur',)),
     U('parkeringsbommen', KRAFT,
-      '<p>En parkeringsbom är 3,0 m lång och kan vrida sig kring en axel i ena änden. Bommens tyngd är 160 N och verkar mitt på bommen.</p>'
+      '<p>En parkeringsbom kan vrida sig kring en axel i ena änden. Bommens tyngd verkar mitt på bommen. Figuren visar bommens '
+      'längd och tyngd.</p>'
       '{FIG}<p>Hur stort kraftmoment ger bommens tyngd kring axeln?</p>',
       Num(240, 'Nm', 1e-9),
       [givet(['F=160\\ \\text{N}', 'l=\\dfrac{3{,}0\\ \\text{m}}{2}=1{,}5\\ \\text{m}'], 'kraftmomentet \\(M\\) kring axeln.'),
@@ -219,8 +220,8 @@ UPPG = [
       'Kraftmomentet är 240 Nm.', 'Var verkar tyngden, och hur långt är det från axeln?', 1,
       fig_bom(), formaga=('procedur',)),
     U('skiftnyckeln som dras snett', KRAFT,
-      '<p>Kraften 50 N drar snett i änden av en skiftnyckel, 0,30 m från mutterns mitt. Det vinkelräta avståndet från mutterns mitt '
-      'till kraftens verkningslinje är 0,20 m.</p>{FIG}<p>Hur stort är kraftmomentet kring muttern?</p>',
+      '<p>En kraft drar snett i änden av en skiftnyckel. Den gröna streckade linjen visar det vinkelräta avståndet från mutterns '
+      'mitt till kraftens verkningslinje.</p>{FIG}<p>Hur stort är kraftmomentet kring muttern?</p>',
       Num(10, 'Nm', 1e-9),
       [givet(['F=50\\ \\text{N}', 'l=0{,}20\\ \\text{m}\\ \\text{(vinkelrätt mot kraften)}'], 'kraftmomentet \\(M\\).'),
        S(MOM, P('Momentarmen \\(l\\) är det vinkelräta avståndet från vridpunkten till kraftens verkningslinje, alltså 0,20 m och inte 0,30 m.'),
@@ -228,8 +229,7 @@ UPPG = [
       'Kraftmomentet är 10 Nm.', 'Vilket av de två avstånden är momentarmen?', 2,
       fig_nyckel(), formaga=('begrepp', 'procedur')),
     U('hanteln med olika vikter', TYNG,
-      '<p>En hantel har en lätt stång. Vikten i ena änden har massan 2,0 kg och vikten i andra änden 6,0 kg. '
-      'Avståndet mellan vikternas mittpunkter är 0,40 m.</p>{FIG}'
+      '<p>En hantel har en lätt stång. Figuren visar vikternas massor och avståndet mellan vikternas mittpunkter.</p>{FIG}'
       '<p>Hur långt från mitten av den tunga vikten ska du hålla stången för att hanteln ska vara i balans?</p>',
       Num(0.10, 'm', 1e-9),
       [givet(['m_1=2{,}0\\ \\text{kg}', 'm_2=6{,}0\\ \\text{kg}', '\\text{avstånd}\\ 0{,}40\\ \\text{m}'],
@@ -240,7 +240,8 @@ UPPG = [
       'Du ska hålla stången 0,10 m från mitten av den tunga vikten.', 'Den tunga vikten behöver kortare momentarm. Kalla avståndet till den för x.', 2,
       fig_hantel(), formaga=('procedur', 'problemlösning')),
     U('plankan med en låda nära ena stödet', STOD,
-      '<p>En lätt planka är 4,0 m lång och vilar på ett stöd i varje ände. En låda med tyngden 400 N står 1,0 m från det vänstra stödet.</p>'
+      '<p>En lätt planka vilar på ett stöd i varje ände, V och H. En låda står på plankan. Figuren visar lådans tyngd och '
+      'avstånden.</p>'
       '{FIG}<p>Hur stor kraft verkar från det högra stödet på plankan?</p>',
       Num(100, 'N', 1e-9),
       [givet(['F=400\\ \\text{N}', 'l_F=1{,}0\\ \\text{m}\\ \\text{från V}', 'l_H=4{,}0\\ \\text{m}\\ \\text{från V}'], 'stödkraften \\(N_H\\).'),

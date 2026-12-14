@@ -109,10 +109,8 @@ def fig_gnista():
           + f'<path d="M40 140 L150 128 Q170 126 176 134 L208 124 Q216 122 218 130 Q218 136 210 138 L180 146 '
             f'Q176 160 160 162 L40 170 Z" fill="#f2c9a5" stroke="{INK}" stroke-width="1.6"/>'
           + f'<path d="M220 128 L232 118 L236 128 L248 116 L246 124 L258 118" fill="none" stroke="#f2a20c" stroke-width="3"/>'
-          + text(222, 100, 'gnista', 13, 'middle', '#b06e00', True)
-          + text(110, 200, f'0,40{NB}µC går över', 14, 'middle', BLA, True))
-    return svg(420, 240, 'En hand närmar sig ett dörrhandtag av metall. En gnista hoppar mellan fingret och handtaget, och '
-                         'laddningen 0,40 mikrocoulomb går över.', ut)
+          + text(222, 100, 'gnista', 13, 'middle', '#b06e00', True))
+    return svg(420, 240, 'En hand närmar sig ett dörrhandtag av metall. En gnista hoppar mellan fingret och handtaget.', ut)
 
 
 def fig_elektroskop():
@@ -186,7 +184,7 @@ DROPPAR = tabell(['Droppe', 'Uppmätt laddning'],
 # ------------------------------------------------------------------ uppgifter
 UPPG = [
     U('jonen med nio protoner', LADD,
-      '<p>Figuren visar en jon. Kärnan har 9 protoner, och de blå ringarna är elektroner.</p>{FIG}'
+      '<p>Figuren visar en jon. De blå ringarna är elektroner.</p>{FIG}'
       '<p>Vilken laddning har jonen?</p>',
       Num(-E, 'C', 0.016e-19),
       [givet('9 protoner med laddningen \\(+e\\) var och 10 elektroner med laddningen \\(-e\\) var. '

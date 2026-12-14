@@ -75,9 +75,9 @@ def fig_vateatom():
     ut = (kula(100, 90, 18, ROD, '+', 18) + kula(320, 90, 9, BLA, '−', 13)
           + text(100, 135, 'proton', 13, fill=INK, bold=True) + text(320, 135, 'elektron', 13, fill=INK, bold=True)
           + pil((122, 90), (175, 90), ROD, 2.2) + pil((308, 90), (255, 90), ROD, 2.2)
-          + text(210, 172, 'elektrisk kraft: 8,2·10⁻⁸ N', 13, fill=ROD, bold=True)
+          + text(210, 172, 'elektrisk kraft', 13, fill=ROD, bold=True)
           + text(210, 195, 'gravitationskraft: ?', 13, fill=GRA, bold=True))
-    return svg(420, 210, 'En proton och en elektron i en väteatom drar varandra mot sig. Den elektriska kraften är 8,2 gånger tio upphöjt till minus 8 newton. Gravitationskraften är okänd.', ut)
+    return svg(420, 210, 'En proton och en elektron i en väteatom drar varandra mot sig. Gravitationskraften är okänd.', ut)
 
 
 def fig_helium():
@@ -100,10 +100,10 @@ def fig_fallskarm():
 def fig_protoner():
     ut = (kula(120, 80, 20, ROD, '+', 18) + kula(300, 80, 20, ROD, '+', 18)
           + pil((98, 80), (40, 80), INK, 2.4) + pil((322, 80), (380, 80), INK, 2.4)
-          + text(60, 66, '58 N', 13, fill=INK, bold=True) + text(360, 66, '58 N', 13, fill=INK, bold=True)
+          + text(60, 66, 'F', 15, fill=INK, bold=True) + text(360, 66, 'F', 15, fill=INK, bold=True)
           + linje((120, 125), (300, 125), GRA, 1.3) + linje((120, 117), (120, 133), GRA, 1.3) + linje((300, 117), (300, 133), GRA, 1.3)
-          + text(210, 150, '2,0 fm', 14, fill=GRA, bold=True))
-    return svg(420, 170, 'Två protoner 2,0 femtometer från varandra stöter bort varandra med den elektriska kraften 58 newton.', ut)
+          + text(210, 150, 'r', 15, fill=GRA, bold=True))
+    return svg(420, 170, 'Två protoner på avståndet r från varandra stöter bort varandra med den elektriska kraften F.', ut)
 
 
 TABELL = ('<table class="data"><tr><th>Kraft</th><th>Räckvidd</th></tr>'

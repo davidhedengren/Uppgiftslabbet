@@ -93,9 +93,9 @@ def fig_jord_mane():
           + text(90, 198, 'jorden', 13, fill=INK, bold=True)
           + f'<circle cx="350" cy="120" r="16" fill="#cfd4da" stroke="{INK}" stroke-width="1.4"/>'
           + text(350, 160, 'månen', 13, fill=INK, bold=True)
-          + pil((334, 120), (262, 120), ROD, 2.6, 11) + text(298, 108, '2,0 · 10²⁰ N', 13, 'middle', ROD, True)
+          + pil((334, 120), (262, 120), ROD, 2.6, 11)
           + linje((146, 120), (334, 120), GRA, 1, '4 5'))
-    return svg(420, 215, 'Jorden drar i månen med kraften 2,0 gånger 10 upphöjt till 20 newton. Figuren är inte skalenlig.', ut)
+    return svg(420, 215, 'Jorden drar i månen. Figuren är inte skalenlig.', ut)
 
 
 def person(x, farg):
@@ -120,9 +120,8 @@ def fig_iss():
           + f'<rect x="168" y="64" width="18" height="28" fill="#2f5d8a" stroke="{INK}" stroke-width="1"/>'
           + f'<rect x="234" y="64" width="18" height="28" fill="#2f5d8a" stroke="{INK}" stroke-width="1"/>'
           + text(210, 54, 'ISS', 13, fill=INK, bold=True)
-          + linje((300, 93), (300, 208), GRA, 1) + linje((292, 93), (308, 93), GRA, 1) + linje((292, 208), (308, 208), GRA, 1)
-          + text(306, 155, '400 km', 12, 'start', GRA, True))
-    return svg(420, 250, 'Rymdstationen ISS i bana runt jorden ungefär 400 km över jordytan. Figuren är inte skalenlig.', ut)
+          + linje((300, 93), (300, 208), GRA, 1) + linje((292, 93), (308, 93), GRA, 1) + linje((292, 208), (308, 208), GRA, 1))
+    return svg(420, 250, 'Rymdstationen ISS i bana runt jorden. Figuren är inte skalenlig.', ut)
 
 
 # ------------------------------------------------------------------ uppgifter

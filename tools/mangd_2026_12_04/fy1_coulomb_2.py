@@ -21,7 +21,6 @@ NB = '\u00a0'
 def fig_dubbel():
     inre = (kula(120, 55, '+') + kula(300, 55, '+') + pil((104, 55), (54, 55)) + pil((316, 55), (366, 55))
             + text(120, 90, 'Q₁', 14, fill=GRA, bold=True) + text(300, 90, 'Q₂', 14, fill=GRA, bold=True)
-            + text(210, 50, f'0,24{NB}N', 14, fill=BLA, bold=True)
             + kula(120, 150, '+') + kula(300, 150, '+', 19) + pil((104, 150), (54, 150)) + pil((320, 150), (370, 150))
             + text(120, 185, 'Q₁', 14, fill=GRA, bold=True) + text(300, 189, '2Q₂', 14, fill=GRA, bold=True)
             + text(210, 145, '?', 16, fill=ROD, bold=True))
@@ -30,7 +29,7 @@ def fig_dubbel():
 
 
 def fig_vate():
-    inre = (kula(90, 70, '+', 18) + kula(340, 70, '-', 11) + matt(90, 340, 120, '5,3·10⁻¹¹ m')
+    inre = (kula(90, 70, '+', 18) + kula(340, 70, '-', 11) + matt(90, 340, 120, '')
             + text(90, 40, 'proton', 13, fill=GRA, bold=True) + text(340, 40, 'elektron', 13, fill=GRA, bold=True))
     return svg(420, 145, 'En proton och en elektron på avståndet 5,3 gånger 10 upphöjt till minus 11 meter.', inre)
 
@@ -50,8 +49,7 @@ def fig_vagg():
 
 def fig_nudda():
     inre = (text(70, 40, 'före', 14, 'start', GRA, True)
-            + kula(150, 80, '+', 20) + kula(260, 80, '-', 20) + text(150, 125, f'+8,0{NB}nC', 14, fill=ROD, bold=True)
-            + text(260, 125, f'−2,0{NB}nC', 14, fill=BLA, bold=True)
+            + kula(150, 80, '+', 20) + kula(260, 80, '-', 20)
             + text(70, 170, 'efter', 14, 'start', GRA, True)
             + kula(150, 210, '+', 20) + kula(260, 210, '+', 20) + text(150, 255, '?', 16, fill=ROD, bold=True) + text(260, 255, '?', 16, fill=ROD, bold=True))
     return svg(400, 270, 'Två likadana metallkulor. Före: den vänstra har laddningen plus 8,0 nanocoulomb och den högra minus 2,0 nanocoulomb. '

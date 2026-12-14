@@ -36,15 +36,13 @@ def fig_tacka():
     inre = ('<polygon points="110,150 330,150 300,90 140,90" fill="#e2b84a" stroke="#8a6a12" stroke-width="1.8"/>'
             '<polygon points="140,90 300,90 320,70 160,70" fill="#f0d27a" stroke="#8a6a12" stroke-width="1.8"/>'
             '<polygon points="300,90 320,70 350,130 330,150" fill="#c99d2e" stroke="#8a6a12" stroke-width="1.8"/>'
-            + text(220, 126, 'GULD', 15, fill='#6b500c', bold=True)
-            + text(160, 185, f'm = 1,0{NB}kg', 14, fill=BLA, bold=True) + text(290, 185, f'V = 52{NB}cm³', 14, fill=BLA, bold=True))
+            + text(220, 126, 'GULD', 15, fill='#6b500c', bold=True))
     return svg(440, 205, 'En guldtacka med massan 1,0 kilogram och volymen 52 kubikcentimeter.', inre)
 
 
 def fig_isbit():
     inre = (lada(150, 70, 90, 90, 60, '#dcefff', '#eef8ff', '#c4e2fa')
-            + '<path d="M162 84 L182 84" stroke="#fff" stroke-width="4"/>'
-            + text(150, 195, f'm = 18,4{NB}g', 14, fill=BLA, bold=True) + text(280, 195, f'V = 20{NB}cm³', 14, fill=BLA, bold=True))
+            + '<path d="M162 84 L182 84" stroke="#fff" stroke-width="4"/>')
     return svg(420, 215, 'En isbit med massan 18,4 gram och volymen 20 kubikcentimeter.', inre)
 
 
@@ -74,8 +72,7 @@ def fig_socker():
     inre = (lada(140, 90, 160, 60, 70, '#ffffff', '#f6f6f6', '#e8e8e8')
             + text(220, 172, f'2,0{NB}cm', 14, fill=GRA, bold=True)
             + text(130, 125, f'1,0{NB}cm', 14, 'end', GRA, True)
-            + text(358, 136, f'1,5{NB}cm', 14, 'start', GRA, True)
-            + text(220, 210, f'm = 4,8{NB}g', 14, fill=BLA, bold=True))
+            + text(358, 136, f'1,5{NB}cm', 14, 'start', GRA, True))
     return svg(440, 225, 'En sockerbit formad som ett rätblock. Den är 2,0 centimeter lång, 1,5 centimeter djup och 1,0 centimeter hög. '
                'Massan är 4,8 gram.', inre)
 
@@ -93,17 +90,14 @@ def fig_hammare():
     inre = ('<rect x="60" y="92" width="300" height="20" rx="6" fill="#c99a5b" stroke="' + INK + '" stroke-width="1.6"/>'
             '<rect x="330" y="50" width="56" height="104" rx="4" fill="#7d8b97" stroke="' + INK + '" stroke-width="1.8"/>'
             + text(358, 36, 'järn', 14, fill=INK, bold=True)
-            + text(358, 176, f'600{NB}g', 13, fill=BLA, bold=True) + text(358, 194, f'76{NB}cm³', 13, fill=BLA, bold=True)
-            + text(190, 80, 'trä', 14, fill=INK, bold=True)
-            + text(190, 136, f'150{NB}g', 13, fill=BLA, bold=True) + text(190, 154, f'250{NB}cm³', 13, fill=BLA, bold=True))
+            + text(190, 80, 'trä', 14, fill=INK, bold=True))
     return svg(420, 210, 'En hammare med ett huvud av järn och ett skaft av trä. Huvudet har massan 600 gram och volymen 76 kubikcentimeter. '
                'Skaftet har massan 150 gram och volymen 250 kubikcentimeter.', inre)
 
 
 def fig_betong():
     inre = (f'<rect x="20" y="170" width="400" height="12" fill="#b8b8b0"/>' + linje((20, 170), (420, 170), INK, 1.6)
-            + lada(140, 90, 150, 80, 60, '#c9c9c2', '#dcdcd6', '#b0b0a8')
-            + text(150, 205, f'm = 1,2{NB}ton', 14, fill=BLA, bold=True) + text(290, 205, f'V = 0,50{NB}m³', 14, fill=BLA, bold=True))
+            + lada(140, 90, 150, 80, 60, '#c9c9c2', '#dcdcd6', '#b0b0a8'))
     return svg(440, 220, 'Ett betongblock på en gata. Massan är 1,2 ton och volymen 0,50 kubikmeter.', inre)
 
 
@@ -112,8 +106,7 @@ def fig_akvarium():
             + linje((110, 95), (330, 95), BLA, 1.6)
             + '<rect x="110" y="70" width="220" height="120" fill="none" stroke="' + INK + '" stroke-width="2.4"/>'
             + '<path d="M170 140 q 14 -12 28 0 q -14 12 -28 0 Z M198 140 l 10 -7 l 0 14 Z" fill="' + ROD + '"/>'
-            + '<path d="M260 190 q -6 -30 4 -60 M275 190 q 8 -26 -2 -50" fill="none" stroke="#2f7d4a" stroke-width="2.4"/>'
-            + text(220, 220, f'60{NB}liter vatten', 14, fill=BLA, bold=True))
+            + '<path d="M260 190 q -6 -30 4 -60 M275 190 q 8 -26 -2 -50" fill="none" stroke="#2f7d4a" stroke-width="2.4"/>')
     return svg(440, 235, 'Ett akvarium som innehåller 60 liter vatten, med en fisk och några växter.', inre)
 
 
@@ -180,7 +173,7 @@ UPPG = [
       'Diskmedlets densitet är 1,04 g/cm³.', 'Välj en rad i tabellen och dela massan med volymen.', 1,
       formaga=('procedur',)),
     U('densiteten hos en sockerbit', GEO,
-      f'<p>En sockerbit är 2,0{NB}cm lång, 1,5{NB}cm bred och 1,0{NB}cm hög. Den har massan 4,8{NB}g.</p>{{FIG}}'
+      f'<p>Figuren visar en sockerbits mått. Sockerbiten har massan 4,8{NB}g.</p>{{FIG}}'
       '<p>Hur stor är sockerbitens densitet?</p>',
       Num(1.6, 'g/cm³', 1e-6),
       [givet('Måtten 2,0 cm, 1,5 cm och 1,0 cm, \\(m=4{,}8\\) g. Sökt: densiteten \\(\\rho\\).'),

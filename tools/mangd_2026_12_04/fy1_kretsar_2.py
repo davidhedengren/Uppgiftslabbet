@@ -37,8 +37,8 @@ def fig_brodrost():
             + '<path d="M140 130 l10 -10 l10 10 l10 -10 l10 10 l10 -10 l10 10 l10 -10 l10 10" fill="none" stroke="#e0662a" stroke-width="2.4"/>'
             + '<path d="M232 130 l10 -10 l10 10 l10 -10 l10 10 l10 -10 l10 10 l10 -10 l10 10" fill="none" stroke="#e0662a" stroke-width="2.4"/>'
             + text(220, 166, 'värmetråd', 13, fill=GRA, bold=True)
-            + text(150, 215, f'R = 28{NB}Ω', 14, fill=BLA, bold=True) + text(290, 215, f'I = 8,2{NB}A', 14, fill=BLA, bold=True))
-    return svg(440, 230, 'En brödrost med två brödskivor. Inuti finns en värmetråd med resistansen 28 ohm. Strömmen genom tråden är 8,2 ampere.', inre)
+)
+    return svg(440, 200, 'En brödrost med två brödskivor. Inuti finns en värmetråd.', inre)
 
 
 def fig_krets():
@@ -55,9 +55,8 @@ def fig_akvarium():
             + f'<path d="M204 50 C 210 15, 300 20, 340 95" fill="none" stroke="{INK}" stroke-width="2.4"/>'
             + f'<rect x="326" y="95" width="56" height="64" rx="8" fill="#fff" stroke="{INK}" stroke-width="2"/>'
             + f'<circle cx="345" cy="127" r="4" fill="{INK}"/><circle cx="363" cy="127" r="4" fill="{INK}"/>'
-            + text(354, 182, f'230{NB}V', 14, fill=BLA, bold=True) + text(50, 42, f'I = 0,22{NB}A', 14, 'start', BLA, True)
             + text(150, 225, 'akvarievärmare', 13, fill=GRA, bold=True) + linje((180, 212), (198, 172), GRA, 1.2))
-    return svg(420, 240, 'En akvarievärmare i ett akvarium. Sladden går till ett vägguttag med spänningen 230 volt. Strömmen är 0,22 ampere.', inre)
+    return svg(420, 240, 'En akvarievärmare i ett akvarium. Sladden går till ett vägguttag.', inre)
 
 
 def fig_lampgraf():
@@ -74,18 +73,18 @@ def fig_lampgraf():
 
 
 def fig_langd():
-    inre = (linje((60, 60), (160, 60), KOPPAR, 5) + kursiv(110, 44, 'l') + text(190, 65, f'2,0{NB}Ω', 14, 'start', BLA, True)
+    inre = (linje((60, 60), (160, 60), KOPPAR, 5) + kursiv(110, 44, 'l')
             + linje((60, 130), (360, 130), KOPPAR, 5) + kursiv(210, 114, '3l') + text(375, 135, '?', 16, 'start', ROD, True))
-    return svg(420, 160, 'Två trådar av samma material och med samma tjocklek. Den korta tråden har längden l och resistansen 2,0 ohm. '
+    return svg(420, 160, 'Två trådar av samma material och med samma tjocklek. Den korta tråden har längden l. '
                'Den långa tråden har längden 3 l och okänd resistans.', inre)
 
 
 def fig_diameter():
     inre = (f'<circle cx="120" cy="90" r="20" fill="{KOPPAR}" stroke="{INK}" stroke-width="1.6"/>' + linje((100, 90), (140, 90), INK, 1.4)
-            + kursiv(120, 58, 'd') + text(120, 150, f'8,0{NB}Ω', 14, fill=BLA, bold=True)
+            + kursiv(120, 58, 'd')
             + f'<circle cx="300" cy="90" r="40" fill="{KOPPAR}" stroke="{INK}" stroke-width="1.6"/>' + linje((260, 90), (340, 90), INK, 1.4)
             + kursiv(300, 38, '2d') + text(300, 150, '?', 16, fill=ROD, bold=True))
-    return svg(420, 170, 'Tvärsnitt av två trådar av samma material och med samma längd. Den smala tråden har diametern d och resistansen 8,0 ohm. '
+    return svg(420, 170, 'Tvärsnitt av två trådar av samma material och med samma längd. Den smala tråden har diametern d. '
                'Den tjocka tråden har diametern 2 d och okänd resistans.', inre)
 
 
@@ -96,8 +95,8 @@ def fig_ledning():
             + f'<rect x="330" y="78" width="56" height="56" rx="8" fill="#fff" stroke="{INK}" stroke-width="2"/>'
             + f'<circle cx="349" cy="106" r="4" fill="{INK}"/><circle cx="367" cy="106" r="4" fill="{INK}"/>'
             + text(358, 155, 'uttag', 13, fill=GRA, bold=True)
-            + text(220, 92, f'12{NB}m', 14, fill=BLA, bold=True) + text(220, 130, f'arean 2,5{NB}mm²', 13, fill=BLA, bold=True))
-    return svg(420, 195, 'En kopparledare går från elcentralen till ett vägguttag. Ledaren är 12 meter lång och har tvärsnittsarean 2,5 kvadratmillimeter.', inre)
+            + text(220, 92, 'kopparledare', 13, fill=BLA, bold=True))
+    return svg(420, 195, 'En kopparledare går från elcentralen till ett vägguttag.', inre)
 
 
 # ------------------------------------------------------------------ uppgifter

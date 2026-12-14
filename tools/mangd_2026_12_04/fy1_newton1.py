@@ -44,9 +44,9 @@ def fig_dragkamp():
     inre = (linje((40, 150), (380, 150), '#c9d3dc', 2) + linje((40, 112), (380, 112), '#8a6a3a', 4)
             + ''.join(gubbe(x, 150, 1, BLA) for x in (70, 105, 140)) + ''.join(gubbe(x, 150, -1, GRON) for x in (280, 315, 350))
             + linje((210, 100), (210, 124), ROD, 2) + text(210, 92, 'mitten', 13, fill=ROD)
-            + pil((180, 60), (60, 60), BLA) + text(120, 48, 'lag A: 1250 N', 15, fill=BLA, bold=True)
-            + pil((240, 60), (360, 60), GRON) + text(300, 48, 'lag B: 1180 N', 15, fill=GRON, bold=True))
-    return svg(420, 175, 'Dragkamp. Lag A drar åt vänster med 1250 newton och lag B åt höger med 1180 newton.', inre)
+            + pil((180, 60), (60, 60), BLA) + text(120, 48, 'lag A', 15, fill=BLA, bold=True)
+            + pil((240, 60), (360, 60), GRON) + text(300, 48, 'lag B', 15, fill=GRON, bold=True))
+    return svg(420, 175, 'Dragkamp. Lag A drar åt vänster och lag B åt höger.', inre)
 
 
 def fig_hiss():
@@ -60,8 +60,8 @@ def fig_dronare():
     inre = (f'<rect x="150" y="96" width="90" height="26" rx="8" fill="#dbe4ec" stroke="{INK}" stroke-width="2"/>'
             + linje((110, 92), (280, 92), INK, 2.5) + linje((120, 92), (120, 102), INK, 2) + linje((270, 92), (270, 102), INK, 2)
             + ''.join(f'<ellipse cx="{x}" cy="88" rx="30" ry="4" fill="#9fb3c4"/>' for x in (120, 270))
-            + text(195, 150, 'svävar stilla', 14, fill=INK) + text(195, 175, 'm = 1,2 kg', 15, fill=BLA, bold=True))
-    return svg(420, 195, 'En drönare med massan 1,2 kilogram som svävar stilla i luften.', inre)
+            + text(195, 150, 'svävar stilla', 14, fill=INK))
+    return svg(420, 170, 'En drönare som svävar stilla i luften.', inre)
 
 
 def fig_tag():
@@ -71,9 +71,9 @@ def fig_tag():
     lok = (f'<rect x="216" y="66" width="100" height="58" rx="4" fill="#cfe0f2" stroke="{INK}" stroke-width="2"/>'
            + f'<circle cx="236" cy="130" r="7" fill="{INK}"/><circle cx="296" cy="130" r="7" fill="{INK}"/>')
     inre = (linje((20, 138), (400, 138), INK, 2) + vagn + lok + linje((120, 102), (128, 102), INK, 2) + linje((208, 102), (216, 102), INK, 2)
-            + pil((212, 50), (300, 50), BLA) + text(256, 38, 'loket drar vagnarna: 48 kN', 14, fill=BLA, bold=True)
-            + text(210, 168, 'konstant fart 90 km/h, rak och plan räls', 14, fill=INK))
-    return svg(420, 185, 'Ett lok som drar två godsvagnar med kraften 48 kilonewton i konstant fart.', inre)
+            + pil((212, 50), (300, 50), BLA) + text(256, 38, 'loket drar vagnarna', 14, fill=BLA, bold=True)
+            + text(210, 168, 'konstant fart', 14, fill=INK))
+    return svg(420, 185, 'Ett lok som drar två godsvagnar med konstant fart.', inre)
 
 
 def fig_gunga():
@@ -82,8 +82,8 @@ def fig_gunga():
             + f'<circle cx="180" cy="98" r="11" fill="none" stroke="{BLA}" stroke-width="2.2"/>' + linje((180, 109), (180, 146), BLA, 2.4)
             + linje((180, 120), (146, 112), BLA, 2.2) + linje((180, 120), (214, 112), BLA, 2.2)
             + linje((180, 146), (196, 172), BLA, 2.2) + linje((180, 146), (166, 172), BLA, 2.2)
-            + text(250, 92, 'kedja', 14, 'start', INK) + text(250, 160, '28 kg', 15, 'start', BLA, True))
-    return svg(340, 195, 'Ett barn med massan 28 kilogram sitter på en gunga som hänger i två vertikala kedjor.', inre)
+            + text(250, 92, 'kedja', 14, 'start', INK))
+    return svg(340, 195, 'Ett barn sitter på en gunga som hänger i två vertikala kedjor.', inre)
 
 
 def fig_klatter():
@@ -92,7 +92,7 @@ def fig_klatter():
             + linje((181, 40), (181, 120), INK, 2) + linje((199, 40), (199, 182), INK, 2)
             + f'<circle cx="172" cy="134" r="9" fill="none" stroke="{BLA}" stroke-width="2.2"/>' + linje((178, 142), (178, 178), BLA, 2.4)
             + linje((178, 150), (181, 124), BLA, 2.2) + linje((178, 178), (166, 200), BLA, 2.2) + linje((178, 178), (186, 202), BLA, 2.2)
-            + text(120, 170, '62 kg', 15, 'end', BLA, True) + linje((40, 214), (340, 214), INK, 2)
+            + linje((40, 214), (340, 214), INK, 2)
             + gubbe(236, 214, -1, GRON) + linje((222, 176), (199, 182), GRON, 2) + text(262, 200, 'säkrar', 14, 'start', GRON))
     return svg(380, 230, 'En klättrare hänger i ett rep som går upp genom en karbinhake i taket och ner till en kompis som säkrar.', inre)
 
@@ -100,18 +100,16 @@ def fig_klatter():
 def fig_hundar():
     o = (130, 140)
     inre = (f'<circle cx="{o[0]}" cy="{o[1]}" r="8" fill="#f3b04a" stroke="{INK}"/>'
-            + pil(o, (330, 140), BLA) + text(240, 164, '36 N', 15, fill=BLA, bold=True)
-            + pil(o, (130, 57), GRON) + text(118, 100, '15 N', 15, 'end', GRON, True)
+            + pil(o, (330, 140), BLA) + pil(o, (130, 57), GRON)
             + linje((360, 30), (360, 70), INK, 1.6) + text(360, 24, 'N', 13) + linje((340, 50), (380, 50), INK, 1.6) + text(390, 55, 'Ö', 13)
             + text(210, 196, 'sett uppifrån', 13, fill='#5b6b78'))
-    return svg(410, 210, 'Sett uppifrån. Leksaken dras med 36 newton åt öster och 15 newton åt norr.', inre)
+    return svg(410, 210, 'Sett uppifrån. Leksaken dras åt öster och åt norr.', inre)
 
 
 def fig_droppe():
     inre = (f'<path d="M180 40 C 166 70 156 86 156 100 A 24 24 0 0 0 204 100 C 204 86 194 70 180 40 Z" fill="#cfe5f7" stroke="{BLA}" stroke-width="2.2"/>'
-            + pil((250, 60), (250, 140), ROD) + text(264, 96, 'konstant', 14, 'start', ROD, True) + text(264, 116, 'fart', 14, 'start', ROD, True)
-            + text(180, 160, 'm = 0,050 g', 15, fill=BLA, bold=True))
-    return svg(360, 180, 'En regndroppe med massan 0,050 gram som faller med konstant fart.', inre)
+            + pil((250, 60), (250, 140), ROD) + text(264, 96, 'konstant', 14, 'start', ROD, True) + text(264, 116, 'fart', 14, 'start', ROD, True))
+    return svg(360, 160, 'En regndroppe som faller med konstant fart.', inre)
 
 
 def fig_flak():

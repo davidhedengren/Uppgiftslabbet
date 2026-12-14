@@ -44,8 +44,8 @@ def fig_slinga():
                 inre += trad([(x + 12, y0), (x + 28, y0)]) + text((x + nx) / 2, y0 + 5, '• • •', 14, fill=INK, bold=True) + trad([(nx - 28, y0), (nx - 12, y0)])
             else:
                 inre += trad([(x + 12, y0), (nx - 12, y0)])
-    inre += trad([(412, y0), (420, y0), (420, y1), (45, y1)]) + text(230, 102, '16 lampor, 15 Ω var', 14, fill=BLA, bold=True)
-    return svg(450, 160, 'En ljusslinga med 16 lampor kopplade efter varandra i en enda slinga. Varje lampa har resistansen 15 ohm. '
+    inre += trad([(412, y0), (420, y0), (420, y1), (45, y1)])
+    return svg(450, 160, 'En ljusslinga med lampor kopplade efter varandra i en enda slinga. '
                'Figuren visar några av lamporna och tre punkter för de lampor som inte är ritade.', inre)
 
 
@@ -57,8 +57,8 @@ def fig_tva_volt(batt, v1, v2, r1, r2, etikett):
             + trad([(135, yt), (135, 50), (156, 50)]) + matare(170, 50, 'V') + trad([(184, 50), (205, 50), (205, yt)])
             + trad([(265, yt), (265, 50), (286, 50)]) + matare(300, 50, 'V') + trad([(314, 50), (335, 50), (335, yt)])
             + text(170, 140, 'R₁', 14, fill=INK, bold=True) + text(300, 140, 'R₂', 14, fill=INK, bold=True)
-            + text(170, 26, v1, 13, fill=ROD if v1.startswith('?') else BLA, bold=True)
-            + text(300, 26, v2, 13, fill=ROD if v2.startswith('?') else BLA, bold=True))
+            + (text(170, 26, v1, 13, fill=ROD if v1.startswith('?') else BLA, bold=True) if v1 else '')
+            + (text(300, 26, v2, 13, fill=ROD if v2.startswith('?') else BLA, bold=True) if v2 else ''))
     if r1:
         inre += text(170, 160, r1, 13, fill=BLA, bold=True)
     if r2:
@@ -69,29 +69,28 @@ def fig_tva_volt(batt, v1, v2, r1, r2, etikett):
 def fig_tre():
     yt, yb = 90, 190
     inre = batteri_v(70, 140) + trad([(70, 134), (70, yt), (110, yt)])
-    for x, n, r in ((130, 'R₁', '10 Ω'), (230, 'R₂', '20 Ω'), (330, 'R₃', '30 Ω')):
-        inre += motstand_h(x, yt) + text(x, yt - 18, n, 14, fill=INK, bold=True) + text(x, yt + 30, r, 13, fill=BLA, bold=True)
+    for x, n in ((130, 'R₁'), (230, 'R₂'), (330, 'R₃')):
+        inre += motstand_h(x, yt) + text(x, yt - 18, n, 14, fill=INK, bold=True)
     inre += trad([(150, yt), (210, yt)]) + trad([(250, yt), (310, yt)]) + trad([(350, yt), (390, yt), (390, yb), (70, yb), (70, 146)])
-    return svg(430, 215, 'Tre resistorer i serie med ett batteri: R1 är 10 ohm, R2 är 20 ohm och R3 är 30 ohm.', inre)
+    return svg(430, 215, 'Tre resistorer R1, R2 och R3 i serie med ett batteri.', inre)
 
 
 def fig_lampa_r():
     yt, yb = 70, 200
-    inre = (batteri_v(80, 140, '9,0 V') + trad([(80, 134), (80, yt), (218, yt)]) + lampa(230, yt) + trad([(242, yt), (340, yt), (340, 115)])
+    inre = (batteri_v(80, 140) + trad([(80, 134), (80, yt), (218, yt)]) + lampa(230, yt) + trad([(242, yt), (340, yt), (340, 115)])
             + motstand_v(340, 135) + trad([(340, 155), (340, yb), (80, yb), (80, 146)])
-            + text(230, yt - 22, 'lampa för 6,0 V', 13, fill=INK, bold=True) + text(326, 140, 'R', 15, 'end', INK, True)
+            + text(230, yt - 22, 'lampa', 13, fill=INK, bold=True) + text(326, 140, 'R', 15, 'end', INK, True)
             + text(358, 140, 'U = ?', 13, 'start', ROD, True))
-    return svg(430, 225, 'En lampa gjord för 6,0 volt och en resistor R i serie med ett batteri på 9,0 volt. Spänningen över resistorn är okänd.', inre)
+    return svg(430, 225, 'En lampa och en resistor R i serie med ett batteri. Spänningen över resistorn är okänd.', inre)
 
 
 def fig_handske():
     yt, yb = 80, 200
-    inre = (batteri_v(80, 140, '7,2 V') + trad([(80, 134), (80, yt), (150, yt)]) + motstand_h(170, yt) + trad([(190, yt), (260, yt)])
+    inre = (batteri_v(80, 140) + trad([(80, 134), (80, yt), (150, yt)]) + motstand_h(170, yt) + trad([(190, yt), (260, yt)])
             + motstand_h(280, yt) + trad([(300, yt), (370, yt), (370, 126)]) + matare(370, 140, 'A') + trad([(370, 154), (370, yb), (80, yb), (80, 146)])
-            + text(170, yt - 18, '1,6 Ω', 13, fill=BLA, bold=True) + text(280, yt - 18, '2,4 Ω', 13, fill=BLA, bold=True)
             + text(170, yt + 30, 'tråd 1', 13, fill=GRA, bold=True) + text(280, yt + 30, 'tråd 2', 13, fill=GRA, bold=True)
             + text(390, 145, '?', 15, 'start', ROD, True))
-    return svg(430, 225, 'Två värmetrådar på 1,6 och 2,4 ohm i serie med ett batteri på 7,2 volt och en amperemeter. Strömmen är okänd.', inre)
+    return svg(430, 225, 'Två värmetrådar i serie med ett batteri och en amperemeter. Strömmen är okänd.', inre)
 
 
 def fig_ui():
@@ -110,24 +109,22 @@ def fig_ui():
 def fig_pot():
     x, ya, yb = 300, 60, 200
     yg = yb - 0.4 * (yb - ya)  # glidkontakten delar banan 6,0 kΩ / 4,0 kΩ
-    inre = (batteri_v(80, 150, '5,0 V') + trad([(80, 144), (80, 30), (x, 30), (x, ya)]) + trad([(x, yb), (x, 240), (80, 240), (80, 156)])
+    inre = (batteri_v(80, 150) + trad([(80, 144), (80, 30), (x, 30), (x, ya)]) + trad([(x, yb), (x, 240), (80, 240), (80, 156)])
             + f'<rect x="{x - 8}" y="{ya}" width="16" height="{yb - ya}" fill="#fff" stroke="{INK}" stroke-width="2"/>'
             + pil_v(360, x + 9, yg, INK) + trad([(360, yg), (390, yg), (390, 186)]) + matare(390, 200, 'V') + trad([(390, 214), (390, 240), (x, 240)])
-            + text(x - 16, (ya + yg) / 2 + 5, '6,0 kΩ', 13, 'end', BLA, True) + text(x - 16, (yg + yb) / 2 + 5, '4,0 kΩ', 13, 'end', BLA, True)
             + text(362, yg - 12, 'glidkontakt', 12, 'start', GRA, True) + text(410, 205, '?', 15, 'start', ROD, True))
-    return svg(460, 260, 'En potentiometer: en resistansbana på 10 kiloohm ansluten till 5,0 volt. En glidkontakt delar banan i 6,0 kiloohm överst '
-               'och 4,0 kiloohm nederst. En voltmeter är kopplad mellan glidkontakten och banans nedre ände.', inre)
+    return svg(460, 260, 'En potentiometer: en resistansbana ansluten till ett batteri. En glidkontakt delar banan i två delar, den övre '
+               'längre än den nedre. En voltmeter är kopplad mellan glidkontakten och banans nedre ände.', inre)
 
 
 def fig_terrarium():
     yt, yb = 80, 200
-    inre = (batteri_v(70, 140, '12 V') + trad([(70, 134), (70, yt), (140, yt)]) + motstand_h(170, yt, 60, 18) + trad([(200, yt), (260, yt)])
+    inre = (batteri_v(70, 140) + trad([(70, 134), (70, yt), (140, yt)]) + motstand_h(170, yt, 60, 18) + trad([(200, yt), (260, yt)])
             + f'<rect x="260" y="{yt - 7}" width="40" height="14" fill="#fff" stroke="{ROD}" stroke-width="2" stroke-dasharray="5 3"/>'
             + trad([(300, yt), (370, yt), (370, 126)]) + matare(370, 140, 'A') + trad([(370, 154), (370, yb), (70, yb), (70, 146)])
-            + text(170, yt - 20, 'värmeelement', 13, fill=INK, bold=True) + text(170, yt + 32, '60 Ω', 13, fill=BLA, bold=True)
-            + text(280, yt - 20, 'R = ?', 13, fill=ROD, bold=True) + text(390, 145, '0,050 A', 13, 'start', BLA, True))
-    return svg(450, 225, 'Ett värmeelement på 60 ohm i serie med en ny resistor R med okänd resistans, ett batteri på 12 volt och en amperemeter '
-               'som ska visa 0,050 ampere.', inre)
+            + text(170, yt - 20, 'värmeelement', 13, fill=INK, bold=True)
+            + text(280, yt - 20, 'R = ?', 13, fill=ROD, bold=True))
+    return svg(450, 225, 'Ett värmeelement i serie med en ny resistor R med okänd resistans, ett batteri och en amperemeter.', inre)
 
 
 def fig_byt():
@@ -158,11 +155,11 @@ UPPG = [
        S(SERIE_U + ', lös ut \\(U_2\\)', P('Batteriets spänning delas mellan de två resistorerna.'),
          M('U_2=U-U_1'), M('U_2=9{,}0\\ \\text{V}-5{,}5\\ \\text{V}=3{,}5\\ \\text{V}'))],
       'Voltmetern över R₂ visar 3,5 V.', 'Batteriets spänning delas mellan R₁ och R₂. Hur mycket är kvar när R₁ har fått sin del?', 1,
-      fig_tva_volt('9,0 V', '5,5 V', '? V', None, None,
-                   'Två resistorer R1 och R2 i serie med ett batteri på 9,0 volt. Voltmetern över R1 visar 5,5 volt. Voltmetern över R2 visar ett okänt värde.'),
+      fig_tva_volt(None, '', '? V', None, None,
+                   'Två resistorer R1 och R2 i serie med ett batteri och en voltmeter över varje resistor. Voltmetern över R2 visar ett okänt värde.'),
       formaga=('procedur',)),
     U('över vilken resistor spänningen är störst', DELN,
-      '<p>Tre resistorer på 10 Ω, 20 Ω och 30 Ω är seriekopplade till ett batteri.</p>{FIG}'
+      '<p>Tre resistorer är seriekopplade till ett batteri: R₁ på 10 Ω, R₂ på 20 Ω och R₃ på 30 Ω.</p>{FIG}'
       '<p>Över vilken resistor är spänningen störst?</p>',
       Alt([('Över R₁, eftersom strömmen kommer dit först', False, 'Strömmen förbrukas inte på vägen. Samma ström går genom alla tre resistorerna.'),
            ('Spänningen är lika stor över alla tre', False, 'Det är strömmen som är lika stor i en seriekrets, inte spänningen.'),
@@ -223,8 +220,8 @@ UPPG = [
          M('I=\\dfrac{1{,}6\\ \\text{V}}{100\\ \\Omega}=0{,}016\\ \\text{A}')),
        S('Ohms lag för R₂: \\(R_2=\\dfrac{U_2}{I}\\)', M('R_2=\\dfrac{4{,}0\\ \\text{V}}{0{,}016\\ \\text{A}}=250\\ \\Omega'))],
       'R₂ har resistansen 250 Ω.', 'För R₁ vet du både spänning och resistans. Vad säger det om strömmen genom R₂?', 2,
-      fig_tva_volt('', '1,6 V', '4,0 V', '100 Ω', '? Ω',
-                   'Två resistorer R1 och R2 i serie med ett batteri. R1 är 100 ohm och voltmetern över den visar 1,6 volt. Voltmetern över R2 visar 4,0 volt. R2 är okänd.'),
+      fig_tva_volt(None, '', '', None, '? Ω',
+                   'Två resistorer R1 och R2 i serie med ett batteri och en voltmeter över varje resistor. R2 är okänd.'),
       formaga=('procedur',)),
     U('en resistor som minskar strömmen i en terrarievärmare', ERS,
       '<p>Ett värmeelement i ett terrarium har resistansen 60 Ω och är anslutet till 12 V. Det blir för varmt, så strömmen ska minskas till 0,050 A. '

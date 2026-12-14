@@ -62,10 +62,10 @@ def plattpar(x0, x1, yt, yb, n=5, upp=False, farg=INK):
 
 # ------------------------------------------------------------------ figurer
 def fig_halvera():
-    inre = (plattpar(50, 180, 50, 150) + text(115, 180, 'd', 15, fill=INK, bold=True) + text(115, 30, '4000 V/m', 13, fill=BLA, bold=True)
+    inre = (plattpar(50, 180, 50, 150) + text(115, 180, 'd', 15, fill=INK, bold=True)
             + plattpar(270, 400, 75, 125, 5) + text(335, 155, 'd/2', 15, fill=INK, bold=True) + text(335, 55, '?', 15, fill=ROD, bold=True)
             + pil((205, 100), (245, 100), GRA, 2) + text(225, 190, 'samma spänning', 12, fill=GRA, bold=True))
-    return svg(440, 205, 'Två par parallella plattor med samma spänning. Till vänster är avståndet d och fältstyrkan 4000 volt per meter. '
+    return svg(440, 205, 'Två par parallella plattor med samma spänning. Till vänster är avståndet d. '
                'Till höger är avståndet d genom 2 och fältstyrkan okänd.', inre)
 
 
@@ -76,7 +76,7 @@ def falt_h(x0, x1, ys, farg='#7d8b97'):
 def fig_dubbel():
     inre = (falt_h(30, 410, (40, 90, 140, 190)) + text(400, 30, 'E', 15, 'end', GRA, True)
             + f'<rect x="96" y="104" width="68" height="22" fill="#fff"/>' + laddning(130, 115, 'q', 14, ROD) + pil((146, 115), (200, 115), INK, 2.4)
-            + text(130, 160, '3,0 mN', 13, fill=BLA, bold=True)
+            + text(130, 160, 'F', 15, fill=BLA, bold=True)
             + f'<rect x="266" y="104" width="68" height="22" fill="#fff"/>' + laddning(300, 115, '2q', 16, ROD) + pil((318, 115), (372, 115), INK, 2.4)
             + text(300, 160, '?', 15, fill=ROD, bold=True))
     return svg(440, 210, 'Ett homogent elektriskt fält åt höger. En laddning q påverkas av kraften 3,0 millinewton. En laddning 2q i samma fält påverkas av en okänd kraft.', inre)
@@ -112,9 +112,9 @@ def fig_dipol():
 def fig_avstand():
     inre = (laddning(60, 100, '+', 15) + linje((76, 100), (380, 100), '#c9d3dc', 1.4, '5 4')
             + f'<circle cx="190" cy="100" r="4" fill="{INK}"/>' + f'<circle cx="340" cy="100" r="4" fill="{INK}"/>'
-            + text(190, 82, '1200 N/C', 13, fill=BLA, bold=True) + text(340, 82, '?', 15, fill=ROD, bold=True)
-            + pil((70, 140), (186, 140), GRA, 1.4, 7) + text(128, 160, '10 cm', 13, fill=GRA, bold=True)
-            + pil((70, 180), (336, 180), GRA, 1.4, 7) + text(205, 200, '20 cm', 13, fill=GRA, bold=True))
+            + text(340, 82, '?', 15, fill=ROD, bold=True)
+            + pil((70, 140), (186, 140), GRA, 1.4, 7)
+            + pil((70, 180), (336, 180), GRA, 1.4, 7))
     return svg(420, 215, 'En positiv punktladdning. Fältstyrkan är 1200 newton per coulomb 10 centimeter från laddningen. Fältstyrkan 20 centimeter från laddningen är okänd.', inre)
 
 
@@ -165,10 +165,10 @@ def fig_moln():
     moln = ('<path d="M90 70 C 70 70, 60 45, 90 40 C 95 15, 140 15, 150 35 C 165 15, 215 20, 215 45 C 245 40, 255 70, 230 75 Z" '
             f'fill="#c9d3dc" stroke="{INK}" stroke-width="1.6"/>')
     inre = (moln + f'<rect x="40" y="200" width="340" height="14" fill="#9cbf8a"/>' + linje((40, 200), (380, 200), INK, 1.6)
-            + pil((300, 120), (300, 76), GRA, 1.4, 7) + pil((300, 150), (300, 196), GRA, 1.4, 7) + text(310, 140, '1,0 km', 13, 'start', GRA, True)
+            + pil((300, 120), (300, 76), GRA, 1.4, 7) + pil((300, 150), (300, 196), GRA, 1.4, 7)
             + linje((230, 76), (310, 76), '#c9d3dc', 1.2, '4 3')
-            + text(160, 125, 'U = 50 MV', 14, fill=BLA, bold=True) + text(210, 232, 'mark', 13, fill=GRA, bold=True))
-    return svg(420, 245, 'Ett åskmoln vars underkant ligger 1,0 kilometer över marken. Spänningen mellan molnets underkant och marken är 50 megavolt.', inre)
+            + text(210, 232, 'mark', 13, fill=GRA, bold=True))
+    return svg(420, 245, 'Ett åskmoln över marken. En pil visar avståndet från molnets underkant till marken.', inre)
 
 
 # ------------------------------------------------------------------ uppgifter

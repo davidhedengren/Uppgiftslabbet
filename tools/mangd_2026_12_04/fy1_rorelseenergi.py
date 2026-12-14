@@ -48,8 +48,7 @@ def fig_kalke():
     inre = (linje((20, 150), (420, 150), INK, 2) + '<rect x="200" y="112" width="100" height="22" rx="6" fill="#c99a5b" stroke="' + INK + '" stroke-width="1.6"/>'
             + '<path d="M196 140 L304 140 Q316 140 316 128" fill="none" stroke="' + INK + '" stroke-width="2.4"/>'
             + linje((316, 124), (400, 100), INK, 1.4) + f'<circle cx="406" cy="98" r="6" fill="{INK}"/>'
-            + pil((200, 80), (280, 80), ROD) + text(240, 66, f'v = 2,0{NB}m/s', 14, fill=ROD, bold=True)
-            + text(250, 178, f'm = 40{NB}kg', 14, fill=BLA, bold=True))
+            + pil((200, 80), (280, 80), ROD) + text(240, 66, 'v', 16, fill=ROD, bold=True))
     return svg(440, 195, 'En kälke med massan 40 kilogram dras i ett rep. Kälken har fått farten 2,0 meter per sekund.', inre)
 
 
@@ -66,8 +65,7 @@ def fig_vt():
 def fig_bana():
     bana = '<path d="M30 60 C 70 55, 90 60, 130 120 C 170 190, 200 205, 260 205 L 420 205" fill="none" stroke="' + INK + '" stroke-width="3"/>'
     vagn = f'<rect x="34" y="36" width="44" height="20" rx="4" fill="{ROD}"/><circle cx="44" cy="58" r="5" fill="{INK}"/><circle cx="68" cy="58" r="5" fill="{INK}"/>'
-    inre = (bana + vagn + linje((30, 205), (260, 205), '#c9d3dc', 1.2, '5 4') + matt(20, 62, 205, '')
-            + text(30, 140, f'20{NB}m', 14, 'start', INK, True) + text(340, 228, 'botten', 13, fill=GRA, bold=True)
+    inre = (bana + vagn + linje((30, 205), (260, 205), '#c9d3dc', 1.2, '5 4') + matt(20, 62, 205, '') + text(340, 228, 'botten', 13, fill=GRA, bold=True)
             + text(56, 26, 'start', 13, fill=GRA, bold=True))
     return svg(440, 240, 'En berg-och-dalbana. Vagnen startar uppe på toppen och rullar ned till botten, som ligger 20 meter lägre.', inre)
 
@@ -88,9 +86,8 @@ def fig_staplar():
 def fig_backe():
     inre = ('<path d="M20 190 L 220 190 L 400 70 L 420 70" fill="none" stroke="' + INK + '" stroke-width="3"/>'
             + f'<rect x="60" y="164" width="50" height="20" rx="4" fill="{BLA}"/><circle cx="72" cy="186" r="5" fill="{INK}"/><circle cx="98" cy="186" r="5" fill="{INK}"/>'
-            + pil((118, 170), (180, 170), ROD) + text(150, 156, f'Eₖ = 18{NB}J', 14, fill=ROD, bold=True)
+            + pil((118, 170), (180, 170), ROD)
             + linje((220, 190), (400, 190), '#c9d3dc', 1.2, '5 4') + linje((330, 117), (420, 117), '#c9d3dc', 1.2, '5 4')
-            + text(85, 215, f'm = 1,5{NB}kg', 14, fill=BLA, bold=True)
             + linje((410, 117), (410, 190), GRA, 1.2) + linje((405, 117), (415, 117), GRA, 1.2) + linje((405, 190), (415, 190), GRA, 1.2)
             + text(402, 160, 'h = ?', 14, 'end', INK, True))
     return svg(440, 230, 'En vagn med massan 1,5 kilogram rullar på plan mark med rörelseenergin 18 joule mot en backe. '
@@ -183,7 +180,7 @@ UPPG = [
       'Vagnen har rörelseenergin ungefär 98 kJ i botten.', 'Vilken energi omvandlas till rörelseenergi när vagnen rullar ned?', 1,
       fig_bana(), formaga=('procedur',)),
     U('kälken som åker nedför en backe', NETTO,
-      '<p>En kälke åker nedför en backe. Under åkningen minskar kälkens lägesenergi med 1200 J, och rörelseenergin ökar med 900 J.</p>{FIG}'
+      '<p>En kälke åker nedför en backe. Diagrammet visar hur mycket kälkens lägesenergi minskar och hur mycket rörelseenergin ökar under åkningen.</p>{FIG}'
       '<p>Hur mycket energi har omvandlats till inre energi genom friktionen?</p>',
       Num(300, 'J', 1e-9),
       [givet('\\(\\Delta E_p=-1200\\) J, \\(\\Delta E_k=+900\\) J. Sökt: energin \\(E_\\text{inre}\\) som blir inre energi.'),

@@ -49,9 +49,9 @@ def fig_hund():
             + f'<path d="M296 136 Q 284 124 290 114" fill="none" stroke="{INK}" stroke-width="2"/>')
     inre = (linje((20, 172), (420, 172), INK, 2) + '<rect x="20" y="172" width="400" height="12" fill="#eef4fc"/>'
             + f'<path d="M60 160 L 170 160 Q 186 160 190 150" fill="none" stroke="{INK}" stroke-width="2.4"/>'
-            + lada(70, 132, 90, 26, f'30{NB}kg', '#dfe8f3') + linje((190, 150), (296, 140), INK, 1.4) + hund
-            + pil((200, 100), (290, 100), ROD) + text(245, 88, f'90{NB}N', 14, 'middle', ROD, True)
-            + pil((70, 150), (20, 150), BLA) + text(46, 138, f'30{NB}N', 13, 'middle', BLA, True)
+            + lada(70, 132, 90, 26, None, '#dfe8f3') + linje((190, 150), (296, 140), INK, 1.4) + hund
+            + pil((200, 100), (290, 100), ROD)
+            + pil((70, 150), (20, 150), BLA)
             + text(46, 202, 'friktion', 13, 'middle', GRA, True))
     return svg(440, 215, 'En hund drar en kälke med massan 30 kilogram över snön med kraften 90 newton åt höger. Friktionen 30 newton verkar åt vänster.', inre)
 
@@ -61,7 +61,7 @@ def fig_soffa():
             + f'<rect x="150" y="110" width="150" height="50" rx="8" fill="#7fa7cf" stroke="{INK}" stroke-width="1.6"/>'
             + f'<rect x="150" y="80" width="150" height="34" rx="8" fill="#6f97bf" stroke="{INK}" stroke-width="1.6"/>'
             + linje((162, 160), (162, 180), INK, 3) + linje((288, 160), (288, 180), INK, 3)
-            + pil((60, 122), (148, 122), ROD) + text(100, 110, f'200{NB}N', 14, 'middle', ROD, True)
+            + pil((60, 122), (148, 122), ROD)
             + pil((150, 170), (92, 170), BLA) + text(122, 160, '?', 16, 'middle', BLA, True)
             + text(122, 200, 'friktion', 13, 'middle', GRA, True)
             + pil((170, 40), (260, 40), GRON, 2) + text(270, 45, 'konstant fart', 13, 'start', GRON, True))
@@ -105,7 +105,7 @@ def fig_slade():
     inre = (linje((20, 168), (420, 168), INK, 2) + '<rect x="20" y="168" width="400" height="12" fill="#eef4fc"/>'
             + f'<path d="M50 160 L 180 160 Q 196 160 200 148" fill="none" stroke="{INK}" stroke-width="2.4"/>'
             + lada(60, 120, 110, 38, None, '#c99a63') + linje((200, 148), (288, 110), INK, 1.4) + hast
-            + pil((210, 70), (290, 70), ROD) + text(250, 58, f'400{NB}N', 14, 'middle', ROD, True)
+            + pil((210, 70), (290, 70), ROD)
             + pil((60, 150), (18, 150), BLA) + text(40, 199, 'friktion', 13, 'middle', GRA, True))
     return svg(440, 210, 'En häst drar en släde över snön med konstant fart. Hästen drar med kraften 400 newton. Friktionen verkar bakåt.', inre)
 
