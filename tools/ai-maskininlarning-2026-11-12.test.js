@@ -34,7 +34,7 @@ test('klassificeringsmatriser 4.20–4.29: alla mått räknas om ur tabellen',()
   const cells=[...u.spelIntro.matchAll(/<td[^>]*>(\d+)<\/td>/g)].map(m=>+m[1]);a.equal(cells.length,4,u.id);
   const [tp,fn,fp,tn]=cells,n=tp+fn+fp+tn,P=tp/(tp+fp),R=tp/(tp+fn);
   for(const d of u.spelDelar){const f=d.fraga,k=u.id+d.etikett;let v;
-   if(/träffsäkerheten/.test(f))v=r3((tp+tn)/n);else if(/precisionen[,.]/.test(f))v=r3(P);else if(/recall \(täckningen\)/.test(f))v=r3(R);
+   if(/träffsäkerheten/.test(f))v=r3((tp+tn)/n);else if(/precisionen[,.]/.test(f))v=r3(P);else if(/\brecall\b/.test(f))v=r3(R); // ”(täckningen)” togs bort 2026-12-14 (ai-ml-sprak)
    else if(/F1-värdet/.test(f)){v=Math.round(2*P*R/(P+R)*100)/100;a.equal(d.tolerans,0.005,k);a.ok(Math.abs(2*P*R/(P+R)-v)<=0.005);}
    else if(/klassade modellen fel/.test(f))v=fp+fn;else if(/var verkligen|hade verkligen|sades orden verkligen/.test(f))v=tp+fn;else if(/fast de egentligen (inte )?var|fast det egentligen var/.test(f))v=fp;else if(/missade modellen/.test(f))v=fn;
    if(v===undefined){a.equal(d.svarstyp,'alternativ',k);continue;}
