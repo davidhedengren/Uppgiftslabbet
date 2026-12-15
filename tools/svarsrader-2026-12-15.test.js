@@ -23,8 +23,9 @@ test('PDF och Word använder svarsraderHTML', () => {
   assert.match(html, /<div class="pdf-uppgifter\$\{svarsrader\?' svarsblad':''\}">/);
 });
 
-test('svarsrutan ritas med ramar, inte bakgrundsfärg (skrivs ut utan bakgrundsgrafik)', () => {
+test('svarsraden ritas som en linje, inte med bakgrundsfärg (skrivs ut utan bakgrundsgrafik)', () => {
   const ruta = html.match(/\.pdf-uppgiftstext \.svar-ruta\{[^}]*\}/)[0];
-  assert.match(ruta, /border:1\.3pt solid/);
+  assert.match(ruta, /border-bottom:1\.1pt solid/);
+  assert.doesNotMatch(ruta, /border-radius|border:/);
   assert.doesNotMatch(ruta, /background/);
 });
