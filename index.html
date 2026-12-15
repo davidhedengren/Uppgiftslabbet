@@ -8823,8 +8823,9 @@ function svarsradLang(x,text,del=false){
    Svarstypen ”figur” räcker inte: den används även för ”bestäm” och ”beskriv”. */
 function svarsradRitas(x,text){
   const t=String(text||'').trim();
-  /* ”Fyll i värdetabellen” och ”Gör klart värdetabellen”: eleven skriver i tabellen. */
-  return /^(Sätt ut|Markera|Pricka in)\b/.test(t)||/(^|[.?!:]\s*)(Fyll i|Gör klart)\b[^.?!]*tabell/.test(t);
+  /* ”Fyll i värdetabellen” och ”Gör klart värdetabellen”: eleven skriver i tabellen.
+     ”Rita grafen …” utan fråga: eleven ritar i koordinatsystemet. */
+  return /^(Sätt ut|Markera|Pricka in)\b/.test(t)||/^Rita (grafen|graferna|linjen|kurvan)\b[^?]*$/.test(t)||/(^|[.?!:]\s*)(Fyll i|Gör klart)\b[^.?!]*tabell/.test(t);
 }
 /* Svaret: ”Svar” + en ruta att skriva i + enheten. I PDF:en ritas rutan av CSS
    (understrecken blir osynliga). Word läser inte utskriftens CSS och visar

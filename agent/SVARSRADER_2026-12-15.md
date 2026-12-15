@@ -26,6 +26,7 @@ med 400 Ma1-uppgifter, övningsblad med facit och prov).
 | Övriga frågor | ruta under uppgiften, med cirka 14 mm plats att räkna ovanför |
 | Förklara, motivera, beskriv, varför (hela ord, så att ”Vilken formel beskriver …” får en ruta), eller hela uppgiften av typen resonemang | två skrivlinjer över hela bredden, den första märkt ”Svar:” (”… med en formel” ger en vanlig svarslinje) |
 | ”Sätt ut …”, ”Markera …”, ”Pricka in …” | ingen svarsrad; eleven svarar i figuren |
+| ”Rita grafen …”, ”Rita linjen …” utan frågetecken | ingen svarsrad; eleven ritar i rutnätet (2.797–2.804, c i 2.727) |
 
 Enheten skrivs efter rutan när banken anger den för just den delen (`svarEnhet` som sträng för en fråga, som lista
 per del, eller `spelDelar[j].svarEnhet`). En enhet som sträng skrivs inte ut när uppgiften har flera delar, eftersom

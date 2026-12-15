@@ -57,7 +57,7 @@ srv.listen(0, async () => {
       const med = bladHTML({ facit: false, typ: 'ovning' });
       return {
         b002: tolka('0.02'), b0105: tolka('0.105'), b037: tolka('0.37'), b031: tolka('0.31'),
-        b102: tolka('1.02'), b0197: tolka('0.197'), b2684: tolka('2.684'), b2673: tolka('2.673'), b2779: tolka('2.779'), b2767: tolka('2.767'), b2725: tolka('2.725'), fel, n,
+        b102: tolka('1.02'), b0197: tolka('0.197'), b2684: tolka('2.684'), b2673: tolka('2.673'), b2779: tolka('2.779'), b2767: tolka('2.767'), b2725: tolka('2.725'), b2797: tolka('2.797'), b2799: tolka('2.799'), b2803: tolka('2.803'), b2727: tolka('2.727'), fel, n,
         utan: /class="svar|svarsblad|pdf-namnfalt/.test(utan),
         med: [/svarsblad/.test(med), /pdf-namnfalt/.test(med), (med.match(/class="svar"/g) || []).length]
       };
@@ -83,6 +83,11 @@ srv.listen(0, async () => {
     assert.equal(ma1.b2779.svar, 1); assert.equal(ma1.b2779.skriv, 0);
     // 2.767 ”Fyll i värdetabellen”, 2.725 ”Gör klart värdetabellen”: eleven skriver i tabellen.
     for (const r of [ma1.b2767, ma1.b2725]) assert.equal(r.svar + r.skriv, 0);
+    // ”Rita grafen” (2.797–2.804, c i 2.727): eleven ritar i rutnätet, bara avläsningarna får svarslinje.
+    assert.equal(ma1.b2797.svar + ma1.b2797.skriv, 0);
+    assert.equal(ma1.b2799.svar, 1); assert.deepEqual(ma1.b2799.enheter, ['liter']);
+    assert.equal(ma1.b2803.svar, 2); assert.deepEqual(ma1.b2803.enheter, ['%', 'h']);
+    assert.equal(ma1.b2727.svar + ma1.b2727.skriv, 2); // a) och b), inte c) Rita grafen
     // Utan valet: inget ändras i bladet.
     assert.equal(ma1.utan, false);
     assert.deepEqual(ma1.med, [true, true, 7]);
