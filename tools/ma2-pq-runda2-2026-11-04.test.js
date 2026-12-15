@@ -1,7 +1,7 @@
 const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('fs'),vm=require('vm');
 const c={window:{}};vm.runInNewContext(fs.readFileSync('uppgifterma2.js','utf8'),c);const bank=JSON.parse(JSON.stringify(c.window.BANKMA2));const get=id=>bank.find(q=>q.id===id),ids=require('./ma2-pq-runda2-2026-11-04.changes.json').map(q=>q.id);
 const polynomials={
- '2.24':[-12,20,[2,10]],'2.34':[5,-84,[-12,7]],'2.38':[-3,-4,[-1,4]],'2.251':[-3,-4,[-1,4]],'2.697':[-3,-4,[-1,4]],'2.65':[-12,32,[4,8]],'2.111':[-1,-72,[-8,9]],'2.267':[-6,5,[1,5]],'2.283':[-5,-6,[-1,6]],'2.289':[-15,44,[4,11]],'2.290':[-23,120,[8,15]],'2.338':[-4,-5,[-1,5]],'2.342':[2,-48,[-8,6]],'2.488':[-2,-48,[-6,8]],'2.570':[3,-40,[-8,5]],'2.452':[-12,32,[4,8]],'2.475':[-2,-3,[-1,3]],'2.730':[-5,6,[2,3]],'5.06':[-90,1400,[20,70]],'5.21':[-100,1600,[20,80]],'5.33':[-12,32,[4,8]],'5.45':[-16,60,[6,10]],'5.176':[-7,-30,[-3,10]],'3.141':[-17,60,[5,12]]
+ '2.24':[-12,20,[2,10]],'2.34':[5,-84,[-12,7]],'2.38':[-3,-4,[-1,4]],'2.251':[-3,-4,[-1,4]],'2.697':[-11,18,[2,9]],'2.65':[-12,32,[4,8]],'2.111':[-1,-72,[-8,9]],'2.267':[-6,5,[1,5]],'2.283':[-5,-6,[-1,6]],'2.289':[-15,44,[4,11]],'2.290':[-23,120,[8,15]],'2.338':[-4,-5,[-1,5]],'2.342':[2,-48,[-8,6]],'2.488':[-2,-48,[-6,8]],'2.570':[3,-40,[-8,5]],'2.452':[-12,32,[4,8]],'2.475':[-2,-3,[-1,3]],'2.730':[-5,6,[2,3]],'5.06':[-90,1400,[20,70]],'5.21':[-100,1600,[20,80]],'5.33':[-12,32,[4,8]],'5.45':[-16,60,[6,10]],'5.176':[-7,-30,[-3,10]],'3.141':[-17,60,[5,12]]
 };
 test('25 huvudfacit och två delkort följer mallen och rätt metod',()=>{
  assert.equal(ids.length,25);let count=0;
@@ -37,7 +37,8 @@ test('Geometriska mått, tider och enheter stämmer med rättningsnyckeln',()=>{
  for(const count of arr('5.06')){const x=count/100;assert.equal(-5*x*x+450*x-7000,0);}
 });
 test('Rotekvationerna har inga godtagna extralösningar',()=>{
- for(const id of ['2.38','2.251','2.697']){assert.match(String(get(id).rättSvar),/4/);assert.equal(Math.sqrt(4+5),4-1);assert.notEqual(Math.sqrt(-1+5),-1-1);assert.match(get(id).s,/Pröva/);}
+ {const x=Number(get('2.697').rättSvar);assert.equal(x,9);assert.equal(Math.sqrt(x+7),x-5);assert.notEqual(Math.sqrt(2+7),2-5);assert.match(get('2.697').s,/Pröva/);} /* 2.697, 1.1346, 1.1468 och 2.1819 skrevs om 2026-12-15 (exakta dubbletter, tools/dubbletter-2026-12-15.py). */
+ for(const id of ['2.38','2.251']){assert.match(String(get(id).rättSvar),/4/);assert.equal(Math.sqrt(4+5),4-1);assert.notEqual(Math.sqrt(-1+5),-1-1);assert.match(get(id).s,/Pröva/);}
  const x=Number(get('2.283').rättSvar);assert.equal(Math.sqrt(x+10),x-2);assert.notEqual(Math.sqrt(-1+10),-1-2);
  const y=Number(get('2.475').rättSvar);assert.equal(Math.sqrt(2*y+3),y);assert.notEqual(Math.sqrt(2*(-1)+3),-1);
  assert.deepEqual(get('2.111').rättSvar,['72','nej']);assert.equal(Math.sqrt(9+72),9);assert.notEqual(Math.sqrt(-8+72),-8);

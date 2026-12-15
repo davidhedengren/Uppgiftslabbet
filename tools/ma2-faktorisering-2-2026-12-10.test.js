@@ -75,7 +75,7 @@ test('inga svar och inga frågetexter upprepar ett annat kort i området', () =>
 
 
 test('faktoriseringarna är lika med originaluttrycken', () => {
-  const fak = { '1.1465': '8x-12', '1.1466': '3x^2+x', '1.1467': '10ab-15b', '1.1468': '4x^2-1', '1.1469': 'x^2-8x+16', '1.1470': '81-x^2',
+  const fak = { '1.1465': '8x-12', '1.1466': '3x^2+x', '1.1467': '10ab-15b', '1.1468': '25x^2-9', '1.1469': 'x^2-8x+16', '1.1470': '81-x^2',
     '1.1477': '9x^2+30x+25', '1.1478': '2x^3-50x', '1.1479': 'x^2y-xy^2', '1.1483': 'x^2+x-12', '1.1484': '2x^2-8x+8',
     '1.1487': 'x^2-x-20', '1.1488': '16x^4-1', '1.1494': 'x^4-5x^2+4' };
   for (const [id, orig] of Object.entries(fak)) {
