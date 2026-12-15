@@ -16,6 +16,7 @@ med 400 Ma1-uppgifter, övningsblad med facit och prov).
 
 | Uppgiftens form | Svar |
 |---|---|
+| ”Fyll i / Gör klart värdetabellen” | ingen svarslinje; eleven skriver i tabellen, som får större rutor |
 | Lista med korta deluppgifter (`div.deluppgifter`, t.ex. Ma1 0.02) | ruta på samma rad som uttrycket, rutorna i en kolumn |
 | Långa deluppgifter, eller deluppgift med figur (Ma1 0.105) | ruta under delen, till höger |
 | a), b), c) i stycken eller med `<br>` emellan (Ma1 1.02, Ma3c 1.15) | ruta efter varje del, före nästa del |
@@ -23,7 +24,7 @@ med 400 Ma1-uppgifter, övningsblad med facit och prov).
 | a), b) inne i löptexten (”Bestäm exakt a) cos 120°, b) sin 120°”) | märkta rutor ”a) Svar:”, ”b) Svar:” sist |
 | En kort fråga (under 45 tecken) | ruta på samma rad |
 | Övriga frågor | ruta under uppgiften, med cirka 14 mm plats att räkna ovanför |
-| Förklara, motivera, beskriv, varför (hela ord, så att ”Vilken formel beskriver …” får en ruta), eller hela uppgiften av typen resonemang | tre skrivlinjer över hela bredden, den första märkt ”Svar:” |
+| Förklara, motivera, beskriv, varför (hela ord, så att ”Vilken formel beskriver …” får en ruta), eller hela uppgiften av typen resonemang | två skrivlinjer över hela bredden, den första märkt ”Svar:” (”… med en formel” ger en vanlig svarslinje) |
 | ”Sätt ut …”, ”Markera …”, ”Pricka in …” | ingen svarsrad; eleven svarar i figuren |
 
 Enheten skrivs efter rutan när banken anger den för just den delen (`svarEnhet` som sträng för en fråga, som lista

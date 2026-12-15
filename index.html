@@ -2597,6 +2597,11 @@ body.password-locked > :not(#passwordGate){visibility:hidden}
 .svarsblad .pdf-deluppgift:last-child{border-bottom:none}
 .svarsblad .pdf-delbokstav{font:700 12pt Arial,Helvetica,sans-serif}
 .svarsblad .pdf-gruppinstruktion{font-size:12.5pt;margin-bottom:1.5mm}
+/* Större grafer och värdetabeller med rutor som går att skriva i. */
+.svarsblad .pdf-uppgiftstext .fig{zoom:1.3}
+.svarsblad .pdf-uppgiftstext table.data{font-size:12.5pt;margin:2mm 0 1mm}
+.svarsblad .pdf-uppgiftstext table.data th,.svarsblad .pdf-uppgiftstext table.data td{
+  min-width:12mm;height:9mm;padding:1pt 6pt;text-align:center;vertical-align:middle;border:.8pt solid #555}
 
 .pdf-uppgiftstext .svar{display:inline-flex;align-items:center;gap:5pt;white-space:nowrap;flex:none;font-size:11.5pt}
 .pdf-uppgiftstext .svar-mellan{display:none}
@@ -8806,6 +8811,8 @@ function svarsradEnhet(x,j,antal){
 function svarsradLang(x,text,del=false){
   /* Hela uppgiften av typen resonemang får skrivrader. En del får dem bara när den ber eleven förklara. */
   if(!del&&['resonemang','manuell'].includes(x?.svarstyp)) return true;
+  /* ”Beskriv funktionen med en formel”: svaret är en formel, inte en förklaring. */
+  if(/formel/i.test(text||'')&&!/(Förklara|Motivera|Varför)/i.test(text||'')) return false;
   /* Hela ord: ”beskriver”, ”förklaras” och ”motiverade” ska inte ge skrivlinjer (Ma1 2.684 ”Vilken formel
      beskriver linjen?”, 2026-12-15). Inte \b: å, ä och ö räknas inte som bokstäver i JavaScripts \b. */
   return /(^|[^\wåäöÅÄÖ])(Förklara|Motivera|Beskriv|Varför|Resonera)(?![\wåäöÅÄÖ])/i.test(text||'');
@@ -8813,7 +8820,9 @@ function svarsradLang(x,text,del=false){
 /* Delar där eleven bara sätter ut eller markerar något i figuren får ingen svarsrad.
    Svarstypen ”figur” räcker inte: den används även för ”bestäm” och ”beskriv”. */
 function svarsradRitas(x,text){
-  return /^(Sätt ut|Markera|Pricka in)\b/.test(String(text||'').trim());
+  const t=String(text||'').trim();
+  /* ”Fyll i värdetabellen” och ”Gör klart värdetabellen”: eleven skriver i tabellen. */
+  return /^(Sätt ut|Markera|Pricka in)\b/.test(t)||/(^|[.?!:]\s*)(Fyll i|Gör klart)\b[^.?!]*tabell/.test(t);
 }
 /* Svaret: ”Svar” + en ruta att skriva i + enheten. I PDF:en ritas rutan av CSS
    (understrecken blir osynliga). Word läser inte utskriftens CSS och visar
@@ -8842,13 +8851,13 @@ function svarsradBlock(doc,enhet,lang,etikett=''){
     p.appendChild(svarsradSvar(doc,enhet,etikett));
     return [p];
   }
-  /* Förklaringar: tre skrivlinjer över hela bredden, den första märkt ”Svar:”. */
+  /* Förklaringar: två skrivlinjer över hela bredden, den första märkt ”Svar:”. */
   p.className='svarsrad-skriv svarsrad-forsta';
   const e=doc.createElement('span');
   e.className='svar-etikett';
   e.textContent=(etikett?etikett+' ':'')+'Svar: ';
   p.append(e,doc.createTextNode(SVARSRAD_SKRIV.slice(8)));
-  return [p,...[0,1].map(()=>{
+  return [p,...[0].map(()=>{
     const r=doc.createElement('p');
     r.className='svarsrad-skriv';
     r.textContent=SVARSRAD_SKRIV;
