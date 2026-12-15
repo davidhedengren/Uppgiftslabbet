@@ -4048,3 +4048,7 @@ Ma 3c 1.1625 har nästlade absolutbelopp. Två intilliggande lodstreck kan felto
 ## Fysik 1 · v–t-diagram och mätningar i seriekretsar
 
 I 3.956 ger arean med tecken förflyttningen. Korrigera mätfelet innan delsträckorna summeras med positiva tecken. I 8.984 och 8.986 ska voltmetern vara ansluten till just de två punkter som avgränsar den uppmätta komponenten. Ange även vad varje mätvärde avser i svartvit utskrift. Se [figurer och lösningar](fy1-niva45/README.md) samt [figur- och svarstest](../tools/fy1-niva45-figurer.test.js).
+
+## Ma1a · Språk om funktioner och rättning av värdetabeller
+
+Användarens förebild är lärobokssidan med 3115–3123. Använd ”funktion” i stället för ”funktionsuttryck” i elevtext. Skriv exempelvis ”Beskriv funktionen med en formel”. Kontrollera att svarsfälten följer värdetabellens kolumner från vänster till höger och visar om eleven ska ange x eller y. I frågor där två x-värden söks, som 2.759, ska ordningen vara fri. [Exempel och lösningar](ma1a-graf-tabell-formel/README.md) och [regressionstest](../tools/ma1a-graf-tabell-formel.test.js).

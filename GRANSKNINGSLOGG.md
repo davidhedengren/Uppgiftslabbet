@@ -1157,3 +1157,7 @@ Alla nya kort prövades med rätt och fel svar i elevvyn och med facit på övni
 [Uppgifter, figurer, lösningar och jämförelsematerial](agent/fy1-niva45/README.md) för 3.954–3.956, 5.886–5.888 och 8.984–8.989. De fyra områdena gick från noll till tre spelbara uppgifter vardera på de två nivåerna tillsammans. Rätt och fel svar provades i Kunskapsgymmet. Övningsblad med facit kontrollerades i Uppgiftslabbet.
 
 Beräkningarna finns i testerna för kapitel 3, arbete och de nya figurerna. Arbetstestet räknar nu även in åtta äldre uppgifter som redan kontrolleras i andra testfiler. Ett äldre test för enheter i fysik1-kap23-facit-2026-11-04.test.js förväntar sig 71 uppgifter där även den oförändrade banken har 73. Inga enhetsuppgifter har ändrats.
+
+## Ma1a · Graf, värdetabell och formel på nivå 1–5
+
+Alla 56 tidigare uppgifter på nivå 1–3 har fått nya Ma1a-versioner eller omarbetade formuleringar. Området har dessutom fått 40 nya uppgifter på nivå 1–3 och tolv på nivå 4–5. [Spår, ID-par, verktyg och testresultat](agent/ma1a-graf-tabell-formel/granskning.md) och [uppgifter med lösningar](agent/ma1a-graf-tabell-formel/README.md).
