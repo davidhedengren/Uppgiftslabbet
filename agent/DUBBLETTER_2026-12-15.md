@@ -56,19 +56,44 @@ bort figurer, LaTeX-kommandon och alla tecken utom bokstäver och siffror, även
 - **Kvar:** Ma2 2.1173 och 2.1614 har samma fråga, ”Vilken av funktionerna är en potensfunktion?”, men olika
   svarsalternativ. De är inte dubbletter.
 
-## Inte åtgärdat än: samma delkort i flera uppgifter (Ma4)
+## Åtgärdat: samma delkort i flera uppgifter (Ma4)
 
-Kunskapsgymmets kort (`spelIntro` och delens fråga) är identiska i olika uppgifter i 56 fall i Ma4:
-- ”Bestäm exakt: \(\sin 30^\circ\)” är del a i 1.05, 1.08, 1.95 och 1.140.
-- ”\(\sin15^\circ\)” finns i 1.38, 1.39 och 1.49.
-- ”Derivera \(4\sin x\)” finns i 2.38 och 2.151.
+Användaren: ”ja gör det”. Skript: `tools/ma4-delkortsdubbletter-2026-12-15.py` (idempotent, `--skriv`).
 
-Dessutom finns 2 fall i Ma3 och 1 i Fy1.
+I Ma4 var 65 delkort (56 grupper, 43 uppgifter) identiska med ett delkort i en annan uppgift. Ett delkort räknas som
+identiskt när `spelIntro` och frågan är samma. Ett exempel är ”Bestäm exakt: \(\sin 30^\circ\)”, som fanns i fyra
+uppgifter.
 
-Det är upprepning inom mängdträning av exakta värden och deriveringsregler. Den bör minskas genom att byta vinkel
-eller koefficient i en del, med t, s, `rättSvar` och delkort tillsammans. Det kräver ett beslut om hur mycket upprepning
-av standardvärden som är önskvärd.
+**Vad som ändrades:**
+- Den första förekomsten i banken är orörd.
+- I varje kopia byttes vinkeln, koefficienten eller talen, och svarsformen och nivån behölls. Uttrycket ändrades
+  på fyra ställen: i uppgiftstexten `t`, i delkortets fråga, i `rättSvar` och i motsvarande rad i huvudfacit.
+- Delkortet fick ett nytt facit enligt FACITMALL, med regeln eller formeln i rubriken. Huvudfacit i äldre stil
+  behåller sin stil och fick bara den ändrade raden bytt.
+- Inga svar blev lika inom en uppgift. Där svaren tidigare var lika, till exempel Ma4 3.213 (2 och 2), skiljer de
+  sig nu.
+- Nya vinklar valdes bland de standardvärden som inte redan fanns i banken. Några exempel:
+  - \(\cos165^\circ\), \(\sin195^\circ\), \(\cos285^\circ\);
+  - \(\cos(-120^\circ)\), \(\tan210^\circ\), \(\tan240^\circ\);
+  - \(\tan x=-\sqrt3\), \(\tan x=\frac{\sqrt3}{3}\).
+- Andra områden: derivator med nya koefficienter, integraler med nya gränser eller faktorer, komplexa tal med nya
+  tal och polynomdivisioner med nya kvoter, till exempel \(\frac{x^3-27}{x-3}\) och \(\frac{x^3+8}{x+2}\).
+- I 1.140c och 1.95c blev svaret ett rotuttryck (\(\sqrt3\) och \(\frac{\sqrt3}{3}\)), så `svarFormat` ändrades
+  från `numeriskt` till `uttryck`, som för de andra exakta värdena.
+
+**Kontroller:**
+- Alla 65 delkortsfacit och de 28 ändrade huvudfacit i äldre stil är renderade och lästa.
+- Svaren är kontrollräknade i testet `dubbletter-2026-12-15.test.js`, där polynomdivisionerna kontrolleras med
+  multiplikation.
+- Ingen ny krock finns i banken, och inget gammalt uttryck finns kvar i övriga fält.
+- De 54 testerna som läser Ma4-banken har samma resultat och samma felutskrifter som före ändringen. 7 tester
+  misslyckades redan innan.
+
+**Kvar:**
+- I Ma3 finns 2 identiska delkort och i Fy1 1 (Ma3 2.117a/2.303c och 1.1093b/1.1098b, Fy1 9.2b/9.13b).
+- Begreppsdubbletter med olika skrivsätt är kvar. Ett exempel är \(\sin(150^\circ)\) i en uppgift och
+  \(\sin 150^\circ\) i en annan. Sådana räknas inte som identiska kort och ändrades inte.
 
 ## Validatorn
 
-ERROR 1322 → 1322, WARNING 139 → 133, `EXACT_TEXT_DUPLICATE` 83 → 77. De 77 som är kvar är olika uppgifter, se ovan.
+ERROR 1322 → 1322, WARNING 139 → 133, `EXACT_TEXT_DUPLICATE` 83 → 77 (oförändrat efter Ma4-delkorten). De 77 som är kvar är olika uppgifter, se ovan.

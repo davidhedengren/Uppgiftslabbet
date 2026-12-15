@@ -46,3 +46,44 @@ test('de omskrivna kopiorna', () => {
   a.ok(Math.abs(fy.rättSvar[0] - 1.5e-3 * w) < 1e-9 && Math.abs(fy.rättSvar[1] - 1.5e-3 * w * w) < 1e-6);
   a.ok(fy.spelDelar.every(d => d.t.startsWith(fy.spelIntro)), 'delkorten delar inledningen');
 });
+
+// Ma4: inget Kunskapsgymmet-delkort (inledning + fråga) får finnas i två olika uppgifter
+// (tools/ma4-delkortsdubbletter-2026-12-15.py, 65 delkort i 43 uppgifter).
+test('Ma4: inga identiska delkort i olika uppgifter', () => {
+  const sett = new Map();
+  for (const u of las('uppgiftermato2.js')) {
+    if (u.historisk) continue;
+    for (const d of u.spelDelar || []) {
+      const k = norm(d.t || ((u.spelIntro || '') + (d.fraga || '')));
+      if (k.length <= 20) continue;
+      a.ok(!sett.has(k) || sett.get(k) === u.id, `${u.id}${d.etikett} är identiskt med ett delkort i ${sett.get(k)}`);
+      if (!sett.has(k)) sett.set(k, u.id);
+    }
+  }
+});
+
+test('Ma4: de nya delkorten har rätt svar', () => {
+  const B = Object.fromEntries(las('uppgiftermato2.js').map(u => [u.id, u]));
+  const rs = (id, et) => { const u = B[id]; return u.rättSvar[u.spelDelar.findIndex(d => d.etikett === et)]; };
+  const r = Math.PI / 180, nara = (x, y) => Math.abs(x - y) < 1e-9;
+  a.ok(nara(Math.cos(165 * r), -(Math.sqrt(6) + Math.sqrt(2)) / 4) && rs('1.39', 'a') === '-(sqrt(6)+sqrt(2))/4');
+  a.ok(nara(Math.sin(195 * r), (Math.sqrt(2) - Math.sqrt(6)) / 4) && rs('1.39', 'b') === '(sqrt(2)-sqrt(6))/4');
+  a.ok(nara(Math.cos(285 * r), (Math.sqrt(6) - Math.sqrt(2)) / 4) && rs('1.39', 'd') === '(sqrt(6)-sqrt(2))/4');
+  a.ok(nara(Math.sin(165 * r), (Math.sqrt(6) - Math.sqrt(2)) / 4) && nara(Math.cos(195 * r), -(Math.sqrt(6) + Math.sqrt(2)) / 4));
+  a.ok(nara(rs('1.131', 'a')[1], Math.atan2(3, 4) / r) && rs('1.131', 'a')[0] === 5);
+  a.ok(nara(Math.tan(240 * r), Math.sqrt(3)) && nara(Math.tan(210 * r), Math.sqrt(3) / 3) && nara(Math.cos(-120 * r), -0.5));
+  a.deepEqual(rs('1.71', 'c'), ['120', '300']); a.ok(nara(Math.tan(120 * r), -Math.sqrt(3)) && nara(Math.tan(300 * r), -Math.sqrt(3)));
+  a.deepEqual(rs('1.92', 'c'), [30, 210]);
+  a.equal(rs('3.213', 'c'), 6); a.equal(rs('3.226', 'a'), 16); a.equal(rs('3.226', 'd'), 4); a.equal(rs('3.34', 'a'), 12);
+  a.equal(rs('3.47', 'd'), 0.5); a.equal(rs('3.85', 'd'), 3); a.equal(rs('3.86', 'b'), 5); a.equal(rs('3.86', 'c'), 2);
+  a.equal(rs('4.47', 'c'), 17); a.equal(rs('4.47', 'a'), '14+5*i'); a.equal(rs('4.47', 'b'), '8-6*i'); a.equal(rs('4.119', 'a'), '-1+2*i');
+  // polynomdivisionerna: kvot gånger nämnare ska ge täljaren
+  const pol = (k, n, x) => k(x) * n(x);
+  for (const x of [-2, 0.5, 3, 7]) {
+    a.ok(nara(pol(t => t * t + 3 * t + 9, t => t - 3, x), x ** 3 - 27));
+    a.ok(nara(pol(t => t * t - 2 * t + 4, t => t + 2, x), x ** 3 + 8));
+    a.ok(nara(pol(t => t * t + 3, t => t * t + 2, x), x ** 4 + 5 * x ** 2 + 6));
+    a.ok(nara(pol(t => 2 * t * t - 5 * t + 2, t => t + 3, x), 2 * x ** 3 + x ** 2 - 13 * x + 6));
+  }
+  a.deepEqual(rs('4.312', 'b'), ['2*x^2-5*x+2', 0]);
+});
