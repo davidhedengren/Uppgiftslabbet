@@ -126,3 +126,61 @@ test('Nivå 4 och 5 – oberoende lösningar, båda placeringarna och ombytta ta
   const start=answer(763),rate=(35-start)/5;
   assert.equal(2*start+14*rate,86);
 });
+
+test('Ma1a växlar mellan givna representationer före räta linjens ekvation',()=>{
+  const intro=bank.filter(t=>t.omr==='representationer' && t.kurs.includes('1a'));
+  for(const t of intro) {
+    assert.doesNotMatch(JSON.stringify(t),/riktningskoefficient|lutning|parallell|linjär|funktionsuttryck|kx\s*\+\s*m/i,t.id);
+  }
+  for(const id of ['2.74','2.448','6.77','6.81']){
+    assert.deepEqual(bank.find(t=>t.id===id).kurs,['1b','1c'],id);
+  }
+  assert.match(task(750).s,/Pröva samma tal i formeln/);
+  assert.deepEqual(rows(task(750).s)[0],[1,2,3,4]);
+});
+
+test('Ma1a 2.805–822 har självrättning, ledtråd, fullständig lösning och avsedda verktyg',()=>{
+  const graphs=[806,812,814,819,821];
+  const calculator=[808,811,822,...graphs];
+  const answers=['(3,9)',7.5,[0,4],4,9,2,75,6,7,[-1,3],3,[6,13],2,[-1,2],8,14,11,8];
+  answers.forEach((value,i)=>{
+    const n=805+i, t=task(n);
+    assert.deepEqual(t.kurs,['1a']);
+    assert.equal(t.omr,'representationer');
+    assert.equal(t.traningsniva,n<814?4:5);
+    assert.ok(t.spel && t.självrättning && t.ledtrad);
+    assert.ok(t.s.includes('facit-svar') && t.s.includes('facit-steglista'));
+    assert.equal(t.geogebra,graphs.includes(n));
+    assert.equal(t.miniräknare,calculator.includes(n));
+    assert.deepEqual(answer(n),value,t.id);
+  });
+  const val=[0,1,2,3].filter(x=>new Set([2*x+1,x+1,3*x-1]).size===3);
+  assert.deepEqual(val,[answer(815)]);
+  assert.deepEqual([-3,-2,-1,0,1,2,3].filter(x=>x*x===x+2),answer(818));
+  const price=x=>35+12*x;
+  assert.equal(price(answer(822))+price(answer(822)+4),310);
+});
+
+test('Skärningspunkterna i de ritade graferna ger rätt svar i 2.812 och 2.821',()=>{
+  function intersections(n){
+    const [,y0,x0]=task(n).t.match(/M[\d.]+ ([\d.]+)H[\d.]+ M([\d.]+) [\d.]+V15/).map(Number);
+    const grid=Array.from(task(n).t.matchAll(/M([\d.]+) 30v/g),m=>Number(m[1]));
+    const step=grid[1]-grid[0];
+    const [red,blue]=Array.from(task(n).t.matchAll(/<polyline points="([^"]+)"/g),
+      m=>m[1].split(' ').map(p=>p.split(',').map(Number)));
+    const points=[];
+    for(let i=1;i<red.length;i++)for(let j=1;j<blue.length;j++){
+      const [[a,b],[c,d]]=red.slice(i-1,i+1), [[e,f],[g,h]]=blue.slice(j-1,j+1);
+      const u=(d-b)/(c-a),v=(h-f)/(g-e);
+      const x=(f-b+a*u-e*v)/(u-v);
+      if(x>=Math.max(a,e)&&x<=Math.min(c,g))points.push([(x-x0)/step,(y0-b-u*(x-a))/step]);
+    }
+    return points;
+  }
+  const water=intersections(812);
+  assert.deepEqual(water,[[2,4],[9,3]]);
+  assert.equal(2*water[1][1],answer(812));
+  const coords=intersections(821);
+  assert.deepEqual(coords,[[-2,1],[2,1],[5,4]]);
+  assert.equal(coords.flat().reduce((a,b)=>a+b),answer(821));
+});

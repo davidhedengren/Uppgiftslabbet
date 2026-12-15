@@ -1161,3 +1161,13 @@ Beräkningarna finns i testerna för kapitel 3, arbete och de nya figurerna. Arb
 ## Ma1a · Graf, värdetabell och formel på nivå 1–5
 
 Alla 56 tidigare uppgifter på nivå 1–3 har fått nya Ma1a-versioner eller omarbetade formuleringar. Området har dessutom fått 40 nya uppgifter på nivå 1–3 och tolv på nivå 4–5. [Spår, ID-par, verktyg och testresultat](agent/ma1a-graf-tabell-formel/granskning.md) och [uppgifter med lösningar](agent/ma1a-graf-tabell-formel/README.md).
+
+## Fy1 4.671 · Person, trissa och motvikt
+
+Repet såg ut att sluta vid huvudet. I [den uppdaterade figuren](agent/fy1-trissa-4.671.svg) håller personen repet med båda händerna vid sidan av huvudet. Figuren finns i huvuduppgiften och del b och c. Storheter, svar och verktyg är oförändrade. Miniräknare tillåts genomgående. Övriga trissuppgifter, bland annat 4.106, 4.111, 4.126, 4.672 och 4.674, visar andra uppställningar.
+
+## Ma1a · Förkunskaper för graf, värdetabell och formel
+
+[Granskning av 140 huvuduppgifter](agent/ma1a-graf-tabell-formel/granskning.md) efter områdesflytten. 13 befintliga uppgifter har justerats och fyra mer avancerade modelluppgifter ligger kvar på övriga spår. 2.805–2.822 ger nio självrättande uppgifter vardera på nivå 4 och 5.
+
+Kontroll i Chromium vid 390 och 1 280 pixlar omfattade övningsblad med facit och elevkort med rätt och fel svar. Trissbilden kontrollerades i arbetsblad och i båda delkorten som har bild. Bankgranskaren och SVG-kontrollen gav inga fynd i ändrat innehåll. Fyra nya tester passerade. Vid den bredare körningen passerade 141 av 155 tester. Samma 14 fel fanns i jämförelsekörningen före ändringarna, tio med bankBildadresser, tre med återkommande svar och ett om verktyg i 0.02.

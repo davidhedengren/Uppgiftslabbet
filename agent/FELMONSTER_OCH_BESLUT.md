@@ -4065,3 +4065,11 @@ fysik får aldrig sätta `miniräknare: false` (beslut 2026-10-09). Formatet `gr
 ## Klocksvar rättas som klockslag, 2026-12-15
 
 När svaret är vad en klocka visar ska `rättSvar` vara klockslaget ”hh.mm” med `svarFormat: kort_text` (inte ett tal), så att Kunskapsgymmet godtar 9, 9:00, 09.00 och kl. 9. Felrapport Ma5 2.679 b; samma ändring i 2.679 a, 2.26 och 2.723. Se `agent/FELRAPPORTER_2026-12-15_1351.md`.
+
+## Ma1a · Förkunskaper vid arbete med graf, värdetabell och formel
+
+I representationer före räta linjens ekvation får eleven utgå från en given regel, fylla i tabeller, rita utifrån punkter och avläsa grafer. Kontrollera även ledtrådar, facit och återkoppling. Exempelvis kräver 2.750 bara fyra avläsningar och fyra insättningar. Undvik att härleda en linjes formel som mellanled. Se [granskningen](ma1a-graf-tabell-formel/granskning.md) och testet i tools/ma1a-graf-tabell-formel.test.js.
+
+## Fy1 · Grepp om rep i bilder med trissor
+
+I 4.671 såg repet ut att sluta vid personens huvud. Visa händerna på repet, tydligt avstånd mellan huvud och rep och fria fötter. Motvikten ska stå på golvet för att normalkraften ska vara begriplig. [Referensbild](fy1-trissa-4.671.svg) och verktyget för figurer i kapitel 4 har samma geometri. Kontrollera både hela uppgiften och de delkort som visar figuren.

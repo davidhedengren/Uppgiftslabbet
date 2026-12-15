@@ -454,13 +454,36 @@ def trissa(cx, cy, r=18):
     return ring(cx, cy, r, '#c9d0d5') + cirkel(cx, cy, 3, INK, INK, 1)
 
 
-@fig('4.671', 360, 260, 'En person med massan 60 kg hänger i ett rep över en trissa i taket. I repets andra ände sitter en motvikt med massan 100 kg som står på golvet.', kort=['b', 'c'])
+@fig('4.671', 360, 260, 'Personen på 60 kg håller i repet med båda händerna och har fötterna ovanför golvet. Repet löper över en fast trissa till en motvikt på 100 kg som står på golvet.', kort=['b', 'c'])
 def _():
-    b = tak(80, 280) + linje(180, 20, 180, 40, INK, 2) + trissa(180, 58)
-    b += linje(162, 58, 162, 130, INK, 2) + linje(198, 58, 198, 190, INK, 2) + golv(360, 236)
-    b += gubbe(162, 186, BLA, 1.2) + tt(120, 160, '60 kg', 13, 'end', BLA, True)
-    b += rekt(176, 190, 44, 46, '#8c969e', INK, 2, 3) + tt(198, 218, '100 kg', 11, 'middle', '#fff', True)
-    return b
+    b = tak(64, 296) + linje(191, 20, 191, 29, INK, 3) + golv(360, 236)
+    b += trissa(191, 58, 29)
+    b += '<path d="M162 127V58a29 29 0 0 1 58 0V186" fill="none" stroke="#304958" stroke-width="3.2" stroke-linecap="round"/>'
+    # De två greppen ligger på repet. Huvudet ligger helt till vänster om det.
+    b += (
+        '<g stroke-linecap="round" stroke-linejoin="round">'
+        '<path d="M154 139L169 120L162 97" fill="none" stroke="#125379" stroke-width="7"/>'
+        '<path d="M160 163L181 178L166 208" fill="none" stroke="#244762" stroke-width="10"/>'
+        '<path d="M166 208L175 212" stroke="#152f43" stroke-width="7"/>'
+        '<path d="M152 165L163 188L141 205" fill="none" stroke="#32638b" stroke-width="11"/>'
+        '<path d="M141 205L148 213" stroke="#152f43" stroke-width="7"/>'
+        '<path d="M145 125L149 138" stroke="#d88e61" stroke-width="7"/>'
+        '<path d="M142 139Q143 131 153 132Q161 133 162 146L166 164L146 169Z" fill="#087fb1"/>'
+        '<path d="M146 165L165 161" stroke="#085e88" stroke-width="4"/>'
+        '<path d="M135 119Q134 110 143 110Q151 110 152 117L155 121L152 122Q152 130 143 128L137 125Z" fill="#edb183"/>'
+        '<path d="M135 124Q128 113 137 108Q146 104 153 113L144 115L141 122L138 119L139 125Z" fill="#213f55"/>'
+        '<circle cx="149" cy="118" r="1.1" fill="#23394a"/>'
+        '<path d="M150 140L162 132L162 110" fill="none" stroke="#09577b" stroke-width="9"/>'
+        '<path d="M149 139L161 131L161 110" fill="none" stroke="#18a0cc" stroke-width="6"/>'
+        '<g fill="#ffc28e" stroke="#844322" stroke-width="1.1">'
+        '<rect x="157" y="92" width="10" height="9" rx="3.5"/>'
+        '<rect x="157" y="105" width="10" height="9" rx="3.5"/></g>'
+        '<path d="M163 96h4M163 109h4" stroke="#ae663d" stroke-width="1.2"/>'
+        '</g>'
+    )
+    b += tt(118, 151, '60 kg', 15, 'end', BLA, True)
+    b += rekt(190, 186, 60, 50, '#526977', INK, 2, 4)
+    return b + tt(220, 216, '100 kg', 14, 'middle', '#fff', True)
 
 
 @fig('4.672', 360, 250, 'En vikt med massan 7,0 kg står på ett bord under en trissa i taket. Ett snöre går över trissan till en hängande vikt med massan 4,0 kg.', kort=['b', 'c'])

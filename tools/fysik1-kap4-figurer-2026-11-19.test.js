@@ -73,3 +73,10 @@ test('jämvikt, moment och fjädrar: vinklar, avstånd och fjäderkonstanter st�
   }
   assert.doesNotMatch(q('4.451').t, />200 N</); assert.doesNotMatch(q('4.505').t, />1,1/);
 });
+
+test('4.671 visar två händer om repet i arbetsbladet och i båda delkorten med bild',()=>{
+  const svg=fs.readFileSync(path.join(__dirname,'../agent/fy1-trissa-4.671.svg'),'utf8').trim();
+  assert.match(svg,/håller i repet med båda händerna/);
+  assert.ok(q('4.671').t.includes(svg));
+  assert.equal(q('4.671').spelDelar.filter(d=>d.t.includes(svg)).length,2);
+});

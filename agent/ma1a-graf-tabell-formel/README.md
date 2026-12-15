@@ -1,346 +1,500 @@
 # Ma1a · Graf, värdetabell och formel
 
-Här finns de tolv nya uppgifterna på nivå 4 och 5, följda av ett urval på nivå 1–3. Visa lösningen under varje uppgift för att läsa facit.
+Här finns de arton nya uppgifterna på nivå 4 och 5, följda av ett urval på nivå 1–3. Visa lösningen under varje uppgift för att läsa facit.
 
 ## Nivå 4
 
-### 2.753 · Två ofullständiga värdetabeller
+### 2.805 · Två rader och två formler
 
-Värdetabellerna hör till två räta linjer. Några värden saknas.
+Två funktioner beskrivs med formlerna $y=2x+3$ och $y=12-x$. En rad hör till varje funktion.
 
-I vilken punkt skär linjerna varandra?
+| x | 1 | 2 | 3 | 4 |
+| ---: | ---: | ---: | ---: | ---: |
+| A | 11 | ? | 9 | 8 |
+| B | 5 | 7 | ? | 11 |
 
-Linje A
-
-| x | −2 | 1 | 4 |
-| ---: | ---: | ---: | ---: |
-| y | −1 | 5 | ? |
-
-Linje B
-
-| x | 0 | 2 | 6 |
-| ---: | ---: | ---: | ---: |
-| y | 12 | ? | 6 |
+I vilken punkt skär graferna varandra?
 
 <details>
 <summary>Visa lösning</summary>
 
-**Följ linje A**
+**Koppla ihop formlerna och raderna**
 
-När $x$ ökar med 3 ökar $y$ med 6. För varje steg ökar alltså $y$ med 2. Ett steg bakåt från $(1,5)$ ger $(0,3)$. Formeln är $y=2x+3$.
+För $x=1$ är $12-1=11$. Rad A hör alltså till $y=12-x$. Den andra formeln ger $2\cdot1+3=5$ och hör till B.
 
-**Följ linje B**
+**Fyll i luckorna**
 
-När $x$ ökar med 6 minskar $y$ med 6. Formeln är $y=12-x$.
+På rad A får vi $12-2=10$. På rad B får vi $2\cdot3+3=9$.
 
-**Sätt formlerna lika**
+| x | 1 | 2 | 3 | 4 |
+| ---: | ---: | ---: | ---: | ---: |
+| A | 11 | 10 | 9 | 8 |
+| B | 5 | 7 | 9 | 11 |
 
-$2x+3=12-x$ ger $3x=9$ och $x=3$. Då är $y=12-3=9$.
+**Jämför i samma kolumn**
+
+Vid $x=3$ är båda värdena 9.
 
 Svar: $(3,9)$.
 
 </details>
 
-### 2.754 · En parallell linje
+### 2.806 · Miras promenad
 
-En rät linje är parallell med grafen i figuren och går genom punkten $(4,-1)$.
+Grafen visar hur långt Mira är hemifrån under en promenad. Tiden $x$ anges i minuter och avståndet $y$ i hundratal meter.
 
-Beskriv den nya linjen med en formel.
+Hur många minuter går det från första till sista gången Mira är 200 m hemifrån?
 
-![Rät linje genom (-2,5) och (8,0).](2.754.svg)
-
-<details>
-<summary>Visa lösning</summary>
-
-**Läs av förändringen**
-
-Grafen går genom $(0,4)$ och $(2,3)$. På två steg åt höger sjunker den ett steg. Lutningen är $-0{,}5$.
-
-**Följ den parallella linjen**
-
-Börja i $(4,-1)$. Fyra steg åt vänster innebär två steg uppåt. Den nya linjen skär därför $y$-axeln vid $y=1$.
-
-Svar: $y=-0{,}5x+1$.
-
-</details>
-
-### 2.755 · Termometern
-
-En termometer har två skalor. På den ena visas temperaturen i grader Celsius och på den andra i grader Fahrenheit. Sambandet är linjärt.
-
-| °C | 0 | 20 |
-| ---: | ---: | ---: |
-| °F | 32 | 68 |
-
-Vid vilken temperatur i grader Celsius visar de båda skalorna samma tal?
+![Avståndet ökar från (0,0) till (4,4), är oförändrat till (7,4) och minskar sedan till (12,0).](2.806.svg)
 
 <details>
 <summary>Visa lösning</summary>
 
-**Skriv en formel**
+**Hitta rätt höjd i grafen**
 
-När temperaturen ökar med 20 °C ökar den med 36 °F. Då är $y=1{,}8x+32$, där $x$ är temperaturen i °C och $y$ temperaturen i °F.
+200 m är två hundratal meter. Följ därför raden vid $y=2$.
 
-**Låt båda skalorna visa $x$**
+**Läs av de två tiderna**
 
-$x=1{,}8x+32$ ger $-0{,}8x=32$. Då är $x=-40$.
+Mira är 200 m hemifrån vid $x=2$ på vägen ut och $x=9{,}5$ på vägen hem. Det går $9{,}5-2=7{,}5$ minuter däremellan.
 
-Svar: −40 °C.
+Svar: 7,5 minuter.
 
 </details>
 
-### 2.756 · Ett fel i tabellen
+### 2.807 · Två tal har bytt plats
 
-Ett av de fem $y$-värdena i värdetabellen är fel. De fyra övriga talparen ligger på en rät linje.
+Värdetabellen hör till funktionen $y=10-3x$. Två tal i den undre raden har bytt plats.
 
-Beskriv den linjen med en formel.
+| x | −2 | 0 | 1 | 4 |
+| ---: | ---: | ---: | ---: | ---: |
+| y | 16 | −2 | 7 | 10 |
 
-| x | −2 | 0 | 2 | 4 | 8 |
+Vilka två värden på $x$ står ovanför de tal som har bytt plats?
+
+<details>
+<summary>Visa lösning</summary>
+
+**Kontrollera talparen**
+
+För $x=-2$ blir $y=10-3\cdot(-2)=16$. För $x=0$ blir $y=10$. Fortsätt med 1 och 4.
+
+| x | −2 | 0 | 1 | 4 |
+| ---: | ---: | ---: | ---: | ---: |
+| y | 16 | 10 | 7 | −2 |
+
+**Jämför raderna**
+
+Talen 10 och $-2$ står på fel plats. I den övre raden står 0 och 4 ovanför dem.
+
+Svar: $x=0$ och $x=4$.
+
+</details>
+
+### 2.808 · Kanothyra
+
+En kanot hyrs ut per hel timme. Hos Udden kostar $x$ timmar $y$ kr enligt formeln $y=50+40x$. Värdetabellen visar priserna hos Bryggan.
+
+| Timmar | 1 | 2 | 3 | 4 | 5 |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| y | 8 | 5 | 2 | 0 | −7 |
+| Pris (kr) | 70 | 120 | 165 | 215 | 275 |
+
+Vid vilken av hyrtiderna i tabellen är det för första gången billigare att hyra hos Udden?
 
 <details>
 <summary>Visa lösning</summary>
 
-**Jämför de tre första kolumnerna**
+**Beräkna priserna hos Udden**
 
-När $x$ ökar med 2 minskar $y$ med 3. Vid $x=0$ är $y=5$. Pröva därför $y=5-1{,}5x$.
+Tre timmar kostar till exempel $50+40\cdot3=170$ kr.
 
-**Kontrollera de två sista kolumnerna**
+| Timmar | 1 | 2 | 3 | 4 | 5 |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| Udden | 90 | 130 | 170 | 210 | 250 |
+| Bryggan | 70 | 120 | 165 | 215 | 275 |
 
-För $x=4$ ger formeln $y=5-6=-1$. För $x=8$ ger den $y=5-12=-7$. Fyra talpar stämmer. Det är nollan som är fel.
+**Jämför priserna**
 
-Svar: $y=5-1{,}5x$.
+För 1, 2 och 3 timmar är Bryggan billigare. För 4 timmar kostar det 210 kr hos Udden och 215 kr hos Bryggan.
+
+Svar: 4 timmar.
 
 </details>
 
-### 2.757 · Byt plats på raderna
+### 2.809 · Den andra funktionen
 
-Värdetabellen beskriver en linjär funktion. Tänk dig att du byter plats på de båda talraderna så att de gamla $y$-värdena blir nya $x$-värden och tvärtom.
+Värdetabellen hör till en av funktionerna $y=x+2$ och $y=2x-1$.
 
-| x | −1 | 1 | 4 |
-| ---: | ---: | ---: | ---: |
-| y | −8 | −4 | 2 |
+| x | 3 | 5 |
+| ---: | ---: | ---: |
+| y | 5 | 7 |
 
-Vilken formel beskriver den nya funktionen?
+Vilket värde på $x$ ger $y=17$ i den andra funktionen?
 
 <details>
 <summary>Visa lösning</summary>
 
-**Byt plats på raderna**
+**Avgör vilken funktion tabellen visar**
 
-Nu är till exempel $(2,4)$ en punkt på den nya grafen.
+När $x=5$ blir $x+2=7$ men $2x-1=9$. Tabellen hör därför till $y=x+2$.
 
-| x | −8 | −4 | 2 |
-| ---: | ---: | ---: | ---: |
-| y | −1 | 1 | 4 |
+**Använd den andra funktionen**
 
-**Bestäm förändringen**
+$2x-1=17$ ger $2x=18$, alltså $x=9$.
 
-När $x$ ökar från $-8$ till $-4$ ökar $y$ med 2. Ökningen per steg är $2/4=0{,}5$.
-
-**Gå från $x=2$ till $x=0$**
-
-Två steg åt vänster från $(2,4)$ ger ett steg nedåt till $(0,3)$.
-
-Svar: $y=0{,}5x+3$.
+Svar: $x=9$.
 
 </details>
 
-### 2.758 · Den andra linjen
+### 2.810 · Samma värde på y
 
-Två räta linjer skär varandra där $x=2$. Den ena linjen visas i figuren. Den andra har formeln $y=kx-3$.
+Läs av värdet på $y$ när $x=-2$ i grafen.
 
-Bestäm $k$.
+Vilket värde ska du sätta in i stället för $x$ i formeln $y=3x-2$ för att få samma värde på $y$?
 
-![Rät linje genom (-2,7) och (7,-2).](2.758.svg)
+![Grafen går genom (−4,0), (−2,4), (1,1), (3,3) och (5,−1).](2.810.svg)
 
 <details>
 <summary>Visa lösning</summary>
 
-**Läs av skärningspunkten**
+**Läs av grafen**
 
-Då $x=2$ ger grafen $y=3$. Båda linjerna går genom $(2,3)$.
+Vid $x=-2$ har grafen höjden 4.
 
-**Sätt in talparet i formeln**
+**Sätt $y=4$ i formeln**
 
-$3=2k-3$ ger $2k=6$. Alltså är $k=3$.
+$4=3x-2$ ger $6=3x$ och $x=2$.
 
-Svar: $k=3$.
+Svar: $x=2$.
+
+</details>
+
+### 2.811 · Stjärnorna i tabellen
+
+Till funktionen $y=4x-1$ har en elev gjort en värdetabell. Samma tal ska stå i båda rutorna med en stjärna.
+
+| x | 1 | ★ | 5 |
+| ---: | ---: | ---: | ---: |
+| y | 3 | ? | ★ |
+
+Vilket tal ska stå där det finns ett frågetecken?
+
+<details>
+<summary>Visa lösning</summary>
+
+**Ta reda på stjärnans värde**
+
+När $x=5$ är $y=4\cdot5-1=19$. Båda stjärnorna står alltså för 19.
+
+**Använd 19 som värde på $x$**
+
+I mittenkolumnen är $y=4\cdot19-1=75$.
+
+| x | 1 | 19 | 5 |
+| ---: | ---: | ---: | ---: |
+| y | 3 | 75 | 19 |
+
+Svar: 75.
+
+</details>
+
+### 2.812 · Vattnet i de två kärlen
+
+Graferna visar hur mycket vatten det finns i två kärl. Tiden $x$ anges i minuter och volymen $y$ i liter.
+
+Hur många liter vatten finns det sammanlagt i kärlen när de för andra gången innehåller lika mycket vatten?
+
+![Röd graf genom (0,0), (4,8) och (12,0). Blå graf genom (0,4), (4,4), (8,2) och (12,6).](2.812.svg)
+
+<details>
+<summary>Visa lösning</summary>
+
+**Hitta det andra mötet**
+
+Graferna möts vid $x=2$ och $x=9$. Vid det andra tillfället är $y=3$ för båda kärlen.
+
+**Lägg ihop volymerna**
+
+Kärlen innehåller 3 liter vardera. Totalt blir det $3+3=6$ liter.
+
+Svar: 6 liter.
+
+</details>
+
+### 2.813 · Lo och Max
+
+Lo beskriver en funktion med orden ”Dubbla talet och lägg sedan till 6”. Max lägger i stället till 6 först och dubblar sedan resultatet.
+
+När Max börjar med talet 4 får han samma resultat som Lo. Vilket tal börjar Lo med?
+
+<details>
+<summary>Visa lösning</summary>
+
+**Räkna som Max**
+
+Han får först $4+6=10$ och sedan $2\cdot10=20$.
+
+**Räkna baklänges för Lo**
+
+Före den sista additionen hade Lo $20-6=14$. Talet som dubblerades var alltså $14/2=7$.
+
+Svar: 7.
 
 </details>
 
 ## Nivå 5
 
-### 2.759 · Tre enheter i höjdled
+### 2.814 · Tabellen och grafen
 
-Värdetabellen och grafen beskriver var sin linjär funktion.
+En funktion visas i värdetabellen och en annan i grafen.
 
-För två olika värden på $x$ skiljer det 3 mellan funktionernas $y$-värden. Vilka är dessa $x$-värden?
+För vilka av de fem värdena på $x$ är skillnaden mellan funktionernas värden 3?
 
-| x | 0 | 2 | 4 |
-| ---: | ---: | ---: | ---: |
-| y | −1 | 3 | 7 |
+| x | −1 | 0 | 1 | 2 | 3 |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| y | 4 | 3 | 2 | 1 | 0 |
 
-![Rät linje genom (-1,6) och (6,-1).](2.759.svg)
-
-<details>
-<summary>Visa lösning</summary>
-
-**Beskriv båda funktionerna**
-
-I tabellen ökar $y$ med 4 när $x$ ökar med 2. Formeln är $y=2x-1$. Grafen går genom $(0,5)$ och $(5,0)$ och har formeln $y=5-x$.
-
-**När grafen ligger 3 högre**
-
-$5-x=2x-1+3$ ger $3x=3$, alltså $x=1$.
-
-**När tabellen ger 3 mer**
-
-$2x-1=5-x+3$ ger $3x=9$, alltså $x=3$.
-
-Svar: $x=1$ och $x=3$.
-
-</details>
-
-### 2.760 · Den tomma kolumnen
-
-En rät linje går genom de tre punkterna i värdetabellen. I den mittersta kolumnen är $y$ precis 13 större än $x$.
-
-Vilka två tal saknas?
-
-| x | 2 | ? | 10 |
-| ---: | ---: | ---: | ---: |
-| y | 6 | ? | 26 |
+![Graf genom (−2,3), (−1,1), (0,5), (1,4), (2,0), (3,3) och (4,5).](2.814.svg)
 
 <details>
 <summary>Visa lösning</summary>
 
-**Bestäm linjens lutning**
+**Jämför vid samma värde på $x$**
 
-När $x$ ökar med 8 ökar $y$ med 20. Lutningen är $20/8=2{,}5$.
+För $x=-1$ får vi 4 i tabellen och 1 i grafen. Fortsätt på samma sätt.
 
-**Bestäm formeln**
+| x | −1 | 0 | 1 | 2 | 3 |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| Tabell | 4 | 3 | 2 | 1 | 0 |
+| Graf | 1 | 5 | 4 | 0 | 3 |
 
-Talparet $(2,6)$ ger konstanten $6-2{,}5\cdot2=1$. Därför är $y=2{,}5x+1$.
+**Räkna skillnaden åt båda hållen**
 
-**Använd skillnaden mellan talen**
+Skillnaderna är 3, 2, 2, 1 och 3. I första kolumnen ger tabellen det högre värdet. I sista kolumnen gör grafen det.
 
-$2{,}5x+1=x+13$ ger $1{,}5x=12$. Därför är $x=8$ och $y=8+13=21$.
-
-Svar: $x=8$ och $y=21$.
+Svar: $x=-1$ och $x=3$.
 
 </details>
 
-### 2.761 · Den tredje linjen
+### 2.815 · En fråga till Nora
 
-En tredje rät linje går genom de två grafernas skärningspunkt och genom punkten $(6,-2)$.
+Nora har valt en av de tre funktionerna.
 
-Beskriv den tredje linjen med en formel.
+A. $y=2x+1$
 
-![Rät linje genom (-1,-2) och (4,8). Rät linje genom (-2,8) och (7,-1).](2.761.svg)
+B. $y=x+1$
+
+C. $y=3x-1$
+
+Du får välja ett av talen 0, 1, 2 och 3 som värde på $x$. Nora berättar bara vilket värde hon får på $y$.
+
+Vilket tal ska du välja för att säkert kunna avgöra vilken funktion hon har valt?
 
 <details>
 <summary>Visa lösning</summary>
 
-**Läs av skärningspunkten**
+**Pröva de fyra talen**
 
-Graferna möts i $(2,4)$.
+Beräkna vad Nora skulle kunna svara för varje val.
 
-**Bestäm förändringen**
-
-Från $(2,4)$ till $(6,-2)$ ökar $x$ med 4 medan $y$ minskar med 6. Lutningen är $-6/4=-1{,}5$.
-
-**Bestäm konstanten**
-
-Linjen går genom $(6,-2)$. Då är $-2=-9+b$, vilket ger $b=7$.
-
-Svar: $y=7-1{,}5x$.
-
-</details>
-
-### 2.762 · Två tal har bytt plats
-
-I en värdetabell till en linjär funktion har två tal i $y$-raden bytt plats. Alla andra tal står rätt.
-
-Vilket värde har $y$ då $x=0$ i den rätta tabellen?
-
-| x | −3 | −1 | 2 | 5 |
+| x | 0 | 1 | 2 | 3 |
 | ---: | ---: | ---: | ---: | ---: |
-| y | 11 | −5 | 1 | 7 |
+| A | 1 | 3 | 5 | 7 |
+| B | 1 | 2 | 3 | 4 |
+| C | −1 | 2 | 5 | 8 |
+
+**Leta efter tre olika svar**
+
+Vid 0 ger A och B samma svar. Vid 1 ger B och C samma svar och vid 2 ger A och C samma svar. Vid 3 får vi 7, 4 och 8. Då räcker det att höra ett enda svar.
+
+Svar: Välj $x=3$.
+
+</details>
+
+### 2.816 · Den tomma kolumnen
+
+Värdetabellen hör till funktionen $y=2x+1$. De två talen som saknas är tillsammans 19.
+
+| x | 1 | ? | 8 |
+| ---: | ---: | ---: | ---: |
+| y | 3 | ? | 17 |
+
+Vilka tal saknas i den mittersta kolumnen?
 
 <details>
 <summary>Visa lösning</summary>
 
-**Ordna talen**
+**Skriv summan med hjälp av formeln**
 
-Eftersom $x$ ökar måste $y$ antingen öka hela tiden eller minska hela tiden. För stigande ordning måste alla fyra värdena flyttas. Fallande ordning får vi genom att byta plats på $-5$ och 7.
+Eftersom $x+y=19$ och $y=2x+1$ får vi $x+2x+1=19$.
 
-| x | −3 | −1 | 2 | 5 |
+**Bestäm de båda talen**
+
+$3x=18$ ger $x=6$. Då blir $y=19-6=13$.
+
+Svar: $x=6$ och $y=13$.
+
+</details>
+
+### 2.817 · Läs av grafen två gånger
+
+Amir väljer ett tal på $x$-axeln och läser av $y$ i grafen. Han använder sedan det avlästa talet som nytt värde på $x$ i samma graf. Då får han $y=4$.
+
+Vilket tal började Amir med?
+
+![Graf genom (0,8), (2,6), (6,4) och (8,0).](2.817.svg)
+
+<details>
+<summary>Visa lösning</summary>
+
+**Gå baklänges från $y=4$**
+
+Grafen går genom $(6,4)$. Amir använde alltså 6 som sitt andra värde på $x$.
+
+**Hitta det första talet**
+
+Första gången måste han ha fått $y=6$. Det får han vid $x=2$. Kontrollera i rätt ordning. Talet 2 ger 6 och talet 6 ger 4.
+
+Svar: 2.
+
+</details>
+
+### 2.818 · När blir värdena lika?
+
+Två funktioner beskrivs med formlerna $y=x^2$ och $y=x+2$.
+
+Gör en värdetabell för heltalen från $-3$ till $3$. För vilka av dessa tal får funktionerna samma värde på $y$?
+
+<details>
+<summary>Visa lösning</summary>
+
+**Pröva de negativa talen och noll**
+
+Till exempel är $(-2)^2=4$ och $-2+2=0$.
+
+| x | −3 | −2 | −1 | 0 |
 | ---: | ---: | ---: | ---: | ---: |
-| y | 11 | 7 | 1 | −5 |
+| x² | 9 | 4 | 1 | 0 |
+| x + 2 | −1 | 0 | 1 | 2 |
 
-**Kontrollera förändringen**
+**Pröva de positiva talen**
 
-På två steg från $x=-3$ till $x=-1$ minskar $y$ med 4. På vart och ett av de följande intervallen minskar $y$ med 6 på tre steg. Minskningen är hela tiden 2 per steg.
+Fortsätt med 1, 2 och 3.
 
-**Gå från $x=-1$ till $x=0$**
+| x | 1 | 2 | 3 |
+| ---: | ---: | ---: | ---: |
+| x² | 1 | 4 | 9 |
+| x + 2 | 3 | 4 | 5 |
 
-Ett steg åt höger ger $y=7-2=5$.
+**Jämför varje kolumn**
 
-Svar: 5.
+Vid $x=-1$ blir båda värdena 1. Vid $x=2$ blir båda värdena 4.
+
+Svar: $x=-1$ och $x=2$.
 
 </details>
 
-### 2.763 · Två avläsningar
+### 2.819 · Mer än fyra liter
 
-En behållare fylls med vatten i jämn takt. Efter 3 minuter och efter 11 minuter läser Sam av vattenmängden. Summan av de båda avläsningarna är 86 liter.
+Grafen visar hur många liter vatten $y$ som finns i ett kärl efter $x$ minuter.
 
-Efter 5 minuter finns 35 liter i behållaren. Hur mycket vatten fanns där från början?
+Hur många minuter sammanlagt finns det mer än 4 liter vatten i kärlet under de 12 minuterna?
+
+![Vattenmängden följer grafen genom (0,2), (3,8), (6,2), (8,6), (10,6) och (12,2).](2.819.svg)
 
 <details>
 <summary>Visa lösning</summary>
 
-**Använd att grafen är en rät linje**
+**Läs av den första perioden**
 
-Efter 7 minuter ligger vattenmängden mitt emellan de två avläsningarna. Den är därför $86/2=43$ liter.
+Grafen passerar höjden 4 vid 1 minut och vid 5 minuter. Det är $5-1=4$ minuter.
 
-**Bestäm ökningen per minut**
+**Läs av den andra perioden**
 
-Från minut 5 till minut 7 ökar volymen med $43-35=8$ liter. Det blir 4 liter per minut.
+Nästa gång går grafen över 4 liter vid 7 minuter. Den når 4 liter igen vid 11 minuter. Även den här perioden är 4 minuter.
 
-**Räkna tillbaka till starten**
+**Lägg ihop tiderna**
 
-Från början fanns $35-5\cdot4=15$ liter i behållaren.
+Sammanlagt blir det $4+4=8$ minuter.
 
-Svar: 15 liter.
+Svar: 8 minuter.
 
 </details>
 
-### 2.764 · Flytta grafen
+### 2.820 · Ett fel i tabellen
 
-En elev har ritat grafen till $y=2x+1$. Sedan har eleven flyttat hela grafen tre rutor åt höger och två rutor uppåt. Varje ruta motsvarar en enhet på båda axlarna.
+En funktion beskrivs antingen av $y=3x+2$ eller av $y=2x+5$. Ett tal i den undre raden har blivit fel.
 
-Vilken formel beskriver den flyttade grafen?
+| x | 1 | 3 | 4 | 6 |
+| ---: | ---: | ---: | ---: | ---: |
+| y | 5 | 11 | 13 | 20 |
 
-![Rät linje genom (-2,-3) och (3,7).](2.764.svg)
+Vilket tal ska stå där i stället?
 
 <details>
 <summary>Visa lösning</summary>
 
-**Flytta en punkt**
+**Kontrollera den första formeln**
 
-Punkten $(0,1)$ hamnar först i $(3,1)$ och sedan i $(3,3)$.
+För $y=3x+2$ blir värdena 5, 11, 14 och 20. Bara det tredje skiljer sig från tabellen.
 
-**Behåll linjens lutning**
+**Kontrollera den andra formeln**
 
-Lutningen ändras inte vid förflyttningen. Den nya formeln är därför $y=2x+b$.
+Med $y=2x+5$ blir värdena 7, 11, 13 och 17. Både det första och det sista värdet avviker.
 
-**Använd den nya punkten**
+**Rätta felet**
 
-$3=2\cdot3+b$ ger $b=-3$.
+Den första formeln är alltså den rätta. För $x=4$ ska det stå $3\cdot4+2=14$.
 
-Svar: $y=2x-3$.
+Svar: 14.
+
+</details>
+
+### 2.821 · Tre skärningspunkter
+
+Två funktioner visas i figuren. Varje gång graferna möts skriver Lin upp skärningspunktens båda koordinater.
+
+Vilken summa får Lin om hon lägger ihop alla talen hon har skrivit upp?
+
+![Röd graf genom (−4,5), (0,−3), (4,5), (6,3). Blå graf genom (−4,−1), (0,3), (4,−1), (6,9).](2.821.svg)
+
+<details>
+<summary>Visa lösning</summary>
+
+**Läs av från vänster till höger**
+
+Graferna möts i tre punkter. De är $(-2,1)$, $(2,1)$ och $(5,4)$.
+
+**Addera koordinaterna**
+
+De båda första punkterna ger $-2+1+2+1=2$. Den sista ger $5+4=9$. Summan är $2+9=11$.
+
+Svar: 11.
+
+</details>
+
+### 2.822 · Två beställningar
+
+Ett tryckeri tar $y$ kr för $x$ affischer enligt formeln $y=35+12x$. En förening gör två beställningar och betalar sammanlagt 310 kr. I den ena beställningen finns fyra fler affischer än i den andra.
+
+Hur många affischer finns i den mindre beställningen?
+
+<details>
+<summary>Visa lösning</summary>
+
+**Räkna bort de två fasta avgifterna**
+
+Två beställningar ger $2\cdot35=70$ kr i fasta avgifter. Själva affischerna kostar $310-70=240$ kr.
+
+**Bestäm det totala antalet**
+
+Varje affisch kostar 12 kr. De båda beställningarna innehåller tillsammans $240/12=20$ affischer.
+
+**Fördela affischerna**
+
+Lägg undan de fyra extra affischerna från den större beställningen. Då återstår 16 att fördela lika. Det blir $16/2=8$ i den mindre beställningen.
+
+Svar: 8 affischer.
 
 </details>
 

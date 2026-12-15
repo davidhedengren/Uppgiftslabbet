@@ -1,8 +1,31 @@
 # Ma1a · Granskning av representationer
 
-[Urval av uppgifter och alla tolv nya uppgifter på nivå 4–5](README.md)
+[Alla 18 nya nivå 4–5-uppgifter och exempel från nivå 1–3 med lösningar](README.md)
 
-## Urval och språk
+## Graf, värdetabell och formel före räta linjens ekvation
+
+[Områdesflytten](../MA1_REPRESENTATIONER_URVAL_2026-12-15.md) placerade tidigare uppgifter om att bestämma linjens formel i senare avsnitt. Här tränas samma moment som i bokens 3115–3123. Eleven får sätta in tal, beskriva en regel som redan står i texten, rita med hjälp av värdepar, jämföra givna alternativ och läsa av i båda riktningarna. Även lösningarna ska gå att följa med dessa metoder.
+
+Efter genomgången omfattar området 140 huvuduppgifter i Ma1a, varav 120 kan spelas i Kunskapsgymmet.
+
+| Träningsnivå | Huvuduppgifter | Spelbara, räknat efter huvuduppgiftens nivå |
+| --- | ---: | ---: |
+| 1 | 52 | 47 |
+| 2 | 52 | 41 |
+| 3 | 18 | 14 |
+| 4 | 9 | 9 |
+| 5 | 9 | 9 |
+
+I elevvyn räknas delkort på sin egen nivå. En huvuduppgift kan då bidra till flera nivåer.
+
+* Genomgången ändrade text, återkoppling eller lösning i 2.552, 2.661, 2.662, 2.679, 2.688, 2.691, 2.692, 2.705, 2.722, 2.745, 2.749, 2.750 och 2.752. Språkändringen i 2.552 gäller också 1b och 1c. I 2.750 läser eleven av fyra värden och prövar samma tal i den givna formeln. Det går bra för hand.
+* 2.74, 2.448, 6.77 och 6.81 handlar om mer avancerade modeller. De finns kvar i 1b och 1c.
+* 2.805–2.822 tränar flera steg inom samma förkunskaper. Exempelvis behöver eleven skilja på två olika skärningspunkter i 2.812 och läsa av samma graf baklänges två gånger i 2.817. I 2.815 ska ett enda valt tal skilja tre givna funktioner åt.
+* Miniräknare tillåts för de längre beräkningarna i 2.808, 2.811 och 2.822. Både GeoGebra och miniräknare tillåts för grafisk analys i 2.806, 2.812, 2.814, 2.819 och 2.821. De andra nya uppgifterna tränar avläsning, huvudräkning och insättning för hand.
+
+## Historik före områdesflytten
+
+Följande antal och hänvisningar avser den tidigare versionen. De gamla figurerna till 2.754, 2.758, 2.759, 2.761 och 2.764 finns kvar för äldre länkar.
 
 Förebilden är lärobokssidan med uppgift 3115–3123. Använd ”Beskriv funktionen med en formel”, ”Vilken funktion hör till grafen?” eller ”Vilka tal saknas i värdetabellen?”. På nivå 1 läser eleven av eller sätter in tal. På nivå 2 växlar eleven mellan representationer. Nivå 3 tar upp bland annat skärningspunkter och ofullständiga uppgifter. På nivå 4 och 5 får eleven kombinera information, upptäcka villkor eller finna flera lösningar.
 
