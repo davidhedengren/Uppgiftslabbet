@@ -8,7 +8,7 @@ g står inte i texten (9,82 m/s² i facit); svaren blir desamma med 9,81. Precis
 """
 import math
 
-from .figurer import BLA, GRON, INK, ROD, graf, linje, svg, text
+from .figurer import BLA, GRON, INK, ROD, graf, kant, linje, svg, text
 from .fy2_langdkontraktion import givet, matt, pil
 from .hjalp import Alt, Antal, M, Num, P, S, U
 
@@ -91,12 +91,17 @@ def fig_star():
     return svg(420, 235, 'Samma gunga två gånger. Till vänster sitter barnet, till höger står det upp på sitsen.', inre)
 
 
-def fig_kran():
+def _fig_kran():
     inre = (linje((60, 200), (60, 30), INK, 5) + linje((60, 30), (330, 30), INK, 4) + linje((60, 60), (100, 30), INK, 2)
             + linje((250, 30), (250, 160), INK, 1.8) + f'<circle cx="250" cy="175" r="16" fill="#4a5b6a" stroke="{INK}"/>'
             + linje((250, 30), (200, 152), '#9aa9b6', 1.4, '5 4') + linje((250, 30), (300, 152), '#9aa9b6', 1.4, '5 4')
             + text(256, 104, '12 m', 15, 'start', ROD, True) + f'<rect x="340" y="110" width="50" height="90" fill="#c9b79a" stroke="{INK}"/>')
     return svg(420, 215, 'En kran med en rivningskula i en 12 meter lång vajer som svänger mellan två vändlägen.', inre)
+
+
+def fig_kran():
+    # Vit kant: kurvan eller linjen går genom etiketterna (kvalitetsrapporten 2026-12-15).
+    return kant(_fig_kran(), ['12 m'])
 
 
 def fig_hojder():

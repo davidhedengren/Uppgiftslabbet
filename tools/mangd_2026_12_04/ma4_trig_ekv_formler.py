@@ -5,7 +5,7 @@ Området bestod nästan bara av hela lösningar ”Lös ekvationen …” på ni
 och två tillämpningar: polarisationsfilter och kastvinkeln där kastlängden är fyra gånger maxhöjden.
 Andragradsekvationen löses grafiskt i facit med pq-formeln som alternativ (FACITMALL).
 """
-from .figurer import BLA, INK, ROD, graf, linje, svg, text
+from .figurer import BLA, INK, ROD, graf, kant, linje, svg, text
 from .hjalp import Alt, Grad, M, Mangd, Num, P, S, U, cosd, nara, sind
 
 BANK, KAP, KURS, OMR = 'uppgiftermato2.js', 1, ['2c'], 'trig_ekv_formler'
@@ -46,11 +46,16 @@ def fig_filter():
                'Efter filtren är intensiteten I = I0 cos² v.', inre)
 
 
-def fig_tva_grafer():
+def _fig_tva_grafer():
     return graf(420, 220, 0, 380, -1.3, 1.3, [(lambda x: sind(2 * x) if x <= 360 else None, BLA), (lambda x: sind(x) if x <= 360 else None, ROD)],
                 [(90, '90°'), (180, '180°'), (270, '270°'), (360, '360°')], [(-1, '−1'), (1, '1')],
                 extra=text(70, 30, 'y = sin 2x', 14, 'start', BLA, True) + text(300, 30, 'y = sin x', 14, 'start', ROD, True),
                 etikett='Graferna till y = sin 2x och y = sin x för x från 0 till 360 grader.')
+
+
+def fig_tva_grafer():
+    # Vit kant: kurvan eller linjen går genom etiketterna (kvalitetsrapporten 2026-12-15).
+    return kant(_fig_tva_grafer(), ['90°', '180°', '270°', '360°'])
 
 
 # ------------------------------------------------------------------ uppgifter

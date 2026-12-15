@@ -7,7 +7,7 @@ cirkel genom origo, en ring kring 2i (flerval), var en cirkel skär den imaginä
 """
 import math
 
-from .figurer import BLA, INK, ROD, graf, linje, text
+from .figurer import BLA, INK, ROD, graf, kant, linje, text
 from .fy2_langdkontraktion import pil
 from .hjalp import Alt, M, Mangd, Num, P, S, U, nara
 
@@ -85,7 +85,7 @@ def fig_genom_origo():
     return plan(-3, 9, -10, 2, extra, 'En cirkel med medelpunkten 3 − 4i som går genom origo.', steg=2)
 
 
-def fig_ring():
+def _fig_ring():
     def extra(X, Y):
         rp3, rp1 = X(3) - X(0), X(1) - X(0)
         cx, cy = X(0), Y(2)
@@ -96,6 +96,11 @@ def fig_ring():
     return plan(-4, 4, -2, 6, extra, 'Ett skuggat ringformat område mellan två cirklar med medelpunkten 2i och radierna 1 och 3. Båda cirklarna hör till området.')
 
 
+def fig_ring():
+    # Vit kant: kurvan eller linjen går genom etiketterna (kvalitetsrapporten 2026-12-15).
+    return kant(_fig_ring(), ['−i', 'i', '5i'])
+
+
 def fig_skar():
     def extra(X, Y):
         return (cirkel(X, Y, 3, 0, 5, BLA) + f'<circle cx="{X(3):.1f}" cy="{Y(0):.1f}" r="3.5" fill="{INK}"/>'
@@ -104,12 +109,17 @@ def fig_skar():
                 xt=[(3, '3')], yt=[])
 
 
-def fig_flytt():
+def _fig_flytt():
     def extra(X, Y):
         return (cirkel(X, Y, 0, 0, 2, INK, None, '6 4', 1.6) + cirkel(X, Y, -1, 3, 2, BLA)
                 + pil((X(0), Y(0)), (X(-1) + 4, Y(3) + 10), ROD, 1.8) + f'<circle cx="{X(-1):.1f}" cy="{Y(3):.1f}" r="3.5" fill="{BLA}"/>'
                 + text(X(-1) - 8, Y(3) - 8, '−1 + 3i', 13, 'end', BLA, True))
     return plan(-5, 3, -3, 6, extra, 'Den streckade cirkeln |z| = 2 flyttas så att medelpunkten hamnar i −1 + 3i. Den flyttade cirkeln är heldragen.')
+
+
+def fig_flytt():
+    # Vit kant: kurvan eller linjen går genom etiketterna (kvalitetsrapporten 2026-12-15).
+    return kant(_fig_flytt(), ['−2', '−2i'])
 
 
 # ------------------------------------------------------------------ uppgifter

@@ -8,7 +8,7 @@ minutvisaren på en klocka.
 import cmath
 import math
 
-from .figurer import BLA, INK, ROD, text
+from .figurer import BLA, INK, ROD, kant, text
 from .hjalp import Alt, Flera, M, Num, P, S, U, nara
 from ma1_vvs_algebra.hjalp import Expr  # noqa: E402
 from .ma4_komplexa_ortslinjer import plan, prick
@@ -36,7 +36,7 @@ nara(abs(KLOCKA - (5 * math.sqrt(3) - 5j)), 0)
 
 
 # ------------------------------------------------------------------ figurer
-def fig_avlas():
+def _fig_avlas():
     def extra(X, Y):
         x, y = 2 * math.cos(3 * PI / 4), 2 * math.sin(3 * PI / 4)
         bage = ' '.join(f'{X(0.6 * math.cos(t)):.1f},{Y(0.6 * math.sin(t)):.1f}' for t in [3 * PI / 4 * k / 40 for k in range(41)])
@@ -49,6 +49,11 @@ def fig_avlas():
                 + prick(X, Y, x, y, 'z', -10, -8, BLA, 'end'))
     return plan(-3, 3, -3, 3, extra, 'Talet z i det komplexa talplanet. Sträckan från origo till z har längden 2, och vinkeln från den '
                 'positiva reella axeln till sträckan är 3π/4, markerad med en båge. Streckad cirkel med radien 2.', w=320)
+
+
+def fig_avlas():
+    # Vit kant: kurvan eller linjen går genom etiketterna (kvalitetsrapporten 2026-12-15).
+    return kant(_fig_avlas(), ['−2i', '2i'])
 
 
 def fig_robot():

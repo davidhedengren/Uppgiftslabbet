@@ -1,5 +1,6 @@
 """SVG-figurer till mängdträningen 2026-12-04. Alla mått räknas fram ur uppgiftens egna värden."""
 import math
+import re
 
 FONT = 'font-family="Arial,sans-serif"'
 INK = '#172b3a'
@@ -18,6 +19,21 @@ def svg(w, h, etikett, inre):
 def text(x, y, s, size=15, anchor='middle', fill=INK, bold=False):
     b = ' font-weight="bold"' if bold else ''
     return f'<text x="{x:.1f}" y="{y:.1f}" {FONT} font-size="{size}" text-anchor="{anchor}" fill="{fill}"{b}>{s}</text>'
+
+
+def kant(svg_kod, etiketter):
+    """Vit kant kring etiketter som en linje eller kurva går igenom (kvalitetsrapporten 2026-12-15, samma kant som
+    tools/svg-etikettkant-2026-11-27.py): linjen bryts bakom texten och ingenting flyttas."""
+    def byt(m):
+        attr, inre = m.group(1), m.group(2)
+        if inre not in etiketter or 'paint-order' in attr:
+            return m.group(0)
+        fs = float(re.search(r'font-size="([\d.]+)', attr).group(1))
+        w = max(2.5, round(0.22 * fs, 1))
+        return f'<text{attr} stroke="#fff" stroke-width="{w:g}" stroke-linejoin="round" paint-order="stroke">{inre}</text>'
+    ny = re.sub(r'<text\b([^>]*)>([^<]*)</text>', byt, svg_kod)
+    assert all(f'paint-order="stroke">{e}</text>' in ny for e in etiketter), etiketter
+    return ny
 
 
 def linje(p, q, farg=INK, w=2.5, streck=None):

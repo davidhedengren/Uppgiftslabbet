@@ -247,7 +247,7 @@ UPPG = [
       '<p>\\[c(t)=8\\left(1-e^{-0{,}5t}\\right)\\ \\text{mg/l}.\\]</p>'
       "<p>Funktionen löser differentialekvationen \\(c'=a-0{,}5c\\), där konstanten \\(a\\) beror på hur snabbt "
       'läkemedlet tillförs. Bestäm \\(a\\).</p>',
-      Num(4, 'mg/l per timme'),
+      Num(4, 'mg/(l·h)'),
       [S("Derivera: \\(D\\,e^{kt}=ke^{kt}\\)", M('c(t)=8-8e^{-0{,}5t}'), M("c'(t)=-8\\cdot(-0{,}5)e^{-0{,}5t}=4e^{-0{,}5t}")),
        S('Högerledet', M('a-0{,}5c=a-0{,}5\\left(8-8e^{-0{,}5t}\\right)'), M('=a-4+4e^{-0{,}5t}')),
        S('Leden ska vara lika för alla \\(t\\)', M('4e^{-0{,}5t}=a-4+4e^{-0{,}5t}\\ \\Rightarrow\\ a-4=0'), M('a=4'))],

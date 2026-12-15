@@ -4052,3 +4052,12 @@ I 3.956 ger arean med tecken förflyttningen. Korrigera mätfelet innan delsträ
 ## Ma1a · Språk om funktioner och rättning av värdetabeller
 
 Användarens förebild är lärobokssidan med 3115–3123. Använd ”funktion” i stället för ”funktionsuttryck” i elevtext. Skriv exempelvis ”Beskriv funktionen med en formel”. Kontrollera att svarsfälten följer värdetabellens kolumner från vänster till höger och visar om eleven ska ange x eller y. I frågor där två x-värden söks, som 2.759, ska ordningen vara fri. [Exempel och lösningar](ma1a-graf-tabell-formel/README.md) och [regressionstest](../tools/ma1a-graf-tabell-formel.test.js).
+
+## Svarsenheter som rättningen läser, och miniräknare i byggskript, 2026-12-15
+
+`svarEnhet` med flera ord (”kr per år”, ”tusen kronor”, ”mg/l per timme”) läses inte av Kunskapsgymmets
+enhetsjämförelse, så ett svar med enheten utskriven underkänns. Skriv enheten i standardform: `kr/år`, `tkr`,
+`mg/(l·h)`. De formerna godtar också ”kr per år”, ”tusen kronor” och ”mg/l per timme” utskrivet. Byggskript för
+fysik får aldrig sätta `miniräknare: false` (beslut 2026-10-09). Formatet `grader` ska inte kombineras med
+`svarVardesiffror`, eftersom det rättar med `tolerans` och struntar i värdesiffrorna. Se
+[KVALITETSRAPPORT_2026-12-15.md](KVALITETSRAPPORT_2026-12-15.md).

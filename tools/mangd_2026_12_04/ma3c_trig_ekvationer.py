@@ -7,7 +7,7 @@ och en ekvation i ett begränsat intervall.
 """
 import math
 
-from .figurer import BLA, INK, ROD, graf, linje, svg, text
+from .figurer import BLA, INK, ROD, graf, kant, linje, svg, text
 from .hjalp import Alt, Grad, M, Mangd, Num, P, S, U, cosd, nara, sind
 
 BANK, KAP, KURS, OMR = 'uppgiftermato1.js', 4, ['1c'], 'trig_ekvationer'
@@ -89,10 +89,15 @@ def fig_andra_cos():
                 etikett='Grafen till y = cos x för x från 0 till 360 grader och linjen y = 0,3. Den första skärningspunkten är vid 72,5 grader.', extra=extra)
 
 
-def fig_tva_varv():
+def _fig_tva_varv():
     return graf(420, 210, 0, 740, -1.2, 1.2, [(sind, BLA)], [(180, '180°'), (360, '360°'), (540, '540°'), (720, '720°')],
                 [(-1, '−1'), (1, '1')], hlinjer=[(0.5, ROD, 'y = 0,5')], marg=(36, 26, 22, 34),
                 etikett='Grafen till y = sin x för x från 0 till 720 grader och linjen y = 0,5.')
+
+
+def fig_tva_varv():
+    # Vit kant: kurvan eller linjen går genom etiketterna (kvalitetsrapporten 2026-12-15).
+    return kant(_fig_tva_varv(), ['180°', '360°', '540°', '720°'])
 
 
 def fig_hjul():

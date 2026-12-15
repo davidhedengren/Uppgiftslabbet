@@ -5,7 +5,7 @@ skuggat område (flerval), en kurva som ligger ovanför en vågrät linje, en tr
 areaformeln, två bilars hastighetsgrafer (försprånget), vattnet i en tank med till- och utflöde, roten ur x mot en
 linje, x³ mot en linje i första kvadranten och en gräsmatta mellan en gång och en rabatt.
 """
-from .figurer import BLA, GRON, INK, ROD, graf, text
+from .figurer import BLA, GRON, INK, ROD, graf, kant, text
 from .hjalp import Alt, M, Num, P, S, U, nara
 
 BANK, KAP, KURS, OMR = 'uppgiftermato2.js', 4, ['2c'], 'areor_mellan_kurvor'
@@ -117,7 +117,7 @@ def fig_kub():
                       + text(X(2.2), Y(7.0), 'y = x³', 14, 'start', ROD, True))
 
 
-def fig_gras():
+def _fig_gras():
     return med_skugga(420, 230, -25, 25, -2, 26, [(lambda x: 20, INK), (lambda x: 0.05 * x * x, GRON)],
                       [(-20, '−20'), (-10, '−10'), (10, '10'), (20, '20')], [(10, '10')],
                       lambda x: 20, lambda x: 0.05 * x * x, -20, 20,
@@ -125,6 +125,11 @@ def fig_gras():
                       xnamn='x (m)', ynamn='y (m)',
                       extra2=lambda X, Y: text(X(-10), Y(20) - 8, 'gång y = 20', 14, fill=INK, bold=True)
                       + text(X(0), Y(6), 'gräs', 15, fill=GRON, bold=True) + text(X(13), Y(7), 'rabattkant', 13, 'start', GRON))
+
+
+def fig_gras():
+    # Vit kant: kurvan eller linjen går genom etiketterna (kvalitetsrapporten 2026-12-15).
+    return kant(_fig_gras(), ['gräs'])
 
 
 # ------------------------------------------------------------------ uppgifter

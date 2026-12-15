@@ -143,7 +143,7 @@ UPPG = [
     U('läkemedelskoncentration, kvotregeln', REG,
       '<p>Koncentrationen av ett läkemedel i blodet \\(t\\) timmar efter en tablett är</p><p>\\[c(t)=\\frac{10t}{t^2+4}\\ \\text{mg/l}.\\]</p>'
       "<p>Bestäm \\(c'(1)\\).</p>",
-      Num(1.2, 'mg/l per timme'),
+      Num(1.2, 'mg/(l·h)'),
       [S(KVOT, M("u=10t,\\ u'=10,\\qquad v=t^2+4,\\ v'=2t"),
          M("c'(t)=\\frac{10(t^2+4)-10t\\cdot2t}{(t^2+4)^2}"), M('=\\frac{40-10t^2}{(t^2+4)^2}')),
        S('Sätt in \\(t=1\\)', M("c'(1)=\\frac{40-10}{5^2}=\\frac{30}{25}=1{,}2")),

@@ -14,7 +14,7 @@ import math
 
 from .figurer import BLA, INK, ROD, linje, svg, text
 from .fy2_langdkontraktion import givet, pil
-from .hjalp import Alt, Antal, Grad, M, Num, P, S, U
+from .hjalp import Alt, Antal, M, Num, P, S, U
 
 BANK, KAP, KURS, OMR = 'uppgifter2.js', 3, None, 'kast_elfalt'
 VARDESIFFROR = 2
@@ -244,7 +244,7 @@ UPPG = [
     U('vinkeln när elektronen lämnar plattorna', BANA,
       '<p>När en elektron lämnar två plattor har den farten \\(2{,}0\\cdot10^7\\) m/s parallellt med plattorna och \\(4{,}0\\cdot10^6\\) m/s vinkelrätt mot dem.</p>{FIG}'
       '<p>Hur stor vinkel bildar elektronens hastighet med plattorna?</p>',
-      Grad(VINKEL, '°', 0.01),
+      Num(VINKEL, '°', 0.01),  # inte Grad: formatet grader struntar i svarVardesiffror (kvalitetsrapporten 2026-12-15)
       [givet('\\(v_\\parallel=2{,}0\\cdot10^7\\) m/s, \\(v_\\perp=4{,}0\\cdot10^6\\) m/s. Sökt: vinkeln \\(\\theta\\) mot plattorna.'),
        S('Delarna bildar en rätvinklig triangel: \\(\\tan\\theta=v_\\perp/v_\\parallel\\)',
          P('Farten parallellt med plattorna är den närliggande kateten och farten vinkelrätt mot dem den motstående.')),

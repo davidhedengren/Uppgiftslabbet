@@ -55,7 +55,9 @@ def bygg(m, u, uid):
     if u['kg']:
         o['kgInstruktion'] = u['kg']
     o['s'] = facit_html(u['steg'], u['svartext'])
-    o.update(familj=u['familj'], formaga=u['formaga'], miniräknare=u['raknare'] or u['geogebra'],
+    # Fysik har alltid miniräknare (användarbeslut 2026-10-09, kvalitetsrapporten 2026-12-15).
+    raknare = True if m.BANK in FYSIKBANKER else (u['raknare'] or u['geogebra'])
+    o.update(familj=u['familj'], formaga=u['formaga'], miniräknare=raknare,
              geogebra=u['geogebra'], spel=True, självrättning=True)
     f = u['svar'].falt()
     o.update(f)
