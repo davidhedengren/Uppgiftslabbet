@@ -4042,3 +4042,5 @@ Användarbeslut: vid lutande plan och liknande uppdelningar skrivs komposanterna
 ## Anpassad linje genom rutkryss och spridda mätpunkter, 2026-12-09
 
 Användarbeslut (felrapport Fy1 2.8): i fysikdiagram med mätpunkter och en redan anpassad linje får punkterna inte ligga för nära linjen. Eleven ska tvingas läsa av punkter på linjen som inte är mätvärden. Rutnätet ska vara sådant att den anpassade linjen går exakt genom ett rutkryss långt ut, så att punkten kan avläsas. Mätpunkterna ligger inte på lodräta rutnätslinjer, och lutningen från origo (eller skärningen) till en enskild mätpunkt ger ett svar utanför toleransen. Linjen är minstakvadratanpassningen till punkterna. Gäller Fy1 2.8, 2.39, 2.171–2.174 och Fy2 5.464; nya kort av samma typ följer samma regel. Se `agent/FY_ANPASSAD_LINJE_RUTKRYSS_2026-12-09.md`.
+
+Ma 3c 1.1625 har nästlade absolutbelopp. Två intilliggande lodstreck kan feltolkas som styckebrytning vid textbearbetning. Använd separata yttre avgränsare i LaTeX och kontrollera att hela uttrycket renderas inom ett stycke. [Test för nästlade absolutbelopp](../tools/ma3c-niva45-fem-omraden.test.js)

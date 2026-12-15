@@ -1135,3 +1135,19 @@ Av 1 133 uppgifter märkta med både procedur och problemlösning fick 409 tagge
 - 2026-12-04 · [21 nya uppgifter på träningsnivå 3 om funktioner, imaginära tal, mängder, acceleration och elektromagnetiska vågor](agent/TRANINGSNIVA3_MATEMATIK_OCH_FYSIK_2026-12-04.md)
 
 - 2026-12-04 · [17 nya uppgifter på träningsnivå 3 om förändringsfaktor, komplexa tal, mängdoperatorer och Hookes lag](agent/TRANINGSNIVA3_FYRA_OMRADEN_2026-12-04.md)
+
+## Ma 3c – fem områden på träningsnivå 4 och 5
+
+Fjorton nya huvuduppgifter, nio på nivå 4 och fem på nivå 5. Antalen nedan avser spelbara huvuduppgifter i Ma 3c före och efter tillägget.
+
+| Område | Nivå 4 | Nivå 5 | Uppgifter |
+|---|---|---|---|
+| Från derivata till funktion | 0 → 3 | 1 → 2 | 3.1593–3.1596 |
+| Vad säger derivatan om funktionens graf? | 2 → 4 | 0 → 1 | 3.1597–3.1599 |
+| Absolutbelopp | 2 → 4 | 1 → 2 | 1.1624–1.1626 |
+| Faktorisera polynom | 4 → 5 | 0 → 1 | 1.1627–1.1628 |
+| Integral och area | 4 → 5 | 0 → 1 | 3.1600–3.1601 |
+
+Jämförelsen omfattade Ma 3c [VT 2018, uppgift 8, 10, 17 och 18](https://www.matteboken.se/media/rz3nup5p/ma3c-vt18.pdf) och [VT 2022, uppgift 8–11, 15 och 18](https://arkiv.edusci.umu.se/np/np-2-4-prov/Ma3c-vt22.pdf) samt bankens 3.1215–3.1232, 3.1298–3.1299, 1.997–1.1001, 1.1332–1.1335 och 3.1252–3.1257. Nivå 4 kombinerar bekanta metoder. Nivå 5 kräver bland annat att eleven hittar alla fall och avgör vad som händer vid ett gränsvärde för en parameter.
+
+Alla nya kort prövades med rätt och fel svar i elevvyn och med facit på övningsblad vid 390 och 1 280 pixlars bredd. Två äldre testfel finns även före tillägget. Testet för kursinnehåll i Ma 3 och 4 reagerar på 2.1752 och ett äldre test för sinussatsen förväntar sig nivå 3 på 4.548 som nu har nivå 4. De nya beräkningarna kontrolleras i [ma3c-niva45-fem-omraden.test.js](tools/ma3c-niva45-fem-omraden.test.js).
