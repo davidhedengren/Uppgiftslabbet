@@ -8804,8 +8804,9 @@ function svarsradEnhet(x,j,antal){
 function svarsradLang(x,text,del=false){
   /* Hela uppgiften av typen resonemang får skrivrader. En del får dem bara när den ber eleven förklara. */
   if(!del&&['resonemang','manuell'].includes(x?.svarstyp)) return true;
-  /* Inte \b: ö i ”Varför” räknas inte som bokstav i JavaScripts \b. */
-  return /(^|[^\wåäöÅÄÖ])(Förklara|Motivera|Beskriv|Varför|Resonera)/i.test(text||'');
+  /* Hela ord: ”beskriver”, ”förklaras” och ”motiverade” ska inte ge skrivlinjer (Ma1 2.684 ”Vilken formel
+     beskriver linjen?”, 2026-12-15). Inte \b: å, ä och ö räknas inte som bokstäver i JavaScripts \b. */
+  return /(^|[^\wåäöÅÄÖ])(Förklara|Motivera|Beskriv|Varför|Resonera)(?![\wåäöÅÄÖ])/i.test(text||'');
 }
 /* Delar där eleven bara sätter ut eller markerar något i figuren får ingen svarsrad.
    Svarstypen ”figur” räcker inte: den används även för ”bestäm” och ”beskriv”. */

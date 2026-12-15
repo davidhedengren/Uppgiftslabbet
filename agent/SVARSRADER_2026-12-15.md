@@ -23,7 +23,7 @@ med 400 Ma1-uppgifter, övningsblad med facit och prov).
 | a), b) inne i löptexten (”Bestäm exakt a) cos 120°, b) sin 120°”) | märkta rutor ”a) Svar:”, ”b) Svar:” sist |
 | En kort fråga (under 45 tecken) | ruta på samma rad |
 | Övriga frågor | ruta under uppgiften, med cirka 14 mm plats att räkna ovanför |
-| Förklara, motivera, beskriv, varför, eller hela uppgiften av typen resonemang | tre skrivlinjer över hela bredden, den första märkt ”Svar:” |
+| Förklara, motivera, beskriv, varför (hela ord, så att ”Vilken formel beskriver …” får en ruta), eller hela uppgiften av typen resonemang | tre skrivlinjer över hela bredden, den första märkt ”Svar:” |
 | ”Sätt ut …”, ”Markera …”, ”Pricka in …” | ingen svarsrad; eleven svarar i figuren |
 
 Enheten skrivs efter rutan när banken anger den för just den delen (`svarEnhet` som sträng för en fråga, som lista
