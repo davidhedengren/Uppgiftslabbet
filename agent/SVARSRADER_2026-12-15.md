@@ -38,7 +38,8 @@ Svarstypen `figur` styr inte svarsraden, eftersom den även används för ”bes
 - Större text (12,5 pt) och mer luft mellan uppgifterna.
 - Prickade linjer mellan deluppgifterna och streckade linjer mellan uppgifterna.
 - Uppgiftsnumret står i fetstil som vanligt (”1.”), utan ring (användarbeslut 2026-12-15).
-- Fältet ”Namn: ____” står i bladets huvud.
+- Fältet ”Namn: ____” står i bladets huvud. Kursnamn och datum skrivs inte ut (användarbeslut 2026-12-15); klassen står
+  kvar om den är ifylld.
 - Svaret skrivs på en linje, 46 mm lång, med ”Svar:” i fetstil framför. Linjen ersatte en ruta med rundade hörn
   (användarbeslut 2026-12-15). Ordet ”ruta” i tabellen ovan betyder svarslinjen.
 - Allt ritas med ramar och linjer, inte bakgrundsfärg, eftersom webbläsaren normalt inte skriver ut bakgrundsgrafik.

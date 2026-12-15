@@ -5293,6 +5293,8 @@ table.data th,table.data td{border-color:var(--x-line)!important}
 }
 
 .pdf-ovningsmeta .pdf-meta-class:not(:empty)::before,.pdf-ovningsmeta .pdf-meta-date:not(:empty)::before{content:" · ";}
+/* Svarsrader: utan kurs och datum (användarbeslut 2026-12-15) står klassen först, utan punkt framför. */
+.pdf-ovningsmeta .pdf-meta-course:empty+.pdf-meta-class::before{content:none}
 .lr-papper .pdf-ovningsmeta .lr-redigerbar:empty::before{content:attr(data-placeholder);}
 </style>
 
@@ -9010,7 +9012,7 @@ function bladHTML({facit,hjalpmedel=true,totalEndast=false,doljMarke=false,typ=d
       <img src="${LOGO}" alt="Erik Dahlbergsgymnasiet">
       <div>
         <h1 data-doc-field="title">${wordEsc(t)}</h1>
-        <div class="pdf-ovningsmeta"><span class="pdf-meta-course">${wordEsc(kursMeta)}</span><span class="pdf-meta-class" data-doc-field="class">${wordEsc(kl)}</span><span class="pdf-meta-date" data-doc-field="date">${wordEsc(datum)}</span></div>
+        <div class="pdf-ovningsmeta"><span class="pdf-meta-course">${svarsrader?'':wordEsc(kursMeta)}</span><span class="pdf-meta-class" data-doc-field="class">${wordEsc(kl)}</span>${svarsrader?'':`<span class="pdf-meta-date" data-doc-field="date">${wordEsc(datum)}</span>`}</div>
         <div class="pdf-ovningsantal">${bladGrupper().length} uppgifter${totalEndast?` · ${tot} poäng`:''}</div>${svarsrader?'<div class="pdf-namnfalt">Namn:<span></span></div>':''}
       </div>
     </div>`;
@@ -10020,7 +10022,7 @@ async function wordSkapaNativeDocx(rapportera=()=>{}){
         new TableCell({width:{size:82,type:WidthType.PERCENTAGE},borders:noBorder,children:[
           new Paragraph({spacing:{after:45},children:[new TextRun({text:titel,bold:true,size:36,font:'Arial'})]}),
           new Paragraph({spacing:{after:30},children:[new TextRun({
-            text:[AKTIV?AKTIV.titel:'',klass,datum].filter(Boolean).join(' · '),size:19,color:'444444',font:'Arial'
+            text:(svarsrader?[klass]:[AKTIV?AKTIV.titel:'',klass,datum]).filter(Boolean).join(' · '),size:19,color:'444444',font:'Arial'
           })]}),
           new Paragraph({children:[new TextRun({
             text:`${bladGrupper(wordLista).length} uppgifter${totalEndast?` · ${meta.tot} poäng`:''}`,size:18,color:'666666',font:'Arial'

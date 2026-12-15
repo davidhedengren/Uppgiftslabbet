@@ -29,3 +29,9 @@ test('svarsraden ritas som en linje, inte med bakgrundsfärg (skrivs ut utan bak
   assert.doesNotMatch(ruta, /border-radius|border:/);
   assert.doesNotMatch(ruta, /background/);
 });
+
+test('svarsrader: kursnamn och datum skrivs inte ut, och datumfältet finns inte att redigera', () => {
+  assert.match(html, /<span class="pdf-meta-course">\$\{svarsrader\?'':wordEsc\(kursMeta\)\}<\/span>/);
+  assert.match(html, /\$\{svarsrader\?'':`<span class="pdf-meta-date" data-doc-field="date">/);
+  assert.match(html, /\(svarsrader\?\[klass\]:\[AKTIV\?AKTIV\.titel:'',klass,datum\]\)/);
+});
