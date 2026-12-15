@@ -2592,9 +2592,7 @@ body.password-locked > :not(#passwordGate){visibility:hidden}
 .svarsblad .pdf-pu{padding:2mm 0 calc(var(--pdf-uppgiftsutrymme,var(--pdf-basutrymme,9pt)) + 4mm)!important;
   margin:0 0 6mm!important;border-bottom:.8pt dashed #bdbdbd!important}
 .svarsblad .pdf-pu:last-child{border-bottom:none!important}
-.svarsblad .pdf-pu>.pn{display:flex!important;align-items:center;justify-content:center;
-  width:21pt!important;height:21pt;padding:0!important;margin-top:0;border:1.4pt solid #222;border-radius:50%;
-  font:700 11pt/1 Arial,Helvetica,sans-serif!important;color:#111}
+.svarsblad .pdf-pu>.pn{font:700 12.5pt/1.55 Arial,Helvetica,sans-serif!important;color:#111}
 .svarsblad .pdf-deluppgift{margin:0!important;padding:2.5mm 0;border-bottom:.5pt dotted #cfcfcf}
 .svarsblad .pdf-deluppgift:last-child{border-bottom:none}
 .svarsblad .pdf-delbokstav{font:700 12pt Arial,Helvetica,sans-serif}
@@ -9023,7 +9021,7 @@ function bladHTML({facit,hjalpmedel=true,totalEndast=false,doljMarke=false,typ=d
   grupper.forEach((g,n)=>{
     const delar=g.uppgifter.length>1;
     h+=`<div class="pu pdf-pu${delar?' pdf-grupp':''}" data-i="${g.index[0]}">
-      <div class="pn">${n+1}${svarsrader?'':'.'}</div>`;
+      <div class="pn">${n+1}.</div>`;
     if(delar){
       const gemensam=bladGemensamInstruktion(g);
       const sammaVerktyg=g.uppgifter.every(x=>utskriftsVerktyg(x)===utskriftsVerktyg(g.uppgifter[0]));

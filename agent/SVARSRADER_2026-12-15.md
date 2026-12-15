@@ -36,7 +36,7 @@ Svarstypen `figur` styr inte svarsraden, eftersom den även används för ”bes
 
 - Större text (12,5 pt) och mer luft mellan uppgifterna.
 - Prickade linjer mellan deluppgifterna och streckade linjer mellan uppgifterna.
-- Uppgiftsnumret står i en ring utan punkt.
+- Uppgiftsnumret står i fetstil som vanligt (”1.”), utan ring (användarbeslut 2026-12-15).
 - Fältet ”Namn: ____” står i bladets huvud.
 - Svarsrutan är 42 × 10 mm med rundade hörn, och ”Svar:” står i fetstil framför.
 - Allt ritas med ramar och linjer, inte bakgrundsfärg, eftersom webbläsaren normalt inte skriver ut bakgrundsgrafik.
