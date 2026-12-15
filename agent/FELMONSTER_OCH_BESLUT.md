@@ -4061,3 +4061,7 @@ enhetsjämförelse, så ett svar med enheten utskriven underkänns. Skriv enhete
 fysik får aldrig sätta `miniräknare: false` (beslut 2026-10-09). Formatet `grader` ska inte kombineras med
 `svarVardesiffror`, eftersom det rättar med `tolerans` och struntar i värdesiffrorna. Se
 [KVALITETSRAPPORT_2026-12-15.md](KVALITETSRAPPORT_2026-12-15.md).
+
+## Klocksvar rättas som klockslag, 2026-12-15
+
+När svaret är vad en klocka visar ska `rättSvar` vara klockslaget ”hh.mm” med `svarFormat: kort_text` (inte ett tal), så att Kunskapsgymmet godtar 9, 9:00, 09.00 och kl. 9. Felrapport Ma5 2.679 b; samma ändring i 2.679 a, 2.26 och 2.723. Se `agent/FELRAPPORTER_2026-12-15_1351.md`.

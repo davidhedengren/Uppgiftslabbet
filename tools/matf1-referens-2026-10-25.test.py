@@ -13,8 +13,9 @@ for id,f in {'3.353':(2*x-1)*s.exp(x),'3.354':x**3*s.log(x),'3.355':x*x*s.cos(2*
  assert s.simplify(s.diff(parse(q[id]['rättSvar']),x)-f)==0,id
  assert q[id]['svarFormat']=='primitiva'
 assert parse(q['3.357']['rättSvar'])==s.integrate(x*s.cos(x),(x,0,s.pi/2))
-expected={'1.802':math.comb(10,7),'1.803':sum(abs(p.index('A')-p.index('B'))==1 for p in itertools.permutations('ABCDEFG')),'1.807':sum(c[1]==8 for c in itertools.combinations(range(1,41),4)),'1.808':next(i for i in range(10) if math.factorial(i)==120),'2.720':47%6,'2.721':next(a for a in range(20,51) if a%5==2 and a%7==4),'2.722':(-79)%13,'2.723':(17+pow(7,123,24))%24,'2.724':pow(14,37,9),'2.725':(pow(23,42,10)+pow(17,43,10))%10}
+expected={'1.802':math.comb(10,7),'1.803':sum(abs(p.index('A')-p.index('B'))==1 for p in itertools.permutations('ABCDEFG')),'1.807':sum(c[1]==8 for c in itertools.combinations(range(1,41),4)),'1.808':next(i for i in range(10) if math.factorial(i)==120),'2.720':47%6,'2.721':next(a for a in range(20,51) if a%5==2 and a%7==4),'2.722':(-79)%13,'2.723':'%02d.00'%((17+pow(7,123,24))%24),'2.724':pow(14,37,9),'2.725':(pow(23,42,10)+pow(17,43,10))%10}
 assert [a for a in range(20,51) if a%5==2 and a%7==4]==[32]
+# 2.723 rättas sedan 2026-12-15 som klockslag "00.00" (felrapport Ma5 2.679): 0, 00 och 00:00 godtas, 24 inte.
 for id,want in expected.items():assert q[id]['rättSvar']==want,(id,want)
 for id,f in {'1.804':s.factorial(n+2)/s.factorial(n),'1.805':(s.factorial(n+1)-3*s.factorial(n))/s.factorial(n),'1.806':(s.factorial(n+2)+s.factorial(n+1))/s.factorial(n)}.items():
  assert s.simplify(parse(q[id]['rättSvar'])-s.simplify(f))==0,id
