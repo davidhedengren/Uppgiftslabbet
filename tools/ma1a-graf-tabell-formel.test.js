@@ -13,11 +13,20 @@ const answer = n => task(n).rättSvar;
 const rows = html => Array.from(html.matchAll(/<tr>(.*?)<\/tr>/g),
   row=>Array.from(row[1].matchAll(/<td>(.*?)<\/td>/g),cell=>cell[1]==='?'?'?':Number(cell[1].replace('−','-').replace(',','.'))));
 
+// Uppgifter där eleven bestämmer linjens formel flyttades 2026-12-15 till rätt område
+// (tools/ma1-representationer-urval-2026-12-15.py).
+const BLF='bestamma_linjar_funktion', LF='linjara_funktioner';
+const FLYTTADE = Object.fromEntries([
+  ...['665','673','678','684','687','737','742','748','756','757','760','762','753','708','744','743','751','758',
+      '755','763','761','746'].map(n=>[n,BLF]),
+  ...['733','754','764','759'].map(n=>[n,LF]),
+]);
+
 test('Ma1a har egna versioner med hela facit och samma verktyg inom varje uppgift',()=>{
   let svg=0;
   for(const t of tasks){
     assert.deepEqual(t.kurs,['1a'],t.id);
-    assert.equal(t.omr,'representationer');
+    assert.equal(t.omr,FLYTTADE[t.id.slice(2)]||'representationer',t.id);
     assert.doesNotMatch(JSON.stringify(t),/funktionsuttryck/i);
     assert.ok(t.ledtrad && t.s.includes('facit-svar') && t.s.includes('facit-steglista'));
     assert.equal(t.spel,t.självrättning);
