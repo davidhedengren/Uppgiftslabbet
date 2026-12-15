@@ -3,7 +3,7 @@
 Mål: hitta dåliga uppgifter i elevernas svar, utan att vänta på att någon felrapporterar. Det gäller fel i facit,
 otydliga frågor, rättning som underkänner rätta svar och fel nivå.
 
-Status: **förslag, ingenting är kört eller inbyggt.**
+Status: steg 1 är inbyggt 2026-12-15 som adminfliken **Elevsvar** och fungerar när SQL-filen är körd i Supabase. Steg 2 och 3 är förslag.
 
 ## Vad som finns i dag
 
