@@ -1,0 +1,105 @@
+'use strict';
+/* Svarsrader på övningsblad (användarbeslut 2026-12-15).
+   Kör: node tools/svarsrader-2026-12-15.browser.cjs
+   Startar en egen statisk server för repot och kontrollerar svarsraderHTML och bladHTML
+   i riktiga kurser. Se agent/SVARSRADER_2026-12-15.md. */
+const assert = require('node:assert/strict');
+const { chromium } = require('playwright');
+const http = require('http'), fs = require('fs'), path = require('path');
+
+const ROOT = path.join(__dirname, '..');
+const TYP = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml' };
+const srv = http.createServer((q, r) => {
+  let u = decodeURIComponent(q.url.split('?')[0]);
+  if (u.endsWith('/')) u += 'index.html';
+  const p = path.join(ROOT, u);
+  fs.readFile(p, (e, d) => {
+    if (e) { r.writeHead(404); r.end(); return; }
+    r.writeHead(200, { 'Content-Type': TYP[path.extname(p)] || 'application/octet-stream' });
+    r.end(d);
+  });
+});
+
+async function kurs(browser, port, id, fn, arg) {
+  const page = await browser.newPage();
+  await page.route('**/*', r => r.request().url().startsWith('http://127.0.0.1') ? r.continue() : r.abort());
+  await page.goto(`http://127.0.0.1:${port}/?kurs=${id}`);
+  await page.waitForFunction('typeof DB!=="undefined" && DB.bank.length>100', null, { timeout: 60000 });
+  const svar = await page.evaluate(fn, arg);
+  await page.close();
+  return svar;
+}
+
+srv.listen(0, async () => {
+  const port = srv.address().port;
+  const browser = await chromium.launch();
+  try {
+    /* Matematik 1: rätt antal svar, enheter och placering. */
+    const ma1 = await kurs(browser, port, 'ma1', () => {
+      const x = id => DB.bank.find(q => q.id === id);
+      const tolka = id => {
+        const d = document.createElement('div');
+        d.innerHTML = svarsraderHTML(uppgiftsText(x(id)), x(id));
+        return {
+          svar: d.querySelectorAll('.svar').length,
+          rad: d.querySelectorAll('.svarsrad-rad').length,
+          skriv: d.querySelectorAll('.svarsrad-skriv').length,
+          enheter: [...d.querySelectorAll('.svar-enhet')].map(e => e.textContent)
+        };
+      };
+      const fel = [];
+      let n = 0;
+      for (const q of DB.bank) { try { svarsraderHTML(uppgiftsText(q), q); n++; } catch (e) { fel.push(q.id); } }
+      document.getElementById('svarsraderExport').checked = false;
+      state.blad = ['0.02', '0.105'].map(x);
+      const utan = bladHTML({ facit: false, typ: 'ovning' });
+      document.getElementById('svarsraderExport').checked = true;
+      const med = bladHTML({ facit: false, typ: 'ovning' });
+      return {
+        b002: tolka('0.02'), b0105: tolka('0.105'), b037: tolka('0.37'), b031: tolka('0.31'),
+        b102: tolka('1.02'), b0197: tolka('0.197'), fel, n,
+        utan: /class="svar|svarsblad|pdf-namnfalt/.test(utan),
+        med: [/svarsblad/.test(med), /pdf-namnfalt/.test(med), (med.match(/class="svar"/g) || []).length]
+      };
+    });
+    assert.deepEqual(ma1.fel, [], 'svarsraderHTML ska klara alla Ma1-uppgifter');
+    assert.ok(ma1.n > 5000);
+    // 0.02: fyra korta deluppgifter, svaret på samma rad.
+    assert.equal(ma1.b002.svar, 4); assert.equal(ma1.b002.rad, 4);
+    // 0.105: tre långa delar, rutan under, enheter per del.
+    assert.equal(ma1.b0105.svar, 3); assert.equal(ma1.b0105.rad, 0);
+    assert.deepEqual(ma1.b0105.enheter, ['liter', 'km', '']);
+    // 0.37: ”Förklara” ger skrivlinjer.
+    assert.ok(ma1.b037.skriv >= 3);
+    // 0.31: ”Sätt ut … på tallinjen” ger ingen svarsrad.
+    assert.equal(ma1.b031.svar + ma1.b031.skriv, 0);
+    // 1.02: a), b), c) i stycken.
+    assert.equal(ma1.b102.svar, 3);
+    // 0.197: en fråga, en ruta med enheten kr.
+    assert.equal(ma1.b0197.svar, 1); assert.deepEqual(ma1.b0197.enheter, ['kr']);
+    // Utan valet: inget ändras i bladet.
+    assert.equal(ma1.utan, false);
+    assert.deepEqual(ma1.med, [true, true, 7]);
+
+    /* Fysik 1: delar i <ol>, där bokstäverna kommer från stilmallen. */
+    const fy1 = await kurs(browser, port, 'fysik1', () => {
+      const x = id => DB.bank.find(q => q.id === id);
+      const d = document.createElement('div');
+      d.innerHTML = svarsraderHTML(uppgiftsText(x('2.2')), x('2.2'));
+      const e = document.createElement('div');
+      e.innerHTML = svarsraderHTML(uppgiftsText(x('3.4')), x('3.4'));
+      return {
+        li22: [...d.querySelectorAll('ol > li')].map(li => li.querySelectorAll('.svar').length),
+        enh22: [...d.querySelectorAll('.svar-enhet')].map(s => s.textContent),
+        li34: [...e.querySelectorAll('ol > li')].map(li => li.querySelectorAll('.svar,.svarsrad-forsta').length)
+      };
+    });
+    assert.deepEqual(fy1.li22, [1, 1]);
+    assert.deepEqual(fy1.enh22, ['g/cm³', 'g']);
+    assert.deepEqual(fy1.li34, [1, 1, 1, 1]);
+    console.log('svarsrader: ok');
+  } finally {
+    await browser.close();
+    srv.close();
+  }
+});

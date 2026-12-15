@@ -2583,6 +2583,50 @@ body.password-locked > :not(#passwordGate){visibility:hidden}
   text-align:left;
 }
 .pdf-uppgiftstext p{margin:.16em 0!important}
+/* ── Svarsrader (valet ”Svarsrader”, 2026-12-15) ──
+   Ett luftigt övningsblad för elever som tycker att matte är jobbigt: större text,
+   gott om plats att räkna, svarsrutor i samma kolumn till höger och tydliga
+   uppgiftsnummer. Bara linjer och ramar, eftersom bakgrundsfärger inte skrivs ut
+   som standard. Understrecken i texten är till för Word och döljs här. */
+.svarsblad .pdf-uppgiftstext{font-size:12.5pt;line-height:1.55}
+.svarsblad .pdf-pu{padding:2mm 0 calc(var(--pdf-uppgiftsutrymme,var(--pdf-basutrymme,9pt)) + 4mm)!important;
+  margin:0 0 6mm!important;border-bottom:.8pt dashed #bdbdbd!important}
+.svarsblad .pdf-pu:last-child{border-bottom:none!important}
+.svarsblad .pdf-pu>.pn{display:flex!important;align-items:center;justify-content:center;
+  width:21pt!important;height:21pt;padding:0!important;margin-top:0;border:1.4pt solid #222;border-radius:50%;
+  font:700 11pt/1 Arial,Helvetica,sans-serif!important;color:#111}
+.svarsblad .pdf-deluppgift{margin:0!important;padding:2.5mm 0;border-bottom:.5pt dotted #cfcfcf}
+.svarsblad .pdf-deluppgift:last-child{border-bottom:none}
+.svarsblad .pdf-delbokstav{font:700 12pt Arial,Helvetica,sans-serif}
+.svarsblad .pdf-gruppinstruktion{font-size:12.5pt;margin-bottom:1.5mm}
+
+.pdf-uppgiftstext .svar{display:inline-flex;align-items:center;gap:5pt;white-space:nowrap;flex:none;font-size:11.5pt}
+.pdf-uppgiftstext .svar-mellan{display:none}
+.pdf-uppgiftstext .svar-etikett{font-weight:700;color:#222;font-family:Arial,Helvetica,sans-serif}
+.pdf-uppgiftstext .svar-ruta{display:inline-block;width:42mm;height:10mm;border:1.3pt solid #333;border-radius:4pt;
+  color:transparent;overflow:hidden;font-size:1pt;line-height:1}
+.pdf-uppgiftstext .svar-enhet{display:inline-block;min-width:3.4em;color:#222}
+
+/* Svar under uppgiften: luft att räkna i ovanför, rutan till höger. */
+.pdf-uppgiftstext p.svarsrad{display:flex!important;justify-content:flex-end;margin:14mm 0 1.5mm!important}
+/* Mellan två delar: luft och en prickad linje, så att nästa del börjar tydligt. */
+.pdf-uppgiftstext p.svarsrad:not(:last-child){padding-bottom:3.5mm;margin-bottom:3.5mm!important;border-bottom:.5pt dotted #cfcfcf}
+.pdf-uppgiftstext .deluppgifter>div:not(.svarsrad-rad):has(>p.svarsrad){padding:2mm 0;border-bottom:.5pt dotted #cfcfcf}
+.pdf-uppgiftstext .deluppgifter>div:last-child{border-bottom:none!important}
+.pdf-uppgiftstext .deluppgifter>div:has(>p.svarsrad) p.svarsrad{margin:6mm 0 0!important;padding:0;border:none}
+/* Korta frågor och deluppgifter: frågan till vänster, rutan till höger på samma rad. */
+.pdf-uppgiftstext .svarsrad-rad{display:flex!important;align-items:center;gap:8pt;min-height:14mm;
+  margin:0!important;padding:1.5mm 0;border-bottom:.5pt dotted #cfcfcf}
+.pdf-uppgiftstext .svarsrad-rad:last-child{border-bottom:none}
+.pdf-uppgiftstext .svarsrad-fraga{flex:1 1 auto;min-width:0}
+.pdf-uppgiftstext .deluppgifter:has(>.svarsrad-rad){gap:0!important;margin:2mm 0 0!important}
+/* Förklaringar: skrivlinjer över hela bredden. */
+.pdf-uppgiftstext p.svarsrad-skriv{height:9mm;margin:0!important;border-bottom:.8pt solid #8a8a8a;
+  color:transparent;overflow:hidden;white-space:nowrap;display:flex;align-items:flex-end}
+.pdf-uppgiftstext p.svarsrad-forsta{margin-top:5mm!important}
+.pdf-uppgiftstext p.svarsrad-forsta .svar-etikett{color:#222;padding-bottom:1pt}
+.pdf-namnfalt{margin-top:7pt;font:700 11pt Arial,Helvetica,sans-serif;color:#111;display:flex;align-items:flex-end;gap:5pt}
+.pdf-namnfalt span{display:inline-block;width:72mm;border-bottom:1pt solid #222;height:12pt}
 .pdf-uppgiftstext .fig{display:block!important;max-width:100%!important;margin:.45em auto!important}
 .pdf-uppgiftstext svg:not(.fig svg,.katex svg),.pdf-uppgiftstext img:not(.fig img){
   max-width:100%;height:auto
@@ -5683,6 +5727,7 @@ function ulLösenordUpplåst(){
       <label class="växel"><input type="checkbox" id="visaTotalpoangExport"> Bara totalpoäng</label>
       <label class="växel"><input type="checkbox" id="doljNivaExport"> Dölj nivå/poäng</label>
       <label class="växel"><input type="checkbox" id="visaHjälpmedelExport" checked> Hjälpmedelssymbol</label>
+      <label class="växel" title="Eleven skriver bara svaret: en rad Svar: ____ efter varje uppgift och varje a), b), c)"><input type="checkbox" id="svarsraderExport"> Svarsrader</label>
       <div class="exportrad">
         <button class="knapp primär" id="expPdf">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V4h12v5M6 18H4v-6h16v6h-2M8 14h8v7H8z"/></svg>
@@ -6115,6 +6160,7 @@ function sparInstallningar(){
     totalPointsOnly:Boolean($('#visaTotalpoangExport')?.checked),
     hideTaskLevel:Boolean($('#doljNivaExport')?.checked),
     showAidSymbols:Boolean($('#visaHjälpmedelExport')?.checked),
+    answerLines:Boolean($('#svarsraderExport')?.checked),
     showPoints:Boolean(state.visaPoäng),
     examParts:(typeof PROVDELAR!=='undefined'
       ? PROVDELAR.map(x=>({digitala:Boolean(x.digitala),text:x.text??null}))
@@ -6402,6 +6448,7 @@ function sparAppliceraInstallningar(d){
   if($('#visaTotalpoangExport')) $('#visaTotalpoangExport').checked=Boolean(st.totalPointsOnly);
   if($('#doljNivaExport')) $('#doljNivaExport').checked=Boolean(st.hideTaskLevel);
   if($('#visaHjälpmedelExport')) $('#visaHjälpmedelExport').checked=st.showAidSymbols!==false;
+  if($('#svarsraderExport')) $('#svarsraderExport').checked=Boolean(st.answerLines);
   state.visaPoäng=Boolean(st.showPoints); if($('#visaPoäng')) $('#visaPoäng').checked=state.visaPoäng;
   if(typeof provLaddaDelar==='function'){
     /* Äldre sparningar saknar examParts. Om uppgifterna ändå har fått en
@@ -8737,7 +8784,187 @@ function uppdateraDokumentidentitet(){
   }
 }
 
-function bladHTML({facit,hjalpmedel=true,totalEndast=false,doljMarke=false,typ=dokumentTyp()}){
+/* ── Svarsrader: traditionellt övningsblad där eleven bara skriver svaret ──
+   Valet ”Svarsrader” lägger en rad ”Svar: ______” efter varje uppgift och
+   varje a), b), c) på det utskrivna bladet (PDF och Word). Uppgiftstexten
+   ändras inte i banken, bara i utskriften. Korta delar i en lista av
+   deluppgifter får raden på samma rad som uttrycket. Uppgifter där eleven
+   ska förklara får två extra skrivrader. Enheten skrivs efter raden när
+   banken anger den för just den delen (användarbeslut 2026-12-15). */
+const SVARSRAD_LINJE='_'.repeat(22);
+const SVARSRAD_SKRIV='_'.repeat(50);
+function svarsraderPa(){ return Boolean(document.getElementById('svarsraderExport')?.checked); }
+function svarsradEnhet(x,j,antal){
+  const e=x?.svarEnhet;
+  let v='';
+  if(Array.isArray(e)) v=e.length===antal?(e[j]||''):'';
+  else if(antal===1&&typeof e==='string') v=e;
+  if(!v&&antal>1) v=x?.spelDelar?.[j]?.svarEnhet||'';
+  if(Array.isArray(v)) v='';
+  return String(v||'').trim();
+}
+function svarsradLang(x,text,del=false){
+  /* Hela uppgiften av typen resonemang får skrivrader. En del får dem bara när den ber eleven förklara. */
+  if(!del&&['resonemang','manuell'].includes(x?.svarstyp)) return true;
+  /* Inte \b: ö i ”Varför” räknas inte som bokstav i JavaScripts \b. */
+  return /(^|[^\wåäöÅÄÖ])(Förklara|Motivera|Beskriv|Varför|Resonera)/i.test(text||'');
+}
+/* Delar där eleven bara sätter ut eller markerar något i figuren får ingen svarsrad.
+   Svarstypen ”figur” räcker inte: den används även för ”bestäm” och ”beskriv”. */
+function svarsradRitas(x,text){
+  return /^(Sätt ut|Markera|Pricka in)\b/.test(String(text||'').trim());
+}
+/* Svaret: ”Svar” + en ruta att skriva i + enheten. I PDF:en ritas rutan av CSS
+   (understrecken blir osynliga). Word läser inte utskriftens CSS och visar
+   understrecken som en skrivlinje, med mellanrum framför (.svar-mellan). */
+function svarsradSvar(doc,enhet,etikett=''){
+  const s=doc.createElement('span');
+  s.className='svar';
+  const del=(k,t)=>{ const e=doc.createElement('span'); e.className=k; e.textContent=t; s.appendChild(e); };
+  del('svar-mellan','\u2003\u2003');
+  del('svar-etikett',(etikett?etikett+' ':'')+'Svar:');
+  del('svar-ruta',' '+SVARSRAD_LINJE+' ');
+  del('svar-enhet',enhet||'');
+  return s;
+}
+function svarsradInline(doc,el,enhet){
+  const fraga=doc.createElement('span');
+  fraga.className='svarsrad-fraga';
+  while(el.firstChild) fraga.appendChild(el.firstChild);
+  el.classList.add('svarsrad-rad');
+  el.append(fraga,svarsradSvar(doc,enhet));
+}
+function svarsradBlock(doc,enhet,lang,etikett=''){
+  const p=doc.createElement('p');
+  if(!lang){
+    p.className='svarsrad';
+    p.appendChild(svarsradSvar(doc,enhet,etikett));
+    return [p];
+  }
+  /* Förklaringar: tre skrivlinjer över hela bredden, den första märkt ”Svar:”. */
+  p.className='svarsrad-skriv svarsrad-forsta';
+  const e=doc.createElement('span');
+  e.className='svar-etikett';
+  e.textContent=(etikett?etikett+' ':'')+'Svar: ';
+  p.append(e,doc.createTextNode(SVARSRAD_SKRIV.slice(8)));
+  return [p,...[0,1].map(()=>{
+    const r=doc.createElement('p');
+    r.className='svarsrad-skriv';
+    r.textContent=SVARSRAD_SKRIV;
+    return r;
+  })];
+}
+function svarsraderHTML(html,x){
+  const doc=new DOMParser().parseFromString('<div id="svarsrot">'+(html||'')+'</div>','text/html');
+  const rot=doc.getElementById('svarsrot');
+  const delstart=/^\s*([a-h])\)/;
+  const bokstav=el=>(delstart.exec(el.textContent||'')||[])[1]||'';
+  const iOrdning=lista=>lista.length>1&&lista.every((el,j)=>bokstav(el)==='abcdefgh'[j]);
+
+  /* 0. Delar i samma stycke, åtskilda med <br> (”a) …<br>b) …”), blir egna stycken. */
+  rot.querySelectorAll('p').forEach(p=>{
+    if(p.closest('.fig,svg')||!/<br/i.test(p.innerHTML)) return;
+    const grupper=[];
+    p.innerHTML.split(/<br\s*\/?>/i).forEach(bit=>{
+      const tmp=doc.createElement('div');
+      tmp.innerHTML=bit;
+      if(!grupper.length||delstart.test(tmp.textContent||'')) grupper.push([bit]);
+      else grupper.at(-1).push(bit);
+    });
+    if(grupper.filter(g=>{const t=doc.createElement('div');t.innerHTML=g[0];return delstart.test(t.textContent||'');}).length<2) return;
+    grupper.forEach(g=>{
+      const ny=doc.createElement('p');
+      ny.innerHTML=g.join('<br>').replace(/^(\s*<span[^>]*aria-hidden[^>]*><\/span>)+/i,'');
+      p.parentNode.insertBefore(ny,p);
+    });
+    p.remove();
+  });
+
+  /* 1. Lista av korta deluppgifter (div.deluppgifter): svaret på samma rad. */
+  const lista=rot.querySelector('.deluppgifter');
+  const listdelar=lista?[...lista.children].filter(el=>bokstav(el)):[];
+  if(iOrdning(listdelar)){
+    listdelar.forEach((el,j)=>{
+      const enhet=svarsradEnhet(x,j,listdelar.length);
+      if(svarsradRitas(x,el.textContent.replace(/^\s*[a-h]\)\s*/,''))) return;
+      const lang=svarsradLang(x,el.textContent,true);
+      /* Långa delfrågor får rutan under sig, annars trycks texten ihop bredvid rutan. */
+      if(lang||(el.textContent||'').length>45||el.querySelector('svg,img,.fig')){
+        /* Frågan i ett eget stycke: Word bryter annars isär text och formler när
+           ett block blandar löptext och stycken. */
+        if(![...el.children].some(c=>/^(P|DIV|UL|OL|TABLE)$/.test(c.tagName))){
+          const f=doc.createElement('p');
+          while(el.firstChild) f.appendChild(el.firstChild);
+          el.appendChild(f);
+        }
+        el.append(...svarsradBlock(doc,enhet,lang));
+        return;
+      }
+      svarsradInline(doc,el,enhet);
+    });
+    return rot.innerHTML;
+  }
+
+  /* 1b. Numrerad lista (<ol>), där a), b), c) skrivs av stilmallen (vanligt i fysik). */
+  const ol=[...rot.children].filter(el=>el.tagName==='OL').at(-1);
+  const punkter=ol?[...ol.children].filter(el=>el.tagName==='LI'):[];
+  if(punkter.length>1&&!punkter.some(bokstav)){
+    punkter.forEach((li,j)=>{
+      if(svarsradRitas(x,li.textContent)) return;
+      const enhet=svarsradEnhet(x,j,punkter.length),lang=svarsradLang(x,li.textContent,true);
+      /* Alltid under delen, med plats att räkna ovanför (fysikdelar kräver uträkning). */
+      li.append(...svarsradBlock(doc,enhet,lang));
+    });
+    return rot.innerHTML;
+  }
+
+  /* 2. Delar som börjar med a), b), c) i stycken: raden läggs före nästa del
+        och sist för den sista delen, så att figurer och följdtext i en del
+        står kvar ovanför delens svarsrad. */
+  const kandidater=[...rot.querySelectorAll('p,div,li')].filter(el=>bokstav(el)
+    &&!el.closest('.fig,svg')&&!el.parentElement.closest('p,li')
+    &&![...el.querySelectorAll('p,div,li')].some(bokstav));
+  /* Ett nytt stycke med samma bokstav (”d) Välj bäst förklaring:”) hör till samma del. */
+  const startDelar=kandidater.filter(el=>!kandidater.some(o=>o!==el&&o.contains(el)))
+    .filter((el,j,l)=>j===0||bokstav(el)!==bokstav(l[j-1]));
+  if(iOrdning(startDelar)&&startDelar.every(el=>el.parentElement===startDelar[0].parentElement)){
+    const n=startDelar.length,foralder=startDelar[0].parentElement;
+    startDelar.forEach((el,j)=>{
+      const slut=j+1<n?startDelar[j+1]:null;
+      let text='';
+      for(let nod=el;nod&&nod!==slut;nod=nod.nextSibling) text+=nod.textContent||'';
+      if(svarsradRitas(x,el.textContent.replace(/^\s*[a-h]\)\s*/,''))) return;
+      const block=svarsradBlock(doc,svarsradEnhet(x,j,n),svarsradLang(x,text,true));
+      block.forEach(b=>foralder.insertBefore(b,slut));
+    });
+    return rot.innerHTML;
+  }
+
+  /* 2b. a), b), c) inne i löptexten (”Bestäm exakt a) cos 120°, b) sin 120°.”): märkta rader sist. */
+  const kopia=rot.cloneNode(true);
+  kopia.querySelectorAll('svg,.fig').forEach(el=>el.remove());
+  const iText=[...(kopia.textContent||'').matchAll(/(?:^|[\s>.:,?])([a-h])\)/g)].map(m=>m[1]);
+  let antalText=0;
+  while(iText.includes('abcdefgh'[antalText])) antalText++;
+  if(antalText>1){
+    for(let j=0;j<antalText;j++){
+      rot.append(...svarsradBlock(doc,svarsradEnhet(x,j,antalText),false,'abcdefgh'[j]+')'));
+    }
+    return rot.innerHTML;
+  }
+
+  /* 3. En enda fråga. Ett kort stycke utan figur får svaret på samma rad. */
+  const enhet=svarsradEnhet(x,0,1),lang=svarsradLang(x,rot.textContent);
+  if(svarsradRitas(x,[...rot.children].at(-1)?.textContent)||svarsradRitas(x,rot.textContent)) return rot.innerHTML;
+  const block=[...rot.children];
+  if(!lang&&block.length===1&&block[0].tagName==='P'&&!block[0].querySelector('svg,img,.fig')
+    &&(block[0].textContent||'').length<45){
+    svarsradInline(doc,block[0],enhet);
+  }else rot.append(...svarsradBlock(doc,enhet,lang));
+  return rot.innerHTML;
+}
+
+function bladHTML({facit,hjalpmedel=true,totalEndast=false,doljMarke=false,typ=dokumentTyp(),svarsrader=typeof svarsraderPa==='function'&&svarsraderPa()}){
   const grupper=bladGrupper();
   const fallback=typ==='prov'?'Prov':'Övningsblad';
   const t=$('#bTitel').value||fallback, kl=$('#bKlass').value, da=$('#bDatum').value;
@@ -8774,13 +9001,14 @@ function bladHTML({facit,hjalpmedel=true,totalEndast=false,doljMarke=false,typ=d
       <div>
         <h1 data-doc-field="title">${wordEsc(t)}</h1>
         <div class="pdf-ovningsmeta"><span class="pdf-meta-course">${wordEsc(kursMeta)}</span><span class="pdf-meta-class" data-doc-field="class">${wordEsc(kl)}</span><span class="pdf-meta-date" data-doc-field="date">${wordEsc(datum)}</span></div>
-        <div class="pdf-ovningsantal">${bladGrupper().length} uppgifter${totalEndast?` · ${tot} poäng`:''}</div>
+        <div class="pdf-ovningsantal">${bladGrupper().length} uppgifter${totalEndast?` · ${tot} poäng`:''}</div>${svarsrader?'<div class="pdf-namnfalt">Namn:<span></span></div>':''}
       </div>
     </div>`;
   }
 
-  h+=`<div class="pdf-uppgifter">`;
+  h+=`<div class="pdf-uppgifter${svarsrader?' svarsblad':''}">`;
   const uppgiftsHTML=(x,visaVerktyg=true,text=uppgiftsText(x))=>{
+    if(svarsrader) text=svarsraderHTML(text,x);
     const verktyg=hjalpmedel&&visaVerktyg?utskriftsVerktyg(x):'';
     const marke=doljMarke
       ? ''
@@ -8795,7 +9023,7 @@ function bladHTML({facit,hjalpmedel=true,totalEndast=false,doljMarke=false,typ=d
   grupper.forEach((g,n)=>{
     const delar=g.uppgifter.length>1;
     h+=`<div class="pu pdf-pu${delar?' pdf-grupp':''}" data-i="${g.index[0]}">
-      <div class="pn">${n+1}.</div>`;
+      <div class="pn">${n+1}${svarsrader?'':'.'}</div>`;
     if(delar){
       const gemensam=bladGemensamInstruktion(g);
       const sammaVerktyg=g.uppgifter.every(x=>utskriftsVerktyg(x)===utskriftsVerktyg(g.uppgifter[0]));
@@ -9660,6 +9888,7 @@ async function wordSkapaNativeDocx(rapportera=()=>{}){
   const doljMarke=$('#doljNivaExport').checked;
   const hjalpmedel=$('#visaHjälpmedelExport').checked;
   const facit=$('#taMedFacit').checked;
+  const svarsrader=svarsraderPa();
   const titel=($('#bTitel').value||(typ==='prov'?'Prov':'Övningsblad')).trim();
   const klass=($('#bKlass').value||'').trim();
   const datum=wordDatum($('#bDatum').value);
@@ -9785,7 +10014,11 @@ async function wordSkapaNativeDocx(rapportera=()=>{}){
           })]}),
           new Paragraph({children:[new TextRun({
             text:`${bladGrupper(wordLista).length} uppgifter${totalEndast?` · ${meta.tot} poäng`:''}`,size:18,color:'666666',font:'Arial'
-          })]})
+          })]}),
+          ...(svarsrader?[new Paragraph({spacing:{before:120},children:[
+            new TextRun({text:'Namn: ',bold:true,size:22,font:'Arial'}),
+            new TextRun({text:'______________________________',size:22,font:'Arial'})
+          ]})]:[])
         ]})
       ]})]
     }));
@@ -9802,7 +10035,12 @@ async function wordSkapaNativeDocx(rapportera=()=>{}){
     const nummer=wordNummer[i],grupperad=Boolean(nummer.del);
     const sistaDel=i===nummer.grupp.index.at(-1);
     const gemensam=wordInstruktioner.get(nummer.grupp.index[0]);
-    const taskHTML=gemensam?gemensam.texter[nummer.grupp.index.indexOf(i)]:uppgiftsText(x);
+    const taskHTML0=gemensam?gemensam.texter[nummer.grupp.index.indexOf(i)]:uppgiftsText(x);
+    /* Word: listan plattas till stycken (a) …) så att varje svar blir ett eget stycke,
+       och en tom rad före svaret ger plats att räkna. */
+    const taskHTML=svarsrader
+      ?plattaListor(svarsraderHTML(taskHTML0,x)).replace(/<p class="svarsrad">/g,'<p>&nbsp;</p><p class="svarsrad">')
+      :taskHTML0;
     if(typ==='prov'){
       const d=provDelIndex(x);
       if(d!==senasteDel){
@@ -10033,7 +10271,7 @@ function uppdateraDokumenttyp(){
 }
 $('#bladTyp').addEventListener('change',uppdateraDokumenttyp);
 
-['visaTotalpoangExport','doljNivaExport','visaHjälpmedelExport'].forEach(id=>{
+['visaTotalpoangExport','doljNivaExport','visaHjälpmedelExport','svarsraderExport'].forEach(id=>{
   document.getElementById(id)?.addEventListener('change',()=>{
     if(!document.getElementById('layoutred')?.hidden && typeof layoutRita==='function') layoutRita();
   });
@@ -10171,7 +10409,7 @@ function initSparaLaddaUI(){
     sparNyttDokument();
   });
 
-  ['bTitel','bKlass','bDatum','bladTyp','antalProvdelar','taMedFacit','visaTotalpoangExport','doljNivaExport','visaHjälpmedelExport'].forEach(id=>{
+  ['bTitel','bKlass','bDatum','bladTyp','antalProvdelar','taMedFacit','visaTotalpoangExport','doljNivaExport','visaHjälpmedelExport','svarsraderExport'].forEach(id=>{
     const el=$('#'+id);
     if(!el) return;
     el.addEventListener(el.matches('input[type="checkbox"],select')?'change':'input',sparSchemalaggAutospar);
