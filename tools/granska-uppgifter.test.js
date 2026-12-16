@@ -168,3 +168,60 @@ test('Verktygsvalidering använder delkortens uttryckliga flaggor och annars arv
  const inherited=granskaBank('test.js',[uppgift({geogebra:true,miniräknare:false,spelDelar:[{t:'A',s:'Svar'},{t:'B',s:'Svar',miniräknare:true}]})],projektrot,struktur);
  assert.deepEqual(inherited.fynd.filter(f=>f.kod==='GEOGEBRA_REQUIRES_CALCULATOR').map(f=>f.delIndex||0),[0,1]);
 });
+
+/* Kvalitetslyftet fas 1 (2026-12-16): nya kontroller flaggar bara (INFO) och ändrar aldrig något. */
+const KPI = (pris, fore, nu) => `<p>En vara kostade ${pris} kr när KPI var ${fore}. Nu är KPI ${nu}. Vad borde varan kosta nu om priset har följt KPI?</p>`;
+
+test('mallserie: minst tre långa uppgifter i samma område med samma text utan tal', () => {
+  const tre = [uppgift({id:'3.459',t:KPI(250,100,118)}), uppgift({id:'3.460',t:KPI(480,160,200)}), uppgift({id:'3.461',t:KPI('1 200',300,325)})];
+  const r = granskaBank('test.js', tre, projektrot, struktur);
+  const f = r.fynd.filter((x) => x.kod === 'TEMPLATE_SERIES');
+  assert.equal(f.length, 1);
+  assert.equal(f[0].allvar, 'INFO');
+  assert.deepEqual(f[0].relateradeId, ['3.459','3.460','3.461']);
+  // Två räcker inte, och olika områden räknas för sig.
+  assert.ok(!harKod(granskaBank('test.js', tre.slice(0,2), projektrot, struktur), 'TEMPLATE_SERIES'));
+  const struktur2 = {...struktur, omr:{'1':{algebra:'A', annat:'B'}}, spar:{'1':{algebra:['1c'], annat:['1c']}}};
+  assert.ok(!harKod(granskaBank('test.js', [tre[0], tre[1], {...tre[2], omr:'annat'}], projektrot, struktur2), 'TEMPLATE_SERIES'));
+  // Korta texter och texter med tabell eller figur ingår inte (användarens mått).
+  const kort = [1,2,3].map((n) => uppgift({id:`k${n}`, t:`<p>Beräkna ${n} + ${n+1}.</p>`}));
+  assert.ok(!harKod(granskaBank('test.js', kort, projektrot, struktur), 'TEMPLATE_SERIES'));
+  const tabell = tre.map((u) => ({...u, t:`${u.t}<table><tr><td>1</td></tr></table>`}));
+  assert.ok(!harKod(granskaBank('test.js', tabell, projektrot, struktur), 'TEMPLATE_SERIES'));
+});
+
+test('samma inledning många gånger i ett område flaggas, men inte vanliga instruktioner', () => {
+  const fn = (n) => uppgift({id:`1.${n}`, t:`<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2+${n}x\\). Bestäm \\(f'(${n})\\).</p>`});
+  const bank = [...Array.from({length:8}, (_, i) => fn(i+1)), ...Array.from({length:20}, (_, i) => uppgift({id:`2.${i}`, t:`<p>Hur stor är arean av en kvadrat med sidan ${i+3} cm?</p>`}))];
+  const r = granskaBank('test.js', bank, projektrot, struktur);
+  const f = r.fynd.filter((x) => x.kod === 'REPEATED_OPENING');
+  assert.ok(f.some((x) => x.inledning === 'för funktionen § gäller' && x.antal === 8 && x.allvar === 'INFO'));
+  // Färre än 8 flaggas inte.
+  assert.ok(!granskaBank('test.js', bank.slice(1), projektrot, struktur).fynd.some((x) => x.kod === 'REPEATED_OPENING' && x.inledning.startsWith('för funktionen')));
+  // "Lös ekvationen …" är prov- och NP-språk och flaggas inte.
+  const los = Array.from({length:12}, (_, i) => uppgift({id:`3.${i}`, t:`<p>Lös ekvationen \\(x+${i}=${2*i}\\) och kontrollera svaret.</p>`}));
+  assert.ok(!harKod(granskaBank('test.js', los, projektrot, struktur), 'REPEATED_OPENING'));
+});
+
+test('generisk återkoppling och felaktiga alternativ utan kommentar flaggas', () => {
+  const del = {etikett:'c', fraga:'<p>Vad händer med temperaturen?</p>', s:'<p>Svar</p>', svarstyp:'alternativ', alternativ:[
+    {txt:'Kylskåpet tillför värme till rummet.', ratt:true, kommentar:'Se förklaringen i facit.'},
+    {txt:'Kylskåpet kyler hela rummet.', ratt:false, kommentar:'Pröva sambandet för de givna villkoren.'},
+    {txt:'Rummets energi påverkas inte.', ratt:false, kommentar:''}]};
+  const r = granskaBank('test.js', [uppgift({id:'8.5', spelDelning:'deluppgifter', spelIntro:'<p>Ett kylskåp.</p>', spelDelar:[del]})], projektrot, struktur);
+  const g = r.fynd.find((x) => x.kod === 'GENERIC_FEEDBACK');
+  assert.equal(g.allvar, 'INFO'); assert.equal(g.antal, 2);
+  const m = r.fynd.find((x) => x.kod === 'MISSING_FEEDBACK');
+  assert.equal(m.allvar, 'INFO'); assert.equal(m.antal, 1);
+  // En kommentar som utgår från just det svaret flaggas inte.
+  const bra = {...del, alternativ:[{txt:'Värme', ratt:true, kommentar:'Ja. Kylskåpets baksida avger både den värme som tas från luften och elenergin.'}, {txt:'Kallare', ratt:false, kommentar:'Luften som strömmar ut är kall, men vart tar värmen vägen?'}]};
+  const r2 = granskaBank('test.js', [uppgift({id:'8.5', spelDelning:'deluppgifter', spelIntro:'<p>Ett kylskåp.</p>', spelDelar:[bra]})], projektrot, struktur);
+  assert.ok(!harKod(r2, 'GENERIC_FEEDBACK')); assert.ok(!harKod(r2, 'MISSING_FEEDBACK'));
+});
+
+test('de nya kvalitetskontrollerna ger aldrig ERROR eller WARNING', () => {
+  const bank = [uppgift({id:'1',t:KPI(250,100,118)}), uppgift({id:'2',t:KPI(480,160,200)}), uppgift({id:'3',t:KPI(36,120,150)})];
+  const r = granskaBank('test.js', bank, projektrot, struktur);
+  for (const f of r.fynd.filter((x) => ['TEMPLATE_SERIES','REPEATED_OPENING','GENERIC_FEEDBACK','MISSING_FEEDBACK'].includes(x.kod))) assert.equal(f.allvar, 'INFO');
+  assert.deepEqual(felkoder(r), []);
+});

@@ -4077,3 +4077,7 @@ I 4.671 såg repet ut att sluta vid personens huvud. Visa händerna på repet, t
 ## Ma1a · Tabeller utan klassen data
 
 I 2.550–2.552 fanns en komplett värdetabell i banken. Utan stil för `prov-flodestabell` flöt cellerna ihop. Ge även äldre tabeller i uppgifter och facit cellkanter och luft. Behåll radetiketter, enheter och eventuell tabellrubrik i utskrift och Word. Prova att ändra texten före tabellen, spara och kontrollera att både tabellen och efterföljande deluppgifter är kvar. I textredigeraren står en markör som `[[Tabell 1]]` för den ursprungliga tabellen.
+
+## Mallserier, upprepade inledningar och generisk återkoppling, 2026-12-16
+
+Kvalitetslyftet fas 1. Samma text med nya tal i minst tre uppgifter i ett område (`TEMPLATE_SERIES`), samma inledning i många uppgifter i ett område (`REPEATED_OPENING`, till exempel ”För funktionen f gäller att …”) och generiska flervalskommentarer (`GENERIC_FEEDBACK`, till exempel ”Pröva sambandet för de givna villkoren.” och ”Se förklaringen i facit.”) flaggas av `tools/granska-uppgifter.js` som INFO. Fynden är skäl att läsa serien tillsammans, aldrig att massändra. Ny text får inte skapa nya sådana fynd. Variantnyckeln (`tools/variantnyckel.js`) räknas ur texten och sparas inte i bankerna. Se `agent/KVALITETSLYFT_FAS1_2026-12-16.md` och testerna `tools/variantnyckel.test.js` och `tools/granska-uppgifter.test.js`.

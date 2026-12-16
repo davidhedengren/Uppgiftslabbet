@@ -4,6 +4,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const vm = require('node:vm');
+const Variantnyckel = require('./variantnyckel.js');
 
 const GILTIGA_NIVAER = new Set(['G', 'E', 'C', 'A']);
 const GILTIGA_FORMAGOR = new Set(['begrepp', 'procedur', 'resonemang', 'modellering', 'problemlösning', 'problemlosning']);
@@ -146,6 +147,90 @@ function kontrolleraTextdubbletter(bank, resultat) {
   for (const poster of mallar.values()) if (poster.length > 1 && new Set(poster.map((x) => x.ren)).size > 1) laggTill(resultat, 'INFO', 'VERY_SIMILAR_TEXT', poster[0], `Mycket lik textmall (främst tal skiljer) delas av ${poster.map((x) => x.id).join(', ')}.`, { relateradeId: poster.map((x) => x.id) });
 }
 
+/* Kvalitetslyftet fas 1 (2026-12-16): kontroller som bara flaggar (INFO) och aldrig ändrar något.
+   Heuristiska fynd är skäl att läsa uppgifterna tillsammans, inte bevis för att de måste skrivas om. */
+
+/* Mallserie: minst tre uppgifter i samma område vars huvudtext (minst 90 tecken, ingen tabell eller
+   figur) är likadan när talen ersatts med #. Samma mått som användarens granskning 2026-12-16. */
+function kontrolleraMallserier(bank, resultat) {
+  const index = new Map(bank.map((u, i) => [u, i]));
+  for (const g of Variantnyckel.mallserier(bank)) {
+    const ids = g.uppgifter.map((u) => String(u.id));
+    laggTill(resultat, 'INFO', 'TEMPLATE_SERIES', kortUppgift(g.uppgifter[0], index.get(g.uppgifter[0])),
+      `Mallserie i ${g.omr}: ${ids.length} uppgifter har samma text när talen bortses från (${ids.join(', ')}). Läs dem tillsammans och variera vad eleven gör.`,
+      { relateradeId: ids, omr: g.omr, variantnyckel: g.nyckel });
+  }
+}
+
+/* Samma inledning många gånger inom ett område, till exempel "För funktionen f gäller att …".
+   Inledningen är de fyra första orden med matematik som § och tal som #. Inledningar som börjar
+   med en vanlig instruktion (Lös, Beräkna, Bestäm …) räknas inte, eftersom de är prov- och
+   NP-språk. Flaggas när minst INLEDNING_MINSTA_ANTAL uppgifter och minst INLEDNING_MINSTA_ANDEL
+   av områdets uppgifter delar inledningen. */
+const INLEDNING_MINSTA_ANTAL = 8;
+const INLEDNING_MINSTA_ANDEL = 0.2;
+const STANDARDINSTRUKTIONER = new Set(['lös', 'beräkna', 'bestäm', 'förenkla', 'derivera', 'integrera', 'faktorisera', 'bryt', 'ange', 'rita', 'utveckla', 'skriv', 'gör', 'avgör', 'visa', 'undersök', 'omvandla', 'avrunda', 'uttryck', 'välj', 'markera', 'para', 'sortera', 'förklara', 'motivera', 'kontrollera', 'tolka', 'teckna', 'multiplicera', 'dividera', 'addera', 'subtrahera', 'konstruera', 'räkna']);
+/* Inledningar som användaren uttryckligen har bestämt (CLAUDE.md, AI-banken 2026-12-01): en mening om sökmetoden,
+   till exempel "Spelträdet söks igenom med minimax." De flaggas inte. */
+const BESLUTADE_INLEDNINGAR = [/^(?:labyrinten|trädet|spelträdet|grafen|kartan) söks igenom med$/];
+function upprepadeInledningar(bank) {
+  const perOmr = new Map(), antalPerOmr = new Map();
+  (Array.isArray(bank) ? bank : []).forEach((u, index) => {
+    if (!arObjekt(u) || !textFinns(u.t)) return;
+    antalPerOmr.set(u.omr, (antalPerOmr.get(u.omr) || 0) + 1);
+    const ord = Variantnyckel.inledning(u.t, 4);
+    if (ord.length < 4 || ord.filter((o) => /^[a-zåäöéü]{2,}$/.test(o)).length < 3 || STANDARDINSTRUKTIONER.has(ord[0])) return;
+    if (BESLUTADE_INLEDNINGAR.some((r) => r.test(ord.join(' ')))) return;
+    const k = `${u.omr}\u0000${ord.join(' ')}`;
+    if (!perOmr.has(k)) perOmr.set(k, []);
+    perOmr.get(k).push(kortUppgift(u, index));
+  });
+  const ut = [];
+  for (const [k, poster] of perOmr) {
+    const [omr, inledning] = k.split('\u0000'), totalt = antalPerOmr.get(omr) || 1;
+    if (poster.length < INLEDNING_MINSTA_ANTAL || poster.length / totalt < INLEDNING_MINSTA_ANDEL) continue;
+    ut.push({ omr, inledning, poster, antalIOmradet: totalt });
+  }
+  return ut;
+}
+function kontrolleraInledningar(bank, resultat) {
+  for (const { omr, inledning: inl, poster, antalIOmradet: totalt } of upprepadeInledningar(bank))
+    laggTill(resultat, 'INFO', 'REPEATED_OPENING', poster[0],
+      `${poster.length} av ${totalt} uppgifter i ${omr} börjar med ”${inl} …” (§ = matematik, # = tal). Läs 10–15 närliggande uppgifter och variera inledningen där den inte behövs.`,
+      { relateradeId: poster.map((p) => p.id), omr, inledning: inl, antal: poster.length, antalIOmradet: totalt });
+}
+
+/* Generisk återkoppling i flervalens kommentarer. Listan gäller kommentarer som skulle passa på
+   nästan vilket kort som helst. En tom kommentar på ett felaktigt alternativ flaggas separat. */
+const GENERISKA_KOMMENTARER = [
+  /^pröva sambandet för de givna villkoren\.?$/i,
+  /^(?:se|jämför med) förklaringen i facit\.?$/i,
+  /^följ potentialskillnaden och använd de givna värdena\.?$/i,
+  /^kontrollera högerhandsregeln igen\.?$/i,
+  /^kontrollera laddningarnas tecken\.?$/i,
+  /^det är tvärtom\.?$/i,
+  /^(?:rätt|fel|detta stämmer|det stämmer|stämmer inte|tänk (?:om|igen|noga))\.?!?$/i,
+];
+const generiskKommentar = (k) => { const t = Variantnyckel.renText(k); return GENERISKA_KOMMENTARER.some((r) => r.test(t)); };
+function kontrolleraAterkoppling(u, kort, resultat) {
+  const listor = [];
+  if (Array.isArray(u.alternativ)) listor.push(['huvuduppgiften', u.alternativ]);
+  if (Array.isArray(u.spelDelar)) u.spelDelar.forEach((d, i) => { if (arObjekt(d) && Array.isArray(d.alternativ)) listor.push([`del ${d.etikett || String.fromCharCode(97 + i)}`, d.alternativ]); });
+  const generiska = [], tomma = [];
+  for (const [var_, alt] of listor) for (const a of alt) {
+    if (!arObjekt(a)) continue;
+    const ratt = a.ratt === true || a.rätt === true || a.correct === true;
+    const k = typeof a.kommentar === 'string' ? a.kommentar.trim() : '';
+    if (k && generiskKommentar(k)) generiska.push(`${var_}: ${ratt ? 'rätt' : 'fel'} alternativ ”${Variantnyckel.renText(k)}”`);
+    else if (!k && !ratt) tomma.push(var_);
+  }
+  if (generiska.length) laggTill(resultat, 'INFO', 'GENERIC_FEEDBACK', kort,
+    `${generiska.length} flervalskommentarer är generiska: ${[...new Set(generiska)].join('; ')}. Skriv en förklaring som utgår från just det svaret.`,
+    { antal: generiska.length });
+  if (tomma.length) laggTill(resultat, 'INFO', 'MISSING_FEEDBACK', kort,
+    `${tomma.length} felaktiga alternativ saknar kommentar (${[...new Set(tomma)].join(', ')}).`, { antal: tomma.length });
+}
+
 function granskaBank(filnamn, bank, projektrot, struktur = null) {
   const resultat = { fil: filnamn, antalUppgifter: Array.isArray(bank) ? bank.length : 0, fynd: [] };
   if (!Array.isArray(bank)) { laggTill(resultat, 'ERROR', 'BANK_NOT_ARRAY', { id: '(bank)', index: 0 }, 'Banken är inte en array.'); return resultat; }
@@ -219,10 +304,13 @@ function granskaBank(filnamn, bank, projektrot, struktur = null) {
     if (Array.isArray(u.rättSvar)&&Array.isArray(u.svarEtiketter)&&u.rättSvar.length!==u.svarEtiketter.length) laggTill(resultat,'WARNING','ANSWER_METADATA_COUNT_MISMATCH',kort,`${u.rättSvar.length} svar men ${u.svarEtiketter.length} svarsetiketter.`);
     if (!giltigBoolestruktur(u.självrättning)) laggTill(resultat,'ERROR','INVALID_SELFCHECK_STRUCTURE',kort,'självrättning ska vara boolean eller en nästlad boolean-array.'); else if (Array.isArray(u.självrättning)&&!formMatchar(u.självrättning,u.rättSvar)) laggTill(resultat,'WARNING','SELFCHECK_SHAPE_MISMATCH',kort,'Strukturen i självrättning motsvarar inte strukturen i rättSvar.');
     const tolFel=toleransProblem(u.tolerans); if (tolFel) laggTill(resultat,'ERROR','INVALID_TOLERANCE',kort,tolFel);
+    kontrolleraAterkoppling(u, kort, resultat);
     if (nagotSant(u.självrättning)) { const alt=['alternativ','val','flerval'].includes(u.svarstyp); if (alt&&Array.isArray(u.alternativ)&&!harRattAlternativ(u)) laggTill(resultat,'ERROR','ALTERNATIVE_WITHOUT_CORRECT',kort,'Självrättande alternativfråga saknar markerat rätt alternativ.'); else if ((u.rättSvar===null||u.rättSvar===undefined||u.rättSvar==='')&&!harRattAlternativ(u)) laggTill(resultat,'WARNING','SELFCHECK_WITHOUT_ANSWER',kort,'Självrättning är aktiv men användbart rättSvar eller markerat alternativ saknas.'); if (u.tolerans===undefined&&['numeriskt','tal'].includes(u.svarstyp)) laggTill(resultat,'WARNING','MISSING_TOLERANCE',kort,'Självrättande numerisk uppgift saknar toleransfält.'); }
   });
   for (const [id,pos] of idPositioner) if (pos.length>1) laggTill(resultat,'ERROR','DUPLICATE_ID',{id,index:pos[0]},`ID förekommer på positionerna ${pos.join(', ')}.`,{positioner:pos});
   kontrolleraTextdubbletter(bank,resultat);
+  kontrolleraMallserier(bank,resultat);
+  kontrolleraInledningar(bank,resultat);
   return resultat;
 }
 
@@ -236,7 +324,7 @@ function summeraFynd(g){const alla=[...g.systemfynd,...g.resultat.flatMap((r)=>r
 const md=(v)=>String(v).replace(/\|/g,'\\|').replace(/\r?\n/g,' ');
 function skapaMarkdown(g,projektrot){
   const totalt=g.resultat.reduce((s,r)=>s+r.antalUppgifter,0),summa=summera(g),alla=[...g.systemfynd,...g.resultat.flatMap((r)=>r.fynd)];
-  const rader=['# Granskningslogg för Uppgiftslabbet','',`- Skapad: ${new Date().toISOString()}`,`- Projektrot: \`${projektrot}\``,`- Kontrollerade banker: ${g.filer.length}`,`- Kontrollerade uppgifter: ${totalt}`,`- **ERROR:** ${summa.ERROR}`,`- **WARNING:** ${summa.WARNING}`,`- **INFO:** ${summa.INFO}`,'','## Allvarsnivåer','','- **ERROR**: hög säkerhet; brutet format, saknad obligatorisk metadata eller referens som inte kan lösas.','- **WARNING**: sannolik avvikelse som behöver mänsklig bedömning.','- **INFO**: osäker kvalitets-, likhets- eller tillgänglighetsobservation; aldrig ett säkert fel.','','## Format som kontrollerna bygger på','','- Kärnfält i samtliga sju banker: `id`, `kap`, `omr`, `niva`, `poang`, `t`, `s`, `familj`, `formaga`, `miniräknare`, `geogebra` och självrättningsmetadata.','- Matematikbankernas spår lagras i arrayen `kurs`; fysikbankerna och Matematik fördjupning saknar normalt detta fält.','- Poäng godtas både som `1/0/0` och `(1/0/0)`.','- Nästlade arrayer tillåts i bland annat `rättSvar`, `självrättning`, `tolerans` och svarmetadata.','- Deluppgifter kan använda `t` eller `fraga`; osäkra antalsskillnader rapporteras som WARNING.','- Textlikhet är en heuristik: exakta normaliserade dubbletter är WARNING och talvarierade textmallar är INFO.','','## Sammanställning per bank','','| Bank | Struktur | Uppgifter | ERROR | WARNING | INFO |','|---|---|---:|---:|---:|---:|'];
+  const rader=['# Granskningslogg för Uppgiftslabbet','',`- Skapad: ${new Date().toISOString()}`,`- Projektrot: \`${projektrot}\``,`- Kontrollerade banker: ${g.filer.length}`,`- Kontrollerade uppgifter: ${totalt}`,`- **ERROR:** ${summa.ERROR}`,`- **WARNING:** ${summa.WARNING}`,`- **INFO:** ${summa.INFO}`,'','## Allvarsnivåer','','- **ERROR**: hög säkerhet; brutet format, saknad obligatorisk metadata eller referens som inte kan lösas.','- **WARNING**: sannolik avvikelse som behöver mänsklig bedömning.','- **INFO**: osäker kvalitets-, likhets- eller tillgänglighetsobservation; aldrig ett säkert fel.','','## Format som kontrollerna bygger på','','- Kärnfält i samtliga sju banker: `id`, `kap`, `omr`, `niva`, `poang`, `t`, `s`, `familj`, `formaga`, `miniräknare`, `geogebra` och självrättningsmetadata.','- Matematikbankernas spår lagras i arrayen `kurs`; fysikbankerna och Matematik fördjupning saknar normalt detta fält.','- Poäng godtas både som `1/0/0` och `(1/0/0)`.','- Nästlade arrayer tillåts i bland annat `rättSvar`, `självrättning`, `tolerans` och svarmetadata.','- Deluppgifter kan använda `t` eller `fraga`; osäkra antalsskillnader rapporteras som WARNING.','- Textlikhet är en heuristik: exakta normaliserade dubbletter är WARNING och talvarierade textmallar är INFO.','- Kvalitetslyftet 2026-12-16 (bara INFO): `TEMPLATE_SERIES` = minst tre uppgifter i samma område med samma text när talen bortses från (minst 90 tecken, ingen tabell eller figur), `REPEATED_OPENING` = samma inledning i minst 8 uppgifter och 20 % av området, `GENERIC_FEEDBACK` = generisk flervalskommentar, `MISSING_FEEDBACK` = felaktigt alternativ utan kommentar. Fynden är skäl att läsa uppgifterna, inte att ändra dem automatiskt.','','## Sammanställning per bank','','| Bank | Struktur | Uppgifter | ERROR | WARNING | INFO |','|---|---|---:|---:|---:|---:|'];
   for(const r of g.resultat){const a=Object.fromEntries(ALLVAR.map((x)=>[x,r.fynd.filter((f)=>f.allvar===x).length]));rader.push(`| ${r.fil} | ${r.strukturfil} | ${r.antalUppgifter} | ${a.ERROR} | ${a.WARNING} | ${a.INFO} |`);}
   rader.push('','## Sammanställning per kontroll','','| Allvar | Kod | Antal |','|---|---|---:|');const per=new Map();for(const f of alla){const k=`${f.allvar}\0${f.kod}`;per.set(k,(per.get(k)||0)+1);}for(const[k,n]of[...per].sort()){const[a,c]=k.split('\0');rader.push(`| ${a} | \`${c}\` | ${n} |`);}if(!alla.length)rader.push('| – | Inga avvikelser | 0 |');
   for(const allvar of ALLVAR){rader.push('',`## ${allvar}`,'');const grupp=new Map();for(const f of alla.filter((x)=>x.allvar===allvar)){if(!grupp.has(f.kod))grupp.set(f.kod,[]);grupp.get(f.kod).push(f);}if(!grupp.size){rader.push('Inga fynd.');continue;}for(const[kod,fynd]of[...grupp].sort()){rader.push(`### ${kod} (${fynd.length})`,'');for(const f of fynd.slice(0,250))rader.push(`- \`${f.fil}\` · \`${md(f.id)}\` · position ${f.index}: ${md(f.meddelande)}`);if(fynd.length>250)rader.push(`- … ${fynd.length-250} ytterligare fynd utelämnade ur detaljlistan; totalsiffran ovan omfattar dem.`);rader.push('');}}
@@ -245,5 +333,5 @@ function skapaMarkdown(g,projektrot){
 function summera(g){return summeraFynd(g);}
 function argumentEfter(flagga){const i=process.argv.indexOf(flagga);return i>=0?process.argv[i+1]:null;}
 function main(){const rot=path.resolve(__dirname,'..'),g=granskaProjekt(rot),markdown=skapaMarkdown(g,rot),output=argumentEfter('--output');if(output){const mal=path.resolve(rot,output);fs.writeFileSync(mal,markdown,'utf8');console.log(`Granskningen sparades i ${path.relative(rot,mal)}.`);}else process.stdout.write(markdown);if(g.lasfel.length)process.exitCode=2;}
-module.exports={granskaBank,granskaProjekt,skapaMarkdown,kontrolleraLatex,kontrolleraHtml,kontrolleraSvg};
+module.exports={GENERISKA_KOMMENTARER,generiskKommentar,STANDARDINSTRUKTIONER,upprepadeInledningar,granskaBank,granskaProjekt,skapaMarkdown,kontrolleraLatex,kontrolleraHtml,kontrolleraSvg};
 if(require.main===module)main();

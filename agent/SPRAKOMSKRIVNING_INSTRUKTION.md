@@ -204,6 +204,14 @@ Kör alla kommandon från `C:\Users\Hedav\code\Uppgiftslabbet` med `PYTHONUTF8=1
      Exempel: 5.16, där Kunskapsgymmet frågar efter talet a men papperet efter rörelsemängden.
 
    Uppgifter som redan låter naturliga lämnas utanför `R`.
+
+   **Läs serien, inte bara uppgiften (kvalitetslyftet 2026-12-16).** Läs 10–15 närliggande uppgifter tillsammans
+   (samma område, i id-ordning och som de hamnar i ett träningspass) och bedöm variationen i hela serien: inledningar,
+   frågeformer, sammanhang och vad eleven faktiskt gör. En formulering som är korrekt i en enskild uppgift kan kännas
+   mekanisk när den upprepas, till exempel ”För funktionen f gäller att …” i 60 av 123 uppgifter. Börja med
+   områdets rader i `granskning/2026-12-16/mallserier.md` (mallserier och upprepade inledningar) och validatorns
+   `TEMPLATE_SERIES` och `REPEATED_OPENING`. Behåll mängdträningen men variera vad eleven gör: beräkna baklänges,
+   granska ett påstående, tolka ett diagram. Fynden är skäl att läsa, inte att massändra (`agent/KVALITETSLYFT_FAS1_2026-12-16.md`).
 4. **Torrkör.** Kör `python tools/sprak/apply.py fy1 tools/sprak/omskr/fy1_kollisioner.py`. Läs varje varning:
    - ”tal borta/nya” får bara bero på avsiktliga ändringar, till exempel att en instruktion flyttats till `kg` eller
      att ett tal nu bara står i intro;

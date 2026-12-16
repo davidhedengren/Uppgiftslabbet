@@ -27,6 +27,15 @@ För varje ändrad uppgift:
 - [ ] Kontrollera att uppgiftstext, facit och maskinellt rätt svar är förenliga.
 - [ ] Bevara ID om uppgiftens identitet inte faktiskt har ändrats.
 
+### Serien och passet (kvalitetslyftet 2026-12-16)
+
+- [ ] Läs 10–15 närliggande uppgifter i samma område tillsammans, inte bara den ändrade, och bedöm variationen:
+      inledningar, frågeformer, sammanhang och vad eleven gör. Bedöm hur ett helt övningsblad eller träningspass känns.
+- [ ] Kontrollera områdets mallserier och upprepade inledningar (`granskning/2026-12-16/mallserier.md`, bygg om med
+      `node tools/bygg-mallserier.js`) och validatorns INFO-koder `TEMPLATE_SERIES`, `REPEATED_OPENING`,
+      `GENERIC_FEEDBACK` och `MISSING_FEEDBACK`. Ny text får inte skapa en ny mallserie eller en ny generisk kommentar.
+- [ ] Fynden är heuristiska: de är skäl att läsa uppgifterna, aldrig att massändra dem.
+
 ## 3. Teknisk kontraktskontroll
 
 - [ ] Kontrollera syntax och datatyper för ändrad metadata.

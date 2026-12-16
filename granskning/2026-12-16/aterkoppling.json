@@ -1,0 +1,2319 @@
+{
+ "banker": [
+  {
+   "fil": "uppgifterma1.js",
+   "kod": "ma1",
+   "namn": "Ma1",
+   "kort": [
+    {
+     "kort": "2.653",
+     "omr": "bestamma_linjar_funktion",
+     "omrNamn": "Bestämma en linjär funktion",
+     "generiskaFel": 0,
+     "generiskaRatt": 0,
+     "tommaFel": 3,
+     "texter": []
+    },
+    {
+     "kort": "2.656",
+     "omr": "definitionsmangd_vardemangd",
+     "omrNamn": "Definitionsmängd och värdemängd",
+     "generiskaFel": 0,
+     "generiskaRatt": 0,
+     "tommaFel": 3,
+     "texter": []
+    },
+    {
+     "kort": "2.657",
+     "omr": "definitionsmangd_vardemangd",
+     "omrNamn": "Definitionsmängd och värdemängd",
+     "generiskaFel": 0,
+     "generiskaRatt": 0,
+     "tommaFel": 3,
+     "texter": []
+    },
+    {
+     "kort": "2.659",
+     "omr": "definitionsmangd_vardemangd",
+     "omrNamn": "Definitionsmängd och värdemängd",
+     "generiskaFel": 0,
+     "generiskaRatt": 0,
+     "tommaFel": 3,
+     "texter": []
+    },
+    {
+     "kort": "0.1391",
+     "omr": "proportionalitet_grunder",
+     "omrNamn": "Proportionalitet",
+     "generiskaFel": 0,
+     "generiskaRatt": 0,
+     "tommaFel": 2,
+     "texter": []
+    },
+    {
+     "kort": "0.1398",
+     "omr": "proportionalitet_grunder",
+     "omrNamn": "Proportionalitet",
+     "generiskaFel": 0,
+     "generiskaRatt": 0,
+     "tommaFel": 3,
+     "texter": []
+    },
+    {
+     "kort": "2.647",
+     "omr": "representationer",
+     "omrNamn": "Koordinatsystem, formel, värdetabell och graf",
+     "generiskaFel": 0,
+     "generiskaRatt": 0,
+     "tommaFel": 3,
+     "texter": []
+    },
+    {
+     "kort": "7.798",
+     "omr": "skala_likformighet",
+     "omrNamn": "Skala och likformighet",
+     "generiskaFel": 0,
+     "generiskaRatt": 0,
+     "tommaFel": 3,
+     "texter": []
+    },
+    {
+     "kort": "7.799",
+     "omr": "skala_likformighet",
+     "omrNamn": "Skala och likformighet",
+     "generiskaFel": 0,
+     "generiskaRatt": 0,
+     "tommaFel": 3,
+     "texter": []
+    }
+   ]
+  },
+  {
+   "fil": "uppgifterma2.js",
+   "kod": "ma2",
+   "namn": "Ma2",
+   "kort": [
+    {
+     "kort": "4.378d",
+     "omr": "korrelation_koefficient",
+     "omrNamn": "Korrelation och korrelationskoefficient",
+     "generiskaFel": 0,
+     "generiskaRatt": 0,
+     "tommaFel": 3,
+     "texter": []
+    },
+    {
+     "kort": "4.2159",
+     "omr": "kvartiler_percentiler",
+     "omrNamn": "Kvartiler och percentiler",
+     "generiskaFel": 0,
+     "generiskaRatt": 0,
+     "tommaFel": 3,
+     "texter": []
+    },
+    {
+     "kort": "5.185",
+     "omr": "samhallsvetenskapsprogrammet",
+     "omrNamn": "Samhällsvetenskapsprogrammet",
+     "generiskaFel": 0,
+     "generiskaRatt": 0,
+     "tommaFel": 3,
+     "texter": []
+    },
+    {
+     "kort": "5.188",
+     "omr": "samhallsvetenskapsprogrammet",
+     "omrNamn": "Samhällsvetenskapsprogrammet",
+     "generiskaFel": 0,
+     "generiskaRatt": 0,
+     "tommaFel": 3,
+     "texter": []
+    },
+    {
+     "kort": "4.2153",
+     "omr": "standardavvikelse",
+     "omrNamn": "Standardavvikelse",
+     "generiskaFel": 0,
+     "generiskaRatt": 0,
+     "tommaFel": 3,
+     "texter": []
+    }
+   ]
+  },
+  {
+   "fil": "uppgiftermato1.js",
+   "kod": "mato1",
+   "namn": "Ma3c",
+   "kort": [
+    {
+     "kort": "1.164",
+     "omr": "absolutbelopp",
+     "omrNamn": "Absolutbelopp",
+     "generiskaFel": 0,
+     "generiskaRatt": 0,
+     "tommaFel": 2,
+     "texter": []
+    },
+    {
+     "kort": "2.415b",
+     "omr": "exp_tillampningar",
+     "omrNamn": "Exponentialfunktioner – tillämpningar och problemlösning",
+     "generiskaFel": 0,
+     "generiskaRatt": 0,
+     "tommaFel": 2,
+     "texter": []
+    },
+    {
+     "kort": "2.770",
+     "omr": "exp_tillampningar",
+     "omrNamn": "Exponentialfunktioner – tillämpningar och problemlösning",
+     "generiskaFel": 0,
+     "generiskaRatt": 0,
+     "tommaFel": 2,
+     "texter": []
+    },
+    {
+     "kort": "3.912",
+     "omr": "extremvarde_modellering",
+     "omrNamn": "Extremvärdesproblem med modellering",
+     "generiskaFel": 0,
+     "generiskaRatt": 0,
+     "tommaFel": 3,
+     "texter": []
+    },
+    {
+     "kort": "3.1027",
+     "omr": "integral_tillampningar",
+     "omrNamn": "Integraler – tillämpningar och problemlösning",
+     "generiskaFel": 0,
+     "generiskaRatt": 0,
+     "tommaFel": 2,
+     "texter": []
+    },
+    {
+     "kort": "3.1115",
+     "omr": "integral_tillampningar",
+     "omrNamn": "Integraler – tillämpningar och problemlösning",
+     "generiskaFel": 0,
+     "generiskaRatt": 0,
+     "tommaFel": 2,
+     "texter": []
+    },
+    {
+     "kort": "3.1026",
+     "omr": "problemlosning_derivata",
+     "omrNamn": "Problemlösning med derivata",
+     "generiskaFel": 0,
+     "generiskaRatt": 0,
+     "tommaFel": 2,
+     "texter": []
+    }
+   ]
+  },
+  {
+   "fil": "uppgiftermato2.js",
+   "kod": "mato2",
+   "namn": "Ma4",
+   "kort": [
+    {
+     "kort": "4.635",
+     "omr": "andragradsekv_komplexa",
+     "omrNamn": "Andragradsekvationer",
+     "generiskaFel": 0,
+     "generiskaRatt": 0,
+     "tommaFel": 3,
+     "texter": []
+    },
+    {
+     "kort": "4.647",
+     "omr": "imaginara_tal",
+     "omrNamn": "De reella talen och imaginära tal",
+     "generiskaFel": 0,
+     "generiskaRatt": 0,
+     "tommaFel": 3,
+     "texter": []
+    },
+    {
+     "kort": "2.738",
+     "omr": "radianbegreppet",
+     "omrNamn": "Radianbegreppet",
+     "generiskaFel": 0,
+     "generiskaRatt": 0,
+     "tommaFel": 3,
+     "texter": []
+    },
+    {
+     "kort": "2.741",
+     "omr": "radianbegreppet",
+     "omrNamn": "Radianbegreppet",
+     "generiskaFel": 0,
+     "generiskaRatt": 0,
+     "tommaFel": 3,
+     "texter": []
+    },
+    {
+     "kort": "2.743",
+     "omr": "radianbegreppet",
+     "omrNamn": "Radianbegreppet",
+     "generiskaFel": 0,
+     "generiskaRatt": 0,
+     "tommaFel": 3,
+     "texter": []
+    }
+   ]
+  },
+  {
+   "fil": "uppgiftermatf1.js",
+   "kod": "matf1",
+   "namn": "Ma5",
+   "kort": [
+    {
+     "kort": "4.676",
+     "omr": "homogena_forsta",
+     "omrNamn": "Differentialekvationen y' + ay = 0",
+     "generiskaFel": 0,
+     "generiskaRatt": 0,
+     "tommaFel": 3,
+     "texter": []
+    },
+    {
+     "kort": "2.726",
+     "omr": "indirekta_bevis",
+     "omrNamn": "Indirekta bevis",
+     "generiskaFel": 0,
+     "generiskaRatt": 0,
+     "tommaFel": 3,
+     "texter": []
+    },
+    {
+     "kort": "2.727",
+     "omr": "indirekta_bevis",
+     "omrNamn": "Indirekta bevis",
+     "generiskaFel": 0,
+     "generiskaRatt": 0,
+     "tommaFel": 3,
+     "texter": []
+    },
+    {
+     "kort": "2.728",
+     "omr": "indirekta_bevis",
+     "omrNamn": "Indirekta bevis",
+     "generiskaFel": 0,
+     "generiskaRatt": 0,
+     "tommaFel": 3,
+     "texter": []
+    },
+    {
+     "kort": "2.729",
+     "omr": "indirekta_bevis",
+     "omrNamn": "Indirekta bevis",
+     "generiskaFel": 0,
+     "generiskaRatt": 0,
+     "tommaFel": 3,
+     "texter": []
+    },
+    {
+     "kort": "1.816",
+     "omr": "mangdlara_grund",
+     "omrNamn": "Mängdlära – grundbegrepp",
+     "generiskaFel": 0,
+     "generiskaRatt": 0,
+     "tommaFel": 3,
+     "texter": []
+    },
+    {
+     "kort": "1.817",
+     "omr": "mangdlara_grund",
+     "omrNamn": "Mängdlära – grundbegrepp",
+     "generiskaFel": 0,
+     "generiskaRatt": 0,
+     "tommaFel": 3,
+     "texter": []
+    },
+    {
+     "kort": "4.667",
+     "omr": "vad_ar_diffekv",
+     "omrNamn": "Vad är en differentialekvation?",
+     "generiskaFel": 0,
+     "generiskaRatt": 0,
+     "tommaFel": 3,
+     "texter": []
+    },
+    {
+     "kort": "4.669",
+     "omr": "vad_ar_diffekv",
+     "omrNamn": "Vad är en differentialekvation?",
+     "generiskaFel": 0,
+     "generiskaRatt": 0,
+     "tommaFel": 3,
+     "texter": []
+    },
+    {
+     "kort": "4.672",
+     "omr": "vad_ar_diffekv",
+     "omrNamn": "Vad är en differentialekvation?",
+     "generiskaFel": 0,
+     "generiskaRatt": 0,
+     "tommaFel": 3,
+     "texter": []
+    }
+   ]
+  },
+  {
+   "fil": "uppgifter.js",
+   "kod": "fy1",
+   "namn": "Fy1",
+   "kort": [
+    {
+     "kort": "9.1c",
+     "omr": "aktivitet",
+     "omrNamn": "Aktivitet och halveringstid",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.11c",
+     "omr": "aktivitet",
+     "omrNamn": "Aktivitet och halveringstid",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.43a",
+     "omr": "aktivitet",
+     "omrNamn": "Aktivitet och halveringstid",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.79c",
+     "omr": "aktivitet",
+     "omrNamn": "Aktivitet och halveringstid",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.80c",
+     "omr": "aktivitet",
+     "omrNamn": "Aktivitet och halveringstid",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.83c",
+     "omr": "aktivitet",
+     "omrNamn": "Aktivitet och halveringstid",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "6.722",
+     "omr": "arkimedes",
+     "omrNamn": "Arkimedes princip",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "3.737",
+     "omr": "at_diagram",
+     "omrNamn": "a-t-diagram",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "8.21a",
+     "omr": "coulomb",
+     "omrNamn": "Coulombs lag och ledare",
+     "generiskaFel": 1,
+     "generiskaRatt": 0,
+     "tommaFel": 0,
+     "texter": [
+      "Kontrollera laddningarnas tecken."
+     ]
+    },
+    {
+     "kort": "8.23a",
+     "omr": "coulomb",
+     "omrNamn": "Coulombs lag och ledare",
+     "generiskaFel": 1,
+     "generiskaRatt": 0,
+     "tommaFel": 0,
+     "texter": [
+      "Kontrollera laddningarnas tecken."
+     ]
+    },
+    {
+     "kort": "8.24a",
+     "omr": "coulomb",
+     "omrNamn": "Coulombs lag och ledare",
+     "generiskaFel": 1,
+     "generiskaRatt": 0,
+     "tommaFel": 0,
+     "texter": [
+      "Kontrollera laddningarnas tecken."
+     ]
+    },
+    {
+     "kort": "8.57a",
+     "omr": "coulomb",
+     "omrNamn": "Coulombs lag och ledare",
+     "generiskaFel": 1,
+     "generiskaRatt": 0,
+     "tommaFel": 0,
+     "texter": [
+      "Kontrollera laddningarnas tecken."
+     ]
+    },
+    {
+     "kort": "8.74a",
+     "omr": "coulomb",
+     "omrNamn": "Coulombs lag och ledare",
+     "generiskaFel": 1,
+     "generiskaRatt": 0,
+     "tommaFel": 0,
+     "texter": [
+      "Kontrollera laddningarnas tecken."
+     ]
+    },
+    {
+     "kort": "8.159b",
+     "omr": "coulomb",
+     "omrNamn": "Coulombs lag och ledare",
+     "generiskaFel": 1,
+     "generiskaRatt": 0,
+     "tommaFel": 0,
+     "texter": [
+      "Kontrollera laddningarnas tecken."
+     ]
+    },
+    {
+     "kort": "9.473",
+     "omr": "em_stralning",
+     "omrNamn": "Elektromagnetisk strålning",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "9.474",
+     "omr": "em_stralning",
+     "omrNamn": "Elektromagnetisk strålning",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "9.479",
+     "omr": "em_stralning",
+     "omrNamn": "Elektromagnetisk strålning",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "9.480",
+     "omr": "em_stralning",
+     "omrNamn": "Elektromagnetisk strålning",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "7.263",
+     "omr": "fasandring",
+     "omrNamn": "Fasändringar",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "7.267",
+     "omr": "fasandring",
+     "omrNamn": "Fasändringar",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "9.16c",
+     "omr": "fission",
+     "omrNamn": "Fission",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.24c",
+     "omr": "fission",
+     "omrNamn": "Fission",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.455",
+     "omr": "fission",
+     "omrNamn": "Fission",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "9.456",
+     "omr": "fission",
+     "omrNamn": "Fission",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "9.457",
+     "omr": "fission",
+     "omrNamn": "Fission",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "4.1163",
+     "omr": "fjadrar",
+     "omrNamn": "Hookes lag",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "4.1164",
+     "omr": "fjadrar",
+     "omrNamn": "Hookes lag",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "4.1135",
+     "omr": "friktion",
+     "omrNamn": "Friktion",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "9.465",
+     "omr": "fusion",
+     "omrNamn": "Fusion",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "9.466",
+     "omr": "fusion",
+     "omrNamn": "Fusion",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "9.469",
+     "omr": "fusion",
+     "omrNamn": "Fusion",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "9.472",
+     "omr": "fusion",
+     "omrNamn": "Fusion",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "9.569",
+     "omr": "fusion",
+     "omrNamn": "Fusion",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "9.533",
+     "omr": "fyra_krafterna",
+     "omrNamn": "De fyra krafterna",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "9.534",
+     "omr": "fyra_krafterna",
+     "omrNamn": "De fyra krafterna",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "9.535",
+     "omr": "fyra_krafterna",
+     "omrNamn": "De fyra krafterna",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "9.536",
+     "omr": "fyra_krafterna",
+     "omrNamn": "De fyra krafterna",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "6.762",
+     "omr": "gaslagen",
+     "omrNamn": "Allmänna gaslagen",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "4.1226",
+     "omr": "gravitation",
+     "omrNamn": "Gravitationskraft",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "9.10a",
+     "omr": "karnreaktioner",
+     "omrNamn": "Kärnreaktioner och alfasönderfall",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.49b",
+     "omr": "karnreaktioner",
+     "omrNamn": "Kärnreaktioner och alfasönderfall",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.69c",
+     "omr": "karnreaktioner",
+     "omrNamn": "Kärnreaktioner och alfasönderfall",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.73c",
+     "omr": "karnreaktioner",
+     "omrNamn": "Kärnreaktioner och alfasönderfall",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.76b",
+     "omr": "karnreaktioner",
+     "omrNamn": "Kärnreaktioner och alfasönderfall",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.110a",
+     "omr": "karnreaktioner",
+     "omrNamn": "Kärnreaktioner och alfasönderfall",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.111a",
+     "omr": "karnreaktioner",
+     "omrNamn": "Kärnreaktioner och alfasönderfall",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.111c",
+     "omr": "karnreaktioner",
+     "omrNamn": "Kärnreaktioner och alfasönderfall",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.119a",
+     "omr": "karnreaktioner",
+     "omrNamn": "Kärnreaktioner och alfasönderfall",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.515",
+     "omr": "karnreaktioner",
+     "omrNamn": "Kärnreaktioner och alfasönderfall",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "9.516",
+     "omr": "karnreaktioner",
+     "omrNamn": "Kärnreaktioner och alfasönderfall",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "9.520",
+     "omr": "karnreaktioner",
+     "omrNamn": "Kärnreaktioner och alfasönderfall",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "9.522",
+     "omr": "karnreaktioner",
+     "omrNamn": "Kärnreaktioner och alfasönderfall",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "5.725",
+     "omr": "kollisioner",
+     "omrNamn": "Kollisioner",
+     "generiskaFel": 1,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt.",
+      "Det är tvärtom."
+     ]
+    },
+    {
+     "kort": "8.5c",
+     "omr": "kopplingar",
+     "omrNamn": "Komplexa kopplingar och effektutveckling",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "8.37c",
+     "omr": "kopplingar",
+     "omrNamn": "Komplexa kopplingar och effektutveckling",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "8.46b",
+     "omr": "kopplingar",
+     "omrNamn": "Komplexa kopplingar och effektutveckling",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "8.54a",
+     "omr": "kopplingar",
+     "omrNamn": "Komplexa kopplingar och effektutveckling",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "8.54d",
+     "omr": "kopplingar",
+     "omrNamn": "Komplexa kopplingar och effektutveckling",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "8.93d",
+     "omr": "kopplingar",
+     "omrNamn": "Komplexa kopplingar och effektutveckling",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "8.95c",
+     "omr": "kopplingar",
+     "omrNamn": "Komplexa kopplingar och effektutveckling",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "8.96b",
+     "omr": "kopplingar",
+     "omrNamn": "Komplexa kopplingar och effektutveckling",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "8.96c",
+     "omr": "kopplingar",
+     "omrNamn": "Komplexa kopplingar och effektutveckling",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "8.98d",
+     "omr": "kopplingar",
+     "omrNamn": "Komplexa kopplingar och effektutveckling",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "8.99c",
+     "omr": "kopplingar",
+     "omrNamn": "Komplexa kopplingar och effektutveckling",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "8.126a",
+     "omr": "kopplingar",
+     "omrNamn": "Komplexa kopplingar och effektutveckling",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "8.126b",
+     "omr": "kopplingar",
+     "omrNamn": "Komplexa kopplingar och effektutveckling",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "8.126c",
+     "omr": "kopplingar",
+     "omrNamn": "Komplexa kopplingar och effektutveckling",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "8.162c",
+     "omr": "kopplingar",
+     "omrNamn": "Komplexa kopplingar och effektutveckling",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "8.164c",
+     "omr": "kopplingar",
+     "omrNamn": "Komplexa kopplingar och effektutveckling",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "8.8d",
+     "omr": "kretsar",
+     "omrNamn": "Spänning och resistans",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "8.76b",
+     "omr": "kretsar",
+     "omrNamn": "Spänning och resistans",
+     "generiskaFel": 3,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "8.76c",
+     "omr": "kretsar",
+     "omrNamn": "Spänning och resistans",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "8.82c",
+     "omr": "kretsar",
+     "omrNamn": "Spänning och resistans",
+     "generiskaFel": 2,
+     "generiskaRatt": 3,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "8.67c",
+     "omr": "laddning",
+     "omrNamn": "Laddning",
+     "generiskaFel": 1,
+     "generiskaRatt": 0,
+     "tommaFel": 0,
+     "texter": [
+      "Kontrollera laddningarnas tecken."
+     ]
+    },
+    {
+     "kort": "8.652",
+     "omr": "laddning",
+     "omrNamn": "Laddning",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "8.654",
+     "omr": "laddning",
+     "omrNamn": "Laddning",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "8.842",
+     "omr": "laddning",
+     "omrNamn": "Laddning",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "8.843",
+     "omr": "laddning",
+     "omrNamn": "Laddning",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "8.845",
+     "omr": "laddning",
+     "omrNamn": "Laddning",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "8.851",
+     "omr": "laddning",
+     "omrNamn": "Laddning",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "4.1193",
+     "omr": "lutande_plan",
+     "omrNamn": "Lutande plan",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "4.1194",
+     "omr": "lutande_plan",
+     "omrNamn": "Lutande plan",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "2.345",
+     "omr": "medelhastighet",
+     "omrNamn": "Medelhastighet",
+     "generiskaFel": 1,
+     "generiskaRatt": 0,
+     "tommaFel": 0,
+     "texter": [
+      "Det är tvärtom."
+     ]
+    },
+    {
+     "kort": "9.3c",
+     "omr": "medicinska_metoder",
+     "omrNamn": "Medicinska metoder",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.12c",
+     "omr": "medicinska_metoder",
+     "omrNamn": "Medicinska metoder",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.28c",
+     "omr": "medicinska_metoder",
+     "omrNamn": "Medicinska metoder",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.56b",
+     "omr": "medicinska_metoder",
+     "omrNamn": "Medicinska metoder",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.56c",
+     "omr": "medicinska_metoder",
+     "omrNamn": "Medicinska metoder",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.92c",
+     "omr": "medicinska_metoder",
+     "omrNamn": "Medicinska metoder",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.506",
+     "omr": "medicinska_metoder",
+     "omrNamn": "Medicinska metoder",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "9.507",
+     "omr": "medicinska_metoder",
+     "omrNamn": "Medicinska metoder",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "9.510",
+     "omr": "medicinska_metoder",
+     "omrNamn": "Medicinska metoder",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "9.511",
+     "omr": "medicinska_metoder",
+     "omrNamn": "Medicinska metoder",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "4.1244",
+     "omr": "moment",
+     "omrNamn": "Kraftmoment",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "4.1086",
+     "omr": "newton2",
+     "omrNamn": "Newtons andra lag",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "4.1087",
+     "omr": "newton2",
+     "omrNamn": "Newtons andra lag",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "4.893",
+     "omr": "newton3",
+     "omrNamn": "Newtons tredje lag",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "4.895",
+     "omr": "newton3",
+     "omrNamn": "Newtons tredje lag",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "4.1102",
+     "omr": "normalkraft",
+     "omrNamn": "Normalkraft",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "9.21c",
+     "omr": "nuklider",
+     "omrNamn": "Isotoper och nuklider",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.33a",
+     "omr": "nuklider",
+     "omrNamn": "Isotoper och nuklider",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.33b",
+     "omr": "nuklider",
+     "omrNamn": "Isotoper och nuklider",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.33c",
+     "omr": "nuklider",
+     "omrNamn": "Isotoper och nuklider",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.36b",
+     "omr": "nuklider",
+     "omrNamn": "Isotoper och nuklider",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.36c",
+     "omr": "nuklider",
+     "omrNamn": "Isotoper och nuklider",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.40a",
+     "omr": "nuklider",
+     "omrNamn": "Isotoper och nuklider",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.40c",
+     "omr": "nuklider",
+     "omrNamn": "Isotoper och nuklider",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.59b",
+     "omr": "nuklider",
+     "omrNamn": "Isotoper och nuklider",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.64a",
+     "omr": "nuklider",
+     "omrNamn": "Isotoper och nuklider",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.65c",
+     "omr": "nuklider",
+     "omrNamn": "Isotoper och nuklider",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.67b",
+     "omr": "nuklider",
+     "omrNamn": "Isotoper och nuklider",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.67c",
+     "omr": "nuklider",
+     "omrNamn": "Isotoper och nuklider",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "8.646",
+     "omr": "parallellkoppling",
+     "omrNamn": "Parallellkoppling",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "8.144b",
+     "omr": "potential",
+     "omrNamn": "Potential",
+     "generiskaFel": 3,
+     "generiskaRatt": 0,
+     "tommaFel": 0,
+     "texter": [
+      "Följ potentialskillnaden och använd de givna värdena."
+     ]
+    },
+    {
+     "kort": "8.150c",
+     "omr": "potential",
+     "omrNamn": "Potential",
+     "generiskaFel": 3,
+     "generiskaRatt": 0,
+     "tommaFel": 0,
+     "texter": [
+      "Följ potentialskillnaden och använd de givna värdena."
+     ]
+    },
+    {
+     "kort": "8.151a",
+     "omr": "potential",
+     "omrNamn": "Potential",
+     "generiskaFel": 2,
+     "generiskaRatt": 0,
+     "tommaFel": 0,
+     "texter": [
+      "Följ potentialskillnaden och använd de givna värdena."
+     ]
+    },
+    {
+     "kort": "8.151b",
+     "omr": "potential",
+     "omrNamn": "Potential",
+     "generiskaFel": 2,
+     "generiskaRatt": 0,
+     "tommaFel": 0,
+     "texter": [
+      "Följ potentialskillnaden och använd de givna värdena."
+     ]
+    },
+    {
+     "kort": "8.814",
+     "omr": "potential",
+     "omrNamn": "Potential",
+     "generiskaFel": 0,
+     "generiskaRatt": 0,
+     "tommaFel": 3,
+     "texter": []
+    },
+    {
+     "kort": "5.704",
+     "omr": "rorelseenergi",
+     "omrNamn": "Rörelseenergi",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "5.707",
+     "omr": "rorelseenergi",
+     "omrNamn": "Rörelseenergi",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "5.806",
+     "omr": "rorelsemangd",
+     "omrNamn": "Rörelsemängd och impuls",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "8.660",
+     "omr": "seriekoppling",
+     "omrNamn": "Seriekoppling",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "9.8a",
+     "omr": "sonderfall",
+     "omrNamn": "Sönderfall",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.26b",
+     "omr": "sonderfall",
+     "omrNamn": "Sönderfall",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.47a",
+     "omr": "sonderfall",
+     "omrNamn": "Sönderfall",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.47b",
+     "omr": "sonderfall",
+     "omrNamn": "Sönderfall",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.47c",
+     "omr": "sonderfall",
+     "omrNamn": "Sönderfall",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.47d",
+     "omr": "sonderfall",
+     "omrNamn": "Sönderfall",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.72c",
+     "omr": "sonderfall",
+     "omrNamn": "Sönderfall",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.498",
+     "omr": "sonderfall",
+     "omrNamn": "Sönderfall",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "9.499",
+     "omr": "sonderfall",
+     "omrNamn": "Sönderfall",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "9.500",
+     "omr": "sonderfall",
+     "omrNamn": "Sönderfall",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "9.501",
+     "omr": "sonderfall",
+     "omrNamn": "Sönderfall",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "9.502",
+     "omr": "sonderfall",
+     "omrNamn": "Sönderfall",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "9.559",
+     "omr": "sonderfall",
+     "omrNamn": "Sönderfall",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "KG-FY1-BP-04b",
+     "omr": "sonderfall",
+     "omrNamn": "Sönderfall",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.530",
+     "omr": "standardmodellen",
+     "omrNamn": "Standardmodellen",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "9.15c",
+     "omr": "straldoser",
+     "omrNamn": "Stråldoser",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.89b",
+     "omr": "straldoser",
+     "omrNamn": "Stråldoser",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.91c",
+     "omr": "straldoser",
+     "omrNamn": "Stråldoser",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.95c",
+     "omr": "straldoser",
+     "omrNamn": "Stråldoser",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.2c",
+     "omr": "stralning_materia",
+     "omrNamn": "Strålning möter materia",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.7a",
+     "omr": "stralning_materia",
+     "omrNamn": "Strålning möter materia",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.7b",
+     "omr": "stralning_materia",
+     "omrNamn": "Strålning möter materia",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.7c",
+     "omr": "stralning_materia",
+     "omrNamn": "Strålning möter materia",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.283",
+     "omr": "stralning_materia",
+     "omrNamn": "Strålning möter materia",
+     "generiskaFel": 3,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Se förklaringen i facit.",
+      "Pröva sambandet för de givna villkoren."
+     ]
+    },
+    {
+     "kort": "9.487",
+     "omr": "stralning_materia",
+     "omrNamn": "Strålning möter materia",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "9.488",
+     "omr": "stralning_materia",
+     "omrNamn": "Strålning möter materia",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "9.489",
+     "omr": "stralning_materia",
+     "omrNamn": "Strålning möter materia",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "9.490",
+     "omr": "stralning_materia",
+     "omrNamn": "Strålning möter materia",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "9.548",
+     "omr": "stralning_materia",
+     "omrNamn": "Strålning möter materia",
+     "generiskaFel": 1,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Det är tvärtom.",
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "6.744",
+     "omr": "tryck",
+     "omrNamn": "Tryck",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "4.469",
+     "omr": "tyngdkraft",
+     "omrNamn": "Tyngdkraft",
+     "generiskaFel": 1,
+     "generiskaRatt": 0,
+     "tommaFel": 0,
+     "texter": [
+      "Det är tvärtom."
+     ]
+    },
+    {
+     "kort": "4.889",
+     "omr": "tyngdkraft",
+     "omrNamn": "Tyngdkraft",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "4.1052",
+     "omr": "tyngdkraft",
+     "omrNamn": "Tyngdkraft",
+     "generiskaFel": 1,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Det är tvärtom.",
+      "Rätt."
+     ]
+    },
+    {
+     "kort": "7.11",
+     "omr": "varme",
+     "omrNamn": "Värmeöverföring",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Detta stämmer.",
+      "Jämför med förklaringen i facit."
+     ]
+    },
+    {
+     "kort": "7.125",
+     "omr": "varme",
+     "omrNamn": "Värmeöverföring",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Jämför med förklaringen i facit.",
+      "Detta stämmer."
+     ]
+    },
+    {
+     "kort": "7.126",
+     "omr": "varme",
+     "omrNamn": "Värmeöverföring",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Detta stämmer.",
+      "Jämför med förklaringen i facit."
+     ]
+    },
+    {
+     "kort": "7.128",
+     "omr": "varme",
+     "omrNamn": "Värmeöverföring",
+     "generiskaFel": 2,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Jämför med förklaringen i facit.",
+      "Detta stämmer."
+     ]
+    },
+    {
+     "kort": "6.703",
+     "omr": "vatsketryck",
+     "omrNamn": "Vätsketryck och lufttryck",
+     "generiskaFel": 0,
+     "generiskaRatt": 1,
+     "tommaFel": 0,
+     "texter": [
+      "Rätt."
+     ]
+    }
+   ]
+  },
+  {
+   "fil": "uppgifter2.js",
+   "kod": "fy2",
+   "namn": "Fy2",
+   "kort": [
+    {
+     "kort": "4.544",
+     "omr": "de_broglie",
+     "omrNamn": "de Broglie-våglängd",
+     "generiskaFel": 0,
+     "generiskaRatt": 0,
+     "tommaFel": 3,
+     "texter": []
+    },
+    {
+     "kort": "4.546",
+     "omr": "em_vagor",
+     "omrNamn": "Elektromagnetiska vågor",
+     "generiskaFel": 0,
+     "generiskaRatt": 0,
+     "tommaFel": 3,
+     "texter": []
+    },
+    {
+     "kort": "2.539",
+     "omr": "interferens",
+     "omrNamn": "Interferens",
+     "generiskaFel": 1,
+     "generiskaRatt": 0,
+     "tommaFel": 0,
+     "texter": [
+      "Det är tvärtom."
+     ]
+    },
+    {
+     "kort": "5.51",
+     "omr": "kosmologi",
+     "omrNamn": "Kosmologi",
+     "generiskaFel": 1,
+     "generiskaRatt": 0,
+     "tommaFel": 0,
+     "texter": [
+      "Det är tvärtom."
+     ]
+    },
+    {
+     "kort": "5.489",
+     "omr": "kosmologi",
+     "omrNamn": "Kosmologi",
+     "generiskaFel": 0,
+     "generiskaRatt": 0,
+     "tommaFel": 3,
+     "texter": []
+    },
+    {
+     "kort": "3.464",
+     "omr": "magnetism",
+     "omrNamn": "Kraft på ledare i magnetfält",
+     "generiskaFel": 5,
+     "generiskaRatt": 0,
+     "tommaFel": 0,
+     "texter": [
+      "Kontrollera högerhandsregeln igen."
+     ]
+    },
+    {
+     "kort": "3.467",
+     "omr": "magnetism",
+     "omrNamn": "Kraft på ledare i magnetfält",
+     "generiskaFel": 5,
+     "generiskaRatt": 0,
+     "tommaFel": 0,
+     "texter": [
+      "Kontrollera högerhandsregeln igen."
+     ]
+    },
+    {
+     "kort": "5.24c",
+     "omr": "magnituder",
+     "omrNamn": "Magnituder",
+     "generiskaFel": 0,
+     "generiskaRatt": 0,
+     "tommaFel": 2,
+     "texter": []
+    },
+    {
+     "kort": "3.587",
+     "omr": "vaxelstrom_spole_kondensator",
+     "omrNamn": "Spole och kondensator i växelström",
+     "generiskaFel": 0,
+     "generiskaRatt": 0,
+     "tommaFel": 3,
+     "texter": []
+    },
+    {
+     "kort": "3.600",
+     "omr": "vaxelstrom_spole_kondensator",
+     "omrNamn": "Spole och kondensator i växelström",
+     "generiskaFel": 0,
+     "generiskaRatt": 0,
+     "tommaFel": 3,
+     "texter": []
+    }
+   ]
+  },
+  {
+   "fil": "uppgifterai.js",
+   "kod": "ai",
+   "namn": "AI1",
+   "kort": []
+  }
+ ]
+}

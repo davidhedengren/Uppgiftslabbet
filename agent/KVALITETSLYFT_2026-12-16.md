@@ -88,6 +88,11 @@ eller en tydlig del av den och avslutar med commit, push och uppdaterad lägesta
      aldrig något (heuristiska fynd får inte massändras). Lägg till tester.
    - Lägg kravet på att läsa 10–15 närliggande uppgifter tillsammans i `agent/SPRAKOMSKRIVNING_INSTRUKTION.md` och
      `agent/KVALITETSKONTROLL.md`.
+   - **Format (beslutat 2026-12-16, fas 1):** nyckeln räknas fram ur texten med `tools/variantnyckel.js` (Node och
+     webbläsare, `window.Variantnyckel`) och sparas inte i bankerna, så att parallella språkomskrivningar aldrig gör
+     den inaktuell. `nyckel(html)` = `v1-` + hash av textmallen; metoden är `familj`; sammanhang är inte byggt.
+     `spelkort(u)` ger samma kort som Kunskapsgymmets `expandGameTask`. Listan byggs med
+     `node tools/bygg-mallserier.js`. Detaljer: `agent/KVALITETSLYFT_FAS1_2026-12-16.md`.
 2. **Svarsfält och mobilvy i Kunskapsgymmet** (`kunskapsgymmet/index.html`, Kunskapsgymmets egen fil).
    - Först: värdetabeller där frågetecknen motsvarar svarsfälten ett till ett (kopplingen hittas automatiskt och
      kontrolleras med test), enheten en gång direkt efter svarsfältet (testfall Ma1 2.550 b), tangentbord efter
@@ -136,16 +141,16 @@ Ställ dem när fasen kräver svaret, och skriv in svaret här med datum.
 1. Ska nya funktioner i Kunskapsgymmet (fas 2 och 3) först ligga bakom en inställning som användaren provar på ett
    lärarkonto? (Förslag: ja.)
 2. Vilka kurser och områden undervisas nu? De går först i fas 4 och 5. (Gissning: Ma1a och Fy1.)
-3. Skärmbilderna från granskningen: mottagna och sparade 2026-12-16 (se Skärmbilder). Listorna (61 grupper, 73 elevkort) finns bara som CSV i användarens verktyg och tas fram på nytt i fas 1 med samma metod.
+3. Skärmbilderna från granskningen: mottagna och sparade 2026-12-16 (se Skärmbilder). Listorna (61 grupper, 73 elevkort) finns bara som CSV i användarens verktyg. Framtagna på nytt i fas 1 med samma metod och samma resultat: `granskning/2026-12-16/mallserier.md` och `aterkoppling.md`.
 
 ## Lägestabell
 
 | Fas | Läge | Senast | Nästa steg |
 |---|---|---|---|
-| 1 Variantnyckel och kvalitetskontroll | ej påbörjad | – | Ta fram variantnyckeln och mallserielistan |
-| 2 Svarsfält och mobilvy i Kunskapsgymmet | ej påbörjad | – | – |
-| 3 Slumpning | ej påbörjad | – | – |
-| 4 Pedagogisk återkoppling | ej påbörjad | – | – |
+| 1 Variantnyckel och kvalitetskontroll | klar | 2026-12-16 | – (orimliga storlekar i modeller byggdes inte, se fasloggen; läses för hand i fas 5) |
+| 2 Svarsfält och mobilvy i Kunskapsgymmet | ej påbörjad | – | Ställ öppen fråga 1, börja med värdetabeller och enhet (Ma1 2.550 b, Ma1a 2.716) |
+| 3 Slumpning | ej påbörjad | – | Kopiera `tools/variantnyckel.js` till Kunskapsgymmet; gör om simuleringen före och efter |
+| 4 Pedagogisk återkoppling | ej påbörjad | – | Underlag: `granskning/2026-12-16/aterkoppling.md` (73 Fy1-kort med ”Pröva sambandet …”); ställ öppen fråga 2 |
 | 5 Redaktionell granskning | påbörjad (Ma3c) | 2026-12-16 | Ma3c tangent_sekant och gransvarde klara (`agent/SPRAK_TOPPKLASS_2026-12-16.md`); nästa Ma3c-område i planeringens ordning |
 | 6 Uppgiftslabbets arbetsflöde och mobilvy | ej påbörjad | – | – |
 
@@ -166,5 +171,6 @@ Bilderna visar dagens vy bredvid förslaget. Lokala tester av Uppgiftslabbet e86
 | Datum | Session/fas | Vad gjordes | Filer |
 |---|---|---|---|
 | 2026-12-16 | planering | Fyra skärmbilder från användarens förslagssida sparade och beskrivna under Skärmbilder. | `granskning/2026-12-16/*.png` |
+| 2026-12-16 | fas 1 | Variantnyckel (`tools/variantnyckel.js`, räknas ur texten, sparas inte i bankerna), mallserielista (`tools/bygg-mallserier.js`: användarens metod ger exakt 61 grupper/203 uppgifter på e864629 och i dag; nyckeln 65/219; 312 kortserier), lista över generisk återkoppling (73 Fy1-kort/150 alternativ med ”Pröva sambandet …”, som användaren räknade). Validatorn flaggar `TEMPLATE_SERIES` (65), `REPEATED_OPENING` (29), `GENERIC_FEEDBACK`, `MISSING_FEEDBACK` (bara INFO). Krav på att läsa 10–15 närliggande uppgifter i SPRAKOMSKRIVNING och KVALITETSKONTROLL. Inga uppgifter ändrade. | `agent/KVALITETSLYFT_FAS1_2026-12-16.md`, `tools/variantnyckel*.js`, `tools/bygg-mallserier.js`, `tools/granska-uppgifter*.js`, `granskning/2026-12-16/mallserier.*`, `aterkoppling.*` |
 | 2026-12-16 | planering | Användarens granskning inskriven, ordning godkänd, arbetssätt bestämt. Kontrollerat: Ma1 3.459–3.463 identiska, Ma3c 3.877 dygnsmodell, 477 Ma3c-uppgifter börjar ”För funktionen …”, 155 förekomster av ”Pröva sambandet för de givna villkoren.” i Fy1. | `agent/KVALITETSLYFT_2026-12-16.md`, `CLAUDE.md` |
 | 2026-12-16 | fas 5 (språksession, före fas 1) | Ma3c tangent_sekant (92 uppgifter: ”Tabellen/Grafen visar”, ”Den röda linjen är tangent”, ”För funktionen f” 46 → 25) och gransvarde (33). Egen mallseriekontroll per område (`tools/sprak-toppklass-2026-12-16.test.js`). Kloner som väntar på användarens beslut: Ma3c 1.1070–1.1077, 1.29/3.03, 1.09/1.488, 1.44/1.136, 1.103–1.115. | `agent/SPRAK_TOPPKLASS_2026-12-16.md`, `uppgiftermato1.js` |

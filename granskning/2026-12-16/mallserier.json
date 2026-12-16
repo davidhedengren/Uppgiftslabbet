@@ -1,0 +1,7791 @@
+{
+ "variantnyckelVersion": 1,
+ "banker": [
+  {
+   "fil": "uppgifterma1.js",
+   "kod": "ma1",
+   "namn": "Ma1",
+   "utanforJamforelse": false,
+   "uppgifter": 5320,
+   "anvandarmetod": {
+    "grupper": 23,
+    "uppgifter": 80
+   },
+   "mallserier": [
+    {
+     "omr": "andelar",
+     "omrNamn": "Andelar i procent",
+     "nyckel": "v1-1wojmwt85po",
+     "id": [
+      "0.1290",
+      "0.1291",
+      "0.1292",
+      "0.1293"
+     ],
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "familjer": [
+      "Beräkningar när procentsatsen är känd"
+     ],
+     "exempel": "a) Hur mycket är \\(10\\,\\%\\) av \\(80\\)? b) Hur mycket är \\(50\\,\\%\\) av \\(36\\)? c) Hur mycket är \\(25\\,\\%\\) av \\(120\\)?"
+    },
+    {
+     "omr": "andelar",
+     "omrNamn": "Andelar i procent",
+     "nyckel": "v1-2279ue464c0",
+     "id": [
+      "0.1294",
+      "0.1295",
+      "0.1296",
+      "0.1297"
+     ],
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "familjer": [
+      "Andel i procent"
+     ],
+     "exempel": "a) Hur många procent är \\(6\\) av \\(24\\)? b) Hur många procent är \\(15\\) av \\(30\\)? c) Hur många procent är \\(8\\) av \\(40\\)?"
+    },
+    {
+     "omr": "andelar",
+     "omrNamn": "Andelar i procent",
+     "nyckel": "v1-1g5fo8orwew",
+     "id": [
+      "0.1298",
+      "0.1299",
+      "0.1300",
+      "0.1301"
+     ],
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "familjer": [
+      "Beräkningar när procentsatsen är känd"
+     ],
+     "exempel": "a) \\(50\\,\\%\\) av ett tal är \\(18\\). Vilket är talet? b) \\(25\\,\\%\\) av ett tal är \\(15\\). Vilket är talet? c) \\(10\\,\\%\\) av ett tal är \\(24\\). Vilket är talet?"
+    },
+    {
+     "omr": "beroende_handelser",
+     "omrNamn": "Beroende händelser",
+     "nyckel": "v1-uu1bi11u0r",
+     "id": [
+      "5.433",
+      "5.434",
+      "5.435"
+     ],
+     "traningsnivaer": [
+      1
+     ],
+     "familjer": [
+      "Dragning utan återläggning"
+     ],
+     "exempel": "I en påse finns 4 röda och 6 blå kulor. En röd kula dras och läggs inte tillbaka. Hur stor är sannolikheten att nästa kula också är röd?"
+    },
+    {
+     "omr": "beroende_handelser",
+     "omrNamn": "Beroende händelser",
+     "nyckel": "v1-26xsweopghe",
+     "id": [
+      "5.436",
+      "5.437",
+      "5.438"
+     ],
+     "traningsnivaer": [
+      1
+     ],
+     "familjer": [
+      "Dragning utan återläggning"
+     ],
+     "exempel": "I en påse finns 2 röda och 8 blå kulor. Två kulor dras utan återläggning. Hur stor är sannolikheten att båda är röda?"
+    },
+    {
+     "omr": "beroende_handelser",
+     "omrNamn": "Beroende händelser",
+     "nyckel": "v1-18vb0mfrh91",
+     "id": [
+      "5.439",
+      "5.440",
+      "5.441"
+     ],
+     "traningsnivaer": [
+      2
+     ],
+     "familjer": [
+      "Dragning utan återläggning"
+     ],
+     "exempel": "I en påse finns 4 röda och 6 blå kulor. Två kulor dras utan återläggning. Hur stor är sannolikheten att den första är röd och den andra blå?"
+    },
+    {
+     "omr": "beroende_handelser",
+     "omrNamn": "Beroende händelser",
+     "nyckel": "v1-140wb8fuzax",
+     "id": [
+      "5.442",
+      "5.443",
+      "5.444"
+     ],
+     "traningsnivaer": [
+      2
+     ],
+     "familjer": [
+      "Dragning utan återläggning"
+     ],
+     "exempel": "I en påse finns 2 röda och 8 blå kulor. Två kulor dras utan återläggning. Hur stor är sannolikheten att det blir en kula av varje färg?"
+    },
+    {
+     "omr": "brakrakning",
+     "omrNamn": "Beräkningar med tal i bråkform",
+     "nyckel": "v1-w2no8vbozm",
+     "id": [
+      "0.1266",
+      "0.1267",
+      "0.1268",
+      "0.1269",
+      "0.1270"
+     ],
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "familjer": [
+      "Räkna med bråk"
+     ],
+     "exempel": "Beräkna. a) \\(\\frac{1}{5}+\\frac{2}{5}\\) b) \\(\\frac{3}{7}+\\frac{2}{7}\\) c) \\(\\frac{1}{9}+\\frac{4}{9}\\)"
+    },
+    {
+     "omr": "brakrakning",
+     "omrNamn": "Beräkningar med tal i bråkform",
+     "nyckel": "v1-19zfmufdsoe",
+     "id": [
+      "0.1272",
+      "0.1273",
+      "0.1274",
+      "0.1276",
+      "0.1277"
+     ],
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "familjer": [
+      "Räkna med bråk"
+     ],
+     "exempel": "Beräkna. a) \\(\\frac{4}{5}-\\frac{1}{5}\\) b) \\(\\frac{6}{7}-\\frac{2}{7}\\) c) \\(\\frac{7}{9}-\\frac{2}{9}\\)"
+    },
+    {
+     "omr": "brakrakning",
+     "omrNamn": "Beräkningar med tal i bråkform",
+     "nyckel": "v1-e2wy45cp4s",
+     "id": [
+      "0.1278",
+      "0.1279",
+      "0.1280",
+      "0.1281"
+     ],
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "familjer": [
+      "Räkna med bråk"
+     ],
+     "exempel": "Beräkna. a) \\(\\frac{1}{2}\\cdot\\frac{1}{3}\\) b) \\(\\frac{1}{4}\\cdot\\frac{1}{5}\\) c) \\(\\frac{2}{3}\\cdot\\frac{1}{5}\\)"
+    },
+    {
+     "omr": "brakrakning",
+     "omrNamn": "Beräkningar med tal i bråkform",
+     "nyckel": "v1-1jcdg0aczaw",
+     "id": [
+      "0.1284",
+      "0.1285",
+      "0.1288",
+      "0.1289"
+     ],
+     "traningsnivaer": [
+      2
+     ],
+     "familjer": [
+      "Räkna med bråk"
+     ],
+     "exempel": "Beräkna. a) \\(\\frac{1}{2}\\div\\frac{1}{4}\\) b) \\(\\frac{1}{3}\\div\\frac{1}{6}\\) c) \\(\\frac{3}{4}\\div\\frac{1}{8}\\)"
+    },
+    {
+     "omr": "decimaltal_positionssystem",
+     "omrNamn": "Tal i decimalform",
+     "nyckel": "v1-1vidm20ujkn",
+     "id": [
+      "0.1088",
+      "0.1089",
+      "0.1090"
+     ],
+     "traningsnivaer": [
+      2
+     ],
+     "familjer": [
+      "Jämföra decimaltal"
+     ],
+     "exempel": "Skriv talen i storleksordning. Börja med det minsta. \\[0{,}7\\qquad0{,}07\\qquad0{,}707\\qquad0{,}77\\]"
+    },
+    {
+     "omr": "decimaltal_positionssystem",
+     "omrNamn": "Tal i decimalform",
+     "nyckel": "v1-2er9n2emy31",
+     "id": [
+      "0.1127",
+      "0.1128",
+      "0.1129"
+     ],
+     "traningsnivaer": [
+      2
+     ],
+     "familjer": [
+      "Jämföra decimaltal"
+     ],
+     "exempel": "Vilket alternativ visar rätt storleksordning och förklaring? Börja med det minsta. Räkna inte ut värdena. \\(0{,}98\\cdot45\\), \\(45\\), \\(\\frac{45}{0{,}98}\\)"
+    },
+    {
+     "omr": "enhetsbyten",
+     "omrNamn": "Enhetsbyten",
+     "nyckel": "v1-m10cvr7twq",
+     "id": [
+      "0.1118",
+      "0.1119",
+      "0.1120"
+     ],
+     "traningsnivaer": [
+      2
+     ],
+     "familjer": [
+      "Enhetsbyten i tillämpningar"
+     ],
+     "exempel": "Jämför längderna \\(0{,}4\\,\\text{m}\\), \\(8\\,\\text{cm}\\), \\(70\\,\\text{mm}\\), \\(1{,}2\\,\\text{dm}\\) och \\(5\\,\\text{dm}\\). a) Vilken längd är längst? Skriv den i meter. b) Vilken längd är kortast? Skriv den i meter."
+    },
+    {
+     "omr": "genomsnittlig_forandring",
+     "omrNamn": "Genomsnittlig procentuell förändring",
+     "nyckel": "v1-2880chg9qwe",
+     "id": [
+      "3.498",
+      "3.500",
+      "3.502"
+     ],
+     "traningsnivaer": [
+      1
+     ],
+     "familjer": [
+      "Beräkna genomsnittlig procentuell förändring"
+     ],
+     "exempel": "Ett värde ökar från 200 till 242 på 2 år. Bestäm den genomsnittliga årliga förändringsfaktorn."
+    },
+    {
+     "omr": "genomsnittlig_forandring",
+     "omrNamn": "Genomsnittlig procentuell förändring",
+     "nyckel": "v1-bevllc6abj",
+     "id": [
+      "3.503",
+      "3.504",
+      "3.506",
+      "3.508"
+     ],
+     "traningsnivaer": [
+      2
+     ],
+     "familjer": [
+      "Beräkna genomsnittlig procentuell förändring"
+     ],
+     "exempel": "Ett värde ökade från 50 000 till 65 000 på 5 år. Hur stor var den genomsnittliga årliga ökningen i procent?"
+    },
+    {
+     "omr": "index",
+     "omrNamn": "Index",
+     "nyckel": "v1-w1mavz7qpe",
+     "id": [
+      "3.455",
+      "3.456",
+      "3.458"
+     ],
+     "traningsnivaer": [
+      1
+     ],
+     "familjer": [
+      "Procentuell förändring av index"
+     ],
+     "exempel": "Ett prisindex har basåret 2010, där indexet är 100. År 2024 är indexet 118. Hur många procent har priserna ökat sedan basåret?"
+    },
+    {
+     "omr": "index",
+     "omrNamn": "Index",
+     "nyckel": "v1-2dv08srp628",
+     "id": [
+      "3.459",
+      "3.460",
+      "3.461",
+      "3.462",
+      "3.463"
+     ],
+     "traningsnivaer": [
+      2
+     ],
+     "familjer": [
+      "Index och priser"
+     ],
+     "exempel": "En vara kostade 250 kr när KPI var 100. Nu är KPI 118. Vad borde varan kosta nu om priset har följt KPI?"
+    },
+    {
+     "omr": "jamfora_modeller",
+     "omrNamn": "Matematiska modeller",
+     "nyckel": "v1-2adwyhsnoce",
+     "id": [
+      "2.538",
+      "2.539",
+      "2.540"
+     ],
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "familjer": [
+      "Jämföra linjär och exponentiell tillväxt"
+     ],
+     "exempel": "Två sparplaner startar med 1000 kr. Plan A ökar med 50 kr per år. Plan B ökar med 8 % per år. Beräkna värdet av varje plan efter 3 år."
+    },
+    {
+     "omr": "potensfunktioner",
+     "omrNamn": "Potensfunktioner",
+     "nyckel": "v1-2fm9yan3lm7",
+     "id": [
+      "2.362",
+      "2.363",
+      "2.364",
+      "2.365"
+     ],
+     "traningsnivaer": [
+      2
+     ],
+     "familjer": [
+      "Skalning med potensfunktioner"
+     ],
+     "exempel": "En storhet beskrivs av en potensfunktion \\(y=Cx^{2}\\). x-värdet multipliceras med 2. Med vilken faktor multipliceras y-värdet?"
+    },
+    {
+     "omr": "procent",
+     "omrNamn": "Procentuella förändringar och jämförelser",
+     "nyckel": "v1-1f531r1tabc",
+     "id": [
+      "3.547",
+      "3.548",
+      "3.549"
+     ],
+     "traningsnivaer": [
+      2
+     ],
+     "familjer": [
+      "Procent i tillämpningar"
+     ],
+     "exempel": "En månadslön är 34 750 kr före skatt. Efter skatt betalas 25 466 kr ut. Hur många procent av lönen går till skatt?"
+    },
+    {
+     "omr": "proportionalitet_grunder",
+     "omrNamn": "Proportionalitet",
+     "nyckel": "v1-19k02k8geiy",
+     "id": [
+      "0.1130",
+      "0.1131",
+      "0.1132"
+     ],
+     "traningsnivaer": [
+      2
+     ],
+     "familjer": [
+      "Proportionella samband"
+     ],
+     "exempel": "En löneökning på 1,5 % motsvarar 300 kr. Hur många kronor skulle en ökning på 4 % av samma lön motsvara?"
+    },
+    {
+     "omr": "ranta",
+     "omrNamn": "Ränta",
+     "nyckel": "v1-1u7x2doh0ql",
+     "id": [
+      "3.514",
+      "3.515",
+      "3.516"
+     ],
+     "traningsnivaer": [
+      1
+     ],
+     "familjer": [
+      "Ränta under ett år"
+     ],
+     "exempel": "Du sätter in 12 000 kr på ett konto med räntan 2,5 % per år. Hur mycket ränta får du efter ett år?"
+    },
+    {
+     "omr": "ranta",
+     "omrNamn": "Ränta",
+     "nyckel": "v1-hpyqyf7kcc",
+     "id": [
+      "3.518",
+      "3.519",
+      "3.520",
+      "3.521"
+     ],
+     "traningsnivaer": [
+      2
+     ],
+     "familjer": [
+      "Ränta på ränta"
+     ],
+     "exempel": "10 000 kr sätts in på ett konto med räntan 3 % per år. Räntan läggs till kapitalet varje år. Hur mycket finns på kontot efter 5 år?"
+    },
+    {
+     "omr": "ranta",
+     "omrNamn": "Ränta",
+     "nyckel": "v1-2di59as1nvf",
+     "id": [
+      "3.522",
+      "3.523",
+      "3.524"
+     ],
+     "traningsnivaer": [
+      2
+     ],
+     "familjer": [
+      "Ränta på ränta"
+     ],
+     "exempel": "20 000 kr sätts in till räntan 4 % per år. Hur mycket ränta har insättningen gett totalt efter 3 år?"
+    },
+    {
+     "omr": "upprepade_forandringar",
+     "omrNamn": "Förändringar i flera steg",
+     "nyckel": "v1-1gr61cog41p",
+     "id": [
+      "3.486",
+      "3.487",
+      "3.488"
+     ],
+     "traningsnivaer": [
+      1
+     ],
+     "familjer": [
+      "Total förändring i flera steg"
+     ],
+     "exempel": "Ett pris höjs först med 20 % och sänks sedan med 20 %. Med hur många procent har priset totalt minskat?"
+    }
+   ],
+   "inledningar": [
+    {
+     "omr": "amortering",
+     "omrNamn": "Amortering och lån",
+     "inledning": "ett lån på #",
+     "antal": 23,
+     "antalIOmradet": 50,
+     "id": [
+      "3.09",
+      "3.92",
+      "3.93",
+      "3.95",
+      "3.96",
+      "3.185",
+      "3.202",
+      "3.221",
+      "3.224",
+      "3.249",
+      "3.527",
+      "3.528",
+      "3.531",
+      "3.532",
+      "3.533",
+      "3.534",
+      "3.539",
+      "3.661",
+      "3.663",
+      "3.664",
+      "3.666",
+      "3.669",
+      "3.670"
+     ]
+    },
+    {
+     "omr": "beroende_handelser",
+     "omrNamn": "Beroende händelser",
+     "inledning": "i en påse finns",
+     "antal": 21,
+     "antalIOmradet": 62,
+     "id": [
+      "5.54",
+      "5.149",
+      "5.246",
+      "5.247",
+      "5.248",
+      "5.249",
+      "5.251",
+      "5.252",
+      "5.253",
+      "5.433",
+      "5.434",
+      "5.435",
+      "5.436",
+      "5.437",
+      "5.438",
+      "5.439",
+      "5.440",
+      "5.441",
+      "5.442",
+      "5.443",
+      "5.444"
+     ]
+    },
+    {
+     "omr": "programmering",
+     "omrNamn": "Programmering",
+     "inledning": "vad skriver programmet ut",
+     "antal": 10,
+     "antalIOmradet": 34,
+     "id": [
+      "6.417",
+      "6.418",
+      "6.420",
+      "6.421",
+      "6.423",
+      "6.430",
+      "6.432",
+      "6.434",
+      "6.436",
+      "6.439"
+     ]
+    },
+    {
+     "omr": "pythagoras",
+     "omrNamn": "Pythagoras sats",
+     "inledning": "en rätvinklig triangel har",
+     "antal": 15,
+     "antalIOmradet": 48,
+     "id": [
+      "4.11",
+      "4.71",
+      "4.73",
+      "4.75",
+      "4.76",
+      "4.197",
+      "4.198",
+      "4.200",
+      "4.202",
+      "4.203",
+      "4.204",
+      "4.208",
+      "4.403",
+      "4.416",
+      "4.417"
+     ]
+    },
+    {
+     "omr": "ranta",
+     "omrNamn": "Ränta",
+     "inledning": "# kr sätts in",
+     "antal": 11,
+     "antalIOmradet": 51,
+     "id": [
+      "3.80",
+      "3.217",
+      "3.518",
+      "3.519",
+      "3.520",
+      "3.521",
+      "3.522",
+      "3.523",
+      "3.524",
+      "3.674",
+      "3.678"
+     ]
+    },
+    {
+     "omr": "sinus_cosinus_tangens",
+     "omrNamn": "Sinus, cosinus och tangens",
+     "inledning": "i en rätvinklig triangel",
+     "antal": 18,
+     "antalIOmradet": 58,
+     "id": [
+      "4.14",
+      "4.32",
+      "4.38",
+      "4.43",
+      "4.46",
+      "4.48",
+      "4.160",
+      "4.161",
+      "4.171",
+      "4.186",
+      "4.211",
+      "4.213",
+      "4.214",
+      "4.215",
+      "4.217",
+      "4.218",
+      "4.224",
+      "4.226"
+     ]
+    }
+   ],
+   "kortserier": [
+    {
+     "omr": "andelar",
+     "omrNamn": "Andelar i procent",
+     "nyckel": "v1-1nil37lqgy1",
+     "kort": [
+      "0.1106",
+      "0.1107",
+      "0.1108"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Hur många procent är 15 av 60?"
+    },
+    {
+     "omr": "andelar",
+     "omrNamn": "Andelar i procent",
+     "nyckel": "v1-1rftxjb8tqv",
+     "kort": [
+      "0.1290a",
+      "0.1290b",
+      "0.1290c",
+      "0.1291a",
+      "0.1291b",
+      "0.1291c",
+      "0.1292a",
+      "0.1292b",
+      "0.1292c",
+      "0.1293a",
+      "0.1293b",
+      "0.1293c"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Hur mycket är \\(10\\,\\%\\) av \\(80\\)?"
+    },
+    {
+     "omr": "andelar",
+     "omrNamn": "Andelar i procent",
+     "nyckel": "v1-1eam1aonrvo",
+     "kort": [
+      "0.1294a",
+      "0.1294b",
+      "0.1294c",
+      "0.1295a",
+      "0.1295b",
+      "0.1295c",
+      "0.1296a",
+      "0.1296b",
+      "0.1296c",
+      "0.1297a",
+      "0.1297b",
+      "0.1297c",
+      "0.1370a",
+      "0.1370b",
+      "0.1370c",
+      "0.1370d",
+      "0.1371",
+      "0.1372a",
+      "0.1372b"
+     ],
+     "antalUppgifter": 7,
+     "traningsnivaer": [
+      1,
+      2,
+      3
+     ],
+     "exempel": "Hur många procent är \\(6\\) av \\(24\\)?"
+    },
+    {
+     "omr": "andelar",
+     "omrNamn": "Andelar i procent",
+     "nyckel": "v1-19rqpy21thr",
+     "kort": [
+      "0.1298a",
+      "0.1298b",
+      "0.1298c",
+      "0.1299a",
+      "0.1299b",
+      "0.1299c",
+      "0.1300a",
+      "0.1300b",
+      "0.1300c",
+      "0.1301a",
+      "0.1301b",
+      "0.1301c"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "\\(50\\,\\%\\) av ett tal är \\(18\\). Vilket är talet?"
+    },
+    {
+     "omr": "andelar",
+     "omrNamn": "Andelar i procent",
+     "nyckel": "v1-13vc1arjoj6",
+     "kort": [
+      "0.1363a",
+      "0.1363b",
+      "0.1363c",
+      "0.1363d",
+      "0.1364a",
+      "0.1364b",
+      "0.1365",
+      "0.1366a",
+      "0.1366b",
+      "0.1366c",
+      "0.1367"
+     ],
+     "antalUppgifter": 5,
+     "traningsnivaer": [
+      1,
+      2,
+      3
+     ],
+     "exempel": "Beräkna \\(10\\,\\%\\) av \\(80\\)."
+    },
+    {
+     "omr": "arcusfunktioner",
+     "omrNamn": "Bestämma vinklar",
+     "nyckel": "v1-w5p67qu9v",
+     "kort": [
+      "4.436",
+      "4.437",
+      "4.438",
+      "4.439",
+      "4.440",
+      "4.441",
+      "4.442"
+     ],
+     "antalUppgifter": 7,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Hur många grader är vinkeln \\(v\\) i triangeln? Figuren är inte skalenlig."
+    },
+    {
+     "omr": "avrundning",
+     "omrNamn": "Avrundning",
+     "nyckel": "v1-29vkkyzst80",
+     "kort": [
+      "0.178",
+      "0.179",
+      "0.718",
+      "0.719",
+      "0.1000",
+      "0.1085",
+      "0.1086"
+     ],
+     "antalUppgifter": 7,
+     "traningsnivaer": [
+      1,
+      2,
+      3
+     ],
+     "exempel": "Avrunda 6,748 till en decimal."
+    },
+    {
+     "omr": "avrundning",
+     "omrNamn": "Avrundning",
+     "nyckel": "v1-29ydv2eczig",
+     "kort": [
+      "0.180",
+      "0.185",
+      "0.189",
+      "0.717",
+      "0.721",
+      "0.908",
+      "0.1087"
+     ],
+     "antalUppgifter": 7,
+     "traningsnivaer": [
+      1,
+      2,
+      3
+     ],
+     "exempel": "Avrunda 12,486 till två decimaler."
+    },
+    {
+     "omr": "avrundning",
+     "omrNamn": "Avrundning",
+     "nyckel": "v1-ar9aefgw01",
+     "kort": [
+      "0.183",
+      "0.723",
+      "0.726"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Avrunda 8 651 till närmaste tusental."
+    },
+    {
+     "omr": "avrundning",
+     "omrNamn": "Avrundning",
+     "nyckel": "v1-2c2w65q6a7u",
+     "kort": [
+      "0.184",
+      "0.724",
+      "0.725"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Avrunda 149,6 till närmaste tiotal."
+    },
+    {
+     "omr": "beroende_handelser",
+     "omrNamn": "Beroende händelser",
+     "nyckel": "v1-uu1bi11u0r",
+     "kort": [
+      "5.433",
+      "5.434",
+      "5.435"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "I en påse finns 4 röda och 6 blå kulor. En röd kula dras och läggs inte tillbaka. Hur stor är sannolikheten att nästa kula också är röd?"
+    },
+    {
+     "omr": "beroende_handelser",
+     "omrNamn": "Beroende händelser",
+     "nyckel": "v1-26xsweopghe",
+     "kort": [
+      "5.436",
+      "5.437",
+      "5.438"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "I en påse finns 2 röda och 8 blå kulor. Två kulor dras utan återläggning. Hur stor är sannolikheten att båda är röda?"
+    },
+    {
+     "omr": "beroende_handelser",
+     "omrNamn": "Beroende händelser",
+     "nyckel": "v1-18vb0mfrh91",
+     "kort": [
+      "5.439",
+      "5.440",
+      "5.441"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "I en påse finns 4 röda och 6 blå kulor. Två kulor dras utan återläggning. Hur stor är sannolikheten att den första är röd och den andra blå?"
+    },
+    {
+     "omr": "beroende_handelser",
+     "omrNamn": "Beroende händelser",
+     "nyckel": "v1-140wb8fuzax",
+     "kort": [
+      "5.442",
+      "5.443",
+      "5.444"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "I en påse finns 2 röda och 8 blå kulor. Två kulor dras utan återläggning. Hur stor är sannolikheten att det blir en kula av varje färg?"
+    },
+    {
+     "omr": "bestamma_linjar_funktion",
+     "omrNamn": "Bestämma en linjär funktion",
+     "nyckel": "v1-apnfnq6121",
+     "kort": [
+      "2.489",
+      "2.490",
+      "2.491"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Tabellen visar värden för en linjär funktion \\(y=kx+m\\). Bestäm k och m. x 0 1 2 3 y 3 7 11 15"
+    },
+    {
+     "omr": "brakform",
+     "omrNamn": "Tal i bråkform",
+     "nyckel": "v1-uevp3gtihr",
+     "kort": [
+      "0.30",
+      "0.932",
+      "0.943"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Skriv 0,125 som ett bråk i enklaste form."
+    },
+    {
+     "omr": "brakform",
+     "omrNamn": "Tal i bråkform",
+     "nyckel": "v1-qw6ehbjbu4",
+     "kort": [
+      "0.1133",
+      "0.1134",
+      "0.1135"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2,
+      3
+     ],
+     "exempel": "Ge ett bråktal som är större än \\(\\frac{3}{5}\\) och mindre än \\(\\frac{2}{3}\\)."
+    },
+    {
+     "omr": "brakform",
+     "omrNamn": "Tal i bråkform",
+     "nyckel": "v1-kmx16q1s03",
+     "kort": [
+      "0.1373a",
+      "0.1373b",
+      "0.1373c",
+      "0.1373d",
+      "0.1374",
+      "0.1375a",
+      "0.1375b",
+      "0.1375c",
+      "0.1376a",
+      "0.1376b"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      1,
+      2,
+      3
+     ],
+     "exempel": "Förkorta \\(\\frac{6}{8}\\) så långt som möjligt."
+    },
+    {
+     "omr": "brakrakning",
+     "omrNamn": "Beräkningar med tal i bråkform",
+     "nyckel": "v1-kmx16q1s03",
+     "kort": [
+      "0.300",
+      "0.303",
+      "0.304"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Förkorta \\(\\frac{42}{63}\\) så långt som möjligt."
+    },
+    {
+     "omr": "brakrakning",
+     "omrNamn": "Beräkningar med tal i bråkform",
+     "nyckel": "v1-2a089ywi6a5",
+     "kort": [
+      "0.705",
+      "0.1266a",
+      "0.1266b",
+      "0.1266c",
+      "0.1267a",
+      "0.1267b",
+      "0.1267c",
+      "0.1268a",
+      "0.1268b",
+      "0.1268c",
+      "0.1269a",
+      "0.1269b",
+      "0.1269c",
+      "0.1270a",
+      "0.1270b",
+      "0.1270c",
+      "0.1271c",
+      "0.1332"
+     ],
+     "antalUppgifter": 8,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Beräkna \\(\\frac{2}{3}+\\frac{1}{6}\\)."
+    },
+    {
+     "omr": "brakrakning",
+     "omrNamn": "Beräkningar med tal i bråkform",
+     "nyckel": "v1-208ygah3b22",
+     "kort": [
+      "0.707",
+      "0.1272a",
+      "0.1272b",
+      "0.1272c",
+      "0.1273a",
+      "0.1273b",
+      "0.1273c",
+      "0.1274a",
+      "0.1274b",
+      "0.1274c",
+      "0.1276a",
+      "0.1276b",
+      "0.1276c",
+      "0.1277a",
+      "0.1277b",
+      "0.1277c",
+      "0.1334"
+     ],
+     "antalUppgifter": 7,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Beräkna \\(\\frac{5}{6}-\\frac{3}{4}\\)."
+    },
+    {
+     "omr": "brakrakning",
+     "omrNamn": "Beräkningar med tal i bråkform",
+     "nyckel": "v1-jnrxtxtfs5",
+     "kort": [
+      "0.708",
+      "0.1278a",
+      "0.1278b",
+      "0.1278c",
+      "0.1279a",
+      "0.1279b",
+      "0.1279c",
+      "0.1280a",
+      "0.1280b",
+      "0.1280c",
+      "0.1281a",
+      "0.1281b",
+      "0.1281c",
+      "0.1283c"
+     ],
+     "antalUppgifter": 6,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Beräkna \\(\\frac{2}{5}\\cdot\\frac{15}{4}\\)."
+    },
+    {
+     "omr": "brakrakning",
+     "omrNamn": "Beräkningar med tal i bråkform",
+     "nyckel": "v1-2epnn4ysuav",
+     "kort": [
+      "0.1103b",
+      "0.1104b",
+      "0.1105b"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Beräkna och svara med ett förkortat bråk. \\[\\frac{3}{4}\\cdot\\frac{2}{7}\\]"
+    },
+    {
+     "omr": "brakrakning",
+     "omrNamn": "Beräkningar med tal i bråkform",
+     "nyckel": "v1-28c2usqya2r",
+     "kort": [
+      "0.1284a",
+      "0.1284b",
+      "0.1284c",
+      "0.1285a",
+      "0.1285b",
+      "0.1285c",
+      "0.1288a",
+      "0.1288b",
+      "0.1288c",
+      "0.1289a",
+      "0.1289b",
+      "0.1289c"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Beräkna \\(\\frac{1}{2}\\div\\frac{1}{4}\\)."
+    },
+    {
+     "omr": "brakrakning",
+     "omrNamn": "Beräkningar med tal i bråkform",
+     "nyckel": "v1-1156xodyeov",
+     "kort": [
+      "0.1330a",
+      "0.1330b",
+      "0.1330c",
+      "0.1333a",
+      "0.1333b",
+      "0.1335a",
+      "0.1336b"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      1,
+      2,
+      3
+     ],
+     "exempel": "Beräkna. \\(\\frac{1}{5}+\\frac{2}{5}\\)"
+    },
+    {
+     "omr": "brakrakning",
+     "omrNamn": "Beräkningar med tal i bråkform",
+     "nyckel": "v1-278sulmx685",
+     "kort": [
+      "0.1330d",
+      "0.1331a",
+      "0.1331b",
+      "0.1333c",
+      "0.1335b"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      1,
+      2,
+      3
+     ],
+     "exempel": "Beräkna. \\(\\frac{5}{6}-\\frac{3}{8}\\)"
+    },
+    {
+     "omr": "decimaltal_positionssystem",
+     "omrNamn": "Tal i decimalform",
+     "nyckel": "v1-18se6qz2v11",
+     "kort": [
+      "0.696",
+      "0.697",
+      "0.698"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Skriv talet som består av 4 ental, 0 tiondelar och 6 hundradelar."
+    },
+    {
+     "omr": "decimaltal_positionssystem",
+     "omrNamn": "Tal i decimalform",
+     "nyckel": "v1-1vidm20ujkn",
+     "kort": [
+      "0.1088",
+      "0.1089",
+      "0.1090"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Skriv talen i storleksordning. Börja med det minsta. \\[0{,}7\\qquad0{,}07\\qquad0{,}707\\qquad0{,}77\\]"
+    },
+    {
+     "omr": "decimaltal_positionssystem",
+     "omrNamn": "Tal i decimalform",
+     "nyckel": "v1-2er9n2emy31",
+     "kort": [
+      "0.1127",
+      "0.1128",
+      "0.1129"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Vilket alternativ visar rätt storleksordning och förklaring? Börja med det minsta. Räkna inte ut värdena. \\(0{,}98\\cdot45\\), \\(45\\), \\(\\frac{45}{0{,}98}\\)"
+    },
+    {
+     "omr": "decimaltal_positionssystem",
+     "omrNamn": "Tal i decimalform",
+     "nyckel": "v1-24vq9l5uhx1",
+     "kort": [
+      "0.1343b",
+      "0.1343d",
+      "0.1349b",
+      "0.1352a"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1,
+      2,
+      3
+     ],
+     "exempel": "Beräkna utan räknare. \\(7{,}2-4{,}8\\)"
+    },
+    {
+     "omr": "decimaltal_positionssystem",
+     "omrNamn": "Tal i decimalform",
+     "nyckel": "v1-l1hxxsoegj",
+     "kort": [
+      "0.1344a",
+      "0.1345a",
+      "0.1345b",
+      "0.1345c",
+      "0.1349c",
+      "0.1350a",
+      "0.1352b"
+     ],
+     "antalUppgifter": 5,
+     "traningsnivaer": [
+      1,
+      2,
+      3
+     ],
+     "exempel": "Beräkna utan räknare. \\(0{,}45\\cdot 100\\)"
+    },
+    {
+     "omr": "decimaltal_positionssystem",
+     "omrNamn": "Tal i decimalform",
+     "nyckel": "v1-1gjpwoibunl",
+     "kort": [
+      "0.1344b",
+      "0.1346a",
+      "0.1346b",
+      "0.1346c",
+      "0.1349d",
+      "0.1350b",
+      "0.1350c"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "exempel": "Beräkna utan räknare. \\(62{,}5\\div 1000\\)"
+    },
+    {
+     "omr": "ekv_brak",
+     "omrNamn": "Bråk i uttryck och ekvationer",
+     "nyckel": "v1-1fzwvh6zpop",
+     "kort": [
+      "1.1348",
+      "1.1359",
+      "1.1364"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Lös ekvationen \\(\\frac{2x}{3}=8\\)."
+    },
+    {
+     "omr": "ekv_brak",
+     "omrNamn": "Bråk i uttryck och ekvationer",
+     "nyckel": "v1-wwqbslko6b",
+     "kort": [
+      "1.1570",
+      "1.1573",
+      "1.1600"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Förenkla uttrycket. \\[\\frac{2x}{3}+\\frac{x}{6}\\]"
+    },
+    {
+     "omr": "ekv_brak",
+     "omrNamn": "Bråk i uttryck och ekvationer",
+     "nyckel": "v1-2ertt3qck86",
+     "kort": [
+      "1.1571",
+      "1.1574",
+      "1.1598",
+      "1.1599",
+      "1.1603"
+     ],
+     "antalUppgifter": 5,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Förenkla uttrycket. \\[\\frac{3x}{4}-\\frac{x}{6}\\]"
+    },
+    {
+     "omr": "ekv_brak",
+     "omrNamn": "Bråk i uttryck och ekvationer",
+     "nyckel": "v1-l9aaa370jt",
+     "kort": [
+      "1.1587",
+      "1.1614",
+      "1.1616"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Lös ekvationen. \\[\\frac{2x}{3}-\\frac{x}{4}=-5\\]"
+    },
+    {
+     "omr": "ekv_flera_variabeltermer",
+     "omrNamn": "Ekvationer med flera variabeltermer",
+     "nyckel": "v1-102xly3g2ih",
+     "kort": [
+      "1.207",
+      "1.1076",
+      "1.1081",
+      "1.1736",
+      "1.1877"
+     ],
+     "antalUppgifter": 5,
+     "traningsnivaer": [
+      2,
+      3
+     ],
+     "exempel": "Lös ekvationen \\(7x-4=3x+20\\)."
+    },
+    {
+     "omr": "ekv_flera_variabeltermer",
+     "omrNamn": "Ekvationer med flera variabeltermer",
+     "nyckel": "v1-1a8d8yw6xxx",
+     "kort": [
+      "1.1059",
+      "1.1080",
+      "1.1314"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1,
+      2,
+      3
+     ],
+     "exempel": "Lös ekvationen \\(5x+3=2x+18\\)."
+    },
+    {
+     "omr": "ekv_flera_variabeltermer",
+     "omrNamn": "Ekvationer med flera variabeltermer",
+     "nyckel": "v1-1w7h2ys7qjp",
+     "kort": [
+      "1.1631b",
+      "1.1633b",
+      "1.1634a"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Lös ekvationen. \\(7x-4=3x+16\\)"
+    },
+    {
+     "omr": "ekv_parenteser",
+     "omrNamn": "Ekvationer med parenteser",
+     "nyckel": "v1-11l8ra7qi4t",
+     "kort": [
+      "1.111",
+      "1.1060",
+      "1.1754",
+      "1.1755"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Lös ekvationen \\(4(x-3)=28\\)."
+    },
+    {
+     "omr": "ekv_parenteser",
+     "omrNamn": "Ekvationer med parenteser",
+     "nyckel": "v1-y2rubp0zc8",
+     "kort": [
+      "1.1324",
+      "1.1333",
+      "1.1344",
+      "1.1753"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Lös ekvationen \\(2(x+3)=14\\)."
+    },
+    {
+     "omr": "enhetsbyten",
+     "omrNamn": "Enhetsbyten",
+     "nyckel": "v1-2b9779avq6p",
+     "kort": [
+      "0.1118a",
+      "0.1119a",
+      "0.1120a"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Jämför längderna \\(0{,}4\\,\\text{m}\\), \\(8\\,\\text{cm}\\), \\(70\\,\\text{mm}\\), \\(1{,}2\\,\\text{dm}\\) och \\(5\\,\\text{dm}\\). Vilken längd är längst? Skriv den i meter."
+    },
+    {
+     "omr": "enhetsbyten",
+     "omrNamn": "Enhetsbyten",
+     "nyckel": "v1-1tr13ry31p",
+     "kort": [
+      "0.1118b",
+      "0.1119b",
+      "0.1120b"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Jämför längderna \\(0{,}4\\,\\text{m}\\), \\(8\\,\\text{cm}\\), \\(70\\,\\text{mm}\\), \\(1{,}2\\,\\text{dm}\\) och \\(5\\,\\text{dm}\\). Vilken längd är kortast? Skriv den i mete…"
+    },
+    {
+     "omr": "faktorisering",
+     "omrNamn": "Faktorisera",
+     "nyckel": "v1-ua4uq96iz3",
+     "kort": [
+      "1.25",
+      "1.31",
+      "1.217",
+      "1.911",
+      "1.912",
+      "1.918",
+      "1.1687"
+     ],
+     "antalUppgifter": 7,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Bryt ut största möjliga faktor ur \\(8x+32\\)."
+    },
+    {
+     "omr": "faktorisering",
+     "omrNamn": "Faktorisera",
+     "nyckel": "v1-24bsu9zuu57",
+     "kort": [
+      "1.94",
+      "1.165",
+      "1.913"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Bryt ut största möjliga faktor ur \\(14x-35\\)."
+    },
+    {
+     "omr": "faktorisering",
+     "omrNamn": "Faktorisera",
+     "nyckel": "v1-5gby5aqxn",
+     "kort": [
+      "1.1685a",
+      "1.1685b",
+      "1.1688a",
+      "1.1691a",
+      "1.1693a",
+      "1.1698a",
+      "1.1700a",
+      "1.1808a"
+     ],
+     "antalUppgifter": 7,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Bryt ut största möjliga faktor. \\(5x+15\\)"
+    },
+    {
+     "omr": "faktorisering",
+     "omrNamn": "Faktorisera",
+     "nyckel": "v1-28upfien0ct",
+     "kort": [
+      "1.1685c",
+      "1.1689c",
+      "1.1698c"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      3
+     ],
+     "exempel": "Bryt ut största möjliga faktor. \\(8x^{2}-12x\\)"
+    },
+    {
+     "omr": "faktorisering",
+     "omrNamn": "Faktorisera",
+     "nyckel": "v1-derp3u15us",
+     "kort": [
+      "1.1686a",
+      "1.1686b",
+      "1.1689a",
+      "1.1698b"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Bryt ut största möjliga faktor. \\(4x-12\\)"
+    },
+    {
+     "omr": "funktionsbegreppet",
+     "omrNamn": "Skrivsättet f(x) och funktionsvärden",
+     "nyckel": "v1-6459korarb",
+     "kort": [
+      "2.12a",
+      "2.13a",
+      "2.13b",
+      "2.59a",
+      "2.59b",
+      "2.65a",
+      "2.245a",
+      "2.270a"
+     ],
+     "antalUppgifter": 6,
+     "traningsnivaer": [
+      1,
+      2,
+      3
+     ],
+     "exempel": "Grafen visar \\(y=f(x)\\). Bestäm \\(f(0)\\)."
+    },
+    {
+     "omr": "funktionsbegreppet",
+     "omrNamn": "Skrivsättet f(x) och funktionsvärden",
+     "nyckel": "v1-20xysp6cmsc",
+     "kort": [
+      "2.13c",
+      "2.14b",
+      "2.65b"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Grafen visar \\(y=f(x)\\). Lös \\(f(x)=3\\)."
+    },
+    {
+     "omr": "genomsnittlig_forandring",
+     "omrNamn": "Genomsnittlig procentuell förändring",
+     "nyckel": "v1-2880chg9qwe",
+     "kort": [
+      "3.498",
+      "3.500",
+      "3.502"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Ett värde ökar från 200 till 242 på 2 år. Bestäm den genomsnittliga årliga förändringsfaktorn."
+    },
+    {
+     "omr": "genomsnittlig_forandring",
+     "omrNamn": "Genomsnittlig procentuell förändring",
+     "nyckel": "v1-bevllc6abj",
+     "kort": [
+      "3.503",
+      "3.504",
+      "3.506",
+      "3.508"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Ett värde ökade från 50 000 till 65 000 på 5 år. Hur stor var den genomsnittliga årliga ökningen i procent?"
+    },
+    {
+     "omr": "grafisk_ekvationslosning",
+     "omrNamn": "Grafisk och digital ekvationslösning",
+     "nyckel": "v1-184oiiw9omf",
+     "kort": [
+      "2.458",
+      "2.459",
+      "2.460"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Lös ekvationen \\(f(x)=5\\) med hjälp av grafen. Den streckade linjen markerar \\(y=5\\)."
+    },
+    {
+     "omr": "grafisk_ekvationslosning",
+     "omrNamn": "Grafisk och digital ekvationslösning",
+     "nyckel": "v1-1j59i3tx79z",
+     "kort": [
+      "2.463",
+      "2.469",
+      "2.470"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Lös ekvationen \\(f(x)=0\\) med hjälp av grafen."
+    },
+    {
+     "omr": "grafisk_ekvationslosning",
+     "omrNamn": "Grafisk och digital ekvationslösning",
+     "nyckel": "v1-2e0l74q1w5",
+     "kort": [
+      "2.464",
+      "2.465",
+      "2.466",
+      "2.467",
+      "2.468"
+     ],
+     "antalUppgifter": 5,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Figuren visar graferna till f och g. Lös ekvationen \\(f(x)=g(x)\\)."
+    },
+    {
+     "omr": "grafisk_ekvationslosning",
+     "omrNamn": "Grafisk och digital ekvationslösning",
+     "nyckel": "v1-lwp6ucdmky",
+     "kort": [
+      "2.471",
+      "2.472",
+      "2.473"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Lös ekvationen \\(f(x)=3\\) med hjälp av grafen. Den streckade linjen är \\(y=3\\)."
+    },
+    {
+     "omr": "index",
+     "omrNamn": "Index",
+     "nyckel": "v1-w1mavz7qpe",
+     "kort": [
+      "3.455",
+      "3.456",
+      "3.458"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Ett prisindex har basåret 2010, där indexet är 100. År 2024 är indexet 118. Hur många procent har priserna ökat sedan basåret?"
+    },
+    {
+     "omr": "index",
+     "omrNamn": "Index",
+     "nyckel": "v1-2dv08srp628",
+     "kort": [
+      "3.459",
+      "3.460",
+      "3.461",
+      "3.462",
+      "3.463"
+     ],
+     "antalUppgifter": 5,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "En vara kostade 250 kr när KPI var 100. Nu är KPI 118. Vad borde varan kosta nu om priset har följt KPI?"
+    },
+    {
+     "omr": "index",
+     "omrNamn": "Index",
+     "nyckel": "v1-2gombu1fb8a",
+     "kort": [
+      "3.464",
+      "3.466",
+      "3.467"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Ett index ökade från 120 till 132. Hur många procent var ökningen?"
+    },
+    {
+     "omr": "jamfora_modeller",
+     "omrNamn": "Matematiska modeller",
+     "nyckel": "v1-2adwyhsnoce",
+     "kort": [
+      "2.538",
+      "2.539",
+      "2.540"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Två sparplaner startar med 1000 kr. Plan A ökar med 50 kr per år. Plan B ökar med 8 % per år. Beräkna värdet av varje plan efter 3 år."
+    },
+    {
+     "omr": "komplementhandelse",
+     "omrNamn": "Komplementhändelser",
+     "nyckel": "v1-kf9uhh1adv",
+     "kort": [
+      "5.449",
+      "5.450",
+      "5.451"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Sannolikheten för händelsen A är 0,35. Hur stor är sannolikheten att A inte inträffar?"
+    },
+    {
+     "omr": "korrelation",
+     "omrNamn": "Korrelation och kausalitet",
+     "nyckel": "v1-1rfxphot53n",
+     "kort": [
+      "5.71",
+      "5.75",
+      "5.77",
+      "5.166"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Beskriv korrelationen i punktdiagrammet."
+    },
+    {
+     "omr": "kvadratrotter",
+     "omrNamn": "Kvadratrötter och ekvationen x² = a",
+     "nyckel": "v1-1w6s0m96yei",
+     "kort": [
+      "4.551",
+      "4.554",
+      "4.752"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Beräkna \\(\\sqrt{144}\\)."
+    },
+    {
+     "omr": "linjara_ekvationer",
+     "omrNamn": "Linjära ekvationer",
+     "nyckel": "v1-d842jskao4",
+     "kort": [
+      "1.41",
+      "1.942",
+      "1.1056",
+      "1.1720"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Lös ekvationen \\(5x=45\\)."
+    },
+    {
+     "omr": "linjara_ekvationer",
+     "omrNamn": "Linjära ekvationer",
+     "nyckel": "v1-g37jvevqdp",
+     "kort": [
+      "1.179",
+      "1.944",
+      "1.1062",
+      "1.1721",
+      "1.1725",
+      "1.1739"
+     ],
+     "antalUppgifter": 6,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Lös ekvationen \\(7x+16=51\\)."
+    },
+    {
+     "omr": "linjara_ekvationer",
+     "omrNamn": "Linjära ekvationer",
+     "nyckel": "v1-16cpiozl91x",
+     "kort": [
+      "1.268",
+      "1.943",
+      "1.1057"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Lös ekvationen \\(\\frac{x}{4}=7\\)."
+    },
+    {
+     "omr": "linjara_ekvationer",
+     "omrNamn": "Linjära ekvationer",
+     "nyckel": "v1-18sa284zn8k",
+     "kort": [
+      "1.945",
+      "1.1058",
+      "1.1531",
+      "1.1625"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      1,
+      2,
+      4
+     ],
+     "exempel": "Lös ekvationen \\(5x-3=12\\)."
+    },
+    {
+     "omr": "linjara_ekvationer",
+     "omrNamn": "Linjära ekvationer",
+     "nyckel": "v1-13p4s1aj87g",
+     "kort": [
+      "1.1724",
+      "1.1726",
+      "1.1733",
+      "1.1737"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Vilket tal ska stå i rutan för att likheten ska gälla? \\(5{,}12+\\square+3{,}38=11{,}70\\)"
+    },
+    {
+     "omr": "linjara_funktioner",
+     "omrNamn": "Linjära funktioner",
+     "nyckel": "v1-gpfqx416wh",
+     "kort": [
+      "2.477",
+      "2.478",
+      "2.479"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Bestäm k-värdet och m-värdet för den räta linjen i figuren."
+    },
+    {
+     "omr": "multiplicera_uttryck",
+     "omrNamn": "Multiplikation av uttryck",
+     "nyckel": "v1-25gl6foawbl",
+     "kort": [
+      "1.17b",
+      "1.960",
+      "1.961"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Förenkla \\(9(x+3)\\)."
+    },
+    {
+     "omr": "negativa_tal",
+     "omrNamn": "Negativa tal",
+     "nyckel": "v1-1b6n0p4o10n",
+     "kort": [
+      "0.02a",
+      "0.1302a",
+      "0.1303a",
+      "0.1307a",
+      "0.1309a"
+     ],
+     "antalUppgifter": 5,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Beräkna. \\(-8+5\\)"
+    },
+    {
+     "omr": "negativa_tal",
+     "omrNamn": "Negativa tal",
+     "nyckel": "v1-19yreusrfmr",
+     "kort": [
+      "0.02c",
+      "0.32c",
+      "0.1302c"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Beräkna. \\(-3-7+12\\)"
+    },
+    {
+     "omr": "negativa_tal",
+     "omrNamn": "Negativa tal",
+     "nyckel": "v1-27cp2cr83pa",
+     "kort": [
+      "0.08a",
+      "0.08c",
+      "0.35a",
+      "0.1302d"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2,
+      3
+     ],
+     "exempel": "Beräkna. \\(-4-(-7)+2\\)"
+    },
+    {
+     "omr": "negativa_tal",
+     "omrNamn": "Negativa tal",
+     "nyckel": "v1-11xyvo9w752",
+     "kort": [
+      "0.32a",
+      "0.35c",
+      "0.1308a"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Beräkna. \\(-1{,}5+0{,}8-0{,}6\\)"
+    },
+    {
+     "omr": "negativa_tal",
+     "omrNamn": "Negativa tal",
+     "nyckel": "v1-puldp7qk42",
+     "kort": [
+      "0.1121",
+      "0.1122",
+      "0.1123"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Välj två negativa tal \\(a\\) och \\(b\\) så att \\(a-b=6\\). Svara med \\((a;b)\\)."
+    },
+    {
+     "omr": "negativa_tal",
+     "omrNamn": "Negativa tal",
+     "nyckel": "v1-1s3gkr72dca",
+     "kort": [
+      "0.1302b",
+      "0.1305a",
+      "0.1307b"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Beräkna. \\(3-9\\)"
+    },
+    {
+     "omr": "potensekvationer",
+     "omrNamn": "Potensekvationer",
+     "nyckel": "v1-1sftlv0ivow",
+     "kort": [
+      "3.17a",
+      "3.17b",
+      "3.17c",
+      "3.52a",
+      "3.52b",
+      "3.56a",
+      "3.56b"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Lös ekvationerna. \\(x^4=16\\)"
+    },
+    {
+     "omr": "potensekvationer",
+     "omrNamn": "Potensekvationer",
+     "nyckel": "v1-g8t56v4l5j",
+     "kort": [
+      "3.426",
+      "3.428",
+      "3.432",
+      "3.623"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Lös ekvationen \\(x^2=49\\), där \\(x>0\\)."
+    },
+    {
+     "omr": "potensekvationer",
+     "omrNamn": "Potensekvationer",
+     "nyckel": "v1-7fcejs5ur8",
+     "kort": [
+      "3.427",
+      "3.429",
+      "3.431",
+      "3.436",
+      "3.437",
+      "3.438",
+      "3.621"
+     ],
+     "antalUppgifter": 7,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Lös ekvationen \\(x^3=125\\)."
+    },
+    {
+     "omr": "potensekvationer",
+     "omrNamn": "Potensekvationer",
+     "nyckel": "v1-1t09ybu3vpx",
+     "kort": [
+      "3.430",
+      "3.439",
+      "3.624"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Lös ekvationen \\(2x^3=54\\)."
+    },
+    {
+     "omr": "potensfunktioner",
+     "omrNamn": "Potensfunktioner",
+     "nyckel": "v1-km3bz3sn6e",
+     "kort": [
+      "2.350",
+      "2.352",
+      "2.353"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Funktionen \\(f\\) ges av \\(f(x)=2x^{2}\\). Beräkna \\(f(3)\\)."
+    },
+    {
+     "omr": "potensfunktioner",
+     "omrNamn": "Potensfunktioner",
+     "nyckel": "v1-2fm9yan3lm7",
+     "kort": [
+      "2.362",
+      "2.363",
+      "2.364",
+      "2.365"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "En storhet beskrivs av en potensfunktion \\(y=Cx^{2}\\). x-värdet multipliceras med 2. Med vilken faktor multipliceras y-värdet?"
+    },
+    {
+     "omr": "potensfunktioner",
+     "omrNamn": "Potensfunktioner",
+     "nyckel": "v1-1e4pu07m6j",
+     "kort": [
+      "2.526",
+      "2.527",
+      "2.607"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Beräkna \\(f(3)\\) då \\(f(x)=2x^3\\)."
+    },
+    {
+     "omr": "prefix",
+     "omrNamn": "Prefix",
+     "nyckel": "v1-116bov13ah1",
+     "kort": [
+      "0.1097b",
+      "0.1098b",
+      "0.1099b"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Omvandla \\(6{,}2\\cdot10^{-2}\\,\\text{s}\\) till ms."
+    },
+    {
+     "omr": "procent",
+     "omrNamn": "Procentuella förändringar och jämförelser",
+     "nyckel": "v1-1f531r1tabc",
+     "kort": [
+      "3.547",
+      "3.548",
+      "3.549"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "En månadslön är 34 750 kr före skatt. Efter skatt betalas 25 466 kr ut. Hur många procent av lönen går till skatt?"
+    },
+    {
+     "omr": "proportionalitet_grunder",
+     "omrNamn": "Proportionalitet",
+     "nyckel": "v1-19k02k8geiy",
+     "kort": [
+      "0.1130",
+      "0.1131",
+      "0.1132"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "En löneökning på 1,5 % motsvarar 300 kr. Hur många kronor skulle en ökning på 4 % av samma lön motsvara?"
+    },
+    {
+     "omr": "pythagoras",
+     "omrNamn": "Pythagoras sats",
+     "nyckel": "v1-100814r0pfy",
+     "kort": [
+      "4.73",
+      "4.75",
+      "4.197",
+      "4.198"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "En rätvinklig triangel har kateterna 5 cm och 12 cm. Bestäm hypotenusan."
+    },
+    {
+     "omr": "pythagoras",
+     "omrNamn": "Pythagoras sats",
+     "nyckel": "v1-12siu8yd0ak",
+     "kort": [
+      "4.200",
+      "4.203",
+      "4.204"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "En rätvinklig triangel har hypotenusan 20 cm och en katet 12 cm. Bestäm den andra kateten."
+    },
+    {
+     "omr": "ranta",
+     "omrNamn": "Ränta",
+     "nyckel": "v1-1u7x2doh0ql",
+     "kort": [
+      "3.514",
+      "3.515",
+      "3.516"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Du sätter in 12 000 kr på ett konto med räntan 2,5 % per år. Hur mycket ränta får du efter ett år?"
+    },
+    {
+     "omr": "ranta",
+     "omrNamn": "Ränta",
+     "nyckel": "v1-hpyqyf7kcc",
+     "kort": [
+      "3.518",
+      "3.519",
+      "3.520",
+      "3.521"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "10 000 kr sätts in på ett konto med räntan 3 % per år. Räntan läggs till kapitalet varje år. Hur mycket finns på kontot efter 5 år?"
+    },
+    {
+     "omr": "ranta",
+     "omrNamn": "Ränta",
+     "nyckel": "v1-2di59as1nvf",
+     "kort": [
+      "3.522",
+      "3.523",
+      "3.524"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "20 000 kr sätts in till räntan 4 % per år. Hur mycket ränta har insättningen gett totalt efter 3 år?"
+    },
+    {
+     "omr": "representationer",
+     "omrNamn": "Koordinatsystem, formel, värdetabell och graf",
+     "nyckel": "v1-2e3a1m4qijz",
+     "kort": [
+      "2.501",
+      "2.502",
+      "2.503"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Tabellen visar ett linjärt samband. x 1 2 3 4 y 12 19 26 33 Vilket värde har y när x = 7?"
+    },
+    {
+     "omr": "sinus_cosinus_tangens",
+     "omrNamn": "Sinus, cosinus och tangens",
+     "nyckel": "v1-5ya96pus4z",
+     "kort": [
+      "4.423",
+      "4.424",
+      "4.425",
+      "4.426",
+      "4.427"
+     ],
+     "antalUppgifter": 5,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Hur lång är sidan x? Figuren är inte skalenlig."
+    },
+    {
+     "omr": "tal_rakneordning",
+     "omrNamn": "I vilken ordning ska vi räkna",
+     "nyckel": "v1-9xl7hnsy6",
+     "kort": [
+      "0.156",
+      "0.261",
+      "0.711"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Beräkna \\(6+3\\cdot4\\)."
+    },
+    {
+     "omr": "tal_rakneordning",
+     "omrNamn": "I vilken ordning ska vi räkna",
+     "nyckel": "v1-1a9zu8yyfcy",
+     "kort": [
+      "0.1079a",
+      "0.1080a",
+      "0.1081a"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Beräkna \\[16-3\\cdot4\\]"
+    },
+    {
+     "omr": "tal_rakneordning",
+     "omrNamn": "I vilken ordning ska vi räkna",
+     "nyckel": "v1-1m1yr7sesy4",
+     "kort": [
+      "0.1079b",
+      "0.1080b",
+      "0.1081b"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Beräkna \\[(-4)\\cdot(-5)-7\\]"
+    },
+    {
+     "omr": "tal_rakneordning",
+     "omrNamn": "I vilken ordning ska vi räkna",
+     "nyckel": "v1-11zmavaaecl",
+     "kort": [
+      "0.1079c",
+      "0.1080c",
+      "0.1081c"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Beräkna \\[100-11+4\\cdot2\\]"
+    },
+    {
+     "omr": "tal_rakneordning",
+     "omrNamn": "I vilken ordning ska vi räkna",
+     "nyckel": "v1-2741yh6bdiq",
+     "kort": [
+      "0.1079d",
+      "0.1080d",
+      "0.1081d"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Beräkna \\[\\frac{-24}{-6}+(-3)\\]"
+    },
+    {
+     "omr": "tiopotenser_prefix",
+     "omrNamn": "Tiopotenser och grundpotensform",
+     "nyckel": "v1-2ey8nn4x1fu",
+     "kort": [
+      "0.232",
+      "0.233",
+      "0.234",
+      "0.235",
+      "0.413",
+      "0.414",
+      "0.593",
+      "0.594",
+      "0.596",
+      "0.597",
+      "0.598",
+      "0.600",
+      "0.601",
+      "0.1109",
+      "0.1110",
+      "0.1111"
+     ],
+     "antalUppgifter": 16,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Skriv 4 500 i grundpotensform."
+    },
+    {
+     "omr": "tiopotenser_prefix",
+     "omrNamn": "Tiopotenser och grundpotensform",
+     "nyckel": "v1-1wfuld42js2",
+     "kort": [
+      "0.237",
+      "0.239",
+      "0.331",
+      "0.333",
+      "0.604",
+      "0.606"
+     ],
+     "antalUppgifter": 6,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Skriv \\(3{,}5\\cdot10^{-3}\\) i vanlig decimalform."
+    },
+    {
+     "omr": "tiopotenser_prefix",
+     "omrNamn": "Tiopotenser och grundpotensform",
+     "nyckel": "v1-r2fshch9pk",
+     "kort": [
+      "0.607",
+      "0.609",
+      "0.611"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Skriv \\(2{,}5\\cdot10^{6}\\) som ett vanligt tal utan potenser."
+    },
+    {
+     "omr": "tiopotenser_prefix",
+     "omrNamn": "Tiopotenser och grundpotensform",
+     "nyckel": "v1-164ekhqj0xu",
+     "kort": [
+      "0.608",
+      "0.610",
+      "0.612"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Skriv \\(4{,}03\\cdot10^{-2}\\) som ett vanligt tal utan potenser."
+    },
+    {
+     "omr": "upprepade_forandringar",
+     "omrNamn": "Förändringar i flera steg",
+     "nyckel": "v1-1mxnvmcg4g4",
+     "kort": [
+      "3.482",
+      "3.483",
+      "3.485"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Ett pris höjs med 10 % två gånger i rad. Vilken är den totala förändringsfaktorn?"
+    },
+    {
+     "omr": "upprepade_forandringar",
+     "omrNamn": "Förändringar i flera steg",
+     "nyckel": "v1-1gr61cog41p",
+     "kort": [
+      "3.486",
+      "3.487",
+      "3.488"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Ett pris höjs först med 20 % och sänks sedan med 20 %. Med hur många procent har priset totalt minskat?"
+    },
+    {
+     "omr": "upprepade_forandringar",
+     "omrNamn": "Förändringar i flera steg",
+     "nyckel": "v1-1t3me7s6haf",
+     "kort": [
+      "3.494",
+      "3.495",
+      "3.497"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Ett värde ökar med 6 % per år i 3 år. Hur många procent är den totala ökningen?"
+    },
+    {
+     "omr": "vektor_absolutbelopp",
+     "omrNamn": "Vektorers absolutbelopp",
+     "nyckel": "v1-2a7qkco1a13",
+     "kort": [
+      "4.493",
+      "4.495",
+      "4.498"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Beräkna \\(|\\vec v|\\) då \\(\\vec v=(3,4)\\)."
+    },
+    {
+     "omr": "vektor_addition_subtraktion",
+     "omrNamn": "Addition och subtraktion av vektorer",
+     "nyckel": "v1-1rzncxa5pu",
+     "kort": [
+      "4.25",
+      "4.124",
+      "4.483"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "\\(\\vec u=(3,-1)\\) och \\(\\vec v=(-2,4)\\). Bestäm \\(\\vec u+\\vec v\\)."
+    }
+   ]
+  },
+  {
+   "fil": "uppgifterma2.js",
+   "kod": "ma2",
+   "namn": "Ma2",
+   "utanforJamforelse": false,
+   "uppgifter": 4793,
+   "anvandarmetod": {
+    "grupper": 1,
+    "uppgifter": 3
+   },
+   "mallserier": [
+    {
+     "omr": "potensfunktioner",
+     "omrNamn": "Potensfunktioner",
+     "nyckel": "v1-26pqz5gloyy",
+     "id": [
+      "2.1182",
+      "2.1729",
+      "2.1732",
+      "2.1738"
+     ],
+     "traningsnivaer": [
+      2,
+      3,
+      4
+     ],
+     "familjer": [
+      "Tolka och använda potensfunktioner"
+     ],
+     "exempel": "En potensfunktion \\(y=ax^n\\) går genom punkterna \\((2,\\ 24)\\) och \\((4,\\ 192)\\). Bestäm \\(a\\) och \\(n\\)."
+    }
+   ],
+   "inledningar": [
+    {
+     "omr": "andragradsfunktion_graf",
+     "omrNamn": "Andragradsfunktionens graf",
+     "inledning": "figuren visar grafen till",
+     "antal": 28,
+     "antalIOmradet": 69,
+     "id": [
+      "2.310",
+      "2.734",
+      "2.1390",
+      "2.1391",
+      "2.1392",
+      "2.1393",
+      "2.1394",
+      "2.1395",
+      "2.1396",
+      "2.1397",
+      "2.1399",
+      "2.1400",
+      "2.1401",
+      "2.1402",
+      "2.1403",
+      "2.1404",
+      "2.1405",
+      "2.1408",
+      "2.1409",
+      "2.1410",
+      "2.1411",
+      "2.1412",
+      "2.1413",
+      "2.1415",
+      "2.1416",
+      "2.1417",
+      "2.1418",
+      "2.1420"
+     ]
+    },
+    {
+     "omr": "andragradsfunktion_graf",
+     "omrNamn": "Andragradsfunktionens graf",
+     "inledning": "grafen visar en andragradsfunktion",
+     "antal": 17,
+     "antalIOmradet": 69,
+     "id": [
+      "2.06",
+      "2.86",
+      "2.107",
+      "2.140",
+      "2.144",
+      "2.145",
+      "2.244",
+      "2.273",
+      "2.305",
+      "2.307",
+      "2.308",
+      "2.311",
+      "2.313",
+      "2.506",
+      "2.507",
+      "2.540",
+      "6.03"
+     ]
+    },
+    {
+     "omr": "fran_graf_till_formel",
+     "omrNamn": "Från graf till formel",
+     "inledning": "figuren visar grafen till",
+     "antal": 16,
+     "antalIOmradet": 69,
+     "id": [
+      "2.736",
+      "2.1049",
+      "2.1050",
+      "2.1060",
+      "2.1422",
+      "2.1425",
+      "2.1427",
+      "2.1429",
+      "2.1431",
+      "2.1433",
+      "2.1435",
+      "2.1436",
+      "2.1441",
+      "2.1443",
+      "2.1444",
+      "2.1446"
+     ]
+    },
+    {
+     "omr": "funktionsskrivsatt_rep",
+     "omrNamn": "Funktioner och funktionsskrivsätt – repetition",
+     "inledning": "figuren visar grafen till",
+     "antal": 21,
+     "antalIOmradet": 82,
+     "id": [
+      "2.176",
+      "2.178",
+      "2.385",
+      "2.393",
+      "2.395",
+      "2.397",
+      "2.399",
+      "2.402",
+      "2.404",
+      "2.411",
+      "2.414",
+      "2.416",
+      "2.421",
+      "2.423",
+      "2.425",
+      "2.427",
+      "2.429",
+      "2.431",
+      "2.434",
+      "2.437",
+      "2.439"
+     ]
+    },
+    {
+     "omr": "funktionsskrivsatt_rep",
+     "omrNamn": "Funktioner och funktionsskrivsätt – repetition",
+     "inledning": "för funktionen § gäller",
+     "antal": 27,
+     "antalIOmradet": 82,
+     "id": [
+      "2.177",
+      "2.179",
+      "2.205",
+      "2.207",
+      "2.209",
+      "2.210",
+      "2.211",
+      "2.255",
+      "2.383",
+      "2.386",
+      "2.388",
+      "2.390",
+      "2.392",
+      "2.394",
+      "2.398",
+      "2.400",
+      "2.401",
+      "2.413",
+      "2.420",
+      "2.422",
+      "2.426",
+      "2.430",
+      "2.433",
+      "2.530",
+      "2.550",
+      "2.589",
+      "2.592"
+     ]
+    },
+    {
+     "omr": "kordasatsen_biskarningssatsen",
+     "omrNamn": "Kordasatsen och bisektrissatsen",
+     "inledning": "två kordor skär varandra",
+     "antal": 27,
+     "antalIOmradet": 76,
+     "id": [
+      "3.09",
+      "3.10",
+      "3.20",
+      "3.37",
+      "3.44",
+      "3.49",
+      "3.59",
+      "3.70",
+      "3.89",
+      "3.119",
+      "3.122",
+      "3.133",
+      "3.166",
+      "3.167",
+      "3.168",
+      "3.169",
+      "3.170",
+      "3.171",
+      "3.178",
+      "3.179",
+      "3.204",
+      "3.299",
+      "3.316",
+      "3.339",
+      "3.340",
+      "3.360",
+      "3.615"
+     ]
+    },
+    {
+     "omr": "potensfunktioner",
+     "omrNamn": "Potensfunktioner",
+     "inledning": "för funktionen § gäller",
+     "antal": 14,
+     "antalIOmradet": 69,
+     "id": [
+      "2.352",
+      "2.464",
+      "2.553",
+      "2.573",
+      "2.595",
+      "2.1174",
+      "2.1175",
+      "2.1176",
+      "2.1710",
+      "2.1712",
+      "2.1713",
+      "2.1718",
+      "2.1721",
+      "2.1725"
+     ]
+    },
+    {
+     "omr": "samband_roter_koefficienter",
+     "omrNamn": "Samband mellan rötter och koefficienter",
+     "inledning": "ekvationen § har rötterna",
+     "antal": 14,
+     "antalIOmradet": 68,
+     "id": [
+      "2.33",
+      "2.489",
+      "2.719",
+      "2.756",
+      "2.797",
+      "2.1361",
+      "2.1367",
+      "2.1370",
+      "2.1377",
+      "2.1381",
+      "2.1384",
+      "2.1385",
+      "2.1386",
+      "2.1389"
+     ]
+    },
+    {
+     "omr": "samband_roter_koefficienter",
+     "omrNamn": "Samband mellan rötter och koefficienter",
+     "inledning": "ekvationen § har två",
+     "antal": 15,
+     "antalIOmradet": 68,
+     "id": [
+      "2.22",
+      "2.63",
+      "2.75",
+      "2.104",
+      "2.114",
+      "2.272",
+      "2.492",
+      "2.794",
+      "2.795",
+      "2.1030",
+      "2.1035",
+      "2.1359",
+      "2.1376",
+      "2.1380",
+      "2.1388"
+     ]
+    }
+   ],
+   "kortserier": [
+    {
+     "omr": "additionsmetoden",
+     "omrNamn": "Additionsmetoden",
+     "nyckel": "v1-1on3fxsdoej",
+     "kort": [
+      "1.146",
+      "1.175",
+      "1.275"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Lös systemet med additionsmetoden. \\(\\begin{cases}7x+y=31\\\\3x-y=9\\end{cases}\\)"
+    },
+    {
+     "omr": "andragradsfunktion_graf",
+     "omrNamn": "Andragradsfunktionens graf",
+     "nyckel": "v1-1i7pzo48s68",
+     "kort": [
+      "2.107a",
+      "2.140a",
+      "2.146a"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Utgå från grafen. Bestäm nollställena."
+    },
+    {
+     "omr": "ekvationssystem_tre_obekanta",
+     "omrNamn": "Ekvationssystem med tre obekanta",
+     "nyckel": "v1-15g5slqjjoa",
+     "kort": [
+      "1.164",
+      "1.289",
+      "1.290"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Lös ekvationssystemet. \\[\\begin{cases}x+y+z=15\\\\x+y=9\\\\y+z=11\\end{cases}\\]"
+    },
+    {
+     "omr": "ekvationssystem_tre_obekanta",
+     "omrNamn": "Ekvationssystem med tre obekanta",
+     "nyckel": "v1-1vmw4535ry9",
+     "kort": [
+      "1.167",
+      "1.291",
+      "1.295"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2,
+      3
+     ],
+     "exempel": "Lös ekvationssystemet. \\[\\begin{cases}x+y+z=9\\\\2x-y+z=8\\\\x+2y-z=3\\end{cases}\\]"
+    },
+    {
+     "omr": "enkla_andragradsekvationer",
+     "omrNamn": "Enkla andragradsekvationer",
+     "nyckel": "v1-2fgw4xba373",
+     "kort": [
+      "2.10a",
+      "2.16a",
+      "2.41a"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Lös ekvationen. \\(x^2=81\\)"
+    },
+    {
+     "omr": "enkla_andragradsekvationer",
+     "omrNamn": "Enkla andragradsekvationer",
+     "nyckel": "v1-71aay4ipg1",
+     "kort": [
+      "2.10c",
+      "2.16c",
+      "2.50c"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Lös ekvationen. \\(2x^2=50\\)"
+    },
+    {
+     "omr": "enkla_andragradsekvationer",
+     "omrNamn": "Enkla andragradsekvationer",
+     "nyckel": "v1-7fcejs5ur8",
+     "kort": [
+      "2.128",
+      "2.532",
+      "6.01",
+      "2.1486",
+      "2.1496",
+      "2.1501"
+     ],
+     "antalUppgifter": 6,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Lös ekvationen \\(x^2=49\\)."
+    },
+    {
+     "omr": "enkla_andragradsekvationer",
+     "omrNamn": "Enkla andragradsekvationer",
+     "nyckel": "v1-1nnfdm7q407",
+     "kort": [
+      "2.129",
+      "2.1136",
+      "2.1493",
+      "2.1502"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Lös ekvationen \\((x+3)^2=16\\)."
+    },
+    {
+     "omr": "enkla_andragradsekvationer",
+     "omrNamn": "Enkla andragradsekvationer",
+     "nyckel": "v1-1chy9eeft5u",
+     "kort": [
+      "2.269",
+      "2.551",
+      "2.1492",
+      "2.1494",
+      "2.1507"
+     ],
+     "antalUppgifter": 5,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Lös ekvationen \\((x-4)^2=18\\)."
+    },
+    {
+     "omr": "exponentialekvationer",
+     "omrNamn": "Exponentialekvationer",
+     "nyckel": "v1-wz1wmlq0x7",
+     "kort": [
+      "2.14",
+      "2.221",
+      "2.249",
+      "2.379",
+      "2.552",
+      "2.699"
+     ],
+     "antalUppgifter": 6,
+     "traningsnivaer": [
+      1,
+      2,
+      3
+     ],
+     "exempel": "Lös ekvationen \\(500\\cdot1{,}12^x=900\\)."
+    },
+    {
+     "omr": "exponentialekvationer",
+     "omrNamn": "Exponentialekvationer",
+     "nyckel": "v1-1adb3pl0kcc",
+     "kort": [
+      "2.223",
+      "2.279",
+      "2.443"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Lös \\(2\\cdot1{,}15^x=5\\)."
+    },
+    {
+     "omr": "exponentialekvationer",
+     "omrNamn": "Exponentialekvationer",
+     "nyckel": "v1-23f86s6uuhb",
+     "kort": [
+      "2.542",
+      "2.1237",
+      "2.1240",
+      "2.1243"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Lös ekvationen \\(2^x=32\\)."
+    },
+    {
+     "omr": "exponentialekvationer",
+     "omrNamn": "Exponentialekvationer",
+     "nyckel": "v1-g9cuk0cwcu",
+     "kort": [
+      "2.576",
+      "2.586",
+      "2.588",
+      "2.611"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Lös \\(2^x=8\\)."
+    },
+    {
+     "omr": "exponentialgraf",
+     "omrNamn": "Exponentialfunktioners grafer",
+     "nyckel": "v1-za27j4dbjd",
+     "kort": [
+      "2.1918",
+      "2.1922",
+      "2.1926"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2,
+      3
+     ],
+     "exempel": "Grafen till \\(f(x)=C\\cdot a^x\\) går genom punkterna \\((0,\\ 2)\\) och \\((1,\\ 3)\\). Bestäm \\(f(2)\\)."
+    },
+    {
+     "omr": "faktorisering",
+     "omrNamn": "Faktorisering",
+     "nyckel": "v1-5nyhn68960",
+     "kort": [
+      "1.44",
+      "1.1034",
+      "1.1436"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Faktorisera \\(x^2-25\\)."
+    },
+    {
+     "omr": "faktorisering",
+     "omrNamn": "Faktorisering",
+     "nyckel": "v1-wtumpkgglj",
+     "kort": [
+      "1.52a",
+      "1.254",
+      "1.1478"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1,
+      2,
+      3
+     ],
+     "exempel": "Faktorisera \\(12x^2-18x\\) så långt som möjligt."
+    },
+    {
+     "omr": "faktorisering",
+     "omrNamn": "Faktorisering",
+     "nyckel": "v1-1sy4d3jzk23",
+     "kort": [
+      "1.52b",
+      "1.310",
+      "1.1446",
+      "1.1488"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      1,
+      2,
+      3
+     ],
+     "exempel": "Faktorisera \\(9x^2-25\\) så långt som möjligt."
+    },
+    {
+     "omr": "faktorisering",
+     "omrNamn": "Faktorisering",
+     "nyckel": "v1-1zjbb22qb3b",
+     "kort": [
+      "1.1127",
+      "1.1472",
+      "1.1489"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1,
+      3
+     ],
+     "exempel": "Lös ekvationen \\(x^3=25x\\)."
+    },
+    {
+     "omr": "fran_graf_till_formel",
+     "omrNamn": "Från graf till formel",
+     "nyckel": "v1-14owbk9isbx",
+     "kort": [
+      "2.1423",
+      "2.1428",
+      "2.1440"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Figuren visar en parabel. Vilken formel hör till grafen?"
+    },
+    {
+     "omr": "funktionsskrivsatt_rep",
+     "omrNamn": "Funktioner och funktionsskrivsätt – repetition",
+     "nyckel": "v1-i578w7dc2g",
+     "kort": [
+      "2.255a",
+      "2.420b",
+      "2.430b"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "För funktionen \\(f\\) gäller att \\(f(x)=3x-5\\). Bestäm \\(f(7)\\)."
+    },
+    {
+     "omr": "funktionsskrivsatt_rep",
+     "omrNamn": "Funktioner och funktionsskrivsätt – repetition",
+     "nyckel": "v1-1tcwz3mc9zw",
+     "kort": [
+      "2.393a",
+      "2.397a",
+      "2.402a",
+      "2.402b",
+      "2.404a",
+      "2.404b",
+      "2.414a",
+      "2.416a",
+      "2.425a",
+      "2.425b",
+      "2.427a",
+      "2.429a",
+      "2.431a",
+      "2.431b",
+      "2.434b",
+      "2.437b",
+      "2.439a"
+     ],
+     "antalUppgifter": 13,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Bestäm \\(f(3)\\)."
+    },
+    {
+     "omr": "funktionsskrivsatt_rep",
+     "omrNamn": "Funktioner och funktionsskrivsätt – repetition",
+     "nyckel": "v1-3rt8sj7af4",
+     "kort": [
+      "2.402c",
+      "2.411b",
+      "2.416c",
+      "2.425c",
+      "2.427c",
+      "2.434c",
+      "2.439b"
+     ],
+     "antalUppgifter": 7,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Lös \\(f(x)=6\\)."
+    },
+    {
+     "omr": "funktionsskrivsatt_rep",
+     "omrNamn": "Funktioner och funktionsskrivsätt – repetition",
+     "nyckel": "v1-1x6nfnu3z5w",
+     "kort": [
+      "2.404c",
+      "2.414c",
+      "2.429b",
+      "2.437c"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Bestäm alla lösningar till \\(f(x)=3\\)."
+    },
+    {
+     "omr": "funktionsskrivsatt_rep",
+     "omrNamn": "Funktioner och funktionsskrivsätt – repetition",
+     "nyckel": "v1-2dlf4zf2lze",
+     "kort": [
+      "2.414b",
+      "2.416b",
+      "2.427b",
+      "2.434a",
+      "2.437a"
+     ],
+     "antalUppgifter": 5,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Bestäm \\(f(-2)\\)."
+    },
+    {
+     "omr": "grafisk_losning_ekvationssystem",
+     "omrNamn": "Grafisk lösning av ekvationssystem",
+     "nyckel": "v1-296ec88zqs7",
+     "kort": [
+      "1.226",
+      "1.303",
+      "1.304"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Lös ekvationssystemet genom att läsa av linjernas skärningspunkt."
+    },
+    {
+     "omr": "konjugatregeln",
+     "omrNamn": "Konjugatregeln",
+     "nyckel": "v1-29fm0vk8575",
+     "kort": [
+      "1.1117",
+      "1.1290",
+      "1.1294"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Beräkna \\(2026^2-2024^2\\) utan räknare."
+    },
+    {
+     "omr": "konjugatregeln",
+     "omrNamn": "Konjugatregeln",
+     "nyckel": "v1-1110isyh4vt",
+     "kort": [
+      "1.1219",
+      "1.1278",
+      "1.1279",
+      "1.1289"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Beräkna \\(1{,}1\\cdot0{,}9\\) med hjälp av konjugatregeln."
+    },
+    {
+     "omr": "kordasatsen_biskarningssatsen",
+     "omrNamn": "Kordasatsen och bisektrissatsen",
+     "nyckel": "v1-f4oms3tbd6",
+     "kort": [
+      "3.10",
+      "3.20",
+      "3.49",
+      "3.70",
+      "3.89",
+      "3.166"
+     ],
+     "antalUppgifter": 6,
+     "traningsnivaer": [
+      2,
+      3
+     ],
+     "exempel": "Två kordor skär varandra i punkten \\(P\\). Bestäm \\(x\\)."
+    },
+    {
+     "omr": "kvadratkomplettering",
+     "omrNamn": "Kvadratkomplettering",
+     "nyckel": "v1-1vqc0lj9pnw",
+     "kort": [
+      "2.449",
+      "2.546",
+      "2.584",
+      "2.1583",
+      "2.1594",
+      "2.1602"
+     ],
+     "antalUppgifter": 6,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Skriv \\(x^2+8x+19\\) på formen \\((x+a)^2+b\\)."
+    },
+    {
+     "omr": "likformighet",
+     "omrNamn": "Likformighet",
+     "nyckel": "v1-26yyxau2cnj",
+     "kort": [
+      "3.475",
+      "3.476",
+      "3.2170"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      3,
+      4
+     ],
+     "exempel": "Bestäm \\(x\\)."
+    },
+    {
+     "omr": "linjara_representationer",
+     "omrNamn": "Räta linjer: formel, tabell och graf",
+     "nyckel": "v1-20tp2n69mi4",
+     "kort": [
+      "1.1048",
+      "1.1529",
+      "1.1530"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Tabellen visar ett linjärt samband. \\(x\\) 0 1 2 3 \\(y\\) 5 8 11 14 Skriv sambandet på formen \\(y=kx+m\\)."
+    },
+    {
+     "omr": "logaritmbegreppet",
+     "omrNamn": "Logaritmbegreppet",
+     "nyckel": "v1-2dvil0kax8v",
+     "kort": [
+      "2.13",
+      "2.181",
+      "2.184",
+      "2.216",
+      "2.1678",
+      "2.1680",
+      "2.1691"
+     ],
+     "antalUppgifter": 7,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Bestäm \\(\\lg 0{,}0001\\)."
+    },
+    {
+     "omr": "logaritmbegreppet",
+     "omrNamn": "Logaritmbegreppet",
+     "nyckel": "v1-1wvkligtxl3",
+     "kort": [
+      "2.93",
+      "2.214",
+      "2.1687"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Bestäm \\(10^{\\lg 18}\\)."
+    },
+    {
+     "omr": "logaritmbegreppet",
+     "omrNamn": "Logaritmbegreppet",
+     "nyckel": "v1-ubsvk9j7i5",
+     "kort": [
+      "2.186",
+      "2.603",
+      "2.1681"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Bestäm \\(x\\) om \\(\\lg x=3\\)."
+    },
+    {
+     "omr": "logaritmbegreppet",
+     "omrNamn": "Logaritmbegreppet",
+     "nyckel": "v1-20w5vj6y62h",
+     "kort": [
+      "2.262",
+      "2.752",
+      "2.1693"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1,
+      2,
+      3
+     ],
+     "exempel": "Lös ekvationen \\(\\lg x=2\\)."
+    },
+    {
+     "omr": "logaritmbegreppet",
+     "omrNamn": "Logaritmbegreppet",
+     "nyckel": "v1-23f86s6uuhb",
+     "kort": [
+      "2.1097",
+      "2.1683",
+      "2.1689",
+      "2.1692"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Lös ekvationen \\(10^x=500\\)."
+    },
+    {
+     "omr": "logaritmlagar",
+     "omrNamn": "Logaritmlagarna",
+     "nyckel": "v1-1587moycpj5",
+     "kort": [
+      "2.94",
+      "2.602",
+      "2.1294"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Beräkna \\(\\lg20+\\lg5\\) utan räknare."
+    },
+    {
+     "omr": "losningsformel_andragrad",
+     "omrNamn": "Lösningsformel för andragradsekvationer",
+     "nyckel": "v1-1n5dhbbqd52",
+     "kort": [
+      "2.257",
+      "2.1019",
+      "2.1873"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Lös ekvationen \\(x^2-5x-24=0\\)."
+    },
+    {
+     "omr": "losningsformel_andragrad",
+     "omrNamn": "Lösningsformel för andragradsekvationer",
+     "nyckel": "v1-2c7grvbafmn",
+     "kort": [
+      "2.766",
+      "2.1878",
+      "2.1890"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Lös ekvationen \\(x^2+6x+5=0\\)."
+    },
+    {
+     "omr": "potensekvationer",
+     "omrNamn": "Potensekvationer",
+     "nyckel": "v1-1chy9eeft5u",
+     "kort": [
+      "2.231",
+      "2.350",
+      "2.1811"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Lös ekvationen \\((x-2)^3=64\\)."
+    },
+    {
+     "omr": "potensekvationer",
+     "omrNamn": "Potensekvationer",
+     "nyckel": "v1-2g3iv7xniz8",
+     "kort": [
+      "2.234",
+      "2.252",
+      "2.700"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Lös \\(4x^2=49\\)."
+    },
+    {
+     "omr": "potensekvationer",
+     "omrNamn": "Potensekvationer",
+     "nyckel": "v1-1t09ybu3vpx",
+     "kort": [
+      "2.236",
+      "2.1818",
+      "2.1819",
+      "2.1820"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Lös ekvationen \\(3x^4=48\\)."
+    },
+    {
+     "omr": "potensekvationer",
+     "omrNamn": "Potensekvationer",
+     "nyckel": "v1-7fcejs5ur8",
+     "kort": [
+      "2.543",
+      "2.1149",
+      "2.1806",
+      "2.1807",
+      "2.1808",
+      "2.1810",
+      "2.1817"
+     ],
+     "antalUppgifter": 7,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Lös ekvationen \\(x^3=125\\)."
+    },
+    {
+     "omr": "potensekvationer",
+     "omrNamn": "Potensekvationer",
+     "nyckel": "v1-1v19vgk9m9y",
+     "kort": [
+      "2.1153",
+      "2.1154",
+      "2.1255",
+      "2.1814"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      1,
+      2,
+      3
+     ],
+     "exempel": "Lös ekvationen \\(x^{1/2}=6\\)."
+    },
+    {
+     "omr": "potensfunktioner",
+     "omrNamn": "Potensfunktioner",
+     "nyckel": "v1-1n9e6tpas11",
+     "kort": [
+      "2.352",
+      "2.464a",
+      "2.573",
+      "2.1174",
+      "2.1710"
+     ],
+     "antalUppgifter": 5,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "För funktionen \\(f\\) gäller att \\(f(x)=3x^2\\). Bestäm \\(f(4)\\)."
+    },
+    {
+     "omr": "potensfunktioner",
+     "omrNamn": "Potensfunktioner",
+     "nyckel": "v1-26pqz5gloyy",
+     "kort": [
+      "2.1182",
+      "2.1729",
+      "2.1732",
+      "2.1738"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      2,
+      3,
+      4
+     ],
+     "exempel": "En potensfunktion \\(y=ax^n\\) går genom punkterna \\((2,\\ 24)\\) och \\((4,\\ 192)\\). Bestäm \\(a\\) och \\(n\\)."
+    },
+    {
+     "omr": "rotekvationer",
+     "omrNamn": "Rotekvationer",
+     "nyckel": "v1-1xajm0s8fzs",
+     "kort": [
+      "2.251",
+      "2.697",
+      "2.1124"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      3
+     ],
+     "exempel": "Lös ekvationen \\(\\sqrt{x+5}=x-1\\)."
+    }
+   ]
+  },
+  {
+   "fil": "uppgiftermato1.js",
+   "kod": "mato1",
+   "namn": "Ma3c",
+   "utanforJamforelse": false,
+   "uppgifter": 5308,
+   "anvandarmetod": {
+    "grupper": 22,
+    "uppgifter": 75
+   },
+   "mallserier": [
+    {
+     "omr": "begreppet_derivata",
+     "omrNamn": "Begreppet derivata",
+     "nyckel": "v1-18ml6zbo5sr",
+     "id": [
+      "3.952",
+      "3.989",
+      "2.763"
+     ],
+     "traningsnivaer": [
+      2
+     ],
+     "familjer": [
+      "Derivata som förändringshastighet"
+     ],
+     "exempel": "Temperaturen i en ugn är \\(T(t)=20+4t-0{,}5t^2\\) °C efter \\(t\\) minuter. Hur snabbt ökar temperaturen när \\(t=2\\)?"
+    },
+    {
+     "omr": "begreppet_derivata",
+     "omrNamn": "Begreppet derivata",
+     "nyckel": "v1-1qlq3g82wap",
+     "id": [
+      "3.953",
+      "3.987",
+      "3.1105"
+     ],
+     "traningsnivaer": [
+      2
+     ],
+     "familjer": [
+      "Derivata som förändringshastighet"
+     ],
+     "exempel": "En tank töms. Vattenvolymen är \\(V(t)=500-3t^2\\) liter efter \\(t\\) minuter. Med vilken hastighet minskar volymen när \\(t=4\\)?"
+    },
+    {
+     "omr": "extrempunkter",
+     "omrNamn": "Extrempunkter och terrasspunkter",
+     "nyckel": "v1-2aak1vyp3r9",
+     "id": [
+      "3.840",
+      "3.925",
+      "3.1056"
+     ],
+     "traningsnivaer": [
+      2
+     ],
+     "familjer": [
+      "Teckenstudium"
+     ],
+     "exempel": "Funktionen \\(f\\) har derivatan \\(f'(x)=(x+6)(x-7)\\). Bestäm x-koordinaten för funktionens lokala maximipunkt."
+    },
+    {
+     "omr": "extrempunkter",
+     "omrNamn": "Extrempunkter och terrasspunkter",
+     "nyckel": "v1-1enxlzjjxhw",
+     "id": [
+      "3.843",
+      "3.931",
+      "3.975",
+      "2.775",
+      "3.1102"
+     ],
+     "traningsnivaer": [
+      2
+     ],
+     "familjer": [
+      "Teckenstudium"
+     ],
+     "exempel": "Funktionen \\(f\\) har derivatan \\(f'(x)=(x-5)(x-7)\\). Bestäm x-koordinaten för funktionens lokala minimipunkt."
+    },
+    {
+     "omr": "extrempunkter",
+     "omrNamn": "Extrempunkter och terrasspunkter",
+     "nyckel": "v1-urc9847kaw",
+     "id": [
+      "3.853",
+      "3.979",
+      "3.1112"
+     ],
+     "traningsnivaer": [
+      2
+     ],
+     "familjer": [
+      "Teckenstudium"
+     ],
+     "exempel": "För en funktion \\(f\\) gäller \\(f'(x)=(x+5)^2\\). Vilken sorts punkt har grafen där \\(x=-5\\)?"
+    },
+    {
+     "omr": "extrempunkter",
+     "omrNamn": "Extrempunkter och terrasspunkter",
+     "nyckel": "v1-8ajl00ze2o",
+     "id": [
+      "3.865",
+      "3.889",
+      "3.981"
+     ],
+     "traningsnivaer": [
+      3
+     ],
+     "familjer": [
+      "Teckenstudium"
+     ],
+     "exempel": "För en funktion \\(f\\) gäller \\(f'(x)=(x-2)^2(x-4)\\). Hur många lokala extrempunkter har \\(f\\)?"
+    },
+    {
+     "omr": "extrempunkter",
+     "omrNamn": "Extrempunkter och terrasspunkter",
+     "nyckel": "v1-kazg3uh7so",
+     "id": [
+      "3.877",
+      "3.888",
+      "3.971",
+      "3.980",
+      "3.1055"
+     ],
+     "traningsnivaer": [
+      3
+     ],
+     "familjer": [
+      "Teckenstudium"
+     ],
+     "exempel": "Vattennivån i en damm under ett dygn beskrivs av \\(h(t)\\), där \\(t\\) är tiden i timmar. Nivåns förändringshastighet är \\(h'(t)=(t-3)(t-4)\\) cm/h. Vid vilken tidpunkt har vattennivån ett lokalt minimum?"
+    },
+    {
+     "omr": "extrempunkter",
+     "omrNamn": "Extrempunkter och terrasspunkter",
+     "nyckel": "v1-1iaw54n0kuq",
+     "id": [
+      "3.880",
+      "3.970",
+      "3.974",
+      "3.1086"
+     ],
+     "traningsnivaer": [
+      1
+     ],
+     "familjer": [
+      "Teckenstudium"
+     ],
+     "exempel": "För en funktion gäller \\(f'(x)=3(x+4)\\). Har \\(f\\) ett lokalt maximum eller ett lokalt minimum där \\(x=-4\\)?"
+    },
+    {
+     "omr": "extrempunkter",
+     "omrNamn": "Extrempunkter och terrasspunkter",
+     "nyckel": "v1-163i39sn1a8",
+     "id": [
+      "3.924",
+      "3.976",
+      "2.778",
+      "2.779"
+     ],
+     "traningsnivaer": [
+      3
+     ],
+     "familjer": [
+      "Teckenstudium"
+     ],
+     "exempel": "Funktionen \\(g\\) har derivatan \\(g'(x)=-(x+5)(x-3)\\). Bestäm x-koordinaten för funktionens lokala minimipunkt."
+    },
+    {
+     "omr": "extremvarde_modellering",
+     "omrNamn": "Extremvärdesproblem med modellering",
+     "nyckel": "v1-1q6qbbc6fpv",
+     "id": [
+      "3.868",
+      "3.879",
+      "3.883",
+      "3.933",
+      "3.935"
+     ],
+     "traningsnivaer": [
+      2
+     ],
+     "familjer": [
+      "Rektanglar och trianglar i figurer"
+     ],
+     "exempel": "En rektangel har omkretsen \\(40\\) cm. Om ena sidan är \\(x\\) cm blir den andra \\(20-x\\) cm. Vilket x-värde ger störst area?"
+    },
+    {
+     "omr": "extremvarde_modellering",
+     "omrNamn": "Extremvärdesproblem med modellering",
+     "nyckel": "v1-qz4rmsp27y",
+     "id": [
+      "3.885",
+      "3.911",
+      "3.1065"
+     ],
+     "traningsnivaer": [
+      3
+     ],
+     "familjer": [
+      "Rektanglar och trianglar i figurer"
+     ],
+     "exempel": "En rektangulär hage ska byggas mot en vägg. Väggen ersätter en långsida, och 80 m stängsel räcker till de tre andra sidorna. Hur långa ska sidorna vinkelräta mot väggen vara för att arean ska bli så stor som möjligt?"
+    },
+    {
+     "omr": "geometriska_summor",
+     "omrNamn": "Geometriska summor",
+     "nyckel": "v1-27xw7sg39jk",
+     "id": [
+      "4.223",
+      "4.224",
+      "4.297"
+     ],
+     "traningsnivaer": [
+      2
+     ],
+     "familjer": [
+      "Beräkna geometriska summor"
+     ],
+     "exempel": "En geometrisk summa har första termen \\(a=2000\\), kvoten \\(k=1{,}05\\) och \\(n=6\\) termer. Bestäm summan."
+    },
+    {
+     "omr": "integral_tillampningar",
+     "omrNamn": "Integraler – tillämpningar och problemlösning",
+     "nyckel": "v1-akfeqsbhwt",
+     "id": [
+      "3.904",
+      "3.1041",
+      "3.1051"
+     ],
+     "traningsnivaer": [
+      2
+     ],
+     "familjer": [
+      "Ackumulerad mängd från förändringshastighet",
+      "Sträcka och förflyttning från hastighet",
+      "Tolka integraler i tillämpningar"
+     ],
+     "exempel": "Ett flöde beskrivs av \\(q(t)=t+1\\) liter/minut för \\(0\\le t\\le 2\\). Hur många liter passerar under tiden?"
+    },
+    {
+     "omr": "integral_tillampningar",
+     "omrNamn": "Integraler – tillämpningar och problemlösning",
+     "nyckel": "v1-1j1g295lsul",
+     "id": [
+      "3.1024",
+      "3.1037",
+      "3.1047"
+     ],
+     "traningsnivaer": [
+      2
+     ],
+     "familjer": [
+      "Ackumulerad mängd från förändringshastighet",
+      "Sträcka och förflyttning från hastighet",
+      "Tolka integraler i tillämpningar"
+     ],
+     "exempel": "Ett flöde beskrivs av \\(q(t)=2t+2\\) liter/minut för \\(0\\le t\\le 2\\). Hur många liter passerar under tiden?"
+    },
+    {
+     "omr": "integral_tillampningar",
+     "omrNamn": "Integraler – tillämpningar och problemlösning",
+     "nyckel": "v1-ule1k6l5go",
+     "id": [
+      "3.1036",
+      "3.1095",
+      "3.1118"
+     ],
+     "traningsnivaer": [
+      2
+     ],
+     "familjer": [
+      "Ackumulerad mängd från förändringshastighet"
+     ],
+     "exempel": "Ett flöde ökar med tiden och är \\(q(t)=2t+1\\) liter/minut. Hur många liter passerar under de första 4 minuterna?"
+    },
+    {
+     "omr": "integral_tillampningar",
+     "omrNamn": "Integraler – tillämpningar och problemlösning",
+     "nyckel": "v1-8n0roqa5rl",
+     "id": [
+      "3.1040",
+      "3.1096",
+      "3.1107"
+     ],
+     "traningsnivaer": [
+      2
+     ],
+     "familjer": [
+      "Ackumulerad mängd från förändringshastighet",
+      "Sträcka och förflyttning från hastighet",
+      "Tolka integraler i tillämpningar"
+     ],
+     "exempel": "En slang ger först 3 liter/minut i 5 minuter och sedan 1 liter/minut i 4 minuter. Hur många liter har runnit ut totalt?"
+    },
+    {
+     "omr": "primitiva_villkor",
+     "omrNamn": "Primitiva funktioner med villkor",
+     "nyckel": "v1-8ed2yqa9ai",
+     "id": [
+      "3.832",
+      "3.861",
+      "3.1074"
+     ],
+     "traningsnivaer": [
+      2
+     ],
+     "familjer": [
+      "Primitiv funktion genom en given punkt",
+      "Återskapa funktion från derivata"
+     ],
+     "exempel": "Funktionen \\(F\\) är en primitiv funktion till \\(f(x)=2x\\) och \\(F(0)=1\\). Bestäm \\(F(1)\\)."
+    },
+    {
+     "omr": "rakna_rationella",
+     "omrNamn": "Multiplicera och dividera rationella uttryck",
+     "nyckel": "v1-20v1v9ndu2",
+     "id": [
+      "1.1092",
+      "1.1094",
+      "1.1097",
+      "1.1099"
+     ],
+     "traningsnivaer": [
+      3
+     ],
+     "familjer": [
+      "Räkna med rationella uttryck"
+     ],
+     "exempel": "a) Förenkla \\(\\dfrac{x^2-9}{x+2}\\cdot\\dfrac{x+2}{x-3}\\) b) Förenkla \\(\\dfrac{x^2-16}{x+1}\\div\\dfrac{x-4}{x+1}\\) c) Skriv som ett enda bråk: \\(\\dfrac{2}{x-1}+\\dfrac{3}{x+2}\\)"
+    },
+    {
+     "omr": "rakna_rationella",
+     "omrNamn": "Multiplicera och dividera rationella uttryck",
+     "nyckel": "v1-27y70bgehii",
+     "id": [
+      "1.1093",
+      "1.1096",
+      "1.1098"
+     ],
+     "traningsnivaer": [
+      3
+     ],
+     "familjer": [
+      "Räkna med rationella uttryck"
+     ],
+     "exempel": "a) Förenkla \\(\\dfrac{x^2-25}{x+1}\\cdot\\dfrac{x+1}{x-5}\\) b) Förenkla \\(\\dfrac{x^2-4}{x+3}\\div\\dfrac{x-2}{x+3}\\) c) Skriv som ett enda bråk: \\(\\dfrac{1}{x-2}+\\dfrac{4}{x-1}\\)"
+    },
+    {
+     "omr": "storsta_minsta",
+     "omrNamn": "Största och minsta värde",
+     "nyckel": "v1-c8ff95s0r9",
+     "id": [
+      "3.845",
+      "3.848",
+      "3.867"
+     ],
+     "traningsnivaer": [
+      1
+     ],
+     "familjer": [
+      "Extremvärden och värdemängd"
+     ],
+     "exempel": "För funktionen \\(f\\) gäller att \\(f(x)=-(x-18)^2+5\\). Vid vilket x-värde får funktionen sitt största värde?"
+    },
+    {
+     "omr": "storsta_minsta",
+     "omrNamn": "Största och minsta värde",
+     "nyckel": "v1-tfq30j16k6",
+     "id": [
+      "3.893",
+      "3.919",
+      "3.920"
+     ],
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "familjer": [
+      "Extremvärden och värdemängd"
+     ],
+     "exempel": "För funktionen \\(f\\) gäller att \\(f(x)=(x-2)^2+6\\). Vid vilket x-värde får funktionen sitt minsta värde?"
+    },
+    {
+     "omr": "storsta_minsta",
+     "omrNamn": "Största och minsta värde",
+     "nyckel": "v1-d4emj7bikp",
+     "id": [
+      "3.905",
+      "3.932",
+      "3.1053"
+     ],
+     "traningsnivaer": [
+      1
+     ],
+     "familjer": [
+      "Extremvärden och värdemängd"
+     ],
+     "exempel": "För funktionen \\(f\\) gäller att \\(f(x)=-(x-3)^2+12\\). Vilket är funktionens största värde?"
+    },
+    {
+     "omr": "storsta_minsta",
+     "omrNamn": "Största och minsta värde",
+     "nyckel": "v1-j0xl1ni7bj",
+     "id": [
+      "3.910",
+      "3.938",
+      "3.1075"
+     ],
+     "traningsnivaer": [
+      3
+     ],
+     "familjer": [
+      "Extremvärden och värdemängd"
+     ],
+     "exempel": "Funktionen \\(f(x)=-(x-6)^2+8\\) används bara för \\(1\\le x\\le4\\). Bestäm funktionens största värde i intervallet."
+    }
+   ],
+   "inledningar": [
+    {
+     "omr": "andraderivatan",
+     "omrNamn": "Andraderivatan och funktionens graf",
+     "inledning": "figuren visar grafen till",
+     "antal": 26,
+     "antalIOmradet": 83,
+     "id": [
+      "2.85",
+      "2.90",
+      "2.95",
+      "2.100",
+      "2.105",
+      "2.110",
+      "2.115",
+      "2.120",
+      "2.266",
+      "2.268",
+      "2.374",
+      "2.418",
+      "3.19",
+      "3.221",
+      "3.257",
+      "3.611",
+      "3.612",
+      "3.1176",
+      "3.1178",
+      "3.1201",
+      "3.1203",
+      "3.1205",
+      "3.1410",
+      "3.1411",
+      "3.1420",
+      "3.1425"
+     ]
+    },
+    {
+     "omr": "derivata_polynom",
+     "omrNamn": "Mer om derivatan av polynomfunktioner",
+     "inledning": "för funktionen § gäller",
+     "antal": 60,
+     "antalIOmradet": 123,
+     "id": [
+      "2.50",
+      "2.65",
+      "2.106",
+      "2.307",
+      "2.513",
+      "2.514",
+      "2.515",
+      "2.516",
+      "2.517",
+      "2.554",
+      "2.595",
+      "2.596",
+      "2.599",
+      "2.600",
+      "2.604",
+      "2.702",
+      "2.741",
+      "2.1187",
+      "2.1189",
+      "2.1570",
+      "2.1571",
+      "2.1572",
+      "2.1573",
+      "2.1574",
+      "2.1576",
+      "2.1578",
+      "2.1579",
+      "2.1580",
+      "2.1581",
+      "2.1582",
+      "2.1583",
+      "2.1584",
+      "2.1585",
+      "2.1586",
+      "2.1587",
+      "2.1588",
+      "2.1589",
+      "2.1592",
+      "2.1593",
+      "2.1594",
+      "2.1595",
+      "2.1596",
+      "2.1600",
+      "2.1601",
+      "2.1858",
+      "2.1859",
+      "2.1860",
+      "2.1862",
+      "2.1864",
+      "2.1867",
+      "2.1868",
+      "2.1869",
+      "2.1870",
+      "2.1871",
+      "2.1872",
+      "2.1874",
+      "2.1878",
+      "2.1882",
+      "2.1884",
+      "2.1887"
+     ]
+    },
+    {
+     "omr": "derivatan_och_grafen",
+     "omrNamn": "Vad säger derivatan om funktionens graf?",
+     "inledning": "figuren visar grafen till",
+     "antal": 27,
+     "antalIOmradet": 99,
+     "id": [
+      "2.125",
+      "2.267",
+      "3.31",
+      "3.237",
+      "3.336",
+      "3.363",
+      "3.553",
+      "3.554",
+      "3.786",
+      "2.610",
+      "2.617",
+      "2.647",
+      "2.655",
+      "3.1165",
+      "3.1166",
+      "3.1167",
+      "3.1170",
+      "3.1288",
+      "3.1292",
+      "3.1294",
+      "3.1296",
+      "3.1354",
+      "3.1355",
+      "3.1365",
+      "3.1378",
+      "3.1379",
+      "3.1597"
+     ]
+    },
+    {
+     "omr": "derivatans_definition",
+     "omrNamn": "Derivatans definition",
+     "inledning": "för funktionen § gäller",
+     "antal": 29,
+     "antalIOmradet": 101,
+     "id": [
+      "2.1126",
+      "2.1146",
+      "2.1349",
+      "2.1350",
+      "2.1352",
+      "2.1354",
+      "2.1358",
+      "2.1359",
+      "2.1362",
+      "2.1363",
+      "2.1364",
+      "2.1368",
+      "2.1370",
+      "2.1371",
+      "2.1373",
+      "2.1374",
+      "2.1375",
+      "2.1376",
+      "2.1634",
+      "2.1643",
+      "2.1645",
+      "2.1652",
+      "2.1653",
+      "2.1654",
+      "2.1655",
+      "2.1659",
+      "2.1661",
+      "2.1662",
+      "2.1663"
+     ]
+    },
+    {
+     "omr": "deriverbarhet",
+     "omrNamn": "Deriverbarhet",
+     "inledning": "för funktionen § gäller",
+     "antal": 38,
+     "antalIOmradet": 91,
+     "id": [
+      "3.1161",
+      "3.1162",
+      "3.1163",
+      "3.1192",
+      "3.1211",
+      "3.1212",
+      "3.1213",
+      "3.1269",
+      "3.1270",
+      "3.1285",
+      "3.1287",
+      "3.1390",
+      "3.1391",
+      "3.1392",
+      "3.1395",
+      "3.1397",
+      "3.1399",
+      "3.1400",
+      "3.1532",
+      "3.1533",
+      "3.1534",
+      "3.1539",
+      "3.1540",
+      "3.1541",
+      "3.1543",
+      "3.1544",
+      "3.1545",
+      "3.1547",
+      "3.1548",
+      "3.1549",
+      "3.1551",
+      "3.1552",
+      "3.1554",
+      "3.1555",
+      "3.1556",
+      "3.1558",
+      "3.1559",
+      "3.1560"
+     ]
+    },
+    {
+     "omr": "kontinuitet",
+     "omrNamn": "Kontinuerliga funktioner",
+     "inledning": "för funktionen § gäller",
+     "antal": 33,
+     "antalIOmradet": 120,
+     "id": [
+      "1.59",
+      "1.64",
+      "1.260",
+      "1.263",
+      "1.278",
+      "1.416",
+      "3.09",
+      "3.39",
+      "1.482",
+      "1.484",
+      "1.503",
+      "1.504",
+      "1.517",
+      "1.522",
+      "3.795",
+      "3.798",
+      "1.1436",
+      "1.1437",
+      "1.1440",
+      "1.1446",
+      "1.1450",
+      "1.1454",
+      "1.1455",
+      "1.1458",
+      "1.1461",
+      "1.1595",
+      "1.1603",
+      "1.1605",
+      "1.1612",
+      "1.1613",
+      "1.1615",
+      "1.1620",
+      "1.1621"
+     ]
+    },
+    {
+     "omr": "polynom",
+     "omrNamn": "Polynom",
+     "inledning": "för polynomet § gäller",
+     "antal": 21,
+     "antalIOmradet": 82,
+     "id": [
+      "1.284",
+      "1.531",
+      "1.990",
+      "1.1018",
+      "1.1019",
+      "1.1020",
+      "1.1021",
+      "1.1022",
+      "1.1023",
+      "1.1024",
+      "1.1025",
+      "1.1026",
+      "1.1027",
+      "1.1028",
+      "1.1029",
+      "1.1401",
+      "1.1412",
+      "1.1413",
+      "1.1417",
+      "1.1423",
+      "1.1428"
+     ]
+    },
+    {
+     "omr": "polynomfunktioner",
+     "omrNamn": "Polynomfunktioner",
+     "inledning": "för funktionen § gäller",
+     "antal": 19,
+     "antalIOmradet": 84,
+     "id": [
+      "1.57",
+      "1.62",
+      "1.67",
+      "1.82",
+      "1.92",
+      "1.171",
+      "1.486",
+      "1.493",
+      "1.1056",
+      "1.1057",
+      "1.1058",
+      "1.1059",
+      "1.1060",
+      "1.1061",
+      "1.1062",
+      "1.1063",
+      "1.1147",
+      "1.1153",
+      "1.1161"
+     ]
+    },
+    {
+     "omr": "sinussatsen",
+     "omrNamn": "Sinussatsen",
+     "inledning": "i en triangel är",
+     "antal": 21,
+     "antalIOmradet": 81,
+     "id": [
+      "4.72",
+      "4.310",
+      "4.493",
+      "4.494",
+      "4.538",
+      "4.542",
+      "4.544",
+      "4.546",
+      "4.733",
+      "4.735",
+      "4.737",
+      "4.742",
+      "4.743",
+      "4.744",
+      "4.747",
+      "4.751",
+      "4.752",
+      "4.753",
+      "4.755",
+      "4.756",
+      "4.762"
+     ]
+    },
+    {
+     "omr": "talet_e",
+     "omrNamn": "Talet e och derivatan av e^kx",
+     "inledning": "för funktionen § gäller",
+     "antal": 16,
+     "antalIOmradet": 80,
+     "id": [
+      "2.20",
+      "2.80",
+      "2.179",
+      "2.254",
+      "2.707",
+      "2.738",
+      "2.748",
+      "2.752",
+      "2.758",
+      "2.771",
+      "2.826",
+      "2.1200",
+      "2.1482",
+      "2.1483",
+      "2.1494",
+      "2.1503"
+     ]
+    }
+   ],
+   "kortserier": [
+    {
+     "omr": "absolutbelopp",
+     "omrNamn": "Absolutbelopp",
+     "nyckel": "v1-1so81inrea4",
+     "kort": [
+      "1.20",
+      "1.25",
+      "1.30"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Lös ekvationen \\[|x-3|=5.\\]"
+    },
+    {
+     "omr": "absolutbelopp",
+     "omrNamn": "Absolutbelopp",
+     "nyckel": "v1-2ae96fe8m28",
+     "kort": [
+      "1.90",
+      "1.236",
+      "1.996"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2,
+      3
+     ],
+     "exempel": "Lös ekvationen \\(|2x-6|=10\\)."
+    },
+    {
+     "omr": "andraderivatan",
+     "omrNamn": "Andraderivatan och funktionens graf",
+     "nyckel": "v1-ai0f0o5bro",
+     "kort": [
+      "2.85",
+      "2.90",
+      "2.95",
+      "2.100",
+      "2.105",
+      "2.110",
+      "2.115",
+      "2.120"
+     ],
+     "antalUppgifter": 8,
+     "traningsnivaer": [
+      2,
+      4
+     ],
+     "exempel": "Figuren visar grafen till \\(f\\). a) Bestäm ungefär var \\(f^{\\prime}(x)=0\\). b) Ange, inom det visade området, intervall där \\(f\\) är växande respektive avtagan…"
+    },
+    {
+     "omr": "areasatsen",
+     "omrNamn": "Areasatsen",
+     "nyckel": "v1-1f1fo35aeo1",
+     "kort": [
+      "4.436",
+      "4.450",
+      "4.451"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Två sidor i en triangel är 6 cm och 4 cm och vinkeln mellan dem är \\(90^\\circ\\). Bestäm arean."
+    },
+    {
+     "omr": "areasatsen",
+     "omrNamn": "Areasatsen",
+     "nyckel": "v1-1730o0tsdcw",
+     "kort": [
+      "4.438",
+      "4.462",
+      "4.467"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Två sidor i en triangel är 8 cm och 5 cm och vinkeln mellan dem är \\(50^\\circ\\). Bestäm triangelns area."
+    },
+    {
+     "omr": "begreppet_derivata",
+     "omrNamn": "Begreppet derivata",
+     "nyckel": "v1-11stus92qcu",
+     "kort": [
+      "2.1794",
+      "2.1800",
+      "2.1807"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Figuren visar grafen till \\(f\\) och tangenten i punkten \\(P\\), där \\(x=2\\). Bestäm \\(f^{\\prime}(2)\\)."
+    },
+    {
+     "omr": "begreppet_derivata",
+     "omrNamn": "Begreppet derivata",
+     "nyckel": "v1-126ovltkc7v",
+     "kort": [
+      "3.841",
+      "3.939",
+      "3.941"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "En rörelse beskrivs av \\(s(t)=3t^2+t+2\\) meter. Bestäm hastigheten vid \\(t=2\\) s."
+    },
+    {
+     "omr": "begreppet_derivata",
+     "omrNamn": "Begreppet derivata",
+     "nyckel": "v1-18ml6zbo5sr",
+     "kort": [
+      "3.952",
+      "3.989",
+      "2.763"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Temperaturen i en ugn är \\(T(t)=20+4t-0{,}5t^2\\) °C efter \\(t\\) minuter. Hur snabbt ökar temperaturen när \\(t=2\\)?"
+    },
+    {
+     "omr": "begreppet_derivata",
+     "omrNamn": "Begreppet derivata",
+     "nyckel": "v1-1qlq3g82wap",
+     "kort": [
+      "3.953",
+      "3.987",
+      "3.1105"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "En tank töms. Vattenvolymen är \\(V(t)=500-3t^2\\) liter efter \\(t\\) minuter. Med vilken hastighet minskar volymen när \\(t=4\\)?"
+    },
+    {
+     "omr": "begreppet_derivata",
+     "omrNamn": "Begreppet derivata",
+     "nyckel": "v1-1omxqgz4a8l",
+     "kort": [
+      "3.954",
+      "3.983",
+      "3.986"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "En rörelse beskrivs av \\(s(t)=t^2+2t+2\\) meter. Bestäm hastigheten vid \\(t=2\\) s."
+    },
+    {
+     "omr": "cosinussatsen",
+     "omrNamn": "Cosinussatsen",
+     "nyckel": "v1-1p55ipbzjkl",
+     "kort": [
+      "4.02",
+      "4.111",
+      "4.115"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "I triangeln är två sidor 7 cm och 9 cm och vinkeln mellan dem är \\(48^\\circ\\). Bestäm den tredje sidan."
+    },
+    {
+     "omr": "cosinussatsen",
+     "omrNamn": "Cosinussatsen",
+     "nyckel": "v1-kn1izy8soa",
+     "kort": [
+      "4.446",
+      "4.447",
+      "4.461",
+      "4.464"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Två sidor i en triangel är 6 cm och 8 cm. Vinkeln mellan dem är \\(90^\\circ\\). Bestäm den tredje sidan med cosinussatsen."
+    },
+    {
+     "omr": "derivata_a_x",
+     "omrNamn": "Derivatan av f(x) = a^x",
+     "nyckel": "v1-2bw435oduf3",
+     "kort": [
+      "2.28",
+      "2.32",
+      "2.36",
+      "2.40"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Skriv om \\(f(x)=3\\cdot 2^x\\) på formen \\(f(x)=3e^{kx}\\). Bestäm \\(k\\)."
+    },
+    {
+     "omr": "derivata_a_x",
+     "omrNamn": "Derivatan av f(x) = a^x",
+     "nyckel": "v1-1l1qs95nvga",
+     "kort": [
+      "2.84",
+      "2.89",
+      "2.94",
+      "2.99"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Derivera \\(f(x)=3 \\cdot 2^{x}\\)."
+    },
+    {
+     "omr": "derivata_a_x",
+     "omrNamn": "Derivatan av f(x) = a^x",
+     "nyckel": "v1-876hoh30o2",
+     "kort": [
+      "2.1410",
+      "2.1421",
+      "2.1666"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Derivera \\(f(x)=6^x\\)."
+    },
+    {
+     "omr": "derivata_a_x",
+     "omrNamn": "Derivatan av f(x) = a^x",
+     "nyckel": "v1-1e5686ao6is",
+     "kort": [
+      "2.1413",
+      "2.1423",
+      "2.1677"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "För funktionen \\(f\\) gäller att \\(f(x)=8^x\\). Bestäm \\(f^{\\prime}(0)\\) exakt."
+    },
+    {
+     "omr": "derivata_polynom",
+     "omrNamn": "Mer om derivatan av polynomfunktioner",
+     "nyckel": "v1-253igx7eqgd",
+     "kort": [
+      "2.1570",
+      "2.1576",
+      "2.1859"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "För funktionen \\(f\\) gäller att \\(f(x)=x^2-6x\\). Lös ekvationen \\(f^{\\prime}(x)=0\\)."
+    },
+    {
+     "omr": "derivata_potens",
+     "omrNamn": "Derivatan av potensfunktioner",
+     "nyckel": "v1-1ahqwhez8ws",
+     "kort": [
+      "2.66",
+      "2.70",
+      "2.78"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Derivera \\[f(x)=3 x^{4} - 2 x^{3} + 2 x^{2} - 5 x + 3.\\]"
+    },
+    {
+     "omr": "deriveringsregler",
+     "omrNamn": "Deriveringsregler",
+     "nyckel": "v1-9s9clwn0by",
+     "kort": [
+      "2.582",
+      "3.849",
+      "2.769"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Bestäm \\(f'(1)\\) då \\(f(x)=2x^4\\)."
+    },
+    {
+     "omr": "enhetscirkeln",
+     "omrNamn": "Trigonometri och enhetscirkeln",
+     "nyckel": "v1-1sqx7uulguy",
+     "kort": [
+      "4.06a",
+      "4.11a",
+      "4.16a"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Figuren visar en punkt \\(P\\) på enhetscirkeln. Bestäm exakt \\(\\cos 120^\\circ\\),"
+    },
+    {
+     "omr": "enhetscirkeln",
+     "omrNamn": "Trigonometri och enhetscirkeln",
+     "nyckel": "v1-1pfbiclb187",
+     "kort": [
+      "4.06b",
+      "4.11b",
+      "4.16b"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Figuren visar en punkt \\(P\\) på enhetscirkeln. Bestäm exakt \\(\\sin 120^\\circ\\)."
+    },
+    {
+     "omr": "enhetscirkeln",
+     "omrNamn": "Trigonometri och enhetscirkeln",
+     "nyckel": "v1-1g6y21zd1he",
+     "kort": [
+      "4.141",
+      "4.144",
+      "4.147",
+      "4.150"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Figuren visar vinkeln \\(150^\\circ\\) i enhetscirkeln. Bestäm exakt \\(\\cos 150^\\circ\\) och \\(\\sin 150^\\circ\\)."
+    },
+    {
+     "omr": "enhetscirkeln",
+     "omrNamn": "Trigonometri och enhetscirkeln",
+     "nyckel": "v1-1r39ohfvtk3",
+     "kort": [
+      "4.209a",
+      "4.210b",
+      "4.211a",
+      "4.215a"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Figuren visar en enhetscirkel där en punkt och vinkeln \\(40^\\circ\\) är markerade. Bestäm \\(\\sin 40^\\circ\\) med hjälp av figuren."
+    },
+    {
+     "omr": "enhetscirkeln",
+     "omrNamn": "Trigonometri och enhetscirkeln",
+     "nyckel": "v1-1e0s4q86txq",
+     "kort": [
+      "4.209b",
+      "4.210a",
+      "4.211b",
+      "4.215b"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Figuren visar en enhetscirkel där en punkt och vinkeln \\(40^\\circ\\) är markerade. Bestäm \\(\\cos 220^\\circ\\) med hjälp av figuren."
+    },
+    {
+     "omr": "enhetscirkeln",
+     "omrNamn": "Trigonometri och enhetscirkeln",
+     "nyckel": "v1-yaq2ukuap5",
+     "kort": [
+      "4.276",
+      "4.277",
+      "4.278",
+      "4.279"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Figuren visar en punkt på enhetscirkeln. Bestäm \\(\\cos 30^\\circ\\) och \\(\\sin 30^\\circ\\)."
+    },
+    {
+     "omr": "extrempunkter",
+     "omrNamn": "Extrempunkter och terrasspunkter",
+     "nyckel": "v1-flea3s0iqz",
+     "kort": [
+      "3.829",
+      "3.881",
+      "3.915"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Derivatan är \\(f'(x)=(x-2)(x-9)\\). Hur många nollställen har derivatan?"
+    },
+    {
+     "omr": "extrempunkter",
+     "omrNamn": "Extrempunkter och terrasspunkter",
+     "nyckel": "v1-26gy4pu46wi",
+     "kort": [
+      "3.835",
+      "3.854",
+      "3.866"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Derivatan är \\(f'(x)=(x+6)(x-2)\\). Hur många nollställen har derivatan?"
+    },
+    {
+     "omr": "extrempunkter",
+     "omrNamn": "Extrempunkter och terrasspunkter",
+     "nyckel": "v1-158co4r8v3g",
+     "kort": [
+      "3.837",
+      "3.844",
+      "3.873"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Derivatan är \\(f'(x)=(x+9)(x+3)\\). Hur många nollställen har derivatan?"
+    },
+    {
+     "omr": "extrempunkter",
+     "omrNamn": "Extrempunkter och terrasspunkter",
+     "nyckel": "v1-2aak1vyp3r9",
+     "kort": [
+      "3.840",
+      "3.925",
+      "3.1056"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Funktionen \\(f\\) har derivatan \\(f'(x)=(x+6)(x-7)\\). Bestäm x-koordinaten för funktionens lokala maximipunkt."
+    },
+    {
+     "omr": "extrempunkter",
+     "omrNamn": "Extrempunkter och terrasspunkter",
+     "nyckel": "v1-1enxlzjjxhw",
+     "kort": [
+      "3.843",
+      "3.931",
+      "3.975",
+      "2.775",
+      "3.1102"
+     ],
+     "antalUppgifter": 5,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Funktionen \\(f\\) har derivatan \\(f'(x)=(x-5)(x-7)\\). Bestäm x-koordinaten för funktionens lokala minimipunkt."
+    },
+    {
+     "omr": "extrempunkter",
+     "omrNamn": "Extrempunkter och terrasspunkter",
+     "nyckel": "v1-urc9847kaw",
+     "kort": [
+      "3.853",
+      "3.979",
+      "3.1112"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "För en funktion \\(f\\) gäller \\(f'(x)=(x+5)^2\\). Vilken sorts punkt har grafen där \\(x=-5\\)?"
+    },
+    {
+     "omr": "extrempunkter",
+     "omrNamn": "Extrempunkter och terrasspunkter",
+     "nyckel": "v1-8ajl00ze2o",
+     "kort": [
+      "3.865",
+      "3.889",
+      "3.981"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      3
+     ],
+     "exempel": "För en funktion \\(f\\) gäller \\(f'(x)=(x-2)^2(x-4)\\). Hur många lokala extrempunkter har \\(f\\)?"
+    },
+    {
+     "omr": "extrempunkter",
+     "omrNamn": "Extrempunkter och terrasspunkter",
+     "nyckel": "v1-1ovwg5cr0u8",
+     "kort": [
+      "3.872",
+      "3.1000",
+      "3.1111"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Funktionen \\(f\\) har derivatan \\(f'(x)=(x-2)(x-7)\\). För vilka x är \\(f\\) avtagande?"
+    },
+    {
+     "omr": "extrempunkter",
+     "omrNamn": "Extrempunkter och terrasspunkter",
+     "nyckel": "v1-kazg3uh7so",
+     "kort": [
+      "3.877",
+      "3.888",
+      "3.971",
+      "3.980",
+      "3.1055"
+     ],
+     "antalUppgifter": 5,
+     "traningsnivaer": [
+      3
+     ],
+     "exempel": "Vattennivån i en damm under ett dygn beskrivs av \\(h(t)\\), där \\(t\\) är tiden i timmar. Nivåns förändringshastighet är \\(h'(t)=(t-3)(t-4)\\) cm/h. Vid vilken ti…"
+    },
+    {
+     "omr": "extrempunkter",
+     "omrNamn": "Extrempunkter och terrasspunkter",
+     "nyckel": "v1-1iaw54n0kuq",
+     "kort": [
+      "3.880",
+      "3.970",
+      "3.974",
+      "3.1086"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "För en funktion gäller \\(f'(x)=3(x+4)\\). Har \\(f\\) ett lokalt maximum eller ett lokalt minimum där \\(x=-4\\)?"
+    },
+    {
+     "omr": "extrempunkter",
+     "omrNamn": "Extrempunkter och terrasspunkter",
+     "nyckel": "v1-163i39sn1a8",
+     "kort": [
+      "3.924",
+      "3.976",
+      "2.778",
+      "2.779"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      3
+     ],
+     "exempel": "Funktionen \\(g\\) har derivatan \\(g'(x)=-(x+5)(x-3)\\). Bestäm x-koordinaten för funktionens lokala minimipunkt."
+    },
+    {
+     "omr": "extrempunkter",
+     "omrNamn": "Extrempunkter och terrasspunkter",
+     "nyckel": "v1-wzkvi9cz5l",
+     "kort": [
+      "3.1310",
+      "3.1313",
+      "3.1319"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2,
+      3
+     ],
+     "exempel": "Gör en teckentabell för \\(f'(x)\\) och \\(f(x)\\) när \\(f(x)=x^4-8x^2\\)."
+    },
+    {
+     "omr": "extremvarde_modellering",
+     "omrNamn": "Extremvärdesproblem med modellering",
+     "nyckel": "v1-1q6qbbc6fpv",
+     "kort": [
+      "3.868",
+      "3.879",
+      "3.883",
+      "3.933",
+      "3.935"
+     ],
+     "antalUppgifter": 5,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "En rektangel har omkretsen \\(40\\) cm. Om ena sidan är \\(x\\) cm blir den andra \\(20-x\\) cm. Vilket x-värde ger störst area?"
+    },
+    {
+     "omr": "extremvarde_modellering",
+     "omrNamn": "Extremvärdesproblem med modellering",
+     "nyckel": "v1-qz4rmsp27y",
+     "kort": [
+      "3.885",
+      "3.911",
+      "3.1065"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      3
+     ],
+     "exempel": "En rektangulär hage ska byggas mot en vägg. Väggen ersätter en långsida, och 80 m stängsel räcker till de tre andra sidorna. Hur långa ska sidorna vinkelräta m…"
+    },
+    {
+     "omr": "forkorta_rationella",
+     "omrNamn": "Förkorta rationella uttryck",
+     "nyckel": "v1-1yihsyam85f",
+     "kort": [
+      "1.1078a",
+      "1.1081a",
+      "1.1084a"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Förkorta så långt som möjligt. \\(\\dfrac{x^2-9}{x+3}\\)"
+    },
+    {
+     "omr": "forkorta_rationella",
+     "omrNamn": "Förkorta rationella uttryck",
+     "nyckel": "v1-mqpni9i813",
+     "kort": [
+      "1.1078c",
+      "1.1081c",
+      "1.1084c"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      3
+     ],
+     "exempel": "Förkorta så långt som möjligt. \\(\\dfrac{2x^2-6x}{x^2-6x+9}\\)"
+    },
+    {
+     "omr": "forkorta_rationella",
+     "omrNamn": "Förkorta rationella uttryck",
+     "nyckel": "v1-10r712szps9",
+     "kort": [
+      "1.1079a",
+      "1.1082a",
+      "1.1085a"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Förenkla uttrycken genom att förkorta. \\(\\dfrac{x^2-16}{x+4}\\)"
+    },
+    {
+     "omr": "forkorta_rationella",
+     "omrNamn": "Förkorta rationella uttryck",
+     "nyckel": "v1-fitfvf243k",
+     "kort": [
+      "1.1079c",
+      "1.1082c",
+      "1.1085c"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      3
+     ],
+     "exempel": "Förenkla uttrycken genom att förkorta. \\(\\dfrac{3x^2-15x}{x^2-10x+25}\\)"
+    },
+    {
+     "omr": "geometriska_summor",
+     "omrNamn": "Geometriska summor",
+     "nyckel": "v1-10cf9w7vv2j",
+     "kort": [
+      "4.05",
+      "4.10",
+      "4.15"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Beräkna den geometriska summan \\[3+6+12+\\cdots\\] med totalt 6 termer och kvoten \\(k=2\\)."
+    },
+    {
+     "omr": "geometriska_summor",
+     "omrNamn": "Geometriska summor",
+     "nyckel": "v1-27xw7sg39jk",
+     "kort": [
+      "4.223",
+      "4.224",
+      "4.297"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "En geometrisk summa har första termen \\(a=2000\\), kvoten \\(k=1{,}05\\) och \\(n=6\\) termer. Bestäm summan."
+    },
+    {
+     "omr": "geometriska_summor",
+     "omrNamn": "Geometriska summor",
+     "nyckel": "v1-25q7xlnmldd",
+     "kort": [
+      "4.433",
+      "4.441",
+      "4.456"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Beräkna summan av de tre första termerna i följden \\(2, 4, 8,\\ldots\\)."
+    },
+    {
+     "omr": "integral_area",
+     "omrNamn": "Integral och area",
+     "nyckel": "v1-yed57gz8c2",
+     "kort": [
+      "3.950",
+      "3.998",
+      "3.1103"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Beräkna \\(\\int_1^3 3x^2\\,dx\\)."
+    },
+    {
+     "omr": "integral_tillampningar",
+     "omrNamn": "Integraler – tillämpningar och problemlösning",
+     "nyckel": "v1-1p8d2lrishf",
+     "kort": [
+      "3.902",
+      "3.903",
+      "3.1023"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Ett flöde är konstant 2 liter/minut under 4 minuter. Hur många liter har passerat totalt?"
+    },
+    {
+     "omr": "integral_tillampningar",
+     "omrNamn": "Integraler – tillämpningar och problemlösning",
+     "nyckel": "v1-akfeqsbhwt",
+     "kort": [
+      "3.904",
+      "3.1041",
+      "3.1051"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Ett flöde beskrivs av \\(q(t)=t+1\\) liter/minut för \\(0\\le t\\le 2\\). Hur många liter passerar under tiden?"
+    },
+    {
+     "omr": "integral_tillampningar",
+     "omrNamn": "Integraler – tillämpningar och problemlösning",
+     "nyckel": "v1-1j1g295lsul",
+     "kort": [
+      "3.1024",
+      "3.1037",
+      "3.1047"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Ett flöde beskrivs av \\(q(t)=2t+2\\) liter/minut för \\(0\\le t\\le 2\\). Hur många liter passerar under tiden?"
+    },
+    {
+     "omr": "integral_tillampningar",
+     "omrNamn": "Integraler – tillämpningar och problemlösning",
+     "nyckel": "v1-ule1k6l5go",
+     "kort": [
+      "3.1036",
+      "3.1095",
+      "3.1118"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Ett flöde ökar med tiden och är \\(q(t)=2t+1\\) liter/minut. Hur många liter passerar under de första 4 minuterna?"
+    },
+    {
+     "omr": "integral_tillampningar",
+     "omrNamn": "Integraler – tillämpningar och problemlösning",
+     "nyckel": "v1-8n0roqa5rl",
+     "kort": [
+      "3.1040",
+      "3.1096",
+      "3.1107"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "En slang ger först 3 liter/minut i 5 minuter och sedan 1 liter/minut i 4 minuter. Hur många liter har runnit ut totalt?"
+    },
+    {
+     "omr": "integralberakning",
+     "omrNamn": "Integralberäkning med primitiv funktion",
+     "nyckel": "v1-1m5uc8ir3mk",
+     "kort": [
+      "3.833",
+      "3.958",
+      "3.991",
+      "3.993"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Beräkna \\(\\int_0^9 12\\,dx\\)."
+    },
+    {
+     "omr": "integralberakning",
+     "omrNamn": "Integralberäkning med primitiv funktion",
+     "nyckel": "v1-2alebjicvsw",
+     "kort": [
+      "3.839",
+      "3.946",
+      "3.1028"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Beräkna \\(\\int_0^4(2x+3)\\,dx\\)."
+    },
+    {
+     "omr": "integralberakning",
+     "omrNamn": "Integralberäkning med primitiv funktion",
+     "nyckel": "v1-yed57gz8c2",
+     "kort": [
+      "3.886",
+      "3.942",
+      "3.964"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Beräkna \\(\\int_1^2 3x^2\\,dx\\)."
+    },
+    {
+     "omr": "integralberakning",
+     "omrNamn": "Integralberäkning med primitiv funktion",
+     "nyckel": "v1-ph8u4l35bb",
+     "kort": [
+      "3.887",
+      "3.959",
+      "3.994"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Beräkna \\(\\int_0^8 7x\\,dx\\)."
+    },
+    {
+     "omr": "integralberakning",
+     "omrNamn": "Integralberäkning med primitiv funktion",
+     "nyckel": "v1-1wpbxfgyhz2",
+     "kort": [
+      "3.890",
+      "3.1054",
+      "3.1109"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Beräkna \\(\\int_0^4 (-2)\\,dx\\) och förklara varför svaret blir negativt."
+    },
+    {
+     "omr": "integralberakning",
+     "omrNamn": "Integralberäkning med primitiv funktion",
+     "nyckel": "v1-21zmhwkvpz6",
+     "kort": [
+      "3.900",
+      "3.962",
+      "3.1021",
+      "3.1060"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Bestäm den övre gränsen \\(b\\) så att \\(\\int_0^b 3\\,dx=24\\)."
+    },
+    {
+     "omr": "integralberakning",
+     "omrNamn": "Integralberäkning med primitiv funktion",
+     "nyckel": "v1-b4j3mc1bza",
+     "kort": [
+      "3.943",
+      "3.963",
+      "3.1031"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Bestäm \\(\\int_{-4}^{4} 3x\\,dx\\) utan att beräkna någon primitiv funktion."
+    },
+    {
+     "omr": "integralberakning",
+     "omrNamn": "Integralberäkning med primitiv funktion",
+     "nyckel": "v1-1jckz7t5vpj",
+     "kort": [
+      "3.947",
+      "3.1043",
+      "3.1116"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Bestäm \\(\\int_{-3}^{0} 2x\\,dx\\)."
+    },
+    {
+     "omr": "naturliga_logaritmer",
+     "omrNamn": "Naturliga logaritmer",
+     "nyckel": "v1-26mmyo9hran",
+     "kort": [
+      "2.44",
+      "2.48",
+      "2.52"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Lös ekvationen \\[2e^{0{,}4x}=7.\\]"
+    },
+    {
+     "omr": "naturliga_logaritmer",
+     "omrNamn": "Naturliga logaritmer",
+     "nyckel": "v1-23f86s6uuhb",
+     "kort": [
+      "2.114",
+      "2.119",
+      "2.124",
+      "2.139"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Lös ekvationen \\(2^x=16\\)."
+    },
+    {
+     "omr": "polynomfunktioner",
+     "omrNamn": "Polynomfunktioner",
+     "nyckel": "v1-1dvxlsbifnm",
+     "kort": [
+      "1.1064a",
+      "1.1066a",
+      "1.1069a"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "En andragradsfunktion har nollställena \\(x=-2\\) och \\(x=3\\), och koefficienten framför \\(x^2\\) är 1. Bestäm \\(f(x)\\)."
+    },
+    {
+     "omr": "primitiva",
+     "omrNamn": "Från derivata till funktion",
+     "nyckel": "v1-7h7nxv1pp",
+     "kort": [
+      "3.100",
+      "3.112",
+      "3.357"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Bestäm alla primitiva funktioner till \\[f(x)=5 x^{3} - 3 x + 2.\\]"
+    },
+    {
+     "omr": "primitiva_villkor",
+     "omrNamn": "Primitiva funktioner med villkor",
+     "nyckel": "v1-8ed2yqa9ai",
+     "kort": [
+      "3.832",
+      "3.861",
+      "3.1074"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Funktionen \\(F\\) är en primitiv funktion till \\(f(x)=2x\\) och \\(F(0)=1\\). Bestäm \\(F(1)\\)."
+    },
+    {
+     "omr": "rakna_rationella",
+     "omrNamn": "Multiplicera och dividera rationella uttryck",
+     "nyckel": "v1-14bj71kwgqa",
+     "kort": [
+      "1.1092a",
+      "1.1093a",
+      "1.1094a",
+      "1.1095a",
+      "1.1096a",
+      "1.1097a",
+      "1.1098a",
+      "1.1099a"
+     ],
+     "antalUppgifter": 8,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Förenkla \\(\\dfrac{x^2-9}{x+2}\\cdot\\dfrac{x+2}{x-3}\\)"
+    },
+    {
+     "omr": "rakna_rationella",
+     "omrNamn": "Multiplicera och dividera rationella uttryck",
+     "nyckel": "v1-18vvhaasvme",
+     "kort": [
+      "1.1092b",
+      "1.1093b",
+      "1.1094b",
+      "1.1095b",
+      "1.1096b",
+      "1.1097b",
+      "1.1098b",
+      "1.1099b"
+     ],
+     "antalUppgifter": 8,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Förenkla \\(\\dfrac{x^2-16}{x+1}\\div\\dfrac{x-4}{x+1}\\)"
+    },
+    {
+     "omr": "rakna_rationella",
+     "omrNamn": "Multiplicera och dividera rationella uttryck",
+     "nyckel": "v1-25epbg1l2gl",
+     "kort": [
+      "1.1092c",
+      "1.1094c",
+      "1.1097c",
+      "1.1099c"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      3
+     ],
+     "exempel": "Skriv som ett enda bråk: \\(\\dfrac{2}{x-1}+\\dfrac{3}{x+2}\\)"
+    },
+    {
+     "omr": "rakna_rationella",
+     "omrNamn": "Multiplicera och dividera rationella uttryck",
+     "nyckel": "v1-124pat908lv",
+     "kort": [
+      "1.1093c",
+      "1.1096c",
+      "1.1098c"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      3
+     ],
+     "exempel": "Skriv som ett enda bråk: \\(\\dfrac{1}{x-2}+\\dfrac{4}{x-1}\\)"
+    },
+    {
+     "omr": "rationella_ekvationer",
+     "omrNamn": "Ekvationer och rationella uttryck",
+     "nyckel": "v1-1aihaz4w46r",
+     "kort": [
+      "1.509",
+      "1.557",
+      "1.558"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "För funktionen \\(K\\) gäller att \\(K(x)=\\frac{20}{x+2}\\). Bestäm \\(K(2)\\)."
+    },
+    {
+     "omr": "sinussatsen_tva_fall",
+     "omrNamn": "När ger sinussatsen två fall?",
+     "nyckel": "v1-6agygd2g6s",
+     "kort": [
+      "4.498",
+      "4.499",
+      "4.500",
+      "4.501"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "I en triangel är \\(A=30^\\circ\\), \\(b=8\\) och \\(a=5\\), där sidan \\(a\\) står mitt emot vinkeln \\(A\\). Hur många olika trianglar uppfyller villkoren?"
+    },
+    {
+     "omr": "storsta_minsta",
+     "omrNamn": "Största och minsta värde",
+     "nyckel": "v1-c8ff95s0r9",
+     "kort": [
+      "3.845",
+      "3.848",
+      "3.867"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "För funktionen \\(f\\) gäller att \\(f(x)=-(x-18)^2+5\\). Vid vilket x-värde får funktionen sitt största värde?"
+    },
+    {
+     "omr": "storsta_minsta",
+     "omrNamn": "Största och minsta värde",
+     "nyckel": "v1-d4emj7bikp",
+     "kort": [
+      "3.878",
+      "3.905",
+      "3.932",
+      "3.936",
+      "3.1053"
+     ],
+     "antalUppgifter": 5,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "För funktionen \\(f\\) gäller att \\(f(x)=-(x-4)^2+5\\). Vilket är funktionens största värde?"
+    },
+    {
+     "omr": "storsta_minsta",
+     "omrNamn": "Största och minsta värde",
+     "nyckel": "v1-tfq30j16k6",
+     "kort": [
+      "3.893",
+      "3.919",
+      "3.920"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "För funktionen \\(f\\) gäller att \\(f(x)=(x-2)^2+6\\). Vid vilket x-värde får funktionen sitt minsta värde?"
+    },
+    {
+     "omr": "storsta_minsta",
+     "omrNamn": "Största och minsta värde",
+     "nyckel": "v1-vg5ahfrtow",
+     "kort": [
+      "3.894",
+      "3.916",
+      "3.1025",
+      "3.1113"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Ange värdemängden till \\(f(x)=-(x-6)^2+7\\)."
+    },
+    {
+     "omr": "storsta_minsta",
+     "omrNamn": "Största och minsta värde",
+     "nyckel": "v1-1mwstelk4qh",
+     "kort": [
+      "3.908",
+      "3.934",
+      "3.937"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Bestäm det x-värde där \\(f(x)=-x^2+4x-1\\) har sitt största värde."
+    },
+    {
+     "omr": "storsta_minsta",
+     "omrNamn": "Största och minsta värde",
+     "nyckel": "v1-j0xl1ni7bj",
+     "kort": [
+      "3.910",
+      "3.938",
+      "3.1075"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      3
+     ],
+     "exempel": "Funktionen \\(f(x)=-(x-6)^2+8\\) används bara för \\(1\\le x\\le4\\). Bestäm funktionens största värde i intervallet."
+    },
+    {
+     "omr": "talet_e",
+     "omrNamn": "Talet e och derivatan av e^kx",
+     "nyckel": "v1-1dprdqkuvef",
+     "kort": [
+      "2.581",
+      "2.746",
+      "2.747"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Bestäm \\(f'(0)\\) då \\(f(x)=6e^{4x}\\)."
+    },
+    {
+     "omr": "tangenter",
+     "omrNamn": "Tangenter och derivata",
+     "nyckel": "v1-8ul31f764s",
+     "kort": [
+      "2.580",
+      "3.857",
+      "2.756"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "För funktionen \\(f\\) gäller att \\(f(x)=4x^2+7\\). Bestäm tangentens riktningskoefficient vid \\(x=3\\)."
+    },
+    {
+     "omr": "tangenter",
+     "omrNamn": "Tangenter och derivata",
+     "nyckel": "v1-n6m36bhi8b",
+     "kort": [
+      "2.706",
+      "3.856",
+      "3.860"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Vi drar en tangent till kurvan \\(y=3x^2-1\\) i den punkt där \\(x=5\\). Tangentens ekvation kan skrivas \\(y=kx+m\\). Bestäm \\(m\\)."
+    },
+    {
+     "omr": "tangenter",
+     "omrNamn": "Tangenter och derivata",
+     "nyckel": "v1-r1trbakb4w",
+     "kort": [
+      "3.855",
+      "3.859",
+      "3.869"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Vi drar en tangent till kurvan \\(y=4x^2-3\\) i den punkt där \\(x=-2\\). Tangentens ekvation kan skrivas \\(y=kx+m\\). Bestäm \\(m\\)."
+    },
+    {
+     "omr": "tangenter",
+     "omrNamn": "Tangenter och derivata",
+     "nyckel": "v1-19uybmzi7hv",
+     "kort": [
+      "3.871",
+      "3.1089",
+      "3.1093"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Bestäm tangentens ekvation till \\(f(x)=x^2+1\\) i punkten där \\(x=2\\). Ange \\(k\\) och \\(m\\) i \\(y=kx+m\\)."
+    },
+    {
+     "omr": "tangenter",
+     "omrNamn": "Tangenter och derivata",
+     "nyckel": "v1-zq4pidwkbe",
+     "kort": [
+      "3.1035",
+      "3.1066",
+      "3.1067"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Vi drar en tangent till kurvan \\(y=4x^2+4\\) i den punkt där \\(x=0\\). Tangentens ekvation kan skrivas \\(y=kx+m\\). Bestäm \\(m\\)."
+    },
+    {
+     "omr": "trig_ekvationer",
+     "omrNamn": "Trigonometriska ekvationer",
+     "nyckel": "v1-23slt7xt06r",
+     "kort": [
+      "4.46",
+      "4.893",
+      "4.904"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Lös ekvationen \\(\\cos x=0\\) för \\(0^\\circ\\le x\\lt360^\\circ\\)."
+    },
+    {
+     "omr": "trig_ekvationer",
+     "omrNamn": "Trigonometriska ekvationer",
+     "nyckel": "v1-fmo8q9rbsf",
+     "kort": [
+      "4.668",
+      "4.681",
+      "4.691"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1,
+      2,
+      3
+     ],
+     "exempel": "Lös ekvationen \\(\\sin x=1\\) för \\(0^\\circ\\le x\\lt360^\\circ\\)."
+    },
+    {
+     "omr": "trig_ratvinkliga",
+     "omrNamn": "Trigonometri i rätvinkliga trianglar och exakta värden",
+     "nyckel": "v1-nyrlhjxx9m",
+     "kort": [
+      "4.434",
+      "4.442",
+      "4.470"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Bestäm det exakta värdet av \\(\\sin 90^\\circ\\)."
+    },
+    {
+     "omr": "trig_ratvinkliga",
+     "omrNamn": "Trigonometri i rätvinkliga trianglar och exakta värden",
+     "nyckel": "v1-1324vw82wd5",
+     "kort": [
+      "4.466",
+      "4.469",
+      "4.471"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Bestäm det exakta värdet av \\(\\cos 0^\\circ\\)."
+    }
+   ]
+  },
+  {
+   "fil": "uppgiftermato2.js",
+   "kod": "mato2",
+   "namn": "Ma4",
+   "utanforJamforelse": false,
+   "uppgifter": 2581,
+   "anvandarmetod": {
+    "grupper": 0,
+    "uppgifter": 0
+   },
+   "mallserier": [],
+   "inledningar": [],
+   "kortserier": [
+    {
+     "omr": "additionsformler",
+     "omrNamn": "Additions- och subtraktionsformler",
+     "nyckel": "v1-17pryj5ykny",
+     "kort": [
+      "1.38a",
+      "1.38c",
+      "1.39b",
+      "1.39c",
+      "1.49a"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Bestäm exakt med additions- eller subtraktionsformler. \\(\\sin75^\\circ\\)"
+    },
+    {
+     "omr": "additionsformler",
+     "omrNamn": "Additions- och subtraktionsformler",
+     "nyckel": "v1-1uemjt5xpxv",
+     "kort": [
+      "1.38b",
+      "1.38d",
+      "1.39a",
+      "1.39d",
+      "1.49b",
+      "1.49c"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Bestäm exakt med additions- eller subtraktionsformler. \\(\\cos75^\\circ\\)"
+    },
+    {
+     "omr": "derivata_sammansatta",
+     "omrNamn": "Derivatan av sammansatta funktioner",
+     "nyckel": "v1-cstmtchxev",
+     "kort": [
+      "2.92a",
+      "2.56a",
+      "2.255c"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Derivera. \\(\\sin(4x)\\)"
+    },
+    {
+     "omr": "derivatan_sin_cos",
+     "omrNamn": "Derivatan av sin x och cos x",
+     "nyckel": "v1-1jz9gvw9utw",
+     "kort": [
+      "2.38a",
+      "2.127a",
+      "2.151a"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Derivera. \\(4\\sin x\\)"
+    },
+    {
+     "omr": "ekvationen_zn",
+     "omrNamn": "Ekvationen zⁿ = a",
+     "nyckel": "v1-22rz6uxyzjp",
+     "kort": [
+      "4.156",
+      "4.158",
+      "4.160"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Ange en icke-reell rot till ekvationen \\[z^8=1.\\]"
+    },
+    {
+     "omr": "enhetscirkeln_trianglar",
+     "omrNamn": "Enhetscirkeln och trianglar",
+     "nyckel": "v1-dsxyjv6519",
+     "kort": [
+      "1.05a",
+      "1.05d",
+      "1.08b",
+      "1.08c",
+      "1.112c",
+      "1.140a"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Bestäm exakt. \\(\\sin 30^\\circ\\)"
+    },
+    {
+     "omr": "enhetscirkeln_trianglar",
+     "omrNamn": "Enhetscirkeln och trianglar",
+     "nyckel": "v1-eutm6s5p6v",
+     "kort": [
+      "1.05b",
+      "1.08a",
+      "1.08d",
+      "1.12a",
+      "1.12b",
+      "1.12d",
+      "1.95a",
+      "1.112d",
+      "1.140b"
+     ],
+     "antalUppgifter": 6,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Bestäm exakt. \\(\\cos 120^\\circ\\)"
+    },
+    {
+     "omr": "enhetscirkeln_trianglar",
+     "omrNamn": "Enhetscirkeln och trianglar",
+     "nyckel": "v1-1i94ykwxmo4",
+     "kort": [
+      "1.05c",
+      "1.12c",
+      "1.95c",
+      "1.112a",
+      "1.112b",
+      "1.140c"
+     ],
+     "antalUppgifter": 5,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Bestäm exakt. \\(\\tan 225^\\circ\\)"
+    },
+    {
+     "omr": "enhetscirkeln_trianglar",
+     "omrNamn": "Enhetscirkeln och trianglar",
+     "nyckel": "v1-117lpqpt0sm",
+     "kort": [
+      "1.281a",
+      "1.285a",
+      "1.313a",
+      "1.313d",
+      "1.323a",
+      "1.323b"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Bestäm exakt. \\(\\sin(210^\\circ)\\)"
+    },
+    {
+     "omr": "enhetscirkeln_trianglar",
+     "omrNamn": "Enhetscirkeln och trianglar",
+     "nyckel": "v1-12cm4pw9voj",
+     "kort": [
+      "1.281b",
+      "1.285b",
+      "1.285d",
+      "1.313b",
+      "1.323d"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Bestäm exakt. \\(\\cos(210^\\circ)\\)"
+    },
+    {
+     "omr": "enhetscirkeln_trianglar",
+     "omrNamn": "Enhetscirkeln och trianglar",
+     "nyckel": "v1-jozv2n29wh",
+     "kort": [
+      "1.285c",
+      "1.313c",
+      "1.323c"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Bestäm exakt. \\(\\tan(315^\\circ)\\)"
+    },
+    {
+     "omr": "enhetscirkeln_trianglar",
+     "omrNamn": "Enhetscirkeln och trianglar",
+     "nyckel": "v1-btrb6qi6rt",
+     "kort": [
+      "1.429",
+      "1.431",
+      "1.434"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Bestäm exakt värdet av \\(\\sin 150^\\circ\\)."
+    },
+    {
+     "omr": "enhetscirkeln_trianglar",
+     "omrNamn": "Enhetscirkeln och trianglar",
+     "nyckel": "v1-30ulvwbwe5",
+     "kort": [
+      "1.430",
+      "1.433",
+      "1.435"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Bestäm exakt värdet av \\(\\cos 210^\\circ\\)."
+    },
+    {
+     "omr": "exp_log_derivata",
+     "omrNamn": "Exponential- och logaritmfunktioner",
+     "nyckel": "v1-wagagfwgjq",
+     "kort": [
+      "2.13a",
+      "2.113b",
+      "2.191d"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Derivera. \\(\\ln(2x)\\)"
+    },
+    {
+     "omr": "exp_log_derivata",
+     "omrNamn": "Exponential- och logaritmfunktioner",
+     "nyckel": "v1-1az7zjqlp4m",
+     "kort": [
+      "2.27a",
+      "2.191c",
+      "2.215a"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Derivera. \\(e^{5x}\\)"
+    },
+    {
+     "omr": "imaginara_tal",
+     "omrNamn": "De reella talen och imaginära tal",
+     "nyckel": "v1-vllx63gzpj",
+     "kort": [
+      "4.01b",
+      "4.57a",
+      "4.57b",
+      "4.57c",
+      "4.57d",
+      "4.71b",
+      "4.71c",
+      "4.71d",
+      "4.185a",
+      "4.185b",
+      "4.185c",
+      "4.185d",
+      "4.273a",
+      "4.273b",
+      "4.273c",
+      "4.273d"
+     ],
+     "antalUppgifter": 5,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Beräkna. \\(i^{19}\\)"
+    },
+    {
+     "omr": "imaginara_tal",
+     "omrNamn": "De reella talen och imaginära tal",
+     "nyckel": "v1-lf4bksw2de",
+     "kort": [
+      "4.02a",
+      "4.02b",
+      "4.02c",
+      "4.02d",
+      "4.23a",
+      "4.23b",
+      "4.23c",
+      "4.23d",
+      "4.26a",
+      "4.26b",
+      "4.26c",
+      "4.135a",
+      "4.135b"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Förenkla. \\(i^{18}\\)"
+    },
+    {
+     "omr": "integraler_primitiva",
+     "omrNamn": "Integraler och primitiva funktioner",
+     "nyckel": "v1-49337q1yvi",
+     "kort": [
+      "3.09d",
+      "3.72d",
+      "3.82d",
+      "3.115d"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Bestäm en primitiv funktion. \\(p(x)=1/x\\) för \\(x>0\\)"
+    },
+    {
+     "omr": "integraler_primitiva",
+     "omrNamn": "Integraler och primitiva funktioner",
+     "nyckel": "v1-2cdaj93haqv",
+     "kort": [
+      "3.167b",
+      "3.170c",
+      "3.171c"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Bestäm en primitiv funktion till funktionen. \\(5e^x\\)"
+    },
+    {
+     "omr": "integraler_primitiva",
+     "omrNamn": "Integraler och primitiva funktioner",
+     "nyckel": "v1-1qvbhzes6b0",
+     "kort": [
+      "3.168b",
+      "3.172b",
+      "3.176b"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Bestäm en primitiv funktion till funktionen. \\(e^{3x}\\)"
+    },
+    {
+     "omr": "konjugat_raknesatt",
+     "omrNamn": "Konjugat, absolutbelopp och de fyra räknesätten",
+     "nyckel": "v1-13emexf1vvg",
+     "kort": [
+      "4.122a",
+      "4.123a",
+      "4.287a"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Beräkna och skriv svaret på formen \\(a+bi\\). \\((5-3i)+(2+7i)\\)"
+    },
+    {
+     "omr": "konjugat_raknesatt",
+     "omrNamn": "Konjugat, absolutbelopp och de fyra räknesätten",
+     "nyckel": "v1-1a375vzvsnx",
+     "kort": [
+      "4.240",
+      "4.241",
+      "4.243",
+      "4.246"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Beräkna och skriv svaret på formen \\(a+bi\\): \\[\\frac{4+2i}{2-1i}.\\]"
+    },
+    {
+     "omr": "radianbegreppet",
+     "omrNamn": "Radianbegreppet",
+     "nyckel": "v1-1r1j0c4va83",
+     "kort": [
+      "1.27a",
+      "1.27b",
+      "1.171c",
+      "1.171d",
+      "1.286a",
+      "1.286b",
+      "2.588a"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Omvandla mellan grader och radianer. Omvandla \\(30^\\circ\\) till radianer."
+    },
+    {
+     "omr": "radianbegreppet",
+     "omrNamn": "Radianbegreppet",
+     "nyckel": "v1-1ydxtbkw1ym",
+     "kort": [
+      "1.259",
+      "1.260",
+      "1.261",
+      "1.262",
+      "1.592",
+      "1.594"
+     ],
+     "antalUppgifter": 6,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Skriv \\(15^\\circ\\) i radianer."
+    },
+    {
+     "omr": "skivmetoden",
+     "omrNamn": "Skivmetoden",
+     "nyckel": "v1-1nj98qtx67d",
+     "kort": [
+      "3.155",
+      "3.152",
+      "3.151"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      3
+     ],
+     "exempel": "Ett område i första kvadranten begränsas av kurvan \\(y=x^4\\), linjen \\(y=2\\) och y-axeln. Området roteras kring y-axeln. Volymen kan skrivas \\[V=\\pi\\int_{0}^{2…"
+    },
+    {
+     "omr": "skivmetoden",
+     "omrNamn": "Skivmetoden",
+     "nyckel": "v1-2a1yfpvd7vn",
+     "kort": [
+      "3.430",
+      "3.432",
+      "3.433"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Området under \\(y=2x\\) mellan x=0 och x=1 roteras kring x-axeln. Bestäm volymen."
+    }
+   ]
+  },
+  {
+   "fil": "uppgiftermatf1.js",
+   "kod": "matf1",
+   "namn": "Ma5",
+   "utanforJamforelse": false,
+   "uppgifter": 1784,
+   "anvandarmetod": {
+    "grupper": 7,
+    "uppgifter": 21
+   },
+   "mallserier": [
+    {
+     "omr": "kombinatorik_sannolikhet",
+     "omrNamn": "Sannolikhetslära och kombinatorik",
+     "nyckel": "v1-1olcjppjeda",
+     "id": [
+      "1.560",
+      "1.561",
+      "1.562"
+     ],
+     "traningsnivaer": [
+      3
+     ],
+     "familjer": [
+      "Kombinatorisk sannolikhet"
+     ],
+     "exempel": "En grupp har 8 personer, varav 3 tillhör grupp A. 2 personer väljs slumpmässigt utan återläggning. Bestäm sannolikheten att exakt 1 av de valda tillhör A."
+    },
+    {
+     "omr": "venndiagram",
+     "omrNamn": "Venndiagram",
+     "nyckel": "v1-2e1pstu4i66",
+     "id": [
+      "1.309",
+      "1.319",
+      "1.334"
+     ],
+     "traningsnivaer": [
+      2
+     ],
+     "familjer": [
+      "Inklusion–exklusion och antal i mängder"
+     ],
+     "exempel": "I en grupp med 43 personer tillhör 21 mängden \\(A\\), 20 mängden \\(B\\) och 6 båda. Hur många tillhör varken \\(A\\) eller \\(B\\)?"
+    },
+    {
+     "omr": "venndiagram",
+     "omrNamn": "Venndiagram",
+     "nyckel": "v1-17dmxaonot",
+     "id": [
+      "1.310",
+      "1.320",
+      "1.330"
+     ],
+     "traningsnivaer": [
+      2
+     ],
+     "familjer": [
+      "Inklusion–exklusion och antal i mängder"
+     ],
+     "exempel": "För två mängder gäller \\(|A|=24\\) och \\(|A\\cap B|=8\\). Hur många element ligger i \\(A\\) men inte i \\(B\\)?"
+    },
+    {
+     "omr": "venndiagram",
+     "omrNamn": "Venndiagram",
+     "nyckel": "v1-xkjd2pivdz",
+     "id": [
+      "1.336",
+      "1.348",
+      "1.360"
+     ],
+     "traningsnivaer": [
+      3
+     ],
+     "familjer": [
+      "Inklusion–exklusion och antal i mängder"
+     ],
+     "exempel": "I en grupp på 84 personer tillhör 46 mängden \\(A\\) och 40 mängden \\(B\\). 11 personer tillhör ingen av mängderna. Bestäm \\(|A\\cap B|\\)."
+    },
+    {
+     "omr": "venndiagram",
+     "omrNamn": "Venndiagram",
+     "nyckel": "v1-12kcvb0sxz0",
+     "id": [
+      "1.337",
+      "1.349",
+      "1.367"
+     ],
+     "traningsnivaer": [
+      3
+     ],
+     "familjer": [
+      "Inklusion–exklusion och antal i mängder"
+     ],
+     "exempel": "\\(|A|=37\\), \\(|B|=35\\) och \\(|A\\cap B|=10\\). Hur många element ligger i exakt en av mängderna?"
+    },
+    {
+     "omr": "venndiagram",
+     "omrNamn": "Venndiagram",
+     "nyckel": "v1-1yn2iajrjgv",
+     "id": [
+      "1.338",
+      "1.350",
+      "1.368"
+     ],
+     "traningsnivaer": [
+      4
+     ],
+     "familjer": [
+      "Inklusion–exklusion och antal i mängder"
+     ],
+     "exempel": "Tre grupper har storlekarna 57, 54 och 51. Parvisa snitt har storlekarna 21, 17 och 19, och 5 personer finns i alla tre. Hur många finns i minst en grupp?"
+    },
+    {
+     "omr": "venndiagram",
+     "omrNamn": "Venndiagram",
+     "nyckel": "v1-7asr2lrxd3",
+     "id": [
+      "1.339",
+      "1.351",
+      "1.369"
+     ],
+     "traningsnivaer": [
+      4
+     ],
+     "familjer": [
+      "Inklusion–exklusion och antal i mängder"
+     ],
+     "exempel": "För tre mängder gäller \\(|A|=58\\), \\(|B|=56\\), \\(|C|=44\\), \\(|A\\cap B|=22\\), \\(|A\\cap C|=14\\), \\(|B\\cap C|=20\\) och \\(|A\\cup B\\cup C|=108\\). Bestäm \\(|A\\cap B\\cap C|\\)."
+    }
+   ],
+   "inledningar": [
+    {
+     "omr": "rekursionsformler",
+     "omrNamn": "Rekursionsformler",
+     "inledning": "en talföljd definieras av",
+     "antal": 8,
+     "antalIOmradet": 38,
+     "id": [
+      "2.56",
+      "2.74",
+      "2.156",
+      "2.173",
+      "2.179",
+      "2.180",
+      "2.202",
+      "2.204"
+     ]
+    }
+   ],
+   "kortserier": [
+    {
+     "omr": "binomialsatsen",
+     "omrNamn": "Binomialsatsen",
+     "nyckel": "v1-3grc3n0ojx",
+     "kort": [
+      "1.533",
+      "1.534",
+      "1.535"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Utveckla \\(\\left(x + 1\\right)^{2}\\)."
+    },
+    {
+     "omr": "delbarhet_primtal",
+     "omrNamn": "Delbarhet och primtal",
+     "nyckel": "v1-2fapkkx6561",
+     "kort": [
+      "2.79",
+      "2.157",
+      "2.209"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Skriv 360 som en produkt av primtal. Du får använda potenser eller upprepa faktorerna."
+    },
+    {
+     "omr": "delbarhet_primtal",
+     "omrNamn": "Delbarhet och primtal",
+     "nyckel": "v1-2ge2urkh4zs",
+     "kort": [
+      "2.164",
+      "2.517",
+      "2.549",
+      "2.584"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      3,
+      4
+     ],
+     "exempel": "Hur många positiva delare har talet 720?"
+    },
+    {
+     "omr": "delbarhet_primtal",
+     "omrNamn": "Delbarhet och primtal",
+     "nyckel": "v1-1vivsxz9ufp",
+     "kort": [
+      "2.511",
+      "2.512",
+      "2.513"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Är 711 delbart med 3? Motivera ditt svar."
+    },
+    {
+     "omr": "forandringshastigheter",
+     "omrNamn": "Förändringshastigheter och derivator",
+     "nyckel": "v1-a0q3mgit86",
+     "kort": [
+      "3.246",
+      "3.247",
+      "3.248"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Radien i en cirkel är 60 cm och ökar med 30 cm/s. Hur snabbt ökar arean just då?"
+    },
+    {
+     "omr": "forandringshastigheter",
+     "omrNamn": "Förändringshastigheter och derivator",
+     "nyckel": "v1-1tz5462m31y",
+     "kort": [
+      "3.252",
+      "3.253",
+      "3.254"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Sidan i en kub är 3 cm och ökar med 4 cm/s. Hur snabbt ökar volymen?"
+    },
+    {
+     "omr": "gemensamma_faktorer",
+     "omrNamn": "Gemensamma och icke gemensamma faktorer",
+     "nyckel": "v1-1796o0t5czl",
+     "kort": [
+      "2.61",
+      "2.80",
+      "2.207"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Bestäm \\(\\mathrm{sgd}(84,126)\\)."
+    },
+    {
+     "omr": "homogena_andra",
+     "omrNamn": "Differentialekvationen y'' + ay' + by = 0",
+     "nyckel": "v1-tfc2m9jlji",
+     "kort": [
+      "4.74",
+      "4.75",
+      "4.99",
+      "4.77"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Lös \\(y''+5y'+6y=0\\)."
+    },
+    {
+     "omr": "inledning_talfoljder",
+     "omrNamn": "Inledning talföljder",
+     "nyckel": "v1-1kzeo89r0rr",
+     "kort": [
+      "2.107",
+      "2.154",
+      "2.189"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1,
+      2,
+      3
+     ],
+     "exempel": "Beräkna \\[\\sum_{k=1}^{20}(4k-3).\\]"
+    },
+    {
+     "omr": "inledning_talfoljder",
+     "omrNamn": "Inledning talföljder",
+     "nyckel": "v1-ew5acj57t4",
+     "kort": [
+      "2.405",
+      "2.415",
+      "2.430"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Beräkna \\(\\sum_{k=1}^{6}(2+2(k-1))\\)."
+    },
+    {
+     "omr": "kombinatorik_sannolikhet",
+     "omrNamn": "Sannolikhetslära och kombinatorik",
+     "nyckel": "v1-29dvr8xild3",
+     "kort": [
+      "1.548",
+      "1.549",
+      "1.550",
+      "1.552"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Ett rättvist mynt kastas 4 gånger. Bestäm sannolikheten för exakt 4 kronor."
+    },
+    {
+     "omr": "kombinatorik_sannolikhet",
+     "omrNamn": "Sannolikhetslära och kombinatorik",
+     "nyckel": "v1-1olcjppjeda",
+     "kort": [
+      "1.560",
+      "1.561",
+      "1.562"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      3
+     ],
+     "exempel": "En grupp har 8 personer, varav 3 tillhör grupp A. 2 personer väljs slumpmässigt utan återläggning. Bestäm sannolikheten att exakt 1 av de valda tillhör A."
+    },
+    {
+     "omr": "kongruens",
+     "omrNamn": "Kongruens och moduloräkning",
+     "nyckel": "v1-223rm52eomc",
+     "kort": [
+      "2.30",
+      "2.121",
+      "2.561",
+      "2.562"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      2,
+      3
+     ],
+     "exempel": "Bestäm slutsiffran i \\(7^{2026}\\)."
+    },
+    {
+     "omr": "kongruens",
+     "omrNamn": "Kongruens och moduloräkning",
+     "nyckel": "v1-17da10u8ovu",
+     "kort": [
+      "2.195",
+      "2.557",
+      "2.558"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Bestäm resten när 347 divideras med 12."
+    },
+    {
+     "omr": "kongruens",
+     "omrNamn": "Kongruens och moduloräkning",
+     "nyckel": "v1-188qbk5ebkp",
+     "kort": [
+      "2.197",
+      "2.318",
+      "2.319",
+      "2.320",
+      "2.567"
+     ],
+     "antalUppgifter": 5,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Bestäm resten när \\(17^2\\) divideras med 5."
+    },
+    {
+     "omr": "kongruens",
+     "omrNamn": "Kongruens och moduloräkning",
+     "nyckel": "v1-13w4dkq9e0o",
+     "kort": [
+      "2.387",
+      "2.93",
+      "2.559",
+      "2.560"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      2,
+      3
+     ],
+     "exempel": "Bestäm resten när \\(2^{20}\\) divideras med 7."
+    },
+    {
+     "omr": "kongruens",
+     "omrNamn": "Kongruens och moduloräkning",
+     "nyckel": "v1-2fjjix232iz",
+     "kort": [
+      "2.525",
+      "2.526",
+      "2.527",
+      "2.528"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Bestäm den minsta icke-negativa resten då 38 divideras med 7."
+    },
+    {
+     "omr": "linjar_approximation",
+     "omrNamn": "Tangenter och linjär approximation",
+     "nyckel": "v1-1ze4vdkqqnf",
+     "kort": [
+      "3.192",
+      "3.196",
+      "3.99"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Använd linjär approximation kring \\(x=49\\) för att uppskatta \\(\\sqrt{49{,}4}\\)."
+    },
+    {
+     "omr": "talbaser",
+     "omrNamn": "Talsystem med olika baser",
+     "nyckel": "v1-1mfqbvhrsl",
+     "kort": [
+      "2.63",
+      "2.83",
+      "2.85",
+      "2.116"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Omvandla \\(101101_2\\) till bas tio."
+    },
+    {
+     "omr": "talbaser",
+     "omrNamn": "Talsystem med olika baser",
+     "nyckel": "v1-1fetd4tczwc",
+     "kort": [
+      "2.350",
+      "2.355",
+      "2.365"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Skriv talet 20 i bas 2."
+    },
+    {
+     "omr": "talbaser",
+     "omrNamn": "Talsystem med olika baser",
+     "nyckel": "v1-1xppp5v4ron",
+     "kort": [
+      "2.351",
+      "2.356",
+      "2.366"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Omvandla \\((210)_4\\) till bas tio."
+    },
+    {
+     "omr": "venndiagram",
+     "omrNamn": "Venndiagram",
+     "nyckel": "v1-i04242ujfs",
+     "kort": [
+      "1.308",
+      "1.318",
+      "1.333"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Två ändliga mängder har \\(|A|=18\\), \\(|B|=15\\) och \\(|A\\cap B|=4\\). Bestäm \\(|A\\cup B|\\)."
+    },
+    {
+     "omr": "venndiagram",
+     "omrNamn": "Venndiagram",
+     "nyckel": "v1-2e1pstu4i66",
+     "kort": [
+      "1.309",
+      "1.319",
+      "1.334"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "I en grupp med 43 personer tillhör 21 mängden \\(A\\), 20 mängden \\(B\\) och 6 båda. Hur många tillhör varken \\(A\\) eller \\(B\\)?"
+    },
+    {
+     "omr": "venndiagram",
+     "omrNamn": "Venndiagram",
+     "nyckel": "v1-17dmxaonot",
+     "kort": [
+      "1.310",
+      "1.320",
+      "1.330"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "För två mängder gäller \\(|A|=24\\) och \\(|A\\cap B|=8\\). Hur många element ligger i \\(A\\) men inte i \\(B\\)?"
+    },
+    {
+     "omr": "venndiagram",
+     "omrNamn": "Venndiagram",
+     "nyckel": "v1-xkjd2pivdz",
+     "kort": [
+      "1.336",
+      "1.348",
+      "1.360"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      3
+     ],
+     "exempel": "I en grupp på 84 personer tillhör 46 mängden \\(A\\) och 40 mängden \\(B\\). 11 personer tillhör ingen av mängderna. Bestäm \\(|A\\cap B|\\)."
+    },
+    {
+     "omr": "venndiagram",
+     "omrNamn": "Venndiagram",
+     "nyckel": "v1-12kcvb0sxz0",
+     "kort": [
+      "1.337",
+      "1.349",
+      "1.367"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      3
+     ],
+     "exempel": "\\(|A|=37\\), \\(|B|=35\\) och \\(|A\\cap B|=10\\). Hur många element ligger i exakt en av mängderna?"
+    },
+    {
+     "omr": "venndiagram",
+     "omrNamn": "Venndiagram",
+     "nyckel": "v1-1yn2iajrjgv",
+     "kort": [
+      "1.338",
+      "1.350",
+      "1.368"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      4
+     ],
+     "exempel": "Tre grupper har storlekarna 57, 54 och 51. Parvisa snitt har storlekarna 21, 17 och 19, och 5 personer finns i alla tre. Hur många finns i minst en grupp?"
+    },
+    {
+     "omr": "venndiagram",
+     "omrNamn": "Venndiagram",
+     "nyckel": "v1-7asr2lrxd3",
+     "kort": [
+      "1.339",
+      "1.351",
+      "1.369"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      4
+     ],
+     "exempel": "För tre mängder gäller \\(|A|=58\\), \\(|B|=56\\), \\(|C|=44\\), \\(|A\\cap B|=22\\), \\(|A\\cap C|=14\\), \\(|B\\cap C|=20\\) och \\(|A\\cup B\\cup C|=108\\). Bestäm \\(|A\\cap B\\…"
+    }
+   ]
+  },
+  {
+   "fil": "uppgifter.js",
+   "kod": "fy1",
+   "namn": "Fy1",
+   "utanforJamforelse": false,
+   "uppgifter": 5950,
+   "anvandarmetod": {
+    "grupper": 4,
+    "uppgifter": 12
+   },
+   "mallserier": [
+    {
+     "omr": "aktivitet",
+     "omrNamn": "Aktivitet och halveringstid",
+     "nyckel": "v1-vloeba8yfi",
+     "id": [
+      "9.122",
+      "9.132",
+      "9.255"
+     ],
+     "traningsnivaer": [
+      1
+     ],
+     "familjer": [
+      "Halveringstid i hela steg"
+     ],
+     "exempel": "Hur många procent av den ursprungliga mängden radioaktiva kärnor återstår efter 3 halveringstider?"
+    },
+    {
+     "omr": "aktivitet",
+     "omrNamn": "Aktivitet och halveringstid",
+     "nyckel": "v1-19gpzioi12k",
+     "id": [
+      "9.144",
+      "9.147",
+      "9.149"
+     ],
+     "traningsnivaer": [
+      3
+     ],
+     "familjer": [
+      "Sönderfallslagen och datering"
+     ],
+     "exempel": "Ett prov innehåller två radioaktiva ämnen. Från början ger det ena aktiviteten 1000 Bq och det andra 500 Bq. Halveringstiderna är 4 respektive 10 timmar. Bestäm den totala aktiviteten efter 12 timmar."
+    },
+    {
+     "omr": "straldoser",
+     "omrNamn": "Stråldoser",
+     "nyckel": "v1-mfjga67a13",
+     "id": [
+      "9.160",
+      "9.172",
+      "9.177"
+     ],
+     "traningsnivaer": [
+      1
+     ],
+     "familjer": [
+      "Ekvivalent dos (Sv)"
+     ],
+     "exempel": "En vävnad får den absorberade dosen 0,23 mGy från alfastrålning. Bestäm den ekvivalenta dosen i mSv."
+    },
+    {
+     "omr": "straldoser",
+     "omrNamn": "Stråldoser",
+     "nyckel": "v1-18u4pzvcmdm",
+     "id": [
+      "9.169",
+      "9.171",
+      "9.175"
+     ],
+     "traningsnivaer": [
+      2
+     ],
+     "familjer": [
+      "Dosrat, avstånd och strålskydd"
+     ],
+     "exempel": "En liten strålkälla ger 100 µSv per timme på avståndet 1 m. Dosen per timme avtar med avståndet i kvadrat. Hur stor är dosen per timme på avståndet 2,2 m?"
+    }
+   ],
+   "inledningar": [],
+   "kortserier": [
+    {
+     "omr": "aktivitet",
+     "omrNamn": "Aktivitet och halveringstid",
+     "nyckel": "v1-vloeba8yfi",
+     "kort": [
+      "9.122",
+      "9.132",
+      "9.255"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Hur många procent av den ursprungliga mängden radioaktiva kärnor återstår efter 3 halveringstider?"
+    },
+    {
+     "omr": "aktivitet",
+     "omrNamn": "Aktivitet och halveringstid",
+     "nyckel": "v1-19gpzioi12k",
+     "kort": [
+      "9.144",
+      "9.147",
+      "9.149"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      3
+     ],
+     "exempel": "Ett prov innehåller två radioaktiva ämnen. Från början ger det ena aktiviteten 1000 Bq och det andra 500 Bq. Halveringstiderna är 4 respektive 10 timmar. Bestä…"
+    },
+    {
+     "omr": "kopplingar",
+     "omrNamn": "Komplexa kopplingar och effektutveckling",
+     "nyckel": "v1-2ef5sgkl4wk",
+     "kort": [
+      "8.193",
+      "8.183",
+      "8.184"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "En apparat ansluts till 12 V och drar 2,0 A. Vilken effekt har den?"
+    },
+    {
+     "omr": "nuklider",
+     "omrNamn": "Isotoper och nuklider",
+     "nyckel": "v1-1zw3h03i7tg",
+     "kort": [
+      "9.224",
+      "9.228",
+      "9.388b"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "En kärna har bindningsenergin 127,6 MeV. Bestäm massdefekten i u."
+    },
+    {
+     "omr": "straldoser",
+     "omrNamn": "Stråldoser",
+     "nyckel": "v1-mfjga67a13",
+     "kort": [
+      "9.160",
+      "9.172",
+      "9.177"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "En vävnad får den absorberade dosen 0,23 mGy från alfastrålning. Bestäm den ekvivalenta dosen i mSv."
+    },
+    {
+     "omr": "straldoser",
+     "omrNamn": "Stråldoser",
+     "nyckel": "v1-2uopo8uqyc",
+     "kort": [
+      "9.165",
+      "9.179",
+      "9.259"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Dosen per timme är 20 µSv. Hur stor dos får en person på 3 timmar?"
+    },
+    {
+     "omr": "straldoser",
+     "omrNamn": "Stråldoser",
+     "nyckel": "v1-18u4pzvcmdm",
+     "kort": [
+      "9.169",
+      "9.171",
+      "9.175"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "En liten strålkälla ger 100 µSv per timme på avståndet 1 m. Dosen per timme avtar med avståndet i kvadrat. Hur stor är dosen per timme på avståndet 2,2 m?"
+    }
+   ]
+  },
+  {
+   "fil": "uppgifter2.js",
+   "kod": "fy2",
+   "namn": "Fy2",
+   "utanforJamforelse": false,
+   "uppgifter": 1928,
+   "anvandarmetod": {
+    "grupper": 4,
+    "uppgifter": 12
+   },
+   "mallserier": [
+    {
+     "omr": "induktion",
+     "omrNamn": "Induktion i spole",
+     "nyckel": "v1-6ifnlche8l",
+     "id": [
+      "3.130",
+      "3.131",
+      "3.132"
+     ],
+     "traningsnivaer": [
+      1
+     ],
+     "familjer": [
+      "Magnetiskt flöde och Faradays lag"
+     ],
+     "exempel": "Magnetflödet genom en spole med 250 varv ändras med \\(3{,}0\\cdot10^{-4}\\,\\mathrm{Wb}\\) på 0,040 s. Bestäm den inducerade spänningens storlek. Flödet gäller ett varv och ändras jämnt."
+    },
+    {
+     "omr": "orsted",
+     "omrNamn": "Magnetfält kring strömledare",
+     "nyckel": "v1-25fs1vwsii9",
+     "id": [
+      "3.123",
+      "3.124",
+      "3.125"
+     ],
+     "traningsnivaer": [
+      1
+     ],
+     "familjer": [
+      "Magnetfält kring raka ledare"
+     ],
+     "exempel": "En lång rak ledare leder strömmen 8 A. Bestäm magnetfältets storlek på avståndet 4 cm från ledaren."
+    },
+    {
+     "omr": "temperaturstralning",
+     "omrNamn": "Temperaturstrålning",
+     "nyckel": "v1-p7od67r0o1",
+     "id": [
+      "4.349",
+      "4.350",
+      "4.351"
+     ],
+     "traningsnivaer": [
+      1
+     ],
+     "familjer": [
+      "Wiens förskjutningslag"
+     ],
+     "exempel": "En kropp kan approximeras som en svartkropp med temperaturen 5800 K. Vid vilken våglängd ligger strålningsmaximum?"
+    },
+    {
+     "omr": "vagrorelselara",
+     "omrNamn": "Dubbelspalt och gitter",
+     "nyckel": "v1-or2bo666ey",
+     "id": [
+      "4.64",
+      "4.65",
+      "4.66"
+     ],
+     "traningsnivaer": [
+      2
+     ],
+     "familjer": [
+      "Gitterekvationen"
+     ],
+     "exempel": "Ett gitter har 500 linjer/mm och belyses vinkelrätt med ljus av våglängden 600 nm. Bestäm vinkeln till maximum av ordning 1."
+    }
+   ],
+   "inledningar": [
+    {
+     "omr": "jordens_magnetfalt",
+     "omrNamn": "Jordens magnetfält",
+     "inledning": "figuren visar en stavmagnet",
+     "antal": 12,
+     "antalIOmradet": 40,
+     "id": [
+      "3.35",
+      "3.230",
+      "3.231",
+      "3.232",
+      "3.233",
+      "3.234",
+      "3.235",
+      "3.236",
+      "3.237",
+      "3.238",
+      "3.239",
+      "3.240"
+     ]
+    },
+    {
+     "omr": "kast_elfalt",
+     "omrNamn": "Kaströrelse i elektriska fält",
+     "inledning": "en elektron skjuts in",
+     "antal": 9,
+     "antalIOmradet": 43,
+     "id": [
+      "3.85",
+      "3.344",
+      "3.429",
+      "3.432",
+      "3.433",
+      "3.556",
+      "3.558",
+      "3.635",
+      "3.636"
+     ]
+    },
+    {
+     "omr": "svangningar",
+     "omrNamn": "Harmonisk svängning",
+     "inledning": "en vikt med massan",
+     "antal": 17,
+     "antalIOmradet": 84,
+     "id": [
+      "2.16",
+      "2.24",
+      "2.304",
+      "2.305",
+      "2.313",
+      "2.466",
+      "2.471",
+      "2.476",
+      "2.480",
+      "2.482",
+      "2.508",
+      "2.509",
+      "2.518",
+      "2.521",
+      "2.528",
+      "2.535",
+      "2.537"
+     ]
+    }
+   ],
+   "kortserier": [
+    {
+     "omr": "em_vagor",
+     "omrNamn": "Elektromagnetiska vågor",
+     "nyckel": "v1-42xerftnk0",
+     "kort": [
+      "4.334",
+      "4.335",
+      "4.336"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "En elektromagnetisk våg har frekvensen \\(1{,}00\\cdot10^{8}\\,\\mathrm{Hz}\\). Bestäm våglängden i vakuum."
+    },
+    {
+     "omr": "exoplaneter",
+     "omrNamn": "Exoplaneter",
+     "nyckel": "v1-1cqyruju2sd",
+     "kort": [
+      "5.327",
+      "5.328",
+      "5.329"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Vid en transit minskar en stjärnas ljusstyrka med 1,0 %. Antag att planeten passerar framför en jämnt lysande stjärnskiva. Stjärnans radie är 1,0 solradier. Be…"
+    },
+    {
+     "omr": "induktion",
+     "omrNamn": "Induktion i spole",
+     "nyckel": "v1-6ifnlche8l",
+     "kort": [
+      "3.130",
+      "3.131",
+      "3.132"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Magnetflödet genom en spole med 250 varv ändras med \\(3{,}0\\cdot10^{-4}\\,\\mathrm{Wb}\\) på 0,040 s. Bestäm den inducerade spänningens storlek. Flödet gäller ett…"
+    },
+    {
+     "omr": "ljus_partikelstrom",
+     "omrNamn": "Fotoelektrisk effekt",
+     "nyckel": "v1-uhhvlrwa5e",
+     "kort": [
+      "4.72",
+      "4.73",
+      "4.339",
+      "4.341"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "En foton har våglängden 450 nm. Bestäm fotonens energi i eV."
+    },
+    {
+     "omr": "orsted",
+     "omrNamn": "Magnetfält kring strömledare",
+     "nyckel": "v1-25fs1vwsii9",
+     "kort": [
+      "3.123",
+      "3.124",
+      "3.125"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "En lång rak ledare leder strömmen 8 A. Bestäm magnetfältets storlek på avståndet 4 cm från ledaren."
+    },
+    {
+     "omr": "staende_vagor",
+     "omrNamn": "Stående vågor i strängar",
+     "nyckel": "v1-16u07beqv61",
+     "kort": [
+      "2.189",
+      "2.190",
+      "2.191"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "En sträng med längden 1,2 m är fast i båda ändar. Våghastigheten är 36 m/s. Bestäm frekvensen för den 4:e harmoniska tonen."
+    },
+    {
+     "omr": "straloptik",
+     "omrNamn": "Stråloptik",
+     "nyckel": "v1-yxkq2l69k9",
+     "kort": [
+      "4.344",
+      "4.345",
+      "4.346"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Ljus går från ett medium med brytningsindex 1,0 till ett medium med brytningsindex 1,5. Infallsvinkeln är 30°. Bestäm brytningsvinkeln."
+    },
+    {
+     "omr": "temperaturstralning",
+     "omrNamn": "Temperaturstrålning",
+     "nyckel": "v1-p7od67r0o1",
+     "kort": [
+      "4.349",
+      "4.350",
+      "4.351"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "En kropp kan approximeras som en svartkropp med temperaturen 5800 K. Vid vilken våglängd ligger strålningsmaximum?"
+    },
+    {
+     "omr": "vagrorelselara",
+     "omrNamn": "Dubbelspalt och gitter",
+     "nyckel": "v1-or2bo666ey",
+     "kort": [
+      "4.64",
+      "4.65",
+      "4.66"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Ett gitter har 500 linjer/mm och belyses vinkelrätt med ljus av våglängden 600 nm. Bestäm vinkeln till maximum av ordning 1."
+    },
+    {
+     "omr": "vagrorelselara",
+     "omrNamn": "Dubbelspalt och gitter",
+     "nyckel": "v1-2etlxnq3kpu",
+     "kort": [
+      "4.329",
+      "4.330",
+      "4.331"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Monokromatiskt ljus med våglängden 600 nm passerar en dubbelspalt med spaltavståndet 20 μm. Skärmen står 1,5 m bort. Hur långt från centralmaximum ligger maxim…"
+    }
+   ]
+  },
+  {
+   "fil": "uppgifterai.js",
+   "kod": "ai",
+   "namn": "AI1",
+   "utanforJamforelse": true,
+   "uppgifter": 718,
+   "anvandarmetod": {
+    "grupper": 0,
+    "uppgifter": 0
+   },
+   "mallserier": [],
+   "inledningar": [],
+   "kortserier": [
+    {
+     "omr": "alfa_beta",
+     "omrNamn": "Alfa–beta-beskärning",
+     "nyckel": "v1-19mue099ph8",
+     "kort": [
+      "3.03c",
+      "3.09c",
+      "3.14a",
+      "3.16c",
+      "3.35c"
+     ],
+     "antalUppgifter": 5,
+     "traningsnivaer": [
+      4
+     ],
+     "exempel": "Spelträdet söks igenom med alfa–beta-beskärning (vänster gren först). Hur många löv utvärderas?"
+    },
+    {
+     "omr": "alfa_beta",
+     "omrNamn": "Alfa–beta-beskärning",
+     "nyckel": "v1-1h6m9wwdkry",
+     "kort": [
+      "3.03d",
+      "3.05a",
+      "3.09a",
+      "3.13c",
+      "3.15a",
+      "3.16a",
+      "3.17a",
+      "3.18a",
+      "3.19a",
+      "3.20a",
+      "3.21a",
+      "3.22a",
+      "3.23a",
+      "3.24a",
+      "3.25a",
+      "3.26a",
+      "3.34a",
+      "3.35a",
+      "3.36a",
+      "3.40a",
+      "3.41a",
+      "3.42a"
+     ],
+     "antalUppgifter": 22,
+     "traningsnivaer": [
+      1,
+      2,
+      3
+     ],
+     "exempel": "Spelträdet söks igenom med alfa–beta-beskärning (vänster gren först). Vilket värde får roten?"
+    },
+    {
+     "omr": "alfa_beta",
+     "omrNamn": "Alfa–beta-beskärning",
+     "nyckel": "v1-1ajqemhxbiq",
+     "kort": [
+      "3.15b",
+      "3.16b",
+      "3.17b",
+      "3.18b",
+      "3.19b",
+      "3.20b",
+      "3.21b",
+      "3.22b",
+      "3.23b",
+      "3.24b",
+      "3.25b",
+      "3.26b"
+     ],
+     "antalUppgifter": 12,
+     "traningsnivaer": [
+      4,
+      5
+     ],
+     "exempel": "Spelträdet söks igenom med alfa–beta-beskärning (vänster gren först). Vilka grenar kan beskäras? Ange de löv som aldrig behöver utvärderas."
+    },
+    {
+     "omr": "alfa_beta",
+     "omrNamn": "Alfa–beta-beskärning",
+     "nyckel": "v1-qhogbzvm2c",
+     "kort": [
+      "3.34b",
+      "3.35b",
+      "3.36b"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      4
+     ],
+     "exempel": "Spelträdet söks igenom med alfa–beta-beskärning (vänster gren först). Hur många löv beskärs?"
+    },
+    {
+     "omr": "alfa_beta",
+     "omrNamn": "Alfa–beta-beskärning",
+     "nyckel": "v1-11ey0f5f8n8",
+     "kort": [
+      "3.40b",
+      "3.41b",
+      "3.42b"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      4,
+      5
+     ],
+     "exempel": "Spelträdet söks igenom med alfa–beta-beskärning (vänster gren först). Hur många löv utvärderas inte?"
+    },
+    {
+     "omr": "astar_sokning",
+     "omrNamn": "Girig bäst först och A*",
+     "nyckel": "v1-1b4hlht765f",
+     "kort": [
+      "2.02d",
+      "2.41b",
+      "2.43b",
+      "2.74b"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      3
+     ],
+     "exempel": "Labyrinten söks igenom med A*. Hur många rutor tas ut ur öppna listan, inklusive start och mål? (h(n) är Manhattanavståndet till målet)"
+    },
+    {
+     "omr": "astar_sokning",
+     "omrNamn": "Girig bäst först och A*",
+     "nyckel": "v1-55ug7unszc",
+     "kort": [
+      "2.27c",
+      "2.42a",
+      "2.108a"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      3
+     ],
+     "exempel": "Labyrinten söks igenom med girig bäst först och med A*. Talet i en ruta är kostnaden för att gå in i den. Andra rutor kostar 1. Vad kostar vägen som girig bäst…"
+    },
+    {
+     "omr": "astar_sokning",
+     "omrNamn": "Girig bäst först och A*",
+     "nyckel": "v1-17ugi7ts5hf",
+     "kort": [
+      "2.41c",
+      "2.43c",
+      "2.74c"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Labyrinten söks igenom med A*. Vad kostar vägen som A* hittar? (h(n) är Manhattanavståndet till målet)"
+    },
+    {
+     "omr": "astar_varden",
+     "omrNamn": "Heuristik och f-värden",
+     "nyckel": "v1-acg30473ut",
+     "kort": [
+      "2.38a",
+      "2.40a",
+      "2.61a"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2,
+      3
+     ],
+     "exempel": "Labyrinten söks igenom med A*. Bestäm g(P). (h(n) är Manhattanavståndet till målet)"
+    },
+    {
+     "omr": "astar_varden",
+     "omrNamn": "Heuristik och f-värden",
+     "nyckel": "v1-23lddnufrmp",
+     "kort": [
+      "2.38b",
+      "2.40b",
+      "2.49a",
+      "2.68b"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      1
+     ],
+     "exempel": "Labyrinten söks igenom med A*. Bestäm h(P). (h(n) är Manhattanavståndet till målet)"
+    },
+    {
+     "omr": "bfs",
+     "omrNamn": "Bredden först (BFS)",
+     "nyckel": "v1-e00mbo7xn5",
+     "kort": [
+      "1.01d",
+      "1.24c",
+      "1.38c",
+      "1.40b",
+      "1.50c"
+     ],
+     "antalUppgifter": 5,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Labyrinten söks igenom med BFS. Hur många rutor tas ut ur kön, inklusive start och mål?"
+    },
+    {
+     "omr": "bfs",
+     "omrNamn": "Bredden först (BFS)",
+     "nyckel": "v1-1dnh0m8awah",
+     "kort": [
+      "1.24b",
+      "1.38a",
+      "1.39b",
+      "1.61c"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Labyrinten söks igenom med BFS. Hur många steg har vägen som BFS hittar?"
+    },
+    {
+     "omr": "bfs",
+     "omrNamn": "Bredden först (BFS)",
+     "nyckel": "v1-1n44qgwn4x0",
+     "kort": [
+      "1.39a",
+      "1.40c",
+      "1.50b",
+      "1.61a"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Labyrinten söks igenom med BFS. Hur många rutor ligger exakt 2 steg från start?"
+    },
+    {
+     "omr": "dfs",
+     "omrNamn": "Djupet först (DFS)",
+     "nyckel": "v1-228coj5fgvx",
+     "kort": [
+      "1.02a",
+      "1.07a",
+      "1.17a",
+      "1.31a"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      2,
+      3
+     ],
+     "exempel": "Labyrinten söks igenom med DFS. Ange besöksordningen."
+    },
+    {
+     "omr": "dfs",
+     "omrNamn": "Djupet först (DFS)",
+     "nyckel": "v1-29y3i37sles",
+     "kort": [
+      "1.02b",
+      "1.07b",
+      "1.17b"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2,
+      3
+     ],
+     "exempel": "Labyrinten söks igenom med DFS. Ange vägen till målet."
+    },
+    {
+     "omr": "dfs",
+     "omrNamn": "Djupet först (DFS)",
+     "nyckel": "v1-127czf9m0ss",
+     "kort": [
+      "1.07e",
+      "1.31d",
+      "1.43e",
+      "1.53e",
+      "1.62e",
+      "1.63e"
+     ],
+     "antalUppgifter": 6,
+     "traningsnivaer": [
+      3
+     ],
+     "exempel": "Labyrinten söks igenom med DFS. Labyrinten söks också igenom med BFS. Vilken av sökningarna undersöker flest rutor fram till målet?"
+    },
+    {
+     "omr": "dfs",
+     "omrNamn": "Djupet först (DFS)",
+     "nyckel": "v1-qjthcnk64r",
+     "kort": [
+      "1.41b",
+      "1.43b",
+      "1.52b",
+      "1.53b",
+      "1.62b",
+      "1.63b"
+     ],
+     "antalUppgifter": 6,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Labyrinten söks igenom med DFS. Hur många rutor besöker DFS, inklusive start och mål?"
+    },
+    {
+     "omr": "dfs",
+     "omrNamn": "Djupet först (DFS)",
+     "nyckel": "v1-1dafq7qmjy5",
+     "kort": [
+      "1.41c",
+      "1.43c",
+      "1.52c",
+      "1.53c",
+      "1.62c",
+      "1.63c"
+     ],
+     "antalUppgifter": 6,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Labyrinten söks igenom med DFS. Hur många steg har vägen som DFS hittar?"
+    },
+    {
+     "omr": "dfs",
+     "omrNamn": "Djupet först (DFS)",
+     "nyckel": "v1-tzjhq6o88",
+     "kort": [
+      "1.41d",
+      "1.43d",
+      "1.52d",
+      "1.53d",
+      "1.62d",
+      "1.63d"
+     ],
+     "antalUppgifter": 6,
+     "traningsnivaer": [
+      3
+     ],
+     "exempel": "Labyrinten söks igenom med DFS. Är vägen som DFS hittar en av de kortaste vägarna?"
+    },
+    {
+     "omr": "minimax",
+     "omrNamn": "Minimax",
+     "nyckel": "v1-1vprx10izdz",
+     "kort": [
+      "3.01b",
+      "3.02b",
+      "3.31b",
+      "3.32b",
+      "3.33b",
+      "3.37b",
+      "3.38b",
+      "3.39b",
+      "3.46a",
+      "3.47b",
+      "3.48b",
+      "3.51b",
+      "3.52a",
+      "3.53c",
+      "3.55c"
+     ],
+     "antalUppgifter": 15,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Spelträdet söks igenom med minimax. Vilket värde får roten?"
+    },
+    {
+     "omr": "minimax",
+     "omrNamn": "Minimax",
+     "nyckel": "v1-mmkacjmc5z",
+     "kort": [
+      "3.06a",
+      "3.31a",
+      "3.55b"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Spelträdet söks igenom med minimax. Vilket värde får B?"
+    },
+    {
+     "omr": "minimax",
+     "omrNamn": "Minimax",
+     "nyckel": "v1-bdbqnbbzgk",
+     "kort": [
+      "3.08c",
+      "3.31c",
+      "3.32c",
+      "3.33c",
+      "3.37c",
+      "3.38c",
+      "3.47c",
+      "3.48c",
+      "3.51c"
+     ],
+     "antalUppgifter": 9,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Spelträdet söks igenom med minimax. Vilket drag väljer roten?"
+    },
+    {
+     "omr": "minimax",
+     "omrNamn": "Minimax",
+     "nyckel": "v1-zhyg3edayq",
+     "kort": [
+      "3.11a",
+      "3.27b",
+      "3.29c"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      1,
+      2
+     ],
+     "exempel": "Spelträdet söks igenom med minimax. Vilket värde får roten, och vilket drag väljer den?"
+    },
+    {
+     "omr": "minimax",
+     "omrNamn": "Minimax",
+     "nyckel": "v1-7pnaia4192",
+     "kort": [
+      "3.12a",
+      "3.28b",
+      "3.30b"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Spelträdet söks igenom med minimax. Bestäm värdena i A och B."
+    },
+    {
+     "omr": "minimax",
+     "omrNamn": "Minimax",
+     "nyckel": "v1-2ghnvlhq8xe",
+     "kort": [
+      "3.12b",
+      "3.28c",
+      "3.30c"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      2
+     ],
+     "exempel": "Spelträdet söks igenom med minimax. Ange vägen genom trädet när båda spelarna spelar så bra som möjligt (R → … → löv)."
+    },
+    {
+     "omr": "sokproblem",
+     "omrNamn": "Sökproblem och val av algoritm",
+     "nyckel": "v1-10ddf2pqj0r",
+     "kort": [
+      "0.45c",
+      "0.46c",
+      "0.47b",
+      "0.48c"
+     ],
+     "antalUppgifter": 4,
+     "traningsnivaer": [
+      3
+     ],
+     "exempel": "Du har en hink som rymmer 4 liter och en som rymmer 3 liter, båda tomma, och en kran. Du kan fylla en hink, tömma en hink eller hälla från den ena till den and…"
+    },
+    {
+     "omr": "viktade_vagar",
+     "omrNamn": "Viktade vägar",
+     "nyckel": "v1-y8h4sb5r9",
+     "kort": [
+      "2.29a",
+      "2.44b",
+      "2.64b"
+     ],
+     "antalUppgifter": 3,
+     "traningsnivaer": [
+      3
+     ],
+     "exempel": "Talet i en ruta är kostnaden för att gå in i den. Andra rutor kostar 1. Vad kostar den billigaste vägen från start till mål?"
+    }
+   ]
+  }
+ ]
+}
