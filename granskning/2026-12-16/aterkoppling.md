@@ -12,7 +12,7 @@ Kunskapsgymmet visar (`spel` inte `false`, delkort för sig). Generiska kommenta
 | Ma3c | 0 | 0 | 0 | 15 |
 | Ma4 | 0 | 0 | 0 | 15 |
 | Ma5 | 0 | 0 | 0 | 30 |
-| Fy1 | 60 | 111 | 113 | 3 |
+| Fy1 | 20 | 30 | 73 | 3 |
 | Fy2 | 4 | 12 | 0 | 17 |
 | AI1 | 0 | 0 | 0 | 0 |
 
@@ -81,12 +81,6 @@ Kunskapsgymmet visar (`spel` inte `false`, delkort för sig). Generiska kommenta
 
 | Område | Kort | Generiska på fel svar | på rätt svar | Fel utan kommentar | Kommentarer |
 |---|---|---:|---:|---:|---|
-| `aktivitet` | 9.1c | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `aktivitet` | 9.11c | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `aktivitet` | 9.43a | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `aktivitet` | 9.79c | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `aktivitet` | 9.80c | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `aktivitet` | 9.83c | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
 | `arkimedes` | 6.722 | 0 | 1 | 0 | Rätt. |
 | `at_diagram` | 3.737 | 0 | 1 | 0 | Rätt. |
 | `coulomb` | 8.21a | 1 | 0 | 0 | Kontrollera laddningarnas tecken. |
@@ -101,8 +95,6 @@ Kunskapsgymmet visar (`spel` inte `false`, delkort för sig). Generiska kommenta
 | `em_stralning` | 9.480 | 0 | 1 | 0 | Rätt. |
 | `fasandring` | 7.263 | 0 | 1 | 0 | Rätt. |
 | `fasandring` | 7.267 | 0 | 1 | 0 | Rätt. |
-| `fission` | 9.16c | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `fission` | 9.24c | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
 | `fission` | 9.455 | 0 | 1 | 0 | Rätt. |
 | `fission` | 9.456 | 0 | 1 | 0 | Rätt. |
 | `fission` | 9.457 | 0 | 1 | 0 | Rätt. |
@@ -120,15 +112,6 @@ Kunskapsgymmet visar (`spel` inte `false`, delkort för sig). Generiska kommenta
 | `fyra_krafterna` | 9.536 | 0 | 1 | 0 | Rätt. |
 | `gaslagen` | 6.762 | 0 | 1 | 0 | Rätt. |
 | `gravitation` | 4.1226 | 0 | 1 | 0 | Rätt. |
-| `karnreaktioner` | 9.10a | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `karnreaktioner` | 9.49b | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `karnreaktioner` | 9.69c | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `karnreaktioner` | 9.73c | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `karnreaktioner` | 9.76b | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `karnreaktioner` | 9.110a | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `karnreaktioner` | 9.111a | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `karnreaktioner` | 9.111c | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `karnreaktioner` | 9.119a | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
 | `karnreaktioner` | 9.515 | 0 | 1 | 0 | Rätt. |
 | `karnreaktioner` | 9.516 | 0 | 1 | 0 | Rätt. |
 | `karnreaktioner` | 9.520 | 0 | 1 | 0 | Rätt. |
@@ -144,12 +127,6 @@ Kunskapsgymmet visar (`spel` inte `false`, delkort för sig). Generiska kommenta
 | `lutande_plan` | 4.1193 | 0 | 1 | 0 | Rätt. |
 | `lutande_plan` | 4.1194 | 0 | 1 | 0 | Rätt. |
 | `medelhastighet` | 2.345 | 1 | 0 | 0 | Det är tvärtom. |
-| `medicinska_metoder` | 9.3c | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `medicinska_metoder` | 9.12c | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `medicinska_metoder` | 9.28c | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `medicinska_metoder` | 9.56b | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `medicinska_metoder` | 9.56c | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `medicinska_metoder` | 9.92c | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
 | `medicinska_metoder` | 9.506 | 0 | 1 | 0 | Rätt. |
 | `medicinska_metoder` | 9.507 | 0 | 1 | 0 | Rätt. |
 | `medicinska_metoder` | 9.510 | 0 | 1 | 0 | Rätt. |
@@ -170,30 +147,13 @@ Kunskapsgymmet visar (`spel` inte `false`, delkort för sig). Generiska kommenta
 | `rorelseenergi` | 5.707 | 0 | 1 | 0 | Rätt. |
 | `rorelsemangd` | 5.806 | 0 | 1 | 0 | Rätt. |
 | `seriekoppling` | 8.660 | 0 | 1 | 0 | Rätt. |
-| `sonderfall` | 9.8a | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `sonderfall` | 9.26b | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `sonderfall` | 9.47a | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `sonderfall` | 9.47b | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `sonderfall` | 9.47c | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `sonderfall` | 9.47d | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `sonderfall` | 9.72c | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
 | `sonderfall` | 9.498 | 0 | 1 | 0 | Rätt. |
 | `sonderfall` | 9.499 | 0 | 1 | 0 | Rätt. |
 | `sonderfall` | 9.500 | 0 | 1 | 0 | Rätt. |
 | `sonderfall` | 9.501 | 0 | 1 | 0 | Rätt. |
 | `sonderfall` | 9.502 | 0 | 1 | 0 | Rätt. |
 | `sonderfall` | 9.559 | 0 | 1 | 0 | Rätt. |
-| `sonderfall` | KG-FY1-BP-04b | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
 | `standardmodellen` | 9.530 | 0 | 1 | 0 | Rätt. |
-| `straldoser` | 9.15c | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `straldoser` | 9.89b | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `straldoser` | 9.91c | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `straldoser` | 9.95c | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `stralning_materia` | 9.2c | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `stralning_materia` | 9.7a | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `stralning_materia` | 9.7b | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `stralning_materia` | 9.7c | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `stralning_materia` | 9.283 | 3 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
 | `stralning_materia` | 9.487 | 0 | 1 | 0 | Rätt. |
 | `stralning_materia` | 9.488 | 0 | 1 | 0 | Rätt. |
 | `stralning_materia` | 9.489 | 0 | 1 | 0 | Rätt. |

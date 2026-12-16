@@ -1,7 +1,8 @@
 'use strict';
 /*
- * Kvalitetslyftet fas 4 (2026-12-16): handskriven återkoppling i 33 Fy1-kort (kopplingar, kretsar, nuklider).
- * Bygg: tools/bygg-fy1-aterkoppling-2026-12-16.py. Logg: agent/KVALITETSLYFT_FAS4_FY1_2026-12-16.md.
+ * Kvalitetslyftet fas 4 (2026-12-16): handskriven återkoppling i 75 Fy1-kort, i två omgångar: kopplingar, kretsar och
+ * nuklider (33) samt kärnfysikens övriga områden (42). Bygg: tools/bygg-fy1-aterkoppling-2026-12-16.py och
+ * tools/bygg-fy1-aterkoppling-karnfysik-2026-12-16.py. Logg: agent/KVALITETSLYFT_FAS4_FY1_2026-12-16.md.
  * Webbläsarkontroll: tools/kvalitetslyft-fas4-fy1-2026-12-16.browser.cjs.
  */
 const { test } = require('node:test');
@@ -51,9 +52,54 @@ const RATT = {
   '9.65c': ['Båda kan ge produkter med större total bindningsenergi.'],
   '9.67b': ['Den starka kärnkraften.'],
   '9.67c': ['De bidrar till bindningen utan att öka protonernas elektriska bortstötning.'],
+  /* Andra omgången (kärnfysik, tools/bygg-fy1-aterkoppling-karnfysik-2026-12-16.py). */
+  '9.10a': ["Radon-222, atomnummer 86."],
+  '9.76b': ["Bly-206."],
+  '9.110a': ["Uran-234, atomnummer 92."],
+  '9.111a': ["Uran-235, atomnummer 92."],
+  '9.119a': ["Radon-222, atomnummer 86."],
+  '9.49b': ["Produkterna har lika stora rörelsemängder och Eₖ = p²/(2m)."],
+  '9.111c': ["Deras sammanlagda rörelsemängd måste vara noll."],
+  '9.69c': ["Till rörelseenergi hos produkterna och eventuell foton- eller neutrinoenergi."],
+  '9.73c': ["Nej, de bestämmer bara den sammanlagda ändringen."],
+  '9.8a': ["Energi som frigörs vid sönderfallet."],
+  '9.26b': ["Den infångade elektronen ingår redan i moderatomens massa."],
+  'KG-FY1-BP-04b': ["En positron bildas och atomernas elektronantal skiljer sig med ett."],
+  '9.72c': ["När masskillnaden är mindre än två elektronmassor."],
+  '9.47a': ["Beta-plus."],
+  '9.47b': ["Beta-minus."],
+  '9.47c': ["Beta-minus."],
+  '9.47d': ["Beta-plus."],
+  '9.1c': ["Nytt radon kan fyllas på samtidigt som det gamla sönderfaller."],
+  '9.11c': ["Varje halvering lämnar hälften av det som fortfarande återstår."],
+  '9.43a': ["I genomsnitt sker 15 radioaktiva sönderfall per sekund."],
+  '9.79c': ["Aktiviteten minskar bara lite under brandvarnarens brukstid."],
+  '9.80c': ["Man måste känna till startmängden argon och hur mycket argon som har stannat kvar."],
+  '9.83c': ["Det finns så lite kol-14 kvar att bakgrund och små föroreningar får stor betydelse."],
+  '9.2c': ["Andelen blir mindre men inte exakt noll."],
+  '9.7a': ["Alfa."],
+  '9.7b': ["Gamma."],
+  '9.7c': ["Den avger mycket energi på en kort sträcka."],
+  '9.283': ["Energin avges i en liten mängd levande vävnad nära källan."],
+  '9.15c': ["Strålningen avger energi på en kort sträcka inne i lungvävnaden."],
+  '9.89b': ["Alfastrålning."],
+  '9.91c': ["Kortare tid, större avstånd och lämplig skyddsskärm."],
+  '9.95c': ["Alfapartiklarna avger sin energi tätt på en kort sträcka."],
+  '9.16c': ["En mindre massa uran-235 behövs."],
+  '9.24c': ["De kan orsaka nya klyvningar av andra urankärnor."],
+  '9.3c': ["De radioaktiva kärnorna fortsätter att sönderfalla."],
+  '9.12c': ["Energin bevaras."],
+  '9.28c': ["Två processer minskar mängden samtidigt."],
+  '9.56b': ["Aktiviteten hinner minska mycket."],
+  '9.56c': ["Transporten blir enklare, men aktiviteten finns kvar längre i patienten."],
+  '9.92c': ["Strålningen koncentreras till tumören och frisk vävnad kan återhämta sig mellan behandlingarna."],
+  '8.2a': ["Batteriets inre resistans begränsar också strömmen."],
+  '9.55a': ["En träskål från 1600-talet."],
 };
 
 function kort(kid) {
+  const hel = BANK.find((x) => x.id === kid);
+  if (hel) return { q: hel, d: hel };
   const uid = kid.replace(/[a-z]$/, '');
   const q = BANK.find((x) => x.id === uid);
   assert.ok(q, uid);
@@ -62,8 +108,8 @@ function kort(kid) {
   return { q, d };
 }
 
-test('33 kort: varje alternativ har en egen kommentar, ingen är generisk', () => {
-  assert.equal(Object.keys(RATT).length, 33);
+test('75 kort: varje alternativ har en egen kommentar, ingen är generisk', () => {
+  assert.equal(Object.keys(RATT).length, 75);
   const alla = new Set();
   for (const kid of Object.keys(RATT)) {
     const { d } = kort(kid);
@@ -100,9 +146,9 @@ test('ingen kommentar avslöjar ett tal ur en annan dels svar som inte redan st�
   };
   for (const kid of Object.keys(RATT)) {
     const { q, d } = kort(kid);
-    const synligt = ren(d.t);
+    const synligt = ren(d.t) + ' | ' + d.alternativ.map((a) => ren(a.txt)).join(' | ');
     const kommentarer = d.alternativ.map((a) => ren(a.kommentar)).join(' | ');
-    for (const annan of q.spelDelar) {
+    for (const annan of q.spelDelar || []) {
       if (annan === d) continue;
       for (const s of tal(annan.rättSvar)) {
         const re = new RegExp(`(^|[^0-9,])${s.replace(',', '\\,')}(?![0-9])`);
@@ -110,6 +156,12 @@ test('ingen kommentar avslöjar ett tal ur en annan dels svar som inte redan st�
       }
     }
   }
+});
+
+test('Fy1 har inga ”Pröva sambandet …” eller ”Se förklaringen i facit.” kvar', () => {
+  const s = JSON.stringify(BANK);
+  assert.doesNotMatch(s, /Pröva sambandet för de givna villkoren/);
+  assert.doesNotMatch(s, /"kommentar":"Se förklaringen i facit\.?"/);
 });
 
 test('kommentarerna utgår från tankefelet i just det svaret (stickprov)', () => {
@@ -122,4 +174,10 @@ test('kommentarerna utgår från tankefelet i just det svaret (stickprov)', () =
   assert.match(k('9.36b', 'De har samma neutronantal men olika protonantal.'), /bytt plats/);
   assert.match(k('9.59b', 'Den betyder att atomers massor ändras.'), /byta enhet/);
   assert.match(k('9.65c', 'Alla reaktioner frigör energi oavsett produkter.'), /järnkärnor/);
+  assert.match(k('9.10a', 'Radon-226, atomnummer 86.'), /masstalet måste också ändras/);
+  assert.match(k('9.2c', 'Andelen blir exakt noll efter tre skikt.'), /tre tredjedelar/);
+  assert.match(k('9.26b', 'Elektroner har ingen massa.'), /0,00055 u/);
+  assert.match(k('9.47d', 'Beta-minus.'), /9 protoner och 6 neutroner/);
+  assert.match(k('9.91c', 'Endast att byta dosenhet från mSv till µSv.'), /1 000 µSv/);
+  assert.match(k('9.56c', 'Transporten blir svårare och aktiviteten minskar snabbare i patienten.'), /vänt på/);
 });

@@ -436,13 +436,14 @@ def dela(kid):
     return kid[:-1], kid[-1]
 
 
-def main():
+def main(kommentarer=None):
+    KOMMENTARER = kommentarer or globals()['KOMMENTARER']
     src = FIL.read_text(encoding='utf-8')
     bank = json.loads(src[src.index('['):src.rindex(']') + 1])
     finns = {q['id']: q for q in bank}
     per_uppgift = {}
     for kid in KOMMENTARER:
-        uid, et = dela(kid)
+        uid, et = (kid, '') if kid in finns else dela(kid)
         per_uppgift.setdefault(uid, []).append(et)
     antal = 0
     for uid, etiketter in per_uppgift.items():
@@ -453,9 +454,12 @@ def main():
         assert dump(q) == src[a:b], f'{uid}: omformatering ändrar texten'
         ny = json.loads(json.dumps(q, ensure_ascii=False))
         for et in etiketter:
-            delar = [d for d in ny['spelDelar'] if d.get('etikett') == et]
-            assert len(delar) == 1, (uid, et)
-            alt = delar[0]['alternativ']
+            if et == '':
+                alt = ny['alternativ']  # fristående uppgift med egna alternativ
+            else:
+                delar = [d for d in ny['spelDelar'] if d.get('etikett') == et]
+                assert len(delar) == 1, (uid, et)
+                alt = delar[0]['alternativ']
             rader = KOMMENTARER[uid + et]
             assert sorted(r[0] for r in rader) == sorted(x['txt'] for x in alt), (uid, et, 'alla alternativ ska ha en rad')
             for txt, gammal, nyk in rader:

@@ -74,9 +74,59 @@ Skärmbilder (felsvar, kommentarer och facit): `granskning/2026-12-16/fas4/` (mo
 - Återkopplingslistan ombyggd: Fy1 93 → 60 kort med generisk kommentar på fel svar (178 → 111 alternativ). Kort med
   ”Pröva sambandet …”: 73 → 40.
 
+## Andra omgången: kärnfysikens övriga områden (42 kort)
+
+Samma session, efter användarens ”fortsätt”. Bygg: `python tools/bygg-fy1-aterkoppling-karnfysik-2026-12-16.py --skriv`
+(använder första skriptets `main`, som nu också klarar fristående uppgifter med egna alternativ, till exempel 9.283).
+128 kommentarer i 42 kort:
+
+| Område | Kort |
+|---|---|
+| `karnreaktioner` (9) | 9.10a, 9.76b, 9.110a, 9.111a, 9.119a, 9.49b, 9.111c, 9.69c, 9.73c |
+| `sonderfall` (8) | 9.8a, 9.26b, KG-FY1-BP-04b, 9.72c, 9.47a, 9.47b, 9.47c, 9.47d |
+| `aktivitet` (6) | 9.1c, 9.11c, 9.43a, 9.79c, 9.80c, 9.83c |
+| `stralning_materia` (5) | 9.2c, 9.7a, 9.7b, 9.7c, 9.283 |
+| `straldoser` (4) | 9.15c, 9.89b, 9.91c, 9.95c |
+| `fission` (2) | 9.16c, 9.24c |
+| `medicinska_metoder` (6) | 9.3c, 9.12c, 9.28c, 9.56b, 9.56c, 9.92c |
+| ensamma delkort (2) | 8.2a (`kopplingar`), 9.55a (`aktivitet`) |
+
+- 8.2 och 9.55 har ett enda delkort utan `visaSomDelkort`, så Kunskapsgymmet visar huvuduppgiften (`flera_delar`,
+  `rättSvar: [null]`) och delkortets alternativ syns inte. Därför fanns de inte i återkopplingslistan. Kommentarerna
+  är ändå omskrivna, så att ingen generisk kommentar finns kvar om delkortet visas senare. Om de ska visas som flerval
+  är en fråga för fas 5 (`visaSomDelkort: true`), inte ändrad här.
+- Exempel. 9.2c (halveringstjocklek), felsvaret ”Andelen blir exakt noll efter tre skikt.”: ”Tre skikt tar inte bort
+  tre tredjedelar. Varje skikt halverar det som är kvar efter de föregående, så det finns alltid en del kvar.” (inte
+  12,5 %, som är del a:s svar). 9.26b (elektroninfångning), ”Elektroner har ingen massa.”: ”Elektroner har massa,
+  ungefär 0,00055 u, vilket är mer än masskillnaden mellan atomerna här. …” (masskillnaden är 0,000243 u).
+  9.47a–d skiljer på kärnorna: kol-11 och syre-15 har protonöverskott, kol-14 och fosfor-32 neutronöverskott, och
+  felsvaret räknar ut vad den andra betatypen skulle ge (till exempel 9 protoner och 6 neutroner för syre-15).
+- Facit och frågor är oförändrade. Upptäckt men inte ändrat (hör till fas 5 eller en felrapport):
+  - 9.10a, 9.76b, 9.110a och 9.111a frågar vilken kärna som bildas, men inledningen säger redan ”… till radon-222”,
+    ”… till bly-206”, ”… till uran-234” respektive ”… till uran-235”. Delkortet blir därför en läsuppgift.
+  - 9.111c (och 9.49b) har facitformeln \(p_\alpha+p_{Pb}=0\); i 9.111c är dotterkärnan uran, inte bly.
+  - 9.72c:s facit har ett oskyddat ”<” i ”Om 0 < Δm < 2me …”. Det visas rätt i webbläsaren men bör skrivas med
+    `&lt;` eller LaTeX.
+
+Kontroller för andra omgången: testet utökat till 75 kort och 5 test (nytt: inga ”Pröva sambandet …” eller ”Se
+förklaringen i facit.” kvar i Fy1), faller på banken före omgången (3 av 5). Webbläsarkontrollen: 73 spelbara kort
+på mobil och dator, skärmbilder av 9.49b och 9.283 lästa och sparade i `granskning/2026-12-16/fas4/`.
+`kg-sjalvrattning-kontroll.cjs` på de 35 uppgifterna: 131 kort, 0 fel. Validatorn: `GENERIC_FEEDBACK` 124 → 89,
+ERROR och WARNING oförändrade. Berörda äldre tester (aktivitet, fission, kärnreaktioner, sönderfall, stråldoser,
+strålning, medicinska metoder, formelsamlingen m.fl.) ger samma resultat före och efter; de som faller
+(`fysik-formelsamling`, `fysik1-niva3-tunna-2026-10-25`, `fysik1-prosa`, `sprak-2026-11-17`,
+`saknat-underlag-2026-11-06`) föll redan.
+
+Läge efter båda omgångarna: ”Pröva sambandet för de givna villkoren.” och ”Se förklaringen i facit.” finns inte kvar
+i Fy1 (155 respektive alla förekomster borta). Återkopplingslistan: Fy1 93 → 20 kort med generisk kommentar på fel
+svar (178 → 30 alternativ).
+
 ## Nästa steg
 
-Fortsätt i Fy1 med `karnreaktioner` (9 kort), sedan `sonderfall` (8), `aktivitet` (6), `stralning_materia` (5),
-`straldoser` (4) och `fission` (2). `medicinska_metoder` (6) sist. Övriga generiska kommentarer i Fy1
-(”Kontrollera laddningarnas tecken.”, ”Följ potentialskillnaden …”, ”Det är tvärtom.”, ”Rätt.” på rätt svar) tas
-efter ”Pröva sambandet …”. Därefter Ma1a och Ma3c (felaktiga alternativ utan kommentar).
+1. Fy1, de 20 korten med andra generiska kommentarer på fel svar: `coulomb` (8.21a, 8.23a, 8.24a, 8.57a, 8.74a,
+   8.159b) och `laddning` (8.67c) med ”Kontrollera laddningarnas tecken.”, `potential` (8.144b, 8.150c, 8.151a,
+   8.151b) med ”Följ potentialskillnaden …” och 8.814 utan kommentarer, `varme` (7.11, 7.125, 7.126, 7.128) med
+   ”Jämför med förklaringen i facit.”, och ”Det är tvärtom.” i 2.345, 4.469, 4.1052, 5.725 och 9.548.
+2. Därefter Ma1a (26 felaktiga alternativ utan kommentar i listan) och Ma3c (15).
+3. Sist, med lägre prioritet: 73 Fy1-kort har ”Rätt.” på det rätta svaret. Kommentaren syns alltid efter svaret och
+   bör förklara kort varför svaret stämmer.

@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 'use strict';
 /*
- * Kvalitetslyftet fas 4 (2026-12-16): visar de 33 Fy1-korten med ny återkoppling i Kunskapsgymmets riktiga
+ * Kvalitetslyftet fas 4 (2026-12-16): visar de 73 spelbara Fy1-korten med ny återkoppling i Kunskapsgymmets riktiga
  * flervalsvy, med master-banken från Uppgiftslabbet. För varje kort markeras alla felaktiga alternativ,
  * eleven trycker Kontrollera och öppnar facit. Kontrollen:
  *   - varje markerat fel alternativ visar sin egen kommentar (samma text som i banken, inte generisk),
@@ -24,7 +24,11 @@ const UT = process.env.SKARMBILDER ? path.resolve(process.env.SKARMBILDER) : nul
 const BANK = path.join(ROT, 'uppgifter.js');
 const KORT = ['8.5c', '8.37c', '8.46b', '8.54a', '8.54d', '8.93d', '8.95c', '8.96b', '8.96c', '8.98d', '8.99c',
   '8.126a', '8.126b', '8.126c', '8.162c', '8.164c', '8.8d', '8.76b', '8.76c', '8.82c',
-  '9.21c', '9.33a', '9.33b', '9.33c', '9.36b', '9.36c', '9.40a', '9.40c', '9.59b', '9.64a', '9.65c', '9.67b', '9.67c'];
+  '9.21c', '9.33a', '9.33b', '9.33c', '9.36b', '9.36c', '9.40a', '9.40c', '9.59b', '9.64a', '9.65c', '9.67b', '9.67c',
+  /* Andra omgången (kärnfysik). 8.2a och 9.55a visas inte som delkort i Kunskapsgymmet och provas inte här. */
+  '9.10a', '9.76b', '9.110a', '9.111a', '9.119a', '9.49b', '9.111c', '9.69c', '9.73c', '9.8a', '9.26b', 'KG-FY1-BP-04b',
+  '9.72c', '9.47a', '9.47b', '9.47c', '9.47d', '9.1c', '9.11c', '9.43a', '9.79c', '9.80c', '9.83c', '9.2c', '9.7a', '9.7b',
+  '9.7c', '9.283', '9.15c', '9.89b', '9.91c', '9.95c', '9.16c', '9.24c', '9.3c', '9.12c', '9.28c', '9.56b', '9.56c', '9.92c'];
 const GENERISK = /^(Pröva sambandet för de givna villkoren|Se förklaringen i facit)\.?$/;
 const typer = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.png': 'image/png', '.svg': 'image/svg+xml', '.json': 'application/json', '.woff2': 'font/woff2' };
 
@@ -60,9 +64,9 @@ async function sida(browser, viewport) {
 
 async function provaKort(page, kid) {
   return page.evaluate((kid) => {
-    const uid = kid.replace(/[a-z]$/, '');
-    const q = state.data.bank.find((x) => x.id === uid);
-    const c = expandGameTask(q).find((x) => x.id === kid);
+    const hel = state.data.bank.find((x) => x.id === kid);
+    const q = hel || state.data.bank.find((x) => x.id === kid.replace(/[a-z]$/, ''));
+    const c = hel || expandGameTask(q).find((x) => x.id === kid);
     if (!c) return { fel: ['kortet saknas'] };
     state.kedja = null;
     Object.assign(state, { currentTask: c, answered: false, solutionShown: false, partResults: [], partIndex: 0, aktivRuta: 0, altValda: new Set(), samladKomplettering: false, hintVisible: false });
