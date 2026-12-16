@@ -130,3 +130,23 @@ Kontroller:
   skärmbilder: 3.160 (grafen).
 - Validatorn: inga fynd i området. Äldre tester som nämner området: samma resultat före och efter, utom
   `ma1-omgang-c-2026-10-24` (se 3.164 ovan).
+
+## Procent, andra omgången (2026-12-16)
+
+Skript: `tools/bygg-fas5-ma1-procent-del2-2026-12-16.py`. Fem äldre lösningar i `procent` hade formler med ⇒-kedjor
+som var bredare än mobilskärmen och rubriken ”Steg 1:” eller inga rubriker: 3.03, 3.66, 3.129, 3.187 och 3.216. De
+har nu rubriker för just uppgiften, en formel per rad och en kontroll. Svaren är oförändrade.
+
+- 3.03 säger ”vinkeln \(A\)” i stället för bara ”\(A\)”.
+- 3.129 och 3.187 hade ledtrådar med den färdiga ekvationen; de pekar nu mot hur ekvationen ställs upp.
+- 3.216 hade steg utanför deluppgifternas lösningar. Lösningen är nu delad i a), b) och c), och b) har ett exempel med
+  100 kr.
+
+Kontroller:
+- `tools/kg-sjalvrattning-kontroll.cjs` klarar bara kort med ett svarsfält. För uppgifter med flera svarsfält har jag
+  kört Kunskapsgymmets `delSvarRatt` fält för fält med uppgiftens format, enhet och tolerans. Godtas: 60 000 kr, 25 %,
+  likvärdiga uttryck i 3.216 c (100p/(100 − p) och (100/(100 − p) − 1) · 100), 63,16 och 22,1°. Underkänns: 95 000,
+  20, p, 63, 5:8, 1,6 och Amir. Tidigare områden testades bara med ett fält per svar, så de kontrollerna gäller.
+- Mobilvyn med lösning: inga för breda formler kvar i området. Genomlästa skärmbilder: 3.03 och 3.216.
+- Validatorn: inga fynd. Äldre Ma1-tester: samma 16 misslyckas före och efter (sympy saknas i miljön,
+  `bankBildadresser`).

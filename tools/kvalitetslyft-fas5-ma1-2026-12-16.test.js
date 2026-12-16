@@ -103,3 +103,19 @@ test('upprepade_forandringar: lösningar för varje uppgift, rätt avrundade sva
   assert.match(id('3.160').s, /<svg/);
   assert.match(text(id('3.160').s), /Alternativ: pq-formeln/);
 });
+
+test('procent, andra omgången: fem lösningar har rubriker, korta formelrader och oförändrade svar', () => {
+  for (const x of ['3.03', '3.66', '3.129', '3.187', '3.216']) {
+    const s = id(x).s;
+    assert.match(s, /facit-rubrik/, x);
+    assert.doesNotMatch(s, /Steg \d:|\\Rightarrow|⇒/, x);
+  }
+  assert.deepEqual(id('3.03').rättSvar, [63.2, 22.1, 94.7]);
+  assert.deepEqual(id('3.66').rättSvar, [60000, 90000, 135000]);
+  nara(id('3.129').rättSvar, 22.5);
+  assert.deepEqual(id('3.187').rättSvar, ['8:5', 'Lisa']);
+  assert.deepEqual(id('3.216').rättSvar, [25, null, '(1/(1-p/100)-1)*100']);
+  // Ledtrådarna i 3.129 och 3.187 ger inte längre den färdiga ekvationen.
+  assert.doesNotMatch(id('3.129').ledtrad, /30\(1-r\)/);
+  assert.doesNotMatch(id('3.187').ledtrad, /0\{,\}04A/);
+});
