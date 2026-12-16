@@ -270,35 +270,6 @@
    "namn": "Fy2",
    "kort": [
     {
-     "kort": "4.544",
-     "omr": "de_broglie",
-     "omrNamn": "de Broglie-våglängd",
-     "generiskaFel": 0,
-     "generiskaRatt": 0,
-     "tommaFel": 3,
-     "texter": []
-    },
-    {
-     "kort": "4.546",
-     "omr": "em_vagor",
-     "omrNamn": "Elektromagnetiska vågor",
-     "generiskaFel": 0,
-     "generiskaRatt": 0,
-     "tommaFel": 3,
-     "texter": []
-    },
-    {
-     "kort": "2.539",
-     "omr": "interferens",
-     "omrNamn": "Interferens",
-     "generiskaFel": 1,
-     "generiskaRatt": 0,
-     "tommaFel": 0,
-     "texter": [
-      "Det är tvärtom."
-     ]
-    },
-    {
      "kort": "5.51",
      "omr": "kosmologi",
      "omrNamn": "Kosmologi",
@@ -316,37 +287,6 @@
      "generiskaFel": 0,
      "generiskaRatt": 0,
      "tommaFel": 3,
-     "texter": []
-    },
-    {
-     "kort": "3.464",
-     "omr": "magnetism",
-     "omrNamn": "Kraft på ledare i magnetfält",
-     "generiskaFel": 5,
-     "generiskaRatt": 0,
-     "tommaFel": 0,
-     "texter": [
-      "Kontrollera högerhandsregeln igen."
-     ]
-    },
-    {
-     "kort": "3.467",
-     "omr": "magnetism",
-     "omrNamn": "Kraft på ledare i magnetfält",
-     "generiskaFel": 5,
-     "generiskaRatt": 0,
-     "tommaFel": 0,
-     "texter": [
-      "Kontrollera högerhandsregeln igen."
-     ]
-    },
-    {
-     "kort": "5.24c",
-     "omr": "magnituder",
-     "omrNamn": "Magnituder",
-     "generiskaFel": 0,
-     "generiskaRatt": 0,
-     "tommaFel": 2,
      "texter": []
     },
     {

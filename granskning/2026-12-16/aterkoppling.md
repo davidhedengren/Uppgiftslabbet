@@ -13,7 +13,7 @@ Kunskapsgymmet visar (`spel` inte `false`, delkort för sig). Generiska kommenta
 | Ma4 | 0 | 0 | 0 | 15 |
 | Ma5 | 0 | 0 | 0 | 30 |
 | Fy1 | 0 | 0 | 4 | 0 |
-| Fy2 | 4 | 12 | 0 | 17 |
+| Fy2 | 1 | 1 | 0 | 9 |
 | AI1 | 0 | 0 | 0 | 0 |
 
 ## Ma2 (`uppgifterma2.js`)
@@ -64,14 +64,8 @@ Kunskapsgymmet visar (`spel` inte `false`, delkort för sig). Generiska kommenta
 
 | Område | Kort | Generiska på fel svar | på rätt svar | Fel utan kommentar | Kommentarer |
 |---|---|---:|---:|---:|---|
-| `de_broglie` | 4.544 | 0 | 0 | 3 |  |
-| `em_vagor` | 4.546 | 0 | 0 | 3 |  |
-| `interferens` | 2.539 | 1 | 0 | 0 | Det är tvärtom. |
 | `kosmologi` | 5.51 | 1 | 0 | 0 | Det är tvärtom. |
 | `kosmologi` | 5.489 | 0 | 0 | 3 |  |
-| `magnetism` | 3.464 | 5 | 0 | 0 | Kontrollera högerhandsregeln igen. |
-| `magnetism` | 3.467 | 5 | 0 | 0 | Kontrollera högerhandsregeln igen. |
-| `magnituder` | 5.24c | 0 | 0 | 2 |  |
 | `vaxelstrom_spole_kondensator` | 3.587 | 0 | 0 | 3 |  |
 | `vaxelstrom_spole_kondensator` | 3.600 | 0 | 0 | 3 |  |
 
