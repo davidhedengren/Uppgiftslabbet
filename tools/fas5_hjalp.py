@@ -1,0 +1,147 @@
+r"""Gemensamma byggstenar för kvalitetslyftets fas 5 (redaktionell granskning, 2026-12-16).
+
+Ett byggskript per område definierar funktioner u_<id> som tar den gamla uppgiften och returnerar de fält som ändras.
+`kor` skriver in ändringarna textuellt i bankfilen, kontrollerar att alla andra uppgifter är oförändrade och sätter
+markeringen `ändrad`. Mönstret kommer från tools/bygg-pilot-kpi-damm-2026-12-16.py och
+tools/bygg-fas5-ma1-forandringsfaktor-2026-12-16.py.
+"""
+import json
+import re
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).parent
+sys.path.insert(0, str(HERE))
+from a_uppgifter_hjalp import p, facit, delad  # noqa: E402
+
+MARKERING = 'kvalitetslyft fas 5 2026-12-16'
+BOK = 'abcdefgh'
+
+
+def lika(a, b):
+    assert a == b, (a, b)
+
+
+def nara(a, b, tol=1e-6):
+    assert abs(a - b) <= tol, (a, b)
+
+
+def har(g, fras):
+    """Skydd mot att skriptet körs på en annan version av uppgiften än den som lästes."""
+    assert fras in g['t'], (g['id'], fras)
+
+
+def enkel(steg, svar, ledtrad=None, t=None, **ovrigt):
+    d = dict(s=facit(steg, svar), **ovrigt)
+    if t is not None:
+        d['t'] = p(t)
+    if ledtrad is not None:
+        d['ledtrad'] = p(ledtrad)
+    return d
+
+
+def flerdel(delar, intro=None, ledtrad=None, g=None, byt=(), **ovrigt):
+    """delar: (fråga, steg, svar, ledtråd, tillägg i delkortet[, extra fält i delkortet]).
+
+    Med intro skrivs uppgiftstexten och delkortens texter om. Med byt (och g) ersätts fraser i de gamla texterna.
+    Annars behålls alla uppgiftstexter."""
+    d = dict(s=delad([facit(dl[1], dl[2]) for dl in delar]), **ovrigt)
+    if ledtrad is not None:
+        d['ledtrad'] = p(ledtrad)
+    if intro is not None:
+        d['t'] = p(intro) + p('<br>'.join(f'{BOK[i]}) {dl[0]}' for i, dl in enumerate(delar)))
+    elif byt:
+        t = g['t']
+        for gammal, ny in byt:
+            assert gammal in t, (g['id'], gammal)
+            t = t.replace(gammal, ny)
+        d['t'] = t
+    d['delar'] = []
+    for i, dl in enumerate(delar):
+        fr, steg, svar, lt, tillagg = dl[:5]
+        dd = dict(s=facit(steg, svar), ledtrad=p(lt))
+        if intro is not None:
+            dd['t'] = p(intro) + p(fr) + tillagg
+        elif byt:
+            t = g['spelDelar'][i]['t']
+            for gammal, ny in byt:
+                t = t.replace(gammal, ny)
+            dd['t'] = t
+        if len(dl) > 5:
+            dd.update(dl[5])
+        d['delar'].append(dd)
+    return d
+
+
+def span(src, uid):
+    nyckel = f'"id": "{uid}"'
+    assert src.count(nyckel) == 1, uid
+    start = src.rindex('{', 0, src.index(nyckel))
+    _, slut = json.JSONDecoder().raw_decode(src, start)
+    return start, slut
+
+
+def hart_mellanslag(v):
+    """Tusentalsavgränsare i löptext blir hårt mellanslag. Taggar och formler rörs inte."""
+    if not isinstance(v, str):
+        return v
+    delar = re.split(r'(<[^>]*>|\\\(.*?\\\)|\\\[.*?\\\])', v)
+    return ''.join(d if d.startswith(('<', '\\(', '\\[')) else re.sub(r'(?<=\d) (?=\d{3}(?!\d))', '\u00a0', d)
+                   for d in delar)
+
+
+TEXTFALT = ('t', 's', 'ledtrad', 'kgInstruktion')
+
+
+def ny_uppgift(gammal, fn):
+    andr = fn(gammal)
+    delar = andr.pop('delar', None)
+    q = json.loads(json.dumps(gammal))
+    for k, v in andr.items():
+        if v is None:
+            q.pop(k, None)
+        else:
+            q[k] = hart_mellanslag(v) if k in TEXTFALT else v
+    if delar is not None:
+        assert len(delar) == len(q['spelDelar']), gammal['id']
+        for dq, dd in zip(q['spelDelar'], delar):
+            for k, v in dd.items():
+                if v is None:
+                    dq.pop(k, None)
+                else:
+                    dq[k] = hart_mellanslag(v) if k in TEXTFALT else v
+    q['ändrad'] = MARKERING
+    return q
+
+
+def andringar(ns):
+    """u_3_05 → '3.05' för alla funktioner i byggskriptets namnrymd."""
+    return {k[2:].replace('_', '.'): v for k, v in ns.items() if re.fullmatch(r'u_\d+_\d+', k)}
+
+
+def kor(fil, omr, ANDRINGAR, skriv):
+    path = HERE.parent / fil
+    src = path.read_text(encoding='utf-8')
+    bank = json.loads(src[src.index('['):src.rindex(']') + 1])
+    finns = {q['id']: q for q in bank}
+    antal = 0
+    for uid, fn in ANDRINGAR.items():
+        g = finns[uid]
+        assert g['omr'] == omr, uid
+        if g.get('ändrad') == MARKERING:
+            continue
+        q = ny_uppgift(g, fn)
+        a, b = span(src, uid)
+        indrag = src[src.rindex('\n', 0, a) + 1:a]
+        src = src[:a] + json.dumps(q, ensure_ascii=False, indent=2).replace('\n', '\n' + indrag) + src[b:]
+        antal += 1
+    ut = json.loads(src[src.index('['):src.rindex(']') + 1])
+    assert [q['id'] for q in ut] == [q['id'] for q in bank]
+    for q0, q1 in zip(bank, ut):
+        if q0['id'] not in ANDRINGAR:
+            assert q0 == q1, q0['id']
+    print(f'{len(ANDRINGAR)} uppgifter, {antal} ändrade')
+    if skriv:
+        with open(path, 'w', encoding='utf-8', newline='') as fh:
+            fh.write(src)
+        print('skrivet', fil)

@@ -85,3 +85,48 @@ Kontroller:
 - Validatorn: inga fynd i området. Den hittade först att 3.474 och 3.481 var nästan likadana; 3.481 fick ett sammanhang.
 - Äldre tester som nämner området: samma resultat före och efter (två fel i `sprak-2026-11-17` och
   `felrapporter-2026-10-23-1408` fanns redan före ändringen).
+
+## Område `upprepade_forandringar` (Upprepade förändringar, 59 uppgifter)
+
+Bygg: `tools/bygg-fas5-ma1-upprepade-forandringar-2026-12-16.py --skriv` (51 uppgifter). Byggstenarna (`enkel`,
+`flerdel`, `kor`) ligger sedan detta område i `tools/fas5_hjalp.py`.
+
+- 35 uppgifter hade mallfacit (”Samma förändring n gånger: nytt = startvärde · qⁿ”, ”Upprepade förändringar: multiplicera
+  förändringsfaktorerna”, metodtexten som facit eller ”Steg 1:”). Åtta uppgifter hade delkort med bara svaret som facit.
+  Alla har nu lösningar med rubriker för just uppgiften, ofta med ett ”Vanligt fel” (två sänkningar med 20 % är inte
+  40 %) eller en jämförelse med att addera procenttalen.
+- Serierna 3.482–3.488, 3.489–3.493 och 3.494–3.497 hade samma ledtråd och abstrakt text (”Ett värde ökar med 6 % per år
+  i 3 år”). De har fått egna sammanhang (simhall, schackklubb, tv-rea, lön, konsertbiljett, aktier, förrådslokal, moped,
+  parkeringsplats, ort, skola, kafé, tidning, webbplats) och egna ledtrådar.
+- ”Höjs med x % och sänks med x %” fanns i sju versioner. 3.107 (cykel, 15 %/15 % → 3 910 kr och 2,25 %) och 3.488
+  (+10 %/−5 % → 4,5 %) har nya tal; de övriga har egna sammanhang.
+- 3.164 var samma uppgift som 3.543 (p = 20). Nu: harar som minskar och ökar med p %, 84 % kvar, p = 40. (Först 91 %
+  och p = 30, men det krockade med svaret i 3.655; `ma1-omgang-c-2026-10-24.test.js` kräver olika svar i området.)
+- 3.199 frågade efter en procentuell förändring som skulle skrivas negativ (”En sänkning skrivs som ett negativt tal”).
+  Den frågar nu hur många procent priset måste sänkas, svar 16,7.
+- 3.163 och 3.165 hade fel avrundade svar (8 270,52 som 8 270 och 27 258,88 som 27 260). rättSvar är nu exakt, och
+  svarsraden säger 8 271 kr respektive 27 259 kr. 3.489 och 3.493 har också exakta värden.
+- 3.192 hade avrundningskravet i uppgiftstexten; det står nu i kgInstruktion (huvuduppgift och delkort).
+- 3.653 hade en trasig formel i facit (saknat \]).
+- 3.160 löser en andragradsekvation och har nu grafen till y = (1 + r)(1,3 − r) och linjen y = 1,32, med pq-formeln som
+  alternativ. 3.61 löses grafiskt med ett digitalt verktyg och förklarar varför det finns två lösningar.
+- Långa formelrader är brutna så att de ryms på mobilen.
+
+Lämnat: 3.06, 3.34, 3.35, 3.58, 3.168, 3.190 och provuppgifterna 8.06 och 8.16 (egna sammanhang och lösningar med
+rubriker). 3.108 och 3.191 fick bara nya sammanhang; 3.191 fick också en ny lösning, eftersom formeln var för bred.
+
+Efterjustering: `tools/bygg-fas5-ma1-efterjustering-2026-12-16.py` skriver om lösningen i 3.152 (förändringsfaktor),
+där tre formelrader var bredare än mobilskärmen. Byggskripten hoppar över uppgifter som redan är markerade, så rättelser
+i redan inskrivna uppgifter går via det skriptet.
+
+Kontroller:
+- `tools/kg-sjalvrattning-kontroll.cjs` på hela området (80 kort) med godkända och underkända svar. Tre svar godtas som
+  jag först listade som fel. Två beror på att Kunskapsgymmet godtar ±1 i sista siffran för stora tal (8 270 för 8 270,52
+  och 27 258 för 27 258,88), som även gällde före ändringen. Det tredje, 6 000 för 5 627,54, är korrekt avrundat till
+  en värdesiffra (användarbeslut 2026-10-19).
+- Träningsvyn med lösning på mobil och dator för alla kort i de tre områdena, med en ny kontroll av formler och figurer
+  som är bredare än skärmen. Inga fynd i förändringsfaktor och upprepade förändringar. I procentområdet finns fem äldre
+  lösningar med för breda formler (3.03, 3.66, 3.129, 3.187, 3.216); de åtgärdas i nästa omgång. Genomlästa
+  skärmbilder: 3.160 (grafen).
+- Validatorn: inga fynd i området. Äldre tester som nämner området: samma resultat före och efter, utom
+  `ma1-omgang-c-2026-10-24` (se 3.164 ovan).

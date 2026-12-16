@@ -76,3 +76,30 @@ test('forandringsfaktor: 3.102 löses grafiskt med pq-formeln som alternativ', (
   assert.match(text(q.spelDelar[0].s), /Alternativ: pq-formeln/);
   assert.match(q.s, /<svg/);
 });
+
+test('upprepade_forandringar: lösningar för varje uppgift, rätt avrundade svar och nya tal i dubbletterna', () => {
+  const omr = bank.filter(q => q.omr === 'upprepade_forandringar');
+  for (const k of omr.flatMap(q => [q, ...(q.spelDelar || [])])) {
+    assert.doesNotMatch(k.s || '', /Samma förändring \\\(n\\\) gånger|Upprepade förändringar: multiplicera|Skriv varje procentuell förändring som en förändringsfaktor\. Vid flera steg|Steg 1:/);
+    assert.doesNotMatch(k.ledtrad || '', /^<p>Använd samma förändringsfaktor en gång för varje år, alltså som en potens\.<\/p>$/);
+  }
+  // Ingen uppgiftstext med avrundningskrav (rena uppgifter, användarbeslut 2026-11-23).
+  assert.doesNotMatch(id('3.192').t, /Avrunda/);
+  assert.match(id('3.192').kgInstruktion, /Avrunda/);
+  // Korrekt avrundat svar ska kunna godtas: exakta värden i stället för 8 270 och 27 260.
+  nara(id('3.163').rättSvar, 15000 * 0.82 ** 3);
+  nara(id('3.165').rättSvar[1], 40000 * 0.88 ** 3);
+  // Nya tal: 3.107, 3.164, 3.488. 3.199 frågar hur mycket priset ska sänkas (positivt svar).
+  assert.deepEqual(id('3.107').rättSvar, ['3910', '2.25']);
+  nara(id('3.164').rättSvar, 40);
+  nara(id('3.488').rättSvar, 4.5);
+  nara(id('3.199').rättSvar, 16.7);
+  assert.doesNotMatch(id('3.199').kgInstruktion, /negativ/);
+  // 3.653 hade en trasig formel (saknat \]).
+  assert.equal((id('3.653').s.match(/\\\[/g) || []).length, (id('3.653').s.match(/\\\]/g) || []).length);
+  // ”höjs x % och sänks x %” finns inte längre i fler än fyra uppgifter.
+  assert.ok(omr.filter(q => /höj\w* (först )?(med )?(\d+) %.*sänk\w* (sedan |därefter )?(med )?\3 %/.test(text(q.t))).length <= 4);
+  // 3.160 har grafisk lösning med pq-formeln som alternativ.
+  assert.match(id('3.160').s, /<svg/);
+  assert.match(text(id('3.160').s), /Alternativ: pq-formeln/);
+});

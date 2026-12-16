@@ -518,9 +518,9 @@ def u_3_152(g):
     lika(3000 * (Fr(112, 100) - 1), 360)
     lika(3000 * (Fr(104, 100) - 1), 120)
     return enkel([
-        li('Ökningen i det första fallet', mt(r'V\cdot q-V=360\quad\Rightarrow\quad V(q-1)=360')),
-        li(r'Ökningen i det andra fallet, med faktorn \(q-0{,}08\)', mt(r'V(q-0{,}08)-V=120\quad\Rightarrow\quad V(q-1{,}08)=120')),
-        li(r'Subtrahera ekvationerna, så försvinner \(q\)', al(r'V(q-1)-V(q-1{,}08)=360-120', r'0{,}08V=240',
+        li('Ökningen i det första fallet', al(r'V\cdot q-V=360', r'V(q-1)=360')),
+        li(r'Ökningen i det andra fallet, med faktorn \(q-0{,}08\)', al(r'V(q-0{,}08)-V=120', r'V(q-1{,}08)=120')),
+        li(r'Subtrahera ekvationerna, så försvinner \(q\)', al(r'V(q-1)-V(q-1{,}08)', r'=360-120', r'0{,}08V=240',
                                                                  r'V=3\,000')),
         li(r'Sätt in \(V\) i den första ekvationen', al(r'3\,000(q-1)=360', r'q-1=0{,}12', r'q=1{,}12')),
         li('Tolka och kontrollera', p('Faktorn 1,12 betyder en ökning med 12 %. Kontroll: 3 000 · 0,12 = 360 och '
