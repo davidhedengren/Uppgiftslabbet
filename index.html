@@ -6172,7 +6172,7 @@ function ulLösenordUpplåst(){
     <p class="bv-info" id="bvSvårighetInfo" hidden>Vid en vald svårighetsgrad ingår uppgifter med den träningsnivån. För flerdelade uppgifter räknas den högsta angivna nivån.</p>
     <fieldset class="bv-profiler"><legend>Vad ska eleverna träna på?</legend>
       <label><input type="radio" name="bvProfil" value="rutin"><span><b>Mängdträning</b><small>Öva samma metod flera gånger.</small></span></label>
-      <label><input type="radio" name="bvProfil" value="varierad" checked><span><b>Varierad träning</b><small>Växla mellan delmoment och metoder.</small></span></label>
+      <label><input type="radio" name="bvProfil" value="varierad" checked><span><b>Varierad träning</b><small>Blanda metoder och sprid ut liknande frågor.</small></span></label>
       <label><input type="radio" name="bvProfil" value="stegring"><span><b>Stegvis svårare</b><small>Börja enkelt och öka svårigheten.</small></span></label>
     </fieldset>
     <fieldset id="bvFörmågor" hidden><legend>Matematiska förmågor</legend>
@@ -6197,7 +6197,8 @@ function ulLösenordUpplåst(){
 </dialog>
 
 <div id="utskrift"></div>
-<script src="bladval.js?v=20261124-formagor"></script>
+<script src="tools/variantnyckel.js?v=1"></script>
+<script src="bladval.js?v=20261216-variation"></script>
 
 <script>
 /* Webbläsaren minns annars sidans skrollposition mellan sidladdningar och
@@ -8747,7 +8748,7 @@ $('#bvLista').onclick = e => {
     } else {
       const val = verkstadVal();
       if (verkstadÄndrad) throw Error('Skapa först ett förslag med de nya inställningarna.');
-      const ny = renBankuppgift(Bladval.ersätt(verkstadPool(), bladförslag, i, verkstadHistorik(), val.längd, Math.random, val.förmågor));
+      const ny = renBankuppgift(Bladval.ersätt(verkstadPool(), bladförslag, i, verkstadHistorik(), val.längd, Math.random, val.förmågor, val.profil));
       for (const k of ['_delgrupp','_provdel','_utrymme','_sidbryt','_delrubrik','_svarsytor']) if (k in x) ny[k] = x[k];
       bladförslag[i] = ny; minnsFörslag([ny]);
     }

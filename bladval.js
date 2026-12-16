@@ -1,5 +1,48 @@
 // Urval för lärarens övningsblad. Uppgifterna kommer från bankvyns aktiva filter.
 const Bladval = (() => {
+  const variant = typeof module !== 'undefined' && module.exports
+    ? require('./tools/variantnyckel.js') : window.Variantnyckel;
+  const mallar = new WeakMap();
+  function kännetecken(x) {
+    if (!x.t || !variant) return {nyckel:x.id};
+    const sparad = mallar.get(x);
+    if (sparad?.text === x.t) return sparad;
+    const ord = variant.inledning(x.t);
+    const ny = {text:x.t, nyckel:variant.nyckel(x.t), inledning:ord.length === 4 ? ord.join(' ') : null};
+    mallar.set(x, ny);
+    return ny;
+  }
+  const mall = x => kännetecken(x).nyckel;
+
+  // När samma mall behövs flera gånger får de vanligaste mallarna plats
+  // först. Ta hänsyn även till låsta uppgifter som kommer längre fram.
+  function spridVarianter(lista) {
+    const kvar = new Map();
+    const ut = lista.map(x => {
+      if (x._bladLåst) return x;
+      const k = mall(x);
+      if (!kvar.has(k)) kvar.set(k, []);
+      kvar.get(k).push(x);
+      return null;
+    });
+    for (let i=0; i<ut.length; i++) {
+      if (ut[i]) continue;
+      const avstånd = new Map();
+      for (let d=1; d<=3; d++) {
+        for (const x of [ut[i-d],ut[i+d]]) {
+          if (x && !avstånd.has(mall(x))) avstånd.set(mall(x), d);
+        }
+      }
+      let bäst = -1, vald;
+      for (const [k, grupp] of kvar) {
+        const poäng = (avstånd.get(k) || 4) * (lista.length+1) + grupp.length;
+        if (poäng > bäst) { bäst = poäng; vald = k; }
+      }
+      ut[i] = kvar.get(vald).pop();
+      if (!kvar.get(vald).length) kvar.delete(vald);
+    }
+    return ut;
+  }
   const nivåer = ['E', 'C', 'A'];
   const område = x => x.kap + ':' + x.omr;
   const familj = x => område(x) + '/' + (x.familj || '');
@@ -87,9 +130,22 @@ const Bladval = (() => {
     if (låsta.some(p => p.i >= antal)) throw Error('En låst uppgift ligger efter bladets sista plats. Höj antalet eller lås upp den.');
     if (låsta.some(({x}) => !matcharFörmågor(x, val.förmågor))) throw Error('En låst uppgift saknar vald förmåga. Ändra urvalet eller lås upp uppgiften.');
     const valda = new Set(låsta.map(p => p.x.id));
+    const variera = profil === 'varierad';
+    const antalPerMall = new Map(), senasteMall = new Map(), inledningar = new Map();
+    if (variera) {
+      for (const x of pool) {
+        const nr = historik.get(x.id);
+        if (nr) senasteMall.set(mall(x), Math.max(nr, senasteMall.get(mall(x)) || 0));
+      }
+    }
     const antalPerFamilj = new Map(), antalPerOmråde = new Map(), antalPerMetod = new Map(), antalPerFörmåga = new Map();
     const räkna = (m, k) => m.set(k, (m.get(k) || 0) + 1);
     function registrera(x) {
+      if (variera) {
+        const {nyckel, inledning} = kännetecken(x);
+        räkna(antalPerMall, nyckel);
+        if (inledning) räkna(inledningar, inledning);
+      }
       for (const f of egenskaper(x).taggar) återstår.delete(f);
       räkna(antalPerFamilj, familj(x)); räkna(antalPerOmråde, område(x));
       räkna(antalPerMetod, egenskaper(x).metod); räkna(antalPerFörmåga, egenskaper(x).förmåga);
@@ -139,15 +195,20 @@ const Bladval = (() => {
       let bäst, vald, lika = 0;
       for (const x of möjliga) {
         const eg = egenskaper(x), nf = antalPerFamilj.get(familj(x)) || 0;
+        const form = variera ? kännetecken(x) : null;
         const rang = [
           återstår.size ? -eg.taggar.filter(f => återstår.has(f)).length : 0,
           längd === 'alla' || (längd === 'lång') === eg.lång ? 0 : 1,
           mål && x.niva !== mål ? 1 : 0,
           profil === 'rutin' && !eg.rutin ? 1 : 0,
           profil !== 'rutin' || val.täckOmråden ? (antalPerOmråde.get(område(x)) || 0) : 0,
+          variera ? antalPerMall.get(form.nyckel) || 0 : 0,
+          variera ? historik.get(x.id) || 0 : 0,
+          variera ? senasteMall.get(form.nyckel) || 0 : 0,
           profil === 'rutin' && !familjer ? -nf : nf,
-          historik.get(x.id) || 0,
+          variera ? 0 : historik.get(x.id) || 0,
           (profil === 'rutin' ? -1 : 1) * (antalPerMetod.get(eg.metod) || 0),
+          variera ? inledningar.get(form.inledning) || 0 : 0,
           profil === 'rutin' ? 0 : (antalPerFörmåga.get(eg.förmåga) || 0)
         ];
         const skillnad = bäst ? rang.findIndex((v,i) => v !== bäst[i]) : -1;
@@ -167,10 +228,11 @@ const Bladval = (() => {
         const j = Math.floor(slump() * (i+1)); [nya[i],nya[j]] = [nya[j],nya[i]];
       }
     }
-    return Array.from({length:antal}, (_,i) => tidigare[i]?._bladLåst ? tidigare[i] : nya.shift());
+    const lista = Array.from({length:antal}, (_,i) => tidigare[i]?._bladLåst ? tidigare[i] : nya.shift());
+    return variera && antalPerMall.size < lista.length ? spridVarianter(lista) : lista;
   }
 
-  function ersätt(pool, lista, index, historik, längd, slump = Math.random, valdaFörmågor = null) {
+  function ersätt(pool, lista, index, historik, längd, slump = Math.random, valdaFörmågor = null, profil = 'varierad') {
     const x = lista[index], upptagna = new Set(lista.map(t => t.id));
     const kandidater = pool.filter(t => matcharFörmågor(t, valdaFörmågor) && !upptagna.has(t.id) && t.niva === x.niva && familj(t) === familj(x));
     if (!kandidater.length) throw Error('Det finns ingen ytterligare uppgift på samma nivå i detta delmoment med dina filter.');
@@ -181,9 +243,15 @@ const Bladval = (() => {
     const behåll = förmågor(x).filter(f => saknas.has(f));
     const möjliga = kandidater.filter(t => behåll.every(f => förmågor(t).includes(f)));
     if (!möjliga.length) throw Error('Ingen annan uppgift på samma nivå i delmomentet behåller bladets valda förmågor.');
-    const likaMetod = möjliga.filter(t => x.typ && t.typ === x.typ);
-    const val = {antal:1, profil:'varierad', längd: längd === 'alla' ? (egenskaper(x).lång ? 'lång' : 'kort') : längd};
-    return dra(likaMetod.length ? likaMetod : möjliga, val, [], historik, slump)[0];
+    let urval = möjliga;
+    if (profil === 'varierad') {
+      const använda = new Set(lista.map(mall));
+      const andra = möjliga.filter(t => !använda.has(mall(t)));
+      if (andra.length) urval = andra;
+    }
+    const likaMetod = urval.filter(t => x.typ && t.typ === x.typ);
+    const val = {antal:1, profil, längd: längd === 'alla' ? (egenskaper(x).lång ? 'lång' : 'kort') : längd};
+    return dra(likaMetod.length ? likaMetod : urval, val, [], historik, slump)[0];
   }
   return {dra, ersätt, familj, område, svårighetsgrad, förmågor, matcharFörmågor};
 })();
