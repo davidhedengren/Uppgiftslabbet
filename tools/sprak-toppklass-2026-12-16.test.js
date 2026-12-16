@@ -7,7 +7,7 @@ const vm = require('vm');
 const path = require('path');
 
 const KLARA = {
-  'uppgiftermato1.js': ['tangent_sekant', 'gransvarde', 'kontinuitet'],
+  'uppgiftermato1.js': ['tangent_sekant', 'gransvarde', 'kontinuitet', 'andringskvoter'],
 };
 
 // Drag som läraren och NP inte har (se agent/SPRAKOMSKRIVNING_INSTRUKTION.md, korpusjämförelsen).

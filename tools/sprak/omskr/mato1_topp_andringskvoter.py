@@ -1,0 +1,52 @@
+# Ma3c andringskvoter, fas 5 i kvalitetslyftet (2026-12-16). Hela området lästes (109 kort).
+# Ändrat: "Grafen/Tabellen visar" (26 kort; "Diagrammet visar" för sammanhang, "Figuren visar grafen till f" och
+# "I tabellen visas" annars), samma vaga inledning "Tabellen visar värden nära en punkt." i 2.49 och 2.53, tre kort
+# med samma "Tabellen visar några värden för funktionen f.", "x=2" utan formelsättning, "modelleras av",
+# "en viss lutning", "ändringskvoten" för en cyklists medelhastighet, och färre meningar som börjar med "Bestäm".
+# Sammanhang: en löpare med medelhastigheten 12,5 m/s i fyra sekunder (snabbare än världsrekordets toppfart) blir en
+# galopperande häst (45 km/h). "För funktionen f gäller att" står kvar (användarens formulering). Facit, svar och tal
+# är oförändrade.
+R = {
+    '2.41': {'ers': [(r'Bestäm den genomsnittliga förändringshastigheten för \(f(x)=x^3\) i intervallet \(0\le x\le2\).',
+                      r'Hur stor är den genomsnittliga förändringshastigheten för \(f(x)=x^3\) i intervallet \(0\le x\le2\)?')]},
+    '2.49': {'ers': [(r'Tabellen visar värden nära en punkt.', r'I tabellen visas några värden för funktionen \(f\) nära \(x=2\).')]},
+    '2.53': {'ers': [(r'Tabellen visar värden nära en punkt.', r'Några funktionsvärden nära \(x=1\) står i tabellen.')]},
+    '2.96': {'ers': [(r'Bestäm ändringskvoten mellan \(t=1\) och \(t=3\).', r'Bestäm cyklistens medelhastighet mellan \(t=1\) och \(t=3\).')]},
+    '2.136': {'ers': [(r'En partikels läge ges av \(s(t)=t^2+2t\) meter.', r'En partikel befinner sig \(s(t)=t^2+2t\) meter från startpunkten efter \(t\) sekunder.')]},
+    '2.201': {'ers': [(r'Grafen visar \(f(x)=x^2-2x\) och punkterna \(P\) och \(Q\).', r'Figuren visar grafen till \(f(x)=x^2-2x\) och punkterna \(P\) och \(Q\).')]},
+    '2.225': {'ers': [(r'Tabellen visar några värden för funktionen \(f\).', r'I tabellen visas värden för \(f\) nära \(x=2\).')]},
+    '2.551': {'ers': [(r'Ett nyfött barns vikt modelleras av', r'Ett nyfött barns vikt kan beskrivas med')]},
+    '2.810': {'ers': [(r'För \(f(x)=x^3\) har sekanten genom punkterna där \(x=1\) och \(x=4\) en viss lutning.',
+                       r'En sekant till kurvan \(y=x^3\) går genom de punkter där \(x=1\) och \(x=4\).')]},
+    '2.1138': {'ers': [(r'Grafen visar temperaturen under ett dygn.', r'Diagrammet visar hur temperaturen ändrades under ett dygn.')]},
+    '2.1139': {'ers': [(r'Använd grafen över dygnstemperaturen.', r'Diagrammet visar temperaturen under ett dygn i april.')]},
+    '2.1142': {'ers': [(r'Grafen visar vattenvolymen i en tank.', r'Diagrammet visar hur vattenvolymen i en tank ändras.')]},
+    '2.1143': {'ers': [(r'Grafen visar hur långt en löpare har sprungit.', r'Diagrammet visar hur långt en häst har galopperat efter \(t\) sekunder.')]},
+    '2.1176': {'ers': [(r'Tabellen visar två värden för en funktion.', r'I tabellen visas två värden för en funktion \(f\).'),
+                       (r'från x=2 till x=6?', r'från \(x=2\) till \(x=6\)?')]},
+    '2.1178': {'ers': [(r'Grafen visar vattennivån i ett kärl som töms.', r'Diagrammet visar vattennivån i ett kärl som töms.')]},
+    '2.1179': {'ers': [(r'Tabellen visar två värden för en funktion.', r'Två värden för funktionen \(f\) står i tabellen.'),
+                       (r'från x=7 till x=8?', r'från \(x=7\) till \(x=8\)?')]},
+    '2.1181': {'ers': [(r'Mellan t=2 min och t=5 min ökar', r'Mellan \(t=2\) min och \(t=5\) min ökar')]},
+    '5.03': {'ers': [(r'Tabellen visar mängden vatten i en tank.', r'I tabellen visas hur mycket vatten det finns i en tank vid två mätningar.')]},
+    '2.1271': {'ers': [(r'Tabellen visar antalet invånare i en kommun.', r'I tabellen visas antalet invånare i en kommun.')]},
+    '2.1272': {'ers': [(r'Grafen visar temperaturen \(T\) °C i en kyld låda', r'Figuren visar temperaturen \(T\) °C i en kylbox')]},
+    '2.1442': {'ers': [(r'Bestäm förändringskvoten för \(f(x)=12-3x\)', r'Beräkna förändringskvoten för \(f(x)=12-3x\)')]},
+    '2.1443': {'ers': [(r'Grafen visar funktionen \(f\). Två punkter på grafen är markerade.', r'Figuren visar grafen till funktionen \(f\) med två markerade punkter.')]},
+    '2.1446': {'ers': [(r'Tabellen visar några värden för funktionen \(f\).', r'I tabellen visas några värden för funktionen \(f\).')]},
+    '2.1450': {'ers': [(r'Grafen visar antalet besökare i en simhall under en dag.', r'Diagrammet visar antalet besökare i en simhall under en dag.')]},
+    '2.1453': {'ers': [(r'Grafen visar funktionen \(f\).', r'Figuren visar grafen till \(f\).')]},
+    '2.1456': {'ers': [(r'Bestäm den genomsnittliga förändringshastigheten för \(f(x)=\sqrt{x}\)', r'Beräkna den genomsnittliga förändringshastigheten för \(f(x)=\sqrt{x}\)')]},
+    '2.1459': {'ers': [(r'Grafen visar hur långt en buss har kört från hållplatsen vid starten.', r'Diagrammet visar hur långt en buss har kört från startpunkten.')]},
+    '2.1462': {'ers': [(r'Tabellen visar vad en begagnad bil är värd.', r'I tabellen visas vad en begagnad bil är värd.')]},
+    '2.1463': {'ers': [(r'Tabellen visar hur mycket vatten det finns kvar.', r'I tabellen visas hur mycket vatten som finns kvar.')]},
+    '2.1467': {'ers': [(r'Grafen visar funktionen \(f\).', r'Figuren visar grafen till funktionen \(f\).')]},
+    '2.1765': {'ers': [(r'En mobil är fulladdad, 100 %, klockan 08.00. Klockan 14.00 visar den 46 %.', r'En mobiltelefon är fulladdad (100 %) klockan 08.00. Klockan 14.00 är laddningen 46 %.')]},
+    '2.1766': {'ers': [(r'Tabellen visar några värden för funktionen \(f\).', r'Några värden för funktionen \(f\) står i tabellen.')]},
+    '2.1769': {'ers': [(r'Grafen visar hur långt en cyklist har cyklat under en tävling.', r'Diagrammet visar hur långt en cyklist har cyklat under en tävling.')]},
+    '2.1774': {'ers': [(r'Bestäm förändringskvoten för \(f(x)=x^3+1\)', r'Beräkna förändringskvoten för \(f(x)=x^3+1\)')]},
+    '2.1776': {'ers': [(r'Bestäm den genomsnittliga förändringshastigheten för \(f(x)=2^x\)', r'Beräkna den genomsnittliga förändringshastigheten för \(f(x)=2^x\)')]},
+    '2.1778': {'ers': [(r'Tabellen visar antalet elbilar i en kommun.', r'I tabellen visas antalet elbilar i en kommun.')]},
+    '2.1780': {'ers': [(r'Grafen visar hur mycket vatten det finns i en tank som fylls.', r'Diagrammet visar hur mycket vatten det finns i en tank som fylls.')]},
+    '2.1786': {'ers': [(r'Tabellen visar antalet elever på en skola, men två värden saknas.', r'I tabellen visas antalet elever på en skola, men två värden saknas.')]},
+}
