@@ -2537,13 +2537,21 @@ body.password-locked > :not(#passwordGate){visibility:hidden}
 .pdf-delhuvud + .pdf-pu{break-before:avoid;page-break-before:avoid}
 .pdf-delhuvud.tom{margin-bottom:18pt}
 .pdf-ovningshuvud{
-  display:grid;grid-template-columns:82px 1fr;gap:12pt;align-items:start;
-  border-bottom:1.1pt solid #222;padding-bottom:10pt;margin-bottom:17pt
+  display:grid;grid-template-columns:58px minmax(0,1fr) auto;gap:12pt;align-items:center;
+  border-bottom:1pt solid #354641;padding-bottom:11pt;margin-bottom:14pt;break-after:avoid
 }
-.pdf-ovningshuvud>img{width:68px;height:auto}
-.pdf-ovningshuvud h1{font:700 18pt/1.15 Arial,Helvetica,sans-serif;margin:2pt 0 5pt}
-.pdf-ovningsmeta{font-size:9.5pt;color:#333;margin-bottom:3pt}
-.pdf-ovningsantal{font-size:8.8pt;color:#555}
+.pdf-ovningshuvud>img{width:58px;height:auto}
+.pdf-ovningshuvud h1{font:700 18pt/1.18 Arial,Helvetica,sans-serif;margin:0;overflow-wrap:anywhere}
+.pdf-ovningsinfo{display:grid;gap:4pt;font:600 10pt/1.3 Arial,Helvetica,sans-serif;color:#414d49;
+  max-width:42mm;text-align:right;overflow-wrap:anywhere}
+.pdf-delrubrik{
+  grid-column:1/-1;display:flex;align-items:center;gap:10pt;break-after:avoid;
+  margin:2pt 0 9pt;padding-left:8pt;border-left:3pt solid #237264;
+  font:700 13.5pt/1.3 Arial,Helvetica,sans-serif;color:#194c45;overflow-wrap:anywhere
+}
+.pdf-delrubrik::after{content:"";flex:1;border-bottom:.65pt solid #98b3ac}
+.fk .pdf-delrubrik{margin:14pt 0 8pt;font-size:12pt}
+:is(#utskrift,.lr-papper) .pdf-uppgifter>.pu.pdf-pu:has(>.pdf-delrubrik)>.pdf-uppgiftsmeta{grid-row:2!important}
 .pdf-pu{
   display:grid!important;grid-template-columns:25pt minmax(0,1fr) 78pt;
   gap:0;
@@ -2583,11 +2591,8 @@ body.password-locked > :not(#passwordGate){visibility:hidden}
   text-align:left;
 }
 .pdf-uppgiftstext p{margin:.16em 0!important}
-/* ── Svarsrader (valet ”Svarsrader”, 2026-12-15) ──
-   Ett luftigt övningsblad för elever som tycker att matte är jobbigt: större text,
-   gott om plats att räkna, svarsrutor i samma kolumn till höger och tydliga
-   uppgiftsnummer. Bara linjer och ramar, eftersom bakgrundsfärger inte skrivs ut
-   som standard. Understrecken i texten är till för Word och döljs här. */
+/* Övningsblad med svarsrader. Linjerna ska synas även vid svartvit utskrift
+   utan bakgrundsgrafik. Låt prov behålla sitt befintliga utseende. */
 .svarsblad .pdf-uppgiftstext{font-size:12.5pt;line-height:1.55}
 .svarsblad .pdf-pu{padding:2mm 0 calc(var(--pdf-uppgiftsutrymme,var(--pdf-basutrymme,9pt)) + 4mm)!important;
   margin:0 0 6mm!important;border-bottom:.8pt dashed #bdbdbd!important}
@@ -5292,10 +5297,75 @@ table.data th,table.data td{border-color:var(--x-line)!important}
   .dokument-action svg{margin:0!important}
 }
 
-.pdf-ovningsmeta .pdf-meta-class:not(:empty)::before,.pdf-ovningsmeta .pdf-meta-date:not(:empty)::before{content:" · ";}
-/* Svarsrader: utan kurs och datum (användarbeslut 2026-12-15) står klassen först, utan punkt framför. */
-.pdf-ovningsmeta .pdf-meta-course:empty+.pdf-meta-class::before{content:none}
-.lr-papper .pdf-ovningsmeta .lr-redigerbar:empty::before{content:attr(data-placeholder);}
+@page ovningsblad{size:A4;margin:20mm 15mm 22mm}
+@media print{#utskrift:has(>.pdf-ovningshuvud){page:ovningsblad}}
+/* Övningsblad. Avståndsreglaget styr också blad med svarsrader. */
+.pdf-ovningshuvud .pdf-namnfalt{
+  margin-top:8pt;gap:8pt;font:600 10pt/1.2 Arial,Helvetica,sans-serif;color:#34443f
+}
+.pdf-ovningshuvud .pdf-namnfalt span{width:min(82mm,80%);border-bottom:.8pt solid #606d69}
+.pdf-ovningshuvud + .svarsblad .pdf-pu{
+  padding:0 0 calc(var(--pdf-uppgiftsutrymme,var(--pdf-basutrymme,9pt)) + 2mm)!important;
+  margin:0 0 calc(var(--pdf-uppgiftsavstand,9pt) + 2mm)!important;
+  border-bottom:.55pt solid #c6cecb!important
+}
+.pdf-ovningshuvud + .svarsblad .pdf-pu:is(:last-child,:has(+ .pdf-pu>.pdf-delrubrik)){border-bottom:none!important}
+.pdf-ovningshuvud + .svarsblad .pdf-pu>.pn{color:#1e3934}
+.pdf-ovningshuvud + .svarsblad .pdf-uppgiftstext .svar{
+  font:400 11pt/1.25 Arial,Helvetica,sans-serif;gap:6pt;max-width:100%;flex:0 1 auto
+}
+.pdf-ovningshuvud + .svarsblad .svar-etikett{
+  font:600 10pt/1.25 Arial,Helvetica,sans-serif;color:#384a45
+}
+.pdf-ovningshuvud + .svarsblad .svar-ruta{
+  width:48mm;min-width:22mm;border-bottom:.85pt solid #535f5b;transform:translateY(-1pt)
+}
+.pdf-ovningshuvud + .svarsblad .svar-enhet{min-width:2.6em}
+.pdf-ovningshuvud + .svarsblad .svarsrad-rad{
+  gap:10pt;min-height:13mm;flex-wrap:wrap;row-gap:1mm;justify-content:flex-end;
+  border-bottom:0;break-inside:avoid
+}
+.pdf-ovningshuvud + .svarsblad .svarsrad-fraga{min-width:min(100%,40mm);overflow-wrap:anywhere}
+.pdf-ovningshuvud + .svarsblad .svarsrad-rad:only-child{
+  min-height:9mm;padding:0;align-items:baseline
+}
+.pdf-ovningshuvud + .svarsblad .pdf-deluppgift,
+.pdf-ovningshuvud + .svarsblad .pdf-uppgiftstext p.svarsrad,
+.pdf-ovningshuvud + .svarsblad .deluppgifter>div:has(>p.svarsrad){border-bottom:none;break-before:avoid}
+.pdf-ovningshuvud + .svarsblad .pdf-uppgiftstext p.svarsrad-skriv{
+  height:10mm;border-bottom:.7pt solid #78847f;break-before:avoid
+}
+.pdf-ovningshuvud + .svarsblad .pdf-uppgiftstext p.svarsrad-forsta{margin-top:3mm!important;break-after:avoid}
+.pdf-ovningshuvud + .svarsblad .pdf-uppgiftstext p.svarsrad-forsta .svar-etikett{color:#384a45}
+:is(#utskrift,.lr-papper) .pdf-ovningshuvud + .svarsblad .pu.pdf-pu:not(.pdf-grupp):has(>.pdf-uppgiftsmeta:empty){
+  grid-template-columns:25pt minmax(0,1fr) 0!important
+}
+.pdf-ovningshuvud + .svarsblad .pdf-deluppgift:has(>.pdf-uppgiftsmeta:empty){grid-template-columns:20pt minmax(0,1fr) 0}
+.pdf-ovningshuvud + .svarsblad .pdf-uppgiftstext:has(+.pdf-uppgiftsmeta:empty){padding-right:0}
+.lr-bladmeny{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:9px 18px;background:#fff;
+  border-bottom:1px solid var(--line-2)}
+.lr-bladmeny[hidden],#lrRubrikTaBort[hidden]{display:none!important}
+.lr-bladmeny .knapp{color:var(--ed);background:var(--ed-tint);border-color:transparent}
+.lr-bladmeny .knapp svg{width:16px;height:16px}
+.lr-bladmeny .minivaxel{display:flex;gap:7px;align-items:center;font-size:12px;font-weight:600;cursor:pointer}
+.lr-bladmeny input{accent-color:var(--ed);width:15px;height:15px}
+.lr-bladtips{font-size:12px;color:var(--muted)}
+.lr-handtag .lr-rubrikknapp{width:auto;padding:0 8px;white-space:nowrap;color:var(--ed)}
+.lr-papper .pdf-delrubrik{cursor:pointer;outline-offset:3px}
+.lr-papper .pdf-delrubrik:is(:hover,:focus-visible){outline:1px dashed var(--ed)}
+.lr-papper .lr-pu:has(>.pdf-delrubrik)>.lr-handtag{top:22px}
+#lrRubrikDialog{margin:auto;padding:22px;width:min(410px,94vw);border:1px solid var(--line-2);
+  background:#fff;border-radius:16px;box-shadow:0 18px 70px #11201c30;color:var(--ink)}
+#lrRubrikDialog::backdrop{background:rgba(23,34,32,.34)}
+#lrRubrikForm{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+#lrRubrikForm h3{margin:0;font:700 18px/1.3 var(--ui)}
+#lrRubrikForm label{display:grid;gap:6px;font:600 12px/1.4 var(--ui);min-width:0}
+#lrRubrikForm :is(input,select){min-width:0;width:100%;font:400 14px/1.4 var(--ui);color:var(--ink);
+  padding:10px;border:1px solid #c4cfcc;border-radius:8px;background:#fff}
+#lrRubrikForm :is(input,select):focus{outline:2px solid var(--ed);outline-offset:1px}
+.lr-formknappar{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px;margin-top:3px}
+#lrRubrikTaBort{margin-right:auto;color:#a33026}
+@media(max-width:780px){.lr-bladtips{display:none}}
 </style>
 
 <style id="ul-kompakt-hogerpanel-20260918">
@@ -5923,6 +5993,27 @@ function ulLösenordUpplåst(){
         <button class="knapp primär" id="lrKlar" type="button">Klar</button>
       </div>
     </div>
+    <div class="lr-bladmeny" id="lrBladmeny" hidden>
+      <button type="button" class="knapp liten" id="lrRubrikNy" aria-haspopup="dialog">
+        <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 5h14M3 10h6M3 15h6M15 10v7m-3.5-3.5h7"/></svg>
+        Delrubrik
+      </button>
+      <span class="lr-avdelare"></span>
+      <label class="minivaxel"><input type="checkbox" id="lrSvar"> Svarsrader</label>
+      <span class="lr-bladtips">Klicka på en delrubrik i bladet för att ändra eller ta bort den.</span>
+    </div>
+    <dialog id="lrRubrikDialog" aria-labelledby="lrRubrikTitel">
+      <form id="lrRubrikForm">
+        <h3 id="lrRubrikTitel">Delrubrik</h3>
+        <label>Placering<select id="lrRubrikPlats"></select></label>
+        <label>Rubrik<input id="lrRubrikText" type="text" required maxlength="100" autocomplete="off" placeholder="Till exempel Procent och förändring" autofocus></label>
+        <div class="lr-formknappar">
+          <button type="button" class="knapp liten tyst" id="lrRubrikTaBort">Ta bort rubrik</button>
+          <button type="button" class="knapp liten" id="lrRubrikAvbryt">Avbryt</button>
+          <button type="submit" class="knapp liten primär" id="lrRubrikSpara">Lägg till</button>
+        </div>
+      </form>
+    </dialog>
     <div class="lr-body"><div class="lr-ark"><div class="lr-papper" id="lrPapper"></div></div></div>
     <div class="lr-fot">
       <span>Dra i <b>⠿</b> för att flytta en uppgift eller ändra delarnas ordning.</span>
@@ -7450,6 +7541,22 @@ function bladGrupper(lista=state.blad){
   }
   return grupper;
 }
+/* En delrubrik hör till första uppgiften i avsnittet. Den finns bara på
+   dokumentets kopia och får aldrig ett eget nummer eller poäng. */
+function bladDelrubrik(x){
+  return typeof x?._delrubrik==='string'?x._delrubrik.replace(/\s+/g,' ').trim().slice(0,100):'';
+}
+function bladSattDelrubrik(i,text){
+  const x={...state.blad[i]};
+  if(text) x._delrubrik=text;else delete x._delrubrik;
+  state.blad[i]=x;
+}
+function bladTaBort(index){
+  const rubrik=bladDelrubrik(state.blad[index[0]]);
+  state.blad=state.blad.filter((_,j)=>!index.includes(j));
+  const nasta=state.blad[index[0]];
+  if(rubrik&&nasta&&!bladDelrubrik(nasta)) bladSattDelrubrik(index[0],rubrik);
+}
 function bladGemensamInstruktion(grupp){
   if(grupp.uppgifter.length<2) return null;
   const delar=grupp.uppgifter.map(x=>{
@@ -7483,8 +7590,10 @@ function bladNormaliseraGrupper(){
     // En flyttad eller borttagen del får inte lämna två skilda grupper med samma ID.
     const id=g.uppgifter.length>1?(använda.has(g.id)?sparUuid():g.id):null;
     använda.add(g.id);
+    const rubrik=g.uppgifter.map(bladDelrubrik).find(Boolean);
     for(const i of g.index){
       const x={...state.blad[i]};
+      if(rubrik&&i===g.index[0]) x._delrubrik=rubrik;else delete x._delrubrik;
       if(id) x._delgrupp=id;else delete x._delgrupp;
       state.blad[i]=x;
     }
@@ -7503,9 +7612,13 @@ async function bladSlappUppgift(id,malId=null){
   if(mal&&state.blad.find(x=>x.id===malId)!==mal) return false;
   if(state.blad.find(x=>x.id===id)!==befintlig) return false;
   const ny=sparSnapshotUppgift(bank);
-  state.blad=state.blad.filter(x=>x.id!==id);
+  if(mal&&befintlig){
+    // Låt avsnittet stå kvar om dess första uppgift blir en del av en annan.
+    bladTaBort([state.blad.indexOf(befintlig)]);
+    delete ny._delrubrik;
+  }else if(befintlig) state.blad=state.blad.filter(x=>x.id!==id);
   if(mal){
-    const grupp=bladGrupper().find(g=>g.uppgifter.includes(mal));
+    const grupp=bladGrupper().find(g=>g.uppgifter.some(x=>x.id===malId));
     const gruppId=grupp.id||sparUuid();
     for(const i of grupp.index) state.blad[i]={...state.blad[i],_delgrupp:gruppId};
     ny._delgrupp=gruppId;
@@ -8481,7 +8594,7 @@ $('#bvLista').onclick = e => {
       const val = verkstadVal();
       if (verkstadÄndrad) throw Error('Skapa först ett förslag med de nya inställningarna.');
       const ny = renBankuppgift(Bladval.ersätt(verkstadPool(), bladförslag, i, verkstadHistorik(), val.längd, Math.random, val.förmågor));
-      for (const k of ['_delgrupp','_provdel','_utrymme','_sidbryt']) if (k in x) ny[k] = x[k];
+      for (const k of ['_delgrupp','_provdel','_utrymme','_sidbryt','_delrubrik']) if (k in x) ny[k] = x[k];
       bladförslag[i] = ny; minnsFörslag([ny]);
     }
     $('#bvStatus').textContent = lås ? (bladförslag[i]._bladLåst ? 'Uppgiften behåller sin plats vid nästa förslag.' : 'Låset har tagits bort.') : 'Uppgiften byttes ut inom samma delmoment och nivå.';
@@ -8867,9 +8980,21 @@ function svarsradBlock(doc,enhet,lang,etikett=''){
     return r;
   })];
 }
-function svarsraderHTML(html,x){
+function svarsraderHTML(html,x,ovning=false){
   const doc=new DOMParser().parseFromString('<div id="svarsrot">'+(html||'')+'</div>','text/html');
   const rot=doc.getElementById('svarsrot');
+  // En tabell med tomma rutor är i sig en svarsyta. Frågor som bara
+  // ber om de saknade talen behåller däremot sin vanliga svarslinje.
+  if(ovning&&rot.querySelector('table')&&rot.querySelectorAll('p').length===1){
+    const fraga=rot.querySelector('p');
+    const uppmaning=/Rita av (?:värde)?tabellen och fyll i de tal som saknas\.$/;
+    const luckor=[...rot.querySelectorAll('td')].filter(cell=>cell.textContent.trim()==='?');
+    if(luckor.length&&uppmaning.test(fraga.innerHTML)){
+      fraga.innerHTML=fraga.innerHTML.replace(uppmaning,'Fyll i de tal som saknas i tabellen.');
+      luckor.forEach(cell=>cell.textContent='\u00a0');
+      return rot.innerHTML;
+    }
+  }
   const delstart=/^\s*([a-h])\)/;
   const bokstav=el=>(delstart.exec(el.textContent||'')||[])[1]||'';
   const iOrdning=lista=>lista.length>1&&lista.every((el,j)=>bokstav(el)==='abcdefgh'[j]);
@@ -8947,7 +9072,13 @@ function svarsraderHTML(html,x){
       let text='';
       for(let nod=el;nod&&nod!==slut;nod=nod.nextSibling) text+=nod.textContent||'';
       if(svarsradRitas(x,el.textContent.replace(/^\s*[a-h]\)\s*/,''))) return;
-      const block=svarsradBlock(doc,svarsradEnhet(x,j,n),svarsradLang(x,text,true));
+      const enhet=svarsradEnhet(x,j,n),lang=svarsradLang(x,text,true);
+      if(ovning&&!lang&&el.tagName==='P'&&el.nextElementSibling===slut
+        &&text.trim()===el.textContent.trim()&&text.trim().length<45&&!el.querySelector('img,svg,.fig,br')){
+        svarsradInline(doc,el,enhet);
+        return;
+      }
+      const block=svarsradBlock(doc,enhet,lang);
       block.forEach(b=>foralder.insertBefore(b,slut));
     });
     return rot.innerHTML;
@@ -9008,20 +9139,23 @@ function bladHTML({facit,hjalpmedel=true,totalEndast=false,doljMarke=false,typ=d
       <div class="pdf-instruktion" data-doc-field="instruction">${wordEsc(provInstruktionText())}</div>
     </div>`;
   }else{
-    const kursMeta=AKTIV?AKTIV.titel:'';
     h=`<div class="pdf-ovningshuvud">
       <img src="${LOGO}" alt="Erik Dahlbergsgymnasiet">
       <div>
         <h1 data-doc-field="title">${wordEsc(t)}</h1>
-        <div class="pdf-ovningsmeta"><span class="pdf-meta-course">${svarsrader?'':wordEsc(kursMeta)}</span><span class="pdf-meta-class" data-doc-field="class">${wordEsc(kl)}</span>${svarsrader?'':`<span class="pdf-meta-date" data-doc-field="date">${wordEsc(datum)}</span>`}</div>
-        <div class="pdf-ovningsantal">${bladGrupper().length} uppgifter${totalEndast?` · ${tot} poäng`:''}</div>${svarsrader?'<div class="pdf-namnfalt">Namn:<span></span></div>':''}
+        ${svarsrader?'<div class="pdf-namnfalt">Namn<span></span></div>':''}
       </div>
+      <div class="pdf-ovningsinfo"><span data-doc-field="class">${wordEsc(kl)}</span>${totalEndast?`<span>${tot} poäng</span>`:''}</div>
     </div>`;
   }
 
+  const rubrikHTML=g=>{
+    const text=typ==='ovning'&&bladDelrubrik(g.uppgifter[0]);
+    return text?`<h2 class="pdf-delrubrik"><span>${wordEsc(text)}</span></h2>`:'';
+  };
   h+=`<div class="pdf-uppgifter${svarsrader?' svarsblad':''}">`;
   const uppgiftsHTML=(x,visaVerktyg=true,text=uppgiftsText(x))=>{
-    if(svarsrader) text=svarsraderHTML(text,x);
+    if(svarsrader) text=svarsraderHTML(text,x,typ==='ovning');
     const verktyg=hjalpmedel&&visaVerktyg?utskriftsVerktyg(x):'';
     const marke=doljMarke
       ? ''
@@ -9036,7 +9170,7 @@ function bladHTML({facit,hjalpmedel=true,totalEndast=false,doljMarke=false,typ=d
   grupper.forEach((g,n)=>{
     const delar=g.uppgifter.length>1;
     h+=`<div class="pu pdf-pu${delar?' pdf-grupp':''}" data-i="${g.index[0]}">
-      <div class="pn">${n+1}.</div>`;
+      ${rubrikHTML(g)}<div class="pn">${n+1}.</div>`;
     if(delar){
       const gemensam=bladGemensamInstruktion(g);
       const sammaVerktyg=g.uppgifter.every(x=>utskriftsVerktyg(x)===utskriftsVerktyg(g.uppgifter[0]));
@@ -9056,7 +9190,7 @@ function bladHTML({facit,hjalpmedel=true,totalEndast=false,doljMarke=false,typ=d
   if(facit){
     h+=`<div class="fk"><h1 style="font-size:14pt;margin-bottom:12pt">Facit</h1>`;
     grupper.forEach((g,n)=>{
-      h+=`<div class="fu${g.uppgifter.length>1?' fu-grupp':''}"><b>${n+1}.</b><div>`;
+      h+=rubrikHTML(g)+`<div class="fu${g.uppgifter.length>1?' fu-grupp':''}"><b>${n+1}.</b><div>`;
       g.uppgifter.forEach((x,j)=>{
         h+=g.uppgifter.length>1
           ?`<div class="fu-del"><b>${bladDelbokstav(j)})</b><div>${LOS(x.s)}${altFacit(x)}</div></div>`
@@ -9637,9 +9771,12 @@ function wordRunsFranNod(node,docx,stil={}){
   }
   if(node.nodeType!==Node.ELEMENT_NODE) return out;
   const tag=node.tagName.toLowerCase();
+  if(node.classList.contains('svar-mellan')&&node.closest('.word-svarsrad')){
+    return [new TextRun({children:[new docx.Tab()]})];
+  }
   const nästa={
     ...stil,
-    bold:stil.bold||tag==='strong'||tag==='b',
+    bold:stil.bold||tag==='strong'||tag==='b'||(node.classList.contains('svar-etikett')&&!!node.closest('.word-svarsrad')),
     italics:stil.italics||tag==='em'||tag==='i'
   };
   if(tag==='br'){
@@ -9728,9 +9865,11 @@ async function wordBlockTillElement(block,docx,{indent=0,after=90,bold=false}={}
     }
   }
 
+  const rad=block.classList?.contains('word-svarsrad');
   const children=wordRunsFranNod(block,docx,{bold});
   return new Paragraph({
-    spacing:{after},
+    ...(rad?{tabStops:[{type:docx.TabStopType.LEFT,position:indent?5400:4100}]}:{}),
+    spacing:rad?{before:90,after:120}:{after},
     indent:indent?{left:indent}:undefined,
     children:children.length?children:[new docx.TextRun('')]
   });
@@ -10022,12 +10161,9 @@ async function wordSkapaNativeDocx(rapportera=()=>{}){
         new TableCell({width:{size:18,type:WidthType.PERCENTAGE},borders:noBorder,children:[new Paragraph({children:[logoRun]})]}),
         new TableCell({width:{size:82,type:WidthType.PERCENTAGE},borders:noBorder,children:[
           new Paragraph({spacing:{after:45},children:[new TextRun({text:titel,bold:true,size:36,font:'Arial'})]}),
-          new Paragraph({spacing:{after:30},children:[new TextRun({
-            text:(svarsrader?[klass]:[AKTIV?AKTIV.titel:'',klass,datum]).filter(Boolean).join(' · '),size:19,color:'444444',font:'Arial'
-          })]}),
-          new Paragraph({children:[new TextRun({
-            text:`${bladGrupper(wordLista).length} uppgifter${totalEndast?` · ${meta.tot} poäng`:''}`,size:18,color:'666666',font:'Arial'
-          })]}),
+          ...(klass||totalEndast?[new Paragraph({children:[new TextRun({
+            text:[klass,totalEndast?`${meta.tot} poäng`:''].filter(Boolean).join(' · '),size:20,color:'444444',font:'Arial'
+          })]})]:[]),
           ...(svarsrader?[new Paragraph({spacing:{before:120},children:[
             new TextRun({text:'Namn: ',bold:true,size:22,font:'Arial'}),
             new TextRun({text:'______________________________',size:22,font:'Arial'})
@@ -10038,12 +10174,22 @@ async function wordSkapaNativeDocx(rapportera=()=>{}){
     children.push(new Paragraph({spacing:{after:110},children:[new TextRun('')]}));
   }
 
+  const wordDelrubrik=i=>{
+    const text=typ==='ovning'&&bladDelrubrik(wordLista[i]);
+    if(!text||i!==wordNummer[i].grupp.index[0]) return;
+    children.push(new Paragraph({
+      keepNext:true,keepLines:true,spacing:{before:180,after:120},
+      border:{bottom:{style:BorderStyle.SINGLE,size:5,color:'8CAAA3',space:4}},
+      children:[new TextRun({text,bold:true,size:27,color:'194C45',font:'Arial'})]
+    }));
+  };
   const antalSteg=wordLista.length*(facit?2:1);
   let steg=0;
   let senasteDel=-1;
   let wordGruppRader=[];
   const wordInstruktioner=new Map(bladGrupper(wordLista).map(g=>[g.index[0],bladGemensamInstruktion(g)]));
   for(let i=0;i<wordLista.length;i++){
+    wordDelrubrik(i);
     const x=wordLista[i];
     const nummer=wordNummer[i],grupperad=Boolean(nummer.del);
     const sistaDel=i===nummer.grupp.index.at(-1);
@@ -10051,9 +10197,12 @@ async function wordSkapaNativeDocx(rapportera=()=>{}){
     const taskHTML0=gemensam?gemensam.texter[nummer.grupp.index.indexOf(i)]:uppgiftsText(x);
     /* Word: listan plattas till stycken (a) …) så att varje svar blir ett eget stycke,
        och en tom rad före svaret ger plats att räkna. */
-    const taskHTML=svarsrader
-      ?plattaListor(svarsraderHTML(taskHTML0,x)).replace(/<p class="svarsrad">/g,'<p>&nbsp;</p><p class="svarsrad">')
+    let taskHTML=svarsrader
+      ?plattaListor(svarsraderHTML(taskHTML0,x,typ==='ovning')).replace(/<p class="svarsrad">/g,'<p>&nbsp;</p><p class="svarsrad">')
       :taskHTML0;
+    if(typ==='ovning'&&svarsrader){
+      taskHTML=taskHTML.replace(/class="(svarsrad(?:-rad)?)"/g,'class="$1 word-svarsrad"');
+    }
     if(typ==='prov'){
       const d=provDelIndex(x);
       if(d!==senasteDel){
@@ -10188,6 +10337,7 @@ async function wordSkapaNativeDocx(rapportera=()=>{}){
     children.push(new Paragraph({spacing:{after:140},children:[new TextRun({text:'Facit',bold:true,size:32,font:'Arial'})]}));
     for(let i=0;i<wordLista.length;i++){
       rapportera(++steg,antalSteg);
+      wordDelrubrik(i);
       const nummer=wordNummer[i];
       if(nummer.del==='a') children.push(new Paragraph({spacing:{before:60,after:40},children:[new TextRun({text:`${nummer.nummer}.`,bold:true,size:22,font:'Arial'})]}));
       children.push(new Paragraph({spacing:{before:60,after:40},children:[new TextRun({text:nummer.del?`${nummer.del})`:nummer.etikett,bold:true,size:22,font:'Arial'})]}));
@@ -10841,7 +10991,7 @@ vippa=async function(id){
   if(state.blad.findIndex(x=>x.id===id)<0 && !(await skyddaSparat())) return;
   const i=state.blad.findIndex(x=>x.id===id);
   if(i>=0){
-    state.blad.splice(i,1);
+    bladTaBort([i]);
   }else{
     const x=DB.bank.find(y=>y.id===id);
     if(!x) return;
@@ -10941,6 +11091,12 @@ ritaBlad=function(){
   rader.forEach((rad,i)=>{
     rad.dataset.i=i;
     if(!rad.querySelector('.greppa')) rad.insertAdjacentHTML('afterbegin',GREPPIKON);
+    if(dokumentTyp()==='ovning'&&bladDelrubrik(state.blad[i])){
+      const h=document.createElement('div');
+      h.className='blad-delrubrik';
+      h.textContent=bladDelrubrik(state.blad[i]);
+      rad.before(h);
+    }
     if(dokumentTyp()==='prov'){
       const meta=rad.querySelector('.bmeta');
       if(meta&&!meta.querySelector('.bdelval')){
@@ -11017,10 +11173,17 @@ function layoutSidlinjer(){
         if(noder[idx+1]) tvingade.push(noder[idx+1]);
       }
     });
-    tvingade.forEach(el=>{
-      const pos=el.getBoundingClientRect().top-papper.getBoundingClientRect().top-topp;
+    // Ett övningsblad bryts före en uppgift som ryms på nästa sida.
+    // Räkna i papprets egna mått även när förhandsvisningen är nedskalad.
+    const ovning=Boolean(papper.querySelector('.pdf-ovningshuvud'));
+    const skala=ovning?(papper.getBoundingClientRect().width/papper.offsetWidth||1):1;
+    (ovning?noder:tvingade).forEach(el=>{
+      const ruta=el.getBoundingClientRect();
+      const pos=(ruta.top-papper.getBoundingClientRect().top)/skala-topp;
       if(pos<1) return;
       const rest=pos%brukbar;
+      const hojd=ruta.height/skala;
+      if(ovning&&!tvingade.includes(el)&&(hojd>brukbar||rest+hojd<=brukbar)) return;
       if(rest<1||brukbar-rest<1) return;
       const fyll=document.createElement('div');
       fyll.className='lr-fyll';
@@ -11107,9 +11270,77 @@ function layoutAktiveraTextredigering(papper){
   });
 }
 
+/* Samma dialog kan öppnas från verktygsraden och direkt på en uppgift.
+   Använd uppgiftens id så att en omflyttning inte skriver på fel uppgift. */
+const lrRubrikDialog=document.getElementById('lrRubrikDialog');
+const lrRubrikPlats=document.getElementById('lrRubrikPlats');
+const lrRubrikText=document.getElementById('lrRubrikText');
+function lrValdGrupp(){
+  return bladGrupper().find(g=>String(g.uppgifter[0].id)===lrRubrikPlats.value);
+}
+function lrVisaRubrik(){
+  const g=lrValdGrupp();
+  if(!g) return;
+  const x=g.uppgifter[0],text=bladDelrubrik(x);
+  lrRubrikText.value=text;
+  lrRubrikText.placeholder=DB.omr?.[x.kap]?.[x.omr]||'Till exempel Procent och förändring';
+  lrRubrikText.setCustomValidity('');
+  $('#lrRubrikTaBort').hidden=!text;
+  $('#lrRubrikSpara').textContent=text?'Spara':'Lägg till';
+}
+function lrRedigeraRubrik(i){
+  if(dokumentTyp()!=='ovning'||!state.blad.length) return;
+  const grupper=bladGrupper();
+  lrRubrikPlats.replaceChildren(...grupper.map((g,n)=>{
+    const text=bladDelrubrik(g.uppgifter[0]);
+    return new Option('Före uppgift '+(n+1)+(text?' · '+text:''),g.uppgifter[0].id);
+  }));
+  const mal=state.blad[i]||grupper.find(g=>!bladDelrubrik(g.uppgifter[0]))?.uppgifter[0]||state.blad[0];
+  lrRubrikPlats.value=mal.id;
+  lrVisaRubrik();
+  lrRubrikDialog.showModal();
+  lrRubrikText.select();
+}
+function lrSparaRubrik(text){
+  const g=lrValdGrupp();
+  lrRubrikDialog.close();
+  if(!g||dokumentTyp()!=='ovning') return;
+  const i=g.index[0];
+  bladSattDelrubrik(i,text);
+  ritaBlad();
+  const el=document.querySelector('#lrPapper .lr-pu[data-i="'+i+'"]');
+  el?.scrollIntoView({block:'nearest'});
+  (el?.querySelector('.pdf-delrubrik')||$('#lrRubrikNy')).focus({preventScroll:true});
+}
+$('#lrRubrikNy').addEventListener('click',()=>lrRedigeraRubrik());
+lrRubrikPlats.addEventListener('change',lrVisaRubrik);
+$('#lrRubrikAvbryt').addEventListener('click',()=>lrRubrikDialog.close());
+$('#lrRubrikTaBort').addEventListener('click',()=>lrSparaRubrik(''));
+lrRubrikText.addEventListener('input',()=>lrRubrikText.setCustomValidity(''));
+$('#lrRubrikForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  const text=lrRubrikText.value.replace(/\s+/g,' ').trim();
+  if(!text){
+    lrRubrikText.setCustomValidity('Skriv en rubrik.');
+    lrRubrikText.reportValidity();
+    return;
+  }
+  lrSparaRubrik(text);
+});
+$('#lrSvar').addEventListener('change',e=>{
+  const val=$('#svarsraderExport');
+  val.checked=e.target.checked;
+  val.dispatchEvent(new Event('change',{bubbles:true}));
+});
+
 function layoutRita(){
   const papper=document.getElementById('lrPapper');
   if(!papper) return;
+  const ovning=dokumentTyp()==='ovning';
+  $('#lrBladmeny').hidden=!ovning;
+  $('#lrRubrik').textContent=ovning?'Redigera övningsblad':'Redigera dokument';
+  $('#lrRubrikNy').disabled=!state.blad.length;
+  $('#lrSvar').checked=svarsraderPa();
   papper.innerHTML=bladHTML({
     facit:false,
     hjalpmedel:document.getElementById('visaHjälpmedelExport')?.checked!==false,
@@ -11148,6 +11379,25 @@ function layoutRita(){
     if(grupp.uppgifter.some(harSidbryt)&&grupp.index.at(-1)<state.blad.length-1) el.classList.add('lr-bryt');
     el.insertAdjacentHTML('beforeend',LR_HANDTAG);
     el.querySelector('.lr-handtag-grupp .lr-flytt').title='Dra för att flytta hela uppgiften';
+    if(ovning){
+      const h=el.querySelector('.pdf-delrubrik');
+      const knapp=document.createElement('button');
+      knapp.type='button';
+      knapp.className='lr-rubrikknapp';
+      knapp.textContent=h?'Ändra rubrik':'+ Delrubrik';
+      knapp.title='Delrubrik före uppgift '+el.querySelector('.pn').textContent;
+      knapp.addEventListener('click',()=>lrRedigeraRubrik(i));
+      el.querySelector('.lr-handtag-grupp').prepend(knapp);
+      if(h){
+        h.tabIndex=0;
+        h.role='button';
+        h.title='Ändra eller ta bort delrubrik';
+        h.addEventListener('click',()=>lrRedigeraRubrik(i));
+        h.addEventListener('keydown',e=>{
+          if(e.key==='Enter'||e.key===' '){e.preventDefault();lrRedigeraRubrik(i);}
+        });
+      }
+    }
     const delval=el.querySelector('[data-lr-del]');
     if(delval){
       if(dokumentTyp()!=='prov') delval.hidden=true;
@@ -11204,7 +11454,7 @@ document.getElementById('oppnaLayout')?.addEventListener('click',layoutOppna);
 document.getElementById('lrKlar')?.addEventListener('click',layoutStang);
 LR?.addEventListener('pointerdown',e=>{ if(e.target===LR) layoutStang(); });
 document.addEventListener('keydown',e=>{
-  if(e.key==='Escape'&&LR&&!LR.hidden){ e.preventDefault(); layoutStang(); }
+  if(e.key==='Escape'&&LR&&!LR.hidden&&!lrRubrikDialog.open){ e.preventDefault(); layoutStang(); }
 });
 
 document.getElementById('lrAvstand')?.addEventListener('input',e=>{
@@ -11241,7 +11491,7 @@ document.getElementById('lrPapper')?.addEventListener('click',e=>{
   }
   else if(g==='bort'){
     const index=del?[i]:grupp.index;
-    state.blad=state.blad.filter((_,j)=>!index.includes(j));
+    bladTaBort(index);
   }
   else return;
   ritaBlad();

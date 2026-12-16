@@ -18,8 +18,8 @@ test('valet Svarsrader finns i bladfoten och sparas med dokumentet', () => {
 
 test('PDF och Word använder svarsraderHTML', () => {
   assert.match(html, /function bladHTML\(\{[^}]*svarsrader=typeof svarsraderPa==='function'&&svarsraderPa\(\)\}\)/);
-  assert.match(html, /if\(svarsrader\) text=svarsraderHTML\(text,x\);/);
-  assert.match(html, /plattaListor\(svarsraderHTML\(taskHTML0,x\)\)/);
+  assert.match(html, /if\(svarsrader\) text=svarsraderHTML\(text,x,typ==='ovning'\);/);
+  assert.match(html, /plattaListor\(svarsraderHTML\(taskHTML0,x,typ==='ovning'\)\)/);
   assert.match(html, /<div class="pdf-uppgifter\$\{svarsrader\?' svarsblad':''\}">/);
 });
 
@@ -30,8 +30,18 @@ test('svarsraden ritas som en linje, inte med bakgrundsfärg (skrivs ut utan bak
   assert.doesNotMatch(ruta, /background/);
 });
 
-test('svarsrader: kursnamn och datum skrivs inte ut, och datumfältet finns inte att redigera', () => {
-  assert.match(html, /<span class="pdf-meta-course">\$\{svarsrader\?'':wordEsc\(kursMeta\)\}<\/span>/);
-  assert.match(html, /\$\{svarsrader\?'':`<span class="pdf-meta-date" data-doc-field="date">/);
-  assert.match(html, /\(svarsrader\?\[klass\]:\[AKTIV\?AKTIV\.titel:'',klass,datum\]\)/);
+test('alla övningsblad saknar kurs, datum och automatisk antalsrad i PDF och Word', () => {
+  const huvud=html.slice(html.indexOf('h=`<div class="pdf-ovningshuvud">'),html.indexOf('const rubrikHTML=g=>'));
+  assert.match(huvud,/data-doc-field="title"/);
+  assert.match(huvud,/data-doc-field="class"/);
+  assert.doesNotMatch(huvud,/datum|kursMeta|AKTIV|pdf-ovningsantal|data-doc-field="date"/);
+  const word=html.slice(html.lastIndexOf('text:titel,bold:true,size:36'),html.indexOf('const wordDelrubrik='));
+  assert.match(word,/klass\|\|totalEndast/);
+  assert.doesNotMatch(word,/AKTIV|datum|bladGrupper/);
+});
+
+test('delrubriker i Word följer med till facit och hålls ihop med nästa stycke',()=>{
+  assert.equal((html.match(/wordDelrubrik\(i\);/g)||[]).length,2);
+  assert.match(html,/const text=typ==='ovning'&&bladDelrubrik\(wordLista\[i\]\)/);
+  assert.match(html,/keepNext:true,keepLines:true/);
 });

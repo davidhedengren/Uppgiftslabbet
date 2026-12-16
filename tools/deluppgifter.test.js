@@ -29,6 +29,7 @@ function setup(){
     $:()=>({value:'Prov',checked:false}),sparLasaAlla:()=>[],sparInstallningar:()=>({}),AKTIV_SPAR_ID:null,
     dokumentOmraden:()=>[]});
   load(c,html,['sparSnapshotUppgift','bladDelbokstav','bladGrupper','bladGemensamInstruktion','bladNumrering',
+    'bladDelrubrik','bladSattDelrubrik','bladTaBort',
     'bladNormaliseraGrupper','bladSlappUppgift','bladSeparera','bladFlytta','bladOrdna',
     'bladOrdnaDelar','bladFlyttaGrupp','bladSattProvdel',
     'sparByggDokument','sparUppgifterUrDokument','analysNiva','analysPoangSumma','analysDelar','byggAnalysOverforing']);
@@ -235,4 +236,24 @@ test('Till analys hämtar valt sparat dokument när en annan kurs har samma uppg
   assert.deepEqual(plain(c.state.blad),före);
   assert.equal(c.window.location.href,'/analys/?from=uppgiftslabbet');
   assert.doesNotMatch(html,/<button[^>]+id="tillAnalys"/);
+});
+
+test('delrubriken följer gruppen, sparas och påverkar inte originalen',async()=>{
+  const c=setup(),bank=plain(c.DB.bank);
+  await c.bladSlappUppgift('b','a');
+  c.bladSattDelrubrik(0,'Huvudräkning');
+  c.bladOrdnaDelar([1,0]);
+  c.bladNormaliseraGrupper();
+  assert.equal(c.bladDelrubrik(c.state.blad[0]),'Huvudräkning');
+  assert.equal(c.bladDelrubrik(c.state.blad[1]),'');
+  c.bladFlyttaGrupp(0,1);
+  c.state.blad=c.sparUppgifterUrDokument(c.sparByggDokument('Test'));
+  assert.equal(c.bladDelrubrik(c.state.blad[1]),'Huvudräkning');
+  c.bladTaBort([1]);
+  c.bladNormaliseraGrupper();
+  assert.equal(c.bladDelrubrik(c.state.blad[1]),'Huvudräkning');
+  c.bladSattDelrubrik(0,'Enheter');
+  c.bladTaBort([0]);
+  assert.equal(c.bladDelrubrik(c.state.blad[0]),'Huvudräkning');
+  assert.deepEqual(plain(c.DB.bank),bank);
 });

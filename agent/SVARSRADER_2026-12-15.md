@@ -1,5 +1,19 @@
 # Svarsrader på övningsblad, 2026-12-15
 
+## Uppdatering 2026-12-16 · Delrubriker och utskrift
+
+I **Redigera övningsblad** kan läraren nu välja **Delrubrik**, ange före vilken uppgift rubriken ska stå och skriva sin text. Det finns också en knapp på varje huvuduppgift. Klicka på en rubrik för att ändra eller ta bort den. En rubrik ger varken uppgiftsnummer eller poäng.
+
+Rubriken sparas som `_delrubrik` på dokumentets kopia av den första uppgiften i avsnittet. Om uppgiften flyttas följer rubriken med. Om den tas bort går rubriken vidare till nästa uppgift om denna saknar egen rubrik. En grupp med deluppgifter har bara en rubrik. PDF, Word och facit visar samma avsnitt. Prov använder fortsatt sina provdelar.
+
+Övningsbladets huvud visar titel och eventuell klass. Kurs, datum och automatiskt antal uppgifter skrivs inte ut. Antalet finns kvar i redigeringsvyn och den valfria totalpoängen kan fortfarande visas. **Svarsrader** kan ändras både där och i bladfoten. Korta delfrågor i egna stycken får en linje bredvid frågan när de ryms. Längre frågor får linjen under texten och förklaringar får två skrivlinjer. I 2.716 ger svarsläget plats att fylla i tabellen direkt. Utan svarsrader är uppgiftens instruktion och frågetecken kvar.
+
+I PDF används A4, diskreta heldragna skiljelinjer och 48 mm svarslinjer i normalläget. Word använder tabblägen och skrivlinjer. Sidbrytningar kan skilja sig mellan programmen. I redigeringsläget uppskattas sidbrytningar för hela uppgifter som ryms på en sida.
+
+Kontrollerna omfattade 40 tester för dokument, grupper, val och export samt webbläsartester för matematik och fysik. I Chromium gav samma prov med facit, med och utan svarsrader, 11 visuellt identiska sidor före och efter ändringen. DOCX kontrollerades genom att läsa rubriker, ordning, tabblägen och facit i den exporterade filen.
+
+## Ursprunglig utformning 2026-12-15
+
 Läraren ville kunna skriva ut traditionella övningsblad där eleven bara fyller i svaret. Bladen är främst
 för Ma1a och för svaga elever som inte tycker om matte, men valet ska gå att använda i alla kurser. Eleverna
 skriver på papper. Bladet ska vara luftigt och kännas som ett riktigt övningsblad.

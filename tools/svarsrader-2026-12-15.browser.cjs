@@ -32,7 +32,7 @@ async function kurs(browser, port, id, fn, arg) {
 
 srv.listen(0, async () => {
   const port = srv.address().port;
-  const browser = await chromium.launch();
+  const browser = await chromium.launch({executablePath:process.env.CHROMIUM || undefined});
   try {
     /* Matematik 1: rätt antal svar, enheter och placering. */
     const ma1 = await kurs(browser, port, 'ma1', () => {
@@ -49,7 +49,7 @@ srv.listen(0, async () => {
       };
       const fel = [];
       let n = 0;
-      for (const q of DB.bank) { try { svarsraderHTML(uppgiftsText(q), q); n++; } catch (e) { fel.push(q.id); } }
+      for (const q of DB.bank) { try { svarsraderHTML(uppgiftsText(q), q); svarsraderHTML(uppgiftsText(q), q, true); n++; } catch (e) { fel.push(q.id); } }
       document.getElementById('svarsraderExport').checked = false;
       state.blad = ['0.02', '0.105'].map(x);
       const utan = bladHTML({ facit: false, typ: 'ovning' });
@@ -91,6 +91,40 @@ srv.listen(0, async () => {
     // Utan valet: inget ändras i bladet.
     assert.equal(ma1.utan, false);
     assert.deepEqual(ma1.med, [true, true, 7]);
+
+    const blad=await kurs(browser,port,'ma1',()=>{
+      const klick=id=>document.getElementById(id).click();
+      document.getElementById('bladTyp').value='ovning';
+      document.getElementById('bDatum').value='2026-11-11';
+      state.blad=['2.713','2.716','0.37'].map(id=>DB.bank.find(x=>x.id===id));
+      layoutOppna();
+      klick('lrRubrikNy');
+      const namn='Funktioner <img src=x> & grafer';
+      document.getElementById('lrRubrikText').value=namn;
+      klick('lrRubrikSpara');
+      const rot=document.getElementById('lrPapper');
+      const h=rot.querySelector('h2.pdf-delrubrik');
+      const rubrik=h.textContent===namn&&!h.querySelector('img');
+      const rent=!rot.querySelector('[data-doc-field="date"],.pdf-ovningsmeta,.pdf-ovningsantal');
+      if(!document.getElementById('lrSvar').checked) klick('lrSvar');
+      const sparat=sparByggDokument('Test');
+      state.blad=sparUppgifterUrDokument(sparat);
+      const html=document.createElement('div');
+      html.innerHTML=bladHTML({facit:true,typ:'ovning'});
+      const antal=selector=>html.querySelectorAll(selector).length;
+      const resultat={rubrik,rent,sparat:sparat.settings.answerLines,delar:antal('.pdf-delrubrik'),
+        inline:antal('.svarsrad-rad'),skriv:antal('.svarsrad-skriv'),svar:antal('.svar'),
+        nummer:[...html.querySelectorAll('.pn')].map(e=>e.textContent),
+        original:DB.bank.some(q=>q._delrubrik)};
+      const prov=bladHTML({facit:true,typ:'prov'});
+      resultat.prov=prov.includes('pdf-provdatum')&&!prov.includes('pdf-delrubrik')&&prov.includes('november');
+      rot.querySelector('.pdf-delrubrik').click();
+      klick('lrRubrikTaBort');
+      resultat.borta=!rot.querySelector('.pdf-delrubrik')&&state.blad.length===3;
+      return resultat;
+    });
+    assert.deepEqual(blad,{rubrik:true,rent:true,sparat:true,delar:2,inline:2,skriv:2,svar:2,
+      nummer:['1.','2.','3.'],original:false,prov:true,borta:true});
 
     /* Fysik 1: delar i <ol>, där bokstäverna kommer från stilmallen. */
     const fy1 = await kurs(browser, port, 'fysik1', () => {
