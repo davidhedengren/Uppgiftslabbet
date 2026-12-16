@@ -178,6 +178,9 @@ Ställ dem när fasen kräver svaret, och skriv in svaret här med datum.
 
 ## Lägestabell
 
+För fas 4 finns en [överlämning om pedagogiska förklaringar utan AI i elevpasset](KVALITETSLYFT_ATERKOPPLING_UTAN_AI.md).
+Läs den innan nästa område påbörjas. Där finns även förslag för talsvar och fritext.
+
 | Fas | Läge | Senast | Nästa steg |
 |---|---|---|---|
 | 1 Variantnyckel och kvalitetskontroll | klar (2026-12-16, Claude Code/Opus 5.5): variantnyckel, mallserielista, kontroller och pilotprov (`agent/KVALITETSLYFT_PILOT_2026-12-16.md`) | 2026-12-16 | – (orimliga storlekar i modeller byggdes inte som kontroll; läses för hand i fas 5, se `agent/KVALITETSLYFT_FAS1_2026-12-16.md`) |
@@ -203,6 +206,7 @@ Bilderna visar dagens vy bredvid förslaget. Lokala tester av Uppgiftslabbet e86
 
 | Datum | Session/fas | Vad gjordes | Filer |
 |---|---|---|---|
+| 2026-12-16 | Överlämning och kontroll, fas 2 och 4 | Kontrollerade Uppgiftslabbet dc49144 och Kunskapsgymmet 7848934. 44 automatiska tester godkända, webbläsarkontroller av 94 Fy1-kort, värdetabeller och åtta träddiagram på mobil och dator. Vid nästa genomgång bör kommentarer för valt felsvar och rätt svar läsas tillsammans (Fy1 8.5c). I Ma1a 2.716 behöver elevvyn en enda instruktion om att fylla i tabellen direkt. Inga bank- eller kodändringar. | [Överlämning](KVALITETSLYFT_ATERKOPPLING_UTAN_AI.md) |
 | 2026-12-16 | planering | Pilotprov lagt sist i fas 1: KPI-serien Ma1 3.459–3.463 och dammserien Ma3c 3.877, 3.888, 3.971, 3.980, 3.1055 (användarbeslut). | `agent/KVALITETSLYFT_2026-12-16.md` |
 | 2026-12-16 | planering | Fyra skärmbilder från användarens förslagssida sparade och beskrivna under Skärmbilder. | `granskning/2026-12-16/*.png` |
 | 2026-12-16 | fas 1 | Variantnyckel (`tools/variantnyckel.js`, räknas ur texten, sparas inte i bankerna), mallserielista (`tools/bygg-mallserier.js`: användarens metod ger exakt 61 grupper/203 uppgifter på e864629 och i dag; nyckeln 65/219; 312 kortserier), lista över generisk återkoppling (73 Fy1-kort/150 alternativ med ”Pröva sambandet …”, som användaren räknade). Validatorn flaggar `TEMPLATE_SERIES` (65), `REPEATED_OPENING` (29), `GENERIC_FEEDBACK`, `MISSING_FEEDBACK` (bara INFO). Krav på att läsa 10–15 närliggande uppgifter i SPRAKOMSKRIVNING och KVALITETSKONTROLL. Inga uppgifter ändrade. | `agent/KVALITETSLYFT_FAS1_2026-12-16.md`, `tools/variantnyckel*.js`, `tools/bygg-mallserier.js`, `tools/granska-uppgifter*.js`, `granskning/2026-12-16/mallserier.*`, `aterkoppling.*` |
