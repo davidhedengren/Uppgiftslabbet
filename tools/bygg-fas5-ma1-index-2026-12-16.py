@@ -1,4 +1,4 @@
-r"""Kvalitetslyftet fas 5, Ma1a (2026-12-16): område `index` (Index, 51 uppgifter).
+r"""Kvalitetslyftet fas 5, Ma1a (2026-12-16): område `index` (Index, 52 uppgifter).
 
 Brister:
 - 18 uppgifter hade mallfacit utan rubriker för uppgiften: ”Index: värde/basvärde = index/100” följt av en enda
@@ -16,7 +16,7 @@ både 87 och 86,96 godtas). 3.76 har rättSvar 307,2 i stället för texten ”3
 frågar med hur många procent köpkraften har minskat (det visas efter b), i stället för ”förändrats”, där eleven inte vet
 om svaret ska vara negativt.
 
-Lämnat: pilotuppgifterna 3.459–3.463 (gjorda i pilotprovet) och 3.27.
+Lämnat: pilotuppgifterna 3.459–3.463 (gjorda i pilotprovet).
 
 Logg: agent/KVALITETSLYFT_FAS5_MA1_2026-12-16.md. Test: tools/kvalitetslyft-fas5-ma1-2026-12-16.test.js.
 
@@ -430,6 +430,25 @@ def u_3_109(g):
                      p('Lönen år 2000 gånger 1,25 ska bli lönen år 2010.')),
                   li('Dela med 1,25', mt(r'\frac{33\,333}{1{,}25}\approx26\,667'),
                      p('Räkna med hela kvoten 42 000/1,26 och avrunda först på slutet.'))], 'Cirka 26 667 kr')
+
+
+def u_3_234(g):
+    har(g, 'En vara kostar 240 kr ett år och har då index 120.')
+    lika(120 * Fr(204, 240), 102)
+    return enkel([li('Priset har ändrats med faktorn 204/240', mt(r'\frac{204}{240}=0{,}85')),
+                  li('Indexet ändras med samma faktor', mt(r'120\cdot0{,}85=102'),
+                     p('Basårets pris behövs inte. Priset sjönk med 15 %, och då sjunker indexet också med 15 %.'))],
+                 'Index 102', 'Med vilken faktor har priset ändrats? Indexet ändras lika mycket.',
+                 'Ett paket blöjor kostar 240 kr ett år, och ett prisindex för paketet är då 120. Ett senare år kostar '
+                 'paketet 204 kr. Vilket index har paketet det året?')
+
+
+def u_3_27(g):
+    har(g, 'Vilka indextal behöver du känna till?')
+    return enkel([li('Priset ändras lika mycket som indexet mellan 2008 och 2024',
+                     mt(r'\text{pris 2024}=\text{pris 2008}\cdot\frac{\text{index 2024}}{\text{index 2008}}'),
+                     p('Basårets index behövs inte, eftersom bara kvoten mellan de två åren används.'))],
+                 'Indextalen för 2008 och 2024.')
 
 
 # ================================================================== byta basår (nivå 3–4)

@@ -153,8 +153,8 @@ Kontroller:
 
 ## Index (2026-12-16)
 
-Skript: `tools/bygg-fas5-ma1-index-2026-12-16.py`, 45 av 51 uppgifter. Lämnade: pilotuppgifterna 3.459–3.463 och
-3.27 (bra text och lösning).
+Skript: `tools/bygg-fas5-ma1-index-2026-12-16.py`, 47 av 52 uppgifter. Lämnade: pilotuppgifterna 3.459–3.463.
+3.234 (blöjpaket) och 3.27 lades till i en andra körning; 3.27 hade en lösning utan rubrik.
 
 Brister och åtgärder:
 - 18 uppgifter hade mallfacit utan rubriker för uppgiften: ”Index: värde/basvärde = index/100”, ”Jämför två index med

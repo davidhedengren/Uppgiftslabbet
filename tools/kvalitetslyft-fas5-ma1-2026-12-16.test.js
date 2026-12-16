@@ -139,4 +139,6 @@ test('index: inga mallfacit eller kloner, egna sammanhang och rätt svar', () =>
   nara(id('3.76').rättSvar, 307.2);
   assert.match(id('3.73').spelDelar[2].t, /köpkraften minskat\?/);
   assert.match(id('3.73').t, /köpkraften förändrats\?/);
+  assert.match(id('3.27').s, /facit-rubrik/);
+  nara(id('3.234').rättSvar, 102);
 });
