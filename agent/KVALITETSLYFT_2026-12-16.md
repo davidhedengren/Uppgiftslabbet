@@ -173,7 +173,7 @@ Ställ dem när fasen kräver svaret, och skriv in svaret här med datum.
 1. Ska nya funktioner i Kunskapsgymmet (fas 2 och 3) först ligga bakom en inställning som användaren provar på ett
    lärarkonto? (Förslag: ja.) **Svar 2026-12-16: nej, direkt för alla.** Rättningen ändras inte, och ändringarna kontrolleras
    med tester och skärmbilder före push.
-2. Vilka kurser och områden undervisas nu? De går först i fas 4 och 5. (Gissning: Ma1a och Fy1.)
+2. Vilka kurser och områden undervisas nu? De går först i fas 4 och 5. (Gissning: Ma1a och Fy1.) **Svar 2026-12-16: Ma1a, Ma3c och Fy1.** Ta dem i den ordningen efter lärarens planering (`CLAUDE.md`, Kurser och planeringar), och i fas 4 och 5 i olika banker om två sessioner arbetar samtidigt.
 3. Skärmbilderna från granskningen: mottagna och sparade 2026-12-16 (se Skärmbilder). Listorna (61 grupper, 73 elevkort) finns bara som CSV i användarens verktyg. Framtagna på nytt i fas 1 med samma metod och samma resultat: `granskning/2026-12-16/mallserier.md` och `aterkoppling.md`.
 
 ## Lägestabell
@@ -183,8 +183,8 @@ Ställ dem när fasen kräver svaret, och skriv in svaret här med datum.
 | 1 Variantnyckel och kvalitetskontroll | klar (2026-12-16, Claude Code/Opus 5.5): variantnyckel, mallserielista, kontroller och pilotprov (`agent/KVALITETSLYFT_PILOT_2026-12-16.md`) | 2026-12-16 | – (orimliga storlekar i modeller byggdes inte som kontroll; läses för hand i fas 5, se `agent/KVALITETSLYFT_FAS1_2026-12-16.md`) |
 | 2 Svarsfält och mobilvy i Kunskapsgymmet | påbörjad: värdetabeller, enhet, teckenrad och mobiltopp klara (`agent/KVALITETSLYFT_FAS2_SVARSFALT_2026-12-16.md`) | 2026-12-16 | Svar i vanliga figurer (punkt i koordinatsystem, tallinje); sedan hela passet på mobil (graf före tabell, fällbar facitrad) |
 | 3 Slumpning | ej påbörjad | – | Kopiera `tools/variantnyckel.js` till Kunskapsgymmet; gör om simuleringen före och efter |
-| 4 Pedagogisk återkoppling | ej påbörjad | – | Underlag: `granskning/2026-12-16/aterkoppling.md` (73 Fy1-kort med ”Pröva sambandet …”); ställ öppen fråga 2 |
-| 5 Redaktionell granskning | påbörjad (Ma3c) | 2026-12-16 | Ma3c tangent_sekant och gransvarde klara (`agent/SPRAK_TOPPKLASS_2026-12-16.md`); nästa Ma3c-område i planeringens ordning. Följ lärdomarna från pilotprovet (`agent/KVALITETSLYFT_PILOT_2026-12-16.md`) |
+| 4 Pedagogisk återkoppling | ej påbörjad | – | Börja i Fy1 (`granskning/2026-12-16/aterkoppling.md`: 73 kort med ”Pröva sambandet …”, flest i kopplingar, nuklider, kärnreaktioner och sönderfall), sedan Ma1a och Ma3c (öppen fråga 2 besvarad) |
+| 5 Redaktionell granskning | påbörjad (Ma3c) | 2026-12-16 | Ma3c tangent_sekant och gransvarde klara (`agent/SPRAK_TOPPKLASS_2026-12-16.md`); nästa Ma3c-område i planeringens ordning. Följ lärdomarna från pilotprovet (`agent/KVALITETSLYFT_PILOT_2026-12-16.md`). Kurser först: Ma1a, Ma3c och Fy1 (öppen fråga 2) |
 | 6 Uppgiftslabbets arbetsflöde och mobilvy | ej påbörjad | – | – |
 
 ## Skärmbilder
@@ -211,3 +211,4 @@ Bilderna visar dagens vy bredvid förslaget. Lokala tester av Uppgiftslabbet e86
 | 2026-12-16 | fas 5 (språksession) | Mallkloner i Ma3c sammanslagna efter användarens godkännande: 1.1071, 1.1072, 1.1074, 1.1076, 1.1077, 1.106, 1.109, 1.112, 1.115, 3.03, 1.488 borttagna; 1.1073 figur, 1.1075 sammanhang, 1.103 a)–c). Nästa: kontinuitet (dubbletter 1.133/1.260/1.278 och 1.118/1.157/3.39 väntar på beslut). | `tools/bygg-ma3-mallkloner-2026-12-16.py`, `agent/SPRAK_TOPPKLASS_2026-12-16.md` |
 | 2026-12-16 | fas 2 (Claude Opus 5.5) | Kunskapsgymmet b4ac50b: svar direkt i värdetabeller (49 kort, koppling via etiketterna, rättningen oförändrad), enheten en gång efter rutan (Ma1 2.550 b), teckenrad efter svarsformat med ”Fler tecken”, XP-mätaren i mobilens topprad (uppgiften 144 px ned i stället för 235). Öppen fråga 1 besvarad: direkt för alla. | `agent/KVALITETSLYFT_FAS2_SVARSFALT_2026-12-16.md`, `kunskapsgymmet/index.html`, `kunskapsgymmet/tools/kvalitetslyft-svarsfalt-2026-12-16.browser.cjs`, `granskning/2026-12-16/fas2/` |
 | 2026-12-16 | fas 1, pilotprov | Ma1 3.459–3.463 (KPI: framåt, baklänges, Alis påstående, jämföra med KPI-priset, penningvärde) och Ma3c 3.877, 3.888, 3.971, 3.980, 3.1055 (dammen: sex eller tolv timmar i cm/h och mm/h i stället för ett dygn som gav 28,8 m; teckenbyte, intervall, graf, klockslag, Kalles påstående) omgjorda för hand. Id:n bevarade, alla E och träningsnivå 2. Mallserier 61/203 → 59/193. Fas 1 klar. | `tools/bygg-pilot-kpi-damm-2026-12-16.py`, `tools/kvalitetslyft-pilot-2026-12-16.test.js`, `agent/KVALITETSLYFT_PILOT_2026-12-16.md`, `uppgifterma1.js`, `uppgiftermato1.js`, `granskning/2026-12-16/mallserier.*` |
+| 2026-12-16 | planering | Öppen fråga 2 besvarad: Ma1a, Ma3c och Fy1 undervisas nu och går först i fas 4 och 5. Lägestabellen uppdaterad. | `agent/KVALITETSLYFT_2026-12-16.md` |
