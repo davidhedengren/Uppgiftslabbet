@@ -1,8 +1,9 @@
 'use strict';
 /*
- * Kvalitetslyftet fas 4 (2026-12-16): handskriven återkoppling i 75 Fy1-kort, i två omgångar: kopplingar, kretsar och
- * nuklider (33) samt kärnfysikens övriga områden (42). Bygg: tools/bygg-fy1-aterkoppling-2026-12-16.py och
- * tools/bygg-fy1-aterkoppling-karnfysik-2026-12-16.py. Logg: agent/KVALITETSLYFT_FAS4_FY1_2026-12-16.md.
+ * Kvalitetslyftet fas 4 (2026-12-16): handskriven återkoppling i 96 Fy1-kort, i tre omgångar: kopplingar, kretsar och
+ * nuklider (33), kärnfysikens övriga områden (42) och de sista korten med generiska kommentarer (21). Bygg:
+ * tools/bygg-fy1-aterkoppling-2026-12-16.py, tools/bygg-fy1-aterkoppling-karnfysik-2026-12-16.py och
+ * tools/bygg-fy1-aterkoppling-ovriga-2026-12-16.py. Logg: agent/KVALITETSLYFT_FAS4_FY1_2026-12-16.md.
  * Webbläsarkontroll: tools/kvalitetslyft-fas4-fy1-2026-12-16.browser.cjs.
  */
 const { test } = require('node:test');
@@ -95,7 +96,47 @@ const RATT = {
   '9.92c': ["Strålningen koncentreras till tumören och frisk vävnad kan återhämta sig mellan behandlingarna."],
   '8.2a': ["Batteriets inre resistans begränsar också strömmen."],
   '9.55a': ["En träskål från 1600-talet."],
+  /* Tredje omgången (tools/bygg-fy1-aterkoppling-ovriga-2026-12-16.py): alla kommentarer omskrivna. */
+  '8.21a': ['Kulorna stöter bort varandra.'],
+  '8.23a': ['Kulorna dras mot varandra.'],
+  '8.24a': ['Kulorna stöter bort varandra.'],
+  '8.57a': ['Kulorna stöter bort varandra.'],
+  '8.74a': ['Kulorna stöter bort varandra.'],
+  '8.159b': ['Kulorna stöter bort varandra.'],
+  '8.67c': ['Kulorna stöter bort varandra.'],
+  '8.144b': ['40 mA, från A till B.'],
+  '8.150c': ['20 mA, från A till B.'],
+  '8.151a': ['Den stiger med 9,0 V.'],
+  '8.151b': ['Den sjunker.'],
+  '8.814': ['B och D'],
+  '7.11': ['Järn leder värme från handen snabbare än trä.'],
+  '7.125': ['Aluminium'],
+  '7.126': ['Termisk jämvikt'],
+  '7.128': ['Genom strålning'],
 };
+
+/* Tredje omgången, ”Det är tvärtom.”: bara den generiska kommentaren och ”Rätt.” är omskrivna (≥ 60 tecken); övriga
+ * kommentarer var redan skrivna för svaret och står kvar. Kort-id → [rätt alternativ, omskrivna alternativ]. */
+const TVARTOM = {
+  '2.345': ['Medelfarten är 5,0 m/s och medelhastigheten är 0.', ['Medelfarten är 0 och medelhastigheten är 5,0 m/s.']],
+  '4.469': ['Massan är densamma, tyngden blir mindre.', ['Massan blir mindre, tyngden är densamma.']],
+  '4.1052': ['Massan är densamma men tyngden blir mindre',
+    ['Massan blir mindre men tyngden är densamma', 'Massan är densamma men tyngden blir mindre']],
+  '5.725': ['Rörelsemängden bevaras men rörelseenergin minskar',
+    ['Rörelsemängden bevaras men rörelseenergin minskar', 'Rörelseenergin bevaras men rörelsemängden minskar']],
+  '9.548': ['Betastrålningen minskar kraftigt, men gammastrålningen nästan inte',
+    ['Gammastrålningen stoppas helt, men betastrålningen ändras inte', 'Betastrålningen minskar kraftigt, men gammastrålningen nästan inte']],
+};
+
+/* Kort som rättas bara på alternativens ratt-flagga, utan rättSvar (och delkort utan svarstyp). */
+const UTAN_RATTSVAR = new Set(['8.144b', '8.150c', '8.151a', '8.151b', '8.814', '7.11', '7.125', '7.126', '7.128',
+  '2.345', '4.469', '4.1052', '5.725', '9.548']);
+const UTAN_SVARSTYP = new Set(['8.144b', '8.150c', '8.151a', '8.151b']);
+const rattSvarOk = (kid, d, ratt) => {
+  if (UTAN_RATTSVAR.has(kid)) assert.equal(d.rättSvar ?? null, null, kid);
+  else assert.equal(d.rättSvar, ratt, kid);
+};
+const svarstypOk = (kid, d) => assert.equal(d.svarstyp, UTAN_SVARSTYP.has(kid) ? undefined : 'alternativ', kid);
 
 function kort(kid) {
   const hel = BANK.find((x) => x.id === kid);
@@ -108,12 +149,12 @@ function kort(kid) {
   return { q, d };
 }
 
-test('75 kort: varje alternativ har en egen kommentar, ingen är generisk', () => {
-  assert.equal(Object.keys(RATT).length, 75);
+test('91 kort: varje alternativ har en egen kommentar, ingen är generisk', () => {
+  assert.equal(Object.keys(RATT).length, 91);
   const alla = new Set();
   for (const kid of Object.keys(RATT)) {
     const { d } = kort(kid);
-    assert.equal(d.svarstyp, 'alternativ', kid);
+    svarstypOk(kid, d);
     for (const a of d.alternativ) {
       const k = ren(a.kommentar);
       assert.ok(k.length >= 60, `${kid}: för kort kommentar till ”${a.txt}”`);
@@ -125,12 +166,26 @@ test('75 kort: varje alternativ har en egen kommentar, ingen är generisk', () =
   }
 });
 
+test('5 kort med ”Det är tvärtom.”: omskrivna kommentarer är skrivna för svaret, inget alternativ saknar kommentar', () => {
+  for (const [kid, [ratt, omskrivna]] of Object.entries(TVARTOM)) {
+    const { d } = kort(kid);
+    svarstypOk(kid, d);
+    assert.deepEqual(d.alternativ.filter((a) => a.ratt).map((a) => a.txt), [ratt], kid);
+    rattSvarOk(kid, d, ratt);
+    for (const a of d.alternativ) {
+      const k = ren(a.kommentar);
+      assert.ok(k.length >= (omskrivna.includes(a.txt) ? 60 : 15), `${kid}: ”${a.txt}”`);
+      assert.doesNotMatch(k, GENERISK, `${kid}: ${a.txt}`);
+    }
+  }
+});
+
 test('rättningen är oförändrad: samma rätta alternativ och samma antal alternativ', () => {
   for (const [kid, ratt] of Object.entries(RATT)) {
     const { d } = kort(kid);
     assert.deepEqual(d.alternativ.filter((a) => a.ratt).map((a) => a.txt).sort(), ratt.slice().sort(), kid);
     assert.ok(d.alternativ.length >= 3, kid);
-    if (ratt.length === 1) assert.equal(d.rättSvar, ratt[0], kid);
+    if (ratt.length === 1) rattSvarOk(kid, d, ratt[0]);
   }
 });
 
@@ -158,10 +213,17 @@ test('ingen kommentar avslöjar ett tal ur en annan dels svar som inte redan st�
   }
 });
 
-test('Fy1 har inga ”Pröva sambandet …” eller ”Se förklaringen i facit.” kvar', () => {
+test('Fy1 har inga generiska kommentarer eller alternativ utan kommentar kvar', () => {
   const s = JSON.stringify(BANK);
   assert.doesNotMatch(s, /Pröva sambandet för de givna villkoren/);
   assert.doesNotMatch(s, /"kommentar":"Se förklaringen i facit\.?"/);
+  assert.doesNotMatch(s, /"kommentar":"(Jämför med förklaringen i facit|Det är tvärtom|Kontrollera laddningarnas tecken|Följ potentialskillnaden och använd de givna värdena)\.?"/);
+  for (const q of BANK) {
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      if (!Array.isArray(d.alternativ)) continue;
+      for (const a of d.alternativ) if (!a.ratt) assert.ok(ren(a.kommentar), `${q.id}${d === q ? '' : d.etikett}: ”${a.txt}” saknar kommentar`);
+    }
+  }
 });
 
 test('kommentarerna utgår från tankefelet i just det svaret (stickprov)', () => {
@@ -180,4 +242,12 @@ test('kommentarerna utgår från tankefelet i just det svaret (stickprov)', () =
   assert.match(k('9.47d', 'Beta-minus.'), /9 protoner och 6 neutroner/);
   assert.match(k('9.91c', 'Endast att byta dosenhet från mSv till µSv.'), /1 000 µSv/);
   assert.match(k('9.56c', 'Transporten blir svårare och aktiviteten minskar snabbare i patienten.'), /vänt på/);
+  assert.match(k('8.23a', 'Kulorna stöter bort varandra.'), /−5,0 nC/);
+  assert.match(k('8.144b', '20 mA, från A till B.'), /7,5 − \(−2,5\)/);
+  assert.match(k('8.150c', '48 mA, från A till B.'), /jordpunkten/);
+  assert.match(k('8.814', 'A och B'), /samma belopp men olika tecken/);
+  assert.match(k('7.125', 'Vatten'), /minsta temperaturökningen/);
+  assert.match(k('7.128', 'Genom värmeledning'), /tomrum/);
+  assert.match(k('4.469', 'Massan blir mindre, tyngden är densamma.'), /bytt plats/);
+  assert.match(k('9.548', 'Gammastrålningen stoppas helt, men betastrålningen ändras inte'), /bytt plats/);
 });

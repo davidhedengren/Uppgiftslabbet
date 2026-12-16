@@ -12,7 +12,7 @@ Kunskapsgymmet visar (`spel` inte `false`, delkort för sig). Generiska kommenta
 | Ma3c | 0 | 0 | 0 | 15 |
 | Ma4 | 0 | 0 | 0 | 15 |
 | Ma5 | 0 | 0 | 0 | 30 |
-| Fy1 | 20 | 30 | 73 | 3 |
+| Fy1 | 0 | 0 | 66 | 0 |
 | Fy2 | 4 | 12 | 0 | 17 |
 | AI1 | 0 | 0 | 0 | 0 |
 
@@ -83,12 +83,6 @@ Kunskapsgymmet visar (`spel` inte `false`, delkort för sig). Generiska kommenta
 |---|---|---:|---:|---:|---|
 | `arkimedes` | 6.722 | 0 | 1 | 0 | Rätt. |
 | `at_diagram` | 3.737 | 0 | 1 | 0 | Rätt. |
-| `coulomb` | 8.21a | 1 | 0 | 0 | Kontrollera laddningarnas tecken. |
-| `coulomb` | 8.23a | 1 | 0 | 0 | Kontrollera laddningarnas tecken. |
-| `coulomb` | 8.24a | 1 | 0 | 0 | Kontrollera laddningarnas tecken. |
-| `coulomb` | 8.57a | 1 | 0 | 0 | Kontrollera laddningarnas tecken. |
-| `coulomb` | 8.74a | 1 | 0 | 0 | Kontrollera laddningarnas tecken. |
-| `coulomb` | 8.159b | 1 | 0 | 0 | Kontrollera laddningarnas tecken. |
 | `em_stralning` | 9.473 | 0 | 1 | 0 | Rätt. |
 | `em_stralning` | 9.474 | 0 | 1 | 0 | Rätt. |
 | `em_stralning` | 9.479 | 0 | 1 | 0 | Rätt. |
@@ -116,8 +110,6 @@ Kunskapsgymmet visar (`spel` inte `false`, delkort för sig). Generiska kommenta
 | `karnreaktioner` | 9.516 | 0 | 1 | 0 | Rätt. |
 | `karnreaktioner` | 9.520 | 0 | 1 | 0 | Rätt. |
 | `karnreaktioner` | 9.522 | 0 | 1 | 0 | Rätt. |
-| `kollisioner` | 5.725 | 1 | 1 | 0 | Rätt. / Det är tvärtom. |
-| `laddning` | 8.67c | 1 | 0 | 0 | Kontrollera laddningarnas tecken. |
 | `laddning` | 8.652 | 0 | 1 | 0 | Rätt. |
 | `laddning` | 8.654 | 0 | 1 | 0 | Rätt. |
 | `laddning` | 8.842 | 0 | 1 | 0 | Rätt. |
@@ -126,7 +118,6 @@ Kunskapsgymmet visar (`spel` inte `false`, delkort för sig). Generiska kommenta
 | `laddning` | 8.851 | 0 | 1 | 0 | Rätt. |
 | `lutande_plan` | 4.1193 | 0 | 1 | 0 | Rätt. |
 | `lutande_plan` | 4.1194 | 0 | 1 | 0 | Rätt. |
-| `medelhastighet` | 2.345 | 1 | 0 | 0 | Det är tvärtom. |
 | `medicinska_metoder` | 9.506 | 0 | 1 | 0 | Rätt. |
 | `medicinska_metoder` | 9.507 | 0 | 1 | 0 | Rätt. |
 | `medicinska_metoder` | 9.510 | 0 | 1 | 0 | Rätt. |
@@ -138,11 +129,6 @@ Kunskapsgymmet visar (`spel` inte `false`, delkort för sig). Generiska kommenta
 | `newton3` | 4.895 | 0 | 1 | 0 | Rätt. |
 | `normalkraft` | 4.1102 | 0 | 1 | 0 | Rätt. |
 | `parallellkoppling` | 8.646 | 0 | 1 | 0 | Rätt. |
-| `potential` | 8.144b | 3 | 0 | 0 | Följ potentialskillnaden och använd de givna värdena. |
-| `potential` | 8.150c | 3 | 0 | 0 | Följ potentialskillnaden och använd de givna värdena. |
-| `potential` | 8.151a | 2 | 0 | 0 | Följ potentialskillnaden och använd de givna värdena. |
-| `potential` | 8.151b | 2 | 0 | 0 | Följ potentialskillnaden och använd de givna värdena. |
-| `potential` | 8.814 | 0 | 0 | 3 |  |
 | `rorelseenergi` | 5.704 | 0 | 1 | 0 | Rätt. |
 | `rorelseenergi` | 5.707 | 0 | 1 | 0 | Rätt. |
 | `rorelsemangd` | 5.806 | 0 | 1 | 0 | Rätt. |
@@ -158,15 +144,8 @@ Kunskapsgymmet visar (`spel` inte `false`, delkort för sig). Generiska kommenta
 | `stralning_materia` | 9.488 | 0 | 1 | 0 | Rätt. |
 | `stralning_materia` | 9.489 | 0 | 1 | 0 | Rätt. |
 | `stralning_materia` | 9.490 | 0 | 1 | 0 | Rätt. |
-| `stralning_materia` | 9.548 | 1 | 1 | 0 | Det är tvärtom. / Rätt. |
 | `tryck` | 6.744 | 0 | 1 | 0 | Rätt. |
-| `tyngdkraft` | 4.469 | 1 | 0 | 0 | Det är tvärtom. |
 | `tyngdkraft` | 4.889 | 0 | 1 | 0 | Rätt. |
-| `tyngdkraft` | 4.1052 | 1 | 1 | 0 | Det är tvärtom. / Rätt. |
-| `varme` | 7.11 | 2 | 1 | 0 | Detta stämmer. / Jämför med förklaringen i facit. |
-| `varme` | 7.125 | 2 | 1 | 0 | Jämför med förklaringen i facit. / Detta stämmer. |
-| `varme` | 7.126 | 2 | 1 | 0 | Detta stämmer. / Jämför med förklaringen i facit. |
-| `varme` | 7.128 | 2 | 1 | 0 | Jämför med förklaringen i facit. / Detta stämmer. |
 | `vatsketryck` | 6.703 | 0 | 1 | 0 | Rätt. |
 
 ## Fy2 (`uppgifter2.js`)

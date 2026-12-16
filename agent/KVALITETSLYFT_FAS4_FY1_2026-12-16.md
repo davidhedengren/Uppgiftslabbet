@@ -1,4 +1,4 @@
-# Kvalitetslyftet fas 4: återkoppling i Fy1, första omgången (2026-12-16)
+# Kvalitetslyftet fas 4: återkoppling i Fy1, tre omgångar (2026-12-16)
 
 Del av `agent/KVALITETSLYFT_2026-12-16.md`. Session: Claude Code (Opus 5.5). Underlag:
 `granskning/2026-12-16/aterkoppling.md`.
@@ -121,12 +121,50 @@ Läge efter båda omgångarna: ”Pröva sambandet för de givna villkoren.” o
 i Fy1 (155 respektive alla förekomster borta). Återkopplingslistan: Fy1 93 → 20 kort med generisk kommentar på fel
 svar (178 → 30 alternativ).
 
+## Tredje omgången: övriga generiska kommentarer (21 kort)
+
+Samma session, efter användarens andra ”fortsätt”. Bygg: `python tools/bygg-fy1-aterkoppling-ovriga-2026-12-16.py
+--skriv` (första skriptets `main`, som nu också klarar alternativ som saknar `kommentar`). 59 kommentarer i 21 kort:
+
+| Område | Kort | Tidigare kommentar på fel svar |
+|---|---|---|
+| `coulomb` (6), `laddning` (1) | 8.21a, 8.23a, 8.24a, 8.57a, 8.74a, 8.159b, 8.67c | ”Kontrollera laddningarnas tecken.” |
+| `potential` (5) | 8.144b, 8.150c, 8.151a, 8.151b, 8.814 | ”Följ potentialskillnaden och använd de givna värdena.”; 8.814 saknade kommentarer |
+| `varme` (4) | 7.11, 7.125, 7.126, 7.128 | ”Jämför med förklaringen i facit.” (”Detta stämmer.” på rätt svar) |
+| övriga (5) | 2.345, 4.469, 4.1052, 5.725, 9.548 | ”Det är tvärtom.” |
+
+- Coulomb- och laddningskorten hade ordagrant samma tre kommentarer. Alla tre är omskrivna per kort, med kortets egna
+  laddningar och avstånd och olika tankefel: att den större laddningen drar till sig den mindre (8.74a), att lika
+  stora laddningar med olika tecken tar ut varandra (8.23a), att kraften försvinner på avstånd (8.24a, 8.57a) och att
+  kontakten gör kulorna oladdade (8.67c). I 8.67c undviker kommentaren ordet ”försvunnit”, eftersom del b frågar om
+  någon laddning har försvunnit.
+- Potentialkorten förklarar varifrån felsvaren kommer: 20 mA i 8.144b är 7,5 − 2,5 = 5,0 V utan minustecknet; 48 mA
+  och 28 mA i 8.150c är 12 V respektive 7,0 V (potentialer mot jord) delade med 250 Ω i stället för skillnaden; i
+  8.814 ger +2 V och −2 V samma belopp men skillnaden 4 V. Riktningsfelen förklaras med att strömmen går från hög
+  till låg potential.
+- Värmekorten: 7.125 använder ΔT = E/(cm) (minst c ger störst temperaturökning); 7.128 förklarar varför ledning och
+  strömmande luft kräver ett ämne.
+- I ”Det är tvärtom”-korten byttes bara den generiska kommentaren och ”Rätt.” (4.1052, 5.725, 9.548). De andra
+  kommentarerna var redan skrivna för just det svaret (”Förflyttningen är noll efter ett helt varv.”) och står kvar.
+- Räknat: 8.144b 10 V / 250 Ω = 40 mA; 8.150c 5,0 V / 250 Ω = 20 mA, 12/250 = 48 mA, 7,0/250 = 28 mA; 8.814 B och D
+  (båda −2 V). Facit och rättning är oförändrade.
+
+Kontroller för tredje omgången: testet utökat till 91 + 5 kort och 6 test (nytt: alla felaktiga alternativ i Fy1 har
+en kommentar, och ”Det är tvärtom”-korten prövas för sig); det faller på banken före omgången (4 av 6).
+Webbläsarkontrollen: 94 spelbara kort på mobil och dator. Skärmbilder lästa av 8.144b, 8.814, 4.1052 och 8.67c
+(mobil och dator); 8.144b och 8.814 sparade i `granskning/2026-12-16/fas4/`. `kg-sjalvrattning-kontroll.cjs` på de 20
+uppgifterna: 50 kort, 0 fel. Validatorn: `GENERIC_FEEDBACK` 89 → 70, `MISSING_FEEDBACK` 43 → 42, ERROR och WARNING
+oförändrade. Berörda äldre tester (coulomb, värme, medelhastighet, strålning, felrapporter 2026-10-21, 11-01 och
+11-16, `granska-uppgifter`, `variantnyckel`) ger samma resultat före och efter; `fysik1-varme` (2) och
+`saknat-underlag-2026-11-06` (3) föll redan.
+
+Läge efter tre omgångar: Fy1 har inga generiska kommentarer på fel svar och inga felaktiga alternativ utan kommentar
+(återkopplingslistan: Fy1 0 | 0 | 66 | 0). Totalt 96 kort och 289 kommentarer.
+
 ## Nästa steg
 
-1. Fy1, de 20 korten med andra generiska kommentarer på fel svar: `coulomb` (8.21a, 8.23a, 8.24a, 8.57a, 8.74a,
-   8.159b) och `laddning` (8.67c) med ”Kontrollera laddningarnas tecken.”, `potential` (8.144b, 8.150c, 8.151a,
-   8.151b) med ”Följ potentialskillnaden …” och 8.814 utan kommentarer, `varme` (7.11, 7.125, 7.126, 7.128) med
-   ”Jämför med förklaringen i facit.”, och ”Det är tvärtom.” i 2.345, 4.469, 4.1052, 5.725 och 9.548.
-2. Därefter Ma1a (26 felaktiga alternativ utan kommentar i listan) och Ma3c (15).
-3. Sist, med lägre prioritet: 73 Fy1-kort har ”Rätt.” på det rätta svaret. Kommentaren syns alltid efter svaret och
-   bör förklara kort varför svaret stämmer.
+1. Ma1a (`uppgifterma1.js`): 26 felaktiga alternativ utan kommentar i återkopplingslistan, i områden som
+   `bestamma_linjar_funktion` och `definitionsmangd_vardemangd`.
+2. Därefter Ma3c (`uppgiftermato1.js`, 15 alternativ utan kommentar).
+3. Sist, med lägre prioritet: 66 Fy1-kort har ”Rätt.” på det rätta svaret. Kommentaren syns alltid efter svaret och
+   bör förklara kort varför svaret stämmer. Fy2 har 4 kort med generisk kommentar och 17 alternativ utan kommentar.

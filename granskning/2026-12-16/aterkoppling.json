@@ -387,72 +387,6 @@
      ]
     },
     {
-     "kort": "8.21a",
-     "omr": "coulomb",
-     "omrNamn": "Coulombs lag och ledare",
-     "generiskaFel": 1,
-     "generiskaRatt": 0,
-     "tommaFel": 0,
-     "texter": [
-      "Kontrollera laddningarnas tecken."
-     ]
-    },
-    {
-     "kort": "8.23a",
-     "omr": "coulomb",
-     "omrNamn": "Coulombs lag och ledare",
-     "generiskaFel": 1,
-     "generiskaRatt": 0,
-     "tommaFel": 0,
-     "texter": [
-      "Kontrollera laddningarnas tecken."
-     ]
-    },
-    {
-     "kort": "8.24a",
-     "omr": "coulomb",
-     "omrNamn": "Coulombs lag och ledare",
-     "generiskaFel": 1,
-     "generiskaRatt": 0,
-     "tommaFel": 0,
-     "texter": [
-      "Kontrollera laddningarnas tecken."
-     ]
-    },
-    {
-     "kort": "8.57a",
-     "omr": "coulomb",
-     "omrNamn": "Coulombs lag och ledare",
-     "generiskaFel": 1,
-     "generiskaRatt": 0,
-     "tommaFel": 0,
-     "texter": [
-      "Kontrollera laddningarnas tecken."
-     ]
-    },
-    {
-     "kort": "8.74a",
-     "omr": "coulomb",
-     "omrNamn": "Coulombs lag och ledare",
-     "generiskaFel": 1,
-     "generiskaRatt": 0,
-     "tommaFel": 0,
-     "texter": [
-      "Kontrollera laddningarnas tecken."
-     ]
-    },
-    {
-     "kort": "8.159b",
-     "omr": "coulomb",
-     "omrNamn": "Coulombs lag och ledare",
-     "generiskaFel": 1,
-     "generiskaRatt": 0,
-     "tommaFel": 0,
-     "texter": [
-      "Kontrollera laddningarnas tecken."
-     ]
-    },
-    {
      "kort": "9.473",
      "omr": "em_stralning",
      "omrNamn": "Elektromagnetisk strålning",
@@ -750,29 +684,6 @@
      ]
     },
     {
-     "kort": "5.725",
-     "omr": "kollisioner",
-     "omrNamn": "Kollisioner",
-     "generiskaFel": 1,
-     "generiskaRatt": 1,
-     "tommaFel": 0,
-     "texter": [
-      "Rätt.",
-      "Det är tvärtom."
-     ]
-    },
-    {
-     "kort": "8.67c",
-     "omr": "laddning",
-     "omrNamn": "Laddning",
-     "generiskaFel": 1,
-     "generiskaRatt": 0,
-     "tommaFel": 0,
-     "texter": [
-      "Kontrollera laddningarnas tecken."
-     ]
-    },
-    {
      "kort": "8.652",
      "omr": "laddning",
      "omrNamn": "Laddning",
@@ -858,17 +769,6 @@
      "tommaFel": 0,
      "texter": [
       "Rätt."
-     ]
-    },
-    {
-     "kort": "2.345",
-     "omr": "medelhastighet",
-     "omrNamn": "Medelhastighet",
-     "generiskaFel": 1,
-     "generiskaRatt": 0,
-     "tommaFel": 0,
-     "texter": [
-      "Det är tvärtom."
      ]
     },
     {
@@ -991,59 +891,6 @@
      "texter": [
       "Rätt."
      ]
-    },
-    {
-     "kort": "8.144b",
-     "omr": "potential",
-     "omrNamn": "Potential",
-     "generiskaFel": 3,
-     "generiskaRatt": 0,
-     "tommaFel": 0,
-     "texter": [
-      "Följ potentialskillnaden och använd de givna värdena."
-     ]
-    },
-    {
-     "kort": "8.150c",
-     "omr": "potential",
-     "omrNamn": "Potential",
-     "generiskaFel": 3,
-     "generiskaRatt": 0,
-     "tommaFel": 0,
-     "texter": [
-      "Följ potentialskillnaden och använd de givna värdena."
-     ]
-    },
-    {
-     "kort": "8.151a",
-     "omr": "potential",
-     "omrNamn": "Potential",
-     "generiskaFel": 2,
-     "generiskaRatt": 0,
-     "tommaFel": 0,
-     "texter": [
-      "Följ potentialskillnaden och använd de givna värdena."
-     ]
-    },
-    {
-     "kort": "8.151b",
-     "omr": "potential",
-     "omrNamn": "Potential",
-     "generiskaFel": 2,
-     "generiskaRatt": 0,
-     "tommaFel": 0,
-     "texter": [
-      "Följ potentialskillnaden och använd de givna värdena."
-     ]
-    },
-    {
-     "kort": "8.814",
-     "omr": "potential",
-     "omrNamn": "Potential",
-     "generiskaFel": 0,
-     "generiskaRatt": 0,
-     "tommaFel": 3,
-     "texter": []
     },
     {
      "kort": "5.704",
@@ -1211,18 +1058,6 @@
      ]
     },
     {
-     "kort": "9.548",
-     "omr": "stralning_materia",
-     "omrNamn": "Strålning möter materia",
-     "generiskaFel": 1,
-     "generiskaRatt": 1,
-     "tommaFel": 0,
-     "texter": [
-      "Det är tvärtom.",
-      "Rätt."
-     ]
-    },
-    {
      "kort": "6.744",
      "omr": "tryck",
      "omrNamn": "Tryck",
@@ -1234,17 +1069,6 @@
      ]
     },
     {
-     "kort": "4.469",
-     "omr": "tyngdkraft",
-     "omrNamn": "Tyngdkraft",
-     "generiskaFel": 1,
-     "generiskaRatt": 0,
-     "tommaFel": 0,
-     "texter": [
-      "Det är tvärtom."
-     ]
-    },
-    {
      "kort": "4.889",
      "omr": "tyngdkraft",
      "omrNamn": "Tyngdkraft",
@@ -1253,66 +1077,6 @@
      "tommaFel": 0,
      "texter": [
       "Rätt."
-     ]
-    },
-    {
-     "kort": "4.1052",
-     "omr": "tyngdkraft",
-     "omrNamn": "Tyngdkraft",
-     "generiskaFel": 1,
-     "generiskaRatt": 1,
-     "tommaFel": 0,
-     "texter": [
-      "Det är tvärtom.",
-      "Rätt."
-     ]
-    },
-    {
-     "kort": "7.11",
-     "omr": "varme",
-     "omrNamn": "Värmeöverföring",
-     "generiskaFel": 2,
-     "generiskaRatt": 1,
-     "tommaFel": 0,
-     "texter": [
-      "Detta stämmer.",
-      "Jämför med förklaringen i facit."
-     ]
-    },
-    {
-     "kort": "7.125",
-     "omr": "varme",
-     "omrNamn": "Värmeöverföring",
-     "generiskaFel": 2,
-     "generiskaRatt": 1,
-     "tommaFel": 0,
-     "texter": [
-      "Jämför med förklaringen i facit.",
-      "Detta stämmer."
-     ]
-    },
-    {
-     "kort": "7.126",
-     "omr": "varme",
-     "omrNamn": "Värmeöverföring",
-     "generiskaFel": 2,
-     "generiskaRatt": 1,
-     "tommaFel": 0,
-     "texter": [
-      "Detta stämmer.",
-      "Jämför med förklaringen i facit."
-     ]
-    },
-    {
-     "kort": "7.128",
-     "omr": "varme",
-     "omrNamn": "Värmeöverföring",
-     "generiskaFel": 2,
-     "generiskaRatt": 1,
-     "tommaFel": 0,
-     "texter": [
-      "Jämför med förklaringen i facit.",
-      "Detta stämmer."
      ]
     },
     {

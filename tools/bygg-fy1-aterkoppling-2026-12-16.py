@@ -466,9 +466,9 @@ def main(kommentarer=None):
                 x = [y for y in alt if y['txt'] == txt]
                 assert len(x) == 1, (uid, et, txt)
                 x = x[0]
-                if x['kommentar'] == nyk:
+                if x.get('kommentar') == nyk:
                     continue
-                assert x['kommentar'] == gammal, (uid, et, txt, x['kommentar'])
+                assert x.get('kommentar') == gammal, (uid, et, txt, x.get('kommentar'))
                 assert nyk != gammal and len(nyk) > 40
                 x['kommentar'] = nyk
                 antal += 1
