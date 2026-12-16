@@ -126,6 +126,65 @@ srv.listen(0, async () => {
     assert.deepEqual(blad,{rubrik:true,rent:true,sparat:true,delar:2,inline:2,skriv:2,svar:2,
       nummer:['1.','2.','3.'],original:false,prov:true,borta:true});
 
+    const ytor=await kurs(browser,port,'ma1',()=>{
+      document.getElementById('bladTyp').value='ovning';
+      document.getElementById('svarsraderExport').checked=true;
+      state.blad=['0.02','2.713','0.197','2.716','0.37'].map(id=>DB.bank.find(q=>q.id===id));
+      layoutOppna();
+      const rot=document.getElementById('lrPapper'),form=document.getElementById('lrSvarForm');
+      const antal=selector=>rot.querySelectorAll(selector).length;
+      const val=(i,j,typ,rader=3,alla=false)=>{
+        const del=rot.querySelector('[data-i="'+i+'"] [data-svarsdel="'+j+'"]');
+        if(del.hidden){
+          document.getElementById('lrAnpassaSvar').click();
+          const plats=document.getElementById('lrSvarPlats');
+          plats.value=i+'-'+j;
+          plats.dispatchEvent(new Event('change'));
+        }else del.click();
+        if(!document.getElementById('lrSvarDialog').open) throw Error('Saknar dialog');
+        form.querySelector('input[value="'+typ+'"]').click();
+        document.getElementById('lrSvarAntal').value=rader;
+        document.getElementById('lrSvarAlla').checked=alla;
+        form.requestSubmit();
+      };
+      val(0,1,'ingen');
+      const dold=antal('[data-i="0"] .svar')===3;
+      val(0,1,'auto');
+      const tillbaka=antal('[data-i="0"] .svar')===4&&!state.blad[0]._svarsytor;
+      val(1,1,'linjer',4,true);
+      const alla=antal('[data-i="1"] .svarsrad-skriv')===8;
+      val(1,0,'auto');
+      val(2,0,'rutor',6);
+      val(3,0,'kort');
+      val(4,0,'linjer',5);
+      const doc=sparByggDokument('Anpassade svar');
+      state.blad=sparUppgifterUrDokument(doc);
+      layoutRita();
+      const linjer=antal('.svarsrad-skriv'),kort=antal('[data-i="1"] .svar');
+      const rutnat=rot.querySelector('[data-i="2"] .svar-rutnat');
+      const enhet=rot.querySelector('[data-i="2"] .svar-enhet').textContent;
+      const tabell=antal('[data-i="3"] .svar');
+      const prov=bladHTML({facit:false,typ:'prov'});
+      const html=document.createElement('div');
+      html.innerHTML=bladHTML({facit:true,typ:'ovning'});
+      const facitRent=!html.querySelector('.fk [data-svarsdel]');
+      document.getElementById('lrSvar').click();
+      const av=!antal('[data-svarsdel]');
+      document.getElementById('lrSvar').click();
+      const pa=antal('.svar-rutnat')===1;
+      state.blad=[{...state.blad[1],_delgrupp:'g'},{...state.blad[2],_delgrupp:'g'}];
+      layoutRita();
+      val(1,0,'ingen',3,true);
+      const grupp=antal('.svar,.svar-rutnat,.svarsrad-skriv')===0;
+      val(0,0,'auto',3,true);
+      return {dold,tillbaka,alla,linjer,kort,hojd:rutnat.style.height,enhet,tabell,facitRent,av,pa,grupp,
+        aterstalld:antal('.svar')===3,
+        bank:DB.bank.some(q=>q._svarsytor),prov:/data-svarsdel|svar-rutnat/.test(prov)};
+    });
+    assert.deepEqual(ytor,{dold:true,tillbaka:true,alla:true,linjer:9,kort:1,hojd:'30mm',enhet:'kr',
+      tabell:1,facitRent:true,av:true,pa:true,grupp:true,aterstalld:true,bank:false,prov:false});
+
+
     /* Fysik 1: delar i <ol>, där bokstäverna kommer från stilmallen. */
     const fy1 = await kurs(browser, port, 'fysik1', () => {
       const x = id => DB.bank.find(q => q.id === id);

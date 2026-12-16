@@ -5354,9 +5354,9 @@ table.data th,table.data td{border-color:var(--x-line)!important}
 .lr-papper .pdf-delrubrik{cursor:pointer;outline-offset:3px}
 .lr-papper .pdf-delrubrik:is(:hover,:focus-visible){outline:1px dashed var(--ed)}
 .lr-papper .lr-pu:has(>.pdf-delrubrik)>.lr-handtag{top:22px}
-#lrRubrikDialog{margin:auto;padding:22px;width:min(410px,94vw);border:1px solid var(--line-2);
+#lrSvarDialog,#lrRubrikDialog{margin:auto;padding:22px;width:min(410px,94vw);border:1px solid var(--line-2);
   background:#fff;border-radius:16px;box-shadow:0 18px 70px #11201c30;color:var(--ink)}
-#lrRubrikDialog::backdrop{background:rgba(23,34,32,.34)}
+#lrSvarDialog::backdrop,#lrRubrikDialog::backdrop{background:rgba(23,34,32,.34)}
 #lrRubrikForm{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
 #lrRubrikForm h3{margin:0;font:700 18px/1.3 var(--ui)}
 #lrRubrikForm label{display:grid;gap:6px;font:600 12px/1.4 var(--ui);min-width:0}
@@ -5365,7 +5365,37 @@ table.data th,table.data td{border-color:var(--x-line)!important}
 #lrRubrikForm :is(input,select):focus{outline:2px solid var(--ed);outline-offset:1px}
 .lr-formknappar{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px;margin-top:3px}
 #lrRubrikTaBort{margin-right:auto;color:#a33026}
-@media(max-width:780px){.lr-bladtips{display:none}}
+@media(max-width:890px){.lr-bladtips{display:none}}
+#lrAnpassaSvar[hidden],#lrSvarForm [hidden]{display:none!important}
+#lrSvarDialog{width:min(434px,95vw);max-height:92dvh;overflow:auto}
+#lrSvarForm{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;font:500 13px/1.35 var(--ui)}
+#lrSvarTitel{margin:0;font:700 18px/1.25 var(--ui)}
+#lrSvarPlats{width:100%;padding:9px 10px;border:1px solid #c4cfcc;border-radius:8px;
+  color:var(--ink);background:white;font:600 14px/1.4 var(--ui)}
+#lrSvarForm fieldset{margin:0;min-width:0;padding:0;border:0}
+#lrSvarForm legend{padding:0;margin-bottom:6px;color:var(--ink-2);font-weight:600}
+#lrSvarForm label{display:flex;align-items:center;gap:10px;cursor:pointer}
+#lrSvarForm fieldset label{border:1px solid transparent;padding:8px 10px;border-radius:9px;font-weight:650}
+#lrSvarForm fieldset label:hover{background:#f5f7fa}
+#lrSvarForm fieldset label:has(:checked){background:var(--ed-tint);border-color:var(--ed);color:var(--ed)}
+#lrSvarForm input{accent-color:var(--ed);cursor:pointer;margin:0}
+#lrSvarForm :is([type=radio],[type=checkbox]){flex:none;width:15px;height:15px}
+#lrSvarForm small{display:block;color:#59646f;font:400 12px/1.4 var(--ui);margin-top:1px}
+#lrSvarForm svg{margin-left:auto;width:54px;flex:none;stroke:currentColor;fill:none;stroke-width:1.2}
+#lrSvarMatt{display:flex;align-items:center;gap:10px;background:#f3f6f9;padding:12px;border-radius:8px}
+#lrSvarMatt input{min-width:48px;flex:1}
+#lrSvarVarde{font-weight:650;min-width:50px;text-align:right;font-variant-numeric:tabular-nums}
+.lr-papper [data-svarsdel]:not([hidden]){cursor:pointer;outline-offset:2px}
+.lr-papper [data-svarsdel]:is(:focus-visible,:hover){outline:1px dashed var(--ed);background-color:var(--ed-tint)}
+.svar-rutnat{position:relative;overflow:hidden;border:.7pt solid #a2b3b0;margin:3mm 0 0;
+  box-sizing:content-box;width:round(down,calc(100% - 2mm),5mm);
+  break-inside:avoid;break-after:avoid}
+.svar-rutnat i,.svar-rutnat b{position:absolute;inset:0;pointer-events:none}
+.svar-rutnat i{border-top:.5pt solid #b5c5c2}
+.svar-rutnat b{border-left:.5pt solid #b5c5c2}
+.pdf-ovningshuvud + .svarsblad .pdf-uppgiftstext p.svarsrad[data-kort]{margin:1mm 0 2mm!important}
+.pdf-uppgiftstext [data-svarsdel][hidden]{display:none!important}
+
 </style>
 
 <style id="ul-kompakt-hogerpanel-20260918">
@@ -6000,8 +6030,43 @@ function ulLösenordUpplåst(){
       </button>
       <span class="lr-avdelare"></span>
       <label class="minivaxel"><input type="checkbox" id="lrSvar"> Svarsrader</label>
-      <span class="lr-bladtips">Klicka på en delrubrik i bladet för att ändra eller ta bort den.</span>
+      <button type="button" class="knapp liten" id="lrAnpassaSvar" aria-haspopup="dialog" hidden>Anpassa svar</button>
+      <span class="lr-bladtips" id="lrBladtips"></span>
     </div>
+    <dialog id="lrSvarDialog" aria-labelledby="lrSvarTitel">
+      <form id="lrSvarForm">
+        <h3 id="lrSvarTitel">Anpassa svarsytan</h3>
+        <select id="lrSvarPlats" aria-label="Uppgift eller deluppgift"></select>
+        <fieldset>
+          <legend>Hur ska eleven svara?</legend>
+          <label><input type="radio" name="yta" value="auto" checked>
+            <span>Automatiskt<small id="lrSvarAuto">Anpassas efter frågan</small></span>
+            <svg viewBox="0 0 60 24" aria-hidden="true"><path d="M5 6h32M5 11h20M30 19h25"/></svg></label>
+          <label><input type="radio" name="yta" value="kort">
+            <span>Kort svar<small>En svarslinje med eventuell enhet</small></span>
+            <svg viewBox="0 0 60 24" aria-hidden="true"><path d="M4 13h9M18 15h38"/></svg></label>
+          <label><input type="radio" name="yta" value="linjer">
+            <span>Skrivlinjer<small>För resonemang och förklaringar</small></span>
+            <svg viewBox="0 0 60 24" aria-hidden="true"><path d="M4 5h52M4 12h52M4 19h52"/></svg></label>
+          <label><input type="radio" name="yta" value="rutor">
+            <span>Rutnät och svar<small>Plats för uträkning i 5 mm stora rutor</small></span>
+            <svg viewBox="0 0 60 24" aria-hidden="true"><path d="M4 2h52v12H4zM4 8h52M10 2v12m6 0V2m6 0v12m6 0V2m6 0v12m6 0V2m6 0v12m6 0V2M30 21h26"/></svg></label>
+          <label><input type="radio" name="yta" value="ingen">
+            <span>Ingen svarsrad<small>Eleven svarar till exempel i figuren</small></span>
+            <svg viewBox="0 0 60 24" aria-hidden="true"><circle cx="30" cy="12" r="9"/><path d="M24 18 36 6"/></svg></label>
+        </fieldset>
+        <div id="lrSvarMatt" hidden>
+          <label for="lrSvarAntal" id="lrSvarEnhet">Antal rader</label>
+          <input type="range" min="1" max="8" value="3" id="lrSvarAntal">
+          <output id="lrSvarVarde" for="lrSvarAntal"></output>
+        </div>
+        <label id="lrSvarAllaRad" hidden><input type="checkbox" id="lrSvarAlla"> <span></span></label>
+        <div class="lr-formknappar">
+          <button type="button" class="knapp liten" id="lrSvarAvbryt">Avbryt</button>
+          <button type="submit" class="knapp liten primär">Använd</button>
+        </div>
+      </form>
+    </dialog>
     <dialog id="lrRubrikDialog" aria-labelledby="lrRubrikTitel">
       <form id="lrRubrikForm">
         <h3 id="lrRubrikTitel">Delrubrik</h3>
@@ -8594,7 +8659,7 @@ $('#bvLista').onclick = e => {
       const val = verkstadVal();
       if (verkstadÄndrad) throw Error('Skapa först ett förslag med de nya inställningarna.');
       const ny = renBankuppgift(Bladval.ersätt(verkstadPool(), bladförslag, i, verkstadHistorik(), val.längd, Math.random, val.förmågor));
-      for (const k of ['_delgrupp','_provdel','_utrymme','_sidbryt','_delrubrik']) if (k in x) ny[k] = x[k];
+      for (const k of ['_delgrupp','_provdel','_utrymme','_sidbryt','_delrubrik','_svarsytor']) if (k in x) ny[k] = x[k];
       bladförslag[i] = ny; minnsFörslag([ny]);
     }
     $('#bvStatus').textContent = lås ? (bladförslag[i]._bladLåst ? 'Uppgiften behåller sin plats vid nästa förslag.' : 'Låset har tagits bort.') : 'Uppgiften byttes ut inom samma delmoment och nivå.';
@@ -8959,30 +9024,84 @@ function svarsradInline(doc,el,enhet){
   while(el.firstChild) fraga.appendChild(el.firstChild);
   el.classList.add('svarsrad-rad');
   el.append(fraga,svarsradSvar(doc,enhet));
+  return el.lastElementChild;
 }
-function svarsradBlock(doc,enhet,lang,etikett=''){
+function svarsradBlock(doc,enhet,lang,etikett='',antal=2){
   const p=doc.createElement('p');
   if(!lang){
     p.className='svarsrad';
     p.appendChild(svarsradSvar(doc,enhet,etikett));
     return [p];
   }
-  /* Förklaringar: två skrivlinjer över hela bredden, den första märkt ”Svar:”. */
+  /* Förklaringar får två skrivlinjer om läraren inte har valt ett annat antal. */
   p.className='svarsrad-skriv svarsrad-forsta';
   const e=doc.createElement('span');
   e.className='svar-etikett';
   e.textContent=(etikett?etikett+' ':'')+'Svar: ';
   p.append(e,doc.createTextNode(SVARSRAD_SKRIV.slice(8)));
-  return [p,...[0].map(()=>{
+  return [p,...Array.from({length:antal-1},()=>{
     const r=doc.createElement('p');
     r.className='svarsrad-skriv';
     r.textContent=SVARSRAD_SKRIV;
     return r;
   })];
 }
+/* Val per delfråga lagras på dokumentets uppgiftskopia. Ogiltiga eller
+   äldre inställningar använder samma automatik som ett nytt blad. */
+function svarsytaVal(x,j){
+  const v=x?._svarsytor?.[j];
+  const typ=['kort','linjer','rutor','ingen'].includes(v?.typ)?v.typ:'auto';
+  const rutat=typ==='rutor';
+  const rader=Number.isInteger(v?.rader)?v.rader:(rutat?8:3);
+  return {typ,rader:Math.min(rutat?16:8,Math.max(rutat?2:1,rader))};
+}
+function svarsytaRutnat(doc,rader){
+  const grid=doc.createElement('div');
+  grid.className='svar-rutnat';
+  grid.dataset.rader=rader;
+  grid.style.height=(rader*5)+'mm';
+  // Riktiga linjer syns också när utskrift av bakgrundsgrafik är avstängd.
+  for(let i=1;i<rader;i++){
+    const rad=doc.createElement('i');
+    rad.style.top=(i*5)+'mm';
+    grid.append(rad);
+  }
+  for(let i=1;i<36;i++){
+    const kolumn=doc.createElement('b');
+    kolumn.style.left=(i*5)+'mm';
+    grid.append(kolumn);
+  }
+  return grid;
+}
 function svarsraderHTML(html,x,ovning=false){
   const doc=new DOMParser().parseFromString('<div id="svarsrot">'+(html||'')+'</div>','text/html');
   const rot=doc.getElementById('svarsrot');
+  // Samma placering används vid förhandsvisning, utskrift och Word-export.
+  // Även en dold rad har en plats i redigerarens lista över delfrågor.
+  function placera(j,antal,lang,{inline=null,ritas=false,etikett=''}={}){
+    const val=ovning?svarsytaVal(x,j):{typ:'auto'};
+    const enhet=svarsradEnhet(x,j,antal);
+    const skriv=val.typ==='linjer'||(val.typ==='auto'&&lang);
+    const rutat=val.typ==='rutor';
+    const markera=el=>{
+      if(ovning) el.dataset.svarsdel=j;
+      return el;
+    };
+    if(val.typ==='ingen'||(val.typ==='auto'&&ritas)){
+      if(!ovning) return [];
+      const plats=markera(doc.createElement('span'));
+      plats.hidden=true;
+      return [plats];
+    }
+    if(inline&&!skriv&&!rutat){
+      markera(svarsradInline(doc,inline,enhet));
+      return [];
+    }
+    const block=svarsradBlock(doc,enhet,skriv,etikett,val.typ==='linjer'?val.rader:2);
+    if(rutat||val.typ==='kort') block[0].dataset.kort='';
+    if(rutat) block.unshift(svarsytaRutnat(doc,val.rader));
+    return block.map(markera);
+  }
   // En tabell med tomma rutor är i sig en svarsyta. Frågor som bara
   // ber om de saknade talen behåller däremot sin vanliga svarslinje.
   if(ovning&&rot.querySelector('table')&&rot.querySelectorAll('p').length===1){
@@ -8992,6 +9111,7 @@ function svarsraderHTML(html,x,ovning=false){
     if(luckor.length&&uppmaning.test(fraga.innerHTML)){
       fraga.innerHTML=fraga.innerHTML.replace(uppmaning,'Fyll i de tal som saknas i tabellen.');
       luckor.forEach(cell=>cell.textContent='\u00a0');
+      rot.append(...placera(0,1,false,{ritas:true}));
       return rot.innerHTML;
     }
   }
@@ -9023,22 +9143,16 @@ function svarsraderHTML(html,x,ovning=false){
   const listdelar=lista?[...lista.children].filter(el=>bokstav(el)):[];
   if(iOrdning(listdelar)){
     listdelar.forEach((el,j)=>{
-      const enhet=svarsradEnhet(x,j,listdelar.length);
-      if(svarsradRitas(x,el.textContent.replace(/^\s*[a-h]\)\s*/,''))) return;
-      const lang=svarsradLang(x,el.textContent,true);
-      /* Långa delfrågor får rutan under sig, annars trycks texten ihop bredvid rutan. */
-      if(lang||(el.textContent||'').length>45||el.querySelector('svg,img,.fig')){
-        /* Frågan i ett eget stycke: Word bryter annars isär text och formler när
-           ett block blandar löptext och stycken. */
-        if(![...el.children].some(c=>/^(P|DIV|UL|OL|TABLE)$/.test(c.tagName))){
-          const f=doc.createElement('p');
-          while(el.firstChild) f.appendChild(el.firstChild);
-          el.appendChild(f);
-        }
-        el.append(...svarsradBlock(doc,enhet,lang));
-        return;
+      const ritas=svarsradRitas(x,el.textContent.replace(/^\s*[a-h]\)\s*/,''));
+      const kort=el.textContent.length<=45&&!el.querySelector('svg,img,.fig');
+      const block=placera(j,listdelar.length,svarsradLang(x,el.textContent,true),{inline:kort?el:null,ritas});
+      if(block.length&&!block[0].hidden&&![...el.children].some(c=>/^(P|DIV|UL|OL|TABLE)$/.test(c.tagName))){
+        // Word behöver ett eget stycke för frågan före skrivytan.
+        const f=doc.createElement('p');
+        while(el.firstChild) f.appendChild(el.firstChild);
+        el.appendChild(f);
       }
-      svarsradInline(doc,el,enhet);
+      el.append(...block);
     });
     return rot.innerHTML;
   }
@@ -9048,10 +9162,7 @@ function svarsraderHTML(html,x,ovning=false){
   const punkter=ol?[...ol.children].filter(el=>el.tagName==='LI'):[];
   if(punkter.length>1&&!punkter.some(bokstav)){
     punkter.forEach((li,j)=>{
-      if(svarsradRitas(x,li.textContent)) return;
-      const enhet=svarsradEnhet(x,j,punkter.length),lang=svarsradLang(x,li.textContent,true);
-      /* Alltid under delen, med plats att räkna ovanför (fysikdelar kräver uträkning). */
-      li.append(...svarsradBlock(doc,enhet,lang));
+      li.append(...placera(j,punkter.length,svarsradLang(x,li.textContent,true),{ritas:svarsradRitas(x,li.textContent)}));
     });
     return rot.innerHTML;
   }
@@ -9071,14 +9182,10 @@ function svarsraderHTML(html,x,ovning=false){
       const slut=j+1<n?startDelar[j+1]:null;
       let text='';
       for(let nod=el;nod&&nod!==slut;nod=nod.nextSibling) text+=nod.textContent||'';
-      if(svarsradRitas(x,el.textContent.replace(/^\s*[a-h]\)\s*/,''))) return;
-      const enhet=svarsradEnhet(x,j,n),lang=svarsradLang(x,text,true);
-      if(ovning&&!lang&&el.tagName==='P'&&el.nextElementSibling===slut
-        &&text.trim()===el.textContent.trim()&&text.trim().length<45&&!el.querySelector('img,svg,.fig,br')){
-        svarsradInline(doc,el,enhet);
-        return;
-      }
-      const block=svarsradBlock(doc,enhet,lang);
+      const ritas=svarsradRitas(x,el.textContent.replace(/^\s*[a-h]\)\s*/,''));
+      const kort=ovning&&el.tagName==='P'&&el.nextElementSibling===slut
+        &&text.trim()===el.textContent.trim()&&text.trim().length<45&&!el.querySelector('img,svg,.fig,br');
+      const block=placera(j,n,svarsradLang(x,text,true),{inline:kort?el:null,ritas});
       block.forEach(b=>foralder.insertBefore(b,slut));
     });
     return rot.innerHTML;
@@ -9092,19 +9199,17 @@ function svarsraderHTML(html,x,ovning=false){
   while(iText.includes('abcdefgh'[antalText])) antalText++;
   if(antalText>1){
     for(let j=0;j<antalText;j++){
-      rot.append(...svarsradBlock(doc,svarsradEnhet(x,j,antalText),false,'abcdefgh'[j]+')'));
+      rot.append(...placera(j,antalText,false,{etikett:'abcdefgh'[j]+')'}));
     }
     return rot.innerHTML;
   }
 
   /* 3. En enda fråga. Ett kort stycke utan figur får svaret på samma rad. */
-  const enhet=svarsradEnhet(x,0,1),lang=svarsradLang(x,rot.textContent);
-  if(svarsradRitas(x,[...rot.children].at(-1)?.textContent)||svarsradRitas(x,rot.textContent)) return rot.innerHTML;
+  const ritas=svarsradRitas(x,[...rot.children].at(-1)?.textContent)||svarsradRitas(x,rot.textContent);
   const block=[...rot.children];
-  if(!lang&&block.length===1&&block[0].tagName==='P'&&!block[0].querySelector('svg,img,.fig')
-    &&(block[0].textContent||'').length<45){
-    svarsradInline(doc,block[0],enhet);
-  }else rot.append(...svarsradBlock(doc,enhet,lang));
+  const kort=block.length===1&&block[0].tagName==='P'&&!block[0].querySelector('svg,img,.fig')
+    &&(block[0].textContent||'').length<45;
+  rot.append(...placera(0,1,svarsradLang(x,rot.textContent),{ritas,inline:kort?block[0]:null}));
   return rot.innerHTML;
 }
 
@@ -9831,6 +9936,23 @@ async function wordBlockTillElement(block,docx,{indent=0,after=90,bold=false}={}
   const {Paragraph,Table,TableRow,TableCell,WidthType,BorderStyle,AlignmentType,ImageRun}=docx;
   const tag=block.tagName?.toLowerCase();
 
+  if(block.classList?.contains('svar-rutnat')){
+    // 5 mm i Word är ca 283 tjugondels punkter. Lämna plats för delbokstäver.
+    const n=Math.max(2,Math.min(16,Number(block.dataset.rader)||8));
+    const kolumner=indent?32:27;
+    const kant={style:BorderStyle.SINGLE,size:4,color:'B3C4C1'};
+    const bredder=Array(kolumner).fill(283);
+    return new Table({
+      width:{size:kolumner*283,type:WidthType.DXA},columnWidths:bredder,layout:docx.TableLayoutType.FIXED,
+      borders:{top:kant,bottom:kant,right:kant,left:kant,insideVertical:kant,insideHorizontal:kant},
+      margins:{top:0,bottom:0,left:0,right:0},
+      rows:Array.from({length:n},()=>new TableRow({
+        cantSplit:true,height:{value:283,rule:docx.HeightRule.EXACT},
+        children:bredder.map(size=>new TableCell({width:{size,type:WidthType.DXA},
+          children:[new Paragraph({spacing:{before:0,after:0}})]}))
+      }))
+    });
+  }
   if(tag==='table'){
     /* Riktig Word-tabell: texten kan redigeras och formler/bilder ligger
        som separata objekt i respektive cell. */
@@ -10201,6 +10323,8 @@ async function wordSkapaNativeDocx(rapportera=()=>{}){
       ?plattaListor(svarsraderHTML(taskHTML0,x,typ==='ovning')).replace(/<p class="svarsrad">/g,'<p>&nbsp;</p><p class="svarsrad">')
       :taskHTML0;
     if(typ==='ovning'&&svarsrader){
+      taskHTML=taskHTML.replace(/<span data-svarsdel="\d+" hidden=""><\/span>/g,'')
+        .replace(/<p class="svarsrad" data-svarsdel=/g,'<p>&nbsp;</p><p class="svarsrad" data-svarsdel=');
       taskHTML=taskHTML.replace(/class="(svarsrad(?:-rad)?)"/g,'class="$1 word-svarsrad"');
     }
     if(typ==='prov'){
@@ -11333,6 +11457,110 @@ $('#lrSvar').addEventListener('change',e=>{
   val.dispatchEvent(new Event('change',{bubbles:true}));
 });
 
+/* Varje rad i väljaren motsvarar en fråga. Flera skrivlinjer eller ett
+   rutnät och dess svarslinje delar samma nyckel. Dolda rader kan återställas. */
+const lrSvarDialog=$('#lrSvarDialog'),lrSvarForm=$('#lrSvarForm');
+const lrSvarPlats=$('#lrSvarPlats'),lrSvarAntal=$('#lrSvarAntal');
+function lrSvarsytor(papper){
+  const nummer=bladNumrering();
+  const platser=new Map();
+  papper.querySelectorAll('.pdf-uppgiftstext').forEach(text=>{
+    const i=+text.closest('[data-i]').dataset.i;
+    const delar=text.querySelectorAll('[data-svarsdel]');
+    const flera=[...delar].some(el=>+el.dataset.svarsdel>0);
+    for(const el of delar){
+      const j=+el.dataset.svarsdel,nyckel=i+'-'+j;
+      const {nummer:n,del}=nummer[i];
+      const namn='Uppgift '+n+(del?' '+del+')':'')+(flera?' '+bladDelbokstav(j)+')':'');
+      if(!platser.has(nyckel)){
+        const {typ,rader}=svarsytaVal(state.blad[i],j);
+        const info={auto:'',kort:'Kort svar',ingen:'Ingen svarsrad',rutor:'Rutnät',linjer:rader+(rader===1?' skrivlinje':' skrivlinjer')};
+        platser.set(nyckel,new Option(namn+(info[typ]?' · '+info[typ]:''),nyckel));
+      }
+      if(el.hidden) continue;
+      const oppna=()=>lrOppnaSvar(nyckel);
+      el.title='Anpassa svarsytan för '+namn.toLowerCase();
+      el.setAttribute('aria-label',el.title);
+      el.setAttribute('aria-haspopup','dialog');
+      el.role='button';
+      el.tabIndex=el.matches('.svarsrad-skriv:not(.svarsrad-forsta),.svar-rutnat + p')?-1:0;
+      el.addEventListener('click',oppna);
+      el.addEventListener('keydown',e=>{
+        if(e.key==='Enter'||e.key===' '){e.preventDefault();oppna();}
+      });
+    }
+  });
+  const val=lrSvarPlats.value;
+  lrSvarPlats.replaceChildren(...platser.values());
+  if(platser.has(val)) lrSvarPlats.value=val;
+  $('#lrAnpassaSvar').disabled=!platser.size;
+}
+function lrVisaSvarMatt(){
+  const rutat=lrSvarForm.elements.yta.value==='rutor';
+  $('#lrSvarVarde').textContent=rutat?(lrSvarAntal.value/2).toLocaleString('sv-SE')+' cm':lrSvarAntal.value;
+}
+function lrValjSvarTyp(){
+  const typ=lrSvarForm.elements.yta.value;
+  const rutat=typ==='rutor';
+  $('#lrSvarMatt').hidden=!rutat&&typ!=='linjer';
+  const [i,j]=lrSvarPlats.value.split('-').map(Number);
+  const val=svarsytaVal(state.blad[i],j);
+  $('#lrSvarEnhet').textContent=rutat?'Rutnätets höjd':'Antal skrivlinjer';
+  lrSvarAntal.min=rutat?2:1;
+  lrSvarAntal.max=rutat?16:8;
+  lrSvarAntal.value=typ===val.typ?val.rader:(rutat?8:3);
+  lrVisaSvarMatt();
+}
+function lrVisaSvar(){
+  const [i,j]=lrSvarPlats.value.split('-').map(Number);
+  lrSvarForm.elements.yta.value=svarsytaVal(state.blad[i],j).typ;
+  const {nummer,grupp}=bladNumrering()[i];
+  const alla=$('#lrSvarAllaRad');
+  alla.hidden=grupp.index.length===1&&![...lrSvarPlats.options].some(o=>o.value===i+'-1');
+  alla.querySelector('span').textContent='Använd för alla delar i uppgift '+nummer;
+  $('#lrSvarAlla').checked=false;
+  lrValjSvarTyp();
+}
+function lrOppnaSvar(nyckel){
+  if(nyckel) lrSvarPlats.value=nyckel;
+  if(!lrSvarPlats.value||dokumentTyp()!=='ovning') return;
+  lrVisaSvar();
+  lrSvarDialog.showModal();
+}
+$('#lrAnpassaSvar').addEventListener('click',()=>lrOppnaSvar());
+$('#lrSvarAvbryt').addEventListener('click',()=>lrSvarDialog.close());
+lrSvarAntal.addEventListener('input',lrVisaSvarMatt);
+lrSvarPlats.addEventListener('change',lrVisaSvar);
+lrSvarForm.querySelector('fieldset').addEventListener('change',lrValjSvarTyp);
+lrSvarForm.addEventListener('submit',e=>{
+  e.preventDefault();
+  const [i,j]=lrSvarPlats.value.split('-').map(Number);
+  const typ=lrSvarForm.elements.yta.value,alla=$('#lrSvarAlla').checked;
+  lrSvarDialog.close();
+  if(!state.blad[i]||dokumentTyp()!=='ovning') return;
+  const grupp=bladNumrering()[i].grupp;
+  for(const k of (alla?grupp.index:[i])){
+    const x={...state.blad[k]};
+    const ytor=alla?{}:{...x._svarsytor};
+    for(const o of lrSvarPlats.options){
+      const [index,del]=o.value.split('-').map(Number);
+      if(index!==k||(!alla&&j!==del)) continue;
+      if(typ==='auto') delete ytor[del];
+      else ytor[del]=['linjer','rutor'].includes(typ)?{typ,rader:+lrSvarAntal.value}:{typ};
+    }
+    if(Object.keys(ytor).length) x._svarsytor=ytor;
+    else delete x._svarsytor;
+    state.blad[k]=x;
+  }
+  ritaBlad();
+  const del=document.querySelector('#lrPapper [data-i="'+i+'"] > .pdf-uppgiftstext [data-svarsdel="'+j+'"]');
+  requestAnimationFrame(()=>{
+    const mal=del&&!del.hidden?del:$('#lrAnpassaSvar');
+    mal.focus({preventScroll:true});
+    if(mal===del) mal.scrollIntoView({block:'nearest'});
+  });
+});
+
 function layoutRita(){
   const papper=document.getElementById('lrPapper');
   if(!papper) return;
@@ -11341,6 +11569,9 @@ function layoutRita(){
   $('#lrRubrik').textContent=ovning?'Redigera övningsblad':'Redigera dokument';
   $('#lrRubrikNy').disabled=!state.blad.length;
   $('#lrSvar').checked=svarsraderPa();
+  const visaSvar=ovning&&svarsraderPa();
+  $('#lrAnpassaSvar').hidden=!visaSvar;
+  $('#lrBladtips').textContent=visaSvar?'Klicka på en svarsrad för att ändra den.':'Klicka på en delrubrik i bladet för att ändra eller ta bort den.';
   papper.innerHTML=bladHTML({
     facit:false,
     hjalpmedel:document.getElementById('visaHjälpmedelExport')?.checked!==false,
@@ -11351,6 +11582,9 @@ function layoutRita(){
   if(typeof renderKatex==='function') renderKatex(papper);
   if(typeof stabiliseraPdfDeluppgifter==='function') stabiliseraPdfDeluppgifter(papper);
   layoutAktiveraTextredigering(papper);
+  // En gemensam redigering kan ha bytt uppgift medan dialogen var öppen.
+  if(lrSvarDialog.open) lrSvarDialog.close();
+  if(visaSvar) lrSvarsytor(papper);
 
   /* Gränserna går att skriva i direkt på pappret. Tomt fält återgår till
      det automatiskt beräknade värdet. */
@@ -11454,7 +11688,7 @@ document.getElementById('oppnaLayout')?.addEventListener('click',layoutOppna);
 document.getElementById('lrKlar')?.addEventListener('click',layoutStang);
 LR?.addEventListener('pointerdown',e=>{ if(e.target===LR) layoutStang(); });
 document.addEventListener('keydown',e=>{
-  if(e.key==='Escape'&&LR&&!LR.hidden&&!lrRubrikDialog.open){ e.preventDefault(); layoutStang(); }
+  if(e.key==='Escape'&&LR&&!LR.hidden&&!lrRubrikDialog.open&&!lrSvarDialog.open){ e.preventDefault(); layoutStang(); }
 });
 
 document.getElementById('lrAvstand')?.addEventListener('input',e=>{

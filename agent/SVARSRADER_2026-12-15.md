@@ -1,5 +1,19 @@
 # Svarsrader på övningsblad, 2026-12-15
 
+## Anpassa svarsytan för enskilda frågor
+
+Aktivera **Svarsrader** i **Redigera övningsblad**. Klicka på en svarsrad eller välj **Anpassa svar** och markera uppgiften eller deluppgiften i listan. Listan visar även dolda rader och frågor som normalt besvaras i en figur eller tabell.
+
+* **Automatiskt** återställer standardvalet.
+* **Kort svar** ger en svarslinje med eventuell enhet. Den placeras intill korta frågor där det finns plats.
+* **Skrivlinjer** ger 1–8 rader för exempelvis en förklaring.
+* **Rutnät och svar** ger en 1–8 cm hög yta med 5 mm stora rutor vid utskrift i full skala. Svarslinjen med eventuell enhet ligger nedanför.
+* **Ingen svarsrad** tar bort svarsytan för just den frågan.
+
+Läraren kan använda samma val för samtliga delar i en huvuduppgift, även om delarna har grupperats manuellt. Inställningarna lagras i dokumentkopians `_svarsytor` per delfråga i ordningsföljd. När svarsrader stängs av finns inställningarna kvar. Prov och facit använder dem aldrig. PDF använder kantlinjer som fungerar utan bakgrundsgrafik. Word får redigerbara tabellceller för rutnätet.
+
+Kontrollerna i `tools/svarsrader-2026-12-15.browser.cjs` omfattar bland annat gruppering, olika val för a och b, återställning av dolda rader, sparande, enheter och prov. Export av rutnät kontrollerades i PDF och i Word-filens XML.
+
 ## Uppdatering 2026-12-16 · Delrubriker och utskrift
 
 I **Redigera övningsblad** kan läraren nu välja **Delrubrik**, ange före vilken uppgift rubriken ska stå och skriva sin text. Det finns också en knapp på varje huvuduppgift. Klicka på en rubrik för att ändra eller ta bort den. En rubrik ger varken uppgiftsnummer eller poäng.
