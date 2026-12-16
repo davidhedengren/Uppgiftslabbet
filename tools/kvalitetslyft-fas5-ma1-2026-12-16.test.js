@@ -49,3 +49,30 @@ test('procent: den allmänna procentledtråden är ersatt av ledtrådar för jus
   for (const x of ['3.445', '3.446', '3.447', '3.449', '3.450'])
     assert.doesNotMatch(text(id(x).ledtrad), /Procent betyder hundradelar/, x);
 });
+
+test('forandringsfaktor: inga mallfacit eller mallledtrådar, och dubbletter har fått nya tal', () => {
+  const omr = bank.filter(q => q.omr === 'forandringsfaktor');
+  const kort = omr.flatMap(q => [q, ...(q.spelDelar || [])]);
+  for (const k of kort) {
+    assert.doesNotMatch(k.s || '', /vid ökning och \\\(1-p\\\) vid minskning|avvikelse från 1 är förändringen|<strong>Metod:<\/strong>|Steg 1:/, k.id || k.etikett);
+    assert.doesNotMatch(k.ledtrad || '', /Förändringsfaktorn = 1 \+ ökningen i decimalform/);
+  }
+  // Ett delkort har mer än bara svaret i facit.
+  for (const q of omr) for (const d of q.spelDelar || []) assert.match(d.s, /facit-rubrik/, `${q.id}${d.etikett}`);
+  const svar = {'3.153': 4, '3.240': 19, '3.241': 3, '3.242': 1.5, '3.473': 42, '3.474': 8, '3.475': 2.2,
+    '3.243': 15.5, '3.481': 25, '3.478': 1.3, '3.479': 255, '3.480': 500};
+  for (const [x, v] of Object.entries(svar)) nara(Number(id(x).rättSvar), v);
+  assert.doesNotMatch(id('3.480').s, /k r/);
+  assert.deepEqual(id('3.100').rättSvar, [15000, 14100]);
+  assert.deepEqual(id('3.154').rättSvar, [6000, 15525]);
+  // Samma tal i två uppgifter: faktorn 1,12 finns bara i 3.159 a och 150 % bara i 3.158 c.
+  assert.deepEqual(omr.filter(q => /\b1,12\b/.test(text(q.t))).map(q => q.id), ['3.159']);
+  assert.deepEqual(omr.filter(q => /\b150 %/.test(text(q.t))).map(q => q.id), ['3.158']);
+});
+
+test('forandringsfaktor: 3.102 löses grafiskt med pq-formeln som alternativ', () => {
+  const q = id('3.102');
+  assert.match(q.spelDelar[0].s, /<svg/);
+  assert.match(text(q.spelDelar[0].s), /Alternativ: pq-formeln/);
+  assert.match(q.s, /<svg/);
+});
