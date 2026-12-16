@@ -26,11 +26,14 @@ Bygg: `python tools/bygg-ma3c-aterkoppling-2026-12-16.py --skriv` (samma `main` 
 Räknat: 80 · 0,95²⁰ ≈ 28,7; 420 − 15 · 4² = 180; 18/3 = 6 minuter; 180 · 1,02¹⁰ ≈ 219,4; 80 · 2³ = 640.
 Facit, text och rättning är oförändrade.
 
-## Upptäckt, inte ändrat
+## Trasigt absolutbelopp i 1.164 (rättat)
 
-1.164 visar frågan trasigt. Absolutbeloppstecknen har blivit styckebrytningar (`\(d=</p><p>x-20</p><p>\)`), så eleven
-ser ”\(d=”, ”x-20” och ”\)” på egna rader. Samma fel finns i Ma3c 2.1263, Ma1 0.56, Fy1 5.293 och Ma2 1.1008 (sökning
-efter `</p><p>` inne i `\( … \)`). Det hör till fas 5 eller en felrapport.
+1.164 visade frågan trasigt. Absolutbeloppstecknen hade blivit styckebrytningar (`\(d=</p><p>x-20</p><p>\)`), så
+eleven såg ”\(d=”, ”x-20” och ”\)” på egna rader. Rättat till `\(d=|x-20|\)` efter användarens ”fortsätt” på frågan om
+att rätta det (`tools/bygg-ma3c-absolutbelopp-1-164-2026-12-16.py`, test i `tools/kvalitetslyft-fas4-ma3c-2026-12-16.test.js`).
+Bara `t` ändrades, och frågan renderas nu som en formel på mobil och dator. De andra fyra träffarna från sökningen
+(Ma3c 2.1263, Ma1 0.56, Fy1 5.293, Ma2 1.1008) var falsklarm: mönstret gick över två formler i facit, och texterna är
+hela.
 
 ## Kontroller
 

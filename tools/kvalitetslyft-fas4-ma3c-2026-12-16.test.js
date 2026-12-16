@@ -85,3 +85,9 @@ test('kommentarerna utgår från felet i just det svaret (stickprov)', () => {
   assert.match(k('3.1115', 'Klockan 10.18.'), /antalet liter, inte antalet minuter/);
   assert.match(k('3.1026', 'Att temperaturen ökar med 2 % varje minut.'), /exponentiell/);
 });
+
+test('1.164 har ett helt absolutbelopp i frågan, inte styckebrytningar (tools/bygg-ma3c-absolutbelopp-1-164-2026-12-16.py)', () => {
+  const t = kort('1.164').q.t;
+  assert.ok(t.includes('\\(d=|x-20|\\)'), t);
+  assert.doesNotMatch(t, /\\\(d=<\/p>/);
+});
