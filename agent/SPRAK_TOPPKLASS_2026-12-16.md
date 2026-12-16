@@ -48,5 +48,7 @@ identiska uppgiftstexter inom området).
 
 | Bank | Område | Uppgifter ändrade | Anmärkning |
 |---|---|---:|---|
-| mato1 | tangent_sekant | 71 | ”Bestäm”-andel 29 % → 20 %; 1.1211/1.1221 fick egna formuleringar (identiska texter stoppas av ma3-tangent-sekant-2). Kloner 1.1070–1.1077 (åtta kort med samma mall) föreslås slås ihop – fråga användaren. |
+| mato1 | tangent_sekant | 71 + 21 | ”Bestäm”-andel 29 % → 20 %; inledningen ”För funktionen f gäller att” 46 → 25 av 138 (”Kurvan y = …”, ”Grafen till f(x) = … har en tangent i punkten där …”, ”En sekant till kurvan …”), `mato1_topp_tangent_sekant_3.py`; 1.1211/1.1221 fick egna formuleringar (identiska texter stoppas av ma3-tangent-sekant-2). Kloner 1.1070–1.1077 (åtta kort med samma mall) föreslås slås ihop – fråga användaren. |
 | mato1 | gransvarde | 33 | Redan nära NP (”Beräkna lim …”). Ändrat: ”Tabellen/Grafen visar”, ”modelleras av” (fiskar, harar, bävrar, jordens befolkning), metatext (”visa hur du tänker”, ”Visa hur du kommer fram till det.”), ”Vad är lim …?”, ”skriva maskin”, samma ring-förklaring i fyra kort. Kloner att fråga om: 1.29 = 3.03 och 1.09 = 1.488 (samma gränsvärde), 1.44 = 1.136, och fem triviala lim(x + a) 1.103–1.115. |
+
+Samordning: `agent/KVALITETSLYFT_2026-12-16.md` (fas 5, redaktionell granskning) är samma arbete; den här sessionen för in sina områden där.

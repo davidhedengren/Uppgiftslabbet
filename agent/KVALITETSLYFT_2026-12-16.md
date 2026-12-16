@@ -146,7 +146,7 @@ Ställ dem när fasen kräver svaret, och skriv in svaret här med datum.
 | 2 Svarsfält och mobilvy i Kunskapsgymmet | ej påbörjad | – | – |
 | 3 Slumpning | ej påbörjad | – | – |
 | 4 Pedagogisk återkoppling | ej påbörjad | – | – |
-| 5 Redaktionell granskning | ej påbörjad | – | – |
+| 5 Redaktionell granskning | påbörjad (Ma3c) | 2026-12-16 | Ma3c tangent_sekant och gransvarde klara (`agent/SPRAK_TOPPKLASS_2026-12-16.md`); nästa Ma3c-område i planeringens ordning |
 | 6 Uppgiftslabbets arbetsflöde och mobilvy | ej påbörjad | – | – |
 
 ## Skärmbilder
@@ -158,3 +158,4 @@ Ställ dem när fasen kräver svaret, och skriv in svaret här med datum.
 | Datum | Session/fas | Vad gjordes | Filer |
 |---|---|---|---|
 | 2026-12-16 | planering | Användarens granskning inskriven, ordning godkänd, arbetssätt bestämt. Kontrollerat: Ma1 3.459–3.463 identiska, Ma3c 3.877 dygnsmodell, 477 Ma3c-uppgifter börjar ”För funktionen …”, 155 förekomster av ”Pröva sambandet för de givna villkoren.” i Fy1. | `agent/KVALITETSLYFT_2026-12-16.md`, `CLAUDE.md` |
+| 2026-12-16 | fas 5 (språksession, före fas 1) | Ma3c tangent_sekant (92 uppgifter: ”Tabellen/Grafen visar”, ”Den röda linjen är tangent”, ”För funktionen f” 46 → 25) och gransvarde (33). Egen mallseriekontroll per område (`tools/sprak-toppklass-2026-12-16.test.js`). Kloner som väntar på användarens beslut: Ma3c 1.1070–1.1077, 1.29/3.03, 1.09/1.488, 1.44/1.136, 1.103–1.115. | `agent/SPRAK_TOPPKLASS_2026-12-16.md`, `uppgiftermato1.js` |
