@@ -112,10 +112,12 @@ före och efter fasen; deras kända fel fanns redan. Samma gäller `sprak-2026-1
 
 ## Nästa steg
 
-- Pilotprovet (KPI-serien Ma1 och dammserien Ma3c) avslutar fasen, se planen.
-- Fas 2 (svarsfält och mobilvy i Kunskapsgymmet) kräver svar på öppen fråga 1 (bakom en inställning först?).
+- Pilotprovet är klart (KPI-serien Ma1 och dammserien Ma3c), se `agent/KVALITETSLYFT_PILOT_2026-12-16.md` och
+  `tools/kvalitetslyft-pilot-2026-12-16.test.js`. Fas 1 är därmed klar.
+- Fas 2 pågår i en annan session (öppen fråga 1 besvarad: direkt för alla).
 - Fas 3 kopierar `tools/variantnyckel.js` till Kunskapsgymmet och använder `nyckel(kort.t)` och `familj` i
   slumpningen. Gör om användarens simulering (100 pass, åtta uppgifter, Index nivå 2, Ma1a) före och efter.
 - Fas 4 utgår från `granskning/2026-12-16/aterkoppling.md` (Fy1: kopplingar 16 kort, nuklider 13, kärnreaktioner 9,
   sönderfall 8 …).
-- Fas 5 utgår från `granskning/2026-12-16/mallserier.md`.
+- Fas 5 utgår från `granskning/2026-12-16/mallserier.md` (59 grupper och 193 uppgifter efter pilotprovet) och
+  pilotprovets lärdomar.

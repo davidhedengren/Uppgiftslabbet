@@ -22,15 +22,15 @@ Behåll mängdträningen men variera vad eleven gör (beräkna baklänges, grans
 
 | Bank | Uppgifter | Användarens metod: grupper | uppgifter | Variantnyckel: grupper | uppgifter | Kortserier | kort |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Ma1 | 5320 | 23 | 80 | 26 | 92 | 107 | 512 |
+| Ma1 | 5320 | 22 | 75 | 25 | 87 | 106 | 507 |
 | Ma2 | 4793 | 1 | 3 | 1 | 4 | 47 | 195 |
-| Ma3c | 5297 | 22 | 75 | 23 | 78 | 87 | 299 |
+| Ma3c | 5297 | 21 | 70 | 22 | 73 | 86 | 294 |
 | Ma4 | 2581 | 0 | 0 | 0 | 0 | 26 | 132 |
 | Ma5 | 1784 | 7 | 21 | 7 | 21 | 28 | 93 |
 | Fy1 | 5950 | 4 | 12 | 4 | 12 | 7 | 21 |
 | Fy2 | 1928 | 4 | 12 | 4 | 12 | 10 | 31 |
 | AI1 (utanför jämförelsen) | 718 | 0 | 0 | 0 | 0 | 27 | 149 |
-| **Ma1–Ma5, Fy1–Fy2** | 27653 | 61 | 203 | 65 | 219 | 312 | 1283 |
+| **Ma1–Ma5, Fy1–Fy2** | 27653 | 59 | 193 | 63 | 209 | 310 | 1273 |
 
 ## Mallserier per bank och område
 
@@ -55,7 +55,6 @@ Behåll mängdträningen men variera vad eleven gör (beräkna baklänges, grans
 | Genomsnittlig procentuell förändring (`genomsnittlig_forandring`) | 3.498, 3.500, 3.502 | 1 | Beräkna genomsnittlig procentuell förändring | Ett värde ökar från 200 till 242 på 2 år. Bestäm den genomsnittliga årliga förändringsfaktorn. |
 | Genomsnittlig procentuell förändring (`genomsnittlig_forandring`) | 3.503, 3.504, 3.506, 3.508 | 2 | Beräkna genomsnittlig procentuell förändring | Ett värde ökade från 50 000 till 65 000 på 5 år. Hur stor var den genomsnittliga årliga ökningen i procent? |
 | Index (`index`) | 3.455, 3.456, 3.458 | 1 | Procentuell förändring av index | Ett prisindex har basåret 2010, där indexet är 100. År 2024 är indexet 118. Hur många procent har priserna ökat sedan basåret? |
-| Index (`index`) | 3.459, 3.460, 3.461, 3.462, 3.463 | 2 | Index och priser | En vara kostade 250 kr när KPI var 100. Nu är KPI 118. Vad borde varan kosta nu om priset har följt KPI? |
 | Matematiska modeller (`jamfora_modeller`) | 2.538, 2.539, 2.540 | 1, 2 | Jämföra linjär och exponentiell tillväxt | Två sparplaner startar med 1000 kr. Plan A ökar med 50 kr per år. Plan B ökar med 8 % per år. Beräkna värdet av varje plan efter 3 år. |
 | Potensfunktioner (`potensfunktioner`) | 2.362, 2.363, 2.364, 2.365 | 2 | Skalning med potensfunktioner | En storhet beskrivs av en potensfunktion \(y=Cx^{2}\). x-värdet multipliceras med 2. Med vilken faktor multipliceras y-värdet? |
 | Procentuella förändringar och jämförelser (`procent`) | 3.547, 3.548, 3.549 | 2 | Procent i tillämpningar | En månadslön är 34 750 kr före skatt. Efter skatt betalas 25 466 kr ut. Hur många procent av lönen går till skatt? |
@@ -81,7 +80,6 @@ Behåll mängdträningen men variera vad eleven gör (beräkna baklänges, grans
 | Extrempunkter och terrasspunkter (`extrempunkter`) | 3.843, 3.931, 3.975, 2.775, 3.1102 | 2 | Teckenstudium | Funktionen \(f\) har derivatan \(f'(x)=(x-5)(x-7)\). Bestäm x-koordinaten för funktionens lokala minimipunkt. |
 | Extrempunkter och terrasspunkter (`extrempunkter`) | 3.853, 3.979, 3.1112 | 2 | Teckenstudium | För en funktion \(f\) gäller \(f'(x)=(x+5)^2\). Vilken sorts punkt har grafen där \(x=-5\)? |
 | Extrempunkter och terrasspunkter (`extrempunkter`) | 3.865, 3.889, 3.981 | 3 | Teckenstudium | För en funktion \(f\) gäller \(f'(x)=(x-2)^2(x-4)\). Hur många lokala extrempunkter har \(f\)? |
-| Extrempunkter och terrasspunkter (`extrempunkter`) | 3.877, 3.888, 3.971, 3.980, 3.1055 | 3 | Teckenstudium | Vattennivån i en damm under ett dygn beskrivs av \(h(t)\), där \(t\) är tiden i timmar. Nivåns förändringshastighet är \(h'(t)=(t-3)(t-4)\) cm/h. Vid vilken tidpunkt har vattennivån ett lokalt minimum? |
 | Extrempunkter och terrasspunkter (`extrempunkter`) | 3.880, 3.970, 3.974, 3.1086 | 1 | Teckenstudium | För en funktion gäller \(f'(x)=3(x+4)\). Har \(f\) ett lokalt maximum eller ett lokalt minimum där \(x=-4\)? |
 | Extrempunkter och terrasspunkter (`extrempunkter`) | 3.924, 3.976, 2.778, 2.779 | 3 | Teckenstudium | Funktionen \(g\) har derivatan \(g'(x)=-(x+5)(x-3)\). Bestäm x-koordinaten för funktionens lokala minimipunkt. |
 | Extremvärdesproblem med modellering (`extremvarde_modellering`) | 3.868, 3.879, 3.883, 3.933, 3.935 | 2 | Rektanglar och trianglar i figurer | En rektangel har omkretsen \(40\) cm. Om ena sidan är \(x\) cm blir den andra \(20-x\) cm. Vilket x-värde ger störst area? |
@@ -233,7 +231,6 @@ Många är avsiktlig mängdträning (”Lös ekvationen …”). Slumpningen i f
 | `grafisk_ekvationslosning` | 2.464, 2.465, 2.466, 2.467, 2.468 (5) | 5 | 2 | Figuren visar graferna till f och g. Lös ekvationen \(f(x)=g(x)\). |
 | `grafisk_ekvationslosning` | 2.471, 2.472, 2.473 (3) | 3 | 2 | Lös ekvationen \(f(x)=3\) med hjälp av grafen. Den streckade linjen är \(y=3\). |
 | `index` | 3.455, 3.456, 3.458 (3) | 3 | 1 | Ett prisindex har basåret 2010, där indexet är 100. År 2024 är indexet 118. Hur många procent har priserna ök… |
-| `index` | 3.459, 3.460, 3.461, 3.462, 3.463 (5) | 5 | 2 | En vara kostade 250 kr när KPI var 100. Nu är KPI 118. Vad borde varan kosta nu om priset har följt KPI? |
 | `index` | 3.464, 3.466, 3.467 (3) | 3 | 2 | Ett index ökade från 120 till 132. Hur många procent var ökningen? |
 | `jamfora_modeller` | 2.538, 2.539, 2.540 (3) | 3 | 1, 2 | Två sparplaner startar med 1000 kr. Plan A ökar med 50 kr per år. Plan B ökar med 8 % per år. Beräkna värdet … |
 | `komplementhandelse` | 5.449, 5.450, 5.451 (3) | 3 | 1 | Sannolikheten för händelsen A är 0,35. Hur stor är sannolikheten att A inte inträffar? |
@@ -373,7 +370,6 @@ Många är avsiktlig mängdträning (”Lös ekvationen …”). Slumpningen i f
 | `extrempunkter` | 3.853, 3.979, 3.1112 (3) | 3 | 2 | För en funktion \(f\) gäller \(f'(x)=(x+5)^2\). Vilken sorts punkt har grafen där \(x=-5\)? |
 | `extrempunkter` | 3.865, 3.889, 3.981 (3) | 3 | 3 | För en funktion \(f\) gäller \(f'(x)=(x-2)^2(x-4)\). Hur många lokala extrempunkter har \(f\)? |
 | `extrempunkter` | 3.872, 3.1000, 3.1111 (3) | 3 | 2 | Funktionen \(f\) har derivatan \(f'(x)=(x-2)(x-7)\). För vilka x är \(f\) avtagande? |
-| `extrempunkter` | 3.877, 3.888, 3.971, 3.980, 3.1055 (5) | 5 | 3 | Vattennivån i en damm under ett dygn beskrivs av \(h(t)\), där \(t\) är tiden i timmar. Nivåns förändringshas… |
 | `extrempunkter` | 3.880, 3.970, 3.974, 3.1086 (4) | 4 | 1 | För en funktion gäller \(f'(x)=3(x+4)\). Har \(f\) ett lokalt maximum eller ett lokalt minimum där \(x=-4\)? |
 | `extrempunkter` | 3.924, 3.976, 2.778, 2.779 (4) | 4 | 3 | Funktionen \(g\) har derivatan \(g'(x)=-(x+5)(x-3)\). Bestäm x-koordinaten för funktionens lokala minimipunkt. |
 | `extrempunkter` | 3.1310, 3.1313, 3.1319 (3) | 3 | 2, 3 | Gör en teckentabell för \(f'(x)\) och \(f(x)\) när \(f(x)=x^4-8x^2\). |

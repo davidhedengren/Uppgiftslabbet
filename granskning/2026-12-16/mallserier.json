@@ -8,8 +8,8 @@
    "utanforJamforelse": false,
    "uppgifter": 5320,
    "anvandarmetod": {
-    "grupper": 23,
-    "uppgifter": 80
+    "grupper": 22,
+    "uppgifter": 75
    },
    "mallserier": [
     {
@@ -316,25 +316,6 @@
       "Procentuell förändring av index"
      ],
      "exempel": "Ett prisindex har basåret 2010, där indexet är 100. År 2024 är indexet 118. Hur många procent har priserna ökat sedan basåret?"
-    },
-    {
-     "omr": "index",
-     "omrNamn": "Index",
-     "nyckel": "v1-2dv08srp628",
-     "id": [
-      "3.459",
-      "3.460",
-      "3.461",
-      "3.462",
-      "3.463"
-     ],
-     "traningsnivaer": [
-      2
-     ],
-     "familjer": [
-      "Index och priser"
-     ],
-     "exempel": "En vara kostade 250 kr när KPI var 100. Nu är KPI 118. Vad borde varan kosta nu om priset har följt KPI?"
     },
     {
      "omr": "jamfora_modeller",
@@ -1675,23 +1656,6 @@
       1
      ],
      "exempel": "Ett prisindex har basåret 2010, där indexet är 100. År 2024 är indexet 118. Hur många procent har priserna ökat sedan basåret?"
-    },
-    {
-     "omr": "index",
-     "omrNamn": "Index",
-     "nyckel": "v1-2dv08srp628",
-     "kort": [
-      "3.459",
-      "3.460",
-      "3.461",
-      "3.462",
-      "3.463"
-     ],
-     "antalUppgifter": 5,
-     "traningsnivaer": [
-      2
-     ],
-     "exempel": "En vara kostade 250 kr när KPI var 100. Nu är KPI 118. Vad borde varan kosta nu om priset har följt KPI?"
     },
     {
      "omr": "index",
@@ -3579,8 +3543,8 @@
    "utanforJamforelse": false,
    "uppgifter": 5297,
    "anvandarmetod": {
-    "grupper": 22,
-    "uppgifter": 75
+    "grupper": 21,
+    "uppgifter": 70
    },
    "mallserier": [
     {
@@ -3686,25 +3650,6 @@
       "Teckenstudium"
      ],
      "exempel": "För en funktion \\(f\\) gäller \\(f'(x)=(x-2)^2(x-4)\\). Hur många lokala extrempunkter har \\(f\\)?"
-    },
-    {
-     "omr": "extrempunkter",
-     "omrNamn": "Extrempunkter och terrasspunkter",
-     "nyckel": "v1-kazg3uh7so",
-     "id": [
-      "3.877",
-      "3.888",
-      "3.971",
-      "3.980",
-      "3.1055"
-     ],
-     "traningsnivaer": [
-      3
-     ],
-     "familjer": [
-      "Teckenstudium"
-     ],
-     "exempel": "Vattennivån i en damm under ett dygn beskrivs av \\(h(t)\\), där \\(t\\) är tiden i timmar. Nivåns förändringshastighet är \\(h'(t)=(t-3)(t-4)\\) cm/h. Vid vilken tidpunkt har vattennivån ett lokalt minimum?"
     },
     {
      "omr": "extrempunkter",
@@ -4892,23 +4837,6 @@
       2
      ],
      "exempel": "Funktionen \\(f\\) har derivatan \\(f'(x)=(x-2)(x-7)\\). För vilka x är \\(f\\) avtagande?"
-    },
-    {
-     "omr": "extrempunkter",
-     "omrNamn": "Extrempunkter och terrasspunkter",
-     "nyckel": "v1-kazg3uh7so",
-     "kort": [
-      "3.877",
-      "3.888",
-      "3.971",
-      "3.980",
-      "3.1055"
-     ],
-     "antalUppgifter": 5,
-     "traningsnivaer": [
-      3
-     ],
-     "exempel": "Vattennivån i en damm under ett dygn beskrivs av \\(h(t)\\), där \\(t\\) är tiden i timmar. Nivåns förändringshastighet är \\(h'(t)=(t-3)(t-4)\\) cm/h. Vid vilken ti…"
     },
     {
      "omr": "extrempunkter",
