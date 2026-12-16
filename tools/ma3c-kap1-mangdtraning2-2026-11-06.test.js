@@ -10,14 +10,19 @@ const path = require('path');
 const c = { window: {} };
 vm.runInNewContext(fs.readFileSync(path.join(__dirname, '../uppgiftermato1.js'), 'utf8'), c);
 const bank = c.window.BANKMATO1;
-const nya = Array.from({ length: 32 }, (_, i) => bank.find((q) => q.id === `1.${1046 + i}`));
+// 2026-12-16 (användarbeslut, tools/bygg-ma3-mallkloner-2026-12-16.py): sekantklonerna 1.1071, 1.1072, 1.1074,
+// 1.1076 och 1.1077 togs bort, och 1.1073 (figur) och 1.1075 (sammanhang) byggdes om; de kontrolleras i
+// tools/ma3-mallkloner-2026-12-16.test.js. Här prövas resten av omgången som förut.
+const UTANFOR = new Set(['1.1071', '1.1072', '1.1073', '1.1074', '1.1075', '1.1076', '1.1077']);
+const nya = Array.from({ length: 32 }, (_, i) => `1.${1046 + i}`).filter((id) => !UTANFOR.has(id))
+  .map((id) => bank.find((q) => q.id === id));
 const js = (t) => t.replace(/−/g, '-').replace(/\\dfrac\{([^{}]+)\}\{([^{}]+)\}/g, '(($1)/($2))')
   .replace(/\s+/g, '').replace(/\^/g, '**').replace(/(?<=[0-9xh)])(?=[xh(])/g, '*').replace(/(^|\()-/g, '$10-');
 const fn = (t, v = 'x') => new Function(v, `return ${js(t)};`);
 const delar = (q) => (q.spelDelar ? q.spelDelar.map((d, i) => ({ d, r: q.rättSvar[i] })) : [{ d: q, r: q.rättSvar }]);
 const nara = (a, b) => Math.abs(a - b) < 1e-9;
 
-test('32 uppgifter, 102 kort på nivå 2–3 med stigande svårighet', () => {
+test('25 kvarvarande uppgifter, 74 kort på nivå 2–3 med stigande svårighet', () => {
   assert.ok(nya.every(Boolean));
   assert.equal(new Set(bank.map((q) => q.id)).size, bank.length);
   const omr = {};
@@ -29,8 +34,8 @@ test('32 uppgifter, 102 kort på nivå 2–3 med stigande svårighet', () => {
     assert.ok(n.every((v) => v === 2 || v === 3), q.id);
     assert.equal(JSON.stringify(n), JSON.stringify([...n].sort()), q.id);
   }
-  assert.deepEqual(omr, { rationella_uttryck: 10, polynomfunktioner: 14, tangent_sekant: 8 });
-  assert.equal(kort, 102);
+  assert.deepEqual(omr, { rationella_uttryck: 10, polynomfunktioner: 14, tangent_sekant: 1 });
+  assert.equal(kort, 74);
 });
 
 test('uteslutna x gör nämnaren noll, och nollställen gör bara täljaren noll', () => {

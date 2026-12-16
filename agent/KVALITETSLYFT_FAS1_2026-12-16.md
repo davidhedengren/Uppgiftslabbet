@@ -112,6 +112,7 @@ före och efter fasen; deras kända fel fanns redan. Samma gäller `sprak-2026-1
 
 ## Nästa steg
 
+- Pilotprovet (KPI-serien Ma1 och dammserien Ma3c) avslutar fasen, se planen.
 - Fas 2 (svarsfält och mobilvy i Kunskapsgymmet) kräver svar på öppen fråga 1 (bakom en inställning först?).
 - Fas 3 kopierar `tools/variantnyckel.js` till Kunskapsgymmet och använder `nyckel(kort.t)` och `familj` i
   slumpningen. Gör om användarens simulering (100 pass, åtta uppgifter, Index nivå 2, Ma1a) före och efter.

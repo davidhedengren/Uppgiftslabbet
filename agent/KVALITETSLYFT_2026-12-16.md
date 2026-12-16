@@ -93,6 +93,23 @@ eller en tydlig del av den och avslutar med commit, push och uppdaterad lägesta
      den inaktuell. `nyckel(html)` = `v1-` + hash av textmallen; metoden är `familj`; sammanhang är inte byggt.
      `spelkort(u)` ger samma kort som Kunskapsgymmets `expandGameTask`. Listan byggs med
      `node tools/bygg-mallserier.js`. Detaljer: `agent/KVALITETSLYFT_FAS1_2026-12-16.md`.
+   - **Pilotprov sist i fasen (användarbeslut 2026-12-16)**, så att användaren ser förbättrade uppgifter direkt och
+     arbetssättet kan justeras innan fas 5:
+     - **KPI-serien Ma1 3.459–3.463** (område `index`, nivå 2). Behåll mängdträningen men variera vad eleven gör, med
+       användarens utkast (se Skärmbilder, flik 04) som utgångspunkt: beräkna det nya priset (3.459, till exempel
+       jackan), räkna baklänges till det ursprungliga priset (3.460, årskortet), granska ett påstående om
+       prisutvecklingen (3.461, Alis lunch, ”Motivera.”), och för 3.462–3.463 till exempel avgöra om en prisökning
+       följer inflationen eller tolka ett index. Läs först de andra KPI-uppgifterna i området (3.469, 3.535, 3.634,
+       3.635, 3.638, 3.642, 3.465, 3.467) så att de nya inte krockar med dem.
+     - **Dammserien Ma3c 3.877, 3.888, 3.971, 3.980 och 3.1055.** Rimliga modeller (till exempel mätning under sex
+       timmar i stället för ett dygn; räkna själv hur mycket nivån ändras) och olika frågor: när nivån går från att
+       sjunka till att stiga, när den sjunker, och en variant med en graf över förändringshastigheten.
+     - Id:n behålls. Varje ändrad uppgift får nytt facit enligt `agent/FACITMALL.md` (för 3.461 ett resonemang), ny
+       ledtråd, ny självrättning (`rättSvar`, `svarFormat`, delkort och alternativ med kommentarer), och kontroll av
+       nivå, `traningsniva`, miniräknare och GeoGebra. Figur där den hjälper (indexdiagram, graf över h′(t)).
+     - Rendera och läs uppgift, delkort, facit och ledtråd, kör `tools/kg-sjalvrattning-kontroll.cjs` med svar som ska
+       godtas och underkännas, synka till Kunskapsgymmet och visa användaren före och efter. Skriv in lärdomarna om
+       arbetssättet här, så att fas 5 kan använda dem.
 2. **Svarsfält och mobilvy i Kunskapsgymmet** (`kunskapsgymmet/index.html`, Kunskapsgymmets egen fil).
    - Först: värdetabeller där frågetecknen motsvarar svarsfälten ett till ett (kopplingen hittas automatiskt och
      kontrolleras med test), enheten en gång direkt efter svarsfältet (testfall Ma1 2.550 b), tangentbord efter
@@ -134,6 +151,21 @@ eller en tydlig del av den och avslutar med commit, push och uppdaterad lägesta
 - Avsluta sessionen med att uppdatera **lägestabellen** och **loggen** nedan, och skriv vad nästa steg är. Rapportera
   kort på svenska till användaren, med exempel på före och efter.
 
+## Parallella sessioner
+
+Användaren kan köra flera sessioner samtidigt, även med andra AI-verktyg (som läser `AGENTS.md`). För att de inte ska
+skriva över varandra:
+
+- **Markera fasen innan du börjar.** Skriv ”pågår (datum, verktyg/modell)” i lägestabellens Läge-kolumn, committa och
+  pusha direkt. Ta inte en fas, eller samma bank och område, som redan står som pågående.
+- Faser som rör olika filer kan gå samtidigt: fas 1 (`tools/`, nya filer) med fas 2 (Kunskapsgymmets `index.html`),
+  och fas 4 och 5 i **olika banker**. Två sessioner får inte ändra samma bankfil eller samma `index.html` samtidigt.
+  Fas 3 bygger på fas 1 och väntar tills den är klar.
+- `git pull --rebase` precis före varje commit. Vid konflikt: behåll båda sidornas ändringar, kontrollera bankfilen
+  med `json.loads` och kör testerna igen. Ingen force push.
+- `BANK_VERSION` i Kunskapsgymmet och lägestabellen här är vanliga konfliktställen: ta den senaste versionen och lägg
+  till din ändring.
+
 ## Öppna frågor till användaren
 
 Ställ dem när fasen kräver svaret, och skriv in svaret här med datum.
@@ -147,7 +179,7 @@ Ställ dem när fasen kräver svaret, och skriv in svaret här med datum.
 
 | Fas | Läge | Senast | Nästa steg |
 |---|---|---|---|
-| 1 Variantnyckel och kvalitetskontroll | klar | 2026-12-16 | – (orimliga storlekar i modeller byggdes inte, se fasloggen; läses för hand i fas 5) |
+| 1 Variantnyckel och kvalitetskontroll | pågår (2026-12-16, Claude Code/Opus): variantnyckel, mallserielista och kontroller klara | 2026-12-16 | Pilotprovet (KPI-serien Ma1 3.459–3.463, dammserien Ma3c). Orimliga storlekar i modeller byggdes inte, se `agent/KVALITETSLYFT_FAS1_2026-12-16.md`; läses för hand i fas 5 |
 | 2 Svarsfält och mobilvy i Kunskapsgymmet | ej påbörjad | – | Ställ öppen fråga 1, börja med värdetabeller och enhet (Ma1 2.550 b, Ma1a 2.716) |
 | 3 Slumpning | ej påbörjad | – | Kopiera `tools/variantnyckel.js` till Kunskapsgymmet; gör om simuleringen före och efter |
 | 4 Pedagogisk återkoppling | ej påbörjad | – | Underlag: `granskning/2026-12-16/aterkoppling.md` (73 Fy1-kort med ”Pröva sambandet …”); ställ öppen fråga 2 |
@@ -170,6 +202,7 @@ Bilderna visar dagens vy bredvid förslaget. Lokala tester av Uppgiftslabbet e86
 
 | Datum | Session/fas | Vad gjordes | Filer |
 |---|---|---|---|
+| 2026-12-16 | planering | Pilotprov lagt sist i fas 1: KPI-serien Ma1 3.459–3.463 och dammserien Ma3c 3.877, 3.888, 3.971, 3.980, 3.1055 (användarbeslut). | `agent/KVALITETSLYFT_2026-12-16.md` |
 | 2026-12-16 | planering | Fyra skärmbilder från användarens förslagssida sparade och beskrivna under Skärmbilder. | `granskning/2026-12-16/*.png` |
 | 2026-12-16 | fas 1 | Variantnyckel (`tools/variantnyckel.js`, räknas ur texten, sparas inte i bankerna), mallserielista (`tools/bygg-mallserier.js`: användarens metod ger exakt 61 grupper/203 uppgifter på e864629 och i dag; nyckeln 65/219; 312 kortserier), lista över generisk återkoppling (73 Fy1-kort/150 alternativ med ”Pröva sambandet …”, som användaren räknade). Validatorn flaggar `TEMPLATE_SERIES` (65), `REPEATED_OPENING` (29), `GENERIC_FEEDBACK`, `MISSING_FEEDBACK` (bara INFO). Krav på att läsa 10–15 närliggande uppgifter i SPRAKOMSKRIVNING och KVALITETSKONTROLL. Inga uppgifter ändrade. | `agent/KVALITETSLYFT_FAS1_2026-12-16.md`, `tools/variantnyckel*.js`, `tools/bygg-mallserier.js`, `tools/granska-uppgifter*.js`, `granskning/2026-12-16/mallserier.*`, `aterkoppling.*` |
 | 2026-12-16 | planering | Användarens granskning inskriven, ordning godkänd, arbetssätt bestämt. Kontrollerat: Ma1 3.459–3.463 identiska, Ma3c 3.877 dygnsmodell, 477 Ma3c-uppgifter börjar ”För funktionen …”, 155 förekomster av ”Pröva sambandet för de givna villkoren.” i Fy1. | `agent/KVALITETSLYFT_2026-12-16.md`, `CLAUDE.md` |

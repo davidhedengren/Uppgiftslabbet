@@ -52,3 +52,17 @@ identiska uppgiftstexter inom området).
 | mato1 | gransvarde | 33 | Redan nära NP (”Beräkna lim …”). Ändrat: ”Tabellen/Grafen visar”, ”modelleras av” (fiskar, harar, bävrar, jordens befolkning), metatext (”visa hur du tänker”, ”Visa hur du kommer fram till det.”), ”Vad är lim …?”, ”skriva maskin”, samma ring-förklaring i fyra kort. Kloner att fråga om: 1.29 = 3.03 och 1.09 = 1.488 (samma gränsvärde), 1.44 = 1.136, och fem triviala lim(x + a) 1.103–1.115. |
 
 Samordning: `agent/KVALITETSLYFT_2026-12-16.md` (fas 5, redaktionell granskning) är samma arbete; den här sessionen för in sina områden där.
+
+## Mallkloner sammanslagna (användarbeslut 2026-12-16: ”ja, jag håller med ditt förslag”)
+
+Byggskript `tools/bygg-ma3-mallkloner-2026-12-16.py` (byter objekten textuellt, kan köras om), test
+`tools/ma3-mallkloner-2026-12-16.test.js`; `tools/ma3-gransvarden-2026-10-24.test.js` ändrat med kommentar.
+
+- tangent_sekant: 1.1070 kvar (algebraisk grundversion). 1.1073 blev figuruppgift (graf till f(x) = x²/4 + 1 med
+  A, P, B och tangenten y = x: sekant AB = 1, sekant PB = 1,5, tangent i P = 1; facit påpekar att tangenten är
+  parallell med AB). 1.1075 fick sammanhang (Lina cyklar, s(t) = t² + 2t: 6 m/s, 10,1 m/s, h + 10, 10 m/s med
+  rimlighetskontroll 36 km/h). Borttagna: 1.1071, 1.1072, 1.1074, 1.1076, 1.1077.
+- gransvarde: 1.103 fick a)–c) (lim(x + 1), lim(x − 3), lim(x + 4)); borttagna 1.106, 1.109, 1.112, 1.115.
+  Borttagna dubbletter: 3.03 (= 1.29) och 1.488 (= 1.09 utan förklaringsdelen).
+- 1.44 (tabell) och 1.136 (algebraiskt) står kvar: samma gränsvärde men olika representation och metod.
+- Renderat och läst: fråga, figur, facit och ledtrådar för 1.1073, 1.1075 och 1.103.
