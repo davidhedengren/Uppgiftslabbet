@@ -34,7 +34,10 @@ test('Variationerna prövar även nya enheter, jämförelser och situationer',()
  assert.deepEqual(q(6,2).rättSvar,[450,750]);assert.deepEqual(q(8,2).rättSvar,[450,7.5]);
  assert.deepEqual(q(9,1).rättSvar,['5/8','3/10']);assert.deepEqual(q(9,2).rättSvar,['7/12','2/5']);
  close(q(20,1).rättSvar,4*1.8-6*.75);close(q(20,2).rättSvar,3*2.5-7*.8);
- close(q(24,1).rättSvar,80000-.3*20000);close(q(24,2).rättSvar,65000-.2*15000);
+ // Kvalitetslyftet fas 5 (2026-12-16): varianterna av uppgift 22 och 24 frågar nu efter något annat än
+ // originalet (lön efter skatt, lön före skatt, avdragets andel av hela priset, arbetskostnaden baklänges).
+ close(q(22,1).rättSvar,28000*.77);close(q(22,2).rättSvar,24000/.75);
+ close(q(24,1).rättSvar,.3*20000/80000*100);close(q(24,2).rättSvar,(65000-62000)/.2);
  close(q(26,1).rättSvar,15*4/5);close(q(26,2).rättSvar,20*3/5);
  close(q(27,1).rättSvar,30*24*3600/3*.4/1000);close(q(27,2).rättSvar,7*24*3600/5*.2/1000);
  assert.equal(q(28,1).rättSvar,'1/4');assert.equal(q(28,2).rättSvar,'1/2');assert.deepEqual(q(29,1).rättSvar,[12,40]);close(q(29,2).rättSvar,3.84e8/3e8);
