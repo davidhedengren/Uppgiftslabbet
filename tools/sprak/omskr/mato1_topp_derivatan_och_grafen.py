@@ -1,0 +1,67 @@
+# Ma3c derivatan_och_grafen, fas 5 i kvalitetslyftet (2026-12-16). Hela området lästes (99 kort).
+# x, f, f′ och punkter utan formelsättning (särskilt 3.1233–3.1245), "Grafen visar f′" → "Figuren visar
+# grafen till f′", "separata x-områden" → intervall, "Funktionen … är given", "För f(x) = …, ge …",
+# "Beskriv f:s växande … intervall", "Tabellen visar". Facit och tal oförändrade.
+# 2.647 och 2.655 hade samma text; 2.655 frågar nu efter maximi- och minimipunkter sammanlagt.
+AUTO = {
+    '2.125': [(' x-koordinat', ' \\(x\\)-koordinat')],
+    '3.416': [(' x-värde', ' \\(x\\)-värde')],
+    '3.507': [(' x-värde', ' \\(x\\)-värde')],
+    '3.511': [(' x-koordinat', ' \\(x\\)-koordinat')],
+    '3.554': [(' x-värde', ' \\(x\\)-värde')],
+    '3.644': [(' x-värde', ' \\(x\\)-värde')],
+    '3.723': [(' x-värde', ' \\(x\\)-värde')],
+    '2.695': [(' x-värde', ' \\(x\\)-värde')],
+    '3.1233': [(' x-värde', ' \\(x\\)-värde')],
+    '3.1234': [(' x-koordinat', ' \\(x\\)-koordinat')],
+    '3.1236': [(' x-värde', ' \\(x\\)-värde')],
+    '3.1240': [(' x-koordinat', ' \\(x\\)-koordinat')],
+}
+MAN = {
+    '2.165': [(r'<p>Grafen visar en fjärdegradsfunktion.', r'<p>Figuren visar grafen till en fjärdegradsfunktion \(f\).')],
+    '2.170': [(r'<p>Grafen visar \(f\).', r'<p>Figuren visar grafen till \(f\).')],
+    '2.272': [(r'<p>För \(f(x)=x^2\), ge ett exempel på en annan funktion \(g\) sådan att</p>', r'<p>För funktionen \(f\) gäller att \(f(x)=x^2\). Ge ett exempel på en funktion \(g\) sådan att</p>')],
+    '2.274': [(r'<p>För \(f(x)=x^3-12x\):</p>', r'<p>För funktionen \(f\) gäller att \(f(x)=x^3-12x\).</p>')],
+    '2.279': [(r'<p>Grafen visar derivatans funktion \(f^{\prime}\).</p>', r'<p>Figuren visar grafen till derivatan \(f^{\prime}\).</p>')],
+    '3.233': [(r'<p>Figuren visar derivatan \(f^{\prime}\), som', r'<p>Figuren visar grafen till derivatan \(f^{\prime}\), som')],
+    '3.253': [(r'<p>Funktionen</p><p>\[f(x)=x+\frac2x,\qquad x\neq0,\]</p><p>är given.</p>', r'<p>För funktionen \(f\) gäller att</p><p>\[f(x)=x+\frac2x,\qquad x\neq0.\]</p>')],
+    '3.416': [(r'<p>Grafen visar en primitiv funktion', r'<p>Figuren visar grafen till en primitiv funktion')],
+    '3.644': [(r"Figuren visar \(f'(x)\).", r"Figuren visar grafen till derivatan \(f'\).")],
+    '3.724': [(r"<p>Derivatan är \(g'(x)=", r"<p>Funktionen \(g\) har derivatan \(g'(x)=")],
+    '3.780': [(r'<p>Grafen visar \(f^{\prime}\).</p>', r'<p>I figuren visas grafen till derivatan \(f^{\prime}\).</p>')],
+    '2.655': [(r'<p>Hur många lokala extrempunkter har \(f\)?</p>', r'<p>Hur många maximi- och minimipunkter har grafen till \(f\) sammanlagt?</p>')],
+    '3.786': [(r'Beskriv \(f\):s växande och avtagande intervall', r'Ange var \(f\) är växande respektive avtagande')],
+    '2.660': [(r'På hur många separata x-områden är funktionen avtagande?', r'På hur många skilda intervall är funktionen avtagande?')],
+    '2.661': [(r'På hur många separata x-områden är funktionen avtagande?', r'På hur många skilda intervall är funktionen avtagande?')],
+    '2.695': [(r"<p>Grafen visar derivatan \(f'\).</p>", r"<p>Figuren visar grafen till derivatan \(f'\).</p>")],
+    '3.1155': [(r'För en funktion gäller \(f^{\prime}(2)=0\).', r'För en funktion gäller att \(f^{\prime}(2)=0\).')],
+    '3.1233': [(r'<p>Figuren visar derivatan till f. Funktionen g ges av \(g(x)=f(x)-x\). Vid vilket x-värde har g en lokal maximipunkt?</p>',
+                r"<p>Figuren visar grafen till derivatan \(f'\). För funktionen \(g\) gäller att \(g(x)=f(x)-x\). Vid vilket \(x\)-värde har \(g\) en lokal maximipunkt?</p>")],
+    '3.1234': [(r'<p>Grafen visar f′. Bestäm x-koordinaten för en lokal maximipunkt till \(h(x)=7-2f(x)\).</p>',
+                r"<p>Figuren visar grafen till \(f'\). Bestäm \(x\)-koordinaten för en lokal maximipunkt till \(h(x)=7-2f(x)\).</p>")],
+    '3.1235': [(r'<p>Figuren visar f′ och man vet att f(1) = 4. Melvin säger att f(3) kan vara mindre än 4 eftersom f′(2) = 0.',
+                r"<p>Figuren visar grafen till \(f'\), och det gäller att \(f(1)=4\). Melvin säger att \(f(3)\) kan vara mindre än 4 eftersom \(f'(2)=0\).")],
+    '3.1236': [(r'<p>Figuren visar f′. Funktionen \(g(x)=f(x)-2x\) har två horisontella tangenter. Ange x-värdet för g:s lokala minimum och sedan x-värdet för dess lokala maximum.</p>',
+                r"<p>Figuren visar grafen till \(f'\). Grafen till \(g(x)=f(x)-2x\) har två horisontella tangenter. Ange först \(x\)-värdet för den lokala minimipunkten till \(g\) och sedan \(x\)-värdet för den lokala maximipunkten.</p>")],
+    '3.1237': [(r'<p>Figuren visar derivatorna till två funktioner.', r'<p>Figuren visar graferna till derivatorna av två funktioner \(f\) och \(g\).')],
+    '3.1238': [(r'<p>Grafen visar hur temperaturen T ändras.', r'<p>Figuren visar hur temperaturen \(T\) ändras.')],
+    '3.1240': [(r'<p>Linjen genom (1, −1) och (5, 7) är parallell med två tangenter till f. Figuren visar f′. Ange tangentpunkternas x-koordinater, den mindre först.</p>',
+                r"<p>Figuren visar grafen till \(f'\). Linjen genom punkterna \((1,\,-1)\) och \((5,\,7)\) är parallell med två av tangenterna till kurvan \(y=f(x)\). Ange tangeringspunkternas \(x\)-koordinater, den mindre först.</p>")],
+    '3.1241': [(r'<p>Funktionen f är kontinuerlig', r'<p>Funktionen \(f\) är kontinuerlig'),
+               (r'Tabellen visar fyra funktionsvärden. Hur många nollställen har f på intervallet?', r'I tabellen visas fyra funktionsvärden. Hur många nollställen har \(f\) på intervallet?')],
+    '3.1242': [(r'<p>Grafen visar f′ på intervallet \(0\le x\le4\). Selma påstår att det största värdet på f är 2.',
+                r"<p>Figuren visar grafen till \(f'\) på intervallet \(0\le x\le4\). Selma påstår att det största värdet på \(f\) är 2.")],
+    '3.1243': [(r'<p>Figuren visar f′. Man vet att f(0) = 2. Hur mycket större är f(4) än f(0)?</p>',
+                r"<p>Figuren visar grafen till \(f'\), och det gäller att \(f(0)=2\). Hur mycket större är \(f(4)\) än \(f(0)\)?</p>")],
+    '3.1244': [(r'<p>Figuren visar f′ och man vet att f(2) = 4. Bestäm ekvationen för tangenten till f vid x = 2.</p>',
+                r"<p>Figuren visar grafen till \(f'\), och det gäller att \(f(2)=4\). Bestäm ekvationen för tangenten till kurvan \(y=f(x)\) i punkten där \(x=2\).</p>")],
+    '3.1245': [(r'Kostnaden för x ton är K(x) tusen kronor. Figuren visar K′.', r"Kostnaden för \(x\) ton är \(K(x)\) tusen kronor. Figuren visar grafen till \(K'\).")],
+    '3.1291': [(r'<p>Funktionen \(f(x)=x^2-6x\) är given.</p>', r'<p>För funktionen \(f\) gäller att \(f(x)=x^2-6x\).</p>')],
+    '3.1293': [(r'<p>Funktionen \(f(x)=x^3-3x\) är given.</p>', r'<p>För funktionen \(f\) gäller att \(f(x)=x^3-3x\).</p>')],
+    '3.1295': [(r'<p>Funktionen \(f(x)=2x^3-9x^2+12x\) är given.</p>', r'<p>För funktionen \(f\) gäller att \(f(x)=2x^3-9x^2+12x\).</p>')],
+    '3.1367': [(r"<p>Grafen visar derivatan \(f'\) till en funktion \(f\).</p>", r"<p>I figuren visas grafen till derivatan \(f'\) för en funktion \(f\).</p>")],
+}
+
+R = {}
+for uid in list(AUTO) + [u for u in MAN if u not in AUTO]:
+    R[uid] = {'ers': MAN.get(uid, []) + AUTO.get(uid, [])}
