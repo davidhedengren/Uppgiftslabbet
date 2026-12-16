@@ -7,9 +7,9 @@
  *   - varje markerat fel alternativ visar sin egen kommentar (samma text som i banken, inte generisk),
  *   - det rätta alternativet visar sin kommentar,
  *   - facit visas, och inga sidfel uppstår.
- * Dessutom väljs varje felaktigt alternativ för sig (överlämningen KVALITETSLYFT_ATERKOPPLING_UTAN_AI.md): före
- * rättningen syns ingen kommentar, och efter rättningen syns bara det valda felets och de rätta alternativens
- * kommentarer, alltså de två förklaringar som eleven läser tillsammans.
+ * Dessutom väljs varje alternativ för sig (överlämningen KVALITETSLYFT_ATERKOPPLING_UTAN_AI.md): före
+ * rättningen syns ingen kommentar, och efter rättningen syns bara kommentarer för valda och rätta alternativ.
+ * Även poängen kontrolleras för varje enskilt val.
  * Med SKARMBILDER=<mapp> sparas en skärmbild per kort på mobil (390 × 844) och dator (1280 × 900). Den visar det
  * sista enskilda felvalet tillsammans med det rätta svarets kommentar (facit är då stängt).
  *
@@ -111,14 +111,20 @@ async function provaEnskilda(page, kid) {
     const fel = [];
     const lista = altLista(c);
     const synliga = () => lista.map((a, i) => i).filter((i) => { const el = document.getElementById('altkom-' + i); return el && !el.hidden; });
-    lista.forEach((a, valt) => {
-      if (a.ratt) return;
+    // Rätt först så att enskilda felval fortfarande visas i skärmbilderna.
+    const val = lista.map((a, i) => i).sort((i, j) => Number(!!lista[j].ratt) - Number(!!lista[i].ratt));
+    val.forEach((valt) => {
+      const a = lista[valt];
       state.kedja = null;
       Object.assign(state, { currentTask: c, answered: false, solutionShown: false, partResults: [], partIndex: 0, aktivRuta: 0, altValda: new Set(), samladKomplettering: false, hintVisible: false });
       renderTraining();
       if (synliga().length) fel.push(`kommentar syns före rättningen: ${a.txt}`);
       vaxlaAlt(valt);
+      window.resultat = null;
       kollaAlt();
+      const antal = lista.filter(b => b.ratt).length;
+      if (!Array.isArray(window.resultat) || window.resultat.length !== antal ||
+          window.resultat.filter(Boolean).length !== Number(!!a.ratt)) fel.push(`fel poäng för ${a.txt}`);
       const vant = lista.map((b, i) => i).filter((i) => i === valt || lista[i].ratt);
       if (JSON.stringify(synliga()) !== JSON.stringify(vant)) fel.push(`fel kommentarer syns vid valet ”${a.txt}”: ${synliga().join(',')}`);
     });
@@ -127,7 +133,7 @@ async function provaEnskilda(page, kid) {
 }
 
 (async () => {
-  const browser = await chromium.launch();
+  const browser = await chromium.launch({executablePath: process.env.CHROMIUM || undefined});
   const vyer = [['mobil', { width: 390, height: 844 }], ['dator', { width: 1280, height: 900 }]];
   try {
     for (const [namn, vy] of vyer) {

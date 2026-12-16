@@ -7038,6 +7038,22 @@ function altFacit(x){
   return ratt.length?`<p class="facit-svar"><strong>Rätt svar:</strong> ${ratt.join('; ')}</p>`:'';
 }
 
+// I bankvyn kan facit redan ha svaret i en egen ruta. Behåll förklaringar,
+// flera rätta svar och formaterade alternativ som separata rader vid tvekan.
+function bankFacit(x){
+  const lösning=LOS(x?.s||'');
+  const tillägg=altFacit(x);
+  if(!tillägg) return lösning;
+  const rätt=x.alternativ.filter(a=>a?.ratt);
+  const rader=lösning.match(/class="facit-svar"/g);
+  if(rätt.length!==1 || rader?.length!==1) return lösning+tillägg;
+  const rad=/<p class="facit-svar">\s*<strong>Svar:<\/strong>\s*([^<]+)<\/p>/.exec(lösning);
+  const ren=s=>String(s).trim().replace(/\s+/g,' ').replace(/\.$/,'');
+  if(!rad || !ren(rad[1]) || ren(rad[1])!==ren(rätt[0].txt)) return lösning+tillägg;
+  const bokstav=altBokstav(x.alternativ.indexOf(rätt[0]));
+  return lösning.replace(rad[0],()=>rad[0].replace(/<\/strong>\s*/, '</strong> '+bokstav+'. '));
+}
+
 function LOS(html){
   if(!html) return '';
   html=bankBildadresser(html);
@@ -7646,7 +7662,7 @@ function rita(sida){
     b.textContent=på?'Dölj facit':'Visa facit';
     if(på && box.dataset.laddad!=='1'){
       const uppgift=DB.bank.find(x=>x.id===id);
-      box.innerHTML=LOS(uppgift?.s||'')+altFacit(uppgift);
+      box.innerHTML=bankFacit(uppgift);
       box.dataset.laddad='1';
       renderKatex(box);
     }

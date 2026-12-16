@@ -12,7 +12,7 @@ Kunskapsgymmet visar (`spel` inte `false`, delkort för sig). Generiska kommenta
 | Ma3c | 0 | 0 | 0 | 0 |
 | Ma4 | 0 | 0 | 0 | 15 |
 | Ma5 | 0 | 0 | 0 | 30 |
-| Fy1 | 0 | 0 | 66 | 0 |
+| Fy1 | 0 | 0 | 4 | 0 |
 | Fy2 | 4 | 12 | 0 | 17 |
 | AI1 | 0 | 0 | 0 | 0 |
 
@@ -55,72 +55,10 @@ Kunskapsgymmet visar (`spel` inte `false`, delkort för sig). Generiska kommenta
 
 | Område | Kort | Generiska på fel svar | på rätt svar | Fel utan kommentar | Kommentarer |
 |---|---|---:|---:|---:|---|
-| `arkimedes` | 6.722 | 0 | 1 | 0 | Rätt. |
-| `at_diagram` | 3.737 | 0 | 1 | 0 | Rätt. |
-| `em_stralning` | 9.473 | 0 | 1 | 0 | Rätt. |
-| `em_stralning` | 9.474 | 0 | 1 | 0 | Rätt. |
-| `em_stralning` | 9.479 | 0 | 1 | 0 | Rätt. |
-| `em_stralning` | 9.480 | 0 | 1 | 0 | Rätt. |
-| `fasandring` | 7.263 | 0 | 1 | 0 | Rätt. |
-| `fasandring` | 7.267 | 0 | 1 | 0 | Rätt. |
-| `fission` | 9.455 | 0 | 1 | 0 | Rätt. |
-| `fission` | 9.456 | 0 | 1 | 0 | Rätt. |
-| `fission` | 9.457 | 0 | 1 | 0 | Rätt. |
-| `fjadrar` | 4.1163 | 0 | 1 | 0 | Rätt. |
-| `fjadrar` | 4.1164 | 0 | 1 | 0 | Rätt. |
-| `friktion` | 4.1135 | 0 | 1 | 0 | Rätt. |
-| `fusion` | 9.465 | 0 | 1 | 0 | Rätt. |
-| `fusion` | 9.466 | 0 | 1 | 0 | Rätt. |
-| `fusion` | 9.469 | 0 | 1 | 0 | Rätt. |
-| `fusion` | 9.472 | 0 | 1 | 0 | Rätt. |
-| `fusion` | 9.569 | 0 | 1 | 0 | Rätt. |
-| `fyra_krafterna` | 9.533 | 0 | 1 | 0 | Rätt. |
-| `fyra_krafterna` | 9.534 | 0 | 1 | 0 | Rätt. |
-| `fyra_krafterna` | 9.535 | 0 | 1 | 0 | Rätt. |
-| `fyra_krafterna` | 9.536 | 0 | 1 | 0 | Rätt. |
-| `gaslagen` | 6.762 | 0 | 1 | 0 | Rätt. |
-| `gravitation` | 4.1226 | 0 | 1 | 0 | Rätt. |
-| `karnreaktioner` | 9.515 | 0 | 1 | 0 | Rätt. |
-| `karnreaktioner` | 9.516 | 0 | 1 | 0 | Rätt. |
-| `karnreaktioner` | 9.520 | 0 | 1 | 0 | Rätt. |
-| `karnreaktioner` | 9.522 | 0 | 1 | 0 | Rätt. |
-| `laddning` | 8.652 | 0 | 1 | 0 | Rätt. |
-| `laddning` | 8.654 | 0 | 1 | 0 | Rätt. |
-| `laddning` | 8.842 | 0 | 1 | 0 | Rätt. |
-| `laddning` | 8.843 | 0 | 1 | 0 | Rätt. |
-| `laddning` | 8.845 | 0 | 1 | 0 | Rätt. |
-| `laddning` | 8.851 | 0 | 1 | 0 | Rätt. |
-| `lutande_plan` | 4.1193 | 0 | 1 | 0 | Rätt. |
-| `lutande_plan` | 4.1194 | 0 | 1 | 0 | Rätt. |
 | `medicinska_metoder` | 9.506 | 0 | 1 | 0 | Rätt. |
 | `medicinska_metoder` | 9.507 | 0 | 1 | 0 | Rätt. |
 | `medicinska_metoder` | 9.510 | 0 | 1 | 0 | Rätt. |
 | `medicinska_metoder` | 9.511 | 0 | 1 | 0 | Rätt. |
-| `moment` | 4.1244 | 0 | 1 | 0 | Rätt. |
-| `newton2` | 4.1086 | 0 | 1 | 0 | Rätt. |
-| `newton2` | 4.1087 | 0 | 1 | 0 | Rätt. |
-| `newton3` | 4.893 | 0 | 1 | 0 | Rätt. |
-| `newton3` | 4.895 | 0 | 1 | 0 | Rätt. |
-| `normalkraft` | 4.1102 | 0 | 1 | 0 | Rätt. |
-| `parallellkoppling` | 8.646 | 0 | 1 | 0 | Rätt. |
-| `rorelseenergi` | 5.704 | 0 | 1 | 0 | Rätt. |
-| `rorelseenergi` | 5.707 | 0 | 1 | 0 | Rätt. |
-| `rorelsemangd` | 5.806 | 0 | 1 | 0 | Rätt. |
-| `seriekoppling` | 8.660 | 0 | 1 | 0 | Rätt. |
-| `sonderfall` | 9.498 | 0 | 1 | 0 | Rätt. |
-| `sonderfall` | 9.499 | 0 | 1 | 0 | Rätt. |
-| `sonderfall` | 9.500 | 0 | 1 | 0 | Rätt. |
-| `sonderfall` | 9.501 | 0 | 1 | 0 | Rätt. |
-| `sonderfall` | 9.502 | 0 | 1 | 0 | Rätt. |
-| `sonderfall` | 9.559 | 0 | 1 | 0 | Rätt. |
-| `standardmodellen` | 9.530 | 0 | 1 | 0 | Rätt. |
-| `stralning_materia` | 9.487 | 0 | 1 | 0 | Rätt. |
-| `stralning_materia` | 9.488 | 0 | 1 | 0 | Rätt. |
-| `stralning_materia` | 9.489 | 0 | 1 | 0 | Rätt. |
-| `stralning_materia` | 9.490 | 0 | 1 | 0 | Rätt. |
-| `tryck` | 6.744 | 0 | 1 | 0 | Rätt. |
-| `tyngdkraft` | 4.889 | 0 | 1 | 0 | Rätt. |
-| `vatsketryck` | 6.703 | 0 | 1 | 0 | Rätt. |
 
 ## Fy2 (`uppgifter2.js`)
 
