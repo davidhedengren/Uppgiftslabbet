@@ -88,6 +88,23 @@ eller en tydlig del av den och avslutar med commit, push och uppdaterad lägesta
      aldrig något (heuristiska fynd får inte massändras). Lägg till tester.
    - Lägg kravet på att läsa 10–15 närliggande uppgifter tillsammans i `agent/SPRAKOMSKRIVNING_INSTRUKTION.md` och
      `agent/KVALITETSKONTROLL.md`.
+   - **Pilotprov sist i fasen (användarbeslut 2026-12-16)**, så att användaren ser förbättrade uppgifter direkt och
+     arbetssättet kan justeras innan fas 5:
+     - **KPI-serien Ma1 3.459–3.463** (område `index`, nivå 2). Behåll mängdträningen men variera vad eleven gör, med
+       användarens utkast (se Skärmbilder, flik 04) som utgångspunkt: beräkna det nya priset (3.459, till exempel
+       jackan), räkna baklänges till det ursprungliga priset (3.460, årskortet), granska ett påstående om
+       prisutvecklingen (3.461, Alis lunch, ”Motivera.”), och för 3.462–3.463 till exempel avgöra om en prisökning
+       följer inflationen eller tolka ett index. Läs först de andra KPI-uppgifterna i området (3.469, 3.535, 3.634,
+       3.635, 3.638, 3.642, 3.465, 3.467) så att de nya inte krockar med dem.
+     - **Dammserien Ma3c 3.877, 3.888, 3.971, 3.980 och 3.1055.** Rimliga modeller (till exempel mätning under sex
+       timmar i stället för ett dygn; räkna själv hur mycket nivån ändras) och olika frågor: när nivån går från att
+       sjunka till att stiga, när den sjunker, och en variant med en graf över förändringshastigheten.
+     - Id:n behålls. Varje ändrad uppgift får nytt facit enligt `agent/FACITMALL.md` (för 3.461 ett resonemang), ny
+       ledtråd, ny självrättning (`rättSvar`, `svarFormat`, delkort och alternativ med kommentarer), och kontroll av
+       nivå, `traningsniva`, miniräknare och GeoGebra. Figur där den hjälper (indexdiagram, graf över h′(t)).
+     - Rendera och läs uppgift, delkort, facit och ledtråd, kör `tools/kg-sjalvrattning-kontroll.cjs` med svar som ska
+       godtas och underkännas, synka till Kunskapsgymmet och visa användaren före och efter. Skriv in lärdomarna om
+       arbetssättet här, så att fas 5 kan använda dem.
 2. **Svarsfält och mobilvy i Kunskapsgymmet** (`kunskapsgymmet/index.html`, Kunskapsgymmets egen fil).
    - Först: värdetabeller där frågetecknen motsvarar svarsfälten ett till ett (kopplingen hittas automatiskt och
      kontrolleras med test), enheten en gång direkt efter svarsfältet (testfall Ma1 2.550 b), tangentbord efter
@@ -157,7 +174,7 @@ Ställ dem när fasen kräver svaret, och skriv in svaret här med datum.
 
 | Fas | Läge | Senast | Nästa steg |
 |---|---|---|---|
-| 1 Variantnyckel och kvalitetskontroll | ej påbörjad | – | Ta fram variantnyckeln och mallserielistan |
+| 1 Variantnyckel och kvalitetskontroll | ej påbörjad | – | Ta fram variantnyckeln och mallserielistan, sedan pilotprovet (KPI och dammen) |
 | 2 Svarsfält och mobilvy i Kunskapsgymmet | ej påbörjad | – | – |
 | 3 Slumpning | ej påbörjad | – | – |
 | 4 Pedagogisk återkoppling | ej påbörjad | – | – |
@@ -180,6 +197,7 @@ Bilderna visar dagens vy bredvid förslaget. Lokala tester av Uppgiftslabbet e86
 
 | Datum | Session/fas | Vad gjordes | Filer |
 |---|---|---|---|
+| 2026-12-16 | planering | Pilotprov lagt sist i fas 1: KPI-serien Ma1 3.459–3.463 och dammserien Ma3c 3.877, 3.888, 3.971, 3.980, 3.1055 (användarbeslut). | `agent/KVALITETSLYFT_2026-12-16.md` |
 | 2026-12-16 | planering | Fyra skärmbilder från användarens förslagssida sparade och beskrivna under Skärmbilder. | `granskning/2026-12-16/*.png` |
 | 2026-12-16 | planering | Användarens granskning inskriven, ordning godkänd, arbetssätt bestämt. Kontrollerat: Ma1 3.459–3.463 identiska, Ma3c 3.877 dygnsmodell, 477 Ma3c-uppgifter börjar ”För funktionen …”, 155 förekomster av ”Pröva sambandet för de givna villkoren.” i Fy1. | `agent/KVALITETSLYFT_2026-12-16.md`, `CLAUDE.md` |
 | 2026-12-16 | fas 5 (språksession, före fas 1) | Ma3c tangent_sekant (92 uppgifter: ”Tabellen/Grafen visar”, ”Den röda linjen är tangent”, ”För funktionen f” 46 → 25) och gransvarde (33). Egen mallseriekontroll per område (`tools/sprak-toppklass-2026-12-16.test.js`). Kloner som väntar på användarens beslut: Ma3c 1.1070–1.1077, 1.29/3.03, 1.09/1.488, 1.44/1.136, 1.103–1.115. | `agent/SPRAK_TOPPKLASS_2026-12-16.md`, `uppgiftermato1.js` |
