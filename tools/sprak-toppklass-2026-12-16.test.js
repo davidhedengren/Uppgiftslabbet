@@ -7,7 +7,7 @@ const vm = require('vm');
 const path = require('path');
 
 const KLARA = {
-  'uppgiftermato1.js': ['tangent_sekant', 'gransvarde', 'kontinuitet', 'andringskvoter', 'begreppet_derivata', 'numerisk_derivering', 'derivatans_definition', 'deriveringsregler', 'derivata_polynom', 'derivata_potens', 'tangenter', 'derivata_a_x', 'talet_e', 'naturliga_logaritmer', 'exp_tillampningar', 'derivata_exponential', 'andraderivatan', 'extrempunkter', 'derivatan_och_grafen', 'problemlosning_derivata', 'storsta_minsta'],
+  'uppgiftermato1.js': ['tangent_sekant', 'gransvarde', 'kontinuitet', 'andringskvoter', 'begreppet_derivata', 'numerisk_derivering', 'derivatans_definition', 'deriveringsregler', 'derivata_polynom', 'derivata_potens', 'tangenter', 'derivata_a_x', 'talet_e', 'naturliga_logaritmer', 'exp_tillampningar', 'derivata_exponential', 'andraderivatan', 'extrempunkter', 'derivatan_och_grafen', 'problemlosning_derivata', 'storsta_minsta', 'extremvarde_modellering'],
 };
 
 // Drag som läraren och NP inte har (se agent/SPRAKOMSKRIVNING_INSTRUKTION.md, korpusjämförelsen).
