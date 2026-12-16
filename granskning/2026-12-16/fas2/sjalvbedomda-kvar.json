@@ -1,0 +1,778 @@
+[
+ {
+  "kurs": "Ma1",
+  "id": "2.10",
+  "niva": "2",
+  "omrade": "Potensfunktioner",
+  "fraga": "Arean av en cirkel kan skrivas \\(A=\\pi r^2\\). Förklara varför detta är en potensfunktion av \\(r\\).",
+  "forslag": "Stäng av",
+  "varfor": "ren förklaring"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "2.18a",
+  "niva": "3",
+  "omrade": "Koordinatsystem, formel, värdetabell och graf",
+  "fraga": "Punkterna i diagrammet beskriver vikt och pris för olika paket. [figur] Hur kan man avgöra vilket paket som har högst pris per viktenhet i ett sådant diagram?",
+  "forslag": "Stäng av",
+  "varfor": "ren förklaring"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "2.18b",
+  "niva": "3",
+  "omrade": "Koordinatsystem, formel, värdetabell och graf",
+  "fraga": "Punkterna i diagrammet beskriver vikt och pris för olika paket. [figur] Beskriv geometriskt vad kvoten pris/vikt motsvarar.",
+  "forslag": "Stäng av",
+  "varfor": "ren förklaring"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "2.19",
+  "niva": "2",
+  "omrade": "Koordinatsystem, formel, värdetabell och graf",
+  "fraga": "Ett batteris återstående energi i wattimmar beskrivs av \\(E(t)=1200-75t\\), där \\(t\\) mäts i timmar.Vad betyder talen 1 200 och 75 i situationen?",
+  "forslag": "Stäng av",
+  "varfor": "tolka talen; svaret är ord"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "2.31a",
+  "niva": "4",
+  "omrade": "Linjära funktioner",
+  "fraga": "En hyrbil kostar 420 kr per dygn och då ingår 120 km. Extra körning kostar 2,80 kr/km.Skriv kostnaden \\(K(x)\\) för körsträckan \\(x\\) km som en styckvis funktion.",
+  "forslag": "Gör automatisk",
+  "varfor": "styckvis funktion; kan bli två uttryck i rutor"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "2.31b",
+  "niva": "4",
+  "omrade": "Linjära funktioner",
+  "fraga": "En hyrbil kostar 420 kr per dygn och då ingår 120 km. Extra körning kostar 2,80 kr/km.Ange en rimlig definitionsmängd om högst 600 km får köras under dygnet.",
+  "forslag": "Gör automatisk",
+  "varfor": "intervall 0 ≤ x ≤ 600"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "2.53",
+  "niva": "2",
+  "omrade": "Matematiska modeller",
+  "fraga": "…ökar med 8 liter per minut. Antalet bakterier i en odling ökar med 8 % per minut.Vilken av ökningarna beskrivs med en linjär modell och vilken med en exponentiell modell?",
+  "forslag": "Gör automatisk",
+  "varfor": "val: vatten linjär, bakterier exponentiell"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "2.58",
+  "niva": "3",
+  "omrade": "Skrivsättet f(x) och funktionsvärden",
+  "fraga": "Funktionen \\(f\\) ges av \\(f(x)=x^2-1\\). Grafen visar bara \\(-2\\le x\\le2\\). [figur] a) Bestäm \\(f(f(0))\\).b) Bestäm \\(f(f(2))\\).c) Förklara varför formeln behövs i b).",
+  "forslag": "Behåll",
+  "varfor": "a och b rättas automatiskt, c är motiveringen"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "2.71",
+  "niva": "1",
+  "omrade": "Koordinatsystem, formel, värdetabell och graf",
+  "fraga": "Tabellen visar mängden vatten i en tank. [tabell] Beskriv förändringen med ord.",
+  "forslag": "Stäng av",
+  "varfor": "beskriv med ord"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "2.73a",
+  "niva": "3",
+  "omrade": "Koordinatsystem, formel, värdetabell och graf",
+  "fraga": "Två cylindriska kärl fylls med samma konstanta volymflöde. Kärl A har tvärsnittsarea 40 cm² och kärl B 20 cm².I vilket kärl stiger vattenytan snabbast? Motivera.",
+  "forslag": "Gör automatisk",
+  "varfor": "val: kärl B (motiveringen kan vara självbedömd)"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "2.73b",
+  "niva": "3",
+  "omrade": "Koordinatsystem, formel, värdetabell och graf",
+  "fraga": "Två cylindriska kärl fylls med samma konstanta volymflöde. Kärl A har tvärsnittsarea 40 cm² och kärl B 20 cm².Hur många gånger snabbare stiger den?",
+  "forslag": "Gör automatisk",
+  "varfor": "tal: 2"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "2.77",
+  "niva": "3",
+  "omrade": "Definitionsmängd och värdemängd",
+  "fraga": "…) passagerare åker.Ida anger definitionsmängden \\(0\\le n\\le48\\) och värdemängden \\(0\\le I(n)\\le3840\\). Förklara vad hon har missat i båda svaren och ange mängderna exakt.",
+  "forslag": "Gör automatisk",
+  "varfor": "mängder {0, 1, …, 48} och {0, 80, …, 3840}"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "2.79",
+  "niva": "4",
+  "omrade": "Definitionsmängd och värdemängd",
+  "fraga": "…. En beställning måste innehålla minst en hel sida och får kosta högst 600 kr. Kostnaden är \\(K(n)=120+15n\\).Bestäm beställningens exakta definitionsmängd och värdemängd.",
+  "forslag": "Gör automatisk",
+  "varfor": "mängder {1, …, 32} och {135, 150, …, 600}"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "2.148",
+  "niva": "2",
+  "omrade": "Linjära funktioner",
+  "fraga": "Ett budföretags pris beskrivs av \\(P(x)=12x+85\\), där \\(x\\) är körsträckan i kilometer.Vad betyder talen 12 och 85 i situationen?",
+  "forslag": "Stäng av",
+  "varfor": "tolka talen; svaret är ord"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "2.176",
+  "niva": "4",
+  "omrade": "Räta linjens ekvation",
+  "fraga": "Linjerna \\(y=-3x+4\\) och \\(y=kx+m\\) skär varandra i exakt en punkt. Skärningspunkten ligger på y-axeln. Bestäm \\(m\\) och ange vilka värden \\(k\\) kan ha.",
+  "forslag": "Gör automatisk",
+  "varfor": "m = 4 och k ≠ −3"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "2.192a",
+  "niva": "3",
+  "omrade": "Exponentialfunktioner",
+  "fraga": "Studshöjden för en boll modelleras av \\(h(n)=1{,}8\\cdot0{,}62^n\\), där \\(n\\) är antal studsar.Tolka talen 1,8 och 0,62.",
+  "forslag": "Stäng av",
+  "varfor": "tolka talen"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "2.192b",
+  "niva": "3",
+  "omrade": "Exponentialfunktioner",
+  "fraga": "Studshöjden för en boll modelleras av \\(h(n)=1{,}8\\cdot0{,}62^n\\), där \\(n\\) är antal studsar.Vad beskriver \\(h(4)-h(5)\\)?",
+  "forslag": "Stäng av",
+  "varfor": "tolka uttrycket"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "2.192c",
+  "niva": "3",
+  "omrade": "Exponentialfunktioner",
+  "fraga": "Studshöjden för en boll modelleras av \\(h(n)=1{,}8\\cdot0{,}62^n\\), där \\(n\\) är antal studsar.Formulera med ord vilken fråga olikheten \\(h(n)<0{,}25\\) besvarar.",
+  "forslag": "Stäng av",
+  "varfor": "formulera med ord"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "2.200",
+  "niva": "4",
+  "omrade": "Matematiska modeller",
+  "fraga": "Jämför potensmodellen \\(y=x^3\\) med exponentialmodellen \\(y=2^x\\).För vilka heltal \\(x\\) mellan 1 och 12 gäller att \\(2^x>x^3\\)? Redovisa hur du undersöker det.",
+  "forslag": "Gör automatisk",
+  "varfor": "mängd: x = 1 och x = 10, 11, 12"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "2.202",
+  "niva": "3",
+  "omrade": "Matematiska modeller",
+  "fraga": "…=100\\,000\\cdot1{,}085^x\\)där \\(x\\) är antalet år. Efter 4 år ger modell A mest. Undersök vilken modell som ger mest efter 10 år, och förklara varför ordningen kan skifta.",
+  "forslag": "Gör automatisk",
+  "varfor": "val: modell B (förklaringen självbedömd)"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "2.203",
+  "niva": "2",
+  "omrade": "Matematiska modeller",
+  "fraga": "Modell A ökar med 120 enheter per år. Modell B ökar med 6 % per år. Förklara kort vilken modell som är linjär och vilken som är exponentiell.",
+  "forslag": "Gör automatisk",
+  "varfor": "val: A linjär, B exponentiell"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "2.205",
+  "niva": "2",
+  "omrade": "Matematiska modeller",
+  "fraga": "Tre modeller är \\(A(x)=50+4x\\), \\(B(x)=50\\cdot1{,}04^x\\) och \\(C(x)=2x^2\\). Ange modelltyp för varje och förklara kort.",
+  "forslag": "Gör automatisk",
+  "varfor": "val per modell: linjär, exponentiell, potens"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "2.228a",
+  "niva": "4",
+  "omrade": "Skrivsättet f(x) och funktionsvärden",
+  "fraga": "Funktionen \\(q\\) ges av \\(q(x)=-2x^2+5\\). Leo skriver\\[q(-3)=-2\\cdot(-3)^2+5=23.\\]Förklara felet och beräkna rätt värde.",
+  "forslag": "Gör automatisk",
+  "varfor": "tal: −13 (förklaringen självbedömd)"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "2.228b",
+  "niva": "4",
+  "omrade": "Skrivsättet f(x) och funktionsvärden",
+  "fraga": "Funktionen \\(q\\) ges av \\(q(x)=-2x^2+5\\). Leo skriver\\[q(-3)=-2\\cdot(-3)^2+5=23.\\]Visa algebraiskt att \\(q(-x)=q(x)\\) för alla \\(x\\).",
+  "forslag": "Stäng av",
+  "varfor": "visa algebraiskt; bevis"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "2.276",
+  "niva": "4",
+  "omrade": "Skrivsättet f(x) och funktionsvärden",
+  "fraga": "Graferna visar \\(y=f(x)\\) och \\(y=g(x)\\). [figur] Lös ekvationen \\(f(g(x))=4\\) med hjälp av graferna. Visa de två avläsningsstegen.",
+  "forslag": "Gör automatisk",
+  "varfor": "lösningar avlästa i graferna"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "2.277",
+  "niva": "3",
+  "omrade": "Skrivsättet f(x) och funktionsvärden",
+  "fraga": "Funktionen \\(f\\) ges av \\(f(x)=x^2+1\\). Omar skriver att \\(f(-3)=-8\\).Förklara felet och beräkna det rätta värdet.",
+  "forslag": "Gör automatisk",
+  "varfor": "tal: 10 (förklaringen självbedömd)"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "2.281",
+  "niva": "2",
+  "omrade": "Skrivsättet f(x) och funktionsvärden",
+  "fraga": "För en funktion gäller att \\(f(-2)=4\\) och \\(f(2)=4\\).Linnea säger: ”Om \\(f(a)=f(b)\\) måste \\(a=b\\).” Har hon rätt? Motivera ditt svar med hjälp av funktionsvärdena.",
+  "forslag": "Gör automatisk",
+  "varfor": "ja/nej: nej (motiveringen självbedömd)"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "2.302",
+  "niva": "3",
+  "omrade": "Skrivsättet f(x) och funktionsvärden",
+  "fraga": "Elsa säger: ”Alla formler är funktioner.” Ge ett enkelt exempel som visar att påståendet inte stämmer.",
+  "forslag": "Stäng av",
+  "varfor": "ge ett motexempel; många svar"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "2.304a",
+  "niva": "3",
+  "omrade": "Skrivsättet f(x) och funktionsvärden",
+  "fraga": "Ett parkeringshus tar 30 kr för den första påbörjade timmen och därefter 20 kr för varje ytterligare påbörjad timme.Är kostnaden en funktion av parkeringstiden?",
+  "forslag": "Gör automatisk",
+  "varfor": "ja/nej: ja"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "2.304b",
+  "niva": "3",
+  "omrade": "Skrivsättet f(x) och funktionsvärden",
+  "fraga": "…gshus tar 30 kr för den första påbörjade timmen och därefter 20 kr för varje ytterligare påbörjad timme.Är parkeringstiden en funktion av kostnaden? Motivera båda svaren.",
+  "forslag": "Gör automatisk",
+  "varfor": "ja/nej: nej (motiveringen självbedömd)"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "2.307",
+  "niva": "1",
+  "omrade": "Skrivsättet f(x) och funktionsvärden",
+  "fraga": "En växts höjd \\(H(d)\\) mäts i centimeter, där \\(d\\) är antal dygn. Förklara med ord vad \\(H(12)=38\\) betyder.",
+  "forslag": "Stäng av",
+  "varfor": "förklara med ord"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "2.331",
+  "niva": "1",
+  "omrade": "Koordinatsystem, formel, värdetabell och graf",
+  "fraga": "Sambandet mellan \\(x\\) och \\(y\\) är \\(y=12-2x\\).Beskriv med ord startvärdet och hur \\(y\\) förändras när \\(x\\) ökar med 1.",
+  "forslag": "Stäng av",
+  "varfor": "beskriv med ord"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "2.335",
+  "niva": "1",
+  "omrade": "Koordinatsystem, formel, värdetabell och graf",
+  "fraga": "En tank beskrivs av modellen \\(V(t)=200-15t\\), där \\(V\\) mäts i liter och \\(t\\) i minuter.Vad betyder talet \\(-15\\) i modellen?",
+  "forslag": "Stäng av",
+  "varfor": "tolka talet"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "2.346",
+  "niva": "3",
+  "omrade": "Matematiska modeller",
+  "fraga": "Två sparmodeller ges av \\(A(x)=25+9x\\) och \\(B(x)=20\\cdot1{,}25^x\\), i tusentals kronor.Vilken modell ökar mest från år 4 till år 5? Motivera med beräkning.",
+  "forslag": "Gör automatisk",
+  "varfor": "val: modell B"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "2.347",
+  "niva": "4",
+  "omrade": "Matematiska modeller",
+  "fraga": "…dot0{,}94^x\\), där \\(x\\ge0\\) är tid i minuter.Förklara en viktig begränsning hos vardera modellen om de används för att beskriva en behållare som till slut blir helt tom.",
+  "forslag": "Stäng av",
+  "varfor": "förklara begränsningar"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "2.348",
+  "niva": "4",
+  "omrade": "Matematiska modeller",
+  "fraga": "…r hela dagar från 0 till 10.Viktor säger: ”Eftersom B är större dag 0 och dag 10 måste B vara större hela tiden.” Undersök påståendet och ge ett motexempel om det är fel.",
+  "forslag": "Stäng av",
+  "varfor": "undersök och ge motexempel; många svar"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "2.349",
+  "niva": "4",
+  "omrade": "Matematiska modeller",
+  "fraga": "…{,}92^x\\), där \\(x\\ge0\\) är antal år.Jämför modellernas långsiktiga rimlighet för ett värde som inte kan vara negativt. När börjar någon av modellerna ge orimliga värden?",
+  "forslag": "Gör automatisk",
+  "varfor": "tal: 15 år (jämförelsen självbedömd)"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "2.442a",
+  "niva": "4",
+  "omrade": "Linjära funktioner",
+  "fraga": "…odellerar sin elförbrukning med \\(E(t)=4200-85t\\), där \\(t\\) är antalet månader sedan en energiåtgärd genomfördes och \\(E\\) mäts i kWh per månad.När ger modellen \\(E=0\\)?",
+  "forslag": "Gör automatisk",
+  "varfor": "tal: 49,4"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "2.442b",
+  "niva": "4",
+  "omrade": "Linjära funktioner",
+  "fraga": "…\\(t\\) är antalet månader sedan en energiåtgärd genomfördes och \\(E\\) mäts i kWh per månad.Ange det största tidsintervall där modellen åtminstone ger icke-negativa värden.",
+  "forslag": "Gör automatisk",
+  "varfor": "intervall 0 ≤ t ≤ 49,4"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "2.442c",
+  "niva": "4",
+  "omrade": "Linjära funktioner",
+  "fraga": "…t månader sedan en energiåtgärd genomfördes och \\(E\\) mäts i kWh per månad.Förklara varför detta inte betyder att modellen säkert är tillförlitlig under hela intervallet.",
+  "forslag": "Stäng av",
+  "varfor": "förklara"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "2.448",
+  "niva": "4",
+  "omrade": "Koordinatsystem, formel, värdetabell och graf",
+  "fraga": "…a säger: ”Priset ökar med 40 kr per år.”Startpriset är 500 kr. Avgör vilken beskrivning som ger högst pris efter 10 år, och förklara skillnaden mellan representationerna.",
+  "forslag": "Gör automatisk",
+  "varfor": "val: procentökningen (eller talen 1 079 och 900)"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "3.47",
+  "niva": "4",
+  "omrade": "Potenser och potensregler",
+  "fraga": "…t n vara ett heltal. Förenkla \\(\\frac{2^{3n+1}\\cdot4^{2-n}}{8^{n-1}}\\) till en potens med basen 2. Bestäm sedan alla n för vilka uttryckets värde är ett heltal. Motivera.",
+  "forslag": "Gör automatisk",
+  "varfor": "uttryck 2^(8−2n) och n ≤ 4"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "3.51",
+  "niva": "2",
+  "omrade": "Potenser och potensregler",
+  "fraga": "Visa med räkneregler för potenser att \\(16^{\\frac{3}{4}}=8\\).",
+  "forslag": "Stäng av",
+  "varfor": "visa att; bevis"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "3.118",
+  "niva": "4",
+  "omrade": "Potenser och potensregler",
+  "fraga": "Vilket tal är störst, \\(4^{90}\\) eller \\(7^{60}\\)? Motivera ditt svar utan räknare.",
+  "forslag": "Gör automatisk",
+  "varfor": "val: 4^90"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "3.119",
+  "niva": "2",
+  "omrade": "Potenser och potensregler",
+  "fraga": "Visa med potensregler att \\(\\frac{(4^5)^2}{(2^4)^5}=1\\).",
+  "forslag": "Stäng av",
+  "varfor": "visa att; bevis"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "3.123",
+  "niva": "2",
+  "omrade": "Potensekvationer",
+  "fraga": "Adam löser \\(x^2=144\\) och svarar \\(x=12\\).Är lösningen fullständig? Förklara och ange alla lösningar.",
+  "forslag": "Gör automatisk",
+  "varfor": "mängd: x = ±12"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "3.141",
+  "niva": "2",
+  "omrade": "Potenser och potensregler",
+  "fraga": "Skriv \\(\\frac{6^2-2^2}{2^8}\\) som en potens med basen 2. Visa hur du tänker.",
+  "forslag": "Gör automatisk",
+  "varfor": "uttryck: 2^(−3)"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "3.146",
+  "niva": "4",
+  "omrade": "Potenser och potensregler",
+  "fraga": "För heltal \\(n\\) definieras\\[E_n=\\frac{8^{2n}\\cdot4^{3-n}}{2^{4n+2}}.\\]Visa med potensregler att \\(E_n\\) har samma värde för alla \\(n\\), och bestäm värdet.",
+  "forslag": "Gör automatisk",
+  "varfor": "tal: 16 (beviset självbedömt)"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "3.148",
+  "niva": "2",
+  "omrade": "Potenser och potensregler",
+  "fraga": "Linus skriver \\((x^2)^3=x^5\\). Förklara felet och skriv rätt svar.",
+  "forslag": "Gör automatisk",
+  "varfor": "uttryck: x^6"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "3.177",
+  "niva": "4",
+  "omrade": "Potenser och potensregler",
+  "fraga": "Visa utan räknare att \\(\\frac{2^{158}+2^{158}+2^{158}+2^{158}}{3^{100}}>1\\).",
+  "forslag": "Stäng av",
+  "varfor": "visa att; bevis"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "3.181",
+  "niva": "3",
+  "omrade": "Potenser och potensregler",
+  "fraga": "Ordna talen \\(9^{25}\\), \\(27^{17}\\) och \\(81^{12}\\) i storleksordning med det minsta först. Motivera.",
+  "forslag": "Gör automatisk",
+  "varfor": "ordning: 81^12, 9^25, 27^17"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "3.193",
+  "niva": "3",
+  "omrade": "Potenser och potensregler",
+  "fraga": "Vilket tal är störst: \\(5^{60}\\) eller \\(3^{90}\\)? Motivera utan att beräkna talen.",
+  "forslag": "Gör automatisk",
+  "varfor": "val: 3^90"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "3.212a",
+  "niva": "4",
+  "omrade": "Potenser och potensregler",
+  "fraga": "Elin skriver \\(\\frac{(x^3)^2}{x^4}=x\\).Ge den rätta förenklingen och förklara ett möjligt fel i hennes beräkning.",
+  "forslag": "Gör automatisk",
+  "varfor": "uttryck: x^2"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "3.212b",
+  "niva": "4",
+  "omrade": "Potenser och potensregler",
+  "fraga": "Elin skriver \\(\\frac{(x^3)^2}{x^4}=x\\).För vilka reella x är hennes likhet ändå sann? Tänk på för vilka x det ursprungliga uttrycket är definierat.",
+  "forslag": "Gör automatisk",
+  "varfor": "tal: x = 1"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "3.403",
+  "niva": "3",
+  "omrade": "Genomsnittlig procentuell förändring",
+  "fraga": "…tuella minskning varje år.Leo räknar ut den totala minskningen, 48,8 %, och delar med 3. Bestäm den rätta årliga minskningen och förklara varför hans metod inte fungerar.",
+  "forslag": "Behåll",
+  "varfor": "minskningen rättas automatiskt, förklaringen är självbedömd"
+ },
+ {
+  "kurs": "Ma1",
+  "id": "5.50",
+  "niva": "4",
+  "omrade": "Sannolikheten för en händelse",
+  "fraga": "… titta. Han tror att sannolikheten för ett jämnt tal är \\(\\frac{1}{3}\\) eftersom det finns tre olika tal på korten. Vilken är sannolikheten? Förklara vad Amir har missat.",
+  "forslag": "Gör automatisk",
+  "varfor": "tal: 1/4"
+ },
+ {
+  "kurs": "Ma2",
+  "id": "2.671",
+  "niva": "3",
+  "omrade": "Konjugatregeln",
+  "fraga": "Lös ekvationen:\\[(x+\\sqrt7)(x-\\sqrt7)=18.\\]",
+  "forslag": "Gör automatisk",
+  "varfor": "ekvation med facit x = ±5; formatet text verkar vara fel"
+ },
+ {
+  "kurs": "Ma2",
+  "id": "3.80",
+  "niva": "3",
+  "omrade": "Koordinatgeometri – problemlösning",
+  "fraga": "Punkterna \\(A=(1,2)\\), \\(B=(7,2)\\) och \\(C=(4,8)\\) bildar en triangel. [figur] Undersök om triangeln är likbent.",
+  "forslag": "Gör automatisk",
+  "varfor": "ja/nej: ja"
+ },
+ {
+  "kurs": "Ma2",
+  "id": "3.105",
+  "niva": "4",
+  "omrade": "Sats och bevis, implikation och ekvivalens",
+  "fraga": "Bestäm alla reella värden på konstanten \\(a\\) för vilka påståendena\\[x^2=a\\qquad\\text{och}\\qquad x=\\sqrt a\\]är ekvivalenta för reella \\(x\\). Motivera ditt svar.",
+  "forslag": "Gör automatisk",
+  "varfor": "tal: a = 0"
+ },
+ {
+  "kurs": "Ma2",
+  "id": "3.118",
+  "niva": "2",
+  "omrade": "Sats och bevis, implikation och ekvivalens",
+  "fraga": "Avgör om påståendet är en implikation eller en ekvivalens:\\(x^2=9\\) ___ \\(x=3\\) eller \\(x=-3\\).Motivera ditt svar.",
+  "forslag": "Gör automatisk",
+  "varfor": "val: ekvivalens"
+ },
+ {
+  "kurs": "Ma2",
+  "id": "4.159",
+  "niva": "2",
+  "omrade": "Linjär regression",
+  "fraga": "…ygger på data för \\(0\\le t\\le6\\).En person använder modellen och säger att rummet når −20 °C efter 27,5 timmar och därför måste ha den temperaturen då.Bedöm resonemanget.",
+  "forslag": "Stäng av",
+  "varfor": "bedöm resonemanget"
+ },
+ {
+  "kurs": "Ma3c",
+  "id": "1.03",
+  "niva": "2",
+  "omrade": "Förkorta rationella uttryck",
+  "fraga": "…[R(x)=\\frac{x+3}{x^2-9}\\]a) Ange för vilka \\(x\\) uttrycket inte är definierat.b) Förklara varför uttrycket inte är definierat för dessa värden, även om det kan förkortas.",
+  "forslag": "Behåll",
+  "varfor": "a rättas automatiskt, b är förklaringen"
+ },
+ {
+  "kurs": "Ma3c",
+  "id": "2.85",
+  "niva": "2",
+  "omrade": "Andraderivatan och funktionens graf",
+  "fraga": "Figuren visar grafen till \\(f\\). [figur] a) Bestäm ungefär var \\(f^{\\prime}(x)=0\\).b) Ange, inom det visade området, intervall där \\(f\\) är växande respektive avtagande.",
+  "forslag": "Behåll",
+  "varfor": "a rättas automatiskt; b (intervall) kunde också rättas automatiskt"
+ },
+ {
+  "kurs": "Ma3c",
+  "id": "2.90",
+  "niva": "2",
+  "omrade": "Andraderivatan och funktionens graf",
+  "fraga": "Figuren visar grafen till \\(f\\). [figur] a) Bestäm ungefär var \\(f^{\\prime}(x)=0\\).b) Ange, inom det visade området, intervall där \\(f\\) är växande respektive avtagande.",
+  "forslag": "Behåll",
+  "varfor": "a rättas automatiskt; b (intervall) kunde också rättas automatiskt"
+ },
+ {
+  "kurs": "Ma3c",
+  "id": "2.95",
+  "niva": "2",
+  "omrade": "Andraderivatan och funktionens graf",
+  "fraga": "Figuren visar grafen till \\(f\\). [figur] a) Bestäm ungefär var \\(f^{\\prime}(x)=0\\).b) Ange, inom det visade området, intervall där \\(f\\) är växande respektive avtagande.",
+  "forslag": "Behåll",
+  "varfor": "a rättas automatiskt; b (intervall) kunde också rättas automatiskt"
+ },
+ {
+  "kurs": "Ma3c",
+  "id": "2.100",
+  "niva": "2",
+  "omrade": "Andraderivatan och funktionens graf",
+  "fraga": "Figuren visar grafen till \\(f\\). [figur] a) Bestäm ungefär var \\(f^{\\prime}(x)=0\\).b) Ange, inom det visade området, intervall där \\(f\\) är växande respektive avtagande.",
+  "forslag": "Behåll",
+  "varfor": "a rättas automatiskt; b (intervall) kunde också rättas automatiskt"
+ },
+ {
+  "kurs": "Ma3c",
+  "id": "2.105",
+  "niva": "4",
+  "omrade": "Andraderivatan och funktionens graf",
+  "fraga": "Figuren visar grafen till \\(f\\). [figur] a) Bestäm ungefär var \\(f^{\\prime}(x)=0\\).b) Ange, inom det visade området, intervall där \\(f\\) är växande respektive avtagande.",
+  "forslag": "Behåll",
+  "varfor": "a rättas automatiskt; b (intervall) kunde också rättas automatiskt"
+ },
+ {
+  "kurs": "Ma3c",
+  "id": "2.110",
+  "niva": "4",
+  "omrade": "Andraderivatan och funktionens graf",
+  "fraga": "Figuren visar grafen till \\(f\\). [figur] a) Bestäm ungefär var \\(f^{\\prime}(x)=0\\).b) Ange, inom det visade området, intervall där \\(f\\) är växande respektive avtagande.",
+  "forslag": "Behåll",
+  "varfor": "a rättas automatiskt; b (intervall) kunde också rättas automatiskt"
+ },
+ {
+  "kurs": "Ma3c",
+  "id": "2.115",
+  "niva": "4",
+  "omrade": "Andraderivatan och funktionens graf",
+  "fraga": "Figuren visar grafen till \\(f\\). [figur] a) Bestäm ungefär var \\(f^{\\prime}(x)=0\\).b) Ange, inom det visade området, intervall där \\(f\\) är växande respektive avtagande.",
+  "forslag": "Behåll",
+  "varfor": "a rättas automatiskt; b (intervall) kunde också rättas automatiskt"
+ },
+ {
+  "kurs": "Ma3c",
+  "id": "2.120",
+  "niva": "4",
+  "omrade": "Andraderivatan och funktionens graf",
+  "fraga": "Figuren visar grafen till \\(f\\). [figur] a) Bestäm ungefär var \\(f^{\\prime}(x)=0\\).b) Ange, inom det visade området, intervall där \\(f\\) är växande respektive avtagande.",
+  "forslag": "Behåll",
+  "varfor": "a rättas automatiskt; b (intervall) kunde också rättas automatiskt"
+ },
+ {
+  "kurs": "Ma3c",
+  "id": "2.205a",
+  "niva": "2",
+  "omrade": "Begreppet derivata",
+  "fraga": "Funktionen \\(s(t)\\) anger ett fordons position i meter efter \\(t\\) sekunder.Vad betyder uttrycket\\(\\frac{s(8)-s(5)}{8-5}\\)i denna situation?",
+  "forslag": "Stäng av",
+  "varfor": "tolka uttrycket"
+ },
+ {
+  "kurs": "Ma3c",
+  "id": "2.205b",
+  "niva": "2",
+  "omrade": "Begreppet derivata",
+  "fraga": "Funktionen \\(s(t)\\) anger ett fordons position i meter efter \\(t\\) sekunder.Vad betyder uttrycket\\(s^{\\prime}(5)\\)i denna situation?",
+  "forslag": "Stäng av",
+  "varfor": "tolka uttrycket"
+ },
+ {
+  "kurs": "Ma3c",
+  "id": "3.731",
+  "niva": "3",
+  "omrade": "Integraler – tillämpningar och problemlösning",
+  "fraga": "…\\) m/s, där t är tiden i sekunder efter att stenen släpps.a) Beräkna \\(\\int_1^2 10t\\,dt\\) algebraiskt.b) Beskriv med ord vad integralens värde betyder i detta sammanhang.",
+  "forslag": "Behåll",
+  "varfor": "a rättas automatiskt, b är tolkningen"
+ },
+ {
+  "kurs": "Fy1",
+  "id": "8.2",
+  "niva": "2",
+  "omrade": "Komplexa kopplingar och effektutveckling",
+  "fraga": "Mats ansluter en resistor på 0,10 Ω till ett verkligt 9,0 V-batteri. Han räknar ut strömmen som 9,0/0,10 = 90 A.Förklara varför strömmen kan bli mindre än 90 A.",
+  "forslag": "Stäng av",
+  "varfor": "förklara"
+ },
+ {
+  "kurs": "Fy1",
+  "id": "9.55",
+  "niva": "2",
+  "omrade": "Aktivitet och halveringstid",
+  "fraga": "….Vilket av följande kan dateras: en träskål från 1600-talet, en järngryta från medeltiden, ett miljontals år gammalt dinosauriefossil eller en levande människa? Motivera.",
+  "forslag": "Gör automatisk",
+  "varfor": "val: träskålen (motiveringen självbedömd)"
+ },
+ {
+  "kurs": "Ma1",
+  "kedjor": [
+   "2.29c",
+   "2.36a",
+   "2.63a",
+   "2.85a",
+   "2.85c",
+   "2.91b",
+   "2.93b",
+   "2.166b",
+   "2.180c",
+   "2.204a",
+   "2.204c",
+   "2.213c",
+   "2.256b",
+   "2.280c",
+   "2.292a",
+   "2.303a",
+   "2.305b",
+   "2.306c",
+   "2.445a",
+   "3.102b",
+   "3.137c",
+   "4.38a",
+   "4.93c",
+   "4.142b",
+   "4.183c",
+   "4.186b"
+  ]
+ },
+ {
+  "kurs": "Ma2",
+  "kedjor": [
+   "2.768d",
+   "2.768e",
+   "1.313a",
+   "1.314a",
+   "1.315b",
+   "2.706b",
+   "3.202c",
+   "3.406a",
+   "3.407a",
+   "3.409a",
+   "3.409c",
+   "3.410a",
+   "3.411b",
+   "3.412a",
+   "3.419b",
+   "3.507b",
+   "3.427b",
+   "3.440a",
+   "3.442b",
+   "3.444a",
+   "3.448a",
+   "3.452a",
+   "3.454b",
+   "3.529b",
+   "3.458a",
+   "3.462a",
+   "4.26c",
+   "4.140b",
+   "4.240a",
+   "4.306b"
+  ]
+ },
+ {
+  "kurs": "Ma3c",
+  "kedjor": [
+   "1.14a",
+   "1.27c",
+   "1.73a",
+   "1.73c",
+   "1.78a",
+   "1.78c",
+   "2.05c",
+   "2.374b",
+   "2.374c",
+   "2.785a",
+   "2.785b",
+   "2.789c",
+   "2.790a",
+   "2.791a",
+   "2.791c",
+   "2.792c",
+   "2.793c",
+   "2.794c",
+   "2.795b",
+   "2.796c",
+   "2.798b",
+   "2.799b"
+  ]
+ },
+ {
+  "kurs": "Fy1",
+  "kedjor": [
+   "8.64a",
+   "8.128c",
+   "8.139c"
+  ]
+ }
+]

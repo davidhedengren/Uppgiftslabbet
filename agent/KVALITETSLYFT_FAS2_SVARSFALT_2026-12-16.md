@@ -204,10 +204,63 @@ uppgiften, men en flytt in i kortets topp rör tre vyer och navigeringen bakåt 
 - Skärmbilder (Edge med tillfällig profil): `granskning/2026-12-16/fas2/tabellpass-ma1-2.716-mobil.png` (före och
   efter: tom, medan eleven skriver, rättad med ett fel) och `tabellpass-ma1-2.716-dator.png`.
 
+## Omgång 4: kortets topp och teckenrad för textsvar (2026-12-16, Claude Opus 5.5, Kunskapsgymmet e3b1d58)
+
+### Uppgiftsnummer och nivå på en rad
+
+Från andra uppgiften i ett pass låg raden ”← Föregående · Uppgift 4” över kortet. Nu står pilen och uppgiftsnumret i
+kortets topp, på samma rad som nivån (`passNavigationHtml("kort")`), i alla tre uppgiftsvyer. På mobilen visas bara
+pilen (”Föregående uppgift” för skärmläsare), och på passets första uppgift ingen pil. På datorn står ”← Föregående”
+kvar. Öva igen behåller raden över kortet, med Föregående, Framåt och förklaringen ”Övning utan XP”.
+`passNavigationHtml()` utan värde ger samma rad som förut (`tools/pass-historik.test.js`). På mobilen börjar
+uppgiftstexten 147–159 px ned från andra uppgiften, i stället för 187 px.
+
+### Teckenrad för självbedömda textsvar
+
+Självbedömda svar utan facit visade matematikens hela teckenrad, också för ”Har han rätt? Motivera ditt svar.”
+(Ma1 2.445a), och raden var bredare än mobilen. Nu ligger alla tecken bakom ”Fler tecken” (`textfraga`) när:
+
+- fältet har ett textformat (`text`, `kort_text` …) och inget facit, eller
+- frågan har ett resonemangsord (motivera, förklara, beskriv, varför, jämför, tolka, bedöm …) men inget räkneord
+  (beräkna, bestäm, lös, visa att, ange, ge ett exempel, hur stor, vilka värden …), inga deluppgifter a), b) och
+  ingen formel (LaTeX, =, ^, olikhetstecken) i texten.
+
+I bankerna gäller det 186 kort (Ma1 51, Ma2 21, Ma3c 11, Ma4 6, Ma5 9, Fy1 51, Fy2 37), men de flesta har
+`spel:false` och kommer inte i träningen. I träningen gäller det 71 kort: Ma1 17, Ma2 4, Ma3c 2, Ma4 1, Ma5 8, Fy1 3 och
+Fy2 36. Kartläggningen av alla 3 455 självbedömda och långa svar i bankerna visade att en bredare regel (bara resonemangsorden) också hade dolt tecknen
+i matematiska resonemang som Ma1 2.200 (”För vilka heltal x … gäller att 2^x > x³?”), Ma1 0.286 och Ma3c 2.272 (”ge
+ett exempel på en funktion g”). De behåller raden. Inget tecken har försvunnit, och rättningen påverkas inte.
+
+### Självbedömda kort som finns kvar i träningen
+
+Användaren påpekade att textuppgifterna är avstängda i Kunskapsgymmet. De flesta har mycket riktigt `spel:false`, men
+i de kurser som undervisas nu kommer 75 hela kort och delkort utan automatisk del fortfarande i träningen (Ma1 56,
+Ma2 5, Ma3c 12, Fy1 2), och eleven får XP efter sin egen bedömning. Listan
+`granskning/2026-12-16/fas2/sjalvbedomda-kvar.md` (och `.json`) har ett förslag per kort: gör automatisk (39), stäng
+av med `spel:false` (24) eller behåll (12, där en del redan rättas automatiskt). 81 delkort i kedjor med automatiskt
+rättade delar föreslås få vara kvar. Inget kort är ändrat; användaren skriver beslutet i listan, och en session
+genomför det i Uppgiftslabbet. Ma4, Ma5 och Fy2 (466, 234 och 381 självbedömda kort i träningen) tas när kurserna
+står på tur i fas 4 och 5.
+
+### Kontroller
+
+- Rättningen: `tools/kg-sjalvrattning-kontroll.cjs` i alla åtta banker, samma utfall som före omgången.
+- Nytt test `kunskapsgymmet/tools/kvalitetslyft-kortets-topp-2026-12-16.browser.cjs`, på mobil och dator:
+  - uppgiftsnumret och pilen i kortets topp, på samma rad som nivån, och ingen rad över kortet i ett vanligt pass,
+  - bara numret på passets första uppgift på mobilen, och att Föregående öppnar den förra uppgiften,
+  - att Öva igen behåller raden över kortet,
+  - det låsta antalet textsvar per kurs, fyra kort där tecknen ska ligga bakom ”Fler tecken” och sju där de ska vara
+    framme.
+- Kunskapsgymmets nodtester: 229 av 254 (det nya `variantpass.test.js` från fas 3 inräknat), samma filer som före.
+  Webbläsartester: 57 av 135, inget test som gick igenom förut fallerar. Efter rebase på fas 3 (0c5c8d4) går
+  `variantpass.browser.cjs`, `variantpass.test.js` och `pass-historik.test.js` igenom, liksom omgångarnas fyra tester.
+- Skärmbild: `granskning/2026-12-16/fas2/kortets-topp-textsvar-mobil.png` (Ma1 2.445a och 2.446a som andra uppgift i
+  ett pass, före och efter).
+
 ## Nästa steg i fas 2
 
-- Uppgiftsnummer och nivå på samma rad i kortets topp (raden ”← Föregående · Uppgift 4” tar 43 px på mobilen).
-- Självbedömda långsvar (”Har han rätt? Motivera ditt svar.”, Ma1 2.445a) visar matematikens teckenrad (−, x², xⁿ,
-  a/b, √, parenteser), och raden är bredare än mobilen. Textfrågor kan få tecknen bakom ”Fler tecken”, som talsvaren.
+- Beslut per kort i `granskning/2026-12-16/fas2/sjalvbedomda-kvar.md` (självbedömda kort som finns kvar i träningen).
 - Beslut om figurerna Ma1 4.02 och 4.50 (se fyndet i omgång 2).
 - Svar genom att klicka i koordinatsystem kräver ny rättning och tas bara upp om användaren vill det.
+- Teckenraden för uttryck (−, x², xⁿ, a/b, √, parenteser) är något bredare än mobilen och går att svepa i sidled; den
+  kan brytas på två rader eller få mindre knappar.

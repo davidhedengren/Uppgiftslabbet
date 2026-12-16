@@ -81,3 +81,29 @@ kopplingen i `chooseTask` inuti `if(!state.prov)` före lotten per uppgift.
   anropar urvalet 16 gånger utan sidfel, och provläget anropar det inte. Skärmbild av mobilvyn läst.
 - Efter publicering svarar `kunskapsgymmet.se/tools/variantnyckel.js` och `/passvariation.js` med 200, och den
   publicerade `index.html` innehåller kopplingen.
+
+## Beslut 2026-12-16: variationsprofil per passtyp (nästa steg, inte byggt)
+
+Användaren tog upp risken att den varierade träningen tar bort mängdträningen på rutinuppgifter. Beslut:
+
+- **Variation som standard**, som nu, men **mer upprepning på nivå 1–2**: där får samma uppgiftstyp (samma
+  variantnyckel) komma två eller tre gånger i följd med nya tal. På nivå 3–5 gäller dagens regel (undvik de tre
+  senaste mallarna).
+- **Den personliga tränarens passtyper får var sin variationsprofil:**
+
+  | Pass | Profil |
+  |---|---|
+  | Mängdpass | upprepning: samma typ två eller tre gånger i följd, framför allt på nivå 1–2, sedan nästa typ |
+  | Teknikpass | som Mängdpass (nivå 1–2 i svaga områden) |
+  | Grundpass | varierat, men samma typ får komma två gånger i följd på nivå 1–2 |
+  | Tungt pass, Repetitionspass | full variation |
+  | Repetera dina fel | oförändrat |
+
+- **Lärarens pass:** läraren väljer ”Varierat” eller ”Mängdträning” när passet skapas, och valet går före profilen.
+  Eleven får inget eget lägesval vid start (risk att det lättaste väljs för XP).
+- Att avgöra vid bygget: om upprepning i följd ska ge något mindre XP för den andra och tredje varianten.
+- Mät före och efter med samma simulering (100 pass), per passtyp: hur ofta samma mall kommer i följd och med färre
+  än tre emellan.
+
+Byggs i `passvariation.js` (en regel för hur många i följd som tillåts, efter passtyp och nivå) och i lärarens
+passredigering. Resten av urvalet ändras inte.
