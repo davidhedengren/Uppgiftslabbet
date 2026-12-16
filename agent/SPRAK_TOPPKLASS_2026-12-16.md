@@ -1,0 +1,51 @@
+# Språk i toppklass – tredje språkomgången (2026-12-16)
+
+Användaren 2026-12-16: ”analysera bankerna och se till så uppgifterna inte känns krystade/AI-genererade, alltså
+allt! Vi ska göra det top klass. Titta så uppgiftsstruktur, språk osv stämmer med mina tidigare prov och NP.”
+
+Beslut samma dag (AskUserQuestion):
+- ordning = det som undervisas nu: Ma3c i planeringens ordning först, sedan Ma2c och aktuellt Fy1-kapitel, därefter
+  de sämsta områdena i Ma4/Ma5 och sist resten;
+- sammanslagningar av klonade drillkort till uppgifter med a), b), c) är tillåtna, men fråga innan kort tas bort.
+
+## Mätning före omgången
+
+Korpus: lärarens 375 filer (`code/korpus.json`, kopierad till `code/korpus_ej_repo/larare.json`) och NP-uppgifterna
+(`korpus_ej_repo/npuppg.json`). Mätskript: `tools/sprak/korpusjamforelse/struktur.py`, `jamfor_sprak.py` och en
+profil per område (scratchpad `aiprofil.js`).
+
+| | Ord/mening | Meningar som börjar med ”Bestäm” | Frågor | Meningar ≤ 5 ord |
+|---|---:|---:|---:|---:|
+| NP matematik | 12,2 | ca 7 % | 6 % | – |
+| Lärarens matematik | 17,3 | ca 3 % | 10 % | – |
+| Ma1 | 8,1 | 7 % | 25 % | 32 % |
+| Ma2 | 8,3 | 22 % | 11 % | 32 % |
+| Ma3c | 8,3 | 22 % | 16 % | 29 % |
+| Ma4 | 7,5 | 30 % | 10 % | 37 % |
+| Ma5 | 9,2 | 12 % | 25 % | 22 % |
+| Fy1 / Fy2 | 8,7 / 9,1 | 10 % | 24 % / 23 % | 27 % / 25 % |
+
+Sämst enligt profilen: Ma4 konjugat_raknesatt, enhetscirkeln_*, integraler_primitiva, derivata_sammansatta;
+Ma5 partiell_integration, mangdoperatorer, binomialsatsen; Ma2 funktionsskrivsatt_rep, andragradsfunktion_graf,
+standardavvikelse; Ma3c deriveringsregler, polynomfunktioner, primitiva.
+
+## Arbetssätt
+
+Samma verktyg som tidigare omgångar (`tools/sprak/apply.py` med `ers`-byten, se SPRAKOMSKRIVNING_INSTRUKTION.md).
+Varje område läses i sin helhet (`tools/sprak/dump.py`). Typiska ändringar:
+- ”Tabellen visar …”/”Grafen visar …” → ”I tabellen visas …”/”Figuren visar …”;
+- ”Den röda/streckade linjen är tangent …” → ”Figuren visar grafen till f och tangenten i punkten P.” (bara där
+  figuren har kurvan och en enda linje);
+- ”Vad är f(4)?” → ”Bestäm f(4).”; ”tangent till grafen till f” → ”tangerar grafen till f”;
+- färre meningar som börjar med ”Bestäm” (”Beräkna”, ”Ange”, en direkt fråga där det passar);
+- förklarande slutmeningar bort (”Det värdet är tangentens lutning …”), likaså mellanmeningar som säger metoden;
+- sammanhang med person och ”hon/han” där det blir naturligare (Moa, Sara).
+
+Test: `tools/sprak-toppklass-2026-12-16.test.js` (KLARA per bank; borttagna drag får inte komma tillbaka, inga
+identiska uppgiftstexter inom området).
+
+## Läge
+
+| Bank | Område | Uppgifter ändrade | Anmärkning |
+|---|---|---:|---|
+| mato1 | tangent_sekant | 71 | ”Bestäm”-andel 29 % → 20 %; 1.1211/1.1221 fick egna formuleringar (identiska texter stoppas av ma3-tangent-sekant-2). Kloner 1.1070–1.1077 (åtta kort med samma mall) föreslås slås ihop – fråga användaren. |
