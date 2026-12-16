@@ -146,8 +146,68 @@ talsvar som rättas automatiskt får svarsrutan på grenen, där frågetecknet s
 - Skärmbilder på mobil och dator (Edge med tillfällig profil): `granskning/2026-12-16/fas2/svar-i-traddiagram-mobil.png`
   (Ma1 5.600 rätt, 5.601 fel, 5.656 rätt) och `svar-i-traddiagram-dator.png` (Ma1 5.608).
 
+## Omgång 3: hela passet på mobil (2026-12-16, Claude Opus 5.5, Kunskapsgymmet c1a66ad)
+
+### Genomgång
+
+Ett helt pass i Ma1 spelades på mobil (390 × 844) i området med värdetabeller, med bilder före och efter varje
+Kontrollera. Det som återstod av förslaget i `granskning/2026-12-16/02-mobilvy-vardetabell-enhet.png` gällde
+tabellkorten:
+
+- I sju kort stod grafen under tabellen. När eleven skriver hålls tabellen strax ovanför tangentbordet, så grafen
+  hamnade bakom tangentbordet.
+- Rutorna öppnades en i taget (”Svar 1 av 5”), och varje ruta rättades för sig.
+- Vid fel visades rätt svar på en egen rad under uppgiften, långt från cellen.
+- Teckenraden och skrivhjälpen fanns kvar efter rättningen, fast inget längre gick att skriva.
+
+Tabellen får plats på mobilens bredd i alla 49 tabellkort (bredast är 320 av 356 px). Raden ”Uppgift 12” i ett pass
+med åtta uppgifter kom från skriptet, som hoppade över självbedömda uppgifter. Kedjornas delar räknas som egna
+uppgifter också i passets punkter, så numreringen stämmer i vanlig användning.
+
+### Byggt
+
+- **Graf före tabell** (`grafForeTabell`): står grafen direkt efter en tabell med svarsrutor, flyttas den ovanför
+  tabellen, på mobil och dator. Det gäller Ma1 2.667, 2.695, 2.698, 2.716, 2.725, 2.732 och 2.740. Ingen av texterna
+  hänvisar till ”ovan” eller ”nedan”; en sådan text skulle stoppa flytten. Ma1 2.776 har redan grafen först. I en
+  deluppgiftskedja flyttas aldrig något mellan delarna.
+- **Alla rutor öppna samtidigt** i tabellkort med flera rutor, med räknaren ”3 av 5 ifyllda”. En Kontrollera rättar
+  hela tabellen (`kontrolleraTabell`): delarna rättas i tur och ordning av samma kod som förut, så `partResults`, XP
+  och felloggen blir desamma. En tom ruta stoppar rättningen (”2 rutor i tabellen är tomma.”). Enter i en ruta går
+  vidare till nästa tomma ruta. Delar som eleven själv jämför med facit behåller den stegvisa ordningen; i dag har
+  inget tabellkort en sådan del.
+- **Rätt svar i den röda cellen**, direkt under elevens svar. Raden under uppgiften visas inte längre för tabellkort.
+- **Efter rättningen** döljs teckenraden i alla kort. I tabellkorten döljs också skrivhjälpen och den tomma rubriken
+  ”Ditt svar”.
+- **Tabeller i lösningen** har ram och luft, som tabellerna i uppgiften. 188 lösningar och delfacit har en tabell
+  (Ma1 52, Ma3c 68, AI 55, Ma2 12, Fy1 1), och alla visades tidigare utan ram, som lös text (”x −4 0 2 4 6”). Facit och
+  avläsning ligger kvar bakom ”Visa lösning”, som redan är den fällbara delen; rätt svar för varje cell står nu i
+  cellen.
+
+Inte byggt: uppgiftsnummer och nivå på samma rad. Raden ”← Föregående · Uppgift 4” tar 43 px från och med andra
+uppgiften, men en flytt in i kortets topp rör tre vyer och navigeringen bakåt och tas hellre i en egen omgång.
+
+### Kontroller
+
+- Rättningen: `tools/kg-sjalvrattning-kontroll.cjs` i alla åtta banker, samma utfall som före omgången.
+- Nytt test `kunskapsgymmet/tools/kvalitetslyft-tabellpass-2026-12-16.browser.cjs`:
+  - den låsta listan över kort där grafen flyttas, och att ingen graf står kvar under en tabell med rutor,
+  - att alla rutor är öppna och att räknaren stämmer i alla 30 tabellkort med flera rutor,
+  - samma `partResults` och samma resultat som rättning en ruta i taget, med facit, ett fel och två fel i alla 30 kort,
+  - att en tom ruta och Enter inte rättar något,
+  - rätt svar i cellen, och att teckenraden, skrivhjälpen och raderna under uppgiften är dolda efter rättningen,
+  - att graf och tabell tillsammans får plats ovanför mobilens tangentbord i Ma1 2.716,
+  - att tabellen i lösningen har ram och luft.
+- `kvalitetslyft-svarsfalt-2026-12-16.browser.cjs` och `kvalitetslyft-traddiagram-2026-12-16.browser.cjs` går
+  fortfarande igenom.
+- Kunskapsgymmets nodtester: 228 av 253, samma filer som före. Webbläsartester: 56 av 133, samma som före
+  omgången, med det nya testet inräknat. `ai1-kurs-2026-11-11` behöver en server på port 8027 och går igenom med en.
+- Skärmbilder (Edge med tillfällig profil): `granskning/2026-12-16/fas2/tabellpass-ma1-2.716-mobil.png` (före och
+  efter: tom, medan eleven skriver, rättad med ett fel) och `tabellpass-ma1-2.716-dator.png`.
+
 ## Nästa steg i fas 2
 
-En titt på hela träningspasset på mobil: graf före tabell när tabellen ska fyllas i, och facit och avläsning i en
-fällbar rad. Svar genom att klicka i koordinatsystem kräver ny rättning och tas bara upp om användaren vill det.
-Beslut om figurerna Ma1 4.02 och 4.50 (se fyndet ovan).
+- Uppgiftsnummer och nivå på samma rad i kortets topp (raden ”← Föregående · Uppgift 4” tar 43 px på mobilen).
+- Självbedömda långsvar (”Har han rätt? Motivera ditt svar.”, Ma1 2.445a) visar matematikens teckenrad (−, x², xⁿ,
+  a/b, √, parenteser), och raden är bredare än mobilen. Textfrågor kan få tecknen bakom ”Fler tecken”, som talsvaren.
+- Beslut om figurerna Ma1 4.02 och 4.50 (se fyndet i omgång 2).
+- Svar genom att klicka i koordinatsystem kräver ny rättning och tas bara upp om användaren vill det.
