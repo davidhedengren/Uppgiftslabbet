@@ -180,3 +180,36 @@ Kontroller:
 - Mobil och dator med lösning för alla 57 kort: inga för breda formler. Genomlästa skärmbilder: 3.73 c) och 3.109.
 - Validatorn: inga fynd i området, INFO i Ma1 198 → 194 (mallserierna borta). Alla 23 tester som läser Ma1-banken ger
   samma resultat före och efter (de som misslyckas saknar sympy eller `bankBildadresser` i miljön).
+
+## Ränta (2026-12-16)
+
+Skript: `tools/bygg-fas5-ma1-ranta-2026-12-16.py`, alla 51 uppgifter.
+
+Brister och åtgärder:
+- Mallfacit: ”Ränta: räntan = räntesats · kapital” (10 uppgifter), ”Räntan läggs till kapitalet varje år. Multiplicera
+  med årets förändringsfaktor n gånger.” (7), ”Samma förändring n gånger” (2), ”Förändringsfaktor: 1 + p …” och ”Nytt
+  värde: …”. Alla har nu rubriker för uppgiften, och kontroller där de hjälper (andra årets ränta är större, åtta års
+  ränta är mer än 8 · 3,5 %).
+- Trasiga lösningar: 3.522–3.524 visade potenser som ”1,04 3”, 3.526 och 3.672 saknade punkt efter rubriken, och 3.88
+  hade fel decimaler (8 908,2656 i stället för 8 908,2664).
+- 3.186 hade \frac{100}{4}{,}2 i uppgiften, som visades som 100/4 följt av ”,2”. Nu \frac{100}{4{,}2}.
+- 3.83 beskrev inte kontona på papper; räntesatserna stod bara i flervalsalternativen, och uppgiften var samma som
+  3.255. Nu ett tal: hur många kronor mer ränta det bättre kontot ger (24 kr, nivå 2).
+- Kloner med egna sammanhang: 3.514–3.516 (körkortssparande, schackklubbens kassa, arv), 3.518–3.521 (barnsparkonto,
+  klubbhus, sommarlön, företag), 3.522–3.524 (Elsa, Omar, försäljning av en sommarstuga) och 3.85 (mormor).
+- 3.521–3.524 har exakta svar i stället för avrundade (2 497,28 i stället för 2 497), så att exakta svar godtas.
+- Delkorten i 3.40, 3.88 och 3.127 började med olika inledningar; nu samma inledning i alla delar.
+- `felrapporter-2026-10-12-0958.test.js` krävde att 3.127 c) inte nämner lånet (den äldre regeln om egna data i
+  delkort). Den ersattes 2026-11-27 av regeln om samma inledning, och testet kontrollerar nu den. Samma test väntade sig
+  vanligt mellanslag i ”12 000 kr”; byggverktyget skriver hårt mellanslag.
+
+Kontroller:
+- `kg-sjalvrattning-kontroll.cjs` på 59 kort. Godtas utöver facit: 0,045 för 4,5 % (procentformatet godtar
+  decimalform), 900 för 946,22 och 7,5 för 7,47 (korrekt avrundat).
+- **Fel i Kunskapsgymmet (inte åtgärdat, gäller före ändringen):** i 3.186 a) fastnar rättningen i en oändlig loop när
+  svaret är `15000*1,42^n` (eller `1.42`). `formatRatt` och `algebraicallyEquivalent` svarar direkt, så felet sitter i
+  `delSvarRatt` i `index.html`. En elev som skriver 1,42 i stället för 1,042 kan alltså frysa fliken. `2*1,5^n` fungerar.
+  Felet behöver rättas i Kunskapsgymmets kod.
+- Mobil och dator med lösning för alla 59 kort: inga för breda formler. Genomlästa skärmbilder: 3.86 och 3.186 c).
+- Validatorn: inga fynd i området, INFO i Ma1 194 → 187. Tester som läser Ma1-banken: samma resultat före och efter
+  (efter ändringen av testet ovan).

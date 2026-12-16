@@ -33,14 +33,19 @@ test('Enheter, precisionskrav och givna belopp följer med fristående delkort',
  assert.deepEqual(Array.from(q('7.01').svarEnhet),['kg','kg']);
  assert.deepEqual(Array.from(q('7.03').svarFormat),['decimalform','decimalform','decimalform']);
  for(const id of ['3.08','3.126','3.80','3.82','3.89','3.07'])assert.equal(q(id).svarEnhet,'%',id);
- assert.match(q('3.40').spelDelar[2].t,/12 000 kr/);
+ // Kvalitetslyftet fas 5 (2026-12-16): tusentalsavgränsaren är ett hårt mellanslag.
+ assert.match(q('3.40').spelDelar[2].t,/12[ \u00a0]000 kr/);
  // Språkomskrivning 2026-11-17: precisionen står i delkortets kgInstruktion (visas bara i Kunskapsgymmet), inte i frågan.
  const medKg=x=>(x.t||'')+' '+(x.kgInstruktion||'');
  assert.match(medKg(q('3.40').spelDelar[2]),/två decimaler/);
  assert.match(q('3.28').spelDelar[2].t,/cykel kostar 1 875 kr med moms/);
  assert.match(medKg(q('3.88').spelDelar[1]),/två decimaler/);
  assert.match(medKg(q('3.88').spelDelar[2]),/två decimaler/);
- assert.doesNotMatch(q('3.127').spelDelar[2].t,/10 år|120 000/);
+ // Ersatt 2026-12-16: delkorten börjar med samma inledning (regel 2026-11-27, felrapport Fy1 2.52), så c) har
+ // lånebeloppet kvar. Delens egna data (780 kr) står i frågan.
+ const intro=q('3.127').spelDelar[0].t.split('</p>')[0];
+ for(const d of q('3.127').spelDelar)assert.ok(d.t.startsWith(intro),d.etikett);
+ assert.match(q('3.127').spelDelar[2].t,/780 kr/);
 });
 test('Avrundning använder fullprecision och halva steget, inte ett allmänt procentintervall',()=>{
  // Språkomskrivning 2026-11-17: ”hela kronor” står i kgInstruktion.

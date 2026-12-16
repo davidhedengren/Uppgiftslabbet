@@ -142,3 +142,32 @@ test('index: inga mallfacit eller kloner, egna sammanhang och rätt svar', () =>
   assert.match(id('3.27').s, /facit-rubrik/);
   nara(id('3.234').rättSvar, 102);
 });
+
+test('ranta: inga mallfacit eller kloner, hela uppgifter på papper och exakta svar', () => {
+  const omr = bank.filter(q => q.omr === 'ranta');
+  for (const k of omr.flatMap(q => [q, ...(q.spelDelar || [])])) {
+    assert.doesNotMatch(k.s || '', /Ränta: \\\(\\text\{räntan\}|Multiplicera med årets förändringsfaktor \d+ gånger|Samma förändring \\\(n\\\) gånger|Nytt värde: \\\(|Förändringsfaktor: \\\(1\+p|· 1,0\d \d/);
+  }
+  // Klonserierna har egna texter och ledtrådar.
+  for (const serie of [['3.514', '3.515', '3.516'], ['3.518', '3.519', '3.520', '3.521'], ['3.522', '3.523', '3.524']]) {
+    assert.equal(new Set(serie.map(x => id(x).ledtrad)).size, serie.length, serie.join());
+    assert.equal(new Set(serie.map(x => text(id(x).t).replace(/[\d,]+/g, '#'))).size, serie.length, serie.join());
+  }
+  // 3.83 beskriver kontona i uppgiften och är inte längre flerval.
+  assert.match(text(id('3.83').t), /2,4 %.*2,1 %/);
+  assert.equal(id('3.83').alternativ, undefined);
+  nara(id('3.83').rättSvar, 24);
+  // 3.186: trasig formel \frac{100}{4}{,}2 rättad i uppgiften och i delkortet.
+  for (const t of [id('3.186').t, id('3.186').spelDelar[2].t]) assert.match(t, /\\frac\{100\}\{4\{,\}2\}/);
+  // Exakta svar så att både exakt och korrekt avrundat godtas.
+  nara(id('3.522').rättSvar, 20000 * 1.04 ** 3 - 20000);
+  nara(id('3.524').rättSvar, 150000 * 1.035 ** 4 - 150000);
+  // 3.88: rätt decimaler i lösningen.
+  assert.match(id('3.88').s, /8\\,908\{,\}27/);
+  assert.doesNotMatch(id('3.88').s, /8908\{,\}2656/);
+  // Delkorten i 3.40, 3.88 och 3.127 börjar med samma inledning.
+  for (const x of ['3.40', '3.88', '3.127']) {
+    const intro = id(x).spelDelar[0].t.split('</p>')[0];
+    for (const d of id(x).spelDelar) assert.ok(d.t.startsWith(intro), x + d.etikett);
+  }
+});
