@@ -7,7 +7,11 @@
  *   - varje markerat fel alternativ visar sin egen kommentar (samma text som i banken, inte generisk),
  *   - det rätta alternativet visar sin kommentar,
  *   - facit visas, och inga sidfel uppstår.
- * Med SKARMBILDER=<mapp> sparas en skärmbild per kort på mobil (390 × 844) och dator (1280 × 900).
+ * Dessutom väljs varje felaktigt alternativ för sig (överlämningen KVALITETSLYFT_ATERKOPPLING_UTAN_AI.md): före
+ * rättningen syns ingen kommentar, och efter rättningen syns bara det valda felets och de rätta alternativens
+ * kommentarer, alltså de två förklaringar som eleven läser tillsammans.
+ * Med SKARMBILDER=<mapp> sparas en skärmbild per kort på mobil (390 × 844) och dator (1280 × 900). Den visar det
+ * sista enskilda felvalet tillsammans med det rätta svarets kommentar (facit är då stängt).
  *
  *   KG=../kunskapsgymmet DEPS=<mapp med katex/package och nerdamer/package> \
  *   node tools/kvalitetslyft-fas4-fy1-2026-12-16.browser.cjs
@@ -98,6 +102,30 @@ async function provaKort(page, kid) {
   }, kid);
 }
 
+async function provaEnskilda(page, kid) {
+  return page.evaluate((kid) => {
+    const hel = state.data.bank.find((x) => x.id === kid);
+    const q = hel || state.data.bank.find((x) => x.id === kid.replace(/[a-z]$/, ''));
+    const c = hel || expandGameTask(q).find((x) => x.id === kid);
+    if (!c) return ['kortet saknas'];
+    const fel = [];
+    const lista = altLista(c);
+    const synliga = () => lista.map((a, i) => i).filter((i) => { const el = document.getElementById('altkom-' + i); return el && !el.hidden; });
+    lista.forEach((a, valt) => {
+      if (a.ratt) return;
+      state.kedja = null;
+      Object.assign(state, { currentTask: c, answered: false, solutionShown: false, partResults: [], partIndex: 0, aktivRuta: 0, altValda: new Set(), samladKomplettering: false, hintVisible: false });
+      renderTraining();
+      if (synliga().length) fel.push(`kommentar syns före rättningen: ${a.txt}`);
+      vaxlaAlt(valt);
+      kollaAlt();
+      const vant = lista.map((b, i) => i).filter((i) => i === valt || lista[i].ratt);
+      if (JSON.stringify(synliga()) !== JSON.stringify(vant)) fel.push(`fel kommentarer syns vid valet ”${a.txt}”: ${synliga().join(',')}`);
+    });
+    return fel;
+  }, kid);
+}
+
 (async () => {
   const browser = await chromium.launch();
   const vyer = [['mobil', { width: 390, height: 844 }], ['dator', { width: 1280, height: 900 }]];
@@ -109,6 +137,8 @@ async function provaKort(page, kid) {
         assert.deepEqual(res.fel, [], `${namn} ${kid}: ${res.fel.join('; ')}`);
         for (const k of res.kommentarer) assert.doesNotMatch(k.kommentar, GENERISK, `${kid}: ${k.txt}`);
         assert.ok(res.kommentarer.some((k) => !k.ratt), kid);
+        const enskilda = await provaEnskilda(page, kid);
+        assert.deepEqual(enskilda, [], `${namn} ${kid}: ${enskilda.join('; ')}`);
         if (UT) {
           fs.mkdirSync(UT, { recursive: true });
           await page.waitForTimeout(150);

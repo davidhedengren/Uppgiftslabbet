@@ -62,71 +62,7 @@
    "fil": "uppgiftermato1.js",
    "kod": "mato1",
    "namn": "Ma3c",
-   "kort": [
-    {
-     "kort": "1.164",
-     "omr": "absolutbelopp",
-     "omrNamn": "Absolutbelopp",
-     "generiskaFel": 0,
-     "generiskaRatt": 0,
-     "tommaFel": 2,
-     "texter": []
-    },
-    {
-     "kort": "2.415b",
-     "omr": "exp_tillampningar",
-     "omrNamn": "Exponentialfunktioner – tillämpningar och problemlösning",
-     "generiskaFel": 0,
-     "generiskaRatt": 0,
-     "tommaFel": 2,
-     "texter": []
-    },
-    {
-     "kort": "2.770",
-     "omr": "exp_tillampningar",
-     "omrNamn": "Exponentialfunktioner – tillämpningar och problemlösning",
-     "generiskaFel": 0,
-     "generiskaRatt": 0,
-     "tommaFel": 2,
-     "texter": []
-    },
-    {
-     "kort": "3.912",
-     "omr": "extremvarde_modellering",
-     "omrNamn": "Extremvärdesproblem med modellering",
-     "generiskaFel": 0,
-     "generiskaRatt": 0,
-     "tommaFel": 3,
-     "texter": []
-    },
-    {
-     "kort": "3.1027",
-     "omr": "integral_tillampningar",
-     "omrNamn": "Integraler – tillämpningar och problemlösning",
-     "generiskaFel": 0,
-     "generiskaRatt": 0,
-     "tommaFel": 2,
-     "texter": []
-    },
-    {
-     "kort": "3.1115",
-     "omr": "integral_tillampningar",
-     "omrNamn": "Integraler – tillämpningar och problemlösning",
-     "generiskaFel": 0,
-     "generiskaRatt": 0,
-     "tommaFel": 2,
-     "texter": []
-    },
-    {
-     "kort": "3.1026",
-     "omr": "problemlosning_derivata",
-     "omrNamn": "Problemlösning med derivata",
-     "generiskaFel": 0,
-     "generiskaRatt": 0,
-     "tommaFel": 2,
-     "texter": []
-    }
-   ]
+   "kort": []
   },
   {
    "fil": "uppgiftermato2.js",

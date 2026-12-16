@@ -9,7 +9,7 @@ Kunskapsgymmet visar (`spel` inte `false`, delkort för sig). Generiska kommenta
 |---|---:|---:|---:|---:|
 | Ma1 | 0 | 0 | 0 | 0 |
 | Ma2 | 0 | 0 | 0 | 15 |
-| Ma3c | 0 | 0 | 0 | 15 |
+| Ma3c | 0 | 0 | 0 | 0 |
 | Ma4 | 0 | 0 | 0 | 15 |
 | Ma5 | 0 | 0 | 0 | 30 |
 | Fy1 | 0 | 0 | 66 | 0 |
@@ -25,18 +25,6 @@ Kunskapsgymmet visar (`spel` inte `false`, delkort för sig). Generiska kommenta
 | `samhallsvetenskapsprogrammet` | 5.185 | 0 | 0 | 3 |  |
 | `samhallsvetenskapsprogrammet` | 5.188 | 0 | 0 | 3 |  |
 | `standardavvikelse` | 4.2153 | 0 | 0 | 3 |  |
-
-## Ma3c (`uppgiftermato1.js`)
-
-| Område | Kort | Generiska på fel svar | på rätt svar | Fel utan kommentar | Kommentarer |
-|---|---|---:|---:|---:|---|
-| `absolutbelopp` | 1.164 | 0 | 0 | 2 |  |
-| `exp_tillampningar` | 2.415b | 0 | 0 | 2 |  |
-| `exp_tillampningar` | 2.770 | 0 | 0 | 2 |  |
-| `extremvarde_modellering` | 3.912 | 0 | 0 | 3 |  |
-| `integral_tillampningar` | 3.1027 | 0 | 0 | 2 |  |
-| `integral_tillampningar` | 3.1115 | 0 | 0 | 2 |  |
-| `problemlosning_derivata` | 3.1026 | 0 | 0 | 2 |  |
 
 ## Ma4 (`uppgiftermato2.js`)
 
