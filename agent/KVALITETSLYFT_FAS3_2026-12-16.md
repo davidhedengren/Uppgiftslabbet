@@ -63,3 +63,21 @@ MA1_BANK=../bank-kpi-fore.js node tools/variantpass.browser.cjs
 ```
 
 4. Prova två pass, provläge och mobilvy. Kontrollera att båda skripten laddas efter publicering. Uppdatera lägestabellen och loggen.
+
+## Aktiverad 2026-12-16 (Claude Code, Opus 5.5)
+
+Kunskapsgymmet 0c5c8d4. Fas 2 hade släppt `index.html` (lägestabellen: påbörjad, ingen session pågår), och
+användaren prioriterade slumpningen. Stegen ovan följdes ordagrant: de två skripten före `uppdragsbok.js`, och
+kopplingen i `chooseTask` inuti `if(!state.prov)` före lotten per uppgift.
+
+- Testerna i steg 3 går igenom: 25 av 25, med ett nytt test i `tools/variantpass.test.js` som kräver att skripten
+  laddas i rätt ordning och att kopplingen ligger i träningsgrenen före lotten. Alla 249 testfiler i Kunskapsgymmet ger
+  samma resultat före och efter, utom det nya testet; 22 filer hade fel redan före.
+- `node tools/variantpass.browser.cjs` utan `LOKALT_FORSOK`, alltså på den riktiga sidan, ger samma siffror som tabellen
+  ovan, till exempel Index nivå 2: 13 → 0 i följd och 31 → 0 med färre än tre emellan.
+- Med banken från 09b2be8 (`MA1_BANK`) gav användarens mått för KPI-serien 3.459–3.463 66 → 40 pass med minst två
+  varianter och 21 → 0 med två i följd, alltså användarens testförslag.
+- Röktest i Chromium på mobil (390 px) och dator (1280 px): båda skripten laddas, två pass i rad i Ma1a Index
+  anropar urvalet 16 gånger utan sidfel, och provläget anropar det inte. Skärmbild av mobilvyn läst.
+- Efter publicering svarar `kunskapsgymmet.se/tools/variantnyckel.js` och `/passvariation.js` med 200, och den
+  publicerade `index.html` innehåller kopplingen.
