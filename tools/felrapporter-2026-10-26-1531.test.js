@@ -20,9 +20,18 @@ test('Ma1: nivå, flerval och tydliga svarsformat',()=>{
   assert.deepEqual(q(MA1,'2.180').självrättning,[true,true,false]);
 });
 test('Ma1: tanken är tom från början och alternativen förklarar proportionalitet',()=>{
-  for(const [id,v,fl] of [['2.550',1.5,0.15],['2.551',1.2,0.12]]){const t=q(MA1,id);
-    for(const txt of [t.t,...t.spelDelar.map(x=>x.t)]){assert.match(txt,/Tanken är tom när kranen öppnas/);assert.match(txt,/<td>0<\/td><td>10<\/td>/);}
-    flervalOk(t.spelDelar[0].alternativ,id);nara(v/10,fl,id);assert.equal(t.rättSvar[1],(180*(id==='2.550')+72*(id==='2.551'))/fl/60);}
+  for(const [id,v,fl,mal] of [['2.550',1.5,0.15,180],['2.551',1.2,0.12,72]]){
+    const t=q(MA1,id);
+    for(const txt of [t.t,...t.spelDelar.map(x=>x.t)]){
+      assert.match(txt,/Tanken är tom när kranen öppnas|en tom tank/i);
+      const rader=[...txt.matchAll(/<tr>(.*?)<\/tr>/gs)].map(m=>
+        [...m[1].matchAll(/<td>(.*?)<\/td>/g)].map(c=>Number(c[1].replace(',','.'))));
+      assert.deepEqual(rader,[[0,10,20,30],[0,v,2*v,Math.round(30*v)/10]],id);
+    }
+    flervalOk(t.spelDelar[0].alternativ,id);
+    nara(v/10,fl,id);
+    assert.deepEqual(t.rättSvar,['ja',mal/fl/60]);
+  }
 });
 test('Ma1: koordinataxlarna går genom origo i 2.620, 2.626 och 2.628',()=>{
   for(const id of ['2.620','2.626','2.628']){const svg=q(MA1,id).t.match(/<svg[\s\S]*?<\/svg>/)[0];

@@ -185,6 +185,57 @@ srv.listen(0, async () => {
       tabell:1,facitRent:true,av:true,pa:true,grupp:true,aterstalld:true,bank:false,prov:false});
 
 
+    const rutor=await kurs(browser,port,'ma1',async()=>{
+      const el=id=>document.getElementById(id);
+      const val=(id,v)=>{
+        el(id).value=v;
+        el(id).dispatchEvent(new Event('change'));
+      };
+      const bank=id=>DB.bank.find(q=>q.id===id);
+      el('bladTyp').value='ovning';
+      el('svarsraderExport').checked=true;
+      state.blad=['2.550','2.551','2.552','0.774','0.797','0.801','2.536','2.716'].map(id=>({...bank(id)}));
+      öppnaUppgiftsredigering(state.blad[0],true);
+      const preview=el('ruTextPreview').querySelector('caption')?.textContent;
+      el('ruText').value=el('ruText').value.replace('En kran','En vattenkran');
+      await sparaUppgiftsredigering();
+      const text=state.blad[0].t;
+      const bevarad=text.includes('En vattenkran')&&text.includes(bank('2.550').t.match(/<table[\s\S]*?<\/table>/)[0])
+        &&text.includes('a) Är volymen')&&text.includes('b) Hur många')&&state.blad[0].s===bank('2.550').s;
+      layoutOppna();
+      const rot=el('lrPapper');
+      const tabeller=[...rot.querySelectorAll('table:not(.data)')];
+      const kanter=tabeller.every(t=>[...t.querySelectorAll('td,th')].every(c=>parseFloat(getComputedStyle(c).borderLeftWidth)>0));
+      const fot=!el('svarsytaExport').hidden;
+      val('svarsytaExport','ruta');
+      const boxar=()=>[...rot.querySelectorAll('[data-i="0"] .svar-box')];
+      const auto=boxar().map(b=>b.style.height);
+      const luckor=!rot.querySelector('[data-i="7"] .svar-box');
+      boxar()[0].click();
+      const form=el('lrSvarForm');
+      form.querySelector('input[value="ruta"]').click();
+      el('lrSvarAntal').value=6;
+      form.requestSubmit();
+      const doc=sparByggDokument('Svarsrutor');
+      val('lrSvarStandard','linjer');
+      const blandat=boxar().length===1&&el('svarsytaExport').value==='linjer';
+      state.blad=sparUppgifterUrDokument(doc);
+      sparAppliceraInstallningar(doc);
+      layoutRita();
+      const efter=boxar().map(b=>[b.style.height,b.querySelector('.svar-enhet').textContent]);
+      const prov=bladHTML({facit:false,typ:'prov'}).includes('svar-box');
+      val('bladTyp','prov');
+      const dolt=el('svarsytaExport').hidden;
+      delete doc.settings.answerBoxes;
+      sparAppliceraInstallningar(doc);
+      return {preview,bevarad,tabeller:tabeller.length,kanter,fot,auto,luckor,blandat,efter,prov,dolt,
+        aldre:el('lrSvarStandard').value,original:bank('2.550').t.includes('En kran')&&!bank('2.550')._svarsytor};
+    });
+    assert.deepEqual(rutor,{preview:'Vatten i tanken',bevarad:true,tabeller:8,kanter:true,fot:true,
+      auto:['25mm','10mm'],luckor:true,blandat:true,efter:[['30mm',''],['10mm','min']],
+      prov:false,dolt:true,aldre:'linjer',original:true});
+
+
     /* Fysik 1: delar i <ol>, där bokstäverna kommer från stilmallen. */
     const fy1 = await kurs(browser, port, 'fysik1', () => {
       const x = id => DB.bank.find(q => q.id === id);

@@ -5299,6 +5299,48 @@ table.data th,table.data td{border-color:var(--x-line)!important}
 
 @page ovningsblad{size:A4;margin:20mm 15mm 22mm}
 @media print{#utskrift:has(>.pdf-ovningshuvud){page:ovningsblad}}
+/* Även äldre tabeller utan klassen data behöver tydliga rader och kolumner.
+   Begränsa reglerna till uppgifter och facit. */
+:is(.kroppen,.facit,.ru-preview,.bv-text,.pdf-uppgiftstext,.fu) table:not(.data){
+  border-collapse:collapse;max-width:100%;margin:.7em 0 .9em;break-inside:avoid;
+  font:inherit;font-variant-numeric:tabular-nums;line-height:1.35
+}
+:is(.kroppen,.facit,.ru-preview,.bv-text,.pdf-uppgiftstext,.fu) table:not(.data) :is(td,th){
+  border:1px solid #879b9a;padding:.38em .74em;text-align:center;vertical-align:middle
+}
+:is(.kroppen,.facit,.ru-preview,.bv-text,.pdf-uppgiftstext,.fu) table:not(.data) th{
+  font-weight:650;background:#edf3f2;color:#1b3736
+}
+:is(.kroppen,.facit,.ru-preview,.bv-text,.pdf-uppgiftstext,.fu) table:not(.data) tr:has(>td)>th:first-child{
+  text-align:left
+}
+:is(.kroppen,.facit,.ru-preview,.bv-text,.pdf-uppgiftstext,.fu) table.prov-flodestabell{
+  width:min(100%,26em);margin:.65em 0 1em
+}
+table.prov-flodestabell caption{
+  text-align:left;caption-side:top;font-size:.94em;font-weight:650;line-height:1.4;padding-bottom:.36em;color:#284843
+}
+table.prov-flodestabell th{white-space:nowrap;width:30%}
+table.prov-flodestabell td{width:17.5%}
+table.prov-flodestabell tr:has(>td:nth-child(4):last-child) td{width:23.33%}
+:is(.kroppen,.facit,.ru-preview,.bv-text) table:not(.data):not(.prov-flodestabell){
+  display:block;width:fit-content;overflow-x:auto
+}
+:is(.kroppen,.facit,.ru-preview,.bv-text) table.prov-flodestabell :is(th,td){
+  padding:.42em clamp(3px,1vw,10px)
+}
+:is(.lr-papper,#utskrift) :is(.pdf-uppgiftstext,.fu) table.data:has(th[scope=row]) :is(td,th){
+  border-color:#879b9a!important;text-align:center;font-variant-numeric:tabular-nums
+}
+:is(.lr-papper,#utskrift) :is(.pdf-uppgiftstext,.fu) table.data th[scope=row]{
+  background:#edf3f2!important;color:#1b3736
+}
+:is(.lr-papper,#utskrift) table.prov-flodestabell :is(th,td){height:8mm;padding-block:.22em}
+:is(.lr-papper,#utskrift) .pdf-uppgiftstext table.prov-flodestabell{margin:.45em 0 .65em}
+:is(.lr-papper,#utskrift) table.prov-flodestabell caption{padding-bottom:.25em}
+:is(.lr-papper,#utskrift) table.prov-flodestabell th{
+  -webkit-print-color-adjust:exact;print-color-adjust:exact
+}
 /* Övningsblad. Avståndsreglaget styr också blad med svarsrader. */
 .pdf-ovningshuvud .pdf-namnfalt{
   margin-top:8pt;gap:8pt;font:600 10pt/1.2 Arial,Helvetica,sans-serif;color:#34443f
@@ -5366,7 +5408,9 @@ table.data th,table.data td{border-color:var(--x-line)!important}
 .lr-formknappar{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px;margin-top:3px}
 #lrRubrikTaBort{margin-right:auto;color:#a33026}
 @media(max-width:890px){.lr-bladtips{display:none}}
-#lrAnpassaSvar[hidden],#lrSvarForm [hidden]{display:none!important}
+#lrSvarStandard{border:1px solid #c4cfcc;border-radius:8px;background:#fff;color:var(--ink);
+  padding:6px 9px;font:600 13px/1.35 var(--ui)}
+#lrSvarStandard[hidden],#lrAnpassaSvar[hidden],#lrSvarForm [hidden]{display:none!important}
 #lrSvarDialog{width:min(434px,95vw);max-height:92dvh;overflow:auto}
 #lrSvarForm{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;font:500 13px/1.35 var(--ui)}
 #lrSvarTitel{margin:0;font:700 18px/1.25 var(--ui)}
@@ -5387,6 +5431,18 @@ table.data th,table.data td{border-color:var(--x-line)!important}
 #lrSvarVarde{font-weight:650;min-width:50px;text-align:right;font-variant-numeric:tabular-nums}
 .lr-papper [data-svarsdel]:not([hidden]){cursor:pointer;outline-offset:2px}
 .lr-papper [data-svarsdel]:is(:focus-visible,:hover){outline:1px dashed var(--ed);background-color:var(--ed-tint)}
+.pdf-ovningshuvud + .svarsblad .svar-box{
+  display:flex;align-items:flex-start;justify-content:space-between;box-sizing:border-box;
+  padding:2mm 3mm;border:.85pt solid #627773;border-radius:1.2mm;
+  margin:2.5mm 0 4mm;break-inside:avoid;break-before:avoid;max-width:100%;
+  font:400 11pt/1.25 Arial,Helvetica,sans-serif
+}
+.pdf-ovningshuvud + .svarsblad .svar-box[data-rader="2"]{
+  width:78mm;margin-left:auto;align-items:center;padding-block:0
+}
+.pdf-ovningshuvud + .svarsblad .svar-box:last-child{margin-bottom:0}
+.pdf-ovningshuvud + .svarsblad .svar-box .svar-enhet{min-width:0;align-self:flex-end}
+.pdf-ovningshuvud + .svarsblad .svar-box[data-rader="2"] .svar-enhet{align-self:center}
 .svar-rutnat{position:relative;overflow:hidden;border:.7pt solid #a2b3b0;margin:3mm 0 0;
   box-sizing:content-box;width:round(down,calc(100% - 2mm),5mm);
   break-inside:avoid;break-after:avoid}
@@ -5471,6 +5527,9 @@ table.data th,table.data td{border-color:var(--x-line)!important}
   top:2px!important;left:2px!important;width:14px!important;height:14px!important
 }
 .bladfot>.växel input:checked::after{transform:translateX(12px)!important}
+#svarsytaExport{min-width:0;width:100%;font:600 11px/1.2 var(--ui);color:var(--ink);
+  padding:3px 4px;border-radius:6px;border:1px solid #bdcbc8;background:white}
+#svarsytaExport[hidden]{display:none!important}
 .bladfot>.exportrad{
   grid-column:1/-1!important;margin-top:3px!important;gap:7px!important
 }
@@ -5834,7 +5893,8 @@ function ulLösenordUpplåst(){
       <label class="växel"><input type="checkbox" id="visaTotalpoangExport"> Bara totalpoäng</label>
       <label class="växel"><input type="checkbox" id="doljNivaExport"> Dölj nivå/poäng</label>
       <label class="växel"><input type="checkbox" id="visaHjälpmedelExport" checked> Hjälpmedelssymbol</label>
-      <label class="växel" title="Eleven skriver bara svaret: en rad Svar: ____ efter varje uppgift och varje a), b), c)"><input type="checkbox" id="svarsraderExport"> Svarsrader</label>
+      <label class="växel" title="Lägg till plats för svar"><input type="checkbox" id="svarsraderExport"> <span id="svarsytaNamn">Svarsrader</span></label>
+      <select id="svarsytaExport" hidden aria-label="Standard för svarsytor på övningsbladet"></select>
       <div class="exportrad">
         <button class="knapp primär" id="expPdf">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V4h12v5M6 18H4v-6h16v6h-2M8 14h8v7H8z"/></svg>
@@ -6029,7 +6089,11 @@ function ulLösenordUpplåst(){
         Delrubrik
       </button>
       <span class="lr-avdelare"></span>
-      <label class="minivaxel"><input type="checkbox" id="lrSvar"> Svarsrader</label>
+      <label class="minivaxel"><input type="checkbox" id="lrSvar"> Svarsytor</label>
+      <select id="lrSvarStandard" hidden aria-label="Standard för svarsytor på övningsbladet" title="Gäller alla uppgifter som står på Automatiskt">
+        <option value="linjer">Svarsrader</option>
+        <option value="ruta">Svarsrutor</option>
+      </select>
       <button type="button" class="knapp liten" id="lrAnpassaSvar" aria-haspopup="dialog" hidden>Anpassa svar</button>
       <span class="lr-bladtips" id="lrBladtips"></span>
     </div>
@@ -6045,6 +6109,9 @@ function ulLösenordUpplåst(){
           <label><input type="radio" name="yta" value="kort">
             <span>Kort svar<small>En svarslinje med eventuell enhet</small></span>
             <svg viewBox="0 0 60 24" aria-hidden="true"><path d="M4 13h9M18 15h38"/></svg></label>
+          <label><input type="radio" name="yta" value="ruta">
+            <span>Svarsruta<small>Tom ruta med valfri höjd</small></span>
+            <svg viewBox="0 0 60 24" aria-hidden="true"><rect x="4" y="3" width="52" height="18" rx="1"/></svg></label>
           <label><input type="radio" name="yta" value="linjer">
             <span>Skrivlinjer<small>För resonemang och förklaringar</small></span>
             <svg viewBox="0 0 60 24" aria-hidden="true"><path d="M4 5h52M4 12h52M4 19h52"/></svg></label>
@@ -6052,7 +6119,7 @@ function ulLösenordUpplåst(){
             <span>Rutnät och svar<small>Plats för uträkning i 5 mm stora rutor</small></span>
             <svg viewBox="0 0 60 24" aria-hidden="true"><path d="M4 2h52v12H4zM4 8h52M10 2v12m6 0V2m6 0v12m6 0V2m6 0v12m6 0V2m6 0v12m6 0V2M30 21h26"/></svg></label>
           <label><input type="radio" name="yta" value="ingen">
-            <span>Ingen svarsrad<small>Eleven svarar till exempel i figuren</small></span>
+            <span>Ingen svarsyta<small>Eleven svarar till exempel i figuren</small></span>
             <svg viewBox="0 0 60 24" aria-hidden="true"><circle cx="30" cy="12" r="9"/><path d="M24 18 36 6"/></svg></label>
         </fieldset>
         <div id="lrSvarMatt" hidden>
@@ -6323,6 +6390,7 @@ function sparInstallningar(){
     totalPointsOnly:Boolean($('#visaTotalpoangExport')?.checked),
     hideTaskLevel:Boolean($('#doljNivaExport')?.checked),
     showAidSymbols:Boolean($('#visaHjälpmedelExport')?.checked),
+    answerBoxes:$('#lrSvarStandard').value==='ruta',
     answerLines:Boolean($('#svarsraderExport')?.checked),
     showPoints:Boolean(state.visaPoäng),
     examParts:(typeof PROVDELAR!=='undefined'
@@ -6611,7 +6679,9 @@ function sparAppliceraInstallningar(d){
   if($('#visaTotalpoangExport')) $('#visaTotalpoangExport').checked=Boolean(st.totalPointsOnly);
   if($('#doljNivaExport')) $('#doljNivaExport').checked=Boolean(st.hideTaskLevel);
   if($('#visaHjälpmedelExport')) $('#visaHjälpmedelExport').checked=st.showAidSymbols!==false;
+  sättVärde('#lrSvarStandard',st.answerBoxes?'ruta':'linjer');
   if($('#svarsraderExport')) $('#svarsraderExport').checked=Boolean(st.answerLines);
+  uppdateraSvarsfot();
   state.visaPoäng=Boolean(st.showPoints); if($('#visaPoäng')) $('#visaPoäng').checked=state.visaPoäng;
   if(typeof provLaddaDelar==='function'){
     /* Äldre sparningar saknar examParts. Om uppgifterna ändå har fått en
@@ -7830,6 +7900,7 @@ async function facitNyttUppdatera(){
 }
 
 function ritaBlad(){
+  uppdateraSvarsfot();
   bladNormaliseraGrupper();
   facitNyttKontrollera();
   if(typeof uppdateraDokumentidentitet==='function') uppdateraDokumentidentitet();
@@ -7932,9 +8003,25 @@ function utanFigur(html){
     .replace(/<img\b[^>]*>/ig,'')
     .trim();
 }
+/* Textfältet får en flyttbar markör per tabell. Endast tabeller från den
+   öppna uppgiften kan sättas tillbaka, aldrig HTML skriven i textfältet. */
+function urTabellmarkorer(html){
+  let i=0;
+  return html.replace(/<table\b[^>]*>[\s\S]*?<\/table>/gi,()=>'\n\n[[Tabell '+(++i)+']]\n\n');
+}
+function urMedTabeller(text,facit=false){
+  const html=(facit?urOriginal?.s:urOriginal?.t)||'';
+  const original=/<table\b/i.test(html)?utanFigur(html):'';
+  const tabeller=original.match(/<table\b[^>]*>[\s\S]*?<\/table>/gi)||[];
+  if(!tabeller.length) return facit?textTillFacitHTML(text):redigerbarTextTillHTML(text);
+  // Behåll delbokstäver i egna stycken på var sida om en tabell.
+  const rader=text.replace(/\[\[Tabell \d+\]\]/g,'\n$&\n');
+  return textTillFacitHTML(rader).replace(/<p>\[\[Tabell (\d+)\]\]<\/p>/g,
+    (rad,n)=>tabeller[Number(n)-1]||rad);
+}
 function htmlTillRedigerbarText(html){
   const d=document.createElement('div');
-  d.innerHTML=utanFigur(html);
+  d.innerHTML=urTabellmarkorer(utanFigur(html));
   d.querySelectorAll('br').forEach(br=>br.replaceWith('\n'));
   /* Konverterar <strong> till **text**. */
   d.querySelectorAll('strong').forEach(el=>{
@@ -7954,7 +8041,7 @@ function htmlTillRedigerbarText(html){
    här skulle göra att facit renderas olika före och efter redigering. */
 function facitTillText(html){
   const d=document.createElement('div');
-  d.innerHTML=utanFigur(html||'');
+  d.innerHTML=urTabellmarkorer(utanFigur(html||''));
   d.querySelectorAll('br').forEach(br=>br.replaceWith('\n'));
   d.querySelectorAll('strong').forEach(el=>el.replaceWith('**'+el.textContent+'**'));
   d.querySelectorAll('li').forEach(li=>{
@@ -8005,7 +8092,7 @@ function ritaRedigeringsPreview(id,facit=false){
     box.innerHTML='<span class="ru-preview-tomt">Skriv text eller en formel för att se förhandsvisningen här.</span>';
     return;
   }
-  box.innerHTML=facit?textTillFacitHTML(rå):redigerbarTextTillHTML(rå);
+  box.innerHTML=urMedTabeller(rå,facit);
   renderKatex(box);
 }
 let ruPreviewTimer=null;
@@ -8143,6 +8230,7 @@ function öppnaUppgiftsredigering(x,frånBlad=false){
     : 'tomt';
   $('#ruLäggTill').textContent=frånBlad?'Spara ändringar':'Lägg till i övningsbladet';
   $('#ruInfo').textContent=frånBlad?'Du redigerar kopian i övningsbladet.':'Originalet i uppgiftsbanken ändras inte.';
+  if($('#ruText').value.includes('[[Tabell ')||$('#ruFacit').value.includes('[[Tabell ')) $('#ruInfo').textContent+=' Låt markörer som [[Tabell 1]] stå på egna rader där tabellerna ska visas.';
   ritaUrBild();
   UR.hidden=false;
   requestAnimationFrame(()=>{if(!urBildBas&&urBildHTML){urBildBas=mätBildBas();}});
@@ -8163,13 +8251,14 @@ async function sparaUppgiftsredigering(){
   if(!urOriginal||!urKopia) return;
   /* En redigerad bankuppgift som läggs till i ett sparat dokument kräver samma bekräftelse som ett kortklick. */
   if(!urRedigerarBlad && state.blad.findIndex(x=>x.id===urOriginal.id)<0 && !(await skyddaSparat())) return;
-  const nyText=redigerbarTextTillHTML($('#ruText').value.trim());
-  const nyFacit=textTillFacitHTML($('#ruFacit').value.trim());
+  const nyText=urMedTabeller($('#ruText').value.trim());
+  const nyFacit=urMedTabeller($('#ruFacit').value.trim(),true);
   const sparadBild=urBildHTML
     ?(urBildStorlekÄndrad?sättFigurBreddHTML(urBildHTML,urBildBredd,urBildBas||mätBildBas()):urBildHTML)
     :'';
-  urKopia.t=(nyText||'<p></p>')+sparadBild;
-  if(nyFacit) urKopia.s=nyFacit;
+  if(!/<table\b/i.test(urOriginal.t)||$('#ruText').value!==htmlTillRedigerbarText(urOriginal.t)
+    ||urBildHTML!==urOriginalBildHTML||urBildStorlekÄndrad) urKopia.t=(nyText||'<p></p>')+sparadBild;
+  if(nyFacit&&$('#ruFacit').value!==facitTillText(urOriginal.s||'')) urKopia.s=nyFacit;
   urKopia._redigerad=true;
 
   if(urRedigerarBlad){
@@ -9048,12 +9137,15 @@ function svarsradBlock(doc,enhet,lang,etikett='',antal=2){
 }
 /* Val per delfråga lagras på dokumentets uppgiftskopia. Ogiltiga eller
    äldre inställningar använder samma automatik som ett nytt blad. */
+// Rutor och rutnät mäts i halva centimeter, skrivlinjer i antal rader.
+function svarsytaHarHojd(typ){ return typ==='ruta'||typ==='rutor'; }
+function svarsytaStandardmatt(typ){ return typ==='ruta'?4:typ==='rutor'?8:3; }
 function svarsytaVal(x,j){
   const v=x?._svarsytor?.[j];
-  const typ=['kort','linjer','rutor','ingen'].includes(v?.typ)?v.typ:'auto';
-  const rutat=typ==='rutor';
-  const rader=Number.isInteger(v?.rader)?v.rader:(rutat?8:3);
-  return {typ,rader:Math.min(rutat?16:8,Math.max(rutat?2:1,rader))};
+  const typ=['kort','linjer','ruta','rutor','ingen'].includes(v?.typ)?v.typ:'auto';
+  const hojd=svarsytaHarHojd(typ);
+  const rader=Number.isInteger(v?.rader)?v.rader:svarsytaStandardmatt(typ);
+  return {typ,rader:Math.min(hojd?16:8,Math.max(hojd?2:1,rader))};
 }
 function svarsytaRutnat(doc,rader){
   const grid=doc.createElement('div');
@@ -9092,6 +9184,16 @@ function svarsraderHTML(html,x,ovning=false){
       const plats=markera(doc.createElement('span'));
       plats.hidden=true;
       return [plats];
+    }
+    if(ovning&&(val.typ==='ruta'||(val.typ==='auto'&&$('#lrSvarStandard').value==='ruta'))){
+      const hojd=val.typ==='ruta'?val.rader:(lang?5:2);
+      const box=doc.createElement('div');
+      box.className='svar-box';
+      box.dataset.rader=hojd;
+      box.style.height=(hojd*5)+'mm';
+      const svar=svarsradSvar(doc,enhet,etikett);
+      box.append(svar.querySelector('.svar-etikett'),svar.querySelector('.svar-enhet'));
+      return [markera(box)];
     }
     if(inline&&!skriv&&!rutat){
       markera(svarsradInline(doc,inline,enhet));
@@ -9936,6 +10038,27 @@ async function wordBlockTillElement(block,docx,{indent=0,after=90,bold=false}={}
   const {Paragraph,Table,TableRow,TableCell,WidthType,BorderStyle,AlignmentType,ImageRun}=docx;
   const tag=block.tagName?.toLowerCase();
 
+  if(block.classList?.contains('svar-box')){
+    const n=Math.max(2,Math.min(16,Number(block.dataset.rader)||4));
+    const kant={style:BorderStyle.SINGLE,size:7,color:'627773'};
+    const bredd=n===2?4422:indent?9050:7600;
+    const enhet=block.querySelector('.svar-enhet')?.textContent;
+    return new Table({
+      width:{size:bredd,type:WidthType.DXA},columnWidths:[bredd],alignment:n===2?AlignmentType.RIGHT:AlignmentType.LEFT,
+      borders:{top:kant,bottom:kant,right:kant,left:kant},
+      margins:{top:100,bottom:100,left:160,right:160},
+      rows:[new TableRow({cantSplit:true,height:{value:n*283,rule:docx.HeightRule.ATLEAST},
+        children:[new TableCell({
+          verticalAlign:n===2?docx.VerticalAlign.CENTER:docx.VerticalAlign.TOP,
+          children:[new Paragraph({spacing:{before:0,after:0},
+            tabStops:[{type:docx.TabStopType.RIGHT,position:bredd-350}],
+            children:[new docx.TextRun({text:block.querySelector('.svar-etikett').textContent,bold:true,size:20,color:'384A45'}),
+              ...(enhet?[new docx.TextRun({children:[new docx.Tab(),enhet],size:22})]:[])]
+          })]
+        })]
+      })]
+    });
+  }
   if(block.classList?.contains('svar-rutnat')){
     // 5 mm i Word är ca 283 tjugondels punkter. Lämna plats för delbokstäver.
     const n=Math.max(2,Math.min(16,Number(block.dataset.rader)||8));
@@ -9957,13 +10080,19 @@ async function wordBlockTillElement(block,docx,{indent=0,after=90,bold=false}={}
     /* Riktig Word-tabell: texten kan redigeras och formler/bilder ligger
        som separata objekt i respektive cell. */
     const rows=[];
+    const standard=!block.classList.contains('data');
+    const flode=block.classList.contains('prov-flodestabell');
+    const kant={style:BorderStyle.SINGLE,size:5,color:'879B9A'};
     for(const tr of [...block.querySelectorAll(':scope > thead > tr, :scope > tbody > tr, :scope > tr')]){
       const cells=[];
       for(const cell of [...tr.children].filter(c=>/^(TD|TH)$/.test(c.tagName))){
         const runs=wordRunsFranNod(cell,docx,{bold:cell.tagName==='TH'});
         cells.push(new TableCell({
-          margins:{top:55,bottom:55,left:70,right:70},
+          ...(standard&&cell.tagName==='TH'?{shading:{fill:'EDF3F2',type:docx.ShadingType.CLEAR}}:{}),
+          ...(flode?{width:{type:WidthType.PERCENTAGE,size:cell.cellIndex===0?32:Math.round(68/(tr.cells.length-1))}}:{}),
+          margins:standard?{top:90,bottom:90,left:115,right:115}:{top:55,bottom:55,left:70,right:70},
           children:[new Paragraph({
+            ...(standard?{alignment:cell.cellIndex===0&&tr.querySelector('td')&&cell.tagName==='TH'?AlignmentType.LEFT:AlignmentType.CENTER}:{}),
             spacing:{before:0,after:0},
             children:runs.length?runs:[new docx.TextRun('')]
           })]
@@ -9973,7 +10102,8 @@ async function wordBlockTillElement(block,docx,{indent=0,after=90,bold=false}={}
     }
     if(rows.length){
       return new Table({
-        width:{size:100,type:WidthType.PERCENTAGE},
+        width:{size:flode?77:100,type:WidthType.PERCENTAGE},
+        ...(standard?{borders:{top:kant,bottom:kant,right:kant,left:kant,insideVertical:kant,insideHorizontal:kant}}:{}),
         rows
       });
     }
@@ -10107,6 +10237,10 @@ async function wordHtmlTillParagrapher(html,docx,{indent=0}={}){
     const out=[];
     for(const b of blocks){
       try{
+        if(b.tagName==='TABLE'&&b.caption){
+          out.push(new docx.Paragraph({keepNext:true,spacing:{before:80,after:60},
+            children:wordRunsFranNod(b.caption,docx,{bold:true})}));
+        }
         const el=await wordBlockTillElement(b,docx,{indent});
         if(el) out.push(el);
       }catch(e){
@@ -11451,6 +11585,23 @@ $('#lrRubrikForm').addEventListener('submit',e=>{
   }
   lrSparaRubrik(text);
 });
+function uppdateraSvarsfot(){
+  const ovning=dokumentTyp()==='ovning', meny=$('#svarsytaExport');
+  $('#svarsytaNamn').textContent=ovning?'Svarsytor':'Svarsrader';
+  meny.hidden=!ovning||!svarsraderPa();
+  if(!meny.options.length) meny.innerHTML=$('#lrSvarStandard').innerHTML;
+  meny.value=$('#lrSvarStandard').value;
+}
+$('#svarsraderExport').addEventListener('change',uppdateraSvarsfot);
+$('#svarsytaExport').addEventListener('change',e=>{
+  $('#lrSvarStandard').value=e.target.value;
+  $('#lrSvarStandard').dispatchEvent(new Event('change'));
+});
+$('#lrSvarStandard').addEventListener('change',()=>{
+  uppdateraSvarsfot();
+  if(!$('#layoutred').hidden) layoutRita();
+  sparSchemalaggAutospar();
+});
 $('#lrSvar').addEventListener('change',e=>{
   const val=$('#svarsraderExport');
   val.checked=e.target.checked;
@@ -11474,7 +11625,7 @@ function lrSvarsytor(papper){
       const namn='Uppgift '+n+(del?' '+del+')':'')+(flera?' '+bladDelbokstav(j)+')':'');
       if(!platser.has(nyckel)){
         const {typ,rader}=svarsytaVal(state.blad[i],j);
-        const info={auto:'',kort:'Kort svar',ingen:'Ingen svarsrad',rutor:'Rutnät',linjer:rader+(rader===1?' skrivlinje':' skrivlinjer')};
+        const info={auto:'',kort:'Kort svar',ingen:'Ingen svarsyta',ruta:'Svarsruta',rutor:'Rutnät',linjer:rader+(rader===1?' skrivlinje':' skrivlinjer')};
         platser.set(nyckel,new Option(namn+(info[typ]?' · '+info[typ]:''),nyckel));
       }
       if(el.hidden) continue;
@@ -11496,19 +11647,19 @@ function lrSvarsytor(papper){
   $('#lrAnpassaSvar').disabled=!platser.size;
 }
 function lrVisaSvarMatt(){
-  const rutat=lrSvarForm.elements.yta.value==='rutor';
-  $('#lrSvarVarde').textContent=rutat?(lrSvarAntal.value/2).toLocaleString('sv-SE')+' cm':lrSvarAntal.value;
+  const hojd=svarsytaHarHojd(lrSvarForm.elements.yta.value);
+  $('#lrSvarVarde').textContent=hojd?(lrSvarAntal.value/2).toLocaleString('sv-SE')+' cm':lrSvarAntal.value;
 }
 function lrValjSvarTyp(){
   const typ=lrSvarForm.elements.yta.value;
-  const rutat=typ==='rutor';
-  $('#lrSvarMatt').hidden=!rutat&&typ!=='linjer';
+  const hojd=svarsytaHarHojd(typ);
+  $('#lrSvarMatt').hidden=!hojd&&typ!=='linjer';
   const [i,j]=lrSvarPlats.value.split('-').map(Number);
   const val=svarsytaVal(state.blad[i],j);
-  $('#lrSvarEnhet').textContent=rutat?'Rutnätets höjd':'Antal skrivlinjer';
-  lrSvarAntal.min=rutat?2:1;
-  lrSvarAntal.max=rutat?16:8;
-  lrSvarAntal.value=typ===val.typ?val.rader:(rutat?8:3);
+  $('#lrSvarEnhet').textContent=typ==='ruta'?'Rutans höjd':hojd?'Rutnätets höjd':'Antal skrivlinjer';
+  lrSvarAntal.min=hojd?2:1;
+  lrSvarAntal.max=hojd?16:8;
+  lrSvarAntal.value=typ===val.typ?val.rader:svarsytaStandardmatt(typ);
   lrVisaSvarMatt();
 }
 function lrVisaSvar(){
@@ -11546,7 +11697,7 @@ lrSvarForm.addEventListener('submit',e=>{
       const [index,del]=o.value.split('-').map(Number);
       if(index!==k||(!alla&&j!==del)) continue;
       if(typ==='auto') delete ytor[del];
-      else ytor[del]=['linjer','rutor'].includes(typ)?{typ,rader:+lrSvarAntal.value}:{typ};
+      else ytor[del]=['linjer','ruta','rutor'].includes(typ)?{typ,rader:+lrSvarAntal.value}:{typ};
     }
     if(Object.keys(ytor).length) x._svarsytor=ytor;
     else delete x._svarsytor;
@@ -11570,8 +11721,9 @@ function layoutRita(){
   $('#lrRubrikNy').disabled=!state.blad.length;
   $('#lrSvar').checked=svarsraderPa();
   const visaSvar=ovning&&svarsraderPa();
-  $('#lrAnpassaSvar').hidden=!visaSvar;
-  $('#lrBladtips').textContent=visaSvar?'Klicka på en svarsrad för att ändra den.':'Klicka på en delrubrik i bladet för att ändra eller ta bort den.';
+  $('#lrAnpassaSvar').hidden=$('#lrSvarStandard').hidden=!visaSvar;
+  $('#lrSvarAuto').textContent=$('#lrSvarStandard').value==='ruta'?'Svarsruta anpassad efter frågan':'Svarsrader anpassade efter frågan';
+  $('#lrBladtips').textContent=visaSvar?'Klicka på en svarsyta för att ändra den.':'Klicka på en delrubrik i bladet för att ändra eller ta bort den.';
   papper.innerHTML=bladHTML({
     facit:false,
     hjalpmedel:document.getElementById('visaHjälpmedelExport')?.checked!==false,

@@ -10,7 +10,7 @@ const path = require('path');
 const html = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
 
 test('valet Svarsrader finns i bladfoten och sparas med dokumentet', () => {
-  assert.match(html, /<input type="checkbox" id="svarsraderExport"> Svarsrader<\/label>/);
+  assert.match(html, /<input type="checkbox" id="svarsraderExport"> <span id="svarsytaNamn">Svarsrader<\/span><\/label>/);
   assert.match(html, /answerLines:Boolean\(\$\('#svarsraderExport'\)\?\.checked\)/);
   assert.match(html, /\$\('#svarsraderExport'\)\.checked=Boolean\(st\.answerLines\)/);
   assert.match(html, /'visaHjälpmedelExport','svarsraderExport'\]\.forEach/);

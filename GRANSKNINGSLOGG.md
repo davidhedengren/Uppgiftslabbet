@@ -1171,3 +1171,9 @@ Repet såg ut att sluta vid huvudet. I [den uppdaterade figuren](agent/fy1-triss
 [Granskning av 140 huvuduppgifter](agent/ma1a-graf-tabell-formel/granskning.md) efter områdesflytten. 13 befintliga uppgifter har justerats och fyra mer avancerade modelluppgifter ligger kvar på övriga spår. 2.805–2.822 ger nio självrättande uppgifter vardera på nivå 4 och 5.
 
 Kontroll i Chromium vid 390 och 1 280 pixlar omfattade övningsblad med facit och elevkort med rätt och fel svar. Trissbilden kontrollerades i arbetsblad och i båda delkorten som har bild. Bankgranskaren och SVG-kontrollen gav inga fynd i ändrat innehåll. Fyra nya tester passerade. Vid den bredare körningen passerade 141 av 155 tester. Samma 14 fel fanns i jämförelsekörningen före ändringarna, tio med bankBildadresser, tre med återkommande svar och ett om verktyg i 0.02.
+
+## 2026-12-16 · Ma1a 2.550 och svarsrutor i Uppgiftslabbet
+
+Granskade 2.550–2.552 samt bland annat 0.774, 0.797, 0.801 och 2.536. Av 813 tabeller i huvuduppgifter och facit saknade 60 i 59 uppgifter klassen data. De 60 kontrollerades i Chromium för cellkanter, bredd och bevarande vid textredigering. Värden, facit och verktyg är oförändrade. I tankuppgifterna får eleverna använda miniräknare men inte GeoGebra. Testet från 26 oktober kontrollerar nu den tomma tanken med dagens formuleringar och båda talraderna i 2.550 och 2.551, även på delkorten.
+
+Övningsblad har fått svarsrutor som standardval och som individuellt val. Kontroller omfattar sparande och återläsning, enheter, blandade svarsytor, tabeller med luckor, prov, utskrift på A4 och Word-filens XML. Se [svarsytor](agent/SVARSRADER_2026-12-15.md).

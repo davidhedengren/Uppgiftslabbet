@@ -1,14 +1,19 @@
 # Svarsrader på övningsblad, 2026-12-15
 
+## Svarsrutor på övningsblad, 2026-12-16
+
+Standardvalet för bladet sparas i `settings.answerBoxes`. Äldre dokument behåller svarsrader. Vid automatisk placering ger rutor 1 cm för korta svar och 2,5 cm för förklaringar. Frågor där eleven svarar direkt i en tabell eller figur följer samma undantag som för linjer. Egna val för enskilda frågor har företräde. För `typ: "ruta"` räknar `rader` halva centimeter, precis som för rutnät. PDF har en hel ram och Word har en redigerbar tabellcell med vald minimihöjd.
+
 ## Anpassa svarsytan för enskilda frågor
 
-Aktivera **Svarsrader** i **Redigera övningsblad**. Klicka på en svarsrad eller välj **Anpassa svar** och markera uppgiften eller deluppgiften i listan. Listan visar även dolda rader och frågor som normalt besvaras i en figur eller tabell.
+Aktivera **Svarsytor** i bladfoten eller i **Redigera övningsblad**. Välj **Svarsrader** eller **Svarsrutor** som standard för bladet. Klicka på en svarsrad eller välj **Anpassa svar** och markera uppgiften eller deluppgiften i listan. Listan visar även dolda rader och frågor som normalt besvaras i en figur eller tabell.
 
 * **Automatiskt** återställer standardvalet.
 * **Kort svar** ger en svarslinje med eventuell enhet. Den placeras intill korta frågor där det finns plats.
+* **Svarsruta** ger en tom ram med justerbar höjd från 1 till 8 cm i steg om 0,5 cm. En ruta på 1 cm är avsedd för korta svar och har plats för en enhet. Högre rutor använder hela bredden.
 * **Skrivlinjer** ger 1–8 rader för exempelvis en förklaring.
 * **Rutnät och svar** ger en 1–8 cm hög yta med 5 mm stora rutor vid utskrift i full skala. Svarslinjen med eventuell enhet ligger nedanför.
-* **Ingen svarsrad** tar bort svarsytan för just den frågan.
+* **Ingen svarsyta** tar bort svarsytan för just den frågan.
 
 Läraren kan använda samma val för samtliga delar i en huvuduppgift, även om delarna har grupperats manuellt. Inställningarna lagras i dokumentkopians `_svarsytor` per delfråga i ordningsföljd. När svarsrader stängs av finns inställningarna kvar. Prov och facit använder dem aldrig. PDF använder kantlinjer som fungerar utan bakgrundsgrafik. Word får redigerbara tabellceller för rutnätet.
 

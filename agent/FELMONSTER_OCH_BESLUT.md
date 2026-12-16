@@ -4073,3 +4073,7 @@ I representationer före räta linjens ekvation får eleven utgå från en given
 ## Fy1 · Grepp om rep i bilder med trissor
 
 I 4.671 såg repet ut att sluta vid personens huvud. Visa händerna på repet, tydligt avstånd mellan huvud och rep och fria fötter. Motvikten ska stå på golvet för att normalkraften ska vara begriplig. [Referensbild](fy1-trissa-4.671.svg) och verktyget för figurer i kapitel 4 har samma geometri. Kontrollera både hela uppgiften och de delkort som visar figuren.
+
+## Ma1a · Tabeller utan klassen data
+
+I 2.550–2.552 fanns en komplett värdetabell i banken. Utan stil för `prov-flodestabell` flöt cellerna ihop. Ge även äldre tabeller i uppgifter och facit cellkanter och luft. Behåll radetiketter, enheter och eventuell tabellrubrik i utskrift och Word. Prova att ändra texten före tabellen, spara och kontrollera att både tabellen och efterföljande deluppgifter är kvar. I textredigeraren står en markör som `[[Tabell 1]]` för den ursprungliga tabellen.
