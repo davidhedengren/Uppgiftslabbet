@@ -54,3 +54,43 @@ man igenom listan för hand, uppgift för uppgift.
 - `kg-sjalvrattning-kontroll.cjs fy1 … 8.5`: 4 kort, 0 fel. Fas 4-kontrollen för 8.5c går också igenom.
 - Validatorn är oförändrad. Berörda äldre tester (`fysik1-eleffekt-facit`, `fysik1-kopplingar`, fas 4-testet,
   `granska-uppgifter`, `variantnyckel`) ger samma resultat före och efter, och alla går igenom.
+
+## Enskilda fristående delar i Fy1 (förberett, väntar på lediga filer)
+
+Fortsättning på 8.5 (Claude Code, Opus 5.5). Där bara **en** del, ofta en begreppsfråga sist, inte använder
+inledningens data, ska den delen lyftas ur kedjan medan de andra fortsätter som a → b → … . Det kräver en ny
+flagga per del, `spelDelar[].kgFristaende: true`, som Kunskapsgymmets `kedjaSyskon` läser.
+
+**Inte inlagt.** Under arbetet markerade två andra sessioner precis de filer som ändringen rör: fas 2 arbetar i
+Kunskapsgymmets `index.html` och fas 4 (Codex) i `uppgifter.js`. Därför är ändringen förberedd och provad lokalt,
+men inte committad i någon av filerna. Lägg in den när båda raderna i lägestabellen är fria:
+
+1. `git apply` med `granskning/2026-12-16/kg-fristaende-del.patch` i Kunskapsgymmet (sju rader i
+   `kedjaSyskon`: en flaggad del ger tom kedja, och syskonens kedja filtrerar bort flaggade delar). Om
+   `kedjaSyskon` har ändrats under tiden: gör samma ändring för hand.
+2. `python tools/bygg-fy1-fristaende-del-2026-12-16.py` (kontroll), sedan `--skriv`. Skriptet kontrollerar att
+   varje dels gamla `t` är inledningen plus frågan, och att inget annat än `t` och flaggan ändras.
+3. `node tools/fristaende-del-2026-12-16.browser.cjs`, `kg-sjalvrattning-kontroll.cjs` för de 23 korten,
+   synka `uppgifter.js`, höj `BANK_VERSION`, logga och committa båda repona.
+
+**Urval (23 delar, för hand ur `granskning/2026-12-16/fristaende-delkort.md`):** 8.8d, 8.32b, 8.54d, 8.60c,
+8.69c, 8.93d, 8.95c, 8.105d, 8.139c, 8.162c, 8.164c, 8.168b, 9.1c, 9.15c, 9.26b, 9.49b, 9.56c, 9.67b, 9.72c,
+9.91c, 9.92c, 9.111c och KG-FY1-BP-04b. Varje del är läst med inledning, facit, ledtråd och kommentarer: frågan
+går att besvara utan inledningens tal och figur, och inget i delen avslöjar en annan dels svar. 21 delar har
+redan en fristående fråga efter inledningen, och den blir hela texten. Två delar får en egen kort inledning:
+
+- 8.139c hade ingen egen text och visade 220 Ω, 330 Ω och 9,0 V. Ny text: ”Två resistorer är parallellkopplade.
+  Varför blir ersättningsresistansen mindre än den minsta enskilda resistorn?”
+- 9.56c (”ett liknande PET-ämne i stället”) behöver fluor-18 och transporten men inte 20 GBq och klockan 09:00.
+  Ny text: ”Fluor-18 för PET-undersökningar har halveringstiden 110 minuter. Det framställs i en anläggning och
+  transporteras sedan till sjukhuset.” följt av den gamla frågan.
+
+**Inte med:** 8.37c (texten visar svaren på a och b, 14,7 Wh och 14,8 Wh). 8.23c, 8.23d, 8.29a, 8.67b, 8.68a,
+8.71a och 8.121a behöver inledningens tecken, figur eller situation. 9.65c och 9.73c lämnas till en senare
+genomgång.
+
+**Lokal kontroll (återställd efteråt, `cmp` mot kopian):** skriptet gav 23 ändringar i 23 uppgifter. Webbläsar-
+kontrollen godkände alla 23 kort på mobil och dator: inget flaggat kort ingår i en kedja, inget visar
+inledningen, och kedjorna finns kvar (till exempel 9.111: a, b, d, e). Där bara en del blir kvar (8.32,
+8.168, 9.26, KG-FY1-BP-04) visas den som ett vanligt eget kort. Skärmbilderna av 9.56c och 8.139c på mobil är
+lästa.
