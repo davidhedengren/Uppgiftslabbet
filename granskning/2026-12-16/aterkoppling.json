@@ -12,24 +12,6 @@
    "namn": "Ma2",
    "kort": [
     {
-     "kort": "4.378d",
-     "omr": "korrelation_koefficient",
-     "omrNamn": "Korrelation och korrelationskoefficient",
-     "generiskaFel": 0,
-     "generiskaRatt": 0,
-     "tommaFel": 3,
-     "texter": []
-    },
-    {
-     "kort": "4.2159",
-     "omr": "kvartiler_percentiler",
-     "omrNamn": "Kvartiler och percentiler",
-     "generiskaFel": 0,
-     "generiskaRatt": 0,
-     "tommaFel": 3,
-     "texter": []
-    },
-    {
      "kort": "5.185",
      "omr": "samhallsvetenskapsprogrammet",
      "omrNamn": "Samhällsvetenskapsprogrammet",
@@ -42,15 +24,6 @@
      "kort": "5.188",
      "omr": "samhallsvetenskapsprogrammet",
      "omrNamn": "Samhällsvetenskapsprogrammet",
-     "generiskaFel": 0,
-     "generiskaRatt": 0,
-     "tommaFel": 3,
-     "texter": []
-    },
-    {
-     "kort": "4.2153",
-     "omr": "standardavvikelse",
-     "omrNamn": "Standardavvikelse",
      "generiskaFel": 0,
      "generiskaRatt": 0,
      "tommaFel": 3,
@@ -68,150 +41,13 @@
    "fil": "uppgiftermato2.js",
    "kod": "mato2",
    "namn": "Ma4",
-   "kort": [
-    {
-     "kort": "4.635",
-     "omr": "andragradsekv_komplexa",
-     "omrNamn": "Andragradsekvationer",
-     "generiskaFel": 0,
-     "generiskaRatt": 0,
-     "tommaFel": 3,
-     "texter": []
-    },
-    {
-     "kort": "4.647",
-     "omr": "imaginara_tal",
-     "omrNamn": "De reella talen och imaginära tal",
-     "generiskaFel": 0,
-     "generiskaRatt": 0,
-     "tommaFel": 3,
-     "texter": []
-    },
-    {
-     "kort": "2.738",
-     "omr": "radianbegreppet",
-     "omrNamn": "Radianbegreppet",
-     "generiskaFel": 0,
-     "generiskaRatt": 0,
-     "tommaFel": 3,
-     "texter": []
-    },
-    {
-     "kort": "2.741",
-     "omr": "radianbegreppet",
-     "omrNamn": "Radianbegreppet",
-     "generiskaFel": 0,
-     "generiskaRatt": 0,
-     "tommaFel": 3,
-     "texter": []
-    },
-    {
-     "kort": "2.743",
-     "omr": "radianbegreppet",
-     "omrNamn": "Radianbegreppet",
-     "generiskaFel": 0,
-     "generiskaRatt": 0,
-     "tommaFel": 3,
-     "texter": []
-    }
-   ]
+   "kort": []
   },
   {
    "fil": "uppgiftermatf1.js",
    "kod": "matf1",
    "namn": "Ma5",
-   "kort": [
-    {
-     "kort": "4.676",
-     "omr": "homogena_forsta",
-     "omrNamn": "Differentialekvationen y' + ay = 0",
-     "generiskaFel": 0,
-     "generiskaRatt": 0,
-     "tommaFel": 3,
-     "texter": []
-    },
-    {
-     "kort": "2.726",
-     "omr": "indirekta_bevis",
-     "omrNamn": "Indirekta bevis",
-     "generiskaFel": 0,
-     "generiskaRatt": 0,
-     "tommaFel": 3,
-     "texter": []
-    },
-    {
-     "kort": "2.727",
-     "omr": "indirekta_bevis",
-     "omrNamn": "Indirekta bevis",
-     "generiskaFel": 0,
-     "generiskaRatt": 0,
-     "tommaFel": 3,
-     "texter": []
-    },
-    {
-     "kort": "2.728",
-     "omr": "indirekta_bevis",
-     "omrNamn": "Indirekta bevis",
-     "generiskaFel": 0,
-     "generiskaRatt": 0,
-     "tommaFel": 3,
-     "texter": []
-    },
-    {
-     "kort": "2.729",
-     "omr": "indirekta_bevis",
-     "omrNamn": "Indirekta bevis",
-     "generiskaFel": 0,
-     "generiskaRatt": 0,
-     "tommaFel": 3,
-     "texter": []
-    },
-    {
-     "kort": "1.816",
-     "omr": "mangdlara_grund",
-     "omrNamn": "Mängdlära – grundbegrepp",
-     "generiskaFel": 0,
-     "generiskaRatt": 0,
-     "tommaFel": 3,
-     "texter": []
-    },
-    {
-     "kort": "1.817",
-     "omr": "mangdlara_grund",
-     "omrNamn": "Mängdlära – grundbegrepp",
-     "generiskaFel": 0,
-     "generiskaRatt": 0,
-     "tommaFel": 3,
-     "texter": []
-    },
-    {
-     "kort": "4.667",
-     "omr": "vad_ar_diffekv",
-     "omrNamn": "Vad är en differentialekvation?",
-     "generiskaFel": 0,
-     "generiskaRatt": 0,
-     "tommaFel": 3,
-     "texter": []
-    },
-    {
-     "kort": "4.669",
-     "omr": "vad_ar_diffekv",
-     "omrNamn": "Vad är en differentialekvation?",
-     "generiskaFel": 0,
-     "generiskaRatt": 0,
-     "tommaFel": 3,
-     "texter": []
-    },
-    {
-     "kort": "4.672",
-     "omr": "vad_ar_diffekv",
-     "omrNamn": "Vad är en differentialekvation?",
-     "generiskaFel": 0,
-     "generiskaRatt": 0,
-     "tommaFel": 3,
-     "texter": []
-    }
-   ]
+   "kort": []
   },
   {
    "fil": "uppgifter.js",

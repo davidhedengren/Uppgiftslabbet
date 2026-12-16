@@ -8,10 +8,10 @@ Kunskapsgymmet visar (`spel` inte `false`, delkort för sig). Generiska kommenta
 | Bank | Kort med generisk kommentar på fel svar | sådana alternativ | Kort med generisk kommentar på rätt svar | Fel alternativ utan kommentar |
 |---|---:|---:|---:|---:|
 | Ma1 | 0 | 0 | 0 | 0 |
-| Ma2 | 0 | 0 | 0 | 15 |
+| Ma2 | 0 | 0 | 0 | 6 |
 | Ma3c | 0 | 0 | 0 | 0 |
-| Ma4 | 0 | 0 | 0 | 15 |
-| Ma5 | 0 | 0 | 0 | 30 |
+| Ma4 | 0 | 0 | 0 | 0 |
+| Ma5 | 0 | 0 | 0 | 0 |
 | Fy1 | 0 | 0 | 4 | 0 |
 | Fy2 | 1 | 1 | 0 | 9 |
 | AI1 | 0 | 0 | 0 | 0 |
@@ -20,36 +20,8 @@ Kunskapsgymmet visar (`spel` inte `false`, delkort för sig). Generiska kommenta
 
 | Område | Kort | Generiska på fel svar | på rätt svar | Fel utan kommentar | Kommentarer |
 |---|---|---:|---:|---:|---|
-| `korrelation_koefficient` | 4.378d | 0 | 0 | 3 |  |
-| `kvartiler_percentiler` | 4.2159 | 0 | 0 | 3 |  |
 | `samhallsvetenskapsprogrammet` | 5.185 | 0 | 0 | 3 |  |
 | `samhallsvetenskapsprogrammet` | 5.188 | 0 | 0 | 3 |  |
-| `standardavvikelse` | 4.2153 | 0 | 0 | 3 |  |
-
-## Ma4 (`uppgiftermato2.js`)
-
-| Område | Kort | Generiska på fel svar | på rätt svar | Fel utan kommentar | Kommentarer |
-|---|---|---:|---:|---:|---|
-| `andragradsekv_komplexa` | 4.635 | 0 | 0 | 3 |  |
-| `imaginara_tal` | 4.647 | 0 | 0 | 3 |  |
-| `radianbegreppet` | 2.738 | 0 | 0 | 3 |  |
-| `radianbegreppet` | 2.741 | 0 | 0 | 3 |  |
-| `radianbegreppet` | 2.743 | 0 | 0 | 3 |  |
-
-## Ma5 (`uppgiftermatf1.js`)
-
-| Område | Kort | Generiska på fel svar | på rätt svar | Fel utan kommentar | Kommentarer |
-|---|---|---:|---:|---:|---|
-| `homogena_forsta` | 4.676 | 0 | 0 | 3 |  |
-| `indirekta_bevis` | 2.726 | 0 | 0 | 3 |  |
-| `indirekta_bevis` | 2.727 | 0 | 0 | 3 |  |
-| `indirekta_bevis` | 2.728 | 0 | 0 | 3 |  |
-| `indirekta_bevis` | 2.729 | 0 | 0 | 3 |  |
-| `mangdlara_grund` | 1.816 | 0 | 0 | 3 |  |
-| `mangdlara_grund` | 1.817 | 0 | 0 | 3 |  |
-| `vad_ar_diffekv` | 4.667 | 0 | 0 | 3 |  |
-| `vad_ar_diffekv` | 4.669 | 0 | 0 | 3 |  |
-| `vad_ar_diffekv` | 4.672 | 0 | 0 | 3 |  |
 
 ## Fy1 (`uppgifter.js`)
 

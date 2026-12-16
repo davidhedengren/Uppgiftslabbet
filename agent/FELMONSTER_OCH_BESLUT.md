@@ -4089,3 +4089,5 @@ Fristående delkort utan överflödiga data (användarens finslipning 2026-12-16
 Fy1, fas 4 (2026-12-16). Kontrollera kommentaren till ett rätt svar både ensam och ihop med varje felval. I 8.5c har värmetransporten och elenergin var sin förklaring. Avgränsa påståenden om frigjord energi till angivna reaktioner (9.469 och 9.569) och skilj kärnans atomnummer från total laddning (9.520). [Beslut, exempel och tester](KVALITETSLYFT_FAS4_FY1_KORTA_SVAR_2026-12-16.md).
 
 Fy2, fas 4 (2026-12-16). Utgå från det valda svaret när eleven läser en figur. I 3.464 behöver den som har valt strömpilens riktning annan hjälp än den som vänt på fältet. En ledtråd om riktning ska hjälpa eleven att tolka figuren. Ge varje del i en följd som 5.24 en egen ledtråd. [Exempel och tester](KVALITETSLYFT_FAS4_FY2_2026-12-16.md).
+
+Fas 4, Ma2, Ma4 och Ma5 (2026-12-16). Kontrollera om två felsvar är logiskt likvärdiga även när texten skiljer sig. För tre heltal är ”exakt ett är udda” och ”två är jämna och ett är udda” samma fall. I Ma5 2.729 prövas nu också ”minst två”. [Beslut och tester](KVALITETSLYFT_FAS4_MA245_2026-12-16.md).
