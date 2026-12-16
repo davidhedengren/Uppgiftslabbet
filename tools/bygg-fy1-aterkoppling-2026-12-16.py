@@ -436,8 +436,10 @@ def dela(kid):
     return kid[:-1], kid[-1]
 
 
-def main(kommentarer=None):
+def main(kommentarer=None, fil=None):
+    """fil: annan bankfil än uppgifter.js (till exempel uppgifterma1.js i fas 4:s Ma1-omgång)."""
     KOMMENTARER = kommentarer or globals()['KOMMENTARER']
+    FIL = fil or globals()['FIL']
     src = FIL.read_text(encoding='utf-8')
     bank = json.loads(src[src.index('['):src.rindex(']') + 1])
     finns = {q['id']: q for q in bank}

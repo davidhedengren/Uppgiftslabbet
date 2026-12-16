@@ -11,6 +11,9 @@
  *
  *   KG=../kunskapsgymmet DEPS=<mapp med katex/package och nerdamer/package> \
  *   node tools/kvalitetslyft-fas4-fy1-2026-12-16.browser.cjs
+ *
+ * Andra banker (fas 4 i Ma1 och följande): KURS=ma1 BANKFIL=uppgifterma1.js KORT=2.653,2.656,… (kortlistan finns i
+ * bankens regressionstest, till exempel tools/kvalitetslyft-fas4-ma1-2026-12-16.test.js).
  */
 const fs = require('fs');
 const path = require('path');
@@ -21,8 +24,10 @@ const ROT = path.resolve(__dirname, '..');
 const KG = path.resolve(process.env.KG || path.join(ROT, '..', 'kunskapsgymmet'));
 const DEPS = path.resolve(process.env.DEPS || '');
 const UT = process.env.SKARMBILDER ? path.resolve(process.env.SKARMBILDER) : null;
-const BANK = path.join(ROT, 'uppgifter.js');
-const KORT = ['8.5c', '8.37c', '8.46b', '8.54a', '8.54d', '8.93d', '8.95c', '8.96b', '8.96c', '8.98d', '8.99c',
+const KURS = process.env.KURS || 'fy1';
+const BANKFIL = process.env.BANKFIL || 'uppgifter.js';
+const BANK = path.join(ROT, BANKFIL);
+const KORT = process.env.KORT ? process.env.KORT.split(',') : ['8.5c', '8.37c', '8.46b', '8.54a', '8.54d', '8.93d', '8.95c', '8.96b', '8.96c', '8.98d', '8.99c',
   '8.126a', '8.126b', '8.126c', '8.162c', '8.164c', '8.8d', '8.76b', '8.76c', '8.82c',
   '9.21c', '9.33a', '9.33b', '9.33c', '9.36b', '9.36c', '9.40a', '9.40c', '9.59b', '9.64a', '9.65c', '9.67b', '9.67c',
   /* Andra omgången (kärnfysik). 8.2a och 9.55a visas inte som delkort i Kunskapsgymmet och provas inte här. */
@@ -48,7 +53,7 @@ async function sida(browser, viewport) {
     if (m) return r.fulfill({ path: path.join(DEPS, m[1], 'package', m[2]) });
     if (u.hostname === 'kg.lokal') {
       const fil = u.pathname === '/' ? 'index.html' : decodeURIComponent(u.pathname.slice(1));
-      const full = fil === 'uppgifter.js' ? BANK : path.join(KG, fil);
+      const full = fil === BANKFIL ? BANK : path.join(KG, fil);
       if (fs.existsSync(full)) return r.fulfill({ path: full, contentType: typer[path.extname(full)] || 'application/octet-stream' });
       return r.fulfill({ status: 404, body: '' });
     }
@@ -57,11 +62,11 @@ async function sida(browser, viewport) {
   await page.addInitScript(() => localStorage.setItem('kunskapsgymmet-beta-info', '2'));
   await page.goto('http://kg.lokal/');
   await page.waitForFunction(() => typeof selectCourse === 'function' && typeof nerdamer === 'function', null, { timeout: 60000 });
-  await page.evaluate(async () => {
+  await page.evaluate(async (kurs) => {
     session = null; syncOwner = null; arLarare = false; cheer = () => {};
     finishAttempt = (r) => { state.answered = true; window.resultat = r; };
-    await selectCourse('fy1', { record: false, render: false });
-  });
+    await selectCourse(kurs, { record: false, render: false });
+  }, KURS);
   return { page, fel };
 }
 

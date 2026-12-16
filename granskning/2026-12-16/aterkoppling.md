@@ -7,7 +7,7 @@ Kunskapsgymmet visar (`spel` inte `false`, delkort för sig). Generiska kommenta
 
 | Bank | Kort med generisk kommentar på fel svar | sådana alternativ | Kort med generisk kommentar på rätt svar | Fel alternativ utan kommentar |
 |---|---:|---:|---:|---:|
-| Ma1 | 0 | 0 | 0 | 26 |
+| Ma1 | 0 | 0 | 0 | 0 |
 | Ma2 | 0 | 0 | 0 | 15 |
 | Ma3c | 0 | 0 | 0 | 15 |
 | Ma4 | 0 | 0 | 0 | 15 |
@@ -15,20 +15,6 @@ Kunskapsgymmet visar (`spel` inte `false`, delkort för sig). Generiska kommenta
 | Fy1 | 0 | 0 | 66 | 0 |
 | Fy2 | 4 | 12 | 0 | 17 |
 | AI1 | 0 | 0 | 0 | 0 |
-
-## Ma1 (`uppgifterma1.js`)
-
-| Område | Kort | Generiska på fel svar | på rätt svar | Fel utan kommentar | Kommentarer |
-|---|---|---:|---:|---:|---|
-| `bestamma_linjar_funktion` | 2.653 | 0 | 0 | 3 |  |
-| `definitionsmangd_vardemangd` | 2.656 | 0 | 0 | 3 |  |
-| `definitionsmangd_vardemangd` | 2.657 | 0 | 0 | 3 |  |
-| `definitionsmangd_vardemangd` | 2.659 | 0 | 0 | 3 |  |
-| `proportionalitet_grunder` | 0.1391 | 0 | 0 | 2 |  |
-| `proportionalitet_grunder` | 0.1398 | 0 | 0 | 3 |  |
-| `representationer` | 2.647 | 0 | 0 | 3 |  |
-| `skala_likformighet` | 7.798 | 0 | 0 | 3 |  |
-| `skala_likformighet` | 7.799 | 0 | 0 | 3 |  |
 
 ## Ma2 (`uppgifterma2.js`)
 
