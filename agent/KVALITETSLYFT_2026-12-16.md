@@ -166,7 +166,8 @@ skriva över varandra:
 Ställ dem när fasen kräver svaret, och skriv in svaret här med datum.
 
 1. Ska nya funktioner i Kunskapsgymmet (fas 2 och 3) först ligga bakom en inställning som användaren provar på ett
-   lärarkonto? (Förslag: ja.)
+   lärarkonto? (Förslag: ja.) **Svar 2026-12-16: nej, direkt för alla.** Rättningen ändras inte, och ändringarna kontrolleras
+   med tester och skärmbilder före push.
 2. Vilka kurser och områden undervisas nu? De går först i fas 4 och 5. (Gissning: Ma1a och Fy1.)
 3. Skärmbilderna från granskningen: mottagna och sparade 2026-12-16 (se Skärmbilder). Listorna (61 grupper, 73 elevkort) finns bara som CSV i användarens verktyg och tas fram på nytt i fas 1 med samma metod.
 
@@ -175,7 +176,7 @@ Ställ dem när fasen kräver svaret, och skriv in svaret här med datum.
 | Fas | Läge | Senast | Nästa steg |
 |---|---|---|---|
 | 1 Variantnyckel och kvalitetskontroll | ej påbörjad | – | Ta fram variantnyckeln och mallserielistan, sedan pilotprovet (KPI och dammen) |
-| 2 Svarsfält och mobilvy i Kunskapsgymmet | ej påbörjad | – | – |
+| 2 Svarsfält och mobilvy i Kunskapsgymmet | pågår (2026-12-16, Claude Opus 5.5) | 2026-12-16 | – |
 | 3 Slumpning | ej påbörjad | – | – |
 | 4 Pedagogisk återkoppling | ej påbörjad | – | – |
 | 5 Redaktionell granskning | påbörjad (Ma3c) | 2026-12-16 | Ma3c tangent_sekant och gransvarde klara (`agent/SPRAK_TOPPKLASS_2026-12-16.md`); nästa Ma3c-område i planeringens ordning |
