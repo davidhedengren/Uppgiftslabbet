@@ -150,3 +150,33 @@ Kontroller:
 - Mobilvyn med lösning: inga för breda formler kvar i området. Genomlästa skärmbilder: 3.03 och 3.216.
 - Validatorn: inga fynd. Äldre Ma1-tester: samma 16 misslyckas före och efter (sympy saknas i miljön,
   `bankBildadresser`).
+
+## Index (2026-12-16)
+
+Skript: `tools/bygg-fas5-ma1-index-2026-12-16.py`, 45 av 51 uppgifter. Lämnade: pilotuppgifterna 3.459–3.463 och
+3.27 (bra text och lösning).
+
+Brister och åtgärder:
+- 18 uppgifter hade mallfacit utan rubriker för uppgiften: ”Index: värde/basvärde = index/100”, ”Jämför två index med
+  en kvot” och ”Nytt basår: dela med det nya basårets index” följt av en enda formel. 3.109 hade ”Steg 1:”, 3.73 hade
+  en del av lösningen utanför deluppgiften c), och 3.639 hade en trasig mening. Alla lösningar har nu rubriker för
+  just uppgiften, och de vanliga felen står där de hör hemma (11 indexenheter är inte 11 %, 37 − 19 är inte
+  köpkraftens förändring, index flyttas inte lika många enheter vid basbyte).
+- Delkorten i 3.25, 3.26 och 3.73 hade huvuduppgiftens ledtråd (”I c behöver du …”); varje del har nu en egen.
+- Kloner med egna sammanhang: 3.455–3.458 (livsmedel, hyror, tv-apparater som blivit billigare, byggkostnader),
+  3.464–3.467 (elpris, begagnade bilar, löneindex, hyror), 3.04/3.74 (kaffe, bussresenärer), 3.228/3.233
+  (vattenavgift, konsertbiljetter). 3.468–3.470 har egna ledtrådar.
+- Abstrakta uppgifter (”Basårets värde är 200 …”) har fått sammanhang: busskort, elevantal, pizza, museibesökare,
+  laxar i en älv och datorspel. Nya svar där storheten ändrades: 3.229 (1 200 laxar) och 3.231 (72 000 besökare).
+  3.230 (bensinpris, basbyte) har exakt rättSvar 100/115 · 100, så att både 87 och 86,96 godtas.
+- 3.76 hade rättSvar ”307.20” som text, och då underkändes 307 kr. Nu 307,2.
+- Delkortet 3.73 c) frågade hur många procent köpkraften ”förändrats”, och eleven visste inte om svaret skulle vara
+  negativt. Delkortet visas efter b) och frågar nu hur mycket köpkraften har minskat. Uppgiften på papper är oförändrad.
+
+Kontroller:
+- `kg-sjalvrattning-kontroll.cjs` på 53 kort med godkända och underkända svar. Enda avvikelsen: 13 godtas för 13,1 i
+  3.73 c), eftersom Kunskapsgymmet godtar korrekt avrundade svar. −13,1 godtas inte som svar på hur mycket köpkraften
+  har minskat, och det är rimligt.
+- Mobil och dator med lösning för alla 57 kort: inga för breda formler. Genomlästa skärmbilder: 3.73 c) och 3.109.
+- Validatorn: inga fynd i området, INFO i Ma1 198 → 194 (mallserierna borta). Alla 23 tester som läser Ma1-banken ger
+  samma resultat före och efter (de som misslyckas saknar sympy eller `bankBildadresser` i miljön).

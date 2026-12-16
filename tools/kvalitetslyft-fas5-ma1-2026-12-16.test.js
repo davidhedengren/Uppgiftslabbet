@@ -119,3 +119,24 @@ test('procent, andra omgången: fem lösningar har rubriker, korta formelrader o
   assert.doesNotMatch(id('3.129').ledtrad, /30\(1-r\)/);
   assert.doesNotMatch(id('3.187').ledtrad, /0\{,\}04A/);
 });
+
+test('index: inga mallfacit eller kloner, egna sammanhang och rätt svar', () => {
+  const omr = bank.filter(q => q.omr === 'index');
+  for (const k of omr.flatMap(q => [q, ...(q.spelDelar || [])])) {
+    assert.doesNotMatch(k.s || '', /Index: \\\(\\frac\{\\text\{värde\}\}|Jämför två index med en kvot|Nytt basår: dela med|Steg 1:|Läs av i diagrammet Högst/);
+    assert.doesNotMatch(k.ledtrad || '', /I c behöver du|I b ska den verkliga/);
+  }
+  // Klonserierna har egna texter och ledtrådar.
+  for (const serie of [['3.455', '3.456', '3.457', '3.458'], ['3.464', '3.465', '3.466', '3.467'], ['3.468', '3.469', '3.470']]) {
+    assert.equal(new Set(serie.map(x => id(x).ledtrad)).size, serie.length, serie.join());
+    assert.equal(new Set(serie.map(x => text(id(x).t).replace(/\d+/g, '#'))).size, serie.length, serie.join());
+  }
+  assert.ok(!omr.some(q => /^\s*Basårets värde är/.test(text(q.t))));
+  // Nya storheter och svar som godtar korrekt avrundning.
+  nara(id('3.229').rättSvar, 1200);
+  nara(id('3.231').rättSvar, 72000);
+  nara(id('3.230').rättSvar, 10000 / 115);
+  nara(id('3.76').rättSvar, 307.2);
+  assert.match(id('3.73').spelDelar[2].t, /köpkraften minskat\?/);
+  assert.match(id('3.73').t, /köpkraften förändrats\?/);
+});
