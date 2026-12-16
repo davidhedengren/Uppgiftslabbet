@@ -171,3 +171,20 @@ test('ranta: inga mallfacit eller kloner, hela uppgifter på papper och exakta s
     for (const d of id(x).spelDelar) assert.ok(d.t.startsWith(intro), x + d.etikett);
   }
 });
+
+test('amortering: inga mallfacit eller kloner, och rättningen godtar inte butikens påstående i 3.204', () => {
+  const omr = bank.filter(q => q.omr === 'amortering');
+  for (const k of omr.flatMap(q => [q, ...(q.spelDelar || [])])) {
+    assert.doesNotMatch(k.s || '', /Rak amortering: lika stor amortering varje gång|Ränta: \\\(\\text\{räntan\}|Nyckelidé:|Steg 1:|\d k r\\\]/);
+  }
+  for (const par of [['3.527', '3.528'], ['3.529', '3.530'], ['3.531', '3.532'], ['3.533', '3.534'], ['3.94', '3.96']]) {
+    assert.notEqual(text(id(par[0]).t).replace(/[\d\s]+/g, '#'), text(id(par[1]).t).replace(/[\d\s]+/g, '#'), par.join());
+    assert.notEqual(id(par[0]).ledtrad, id(par[1]).ledtrad, par.join());
+  }
+  assert.ok(omr.filter(q => /^Ett lån på/.test(text(q.t).trim())).length <= 6);
+  // 3.204: merkostnaden 17,4 % kan inte avrundas till butikens 10 %.
+  assert.match(text(id('3.204').t), /650 kr per månad/);
+  nara(id('3.204').rättSvar, 2600 / 149);
+  // 3.99: inget decimalkomma utan klamrar i formlerna.
+  assert.doesNotMatch(id('3.99').s, /2\\,738,55/);
+});

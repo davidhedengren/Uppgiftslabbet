@@ -213,3 +213,33 @@ Kontroller:
 - Mobil och dator med lösning för alla 59 kort: inga för breda formler. Genomlästa skärmbilder: 3.86 och 3.186 c).
 - Validatorn: inga fynd i området, INFO i Ma1 194 → 187. Tester som läser Ma1-banken: samma resultat före och efter
   (efter ändringen av testet ovan).
+
+## Amortering (2026-12-16)
+
+Skript: `tools/bygg-fas5-ma1-amortering-2026-12-16.py`, alla 50 uppgifter.
+
+Brister och åtgärder:
+- Mallfacit: ”Rak amortering: lika stor amortering varje gång, räntan räknas på den skuld som är kvar” (13 uppgifter,
+  ofta som rubrik till en enda division), ”Ränta: räntan = räntesats · kapital” (6), ”Nyckelidé: Skilj på amortering
+  och ränta …” (3.41, 3.95) och ”Steg 1:” (3.125, 3.204). Alla har nu rubriker för uppgiften.
+- Trasiga formler: 3.531–3.534 hade enheten inne i formeln (”40 000 k r”), och 3.99 hade decimalkomma utan klamrar
+  (2\,738,55). 3.99 c) hade svar utan rubrik.
+- Kloner med egna sammanhang: 3.527/3.528 (fönsterbyte, fotbollsmål), 3.529/3.530 (lån utan amortering, uppehåll i
+  bolånet), 3.531/3.532 (båtbrygga, släpvagn), 3.533/3.534 (kylrum, elbil) och 3.94/3.96 (motorcykel, solceller). Lån
+  utan sammanhang i 3.09, 3.42, 3.90, 3.92, 3.185, 3.245, 3.246, 3.249 och 3.666 har fått sammanhang med samma tal.
+  ”Ett lån på …” som inledning i 11 uppgifter (validatorns `REPEATED_OPENING`); nu 6.
+- 3.204: merkostnaden var 12,6 %, och rättningen godtog 10, eftersom 12,6 avrundat till en värdesiffra är 10. Det
+  var just butikens felaktiga påstående. Varken `svarVardesiffror` eller en avrundningsinstruktion stoppar det, så
+  månadsbeloppet är nu 650 kr i stället för 620 kr. Merkostnaden är 17,4 %, och 10 underkänns.
+- Delkorten i 3.43 och 3.221 hade huvuduppgiftens ledtråd; nu egna. svarEnhet kr eller månader är tillagd där den
+  saknades.
+
+Kontroller:
+- `kg-sjalvrattning-kontroll.cjs` på 56 kort med godkända och underkända svar: inga avvikelser.
+- Mobil och dator med lösning för alla 54 kort: först nio för breda formler (bland annat summor som
+  60 000 + 55 000 + … = 390 000), som nu är radbrutna. Genomläst skärmbild: 3.99.
+- Validatorn: inga fynd i området, INFO i Ma1 187 → 183. Tester som läser Ma1-banken: samma resultat före och efter.
+
+Leveransen går nu via ett skript med `set -e` (scratchpad `leverera.sh`), eftersom en konflikt vid `stash pop`
+förra gången stoppade committen i Uppgiftslabbet men inte synken till Kunskapsgymmet. Banken i Kunskapsgymmet var
+ändå identisk med den som sedan committades.
