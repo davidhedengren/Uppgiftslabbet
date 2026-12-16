@@ -79,7 +79,75 @@ facitrad, räknare ”0 av 5 ifyllda”.
   Fy2 5.28, Ma1 2.760, Ma1 0.797 och Fy1 3.4. Edge med tillfällig profil (Chrome-policyn på datorn tvingar riktig
   profil). Urval sparat i `granskning/2026-12-16/fas2/` (före och efter).
 
+## Omgång 2: svar i figurer (2026-12-16, Claude Opus 5.5)
+
+### Kartläggning
+
+9 311 kort i Kunskapsgymmets sju matematik- och fysikbanker har en SVG-figur. Det som går att besvara i figuren utan
+att ändra rättningen:
+
+- **Ett ”?” i figuren och ett talsvar som rättas automatiskt:** 156 hela kort. Det är trianglarnas okända sidor, grenar
+  i träddiagram, mätare i kretsar och staplar som saknas.
+- **Markera en punkt i ett koordinatsystem eller rita in en graf:** ungefär 90 kort. Eleven bedömer alla själv mot facit,
+  så att svara genom att klicka i figuren skulle kräva en ny rättning. Inte byggt.
+- **Läsa av en tallinje (”Vilket tal markerar P?”):** ett tiotal kort. Punkten har en bokstav i stället för ”?”. Inte
+  byggt.
+
+### Prövat och förkastat
+
+Två varianter prövades för alla 156 kort och visades för användaren:
+
+1. Svaret speglades vid frågetecknet medan eleven skrev.
+2. Svarsrutan flyttades in i figuren, som i värdetabellerna.
+
+Användarens beslut: ingen ruta i vanliga figurer (trianglar, kretsar, grafer, stapeldiagram), där den inte tillför
+något. Rutan används bara där figuren är en ifyllnadsstruktur, som tabeller och träddiagram.
+
+Granskningen av de 156 figurerna gav ett fynd för banken. I sex kort står frågetecknet för en annan storhet än den
+som frågas efter:
+
+- Ma1 4.02: ”?” vid den lodräta kateten, men x efterfrågas.
+- Ma1 4.50: ”?” vid den vågräta kateten, men h efterfrågas.
+- Ma1 4.591: ”?” vid en sida, men hela staketet efterfrågas.
+- Mato2 4.751: ”?” vid halva arean, men hela integralen efterfrågas.
+- Fy1 5.825: ”?” vid farten, men energin efterfrågas.
+- Fy2 4.556: ”?” vid nivåns energi, men fotonen efterfrågas.
+
+Ma1 4.02 och 4.50 kan förvirra eleven, eftersom två olika okända är utmärkta. De har inte ändrats här och behöver ett
+beslut i bankgranskningen.
+
+### Byggt: svar direkt i träddiagram
+
+Ett helt kort (inte delkort) med exakt ett ”?” i ett diagram märkt ”Träddiagram” (aria-label eller title) och ett
+talsvar som rättas automatiskt får svarsrutan på grenen, där frågetecknet stod. Det gäller Ma1 5.600, 5.601, 5.602,
+5.604, 5.608, 5.609, 5.647 och 5.656.
+
+- Rutan behåller sitt id `ans-0`, sin Enter-rättning och sin teckenrad. Efter rättningen blir den grön eller röd, och
+  vid fel visas rätt svar under uppgiften (”Talet vid frågetecknet”, samma rad som för tabellrutor).
+- Rutan läggs mitt på frågetecknet. Skulle den täcka någon annan text i diagrammet flyttas den så kort sträcka som
+  behövs. Finns inget fritt läge står den kvar under uppgiften som förut.
+- Diagram med flera ”?” (Ma1 5.123, 5.157, 5.610) och delkort ändras inte.
+- När eleven skriver på mobilen hålls hela diagrammet synligt ovanför tangentbordet, om det får plats.
+
+### Kontroller
+
+- Rättningen: `tools/kg-sjalvrattning-kontroll.cjs` i alla åtta banker (40 049 kort med Kunskapsgymmets egna
+  banker), samma utfall som före omgången. Fy1 4.30 d och 5.591 b underkänns redan före.
+- Kunskapsgymmets nodtester: 228 av 253, samma filer som före. Webbläsartester: 56 av 132. Inget test som gick igenom
+  förut fallerar, och sex äldre tester gick nu igenom (mindre belastning).
+- Nytt test `kunskapsgymmet/tools/kvalitetslyft-traddiagram-2026-12-16.browser.cjs`. Det kontrollerar på mobil
+  (390 × 844) och dator (1280 × 900):
+  - den låsta listan över de åtta korten,
+  - att rutan inte täcker någon text,
+  - att vanliga figurer, delkort och diagram med flera ”?” inte får någon ruta,
+  - att samma svar ger samma `partResults` med och utan ruta (Ma1 5.600, 5.601, 5.647, 5.656),
+  - att rätt och fel färgas och att rätt svar visas.
+  Det tidigare testet `kvalitetslyft-svarsfalt-2026-12-16.browser.cjs` går fortfarande igenom.
+- Skärmbilder på mobil och dator (Edge med tillfällig profil): `granskning/2026-12-16/fas2/svar-i-traddiagram-mobil.png`
+  (Ma1 5.600 rätt, 5.601 fel, 5.656 rätt) och `svar-i-traddiagram-dator.png` (Ma1 5.608).
+
 ## Nästa steg i fas 2
 
-Svar i vanliga figurer (koordinatsystem med punkt att markera, tallinje), därefter en titt på hela träningspasset på
-mobil: graf före tabell när tabellen ska fyllas i, och facit och avläsning i en fällbar rad.
+En titt på hela träningspasset på mobil: graf före tabell när tabellen ska fyllas i, och facit och avläsning i en
+fällbar rad. Svar genom att klicka i koordinatsystem kräver ny rättning och tas bara upp om användaren vill det.
+Beslut om figurerna Ma1 4.02 och 4.50 (se fyndet ovan).
