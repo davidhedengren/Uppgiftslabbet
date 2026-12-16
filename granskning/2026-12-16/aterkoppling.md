@@ -12,7 +12,7 @@ Kunskapsgymmet visar (`spel` inte `false`, delkort för sig). Generiska kommenta
 | Ma3c | 0 | 0 | 0 | 15 |
 | Ma4 | 0 | 0 | 0 | 15 |
 | Ma5 | 0 | 0 | 0 | 30 |
-| Fy1 | 93 | 178 | 146 | 3 |
+| Fy1 | 60 | 111 | 113 | 3 |
 | Fy2 | 4 | 12 | 0 | 17 |
 | AI1 | 0 | 0 | 0 | 0 |
 
@@ -134,26 +134,6 @@ Kunskapsgymmet visar (`spel` inte `false`, delkort för sig). Generiska kommenta
 | `karnreaktioner` | 9.520 | 0 | 1 | 0 | Rätt. |
 | `karnreaktioner` | 9.522 | 0 | 1 | 0 | Rätt. |
 | `kollisioner` | 5.725 | 1 | 1 | 0 | Rätt. / Det är tvärtom. |
-| `kopplingar` | 8.5c | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `kopplingar` | 8.37c | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `kopplingar` | 8.46b | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `kopplingar` | 8.54a | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `kopplingar` | 8.54d | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `kopplingar` | 8.93d | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `kopplingar` | 8.95c | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `kopplingar` | 8.96b | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `kopplingar` | 8.96c | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `kopplingar` | 8.98d | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `kopplingar` | 8.99c | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `kopplingar` | 8.126a | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `kopplingar` | 8.126b | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `kopplingar` | 8.126c | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `kopplingar` | 8.162c | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `kopplingar` | 8.164c | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `kretsar` | 8.8d | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `kretsar` | 8.76b | 3 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `kretsar` | 8.76c | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `kretsar` | 8.82c | 2 | 3 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
 | `laddning` | 8.67c | 1 | 0 | 0 | Kontrollera laddningarnas tecken. |
 | `laddning` | 8.652 | 0 | 1 | 0 | Rätt. |
 | `laddning` | 8.654 | 0 | 1 | 0 | Rätt. |
@@ -180,19 +160,6 @@ Kunskapsgymmet visar (`spel` inte `false`, delkort för sig). Generiska kommenta
 | `newton3` | 4.893 | 0 | 1 | 0 | Rätt. |
 | `newton3` | 4.895 | 0 | 1 | 0 | Rätt. |
 | `normalkraft` | 4.1102 | 0 | 1 | 0 | Rätt. |
-| `nuklider` | 9.21c | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `nuklider` | 9.33a | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `nuklider` | 9.33b | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `nuklider` | 9.33c | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `nuklider` | 9.36b | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `nuklider` | 9.36c | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `nuklider` | 9.40a | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `nuklider` | 9.40c | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `nuklider` | 9.59b | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `nuklider` | 9.64a | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `nuklider` | 9.65c | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `nuklider` | 9.67b | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
-| `nuklider` | 9.67c | 2 | 1 | 0 | Se förklaringen i facit. / Pröva sambandet för de givna villkoren. |
 | `parallellkoppling` | 8.646 | 0 | 1 | 0 | Rätt. |
 | `potential` | 8.144b | 3 | 0 | 0 | Följ potentialskillnaden och använd de givna värdena. |
 | `potential` | 8.150c | 3 | 0 | 0 | Följ potentialskillnaden och använd de givna värdena. |

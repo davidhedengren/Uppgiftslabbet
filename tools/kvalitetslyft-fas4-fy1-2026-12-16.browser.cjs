@@ -1,0 +1,113 @@
+#!/usr/bin/env node
+'use strict';
+/*
+ * Kvalitetslyftet fas 4 (2026-12-16): visar de 33 Fy1-korten med ny återkoppling i Kunskapsgymmets riktiga
+ * flervalsvy, med master-banken från Uppgiftslabbet. För varje kort markeras alla felaktiga alternativ,
+ * eleven trycker Kontrollera och öppnar facit. Kontrollen:
+ *   - varje markerat fel alternativ visar sin egen kommentar (samma text som i banken, inte generisk),
+ *   - det rätta alternativet visar sin kommentar,
+ *   - facit visas, och inga sidfel uppstår.
+ * Med SKARMBILDER=<mapp> sparas en skärmbild per kort på mobil (390 × 844) och dator (1280 × 900).
+ *
+ *   KG=../kunskapsgymmet DEPS=<mapp med katex/package och nerdamer/package> \
+ *   node tools/kvalitetslyft-fas4-fy1-2026-12-16.browser.cjs
+ */
+const fs = require('fs');
+const path = require('path');
+const assert = require('node:assert/strict');
+const { chromium } = require('playwright');
+
+const ROT = path.resolve(__dirname, '..');
+const KG = path.resolve(process.env.KG || path.join(ROT, '..', 'kunskapsgymmet'));
+const DEPS = path.resolve(process.env.DEPS || '');
+const UT = process.env.SKARMBILDER ? path.resolve(process.env.SKARMBILDER) : null;
+const BANK = path.join(ROT, 'uppgifter.js');
+const KORT = ['8.5c', '8.37c', '8.46b', '8.54a', '8.54d', '8.93d', '8.95c', '8.96b', '8.96c', '8.98d', '8.99c',
+  '8.126a', '8.126b', '8.126c', '8.162c', '8.164c', '8.8d', '8.76b', '8.76c', '8.82c',
+  '9.21c', '9.33a', '9.33b', '9.33c', '9.36b', '9.36c', '9.40a', '9.40c', '9.59b', '9.64a', '9.65c', '9.67b', '9.67c'];
+const GENERISK = /^(Pröva sambandet för de givna villkoren|Se förklaringen i facit)\.?$/;
+const typer = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.png': 'image/png', '.svg': 'image/svg+xml', '.json': 'application/json', '.woff2': 'font/woff2' };
+
+async function sida(browser, viewport) {
+  const mobil = viewport.width < 600;
+  const page = await browser.newPage({ viewport, isMobile: mobil, hasTouch: mobil, deviceScaleFactor: 2 });
+  const fel = [];
+  page.on('pageerror', (e) => fel.push(e.message));
+  await page.route('**/*', (r) => {
+    const u = new URL(r.request().url());
+    if (u.hostname.endsWith('supabase.co')) return r.abort();
+    if (u.hostname === 'fonts.googleapis.com' || u.hostname === 'fonts.gstatic.com') return r.fulfill({ body: '' });
+    const m = u.hostname === 'cdn.jsdelivr.net' && u.pathname.match(/^\/npm\/(katex|nerdamer)@[^/]+\/(.+)$/);
+    if (m) return r.fulfill({ path: path.join(DEPS, m[1], 'package', m[2]) });
+    if (u.hostname === 'kg.lokal') {
+      const fil = u.pathname === '/' ? 'index.html' : decodeURIComponent(u.pathname.slice(1));
+      const full = fil === 'uppgifter.js' ? BANK : path.join(KG, fil);
+      if (fs.existsSync(full)) return r.fulfill({ path: full, contentType: typer[path.extname(full)] || 'application/octet-stream' });
+      return r.fulfill({ status: 404, body: '' });
+    }
+    return r.abort();
+  });
+  await page.addInitScript(() => localStorage.setItem('kunskapsgymmet-beta-info', '2'));
+  await page.goto('http://kg.lokal/');
+  await page.waitForFunction(() => typeof selectCourse === 'function' && typeof nerdamer === 'function', null, { timeout: 60000 });
+  await page.evaluate(async () => {
+    session = null; syncOwner = null; arLarare = false; cheer = () => {};
+    finishAttempt = (r) => { state.answered = true; window.resultat = r; };
+    await selectCourse('fy1', { record: false, render: false });
+  });
+  return { page, fel };
+}
+
+async function provaKort(page, kid) {
+  return page.evaluate((kid) => {
+    const uid = kid.replace(/[a-z]$/, '');
+    const q = state.data.bank.find((x) => x.id === uid);
+    const c = expandGameTask(q).find((x) => x.id === kid);
+    if (!c) return { fel: ['kortet saknas'] };
+    state.kedja = null;
+    Object.assign(state, { currentTask: c, answered: false, solutionShown: false, partResults: [], partIndex: 0, aktivRuta: 0, altValda: new Set(), samladKomplettering: false, hintVisible: false });
+    renderTraining();
+    const lista = altLista(c);
+    lista.forEach((a, i) => { if (!a.ratt) vaxlaAlt(i); });
+    kollaAlt();
+    showSolution();
+    const ren = (s) => { const d = document.createElement('div'); d.innerHTML = s; return d.textContent.replace(/\s+/g, ' ').trim(); };
+    const ut = { fel: [], kommentarer: [] };
+    lista.forEach((a, i) => {
+      const el = document.getElementById('altkom-' + i);
+      const syns = el && !el.hidden;
+      const text = syns ? el.textContent.replace(/\s+/g, ' ').trim() : '';
+      if (!syns) ut.fel.push(`kommentaren syns inte: ${a.txt}`);
+      else if (text !== ren(a.kommentar) && !el.querySelector('.katex')) ut.fel.push(`fel kommentar visas: ${a.txt}`);
+      ut.kommentarer.push({ ratt: !!a.ratt, txt: ren(a.txt), kommentar: ren(a.kommentar) });
+    });
+    if (!document.querySelector('#solution-holder')?.textContent.trim()) ut.fel.push('facit visas inte');
+    return ut;
+  }, kid);
+}
+
+(async () => {
+  const browser = await chromium.launch();
+  const vyer = [['mobil', { width: 390, height: 844 }], ['dator', { width: 1280, height: 900 }]];
+  try {
+    for (const [namn, vy] of vyer) {
+      const { page, fel } = await sida(browser, vy);
+      for (const kid of KORT) {
+        const res = await provaKort(page, kid);
+        assert.deepEqual(res.fel, [], `${namn} ${kid}: ${res.fel.join('; ')}`);
+        for (const k of res.kommentarer) assert.doesNotMatch(k.kommentar, GENERISK, `${kid}: ${k.txt}`);
+        assert.ok(res.kommentarer.some((k) => !k.ratt), kid);
+        if (UT) {
+          fs.mkdirSync(UT, { recursive: true });
+          await page.waitForTimeout(150);
+          await page.screenshot({ path: path.join(UT, `${namn}-${kid}.png`), fullPage: true });
+        }
+      }
+      assert.deepEqual(fel, [], `${namn}: sidfel`);
+      await page.close();
+    }
+    console.log(`ok: ${KORT.length} kort på mobil och dator`);
+  } finally {
+    await browser.close();
+  }
+})().catch((e) => { console.error(e.message); process.exit(1); });
