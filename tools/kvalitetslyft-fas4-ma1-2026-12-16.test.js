@@ -73,7 +73,8 @@ test('kommentarerna utgår från tankefelet i just det svaret (stickprov)', () =
   const k = (id, txt) => ren(uppgift(id).alternativ.find((a) => a.txt === txt).kommentar);
   assert.match(k('2.653', 's = 8,4 − 0,08t'), /första avläsningen/);
   assert.match(k('2.653', 's = 6,0 − 0,8t'), /2,4\/30 = 0,08/);
-  assert.match(k('2.656', '2,35 ≤ m ≤ 2,45'), /2,45 kg avrundas uppåt/);
+  // Ändrad 2026-12-16 (dubbla förklaringar): felkommentaren upprepar inte längre avrundningen, som den rätta förklarar.
+  assert.match(k('2.656', '2,35 ≤ m ≤ 2,45'), /kan inte visas både som 2,4 kg och som 2,5 kg/);
   assert.match(k('2.657', '0,81 cm²'), /9 mm/);
   assert.match(k('2.657', '146,41 cm²'), /121 mm/);
   assert.match(k('2.659', '4,5 ≤ x ≤ 9'), /9 − 9 = 0/);

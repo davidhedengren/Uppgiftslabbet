@@ -1,0 +1,1321 @@
+[
+ {
+  "bank": "Fy1",
+  "id": "8.150c",
+  "toppandel": 0.67,
+  "par": [
+   {
+    "andel": 0.67,
+    "meningar": 0,
+    "fel": "28 mA, från B till A.",
+    "felKommentar": "28 mA får man med B:s potential, 7,0 V, i stället för spänningen över resistorn. Strömmen beror på potentialskillnaden mellan resistorns ändar, och den går från A till B.",
+    "ratt": "20 mA, från A till B.",
+    "rattKommentar": "Spänningen över resistorn är 12 − 7,0 = 5,0 V, så I=5{,}0/250 A = 20 mA. Strömmen går från A, som har högre potential, till B."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "8.389",
+  "toppandel": 0.67,
+  "par": [
+   {
+    "andel": 0.67,
+    "meningar": 0,
+    "fel": "I kulans mitt",
+    "felKommentar": "Kulan är ihålig och laddningarna stöter bort varandra.",
+    "ratt": "På kulans yttre yta",
+    "rattKommentar": "Laddningarna stöter bort varandra och kan röra sig fritt i metallen."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "4.927d",
+  "toppandel": 0.67,
+  "par": [
+   {
+    "andel": 0.67,
+    "meningar": 0,
+    "fel": "Snett uppåt åt vänster.",
+    "felKommentar": "Kontrollera x-komposanten: F_{Rx}=20\\ \\mathrm N är positiv, så resultanten pekar åt höger.",
+    "ratt": "Snett uppåt åt höger.",
+    "rattKommentar": "Rätt. F_{Rx}=20\\ \\mathrm N är positiv, alltså åt höger och F_{Ry}=30\\ \\mathrm N är positiv, alltså uppåt."
+   },
+   {
+    "andel": 0.67,
+    "meningar": 0,
+    "fel": "Snett nedåt åt höger.",
+    "felKommentar": "Kontrollera y-komposanten: F_{Ry}=30\\ \\mathrm N är positiv, så resultanten pekar uppåt.",
+    "ratt": "Snett uppåt åt höger.",
+    "rattKommentar": "Rätt. F_{Rx}=20\\ \\mathrm N är positiv, alltså åt höger och F_{Ry}=30\\ \\mathrm N är positiv, alltså uppåt."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "4.928d",
+  "toppandel": 0.67,
+  "par": [
+   {
+    "andel": 0.67,
+    "meningar": 0,
+    "fel": "Snett nedåt åt höger.",
+    "felKommentar": "Kontrollera x-komposanten: F_{Rx}=-10\\ \\mathrm N är negativ, så resultanten pekar åt vänster.",
+    "ratt": "Snett nedåt åt vänster.",
+    "rattKommentar": "Rätt. F_{Rx}=-10\\ \\mathrm N är negativ, alltså åt vänster och F_{Ry}=-10\\ \\mathrm N är negativ, alltså nedåt."
+   },
+   {
+    "andel": 0.67,
+    "meningar": 0,
+    "fel": "Snett uppåt åt vänster.",
+    "felKommentar": "Kontrollera y-komposanten: F_{Ry}=-10\\ \\mathrm N är negativ, så resultanten pekar nedåt.",
+    "ratt": "Snett nedåt åt vänster.",
+    "rattKommentar": "Rätt. F_{Rx}=-10\\ \\mathrm N är negativ, alltså åt vänster och F_{Ry}=-10\\ \\mathrm N är negativ, alltså nedåt."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "4.932d",
+  "toppandel": 0.67,
+  "par": [
+   {
+    "andel": 0.67,
+    "meningar": 0,
+    "fel": "Snett uppåt åt vänster.",
+    "felKommentar": "Kontrollera x-komposanten: F_{Rx}=40\\ \\mathrm N är positiv, så resultanten pekar åt höger.",
+    "ratt": "Snett uppåt åt höger.",
+    "rattKommentar": "Rätt. F_{Rx}=40\\ \\mathrm N är positiv, alltså åt höger och F_{Ry}=20\\ \\mathrm N är positiv, alltså uppåt."
+   },
+   {
+    "andel": 0.67,
+    "meningar": 0,
+    "fel": "Snett nedåt åt höger.",
+    "felKommentar": "Kontrollera y-komposanten: F_{Ry}=20\\ \\mathrm N är positiv, så resultanten pekar uppåt.",
+    "ratt": "Snett uppåt åt höger.",
+    "rattKommentar": "Rätt. F_{Rx}=40\\ \\mathrm N är positiv, alltså åt höger och F_{Ry}=20\\ \\mathrm N är positiv, alltså uppåt."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "4.934d",
+  "toppandel": 0.67,
+  "par": [
+   {
+    "andel": 0.67,
+    "meningar": 0,
+    "fel": "Snett uppåt åt vänster.",
+    "felKommentar": "Kontrollera x-komposanten: F_{Rx}=40\\ \\mathrm N är positiv, så resultanten pekar åt höger.",
+    "ratt": "Snett uppåt åt höger.",
+    "rattKommentar": "Rätt. F_{Rx}=40\\ \\mathrm N är positiv, alltså åt höger och F_{Ry}=10\\ \\mathrm N är positiv, alltså uppåt."
+   },
+   {
+    "andel": 0.67,
+    "meningar": 0,
+    "fel": "Snett nedåt åt höger.",
+    "felKommentar": "Kontrollera y-komposanten: F_{Ry}=10\\ \\mathrm N är positiv, så resultanten pekar uppåt.",
+    "ratt": "Snett uppåt åt höger.",
+    "rattKommentar": "Rätt. F_{Rx}=40\\ \\mathrm N är positiv, alltså åt höger och F_{Ry}=10\\ \\mathrm N är positiv, alltså uppåt."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "4.936d",
+  "toppandel": 0.67,
+  "par": [
+   {
+    "andel": 0.67,
+    "meningar": 0,
+    "fel": "Snett uppåt åt vänster.",
+    "felKommentar": "Kontrollera x-komposanten: F_{Rx}=40\\ \\mathrm N är positiv, så resultanten pekar åt höger.",
+    "ratt": "Snett uppåt åt höger.",
+    "rattKommentar": "Rätt. F_{Rx}=40\\ \\mathrm N är positiv, alltså åt höger och F_{Ry}=20\\ \\mathrm N är positiv, alltså uppåt."
+   },
+   {
+    "andel": 0.67,
+    "meningar": 0,
+    "fel": "Snett nedåt åt höger.",
+    "felKommentar": "Kontrollera y-komposanten: F_{Ry}=20\\ \\mathrm N är positiv, så resultanten pekar uppåt.",
+    "ratt": "Snett uppåt åt höger.",
+    "rattKommentar": "Rätt. F_{Rx}=40\\ \\mathrm N är positiv, alltså åt höger och F_{Ry}=20\\ \\mathrm N är positiv, alltså uppåt."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "4.937d",
+  "toppandel": 0.67,
+  "par": [
+   {
+    "andel": 0.67,
+    "meningar": 0,
+    "fel": "Snett nedåt åt höger.",
+    "felKommentar": "Kontrollera x-komposanten: F_{Rx}=-20\\ \\mathrm N är negativ, så resultanten pekar åt vänster.",
+    "ratt": "Snett nedåt åt vänster.",
+    "rattKommentar": "Rätt. F_{Rx}=-20\\ \\mathrm N är negativ, alltså åt vänster och F_{Ry}=-30\\ \\mathrm N är negativ, alltså nedåt."
+   },
+   {
+    "andel": 0.67,
+    "meningar": 0,
+    "fel": "Snett uppåt åt vänster.",
+    "felKommentar": "Kontrollera y-komposanten: F_{Ry}=-30\\ \\mathrm N är negativ, så resultanten pekar nedåt.",
+    "ratt": "Snett nedåt åt vänster.",
+    "rattKommentar": "Rätt. F_{Rx}=-20\\ \\mathrm N är negativ, alltså åt vänster och F_{Ry}=-30\\ \\mathrm N är negativ, alltså nedåt."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "4.938d",
+  "toppandel": 0.67,
+  "par": [
+   {
+    "andel": 0.67,
+    "meningar": 0,
+    "fel": "Snett uppåt åt vänster.",
+    "felKommentar": "Kontrollera x-komposanten: F_{Rx}=60\\ \\mathrm N är positiv, så resultanten pekar åt höger.",
+    "ratt": "Snett uppåt åt höger.",
+    "rattKommentar": "Rätt. F_{Rx}=60\\ \\mathrm N är positiv, alltså åt höger och F_{Ry}=20\\ \\mathrm N är positiv, alltså uppåt."
+   },
+   {
+    "andel": 0.67,
+    "meningar": 0,
+    "fel": "Snett nedåt åt höger.",
+    "felKommentar": "Kontrollera y-komposanten: F_{Ry}=20\\ \\mathrm N är positiv, så resultanten pekar uppåt.",
+    "ratt": "Snett uppåt åt höger.",
+    "rattKommentar": "Rätt. F_{Rx}=60\\ \\mathrm N är positiv, alltså åt höger och F_{Ry}=20\\ \\mathrm N är positiv, alltså uppåt."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "4.940d",
+  "toppandel": 0.67,
+  "par": [
+   {
+    "andel": 0.67,
+    "meningar": 0,
+    "fel": "Snett uppåt åt vänster.",
+    "felKommentar": "Kontrollera x-komposanten: F_{Rx}=50\\ \\mathrm N är positiv, så resultanten pekar åt höger.",
+    "ratt": "Snett uppåt åt höger.",
+    "rattKommentar": "Rätt. F_{Rx}=50\\ \\mathrm N är positiv, alltså åt höger och F_{Ry}=10\\ \\mathrm N är positiv, alltså uppåt."
+   },
+   {
+    "andel": 0.67,
+    "meningar": 0,
+    "fel": "Snett nedåt åt höger.",
+    "felKommentar": "Kontrollera y-komposanten: F_{Ry}=10\\ \\mathrm N är positiv, så resultanten pekar uppåt.",
+    "ratt": "Snett uppåt åt höger.",
+    "rattKommentar": "Rätt. F_{Rx}=50\\ \\mathrm N är positiv, alltså åt höger och F_{Ry}=10\\ \\mathrm N är positiv, alltså uppåt."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "4.943d",
+  "toppandel": 0.67,
+  "par": [
+   {
+    "andel": 0.67,
+    "meningar": 0,
+    "fel": "Snett nedåt åt höger.",
+    "felKommentar": "Kontrollera x-komposanten: F_{Rx}=-30\\ \\mathrm N är negativ, så resultanten pekar åt vänster.",
+    "ratt": "Snett nedåt åt vänster.",
+    "rattKommentar": "Rätt. F_{Rx}=-30\\ \\mathrm N är negativ, alltså åt vänster och F_{Ry}=-10\\ \\mathrm N är negativ, alltså nedåt."
+   },
+   {
+    "andel": 0.67,
+    "meningar": 0,
+    "fel": "Snett uppåt åt vänster.",
+    "felKommentar": "Kontrollera y-komposanten: F_{Ry}=-10\\ \\mathrm N är negativ, så resultanten pekar nedåt.",
+    "ratt": "Snett nedåt åt vänster.",
+    "rattKommentar": "Rätt. F_{Rx}=-30\\ \\mathrm N är negativ, alltså åt vänster och F_{Ry}=-10\\ \\mathrm N är negativ, alltså nedåt."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "4.951d",
+  "toppandel": 0.67,
+  "par": [
+   {
+    "andel": 0.67,
+    "meningar": 0,
+    "fel": "Snett uppåt åt vänster.",
+    "felKommentar": "Kontrollera x-komposanten: F_{Rx}=20\\ \\mathrm N är positiv, så resultanten pekar åt höger.",
+    "ratt": "Snett uppåt åt höger.",
+    "rattKommentar": "Rätt. F_{Rx}=20\\ \\mathrm N är positiv, alltså åt höger och F_{Ry}=30\\ \\mathrm N är positiv, alltså uppåt."
+   },
+   {
+    "andel": 0.67,
+    "meningar": 0,
+    "fel": "Snett nedåt åt höger.",
+    "felKommentar": "Kontrollera y-komposanten: F_{Ry}=30\\ \\mathrm N är positiv, så resultanten pekar uppåt.",
+    "ratt": "Snett uppåt åt höger.",
+    "rattKommentar": "Rätt. F_{Rx}=20\\ \\mathrm N är positiv, alltså åt höger och F_{Ry}=30\\ \\mathrm N är positiv, alltså uppåt."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "4.952d",
+  "toppandel": 0.67,
+  "par": [
+   {
+    "andel": 0.67,
+    "meningar": 0,
+    "fel": "Snett nedåt åt höger.",
+    "felKommentar": "Kontrollera x-komposanten: F_{Rx}=-30\\ \\mathrm N är negativ, så resultanten pekar åt vänster.",
+    "ratt": "Snett nedåt åt vänster.",
+    "rattKommentar": "Rätt. F_{Rx}=-30\\ \\mathrm N är negativ, alltså åt vänster och F_{Ry}=-20\\ \\mathrm N är negativ, alltså nedåt."
+   },
+   {
+    "andel": 0.67,
+    "meningar": 0,
+    "fel": "Snett uppåt åt vänster.",
+    "felKommentar": "Kontrollera y-komposanten: F_{Ry}=-20\\ \\mathrm N är negativ, så resultanten pekar nedåt.",
+    "ratt": "Snett nedåt åt vänster.",
+    "rattKommentar": "Rätt. F_{Rx}=-30\\ \\mathrm N är negativ, alltså åt vänster och F_{Ry}=-20\\ \\mathrm N är negativ, alltså nedåt."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "4.955d",
+  "toppandel": 0.67,
+  "par": [
+   {
+    "andel": 0.67,
+    "meningar": 0,
+    "fel": "Snett uppåt åt vänster.",
+    "felKommentar": "Kontrollera x-komposanten: F_{Rx}=40\\ \\mathrm N är positiv, så resultanten pekar åt höger.",
+    "ratt": "Snett uppåt åt höger.",
+    "rattKommentar": "Rätt. F_{Rx}=40\\ \\mathrm N är positiv, alltså åt höger och F_{Ry}=20\\ \\mathrm N är positiv, alltså uppåt."
+   },
+   {
+    "andel": 0.67,
+    "meningar": 0,
+    "fel": "Snett nedåt åt höger.",
+    "felKommentar": "Kontrollera y-komposanten: F_{Ry}=20\\ \\mathrm N är positiv, så resultanten pekar uppåt.",
+    "ratt": "Snett uppåt åt höger.",
+    "rattKommentar": "Rätt. F_{Rx}=40\\ \\mathrm N är positiv, alltså åt höger och F_{Ry}=20\\ \\mathrm N är positiv, alltså uppåt."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "4.957d",
+  "toppandel": 0.67,
+  "par": [
+   {
+    "andel": 0.67,
+    "meningar": 0,
+    "fel": "Snett uppåt åt vänster.",
+    "felKommentar": "Kontrollera x-komposanten: F_{Rx}=10\\ \\mathrm N är positiv, så resultanten pekar åt höger.",
+    "ratt": "Snett uppåt åt höger.",
+    "rattKommentar": "Rätt. F_{Rx}=10\\ \\mathrm N är positiv, alltså åt höger och F_{Ry}=10\\ \\mathrm N är positiv, alltså uppåt."
+   },
+   {
+    "andel": 0.67,
+    "meningar": 0,
+    "fel": "Snett nedåt åt höger.",
+    "felKommentar": "Kontrollera y-komposanten: F_{Ry}=10\\ \\mathrm N är positiv, så resultanten pekar uppåt.",
+    "ratt": "Snett uppåt åt höger.",
+    "rattKommentar": "Rätt. F_{Rx}=10\\ \\mathrm N är positiv, alltså åt höger och F_{Ry}=10\\ \\mathrm N är positiv, alltså uppåt."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "9.72c",
+  "toppandel": 0.64,
+  "par": [
+   {
+    "andel": 0.64,
+    "meningar": 0,
+    "fel": "När dotteratomen är tyngre än moderatomen.",
+    "felKommentar": "Om dotteratomen är tyngre finns ingen energi att frigöra, varken vid elektroninfångning eller beta-plus. Moderatomen måste vara tyngre för att något ska frigöras.",
+    "ratt": "När masskillnaden är mindre än två elektronmassor.",
+    "rattKommentar": "Vid elektroninfångning räcker det att moderatomen är tyngre än dotteratomen. Beta-plus kräver dessutom energi motsvarande två elektronmassor, så är masskillnaden mindre än så kan bara elektroninfångning ske."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "9.47b",
+  "toppandel": 0.63,
+  "par": [
+   {
+    "andel": 0.63,
+    "meningar": 0,
+    "fel": "Beta-plus.",
+    "felKommentar": "Beta-plus gör en proton till en neutron. Kol-14 har redan fler neutroner än protoner, så det skulle ge 5 protoner och 9 neutroner, ännu mer obalans.",
+    "ratt": "Beta-minus.",
+    "rattKommentar": "Kol-14 har två neutroner fler än protoner. Vid beta-minus blir en neutron en proton, och kärnan får 7 protoner och 7 neutroner."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "6.779",
+  "toppandel": 0.63,
+  "par": [
+   {
+    "andel": 0.63,
+    "meningar": 0,
+    "fel": "Den stiger, eftersom vattnet i tanken ger mer lyftkraft",
+    "felKommentar": "Lyftkraften beror på ubåtens yttre volym, och den ändras inte när tanken fylls.",
+    "ratt": "Den sjunker, eftersom tyngdkraften ökar medan lyftkraften är lika stor som förut",
+    "rattKommentar": "Ubåtens yttre volym är densamma, så lyftkraften ändras inte. Vattnet i tanken gör ubåten tyngre."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "6.781",
+  "toppandel": 0.63,
+  "par": [
+   {
+    "andel": 0.63,
+    "meningar": 0,
+    "fel": "Grundare, eftersom sötvatten har lägre densitet",
+    "felKommentar": "Lägre densitet ger mindre lyftkraft per liter. Fartyget måste tränga undan mer vatten, inte mindre.",
+    "ratt": "Djupare, eftersom sötvatten har lägre densitet",
+    "rattKommentar": "Lyftkraften ska vara lika stor. Med lägre densitet måste fartyget tränga undan större volym."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "9.760",
+  "toppandel": 0.6,
+  "par": [
+   {
+    "andel": 0.6,
+    "meningar": 0,
+    "fel": "Den elektromagnetiska – den starka – gravitationen – den svaga",
+    "felKommentar": "Den starka kraften är starkare än den elektromagnetiska, annars skulle kärnan inte hålla ihop. Gravitationen är svagast av alla.",
+    "ratt": "Den starka – den elektromagnetiska – den svaga – gravitationen",
+    "rattKommentar": "Den starka kraften håller ihop kärnan trots den elektriska repulsionen, och gravitationen är svagast."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "9.825",
+  "toppandel": 0.6,
+  "par": [
+   {
+    "andel": 0.6,
+    "meningar": 0,
+    "fel": "Alla kärnor, oavsett masstal",
+    "felKommentar": "Om två tunga kärnor slås ihop hamnar produkten längre ned på kurvan, och då krävs energi.",
+    "ratt": "De lätta kärnorna, till vänster om toppen",
+    "rattKommentar": "När lätta kärnor slås ihop hamnar produkten högre upp på kurvan. Nukleonerna blir hårdare bundna, och energi frigörs."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "8.151b",
+  "toppandel": 0.57,
+  "par": [
+   {
+    "andel": 0.57,
+    "meningar": 0,
+    "fel": "Den stiger.",
+    "felKommentar": "Potentialen stiger bara genom batteriet, från minus- till pluspolen. Genom en resistor går strömmen nedför i potential, så den sjunker i strömmens riktning.",
+    "ratt": "Den sjunker.",
+    "rattKommentar": "Strömmen går från hög till låg potential genom resistorn. I strömmens riktning sjunker därför potentialen, med U=RI ."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "8.506",
+  "toppandel": 0.57,
+  "par": [
+   {
+    "andel": 0.57,
+    "meningar": 0,
+    "fel": "Negativ laddning.",
+    "felKommentar": "Den negativa staven stöter bort elektroner. Den tillför inga till kulan.",
+    "ratt": "Positiv laddning.",
+    "rattKommentar": "Elektroner lämnar kulan och jordförbindelsen bryts innan staven tas bort."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "8.564",
+  "toppandel": 0.57,
+  "par": [
+   {
+    "andel": 0.57,
+    "meningar": 0,
+    "fel": "COM och högra uttaget, vredet på 400 mA; parallellt med motståndet.",
+    "felKommentar": "Uttag och område passar, men mätaren måste kopplas i serie för att mäta strömmen genom motståndet.",
+    "ratt": "COM och högra uttaget, vredet på 400 mA; i serie med motståndet.",
+    "rattKommentar": "20 mA ryms inom 400 mA, rätt uttag används och mätaren kopplas i serie."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "9.515",
+  "toppandel": 0.57,
+  "par": [
+   {
+    "andel": 0.57,
+    "meningar": 0,
+    "fel": "En elektron",
+    "felKommentar": "En elektron har masstalet noll. Då skulle summan av masstalen bara bli 14 på höger sida.",
+    "ratt": "En proton",
+    "rattKommentar": "På vänster sida är summan av masstalen 15 och laddningen är +7e. Kolkärnan står för 14 och +6e. Det fattas alltså en partikel med masstalet 1 och laddningen +e."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "4.933d",
+  "toppandel": 0.57,
+  "par": [
+   {
+    "andel": 0.57,
+    "meningar": 0,
+    "fel": "Snett uppåt åt höger.",
+    "felKommentar": "Kontrollera x-komposanten: F_{Rx}=-10\\ \\mathrm N är negativ, så resultanten pekar åt vänster.",
+    "ratt": "Snett uppåt åt vänster.",
+    "rattKommentar": "Rätt. F_{Rx}=-10\\ \\mathrm N är negativ, alltså åt vänster och F_{Ry}=20\\ \\mathrm N är positiv, alltså uppåt."
+   },
+   {
+    "andel": 0.57,
+    "meningar": 0,
+    "fel": "Snett nedåt åt vänster.",
+    "felKommentar": "Kontrollera y-komposanten: F_{Ry}=20\\ \\mathrm N är positiv, så resultanten pekar uppåt.",
+    "ratt": "Snett uppåt åt vänster.",
+    "rattKommentar": "Rätt. F_{Rx}=-10\\ \\mathrm N är negativ, alltså åt vänster och F_{Ry}=20\\ \\mathrm N är positiv, alltså uppåt."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "4.935d",
+  "toppandel": 0.57,
+  "par": [
+   {
+    "andel": 0.57,
+    "meningar": 0,
+    "fel": "Snett uppåt åt höger.",
+    "felKommentar": "Kontrollera x-komposanten: F_{Rx}=-20\\ \\mathrm N är negativ, så resultanten pekar åt vänster.",
+    "ratt": "Snett uppåt åt vänster.",
+    "rattKommentar": "Rätt. F_{Rx}=-20\\ \\mathrm N är negativ, alltså åt vänster och F_{Ry}=20\\ \\mathrm N är positiv, alltså uppåt."
+   },
+   {
+    "andel": 0.57,
+    "meningar": 0,
+    "fel": "Snett nedåt åt vänster.",
+    "felKommentar": "Kontrollera y-komposanten: F_{Ry}=20\\ \\mathrm N är positiv, så resultanten pekar uppåt.",
+    "ratt": "Snett uppåt åt vänster.",
+    "rattKommentar": "Rätt. F_{Rx}=-20\\ \\mathrm N är negativ, alltså åt vänster och F_{Ry}=20\\ \\mathrm N är positiv, alltså uppåt."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "4.939d",
+  "toppandel": 0.57,
+  "par": [
+   {
+    "andel": 0.57,
+    "meningar": 0,
+    "fel": "Snett nedåt åt vänster.",
+    "felKommentar": "Kontrollera x-komposanten: F_{Rx}=10\\ \\mathrm N är positiv, så resultanten pekar åt höger.",
+    "ratt": "Snett nedåt åt höger.",
+    "rattKommentar": "Rätt. F_{Rx}=10\\ \\mathrm N är positiv, alltså åt höger och F_{Ry}=-30\\ \\mathrm N är negativ, alltså nedåt."
+   },
+   {
+    "andel": 0.57,
+    "meningar": 0,
+    "fel": "Snett uppåt åt höger.",
+    "felKommentar": "Kontrollera y-komposanten: F_{Ry}=-30\\ \\mathrm N är negativ, så resultanten pekar nedåt.",
+    "ratt": "Snett nedåt åt höger.",
+    "rattKommentar": "Rätt. F_{Rx}=10\\ \\mathrm N är positiv, alltså åt höger och F_{Ry}=-30\\ \\mathrm N är negativ, alltså nedåt."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "4.942d",
+  "toppandel": 0.57,
+  "par": [
+   {
+    "andel": 0.57,
+    "meningar": 0,
+    "fel": "Snett nedåt åt vänster.",
+    "felKommentar": "Kontrollera x-komposanten: F_{Rx}=10\\ \\mathrm N är positiv, så resultanten pekar åt höger.",
+    "ratt": "Snett nedåt åt höger.",
+    "rattKommentar": "Rätt. F_{Rx}=10\\ \\mathrm N är positiv, alltså åt höger och F_{Ry}=-10\\ \\mathrm N är negativ, alltså nedåt."
+   },
+   {
+    "andel": 0.57,
+    "meningar": 0,
+    "fel": "Snett uppåt åt höger.",
+    "felKommentar": "Kontrollera y-komposanten: F_{Ry}=-10\\ \\mathrm N är negativ, så resultanten pekar nedåt.",
+    "ratt": "Snett nedåt åt höger.",
+    "rattKommentar": "Rätt. F_{Rx}=10\\ \\mathrm N är positiv, alltså åt höger och F_{Ry}=-10\\ \\mathrm N är negativ, alltså nedåt."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "4.944d",
+  "toppandel": 0.57,
+  "par": [
+   {
+    "andel": 0.57,
+    "meningar": 0,
+    "fel": "Snett nedåt åt vänster.",
+    "felKommentar": "Kontrollera x-komposanten: F_{Rx}=60\\ \\mathrm N är positiv, så resultanten pekar åt höger.",
+    "ratt": "Snett nedåt åt höger.",
+    "rattKommentar": "Rätt. F_{Rx}=60\\ \\mathrm N är positiv, alltså åt höger och F_{Ry}=-10\\ \\mathrm N är negativ, alltså nedåt."
+   },
+   {
+    "andel": 0.57,
+    "meningar": 0,
+    "fel": "Snett uppåt åt höger.",
+    "felKommentar": "Kontrollera y-komposanten: F_{Ry}=-10\\ \\mathrm N är negativ, så resultanten pekar nedåt.",
+    "ratt": "Snett nedåt åt höger.",
+    "rattKommentar": "Rätt. F_{Rx}=60\\ \\mathrm N är positiv, alltså åt höger och F_{Ry}=-10\\ \\mathrm N är negativ, alltså nedåt."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "4.947d",
+  "toppandel": 0.57,
+  "par": [
+   {
+    "andel": 0.57,
+    "meningar": 0,
+    "fel": "Snett nedåt åt vänster.",
+    "felKommentar": "Kontrollera x-komposanten: F_{Rx}=40\\ \\mathrm N är positiv, så resultanten pekar åt höger.",
+    "ratt": "Snett nedåt åt höger.",
+    "rattKommentar": "Rätt. F_{Rx}=40\\ \\mathrm N är positiv, alltså åt höger och F_{Ry}=-10\\ \\mathrm N är negativ, alltså nedåt."
+   },
+   {
+    "andel": 0.57,
+    "meningar": 0,
+    "fel": "Snett uppåt åt höger.",
+    "felKommentar": "Kontrollera y-komposanten: F_{Ry}=-10\\ \\mathrm N är negativ, så resultanten pekar nedåt.",
+    "ratt": "Snett nedåt åt höger.",
+    "rattKommentar": "Rätt. F_{Rx}=40\\ \\mathrm N är positiv, alltså åt höger och F_{Ry}=-10\\ \\mathrm N är negativ, alltså nedåt."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "4.949d",
+  "toppandel": 0.57,
+  "par": [
+   {
+    "andel": 0.57,
+    "meningar": 0,
+    "fel": "Snett nedåt åt vänster.",
+    "felKommentar": "Kontrollera x-komposanten: F_{Rx}=10\\ \\mathrm N är positiv, så resultanten pekar åt höger.",
+    "ratt": "Snett nedåt åt höger.",
+    "rattKommentar": "Rätt. F_{Rx}=10\\ \\mathrm N är positiv, alltså åt höger och F_{Ry}=-10\\ \\mathrm N är negativ, alltså nedåt."
+   },
+   {
+    "andel": 0.57,
+    "meningar": 0,
+    "fel": "Snett uppåt åt höger.",
+    "felKommentar": "Kontrollera y-komposanten: F_{Ry}=-10\\ \\mathrm N är negativ, så resultanten pekar nedåt.",
+    "ratt": "Snett nedåt åt höger.",
+    "rattKommentar": "Rätt. F_{Rx}=10\\ \\mathrm N är positiv, alltså åt höger och F_{Ry}=-10\\ \\mathrm N är negativ, alltså nedåt."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "4.954d",
+  "toppandel": 0.57,
+  "par": [
+   {
+    "andel": 0.57,
+    "meningar": 0,
+    "fel": "Snett uppåt åt höger.",
+    "felKommentar": "Kontrollera x-komposanten: F_{Rx}=-20\\ \\mathrm N är negativ, så resultanten pekar åt vänster.",
+    "ratt": "Snett uppåt åt vänster.",
+    "rattKommentar": "Rätt. F_{Rx}=-20\\ \\mathrm N är negativ, alltså åt vänster och F_{Ry}=10\\ \\mathrm N är positiv, alltså uppåt."
+   },
+   {
+    "andel": 0.57,
+    "meningar": 0,
+    "fel": "Snett nedåt åt vänster.",
+    "felKommentar": "Kontrollera y-komposanten: F_{Ry}=10\\ \\mathrm N är positiv, så resultanten pekar uppåt.",
+    "ratt": "Snett uppåt åt vänster.",
+    "rattKommentar": "Rätt. F_{Rx}=-20\\ \\mathrm N är negativ, alltså åt vänster och F_{Ry}=10\\ \\mathrm N är positiv, alltså uppåt."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "4.956d",
+  "toppandel": 0.57,
+  "par": [
+   {
+    "andel": 0.57,
+    "meningar": 0,
+    "fel": "Snett nedåt åt vänster.",
+    "felKommentar": "Kontrollera x-komposanten: F_{Rx}=80\\ \\mathrm N är positiv, så resultanten pekar åt höger.",
+    "ratt": "Snett nedåt åt höger.",
+    "rattKommentar": "Rätt. F_{Rx}=80\\ \\mathrm N är positiv, alltså åt höger och F_{Ry}=-10\\ \\mathrm N är negativ, alltså nedåt."
+   },
+   {
+    "andel": 0.57,
+    "meningar": 0,
+    "fel": "Snett uppåt åt höger.",
+    "felKommentar": "Kontrollera y-komposanten: F_{Ry}=-10\\ \\mathrm N är negativ, så resultanten pekar nedåt.",
+    "ratt": "Snett nedåt åt höger.",
+    "rattKommentar": "Rätt. F_{Rx}=80\\ \\mathrm N är positiv, alltså åt höger och F_{Ry}=-10\\ \\mathrm N är negativ, alltså nedåt."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "4.958d",
+  "toppandel": 0.57,
+  "par": [
+   {
+    "andel": 0.57,
+    "meningar": 0,
+    "fel": "Snett uppåt åt höger.",
+    "felKommentar": "Kontrollera x-komposanten: F_{Rx}=-10\\ \\mathrm N är negativ, så resultanten pekar åt vänster.",
+    "ratt": "Snett uppåt åt vänster.",
+    "rattKommentar": "Rätt. F_{Rx}=-10\\ \\mathrm N är negativ, alltså åt vänster och F_{Ry}=20\\ \\mathrm N är positiv, alltså uppåt."
+   },
+   {
+    "andel": 0.57,
+    "meningar": 0,
+    "fel": "Snett nedåt åt vänster.",
+    "felKommentar": "Kontrollera y-komposanten: F_{Ry}=20\\ \\mathrm N är positiv, så resultanten pekar uppåt.",
+    "ratt": "Snett uppåt åt vänster.",
+    "rattKommentar": "Rätt. F_{Rx}=-10\\ \\mathrm N är negativ, alltså åt vänster och F_{Ry}=20\\ \\mathrm N är positiv, alltså uppåt."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "8.920",
+  "toppandel": 0.57,
+  "par": [
+   {
+    "andel": 0.57,
+    "meningar": 0,
+    "fel": "Pil B",
+    "felKommentar": "Fältet pekar bort från en positiv laddning. Den här laddningen är negativ.",
+    "ratt": "Pil A",
+    "rattKommentar": "Fältet pekar mot en negativ laddning, och laddningen ligger till vänster om P."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "8.965",
+  "toppandel": 0.57,
+  "par": [
+   {
+    "andel": 0.57,
+    "meningar": 0,
+    "fel": "Den är oförändrad",
+    "felKommentar": "Det gäller i en parallellkoppling. I en seriekoppling delar lamporna på batteriets spänning.",
+    "ratt": "Den minskar",
+    "rattKommentar": "Lamporna är likadana och delar lika på batteriets spänning. Före fick varje lampa en tredjedel, nu får den en fjärdedel, och det är mindre."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "9.920",
+  "toppandel": 0.57,
+  "par": [
+   {
+    "andel": 0.57,
+    "meningar": 0,
+    "fel": "R och S",
+    "felKommentar": "Laddningen avgör inte. R påverkas av den starka kraften och kan vara en neutron.",
+    "ratt": "Q och S",
+    "rattKommentar": "Leptoner påverkas inte av den starka kraften. Q kan vara en elektron och S en neutrino."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "8.162c",
+  "toppandel": 0.56,
+  "par": [
+   {
+    "andel": 0.56,
+    "meningar": 0,
+    "fel": "Startmotorn får alltid större ström.",
+    "felKommentar": "Den inre resistansen sitter i serie med startmotorn. När den ökar blir den totala resistansen större och strömmen mindre, I=\\mathcal E/(R+r) .",
+    "ratt": "Startmotorn får mindre ström och mindre effekt.",
+    "rattKommentar": "Den större inre resistansen gör strömmen mindre, I=\\mathcal E/(R+r) . Startmotorns resistans är densamma, så den får mindre effekt, P=I^2R ."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "9.33a",
+  "toppandel": 0.55,
+  "par": [
+   {
+    "andel": 0.55,
+    "meningar": 0,
+    "fel": "Kärnan delar sig alltid utan energiöverföring.",
+    "felKommentar": "Hög bindningsenergi betyder att kärnan sitter hårt ihop. Det krävs mycket energi för att dela den, så den delar sig inte av sig själv.",
+    "ratt": "Mycket energi krävs per partikel för att dela kärnan helt i fria protoner och neutroner.",
+    "rattKommentar": "Bindningsenergin är den energi som måste tillföras för att ta isär kärnan. Hög bindningsenergi per nukleon betyder att varje nukleon sitter hårt bunden."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "8.23a",
+  "toppandel": 0.5,
+  "par": [
+   {
+    "andel": 0.5,
+    "meningar": 0,
+    "fel": "Kulorna stöter bort varandra.",
+    "felKommentar": "Bortstötning gäller när laddningarna har samma tecken. Den högra kulan har minustecken, −5,0 nC, så laddningarna är olika och attraherar varandra.",
+    "ratt": "Kulorna dras mot varandra.",
+    "rattKommentar": "Den vänstra kulan är positiv och den högra negativ. Olika tecken ger attraktion, så kulorna dras mot varandra."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "8.74a",
+  "toppandel": 0.5,
+  "par": [
+   {
+    "andel": 0.5,
+    "meningar": 0,
+    "fel": "Ingen kraft verkar mellan kulorna.",
+    "felKommentar": "Enligt Coulombs lag är kraften noll bara om någon av laddningarna är noll. Här är båda skilda från noll, så kulorna påverkar varandra.",
+    "ratt": "Kulorna stöter bort varandra.",
+    "rattKommentar": "Både +5,0 nC och +8,0 nC är positiva. Med samma tecken på laddningarna blir kraften mellan kulorna bortstötande."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "8.82c",
+  "toppandel": 0.5,
+  "par": [
+   {
+    "andel": 0.5,
+    "meningar": 0,
+    "fel": "Halvera arean.",
+    "felKommentar": "En smalare tråd har större resistans, eftersom arean står i nämnaren i R=\\rho L/A . Resistansen ökar alltså i stället för att halveras.",
+    "ratt": "Dubbla arean.",
+    "rattKommentar": "Arean står i nämnaren i R=\\rho L/A . En tråd med dubbelt så stor tvärsnittsarea har halva resistansen när längden och materialet är desamma."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "9.10a",
+  "toppandel": 0.5,
+  "par": [
+   {
+    "andel": 0.5,
+    "meningar": 0,
+    "fel": "Radium-222, atomnummer 88.",
+    "felKommentar": "Masstalet har minskat med 4, men atomnumret är kvar. Alfapartikeln tar med sig 2 protoner, så atomnumret minskar och kärnan blir ett annat grundämne.",
+    "ratt": "Radon-222, atomnummer 86.",
+    "rattKommentar": "Alfapartikeln är en heliumkärna med 2 protoner och 2 neutroner. Masstalet minskar därför med 4 och atomnumret med 2: 226 − 4 = 222 och 88 − 2 = 86, som är radon."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "9.21c",
+  "toppandel": 0.5,
+  "par": [
+   {
+    "andel": 0.5,
+    "meningar": 0,
+    "fel": "Den förlorar två protoner.",
+    "felKommentar": "Det är elektroner som lämnar atomen, och de finns utanför kärnan. Om kärnan förlorade två protoner skulle atomnumret ändras, och atomen skulle inte längre vara syre.",
+    "ratt": "Den är oförändrad.",
+    "rattKommentar": "Elektronerna finns utanför kärnan. Att atomen blir en jon ändrar inte antalet protoner eller neutroner, så den är fortfarande syre-16."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "9.47c",
+  "toppandel": 0.5,
+  "par": [
+   {
+    "andel": 0.5,
+    "meningar": 0,
+    "fel": "Beta-plus.",
+    "felKommentar": "Med beta-plus skulle en proton bli en neutron, och fosfor-32 skulle få 14 protoner och 18 neutroner. Skillnaden skulle öka i stället för att minska.",
+    "ratt": "Beta-minus.",
+    "rattKommentar": "Fosfor-32 har 17 neutroner men bara 15 protoner. Beta-minus gör en neutron till en proton, och kärnan får 16 av varje."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "9.67b",
+  "toppandel": 0.5,
+  "par": [
+   {
+    "andel": 0.5,
+    "meningar": 0,
+    "fel": "Enbart tyngdkraften.",
+    "felKommentar": "Tyngdkraften mellan partiklarna i en kärna är alldeles för svag, mycket svagare än den elektriska bortstötningen. Det behövs en annan kraft som verkar på korta avstånd.",
+    "ratt": "Den starka kärnkraften.",
+    "rattKommentar": "Den starka kärnkraften verkar mellan alla nukleoner, men bara på mycket korta avstånd. Där är den mycket starkare än den elektriska bortstötningen mellan protonerna."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "9.89b",
+  "toppandel": 0.5,
+  "par": [
+   {
+    "andel": 0.5,
+    "meningar": 0,
+    "fel": "Neutronstrålning.",
+    "felKommentar": "Neutronernas viktfaktor 10 är stor, men slå upp alfastrålningens viktfaktor i formelsamlingen. Den är ännu större, och med samma absorberade dos ger den största viktfaktorn störst ekvivalent dos.",
+    "ratt": "Alfastrålning.",
+    "rattKommentar": "Med samma absorberade dos avgör viktfaktorn, H=wD . Alfa har störst viktfaktor av de tre, större än neutronernas 10."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "3.864",
+  "toppandel": 0.5,
+  "par": [
+   {
+    "andel": 0.5,
+    "meningar": 0,
+    "fel": "Mellan 0 s och 4 s",
+    "felKommentar": "Där lutar grafen uppåt. Mopeden ökar farten.",
+    "ratt": "Mellan 10 s och 14 s",
+    "rattKommentar": "Rätt. Grafen lutar nedåt där, så farten minskar."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "8.573",
+  "toppandel": 0.5,
+  "par": [
+   {
+    "andel": 0.5,
+    "meningar": 0,
+    "fel": "Amperemetern i serie vid P; voltmetern mellan C och D.",
+    "felKommentar": "Strömmätningen är rätt, men voltmetern mäter spänningen över både lampan och R.",
+    "ratt": "Amperemetern i serie vid P; voltmetern mellan A och B.",
+    "rattKommentar": "Amperemetern mäter lampans ström och voltmetern spänningen över just R."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "4.848",
+  "toppandel": 0.5,
+  "par": [
+   {
+    "andel": 0.5,
+    "meningar": 0,
+    "fel": "Lika stor",
+    "felKommentar": "Friktionen anpassar sig efter komponenten längs rampen, som ändras.",
+    "ratt": "Större",
+    "rattKommentar": "Komponenten längs rampen växer med lutningen, och friktionen balanserar den."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "4.893",
+  "toppandel": 0.5,
+  "par": [
+   {
+    "andel": 0.5,
+    "meningar": 0,
+    "fel": "Tyngdkraften på lampan och takets kraft på sladden",
+    "felKommentar": "Här ingår två olika växelverkningar. Jorden drar i lampan och taket håller i sladden.",
+    "ratt": "Sladdens kraft uppåt på lampan och lampans kraft nedåt på sladden",
+    "rattKommentar": "Lampan och sladden drar i varandra. Den ena kraften verkar på lampan och den andra på sladden."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "4.1086",
+  "toppandel": 0.5,
+  "par": [
+   {
+    "andel": 0.5,
+    "meningar": 0,
+    "fel": "Den halveras",
+    "felKommentar": "För att halvera accelerationen med samma vagn behöver man halvera den resulterande kraften.",
+    "ratt": "Den fördubblas",
+    "rattKommentar": "Accelerationen är den resulterande kraften delad med vagnens massa. Här fördubblas täljaren medan nämnaren är oförändrad."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "8.814",
+  "toppandel": 0.5,
+  "par": [
+   {
+    "andel": 0.5,
+    "meningar": 0,
+    "fel": "A och D",
+    "felKommentar": "A har +2 V och D −2 V, så potentialskillnaden är 4 V. Lägesenergin ändras med q\\Delta V , och den är noll bara om potentialerna är lika.",
+    "ratt": "B och D",
+    "rattKommentar": "B och D har samma potential, −2 V. Då är spänningen mellan dem noll, och lägesenergin ändras inte: \\Delta E=q\\Delta V=0 ."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "4.1309",
+  "toppandel": 0.5,
+  "par": [
+   {
+    "andel": 0.5,
+    "meningar": 0,
+    "fel": "Det beror på hur fort bussen kör.",
+    "felKommentar": "Vid konstant hastighet är kraftresultanten noll oavsett farten.",
+    "ratt": "Rakt nedåt",
+    "rattKommentar": "Rätt. Vid konstant hastighet är kraftresultanten noll, så snörkraften pekar rakt uppåt."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "8.864",
+  "toppandel": 0.5,
+  "par": [
+   {
+    "andel": 0.5,
+    "meningar": 0,
+    "fel": "Båda kan vara amperemetrar.",
+    "felKommentar": "En amperemeter parallellt med lampan skulle leda förbi nästan all ström. Den måste sitta i serie.",
+    "ratt": "M₁",
+    "rattKommentar": "M₁ sitter i ledningen, i serie med lampan. Då går samma ström genom mätaren som genom lampan."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "8.884",
+  "toppandel": 0.5,
+  "par": [
+   {
+    "andel": 0.5,
+    "meningar": 0,
+    "fel": "A, eftersom linjen är brantast",
+    "felKommentar": "Den branta linjen betyder att A släpper igenom mest ström vid en viss spänning. Då är resistansen liten.",
+    "ratt": "B, eftersom den ger minst ström vid samma spänning",
+    "rattKommentar": "Vid 10 V går 0,20 A genom B men 0,50 A genom A. Mindre ström vid samma spänning betyder större resistans."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "4.1368",
+  "toppandel": 0.5,
+  "par": [
+   {
+    "andel": 0.5,
+    "meningar": 0,
+    "fel": "Mellan 0 s och 2 s",
+    "felKommentar": "Där ökar farten. Då är den resulterande kraften riktad uppåt.",
+    "ratt": "Mellan 2 s och 6 s",
+    "rattKommentar": "Farten är konstant, så accelerationen och den resulterande kraften är noll."
+   },
+   {
+    "andel": 0.5,
+    "meningar": 0,
+    "fel": "Mellan 6 s och 8 s",
+    "felKommentar": "Där minskar farten. Då är den resulterande kraften riktad nedåt.",
+    "ratt": "Mellan 2 s och 6 s",
+    "rattKommentar": "Farten är konstant, så accelerationen och den resulterande kraften är noll."
+   },
+   {
+    "andel": 0.5,
+    "meningar": 0,
+    "fel": "Under hela resan, eftersom hissen hela tiden åker uppåt",
+    "felKommentar": "Att hissen rör sig betyder inte att kraften är noll. Det är farten som avgör.",
+    "ratt": "Mellan 2 s och 6 s",
+    "rattKommentar": "Farten är konstant, så accelerationen och den resulterande kraften är noll."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "9.800",
+  "toppandel": 0.5,
+  "par": [
+   {
+    "andel": 0.5,
+    "meningar": 0,
+    "fel": "Ingen av dem, alla fyra drar alltid",
+    "felKommentar": "Två protoner stöter bort varandra. Det visar att minst en kraft kan stöta bort.",
+    "ratt": "Den elektromagnetiska kraften",
+    "rattKommentar": "Lika laddningar stöter bort varandra och olika laddningar drar i varandra."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "9.803",
+  "toppandel": 0.5,
+  "par": [
+   {
+    "andel": 0.5,
+    "meningar": 0,
+    "fel": "En neutron och en neutron",
+    "felKommentar": "Den starka kraften beror inte på laddning, så även två neutroner påverkas.",
+    "ratt": "En elektron och en proton",
+    "rattKommentar": "Elektronen består inte av kvarkar och påverkas inte av den starka kraften."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "9.805",
+  "toppandel": 0.5,
+  "par": [
+   {
+    "andel": 0.5,
+    "meningar": 0,
+    "fel": "Område D",
+    "felKommentar": "Metallen absorberar nästan all strålning. Där kommer minst strålning fram, och området blir vitt.",
+    "ratt": "Område A",
+    "rattKommentar": "A är luft. Nästan all strålning går igenom, och därför är området svart."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "9.856",
+  "toppandel": 0.5,
+  "par": [
+   {
+    "andel": 0.5,
+    "meningar": 0,
+    "fel": "Uppkvarkar, nedkvarkar och neutriner",
+    "felKommentar": "Neutriner finns inte i atomerna. Det som kretsar runt kärnan är elektroner.",
+    "ratt": "Uppkvarkar, nedkvarkar och elektroner",
+    "rattKommentar": "Protoner och neutroner består av u och d, och runt kärnan finns elektroner. Alla finns i generation 1."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "4.1400",
+  "toppandel": 0.5,
+  "par": [
+   {
+    "andel": 0.5,
+    "meningar": 0,
+    "fel": "En kraft framåt trycker Elias mot bussens främre del",
+    "felKommentar": "Ingen kraft drar Elias framåt. Det är bussen som bromsas.",
+    "ratt": "Elias fortsätter framåt med samma fart medan bussen saktar in",
+    "rattKommentar": "Ingen kraft bromsar Elias lika mycket som bussen, så Elias fortsätter framåt."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "3.923",
+  "toppandel": 0.5,
+  "par": [
+   {
+    "andel": 0.5,
+    "meningar": 0,
+    "fel": "Bilen står still",
+    "felKommentar": "Bilen kör, så den står inte still. Accelerationen noll betyder att hastigheten inte ändras.",
+    "ratt": "Bilen kör med samma fart hela tiden",
+    "rattKommentar": "Accelerationen är hastighetens ändring per sekund. Noll betyder att farten inte ändras."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "4.1421",
+  "toppandel": 0.5,
+  "par": [
+   {
+    "andel": 0.5,
+    "meningar": 0,
+    "fel": "Kraften från linan är mindre än tyngdkraften",
+    "felKommentar": "Då skulle den resulterande kraften peka nedåt, men hissen accelererar uppåt.",
+    "ratt": "Kraften från linan är större än tyngdkraften",
+    "rattKommentar": "Accelerationen är uppåt, så den resulterande kraften måste vara uppåt."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "4.1427",
+  "toppandel": 0.5,
+  "par": [
+   {
+    "andel": 0.5,
+    "meningar": 0,
+    "fel": "Punkten B",
+    "felKommentar": "B är mitt på handtaget. Det vore tyngdpunkten om huvudet vore lika lätt som handtaget.",
+    "ratt": "Punkten C",
+    "rattKommentar": "Huvudet är mycket tyngre än handtaget, så tyngdpunkten ligger nära huvudet men lite ut på handtaget."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "9.921",
+  "toppandel": 0.5,
+  "par": [
+   {
+    "andel": 0.5,
+    "meningar": 0,
+    "fel": "Den svaga kraften",
+    "felKommentar": "Den svaga kraften har ännu kortare räckvidd än den starka.",
+    "ratt": "Den elektromagnetiska kraften",
+    "rattKommentar": "Den starka och den svaga kraften når bara en bråkdel av en atomkärna. På 1 mm finns bara den elektriska kraften och gravitationen kvar, och den elektriska är mycket större."
+   }
+  ]
+ },
+ {
+  "bank": "Fy1",
+  "id": "6.782",
+  "toppandel": 0.5,
+  "par": [
+   {
+    "andel": 0.5,
+    "meningar": 0,
+    "fel": "Föremål A",
+    "felKommentar": "A har störst tyngd, men också störst lyftkraft, 2,0 N. Tyngden är 2,5 gånger lyftkraften.",
+    "ratt": "Föremål B",
+    "rattKommentar": "B tappar bara 0,5 N i vatten. Tyngden är 8 gånger lyftkraften, så B har störst densitet."
+   }
+  ]
+ },
+ {
+  "bank": "Ma1",
+  "id": "2.647",
+  "toppandel": 0.5,
+  "par": [
+   {
+    "andel": 0.5,
+    "meningar": 0,
+    "fel": "\\(L=160\\cdot(1/2)^t\\)",
+    "felKommentar": "Här halveras antalet varje timme. Då skulle det vara 40 platser kvar redan vid t = 2, men tabellen visar 80. Halveringen sker på två timmar.",
+    "ratt": "\\(L=160\\cdot(1/2)^{t/2}\\)",
+    "rattKommentar": "Antalet lediga platser halveras på varje tvåtimmarsperiod. Efter t timmar har det gått t/2 perioder, och vid t = 0 är det 160 platser."
+   }
+  ]
+ },
+ {
+  "bank": "Ma1",
+  "id": "7.799",
+  "toppandel": 0.5,
+  "par": [
+   {
+    "andel": 0.5,
+    "meningar": 0,
+    "fel": "1:200",
+    "felKommentar": "I skala 1:200 blir scenen 1 200/200 = 6 cm bred. Den får plats, men ritningen blir onödigt liten. En annan skala ger en större ritning som ändå får plats.",
+    "ratt": "1:80",
+    "rattKommentar": "I skala 1:80 blir scenen 1 200/80 = 15 cm bred, och det får plats på 16 cm. Det är den största ritningen bland de skalor som får plats."
+   },
+   {
+    "andel": 0.5,
+    "meningar": 0,
+    "fel": "1:50",
+    "felKommentar": "Skala 1:50 ger den största ritningen, men scenen blir då 1 200/50 = 24 cm bred. Det är mer än de 16 cm som finns på bladet.",
+    "ratt": "1:80",
+    "rattKommentar": "I skala 1:80 blir scenen 1 200/80 = 15 cm bred, och det får plats på 16 cm. Det är den största ritningen bland de skalor som får plats."
+   },
+   {
+    "andel": 0.5,
+    "meningar": 0,
+    "fel": "1:100",
+    "felKommentar": "I skala 1:100 blir scenen 12 cm bred och får plats. Men en skala med mindre tal efter kolonet ger en större ritning, och den får också plats på 16 cm.",
+    "ratt": "1:80",
+    "rattKommentar": "I skala 1:80 blir scenen 1 200/80 = 15 cm bred, och det får plats på 16 cm. Det är den största ritningen bland de skalor som får plats."
+   }
+  ]
+ },
+ {
+  "bank": "Ma1",
+  "id": "2.656",
+  "toppandel": 0.5,
+  "par": [
+   {
+    "andel": 0.5,
+    "meningar": 0,
+    "fel": "2,35 < m ≤ 2,45",
+    "felKommentar": "Gränserna har bytt plats. Pröva vad vågen visar för exakt 2,35 kg och för exakt 2,45 kg.",
+    "ratt": "2,35 ≤ m < 2,45",
+    "rattKommentar": "Exakt 2,35 kg avrundas uppåt till 2,4 och ska vara med. Exakt 2,45 kg avrundas uppåt till 2,5 och ska inte vara med."
+   }
+  ]
+ },
+ {
+  "bank": "Ma3c",
+  "id": "3.912",
+  "toppandel": 0.5,
+  "par": [
+   {
+    "andel": 0.5,
+    "meningar": 0,
+    "fel": "Klockan 05.00.",
+    "felKommentar": "Effekten är störst när t=5 , men t räknas i timmar efter klockan 07.00. t=5 betyder fem timmar efter 07.00, inte klockan 5.",
+    "ratt": "Klockan 12.00.",
+    "rattKommentar": "Termen 15(t-5)^2 är noll när t=5 , och då är effekten störst, 420 W. Fem timmar efter 07.00 är klockan 12.00."
+   },
+   {
+    "andel": 0.5,
+    "meningar": 0,
+    "fel": "Klockan 07.00.",
+    "felKommentar": "Klockan 07.00 motsvarar t=0 , som inte ens ingår i intervallet 1\\le t\\le9 . Effekten är störst när det som dras bort, 15(t-5)^2 , är noll.",
+    "ratt": "Klockan 12.00.",
+    "rattKommentar": "Termen 15(t-5)^2 är noll när t=5 , och då är effekten störst, 420 W. Fem timmar efter 07.00 är klockan 12.00."
+   }
+  ]
+ },
+ {
+  "bank": "Ma3c",
+  "id": "1.885",
+  "toppandel": 0.5,
+  "par": [
+   {
+    "andel": 0.5,
+    "meningar": 0,
+    "fel": "\\(x=0\\)",
+    "felKommentar": "Båda nämnarna och bråket som du dividerar med är skilda från noll.",
+    "ratt": "\\(x=3\\)",
+    "rattKommentar": "Bråket som du dividerar med blir noll, och division med noll är inte tillåten."
+   }
+  ]
+ }
+]
