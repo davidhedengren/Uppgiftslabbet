@@ -29,7 +29,7 @@ Avsnitt 7 i ARBETSINSTRUKTION (Luna/Sol/Astra) översätts så här: använd det
 
 ## Pågående: kvalitetslyft i sex faser (användarbeslut 2026-12-16)
 
-Ett stort jobb i båda tjänsterna efter användarens granskning: variantnyckel och kvalitetskontroll, svarsfält och mobilvy i Kunskapsgymmet, slumpning, pedagogisk återkoppling, redaktionell granskning och Uppgiftslabbets arbetsflöde. **Läs `agent/KVALITETSLYFT_2026-12-16.md` först**: den har bakgrund, ordning, arbetssätt, öppna frågor, lägestabell och logg. Uppdatera lägestabellen och loggen sist i varje session, så att nästa session kan fortsätta där du slutade.
+Ett stort jobb i båda tjänsterna efter användarens granskning: variantnyckel och kvalitetskontroll, svarsfält och mobilvy i Kunskapsgymmet, slumpning, pedagogisk återkoppling, redaktionell granskning och Uppgiftslabbets arbetsflöde. **Läs `agent/KVALITETSLYFT_2026-12-16.md` först**: den har bakgrund, ordning, arbetssätt, öppna frågor, lägestabell och logg. Uppdatera lägestabellen och loggen sist i varje session, så att nästa session kan fortsätta där du slutade. Fält som styr hur ett kort visas i Kunskapsgymmet (kedjor, fristående delar, `kgInstruktion`, svarsfält) står samlade i `agent/KG_SPECIALFLAGGOR.md`; lägg till nya fält där.
 
 ## Pågående: språkomskrivning av alla uppgiftstexter (användarbeslut 2026-11-17)
 
