@@ -129,6 +129,21 @@ eller en tydlig del av den och avslutar med commit, push och uppdaterad lägesta
 - Avsluta sessionen med att uppdatera **lägestabellen** och **loggen** nedan, och skriv vad nästa steg är. Rapportera
   kort på svenska till användaren, med exempel på före och efter.
 
+## Parallella sessioner
+
+Användaren kan köra flera sessioner samtidigt, även med andra AI-verktyg (som läser `AGENTS.md`). För att de inte ska
+skriva över varandra:
+
+- **Markera fasen innan du börjar.** Skriv ”pågår (datum, verktyg/modell)” i lägestabellens Läge-kolumn, committa och
+  pusha direkt. Ta inte en fas, eller samma bank och område, som redan står som pågående.
+- Faser som rör olika filer kan gå samtidigt: fas 1 (`tools/`, nya filer) med fas 2 (Kunskapsgymmets `index.html`),
+  och fas 4 och 5 i **olika banker**. Två sessioner får inte ändra samma bankfil eller samma `index.html` samtidigt.
+  Fas 3 bygger på fas 1 och väntar tills den är klar.
+- `git pull --rebase` precis före varje commit. Vid konflikt: behåll båda sidornas ändringar, kontrollera bankfilen
+  med `json.loads` och kör testerna igen. Ingen force push.
+- `BANK_VERSION` i Kunskapsgymmet och lägestabellen här är vanliga konfliktställen: ta den senaste versionen och lägg
+  till din ändring.
+
 ## Öppna frågor till användaren
 
 Ställ dem när fasen kräver svaret, och skriv in svaret här med datum.

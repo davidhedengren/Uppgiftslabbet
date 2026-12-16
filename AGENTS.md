@@ -2,6 +2,9 @@
 
 Läs `agent/ARBETSINSTRUKTION.md` och dess kompletterande regler före arbete.
 
+Läs också `CLAUDE.md`: dess regler gäller alla AI-agenter i repot, inte bara Claude. Pågående stort arbete: kvalitetslyftet i
+`agent/KVALITETSLYFT_2026-12-16.md` (bakgrund, faser, arbetssätt, lägestabell och logg). Läs det innan du arbetar med det.
+
 Vid bankgranskning eller ändring av självrättning:
 
 1. Läs `agent/FELMONSTER_OCH_BESLUT.md`.
