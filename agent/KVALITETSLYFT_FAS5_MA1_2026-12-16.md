@@ -546,3 +546,30 @@ Kontroller:
   skärmbilder: 4.41, 4.122 a och 4.424–4.427 (figur mot facit).
 - Validatorn: inga fynd i området, INFO i Ma1 165 → 164 och WARN 55 → 54. Tester som läser Ma1-banken: samma
   resultat före och efter.
+
+## Arcusfunktioner: bestämma vinklar (2026-12-17)
+
+Skript: `tools/bygg-fas5-ma1-arcusfunktioner-2026-12-17.py`, alla 46 uppgifter.
+
+Brister och åtgärder:
+- Facit var en rad med ”v = tan⁻¹(…)”. Nu följer alla FACITMALL. Rubriken säger vilka sidor som är kända sett från
+  vinkeln och visar kvoten, till exempel ”Höjden ligger mitt emot vinkeln och längden ligger intill:
+  \(\tan v=\frac{0{,}9}{6}\)”. Därefter kommer ett steg med arcusfunktionen och en svarsrad.
+- Figurserien 4.436–4.442 hade samma fråga och ledtråd. Nu har de olika frågor och ledtrådar som pekar på just den
+  figuren. I 4.442 stod 12 cm i figuren men facit räknade med 8 cm. Etiketten är nu 8 cm, så att svaret 32,0° stämmer.
+- Orealistiska eller upprepade sammanhang:
+  - 4.03 var en ramp med 35° och är nu en trappa (text och figur).
+  - 4.57 är en rulltrappa med 30°.
+  - 4.37 var en garderob som tippas (230 cm och 3,2 cm) och är nu en bokhylla med 210 cm och 2,5 cm.
+  - 4.178 hade samma kvot som en annan uppgift och har nu \(\cos v=\frac{7}{10}\) (45,6°).
+- 4.58 frågar efter vinkel, lutning i procent och vinkel, och svarsenheterna är nu °, % och °.
+- Svaren är exakta värden med `tolerans` 1e-9 och formatet `numeriskt` med enheten ° i stället för `grader`, som
+  inte godtog korrekt avrundning. 4.37 a (cirka 0,68°) har toleransen 0,05, eftersom självrättningen annars underkänner
+  ”0,7”. Undantag: 4.800–4.809 behåller sina avrundade svar och toleransen 0,05, eftersom `ma1-omgang-f-2026-10-24.test.js`
+  låser dem. Där ändras bara text, ledtråd och facit.
+
+Kontroller:
+- `kg-sjalvrattning-kontroll.cjs` på alla 46 uppgifter och deras delkort: 0 fel, även efter undantaget för 4.800–4.809.
+- Mobil och dator med lösning: inga för breda rader. Genomlästa skärmbilder: 4.03, 4.37 och 4.442 (figur mot facit).
+- Validatorn: inga fynd i området, Ma1-raden oförändrad (5320 | 0 | 53 | 164). Tester som läser Ma1-banken: samma
+  resultat före och efter.

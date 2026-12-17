@@ -415,3 +415,26 @@ test('sinus_cosinus_tangens: steglistor, inga mallserier, nya sammanhang och exa
   // Delkort b ger x ≈ 56,3, som ger 62,5. Toleransen godtar både 62,5 och 62,6.
   assert.ok(id('4.13').tolerans[1] >= 0.1);
 });
+
+test('arcusfunktioner: inga mallfacit med (…), varierade figurfrågor, färre 36,9° och exakta vinklar', () => {
+  const deg = x => x * 180 / Math.PI;
+  const omr = bank.filter(q => q.omr === 'arcusfunktioner');
+  for (const q of omr) {
+    assert.match(q.s, /facit-steglista/, q.id);
+    assert.doesNotMatch(q.s, /\\ldots|Steg 1:|Metod:/, q.id);
+    for (const d of q.spelDelar || []) assert.doesNotMatch(d.s, /Metod:/, q.id);
+    assert.ok(!(Array.isArray(q.svarFormat) ? q.svarFormat : [q.svarFormat]).some(f => f === 'grader' || f === 'procent'), q.id);
+  }
+  const fig = ['4.436', '4.437', '4.438', '4.439', '4.440', '4.441', '4.442'];
+  assert.equal(new Set(fig.map(x => text(id(x).t))).size, fig.length);
+  assert.equal(new Set(fig.map(x => text(id(x).ledtrad))).size, fig.length);
+  const nara = (x, v) => assert.ok(Math.abs(Number(id(x).rättSvar) - v) < 1e-9 && id(x).tolerans <= 1e-9, x);
+  nara('4.442', deg(Math.atan(5 / 8))); nara('4.57', 30); nara('4.178', deg(Math.acos(0.7)));
+  nara('4.571', deg(Math.atan(1 / Math.sqrt(2)))); nara('4.117', deg(Math.atan(7 / 11)));
+  const runt369 = omr.filter(q => !Array.isArray(q.rättSvar) && Math.abs(Number(q.rättSvar) - 36.87) < 0.05).map(q => q.id);
+  assert.ok(runt369.length <= 2, runt369.join(', '));
+  // 4.37 var samma skåp som 4.65 i strackor_vinklar och är nu en bokhylla.
+  assert.match(text(id('4.37').t), /210 cm hög bokhylla/);
+  assert.doesNotMatch(id('4.37').t, /garderob|3,2 cm/);
+  assert.deepEqual(Array.from(id('4.58').svarEnhet), ['°', '%', '°']);
+});
