@@ -1080,3 +1080,29 @@ test('yrkesformler: rubriker, hela formler, inga avrundningskrav och exakta svar
   nara(id('7.793').rättSvar, 3100 / 230); nara(id('7.795').rättSvar[1], 1.875);
   assert.equal(id('7.88').alternativ.findIndex(a => a.ratt), 0);
 });
+
+test('yrkesverktyg: hela delkort, egna rubriker och ledtrådar, exakta svar', () => {
+  const omr = bank.filter(q => q.omr === 'yrkesverktyg');
+  assert.equal(omr.length, 38);
+  for (const q of omr) {
+    for (const s of [q.s, ...(q.spelDelar || []).map(d => d.s || '')]) {
+      assert.ok((s.match(/<li>/g) || []).length > 0, q.id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/class="facit-rubrik"/g) || []).length, q.id);
+      assert.doesNotMatch(s, /Antal gånger pris per styck|Läs av instrumentet och räkna om|titta på första siffran/, q.id);
+    }
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      assert.match(text(d.t).trim(), /^[A-ZÅÄÖ]/, q.id);
+      assert.doesNotMatch(text(d.t), /Svara i |med två decimaler/, q.id);
+    }
+    for (const d of q.spelDelar || []) assert.ok(new Set(q.spelDelar.map(x => text(x.ledtrad))).size === q.spelDelar.length, q.id);
+    for (const a of q.alternativ || []) if (!a.ratt) assert.ok(a.kommentar && a.kommentar.length > 10, q.id);
+  }
+  const lt = ['7.519', '7.520', '7.521', '7.522'].map(x => text(id(x).ledtrad));
+  assert.equal(new Set(lt).size, 4);
+  assert.notEqual(text(id('7.519').t), text(id('7.197').t));
+  assert.ok(id('7.519').alternativ.find(a => a.ratt).txt === 'Vinkelhake');
+  for (const x of ['7.24', '7.113', '7.115']) assert.match(text(id(x).spelDelar.find(d => /A\./.test(text(d.t))).t), /A\..*B\..*C\..*D\./, x);
+  assert.equal(id('7.34').tolerans, 1e-9);
+  nara(id('7.518').rättSvar, 4.236 * 3.118); nara(id('7.542').rättSvar, 341); nara(id('7.201').rättSvar, 132);
+  assert.deepEqual(id('7.113').spelDelar.map(d => d.miniräknare), [undefined, false, false]);
+});

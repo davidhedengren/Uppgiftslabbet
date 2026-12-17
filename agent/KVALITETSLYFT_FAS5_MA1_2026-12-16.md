@@ -1579,3 +1579,31 @@ Kontroller:
 - Tester som läser Ma1-banken: samma resultat som före ändringen, utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
 
 Nästa: `yrkesverktyg`.
+
+## `yrkesverktyg` (Verktyg och hjälpmedel i yrkeslivet, 38 uppgifter) – 2026-12-17
+
+Byggskript: `tools/bygg-fas5-ma1-yrkesverktyg-2026-12-17.py`. Alla 38 uppgifter är ändrade. Därmed är hela kapitel 7 klart.
+
+- Delkorten 7.24 c, 7.113 c och 7.115 a började mitt i ett ord, eftersom inledningen och svarsalternativen var
+  avklippta. Nu är inledning och alternativ A–D hela, och delarna i 7.24, 7.113 och 7.115 har egna ledtrådar och
+  mellanresultat.
+- Mallrubrikerna ”Antal gånger pris per styck” (7.198, 7.517), ”Läs av instrumentet och räkna om till den enhet som
+  efterfrågas” (7.509, 7.510, 7.512, 7.513) och den långa avrundningsregeln (7.34, 7.508) är ersatta. 7.24, 7.91,
+  7.112, 7.113, 7.115, 7.117, 7.118, 7.121, 7.194–7.197, 7.201, 7.519, 7.521, 7.522, 7.530 och 7.542 saknade rubriker.
+- 7.519–7.522 delade ledtråden ”Vilket instrument har rätt mätområde …”, också kalkylfrågan 7.522. Den hade dessutom
+  två likadana kommentarer och en otydlig jämförelse med en fotbollsplan.
+- ”Svara i mm.” (7.517) och ”med två decimaler” (7.518) är borttagna. 7.518 lagras exakt. 7.34 hade toleransen 0,01
+  och godtog därför 2,43 och 2,45 som avrundning av 2,438. Nu är svaret exakt 2,44 kg.
+- Nya sammanhang där korten liknade varandra: 7.519 frågar nu om en vinkelhake (var samma skjutmåttsfråga som 7.197),
+  och maskinerna 7.198–7.201 är en bagerimaskin, en packmaskin, en montör och en CNC-fräs.
+- Låsta värden behålls: verktygsflaggorna i 7.112 och 7.113 (`ma1-verktyg-2026-10-15`). Validatorns varning för
+  dollartecken gäller cellreferenserna `$H$1` i 7.118 och 7.119. Den fanns före ändringen, och tecknen visas rätt.
+
+Kontroller:
+- `kg-fler.cjs` på alla 38 uppgifter (46 kort): inga verkliga fel. KG godtar 25 för 25,04 mm, vilket är korrekt avrundat.
+- Mobil och dator med lösning (42 kort): en bred summa i 7.113 a delades upp, sedan inga breda rader. Genomlästa
+  skärmbilder: 7.119, 7.24c.
+- Validatorn: inga nya fynd (51 och 139).
+- Tester som läser Ma1-banken: samma resultat som före ändringen, utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
+
+Nästa: kapitel 0, `tal_rakneordning`.
