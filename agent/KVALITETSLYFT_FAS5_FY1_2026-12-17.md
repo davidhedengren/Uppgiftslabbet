@@ -159,4 +159,32 @@ Alla 256 kort i `kopplingar` är genomlästa: inre resistans, effekt och energi 
 - 8.592: en lampa för 24 V i serie med 550 Ω krävde en källa på 93 V. Nu är resistorn 56 Ω, och spänningen över den är 7,0 V.
 - Testerna `fysik1-enkla-kopplingar-2026-10-22` och `fysik1-eleffekt-facit-2026-11-04` följer de nya talen. I den senare finns en annans ändring som inte är committad, och bara de två raderna för korten är med i commiten.
 
-Kapitel 8 är genomläst. Nästa: kapitel 9.
+Kapitel 8 är genomläst.
+
+## Kapitel 9 (17 december, Claude Code/Opus 5.5)
+
+Alla 809 kort i kapitel 9 är genomlästa: aktivitet, strålning och materia, stråldoser, medicinska metoder, kärnreaktioner, sönderfall, fission, nuklider, fusion, standardmodellen, de fyra krafterna och elektromagnetisk strålning. Språket och sammanhangen var redan bra. Ändringarna är gjorda med `tools/sprak/omskr/fy1_kap9_2026-12-17.py`:
+
+- 9.150: den totala aktiviteten 227,44 Bq var vald så att svaret blev exakt 500 Bq. Nu är den 230 Bq, och svaret blir cirka 508 Bq. Toleransen är fortfarande 12,5 Bq.
+- 9.171: mätvärdet 8,16 µSv/h var valt så att svaret blev exakt 3,50 m. Nu är det 8,2 µSv/h, och svaret blir 3,49 m.
+- 9.25, 9.416, 9.905 och 9.908: ”väger” om massa i u eller om en massminskning har bytts mot ”har massan” eller ”har mindre massa”.
+- Testerna `fysik1-aktivitet` och `fysik1-straldoser` följer de nya talen.
+
+## Kapitel 2 och 3 (17 december, Claude Code/Opus 5.5)
+
+Alla 1047 kort i kapitel 2 och 3 är genomlästa: enheter, mätnoggrannhet, medelhastighet, densitet, konstant acceleration, acceleration, vektorer och s-t-, v-t- och a-t-diagram. Talen och sammanhangen var redan bra, även de givna värdena med många decimaler (till exempel 23,32 ms i 2.312), som är mätvärden. Ändringarna är gjorda med `tools/sprak/omskr/fy1_kap2_3_2026-12-17.py`, 20 kort:
+
+- 14 kort i densitet skrev ”väger” om massa, till exempel ”Med 200 cm³ vätska i väger den 330 g” (2.328) och ”Då väger kopparn 820 − x gram” (2.200). Nu står det ”har den massan 330 g” och ”Då är kopparns massa 820 − x gram”. ”Väger” om att väga något på en våg står kvar (2.103, 2.353, 2.354, 2.405), och 2.98 är ett citat.
+- 3.410, 3.454, 3.742 och 3.810: ”Den streckade linjen är tangent till kurvan …” → ”Tangenten till kurvan … är streckad.”
+- 3.242 och 3.268 hade samma text som 3.240 och 3.265, ”Diagrammet visar ett föremåls läge …”. Nu är det en radiostyrd bil och en cyklist.
+
+Hela Fy1 är genomläst i fas 5, och alla 56 områden är med i KLARA i `tools/sprak-toppklass-2026-12-16.test.js`.
+
+## Dubbletterna i arbete och gaslagen (17 december, Claude Code/Opus 5.5)
+
+Användaren beslutade ”kör förslagen” för `granskning/2026-12-16/fas5/fy1-arbete-dubbletter.md` och `fy1-gaslagen-dubbletter.md`. Ändringarna är gjorda med `tools/sprak/omskr/fy1_dubbletter_2026-12-17.py`, 22 kort med nya tal, nya facit och nya svar:
+
+- arbete: 5.520 b (lastbil, 6,5 kN under 40 m), 5.522 (träd 600 kg, μ 0,55, 0,90 MJ), 5.524 (cyklist 92 kg i 9,0 m/s och bil 1,6 ton i 25 m/s), 5.525 b (bergsklättrare 62,0 kg med 8,0 kg utrustning, 45,0 m), 5.526 b (μ 0,35), 5.529 b (75 N under 3,4 m, fortfarande ett halvsteg) och 5.533 (puck 0,17 kg i 20 m/s, μ 0,050).
+- gaslagen: 6.513 a, 6.515, 6.517 (trycket ökar med 50 %), 6.520 (glasburk i en varm bil), 6.522, 6.523 (neon), 6.524, 6.526 (kub med sidan 30 cm), 6.529, 6.533, 6.537 (12,0 liter, 20,0 MPa, 5,0 m och 15 m), 6.542 (syrgas och helium), 6.545 b, 6.547 a och b (klassrum och gasmoln mellan stjärnorna) och 6.548 a. `rättSvar273` och `svarTabell` (vanliga värden på R och k) är omräknade.
+- 6.541 står kvar, eftersom talen redan skilde sig från 6.198. De sju par i arbete som förslaget behöll står kvar.
+- Testerna `fysik1-arbete`, `felrapporter-2026-10-11-1902`, `fysik1-gaslagen` och `fysik1-temperatur` följer de nya talen. Halvstegsfallet för 5.533 är borttaget, eftersom det nya svaret inte är ett halvsteg.
