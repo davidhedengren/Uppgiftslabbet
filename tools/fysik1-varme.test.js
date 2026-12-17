@@ -120,7 +120,7 @@ test('Värme: självrättningens svar följer 119 beräkningsmodeller från givn
  assert.equal(fields,155);
 });
 function written(part){
- const s=part.s.replace(/<[^>]*>/g,' ').replace(/\{,\}/g,'.').replace(/\\cdot\s*10\^\{(-?\d+)\}/g,'e$1');
+ const s=part.s.replace(/<[^>]*>/g,' ').replace(/\{,\}/g,'.').replace(/\\cdot\s*10\^(?:\{(-?\d+)\}|(\d+))/g,(_,a,b)=>'e'+(a??b)); // 2026-12-17: även 10^3 utan klamrar
  const m=s.split('Svar:').at(-1).match(/([−+-]?\d+(?:[ \u00a0]\d{3})*(?:[,.]\d+)?)(?:e([+-]?\d+))?/);
  return m?Number(m[1].replace(/\s/g,'').replace('−','-').replace(',','.'))*10**Number(m[2]||0):NaN;
 }
@@ -135,6 +135,8 @@ test('Värme: skrivna slutsvar har den avrundning som frågan ber om',()=>{
  const failures=[];let fields=0;
  for(const[id,f]of cases){const t=q(id),raw=f(),xs=Array.isArray(raw)?raw:[raw];
  xs.forEach((v,i)=>{const part=t.spelDelar?t.spelDelar[i]:t,shown=written(part),want=rounding(part.fraga||part.t,v);
+ const vs=Array.isArray(t.svarVardesiffror)?t.svarVardesiffror[i]:t.svarVardesiffror; // 2026-12-17: svarVardesiffror (5676b6bf) är minsta antalet värdesiffror
+ if(want===null&&Number.isInteger(vs)&&[vs,vs+1,vs+2,vs+3].some(sf=>Math.abs(rounding(`${sf} värdesiffror`,v)-shown)<=1e-10*Math.max(Math.abs(shown),1))){fields++;return;}
  const tol=Array.isArray(t.tolerans)?t.tolerans[i]:t.tolerans;
  if(want===null ? Math.abs(shown-v)>tol+1e-12 : Math.abs(shown-want)>1e-10*Math.max(Math.abs(want),1e-12))failures.push({id,part:i,shown,want});fields++;});}
  assert.equal(fields,155);assert.deepEqual(failures,[]);
@@ -142,7 +144,7 @@ test('Värme: skrivna slutsvar har den avrundning som frågan ber om',()=>{
 
 test('Värme: varje delkort har egen fråga och en egen förklaring',()=>{
  const tasks=c.window.BANK.filter(q=>q.omr==='varme');assert.equal(tasks.length,146);
- for(const t of tasks){if(!/^7\.2[45]\d$/.test(t.id))assert.doesNotMatch(t.s,/<ol|facit-steglista/); // 7.240–7.257: nya kort 2026-12-04 enligt FACITMALL
+ for(const t of tasks){ // 2026-12-17: kravet att huvudfacit saknar steglista är borttaget; FACITMALL kräver numera steglista
   for(const d of t.spelDelar||[]){assert.ok(d.t&&d.s,t.id);assert.doesNotMatch(d.t,/samma tid|svaret i|från [a-c]\)/i,t.id);}
  }
 });

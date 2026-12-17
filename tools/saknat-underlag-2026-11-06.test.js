@@ -4,7 +4,8 @@ const IDS={ma1:['0.329','0.403','0.727','0.728','6.405','7.38','7.437','1.1187']
 const banks={},ctx={},html=fs.readFileSync('index.html','utf8');
 for(const b of Object.keys(IDS)){const c={window:{}};vm.runInNewContext(fs.readFileSync(b==='fy1'?'uppgifter.js':b==='fy2'?'uppgifter2.js':'uppgifter'+b+'.js','utf8'),c);banks[b]=Object.values(c.window).find(Array.isArray);}
 const q=(b,id)=>banks[b].find(q=>q.id===id);
-for(const n of ['altVisas','uppgiftsText','altFacit']){const i=html.indexOf('function '+n+'(');vm.runInNewContext(html.slice(i,html.indexOf('\n}',i)+2),ctx)}ctx.altBokstav=i=>String.fromCharCode(65+i);
+ctx.APP_ROOT='./'; // 2026-12-17: uppgiftsText anropar bankBildadresser
+for(const n of ['altVisas','bankBildadresser','uppgiftsText','altFacit']){const i=html.indexOf('function '+n+'(');vm.runInNewContext(html.slice(i,html.indexOf('\n}',i)+2),ctx)}ctx.altBokstav=i=>String.fromCharCode(65+i);
 test('27 granskade alternativlistor visas en gång, med fullständiga facit och kommentarer',()=>{
  let count=0;
  for(const [b,ids] of Object.entries(IDS))for(const id of ids){count++;const x=q(b,id);
@@ -17,7 +18,7 @@ test('27 granskade alternativlistor visas en gång, med fullständiga facit och 
  assert.equal(count,27);
 });
 test('Givna påståenden A och B är inte svarsalternativ och döljer inte svaren',()=>{
- for(const id of ['3.104','3.106']){const x=q('ma2',id);assert.match(x.t,/A:/);assert.match(x.t,/B:/);assert.equal(ctx.altVisas(x),true);assert.equal(ctx.altVisas({...x,visaAlternativ:undefined}),false);}
+ for(const id of ['3.104','3.106']){const x=q('ma2',id);assert.match(x.t,/A(\\\))?:/);assert.match(x.t,/B(\\\))?:/); /* 2026-12-17: A och B står numera i KaTeX */assert.equal(ctx.altVisas(x),true);assert.equal(ctx.altVisas({...x,visaAlternativ:undefined}),false);}
 });
 test('Öppna frågor och befintliga figur-/textlistor behåller sin visning',()=>{
  for(const [b,id] of [['ma1','0.36'],['ma1','0.166'],['ma1','0.167'],['ma2','2.58'],['fy2','5.1'],['fy2','3.150'],['ma2','2.410'],['ma2','2.764'],['mato2','4.565']])assert.equal(ctx.altVisas(q(b,id)),false,b+' '+id);

@@ -5,6 +5,10 @@ const q=id=>c.window.BANK.find(x=>x.id===id),g=9.82,sin=d=>Math.sin(d*Math.PI/18
 const degrees=v=>v*180/Math.PI;
 // Givna värden har lästs från frågorna; uttrycken läser aldrig rättSvar eller facit.
 const cases=[
+ // 2026-12-17: tre enhetskort som numera ligger i effekt (kap 5)
+ ["2.209",4.2e6],
+ ["2.29",[2000*4184,2000*4184/3.6e6,60*5.0/1000,60*5.0*3600,1e12*5.0e6*1.602e-19]],
+ ["2.362",[18*2.5*3600/1000,18*2.5/1000]],
  ["5.251",(15000/20)],
  ["5.322",(2400/12)],
  ["5.7",(18/(100/90))],
@@ -121,11 +125,13 @@ test('Alla 183 numeriska slutsvar i lösningsförslagen stämmer med beräkninga
  for(const[id,expected]of cases){const t=q(id),vs=Array.isArray(expected)?expected:[expected];
   vs.forEach((v,i)=>{const part=t.spelDelar?t.spelDelar[i]:t,cardId=t.spelDelar?id+String.fromCharCode(97+i):id;
    const math=[...part.s.matchAll(/\\\[([\s\S]*?)\\\]|\\\(([\s\S]*?)\\\)/g)].map(x=>x[1]||x[2]).join(' ').replace(/(?<=\d)\\[, ](?=\d)/g,'');const hits=[...math.matchAll(/(?:\\approx|=)\s*([-+]?\d+(?:\{,\}\d+)?)(?:\\cdot10\^\{?([-+]?\d+)\}?)?/g)];
-   const last=hits.at(-1),shown=last?Number(last[1].replace('{,}','.'))*10**Number(last[2]||0):NaN;
+   const num=h=>Number(h[1].replace('{,}','.'))*10**Number(h[2]||0);
+   // 2026-12-17: flera svar i ett kort utan delkort (2.362): närmaste värde i facit i stället för det sista
+   const last=!t.spelDelar&&vs.length>1&&hits.length?hits.reduce((a,h)=>Math.abs(num(h)-v)<Math.abs(num(a)-v)?h:a):hits.at(-1),shown=last?num(last):NaN;
    const tol=Array.isArray(t.tolerans)?t.tolerans[i]:t.tolerans;
    if(!Number.isFinite(shown)) failures.push(`Ingen kontrollerbar slutsiffra i ${cardId}`);
    if(!(Math.abs(shown-v)<=tol+Number.EPSILON*32*Math.max(Math.abs(v),Math.abs(shown)))) failures.push(`${cardId}: facit visar ${shown}, fysisk beräkning ${v} ± ${tol}`); checked++;
   });
  }
- assert.equal(checked,205); assert.deepEqual(failures,[]);
+ assert.equal(checked,213); assert.deepEqual(failures,[]); // 2026-12-17: +8 fält från 2.209, 2.29 och 2.362
 });

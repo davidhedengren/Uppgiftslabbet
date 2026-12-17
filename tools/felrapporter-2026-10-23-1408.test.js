@@ -12,7 +12,8 @@ test('Påståendena rättas som verkliga alternativ, utan motstridigt bokstavsfa
 });
 test('Påståendena följer med till Uppgiftslabbets skärm- och exportunderlag',()=>{
  const source=fs.readFileSync(path.join(root,'index.html'),'utf8'),c={};
- for(const name of ['altVisas','uppgiftsText','altFacit']){const i=source.indexOf('function '+name+'(');vm.runInNewContext(source.slice(i,source.indexOf('\n}',i)+2),c);}
+ c.APP_ROOT='./'; // 2026-12-17: uppgiftsText anropar bankBildadresser
+ for(const name of ['altVisas','bankBildadresser','uppgiftsText','altFacit']){const i=source.indexOf('function '+name+'(');vm.runInNewContext(source.slice(i,source.indexOf('\n}',i)+2),c);}
  c.altBokstav=i=>String.fromCharCode(65+i);
  for(const id of ['3.27','3.72']){const q=get(ma,id),text=c.uppgiftsText(q);assert.equal((text.match(/class="ul-alt"/g)||[]).length,4);for(const a of q.alternativ)assert.ok(text.includes(a.txt));for(const a of q.alternativ.filter(a=>a.ratt))assert.ok(c.altFacit(q).includes(a.txt));}
  // Ett numeriskt kort med gamla, oanvända alternativ ska förbli numeriskt.

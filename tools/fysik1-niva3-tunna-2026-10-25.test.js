@@ -15,7 +15,8 @@ test('Inga naturkonstanter i frågor eller ledtrådar',()=>{
   assert.equal(get('9.539').tolerans,1);
 });
 for(const [omr,ids] of Object.entries(OMR))test(`${omr}: ${ids.length} nivå 3-kort med facitkraven uppfyllda`,()=>{
-  for(const id of ids){const t=get(id);assert.equal(t.omr,omr,id);assert.equal(t.traningsniva,3,id);assert.equal(t.niva,'C',id);assert.equal(t.poang,'(0/1/0)',id);assert.equal(t.spel,true,id);
+  for(const id of ids){const t=get(id);if(id==='2.362'&&t.omr==='effekt')continue; // 2026-12-17: 2.362 (effekt och energi) ligger numera i effekt
+    assert.equal(t.omr,omr,id);assert.equal(t.traningsniva,3,id);assert.equal(t.niva,'C',id);assert.equal(t.poang,'(0/1/0)',id);assert.equal(t.spel,true,id);
     assert.match(t.s,/class="facit-metod"|class="facit-steglista"/,id)/* facitmallen 2026-11-04 */;assert.match(t.s,/class="facit-svar"/,id);assert.ok(String(t.ledtrad).replace(/<[^>]+>/g,'').trim().length>=15,id);
     for(const m of (t.t+t.s+t.ledtrad).matchAll(/\\\(([\s\S]*?)\\\)|\\\[([\s\S]*?)\\\]/g))assert.doesNotMatch(m[1]??m[2],/[<>]/,id);
     if(t.svarstyp==='alternativ'){assert.equal(t.alternativ.filter(a=>a.ratt).length,1,id);assert.ok(!t.alternativ[0].ratt,id);for(const a of t.alternativ)if(!a.ratt)assert.ok(a.kommentar,id);}

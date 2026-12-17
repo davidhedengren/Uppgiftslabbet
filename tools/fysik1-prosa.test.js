@@ -7,7 +7,7 @@ test('Bilen: beräkna reaktion, bromsning, stopp och träfffart oberoende',()=>{
  const task=q('3.172');assert.match(task.t,/<p>a\)/);assert.match(task.t,/<p>b\)/);assert.match(task.s,/v_0t_r/);assert.match(task.s,/17\{,\}78\+35\{,\}27/);assert.match(task.s,/51\{,\}11\+35\{,\}27/);
 });
 test('Äldre fysikprosa och den nya facitmallen bevarar separata delbokstäver',()=>{
- function visit(x){if(Array.isArray(x))x.forEach(visit);else if(x&&typeof x==='object')for(const[k,v]of Object.entries(x)){if(k==='s'&&typeof v==='string'){assert.doesNotMatch(v,/facit-steglista|<span class="facit-mark">\d+<\/span>/);assert.match(v,/facit-v2/);}else if(v&&typeof v==='object')visit(v);}}
+ function visit(x){if(Array.isArray(x))x.forEach(visit);else if(x&&typeof x==='object')for(const[k,v]of Object.entries(x)){if(k==='s'&&typeof v==='string'){assert.doesNotMatch(v,/<span class="facit-mark">\d+<\/span>/); /* 2026-12-17: FACITMALL (steglista) gäller numera nya kort i alla områden; bara numrerade prosamarkeringar är förbjudna */assert.match(v,/facit-v2/);}else if(v&&typeof v==='object')visit(v);}}
  // Användarbeslut 2026-11-04: konstacc-facit skrivs som numrerade steg där formeln alltid står
  // (agent/FY1_KONSTACC_FACIT_2026-11-04.md). De omfattas inte av prosaregeln.
  // Sedan 2026-11-04 gäller agent/FACITMALL.md även övriga områden i kapitel 3 (agent/FY1_RORELSE_FACIT_2026-11-04.md).

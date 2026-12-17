@@ -35,7 +35,7 @@ test('Facit räknas om',()=>{
 });
 
 test('Inga identiska facit inom områdena',()=>{
-  const v=x=>JSON.stringify(x.rättSvar);
+  const v=x=>JSON.stringify([x.rättSvar,x.svarEnhet||'']); // 2026-12-17: 12 mA och 12 V är olika svar (8.689/8.986, 8.684/8.984)
   for(const id of NYA){const t=get(id);if(t.rättSvar==null)continue;
     const krock=B.filter(w=>w.omr===t.omr&&w.id!==id&&w.rättSvar!=null&&v(w)===v(t)).map(w=>w.id);assert.deepEqual(krock,[],`${id}: ${krock}`);}
 });

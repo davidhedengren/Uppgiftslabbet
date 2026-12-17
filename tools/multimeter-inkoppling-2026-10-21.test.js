@@ -9,7 +9,7 @@ test('Inkoppling kräver både rätt kopplingssätt och rätt komponent eller gr
   assert.ok(p.alternativ.some(a=>/serie/i.test(a.txt)),id);assert.ok(p.alternativ.some(a=>/parallellt/i.test(a.txt)),id);
   assert.ok(p.alternativ.every(a=>a.kommentar),id);
   assert.ok(!/ska.*bryta|ska ledningen brytas|Vid vilken markering/i.test(text),id);
-  assert.match(text,/Hur ska multimetern kopplas/);assert.equal(p.traningsniva,2,id);
+  assert.match(text,/(Hur|Var)[^.?]*multimetern[^.?]*\?/); /* 2026-12-17: varierade formuleringar sedan språkpasset 2026-11-17 */assert.equal(p.traningsniva,2,id);
  }
  for(const id of ['8.542','8.545','8.552','8.553']){
   const p=q(id);assert.match(p.alternativ.find(a=>a.ratt).txt,/^I serie/);

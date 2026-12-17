@@ -52,7 +52,7 @@ test('Nivåer enligt lärarens rapporter',()=>{
 test('fy1-texter: precision, frågor och självbärande delkort',()=>{
   assert.doesNotMatch(JSON.stringify(hitta(fy1,'5.95')),/Avrunda/);
   const p=hitta(fy1,'5.117');assert.match(p.t,/0,12 s\?/);assert.match(p.t,/0,020 s\?/);
-  for(const e of 'ab')assert.match(del(p,e).t,/under inbromsningen/);
+  for(const e of 'ab'){assert.match(del(p,e).t,/inbromsningen tar/);assert.doesNotMatch(del(p,e).t,/två fall/);} // 2026-12-17: ny ordalydelse
   const f=hitta(fy1,'5.97');assert.match(del(f,'a').t,/energi är lagrad/);assert.doesNotMatch(f.t,/från början/);
   const b=hitta(fy1,'5.382');assert.match(del(b,'b').t,/13 m\/s/);assert.match(del(b,'b').t,/650 N/);
   assert.equal((b.t.match(/18 m\/s/g)||[]).length,1);
