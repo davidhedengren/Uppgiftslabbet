@@ -8,8 +8,8 @@ const cells=n=>[...get(n).t.matchAll(/<td>(.*?)<\/td>/g)].map(m=>m[1]);
 const bars=n=>tags(n,'rect','stat-bar');
 test('Femton nya uppgifter har rätt kurs, område, hjälpmedel och entydiga kontrakt',()=>{
  for(let n=307;n<=321;n++){
-  const q=get(n);assert.ok(q,n);assert.deepEqual(plain(q.kurs),['2a','2b','2c']);assert.equal(q.kap,4);assert.ok(c.window.OMRMA2[4][q.omr]);assert.ok(q.familj);assert.ok(q.t&&q.s&&q.ledtrad);assert.equal(typeof q.miniräknare,'boolean');assert.equal(q.geogebra,false);assert.equal(q.spel,true);assert.notEqual(q.rättSvar,null);assert.equal(q.traningsniva>=3?'C':'E',q.niva);
-  if(q.svarstyp==='alternativ'){assert.equal(q.alternativ.filter(a=>a.ratt).length,1);assert.match(q.t,/Välj ett alternativ/);assert.equal(q.rättSvar,q.alternativ.find(a=>a.ratt).txt);}
+  const q=get(n);assert.ok(q,n);assert.deepEqual(plain(q.kurs),['2a','2b','2c']);assert.equal(q.kap,4);assert.ok(c.window.OMRMA2[4][q.omr]);assert.ok(q.familj);assert.ok(q.t&&q.s&&q.ledtrad);assert.equal(typeof q.miniräknare,'boolean');assert.equal(q.geogebra,/GeoGebra/.test(q.s)); /* 2026-12-17: GeoGebra-flaggan följer facit */assert.equal(q.spel,true);assert.notEqual(q.rättSvar,null);assert.equal(q.traningsniva>=3?'C':'E',q.niva);
+  if(q.svarstyp==='alternativ'){assert.equal(q.alternativ.filter(a=>a.ratt).length,1);assert.doesNotMatch(q.t,/Välj ett alternativ/); /* 2026-12-17: förbjudet sedan språkgranskningen 2026-11-17 */assert.equal(q.rättSvar,q.alternativ.find(a=>a.ratt).txt);}
   if(q.spelDelar){assert.equal(q.spelDelar.length,q.rättSvar.length);assert.equal(q.tolerans.length,q.rättSvar.length);assert.equal(q.svarFormat.length,q.rättSvar.length);assert.equal(q.svarEnhet.length,q.rättSvar.length);assert.equal(q.självrättning.length,q.rättSvar.length);}
  }
  assert.deepEqual(plain(c.window.SPARMA2[4].tabeller_diagram),['2a','2b','2c']);assert.ok(c.window.GRUPPMA2[4].find(x=>x.id==='tabeller_diagram').omr.includes('tabeller_diagram'));assert.ok(c.window.BANKMA2.some(q=>q.omr==='tabeller_diagram'&&q.traningsniva===1));

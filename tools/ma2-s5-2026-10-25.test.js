@@ -17,7 +17,7 @@ test('53 kort med nivå 1–3, rätt kapitel, kursspår och GeoGebra-flagga',()=
   const per={},niv={1:0,2:0,3:0},kap3=['geometri_problemlosning','koordinatgeometri_problemlosning','kordasatsen_biskarningssatsen'],
     smal=['geometri_problemlosning','kordasatsen_biskarningssatsen','linjar_regression','korrelation_koefficient'];
   for(const id of NYA){const t=get(id);per[t.omr]=(per[t.omr]||0)+1;niv[t.traningsniva]++;assert.equal(t.kap,kap3.includes(t.omr)?3:4,id);assert.equal(t.spel,true,id);assert.equal(t.miniräknare,true,id);
-    assert.deepEqual(t.kurs,smal.includes(t.omr)?['2b','2c']:['2a','2b','2c'],id);assert.equal(t.geogebra,/GeoGebra/.test(t.t),id);
+    assert.deepEqual(t.kurs,smal.includes(t.omr)?['2b','2c']:['2a','2b','2c'],id);if(/GeoGebra/.test(t.t))assert.equal(t.geogebra,true,id); /* 2026-12-17: GeoGebra-uppmaningarna togs bort ur frågorna 2026-11-06 (b79196b4); flaggan följer verktygsbehovet */
     if(t.traningsniva===3){assert.equal(t.niva,'C',id);assert.equal(t.poang,'0/1/0',id);}}
   assert.deepEqual(per,{geometri_problemlosning:11,koordinatgeometri_problemlosning:8,kordasatsen_biskarningssatsen:7,linjar_regression:8,normalfordelning_digitala_verktyg:8,korrelation_koefficient:5,tabeller_diagram:6});
   assert.deepEqual(niv,{1:15,2:29,3:9});
@@ -53,7 +53,7 @@ test('Statistik räknas om',()=>{
 });
 
 test('Precision, flerval och figurer',()=>{
-  for(const id of NYA){const t=get(id);if(typeof t.rättSvar==='number'&&!Number.isInteger(t.rättSvar))assert.match(t.t,/decimal|exakt/,id);if(/med ett heltal/.test(t.t))assert.ok(Number.isInteger(t.rättSvar),id);}
+  for(const id of NYA){const t=get(id);if(typeof t.rättSvar==='number'&&!Number.isInteger(t.rättSvar))assert.match(t.t+' '+(t.kgInstruktion||''),/decimal|exakt/,id); /* 2026-12-17: precisionen i kgInstruktion */if(/med ett heltal/.test(t.t))assert.ok(Number.isInteger(t.rättSvar),id);}
   for(const id of NYA.filter(id=>get(id).svarstyp==='alternativ')){const a=get(id).alternativ,r=a.filter(x=>x.ratt).length;assert.ok(r>=1&&a.length-r>=2,id);if(r===1)assert.equal(a[0].ratt,false,id);}
   const fig=NYA.filter(id=>/<svg/.test(get(id).t));
   // Bevara alla ursprungliga figurer och den senare tillagda rapporterade figuren.

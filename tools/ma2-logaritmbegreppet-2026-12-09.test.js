@@ -55,7 +55,7 @@ test('svaren stämmer', () => {
   lika('2.1689', 1); lika('2.1690', [2, 3]); assert.ok(2 < lg(350) && lg(350) < 3);
   nara('2.1691', lg(2000)); nara('2.1692', lg(40)); nara('2.1693', 10 ** 1.2);
   lika('2.1694', -2); assert.ok(Math.abs(lg(0.25) + lg(0.04) + 2) < 1e-12);
-  lika('2.1695', 1.5); lika('2.1696', 10000); lika('2.1697', '\\(-1{,}3\\)'); lika('2.1698', 500); lika('2.1699', -6);
+  lika('2.1695', 1.5); lika('2.1696', 1000); /* 2026-12-17: 30 dB, inte samma svar som 2.603 */ lika('2.1697', '\\(-1{,}3\\)'); lika('2.1698', 500); lika('2.1699', -6);
   nara('2.1700', 70 + 10 * lg(3)); assert.equal(Q('2.1700').svarEnhet, 'dB');
   lika('2.1701', 13); assert.equal(String(2n ** 40n).length, 13);
   lika('2.1702', 12); assert.equal(lg(144 - 44), 2);

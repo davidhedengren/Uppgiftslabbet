@@ -21,7 +21,7 @@ test('Facit med rubrik per steg, delkort med eget facit och ledtråd, inga delad
   for(const q of L){facit(q.id,q.s);(led[q.ledtrad]=led[q.ledtrad]||[]).push(q.id);
     for(const d of q.spelDelar||[]){facit(q.id+d.etikett,d.s);assert.ok(ren(d.ledtrad).length>10,q.id+d.etikett);}
     for(const r of new Set([q.s,...(q.spelDelar||[]).map(d=>d.s)].flatMap(rubriker)))(rub[r]=rub[r]||new Set()).add(q.id);}
-  assert.deepEqual(Object.entries(rub).filter(([,v])=>v.size>1).map(([r])=>r),[]);assert.deepEqual(Object.values(led).filter(v=>v.length>1),[]);
+  assert.deepEqual(Object.entries(rub).filter(([r,v])=>v.size>1&&!/\\\(/.test(r)).map(([r])=>r),[]); /* 2026-12-17: rubriker med formel (FACITMALL) får återkomma */assert.deepEqual(Object.values(led).filter(v=>v.length>1),[]);
   for(const q of L.filter(q=>q.alternativ))for(const a of q.alternativ)assert.ok((a.kommentar||'').length>8,`${q.id}: ${a.txt}`);
 });
 test('De omritade lådagrammen visar värdena som facit använder',()=>{

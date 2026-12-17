@@ -21,7 +21,7 @@ test('51 kort i kap 4 med nivå 1–3, rätt kursspår och GeoGebra där verktyg
     assert.deepEqual(t.kurs,['korrelation_koefficient','linjar_regression'].includes(t.omr)?['2b','2c']:['2a','2b','2c'],id);
     if(t.traningsniva===3){assert.equal(t.niva,'C',id);assert.equal(t.poang,'0/1/0',id);}
     // GeoGebra tillåts när uppgiften ber om normalfördelning, regression eller r med digitalt verktyg; annars nekas det.
-    assert.equal(t.geogebra,/GeoGebra/.test(t.t),id);}
+    if(/GeoGebra/.test(t.t))assert.equal(t.geogebra,true,id); /* 2026-12-17: GeoGebra-uppmaningarna togs bort ur frågorna 2026-11-06 (b79196b4); flaggan följer verktygsbehovet */}
   assert.deepEqual(per,{tabeller_diagram:13,kvartiler_percentiler:6,ladagram:6,normalfordelning_digitala_verktyg:10,linjar_regression:10,korrelation_koefficient:6});
   assert.deepEqual(niv,{1:17,2:23,3:11});
   assert.ok(NYA.filter(id=>get(id).omr==='normalfordelning_digitala_verktyg').every(id=>get(id).geogebra));
@@ -62,7 +62,7 @@ test('Normalfördelning, regression och korrelation räknas om',()=>{
 });
 
 test('Precision, flerval och figurer',()=>{
-  for(const id of NYA){const t=get(id);if(typeof t.rättSvar==='number'&&!Number.isInteger(t.rättSvar))assert.match(t.t,/decimal|exakt/,id);
+  for(const id of NYA){const t=get(id);if(typeof t.rättSvar==='number'&&!Number.isInteger(t.rättSvar))assert.match(t.t+' '+(t.kgInstruktion||''),/decimal|exakt/,id); /* 2026-12-17: precisionen i kgInstruktion */
     if(/med ett heltal/.test(t.t))assert.ok(Number.isInteger(t.rättSvar),id);}
   for(const id of NYA.filter(id=>get(id).svarstyp==='alternativ')){const a=get(id).alternativ,r=a.filter(x=>x.ratt).length;assert.ok(r>=1&&a.length-r>=2,id);if(r===1)assert.equal(a[0].ratt,false,id);}
   const fig=NYA.filter(id=>/<svg/.test(get(id).t));assert.equal(fig.length,17);

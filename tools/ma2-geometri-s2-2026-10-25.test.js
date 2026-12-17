@@ -38,7 +38,7 @@ test('Facit räknas om',()=>{
 });
 
 test('Exakta decimalsvar kräver exakthet i frågan',()=>{
-  for(const id of ['3.2017','3.2023','3.2027','3.2028','3.2043'])assert.match(get(id).t,/exakt/,id);
+  for(const id of ['3.2017','3.2023','3.2027','3.2028','3.2043'])assert.match(get(id).t+' '+(get(id).kgInstruktion||''),/exakt/,id); /* 2026-12-17: precisionen står i kgInstruktion sedan språkpasset */
 });
 
 test('Flerval och figurer',()=>{

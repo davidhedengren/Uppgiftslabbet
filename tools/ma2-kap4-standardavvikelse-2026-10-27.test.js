@@ -24,7 +24,7 @@ test('4a: varje Sx i facit är kvadratsumman delad med n − 1',()=>{
 });
 test('4a: rubriker och huvudledtrådar delas inte mellan korten',()=>{
   const rub={},led={};for(const id of ETAPP4A){const q=get(id);(led[q.ledtrad]=led[q.ledtrad]||[]).push(id);for(const r of new Set([q.s,...(q.spelDelar||[]).map(d=>d.s)].flatMap(rubriker)))(rub[r]=rub[r]||new Set()).add(id);}
-  assert.deepEqual(Object.entries(rub).filter(([,v])=>v.size>1).map(([r,v])=>r+': '+[...v]),[]);assert.deepEqual(Object.values(led).filter(v=>v.length>1),[]);
+  assert.deepEqual(Object.entries(rub).filter(([r,v])=>v.size>1&&!/\\\(/.test(r)).map(([r,v])=>r+': '+[...v]),[]); /* 2026-12-17: rubriker med formel (FACITMALL) får återkomma */assert.deepEqual(Object.values(led).filter(v=>v.length>1),[]);
 });
 // 4b: övriga kort i området (2026-10-27). Hela området har nu facit med rubriker, kommentarer till flerval och egna ledtrådar.
 test('4b: hela området har facit med rubrik per steg och svarsrad',()=>{
@@ -33,7 +33,7 @@ test('4b: hela området har facit med rubrik per steg och svarsrad',()=>{
 test('4b: alla flervalsalternativ har kommentarer och inga huvudledtrådar eller rubriker delas',()=>{
   for(const q of L.filter(q=>q.alternativ))for(const a of q.alternativ)assert.ok((a.kommentar||'').length>8,`${q.id}: ${a.txt}`);
   const rub={},led={};for(const q of L){(led[q.ledtrad]=led[q.ledtrad]||[]).push(q.id);for(const r of new Set([q.s,...(q.spelDelar||[]).map(d=>d.s)].flatMap(rubriker)))(rub[r]=rub[r]||new Set()).add(q.id);}
-  assert.deepEqual(Object.entries(rub).filter(([,v])=>v.size>1).map(([r,v])=>r+': '+[...v]),[]);assert.deepEqual(Object.values(led).filter(v=>v.length>1),[]);
+  assert.deepEqual(Object.entries(rub).filter(([r,v])=>v.size>1&&!/\\\(/.test(r)).map(([r,v])=>r+': '+[...v]),[]); /* 2026-12-17: rubriker med formel (FACITMALL) får återkomma */assert.deepEqual(Object.values(led).filter(v=>v.length>1),[]);
 });
 test('4b: svarsraderna innehåller rättSvar, och Sx-uträkningarna stämmer',()=>{
   for(const q of L){const svar=[...q.s.matchAll(/facit-svar"><strong>Svar:<\/strong> ([\s\S]*?)<\/p>/g)].map(m=>ren(m[1]).replace(/\\(|\\)/g,'').replace(/\{,\}/g,',')).join(' ; '),f=(svar.match(/−?\d+(?:[ ,]\d{3})*(?:,\d+)?/g)||[]).map(x=>+x.replace('−','-').replace(/ /g,'').replace(',','.'));
