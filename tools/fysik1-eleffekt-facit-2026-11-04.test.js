@@ -1,8 +1,7 @@
 'use strict';
 const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
 const c={window:{}};vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../uppgifter.js'),'utf8'),c);
-/* 2026-11-24: delmomentet delades; rena effektkort ligger i effektutveckling, seriekopplade i kopplingar (agent/FY1_EFFEKTUTVECKLING_UPPDELNING_2026-11-24.md). */
-const qs=c.window.BANK.filter(q=>q.omr==='effektutveckling'||(q.omr==='kopplingar'&&q.familj==='Effekt i seriekopplingar')),q=id=>qs.find(x=>x.id===id);
+const qs=c.window.BANK.filter(q=>q.omr==='kopplingar'&&q.familj==='Elektrisk effekt och energi'),q=id=>qs.find(x=>x.id===id);
 const near=(a,b,id)=>{if(b===null)return;if(Array.isArray(b)){assert.equal(a.length,b.length,id);b.forEach((v,i)=>near(a[i],v,id));return;}assert.ok(Math.abs(a-b)<1e-10*Math.max(1,Math.abs(b)),`${id}: ${a} != ${b}`);};
 const plift=3*.6*3.5,wlift=.7*9.82*.5,pwire=18**2*(1.7e-8*7/(Math.PI*(.001628/2)**2)),ein=2.3*.0135*4.2*3600,eout=1.6*.018*2.4*3600;
 // Independent formula models from the question givens, not values read from the answer key.
