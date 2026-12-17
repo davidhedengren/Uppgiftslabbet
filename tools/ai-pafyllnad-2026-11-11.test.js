@@ -1,4 +1,5 @@
 'use strict';
+const {elevkort}=require('./ai-elevkort.cjs');
 // A* och girig bäst först skrivs sedan 2026-11-24 med f(n), g(n), h(n) och f(P) för en bestämd nod (tools/sprak/ai_fgh_n.py).
 // Språksteg 1 i AI-banken 2026-11-23 (tools/sprak/ai_steg1.py): ”Välj ett alternativ.” bort och svarsinstruktioner i kgInstruktion.
 // AI-banken 2026-11-11, tredje omgången: lärarkommentarer (1.01, 1.03, 1.04) och 26 nya uppgifter.
@@ -55,11 +56,11 @@ test('lärarkommentarer: enhetliga inledningar i labyrinter, träd och spelträd
  for(const id of ['2.01','2.02','2.03','2.06','2.07','2.08','2.09','2.10','2.11'])a.match(q(id).spelIntro,/Labyrinten söks igenom med /,id);
  for(const id of ['1.04','1.05','1.09'])a.match(q(id).spelIntro,/Trädet söks igenom med /,id);
  for(const id of ['3.01','3.02','3.03','3.04','3.05'])a.match(q(id).spelIntro,/minimax|alfa–beta/i,id);
- for(const u of bank){a.doesNotMatch(u.t,/<p>(BFS|DFS|A\*)\. /,u.id);a.ok(u.t.includes(u.spelIntro.replace(/<table[\s\S]*$/,'').slice(0,40)),u.id);}
+ for(const u of bank){a.doesNotMatch(u.t,/<p>(BFS|DFS|A\*)\. /,u.id);if(u.spelDelning==='deluppgifter')a.ok(u.t.includes(u.spelIntro.replace(/<table[\s\S]*$/,'').slice(0,40)),u.id);}
 });
 test('lärarkommentarer: färgade start- och målnoder samt snygga tabeller',()=>{
  for(const id of ['1.04','1.05','1.09','1.14']){const t=q(id).spelIntro;a.match(t,/<circle[^>]*fill="#22a05a"/,id);a.match(t,/<circle[^>]*fill="#d94343"/,id);a.match(t,/>Start<\/text>/);a.match(t,/>Mål<\/text>/);a.doesNotMatch(t,/#fca5a5|r="23"/);}
- for(const u of bank){for(const h of [u.t,u.s,...u.spelDelar.flatMap(d=>[d.fraga,d.s])]){a.doesNotMatch(h,/<table>/,u.id);a.doesNotMatch(h,/<ol type="A">/,u.id);}}
+ for(const u of bank){for(const h of [u.t,u.s,...elevkort(u).flatMap(d=>[d.fraga??d.t,d.s])]){a.doesNotMatch(h,/<table>/,u.id);a.doesNotMatch(h,/<ol type="A">/,u.id);}}
  a.match(q('1.04').spelDelar[0].fraga,/<td style="text-align:left">Från början<\/td><td style="text-align:left">S<\/td>/);
  a.match(q('1.05').t,/Stacken efter uttaget/);a.match(q('1.05').spelDelar[1].fraga,/kvar i stacken/);
  a.match(q('1.03').spelIntro,/Noder läggs in och tas ut enligt följande/);a.match(q('2.04').spelIntro,/I prioritetskön tas noden med lägst värde/);

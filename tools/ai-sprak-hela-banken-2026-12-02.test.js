@@ -1,11 +1,12 @@
 'use strict';
+const {elevkort}=require('./ai-elevkort.cjs');
 // AI-banken: åtgärderna efter språkgranskningen 2026-12-02 (tools/ai-sprak-hela-banken-2026-12-02.py).
 const {test}=require('node:test'),a=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
 const K1=require('./ai-kap1-kortare-2026-12-01.cjs');
 const c={window:{}};vm.runInNewContext(fs.readFileSync('uppgifterai.js','utf8'),c);
 const bank=c.window.BANKAI,q=id=>bank.find(u=>u.id===id);
 const ren=h=>String(h||'').replace(/<svg[\s\S]*?<\/svg>/g,' ').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();
-const allt=u=>[u.t,u.s,...u.spelDelar.flatMap(d=>[d.fraga,d.s,d.ledtrad,...(d.alternativ||[]).flatMap(x=>[x.txt,x.kommentar])])].map(ren).join(' ¦ ');
+const allt=u=>[u.t,u.s,...elevkort(u).flatMap(d=>[d.fraga??d.t,d.s,d.ledtrad,...(d.alternativ||[]).flatMap(x=>[x.txt,x.kommentar])])].map(ren).join(' ¦ ');
 
 test('pappersfrågor hänvisar inte till alternativ som bara finns i Kunskapsgymmet',()=>{
  for(const u of bank)for(const m of u.t.matchAll(/<p>([a-f])\) ([^<]*)/g)){const d=u.spelDelar.find(x=>x.etikett===m[1]);
@@ -16,7 +17,7 @@ test('pappersfrågor hänvisar inte till alternativ som bara finns i Kunskapsgym
 test('maskininlärningen: öppna frågor på papper och inga upprepade metodförklaringar',()=>{
  for(const u of bank.filter(u=>u.id.startsWith('4.'))){a.doesNotMatch(u.t,/ul-alt/,u.id);a.doesNotMatch(u.s,/<li><strong>[A-E]:<\/strong>/,u.id);
   a.doesNotMatch(ren(u.t),/Utgå från materialet|Jämför uppgifterna nedan|Undersök hur träningen|Raderna är den verkliga|Algoritmen k-means gör så här|alltså andelen av|α \(alfa\) kallas/,u.id);
-  for(const d of u.spelDelar)if((d.alternativ||[]).length){a.ok(d.alternativ.length>=2&&K1.kgFlerval(u.id,d.etikett),u.id);}}
+  for(const d of elevkort(u))if((d.alternativ||[]).length){a.ok(d.alternativ.length>=2&&K1.kgFlerval(u.id,d.etikett),u.id);}}
  const L=bank.filter(u=>u.id.startsWith('4.')).map(u=>ren(u.t).length),s=L.reduce((x,y)=>x+y,0)/L.length;a.ok(s<360,'snitt '+s);
 });
 

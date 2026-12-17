@@ -1,4 +1,5 @@
 'use strict';
+const {elevkort}=require('./ai-elevkort.cjs');
 // Språksteg 1 i AI-banken 2026-11-23 (tools/sprak/ai_steg1.py): ”Välj ett alternativ.” bort och svarsinstruktioner i kgInstruktion.
 // AI-banken kapitel 4 Maskininlärning (bygg-ai-maskininlarning-2026-11-12.py, ai_ml_modeller.py).
 // Räknar om svaren oberoende av byggskriptet: klassificeringsmatriserna läses ur uppgiftens tabell,
@@ -10,22 +11,26 @@ const del=k=>{const u=q(k.slice(0,-1)),d=u.spelDelar.find(x=>x.etikett===k.slice
 const ml=bank.filter(u=>u.id.startsWith('4.')); // kap 3 sedan 2026-12-01; id-prefixet är oförändrat
 const r3=x=>Math.round(x*1000)/1000;
 
-test('struktur: fem kort med två delmoment och minst åtta uppgifter per delmoment',()=>{
+test('struktur: fem områden med två delmoment och minst tio uppgifter per delmoment',()=>{
  // Maskininlärning är kapitel 3 sedan 2026-12-01 (lärarens kursindelning); id:na börjar fortfarande med 4.
  a.equal(c.window.KAPNAMNAI[3],'Maskininlärning');
  a.equal(JSON.stringify(Object.keys(c.window.OMRAI[3])),JSON.stringify(['ml_grunder','klassmatris','regression','knn_kmeans','neurala']));
  a.equal(c.window.OMRAI[3].neurala,'Fördjupning: neurala nätverk');
- a.equal(ml.length,84);
+ // Fyra områden fick fyra fristående uppgifter var den 4 december.
+ a.equal(ml.filter(u=>u.spelDelning==='deluppgifter').length,84);
+ const egna=Array.from(ml.filter(u=>!u.spelDelning),u=>u.id);
+ a.deepEqual(egna.sort(),Array.from({length:16},(_,i)=>'4.'+(96+i)).sort());
  const fam={};for(const u of ml){a.ok(c.window.OMRAI[u.kap][u.omr],u.id);a.equal(u.kap,3,u.id);((fam[u.omr]??={})[u.familj]??=[]).push(u.id);}
- for(const [omr,f] of Object.entries(fam)){a.equal(Object.keys(f).length,2,omr);for(const [n,ids] of Object.entries(f))a.ok(ids.length>=8,omr+' '+n);}
+ a.equal(Object.keys(fam).length,5);
+ for(const [omr,f] of Object.entries(fam)){a.equal(Object.keys(f).length,2,omr);for(const [n,ids] of Object.entries(f))a.ok(ids.length>=10,omr+' '+n);}
  a.ok(fam.klassmatris['Beräkna utvärderingsmått'].length>=10,'många klassificeringsmatriser');
 });
 
 // Användaren 2026-11-12: kapitlet ska vara ganska lätt för AI1, och neurala nätverk är en enkel fördjupning.
 test('nivåer: mest E, C i varje kort, A bara i 4.33c, neurala nätverk utan A',()=>{
- const p=ml.flatMap(u=>u.spelDelar),n=k=>p.filter(d=>d.niva===k).length;
- a.ok(n('E')/p.length>=0.7);a.ok(n('C')>=30);a.deepEqual([...ml.flatMap(u=>u.spelDelar.filter(d=>d.niva==='A').map(d=>u.id+d.etikett))],['4.33c']);
- for(const u of ml)for(const omr of [u.omr])a.ok(ml.filter(x=>x.omr===omr).some(x=>x.spelDelar.some(d=>d.niva==='C')),omr);
+ const p=ml.flatMap(elevkort),n=k=>p.filter(d=>d.niva===k).length;
+ a.ok(n('E')/p.length>=0.7);a.ok(n('C')>=30);a.deepEqual([...ml.flatMap(u=>elevkort(u).filter(d=>d.niva==='A').map(d=>u.id+d.etikett))],['4.33c']);
+ for(const u of ml)for(const omr of [u.omr])a.ok(ml.filter(x=>x.omr===omr).some(x=>elevkort(x).some(d=>d.niva==='C')),omr);
 });
 
 // Frågornas ordalydelse ändrad i språkomskrivningen 2026-11-23 (tools/sprak/omskr/ai_kap4.py).
@@ -152,9 +157,9 @@ test('neurala nätverk: viktad summa, bias, stegfunktion och ReLU',()=>{
 test('Kunskapsgymmet och papper: decimalsvar, förklaringsfrågor och ordval',()=>{
  for(const u of ml){
   a.doesNotMatch(u.t+u.s,/Svara i decimalform/,u.id);a.doesNotMatch(JSON.stringify(u),/interpol|extrapol/i,u.id);
-  for(const d of u.spelDelar){const k=u.id+d.etikett;
+  for(const d of elevkort(u)){const k=u.id+(d.etikett||'');
    if(d.svarstyp==='numeriskt'&&!Number.isInteger(d.rättSvar))a.match(d.kgInstruktion||'',/Svara i decimalform\./,k);
-   if(d.svarstyp==='numeriskt'&&Number.isInteger(d.rättSvar)){a.doesNotMatch(d.fraga,/decimalform/,k);a.doesNotMatch(d.kgInstruktion||'',/decimalform/,k);}
+   if(d.svarstyp==='numeriskt'&&Number.isInteger(d.rättSvar)){a.doesNotMatch(d.fraga??d.t,/decimalform/,k);a.doesNotMatch(d.kgInstruktion||'',/decimalform/,k);}
    if(d.svarstyp==='numeriskt'&&!Number.isInteger(d.rättSvar))a.match(d.s,new RegExp(String(d.rättSvar).replace('.',',').replace('-','−')),k);
    if(d.svarstyp==='alternativ')for(const x of d.alternativ)a.doesNotMatch(x.txt,/^[A-ZÅÄÖ]$/,k);
   }}

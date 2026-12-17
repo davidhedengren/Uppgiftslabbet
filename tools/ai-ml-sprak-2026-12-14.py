@@ -12,7 +12,8 @@ Användaren: ”Granska frågorna, språket och om det är något du tyker låte
    alternativen. Svaren är oförändrade.
 
 Inga svar, nivåer eller ID:n ändras, utom texten i ett rätt alternativ i 4.13 c. Idempotent.
-  python tools/ai-ml-sprak-2026-12-14.py [--skriv]
+  python tools/ai-ml-sprak-2026-12-14.py [--fristaende] [--skriv]
+  --fristaende kör bara 4.96–4.111 utan äldre språkbyten på delkort.
 """
 import json
 import os
@@ -261,16 +262,17 @@ def nya(u):
                          'som systemet lär sig av.')],
                        'Poängen efter justeringen.', alt)
     elif i == '4.100':
-        u['t'] = p('En modell förutsäger att en bussresa tar 23 minuter. Resan tar 28 minuter. Modellens fel är '
-                   'verkligt värde minus förutsagt värde. Hur stort är felet?')
-        u['kgInstruktion'] = 'Svara i minuter.'
+        u['t'] = p('Enligt en modell ska en bussresa ta 23 minuter, men resan tar 28 minuter.',
+                   'Beräkna modellens fel genom att ta den verkliga restiden minus den förutsagda.')
+        u.pop('kgInstruktion', None)
+        u['svarEnhet'] = 'min'
         u['ledtrad'] = p('Resan tog längre tid än modellen trodde. Blir felet positivt eller negativt?')
         u['s'] = facit([('Modellens fel: verkligt − förutsagt',
                          '28 − 23 = 5 minuter. Felet är positivt, eftersom resan tog längre tid än modellen förutsade.')],
                        '5 minuter.')
     elif i == '4.101':
-        u['t'] = p('Två modeller har testats på tre exempel. Tabellen visar modellernas fel, verkligt minus förutsagt '
-                   'värde. Beräkna båda modellernas medelkvadratfel. Hur stort är det lägsta?') + \
+        u['t'] = p('Två modeller har testats på samma tre exempel. I tabellen visas felen för varje modell.',
+                   'Jämför modellernas medelkvadratfel. Hur stort är det lägre av de två värdena?') + \
             tabell(['Modell', 'Fel 1', 'Fel 2', 'Fel 3'], [['A', '−2', '2', '−2'], ['B', '0', '0', '4']])
         u['ledtrad'] = p('Kvadrera felen och ta medelvärdet för varje modell.')
         u['s'] = facit([('Kvadrera felen',
@@ -285,20 +287,21 @@ def nya(u):
         u['ledtrad'] = p('Lutningen är negativ. Vad händer när man drar bort ett negativt tal?')
         u['s'] = facit([('Regeln: w<sub>ny</sub> = w − α · lutning',
                          'w<sub>ny</sub> = 3 − 0,25 · (−4) = 3 + 1 = 4'),
-                        ('w blir större',
-                         'Lutningen är negativ, så felet minskar när w ökar. Därför går steget åt det hållet.')],
+                        ('Varför ökar w?',
+                         'Lutningen är negativ. När vi drar bort −1 ökar vikten med 1. Om steget är för stort '
+                         'kan vi passera den punkt där felet är minst.')],
                        '4.')
     elif i == '4.103':
-        u['t'] = p('En modell har en enda vikt w. Just nu är felets lutning positiv. Ska w ökas eller minskas för att '
-                   'felet ska bli mindre?')
-        u['ledtrad'] = p('Positiv lutning: vad händer med felet när w ökar?')
+        u['t'] = p('En modell har en enda vikt w. Vid det nuvarande värdet på w är felets lutning positiv.',
+                   'Hur ska w ändras för att ett litet steg ska ge ett mindre fel?')
+        u['ledtrad'] = p('Tänk dig grafen med w på den horisontella axeln. Åt vilket håll lutar kurvan uppåt?')
         alt = kommentera(u, {
-            'Öka w.': 'Positiv lutning betyder att felet ökar när w ökar.',
-            'Behåll w på samma värde.': 'w står bara still när lutningen är 0.',
-            'Minska w.': 'Felet ökar åt höger, så man går åt vänster.'})
-        u['s'] = facit([('Positiv lutning: felet ökar när w ökar',
-                         'Felet blir mindre om w i stället minskas. Det är därför regeln w<sub>ny</sub> = w − α · lutning '
-                         'drar bort α · lutning från w.')],
+            'Öka w.': 'Ett litet steg åt höger på kurvan gör felet större eftersom lutningen är positiv.',
+            'Behåll w på samma värde.': 'Med samma vikt blir felet oförändrat. Åt vilket håll går kurvan nedåt?',
+            'Minska w.': 'Kurvan stiger åt höger. Ett litet steg åt vänster ger därför ett mindre fel.'})
+        u['s'] = facit([('Positiv lutning vid det nuvarande värdet på w',
+                         'Kurvan stiger åt höger. För att komma nedåt tar vi ett litet steg åt vänster. '
+                         'Då minskar w.')],
                        'Minska w.', alt)
     elif i == '4.104':
         u['t'] = p('En ny punkt ska klassas med kNN. Tabellen visar de fem närmaste grannarna i ordning, med den '
@@ -377,7 +380,11 @@ def main():
         if not u['id'].startswith('4.'):
             continue
         svar = (u.get('rättSvar'), [d.get('rättSvar') for d in u.get('spelDelar') or []])
-        u = befintliga(u)
+        if '--fristaende' in sys.argv:
+            if not 96 <= int(u['id'].split('.')[1]) <= 111:
+                continue
+        else:
+            u = befintliga(u)
         if 96 <= int(u['id'].split('.')[1]) <= 111:
             u = nya(u)
         if u['id'] != '4.13':

@@ -1,4 +1,5 @@
 'use strict';
+const {elevkort}=require('./ai-elevkort.cjs');
 // A* och girig bäst först skrivs sedan 2026-11-24 med f(n), g(n), h(n) och f(P) för en bestämd nod (tools/sprak/ai_fgh_n.py).
 // AI-banken, granskningen 2026-11-12: (1) delkortens facit nämner alternativen med text, inte
 // bokstav, (2) C- och A-uppgifter för prov samt E i alfa–beta, (3) träningsnivå 1 i DFS och A*,
@@ -11,20 +12,20 @@ const ren=h=>String(h).replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();
 
 test('1. delkortens facit nämner alternativen med text, huvudfacit behåller bokstäverna',()=>{
  let listor=0;
- for(const u of bank)for(const d of u.spelDelar){const al=d.alternativ||[];if(!al.length)continue;
-  a.doesNotMatch(d.s,/<li><strong>[A-Z]:<\/strong>/,u.id+d.etikett);
+ for(const u of bank)for(const d of elevkort(u)){const al=d.alternativ||[];if(!al.length)continue;
+  a.doesNotMatch(d.s,/<li><strong>[A-Z]:<\/strong>/,u.id+(d.etikett||''));
   const m=d.s.match(/<ul>((?:<li>.*?<\/li>)+)<\/ul><\/div>$/);if(!m)continue;listor++;
-  const rader=[...m[1].matchAll(/<li><strong>(.*?):<\/strong> (.*?)<\/li>/g)];a.equal(rader.length,al.length,u.id+d.etikett);
-  rader.forEach((r,i)=>{a.equal(r[1],al[i].txt.replace(/\.$/,''),u.id+d.etikett);a.equal(r[2],al[i].kommentar,u.id+d.etikett);});}
+  const rader=[...m[1].matchAll(/<li><strong>(.*?):<\/strong> (.*?)<\/li>/g)];a.equal(rader.length,al.length,u.id+(d.etikett||''));
+  rader.forEach((r,i)=>{a.equal(r[1],al[i].txt.replace(/\.$/,''),u.id+(d.etikett||''));a.equal(r[2],al[i].kommentar,u.id+(d.etikett||''));});}
  a.ok(listor>=250,'minst 250 delkort har en kommentarlista');
  // 2.85 har öppna frågor på papper sedan 2026-12-02. Påståendelistorna har kvar bokstäverna A–D.
  const u=q('2.16');a.match(u.t,/<strong>A\.<\/strong> h\(n\) tar hänsyn till väggarna/);a.match(u.s,/<li><strong>A:<\/strong>/);
 });
 
 test('4. inga ensamma bokstäver som alternativ, och texten på papper stämmer med alternativen',()=>{
- for(const u of bank)for(const d of u.spelDelar)for(const x of d.alternativ||[])a.doesNotMatch(x.txt,/^[A-Z]$/,u.id+d.etikett);
+ for(const u of bank)for(const d of elevkort(u))for(const x of d.alternativ||[])a.doesNotMatch(x.txt,/^[A-Z]$/,u.id+(d.etikett||''));
  for(const u of bank){const papper=[...u.t.matchAll(/<p class="ul-alt"><strong>[A-Z]\.<\/strong> (.*?)<\/p>/g)].map(m=>m[1]);
-  const alla=new Set(u.spelDelar.flatMap(d=>(d.alternativ||[]).map(x=>x.txt)));for(const t of papper)a.ok(alla.has(t),u.id+': '+t);}
+  const alla=new Set(elevkort(u).flatMap(d=>(d.alternativ||[]).map(x=>x.txt)));for(const t of papper)a.ok(alla.has(t),u.id+': '+t);}
  a.equal(rätt('2.09a'),'Rutan Q');a.equal(rätt('2.14b'),'Noden T');a.equal(rätt('1.22a'),'Efter uttaget av A');
  a.match(del('2.09a').s,/<strong>Svar:<\/strong> Rutan Q\.<\/p>/);a.match(q('2.09').s,/<strong>Svar:<\/strong> Rutan Q\.<\/p>/);
 });
@@ -81,9 +82,9 @@ test('2. E i alfa–beta: nodvärden, rotvärde och begrepp',()=>{
 });
 
 test('nivåbalansen räcker för prov och för nya elever i Kunskapsgymmet',()=>{
- const delar=omr=>bank.filter(u=>u.omr===omr).flatMap(u=>u.spelDelar);
+ const delar=omr=>bank.filter(u=>u.omr===omr).flatMap(elevkort);
  for(const omr of ['ko_stack','prioritetsko'])a.ok(delar(omr).filter(d=>d.niva==='C').length>=5,omr+': C-delkort');
- a.ok(bank.filter(u=>u.omr!=='alfa_beta').flatMap(u=>u.spelDelar).filter(d=>d.niva==='A').length>=8,'A-delkort utanför alfa–beta');
+ a.ok(bank.filter(u=>u.omr!=='alfa_beta').flatMap(elevkort).filter(d=>d.niva==='A').length>=8,'A-delkort utanför alfa–beta');
  a.ok(bank.filter(u=>u.omr==='alfa_beta'&&u.niva==='E').length>=4,'hela E-uppgifter i alfa–beta');
  a.ok(delar('dfs').filter(d=>d.traningsniva===1).length>=20,'DFS nivå 1');a.ok(delar('astar_sokning').filter(d=>d.traningsniva===1).length>=28,'A* nivå 1');
  const viktade=bank.filter(u=>/<rect[^>]+fill="#(?:d6b98c|c4d7ef|f4ba88)"/.test(u.spelIntro));

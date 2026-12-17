@@ -4,6 +4,7 @@
 // får innehålla något som är anpassat för automaträttning.
 const {test}=require('node:test'),a=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
 const K1=require('./ai-kap1-kortare-2026-12-01.cjs'); // kortare kapitel 1 (2026-12-01)
+const {elevkort}=require('./ai-elevkort.cjs');
 const c={window:{}};vm.runInNewContext(fs.readFileSync('uppgifterai.js','utf8'),c);
 // Efterbearbetningen 2026-11-12 skriver ensamma namn som ”Noden B”/”Rutan P” (och 1.22a ”Efter uttaget av A”).
 // Testerna nedan räknar fram bokstäverna, så prefixet tas bort här. Själva prefixen kontrolleras i
@@ -21,9 +22,30 @@ const delsekvens=(xs,ys)=>{let j=0;for(const y of ys)if(j<xs.length&&y===xs[j])j
 test('alla uppgifter är självrättande och metadata stämmer mellan uppgift och delkort',()=>{
  a.ok(bank.length>=202);a.equal(GAMLA.length,95);
  for(const u of bank){
-  a.equal(u.spel,true,u.id);a.equal(u['självrättning'],true,u.id);a.equal(u.svarstyp,'flera_delar',u.id);
+  a.equal(u.spel,true,u.id);a.equal(u['självrättning'],true,u.id);
+  const kort=elevkort(u);
+  if(!u.spelDelning){
+   // Fristående kort saknar delmetadata. kollaAlt använder ratt på alternativen.
+   if(u.svarstyp==='alternativ'){
+    a.equal(u.visaAlternativ,true,u.id);
+    a.ok(u.alternativ.length>=2,u.id);
+    const ratt=u.alternativ.filter(x=>x.ratt);
+    a.equal(ratt.length,1,u.id);
+    a.equal(svarsrad(u).replace(/\.$/,''),'Svar: '+ratt[0].txt.replace(/\.$/,''),u.id);
+    for(const x of u.alternativ)a.ok(x.kommentar.length>15,u.id+' '+x.txt);
+   }else{
+    a.equal(u.svarstyp,'numeriskt',u.id);
+    a.equal(u.svarFormat,'numeriskt',u.id);
+    a.equal(u.tolerans,0,u.id);
+    a.ok(Number.isFinite(u.rättSvar),u.id);
+    const tal=svarsrad(u).match(/−?\d+(?:,\d+)?/g);
+    a.deepEqual(tal,[String(u.rättSvar).replace('.',',').replace('-','−')],u.id);
+   }
+   continue;
+  }
+  a.equal(u.svarstyp,'flera_delar',u.id);
   a.equal(u.svarsstruktur,'ordnad');a.equal(u.visaSomDelkort===true,u.spelDelar.length===1,u.id);a.equal(JSON.stringify(u.svarEtiketter),JSON.stringify(u.spelDelar.map(d=>d.etikett)));
-  u.spelDelar.forEach((d,i)=>{
+  kort.forEach((d,i)=>{
    a.equal(d.spel,true,u.id+d.etikett);a.equal(d['självrättning'],true);
    a.equal(JSON.stringify(u.rättSvar[i]),JSON.stringify(d.rättSvar),u.id+d.etikett);
    a.equal(JSON.stringify(u.tolerans[i]),JSON.stringify(d.tolerans));a.equal(JSON.stringify(u.svarFormat[i]),JSON.stringify(d.svarFormat ?? null));

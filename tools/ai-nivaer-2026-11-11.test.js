@@ -1,14 +1,17 @@
 'use strict';
+const {elevkort}=require('./ai-elevkort.cjs');
 // Nivåindelning i AI-banken enligt agent/AI_NIVAINDELNING.md (användarbeslut 2026-11-11).
 const {test}=require('node:test'),a=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
 const c={window:{}};vm.runInNewContext(fs.readFileSync('uppgifterai.js','utf8'),c);
 const bank=c.window.BANKAI,q=id=>bank.find(u=>u.id===id),del=k=>q(k.slice(0,-1)).spelDelar.find(d=>d.etikett===k.slice(-1));
-const parts=bank.flatMap(u=>u.spelDelar.map(d=>({u,d})));
+const parts=bank.flatMap(u=>elevkort(u).map(d=>({u,d})));
 test('E/C/A och träningsnivå hänger ihop',()=>{
- for(const{u,d}of parts){const k=u.id+d.etikett;
+ for(const{u,d}of parts){const k=u.id+(d.etikett||'');
+  a.ok(Number.isInteger(d.traningsniva)&&d.traningsniva>=1&&d.traningsniva<=5,k);
+  a.ok(['E','C','A'].includes(d.niva),k);
   if(d.niva==='E')a.ok(d.traningsniva<=2,k);if(d.niva==='C')a.equal(d.traningsniva,3,k);if(d.niva==='A')a.ok(d.traningsniva>=4,k);
   a.equal(d.poang,{E:'1/0/0',C:'0/1/0',A:'0/0/1'}[d.niva],k);}
- for(const u of bank){const r={E:0,C:1,A:2},top=u.spelDelar.reduce((m,d)=>r[d.niva]>r[m]?d.niva:m,'E');a.equal(u.niva,top,u.id);
+ for(const u of bank.filter(u=>u.spelDelning==='deluppgifter')){const r={E:0,C:1,A:2},top=u.spelDelar.reduce((m,d)=>r[d.niva]>r[m]?d.niva:m,'E');a.equal(u.niva,top,u.id);
   a.equal(u.traningsniva,Math.max(...u.spelDelar.map(d=>d.traningsniva)),u.id);
   a.equal(u.poang,[0,1,2].map(i=>u.spelDelar.reduce((s,d)=>s+ +d.poang.split('/')[i],0)).join('/'),u.id);}
 });

@@ -428,7 +428,38 @@ FACIT.update({
 '0.48b': ('Räkna möjligheterna', 'Tabellen har 8 rader och 5 kolumner'),
 })
 
+def svarsenheter(u):
+    """Delkortets egna enheter går före huvuduppgiftens i expandGameTask."""
+    for i, d in enumerate(u['spelDelar']):
+        k = u['id'] + d['etikett']
+        if k == '2.117a':
+            assert d['svarEtiketter'] == ['f(A)', 'f(B)']
+            enhet = ['min', 'min']
+            d['ledtrad'] = '<p>Lägg ihop restiden hittills och den uppskattade tiden som återstår. Båda anges i minuter.</p>'
+            fore, efter = 'f(A) = 9, f(B) = 9.', 'f(A) = 9 min, f(B) = 9 min.'
+        elif k == '4.69a':
+            enhet = 'kunder'
+            fore, efter = '3.', '3 kunder.'
+        elif k in {'2.117d', '2.120b', '2.120c', '2.122b', '4.69b'}:
+            assert d['svarstyp'] == 'numeriskt'
+            enhet = 'min'
+            fore, efter = f"{d['rättSvar']}.", f"{d['rättSvar']} minuter."
+            if k == '4.69b':
+                d['ledtrad'] = '<p>Vilken är den genomsnittliga tiden på sidan för kunderna i klustret?</p>'
+        else:
+            continue
+        assert u['svarEtiketter'][i] == d['etikett'] and u['rättSvar'][i] == d['rättSvar'], k
+        d['svarEnhet'] = u['svarEnhet'][i] = enhet
+        for obj in (u, d):
+            gammal = f'<strong>Svar:</strong> {fore}</p>'
+            ny = f'<strong>Svar:</strong> {efter}</p>'
+            assert obj['s'].count(gammal) + obj['s'].count(ny) == 1, k
+            obj['s'] = obj['s'].replace(gammal, ny)
+
+
 def granska(u):
+    if u['id'] in {'2.117', '2.120', '2.122', '4.69'}:
+        svarsenheter(u)
     if u['id'] in {'0.45', '0.46', '0.47', '0.48'}:
         old = 'Du kan fylla en hink, tömma en hink eller hälla från den ena till den andra tills den ena är full eller den andra tom.'
         new = ('I ett drag får du fylla en hink helt, tömma den helt eller hälla över vatten tills den första hinken är tom eller den andra är full. '

@@ -4101,3 +4101,5 @@ AI, hela banken (2026-12-17). Läs delkortet med tidigare svar dolda. En ändrin
 AI, fas 4 och 5 (2026-12-17). g och h i A* måste ha samma enhet. Fågelvägen är ett avstånd, men delad med högsta möjliga hastighet ger den en undre gräns för restiden. Skilj på tillstånd som ryms i en tabell och tillstånd som kan nås från start. Jämför felkommentarer inom samma fråga och koppla varje kommentar till alternativets text. Se KVALITETSLYFT_AI_2026-12-17.md.
 
 Ma1 3.186 a, öppet fel (2026-12-17). När facit börjar med K(n) kan delSvarRatt förväxla funktionsnamnet K med en heltalsparameter och byta exponent. Testa också felaktiga förändringsfaktorer med tidsgräns. [Spårning och testfall](KVALITETSLYFT_AVSTAMNING_2026-12-17.md).
+
+AI 4.100 och sex andra tidskort (2026-12-17). En instruktion om minuter räcker inte för rättningen. Sätt svarEnhet på både huvuduppgift och delkort. Testa motsvarande tid i sekunder och samma tal med fel enhet. Fristående kort har egna svarsfält. [Logg och testfall](AI_ENHETER_OCH_TESTER_2026-12-17.md).

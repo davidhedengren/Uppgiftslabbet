@@ -1,4 +1,5 @@
 'use strict';
+const {elevkort}=require('./ai-elevkort.cjs');
 // AI-banken 2026-11-11, femte omgången: enklare tabeller, tydligare ordval och 24 nya uppgifter
 // (12 alfa–beta-träd i tre svårighetsgrader, 4 minimaxträd och 8 övriga). Svaren kontrolleras
 // med egna simuleringar, oberoende av Python-koden i byggskripten.
@@ -33,7 +34,7 @@ function astar(m){const s=find(m,'S'),g=find(m,'G'),G={[nm(s)]:0},cell={[nm(s)]:
 function cheapest(m,s,t){const d={[nm(s)]:0},cell={[nm(s)]:s},done=new Set();while(true){const n=Object.keys(d).filter(k=>!done.has(k)).sort((x,y)=>d[x]-d[y])[0];if(!n)break;done.add(n);for(const v of nb(m,cell[n])){const k=nm(v);if(d[n]+cost(m,v)<(d[k]??1e9)){d[k]=d[n]+cost(m,v);cell[k]=v;}}}return d[nm(t)];}
 
 test('tabeller att fylla i har tomma celler och startraden "Från början"',()=>{
- for(const u of bank)for(const h of [u.t,u.s,u.spelIntro,...u.spelDelar.flatMap(d=>[d.fraga,d.s])]){
+ for(const u of bank)for(const h of [u.t,u.s,u.spelIntro??'',...elevkort(u).flatMap(d=>[d.fraga??d.t,d.s])]){
   a.doesNotMatch(h,/>…<\/td>/,u.id);
   for(const t of h.match(/<table class="data">[\s\S]*?<\/table>/g)||[])if(/<thead><tr><th style="text-align:left">Tas ut<\/th>/.test(t))a.doesNotMatch(t,/<tr><td style="text-align:left">–<\/td>/,u.id);}
  for(const id of ['1.04','1.05','1.13','1.14','1.22','1.23','1.29'])a.match(q(id).t,/Från början/,id);
