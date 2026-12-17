@@ -4,7 +4,8 @@ function bank(file,key){const c={window:{}};vm.runInNewContext(fs.readFileSync(p
 const ma1=bank('uppgifterma1.js','BANKMA1'),ma2=bank('uppgifterma2.js','BANKMA2'),ma3=bank('uppgiftermato1.js','BANKMATO1'),ma4=bank('uppgiftermato2.js','BANKMATO2');
 const q=(b,id)=>{const x=b.find(x=>x.id===id);assert.ok(x,id);return x};
 test('Definitionsmängd är mängden tillåtna värden och korten har egna lösningar',()=>{
- for(const [id,n] of [['1.93',2],['1.98',3]]){
+ // 1.98 fick nya tal 2026-12-17 (dubblett av 1.23): R(x)=(x²−4)/(x+2), så x≠−2.
+ for(const [id,n] of [['1.93',2],['1.98',-2]]){
   const t=q(ma3,id);assert.equal(t.rättSvar[1],`x≠${n}`);assert.equal(t.svarFormat[1],'definitionsmangd_utom');
   assert.match(t.spelDelar[1].s,/alla andra reella tal/);assert.match(t.spelDelar[0].s,/Faktorisera/);assert.match(t.spelDelar[2].s,/Sätt in/);
  }
