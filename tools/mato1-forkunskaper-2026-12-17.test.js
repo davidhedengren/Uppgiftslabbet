@@ -88,3 +88,24 @@ test('nya a^x-kort har omräknade svar', () => {
   for (const [id, exakt] of [['2.1922', 9 * Math.log(3)], ['2.1924', 30000 * Math.log(1.04)], ['2.1925', 20 * Math.log(2)], ['2.1927', 50 / Math.log(1.06)],
     ['2.1928', Math.log(5 / -Math.log(0.75) / 80) / Math.log(0.75)]]) assert.ok(Math.abs(exakt - Q(id).rättSvar) <= Q(id).tolerans, `${id} ${exakt}`);
 });
+
+// 2026-12-17: andraderivata, primitiva funktioner och integraler först där de gås igenom (tools/mato1-kap3-forkunskaper-2026-12-17.py).
+const ORDNING = [...KAP1, 'andringskvoter', 'begreppet_derivata', 'numerisk_derivering', 'derivatans_definition', 'deriveringsregler', 'derivata_polynom',
+  'derivata_potens', 'tangenter', 'derivata_exponential', 'talet_e', 'naturliga_logaritmer', 'derivata_a_x', 'exp_tillampningar', 'derivatan_och_grafen',
+  'andraderivatan', 'extrempunkter', 'storsta_minsta', 'problemlosning_derivata', 'extremvarde_modellering', 'fler_extremvarde', 'deriverbarhet', 'primitiva',
+  'primitiva_villkor', 'integral_area', 'integralberakning', 'integral_tillampningar'];
+for (const [namn, rx, fran] of [['andraderivata', /f''|f″|\\\\prime\\\\prime|[Aa]ndraderivat|y''/, 'andraderivatan'],
+  ['primitiv funktion', /[Pp]rimitiv/, 'primitiva'], ['integral', /\\\\int|∫|[Ii]ntegral/, 'integral_area']]) {
+  test(`ingen ${namn} före ${fran}`, () => {
+    const fore = ORDNING.slice(0, ORDNING.indexOf(fran));
+    assert.deepEqual(B.filter((q) => fore.includes(q.omr) && rx.test(synligt(q))).map((q) => q.id), []);
+  });
+}
+test('kort med andraderivata, primitiva och integraler flyttade dit innehållet gås igenom', () => {
+  const Q = (id) => B.find((q) => q.id === id);
+  const flytt = { '2.344': 'andraderivatan', '2.1229': 'andraderivatan', '2.1200': 'andraderivatan', '2.378': 'primitiva_villkor', '3.340': 'primitiva_villkor',
+    '3.775': 'integralberakning', '3.1243': 'integral_area', '5.11': 'integralberakning', '3.1199': 'integralberakning' };
+  for (const [id, omr] of Object.entries(flytt)) { assert.equal(Q(id).omr, omr, id); assert.equal(Q(id).kap, 3, id); assert.ok(Array.isArray(Q(id).omrTidigare), id); }
+  assert.deepEqual(Q('5.11').omrTidigare, ['np_repetition', 'primitiva_villkor']);
+  for (const id of ['3.618', '3.620', '3.622']) { assert.match(Q(id).s, /facit-svar/, id); assert.doesNotMatch(Q(id).s, /\\int/, id); }
+});

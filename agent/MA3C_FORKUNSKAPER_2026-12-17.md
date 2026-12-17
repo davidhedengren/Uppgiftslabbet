@@ -107,3 +107,25 @@ Kontroll:
 - Sex äldre tester godtar ett flyttat kort via `omrTidigare`.
 - Hela mato1-sviten ger bara de kända felen.
 - Rättningskontrollen ger 5917 kort och 0 fel. KaTeX ger 0 fel.
+
+## Kapitel 2–3: andraderivata, primitiva funktioner och integraler (klart)
+
+Samma princip i resten av derivata- och integraldelen. Skript: `tools/mato1-kap3-forkunskaper-2026-12-17.py`.
+
+| Innehåll | Från | Till | Kort |
+|---|---|---|---|
+| \(f''\) | begreppet_derivata, numerisk_derivering, derivata_potens, talet_e | `andraderivatan` | 2.226, 2.344, 2.345, 2.346, 2.1229, 2.1200 |
+| f bestäms ur f′ och ett startvärde | extrempunkter | `primitiva_villkor` | 2.378, 3.25, 3.67, 3.340 |
+| Area beräknad med integral | extrempunkter, extremvarde_modellering | `integralberakning` | 3.775, 3.234 |
+| Förändringen i f som area under f′ | derivatan_och_grafen | `integral_area` | 3.1243 |
+| Bestämda integraler och huvudsatsen | primitiva_villkor | `integralberakning` | 3.186, 5.11, 3.1199 |
+
+Ändrat på plats:
+- `primitiva` 3.283, 3.618, 3.620 och 3.622 har inget integraltecken. Lösningen använder potensregeln baklänges, ”\(x^n\) ger \(\frac{x^{n+1}}{n+1}\)”. 3.618–3.622 har fått rubriker och en svarsrad.
+- `derivatan_och_grafen` 3.31, 3.233 och 3.416 och `derivata_potens` 2.1544 nämner inte längre ordet primitiv. Där står till exempel ”funktioner med samma derivata skiljer sig bara med en konstant”.
+- 5.11 hade `omrTidigare` som sträng. Nu är det en lista; KG läser båda formerna via `lista()`.
+
+Kontroll:
+- `tools/mato1-forkunskaper-2026-12-17.test.js` har 16 tester. De kontrollerar att ingen andraderivata förekommer före `andraderivatan`, ingen primitiv funktion före `primitiva` och ingen integral före `integral_area`.
+- Sex äldre tester godtar ett flyttat kort via `omrTidigare`.
+- Rättningskontrollen ger 5917 kort och 0 fel. KaTeX ger 0 fel.

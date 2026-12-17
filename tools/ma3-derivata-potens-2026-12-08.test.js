@@ -7,7 +7,7 @@ const c = { window: {} };
 vm.runInNewContext(fs.readFileSync(path.join(__dirname, '..', 'uppgiftermato1.js'), 'utf8'), c);
 const B = JSON.parse(JSON.stringify(c.window.BANKMATO1));
 const nya = B.filter((q) => q.tillagd === 'ma3 derivata_potens 2026-12-08');
-const Q = (id) => { const t = B.find((x) => x.id === id && x.omr === 'derivata_potens'); assert.ok(t, id); return t; };
+const Q = (id) => { const t = B.find((x) => x.id === id && (x.omr === 'derivata_potens' || (x.omrTidigare || []).includes('derivata_potens'))); assert.ok(t, id); return t; }; /* 2026-12-17: kort flyttade dit andraderivata, primitiva och integraler gås igenom (tools/mato1-kap3-forkunskaper-2026-12-17.py) */
 const nara = (id, v) => { const q = Q(id); assert.ok(Math.abs(q.rättSvar - v) <= Math.max(q.tolerans, 1e-6), `${id}: ${q.rättSvar} ≠ ${v}`); };
 const d = (f, x, h = 1e-6) => (f(x + h) - f(x - h)) / (2 * h);
 const sok = (f, a, b) => { let bx = a, by = f(a); for (let i = 1; i <= 200000; i++) { const x = a + (b - a) * i / 200000, y = f(x); if (y < by) { bx = x; by = y; } } return [bx, by]; };
