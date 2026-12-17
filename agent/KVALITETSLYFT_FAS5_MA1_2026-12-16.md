@@ -666,3 +666,36 @@ Kontroller:
   Genomlästa skärmbilder: graferna i 4.24 och 4.107. Etiketten (1, 25) i 4.24 flyttades bort från y-axelns siffror.
 - Validatorn: inga fynd i området, INFO i Ma1 160 → 158. Tester som läser Ma1-banken: samma resultat och samma antal fel
   i de redan felande testerna före och efter.
+
+## Multiplikation av vektor med tal (2026-12-17)
+
+Skript: `tools/bygg-fas5-ma1-vektor-skalar-2026-12-17.py`, alla 48 uppgifter i `vektor_skalar`.
+
+Brister och åtgärder:
+- Facit var oftast en rad med rubriken ”Multiplikation med ett tal” och ett uttryck, även när uppgiften gällde längd,
+  parallellitet eller en vektorekvation. 4.112, 4.146, 4.147, 4.149 och 4.150 hade ”Steg 1:” och en löpande lösning,
+  och delkorten i 4.114, 4.143 och 4.147 hade ”Metod: På formelbladet finns regeln …” som facit och ledtråd. Nu har alla
+  steglistor där rubriken visar regeln: \(k(x,y)=(kx,ky)\), \(|k\vec v|=|k|\cdot|\vec v|\) eller \(\vec v=k\vec u\).
+- 4.146 (punkten C med \(|AC|=2|BC|\)) löstes med en andragradsekvation efter parametrisering. Nu löses den med
+  delningsförhållandet: C mellan A och B ger \(C=A+\tfrac23\overrightarrow{AB}=(5,4)\), C bortom B ger
+  \(C=A+2\overrightarrow{AB}=(13,8)\). Ingen andragradsekvation behövs, så ingen graf.
+- Mallserier: 4.509–4.513 (”Beräkna k · (x, y).”), 4.515–4.518 och 4.519–4.521 hade samma text och ledtråd, och
+  4.522–4.524 samma ledtråd, som inte passade 4.522. Nu har alla egna ledtrådar, och de flesta egna frågor: halvering
+  (4.511), motsatt vektor (4.512), en humla (4.513), en vektor som krymper (4.521).
+- Kloner: 4.563 ställde samma fråga som 4.522 och har nu \(\vec u=(-6,4)\) med talet \(-1{,}5\) och nya alternativ med
+  kommentarer. 4.562 hade samma vektorer och uttryck som 4.486 och har nya vektorer och alternativ. 4.29 har en ny
+  vektor, 4.151 frågar efter en vektor som är fyra gånger så lång, och 4.191 är en sparkcykel (28 m). 4.147 handlar om
+  en leksaksrobot som kör och backar, med samma svar som tidigare.
+- 4.150 c hade svarsformatet uttryck, så att bara exakt form godtogs. Nu är formatet numeriskt: 3√13, √117, 10,8 och
+  10,82 godtas.
+- 4.149: \(\vec u\neq0\) är nu \(\vec u\neq\vec 0\). 4.787: ”exakt samma håll” är nu ”samma håll”.
+- Låsta svar: 4.780–4.789 behåller sina värden. `tools/felrapporter-2026-10-09.test.js` förbjöd steglista i 4.514; den
+  raden kontrollerar nu att facit inte har pmatrix, som felrapporten gällde, eftersom FACITMALL kräver steglista.
+
+Kontroller:
+- `kg-sjalvrattning-kontroll.cjs` på alla 48 uppgifter och 12 delkort: 0 fel. Nya och ändrade svar prövades med rätta
+  och felaktiga elevsvar (4.29, 4.143 c, 4.147 b och c, 4.150 c, 4.191, 4.520, 4.521, 4.148).
+- Mobil och dator med lösning: inga för breda rader. Genomlästa skärmbilder: 4.146, 4.147 a, 4.149 och 4.563.
+  Svarsraden i 4.146 skrevs om så att en punkt inte hamnar ensam på en rad, och bråken i 4.563 förstorades.
+- Validatorn: inga fynd i området, INFO i Ma1 oförändrat 158. Tester som läser Ma1-banken: samma resultat och samma
+  antal fel i de redan felande testerna före och efter.

@@ -509,3 +509,31 @@ test('vektor_addition_subtraktion: steglistor, grafisk lösning, varierad serie 
   assert.doesNotMatch(id('4.129').t, /exakt/);
   nara(id('4.129').rättSvar[1], 5 + Math.sqrt(53) + Math.sqrt(37) + Math.sqrt(5));
 });
+
+test('vektor_skalar: steglistor, varierade serier, nya kloner borta och låsta svar orörda', () => {
+  const omr = bank.filter(q => q.omr === 'vektor_skalar');
+  assert.equal(omr.length, 48);
+  for (const q of omr) {
+    assert.match(q.s, /facit-steglista/, q.id);
+    assert.doesNotMatch(q.s, /Steg 1:|Metod:/, q.id);
+    for (const d of q.spelDelar || []) assert.doesNotMatch(d.s + d.ledtrad, /Metod:|På formelbladet finns/, q.id);
+  }
+  for (const serie of [['4.509', '4.510', '4.511', '4.512', '4.513', '4.514'], ['4.515', '4.516', '4.517', '4.518'],
+    ['4.519', '4.520', '4.521'], ['4.522', '4.523', '4.524']]) {
+    assert.equal(new Set(serie.map(x => text(id(x).ledtrad))).size, serie.length, serie[0]);
+  }
+  for (const serie of [['4.509', '4.510', '4.511', '4.512', '4.513'], ['4.519', '4.520', '4.521']]) {
+    assert.equal(new Set(serie.map(x => text(id(x).t).replace(/\(.*?\)/g, ''))).size, serie.length, serie[0]);
+  }
+  // 4.146 löses med delningsförhållandet, utan andragradsekvation.
+  assert.doesNotMatch(id('4.146').s, /t\^2|pq-formeln/);
+  assert.match(id('4.146').s, /\(13,\\ 8\)/);
+  assert.notEqual(text(id('4.563').t), text(id('4.522').t));
+  assert.equal(id('4.563').alternativ.filter(a => a.ratt).length, 1);
+  assert.match(id('4.563').alternativ.find(a => a.ratt).txt, /\(9,-6\)/);
+  assert.doesNotMatch(id('4.562').t, /\(1,2\)/);
+  assert.equal(id('4.150').svarFormat[2], 'numeriskt');
+  assert.equal(id('4.191').rättSvar, 28); assert.equal(id('4.191').svarEnhet, 'm');
+  for (const [x, r] of [['4.780', [6, 3]], ['4.781', [4, -7]], ['4.782', [18, 6]], ['4.784', [5, 1]], ['4.785', [2, 5]],
+    ['4.786', [4, -4]]]) assert.deepEqual(id(x).rättSvar, r, x);
+});
