@@ -149,4 +149,14 @@ Alla 727 kort i `laddning`, `coulomb`, `falt`, `potential`, `strom`, `kretsar`, 
 - 8.593: 640 mA genom 2,3 kΩ och 1,8 kΩ gav 1472 V och 1152 V. Nu är strömmen 6,40 mA, och spänningarna är 14,72 V och 11,52 V.
 - Testet `fysik1-enkla-kopplingar-2026-10-22` följer de nya talen.
 
-Nästa: `kopplingar` (256 kort), sedan kapitel 9.
+Fortsättning nedan.
+
+## Kapitel 8: kopplingar (17 december, Claude Code/Opus 5.5)
+
+Alla 256 kort i `kopplingar` är genomlästa: inre resistans, effekt och energi samt blandade kopplingar. Korta kort om inre resistans finns i många varianter med olika tal, och de har behållits som mängdträning på nivå 1–2. Två kort hade orimliga storheter för en skolkrets och har ändrats med `tools/sprak/omskr/fy1_kopplingar_2026-12-17.py`:
+
+- 8.589: 860 mA genom 370 Ω gav 274 W i resistorn. Nu är strömmen 86,0 mA och effekten 2,74 W.
+- 8.592: en lampa för 24 V i serie med 550 Ω krävde en källa på 93 V. Nu är resistorn 56 Ω, och spänningen över den är 7,0 V.
+- Testerna `fysik1-enkla-kopplingar-2026-10-22` och `fysik1-eleffekt-facit-2026-11-04` följer de nya talen. I den senare finns en annans ändring som inte är committad, och bara de två raderna för korten är med i commiten.
+
+Kapitel 8 är genomläst. Nästa: kapitel 9.
