@@ -573,3 +573,38 @@ Kontroller:
 - Mobil och dator med lösning: inga för breda rader. Genomlästa skärmbilder: 4.03, 4.37 och 4.442 (figur mot facit).
 - Validatorn: inga fynd i området, Ma1-raden oförändrad (5320 | 0 | 53 | 164). Tester som läser Ma1-banken: samma
   resultat före och efter.
+
+## Vektorer i koordinatform (2026-12-17)
+
+Skript: `tools/bygg-fas5-ma1-vektorer-2026-12-17.py`, alla 50 uppgifter.
+
+Brister och åtgärder:
+- Facit var oftast en rad (”Slutpunkt = startpunkt + vektor”) med ett uttryck, ibland med ”Steg 1:”, ”Metod:” eller
+  ”Nyckelidé:”. Delkorten i 4.196 hade en mallmening om ”vektorreglerna på formelbladet” i stället för lösning. Nu följer
+  alla FACITMALL. Rubriken säger vad som händer och visar regeln, till exempel ”Slutpunkt minus startpunkt:
+  \(\overrightarrow{AB}=(x_B-x_A,\ y_B-y_A)\)”. Där det hjälper följer en kontroll eller en tolkning.
+- Mallserier:
+  - 4.471–4.476 hade exakt samma text och ledtråd. Nu handlar de om en hund på en gräsmatta, en kajak, en spårvagn,
+    en passning, en lina och ett flygplan på en radarskärm.
+  - 4.477–4.479 hade samma ledtråd och har nu var sin. 4.477 är en spelpjäs.
+  - 4.98 och 4.771 var steg i ett rutnät och en robot, som 4.92. Nu är 4.98 ett datorspel och 4.771 en myra. 4.413
+    hade samma text som 4.412 och är ett pappersflygplan, och 4.772 är en karta över en nöjespark.
+- Kloner: 4.06 gav samma vektor (5, 3) som 4.190 och har nu \(B=(6,-2)\). 4.104 hade samma startpunkt som 4.820 och är
+  nu en skidåkare med nya tal.
+- Fel:
+  - I 4.91 c kallades vinkeln \(\vec w\), som om den vore en vektor. Den heter nu \(\alpha\).
+  - 4.93 skrev \(\vec{BC}\) i stället för \(\overrightarrow{BC}\).
+  - I 4.773 var alternativen ensamma bokstäver och är nu \(\vec b\), \(\vec c\) och \(\vec d\). Varje fel alternativ
+    har en kommentar med vektorns koordinater.
+- 4.823 hade svaret 9,8 med toleransen 0,05 och instruktionen ”Avrunda till en decimal.”. Nu är svaret exakt
+  (\(\sqrt{97}\)) med toleransen 1e-9 och utan instruktion.
+- Låsta svar: 4.103, 4.770–4.779 och 4.820–4.823 har svar som äldre tester låser. Svaren är oförändrade, utom att 4.823
+  nu har det exakta värdet. Facit i 4.103 behåller raden med \(2\sqrt{21}-4\), som ett test kräver.
+
+Kontroller:
+- `kg-sjalvrattning-kontroll.cjs` på alla 50 uppgifter och 14 delkort: 0 fel. De nya svaren (4.06, 4.104, 4.823, 4.91 c)
+  och några fält i 4.471 och 4.473 prövades med rätta och felaktiga elevsvar.
+- Mobil och dator med lösning: inga för breda rader efter uppdelning i 4.93 b, 4.95, 4.103 och 4.479. Genomlästa
+  skärmbilder: 4.101 (pilarnas riktning mot facit), 4.773, 4.97 och 4.91 c.
+- Validatorn: inga fynd i området, INFO i Ma1 164 → 163. Tester som läser Ma1-banken: samma resultat och samma antal
+  fel i de redan felande testerna före och efter.

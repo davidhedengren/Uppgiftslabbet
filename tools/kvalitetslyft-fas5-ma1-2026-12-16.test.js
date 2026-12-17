@@ -438,3 +438,26 @@ test('arcusfunktioner: inga mallfacit med (…), varierade figurfrågor, färre 
   assert.doesNotMatch(id('4.37').t, /garderob|3,2 cm/);
   assert.deepEqual(Array.from(id('4.58').svarEnhet), ['°', '%', '°']);
 });
+
+test('vektorer: steglistor, inga mallserier eller kloner, rätt vinkelbeteckning och exakt avstånd', () => {
+  const omr = bank.filter(q => q.omr === 'vektorer');
+  assert.equal(omr.length, 50);
+  for (const q of omr) {
+    assert.match(q.s, /facit-steglista/, q.id);
+    assert.doesNotMatch(q.s, /Steg 1:|Metod:|Nyckelidé:/, q.id);
+    for (const d of q.spelDelar || []) assert.doesNotMatch(d.s + d.ledtrad, /Metod:|vektorreglerna på formelbladet/, q.id);
+  }
+  const serie = ['4.471', '4.472', '4.473', '4.474', '4.475', '4.476', '4.477', '4.478', '4.479'];
+  assert.equal(new Set(serie.map(x => text(id(x).ledtrad))).size, serie.length);
+  for (const x of serie.slice(0, 6)) assert.doesNotMatch(text(id(x).t), /^Bestäm vektorn/, x);
+  // 4.06 gav samma vektor som 4.190, och 4.104 hade samma startpunkt som 4.820.
+  assert.deepEqual(Array.from(id('4.06').rättSvar), [4, -3]);
+  assert.deepEqual(Array.from(id('4.104').rättSvar), [5, 1]);
+  assert.doesNotMatch(id('4.104').t, /\(-2,\s*5\)/);
+  // 4.91 c kallade vinkeln för en vektor.
+  assert.doesNotMatch(id('4.91').s + id('4.91').spelDelar[2].s, /\\tan \\vec w|\\vec w=45/);
+  assert.doesNotMatch(id('4.93').t, /\\vec\{BC\}/);
+  assert.ok(id('4.773').alternativ.every(a => a.txt.length > 1));
+  nara(id('4.823').rättSvar, Math.sqrt(97));
+  assert.ok(id('4.823').tolerans <= 1e-9 && !id('4.823').kgInstruktion);
+});
