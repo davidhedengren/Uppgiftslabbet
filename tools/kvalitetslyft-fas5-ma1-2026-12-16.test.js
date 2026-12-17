@@ -1052,3 +1052,31 @@ test('sakerhetsmarginaler: rubriker, egna ledtrådar, hela delkort och exakta sv
   // Kostnadskorten 7.71 och 7.164 fick inte dubbla stycken.
   for (const x of ['7.71', '7.164']) assert.doesNotMatch(id(x).t, /<p><p>/);
 });
+
+test('yrkesformler: rubriker, hela formler, inga avrundningskrav och exakta svar', () => {
+  const omr = bank.filter(q => q.omr === 'yrkesformler');
+  assert.equal(omr.length, 49);
+  for (const q of omr) {
+    for (const s of [q.s, ...(q.spelDelar || []).map(d => d.s || '')]) {
+      assert.ok((s.match(/<li>/g) || []).length > 0, q.id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/class="facit-rubrik"/g) || []).length, q.id);
+      assert.match(s, /facit-svar/, q.id);
+      assert.doesNotMatch(s, /Sätt in de kända värdena|Enhetsbyte: 1 km|Kontrollera ditt resonemang|m l u t|\d k r\b|2 m g/, q.id);
+    }
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      assert.doesNotMatch(String(d.kgInstruktion || ''), /Avrunda/, q.id);
+      assert.doesNotMatch(text(d.t), /med (en|två) decimal|avrundad till|Svara i |full precision/, q.id);
+      assert.doesNotMatch(String(d.t || ''), /<p>[^<]*<p>/, q.id);
+    }
+  }
+  for (const x of ['7.33', '7.56']) {
+    const kom = id(x).alternativ.filter(a => !a.ratt).map(a => a.kommentar);
+    assert.equal(new Set(kom).size, kom.length, x);
+  }
+  assert.equal(new Set(id('7.73').spelDelar.map(d => text(d.ledtrad))).size, 3);
+  nara(id('7.48').rättSvar, 1000 / 15); nara(id('7.49').rättSvar, 6 * 0.35 * 45 * 1.15);
+  nara(id('7.59').rättSvar, Math.PI * 0.016 ** 2 * 12000); nara(id('7.61').rättSvar, Math.PI * 0.06 * 25 * 1.1 * 340);
+  nara(id('7.73').rättSvar[2], 1.16 * 150 * 45 / 1000 * 2.1); nara(id('7.505').rättSvar, Math.PI * 0.05 ** 2);
+  nara(id('7.793').rättSvar, 3100 / 230); nara(id('7.795').rättSvar[1], 1.875);
+  assert.equal(id('7.88').alternativ.findIndex(a => a.ratt), 0);
+});

@@ -1549,3 +1549,33 @@ Kontroller:
 - Tester som läser Ma1-banken: samma resultat som före ändringen, utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
 
 Nästa: `yrkesformler`.
+
+## `yrkesformler` (Formler i yrkeslivet, 49 uppgifter) – 2026-12-17
+
+Byggskript: `tools/bygg-fas5-ma1-yrkesformler-2026-12-17.py`. Alla 49 uppgifter är ändrade.
+
+- De flesta facit saknade rubriker. 7.65 och 7.173 hade mallrubriken ”Enhetsbyte: 1 km = 1 000 m, 1 kg = 1 000 g, …”,
+  och 7.502–7.507 hade alla ”Sätt in de kända värdena i formeln”. Nu har varje steg en rubrik med formeln eller det
+  som räknas (”Ohms lag: U = R · I”, ”Tid = volym / flöde”), och varje facit har en svarsrad.
+- Trasiga formler i facit är lagade: ”450 m l u t” (7.54), ”\frac{2 m g}{m} l” (7.77), ”16 m m” (7.59) och ”k r”
+  (7.61, 7.87). Mallraden ”Kontrollera ditt resonemang: …” är borttagen ur 7.41, 7.52 och 7.80, och facit i 7.86 står
+  nu i ordningen a, c, b, så att längden räknas med den vågräta sträcka som just motiverats.
+- Delkorten i 7.73 hade ett stycke inne i ett annat och samma ledtråd i alla tre delarna. Inledningen är nu hel och
+  delarna har egna ledtrådar och mellanresultat.
+- Svarsform är borttagen ur texten i 7.48, 7.49, 7.55, 7.61 och 7.73 c, och kgInstruktion om avrundning i 7.59, 7.86,
+  7.505 och 7.793–7.795. Svaren lagras exakt, till exempel 7.61 = 561π kr och 7.793 = 3 100/230 A.
+- Flervalen 7.33 och 7.56 hade samma kommentar på alla fel alternativ. Nu förklarar varje kommentar just det felet.
+- Fyra pumpar som tömde ”en behållare” och tre tomma tankar har fått egna sammanhang: badkar (7.22), infusionspump
+  (7.39), mixtur (7.51), dropp (7.54, 7.55), regnvattentank (7.60), sondmatning (7.78), utomhusspa (7.85) och tankning
+  (7.401).
+- Låsta värden behålls: 7.88 (`ma1-samband-matning-2026-11-02`) och 7.793–7.796 (`ma1-niva3-omgang-b-2026-10-25`).
+
+Kontroller:
+- `kg-fler.cjs` på alla 49 uppgifter (52 kort): inga verkliga fel. KG godtar 8 för 7,5 ml i 7.37, vilket är korrekt
+  avrundat.
+- Mobil och dator med lösning (45 kort): två breda formler i 7.33 och 7.63 delades upp, sedan inga breda rader.
+  Genomläst skärmbild: 7.64.
+- Validatorn: inga fynd i området (51 och 139).
+- Tester som läser Ma1-banken: samma resultat som före ändringen, utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
+
+Nästa: `yrkesverktyg`.
