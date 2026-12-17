@@ -847,3 +847,38 @@ test('proportionalitet_yrke: inga mallfacit eller delade ledtrådar, nya sammanh
   assert.equal(id('7.43').kgInstruktion, undefined); assert.equal(id('7.157').spelDelar[2].kgInstruktion, undefined);
   assert.equal(id('7.161').kgInstruktion, undefined); assert.equal(id('7.161').svarEnhet, '%');
 });
+
+test('skala_likformighet: rubriker i alla facit, inga mallrubriker, rättade fel och nya sammanhang', () => {
+  const omr = bank.filter(q => q.omr === 'skala_likformighet');
+  assert.equal(omr.length, 58);
+  for (const q of omr) {
+    for (const s of [q.s, ...(q.spelDelar || []).map(d => d.s || '')]) {
+      assert.ok((s.match(/<li>/g) || []).length > 0, q.id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/class="facit-rubrik"/g) || []).length, q.id);
+      assert.doesNotMatch(s, /verkligheten är \\\(n\\\) gånger större|1 kg = 1 000 g, 1 h = 60 min/, q.id);
+    }
+    assert.doesNotMatch(text(q.t), /Svara i (m|meter|km|cm|centimeter)\./, q.id);
+    // Svar utan enhet: faktorer, k och N i skalan och sidan x i en figur utan enheter.
+    const utanEnhet = ['7.210', '7.211', '7.212', '7.213', '7.414', '7.416', '7.702', '7.704', '7.801'];
+    if (q.svarFormat === 'numeriskt') assert.equal(q.svarEnhet === undefined, utanEnhet.includes(q.id), q.id);
+  }
+  const ledtradar = ['7.411', '7.412', '7.413', '7.414', '7.415', '7.416', '7.417'].map(x => text(id(x).ledtrad));
+  assert.equal(new Set(ledtradar).size, 7);
+  const texter = omr.map(q => text(q.t).trim());
+  assert.equal(new Set(texter).size, texter.length);
+  // Fel som är rättade.
+  assert.equal(id('7.208').svarEnhet, 'cm');
+  assert.doesNotMatch(text(id('7.212').t), /från den mindre till den större/);
+  assert.ok(!id('7.703').alternativ.some(a => !a.ratt && a.txt === '1 m på ritningen motsvarar 50 m i verkligheten'));
+  assert.notEqual(String(id('7.800').rättSvar), String(id('7.701').rättSvar));
+  // Svaren räknas om här.
+  nara(id('7.800').rättSvar, 36 * 0.5 * 0.5);
+  nara(id('7.206').rättSvar, 6.5 * 200 / 100); nara(id('7.412').rättSvar, 4 * 10000 / 100);
+  nara(id('7.413').rättSvar, 170 / 20); nara(id('7.416').rättSvar, 360 / 4.5);
+  assert.equal(id('7.209').rättSvar, '1:' + 210 / 7);
+  assert.deepEqual(id('7.546').rättSvar, [10500 / 1000, 6800 / 1000]);
+  assert.deepEqual(id('7.92').rättSvar, [12.4 * 25 / 100, 200 / 25, 3.5 * 25]);
+  nara(id('7.537').rättSvar, 6 * 250 * 250 / 10000); assert.equal(id('7.537').svarEnhet, 'hektar');
+  nara(id('7.95').rättSvar, Math.ceil((4.2 * 3.1 - 1.2 * 0.6) * 1.08 / 2.2));
+  nara(id('7.26').rättSvar[2], 36, 0.5);
+});

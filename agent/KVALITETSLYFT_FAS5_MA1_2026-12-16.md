@@ -1248,3 +1248,49 @@ Kontroller:
 - Tester som läser Ma1-banken: samma resultat utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
 
 Nästa: `skala_likformighet`.
+
+## Skala och likformighet (2026-12-17, kapitel 7)
+
+Skript: `tools/bygg-fas5-ma1-skala-likformighet-2026-12-17.py`. Alla 58 uppgifter ändrade.
+
+- Mallrubrikerna ”Skala \(1:n\): verkligheten är \(n\) gånger större än bilden” (femton facit) och ”Enhetsbyte: 1 km =
+  1 000 m, 1 kg = 1 000 g, 1 h = 60 min …” (fem facit där bara meter till centimeter behövdes) är ersatta med rubriker
+  för just uppgiften. Ett tjugotal facit utan rubriker har fått steg. 7.411–7.417 delade ledtråden ”Skala 1:N betyder
+  att …” och har nu egna.
+- Fel som är rättade:
+  - 7.208 hade svaret 30 cm men svarEnhet m, så ”30 cm” tolkades som 0,3 m och underkändes.
+  - 7.212 sa ”längdskalfaktorn 0,5 från den mindre till den större”. Nu förminskas ett foto.
+  - 7.703 hade alternativet ”1 m på ritningen motsvarar 50 m i verkligheten” markerat som fel, fast det är sant. Det är
+    utbytt mot ”1 cm … 50 m” (skala 1:5 000).
+  - 7.701 och 7.800 hade båda svaret 8, vilket `ma1-geometri-variation-2026-10-24` förbjuder (testet föll redan före
+    fas 5). 7.800 har nu 36 cm² och svaret 9 m², och testet går igenom.
+  - 7.26: ordet ”förminskas” i figuren låg över kanten på den vänstra ritningen. Det är flyttat upp över pilen.
+- Kloner med nya sammanhang:
+
+  | Uppgift | Var samma som | Nu |
+  |---|---|---|
+  | 7.100, 7.206 | 7.99, 7.411 (ritning 1:50, ”rum”) | säng (2 m); trädgårdsgång i skala 1:200 (13 m) |
+  | 7.412 | 7.98 (karta 1:25 000) | orienteringskarta 1:10 000 (400 m) |
+  | 7.413 | 7.207 (skala 1:100) | badkar i skala 1:20 (8,5 cm) |
+  | 7.209 | 7.203 (1,5 och 6,0 cm) | soffa 2,1 m som 7,0 cm (1:30) |
+  | 7.416 | 7.707 (skala 1:50) | altan 3,6 m som 4,5 cm (N = 80) |
+  | 7.546 | 7.544, 7.545 | fotbollsplan 105 m × 68 m i skala 1:1 000 |
+  | 7.92 c | (bara skalans definition) | fönster 3,5 cm på ritningen (87,5 cm) |
+  | 7.537 | 7.97 (sjö på karta) | naturreservat |
+  | 7.210–7.213 | varandra (”två likformiga figurer har …”) | affisch, trädgårdsland, fotokopia, pizza |
+
+- Sammanhang: 7.02 (duschvägg), 7.93 (namnskyltar), 7.96 (ramp), 7.98 (vandringsled), 7.99 (garage), 7.202 (cykelväg),
+  7.203 (camping), 7.207 (hus), 7.208 (motorcykel), 7.411 (vardagsrum), 7.414 (skruv), 7.538 (carport).
+- ”Svara i …” står inte längre i uppgiftstexten utan i kgInstruktion eller svarEtiketter. Alla numeriska svar har
+  svarEnhet utom faktorer, k och N. 7.537 har svarEnhet hektar, eftersom KG inte godtog ”37,5 hektar” med ha.
+- Låsta värden behålls: 7.700–7.713, texten i 7.545 och alternativen i 7.798 och 7.799.
+
+Kontroller:
+- `kg-fler.cjs` på alla 58 uppgifter (66 kort, flerfältsuppgifterna fält för fält): inga verkliga fel. KG räknar om
+  enheter, så ”430 cm” godtas för 4,3 m och ”24000 kg” för 24 ton.
+- Mobil och dator med lösning (63 kort): inga breda rader. Genomlästa skärmbilder: 7.26, 7.97 och 7.546.
+- Validatorn: inga fynd i området. Ma1 har två fynd färre (51 och 140).
+- Tester som läser Ma1-banken: `ma1-geometri-variation-2026-10-24` går nu igenom. Övriga ger samma resultat som före
+  ändringen, utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
+
+Nästa: `matning_enheter`.
