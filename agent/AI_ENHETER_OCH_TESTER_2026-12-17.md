@@ -25,6 +25,28 @@ Miniräknare tillåts på de fyra flerdelade uppgifterna och deras delkort.
 12 och 16 före division med 3. Verktygsvalen behålls. Ingen uppgift kräver GeoGebra.
 Befintliga kartor och tabeller ger de data som behövs. Ingen ny figur behövs för de korta beräkningarna.
 
+## Ändrade fält och förslag till återkoppling
+
+| Uppgift | Fält i uppgifterai.js | Kommentar till eleven |
+|---|---|---|
+| 2.117 a och d | s och svarEnhet på båda nivåerna, ledtrad i a | I a ger både 4 + 5 och 3 + 6 en uppskattad total restid på 9 minuter. I d är den kortaste restiden 9 minuter. |
+| 2.120 b och c | s och svarEnhet på båda nivåerna | Den giriga sökningen ger 21 minuter. A* hittar en kortare väg på 12 minuter. |
+| 2.122 b | s och svarEnhet på båda nivåerna | Från 08.02 till 09.00 är det 58 minuter. |
+| 4.69 a och b | s och svarEnhet på båda nivåerna, ledtrad i b | Ange antalet kunder i a. I b ger de tre kundernas tider medelvärdet 12 minuter. |
+| 4.100 | t, svarEnhet och kgInstruktion | Skillnaden är 5 minuter. Både 5 min och 300 s fungerar nu. |
+| 4.101 | t | Ange det lägre medelkvadratfelet. Det är 4, eftersom 12/3 är mindre än 16/3. |
+| 4.102 och 4.103 | s i båda, t, ledtrad och alternativ i 4.103 | Lutningen visar åt vilket håll felet minskar i närheten av startpunkten. Ett för stort steg kan ge högre fel. |
+
+4.101–4.103 är pedagogiska förtydliganden. Inga elevrapporter har besvarats eller avslutats.
+
+## Granskad – inget fel
+
+För jämförelse med de fristående korten kontrollerades 4.96–4.99 och 4.104–4.106.
+Gruppering utan etiketter är oövervakad inlärning. Alla bilder av samma fågel bör ligga i samma
+datamängd. Träning 2 ger lägst testfel (9 procent). Poängen är belöningen. Vid k = 3 är två
+av tre grannar blå. Omvandling från meter till centimeter multiplicerar längdskillnaderna
+med 100. Det nya klustercentrumet blir (3 · 8 + 14)/4 = 9,5. Dessa kort kan lösas utan hjälpmedel.
+
 ## Varför testerna ändrades
 
 Fjorton tidigare testfel har följts upp. De äldre testerna antog att alla uppgifter

@@ -181,7 +181,7 @@ def bygg():
     UT(DP, 3, p(r"Derivera \(f(x)=(x^2+1)^2\)."),
        [li(r'Kvadreringsregeln: \((a+b)^2=a^2+2ab+b^2\)', mt(r'f(x)=x^4+2x^2+1')),
         li(TERM, mt(r"f'(x)=4x^3+4x"))],
-       r"\(f'(x)=4x^3+4x\)", 'Utveckla kvadraten först. Kedjeregeln behövs inte.', svar='4x^3+4x', formaga=('procedur', 'problemlösning'))
+       r"\(f'(x)=4x^3+4x\)", 'Utveckla kvadraten med kvadreringsregeln. Derivera sedan term för term.', svar='4x^3+4x', formaga=('procedur', 'problemlösning'))
 
     K(DV, 3, p(r"För vilka \(x\) är \(f'(x)=f(x)\) om \(f(x)=x^2\)?"),
       [li(POT, mt(r"f'(x)=2x")),

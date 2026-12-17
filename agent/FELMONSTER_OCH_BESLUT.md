@@ -4103,3 +4103,5 @@ AI, fas 4 och 5 (2026-12-17). g och h i A* måste ha samma enhet. Fågelvägen �
 Ma1 3.186 a, öppet fel (2026-12-17). När facit börjar med K(n) kan delSvarRatt förväxla funktionsnamnet K med en heltalsparameter och byta exponent. Testa också felaktiga förändringsfaktorer med tidsgräns. [Spårning och testfall](KVALITETSLYFT_AVSTAMNING_2026-12-17.md).
 
 AI 4.100 och sex andra tidskort (2026-12-17). En instruktion om minuter räcker inte för rättningen. Sätt svarEnhet på både huvuduppgift och delkort. Testa motsvarande tid i sekunder och samma tal med fel enhet. Fristående kort har egna svarsfält. [Logg och testfall](AI_ENHETER_OCH_TESTER_2026-12-17.md).
+
+Ma4 2.586 och 2.587 (2026-12-17). Kontrollera hela paret kapitel och område mot kursstrukturen. Id-prefixet kan vara historiskt och ett kort som går att träna på kan ändå saknas i Uppgiftslabbets kapitelurval. [Logg med kontroll av mobilfacit och Ma3 2.1752](DERIVATA_KAPITEL_OCH_FACIT_2026-12-17.md).
