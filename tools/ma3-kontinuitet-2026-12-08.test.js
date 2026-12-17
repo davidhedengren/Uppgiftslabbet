@@ -26,7 +26,7 @@ test('32 kort 1.1432–1.1463 med rätt metadata och nivåer', () => {
     if (q.traningsniva === 4) { assert.equal(q.niva, 'C', q.id); assert.equal(q.poang, '0/2/0', q.id); }
   }
   // 2026-12-17: 1.1442 (nivå 1) och 1.1447 (nivå 2) ligger på nivå 3 i deriverbarhet.
-  assert.deepEqual(niv, { 1: 11, 2: 10, 3: 7, 4: 4 });
+  assert.deepEqual(niv, { 1: 10, 2: 11, 3: 7, 4: 4 }); // 2026-12-17: tillämpningar minst nivå 2 (tools/mato1-gransvarde-utan-e-2026-12-17.py)
   assert.deepEqual(fam, { 'Kontinuitet och hål i grafer': 14, 'Bestämma parametrar för kontinuitet': 16, 'Vänster- och högergränsvärden': 2 });
 });
 

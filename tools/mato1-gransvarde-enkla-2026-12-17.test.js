@@ -64,3 +64,27 @@ test('korten om vänster- och högergränsvärden i kontinuitet ligger i deriver
   const fraga = /vänster- och högergränsvärde|vänstergränsvärde|högergränsvärde|\\to\s*-?[\d.,{}]+\^\{?[-+]/i;
   for (const q of B.filter((w) => w.omr === 'kontinuitet')) assert.doesNotMatch(q.t, fraga, q.id);
 });
+
+test('talet e finns inte i gransvarde och kontinuitet, och modellerna har kvar sina gränsvärden', () => {
+  const e = /(?<![a-zA-Zåäö\\])e\^|e⁰|e upphöjt|\\mathrm\{e\}|\\ln|\\exp/;
+  for (const q of B.filter((w) => w.omr === 'gransvarde' || w.omr === 'kontinuitet')) {
+    assert.doesNotMatch(JSON.stringify([q.t, q.s, q.ledtrad, q.alternativ, q.spelDelar]), e, q.id);
+  }
+  const bas = { '1.431': [0.6, 5000], '1.435': [0.97, 11], '1.520': [0.5, 100], '1.521': [0.7, 80], '1.1501': [0.95, 21], '1.1506': [0.82, 55],
+    '1.1525': [0.65, 3000], '1.1565': [0.85, -18], '1.1584': [0.75, 39], '1.1665': [0.9, 220] };
+  for (const [id, [a, svar]] of Object.entries(bas)) {
+    const q = Q(id);
+    assert.ok(q.t.includes(String(a).replace('.', '{,}') + '^{t}'), id);
+    assert.equal(q.rättSvar, svar, id);
+  }
+  assert.deepEqual(Q('1.1680').rättSvar, [1500, 400]);
+  assert.equal(Q('1.1527').rättSvar, 3.5); assert.equal(Q('1.454').rättSvar, 2 ** 0 + 7);
+});
+
+test('tillämpningsuppgifterna i gransvarde och kontinuitet ligger på minst nivå 2', () => {
+  for (const id of ['1.942', '1.1570', '1.925', '1.926', '1.1434', '1.1594', '1.1601']) assert.equal(Q(id).traningsniva, 2, id);
+  const sammanhang = /\bkr\b|modell|°C|timm|minut|sekund|kostnad|antal|avgift|porto|vattennivå|spänning|temperatur/i;
+  for (const q of B.filter((w) => (w.omr === 'gransvarde' || w.omr === 'kontinuitet') && w.traningsniva === 1)) {
+    assert.doesNotMatch(q.t.replace(/<svg[\s\S]*?<\/svg>/g, ''), sammanhang, q.id);
+  }
+});

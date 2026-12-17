@@ -24,7 +24,7 @@ test('32 kort 1.1592–1.1623 med rätt metadata och nivåer', () => {
     if (np) assert.deepEqual([q.niva, q.poang], np, q.id);
   }
   // 2026-12-17: 1.1592 (nivå 1) och 1.1611 (nivå 2) ligger på nivå 3 i deriverbarhet.
-  assert.deepEqual(niv, { 1: 11, 2: 9, 3: 7, 4: 3, 5: 2 });
+  assert.deepEqual(niv, { 1: 9, 2: 11, 3: 7, 4: 3, 5: 2 }); // 2026-12-17: tillämpningar minst nivå 2 (tools/mato1-gransvarde-utan-e-2026-12-17.py)
 });
 
 test('facit, ledtrådar och flerval följer reglerna', () => {

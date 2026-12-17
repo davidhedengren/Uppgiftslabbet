@@ -47,3 +47,17 @@ Användaren beslutade om korten i kontinuitet vars fråga handlar om vänster- o
 Efter ändringen har kontinuitet 115 kort (30 på nivå 1 och 39 på nivå 2), och deriverbarhet har 112 kort, varav 21 i familjen ”Vänster- och högergränsvärden”.
 
 Testerna `ma3-kontinuitet-2026-10-24`, `ma3-kontinuitet-2026-12-08`, `ma3-kontinuitet-2-2026-12-10` och `ma3-ma4-figurer-2026-10-21` följer beslutet, liksom Kunskapsgymmets kopior av de tre kontinuitetstesterna. `mato1-gransvarde-enkla-2026-12-17` kontrollerar dessutom att ingen fråga i kontinuitet handlar om ensidiga gränsvärden. Rättningskontrollen: 5909 kort, inga fel.
+
+## Inget talet e, och tillämpningar på minst nivå 2
+
+Användaren skrev: ”talet e har vi heller inte gått igenom vid detta skede, så ta bort det, och alla tillämpningsuppgifter får vara minst nivå 2”. Ändringen är gjord med `tools/mato1-gransvarde-utan-e-2026-12-17.py`.
+
+- **Talet e (13 kort i gransvarde, inga i kontinuitet).** Modellerna har kvar sina sammanhang, men potensen \(e^{-kt}\) är bytt mot en exponentialfunktion \(a^t\) med \(0<a<1\), som eleverna känner från Ma2. Till exempel är kaffets temperatur nu \(T(t)=21+70\cdot0{,}95^t\). Basen ligger nära \(e^{-k}\), så figuren i 1.1506 stämmer fortfarande, och alla svar är desamma. Lösningarna förklarar att \(a^t\) går mot 0 eftersom basen ligger mellan 0 och 1.
+  - Korten är 1.431, 1.435, 1.520, 1.521, 1.1501, 1.1506, 1.1525, 1.1565, 1.1584, 1.1665 och 1.1680.
+  - I 1.454 är \(e^x+7\) bytt mot \(2^x+7\), och i 1.1527 \(e^x\) mot \(2^x\).
+- **Tillämpningar till nivå 2 (7 kort).** I gransvarde gäller det 1.942 (spänning) och 1.1570 (tryckeri). I kontinuitet gäller det 1.925 (vattennivå), 1.926 och 1.1594 (parkeringshus), 1.1434 (porto) och 1.1601 (gym).
+
+Efter ändringen har gransvarde nivåerna {1: 34, 2: 57, 3: 36, 4: 14, 5: 7} och kontinuitet {1: 25, 2: 44, 3: 24, 4: 14, 5: 8}. På nivå 1 finns nu bara uppgifter utan sammanhang.
+
+Beslutstestet `mato1-gransvarde-enkla-2026-12-17` kontrollerar att e inte finns i områdena, att modellerna har kvar sina svar och att ingen uppgift på nivå 1 har ett sammanhang. Nivåantalen i `ma3-gransvarde-2-2026-12-10`, `ma3-gransvarden-2026-10-24`, `ma3-kontinuitet-2026-10-24`, `ma3-kontinuitet-2026-12-08` och `ma3-kontinuitet-2-2026-12-10` följer beslutet. Rättningskontrollen: 5909 kort, inga fel.
+

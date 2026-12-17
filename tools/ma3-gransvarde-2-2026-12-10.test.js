@@ -25,7 +25,7 @@ test('32 kort 1.1560–1.1591 med rätt metadata och nivåer', () => {
     if (np) assert.deepEqual([q.niva, q.poang], np, q.id);
   }
   // 2026-12-17: 1.1565 och 1.1567 nivå 1 → 2, 1.1575 och 1.1578 nivå 2 → 3 (användarbeslut om enklare nivå 1–2).
-  assert.deepEqual(niv, { 1: 10, 2: 10, 3: 7, 4: 3, 5: 2 });
+  assert.deepEqual(niv, { 1: 9, 2: 11, 3: 7, 4: 3, 5: 2 }); // 2026-12-17: 1.1570 (tryckeri) är en tillämpning, nivå 2
 });
 
 test('facit, ledtrådar och flerval följer reglerna', () => {
