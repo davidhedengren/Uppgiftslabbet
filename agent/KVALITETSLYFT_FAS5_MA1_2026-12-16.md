@@ -427,3 +427,27 @@ Kontroller:
 - Mobil och dator med lösning: inga för breda rader. Genomläst skärmbild: 4.590.
 - Validatorn har inga fynd i området, och INFO i Ma1 är 170. Testerna som läser Ma1-banken ger samma resultat före
   och efter.
+
+## Volym och begränsningsarea (2026-12-17)
+
+Skript: `tools/bygg-fas5-ma1-volym-2026-12-17.py`, alla 39 uppgifter.
+
+Brister och åtgärder:
+- Ungefär 20 facit var löpande text eller hade mallrubriker med bara formeln. I 4.539 stod en lista över orelaterade
+  enhetsbyten. Nu följer alla FACITMALL, och rubrikerna säger vad formeln används till: ”Akvariet är ett rätblock:
+  \(V=l\cdot b\cdot h\)”, ”Vattnet stiger som en cylinder”, ”Sidan är en rektangel: omkretsen gånger höjden”. Där
+  det behövs finns ett steg som gör om till liter eller dl.
+- Trasig formel i 4.538 (”1 d m^3”). Orimliga svarsrader i 4.541 (”71,995 cm³”), 4.542 (”5,5753 liter”) och 4.547
+  (”376,99 cm²”) är nu ”cirka …”.
+- Exakta svar: 4.540, 4.541, 4.542, 4.547, 4.569 och 4.596 hade avrundade facitvärden. 4.583, 4.587, 4.703, 4.706,
+  4.707, 4.713 och 4.715 hade toleranser på 0,05–0,5 för π-värden. Nu gäller exakta värden med `tolerans` 1e-9 och
+  talformat.
+  - 4.595 behåller 1 527 ± 3,5, eftersom KG underkände ”1 530” mot det exakta 1 526,8 när `kgInstruktion` begär
+    tiotal.
+- Dubblett: 4.594 gav samma volym som 4.593 (1,44 m³). Gruset ligger nu 6 cm djupt, vilket ger 1 080 liter och
+  44 säckar. Texten och figurens beskrivning är ändrade.
+
+Kontroller:
+- `kg-sjalvrattning-kontroll.cjs` på alla 39 kort: 0 fel. 4.596 kräver en decimal enligt `kgInstruktion`.
+- Mobil och dator med lösning: inga för breda rader. Genomläst skärmbild: 4.594.
+- Validatorn: inga fynd i området, INFO i Ma1 170. Tester som läser Ma1-banken: samma resultat före och efter.

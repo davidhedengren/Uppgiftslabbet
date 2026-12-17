@@ -329,3 +329,18 @@ test('omkrets_area: steglistor utan orelaterade enhetsbyten, nya sammanhang och 
   for (const x of ['4.721', '4.722', '4.726', '4.728', '4.730', '4.733']) assert.ok(id(x).tolerans <= 1e-9, x);
   assert.ok(Math.abs(id('4.568').rättSvar[1] - (400 / Math.PI - 100)) < 1e-9);
 });
+
+test('volym: steglistor, rimliga svarsrader, exakta π-svar och ny volym i 4.594', () => {
+  const omr = bank.filter(q => q.omr === 'volym');
+  for (const q of omr) {
+    assert.match(q.s, /facit-steglista/, q.id);
+    assert.doesNotMatch(q.s, /1 kg = 1 000 g|1 d m\^\{3\}|71,995|5,5753|376,99/, q.id);
+  }
+  assert.match(text(id('4.594').t), /djupet 6 cm/);
+  assert.doesNotMatch(id('4.594').t, /8 cm/);
+  assert.equal(id('4.594').rättSvar, 44);
+  const nara = (x, v) => assert.ok(Math.abs(Number(id(x).rättSvar) - v) < 1e-9 && id(x).tolerans <= 1e-9, x);
+  nara('4.540', 0.54 * Math.PI); nara('4.541', Math.PI * 6.25 * 11 / 3); nara('4.542', 4 * Math.PI * 1331 / 3000);
+  nara('4.547', 120 * Math.PI); nara('4.569', Math.PI * 12.25 * 12 / 100); nara('4.596', 4.04);
+  for (const x of ['4.583', '4.587', '4.703', '4.706', '4.707', '4.713', '4.715']) assert.ok(id(x).tolerans <= 1e-9, x);
+});
