@@ -96,6 +96,8 @@ identiska uppgiftstexter inom området).
 | mato1 | trig_ratvinkliga | 4 | Kvalitetslyft fas 5 (Claude Opus 5.5), hela området (103 kort) läst; sammanhangen är redan realistiska. `mato1_topp_trig_ratvinkliga.py`. Punkter formelsatta, ”Tornets topp syns”, ”Vajern bildar 52°”. |
 | mato1 | trig_ekvationer | 1 | Kvalitetslyft fas 5 (Claude Opus 5.5), hela området (96 kort) läst; språket och sammanhangen är redan i gott skick. `mato1_topp_trig_ekvationer.py`. ”När dörren är öppen vinkeln v”. |
 | mato1 | trig_tillampningar | 19 | Kvalitetslyft fas 5 (Claude Opus 5.5), hela området (79 kort) läst. `mato1_topp_trig_tillampningar.py`. Punkter, sidor och vinklar formelsatta (”Punkterna A och B”, ”AB = 50 m”), ”mittemot”, 4.58 ”triangeln båt–A–B”, 4.421 nämnde inte A. Fråga läraren: 4.03/4.248, 4.23/4.108, 4.83/4.110 och 4.73/4.106 har samma tal. |
+| mato1 | linjar_optimering | 7 | Kvalitetslyft fas 5 (Claude Opus 5.5), hela området (82 kort) läst; sammanhangen är redan realistiska. `mato1_topp_linjar_optimering.py`. Hörnpunkter och variabler som stod som vanlig text är formelsatta. |
+| mato1 | geometriska_summor | 2 | Kvalitetslyft fas 5 (Claude Opus 5.5), hela området (102 kort) läst; sammanhangen är redan realistiska. `mato1_topp_geometriska_summor.py`. Kvoten heter k som i resten av området, 4.75 ”maxhöjderna efter studsar”. Därmed är hela Ma3c genomläst. |
 
 Samordning: `agent/KVALITETSLYFT_2026-12-16.md` (fas 5, redaktionell granskning) är samma arbete; den här sessionen för in sina områden där.
 
