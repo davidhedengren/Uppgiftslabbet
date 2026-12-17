@@ -791,3 +791,29 @@ test('samhallsliv: rubriker, nya sammanhang i stället för kloner, svarsenheter
   assert.ok(id('6.414').alternativ.some(a => a.txt === 'Pascal och Fermat'));
   assert.deepEqual([id('6.38').miniräknare, id('6.38').geogebra], [true, false]);
 });
+
+test('programmering: egna rubriker i stället för mallrubriken, nya program i stället för kloner', () => {
+  const omr = bank.filter(q => q.omr === 'programmering');
+  assert.equal(omr.length, 34);
+  for (const q of omr) {
+    for (const s of [q.s, ...(q.spelDelar || []).map(d => d.s || '')]) {
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/class="facit-rubrik"/g) || []).length, q.id);
+      assert.doesNotMatch(s, /Följ programmet rad för rad och håll reda på variablernas värden/, q.id);
+      assert.equal((s.match(/\\\[/g) || []).length, (s.match(/\\\]/g) || []).length, q.id);
+    }
+    const delLedtradar = (q.spelDelar || []).map(d => text(d.ledtrad));
+    assert.equal(new Set(delLedtradar).size, delLedtradar.length, q.id);
+  }
+  const texter = omr.map(q => text(q.t).trim());
+  assert.equal(new Set(texter).size, texter.length);
+  assert.ok(omr.filter(q => /^vad skriver programmet ut/i.test(text(q.t).trim())).length <= 5);
+  // Programmen körs här.
+  const forst = (start, f, villkor) => { let x = start, n = 0; while (villkor(x)) { x = f(x); n++; } return n; };
+  assert.equal(id('6.33').rättSvar, forst(500, x => x * 0.8, x => x > 100));
+  let x = 80; for (let i = 0; i < 3; i++) x = x / 2 + 10; nara(id('6.418').rättSvar, x);
+  let s = 0; for (let v = 1; v <= 10; v++) if (v % 2 === 0) s += v; assert.equal(id('6.423').rättSvar, s);
+  let saldo = 2000; for (let i = 0; i < 3; i++) saldo = saldo * 1.04 - 300; assert.equal(id('6.427').rättSvar, Math.round(saldo));
+  assert.equal(id('6.403').rättSvar, 10 + 20 + 30 + 40 + 50);
+  nara(id('6.14').rättSvar[2], 1000 * 1.07 ** 4); assert.equal(id('6.14').kgInstruktion, undefined);
+  assert.equal(id('6.14').spelDelar[2].kgInstruktion, undefined);
+});

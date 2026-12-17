@@ -1168,3 +1168,41 @@ Kontroller:
 - Tester som läser Ma1-banken: samma resultat utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
 
 Nästa: `programmering` i kapitel 6.
+
+## Programmering (2026-12-17, kapitel 6 klart)
+
+`tools/bygg-fas5-ma1-programmering-2026-12-17.py`, 30 av 34 uppgifter ändrade. 6.34, 6.405, 6.406 och 6.439 hade redan
+bra facit och är orörda.
+
+- Facit: tolv facit hade samma mallrubrik, ”Följ programmet rad för rad och håll reda på variablernas värden”, och
+  6.422–6.427 hade inga steg. Nu beskriver rubrikerna det som händer i just programmet: ”`range(1, 6)` ger talen 1–5”,
+  ”Pröva villkoren uppifrån”, ”Varje år: först räntan, sedan uttaget”, ”Lista värdena som uppfyller villkoret” osv.
+- 6.435: formeln i facit saknade sitt avslutande `\]`, så steget visades som rå LaTeX.
+- Kloner med nya program:
+
+  | Uppgift | Var samma som | Nu |
+  |---|---|---|
+  | 6.33 | 6.420 (1 000 kr · 1,07 tills 2 000 kr, svar 11) | läkemedel 500 mg · 0,8 så länge mängden är över 100 mg (8) |
+  | 6.403 | 6.421 (1 + 2 + … + 5) | Majas sparande 10 + 20 + … + 50 (150) |
+  | 6.418 | 6.433 (x = 2x ± 1 från 5 tre gånger) | x = x/2 + 10 från 80 (27,5) |
+  | 6.423 | 6.440 (räkna tal delbara med 3 eller 4) | summan av de jämna talen 1–10 (30) |
+  | 6.427 | 6.441 (insättning och 5 % ränta) | konto med 4 % ränta och uttag 300 kr per år (1313) |
+
+- Sammanhang: 6.13 (sparkapital), 6.401 (pris som höjs 2 % per år), 6.402 (planta som växer 4 cm i veckan).
+- Inledningar: tio uppgifter började med ”Vad skriver programmet ut?” (validatorfynd). Fem har fått en annan inledning
+  (6.418, 6.421, 6.423, 6.430, 6.432), och fyndet är borta.
+- 6.14: delkorten har egna ledtrådar. Svaret i c lagras oavrundat (1 000 · 1,07⁴), och ”Avrunda till två decimaler.” är
+  borttaget ur KG.
+- Låsta värden behålls: 6.430–6.441 (`ma1-omgang-d-2026-10-24`, som också förbjuder samma svar som andra kort i
+  området) och alternativen i 6.405 (`saknat-underlag-2026-11-06`). Därför ändrades klonerna 6.423 och 6.427, inte
+  6.440 och 6.441.
+
+Kontroller:
+- `kg-fler.cjs` på alla 34 uppgifter (37 kort). ”106” godtas för 106,1208 i 6.401 och ”1655,1” för 1655,06 i 6.441.
+  Båda är korrekta avrundningar (beslut 2026-10-19).
+- Mobil och dator med lösning (32 kort): två breda rader (6.417 och 6.427) är delade, sedan inga. Genomläst skärmbild:
+  6.33.
+- Validatorn: inga fynd i området. Ma1 har ett fynd färre (51 och 144).
+- Tester som läser Ma1-banken: samma resultat utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
+
+Nästa: kapitel 7, med början i `proportionalitet_yrke`.
