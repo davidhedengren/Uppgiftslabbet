@@ -12137,6 +12137,7 @@ document.getElementById('lrNollstall')?.addEventListener('click',()=>{
    Bara figurens egen span ändras i texten; resten av t skrivs inte om. */
 const LR_BILD_MIN=20, LR_BILD_STEG=10;
 const LR_FIG_RE=/<span class="fig[^"]*"[^>]*>[\s\S]*?<\/span>/gi;
+const LR_RA_FIG_RE=/(<span class="fig[^"]*"[^>]*>[\s\S]*?<\/span>)|<svg\b[\s\S]*?<\/svg>|<img\b[^>]*>/gi;
 function lrFigNyckel(fig){
   const m=fig?.querySelector('svg,img');
   if(!m) return '';
@@ -12172,16 +12173,31 @@ function bladSattFigurstorlek(index,nyckel,pct,bas){
     const x=state.blad[i];
     if(!x?.t) continue;
     let träff=false;
-    const t=x.t.replace(LR_FIG_RE,html=>{
-      if(träff||lrFigurHTMLNyckel(html)!==nyckel) return html;
-      träff=true;
+    const ändra=html=>{
       if(pct==null) return lrNollstallFigurHTML(html);
       // data-bildlr: storleken är vald på pappret och får gå över utskriftens vanliga tak.
       const box=document.createElement('div');
       box.innerHTML=sättFigurBreddHTML(html,pct,bas);
       box.querySelector('.fig')?.setAttribute('data-bildlr','1');
       return box.innerHTML;
+    };
+    let t=x.t.replace(LR_FIG_RE,html=>{
+      if(träff||lrFigurHTMLNyckel(html)!==nyckel) return html;
+      träff=true;
+      return ändra(html);
     });
+    if(!träff){
+      // Figuren står direkt i texten utan <span class="fig"> (vanligt i bankerna).
+      // Den får ett omslag när storleken ändras; resten av texten lämnas orörd.
+      t=t.replace(LR_RA_FIG_RE,(html,figSpan)=>{
+        if(figSpan||träff) return html;
+        const box=document.createElement('div');
+        box.innerHTML=html;
+        if(lrFigNyckel(box)!==nyckel) return html;
+        träff=true;
+        return pct==null?html:ändra('<span class="fig">'+html+'</span>');
+      });
+    }
     if(träff&&t!==x.t){ state.blad[i]={...x,t,_redigerad:true}; ändrade=true; }
   }
   return ändrade;
@@ -12209,6 +12225,14 @@ function lrFigurInfo(fig,papper){
 }
 function lrBildverktyg(papper){
   const grupper=bladGrupper();
+  // Figurer som står direkt i texten, utan <span class="fig">, får ett omslag på pappret.
+  papper.querySelectorAll('.pdf-uppgifter > .pu :is(.pdf-uppgiftstext,.pdf-gruppinstruktion) :is(svg,img)').forEach(m=>{
+    if(m.closest('.fig,.katex,button,table')||m.parentElement?.closest('svg')) return;
+    const omslag=document.createElement('span');
+    omslag.className='fig';
+    m.before(omslag);
+    omslag.appendChild(m);
+  });
   papper.querySelectorAll('.pdf-uppgifter > .pu .fig').forEach(fig=>{
     if(fig.closest('.lr-bildverktyg')||fig.parentElement?.closest('.fig')) return;
     const nyckel=lrFigNyckel(fig);
