@@ -1081,4 +1081,48 @@ Kontroller:
 - Tester som läser Ma1-banken: samma resultat utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125). Dess delar om 5.554 och
   5.97 går igenom.
 
-Hela kapitel 5 är klart. Nästa: kapitel 6 (`kalkylprogram`, `samhallsliv`, `programmering`).
+Hela kapitel 5 är klart.
+
+## Kalkylprogram och privatekonomi (2026-12-17, första området i kapitel 6)
+
+Skript: `tools/bygg-fas5-ma1-kalkylprogram-2026-12-17.py`. Det ändrar alla 41 uppgifter i `kalkylprogram`.
+
+Brister och åtgärder:
+- Rubriker:
+  - Facit var en eller två rader utan rubrik. 6.45 och 6.123 hade mallfacit och mallledtrådar (”Metod: Identifiera
+    först vilka celler …”).
+  - Nu har varje steg en rubrik med regeln eller formeln, till exempel ”Procentuell förändring: (nytt − gammalt)/gammalt”,
+    ”När formeln kopieras nedåt ökar radnumren lika mycket” och ”Dollartecken låser en referens”.
+  - Formler i facit står som kod och kontrolleras med värdena i bladet.
+- Delledtrådar: delkorten i 15 flerdelsuppgifter delade huvudledtråden. Nu har varje delkort en egen.
+- Kloner och nästan-kloner:
+
+  | Uppgift | Var samma som | Nu |
+  |---|---|---|
+  | 6.04, 6.127 | andel som återstår av budgeten (6.123 c, 6.125) | hyreshöjning (42 %), mat och resor (25 %) |
+  | 6.129 | 6.01 (240 → 264, 10 %) | elräkning 1 250 → 1 400 kr (12 %) |
+  | 6.131 | 6.47 (25 % rabatt) | cykel på rea, 15 % (4 080 kr) |
+  | 6.20 | 6.132 (spara en procent av lönen) | 20 % av studiebidraget (250 kr) |
+  | 6.125 | abstrakt | Noahs resekassa |
+
+- Figurer och text:
+  - 6.123: figuren visade ”övrigt: 9 600 kr”, alltså svaret på a). Etiketten är nu ”kvar”.
+  - 6.128: den onödiga variabeln \(p\) är borttagen ur texten.
+- Svarsfält:
+  - 6.50 a: alternativen A–D stod i texten, och svaret var bokstaven B. Delkortet är nu ett flervalskort med
+    kommentarer, och på papper är frågan öppen.
+  - 6.128: svaret lagras oavrundat och ”Avrunda till två decimaler.” är borttaget ur KG.
+  - Svar i kronor och procent har svarEnhet: 6.04, 6.20, 6.37, 6.125, 6.127–6.129, 6.131 och 6.132.
+- Låsta värden behålls:
+  - 6.450–6.458 (omgång F). 6.457 har fortfarande inget rått dollartecken.
+  - 6.419 (verktyg).
+
+Kontroller:
+- `kg-fler.cjs` på alla 41 uppgifter (79 kort): inga fel. ”2” godtas för 2,48 % i 6.37, eftersom det är en korrekt
+  avrundning (beslut 2026-10-19).
+- Mobil och dator med lösning (64 kort): fem breda rader är delade, sedan inga. Genomlästa skärmbilder: 6.50 a och
+  6.123 a.
+- Validatorn: inga fynd i området. Ma1 har ett fynd färre i båda kolumnerna (51 och 146).
+- Tester som läser Ma1-banken: samma resultat utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
+
+Nästa: `samhallsliv` och `programmering` i kapitel 6.

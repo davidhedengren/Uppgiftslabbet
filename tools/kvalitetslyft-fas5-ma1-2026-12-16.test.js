@@ -733,3 +733,26 @@ test('signifikans: rubriker i varje steg, nya sammanhang i kloner, egna ledtråd
   assert.doesNotMatch(JSON.stringify(id('5.211').alternativ), /hur troligt det är/);
   assert.match(id('5.11').t, /<th>Studie X<\/th><th>Studie Y<\/th>/);
 });
+
+test('kalkylprogram: rubriker, egna delledtrådar, nya sammanhang och omräknade svar', () => {
+  const omr = bank.filter(q => q.omr === 'kalkylprogram');
+  assert.equal(omr.length, 41);
+  for (const q of omr) {
+    for (const s of [q.s, ...(q.spelDelar || []).map(d => d.s || '')]) {
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/class="facit-rubrik"/g) || []).length, q.id);
+      assert.doesNotMatch(s, /Metod: Identifiera/, q.id);
+    }
+    const delLedtradar = (q.spelDelar || []).map(d => text(d.ledtrad));
+    assert.equal(new Set(delLedtradar).size, delLedtradar.length, q.id);
+  }
+  nara(id('6.04').rättSvar, 7770 / 18500 * 100); nara(id('6.20').rättSvar, 0.2 * 1250);
+  nara(id('6.125').rättSvar, (5000 - 1350) / 5000 * 100); nara(id('6.127').rättSvar, (3600 + 1900) / 22000 * 100);
+  nara(id('6.128').rättSvar, (10200 - (32000 * 1.03 * 0.85 - 18400 * 1.04)) / 10200 * 100);
+  nara(id('6.129').rättSvar, (1400 - 1250) / 1250 * 100); nara(id('6.131').rättSvar, 4800 * 0.85);
+  nara(id('6.37').rättSvar, (1 - 1.06 * 0.92) * 100);
+  assert.equal(id('6.128').kgInstruktion, undefined); assert.doesNotMatch(id('6.128').t, /\\\(p\\\)/);
+  assert.doesNotMatch(id('6.123').t, /övrigt: 9.600/);
+  const a = id('6.50').spelDelar[0];
+  assert.equal(a.alternativ.find(x => x.ratt).txt, id('6.50').rättSvar[0]);
+  assert.doesNotMatch(id('6.50').t + a.t, /<br>B\. /);
+});
