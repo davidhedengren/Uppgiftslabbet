@@ -817,3 +817,33 @@ test('programmering: egna rubriker i stället för mallrubriken, nya program i s
   nara(id('6.14').rättSvar[2], 1000 * 1.07 ** 4); assert.equal(id('6.14').kgInstruktion, undefined);
   assert.equal(id('6.14').spelDelar[2].kgInstruktion, undefined);
 });
+
+test('proportionalitet_yrke: inga mallfacit eller delade ledtrådar, nya sammanhang och exakta svar', () => {
+  const omr = bank.filter(q => q.omr === 'proportionalitet_yrke');
+  assert.equal(omr.length, 54);
+  for (const q of omr) {
+    for (const s of [q.s, ...(q.spelDelar || []).map(d => d.s || '')]) {
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/class="facit-rubrik"/g) || []).length, q.id);
+      assert.doesNotMatch(s, /Bestäm sedan den okända storheten|Räkna först ut värdet för en enhet|Antal gånger pris per styck/, q.id);
+    }
+    const delLedtradar = (q.spelDelar || []).map(d => text(d.ledtrad));
+    assert.equal(new Set(delLedtradar).size, delLedtradar.length, q.id);
+    assert.doesNotMatch(text(q.t), /Svara i (kg|gram|liter)\./, q.id);
+  }
+  const ledtradar = ids => new Set(ids.map(x => text(id(x).ledtrad))).size;
+  assert.equal(ledtradar(['7.402', '7.403', '7.404', '7.405', '7.406', '7.407', '7.408', '7.409', '7.410']), 9);
+  const texter = omr.map(q => text(q.t).trim());
+  assert.equal(new Set(texter).size, texter.length);
+  assert.doesNotMatch(text(id('7.153').t), /förhållandet 1:20/);
+  // Svaren räknas om här.
+  assert.deepEqual(id('7.144').rättSvar, [30 / 2.5, 5 * 30 / 2.5, 90 / (30 / 2.5)]);
+  assert.deepEqual(id('7.158').rättSvar, [8 * 40 / 5, 12 * 40 / 5, 100 / (40 / 5)]);
+  assert.deepEqual(id('7.81').rättSvar, [5, 2.25 / 0.9 * 100, 50 / 5]);
+  assert.deepEqual(id('7.154').rättSvar, [0.45 * 400, 400 - 0.45 * 400]);
+  nara(id('7.149').rättSvar, 2.4 / 8 * 25); nara(id('7.151').rättSvar, 0.75 / 2.5 * 8);
+  nara(id('7.43').rättSvar, 0.8 / 6 * 100); nara(id('7.157').rättSvar[2], 50 / 240 * 100);
+  nara(id('7.09').rättSvar[0], 31.5 * 2 / 9 / 0.95); nara(id('7.09').rättSvar[1], 31.5 * 7 / 9 / 0.9);
+  nara(id('7.147').rättSvar, 5 + (3150 - 7 * 0.85 * 60 * 5) / (6 * 0.85 * 60));
+  assert.equal(id('7.43').kgInstruktion, undefined); assert.equal(id('7.157').spelDelar[2].kgInstruktion, undefined);
+  assert.equal(id('7.161').kgInstruktion, undefined); assert.equal(id('7.161').svarEnhet, '%');
+});

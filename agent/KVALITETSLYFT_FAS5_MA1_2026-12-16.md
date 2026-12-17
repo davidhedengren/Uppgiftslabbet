@@ -1206,3 +1206,45 @@ Kontroller:
 - Tester som läser Ma1-banken: samma resultat utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
 
 Nästa: kapitel 7, med början i `proportionalitet_yrke`.
+
+## Proportionalitet i yrkeslivet (2026-12-17, första området i kapitel 7)
+
+Skript: `tools/bygg-fas5-ma1-proportionalitet-yrke-2026-12-17.py`. 50 av 54 uppgifter ändrade. 7.722, 7.724, 7.726 och
+7.732 hade redan egna facit och sammanhang och lämnades orörda.
+
+- Mallfacit och mallledtrådar (”Räkna först ut värdet för en enhet”, ”Använd proportionalitet”) i 7.57, 7.81, 7.144 och
+  7.402–7.410 är ersatta med rubriker och ledtrådar för just uppgiften, med regeln utskriven
+  (”Proportionalitet: \(y=k\cdot x\)”, ”Delning i förhållandet 23 : 15”).
+- 7.79 hade ett facit utan lösning. Nu: 456 kg delas i förhållandet 23 : 15, alltså 276 kg och 180 kg, k = 100 och
+  p = 10.
+- Kloner med nya sammanhang:
+
+  | Uppgift | Nu | Svar |
+  |---|---|---|
+  | 7.149 | buljong, 2,4 L till 8 portioner, 25 portioner | 7,5 L |
+  | 7.144 | golvlack, 2,5 L räcker till 30 m² | 12, 60, 7,5 |
+  | 7.403 | takfärg, 3 L räcker till 21 m², tak på 35 m² | 5 |
+  | 7.81 | omvända frågor (hur mycket koncentrat, hur stor volym, vilken halt) | 5 g, 250 ml, 10 % |
+  | 7.154 | sylt med 45 % socker, 400 g | 180, 220 |
+  | 7.158 | dosering 40 ml per 5 L | 64 ml, 96 ml, 12,5 liter |
+  | 7.146 | bageri | 630 bullar |
+  | 7.151 | växtnäring | 2,4 dl |
+
+- Sammanhang: 7.01 (fisk), 7.09 och 7.42 (saft), 7.10 (fogbruk), 7.66 (förpackningsmaskin), 7.145 (bassäng),
+  7.150 (kakelplattor), 7.152 och 7.156 (fönsterputs), 7.160 (spolarvätska). 7.153 har inte längre ”förhållandet 1:20”
+  i frågan, eftersom det var det eleven skulle räkna fram.
+- Svarsinstruktioner i `t` (”Svara i gram.”) är flyttade till `kgInstruktion`. Exakta svar lagras i 7.09
+  (7/0,95 och 24,5/0,9), 7.43, 7.147, 7.157 c och 7.159, och avrundningskraven är borttagna (beslut 2026-10-19).
+- `svarEnhet` på alla numeriska svar (kg, liter, ml, %, L).
+- Låsta värden behålls: 7.01 och 7.10 (`felrapporter-2026-10-12-0958`), 7.161 med `rättSvar` som strängen '14'
+  (`fellogg-2026-11-04-0757`), 7.142 och 7.147 (samma test) och 7.720–7.732 (`ma1-omgang-c`, inga samma svar som
+  andra kort i området).
+
+Kontroller:
+- `kg-fler.cjs` på alla 54 uppgifter (85 kort, flerfältsuppgifterna 7.09 och 7.159 fält för fält). Korrekta grövre
+  avrundningar godtas: ”10 %” för 7.43, ”8” för 7.144 c, ”9” för 7.147 och ”7” för 7.09.
+- Mobil och dator med lösning (67 kort): breda rader i 7.145 och 7.159 är delade, sedan inga. Genomläst skärmbild: 7.79.
+- Validatorn: inga fynd i området. Ma1 har två fynd färre (51 och 142).
+- Tester som läser Ma1-banken: samma resultat utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
+
+Nästa: `skala_likformighet`.
