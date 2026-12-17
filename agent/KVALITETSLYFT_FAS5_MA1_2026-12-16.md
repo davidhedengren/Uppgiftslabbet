@@ -1418,3 +1418,47 @@ Kontroller:
 - Tester som läser Ma1-banken: samma resultat som före ändringen, utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
 
 Nästa: `spill_svinnostnad`.
+
+## Spill och svinn (2026-12-17, kapitel 7)
+
+Byggskript: `tools/bygg-fas5-ma1-spill-svinnostnad-2026-12-17.py`. Alla 45 uppgifter är ändrade.
+
+- Mallrubrikerna ”Spillpåslag: beställning = behov · (1 + spill)” (fjorton facit), ”Svinn: kvar = mängd · (1 − svinn)”
+  (sex), ”Svinn i procent”, ”Utbyte …” och ”Antal gånger pris per styck” är ersatta. Rubrikerna säger nu vad som
+  händer med just de talen, till exempel ”20 % försvinner, så 80 % blir kvar”. Tolv facit saknade rubriker.
+- Delkorten i 7.18 och 7.25 hade mallfacit och mallledtråd om kostnader (”Metod: Dela först upp kostnaden i sina
+  delar …”), och delkorten i 7.30 hade samma ledtråd. 7.454–7.465 delade ledtråden ”Spill läggs till nettobehovet …”,
+  också i svinnuppgifterna, där något försvinner. 7.466–7.469 delade en ledtråd. Alla har nu egna ledtrådar.
+- 7.18 b avslöjade svaret på a (”med den exakta mängden 58,24 m²”) och hade ”avrunda till hela kronor” i uppgiften.
+  7.225 och 7.226 hade ett stycke inuti ett annat stycke. 7.539 använde golvfunktionen ⌊ ⌋, och nu förklaras samma
+  sak med ord.
+- Avrundningskrav i kgInstruktion (7.06, 7.18, 7.25, 7.222, 7.458, 7.539, 7.540, 7.761) är borttagna. Svaren lagras
+  exakt (till exempel 58,24, 16 831,36 och 12,96), och KG godtar korrekt avrundade svar. Svar som var text (7.25,
+  7.30 och 7.74) är nu tal med enhet. Procentsvar rättas som tal med enheten %.
+- Samma svar eller nästan samma uppgift har fått nya tal eller sammanhang:
+
+  | Uppgift | Nu | Svar |
+  |---|---|---|
+  | 7.30 a | trädäck 25 m², 12 % (var samma som 7.454) | 28 m² |
+  | 7.223 | staketnät, 7 412 kr (hade samma svar som 7.229) | 9 % |
+  | 7.227 | rör, 81 m med 8 % spill (svaret 50 fanns i tre uppgifter) | 75 m |
+  | 7.464 | gipsskivor, 61,6 m² kvar | 70 m² |
+  | 7.540 | räkor, utbyte 40 % (var nästan samma som 7.757) | 7,5 kg |
+  | 7.456 | panel till en bastu (var kabel med 5 % som 7.762) | 84 m |
+  | 7.457 | morötter (området hade fyra potatisuppgifter) | 4 kg |
+  | 7.461 | benfritt lammkött | 5 kg |
+
+  Sammanhang har också lagts till i 7.06 (klinker), 7.18 (klinker), 7.25 (badrumsgolv), 7.30 b och c (kabel,
+  trädgårdsmur), 7.222 (trall), 7.224 (staketnät), 7.225 (elektriker), 7.226 (kantsten), 7.228 (panel), 7.229
+  (golvlist) och 7.763 (parkett). Nu har inga två uppgifter i området samma enkla svar.
+- Låsta värden behålls: 7.06 (`felrapporter-2026-10-12-0958`) och 7.752–7.763 (`ma1-omgang-d-2026-10-24`, där inget
+  annat kort i området får ha samma svar som de tolv).
+
+Kontroller:
+- `kg-fler.cjs` på alla 45 uppgifter (58 kort): inga verkliga fel. 7.25 c godtar 0,2 för 0,18, en korrekt avrundning.
+- Mobil och dator med lösning (53 kort): inga breda rader, efter att tre långa formler delats på två rader.
+  Genomläst skärmbild: 7.18c.
+- Validatorn: inga fynd i området (51 och 139).
+- Tester som läser Ma1-banken: samma resultat som före ändringen, utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
+
+Nästa: `kostnadsberakningar`.

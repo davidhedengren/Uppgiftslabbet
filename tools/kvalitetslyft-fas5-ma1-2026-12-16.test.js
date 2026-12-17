@@ -963,3 +963,30 @@ test('matfel_felmarginal: rubriker, egna ledtrådar, figurer utan svaret och egn
   // 7.05 behåller fyra kommenterade alternativ (ma1-samband-matning-2026-11-02).
   assert.equal(id('7.05').alternativ.length, 4);
 });
+
+test('spill_svinnostnad: rubriker, egna ledtrådar, inga avrundningskrav och olika svar', () => {
+  const omr = bank.filter(q => q.omr === 'spill_svinnostnad');
+  assert.equal(omr.length, 45);
+  for (const q of omr) {
+    for (const s of [q.s, ...(q.spelDelar || []).map(d => d.s || '')]) {
+      assert.ok((s.match(/<li>/g) || []).length > 0, q.id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/class="facit-rubrik"/g) || []).length, q.id);
+      assert.doesNotMatch(s, /Spillpåslag: \\\(|Svinn: \\\(|Metod: |Antal gånger pris per styck/, q.id);
+    }
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      assert.doesNotMatch(String(d.kgInstruktion || ''), /Avrunda/, q.id);
+      assert.doesNotMatch(String(d.t || ''), /<p>[^<]*<p>/, q.id);
+    }
+    for (const d of q.spelDelar || []) assert.doesNotMatch(text(d.ledtrad), /Dela först upp kostnaden/, q.id);
+  }
+  const ledtradar = Array.from({ length: 16 }, (_, i) => text(id(`7.${454 + i}`).ledtrad));
+  assert.equal(new Set(ledtradar).size, 16);
+  assert.doesNotMatch(text(id('7.18').t), /58,24|avrunda/i);
+  // Inga dubbletter av enkla svar i området.
+  const enkla = omr.filter(q => typeof q.rättSvar === 'number').map(q => Math.round(q.rättSvar * 1e6));
+  assert.equal(new Set(enkla).size, enkla.length);
+  nara(id('7.18').rättSvar[2], 52 * (1.12 - 1.05) * 289); nara(id('7.223').rättSvar, (7412 / 85 - 80) / 80 * 100);
+  nara(id('7.227').rättSvar * 1.08, 81); nara(id('7.464').rättSvar * 0.88, 61.6); nara(id('7.540').rättSvar * 0.4, 3);
+  nara(id('7.539').rättSvar[1], (5 * 4.2 - 14 * 1.3) / (5 * 4.2) * 100);
+  nara(id('7.30').rättSvar[0], 25 * 1.12);
+});
