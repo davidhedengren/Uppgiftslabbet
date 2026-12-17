@@ -4590,6 +4590,12 @@ table.data th,table.data td{border-color:var(--x-line)!important}
   cursor:nwse-resize;touch-action:none;opacity:0;transition:opacity .12s;z-index:6}
 .lr-fig:hover>.lr-bildhorn,.lr-fig.lr-fig-drar>.lr-bildhorn{opacity:1}
 .ru-storlek-tips{margin-top:6px}
+.lr-papper .lr-tabell{position:relative;width:fit-content;max-width:100%}
+.lr-papper .lr-tabell>table{margin-left:0}
+.lr-papper .lr-tabell:hover,.lr-papper .lr-tabell.lr-fig-drar{outline:1.5px dashed var(--ed,#0F6B4F);outline-offset:3px}
+.lr-tabell:hover>.lr-bildverktyg,.lr-tabell:focus-within>.lr-bildverktyg,.lr-tabell.lr-fig-drar>.lr-bildverktyg,
+.lr-tabell:hover>.lr-bildhorn,.lr-tabell.lr-fig-drar>.lr-bildhorn{opacity:1}
+.lr-tabellverktyg{top:0;right:auto;left:calc(100% + 8px)}
 
 /* ── menyn ”Flytta till …” ───────────────────────────────────────────────── */
 .flyttmeny{position:fixed;z-index:2147483000;width:300px;max-width:calc(100vw - 16px);
@@ -6050,7 +6056,7 @@ function ulLösenordUpplåst(){
           <button class="knapp tyst liten" id="ruÅterBild" type="button">Återställ bild</button>
           <input class="ru-upload" id="ruFil" type="file" accept="image/*">
         </div>
-        <div class="ru-hjälp ru-storlek-tips">Bildens storlek ändrar du i <b>Redigera</b>, direkt på pappret.</div>
+        <div class="ru-hjälp ru-storlek-tips">Bildernas och tabellernas storlek ändrar du i <b>Redigera</b>, direkt på pappret.</div>
         <div class="ru-storlek" hidden>
           <div class="ru-storlek-topp">
             <label for="ruBildStorlek">Bildstorlek</label>
@@ -6204,6 +6210,7 @@ function ulLösenordUpplåst(){
     <div class="lr-body"><div class="lr-ark"><div class="lr-papper" id="lrPapper"></div></div></div>
     <div class="lr-fot">
       <span>Dra i <b>⠿</b> för att flytta en uppgift, eller klicka på <b>⠿</b> och välj var den ska stå.</span>
+      <span>Håll musen över en bild eller tabell för att ändra storleken.</span>
       <span><b>+</b> och <b>−</b> ändrar skrivutrymmet under uppgiften.</span>
       <span>Streckade linjer visar var sidorna bryts.</span>
       <span><kbd>Esc</kbd> stänger</span>
@@ -10173,8 +10180,10 @@ async function wordBlockTillElement(block,docx,{indent=0,after=90,bold=false}={}
       if(cells.length) rows.push(new TableRow({children:cells}));
     }
     if(rows.length){
+      // En tabell som har gjorts mindre i Redigera blir smalare även i Word.
+      const tabellskala=Math.min(1,(+block.getAttribute('data-tabellskala')||100)/100);
       return new Table({
-        width:{size:flode?77:100,type:WidthType.PERCENTAGE},
+        width:{size:Math.round((flode?77:100)*tabellskala),type:WidthType.PERCENTAGE},
         ...(standard?{borders:{top:kant,bottom:kant,right:kant,left:kant,insideVertical:kant,insideHorizontal:kant}}:{}),
         rows
       });
@@ -11999,6 +12008,7 @@ function layoutRita(){
   if(lrSvarDialog.open) lrSvarDialog.close();
   if(visaSvar) lrSvarsytor(papper);
   lrBildverktyg(papper);
+  lrTabellverktyg(papper);
 
   /* Gränserna går att skriva i direkt på pappret. Tomt fält återgår till
      det automatiskt beräknade värdet. */
@@ -12285,6 +12295,145 @@ document.getElementById('lrPapper')?.addEventListener('pointerdown',e=>{
     horn.removeEventListener('pointercancel',slut);
     fig.classList.remove('lr-fig-drar');
     if(pct!==(info.skala||100)) lrBildAndra(fig,pct,info);
+    else ritaBlad();
+  };
+  horn.addEventListener('pointermove',flytta);
+  horn.addEventListener('pointerup',slut);
+  horn.addEventListener('pointercancel',slut);
+},true);
+
+/* ── tabellstorlek direkt på pappret i layoutläget ──────────────────────────
+   Samma verktyg som för bilder: −, +, återställ och ett hörn att dra i.
+   Skalan sparas på tabellens starttagg (data-tabellskala och zoom), så hela
+   tabellen krymper eller växer, text och rutor, i Redigera och i PDF:en.
+   Bara starttaggen skrivs om; cellerna i uppgiftens text lämnas orörda.
+   Tabellen känns igen på antal rader × kolumner och klass, och på vilken i
+   ordningen den är bland likadana tabeller i uppgiften. */
+const LR_TAB_RE=/<table\b[^>]*>[\s\S]*?<\/table>/gi;
+const LR_TAB_MIN=40, LR_TAB_MAX=200;
+function lrTabNyckel(tab){
+  const rader=[...(tab.rows||[])];
+  const kol=rader.reduce((m,r)=>Math.max(m,r.cells.length),0);
+  return rader.length+'x'+kol+'|'+[...tab.classList].sort().join('.');
+}
+/* pct=null eller 100 tar bort den egna storleken. */
+function bladSattTabellstorlek(index,nyckel,n,pct){
+  let ändrade=false;
+  for(const i of index){
+    const x=state.blad[i];
+    if(!x?.t) continue;
+    let k=0;
+    const t=x.t.replace(LR_TAB_RE,html=>{
+      const box=document.createElement('div');
+      box.innerHTML=html;
+      const tab=box.querySelector('table');
+      if(!tab||lrTabNyckel(tab)!==nyckel||k++!==n) return html;
+      if(pct==null||pct===100){
+        tab.removeAttribute('data-tabellskala');
+        tab.style.removeProperty('zoom');
+        if(!tab.getAttribute('style')) tab.removeAttribute('style');
+      }else{
+        tab.setAttribute('data-tabellskala',String(pct));
+        tab.style.setProperty('zoom',String(pct/100));
+      }
+      const yttre=tab.outerHTML;
+      return html.replace(/^<table\b[^>]*>/i,yttre.slice(0,yttre.indexOf('>')+1));
+    });
+    if(t!==x.t){ state.blad[i]={...x,t,_redigerad:true}; ändrade=true; }
+  }
+  return ändrade;
+}
+function lrTabellInfo(ram,papper){
+  const tab=ram.querySelector('table');
+  const skala=+tab.getAttribute('data-tabellskala')||100;
+  const zoom=papper.getBoundingClientRect().width/papper.offsetWidth||1;
+  const bredd=tab.getBoundingClientRect().width/zoom;
+  const bas=bredd/(skala/100);                 // bredd vid 100 %
+  const kol=ram.parentElement?.clientWidth||bredd;
+  const max=Math.max(LR_TAB_MIN,Math.min(LR_TAB_MAX,Math.floor(kol/Math.max(1,bas)*100)));
+  return {tab,skala,bas,max,zoom};
+}
+function lrTabellverktyg(papper){
+  const grupper=bladGrupper();
+  papper.querySelectorAll('.pdf-uppgifter > .pu table').forEach(tab=>{
+    if(tab.closest('.fig,.lr-tabell')||tab.parentElement?.closest('table')) return;
+    const behållare=tab.closest('.pdf-uppgiftstext,.pdf-gruppinstruktion');
+    const pu=tab.closest('.pu[data-i]'),del=tab.closest('.pdf-deluppgift[data-i]');
+    if(!behållare||!pu) return;
+    const i=+(del||pu).dataset.i;
+    const grupp=grupper.find(g=>g.index.includes(i));
+    if(!grupp) return;
+    const nyckel=lrTabNyckel(tab);
+    const likadana=el=>[...el.querySelectorAll('table')].filter(t=>!t.closest('.fig')&&lrTabNyckel(t)===nyckel);
+    let n=likadana(behållare).indexOf(tab);
+    // En dels text står efter den gemensamma inledningen, som också finns i delens t.
+    if(del){ const inledning=pu.querySelector('.pdf-gruppinstruktion'); if(inledning) n+=likadana(inledning).length; }
+    const ram=document.createElement('div');
+    ram.className='lr-tabell';
+    ram.dataset.lrIndex=(del?[i]:grupp.index).join(',');
+    ram.dataset.lrNyckel=nyckel;
+    ram.dataset.lrN=String(n);
+    tab.before(ram);
+    ram.appendChild(tab);
+    const pct=+tab.getAttribute('data-tabellskala')||100;
+    ram.insertAdjacentHTML('beforeend',`<span class="lr-bildverktyg lr-tabellverktyg" contenteditable="false">
+      <button type="button" data-lrtab="minus" title="Mindre tabell" aria-label="Mindre tabell">−</button>
+      <span class="lr-bildpct">${pct} %</span>
+      <button type="button" data-lrtab="plus" title="Större tabell" aria-label="Större tabell">+</button>
+      <button type="button" data-lrtab="noll" title="Ursprunglig storlek" aria-label="Ursprunglig storlek"${tab.hasAttribute('data-tabellskala')?'':' disabled'}>↺</button>
+    </span><span class="lr-bildhorn lr-tabellhorn" contenteditable="false" title="Dra för att ändra tabellens storlek"></span>`);
+  });
+}
+function lrTabellAndra(ram,pct,info=lrTabellInfo(ram,document.getElementById('lrPapper'))){
+  const papper=document.getElementById('lrPapper');
+  const ny=pct==null?100:Math.max(LR_TAB_MIN,Math.min(info.max,Math.round(pct)));
+  if(ny===info.skala&&pct!=null) return;
+  const rulla=papper.closest('.lr-body'),topp=rulla?.scrollTop;
+  const index=ram.dataset.lrIndex.split(',').map(Number);
+  if(bladSattTabellstorlek(index,ram.dataset.lrNyckel,+ram.dataset.lrN,ny)){
+    ritaBlad();
+    if(rulla) rulla.scrollTop=topp;
+  }
+}
+document.getElementById('lrPapper')?.addEventListener('click',e=>{
+  const k=e.target.closest('[data-lrtab]');
+  if(!k) return;
+  e.preventDefault();e.stopPropagation();
+  const ram=k.closest('.lr-tabell');
+  if(!ram) return;
+  const info=lrTabellInfo(ram,document.getElementById('lrPapper'));
+  const nu=info.skala,v=k.dataset.lrtab;
+  if(v==='noll') lrTabellAndra(ram,null,info);
+  else if(v==='minus') lrTabellAndra(ram,Math.ceil(nu/LR_BILD_STEG)*LR_BILD_STEG-LR_BILD_STEG,info);
+  else if(v==='plus'){
+    if(nu>=info.max){ if(typeof ulMeddela==='function') ulMeddela('Tabellen är redan så stor som den kan bli på pappret.'); return; }
+    lrTabellAndra(ram,Math.floor(nu/LR_BILD_STEG)*LR_BILD_STEG+LR_BILD_STEG,info);
+  }
+},true);
+document.getElementById('lrPapper')?.addEventListener('pointerdown',e=>{
+  const horn=e.target.closest('.lr-tabellhorn');
+  if(!horn||e.button!==0) return;
+  const ram=horn.closest('.lr-tabell');
+  if(!ram) return;
+  e.preventDefault();e.stopPropagation();
+  const info=lrTabellInfo(ram,document.getElementById('lrPapper'));
+  const start=info.skala*info.bas/100,startX=e.clientX;
+  let pct=info.skala;
+  const etikett=ram.querySelector('.lr-bildpct');
+  ram.classList.add('lr-fig-drar');
+  horn.setPointerCapture?.(e.pointerId);
+  const flytta=ev=>{
+    const bredd=start+(ev.clientX-startX)/info.zoom;
+    pct=Math.max(LR_TAB_MIN,Math.min(info.max,Math.round(bredd/Math.max(1,info.bas)*100)));
+    info.tab.style.zoom=String(pct/100);
+    if(etikett) etikett.textContent=pct+' %';
+  };
+  const slut=()=>{
+    horn.removeEventListener('pointermove',flytta);
+    horn.removeEventListener('pointerup',slut);
+    horn.removeEventListener('pointercancel',slut);
+    ram.classList.remove('lr-fig-drar');
+    if(pct!==info.skala) lrTabellAndra(ram,pct,info);
     else ritaBlad();
   };
   horn.addEventListener('pointermove',flytta);
