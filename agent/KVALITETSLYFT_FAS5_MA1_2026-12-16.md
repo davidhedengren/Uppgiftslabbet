@@ -451,3 +451,30 @@ Kontroller:
 - `kg-sjalvrattning-kontroll.cjs` på alla 39 kort: 0 fel. 4.596 kräver en decimal enligt `kgInstruktion`.
 - Mobil och dator med lösning: inga för breda rader. Genomläst skärmbild: 4.594.
 - Validatorn: inga fynd i området, INFO i Ma1 170. Tester som läser Ma1-banken: samma resultat före och efter.
+
+## Sträckor och vinklar i rätvinkliga trianglar (2026-12-17)
+
+Skript: `tools/bygg-fas5-ma1-strackor-vinklar-2026-12-17.py`, 44 av 45 uppgifter. 8.12 är redan i gott skick och
+lämnas orörd.
+
+Brister och åtgärder:
+- De flesta facit var löpande text eller hade rubriker utan formel. Nu följer alla FACITMALL, och rubriken säger vilken
+  kvot som används och varför: ”Höjden ligger mitt emot vinkeln och stegen är hypotenusan: \(\sin v=\frac{h}{22}\)”.
+  Lösningen står i ett eget steg (”Lös ut den sökta sidan”).
+- Kloner och tunna sammanhang har fått nya tal och sammanhang: 4.04 (lina 24 m, 40°), 4.66 (rutschkana 3,6 m, 34°),
+  4.182 (brandbilsstege 22 m, 68°), 4.445 (gran) och 4.68 (berg, höjdvinklarna 9° och 14° med 2,0 km emellan).
+- Fel i facit: i 4.167 var mellanresultatet 47,25 m avrundat till 47,2 m i facit och i del b. Nu står 47,3 m.
+- Exakta svar: alla längder och vinklar har exakta värden med `tolerans` 1e-9 och svarsenhet (m, cm eller °).
+  - Vinklarna hade formatet `grader`, som jämför strikt och underkände korrekt avrundade svar (”73,7” mot 73,74).
+    Nu används `numeriskt` med enheten °, som godtar avrundning. 4.67 har `['numeriskt', 'kort_text']`.
+  - 4.232, 4.450, 4.452, 4.573 och 4.68 hade `kgInstruktion` ”Avrunda till närmaste meter/tiotal meter”. Den gör att
+    KG underkänner ”87” mot det exakta 86,58. Utan instruktionen godtas varje korrekt avrundning, så instruktionen
+    är borttagen.
+- Mobil: i 4.64 b var jämförelsen av omkretsarna för bred. Nu räknas omkretsarna var för sig och skillnaden i ett
+  eget steg. I 4.65 b sa rubriken att skåpet lutar; nu står det att väggen lutar från skåpets lodräta bakkant.
+
+Kontroller:
+- `kg-sjalvrattning-kontroll.cjs` på alla 55 kort: 0 fel efter ändringarna ovan.
+- Mobil och dator med lösning för alla 50 kort och delkort: inga för breda rader. Genomlästa skärmbilder: 4.64 b,
+  4.65 b och 4.68.
+- Validatorn: inga fynd i området, INFO i Ma1 170. Tester som läser Ma1-banken: samma resultat före och efter.

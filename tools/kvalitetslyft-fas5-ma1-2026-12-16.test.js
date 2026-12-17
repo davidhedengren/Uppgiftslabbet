@@ -344,3 +344,26 @@ test('volym: steglistor, rimliga svarsrader, exakta π-svar och ny volym i 4.594
   nara('4.547', 120 * Math.PI); nara('4.569', Math.PI * 12.25 * 12 / 100); nara('4.596', 4.04);
   for (const x of ['4.583', '4.587', '4.703', '4.706', '4.707', '4.713', '4.715']) assert.ok(id(x).tolerans <= 1e-9, x);
 });
+
+test('strackor_vinklar: steglistor, nya sammanhang, exakta trigonometriska svar och vinklar som godtar avrundning', () => {
+  const rad = v => v * Math.PI / 180, deg = v => v * 180 / Math.PI;
+  const omr = bank.filter(q => q.omr === 'strackor_vinklar');
+  for (const q of omr) {
+    if (q.id === '8.12') continue;
+    assert.match(q.s, /facit-steglista/, q.id);
+    assert.notEqual(q.svarFormat, 'grader', q.id);
+    // Exakta svar med "Avrunda till närmaste meter/tiotal" godtog inte korrekt avrundade svar i Kunskapsgymmet.
+    assert.doesNotMatch(String(q.kgInstruktion || ''), /närmaste/, q.id);
+  }
+  const nara = (x, v) => assert.ok(Math.abs(Number(id(x).rättSvar) - v) < 1e-9 && id(x).tolerans <= 1e-9, x);
+  nara('4.04', 24 * Math.sin(rad(40)));
+  nara('4.68', 2000 * Math.tan(rad(9)) / (Math.tan(rad(14)) - Math.tan(rad(9))) * Math.tan(rad(14)));
+  nara('4.232', 18 / Math.sin(rad(12))); nara('4.452', 5000 * Math.sin(rad(8)));
+  nara('4.34', deg(Math.acos(0.28))); assert.equal(id('4.34').svarEnhet, '°');
+  nara('4.185', deg(Math.asin(0.4)));
+  assert.match(text(id('4.68').t), /2,0 km rakt mot berget/);
+  // Mellanresultatet 47,25 m avrundas till 47,3 m (tidigare felaktigt 47,2 m).
+  assert.match(text(id('4.167').spelDelar[1].t), /47,3 m/);
+  assert.doesNotMatch(id('4.167').s + id('4.167').spelDelar[1].t, /47,2/);
+  assert.deepEqual(id('4.67').svarFormat, ['numeriskt', 'kort_text']);
+});
