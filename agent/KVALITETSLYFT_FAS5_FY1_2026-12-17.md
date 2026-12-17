@@ -89,4 +89,14 @@ Alla 143 kort i `rorelseenergi` är genomlästa. Tre kort har ändrats med `tool
 - 5.538 hade samma rep, kraft, vinkel, sträcka och farter som 5.217, och bara massan skilde. Nu drar repet med 40,0 N i vinkeln 37,0°, och svaret är 26,4 N.
 - 5.491 hade etiketten ”hopp ner i barnpool”, men uppgiften handlar om en pålhammare.
 
-Nästa: `arbete`, `effekt` och `blandat_energi`.
+Fortsättning nedan.
+
+## Kapitel 5: arbete och effekt (17 december, Claude Code/Opus 5.5)
+
+Alla 140 kort i `arbete` och alla 145 kort i `effekt` är genomlästa.
+
+- `arbete` är oförändrat. Flerdelskorten 5.520–5.535 har ofta samma sammanhang och samma tal som de enskilda korten 5.184–5.235. Sju par syns båda i Kunskapsgymmet, och för dem föreslås nya tal i flerdelskortet. I de övriga sju paren har det enskilda kortet `spel: false`, eller så skiljer sig frågan. Listan med förslag finns i `granskning/2026-12-16/fas5/fy1-arbete-dubbletter.md` och väntar på beslut.
+- `effekt`: i 5.600 a stod det att bensin ger 32 MJ per kg, men det riktiga värdet är ungefär 44 MJ/kg. Värdet är rättat, och verkningsgraden blir 27,3 % i stället för 37,5 %. Skriptet är `tools/sprak/omskr/fy1_effekt_2026-12-17.py`, och testet `fysik1-effekt` följer det nya värdet. 5.598 och 5.600 b räknar fortfarande med 40 MJ per liter, som är något högt (det verkliga värdet är ungefär 32–34 MJ/l). Värdet står kvar som en avrundning.
+- ”Diagrammet visar” och orden vågrät/lodrät står kvar. Det är vanlig läroboksfysik och omfattas inte av toppklasstestet.
+
+Nästa: `blandat_energi`.
