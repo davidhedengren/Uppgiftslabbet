@@ -19,6 +19,7 @@ import json
 import re
 
 from ai_bankredigering import revise, weighted, sjalvbarande_delkort
+from ai_delkort import granska as granska_delkort
 from ai_labyrintdidaktik import tillampning
 
 BANK = 'uppgifterai.js'
@@ -134,6 +135,7 @@ def main():
         revise(u)
         tillampning(u)
         sjalvbarande_delkort(u)
+        granska_delkort(u)
         viktade_rutor = weighted(u)
         for d in u['spelDelar']:
             niva, tn = klass(u, d)
