@@ -4,7 +4,7 @@ Fyra tester som gäller alla banker föll i både Fy1- och Ma3c-sviten. Skript: 
 
 ## Språk (`sprak-2026-11-17`): AI-mönster i klara områden
 
-38 kort tillagda efter språkpasset använde ord som lärarens prov inte har. Reglerna kommer från
+36 kort tillagda efter språkpasset använde ord som lärarens prov inte har. Reglerna kommer från
 SPRAKOMSKRIVNING_INSTRUKTION.md.
 
 - **Ma3c (11 kort)**:
