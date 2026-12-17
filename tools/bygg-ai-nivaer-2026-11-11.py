@@ -18,7 +18,7 @@ Regler i korthet:
 import json
 import re
 
-from ai_bankredigering import revise, weighted
+from ai_bankredigering import revise, weighted, sjalvbarande_delkort
 from ai_labyrintdidaktik import tillampning
 
 BANK = 'uppgifterai.js'
@@ -129,8 +129,11 @@ def main():
     bank = json.loads(src[i:j + 1])
     used = set()
     for u in bank:
+        if "spelDelar" not in u:  # Fristående uppgifter har redan sin egen nivå.
+            continue
         revise(u)
         tillampning(u)
+        sjalvbarande_delkort(u)
         viktade_rutor = weighted(u)
         for d in u['spelDelar']:
             niva, tn = klass(u, d)
@@ -145,7 +148,7 @@ def main():
     assert set(OVERRIDE) <= used, set(OVERRIDE) - used
     with open(BANK, 'w', encoding='utf-8', newline='') as fh:
         fh.write(src[:i] + json.dumps(bank, ensure_ascii=False, indent=2) + src[j + 1:])
-    parts = [d for u in bank for d in u['spelDelar']]
+    parts = [d for u in bank for d in u.get('spelDelar', [])]
     cnt = {k: sum(d['niva'] == k for d in parts) for k in 'ECA'}
     print(f'{len(bank)} uppgifter, {len(parts)} delkort: ' + ', '.join(f'{k} {v}' for k, v in cnt.items()))
 

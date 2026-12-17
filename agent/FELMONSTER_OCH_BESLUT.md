@@ -4093,3 +4093,5 @@ Fy2, fas 4 (2026-12-16). Utgå från det valda svaret när eleven läser en figu
 Fas 4, Ma2, Ma4 och Ma5 (2026-12-16). Kontrollera om två felsvar är logiskt likvärdiga även när texten skiljer sig. För tre heltal är ”exakt ett är udda” och ”två är jämna och ett är udda” samma fall. I Ma5 2.729 prövas nu också ”minst två”. [Beslut och tester](KVALITETSLYFT_FAS4_MA245_2026-12-16.md).
 
 Fy1, fas 5 (2026-12-17). Vid jämvikt ska en sökt extra kraft visas med en separat motriktad pil. Den gröna resultanten hör till de givna krafterna. En nollresultant saknar riktning. Kontrollera alltid om frågan gäller kvarvarande andel, sönderfallen andel, förändring eller slutvärde. [Ändrade frågor, svar och kontroller](KVALITETSLYFT_FAS5_FY1_2026-12-17.md).
+
+AI 2.48b (2026-12-17). En fråga som ”Vilket h(n)-värde har den rutan?” tappar sin referens när föregående del är hopfälld eller hoppas över. Ange rutan i elevkortets fraga. Hämta den från föregående dels verifierade svar vid ombyggnad. Behåll pappersversionens koppling mellan delarna så att frågan inte avslöjar svaret på papper. Se agent/AI_DELKORT_2026-12-17.md och tools/ai-sjalvbarande-2026-12-17.test.js.

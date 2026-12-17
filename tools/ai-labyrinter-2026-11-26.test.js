@@ -78,7 +78,11 @@ function förväntat(u,d,L){const F=frågetext(d);let m;
  if((m=F.match(/^Hur många av rutorna i öppna listan har f\(n\) = (\d+)\?$/))){const A=astar(L);const kvar=[...A.efter[1]];a.equal(Math.min(...kvar.map(A.f)),+m[1]);return kvar.filter(k=>A.f(k)===+m[1]).length;}
  if(/^Hur många grannar har start\?$/.test(F))return nb(L,L.s).length;
  if(/^Vilken ruta tar girig bäst först ut efter start\?$/.test(F))return nm(girig(L).ut[1]);
- if(/^Vilket h\(n\)-värde har den rutan\?$/.test(F))return man(girig(L).ut[1],L.g);
+ if((m=F.match(/^Vilket h\(n\)-värde har ruta ([A-Z]\d+)\?$/))){
+  const första=girig(L).ut[1];
+  a.equal(m[1],nm(första),'Delkortet ska ange den ruta som väljs efter start');
+  return man(första,L.g);
+ }
  if((m=F.match(/^([A-Z]\d+) ligger kvar i öppna listan med samma f\(n\) som målet\. Varför tas målet ut före \1\?$/))){const A=astar(L);
   a.ok(A.efter.at(-1).has(m[1]));a.equal(A.f(m[1]),A.g[nm(L.g)]);return 'Målet har lägst h(n), och vid lika f(n) väljs lägst h(n)';}
  if(/^Vilket påstående om (girig bäst först|BFS) stämmer i alla labyrinter/.test(F))return null;
@@ -136,7 +140,7 @@ test('texten: f(n)-notation och inga påklistrade alternativ',()=>{
 
 test('Rapport 27 november: gångar, elevkort och arbetsblad',()=>{
  const notis='(h(n) är Manhattanavståndet till målet)';
- const kartor=bank.filter(u=>u.spelIntro.includes('Labyrint med'));
+ const kartor=bank.filter(u=>(u.spelIntro ?? u.t).includes('Labyrint med'));
  a.ok(kartor.length>=187);
  for(const u of kartor){
   const svg=u.spelIntro.match(/<svg[\s\S]*?<\/svg>/)[0];
@@ -176,7 +180,7 @@ test('Rapport 27 november: gångar, elevkort och arbetsblad',()=>{
 });
 
 test('ingen malltext i labyrintuppgifter eller facit, jämförelsen bara sist', () => {
- const kartor = bank.filter(u => u.spelIntro.includes('Labyrint med'));
+ const kartor = bank.filter(u => (u.spelIntro ?? u.t).includes('Labyrint med'));
  for (const u of kartor) {
   const fokus = u.spelIntro.match(/<p class="labyrintfokus">([^<]+)<\/p>/);
   // Kapitel 1 har ingen ”Att fundera på” i uppgiften sedan 2026-12-01 (ai-kap1-kortare); jämförelsen står i facit.

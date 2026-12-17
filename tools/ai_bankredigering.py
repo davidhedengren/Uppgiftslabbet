@@ -276,3 +276,31 @@ def revise(u):
             d["fraga"] = question
     if heuristic:
         u["t"] += "<p>" + NOTE + "</p>"
+
+
+# Bara elevkortet kan visas utan föregående del. På papper skulle t.ex.
+# koordinaten i 2.48 b avslöja svaret på a innan eleven börjat.
+KORTFRAGOR = {
+    ("1.46", "b"): "Vilken nod står först i kön direkt efter att A har tagits ut och dess barn lagts in?",
+    ("4.40", "b"): "En dag med 4 soltimmar såldes 9 tiotal glassar. Beräkna modellens fel i tiotal glassar (verkligt minus förutsagt värde).",
+    ("4.81", "b"): "Ett mejl har 3 länkar och ordet ”gratis” förekommer 2 gånger. Beräkna z.",
+    ("4.83", "b"): "Golvet är smutsigt, batteriet är nästan slut och någon är hemma. Beräkna z.",
+    ("4.84", "b"): "Sex elever har önskat en bok som kostar 3 hundralappar. Beräkna z.",
+    ("4.93", "b"): "Det är molnigt men prognosen säger inte regn. Vad skickar neuronen ut?",
+}
+
+
+def sjalvbarande_delkort(u):
+    delar = u["spelDelar"]
+    for i, d in enumerate(delar):
+        nyckel = (u["id"], d["etikett"])
+        if nyckel in KORTFRAGOR:
+            d["fraga"] = "<p>" + KORTFRAGOR[nyckel] + "</p>"
+        elif nyckel in {("2.36", "b"), ("2.48", "b"), ("2.75", "c")}:
+            # Hämta rutan på nytt även om labyrinten byggs om.
+            ruta = delar[i - 1]["rättSvar"].removeprefix("Rutan ")
+            assert re.fullmatch(r"[A-Z]\d*", ruta), nyckel
+            if u["id"] == "2.36":
+                d["fraga"] = f"<p>Vilket f(n)-värde har ruta {ruta}?</p>"
+            else:
+                d["fraga"] = f"<p>Vilket h(n)-värde har ruta {ruta}? {NOTE}</p>"
