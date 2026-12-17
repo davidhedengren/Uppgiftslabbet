@@ -219,3 +219,29 @@ test('genomsnittlig_forandring: inga mallfacit, egna sammanhang, exakta svar och
   // 3.135 b säger i Kunskapsgymmet att minskningen ska anges.
   assert.match(id('3.135').spelDelar[1].kgInstruktion, /minskar/);
 });
+
+test('potensregler: inga mallfacit eller trasiga formler, inga dubbletter och synliga val på papper', () => {
+  const omr = bank.filter(q => q.omr === 'potensregler');
+  for (const k of omr.flatMap(q => [q, ...(q.spelDelar || [])])) {
+    assert.doesNotMatch(k.s || '', /<strong>Potenslagen|1\\le a \\\[|\d m=100/, k.id || '');
+  }
+  for (const x of ['3.205', '3.404']) assert.match(id(x).s, /1\\le a\\lt10/);
+  // Dubbletterna har nya tal.
+  assert.match(id('3.420').t, /3\^2\\cdot3\^5/);
+  assert.equal(id('3.420').rättSvar, 7);
+  assert.match(id('3.425').t, /4\^\{-3\}/);
+  assert.equal(id('3.425').rättSvar, '1/64');
+  assert.equal(id('3.10').rättSvar, 8);
+  assert.match(id('3.422').t, /25\^0/);
+  // Flerval som behöver listan visar den på papper; övriga är öppna frågor.
+  assert.equal(id('3.117').visaAlternativ, true);
+  for (const x of ['3.15', '3.45', '3.115', '3.147', '3.149', '3.196']) {
+    assert.doesNotMatch(text(id(x).t), /^\s*Vilk(et|en) (uttryck|ordning|par)/, x);
+  }
+  // 3.142 c får mellanresultatet i delkortet men inte på papper.
+  assert.match(text(id('3.142').spelDelar[2].t), /0,01 m lång/);
+  const intro = id('3.142').spelDelar[0].t.split('</p>')[0];
+  for (const d of id('3.142').spelDelar) assert.ok(d.t.startsWith(intro), '3.142' + d.etikett);
+  // Mallledtråden är borta.
+  assert.equal(omr.filter(q => /Vilken potensregel passar: samma bas/.test(q.ledtrad || '')).length, 0);
+});

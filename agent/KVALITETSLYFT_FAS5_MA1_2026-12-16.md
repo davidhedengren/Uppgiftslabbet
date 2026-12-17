@@ -277,3 +277,30 @@ Kontroller:
 - Mobil och dator med lösning för alla 64 kort: inga för breda rader. Genomlästa skärmbilder: 3.38b och 3.139. Där bröts
   ”4 %” över två rader, och nu står ett hårt mellanslag mellan 4 och %.
 - Validatorn: inga fynd i området, INFO i Ma1 183 → 174. Tester som läser Ma1-banken: samma resultat före och efter.
+
+## Potensregler (2026-12-17)
+
+Skript: `tools/bygg-fas5-ma1-potensregler-2026-12-17.py`, alla 60 uppgifter.
+
+Området är rent algebraiskt, så arbetet gällde lösningarna, dubbletterna och frågorna på papper, inte sammanhang.
+
+Brister och åtgärder:
+- Mallfacit: ”Potenslagen: …” som enda rubrik i ungefär 20 uppgifter och lösningar utan rubriker. Nu säger rubriken
+  vad steget gör (”Skriv 8 och 4 som potenser av 2”, ”Gör exponenterna lika”), och regeln står i rubriken där den
+  används (”Samma bas divideras: \(\frac{a^m}{a^n}=a^{m-n}\)”). Delkorten i en uppgift har olika rubriker.
+- Trasiga facit: i 3.205, 3.404 och 3.407 stod ”\(1\le a” och sedan formeln. Texten efter < hade tolkats som en
+  HTML-tagg. Nu står `\lt` i formlerna, och inga råa < finns i nya texter. 3.142 c hade ”1 m” med kursivt m.
+- Flervalsfrågor utan synlig lista på papper: 3.117 (”Vilket av sambanden …?”) får `visaAlternativ`. 3.15, 3.45,
+  3.115, 3.147, 3.149 och 3.196 är nu öppna frågor (”Förenkla \((2a)^3\)”, ”Ordna … från det minsta till det
+  största”), och alternativen finns kvar i Kunskapsgymmet.
+- Dubbletter med nya tal: 3.420 var 3.12 a (nu \(3^2\cdot3^5\)), 3.425 var 3.182 a (nu \(4^{-3}\)), 3.10 var samma
+  som 3.117 (nu \(a^5\cdot a^3\)), och 3.422 var samma som 3.121 (nu \(25^0\)). 3.404 var samma räkning som 3.50 och
+  är nu en droppande kran. Validatorns `VERY_SIMILAR_TEXT` för 3.77/3.182 är borta.
+- 3.142: delarna har samma inledning, och delkort c får mellanresultatet 0,01 m. På papper står det inte.
+- Mallledtråden ”Vilken potensregel passar: …” i 3.420–3.424 är ersatt, och 3.47:s ledtråd avslöjade inte längre
+  svaret 2^(8−2n). 3.212 a och b har egna ledtrådar.
+
+Kontroller:
+- `kg-sjalvrattning-kontroll.cjs` på alla 60 uppgifter (83 kort) med godkända och underkända svar: 0 fel.
+- Mobil och dator med lösning för alla 75 kort: inga för breda rader. Genomläst skärmbild: 3.01.
+- Validatorn: inga fynd i området, INFO i Ma1 174 → 172. Tester som läser Ma1-banken: samma resultat före och efter.
