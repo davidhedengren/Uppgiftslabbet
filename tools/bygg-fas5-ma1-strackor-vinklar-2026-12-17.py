@@ -14,7 +14,8 @@ Brister:
   - 4.445 var ännu en flaggstångsskugga, som 4.169, och är nu en gran.
 - 4.167 hade det felavrundade mellanresultatet 47,2 m (47,25). Nu står 47,3 m i facit och i delkort b.
 - Svar som text (”14.2”) och avrundade facitvärden med toleranser är nu exakta värden med `tolerans` 1e-9, enhet och
-  talformat. Vinklar har formatet `grader`.
+  talformat. Vinklar har formatet `numeriskt` med enheten °, eftersom `grader` underkände korrekt avrundade svar.
+  ”Avrunda till närmaste meter” är borttaget av samma skäl.
 
 Logg: agent/KVALITETSLYFT_FAS5_MA1_2026-12-16.md. Test: tools/kvalitetslyft-fas5-ma1-2026-12-16.test.js.
 

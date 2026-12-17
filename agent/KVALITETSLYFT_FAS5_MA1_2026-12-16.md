@@ -478,3 +478,34 @@ Kontroller:
 - Mobil och dator med lösning för alla 50 kort och delkort: inga för breda rader. Genomlästa skärmbilder: 4.64 b,
   4.65 b och 4.68.
 - Validatorn: inga fynd i området, INFO i Ma1 170. Tester som läser Ma1-banken: samma resultat före och efter.
+
+## Koordinatgeometri: avstånd och mittpunkt (2026-12-17)
+
+Skript: `tools/bygg-fas5-ma1-koordinatgeometri-2026-12-17.py`, alla 46 uppgifter.
+
+Brister och åtgärder:
+- Många facit var en enda rad eller löpande text (4.83, 4.85, 4.87, 4.90, 4.465–4.470, 4.572, 4.580). 4.20 hade en
+  ”Nyckelidé” och 4.87 ”Steg 1” med lösa rader. Nu följer alla FACITMALL med formeln i rubriken: avståndsformeln,
+  mittpunktsformeln, Pythagoras sats, omvändningen av Pythagoras sats och triangelns area. Där det hjälper finns en
+  kontroll, till exempel lika långa steg till mittpunkten eller diagonalernas gemensamma mittpunkt i 4.83.
+- Dubbletter och kloner:
+  - 4.456 var samma uppgift som 4.39. 4.455, 4.459 och 4.458 gav fler 3-4-5- och 6-8-10-trianglar. Nu har de
+    12-16-20, 10-24-26, 18-24-30 och 7-24-25. 4.459 är ett datorspel i meter, 4.88 en robotgräsklippare och 4.457
+    frågar hur långt från origo punkten ligger. De fem uppgifterna hade samma ledtråd; nu har var och en en egen.
+  - 4.81 var nästan samma vektor som 4.05 och frågar nu efter \(\overrightarrow{QP}=(-6,\ 4)\), så att riktningen tränas.
+  - 4.188 (samma triangelarea som 4.84) är en rabatt i m². 4.810 (samma vågräta avstånd som 4.82) är en väg på en
+    karta i km. 4.461 är en fotbollsplan och 4.462 en orienteringskarta i km.
+  - Mittpunktsserien: 4.466 är en bänk mellan två träd, 4.467 frågar också var mittpunkten ligger (på x-axeln),
+    4.469 löses med mittpunktsformeln baklänges och 4.470 handlar om en diameter i en cirkel.
+  - Validatorns ”Mycket lik textmall” för 4.82/4.89, 4.455/4.456/4.458/4.460 och 4.463/4.465/4.818 är borta efter
+    nya formuleringar. INFO i Ma1 170 → 165.
+- Svar som text (”5”, ”52.1”) är tal med `tolerans` 0. Avrundade facit (3,61, 6,71, 7,21, 6,4) är exakta rötter med
+  `tolerans` 1e-9. Vinkeln i 4.87 är exakt med formatet `numeriskt` och enheten °.
+- KG godtar ”3,6” när `kgInstruktion` begär två decimaler. Det följer regeln från 2026-11-24 (en decimal färre godtas
+  vid korrekt avrundning) och är inget fel.
+
+Kontroller:
+- `kg-sjalvrattning-kontroll.cjs` på alla 46 kort: 0 fel.
+- Mobil och dator med lösning: inga för breda rader efter uppdelning i 4.83, 4.88, 4.465 och 4.467. Genomlästa
+  skärmbilder: 4.20 (figuren i facit), 4.83 och 4.470.
+- Validatorn: inga fynd i området. Tester som läser Ma1-banken: samma resultat före och efter.

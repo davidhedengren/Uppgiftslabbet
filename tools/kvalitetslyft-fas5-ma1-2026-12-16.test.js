@@ -367,3 +367,24 @@ test('strackor_vinklar: steglistor, nya sammanhang, exakta trigonometriska svar 
   assert.doesNotMatch(id('4.167').s + id('4.167').spelDelar[1].t, /47,2/);
   assert.deepEqual(id('4.67').svarFormat, ['numeriskt', 'kort_text']);
 });
+
+test('koordinatgeometri: steglistor, inga klonade avstånd, nya sammanhang och exakta svar', () => {
+  const omr = bank.filter(q => q.omr === 'koordinatgeometri');
+  for (const q of omr) {
+    assert.match(q.s, /facit-steglista/, q.id);
+    assert.doesNotMatch(q.s, /Nyckelidé|Steg 1:/, q.id);
+    assert.notEqual(typeof q.rättSvar, 'string', q.id);
+  }
+  // 4.456 var samma uppgift som 4.39, och 4.455, 4.458 och 4.459 var fler 3-4-5- och 6-8-10-trianglar.
+  const tal = x => Number(id(x).rättSvar);
+  assert.deepEqual(['4.455', '4.456', '4.458', '4.459'].map(tal), [20, 26, 30, 25]);
+  assert.notEqual(text(id('4.456').t), text(id('4.39').t));
+  assert.deepEqual(Array.from(id('4.81').rättSvar), [-6, 4]);
+  assert.match(text(id('4.81').t), /overrightarrow\{QP\}/);
+  assert.match(text(id('4.470').t), /diameter/);
+  assert.equal(id('4.188').svarEnhet, 'm²');
+  const exakt = (x, v) => assert.ok(Math.abs(tal(x) - v) < 1e-9 && id(x).tolerans <= 1e-9, x);
+  exakt('4.460', Math.sqrt(13)); exakt('4.461', Math.sqrt(45)); exakt('4.462', Math.sqrt(52)); exakt('4.816', Math.sqrt(41));
+  exakt('4.87', (Math.atan(5) - Math.atan(0.5)) * 180 / Math.PI);
+  assert.equal(id('4.87').svarEnhet, '°');
+});
