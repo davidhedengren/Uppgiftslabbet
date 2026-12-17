@@ -388,3 +388,30 @@ test('koordinatgeometri: steglistor, inga klonade avstånd, nya sammanhang och e
   exakt('4.87', (Math.atan(5) - Math.atan(0.5)) * 180 / Math.PI);
   assert.equal(id('4.87').svarEnhet, '°');
 });
+
+test('sinus_cosinus_tangens: steglistor, inga mallserier, nya sammanhang och exakta svar', () => {
+  const rad = v => v * Math.PI / 180, deg = x => x * 180 / Math.PI;
+  const omr = bank.filter(q => q.omr === 'sinus_cosinus_tangens');
+  for (const q of omr) {
+    assert.match(q.s, /facit-steglista/, q.id);
+    assert.doesNotMatch(q.s, /Steg 1:|Metod:/, q.id);
+    assert.ok(!(Array.isArray(q.svarFormat) ? q.svarFormat : [q.svarFormat]).includes('grader'), q.id);
+    for (const d of q.spelDelar || []) assert.doesNotMatch(d.s, /Metod:/, q.id);
+  }
+  // 4.423–4.427 hade exakt samma text, och 4.221–4.223 var abstrakta kloner.
+  const texter = ['4.423', '4.424', '4.425', '4.426', '4.427'].map(x => text(id(x).t));
+  assert.equal(new Set(texter).size, 5);
+  assert.match(text(id('4.221').t), /planka/);
+  assert.match(text(id('4.222').t), /väg/);
+  assert.match(text(id('4.223').t), /vajer/);
+  assert.equal(id('4.30').rättSvar, '3/7');
+  assert.equal(id('4.162').rättSvar, '1/29');
+  const nara = (x, v) => assert.ok(Math.abs(Number(id(x).rättSvar) - v) < 1e-9 && id(x).tolerans <= 1e-9, x);
+  nara('4.02', 11 * Math.cos(rad(41))); nara('4.210', 10 * Math.sin(rad(45))); nara('4.427', 4 / Math.tan(rad(20)));
+  nara('4.181', deg(Math.atan(4.1 / 8))); nara('4.219', deg(Math.asin(7 / 12)));
+  assert.equal(id('4.219').svarEnhet, '°');
+  assert.equal(id('4.216').svarEnhet, 'dm');
+  assert.deepEqual(Array.from(id('4.44').svarEnhet), ['°', '°']);
+  // Delkort b ger x ≈ 56,3, som ger 62,5. Toleransen godtar både 62,5 och 62,6.
+  assert.ok(id('4.13').tolerans[1] >= 0.1);
+});

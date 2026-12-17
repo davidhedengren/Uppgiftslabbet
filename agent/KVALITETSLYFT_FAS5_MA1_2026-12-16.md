@@ -509,3 +509,40 @@ Kontroller:
 - Mobil och dator med lösning: inga för breda rader efter uppdelning i 4.83, 4.88, 4.465 och 4.467. Genomlästa
   skärmbilder: 4.20 (figuren i facit), 4.83 och 4.470.
 - Validatorn: inga fynd i området. Tester som läser Ma1-banken: samma resultat före och efter.
+
+## Sinus, cosinus och tangens (2026-12-17)
+
+Skript: `tools/bygg-fas5-ma1-sinus-cosinus-tangens-2026-12-17.py`, alla 58 uppgifter.
+
+Brister och åtgärder:
+- Facit var oftast en mening med en formel, ibland med ”Steg 1:” eller ”Metod: Använd sambanden … på formelbladet”
+  (delkorten i 4.122). Nu följer alla FACITMALL. Rubriken säger vilka sidor som är kända sett från vinkeln och visar
+  sambandet med uppgiftens tal, till exempel ”Linan är hypotenusan och höjden ligger mitt emot 45°:
+  \(\sin45^\circ=\frac{h}{10}\)”. När den sökta sidan står i nämnaren löses den ut i två steg.
+- Mallserier:
+  - 4.423–4.427 hade exakt samma text och ledtråd. Nu har de olika frågor och ledtrådar som pekar på just den figuren.
+    Figurerna är kontrollerade mot facit.
+  - 4.221–4.223 var abstrakta ”Du känner till …”-frågor och handlar nu om en planka till en lastkaj, en väg som
+    stiger och en vajer till en mast. 4.171 är en flaggstång och dess skugga.
+  - 4.209–4.216 och 4.225 var likadana triangeluppgifter. Nu är 4.210 en drake, 4.212 en klaffbro, 4.213 en husvägg,
+    4.216 en tältlina (dm) och 4.225 en linbana. Validatorns varning om att 18 uppgifter börjar med ”I en rätvinklig
+    triangel” är borta.
+- Kloner: 4.30 hade samma triangel som felsökningsuppgiften 4.42 och har nu kateterna \(2\sqrt{10}\) och 3
+  (\(\sin v=\frac37\)). 4.162 hade samma \(\sin v=\frac{5}{13}\) som 4.49 och har nu \(\frac{20}{29}\).
+- Orealistiska sammanhang: rampen i 4.219 (35,7°) är nu ett tak, rampen i 4.181 (27°) en trappa med 4,1 m på 8,0 m
+  och rampen i 4.177 en skateramp.
+- 4.13 b räknade 56,3/tan 42° ≈ 62,6, men det ger 62,5. Facit räknar nu med oavrundat x och nämner 62,5, och del c
+  räknar med två decimaler (79,2 cm). Toleranserna står kvar, så att både 62,5 och 62,6 godtas.
+- Figuren i 4.45:s facit hade en lös `<strong>Steg 1:</strong>` inuti SVG-koden. Den är borttagen. Inga andra banker
+  har sådana taggar i figurer.
+- Svar som text och avrundade facitvärden är nu exakta värden med `tolerans` 1e-9. Vinklarna (4.44, 4.181,
+  4.217–4.220) har formatet `numeriskt` med enheten ° i stället för `grader`. 4.50 behåller svaret 4,8 med
+  toleransen 0,05, som ett äldre test låser. 4.225 (146 m) har ingen avrundningsinstruktion längre.
+
+Kontroller:
+- `kg-sjalvrattning-kontroll.cjs` på alla 58 uppgifter och 9 delkort: 0 fel. Flerfältsuppgifterna 4.44 och 4.45
+  prövades fält för fält med en kopia av verktyget (nyckeln ”4.44#0”).
+- Mobil och dator med lösning: inga för breda rader efter uppdelning i 4.13 c, 4.30 och 4.410. Genomlästa
+  skärmbilder: 4.41, 4.122 a och 4.424–4.427 (figur mot facit).
+- Validatorn: inga fynd i området, INFO i Ma1 165 → 164 och WARN 55 → 54. Tester som läser Ma1-banken: samma
+  resultat före och efter.
