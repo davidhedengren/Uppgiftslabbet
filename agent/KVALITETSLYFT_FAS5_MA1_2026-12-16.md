@@ -699,3 +699,33 @@ Kontroller:
   Svarsraden i 4.146 skrevs om så att en punkt inte hamnar ensam på en rad, och bråken i 4.563 förstorades.
 - Validatorn: inga fynd i området, INFO i Ma1 oförändrat 158. Tester som läser Ma1-banken: samma resultat och samma
   antal fel i de redan felande testerna före och efter.
+
+## Sannolikheten för en händelse (2026-12-17)
+
+Skript: `tools/bygg-fas5-ma1-grundlaggande-sannolikhet-2026-12-17.py`, 47 av 48 uppgifter i `grundlaggande_sannolikhet`
+(5.242 följde redan mallen och är låst av `tools/felrapporter-2026-11-23-1345.test.js`).
+
+Brister och åtgärder:
+- Facit var steglistor utan rubriker, alltså lösa meningar i en lista. Elva inleddes med samma två mallmeningar
+  (”Identifiera först de lika sannolika möjliga utfallen …”), och 5.51 hade samma mening som ledtråd. Nu har varje steg en
+  rubrik för just uppgiften, och regeln står utskriven: klassisk sannolikhet, relativ frekvens eller förväntat antal.
+- Kloner med nya sammanhang: 5.409 (= 5.13, jämnt tal) är en tolvsidig tärning, 5.234 och 5.413 (= 5.43, mer än 4) är
+  en åttasidig tärning och elbilar på en parkering, 5.411 (= 5.240, hjärter) ett frågespel, 5.412 (= 5.241, ess) klädda
+  kort, 5.414 (= 5.51, 3 av 8 fält) ett nytt lyckohjul, 5.410 och 5.158 (nästan = 5.153) en godispåse och glasögon i en
+  klass, 5.243 (= 5.49) en skål med godis, 5.244 (= 5.164) en burk med knappar och 5.237 (samma uppgift som 5.164 med
+  andra tal) en fjärdedel i stället för 5/12.
+- Mallserien 5.408–5.414 hade samma ledtråd och facitmening. Nu har alla egna ledtrådar.
+- Svarsformat: ”Svara i bråkform.” i 5.408–5.414 och formatet bråk (eller inget format) gjorde att KG underkände
+  0,17 för 1/6, 0,29 för 2/7 och 25 % för 1/4. Alla uppgifter med ett bråk som svar har nu formatet sannolikhet, som
+  godtar bråk, decimaltal och procent när de är rätt avrundade. 5.556 (bara decimalform) och 5.557 (bara procent) har
+  samma format.
+- Låsta svar: 5.561, 5.568 och 5.569 behåller sina avrundade värden och instruktioner (`tools/sprak-2026-11-17.test.js`).
+
+Kontroller:
+- `kg-sjalvrattning-kontroll.cjs` på alla 48 uppgifter: 0 fel. Nya svar och bråksvar prövades med bråk, decimaltal och
+  procent. Grova avrundningar som 0,2 för 1/6 godtas, eftersom de är korrekt avrundade.
+- Mobil och dator med lösning: inga för breda rader. Genomlästa skärmbilder: 5.151 och 5.412. Bråken i svarsraderna är nu
+  i full storlek (\(\dfrac{}{}\)).
+- Validatorn: inga fynd i området, INFO i Ma1 oförändrat 158. Tester som läser Ma1-banken: samma resultat och samma
+  antal fel. Undantag: `tools/dubbletter-2026-12-15.test.js` felar på Ma3c (3.950 har samma text som 3.886 i
+  `uppgiftermato1.js`), som kom in med en annan sessions arbete och inte rör Ma1.

@@ -537,3 +537,23 @@ test('vektor_skalar: steglistor, varierade serier, nya kloner borta och låsta s
   for (const [x, r] of [['4.780', [6, 3]], ['4.781', [4, -7]], ['4.782', [18, 6]], ['4.784', [5, 1]], ['4.785', [2, 5]],
     ['4.786', [4, -4]]]) assert.deepEqual(id(x).rättSvar, r, x);
 });
+
+test('grundlaggande_sannolikhet: rubriker i varje steg, inga mallmeningar, inga kloner och flexibla sannolikhetssvar', () => {
+  const omr = bank.filter(q => q.omr === 'grundlaggande_sannolikhet');
+  assert.equal(omr.length, 48);
+  for (const q of omr) {
+    assert.equal((q.s.match(/<li>/g) || []).length, (q.s.match(/class="facit-rubrik"/g) || []).length, q.id);
+    assert.doesNotMatch(q.s + q.ledtrad, /Identifiera först de lika sannolika|Steg 1:/, q.id);
+  }
+  const serie = ['5.408', '5.409', '5.410', '5.411', '5.412', '5.413', '5.414'];
+  assert.equal(new Set(serie.map(x => text(id(x).ledtrad))).size, serie.length);
+  for (const x of serie) assert.equal(id(x).kgInstruktion, undefined, x);
+  for (const [a, b] of [['5.13', '5.409'], ['5.43', '5.234'], ['5.43', '5.413'], ['5.240', '5.411'], ['5.241', '5.412'],
+    ['5.51', '5.414'], ['5.153', '5.410'], ['5.153', '5.158'], ['5.164', '5.237'], ['5.164', '5.244']]) {
+    assert.notEqual(String(id(a).rättSvar), String(id(b).rättSvar), `${a} ${b}`);
+  }
+  // Bråksvar godtar också rätt avrundade decimaltal och procent.
+  for (const q of omr) if (typeof q.rättSvar === 'string' && /^\d+\/\d+$/.test(q.rättSvar)) assert.equal(q.svarFormat, 'sannolikhet', q.id);
+  assert.equal(id('5.556').svarFormat, 'sannolikhet'); assert.equal(id('5.557').svarEnhet, undefined);
+  assert.equal(id('5.237').rättSvar, 20); assert.equal(id('5.244').rättSvar, 24);
+});
