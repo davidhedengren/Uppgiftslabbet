@@ -688,3 +688,20 @@ test('korrelation: rubriker i varje steg, nya sammanhang i kloner och egna ledtr
   assert.equal(new Set(texter).size, texter.length);
   assert.doesNotMatch(JSON.stringify(id('5.199').alternativ), /diagrammet ensamt/);
 });
+
+test('urvalsmetoder: rubriker i varje steg, nya sammanhang i kloner och egna ledtrådar', () => {
+  const omr = bank.filter(q => q.omr === 'urvalsmetoder');
+  assert.equal(omr.length, 50);
+  for (const q of omr) {
+    for (const s of [q.s, ...(q.spelDelar || []).map(d => d.s || '')]) {
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/class="facit-rubrik"/g) || []).length, q.id);
+      assert.doesNotMatch(s, /Steg 1:/, q.id);
+    }
+    assert.doesNotMatch(q.kgInstruktion || '', /avrunda/i, q.id);
+  }
+  const serie = ['5.518', '5.519', '5.520', '5.521', '5.522', '5.523', '5.524', '5.525', '5.526', '5.527', '5.528', '5.529'];
+  assert.equal(new Set(serie.map(x => text(id(x).ledtrad))).size, serie.length);
+  assert.match(text(id('5.521').t), /flaska/); assert.match(text(id('5.526').t), /bibliotek/);
+  assert.match(text(id('5.525').t), /opinionsinstitut/); assert.match(text(id('5.529').t), /bilägare/);
+  assert.deepEqual(id('5.571').rättSvar, [32, 28, 20, 50]); assert.deepEqual(id('5.571').tolerans, [0, 0, 0, 1e-9]);
+});

@@ -995,3 +995,36 @@ Kontroller:
   stället för två kolon.
 - Validatorn: inga fynd i området. Ma1 har nu 52 varningar i stället för 53.
 - Tester som läser Ma1-banken: samma resultat utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
+
+## Urval och felkällor (2026-12-17)
+
+Skript: `tools/bygg-fas5-ma1-urvalsmetoder-2026-12-17.py`. Det ändrar 43 av de 50 uppgifterna i `urvalsmetoder`. 5.665–5.671
+hade redan rubriker och genomtänkta facit och lämnas orörda.
+
+Brister och åtgärder:
+- Rubriker:
+  - Facit var en eller två punkter utan rubrik, och fyra började med ”Steg 1:”.
+  - Nu har varje steg en rubrik som säger vad steget handlar om: vilka som kan komma med i urvalet, vilken grupp som
+    missas, åt vilket håll resultatet blir fel, eller vilken urvalsmetod som beskrivs. Urvalsmetoden definieras i
+    rubriken, till exempel ”Stratifierat urval: dela i grupper och lotta inom varje grupp”.
+- Kloner:
+
+  | Uppgift | Var samma som | Nu |
+  |---|---|---|
+  | 5.521 | 5.222 (var 20:e person) | var 50:e flaska på ett löpande band |
+  | 5.525 | 5.224 (varför stickprov) | ett opinionsinstitut inför ett val |
+  | 5.526 | simhallen i 5.107 | invånarnas läsvanor bland biblioteksbesökare |
+  | 5.529 | 5.225 (bortfall) | en enkät till bilägare om parkeringen |
+  | 5.220 | 5.66 | nya alternativ |
+
+  `stickprov-standardavvikelse.test.js` kräver ordet ”invånarna” i 5.526. Det står kvar.
+- Serien 5.518–5.529 hade samma ledtråd om population och stickprov, även i frågor om urvalsmetod och bortfall. Nu har
+  alla egna.
+- 5.571: ”Avrunda till en decimal.” och toleransen 0,05 på 50 % togs bort.
+
+Kontroller:
+- `kg-sjalvrattning-kontroll.cjs` på alla 50 uppgifter (53 kort med delkort): inga fel i det som ändrades. Det äldre
+  svarsalternativet i 5.65 a godtar ”populationen” men inte ”population”.
+- Mobil och dator med lösning (45 kort): inga för breda rader. Genomläst skärmbild: 5.571.
+- Validatorn: inga fynd i området.
+- Tester som läser Ma1-banken: samma resultat utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
