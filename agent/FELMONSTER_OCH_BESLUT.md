@@ -4099,3 +4099,5 @@ AI 2.48b (2026-12-17). En fråga som ”Vilket h(n)-värde har den rutan?” tap
 AI, hela banken (2026-12-17). Läs delkortet med tidigare svar dolda. En ändring i ett spelträd måste stå även på kortet där eleven räknar om roten (3.52c). Låt eleven se arbetsbladets tabell som stöd men fråga bara efter de värden svarsfälten tar emot (2.21a). Ange tidigare stegs värde när nästa beräkning utgår från det. Använd kgFristaende för rena begreppsfrågor där en tidigare figur kan vilseleda. Se AI_DELKORT_GRANSKNING_2026-12-17.md.
 
 AI, fas 4 och 5 (2026-12-17). g och h i A* måste ha samma enhet. Fågelvägen är ett avstånd, men delad med högsta möjliga hastighet ger den en undre gräns för restiden. Skilj på tillstånd som ryms i en tabell och tillstånd som kan nås från start. Jämför felkommentarer inom samma fråga och koppla varje kommentar till alternativets text. Se KVALITETSLYFT_AI_2026-12-17.md.
+
+Ma1 3.186 a, öppet fel (2026-12-17). När facit börjar med K(n) kan delSvarRatt förväxla funktionsnamnet K med en heltalsparameter och byta exponent. Testa också felaktiga förändringsfaktorer med tidsgräns. [Spårning och testfall](KVALITETSLYFT_AVSTAMNING_2026-12-17.md).

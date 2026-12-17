@@ -8,8 +8,8 @@
    "utanforJamforelse": false,
    "uppgifter": 5320,
    "anvandarmetod": {
-    "grupper": 17,
-    "uppgifter": 60
+    "grupper": 13,
+    "uppgifter": 48
    },
    "mallserier": [
     {
@@ -68,74 +68,6 @@
       "Beräkningar när procentsatsen är känd"
      ],
      "exempel": "a) \\(50\\,\\%\\) av ett tal är \\(18\\). Vilket är talet? b) \\(25\\,\\%\\) av ett tal är \\(15\\). Vilket är talet? c) \\(10\\,\\%\\) av ett tal är \\(24\\). Vilket är talet?"
-    },
-    {
-     "omr": "beroende_handelser",
-     "omrNamn": "Beroende händelser",
-     "nyckel": "v1-uu1bi11u0r",
-     "id": [
-      "5.433",
-      "5.434",
-      "5.435"
-     ],
-     "traningsnivaer": [
-      1
-     ],
-     "familjer": [
-      "Dragning utan återläggning"
-     ],
-     "exempel": "I en påse finns 4 röda och 6 blå kulor. En röd kula dras och läggs inte tillbaka. Hur stor är sannolikheten att nästa kula också är röd?"
-    },
-    {
-     "omr": "beroende_handelser",
-     "omrNamn": "Beroende händelser",
-     "nyckel": "v1-26xsweopghe",
-     "id": [
-      "5.436",
-      "5.437",
-      "5.438"
-     ],
-     "traningsnivaer": [
-      1
-     ],
-     "familjer": [
-      "Dragning utan återläggning"
-     ],
-     "exempel": "I en påse finns 2 röda och 8 blå kulor. Två kulor dras utan återläggning. Hur stor är sannolikheten att båda är röda?"
-    },
-    {
-     "omr": "beroende_handelser",
-     "omrNamn": "Beroende händelser",
-     "nyckel": "v1-18vb0mfrh91",
-     "id": [
-      "5.439",
-      "5.440",
-      "5.441"
-     ],
-     "traningsnivaer": [
-      2
-     ],
-     "familjer": [
-      "Dragning utan återläggning"
-     ],
-     "exempel": "I en påse finns 4 röda och 6 blå kulor. Två kulor dras utan återläggning. Hur stor är sannolikheten att den första är röd och den andra blå?"
-    },
-    {
-     "omr": "beroende_handelser",
-     "omrNamn": "Beroende händelser",
-     "nyckel": "v1-140wb8fuzax",
-     "id": [
-      "5.442",
-      "5.443",
-      "5.444"
-     ],
-     "traningsnivaer": [
-      2
-     ],
-     "familjer": [
-      "Dragning utan återläggning"
-     ],
-     "exempel": "I en påse finns 2 röda och 8 blå kulor. Två kulor dras utan återläggning. Hur stor är sannolikheten att det blir en kula av varje färg?"
     },
     {
      "omr": "brakrakning",
@@ -320,55 +252,6 @@
     }
    ],
    "inledningar": [
-    {
-     "omr": "beroende_handelser",
-     "omrNamn": "Beroende händelser",
-     "inledning": "i en påse finns",
-     "antal": 21,
-     "antalIOmradet": 62,
-     "id": [
-      "5.54",
-      "5.149",
-      "5.246",
-      "5.247",
-      "5.248",
-      "5.249",
-      "5.251",
-      "5.252",
-      "5.253",
-      "5.433",
-      "5.434",
-      "5.435",
-      "5.436",
-      "5.437",
-      "5.438",
-      "5.439",
-      "5.440",
-      "5.441",
-      "5.442",
-      "5.443",
-      "5.444"
-     ]
-    },
-    {
-     "omr": "programmering",
-     "omrNamn": "Programmering",
-     "inledning": "vad skriver programmet ut",
-     "antal": 10,
-     "antalIOmradet": 34,
-     "id": [
-      "6.417",
-      "6.418",
-      "6.420",
-      "6.421",
-      "6.423",
-      "6.430",
-      "6.432",
-      "6.434",
-      "6.436",
-      "6.439"
-     ]
-    },
     {
      "omr": "pythagoras",
      "omrNamn": "Pythagoras sats",
@@ -587,66 +470,6 @@
       2
      ],
      "exempel": "Avrunda 149,6 till närmaste tiotal."
-    },
-    {
-     "omr": "beroende_handelser",
-     "omrNamn": "Beroende händelser",
-     "nyckel": "v1-uu1bi11u0r",
-     "kort": [
-      "5.433",
-      "5.434",
-      "5.435"
-     ],
-     "antalUppgifter": 3,
-     "traningsnivaer": [
-      1
-     ],
-     "exempel": "I en påse finns 4 röda och 6 blå kulor. En röd kula dras och läggs inte tillbaka. Hur stor är sannolikheten att nästa kula också är röd?"
-    },
-    {
-     "omr": "beroende_handelser",
-     "omrNamn": "Beroende händelser",
-     "nyckel": "v1-26xsweopghe",
-     "kort": [
-      "5.436",
-      "5.437",
-      "5.438"
-     ],
-     "antalUppgifter": 3,
-     "traningsnivaer": [
-      1
-     ],
-     "exempel": "I en påse finns 2 röda och 8 blå kulor. Två kulor dras utan återläggning. Hur stor är sannolikheten att båda är röda?"
-    },
-    {
-     "omr": "beroende_handelser",
-     "omrNamn": "Beroende händelser",
-     "nyckel": "v1-18vb0mfrh91",
-     "kort": [
-      "5.439",
-      "5.440",
-      "5.441"
-     ],
-     "antalUppgifter": 3,
-     "traningsnivaer": [
-      2
-     ],
-     "exempel": "I en påse finns 4 röda och 6 blå kulor. Två kulor dras utan återläggning. Hur stor är sannolikheten att den första är röd och den andra blå?"
-    },
-    {
-     "omr": "beroende_handelser",
-     "omrNamn": "Beroende händelser",
-     "nyckel": "v1-140wb8fuzax",
-     "kort": [
-      "5.442",
-      "5.443",
-      "5.444"
-     ],
-     "antalUppgifter": 3,
-     "traningsnivaer": [
-      2
-     ],
-     "exempel": "I en påse finns 2 röda och 8 blå kulor. Två kulor dras utan återläggning. Hur stor är sannolikheten att det blir en kula av varje färg?"
     },
     {
      "omr": "bestamma_linjar_funktion",
@@ -1387,37 +1210,6 @@
      "exempel": "Två sparplaner startar med 1000 kr. Plan A ökar med 50 kr per år. Plan B ökar med 8 % per år. Beräkna värdet av varje plan efter 3 år."
     },
     {
-     "omr": "komplementhandelse",
-     "omrNamn": "Komplementhändelser",
-     "nyckel": "v1-kf9uhh1adv",
-     "kort": [
-      "5.449",
-      "5.450",
-      "5.451"
-     ],
-     "antalUppgifter": 3,
-     "traningsnivaer": [
-      1
-     ],
-     "exempel": "Sannolikheten för händelsen A är 0,35. Hur stor är sannolikheten att A inte inträffar?"
-    },
-    {
-     "omr": "korrelation",
-     "omrNamn": "Korrelation och kausalitet",
-     "nyckel": "v1-1rfxphot53n",
-     "kort": [
-      "5.71",
-      "5.75",
-      "5.77",
-      "5.166"
-     ],
-     "antalUppgifter": 4,
-     "traningsnivaer": [
-      1
-     ],
-     "exempel": "Beskriv korrelationen i punktdiagrammet."
-    },
-    {
      "omr": "kvadratrotter",
      "omrNamn": "Kvadratrötter och ekvationen x² = a",
      "nyckel": "v1-1w6s0m96yei",
@@ -1939,37 +1731,6 @@
       1
      ],
      "exempel": "Skriv \\(4{,}03\\cdot10^{-2}\\) som ett vanligt tal utan potenser."
-    },
-    {
-     "omr": "vektor_absolutbelopp",
-     "omrNamn": "Vektorers absolutbelopp",
-     "nyckel": "v1-2a7qkco1a13",
-     "kort": [
-      "4.493",
-      "4.495",
-      "4.498"
-     ],
-     "antalUppgifter": 3,
-     "traningsnivaer": [
-      1,
-      2
-     ],
-     "exempel": "Beräkna \\(|\\vec v|\\) då \\(\\vec v=(3,4)\\)."
-    },
-    {
-     "omr": "vektor_addition_subtraktion",
-     "omrNamn": "Addition och subtraktion av vektorer",
-     "nyckel": "v1-1rzncxa5pu",
-     "kort": [
-      "4.25",
-      "4.124",
-      "4.483"
-     ],
-     "antalUppgifter": 3,
-     "traningsnivaer": [
-      1
-     ],
-     "exempel": "\\(\\vec u=(3,-1)\\) och \\(\\vec v=(-2,4)\\). Bestäm \\(\\vec u+\\vec v\\)."
     }
    ]
   },
@@ -3067,10 +2828,10 @@
    "kod": "mato1",
    "namn": "Ma3c",
    "utanforJamforelse": false,
-   "uppgifter": 5297,
+   "uppgifter": 5309,
    "anvandarmetod": {
-    "grupper": 22,
-    "uppgifter": 73
+    "grupper": 16,
+    "uppgifter": 52
    },
    "mallserier": [
     {
@@ -3163,28 +2924,9 @@
     {
      "omr": "extrempunkter",
      "omrNamn": "Extrempunkter och terrasspunkter",
-     "nyckel": "v1-1iaw54n0kuq",
-     "id": [
-      "3.880",
-      "3.970",
-      "3.974",
-      "3.1086"
-     ],
-     "traningsnivaer": [
-      1
-     ],
-     "familjer": [
-      "Teckenstudium"
-     ],
-     "exempel": "För en funktion gäller \\(f'(x)=3(x+4)\\). Har \\(f\\) ett lokalt maximum eller ett lokalt minimum där \\(x=-4\\)?"
-    },
-    {
-     "omr": "extrempunkter",
-     "omrNamn": "Extrempunkter och terrasspunkter",
      "nyckel": "v1-1u0ipdovmzi",
      "id": [
       "3.924",
-      "3.976",
       "2.778",
       "2.779"
      ],
@@ -3204,8 +2946,7 @@
       "3.868",
       "3.879",
       "3.883",
-      "3.933",
-      "3.935"
+      "3.933"
      ],
      "traningsnivaer": [
       2
@@ -3214,23 +2955,6 @@
       "Rektanglar och trianglar i figurer"
      ],
      "exempel": "En rektangel har omkretsen \\(40\\) cm. Om ena sidan är \\(x\\) cm blir den andra \\(20-x\\) cm. Vilket \\(x\\)-värde ger störst area?"
-    },
-    {
-     "omr": "extremvarde_modellering",
-     "omrNamn": "Extremvärdesproblem med modellering",
-     "nyckel": "v1-qz4rmsp27y",
-     "id": [
-      "3.885",
-      "3.911",
-      "3.1065"
-     ],
-     "traningsnivaer": [
-      3
-     ],
-     "familjer": [
-      "Rektanglar och trianglar i figurer"
-     ],
-     "exempel": "En rektangulär hage ska byggas mot en vägg. Väggen ersätter en långsida, och 80 m stängsel räcker till de tre andra sidorna. Hur långa ska sidorna vinkelräta mot väggen vara för att arean ska bli så stor som möjligt?"
     },
     {
      "omr": "geometriska_summor",
@@ -3252,61 +2976,6 @@
     {
      "omr": "integral_tillampningar",
      "omrNamn": "Integraler – tillämpningar och problemlösning",
-     "nyckel": "v1-akfeqsbhwt",
-     "id": [
-      "3.904",
-      "3.1041",
-      "3.1051"
-     ],
-     "traningsnivaer": [
-      2
-     ],
-     "familjer": [
-      "Ackumulerad mängd från förändringshastighet",
-      "Sträcka och förflyttning från hastighet",
-      "Tolka integraler i tillämpningar"
-     ],
-     "exempel": "Ett flöde beskrivs av \\(q(t)=t+1\\) liter/minut för \\(0\\le t\\le 2\\). Hur många liter passerar under tiden?"
-    },
-    {
-     "omr": "integral_tillampningar",
-     "omrNamn": "Integraler – tillämpningar och problemlösning",
-     "nyckel": "v1-1j1g295lsul",
-     "id": [
-      "3.1024",
-      "3.1037",
-      "3.1047"
-     ],
-     "traningsnivaer": [
-      2
-     ],
-     "familjer": [
-      "Ackumulerad mängd från förändringshastighet",
-      "Sträcka och förflyttning från hastighet",
-      "Tolka integraler i tillämpningar"
-     ],
-     "exempel": "Ett flöde beskrivs av \\(q(t)=2t+2\\) liter/minut för \\(0\\le t\\le 2\\). Hur många liter passerar under tiden?"
-    },
-    {
-     "omr": "integral_tillampningar",
-     "omrNamn": "Integraler – tillämpningar och problemlösning",
-     "nyckel": "v1-ule1k6l5go",
-     "id": [
-      "3.1036",
-      "3.1095",
-      "3.1118"
-     ],
-     "traningsnivaer": [
-      2
-     ],
-     "familjer": [
-      "Ackumulerad mängd från förändringshastighet"
-     ],
-     "exempel": "Ett flöde ökar med tiden och är \\(q(t)=2t+1\\) liter/minut. Hur många liter passerar under de första 4 minuterna?"
-    },
-    {
-     "omr": "integral_tillampningar",
-     "omrNamn": "Integraler – tillämpningar och problemlösning",
      "nyckel": "v1-8n0roqa5rl",
      "id": [
       "3.1040",
@@ -3322,24 +2991,6 @@
       "Tolka integraler i tillämpningar"
      ],
      "exempel": "En slang ger först 3 liter/minut i 5 minuter och sedan 1 liter/minut i 4 minuter. Hur många liter har runnit ut totalt?"
-    },
-    {
-     "omr": "primitiva",
-     "omrNamn": "Från derivata till funktion",
-     "nyckel": "v1-1forp11u08r",
-     "id": [
-      "3.863",
-      "3.922",
-      "3.997"
-     ],
-     "traningsnivaer": [
-      2
-     ],
-     "familjer": [
-      "Bestämma primitiva funktioner",
-      "Konstanten i primitiva funktioner"
-     ],
-     "exempel": "Funktionen \\(F\\) är en primitiv funktion till \\(f(x)=4x^3\\) och \\(F(1)=1\\). Bestäm \\(F(2)\\)."
     },
     {
      "omr": "primitiva_villkor",
@@ -3486,27 +3137,14 @@
      "omr": "andraderivatan",
      "omrNamn": "Andraderivatan och funktionens graf",
      "inledning": "figuren visar grafen till",
-     "antal": 27,
-     "antalIOmradet": 83,
+     "antal": 14,
+     "antalIOmradet": 66,
      "id": [
-      "2.85",
-      "2.90",
-      "2.95",
-      "2.100",
       "2.175",
       "2.180",
-      "2.266",
       "2.268",
-      "2.273",
-      "2.374",
-      "2.380",
-      "2.418",
       "3.19",
-      "3.221",
-      "3.245",
       "3.257",
-      "3.611",
-      "3.612",
       "3.1176",
       "3.1178",
       "3.1201",
@@ -3516,6 +3154,29 @@
       "3.1411",
       "3.1420",
       "3.1425"
+     ]
+    },
+    {
+     "omr": "andraderivatan",
+     "omrNamn": "Andraderivatan och funktionens graf",
+     "inledning": "för funktionen § gäller",
+     "antal": 14,
+     "antalIOmradet": 66,
+     "id": [
+      "2.160",
+      "3.93",
+      "3.1204",
+      "3.1267",
+      "3.1268",
+      "3.1405",
+      "3.1406",
+      "3.1407",
+      "3.1415",
+      "3.1418",
+      "3.1419",
+      "3.1421",
+      "3.1422",
+      "3.1430"
      ]
     },
     {
@@ -3596,22 +3257,35 @@
      "omr": "derivatan_och_grafen",
      "omrNamn": "Vad säger derivatan om funktionens graf?",
      "inledning": "figuren visar grafen till",
-     "antal": 42,
-     "antalIOmradet": 99,
+     "antal": 55,
+     "antalIOmradet": 116,
      "id": [
+      "2.85",
+      "2.90",
+      "2.95",
+      "2.100",
       "2.125",
       "2.165",
       "2.170",
+      "2.266",
       "2.267",
+      "2.273",
       "2.279",
+      "2.374",
+      "2.380",
+      "2.418",
       "3.31",
+      "3.221",
       "3.233",
       "3.237",
+      "3.245",
       "3.336",
       "3.363",
       "3.416",
       "3.553",
       "3.554",
+      "3.611",
+      "3.612",
       "3.644",
       "3.786",
       "2.610",
@@ -3685,9 +3359,11 @@
      "omr": "deriverbarhet",
      "omrNamn": "Deriverbarhet",
      "inledning": "för funktionen § gäller",
-     "antal": 39,
-     "antalIOmradet": 91,
+     "antal": 48,
+     "antalIOmradet": 112,
      "id": [
+      "1.483",
+      "3.816",
       "3.1161",
       "3.1162",
       "3.1163",
@@ -3726,7 +3402,14 @@
       "3.1556",
       "3.1558",
       "3.1559",
-      "3.1560"
+      "3.1560",
+      "1.1502",
+      "1.1516",
+      "1.1568",
+      "1.1579",
+      "1.1670",
+      "1.1679",
+      "1.1687"
      ]
     },
     {
@@ -3774,7 +3457,7 @@
      "omrNamn": "Kontinuerliga funktioner",
      "inledning": "för funktionen § gäller",
      "antal": 31,
-     "antalIOmradet": 120,
+     "antalIOmradet": 115,
      "id": [
       "1.59",
       "1.64",
@@ -3898,36 +3581,11 @@
      ]
     },
     {
-     "omr": "talet_e",
-     "omrNamn": "Talet e och derivatan av e^kx",
-     "inledning": "för funktionen § gäller",
-     "antal": 16,
-     "antalIOmradet": 80,
-     "id": [
-      "2.20",
-      "2.80",
-      "2.179",
-      "2.254",
-      "2.707",
-      "2.738",
-      "2.748",
-      "2.752",
-      "2.758",
-      "2.771",
-      "2.826",
-      "2.1200",
-      "2.1482",
-      "2.1483",
-      "2.1494",
-      "2.1503"
-     ]
-    },
-    {
      "omr": "tangenter",
      "omrNamn": "Tangenter och derivata",
      "inledning": "för funktionen § gäller",
      "antal": 39,
-     "antalIOmradet": 186,
+     "antalIOmradet": 182,
      "id": [
       "2.33",
       "2.126",
@@ -4366,30 +4024,13 @@
     {
      "omr": "extrempunkter",
      "omrNamn": "Extrempunkter och terrasspunkter",
-     "nyckel": "v1-1iaw54n0kuq",
-     "kort": [
-      "3.880",
-      "3.970",
-      "3.974",
-      "3.1086"
-     ],
-     "antalUppgifter": 4,
-     "traningsnivaer": [
-      1
-     ],
-     "exempel": "För en funktion gäller \\(f'(x)=3(x+4)\\). Har \\(f\\) ett lokalt maximum eller ett lokalt minimum där \\(x=-4\\)?"
-    },
-    {
-     "omr": "extrempunkter",
-     "omrNamn": "Extrempunkter och terrasspunkter",
      "nyckel": "v1-1u0ipdovmzi",
      "kort": [
       "3.924",
-      "3.976",
       "2.778",
       "2.779"
      ],
-     "antalUppgifter": 4,
+     "antalUppgifter": 3,
      "traningsnivaer": [
       3
      ],
@@ -4419,29 +4060,13 @@
       "3.868",
       "3.879",
       "3.883",
-      "3.933",
-      "3.935"
+      "3.933"
      ],
-     "antalUppgifter": 5,
+     "antalUppgifter": 4,
      "traningsnivaer": [
       2
      ],
      "exempel": "En rektangel har omkretsen \\(40\\) cm. Om ena sidan är \\(x\\) cm blir den andra \\(20-x\\) cm. Vilket \\(x\\)-värde ger störst area?"
-    },
-    {
-     "omr": "extremvarde_modellering",
-     "omrNamn": "Extremvärdesproblem med modellering",
-     "nyckel": "v1-qz4rmsp27y",
-     "kort": [
-      "3.885",
-      "3.911",
-      "3.1065"
-     ],
-     "antalUppgifter": 3,
-     "traningsnivaer": [
-      3
-     ],
-     "exempel": "En rektangulär hage ska byggas mot en vägg. Väggen ersätter en långsida, och 80 m stängsel räcker till de tre andra sidorna. Hur långa ska sidorna vinkelräta m…"
     },
     {
      "omr": "forkorta_rationella",
@@ -4566,66 +4191,6 @@
     {
      "omr": "integral_tillampningar",
      "omrNamn": "Integraler – tillämpningar och problemlösning",
-     "nyckel": "v1-1p8d2lrishf",
-     "kort": [
-      "3.902",
-      "3.903",
-      "3.1023"
-     ],
-     "antalUppgifter": 3,
-     "traningsnivaer": [
-      1
-     ],
-     "exempel": "Ett flöde är konstant 2 liter/minut under 4 minuter. Hur många liter har passerat totalt?"
-    },
-    {
-     "omr": "integral_tillampningar",
-     "omrNamn": "Integraler – tillämpningar och problemlösning",
-     "nyckel": "v1-akfeqsbhwt",
-     "kort": [
-      "3.904",
-      "3.1041",
-      "3.1051"
-     ],
-     "antalUppgifter": 3,
-     "traningsnivaer": [
-      2
-     ],
-     "exempel": "Ett flöde beskrivs av \\(q(t)=t+1\\) liter/minut för \\(0\\le t\\le 2\\). Hur många liter passerar under tiden?"
-    },
-    {
-     "omr": "integral_tillampningar",
-     "omrNamn": "Integraler – tillämpningar och problemlösning",
-     "nyckel": "v1-1j1g295lsul",
-     "kort": [
-      "3.1024",
-      "3.1037",
-      "3.1047"
-     ],
-     "antalUppgifter": 3,
-     "traningsnivaer": [
-      2
-     ],
-     "exempel": "Ett flöde beskrivs av \\(q(t)=2t+2\\) liter/minut för \\(0\\le t\\le 2\\). Hur många liter passerar under tiden?"
-    },
-    {
-     "omr": "integral_tillampningar",
-     "omrNamn": "Integraler – tillämpningar och problemlösning",
-     "nyckel": "v1-ule1k6l5go",
-     "kort": [
-      "3.1036",
-      "3.1095",
-      "3.1118"
-     ],
-     "antalUppgifter": 3,
-     "traningsnivaer": [
-      2
-     ],
-     "exempel": "Ett flöde ökar med tiden och är \\(q(t)=2t+1\\) liter/minut. Hur många liter passerar under de första 4 minuterna?"
-    },
-    {
-     "omr": "integral_tillampningar",
-     "omrNamn": "Integraler – tillämpningar och problemlösning",
      "nyckel": "v1-8n0roqa5rl",
      "kort": [
       "3.1040",
@@ -4682,7 +4247,7 @@
      "traningsnivaer": [
       2
      ],
-     "exempel": "Beräkna \\(\\int_1^2 3x^2\\,dx\\)."
+     "exempel": "Beräkna \\(\\int_1^4 3x^2\\,dx\\)."
     },
     {
      "omr": "integralberakning",
@@ -4821,21 +4386,6 @@
       2
      ],
      "exempel": "Bestäm alla primitiva funktioner till \\[f(x)=5 x^{3} - 3 x + 2.\\]"
-    },
-    {
-     "omr": "primitiva",
-     "omrNamn": "Från derivata till funktion",
-     "nyckel": "v1-1forp11u08r",
-     "kort": [
-      "3.863",
-      "3.922",
-      "3.997"
-     ],
-     "antalUppgifter": 3,
-     "traningsnivaer": [
-      2
-     ],
-     "exempel": "Funktionen \\(F\\) är en primitiv funktion till \\(f(x)=4x^3\\) och \\(F(1)=1\\). Bestäm \\(F(2)\\)."
     },
     {
      "omr": "primitiva_villkor",
@@ -7000,22 +6550,6 @@
       2
      ],
      "exempel": "Spelträdet söks igenom med minimax. Ange vägen genom trädet när båda spelarna spelar så bra som möjligt (R → … → löv)."
-    },
-    {
-     "omr": "sokproblem",
-     "omrNamn": "Sökproblem och val av algoritm",
-     "nyckel": "v1-10ddf2pqj0r",
-     "kort": [
-      "0.45c",
-      "0.46c",
-      "0.47b",
-      "0.48c"
-     ],
-     "antalUppgifter": 4,
-     "traningsnivaer": [
-      3
-     ],
-     "exempel": "Du har en hink som rymmer 4 liter och en som rymmer 3 liter, båda tomma, och en kran. Du kan fylla en hink, tömma en hink eller hälla från den ena till den and…"
     },
     {
      "omr": "viktade_vagar",
