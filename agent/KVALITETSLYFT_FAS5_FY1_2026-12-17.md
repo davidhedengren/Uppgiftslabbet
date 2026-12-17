@@ -99,4 +99,13 @@ Alla 140 kort i `arbete` och alla 145 kort i `effekt` är genomlästa.
 - `effekt`: i 5.600 a stod det att bensin ger 32 MJ per kg, men det riktiga värdet är ungefär 44 MJ/kg. Värdet är rättat, och verkningsgraden blir 27,3 % i stället för 37,5 %. Skriptet är `tools/sprak/omskr/fy1_effekt_2026-12-17.py`, och testet `fysik1-effekt` följer det nya värdet. 5.598 och 5.600 b räknar fortfarande med 40 MJ per liter, som är något högt (det verkliga värdet är ungefär 32–34 MJ/l). Värdet står kvar som en avrundning.
 - ”Diagrammet visar” och orden vågrät/lodrät står kvar. Det är vanlig läroboksfysik och omfattas inte av toppklasstestet.
 
-Nästa: `blandat_energi`.
+Fortsättning nedan.
+
+## Kapitel 5: blandat_energi (17 december, Claude Code/Opus 5.5)
+
+Alla 122 kort i `blandat_energi` är genomlästa. Två kort har ändrats med `tools/sprak/omskr/fy1_blandat_energi_2026-12-17.py`.
+
+- 5.851 hade samma text och tal som 5.873 i `effekt`: en elbil som laddas med 11 kW i 4,0 timmar. Nu laddas bilen hemma med 7,4 kW i 5,0 timmar, och svaret är 37 kWh. Testet `fysik1-blandat-energi` följer det nya värdet.
+- I 5.105 stod det ”En hockeypuck som har massan 0,25 kg och har farten 3,2 m/s”. Nu står det ”En hockeypuck med massan 0,25 kg och farten 3,2 m/s”.
+
+Hela kapitel 5 är genomläst. Hela listan med Fy1-tester har körts mot basen före Fy1-ändringarna, och den enda skillnaden är den ospårade effektutvecklingsfilen. Nästa: kapitel 6, `tryck`, `vatsketryck`, `arkimedes` och `gaslagen`.
