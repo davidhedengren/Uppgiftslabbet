@@ -8,7 +8,7 @@ const path = require('path');
 
 const KLARA = {
   'uppgiftermato1.js': ['tangent_sekant', 'gransvarde', 'kontinuitet', 'andringskvoter', 'begreppet_derivata', 'numerisk_derivering', 'derivatans_definition', 'deriveringsregler', 'derivata_polynom', 'derivata_potens', 'tangenter', 'derivata_a_x', 'talet_e', 'naturliga_logaritmer', 'exp_tillampningar', 'derivata_exponential', 'andraderivatan', 'extrempunkter', 'derivatan_och_grafen', 'problemlosning_derivata', 'storsta_minsta', 'extremvarde_modellering', 'fler_extremvarde', 'deriverbarhet', 'primitiva', 'primitiva_villkor', 'integralberakning', 'integral_tillampningar', 'integral_area', 'polynom', 'funktioner', 'forkorta_rationella', 'absolutbelopp', 'faktorisera_polynom', 'polynomekvationer', 'rationella_ekvationer', 'algebra_polynom', 'rakna_rationella', 'polynomfunktioner', 'rationella_uttryck', 'enhetscirkeln', 'cosinussatsen', 'sinussatsen', 'sinussatsen_tva_fall', 'areasatsen', 'trig_ratvinkliga', 'trig_ekvationer', 'trig_tillampningar', 'linjar_optimering', 'geometriska_summor'],
-  'uppgifter.js': ['kraftvektorer', 'newton1', 'newton2', 'newton3'],
+  'uppgifter.js': ['kraftvektorer', 'newton1', 'newton2', 'newton3', 'normalkraft', 'friktion', 'lutande_plan'],
 };
 
 // Drag som läraren och NP inte har (se agent/SPRAKOMSKRIVNING_INSTRUKTION.md, korpusjämförelsen).

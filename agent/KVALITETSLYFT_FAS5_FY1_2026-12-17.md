@@ -37,4 +37,16 @@ Hela `kraftvektorer` (utom 4.927–4.958) samt `newton1`, `newton2` och `newton3
 - Språk: ett 40-tal kort i newton2 angav massan i parentes (”En bil (1,2 ton) …”) och ett 25-tal kort skrev ”väger 80 kg” om massa. De säger nu ”med massan”/”har massan”. Dessutom ändrades rå formeltext (4.5 ”F_res = ma”), ”3-kilosklossen” (4.234), ”Grafen/Tabellen visar” (4.140, 4.1350, 4.1402, 4.1417, 4.1423) och ordföljden i 3.699.
 - Stegserierna där samma situation återkommer på nivå 1–3 (bilen, lampan, fallskärmshopparen, kraft och motkraft) står kvar enligt variationsbeslutet.
 
-Områdena står nu i KLARA i `tools/sprak-toppklass-2026-12-16.test.js`. Rättningskontrollen gav samma resultat före och efter (9 627 kort, två kända fel i 4.30 och 5.591, som inte hör till dessa områden). Nästa: `normalkraft`, `friktion`, `lutande_plan` och de övriga områdena i kapitel 4.
+Områdena står nu i KLARA i `tools/sprak-toppklass-2026-12-16.test.js`. Rättningskontrollen gav samma resultat före och efter (9 627 kort, två kända fel i 4.30 och 5.591, som inte hör till dessa områden). Fortsättning nedan.
+
+## Normalkraft, friktion och lutande plan (17 december, Claude Code/Opus 5.5)
+
+Alla 230 kort i `normalkraft`, `friktion` och `lutande_plan` är genomlästa. 36 kort har ändrats med `tools/sprak/omskr/fy1_normalkraft_friktion_lutande_2026-12-17.py`. Stegserierna om hissen, lådan på golvet och glidningen nedför planet står kvar som mängdträning.
+
+- Massor står inte längre i parentes, som i ”En hiss (2 125 kg)”, och ”väger 85 kg” om massa är ändrat i ett 30-tal kort. Exempel: ”Cyklisten och cykeln har tillsammans massan 85 kg.”
+- 4.30 räknade med underlagen A, B och D, och C saknades. Underlag D heter nu C.
+- 4.542 handlade om en person som gled 8,0 m/s längs ett golv förbi en dörr. Nu handlar uppgiften om en fotbollsspelare som glider på knäna över gräset. Talen och svaret är desamma.
+- 4.1147 hade samma vilofriktionstal och svar som 4.118 a och har nu talet 0,40, med svaret 3,9 m/s². 4.1201 hade samma backe och friktionstal som 4.104 a. Backen lutar nu 15° och friktionstalet är 0,10, med svaret 1,59 m/s². Testerna `fysik1-kapitel4` och `fysik1-lutande-plan` följer de nya talen.
+- ”Grafen/Tabellen visar” är ändrat i 4.1359, 4.1360 och 4.1439. I 4.551 och 4.552 står det nu ”kraften 300 N, riktad …” i stället för ”300 N, riktat …”.
+
+Områdena står i KLARA. Rättningen ger samma resultat som tidigare. Felet i 4.30 d finns kvar: KG godtar inte facitsvaret ”3”, men det fanns redan före ändringen och gäller inte texten. Nästa steg är resten av kapitel 4, med början i `fjaderkraft` och `luftmotstand`.
