@@ -608,3 +608,33 @@ Kontroller:
   skärmbilder: 4.101 (pilarnas riktning mot facit), 4.773, 4.97 och 4.91 c.
 - Validatorn: inga fynd i området, INFO i Ma1 164 → 163. Tester som läser Ma1-banken: samma resultat och samma antal
   fel i de redan felande testerna före och efter.
+
+## Vektorns längd (2026-12-17)
+
+Skript: `tools/bygg-fas5-ma1-vektor-absolutbelopp-2026-12-17.py`, alla 47 uppgifter i `vektor_absolutbelopp`.
+
+Brister och åtgärder:
+- Facit var en rad med längdformeln och ett uttryck. Uppgifterna med två villkor (4.111, 4.134, 4.136, 4.138 och 4.140)
+  hade ”Steg 1:” och en löpande lösning. Delkorten i 4.135 och 4.156 hade bara en metodmening om formelbladet och svaret.
+  Nu följer alla FACITMALL, med längdformeln i rubriken och insättningen i samma steg.
+- Andragradsekvationerna i 4.138 (\(a^2+a-42=0\)) och 4.140 (\(k^2-6k+8=0\)) löstes med faktorisering. Nu löses de
+  grafiskt med en graf och avläst skärning, och pq-formeln står som alternativ. Båda har `geogebra: true`.
+- Mallserier: 4.493–4.498 hade samma text och ledtråd, 4.499–4.502 två textmallar och samma ledtråd, 4.503–4.505 samma
+  text och 4.506–4.507 samma text. Alla har nu egna frågor och ledtrådar. Nya sammanhang: en geting (4.499), en vektor i
+  ett rutnät (4.500), en segelbåt (4.501) och en karta med stuga och badplats (4.504).
+- Kloner: samma vektor fanns i flera uppgifter, till exempel (5, 12) i 4.08 och 4.495 och (0, −7) i 4.135 c och 4.497.
+  4.08, 4.27, 4.137, 4.189, 4.505 och delarna i 4.135 och 4.156 har nya vektorer. 4.133 är en robotdammsugare med
+  decimaler, och 4.195 är en terrängbil med enheten m.
+- Avrundade svar med instruktionen ”Avrunda till två decimaler” är nu exakta längder med toleransen 1e-9
+  (4.499–4.502, 4.793, 4.797 och 4.799). KG godtar då alla korrekt avrundade svar, också avrundning till tiotal
+  (”10” för 7,62).
+- Låsta svar: 4.790–4.799 behåller sina värden, och inga nya svar i området krockar med dem. De exakta värdena i 4.793,
+  4.797 och 4.799 ligger inom det äldre testets tolerans.
+
+Kontroller:
+- `kg-sjalvrattning-kontroll.cjs` på alla 47 uppgifter och 17 delkort: 0 fel. De nya och exakta svaren prövades med rätta
+  och felaktiga elevsvar.
+- Mobil och dator med lösning: inga för breda rader efter uppdelning i 4.140, 4.507 och 4.795. Genomlästa skärmbilder:
+  graferna i 4.138 och 4.140. Etiketten y = 85 i 4.138 flyttades bort från y-axelns siffror.
+- Validatorn: inga fynd i området, INFO i Ma1 163 → 160. Tester som läser Ma1-banken: samma resultat och samma antal fel
+  i de redan felande testerna före och efter.

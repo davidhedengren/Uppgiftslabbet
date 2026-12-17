@@ -461,3 +461,29 @@ test('vektorer: steglistor, inga mallserier eller kloner, rätt vinkelbeteckning
   nara(id('4.823').rättSvar, Math.sqrt(97));
   assert.ok(id('4.823').tolerans <= 1e-9 && !id('4.823').kgInstruktion);
 });
+
+test('vektor_absolutbelopp: steglistor, grafisk lösning, inga mallserier, färre kloner och exakta längder', () => {
+  const omr = bank.filter(q => q.omr === 'vektor_absolutbelopp');
+  assert.equal(omr.length, 47);
+  for (const q of omr) {
+    assert.match(q.s, /facit-steglista/, q.id);
+    assert.doesNotMatch(q.s, /Steg 1:|Metod:/, q.id);
+    for (const d of q.spelDelar || []) assert.doesNotMatch(d.s + d.ledtrad, /Metod:|På formelbladet finns/, q.id);
+    assert.doesNotMatch(String(q.kgInstruktion || ''), /Avrunda/, q.id);
+  }
+  for (const serie of [['4.493', '4.494', '4.495', '4.496', '4.497', '4.498'], ['4.499', '4.500', '4.501', '4.502'],
+    ['4.503', '4.504', '4.505'], ['4.506', '4.507']]) {
+    assert.equal(new Set(serie.map(x => text(id(x).t).replace(/\(.*?\)/g, ''))).size, serie.length, serie[0]);
+    assert.equal(new Set(serie.map(x => text(id(x).ledtrad))).size, serie.length, serie[0]);
+  }
+  // Andragradsekvationer löses grafiskt (FACITMALL) med pq-formeln som alternativ.
+  for (const x of ['4.138', '4.140']) {
+    assert.match(id(x).s, /<svg/, x); assert.match(id(x).s, /pq-formeln/, x); assert.equal(id(x).geogebra, true, x);
+  }
+  for (const [x, v] of [['4.499', Math.sqrt(29)], ['4.500', Math.SQRT2], ['4.501', Math.sqrt(58)], ['4.502', Math.sqrt(97)],
+    ['4.793', Math.sqrt(65)], ['4.797', Math.sqrt(45)], ['4.799', Math.sqrt(73)]]) {
+    nara(id(x).rättSvar, v); assert.ok(id(x).tolerans <= 1e-9, x);
+  }
+  assert.equal(id('4.08').rättSvar, '41'); assert.equal(id('4.505').rättSvar, 61);
+  assert.equal(id('4.195').svarEnhet, 'm'); assert.equal(id('4.504').svarEnhet, 'km');
+});
