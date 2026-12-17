@@ -45,7 +45,7 @@ test('kapitel 4: figuren finns i frågan och på rätt delkort', () => {
 });
 
 test('kraftfigurerna visar de givna krafterna men inte de sökta', () => {
-  for (const [id, tal] of [['4.463', ['50 kg', '75 kg']], ['4.464', ['45 N', '15 kg']], ['4.496', ['20 N', '4,0 kg', '6,0 kg']],
+  for (const [id, tal] of [['4.463', ['48 kg', '72 kg']] /* nya tal 2026-12-17, fas 5 */, ['4.464', ['45 N', '15 kg']], ['4.496', ['20 N', '4,0 kg', '6,0 kg']],
     ['4.501', ['a = 0,50 m/s²', 'koppling ?']], ['4.896', ['90 N', '10 kg', '20 kg']], ['4.477', ['40 N', '10 kg']],
     ['4.502', ['80 N', '30°']], ['4.207', ['423 g', '257 g', 'visar ?']], ['4.217', ['75 kg', 'a = ?']], ['4.642', ['1,8 m']]]) {
     for (const s of tal) assert.ok(q(id).t.includes(`>${s}<`), `${id}: ${s}`);

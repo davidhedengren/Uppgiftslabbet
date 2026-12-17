@@ -26,3 +26,15 @@ node --test tools/fysik1-{aktivitet,straldoser,nuklider,kopplingar,eleffekt-faci
 ```
 
 Vid fortsatt områdesvis läsning, börja med övriga kraftvektorer och de närliggande uppgifterna om Newtons lagar. Bedöm om uppgifter med olika inledningar ändå leder till samma resonemang.
+
+## Fortsättning den 17 december: kraftvektorer och Newtons lagar (Claude Code/Opus 5.5)
+
+Hela `kraftvektorer` (utom 4.927–4.958) samt `newton1`, `newton2` och `newton3` är genomlästa, 570 kort. 138 kort har ändrats med skripten `tools/sprak/omskr/fy1_kraftvektorer_2026-12-17.py` och `fy1_newton1/2/3_2026-12-17.py`. Det gemensamma verktyget `tools/sprak/textbyte.py` byter text i hela kortet, och `kortbyte.py` behåller nu listor som stod på en rad.
+
+- Orimliga sammanhang i kraftvektorer: rutnätskorten har skalan 1 ruta = 1 N, men handlade om bogserbåtar, fartyg, vajrar på balkar och fotbollssparkar på 3–7 N. Nu handlar de om leksaksbåtar, dynamometrar, gummiband, en magnet och en valp. Två fall var fel i sak. I 3.306 höll två vajrar en gatlykta i vila, men resultanten pekade snett, och i 4.960 hade en tvättlina i vila en resultant på 10 N. Båda är nu ringar på ett bord sedda uppifrån. Kort med samma figur har samma sammanhang (till exempel 3.305/3.332).
+- Sex kort i kraftvektorer hade samma text som ett annat kort i området; bara figuren skilde. De har fått egna sammanhang. 4.913–4.917 började inte längre fyra gånger med samma mening.
+- Samma resonemang med samma tal: 4.974 (80 N, 25°) och 4.976 (50 N, 30°) var 3.631 och 3.629 i två delar. De har fått 90 N och 40 N. 4.463 hade samma tal som 4.92 och har nu 48 kg, 72 kg och 120 N. 4.1039 hade samma tåg som 4.892 och har nu 25 ton och 0,40 m/s². Facit, svar och figurernas etiketter ändrades med. Testerna `fysik1-kapitel4` och `fysik1-kap4-figurer-2026-11-19` följer de nya talen.
+- Språk: ett 40-tal kort i newton2 angav massan i parentes (”En bil (1,2 ton) …”) och ett 25-tal kort skrev ”väger 80 kg” om massa. De säger nu ”med massan”/”har massan”. Dessutom ändrades rå formeltext (4.5 ”F_res = ma”), ”3-kilosklossen” (4.234), ”Grafen/Tabellen visar” (4.140, 4.1350, 4.1402, 4.1417, 4.1423) och ordföljden i 3.699.
+- Stegserierna där samma situation återkommer på nivå 1–3 (bilen, lampan, fallskärmshopparen, kraft och motkraft) står kvar enligt variationsbeslutet.
+
+Områdena står nu i KLARA i `tools/sprak-toppklass-2026-12-16.test.js`. Rättningskontrollen gav samma resultat före och efter (9 627 kort, två kända fel i 4.30 och 5.591, som inte hör till dessa områden). Nästa: `normalkraft`, `friktion`, `lutande_plan` och de övriga områdena i kapitel 4.
