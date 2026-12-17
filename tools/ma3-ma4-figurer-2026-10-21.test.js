@@ -40,5 +40,6 @@ test('Ma3c: extrempunktsuppgifter flyttade från deriverbarhet med bevarade gaml
  // 2026-12-17: kort med vänster- och högergränsvärden flyttade från gransvarde och kontinuitet
  // (tools/mato1-gransvarde-nivaer-2026-12-17.py, tools/mato1-kontinuitet-ensidiga-2026-12-17.py)
  const fran_gv=id=>[].concat(q(m1,id).omrTidigare||[]).some(o=>o==='gransvarde'||o==='kontinuitet');
- assert.ok(kvar.every(id=>id==='3.1143'||id==='3.1149'||Number(id.split('.')[1])>=1157||fran_gv(id)),kvar.join(','));
+ // 2026-12-18: 2.672 (finns f'(0) för |x|?) flyttad från extrempunkter (tools/mato1-svarsrader-2026-12-17.py)
+ assert.ok(kvar.every(id=>id==='3.1143'||id==='3.1149'||id==='2.672'||Number(id.split('.')[1])>=1157||fran_gv(id)),kvar.join(','));
 });
