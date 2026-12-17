@@ -28,7 +28,7 @@ def byt(uid, gammal_t, t, s, ledtrad, svar, kontroll):
     q = k.kopia(uid)
     if q['t'] == t:
         return
-    assert q['t'] == gammal_t, uid
+    assert q['t'] in (gammal_t, *TIDIGARE.get(uid, ())), uid
     if isinstance(svar, (int, float)):
         assert abs(float(kontroll) - svar) < 1e-3, (uid, kontroll, svar)
     else:
@@ -38,19 +38,22 @@ def byt(uid, gammal_t, t, s, ledtrad, svar, kontroll):
 
 
 I = sp.integrate
+# Första versionen 2026-12-17 krockade med 3.950 och 3.123; skriptet godtar den som utgångsläge.
+TIDIGARE = {'3.886': (r'<p>Beräkna \(\int_1^3 3x^2\,dx\).</p>',),
+            '3.714': (r'<p>Beräkna \(\int_{0}^{3} (2x+1)\,dx\).</p>',)}
 byt('3.127', r'<p>Beräkna integralen algebraiskt:</p><p>\[\int_{0}^{2}3 x^{2}\,dx.\]</p>',
     r'<p>Beräkna integralen algebraiskt:</p><p>\[\int_{0}^{3}x^{2}\,dx.\]</p>',
     facit([(POTENS, r'F(x)=\frac{x^3}{3}'), (HUVUDSATS, r'\frac{3^3}{3}-\frac{0^3}{3}=9')], '9'),
     r'<p>Vilken funktion har derivatan \(x^2\)? Sätt in gränserna 3 och 0.</p>', 9, I(x**2, (x, 0, 3)))
 byt('3.886', r'<p>Beräkna \(\int_1^2 3x^2\,dx\).</p>',
-    r'<p>Beräkna \(\int_1^3 3x^2\,dx\).</p>',
-    facit([(POTENS, r'F(x)=x^3'), (HUVUDSATS, r'3^3-1^3=26')], '26'),
-    r'<p>Vilken funktion har derivatan \(3x^2\)?</p>', 26, I(3 * x**2, (x, 1, 3)))
+    r'<p>Beräkna \(\int_1^4 3x^2\,dx\).</p>',
+    facit([(POTENS, r'F(x)=x^3'), (HUVUDSATS, r'4^3-1^3=63')], '63'),
+    r'<p>Vilken funktion har derivatan \(3x^2\)?</p>', 63, I(3 * x**2, (x, 1, 4)))
 byt('3.714', r'<p>Beräkna \(\int_{1}^{4} (2x+1)\,dx\).</p>',
-    r'<p>Beräkna \(\int_{0}^{3} (2x+1)\,dx\).</p>',
-    facit([('Primitiv funktion term för term', r'F(x)=x^2+x'), (HUVUDSATS, r'(9+3)-(0+0)=12')], '12'),
+    r'<p>Beräkna \(\int_{1}^{3} (2x+1)\,dx\).</p>',
+    facit([('Primitiv funktion term för term', r'F(x)=x^2+x'), (HUVUDSATS, r'(9+3)-(1+1)=10')], '10'),
     '<p>Bestäm en primitiv funktion. Ta sedan värdet vid den övre gränsen minus värdet vid den undre.</p>',
-    12, I(2 * x + 1, (x, 0, 3)))
+    10, I(2 * x + 1, (x, 1, 3)))
 byt('3.95', r'<p>Beräkna</p><p>\[\int_{-1}^{2}(2x+3)\,dx.\]</p>',
     r'<p>Beräkna</p><p>\[\int_{-1}^{3}(2x-1)\,dx.\]</p>',
     facit([('Primitiv funktion term för term', r'F(x)=x^2-x'),
