@@ -625,3 +625,23 @@ test('komplementhandelse: rubriker i varje steg, inga kloner, prövning i ställ
   assert.equal(id('5.457').rättSvar, '19/33'); assert.equal(id('5.454').rättSvar, '7/16');
   assert.match(id('5.162').s, /0\{,\}8\^\{21\}/); assert.match(id('5.147').spelDelar[1].s, /0\{,\}9\^\{22\}/);
 });
+
+test('sannolikhet_flera_steg: rubriker i varje steg, nya tal i kloner och egna ledtrådar', () => {
+  const omr = bank.filter(q => q.omr === 'sannolikhet_flera_steg');
+  assert.equal(omr.length, 48);
+  for (const q of omr) {
+    for (const s of [q.s, ...(q.spelDelar || []).map(d => d.s || '')]) {
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/class="facit-rubrik"/g) || []).length, q.id);
+      assert.doesNotMatch(s, /Dela upp försöket i steg|Steg 1:|Metod:/, q.id);
+    }
+    for (const d of q.spelDelar || []) assert.doesNotMatch(d.ledtrad || '', /Dela upp försöket i steg/, q.id);
+    assert.doesNotMatch(q.kgInstruktion || '', /bråkform|avrunda|decimalform/i, q.id);
+    assert.ok(![].concat(q.svarFormat || []).includes('bråk'), q.id);
+  }
+  const serier = ['5.464', '5.465', '5.466', '5.467', '5.468', '5.470', '5.471', '5.472', '5.473', '5.474', '5.475', '5.476', '5.477', '5.478'];
+  assert.equal(new Set(serier.map(x => text(id(x).ledtrad))).size, serier.length);
+  assert.deepEqual(id('5.35').rättSvar, [null, 0.64, 0.32]); assert.deepEqual(id('5.53').rättSvar, [0.657, 0.343]);
+  assert.equal(id('5.52').rättSvar, 38.5875); assert.equal(id('5.171').rättSvar, '54');
+  assert.ok(Math.abs(id('5.169').rättSvar - 41.1161) < 1e-3);
+  assert.match(id('5.05').spelDelar[0].s, /7:\\ 8,\\ 9,\\ 11,\\ 14/);
+});

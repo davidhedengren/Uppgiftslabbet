@@ -872,3 +872,44 @@ Kontroller:
 - Validatorn: inga fynd i området. INFO i Ma1 sjönk från 149 till 148, eftersom textmallen 5.449–5.451 försvann.
 - Tester som läser Ma1-banken: samma resultat utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125), som en annan session
   arbetar med.
+
+## Försök i flera steg (2026-12-17)
+
+Skript: `tools/bygg-fas5-ma1-sannolikhet-flera-steg-2026-12-17.py`, alla 48 uppgifter i `sannolikhet_flera_steg`.
+
+Brister och åtgärder:
+- Facit var steglistor utan rubriker. Tio inleddes med samma mallmeningar (”Dela upp försöket i steg. Multiplicera
+  sannolikheter längs samma väg …”), och delkorten i 5.05, 5.157 och 5.163 hade dem både som facit och som ledtråd. Nu har
+  varje steg en rubrik för just uppgiften, och regeln står utskriven: multiplicera längs vägen, lägg ihop vägarna,
+  komplementet, klassisk sannolikhet eller multiplikationsprincipen för antal sätt.
+- Kloner och samma tal:
+
+  | Uppgift | Var samma som | Nu |
+  |---|---|---|
+  | 5.35 c | 5.21 (0,3 och 0,7, exakt en träff) | träffsannolikheten 0,8: 0,64 och 0,32 |
+  | 5.52 | 5.146 i komplementhändelse (\(0{,}8^4\)) | 15 % och tre omgångar, cirka 38,6 % |
+  | 5.53 | 5.460 (\(0{,}75^3\)) | träffsannolikheten 0,3: 0,657 och 0,343 |
+  | 5.171 | nästan 5.618 (25 elever, sex flervalsfrågor) | 200 skraplotter med tre rutor, cirka 54 personer |
+  | 5.465 | restaurangmenyn i 5.277 | glassbar |
+  | 5.466 | sifferkoden i 5.467 | cykellås |
+  | 5.474 | textmall med 5.473 | brädspel där summan 10 tar pjäsen i mål |
+
+- Serierna 5.464–5.468, 5.470–5.472, 5.473–5.476 och 5.477–5.478 hade gemensamma ledtrådar. Nu har alla egna.
+- 5.05 a påstod att en uppräkning visar svaret utan att visa den. Nu står alla 16 summor i facit.
+- Svarsformat:
+  - Formatet bråk, även på decimalsvaret 0,34 i 5.268, och ”Svara i bråkform.” är ersatta av formatet sannolikhet.
+  - 5.163 a, b och d har formatet sannolikhet.
+  - ”Avrunda …” i 5.169 och 5.574 och ”Svara i decimalform.” i 5.617 togs bort. 5.169 har nu det exakta värdet
+    41,116 %.
+  - 5.52 godtog svar inom 0,5 procentenheter, och 5.35, 5.53 och 5.574 inom 0,001. Nu godtas bara rätt avrundade svar.
+- Låsta:
+  - träden i 5.21, 5.155 och 5.157;
+  - svaren i 5.616 och 5.617 (`tools/ma1-omgang-b-trad-2026-10-24.test.js`);
+  - 0,60 i facit till 5.20 (`tools/ma1-urval-sannolikhet-2026-11-02.test.js`).
+
+Kontroller:
+- `kg-sjalvrattning-kontroll.cjs` på alla 48 uppgifter (59 kort med delkort): 0 fel. Grova men korrekta avrundningar,
+  som 0,6 för 0,648, godtas.
+- Mobil och dator med lösning (55 kort): inga för breda rader. Genomläst skärmbild: 5.05 a.
+- Validatorn: inga fynd i området. INFO i Ma1 sjönk från 148 till 147.
+- Tester som läser Ma1-banken: samma resultat utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
