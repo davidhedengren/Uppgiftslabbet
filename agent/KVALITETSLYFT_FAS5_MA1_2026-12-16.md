@@ -830,3 +830,45 @@ Kontroller:
 - Tester som läser Ma1-banken: samma resultat som tidigare utom `fellogg-2026-11-03-0915`. Det felar på Ma3c 4.125
   (areasatsen) i `uppgiftermato1.js`, som en annan session arbetar med. `dubbletter-2026-12-15` är grönt igen sedan
   Ma3c-sessionens rättelse (e55e94f3).
+
+## Komplementhändelse (2026-12-17)
+
+Skript: `tools/bygg-fas5-ma1-komplementhandelse-2026-12-17.py`, alla 49 uppgifter i `komplementhandelse`.
+
+Brister och åtgärder:
+- Facit var steglistor utan rubriker. Tio inleddes med samma två mallmeningar (”Det är ofta enklast att räkna på
+  motsatsen. Använd att sannolikheten …”), och delkorten i 5.139 hade dem som ledtråd. Nu har varje steg en rubrik för
+  just uppgiften, och regeln står utskriven: \(P(\text{inte }A)=1-P(A)\), samma regel i procent, eller
+  \(P(\text{minst en})=1-P(\text{ingen})\).
+- Kloner och samma tal:
+  - 5.452 = 5.148 (inte en sexa): ett lyckohjul med 3 vinstfält av 12 (3/4).
+  - 5.454 = 5.403 (minst en sexa med två tärningar): ett lyckohjul som snurras två gånger (7/16).
+  - 5.457 hade samma beräkning som 5.17 i beroende händelser: 4 vinstlappar av 12 (19/33).
+  - 5.460 = 5.254 (\(0{,}8^3\)): frön med 0,25 (0,578125).
+  - 8.08 = 5.18 (\(0{,}92^3\)): fyra beställningar med 5 % risk (18,5 %).
+  - 5.32 hade också 0,92: nu 0,97.
+  - 5.168 = 5.401 (0,18): skolbussen (0,14).
+  - 5.19, 5.404 och 5.449 hade alla 35 %: 5.19 har nu 12 % och 5.449 har 0,41.
+  - 5.453 handlade om regn som 5.404: nu ett försenat tåg.
+  - 5.402 hade samma träffsannolikhet som 5.254: nu en basketspelare (0,64).
+  - 5.450 och 5.451 var samma textmall som 5.449: nu symbolform och andelen elever som cyklar.
+- Serierna 5.449–5.451, 5.454–5.457, 5.458–5.461 och 5.462–5.463 hade gemensamma ledtrådar. Nu har alla egna.
+- Logaritmer ingår inte i Ma1. 5.147 b och 5.162 löstes förut med ”Digital lösning ger \(n\ge\) …”. Nu prövas värden på
+  \(n\) med miniräknare, som i 5.260 och 5.572, och facit visar båda talen kring gränsen.
+- Svarsformat och tolerans:
+  - ”Avrunda till tre decimaler.” i 5.458–5.460 togs bort, och svaren är exakta (0,40951, 0,7599 och 0,578125) med
+    formatet sannolikhet.
+  - ”Svara i bråkform.” togs bort i 5.452 och 5.454–5.457.
+  - 5.401, 5.402 och 5.403 hade toleranser som godtog fel svar (0,81 för 0,82 och 0,30 för 11/36). Nu godtas bara
+    rätt avrundade svar.
+  - 8.08 har formatet procent.
+- Låsta: 5.618 och 5.619 (`tools/ma1-omgang-b-trad-2026-10-24.test.js`) behåller svar och instruktioner. Bara deras
+  facit har fått rubriker.
+
+Kontroller:
+- `kg-sjalvrattning-kontroll.cjs` på alla 49 uppgifter (62 kort med delkort): 0 fel. Nya svar prövades som bråk,
+  decimaltal och procent, och felaktiga svar och fel avrundningar underkändes.
+- Mobil och dator med lösning (56 kort): inga för breda rader. Genomläst skärmbild: 5.147 b.
+- Validatorn: inga fynd i området. INFO i Ma1 sjönk från 149 till 148, eftersom textmallen 5.449–5.451 försvann.
+- Tester som läser Ma1-banken: samma resultat utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125), som en annan session
+  arbetar med.

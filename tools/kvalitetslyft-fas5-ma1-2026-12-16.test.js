@@ -603,3 +603,25 @@ test('beroende_handelser: rubriker i varje steg, nya sammanhang i kloner och fle
   assert.equal(id('5.246').rättSvar, '3/14'); assert.equal(id('5.436').rättSvar, '1/22');
   assert.equal(id('8.09').svarFormat, 'sannolikhet');
 });
+
+test('komplementhandelse: rubriker i varje steg, inga kloner, prövning i stället för digital lösning', () => {
+  const omr = bank.filter(q => q.omr === 'komplementhandelse');
+  assert.equal(omr.length, 49);
+  for (const q of omr) {
+    for (const s of [q.s, ...(q.spelDelar || []).map(d => d.s || '')]) {
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/class="facit-rubrik"/g) || []).length, q.id);
+      assert.doesNotMatch(s, /Det är ofta enklast att räkna på motsatsen|Steg 1:|Digital lösning/, q.id);
+    }
+    assert.doesNotMatch(q.kgInstruktion || '', /bråkform|tre decimaler/i, q.id);
+    if (typeof q.rättSvar === 'string' && /^\d+\/\d+$/.test(q.rättSvar)) assert.equal(q.svarFormat, 'sannolikhet', q.id);
+  }
+  const ledtradar = ['5.449', '5.450', '5.451', '5.454', '5.455', '5.456', '5.457', '5.458', '5.459', '5.460', '5.461', '5.462', '5.463'];
+  assert.equal(new Set(ledtradar.map(x => text(id(x).ledtrad))).size, ledtradar.length);
+  for (const [a, b] of [['5.452', '5.148'], ['5.454', '5.403'], ['5.460', '5.254'], ['8.08', '5.18'], ['5.168', '5.401'], ['5.19', '5.404']]) {
+    assert.notEqual(text(id(a).t), text(id(b).t), `${a} ${b}`);
+    assert.notEqual(Number(eval(String(id(a).rättSvar))).toFixed(4), Number(eval(String(id(b).rättSvar))).toFixed(4), `${a} ${b}`);
+  }
+  assert.ok(Math.abs(id('8.08').rättSvar - (1 - 0.95 ** 4) * 100) < 1e-6);
+  assert.equal(id('5.457').rättSvar, '19/33'); assert.equal(id('5.454').rättSvar, '7/16');
+  assert.match(id('5.162').s, /0\{,\}8\^\{21\}/); assert.match(id('5.147').spelDelar[1].s, /0\{,\}9\^\{22\}/);
+});
