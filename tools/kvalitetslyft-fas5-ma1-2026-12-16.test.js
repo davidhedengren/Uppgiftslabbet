@@ -557,3 +557,24 @@ test('grundlaggande_sannolikhet: rubriker i varje steg, inga mallmeningar, inga 
   assert.equal(id('5.556').svarFormat, 'sannolikhet'); assert.equal(id('5.557').svarEnhet, undefined);
   assert.equal(id('5.237').rättSvar, 20); assert.equal(id('5.244').rättSvar, 24);
 });
+
+test('oberoende_handelser: rubriker i varje steg, nya sammanhang, grafisk lösning och flexibla sannolikhetssvar', () => {
+  const omr = bank.filter(q => q.omr === 'oberoende_handelser');
+  assert.equal(omr.length, 62);
+  for (const q of omr) {
+    for (const s of [q.s, ...(q.spelDelar || []).map(d => d.s || '')]) {
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/class="facit-rubrik"/g) || []).length, q.id);
+    }
+    assert.doesNotMatch(q.s, />(Identifiera händelserna|Multiplicera)</, q.id);
+    assert.doesNotMatch(q.kgInstruktion || '', /Svara i bråkform/, q.id);
+    if (typeof q.rättSvar === 'string' && /^\d+\/\d+$/.test(q.rättSvar)) assert.equal(q.svarFormat, 'sannolikhet', q.id);
+  }
+  // Andragradsekvationerna löses grafiskt med pq-formeln som alternativ.
+  for (const x of ['5.154', '5.134']) {
+    assert.match(id(x).s, /<svg/, x); assert.match(id(x).s, /Alternativ: pq-formeln/, x);
+    assert.equal(id(x).geogebra, true, x); assert.equal(id(x).miniräknare, true, x);
+  }
+  assert.equal(Number(id('5.137').rättSvar), 0.015); assert.equal(Number(id('5.131').rättSvar), 0.255);
+  assert.equal(id('5.423').rättSvar, '5/32'); assert.ok(Math.abs(Number(id('5.431').rättSvar) - 0.9 ** 4) < 1e-9);
+  assert.equal(id('5.418').rättSvar, '1/8'); assert.deepEqual(id('5.134').rättSvar, [0.8, 0.6]);
+});

@@ -729,3 +729,44 @@ Kontroller:
 - Validatorn: inga fynd i området, INFO i Ma1 oförändrat 158. Tester som läser Ma1-banken: samma resultat och samma
   antal fel. Undantag: `tools/dubbletter-2026-12-15.test.js` felar på Ma3c (3.950 har samma text som 3.886 i
   `uppgiftermato1.js`), som kom in med en annan sessions arbete och inte rör Ma1.
+
+## Försök med två föremål: oberoende händelser (2026-12-17)
+
+Skript: `tools/bygg-fas5-ma1-oberoende-handelser-2026-12-17.py`, 47 av 62 uppgifter i `oberoende_handelser`. De övriga
+15 (bland annat 5.152 och flera av 5.641–5.664) följde redan mallen och har svar som bara behövde formatet sannolikhet
+eller ingen ändring.
+
+Brister och åtgärder:
+- 35 facit var steglistor utan rubriker. Nu har varje steg en rubrik med regeln utskriven: multiplikationsprincipen
+  \(P(A\text{ och }B)=P(A)\cdot P(B)\), komplementet \(1-P(A)\), ”minst en” som \(1-P(\text{ingen})\) eller att lägga
+  ihop sannolikheterna för de olika ordningarna. 5.02 hade de allmänna rubrikerna ”Identifiera händelserna” och
+  ”Multiplicera”, och 5.660 och 5.661 hade för breda rader. De har skrivits om på samma sätt.
+- Andragradsekvationer: 5.154 a (\(2p(1-p)=0{,}42\)) och 5.134 (\(t^2-1{,}4t+0{,}48=0\)) löses grafiskt med pq-formeln
+  som alternativ. Båda har `geogebra: true` och `miniräknare: true`. Grafen i 5.134 visar bara intervallet kring
+  skärningspunkterna, eftersom de ligger tätt (0,6 och 0,8 vid y = 0,48).
+- Mallserier: 5.417–5.423 och 5.424–5.431 hade var sin gemensam ledtråd. Nu har alla egna ledtrådar.
+- Kloner med nya sammanhang:
+
+  | Uppgift | Var en klon av | Nu |
+  |---|---|---|
+  | 5.137 | 5.135 | glömda nycklar och mobil (0,015) |
+  | 5.423 | 5.132 | exakt en krona på fem kast (5/32) |
+  | 5.131 | 5.430 | cykellampor (0,255) |
+  | 5.573 | 5.130 | väderapp, samma svar 0,441 (låst) |
+  | 5.431 | 5.165 | fyra fotbollsstraffar (0,6561) |
+  | 5.418 | myntkasten | frågesport med tre ja/nej-frågor (1/8) |
+
+- Svarsformat: ”Svara i bråkform.” togs bort ur `kgInstruktion` i 15 uppgifter. 5.131 hade formatet procent och 5.425
+  och 5.431 formatet numeriskt. Nu har alla sannolikhetssvar formatet sannolikhet, som godtar bråk, decimaltal och
+  procent när de är rätt avrundade.
+- För breda rader på mobil delas före sista likhetstecknet, eller i tre rader där det behövs (5.165).
+
+Kontroller:
+- `kg-sjalvrattning-kontroll.cjs` på alla 62 uppgifter (76 kort med delkort): 0 fel. Nya svar och bråksvar prövades
+  med bråk, decimaltal och procent. 0,3 för 0,255 godtas, eftersom det är korrekt avrundat.
+- Mobil och dator med lösning (70 kort): inga för breda rader. Graferna i 5.134 och 5.154 a är genomlästa, och etiketten
+  y = 0,48 i 5.134 flyttades så att den inte krockar med punkternas etiketter.
+- Validatorn: inga fynd i området, INFO i Ma1 oförändrat 158. `tools/ma1-oberoende-handelser-2026-10-25.test.js`
+  godkänd, och regressionstestet har ett nytt test (27 godkända). Tester som läser Ma1-banken: samma resultat utom två
+  Ma3c-tester från en annan sessions pågående arbete i `uppgiftermato1.js`: `dubbletter-2026-12-15` (3.950 = 3.886) och
+  `fellogg-2026-11-03-0915` (areasatsen i Ma3c 4.125).
