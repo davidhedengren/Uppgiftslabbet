@@ -1130,3 +1130,24 @@ test('tal_rakneordning: rubriker i resonemang, egna ledtrådar och räkneordning
   const s = text(id('0.1323').s);
   assert.ok(s.indexOf('16 ÷ 4') < s.indexOf('9 + 4 − 6'), '0.1323');
 });
+
+test('negativa_tal: rubriker överallt, inga mallrubriker eller delade ledtrådar, smala rader', () => {
+  const omr = bank.filter(q => q.omr === 'negativa_tal');
+  assert.equal(omr.length, 120);
+  const lt = new Map();
+  for (const q of omr) {
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/class="facit-rubrik"/g) || []).length, q.id);
+      assert.doesNotMatch(s, /facit-rubrik">(Räkna från vänster|Parentesen först|Räkna|Addera|Subtrahera|Multiplicera|Den andra potensen|Elevens fel)<\/p>/, q.id);
+      assert.doesNotMatch(s, /\\qquad/, q.id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); assert.ok(k.trim(), q.id); lt.set(k, (lt.get(k) || []).concat(q.id)); }
+    }
+    assert.doesNotMatch(text(q.t), /Svara med|\bEleven\b/, q.id);
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+  for (const x of ['0.1121', '0.1122', '0.1123']) assert.match(id(x).kgInstruktion, /Svara med/);
+  assert.equal(id('0.407').rättSvar, -4); assert.equal(id('0.408').rättSvar, -3.5); assert.equal(id('0.408').svarEnhet, 'cm');
+  assert.doesNotMatch(text(id('0.407').t), /hiss/); assert.doesNotMatch(text(id('0.408').t), /dykare/);
+  assert.match(id('0.107').s, /Jonna/); assert.match(id('0.62').s, /Hugos fel/);
+});

@@ -1633,3 +1633,34 @@ Kontroller:
 - Tester som läser Ma1-banken: samma resultat som före ändringen, utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
 
 Nästa: `negativa_tal`.
+
+## `negativa_tal` (2026-12-17)
+
+Byggskript: `tools/bygg-fas5-ma1-negativa-tal-2026-12-17.py`. 60 av 120 uppgifter är ändrade. Övriga hade redan rubriker
+med uppgiftens tal och egna ledtrådar.
+
+- Resonemangsuppgifterna 0.101, 0.107, 0.110, 0.116, 0.119, 0.122 och 0.590 hade facit utan rubriker. Nu har varje steg
+  en rubrik. 0.107 skrev ”Elevens” fast eleven heter Jonna, och 0.62 skrev ”Elevens fel” fast eleven heter Hugo.
+- Mallrubriker (”Räkna från vänster”, ”Parentesen först”, ”Räkna”, ”Addera”, ”Subtrahera”, ”Multiplicera”, ”Den andra
+  potensen” och liknande) i 0.08, 0.11, 0.20, 0.23, 0.26, 0.35, 0.41, 0.44, 0.53, 0.128, 0.322–0.324, 0.699–0.701,
+  0.80, 0.872, 0.875, 0.882, 0.1066 och 0.1082–0.1084 visar nu uppgiftens tal.
+- Rader med två eller tre beräkningar efter varandra (`\qquad`) är uppdelade, och de långa raderna i 0.35 a och b är
+  brutna för mobilen. I uppgifter med delar byggs huvudfacit nu av delfacit, eftersom de inte längre stämde överens.
+- Delade ledtrådar är ersatta med egna: 0.02, 0.699–0.703, 0.1082–0.1084, 0.1121–0.1123 och delkorten i 0.1302–0.1317.
+  Där stod ”Räkna först utan tecken …” i nio delkort och ”Att subtrahera ett negativt tal …” i åtta. Huvudledtråden
+  listar delarnas ledtrådar.
+- ”Svara med (a;b).” i 0.1121–0.1123 står nu i `kgInstruktion`. Facit förklarar varför många svar fungerar. Provvarianterna
+  0.1082–0.1084 och 0.1121–0.1123 behåller sina parallella sammanhang.
+- 0.407 och 0.408 var nästan samma uppgifter som 0.316 (hiss) och 0.318 (dykare). Nu handlar de om poäng i en
+  frågesport och vattennivån vid en brygga (svar i cm). 0.316 har en enklare text.
+- Låsta värden behålls: 0.02 (svar och nivåer), 0.62 (texten), 0.1121 (format, villkor och ”många rätta svar”) och
+  siffrorna i rubrikerna i 0.1302–0.1387.
+
+Kontroller:
+- `kg-fler.cjs` på alla 120 uppgifter (211 kort), med prövade svar för 0.407, 0.408 och 0.1121–0.1123: 0 fel.
+- Mobil och dator med lösning (100 ändrade kort): breda rader i 0.35 a och b delades, sedan inga. Genomlästa
+  skärmbilder: 0.590, 0.1121, 0.08a.
+- Validatorn: inga nya fynd (51 och 139).
+- Tester som läser Ma1-banken: samma resultat som före ändringen, utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
+
+Nästa: `decimaltal_positionssystem`.
