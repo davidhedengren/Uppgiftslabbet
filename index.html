@@ -4557,6 +4557,60 @@ table.data th,table.data td{border-color:var(--x-line)!important}
 .brad.dras{opacity:.45}
 .brad.slappzon{box-shadow:inset 0 2px 0 var(--ed)}
 .bladlista.drar .brad{transition:none}
+.bladlista.drar,.lr-papper.drar{user-select:none;cursor:grabbing}
+
+/* ── bildstorlek på pappret i layoutläget ────────────────────────────────── */
+.lr-papper .lr-fig{position:relative!important}
+.lr-papper .lr-fig:not([data-bildskala]){width:fit-content!important}
+/* Förhandsvisningen visar figurer i samma storlek som utskriften. */
+.lr-papper .pu .fig:not([data-bildskala]) svg,.lr-papper .pu .fig:not([data-bildskala]) img{
+  width:auto!important;height:auto!important;max-width:min(100%,var(--pdf-figbredd,88mm))!important;
+  max-height:var(--pdf-fighojd,62mm)!important}
+/* Bilder som har storleksändrats på pappret följer vald bredd upp till spaltens bredd. */
+.lr-papper .fig[data-bildskala][data-bildlr]{width:min(var(--bildbredd,520px),100%)!important;max-width:100%!important}
+.lr-papper .fig[data-bildskala][data-bildlr] svg,.lr-papper .fig[data-bildskala][data-bildlr] img{max-height:120mm!important}
+@media print{
+  #utskrift .fig[data-bildskala][data-bildlr]{width:min(var(--bildbredd,520px),100%)!important;max-width:100%!important}
+  #utskrift .fig[data-bildskala][data-bildlr] svg,#utskrift .fig[data-bildskala][data-bildlr] img{max-height:120mm!important}
+}
+.lr-papper .lr-fig:hover,.lr-papper .lr-fig.lr-fig-drar{outline:1.5px dashed var(--ed,#0F6B4F);outline-offset:3px}
+.lr-bildverktyg{position:absolute;top:4px;right:4px;display:flex;align-items:center;gap:1px;padding:2px;
+  background:var(--surface,#fff);border:1px solid var(--line-2,#E4E3E6);border-radius:8px;
+  box-shadow:0 3px 10px rgba(0,0,0,.12);opacity:0;transition:opacity .12s;z-index:6;
+  font:600 11px/1 var(--ui,system-ui);color:var(--ink-2,#3b3840);white-space:nowrap}
+.lr-fig:hover>.lr-bildverktyg,.lr-fig:focus-within>.lr-bildverktyg,.lr-fig.lr-fig-drar>.lr-bildverktyg{opacity:1}
+.lr-bildverktyg button{width:24px;height:22px;border:0;background:none;border-radius:6px;cursor:pointer;
+  color:inherit;font:700 14px/1 var(--ui,system-ui)}
+.lr-bildverktyg button[data-lrbild="noll"]{font-size:13px}
+.lr-bildverktyg button:hover:not(:disabled){background:var(--ed-tint,#E6F0EC);color:var(--ed,#0F6B4F)}
+.lr-bildverktyg button:disabled{opacity:.35;cursor:default}
+.lr-bildpct{min-width:38px;text-align:center;font-variant-numeric:tabular-nums}
+.lr-bildhorn{position:absolute;right:-7px;bottom:-7px;width:14px;height:14px;border-radius:4px;
+  background:var(--ed,#0F6B4F);border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.25);
+  cursor:nwse-resize;touch-action:none;opacity:0;transition:opacity .12s;z-index:6}
+.lr-fig:hover>.lr-bildhorn,.lr-fig.lr-fig-drar>.lr-bildhorn{opacity:1}
+.ru-storlek-tips{margin-top:6px}
+
+/* ── menyn ”Flytta till …” ───────────────────────────────────────────────── */
+.flyttmeny{position:fixed;z-index:2147483000;width:300px;max-width:calc(100vw - 16px);
+  background:var(--surface,#fff);color:var(--ink,#1d1b20);border:1px solid var(--line-2,#E4E3E6);
+  border-radius:12px;box-shadow:0 12px 32px rgba(0,0,0,.18);font:13px/1.35 var(--ui,system-ui);overflow:hidden}
+.flyttmeny[hidden]{display:none}
+.flytt-huvud{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:10px 12px 8px;
+  font-weight:700;border-bottom:1px solid var(--line-2,#E4E3E6)}
+.flytt-huvud span{font:600 11px/1 var(--mono,monospace);color:var(--muted,#77737c)}
+.flytt-lista{max-height:min(60vh,420px);overflow-y:auto;padding:4px}
+.flytt-del{padding:9px 8px 3px;font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;
+  color:var(--muted,#77737c)}
+.flytt-val{display:grid;grid-template-columns:1fr auto;gap:1px 8px;width:100%;text-align:left;border:0;
+  background:none;color:inherit;padding:6px 8px;border-radius:7px;cursor:pointer;font:inherit}
+.flytt-val:hover,.flytt-val:focus-visible{background:var(--ed-tint,#E6F0EC);outline:none}
+.flytt-val:focus{outline:none;background:var(--ed-tint,#E6F0EC)}
+.flytt-etikett{font-weight:600}
+.flytt-snutt{grid-column:1/-1;color:var(--muted,#77737c);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.flytt-val.nu{cursor:default;opacity:.55}
+.flytt-val.nu:hover{background:none}
+.flytt-nu{font-size:11px;color:var(--muted,#77737c);align-self:center}
 
 /* ── liten verktygsrad ovanför bladet ────────────────────────────────────── */
 .bladverktyg{display:flex;align-items:center;gap:10px;justify-content:space-between;
@@ -5996,7 +6050,8 @@ function ulLösenordUpplåst(){
           <button class="knapp tyst liten" id="ruÅterBild" type="button">Återställ bild</button>
           <input class="ru-upload" id="ruFil" type="file" accept="image/*">
         </div>
-        <div class="ru-storlek">
+        <div class="ru-hjälp ru-storlek-tips">Bildens storlek ändrar du i <b>Redigera</b>, direkt på pappret.</div>
+        <div class="ru-storlek" hidden>
           <div class="ru-storlek-topp">
             <label for="ruBildStorlek">Bildstorlek</label>
             <span class="ru-storlek-värde" id="ruBildStorlekVärde">Original</span>
@@ -6148,7 +6203,7 @@ function ulLösenordUpplåst(){
     </dialog>
     <div class="lr-body"><div class="lr-ark"><div class="lr-papper" id="lrPapper"></div></div></div>
     <div class="lr-fot">
-      <span>Dra i <b>⠿</b> för att flytta en uppgift eller ändra delarnas ordning.</span>
+      <span>Dra i <b>⠿</b> för att flytta en uppgift, eller klicka på <b>⠿</b> och välj var den ska stå.</span>
       <span><b>+</b> och <b>−</b> ändrar skrivutrymmet under uppgiften.</span>
       <span>Streckade linjer visar var sidorna bryts.</span>
       <span><kbd>Esc</kbd> stänger</span>
@@ -11292,8 +11347,12 @@ document.getElementById('slumppanel')?.addEventListener('click',e=>e.stopPropaga
 
 /* ── generell dra-och-släpp ──────────────────────────────────────────────────
    Flyttar bara DOM-noder under dragningen och läser av ordningen när musen
-   släpps. Inget ritas om medan man drar, vilket gör det mjukt även med KaTeX. */
-function gorSorterbar({behallare,valjare,malValjare=valjare,greppValjare,klass,vidSlapp}){
+   släpps. Inget ritas om medan man drar, vilket gör det mjukt även med KaTeX.
+   Dragningen börjar först när pekaren har rört sig några pixlar. Ett klick
+   utan rörelse anropar vidKlick, som öppnar menyn ”Flytta till …”. Nära
+   listans över- och underkant rullar listan, så att man kan dra långt. */
+function gorSorterbar({behallare,valjare,malValjare=valjare,greppValjare,klass,vidSlapp,vidKlick}){
+  const TROSKEL=6, KANT=48, MAXFART=18;
   let dragen=null, senaste;
 
   function nodUnder(y){
@@ -11304,21 +11363,25 @@ function gorSorterbar({behallare,valjare,malValjare=valjare,greppValjare,klass,v
   function rensa(){
     behallare.querySelectorAll('.slappzon').forEach(e=>e.classList.remove('slappzon'));
   }
+  function rullbar(el){
+    for(let n=el;n&&n!==document.body;n=n.parentElement){
+      const oy=getComputedStyle(n).overflowY;
+      if((oy==='auto'||oy==='scroll')&&n.scrollHeight>n.clientHeight+1) return n;
+    }
+    return document.scrollingElement||document.documentElement;
+  }
 
   behallare.addEventListener('pointerdown',e=>{
     const grepp=e.target.closest(greppValjare);
-    if(!grepp||e.button!==0) return;
-    dragen=grepp.closest(valjare);
-    if(!dragen||!behallare.contains(dragen)) return;
+    if(!grepp||e.button!==0||dragen) return;
+    const rad=grepp.closest(valjare);
+    if(!rad||!behallare.contains(rad)) return;
     e.preventDefault();
-    // Greppet flyttas i DOM under dragningen. Fånga pekaren på den fasta
-    // behållaren så att flytten inte tappar fortsatt rörelse och pointerup.
-    behallare.setPointerCapture(e.pointerId);
-    dragen.classList.add('dras');
-    behallare.classList.add('drar');
+    const startX=e.clientX, startY=e.clientY;
+    let igång=false, y=startY, rulla=null, raf=0;
 
-    const flytta=ev=>{
-      const mal=nodUnder(ev.clientY);
+    const placera=()=>{
+      const mal=nodUnder(y);
       if(mal===senaste) return;
       senaste=mal;
       rensa();
@@ -11327,10 +11390,51 @@ function gorSorterbar({behallare,valjare,malValjare=valjare,greppValjare,klass,v
       else{ förälder.appendChild(dragen); }
       if(klass?.numrera) klass.numrera(behallare);
     };
-    const slut=()=>{
-      behallare.removeEventListener('pointermove',flytta);
-      behallare.removeEventListener('pointerup',slut);
-      behallare.removeEventListener('pointercancel',slut);
+    const autorulla=()=>{
+      raf=0;
+      if(!igång||!rulla) return;
+      const r=rulla===document.scrollingElement||rulla===document.documentElement
+        ?{top:0,bottom:innerHeight}:rulla.getBoundingClientRect();
+      let fart=0;
+      if(y<r.top+KANT) fart=-MAXFART*Math.min(1,(r.top+KANT-y)/KANT);
+      else if(y>r.bottom-KANT) fart=MAXFART*Math.min(1,(y-(r.bottom-KANT))/KANT);
+      if(fart){
+        const före=rulla.scrollTop;
+        rulla.scrollTop+=fart;
+        if(rulla.scrollTop!==före){ senaste=undefined; placera(); }
+      }
+      raf=requestAnimationFrame(autorulla);
+    };
+    const börja=()=>{
+      igång=true;
+      dragen=rad;
+      rulla=rullbar(behallare);
+      // Greppet flyttas i DOM under dragningen. Fånga pekaren på den fasta
+      // behållaren så att flytten inte tappar fortsatt rörelse och pointerup.
+      try{ behallare.setPointerCapture(e.pointerId); }catch{}
+      dragen.classList.add('dras');
+      behallare.classList.add('drar');
+      raf=requestAnimationFrame(autorulla);
+    };
+    const flytta=ev=>{
+      if(ev.pointerId!==e.pointerId) return;
+      y=ev.clientY;
+      if(!igång){
+        if(Math.hypot(ev.clientX-startX,ev.clientY-startY)<TROSKEL) return;
+        börja();
+      }
+      placera();
+    };
+    const slut=ev=>{
+      if(ev.pointerId!==e.pointerId) return;
+      document.removeEventListener('pointermove',flytta,true);
+      document.removeEventListener('pointerup',slut,true);
+      document.removeEventListener('pointercancel',slut,true);
+      if(raf) cancelAnimationFrame(raf);
+      if(!igång){
+        if(ev.type==='pointerup'&&vidKlick) vidKlick(+rad.dataset.i,grepp);
+        return;
+      }
       if(behallare.hasPointerCapture(e.pointerId)) behallare.releasePointerCapture(e.pointerId);
       dragen.classList.remove('dras');
       behallare.classList.remove('drar');
@@ -11339,14 +11443,143 @@ function gorSorterbar({behallare,valjare,malValjare=valjare,greppValjare,klass,v
       dragen=null; senaste=undefined;
       vidSlapp(flyttad);
     };
-    behallare.addEventListener('pointermove',flytta);
-    behallare.addEventListener('pointerup',slut);
-    behallare.addEventListener('pointercancel',slut);
+    // Lyssna på dokumentet, så att rörelsen följs även innan pekaren fångas.
+    document.addEventListener('pointermove',flytta,true);
+    document.addEventListener('pointerup',slut,true);
+    document.addEventListener('pointercancel',slut,true);
+  });
+  // Tangentbord: Enter eller mellanslag på ett greppande knappelement öppnar menyn.
+  if(vidKlick) behallare.addEventListener('click',e=>{
+    if(e.detail!==0) return;
+    const grepp=e.target.closest(greppValjare),rad=grepp?.closest(valjare);
+    if(rad&&behallare.contains(rad)) vidKlick(+rad.dataset.i,grepp);
   });
 }
 
+/* ── menyn ”Flytta till …” ───────────────────────────────────────────────────
+   Ett klick på greppet (eller uppgiftens text i listan) öppnar en lista över
+   platser: ”Först”, ”Efter uppgift 3” … I prov visas också provdelarna, och en
+   uppgift som flyttas till en annan del får den delen. Hela uppgiften med sina
+   deluppgifter flyttas. */
+function bladFlyttaTill(i,efterI,provdel=null){
+  const grupper=bladGrupper(),g=grupper.find(x=>x.index.includes(i));
+  if(!g) return false;
+  const mål=efterI==null?null:grupper.find(x=>x.index.includes(efterI));
+  if(mål===g) return false;
+  const övriga=grupper.filter(x=>x!==g);
+  const prov=dokumentTyp()==='prov';
+  let pos;
+  if(mål) pos=övriga.indexOf(mål)+1;
+  else if(prov&&provdel!=null){ pos=övriga.findIndex(x=>x.provdel>=provdel); if(pos<0) pos=övriga.length; }
+  else pos=0;
+  const d=prov?(provdel??mål?.provdel??g.provdel):null;
+  const flyttad={...g,uppgifter:g.uppgifter.map(x=>{
+    if(d==null) return x;
+    const kopia={...x};
+    if(d) kopia._provdel=d;else delete kopia._provdel;
+    return kopia;
+  })};
+  övriga.splice(pos,0,flyttad);
+  state.blad=övriga.flatMap(x=>x.uppgifter);
+  return true;
+}
+function flyttmenyEsc(s){
+  return String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+}
+function flyttmenyStang(){
+  const m=document.getElementById('flyttmeny');
+  if(!m||m.hidden) return;
+  m.hidden=true;
+  const tillbaka=m._tillbaka;m._tillbaka=null;
+  if(tillbaka?.isConnected) tillbaka.focus?.({preventScroll:true});
+}
+function flyttmenyVisa(i,ankare,efter){
+  const grupper=bladGrupper(),gi=grupper.findIndex(g=>g.index.includes(i));
+  if(gi<0) return;
+  let m=document.getElementById('flyttmeny');
+  if(!m){
+    m=document.createElement('div');
+    m.id='flyttmeny';m.className='flyttmeny';m.hidden=true;
+    m.setAttribute('role','menu');
+    document.body.appendChild(m);
+    m.addEventListener('pointerdown',e=>e.stopPropagation());
+    m.addEventListener('click',e=>{
+      const k=e.target.closest('[data-flytt-val]');
+      if(!k||k.disabled) return;
+      const v=JSON.parse(k.dataset.flyttVal);
+      const fn=m._vid;
+      flyttmenyStang();
+      if(bladFlyttaTill(m._i,v.efter,v.del)) fn?.();
+    });
+    m.addEventListener('keydown',e=>{
+      const knappar=[...m.querySelectorAll('button:not([disabled])')];
+      const k=knappar.indexOf(document.activeElement);
+      if(e.key==='ArrowDown'||e.key==='ArrowUp'){
+        e.preventDefault();
+        const n=knappar[(k+(e.key==='ArrowDown'?1:-1)+knappar.length)%knappar.length];
+        n?.focus();n?.scrollIntoView({block:'nearest'});
+      }else if(e.key==='Tab'){ e.preventDefault(); flyttmenyStang(); }
+    });
+    document.addEventListener('pointerdown',e=>{
+      if(!m.hidden&&!m.contains(e.target)) flyttmenyStang();
+    },true);
+    document.addEventListener('keydown',e=>{
+      if(e.key==='Escape'&&!m.hidden){ e.preventDefault(); e.stopImmediatePropagation(); flyttmenyStang(); }
+    },true);
+    window.addEventListener('resize',flyttmenyStang);
+  }
+  const g=grupper[gi],nr=gi+1;
+  const prov=dokumentTyp()==='prov';
+  const snutt=x=>{
+    const d=document.createElement('div');
+    d.innerHTML=String(x?.t||'');
+    d.querySelectorAll('script,style,svg,img,canvas,table,.katex-mathml').forEach(el=>el.remove());
+    const t=d.textContent
+      .replace(/\\[()[\]]/g,'').replace(/\{,\}/g,',').replace(/\\cdot/g,'·').replace(/\\times/g,'×')
+      .replace(/\\(?:text|mathrm|,|;|!|left|right)\b/g,'').replace(/\\([a-zA-Z]+)/g,'$1').replace(/[{}]/g,'')
+      .replace(/\s+/g,' ').trim();
+    return t.length>58?t.slice(0,56).trimEnd()+'…':t;
+  };
+  const knapp=(etikett,val,text='',nu=false)=>
+    `<button type="button" role="menuitem" class="flytt-val${nu?' nu':''}" ${nu?'disabled':''}
+      data-flytt-val='${flyttmenyEsc(JSON.stringify(val))}'>
+      <span class="flytt-etikett">${etikett}</span>${nu?'<span class="flytt-nu">står här nu</span>':''}
+      ${text?`<span class="flytt-snutt">${flyttmenyEsc(text)}</span>`:''}</button>`;
+  let html=`<div class="flytt-huvud">Flytta uppgift ${nr}<span>${flyttmenyEsc(g.uppgifter[0]?.id||'')}</span></div><div class="flytt-lista">`;
+  const efterRad=(h,k)=>knapp(`Efter uppgift ${k+1}`,{efter:h.index[0],del:prov?h.provdel:null},snutt(h.uppgifter[0]),grupper[k+1]===g&&(!prov||h.provdel===g.provdel));
+  if(prov){
+    const antal=Math.max(provDelAntal(),...grupper.map(x=>x.provdel+1));
+    for(let d=0;d<antal;d++){
+      html+=`<div class="flytt-del">${flyttmenyEsc(provDelNamn(d))}</div>`;
+      const iDelen=grupper.map((h,k)=>({h,k})).filter(o=>o.h.provdel===d);
+      const förstIDelen=iDelen[0];
+      html+=knapp('Först i '+flyttmenyEsc(provDelNamn(d)),{efter:null,del:d},'',förstIDelen?.h===g);
+      for(const {h,k} of iDelen) if(h!==g) html+=efterRad(h,k);
+    }
+  }else{
+    html+=knapp('Först',{efter:null,del:null},'',gi===0);
+    grupper.forEach((h,k)=>{ if(h!==g) html+=efterRad(h,k); });
+  }
+  html+='</div>';
+  m.innerHTML=html;
+  m._i=i;m._vid=efter;m._tillbaka=ankare;
+  m.hidden=false;
+  // Placera menyn intill greppet och håll den inom fönstret.
+  const r=ankare.getBoundingClientRect(),mr=m.getBoundingClientRect();
+  let x=r.right+6, yy=r.top-8;
+  if(x+mr.width>innerWidth-8) x=Math.max(8,r.left-mr.width-6);
+  if(yy+mr.height>innerHeight-8) yy=Math.max(8,innerHeight-8-mr.height);
+  m.style.left=x+'px';m.style.top=yy+'px';
+  const nu=m.querySelector('.flytt-val.nu');
+  const lista=m.querySelector('.flytt-lista');
+  if(nu&&lista) lista.scrollTop=Math.max(0,nu.offsetTop-lista.clientHeight/2);
+  const förslag=nu?.nextElementSibling?.matches?.('button:not([disabled])')?nu.nextElementSibling
+    :m.querySelector('.flytt-val:not([disabled])');
+  förslag?.focus({preventScroll:true});
+}
+
 /* ── bladlistan: grepp och dragning ──────────────────────────────────────── */
-const GREPPIKON='<span class="greppa" title="Dra för att flytta"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="9" cy="6" r="1.7"/><circle cx="15" cy="6" r="1.7"/><circle cx="9" cy="12" r="1.7"/><circle cx="15" cy="12" r="1.7"/><circle cx="9" cy="18" r="1.7"/><circle cx="15" cy="18" r="1.7"/></svg></span>';
+const GREPPIKON='<span class="greppa" title="Dra för att flytta, eller klicka och välj plats"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="9" cy="6" r="1.7"/><circle cx="15" cy="6" r="1.7"/><circle cx="9" cy="12" r="1.7"/><circle cx="15" cy="12" r="1.7"/><circle cx="9" cy="18" r="1.7"/><circle cx="15" cy="18" r="1.7"/></svg></span>';
 
 const _ritaBlad=ritaBlad;
 ritaBlad=function(){
@@ -11391,7 +11624,7 @@ ritaBlad=function(){
       }
       const d=provDelIndex(state.blad[i]);
       if(i===0||provDelIndex(state.blad[i-1])!==d){
-        rad.insertAdjacentHTML('beforebegin','<div class="blad-delrubrik">'+provDelNamn(d)+'</div>');
+        rad.insertAdjacentHTML('beforebegin','<div class="blad-delrubrik" data-provdel="'+d+'">'+provDelNamn(d)+'</div>');
       }
     }
   });
@@ -11403,13 +11636,24 @@ ritaBlad=function(){
 gorSorterbar({
   behallare:document.getElementById('blad'),
   valjare:'.brad',
+  malValjare:'.brad,.blad-delrubrik[data-provdel]',
   greppValjare:'.greppa,.btext',
   vidSlapp(flyttad){
     const lista=document.getElementById('blad');
     const ordning=[...lista.querySelectorAll('.brad')].map(r=>+r.dataset.i);
     if(ordning.some(Number.isNaN)) return;
+    if(dokumentTyp()==='prov'){
+      // Uppgiften får den provdel vars rubrik står närmast ovanför den.
+      const dragen=lista.querySelector('.brad[data-i="'+flyttad+'"]');
+      let rubrik=dragen?.previousElementSibling;
+      while(rubrik&&!rubrik.matches('.blad-delrubrik[data-provdel]')) rubrik=rubrik.previousElementSibling;
+      bladSattProvdel(flyttad,rubrik?+rubrik.dataset.provdel:0);
+    }
     bladOrdna(ordning,flyttad);
     ritaBlad();
+  },
+  vidKlick(i,grepp){
+    flyttmenyVisa(i,grepp.closest('.brad')||grepp,ritaBlad);
   }
 });
 
@@ -11754,6 +11998,7 @@ function layoutRita(){
   // En gemensam redigering kan ha bytt uppgift medan dialogen var öppen.
   if(lrSvarDialog.open) lrSvarDialog.close();
   if(visaSvar) lrSvarsytor(papper);
+  lrBildverktyg(papper);
 
   /* Gränserna går att skriva i direkt på pappret. Tomt fält återgår till
      det automatiskt beräknade värdet. */
@@ -11781,7 +12026,7 @@ function layoutRita(){
     el.classList.add('lr-pu');
     if(grupp.uppgifter.some(harSidbryt)&&grupp.index.at(-1)<state.blad.length-1) el.classList.add('lr-bryt');
     el.insertAdjacentHTML('beforeend',LR_HANDTAG);
-    el.querySelector('.lr-handtag-grupp .lr-flytt').title='Dra för att flytta hela uppgiften';
+    el.querySelector('.lr-handtag-grupp .lr-flytt').title='Dra för att flytta hela uppgiften, eller klicka och välj plats';
     if(ovning){
       const h=el.querySelector('.pdf-delrubrik');
       const knapp=document.createElement('button');
@@ -11872,6 +12117,181 @@ document.getElementById('lrNollstall')?.addEventListener('click',()=>{
   ritaBlad();
 });
 
+/* ── bildstorlek direkt på pappret i layoutläget ────────────────────────────
+   Varje figur i en uppgift får − och + och ett hörn att dra i. Storleken
+   sparas på uppgiftens egen figur med samma data-bildskala/data-bildbas som
+   uppgiftsredigeraren använde, så PDF, Word och listan visar samma storlek.
+   Basen är figurens bredd på pappret utan egen storlek, så 100 % är det man
+   ser från början, alltså samma storlek som i utskriften (högst 88 × 62 mm).
+   En bild som förstoras här får data-bildlr och kan bli lika bred som spalten.
+   Bara figurens egen span ändras i texten; resten av t skrivs inte om. */
+const LR_BILD_MIN=20, LR_BILD_STEG=10;
+const LR_FIG_RE=/<span class="fig[^"]*"[^>]*>[\s\S]*?<\/span>/gi;
+function lrFigNyckel(fig){
+  const m=fig?.querySelector('svg,img');
+  if(!m) return '';
+  if(m.tagName.toLowerCase()==='img')
+    return 'img:'+(m.getAttribute('src')||'').split(/[?#]/)[0].split('/').pop();
+  return 'svg:'+(m.getAttribute('viewBox')||'')+'|'+(m.getAttribute('width')||'')+'|'+
+    (m.getAttribute('height')||'')+'|'+m.childElementCount;
+}
+function lrFigurHTMLNyckel(html){
+  const box=document.createElement('div');
+  box.innerHTML=html;
+  return lrFigNyckel(box.querySelector('.fig'));
+}
+function lrNollstallFigurHTML(html){
+  const box=document.createElement('div');
+  box.innerHTML=html;
+  const fig=box.querySelector('.fig');
+  if(!fig) return html;
+  fig.removeAttribute('data-bildskala');fig.removeAttribute('data-bildbas');fig.removeAttribute('data-bildlr');
+  for(const egenskap of ['display','width','max-width','--bildbredd']) fig.style.removeProperty(egenskap);
+  if(!fig.getAttribute('style')) fig.removeAttribute('style');
+  const media=fig.querySelector('svg,img');
+  if(media){
+    for(const egenskap of ['width','max-width','height','max-height']) media.style.removeProperty(egenskap);
+    if(!media.getAttribute('style')) media.removeAttribute('style');
+  }
+  return box.innerHTML;
+}
+/* Sätter storleken på figuren med nyckeln i uppgifterna. pct=null tar bort den. */
+function bladSattFigurstorlek(index,nyckel,pct,bas){
+  let ändrade=false;
+  for(const i of index){
+    const x=state.blad[i];
+    if(!x?.t) continue;
+    let träff=false;
+    const t=x.t.replace(LR_FIG_RE,html=>{
+      if(träff||lrFigurHTMLNyckel(html)!==nyckel) return html;
+      träff=true;
+      if(pct==null) return lrNollstallFigurHTML(html);
+      // data-bildlr: storleken är vald på pappret och får gå över utskriftens vanliga tak.
+      const box=document.createElement('div');
+      box.innerHTML=sättFigurBreddHTML(html,pct,bas);
+      box.querySelector('.fig')?.setAttribute('data-bildlr','1');
+      return box.innerHTML;
+    });
+    if(träff&&t!==x.t){ state.blad[i]={...x,t,_redigerad:true}; ändrade=true; }
+  }
+  return ändrade;
+}
+function lrFigurInfo(fig,papper){
+  const media=fig.querySelector('svg,img');
+  const skala=+fig.getAttribute('data-bildskala')||null;
+  const zoom=papper.getBoundingClientRect().width/papper.offsetWidth||1;
+  let bas=+fig.getAttribute('data-bildbas')||0;
+  if(!bas){
+    // Figurens bredd utan egen storlek, mätt i pappersmått (oberoende av zoom).
+    bas=Math.round(((media||fig).getBoundingClientRect().width/zoom||fig.offsetWidth||200)*10)/10;
+  }
+  // En bild får bli lika bred som textspalten och högst 120 mm hög.
+  const px=mmTillPx();
+  const kol=fig.parentElement?.clientWidth||Infinity;
+  let maxB=Math.min(180*px,kol);
+  const r=media?.getBoundingClientRect();
+  if(r&&r.width>0){
+    const förhållande=r.height/r.width;
+    if(förhållande>0) maxB=Math.min(maxB,120*px/förhållande);
+  }
+  const max=Math.max(LR_BILD_MIN,Math.floor(maxB/bas*100));
+  return {skala,bas,max,zoom};
+}
+function lrBildverktyg(papper){
+  const grupper=bladGrupper();
+  papper.querySelectorAll('.pdf-uppgifter > .pu .fig').forEach(fig=>{
+    if(fig.closest('.lr-bildverktyg')||fig.parentElement?.closest('.fig')) return;
+    const nyckel=lrFigNyckel(fig);
+    if(!nyckel) return;
+    const ägare=fig.closest('.pdf-deluppgift[data-i]')||fig.closest('.pu[data-i]');
+    const i=+ägare?.dataset.i;
+    const grupp=grupper.find(g=>g.index.includes(i));
+    if(!grupp) return;
+    // En figur i en gemensam inledning finns i alla delar och ändras i alla.
+    fig.dataset.lrIndex=(fig.closest('.pdf-deluppgift')?[i]:grupp.index).join(',');
+    fig.dataset.lrNyckel=nyckel;
+    fig.classList.add('lr-fig');
+    // Ramen ska sluta där bilden slutar, så att hörnet hamnar i bildens hörn.
+    const media=fig.querySelector('svg,img');
+    if(media&&!fig.hasAttribute('data-bildskala')){
+      const zoom=papper.getBoundingClientRect().width/papper.offsetWidth||1;
+      const w=media.getBoundingClientRect().width/zoom;
+      if(w>0) fig.style.setProperty('width',Math.round(w*10)/10+'px','important');
+    }
+    const pct=+fig.getAttribute('data-bildskala')||100;
+    fig.insertAdjacentHTML('beforeend',`<span class="lr-bildverktyg" contenteditable="false">
+      <button type="button" data-lrbild="minus" title="Mindre bild" aria-label="Mindre bild">−</button>
+      <span class="lr-bildpct">${pct} %</span>
+      <button type="button" data-lrbild="plus" title="Större bild" aria-label="Större bild">+</button>
+      <button type="button" data-lrbild="noll" title="Ursprunglig storlek" aria-label="Ursprunglig storlek"${fig.hasAttribute('data-bildskala')?'':' disabled'}>↺</button>
+    </span><span class="lr-bildhorn" contenteditable="false" title="Dra för att ändra bildens storlek"></span>`);
+  });
+}
+function lrBildAndra(fig,pct,info=lrFigurInfo(fig,document.getElementById('lrPapper'))){
+  const papper=document.getElementById('lrPapper');
+  const index=fig.dataset.lrIndex.split(',').map(Number),nyckel=fig.dataset.lrNyckel;
+  const ny=pct==null?null:Math.max(LR_BILD_MIN,Math.min(info.max,Math.round(pct)));
+  if(ny!==null&&ny===info.skala) return;
+  const rulla=papper.closest('.lr-body'),topp=rulla?.scrollTop;
+  if(bladSattFigurstorlek(index,nyckel,ny,info.bas)){
+    ritaBlad();
+    if(rulla) rulla.scrollTop=topp;
+  }
+}
+document.getElementById('lrPapper')?.addEventListener('click',e=>{
+  const k=e.target.closest('[data-lrbild]');
+  if(!k) return;
+  e.preventDefault();e.stopPropagation();
+  const fig=k.closest('.lr-fig');
+  if(!fig) return;
+  const info=lrFigurInfo(fig,document.getElementById('lrPapper'));
+  const nu=info.skala||100;
+  const v=k.dataset.lrbild;
+  if(v==='noll') lrBildAndra(fig,null);
+  else if(v==='minus') lrBildAndra(fig,Math.ceil(nu/LR_BILD_STEG)*LR_BILD_STEG-LR_BILD_STEG);
+  else if(v==='plus'){
+    if(nu>=info.max){ if(typeof ulMeddela==='function') ulMeddela('Bilden är redan så stor som den kan bli på pappret.'); return; }
+    lrBildAndra(fig,Math.floor(nu/LR_BILD_STEG)*LR_BILD_STEG+LR_BILD_STEG);
+  }
+},true);
+/* Hörnet: dra för att ändra storleken. Bilden ändras direkt och sparas när man släpper. */
+document.getElementById('lrPapper')?.addEventListener('pointerdown',e=>{
+  const horn=e.target.closest('.lr-bildhorn');
+  if(!horn||e.button!==0) return;
+  const fig=horn.closest('.lr-fig');
+  if(!fig) return;
+  e.preventDefault();e.stopPropagation();
+  const papper=document.getElementById('lrPapper');
+  const info=lrFigurInfo(fig,papper);
+  const start=(info.skala||100)*info.bas/100,startX=e.clientX;
+  let pct=info.skala||100;
+  const etikett=fig.querySelector('.lr-bildpct');
+  fig.classList.add('lr-fig-drar');
+  horn.setPointerCapture?.(e.pointerId);
+  const flytta=ev=>{
+    const bredd=start+(ev.clientX-startX)/info.zoom;
+    pct=Math.max(LR_BILD_MIN,Math.min(info.max,Math.round(bredd/info.bas*100)));
+    const px=Math.round(info.bas*pct/10)/10;
+    fig.setAttribute('data-bildskala',String(pct));
+    fig.setAttribute('data-bildlr','1');
+    fig.style.setProperty('--bildbredd',px+'px');
+    fig.style.setProperty('width',`min(${px}px, 100%)`,'important');
+    fig.style.maxWidth='none';
+    if(etikett) etikett.textContent=pct+' %';
+  };
+  const slut=()=>{
+    horn.removeEventListener('pointermove',flytta);
+    horn.removeEventListener('pointerup',slut);
+    horn.removeEventListener('pointercancel',slut);
+    fig.classList.remove('lr-fig-drar');
+    if(pct!==(info.skala||100)) lrBildAndra(fig,pct,info);
+    else ritaBlad();
+  };
+  horn.addEventListener('pointermove',flytta);
+  horn.addEventListener('pointerup',slut);
+  horn.addEventListener('pointercancel',slut);
+},true);
+
 /* knappar på varje uppgift i layoutläget */
 document.getElementById('lrPapper')?.addEventListener('click',e=>{
   const k=e.target.closest('[data-lr]');
@@ -11933,6 +12353,9 @@ gorSorterbar({
   valjare:'.lr-pu',
   malValjare:'.lr-pu,.pdf-delhuvud',
   greppValjare:'.lr-handtag-grupp .lr-flytt',
+  vidKlick(i,grepp){
+    flyttmenyVisa(i,grepp,ritaBlad);
+  },
   vidSlapp(flyttad){
     const papper=document.getElementById('lrPapper');
     const grupper=bladGrupper();
