@@ -1368,3 +1368,53 @@ Kontroller:
 - Tester som läser Ma1-banken: samma resultat som före ändringen, utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
 
 Nästa: `matfel_felmarginal`.
+
+## Mätfel och felmarginal (2026-12-17, kapitel 7)
+
+Byggskript: `tools/bygg-fas5-ma1-matfel-felmarginal-2026-12-17.py`. Alla 38 uppgifter är ändrade.
+
+- Mallrubriken ”Intervall: mätvärdet minus och plus osäkerheten” stod i tretton facit, två gånger i 7.139.
+  ”Relativt fel: absolut fel / värdet” stod i fem facit. Nu säger varje rubrik vad som görs med just de talen,
+  till exempel ”Pallen kan vara 0,5 cm kortare eller längre”. Ungefär hälften av facit saknade rubriker.
+- 7.442–7.449 delade ledtråden ”Toleransen ± anger …”, också i 7.445 och 7.447 som handlar om mätfel. 7.450–7.453
+  delade ”Jämför mätvärdet med det tillåtna intervallet …”, också i 7.451 (slumpmässiga fel), 7.452 (systematiskt
+  fel) och 7.453 (antal decimaler). Nu har alla egna ledtrådar.
+- Figurerna i 7.133, 7.139 och 7.141 visade svaret, alltså intervallets gränser. Gränserna är nu frågetecken.
+- 7.17 hade två d)-rader. 7.533 hade ett avrundningskrav i kgInstruktion och en rörig slutsats. 7.446 hade
+  ”Svara i meter.” i uppgiften.
+- Rättningen var för generös på två ställen. 7.184 godtog ”0,02 %”, och den rättas nu som tal med enheten %. 7.75 a
+  godtog 59,8 cm, som är kravets gräns i b), och rättas nu exakt.
+- Abstrakta tal (”Ett mätvärde är 60 …”) och nästan lika kort har fått egna sammanhang:
+
+  | Uppgift | Nu | Svar |
+  |---|---|---|
+  | 7.184 | fisk 50 ± 1 cm | 2 % |
+  | 7.185 | bord 80 ± 2 cm och rum 400 ± 10 cm | samma, 2,5 % |
+  | 7.186 | personvåg 90 kg, 1 % | 0,9 kg |
+  | 7.187 | 125 g salt, högst 2 % | 2,5 g |
+  | 7.188 | bensinpump 40 liter, 0,5 % (hade samma svar som 7.75 a) | 39,8–40,2 liter |
+  | 7.189 | barn 12,4 ± 0,2 kg | 12,6 kg |
+  | 7.190 | hink 8 ± 0,5 liter | 7,5 liter |
+  | 7.191 | flaska 250 ± 5 ml | nej |
+  | 7.192 | stege 3,75 ± 0,05 m | 3,70 och 3,80 m |
+  | 7.193 | hundens mankhöjd 46–50 cm | 48 ± 2 cm |
+  | 7.443 | borrhål 24 mm ± 0,4 mm (hade samma mått som 7.442) | 23,6 mm |
+
+  Sammanhang har också lagts till i 7.05 (två elever mäter samma penna), 7.29 (pall, potatissäck, mätglas), 7.75
+  (bordsben av två rörbitar), 7.132 (skruv och bricka), 7.135 (paket), 7.137 (penna), 7.138 (maskindel), 7.140
+  (visitkort), 7.442 (metallbitar), 7.448 (gardin), 7.451 (boll på en ramp) och 7.453 (två personer mäter ett rum).
+- 7.134 (nivå 5) har nu hela lösningen: båda villkoren på normalform, pq-formeln och en rad om grafisk lösning i
+  GeoGebra. Här finns ingen SVG-graf, eftersom de två skärningspunkterna (0,0712 och 0,0717) inte går att skilja åt i
+  en ritad graf.
+- 7.05 behåller fyra kommenterade alternativ (`ma1-samband-matning-2026-11-02`).
+
+Kontroller:
+- `kg-fler.cjs` på alla 38 uppgifter (52 kort): inga verkliga fel. Precis som i andra områden godtar KG ett korrekt
+  avrundat grövre svar, till exempel 50 för 49,7. 7.446 godtar också ”4,5” för 4,55, vilket troligen beror på
+  avrundning av flyttal i KG:s jämförelse. Det rör KG:s `index.html` och är inte åtgärdat här.
+- Mobil och dator med lösning (44 kort, 7.134 visas inte i KG): inga breda rader efter att tolv formelpar delats upp på
+  två rader. Genomlästa skärmbilder: 7.17 och 7.139a.
+- Validatorn: inga fynd i området (51 och 139).
+- Tester som läser Ma1-banken: samma resultat som före ändringen, utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
+
+Nästa: `spill_svinnostnad`.

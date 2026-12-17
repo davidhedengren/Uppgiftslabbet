@@ -934,3 +934,32 @@ test('uppskattning_overslag: inga mallrubriker eller mallledtrådar, färre öve
   inom('7.181', 296 * 12); inom('7.785', 4.65 * 3.25);
   assert.equal(id('7.785').kgInstruktion, undefined);
 });
+
+test('matfel_felmarginal: rubriker, egna ledtrådar, figurer utan svaret och egna sammanhang', () => {
+  const omr = bank.filter(q => q.omr === 'matfel_felmarginal');
+  assert.equal(omr.length, 38);
+  for (const q of omr) {
+    for (const s of [q.s, ...(q.spelDelar || []).map(d => d.s || '')]) {
+      assert.ok((s.match(/<li>/g) || []).length > 0, q.id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/class="facit-rubrik"/g) || []).length, q.id);
+      assert.doesNotMatch(s, /Intervall: mätvärdet minus och plus osäkerheten|Relativt fel: \\\(\\frac\{\\text\{absolut/, q.id);
+    }
+    assert.doesNotMatch(text(q.t), /Svara i meter/, q.id);
+  }
+  const ledtradar = Array.from({ length: 12 }, (_, i) => text(id(`7.${442 + i}`).ledtrad));
+  assert.equal(new Set(ledtradar).size, 12);
+  // Figurerna får inte visa intervallets gränser.
+  assert.doesNotMatch(id('7.133').t, />47,8<|>48,2</);
+  assert.doesNotMatch(id('7.141').t, />2,39<|>2,41</);
+  for (const t of [id('7.139').t, ...id('7.139').spelDelar.map(d => d.t)]) assert.doesNotMatch(t, />49,7 mm<|>50,3 mm</);
+  // Inte samma svar som 7.75 a och inte samma mått som 7.442.
+  nara(id('7.188').rättSvar[0], 40 - 0.005 * 40); nara(id('7.188').rättSvar[1], 40 + 0.005 * 40);
+  nara(id('7.443').rättSvar, 24 - 0.4);
+  nara(id('7.186').rättSvar, 0.01 * 90); nara(id('7.187').rättSvar, 0.02 * 125);
+  assert.deepEqual(id('7.75').tolerans, [[1e-9, 1e-9], null]);
+  assert.equal(id('7.184').svarFormat, 'numeriskt'); assert.equal(id('7.184').svarEnhet, '%');
+  assert.equal(id('7.533').kgInstruktion, undefined);
+  assert.equal((text(id('7.17').t).match(/\bd\)/g) || []).length, 1);
+  // 7.05 behåller fyra kommenterade alternativ (ma1-samband-matning-2026-11-02).
+  assert.equal(id('7.05').alternativ.length, 4);
+});
