@@ -1019,3 +1019,36 @@ test('kostnadsberakningar: rubriker, egna ledtrådar, hela delkort och svar som 
   nara(id('7.19').rättSvar, 950 / 110); nara(id('7.532').rättSvar, 24 * 1.08 * 189 + 20 * 45);
   nara(id('7.162').rättSvar, 46 * 1.07 * 285 + 650);
 });
+
+test('sakerhetsmarginaler: rubriker, egna ledtrådar, hela delkort och exakta svar', () => {
+  const omr = bank.filter(q => q.omr === 'sakerhetsmarginaler');
+  assert.equal(omr.length, 43);
+  for (const q of omr) {
+    for (const s of [q.s, ...(q.spelDelar || []).map(d => d.s || '')]) {
+      assert.ok((s.match(/<li>/g) || []).length > 0, q.id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/class="facit-rubrik"/g) || []).length, q.id);
+      assert.doesNotMatch(s, /andel som får användas|Säkerhetsfaktor: \\\(|Det som återstår<|Andel: \\\(|Metod: /, q.id);
+    }
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      assert.equal(d.kgInstruktion, undefined, q.id);
+      assert.doesNotMatch(text(d.t), /Svara i /, q.id);
+      assert.match(text(d.t).trim(), /^[A-ZÅÄÖ]/, q.id);
+      assert.doesNotMatch(String(d.t || ''), /<p><p>/, q.id);
+      assert.doesNotMatch(String(d.t || '').replace(/<[^>]+>/g, ' ').replace(/\\\(.*?\\\)/g, ''), /\d \d{3}(?!\d)/, q.id);
+    }
+    for (const d of q.spelDelar || []) assert.doesNotMatch(text(d.ledtrad), /Översätt situationen/, q.id);
+    if (q.svarFormat === 'procent') assert.fail(`${q.id}: procent rättas som tal med %`);
+  }
+  // Alla fristående kort i 7.486–7.501 har egna ledtrådar.
+  const lt = Array.from({ length: 16 }, (_, i) => text(id(`7.${486 + i}`).ledtrad));
+  assert.equal(new Set(lt).size, 16);
+  assert.notEqual(text(id('7.536').ledtrad), text(id('7.772').ledtrad));
+  // Inga svar delas mellan korten (7.770–7.780 är låsta i ma1-omgang-f).
+  const enkla = omr.filter(q => typeof q.rättSvar === 'number').map(q => Math.round(q.rättSvar * 1e6));
+  assert.equal(new Set(enkla).size, enkla.length);
+  nara(id('7.214').rättSvar, (1250 - 1000) / 1250 * 100); nara(id('7.221').rättSvar, 0.88 * 2500);
+  nara(id('7.496').rättSvar, 0.9 * (2800 - 2050)); nara(id('7.32').rättSvar[2], 0.65 * 2500 / 9.82);
+  nara(id('7.525').rättSvar, 2400 / 4 / 0.6); nara(id('7.220').rättSvar, 1120 / 0.8); assert.deepEqual(id('7.21').rättSvar, [4.8, 7.2, 12]);
+  // Kostnadskorten 7.71 och 7.164 fick inte dubbla stycken.
+  for (const x of ['7.71', '7.164']) assert.doesNotMatch(id(x).t, /<p><p>/);
+});

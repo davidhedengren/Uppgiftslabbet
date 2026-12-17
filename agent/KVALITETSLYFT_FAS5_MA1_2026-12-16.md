@@ -1505,3 +1505,47 @@ Kontroller:
 - Tester som läser Ma1-banken: samma resultat som före ändringen, utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
 
 Nästa: `sakerhetsmarginaler`.
+
+## `sakerhetsmarginaler` (Säkerhetsmarginaler, 43 uppgifter) – 2026-12-17
+
+Byggskript: `tools/bygg-fas5-ma1-sakerhetsmarginaler-2026-12-17.py`. Alla 43 uppgifter är ändrade.
+
+- Delkorten 7.21 b och c började mitt i ett ord (”tvidgas ungefär …”, ”rån 10 °C …”). Inledningen är nu hel i alla
+  tre delkort, och facit har rubriker. Delkorten i 7.32 hade mallfacit och mallledtråd (”Metod: Översätt situationen
+  …”), och 7.72 hade samma ledtråd och ett abstrakt sammanhang (”Maxvärde 1 600 N”). 7.72 handlar nu om en
+  lyftögla, en lastpall och en dunk.
+- Mallrubrikerna ”Tillåten last: andel som får användas · maxlast”, ”Säkerhetsfaktor: tillåten last = brottlast /
+  säkerhetsfaktor”, ”Det som återstår” och ”Andel: delen / det hela” är ersatta med rubriker som säger vad som räknas
+  med just de talen. 7.21, 7.214, 7.216, 7.525, 7.535, 7.773, 7.777 och 7.780 saknade rubriker.
+- 7.486–7.499 delade en ledtråd om att använda en del av maxlasten, också där man ska dela med en säkerhetsfaktor
+  eller avrunda nedåt. 7.500 och 7.501 delade en ledtråd om avrundning, och 7.536 och 7.772 delade en ledtråd. Alla
+  har nu egna ledtrådar.
+- ”Svara i kg.”, ”Svara i kg/m².” och ”Svara i kN.” är borttagna ur texten (7.08, 7.488, 7.491, 7.493), liksom
+  kgInstruktion ”Svara i hela kilogram.” i 7.32 c, som nu lagras exakt (1 625/9,82 kg). Procentsvar rättas som tal
+  med enheten % i stället för formatet `procent`, och toleranserna 0,06 och 0,1 är exakta.
+- Tusentalsavgränsare i uppgiftstexterna är nu hårda mellanslag även där texten inte skrevs om (”2 400” bröts över
+  två rader i 7.525). `fas5_hjalp.ny_uppgift` gör det för alla kort som byggs om. `fas5_hjalp.enkel` slår inte längre
+  in en text som redan är stycken i ett nytt `<p>`. Den buggen gav dubbla stycken i 7.71 och 7.164
+  (`kostnadsberakningar`), och de är rättade.
+- Nya tal eller sammanhang där korten liknade varandra:
+
+  | Uppgift | Nu | Svar |
+  |---|---|---|
+  | 7.214 | lastbrygga 1 000 av 1 250 kg (hade samma svar som 7.535) | 20 % |
+  | 7.220 | bjälklag 1 120 kg, 20 % kvar (hade samma svar som 7.493) | 1 400 kg |
+  | 7.221 | gaffeltruck 2 500 kg, 12 % (nästan samma som 7.217) | 2 200 kg |
+  | 7.489 | cykelkärra (tre hyllor i området) | 72 kg |
+  | 7.496 | pickup (samma släpvagn som 7.780) | 675 kg |
+
+  Sammanhang har också lagts till i 7.89 (krok i taket), 7.216 (lyftbord), 7.217 (personlyft) och 7.218
+  (lyftplattform).
+- Låsta värden behålls: 7.08 (`felrapporter-2026-10-12-0958`), 7.488–7.499 (`felrapporter-2026-10-13`) och
+  7.770–7.780 (`ma1-omgang-f-2026-10-24`).
+
+Kontroller:
+- `kg-fler.cjs` på alla 43 uppgifter (54 kort): inga fel. 7.779 är ett flerval och prövas inte med fritt svar.
+- Mobil och dator med lösning (50 kort): inga breda rader. Genomlästa skärmbilder: 7.21c, 7.32c, 7.525.
+- Validatorn: inga fynd i området (51 och 139).
+- Tester som läser Ma1-banken: samma resultat som före ändringen, utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
+
+Nästa: `yrkesformler`.

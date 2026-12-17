@@ -34,7 +34,7 @@ def har(g, fras):
 def enkel(steg, svar, ledtrad=None, t=None, **ovrigt):
     d = dict(s=facit(steg, svar), **ovrigt)
     if t is not None:
-        d['t'] = p(t)
+        d['t'] = t if t.startswith('<p>') else p(t)  # färdiga stycken slås inte in en gång till
     if ledtrad is not None:
         d['ledtrad'] = p(ledtrad)
     return d
@@ -110,6 +110,10 @@ def ny_uppgift(gammal, fn):
                     dq.pop(k, None)
                 else:
                     dq[k] = hart_mellanslag(v) if k in TEXTFALT else v
+    # Tusentalsavgränsare i uppgiftstexten blir hårda mellanslag även när texten inte skrivs om (2 400 bröts över två rader).
+    q['t'] = hart_mellanslag(q.get('t'))
+    for dq in q.get('spelDelar', []):
+        dq['t'] = hart_mellanslag(dq.get('t'))
     q['ändrad'] = MARKERING
     return q
 
