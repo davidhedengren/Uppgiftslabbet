@@ -912,3 +912,25 @@ test('matning_enheter: inga mallfacit, egna ledtrådar, olika omvandlingar och e
   assert.equal(id('7.524').rättSvar, 42); assert.equal(id('7.524').tolerans, 0.5);
   assert.equal(id('7.534').rättSvar, Math.floor(2500 / 12));
 });
+
+test('uppskattning_overslag: inga mallrubriker eller mallledtrådar, färre överslag på 10 000 och rimliga toleranser', () => {
+  const omr = bank.filter(q => q.omr === 'uppskattning_overslag');
+  assert.equal(omr.length, 42);
+  for (const q of omr) {
+    for (const s of [q.s, ...(q.spelDelar || []).map(d => d.s || '')]) {
+      assert.ok((s.match(/<li>/g) || []).length > 0, q.id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/class="facit-rubrik"/g) || []).length, q.id);
+      assert.doesNotMatch(s, /Överslag: avrunda talen så att|Metod: |\d k r\b/, q.id);
+    }
+    assert.doesNotMatch(text(q.t), /Avrunda uppåt till helt antal/, q.id);
+  }
+  const ledtradar = ['7.430', '7.431', '7.432', '7.433', '7.434', '7.436', '7.438', '7.439', '7.440', '7.441']
+    .map(x => text(id(x).ledtrad));
+  assert.equal(new Set(ledtradar).size, ledtradar.length);
+  assert.ok(omr.filter(q => q.rättSvar === 10000 || q.rättSvar === '10000').length <= 1);
+  // Överslag godtas inom en rimlig marginal.
+  const inom = (x, v) => assert.ok(Math.abs(id(x).rättSvar - v) <= id(x).tolerans, `${x}: ${v}`);
+  inom('7.16', 47 * 200); inom('7.174', 28 * 150); inom('7.109', 6.9 * 51); inom('7.111', 389 + 612 + 197);
+  inom('7.181', 296 * 12); inom('7.785', 4.65 * 3.25);
+  assert.equal(id('7.785').kgInstruktion, undefined);
+});

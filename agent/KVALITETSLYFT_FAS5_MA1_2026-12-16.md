@@ -1333,3 +1333,38 @@ Kontroller:
 - Tester som läser Ma1-banken: samma resultat utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
 
 Nästa: `uppskattning_overslag`.
+
+## Uppskattning och överslag (2026-12-17, kapitel 7)
+
+Skript: `tools/bygg-fas5-ma1-uppskattning-overslag-2026-12-17.py`. 38 av 42 uppgifter ändrade. 7.437, 7.786, 7.787
+och 7.788 hade redan bra facit och lämnades orörda.
+
+- Mallrubriken ”Överslag: avrunda talen så att räkningen går att göra i huvudet” (elva facit) och mallfacit med
+  ”Metod: …” och ”Andra närliggande avrundningar …” (7.174, 7.176, 7.179, 7.181, 7.183) är ersatta. Rubrikerna säger
+  nu vilka tal som avrundas (”2,1 % är nära 2 % och 4 980 är nära 5 000”). Ungefär hälften av facit saknade rubriker.
+  7.430–7.434 och 7.436–7.441 delade två ledtrådar, även 7.438 och 7.441, där inget ska räknas. Nu har varje kort en
+  egen ledtråd.
+- Trasiga formler: ”2 000 k r” (7.177) och ”270 k r” (7.439).
+- Sex kort hade överslaget 10 000. Fem har fått nya tal och sammanhang:
+
+  | Uppgift | Nu | Överslag |
+  |---|---|---|
+  | 7.108 | faktura på 4 847 kr | 5 000 kr |
+  | 7.109 | \(6{,}9\cdot51\) | 350 |
+  | 7.111 | 389 + 612 + 197 | 1 200 |
+  | 7.174 | 28 miniräknare för 149 kr styck | 4 500 kr |
+  | 7.181 | 296 lådor med 12 produkter | 3 600 |
+
+- 7.106 var nästan samma text som 7.04 (validatorfynd). Den gäller nu kaffeförsäljningen på ett café.
+- 7.16 godtog bara exakt 10 000. Nu godtas överslag mellan 9 000 och 11 000, till exempel 47 · 200 = 9 400.
+- ”Avrunda uppåt till helt antal.” (7.541) och kgInstruktion ”Avrunda till två decimaler.” (7.785) är borttagna. KG
+  godtog inte ”15,11” mot det exakta 15,1125 i 7.785, så svaret står kvar som 15,11 med toleransen 0,005.
+- Låsta värden behålls: 7.178 och 7.435, verktygen i 7.104, 7.105 och 7.541 och 7.785–7.788.
+
+Kontroller:
+- `kg-fler.cjs` på alla 42 uppgifter (44 kort): inga verkliga fel.
+- Mobil och dator med lösning (43 kort): inga breda rader. Genomläst skärmbild: 7.105.
+- Validatorn: inga fynd i området. Ma1 har ett fynd färre (51 och 139).
+- Tester som läser Ma1-banken: samma resultat som före ändringen, utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
+
+Nästa: `matfel_felmarginal`.
