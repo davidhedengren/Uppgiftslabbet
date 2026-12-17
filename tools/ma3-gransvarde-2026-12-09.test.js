@@ -6,6 +6,7 @@ const c = { window: {} };
 vm.runInNewContext(fs.readFileSync(path.join(__dirname, '..', 'uppgiftermato1.js'), 'utf8'), c);
 const B = JSON.parse(JSON.stringify(c.window.BANKMATO1));
 const nya = B.filter((q) => q.tillagd === 'ma3 gransvarde 2026-12-09');
+const FLYTT_1217 = new Set(['1.483', '1.941', '1.1568', '1.1661', '1.1666', '1.1670', '1.1502', '1.1517', '3.51', '3.816', '1.1516', '1.1579', '1.1679', '1.276', '1.277', '1.1687']); // 2026-12-17: ensidiga gränsvärden flyttade till deriverbarhet (tools/mato1-gransvarde-nivaer-2026-12-17.py)
 const Q = (id) => { const t = nya.find((x) => x.id === id); assert.ok(t, id); return t; };
 const svar = (id) => Q(id).rättSvar;
 const lim = (f, a, h = 1e-6) => (f(a - h) + f(a + h)) / 2;
@@ -17,16 +18,17 @@ test('32 kort 1.1496–1.1527 med rätt metadata och nivåer', () => {
   assert.deepEqual(nya.map((q) => q.id), Array.from({ length: 32 }, (_, i) => '1.' + (1496 + i)));
   const niv = { 1: 0, 2: 0, 3: 0, 4: 0 }, fam = {};
   for (const q of nya) {
-    assert.equal(q.omr, 'gransvarde', q.id);
-    assert.equal(q.kap, 1, q.id);
+    assert.equal(q.omr, FLYTT_1217.has(q.id) ? 'deriverbarhet' : 'gransvarde', q.id);
+    assert.equal(q.kap, FLYTT_1217.has(q.id) ? 3 : 1, q.id);
     assert.deepEqual(q.kurs, ['1b', '1c'], q.id);
     assert.equal(q.miniräknare, false, q.id);
     niv[q.traningsniva]++;
     fam[q.familj] = (fam[q.familj] || 0) + 1;
     if (q.traningsniva === 4) { assert.equal(q.niva, 'C', q.id); assert.equal(q.poang, '0/2/0', q.id); }
   }
-  assert.deepEqual(niv, { 1: 12, 2: 10, 3: 6, 4: 4 });
-  assert.deepEqual(fam, { 'Beräkna gränsvärden': 17, 'Gränsvärden när x växer obegränsat och i modeller': 10, 'Gränsvärden med parameter': 5 });
+  // 2026-12-17: 1.1501, 1.1504, 1.1506 och 1.1507 nivå 1 → 2, 1.1515 nivå 2 → 3; 1.1502, 1.1516 och 1.1517 i deriverbarhet.
+  assert.deepEqual(niv, { 1: 8, 2: 13, 3: 7, 4: 4 });
+  assert.deepEqual(fam, { 'Beräkna gränsvärden': 14, 'Gränsvärden när x växer obegränsat och i modeller': 10, 'Gränsvärden med parameter': 5, 'Vänster- och högergränsvärden': 3 });
 });
 
 test('facit, ledtrådar och flerval följer reglerna', () => {

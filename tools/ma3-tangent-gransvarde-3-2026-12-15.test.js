@@ -6,6 +6,7 @@ const c = { window: {} };
 vm.runInNewContext(fs.readFileSync(path.join(__dirname, '..', 'uppgiftermato1.js'), 'utf8'), c);
 const B = JSON.parse(JSON.stringify(c.window.BANKMATO1));
 const OMG = [['tangent_sekant', 'ma3 tangent_sekant 3 2026-12-15', 1629], ['gransvarde', 'ma3 gransvarde 3 2026-12-15', 1661]];
+const FLYTT_1217 = new Set(['1.483', '1.941', '1.1568', '1.1661', '1.1666', '1.1670', '1.1502', '1.1517', '3.51', '3.816', '1.1516', '1.1579', '1.1679', '1.276', '1.277', '1.1687']); // 2026-12-17: ensidiga gränsvärden flyttade till deriverbarhet (tools/mato1-gransvarde-nivaer-2026-12-17.py)
 const Q = (id) => { const t = B.find((x) => x.id === id && x.tillagd && x.tillagd.endsWith('3 2026-12-15')); assert.ok(t, id); return t; };
 const nara = (a, b, e = 1e-6) => assert.ok(Math.abs(a - b) < e, `${a} ≠ ${b}`);
 const lim = (f, a, h = 1e-6) => (f(a - h) + f(a + h)) / 2;
@@ -20,12 +21,14 @@ for (const [OMR, TAG, START] of OMG) {
     assert.deepEqual(nya.map((q) => q.id), Array.from({ length: 32 }, (_, i) => '1.' + (START + i)));
     const niv = {};
     for (const q of nya) {
-      assert.equal(q.omr, OMR, q.id); assert.equal(q.kap, 1, q.id); assert.deepEqual(q.kurs, ['1b', '1c'], q.id);
+      const fl = FLYTT_1217.has(q.id);
+      assert.equal(q.omr, fl ? 'deriverbarhet' : OMR, q.id); assert.equal(q.kap, fl ? 3 : 1, q.id); assert.deepEqual(q.kurs, ['1b', '1c'], q.id);
       niv[q.traningsniva] = (niv[q.traningsniva] || 0) + 1;
       const np = { 3: ['C', '0/1/0'], 4: ['C', '0/2/0'], 5: ['A', '0/1/2'] }[q.traningsniva];
       if (np) assert.deepEqual([q.niva, q.poang], np, q.id);
     }
-    assert.deepEqual(niv, { 1: 12, 2: 10, 3: 5, 4: 3, 5: 2 });
+    // 2026-12-17 (gransvarde): 1.1664, 1.1665, 1.1667 och 1.1668 nivå 1 → 2; 1.1674, 1.1677 och 1.1681 nivå 2 → 3.
+    assert.deepEqual(niv, OMR === 'gransvarde' ? { 1: 8, 2: 11, 3: 8, 4: 3, 5: 2 } : { 1: 12, 2: 10, 3: 5, 4: 3, 5: 2 });
   });
 
   test(`${OMR}: facit, ledtrådar och flerval följer reglerna`, () => {

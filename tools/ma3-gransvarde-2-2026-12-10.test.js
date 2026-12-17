@@ -7,7 +7,8 @@ vm.runInNewContext(fs.readFileSync(path.join(__dirname, '..', 'uppgiftermato1.js
 const B = JSON.parse(JSON.stringify(c.window.BANKMATO1));
 const OMR = 'gransvarde';
 const nya = B.filter((q) => q.tillagd === 'ma3 gransvarde 2 2026-12-10');
-const Q = (id) => { const t = B.find((x) => x.id === id && x.omr === OMR); assert.ok(t, id); return t; };
+const FLYTT_1217 = new Set(['1.483', '1.941', '1.1568', '1.1661', '1.1666', '1.1670', '1.1502', '1.1517', '3.51', '3.816', '1.1516', '1.1579', '1.1679', '1.276', '1.277', '1.1687']); // 2026-12-17: ensidiga gränsvärden flyttade till deriverbarhet (tools/mato1-gransvarde-nivaer-2026-12-17.py)
+const Q = (id) => { const t = B.find((x) => x.id === id && x.omr === (FLYTT_1217.has(id) ? 'deriverbarhet' : OMR)); assert.ok(t, id); return t; };
 const lim = (f, a, h = 1e-6) => (f(a - h) + f(a + h)) / 2;
 const oandl = (f) => f(1e7);
 const nara = (a, b, e = 1e-5) => assert.ok(Math.abs(a - b) < e, `${a} ≠ ${b}`);
@@ -17,12 +18,14 @@ test('32 kort 1.1560–1.1591 med rätt metadata och nivåer', () => {
   assert.deepEqual(nya.map((q) => q.id), Array.from({ length: 32 }, (_, i) => '1.' + (1560 + i)));
   const niv = {};
   for (const q of nya) {
-    assert.equal(q.omr, OMR, q.id); assert.equal(q.kap, 1, q.id); assert.deepEqual(q.kurs, ['1b', '1c'], q.id);
+    const fl = FLYTT_1217.has(q.id);
+    assert.equal(q.omr, fl ? 'deriverbarhet' : OMR, q.id); assert.equal(q.kap, fl ? 3 : 1, q.id); assert.deepEqual(q.kurs, ['1b', '1c'], q.id);
     niv[q.traningsniva] = (niv[q.traningsniva] || 0) + 1;
     const np = { 3: ['C', '0/1/0'], 4: ['C', '0/2/0'], 5: ['A', '0/1/2'] }[q.traningsniva];
     if (np) assert.deepEqual([q.niva, q.poang], np, q.id);
   }
-  assert.deepEqual(niv, { 1: 12, 2: 10, 3: 5, 4: 3, 5: 2 });
+  // 2026-12-17: 1.1565 och 1.1567 nivå 1 → 2, 1.1575 och 1.1578 nivå 2 → 3 (användarbeslut om enklare nivå 1–2).
+  assert.deepEqual(niv, { 1: 10, 2: 10, 3: 7, 4: 3, 5: 2 });
 });
 
 test('facit, ledtrådar och flerval följer reglerna', () => {
@@ -48,7 +51,7 @@ test('inga svar och inga frågetexter upprepar ett annat kort i området', () =>
   const omr = B.filter((q) => q.omr === OMR);
   const text = (t) => t.replace(/<svg[^]*?<\/svg>/g, '').replace(/<[^>]+>/g, '').trim();
   const norm = (v) => JSON.stringify(typeof v === 'string' && v.trim() !== '' && !isNaN(+v) ? +v : v);
-  for (const q of nya) {
+  for (const q of nya.filter((w) => !FLYTT_1217.has(w.id))) {
     if (q.svarstyp !== 'alternativ') {
       const krock = omr.filter((w) => w.id !== q.id && w.svarstyp !== 'alternativ' && norm(w.rättSvar) === norm(q.rättSvar));
       assert.deepEqual(krock.map((w) => w.id), [], q.id);
