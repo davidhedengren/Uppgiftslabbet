@@ -76,14 +76,14 @@ test('differenskvoter och avlästa lutningar stämmer', () => {
   assert.deepEqual(Q('2.1844').rättSvar.map((v) => Math.round(v * 10) / 10), [8.6, 7.8]);
   assert.equal(Q('2.1845').rättSvar, 1 - 4 + 3);
   nara(Q('2.1846').rättSvar, d((x) => 5000 + 30 * x + 0.02 * x * x, 400), 1e-4);
-  nara(Q('2.1847').rättSvar, d((t) => 2000 * Math.exp(0.03 * t), 10), 1e-4);
+  nara(Q('2.1847').rättSvar, d((t) => 2000 * 1.03 ** t, 10), 1e-4); /* 2026-12-17: inget e före talet_e (tools/mato1-kap2-forkunskaper-2026-12-17.py) */
   assert.equal(Q('2.1837').svarstyp, 'alternativ');
 });
 
 test('nivå 3–5 stämmer', () => {
   const h = Q('2.1848').rättSvar; nara((((2 + h) ** 3) - ((2 - h) ** 3)) / (2 * h), 12.01, 1e-9);
   nara(d((x) => x * 0.8 ** x, Q('2.1849').rättSvar), 0, 1e-6);
-  const f = (x) => Math.exp(0.25 * x); nara(Q('2.1850').rättSvar, 2 - f(2) / d(f, 2), 1e-6);
+  const f = (x) => 1.5 ** x; nara(Q('2.1850').rättSvar, 2 - f(2) / d(f, 2), 1e-6); /* 2026-12-17: inget e före talet_e (tools/mato1-kap2-forkunskaper-2026-12-17.py) */
   for (const x of Q('2.1851').rättSvar) nara(d((t) => t ** 3 - 2 * t, x), 4, 1e-5);
   nara(Q('2.1852').rättSvar, 400 + (384 - 412) / 2 * 0.5);
   const [a, b] = Q('2.1853').rättSvar; assert.equal(2 * a + b, 7); assert.equal(6 * a + b, 15);

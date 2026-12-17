@@ -810,7 +810,7 @@ test('Ma3c numerisk_derivering: 2.1300–2.1307 räknas om med symmetrisk differ
   near(q1('2.1303').rättSvar, (2.1 ** 3 - 1.9 ** 3) / 0.2, 1e-9, '2.1303');
   near(q1('2.1304').rättSvar, 3 * Math.log(1.2) * 1.2 ** 4, 1e-9, '2.1304');
   near(q1('2.1305').rättSvar, (3.1 ** 2 - 2.9 ** 2) / 0.2, 1e-9, '2.1305');
-  near(q1('2.1306').rättSvar, -10 * Math.exp(-1), 1e-9, '2.1306');
+  near(q1('2.1306').rättSvar, 50 * 0.82 ** 5 * Math.log(0.82), 1e-9, '2.1306'); /* 2026-12-17: inget e före talet_e (tools/mato1-kap2-forkunskaper-2026-12-17.py) */
   assert.ok(q1('2.1307').alternativ.find((a) => a.ratt).txt.includes('-0{,}75'));
   assert.equal(q1('2.1304').geogebra, true);
   assert.equal(q1('2.1306').geogebra, true);

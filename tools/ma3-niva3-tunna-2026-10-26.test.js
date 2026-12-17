@@ -167,7 +167,7 @@ test('kap 2 omgång 3: svaren räknas om',()=>{
   const f=x=>12*Math.exp(-0.25*x);nara(d(f,2)/f(2),get('2.1275').rättSvar[1],'2.1275');assert.equal(get('2.1275').rättSvar[0],f(0));
   nara(get('2.1276').rättSvar,0.12*40,'2.1276');
   inom(get('2.1277'),0,(38.44-33.64)/0.2);
-  const u=get('2.1278');inom(u,0,Math.log(3));inom(u,1,3-3*Math.log(3));
+  const u=get('2.1278');/* 2026-12-17: inget e före talet_e (tools/mato1-kap2-forkunskaper-2026-12-17.py) */const x0=Math.log(3/Math.log(2))/Math.log(2);inom(u,0,x0);inom(u,1,2**x0-3*x0);
   nara(d(x=>x*x+3*x,2),get('2.1279').rättSvar,'2.1279');
   assert.equal(get('2.1280').rättSvar,'1/6');nara(d(Math.sqrt,9),1/6,'2.1280');
   const g=x=>2*x**3+3*x*x-12*x,[a1,b1]=get('2.1281').rättSvar;nara(d(g,a1),0,'2.1281');nara(d(g,b1),0,'2.1281');assert.ok(d(g,(a1+b1)/2)<0);

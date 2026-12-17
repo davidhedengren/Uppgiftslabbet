@@ -1,7 +1,7 @@
 'use strict';
 /* Ma3c: uppgifterna använder bara det som eleverna redan har gått igenom (användarbeslut 2026-12-17).
    Talet e kommer i talet_e, naturliga logaritmer i naturliga_logaritmer, derivata i kapitel 2 och vänster- och
-   högergränsvärden i deriverbarhet. tools/mato1-kap1-forkunskaper-2026-12-17.py, agent/MA3C_FORKUNSKAPER_2026-12-17.md. */
+   högergränsvärden i deriverbarhet. tools/mato1-kap1-forkunskaper-2026-12-17.py, tools/mato1-kap2-forkunskaper-2026-12-17.py, agent/MA3C_FORKUNSKAPER_2026-12-17.md. */
 const { test } = require('node:test'), assert = require('node:assert/strict'), fs = require('fs'), vm = require('vm'), path = require('path');
 const c = { window: {} };
 vm.runInNewContext(fs.readFileSync(path.join(__dirname, '..', 'uppgiftermato1.js'), 'utf8'), c);
@@ -32,3 +32,31 @@ test('omskrivna lösningar har kvar sina svar', () => {
   assert.match(Q('1.261').s, /1\+3h\+h\^2/);
   const mc = Q('1.484').alternativ; assert.equal(mc.filter((a) => a.ratt).length, 1); assert.equal(mc[0].ratt, false);
 });
+
+const KAP2_FORE_EXP = ['andringskvoter', 'begreppet_derivata', 'numerisk_derivering', 'derivatans_definition', 'deriveringsregler',
+  'derivata_polynom', 'derivata_potens', 'tangenter'];
+for (const namn of ['talet e', 'ln']) {
+  test(`kapitel 2 före derivata_exponential använder inte ${namn}`, () => {
+    const traffar = B.filter((q) => KAP2_FORE_EXP.includes(q.omr) && REGLER[namn].test(synligt(q))).map((q) => q.id);
+    assert.deepEqual(traffar, []);
+  });
+}
+
+test('kort med e och ln ligger i områdena där innehållet gås igenom', () => {
+  const Q = (id) => B.find((q) => q.id === id);
+  const flytt = { '2.113': 'talet_e', '2.323': 'talet_e', '2.118': 'derivata_a_x', '2.209': 'derivata_a_x', '2.255': 'derivata_a_x', '2.1254': 'exp_tillampningar' };
+  for (const [id, omr] of Object.entries(flytt)) { assert.equal(Q(id).omr, omr, id); assert.equal(Q(id).kap, 2, id); assert.ok(Q(id).omrTidigare.length, id); }
+  assert.doesNotMatch(Q('2.323').s, /\\ln/);
+});
+
+test('omskrivna modeller i numerisk_derivering har omräknade svar', () => {
+  const Q = (id) => B.find((q) => q.id === id).rättSvar, nara = (a, b, e = 1e-9) => assert.ok(Math.abs(a - b) < e, `${a} ≠ ${b}`);
+  nara(1200 * Math.log(1.08) * 1.08 ** Q('2.321'), 150);
+  nara(Q('2.346'), 9 * Math.log(3) ** 2);
+  nara(Q('2.713'), Math.round(100 * Math.log(2 / Math.log(3)) / Math.log(3)) / 100);
+  const x0 = Math.log(3 / Math.log(2)) / Math.log(2); assert.deepEqual(Q('2.1278'), [Math.round(x0 * 100) / 100, Math.round((2 ** x0 - 3 * x0) * 100) / 100]);
+  nara(Q('2.1306'), 50 * 0.82 ** 5 * Math.log(0.82));
+  nara(Q('2.1847'), 2000 * 1.03 ** 10 * Math.log(1.03));
+  nara(Q('2.1850'), 2 - 1 / Math.log(1.5));
+});
+

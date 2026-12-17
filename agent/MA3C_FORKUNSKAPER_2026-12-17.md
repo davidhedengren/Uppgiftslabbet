@@ -36,14 +36,46 @@ Sökningen gav 36 kort i kapitel 1. Ändringarna är gjorda med `tools/mato1-kap
 - Alla 499 formler i de ändrade korten går att rendera med KaTeX. 1.261, 3.33, 1.484 och 1.1605 är renderade och genomlästa.
 - Rättningskontrollen i Kunskapsgymmet gick igenom: 5909 kort, inga fel.
 
-## Öppet: kapitel 2 före talet e
+## Kapitel 2 före derivata_exponential (klart)
+
+`tools/mato1-kap2-forkunskaper-2026-12-17.py` hanterar 17 kort.
+
+- **Sex kort flyttas oförändrade** till det område där innehållet gås igenom. Nivåerna är kvar, och `omrTidigare` sparar det gamla området.
+  - 2.113 (tangent till \(e^x\)) går till `talet_e`.
+  - 2.323 (för vilket \(a\) sammanfaller \(a^x\) med sin derivata, alltså definitionen av e) går till `talet_e`. Lösningen använder nu en glidare i stället för \(\ln a=1\), eftersom `talet_e` kommer före `naturliga_logaritmer`.
+  - 2.118, 2.209 och 2.255 (tangenter till \(2^x\), \(3^x\) och \(4^x\) med \(a^x\ln a\)) går till `derivata_a_x`.
+  - 2.1254 (två bakterieodlingar med e och ln) går till `exp_tillampningar`.
+- **Elva kort i numerisk_derivering skrivs om.** Där deriverar det digitala verktyget, så korten passar i området. Modellerna med \(e^{kx}\) får en bas \(a\), till exempel \(1200\cdot1{,}08^t\) för 8 % tillväxt per år. Lösningarna läser derivatan i verktyget eller kontrollerar med en ändringskvot i stället för med deriveringsregler och ln. Svaren är räknade på nytt med exakta värden:
+
+| Kort | Före | Efter | Svar |
+|---|---|---|---|
+| 2.321 | \(1200e^{0{,}08t}\) | \(1200\cdot1{,}08^t\) | 5,6 år → 6,3 år |
+| 2.333 | \(e^{2x/5}\) | \(1{,}5^x\) | 1,328 → 1,368 |
+| 2.363 | \(-x+e^{0{,}35x}\) | \(-x+1{,}4^x\) | största 2,51, minsta −0,27 |
+| 2.373 | \(-2x+e^{0{,}25x}\) | \(-2x+1{,}28^x\) | största 4,61, minsta −8,79 (ledtråden handlade om absolutbelopp) |
+| 2.713 | \(e^x-2x\) | \(3^x-2x\) | 0,69 → 0,55 |
+| 2.1278 | \(e^x-3x\) | \(2^x-3x\) | (1,10; −0,30) → (2,11; −2,01) |
+| 2.1306 | \(50e^{-0{,}2t}\) | \(50\cdot0{,}82^t\) | −3,68 (oförändrat) |
+| 2.1847 | \(2000e^{0{,}03t}\) | \(2000\cdot1{,}03^t\) | 81 → 79 |
+| 2.1850 | \(e^{0{,}25x}\) | \(1{,}5^x\) | −2 → −0,47 |
+| 2.332 och 2.346 | \(3^x\) | samma | verktygets utskrift med ln är borttagen |
+
+`mato1-forkunskaper-2026-12-17` kontrollerar nu också kapitel 2 fram till `derivata_exponential`, flyttarna och de nya svaren. Sex äldre tester räknade om e-modellerna eller låste området för 2.1254. De räknar nu med de nya modellerna:
+- `felrapporter-2026-10-16-1919` och `felrapporter-2026-10-17`
+- `ma3-derivatabegrepp-c-2026-10-25`
+- `ma3-niva3-tunna-2026-10-26`
+- `ma3-numerisk-derivering-2-2026-12-10`
+- `mangdtraning-omraden-2026-12-04`
+
+Alla 156 testfiler ger samma resultat som innan. `ma3-polynomekvationer-2026-12-07` tar två minuter och når sviterns tidsgräns. Körd ensam går den igenom (4 av 4).
+
+Rättningskontrollen gick igenom: 5909 kort, inga fel. 2.363, 2.1278, 2.1850 och 2.321 är renderade och genomlästa.
+
+## Öppet
 
 | Område | Kort med e | Kort med ln |
 |---|---|---|
 | `derivata_exponential` (före `talet_e`) | 41 | 1 |
-| `numerisk_derivering` | 9 | 4 |
-| `begreppet_derivata` | 1 (2.1254) | 1 (2.1254) |
-| `tangenter` | 1 (2.113) | 3, där lösningen skriver \(a^x\ln a\) |
-| `talet_e` (före `naturliga_logaritmer`) | – | 8, där lösningen skriver \(D(a^x)=a^x\ln a\) |
+| `talet_e` (före `naturliga_logaritmer`) | – | 8, där lösningen skriver \(D(a^x)=a^x\ln a\). Formeln hör till `derivata_a_x`, som kommer efter `naturliga_logaritmer`. |
 
-`derivata_exponential` är det stora området. Där behöver användaren avgöra om området ska handla om \(a^x\) (som i läroboken, där talet e kommer efteråt) eller om ordningen ska ändras.
+Användaren behöver avgöra om `derivata_exponential` ska handla om \(a^x\), som i läroboken där talet e kommer efteråt, eller om ordningen ska ändras.
