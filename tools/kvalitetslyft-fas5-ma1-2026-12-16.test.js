@@ -188,3 +188,34 @@ test('amortering: inga mallfacit eller kloner, och rättningen godtar inte butik
   // 3.99: inget decimalkomma utan klamrar i formlerna.
   assert.doesNotMatch(id('3.99').s, /2\\,738,55/);
 });
+
+test('genomsnittlig_forandring: inga mallfacit, egna sammanhang, exakta svar och samma inledning i 3.38', () => {
+  const omr = bank.filter(q => q.omr === 'genomsnittlig_forandring');
+  for (const k of omr.flatMap(q => [q, ...(q.spelDelar || [])])) {
+    assert.doesNotMatch(k.s || '', /Genomsnittlig förändringsfaktor: |Steg 1:|Modell: Vid samma|Metod: Om förändringsfaktorn/);
+  }
+  // Inga kloner som börjar med ”Ett värde …”.
+  assert.equal(omr.filter(q => /^\s*Ett värde/.test(text(q.t))).length, 0);
+  // Dubbletterna har fått nya tal.
+  assert.notEqual(text(id('3.106').t).match(/\d+ till \d+/)[0], text(id('3.498').t).match(/\d+ till \d+/)[0]);
+  nara(id('3.498').rättSvar, 1.2);
+  nara(id('3.499').rättSvar, 15);
+  nara(id('3.401').rättSvar, 30);
+  nara(id('3.501').rättSvar, 3);
+  nara(id('3.544').rättSvar, (Math.sqrt(1.6 * 0.6) - 1) * 100);
+  // Exakta svar med talformat och %, så att korrekt avrundade svar godtas.
+  nara(id('3.503').rättSvar, (1.3 ** 0.2 - 1) * 100);
+  nara(id('3.509').rättSvar, (1.05 ** 4 - 1) * 100);
+  nara(id('3.612').rättSvar, ((31 / 26) ** (1 / 6) - 1) * 100);
+  for (const x of ['3.503', '3.508', '3.511', '3.605', '3.610']) {
+    assert.equal(id(x).svarFormat, 'numeriskt', x);
+    assert.equal(id(x).svarEnhet, '%', x);
+  }
+  // 3.38: båda delkorten börjar med samma inledning, och b får priset från a bara i delkortet.
+  const intro = id('3.38').spelDelar[0].t.split('</p>')[0];
+  for (const d of id('3.38').spelDelar) assert.ok(d.t.startsWith(intro), '3.38' + d.etikett);
+  assert.match(text(id('3.38').spelDelar[1].t), /Bostaden kostar 550 000 kr/);
+  assert.doesNotMatch(text(id('3.38').t), /550 000/);
+  // 3.135 b säger i Kunskapsgymmet att minskningen ska anges.
+  assert.match(id('3.135').spelDelar[1].kgInstruktion, /minskar/);
+});

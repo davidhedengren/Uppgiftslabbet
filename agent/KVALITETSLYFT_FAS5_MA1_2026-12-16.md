@@ -243,3 +243,37 @@ Kontroller:
 Leveransen går nu via ett skript med `set -e` (scratchpad `leverera.sh`), eftersom en konflikt vid `stash pop`
 förra gången stoppade committen i Uppgiftslabbet men inte synken till Kunskapsgymmet. Banken i Kunskapsgymmet var
 ändå identisk med den som sedan committades.
+
+## Genomsnittlig förändring (2026-12-17)
+
+Skript: `tools/bygg-fas5-ma1-genomsnittlig-forandring-2026-12-16.py`, alla 57 uppgifter.
+
+Brister och åtgärder:
+- Mallfacit: ”Genomsnittlig förändringsfaktor: \(q^n=\frac{\text{slutvärde}}{\text{startvärde}}\)” som rubrik i 13
+  uppgifter, ”Modell: …”/”Metod: …” (3.401, 3.402, 3.408, 3.409), ”Steg 1:” (3.62, 3.133, 3.135, 3.136, 3.139, 3.201)
+  och facit utan rubriker (3.499–3.508, 3.601–3.612). Nu rubriker som säger vad steget gör (”Båten är värd 64 % av
+  priset”, ”Fyra lika stora årsfaktorer: \(q^4=0{,}64\)”). 3.137 hade facitdelar som låg utanför sina delar.
+- Klonerna som började med ”Ett värde ökar/minskar …” och andra uppgifter utan sammanhang har nu egna: tranor, hyrcyklar, husvagn, laddstolpar,
+  julmarknad, bävrar, fond, tavla, idrottsförening, simhall, mobiltelefon, postterminal, lokaltidning, utsläpp,
+  telefonabonnemang, villapriser, mjölkkor, fritidshus, kaffe, moped, omsättning, skola, ort, hyra, lön, biograf,
+  klätterklubb, bensinstationer, matsvinn, aktiefond och färjelinje. Bilarna i 3.134 och 3.138 blev traktor och segelbåt.
+- Dubbletter med nya tal: 3.106/3.498 (200 → 242 båda; nu 3.498 400 → 576), 3.131/3.499 (500 → 405; nu 3.499 15 %),
+  3.402/3.501 (faktorn 0,64; nu 3.501 3 %) och 3.137/3.544 (+50 % och −50 % båda; nu 3.544 +60 % och −40 %, Max säger
+  10 % per år). 3.130, 3.132 och 3.401 fick också nya tal (8 %, 4 % och 30 %) för variationens skull.
+  `ma1-omgang-b-trad-2026-10-24.test.js` kräver olika svar för 3.600–3.612, så 3.401 och 3.501 fick inte 25 och 5.
+- rättSvar var avrundat (3.133, 3.409, 3.503–3.511, 3.605, 3.607, 3.610, 3.612, 3.137 b) eller text (”1.10”, ”10”).
+  Nu exakta värden. Formatet `procent` godtar inte korrekt avrundade svar mot ett exakt värde, så uppgifter med
+  irrationella svar har talformat och enheten % (som 3.07), och de med exakta heltal har `procent`.
+- 3.38: delkort b hade en egen inledning. Nu börjar båda med samma inledning, och b får priset 550 000 kr i sin fråga.
+  Uppgiften på papper avslöjar inte a.
+- 3.135 b frågade efter ”förändringen” men godtog bara 20 för en minskning; delkortets kgInstruktion säger nu att
+  minskningen anges. 3.137 a har kgInstruktion om att en minskning skrivs som ett negativt tal.
+- 3.411 och 3.201 har nya alternativtexter för sammanhanget (matsvinn, sparfonder); ordningen och rätt svar oförändrade.
+- 3.133 och 3.139 löses grafiskt i GeoGebra; 3.139 förklarar varför det blir två lösningar (toppen 1,04976 vid p = 20).
+
+Kontroller:
+- `kg-sjalvrattning-kontroll.cjs` på alla 57 uppgifter med godkända och underkända svar: 0 fel. Kända eftergivenheter i
+  Kunskapsgymmet: ”10” godtas i 3.65 (8,447 avrundat till tiotal), och ”−2” godtas inte i 3.544 men ”−2,0” gör det.
+- Mobil och dator med lösning för alla 64 kort: inga för breda rader. Genomlästa skärmbilder: 3.38b och 3.139. Där bröts
+  ”4 %” över två rader, och nu står ett hårt mellanslag mellan 4 och %.
+- Validatorn: inga fynd i området, INFO i Ma1 183 → 174. Tester som läser Ma1-banken: samma resultat före och efter.
