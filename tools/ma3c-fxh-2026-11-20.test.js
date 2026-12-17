@@ -1,5 +1,6 @@
 'use strict';
 // Ma3c Funktioner: rutinuppgifter "förenkla f(x+h) − f(x)", 1.1129–1.1144 (2026-11-20).
+// Sedan 2026-12-17 frågar 1.1134, 1.1138, 1.1139 och 1.1144 efter ändringskvoten, som 1.1143 (drillserien varierad).
 const { test } = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
@@ -12,10 +13,10 @@ const Q = IDS.map((id) => bank.find((q) => q.id === id));
 // Oberoende kontroll: utvärdera svaret och f(X+h) − f(X) i några punkter.
 const F = {
   '1.1129': [(x) => 4 * x + 1], '1.1130': [(t) => 7 - 2 * t], '1.1131': [(x) => x * x], '1.1132': [(x) => 3 * x * x],
-  '1.1133': [(x) => 2 * x * x + 3 * x], '1.1134': [(x) => x * x - 5 * x], '1.1135': [(x) => x * x + 4 * x + 7],
-  '1.1136': [(t) => 5 * t * t - t], '1.1137': [(x) => 6 - x * x], '1.1138': [(x) => -x * x + 6 * x],
-  '1.1139': [(x) => -3 * x * x + 2 * x - 1], '1.1140': [(x) => 0.5 * x * x + 2 * x], '1.1141': [(x) => x * x + 3 * x, 2],
-  '1.1142': [(x) => 2 * x * x - x + 4], '1.1143': [(x) => 4 * x * x - 3 * x, null, true], '1.1144': [(x) => x * x - 2 * x + 5],
+  '1.1133': [(x) => 2 * x * x + 3 * x], '1.1134': [(x) => x * x - 5 * x, null, true], '1.1135': [(x) => x * x + 4 * x + 7],
+  '1.1136': [(t) => 5 * t * t - t], '1.1137': [(x) => 6 - x * x], '1.1138': [(x) => -x * x + 6 * x, null, true],
+  '1.1139': [(x) => -3 * x * x + 2 * x - 1, null, true], '1.1140': [(x) => 0.5 * x * x + 2 * x], '1.1141': [(x) => x * x + 3 * x, 2],
+  '1.1142': [(x) => 2 * x * x - x + 4], '1.1143': [(x) => 4 * x * x - 3 * x, null, true], '1.1144': [(x) => x * x - 2 * x + 5, null, true],
 };
 const varde = (uttr, vars) => {
   let e = uttr.replace(/\^2/g, '**2');

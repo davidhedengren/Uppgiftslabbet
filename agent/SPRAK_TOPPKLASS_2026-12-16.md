@@ -114,3 +114,7 @@ Byggskript `tools/bygg-ma3-mallkloner-2026-12-16.py` (byter objekten textuellt, 
   Borttagna dubbletter: 3.03 (= 1.29) och 1.488 (= 1.09 utan förklaringsdelen).
 - 1.44 (tabell) och 1.136 (algebraiskt) står kvar: samma gränsvärde men olika representation och metod.
 - Renderat och läst: fråga, figur, facit och ledtrådar för 1.1073, 1.1075 och 1.103.
+
+## 2026-12-17: Ma3c-dubbletterna genomförda
+
+Lärarens svar på [granskningslistan](../granskning/2026-12-16/fas5/ma3c-dubbletter.md): ”kör dina förslag”. Skripten ligger i `tools/sprak/omskr/` (`mato1_flytt_andraderivatan.py`, `mato1_dubbletter_*.py`, `mato1_drill_*.py`) och byter hela kort med `tools/sprak/kortbyte.py`, eftersom facit, svar och ledtråd ändras tillsammans med texten. Varje nytt svar räknas om med sympy i skriptet. Beslutskolumnen fylls i av `tools/sprak/fyll-dubblettbeslut.py`.
