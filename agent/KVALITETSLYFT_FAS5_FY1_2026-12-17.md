@@ -130,4 +130,13 @@ Alla 165 kort i `arkimedes`, alla 198 kort i `gaslagen` och alla 146 kort i `var
 - `varme` (`fy1_varme_2026-12-17.py`): ”som har massan X och har temperaturen Y” har blivit ”med massan X och temperaturen Y” i 7.176, 7.182 och 7.183. I 7.223 (`fasandring`) står det nu ”65 g isbitar med temperaturen −8,0 °C”. 7.152 hade samma dusch som 7.13. Nu är det en snålspolande dusch med 9,0 liter per minut i 6 minuter, och svaret är 2,82 kr.
 - Testerna `fysik1-arkimedes` och `fysik1-varme` följer de nya värdena. Värmetestets två fel (7.144) finns också i basen.
 
-Nästa: `fasandring`, sedan kapitel 8.
+Fortsättning nedan.
+
+## Kapitel 7: fasändring (17 december, Claude Code/Opus 5.5)
+
+Alla 132 kort i `fasandring` är genomlästa. Fem kort har ändrats med `tools/sprak/omskr/fy1_fasandring_2026-12-17.py`.
+
+- I 7.133 vägde isbitarna 100 g vardera, vilket är orimligt stort. Nu väger de 20 g, och energin är 15 kJ. Svaret är fortfarande 2 hela isbitar, och facit förklarar varför det tredje inte räcker. Testet `fysik1-fasandring` följer de nya värdena.
+- ”har massan X och har Y” har blivit ”har massan X och Y” i 7.285 och, i hela banken, i 2.86, 2.334 och 2.377.
+
+Kapitel 7 är genomläst. Nästa: kapitel 8 (elektricitet).
