@@ -882,3 +882,33 @@ test('skala_likformighet: rubriker i alla facit, inga mallrubriker, rättade fel
   nara(id('7.95').rättSvar, Math.ceil((4.2 * 3.1 - 1.2 * 0.6) * 1.08 / 2.2));
   nara(id('7.26').rättSvar[2], 36, 0.5);
 });
+
+test('matning_enheter: inga mallfacit, egna ledtrådar, olika omvandlingar och exakta svar', () => {
+  const omr = bank.filter(q => q.omr === 'matning_enheter');
+  assert.equal(omr.length, 40);
+  for (const q of omr) {
+    for (const s of [q.s, ...(q.spelDelar || []).map(d => d.s || '')]) {
+      assert.ok((s.match(/<li>/g) || []).length > 0, q.id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/class="facit-rubrik"/g) || []).length, q.id);
+      assert.doesNotMatch(s, /Metod: Gör enhetsomvandlingarna|Genomför sedan beräkningen|1 kg = 1 000 g, 1 h = 60 min/, q.id);
+      assert.doesNotMatch(s, /\d c m\b|\{c\} m\^/, q.id);
+    }
+    assert.doesNotMatch(text(q.t), /Svara i (procent|minuter|hela minuter)|Avrunda till/, q.id);
+    if (q.svarFormat === 'numeriskt') assert.ok(q.svarEnhet !== undefined || q.id === '7.524', q.id);
+  }
+  const ledtradar = Array.from({ length: 12 }, (_, i) => text(id(`7.${418 + i}`).ledtrad));
+  assert.equal(new Set(ledtradar).size, 12);
+  // Olika omvandlingar i stället för samma omvandling flera gånger.
+  const lista = (x, v) => v.forEach((t, i) => nara(id(x).rättSvar[i], t));
+  lista('7.126', [3.45 * 10, 620 / 100, 2.8 / 10]); lista('7.131', [4.2 * 100, 330 / 10, 0.035 * 1000]);
+  lista('7.130', [2.5 * 100, 840 / 1000, 0.006 * 1000]);
+  nara(id('7.62').rättSvar[2], 2500 / 100); nara(id('7.127').rättSvar[0], 0.85 * 1000);
+  nara(id('7.128').rättSvar, 2.4 * 100); nara(id('7.129').rättSvar, 3.6 * 100);
+  // Exakta svar.
+  nara(id('7.123').rättSvar[0], 7500 / 0.85 / 13200 * 100); nara(id('7.123').rättSvar[1], 7500 / (0.72 * 13200));
+  nara(id('7.69').rättSvar[0], 1450 / 18); nara(id('7.523').rättSvar, 2.4 * 1.5 * 0.8 * 1000 / 16.5);
+  nara(id('7.543').rättSvar[1], 365 * 24 * 3600 / 20 / 1e6 * 45); nara(id('7.781').rättSvar, 8 * 4 * 1.4 * 1000 / 25 / 60);
+  nara(id('7.27').rättSvar[1], 180 * 25e-6 * 1350 * 1.07);
+  assert.equal(id('7.524').rättSvar, 42); assert.equal(id('7.524').tolerans, 0.5);
+  assert.equal(id('7.534').rättSvar, Math.floor(2500 / 12));
+});

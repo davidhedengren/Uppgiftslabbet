@@ -1294,3 +1294,42 @@ Kontroller:
   ändringen, utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
 
 Nästa: `matning_enheter`.
+
+## Mätning och enheter (2026-12-17, kapitel 7)
+
+Skript: `tools/bygg-fas5-ma1-matning-enheter-2026-12-17.py`. 39 av 40 uppgifter ändrade. 7.38 hade redan ett bra
+facit och lämnades orörd.
+
+- Mallfacit: delkorten i 7.14, 7.44, 7.62, 7.68 och 7.127 hade bara ”Metod: Gör enhetsomvandlingarna först …” och
+  ”Genomför sedan beräkningen …” utan uträkning. Tolv facit hade rubriken ”Enhetsbyte: 1 km = 1 000 m, 1 kg = 1 000 g,
+  1 h = 60 min …”, också där det gällde cl eller minuter. 7.418–7.429 delade en ledtråd. Nu har varje steg en rubrik
+  med det samband som används (”1 dl = 100 ml, så multiplicera med 100”), och varje kort har en egen ledtråd.
+- Trasiga formler: ”84 c m” (7.13), ”\frac{1{,}35 g}{c} m^{3}” (7.27), ”1{,}45 m^{3}” (7.69), ”7{,}5 h” (7.125).
+- Samma omvandling i flera kort, nu med andra enheter:
+
+  | Uppgift | Var samma som | Nu |
+  |---|---|---|
+  | 7.126 | 7.03 och 7.429 (m till cm, mm till m, km till m) | m till dm, mm till dm, km till mil |
+  | 7.129 | 7.14 a och 7.131 a (liter till ml) | 3,6 dl mjölk till ml |
+  | 7.131 | 7.14 (liter och ml) | dl till ml, ml till cl, m³ till liter |
+  | 7.130 a | 7.14 c (kg till g) | 2,5 hg till gram |
+  | 7.127 a | 7.62 a och 7.421 (m³ till liter) | 0,85 liter till cm³ |
+  | 7.62 c | 7.127 b (cm³ till liter) | 2 500 cm³ till dl |
+  | 7.128 | 7.124 a (m² till cm²) | m² till dm² |
+
+- Sammanhang: 7.122 (list), 7.123 (pump i ett vattenverk i stället för ”ett system”), 7.125 (pappersmaskin i stället
+  för ”material”), 7.534 (vattentank på en gård).
+- Svarsform i uppgiftstexten är borttagen i 7.69, 7.123, 7.427, 7.523, 7.524, 7.543 och 7.781–7.784. Svaren lagras
+  exakt med svarEnhet, så korrekt avrundade svar godtas. Två undantag: 7.524 (droppar per minut) lagras som 42 med
+  toleransen 0,5, så att ”41,7” godtas men inte ”40”. 7.534 (hela hinkar) är ett exakt antal.
+- Låsta värden behålls: 7.03 (`felrapporter-2026-10-12-0958`), svarEnhet i 7.123 (`fellogg-2026-11-04-0757`) och
+  7.781–7.784 (`ma1-niva3-omgang-b-2026-10-25`).
+
+Kontroller:
+- `kg-fler.cjs` på alla 40 uppgifter (75 kort, flerfältsuppgifterna fält för fält): inga verkliga fel. KG godtar mil,
+  dm, hg, cl, dm², cm³ och ml/h.
+- Mobil och dator med lösning (62 kort): inga breda rader. Genomlästa skärmbilder: 7.69 och 7.123 a.
+- Validatorn: inga fynd i området (Ma1 51 och 140).
+- Tester som läser Ma1-banken: samma resultat utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
+
+Nästa: `uppskattning_overslag`.
