@@ -645,3 +645,25 @@ test('sannolikhet_flera_steg: rubriker i varje steg, nya tal i kloner och egna l
   assert.ok(Math.abs(id('5.169').rättSvar - 41.1161) < 1e-3);
   assert.match(id('5.05').spelDelar[0].s, /7:\\ 8,\\ 9,\\ 11,\\ 14/);
 });
+
+test('risk_sakerhet: rubriker i varje steg, nya tal i kloner, egna ledtrådar och procent med enheten %', () => {
+  const omr = bank.filter(q => q.omr === 'risk_sakerhet');
+  assert.equal(omr.length, 46);
+  for (const q of omr) {
+    for (const s of [q.s, ...(q.spelDelar || []).map(d => d.s || '')]) {
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/class="facit-rubrik"/g) || []).length, q.id);
+      assert.doesNotMatch(s, /Skriv risken som ett bråk och sedan i procent|Steg 1:/, q.id);
+    }
+    if (q.id !== '5.490' && q.id !== '5.640') assert.equal(q.kgInstruktion, undefined, q.id);
+    if (q.svarFormat === 'procent') assert.equal(q.svarEnhet, '%', q.id);
+  }
+  const serier = ['5.479', '5.480', '5.481', '5.482', '5.483', '5.487', '5.488', '5.489', '5.491'];
+  assert.equal(new Set(serier.map(x => text(id(x).ledtrad))).size, serier.length);
+  assert.notEqual(text(id('5.271').t), text(id('5.479').t).replace('en viss biverkning', 'en risk'));
+  assert.equal(id('5.271').rättSvar, 0.8); assert.equal(id('5.67').rättSvar, '0.002');
+  assert.equal(id('5.488').rättSvar, 0.7); assert.equal(id('5.488').svarEnhet, 'procentenheter');
+  assert.deepEqual(id('5.40').rättSvar, [4, 18000, 'C']); assert.match(text(id('5.40').t), /solcellspark/);
+  assert.equal(id('5.570').rättSvar, '19/118'); assert.equal(id('5.570').svarFormat, 'sannolikhet');
+  assert.equal(id('5.640').svarFormat, 'vinst_forlust');
+  assert.match(id('5.68').s, /3\\cdot\\tfrac16\\cdot\\tfrac56\\cdot\\tfrac56/);
+});

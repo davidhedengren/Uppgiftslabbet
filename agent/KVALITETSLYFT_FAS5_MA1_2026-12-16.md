@@ -913,3 +913,50 @@ Kontroller:
 - Mobil och dator med lösning (55 kort): inga för breda rader. Genomläst skärmbild: 5.05 a.
 - Validatorn: inga fynd i området. INFO i Ma1 sjönk från 148 till 147.
 - Tester som läser Ma1-banken: samma resultat utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
+
+## Risk och säkerhet (2026-12-17)
+
+Skript: `tools/bygg-fas5-ma1-risk-sakerhet-2026-12-17.py`, alla 46 uppgifter i `risk_sakerhet`.
+
+Brister och åtgärder:
+- Rubriker:
+  - Tjugo facit var steglistor utan rubriker. De övriga hade samma fyra mallrubriker (”Förväntat antal …”, ”Skriv risken
+    som ett bråk och sedan i procent” …).
+  - Nu har varje steg en rubrik för uppgiften. Regeln står utskriven: förväntat antal, förväntad kostnad, båda
+    inträffar, minst en, komplementet, relativ förändring och procentenheter.
+- Kloner och samma tal:
+
+  | Uppgift | Var samma som | Nu |
+  |---|---|---|
+  | 5.271 | 5.479 (1 på 250 i procent) | inbrott i villor, 1 på 125 |
+  | 5.67 | 5.232 a (0,02 · 0,03) | en server med två strömförsörjningar, 0,05 och 0,04 |
+  | 5.635 | larmet i 5.232 | två kontroller av betalningar i en bank |
+  | 5.488 | 5.487 (2 och 3 på 1 000) | cykelolyckor, 5 och 12 på 1 000 |
+
+- Abstrakta texter fick sammanhang: 5.06 (hörlurar), 5.23 (väskor), 5.40 (solpaneler, bytet kostar 4 500 kr), 5.273
+  (kvitton), 5.483 (vaccin), 5.489 (halkolyckor) och 5.637 (skyddsnät).
+- Serierna 5.479–5.483 och 5.487–5.491 hade gemensamma ledtrådar. Nu har alla egna.
+- 5.68 visar nu varför exakt en sexa är \(3\cdot\frac16\cdot\frac56\cdot\frac56\).
+- Svarsformat:
+  - Sannolikheter som inte begärs i procent har formatet sannolikhet: 5.230, 5.570 (exakt 19/118), 5.635 och 5.639.
+  - Svar som begärs i procent har formatet procent med enheten %. Utan enheten godtog KG decimaltalet med procenttecken
+    (”0,015 %” för 1,5 %) och för stora svar (”0,5 %” för 0,005 %).
+  - Borttagna anvisningar: ”Svara i procent.”, ”Svara i decimalform.” och ”Avrunda …” i 5.570.
+  - Toleranser som godtog fel svar är nu snäva.
+- Låsta i `tools/fellogg-2026-11-02-1319.test.js`: 5.272, 5.485, 5.486 (cyklar för 12 000 kr, 360 kr) och 5.490
+  (0,0005, toleransen 0 och ”Avrunda till fyra decimaler.”). De fick bara nya facit och ledtrådar. 5.486 har kvar samma
+  cykelpris som 5.634, men frågorna är olika.
+
+Fynd i KG:s rättning (index.html, gäller alla banker, inte ändrat här):
+- Formatet sannolikhet godtar ett decimaltal med procenttecken: ”0,28 %” godtas för 0,28.
+- Formatet vinst eller förlust godtar inte svar med ordet först: ”förlust 5 kr” och ”förlorar 5 kr” underkänns, men
+  ”5 kr förlust” och ”−5” godtas. Därför står ”En förlust skrivs som ett negativt tal.” kvar i 5.640.
+- Samma fel gör att ”förlust 10 000 kr” underkänns i 5.68.
+
+Kontroller:
+- `kg-sjalvrattning-kontroll.cjs` på alla 46 uppgifter (51 kort med delkort): inga fel utom KG-fynden ovan. Grova men
+  korrekta avrundningar, som 30 % för 28 %, godtas.
+- Mobil och dator med lösning (49 kort): inga för breda rader efter att två rader i 5.68 och 5.490 delades.
+  Genomlästa skärmbilder: 5.570 och 5.40 c.
+- Validatorn: inga fynd i området.
+- Tester som läser Ma1-banken: samma resultat utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
