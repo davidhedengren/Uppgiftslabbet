@@ -16,7 +16,7 @@ test('0.992: en decimal är angiven och både 3,1 och extra precision godtas',()
  assert.match(t.s,/3\{,\}125/);assert.match(t.s,/3\{,\}1/);assert.equal(t.traningsniva,2);assert.equal(t.niva,'E');
 });
 test('6.105 och fem tryckanalogier skiljer vattenpelarens ökning från totaltrycket',()=>{
- for(const[id,want]of [['6.105',700000/(998*g)],['6.254',29460/(1000*g)],['6.305',3928/(1000*g)],['6.261',(179860-101300)/(1000*g)],['6.264',24000/(870*g)],['6.356',19640/(1000*g)]])close(fy(id).rättSvar,want);
+ for(const[id,want]of [['6.105',700000/(998*g)],['6.254',29500/(1000*g)],['6.305',3900/(1000*g)],['6.261',(179860-101300)/(1000*g)],['6.264',24000/(870*g)],['6.356',19600/(1000*g)]])close(fy(id).rättSvar,want);
  // Sedan felrapporten 2026-12-14 säger texten att ytans tryck är lufttrycket och att djupet har 700 kPa högre tryck än så.
  assert.match(fy('6.105').t,/Vid vattenytan är trycket lika med lufttrycket\. På ett visst djup är trycket 700 kPa högre än så\./);assert.doesNotMatch(fy('6.105').t,/insidan|utsidan|behållare/);assert.equal(fy('6.261').traningsniva,2);
 });

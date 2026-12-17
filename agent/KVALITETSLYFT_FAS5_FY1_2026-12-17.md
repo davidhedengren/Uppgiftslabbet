@@ -108,4 +108,15 @@ Alla 122 kort i `blandat_energi` är genomlästa. Två kort har ändrats med `to
 - 5.851 hade samma text och tal som 5.873 i `effekt`: en elbil som laddas med 11 kW i 4,0 timmar. Nu laddas bilen hemma med 7,4 kW i 5,0 timmar, och svaret är 37 kWh. Testet `fysik1-blandat-energi` följer det nya värdet.
 - I 5.105 stod det ”En hockeypuck som har massan 0,25 kg och har farten 3,2 m/s”. Nu står det ”En hockeypuck med massan 0,25 kg och farten 3,2 m/s”.
 
-Hela kapitel 5 är genomläst. Hela listan med Fy1-tester har körts mot basen före Fy1-ändringarna, och den enda skillnaden är den ospårade effektutvecklingsfilen. Nästa: kapitel 6, `tryck`, `vatsketryck`, `arkimedes` och `gaslagen`.
+Hela kapitel 5 är genomläst. Hela listan med Fy1-tester har körts mot basen före Fy1-ändringarna, och den enda skillnaden är den ospårade effektutvecklingsfilen. Fortsättning nedan.
+
+## Kapitel 6: tryck och vätsketryck (17 december, Claude Code/Opus 5.5)
+
+Alla 124 kort i `tryck` och alla 123 kort i `vatsketryck` är genomlästa. Språket var redan bra. Tio omvända mängdträningskort var däremot baklängeskonstruerade: de givna värdena hade många decimaler, till exempel 21,3585 kPa, 27,496 kPa, 17 676 Pa, 36,825 kPa och 687,4 N. Värdena var valda för att svaret skulle bli jämnt med g = 9,82. Så ser inga läroboksuppgifter ut. Nu har de givna värdena två eller tre värdesiffror, och svaret avrundas i stället. Tolerans och värdesiffror följer det nya svaret, och rättningskontrollen godtar facit.
+
+- `tryck` (`fy1_tryck_2026-12-17.py`): 6.239 (37 kPa, 200 cm²), 6.241 (20 kPa, 49 kg), 6.243 (690 N, 38 kPa).
+- `vatsketryck` (`fy1_vatsketryck_2026-12-17.py`): 6.253 (24,6 kPa), 6.254 (29,5 kPa), 6.267 (27,5 kPa), 6.268 (21,4 kPa), 6.305 (3,9 kPa), 6.306 (17,7 kPa), 6.356 (19,6 kPa).
+- Testerna `fysik1-tryck`, `fysik1-vatsketryck`, `felrapporter-2026-10-10` och `felrapporter-2026-10-11-1902` följer de nya värdena.
+- Sensorvärden som 179,86 kPa (6.261) och 219,14 kPa (6.263) står kvar. En digital tryckgivare kan visa två decimaler.
+
+Nästa: `arkimedes` och `gaslagen`.
