@@ -79,4 +79,14 @@ Regeln gäller bara massenheter (kg, g, hg, mg, ton, gram). ”En metallbit väg
 - 5.385 och 5.393 gällde ett tennisracket som var i kontakt med bollen i 30 ms och 50 ms. I verkligheten tar en sådan kontakt några millisekunder. 5.366 använder redan 5 ms. 5.385 har nu kontakttiden 5,0 ms och svaret 1080 N. I 5.393 är medelkraften nu 840 N, vilket ger kontakttiden 5,00 ms. Testet `fysik1-rorelsemangd` följer de nya talen.
 - 5.44 innehöll ”En cyklist väger tillsammans med cykeln 80 kg”. Den formen fångade språkpasset inte. 5.374 hade etiketten ”motorcykel som frikopplas”, men uppgiften handlar om en släde.
 
-Kollisioner behövde inga fler ändringar. Stegserierna med vagnar som fastnar i varandra, till exempel 5.727 och 5.728 med samma krock, står kvar. Det gör också de få korten med samma tal men olika frågor. Nästa: `rorelseenergi`, `arbete`, `effekt` och `blandat_energi`.
+Kollisioner behövde inga fler ändringar. Stegserierna med vagnar som fastnar i varandra, till exempel 5.727 och 5.728 med samma krock, står kvar. Det gör också de få korten med samma tal men olika frågor. Fortsättning nedan.
+
+## Kapitel 5: rörelseenergi (17 december, Claude Code/Opus 5.5)
+
+Alla 143 kort i `rorelseenergi` är genomlästa. Tre kort har ändrats med `tools/sprak/omskr/fy1_rorelseenergi_2026-12-17.py`. Testet `fysik1-rorelseenergi` följer de nya talen.
+
+- I 5.496 åker en skidåkare uppför en backe med friktionstalet 0,80. Det värdet är orimligt för skidor på snö. Nu är friktionstalet 0,080, och svaret har ändrats från 6,23 m/s till 9,45 m/s.
+- 5.538 hade samma rep, kraft, vinkel, sträcka och farter som 5.217, och bara massan skilde. Nu drar repet med 40,0 N i vinkeln 37,0°, och svaret är 26,4 N.
+- 5.491 hade etiketten ”hopp ner i barnpool”, men uppgiften handlar om en pålhammare.
+
+Nästa: `arbete`, `effekt` och `blandat_energi`.
