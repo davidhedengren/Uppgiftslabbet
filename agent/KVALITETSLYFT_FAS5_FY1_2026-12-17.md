@@ -60,3 +60,23 @@ De fem återstående områdena omfattar 462 kort. 56 av dem har ändrats med `to
 - Kort med samma svar i samma område har kontrollerats. Ingen dubblett hittades, bara tillfälligt lika tal.
 
 Hela kapitel 4 står nu i KLARA i toppklasstestet. Fy1-testerna har samma resultat som på `acbb8f7f`. Alla tolv fel fanns redan före ändringarna, och tre av dem kommer från det ospårade testet om effektutveckling. Rättningen är oförändrad.
+
+## Hela banken: massa i stället för ”väger” (17 december, Claude Code/Opus 5.5)
+
+I kapitel 5 (energi och rörelsemängd) stod det i nästan vartannat kort ”en kula som väger 50 g”. Det gällde 378 kort. Skriptet `tools/sprak/omskr/fy1_vager_massa_2026-12-17.py` ändrar alla Fy1-kort med en massenhet, sammanlagt 489 kort. Ändringen gäller också facit och ledtrådar.
+
+- ”en kula som väger 50 g släpps” → ”en kula med massan 50 g släpps”
+- ”en vagn som väger 2,0 kg och rullar” → ”en vagn som har massan 2,0 kg och rullar” (bisatsen fortsätter)
+- ”Bil A väger 1000 kg” → ”Bil A har massan 1000 kg”. ”väger tillsammans” → ”har tillsammans massan”
+- Mening som börjar med ”Grafen visar” eller ”Tabellen visar” → ”Figuren visar” eller ”I tabellen visas”
+
+Regeln gäller bara massenheter (kg, g, hg, mg, ton, gram). ”En metallbit väger 0,624 N i luft” i 6.469 gäller tyngd och står kvar. En sökning efter ”med massan … och har/är/rör …” hittade inga trasiga bisatser. I nio kort blev resultatet först ”Två vikter som har massan 4,00 kg och 2,00 kg”. Det heter nu ”med massorna”, och regeln finns i skriptet. Det här var ett språkpass. Kapitel 5–9 har ännu inte lästs redaktionellt område för område.
+
+## Kapitel 5: rörelsemängd och kollisioner (17 december, Claude Code/Opus 5.5)
+
+`rorelsemangd` (111 kort) och `kollisioner` (149 kort) är genomlästa efter språkpasset. Fyra kort har ändrats med `tools/sprak/omskr/fy1_rorelsemangd_2026-12-17.py`.
+
+- 5.385 och 5.393 gällde ett tennisracket som var i kontakt med bollen i 30 ms och 50 ms. I verkligheten tar en sådan kontakt några millisekunder. 5.366 använder redan 5 ms. 5.385 har nu kontakttiden 5,0 ms och svaret 1080 N. I 5.393 är medelkraften nu 840 N, vilket ger kontakttiden 5,00 ms. Testet `fysik1-rorelsemangd` följer de nya talen.
+- 5.44 innehöll ”En cyklist väger tillsammans med cykeln 80 kg”. Den formen fångade språkpasset inte. 5.374 hade etiketten ”motorcykel som frikopplas”, men uppgiften handlar om en släde.
+
+Kollisioner behövde inga fler ändringar. Stegserierna med vagnar som fastnar i varandra, till exempel 5.727 och 5.728 med samma krock, står kvar. Det gör också de få korten med samma tal men olika frågor. Nästa: `rorelseenergi`, `arbete`, `effekt` och `blandat_energi`.
