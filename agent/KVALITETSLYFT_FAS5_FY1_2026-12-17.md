@@ -139,4 +139,14 @@ Alla 132 kort i `fasandring` är genomlästa. Fem kort har ändrats med `tools/s
 - I 7.133 vägde isbitarna 100 g vardera, vilket är orimligt stort. Nu väger de 20 g, och energin är 15 kJ. Svaret är fortfarande 2 hela isbitar, och facit förklarar varför det tredje inte räcker. Testet `fysik1-fasandring` följer de nya värdena.
 - ”har massan X och har Y” har blivit ”har massan X och Y” i 7.285 och, i hela banken, i 2.86, 2.334 och 2.377.
 
-Kapitel 7 är genomläst. Nästa: kapitel 8 (elektricitet).
+Kapitel 7 är genomläst. Fortsättning nedan.
+
+## Kapitel 8 utom kopplingar (17 december, Claude Code/Opus 5.5)
+
+Alla 727 kort i `laddning`, `coulomb`, `falt`, `potential`, `strom`, `kretsar`, `seriekoppling`, `parallellkoppling` och `multimeter` är genomlästa. Språket var redan bra. Den upprepning som finns, till exempel flera kort där en elektron accelereras genom en spänning, är mängdträning på nivå 1–2 med varierade sammanhang, och den har behållits. Två kort hade orimliga spänningar för en skolkrets och har ändrats med `tools/sprak/omskr/fy1_kap8_2026-12-17.py`:
+
+- 8.580: 2,5 A genom 120 Ω gav 300 V. Nu går 0,25 A genom 48 Ω, och spänningen är 12 V.
+- 8.593: 640 mA genom 2,3 kΩ och 1,8 kΩ gav 1472 V och 1152 V. Nu är strömmen 6,40 mA, och spänningarna är 14,72 V och 11,52 V.
+- Testet `fysik1-enkla-kopplingar-2026-10-22` följer de nya talen.
+
+Nästa: `kopplingar` (256 kort), sedan kapitel 9.
