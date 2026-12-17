@@ -7,7 +7,8 @@ const c = { window: {} };
 vm.runInNewContext(fs.readFileSync(path.join(__dirname, '..', 'uppgiftermato1.js'), 'utf8'), c);
 const B = JSON.parse(JSON.stringify(c.window.BANKMATO1));
 const nya = B.filter((q) => q.tillagd === 'ma3 kontinuitet 2026-12-08');
-const Q = (id) => { const t = B.find((x) => x.id === id && x.omr === 'kontinuitet'); assert.ok(t, id); return t; };
+const FLYTT_1217 = new Set(['1.927', '1.1442', '1.1447', '1.1592', '1.1611']); // 2026-12-17: vänster- och högergränsvärden flyttade till deriverbarhet, nivå 3 (tools/mato1-kontinuitet-ensidiga-2026-12-17.py)
+const Q = (id) => { const t = B.find((x) => x.id === id && x.omr === (FLYTT_1217.has(id) ? 'deriverbarhet' : 'kontinuitet')); assert.ok(t, id); return t; };
 const lika = (id, v) => { const q = Q(id); assert.ok(Math.abs(q.rättSvar - v) <= Math.max(q.tolerans || 0, 1e-6), `${id}: ${q.rättSvar} ≠ ${v}`); };
 const gr = (f, a) => (f(a - 1e-7) + f(a + 1e-7)) / 2;
 
@@ -16,16 +17,17 @@ test('32 kort 1.1432–1.1463 med rätt metadata och nivåer', () => {
   assert.deepEqual(nya.map((q) => q.id), Array.from({ length: 32 }, (_, i) => '1.' + (1432 + i)));
   const niv = { 1: 0, 2: 0, 3: 0, 4: 0 }, fam = {};
   for (const q of nya) {
-    assert.equal(q.omr, 'kontinuitet', q.id);
-    assert.equal(q.kap, 1, q.id);
+    assert.equal(q.omr, FLYTT_1217.has(q.id) ? 'deriverbarhet' : 'kontinuitet', q.id);
+    assert.equal(q.kap, FLYTT_1217.has(q.id) ? 3 : 1, q.id);
     assert.deepEqual(q.kurs, ['1b', '1c'], q.id);
     assert.equal(q.miniräknare, false, q.id);
     niv[q.traningsniva]++;
     fam[q.familj] = (fam[q.familj] || 0) + 1;
     if (q.traningsniva === 4) { assert.equal(q.niva, 'C', q.id); assert.equal(q.poang, '0/2/0', q.id); }
   }
-  assert.deepEqual(niv, { 1: 12, 2: 11, 3: 5, 4: 4 });
-  assert.deepEqual(fam, { 'Kontinuitet och hål i grafer': 16, 'Bestämma parametrar för kontinuitet': 16 });
+  // 2026-12-17: 1.1442 (nivå 1) och 1.1447 (nivå 2) ligger på nivå 3 i deriverbarhet.
+  assert.deepEqual(niv, { 1: 11, 2: 10, 3: 7, 4: 4 });
+  assert.deepEqual(fam, { 'Kontinuitet och hål i grafer': 14, 'Bestämma parametrar för kontinuitet': 16, 'Vänster- och högergränsvärden': 2 });
 });
 
 test('facit, ledtrådar och flerval följer reglerna', () => {

@@ -53,3 +53,14 @@ test('nivå 1 i gransvarde är fortfarande ett rejält urval', () => {
   const n = (t) => GV.filter((q) => q.traningsniva === t && q.spel).length;
   assert.ok(n(1) >= 30, n(1)); assert.ok(n(2) >= 40, n(2));
 });
+
+test('korten om vänster- och högergränsvärden i kontinuitet ligger i deriverbarhet på nivå 3', () => {
+  for (const id of ['1.927', '1.1442', '1.1447', '1.1592', '1.1611']) {
+    const q = Q(id);
+    assert.equal(q.omr, 'deriverbarhet', id); assert.equal(q.kap, 3, id); assert.equal(q.familj, 'Vänster- och högergränsvärden', id);
+    assert.deepEqual([q.traningsniva, q.niva, q.poang], [3, 'C', '0/1/0'], id);
+    assert.ok(q.omrTidigare.includes('kontinuitet'), id);
+  }
+  const fraga = /vänster- och högergränsvärde|vänstergränsvärde|högergränsvärde|\\to\s*-?[\d.,{}]+\^\{?[-+]/i;
+  for (const q of B.filter((w) => w.omr === 'kontinuitet')) assert.doesNotMatch(q.t, fraga, q.id);
+});

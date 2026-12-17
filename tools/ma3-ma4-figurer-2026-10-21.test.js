@@ -37,7 +37,8 @@ test('Ma3c: extrempunktsuppgifter flyttade från deriverbarhet med bevarade gaml
   assert.ok([].concat(t.omrTidigare).includes('deriverbarhet'),id);assert.ok([].concat(t.familjTidigare).includes('Deriverbarhet'),id);}
  const kvar=m1.filter(t=>t.omr==='deriverbarhet').map(t=>t.id);
  for(const id of ['3.1143','3.1149'])assert.ok(kvar.includes(id));
- // 2026-12-17: kort med vänster- och högergränsvärden flyttade från gransvarde (tools/mato1-gransvarde-nivaer-2026-12-17.py)
- const fran_gv=id=>[].concat(q(m1,id).omrTidigare||[]).includes('gransvarde');
+ // 2026-12-17: kort med vänster- och högergränsvärden flyttade från gransvarde och kontinuitet
+ // (tools/mato1-gransvarde-nivaer-2026-12-17.py, tools/mato1-kontinuitet-ensidiga-2026-12-17.py)
+ const fran_gv=id=>[].concat(q(m1,id).omrTidigare||[]).some(o=>o==='gransvarde'||o==='kontinuitet');
  assert.ok(kvar.every(id=>id==='3.1143'||id==='3.1149'||Number(id.split('.')[1])>=1157||fran_gv(id)),kvar.join(','));
 });

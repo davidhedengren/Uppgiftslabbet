@@ -7,7 +7,8 @@ vm.runInNewContext(fs.readFileSync(path.join(__dirname, '..', 'uppgiftermato1.js
 const B = JSON.parse(JSON.stringify(c.window.BANKMATO1));
 const OMR = 'kontinuitet';
 const nya = B.filter((q) => q.tillagd === 'ma3 kontinuitet 2 2026-12-10');
-const Q = (id) => { const t = B.find((x) => x.id === id && x.omr === OMR); assert.ok(t, id); return t; };
+const FLYTT_1217 = new Set(['1.927', '1.1442', '1.1447', '1.1592', '1.1611']); // 2026-12-17: vänster- och högergränsvärden flyttade till deriverbarhet, nivå 3 (tools/mato1-kontinuitet-ensidiga-2026-12-17.py)
+const Q = (id) => { const t = B.find((x) => x.id === id && x.omr === (FLYTT_1217.has(id) ? 'deriverbarhet' : OMR)); assert.ok(t, id); return t; };
 const lim = (f, a, h = 1e-6) => (f(a - h) + f(a + h)) / 2;
 const nara = (a, b, e = 1e-5) => assert.ok(Math.abs(a - b) < e, `${a} ≠ ${b}`);
 
@@ -16,12 +17,14 @@ test('32 kort 1.1592–1.1623 med rätt metadata och nivåer', () => {
   assert.deepEqual(nya.map((q) => q.id), Array.from({ length: 32 }, (_, i) => '1.' + (1592 + i)));
   const niv = {};
   for (const q of nya) {
-    assert.equal(q.omr, OMR, q.id); assert.equal(q.kap, 1, q.id); assert.deepEqual(q.kurs, ['1b', '1c'], q.id);
+    const fl = FLYTT_1217.has(q.id);
+    assert.equal(q.omr, fl ? 'deriverbarhet' : OMR, q.id); assert.equal(q.kap, fl ? 3 : 1, q.id); assert.deepEqual(q.kurs, ['1b', '1c'], q.id);
     niv[q.traningsniva] = (niv[q.traningsniva] || 0) + 1;
     const np = { 3: ['C', '0/1/0'], 4: ['C', '0/2/0'], 5: ['A', '0/1/2'] }[q.traningsniva];
     if (np) assert.deepEqual([q.niva, q.poang], np, q.id);
   }
-  assert.deepEqual(niv, { 1: 12, 2: 10, 3: 5, 4: 3, 5: 2 });
+  // 2026-12-17: 1.1592 (nivå 1) och 1.1611 (nivå 2) ligger på nivå 3 i deriverbarhet.
+  assert.deepEqual(niv, { 1: 11, 2: 9, 3: 7, 4: 3, 5: 2 });
 });
 
 test('facit, ledtrådar och flerval följer reglerna', () => {

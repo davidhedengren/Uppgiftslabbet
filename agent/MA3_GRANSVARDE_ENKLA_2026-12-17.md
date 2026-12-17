@@ -36,6 +36,14 @@ Tabellkorten säger fortfarande att värdena närmar sig talet ”från vänster
 - Alla 154 testfiler som läser `uppgiftermato1.js` ger samma resultat som före ändringen. Nio av dem fallerade redan innan.
 - Rättningskontrollen i Kunskapsgymmet: 5909 kort, inga fel.
 
-## Öppet
+## Kontinuitet: fem kort till deriverbarhet på nivå 3
 
-Området kontinuitet (kapitel 1) har fem kort med ensidiga gränsvärden. De är inte flyttade. Användaren får avgöra om de också ska vänta till deriverbarhet.
+Användaren beslutade om korten i kontinuitet vars fråga handlar om vänster- och högergränsvärden: ”flytta dem, men lägg dem på nivå 3”. Ändringen är gjord med `tools/mato1-kontinuitet-ensidiga-2026-12-17.py`.
+
+- De fem korten är 1.927 (tabell), 1.1442 (flerval om ett hopp), 1.1447 (båda ensidiga gränsvärdena i en graf), 1.1592 och 1.1611 (ett ensidigt gränsvärde i en graf).
+- De ligger nu i deriverbarhet, familjen ”Vänster- och högergränsvärden”, på nivå 3 med niva C och poängen 0/1/0.
+- Styckvisa funktioner där en parameter ska göra funktionen kontinuerlig står kvar i kontinuitet.
+
+Efter ändringen har kontinuitet 115 kort (30 på nivå 1 och 39 på nivå 2), och deriverbarhet har 112 kort, varav 21 i familjen ”Vänster- och högergränsvärden”.
+
+Testerna `ma3-kontinuitet-2026-10-24`, `ma3-kontinuitet-2026-12-08`, `ma3-kontinuitet-2-2026-12-10` och `ma3-ma4-figurer-2026-10-21` följer beslutet, liksom Kunskapsgymmets kopior av de tre kontinuitetstesterna. `mato1-gransvarde-enkla-2026-12-17` kontrollerar dessutom att ingen fråga i kontinuitet handlar om ensidiga gränsvärden. Rättningskontrollen: 5909 kort, inga fel.
