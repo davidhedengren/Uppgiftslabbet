@@ -366,3 +366,34 @@ Kontroller:
   som är avrundat till tiotal (känd generositet), och 4.602 kräver två decimaler enligt `kgInstruktion`.
 - Mobil och dator med lösning: inga för breda rader. Genomläst skärmbild: 4.759.
 - Validatorn: inga fynd i området, INFO i Ma1 är 171. Tester som läser Ma1-banken: samma resultat före och efter.
+
+## Pythagoras sats (2026-12-17)
+
+Skript: `tools/bygg-fas5-ma1-pythagoras-2026-12-17.py`, alla 48 uppgifter.
+
+Brister och åtgärder:
+- Mallrubrikerna ”Pythagoras sats: \(c^2=a^2+b^2\)” och ”Pythagoras sats för en katet: \(a=\sqrt{c^2-b^2}\)” är
+  ersatta. Ungefär 25 facit var en enda löpande rad. Nu är alla facit steglistor, och rubriken säger vilken sida som
+  är hypotenusan och visar ekvationen med uppgiftens tal, till exempel ”Stegen är hypotenusan: \(x^2+12^2=15^2\)”
+  eller ”Diagonalen i botten: \(d^2=30^2+40^2\)”. Area, omkrets och areaskillnad har sina formler i rubriken.
+- Samma triangel i flera uppgifter. Nu nya tal och delvis nya sammanhang:
+  - 4.197 (15–20–25) och 4.73 (12–35–37). De var samma som 4.416 och 4.417.
+  - 4.79 är en drake (65–25–60) i stället för en stege 10–8–6, som 4.407.
+  - 4.120 är en sporthall (20–48–52) i stället för 9–12–15, som 4.75.
+  - 4.408 är en skolgård (21–28–35) i stället för 18–24–30, som 4.176.
+  - 4.403 har 61–11–60 i stället för samma data som 4.419.
+  - 4.404 är en parkering (9–40–41) i stället för 5–12–13, som 4.201.
+  - 4.406 är en skylt i stället för ännu en skärm.
+  - 4.203 har 14–48–50, och 4.199 prövar 16, 30 och 34 med nya alternativ.
+  - 4.75, 4.198, 4.200 och 4.204 har egna sammanhang: segel, hyllkonsol, grind och lina.
+- Exakta svar: textsvar som ”9” och ”18.4” och avrundade facitvärden (4.76, 4.118, 4.165, 4.207, 4.208, 4.418,
+  4.420, 4.574) är nu exakta tal med `tolerans` 1e-9. Uppgifter som saknade enhet har fått `svarEnhet`.
+  4.401 b behåller 0,1 ± 0,05, eftersom KG underkände ”0,1” mot det exakta 0,134 när `kgInstruktion` säger en
+  decimal.
+- Delkorten i 4.77 och 4.183 hade samma ledtråd, som handlade om del c. Nu har varje del en egen ledtråd.
+
+Kontroller:
+- `kg-sjalvrattning-kontroll.cjs` på alla 48 uppgifter (56 kort) med godkända och underkända svar: 0 fel.
+- Mobil och dator med lösning: inga för breda rader. Genomläst skärmbild: 4.574.
+- Validator: INFO i Ma1 171 → 170. Kvar finns ”Mycket lik textmall” för 4.73/4.197 och två figurpar (4.416/4.417,
+  4.419/4.421). Tester som läser Ma1-banken ger samma resultat före och efter.

@@ -292,3 +292,24 @@ test('kvadratrotter: inga mallfacit, lagat facit i 4.552, nya tal i dubbletterna
   nara('4.600', Math.sqrt(19265)); nara('4.601', Math.sqrt(18.25)); nara('4.602', Math.sqrt(1.13 / Math.PI));
   nara('4.603', 8.5 / Math.SQRT2); nara('4.759', Math.sqrt(50 / Math.PI));
 });
+
+test('pythagoras: steglistor utan mallrubrik, nya trianglar i dubbletterna och exakta svar', () => {
+  const omr = bank.filter(q => q.omr === 'pythagoras');
+  for (const k of omr.flatMap(q => [q, ...(q.spelDelar || [])])) {
+    assert.doesNotMatch(k.s || '', /Pythagoras sats för en katet: |<p class="facit-rubrik">Pythagoras sats: \\\(c\^2=a\^2\+b\^2\\\)<\/p>/, k.id || '');
+  }
+  for (const q of omr) assert.match(q.s, /facit-steglista/, q.id);
+  // Dubbletterna har nya tal.
+  const svar = {'4.73': 37, '4.197': 25, '4.79': 60, '4.120': 52, '4.408': 35, '4.203': 48, '4.403': 330, '4.404': 40, '4.406': 52};
+  for (const [x, v] of Object.entries(svar)) assert.equal(id(x).rättSvar, v, x);
+  assert.match(text(id('4.199').t), /16 cm, 30 cm och 34 cm/);
+  assert.equal(id('4.199').alternativ.filter(a => a.ratt).length, 1);
+  // Inga svar som text och inga avrundade facitvärden.
+  for (const q of omr) if (typeof q.rättSvar === 'string') assert.ok(!/^\d+(\.\d+)?$/.test(q.rättSvar), q.id);
+  const nara = (x, v) => assert.ok(Math.abs(Number(id(x).rättSvar) - v) < 1e-9, x);
+  nara('4.76', Math.sqrt(340)); nara('4.118', Math.sqrt(3033)); nara('4.207', 7 * Math.SQRT2);
+  nara('4.208', Math.sqrt(115)); nara('4.418', Math.sqrt(65)); nara('4.420', Math.sqrt(51));
+  assert.ok(Math.abs(id('4.165').rättSvar[0] - Math.sqrt(57424)) < 1e-9);
+  // Delkorten har egna ledtrådar.
+  for (const x of ['4.77', '4.183']) assert.equal(new Set(id(x).spelDelar.map(d => d.ledtrad)).size, 3, x);
+});
