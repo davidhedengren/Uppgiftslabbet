@@ -55,13 +55,15 @@ man igenom listan för hand, uppgift för uppgift.
 - Validatorn är oförändrad. Berörda äldre tester (`fysik1-eleffekt-facit`, `fysik1-kopplingar`, fas 4-testet,
   `granska-uppgifter`, `variantnyckel`) ger samma resultat före och efter, och alla går igenom.
 
-## Enskilda fristående delar i Fy1 (förberett, väntar på lediga filer)
+## Enskilda fristående delar i Fy1 (inlagt 2026-12-17)
 
 Fortsättning på 8.5 (Claude Code, Opus 5.5). Där bara **en** del, ofta en begreppsfråga sist, inte använder
 inledningens data, ska den delen lyftas ur kedjan medan de andra fortsätter som a → b → … . Det kräver en ny
 flagga per del, `spelDelar[].kgFristaende: true`, som Kunskapsgymmets `kedjaSyskon` läser.
 
-**Inte inlagt.** Under arbetet markerade två andra sessioner precis de filer som ändringen rör: fas 2 arbetar i
+**Inlagt 2026-12-17** (schemalagd kontroll, Claude Code): fas 2 hade släppt `index.html` och ingen session hade committat i `uppgifter.js` på flera timmar. Patchen gick att lägga på oförändrad, byggskriptet gav 23 ändringar i 23 uppgifter, webbläsarkontrollen godkände alla 23 kort (kedjorna kvar, till exempel 9.111: a, b, d, e), `kg-sjalvrattning-kontroll` gav 94 kort och 0 fel, och skärmbilden av 8.139c på mobil är läst. Nytt regressionstest: `tools/fristaende-del-2026-12-16.test.js` (urvalet, ingen inledning i delarna, 8.139c och 9.56c, flaggan i `kedjaSyskon`). De 179 testerna som läser `uppgifter.js` ger samma resultat före och efter (17 faller före och efter: saknad sympy, Chrome-sökväg och äldre textkrav).
+
+Ursprunglig plan: under arbetet markerade två andra sessioner precis de filer som ändringen rör: fas 2 arbetar i
 Kunskapsgymmets `index.html` och fas 4 (Codex) i `uppgifter.js`. Därför är ändringen förberedd och provad lokalt,
 men inte committad i någon av filerna. Lägg in den när båda raderna i lägestabellen är fria:
 

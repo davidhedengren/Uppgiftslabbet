@@ -27,7 +27,7 @@ Fy1 2.52).
 | Fält | Antal | Vad det gör | Läses av |
 |---|---|---|---|
 | `kgFristaendeDelar: true` | 36 (AI-banken minimax, Fy1 8.5) | Ingen kedja: varje del är ett eget kort med sin egen `t`. Används när delarna inte bygger på varandra, eller när en del inte behöver inledningens data. | `kedjaSyskon` |
-| del `kgFristaende: true` | 0, förberett | En enskild del lyfts ur kedjan; övriga delar är fortfarande en kedja. Delens `t` har bara de data den behöver. Väntar på att fas 2 lämnar `index.html` ([logg](KVALITETSLYFT_FRISTAENDE_DELKORT_2026-12-16.md), 23 Fy1-delar). | `kedjaSyskon` (patch) |
+| del `kgFristaende: true` | 23 (Fy1, 2026-12-17) | En enskild del lyfts ur kedjan; övriga delar är fortfarande en kedja. Delens `t` har bara de data den behöver ([logg](KVALITETSLYFT_FRISTAENDE_DELKORT_2026-12-16.md), test `tools/fristaende-del-2026-12-16.test.js`). | `kedjaSyskon` |
 
 ## Text som bara Kunskapsgymmet visar
 
@@ -71,7 +71,7 @@ Det här händer utan något fält i banken, så det syns inte i uppgiften men p
 
 1. Text för papper står i `t`. Det som bara gäller skärmen hör hemma i `kgInstruktion`, en egen del-`t` eller en
    kommentar, aldrig i `t`.
-2. En del som inte behöver inledningens data: `kgFristaende` på delen (när den finns), annars hela uppgiften med
+2. En del som inte behöver inledningens data: `kgFristaende` på delen, annars hela uppgiften med
    `kgFristaendeDelar`. Inte för delar vars text visar en annan dels svar.
 3. Ett nytt fält kräver kod i Kunskapsgymmet. Det får bara läggas till när ingen annan session arbetar i
    `index.html` (se lägestabellen i [KVALITETSLYFT_2026-12-16.md](KVALITETSLYFT_2026-12-16.md)).
