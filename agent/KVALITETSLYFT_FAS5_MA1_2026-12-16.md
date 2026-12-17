@@ -1028,3 +1028,57 @@ Kontroller:
 - Mobil och dator med lösning (45 kort): inga för breda rader. Genomläst skärmbild: 5.571.
 - Validatorn: inga fynd i området.
 - Tester som läser Ma1-banken: samma resultat utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
+
+## Signifikans och felkällor (2026-12-17, kapitel 5 klart)
+
+Skript: `tools/bygg-fas5-ma1-signifikans-2026-12-17.py`. Det ändrar 79 av de 85 uppgifterna i `signifikans`. 5.672–5.677
+hade redan rubriker och genomtänkta facit och lämnas orörda.
+
+Brister och åtgärder:
+- Rubriker:
+  - De flesta facit var en eller två meningar utan rubrik, och sex började med ”Steg 1:”.
+  - Nu har varje steg en rubrik: vilken felkälla det är och åt vilket håll resultatet blir fel, vad signifikansen
+    säger och inte säger (”Signifikant betyder inte stor”), eller hur osäkerhetsintervallet räknas
+    (”Osäkerhetsintervall: resultatet ± felmarginalen”).
+- Kloner:
+
+  | Uppgift | Var samma som | Nu |
+  |---|---|---|
+  | 5.117, 5.175 | 5.531 (en våg som visar för mycket) | löparklocka som mäter 3 % för kort, slitet måttband |
+  | 5.530, 5.111, 5.174 | skolmaten i 5.176 | gymmets öppettider, bibliotekets söndagsöppet, lokaltidningens webbenkät |
+  | 5.182, 5.63 | kollektivtrafiken i 5.535 | ett nytt badhus, stadsbiblioteket |
+  | 5.112 | nätomröstningen i 5.115 | besöksräkning på en julmarknad |
+  | 5.180, 5.533 | bortfallet i 5.64 | idrottsförening, kundundersökning per telefon |
+  | 5.61, 5.206 | 20 mot 2 000 deltagare i 5.11 | sömnmedel, bageriets två provveckor |
+  | 5.207, 5.212, 5.548 | 5.27 (signifikant är inte stort) | webbshop, tandkräm, frukost och provresultat |
+  | 5.282 | 5.553 (halverad felmarginal) | 400 personer och ±5, hur många för ±2,5 (1 600) |
+  | 5.550 | 5.549 (34 % ± 2,5) | 62 % ± 4, högsta värdet 66 % |
+
+  `stickprov-standardavvikelse.test.js` kräver ”invånarna” i 5.182 och 5.535. Det står kvar.
+- Ledtrådar: serierna 5.530–5.542, 5.543–5.548 och 5.549–5.555 hade var sin gemensam ledtråd. Nu har alla egna.
+- 5.211: kommentaren till ”Falskt” beskrev signifikans som ”hur troligt det är att skillnaden bara beror på slumpen”.
+  Det är en vanlig feltolkning. Nu står det att skillnaden är svår att förklara med enbart slumpvariation.
+- Svarsfält:
+  - 5.549 och 5.550 har svarEnhet ”%”.
+  - 5.551, 5.552 och 5.554 har ”procentenheter”.
+  - 5.553 har ”gånger”.
+  - 5.282 har ”personer” och ett toleransfält.
+- Mobilvy:
+  - 5.11: tabellen hade fyra kolumner och bröt ”Grupp” och ”Studie” mitt i ordet. Nu har den tre kolumner (Studie X,
+    Studie Y).
+  - Ny text har hårt mellanslag före %, så att ”60 %” inte bryts.
+- Låsta värden behålls:
+  - 5.90: nollhypotesen och p-värdet.
+  - 5.97: Falskt och Sant.
+  - 5.554: 1,5 och ledtråden om roten.
+  - 5.531 och 5.539: flervalskort.
+
+Kontroller:
+- `kg-fler.cjs` på 17 uppgifter med svarsfält eller nya alternativ (19 kort): 0 fel. ”1600 st” underkänns i 5.282,
+  eftersom enheten är personer.
+- Mobil och dator med lösning (80 kort): inga för breda rader. Genomlästa skärmbilder: 5.11, 5.206 och 5.282.
+- Validatorn: inga fynd i området.
+- Tester som läser Ma1-banken: samma resultat utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125). Dess delar om 5.554 och
+  5.97 går igenom.
+
+Hela kapitel 5 är klart. Nästa: kapitel 6 (`kalkylprogram`, `samhallsliv`, `programmering`).

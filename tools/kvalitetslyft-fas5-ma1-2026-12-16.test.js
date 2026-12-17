@@ -705,3 +705,31 @@ test('urvalsmetoder: rubriker i varje steg, nya sammanhang i kloner och egna led
   assert.match(text(id('5.525').t), /opinionsinstitut/); assert.match(text(id('5.529').t), /bilägare/);
   assert.deepEqual(id('5.571').rättSvar, [32, 28, 20, 50]); assert.deepEqual(id('5.571').tolerans, [0, 0, 0, 1e-9]);
 });
+
+test('signifikans: rubriker i varje steg, nya sammanhang i kloner, egna ledtrådar och riktiga felmarginaler', () => {
+  const omr = bank.filter(q => q.omr === 'signifikans');
+  assert.equal(omr.length, 85);
+  for (const q of omr) {
+    for (const s of [q.s, ...(q.spelDelar || []).map(d => d.s || '')]) {
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/class="facit-rubrik"/g) || []).length, q.id);
+      assert.doesNotMatch(s, /Steg 1:/, q.id);
+    }
+  }
+  for (const serie of [['5.530', '5.531', '5.532', '5.533', '5.534', '5.535', '5.536', '5.537', '5.538', '5.539', '5.540', '5.541', '5.542'],
+    ['5.543', '5.544', '5.545', '5.546', '5.547', '5.548'], ['5.549', '5.550', '5.551', '5.552', '5.553', '5.555']])
+    assert.equal(new Set(serie.map(x => text(id(x).ledtrad))).size, serie.length);
+  assert.equal(omr.filter(q => /en våg/i.test(text(q.t))).length, 1);
+  assert.equal(omr.filter(q => /skolmat/i.test(text(q.t))).length, 1);
+  assert.equal(omr.filter(q => /kollektivtrafik/i.test(text(q.t))).length, 1);
+  assert.equal(omr.filter(q => /nätomröstning/i.test(text(q.t))).length, 1);
+  const texter = omr.map(q => text(q.t).trim());
+  assert.equal(new Set(texter).size, texter.length);
+  // Felmarginaler och kvadratrotsregeln räknas om här.
+  nara(id('5.549').rättSvar, 34 - 2.5); nara(id('5.550').rättSvar, 62 + 4); nara(id('5.551').rättSvar, 2 * 3);
+  nara(id('5.552').rättSvar, 13.6 - 12); nara(id('5.554').rättSvar, 3 / Math.sqrt(4000 / 1000));
+  nara(id('5.282').rättSvar, 400 * (5 / 2.5) ** 2); assert.equal(id('5.282').svarEnhet, 'personer');
+  for (const x of ['5.549', '5.550']) assert.equal(id(x).svarEnhet, '%');
+  for (const x of ['5.551', '5.552', '5.554']) assert.equal(id(x).svarEnhet, 'procentenheter');
+  assert.doesNotMatch(JSON.stringify(id('5.211').alternativ), /hur troligt det är/);
+  assert.match(id('5.11').t, /<th>Studie X<\/th><th>Studie Y<\/th>/);
+});
