@@ -1,28 +1,25 @@
 \pdftrailerid{}
 \documentclass[12pt,a4paper]{article}
 \usepackage[T1]{fontenc}
-\usepackage{lmodern,amsmath}
-\usepackage[margin=18mm]{geometry}
-\usepackage[table]{xcolor}
+\usepackage{amsmath,mathptmx,array}
+\usepackage[hmargin=20mm,vmargin=16mm]{geometry}
+
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
-\definecolor{ink}{HTML}{17354B}
-\definecolor{accent}{HTML}{076964}
-\newcommand{\rubrik}[1]{\par\vspace{6mm}{\Large\bfseries\color{accent}#1\quad
-  \color{accent!35}\hrulefill}\par\vspace{3mm}}
-\newcommand{\rad}[2]{{\large\noindent\makebox[60mm][l]{#1}$\displaystyle #2$\par}\vspace{4mm}}
+\newcommand{\rubrik}[1]{\par\vspace{6mm}{\bfseries\MakeUppercase{#1}}\par\vspace{3mm}}
+\newcommand{\rad}[2]{\hspace*{8mm}\makebox[54mm][l]{\textbf{#1}}$\displaystyle #2$\par\vspace{4mm}}
 \newcommand{\viktad}{w_1x_1+w_2x_2+w_3x_3+\cdots+w_nx_n+b}
 \begin{document}
-\sffamily\color{ink}
-{\Huge\bfseries Formelblad}\hfill{\large Artificiell intelligens nivå 1}\par
+{\large\bfseries Formelblad för artificiell intelligens nivå 1}\par
 \rubrik{Klassificering}
-{\setlength{\tabcolsep}{3mm}\renewcommand{\arraystretch}{1.85}
-\begin{tabular}{m{44mm}>{\centering\arraybackslash}m{56mm}>{\centering\arraybackslash}m{56mm}}
-\rowcolor{ink}
-\color{white}Klassificeringsmatris & \color{white}Förutsagt positiv & \color{white}Förutsagt negativ\\
-\cellcolor{ink!9}Verkligt positiv & \cellcolor{accent!14}\textbf{TP}\enspace Sant positiv & \textbf{FN}\enspace Falskt negativ\\
-\cellcolor{ink!9}Verkligt negativ & \textbf{FP}\enspace Falskt positiv & \cellcolor{accent!14}\textbf{TN}\enspace Sant negativ
-\end{tabular}}\par\vspace{5mm}
+{\renewcommand{\arraystretch}{1.65}
+\begin{tabular}{|c|c|>{\centering\arraybackslash}m{53mm}|>{\centering\arraybackslash}m{53mm}|}
+\cline{3-4}
+\multicolumn{2}{c|}{} & \multicolumn{2}{c|}{\textbf{Förutsagda värden}}\\\cline{3-4}
+\multicolumn{2}{c|}{} & Positiv & Negativ\\\hline
+ & Positiv & Sant positiva (SP/TP) & Falskt negativa (FN)\\\cline{2-4}
+\raisebox{11.96pt}{\textbf{Riktiga värden}} & Negativ & Falskt positiva (FP) & Sant negativa (SN)\\\hline
+\end{tabular}}\par\vspace{6mm}
 \rad{Träffsäkerhet (accuracy)}{\frac{\mathrm{TP}+\mathrm{TN}}{\mathrm{TP}+\mathrm{TN}+\mathrm{FP}+\mathrm{FN}}}
 \rad{Precision}{\frac{\mathrm{TP}}{\mathrm{TP}+\mathrm{FP}}}
 \rad{Recall}{\frac{\mathrm{TP}}{\mathrm{TP}+\mathrm{FN}}}
@@ -30,9 +27,9 @@
 \rad{Linjär modell}{\hat y=\viktad}
 \rad{Fel}{e_i=y_i-\hat y_i}
 \rad{Medelkvadratfel}{\mathrm{MSE}=\frac{e_1^2+e_2^2+\cdots+e_N^2}{N}}
-\rubrik{Aktiveringsfunktioner}
+\rubrik{Neurala nätverk}
 \rad{Viktad summa}{z=\viktad}
-\rad{Stegfunktion}{s(z)=\begin{cases}1 & \text{om } z\geq 0\\0 & \text{om } z<0\end{cases}}
+\rad{Tröskelfunktion}{s(z)=\begin{cases}1 & \text{om } z\geq 0\\0 & \text{om } z<0\end{cases}}
 \rad{ReLU}{\mathrm{ReLU}(z)=\max(0,z)}
 \rubrik{Sökning och avstånd}
 \rad{A*}{f(n)=g(n)+h(n)}
