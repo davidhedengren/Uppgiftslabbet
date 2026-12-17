@@ -245,3 +245,30 @@ test('potensregler: inga mallfacit eller trasiga formler, inga dubbletter och sy
   // Mallledtråden är borta.
   assert.equal(omr.filter(q => /Vilken potensregel passar: samma bas/.test(q.ledtrad || '')).length, 0);
 });
+
+test('potensekvationer: inga mallfacit, nya tal i klonerna och exakta svar', () => {
+  const omr = bank.filter(q => q.omr === 'potensekvationer');
+  for (const k of omr.flatMap(q => [q, ...(q.spelDelar || [])])) {
+    assert.doesNotMatch(k.s || '', /Potensekvation: \\\(x\^n=a|<strong>Metod:<\/strong> Isolera först/, k.id || '');
+    assert.doesNotMatch(k.ledtrad || '', /Isolera potensen först\. Använd sedan roten|Isolera först potensen eller faktorisera/, k.id || '');
+  }
+  // Klonerna har nya tal.
+  const svar = {'3.426': 17, '3.427': 6, '3.428': 4, '3.431': 5, '3.176': 10, '3.435': 2};
+  for (const [x, v] of Object.entries(svar)) assert.equal(id(x).rättSvar, v, x);
+  assert.match(text(id('3.415').t), /40 000 till 46 000/);
+  // Irrationella svar är exakta, så att korrekt avrundade svar godtas.
+  const nara = (x, v) => assert.ok(Math.abs(Number(id(x).rättSvar) - v) < 1e-9, x);
+  nara('3.19', Math.sqrt(50 / Math.PI)); nara('3.436', 200 ** 0.2); nara('3.437', Math.cbrt(50));
+  nara('3.415', (1.15 ** 0.125 - 1) * 100); nara('3.622', (2 ** 0.2 - 1) * 100);
+  nara('3.626', (1 - 0.5 ** 0.25) * 100); nara('3.631', (1.25 ** 0.25 - 1) * 100);
+  assert.ok(Math.abs(id('3.179').rättSvar[0] - Math.sqrt(180)) < 1e-9);
+  assert.equal(id('3.627').visaAlternativ, true);
+  assert.equal(id('3.537').geogebra, true);
+  assert.match(id('3.194').spelDelar[2].s, /\(2s\)\^3/);
+  // Kedjorna behåller den gemensamma inledningen.
+  for (const x of ['3.17', '3.52', '3.56', '3.170', '3.172']) {
+    const intro = id(x).spelDelar[0].t.split('</p>')[0];
+    assert.match(intro, /^<p>Lös ekvation(en|erna)\.$/, x);
+    for (const d of id(x).spelDelar) assert.ok(d.t.startsWith(intro), x + d.etikett);
+  }
+});

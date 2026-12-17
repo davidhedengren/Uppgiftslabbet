@@ -304,3 +304,36 @@ Kontroller:
 - `kg-sjalvrattning-kontroll.cjs` på alla 60 uppgifter (83 kort) med godkända och underkända svar: 0 fel.
 - Mobil och dator med lösning för alla 75 kort: inga för breda rader. Genomläst skärmbild: 3.01.
 - Validatorn: inga fynd i området, INFO i Ma1 174 → 172. Tester som läser Ma1-banken: samma resultat före och efter.
+
+## Potensekvationer (2026-12-17)
+
+Skript: `tools/bygg-fas5-ma1-potensekvationer-2026-12-17.py`, alla 59 uppgifter.
+
+Brister och åtgärder:
+- Mallfacit: ”Potensekvation: \(x^n=a\) ger \(x=a^{1/n}\) …” var rubrik i ungefär 20 uppgifter, och delkorten i
+  3.17, 3.52, 3.56 och 3.172 hade bara ”Metod: Isolera först potensen …” med huvuduppgiftens ledtråd. Nu har varje
+  uppgift och del egna rubriker (”Udda exponent: lösningen kan vara negativ”, ”Skriv 243 som en femtepotens”,
+  ”Kubens volym: \(s^3=343\)”) och egna ledtrådar. Rubriker för jämna och udda exponenter förklarar varför det blir
+  två lösningar eller en.
+- Mallledtråden ”Isolera potensen först. Använd sedan roten som hör till exponenten.” i 3.426–3.435 är ersatt, och
+  3.437 hade ”t.ex. 1/5 för femte potensen” på en tredjegradsekvation.
+- Kloner med nya tal: 3.426 (nu \(x^2=289\)), 3.427 (\(x^3=216\)), 3.428 (\(x^4=256\)), 3.431 (\(x^5=3\,125\)), 3.176
+  (\(x^4=10\,000\)) och 3.435 (\(2x^4=32\)). De var samma ekvationer som 3.17, 3.52, 3.56 och 3.538. 3.415 var
+  samma uppgift som 3.605 i genomsnittlig förändring och gäller nu en kommun (40 000 → 46 000 på åtta år). 3.414 och
+  3.546 handlar om en grävmaskin och en elcykel i stället för ännu fler bilar. 3.176 och 3.428 har annan frågeform,
+  så validatorns `VERY_SIMILAR_TEXT` minskade (INFO 172 → 171).
+- Exakta svar: 3.19, 3.179 a–b, 3.436, 3.437, 3.537, 3.622, 3.626 och 3.631 hade avrundade facitvärden (3.179 som
+  text). Nu exakta värden med `tolerans` 1e-9, och procentsvaren har talformat och enheten %, så korrekt avrundade
+  svar godtas. 3.19 och 3.179 har enheterna dm och cm.
+- 3.627 frågade ”Vilken ekvation …?” utan synlig lista på papper; nu `visaAlternativ`, och facit förklarar varför
+  \(3x\), \(x+3\) och 33,1 är fel.
+- 3.537 b söker exponenten och har nu en grafisk lösning i GeoGebra (`geogebra: true`) och en rimlighetskontroll.
+- 3.194 c räknade med \((2x)^3\) fast kanten heter s.
+- Hårt mellanslag före % i alla nya texter (”10 %” bröts på mobil i 3.627).
+- Kedjorna behåller sin gemensamma inledning (”Lös ekvationerna.”).
+
+Kontroller:
+- `kg-sjalvrattning-kontroll.cjs` på alla 59 uppgifter (82 kort) med godkända och underkända svar: 0 fel.
+- Mobil och dator med lösning för alla kort: inga för breda rader. Genomlästa skärmbilder: 3.627 och 3.537.
+- Validatorn: inga nya fynd i området, INFO i Ma1 172 → 171. Tester som läser Ma1-banken: samma resultat före och
+  efter (`ma1-omgang-c` kräver unika svar för 3.620–3.655, därför 289 i 3.426).
