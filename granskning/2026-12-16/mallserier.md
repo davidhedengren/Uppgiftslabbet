@@ -22,15 +22,15 @@ Behåll mängdträningen men variera vad eleven gör (beräkna baklänges, grans
 
 | Bank | Uppgifter | Användarens metod: grupper | uppgifter | Variantnyckel: grupper | uppgifter | Kortserier | kort |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Ma1 | 5320 | 22 | 75 | 25 | 87 | 106 | 507 |
+| Ma1 | 5320 | 17 | 60 | 17 | 61 | 90 | 449 |
 | Ma2 | 4793 | 1 | 3 | 1 | 4 | 47 | 195 |
-| Ma3c | 5297 | 21 | 70 | 22 | 73 | 86 | 294 |
+| Ma3c | 5297 | 22 | 73 | 23 | 76 | 76 | 258 |
 | Ma4 | 2581 | 0 | 0 | 0 | 0 | 26 | 132 |
 | Ma5 | 1784 | 7 | 21 | 7 | 21 | 28 | 93 |
-| Fy1 | 5950 | 4 | 12 | 4 | 12 | 7 | 21 |
+| Fy1 | 5950 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Fy2 | 1928 | 4 | 12 | 4 | 12 | 10 | 31 |
 | AI1 (utanför jämförelsen) | 718 | 0 | 0 | 0 | 0 | 27 | 149 |
-| **Ma1–Ma5, Fy1–Fy2** | 27653 | 59 | 193 | 63 | 209 | 310 | 1273 |
+| **Ma1–Ma5, Fy1–Fy2** | 27653 | 51 | 169 | 52 | 174 | 277 | 1158 |
 
 ## Mallserier per bank och område
 
@@ -52,17 +52,9 @@ Behåll mängdträningen men variera vad eleven gör (beräkna baklänges, grans
 | Tal i decimalform (`decimaltal_positionssystem`) | 0.1088, 0.1089, 0.1090 | 2 | Jämföra decimaltal | Skriv talen i storleksordning. Börja med det minsta. \[0{,}7\qquad0{,}07\qquad0{,}707\qquad0{,}77\] |
 | Tal i decimalform (`decimaltal_positionssystem`) | 0.1127, 0.1128, 0.1129 | 2 | Jämföra decimaltal | Vilket alternativ visar rätt storleksordning och förklaring? Börja med det minsta. Räkna inte ut värdena. \(0{,}98\cdot45\), \(45\), \(\frac{45}{0{,}98}\) |
 | Enhetsbyten (`enhetsbyten`) | 0.1118, 0.1119, 0.1120 | 2 | Enhetsbyten i tillämpningar | Jämför längderna \(0{,}4\,\text{m}\), \(8\,\text{cm}\), \(70\,\text{mm}\), \(1{,}2\,\text{dm}\) och \(5\,\text{dm}\). a) Vilken längd är längst? Skriv den i meter. b) Vilken längd är kortast? Skriv den i meter. |
-| Genomsnittlig procentuell förändring (`genomsnittlig_forandring`) | 3.498, 3.500, 3.502 | 1 | Beräkna genomsnittlig procentuell förändring | Ett värde ökar från 200 till 242 på 2 år. Bestäm den genomsnittliga årliga förändringsfaktorn. |
-| Genomsnittlig procentuell förändring (`genomsnittlig_forandring`) | 3.503, 3.504, 3.506, 3.508 | 2 | Beräkna genomsnittlig procentuell förändring | Ett värde ökade från 50 000 till 65 000 på 5 år. Hur stor var den genomsnittliga årliga ökningen i procent? |
-| Index (`index`) | 3.455, 3.456, 3.458 | 1 | Procentuell förändring av index | Ett prisindex har basåret 2010, där indexet är 100. År 2024 är indexet 118. Hur många procent har priserna ökat sedan basåret? |
 | Matematiska modeller (`jamfora_modeller`) | 2.538, 2.539, 2.540 | 1, 2 | Jämföra linjär och exponentiell tillväxt | Två sparplaner startar med 1000 kr. Plan A ökar med 50 kr per år. Plan B ökar med 8 % per år. Beräkna värdet av varje plan efter 3 år. |
 | Potensfunktioner (`potensfunktioner`) | 2.362, 2.363, 2.364, 2.365 | 2 | Skalning med potensfunktioner | En storhet beskrivs av en potensfunktion \(y=Cx^{2}\). x-värdet multipliceras med 2. Med vilken faktor multipliceras y-värdet? |
-| Procentuella förändringar och jämförelser (`procent`) | 3.547, 3.548, 3.549 | 2 | Procent i tillämpningar | En månadslön är 34 750 kr före skatt. Efter skatt betalas 25 466 kr ut. Hur många procent av lönen går till skatt? |
 | Proportionalitet (`proportionalitet_grunder`) | 0.1130, 0.1131, 0.1132 | 2 | Proportionella samband | En löneökning på 1,5 % motsvarar 300 kr. Hur många kronor skulle en ökning på 4 % av samma lön motsvara? |
-| Ränta (`ranta`) | 3.514, 3.515, 3.516 | 1 | Ränta under ett år | Du sätter in 12 000 kr på ett konto med räntan 2,5 % per år. Hur mycket ränta får du efter ett år? |
-| Ränta (`ranta`) | 3.518, 3.519, 3.520, 3.521 | 2 | Ränta på ränta | 10 000 kr sätts in på ett konto med räntan 3 % per år. Räntan läggs till kapitalet varje år. Hur mycket finns på kontot efter 5 år? |
-| Ränta (`ranta`) | 3.522, 3.523, 3.524 | 2 | Ränta på ränta | 20 000 kr sätts in till räntan 4 % per år. Hur mycket ränta har insättningen gett totalt efter 3 år? |
-| Förändringar i flera steg (`upprepade_forandringar`) | 3.486, 3.487, 3.488 | 1 | Total förändring i flera steg | Ett pris höjs först med 20 % och sänks sedan med 20 %. Med hur många procent har priset totalt minskat? |
 
 ### Ma2 (`uppgifterma2.js`)
 
@@ -74,26 +66,27 @@ Behåll mängdträningen men variera vad eleven gör (beräkna baklänges, grans
 
 | Område | Uppgifter | Nivå | Familj | Exempel |
 |---|---|---|---|---|
-| Begreppet derivata (`begreppet_derivata`) | 3.952, 3.989, 2.763 | 2 | Derivata som förändringshastighet | Temperaturen i en ugn är \(T(t)=20+4t-0{,}5t^2\) °C efter \(t\) minuter. Hur snabbt ökar temperaturen när \(t=2\)? |
 | Begreppet derivata (`begreppet_derivata`) | 3.953, 3.987, 3.1105 | 2 | Derivata som förändringshastighet | En tank töms. Vattenvolymen är \(V(t)=500-3t^2\) liter efter \(t\) minuter. Med vilken hastighet minskar volymen när \(t=4\)? |
-| Extrempunkter och terrasspunkter (`extrempunkter`) | 3.840, 3.925, 3.1056 | 2 | Teckenstudium | Funktionen \(f\) har derivatan \(f'(x)=(x+6)(x-7)\). Bestäm x-koordinaten för funktionens lokala maximipunkt. |
-| Extrempunkter och terrasspunkter (`extrempunkter`) | 3.843, 3.931, 3.975, 2.775, 3.1102 | 2 | Teckenstudium | Funktionen \(f\) har derivatan \(f'(x)=(x-5)(x-7)\). Bestäm x-koordinaten för funktionens lokala minimipunkt. |
+| Extrempunkter och terrasspunkter (`extrempunkter`) | 3.840, 3.925, 3.1056 | 2 | Teckenstudium | Funktionen \(f\) har derivatan \(f'(x)=(x+6)(x-7)\). Bestäm \(x\)-koordinaten för funktionens lokala maximipunkt. |
+| Extrempunkter och terrasspunkter (`extrempunkter`) | 3.843, 3.931, 3.975, 2.775, 3.1102 | 2 | Teckenstudium | Funktionen \(f\) har derivatan \(f'(x)=(x-5)(x-7)\). Bestäm \(x\)-koordinaten för funktionens lokala minimipunkt. |
 | Extrempunkter och terrasspunkter (`extrempunkter`) | 3.853, 3.979, 3.1112 | 2 | Teckenstudium | För en funktion \(f\) gäller \(f'(x)=(x+5)^2\). Vilken sorts punkt har grafen där \(x=-5\)? |
 | Extrempunkter och terrasspunkter (`extrempunkter`) | 3.865, 3.889, 3.981 | 3 | Teckenstudium | För en funktion \(f\) gäller \(f'(x)=(x-2)^2(x-4)\). Hur många lokala extrempunkter har \(f\)? |
 | Extrempunkter och terrasspunkter (`extrempunkter`) | 3.880, 3.970, 3.974, 3.1086 | 1 | Teckenstudium | För en funktion gäller \(f'(x)=3(x+4)\). Har \(f\) ett lokalt maximum eller ett lokalt minimum där \(x=-4\)? |
-| Extrempunkter och terrasspunkter (`extrempunkter`) | 3.924, 3.976, 2.778, 2.779 | 3 | Teckenstudium | Funktionen \(g\) har derivatan \(g'(x)=-(x+5)(x-3)\). Bestäm x-koordinaten för funktionens lokala minimipunkt. |
-| Extremvärdesproblem med modellering (`extremvarde_modellering`) | 3.868, 3.879, 3.883, 3.933, 3.935 | 2 | Rektanglar och trianglar i figurer | En rektangel har omkretsen \(40\) cm. Om ena sidan är \(x\) cm blir den andra \(20-x\) cm. Vilket x-värde ger störst area? |
+| Extrempunkter och terrasspunkter (`extrempunkter`) | 3.924, 3.976, 2.778, 2.779 | 3 | Teckenstudium | Funktionen \(g\) har derivatan \(g'(x)=-(x+5)(x-3)\). Bestäm \(x\)-koordinaten för funktionens lokala minimipunkt. |
+| Extremvärdesproblem med modellering (`extremvarde_modellering`) | 3.868, 3.879, 3.883, 3.933, 3.935 | 2 | Rektanglar och trianglar i figurer | En rektangel har omkretsen \(40\) cm. Om ena sidan är \(x\) cm blir den andra \(20-x\) cm. Vilket \(x\)-värde ger störst area? |
 | Extremvärdesproblem med modellering (`extremvarde_modellering`) | 3.885, 3.911, 3.1065 | 3 | Rektanglar och trianglar i figurer | En rektangulär hage ska byggas mot en vägg. Väggen ersätter en långsida, och 80 m stängsel räcker till de tre andra sidorna. Hur långa ska sidorna vinkelräta mot väggen vara för att arean ska bli så stor som möjligt? |
 | Geometriska summor (`geometriska_summor`) | 4.223, 4.224, 4.297 | 2 | Beräkna geometriska summor | En geometrisk summa har första termen \(a=2000\), kvoten \(k=1{,}05\) och \(n=6\) termer. Bestäm summan. |
 | Integraler – tillämpningar och problemlösning (`integral_tillampningar`) | 3.904, 3.1041, 3.1051 | 2 | Ackumulerad mängd från förändringshastighet; Sträcka och fö… | Ett flöde beskrivs av \(q(t)=t+1\) liter/minut för \(0\le t\le 2\). Hur många liter passerar under tiden? |
 | Integraler – tillämpningar och problemlösning (`integral_tillampningar`) | 3.1024, 3.1037, 3.1047 | 2 | Ackumulerad mängd från förändringshastighet; Sträcka och fö… | Ett flöde beskrivs av \(q(t)=2t+2\) liter/minut för \(0\le t\le 2\). Hur många liter passerar under tiden? |
 | Integraler – tillämpningar och problemlösning (`integral_tillampningar`) | 3.1036, 3.1095, 3.1118 | 2 | Ackumulerad mängd från förändringshastighet | Ett flöde ökar med tiden och är \(q(t)=2t+1\) liter/minut. Hur många liter passerar under de första 4 minuterna? |
 | Integraler – tillämpningar och problemlösning (`integral_tillampningar`) | 3.1040, 3.1096, 3.1107 | 2 | Ackumulerad mängd från förändringshastighet; Sträcka och fö… | En slang ger först 3 liter/minut i 5 minuter och sedan 1 liter/minut i 4 minuter. Hur många liter har runnit ut totalt? |
+| Från derivata till funktion (`primitiva`) | 3.863, 3.922, 3.997 | 2 | Bestämma primitiva funktioner; Konstanten i primitiva funkt… | Funktionen \(F\) är en primitiv funktion till \(f(x)=4x^3\) och \(F(1)=1\). Bestäm \(F(2)\). |
 | Primitiva funktioner med villkor (`primitiva_villkor`) | 3.832, 3.861, 3.1074 | 2 | Primitiv funktion genom en given punkt; Återskapa funktion … | Funktionen \(F\) är en primitiv funktion till \(f(x)=2x\) och \(F(0)=1\). Bestäm \(F(1)\). |
+| Primitiva funktioner med villkor (`primitiva_villkor`) | 3.945, 3.1010, 3.1013 | 2 | Primitiv funktion genom en given punkt | Funktionen \(F\) är en primitiv funktion till \(f(x)=9x^2\) och \(F(0)=2\). Bestäm \(F(1)\). |
 | Multiplicera och dividera rationella uttryck (`rakna_rationella`) | 1.1092, 1.1094, 1.1097, 1.1099 | 3 | Räkna med rationella uttryck | a) Förenkla \(\dfrac{x^2-9}{x+2}\cdot\dfrac{x+2}{x-3}\) b) Förenkla \(\dfrac{x^2-16}{x+1}\div\dfrac{x-4}{x+1}\) c) Skriv som ett enda bråk: \(\dfrac{2}{x-1}+\dfrac{3}{x+2}\) |
 | Multiplicera och dividera rationella uttryck (`rakna_rationella`) | 1.1093, 1.1096, 1.1098 | 3 | Räkna med rationella uttryck | a) Förenkla \(\dfrac{x^2-25}{x+1}\cdot\dfrac{x+1}{x-5}\) b) Förenkla \(\dfrac{x^2-4}{x+3}\div\dfrac{x-2}{x+3}\) c) Skriv som ett enda bråk: \(\dfrac{1}{x-2}+\dfrac{4}{x-1}\) |
-| Största och minsta värde (`storsta_minsta`) | 3.845, 3.848, 3.867 | 1 | Extremvärden och värdemängd | För funktionen \(f\) gäller att \(f(x)=-(x-18)^2+5\). Vid vilket x-värde får funktionen sitt största värde? |
-| Största och minsta värde (`storsta_minsta`) | 3.893, 3.919, 3.920 | 1, 2 | Extremvärden och värdemängd | För funktionen \(f\) gäller att \(f(x)=(x-2)^2+6\). Vid vilket x-värde får funktionen sitt minsta värde? |
+| Största och minsta värde (`storsta_minsta`) | 3.845, 3.848, 3.867 | 1 | Extremvärden och värdemängd | För funktionen \(f\) gäller att \(f(x)=-(x-18)^2+5\). Vid vilket \(x\)-värde får funktionen sitt största värde? |
+| Största och minsta värde (`storsta_minsta`) | 3.893, 3.919, 3.920 | 1, 2 | Extremvärden och värdemängd | För funktionen \(f\) gäller att \(f(x)=(x-2)^2+6\). Vid vilket \(x\)-värde får funktionen sitt minsta värde? |
 | Största och minsta värde (`storsta_minsta`) | 3.905, 3.932, 3.1053 | 1 | Extremvärden och värdemängd | För funktionen \(f\) gäller att \(f(x)=-(x-3)^2+12\). Vilket är funktionens största värde? |
 | Största och minsta värde (`storsta_minsta`) | 3.910, 3.938, 3.1075 | 3 | Extremvärden och värdemängd | Funktionen \(f(x)=-(x-6)^2+8\) används bara för \(1\le x\le4\). Bestäm funktionens största värde i intervallet. |
 
@@ -108,15 +101,6 @@ Behåll mängdträningen men variera vad eleven gör (beräkna baklänges, grans
 | Venndiagram (`venndiagram`) | 1.337, 1.349, 1.367 | 3 | Inklusion–exklusion och antal i mängder | \(\|A\|=37\), \(\|B\|=35\) och \(\|A\cap B\|=10\). Hur många element ligger i exakt en av mängderna? |
 | Venndiagram (`venndiagram`) | 1.338, 1.350, 1.368 | 4 | Inklusion–exklusion och antal i mängder | Tre grupper har storlekarna 57, 54 och 51. Parvisa snitt har storlekarna 21, 17 och 19, och 5 personer finns i alla tre. Hur många finns i minst en grupp? |
 | Venndiagram (`venndiagram`) | 1.339, 1.351, 1.369 | 4 | Inklusion–exklusion och antal i mängder | För tre mängder gäller \(\|A\|=58\), \(\|B\|=56\), \(\|C\|=44\), \(\|A\cap B\|=22\), \(\|A\cap C\|=14\), \(\|B\cap C\|=20\) och \(\|A\cup B\cup C\|=108\). Bestäm \(\|A\cap B\cap C\|\). |
-
-### Fy1 (`uppgifter.js`)
-
-| Område | Uppgifter | Nivå | Familj | Exempel |
-|---|---|---|---|---|
-| Aktivitet och halveringstid (`aktivitet`) | 9.122, 9.132, 9.255 | 1 | Halveringstid i hela steg | Hur många procent av den ursprungliga mängden radioaktiva kärnor återstår efter 3 halveringstider? |
-| Aktivitet och halveringstid (`aktivitet`) | 9.144, 9.147, 9.149 | 3 | Sönderfallslagen och datering | Ett prov innehåller två radioaktiva ämnen. Från början ger det ena aktiviteten 1000 Bq och det andra 500 Bq. Halveringstiderna är 4 respektive 10 timmar. Bestäm den totala aktiviteten efter 12 timmar. |
-| Stråldoser (`straldoser`) | 9.160, 9.172, 9.177 | 1 | Ekvivalent dos (Sv) | En vävnad får den absorberade dosen 0,23 mGy från alfastrålning. Bestäm den ekvivalenta dosen i mSv. |
-| Stråldoser (`straldoser`) | 9.169, 9.171, 9.175 | 2 | Dosrat, avstånd och strålskydd | En liten strålkälla ger 100 µSv per timme på avståndet 1 m. Dosen per timme avtar med avståndet i kvadrat. Hur stor är dosen per timme på avståndet 2,2 m? |
 
 ### Fy2 (`uppgifter2.js`)
 
@@ -135,12 +119,9 @@ Behåll inledningen när den behövs; i en kort fråga kan funktionen ofta stå 
 
 | Bank | Område | Inledning | Antal | av | Första id:n |
 |---|---|---|---:|---:|---|
-| Ma1 | Amortering och lån (`amortering`) | ett lån på # … | 23 | 50 | 3.09, 3.92, 3.93, 3.95, 3.96, 3.185, 3.202, 3.221, 3.224, 3.249, 3.52… |
 | Ma1 | Beroende händelser (`beroende_handelser`) | i en påse finns … | 21 | 62 | 5.54, 5.149, 5.246, 5.247, 5.248, 5.249, 5.251, 5.252, 5.253, 5.433, … |
 | Ma1 | Programmering (`programmering`) | vad skriver programmet ut … | 10 | 34 | 6.417, 6.418, 6.420, 6.421, 6.423, 6.430, 6.432, 6.434, 6.436, 6.439 |
-| Ma1 | Pythagoras sats (`pythagoras`) | en rätvinklig triangel har … | 15 | 48 | 4.11, 4.71, 4.73, 4.75, 4.76, 4.197, 4.198, 4.200, 4.202, 4.203, 4.20… |
-| Ma1 | Ränta (`ranta`) | # kr sätts in … | 11 | 51 | 3.80, 3.217, 3.518, 3.519, 3.520, 3.521, 3.522, 3.523, 3.524, 3.674, … |
-| Ma1 | Sinus, cosinus och tangens (`sinus_cosinus_tangens`) | i en rätvinklig triangel … | 18 | 58 | 4.14, 4.32, 4.38, 4.43, 4.46, 4.48, 4.160, 4.161, 4.171, 4.186, 4.211… |
+| Ma1 | Pythagoras sats (`pythagoras`) | en rätvinklig triangel har … | 11 | 48 | 4.11, 4.71, 4.73, 4.76, 4.197, 4.202, 4.203, 4.208, 4.403, 4.416, 4.4… |
 | Ma2 | Andragradsfunktionens graf (`andragradsfunktion_graf`) | figuren visar grafen till … | 28 | 69 | 2.310, 2.734, 2.1390, 2.1391, 2.1392, 2.1393, 2.1394, 2.1395, 2.1396,… |
 | Ma2 | Andragradsfunktionens graf (`andragradsfunktion_graf`) | grafen visar en andragradsfunktion … | 17 | 69 | 2.06, 2.86, 2.107, 2.140, 2.144, 2.145, 2.244, 2.273, 2.305, 2.307, 2… |
 | Ma2 | Från graf till formel (`fran_graf_till_formel`) | figuren visar grafen till … | 16 | 69 | 2.736, 2.1049, 2.1050, 2.1060, 2.1422, 2.1425, 2.1427, 2.1429, 2.1431… |
@@ -150,16 +131,18 @@ Behåll inledningen när den behövs; i en kort fråga kan funktionen ofta stå 
 | Ma2 | Potensfunktioner (`potensfunktioner`) | för funktionen § gäller … | 14 | 69 | 2.352, 2.464, 2.553, 2.573, 2.595, 2.1174, 2.1175, 2.1176, 2.1710, 2.… |
 | Ma2 | Samband mellan rötter och koefficienter (`samband_roter_koefficienter`) | ekvationen § har rötterna … | 14 | 68 | 2.33, 2.489, 2.719, 2.756, 2.797, 2.1361, 2.1367, 2.1370, 2.1377, 2.1… |
 | Ma2 | Samband mellan rötter och koefficienter (`samband_roter_koefficienter`) | ekvationen § har två … | 15 | 68 | 2.22, 2.63, 2.75, 2.104, 2.114, 2.272, 2.492, 2.794, 2.795, 2.1030, 2… |
-| Ma3c | Andraderivatan och funktionens graf (`andraderivatan`) | figuren visar grafen till … | 26 | 83 | 2.85, 2.90, 2.95, 2.100, 2.105, 2.110, 2.115, 2.120, 2.266, 2.268, 2.… |
-| Ma3c | Mer om derivatan av polynomfunktioner (`derivata_polynom`) | för funktionen § gäller … | 60 | 123 | 2.50, 2.65, 2.106, 2.307, 2.513, 2.514, 2.515, 2.516, 2.517, 2.554, 2… |
-| Ma3c | Vad säger derivatan om funktionens graf? (`derivatan_och_grafen`) | figuren visar grafen till … | 27 | 99 | 2.125, 2.267, 3.31, 3.237, 3.336, 3.363, 3.553, 3.554, 3.786, 2.610, … |
+| Ma3c | Andraderivatan och funktionens graf (`andraderivatan`) | figuren visar grafen till … | 27 | 83 | 2.85, 2.90, 2.95, 2.100, 2.175, 2.180, 2.266, 2.268, 2.273, 2.374, 2.… |
+| Ma3c | Mer om derivatan av polynomfunktioner (`derivata_polynom`) | för funktionen § gäller … | 65 | 123 | 2.50, 2.65, 2.106, 2.187, 2.188, 2.197, 2.237, 2.307, 2.513, 2.514, 2… |
+| Ma3c | Vad säger derivatan om funktionens graf? (`derivatan_och_grafen`) | figuren visar grafen till … | 42 | 99 | 2.125, 2.165, 2.170, 2.267, 2.279, 3.31, 3.233, 3.237, 3.336, 3.363, … |
 | Ma3c | Derivatans definition (`derivatans_definition`) | för funktionen § gäller … | 29 | 101 | 2.1126, 2.1146, 2.1349, 2.1350, 2.1352, 2.1354, 2.1358, 2.1359, 2.136… |
-| Ma3c | Deriverbarhet (`deriverbarhet`) | för funktionen § gäller … | 38 | 91 | 3.1161, 3.1162, 3.1163, 3.1192, 3.1211, 3.1212, 3.1213, 3.1269, 3.127… |
-| Ma3c | Kontinuerliga funktioner (`kontinuitet`) | för funktionen § gäller … | 33 | 120 | 1.59, 1.64, 1.260, 1.263, 1.278, 1.416, 3.09, 3.39, 1.482, 1.484, 1.5… |
+| Ma3c | Deriverbarhet (`deriverbarhet`) | för funktionen § gäller … | 39 | 91 | 3.1161, 3.1162, 3.1163, 3.1192, 3.1211, 3.1212, 3.1213, 3.1269, 3.127… |
+| Ma3c | Funktioner (`funktioner`) | för funktionen § gäller … | 31 | 117 | 1.02, 1.12, 1.17, 1.22, 1.165, 1.167, 1.169, 1.173, 1.177, 1.231, 1.2… |
+| Ma3c | Kontinuerliga funktioner (`kontinuitet`) | för funktionen § gäller … | 31 | 120 | 1.59, 1.64, 1.260, 1.263, 1.278, 3.09, 3.39, 1.482, 1.484, 1.504, 1.5… |
 | Ma3c | Polynom (`polynom`) | för polynomet § gäller … | 21 | 82 | 1.284, 1.531, 1.990, 1.1018, 1.1019, 1.1020, 1.1021, 1.1022, 1.1023, … |
 | Ma3c | Polynomfunktioner (`polynomfunktioner`) | för funktionen § gäller … | 19 | 84 | 1.57, 1.62, 1.67, 1.82, 1.92, 1.171, 1.486, 1.493, 1.1056, 1.1057, 1.… |
 | Ma3c | Sinussatsen (`sinussatsen`) | i en triangel är … | 21 | 81 | 4.72, 4.310, 4.493, 4.494, 4.538, 4.542, 4.544, 4.546, 4.733, 4.735, … |
 | Ma3c | Talet e och derivatan av e^kx (`talet_e`) | för funktionen § gäller … | 16 | 80 | 2.20, 2.80, 2.179, 2.254, 2.707, 2.738, 2.748, 2.752, 2.758, 2.771, 2… |
+| Ma3c | Tangenter och derivata (`tangenter`) | för funktionen § gäller … | 39 | 186 | 2.33, 2.126, 2.143, 2.146, 2.211, 2.568, 3.99, 3.204, 3.216, 3.555, 3… |
 | Ma5 | Rekursionsformler (`rekursionsformler`) | en talföljd definieras av … | 8 | 38 | 2.56, 2.74, 2.156, 2.173, 2.179, 2.180, 2.202, 2.204 |
 | Fy2 | Jordens magnetfält (`jordens_magnetfalt`) | figuren visar en stavmagnet … | 12 | 40 | 3.35, 3.230, 3.231, 3.232, 3.233, 3.234, 3.235, 3.236, 3.237, 3.238, … |
 | Fy2 | Kaströrelse i elektriska fält (`kast_elfalt`) | en elektron skjuts in … | 9 | 43 | 3.85, 3.344, 3.429, 3.432, 3.433, 3.556, 3.558, 3.635, 3.636 |
@@ -179,7 +162,6 @@ Många är avsiktlig mängdträning (”Lös ekvationen …”). Slumpningen i f
 | `andelar` | 0.1294a, 0.1294b, 0.1294c, 0.1295a, 0.1295b, 0.1295c, 0.1296a, 0.1296b, 0.1296c, 0.1297a, 0.1297b, 0.1297c, 0.1370a, 0.… (19) | 7 | 1, 2, 3 | Hur många procent är \(6\) av \(24\)? |
 | `andelar` | 0.1298a, 0.1298b, 0.1298c, 0.1299a, 0.1299b, 0.1299c, 0.1300a, 0.1300b, 0.1300c, 0.1301a, 0.1301b, 0.1301c (12) | 4 | 1, 2 | \(50\,\%\) av ett tal är \(18\). Vilket är talet? |
 | `andelar` | 0.1363a, 0.1363b, 0.1363c, 0.1363d, 0.1364a, 0.1364b, 0.1365, 0.1366a, 0.1366b, 0.1366c, 0.1367 (11) | 5 | 1, 2, 3 | Beräkna \(10\,\%\) av \(80\). |
-| `arcusfunktioner` | 4.436, 4.437, 4.438, 4.439, 4.440, 4.441, 4.442 (7) | 7 | 1, 2 | Hur många grader är vinkeln \(v\) i triangeln? Figuren är inte skalenlig. |
 | `avrundning` | 0.178, 0.179, 0.718, 0.719, 0.1000, 0.1085, 0.1086 (7) | 7 | 1, 2, 3 | Avrunda 6,748 till en decimal. |
 | `avrundning` | 0.180, 0.185, 0.189, 0.717, 0.721, 0.908, 0.1087 (7) | 7 | 1, 2, 3 | Avrunda 12,486 till två decimaler. |
 | `avrundning` | 0.183, 0.723, 0.726 (3) | 3 | 1, 2 | Avrunda 8 651 till närmaste tusental. |
@@ -224,14 +206,10 @@ Många är avsiktlig mängdträning (”Lös ekvationen …”). Slumpningen i f
 | `faktorisering` | 1.1686a, 1.1686b, 1.1689a, 1.1698b (4) | 3 | 1, 2 | Bryt ut största möjliga faktor. \(4x-12\) |
 | `funktionsbegreppet` | 2.12a, 2.13a, 2.13b, 2.59a, 2.59b, 2.65a, 2.245a, 2.270a (8) | 6 | 1, 2, 3 | Grafen visar \(y=f(x)\). Bestäm \(f(0)\). |
 | `funktionsbegreppet` | 2.13c, 2.14b, 2.65b (3) | 3 | 2 | Grafen visar \(y=f(x)\). Lös \(f(x)=3\). |
-| `genomsnittlig_forandring` | 3.498, 3.500, 3.502 (3) | 3 | 1 | Ett värde ökar från 200 till 242 på 2 år. Bestäm den genomsnittliga årliga förändringsfaktorn. |
-| `genomsnittlig_forandring` | 3.503, 3.504, 3.506, 3.508 (4) | 4 | 2 | Ett värde ökade från 50 000 till 65 000 på 5 år. Hur stor var den genomsnittliga årliga ökningen i procent? |
 | `grafisk_ekvationslosning` | 2.458, 2.459, 2.460 (3) | 3 | 1 | Lös ekvationen \(f(x)=5\) med hjälp av grafen. Den streckade linjen markerar \(y=5\). |
 | `grafisk_ekvationslosning` | 2.463, 2.469, 2.470 (3) | 3 | 1 | Lös ekvationen \(f(x)=0\) med hjälp av grafen. |
 | `grafisk_ekvationslosning` | 2.464, 2.465, 2.466, 2.467, 2.468 (5) | 5 | 2 | Figuren visar graferna till f och g. Lös ekvationen \(f(x)=g(x)\). |
 | `grafisk_ekvationslosning` | 2.471, 2.472, 2.473 (3) | 3 | 2 | Lös ekvationen \(f(x)=3\) med hjälp av grafen. Den streckade linjen är \(y=3\). |
-| `index` | 3.455, 3.456, 3.458 (3) | 3 | 1 | Ett prisindex har basåret 2010, där indexet är 100. År 2024 är indexet 118. Hur många procent har priserna ök… |
-| `index` | 3.464, 3.466, 3.467 (3) | 3 | 2 | Ett index ökade från 120 till 132. Hur många procent var ökningen? |
 | `jamfora_modeller` | 2.538, 2.539, 2.540 (3) | 3 | 1, 2 | Två sparplaner startar med 1000 kr. Plan A ökar med 50 kr per år. Plan B ökar med 8 % per år. Beräkna värdet … |
 | `komplementhandelse` | 5.449, 5.450, 5.451 (3) | 3 | 1 | Sannolikheten för händelsen A är 0,35. Hur stor är sannolikheten att A inte inträffar? |
 | `korrelation` | 5.71, 5.75, 5.77, 5.166 (4) | 4 | 1 | Beskriv korrelationen i punktdiagrammet. |
@@ -250,22 +228,14 @@ Många är avsiktlig mängdträning (”Lös ekvationen …”). Slumpningen i f
 | `negativa_tal` | 0.1121, 0.1122, 0.1123 (3) | 3 | 2 | Välj två negativa tal \(a\) och \(b\) så att \(a-b=6\). Svara med \((a;b)\). |
 | `negativa_tal` | 0.1302b, 0.1305a, 0.1307b (3) | 3 | 1 | Beräkna. \(3-9\) |
 | `potensekvationer` | 3.17a, 3.17b, 3.17c, 3.52a, 3.52b, 3.56a, 3.56b (7) | 3 | 1, 2 | Lös ekvationerna. \(x^4=16\) |
-| `potensekvationer` | 3.426, 3.428, 3.432, 3.623 (4) | 4 | 1, 2 | Lös ekvationen \(x^2=49\), där \(x>0\). |
-| `potensekvationer` | 3.427, 3.429, 3.431, 3.436, 3.437, 3.438, 3.621 (7) | 7 | 1, 2 | Lös ekvationen \(x^3=125\). |
+| `potensekvationer` | 3.427, 3.429, 3.431, 3.436, 3.437, 3.438, 3.621 (7) | 7 | 1, 2 | Lös ekvationen \(x^3=216\). |
 | `potensekvationer` | 3.430, 3.439, 3.624 (3) | 3 | 2 | Lös ekvationen \(2x^3=54\). |
 | `potensfunktioner` | 2.350, 2.352, 2.353 (3) | 3 | 1, 2 | Funktionen \(f\) ges av \(f(x)=2x^{2}\). Beräkna \(f(3)\). |
 | `potensfunktioner` | 2.362, 2.363, 2.364, 2.365 (4) | 4 | 2 | En storhet beskrivs av en potensfunktion \(y=Cx^{2}\). x-värdet multipliceras med 2. Med vilken faktor multip… |
 | `potensfunktioner` | 2.526, 2.527, 2.607 (3) | 3 | 1 | Beräkna \(f(3)\) då \(f(x)=2x^3\). |
 | `prefix` | 0.1097b, 0.1098b, 0.1099b (3) | 3 | 2 | Omvandla \(6{,}2\cdot10^{-2}\,\text{s}\) till ms. |
-| `procent` | 3.547, 3.548, 3.549 (3) | 3 | 2 | En månadslön är 34 750 kr före skatt. Efter skatt betalas 25 466 kr ut. Hur många procent av lönen går till s… |
 | `proportionalitet_grunder` | 0.1130, 0.1131, 0.1132 (3) | 3 | 2 | En löneökning på 1,5 % motsvarar 300 kr. Hur många kronor skulle en ökning på 4 % av samma lön motsvara? |
-| `pythagoras` | 4.73, 4.75, 4.197, 4.198 (4) | 4 | 1 | En rätvinklig triangel har kateterna 5 cm och 12 cm. Bestäm hypotenusan. |
-| `pythagoras` | 4.200, 4.203, 4.204 (3) | 3 | 2 | En rätvinklig triangel har hypotenusan 20 cm och en katet 12 cm. Bestäm den andra kateten. |
-| `ranta` | 3.514, 3.515, 3.516 (3) | 3 | 1 | Du sätter in 12 000 kr på ett konto med räntan 2,5 % per år. Hur mycket ränta får du efter ett år? |
-| `ranta` | 3.518, 3.519, 3.520, 3.521 (4) | 4 | 2 | 10 000 kr sätts in på ett konto med räntan 3 % per år. Räntan läggs till kapitalet varje år. Hur mycket finns… |
-| `ranta` | 3.522, 3.523, 3.524 (3) | 3 | 2 | 20 000 kr sätts in till räntan 4 % per år. Hur mycket ränta har insättningen gett totalt efter 3 år? |
 | `representationer` | 2.501, 2.502, 2.503 (3) | 3 | 2 | Tabellen visar ett linjärt samband. x 1 2 3 4 y 12 19 26 33 Vilket värde har y när x = 7? |
-| `sinus_cosinus_tangens` | 4.423, 4.424, 4.425, 4.426, 4.427 (5) | 5 | 1, 2 | Hur lång är sidan x? Figuren är inte skalenlig. |
 | `tal_rakneordning` | 0.156, 0.261, 0.711 (3) | 3 | 1 | Beräkna \(6+3\cdot4\). |
 | `tal_rakneordning` | 0.1079a, 0.1080a, 0.1081a (3) | 3 | 1 | Beräkna \[16-3\cdot4\] |
 | `tal_rakneordning` | 0.1079b, 0.1080b, 0.1081b (3) | 3 | 2 | Beräkna \[(-4)\cdot(-5)-7\] |
@@ -275,9 +245,6 @@ Många är avsiktlig mängdträning (”Lös ekvationen …”). Slumpningen i f
 | `tiopotenser_prefix` | 0.237, 0.239, 0.331, 0.333, 0.604, 0.606 (6) | 6 | 1, 2 | Skriv \(3{,}5\cdot10^{-3}\) i vanlig decimalform. |
 | `tiopotenser_prefix` | 0.607, 0.609, 0.611 (3) | 3 | 1 | Skriv \(2{,}5\cdot10^{6}\) som ett vanligt tal utan potenser. |
 | `tiopotenser_prefix` | 0.608, 0.610, 0.612 (3) | 3 | 1 | Skriv \(4{,}03\cdot10^{-2}\) som ett vanligt tal utan potenser. |
-| `upprepade_forandringar` | 3.482, 3.483, 3.485 (3) | 3 | 1 | Ett pris höjs med 10 % två gånger i rad. Vilken är den totala förändringsfaktorn? |
-| `upprepade_forandringar` | 3.486, 3.487, 3.488 (3) | 3 | 1 | Ett pris höjs först med 20 % och sänks sedan med 20 %. Med hur många procent har priset totalt minskat? |
-| `upprepade_forandringar` | 3.494, 3.495, 3.497 (3) | 3 | 2 | Ett värde ökar med 6 % per år i 3 år. Hur många procent är den totala ökningen? |
 | `vektor_absolutbelopp` | 4.493, 4.495, 4.498 (3) | 3 | 1, 2 | Beräkna \(\|\vec v\|\) då \(\vec v=(3,4)\). |
 | `vektor_addition_subtraktion` | 4.25, 4.124, 4.483 (3) | 3 | 1 | \(\vec u=(3,-1)\) och \(\vec v=(-2,4)\). Bestäm \(\vec u+\vec v\). |
 
@@ -339,17 +306,12 @@ Många är avsiktlig mängdträning (”Lös ekvationen …”). Slumpningen i f
 |---|---|---:|---|---|
 | `absolutbelopp` | 1.20, 1.25, 1.30 (3) | 3 | 1, 2 | Lös ekvationen \[\|x-3\|=5.\] |
 | `absolutbelopp` | 1.90, 1.236, 1.996 (3) | 3 | 2, 3 | Lös ekvationen \(\|2x-6\|=10\). |
-| `andraderivatan` | 2.85, 2.90, 2.95, 2.100, 2.105, 2.110, 2.115, 2.120 (8) | 8 | 2, 4 | Figuren visar grafen till \(f\). a) Bestäm ungefär var \(f^{\prime}(x)=0\). b) Ange, inom det visade området,… |
 | `areasatsen` | 4.436, 4.450, 4.451 (3) | 3 | 1, 2 | Två sidor i en triangel är 6 cm och 4 cm och vinkeln mellan dem är \(90^\circ\). Bestäm arean. |
 | `areasatsen` | 4.438, 4.462, 4.467 (3) | 3 | 2 | Två sidor i en triangel är 8 cm och 5 cm och vinkeln mellan dem är \(50^\circ\). Bestäm triangelns area. |
 | `begreppet_derivata` | 2.1794, 2.1800, 2.1807 (3) | 3 | 1, 2 | Figuren visar grafen till \(f\) och tangenten i punkten \(P\), där \(x=2\). Bestäm \(f^{\prime}(2)\). |
-| `begreppet_derivata` | 3.841, 3.939, 3.941 (3) | 3 | 2 | En rörelse beskrivs av \(s(t)=3t^2+t+2\) meter. Bestäm hastigheten vid \(t=2\) s. |
-| `begreppet_derivata` | 3.952, 3.989, 2.763 (3) | 3 | 2 | Temperaturen i en ugn är \(T(t)=20+4t-0{,}5t^2\) °C efter \(t\) minuter. Hur snabbt ökar temperaturen när \(t… |
 | `begreppet_derivata` | 3.953, 3.987, 3.1105 (3) | 3 | 2 | En tank töms. Vattenvolymen är \(V(t)=500-3t^2\) liter efter \(t\) minuter. Med vilken hastighet minskar voly… |
-| `begreppet_derivata` | 3.954, 3.983, 3.986 (3) | 3 | 2 | En rörelse beskrivs av \(s(t)=t^2+2t+2\) meter. Bestäm hastigheten vid \(t=2\) s. |
 | `cosinussatsen` | 4.02, 4.111, 4.115 (3) | 3 | 2 | I triangeln är två sidor 7 cm och 9 cm och vinkeln mellan dem är \(48^\circ\). Bestäm den tredje sidan. |
 | `cosinussatsen` | 4.446, 4.447, 4.461, 4.464 (4) | 4 | 1, 2 | Två sidor i en triangel är 6 cm och 8 cm. Vinkeln mellan dem är \(90^\circ\). Bestäm den tredje sidan med cos… |
-| `derivata_a_x` | 2.28, 2.32, 2.36, 2.40 (4) | 4 | 2 | Skriv om \(f(x)=3\cdot 2^x\) på formen \(f(x)=3e^{kx}\). Bestäm \(k\). |
 | `derivata_a_x` | 2.84, 2.89, 2.94, 2.99 (4) | 4 | 1 | Derivera \(f(x)=3 \cdot 2^{x}\). |
 | `derivata_a_x` | 2.1410, 2.1421, 2.1666 (3) | 3 | 1 | Derivera \(f(x)=6^x\). |
 | `derivata_a_x` | 2.1413, 2.1423, 2.1677 (3) | 3 | 1, 2 | För funktionen \(f\) gäller att \(f(x)=8^x\). Bestäm \(f^{\prime}(0)\) exakt. |
@@ -362,18 +324,15 @@ Många är avsiktlig mängdträning (”Lös ekvationen …”). Slumpningen i f
 | `enhetscirkeln` | 4.209a, 4.210b, 4.211a, 4.215a (4) | 4 | 1, 2 | Figuren visar en enhetscirkel där en punkt och vinkeln \(40^\circ\) är markerade. Bestäm \(\sin 40^\circ\) me… |
 | `enhetscirkeln` | 4.209b, 4.210a, 4.211b, 4.215b (4) | 4 | 1, 2 | Figuren visar en enhetscirkel där en punkt och vinkeln \(40^\circ\) är markerade. Bestäm \(\cos 220^\circ\) m… |
 | `enhetscirkeln` | 4.276, 4.277, 4.278, 4.279 (4) | 4 | 2 | Figuren visar en punkt på enhetscirkeln. Bestäm \(\cos 30^\circ\) och \(\sin 30^\circ\). |
-| `extrempunkter` | 3.829, 3.881, 3.915 (3) | 3 | 2 | Derivatan är \(f'(x)=(x-2)(x-9)\). Hur många nollställen har derivatan? |
-| `extrempunkter` | 3.835, 3.854, 3.866 (3) | 3 | 2 | Derivatan är \(f'(x)=(x+6)(x-2)\). Hur många nollställen har derivatan? |
-| `extrempunkter` | 3.837, 3.844, 3.873 (3) | 3 | 2 | Derivatan är \(f'(x)=(x+9)(x+3)\). Hur många nollställen har derivatan? |
-| `extrempunkter` | 3.840, 3.925, 3.1056 (3) | 3 | 2 | Funktionen \(f\) har derivatan \(f'(x)=(x+6)(x-7)\). Bestäm x-koordinaten för funktionens lokala maximipunkt. |
-| `extrempunkter` | 3.843, 3.931, 3.975, 2.775, 3.1102 (5) | 5 | 2 | Funktionen \(f\) har derivatan \(f'(x)=(x-5)(x-7)\). Bestäm x-koordinaten för funktionens lokala minimipunkt. |
+| `extrempunkter` | 3.840, 3.925, 3.1056 (3) | 3 | 2 | Funktionen \(f\) har derivatan \(f'(x)=(x+6)(x-7)\). Bestäm \(x\)-koordinaten för funktionens lokala maximipu… |
+| `extrempunkter` | 3.843, 3.931, 3.975, 2.775, 3.1102 (5) | 5 | 2 | Funktionen \(f\) har derivatan \(f'(x)=(x-5)(x-7)\). Bestäm \(x\)-koordinaten för funktionens lokala minimipu… |
 | `extrempunkter` | 3.853, 3.979, 3.1112 (3) | 3 | 2 | För en funktion \(f\) gäller \(f'(x)=(x+5)^2\). Vilken sorts punkt har grafen där \(x=-5\)? |
 | `extrempunkter` | 3.865, 3.889, 3.981 (3) | 3 | 3 | För en funktion \(f\) gäller \(f'(x)=(x-2)^2(x-4)\). Hur många lokala extrempunkter har \(f\)? |
-| `extrempunkter` | 3.872, 3.1000, 3.1111 (3) | 3 | 2 | Funktionen \(f\) har derivatan \(f'(x)=(x-2)(x-7)\). För vilka x är \(f\) avtagande? |
+| `extrempunkter` | 3.872, 3.1000, 3.1111 (3) | 3 | 2 | Funktionen \(f\) har derivatan \(f'(x)=(x-2)(x-7)\). För vilka \(x\) är \(f\) avtagande? |
 | `extrempunkter` | 3.880, 3.970, 3.974, 3.1086 (4) | 4 | 1 | För en funktion gäller \(f'(x)=3(x+4)\). Har \(f\) ett lokalt maximum eller ett lokalt minimum där \(x=-4\)? |
-| `extrempunkter` | 3.924, 3.976, 2.778, 2.779 (4) | 4 | 3 | Funktionen \(g\) har derivatan \(g'(x)=-(x+5)(x-3)\). Bestäm x-koordinaten för funktionens lokala minimipunkt. |
+| `extrempunkter` | 3.924, 3.976, 2.778, 2.779 (4) | 4 | 3 | Funktionen \(g\) har derivatan \(g'(x)=-(x+5)(x-3)\). Bestäm \(x\)-koordinaten för funktionens lokala minimip… |
 | `extrempunkter` | 3.1310, 3.1313, 3.1319 (3) | 3 | 2, 3 | Gör en teckentabell för \(f'(x)\) och \(f(x)\) när \(f(x)=x^4-8x^2\). |
-| `extremvarde_modellering` | 3.868, 3.879, 3.883, 3.933, 3.935 (5) | 5 | 2 | En rektangel har omkretsen \(40\) cm. Om ena sidan är \(x\) cm blir den andra \(20-x\) cm. Vilket x-värde ger… |
+| `extremvarde_modellering` | 3.868, 3.879, 3.883, 3.933, 3.935 (5) | 5 | 2 | En rektangel har omkretsen \(40\) cm. Om ena sidan är \(x\) cm blir den andra \(20-x\) cm. Vilket \(x\)-värde… |
 | `extremvarde_modellering` | 3.885, 3.911, 3.1065 (3) | 3 | 3 | En rektangulär hage ska byggas mot en vägg. Väggen ersätter en långsida, och 80 m stängsel räcker till de tre… |
 | `forkorta_rationella` | 1.1078a, 1.1081a, 1.1084a (3) | 3 | 2 | Förkorta så långt som möjligt. \(\dfrac{x^2-9}{x+3}\) |
 | `forkorta_rationella` | 1.1078c, 1.1081c, 1.1084c (3) | 3 | 3 | Förkorta så långt som möjligt. \(\dfrac{2x^2-6x}{x^2-6x+9}\) |
@@ -398,27 +357,25 @@ Många är avsiktlig mängdträning (”Lös ekvationen …”). Slumpningen i f
 | `integralberakning` | 3.947, 3.1043, 3.1116 (3) | 3 | 2 | Bestäm \(\int_{-3}^{0} 2x\,dx\). |
 | `naturliga_logaritmer` | 2.44, 2.48, 2.52 (3) | 3 | 2 | Lös ekvationen \[2e^{0{,}4x}=7.\] |
 | `naturliga_logaritmer` | 2.114, 2.119, 2.124, 2.139 (4) | 4 | 1, 2 | Lös ekvationen \(2^x=16\). |
-| `polynomfunktioner` | 1.1064a, 1.1066a, 1.1069a (3) | 3 | 2 | En andragradsfunktion har nollställena \(x=-2\) och \(x=3\), och koefficienten framför \(x^2\) är 1. Bestäm \… |
+| `polynomfunktioner` | 1.1064a, 1.1066a, 1.1069a (3) | 3 | 2 | En andragradsfunktion \(f\) har nollställena \(x=-2\) och \(x=3\), och koefficienten framför \(x^2\) är 1. Be… |
 | `primitiva` | 3.100, 3.112, 3.357 (3) | 3 | 2 | Bestäm alla primitiva funktioner till \[f(x)=5 x^{3} - 3 x + 2.\] |
+| `primitiva` | 3.863, 3.922, 3.997 (3) | 3 | 2 | Funktionen \(F\) är en primitiv funktion till \(f(x)=4x^3\) och \(F(1)=1\). Bestäm \(F(2)\). |
 | `primitiva_villkor` | 3.832, 3.861, 3.1074 (3) | 3 | 2 | Funktionen \(F\) är en primitiv funktion till \(f(x)=2x\) och \(F(0)=1\). Bestäm \(F(1)\). |
+| `primitiva_villkor` | 3.945, 3.1010, 3.1013 (3) | 3 | 2 | Funktionen \(F\) är en primitiv funktion till \(f(x)=9x^2\) och \(F(0)=2\). Bestäm \(F(1)\). |
 | `rakna_rationella` | 1.1092a, 1.1093a, 1.1094a, 1.1095a, 1.1096a, 1.1097a, 1.1098a, 1.1099a (8) | 8 | 2 | Förenkla \(\dfrac{x^2-9}{x+2}\cdot\dfrac{x+2}{x-3}\) |
 | `rakna_rationella` | 1.1092b, 1.1093b, 1.1094b, 1.1095b, 1.1096b, 1.1097b, 1.1098b, 1.1099b (8) | 8 | 2 | Förenkla \(\dfrac{x^2-16}{x+1}\div\dfrac{x-4}{x+1}\) |
 | `rakna_rationella` | 1.1092c, 1.1094c, 1.1097c, 1.1099c (4) | 4 | 3 | Skriv som ett enda bråk: \(\dfrac{2}{x-1}+\dfrac{3}{x+2}\) |
 | `rakna_rationella` | 1.1093c, 1.1096c, 1.1098c (3) | 3 | 3 | Skriv som ett enda bråk: \(\dfrac{1}{x-2}+\dfrac{4}{x-1}\) |
 | `rationella_ekvationer` | 1.509, 1.557, 1.558 (3) | 3 | 1, 2 | För funktionen \(K\) gäller att \(K(x)=\frac{20}{x+2}\). Bestäm \(K(2)\). |
 | `sinussatsen_tva_fall` | 4.498, 4.499, 4.500, 4.501 (4) | 4 | 2 | I en triangel är \(A=30^\circ\), \(b=8\) och \(a=5\), där sidan \(a\) står mitt emot vinkeln \(A\). Hur många… |
-| `storsta_minsta` | 3.845, 3.848, 3.867 (3) | 3 | 1 | För funktionen \(f\) gäller att \(f(x)=-(x-18)^2+5\). Vid vilket x-värde får funktionen sitt största värde? |
+| `storsta_minsta` | 3.845, 3.848, 3.867 (3) | 3 | 1 | För funktionen \(f\) gäller att \(f(x)=-(x-18)^2+5\). Vid vilket \(x\)-värde får funktionen sitt största värd… |
 | `storsta_minsta` | 3.878, 3.905, 3.932, 3.936, 3.1053 (5) | 5 | 1 | För funktionen \(f\) gäller att \(f(x)=-(x-4)^2+5\). Vilket är funktionens största värde? |
-| `storsta_minsta` | 3.893, 3.919, 3.920 (3) | 3 | 1, 2 | För funktionen \(f\) gäller att \(f(x)=(x-2)^2+6\). Vid vilket x-värde får funktionen sitt minsta värde? |
+| `storsta_minsta` | 3.893, 3.919, 3.920 (3) | 3 | 1, 2 | För funktionen \(f\) gäller att \(f(x)=(x-2)^2+6\). Vid vilket \(x\)-värde får funktionen sitt minsta värde? |
 | `storsta_minsta` | 3.894, 3.916, 3.1025, 3.1113 (4) | 4 | 2 | Ange värdemängden till \(f(x)=-(x-6)^2+7\). |
-| `storsta_minsta` | 3.908, 3.934, 3.937 (3) | 3 | 2 | Bestäm det x-värde där \(f(x)=-x^2+4x-1\) har sitt största värde. |
+| `storsta_minsta` | 3.908, 3.934, 3.937 (3) | 3 | 2 | Bestäm det \(x\)-värde där \(f(x)=-x^2+4x-1\) har sitt största värde. |
 | `storsta_minsta` | 3.910, 3.938, 3.1075 (3) | 3 | 3 | Funktionen \(f(x)=-(x-6)^2+8\) används bara för \(1\le x\le4\). Bestäm funktionens största värde i intervalle… |
 | `talet_e` | 2.581, 2.746, 2.747 (3) | 3 | 2 | Bestäm \(f'(0)\) då \(f(x)=6e^{4x}\). |
-| `tangenter` | 2.580, 3.857, 2.756 (3) | 3 | 2 | För funktionen \(f\) gäller att \(f(x)=4x^2+7\). Bestäm tangentens riktningskoefficient vid \(x=3\). |
-| `tangenter` | 2.706, 3.856, 3.860 (3) | 3 | 2 | Vi drar en tangent till kurvan \(y=3x^2-1\) i den punkt där \(x=5\). Tangentens ekvation kan skrivas \(y=kx+m… |
-| `tangenter` | 3.855, 3.859, 3.869 (3) | 3 | 2 | Vi drar en tangent till kurvan \(y=4x^2-3\) i den punkt där \(x=-2\). Tangentens ekvation kan skrivas \(y=kx+… |
 | `tangenter` | 3.871, 3.1089, 3.1093 (3) | 3 | 2 | Bestäm tangentens ekvation till \(f(x)=x^2+1\) i punkten där \(x=2\). Ange \(k\) och \(m\) i \(y=kx+m\). |
-| `tangenter` | 3.1035, 3.1066, 3.1067 (3) | 3 | 1, 2 | Vi drar en tangent till kurvan \(y=4x^2+4\) i den punkt där \(x=0\). Tangentens ekvation kan skrivas \(y=kx+m… |
 | `trig_ekvationer` | 4.46, 4.893, 4.904 (3) | 3 | 1, 2 | Lös ekvationen \(\cos x=0\) för \(0^\circ\le x\lt360^\circ\). |
 | `trig_ekvationer` | 4.668, 4.681, 4.691 (3) | 3 | 1, 2, 3 | Lös ekvationen \(\sin x=1\) för \(0^\circ\le x\lt360^\circ\). |
 | `trig_ratvinkliga` | 4.434, 4.442, 4.470 (3) | 3 | 1, 2 | Bestäm det exakta värdet av \(\sin 90^\circ\). |
@@ -487,18 +444,6 @@ Många är avsiktlig mängdträning (”Lös ekvationen …”). Slumpningen i f
 | `venndiagram` | 1.337, 1.349, 1.367 (3) | 3 | 3 | \(\|A\|=37\), \(\|B\|=35\) och \(\|A\cap B\|=10\). Hur många element ligger i exakt en av mängderna? |
 | `venndiagram` | 1.338, 1.350, 1.368 (3) | 3 | 4 | Tre grupper har storlekarna 57, 54 och 51. Parvisa snitt har storlekarna 21, 17 och 19, och 5 personer finns … |
 | `venndiagram` | 1.339, 1.351, 1.369 (3) | 3 | 4 | För tre mängder gäller \(\|A\|=58\), \(\|B\|=56\), \(\|C\|=44\), \(\|A\cap B\|=22\), \(\|A\cap C\|=14\), \(\|B\cap C\|=20… |
-
-### Fy1
-
-| Område | Kort | Uppgifter | Nivå | Exempel |
-|---|---|---:|---|---|
-| `aktivitet` | 9.122, 9.132, 9.255 (3) | 3 | 1 | Hur många procent av den ursprungliga mängden radioaktiva kärnor återstår efter 3 halveringstider? |
-| `aktivitet` | 9.144, 9.147, 9.149 (3) | 3 | 3 | Ett prov innehåller två radioaktiva ämnen. Från början ger det ena aktiviteten 1000 Bq och det andra 500 Bq. … |
-| `kopplingar` | 8.193, 8.183, 8.184 (3) | 3 | 1 | En apparat ansluts till 12 V och drar 2,0 A. Vilken effekt har den? |
-| `nuklider` | 9.224, 9.228, 9.388b (3) | 3 | 1 | En kärna har bindningsenergin 127,6 MeV. Bestäm massdefekten i u. |
-| `straldoser` | 9.160, 9.172, 9.177 (3) | 3 | 1 | En vävnad får den absorberade dosen 0,23 mGy från alfastrålning. Bestäm den ekvivalenta dosen i mSv. |
-| `straldoser` | 9.165, 9.179, 9.259 (3) | 3 | 1 | Dosen per timme är 20 µSv. Hur stor dos får en person på 3 timmar? |
-| `straldoser` | 9.169, 9.171, 9.175 (3) | 3 | 2 | En liten strålkälla ger 100 µSv per timme på avståndet 1 m. Dosen per timme avtar med avståndet i kvadrat. Hu… |
 
 ### Fy2
 

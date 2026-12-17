@@ -124,7 +124,15 @@ test('Rutnätsuppgifter: komposanter, storlek, vinkel och riktning stämmer med 
     if (d[3].svarstyp === 'alternativ') {
       const ratt = d[3].alternativ.filter((a) => a.ratt);
       assert.equal(ratt.length, 1, t.id);
-      assert.equal(ratt[0].txt, riktning(fx, fy), t.id);
+      // Fas 5. I de här tio d-delarna efterfrågas en balanserande kraft.
+      const balans = [928,932,935,938,942,947,949,952,956,957].some(n => t.id === '4.' + n);
+      if (balans) {
+        assert.match(d[3].fraga, /balansera|noll|vattenmotståndet|övriga vågräta/);
+        assert.equal(ratt[0].txt, riktning(-fx, -fy), t.id);
+        assert.ok(d[3].alternativ.some(a => !a.ratt && a.txt === riktning(fx, fy)), t.id);
+      } else {
+        assert.equal(ratt[0].txt, riktning(fx, fy), t.id);
+      }
       assert.equal(d[3].rättSvar, ratt[0].txt, t.id);
       assert.equal(new Set(d[3].alternativ.map((a) => a.txt)).size, 4, t.id);
       // c-facit avslöjar inte riktningen (ingen lösningsfigur före d)
