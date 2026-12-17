@@ -578,3 +578,28 @@ test('oberoende_handelser: rubriker i varje steg, nya sammanhang, grafisk lösni
   assert.equal(id('5.423').rättSvar, '5/32'); assert.ok(Math.abs(Number(id('5.431').rättSvar) - 0.9 ** 4) < 1e-9);
   assert.equal(id('5.418').rättSvar, '1/8'); assert.deepEqual(id('5.134').rättSvar, [0.8, 0.6]);
 });
+
+test('beroende_handelser: rubriker i varje steg, nya sammanhang i kloner och flexibla sannolikhetssvar', () => {
+  const omr = bank.filter(q => q.omr === 'beroende_handelser');
+  assert.equal(omr.length, 62);
+  for (const q of omr) {
+    for (const s of [q.s, ...(q.spelDelar || []).map(d => d.s || '')]) {
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/class="facit-rubrik"/g) || []).length, q.id);
+      assert.doesNotMatch(s, /Ta hänsyn till att det första utfallet|Steg 1:|räkna med det som finns kvar efter förra dragningen/, q.id);
+      assert.doesNotMatch(s, /binom/, q.id);
+    }
+    assert.doesNotMatch(q.kgInstruktion || '', /bråkform|avrunda/i, q.id);
+    if (typeof q.rättSvar === 'string' && /^\d+\/\d+$/.test(q.rättSvar)) assert.equal(q.svarFormat, 'sannolikhet', q.id);
+  }
+  // Serien 5.433–5.444 har egna sammanhang och ledtrådar.
+  const serie = ['5.433', '5.434', '5.435', '5.436', '5.437', '5.438', '5.439', '5.440', '5.441', '5.442', '5.443', '5.444'];
+  assert.equal(new Set(serie.map(x => text(id(x).ledtrad))).size, serie.length);
+  for (const x of serie) assert.doesNotMatch(id(x).t, /I en påse finns \d+ röda och \d+ blå kulor/, x);
+  for (const [a, b] of [['5.03', '5.252'], ['5.246', '5.124'], ['5.31', '5.126'], ['5.436', '5.446']]) {
+    const ra = id(a).rättSvar, rb = id(b).rättSvar;
+    assert.ok(!(Array.isArray(rb) ? rb : [rb]).map(String).includes(String(ra)), `${a} ${b}`);
+  }
+  assert.equal(id('5.03').rättSvar, '35/66'); assert.equal(id('5.31').rättSvar, '36/91');
+  assert.equal(id('5.246').rättSvar, '3/14'); assert.equal(id('5.436').rättSvar, '1/22');
+  assert.equal(id('8.09').svarFormat, 'sannolikhet');
+});

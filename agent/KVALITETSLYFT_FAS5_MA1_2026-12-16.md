@@ -770,3 +770,63 @@ Kontroller:
   godkänd, och regressionstestet har ett nytt test (27 godkända). Tester som läser Ma1-banken: samma resultat utom två
   Ma3c-tester från en annan sessions pågående arbete i `uppgiftermato1.js`: `dubbletter-2026-12-15` (3.950 = 3.886) och
   `fellogg-2026-11-03-0915` (areasatsen i Ma3c 4.125).
+
+## Dragning utan återläggning: beroende händelser (2026-12-17)
+
+Skript: `tools/bygg-fas5-ma1-beroende-handelser-2026-12-17.py`, 61 av 62 uppgifter i `beroende_handelser`. 5.121
+följde redan mallen.
+
+Brister och åtgärder:
+- Nästan alla facit var steglistor utan rubriker. Sju inleddes med samma två mallmeningar (”Ta hänsyn till att det
+  första utfallet förändrar situationen …”, även i delkorten i 5.126), fem med ”Steg 1:”, och sexton hade samma allmänna rubrik (”Utan
+  återläggning: räkna med det som finns kvar efter förra dragningen …”). Nu beskriver rubrikerna vad som finns kvar
+  i just den uppgiften (”Efter en röd kula finns 6 kulor kvar, och alla 3 blå finns kvar”). Regeln står utskriven:
+  multiplicera längs vägen, lägg ihop vägarna, komplementet eller att grenarna från samma punkt har summan 1.
+- Kloner som fått nya sammanhang:
+
+  | Uppgift | Var samma som | Nu |
+  |---|---|---|
+  | 5.03 | 5.252 a | kanel- och vaniljbullar (35/66) |
+  | 5.246 | 5.124 | fruktskål (3/14) |
+  | 5.31 | 5.126 c | elevrådet och bussåkare (36/91) |
+  | 5.436 | 5.446 | praliner med nötter (1/22) |
+
+- Serien 5.433–5.444 var tolv kulpåsar med tre gemensamma ledtrådar. Nu har varje uppgift ett eget sammanhang
+  (godis, lotteri, batterier, lagkaptener, äpplen, läsk, recept, tulpanlökar, vänsterhänta, choklad och te) och en egen
+  ledtråd. Svaren är oförändrade utom i 5.436.
+- Kulpåsar med vardagliga sammanhang:
+
+  | Uppgift | Sammanhang |
+  |---|---|
+  | 5.36 | läxförhör |
+  | 5.122 | hotellrum |
+  | 5.128 | glödlampor |
+  | 5.248 | yoghurt |
+  | 5.250 | godis |
+  | 5.251 | hörnor i fotboll |
+  | 5.252 | spellista med och utan upprepning |
+
+  Rena begreppsuppgifter (5.54, 5.56, 5.120, 5.149, 5.247, 5.249, 5.253) behåller kulorna.
+- 5.55 använde binomialkoefficienter, som inte ingår i Ma1. Nu räknas den med sannolikheter som 5.127.
+- 5.125 och 5.250 leder till \(r(r-1)=30\) och \(r(r-1)=6\). De löses med två heltal i rad med den produkten, så
+  ingen andragradsekvation behövs. En kontrollrad visar att svaret stämmer.
+- Svarsformat:
+  - ”Svara i bråkform.” togs bort i 25 uppgifter.
+  - ”Svara med ett bråk eller ett decimaltal.” togs bort i 8.09.
+  - ”Avrunda till en decimal.” togs bort i 5.613.
+  - 5.614 har kvar ”Svara i procent.”.
+  - Alla sannolikhetssvar har formatet sannolikhet.
+- Låsta värden och figurer:
+  - träden i 5.16, 5.123 och 5.124 och svaren i 5.600–5.615 (`tools/ma1-omgang-b-trad-2026-10-24.test.js`);
+  - meningen ”Enbart sannolikheten …” i 5.607 (`tools/fellogg-2026-11-04-0757.test.js`).
+
+Kontroller:
+- `kg-sjalvrattning-kontroll.cjs` på alla 62 uppgifter (75 kort med delkort) gav 0 fel. Alla nya svar prövades som bråk,
+  decimaltal och procent, och felaktiga svar underkändes. 30 % godtas för 27,5 % i 5.614, eftersom det är korrekt
+  avrundat.
+- Mobil och dator med lösning (70 kort): inga för breda rader. 5.120 hade ett rått `<` i en rubrik som bröt texten och
+  har nu `\lt`. Genomlästa skärmbilder: 5.120 och 5.252 a.
+- Validatorn: inga fynd i området. INFO i Ma1 sjönk från 158 till 149 när klonerna försvann.
+- Tester som läser Ma1-banken: samma resultat som tidigare utom `fellogg-2026-11-03-0915`. Det felar på Ma3c 4.125
+  (areasatsen) i `uppgiftermato1.js`, som en annan session arbetar med. `dubbletter-2026-12-15` är grönt igen sedan
+  Ma3c-sessionens rättelse (e55e94f3).
