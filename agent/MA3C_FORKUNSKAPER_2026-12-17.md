@@ -71,11 +71,39 @@ Alla 156 testfiler ger samma resultat som innan. `ma3-polynomekvationer-2026-12-
 
 Rättningskontrollen gick igenom: 5909 kort, inga fel. 2.363, 2.1278, 2.1850 och 2.321 är renderade och genomlästa.
 
-## Öppet
+## Kapitel 2: derivata_exponential och talet_e (klart)
 
-| Område | Kort med e | Kort med ln |
+Användaren 2026-12-17: ”a^x, e flyttas”. `derivata_exponential` handlar om \(a^x\) och om att derivatan är proportionell mot funktionsvärdet, som i läroboken. Talet e kommer i `talet_e` och ln i `naturliga_logaritmer`. Skript: `tools/mato1-exponential-ordning-2026-12-17.py` och `tools/bygg-mato1-derivata-exponential-ax-2026-12-17.py`.
+
+| Från | Till | Kort |
 |---|---|---|
-| `derivata_exponential` (före `talet_e`) | 41 | 1 |
-| `talet_e` (före `naturliga_logaritmer`) | – | 8, där lösningen skriver \(D(a^x)=a^x\ln a\). Formeln hör till `derivata_a_x`, som kommer efter `naturliga_logaritmer`. |
+| `derivata_exponential` | `talet_e` (familjerna Derivera e^kx och Talet e i grafer och modeller) | 33 kort som deriverar eller tolkar \(e^{kx}\) utan ln |
+| `derivata_exponential` | `naturliga_logaritmer` | 2.1123, 2.1624, 2.1630 och 2.1633, som löser en e-ekvation med ln |
+| `derivata_exponential` | `exp_tillampningar` | 2.820, 2.1122, 2.1623 och 2.1631, modeller som löses med ln |
+| `derivata_exponential` | `derivata_a_x` (Skriva a^x med basen e) | 2.1627 |
+| `talet_e` | `derivata_a_x` | 2.56, 2.159, 2.169, 2.174, 2.179, 2.224, 2.229, 2.547 och 2.1199, som använder \(D(a^x)=a^x\ln a\) |
+| `talet_e` | `naturliga_logaritmer` | 2.541, 2.826, 2.1198, 2.1283, 2.1284, 2.1486, 2.1499 och 2.1504, som löser \(e^{kx}=c\) med ln |
 
-Användaren behöver avgöra om `derivata_exponential` ska handla om \(a^x\), som i läroboken där talet e kommer efteråt, eller om ordningen ska ändras.
+Nivåerna och svaren är oförändrade. `omrTidigare` och `familjTidigare` sparar det gamla området.
+
+Ändrat på plats:
+- 2.1605 (flerval, nivå 1): rätt alternativ är nu \(4\cdot0{,}5^x\), och distraktorn \(e^x+1\) är nu \(2^x+1\). Det rätta alternativet är fortfarande tredje.
+- 2.1479 och 2.427 (`talet_e`): den onödiga ln-raden i lösningen är borttagen.
+- 2.821 (`andringskvoter`): den momentana förändringen beräknas med en ändringskvot över ett litet intervall i stället för med \(a^x\ln a\).
+- 2.318 (`numerisk_derivering`): lutningen läses i verktyget, och formeln \(2^x\ln2\) är borttagen.
+
+Efter flytten fanns 52 kort i `derivata_exponential`, med bara 8 på nivå 3 och 1 på nivå 4. Åtta nya kort (2.1922–2.1929) använder \(f'(x)=k\cdot f(x)\) med \(k=f'(0)/f(0)\) från en räknare eller en graf: tre på nivå 3, tre på nivå 4 och två på nivå 5. Ett kort på nivå 5 löser en ekvation med lg (Ma2).
+
+| Område | Kort | Nivå 1–5 |
+|---|---|---|
+| `derivata_exponential` | 60 | 25 / 18 / 11 / 4 / 2 |
+| `talet_e` | 98 | 18 / 51 / 20 / 6 / 3 |
+| `naturliga_logaritmer` | 94 | 25 / 29 / 27 / 10 / 3 |
+| `derivata_a_x` | 116 | 26 / 45 / 28 / 16 / 1 |
+| `exp_tillampningar` | 94 | 16 / 32 / 26 / 12 / 8 |
+
+Kontroll:
+- `tools/mato1-forkunskaper-2026-12-17.test.js` har nu 12 tester. Det kontrollerar att `derivata_exponential` saknar e och ln, att `talet_e` saknar ln, att korten ligger i rätt område och att de nya svaren stämmer.
+- Sex äldre tester godtar ett flyttat kort via `omrTidigare`.
+- Hela mato1-sviten ger bara de kända felen.
+- Rättningskontrollen ger 5917 kort och 0 fel. KaTeX ger 0 fel.

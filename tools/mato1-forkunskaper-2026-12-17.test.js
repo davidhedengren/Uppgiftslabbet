@@ -60,3 +60,31 @@ test('omskrivna modeller i numerisk_derivering har omräknade svar', () => {
   nara(Q('2.1850'), 2 - 1 / Math.log(1.5));
 });
 
+
+// 2026-12-17, användaren: ”a^x, e flyttas” (tools/mato1-exponential-ordning-2026-12-17.py och bygg-mato1-derivata-exponential-ax-2026-12-17.py).
+const LN2 = /\\ln(?![a-zA-Z])|\bln\s*\(/;
+const E2 = /(?<![\\a-zA-Zåäö]{2})(?<!\\)e\^|\\mathrm\{e\}|e⁰|talet e\b|\be upphöjt|\\exp/;
+test('derivata_exponential handlar om a^x: ingen e och ingen ln', () => {
+  const U = B.filter((q) => q.omr === 'derivata_exponential');
+  assert.ok(U.length >= 60, U.length);
+  assert.deepEqual(U.filter((q) => E2.test(synligt(q)) || LN2.test(synligt(q))).map((q) => q.id), []);
+  for (const n of [3, 4, 5]) assert.ok(U.filter((q) => q.traningsniva === n).length >= 2, `nivå ${n}`);
+});
+test('talet_e använder inte ln, och de flyttade korten minns sitt gamla område', () => {
+  assert.deepEqual(B.filter((q) => q.omr === 'talet_e' && LN2.test(synligt(q))).map((q) => q.id), []);
+  const Q = (id) => B.find((q) => q.id === id);
+  const flytt = { '2.1116': 'talet_e', '2.1135': 'talet_e', '2.1123': 'naturliga_logaritmer', '2.1633': 'naturliga_logaritmer', '2.820': 'exp_tillampningar',
+    '2.1627': 'derivata_a_x', '2.56': 'derivata_a_x', '2.1199': 'derivata_a_x', '2.826': 'naturliga_logaritmer', '2.1504': 'naturliga_logaritmer' };
+  for (const [id, omr] of Object.entries(flytt)) { assert.equal(Q(id).omr, omr, id); assert.equal(Q(id).kap, 2, id); assert.ok(Q(id).omrTidigare.length, id); }
+  const mc = Q('2.1605').alternativ; assert.equal(Q('2.1605').omr, 'derivata_exponential'); assert.equal(mc.filter((a) => a.ratt).length, 1); assert.equal(mc[0].ratt, false);
+  assert.match(mc.find((a) => a.ratt).txt, /0\{,\}5\^x/);
+});
+test('nya a^x-kort har omräknade svar', () => {
+  const Q = (id) => B.find((q) => q.id === id), nara = (a, b, e = 1e-9) => assert.ok(Math.abs(a - b) < e, `${a} ≠ ${b}`);
+  nara(Q('2.1922').rättSvar, 9.9); nara(Q('2.1923').rättSvar, -6 / 40 * 10); nara(Q('2.1924').rättSvar, 784 / 20000 * 30000);
+  nara(Q('2.1925').rättSvar, 3.47 / 5 * 20); nara(Q('2.1926').rättSvar, Math.SQRT2); nara(Q('2.1927').rättSvar, 50 / (29.1 / 500));
+  nara(Q('2.1928').rättSvar, Math.log10(5 / (23 / 80) / 80) / Math.log10(0.75)); nara(Q('2.1929').rättSvar, 1.5);
+  // räknarens avrundade f'(0) ger samma svar som den exakta derivatan inom toleransen
+  for (const [id, exakt] of [['2.1922', 9 * Math.log(3)], ['2.1924', 30000 * Math.log(1.04)], ['2.1925', 20 * Math.log(2)], ['2.1927', 50 / Math.log(1.06)],
+    ['2.1928', Math.log(5 / -Math.log(0.75) / 80) / Math.log(0.75)]]) assert.ok(Math.abs(exakt - Q(id).rättSvar) <= Q(id).tolerans, `${id} ${exakt}`);
+});

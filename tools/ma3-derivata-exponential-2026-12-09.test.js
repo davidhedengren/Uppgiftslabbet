@@ -17,11 +17,11 @@ test('32 kort 2.1602–2.1633 med rätt metadata och nivåer', () => {
   assert.deepEqual(nya.map((q) => q.id), Array.from({ length: 32 }, (_, i) => '2.' + (1602 + i)));
   const niv = { 1: 0, 2: 0, 3: 0, 4: 0 }, fam = {};
   for (const q of nya) {
-    assert.equal(q.omr, 'derivata_exponential', q.id);
+    assert.ok(q.omr === 'derivata_exponential' || (q.omrTidigare || []).includes('derivata_exponential'), q.id); /* 2026-12-17: e- och ln-kort flyttade till sina områden (tools/mato1-exponential-ordning-2026-12-17.py) */
     assert.equal(q.kap, 2, q.id);
     assert.deepEqual(q.kurs, ['1b', '1c'], q.id);
     niv[q.traningsniva]++;
-    fam[q.familj] = (fam[q.familj] || 0) + 1;
+    const fu = q.omr === 'derivata_exponential' ? q.familj : q.familjTidigare[q.familjTidigare.length - 1]; fam[fu] = (fam[fu] || 0) + 1; // flyttade kort räknas i sin gamla familj
     if (q.traningsniva === 4) { assert.equal(q.niva, 'C', q.id); assert.equal(q.poang, '0/2/0', q.id); }
   }
   assert.deepEqual(niv, { 1: 9, 2: 11, 3: 7, 4: 5 });
@@ -110,7 +110,7 @@ test('svaren räknas om', () => {
 
 test('flervalens rätta svar', () => {
   const ratt = (id) => Q(id).alternativ.find((a) => a.ratt).txt;
-  assert.match(ratt('2.1605'), /4e\^\{-x\}/);
+  assert.match(ratt('2.1605'), /4\\cdot0\{,\}5\^x/); /* 2026-12-17: e- och ln-kort flyttade till sina områden (tools/mato1-exponential-ordning-2026-12-17.py) */
   assert.match(ratt('2.1607'), /-0\{,\}5/);
   assert.match(ratt('2.1611'), /planar ut/);
   assert.match(ratt('2.1621'), /2 %/);

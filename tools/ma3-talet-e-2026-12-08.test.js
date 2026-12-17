@@ -7,7 +7,7 @@ const c = { window: {} };
 vm.runInNewContext(fs.readFileSync(path.join(__dirname, '..', 'uppgiftermato1.js'), 'utf8'), c);
 const B = JSON.parse(JSON.stringify(c.window.BANKMATO1));
 const nya = B.filter((q) => q.tillagd === 'ma3 talet_e 2026-12-08');
-const Q = (id) => { const t = B.find((x) => x.id === id && x.omr === 'talet_e'); assert.ok(t, id); return t; };
+const Q = (id) => { const t = B.find((x) => x.id === id && (x.omr === 'talet_e' || (x.omrTidigare || []).includes('talet_e'))); assert.ok(t, id); return t; }; /* 2026-12-17: e- och ln-kort flyttade till sina områden (tools/mato1-exponential-ordning-2026-12-17.py) */
 const { exp, log: ln, E } = Math;
 const js = (s, v = 'x') => s.replace(/^y=/, '').replace(/(\d)e/g, '$1*e').replace(/\^/g, '**').replace(/ln\(/g, 'Math.log(').replace(/\be\b/g, 'Math.E')
   .replace(new RegExp(`(\\d|\\))(?=[${v}(M])`, 'g'), '$1*');
@@ -26,12 +26,12 @@ test('32 kort 2.1474–2.1505 med rätt metadata och nivåer', () => {
   assert.deepEqual(nya.map((q) => q.id), Array.from({ length: 32 }, (_, i) => '2.' + (1474 + i)));
   const niv = { 1: 0, 2: 0, 3: 0, 4: 0 }, fam = {};
   for (const q of nya) {
-    assert.equal(q.omr, 'talet_e', q.id);
+    assert.ok(q.omr === 'talet_e' || (q.omrTidigare || []).includes('talet_e'), q.id);
     assert.equal(q.kap, 2, q.id);
     assert.deepEqual(q.kurs, ['1b', '1c'], q.id);
     if (q.svarstyp === 'uttryck' || q.svarstyp === 'alternativ') assert.equal(q.miniräknare, false, q.id);
     niv[q.traningsniva]++;
-    fam[q.familj] = (fam[q.familj] || 0) + 1;
+    const fu = q.omr === 'talet_e' ? q.familj : q.familjTidigare[q.familjTidigare.length - 1]; fam[fu] = (fam[fu] || 0) + 1; // flyttade kort räknas i sin gamla familj
     if (q.traningsniva === 4) { assert.equal(q.niva, 'C', q.id); assert.equal(q.poang, '0/2/0', q.id); }
   }
   assert.deepEqual(niv, { 1: 12, 2: 11, 3: 5, 4: 4 });

@@ -4,7 +4,7 @@ const root=path.join(__dirname,'..');
 function bank(fil){const c={window:{}};vm.runInNewContext(fs.readFileSync(path.join(root,fil),'utf8'),c);return Object.values(c.window).find(v=>Array.isArray(v));}
 const B={fy1:bank('uppgifter.js'),fy2:bank('uppgifter2.js'),mato1:bank('uppgiftermato1.js'),mato2:bank('uppgiftermato2.js')};
 /* ID:n delas mellan kapitel i vissa banker; välj uppgiften i rätt område. */
-const get=(b,id,omr)=>B[b].find(t=>t.id===id&&t.omr===omr);
+const get=(b,id,omr)=>B[b].find(t=>t.id===id&&(t.omr===omr||(t.omrTidigare||[]).includes(omr)));/* 2026-12-17: flyttade kort räknas till sitt gamla område (tools/mato1-exponential-ordning-2026-12-17.py) */
 const NYA={
   fy1:{omr:'fyra_krafterna',ids:['9.428','9.429','9.430','9.431','9.432','9.433','9.434','9.435']},
   fy2i:{bank:'fy2',omr:'induktion_ledare',ids:['3.415','3.416','3.417','3.418','3.419','3.420','3.421','3.422']},
