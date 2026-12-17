@@ -756,3 +756,38 @@ test('kalkylprogram: rubriker, egna delledtrådar, nya sammanhang och omräknade
   assert.equal(a.alternativ.find(x => x.ratt).txt, id('6.50').rättSvar[0]);
   assert.doesNotMatch(id('6.50').t + a.t, /<br>B\. /);
 });
+
+test('samhallsliv: rubriker, nya sammanhang i stället för kloner, svarsenheter och exakta svar', () => {
+  const omr = bank.filter(q => q.omr === 'samhallsliv');
+  assert.equal(omr.length, 57);
+  for (const q of omr) {
+    for (const s of [q.s, ...(q.spelDelar || []).map(d => d.s || '')]) {
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/class="facit-rubrik"/g) || []).length, q.id);
+      assert.doesNotMatch(s, /Steg \d:/, q.id);
+    }
+    const delLedtradar = (q.spelDelar || []).map(d => text(d.ledtrad));
+    assert.equal(new Set(delLedtradar).size, delLedtradar.length, q.id);
+  }
+  const texter = omr.map(q => text(q.t).trim());
+  assert.equal(new Set(texter).size, texter.length);
+  // Kloner som fått egna sammanhang.
+  assert.match(text(id('6.99').t), /pizzeria/); assert.match(text(id('6.108').t), /badhus/);
+  assert.match(text(id('6.109').t), /vattenförbrukning/); assert.match(text(id('6.98').t), /fond/);
+  assert.match(text(id('6.117').t), /årskort på gymmet/); assert.doesNotMatch(text(id('6.35').t), /figur/);
+  assert.doesNotMatch(text(id('6.24').t), /tredubbl/); assert.match(id('6.24').t, /<svg/);
+  // Svaren räknas om här.
+  nara(id('6.103').rättSvar, 14 / 42 * 100); nara(id('6.106').rättSvar, (1 - 0.75 ** (1 / 8) / 1.015) * 100);
+  nara(id('6.108').rättSvar, (1 - 0.88 * 1.1) * 100); nara(id('6.109').rättSvar, 35 / 250 * 100);
+  nara(id('6.98').rättSvar, 1.5 * 0.5 * 100); nara(id('6.117').rättSvar, 4680 / (3 * 52));
+  nara(id('6.112').rättSvar[1], (0.5 * 1200 * 0.75 + 0.3 * 1200 * 0.6 + 0.2 * 1200 * 0.9 - 840) / 216 * 100);
+  const forsta = (f, grans) => { let t = 0; while (!(f(t) > grans)) t++; return t; };
+  assert.equal(id('6.116').rättSvar, forsta(t => 30000 * 1.025 ** t, 35000));
+  assert.equal(id('6.121').rättSvar, forsta(t => { const a = 8640 * 1.035 ** t; return a / (a + 39360 * 1.005 ** t); }, 0.22));
+  assert.equal(id('6.120').rättSvar, Math.floor(690 / 32) + 1);
+  for (const x of ['6.22', '6.98', '6.103', '6.106', '6.108', '6.109', '6.110', '6.115', '6.119']) assert.equal(id(x).svarEnhet, '%', x);
+  assert.equal(id('6.21').svarEnhet, 'Mkr'); assert.equal(id('6.111').svarEnhet, 'm³');
+  assert.ok(!id('6.40').alternativ.some(a => /heltal|upp till 50/.test(a.txt)));
+  assert.ok(id('6.412').alternativ.some(a => a.txt === 'Pythagoras'));
+  assert.ok(id('6.414').alternativ.some(a => a.txt === 'Pascal och Fermat'));
+  assert.deepEqual([id('6.38').miniräknare, id('6.38').geogebra], [true, false]);
+});

@@ -1126,3 +1126,45 @@ Kontroller:
 - Tester som läser Ma1-banken: samma resultat utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
 
 Nästa: `samhallsliv` och `programmering` i kapitel 6.
+
+## Samhällsliv och matematikens historia (2026-12-17, kapitel 6)
+
+`tools/bygg-fas5-ma1-samhallsliv-2026-12-17.py`, 56 av 57 uppgifter ändrade (6.409 var redan bra).
+
+- Facit: varje steg har en rubrik med regeln eller formeln, till exempel ”Flera förändringar: multiplicera
+  förändringsfaktorerna”, ”Viktat medelvärde = total restid / antal personer” och ”Exponentiell modell”. Mallrubriken
+  ”Steg 1:” i 6.05, 6.95, 6.101 och 6.136 är borta. 6.39 och 6.112 har egna ledtrådar per delkort.
+- Kloner med nya sammanhang:
+
+  | Uppgift | Var samma som | Nu |
+  |---|---|---|
+  | 6.99, 6.108 | 6.102 a (energi per hushåll · antal hushåll) | pizzeria +20 % pris, −10 % antal (+8 %); badhus −12 % pris, +10 % besökare (−3,2 %) |
+  | 6.109 | 6.22 (elanvändning, procentuell minskning) | vattenförbrukning 250 → 215 m³ (14 %) |
+  | 6.98 | 6.101 (upp och ned lika många procent) | fond +50 % och −50 % (75 %) |
+  | 6.116 | 6.38 (1,8 % per år) | 2,5 % per år, 7 år |
+  | 6.117 | 6.120 (månadskort) | årskort på gym, 4 680 kr och 156 pass (30 kr) |
+
+- Verkliga sammanhang i stället för abstrakta: 6.17 (sålt soffa), 6.21 (fritid och kultur), 6.35 (Elin tänker på ett
+  tal; texten nämnde en figur som inte fanns), 6.94 (skoltidningen), 6.103 (bil och buss), 6.104 (Lisas resor till
+  jobbet), 6.105 (solpaneler), 6.107 (skolrestaurang), 6.110 (företag), 6.114 (vårdcentral), 6.137 (kafé).
+- Text och figurer:
+  - 6.24 sa att priset ”ser ut att tredubblas”, men med axeln 98–104 ser det ut som en fördubbling. Uppgiften har
+    fått ett stapeldiagram och ett sammanhang (kaffepris).
+  - 6.28: ”alternativt tidsystem” → ”påhittat tidssystem”.
+  - 6.111 och 6.113: ”ungefär” är borttaget, eftersom svaret är exakt.
+- Alternativ: 6.40 hade två meningslösa distraktorer (”procent får bara användas upp till 50 %”, ”92 är inte ett
+  heltal”), som är utbytta. ”Pythagoras ensam” → ”Pythagoras”, ”Pascal och Fermat endast” → ”Pascal och Fermat”,
+  ”Venn-diagram” → ”Venndiagram”.
+- Svarsfält: exakta värden med tolerans 1e-9 (6.103 = 100/3, 6.106, 6.111, 6.112 b = 42/216 · 100) och svarEnhet på
+  alla numeriska svar (%, Mkr, kWh, m³, kg, minuter, år, resor, platser, personer, invånare, deltagare). 6.117 har
+  miniräknare (4 680/156).
+- Låst värde behålls: 6.38 har miniräknare men inte GeoGebra.
+
+Kontroller:
+- `kg-fler.cjs` på alla 57 uppgifter (62 kort). ”20 %” godtas för 19,4 % i 6.112 b (korrekt avrundning). ”36 miljoner”
+  utan ”kronor” godtas inte med svarEnhet Mkr, men ”36”, ”36 Mkr” och ”36 miljoner kronor” godtas.
+- Mobil och dator med lösning (59 kort): inga breda rader. Genomlästa skärmbilder: 6.24 och 6.96.
+- Validatorn: inga fynd i området. Ma1 har ett fynd färre (51 och 145).
+- Tester som läser Ma1-banken: samma resultat utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
+
+Nästa: `programmering` i kapitel 6.
