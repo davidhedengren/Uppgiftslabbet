@@ -667,3 +667,24 @@ test('risk_sakerhet: rubriker i varje steg, nya tal i kloner, egna ledtrådar oc
   assert.equal(id('5.640').svarFormat, 'vinst_forlust');
   assert.match(id('5.68').s, /3\\cdot\\tfrac16\\cdot\\tfrac56\\cdot\\tfrac56/);
 });
+
+test('korrelation: rubriker i varje steg, nya sammanhang i kloner och egna ledtrådar', () => {
+  const omr = bank.filter(q => q.omr === 'korrelation');
+  assert.equal(omr.length, 85);
+  for (const q of omr) {
+    for (const s of [q.s, ...(q.spelDelar || []).map(d => d.s || '')]) {
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/class="facit-rubrik"/g) || []).length, q.id);
+      assert.doesNotMatch(s, /Steg 1:|Korrelation visar inte orsak; en tredje|Positiv korrelation: y ökar när x ökar\. Negativ/, q.id);
+    }
+  }
+  const serier = ['5.194', '5.195', '5.196', '5.494', '5.495', '5.496', '5.497', '5.498', '5.499', '5.500', '5.501', '5.502',
+    '5.503', '5.504', '5.505', '5.506', '5.507', '5.508', '5.509', '5.510', '5.511', '5.512', '5.513', '5.514', '5.515',
+    '5.516', '5.517'];
+  assert.equal(new Set(serier.map(x => text(id(x).ledtrad))).size, serier.length);
+  assert.equal(omr.filter(q => /glass/i.test(text(q.t))).length, 1);
+  assert.equal(omr.filter(q => /brand/i.test(text(q.t))).length, 2);
+  assert.equal(omr.filter(q => /skostorlek/i.test(text(q.t))).length, 1);
+  const texter = omr.map(q => text(q.t.replace(/<svg[\s\S]*?<\/svg>/g, '')).trim());
+  assert.equal(new Set(texter).size, texter.length);
+  assert.doesNotMatch(JSON.stringify(id('5.199').alternativ), /diagrammet ensamt/);
+});

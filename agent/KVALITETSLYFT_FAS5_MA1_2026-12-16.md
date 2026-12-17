@@ -960,3 +960,38 @@ Kontroller:
   Genomlästa skärmbilder: 5.570 och 5.40 c.
 - Validatorn: inga fynd i området.
 - Tester som läser Ma1-banken: samma resultat utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
+
+## Korrelation och kausalitet (2026-12-17)
+
+Skript: `tools/bygg-fas5-ma1-korrelation-2026-12-17.py`. Det ändrar 78 av de 85 uppgifterna i `korrelation`. 5.678–5.684
+hade redan rubriker och genomtänkta facit och lämnas orörda.
+
+Brister och åtgärder:
+- Rubriker:
+  - De flesta facit var en eller två punkter utan rubrik. Sju började med ”Steg 1:”, och tjugo hade samma tre mallrubriker.
+  - Nu säger varje rubrik vad man gör i uppgiften: läser riktningen, bedömer spridningen, söker en bakomliggande
+    variabel, vänder på orsaksriktningen eller lottar grupper i ett experiment.
+- Kloner:
+
+  | Uppgift | Var samma som | Nu |
+  |---|---|---|
+  | 5.185 och 5.503 | glass och badolyckor i 5.81 | solkräm och grillkol, solglasögon och getingstick |
+  | 5.505 | glass och drunkning | vinterjackor och förkylningar |
+  | 5.186 och 5.506 | brandstationer och bränder i 5.08 | restauranger med fler anställda, skidorter med fler pistmaskiner |
+  | 5.509 | skostorlek och läsförmåga i 5.80 | fönster och elräkning |
+
+- 5.71, 5.75, 5.77 och 5.166 hade exakt samma text: ”Beskriv korrelationen i punktdiagrammet.” Nu säger texten vad
+  axlarna visar. Figurerna är oförändrade.
+- Gemensamma ledtrådar:
+  - Serierna 5.194–5.196, 5.494–5.502 och 5.503–5.517 hade gemensamma ledtrådar. Nu har alla egna.
+  - Ledtrådarna i 5.503–5.517 handlade om bakomliggande variabler även i frågor om kontrollgrupp, omvänd kausalitet och
+    slumpning.
+- 5.199: rätt alternativ hänvisade till ett diagram som inte finns. Nu står ”undersökningen”.
+
+Kontroller:
+- `kg-sjalvrattning-kontroll.cjs` på alla 85 uppgifter (90 kort med delkort): 0 fel.
+- Mobil och dator med lösning (81 kort): inga för breda rader. Genomlästa skärmbilder: 5.509 och 5.74. Efter
+  genomläsningen fick rubrikerna med en bakomliggande variabel formen ”Bakomliggande variabel som påverkar båda: …” i
+  stället för två kolon.
+- Validatorn: inga fynd i området. Ma1 har nu 52 varningar i stället för 53.
+- Tester som läser Ma1-banken: samma resultat utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
