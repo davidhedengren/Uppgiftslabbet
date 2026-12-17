@@ -86,5 +86,6 @@ test('språkgenomläsningen av äldre kort', () => {
   for (const id of ['4.509', '4.511']) assert.match(Q(id).ledtrad, /\\\(\\sin v\\\)/, id);
   for (const id of ['4.204', '4.420']) assert.doesNotMatch(Q(id).ledtrad, /mellanliggande/, id);
   // svaren är oförändrade
-  nara('4.125', T(8, 11, 42)); nara('4.204', T(6.4, 6.4, 38));
+  // 4.125 frågar sedan 2026-12-17 efter höjden mot sidan 11 cm (dubblett av 4.17).
+  nara('4.125', 2 * T(8, 11, 42) / 11); nara('4.204', T(6.4, 6.4, 38));
 });

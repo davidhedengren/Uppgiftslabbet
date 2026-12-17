@@ -50,7 +50,7 @@ test('talsvaren räknas om', () => {
   lika('1.1444', 2 * 500 - 1.5 * 500); lika('1.1445', gr((x) => (2 * x * x - 8) / (x + 2), -2));
   lika('1.1446', -((-1) ** 2 - 3 - 1)); assert.deepEqual(Q('1.1447').rättSvar, [2, 4]);
   assert.deepEqual(Q('1.1448').rättSvar, [2, 5]); assert.equal(Q('1.1448').svarsstruktur, 'mängd');
-  lika('1.1450', 12 / 4); lika('1.1451', gr((x) => (x * x - 4 * x) / x, 0)); lika('1.1452', 16 - 32);
+  lika('1.1450', 12 / 4); lika('1.1451', gr((x) => (x * x - 4 * x) / x, 0)); lika('1.1452', 0.5 * 8 ** 2 - 8 * 8); /* nya tal 2026-12-17 */
   lika('1.1453', -2); assert.ok(Number.isFinite(gr((x) => (x + 2) / (x * x - 4), -2)));
   lika('1.1454', 4); assert.equal(4 + 3, 2 * 4 - 1);
   assert.deepEqual(Q('1.1455').rättSvar, [5, 3]);
