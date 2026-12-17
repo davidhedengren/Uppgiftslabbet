@@ -1462,3 +1462,46 @@ Kontroller:
 - Tester som läser Ma1-banken: samma resultat som före ändringen, utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
 
 Nästa: `kostnadsberakningar`.
+
+## Kostnadsberäkningar (2026-12-17, kapitel 7)
+
+Byggskript: `tools/bygg-fas5-ma1-kostnadsberakningar-2026-12-17.py`. Alla 51 uppgifter är ändrade. I 7.789 är bara
+”Svara i kronor.” borttaget.
+
+- Mallrubrikerna ”Antal gånger pris per styck” (nio facit), ”Totalkostnad: summera alla delkostnader” (sju), ”Moms:
+  pris inkl. moms = …” (åtta), ”Rabatt/Påslag/Tillägg: multiplicera med förändringsfaktorn” och ”Procent av ett tal …”
+  är ersatta. Rubrikerna säger nu vad som räknas ut, till exempel ”15 % rabatt: man betalar 85 %”. Ungefär en
+  tredjedel av facit saknade rubriker.
+- 7.470–7.485 delade ledtråden ”Dela upp kostnaden i delar …”, också för moms, rabatt och bruttovinst. Delkorten i
+  7.31, 7.84, 7.169, 7.170 och 7.171 hade huvudkortets ledtråd. 7.168 hade hela uträkningen i ledtråden. Alla har nu
+  egna ledtrådar.
+- Delkortet 7.166 a började mitt i ett tal (”000 kr/år i drift …”). Uppgiften hade dessutom erbjudandena A och B och
+  svarsalternativen A–D. Nu heter alternativen panna och bergvärme med modellerna \(P(x)\) och \(B(x)\).
+- Trasiga enheter ”k r” (7.162, 7.165, 7.168, 7.171) och ”60 W” i en formel (7.484) är lagade. 7.171 hade b och c
+  inuti a:s steg.
+- ”Svara i kr.” i uppgiftstexten (7.07, 7.163, 7.165, 7.167, 7.168, 7.789) och avrundningskrav i kgInstruktion (7.07,
+  7.162, 7.532, 7.747) är borttagna. Svar som var text (”2320”, ”456”, ”336” …) är nu tal med enheten kr. 7.19
+  (950/110 h), 7.162 och 7.532 (5 798,88 kr) lagras exakt.
+- Nya tal eller sammanhang där korten liknade varandra:
+
+  | Uppgift | Nu | Svar |
+  |---|---|---|
+  | 7.165 | golvslipare 5,5 timmar (hade samma svar som 7.31 a) | 4 710 kr |
+  | 7.478 | pellets 3,78 kr/kg (var bensin, som 7.747) | 793,80 kr |
+  | 7.483 | glasskiosk (var kaffe, som 7.792) | 60 glassar |
+  | 7.167 | 14 stolar och frakt (samma mall som 7.163) | 3 820 kr |
+
+  Sammanhang har också lagts till i 7.07 (låssmed), 7.20 (klinker), 7.31 (målare), 7.70 (tennisbollar), 7.71
+  (bageri), 7.84 (tvättmaskin), 7.163 (vattenflaskor), 7.164 (badrumsrenovering), 7.168 (tallrikar), 7.169
+  (rörmokare), 7.170 (skyddshandskar), 7.171 (plattsättare), 7.470, 7.472, 7.473, 7.477 och 7.485.
+- Låsta värden behålls: 7.07 (`felrapporter-2026-10-12-0958`), 7.740–7.751 (`ma1-omgang-d-2026-10-24`) och
+  7.789–7.792 (`fellogg-2026-11-04-0757`, `ma1-niva3-omgang-b-2026-10-25`).
+
+Kontroller:
+- `kg-fler.cjs` på alla 51 uppgifter (71 kort): inga verkliga fel. KG godtar korrekt avrundade svar som 9 för 8,64
+  och 2 041 för 2 041,20, och 6 537 för 6 537,50, som ligger precis på avrundningsgränsen.
+- Mobil och dator med lösning (63 kort): inga breda rader. Genomläst skärmbild: 7.166a.
+- Validatorn: inga fynd i området (51 och 139).
+- Tester som läser Ma1-banken: samma resultat som före ändringen, utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
+
+Nästa: `sakerhetsmarginaler`.

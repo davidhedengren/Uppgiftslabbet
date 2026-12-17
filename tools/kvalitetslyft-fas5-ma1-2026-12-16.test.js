@@ -990,3 +990,32 @@ test('spill_svinnostnad: rubriker, egna ledtrådar, inga avrundningskrav och oli
   nara(id('7.539').rättSvar[1], (5 * 4.2 - 14 * 1.3) / (5 * 4.2) * 100);
   nara(id('7.30').rättSvar[0], 25 * 1.12);
 });
+
+test('kostnadsberakningar: rubriker, egna ledtrådar, hela delkort och svar som tal', () => {
+  const omr = bank.filter(q => q.omr === 'kostnadsberakningar');
+  assert.equal(omr.length, 51);
+  for (const q of omr) {
+    for (const s of [q.s, ...(q.spelDelar || []).map(d => d.s || '')]) {
+      assert.ok((s.match(/<li>/g) || []).length > 0, q.id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/class="facit-rubrik"/g) || []).length, q.id);
+      assert.doesNotMatch(s, /Antal gånger pris per styck|Totalkostnad: summera alla|Moms: \\\(|förändringsfaktorn<\/p>|\d k r\b/, q.id);
+    }
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      assert.doesNotMatch(String(d.kgInstruktion || ''), /Avrunda/, q.id);
+      assert.doesNotMatch(text(d.t), /Svara i (kr|kronor)\./, q.id);
+      assert.match(text(d.t).trim(), /^[A-ZÅÄÖ]/, q.id);
+    }
+    const svar = Array.isArray(q.rättSvar) ? q.rättSvar.flat() : [q.rättSvar];
+    for (const v of svar) if (typeof v === 'string') assert.ok(!/^\d/.test(v), `${q.id}: ${v}`);
+  }
+  const ledtradar = Array.from({ length: 16 }, (_, i) => text(id(`7.${470 + i}`).ledtrad));
+  assert.equal(new Set(ledtradar).size, 16);
+  for (const x of ['7.31', '7.84', '7.169', '7.170']) {
+    const lt = id(x).spelDelar.map(d => text(d.ledtrad));
+    assert.ok(new Set(lt).size > 1, x);
+  }
+  assert.notEqual(id('7.165').rättSvar, id('7.31').rättSvar[0]);
+  nara(id('7.165').rättSvar, 5.5 * 520 + 1850); nara(id('7.478').rättSvar, 210 * 3.78);
+  nara(id('7.19').rättSvar, 950 / 110); nara(id('7.532').rättSvar, 24 * 1.08 * 189 + 20 * 45);
+  nara(id('7.162').rättSvar, 46 * 1.07 * 285 + 650);
+});
