@@ -638,3 +638,31 @@ Kontroller:
   graferna i 4.138 och 4.140. Etiketten y = 85 i 4.138 flyttades bort från y-axelns siffror.
 - Validatorn: inga fynd i området, INFO i Ma1 163 → 160. Tester som läser Ma1-banken: samma resultat och samma antal fel
   i de redan felande testerna före och efter.
+
+## Addition och subtraktion av vektorer (2026-12-17)
+
+Skript: `tools/bygg-fas5-ma1-vektor-addition-subtraktion-2026-12-17.py`, alla 42 uppgifter i `vektor_addition_subtraktion`.
+
+Brister och åtgärder:
+- Facit var oftast en rad med summan eller differensen. Nu följer alla FACITMALL, med regeln komponent för komponent i
+  rubriken (addition, subtraktion, multiplikation med tal eller längdformeln) och uträkningen i samma steg.
+- Andragradsekvationerna i 4.24 (\((a+3)^2+(a+2)^2=25\)) och 4.107 (\(13a^2-30a+17=0\)) löses grafiskt med graf och
+  avläst skärning, och pq-formeln står som alternativ. 4.107 får exakta rötter \(a=1\) och \(a=\tfrac{17}{13}\).
+  Båda har `geogebra: true` och `miniräknare: true`.
+- Mallserien 4.482–4.489 hade samma text och samma ledtråd. Nu har varje uppgift egen fråga och ledtråd.
+- Kloner och nya sammanhang: 4.124 frågade efter samma addition som 4.106 och frågar nu efter \(\vec u-\vec v=(5,-8)\).
+  4.130 gav samma summa som 4.125 b och frågar nu efter \(\vec v-\vec u=(2,-3)\). 4.490 hade samma ekvation som
+  4.154 a och handlar nu om en drönare, svar \((9,-3)\). 4.236 är en skattjakt, och 4.492 har ny text.
+- 4.577 (båt över en flod) är uppdelad i a) farten mot land, 5 m/s, och b) avdriften, 150 m.
+- 4.129 b (robotens totala sträcka) har det exakta värdet \(5+\sqrt{53}+\sqrt{37}+\sqrt5\) med toleransen 1e-9. Ordet
+  ”exakt” i texten (”föra roboten exakt tillbaka”) stängde av KG:s fria avrundning, så att inte ens 20,6 godtogs, och
+  togs bort. Lärdom: ord som exakt, decimal, avrunda och heltal i en kort text gör att KG kräver facitvärdet.
+- 4.125 c behåller ”exakt”, eftersom den delen tränar exakt form (svarsformatet är uttryck).
+
+Kontroller:
+- `kg-sjalvrattning-kontroll.cjs` på alla 42 uppgifter och 20 delkort: 0 fel. Nya svar prövades med rätta och felaktiga
+  elevsvar, och 4.129 b godtar 20,6, 20,60, 20,599 och 21 men inte 20,7.
+- Mobil och dator med lösning: inga för breda rader efter uppdelning i 4.24, 4.129 a, 4.187, 4.236, 4.237 och 4.238.
+  Genomlästa skärmbilder: graferna i 4.24 och 4.107. Etiketten (1, 25) i 4.24 flyttades bort från y-axelns siffror.
+- Validatorn: inga fynd i området, INFO i Ma1 160 → 158. Tester som läser Ma1-banken: samma resultat och samma antal fel
+  i de redan felande testerna före och efter.

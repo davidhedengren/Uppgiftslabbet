@@ -487,3 +487,25 @@ test('vektor_absolutbelopp: steglistor, grafisk lösning, inga mallserier, färr
   assert.equal(id('4.08').rättSvar, '41'); assert.equal(id('4.505').rättSvar, 61);
   assert.equal(id('4.195').svarEnhet, 'm'); assert.equal(id('4.504').svarEnhet, 'km');
 });
+
+test('vektor_addition_subtraktion: steglistor, grafisk lösning, varierad serie och nya svar', () => {
+  const omr = bank.filter(q => q.omr === 'vektor_addition_subtraktion');
+  assert.equal(omr.length, 42);
+  for (const q of omr) {
+    assert.match(q.s, /facit-steglista/, q.id);
+    assert.doesNotMatch(q.s, /Steg 1:|Metod:/, q.id);
+    assert.doesNotMatch(String(q.kgInstruktion || ''), /Avrunda/, q.id);
+  }
+  const serie = ['4.482', '4.483', '4.484', '4.485', '4.486', '4.487', '4.488', '4.489'];
+  assert.equal(new Set(serie.map(x => text(id(x).t).replace(/\(.*?\)/g, ''))).size, serie.length);
+  assert.equal(new Set(serie.map(x => text(id(x).ledtrad))).size, serie.length);
+  // Andragradsekvationer löses grafiskt (FACITMALL) med pq-formeln som alternativ.
+  for (const x of ['4.24', '4.107']) {
+    assert.match(id(x).s, /<svg/, x); assert.match(id(x).s, /pq-formeln/, x); assert.equal(id(x).geogebra, true, x);
+  }
+  assert.deepEqual(id('4.124').rättSvar, [5, -8]);
+  assert.deepEqual(id('4.130').rättSvar, [2, -3]);
+  // "exakt" i texten stänger av KG:s fria avrundning; 4.129 b ska godta 20,6.
+  assert.doesNotMatch(id('4.129').t, /exakt/);
+  nara(id('4.129').rättSvar[1], 5 + Math.sqrt(53) + Math.sqrt(37) + Math.sqrt(5));
+});
