@@ -272,3 +272,23 @@ test('potensekvationer: inga mallfacit, nya tal i klonerna och exakta svar', () 
     for (const d of id(x).spelDelar) assert.ok(d.t.startsWith(intro), x + d.etikett);
   }
 });
+
+test('kvadratrotter: inga mallfacit, lagat facit i 4.552, nya tal i dubbletterna och exakta svar', () => {
+  const omr = bank.filter(q => q.omr === 'kvadratrotter');
+  for (const q of omr) {
+    assert.doesNotMatch(q.s, /Kvadratroten: \\\(\\sqrt a\\\) är det positiva tal/, q.id);
+    assert.match(q.s, /facit-steglista/, q.id);
+  }
+  assert.match(id('4.552').s, /7\^2=49\\lt50\\lt64=8\^2/);
+  assert.match(id('4.556').t, /x\^2=121/);
+  assert.equal(id('4.556').alternativ.filter(a => a.ratt).length, 1);
+  assert.match(id('4.555').t, /\\sqrt\{4\\cdot81\}/);
+  assert.doesNotMatch(id('4.555').t, /räknare/);
+  assert.equal(id('4.555').rättSvar, 18);
+  assert.match(text(id('4.553').t), /schackbräde/);
+  assert.match(text(id('4.759').t), /dansbana/);
+  const nara = (x, v) => assert.ok(Math.abs(Number(id(x).rättSvar) - v) < 1e-9 && id(x).tolerans <= 1e-9, x);
+  nara('4.557', Math.sqrt(20)); nara('4.558', Math.sqrt(30)); nara('4.565', Math.sqrt(1200));
+  nara('4.600', Math.sqrt(19265)); nara('4.601', Math.sqrt(18.25)); nara('4.602', Math.sqrt(1.13 / Math.PI));
+  nara('4.603', 8.5 / Math.SQRT2); nara('4.759', Math.sqrt(50 / Math.PI));
+});

@@ -337,3 +337,32 @@ Kontroller:
 - Mobil och dator med lösning för alla kort: inga för breda rader. Genomlästa skärmbilder: 3.627 och 3.537.
 - Validatorn: inga nya fynd i området, INFO i Ma1 172 → 171. Tester som läser Ma1-banken: samma resultat före och
   efter (`ma1-omgang-c` kräver unika svar för 3.620–3.655, därför 289 i 3.426).
+
+## Kvadratrötter (2026-12-17, första området i kapitel 4)
+
+Skript: `tools/bygg-fas5-ma1-kvadratrotter-2026-12-17.py`, alla 33 uppgifter.
+
+Brister och åtgärder:
+- Mallrubriken ”Kvadratroten: \(\sqrt a\) är det positiva tal vars kvadrat är \(a\)” stod i 12 uppgifter. Nu säger
+  rubrikerna vad steget gör, till exempel ”Kvadratens sida är roten ur arean: \(s=\sqrt{A}\)”, ”Ringa in talet:
+  \(13^2=169\) och \(15^2=225\)” och ”Börja med heltalen: \(7\cdot7=49\)”.
+- Trasigt facit i 4.552: ett rått < i formeln gjorde att allt efter ”\(7^2=49\)” försvann. Nu står `\lt` där.
+- Facit utan rubriker eller steglista (4.560, 4.566, 4.581, 4.585, 4.598–4.603 och 4.759) följer nu FACITMALL med
+  formeln i rubriken (”Pythagoras sats: \(a^2+b^2=c^2\)”, ”Cirkelns area: \(A=\pi r^2\)”). 4.566 räknar nu med antalet
+  plattor längs en sida, så att kvadratroten syns, och har areaskalan som kontroll.
+- Dubbletter:
+  - 4.556 var samma ekvation som 3.438 (\(x^2=81\)). Den är nu \(x^2=121\), med nya alternativ.
+  - 4.555 och 4.761 var båda \(\sqrt{16\cdot9}\). 4.555 är nu \(\sqrt{4\cdot81}\), och ”utan räknare” är borta ur texten.
+  - 4.553 var en tomt till (som 4.565) och är nu ett schackbräde i cm.
+  - 4.759 var en rabatt till (som 4.585) och är nu en dansbana. Talen är kvar, eftersom `ma1-omgang-b-trad` låser
+    dem.
+- Exakta svar: 4.557, 4.558, 4.565 och 4.600–4.603 hade avrundade facitvärden. 4.585, 4.753, 4.758 och 4.759 hade
+  för stor tolerans, så att till exempel 3,98 godtogs för 3,989. Nu gäller exakta värden med `tolerans` 1e-9.
+  4.557 och 4.558 har talformat i stället för `decimalform`, som underkände korrekt avrundade svar.
+- Långa Pythagorasrader är brutna för mobil.
+
+Kontroller:
+- `kg-sjalvrattning-kontroll.cjs` på alla 33 kort med godkända och underkända svar: 0 fel. Kvar: 4.600 godtar ”140”,
+  som är avrundat till tiotal (känd generositet), och 4.602 kräver två decimaler enligt `kgInstruktion`.
+- Mobil och dator med lösning: inga för breda rader. Genomläst skärmbild: 4.759.
+- Validatorn: inga fynd i området, INFO i Ma1 är 171. Tester som läser Ma1-banken: samma resultat före och efter.
