@@ -127,7 +127,7 @@ test('Rutnätsuppgifter: komposanter, storlek, vinkel och riktning stämmer med 
       // Fas 5. I de här tio d-delarna efterfrågas en balanserande kraft.
       const balans = [928,932,935,938,942,947,949,952,956,957].some(n => t.id === '4.' + n);
       if (balans) {
-        assert.match(d[3].fraga, /balansera|noll|vattenmotståndet|övriga vågräta/);
+        assert.match(d[3].fraga, /balansera|noll|vattenmotståndet|övriga (vågräta|horisontella)/ /* 2026-12-17: horisontell enligt lärarens språk */);
         assert.equal(ratt[0].txt, riktning(-fx, -fy), t.id);
         assert.ok(d[3].alternativ.some(a => !a.ratt && a.txt === riktning(fx, fy)), t.id);
       } else {

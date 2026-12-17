@@ -31,7 +31,8 @@ function fixtureRepo(tasks) {
   const banks = [
     ['uppgifter.js', 'BANK'], ['uppgifter2.js', 'BANK2'], ['uppgifterma1.js', 'BANKMA1'],
     ['uppgifterma2.js', 'BANKMA2'], ['uppgiftermatf1.js', 'BANKMATF1'],
-    ['uppgiftermato1.js', 'BANKMATO1'], ['uppgiftermato2.js', 'BANKMATO2']
+    ['uppgiftermato1.js', 'BANKMATO1'], ['uppgiftermato2.js', 'BANKMATO2'],
+    ['uppgifterai.js', 'BANKAI'] // 2026-12-17: AI-kursen har egen bank sedan 2026-11-11
   ];
   for (const [file, variable] of banks) fs.writeFileSync(path.join(dir, file), `window.${variable}=${JSON.stringify(file === 'uppgifter.js' ? tasks : [])};\n`);
   return dir;
@@ -353,9 +354,10 @@ test('fails closed when a finding is attached to another bank, task, figure, or 
   }
 });
 
-test('uses the project course names for all seven bank files', () => {
+test('uses the project course names for all eight bank files', () => {
   const extraction = extractAll(path.resolve(__dirname, '..'));
   assert.deepEqual(Object.fromEntries(extraction.banks.map((item) => [item.bank, item.course])), {
+    'uppgifterai.js': 'Artificiell intelligens',
     'uppgifter.js': 'Fysik - nivå 1',
     'uppgifter2.js': 'Fysik - nivå 2',
     'uppgifterma1.js': 'Matematik - nivå 1',
