@@ -83,6 +83,11 @@ identiska uppgiftstexter inom området).
 | mato1 | absolutbelopp | 7 | Kvalitetslyft fas 5 (Claude Opus 5.5), hela området (76 kort) läst; sammanhangen är redan realistiska. `mato1_topp_absolutbelopp.py`. ”Grafen visar”, ”x-värde”, ”För funktionen f(x) = …, bestäm”, ”Funktionen går genom punkterna” → ”Grafen till … går genom”, ”För vilka a”. |
 | mato1 | faktorisera_polynom | 4 | Kvalitetslyft fas 5 (Claude Opus 5.5), hela området (78 kort) läst; språket är redan i gott skick. `mato1_topp_faktorisera_polynom.py`. ”Grafen visar ett tredjegradspolynom … Den tangerar x-axeln”, x och y formelsatta. |
 | mato1 | polynomekvationer | 20 | Kvalitetslyft fas 5 (Claude Opus 5.5), hela området (82 kort) läst. `mato1_topp_polynomekvationer.py`. ”Grafen/Tabellen visar”, ”Ange gränsvärdena exakt” (inget gränsvärde) → ”gränserna”, kubens mått utan enheter, ”Det gäller att” två gånger i rad, punkt efter displayformler (13 kort), x formelsatt. |
+| mato1 | rationella_ekvationer | 11 | Kvalitetslyft fas 5 (Claude Opus 5.5), hela området läst. `mato1_topp_rationella_ekvationer.py`. Fråga läraren: 1.68 och 1.533 har samma ekvation. |
+| mato1 | algebra_polynom | 5 | Kvalitetslyft fas 5 (Claude Opus 5.5), hela området (78 kort) läst; språket är redan i gott skick. `mato1_topp_algebra_polynom.py`. Decimalkomma, ”Man vet att” → ”Det gäller också att”, ”kvadratiskt land” → ”odlingsland”. |
+| mato1 | rakna_rationella | 4 | Kvalitetslyft fas 5 (Claude Opus 5.5), hela området (79 kort) läst; språket och sammanhangen är redan i gott skick. `mato1_topp_rakna_rationella.py`. Punkt efter displayformler. |
+| mato1 | polynomfunktioner | 18 | Kvalitetslyft fas 5 (Claude Opus 5.5), hela området (84 kort) läst. `mato1_topp_polynomfunktioner.py`. Funktioner som saknade namn fast f(x) efterfrågas (1.1064–1.1069), ”x = −2, x = 1” i samma formel, ”Grafen/Tabellen visar”, ”Se figur.” |
+| mato1 | rationella_uttryck | 17 | Kvalitetslyft fas 5 (Claude Opus 5.5), hela området (77 kort) läst. `mato1_topp_rationella_uttryck.py`. T, v och x formelsatta, punkt efter displayformler (9 kort; 1.424 är låst av ett äldre test), ”Man vet att”. |
 
 Samordning: `agent/KVALITETSLYFT_2026-12-16.md` (fas 5, redaktionell granskning) är samma arbete; den här sessionen för in sina områden där.
 
