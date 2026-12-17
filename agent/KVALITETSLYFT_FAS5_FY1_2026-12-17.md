@@ -49,4 +49,14 @@ Alla 230 kort i `normalkraft`, `friktion` och `lutande_plan` är genomlästa. 36
 - 4.1147 hade samma vilofriktionstal och svar som 4.118 a och har nu talet 0,40, med svaret 3,9 m/s². 4.1201 hade samma backe och friktionstal som 4.104 a. Backen lutar nu 15° och friktionstalet är 0,10, med svaret 1,59 m/s². Testerna `fysik1-kapitel4` och `fysik1-lutande-plan` följer de nya talen.
 - ”Grafen/Tabellen visar” är ändrat i 4.1359, 4.1360 och 4.1439. I 4.551 och 4.552 står det nu ”kraften 300 N, riktad …” i stället för ”300 N, riktat …”.
 
-Områdena står i KLARA. Rättningen ger samma resultat som tidigare. Felet i 4.30 d finns kvar: KG godtar inte facitsvaret ”3”, men det fanns redan före ändringen och gäller inte texten. Nästa steg är resten av kapitel 4, med början i `fjaderkraft` och `luftmotstand`.
+Områdena står i KLARA. Rättningen ger samma resultat som tidigare. Felet i 4.30 d finns kvar: KG godtar inte facitsvaret ”3”, men det fanns redan före ändringen och gäller inte texten. Fortsättning nedan.
+
+## Resten av kapitel 4: tyngdkraft, fjädrar, gravitation, moment och blandat (17 december, Claude Code/Opus 5.5)
+
+De fem återstående områdena omfattar 462 kort. 56 av dem har ändrats med `tools/sprak/omskr/fy1_kap4_rest_2026-12-17.py`.
+
+- 45 kort beskrev en massa som en tyngd, till exempel ”En person väger 70 kg”. Felet är särskilt olyckligt i `tyngdkraft`, där eleven ska skilja massa från tyngd. I 4.215 frågas efter personens massa på månen. Nu står det ”har massan” eller ”med massan”. Massor i parentes har skrivits ut, till exempel ”en astronaut (120 kg)” i 4.735–4.753.
+- Elva kort började en mening med ”Grafen visar …” eller ”Tabellen visar …”. De har nu ”Figuren visar …” eller ”I tabellen visas …”.
+- Kort med samma svar i samma område har kontrollerats. Ingen dubblett hittades, bara tillfälligt lika tal.
+
+Hela kapitel 4 står nu i KLARA i toppklasstestet. Fy1-testerna har samma resultat som på `acbb8f7f`. Alla tolv fel fanns redan före ändringarna, och tre av dem kommer från det ospårade testet om effektutveckling. Rättningen är oförändrad.
