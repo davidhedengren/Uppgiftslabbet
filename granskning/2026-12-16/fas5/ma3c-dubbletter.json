@@ -1,0 +1,2480 @@
+{
+ "par": [
+  {
+   "kort": [
+    {
+     "id": "2.85",
+     "omr": "andraderivatan",
+     "niva": 2,
+     "text": "Figuren visar grafen till \\(f\\). [figur] a) Bestäm ungefär var \\(f^{\\prime}(x)=0\\). b) Ange, inom det visade området, intervall där \\(f\\) är växande respektive avtagande.",
+     "svar": [
+      [
+       -1,
+       1
+      ],
+      null
+     ]
+    },
+    {
+     "id": "2.90",
+     "omr": "andraderivatan",
+     "niva": 2,
+     "text": "Figuren visar grafen till \\(f\\). [figur] a) Avläs ungefär var \\(f^{\\prime}(x)=0\\). b) På vilka intervall är \\(f\\) växande och på vilka är den avtagande, inom det visade området?",
+     "svar": [
+      [
+       -1,
+       1
+      ],
+      null
+     ]
+    }
+   ],
+   "forslag": "Ändra 2.90 (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "3.93",
+     "omr": "andraderivatan",
+     "niva": 3,
+     "text": "För funktionen \\(f\\) gäller att \\[f(x)=x^3-6x^2+9x+1.\\] Bestäm alla extrempunkter och deras karaktär.",
+     "svar": null
+    },
+    {
+     "id": "3.117",
+     "omr": "extrempunkter",
+     "niva": 3,
+     "text": "För funktionen \\(f\\) gäller att \\[f(x)=x^3-6x^2+9x+1.\\] Bestäm funktionens extrempunkter och ange vilken som är maximi- respektive minimipunkt.",
+     "svar": null
+    }
+   ],
+   "forslag": "Behåll båda (repetition i ett nytt område)"
+  },
+  {
+   "kort": [
+    {
+     "id": "2.384",
+     "omr": "andringskvoter",
+     "niva": 2,
+     "text": "Bestäm ändringskvoten för \\(f(x)=x^2+1\\) mellan \\(x=1\\) och \\(x=3\\).",
+     "svar": 4
+    },
+    {
+     "id": "2.618",
+     "omr": "andringskvoter",
+     "niva": 2,
+     "text": "För funktionen \\(f\\) gäller att \\(f(x)=x^2+1\\). Bestäm den genomsnittliga förändringshastigheten från \\(x=1\\) till \\(x=3\\).",
+     "svar": 4
+    },
+    {
+     "id": "2.1346",
+     "omr": "derivatans_definition",
+     "niva": 1,
+     "text": "Figuren visar grafen till \\(f(x)=x^2+1\\). [figur] Beräkna differenskvoten för \\(f\\) mellan \\(x=1\\) och \\(x=3\\).",
+     "svar": 4
+    }
+   ],
+   "forslag": "Ändra 2.618 (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "4.17",
+     "omr": "areasatsen",
+     "niva": 2,
+     "text": "Två sidor i en triangel är 8 cm och 11 cm. Vinkeln mellan dem är 42°. [figur] Bestäm triangelns area.",
+     "svar": 29.44
+    },
+    {
+     "id": "4.125",
+     "omr": "areasatsen",
+     "niva": 2,
+     "text": "En triangel har sidorna 8 cm och 11 cm, och vinkeln mellan dem är 42°. Hur stor är arean? [figur]",
+     "svar": 29.4
+    }
+   ],
+   "forslag": "Ändra 4.125 (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "2.138",
+     "omr": "begreppet_derivata",
+     "niva": 2,
+     "text": "En bil kör längs en rak väg och befinner sig \\(s(t)=t^3-6t^2+15t\\) meter från startpunkten efter \\(t\\) sekunder. Bestäm bilens hastighet vid \\(t=2\\) s.",
+     "svar": 3
+    },
+    {
+     "id": "2.590",
+     "omr": "begreppet_derivata",
+     "niva": 2,
+     "text": "Läget för en partikel är \\(s(t)=t^3-6t^2+15t\\) meter efter \\(t\\) sekunder. Bestäm hastigheten vid \\(t=2\\) s.",
+     "svar": 3
+    }
+   ],
+   "forslag": "Ändra 2.590 (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "2.109",
+     "omr": "derivata_a_x",
+     "niva": 1,
+     "text": "Derivera \\(f(x)=4^{x}\\).",
+     "svar": "4^xln4"
+    },
+    {
+     "id": "2.408",
+     "omr": "derivata_a_x",
+     "niva": 2,
+     "text": "Bestäm \\(f^{\\prime}(x)\\) för \\(f(x)=4^x\\).",
+     "svar": "4^xln4"
+    }
+   ],
+   "forslag": "Ändra 2.109, den på lägst nivå (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "2.237",
+     "omr": "derivata_polynom",
+     "niva": 4,
+     "text": "För funktionen \\(f_a\\) gäller att \\[f_a(x)=\\frac{2x^{a+2}}{a+2},\\qquad a\\neq-2.\\] Bestäm \\(f_a^{\\prime}(x)\\) och visa att svaret kan skrivas utan nämnaren \\(a+2\\).",
+     "svar": null
+    },
+    {
+     "id": "2.253",
+     "omr": "derivata_polynom",
+     "niva": 4,
+     "text": "Låt \\(a\\) vara en konstant med \\(a\\neq-2\\). Derivera för \\(x\\gt 0\\). \\[f(x)=\\frac{2x^{a+2}}{a+2}.\\] Förenkla svaret så långt som möjligt.",
+     "svar": "2x^(a+1)"
+    }
+   ],
+   "forslag": "Ändra 2.253 (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "2.567",
+     "omr": "derivata_polynom",
+     "niva": 2,
+     "text": "För funktionen \\(f\\) gäller att \\[f(x)=5x^2+3x.\\] Bestäm det värde på \\(x\\) där grafen har lutningen 18.",
+     "svar": 1.5
+    },
+    {
+     "id": "3.211",
+     "omr": "tangenter",
+     "niva": 2,
+     "text": "Bestäm det \\(x\\)-värde där grafen till \\(f(x)=5x^2+3x\\) har lutningen 18. [figur]",
+     "svar": 1.5
+    }
+   ],
+   "forslag": "Behåll båda (repetition i ett nytt område)"
+  },
+  {
+   "kort": [
+    {
+     "id": "2.274",
+     "omr": "derivatan_och_grafen",
+     "niva": 2,
+     "text": "För funktionen \\(f\\) gäller att \\(f(x)=x^3-12x\\). a) Bestäm derivatans nollställen. b) Ange på vilket intervall funktionen är avtagande.",
+     "svar": null
+    },
+    {
+     "id": "3.757",
+     "omr": "extrempunkter",
+     "niva": 3,
+     "text": "För funktionen \\(f\\) gäller att \\[f(x)=x^3-12x.\\] Bestäm med hjälp av derivata koordinaterna för eventuella maximi-, minimi- och terrasspunkter och ange karaktären för respektive punkt.",
+     "svar": null
+    }
+   ],
+   "forslag": "Behåll båda (repetition i ett nytt område)"
+  },
+  {
+   "kort": [
+    {
+     "id": "2.806",
+     "omr": "derivatans_definition",
+     "niva": 4,
+     "text": "Bestäm \\(f'(2)\\) med hjälp av derivatans definition om \\(f(x)=\\dfrac1x\\).",
+     "svar": "\\(-\\frac{1}{4}\\)"
+    },
+    {
+     "id": "2.817",
+     "omr": "derivatans_definition",
+     "niva": 4,
+     "text": "Bestäm \\(f'(2)\\) för \\(f(x)=\\dfrac1x\\) med hjälp av derivatans definition.",
+     "svar": -0.25
+    }
+   ],
+   "forslag": "Ändra 2.817 (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "2.1115",
+     "omr": "deriveringsregler",
+     "niva": 1,
+     "text": "Derivera \\(f(x)=3x^2\\).",
+     "svar": "6x"
+    },
+    {
+     "id": "2.1130",
+     "omr": "derivatans_definition",
+     "niva": 4,
+     "text": "Bestäm \\(f'(x)\\) med derivatans definition när \\(f(x)=3x^2\\).",
+     "svar": "6x"
+    }
+   ],
+   "forslag": "Behåll båda (repetition i ett nytt område)"
+  },
+  {
+   "kort": [
+    {
+     "id": "2.140",
+     "omr": "extrempunkter",
+     "niva": 3,
+     "text": "En funktion har derivatan \\(f^{\\prime}(x)=(x+1)(x-3)\\). Bestäm var funktionen är växande respektive avtagande och ange typen av extrempunkt vid derivatans nollställen.",
+     "svar": null
+    },
+    {
+     "id": "2.281",
+     "omr": "extrempunkter",
+     "niva": 3,
+     "text": "En funktion har derivatan \\[f^{\\prime}(x)=(x+1)(x-3).\\] Bestäm var \\(f\\) är växande respektive avtagande och klassificera extrempunkterna.",
+     "svar": null
+    }
+   ],
+   "forslag": "Ändra 2.281 (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "2.155",
+     "omr": "extrempunkter",
+     "niva": 4,
+     "text": "En funktion har derivatan \\(f^{\\prime}(x)=x^2(x-3)\\). Bestäm funktionens \\(x\\)-värden där derivatan är noll och klassificera dem.",
+     "svar": null
+    },
+    {
+     "id": "3.261",
+     "omr": "extrempunkter",
+     "niva": 4,
+     "text": "En polynomfunktion \\(f\\) har derivatan \\[f^{\\prime}(x)=x^2(x-3).\\] Bestäm vid vilka \\(x\\)-värden grafen har horisontell tangent och avgör om punkterna är extrempunkter eller terrasspunkter. Du behöver inte bestämma \\(f(x)\\).",
+     "svar": null
+    }
+   ],
+   "forslag": "Ändra 3.261 (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "2.206",
+     "omr": "extrempunkter",
+     "niva": 3,
+     "text": "Bestäm alla punkter där derivatan till \\(f(x)=x^4-4x^2\\) är noll, och avgör om de är maximi- eller minimipunkter.",
+     "svar": null
+    },
+    {
+     "id": "2.350",
+     "omr": "numerisk_derivering",
+     "niva": 4,
+     "text": "Rita graferna till \\(f(x)=x^4-4x^2\\) och \\(f^{\\prime}(x)\\) i samma koordinatsystem. Förklara hur nollställena till derivatan hänger ihop med grafens extrempunkter.",
+     "svar": null
+    },
+    {
+     "id": "2.417",
+     "omr": "extrempunkter",
+     "niva": 2,
+     "text": "För funktionen \\(f(x)=x^4-4x^2\\): a) Bestäm derivatans nollställen. b) Avgör vilka som ger maximi- respektive minimipunkt.",
+     "svar": null
+    }
+   ],
+   "forslag": "Ändra 2.417, den på lägst nivå (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "2.282",
+     "omr": "extrempunkter",
+     "niva": 3,
+     "text": "För funktionen \\(f\\) gäller \\[f^{\\prime}(x)=3x^2-12x+9.\\] Bestäm de \\(x\\)-värden där grafen har extrempunkter och avgör deras karaktär.",
+     "svar": [
+      1,
+      3
+     ]
+    },
+    {
+     "id": "3.105",
+     "omr": "extrempunkter",
+     "niva": 2,
+     "text": "För en funktion gäller \\[f^{\\prime}(x)=3x^2-12x+9.\\] För vilka \\(x\\)-värden har grafen till \\(f\\) en horisontell tangent?",
+     "svar": [
+      1,
+      3
+     ]
+    }
+   ],
+   "forslag": "Ändra 3.105, den på lägst nivå (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "2.377",
+     "omr": "extrempunkter",
+     "niva": 3,
+     "text": "En funktion har derivatan \\[f^{\\prime}(x)=x(x-2)^2.\\] Avgör vad som händer med grafen vid \\(x=0\\) och \\(x=2\\).",
+     "svar": null
+    },
+    {
+     "id": "3.362",
+     "omr": "extrempunkter",
+     "niva": 3,
+     "text": "För en funktion gäller \\[f^{\\prime}(x)=x(x-2)^2.\\] Derivatan är noll vid \\(x=0\\) och \\(x=2\\). Vilken beskrivning är korrekt?",
+     "svar": [
+      "\\(x=0\\) ger en minimipunkt och \\(x=2\\) en terrasspunkt."
+     ]
+    }
+   ],
+   "forslag": "Ändra 3.362 (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "2.419",
+     "omr": "extrempunkter",
+     "niva": 2,
+     "text": "För en funktion gäller \\(f^{\\prime}(x)=(x+2)(x-1)\\). Ange var \\(f\\) är växande respektive avtagande och avgör vilken typ av extrempunkt som finns vid derivatans nollställen.",
+     "svar": null
+    },
+    {
+     "id": "3.613",
+     "omr": "derivatan_och_grafen",
+     "niva": 2,
+     "text": "För en funktion gäller \\(f^{\\prime}(x)=(x+2)(x-1)\\). Gör ett teckenstudium och ange var \\(f\\) är växande respektive avtagande.",
+     "svar": null
+    }
+   ],
+   "forslag": "Behåll båda (repetition i ett nytt område)"
+  },
+  {
+   "kort": [
+    {
+     "id": "2.676",
+     "omr": "extrempunkter",
+     "niva": 2,
+     "text": "För funktionen \\(f\\) gäller att \\(f(x)=x^3-12x+1\\). Bestäm funktionsvärdet i den lokala maximipunkten.",
+     "svar": 17
+    },
+    {
+     "id": "3.1417",
+     "omr": "andraderivatan",
+     "niva": 2,
+     "text": "Funktionen \\(f(x)=x^3-12x+1\\) har två extrempunkter. Bestäm funktionens lokala maximivärde.",
+     "svar": 17
+    }
+   ],
+   "forslag": "Behåll båda (repetition i ett nytt område)"
+  },
+  {
+   "kort": [
+    {
+     "id": "2.691",
+     "omr": "extrempunkter",
+     "niva": 2,
+     "text": "Derivatan till funktionen \\(f\\) är \\(f'(x)=(x-2)^2\\). Vilket påstående om \\(x=2\\) är korrekt?",
+     "svar": [
+      "\\(f\\) har ingen extrempunkt eftersom \\(f'\\) är positiv på båda sidor."
+     ]
+    },
+    {
+     "id": "2.718",
+     "omr": "extrempunkter",
+     "niva": 2,
+     "text": "Funktionen \\(f\\) har derivatan \\(f'(x)=(x-2)^2\\). Vilket påstående är korrekt om \\(x=2\\)?",
+     "svar": [
+      "Där finns en terrasspunkt men ingen extrempunkt."
+     ]
+    },
+    {
+     "id": "3.978",
+     "omr": "extrempunkter",
+     "niva": 2,
+     "text": "För en funktion \\(f\\) gäller \\(f'(x)=(x-2)^2\\). Vilken sorts punkt har grafen där \\(x=2\\)?",
+     "svar": [
+      "En terrasspunkt"
+     ]
+    }
+   ],
+   "forslag": "Ändra 3.978 (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "3.69",
+     "omr": "extrempunkter",
+     "niva": 4,
+     "text": "För en funktion gäller \\[f^{\\prime}(x)=x(x-2)^2.\\] Bestäm derivatans nollställen och avgör vilken punkt som motsvarar en extrempunkt respektive en terrasspunkt. Motivera med teckenstudium.",
+     "svar": null
+    },
+    {
+     "id": "3.91",
+     "omr": "extrempunkter",
+     "niva": 4,
+     "text": "För en funktion gäller \\(f^{\\prime}(x)=x(x-2)^2\\). Bestäm var funktionen har extrempunkt respektive terrasspunkt och motivera med derivatans tecken.",
+     "svar": null
+    }
+   ],
+   "forslag": "Ändra 3.91 (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "3.44",
+     "omr": "extremvarde_modellering",
+     "niva": 4,
+     "text": "En cylindrisk burk utan lock ska rymma \\(500\\text{ cm}^3\\). Bestäm radie och höjd så att materialåtgången (botten + mantelyta) blir så liten som möjligt.",
+     "svar": null
+    },
+    {
+     "id": "3.517",
+     "omr": "extremvarde_modellering",
+     "niva": 4,
+     "text": "En cylinder utan lock ska ha volymen \\(500\\text{ cm}^3\\). [figur] Bestäm radie och höjd så att materialåtgången blir så liten som möjligt.",
+     "svar": null
+    }
+   ],
+   "forslag": "Ändra 3.517 (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "1.06",
+     "omr": "faktorisera_polynom",
+     "niva": 2,
+     "text": "Faktorisera polynomet fullständigt: \\[6x^3-24x.\\]",
+     "svar": "6x(x-2)(x+2)"
+    },
+    {
+     "id": "1.282",
+     "omr": "faktorisera_polynom",
+     "niva": 2,
+     "text": "Faktorisera så långt som möjligt: \\[6x^3-24x.\\]",
+     "svar": "6x(x-2)(x+2)"
+    }
+   ],
+   "forslag": "Ändra 1.282 (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "1.23",
+     "omr": "forkorta_rationella",
+     "niva": 2,
+     "text": "Förenkla uttrycket så långt som möjligt: \\[\\frac{x^{2} - 9}{x - 3}.\\] Ange för vilka \\(x\\) uttrycket inte är definierat.",
+     "svar": [
+      "x+3",
+      [
+       3
+      ]
+     ]
+    },
+    {
+     "id": "1.98",
+     "omr": "forkorta_rationella",
+     "niva": 2,
+     "text": "Det rationella uttrycket \\[R(x)=\\frac{x^2-9}{x-3}\\] kan förenklas. a) Förenkla uttrycket. b) Ange definitionsmängden. c) Beräkna \\(R(5)\\).",
+     "svar": [
+      "x+3",
+      "x≠3",
+      8
+     ]
+    }
+   ],
+   "forslag": "Ändra 1.98 (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "1.102",
+     "omr": "forkorta_rationella",
+     "niva": 2,
+     "text": "Förenkla uttrycket: \\[\\frac{x^2-16}{x-4}.\\] Ange för vilka \\(x\\) uttrycket inte är definierat.",
+     "svar": [
+      "x+4",
+      [
+       4
+      ]
+     ]
+    },
+    {
+     "id": "1.287",
+     "omr": "forkorta_rationella",
+     "niva": 2,
+     "text": "Förkorta uttrycket: \\[\\frac{x^2-16}{x-4}.\\] Ange för vilka \\(x\\) uttrycket inte är definierat.",
+     "svar": [
+      "x+4",
+      [
+       4
+      ]
+     ]
+    }
+   ],
+   "forslag": "Ändra 1.287 (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "3.1068",
+     "omr": "integral_area",
+     "niva": 1,
+     "text": "För en funktion \\(f\\) gäller att \\(\\int_0^2 f(x)\\,dx=18\\) och \\(\\int_2^5 f(x)\\,dx=9\\). Bestäm \\(\\int_0^5 f(x)\\,dx\\).",
+     "svar": 27
+    },
+    {
+     "id": "3.1069",
+     "omr": "integral_area",
+     "niva": 2,
+     "text": "För en funktion \\(f\\) gäller att \\(\\int_0^2 f(x)\\,dx=18\\) och \\(\\int_2^5 f(x)\\,dx=11\\). Bestäm \\(\\int_0^5 f(x)\\,dx\\).",
+     "svar": 29
+    }
+   ],
+   "forslag": "Ändra 3.1068, den på lägst nivå (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "3.05",
+     "omr": "integralberakning",
+     "niva": 2,
+     "text": "Beräkna \\[\\int_{0}^{2}3 x^{2}\\,dx.\\]",
+     "svar": 8
+    },
+    {
+     "id": "3.127",
+     "omr": "integralberakning",
+     "niva": 2,
+     "text": "Beräkna integralen algebraiskt: \\[\\int_{0}^{2}3 x^{2}\\,dx.\\]",
+     "svar": 8
+    }
+   ],
+   "forslag": "Ändra 3.127 (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "3.11",
+     "omr": "integralberakning",
+     "niva": 2,
+     "text": "Beräkna \\[\\int_{1}^{4}(2 x + 1)\\,dx.\\]",
+     "svar": 18
+    },
+    {
+     "id": "3.714",
+     "omr": "integralberakning",
+     "niva": 1,
+     "text": "Beräkna \\(\\int_{1}^{4} (2x+1)\\,dx\\).",
+     "svar": 18
+    }
+   ],
+   "forslag": "Ändra 3.714, den på lägst nivå (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "3.95",
+     "omr": "integralberakning",
+     "niva": 2,
+     "text": "Beräkna \\[\\int_{-1}^{2}(2x+3)\\,dx.\\]",
+     "svar": 12
+    },
+    {
+     "id": "3.113",
+     "omr": "integralberakning",
+     "niva": 2,
+     "text": "Beräkna integralen \\[\\int_{-1}^{2}(2 x + 3)\\,dx.\\]",
+     "svar": 12
+    },
+    {
+     "id": "3.738",
+     "omr": "integralberakning",
+     "niva": 2,
+     "text": "Beräkna algebraiskt \\[\\int_{-1}^{2}(2x+3)\\,dx.\\]",
+     "svar": 12
+    }
+   ],
+   "forslag": "Ändra 3.738 (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "3.135",
+     "omr": "integralberakning",
+     "niva": 2,
+     "text": "Beräkna integralen algebraiskt: \\[\\int_{0}^{4}\\sqrt{x}\\,dx.\\]",
+     "svar": "16/3"
+    },
+    {
+     "id": "3.632",
+     "omr": "integralberakning",
+     "niva": 2,
+     "text": "Beräkna integralen \\[\\int_{0}^{4} \\sqrt{x}\\,dx.\\]",
+     "svar": "16/3"
+    }
+   ],
+   "forslag": "Ändra 3.632 (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "3.143",
+     "omr": "integralberakning",
+     "niva": 2,
+     "text": "Beräkna integralen algebraiskt: \\[\\int_{0}^{1}e^{x}\\,dx.\\]",
+     "svar": "e-1"
+    },
+    {
+     "id": "3.627",
+     "omr": "integralberakning",
+     "niva": 2,
+     "text": "Beräkna integralen \\[\\int_{0}^{1} e^{x}\\,dx.\\]",
+     "svar": "e-1"
+    }
+   ],
+   "forslag": "Ändra 3.627 (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "3.461",
+     "omr": "integralberakning",
+     "niva": 2,
+     "text": "Bestäm integralen \\[\\int_{0}^{2} e^{- x^{2}}\\,dx\\] med tre decimaler.",
+     "svar": 0.882
+    },
+    {
+     "id": "3.580",
+     "omr": "integralberakning",
+     "niva": 2,
+     "text": "Bestäm värdet av integralen \\[\\int_{0}^{2} e^{- x^{2}}\\,dx\\] med tre decimaler.",
+     "svar": 0.882
+    }
+   ],
+   "forslag": "Ändra 3.580 (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "3.646",
+     "omr": "integralberakning",
+     "niva": 3,
+     "text": "[figur] Bestäm exakt arean mellan linjen \\(y=x\\) och kurvan \\(y=x^2\\) för \\(0\\le x\\le1\\).",
+     "svar": "1/6"
+    },
+    {
+     "id": "3.1135",
+     "omr": "integralberakning",
+     "niva": 2,
+     "text": "Bestäm exakt arean mellan linjen \\(y=x\\) och parabeln \\(y=x^2\\) då \\(0\\le x\\le1\\).",
+     "svar": "1/6"
+    }
+   ],
+   "forslag": "Ändra 3.1135, den på lägst nivå (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "3.763",
+     "omr": "integralberakning",
+     "niva": 2,
+     "text": "Beräkna algebraiskt \\[\\int_1^2 3x^2\\,dx.\\]",
+     "svar": 7
+    },
+    {
+     "id": "3.886",
+     "omr": "integralberakning",
+     "niva": 2,
+     "text": "Beräkna \\(\\int_1^2 3x^2\\,dx\\).",
+     "svar": 7
+    }
+   ],
+   "forslag": "Ändra 3.886 (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "1.118",
+     "omr": "kontinuitet",
+     "niva": 1,
+     "text": "Funktionen \\(f(x)=\\frac{x^2-9}{x-3}\\) är inte definierad för \\(x=3\\). Hur ska \\(f(3)\\) definieras för att funktionen ska bli kontinuerlig?",
+     "svar": null
+    },
+    {
+     "id": "1.157",
+     "omr": "kontinuitet",
+     "niva": 3,
+     "text": "Bestäm \\(a\\) så att funktionen \\[f(x)=\\begin{cases}\\dfrac{x^2-9}{x-3},&x\\neq3\\\\a,&x=3\\end{cases}\\] är kontinuerlig vid \\(x=3\\).",
+     "svar": 6
+    },
+    {
+     "id": "3.39",
+     "omr": "kontinuitet",
+     "niva": 2,
+     "text": "För funktionen \\(f\\) gäller att \\[f(x)=\\begin{cases}\\dfrac{x^2-9}{x-3},&x\\ne3\\\\a,&x=3.\\end{cases}\\] Bestäm \\(a\\) så att \\(f\\) är kontinuerlig vid \\(x=3\\).",
+     "svar": 6
+    }
+   ],
+   "forslag": "Ändra 1.118, den på lägst nivå (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "1.133",
+     "omr": "kontinuitet",
+     "niva": 4,
+     "text": "Bestäm \\(a\\) så att funktionen \\[f(x)=\\begin{cases}x^2+1,&x<2\\\\ax-1,&x\\ge2\\end{cases}\\] är kontinuerlig vid \\(x=2\\).",
+     "svar": null
+    },
+    {
+     "id": "1.260",
+     "omr": "kontinuitet",
+     "niva": 3,
+     "text": "För funktionen \\(f\\) gäller att \\[f(x)=\\begin{cases}x^2+1,&x\\le2,\\\\ ax-1,&x>2.\\end{cases}\\] Bestäm \\(a\\) så att funktionen blir kontinuerlig vid \\(x=2\\). Kontrollera svaret genom att sätta in \\(x=2\\) i båda uttrycken.",
+     "svar": 3
+    },
+    {
+     "id": "1.278",
+     "omr": "kontinuitet",
+     "niva": 3,
+     "text": "För funktionen \\(f\\) gäller att \\[f(x)=\\begin{cases}x^2+1,&x\\le2\\\\ ax-1,&x>2.\\end{cases}\\] Bestäm \\(a\\) så att funktionen är kontinuerlig vid \\(x=2\\).",
+     "svar": null
+    }
+   ],
+   "forslag": "Ändra 1.260, den på lägst nivå (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "1.1452",
+     "omr": "kontinuitet",
+     "niva": 2,
+     "text": "En bil startar från stillastående. Sträckan efter \\(t\\) sekunder är \\(s(t)=t^2\\) meter när \\(0\\le t\\le4\\) och \\(s(t)=8t+b\\) meter när \\(t\\gt4\\). Eftersom bilen inte kan hoppa från en plats till en annan är \\(s\\) kontinuerlig. Bestäm \\(b\\).",
+     "svar": -16
+    },
+    {
+     "id": "1.1616",
+     "omr": "kontinuitet",
+     "niva": 3,
+     "text": "En motorcykel kör iväg från ett rödljus. Sträckan efter \\(t\\) sekunder är \\(s(t)=2t^2\\) meter för \\(0\\le t\\le3\\) och \\(s(t)=12t+b\\) meter för \\(t\\gt3\\). Bestäm \\(b\\) så att sträckan inte gör något hopp vid \\(t=3\\).",
+     "svar": -18
+    }
+   ],
+   "forslag": "Ändra 1.1452, den på lägst nivå (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "2.313",
+     "omr": "numerisk_derivering",
+     "niva": 5,
+     "text": "Undersök hur antalet punkter med horisontell tangent på grafen till \\(f_a(x)=x^3-3ax\\) beror på parametern \\(a\\).",
+     "svar": null
+    },
+    {
+     "id": "2.328",
+     "omr": "numerisk_derivering",
+     "niva": 5,
+     "text": "Hur förändras antalet extrempunkter på grafen till \\(f_a(x)=x^3-3ax\\) när parametern \\(a\\) passerar 0? Undersök.",
+     "svar": null
+    }
+   ],
+   "forslag": "Ändra 2.328 (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "1.471",
+     "omr": "polynom",
+     "niva": 1,
+     "text": "Bestäm graden av polynomet \\(P(x)=2x^3-2x+5\\).",
+     "svar": 3
+    },
+    {
+     "id": "1.560",
+     "omr": "polynom",
+     "niva": 1,
+     "text": "Bestäm graden av polynomet \\(P(x)=4x^2-2x+5\\).",
+     "svar": 2
+    }
+   ],
+   "forslag": "Ändra 1.560 (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "1.56",
+     "omr": "polynomekvationer",
+     "niva": 3,
+     "text": "Lös polynomekvationen \\[x^{3} - 4 x^{2} - 9 x + 36=0.\\]",
+     "svar": [
+      -3,
+      3,
+      4
+     ]
+    },
+    {
+     "id": "1.128",
+     "omr": "polynomekvationer",
+     "niva": 4,
+     "text": "Lös ekvationen genom att gruppera termerna två och två. \\[x^{3} - 4 x^{2} - 9 x + 36=0.\\]",
+     "svar": [
+      -3,
+      3,
+      4
+     ]
+    }
+   ],
+   "forslag": "Ändra 1.56, den på lägst nivå (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "1.476",
+     "omr": "polynomekvationer",
+     "niva": 1,
+     "text": "Lös ekvationen \\((x-2)(x+2)=0\\). Ange den positiva lösningen.",
+     "svar": 2
+    },
+    {
+     "id": "1.564",
+     "omr": "polynomekvationer",
+     "niva": 1,
+     "text": "Ekvationen \\((x-2)(x+2)=0\\) har en positiv och en negativ lösning. Vilken är den positiva?",
+     "svar": 2
+    }
+   ],
+   "forslag": "Ändra 1.564 (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "1.1159",
+     "omr": "polynomfunktioner",
+     "niva": 2,
+     "text": "Linnea ska bygga en rektangulär hage längs en husvägg. Hon har 40 m staket till de tre andra sidorna. [figur] Om sidorna vinkelrätt mot väggen är \\(x\\) m blir hagens area \\(A(x)=x(40-2x)\\) m². Bestäm den största area hagen kan få.",
+     "svar": 200
+    },
+    {
+     "id": "3.1514",
+     "omr": "fler_extremvarde",
+     "niva": 2,
+     "text": "En rektangulär hage ska byggas mot en husvägg. Mot väggen behövs inget staket, och det finns 40 m staket till de tre andra sidorna. Om sidorna vinkelräta mot väggen är \\(x\\) m blir arean \\(A(x)=x(40-2x)\\) m². Hur stor kan arean högst bli?",
+     "svar": 200
+    }
+   ],
+   "forslag": "Behåll båda (repetition i ett nytt område)"
+  },
+  {
+   "kort": [
+    {
+     "id": "3.864",
+     "omr": "primitiva",
+     "niva": 2,
+     "text": "Funktionen \\(F\\) är en primitiv funktion till \\(f(x)=9x^2\\) och \\(F(0)=-2\\). Bestäm \\(F(1)\\).",
+     "svar": 1
+    },
+    {
+     "id": "3.922",
+     "omr": "primitiva",
+     "niva": 2,
+     "text": "Funktionen \\(F\\) är en primitiv funktion till \\(f(x)=6x^2\\) och \\(F(0)=1\\). Bestäm \\(F(1)\\).",
+     "svar": 3
+    },
+    {
+     "id": "3.997",
+     "omr": "primitiva",
+     "niva": 2,
+     "text": "Funktionen \\(F\\) är en primitiv funktion till \\(f(x)=9x^2\\) och \\(F(0)=1\\). Bestäm \\(F(1)\\).",
+     "svar": 4
+    }
+   ],
+   "forslag": "Ändra 3.997 (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "3.1464",
+     "omr": "problemlosning_derivata",
+     "niva": 4,
+     "text": "En rektangel har två hörn på \\(x\\)-axeln och två hörn på parabeln \\(y=12-x^2\\). Rektangeln ligger symmetriskt kring \\(y\\)-axeln. [figur] Hur stor area kan rektangeln få som störst?",
+     "svar": 32
+    },
+    {
+     "id": "3.1527",
+     "omr": "fler_extremvarde",
+     "niva": 4,
+     "text": "En rektangel har två hörn på \\(x\\)-axeln och två hörn på parabeln \\(y=12-x^2\\). Rektangeln är symmetrisk kring \\(y\\)-axeln. [figur] Hur stor kan rektangelns area högst bli?",
+     "svar": 32
+    }
+   ],
+   "forslag": "Behåll båda (repetition i ett nytt område)"
+  },
+  {
+   "kort": [
+    {
+     "id": "1.18",
+     "omr": "rakna_rationella",
+     "niva": 3,
+     "text": "Förenkla uttrycket så långt som möjligt: \\[\\frac{x^2-4}{x^2-x-2}\\div\\frac{x+2}{x-1}.\\] Ange för vilka \\(x\\) uttrycket inte är definierat.",
+     "svar": [
+      "(x-1)/(x+1)",
+      [
+       -2,
+       -1,
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "id": "1.135",
+     "omr": "rakna_rationella",
+     "niva": 4,
+     "text": "Förenkla \\[\\frac{x^2-4}{x^2-x-2}\\div\\frac{x+2}{x-1}.\\] Ange för vilka \\(x\\) uttrycket inte är definierat.",
+     "svar": [
+      "(x-1)/(x+1)",
+      [
+       -2,
+       -1,
+       1,
+       2
+      ]
+     ]
+    }
+   ],
+   "forslag": "Ändra 1.18, den på lägst nivå (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "1.68",
+     "omr": "rationella_ekvationer",
+     "niva": 2,
+     "text": "Lös ekvationen \\[\\frac{x + 1}{x - 1}=2.\\]",
+     "svar": 3
+    },
+    {
+     "id": "1.533",
+     "omr": "rationella_ekvationer",
+     "niva": 2,
+     "text": "Lös ekvationen \\(\\frac{x+1}{x-1}=2\\).",
+     "svar": 3
+    }
+   ],
+   "forslag": "Ändra 1.533 (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "1.159",
+     "omr": "rationella_ekvationer",
+     "niva": 3,
+     "text": "För två positiva tal \\(x\\) och \\(y\\) definieras storheten \\[H=\\frac{2xy}{x+y}.\\] Talen har summan 12. Skriv \\(H\\) som en funktion av \\(x\\) och ange vilka värden på \\(x\\) som är möjliga i sammanhanget.",
+     "svar": null
+    },
+    {
+     "id": "1.213",
+     "omr": "rationella_ekvationer",
+     "niva": 4,
+     "text": "För två positiva tal \\(x\\) och \\(y\\) definieras storheten \\[H=\\frac{2xy}{x+y}.\\] Talen har summan 18. a) Skriv \\(H\\) som en funktion av \\(x\\). b) Ange vilka värden på \\(x\\) som är möjliga i sammanhanget.",
+     "svar": null
+    }
+   ],
+   "forslag": "Ändra 1.159, den på lägst nivå (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "2.427",
+     "omr": "talet_e",
+     "niva": 2,
+     "text": "Bestäm det \\(x\\)-värde där grafen till \\(f(x)=e^x-x\\) har en horisontell tangent.",
+     "svar": 0
+    },
+    {
+     "id": "2.707",
+     "omr": "talet_e",
+     "niva": 2,
+     "text": "För funktionen \\(f\\) gäller att \\(f(x)=e^x-x\\). Vid vilket \\(x\\)-värde är tangenten horisontell?",
+     "svar": 0
+    }
+   ],
+   "forslag": "Ändra 2.707 (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "1.567",
+     "omr": "tangent_sekant",
+     "niva": 2,
+     "text": "Grafen till en funktion \\(f\\) går genom punkterna \\((-1,\\,4)\\) och \\((3,\\,-4)\\). Bestäm lutningen för sekanten genom punkterna.",
+     "svar": -2
+    },
+    {
+     "id": "2.1451",
+     "omr": "andringskvoter",
+     "niva": 1,
+     "text": "Punkterna \\((-1,\\,4)\\) och \\((3,\\,-4)\\) ligger på grafen till en funktion \\(f\\). Bestäm lutningen för sekanten genom punkterna.",
+     "svar": -2
+    }
+   ],
+   "forslag": "Behåll båda (repetition i ett nytt område)"
+  },
+  {
+   "kort": [
+    {
+     "id": "1.1555",
+     "omr": "tangent_sekant",
+     "niva": 4,
+     "text": "Grafen till \\(f(x)=x^3\\) har en tangent i punkten där \\(x=2\\). Bestäm tangentens ekvation. Tangentens lutning ska du ta fram som ett gränsvärde av sekanternas lutningar.",
+     "svar": "y=12x-16"
+    },
+    {
+     "id": "2.171",
+     "omr": "tangenter",
+     "niva": 2,
+     "text": "Bestäm ekvationen för tangenten till \\(f(x)=x^3\\) i punkten där \\(x=2\\). [figur]",
+     "svar": "y=12x-16"
+    }
+   ],
+   "forslag": "Behåll båda (repetition i ett nytt område)"
+  },
+  {
+   "kort": [
+    {
+     "id": "2.11",
+     "omr": "tangenter",
+     "niva": 2,
+     "text": "Bestäm ekvationen för tangenten till \\(f(x)=x^{2} + 1\\) i punkten där \\(x=1\\). [figur]",
+     "svar": "y=2x"
+    },
+    {
+     "id": "2.400",
+     "omr": "tangenter",
+     "niva": 2,
+     "text": "Bestäm en ekvation för tangenten till \\[f(x)=x^{2} + 1\\] i punkten där \\(x=1\\). [figur]",
+     "svar": null
+    }
+   ],
+   "forslag": "Ändra 2.400 (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "2.15",
+     "omr": "tangenter",
+     "niva": 2,
+     "text": "Bestäm ekvationen för tangenten till \\(f(x)=x^{3} - 2 x\\) i punkten där \\(x=0\\). [figur]",
+     "svar": "y=-2x"
+    },
+    {
+     "id": "2.402",
+     "omr": "tangenter",
+     "niva": 2,
+     "text": "Bestäm en ekvation för tangenten till \\[f(x)=x^{3} - 2 x\\] i punkten där \\(x=0\\). [figur]",
+     "svar": null
+    }
+   ],
+   "forslag": "Ändra 2.402 (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "2.23",
+     "omr": "tangenter",
+     "niva": 2,
+     "text": "Bestäm ekvationen för tangenten till \\(f(x)=x^{3} - 3 x^{2} + 2\\) i punkten där \\(x=1\\). [figur]",
+     "svar": "y=3-3x"
+    },
+    {
+     "id": "2.403",
+     "omr": "tangenter",
+     "niva": 2,
+     "text": "Bestäm en ekvation för tangenten till \\[f(x)=x^{3} - 3 x^{2} + 2\\] i punkten där \\(x=1\\). [figur]",
+     "svar": null
+    }
+   ],
+   "forslag": "Ändra 2.403 (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "2.203",
+     "omr": "tangenter",
+     "niva": 2,
+     "text": "Figuren visar grafen till \\(f(x)=x^2-4x+5\\) och tangenten i punkten där \\(x=1\\). [figur] Bestäm tangentens ekvation algebraiskt.",
+     "svar": "y=-2x+4"
+    },
+    {
+     "id": "3.204",
+     "omr": "tangenter",
+     "niva": 2,
+     "text": "För funktionen \\(f\\) gäller att \\(f(x)=x^2-4x+5\\). [figur] Bestäm tangentens ekvation i punkten där \\(x=1\\).",
+     "svar": "y=-2x+4"
+    }
+   ],
+   "forslag": "Ändra 3.204 (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "2.218",
+     "omr": "tangenter",
+     "niva": 4,
+     "text": "Två tangenter till parabeln \\(y=3x^2-2x+3\\) tangerar kurvan vid \\(x=-1\\) respektive \\(x=2\\). [figur] Bestäm tangenternas skärningspunkt.",
+     "svar": [
+      0.5,
+      -4
+     ]
+    },
+    {
+     "id": "2.260",
+     "omr": "tangenter",
+     "niva": 4,
+     "text": "Två tangenter till kurvan \\[y=3x^2-2x+3\\] tangerar i punkter med \\(x\\)-koordinaterna \\(-1\\) respektive \\(2\\). Bestäm tangenternas skärningspunkt. [figur]",
+     "svar": [
+      0.5,
+      -4
+     ]
+    }
+   ],
+   "forslag": "Ändra 2.260 (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "2.568",
+     "omr": "tangenter",
+     "niva": 3,
+     "text": "För funktionen \\(g\\) gäller att \\[g(x)=x^2+8x.\\] Tangenten till grafen dras i den punkt där \\(x=6\\). Bestäm koordinaterna för tangentens skärningspunkt med \\(x\\)-axeln.",
+     "svar": null
+    },
+    {
+     "id": "3.210",
+     "omr": "tangenter",
+     "niva": 4,
+     "text": "Grafen till \\(g(x)=x^2+8x\\) har en tangent i den punkt där \\(x=6\\). Bestäm koordinaterna för tangentens skärningspunkt med \\(x\\)-axeln.",
+     "svar": null
+    }
+   ],
+   "forslag": "Ändra 2.568, den på lägst nivå (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "2.629",
+     "omr": "tangenter",
+     "niva": 2,
+     "text": "Vi drar en tangent till kurvan \\(y=x^2\\) i den punkt där \\(x=3\\). Vid vilket \\(x\\)-värde skär tangenten \\(x\\)-axeln? [figur]",
+     "svar": 1.5
+    },
+    {
+     "id": "2.764",
+     "omr": "tangenter",
+     "niva": 3,
+     "text": "Tangenten till \\(f(x)=x^2\\) i punkten där \\(x=3\\) skär \\(x\\)-axeln. Bestäm skärningspunktens \\(x\\)-koordinat. [figur]",
+     "svar": 1.5
+    }
+   ],
+   "forslag": "Ändra 2.629, den på lägst nivå (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "2.631",
+     "omr": "tangenter",
+     "niva": 2,
+     "text": "För funktionen \\(f\\) gäller att \\(f(x)=x^3-12x\\). Bestäm det positiva \\(x\\)-värde där tangenten är horisontell. [figur]",
+     "svar": 2
+    },
+    {
+     "id": "2.642",
+     "omr": "extrempunkter",
+     "niva": 2,
+     "text": "För funktionen \\(f\\) gäller att \\(f(x)=x^3-12x\\). Vid vilket positivt \\(x\\)-värde har \\(f\\) en lokal minimipunkt?",
+     "svar": 2
+    }
+   ],
+   "forslag": "Behåll båda (repetition i ett nytt område)"
+  },
+  {
+   "kort": [
+    {
+     "id": "2.742",
+     "omr": "tangenter",
+     "niva": 2,
+     "text": "Vi drar en tangent till kurvan \\(y=x^2\\) i den punkt där \\(x=2\\). Var skär tangenten \\(x\\)-axeln? Ange \\(x\\)-koordinaten. [figur]",
+     "svar": 1
+    },
+    {
+     "id": "3.1094",
+     "omr": "tangenter",
+     "niva": 3,
+     "text": "Tangenten till \\(f(x)=x^2\\) i punkten där \\(x=2\\) skär \\(x\\)-axeln. Bestäm skärningspunktens \\(x\\)-koordinat. [figur]",
+     "svar": 1.0
+    }
+   ],
+   "forslag": "Ändra 2.742, den på lägst nivå (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "4.466",
+     "omr": "trig_ratvinkliga",
+     "niva": 1,
+     "text": "Bestäm det exakta värdet av \\(\\cos 0^\\circ\\). [figur]",
+     "svar": 1
+    },
+    {
+     "id": "4.863",
+     "omr": "enhetscirkeln",
+     "niva": 1,
+     "text": "Bestäm \\(\\cos 0^\\circ\\).",
+     "svar": 1
+    }
+   ],
+   "forslag": "Behåll båda (repetition i ett nytt område)"
+  },
+  {
+   "kort": [
+    {
+     "id": "4.705",
+     "omr": "trig_ratvinkliga",
+     "niva": 1,
+     "text": "Bestäm det exakta värdet av \\(\\tan45^\\circ\\).",
+     "svar": 1
+    },
+    {
+     "id": "4.870",
+     "omr": "enhetscirkeln",
+     "niva": 1,
+     "text": "Bestäm \\(\\tan45^\\circ\\).",
+     "svar": 1
+    }
+   ],
+   "forslag": "Behåll båda (repetition i ett nytt område)"
+  },
+  {
+   "kort": [
+    {
+     "id": "4.03",
+     "omr": "trig_tillampningar",
+     "niva": 2,
+     "text": "Punkterna \\(A\\) och \\(B\\) ligger 120 m från varandra. Från båda punkterna syns en mast. Vinkeln mellan \\(AB\\) och siktlinjen mot masten är 48° vid \\(A\\) och 67° vid \\(B\\). [figur] Hur långt är det från \\(A\\) till masten och från \\(B\\) till masten?",
+     "svar": [
+      121.9,
+      98.4
+     ]
+    },
+    {
+     "id": "4.248",
+     "omr": "trig_tillampningar",
+     "niva": 3,
+     "text": "Punkterna \\(A\\) och \\(B\\) ligger 120 m från varandra. Från båda punkterna syns ett torn \\(T\\). Vinkeln \\(BAT\\) är \\(48^\\circ\\) och vinkeln \\(ABT\\) är \\(67^\\circ\\). Rita en figur och bestäm avståndet \\(AT\\). [figur]",
+     "svar": null
+    }
+   ],
+   "forslag": "Ändra 4.03, den på lägst nivå (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "4.23",
+     "omr": "trig_tillampningar",
+     "niva": 3,
+     "text": "Ett fartyg seglar 18 km österut och därefter 25 km i en riktning som ligger 60° norr om öst. Hur långt är fartyget då från startpunkten? [figur]",
+     "svar": 37.4
+    },
+    {
+     "id": "4.108",
+     "omr": "trig_tillampningar",
+     "niva": 3,
+     "text": "En färja går 18 km rakt österut. Sedan går den 25 km i riktningen 60° norr om öst. Hur långt från hamnen är färjan då? [figur]",
+     "svar": 37.4
+    }
+   ],
+   "forslag": "Ändra 4.108 (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "4.73",
+     "omr": "trig_tillampningar",
+     "niva": 4,
+     "text": "Punkterna \\(A\\) och \\(B\\) ligger på en rak strand, 80 m från varandra. Vinkeln mellan stranden och siktlinjen mot en boj är 51° vid \\(A\\) och 68° vid \\(B\\). Hur långt från stranden ligger bojen?",
+     "svar": 65.9
+    },
+    {
+     "id": "4.106",
+     "omr": "trig_tillampningar",
+     "niva": 3,
+     "text": "Elin står i A och Jonas i B, 80 m bort längs en rak strand. Båda ser samma boj. Elins siktlinje bildar vinkeln 51° med stranden och Jonas siktlinje 68°. Hur långt ut från stranden ligger bojen? [figur]",
+     "svar": 65.9
+    }
+   ],
+   "forslag": "Ändra 4.106, den på lägst nivå (byt tal eller fråga)"
+  },
+  {
+   "kort": [
+    {
+     "id": "4.83",
+     "omr": "trig_tillampningar",
+     "niva": 4,
+     "text": "En triangelformad tomt har sidorna 42 m, 55 m och 63 m. Beräkna tomtens area.",
+     "svar": null
+    },
+    {
+     "id": "4.110",
+     "omr": "trig_tillampningar",
+     "niva": 4,
+     "text": "Figuren visar en triangelformad tomt med sidorna 42 m, 55 m och 63 m. Hur stor är tomtens area? [figur]",
+     "svar": 1137
+    }
+   ],
+   "forslag": "Ändra 4.110 (byt tal eller fråga)"
+  }
+ ],
+ "drillserier": [
+  {
+   "rubrik": "Två sidor i en triangel är # cm och # cm. Vinkeln mellan dem är \\(#^\\circ\\). Bestäm den tr",
+   "omr": "cosinussatsen",
+   "antal": 4,
+   "nivaer": [
+    1,
+    2
+   ],
+   "kort": [
+    {
+     "id": "4.446",
+     "omr": "cosinussatsen",
+     "niva": 1,
+     "text": "Två sidor i en triangel är 6 cm och 8 cm. Vinkeln mellan dem är \\(90^\\circ\\). Bestäm den tredje sidan med cosinussatsen. [figur]",
+     "svar": 10
+    },
+    {
+     "id": "4.447",
+     "omr": "cosinussatsen",
+     "niva": 2,
+     "text": "Två sidor i en triangel är 3 cm och 4 cm. Vinkeln mellan dem är \\(90^\\circ\\). Bestäm den tredje sidan med cosinussatsen. [figur]",
+     "svar": 5
+    },
+    {
+     "id": "4.461",
+     "omr": "cosinussatsen",
+     "niva": 1,
+     "text": "Två sidor i en triangel är 8 cm och 15 cm. Vinkeln mellan dem är \\(90^\\circ\\). Bestäm den tredje sidan med cosinussatsen. [figur]",
+     "svar": 17
+    },
+    {
+     "id": "4.464",
+     "omr": "cosinussatsen",
+     "niva": 2,
+     "text": "Två sidor i en triangel är 5 cm och 12 cm. Vinkeln mellan dem är \\(90^\\circ\\). Bestäm den tredje sidan med cosinussatsen. [figur]",
+     "svar": 13
+    }
+   ],
+   "forslag": "Behåll som mängdträning (nivå 1–2, beslutet om variationsprofil)"
+  },
+  {
+   "rubrik": "Derivera \\(f(x)=# \\cdot #^{x}\\).",
+   "omr": "derivata_a_x",
+   "antal": 4,
+   "nivaer": [
+    1
+   ],
+   "kort": [
+    {
+     "id": "2.84",
+     "omr": "derivata_a_x",
+     "niva": 1,
+     "text": "Derivera \\(f(x)=3 \\cdot 2^{x}\\).",
+     "svar": "3*2^x*ln(2)"
+    },
+    {
+     "id": "2.89",
+     "omr": "derivata_a_x",
+     "niva": 1,
+     "text": "Derivera \\(f(x)=2 \\cdot 3^{x}\\).",
+     "svar": "2*3^x*ln(3)"
+    },
+    {
+     "id": "2.94",
+     "omr": "derivata_a_x",
+     "niva": 1,
+     "text": "Derivera \\(f(x)=4 \\cdot 5^{x}\\).",
+     "svar": "4*5^xln5"
+    },
+    {
+     "id": "2.99",
+     "omr": "derivata_a_x",
+     "niva": 1,
+     "text": "Derivera \\(f(x)=2 \\cdot 10^{x}\\).",
+     "svar": "2*10^xln10"
+    }
+   ],
+   "forslag": "Behåll som mängdträning (nivå 1–2, beslutet om variationsprofil)"
+  },
+  {
+   "rubrik": "Samma polynom, två koefficienter byts",
+   "omr": "derivata_potens",
+   "antal": 5,
+   "nivaer": [
+    2
+   ],
+   "kort": [
+    {
+     "id": "2.62",
+     "omr": "derivata_potens",
+     "niva": 2,
+     "text": "Derivera \\[f(x)=2 x^{4} - x^{3} + 2 x^{2} - 5 x + 3.\\]",
+     "svar": "8x^(3)-3x^(2)+4x-5"
+    },
+    {
+     "id": "2.66",
+     "omr": "derivata_potens",
+     "niva": 2,
+     "text": "Derivera \\[f(x)=3 x^{4} - 2 x^{3} + 2 x^{2} - 5 x + 3.\\]",
+     "svar": "12x^(3)-6x^(2)+4x-5"
+    },
+    {
+     "id": "2.70",
+     "omr": "derivata_potens",
+     "niva": 2,
+     "text": "Derivera \\[f(x)=4 x^{4} - 3 x^{3} + 2 x^{2} - 5 x + 3.\\]",
+     "svar": "16x^(3)-9x^(2)+4x-5"
+    },
+    {
+     "id": "2.74",
+     "omr": "derivata_potens",
+     "niva": 2,
+     "text": "Derivera \\[f(x)=5 x^{4} - x^{3} + 2 x^{2} - 5 x + 3.\\]",
+     "svar": "20x^(3)-3x^(2)+4x-5"
+    },
+    {
+     "id": "2.78",
+     "omr": "derivata_potens",
+     "niva": 2,
+     "text": "Derivera \\[f(x)=2 x^{4} - 2 x^{3} + 2 x^{2} - 5 x + 3.\\]",
+     "svar": "8x^(3)-6x^(2)+4x-5"
+    }
+   ],
+   "forslag": "Behåll som mängdträning (nivå 1–2, beslutet om variationsprofil)"
+  },
+  {
+   "rubrik": "Figuren visar vinkeln \\(#^\\circ\\) i enhetscirkeln. [figur] Bestäm exakt \\(\\cos #^\\circ\\) o",
+   "omr": "enhetscirkeln",
+   "antal": 4,
+   "nivaer": [
+    2
+   ],
+   "kort": [
+    {
+     "id": "4.141",
+     "omr": "enhetscirkeln",
+     "niva": 2,
+     "text": "Figuren visar vinkeln \\(150^\\circ\\) i enhetscirkeln. [figur] Bestäm exakt \\(\\cos 150^\\circ\\) och \\(\\sin 150^\\circ\\).",
+     "svar": [
+      "-sqrt(3)/2",
+      "1/2"
+     ]
+    },
+    {
+     "id": "4.144",
+     "omr": "enhetscirkeln",
+     "niva": 2,
+     "text": "Figuren visar vinkeln \\(225^\\circ\\) i enhetscirkeln. [figur] Bestäm exakt \\(\\cos 225^\\circ\\) och \\(\\sin 225^\\circ\\).",
+     "svar": [
+      "-sqrt(2)/2",
+      "-sqrt(2)/2"
+     ]
+    },
+    {
+     "id": "4.147",
+     "omr": "enhetscirkeln",
+     "niva": 2,
+     "text": "Figuren visar vinkeln \\(315^\\circ\\) i enhetscirkeln. [figur] Bestäm exakt \\(\\cos 315^\\circ\\) och \\(\\sin 315^\\circ\\).",
+     "svar": [
+      "sqrt(2)/2",
+      "-sqrt(2)/2"
+     ]
+    },
+    {
+     "id": "4.150",
+     "omr": "enhetscirkeln",
+     "niva": 2,
+     "text": "Figuren visar vinkeln \\(330^\\circ\\) i enhetscirkeln. [figur] Bestäm exakt \\(\\cos 330^\\circ\\) och \\(\\sin 330^\\circ\\).",
+     "svar": [
+      "sqrt(3)/2",
+      "-1/2"
+     ]
+    }
+   ],
+   "forslag": "Behåll som mängdträning (nivå 1–2, beslutet om variationsprofil)"
+  },
+  {
+   "rubrik": "Figuren visar en punkt på enhetscirkeln. [figur] Bestäm \\(\\cos #^\\circ\\) och \\(\\sin #^\\cir",
+   "omr": "enhetscirkeln",
+   "antal": 4,
+   "nivaer": [
+    2
+   ],
+   "kort": [
+    {
+     "id": "4.276",
+     "omr": "enhetscirkeln",
+     "niva": 2,
+     "text": "Figuren visar en punkt på enhetscirkeln. [figur] Bestäm \\(\\cos 30^\\circ\\) och \\(\\sin 30^\\circ\\).",
+     "svar": [
+      "sqrt(3)/2",
+      "1/2"
+     ]
+    },
+    {
+     "id": "4.277",
+     "omr": "enhetscirkeln",
+     "niva": 2,
+     "text": "Figuren visar en punkt på enhetscirkeln. [figur] Bestäm \\(\\cos 120^\\circ\\) och \\(\\sin 120^\\circ\\).",
+     "svar": [
+      "-1/2",
+      "sqrt(3)/2"
+     ]
+    },
+    {
+     "id": "4.278",
+     "omr": "enhetscirkeln",
+     "niva": 2,
+     "text": "Figuren visar en punkt på enhetscirkeln. [figur] Bestäm \\(\\cos 225^\\circ\\) och \\(\\sin 225^\\circ\\).",
+     "svar": [
+      "-sqrt(2)/2",
+      "-sqrt(2)/2"
+     ]
+    },
+    {
+     "id": "4.279",
+     "omr": "enhetscirkeln",
+     "niva": 2,
+     "text": "Figuren visar en punkt på enhetscirkeln. [figur] Bestäm \\(\\cos 330^\\circ\\) och \\(\\sin 330^\\circ\\).",
+     "svar": [
+      "sqrt(3)/2",
+      "-1/2"
+     ]
+    }
+   ],
+   "forslag": "Behåll som mängdträning (nivå 1–2, beslutet om variationsprofil)"
+  },
+  {
+   "rubrik": "Hur många nollställen har derivatan?",
+   "omr": "extrempunkter",
+   "antal": 9,
+   "nivaer": [
+    2
+   ],
+   "kort": [
+    {
+     "id": "3.829",
+     "omr": "extrempunkter",
+     "niva": 2,
+     "text": "Funktionen \\(f\\) har derivatan \\(f'(x)=(x-2)(x-9)\\). Hur många nollställen har derivatan?",
+     "svar": 2
+    },
+    {
+     "id": "3.835",
+     "omr": "extrempunkter",
+     "niva": 2,
+     "text": "För funktionen \\(f\\) gäller att \\(f'(x)=(x+6)(x-2)\\). Hur många nollställen har derivatan?",
+     "svar": 2
+    },
+    {
+     "id": "3.837",
+     "omr": "extrempunkter",
+     "niva": 2,
+     "text": "Derivatan till funktionen \\(f\\) är \\(f'(x)=(x+9)(x+3)\\). Hur många nollställen har derivatan?",
+     "svar": 2
+    },
+    {
+     "id": "3.844",
+     "omr": "extrempunkter",
+     "niva": 2,
+     "text": "För funktionen \\(f\\) gäller att \\(f'(x)=(x+11)(x+9)\\). Hur många nollställen har derivatan?",
+     "svar": 2
+    },
+    {
+     "id": "3.854",
+     "omr": "extrempunkter",
+     "niva": 2,
+     "text": "Funktionen \\(f\\) har derivatan \\(f'(x)=(x+1)(x-6)\\). Hur många nollställen har derivatan?",
+     "svar": 2
+    },
+    {
+     "id": "3.866",
+     "omr": "extrempunkter",
+     "niva": 2,
+     "text": "Derivatan till funktionen \\(f\\) är \\(f'(x)=(x+4)(x-4)\\). Hur många nollställen har derivatan?",
+     "svar": 2
+    },
+    {
+     "id": "3.873",
+     "omr": "extrempunkter",
+     "niva": 2,
+     "text": "För funktionen \\(f\\) gäller att \\(f'(x)=(x+9)(x+5)\\). Hur många nollställen har derivatan?",
+     "svar": 2
+    },
+    {
+     "id": "3.881",
+     "omr": "extrempunkter",
+     "niva": 2,
+     "text": "Funktionen \\(f\\) har derivatan \\(f'(x)=(x-6)(x-12)\\). Hur många nollställen har derivatan?",
+     "svar": 2
+    },
+    {
+     "id": "3.915",
+     "omr": "extrempunkter",
+     "niva": 2,
+     "text": "Derivatan till funktionen \\(f\\) är \\(f'(x)=(x-6)(x-14)\\). Hur många nollställen har derivatan?",
+     "svar": 2
+    }
+   ],
+   "forslag": "Alla 9 kort har samma svar: variera så att svaret skiljer sig (till exempel dubbelrot eller ingen rot)"
+  },
+  {
+   "rubrik": "Funktionen \\(f\\) har derivatan \\(f'(x)=(x-#)(x-#)\\). Bestäm \\(x\\)-koordinaten för funktion",
+   "omr": "extrempunkter",
+   "antal": 5,
+   "nivaer": [
+    2
+   ],
+   "kort": [
+    {
+     "id": "2.775",
+     "omr": "extrempunkter",
+     "niva": 2,
+     "text": "Funktionen \\(f\\) har derivatan \\(f'(x)=(x-7)(x-8)\\). Bestäm \\(x\\)-koordinaten för funktionens lokala minimipunkt.",
+     "svar": 8
+    },
+    {
+     "id": "3.843",
+     "omr": "extrempunkter",
+     "niva": 2,
+     "text": "Funktionen \\(f\\) har derivatan \\(f'(x)=(x-5)(x-7)\\). Bestäm \\(x\\)-koordinaten för funktionens lokala minimipunkt.",
+     "svar": 7
+    },
+    {
+     "id": "3.931",
+     "omr": "extrempunkter",
+     "niva": 2,
+     "text": "Funktionen \\(f\\) har derivatan \\(f'(x)=(x-5)(x-6)\\). Bestäm \\(x\\)-koordinaten för funktionens lokala minimipunkt.",
+     "svar": 6
+    },
+    {
+     "id": "3.975",
+     "omr": "extrempunkter",
+     "niva": 2,
+     "text": "Funktionen \\(f\\) har derivatan \\(f'(x)=(x-1)(x-6)\\). Bestäm \\(x\\)-koordinaten för funktionens lokala minimipunkt.",
+     "svar": 6
+    },
+    {
+     "id": "3.1102",
+     "omr": "extrempunkter",
+     "niva": 2,
+     "text": "Funktionen \\(f\\) har derivatan \\(f'(x)=(x-1)(x-7)\\). Bestäm \\(x\\)-koordinaten för funktionens lokala minimipunkt.",
+     "svar": 7
+    }
+   ],
+   "forslag": "Behåll som mängdträning (nivå 1–2, beslutet om variationsprofil)"
+  },
+  {
+   "rubrik": "För en funktion gäller \\(f'(x)=#(x+#)\\). Har \\(f\\) ett lokalt maximum eller ett lokalt min",
+   "omr": "extrempunkter",
+   "antal": 4,
+   "nivaer": [
+    1
+   ],
+   "kort": [
+    {
+     "id": "3.880",
+     "omr": "extrempunkter",
+     "niva": 1,
+     "text": "För en funktion gäller \\(f'(x)=3(x+4)\\). Har \\(f\\) ett lokalt maximum eller ett lokalt minimum där \\(x=-4\\)?",
+     "svar": [
+      "Ett lokalt minimum"
+     ]
+    },
+    {
+     "id": "3.970",
+     "omr": "extrempunkter",
+     "niva": 1,
+     "text": "För en funktion gäller \\(f'(x)=5(x+2)\\). Har \\(f\\) ett lokalt maximum eller ett lokalt minimum där \\(x=-2\\)?",
+     "svar": [
+      "Ett lokalt minimum"
+     ]
+    },
+    {
+     "id": "3.974",
+     "omr": "extrempunkter",
+     "niva": 1,
+     "text": "För en funktion gäller \\(f'(x)=4(x+3)\\). Har \\(f\\) ett lokalt maximum eller ett lokalt minimum där \\(x=-3\\)?",
+     "svar": [
+      "Ett lokalt minimum"
+     ]
+    },
+    {
+     "id": "3.1086",
+     "omr": "extrempunkter",
+     "niva": 1,
+     "text": "För en funktion gäller \\(f'(x)=4(x+6)\\). Har \\(f\\) ett lokalt maximum eller ett lokalt minimum där \\(x=-6\\)?",
+     "svar": [
+      "Ett lokalt minimum"
+     ]
+    }
+   ],
+   "forslag": "Alla 4 kort har samma svar: variera så att svaret skiljer sig"
+  },
+  {
+   "rubrik": "Funktionen \\(g\\) har derivatan \\(g'(x)=-(x+#)(x-#)\\). Bestäm \\(x\\)-koordinaten för funktio",
+   "omr": "extrempunkter",
+   "antal": 4,
+   "nivaer": [
+    3
+   ],
+   "kort": [
+    {
+     "id": "2.778",
+     "omr": "extrempunkter",
+     "niva": 3,
+     "text": "Funktionen \\(g\\) har derivatan \\(g'(x)=-(x+3)(x-5)\\). Bestäm \\(x\\)-koordinaten för funktionens lokala minimipunkt.",
+     "svar": -3
+    },
+    {
+     "id": "2.779",
+     "omr": "extrempunkter",
+     "niva": 3,
+     "text": "Funktionen \\(g\\) har derivatan \\(g'(x)=-(x+2)(x-6)\\). Bestäm \\(x\\)-koordinaten för funktionens lokala minimipunkt.",
+     "svar": -2
+    },
+    {
+     "id": "3.924",
+     "omr": "extrempunkter",
+     "niva": 3,
+     "text": "Funktionen \\(g\\) har derivatan \\(g'(x)=-(x+5)(x-3)\\). Bestäm \\(x\\)-koordinaten för funktionens lokala minimipunkt.",
+     "svar": -5
+    },
+    {
+     "id": "3.976",
+     "omr": "extrempunkter",
+     "niva": 3,
+     "text": "Funktionen \\(g\\) har derivatan \\(g'(x)=-(x+6)(x-6)\\). Bestäm \\(x\\)-koordinaten för funktionens lokala minimipunkt.",
+     "svar": -6
+    }
+   ],
+   "forslag": "Behåll 3–4 kort, variera frågan i resten (granska baklänges, tolka, jämför)"
+  },
+  {
+   "rubrik": "Rektangel med given omkrets",
+   "omr": "extremvarde_modellering",
+   "antal": 7,
+   "nivaer": [
+    2
+   ],
+   "kort": [
+    {
+     "id": "2.689",
+     "omr": "extremvarde_modellering",
+     "niva": 2,
+     "text": "En rektangel har omkretsen 48 cm. Om ena sidan är \\(x\\) cm är den andra \\(24-x\\) cm. Vilket värde på \\(x\\) ger störst area?",
+     "svar": 12
+    },
+    {
+     "id": "3.868",
+     "omr": "extremvarde_modellering",
+     "niva": 2,
+     "text": "En rektangel har omkretsen \\(40\\) cm. Om ena sidan är \\(x\\) cm blir den andra \\(20-x\\) cm. Vilket \\(x\\)-värde ger störst area?",
+     "svar": 10
+    },
+    {
+     "id": "3.879",
+     "omr": "extremvarde_modellering",
+     "niva": 2,
+     "text": "En rektangel har omkretsen \\(12\\) cm. Om ena sidan är \\(x\\) cm blir den andra \\(6-x\\) cm. Vilket \\(x\\)-värde ger störst area?",
+     "svar": 3
+    },
+    {
+     "id": "3.883",
+     "omr": "extremvarde_modellering",
+     "niva": 2,
+     "text": "En rektangel har omkretsen \\(60\\) cm. Om ena sidan är \\(x\\) cm blir den andra \\(30-x\\) cm. Vilket \\(x\\)-värde ger störst area?",
+     "svar": 15
+    },
+    {
+     "id": "3.933",
+     "omr": "extremvarde_modellering",
+     "niva": 2,
+     "text": "En rektangel har omkretsen \\(44\\) cm. Om ena sidan är \\(x\\) cm blir den andra \\(22-x\\) cm. Vilket \\(x\\)-värde ger störst area?",
+     "svar": 11
+    },
+    {
+     "id": "3.935",
+     "omr": "extremvarde_modellering",
+     "niva": 2,
+     "text": "En rektangel har omkretsen \\(56\\) cm. Om ena sidan är \\(x\\) cm blir den andra \\(28-x\\) cm. Vilket \\(x\\)-värde ger störst area?",
+     "svar": 14
+    },
+    {
+     "id": "3.1049",
+     "omr": "extremvarde_modellering",
+     "niva": 2,
+     "text": "En rektangel har omkretsen 20 cm. Om den ena sidan är \\(x\\) cm är den andra \\(10-x\\) cm. Vilket \\(x\\)-värde ger störst area?",
+     "svar": 5
+    }
+   ],
+   "forslag": "Behåll 4–5 som mängdträning, variera frågan i resten"
+  },
+  {
+   "rubrik": "Rektangulär hage mot en vägg",
+   "omr": "extremvarde_modellering",
+   "antal": 4,
+   "nivaer": [
+    2,
+    3
+   ],
+   "kort": [
+    {
+     "id": "3.345",
+     "omr": "extremvarde_modellering",
+     "niva": 2,
+     "text": "En rektangulär hage byggs mot en rak vägg. Totalt 30 m stängsel används till de tre övriga sidorna. [figur] Bestäm den största möjliga arean.",
+     "svar": 112.5
+    },
+    {
+     "id": "3.885",
+     "omr": "extremvarde_modellering",
+     "niva": 3,
+     "text": "En rektangulär hage ska byggas mot en vägg. Väggen ersätter en långsida, och 80 m stängsel räcker till de tre andra sidorna. Hur långa ska sidorna vinkelräta mot väggen vara för att arean ska bli så stor som möjligt?",
+     "svar": 20.0
+    },
+    {
+     "id": "3.911",
+     "omr": "extremvarde_modellering",
+     "niva": 3,
+     "text": "En rektangulär hage ska byggas mot en vägg. Väggen ersätter en långsida, och 60 m stängsel räcker till de tre andra sidorna. Hur långa ska sidorna vinkelräta mot väggen vara för att arean ska bli så stor som möjligt?",
+     "svar": 15.0
+    },
+    {
+     "id": "3.1065",
+     "omr": "extremvarde_modellering",
+     "niva": 3,
+     "text": "En rektangulär hage ska byggas mot en vägg. Väggen ersätter en långsida, och 40 m stängsel räcker till de tre andra sidorna. Hur långa ska sidorna vinkelräta mot väggen vara för att arean ska bli så stor som möjligt?",
+     "svar": 10.0
+    }
+   ],
+   "forslag": "Behåll 3–4 kort, variera frågan i resten (granska baklänges, tolka, jämför)"
+  },
+  {
+   "rubrik": "Förenkla f(x + h) − f(x)",
+   "omr": "funktioner",
+   "antal": 16,
+   "nivaer": [
+    1,
+    2,
+    3
+   ],
+   "kort": [
+    {
+     "id": "1.1129",
+     "omr": "funktioner",
+     "niva": 1,
+     "text": "För funktionen \\(f\\) gäller att \\(f(x)=4x+1\\). Förenkla \\(f(x+h)-f(x)\\).",
+     "svar": "4h"
+    },
+    {
+     "id": "1.1130",
+     "omr": "funktioner",
+     "niva": 1,
+     "text": "För funktionen \\(g\\) gäller att \\(g(t)=7-2t\\). Förenkla \\(g(t+h)-g(t)\\).",
+     "svar": "-2h"
+    },
+    {
+     "id": "1.1131",
+     "omr": "funktioner",
+     "niva": 2,
+     "text": "För funktionen \\(f\\) gäller att \\(f(x)=x^2\\). Förenkla \\(f(x+h)-f(x)\\) så långt som möjligt.",
+     "svar": "2xh+h^2"
+    },
+    {
+     "id": "1.1132",
+     "omr": "funktioner",
+     "niva": 2,
+     "text": "För funktionen \\(f\\) gäller att \\(f(x)=3x^2\\). Förenkla \\(f(x+h)-f(x)\\).",
+     "svar": "6xh+3h^2"
+    },
+    {
+     "id": "1.1133",
+     "omr": "funktioner",
+     "niva": 3,
+     "text": "För funktionen \\(f\\) gäller att \\(f(x)=2x^2+3x\\). Förenkla \\(f(x+h)-f(x)\\).",
+     "svar": "4xh+2h^2+3h"
+    },
+    {
+     "id": "1.1134",
+     "omr": "funktioner",
+     "niva": 3,
+     "text": "För funktionen \\(f(x)=x^2-5x\\) ska \\(f(x+h)-f(x)\\) förenklas. Skriv uttrycket utan parenteser.",
+     "svar": "2xh+h^2-5h"
+    },
+    {
+     "id": "1.1135",
+     "omr": "funktioner",
+     "niva": 3,
+     "text": "För polynomet \\(p\\) gäller att \\(p(x)=x^2+4x+7\\). Förenkla \\(p(x+h)-p(x)\\).",
+     "svar": "2xh+h^2+4h"
+    },
+    {
+     "id": "1.1136",
+     "omr": "funktioner",
+     "niva": 3,
+     "text": "Ett föremål har läget \\(s(t)=5t^2-t\\). Förenkla \\(s(t+h)-s(t)\\).",
+     "svar": "10th+5h^2-h"
+    },
+    {
+     "id": "1.1137",
+     "omr": "funktioner",
+     "niva": 3,
+     "text": "För funktionen \\(f\\) gäller att \\(f(x)=6-x^2\\). Förenkla \\(f(x+h)-f(x)\\).",
+     "svar": "-2xh-h^2"
+    },
+    {
+     "id": "1.1138",
+     "omr": "funktioner",
+     "niva": 3,
+     "text": "Förenkla \\(f(x+h)-f(x)\\) för \\(f(x)=-x^2+6x\\).",
+     "svar": "-2xh-h^2+6h"
+    },
+    {
+     "id": "1.1139",
+     "omr": "funktioner",
+     "niva": 3,
+     "text": "För funktionen \\(f\\) gäller att \\(f(x)=-3x^2+2x-1\\). Förenkla \\(f(x+h)-f(x)\\) så långt som möjligt.",
+     "svar": "-6xh-3h^2+2h"
+    },
+    {
+     "id": "1.1140",
+     "omr": "funktioner",
+     "niva": 3,
+     "text": "För funktionen \\(f\\) gäller att \\(f(x)=0{,}5x^2+2x\\). Förenkla \\(f(x+h)-f(x)\\).",
+     "svar": "xh+0.5h^2+2h"
+    },
+    {
+     "id": "1.1141",
+     "omr": "funktioner",
+     "niva": 3,
+     "text": "För funktionen \\(f\\) gäller att \\(f(x)=x^2+3x\\). Förenkla \\(f(2+h)-f(2)\\).",
+     "svar": "h^2+7h"
+    },
+    {
+     "id": "1.1142",
+     "omr": "funktioner",
+     "niva": 3,
+     "text": "För funktionen \\(g\\) gäller att \\(g(x)=2x^2-x+4\\). Förenkla \\(g(a+h)-g(a)\\).",
+     "svar": "4ah+2h^2-h"
+    },
+    {
+     "id": "1.1143",
+     "omr": "funktioner",
+     "niva": 3,
+     "text": "För funktionen \\(f\\) gäller att \\(f(x)=4x^2-3x\\). Förenkla ändringskvoten \\(\\dfrac{f(x+h)-f(x)}{h}\\). Anta att \\(h\\ne0\\).",
+     "svar": "8x+4h-3"
+    },
+    {
+     "id": "1.1144",
+     "omr": "funktioner",
+     "niva": 3,
+     "text": "Skriv \\(f(x+h)-f(x)\\) utan parenteser när \\(f(x)=x^2-2x+5\\).",
+     "svar": "2xh+h^2-2h"
+    }
+   ],
+   "forslag": "Behåll 3–4 kort, variera frågan i resten (granska baklänges, tolka, jämför)"
+  },
+  {
+   "rubrik": "Flöde i liter per minut, hur mycket passerar",
+   "omr": "integral_tillampningar",
+   "antal": 13,
+   "nivaer": [
+    1,
+    2
+   ],
+   "kort": [
+    {
+     "id": "3.902",
+     "omr": "integral_tillampningar",
+     "niva": 1,
+     "text": "Ett flöde är konstant 2 liter/minut under 4 minuter. Hur många liter har passerat totalt?",
+     "svar": 8
+    },
+    {
+     "id": "3.903",
+     "omr": "integral_tillampningar",
+     "niva": 1,
+     "text": "Ett flöde är konstant 2 liter/minut under 3 minuter. Hur många liter har passerat totalt?",
+     "svar": 6
+    },
+    {
+     "id": "3.904",
+     "omr": "integral_tillampningar",
+     "niva": 2,
+     "text": "Ett flöde beskrivs av \\(q(t)=t+1\\) liter/minut för \\(0\\le t\\le 2\\). Hur många liter passerar under tiden?",
+     "svar": 4
+    },
+    {
+     "id": "3.1023",
+     "omr": "integral_tillampningar",
+     "niva": 1,
+     "text": "Ett flöde är konstant 6 liter/minut under 3 minuter. Hur många liter har passerat totalt?",
+     "svar": 18
+    },
+    {
+     "id": "3.1024",
+     "omr": "integral_tillampningar",
+     "niva": 2,
+     "text": "Ett flöde beskrivs av \\(q(t)=2t+2\\) liter/minut för \\(0\\le t\\le 2\\). Hur många liter passerar under tiden?",
+     "svar": 8
+    },
+    {
+     "id": "3.1036",
+     "omr": "integral_tillampningar",
+     "niva": 2,
+     "text": "Ett flöde ökar med tiden och är \\(q(t)=2t+1\\) liter/minut. Hur många liter passerar under de första 4 minuterna?",
+     "svar": 20.0
+    },
+    {
+     "id": "3.1037",
+     "omr": "integral_tillampningar",
+     "niva": 2,
+     "text": "Ett flöde beskrivs av \\(q(t)=2t+1\\) liter/minut för \\(0\\le t\\le 2\\). Hur många liter passerar under tiden?",
+     "svar": 6
+    },
+    {
+     "id": "3.1041",
+     "omr": "integral_tillampningar",
+     "niva": 2,
+     "text": "Ett flöde beskrivs av \\(q(t)=t+2\\) liter/minut för \\(0\\le t\\le 4\\). Hur många liter passerar under tiden?",
+     "svar": 16
+    },
+    {
+     "id": "3.1047",
+     "omr": "integral_tillampningar",
+     "niva": 2,
+     "text": "Ett flöde beskrivs av \\(q(t)=2t+2\\) liter/minut för \\(0\\le t\\le 4\\). Hur många liter passerar under tiden?",
+     "svar": 24
+    },
+    {
+     "id": "3.1051",
+     "omr": "integral_tillampningar",
+     "niva": 2,
+     "text": "Ett flöde beskrivs av \\(q(t)=t+2\\) liter/minut för \\(0\\le t\\le 2\\). Hur många liter passerar under tiden?",
+     "svar": 6
+    },
+    {
+     "id": "3.1061",
+     "omr": "integral_tillampningar",
+     "niva": 2,
+     "text": "Flödet ut ur ett kärl avtar och är \\(q(t)=12-2t\\) liter/minut för \\(0\\le t\\le6\\). Hur många liter rinner ut under den tiden?",
+     "svar": 36
+    },
+    {
+     "id": "3.1095",
+     "omr": "integral_tillampningar",
+     "niva": 2,
+     "text": "Ett flöde ökar med tiden och är \\(q(t)=2t+1\\) liter/minut. Hur många liter passerar under de första 6 minuterna?",
+     "svar": 42.0
+    },
+    {
+     "id": "3.1118",
+     "omr": "integral_tillampningar",
+     "niva": 2,
+     "text": "Ett flöde ökar med tiden och är \\(q(t)=3t+1\\) liter/minut. Hur många liter passerar under de första 4 minuterna?",
+     "svar": 28.0
+    }
+   ],
+   "forslag": "Behåll 4–5 som mängdträning, variera frågan i resten"
+  },
+  {
+   "rubrik": "Beräkna \\(\\int_#^# #\\,dx\\).",
+   "omr": "integralberakning",
+   "antal": 4,
+   "nivaer": [
+    1
+   ],
+   "kort": [
+    {
+     "id": "3.833",
+     "omr": "integralberakning",
+     "niva": 1,
+     "text": "Beräkna \\(\\int_0^9 12\\,dx\\).",
+     "svar": 108
+    },
+    {
+     "id": "3.958",
+     "omr": "integralberakning",
+     "niva": 1,
+     "text": "Beräkna \\(\\int_0^4 4\\,dx\\).",
+     "svar": 16
+    },
+    {
+     "id": "3.991",
+     "omr": "integralberakning",
+     "niva": 1,
+     "text": "Beräkna \\(\\int_0^4 8\\,dx\\).",
+     "svar": 32
+    },
+    {
+     "id": "3.993",
+     "omr": "integralberakning",
+     "niva": 1,
+     "text": "Beräkna \\(\\int_0^3 6\\,dx\\).",
+     "svar": 18
+    }
+   ],
+   "forslag": "Behåll som mängdträning (nivå 1–2, beslutet om variationsprofil)"
+  },
+  {
+   "rubrik": "Bestäm den övre gränsen \\(b\\) så att \\(\\int_#^b #\\,dx=#\\).",
+   "omr": "integralberakning",
+   "antal": 4,
+   "nivaer": [
+    2
+   ],
+   "kort": [
+    {
+     "id": "3.900",
+     "omr": "integralberakning",
+     "niva": 2,
+     "text": "Bestäm den övre gränsen \\(b\\) så att \\(\\int_0^b 3\\,dx=24\\).",
+     "svar": 8.0
+    },
+    {
+     "id": "3.962",
+     "omr": "integralberakning",
+     "niva": 2,
+     "text": "Bestäm den övre gränsen \\(b\\) så att \\(\\int_0^b 5\\,dx=20\\).",
+     "svar": 4.0
+    },
+    {
+     "id": "3.1021",
+     "omr": "integralberakning",
+     "niva": 2,
+     "text": "Bestäm den övre gränsen \\(b\\) så att \\(\\int_0^b 4\\,dx=16\\).",
+     "svar": 4.0
+    },
+    {
+     "id": "3.1060",
+     "omr": "integralberakning",
+     "niva": 2,
+     "text": "Bestäm den övre gränsen \\(b\\) så att \\(\\int_0^b 3\\,dx=12\\).",
+     "svar": 4.0
+    }
+   ],
+   "forslag": "Behåll som mängdträning (nivå 1–2, beslutet om variationsprofil)"
+  },
+  {
+   "rubrik": "Lös ekvationen \\(#^x=#\\).",
+   "omr": "naturliga_logaritmer",
+   "antal": 4,
+   "nivaer": [
+    1,
+    2
+   ],
+   "kort": [
+    {
+     "id": "2.114",
+     "omr": "naturliga_logaritmer",
+     "niva": 1,
+     "text": "Lös ekvationen \\(2^x=16\\).",
+     "svar": 4
+    },
+    {
+     "id": "2.119",
+     "omr": "naturliga_logaritmer",
+     "niva": 1,
+     "text": "Lös ekvationen \\(3^x=27\\).",
+     "svar": 3
+    },
+    {
+     "id": "2.124",
+     "omr": "naturliga_logaritmer",
+     "niva": 2,
+     "text": "Lös ekvationen \\(5^x=12\\).",
+     "svar": "x=(ln12)/(ln5)"
+    },
+    {
+     "id": "2.139",
+     "omr": "naturliga_logaritmer",
+     "niva": 1,
+     "text": "Lös ekvationen \\(10^x=0{,}01\\).",
+     "svar": -2
+    }
+   ],
+   "forslag": "Behåll som mängdträning (nivå 1–2, beslutet om variationsprofil)"
+  },
+  {
+   "rubrik": "Primitiv funktion med F(0) given, bestäm F(1)",
+   "omr": "primitiva_villkor",
+   "antal": 5,
+   "nivaer": [
+    2
+   ],
+   "kort": [
+    {
+     "id": "3.832",
+     "omr": "primitiva_villkor",
+     "niva": 2,
+     "text": "Funktionen \\(F\\) är en primitiv funktion till \\(f(x)=2x\\) och \\(F(0)=1\\). Bestäm \\(F(1)\\).",
+     "svar": 2
+    },
+    {
+     "id": "3.861",
+     "omr": "primitiva_villkor",
+     "niva": 2,
+     "text": "Funktionen \\(F\\) är en primitiv funktion till \\(f(x)=2x\\) och \\(F(0)=2\\). Bestäm \\(F(1)\\).",
+     "svar": 3
+    },
+    {
+     "id": "3.862",
+     "omr": "primitiva_villkor",
+     "niva": 2,
+     "text": "Funktionen \\(F\\) är en primitiv funktion till \\(f(x)=9x^2\\) och \\(F(0)=-1\\). Bestäm \\(F(1)\\).",
+     "svar": 2
+    },
+    {
+     "id": "3.945",
+     "omr": "primitiva_villkor",
+     "niva": 2,
+     "text": "Funktionen \\(F\\) är en primitiv funktion till \\(f(x)=9x^2\\) och \\(F(0)=2\\). Bestäm \\(F(1)\\).",
+     "svar": 5
+    },
+    {
+     "id": "3.1011",
+     "omr": "primitiva_villkor",
+     "niva": 2,
+     "text": "Funktionen \\(F\\) är en primitiv funktion till \\(f(x)=e^x\\) och \\(F(0)=4\\). Bestäm \\(F(1)\\).",
+     "svar": 5.718281828459045
+    }
+   ],
+   "forslag": "Behåll som mängdträning (nivå 1–2, beslutet om variationsprofil)"
+  },
+  {
+   "rubrik": "a) Förenkla \\(\\dfrac{x^#-#}{x+#}\\cdot\\dfrac{x+#}{x-#}\\) b) Förenkla \\(\\dfrac{x^#-#}{x+#}\\d",
+   "omr": "rakna_rationella",
+   "antal": 4,
+   "nivaer": [
+    3
+   ],
+   "kort": [
+    {
+     "id": "1.1092",
+     "omr": "rakna_rationella",
+     "niva": 3,
+     "text": "a) Förenkla \\(\\dfrac{x^2-9}{x+2}\\cdot\\dfrac{x+2}{x-3}\\) b) Förenkla \\(\\dfrac{x^2-16}{x+1}\\div\\dfrac{x-4}{x+1}\\) c) Skriv som ett enda bråk: \\(\\dfrac{2}{x-1}+\\dfrac{3}{x+2}\\)",
+     "svar": [
+      "x+3",
+      "x+4",
+      "(5x+1)/((x-1)(x+2))"
+     ]
+    },
+    {
+     "id": "1.1094",
+     "omr": "rakna_rationella",
+     "niva": 3,
+     "text": "a) Förenkla \\(\\dfrac{x^2-4}{x+4}\\cdot\\dfrac{x+4}{x-2}\\) b) Förenkla \\(\\dfrac{x^2-36}{x+2}\\div\\dfrac{x-6}{x+2}\\) c) Skriv som ett enda bråk: \\(\\dfrac{3}{x-1}+\\dfrac{2}{x+3}\\)",
+     "svar": [
+      "x+2",
+      "x+6",
+      "(5x+7)/((x-1)(x+3))"
+     ]
+    },
+    {
+     "id": "1.1097",
+     "omr": "rakna_rationella",
+     "niva": 3,
+     "text": "a) Förenkla \\(\\dfrac{x^2-1}{x+5}\\cdot\\dfrac{x+5}{x-1}\\) b) Förenkla \\(\\dfrac{x^2-25}{x+1}\\div\\dfrac{x-5}{x+1}\\) c) Skriv som ett enda bråk: \\(\\dfrac{4}{x-1}+\\dfrac{1}{x+3}\\)",
+     "svar": [
+      "x+1",
+      "x+5",
+      "(5x+11)/((x-1)(x+3))"
+     ]
+    },
+    {
+     "id": "1.1099",
+     "omr": "rakna_rationella",
+     "niva": 3,
+     "text": "a) Förenkla \\(\\dfrac{x^2-9}{x+6}\\cdot\\dfrac{x+6}{x-3}\\) b) Förenkla \\(\\dfrac{x^2-16}{x+4}\\div\\dfrac{x-4}{x+4}\\) c) Skriv som ett enda bråk: \\(\\dfrac{5}{x-2}+\\dfrac{2}{x+1}\\)",
+     "svar": [
+      "x+3",
+      "x+4",
+      "(7x+1)/((x-2)(x+1))"
+     ]
+    }
+   ],
+   "forslag": "Behåll 3–4 kort, variera frågan i resten (granska baklänges, tolka, jämför)"
+  },
+  {
+   "rubrik": "I en triangel är \\(A=#^\\circ\\), \\(b=#\\) och \\(a=#\\), där sidan \\(a\\) står mitt emot vinkel",
+   "omr": "sinussatsen_tva_fall",
+   "antal": 4,
+   "nivaer": [
+    2
+   ],
+   "kort": [
+    {
+     "id": "4.498",
+     "omr": "sinussatsen_tva_fall",
+     "niva": 2,
+     "text": "I en triangel är \\(A=30^\\circ\\), \\(b=8\\) och \\(a=5\\), där sidan \\(a\\) står mitt emot vinkeln \\(A\\). Hur många olika trianglar uppfyller villkoren? [figur]",
+     "svar": 2
+    },
+    {
+     "id": "4.499",
+     "omr": "sinussatsen_tva_fall",
+     "niva": 2,
+     "text": "I en triangel är \\(A=30^\\circ\\), \\(b=8\\) och \\(a=3\\), där sidan \\(a\\) står mitt emot vinkeln \\(A\\). Hur många olika trianglar uppfyller villkoren? [figur]",
+     "svar": 0
+    },
+    {
+     "id": "4.500",
+     "omr": "sinussatsen_tva_fall",
+     "niva": 2,
+     "text": "I en triangel är \\(A=30^\\circ\\), \\(b=8\\) och \\(a=4\\), där sidan \\(a\\) står mitt emot vinkeln \\(A\\). Hur många olika trianglar uppfyller villkoren? [figur]",
+     "svar": 1
+    },
+    {
+     "id": "4.501",
+     "omr": "sinussatsen_tva_fall",
+     "niva": 2,
+     "text": "I en triangel är \\(A=30^\\circ\\), \\(b=8\\) och \\(a=10\\), där sidan \\(a\\) står mitt emot vinkeln \\(A\\). Hur många olika trianglar uppfyller villkoren? [figur]",
+     "svar": 1
+    }
+   ],
+   "forslag": "Behåll som mängdträning (nivå 1–2, beslutet om variationsprofil)"
+  },
+  {
+   "rubrik": "För funktionen \\(f\\) gäller att \\(f(x)=-(x-#)^#+#\\). Vilket är funktionens största värde?",
+   "omr": "storsta_minsta",
+   "antal": 5,
+   "nivaer": [
+    1
+   ],
+   "kort": [
+    {
+     "id": "3.878",
+     "omr": "storsta_minsta",
+     "niva": 1,
+     "text": "För funktionen \\(f\\) gäller att \\(f(x)=-(x-4)^2+5\\). Vilket är funktionens största värde?",
+     "svar": 5
+    },
+    {
+     "id": "3.905",
+     "omr": "storsta_minsta",
+     "niva": 1,
+     "text": "För funktionen \\(f\\) gäller att \\(f(x)=-(x-3)^2+12\\). Vilket är funktionens största värde?",
+     "svar": 12
+    },
+    {
+     "id": "3.932",
+     "omr": "storsta_minsta",
+     "niva": 1,
+     "text": "För funktionen \\(f\\) gäller att \\(f(x)=-(x-6)^2+12\\). Vilket är funktionens största värde?",
+     "svar": 12
+    },
+    {
+     "id": "3.936",
+     "omr": "storsta_minsta",
+     "niva": 1,
+     "text": "För funktionen \\(f\\) gäller att \\(f(x)=-(x-4)^2+3\\). Vilket är funktionens största värde?",
+     "svar": 3
+    },
+    {
+     "id": "3.1053",
+     "omr": "storsta_minsta",
+     "niva": 1,
+     "text": "För funktionen \\(f\\) gäller att \\(f(x)=-(x-5)^2+10\\). Vilket är funktionens största värde?",
+     "svar": 10
+    }
+   ],
+   "forslag": "Behåll som mängdträning (nivå 1–2, beslutet om variationsprofil)"
+  },
+  {
+   "rubrik": "Ange värdemängden till \\(f(x)=-(x-#)^#+#\\).",
+   "omr": "storsta_minsta",
+   "antal": 4,
+   "nivaer": [
+    2
+   ],
+   "kort": [
+    {
+     "id": "3.894",
+     "omr": "storsta_minsta",
+     "niva": 2,
+     "text": "Ange värdemängden till \\(f(x)=-(x-6)^2+7\\).",
+     "svar": [
+      "\\(y\\le 7\\)"
+     ]
+    },
+    {
+     "id": "3.916",
+     "omr": "storsta_minsta",
+     "niva": 2,
+     "text": "Ange värdemängden till \\(f(x)=-(x-5)^2+5\\).",
+     "svar": [
+      "\\(y\\le 5\\)"
+     ]
+    },
+    {
+     "id": "3.1025",
+     "omr": "storsta_minsta",
+     "niva": 2,
+     "text": "Ange värdemängden till \\(f(x)=-(x-2)^2+8\\).",
+     "svar": [
+      "\\(y\\le 8\\)"
+     ]
+    },
+    {
+     "id": "3.1113",
+     "omr": "storsta_minsta",
+     "niva": 2,
+     "text": "Ange värdemängden till \\(f(x)=-(x-6)^2+8\\).",
+     "svar": [
+      "\\(y\\le 8\\)"
+     ]
+    }
+   ],
+   "forslag": "Behåll som mängdträning (nivå 1–2, beslutet om variationsprofil)"
+  }
+ ],
+ "fel_omrade": [
+  "2.85",
+  "2.90",
+  "2.95",
+  "2.100",
+  "2.105",
+  "2.110",
+  "2.115",
+  "2.120",
+  "2.266",
+  "2.273",
+  "2.374",
+  "2.380",
+  "2.418",
+  "3.221",
+  "3.245",
+  "3.611",
+  "3.612"
+ ]
+}
