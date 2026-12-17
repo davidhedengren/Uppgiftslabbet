@@ -1106,3 +1106,27 @@ test('yrkesverktyg: hela delkort, egna rubriker och ledtrådar, exakta svar', ()
   nara(id('7.518').rättSvar, 4.236 * 3.118); nara(id('7.542').rättSvar, 341); nara(id('7.201').rättSvar, 132);
   assert.deepEqual(id('7.113').spelDelar.map(d => d.miniräknare), [undefined, false, false]);
 });
+
+test('tal_rakneordning: rubriker i resonemang, egna ledtrådar och räkneordning i facit', () => {
+  const omr = bank.filter(q => q.omr === 'tal_rakneordning');
+  assert.equal(omr.length, 108);
+  for (const x of ['0.274', '0.275', '0.277', '0.285', '0.286', '0.288', '0.289', '0.291', '0.861']) {
+    assert.ok((id(x).s.match(/class="facit-rubrik"/g) || []).length >= 2, x);
+  }
+  for (const x of ['0.256', '0.269', '0.851']) {
+    const q = id(x);
+    assert.doesNotMatch(text(q.t) + (q.alternativ || []).map(a => a.txt + ' ' + (a.kommentar || '')).join(' '), /\b[Ee]leven\b/, x);
+  }
+  const lt = ['0.711', '0.712', '0.713', '0.714', '0.715', '0.716'].map(x => text(id(x).ledtrad));
+  assert.equal(new Set(lt).size, 6);
+  assert.equal(Number(id('0.711').rättSvar), 34);
+  assert.equal(Number(id('0.712').rättSvar), 70);
+  assert.equal(Number(id('0.713').rättSvar), 27);
+  for (const x of ['0.1321', '0.1323', '0.1324', '0.1326', '0.1327', '0.1328']) {
+    const r = (id(x).s.match(/<p class="facit-rubrik">.*?<\/p>/g) || []).map(text);
+    assert.equal(new Set(r).size, r.length, x);
+    for (const d of id(x).spelDelar || []) assert.ok(d.ledtrad, x);
+  }
+  const s = text(id('0.1323').s);
+  assert.ok(s.indexOf('16 ÷ 4') < s.indexOf('9 + 4 − 6'), '0.1323');
+});

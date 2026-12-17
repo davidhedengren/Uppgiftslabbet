@@ -1607,3 +1607,29 @@ Kontroller:
 - Tester som läser Ma1-banken: samma resultat som före ändringen, utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
 
 Nästa: kapitel 0, `tal_rakneordning`.
+
+## `tal_rakneordning` (2026-12-17)
+
+Byggskript: `tools/bygg-fas5-ma1-tal-rakneordning-2026-12-17.py`. 27 av 108 uppgifter är ändrade. Övriga hade redan
+specifika rubriker med uppgiftens tal, egna ledtrådar och svar utan avrundningskrav.
+
+- Resonemangsuppgifterna 0.274, 0.275, 0.277, 0.285, 0.286, 0.288, 0.289, 0.291 och 0.861 hade facit som löpande text.
+  Nu är de steglistor med rubriker som säger vad som prövas, till exempel var parentesen ändrar svaret.
+- Facit i 0.1323 och 0.1326 räknade addition före en division längre fram i uttrycket. Nu görs all multiplikation
+  och division först, sedan addition och subtraktion från vänster.
+- Upprepade rubriker (”Subtrahera”, ”Båda parenteserna först”) i 0.1321, 0.1324, 0.1327 och 0.1328 är ersatta med
+  rubriker som visar uppgiftens egna tal. Det krävs också av `ma1-kap0-mangdtraning-2026-11-06`.
+- 0.711–0.713 var samma uttryck som 0.1318 a–c. Nu är de 6 + 4 · 7 = 34,
+  (6 + 4) · 7 = 70 och 30 − 18/6 = 27, och 0.711–0.716 har egna ledtrådar i stället för en gemensam.
+- Delkorten i 0.1079–0.1081 har egna ledtrådar.
+- ”Eleven” i 0.256, 0.269 och 0.851 är ersatt med namn (Tove, Nadia, Moa), också i alternativ och kommentarer.
+- Låsta värden behålls: alternativen i 0.256, 0.264, 0.267 och 0.280, talen i 0.265, 0.266 och 0.282 och
+  verktygsflaggorna i 0.285, 0.855 och 0.1064.
+
+Kontroller:
+- `kg-fler.cjs` på alla 108 uppgifter (143 kort): 0 fel.
+- Mobil och dator med lösning (24 ändrade kort): inga breda rader.
+- Validatorn: inga nya fynd (51 och 139).
+- Tester som läser Ma1-banken: samma resultat som före ändringen, utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
+
+Nästa: `negativa_tal`.
