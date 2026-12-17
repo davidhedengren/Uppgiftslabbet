@@ -119,4 +119,15 @@ Alla 124 kort i `tryck` och alla 123 kort i `vatsketryck` är genomlästa. Språ
 - Testerna `fysik1-tryck`, `fysik1-vatsketryck`, `felrapporter-2026-10-10` och `felrapporter-2026-10-11-1902` följer de nya värdena.
 - Sensorvärden som 179,86 kPa (6.261) och 219,14 kPa (6.263) står kvar. En digital tryckgivare kan visa två decimaler.
 
-Nästa: `arkimedes` och `gaslagen`.
+Fortsättning nedan.
+
+## Kapitel 6: arkimedes och gaslagen, kapitel 7: värme (17 december, Claude Code/Opus 5.5)
+
+Alla 165 kort i `arkimedes`, alla 198 kort i `gaslagen` och alla 146 kort i `varme` är genomlästa.
+
+- `arkimedes` (`fy1_arkimedes_2026-12-17.py`): i fyra kort var kraftmätarvärden och lyftkrafter baklängeskonstruerade, till exempel 21,604 N, 6,285 N och 6,835 N. Nu har de två eller tre värdesiffror: 6.271 (19,6 N), 6.274 (21,6 N), 6.276 (9,8 N och 6,3 N, 2800 kg/m³) och 6.278 (11,5 N och 6,5 N, 2300 kg/m³). Siffrorna i figurerna har ändrats på samma sätt.
+- `gaslagen` är oförändrat. Serien 6.513–6.548 har samma sammanhang och samma tal som de enskilda korten 6.158–6.221 i 16 fall, och alla syns i Kunskapsgymmet. Det är samma mönster som i `arbete`. Listan med förslag finns i `granskning/2026-12-16/fas5/fy1-gaslagen-dubbletter.md`.
+- `varme` (`fy1_varme_2026-12-17.py`): ”som har massan X och har temperaturen Y” har blivit ”med massan X och temperaturen Y” i 7.176, 7.182 och 7.183. I 7.223 (`fasandring`) står det nu ”65 g isbitar med temperaturen −8,0 °C”. 7.152 hade samma dusch som 7.13. Nu är det en snålspolande dusch med 9,0 liter per minut i 6 minuter, och svaret är 2,82 kr.
+- Testerna `fysik1-arkimedes` och `fysik1-varme` följer de nya värdena. Värmetestets två fel (7.144) finns också i basen.
+
+Nästa: `fasandring`, sedan kapitel 8.
