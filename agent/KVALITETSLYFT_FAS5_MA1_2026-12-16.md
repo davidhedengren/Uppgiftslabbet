@@ -397,3 +397,33 @@ Kontroller:
 - Mobil och dator med lösning: inga för breda rader. Genomläst skärmbild: 4.574.
 - Validator: INFO i Ma1 171 → 170. Kvar finns ”Mycket lik textmall” för 4.73/4.197 och två figurpar (4.416/4.417,
   4.419/4.421). Tester som läser Ma1-banken ger samma resultat före och efter.
+
+## Omkrets och area (2026-12-17)
+
+Skript: `tools/bygg-fas5-ma1-omkrets-area-2026-12-17.py`, alla 39 uppgifter.
+
+Brister och åtgärder:
+- Mallrubriker med bara formeln (”Rektangelns area: \(A=b\cdot h\)”, ”Cirkelns area: \(A=\pi r^2\)”) har bytts mot
+  rubriker som säger vad formeln används till: ”Staketet går runt alla fyra sidorna: \(O=2l+2b\)”, ”Taket är en
+  triangel”, ”Två halvcirklar blir en hel cirkel”. 4.732 hade en lista över orelaterade enhetsbyten (”1 kg = 1 000 g,
+  1 h = 60 min …”); nu står bara cm → m.
+- Facit utan steglista i 4.567, 4.568, 4.586 och 4.588–4.592 följer nu FACITMALL. 4.590 kontrollerar med areaskalan,
+  och 4.586 säger att radien tar ut sig.
+- Exakta svar:
+  - Avrundade facitvärden i 4.533–4.537, 4.568 och 4.591 är nu exakta.
+  - Toleranserna 0,1–1 för π-värden i 4.586, 4.721, 4.722, 4.726, 4.728, 4.730 och 4.733 är nu 1e-9, så felaktigt
+    avrundade svar underkänns.
+  - `decimalform` på irrationella värden har ersatts av talformat.
+  - 4.537 svarade ”371,06 m”; nu står det ”Cirka 371 m”.
+- Dubbletter:
+  - 4.533 var samma runda bord som 4.602 i kvadratrötter (radien 0,6 m). Nu är det en rund matta med diametern
+    1,6 m.
+  - 4.534 var ännu ett cykelhjul, liksom 4.567. Nu är det ett mäthjul med diametern 32 cm, där ett varv blir ungefär
+    1 m.
+
+Kontroller:
+- `kg-sjalvrattning-kontroll.cjs` på alla 39 uppgifter (40 kort): 0 fel. Det känt generösa ”370” för 371,06 och
+  ”2 100” för 2 085,8 (två värdesiffror, korrekt avrundat) godtas.
+- Mobil och dator med lösning: inga för breda rader. Genomläst skärmbild: 4.590.
+- Validatorn har inga fynd i området, och INFO i Ma1 är 170. Testerna som läser Ma1-banken ger samma resultat före
+  och efter.

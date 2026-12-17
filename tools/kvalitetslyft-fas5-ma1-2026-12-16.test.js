@@ -313,3 +313,19 @@ test('pythagoras: steglistor utan mallrubrik, nya trianglar i dubbletterna och e
   // Delkorten har egna ledtrådar.
   for (const x of ['4.77', '4.183']) assert.equal(new Set(id(x).spelDelar.map(d => d.ledtrad)).size, 3, x);
 });
+
+test('omkrets_area: steglistor utan orelaterade enhetsbyten, nya sammanhang och exakta π-svar', () => {
+  const omr = bank.filter(q => q.omr === 'omkrets_area');
+  for (const q of omr) {
+    assert.match(q.s, /facit-steglista/, q.id);
+    assert.doesNotMatch(q.s, /1 kg = 1 000 g/, q.id);
+    assert.ok(!(q.svarFormat === 'decimalform' && !Number.isInteger(q.rättSvar * 100)), q.id);
+  }
+  assert.match(text(id('4.533').t), /rund matta har diametern 1,6 m/);
+  assert.match(text(id('4.534').t), /mäthjul/);
+  const nara = (x, v) => assert.ok(Math.abs(Number(id(x).rättSvar) - v) < 1e-9 && id(x).tolerans <= 1e-9, x);
+  nara('4.533', 0.64 * Math.PI); nara('4.534', 32 * Math.PI); nara('4.535', 12.25 * Math.PI); nara('4.536', 225 * Math.PI);
+  nara('4.537', 170 + 64 * Math.PI); nara('4.586', 50 / Math.PI); nara('4.591', 46 + Math.sqrt(180));
+  for (const x of ['4.721', '4.722', '4.726', '4.728', '4.730', '4.733']) assert.ok(id(x).tolerans <= 1e-9, x);
+  assert.ok(Math.abs(id('4.568').rättSvar[1] - (400 / Math.PI - 100)) < 1e-9);
+});
