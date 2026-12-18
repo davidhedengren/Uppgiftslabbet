@@ -1,0 +1,312 @@
+# Svar till Fy1 kapitel 9. Ett kort per rad: id | svar a | svar b | …
+# 2,5·10^3 och $…$ blir formler, och [4,2,He] i en formel blir en nuklid med masstal och atomnummer.
+9.1 | 36 000 sönderfall per sekund. | Med 33,3 %. | Nytt radon kommer in hela tiden. Därför måste tillförseln minska eller radonet ventileras bort.
+9.2 | 12,5 %. | 3,125 %. | Nej. Andelen halveras för varje nytt skikt men blir aldrig exakt noll i modellen.
+9.3 | 50 MBq. | 3 halveringstider. | Ämnet hinner ge effekt, men patienten bestrålas inte onödigt länge efter behandlingen.
+9.4 | 20 minuter. | 5,78·10^-4 s⁻¹. | 100 Bq.
+9.5 | 2,66·10^21 kärnor. | 1,37·10^-11 s⁻¹. | 3,66·10^10 Bq.
+9.124 | 3 halveringstider.
+9.7 | Alfastrålning. | Gammastrålning. | Alfapartiklar stoppas av huden. Inne i kroppen avger de all sin energi på en kort sträcka i levande vävnad.
+9.8 | Den frigjorda energin. | 2,62 MeV. | 4,2·10^-13 J.
+9.9 | 3,2·10^-11 J. | 3,12·10^10 klyvningar. | 8,2·10^10 J.
+9.10 | $[226,88,Ra]\rightarrow[222,86,Rn]+[4,2,He]$. | 226,020180 u. | 0,005230 u. | 4,87 MeV.
+9.11 | 20 minuter. | 50 Bq. | Aktiviteten halveras gång på gång, och hälften av ett positivt tal är aldrig noll.
+9.12 | 60 keV. | 2,07·10^-11 m. | En elektron kan inte avge mer energi än sin rörelseenergi.
+9.159 | 2,5 mSv.
+9.13 | 25 %. | 3,125 %. | Ungefär 8,0 cm.
+9.14 | Ungefär 18,8 timmar.
+9.15 | 0,80 mSv från gammastrålningen och 3,0 mSv från alfastrålningen. | 3,8 mSv. | Alfapartiklarna når vävnaden direkt och avger sin energi på en kort sträcka.
+9.16 | Ungefär 2 560 liter. | Ungefär 4 270 mil. | En mycket liten mängd uran kan ge lika mycket energi som en stor mängd bensin.
+9.18 | 432 000 s. | 1,6·10^-6 s⁻¹. | 1,25·10^9 kärnor.
+9.19 | 1,08·10^22 atomer. | 3,77·10^22 atomer.
+9.20 | 0,030377 u. | 7,07 MeV per nukleon.
+9.21 | 6 elektroner. | $+2e\approx+3{,}2\cdot10^{-19}$ C. | Nej. Kärnan har fortfarande 8 protoner och 8 neutroner.
+9.22 | 1,66054·10^-27 kg och 931,5 MeV. | 4,98162·10^-29 kg och 27,95 MeV. | 6,64648·10^-27 kg och ungefär 3 728 MeV.
+9.23 | En positron och en neutrino. | En heliumkärna. | En elektron och en antineutrino. | En foton.
+9.24 | Masstalet är 94. | Atomnumret är 38. | Neutronerna kan klyva nya urankärnor, som i sin tur skickar ut nya neutroner.
+9.25 | Produkternas sammanlagda massa är mindre än massan före sönderfallet. Skillnaden blir energi. | Skillnaden mellan massan hos de fria protonerna och neutronerna och massan hos kärnan.
+9.26 | 0,226 MeV. | Den infångade elektronen ingår redan i atommassan för järn-55.
+9.27 | 4,5 µg. | 2,25 µg.
+9.28 | $T_{\mathrm{eff}}\approx7{,}27$ dygn. | 5,73 %. | Två processer minskar mängden samtidigt, så den halveras snabbare än med bara en av dem.
+9.128 | 30 minuter.
+9.29 | 2,2·10^9 Bq.
+9.30 | 4,81·10^-3 s⁻¹. | Ungefär 24 kBq.
+9.31 | 2,016490 u. | 0,002388 u. | 2,224 MeV. | 1,112 MeV per nukleon.
+9.32 | 0,5282 u. | 8,77·10^-28 kg. | 8,79 MeV per nukleon.
+9.33 | Det krävs mycket energi för att dela kärnan i fria protoner och neutroner. | Den nya kärnan är hårdare bunden, och skillnaden i bindningsenergi frigörs. | De två mindre kärnorna är hårdare bundna än den tunga kärnan, och skillnaden i bindningsenergi frigörs.
+9.35 | 7,07 MeV per nukleon. | 7,57 MeV per nukleon. Uran-238 har störst bindningsenergi per nukleon.
+9.218 | 7,68 MeV per nukleon.
+9.36 | Alla har 8 protoner. Neutronerna är 8, 9 och 10. | Antalet protoner är lika, men antalet neutroner skiljer sig. | De har lika många elektroner, och elektronerna bestämmer de flesta kemiska egenskaperna.
+9.219 | 127,7 MeV.
+9.220 | 8,79 MeV per nukleon.
+9.37 | 400 Bq. | 6 timmar. | 50 Bq. | 4 halveringstider.
+9.38 | 15 minuter, 50 % och 320 Bq. | 30 minuter, 25 % och 160 Bq. | 45 minuter, 12,5 % och 80 Bq. | 60 minuter, 6,25 % och 40 Bq.
+9.133 | Ungefär 7 570 år.
+9.40 | Isotoper. | 0, 1 och 2 neutroner. | De har alla en elektron, och elektronerna bestämmer de kemiska egenskaperna.
+9.221 | 7,07 MeV per nukleon.
+9.41 | 20 kBq. | 10,1 kBq. | 5,01 kBq.
+9.134 | 11,5 timmar.
+9.42 | Ungefär 3 030 MW. | 9,56·10^16 J. | Ungefär 1,17 ton.
+9.43 | Det sker i genomsnitt 15 sönderfall per sekund. | 4,73·10^8 sönderfall.
+9.45 | 1,82 MeV.
+9.46 | 4,28·10^9 kg. | 1,35·10^17 kg. | 0,0313 %.
+9.47 | Beta-plus. Dotterkärnan är bor-11. | Beta-minus. Dotterkärnan är kväve-14. | Beta-minus. Dotterkärnan är svavel-32. | Beta-plus. Dotterkärnan är kväve-15.
+9.49 | 5,41 MeV. | Rörelsemängderna är lika stora, så $\frac{E_\alpha}{E_{\mathrm{Pb}}}=\frac{m_{\mathrm{Pb}}}{m_\alpha}$. | Alfapartikeln får 98,1 % och blykärnan 1,9 %.
+9.197 | En neutron.
+9.53 | 0,028697 u. | 26,7 MeV. | 0,712 %.
+9.55 | Träskålen från 1600-talet.
+9.136 | 9,5 timmar.
+9.56 | 5,33 GBq. | Aktiviteten minskar under transporten, så mindre återstår till undersökningen. | Transporten blir lättare, men patienten bestrålas under längre tid.
+9.137 | Ungefär 8 680 år.
+9.138 | Ungefär 6,67 timmar.
+9.58 | 32 kBq. | 60 minuter.
+9.139 | 2,39·10^9 kärnor.
+9.140 | Ungefär 39,9 timmar.
+9.59 | 1,993·10^-26 kg. | Talen blir lätta att jämföra, eftersom atomernas massor är mycket små i kilogram.
+9.222 | 7,48 MeV per nukleon.
+9.60 | 38 protoner. | 52 neutroner. | 38 elektroner.
+9.61 | 3 protoner och 4 neutroner. | 0,042132 u. | 5,61 MeV per nukleon.
+9.227 | 1,48 MeV per nukleon.
+9.62 | 30 neutroner. | 0,528464 u. | 8,79 MeV per nukleon.
+9.63 | 8 neutroner. | 21 neutroner. | 78 neutroner. | 82 neutroner. | Cesium-137, med 27 fler neutroner än protoner.
+9.231 | Uran-238 har 3 fler neutroner.
+9.64 | 207 är masstalet och 82 är atomnumret. | 125 neutroner. | Bly-208.
+9.232 | 0,1371 u.
+9.233 | 2,224 MeV.
+9.65 | 23,84 MeV. | 221 MeV. | Produkterna är hårdare bundna i båda fallen. Skillnaden i bindningsenergi frigörs.
+9.234 | 4,59·10^12 J.
+9.66 | Radien är 4,59 fm och volymen är 4,05·10^-43 m³. | Massan är 9,29·10^-26 kg och densiteten är 2,29·10^17 kg/m³. | 2,91·10^13 gånger. Nästan all massa finns i kärnan.
+9.235 | 11,99671 u.
+9.236 | 7,07 MeV per nukleon.
+9.67 | 44 fler neutroner. | Den starka kärnkraften binder partiklarna. Den elektriska kraften stöter bort protonerna från varandra. | Neutronerna bidrar till bindningen men inte till den elektriska bortstötningen.
+9.237 | 329 MeV.
+9.238 | 0,753 %.
+9.68 | 7,68 MeV per nukleon.
+9.239 | 7,57 MeV per nukleon.
+9.240 | 1,91 u.
+9.69 | 5,2 MeV. | 8,4·10^-13 J. | Den blir rörelseenergi hos produkterna och ibland strålning.
+9.71 | 0,018883 u och 17,6 MeV. | 3,37·10^14 J. | Ungefär 4,1 gånger.
+9.73 | 6 alfasönderfall. | 4 beta-minus-sönderfall. | Nej. Start och slut visar bara hur masstalet och atomnumret har ändrats totalt.
+9.76 | 5,41 MeV. | $[210,84,Po]\rightarrow[206,82,Pb]+[4,2,He]$.
+9.79 | 36,4 kBq. | 31,5 kBq. | Aktiviteten ändras mycket lite under den tid som brandvarnaren används.
+9.141 | Ungefär 12,7 år.
+9.80 | 2 halveringstider. | 2,50 miljarder år. | Man måste kunna skilja argon från början och bildat argon åt, och varken kalium eller argon får ha tillförts eller försvunnit.
+9.81 | 1,00·10^-6 s⁻¹. | 4,21 GBq. | 0,526 GBq.
+9.143 | 1,93·10^-5 s⁻¹.
+9.82 | 2 halveringstider. | 7,5 timmar. | 50 Bq.
+9.83 | 1,21·10^-4 år⁻¹. | Ungefär 5 410 år. | Det finns så lite kol-14 kvar att bakgrundsstrålning och yngre kol påverkar resultatet mycket.
+9.145 | 24 timmar.
+9.84 | 20 dygn. | 80 dygn. | Efter ungefär 16 dygn.
+9.85 | 3,21·10^-5 s⁻¹. | 1,25·10^8 kärnor.
+9.148 | 3,22·10^11 Bq.
+9.87 | 14,6 timmar.
+9.150 | Ungefär 508 Bq.
+9.88 | Med faktorn 16. | 4 halveringstider. | 80 minuter.
+9.151 | Ungefär 4 860 år.
+9.89 | 4,5 mSv. | Alfastrålning, eftersom den har störst viktfaktor.
+9.170 | 3,5 mSv.
+9.90 | 2,5 mSv. | 8,0 mGy. | 6,0 mSv. | Viktfaktorn är 10.
+9.91 | 13,3 µSv/h. | 4,9 m. | Kortare tid, större avstånd och en skärm som stoppar en del av strålningen ger alla lägre dos.
+9.92 | 0,30 J. | 4,8·10^-4 K. | Strålningen riktas mot tumören, så den friska vävnaden får en lägre dos och kan reparera en del av skadorna.
+9.93 | 6,0 cm.
+9.181 | 4,5 mSv.
+9.94 | 96 mSv. | 6,58 µSv. | Ungefär 4,6 dygn.
+9.182 | 20 gånger större.
+9.184 | 3,0 cm.
+9.95 | 4,0 mSv. | 80 mSv. | Alfapartiklarna avger sin energi på en mycket kortare sträcka och kan därför skada cellerna mer.
+9.185 | 16,9 µSv.
+9.186 | 24 mSv.
+9.96 | 50 µSv/h. | 12,5 µSv/h. | 5,0 m.
+9.188 | 0,45 timmar, alltså 27 minuter.
+9.189 | 11,6 mSv.
+9.190 | 5 plattor.
+9.191 | 34,4 µSv.
+9.98 | 6,58 µSv. | Ungefär 15 dygn. | Ungefär 7,6 dygn. Det är lite jämfört med ett helt år.
+9.192 | Ungefär 13 µSv.
+9.193 | 0,70 cm.
+9.194 | 25 %.
+9.99 | 1,12·10^17 klyvningar.
+9.100 | 0,072 TJ.
+9.101 | 0,103 TJ.
+9.199 | 3,9·10^13 J.
+9.102 | 3,12·10^19 klyvningar.
+9.103 | 18 360 MWh.
+9.104 | 120 mg.
+9.105 | $[205,85,At]\rightarrow[201,83,Bi]+[4,2,He]$. | $[216,86,Rn]\rightarrow[212,84,Po]+[4,2,He]$. | $[211,89,Ac]\rightarrow[207,87,Fr]+[4,2,He]$.
+9.106 | $[210,84,Po]\rightarrow[206,82,Pb]+[4,2,He]$.
+9.107 | $[238,92,U]\rightarrow[234,90,Th]+[4,2,He]$.
+9.108 | $[228,90,Th]$. | $[259,104,Rf]$. | $[209,87,Fr]$. | $[4,2,He]$. | $[212,82,Pb]$.
+9.200 | 0,600 kg.
+9.109 | 4,08 MeV.
+9.110 | $[238,94,Pu]\rightarrow[234,92,U]+[4,2,He]$. | 5,59 MeV. | 3,62·10^19 sönderfall.
+9.111 | $[239,94,Pu]\rightarrow[235,92,U]+[4,2,He]$. | 5,24 MeV. | Den sammanlagda rörelsemängden är noll både före och efter sönderfallet. | 98,3 %. | Alfapartikeln får farten 1,58·10^7 m/s och urankärnan 2,68·10^5 m/s.
+9.112 | $[230,90,Th]$. | $[228,88,Ra]$.
+9.113 | $[211,85,At]\rightarrow[207,83,Bi]+[4,2,He]$. | $[215,87,Fr]\rightarrow[211,85,At]+[4,2,He]$.
+9.115 | 5,64 MeV.
+9.116 | 210,98664 u.
+9.201 | 666 MW.
+9.117 | 233,04025 u.
+9.118 | 24,6 MeV.
+9.119 | $[226,88,Ra]\rightarrow[222,86,Rn]+[4,2,He]$. | 4,87 MeV. | 0,186 MeV. | Ungefär 292 gammafotoner.
+GY25-FY1-STD-01 | Elektronen och kvarken.
+GY25-FY1-STD-03 | Laddningen är $\frac23e-\frac13e-\frac13e=0$. Neutronen består av tre kvarkar och är därför inte en elementarpartikel.
+GY25-FY1-STD-04 | Elektronen och elektronneutrinon är leptoner, uppkvarken är en kvark och protonen är en sammansatt partikel.
+GY25-FY1-STD-05 | Laddningen är 0 före sönderfallet och $+e-e+0=0$ efter, så den bevaras.
+GY25-FY1-EM-02 | 3,0 m.
+GY25-FY1-EM-03 | UV-strålning har mycket högre frekvens, så varje UV-foton har mycket större energi än en radiofoton.
+GY25-FY1-EM-04 | Påståendet går inte att bedöma. Det saknas uppgift om vilken storhet som menas, om mätvärden och om avstånd och frekvens.
+GY25-FY1-VET-01 | Att två saker ökar samtidigt visar inte att den ena orsakar den andra.
+GY25-FY1-VET-02 | Båda grupperna mäter 0,30 pulser per sekund, så mätningarna visar ingen skillnad mellan platserna.
+KG-FY1-ALFA-03 | 4,27 MeV.
+KG-FY1-BM-03 | $n\to p+e^-+\bar\nu_e$. En neutron blir en proton, så atomnumret ökar med 1 medan antalet nukleoner är oförändrat.
+KG-FY1-BP-03 | $p\to n+e^++\nu_e$. En proton blir en neutron, så atomnumret minskar med 1 medan antalet nukleoner är oförändrat.
+KG-FY1-BP-04 | 0,633 MeV. | En positron bildas, och dotteratomen har en elektron mindre än moderatomen.
+9.389 | 7,0573 u. | 0,0403660 u. | 37,6 MeV.
+9.390 | 79,6 MeV.
+9.391 | 0,0082856 u. | 0,0091055 u.
+9.392 | 20,9977 u.
+9.393 | 0,1370 u. | 127,6 MeV.
+9.394 | 31,99 MeV. | 5,33 MeV per nukleon.
+9.395 | 1 622 MeV. | 7,88 MeV per nukleon.
+9.396 | 8,79 MeV per nukleon.
+9.397 | 132,907 u.
+9.398 | 10,55 MeV. | 7,55 MeV.
+9.399 | 112,0 MeV. | 115,5 MeV.
+9.400 | 26,8 MeV.
+9.249 | Masstalet och atomnumret ändras inte.
+9.401 | 173 MeV.
+9.402 | $x=5$ och den frigjorda energin är 171 MeV.
+9.403 | 232,79 u.
+9.404 | 41 kollisioner.
+9.405 | Med faktorn 1,49.
+9.406 | 40 kg. | 4 markytor.
+9.407 | 2,56·10^21 atomer. | 8,21·10^10 J. | 0,143 kg.
+9.408 | 7,49·10^18 klyvningar per sekund. | 2,92·10^-6 kg. | 92,3 kg. | 13 200 kg.
+9.409 | 1,22 kg. | 1,11·10^-3 kg.
+9.410 | Ungefär 2,45 miljoner villor. | 1,33·10^17 J. | 1 610 kg. | 53 800 kg.
+9.411 | 3,08·10^7 kg. | 2,53·10^21 J. | 5,34 år.
+9.412 | 18 800 kg/s.
+9.413 | 1,42·10^-5 s.
+9.330 | 40 000 kärnor. | 2 500 kärnor.
+9.331 | 20 s.
+9.332 | 36,9 år.
+9.333 | 9,54 minuter.
+9.334 | 7,13 s.
+9.335 | 4,88·10^-18 s⁻¹. | 6,02 timmar.
+9.336 | 1,2 timmar.
+9.337 | 0,0525 %.
+9.338 | 2,49·10^9 Bq. | 8,55·10^19 kärnor.
+9.339 | 5,56 timmar.
+9.340 | $\frac{1}{32}$, alltså 3,125 %.
+9.341 | 0,191 kg. | 4,10·10^-9 kg. | 145 kBq.
+9.342 | 5 710 Bq.
+9.344 | 7,08·10^10 Bq.
+9.345 | 5,67·10^-4 s⁻¹. | 1,91·10^17 kärnor. | 1,08·10^14 Bq. | 8,89·10^6 Bq.
+9.346 | 4,33·10^-14 Bq, alltså i praktiken noll.
+9.347 | 10,1 dygn.
+9.348 | 0,849.
+9.349 | Ungefär 146 sönderfall per minut.
+9.350 | 1,28·10^-6 kg.
+9.351 | 253 km.
+9.352 | 7,23 dygn.
+9.353 | 8,07·10^-21 kg.
+9.354 | 7,04·10^8 år. | 1,51·10^17 år.
+9.355 | 1 220 Bq.
+9.356 | 2,71 år.
+9.357 | 23,3 %.
+9.358 | 7,46·10^5 Bq.
+9.359 | 622 Bq. | 4,25·10^-10 W. | 0,537 J.
+9.360 | 6,97·10^15 Bq. | 6 240 W. | 5 680 W.
+9.361 | 4,31 dygn.
+9.421 | Ungefär 25 600 år.
+9.422 | Ungefär 7 230 år.
+9.423 | 6,0·10^10 kärnor.
+9.424 | Ungefär 9 070 år. | Ungefär 5 310 år. | Ungefär 30 000 år. | Ungefär 689 år.
+9.425 | 0,162 Bq.
+9.426 | Ungefär 752 år. | Ungefär 11 500 år. | Ungefär 8 730 år. | Ungefär 2 000 år.
+9.427 | 5,95·10^9 år.
+9.364 | 90,6 timmar.
+9.366 | 139 Sv.
+9.367 | 3,09·10^-19 kg.
+9.370 | 1,44 dygn.
+9.371 | 0,010 Gy. | 1,04·10^10 protoner.
+9.372 | 25 µSv.
+9.374 | 9,6 timmar. | 2,89 m.
+9.375 | 1,61·10^-8 kg. | 9,78 Sv.
+9.376 | 7,43·10^8 kärnor.
+9.377 | 0,492 mSv.
+9.378 | 4,42·10^-6 kg. | 1,58 mSv.
+9.379 | 75,1 µSv.
+9.381 | 79,2 kg.
+9.382 | 4,41·10^11 Bq.
+9.384 | 2,82·10^-13 kg.
+9.385 | 17,1 Gy. | 0,257 J. | 22,3 s.
+9.386 | 6,13·10^-6 W. | 0,498 mSv.
+9.387 | 0,495 mSv.
+9.260 | Den kan slå loss elektroner från atomer eller molekyler.
+9.329 | Tre u-kvarkar. | Ingen u-kvark.
+9.273 | Den svaga kraften.
+9.277 | Gravitationen och den elektromagnetiska kraften.
+9.326 | 1,24·10^36 gånger större.
+9.328 | 5,71·10^13 C.
+9.282 | Bly.
+9.283 | Inne i kroppen når alfapartiklarna levande celler och avger mycket energi på en kort sträcka. Utifrån stoppas de av huden.
+9.288 | Vid hög temperatur rör sig kärnorna snabbt. Då kan de komma nära varandra trots att de stöter bort varandra.
+9.290 | 0,018883 u.
+9.291 | 3,27 MeV.
+9.292 | 90 TJ.
+9.294 | 2,82 pJ.
+9.295 | Deuterium finns naturligt i vatten, så tillgången är stor.
+9.414 | 2,22 MeV. | 6,26 MeV.
+9.415 | 4,1·10^-16 J. | 7,0·10^5 m/s.
+9.416 | 17,6 MeV. | 1,92·10^22 reaktioner. | 1,60·10^-4 kg. | 6,58·10^-4 kg.
+9.417 | 3,27 MeV. | 1,92·10^-5 kg/s. | 1,83·10^-5 kg/s.
+9.418 | 4,03 MeV. | 9,66·10^13 J. | 13 000 kg.
+9.419 | 22,4 MeV. | 1,06·10^-4 kg. | 760 kg.
+9.420 | 1,40·10^17 kg. | 7,01·10^-14.
+9.297 | Gammastrålningen kan ta sig ut ur kroppen och registreras av en kamera.
+9.299 | Aktiviteten minskar snabbt efter undersökningen, så patienten bestrålas under kortare tid.
+9.301 | Tumören får en hög sammanlagd dos, medan den friska vävnaden runt omkring får en lägre dos.
+9.304 | 600 nm.
+9.305 | 94 MHz.
+9.310 | 2,48 eV.
+9.311 | 4,97 eV.
+9.313 | UV-ljus har mycket högre frekvens, så varje UV-foton har mycket mer energi än en radiofoton.
+9.317 | En antineutrino.
+9.323 | 1,91 eV.
+9.324 | 460 nm.
+9.325 | 10,1 µeV.
+9.327 | 1,63·10^16 fotoner per sekund.
+9.436 | Bild B.
+9.437 | 62,5 %.
+9.438 | 3,2 Gy.
+9.439 | 3 timmar.
+9.440 | 720 MBq.
+9.441 | Ungefär 120 pulser.
+9.442 | Prov A.
+9.443 | Ämne B.
+9.444 | A, elektronen.
+9.445 | Bild B.
+9.446 | En d-kvark omvandlas till en u-kvark.
+9.447 | Den är oladdad och består av antikvarkar.
+9.448 | 21 kvarkar.
+9.449 | Neutronen.
+9.450 | En positron.
+9.451 | Par C.
+# Facit som hade ett samlat svar eller inget alls, och delar märkta a, b … utan parentes
+9.6 | $[238,92,U]\rightarrow[234,90,Th]+[4,2,He]$. | $[14,6,C]\rightarrow[14,7,N]+e^-+\bar\nu_e$. | $[22,11,Na]\rightarrow[22,10,Ne]+e^++\nu_e$. | $[7,4,Be]+e^-\rightarrow[7,3,Li]+\nu_e$.
+9.17 | $[235,92,U]$. | $[22,10,Ne]$. | $[14,6,C]$. | En elektron, $e^-$.
+9.34 | 6 protoner, 8 neutroner och 6 elektroner. | 11 protoner, 12 neutroner och 11 elektroner. | 27 protoner, 33 neutroner och 27 elektroner. | 92 protoner, 143 neutroner och 92 elektroner. | Nej. Neutronantalet är skillnaden mellan masstalet och atomnumret.
+9.39 | $[226,88,Ra]\rightarrow[222,86,Rn]+[4,2,He]$. | $[32,15,P]\rightarrow[32,16,S]+e^-+\bar\nu_e$.
+9.48 | $[4,2,He]$. | $[90,39,Y]$. | En positron, $e^+$. | $[125,53,I]$.
+9.50 | $[222,86,Rn]$. | En elektron, $e^-$.
+9.51 | Alfa ändrar A med −4 och Z med −2. Beta-minus ändrar Z med +1. Beta-plus och elektroninfångning ändrar Z med −1. | Båda omvandlar en proton till en neutron, så dotterkärnan får samma A och Z.
+9.54 | $A-12$. | $Z-4$. | En neutron blir en proton, så antalet nukleoner är oförändrat.
+9.70 | Nära masstalet 56. | Att kärnan är starkt bunden. Det krävs mycket energi för att skilja partiklarna i den åt. | Produkterna hamnar högre upp på kurvan och är hårdare bundna. Ökningen i bindningsenergi frigörs.
+9.72 | 1,31 MeV. | 1,50 MeV vid elektroninfångning och 0,482 MeV vid beta-plus-sönderfall. | När masskillnaden är större än noll men mindre än två elektronmassor.
+9.74 | Kärnan fångar in en elektron från atomen. En proton omvandlas till en neutron och en neutrino avges. | $[55,26,Fe]+e^-\rightarrow[55,25,Mn]+\nu_e$.
+9.75 | $[206,82,Pb]$. | En elektron, $e^-$.
+9.77 | $n\rightarrow p+e^-+\bar\nu_e$. | $p\rightarrow n+e^++\nu_e$. | En nukleon byter typ, men antalet nukleoner är oförändrat. | Nej. Elektronen bildas i sönderfallet.
+9.131 | Efter en halveringstid återstår hälften av de radioaktiva kärnorna.
+9.245 | Den har lika många protoner som elektroner.
+GY25-FY1-EM-01 | Radiovågor, synligt ljus, ultraviolett strålning, gammastrålning.
