@@ -66,7 +66,7 @@ test('svarsradernas innehåll', () => {
   assert.match(svar(Q['3.440'].spelDelar[0].s), /likformiga/);
   assert.match(svar(Q['2.706'].spelDelar[0].s), /2 cm/);
   assert.match(svar(Q['1.02'].s), /^Svar: a\) \\\(a=4\\\) b\)/);
-  assert.equal(rader(Q['2.625'].s).length, 1);
+  assert.equal(rader(Q['2.625'].s).length, 3); // ett svar i varje del sedan delsvar-2026-12-18
   assert.match(svar(Q['4.146'].s), /88\{,\}5/);
   assert.doesNotMatch(Q['1.55'].s, /-1,5|9,6,3,0/);
 });
