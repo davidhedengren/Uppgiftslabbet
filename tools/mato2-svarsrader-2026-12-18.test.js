@@ -20,7 +20,7 @@ const alla = () => BANK.flatMap((q) => [[q.id, q.s], ...(q.spelDelar || []).map(
   .filter(([, s]) => s);
 
 // Kapitel (fältet kap) där alla facit och deluppgifter har svarsrad.
-const KLARA = new Set([1, 2, 3]);
+const KLARA = new Set([1, 2, 3, 4]);
 
 test('varje facit och deluppgift i de klara kapitlen har en svarsrad', () => {
   const fel = [];
@@ -95,6 +95,16 @@ test('kapitel 3: svar per del och samlade svar', () => {
   assert.match(svar(Q['1.01'].s), /Amplituden är 5.*minsta värdet är/);
   assert.match(svar(Q['2.267'].spelDelar[1].s), /8\{,\}472/);
   assert.equal(rader(Q['4.09'].s).length, 4);
+});
+
+test('kapitel 4: svar per del och rättade formler', () => {
+  assert.equal(rader(Q['3.12'].s).length, 4);
+  assert.match(svar(Q['3.12'].spelDelar[1].s), /x\^4-x\^2/);
+  assert.match(svar(Q['3.10'].s), /a\) 92 liter.*b\) 9,2 liter\/min/);
+  assert.match(svar(Q['3.11'].s), /Integralen är 4|geometriska arean är 4/);
+  assert.doesNotMatch(Q['3.135'].s, /sannolikheter/);
+  assert.match(Q['3.36'].s, /\\\(\(-\\cos\\pi\)-\(-\\cos0\)/);
+  assert.match(Q['3.96'].s, /\\int_0\^1x\/2/);
 });
 
 test('rättelser i facit', () => {

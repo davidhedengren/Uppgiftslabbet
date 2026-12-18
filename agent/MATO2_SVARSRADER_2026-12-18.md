@@ -1,4 +1,4 @@
-# Ma4: svarsrad i alla facit (2026-12-18, pågår: kapitel 1–3 klara)
+# Ma4: svarsrad i alla facit (2026-12-18, pågår: kapitel 1–4 klara)
 
 FACITMALL kräver en svarsrad, `<p class="facit-svar"><strong>Svar:</strong> …</p>`, sist i varje facit. Facit med
 deluppgifter ska ha en svarsrad per del. I Ma4 (`uppgiftermato2.js`) saknade 1177 facit och 1278 deluppgifter i
@@ -92,4 +92,20 @@ Gemensamma funktioner för svarsrader ligger i `tools/sprak/svarsrader.py`. Bank
 ### Kontroller
 
 - 268 kort är ändrade. KaTeX ger 0 fel, och självrättningskontrollen ger 4353 kort och 0 fel.
+- Testlistan: bara `sprak-2026-11-17` ger fel, som tidigare.
+
+## Runda 4: kapitel 4
+
+- **Svarsrader**: alla 221 facit i kapitel 4 som saknade svar har fått ett handskrivet svar, ett per del.
+  Deluppgifterna i spelläget har också svar.
+- **13 facit med alla svar i en enda del** (3.04, 3.12, 3.15, 3.24, 3.45, 3.60, 3.65, 3.82, 3.85, 3.94, 3.112,
+  3.134 och 3.140) har fått riktiga delar, med uträkningen utskriven i varje del (`HANDDELAR`).
+- **Rättade formler**: 3.36 b och d och 3.144 saknade en parentes, 3.96 b saknade den övre gränsen och 3.165 d visade
+  inte exponenten rätt.
+- **Borttaget**: 3.135 handlar om medeltemperatur men slutade med ett råd om sannolikheter och spridningsmått.
+- **Språk**: ”uttrycket är jämn/positiv” är rättat i 3.78, 3.108 och 3.114.
+
+### Kontroller
+
+- 222 kort är ändrade. KaTeX ger 0 fel på 3341 formler, och självrättningskontrollen ger 4353 kort och 0 fel.
 - Testlistan: bara `sprak-2026-11-17` ger fel, som tidigare.
