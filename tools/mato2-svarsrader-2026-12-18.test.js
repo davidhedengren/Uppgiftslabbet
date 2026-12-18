@@ -20,7 +20,7 @@ const alla = () => BANK.flatMap((q) => [[q.id, q.s], ...(q.spelDelar || []).map(
   .filter(([, s]) => s);
 
 // Kapitel (fältet kap) där alla facit och deluppgifter har svarsrad.
-const KLARA = new Set([1, 2]);
+const KLARA = new Set([1, 2, 3]);
 
 test('varje facit och deluppgift i de klara kapitlen har en svarsrad', () => {
   const fel = [];
@@ -51,7 +51,7 @@ test('steglistor ligger i sin deluppgift, delmärkena går i ordning och alla de
     const m = [...s.matchAll(/<span class="facit-mark">([^<]*)<\/span>/g)].map((x) => x[1]);
     if (m.join('') !== m.map((_, i) => String.fromCharCode(97 + i) + ')').join('')) fel.push(q.id + ' ' + m.join(''));
     const d = s.split('<div class="facit-del">').slice(1).map((x) => /class="facit-svar"/.test(x));
-    if (d.some((x) => x) && !d.every((x) => x) && !d.slice(0, -1).every((x) => !x)) fel.push(q.id + ' delsvar');
+    if (d.some((x) => x) && !d.every((x) => x)) fel.push(q.id + ' delsvar');
   }
   assert.deepEqual(fel, []);
 });
@@ -88,7 +88,17 @@ test('svar i räknarformat är omskrivna', () => {
   assert.deepEqual(fel, []);
 });
 
+test('kapitel 3: svar per del och samlade svar', () => {
+  assert.match(svar(Q['2.65'].s), /12x\^3\+2.*4e\^x/);
+  assert.match(svar(Q['2.36'].spelDelar[1].s), /x=2/);
+  assert.match(svar(Q['2.64'].s), /a\).*b\).*c\)/);
+  assert.match(svar(Q['1.01'].s), /Amplituden är 5.*minsta värdet är/);
+  assert.match(svar(Q['2.267'].spelDelar[1].s), /8\{,\}472/);
+  assert.equal(rader(Q['4.09'].s).length, 4);
+});
+
 test('rättelser i facit', () => {
+  assert.deepEqual(alla().filter(([, s]) => /\\'/.test(s)).map(([id]) => id), []);
   assert.match(Q['4.05'].s, /Därför måste även \\\(1-i\\\) och \\\(-2i\\\) vara rötter\./);
   assert.doesNotMatch(Q['1.510'].s, /Nyckelidé/);
   assert.match(Q['1.510'].s, /2\\sin\^2x/);

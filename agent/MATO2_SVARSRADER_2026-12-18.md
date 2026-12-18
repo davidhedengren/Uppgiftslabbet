@@ -1,4 +1,4 @@
-# Ma4: svarsrad i alla facit (2026-12-18, pågår: kapitel 1–2 klara)
+# Ma4: svarsrad i alla facit (2026-12-18, pågår: kapitel 1–3 klara)
 
 FACITMALL kräver en svarsrad, `<p class="facit-svar"><strong>Svar:</strong> …</p>`, sist i varje facit. Facit med
 deluppgifter ska ha en svarsrad per del. I Ma4 (`uppgiftermato2.js`) saknade 1177 facit och 1278 deluppgifter i
@@ -76,3 +76,20 @@ Gemensamma funktioner för svarsrader ligger i `tools/sprak/svarsrader.py`. Bank
 - 257 kort är ändrade.
 - KaTeX: 3921 formler ger 0 fel.
 - Självrättningskontrollen för Kunskapsgymmet ger 4353 kort och 0 fel.
+
+## Runda 3: kapitel 3 och facit som bara svarade på sista delen
+
+- **Svarsrader**: alla 233 facit i kapitel 3 som saknade svar har fått ett handskrivet svar, ett per del.
+  Deluppgifterna i spelläget har också svar.
+- **Elva facit med alla svar i en enda del** (2.27, 2.65, 2.67, 2.82, 2.89, 2.94, 2.95, 2.114, 2.115, 2.120 och
+  2.142) har fått riktiga delar med ett kort resonemang (`HANDDELAR`). Det har också 4.09 och 4.91, där delarna låg
+  som facit inuti facit.
+- **34 facit svarade bara på den sista deluppgiften**, till exempel 1.01 (”7 respektive -3”, men inget om amplitud,
+  period och medellinje). Nu svarar de på alla delar (`HELSVAR`). Tio av dem ligger i kapitel 4 och 5.
+- **Testet** tillåter inte längre att bara den sista delen har svar.
+- \(f\'\) med omvänt snedstreck i 2.494 och 2.218 är rättat. Det gav en varning i KaTeX.
+
+### Kontroller
+
+- 268 kort är ändrade. KaTeX ger 0 fel, och självrättningskontrollen ger 4353 kort och 0 fel.
+- Testlistan: bara `sprak-2026-11-17` ger fel, som tidigare.
