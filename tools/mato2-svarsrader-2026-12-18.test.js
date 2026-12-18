@@ -20,7 +20,7 @@ const alla = () => BANK.flatMap((q) => [[q.id, q.s], ...(q.spelDelar || []).map(
   .filter(([, s]) => s);
 
 // Kapitel (fältet kap) där alla facit och deluppgifter har svarsrad.
-const KLARA = new Set([1, 2, 3, 4]);
+const KLARA = new Set([1, 2, 3, 4, 5]);
 
 test('varje facit och deluppgift i de klara kapitlen har en svarsrad', () => {
   const fel = [];
@@ -105,6 +105,28 @@ test('kapitel 4: svar per del och rättade formler', () => {
   assert.doesNotMatch(Q['3.135'].s, /sannolikheter/);
   assert.match(Q['3.36'].s, /\\\(\(-\\cos\\pi\)-\(-\\cos0\)/);
   assert.match(Q['3.96'].s, /\\int_0\^1x\/2/);
+});
+
+test('kapitel 5: rätt facit på rätt kort', () => {
+  assert.match(svar(Q['4.416'].s), /z=3\+4i/);
+  assert.match(svar(Q['4.417'].s), /a\^2\+b\^2=\|z\|\^2/);
+  assert.match(svar(Q['4.418'].s), /\(b\+4\)\+bi/);
+  assert.match(svar(Q['4.426'].s), /ligger utanför/);
+  assert.match(svar(Q['4.428'].s), /y=x/);
+  const samma = ['4.416', '4.417', '4.418', '4.425', '4.426', '4.428'].map((id) => Q[id].s);
+  assert.equal(new Set(samma).size, samma.length);
+});
+
+test('kapitel 5: delar, uppräkningar och koefficienten 1', () => {
+  for (const id of ['4.47', '4.187', '4.189', '4.210']) {
+    assert.equal(rader(Q[id].s).length, (Q[id].spelDelar || []).length, id);
+  }
+  for (const [id, s] of alla()) {
+    assert.doesNotMatch(s, /=0\{,\}1,\\[ld]?dots|2\{,\}2i/, id);
+  }
+  for (let n = 223; n <= 246; n++) {
+    assert.doesNotMatch(Q['4.' + n].t + Q['4.' + n].s, /[+-] ?1i\b|\+0i\b/, '4.' + n);
+  }
 });
 
 test('rättelser i facit', () => {

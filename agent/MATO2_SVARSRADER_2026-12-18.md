@@ -1,4 +1,4 @@
-# Ma4: svarsrad i alla facit (2026-12-18, pågår: kapitel 1–4 klara)
+# Ma4: svarsrad i alla facit (2026-12-18, klart: alla fem kapitel)
 
 FACITMALL kräver en svarsrad, `<p class="facit-svar"><strong>Svar:</strong> …</p>`, sist i varje facit. Facit med
 deluppgifter ska ha en svarsrad per del. I Ma4 (`uppgiftermato2.js`) saknade 1177 facit och 1278 deluppgifter i
@@ -109,3 +109,26 @@ Gemensamma funktioner för svarsrader ligger i `tools/sprak/svarsrader.py`. Bank
 
 - 222 kort är ändrade. KaTeX ger 0 fel på 3341 formler, och självrättningskontrollen ger 4353 kort och 0 fel.
 - Testlistan: bara `sprak-2026-11-17` ger fel, som tidigare.
+
+## Runda 5: kapitel 5, och Ma4 är klart
+
+- **Svarsrader**: alla 351 facit i kapitel 5 som saknade svar har fått ett svar, ett per del. Deluppgifterna i
+  spelläget har också svar. Nu finns det inget facit i Ma4 utan svarsrad.
+- **Fel facit på fel kort**: 4.416 och 4.417 hade facit till 4.418, och 4.426 och 4.428 hade facit till 4.425. Alla
+  sex har fått egna facit. 4.419, 4.421 och 4.422 hade en gemensam text utan uträkning och har också skrivits om.
+- **34 facit där flera delar låg i samma del** har fått riktiga delar: 18 är handskrivna (`HANDDELAR`) och 16 är
+  uppdelade vid radbrytningarna (`DELA_RADER`). 4.89 har dessutom fått del c) för sig.
+- **Uppräkningar som blivit decimaltal** är rättade, till exempel \(2{,}2i\) som skulle vara 2 och 2i (4.81 och 4.285)
+  och \(k=0{,}1,\dots,5\) (4.03, 4.326, 4.329, 1.615 och 1.618).
+- **Koefficienten 1**: \(3+1i\) och \(7+0i\) skrivs nu \(3+i\) och \(7\) i 4.223–4.246, även i frågorna.
+- Svaren i 4.223–4.238 är uträknade ur frågan och jämförda med det rätta svaret i kortet.
+
+### Kontroller
+
+- 353 kort är ändrade. KaTeX ger 0 fel på 5786 formler, och självrättningskontrollen ger 4353 kort och 0 fel.
+- Testlistan: bara `sprak-2026-11-17` ger fel, som tidigare.
+
+### Kvar i andra banker
+
+- Uppräkningar som blivit decimaltal finns också i Matf1 (1.67, 1.169, 1.171, 1.172, 1.728 och 2.638) och Ma3c (3.737).
+- Facit där bara vissa delar har svar finns i Ma2, Matf1, Ma3c och Fy1.
