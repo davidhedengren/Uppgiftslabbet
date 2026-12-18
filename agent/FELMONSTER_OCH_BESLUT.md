@@ -4107,3 +4107,5 @@ AI 4.100 och sex andra tidskort (2026-12-17). En instruktion om minuter räcker 
 Ma4 2.586 och 2.587 (2026-12-17). Kontrollera hela paret kapitel och område mot kursstrukturen. Id-prefixet kan vara historiskt och ett kort som går att träna på kan ändå saknas i Uppgiftslabbets kapitelurval. [Logg med kontroll av mobilfacit och Ma3 2.1752](DERIVATA_KAPITEL_OCH_FACIT_2026-12-17.md).
 
 Fy2 2.170, 2.171, 2.356 och 4.404 (2026-12-17). Fysikkursens standardval för räknare i Kunskapsgymmet kunde dölja saknade fält i Uppgiftslabbets filter. Ange båda fälten i banken. I 2.171a är läget känt, i b söks läget med en ekvation som motiverar GeoGebra. [Granskning av hjälpmedel och 3.585](FY2_HJALPMEDEL_2026-12-17.md).
+
+Fy2 4.330 och 3.575 (2026-12-18). Kontrollera om figuren visar hela den sökta sträckan. Mellan ordning −2 och +2 finns fyra bandavstånd. Prova både småvinkelapproximationen och exakt geometri i elevvyn. När ett g-värde stryks ur frågan behöver även svar med fler värdesiffror prövas för 9,81 och 9,82 m/s². Lägg beräknade alternativ för samma svarsfält i samma lista i svarTabell. [Granskning och provsvar](FY2_MALLSERIER_2026-12-18.md).
