@@ -30,6 +30,8 @@ test('svarsraden har standardformen och hänvisar inte bara till lösningen', ()
       if (!/^<p class="facit-svar"><strong>Svar:<\/strong> \S/.test(r) || /&nbsp;/.test(r)) fel.push(id);
       if (/\b[Ss]e (beviset|resonemanget|förklaringen)/.test(r)) fel.push(id + ' se');
     }
+    // svarsraden ska vara stängd (tools/ma2-svarsrad-stangning-2026-12-18.py)
+    if (/<p class="facit-svar">(?:(?!<\/p>)[\s\S])*?(?:<\/div>|<p[ >]|<ol|<div)/.test(s)) fel.push(id + ' öppen');
   }
   assert.deepEqual(fel, []);
 });

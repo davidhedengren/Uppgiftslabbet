@@ -33,6 +33,9 @@ kontrolleras att bara de avsedda korten ändrats.
   slutsatsen och det avgörande steget.
 - **1.25**: ”Svaret är alltså fel.” var en svarsrad mitt i facit. Den är nu ett vanligt stycke.
 
+- **Ostängda svarsrader**: åtta svarsrader saknade `</p>` (4.308, 4.312, 4.314, 4.318 och 4.320, även i
+  deluppgifterna). De stängs med `tools/ma2-svarsrad-stangning-2026-12-18.py`, och testet kontrollerar det.
+
 ## Struktur
 
 - **Steg utanför sin del**: i 85 facit stod en del av stegen efter `</div>` för sin `facit-del`, ofta efter en del med

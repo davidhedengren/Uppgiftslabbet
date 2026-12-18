@@ -1,0 +1,77 @@
+'use strict';
+/*
+ * Kvalitetslyftet fas 5 (2026-12-18): svarsrad i Ma4-facit, kapitel för kapitel, standardform för svarsraden och
+ * delar på plats. Bygg: tools/mato2-svarsrader-2026-12-18.py. Logg: agent/MATO2_SVARSRADER_2026-12-18.md.
+ */
+const { test } = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const vm = require('node:vm');
+const path = require('node:path');
+
+const c = { window: {} };
+vm.runInNewContext(fs.readFileSync(path.join(__dirname, '..', 'uppgiftermato2.js'), 'utf8'), c);
+const BANK = JSON.parse(JSON.stringify(c.window.BANKMATO2));
+const Q = Object.fromEntries(BANK.map((q) => [q.id, q]));
+const ren = (s) => String(s || '').replace(/<svg[\s\S]*?<\/svg>/g, ' ').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+const rader = (s) => (String(s || '').match(/<p class="facit-svar">[\s\S]*?<\/p>/g) || []);
+const svar = (s) => ren(rader(s).join(' '));
+const alla = () => BANK.flatMap((q) => [[q.id, q.s], ...(q.spelDelar || []).map((d, i) => [q.id + '#' + i, d.s])])
+  .filter(([, s]) => s);
+
+// Kapitel (fältet kap) där alla facit och deluppgifter har svarsrad.
+const KLARA = new Set([1]);
+
+test('varje facit och deluppgift i de klara kapitlen har en svarsrad', () => {
+  const fel = [];
+  for (const q of BANK) {
+    if (!KLARA.has(q.kap)) continue;
+    if (q.s && !/class="facit-svar"/.test(q.s)) fel.push(q.id);
+    (q.spelDelar || []).forEach((d, i) => { if (d.s && !/class="facit-svar"/.test(d.s)) fel.push(q.id + '#' + i); });
+  }
+  assert.deepEqual(fel, []);
+});
+
+test('svarsraden har standardformen och står inte i ett steg', () => {
+  const fel = [];
+  for (const [id, s] of alla()) {
+    for (const r of rader(s)) {
+      if (!/^<p class="facit-svar"><strong>Svar:<\/strong> \S/.test(r) || /&nbsp;|\\\[/.test(r)) fel.push(id);
+    }
+    if (/Svar:/.test(s.replace(/<p class="facit-svar">[\s\S]*?<\/p>/g, ''))) fel.push(id + ' utanför');
+  }
+  assert.deepEqual(fel, []);
+});
+
+test('steglistor ligger i sin deluppgift, delmärkena går i ordning och alla delar har svar', () => {
+  const fel = [];
+  for (const q of BANK) {
+    const s = q.s || '';
+    if (/<\/ol><\/div><\/div><ol class="facit-steglista"/.test(s)) fel.push(q.id + ' lista');
+    const m = [...s.matchAll(/<span class="facit-mark">([^<]*)<\/span>/g)].map((x) => x[1]);
+    if (m.join('') !== m.map((_, i) => String.fromCharCode(97 + i) + ')').join('')) fel.push(q.id + ' ' + m.join(''));
+    const d = s.split('<div class="facit-del">').slice(1).map((x) => /class="facit-svar"/.test(x));
+    if (d.some((x) => x) && !d.every((x) => x) && !d.slice(0, -1).every((x) => !x)) fel.push(q.id + ' delsvar');
+  }
+  assert.deepEqual(fel, []);
+});
+
+test('svarsradernas innehåll', () => {
+  assert.match(svar(Q['1.04'].s), /A=/);
+  assert.match(svar(Q['1.688'].s), /45\^\\circ.*225\^\\circ/);
+  assert.match(svar(Q['1.24'].s), /17\}\{8\}/);
+  assert.match(svar(Q['1.11'].s), /4 sekunder/);
+  assert.match(svar(Q['2.106'].s), /maximipunkt vid \\\(x=1/);
+  assert.match(svar(Q['4.195'].s), /a=3\\\) och \\\(b=2/);
+  assert.match(svar(Q['4.137'].s), /\\sqrt\{13\}/);
+  assert.match(svar(Q['4.05'].s), /1-i.*z\^4-2z\^3/);
+  assert.match(svar(Q['1.699'].s), /150\^\\circ\+n/);
+});
+
+test('rättelser i facit', () => {
+  assert.match(Q['4.05'].s, /Därför måste även \\\(1-i\\\) och \\\(-2i\\\) vara rötter\./);
+  assert.doesNotMatch(Q['1.510'].s, /Nyckelidé/);
+  assert.match(Q['1.510'].s, /2\\sin\^2x/);
+  assert.doesNotMatch(Q['1.294'].s.replace(/<p class="facit-svar">[\s\S]*?<\/p>/g, ''), /<strong>/);
+  assert.match(svar(Q['4.624'].s), /Integralen är positiv/);
+});
