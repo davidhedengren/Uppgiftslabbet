@@ -79,9 +79,10 @@ class Strangbyte(Kortbyte):
         for start, slut, uid in sorted(spann[uid] + (uid,) for uid in andrade):
             txt, pos2 = self.src[start:slut], 0
             # Bladen kommer i dokumentordning. Samma sträng kan stå i flera fält (t.ex. huvudfacit och
-            # deluppgiftens facit), så varje blad byts vid nästa förekomst efter det förra bytet.
+            # deluppgiftens facit), så varje blad byts vid nästa förekomst efter det förra bytet. Bladet söks med
+            # sina citattecken, så att en sträng som råkar stå inuti ett annat fält inte träffas.
             for gammal, ny in strangar(self.Q[uid], andrade[uid]):
-                a, b = j(gammal), j(ny)
+                a, b = '"' + j(gammal) + '"', '"' + j(ny) + '"'
                 i = txt.find(a, pos2)
                 assert i >= 0, (uid, gammal[:80])
                 txt = txt[:i] + b + txt[i + len(a):]

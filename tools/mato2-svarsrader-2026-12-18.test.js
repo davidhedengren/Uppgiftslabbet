@@ -20,7 +20,7 @@ const alla = () => BANK.flatMap((q) => [[q.id, q.s], ...(q.spelDelar || []).map(
   .filter(([, s]) => s);
 
 // Kapitel (fältet kap) där alla facit och deluppgifter har svarsrad.
-const KLARA = new Set([1]);
+const KLARA = new Set([1, 2]);
 
 test('varje facit och deluppgift i de klara kapitlen har en svarsrad', () => {
   const fel = [];
@@ -66,6 +66,26 @@ test('svarsradernas innehåll', () => {
   assert.match(svar(Q['4.137'].s), /\\sqrt\{13\}/);
   assert.match(svar(Q['4.05'].s), /1-i.*z\^4-2z\^3/);
   assert.match(svar(Q['1.699'].s), /150\^\\circ\+n/);
+});
+
+test('kapitel 2: svar per del och i spelläget', () => {
+  assert.match(svar(Q['1.35'].s), /10 och minsta värdet är 4/);
+  assert.equal((Q['1.35'].s.match(/class="facit-del"/g) || []).length, 4);
+  assert.match(svar(Q['2.85'].spelDelar[3].s), /-10e\^\{-2x\}/);
+  assert.match(svar(Q['1.490'].spelDelar[2].s), /c=15/);
+  assert.match(svar(Q['2.24'].s), /p'\(x\)=6\(5-2x\)\^\{-4\}/);
+  assert.doesNotMatch(Q['1.93'].spelDelar[1].s, /2\*\\pi/);
+});
+
+test('svar i räknarformat är omskrivna', () => {
+  const fel = [];
+  for (const [id, s] of alla()) {
+    for (const r of rader(s)) {
+      const t = r.replace(/\\\([\s\S]*?\\\)/g, '');
+      if (/\*|\bsqrt|\)\/\(/.test(t)) fel.push(id);
+    }
+  }
+  assert.deepEqual(fel, []);
 });
 
 test('rättelser i facit', () => {

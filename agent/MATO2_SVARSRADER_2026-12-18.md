@@ -1,4 +1,4 @@
-# Ma4: svarsrad i alla facit (2026-12-18, pågår)
+# Ma4: svarsrad i alla facit (2026-12-18, pågår: kapitel 1–2 klara)
 
 FACITMALL kräver en svarsrad, `<p class="facit-svar"><strong>Svar:</strong> …</p>`, sist i varje facit. Facit med
 deluppgifter ska ha en svarsrad per del. I Ma4 (`uppgiftermato2.js`) saknade 1177 facit och 1278 deluppgifter i
@@ -53,3 +53,26 @@ Gemensamma funktioner för svarsrader ligger i `tools/sprak/svarsrader.py`. Bank
 - 423 kort är ändrade.
 - KaTeX: 7034 formler i de ändrade korten, inklusive deluppgifterna, ger 0 fel.
 - Självrättningskontrollen för Kunskapsgymmet ger 4353 kort och 0 fel, både före och efter ändringen.
+
+## Runda 2: kapitel 2
+
+- **Svarsrader**: alla 247 facit i kapitel 2 har fått en handskriven svarsrad. Facit med delar har en per del.
+  - Skissuppgifter får de punkter och egenskaper som skissen ska visa.
+  - Modelleringsuppgifter får den färdiga modellen.
+  - Resonemangsdelar får slutsatsen i en mening.
+- **Deluppgifter i spelläget**: svaren härleds ur huvudfacitets delar. 23 deluppgifter, där huvudfacit har ett
+  gemensamt svar, har fått egna svar (`SPEL`).
+- **Åtta facit med alla svar i en enda del**: i 1.35, 1.113, 1.133, 1.136, 2.56, 2.85, 2.92 och 2.171 stod alla
+  svar i a-delen, åtskilda av radbrytningar. Nu har varje del ett eget kort resonemang och ett eget svar
+  (`HANDDELAR`).
+- **Svar i räknarformat**: nio svar i deluppgifter är omskrivna, till exempel ”(8)/(5)+(4)/(5)*i” som
+  \(\frac85+\frac45i\) (4.22, 4.119, 4.194) och ”ln(x)+1” (2.87). Dessutom är ”2*\pi/3” i 1.93 och
+  ”e^x*x/(x+1)^2” i 2.197 omskrivna. Testet kontrollerar att inga svarsrader har räknarformat.
+- **`tools/sprak/strangbyte.py`**: ett ändrat fält söks nu med sina citattecken, eftersom en deluppgifts facit
+  kunde stå ordagrant inuti ett annat fält.
+
+### Kontroller
+
+- 257 kort är ändrade.
+- KaTeX: 3921 formler ger 0 fel.
+- Självrättningskontrollen för Kunskapsgymmet ger 4353 kort och 0 fel.
