@@ -2645,4 +2645,26 @@ Kontroller:
 - Validatorn gav inga nya fynd (51 och 139).
 - De låsta testerna (`ma1-representationer-urval`, `ma1-xy`, `rena-uppgifter`) och hela Ma1-sviten går igenom.
 
-Nästa: `linjara_funktioner`, tredje delen (2.823–2.878).
+Nästa: `linjara_funktioner`, tredje delen (2.823–2.878), se nedan.
+
+## `linjara_funktioner`, tredje delen: 2.823–2.842
+
+Byggskript: `tools/bygg-fas5-ma1-linjara-funktioner-c-2026-12-21.py`. Alla 20 uppgifter är ändrade.
+
+- Serien från 2026-12-18 hade samma rubriker i varje facit: ”Jämför med \(y=kx+m\)” och ”Läs av k och m” i
+  2.823–2.834, och ”Läs av där \(x=0\)” och ”Hur mycket ändras y per steg åt höger?” i 2.835–2.842. Nu säger
+  rubrikerna vad som händer i just den uppgiften, till exempel ”\(-x\) betyder \(-1\cdot x\)”, ”Byt plats på
+  termerna” och ”Från \((0,-3)\) till \((3,0)\): tre steg åt höger och tre steg uppåt”.
+- De åtta grafuppgifterna hade samma ledtråd. Nu har var och en en egen ledtråd som utgår från figuren. När
+  \(\Delta x\) inte är 1 visar facit \(k=\dfrac{\Delta y}{\Delta x}\).
+- Bokstäverna \(k\), \(m\), \(x\) och \(y\) i uppgiftstexterna är satta som matematik.
+- Figurerna är oförändrade. Axelsiffror som ligger på linjen eller på en punkt är flyttade åt sidan med flit, och
+  avläsningarna stämmer med figurerna.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (20 kort).
+- Lösningarna visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd (51 och 139).
+- Hela Ma1-sviten går igenom. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `linjara_funktioner`, 2.843–2.858 (delkort med formel, graf och tabell).

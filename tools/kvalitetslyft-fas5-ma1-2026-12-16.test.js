@@ -1807,3 +1807,17 @@ test('linjara_funktioner (2.409–2.764, 8.10): steglistor, egna ledtrådar för
   assert.doesNotMatch(bank.find(x => x.id === '2.764').s, /b=-3|\+b\\\)/);
   for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
 });
+
+test('linjara_funktioner (2.823–2.842): inga mallrubriker och en egen ledtråd i varje uppgift', () => {
+  const ids = Array.from({ length: 20 }, (_, i) => '2.' + (823 + i));
+  const lt = new Map();
+  for (const id of ids) {
+    const q = bank.find(x => x.id === id);
+    assert.equal(q.omr, 'linjara_funktioner', id);
+    assert.doesNotMatch(q.t.replace(/<svg[\s\S]*?<\/svg>/g, ''), /(^|[\s>])[kmxy](?=[\s-])/, id);
+    assert.doesNotMatch(q.s, /facit-rubrik">(Jämför med \\\(y=kx\+m\\\)|Läs av k och m|Läs av där \\\(x=0\\\)|Hur mycket ändras y per steg åt höger\?)</, id);
+    assert.equal((q.s.match(/<li>/g) || []).length, (q.s.match(/<li><p class="facit-rubrik">/g) || []).length, id);
+    const k = text(q.ledtrad); lt.set(k, (lt.get(k) || []).concat(id));
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+});
