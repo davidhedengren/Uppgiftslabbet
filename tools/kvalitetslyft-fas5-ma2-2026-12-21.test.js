@@ -362,3 +362,21 @@ test('grafisk lösning (1.28–1.342): avläsning med kontroll, inget GeoGebra-s
   assert.match(id('1.342').kgInstruktion, /tre decimaler/);
   assert.match(id('1.217').t, /mobilabonnemang/);
 });
+
+test('grafisk lösning (1.675–1.683, 1.983–1.992): inga mallrubriker, kontroll med en linje per rad', () => {
+  const ids = [];
+  for (let n = 675; n <= 683; n++) ids.push(`1.${n}`);
+  for (let n = 983; n <= 992; n++) ids.push(`1.${n}`);
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'grafisk_losning_ekvationssystem', x);
+    granskat(q);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.doesNotMatch(q.s, /\\quad|Lösningen är skärningspunkten mellan linjerna|Kontrollera genom att sätta in värdena/, x);
+    assert.doesNotMatch(q.ledtrad, /(?<![\wåäöÅÄÖ\\(])[xy]-(koordinat|värde|axel)|y = kx/, x);
+  }
+  assert.equal(id('1.675').rättSvar, 200);
+  assert.deepEqual(id('1.677').rättSvar, [2.5, 4]);
+  assert.deepEqual(id('1.989').rättSvar, [-3, 2]);
+  assert.doesNotMatch(JSON.stringify(id('1.992').alternativ), /Räkna igen/);
+});

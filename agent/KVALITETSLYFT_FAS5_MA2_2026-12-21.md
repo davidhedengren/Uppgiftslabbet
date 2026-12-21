@@ -474,4 +474,28 @@ Kontroller:
 - Validatorn gav inga nya fynd.
 - Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
 
-Nästa: `grafisk_losning_ekvationssystem` 1.675–1.683 och 1.983–1.992.
+Nästa: `grafisk_losning_ekvationssystem` 1.675–1.683 och 1.983–1.992, se nedan.
+
+## `grafisk_losning_ekvationssystem`, andra delen: 1.675–1.683 och 1.983–1.992
+
+Byggskript: `tools/bygg-fas5-ma2-grafisk-losning-b-2026-12-21.py`. Alla 19 uppgifter är omskrivna, och svaren är
+desamma. Linjerna i figurerna lästes ut ur SVG-koden och jämfördes med facit, också i 1.675 och 1.678 där axlarna
+har kronor, minuter och centimeter.
+
+- 1.675–1.683 hade ett eller två stycken. Nu är facit steglistor med avläsning och kontroll. 1.675 och 1.678
+  kontrollerar med startvärde och ändring per minut eller timme.
+- 1.983–1.990 hade mallrubrikerna ”Lösningen är skärningspunkten mellan linjerna” och ”Kontrollera genom att
+  sätta in värdena i båda ekvationerna” med båda insättningarna på en \quad-rad. Nu säger rubriken var punkten
+  ligger (till vänster om \(y\)-axeln, under \(x\)-axeln), och kontrollen har en rad per linje.
+- Uppgifterna med tre linjer (1.676, 1.989) säger vilka skärningspunkter som inte hör till systemet.
+- 1.992: det felaktiga alternativet ”Nej, den uppfyller ingen av dem” förklarar nu varför, i stället för
+  ”Räkna igen.”
+- Ledtrådar skriver \(x\), \(y\) och \(y=kx+m\) som matematik.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (19 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `grafisk_losning_ekvationssystem` 1.1174–1.1181 och 1.1229–1.1234.
