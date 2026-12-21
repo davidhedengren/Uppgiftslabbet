@@ -2413,3 +2413,30 @@ Kontroller:
 - Testet i `tools/kvalitetslyft-fas5-ma1-2026-12-16.test.js` täcker de 74 uppgifterna.
 
 Nästa: `representationer`.
+
+## `representationer`, första delen: 2.02–2.650 och 6.10–6.82 (50 uppgifter, 2026-12-21)
+
+Området har 187 uppgifter och görs i tre delar: 2.02–2.650 med 6.10–6.82, 2.660–2.752 och 2.765–2.822. Skript:
+`tools/bygg-fas5-ma1-representationer-a-2026-12-21.py`. 49 av 50 uppgifter ändrade.
+
+- Facit med löpande text har fått steglistor (bland annat 2.16, 2.18, 2.19, 2.67, 2.71–2.74, 2.330–2.339, 2.445,
+  2.446, 2.448, 2.501–2.503, 2.552, 6.11 och 6.73–6.82). Rubrikerna säger vad som görs, till exempel ”Startavgiften gäller
+  redan vid \(t=0\)” och ”Jämför med fönstrets höjd”. Värdetabeller i facit visas som tabeller (2.16 b och 2.446 b).
+- Mallrubriker är utbytta (2.02, 2.75, 2.443, 2.550, 2.551, 6.10 och 6.78). I 6.31 slutade ett steg med ”Därför gäller”
+  och fortsatte i nästa rubrik. Det är nu en hel mening, och `\qquad`-raden är delad.
+- Delkort och fristående uppgifter som delade ledtråd har fått egna (2.16, 2.18, 2.73, 2.445, 2.446, 2.498–2.503 och
+  2.550–2.552).
+- Namn i stället för pronomen: Hugo (2.74), Ali (2.445) och Ella (6.81). I 2.648 står Moa i stället för ”en elev”.
+- Delkortet 2.446 b fick raden ”Du kan använda att \(s(t)=40+70t\).”
+- 2.646–2.650 hade svarsraden ”Svar 18 kr.” utan kolon. Kolon är tillagt.
+- 2.18 b säger ”lutningen” i stället för ”riktningskoefficienten”.
+- Orörd: 2.69, vars rubriker redan skriver ut regeln.
+- Svaren är oförändrade. De numeriska skärningarna i 6.11, 6.73, 6.77, 6.79 och 6.81 är omräknade och stämmer.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel på de 49 ändrade uppgifterna (65 kort).
+- Lösningarna visades på mobil och dator, och inga rader var för breda. 2.446 b och 6.77 är granskade i mobilbild.
+- Validatorn gav inga nya fynd (51 och 139).
+- Testerna som läser Ma1-banken ger samma resultat som före ändringen.
+
+Nästa: `representationer`, andra delen (2.660–2.752).
