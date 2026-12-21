@@ -106,4 +106,27 @@ Kontroller:
 - Validatorn gav inga nya fynd.
 - Hela Ma2-sviten går igenom med samma fyra kända fel. Det nya testblocket fallerar på den gamla versionen.
 
-Nästa: `linjara_representationer`, andra delen (1.1048–1.1060, 1.1132–1.1141 och 1.1235–1.1240).
+Nästa: `linjara_representationer`, andra delen (1.1048–1.1060, 1.1132–1.1141 och 1.1235–1.1240), se nedan.
+
+## `linjara_representationer`, andra delen: 1.1048–1.1060, 1.1132–1.1141 och 1.1235–1.1240
+
+Byggskript: `tools/bygg-fas5-ma2-linjara-representationer-b-2026-12-21.py`. 28 av 29 uppgifter är ändrade; 1.1133
+var redan bra. Svaren är desamma.
+
+- 1.1048–1.1059 hade facit utan rubriker. Nu har varje steg en rubrik, till exempel ”\(m\): \(y\)-värdet när
+  \(x=0\)” (1.1048) och ”Gå ett steg bakåt till \(x=0\)” (1.1058).
+- ⇒-kedjor, också inne i gathered-block (1.1235, 1.1236, 1.1237 och 1.1240), är delade i en rad per steg.
+- Rubriker med bokstäver som vanlig text (”m är f(0)=−4; sätt in x = 10”) är skrivna som matematik.
+- 1.1132 och 1.1235 har formeln för riktningskoefficienten i rubriken. 1.1139 och 1.1140 har fått en kontroll.
+- Ledtrådar med formler som vanlig text (”Vad är y när x = 0?”) är nu matematik.
+- Tabellen i 1.1237 är lodrät. I den vågräta bröts 2 040, 3 160 och 5 260 mitt i på mobilen, eftersom kolumnen
+  med rubrikerna tog nästan halva bredden.
+- 1.1140 behåller `\frac`, som `felrapporter-2026-12-07-1729.test.js` kräver.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (28 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma fyra kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `linjara_representationer`, tredje delen (1.1529–1.1560).

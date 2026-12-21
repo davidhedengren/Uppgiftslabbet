@@ -102,3 +102,23 @@ test('linjara_representationer (1.12–1.689): rubriker, egna ledtrådar och pq-
   assert.deepEqual(id('1.12').rättSvar, ['f(x)=-2x+5', -11]);
   assert.deepEqual(id('1.340').rättSvar, [7, 26]);
 });
+
+test('linjara_representationer (1.1048–1.1240): rubriker, inga ⇒-kedjor och matematik i ledtrådarna', () => {
+  const ids = ['1.1048', '1.1049', '1.1050', '1.1051', '1.1052', '1.1053', '1.1054', '1.1055', '1.1056', '1.1057',
+    '1.1058', '1.1059', '1.1060', '1.1132', '1.1134', '1.1135', '1.1136', '1.1137', '1.1138', '1.1139', '1.1140',
+    '1.1141', '1.1235', '1.1236', '1.1237', '1.1238', '1.1239', '1.1240'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'linjara_representationer', x);
+    granskat(q);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.doesNotMatch(q.s, /gathered/, x);
+    assert.doesNotMatch(q.ledtrad.replace(/\\\(.*?\\\)/g, ''), /\b[xy] = |\bx-värdet i stället för x\b/, x);
+  }
+  assert.match(id('1.1132').s, /Riktningskoefficienten: \\\(k=/);
+  assert.equal(id('1.1048').rättSvar, 'y=3x+5');
+  assert.equal(id('1.1235').rättSvar, 8.5);
+  assert.deepEqual(id('1.1237').rättSvar, [360, 140]);
+  assert.deepEqual(id('1.1238').rättSvar, [27, 9]);
+  assert.equal(id('1.1240').rättSvar, 3.6);
+});
