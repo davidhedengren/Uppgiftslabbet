@@ -1,0 +1,57 @@
+r"""Räknar efter likheterna i formelraderna i tools/fy1-rubriker-*-2026-12-21.txt.
+
+Varje led som bara innehåller tal räknas ut och jämförs med ledet före. Avvikelser över 2,1 % skrivs ut.
+
+  python -X utf8 tools/fy1-rubriker-rakna-2026-12-21.py [område …]
+"""
+import glob
+import math
+import os
+import re
+import sys
+HÄR = os.path.dirname(os.path.abspath(__file__))
+
+
+def tal(t):
+    t = re.sub(r'~\S+', '', t)
+    t = re.sub(r'(?<=\d),(?=\d)', '.', t)
+    t = re.sub(r'(?<=\d) (?=\d{3}(?!\d))', '', t)
+    t = t.replace(r'\left', '').replace(r'\right', '').replace(r'\cdot', '*').replace(r'\,', '').replace(r'\pi', 'pi').replace(r'\dfrac', r'\frac')
+    t = re.sub(r'\\(sin|cos|tan)\s*(\d+)\^\\circ', lambda m: f'{m.group(1)}(radians({m.group(2)}))', t)
+    for _ in range(6):
+        t = re.sub(r'\\frac\{([^{}]*)\}\{([^{}]*)\}', r'((\1)/(\2))', t)
+        t = re.sub(r'\\sqrt\{([^{}]*)\}', r'sqrt(\1)', t)
+        t = re.sub(r'\^\{([^{}]*)\}', r'**(\1)', t)
+        t = re.sub(r'\^(\d)', r'**\1', t)
+    if not re.fullmatch(r'(?:[\d.+*/() -]|sqrt|pi|sin|cos|tan|radians)+', t) or not re.search(r'\d', t):
+        return None
+    try:
+        return eval(t.strip(), {'sqrt': math.sqrt, 'pi': math.pi, 'sin': math.sin, 'cos': math.cos, 'tan': math.tan, 'radians': math.radians})
+    except (SyntaxError, TypeError, ZeroDivisionError):
+        return None
+
+
+def main():
+    fel = antal = 0
+    for fil in [os.path.join(HÄR, f'fy1-rubriker-{o}-2026-12-21.txt') for o in sys.argv[1:]] or sorted(
+            glob.glob(os.path.join(HÄR, 'fy1-rubriker-*-2026-12-21.txt'))):
+        uid = ''
+        for rad in open(fil, encoding='utf-8'):
+            if rad.startswith('## '):
+                uid = rad[3:].strip()
+            if not rad.startswith('$ '):
+                continue
+            led = [tal(x) for x in re.split(r'=|\\approx', rad[2:].strip())]
+            for a, b in zip(led, led[1:]):
+                if a is None or b is None:
+                    continue
+                antal += 1
+                if abs(a - b) > 0.021 * max(abs(a), abs(b), 1e-300):
+                    fel += 1
+                    print(uid, rad.strip(), a, b)
+    print(antal, 'likheter,', fel, 'avviker')
+    return fel
+
+
+if __name__ == '__main__':
+    sys.exit(1 if main() else 0)

@@ -1,0 +1,32 @@
+# Fy1: rubriker och formler i facit (2026-12-21)
+
+Omkring tusen facit i Fy1 kapitel 4–8 hade en räkning i löptext utan rubriker. `agent/FACITMALL.md` vill att varje steg har en
+rubrik som säger vad som görs, med formeln i rubriken. Facit skrivs om för hand, område för område.
+
+## Så är det gjort
+
+- Texten står i `tools/fy1-rubriker-<område>-2026-12-21.txt`, ett litet format med `#` för rubrik och `$` för formel.
+- `python -X utf8 tools/fy1-rubriker-2026-12-21.py [område] [--skriv]` bygger huvudfacit och delkortens facit av samma text.
+- `python -X utf8 tools/fy1-rubriker-rakna-2026-12-21.py` räknar efter alla likheter som bara innehåller tal.
+- `tools/fy1-rubriker-2026-12-21.test.js` kräver rubrik i varje steg, formel i någon rubrik och att likheterna stämmer.
+- Svaren är desamma om inget annat står nedan. Ledtrådar som bara var ett stickord eller gav bort ett mellanled är nya.
+- Rubrikerna använder samma namn överallt: ”Rörelsemängd: p = mv”, ”Impuls: I = FΔt”, ”Impulslagen: FΔt = mv − mv₀”,
+  ”Rörelsemängden bevaras: m₁v₁ + m₂v₂ = m₁u₁ + m₂u₂” (v före, u efter).
+
+## Områden
+
+| Område | Kort | Datum |
+|---|---:|---|
+| Rörelsemängd (`rorelsemangd`) | 72 | 2026-12-21 |
+| Kollisioner (`kollisioner`) | 120 | 2026-12-21 |
+
+## Rättningar på vägen
+
+- 5.381 b och 5.397 c ger ett avrundat värde i delkortet. Den som räknar vidare med det oavrundade värdet får nu också rätt
+  (`svarTabell`).
+- 5.591 b, antal vindkraftverk: bara 2664 godtogs, trots att indata har två värdesiffror. Nu godtas även 2660 och 2700.
+- Kunskapsgymmets självkontroll av facit (`kvFacit`) prövade varje del med antalet värdesiffror från del a. Det gav två
+  falsklarm i Fy1 (4.30 d och 5.591 b). Elevernas rättning har hela tiden varit rätt. Kontrollen använder nu delens eget antal.
+- Kollisioner: 58 ledtrådar som ”Rekyl.” och ”Stöt, sedan energiprincipen.” är utskrivna till hela frågor eller råd.
+- 5.41 c: ”väga 900 kg” → ”ha massan 900 kg”.
+- Testet för kollisioner på nivå 1 (2026-10-24) förbjöd steglistor. Facitmallen är senare och gäller alla facit, så testet kräver dem nu.

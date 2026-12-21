@@ -7,7 +7,7 @@ test('Kollisioner: åtta nivå 1-kort i alla tre delmomenten, med figur och svar
  const fam=new Set();
  for(const id of IDS){const t=q(id);
   assert.equal(t.omr,'kollisioner',id);assert.equal(t.traningsniva,1,id);assert.match(t.t,/<svg/,id);
-  assert.match(t.s,/<p class="facit-svar"><strong>Svar:<\/strong>/,id);assert.doesNotMatch(t.s,/facit-steglista/,id);fam.add(t.familj);
+  assert.match(t.s,/<p class="facit-svar"><strong>Svar:<\/strong>/,id);assert.match(t.s,/facit-steglista/,id);fam.add(t.familj);
  }
  assert.equal(fam.size,3);
  // 5.630: rörelsemängden 1,0·4,0 fördelas på 2,0 kg.

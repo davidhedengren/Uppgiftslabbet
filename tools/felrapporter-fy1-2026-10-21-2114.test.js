@@ -3,7 +3,7 @@ const {test}=require('node:test'),assert=require('node:assert/strict'),fs=requir
 test('5.386: fullständig kraftmodell bevaras men a blir nivå 5, b är nivå 2',()=>{
  const p=q('5.386');assert.equal(p.traningsniva,5);assert.equal(p.spelDelar[0].traningsniva,5);assert.equal(p.spelDelar[1].traningsniva,2);
  assert.ok(Math.abs(p.rättSvar[0]-(1.2*(2.1-(-5.2))+1.2*9.82*.0200))<1e-12);assert.equal(p.rättSvar[1],9/.0200);
- assert.match(p.spelDelar[0].t,/golvets kraft och tyngdkraften/);assert.match(p.spelDelar[0].t,/5,2 m\/s nedåt/);assert.match(p.spelDelar[0].t,/2,1 m\/s uppåt/);assert.match(p.spelDelar[0].s,/Normalkraft/);assert.match(p.spelDelar[0].s,/Tyngdkraft/);assert.match(p.spelDelar[0].s,/inte samma sak som den sammanlagda impulsen/);assert.match(p.spelDelar[0].s,/0\{,\}23568/);
+ assert.match(p.spelDelar[0].t,/golvets kraft och tyngdkraften/);assert.match(p.spelDelar[0].t,/5,2 m\/s nedåt/);assert.match(p.spelDelar[0].t,/2,1 m\/s uppåt/);assert.match(p.spelDelar[0].s,/Normalkraft/);assert.match(p.spelDelar[0].s,/Tyngdkraft/);assert.match(p.spelDelar[0].s,/Tillsammans ger deras impulser ändringen i rörelsemängd/);assert.match(p.spelDelar[0].s,/0\{,\}24/);
  assert.doesNotMatch(p.spelDelar[0].s,/450/);assert.match(p.spelDelar[1].t,/9,00 Ns/);assert.doesNotMatch(p.spelDelar[1].s,/8\{,\}76/);
  for(const d of p.spelDelar){assert.equal(d.miniräknare,true);assert.equal(d.geogebra,false);}
 });

@@ -115,7 +115,7 @@ test('Rörelsemängd: alla numeriska uppgifter räknas från givna värden',()=>
 test('De skrivna numeriska slutsvaren stämmer med beräkningarna',()=>{
  let checked=0;const failures=[];
  for(const[id,values]of cases){const t=q(id),vs=Array.isArray(values)?values:[values];
- vs.forEach((v,i)=>{const p=t.spelDelar?t.spelDelar[i]:t,plain=p.s.replace(/<[^>]*>/g,' ').replace(/&nbsp;/g,' '),answer=plain.split('Svar:').at(-1);
+ vs.forEach((v,i)=>{const p=t.spelDelar?t.spelDelar[i]:t,plain=p.s.replace(/<[^>]*>/g,' ').replace(/&nbsp;/g,' '),answer=plain.split('Svar:').at(-1).replace(/(?<=\d) (?=\d{3}(?!\d))/g,'');
  const m=answer.match(/([−+-]?\d+(?:[,.]\d+)?)(?:\s*[·×]\s*10([⁻⁰¹²³⁴⁵⁶⁷⁸⁹]+))?/);
  let shown=m?Number(m[1].replace('−','-').replace(',','.')):NaN;
  if(m&&m[2]){const digits={'⁻':'-','⁰':'0','¹':'1','²':'2','³':'3','⁴':'4','⁵':'5','⁶':'6','⁷':'7','⁸':'8','⁹':'9'};shown*=10**Number([...m[2]].map(c=>digits[c]).join(''));}
