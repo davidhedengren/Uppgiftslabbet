@@ -1988,3 +1988,29 @@ Kontroller:
 - Testerna som läser Ma1-banken ger samma resultat som före ändringen.
 
 Kapitel 0 är därmed klart. Nästa: kapitel 1, först `algebraiska_uttryck`.
+
+## `algebraiska_uttryck` (66 uppgifter, 2026-12-21)
+
+Byggskript: `tools/bygg-fas5-ma1-algebraiska-uttryck-2026-12-21.py`. 34 av 66 uppgifter är ändrade.
+
+- Sjutton facit hade bara mallrubriken ”Ersätt variabeln med talet och räkna” och hela beräkningen på en rad (1.01, 1.68,
+  1.140, 1.248–1.252, 1.461, 1.904, 1.906, 1.1032–1.1034, 1.1540, 1.1541 och 1.1550). De har nu steg som visar
+  insättningen med parentes runt negativa tal, potens och multiplikation först och sist summan eller kvoten. Rubrikerna
+  säger vad som händer, till exempel ”Kvadraten gäller bara \(x\), inte 2” eller ”Räkna ut täljaren först”.
+- Facit utan rubriker (1.145, 1.253, 1.257, 1.401, 1.1108, 1.1109, 1.1110, 1.1120 och 1.1121) och utan steg (1.188 och
+  1.199) har nu steglistor. Tändsticksuppgiften 1.1110 och 1.1120 (bryt ut \(ab\)) har en kontroll som eget steg.
+- 1.1841 hade bara \(3-2=1\) som rubrik. Rubriken säger nu vad som görs.
+- Rader med `\qquad` i 1.907 och 1.1845 är delade.
+- Delade ledtrådar i 1.1032–1.1034 och mellan delkorten 1.1661b och 1.1662a, 1.1661c och 1.1662b samt 1.1664b och
+  1.1664c är utbytta mot egna.
+- Svaren är oförändrade, och de låsta svaren i 1.1540–1.1550 (omgång F) står kvar.
+- Ej ändrat: 1.461 (\(2x^2-5x\), \(x=-3\)) och 1.1879 (\(2a^2-5a\), \(a=-3\)) är samma uppgift med olika bokstav.
+  Facit skiljer sig nu åt, men uppgifterna är inte omgjorda. Användaren får avgöra om den ena ska bytas ut.
+
+Kontroller:
+- `kg-fler.cjs` på de 34 ändrade uppgifterna gav 0 fel (43 kort).
+- Mobil och dator med lösning gav inga breda rader.
+- Validatorn gav inga nya fynd (51 och 139).
+- Testerna som läser Ma1-banken ger samma resultat som före ändringen.
+
+Nästa: `multiplicera_uttryck`.

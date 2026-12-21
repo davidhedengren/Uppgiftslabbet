@@ -1376,3 +1376,19 @@ test('proportionalitet_grunder: rubriker i alla steg och egna ledtrådar', () =>
   assert.match(id('0.991').kgInstruktion, /två decimaler/);
   assert.match(text(id('0.992').t), /tom pool/);
 });
+
+test('algebraiska_uttryck: rubriker i alla steg och egna ledtrådar', () => {
+  const omr = bank.filter(q => q.omr === 'algebraiska_uttryck');
+  assert.equal(omr.length, 66);
+  const lt = new Map();
+  for (const q of omr) {
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.ok((s.match(/<li>/g) || []).length > 0, q.id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/class="facit-rubrik"/g) || []).length, q.id);
+      assert.doesNotMatch(s, /Ersätt variabeln med talet och räkna|facit-rubrik">\\\(3-2=1\\\)|Steg \d:|\\qquad|\bEleven\b|\\\[[^\]]*<(?!\/)/, q.id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(q.id + (d.etikett || ''))); }
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+});
