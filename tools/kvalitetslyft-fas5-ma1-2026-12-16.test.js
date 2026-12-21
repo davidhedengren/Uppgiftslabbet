@@ -1196,3 +1196,22 @@ test('avrundning: rubriker i alla steg, inga mallrubriker och egna ledtrådar', 
   for (const [x, tal] of [['0.1115', '6,4'], ['0.1116', '7,8'], ['0.1117', '2,76']]) assert.match(text(id(x).t), new RegExp(tal));
   assert.match(text(id('0.592').s), /7,45/);
 });
+
+test('overslag_grunder: rubriker i alla steg, inga mallrubriker och egna ledtrådar', () => {
+  const omr = bank.filter(q => q.omr === 'overslag_grunder');
+  assert.equal(omr.length, 65);
+  const lt = new Map();
+  for (const q of omr) {
+    const s = q.s || '';
+    assert.ok((s.match(/<li>/g) || []).length > 0, q.id);
+    assert.equal((s.match(/<li>/g) || []).length, (s.match(/class="facit-rubrik"/g) || []).length, q.id);
+    assert.doesNotMatch(s, /Överslag: avrunda talen så att|Avrunda enligt instruktionen|Räkna med de avrundade talen|Beräkna ett överslag|\\qquad|Elevens svar/, q.id);
+    assert.doesNotMatch(text(q.t), /Svara (i|med)/, q.id);
+    const k = text(q.ledtrad); lt.set(k, (lt.get(k) || []).concat(q.id));
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+  // 0.194 var en kopia av 0.732 (49 · 21).
+  assert.equal(id('0.194').rättSvar, 40 * 20);
+  assert.doesNotMatch(text(id('0.194').t), /49/);
+  assert.match(text(id('0.919').s), /Wilmas svar/); assert.match(text(id('0.1008').s), /Jespers svar/);
+});

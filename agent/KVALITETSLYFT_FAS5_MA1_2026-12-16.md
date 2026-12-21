@@ -1724,3 +1724,35 @@ Kontroller:
 - Testerna som läser Ma1-banken ger samma resultat som före ändringen.
 
 Nästa: `overslag_grunder`.
+
+## `overslag_grunder` (2026-12-21)
+
+Byggskript: `tools/bygg-fas5-ma1-overslag-grunder-2026-12-21.py`. Alla 65 uppgifter är ändrade.
+
+- Ett fyrtiotal facit saknade rubriker. Det gällde alla flerval, resonemangen 0.202–0.211, 0.928, 0.1060, 0.1074 och
+  provvarianterna 0.1091–0.1093. Nu har varje steg en rubrik med uppgiftens tal, till exempel ”Sänk 83 till 80: produkten
+  minskar med 3 · 47”. 0.926 och 0.1012 visar nu varför överslaget blir större respektive mindre, inte bara det exakta
+  värdet.
+- Mallrubriker är ersatta:
+  - ”Överslag: avrunda talen så att räkningen går att göra i huvudet” stod i 17 uppgifter;
+  - ”Avrunda enligt instruktionen” och ”Räkna med de avrundade talen” stod i 0.732–0.739;
+  - ”Avrunda priset och antalet” och ”Beräkna ett överslag” stod i 0.743.
+- Raderna med två avrundningar efter `\qquad` är delade. Breda överslagsrader i 0.198, 0.210, 0.918 och 0.1074 är
+  brutna för mobilen.
+- 0.194 var samma uppgift som 0.732 (49 · 21) och hade ”Svara med produkten av de avrundade talen.” i texten. Nu handlar
+  den om en stenlagd gång med 38 rader om 22 plattor, och svaret är 40 · 20 = 800.
+- ”Elevens svar” i 0.919 och 0.1008 är nu Wilmas respektive Jespers svar. 0.921 och 0.923 hade röriga facit med två olika
+  överslag, och 0.923 kallade 13 000 kr för ”några tiotusentals kronor”.
+- Delade ledtrådar är ersatta med egna. Det gäller 0.732, 0.739, 0.740–0.745 och 0.1091–0.1093.
+- Låsta värden behålls: alternativen och felkommentarerna i 0.740 och 0.744 och verktygen i 0.928. Alla flerval hade redan
+  kommentarer till felvalen.
+- Ej ändrat: 0.1060 godtar 1,79 (toleransen är 0,05 och svaret ska ges med en decimal, 1,8). Det bör ses över tillsammans
+  med rättningen i fas 6.
+
+Kontroller:
+- `kg-fler.cjs` på alla 65 uppgifter gav 0 fel. Svaren provades för 0.194, 0.928 och 0.1060.
+- Mobil och dator med lösning (61 kort) gav inga breda rader. Genomlästa skärmbilder: 0.918 och 0.926.
+- Validatorn gav inga nya fynd (51 och 139).
+- Testerna som läser Ma1-banken ger samma resultat som före ändringen.
+
+Nästa: `enhetsbyten`.
