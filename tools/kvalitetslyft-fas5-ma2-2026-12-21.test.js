@@ -294,3 +294,21 @@ test('substitutionsmetoden (1.1593–1.1624): inga mallrubriker eller ⇒-kedjor
   assert.equal(id('1.1624').rättSvar, 6);
   assert.deepEqual(id('1.1622').rättSvar, [27, 11]);
 });
+
+test('additionsmetoden (1.27–1.352): steglistor med vad som adderas, inga mallrader eller ⇒-kedjor', () => {
+  const ids = ['1.27', '1.61', '1.110', '1.145', '1.146', '1.147', '1.148', '1.149', '1.150', '1.169', '1.170', '1.171',
+    '1.172', '1.173', '1.174', '1.175', '1.176', '1.195', '1.237', '1.238', '1.275', '1.276', '1.308', '1.334', '1.352'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'additionsmetoden', x);
+    granskat(q);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|Insättning ger|y-termerna tar då ut varandra|\(\d+\)x=/, x);
+    assert.doesNotMatch(q.ledtrad, /(?<![\wåäöÅÄÖ\\(])[xy]-(term|koeff)|Låt x /, x);
+  }
+  assert.match(id('1.61').s, /pq-formeln med \\\(p=-1\\\)/);
+  assert.deepEqual(id('1.61').rättSvar, ['-2', '3']);
+  assert.deepEqual(id('1.147').rättSvar, ['53/19', '37/19']);
+  assert.deepEqual(id('1.238').rättSvar, ['2', '3', 2, 1]);
+  assert.equal((id('1.149').s.match(/facit-del/g) || []).length >= 3, true);
+});

@@ -375,4 +375,32 @@ Kontroller:
 
 Området `substitutionsmetoden` är klart: alla 84 uppgifter är ändrade.
 
-Nästa: `additionsmetoden`.
+Nästa: `additionsmetoden`, se nedan.
+
+## `additionsmetoden`, första delen: 1.27–1.352
+
+Byggskript: `tools/bygg-fas5-ma2-additionsmetoden-a-2026-12-21.py`. Alla 25 uppgifter är ändrade, och svaren är
+desamma.
+
+- Facit var förut löpande text med ⇒-kedjor och mallrader, till exempel ”Addera ekvationerna. y-termerna tar då ut
+  varandra: \((6)x=18\)” och ”Insättning ger \(y=-1\)”. Insättningen saknades ofta. Nu är facit steglistor:
+  - rubriken säger vilken ekvation som multipliceras eller adderas och vilka termer som tar ut varandra;
+  - insättningen står med;
+  - en kontroll i den andra ekvationen avslutar.
+- Särskilda uppgifter:
+  - 1.61 löser \(a^2-a-6=0\) med pq-formeln och förklarar varför \(a=1\) inte är ett problem.
+  - 1.145 jämför Ahmeds och Saras vägar i var sitt steg.
+  - 1.149 har ett facit per del a)–c).
+  - 1.173 och 1.237 använder \(v\) och \(b\) för antalet biljetter.
+  - I 1.173 och 1.237 är subtraktionen flyttad till rubriken, eftersom raden blev för bred på mobil.
+- Ledtrådarna har formler som matematik.
+- `tools/fas5_hjalp.py` kan nu skriva tillbaka ett objekt som står mitt på en rad med andra objekt (1.172).
+  Förut tolkades början av raden som indrag, och JSON blev trasig.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (25 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `additionsmetoden`, andra delen (1.918–1.935).
