@@ -1301,3 +1301,26 @@ test('brakform: rubriker i alla steg, inga mallrubriker och egna ledtrådar', ()
   assert.match(id('0.1135').s, /\\frac\{40\}\{48\}\\lt\\frac\{41\}\{48\}/);
   assert.match(text(id('0.591').s), /Lösningen använder/);
 });
+
+test('brakrakning: rubriker i alla steg, inga mallrubriker och egna ledtrådar', () => {
+  const omr = bank.filter(q => q.omr === 'brakrakning');
+  assert.equal(omr.length, 135);
+  // Mängdträningsserierna 0.1266–0.1289 och 0.1330–0.1342 görs i en egen omgång.
+  const nr = q => Number(q.id.split('.')[1]);
+  const mangd = q => (nr(q) >= 1266 && nr(q) <= 1289) || (nr(q) >= 1330 && nr(q) <= 1342);
+  const lt = new Map();
+  for (const q of omr) {
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.ok((s.match(/<li>/g) || []).length > 0, q.id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/class="facit-rubrik"/g) || []).length, q.id);
+      assert.doesNotMatch(s, /Förläng eller förkorta: multiplicera|Skriv bråken med gemensam nämnare och räkna med täljarna|Steg \d:|\\qquad|\bEleven\b|\\\[[^\]]*<(?!\/)/, q.id);
+      if (!mangd(q) && (d !== q || !q.spelDelar)) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(q.id)); }
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+  assert.doesNotMatch(id('0.137').t, /återstår \./);
+  assert.match(text(id('0.152').s), /Erik har räknat ut en produkt/);
+  for (const [i, svar] of [['0.949', '\\frac14'], ['0.952', '\\frac14'], ['0.954', '\\frac9{10}']])
+    assert.match(id(i).s, new RegExp('facit-svar"><strong>Svar:</strong> [^<]*' + svar.replace(/\\/g, '\\\\').replace(/[{}]/g, '\\$&')), i);
+});

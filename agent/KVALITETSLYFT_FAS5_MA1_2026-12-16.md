@@ -1860,3 +1860,32 @@ Kontroller:
 - Testerna som läser Ma1-banken ger samma resultat som före ändringen.
 
 Nästa: `brakrakning`.
+
+## `brakrakning` del 1 (135 uppgifter, 2026-12-21)
+
+Byggskript: `tools/bygg-fas5-ma1-brakrakning-2026-12-21.py`. 80 av 135 uppgifter är ändrade. Mängdträningsserierna
+0.1266–0.1289 och 0.1330–0.1342 görs i del 2.
+
+- Ett trettiotal facit saknade steg eller rubriker, bland annat flervalen 0.36, 0.51, 0.60, 0.63, 0.66, 0.87 och 0.96,
+  deluppgifterna 0.90, 0.99, 0.102, 0.105 och 0.108, problemlösningen 0.111–0.117, 0.135–0.154, 0.930–0.954 och 0.1076
+  samt provvarianterna 0.1103–0.1105 och 0.1148–0.1150. Flera facit började med ”Steg 1:” eller hade formler i egna punkter.
+- Mallrubriken ”Skriv bråken med gemensam nämnare och räkna med täljarna” (elva uppgifter) och ”Förläng eller förkorta:
+  multiplicera …” (fyra) säger nu vilken nämnare som väljs och varför (”36 är den minsta nämnare som 12, 18 och 9 går upp i”).
+- Facit med fel svarsform: 0.949, 0.952 och 0.954 hade ”Svar: 0,25” och ”Svar: 0,9” fast frågan vill ha bråk och
+  `rättSvar` är 1/4 och 9/10. Svarsraderna visar nu bråken.
+- 0.1251 jämförde bråken med `\qquad` under en rubrik om addition. Facit jämför nu fyrtiondelar.
+- Delade ledtrådar mellan huvuduppgift och delkort (0.90, 0.99, 0.102, 0.105, 0.108) och mellan provvarianterna
+  0.1103–0.1105 och 0.1148–0.1150 är utbytta mot egna ledtrådar.
+- Text: ”Eleven har räknat” i 0.152 heter nu ”Erik har räknat”, och mellanslagen före skiljetecken i 0.137 och 0.952 är borttagna.
+- Låsta värden behålls: alternativen i 0.36, 0.51, 0.87, 0.301 och 0.309 och svaren i 0.1242–0.1252.
+- Ej ändrat: ”Svara i enklaste bråkform” och ”Svara med ett förkortat bråk” i 0.1103–0.1105 och 0.1148–0.1150 står kvar,
+  eftersom förkortningen är en del av det som prövas. ”Svara utan att skriva bråken i decimalform” i 0.309 är ett
+  metodkrav och står också kvar.
+
+Kontroller:
+- `kg-fler.cjs` på alla 80 ändrade uppgifter (101 kort) gav 0 fel.
+- Mobil och dator med lösning gav inga breda rader.
+- Validatorn gav inga nya fynd (51 och 139).
+- Testerna som läser Ma1-banken ger samma resultat som före ändringen.
+
+Nästa: `brakrakning` del 2 (mängdträningen).
