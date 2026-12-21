@@ -2841,4 +2841,31 @@ Kontroller:
 
 Området `bestamma_linjar_funktion` (111 uppgifter) är nu klart.
 
-Nästa: `exponentialfunktioner` (52 uppgifter).
+Nästa: `exponentialfunktioner` (52 uppgifter), se nedan.
+
+## `exponentialfunktioner`, första delen: 2.09–2.375
+
+Byggskript: `tools/bygg-fas5-ma1-exponentialfunktioner-a-2026-12-21.py`. Alla 28 uppgifter är ändrade, och svaren är
+desamma.
+
+- Mallrubrikerna ”Förändringsfaktor: \(a=1+\text{ökning}\) …” och ”Exponentialfunktion: \(y=C\cdot a^x\), där
+  \(C\) är startvärdet …” stod i många facit. Nu säger rubriken vad som händer i just uppgiften, till exempel
+  ”Förändringsfaktorn 0,82 betyder att 82 % av värdet finns kvar”.
+- Delkorten i 2.37, 2.189 och 2.192 saknade rubriker, och delkorten i 2.38, 2.190 och 2.193 hade samma metodtext eller
+  ledtråd. Alla delkort har nu egna facit och ledtrådar.
+- ”Första hela året”-frågorna 2.36 b, 2.38 b, 2.188 c och 2.237 prövar hela år på båda sidor om gränsen och har en
+  grafisk lösning i GeoGebra som alternativ.
+- 2.39, 2.188, 2.192 och 2.237 hade `<`, `>`, `&lt;` eller `&gt;` i formlerna; nu `\lt` och `\gt`.
+- 2.193: ”Svara avrundat till hela tusental kronor” står inte längre i uppgiften utan i del c:s `kgInstruktion`.
+- 2.374: ”han” blev ”Nils”, och facit visar att \(1{,}22^2\approx1{,}49\), inte 1,44.
+- Flervalen 2.253, 2.368, 2.369, 2.371 och 2.372 förklarar i facit varför de andra alternativen är fel.
+- 2.186, 2.249, 2.373, 2.374 och 2.375 har fått en kontroll.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (52 kort).
+- Alla kort visades på mobil och dator. Två rader (2.193 b och 2.375) var för breda på mobil och delades.
+- Validatorn gav inga nya fynd.
+- Hela Ma1-sviten går igenom. `ma1-verktyg-2026-10-15.test.js` fallerade redan före ändringen (0.02 i ett annat
+  område). Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `exponentialfunktioner`, andra delen (2.401–2.547 och resten, 24 uppgifter).

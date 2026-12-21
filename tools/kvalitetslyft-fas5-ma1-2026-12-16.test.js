@@ -1979,3 +1979,26 @@ test('bestamma_linjar_funktion (2.549–2.763, 8.15): egna rubriker och ledtråd
   const tab = ['2.665', '2.673', '2.678', '2.684', '2.687', '2.737', '2.742'];
   for (const [r, v] of rub) assert.ok(v.filter(id => tab.includes(id)).length <= 2, `${v}: ${r}`);
 });
+
+test('exponentialfunktioner (2.09–2.375): egna rubriker, egna ledtrådar i delkorten och inga råa olikhetstecken', () => {
+  const ids = ['2.09', '2.36', '2.37', '2.38', '2.39', '2.186', '2.187', '2.188', '2.189', '2.190', '2.191', '2.192',
+    '2.193', '2.237', '2.241', '2.249', '2.253', '2.264', '2.366', '2.367', '2.368', '2.369', '2.370', '2.371', '2.372',
+    '2.373', '2.374', '2.375'];
+  const lt = new Map();
+  for (const id of ids) {
+    const q = bank.find(x => x.id === id);
+    assert.equal(q.omr, 'exponentialfunktioner', id);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.match(s, /facit-rubrik/, id);
+      assert.doesNotMatch(s, /Förändringsfaktor: \\\(a=1\+|Exponentialfunktion: \\\(y=C\\cdot a\^x\\\), där|\\Rightarrow|\\quad/, id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/<li><p class="facit-rubrik">/g) || []).length, id);
+      for (const m of ((d.t || '') + s).matchAll(/\\\((.*?)\\\)/g)) assert.doesNotMatch(m[1], /[<>]|&[lg]t;/, id);
+      assert.doesNotMatch(d.t || '', /Svara avrundat|\bhan\b/, id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(id + (d.etikett || ''))); }
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+  assert.equal(bank.find(x => x.id === '2.193').spelDelar[2].kgInstruktion, 'Avrunda till hela tusental kronor.');
+  assert.match(bank.find(x => x.id === '2.237').s, /GeoGebra/);
+});
