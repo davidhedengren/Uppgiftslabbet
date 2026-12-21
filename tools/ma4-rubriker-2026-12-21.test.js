@@ -45,3 +45,20 @@ test('alla figurer i banken har en beskrivning, utom de som ska ritas om', () =>
   const fel = [...bank].filter((q) => !kvar.has(q.id) && (q.t + q.s).match(/<svg[^>]*>/g)?.some((m) => !/aria-label="[^"]+"/.test(m))).map((q) => q.id);
   assert.deepEqual(fel, []);
 });
+
+test('Delkort som bara består av en formel har samma formel som arbetsbladet', () => {
+  // 2.70 och 2.147 fick nya funktioner i uppgiften men inte på delkorten (rättat 2026-12-22)
+  global.window = {};
+  delete require.cache[require.resolve('../uppgiftermato2.js')];
+  require('../uppgiftermato2.js');
+  const bank = Object.values(global.window).find(Array.isArray);
+  const ren = s => s.replace(/\s|\\left|\\right/g, '');
+  let antal = 0;
+  for (const q of bank) for (const d of q.spelDelar || []) {
+    const m = /^<p>\\\(((?:(?!\\\)).)+)\\\)<\/p>$/.exec((d.fraga || '').trim());
+    if (!m) continue;
+    antal++;
+    assert.ok(ren(q.t).includes(ren(m[1])), `${q.id} ${d.etikett}: ${m[1]}`);
+  }
+  assert.ok(antal > 200, `bara ${antal} delkort prövades`);
+});
