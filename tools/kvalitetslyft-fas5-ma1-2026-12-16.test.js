@@ -1574,3 +1574,22 @@ test('ekv_parenteser: steglistor med egna rubriker, inga pronomen och egna ledtr
   }
   for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
 });
+
+test('ekv_flera_variabeltermer: steglistor med egna rubriker, inga pronomen och egna ledtrådar', () => {
+  const omr = bank.filter(q => q.omr === 'ekv_flera_variabeltermer');
+  assert.equal(omr.length, 60);
+  const lt = new Map();
+  for (const q of omr) {
+    assert.doesNotMatch(JSON.stringify(q), /\b(han|hon|Han|Hon|hans|hennes|[Ee]leven|[Ee]levens)\b/, q.id);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      for (const m of s.matchAll(/\\\[(.*?)\\\]|\\\((.*?)\\\)/g)) assert.doesNotMatch(m[1] || m[2] || '', /[<>]/, q.id);
+      assert.ok((s.match(/<li>/g) || []).length > 0, q.id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/class="facit-rubrik"/g) || []).length, q.id);
+      assert.doesNotMatch(s, /Samla variabeltermerna för sig|Gör samma sak i båda leden|Multiplicera in faktorn i varje term|Kontrollera genom att sätta in lösningen|Kontrollera ditt resonemang|\\qquad|\\quad\\Rightarrow/, q.id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(q.id + (d.etikett || ''))); }
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+  assert.match(bank.find(q => q.id === '1.1304').t, /Kalle ska lösa .* och börjar med att samla/);
+});

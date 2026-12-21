@@ -2298,3 +2298,31 @@ Kontroller:
 - Testerna som läser Ma1-banken ger samma resultat som före ändringen.
 
 Nästa: `ekv_flera_variabeltermer`.
+
+## `ekv_flera_variabeltermer` (60 uppgifter, 2026-12-21)
+
+Byggskript: `tools/bygg-fas5-ma1-ekv-flera-variabeltermer-2026-12-21.py`. 53 av 60 uppgifter ändrade (Claude Code).
+
+- 20 facit var punktlistor utan rubriker eller löpande text: 1.181, 1.182, 1.204, 1.218, 1.219, 1.476, 1.997, 1.1016,
+  1.1031, 1.1059, 1.1063, 1.1082, 1.1083, 1.1301, 1.1303, 1.1306–1.1308, 1.1311 och 1.1317. Nu har de steglistor.
+  I resonemangsuppgifterna om parametrar (1.182, 1.204, 1.219, 1.476) står varje fall i ett eget steg, till exempel
+  ”Om \(a=4\): ingen lösning”. Raden ”Kontrollera ditt resonemang: …” är borttagen. 1.1083 förklarar varför de tre
+  felaktiga första stegen är fel.
+- Mallrubriken ”Samla variabeltermerna för sig och konstanterna för sig” (20 facit) säger nu vad som görs, till
+  exempel ”Subtrahera \(4x\) och addera 5” eller ”Ta bort en påse och 5 kulor från varje sida och dela med 2” (vågen i
+  1.1305). Samma gäller ”Gör samma sak i båda leden” (1.1315), ”Multiplicera in faktorn …” (1.1309) och ”Kontrollera
+  genom att sätta in lösningen” (1.207). Rader med `\quad\Rightarrow\quad` och `\qquad` är delade, även i 1.186, 1.475
+  och 1.996 som redan hade bra rubriker.
+- Egna ledtrådar ersätter delade i 1.1059, 1.1063, 1.1320, 1.1632, 1.1637 och i delkorten i 1.1631 och 1.1633–1.1636
+  (”Det finns x-termer i båda leden. Samla dem …” stod i 17 kort).
+- ”Han vill först samla …” i 1.1304 är omskrivet: ”Kalle ska lösa … och börjar med att samla …”.
+- Orörda: 1.206, 1.1316 och 1.1734–1.1877, som redan hade specifika rubriker och egna ledtrådar.
+- Svaren är oförändrade.
+
+Kontroller:
+- `kg-fler.cjs` på de 53 ändrade uppgifterna gav 0 fel (66 kort).
+- Mobil och dator med lösning: en bred rad i 1.186 delades. Därefter fanns inga breda rader. 1.219 är granskad i mobilbild.
+- Validatorn gav inga nya fynd (51 och 139).
+- Testerna som läser Ma1-banken ger samma resultat som före ändringen.
+
+Nästa: `monster_samband`.
