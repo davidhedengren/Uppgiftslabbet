@@ -180,4 +180,26 @@ Kontroller:
   4.1377–4.1460). Båda fallerar likadant med den gamla Ma2-banken och rör inte det här arbetet.
 - Det nya testblocket fallerar på den gamla versionen.
 
-Nästa: `bestamma_linjara_funktioner`, andra delen (1.1061–1.1075 och 1.1142–1.1152).
+Nästa: `bestamma_linjara_funktioner`, andra delen (1.1061–1.1075 och 1.1142–1.1152), se nedan.
+
+## `bestamma_linjara_funktioner`, andra delen: 1.1061–1.1075 och 1.1142–1.1152
+
+Byggskript: `tools/bygg-fas5-ma2-bestamma-linjara-funktioner-b-2026-12-21.py`. Alla 26 uppgifter är ändrade, och
+svaren är desamma.
+
+- 1.1063, 1.1067 och 1.1069–1.1075 saknade rubriker. Nu har varje steg en rubrik, och de som räknar ut \(k\) har
+  formeln: ”Riktningskoefficienten: \(k=\dfrac{y_2-y_1}{x_2-x_1}\)”.
+- ⇒-kedjor och ett gathered-block (1.1151) är delade i en rad per steg.
+- Rubriker med bokstäver som vanlig text (”Sätt in punkten (2, −3) för att få m”) säger nu vilken ekvation punkten
+  sätts in i: ”Sätt in punkten \((2,\ -3)\) i \(y=-1{,}5x+m\)”.
+- Ledtrådar med formler som vanlig text (”Startavgiften är m-värdet.”) är nu matematik. Ledtråden i 1.1062 var
+  formeln själv och är nu en fråga.
+- En rad i 1.1144 var bredare än mobilskärmen och är delad.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (26 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `bestamma_linjara_funktioner`, tredje delen (1.1497–1.1528).

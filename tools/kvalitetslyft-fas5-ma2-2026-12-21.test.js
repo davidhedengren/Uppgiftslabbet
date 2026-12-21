@@ -156,3 +156,21 @@ test('bestamma_linjara_funktioner (1.11–1.707): rubriker, egna ledtrådar och 
   assert.deepEqual(id('1.702').rättSvar, [22, 11]);
   assert.equal(id('1.707').rättSvar, 6);
 });
+
+test('bestamma_linjara_funktioner (1.1061–1.1152): rubriker, inga ⇒-kedjor och matematik i ledtrådarna', () => {
+  const ids = [];
+  for (let n = 1061; n <= 1075; n++) ids.push(`1.${n}`);
+  for (let n = 1142; n <= 1152; n++) ids.push(`1.${n}`);
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'bestamma_linjara_funktioner', x);
+    granskat(q);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.doesNotMatch(q.s, /gathered|för att få m</, x);
+    assert.doesNotMatch(q.ledtrad.replace(/\\\(.*?\\\)/g, ''), /(?<![\wåäöÅÄÖ])(?<!\d )[kmxy](?![\wåäöÅÄÖ–-])/, x);
+  }
+  assert.equal(id('1.1067').rättSvar, 70);
+  assert.equal(id('1.1148').rättSvar, 9);
+  assert.equal(id('1.1150').rättSvar, 1.25);
+  assert.equal(id('1.1151').rättSvar, 'f(x)=4x-1');
+});
