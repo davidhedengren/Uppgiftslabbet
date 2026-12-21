@@ -1914,3 +1914,29 @@ Kontroller:
 - Testerna som läser Ma1-banken ger samma resultat som före ändringen.
 
 Nästa: `andelar`.
+
+## `andelar` (78 uppgifter, 2026-12-21)
+
+Byggskript: `tools/bygg-fas5-ma1-andelar-2026-12-21.py`. 59 av 78 uppgifter är ändrade.
+
+- Ett fyrtiotal facit saknade rubriker eller steg: 0.759–0.785, 0.806–0.817, 0.960–0.967, 0.1020–0.1023 och
+  provvarianterna 0.1106–0.1108. Facit visar nu det hela, andelen och omvandlingen till procent i egna steg, och
+  problemlösningen (0.815–0.817, 0.1021) visar ekvationen, hur den löses och en kontroll.
+- 0.762 och 0.964 jämförde andelar på en rad med `\qquad`. 0.776 och 0.1015 hade mallrubriken ”Förläng eller förkorta: …”
+  och säger nu ”Förläng med 5 så att nämnaren blir 100”.
+- Mängdträningen 0.1290–0.1301 (byggd av `tools/ma1-talrutin-2026-11-05.py`) hade samma ledtråd i alla delar av samma
+  slag. Varje del har nu en ledtråd med delens tal, och kontrollsteget heter till exempel ”Kontroll: 12 % av 450 ska vara 54”.
+  Rubrikerna med formeln står kvar.
+- Delade ledtrådar mellan provvarianter (0.1106–0.1108, 0.1112–0.1114), mellan 0.956 och 0.1015, mellan 0.961 och 0.1363c
+  och i 0.1368–0.1372 är utbytta mot egna.
+- Svarsinstruktionerna ”Svara A, B eller lika” (0.762), ”Svara Nora eller Sam” (0.808) och ”Svara ja eller nej” (0.814)
+  står nu i `kgInstruktion`. ”arbetar han” i 0.812 heter ”arbetar restaurangägaren”.
+- Låsta värden behålls: alternativen i 0.782.
+
+Kontroller:
+- `kg-fler.cjs` på de 59 ändrade uppgifterna (106 kort) gav 0 fel.
+- Mobil och dator med lösning gav inga breda rader.
+- Validatorn gav inga nya fynd (51 och 139).
+- Testerna som läser Ma1-banken ger samma resultat som före ändringen.
+
+Nästa: `forhallanden`.

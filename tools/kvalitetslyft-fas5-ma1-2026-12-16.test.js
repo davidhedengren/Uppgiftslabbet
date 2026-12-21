@@ -1321,3 +1321,23 @@ test('brakrakning: rubriker i alla steg, inga mallrubriker och egna ledtrådar',
   for (const [i, svar] of [['0.949', '\\frac14'], ['0.952', '\\frac14'], ['0.954', '\\frac9{10}']])
     assert.match(id(i).s, new RegExp('facit-svar"><strong>Svar:</strong> [^<]*' + svar.replace(/\\/g, '\\\\').replace(/[{}]/g, '\\$&')), i);
 });
+
+test('andelar: rubriker i alla steg, inga mallrubriker och egna ledtrådar', () => {
+  const omr = bank.filter(q => q.omr === 'andelar');
+  assert.equal(omr.length, 78);
+  const lt = new Map();
+  for (const q of omr) {
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.ok((s.match(/<li>/g) || []).length > 0, q.id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/class="facit-rubrik"/g) || []).length, q.id);
+      assert.doesNotMatch(s, /Förläng eller förkorta: multiplicera|Kontrollera genom att beräkna delen igen|Steg \d:|\\qquad|\bEleven\b|\\\[[^\]]*<(?!\/)/, q.id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(q.id)); }
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+  assert.doesNotMatch(text(id('0.808').t), /Svara/);
+  assert.equal(id('0.808').kgInstruktion, 'Svara Nora eller Sam.');
+  assert.doesNotMatch(text(id('0.814').t), /Svara/);
+  assert.doesNotMatch(id('0.812').t, /\bhan\b/);
+});
