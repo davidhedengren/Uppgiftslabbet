@@ -2149,3 +2149,31 @@ Kontroller:
 - Testerna som läser Ma1-banken ger samma resultat som före ändringen.
 
 Nästa: `linjara_olikheter`.
+
+## `linjara_olikheter` (69 uppgifter, 2026-12-21)
+
+Byggskript: `tools/bygg-fas5-ma1-linjara-olikheter-2026-12-21.py`. 55 av 69 uppgifter är ändrade.
+
+- **Rått `<` och `>` i formler** i 1.63, 1.65, 1.236, 1.241, 1.243, 1.278–1.280, 1.950, 1.1070, 1.1073 och 1.1075 (bland
+  annat felet som noterades i `intervall`). Alla olikheter i områdets facit skrivs nu med `\lt` och `\gt`.
+- 25 facit var punktlistor utan rubriker (1.58–1.62, 1.64, 1.66, 1.127–1.130, 1.132, 1.134–1.136, 1.192, 1.211, 1.212,
+  1.221, 1.247, 1.282–1.284, 1.286 och 1.287). De har nu steglistor där rubriken säger vad som händer med
+  olikhetstecknet, till exempel ”Dela med det positiva talet 5: tecknet står kvar” eller ”Dela med −6: tecknet vänds”.
+  Mallrubrikerna i övriga facit (”Samla variabeltermerna för sig …”, ”Olikheter löses som ekvationer …”) är ersatta.
+- I textuppgifterna (biljetter, timmar, poäng) har facit ett steg som väljer ett helt antal och prövar gränsen.
+- Egna ledtrådar i 1.66 och 1.1070–1.1075 i stället för delade eller sådana som talade om ”elevens svar”.
+- Pronomen ersatta med namn: ”kan hon få” (1.60, Mira), ”Han testar … hans svar” (1.245, Oliver, ”Bedöm både svaret och
+  motiveringen.”), ”skriver hon … hennes lösning” (1.247, Tindra), ”hennes prövning” (1.956, Rut) och ”Har han rätt”
+  (1.958, Arvid).
+- 1.214: raden med `\quad\Rightarrow\quad` är delad och en mening som upprepade rubriken är borta.
+- 1.951 och 1.958: rader med `\qquad` är delade.
+- Orörda: 1.238, 1.242, 1.246, 1.281, 1.952–1.955, 1.959 och 1.1557–1.1561, som redan hade specifika rubriker.
+- Svaren är oförändrade.
+
+Kontroller:
+- `kg-fler.cjs` på de 55 ändrade uppgifterna gav 0 fel (55 kort).
+- Mobil och dator med lösning: inga breda rader efter delningen i 1.214.
+- Validatorn gav inga nya fynd (51 och 139).
+- Testerna som läser Ma1-banken ger samma resultat som före ändringen.
+
+Nästa: `forenkla_uttryck`.

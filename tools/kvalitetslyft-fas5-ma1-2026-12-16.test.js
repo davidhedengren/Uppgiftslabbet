@@ -1480,3 +1480,21 @@ test('intervall: inga råa olikhetstecken i formler, rubriker i alla steg och eg
   }
   for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
 });
+
+test('linjara_olikheter: inga råa olikhetstecken i formler, inga mallrubriker och egna ledtrådar', () => {
+  const omr = bank.filter(q => q.omr === 'linjara_olikheter');
+  assert.equal(omr.length, 69);
+  const lt = new Map();
+  for (const q of omr) {
+    assert.doesNotMatch(JSON.stringify(q), /\b(han|hon|Han|Hon|hans|hennes|[Ee]leven|[Ee]levens)\b/, q.id);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      for (const m of s.matchAll(/\\\[(.*?)\\\]|\\\((.*?)\\\)/g)) assert.doesNotMatch(m[1] || m[2] || '', /[<>]/, q.id);
+      assert.ok((s.match(/<li>/g) || []).length > 0, q.id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/class="facit-rubrik"/g) || []).length, q.id);
+      assert.doesNotMatch(s, /Gör samma sak i båda leden|Samla variabeltermerna för sig|Multiplicera in faktorn i varje term|Olikheter löses som ekvationer|Olikhetstecken: < och >|Kontrollera att du|Steg \d:|\\qquad/, q.id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(q.id + (d.etikett || ''))); }
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+});
