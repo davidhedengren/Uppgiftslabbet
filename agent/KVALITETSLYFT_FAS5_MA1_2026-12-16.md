@@ -2764,4 +2764,31 @@ Kontroller:
 
 Området `rata_linjens_ekvation` är nu klart.
 
-Nästa: `bestamma_linjar_funktion`.
+Nästa: `bestamma_linjar_funktion` (111 uppgifter), se nedan.
+
+## `bestamma_linjar_funktion`, första delen: 2.08–2.175
+
+Byggskript: `tools/bygg-fas5-ma1-bestamma-linjar-funktion-a-2026-12-21.py`. Alla 30 uppgifter är ändrade. 2.70
+omarbetades 2026-12-18 och har bara fått \(x\) och \(y\) som matematik.
+
+- De flesta facit var löpande text med ”Steg 1:”, ”Nyckelidé:”, ”Metod:” och \(\Rightarrow\)-kedjor. Nu är de
+  steglistor med regeln i rubriken. Delkorten i 2.50 och 2.130 hade samma metodtext och ledtråd om formelbladet, och
+  svarsraderna i b) och c) var uträkningar. Alla delkort har nu egna facit, svarsrader och ledtrådar.
+- Lösningarna varierar efter uppgiften: 2.133 går ett steg bakåt i tabellen till \(x=0\), 2.50 b) går fyra steg
+  bakåt från \(f(4)\), 2.173 tolkar \(m\) som plantans höjd vid start och flera uppgifter slutar med en kontroll.
+- 2.134 och 2.174 leder till \(a^2-a=0\) och \(p^2+p=0\). De löses nu grafiskt med en SVG-graf där nollställena är
+  markerade, och utbrytning står som alternativ (`geogebra: true`). Villkoren i 2.134, 2.168 och 2.174 står i
+  löptexten i stället för på en bred rad med `\qquad`.
+- 2.132 hade `&lt;` och `&gt;` i formlerna; nu \(\lt\) och \(\gt\).
+- 2.127 handlar nu om följare på ett nytt konto i stället för en abstrakt ”modell med startvärdet 120”. 2.170 och 2.173
+  säger vad \(x\) står för.
+- Ma1a-uppgifterna (2.34, 2.129, 2.172) säger ”lutningen”, inte riktningskoefficient. Punkter, \(f(x)\), \(k\),
+  \(m\), \(x\) och \(y\) i texter, tabeller och ledtrådar är satta som matematik.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (46 kort).
+- Alla 40 kort visades på mobil och dator; inga rader är för breda. Graferna i 2.134 och 2.174 är granskade som bild.
+- Validatorn gav inga nya fynd.
+- Hela Ma1-sviten går igenom. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `bestamma_linjar_funktion`, andra delen (2.216–2.491, 39 uppgifter).

@@ -1904,3 +1904,31 @@ test('rata_linjens_ekvation (2.176–2.485): steglistor, grafisk lösning i 2.21
   assert.match(q212.s, /<svg/);
   assert.doesNotMatch(bank.find(x => x.id === '2.422').s, /\(-0,5\)/);
 });
+
+test('bestamma_linjar_funktion (2.08–2.175): steglistor, grafisk lösning i 2.134 och 2.174, inga &lt; i 2.132', () => {
+  const ids = ['2.08', '2.34', '2.35', '2.46', '2.48', '2.50', '2.55', '2.66', '2.68', '2.70', '2.126', '2.127', '2.128',
+    '2.129', '2.130', '2.131', '2.132', '2.133', '2.134', '2.135', '2.166', '2.167', '2.168', '2.169', '2.170', '2.171',
+    '2.172', '2.173', '2.174', '2.175'];
+  const lt = new Map();
+  for (const id of ids) {
+    const q = bank.find(x => x.id === id);
+    assert.equal(q.omr, 'bestamma_linjar_funktion', id);
+    if (q.kurs.includes('1a')) assert.doesNotMatch(q.t + q.s + q.ledtrad, /riktningskoefficient|funktionsvärde|funktionsuttryck/i, id);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.match(s, /facit-rubrik/, id);
+      assert.match(s, /facit-svar/, id);
+      assert.doesNotMatch(s, /Steg 1:|Nyckelidé|Metod:|\\Rightarrow|\\quad|formelbladets/, id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/<li><p class="facit-rubrik">/g) || []).length, id);
+      for (const m of s.matchAll(/\\\((.*?)\\\)|\\\[(.*?)\\\]/g)) assert.doesNotMatch((m[1] || m[2]).replace(/<[^>]*>/g, ''), /[<>]|&[lg]t;/, id);
+      assert.doesNotMatch(d.t || '', /\\qquad/, id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(id + (d.etikett || ''))); }
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+  for (const id of ['2.134', '2.174']) {
+    const q = bank.find(x => x.id === id);
+    assert.equal(q.geogebra, true, id);
+    assert.match(q.s, /<svg/, id);
+  }
+});
