@@ -28,6 +28,9 @@ rubrik som säger vad som görs, med formeln i rubriken. Facit skrivs om för ha
 | Multimeter (`multimeter`) | 50 | 2026-12-21 |
 | Elektriska fält (`falt`) | 67 | 2026-12-21 |
 | Coulombs lag (`coulomb`) | 71 | 2026-12-21 |
+| Tryck (`tryck`) | 97 | 2026-12-21 |
+| Vätsketryck (`vatsketryck`) | 104 | 2026-12-21 |
+| Arkimedes princip (`arkimedes`) | 128 | 2026-12-21 |
 
 ## Rättningar på vägen
 
@@ -56,3 +59,13 @@ rubrik som säger vad som görs, med formeln i rubriken. Facit skrivs om för ha
 - Åtta äldre tester krävde en viss formulering. Där testet skyddade innehåll (10A-uttaget i 8.532, valet av gren i 8.553, den
   mindre laddningen i 8.488 a, 2 h 24 min i 8.636) ändrades facit. Där det bara gällde formen (`=` eller `≈`, steglistor)
   ändrades testet.
+- Tryck och vätsketryck: ledtrådar som ”p = ρgh.” och ”Summera skikten.” är nu frågor. 6.1 a avslöjar inte längre b.
+  6.63 räknas direkt i mmHg, uppgifter med flera skikt har ett steg per skikt och svar som ”3694,6 N” är avrundade.
+- Arkimedes: ”väger därför lika mycket som det vatten” → ”har samma massa som det undanträngda vattnet”, skrivfel i 4.409,
+  ”mindre tät” i 6.283, formler som stod som löptext, och ledtrådar i 6.466–6.512 som bara var en formel.
+- Svarsraderna i kapitel 2–8 kontrolleras nu i ett svep (`tools/svarstal.js`): talet ska vara det beräknade värdet, rätt
+  avrundat till de siffror som visas, med prefix tillåtet. Det ersätter tre äldre tester som styrde antalet siffror.
+  Fyra svar var fel avrundade och är rättade: 4.629 b (7 880 N), 5.818 (5,0 m/s), 6.484 (7,43 %) och 8.424 b (0,235 mm).
+- 4.135, 4.141, 4.408 och 4.421 har fått jämviktsvillkoren i rubriken.
+- Åtta figurer visade index med understreck (”F_luft”). Nu är de nedsänkta: 4.56, 4.87, 4.414, 4.416, 4.418 och 4.422–4.424.
+  Lyftkraften heter \(F_L\) även i 4.418 och 4.423.

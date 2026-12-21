@@ -1,0 +1,1182 @@
+## 6.2
+? Hur stor är personens tyngdkraft? Vilken area behövs för att trycket inte ska bli för stort?
+?a Vilket samband finns mellan massa och tyngdkraft?
+?b Lös ut arean ur sambandet för tryck. Vilket är det största tillåtna trycket?
+a)
+# Tyngdkraft: \(F_g=mg\)
+$ F_g=65\cdot9,82=638,3~N
+b)
+# Tryck: \(p=\dfrac{F}{A}\), lös ut \(A\)
+Tyngdkraften är 65 · 9,82 = 638,3 N. Trycket får vara högst 2,0 kPa = 2000 Pa.
+$ A=\frac{F}{p}=\frac{638,3}{2000}\approx0,319~m^2
+0,319 m² = 3190 cm².
+= 3 190 cm².
+c)
+# Halva kraften på varje skida: \(A=\dfrac{F}{p}\)
+Hela tyngdkraften är 638,3 N. Varje skida bär hälften.
+$ F=\frac{638,3}{2}\approx319~N
+$ A=\frac{319}{2000}\approx0,160~m^2
+0,160 m² = 1600 cm².
+= 1 600 cm².
+
+## 6.297
+? Vilken area ger det största tillåtna trycket? Skriv trycket i pascal.
+# Tryck: \(p=\dfrac{F}{A}\), lös ut \(A\)
+Trycket är högst 30 kPa = 30 000 Pa.
+$ A=\frac{F}{p}=\frac{600}{30 000}=0,020~m^2
+0,020 m² = 200 cm².
+
+## 6.7
+? Hur stor är den sammanlagda arean av alla spetsar?
+a)
+# Tyngdkraft: \(F_g=mg\)
+$ F_g=70\cdot9,82=687,4~N
+# Tryck: \(p=\dfrac{F}{A}\)
+En spets har arean 1,0 mm² = \(10^{-6}\) m².
+$ A=2000\cdot10^{-6}=0,0020~m^2
+$ p=\frac{687,4}{0,0020}\approx344 000~Pa
+= 344 kPa.
+b)
+# Tryck: \(p=\dfrac{F}{A}\)
+Kraften är 687,4 N, men arean är bara \(10^{-6}\) m².
+$ p=\frac{687,4}{10^{-6}}\approx6,87\cdot10^{8}~Pa
+\(6,87\cdot10^{8}\) Pa = 687 MPa.
+= 687 MPa, alltså 2000 gånger så stort tryck.
+c)
+# Vad beräkningen inte visar
+Beräkningen visar hur arean påverkar trycket. Den säger inte vilket tryck huden klarar. Den säger inte heller om alla spetsar bär lika mycket.
+
+## 6.10
+? Tryckökningen är lika stor i hela oljan. Hur räknar du ut den från den lilla kolven?
+a)
+# Cirkelns area: \(A=\pi r^2\)
+Den lilla radien är 1,5 cm = 0,015 m.
+$ A_1=\pi\cdot0,015^2\approx7,07\cdot10^{-4}~m^2
+# Tryck: \(p=\dfrac{F}{A}\)
+$ \Delta p=\frac{100}{7,07\cdot10^{-4}}\approx141 000~Pa
+= 141 kPa.
+b)
+# Kraften från en tryckökning: \(F=\Delta p\cdot A\)
+Den stora radien är 5,0 cm = 0,050 m. Tryckökningen är 141 kPa = 141 000 Pa.
+$ A_2=\pi\cdot0,050^2\approx7,85\cdot10^{-3}~m^2
+$ F_2=141 000\cdot7,85\cdot10^{-3}\approx1110~N
+= 1 110 N.
+c)
+# Kraften beror på arean: \(F=\Delta p\cdot A\)
+Tryckökningen är lika stor under båda kolvarna, men den stora kolven har större area.
+
+## 6.11
+?b 1 bar är 100 kPa. Hur många gånger går 100 kPa i 250 kPa?
+?c 1 bar är 100 kPa. Hur många kilopascal är då 3,0 bar?
+?d En kilopascal motsvarar tusen pascal.
+a)
+# Från kPa till Pa: \(1~kPa=1000~Pa\)
+$ 250\cdot1000=250 000~Pa
+= 250 000 Pa.
+b)
+# Från kPa till bar: \(1~bar=100~kPa\)
+$ \frac{250}{100}=2,5~bar
+c)
+# Från bar till kPa: \(1~bar=100~kPa\)
+$ 3,0\cdot100=300~kPa
+d)
+# Från Pa till kPa: \(1~kPa=1000~Pa\)
+$ \frac{101 300}{1000}=101,3~kPa
+
+## 6.224
+# Tryck: \(p=\dfrac{F}{A}\)
+$ p=\frac{500}{0,030}\approx16 700~Pa
+16 700 Pa = 16,7 kPa.
+= 16,7 kPa.
+
+## 6.23
+?a Vad betyder prefixet milli? Hur många pascal är 1 bar?
+?b Skriv först trycket i pascal. Hur många pascal är 1 bar?
+? Hur många pascal är 1 bar?
+a)
+# Från bar till Pa: \(1~bar=100 000~Pa\)
+1 mbar är en tusendels bar.
+$ 0,001\cdot100 000=100~Pa
+b)
+# Från Pa till bar: \(1~bar=100 000~Pa\)
+45 MPa = 45 000 000 Pa.
+$ \frac{45 000 000}{100 000}=450~bar
+
+## 6.225
+# Tryck: \(p=\dfrac{F}{A}\), lös ut \(F\)
+Trycket är 20 kPa = 20 000 Pa.
+$ F=pA=20 000\cdot0,035=700~N
+
+## 6.24
+? Hur stor är den sammanlagda arean av de fyra benen? Hur stor är bordets tyngdkraft?
+# Tyngdkraft: \(F_g=mg\)
+$ F_g=18\cdot9,82\approx176,8~N
+# Tryck: \(p=\dfrac{F}{A}\)
+Fyra ben har tillsammans arean 4 · 3,0 = 12 cm² = 0,0012 m².
+$ p=\frac{176,8}{0,0012}\approx147 000~Pa
+= 147 kPa.
+
+## 6.25
+a)
+# Tyngdkraft: \(F_g=mg\)
+$ F_g=92\cdot9,82\approx903~N
+# Tryck: \(p=\dfrac{F}{A}\)
+Med stövlar:
+$ p=\frac{903}{0,064}\approx14 100~Pa
+Med plattor:
+$ p=\frac{903}{0,20}\approx4520~Pa
+Gränsen är 10 000 Pa.
+= 14,1 kPa med stövlar och 4,52 kPa med plattor. Bara stövlarna ger ett tryck över gränsen.
+b)
+# Kraftjämvikt: \(F_N=F_g-F_L\)
+Vattnets lyftkraft bär en del av tyngden. Bottnen bär resten.
+$ F_N=903-320=583~N
+# Tryck: \(p=\dfrac{F}{A}\)
+$ p=\frac{583}{0,064}\approx9110~Pa
+= 9,11 kPa, alltså under gränsen.
+c)
+# Den största kraften bottnen klarar: \(F=pA\)
+Med stövlar får kraften mot bottnen vara högst:
+$ F=10 000\cdot0,064=640~N
+# Jämför med tyngdkraften
+Vattnet måste då bära resten av tyngden 903 N.
+$ 903-640=263~N
+Utan att känna till lyftkraften går det inte att veta om den är så stor.
+= Nej, det beror på lyftkraften. Vattnet måste bära minst 263 N för att trycket ska bli högst 10 kPa.
+
+## 6.227
+# Tryck: \(p=\dfrac{F}{A}\)
+Arean är 450 cm² = 0,0450 m².
+$ p=\frac{650}{0,0450}\approx14 400~Pa
+= 14,4 kPa.
+
+## 6.27
+? Tryckskillnaden pressar koppen vinkelrätt mot ytan. Vilken kraft håller lasten uppe på väggen, och vilken gör det i taket?
+a)
+# Kraften från en tryckskillnad: \(F=\Delta p\cdot A\)
+Tryckskillnaden är 101 − 21 = 80 kPa = 80 000 Pa. Arean är 40 cm² = 0,0040 m².
+$ F=80 000\cdot0,0040=320~N
+b)
+# Friktion: \(F_\mu=\mu F_N\)
+Friktionskraften bär lasten. Koppen pressas mot väggen med 320 N.
+$ F_\mu=0,60\cdot320=192~N
+# Tyngdkraft: \(F_g=mg\), lös ut \(m\)
+$ m=\frac{192}{9,82}\approx19,6~kg
+= 19,6 kg.
+c)
+# Tyngdkraft: \(F_g=mg\), lös ut \(m\)
+I taket är kraften från tryckskillnaden riktad rakt uppåt. Hela kraften 320 N kan då bära lasten.
+$ m=\frac{320}{9,82}\approx32,6~kg
+# Jämför med väggen
+$ \frac{32,6}{19,6}\approx1,66
+= 32,6 kg, alltså 1,66 gånger så mycket som på väggen.
+
+## 6.28
+a)
+# Cirkelns area: \(A=\pi r^2\)
+Radien är 6,0 cm = 0,060 m. Det är två sugar.
+$ A=2\cdot\pi\cdot0,060^2\approx0,0226~m^2
+# Kraften från en tryckskillnad: \(F=\Delta p\cdot A\)
+Under sugarna är trycket noll, så tryckskillnaden är 101 kPa = 101 000 Pa.
+$ F=101 000\cdot0,0226\approx2280~N
+# Tyngdkraft: \(F_g=mg\), lös ut \(m\)
+$ m=\frac{2280}{9,82}\approx232~kg
+= 2 280 N, som motsvarar massan 232 kg.
+b)
+# Kraften beror på tryckskillnad och area: \(F=\Delta p\cdot A\)
+Om luft läcker in blir tryckskillnaden mindre. Om sugarna inte sluter tätt blir arean mindre. Båda gör kraften mindre. En ojämnt placerad last kan också sänka gränsen.
+
+## 6.29
+a)
+# Tyngdkraft: \(F_g=mg\)
+$ F_\text{säng}=400\cdot9,82=3928~N
+$ F_\text{person}=70\cdot9,82=687,4~N
+# Tryck: \(p=\dfrac{F}{A}\)
+Sängens area är 2,0 · 1,6 = 3,2 m².
+$ p_\text{säng}=\frac{3928}{3,2}\approx1230~Pa
+$ p_\text{person}=\frac{687,4}{0,040}\approx17 200~Pa
+= 1,23 kPa från sängen och 17,2 kPa från personen.
+b)
+# Jämför krafterna: \(F=pA\)
+Sängen trycker med 3 930 N och personen med 687 N. Sängen har lägst tryck men störst kraft, eftersom kraften fördelas över en mycket större area.
+
+## 6.42
+?b Hur stor volym olja behövs under lyftkolven? Hur stor volym flyttas varje gång pumpkolven trycks ned?
+a)
+# Samma tryck i hela vätskan: \(\dfrac{F_1}{A_1}=\dfrac{F_2}{A_2}\)
+Kraften ökar lika många gånger som arean.
+$ \frac{F_2}{F_1}=\frac{120}{4,0}=30
+b)
+# Volymen under lyftkolven: \(V=A\cdot s\)
+$ V=120\cdot15=1800~cm^3
+# Volymen för varje pumptag
+$ V_1=4,0\cdot25=100~cm^3
+# Antalet pumptag
+$ \frac{1800}{100}=18
+
+## 6.230
+# Rektangelns area: \(A=b\cdot h\)
+Sidorna är 0,20 m och 0,15 m.
+$ A=0,20\cdot0,15=0,030~m^2
+# Tryck: \(p=\dfrac{F}{A}\)
+$ p=\frac{450}{0,030}=15 000~Pa
+= 15 kPa.
+
+## 6.47
+a)
+# Tyngdkraft: \(F_g=mg\)
+$ F_g=70\cdot9,82=687,4~N
+# Tryck: \(p=\dfrac{F}{A}\)
+Med skor:
+$ p=\frac{687,4}{0,040}\approx17 200~Pa
+Med skidor:
+$ p=\frac{687,4}{0,30}\approx2290~Pa
+= 17,2 kPa med skor och 2,29 kPa med skidor.
+b)
+# Större area ger lägre tryck: \(p=\dfrac{F}{A}\)
+Kraften är densamma. Skidorna har större area, så trycket blir lägre och snön trycks ihop mindre.
+c)
+# Jämför med snöns gräns
+Skidorna sänker trycket. Vi vet ändå inte om det är lägre än vad snön klarar.
+
+## 6.231
+# Tryck: \(p=\dfrac{F}{A}\)
+Den nya arean är 2 · 0,035 = 0,070 m². Kraften är fortfarande 500 N.
+$ p=\frac{500}{0,070}\approx7140~Pa
+= 7,14 kPa.
+
+## 6.48
+? Lufttrycket verkar även på däckets utsida. Vilket tryck ska du då räkna med?
+a)
+# Kraften på varje däck
+Varje däck bär en fjärdedel av tyngden.
+$ F=\frac{1400\cdot9,82}{4}=3437~N
+# Tryck: \(p=\dfrac{F}{A}\), lös ut \(A\)
+Övertrycket är 2,2 bar = 220 000 Pa.
+$ A=\frac{F}{p}=\frac{3437}{220 000}\approx0,0156~m^2
+0,0156 m² = 156 cm².
+= 156 cm².
+b)
+# Räkna med tryckskillnaden: \(\Delta p=p_\text{inuti}-p_\text{utanför}\)
+Lufttrycket verkar även utanför däcket. Därför är det bara tryckskillnaden 220 kPa som bär bilen. Theo delar med ett för stort tryck:
+$ A=\frac{3437}{321 000}\approx0,0107~m^2
+= Tryckskillnaden ska användas, eftersom lufttrycket verkar även utanför. Theos area blir för liten, cirka 107 cm².
+c)
+# Tryck: \(p=\dfrac{F}{A}\), lös ut \(A\)
+Kraften är fortfarande 3437 N. Övertrycket är nu 2,5 bar = 250 000 Pa.
+$ A=\frac{3437}{250 000}\approx0,0137~m^2
+# Jämför areorna
+$ \frac{0,0137}{0,0156}\approx0,88
+Den nya arean är 88 % av den gamla.
+= 137 cm², alltså 12 % mindre.
+
+## 6.232
+? Hur stor blir kraften efter ökningen?
+# Kraften efter ökningen
+En ökning med 20 % ger förändringsfaktorn 1,20.
+$ F=1,20\cdot550=660~N
+# Tryck: \(p=\dfrac{F}{A}\)
+$ p=\frac{660}{0,040}=16 500~Pa
+
+## 6.51
+?b Övertrycket är redan skillnaden mellan trycket inuti och utanför. Vilket samband ger kraften?
+?c Vilket samband finns mellan massa och tyngdkraft?
+a)
+# Prefixet kilo: \(1~kPa=1000~Pa\)
+$ 20\cdot1000=20 000~Pa
+b)
+# Kraften från en tryckskillnad: \(F=\Delta p\cdot A\)
+Övertrycket är 20 000 Pa.
+$ F=20 000\cdot0,020=400~N
+c)
+# Tyngdkraft: \(F_g=mg\), lös ut \(m\)
+$ m=\frac{400}{9,82}\approx40,7~kg
+= 40,7 kg.
+
+## 6.233
+? Dela kraften med arean. Gör sedan om till kilopascal.
+# Tryck: \(p=\dfrac{F}{A}\)
+$ p=\frac{600}{0,045}\approx13 300~Pa
+= 13,3 kPa.
+
+## 6.295
+? Skriv arean i kvadratmeter. Hur många kvadratcentimeter går det på 1 m²?
+# Tryck: \(p=\dfrac{F}{A}\)
+Arean är 120 cm² = 0,0120 m².
+$ p=\frac{360}{0,0120}=30 000~Pa
+
+## 6.55
+?a Vilket samband finns mellan massa och tyngdkraft?
+?b Elefanten står på fyra fötter.
+?c Dela tyngdkraften med hela kontaktytan.
+? Hur stor är elefantens tyngdkraft, och hur stor area bär upp den?
+a)
+# Tyngdkraft: \(F_g=mg\)
+$ F_g=4500\cdot9,82=44 190~N
+44 190 N = 44,2 kN.
+= 44,2 kN.
+b)
+# Arean av fyra fötter
+$ A=4\cdot0,12=0,48~m^2
+c)
+# Tryck: \(p=\dfrac{F}{A}\)
+Tyngdkraften är 4500 · 9,82 = 44 190 N och arean 4 · 0,12 = 0,48 m².
+$ p=\frac{44 190}{0,48}\approx92 100~Pa
+= 92,1 kPa.
+
+## 6.234
+# Samma tryckökning: \(\dfrac{F_\text{B}}{F_\text{A}}=\dfrac{A_\text{B}}{A_\text{A}}\)
+Kraften är tryckökningen gånger arean. När tryckökningen är lika stor beror kraften bara på arean.
+# Cirkelns area är proportionell mot diametern i kvadrat
+$ \frac{F_\text{B}}{F_\text{A}}=\left(\frac{9,0}{6,0}\right)^2=2,25
+
+## 6.56
+a)
+# Kraftjämvikt: \(F_N=mg\)
+Lådan står stilla på ett vågrätt golv.
+$ F_N=25\cdot9,82=245,5~N
+= 246 N.
+b)
+# Tryck: \(p=\dfrac{F}{A}\)
+Lådan trycker mot golvet med 245,5 N.
+$ p=\frac{245,5}{0,25}=982~Pa
+c)
+# Tryck: \(p=\dfrac{F}{A}\)
+Arean är hälften så stor, 0,125 m². Kraften är oförändrad.
+$ p=\frac{245,5}{0,125}=1964~Pa
+Halva arean ger dubbelt så stort tryck.
+= 1 960 Pa, alltså dubbelt så stort tryck.
+
+## 6.57
+? Hur många gånger större är den stora kolvens area? Vilken kraft ger det?
+# Samma tryck i hela vätskan: \(\dfrac{F_1}{A_1}=\dfrac{F_2}{A_2}\)
+Cirkelns area är proportionell mot diametern i kvadrat. Därför är areaförhållandet:
+$ \frac{A_2}{A_1}=\left(\frac{200}{25}\right)^2=64
+Kraften ökar lika många gånger.
+$ F_2=64\cdot300=19 200~N
+# Tyngdkraft: \(F_g=mg\), lös ut \(m\)
+$ m=\frac{19 200}{9,82}\approx1960~kg
+1960 kg = 1,96 ton.
+
+## 6.236
+# Samma tryck i hela vätskan: \(\dfrac{F_1}{A_1}=\dfrac{F_2}{A_2}\), lös ut \(F_1\)
+Båda areorna är i cm², så enheten kan förkortas bort.
+$ F_1=2400\cdot\frac{5,0}{80}=150~N
+
+## 6.58
+? Hur många gånger större är den stora kolvens area? Vad betyder det för kraften och för sträckan?
+a)
+# Cirkelns area: \(A=\pi r^2\)
+Den lilla radien är 10 mm = 0,010 m.
+$ A_1=\pi\cdot0,010^2\approx3,14\cdot10^{-4}~m^2
+# Tryck: \(p=\dfrac{F}{A}\)
+$ \Delta p=\frac{250}{3,14\cdot10^{-4}}\approx796 000~Pa
+= 796 kPa.
+b)
+# Samma tryck i hela vätskan: \(\dfrac{F_1}{A_1}=\dfrac{F_2}{A_2}\)
+Cirkelns area är proportionell mot diametern i kvadrat.
+$ \frac{A_2}{A_1}=\left(\frac{90}{20}\right)^2=20,25
+$ F_2=20,25\cdot250\approx5060~N
+= 5 060 N.
+c)
+# Samma volym vätska flyttas: \(A_1s_1=A_2s_2\), lös ut \(s_2\)
+Den stora arean är 20,25 gånger så stor. Då blir sträckan 20,25 gånger så kort.
+$ s_2=\frac{25}{20,25}\approx1,23~mm
+= 1,23 mm.
+d)
+# Arbete: \(W=Fs\)
+Sträckorna är 25 mm = 0,025 m och 1,23 mm = 0,00123 m.
+$ W_1=250\cdot0,025=6,25~J
+$ W_2=5060\cdot0,00123\approx6,2~J
+Den lilla skillnaden beror på avrundning.
+= 6,25 J vid båda kolvarna. Kraften blir större, men sträckan blir kortare.
+
+## 6.237
+? Hur stor är den sammanlagda arean av båda skorna? Hur stor är personens tyngdkraft?
+# Tyngdkraft: \(F_g=mg\)
+$ F_g=65\cdot9,82=638,3~N
+# Tryck: \(p=\dfrac{F}{A}\)
+Två skor har arean 2 · 160 = 320 cm² = 0,0320 m².
+$ p=\frac{638,3}{0,0320}\approx19 900~Pa
+= 19,9 kPa.
+
+## 6.59
+? Kuben trycker mot golvet med sin tyngdkraft. Hur får du arean ur trycket?
+?a Kuben trycker mot golvet med sin tyngdkraft. Hur får du arean ur trycket?
+?b Hur får du kubens sidlängd och volym ur arean av en sida?
+a)
+# Tryck: \(p=\dfrac{F}{A}\), lös ut \(A\)
+Tyngdkraften är 6,0 · 9,82 = 58,92 N och trycket 5,8 kPa = 5800 Pa.
+$ A=\frac{F}{p}=\frac{58,92}{5800}\approx0,0102~m^2
+0,0102 m² = 102 cm².
+= 102 cm².
+b)
+# Kubens sida: \(a=\sqrt{A}\)
+Arean är 58,92 / 5800 ≈ 0,01016 m².
+$ a=\sqrt{0,01016}\approx0,1008~m
+# Kubens volym: \(V=a^3\)
+$ V=0,1008^3\approx0,001024~m^3
+# Densitet: \(\rho=\dfrac{m}{V}\)
+$ \rho=\frac{6,0}{0,001024}\approx5860~kg/m^3
+= 5 860 kg/m³.
+
+## 6.238
+? Hur många gånger större måste lyftkolvens area vara? Vad betyder det för diametern?
+# Samma tryck i hela vätskan: \(\dfrac{F_1}{A_1}=\dfrac{F_2}{A_2}\)
+Arean måste öka lika många gånger som kraften.
+$ \frac{A_2}{A_1}=\frac{1920}{120}=16
+# Cirkelns area är proportionell mot diametern i kvadrat
+Om arean är 16 gånger så stor är diametern \(\sqrt{16}=4\) gånger så stor.
+$ d=4\cdot2,2=8,8~cm
+
+## 6.60
+a)
+# Tyngdkraft: \(F_g=mg\)
+$ F_g=18\cdot9,82\approx176,8~N
+# Tryck: \(p=\dfrac{F}{A}\)
+Sidan 20 cm × 30 cm har arean 0,20 · 0,30 = 0,060 m².
+$ p_1=\frac{176,8}{0,060}\approx2950~Pa
+Sidan 20 cm × 50 cm har arean 0,20 · 0,50 = 0,10 m².
+$ p_2=\frac{176,8}{0,10}\approx1770~Pa
+Sidan 30 cm × 50 cm har arean 0,30 · 0,50 = 0,15 m².
+$ p_3=\frac{176,8}{0,15}\approx1180~Pa
+= 2,95 kPa, 1,77 kPa och 1,18 kPa.
+b)
+# Större area ger lägre tryck: \(p=\dfrac{F}{A}\)
+Kraften är lika stor i alla lägen. Den största arean ger därför minst tryck.
+
+## 6.239
+? Hur stor är personens tyngdkraft? Lös sedan ut arean ur sambandet för tryck.
+# Tyngdkraft: \(F_g=mg\)
+$ F_g=75\cdot9,82=736,5~N
+# Tryck: \(p=\dfrac{F}{A}\), lös ut \(A\)
+Trycket är 37 kPa = 37 000 Pa.
+$ A=\frac{F}{p}=\frac{736,5}{37 000}\approx0,0199~m^2
+0,0199 m² = 199 cm².
+= 199 cm².
+
+## 6.91
+? Räkna med skillnaden mellan trycket utanför och trycket under sugkopparna.
+a)
+# Cirkelns area: \(A=\pi r^2\)
+Radien är 5,0 cm = 0,050 m. Det är två sugkoppar.
+$ A=2\cdot\pi\cdot0,050^2\approx0,0157~m^2
+# Kraften från en tryckskillnad: \(F=\Delta p\cdot A\)
+Tryckskillnaden är 101 − 40 = 61 kPa = 61 000 Pa.
+$ F=61 000\cdot0,0157\approx958~N
+# Tyngdkraft: \(F_g=mg\)
+$ F_g=40\cdot9,82\approx393~N
+= 958 N, vilket är mer än skivans tyngdkraft 393 N.
+b)
+# Kraften från en tryckskillnad: \(F=\Delta p\cdot A\), lös ut \(\Delta p\)
+Kraften måste minst vara lika stor som skivans tyngdkraft 393 N.
+$ \Delta p=\frac{393}{0,0157}\approx25 000~Pa
+# Trycket under sugkopparna
+$ p=101-25=76~kPa
+= 76 kPa.
+c)
+# Mindre tryckskillnad ger mindre kraft: \(F=\Delta p\cdot A\)
+När luft läcker in ökar trycket under sugkopparna. Tryckskillnaden blir då mindre.
+
+## 6.240
+? Lika stor volym vätska flyttas vid båda kolvarna. Hur mycket större är lyftkolvens area?
+# Samma volym vätska flyttas: \(A_1s_1=A_2s_2\), lös ut \(s_2\)
+Cirkelns area är proportionell mot diametern i kvadrat.
+$ s_2=s_1\cdot\frac{A_1}{A_2}
+$ s_2=30\cdot\left(\frac{2,6}{9,5}\right)^2\approx2,25~mm
+
+## 6.299
+? Lika stor volym vätska flyttas vid båda kolvarna.
+# Samma volym vätska flyttas: \(A_1s_1=A_2s_2\), lös ut \(s_2\)
+$ s_2=\frac{A_1s_1}{A_2}=\frac{4,0\cdot15}{20}=3,0~mm
+= 3,0 mm.
+
+## 6.92
+# Tryck: \(p=\dfrac{F}{A}\)
+Den halva delen har hälften så stor massa, så kraften \(F\) halveras. Den har också hälften så stor area.
+$ \frac{F/2}{A/2}=\frac{F}{A}
+= Trycket är lika stort.
+
+## 6.241
+? Trycket och arean ger kraften mot ytan. Vilken massa har den tyngdkraften?
+# Tryck: \(p=\dfrac{F}{A}\), lös ut \(F\)
+Trycket är 20 kPa = 20 000 Pa och arean 240 cm² = 0,0240 m².
+$ F=pA=20 000\cdot0,0240=480~N
+# Tyngdkraft: \(F_g=mg\), lös ut \(m\)
+$ m=\frac{480}{9,82}\approx48,9~kg
+= 48,9 kg.
+
+## 6.93
+# Cirkelns area: \(A=\pi r^2\)
+Radien är 3,0 cm = 0,030 m.
+$ A=\pi\cdot0,030^2\approx0,00283~m^2
+# Kraften från en tryckskillnad: \(F=\Delta p\cdot A\)
+Inuti är trycket noll. Tryckskillnaden är 101 kPa = 101 000 Pa.
+$ F=101 000\cdot0,00283\approx286~N
+# Tyngdkraft: \(F_g=mg\), lös ut \(m\)
+$ m=\frac{286}{9,82}\approx29,1~kg
+= 29,1 kg.
+
+## 6.242
+? Hur många gånger större är arean när diametern är fyra gånger så stor?
+# Samma tryck i hela vätskan: \(\dfrac{F_1}{A_1}=\dfrac{F_2}{A_2}\)
+Cirkelns area är proportionell mot diametern i kvadrat.
+$ \frac{A_2}{A_1}=\left(\frac{8,0}{2,0}\right)^2=16
+Kraften ökar lika många gånger.
+$ F_2=16\cdot120=1920~N
+= 1 920 N.
+
+## 6.298
+# Samma tryck i hela vätskan: \(\dfrac{F_1}{A_1}=\dfrac{F_2}{A_2}\), lös ut \(F_2\)
+Båda areorna är i cm², så enheten kan förkortas bort.
+$ F_2=50\cdot\frac{24}{3,0}=400~N
+
+## 6.94
+? Räkna ut trycket i båda fallen innan du jämför. Hur stor är bandens sammanlagda area?
+# Trycket från fordonet: \(p=\dfrac{mg}{A}\)
+De två banden har tillsammans arean 2 · 0,38 · 1,2 = 0,912 m².
+$ p_1=\frac{280\cdot9,82}{0,912}\approx3015~Pa
+# Trycket från personen: \(p=\dfrac{mg}{A}\)
+$ p_2=\frac{70\cdot9,82}{0,040}=17 185~Pa
+# Jämför trycken
+$ \frac{17 185}{3015}\approx5,7
+= 5,7 gånger så stort.
+
+## 6.243
+? Skriv arean i kvadratmeter. Hur många kvadratcentimeter går det på 1 m²?
+# Tryck: \(p=\dfrac{F}{A}\)
+Arean är 180 cm² = 0,0180 m².
+$ p=\frac{690}{0,0180}\approx38 300~Pa
+= 38,3 kPa.
+
+## 6.95
+? Trycket är kraften delad med arean. Skriv areorna i kvadratmeter.
+?a Hela tyngdkraften verkar på 1,0 cm². Skriv arean i kvadratmeter.
+?b Arean gäller alla fyra fötterna tillsammans. Skriv den i kvadratmeter.
+?c Skriv båda trycken i samma enhet innan du jämför.
+a)
+# Tyngdkraft: \(F_g=mg\)
+$ F_g=55\cdot9,82\approx540~N
+# Tryck: \(p=\dfrac{F}{A}\)
+Arean är 1,0 cm² = 0,00010 m².
+$ p=\frac{540}{0,00010}=5 400 000~Pa
+= 5,40 MPa.
+b)
+# Tyngdkraft: \(F_g=mg\)
+$ F_g=4000\cdot9,82=39 280~N
+# Tryck: \(p=\dfrac{F}{A}\)
+Arean är 800 cm² = 0,0800 m².
+$ p=\frac{39 280}{0,0800}=491 000~Pa
+c)
+# Jämför trycken: \(\dfrac{p_1}{p_2}\)
+Klacken ger 5,40 MPa = 5400 kPa och elefanten 491 kPa.
+$ \frac{5400}{491}\approx11
+= 11 gånger så stort.
+
+## 6.96
+# Tyngdkraft: \(F_g=mg\)
+$ F_g=9,2\cdot9,82\approx90,3~N
+# Tryck: \(p=\dfrac{F}{A}\)
+Bottnen är en kvadrat med sidan 0,25 m och arean 0,25² = 0,0625 m².
+$ p=\frac{90,3}{0,0625}\approx1445~Pa
+= 1,45 kPa.
+
+## 6.244
+? Hur stor är kolvens area? Skriv radien i meter.
+# Cirkelns area: \(A=\pi r^2\)
+Radien är 1,7 cm = 0,017 m.
+$ A=\pi\cdot0,017^2\approx9,08\cdot10^{-4}~m^2
+# Kraften från en tryckskillnad: \(F=\Delta p\cdot A\)
+Tryckskillnaden är 290 kPa = 290 000 Pa.
+$ F=290 000\cdot9,08\cdot10^{-4}\approx263~N
+= 263 N.
+
+## 6.97
+? Kolven står stilla. Vilken kraft från tryckskillnaden motsvarar kraften från handen?
+# Kraftjämvikt: \(F=\Delta p\cdot A\), lös ut \(\Delta p\)
+Kolven står stilla. Kraften från tryckskillnaden är därför lika stor som handens kraft 22 N. Arean är 1,80 cm² = 0,000180 m².
+$ \Delta p=\frac{22}{0,000180}\approx122 000~Pa
+= 122 kPa högre.
+
+## 6.245
+? Vilken area ger precis det största tillåtna trycket? Åt vilket håll måste diametern avrundas?
+# Tryck: \(p=\dfrac{F}{A}\), lös ut \(A\)
+Trycket får vara högst 85 kPa = 85 000 Pa.
+$ A=\frac{F}{p}=\frac{950}{85 000}\approx0,01118~m^2
+# Cirkelns area: \(A=\pi r^2\), lös ut \(r\)
+$ r=\sqrt{\frac{A}{\pi}}=\sqrt{\frac{0,01118}{\pi}}\approx0,0597~m
+# Diametern: \(d=2r\)
+$ d=2\cdot59,7\approx119,3~mm
+Med 119 mm blir arean för liten och trycket för stort. Därför avrundas diametern uppåt.
+
+## 6.98
+?a Hur stor är bottenytan? Skriv sidlängden i meter och trycket i pascal.
+?b Vilket samband finns mellan massa och tyngdkraft?
+? Hur stor är bottenytan? Skriv sidlängden i meter och trycket i pascal.
+a)
+# Tryck: \(p=\dfrac{F}{A}\), lös ut \(F\)
+Bottnen är en kvadrat med arean 0,10² = 0,010 m². Trycket är 2,4 kPa = 2400 Pa.
+$ F=pA=2400\cdot0,010=24~N
+b)
+# Tyngdkraft: \(F_g=mg\), lös ut \(m\)
+Lådan trycker mot bordet med sin tyngdkraft, 24 N.
+$ m=\frac{24}{9,82}\approx2,44~kg
+
+## 6.246
+? Hur stor är bilens tyngdkraft? Hur mycket mindre är pumpkolvens area?
+# Tyngdkraft: \(F_g=mg\)
+$ F_g=900\cdot9,82=8838~N
+# Samma tryck i hela vätskan: \(\dfrac{F_1}{A_1}=\dfrac{F_2}{A_2}\), lös ut \(F_1\)
+Cirkelns area är proportionell mot diametern i kvadrat.
+$ F_1=F_2\cdot\frac{A_1}{A_2}
+$ F_1=8838\cdot\left(\frac{1,5}{10}\right)^2\approx199~N
+= 199 N.
+
+## 6.99
+a)
+# Tyngdkraft: \(F_g=mg\)
+$ F_g=3,2\cdot9,82\approx31,4~N
+= 31,4 N.
+b)
+# Rektangelns area: \(A=b\cdot h\)
+Skriv sidorna i meter.
+$ A_\text{A}=0,12\cdot0,25=0,030~m^2
+$ A_\text{B}=0,060\cdot0,25=0,015~m^2
+$ A_\text{C}=0,060\cdot0,12=0,0072~m^2
+c)
+# Tryck: \(p=\dfrac{F}{A}\)
+Tyngdkraften är 31,4 N i alla lägen.
+$ p_\text{A}=\frac{31,4}{0,030}\approx1050~Pa
+$ p_\text{B}=\frac{31,4}{0,015}\approx2090~Pa
+$ p_\text{C}=\frac{31,4}{0,0072}\approx4360~Pa
+= 1,05 kPa i A, 2,09 kPa i B och 4,36 kPa i C.
+
+## 6.247
+? Hur stor är skillnaden mellan trycken på kolvens två sidor?
+# Cirkelns area: \(A=\pi r^2\)
+Radien är 1,6 cm = 0,016 m.
+$ A=\pi\cdot0,016^2\approx8,04\cdot10^{-4}~m^2
+# Kraften från en tryckskillnad: \(F=\Delta p\cdot A\)
+Tryckskillnaden är 270 − 101 = 169 kPa = 169 000 Pa.
+$ F=169 000\cdot8,04\cdot10^{-4}\approx136~N
+= 136 N.
+
+## 6.100
+? Följ kraften steg för steg: från pedalen till huvudkolven, genom bromsvätskan och ut till bromskolven.
+a)
+# Pedalen gör kraften fyra gånger så stor
+$ F=4\cdot200=800~N
+b)
+# Tryck: \(p=\dfrac{F}{A}\)
+Kraften på huvudkolven är 800 N. Arean är 2,0 cm² = 0,00020 m².
+$ \Delta p=\frac{800}{0,00020}=4 000 000~Pa
+c)
+# Kraften från en tryckökning: \(F=\Delta p\cdot A\)
+Tryckökningen 4,0 MPa är lika stor i hela vätskan. Bromskolvens area är 12 cm² = 0,0012 m².
+$ F=4 000 000\cdot0,0012=4800~N
+= 4 800 N.
+d)
+# Luft kan tryckas ihop
+Bromsvätska kan nästan inte tryckas ihop, men det kan en luftbubbla. En del av pedalens rörelse går då åt till att trycka ihop luften. Därför måste pedalen tryckas längre.
+
+## 6.248
+# Cirkelns area: \(A=\pi r^2\)
+Radien är 6,0 cm = 0,060 m.
+$ A=\pi\cdot0,060^2\approx0,01131~m^2
+# Tryck: \(p=\dfrac{F}{A}\), lös ut \(F\)
+Trycket får vara högst 80 kPa = 80 000 Pa.
+$ F=pA=80 000\cdot0,01131\approx905~N
+= 905 N.
+
+## 6.102
+? Hur många gånger större måste kraften bli? Vad betyder det för arean och för radien?
+# Tyngdkraft: \(F_g=mg\)
+$ F_g=900\cdot9,82=8838~N
+# Samma tryck i hela vätskan: \(\dfrac{F_1}{A_1}=\dfrac{F_2}{A_2}\)
+Arean måste öka lika många gånger som kraften.
+$ \frac{A_2}{A_1}=\frac{8838}{687}\approx12,86
+# Cirkelns area är proportionell mot radien i kvadrat
+Radien ökar då \(\sqrt{12,86}\) gånger.
+$ r_2=1,0\cdot\sqrt{12,86}\approx3,59~cm
+
+## 6.134
+a)
+# Cirkelns area: \(A=\pi r^2\)
+Radien är 4,0 cm = 0,040 m.
+$ A=\pi\cdot0,040^2\approx0,00503~m^2
+# Kraften från en tryckskillnad: \(F=\Delta p\cdot A\)
+Tryckskillnaden är 101 kPa = 101 000 Pa.
+$ F=101 000\cdot0,00503\approx508~N
+= 508 N.
+b)
+# Mindre tryckskillnad ger mindre kraft: \(F=\Delta p\cdot A\)
+När luft läcker in ökar trycket inuti. Då minskar tryckskillnaden. Om trycken blir lika stora är kraften noll.
+
+## 6.249
+? Övertrycket verkar på den stora kolvens area. Hur stor kraft ger det?
+# Cirkelns area: \(A=\pi r^2\)
+Radien är 6,5 cm = 0,065 m.
+$ A=\pi\cdot0,065^2\approx0,01327~m^2
+# Kraften från övertrycket: \(F=\Delta p\cdot A\)
+Övertrycket är 850 kPa = 850 000 Pa.
+$ F=850 000\cdot0,01327\approx11 280~N
+# Tyngdkraft: \(F_g=mg\), lös ut \(m\)
+$ m=\frac{11 280}{9,82}\approx1150~kg
+= 1 150 kg.
+
+## 6.173
+? Hur stor är tryckskillnaden mellan insidan och utsidan? Vilken kraft ger den på hålets area?
+# Cirkelns area: \(A=\pi r^2\)
+Radien är 1,5 mm = 0,0015 m.
+$ A=\pi\cdot0,0015^2\approx7,07\cdot10^{-6}~m^2
+# Kraften från en tryckskillnad: \(F=\Delta p\cdot A\)
+Tryckskillnaden är 200 − 101 = 99 kPa = 99 000 Pa.
+$ F=99 000\cdot7,07\cdot10^{-6}\approx0,700~N
+# Tyngdkraft: \(F_g=mg\), lös ut \(m\)
+$ m=\frac{0,700}{9,82}\approx0,0713~kg
+0,0713 kg = 71,3 g.
+
+## 6.250
+# Cirkelns area: \(A=\pi r^2\)
+Radien är 1,5 cm = 0,015 m.
+$ A=\pi\cdot0,015^2\approx7,07\cdot10^{-4}~m^2
+# Kraften från en tryckskillnad: \(F=\Delta p\cdot A\)
+Övertrycket är tryckskillnaden mellan sidorna, 250 kPa = 250 000 Pa.
+$ F=250 000\cdot7,07\cdot10^{-4}\approx177~N
+= 177 N.
+
+## 6.291
+? Multiplicera tryckskillnaden med arean.
+# Kraften från en tryckskillnad: \(F=\Delta p\cdot A\)
+$ F=60 000\cdot0,0020=120~N
+
+## 6.296
+? Hur stor är skillnaden mellan trycken på plattans två sidor?
+# Kraften från en tryckskillnad: \(F=\Delta p\cdot A\)
+Tryckskillnaden är 180 − 120 = 60 kPa = 60 000 Pa. Arean är 50 cm² = 0,0050 m².
+$ F=60 000\cdot0,0050=300~N
+
+## 6.293
+? Hur mycket högre är trycket inuti än utanför?
+# Övertryck: \(\Delta p=p_\text{inuti}-p_\text{utanför}\)
+$ \Delta p=140-100=40~kPa
+
+## 6.294
+? Trycket inuti är 35 kPa högre än lufttrycket.
+# Övertryck: \(\Delta p=p_\text{inuti}-p_\text{utanför}\), lös ut \(p_\text{inuti}\)
+$ p=101+35=136~kPa
+
+## 6.353
+# Tryck: \(p=\dfrac{F}{A}\)
+Nämnaren blir dubbelt så stor, men kraften är oförändrad. Då blir trycket hälften så stort.
+= Trycket halveras.
+
+## 6.367
+? Hur många gånger större är den stora kolvens area?
+?a Hur stor är bilens tyngdkraft? Hur många gånger större är den stora kolvens area?
+?b Lika stor volym vätska flyttas vid båda kolvarna. Vilken kolv måste då röra sig längst?
+a)
+# Tyngdkraft: \(F_g=mg\)
+$ F_g=1200\cdot9,82=11 784~N
+# Samma tryck i hela vätskan: \(\dfrac{F_1}{A_1}=\dfrac{F_2}{A_2}\), lös ut \(F_1\)
+Cirkelns area är proportionell mot diametern i kvadrat.
+$ \frac{A_2}{A_1}=\left(\frac{12}{2,0}\right)^2=36
+$ F_1=\frac{11 784}{36}\approx327~N
+b)
+# Samma volym vätska flyttas: \(A_1s_1=A_2s_2\), lös ut \(s_1\)
+Den stora arean är \(\left(\dfrac{12}{2,0}\right)^2=36\) gånger så stor. Den lilla kolven måste därför röra sig 36 gånger så långt.
+$ s_1=36\cdot0,15=5,4~m
+= 5,4 m.
+
+## 6.368
+? Tryckskillnaden mellan utsidan och insidan håller fast sugkoppen. Hur stor kraft ger den?
+?a Hur stor kraft ger tryckskillnaden på cirkelns area? Den kraften ska bära lasten.
+?b Hur stor är tryckskillnaden nu?
+a)
+# Cirkelns area: \(A=\pi r^2\)
+Radien är 3,0 cm = 0,030 m.
+$ A=\pi\cdot0,030^2\approx0,002827~m^2
+# Kraften från en tryckskillnad: \(F=\Delta p\cdot A\)
+Inuti är trycket noll. Tryckskillnaden är 101,3 kPa = 101 300 Pa.
+$ F=101 300\cdot0,002827\approx286~N
+# Tyngdkraft: \(F_g=mg\), lös ut \(m\)
+$ m=\frac{286}{9,82}\approx29,1~kg
+Med oavrundade värden blir massan 29,2 kg.
+= 29,2 kg.
+b)
+# Cirkelns area: \(A=\pi r^2\)
+Radien är 3,0 cm = 0,030 m.
+$ A=\pi\cdot0,030^2\approx0,002827~m^2
+# Kraften från en tryckskillnad: \(F=\Delta p\cdot A\)
+Tryckskillnaden är 101,3 − 30,0 = 71,3 kPa = 71 300 Pa.
+$ F=71 300\cdot0,002827\approx201,6~N
+# Tyngdkraft: \(F_g=mg\), lös ut \(m\)
+$ m=\frac{201,6}{9,82}\approx20,5~kg
+= 20,5 kg.
+
+## 6.419
+? Trycket är kraften delad med arean. Skriv arean i kvadratmeter.
+?a Skriv arean i kvadratmeter. Hur många kvadratcentimeter går det på 1 m²?
+?b Hur stor kraft trycker personen med mot golvet?
+?c Hur stor är personens tyngdkraft? Skriv arean i kvadratmeter.
+?d Hur stor är personens tyngdkraft? Skriv arean i kvadratmeter.
+a)
+# Tryck: \(p=\dfrac{F}{A}\)
+Arean är 2,0 cm² = 0,00020 m².
+$ p=\frac{400}{0,00020}=2,0\cdot10^{6}~Pa
+= 2,0 · 10⁶ Pa.
+b)
+# Tyngdkraft: \(F_g=mg\)
+$ F_g=90\cdot9,82=883,8~N
+# Tryck: \(p=\dfrac{F}{A}\)
+$ p=\frac{883,8}{0,020}\approx4,42\cdot10^{4}~Pa
+= 4,42 · 10⁴ Pa.
+c)
+# Tyngdkraft: \(F_g=mg\)
+$ F_g=56\cdot9,82\approx549,9~N
+# Tryck: \(p=\dfrac{F}{A}\)
+Arean är 0,45 cm² = 0,000045 m².
+$ p=\frac{549,9}{0,000045}\approx1,22\cdot10^{7}~Pa
+= 1,22 · 10⁷ Pa.
+d)
+# Tyngdkraft: \(F_g=mg\)
+$ F_g=56\cdot9,82\approx549,9~N
+# Tryck: \(p=\dfrac{F}{A}\)
+Arean är 16 cm² = 0,0016 m².
+$ p=\frac{549,9}{0,0016}\approx3,44\cdot10^{5}~Pa
+= 3,44 · 10⁵ Pa.
+
+## 6.420
+? Hur får du radien ur cirkelns omkrets?
+# Cirkelns omkrets: \(O=2\pi r\), lös ut \(r\)
+$ r=\frac{1,4}{2\pi}\approx0,223~m
+# Cirkelns area: \(A=\pi r^2\)
+Det är fyra fötter.
+$ A=4\cdot\pi\cdot0,223^2\approx0,624~m^2
+# Tryck: \(p=\dfrac{F}{A}\)
+Massan är 5,0 ton = 5000 kg. Tyngdkraften är 5000 · 9,82 = 49 100 N.
+$ p=\frac{49 100}{0,624}\approx7,87\cdot10^{4}~Pa
+= 7,87 · 10⁴ Pa.
+
+## 6.421
+? Kraften är lika stor i båda ändar. Vad är det som skiljer?
+?a Hur stor är cirkelns area? Skriv radien i meter.
+?b Hur stor är cirkelns area? Skriv radien i meter.
+a)
+# Cirkelns area: \(A=\pi r^2\)
+Radien är 4,0 mm = 0,0040 m.
+$ A=\pi\cdot0,0040^2\approx5,03\cdot10^{-5}~m^2
+# Tryck: \(p=\dfrac{F}{A}\)
+Kraften är 20 N.
+$ p=\frac{20}{5,03\cdot10^{-5}}\approx3,98\cdot10^{5}~Pa
+= 3,98 · 10⁵ Pa.
+b)
+# Cirkelns area: \(A=\pi r^2\)
+Radien är 0,30 mm = 0,00030 m.
+$ A=\pi\cdot0,00030^2\approx2,83\cdot10^{-7}~m^2
+# Tryck: \(p=\dfrac{F}{A}\)
+Kraften är 20 N.
+$ p=\frac{20}{2,83\cdot10^{-7}}\approx7,07\cdot10^{7}~Pa
+= 7,07 · 10⁷ Pa.
+
+## 6.422
+? Hur räknar du ut en kraft när du vet trycket och arean?
+?a Hur räknar du ut en kraft när du vet trycket och arean?
+?b Skriv kraften i newton. Vilket samband finns mellan massa och tyngdkraft?
+a)
+# Tryck: \(p=\dfrac{F}{A}\), lös ut \(F\)
+Arean är 2,5 · 1,2 = 3,0 m² och lufttrycket 101,3 kPa = 101 300 Pa.
+$ F=pA=101 300\cdot3,0\approx3,04\cdot10^{5}~N
+= 3,04 · 10⁵ N.
+b)
+# Tyngdkraft: \(F_g=mg\), lös ut \(m\)
+Kraften är 0,30 MN = 300 000 N.
+$ m=\frac{300 000}{9,82}\approx30 500~kg
+= 30 500 kg.
+
+## 6.423
+? Hur räknar du ut kraften när du vet tryckskillnaden och arean?
+?a Övertrycket är tryckskillnaden. Skriv arean i kvadratmeter.
+?b Hur stor kraft ger övertrycket på de fyra kontaktytorna? Den kraften bär bilen.
+a)
+# Kraften från en tryckskillnad: \(F=\Delta p\cdot A\)
+Övertrycket är 200 kPa = 200 000 Pa. Arean är 2,0 mm² = \(2,0\cdot10^{-6}\) m².
+$ F=200 000\cdot2,0\cdot10^{-6}=0,40~N
+= 0,40 N.
+b)
+# Kraften från en tryckskillnad: \(F=\Delta p\cdot A\)
+Fyra däck har tillsammans arean 4 · 140 = 560 cm² = 0,0560 m².
+$ F=200 000\cdot0,0560=11 200~N
+# Tyngdkraft: \(F_g=mg\), lös ut \(m\)
+$ m=\frac{11 200}{9,82}\approx1140~kg
+= 1 140 kg.
+
+## 6.424
+? Hur stor är tryckskillnaden mellan de två sidorna?
+?a Inuti lådan är trycket noll. Hur stor är då tryckskillnaden?
+?b Hur stor är tryckskillnaden när trycket inuti är 5,0 % lägre?
+a)
+# Kraften från en tryckskillnad: \(F=\Delta p\cdot A\)
+Tryckskillnaden är 101,3 kPa = 101 300 Pa. Lockets area är 0,40 · 0,30 = 0,12 m².
+$ F=101 300\cdot0,12\approx1,22\cdot10^{4}~N
+= 1,22 · 10⁴ N.
+b)
+# Tryckskillnaden
+Den är 5,0 % av lufttrycket utanför.
+$ \Delta p=0,050\cdot101 300=5065~Pa
+# Kraften från en tryckskillnad: \(F=\Delta p\cdot A\)
+Dörrens area är 0,55 · 1,75 = 0,9625 m².
+$ F=5065\cdot0,9625\approx4,88\cdot10^{3}~N
+= 4,88 · 10³ N.
+
+## 6.425
+? Trycken är lika stora. Hur många gånger större är arean under kvinnans stol?
+# Samma tryck: \(\dfrac{m_1g}{A_1}=\dfrac{m_2g}{A_2}\)
+Tyngdaccelerationen \(g\) kan förkortas bort. Massorna har därför samma förhållande som areorna.
+# Jämför areorna med \(A=\pi r^2\)
+Barnets stol har tre ben med radien 1,0 cm. Kvinnans stol har fyra ben med radien 2,0 cm.
+$ \frac{A_2}{A_1}=\frac{4\cdot\pi\cdot2,0^2}{3\cdot\pi\cdot1,0^2}=\frac{16}{3}
+# Kvinnans massa
+$ m_2=10\cdot\frac{16}{3}\approx53,3~kg
+
+## 6.426
+? Vilken sida ska blocket stå på för att trycket ska bli så litet som möjligt?
+# Densitet: \(\rho=\dfrac{m}{V}\), lös ut \(m\)
+Volymen är 0,030 · 0,040 · 0,050 = \(6,0\cdot10^{-5}\) m³.
+$ m=\rho V=7870\cdot6,0\cdot10^{-5}\approx0,472~kg
+# Tyngdkraft: \(F_g=mg\)
+$ F_g=0,472\cdot9,82\approx4,64~N
+# Tryck: \(p=\dfrac{F}{A}\)
+Trycket blir minst på den största sidan. Den har arean 0,040 · 0,050 = 0,0020 m².
+$ p=\frac{4,64}{0,0020}=2320~Pa
+= 2 320 Pa.
+
+## 6.427
+? Hur stor är kontaktytan? Skriv radien i meter och kraften i newton.
+# Cirkelns area: \(A=\pi r^2\)
+Radien är 0,10 mm = 0,00010 m.
+$ A=\pi\cdot0,00010^2\approx3,14\cdot10^{-8}~m^2
+# Tryck: \(p=\dfrac{F}{A}\)
+Kraften är 20 mN = 0,020 N.
+$ p=\frac{0,020}{3,14\cdot10^{-8}}\approx637 000~Pa
+
+## 6.428
+? Hur stor är skillnaden mellan trycket inuti och utanför?
+# Kraften från en tryckskillnad: \(F=\Delta p\cdot A\)
+Tryckskillnaden är 180 − 101 = 79 kPa = 79 000 Pa. Arean är 4,1 cm² = 0,00041 m².
+$ F=79 000\cdot0,00041\approx32,4~N
+= 32,4 N.
+
+## 6.429
+? Hur stor kraft behövs för att trycket ska bli 101,3 kPa? Hur många klossar ger den kraften?
+# Tryck: \(p=\dfrac{F}{A}\), lös ut \(F\)
+Arean är 0,20 · 0,10 = 0,020 m² och trycket 101,3 kPa = 101 300 Pa.
+$ F=pA=101 300\cdot0,020=2026~N
+# Antalet klossar
+Varje kloss ger 169 N.
+$ \frac{2026}{169}\approx11,99
+Med 11 klossar blir trycket för litet. Därför avrundas antalet uppåt.
+
+## 6.430
+? Trycket är kraften delad med arean. Hur stor area bär upp skidåkaren?
+?a Hur stor är den sammanlagda arean av båda skidorna?
+?b Hur stor är arean av en skida?
+?c Vilken kraft trycker skidorna mot backen när den lutar?
+a)
+# Tyngdkraft: \(F_g=mg\)
+$ F_g=85\cdot9,82=834,7~N
+# Tryck: \(p=\dfrac{F}{A}\)
+Två skidor har arean 2 · 0,055 · 2,15 = 0,2365 m².
+$ p=\frac{834,7}{0,2365}\approx3530~Pa
+= 3 530 Pa.
+b)
+# Tyngdkraft: \(F_g=mg\)
+$ F_g=85\cdot9,82=834,7~N
+# Tryck: \(p=\dfrac{F}{A}\)
+En skida har arean 0,055 · 2,15 = 0,11825 m².
+$ p=\frac{834,7}{0,11825}\approx7060~Pa
+= 7 060 Pa.
+c)
+# Normalkraft i en backe: \(F_N=mg\cos\alpha\)
+Bara den del av tyngdkraften som är vinkelrät mot backen trycker mot den.
+$ F_N=85\cdot9,82\cdot\cos25^\circ\approx756,5~N
+# Tryck: \(p=\dfrac{F}{A}\)
+Två skidor har arean 0,2365 m².
+$ p=\frac{756,5}{0,2365}\approx3200~Pa
+= 3 200 Pa.
+
+## 6.431
+? Skriv blockets massa med hjälp av densiteten, arean och höjden. Vad händer med arean i trycket?
+# Trycket under ett block: \(p=\dfrac{mg}{A}=\rho gh\)
+Massan är \(m=\rho V=\rho Ah\). Arean \(A\) förkortas därför bort.
+# Lös ut \(h\)
+Trycket är 8,50 kPa = 8500 Pa.
+$ h=\frac{p}{\rho g}=\frac{8500}{8960\cdot9,82}\approx0,0966~m
+0,0966 m = 9,66 cm.
+
+## 6.432
+? Hur stor är skillnaden mellan trycken på takets två sidor?
+# Kraften från en tryckskillnad: \(F=\Delta p\cdot A\)
+Tryckskillnaden är 101,3 − 98,60 = 2,70 kPa = 2700 Pa. Takets area är 9,1 · 7,6 = 69,16 m².
+$ F=2700\cdot69,16\approx187 000~N
+= 187 000 N.
+
+## 6.433
+? Kolven är stilla. Vilka två krafter är då lika stora?
+# Cirkelns area: \(A=\pi r^2\)
+Radien är 2,4 cm = 0,024 m.
+$ A=\pi\cdot0,024^2\approx0,00181~m^2
+# Kraften från en tryckskillnad: \(F=\Delta p\cdot A\)
+Under kolven är trycket noll. Tryckskillnaden är 101,3 kPa = 101 300 Pa.
+$ F=101 300\cdot0,00181\approx183~N
+# Hookes lag: \(F=k\cdot\Delta l\), lös ut \(\Delta l\)
+Kolven är stilla, så fjäderkraften är lika stor som tryckkraften.
+$ \Delta l=\frac{183}{3600}\approx0,0508~m
+= 0,051 m.
+
+## 6.434
+? Hur stor måste kraften från golvet vara när hissen accelererar uppåt?
+# Newtons andra lag: \(F_N-mg=ma\), lös ut \(F_N\)
+Hissen accelererar uppåt. Då är normalkraften större än tyngdkraften.
+$ F_N=m(g+a)=16\cdot(9,82+1,5)\approx181~N
+# Tryck: \(p=\dfrac{F}{A}\)
+Arean är 0,50 · 0,15 = 0,075 m².
+$ p=\frac{181}{0,075}\approx2410~Pa
+= 2 410 Pa.
+
+## 6.435
+? Hur stor är rummets sammanlagda area? Det har två av varje yta.
+# Rummets sammanlagda area
+Golvet är 5,50 · 4,25 = 23,375 m². Väggarna är 5,50 · 2,40 = 13,2 m² och 4,25 · 2,40 = 10,2 m². Det finns två av varje yta.
+$ A=2\cdot(23,375+13,2+10,2)=93,55~m^2
+# Tryck: \(p=\dfrac{F}{A}\), lös ut \(F\)
+Lufttrycket är 101,3 kPa = 101 300 Pa.
+$ F=pA=101 300\cdot93,55\approx9,48\cdot10^{6}~N
+Krafterna är riktade åt olika håll. Summan är därför inte en resulterande kraft.
+= 9,48 · 10⁶ N.
+
+## 6.447
+?a Trycket kommer både från skivans tyngd och från oljans djup.
+? Trycket kommer både från skivans tyngd och från oljans djup.
+a)
+# Trycket från skivan: \(p=\dfrac{F}{A}\)
+Radien är 0,150 m, så arean är \(\pi\cdot0,150^2\approx0,0707\) m².
+$ p_1=\frac{45,0}{0,0707}\approx636~Pa
+# Vätsketryck: \(p=\rho gh\)
+Djupet är 75,0 cm = 0,750 m.
+$ p_2=850\cdot9,82\cdot0,750\approx6260~Pa
+# Lägg ihop trycken
+$ p=636+6260\approx6900~Pa
+= 6,90 · 10³ Pa.
+b)
+# En tryckökning blir lika stor i hela vätskan: \(\Delta p=\dfrac{F}{A}\)
+Vikten ger kraften 0,800 · 9,82 = 7,856 N. Kolvens radie är 0,150 m, så arean är \(\pi\cdot0,150^2\approx0,0707\) m².
+$ \Delta p=\frac{7,856}{0,0707}\approx111~Pa
+Vätskans höjd ändras inte. Därför ändras inte trycket från djupet.
+= 111 Pa.
+
+## 6.448
+? Tryckökningen är lika stor i hela vätskan. Vad betyder det för krafterna på de två kolvarna?
+?a Hur stor är bilens tyngdkraft? Skriv den lilla arean i kvadratmeter.
+?b Lika stor volym vätska flyttas vid båda kolvarna.
+?c Hur många gånger större är den stora arean? Jämför radierna i kvadrat.
+?d Hur många gånger större måste kraften bli?
+a)
+# Samma tryck i hela vätskan: \(\dfrac{F_1}{A_1}=\dfrac{F_2}{A_2}\), lös ut \(F_1\)
+Bilens tyngdkraft är 1200 · 9,82 = 11 784 N. Den lilla arean är 0,250 dm² = 0,00250 m².
+$ F_1=11 784\cdot\frac{0,00250}{1,00}\approx29,5~N
+b)
+# Samma volym vätska flyttas: \(A_1s_1=A_2s_2\), lös ut \(s_1\)
+Den lilla arean är 0,250 dm² = 0,00250 m². Höjningen är 10 mm = 0,010 m.
+$ s_1=\frac{1,00\cdot0,010}{0,00250}=4,0~m
+= 4,0 m.
+c)
+# Samma tryck i hela vätskan: \(\dfrac{F_1}{A_1}=\dfrac{F_2}{A_2}\), lös ut \(F_1\)
+Bilens tyngdkraft är 1200 · 9,82 = 11 784 N. Cirkelns area är proportionell mot radien i kvadrat. Radierna är 7,70 mm och 125 mm.
+$ F_1=11 784\cdot\left(\frac{7,70}{125}\right)^2\approx44,7~N
+d)
+# Samma tryck i hela vätskan: \(\dfrac{A_2}{A_1}=\dfrac{F_2}{F_1}\)
+Bilens tyngdkraft är 1520 · 9,82 ≈ 14 930 N.
+$ \frac{A_2}{A_1}=\frac{14 930}{125}\approx119
+
+## 6.449
+? Skriv areaförhållandet med hjälp av r. Hur många gånger större ska kraften bli?
+# Tyngdkraft: \(F_g=mg\)
+$ F_g=120\cdot9,82=1178,4~N
+# Samma tryck i hela vätskan: \(\dfrac{A_2}{A_1}=\dfrac{F_2}{F_1}\)
+Cirkelns area är proportionell mot radien i kvadrat.
+$ \left(\frac{r+2}{r}\right)^2=\frac{1178,4}{100}=11,784
+# Dra roten ur båda led
+Radierna är positiva, så bara den positiva roten gäller.
+$ \frac{r+2}{r}=\sqrt{11,784}\approx3,433
+# Lös ut \(r\)
+$ r+2=3,433r
+$ 2=2,433r
+$ r=\frac{2}{2,433}\approx0,822~cm
+
+## 6.450
+? Hur många gånger större är en bromskolvs area än den lilla kolvens?
+# Samma tryck i hela vätskan: \(\dfrac{F_1}{A_1}=\dfrac{F_2}{A_2}\)
+Cirkelns area är proportionell mot radien i kvadrat. Radierna är 9,50 mm och 19 mm.
+$ \frac{A_2}{A_1}=\left(\frac{19}{9,50}\right)^2=4
+Kraften på varje bromskolv blir då fyra gånger så stor.
+$ F_2=4\cdot9,00=36,0~N
+# Två bromskolvar
+$ F=2\cdot36,0=72,0~N
+
+## 6.451
+? Stenens tyngdkraft ger en tryckökning. Hur stor extra kraft ger den på den lilla kolven?
+# Tyngdkraft: \(F_g=mg\)
+$ F_g=40,0\cdot9,82=392,8~N
+# Samma tryckökning i hela vätskan: \(\dfrac{F_1}{A_1}=\dfrac{F_2}{A_2}\), lös ut \(F_1\)
+$ F_1=392,8\cdot\frac{15}{65}\approx90,6~N
+# Hookes lag: \(F=k\cdot\Delta l\), lös ut \(\Delta l\)
+Fjäderkraften ökar lika mycket som kraften på den lilla kolven.
+$ \Delta l=\frac{90,6}{1600}\approx0,0566~m
+= 0,0567 m.
+
+## 6.549
+? Kraften är lika stor. I vilket läge är kontaktytan minst?
+# Tryck: \(p=\dfrac{F}{A}\)
+Kraften är lika stor i båda lägena. I B är arean mindre, så trycket blir större.
+
+## 6.550
+? Dela kraften med arean.
+# Tryck: \(p=\dfrac{F}{A}\)
+$ p=\frac{12}{0,04}=300~Pa
+
+## 6.551
+? Både kraften och arean gäller båda fötterna tillsammans.
+# Tryck: \(p=\dfrac{F}{A}\)
+Kraften och arean gäller båda fötterna tillsammans.
+$ p=\frac{600}{0,12}=5000~Pa
+= 5 000 Pa.
+
+## 6.552
+? Kraften är densamma. Hur många gånger mindre är arean utan snösko?
+# Tryck: \(p=\dfrac{F}{A}\)
+Kraften är densamma. Utan snösko är arean en femtedel så stor, så trycket blir fem gånger så stort.
+$ \frac{p_\text{utan}}{p_\text{med}}=\frac{1000}{200}=5
+
+## 6.553
+? Hur stor kraft trycker mot golvet i A, och hur stor är den i B?
+# Tryck: \(p=\dfrac{F}{A}\)
+Två klossar ger dubbelt så stor kraft mot golvet. Arean är lika stor, så trycket blir dubbelt så stort.
+
+## 6.554
+? Skriv trycket i pascal. Hur räknar du ut kraften när du vet trycket och arean?
+# Tryck: \(p=\dfrac{F}{A}\), lös ut \(F\)
+Trycket är 10 kPa = 10 000 Pa.
+$ F=pA=10 000\cdot0,03=300~N
+
+## 6.555
+? Lös ut arean ur sambandet för tryck.
+# Tryck: \(p=\dfrac{F}{A}\), lös ut \(A\)
+$ A=\frac{F}{p}=\frac{100}{500}=0,20~m^2
+
+## 6.556
+# Tryck: \(p=\dfrac{F}{A}\)
+$ \Delta p=\frac{20}{0,01}=2000~Pa
+# Kraften från en tryckökning: \(F=\Delta p\cdot A\)
+Tryckökningen är lika stor under den stora kolven.
+$ F=2000\cdot0,10=200~N

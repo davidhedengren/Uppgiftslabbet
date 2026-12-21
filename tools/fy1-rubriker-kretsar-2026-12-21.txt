@@ -405,11 +405,12 @@ $ l=\sqrt{\frac{RV}{\rho}}=\sqrt{\frac{1,00\cdot1,116\cdot10^{-7}}{1,7\cdot10^{-
 b)
 # Trådens volym: \(V=Al\), lös ut \(A\)
 Volymen är \(1,116\cdot10^{-7}\) m³ och längden 2,56 m enligt a).
-$ A=\frac{1,116\cdot10^{-7}}{2,56}\approx4,36\cdot10^{-8}~m^2
+$ A=\frac{1,1161\cdot10^{-7}}{2,5623}\approx4,356\cdot10^{-8}~m^2
 # Cirkelns area: \(A=\pi r^2\), lös ut \(r\)
-$ r=\sqrt{\frac{4,36\cdot10^{-8}}{\pi}}\approx1,178\cdot10^{-4}~m
-Radien är 0,1178 mm. Diametern är dubbelt så stor.
-$ 2\cdot0,1178\approx0,236~mm
+$ r=\sqrt{\frac{4,356\cdot10^{-8}}{\pi}}\approx1,177\cdot10^{-4}~m
+Radien är 0,1177 mm. Diametern är dubbelt så stor.
+$ 2\cdot0,1177\approx0,235~mm
+= 0,235 mm.
 
 ## 8.425
 # Cirkelns area: \(A=\pi r^2\)

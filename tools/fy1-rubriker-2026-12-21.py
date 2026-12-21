@@ -37,6 +37,7 @@ def tex(t):
         e = m.group(1).replace('·', r'\cdot ')
         return r'\ \mathrm{' + e + '}'
     t = t.replace('\u00b5', '\u03bc')  # KaTeX kan inte mikrotecknet, bara grekiskt my
+    t = t.replace('~°C', r'\ ^\circ\mathrm C').replace('~J/(kg·K)', r'\ \mathrm{J/(kg\cdot K)}').replace('~kJ/(kg·K)', r'\ \mathrm{kJ/(kg\cdot K)}')
     t = re.sub(r'~([A-Za-zΩμ°/·^0-9]+)', enhet, t)
     t = re.sub(r'(?<=\d),(?=\d)', '{,}', t)
     return re.sub(r'(?<=\d) (?=\d{3}(?!\d))', r'\\,', t)
