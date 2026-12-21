@@ -621,4 +621,30 @@ Kontroller:
 - Validatorn gav inga nya fynd.
 - Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
 
-Nästa: `ekvationssystem_tre_obekanta` 1.969–1.982 och 1.1182–1.1190.
+Nästa: `ekvationssystem_tre_obekanta` 1.969–1.982 och 1.1182–1.1190, se nedan.
+
+## `ekvationssystem_tre_obekanta`, andra delen: 1.969–1.982 och 1.1182–1.1190
+
+Byggskript: `tools/bygg-fas5-ma2-tre-obekanta-b-2026-12-21.py`. Alla 23 uppgifter är omskrivna, och svaren är
+desamma.
+
+- Mallrubrikerna (”Lös ekvationerna en i taget, börja med den som bara har en obekant”, ”Sätt in värdet i en av
+  ekvationerna”, ”Substitutionsmetoden: …”) är ersatta av rubriker som säger vilken ekvation som används och vad den
+  ger. ⇒-kedjorna är uppdelade på en rad per beräkning.
+- 1.972 sa ”båda ekvationerna” om tre ekvationer. Nu kontrolleras de en i taget, och flervalets kommentar till ”Nej”
+  visar de tre insättningarna i stället för ”Räkna igen”.
+- 1.973 har rubriker för stegen och säger varför en ekvation som inte stämmer räcker.
+- 1.978 visar med ett exempel varför två ekvationer inte räcker för tre obekanta.
+- 1.980, 1.1186, 1.1188 och 1.1190 börjar med vad variablerna står för.
+- Ledtrådarna skriver variablerna som matematik (\(b=8\), \(x\)). Ledtråden i 1.980 talade om \(z\) och \(x\) som
+  inte finns i uppgiften och frågar nu om antalet äpplen och päron.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (23 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Området `ekvationssystem_tre_obekanta` är klart: 51 uppgifter, alla omskrivna.
+
+Nästa: `ekvationssystem_tillampningar`.

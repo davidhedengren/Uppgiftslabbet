@@ -469,3 +469,20 @@ test('tre obekanta (1.32–1.345): rubriker som säger vilka ekvationer som komb
   assert.equal(id('1.345').rättSvar, 682);
   assert.equal(id('1.321').rättSvar, 60);
 });
+
+test('tre obekanta (1.969–1.1190): inga mallrubriker, inga ⇒-kedjor, variablerna som matematik i ledtrådarna', () => {
+  const ids = [];
+  for (let n = 969; n <= 982; n++) ids.push(`1.${n}`);
+  for (let n = 1182; n <= 1190; n++) ids.push(`1.${n}`);
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'ekvationssystem_tre_obekanta', x);
+    granskat(q);
+    assert.match(q.s, /facit-rubrik/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\qquad|\\quad|börja med den som bara har en obekant|Sätt in värdet i en av ekvationerna|Substitutionsmetoden: sätt in|i båda ekvationerna|facit-rubrik">Kontroll<\/p>/, x);
+    assert.doesNotMatch(q.ledtrad, /(?<![\wåäöÅÄÖ\\(])[xyzab] = /, x);
+  }
+  assert.deepEqual(id('1.1187').rättSvar, [2, -1, 3]);
+  assert.deepEqual(id('1.1190').rättSvar, [10, 7, 7]);
+  assert.deepEqual(id('1.980').rättSvar, [3, 3, 4]);
+});
