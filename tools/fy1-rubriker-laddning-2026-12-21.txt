@@ -1,0 +1,372 @@
+## 8.9
+? Vilken laddning har en elektron? Tänk på tecknet.
+# Laddning och antal elementarladdningar: \(Q=ne\)
+Varje extra elektron har laddningen \(-1,602\cdot10^{-19}\) C.
+$ Q=3,0\cdot10^{13}\cdot(-1,602\cdot10^{-19})\approx-4,8\cdot10^{-6}~C
+\(-4,8\cdot10^{-6}\) C = −4,8 µC.
+
+## 8.295
+# Elektroner har negativ laddning
+Föremålet har fått fler elektroner än protoner. Laddningen är negativ.
+
+## 8.296
+# Elektroner har negativ laddning
+Föremålet har fått färre elektroner än protoner. Laddningen är positiv.
+
+## 8.297
+? Hur stor laddning saknas för varje elektron som har lämnat föremålet?
+# Laddning och antal elementarladdningar: \(Q=ne\), lös ut \(n\)
+Laddningen är positiv, så elektroner saknas. 3,2 nC är \(3,2\cdot10^{-9}\) C.
+$ n=\frac{3,2\cdot10^{-9}}{1,602\cdot10^{-19}}\approx2,0\cdot10^{10}
+= 2,0 · 10¹⁰ elektroner.
+
+## 8.298
+? Vilken laddning har en elektron? Tänk på tecknet.
+# Laddning och antal elementarladdningar: \(Q=ne\)
+Varje extra elektron har laddningen \(-1,602\cdot10^{-19}\) C.
+$ Q=1,0\cdot10^{10}\cdot(-1,602\cdot10^{-19})\approx-1,6\cdot10^{-9}~C
+\(-1,6\cdot10^{-9}\) C = −1,6 nC.
+
+## 8.25
+? Hur stor laddning har varje extra elektron?
+?a Skriv laddningen i coulomb och dela med en elektrons laddning.
+a)
+# Laddning och antal elementarladdningar: \(Q=ne\), lös ut \(n\)
+8,0 nC är \(8,0\cdot10^{-9}\) C.
+$ n=\frac{8,0\cdot10^{-9}}{1,602\cdot10^{-19}}\approx5,0\cdot10^{10}
+= 5,0 · 10¹⁰ elektroner.
+b)
+# Elektroner flyttas vid gnidning
+När ballongen gnids mot håret går elektroner över från håret till ballongen. Laddning flyttas men skapas inte.
+
+## 8.299
+# Den totala laddningen bevaras: \(Q_1+Q_2=0\)
+Föremålen var oladdade från början. Summan ska fortfarande vara noll.
+$ Q_2=0-5=-5~nC
+
+## 8.300
+# Laddningar med samma tecken stöter bort varandra
+Båda kulorna är positiva. De påverkas av lika stora krafter åt motsatta håll, bort från varandra.
+
+## 8.301
+# Laddningar med olika tecken dras mot varandra
+Kulorna påverkas av lika stora krafter åt motsatta håll, mot varandra.
+
+## 8.35
+? Hur stor laddning har varje extra elektron? Tänk på tecknet.
+?a Hur stor laddning har varje extra elektron? Tänk på tecknet.
+?b Skriv laddningen i coulomb och dela med en elektrons laddning.
+a)
+# Laddning och antal elementarladdningar: \(Q=ne\)
+Varje extra elektron har laddningen \(-1,602\cdot10^{-19}\) C.
+$ Q=12 000\cdot(-1,602\cdot10^{-19})\approx-1,92\cdot10^{-15}~C
+= −1,92 · 10⁻¹⁵ C.
+b)
+# Laddning och antal elementarladdningar: \(Q=ne\), lös ut \(n\)
+2,5 nC är \(2,5\cdot10^{-9}\) C.
+$ n=\frac{2,5\cdot10^{-9}}{1,602\cdot10^{-19}}\approx1,56\cdot10^{10}
+= 1,56 · 10¹⁰ elektroner.
+
+## 8.56
+a)
+# Atomens tre partiklar
+Protoner och neutroner finns i kärnan. Elektronerna finns runt kärnan. Protonens laddning är \(+e\), elektronens är \(-e\) och neutronen är oladdad.
+b)
+# Räkna laddningarna: \(Q=(N_p-N_e)\cdot e\)
+Antalet protoner \(N_p\) är lika stort som antalet elektroner \(N_e\). Skillnaden är noll, så laddningen är noll.
+
+## 8.67
+?b Räkna den sammanlagda laddningen före och efter kontakten.
+?c Vilka tecken har kulornas laddningar efter kontakten?
+a)
+# Lika metallkulor delar lika: \(Q=\dfrac{Q_1+Q_2}{2}\)
+$ Q=\frac{12+(-4,0)}{2}=4,0~μC
+= +4,0 µC.
+b)
+# Den totala laddningen bevaras
+Före kontakten är summan 12 + (−4,0) = 8,0 µC. Efter kontakten är den 4,0 + 4,0 = 8,0 µC. Elektroner har bara flyttats från den ena kulan till den andra.
+c)
+# Laddningar med samma tecken stöter bort varandra
+Efter kontakten är båda kulorna positivt laddade.
+
+## 8.73
+d a c
+? Elektroner kan röra sig i metallen. Åt vilket håll påverkas de av den negativa staven?
+a)
+# Influens
+Den negativa staven stöter bort elektroner från kulan ner till bladen. Bladen blir negativt laddade.
+# Laddningar med samma tecken stöter bort varandra
+Därför spretar bladen isär.
+b)
+# Elektroner har negativ laddning
+Bladen har fått extra elektroner från kulan och är negativa. Kulan har för få elektroner och är positiv. Elektroskopet är fortfarande oladdat som helhet.
+c)
+# Influensen upphör
+Staven har aldrig rört elektroskopet, så ingen laddning har förts över. När staven är borta fördelas elektronerna jämnt igen.
+
+## 8.120
+a)
+# Laddningar med samma tecken stöter bort varandra
+Elektronerna i metallen kan röra sig fritt. Den negativa staven stöter bort dem till den bortre sidan. Detta kallas influens.
+b)
+# Influensen upphör
+Inga elektroner har lämnat eller kommit till blocket. När staven är borta fördelas de jämnt igen.
+c)
+# Plast är en isolator
+I plast kan elektronerna inte röra sig fritt genom hela föremålet. De kan bara förskjutas lite inom varje molekyl. Det kallas polarisering.
+
+## 8.122
+? Vilka partiklar kan röra sig i en metall? Hur påverkas de av staven?
+?a Laddningarna flyttas inne i klotet utan att staven rör det. Vad kallas det?
+a)
+# Influens
+Elektronerna i metallen flyttas av staven utan att den rör klotet. Klotets sammanlagda laddning är fortfarande noll.
+b)
+# Laddningar med olika tecken dras mot varandra
+Elektronerna är negativa och kan röra sig fritt i metallen. De dras mot den positiva staven. Protonerna sitter fast i atomkärnorna.
+c)
+# Influensen upphör
+Inga elektroner har lämnat eller kommit till klotet. När staven är borta fördelas de jämnt igen.
+
+## 8.171
+? Skriv laddningen i coulomb och dela med en elektrons laddning.
+# Laddning och antal elementarladdningar: \(Q=ne\), lös ut \(n\)
+3,2 nC är \(3,2\cdot10^{-9}\) C.
+$ n=\frac{3,2\cdot10^{-9}}{1,602\cdot10^{-19}}\approx2,0\cdot10^{10}
+= 2,0 · 10¹⁰ elektroner.
+
+## 8.172
+? Hur stor negativ laddning behövs för att ta ut den positiva?
+# Laddning och antal elementarladdningar: \(Q=ne\), lös ut \(n\)
+Elektronerna ska tillsammans ha laddningen −4,8 nC. 4,8 nC är \(4,8\cdot10^{-9}\) C.
+$ n=\frac{4,8\cdot10^{-9}}{1,602\cdot10^{-19}}\approx3,0\cdot10^{10}
+= 3,0 · 10¹⁰ elektroner.
+
+## 8.173
+? Vilken laddning har en elektron? Tänk på tecknet.
+# Laddning och antal elementarladdningar: \(Q=ne\)
+Varje extra elektron har laddningen \(-1,602\cdot10^{-19}\) C.
+$ Q=5,0\cdot10^{12}\cdot(-1,602\cdot10^{-19})=-8,01\cdot10^{-7}~C
+\(-8,01\cdot10^{-7}\) C = −801 nC.
+= −801 nC.
+
+## 8.174
+? Vilken laddning har en elektron? Tänk på tecknet.
+# Laddning och antal elementarladdningar: \(Q=ne\)
+Varje extra elektron har laddningen \(-1,602\cdot10^{-19}\) C.
+$ Q=2,5\cdot10^{8}\cdot(-1,602\cdot10^{-19})\approx-4,0\cdot10^{-11}~C
+\(-4,0\cdot10^{-11}\) C = −40 pC.
+= −40 pC.
+
+## 8.181
+? Skriv laddningen i coulomb och dela med en elektrons laddning.
+# Laddning och antal elementarladdningar: \(Q=ne\), lös ut \(n\)
+Det positiva föremålet har lämnat ifrån sig elektroner. 6,4 nC är \(6,4\cdot10^{-9}\) C.
+$ n=\frac{6,4\cdot10^{-9}}{1,602\cdot10^{-19}}\approx4,0\cdot10^{10}
+= 4,0 · 10¹⁰ elektroner.
+
+## 8.182
+# Laddningen är proportionell mot antalet extra elektroner: \(Q=ne\)
+Hälften av elektronerna är kvar.
+$ Q=\frac{-1,28}{2}=-0,64~μC
+
+## 8.371
+# Laddningar med samma tecken stöter bort varandra
+Båda ballongerna är negativt laddade.
+
+## 8.372
+# Elektroner flyttas vid gnidning
+Kammen blir negativ, så den har fått elektroner. De kommer från håret, som blir positivt. Protonerna sitter fast i atomkärnorna.
+
+## 8.373
+# Laddning och antal elementarladdningar: \(Q=ne\), lös ut \(n\)
+$ n=\frac{3,2\cdot10^{-19}}{1,602\cdot10^{-19}}\approx2
+Laddningen är positiv, så elektroner saknas.
+
+## 8.374
+# Laddning och antal elementarladdningar: \(Q=ne\), där \(n\) är ett heltal
+$ n=\frac{2,4\cdot10^{-19}}{1,602\cdot10^{-19}}\approx1,5
+Ett föremål kan inte ha en halv elektron för mycket eller för lite. Värdet kan därför inte stämma exakt.
+
+## 8.375
+# Laddning och antal elementarladdningar: \(Q=ne\)
+Varje extra elektron har laddningen \(-1,602\cdot10^{-19}\) C.
+$ Q=2,5\cdot10^{10}\cdot(-1,602\cdot10^{-19})\approx-4,0\cdot10^{-9}~C
+\(-4,0\cdot10^{-9}\) C = −4,0 nC.
+
+## 8.376
+# Elektroner flyttas vid gnidning
+Föremålet blir positivt när det förlorar elektroner till duken. Protonerna sitter fast i atomkärnorna.
+
+## 8.391
+?a Skriv laddningen i coulomb och dela med en elektrons laddning.
+a)
+# Laddning och antal elementarladdningar: \(Q=ne\), lös ut \(n\)
+4,8 nC är \(4,8\cdot10^{-9}\) C.
+$ n=\frac{4,8\cdot10^{-9}}{1,602\cdot10^{-19}}\approx3,0\cdot10^{10}
+= 3,0 · 10¹⁰ elektroner.
+b)
+# Lika metallkulor delar lika: \(Q=\dfrac{Q_1+Q_2}{2}\)
+$ Q=\frac{-4,8+0}{2}=-2,4~nC
+# Laddning och antal elementarladdningar: \(Q=ne\), lös ut \(n\)
+Den andra kulan har fått 2,4 nC negativ laddning. 2,4 nC är \(2,4\cdot10^{-9}\) C.
+$ n=\frac{2,4\cdot10^{-9}}{1,602\cdot10^{-19}}\approx1,5\cdot10^{10}
+= 1,5 · 10¹⁰ elektroner.
+
+## 8.394
+? Dela laddningens storlek med en elektrons laddning.
+# Laddning och antal elementarladdningar: \(Q=ne\), lös ut \(n\)
+$ n=\frac{1,0}{1,602\cdot10^{-19}}\approx6,24\cdot10^{18}
+= 6,24 · 10¹⁸ elektroner.
+
+## 8.475
+? Hur mycket ändras laddningen från början till slut?
+# Laddningens ändring
+$ \Delta Q=3,0-(-2,0)=5,0~μC
+# Laddning och antal elementarladdningar: \(Q=ne\), lös ut \(n\)
+5,0 µC är \(5,0\cdot10^{-6}\) C.
+$ n=\frac{5,0\cdot10^{-6}}{1,602\cdot10^{-19}}\approx3,1\cdot10^{13}
+= 3,1 · 10¹³ elektroner.
+
+## 8.476
+# Lika metallklot delar lika: \(Q=\dfrac{Q_1+Q_2+Q_3+Q_4}{4}\)
+$ Q=\frac{1,6+6,2-4,8-9,4}{4}=-1,6~μC
+# Laddning och antal elementarladdningar: \(Q=ne\), lös ut \(n\)
+1,6 µC är \(1,6\cdot10^{-6}\) C. Laddningen är negativ, så det finns extra elektroner.
+$ n=\frac{1,6\cdot10^{-6}}{1,602\cdot10^{-19}}\approx1,0\cdot10^{13}
+= 1,0 · 10¹³ elektroner.
+
+## 8.495
+# Räkna laddningarna: \(Q=(N_p-N_e)\cdot e\)
+$ Q=(11-10)\cdot e=+e
+
+## 8.496
+# Räkna laddningarna: \(Q=(N_p-N_e)\cdot e\)
+Jonen är oladdad när den har lika många elektroner som protoner, alltså 8.
+$ 10-8=2
+
+## 8.497
+# Räkna laddningarna: \(Q=(N_p-N_e)\cdot e\)
+Antalet protoner är lika stort som antalet elektroner, så laddningen är noll. Neutronerna är oladdade och påverkar inte.
+
+## 8.498
+# Elektroner har negativ laddning
+Kulan är negativ, så den har extra elektroner. De stöter bort varandra och går genom tråden till jorden tills kulan är oladdad.
+
+## 8.499
+# Lika metallkulor delar lika: \(Q=\dfrac{Q_1+Q_2}{2}\)
+$ Q=\frac{8,0+0}{2}=4,0~nC
+
+## 8.500
+# Den totala laddningen bevaras: \(Q_1+Q_2\) är lika före och efter
+Före:
+$ 6,0+(-2,0)=4,0~nC
+Efter:
+$ Q_2=4,0-1,0=3,0~nC
+
+## 8.501
+# Laddningar med olika tecken dras mot varandra
+Kraften på A ska peka åt höger, mot B. Kraften på B ska peka åt vänster, mot A.
+
+## 8.502
+# Den sammanlagda laddningen: \(Q=Q_1+Q_2+Q_3\)
+$ Q=3+(-5)+2=0~nC
+Summan är noll, men varje droppe har fortfarande sin egen laddning.
+
+## 8.503
+# Laddningar med samma tecken stöter bort varandra
+Elektronerna i metallen kan röra sig fritt. Den negativa staven stöter bort dem till den bortre sidan. Kulans sammanlagda laddning är fortfarande noll. Detta kallas influens.
+
+## 8.504
+# Polarisering
+En laddad stav förskjuter laddningarna lite i det oladdade papperet. Laddningen med motsatt tecken hamnar närmast staven.
+# Kraften är störst på nära håll
+Den närmaste laddningen dras starkare mot staven än den bortre stöts bort. Papperet dras därför till staven, vilket tecken staven än har.
+
+## 8.505
+# Influens medan kulorna rör varandra
+Den negativa staven stöter bort elektroner från A till B. A får för få elektroner och B får för många.
+# Kulorna skiljs åt
+Elektronerna kan inte gå tillbaka när kulorna är isär. Laddningarna är kvar när staven tas bort.
+
+## 8.506
+# Influens medan kulan är jordad
+Den negativa staven stöter bort elektroner från kulan genom tråden till jorden.
+# Tråden tas bort först
+Elektronerna kan inte komma tillbaka. Kulan har för få elektroner och är positiv även när staven är borta.
+
+## 8.518
+# Lika metallkulor delar lika: \(Q=\dfrac{Q_1+Q_2}{2}\)
+A och B rör vid varandra:
+$ \frac{12+(-4)}{2}=4~nC
+B och C rör vid varandra:
+$ \frac{4+0}{2}=2~nC
+C och A rör vid varandra:
+$ \frac{2+4}{2}=3~nC
+# Kontroll: den totala laddningen bevaras
+Från början är summan 12 + (−4) + 0 = 8 nC. Till sist är den 3 + 2 + 3 = 8 nC.
+= A har 3 nC, B har 2 nC och C har 3 nC.
+
+## 8.521
+# Influens medan kulan är jordad
+Den negativa staven stöter bort elektroner från kulan till jorden.
+# Försök A: jordledningen tas bort först
+Elektronerna kan inte komma tillbaka. Kulan har för få elektroner och är positiv.
+# Försök B: staven tas bort först
+Kulan är fortfarande jordad, så elektronerna kan återvända från jorden. Kulan blir oladdad innan ledningen tas bort.
+
+## 8.522
+# Influens i lådan
+Den positiva kulan drar elektroner till lådans insida, som får laddningen −6,0 nC. Utsidan får för få elektroner, +6,0 nC. Lådan är fortfarande oladdad som helhet.
+# Lådan jordas
+Elektroner från jorden går till utsidan tills den är oladdad. Insidan har kvar −6,0 nC, eftersom kulan håller elektronerna där.
+# Jordledningen tas bort, sedan kulan
+Lådan kan inte längre ge eller få elektroner. Den behåller därför −6,0 nC. När kulan tas bort ändras lådans laddningsfördelning, men inte dess nettoladdning.
+
+## 8.649
+# Den totala laddningen bevaras: \(Q_A+Q_B\) är lika före och efter
+Efteråt har kulorna tillsammans 5,0 + 5,0 = 10,0 nC.
+$ Q_A+(-2,0)=10,0
+$ Q_A=10,0+2,0=12,0~nC
+= +12 nC.
+
+## 8.650
+a)
+# Laddning och antal elementarladdningar: \(Q=ne\), lös ut \(n\)
+4,8 nC är \(4,8\cdot10^{-9}\) C.
+$ n=\frac{4,8\cdot10^{-9}}{1,602\cdot10^{-19}}\approx3,0\cdot10^{10}
+= 3,0 · 10¹⁰ elektroner.
+b)
+# Massan: \(m=n\cdot m_e\)
+En elektron har massan \(9,11\cdot10^{-31}\) kg.
+$ m=3,0\cdot10^{10}\cdot9,11\cdot10^{-31}\approx2,7\cdot10^{-20}~kg
+Ökningen är alldeles för liten för att märkas på en våg.
+= 2,7 · 10⁻²⁰ kg.
+
+## 8.651
+# Den totala laddningen bevaras: \(Q_A+Q_B=0\)
+A och B var oladdade från början. När A har −7,0 nC har B +7,0 nC.
+# Lika metallkulor delar lika: \(Q=\dfrac{Q_B+Q_C}{2}\)
+$ Q=\frac{7,0+0}{2}=3,5~nC
+
+## 8.652
+# Laddningar med olika tecken dras mot varandra
+Den positiva staven drar elektroner från bladen upp till knappen.
+# Bladen blir mindre laddade
+Bladen har färre extra elektroner och stöter bort varandra svagare än förut. Därför går de ihop.
+
+## 8.653
+# Lika metallkulor delar lika: \(Q=\dfrac{Q_A+Q_B}{2}\)
+$ Q=\frac{8,0+(-2,0)}{2}=3,0~nC
+# Laddningens ändring hos B
+$ \Delta Q=3,0-(-2,0)=5,0~nC
+# Laddning och antal elementarladdningar: \(Q=ne\), lös ut \(n\)
+5,0 nC är \(5,0\cdot10^{-9}\) C.
+$ n=\frac{5,0\cdot10^{-9}}{1,602\cdot10^{-19}}\approx3,1\cdot10^{10}
+= 3,1 · 10¹⁰ elektroner.
+
+## 8.654
+# Laddningar med samma tecken stöter bort varandra
+B och C stöter bort varandra. C är negativ, så B är också negativ.
+# A dras mot B
+Det händer om A är positiv. Det händer också om A är oladdad, eftersom en laddad kula förskjuter laddningarna i en oladdad kula och drar den till sig.

@@ -12,7 +12,7 @@ const filer = fs.readdirSync(__dirname).filter((f) => /^fy1-rubriker-.*-2026-12-
 const ids = filer.flatMap((f) => [...fs.readFileSync(path.join(__dirname, f), 'utf8').matchAll(/^## (\S+)/gm)].map((m) => m[1]));
 const kort = ids.map((id) => c.window.BANK.find((q) => q.id === id));
 
-test('varje steg har en rubrik, och varje kort har minst en formel i en rubrik', () => {
+test('varje steg har en rubrik, och varje kort med räkning har minst en formel i en rubrik', () => {
   assert.ok(filer.length >= 1);
   const fel = [];
   for (const q of kort) {
@@ -23,7 +23,7 @@ test('varje steg har en rubrik, och varje kort har minst en formel i en rubrik',
       if (/\\\[[^\]]*\d,\d/.test(s)) fel.push(q.id + ' decimalkomma utan klamrar');
     }
     const utanFormel = /\\\(/.test([...q.s.matchAll(/facit-rubrik">(.*?)<\/p>/g)].map((m) => m[1]).join(' '));
-    if (!utanFormel) fel.push(q.id + ' ingen formel i rubrik');
+    if (!utanFormel && /facit-matte/.test(q.s)) fel.push(q.id + ' ingen formel i rubrik');
   }
   assert.deepEqual(fel, []);
 });

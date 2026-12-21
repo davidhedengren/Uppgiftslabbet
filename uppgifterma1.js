@@ -24541,7 +24541,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>I en låda finns 8 röda och 12 blå kulor. Hur stor andel av kulorna är röda?</p>",
     "kgInstruktion": "Svara med ett bråk i enklaste form.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Totalt finns \\(8+12=20\\) kulor.</p></li><li><div class=\"facit-berakning\"><p>Den röda andelen är</p><div class=\"facit-matte\">\\[\\frac{8}{20}=\\frac25.\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac25\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det hela är alla kulor</p><div class=\"facit-matte\">\\[8+12=20\\]</div></li><li><p class=\"facit-rubrik\">Andelen röda är delen genom det hela</p><div class=\"facit-matte\">\\[\\frac{8}{20}=\\frac25\\]</div><p>Förkorta med 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac25\\)</p></div>",
     "familj": "Andel i procent",
     "geogebra": false,
     "miniräknare": false,
@@ -24560,7 +24560,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Andel som del av helhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.760",
@@ -24604,7 +24605,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>18 elever motsvarar 30 % av en grupp. Hur många elever finns i hela gruppen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt hela gruppen vara \\(x\\).</p></li><li><div class=\"facit-matte\">\\[0{,}30x=18\\Rightarrow x=\\frac{18}{0{,}30}=60.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 elever.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">10 % av gruppen är en tredjedel av 30 %</p><div class=\"facit-matte\">\\[18\\div3=6\\ \\text{elever}\\]</div></li><li><p class=\"facit-rubrik\">Hela gruppen är 100 %, alltså tio gånger så många</p><div class=\"facit-matte\">\\[10\\cdot6=60\\]</div></li><li><p class=\"facit-rubrik\">Det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><div class=\"facit-matte\">\\[\\frac{18}{0{,}30}=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 elever.</p></div>",
     "familj": "Beräkningar när procentsatsen är känd",
     "geogebra": false,
     "miniräknare": true,
@@ -24622,7 +24623,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Beräkna det hela när delen och andelen är kända"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.762",
@@ -24634,8 +24636,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>I klass A klarade 21 av 28 elever ett test. I klass B klarade 24 av 32 elever testet. Vilken klass hade störst andel godkända?</p><p>Svara A, B eller lika.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andel: \\(\\frac{\\text{delen}}{\\text{det hela}}\\)</p><div class=\"facit-matte\">\\[\\text{A: }\\frac{21}{28}=0{,}75,\\qquad\\text{B: }\\frac{24}{32}=0{,}75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> lika</p></div>",
+    "t": "<p>I klass A klarade 21 av 28 elever ett test. I klass B klarade 24 av 32 elever testet. Vilken klass hade störst andel godkända?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen godkända i klass A</p><div class=\"facit-matte\">\\[\\frac{21}{28}=\\frac34=0{,}75\\]</div></li><li><p class=\"facit-rubrik\">Andelen godkända i klass B</p><div class=\"facit-matte\">\\[\\frac{24}{32}=\\frac34=0{,}75\\]</div></li><li><p class=\"facit-rubrik\">Andelarna är lika</p><p>Båda bråken förkortas till tre fjärdedelar, fast antalen är olika.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Andelarna är lika stora, 75 % i båda klasserna.</p></div>",
     "familj": "Jämföra och omvandla andelar",
     "geogebra": false,
     "miniräknare": false,
@@ -24654,7 +24656,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Jämföra andelar"
-    ]
+    ],
+    "kgInstruktion": "Svara A, B eller lika.",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.763",
@@ -24667,7 +24671,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En förening har 360 medlemmar. \\(\\frac{5}{12}\\) är ungdomar. Av ungdomarna spelar 40 % fotboll. Hur många av föreningens medlemmar är ungdomar som spelar fotboll?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Först bestäms antalet ungdomar:</p><div class=\"facit-matte\">\\[360\\cdot\\frac{5}{12}=150.\\]</div></li><li><p>40 % av 150 är</p></li><li><div class=\"facit-matte\">\\[0{,}40\\cdot150=60.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 medlemmar.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet ungdomar: \\(\\frac5{12}\\) av 360</p><div class=\"facit-matte\">\\[360\\div12=30\\]</div><div class=\"facit-matte\">\\[5\\cdot30=150\\]</div></li><li><p class=\"facit-rubrik\">40 % av ungdomarna, inte av alla medlemmar</p><div class=\"facit-matte\">\\[0{,}40\\cdot150=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 medlemmar.</p></div>",
     "familj": "Beräkningar när procentsatsen är känd",
     "geogebra": false,
     "miniräknare": true,
@@ -24685,7 +24689,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Andelar i flera steg"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.764",
@@ -24730,7 +24735,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Förhållandet mellan röda och gröna pärlor är 3:5. Det finns 15 röda pärlor. Hur många gröna pärlor finns det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>3 delar motsvarar 15 pärlor, alltså är en del</p><div class=\"facit-matte\">\\[15/3=5.\\]</div></div></li><li><div class=\"facit-berakning\"><p>Gröna pärlor:</p><div class=\"facit-matte\">\\[5\\cdot5=25.\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De röda är 3 delar, så en del är 5 pärlor</p><div class=\"facit-matte\">\\[15\\div3=5\\]</div></li><li><p class=\"facit-rubrik\">De gröna är 5 delar</p><div class=\"facit-matte\">\\[5\\cdot5=25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 gröna pärlor.</p></div>",
     "familj": "Tolka och skala förhållanden",
     "geogebra": false,
     "miniräknare": false,
@@ -24748,7 +24753,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Tolka och förenkla förhållanden"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.766",
@@ -24761,7 +24767,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>84 kr ska delas mellan två personer i förhållandet 3:4. Hur många kronor får den som får den större delen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Totalt är det \\(3+4=7\\) delar.</p></li><li><p>En del är \\(84/7=12\\) kr.</p></li><li><p>Den större delen är \\(4\\cdot12=48\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48 kr.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet 3:4 har 7 delar</p><div class=\"facit-matte\">\\[3+4=7\\]</div></li><li><p class=\"facit-rubrik\">En del av 84 kr</p><div class=\"facit-matte\">\\[84\\div7=12\\,\\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">Den större delen är 4 delar</p><div class=\"facit-matte\">\\[4\\cdot12=48\\,\\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48 kr</p></div>",
     "familj": "Dela i ett givet förhållande",
     "geogebra": false,
     "miniräknare": true,
@@ -24772,7 +24778,7 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Räkna först hur många delar förhållandet består av sammanlagt.</p>",
+    "ledtrad": "<p>Hur många lika stora delar ska 84 kr delas i?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -24780,7 +24786,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Dela en mängd i ett givet förhållande"
     ],
-      "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.767",
@@ -24793,7 +24800,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En rektangels längd och bredd är i förhållandet 5:3. Bredden är 12 cm. Hur lång är rektangeln?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Tre delar motsvarar 12 cm, så en del är \\(12/3=4\\) cm.</p></li><li><p>Längden är fem delar: \\(5\\cdot4=20\\) cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 cm.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bredden är 3 delar, så en del är 4 cm</p><div class=\"facit-matte\">\\[12\\div3=4\\,\\text{cm}\\]</div></li><li><p class=\"facit-rubrik\">Längden är 5 delar</p><div class=\"facit-matte\">\\[5\\cdot4=20\\,\\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 cm</p></div>",
     "familj": "Dela i ett givet förhållande",
     "geogebra": false,
     "miniräknare": true,
@@ -24812,7 +24819,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Dela en mängd i ett givet förhållande"
     ],
-      "svarEnhet": "cm"
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.768",
@@ -24825,7 +24833,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Blandning A har förhållandet koncentrat : vatten = 2:7. Blandning B har förhållandet 3:11. Vilken blandning innehåller störst andel koncentrat?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv koncentratets andel av varje blandning</p><div class=\"facit-matte\">\\[A:\\ \\frac2{2+7}=\\frac29,\\qquad B:\\ \\frac3{3+11}=\\frac3{14}.\\]</div></li><li><p class=\"facit-rubrik\">Jämför exakt med gemensam nämnare</p><div class=\"facit-matte\">\\[\\frac29=\\frac{28}{126},\\qquad\\frac3{14}=\\frac{27}{126}.\\]</div><p>28 delar av 126 är mer än 27 delar av 126. Det behövs ingen miniräknare eller avrundning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Blandning A.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv koncentratets andel av varje blandning</p><div class=\"facit-matte\">\\[A:\\ \\frac2{2+7}=\\frac29\\]</div><div class=\"facit-matte\">\\[B:\\ \\frac3{3+11}=\\frac3{14}\\]</div></li><li><p class=\"facit-rubrik\">Jämför exakt med gemensam nämnare</p><div class=\"facit-matte\">\\[\\frac29=\\frac{28}{126}\\]</div><div class=\"facit-matte\">\\[\\frac3{14}=\\frac{27}{126}\\]</div><p>28 delar av 126 är mer än 27 delar av 126. Det behövs ingen miniräknare eller avrundning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Blandning A.</p></div>",
     "familj": "Tolka och skala förhållanden",
     "geogebra": false,
     "miniräknare": true,
@@ -24844,7 +24852,18 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Jämföra förhållanden"
     ],
-    "alternativ": [{"txt": "Blandning A", "ratt": true}, {"txt": "Blandning B", "ratt": false, "kommentar": "A har andelen 2/9 ≈ 22 %, och B har andelen 3/14 ≈ 21 %."}]
+    "alternativ": [
+      {
+        "txt": "Blandning A",
+        "ratt": true
+      },
+      {
+        "txt": "Blandning B",
+        "ratt": false,
+        "kommentar": "A har andelen 2/9 ≈ 22 %, och B har andelen 3/14 ≈ 21 %."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.769",
@@ -24857,7 +24876,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>I en låda är förhållandet mellan vita, svarta och grå kulor 2:3:5. Det finns 18 svarta kulor. Hur många kulor finns det totalt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Tre delar motsvarar 18 kulor, alltså är en del</p><div class=\"facit-matte\">\\[18/3=6.\\]</div></div></li><li><p>Totalt finns \\(2+3+5=10\\) delar.</p></li><li><div class=\"facit-matte\">\\[10\\cdot6=60.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 kulor.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De svarta är 3 delar, så en del är 6 kulor</p><div class=\"facit-matte\">\\[18\\div3=6\\]</div></li><li><p class=\"facit-rubrik\">Förhållandet 2:3:5 har 10 delar</p><div class=\"facit-matte\">\\[2+3+5=10\\]</div></li><li><p class=\"facit-rubrik\">Alla kulor</p><div class=\"facit-matte\">\\[10\\cdot6=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 kulor.</p></div>",
     "familj": "Förhållanden i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -24872,7 +24891,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.770",
@@ -24885,7 +24905,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>3 kg äpplen kostar 72 kr. Priset är proportionellt mot massan. Vad kostar 1 kg?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna först ut värdet för en enhet</p><div class=\"facit-matte\">\\[\\frac{72}{3}=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela priset med antalet kilogram</p><div class=\"facit-matte\">\\[\\frac{72}{3}=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 kr</p></div>",
     "familj": "Direkt proportionalitet",
     "geogebra": false,
     "miniräknare": false,
@@ -24901,7 +24921,8 @@ window.BANKMA1 = [
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-      "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.771",
@@ -24914,7 +24935,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En maskin fyller 8 flaskor på 2 minuter med konstant takt. Hur många flaskor fyller den på 5 minuter?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>På en minut fylls \\(8/2=4\\) flaskor.</p></li><li><p>På 5 minuter fylls \\(4\\cdot5=20\\) flaskor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 flaskor.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flaskor per minut</p><div class=\"facit-matte\">\\[8\\div2=4\\]</div></li><li><p class=\"facit-rubrik\">Fem minuter</p><div class=\"facit-matte\">\\[5\\cdot4=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 flaskor.</p></div>",
     "familj": "Direkt proportionalitet",
     "geogebra": false,
     "miniräknare": true,
@@ -24929,7 +24950,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.772",
@@ -24974,7 +24996,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En vara kostar 37,50 kr för 1,5 kg. Priset är direkt proportionellt mot massan. Vad kostar 4,2 kg?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Priset per kilogram är</p></li><li><p>\\(37{,}50/1{,}5=25\\) kr/kg.</p></li><li><p>För 4,2 kg blir priset \\(25\\cdot4{,}2=105\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 105 kr.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset för 1 kg</p><div class=\"facit-matte\">\\[\\frac{37{,}50}{1{,}5}=25\\,\\text{kr/kg}\\]</div></li><li><p class=\"facit-rubrik\">Priset för 4,2 kg</p><div class=\"facit-matte\">\\[25\\cdot4{,}2=105\\,\\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 105 kr</p></div>",
     "familj": "Proportionalitetskonstant och samband",
     "geogebra": false,
     "miniräknare": true,
@@ -24993,7 +25015,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Proportionalitetskonstant"
     ],
-      "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.774",
@@ -25007,7 +25030,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Tabellen visar ett samband.</p><table><tr><th>x</th><td>2</td><td>5</td><td>8</td></tr><tr><th>y</th><td>7</td><td>17,5</td><td>28</td></tr></table><p>Kan tabellens värden beskrivas med ett proportionellt samband \\(y=kx\\)? Motivera ditt svar.</p>",
     "kgInstruktion": "Börja svaret med ja eller nej.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kontrollera kvoten \\(y/x\\):</p><div class=\"facit-matte\">\\[7/2=3{,}5,\\]</div></li><li><p>\\(17{,}5/5=3{,}5\\) och \\(28/8=3{,}5\\).</p></li><li><p>Kvoten är konstant.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> ja.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna kvoten \\(\\frac yx\\) i varje kolumn</p><div class=\"facit-matte\">\\[\\frac72=3{,}5\\]</div><div class=\"facit-matte\">\\[\\frac{17{,}5}{5}=3{,}5\\]</div><div class=\"facit-matte\">\\[\\frac{28}{8}=3{,}5\\]</div></li><li><p class=\"facit-rubrik\">Kvoten är densamma, så \\(y=3{,}5x\\)</p><p>Alla tre värdeparen ligger på samma linje genom origo.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, kvoten \\(\\frac yx\\) är 3,5 i alla kolumner, så \\(y=3{,}5x\\).</p></div>",
     "familj": "Proportionalitetskonstant och samband",
     "geogebra": false,
     "miniräknare": true,
@@ -25026,7 +25049,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Avgöra om ett samband är proportionellt"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.775",
@@ -25038,8 +25062,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En karta har skalan 1:25 000. En vandringsled är 7,6 cm på kartan. Hur många kilometer lång är leden i verkligheten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>1 cm på kartan motsvarar 25 000 cm i verkligheten.</p></li><li><p>\\(7{,}6\\cdot25\\,000=190\\,000\\) cm.</p></li><li><div class=\"facit-matte\">\\[190\\,000\\text{ cm}=1\\,900\\text{ m}=1{,}9\\text{ km}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,9 km.</p></div>",
+    "t": "<p>En karta har skalan 1:25 000. En vandringsled är 7,6 cm på kartan. Hur många kilometer lång är leden i verkligheten?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 cm på kartan är 25 000 cm i verkligheten</p><div class=\"facit-matte\">\\[7{,}6\\cdot25\\,000=190\\,000\\,\\text{cm}\\]</div></li><li><p class=\"facit-rubrik\">Byt enhet till kilometer</p><div class=\"facit-matte\">\\[190\\,000\\,\\text{cm}=1\\,900\\,\\text{m}=1{,}9\\,\\text{km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,9 km</p></div>",
     "familj": "Proportionalitet i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -25055,7 +25079,8 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-      "svarEnhet": "km"
+    "svarEnhet": "km",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.776",
@@ -25068,7 +25093,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Skriv andelen \\(\\frac{7}{20}\\) i procent.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng eller förkorta: multiplicera eller dividera täljare och nämnare med samma tal</p><div class=\"facit-matte\">\\[\\frac{7}{20}=\\frac{35}{100}=35\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng med 5 så att nämnaren blir 100</p><div class=\"facit-matte\">\\[\\frac{7}{20}=\\frac{35}{100}=35\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35 %</p></div>",
     "familj": "Jämföra och omvandla andelar",
     "geogebra": false,
     "miniräknare": false,
@@ -25087,7 +25112,8 @@ window.BANKMA1 = [
     "svarFormat": "procent",
     "familjTidigare": [
       "Omvandla mellan bråk, decimalform och procent"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.777",
@@ -25100,7 +25126,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Skriv 0,45 som ett bråk i enklaste form.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[0{,}45=\\frac{45}{100}.\\]</div></li><li><div class=\"facit-berakning\"><p>Förkorta med 5:</p><div class=\"facit-matte\">\\[\\frac{45}{100}=\\frac9{20}.\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac9{20}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">0,45 är 45 hundradelar</p><div class=\"facit-matte\">\\[0{,}45=\\frac{45}{100}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 5</p><div class=\"facit-matte\">\\[\\frac{45}{100}=\\frac{9}{20}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac9{20}\\)</p></div>",
     "familj": "Jämföra och omvandla andelar",
     "geogebra": false,
     "miniräknare": false,
@@ -25119,7 +25145,8 @@ window.BANKMA1 = [
     "svarFormat": "bråk",
     "familjTidigare": [
       "Omvandla mellan bråk, decimalform och procent"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.778",
@@ -25164,7 +25191,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>\\(\\frac38\\) av 240 böcker är faktaböcker. Hur många faktaböcker finns det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>En åttondel av 240 är</p><div class=\"facit-matte\">\\[240/8=30.\\]</div></div></li><li><div class=\"facit-berakning\"><p>Tre åttondelar är därför</p><div class=\"facit-matte\">\\[3\\cdot30=90.\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 90 böcker.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En åttondel av 240 böcker</p><div class=\"facit-matte\">\\[240\\div8=30\\]</div></li><li><p class=\"facit-rubrik\">Tre åttondelar</p><div class=\"facit-matte\">\\[3\\cdot30=90\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 90 böcker.</p></div>",
     "familj": "Beräkningar när procentsatsen är känd",
     "geogebra": false,
     "miniräknare": false,
@@ -25182,7 +25209,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "familjTidigare": [
       "Beräkna delen när andelen är känd"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.780",
@@ -25195,7 +25223,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>42 personer motsvarar 35 % av alla deltagare. Hur många deltagare finns det totalt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>35 % motsvarar 42 personer.</p></li><li><p>Då motsvarar 5 % \\(42/7=6\\) personer och 100 % motsvarar \\(20\\cdot6=120\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120 deltagare.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">35 % är sju gånger 5 %</p><div class=\"facit-matte\">\\[42\\div7=6\\ \\text{personer är }5\\,\\%\\]</div></li><li><p class=\"facit-rubrik\">100 % är tjugo gånger 5 %</p><div class=\"facit-matte\">\\[20\\cdot6=120\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[0{,}35\\cdot120=42\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120 deltagare.</p></div>",
     "familj": "Beräkningar när procentsatsen är känd",
     "geogebra": false,
     "miniräknare": true,
@@ -25213,7 +25241,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "familjTidigare": [
       "Beräkna det hela när delen och andelen är kända"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.781",
@@ -25300,7 +25329,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>På en skola går 250 elever. 60 % av eleverna går i årskurs 1. Av eleverna i årskurs 1 spelar \\(\\frac25\\) i skolans lag. Hur många elever i årskurs 1 spelar i laget?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Först beräknas antalet i årskurs 1:</p><div class=\"facit-matte\">\\[0{,}60\\cdot250=150.\\]</div></div></li><li><div class=\"facit-berakning\"><p>Därefter tas två femtedelar:</p><div class=\"facit-matte\">\\[\\frac25\\cdot150=60.\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 elever.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elever i årskurs 1: 60 % av 250</p><div class=\"facit-matte\">\\[0{,}60\\cdot250=150\\]</div></li><li><p class=\"facit-rubrik\">Två femtedelar av eleverna i årskurs 1</p><div class=\"facit-matte\">\\[150\\div5=30\\]</div><div class=\"facit-matte\">\\[2\\cdot30=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 elever.</p></div>",
     "familj": "Beräkningar när procentsatsen är känd",
     "geogebra": false,
     "miniräknare": true,
@@ -25318,7 +25347,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "familjTidigare": [
       "Andelar i flera steg"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.784",
@@ -25331,7 +25361,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En tank är fylld till \\(\\frac35\\). När 24 liter fylls på är den fylld till \\(\\frac45\\). Hur många liter rymmer tanken när den är full?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ökningen från \\(\\frac35\\) till \\(\\frac45\\) är \\(\\frac15\\) av tanken.</p></li><li><p>Den femtedelen motsvarar 24 liter.</p></li><li><p>Hela tanken rymmer därför \\(5\\cdot24=120\\) liter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120 liter.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Påfyllningen är en femtedel av tanken</p><div class=\"facit-matte\">\\[\\frac45-\\frac35=\\frac15\\]</div></li><li><p class=\"facit-rubrik\">En femtedel är 24 liter</p><div class=\"facit-matte\">\\[5\\cdot24=120\\,\\text{liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120 liter.</p></div>",
     "familj": "Beräkningar när procentsatsen är känd",
     "geogebra": false,
     "miniräknare": true,
@@ -25351,7 +25381,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Beräkna det hela från en förändring av andelen"
     ],
-      "svarEnhet": "l"
+    "svarEnhet": "l",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.785",
@@ -25364,7 +25395,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Det finns 320 biljetter till en föreställning. På förmiddagen säljs \\(\\frac38\\) av biljetterna. På eftermiddagen säljs 40 % av de biljetter som då återstår. Hur många biljetter finns kvar efter eftermiddagen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>På förmiddagen säljs \\(\\frac38\\cdot320=120\\) biljetter.</p></li><li><div class=\"facit-berakning\"><p>Då återstår</p><div class=\"facit-matte\">\\[320-120=200.\\]</div></div></li><li><div class=\"facit-berakning\"><p>På eftermiddagen säljs</p><div class=\"facit-matte\">\\[0{,}40\\cdot200=80.\\]</div></div></li><li><div class=\"facit-berakning\"><p>Kvar blir</p><div class=\"facit-matte\">\\[200-80=120.\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120 biljetter.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sålt på förmiddagen: tre åttondelar av 320</p><div class=\"facit-matte\">\\[320\\div8=40\\]</div><div class=\"facit-matte\">\\[3\\cdot40=120\\]</div></li><li><p class=\"facit-rubrik\">Kvar efter förmiddagen</p><div class=\"facit-matte\">\\[320-120=200\\]</div></li><li><p class=\"facit-rubrik\">40 % av de 200 som är kvar säljs på eftermiddagen</p><div class=\"facit-matte\">\\[0{,}40\\cdot200=80\\]</div></li><li><p class=\"facit-rubrik\">Kvar efter eftermiddagen</p><div class=\"facit-matte\">\\[200-80=120\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120 biljetter.</p></div>",
     "familj": "Beräkningar när procentsatsen är känd",
     "geogebra": false,
     "miniräknare": true,
@@ -25383,7 +25414,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "familjTidigare": [
       "Andelar i flera steg"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.786",
@@ -25396,7 +25428,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Figuren visar gröna och blå markeringar. Skriv förhållandet gröna : blå i enklaste form.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 110\" width=\"430\" height=\"110\" role=\"img\" aria-label=\"Åtta gröna och tolv blå markeringar\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"108\" rx=\"12\" fill=\"#fff\" stroke=\"#E4E3E6\"/><g transform=\"translate(35,28)\"><circle cx=\"18\" cy=\"18\" r=\"11\" fill=\"#79B892\" stroke=\"#375566\" stroke-width=\"1.2\"/><circle cx=\"54\" cy=\"18\" r=\"11\" fill=\"#79B892\" stroke=\"#375566\" stroke-width=\"1.2\"/><circle cx=\"90\" cy=\"18\" r=\"11\" fill=\"#79B892\" stroke=\"#375566\" stroke-width=\"1.2\"/><circle cx=\"126\" cy=\"18\" r=\"11\" fill=\"#79B892\" stroke=\"#375566\" stroke-width=\"1.2\"/><circle cx=\"162\" cy=\"18\" r=\"11\" fill=\"#79B892\" stroke=\"#375566\" stroke-width=\"1.2\"/><circle cx=\"198\" cy=\"18\" r=\"11\" fill=\"#79B892\" stroke=\"#375566\" stroke-width=\"1.2\"/><circle cx=\"234\" cy=\"18\" r=\"11\" fill=\"#79B892\" stroke=\"#375566\" stroke-width=\"1.2\"/><circle cx=\"270\" cy=\"18\" r=\"11\" fill=\"#79B892\" stroke=\"#375566\" stroke-width=\"1.2\"/><circle cx=\"306\" cy=\"18\" r=\"11\" fill=\"#78abd8\" stroke=\"#375566\" stroke-width=\"1.2\"/><circle cx=\"342\" cy=\"18\" r=\"11\" fill=\"#78abd8\" stroke=\"#375566\" stroke-width=\"1.2\"/><circle cx=\"18\" cy=\"54\" r=\"11\" fill=\"#78abd8\" stroke=\"#375566\" stroke-width=\"1.2\"/><circle cx=\"54\" cy=\"54\" r=\"11\" fill=\"#78abd8\" stroke=\"#375566\" stroke-width=\"1.2\"/><circle cx=\"90\" cy=\"54\" r=\"11\" fill=\"#78abd8\" stroke=\"#375566\" stroke-width=\"1.2\"/><circle cx=\"126\" cy=\"54\" r=\"11\" fill=\"#78abd8\" stroke=\"#375566\" stroke-width=\"1.2\"/><circle cx=\"162\" cy=\"54\" r=\"11\" fill=\"#78abd8\" stroke=\"#375566\" stroke-width=\"1.2\"/><circle cx=\"198\" cy=\"54\" r=\"11\" fill=\"#78abd8\" stroke=\"#375566\" stroke-width=\"1.2\"/><circle cx=\"234\" cy=\"54\" r=\"11\" fill=\"#78abd8\" stroke=\"#375566\" stroke-width=\"1.2\"/><circle cx=\"270\" cy=\"54\" r=\"11\" fill=\"#78abd8\" stroke=\"#375566\" stroke-width=\"1.2\"/><circle cx=\"306\" cy=\"54\" r=\"11\" fill=\"#78abd8\" stroke=\"#375566\" stroke-width=\"1.2\"/><circle cx=\"342\" cy=\"54\" r=\"11\" fill=\"#78abd8\" stroke=\"#375566\" stroke-width=\"1.2\"/></g></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Det finns 8 gröna och 12 blå markeringar.</p></li><li><p>Förhållandet är \\(8:12\\).</p></li><li><div class=\"facit-berakning\"><p>Dividera båda leden med 4:</p><div class=\"facit-matte\">\\[8:12=2:3.\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2:3.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna markeringarna</p><p>Det finns 8 gröna och 12 blå markeringar, alltså 8:12.</p></li><li><p class=\"facit-rubrik\">Dela båda talen med 4</p><div class=\"facit-matte\">\\[8:12=2:3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2:3</p></div>",
     "familj": "Tolka och skala förhållanden",
     "geogebra": false,
     "miniräknare": false,
@@ -25419,7 +25451,8 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Tolka och förenkla förhållanden"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.787",
@@ -25432,7 +25465,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En låda innehåller endast röda och vita kulor. Förhållandet mellan dem är 4:7. Hur stor del av alla kulor är röda? Svara som bråk i enklaste form.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Totalt finns \\(4+7=11\\) lika stora delar.</p></li><li><p>De röda kulorna motsvarar 4 av delarna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac4{11}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet 4:7 har 11 lika stora delar</p><div class=\"facit-matte\">\\[4+7=11\\]</div></li><li><p class=\"facit-rubrik\">De röda är 4 av de 11 delarna</p><div class=\"facit-matte\">\\[\\frac{4}{11}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac4{11}\\)</p></div>",
     "familj": "Dela i ett givet förhållande",
     "geogebra": false,
     "miniräknare": false,
@@ -25450,7 +25483,8 @@ window.BANKMA1 = [
     "svarFormat": "bråk",
     "familjTidigare": [
       "Andel från ett förhållande"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.788",
@@ -25498,7 +25532,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Förhållandet mellan röda och blå pärlor är 5:8. Det finns 52 pärlor totalt. Hur många är röda?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Förhållandet består av \\(5+8=13\\) delar.</p></li><li><p>En del motsvarar \\(52/13=4\\) pärlor.</p></li><li><div class=\"facit-berakning\"><p>De röda är</p><div class=\"facit-matte\">\\[5\\cdot4=20.\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 pärlor.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet 5:8 har 13 delar</p><div class=\"facit-matte\">\\[5+8=13\\]</div></li><li><p class=\"facit-rubrik\">En del av 52 pärlor</p><div class=\"facit-matte\">\\[52\\div13=4\\]</div></li><li><p class=\"facit-rubrik\">De röda är 5 delar</p><div class=\"facit-matte\">\\[5\\cdot4=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 röda pärlor.</p></div>",
     "familj": "Dela i ett givet förhållande",
     "geogebra": false,
     "miniräknare": true,
@@ -25516,7 +25550,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "familjTidigare": [
       "Dela en mängd i ett givet förhållande"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.790",
@@ -25561,7 +25596,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Tre grupper A, B och C har storlekar i förhållandet 2:3:5. Tillsammans är de 200 personer. Hur många personer finns i grupp B?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Totalt är det \\(2+3+5=10\\) delar.</p></li><li><p>En del är \\(200/10=20\\) personer.</p></li><li><div class=\"facit-berakning\"><p>Grupp B är tre delar:</p><div class=\"facit-matte\">\\[3\\cdot20=60.\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 personer.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet 2:3:5 har 10 delar</p><div class=\"facit-matte\">\\[2+3+5=10\\]</div></li><li><p class=\"facit-rubrik\">En del av 200 personer</p><div class=\"facit-matte\">\\[200\\div10=20\\]</div></li><li><p class=\"facit-rubrik\">Grupp B är 3 delar</p><div class=\"facit-matte\">\\[3\\cdot20=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 personer.</p></div>",
     "familj": "Dela i ett givet förhållande",
     "geogebra": false,
     "miniräknare": true,
@@ -25579,7 +25614,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "familjTidigare": [
       "Treledade förhållanden"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.792",
@@ -25658,7 +25694,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Tre mängder A, B och C uppfyller \\(A:B=2:3\\) och \\(B:C=4:5\\). Bestäm förhållandet A:C i enklaste form.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Gör B lika stort i båda förhållandena.</p></li><li><p>Minsta gemensamma multipel av 3 och 4 är 12.</p></li><li><p>\\(A:B=2:3=8:12\\) och \\(B:C=4:5=12:15\\).</p></li><li><div class=\"facit-berakning\"><p>Alltså är</p><div class=\"facit-matte\">\\[A:C=8:15.\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8:15.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">B ska få samma tal i båda förhållandena: 12 är minsta gemensamma multipel av 3 och 4</p><div class=\"facit-matte\">\\[A:B=2:3=8:12\\]</div><div class=\"facit-matte\">\\[B:C=4:5=12:15\\]</div></li><li><p class=\"facit-rubrik\">Läs av A och C</p><div class=\"facit-matte\">\\[A:C=8:15\\]</div><p>8 och 15 har ingen gemensam faktor, så förhållandet är i enklaste form.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8:15</p></div>",
     "familj": "Dela i ett givet förhållande",
     "geogebra": false,
     "miniräknare": false,
@@ -25681,7 +25717,8 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Kombinera förhållanden"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.795",
@@ -25694,7 +25731,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>I en grupp är förhållandet flickor : pojkar = 5:4. När 6 flickor lämnar gruppen blir det lika många flickor som pojkar. Hur många pojkar fanns det från början?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt en förhållandedel vara \\(x\\).</p></li><li><p>Från början finns \\(5x\\) flickor och \\(4x\\) pojkar.</p></li><li><p>När 6 flickor lämnar gäller \\(5x-6=4x\\), alltså \\(x=6\\).</p></li><li><div class=\"facit-berakning\"><p>Antalet pojkar är</p><div class=\"facit-matte\">\\[4\\cdot6=24.\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 pojkar.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv antalen med en förhållandedel \\(x\\)</p><p>Från början finns \\(5x\\) flickor och \\(4x\\) pojkar.</p></li><li><p class=\"facit-rubrik\">Efter att 6 flickor lämnat är antalen lika</p><div class=\"facit-matte\">\\[5x-6=4x\\]</div><div class=\"facit-matte\">\\[x=6\\]</div></li><li><p class=\"facit-rubrik\">Antalet pojkar</p><div class=\"facit-matte\">\\[4\\cdot6=24\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>30 flickor och 24 pojkar ger 30:24 = 5:4, och 30 − 6 = 24.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 pojkar.</p></div>",
     "familj": "Förhållanden i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -25710,7 +25747,8 @@ window.BANKMA1 = [
     "spel": true,
     "traningsniva": 3,
     "arbetsinsats": 3,
-    "svarFormat": "heltal"
+    "svarFormat": "heltal",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.796",
@@ -25723,7 +25761,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>5 likadana anteckningsböcker kostar 90 kr. Priset är proportionellt mot antalet. Vad kostar en anteckningsbok?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna först ut värdet för en enhet</p><div class=\"facit-matte\">\\[\\frac{90}{5}=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela priset lika på fem böcker</p><div class=\"facit-matte\">\\[\\frac{90}{5}=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 kr</p></div>",
     "familj": "Direkt proportionalitet",
     "geogebra": false,
     "miniräknare": false,
@@ -25739,7 +25777,8 @@ window.BANKMA1 = [
     "traningsniva": 1,
     "arbetsinsats": 1,
     "svarFormat": "numeriskt",
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.797",
@@ -25781,7 +25820,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>4 m av en kabel väger 1,2 kg. Massan är proportionell mot längden. Hur mycket väger 10 m av samma kabel?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Massan per meter är \\(1{,}2/4=0{,}3\\) kg.</p></li><li><p>För 10 m blir massan \\(0{,}3\\cdot10=3{,}0\\) kg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,0 kg.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan för en meter</p><div class=\"facit-matte\">\\[\\frac{1{,}2}{4}=0{,}3\\,\\text{kg}\\]</div></li><li><p class=\"facit-rubrik\">Massan för 10 meter</p><div class=\"facit-matte\">\\[10\\cdot0{,}3=3{,}0\\,\\text{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,0 kg</p></div>",
     "familj": "Direkt proportionalitet",
     "geogebra": false,
     "miniräknare": true,
@@ -25797,7 +25836,8 @@ window.BANKMA1 = [
     "traningsniva": 1,
     "arbetsinsats": 2,
     "svarFormat": "numeriskt",
-    "svarEnhet": "kg"
+    "svarEnhet": "kg",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.799",
@@ -25810,7 +25850,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Sambandet \\(y=kx\\) är proportionellt. När \\(x=7\\) är \\(y=28\\). Bestäm proportionalitetskonstanten \\(k\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>För ett proportionellt samband gäller</p><div class=\"facit-matte\">\\[k=\\frac{y}{x}.\\]</div></div></li><li><div class=\"facit-berakning\"><p>Alltså</p><div class=\"facit-matte\">\\[k=28/7=4.\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=4\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I ett proportionellt samband är \\(k=\\frac yx\\)</p><div class=\"facit-matte\">\\[k=\\frac{28}{7}=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=4\\)</p></div>",
     "familj": "Proportionalitetskonstant och samband",
     "geogebra": false,
     "miniräknare": false,
@@ -25829,7 +25869,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "familjTidigare": [
       "Proportionalitetskonstant"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.800",
@@ -25842,7 +25883,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett proportionellt samband går genom punkten \\((5,12{,}5)\\). Vilken formel beskriver sambandet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Vid proportionalitet gäller</p><div class=\"facit-matte\">\\[y=kx.\\]</div></div></li><li><div class=\"facit-berakning\"><p>Här är</p><div class=\"facit-matte\">\\[k=12{,}5/5=2{,}5.\\]</div></div></li><li><div class=\"facit-berakning\"><p>Alltså är formeln</p><div class=\"facit-matte\">\\[y=2{,}5x.\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=2{,}5x\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Proportionalitet: \\(y=kx\\), där \\(k=\\frac yx\\)</p><div class=\"facit-matte\">\\[k=\\frac{12{,}5}{5}=2{,}5\\]</div></li><li><p class=\"facit-rubrik\">Formeln</p><div class=\"facit-matte\">\\[y=2{,}5x\\]</div><p>Kontroll: \\(2{,}5\\cdot5=12{,}5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=2{,}5x\\)</p></div>",
     "familj": "Direkt proportionalitet",
     "geogebra": false,
     "miniräknare": false,
@@ -25861,7 +25902,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Skriva proportionalitetsuttryck"
     ],
-    "alternativ": [{"txt": "\\(y=12{,}5x\\)", "ratt": false, "kommentar": "Pröva x = 5: 12,5 · 5 = 62,5, inte 12,5."}, {"txt": "\\(y=5x+2{,}5\\)", "ratt": false, "kommentar": "Ett proportionellt samband har inget konstant tillägg. Grafen går genom origo."}, {"txt": "\\(y=2{,}5x\\)", "ratt": true}, {"txt": "\\(y=x+7{,}5\\)", "ratt": false, "kommentar": "Ett proportionellt samband har inget konstant tillägg. Grafen går genom origo."}]
+    "alternativ": [
+      {
+        "txt": "\\(y=12{,}5x\\)",
+        "ratt": false,
+        "kommentar": "Pröva x = 5: 12,5 · 5 = 62,5, inte 12,5."
+      },
+      {
+        "txt": "\\(y=5x+2{,}5\\)",
+        "ratt": false,
+        "kommentar": "Ett proportionellt samband har inget konstant tillägg. Grafen går genom origo."
+      },
+      {
+        "txt": "\\(y=2{,}5x\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(y=x+7{,}5\\)",
+        "ratt": false,
+        "kommentar": "Ett proportionellt samband har inget konstant tillägg. Grafen går genom origo."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.801",
@@ -25874,7 +25936,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilken tabell visar ett proportionellt samband?</p><p><strong>A</strong></p><table><tr><th>x</th><td>2</td><td>4</td><td>6</td></tr><tr><th>y</th><td>5</td><td>10</td><td>15</td></tr></table><p><strong>B</strong></p><table><tr><th>x</th><td>2</td><td>4</td><td>6</td></tr><tr><th>y</th><td>7</td><td>13</td><td>19</td></tr></table>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I tabell A är kvoten \\(y/x\\) hela tiden \\(2{,}5\\): \\(5/2=10/4=15/6\\).</p></li><li><p>I tabell B varierar kvoten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tabell A.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tabell A: kvoten \\(\\frac yx\\) är alltid 2,5</p><div class=\"facit-matte\">\\[\\frac52=\\frac{10}{4}=\\frac{15}{6}=2{,}5\\]</div></li><li><p class=\"facit-rubrik\">Tabell B: kvoten ändras</p><div class=\"facit-matte\">\\[\\frac72=3{,}5\\]</div><div class=\"facit-matte\">\\[\\frac{13}{4}=3{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tabell A</p></div>",
     "familj": "Proportionalitetskonstant och samband",
     "geogebra": false,
     "miniräknare": true,
@@ -25892,7 +25954,18 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Avgöra om ett samband är proportionellt"
     ],
-    "alternativ": [{"txt": "Tabell A", "ratt": true}, {"txt": "Tabell B", "ratt": false, "kommentar": "I tabell B är kvoten y/x inte konstant: 7/2 = 3,5 men 13/4 = 3,25."}]
+    "alternativ": [
+      {
+        "txt": "Tabell A",
+        "ratt": true
+      },
+      {
+        "txt": "Tabell B",
+        "ratt": false,
+        "kommentar": "I tabell B är kvoten y/x inte konstant: 7/2 = 3,5 men 13/4 = 3,25."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.802",
@@ -25905,7 +25978,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett recept för 6 portioner kräver 450 g ris. Mängden ris är proportionell mot antalet portioner. Hur mycket ris behövs till 14 portioner?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Per portion behövs \\(450/6=75\\) g.</p></li><li><p>Till 14 portioner behövs \\(14\\cdot75=1050\\) g.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1050 g.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ris per portion</p><div class=\"facit-matte\">\\[450\\div6=75\\,\\text{g}\\]</div></li><li><p class=\"facit-rubrik\">Ris till 14 portioner</p><div class=\"facit-matte\">\\[14\\cdot75=1\\,050\\,\\text{g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 050 g</p></div>",
     "familj": "Proportionalitet i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -25924,7 +25997,8 @@ window.BANKMA1 = [
     "svarEnhet": "g",
     "familjTidigare": [
       "Proportionalitet i vardagliga modeller"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.803",
@@ -25937,7 +26011,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Grafen visar ett proportionellt samband. Punkten \\((4,12)\\) ligger på linjen. Bestäm \\(y\\) när \\(x=7\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 285\" width=\"430\" height=\"285\" role=\"img\" aria-label=\"Koordinatsystem med en rät linje genom origo och punkten 4,12\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"283\" rx=\"12\" fill=\"#fff\" stroke=\"#E4E3E6\"/><g stroke=\"#E5E9EF\" stroke-width=\"1\"><line x1=\"55\" y1=\"30\" x2=\"55\" y2=\"250\"/><line x1=\"95\" y1=\"30\" x2=\"95\" y2=\"250\"/><line x1=\"135\" y1=\"30\" x2=\"135\" y2=\"250\"/><line x1=\"175\" y1=\"30\" x2=\"175\" y2=\"250\"/><line x1=\"215\" y1=\"30\" x2=\"215\" y2=\"250\"/><line x1=\"255\" y1=\"30\" x2=\"255\" y2=\"250\"/><line x1=\"295\" y1=\"30\" x2=\"295\" y2=\"250\"/><line x1=\"335\" y1=\"30\" x2=\"335\" y2=\"250\"/><line x1=\"375\" y1=\"30\" x2=\"375\" y2=\"250\"/><line x1=\"55\" y1=\"250.0\" x2=\"375\" y2=\"250.0\"/><line x1=\"55\" y1=\"213.3\" x2=\"375\" y2=\"213.3\"/><line x1=\"55\" y1=\"176.7\" x2=\"375\" y2=\"176.7\"/><line x1=\"55\" y1=\"140.0\" x2=\"375\" y2=\"140.0\"/><line x1=\"55\" y1=\"103.3\" x2=\"375\" y2=\"103.3\"/><line x1=\"55\" y1=\"66.7\" x2=\"375\" y2=\"66.7\"/><line x1=\"55\" y1=\"30.0\" x2=\"375\" y2=\"30.0\"/></g><g stroke=\"#2B2527\" stroke-width=\"2\"><line x1=\"55\" y1=\"250\" x2=\"390\" y2=\"250\"/><line x1=\"55\" y1=\"260\" x2=\"55\" y2=\"20\"/></g><polygon points=\"390,250 380,245 380,255\" fill=\"#2B2527\"/><polygon points=\"55,20 50,30 60,30\" fill=\"#2B2527\"/><text x=\"55\" y=\"270\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14.11\" fill=\"#2B2527\">0</text><text x=\"135\" y=\"270\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14.11\" fill=\"#2B2527\">2</text><text x=\"215\" y=\"270\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14.11\" fill=\"#2B2527\">4</text><text x=\"295\" y=\"270\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14.11\" fill=\"#2B2527\">6</text><text x=\"375\" y=\"270\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14.11\" fill=\"#2B2527\">8</text><text x=\"45\" y=\"254.0\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"14.11\" fill=\"#2B2527\">0</text><text x=\"45\" y=\"199.0\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"14.11\" fill=\"#2B2527\">6</text><text x=\"45\" y=\"144.0\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"14.11\" fill=\"#2B2527\">12</text><text x=\"45\" y=\"89.0\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"14.11\" fill=\"#2B2527\">18</text><text x=\"45\" y=\"34.0\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"14.11\" fill=\"#2B2527\">24</text><line x1=\"55\" y1=\"250\" x2=\"375\" y2=\"30\" stroke=\"#315F91\" stroke-width=\"3\"/><circle cx=\"215\" cy=\"140\" r=\"5\" fill=\"#B54B42\"/><text x=\"226\" y=\"132\" font-family=\"Arial,sans-serif\" font-size=\"15.29\" fill=\"#2B2527\">(4, 12)</text><text x=\"397\" y=\"254\" font-family=\"Arial,sans-serif\" font-size=\"15.29\" fill=\"#2B2527\">x</text><text x=\"61\" y=\"18\" font-family=\"Arial,sans-serif\" font-size=\"15.29\" fill=\"#2B2527\">y</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Proportionalitetskonstanten är</p><div class=\"facit-matte\">\\[k=12/4=3.\\]</div></div></li><li><div class=\"facit-berakning\"><p>Sambandet är alltså</p><div class=\"facit-matte\">\\[y=3x.\\]</div></div></li><li><p>När \\(x=7\\) blir \\(y=3\\cdot7=21\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Proportionalitetskonstanten ur punkten \\((4,12)\\)</p><div class=\"facit-matte\">\\[k=\\frac{12}{4}=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=7\\) i \\(y=3x\\)</p><div class=\"facit-matte\">\\[y=3\\cdot7=21\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=21\\)</p></div>",
     "familj": "Proportionalitetskonstant och samband",
     "geogebra": false,
     "miniräknare": true,
@@ -25956,7 +26030,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "familjTidigare": [
       "Proportionalitet från graf"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.804",
@@ -25969,7 +26044,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Butik A tar 72 kr för 3 kg potatis. Butik B tar 115 kr för 5 kg. I båda butikerna är priset proportionellt mot massan. Vilken butik har lägst pris per kg?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Butik A: \\(72/3=24\\) kr/kg.</p></li><li><p>Butik B: \\(115/5=23\\) kr/kg.</p></li><li><p>23 kr/kg är lägre än 24 kr/kg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Butik B.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kilopris i butik A</p><div class=\"facit-matte\">\\[72\\div3=24\\,\\text{kr/kg}\\]</div></li><li><p class=\"facit-rubrik\">Kilopris i butik B</p><div class=\"facit-matte\">\\[115\\div5=23\\,\\text{kr/kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Butik B</p></div>",
     "familj": "Proportionalitetskonstant och samband",
     "geogebra": false,
     "miniräknare": true,
@@ -25987,7 +26062,18 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Jämföra proportionalitetskonstanter"
     ],
-    "alternativ": [{"txt": "Butik A", "ratt": false, "kommentar": "A kostar 72/3 = 24 kr/kg och B kostar 115/5 = 23 kr/kg."}, {"txt": "Butik B", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Butik A",
+        "ratt": false,
+        "kommentar": "A kostar 72/3 = 24 kr/kg och B kostar 115/5 = 23 kr/kg."
+      },
+      {
+        "txt": "Butik B",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.805",
@@ -26000,7 +26086,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett foto är 18 cm brett och 12 cm högt. Det förstoras proportionellt så att bredden blir 31,5 cm. Hur högt blir det förstorade fotot?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Höjd och bredd har konstant förhållande.</p></li><li><div class=\"facit-berakning\"><p>Skalningsfaktorn är</p><div class=\"facit-matte\">\\[31{,}5/18=1{,}75.\\]</div></div></li><li><p>Höjden blir \\(12\\cdot1{,}75=21\\) cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21 cm.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skalfaktorn för bredden</p><div class=\"facit-matte\">\\[\\frac{31{,}5}{18}=1{,}75\\]</div></li><li><p class=\"facit-rubrik\">Samma skalfaktor gäller höjden</p><div class=\"facit-matte\">\\[12\\cdot1{,}75=21\\,\\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21 cm</p></div>",
     "familj": "Proportionalitet i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -26016,7 +26102,8 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "arbetsinsats": 3,
     "svarFormat": "numeriskt",
-    "svarEnhet": "cm"
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.01",
@@ -26030,7 +26117,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Bestäm värdet av \\(5x+7\\) då \\(x=4\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt variabeln med talet och räkna</p><div class=\"facit-matte\">\\[5\\cdot4+7=20+7=27\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 27</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(5x\\) betyder \\(5\\cdot x\\): sätt in \\(x=4\\)</p><div class=\"facit-matte\">\\[5\\cdot4+7\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationen före additionen</p><div class=\"facit-matte\">\\[20+7=27\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 27</p></div>",
     "ledtrad": "<p>Vilken beräkning betyder 5x när x är 4?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -26048,7 +26135,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.02",
@@ -26062,8 +26150,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>a) Förenkla \\(3(x+2)+2(x-1)\\).</p><p>b) Förenkla \\(4(x-3)-2(x+5)\\).</p><p>c) Förenkla \\(5(2x+1)+3(1-x)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[3(x+2)+2(x-1)=3x+6+2x-2=5x+4.\\]</div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[4(x-3)-2(x+5)=4x-12-2x-10=2x-22.\\]</div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[5(2x+1)+3(1-x)=10x+5+3-3x=7x+8.\\]</div></li></ol></div></div></div>",
-    "ledtrad": "<p>Arbeta med en del i taget. Kontrollera vilket uttryck och vilka variabler som används.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 3 och 2 i sina parenteser</p><div class=\"facit-matte\">\\[3(x+2)+2(x-1)\\]</div><div class=\"facit-matte\">\\[=3x+6+2x-2\\]</div></li><li><p class=\"facit-rubrik\">Samla x-termerna och talen</p><div class=\"facit-matte\">\\[3x+2x+6-2=5x+4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5x+4\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 4 och \\(-2\\): \\((-2)\\cdot5=-10\\)</p><div class=\"facit-matte\">\\[4(x-3)-2(x+5)\\]</div><div class=\"facit-matte\">\\[=4x-12-2x-10\\]</div></li><li><p class=\"facit-rubrik\">Samla: \\(4x-2x=2x\\) och \\(-12-10=-22\\)</p><div class=\"facit-matte\">\\[4x-2x-12-10=2x-22\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x-22\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 5 och 3: \\(3\\cdot(-x)=-3x\\)</p><div class=\"facit-matte\">\\[5(2x+1)+3(1-x)\\]</div><div class=\"facit-matte\">\\[=10x+5+3-3x\\]</div></li><li><p class=\"facit-rubrik\">Samla: \\(10x-3x=7x\\) och \\(5+3=8\\)</p><div class=\"facit-matte\">\\[10x-3x+5+3=7x+8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7x+8\\)</p></div></div></div></div>",
+    "ledtrad": "<p><strong>a)</strong> Multiplicera varje faktor med båda termerna i sin parentes.</p><p><strong>b)</strong> Se −2 som faktorn till hela den andra parentesen.</p><p><strong>c)</strong> Vilket tecken får x-termen när du multiplicerar 3 med −x?</p>",
     "niva": "E",
     "poang": "3/0/0",
     "familj": "Multiplicera in i en parentes",
@@ -26089,7 +26177,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Förenkla \\(3(x+2)+2(x-1)\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[3(x+2)+2(x-1)=3x+6+2x-2=5x+4.\\]</div></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 3 och 2 i sina parenteser</p><div class=\"facit-matte\">\\[3(x+2)+2(x-1)\\]</div><div class=\"facit-matte\">\\[=3x+6+2x-2\\]</div></li><li><p class=\"facit-rubrik\">Samla x-termerna och talen</p><div class=\"facit-matte\">\\[3x+2x+6-2=5x+4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5x+4\\)</p></div>",
         "ledtrad": "<p>Multiplicera varje faktor med båda termerna i sin parentes.</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -26097,7 +26185,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Förenkla \\(4(x-3)-2(x+5)\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[4(x-3)-2(x+5)=4x-12-2x-10=2x-22.\\]</div></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 4 och \\(-2\\): \\((-2)\\cdot5=-10\\)</p><div class=\"facit-matte\">\\[4(x-3)-2(x+5)\\]</div><div class=\"facit-matte\">\\[=4x-12-2x-10\\]</div></li><li><p class=\"facit-rubrik\">Samla: \\(4x-2x=2x\\) och \\(-12-10=-22\\)</p><div class=\"facit-matte\">\\[4x-2x-12-10=2x-22\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x-22\\)</p></div>",
         "ledtrad": "<p>Se −2 som faktorn till hela den andra parentesen.</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -26105,7 +26193,7 @@ window.BANKMA1 = [
       {
         "etikett": "c",
         "t": "<p>Förenkla \\(5(2x+1)+3(1-x)\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[5(2x+1)+3(1-x)=10x+5+3-3x=7x+8.\\]</div></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 5 och 3: \\(3\\cdot(-x)=-3x\\)</p><div class=\"facit-matte\">\\[5(2x+1)+3(1-x)\\]</div><div class=\"facit-matte\">\\[=10x+5+3-3x\\]</div></li><li><p class=\"facit-rubrik\">Samla: \\(10x-3x=7x\\) och \\(5+3=8\\)</p><div class=\"facit-matte\">\\[10x-3x+5+3=7x+8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7x+8\\)</p></div>",
         "ledtrad": "<p>Vilket tecken får x-termen när du multiplicerar 3 med −x?</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -26116,7 +26204,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.03",
@@ -26661,7 +26750,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 3,
     "t": "<p>En rektangel har sidorna \\(x+4\\) cm och 3 cm. En annan rektangel har sidorna \\(x\\) cm och 5 cm.</p>\n<p>För vilket positivt \\(x\\) är den andra rektangelns area exakt 8 cm² större än den första? Bestäm också de båda areorna.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Areorna är 3(x + 4) = 3x + 12 och 5x.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Villkoret ger 5x − (3x + 12) = 8, alltså</p><div class=\"facit-matte\">\\[x=10\\]</div></div></li><li><p>Areorna är 42 cm² och 50 cm²; skillnaden är 8 cm² och sidlängderna är positiva.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Areorna</p><div class=\"facit-matte\">\\[A_1=3(x+4)=3x+12\\]</div><div class=\"facit-matte\">\\[A_2=5x\\]</div></li><li><p class=\"facit-rubrik\">Den andra arean ska vara 8 cm² större</p><div class=\"facit-matte\">\\[5x-(3x+12)=8\\]</div><div class=\"facit-matte\">\\[2x-12=8\\ \\Rightarrow\\ x=10\\]</div></li><li><p class=\"facit-rubrik\">Areorna när \\(x=10\\)</p><div class=\"facit-matte\">\\[A_1=3\\cdot14=42\\,\\text{cm}^2\\]</div><div class=\"facit-matte\">\\[A_2=5\\cdot10=50\\,\\text{cm}^2\\]</div><p>Skillnaden är 8 cm².</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=10\\). Areorna är 42 cm² och 50 cm².</p></div>",
     "ledtrad": "<p>Vilket uttryck beskriver skillnaden mellan areorna?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -26697,7 +26786,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.17",
@@ -26711,8 +26801,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>a) Förenkla \\(7(x-4)\\).</p><p>b) Förenkla \\(9(x+3)\\).</p><p>c) Förenkla \\(-4(x-6)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[7(x-4)=7x-7\\cdot4=7x-28\\]</div></li><li><p class=\"facit-rubrik\">b) Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[9(x+3)=9x+9\\cdot3=9x+27\\]</div></li><li><p class=\"facit-rubrik\">c) Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[-4(x-6)=-4x+(-4)\\cdot(-6)=-4x+24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(7x-28\\) b) \\(9x+27\\) c) \\(-4x+24\\)</p></div>",
-    "ledtrad": "<p>Arbeta med en del i taget. Kontrollera vilket uttryck och vilka variabler som används.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera 7 med både \\(x\\) och \\(-4\\)</p><div class=\"facit-matte\">\\[7(x-4)=7x-7\\cdot4=7x-28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7x-28\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera 9 med både \\(x\\) och 3</p><div class=\"facit-matte\">\\[9(x+3)=9x+9\\cdot3=9x+27\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9x+27\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(-4\\) med båda termerna: minus gånger minus blir plus</p><div class=\"facit-matte\">\\[-4(x-6)=-4x+(-4)\\cdot(-6)\\]</div><div class=\"facit-matte\">\\[=-4x+24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-4x+24\\)</p></div></div></div></div>",
+    "ledtrad": "<p><strong>a)</strong> Sjuan multiplicerar både x och −4.</p><p><strong>b)</strong> Vilka två produkter får du?</p><p><strong>c)</strong> Vad blir produkten av de två negativa talen?</p>",
     "niva": "E",
     "poang": "3/0/0",
     "familj": "Multiplicera in i en parentes",
@@ -26738,29 +26828,29 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Förenkla \\(7(x-4)\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[7(x-4)=7x-7\\cdot4=7x-28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7x-28\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera 7 med både \\(x\\) och \\(-4\\)</p><div class=\"facit-matte\">\\[7(x-4)=7x-7\\cdot4=7x-28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7x-28\\)</p></div>",
         "ledtrad": "<p>Sjuan multiplicerar både x och −4.</p>",
         "niva": "E",
         "poang": "1/0/0",
-      "traningsniva": 1
+        "traningsniva": 1
       },
       {
         "etikett": "b",
         "t": "<p>Förenkla \\(9(x+3)\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[9(x+3)=9x+9\\cdot3=9x+27\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9x+27\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera 9 med både \\(x\\) och 3</p><div class=\"facit-matte\">\\[9(x+3)=9x+9\\cdot3=9x+27\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9x+27\\)</p></div>",
         "ledtrad": "<p>Vilka två produkter får du?</p>",
         "niva": "E",
         "poang": "1/0/0",
-      "traningsniva": 1
+        "traningsniva": 1
       },
       {
         "etikett": "c",
         "t": "<p>Förenkla \\(-4(x-6)\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[-4(x-6)=-4x+(-4)\\cdot(-6)=-4x+24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-4x+24\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(-4\\) med båda termerna: minus gånger minus blir plus</p><div class=\"facit-matte\">\\[-4(x-6)=-4x+(-4)\\cdot(-6)\\]</div><div class=\"facit-matte\">\\[=-4x+24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-4x+24\\)</p></div>",
         "ledtrad": "<p>Vad blir produkten av de två negativa talen?</p>",
         "niva": "E",
         "poang": "1/0/0",
-      "traningsniva": 2
+        "traningsniva": 2
       }
     ],
     "traningsniva": 2,
@@ -26768,7 +26858,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.18",
@@ -26783,7 +26874,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 3,
     "t": "<p>En rektangel har sidorna x + 5 cm och x + 2 cm, där x &gt; 0. Ur ett hörn klipps en rektangel med sidorna x + 3 cm och x cm. Sidan x + 3 ligger längs sidan x + 5. Skriv ett förenklat uttryck för återstående area i cm².</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Återstående area är \\((x+5)(x+2)-x(x+3)=x^2+7x+10-(x^2+3x)=4x+10\\) cm².</p></li><li><p>Urklippet ryms eftersom x + 3 &lt; x + 5 och x &lt; x + 2.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela rektangeln minus urklippet</p><div class=\"facit-matte\">\\[(x+5)(x+2)-x(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera ut båda produkterna</p><div class=\"facit-matte\">\\[(x+5)(x+2)=x^2+7x+10\\]</div><div class=\"facit-matte\">\\[x(x+3)=x^2+3x\\]</div></li><li><p class=\"facit-rubrik\">Dra bort: \\(x^2\\) tar ut varandra</p><div class=\"facit-matte\">\\[x^2+7x+10-x^2-3x=4x+10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4x+10\\) cm²</p></div>",
     "ledtrad": "<p>Vilken area ska dras från vilken?</p>",
     "niva": "C",
     "poang": "0/1/0",
@@ -26801,7 +26892,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.19",
@@ -26815,7 +26907,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Jamal skriver 4(x + 3) = 4x + 3. Vilken förklaring visar vad som är fel?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: Båda termerna ska multipliceras med 4, vilket ger 4x + 12. 4(x + 3) betyder fyra hela summor. Då ingår både x och 3 fyra gånger: 4x + 12.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(4(x+3)\\) är fyra hela summor</p><div class=\"facit-matte\">\\[(x+3)+(x+3)+(x+3)+(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Både x och 3 ska multipliceras med 4</p><div class=\"facit-matte\">\\[4\\cdot x+4\\cdot3=4x+12\\]</div><p>Jamal har bara multiplicerat x.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Båda termerna ska multipliceras med 4, vilket ger 4x + 12.</p></div>",
     "ledtrad": "<p>Vad skulle fyra exemplar av summan x + 3 innehålla?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -26834,7 +26926,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Parentesräkning"
     ],
-    "alternativ": [{"txt": "Båda termerna ska ökas med 4, vilket ger x + 11.", "ratt": false, "kommentar": "4 ska multipliceras, inte adderas."}, {"txt": "Bara x-termen ska multipliceras med 4, vilket ger 4x + 3.", "ratt": false, "kommentar": "Det är så Jamal har gjort, och det är fel. Båda termerna ska multipliceras med 4."}, {"txt": "Båda termerna ska multipliceras med 4, vilket ger 4x + 12.", "ratt": true}, {"txt": "Bara konstanten ska multipliceras med 4, vilket ger x + 12.", "ratt": false, "kommentar": "Båda termerna ska multipliceras med 4, även x."}]
+    "alternativ": [
+      {
+        "txt": "Båda termerna ska ökas med 4, vilket ger x + 11.",
+        "ratt": false,
+        "kommentar": "4 ska multipliceras, inte adderas."
+      },
+      {
+        "txt": "Bara x-termen ska multipliceras med 4, vilket ger 4x + 3.",
+        "ratt": false,
+        "kommentar": "Det är så Jamal har gjort, och det är fel. Båda termerna ska multipliceras med 4."
+      },
+      {
+        "txt": "Båda termerna ska multipliceras med 4, vilket ger 4x + 12.",
+        "ratt": true
+      },
+      {
+        "txt": "Bara konstanten ska multipliceras med 4, vilket ger x + 12.",
+        "ratt": false,
+        "kommentar": "Båda termerna ska multipliceras med 4, även x."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.20",
@@ -26849,8 +26962,8 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 3,
     "t": "<p>Låt \\(E(a)=2(a+3(a-2))-4(a-1)\\) och \\(F(a)=a+10\\).</p>\n<p>a) Förenkla \\(E(a)\\).<br>b) Bestäm det värde på \\(a\\) för vilket \\(E(a)=F(a)\\).<br>c) Bestäm det gemensamma värdet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E(a)=2(4a-6)-4a+4=4a-8.\\]</div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Likhet med F ger 4a − 8 = a + 10, alltså</p><div class=\"facit-matte\">\\[a=6\\]</div></div></li><li><p>Båda uttrycken får då värdet 16.</p></li></ol></div>",
-    "ledtrad": "<p>Förenkla den innersta parentesen innan du jämför uttrycken.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja med den innersta parentesen</p><div class=\"facit-matte\">\\[a+3(a-2)=a+3a-6=4a-6\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in 2 och \\(-4\\)</p><div class=\"facit-matte\">\\[E(a)=2(4a-6)-4(a-1)=8a-12-4a+4\\]</div></li><li><p class=\"facit-rubrik\">Samla termerna</p><div class=\"facit-matte\">\\[E(a)=4a-8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(E(a)=4a-8\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förenkla \\(E(a)\\) och sätt den lika med \\(F(a)\\)</p><div class=\"facit-matte\">\\[4a-8=a+10\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><div class=\"facit-matte\">\\[3a=18\\ \\Rightarrow\\ a=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=6\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(a=6\\) i det enklare uttrycket \\(F(a)\\)</p><div class=\"facit-matte\">\\[F(6)=6+10=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16</p></div></div></div></div>",
+    "ledtrad": "<p><strong>a)</strong> Börja med den innersta parentesen och samla sedan termer av samma slag.</p><p><strong>b)</strong> Förenkla \\(E(a)\\) först. Sätt sedan \\(E(a)\\) lika med \\(a+10\\).</p><p><strong>c)</strong> Det gemensamma värdet kan beräknas med det enklare uttrycket F(a).</p>",
     "niva": "C",
     "poang": "2/1/0",
     "familj": "Uttryck och identiteter med parenteser",
@@ -26883,7 +26996,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Låt \\(E(a)=2(a+3(a-2))-4(a-1)\\) och \\(F(a)=a+10\\).</p><p>Förenkla \\(E(a)\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Inuti parentesen är</p><div class=\"facit-matte\">\\[a+3(a-2)=4a-6.\\]</div></div></li><li><div class=\"facit-berakning\"><p>Alltså</p><div class=\"facit-matte\">\\[E(a)=2(4a-6)-4(a-1)=8a-12-4a+4=4a-8.\\]</div></div></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja med den innersta parentesen</p><div class=\"facit-matte\">\\[a+3(a-2)=a+3a-6=4a-6\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in 2 och \\(-4\\)</p><div class=\"facit-matte\">\\[E(a)=2(4a-6)-4(a-1)=8a-12-4a+4\\]</div></li><li><p class=\"facit-rubrik\">Samla termerna</p><div class=\"facit-matte\">\\[E(a)=4a-8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(E(a)=4a-8\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "ledtrad": "<p>Börja med den innersta parentesen och samla sedan termer av samma slag.</p>",
@@ -26893,17 +27006,17 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Låt \\(E(a)=2(a+3(a-2))-4(a-1)\\) och \\(F(a)=a+10\\).</p><p>Bestäm det värde på \\(a\\) för vilket \\(E(a)=F(a)\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Förenkla</p><div class=\"facit-matte\">\\[E(a)=4a-8.\\]</div></div></li><li><p>Likheten \\(E(a)=F(a)\\) ger \\(4a-8=a+10\\).</p></li><li><p>Alltså \\(3a=18\\) och \\(a=6\\).</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förenkla \\(E(a)\\) och sätt den lika med \\(F(a)\\)</p><div class=\"facit-matte\">\\[4a-8=a+10\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><div class=\"facit-matte\">\\[3a=18\\ \\Rightarrow\\ a=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=6\\)</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Förenkla den innersta parentesen innan du jämför uttrycken.</p>",
+        "ledtrad": "<p>Förenkla \\(E(a)\\) först. Sätt sedan \\(E(a)\\) lika med \\(a+10\\).</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
       {
         "etikett": "c",
         "t": "<p>Låt \\(E(a)=2(a+3(a-2))-4(a-1)\\) och \\(F(a)=a+10\\).</p><p>Bestäm det gemensamma värdet av \\(E(a)\\) och \\(F(a)\\) när \\(E(a)=F(a)\\).</p><p><em>Du kan använda att \\(E(a)=F(a)\\) när \\(a=6\\).</em></p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>När \\(E(a)=F(a)\\) fås \\(a=6\\).</p></li><li><div class=\"facit-berakning\"><p>Sätt in:</p><div class=\"facit-matte\">\\[F(6)=6+10=16.\\]</div></div></li><li><p>Det gemensamma värdet är därför \\(16\\).</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(a=6\\) i det enklare uttrycket \\(F(a)\\)</p><div class=\"facit-matte\">\\[F(6)=6+10=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "ledtrad": "<p>Det gemensamma värdet kan beräknas med det enklare uttrycket F(a).</p>",
@@ -26913,7 +27026,8 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.21",
@@ -26927,7 +27041,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En rektangel har bredden 4 cm och längden x + 5 cm, där x &gt; 0. Majken skriver att arean är 4x + 5 cm². Hur många cm² för liten blir hennes area?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Rätt area är \\(4(x+5)=4x+20\\) cm².</p></li><li><p>Differensen är \\((4x+20)-(4x+5)=15\\) cm², oberoende av x.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rätt area: 4 gånger hela längden</p><div class=\"facit-matte\">\\[4(x+5)=4x+20\\,\\text{cm}^2\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden mot Majkens area</p><div class=\"facit-matte\">\\[(4x+20)-(4x+5)=15\\,\\text{cm}^2\\]</div><p>Majken har bara multiplicerat \\(x\\) med 4, inte 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 cm²</p></div>",
     "ledtrad": "<p>Jämför elevens uttryck med arean av hela rektangeln.</p>",
     "niva": "C",
     "poang": "0/1/0",
@@ -26947,7 +27061,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.22",
@@ -26962,7 +27077,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 2,
     "t": "<p>Bestäm \\(k\\) så att</p><p>\\(2(kx-3)-3(x+4)=7x-18\\)</p><p>för alla värden på \\(x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vänsterledet blir (2k − 3)x − 18.</p></li><li><p>Konstanten stämmer redan.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Koefficienten måste uppfylla 2k − 3 = 7, så</p><div class=\"facit-matte\">\\[k=5\\]</div></div></li><li><p>Då är hela uttrycket 7x − 18.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in och samla</p><div class=\"facit-matte\">\\[2kx-6-3x-12=(2k-3)x-18\\]</div></li><li><p class=\"facit-rubrik\">Konstanten är redan \\(-18\\). x-termerna måste vara lika</p><div class=\"facit-matte\">\\[2k-3=7\\]</div><div class=\"facit-matte\">\\[k=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=5\\)</p></div>",
     "ledtrad": "<p>Vad måste stämma för att likheten ska gälla för alla x?</p>",
     "niva": "C",
     "poang": "0/1/0",
@@ -26980,7 +27095,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.23",
@@ -26995,7 +27111,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "t": "<p>Bestäm k så att \\(6(2a-3)-ka\\) har samma värde för alla a. Vilket är det värdet?</p>",
     "kgInstruktion": "Skriv k först och sedan uttryckets värde.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Uttrycket blir \\((12-k)a-18\\).</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">För att a inte ska påverka värdet krävs</p><div class=\"facit-matte\">\\[12-k=0\\]</div></div></li><li><p>Alltså k = 12 och det konstanta värdet är −18.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 6 och samla a-termerna</p><div class=\"facit-matte\">\\[12a-18-ka=(12-k)a-18\\]</div></li><li><p class=\"facit-rubrik\">a-termen måste försvinna</p><div class=\"facit-matte\">\\[12-k=0\\ \\Rightarrow\\ k=12\\]</div></li><li><p class=\"facit-rubrik\">Det som blir kvar är konstanten</p><div class=\"facit-matte\">\\[-18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=12\\), och uttrycket har värdet \\(-18\\).</p></div>",
     "ledtrad": "<p>Vilken koefficient måste a-termen ha för att försvinna?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -27025,7 +27141,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.24",
@@ -28517,7 +28634,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Bestäm värdet av \\(18-4x\\) då \\(x=-3\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt variabeln med talet och räkna</p><div class=\"facit-matte\">\\[18-4\\cdot(-3)=18+12=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=-3\\) med parentes</p><div class=\"facit-matte\">\\[18-4\\cdot(-3)\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationen först: \\(4\\cdot(-3)=-12\\)</p><div class=\"facit-matte\">\\[18-(-12)\\]</div></li><li><p class=\"facit-rubrik\">Minus ett negativt tal blir plus</p><div class=\"facit-matte\">\\[18+12=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30</p></div>",
     "ledtrad": "<p>Vad händer när ett negativt tal subtraheras?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -28535,7 +28652,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.69",
@@ -28912,7 +29030,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>a) Förenkla \\(-2(3x-4)\\).</p><p>b) Förenkla \\(-5(2-x)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[-2(3x-4)=-6x+8\\]</div></li><li><p class=\"facit-rubrik\">b) Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[-5(2-x)=-10+5x=5x-10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(-6x+8\\) b) \\(5x-10\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(-2\\) med både \\(3x\\) och \\(-4\\)</p><div class=\"facit-matte\">\\[-2(3x-4)=-6x+8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-6x+8\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(-5\\) med både 2 och \\(-x\\)</p><div class=\"facit-matte\">\\[-5(2-x)=-10+5x=5x-10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5x-10\\)</p></div></div></div></div>",
     "ledtrad": "<p>Multiplicera faktorn framför parentesen med båda termerna. Var särskilt noga när båda faktorerna är negativa.</p>",
     "niva": "E",
     "poang": "2/0/0",
@@ -28937,7 +29055,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Förenkla \\(-2(3x-4)\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[-2(3x-4)=-6x+8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-6x+8\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(-2\\) med både \\(3x\\) och \\(-4\\)</p><div class=\"facit-matte\">\\[-2(3x-4)=-6x+8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-6x+8\\)</p></div>",
         "ledtrad": "<p>Båda termerna multipliceras med −2.</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -28945,7 +29063,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Förenkla \\(-5(2-x)\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[-5(2-x)=-10+5x=5x-10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5x-10\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(-5\\) med både 2 och \\(-x\\)</p><div class=\"facit-matte\">\\[-5(2-x)=-10+5x=5x-10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5x-10\\)</p></div>",
         "ledtrad": "<p>Vilket tecken får produkten (−5)(−x)?</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -28956,7 +29074,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.79",
@@ -28971,7 +29090,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 3,
     "t": "<p>En rektangel har sidorna \\(3x-2\\) cm och \\(x+4\\) cm, där \\(x&gt;\\frac23\\). Båda sidlängderna ökas med 2 cm.</p><p>Bestäm ett förenklat uttryck för hur mycket rektangelns area ökar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Nya sidlängder är 3x och x + 6.</p></li><li><p>Areaökningen är \\(3x(x+6)-(3x-2)(x+4)=3x^2+18x-(3x^2+10x-8)=8x+8\\) cm².</p></li><li><p>Villkoret x &gt; 2/3 gör ursprungssidorna positiva.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nya sidlängder</p><div class=\"facit-matte\">\\[(3x-2)+2=3x\\]</div><div class=\"facit-matte\">\\[(x+4)+2=x+6\\]</div></li><li><p class=\"facit-rubrik\">Ny och gammal area</p><div class=\"facit-matte\">\\[3x(x+6)=3x^2+18x\\]</div><div class=\"facit-matte\">\\[(3x-2)(x+4)=3x^2+12x-2x-8=3x^2+10x-8\\]</div></li><li><p class=\"facit-rubrik\">Ökningen är skillnaden</p><div class=\"facit-matte\">\\[3x^2+18x-(3x^2+10x-8)\\]</div><div class=\"facit-matte\">\\[=8x+8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8x+8\\) cm²</p></div>",
     "ledtrad": "<p>Skriv nya och gamla arean innan du beräknar skillnaden.</p>",
     "niva": "C",
     "poang": "0/1/0",
@@ -28989,7 +29108,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.80",
@@ -29003,7 +29123,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En rektangel har längden x + 4 cm och bredden 3 cm. En annan har längden x cm och bredden 5 cm. x ska vara ett positivt heltal. Bestäm det minsta x som gör den andra rektangelns area mer än 8 cm² större än den första.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Areaskillnaden är</p><div class=\"facit-matte\">\\[5 x-3 \\left(x+4\\right)=2 x-12\\, \\mathrm{cm^2}\\]</div></div></li><li><p>Kravet är 2x − 12 &gt; 8, alltså x &gt; 10.</p></li><li><p>Det minsta tillåtna heltalet är 11.</p></li><li><p>Vid x = 10 är skillnaden exakt 8, vilket inte räcker; vid x = 11 är den 10.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Areaskillnaden</p><div class=\"facit-matte\">\\[5x-3(x+4)=5x-3x-12=2x-12\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden ska vara mer än 8</p><div class=\"facit-matte\">\\[2x-12\\gt8\\]</div><div class=\"facit-matte\">\\[x\\gt10\\]</div></li><li><p class=\"facit-rubrik\">Minsta heltal som är större än 10</p><p>\\(x=10\\) ger exakt 8 cm², vilket inte räcker. \\(x=11\\) ger 10 cm².</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11</p></div>",
     "ledtrad": "<p>Skilj på mer än 8 och exakt 8. Vilka x är tillåtna?</p>",
     "niva": "C",
     "poang": "0/1/0",
@@ -29022,7 +29142,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.81",
@@ -29036,7 +29157,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Bestäm k så att \\(4(x-2)-k(2-x)\\) är lika med 7x − 14 för alla x.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Vänsterledet är</p><div class=\"facit-matte\">\\[4 x-8-2 k+k x=\\left(4+k\\right) x-8-2 k\\]</div></div></li><li><p>Koefficienterna blir lika när k = 3, och konstanten blir då −14.</p></li><li><p>Därför fungerar k = 3 för alla x.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 4 och \\(-k\\)</p><div class=\"facit-matte\">\\[4x-8-2k+kx=(4+k)x-8-2k\\]</div></li><li><p class=\"facit-rubrik\">x-termerna måste vara lika</p><div class=\"facit-matte\">\\[4+k=7\\ \\Rightarrow\\ k=3\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera konstanten</p><div class=\"facit-matte\">\\[-8-2\\cdot3=-14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=3\\)</p></div>",
     "ledtrad": "<p>Hur bidrar den andra parentesen till x-koefficienten?</p>",
     "niva": "C",
     "poang": "0/1/0",
@@ -29055,7 +29176,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.82",
@@ -29070,7 +29192,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "t": "<p>Vilket påstående om \\(5x-3(x-2)\\) stämmer för alla x?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: Det är 6 större än 2x. 5x − 3(x − 2) = 5x − 3x + 6 = 2x + 6. Skillnaden från 2x är alltså alltid 6.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(-3\\): \\((-3)\\cdot(-2)=6\\)</p><div class=\"facit-matte\">\\[5x-3(x-2)=5x-3x+6\\]</div></li><li><p class=\"facit-rubrik\">Samla x-termerna</p><div class=\"facit-matte\">\\[2x+6\\]</div><p>Uttrycket är alltid 6 större än \\(2x\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det är 6 större än 2x.</p></div>",
     "ledtrad": "<p>Skriv om uttrycket så att dess x-term och konstant syns.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -29089,7 +29211,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Parentesräkning"
     ],
-    "alternativ": [{"txt": "Det är 6 större än 2x.", "ratt": true}, {"txt": "Det är 6 mindre än 2x.", "ratt": false, "kommentar": "Multiplicera även −3 med −2: 5x−3x+6=2x+6."}, {"txt": "Det är 2 större än 2x.", "ratt": false, "kommentar": "Den konstanta termen är 6, eftersom −3 gånger −2 är 6."}, {"txt": "Det är 2 mindre än 2x.", "ratt": false, "kommentar": "Den konstanta termen är +6, inte −2."}]
+    "alternativ": [
+      {
+        "txt": "Det är 6 större än 2x.",
+        "ratt": true
+      },
+      {
+        "txt": "Det är 6 mindre än 2x.",
+        "ratt": false,
+        "kommentar": "Multiplicera även −3 med −2: 5x−3x+6=2x+6."
+      },
+      {
+        "txt": "Det är 2 större än 2x.",
+        "ratt": false,
+        "kommentar": "Den konstanta termen är 6, eftersom −3 gånger −2 är 6."
+      },
+      {
+        "txt": "Det är 2 mindre än 2x.",
+        "ratt": false,
+        "kommentar": "Den konstanta termen är +6, inte −2."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.83",
@@ -29104,7 +29247,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 3,
     "t": "<p>För vilka värden på \\(a\\) och \\(b\\) är uttrycken</p><p>\\(a(2x-3)+b(x+1)\\) och \\(7x-8\\)</p><p>lika för alla \\(x\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vänsterledet blir (2a + b)x − 3a + b.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Därför krävs 2a + b = 7 och</p><div class=\"facit-matte\">\\[-3 a+b=-8\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Subtraktion ger 5a = 15, alltså</p><div class=\"facit-matte\">\\[a=3\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Då är</p><div class=\"facit-matte\">\\[b=1\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Kontroll:</p><div class=\"facit-matte\">\\[3 \\left(2 x-3\\right)+\\left(x+1\\right)=7 x-8\\]</div></div></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(a\\) och \\(b\\)</p><div class=\"facit-matte\">\\[2ax-3a+bx+b=(2a+b)x-3a+b\\]</div></li><li><p class=\"facit-rubrik\">x-termerna och konstanterna ger två villkor</p><div class=\"facit-matte\">\\[2a+b=7\\]</div><div class=\"facit-matte\">\\[-3a+b=-8\\]</div></li><li><p class=\"facit-rubrik\">Dra den andra ekvationen från den första</p><div class=\"facit-matte\">\\[5a=15\\ \\Rightarrow\\ a=3\\]</div><div class=\"facit-matte\">\\[b=7-2\\cdot3=1\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[3(2x-3)+(x+1)=7x-8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=3\\) och \\(b=1\\)</p></div>",
     "ledtrad": "<p>Jämför både x-koefficienten och konstanten.</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -29133,7 +29276,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.84",
@@ -29147,7 +29291,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>a) Förenkla \\(-3(2a+5)\\).</p><p>b) Förenkla \\(-2(4a-3)\\).</p><p>c) Förenkla \\(-(5a-2)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[-3(2a+5)=-6a-15.\\]</div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[-2(4a-3)=-8a+6.\\]</div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[-(5a-2)=-1\\cdot5a+(-1)\\cdot(-2)=-5a+2.\\]</div></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(-3\\) med båda termerna</p><div class=\"facit-matte\">\\[-3\\cdot2a+(-3)\\cdot5=-6a-15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-6a-15\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(-2\\) med båda termerna: minus gånger minus blir plus</p><div class=\"facit-matte\">\\[-2\\cdot4a+(-2)\\cdot(-3)=-8a+6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-8a+6\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett ensamt minus framför parentesen är faktorn \\(-1\\)</p><div class=\"facit-matte\">\\[-1\\cdot5a+(-1)\\cdot(-2)=-5a+2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-5a+2\\)</p></div></div></div></div>",
     "ledtrad": "<p>Multiplicera faktorn framför parentesen med båda termerna och behåll varje terms tecken.</p>",
     "niva": "E",
     "poang": "3/0/0",
@@ -29174,7 +29318,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Förenkla \\(-3(2a+5)\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[-3(2a+5)=-6a-15.\\]</div></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(-3\\) med båda termerna</p><div class=\"facit-matte\">\\[-3\\cdot2a+(-3)\\cdot5=-6a-15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-6a-15\\)</p></div>",
         "ledtrad": "<p>Multiplicera −3 med både 2a och 5. Vad händer med termernas tecken?</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -29182,7 +29326,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Förenkla \\(-2(4a-3)\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[-2(4a-3)=-8a+6.\\]</div></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(-2\\) med båda termerna: minus gånger minus blir plus</p><div class=\"facit-matte\">\\[-2\\cdot4a+(-2)\\cdot(-3)=-8a+6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-8a+6\\)</p></div>",
         "ledtrad": "<p>Behåll minustecknet i termen −3 när du multiplicerar.</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -29190,7 +29334,7 @@ window.BANKMA1 = [
       {
         "etikett": "c",
         "t": "<p>Förenkla \\(-(5a-2)\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[-(5a-2)=-1\\cdot5a+(-1)\\cdot(-2)=-5a+2.\\]</div></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett ensamt minus framför parentesen är faktorn \\(-1\\)</p><div class=\"facit-matte\">\\[-1\\cdot5a+(-1)\\cdot(-2)=-5a+2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-5a+2\\)</p></div>",
         "ledtrad": "<p>Ett ensamt minus framför parentesen betyder multiplikation med −1.</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -29201,7 +29345,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.85",
@@ -29216,7 +29361,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 2,
     "t": "<p>Skriv ett förenklat uttryck i parentesen så att likheten gäller för alla \\(x\\):</p><p>\\(5(3x-8)=2(\\ \\,?\\,\\ ).\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vänsterledet är 15x − 40.</p></li><li><p>Eftersom innehållet i parentesen ska multipliceras med 2 måste det vara 7,5x − 20.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Kontroll:</p><div class=\"facit-matte\">\\[2 \\left(7{,}5 x-20\\right)=15 x-40\\]</div></div></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 5 i vänsterledet</p><div class=\"facit-matte\">\\[5(3x-8)=15x-40\\]</div></li><li><p class=\"facit-rubrik\">Varje term i parentesen ska bli hälften så stor</p><div class=\"facit-matte\">\\[\\frac{15x}{2}=7{,}5x\\]</div><div class=\"facit-matte\">\\[\\frac{-40}{2}=-20\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[2(7{,}5x-20)=15x-40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}5x-20\\)</p></div>",
     "ledtrad": "<p>Vad ska varje term i parentesen bli när den multipliceras med 2?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -29233,7 +29378,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.86",
@@ -29247,7 +29393,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Två elever förenklar \\(-3(x-2)-(x+4)\\). Den ena får −4x + 2, den andra −4x + 10. Förklara vilket svar som är rätt och vilket teckenfel som kan ge det andra.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Rätt utveckling är</p><div class=\"facit-matte\">\\[-3 x+6-x-4=-4 x+2\\]</div></div></li><li><p>Svaret −4x + 10 kan komma från att −(x + 4) felaktigt skrivits −x + 4.</p></li><li><p>Minuset ska påverka både x och +4.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(-3\\) och ta bort parentesen efter minustecknet</p><div class=\"facit-matte\">\\[-3x+6-x-4\\]</div></li><li><p class=\"facit-rubrik\">Samla termerna</p><div class=\"facit-matte\">\\[-4x+2\\]</div><p>Svaret \\(-4x+2\\) är rätt.</p></li><li><p class=\"facit-rubrik\">Teckenfelet i det andra svaret</p><p>Med \\(-(x+4)=-x+4\\) blir det \\(-3x+6-x+4=-4x+10\\). Minustecknet ska byta tecken på både \\(x\\) och 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-4x+2\\) är rätt. \\(-4x+10\\) får man om minustecknet bara byter tecken på \\(x\\).</p></div>",
     "ledtrad": "<p>Undersök särskilt hur den sista parentesen tas bort.</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -29266,7 +29412,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.87",
@@ -31101,7 +31248,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Bestäm värdet av uttrycket \\(5-3x\\) då \\(x=-4\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt variabeln med talet och räkna</p><div class=\"facit-matte\">\\[5-3\\cdot(-4)=5+12=17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=-4\\) med parentes</p><div class=\"facit-matte\">\\[5-3\\cdot(-4)\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationen först: \\(3\\cdot(-4)=-12\\)</p><div class=\"facit-matte\">\\[5-(-12)=5+12=17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17</p></div>",
     "ledtrad": "<p>Skriv det negativa variabelvärdet inom parentes.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -31119,7 +31266,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.141",
@@ -31310,7 +31458,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>n − 5 är ett udda heltal. Skriv det närmast större udda heltalet som ett förenklat uttryck i n.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Två på varandra följande udda heltal skiljer sig med 2.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Därför blir nästa udda heltal</p><div class=\"facit-matte\">\\[\\left(n-5\\right)+2=n-3\\]</div></div></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två udda heltal som följer efter varandra skiljer sig med 2</p><p>Till exempel 7 och 9, eller 13 och 15.</p></li><li><p class=\"facit-rubrik\">Lägg 2 till \\(n-5\\)</p><div class=\"facit-matte\">\\[(n-5)+2=n-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n-3\\)</p></div>",
     "ledtrad": "<p>Hur långt är det mellan två intilliggande udda heltal?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -31328,7 +31476,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.146",
@@ -31413,7 +31562,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 3,
     "t": "<p>Uttrycket \\(F(x)=p(3x-2)-q(x+4)\\) ska ha samma värde för alla \\(x\\), och detta konstanta värde ska vara 14.</p><p>Bestäm \\(p\\) och \\(q\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[F \\left(x\\right)=\\left(3 p-q\\right) x-2 p-4 q\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Oberoende av x kräver</p><div class=\"facit-matte\">\\[q=3 p\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Konstantkravet ger −2p − 12p = 14, så p = −1 och</p><div class=\"facit-matte\">\\[q=-3\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Kontroll:</p><div class=\"facit-matte\">\\[-\\left(3 x-2\\right)+3 \\left(x+4\\right)=14\\]</div></div></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(p\\) och \\(-q\\)</p><div class=\"facit-matte\">\\[F(x)=3px-2p-qx-4q=(3p-q)x-2p-4q\\]</div></li><li><p class=\"facit-rubrik\">x-termen måste försvinna</p><div class=\"facit-matte\">\\[3p-q=0\\ \\Rightarrow\\ q=3p\\]</div></li><li><p class=\"facit-rubrik\">Konstanten ska vara 14: sätt in \\(q=3p\\)</p><div class=\"facit-matte\">\\[-2p-4\\cdot3p=14\\]</div><div class=\"facit-matte\">\\[-14p=14\\ \\Rightarrow\\ p=-1\\]</div><div class=\"facit-matte\">\\[q=3\\cdot(-1)=-3\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[-(3x-2)+3(x+4)=-3x+2+3x+12=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p=-1\\) och \\(q=-3\\)</p></div>",
     "ledtrad": "<p>Vilka villkor ställs på x-termen respektive konstanten?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -31442,7 +31591,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.148",
@@ -31457,7 +31607,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "t": "<p>Nora skriver −2(x − 6) = −2x − 12. Vilket påstående stämmer?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: Nora har fel; −2 multiplicerat med −6 är +12. Den andra produkten är (−2)(−6) = +12, så uttrycket blir −2x + 12.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(-2\\) med båda termerna</p><div class=\"facit-matte\">\\[-2\\cdot x+(-2)\\cdot(-6)\\]</div></li><li><p class=\"facit-rubrik\">Minus gånger minus blir plus</p><div class=\"facit-matte\">\\[-2x+12\\]</div><p>Nora har fel tecken på konstanten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nora har fel; −2 multiplicerat med −6 är +12.</p></div>",
     "ledtrad": "<p>Vilket tecken får en produkt av två negativa tal?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -31476,7 +31626,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Parentesräkning"
     ],
-    "alternativ": [{"txt": "Nora har rätt; −2 multiplicerat med −6 är −12.", "ratt": false, "kommentar": "Produkten av två negativa tal är positiv: (−2)(−6)=12."}, {"txt": "Nora har fel; −2 multiplicerat med −6 är +12.", "ratt": true}, {"txt": "Nora har rätt; minuset gäller bara termen med x.", "ratt": false, "kommentar": "Faktorn −2 multipliceras med båda termerna i parentesen."}, {"txt": "Nora har fel; parentesens termer ska först byta plats.", "ratt": false, "kommentar": "Man behöver multiplicera −2 med båda termerna; att byta plats rättar inte tecknet."}]
+    "alternativ": [
+      {
+        "txt": "Nora har rätt; −2 multiplicerat med −6 är −12.",
+        "ratt": false,
+        "kommentar": "Produkten av två negativa tal är positiv: (−2)(−6)=12."
+      },
+      {
+        "txt": "Nora har fel; −2 multiplicerat med −6 är +12.",
+        "ratt": true
+      },
+      {
+        "txt": "Nora har rätt; minuset gäller bara termen med x.",
+        "ratt": false,
+        "kommentar": "Faktorn −2 multipliceras med båda termerna i parentesen."
+      },
+      {
+        "txt": "Nora har fel; parentesens termer ska först byta plats.",
+        "ratt": false,
+        "kommentar": "Man behöver multiplicera −2 med båda termerna; att byta plats rättar inte tecknet."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.149",
@@ -31491,7 +31662,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 2,
     "t": "<p>Rektangel A har sidorna x + 2 cm och x + 5 cm. Rektangel B har sidorna x + 1 cm och x + 6 cm, där x &gt; 0. Vilken har störst area? Visa hur stor skillnaden är och varför den är oberoende av x.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>A har arean x² + 7x + 10 och B har arean x² + 7x + 6.</p></li><li><p>Differensen är 4 cm².</p></li><li><p>A är därför alltid störst.</p></li><li><p>Termerna x² och 7x är identiska och försvinner i differensen, vilket förklarar oberoendet av x.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Areorna</p><div class=\"facit-matte\">\\[A=(x+2)(x+5)=x^2+7x+10\\]</div><div class=\"facit-matte\">\\[B=(x+1)(x+6)=x^2+7x+6\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden</p><div class=\"facit-matte\">\\[(x^2+7x+10)-(x^2+7x+6)=4\\]</div><p>\\(x^2\\) och \\(7x\\) finns i båda areorna och tar ut varandra, så skillnaden beror inte på \\(x\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A har alltid 4 cm² större area än B.</p></div>",
     "ledtrad": "<p>Jämför uttrycken för areorna i stället för att välja ett x-värde.</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -31509,7 +31680,8 @@ window.BANKMA1 = [
     "traningsniva": 4,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.150",
@@ -31523,7 +31695,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En rektangels bredd är 3 cm. Längden ökas från x cm till x + 5 cm, där x &gt; 0. Hur många cm² ökar arean?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den nya arean är 3(x + 5) och den gamla 3x.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Ökningen är</p><div class=\"facit-matte\">\\[3 \\left(x+5\\right)-3 x=15\\, \\mathrm{cm^2}\\]</div></div></li><li><p>Det tillagda området är en remsa med sidorna 3 cm och 5 cm.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ny area minus gammal area</p><div class=\"facit-matte\">\\[3(x+5)-3x=3x+15-3x=15\\,\\text{cm}^2\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Den tillagda delen är en remsa som är 3 cm bred och 5 cm lång.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 cm²</p></div>",
     "ledtrad": "<p>Vilka mått har den tillagda remsan?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -31543,7 +31715,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.151",
@@ -31558,7 +31731,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 3,
     "t": "<p>Låt</p><p>\\(A=3(2x-5)-2(x+4)\\)</p><p>och</p><p>\\(B=5(x-1)-(2x-(3-x))\\).</p>\n<p>Bestäm \\(x\\) då \\(A=B\\). Redovisa först båda uttrycken förenklade.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[A=6 x-15-2 x-8=4 x-23\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">I B är 2x − (3 − x) = 3x − 3, så</p><div class=\"facit-matte\">\\[B=5 x-5-\\left(3 x-3\\right)=2 x-2\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Likhet ger 4x − 23 = 2x − 2, så</p><div class=\"facit-matte\">\\[x=10{,}5\\]</div></div></li><li><p>Båda uttrycken blir då 19.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förenkla \\(A\\)</p><div class=\"facit-matte\">\\[A=6x-15-2x-8=4x-23\\]</div></li><li><p class=\"facit-rubrik\">Förenkla den inre parentesen i \\(B\\) först</p><div class=\"facit-matte\">\\[2x-(3-x)=2x-3+x=3x-3\\]</div></li><li><p class=\"facit-rubrik\">Förenkla \\(B\\)</p><div class=\"facit-matte\">\\[B=5x-5-(3x-3)=5x-5-3x+3=2x-2\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(A=B\\) och lös</p><div class=\"facit-matte\">\\[4x-23=2x-2\\]</div><div class=\"facit-matte\">\\[2x=21\\ \\Rightarrow\\ x=10{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A=4x-23\\), \\(B=2x-2\\) och \\(x=10{,}5\\)</p></div>",
     "ledtrad": "<p>Var extra noga med minuset framför den inre parentesen i B.</p>",
     "niva": "C",
     "poang": "2/1/0",
@@ -31589,7 +31762,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.152",
@@ -31604,7 +31778,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 2,
     "t": "<p>Förenkla \\(3x^2+2x(x+4)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[3x^2+2x(x+4)=3x^2+2x^2+8x\\]</div></li><li><p class=\"facit-rubrik\">Samla variabeltermerna för sig och konstanterna för sig</p><div class=\"facit-matte\">\\[5x^2+8x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5x^2+8x\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(2x\\): \\(2x\\cdot x=2x^2\\)</p><div class=\"facit-matte\">\\[3x^2+2x(x+4)=3x^2+2x^2+8x\\]</div></li><li><p class=\"facit-rubrik\">Samla \\(x^2\\)-termerna: \\(3x^2+2x^2\\)</p><div class=\"facit-matte\">\\[5x^2+8x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5x^2+8x\\)</p></div>",
     "ledtrad": "<p>Samla bara termer med samma x-potens.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -31621,7 +31795,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.153",
@@ -31636,7 +31811,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 2,
     "t": "<p>Förenkla \\((2x+1)(x-4)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera varje term i den första parentesen med varje term i den andra</p><div class=\"facit-matte\">\\[(2x+1)(x-4)=2x^2-8x+x-4\\]</div></li><li><p class=\"facit-rubrik\">Samla variabeltermerna för sig och konstanterna för sig</p><div class=\"facit-matte\">\\[2x^2-7x-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x^2-7x-4\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(2x\\) och 1 med både \\(x\\) och \\(-4\\)</p><div class=\"facit-matte\">\\[(2x+1)(x-4)=2x^2-8x+x-4\\]</div></li><li><p class=\"facit-rubrik\">Samla x-termerna: \\(-8x+x=-7x\\)</p><div class=\"facit-matte\">\\[2x^2-7x-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x^2-7x-4\\)</p></div>",
     "ledtrad": "<p>Varje term i första parentesen möter båda termerna i den andra.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -31653,7 +31828,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.154",
@@ -31668,7 +31844,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 2,
     "t": "<p>En kvadrat har sidan x + 2 cm, där x &gt; 0. Isak skriver att omkretsen är 4x + 2 cm. För vilket x är hans omkrets hälften av den verkliga?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Verklig omkrets är</p><div class=\"facit-matte\">\\[4 \\left(x+2\\right)=4 x+8\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Villkoret blir 2(4x + 2) = 4x + 8, så 4x = 4 och</p><div class=\"facit-matte\">\\[x=1\\]</div></div></li><li><p>Då är den riktiga omkretsen 12 cm och elevens 6 cm.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Verklig omkrets</p><div class=\"facit-matte\">\\[4(x+2)=4x+8\\]</div></li><li><p class=\"facit-rubrik\">Isaks omkrets är hälften: dubbla den</p><div class=\"facit-matte\">\\[2(4x+2)=4x+8\\]</div><div class=\"facit-matte\">\\[8x+4=4x+8\\]</div><div class=\"facit-matte\">\\[4x=4\\ \\Rightarrow\\ x=1\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>Den verkliga omkretsen är 12 cm och Isaks 6 cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1\\)</p></div>",
     "ledtrad": "<p>Hur skriver du villkoret om hälften som en ekvation?</p>",
     "niva": "C",
     "poang": "0/1/0",
@@ -31686,7 +31862,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.155",
@@ -31700,7 +31877,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Bestäm alla tal k som gör att \\(5(2y+1)-3(y-4)\\) är större än ky − 16 för varje reellt y. Undersök sedan hur svaret ändras om kravet bara gäller för y ≥ 0. Motivera att du har hittat alla möjliga k.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Första uttrycket är 7y + 17.</p></li><li><p>Differensen är (7 − k)y + 33.</p></li><li><p>För k = 7 är den alltid 33 &gt; 0.</p></li><li><p>Om k ≠ 7 kan y väljas som −34/(7 − k), vilket ger differensen −1 och motbevisar kravet.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">För alla reella y fungerar därför bara</p><div class=\"facit-matte\">\\[k=7\\]</div></div></li><li><p>Om y ≥ 0 fungerar alla k ≤ 7, eftersom (7 − k)y då är icke-negativt.</p></li><li><p>För k &gt; 7 blir differensen negativ när y &gt; 33/(k − 7), så inga sådana k fungerar.</p></li><li><p><strong>Kontrollera ditt resonemang:</strong> Behandlar du båda domänerna och visar varför övriga k-värden inte fungerar?</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förenkla det första uttrycket</p><div class=\"facit-matte\">\\[5(2y+1)-3(y-4)=10y+5-3y+12=7y+17\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden mellan uttrycken ska vara positiv</p><div class=\"facit-matte\">\\[7y+17-(ky-16)=(7-k)y+33\\]</div></li><li><p class=\"facit-rubrik\">Alla reella \\(y\\): \\(y\\)-termen måste försvinna</p><p>Om \\(k=7\\) är skillnaden alltid 33. Om \\(k\\neq7\\) ger \\(y=\\frac{-34}{7-k}\\) skillnaden \\(-1\\), så kravet bryts.</p><div class=\"facit-matte\">\\[k=7\\]</div></li><li><p class=\"facit-rubrik\">Bara \\(y\\ge0\\): koefficienten får inte vara negativ</p><p>Om \\(k\\le7\\) är \\((7-k)y\\ge0\\), så skillnaden är minst 33. Om \\(k\\gt7\\) blir skillnaden negativ när \\(y\\gt\\frac{33}{k-7}\\).</p><div class=\"facit-matte\">\\[k\\le7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> För alla reella \\(y\\) fungerar bara \\(k=7\\). För \\(y\\ge0\\) fungerar alla \\(k\\le7\\).</p></div>",
     "ledtrad": "<p>Vilken roll spelar y-koefficientens tecken när y får vara både positivt och negativt?</p>",
     "niva": "A",
     "poang": "0/0/3",
@@ -31719,7 +31896,8 @@ window.BANKMA1 = [
     "traningsniva": 5,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.156",
@@ -31733,7 +31911,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>a) Förenkla \\(3x\\cdot4\\).</p><p>b) Förenkla \\(5a\\cdot2b\\).</p><p>c) Förenkla \\(-2x\\cdot6x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[3x\\cdot4=(3\\cdot4)x=12x.\\]</div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[5a\\cdot2b=(5\\cdot2)ab=10ab.\\]</div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[-2x\\cdot6x=(-2\\cdot6)x^2=-12x^2.\\]</div></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera talen för sig</p><div class=\"facit-matte\">\\[3x\\cdot4=(3\\cdot4)x=12x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(12x\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera talen för sig och bokstäverna för sig</p><div class=\"facit-matte\">\\[5a\\cdot2b=(5\\cdot2)\\cdot ab=10ab\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10ab\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talen för sig och \\(x\\cdot x=x^2\\)</p><div class=\"facit-matte\">\\[-2x\\cdot6x=(-2\\cdot6)\\cdot x\\cdot x=-12x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-12x^2\\)</p></div></div></div></div>",
     "ledtrad": "<p>Multiplicera talfaktorerna för sig och variablerna för sig.</p>",
     "niva": "E",
     "poang": "3/0/0",
@@ -31760,29 +31938,29 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Förenkla \\(3x\\cdot4\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[3x\\cdot4=(3\\cdot4)x=12x.\\]</div></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera talen för sig</p><div class=\"facit-matte\">\\[3x\\cdot4=(3\\cdot4)x=12x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(12x\\)</p></div>",
         "ledtrad": "<p>Samla talfaktorerna.</p>",
         "niva": "E",
         "poang": "1/0/0",
-      "traningsniva": 1
+        "traningsniva": 1
       },
       {
         "etikett": "b",
         "t": "<p>Förenkla \\(5a\\cdot2b\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[5a\\cdot2b=(5\\cdot2)ab=10ab.\\]</div></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera talen för sig och bokstäverna för sig</p><div class=\"facit-matte\">\\[5a\\cdot2b=(5\\cdot2)\\cdot ab=10ab\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10ab\\)</p></div>",
         "ledtrad": "<p>Vad händer med bokstäverna när talfaktorerna multipliceras?</p>",
         "niva": "E",
         "poang": "1/0/0",
-      "traningsniva": 1
+        "traningsniva": 1
       },
       {
         "etikett": "c",
         "t": "<p>Förenkla \\(-2x\\cdot6x\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[-2x\\cdot6x=(-2\\cdot6)x^2=-12x^2.\\]</div></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talen för sig och \\(x\\cdot x=x^2\\)</p><div class=\"facit-matte\">\\[-2x\\cdot6x=(-2\\cdot6)\\cdot x\\cdot x=-12x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-12x^2\\)</p></div>",
         "ledtrad": "<p>Räkna talfaktorerna och produkten x · x var för sig.</p>",
         "niva": "E",
         "poang": "1/0/0",
-      "traningsniva": 2
+        "traningsniva": 2
       }
     ],
     "traningsniva": 2,
@@ -31790,7 +31968,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.157",
@@ -32828,7 +33007,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Vilken beskrivning motsvarar uttrycket 4(n − 5)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: n minskat med fem, därefter gånger fyra. Parentesen betyder att n − 5 beräknas först. Därefter multipliceras hela resultatet med 4.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parentesen räknas först</p><div class=\"facit-matte\">\\[n-5\\]</div><p>Först minskas \\(n\\) med fem.</p></li><li><p class=\"facit-rubrik\">Hela parentesen multipliceras med 4</p><div class=\"facit-matte\">\\[4\\cdot(n-5)\\]</div><p>”Fyra gånger \\(n\\), därefter minskat med fem” vore \\(4n-5\\), utan parentes.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> n minskat med fem, därefter gånger fyra.</p></div>",
     "ledtrad": "<p>Vilken operation markeras av parentesen?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -32846,7 +33025,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Algebraiska uttryck"
     ],
-    "alternativ": [{"txt": "Fyra gånger n, därefter minskat med fem.", "ratt": false, "kommentar": "Parentesen gör att 5 dras bort först, innan något multipliceras."}, {"txt": "n minskat med fyra, därefter gånger fem.", "ratt": false, "kommentar": "Det är 5 som dras bort och 4 som multipliceras."}, {"txt": "n minskat med fem, därefter gånger fyra.", "ratt": true}, {"txt": "Fyra gånger n, därefter ökat med fem.", "ratt": false, "kommentar": "Parentesen gör att 5 dras bort först. Fem ska inte läggas till."}]
+    "alternativ": [
+      {
+        "txt": "Fyra gånger n, därefter minskat med fem.",
+        "ratt": false,
+        "kommentar": "Parentesen gör att 5 dras bort först, innan något multipliceras."
+      },
+      {
+        "txt": "n minskat med fyra, därefter gånger fem.",
+        "ratt": false,
+        "kommentar": "Det är 5 som dras bort och 4 som multipliceras."
+      },
+      {
+        "txt": "n minskat med fem, därefter gånger fyra.",
+        "ratt": true
+      },
+      {
+        "txt": "Fyra gånger n, därefter ökat med fem.",
+        "ratt": false,
+        "kommentar": "Parentesen gör att 5 dras bort först. Fem ska inte läggas till."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.189",
@@ -33090,7 +33290,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Lova utvecklar k(2x − 1) till 10x − 1. Finns det något tal k som gör detta rätt för alla x? Motivera ditt svar utan att bara pröva enstaka x-värden.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Korrekt utveckling är 2kx − k.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Likhet kräver 2k = 10 och</p><div class=\"facit-matte\">\\[-k=-1\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Det första ger k = 5 och det andra</p><div class=\"facit-matte\">\\[k=1\\]</div></div></li><li><p>Kraven är oförenliga, så inget k fungerar för alla x.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(k\\)</p><div class=\"facit-matte\">\\[k(2x-1)=2kx-k\\]</div></li><li><p class=\"facit-rubrik\">x-termerna och konstanterna måste vara lika var för sig</p><div class=\"facit-matte\">\\[2k=10\\ \\Rightarrow\\ k=5\\]</div><div class=\"facit-matte\">\\[-k=-1\\ \\Rightarrow\\ k=1\\]</div></li><li><p class=\"facit-rubrik\">Villkoren motsäger varandra</p><p>Inget tal \\(k\\) kan vara både 5 och 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej. x-termen kräver \\(k=5\\) men konstanten \\(k=1\\), så inget \\(k\\) fungerar för alla \\(x\\).</p></div>",
     "ledtrad": "<p>Vilka två villkor ställer x-termen respektive konstanten?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -33109,7 +33309,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.197",
@@ -33215,7 +33416,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Vilket uttryck beskriver ett tal som är 7 mer än en tredjedel av x?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: \\(\\frac{x}{3}+7\\). En tredjedel av x är x/3. Därefter läggs 7 till. I alternativet \\(\\frac{x+7}{3}\\) delas även sjuan med 3.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En tredjedel av \\(x\\)</p><div class=\"facit-matte\">\\[\\frac x3\\]</div></li><li><p class=\"facit-rubrik\">7 mer: lägg till 7 efter divisionen</p><div class=\"facit-matte\">\\[\\frac x3+7\\]</div><p>I \\(\\frac{x+7}{3}\\) delas även 7 med 3, och \\(3x\\) är tre gånger \\(x\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{x}{3}+7\\)</p></div>",
     "ledtrad": "<p>Vilken del av beskrivningen ska delas med tre?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -33233,7 +33434,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Algebraiska uttryck"
     ],
-    "alternativ": [{"txt": "\\(\\frac{x}{3}+7\\)", "ratt": true}, {"txt": "\\(3x+7\\)", "ratt": false, "kommentar": "3x är tre gånger x, inte en tredjedel av x."}, {"txt": "\\(\\frac{7}{3}x\\)", "ratt": false, "kommentar": "Det är en tredjedel av x som ska ökas med 7, inte 7 som ska multipliceras med x."}, {"txt": "\\(\\frac{x+7}{3}\\)", "ratt": false, "kommentar": "Här delas även 7 med 3."}]
+    "alternativ": [
+      {
+        "txt": "\\(\\frac{x}{3}+7\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(3x+7\\)",
+        "ratt": false,
+        "kommentar": "3x är tre gånger x, inte en tredjedel av x."
+      },
+      {
+        "txt": "\\(\\frac{7}{3}x\\)",
+        "ratt": false,
+        "kommentar": "Det är en tredjedel av x som ska ökas med 7, inte 7 som ska multipliceras med x."
+      },
+      {
+        "txt": "\\(\\frac{x+7}{3}\\)",
+        "ratt": false,
+        "kommentar": "Här delas även 7 med 3."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.200",
@@ -33348,7 +33570,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Bestäm k så att \\(4(3x-2)+kx\\) blir lika med 9x − 8 för alla x.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Uttrycket är (12 + k)x − 8.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Därför krävs 12 + k = 9, alltså</p><div class=\"facit-matte\">\\[k=-3\\]</div></div></li><li><p>Konstanten är redan −8.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 4 och samla x-termerna</p><div class=\"facit-matte\">\\[12x-8+kx=(12+k)x-8\\]</div></li><li><p class=\"facit-rubrik\">Konstanten är redan \\(-8\\). x-termerna måste vara lika</p><div class=\"facit-matte\">\\[12+k=9\\ \\Rightarrow\\ k=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=-3\\)</p></div>",
     "ledtrad": "<p>Vilken x-koefficient behövs efter att parentesen tagits bort?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -33367,7 +33589,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.204",
@@ -34841,7 +35064,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Beräkna \\(2x+3y\\) när \\(x=4\\) och \\(y=-2\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt variabeln med talet och räkna</p><div class=\"facit-matte\">\\[2\\cdot4+3\\cdot(-2)=8-6=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\) och \\(y=-2\\)</p><div class=\"facit-matte\">\\[2\\cdot4+3\\cdot(-2)\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut båda produkterna</p><div class=\"facit-matte\">\\[8+(-6)\\]</div></li><li><p class=\"facit-rubrik\">Plus ett negativt tal blir minus</p><div class=\"facit-matte\">\\[8-6=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2</p></div>",
     "ledtrad": "<p>Sätt in respektive värde vid rätt bokstav.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -34859,7 +35082,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.249",
@@ -34873,7 +35097,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Beräkna \\(a^2-2b\\) när \\(a=-3\\) och \\(b=5\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt variabeln med talet och räkna</p><div class=\"facit-matte\">\\[(-3)^2-2\\cdot5=9-10=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(a=-3\\) och \\(b=5\\): hela \\(-3\\) kvadreras</p><div class=\"facit-matte\">\\[(-3)^2-2\\cdot5\\]</div></li><li><p class=\"facit-rubrik\">\\((-3)^2=(-3)\\cdot(-3)=9\\)</p><div class=\"facit-matte\">\\[9-10=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1\\)</p></div>",
     "ledtrad": "<p>Kvadreras hela det negativa talet eller bara trean?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -34891,7 +35115,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.250",
@@ -34905,7 +35130,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Beräkna \\(\\frac{x-y}{z}\\) när \\(x=7\\), \\(y=-5\\) och \\(z=4\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt variabeln med talet och räkna</p><div class=\"facit-matte\">\\[\\frac{7-(-5)}{4}=\\frac{12}{4}=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in värdena, med parentes runt \\(-5\\)</p><div class=\"facit-matte\">\\[\\frac{7-(-5)}{4}\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut täljaren först</p><div class=\"facit-matte\">\\[7-(-5)=7+5=12\\]</div></li><li><p class=\"facit-rubrik\">Dela med nämnaren</p><div class=\"facit-matte\">\\[\\frac{12}{4}=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></div>",
     "ledtrad": "<p>Beräkna hela täljaren innan du dividerar.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -34923,7 +35148,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.251",
@@ -34937,7 +35163,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Beräkna \\(3ab-2a^2\\) när \\(a=-2\\) och \\(b=5\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt variabeln med talet och räkna</p><div class=\"facit-matte\">\\[3\\cdot(-2)\\cdot5-2\\cdot(-2)^2=-30-8=-38\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-38\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(a=-2\\) och \\(b=5\\)</p><div class=\"facit-matte\">\\[3\\cdot(-2)\\cdot5-2\\cdot(-2)^2\\]</div></li><li><p class=\"facit-rubrik\">Första termen: \\(3ab\\)</p><div class=\"facit-matte\">\\[3\\cdot(-2)\\cdot5=-30\\]</div></li><li><p class=\"facit-rubrik\">Andra termen: potensen före multiplikationen</p><div class=\"facit-matte\">\\[2\\cdot(-2)^2=2\\cdot4=8\\]</div></li><li><p class=\"facit-rubrik\">Dra den andra termen från den första</p><div class=\"facit-matte\">\\[-30-8=-38\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-38\\)</p></div>",
     "ledtrad": "<p>Håll isär produkten 3ab och termen 2a².</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -34955,7 +35181,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.252",
@@ -34969,7 +35196,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>För \\(x=2\\) och \\(y=3\\), bestäm värdet av \\(x^2y-xy^2\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt variabeln med talet och räkna</p><div class=\"facit-matte\">\\[2^2\\cdot3-2\\cdot3^2=12-18=-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-6\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\) och \\(y=3\\)</p><div class=\"facit-matte\">\\[2^2\\cdot3-2\\cdot3^2\\]</div></li><li><p class=\"facit-rubrik\">I första termen kvadreras 2, i andra termen 3</p><div class=\"facit-matte\">\\[4\\cdot3-2\\cdot9\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut produkterna och subtrahera</p><div class=\"facit-matte\">\\[12-18=-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-6\\)</p></div>",
     "ledtrad": "<p>Kvadraten hör till olika variabler i de två termerna.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -34987,7 +35214,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.253",
@@ -35001,7 +35229,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En taxi tar 55 kr i startavgift och 14 kr per kilometer. Vilket uttryck beskriver priset för \\(x\\) kilometer?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Startavgiften 55 kr betalas en gång.</p></li><li><p>Körsträckan x kostar 14x kr.</p></li><li><p>Totalt blir det \\(55+14x\\) kr.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x\\) km kostar 14 kr per kilometer</p><div class=\"facit-matte\">\\[14\\cdot x=14x\\,\\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">Startavgiften läggs till en gång</p><div class=\"facit-matte\">\\[55+14x\\]</div><p>Kontroll: 0 km kostar 55 kr, och 1 km kostar \\(55+14=69\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(55+14x\\)</p></div>",
     "ledtrad": "<p>Vilken kostnad finns även när körsträckan är noll?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -35020,7 +35248,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Algebraiska uttryck"
     ],
-    "alternativ": [{"txt": "\\(55+14x\\)", "ratt": true}, {"txt": "\\(55x+14\\)", "ratt": false, "kommentar": "Det är omvänt: 14 kr per km ska multipliceras med x."}, {"txt": "\\(14+55/x\\)", "ratt": false, "kommentar": "Priset per km ska multipliceras med antalet km."}]
+    "alternativ": [
+      {
+        "txt": "\\(55+14x\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(55x+14\\)",
+        "ratt": false,
+        "kommentar": "Det är omvänt: 14 kr per km ska multipliceras med x."
+      },
+      {
+        "txt": "\\(14+55/x\\)",
+        "ratt": false,
+        "kommentar": "Priset per km ska multipliceras med antalet km."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.254",
@@ -35135,7 +35379,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En mängd minskas först med 12 och därefter multipliceras resultatet med 5. Om ursprungsvärdet är \\(x\\), vilket uttryck beskriver slutvärdet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Först blir mängden x − 12.</p></li><li><p>Hela den mängden multipliceras med 5, så uttrycket är 5(x − 12).</p></li></ol><p class=\"facit-svar\">Svar: \\(5(x-12)\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Först minskas mängden med 12</p><div class=\"facit-matte\">\\[x-12\\]</div></li><li><p class=\"facit-rubrik\">Hela resultatet multipliceras med 5: sätt parentes</p><div class=\"facit-matte\">\\[5(x-12)\\]</div><p>Utan parentes, \\(5x-12\\), multipliceras bara \\(x\\) med 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5(x-12)\\)</p></div>",
     "ledtrad": "<p>Vilket resultat ska multipliceras med 5?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -35153,7 +35397,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Algebraiska uttryck"
     ],
-    "alternativ": [{"txt": "\\(5x-12\\)", "ratt": false, "kommentar": "Här multipliceras bara x med 5, och 12 dras bort efteråt."}, {"txt": "\\(5(x-12)\\)", "ratt": true}, {"txt": "\\(x-60\\)", "ratt": false, "kommentar": "Här multipliceras inte x med 5."}]
+    "alternativ": [
+      {
+        "txt": "\\(5x-12\\)",
+        "ratt": false,
+        "kommentar": "Här multipliceras bara x med 5, och 12 dras bort efteråt."
+      },
+      {
+        "txt": "\\(5(x-12)\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(x-60\\)",
+        "ratt": false,
+        "kommentar": "Här multipliceras inte x med 5."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.258",
@@ -36170,7 +36430,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Taxibolag A tar 55 kr i startavgift och 18 kr per kilometer. Bolag B tar 85 kr i startavgift och 15 kr per kilometer. Hur många kronor billigare är B än A för en resa på 16 km?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">A kostar</p><div class=\"facit-matte\">\\[55+18\\cdot 16=343\\,\\mathrm{kr}\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">B kostar</p><div class=\"facit-matte\">\\[85+15\\cdot 16=325\\,\\mathrm{kr}\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Skillnaden är</p><div class=\"facit-matte\">\\[343-325=18\\,\\mathrm{kr}\\]</div></div></li><li><p>Alternativt är prisskillnaden 3x − 30 och vid x = 16 blir den 18.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset hos A för 16 km</p><div class=\"facit-matte\">\\[55+18\\cdot16=55+288=343\\,\\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">Priset hos B för 16 km</p><div class=\"facit-matte\">\\[85+15\\cdot16=85+240=325\\,\\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden</p><div class=\"facit-matte\">\\[343-325=18\\,\\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 kr</p></div>",
     "ledtrad": "<p>Jämför hela priserna, inklusive startavgifterna.</p>",
     "niva": "E",
     "poang": "2/0/0",
@@ -36189,7 +36449,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.402",
@@ -36404,7 +36665,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 2,
     "t": "<p>Förenkla \\((x+3)(x-5)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera varje term i den första parentesen med varje term i den andra</p><div class=\"facit-matte\">\\[(x+3)(x-5)=x^2-5x+3x-15\\]</div></li><li><p class=\"facit-rubrik\">Samla variabeltermerna för sig och konstanterna för sig</p><div class=\"facit-matte\">\\[x^2-2x-15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-2x-15\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(x\\) och 3 med både \\(x\\) och \\(-5\\)</p><div class=\"facit-matte\">\\[(x+3)(x-5)=x^2-5x+3x-15\\]</div></li><li><p class=\"facit-rubrik\">Samla x-termerna: \\(-5x+3x=-2x\\)</p><div class=\"facit-matte\">\\[x^2-2x-15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-2x-15\\)</p></div>",
     "ledtrad": "<p>Kontrollera tecknet på de produkter som innehåller −5.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -36421,7 +36682,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.409",
@@ -36436,7 +36698,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 2,
     "t": "<p>Förenkla \\((2x-1)^2\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv kvadraten som en produkt</p><div class=\"facit-matte\">\\[(2x-1)^2=(2x-1)(2x-1)\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera varje term i den första parentesen med varje term i den andra</p><div class=\"facit-matte\">\\[4x^2-2x-2x+1=4x^2-4x+1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4x^2-4x+1\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\((2x-1)^2\\) är \\((2x-1)\\) gånger sig själv</p><div class=\"facit-matte\">\\[(2x-1)^2=(2x-1)(2x-1)\\]</div></li><li><p class=\"facit-rubrik\">Fyra produkter, och de två mittersta är båda \\(-2x\\)</p><div class=\"facit-matte\">\\[4x^2-2x-2x+1=4x^2-4x+1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4x^2-4x+1\\)</p></div>",
     "ledtrad": "<p>Skriv kvadraten som två lika parenteser om du är osäker på mittentermen.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -36453,7 +36715,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.410",
@@ -36467,7 +36730,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Förenkla \\(3(x-5)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[3(x-5)=3x-3\\cdot5=3x-15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x-15\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera 3 med både \\(x\\) och \\(-5\\)</p><div class=\"facit-matte\">\\[3(x-5)=3x-3\\cdot5=3x-15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x-15\\)</p></div>",
     "ledtrad": "<p>Vilka två termer får du när trean multipliceras in?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -36485,7 +36748,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.411",
@@ -36499,7 +36763,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Förenkla \\(-4(2x+3)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[-4(2x+3)=(-4)\\cdot2x+(-4)\\cdot3=-8x-12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-8x-12\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(-4\\) med både \\(2x\\) och 3</p><div class=\"facit-matte\">\\[-4(2x+3)=(-4)\\cdot2x+(-4)\\cdot3=-8x-12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-8x-12\\)</p></div>",
     "ledtrad": "<p>Vilket tecken får vardera produkten?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -36517,7 +36781,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.412",
@@ -36531,7 +36796,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Förenkla \\(5(3a-2)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[5(3a-2)=15a-10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(15a-10\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera 5 med både \\(3a\\) och \\(-2\\)</p><div class=\"facit-matte\">\\[5(3a-2)=15a-10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(15a-10\\)</p></div>",
     "ledtrad": "<p>Femman multiplicerar även termen −2.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -36549,7 +36814,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.413",
@@ -36564,7 +36830,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "t": "<p>Bestäm talen a och b så att \\(-2(4y-7)=ay+b\\) gäller för alla y.</p>",
     "kgInstruktion": "Skriv a och b i var sitt fält.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[-2(4y-7)=-8y+14\\]</div></li><li><p class=\"facit-rubrik\">Jämför med \\(ay+b\\)</p><div class=\"facit-matte\">\\[a=-8,\\quad b=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=-8,\\ b=14\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(-2\\) med både \\(4y\\) och \\(-7\\)</p><div class=\"facit-matte\">\\[-2(4y-7)=-8y+14\\]</div></li><li><p class=\"facit-rubrik\">Jämför med \\(ay+b\\)</p><div class=\"facit-matte\">\\[a=-8,\\quad b=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=-8,\\ b=14\\)</p></div>",
     "ledtrad": "<p>Vilken term innehåller y och vilken är konstant?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -36593,7 +36859,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.414",
@@ -36738,7 +37005,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 1,
     "t": "<p>Utveckling av (x + 4)(x − 7) ger x² + kx − 28. Bestäm k utan att först beräkna något värde på x.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>De två x-termerna blir −7x och 4x.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Summan är −3x, så</p><div class=\"facit-matte\">\\[k=-3\\]</div></div></li><li><p>De övriga produkterna är x² och −28.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">x-termerna kommer från \\(x\\cdot(-7)\\) och \\(4\\cdot x\\)</p><div class=\"facit-matte\">\\[-7x+4x=-3x\\]</div></li><li><p class=\"facit-rubrik\">Koefficienten för \\(x\\) är \\(k\\)</p><div class=\"facit-matte\">\\[k=-3\\]</div><p>De övriga produkterna, \\(x\\cdot x=x^2\\) och \\(4\\cdot(-7)=-28\\), stämmer med uttrycket.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=-3\\)</p></div>",
     "ledtrad": "<p>Vilka två produkter ger termer av första graden?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -36755,7 +37022,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.419",
@@ -36770,7 +37038,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 2,
     "t": "<p>Förenkla \\((2x-3)(x+5)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera varje term i den första parentesen med varje term i den andra</p><div class=\"facit-matte\">\\[(2x-3)(x+5)=2x^2+10x-3x-15\\]</div></li><li><p class=\"facit-rubrik\">Samla variabeltermerna för sig och konstanterna för sig</p><div class=\"facit-matte\">\\[2x^2+7x-15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x^2+7x-15\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(2x\\) och \\(-3\\) med både \\(x\\) och 5</p><div class=\"facit-matte\">\\[(2x-3)(x+5)=2x^2+10x-3x-15\\]</div></li><li><p class=\"facit-rubrik\">Samla x-termerna: \\(10x-3x=7x\\)</p><div class=\"facit-matte\">\\[2x^2+7x-15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x^2+7x-15\\)</p></div>",
     "ledtrad": "<p>Skriv alla fyra produkter innan du samlar x-termerna.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -36787,7 +37055,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.420",
@@ -36802,7 +37071,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 2,
     "t": "<p>Förenkla \\((3a+2)^2\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv kvadraten som en produkt</p><div class=\"facit-matte\">\\[(3a+2)^2=(3a+2)(3a+2)\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera varje term i den första parentesen med varje term i den andra</p><div class=\"facit-matte\">\\[9a^2+6a+6a+4=9a^2+12a+4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9a^2+12a+4\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\((3a+2)^2\\) är \\((3a+2)\\) gånger sig själv</p><div class=\"facit-matte\">\\[(3a+2)^2=(3a+2)(3a+2)\\]</div></li><li><p class=\"facit-rubrik\">Fyra produkter, och de två mittersta är båda \\(6a\\)</p><div class=\"facit-matte\">\\[9a^2+6a+6a+4=9a^2+12a+4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9a^2+12a+4\\)</p></div>",
     "ledtrad": "<p>Även produkten mellan de två olika termerna ingår.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -36819,7 +37088,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.421",
@@ -36834,7 +37104,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 1,
     "t": "<p>Bestäm värdet av 49 · 51. Välj själv beräkningsmetod.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv talen som summa och skillnad av 50</p><div class=\"facit-matte\">\\[49\\cdot51=(50-1)(50+1)\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera varje term i den första parentesen med varje term i den andra</p><div class=\"facit-matte\">\\[50^2+50-50-1=2\\,500-1=2\\,499\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 499</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv talen som summa och skillnad av 50</p><div class=\"facit-matte\">\\[49\\cdot51=(50-1)(50+1)\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera parenteserna: \\(50\\) och \\(-50\\) tar ut varandra</p><div class=\"facit-matte\">\\[50^2+50-50-1=2\\,500-1=2\\,499\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 499</p></div>",
     "ledtrad": "<p>Ligger faktorerna lika långt från något enkelt tal?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -36851,7 +37121,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.430",
@@ -37596,7 +37867,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Vilket tal ska stå i rutan för att \\(6(2x-\\square)=12x-30\\) ska gälla för alla x?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Konstanten blir −6 gånger talet i rutan.</p></li><li><p>Därför ska 6 gånger talet vara 30, vilket ger 5.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Kontroll:</p><div class=\"facit-matte\">\\[6 \\left(2 x-5\\right)=12 x-30\\]</div></div></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konstanten kommer från 6 gånger talet i rutan</p><div class=\"facit-matte\">\\[6\\cdot\\square=30\\ \\Rightarrow\\ \\square=5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[6(2x-5)=12x-30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></div>",
     "ledtrad": "<p>Hur uppstår konstanten −30?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -37615,7 +37886,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.452",
@@ -37629,7 +37901,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Förenkla \\(-4(3-2a)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[-4(3-2a)=-12+8a=8a-12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8a-12\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(-4\\) med båda termerna: \\((-4)\\cdot(-2a)=8a\\)</p><div class=\"facit-matte\">\\[-4(3-2a)=-12+8a=8a-12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8a-12\\)</p></div>",
     "ledtrad": "<p>Kontrollera särskilt produkten av −4 och −2a.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -37647,7 +37919,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.453",
@@ -37662,7 +37935,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 1,
     "t": "<p>Förenkla \\(2x(x+4)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[2x(x+4)=2x\\cdot x+2x\\cdot4=2x^2+8x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x^2+8x\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(2x\\) med båda termerna: \\(2x\\cdot x=2x^2\\)</p><div class=\"facit-matte\">\\[2x(x+4)=2x\\cdot x+2x\\cdot4=2x^2+8x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x^2+8x\\)</p></div>",
     "ledtrad": "<p>Vad blir x gånger x?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -37679,7 +37952,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.454",
@@ -37694,7 +37968,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 2,
     "t": "<p>Förenkla \\(x(3x-2)+2(x^2+x)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[x(3x-2)+2(x^2+x)=3x^2-2x+2x^2+2x\\]</div></li><li><p class=\"facit-rubrik\">Samla variabeltermerna för sig och konstanterna för sig</p><div class=\"facit-matte\">\\[5x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5x^2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(x\\) och 2 i sina parenteser</p><div class=\"facit-matte\">\\[x(3x-2)+2(x^2+x)=3x^2-2x+2x^2+2x\\]</div></li><li><p class=\"facit-rubrik\">Samla: \\(3x^2+2x^2=5x^2\\) och \\(-2x+2x=0\\)</p><div class=\"facit-matte\">\\[5x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5x^2\\)</p></div>",
     "ledtrad": "<p>Håll x²-termerna och x-termerna åtskilda.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -37711,7 +37985,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.455",
@@ -37726,7 +38001,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 1,
     "t": "<p>Förenkla \\(5-2(3x-4)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[5-2(3x-4)=5-6x+8\\]</div></li><li><p class=\"facit-rubrik\">Samla variabeltermerna för sig och konstanterna för sig</p><div class=\"facit-matte\">\\[13-6x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(13-6x\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(-2\\): \\((-2)\\cdot(-4)=8\\)</p><div class=\"facit-matte\">\\[5-2(3x-4)=5-6x+8\\]</div></li><li><p class=\"facit-rubrik\">Samla talen: \\(5+8=13\\)</p><div class=\"facit-matte\">\\[13-6x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(13-6x\\)</p></div>",
     "ledtrad": "<p>Vilket tecken får produkten (−2)(−4)?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -37743,7 +38018,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.456",
@@ -37758,7 +38034,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 2,
     "t": "<p>Förenkla \\(-(2x-7)-(3-x)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett minustecken framför en parentes byter tecken på alla termer i den</p><div class=\"facit-matte\">\\[-(2x-7)-(3-x)=-2x+7-3+x\\]</div></li><li><p class=\"facit-rubrik\">Samla variabeltermerna för sig och konstanterna för sig</p><div class=\"facit-matte\">\\[-x+4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-x+4\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett minustecken framför en parentes byter tecken på alla termer i den</p><div class=\"facit-matte\">\\[-(2x-7)-(3-x)=-2x+7-3+x\\]</div></li><li><p class=\"facit-rubrik\">Samla: \\(-2x+x=-x\\) och \\(7-3=4\\)</p><div class=\"facit-matte\">\\[-x+4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-x+4\\)</p></div>",
     "ledtrad": "<p>Båda minustecknen påverkar varsin hel parentes.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -37775,7 +38051,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.457",
@@ -37790,7 +38067,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 2,
     "t": "<p>Förenkla \\(-2(x-3)+x(4-x)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[-2(x-3)+x(4-x)=-2x+6+4x-x^2\\]</div></li><li><p class=\"facit-rubrik\">Samla variabeltermerna för sig och konstanterna för sig</p><div class=\"facit-matte\">\\[-x^2+2x+6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-x^2+2x+6\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(-2\\) och \\(x\\) i sina parenteser</p><div class=\"facit-matte\">\\[-2(x-3)+x(4-x)=-2x+6+4x-x^2\\]</div></li><li><p class=\"facit-rubrik\">Samla x-termerna: \\(-2x+4x=2x\\)</p><div class=\"facit-matte\">\\[-x^2+2x+6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-x^2+2x+6\\)</p></div>",
     "ledtrad": "<p>Behandla parenteserna var för sig och samla sedan lika termer.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -37807,7 +38084,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.458",
@@ -37822,7 +38100,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 2,
     "t": "<p>En rektangel har sidlängderna x + a och x + b, där a och b är positiva heltal. Arean är x² + 8x + 15 för alla x &gt; 0. Bestäm a och b i stigande ordning.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Utveckling ger x² + (a + b)x + ab.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Därför ska a + b = 8 och</p><div class=\"facit-matte\">\\[a b=15\\]</div></div></li><li><p>De positiva faktorparen till 15 är 1 och 15 samt 3 och 5.</p></li><li><p>Bara 3 och 5 har summan 8.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera parenteserna</p><div class=\"facit-matte\">\\[(x+a)(x+b)=x^2+(a+b)x+ab\\]</div></li><li><p class=\"facit-rubrik\">Jämför med \\(x^2+8x+15\\)</p><div class=\"facit-matte\">\\[a+b=8\\]</div><div class=\"facit-matte\">\\[ab=15\\]</div></li><li><p class=\"facit-rubrik\">Pröva positiva faktorpar till 15</p><p>1 och 15 har summan 16. 3 och 5 har summan 8.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=3\\) och \\(b=5\\)</p></div>",
     "ledtrad": "<p>Vilka villkor får du på summan och produkten av a och b?</p>",
     "niva": "C",
     "poang": "0/1/0",
@@ -37851,7 +38129,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.459",
@@ -37866,7 +38145,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 2,
     "t": "<p>Förenkla \\((2x-3)^2\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv kvadraten som en produkt</p><div class=\"facit-matte\">\\[(2x-3)^2=(2x-3)(2x-3)\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera varje term i den första parentesen med varje term i den andra</p><div class=\"facit-matte\">\\[4x^2-6x-6x+9=4x^2-12x+9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4x^2-12x+9\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\((2x-3)^2\\) är \\((2x-3)\\) gånger sig själv</p><div class=\"facit-matte\">\\[(2x-3)^2=(2x-3)(2x-3)\\]</div></li><li><p class=\"facit-rubrik\">Fyra produkter, och de två mittersta är båda \\(-6x\\)</p><div class=\"facit-matte\">\\[4x^2-6x-6x+9=4x^2-12x+9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4x^2-12x+9\\)</p></div>",
     "ledtrad": "<p>Vilka två termer multipliceras i kvadreringsregelns mittenterm?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -37883,7 +38162,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.460",
@@ -37898,7 +38178,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 3,
     "t": "<p>Låt D = (x + a)² − (x − a)² för reella x och a. Härled en förenklad form och bestäm precis när D är positivt, negativt respektive noll. Undersök också när D är oberoende av x.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Utveckling ger</p><div class=\"facit-matte\">\\[D=x^{2}+2 a x+a^{2}-\\left(x^{2}-2 a x+a^{2}\\right)=4 a x\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Därför är D positivt när a och x har samma tecken, negativt när de har olika tecken och noll om a = 0 eller</p><div class=\"facit-matte\">\\[x=0\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">För ett fast a är uttrycket oberoende av x precis när</p><div class=\"facit-matte\">\\[a=0\\]</div></div></li><li><p>Då är värdet alltid 0; för a ≠ 0 ändras värdet när x ändras.</p></li><li><p><strong>Kontrollera ditt resonemang:</strong> Behandlar du samma tecken, olika tecken och noll samt villkoret för att uttrycket ska vara oberoende av x?</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsreglerna: \\((x\\pm a)^2=x^2\\pm2ax+a^2\\)</p><div class=\"facit-matte\">\\[D=x^2+2ax+a^2-(x^2-2ax+a^2)\\]</div></li><li><p class=\"facit-rubrik\">\\(x^2\\) och \\(a^2\\) tar ut varandra</p><div class=\"facit-matte\">\\[D=4ax\\]</div></li><li><p class=\"facit-rubrik\">Tecknet på \\(D\\) är tecknet på produkten \\(ax\\)</p><p>\\(D\\gt0\\) när \\(a\\) och \\(x\\) har samma tecken, \\(D\\lt0\\) när de har olika tecken och \\(D=0\\) när \\(a=0\\) eller \\(x=0\\).</p></li><li><p class=\"facit-rubrik\">Oberoende av \\(x\\)</p><p>För ett fast \\(a\\) beror \\(4ax\\) inte av \\(x\\) bara när \\(a=0\\). Då är \\(D=0\\) för alla \\(x\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(D=4ax\\). Positivt vid samma tecken, negativt vid olika tecken, noll när \\(a=0\\) eller \\(x=0\\). Oberoende av \\(x\\) bara när \\(a=0\\).</p></div>",
     "ledtrad": "<p>Vilka termer tar ut varandra när hela den andra kvadraten subtraheras?</p>",
     "niva": "A",
     "poang": "0/0/3",
@@ -37916,7 +38196,8 @@ window.BANKMA1 = [
     "traningsniva": 5,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.461",
@@ -37930,7 +38211,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Beräkna värdet av uttrycket \\(2x^2-5x\\) när \\(x=-3\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt variabeln med talet och räkna</p><div class=\"facit-matte\">\\[2\\cdot(-3)^2-5\\cdot(-3)=18+15=33\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 33</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=-3\\) med parentes</p><div class=\"facit-matte\">\\[2\\cdot(-3)^2-5\\cdot(-3)\\]</div></li><li><p class=\"facit-rubrik\">Kvadraten gäller bara \\(x\\), inte 2</p><div class=\"facit-matte\">\\[2\\cdot(-3)^2=2\\cdot9=18\\]</div></li><li><p class=\"facit-rubrik\">Andra termen: \\(-5\\cdot(-3)=15\\)</p><div class=\"facit-matte\">\\[18+15=33\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 33</p></div>",
     "ledtrad": "<p>Vilka delar av uttrycket påverkas av kvadraten?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -37948,7 +38229,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.462",
@@ -38766,7 +39048,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Beräkna \\(2x\\) när \\(x=5\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt variabeln med talet och räkna</p><div class=\"facit-matte\">\\[2\\cdot5=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(2x\\) betyder \\(2\\cdot x\\)</p><div class=\"facit-matte\">\\[2\\cdot5=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10</p></div>",
     "ledtrad": "<p>När ett tal står direkt framför en variabel betyder det multiplikation.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -38784,7 +39066,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.905",
@@ -38832,7 +39115,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Beräkna \\(5a-2\\) när \\(a=3\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt variabeln med talet och räkna</p><div class=\"facit-matte\">\\[5\\cdot3-2=15-2=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(a=3\\)</p><div class=\"facit-matte\">\\[5\\cdot3-2\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationen före subtraktionen</p><div class=\"facit-matte\">\\[15-2=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13</p></div>",
     "ledtrad": "<p>Vilken operation ska göras först?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -38850,7 +39133,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.907",
@@ -38865,7 +39149,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "t": "<p>Vilket påstående om x² och 2x stämmer när x = 3?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x^2=x\\cdot x\\) men \\(2x=2\\cdot x\\)</p><div class=\"facit-matte\">\\[x^2=3\\cdot3=9,\\qquad2x=2\\cdot3=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2=9\\) och \\(2x=6\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x^2=x\\cdot x\\) men \\(2x=2\\cdot x\\)</p><div class=\"facit-matte\">\\[x^2=3\\cdot3=9\\]</div><div class=\"facit-matte\">\\[2x=2\\cdot3=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2=9\\) och \\(2x=6\\)</p></div>",
     "ledtrad": "<p>Jämför vad en exponent och en faktor betyder.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -38884,7 +39168,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Algebraiska uttryck"
     ],
-    "alternativ": [{"txt": "x² = 6 och 2x = 9.", "ratt": false, "kommentar": "3² betyder 3·3=9, medan 2·3=6."}, {"txt": "x² = 6 och 2x = 6.", "ratt": false, "kommentar": "2·3=6, men 3² betyder 3·3=9."}, {"txt": "x² = 9 och 2x = 9.", "ratt": false, "kommentar": "3² är 9, men 2·3 är 6 och inte 9."}, {"txt": "x² = 9 och 2x = 6.", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "x² = 6 och 2x = 9.",
+        "ratt": false,
+        "kommentar": "3² betyder 3·3=9, medan 2·3=6."
+      },
+      {
+        "txt": "x² = 6 och 2x = 6.",
+        "ratt": false,
+        "kommentar": "2·3=6, men 3² betyder 3·3=9."
+      },
+      {
+        "txt": "x² = 9 och 2x = 9.",
+        "ratt": false,
+        "kommentar": "3² är 9, men 2·3 är 6 och inte 9."
+      },
+      {
+        "txt": "x² = 9 och 2x = 6.",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.908",
@@ -40580,7 +40885,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Förenkla \\(2(x+3)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[2(x+3)=2x+2\\cdot3=2x+6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x+6\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera 2 med både \\(x\\) och 3</p><div class=\"facit-matte\">\\[2(x+3)=2x+2\\cdot3=2x+6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x+6\\)</p></div>",
     "ledtrad": "<p>Båda termerna i parentesen ingår två gånger.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -40598,7 +40903,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.961",
@@ -40613,7 +40919,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 1,
     "t": "<p>Förenkla \\(5(x+1)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[5(x+1)=5x+5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5x+5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera 5 med både \\(x\\) och 1</p><div class=\"facit-matte\">\\[5(x+1)=5x+5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5x+5\\)</p></div>",
     "ledtrad": "<p>Vilka två produkter ger femman?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -40630,7 +40936,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.962",
@@ -40645,7 +40952,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 1,
     "t": "<p>Förenkla \\(3(2x+4)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[3(2x+4)=6x+12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6x+12\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera 3 med både \\(2x\\) och 4</p><div class=\"facit-matte\">\\[3(2x+4)=6x+12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6x+12\\)</p></div>",
     "ledtrad": "<p>Multiplicera trean med båda termerna.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -40662,42 +40969,44 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
-  "id": "1.963",
-  "kap": 1,
-  "omr": "multiplicera_uttryck",
-  "kurs": [
-    "1a",
-    "1b",
-    "1c"
-  ],
-  "geogebra": false,
-  "miniräknare": true,
-  "arbetsinsats": 1,
-  "t": "<p>En penna kostar \\(x\\) kr. Skriv ett förenklat uttryck för priset på fyra sådana pennor.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Fyra pennor kostar fyra gånger priset för en penna. När ett tal multipliceras med en bokstav kan multiplikationstecknet utelämnas.</p><div class=\"facit-matte\">\\[4\\cdot x=4x\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(4x\\) kr.</p></div>",
-  "ledtrad": "<p>Hur får du totalpriset när varje penna kostar lika mycket?</p>",
-  "niva": "E",
-  "poang": "1/0/0",
-  "familj": "Multiplikation av tal och bokstäver",
-  "formaga": [
-    "procedur"
-  ],
-  "svarstyp": "uttryck",
-  "rättSvar": "4x",
-  "tolerans": null,
-  "självrättning": true,
-  "svarFormat": "förenklat_polynom",
-  "traningsniva": 1,
-  "spel": true,
-  "familjTidigare": [
-    "Parentesräkning",
-    "Multiplicera in i en parentes"
-  ],
-  "svarEnhet": "kr"
-},
+    "id": "1.963",
+    "kap": 1,
+    "omr": "multiplicera_uttryck",
+    "kurs": [
+      "1a",
+      "1b",
+      "1c"
+    ],
+    "geogebra": false,
+    "miniräknare": true,
+    "arbetsinsats": 1,
+    "t": "<p>En penna kostar \\(x\\) kr. Skriv ett förenklat uttryck för priset på fyra sådana pennor.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fyra pennor kostar fyra gånger så mycket som en</p><div class=\"facit-matte\">\\[4\\cdot x=4x\\]</div><p>Multiplikationstecknet mellan ett tal och en bokstav kan utelämnas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4x\\) kr.</p></div>",
+    "ledtrad": "<p>Hur får du totalpriset när varje penna kostar lika mycket?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "familj": "Multiplikation av tal och bokstäver",
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "rättSvar": "4x",
+    "tolerans": null,
+    "självrättning": true,
+    "svarFormat": "förenklat_polynom",
+    "traningsniva": 1,
+    "spel": true,
+    "familjTidigare": [
+      "Parentesräkning",
+      "Multiplicera in i en parentes"
+    ],
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+  },
   {
     "id": "1.964",
     "kap": 1,
@@ -40742,7 +41051,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Förenkla \\(-2(x+1)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[-2(x+1)=-2x-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2x-2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(-2\\) med både \\(x\\) och 1</p><div class=\"facit-matte\">\\[-2(x+1)=-2x-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2x-2\\)</p></div>",
     "ledtrad": "<p>Multiplicera båda termerna med hela faktorn −2.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -40760,7 +41069,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.966",
@@ -40775,7 +41085,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 1,
     "t": "<p>Sam faktoriserar −3x + 6 som −3(x + 2). Hur kan man kontrollera att det är fel?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: \\(-3(x+2)=-3x-6\\). Den föreslagna produkten ger konstanten −6 i stället för +6. Rätt faktorisering är −3(x − 2).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontrollera en faktorisering genom att multiplicera in</p><div class=\"facit-matte\">\\[-3(x+2)=-3x-6\\]</div></li><li><p class=\"facit-rubrik\">Jämför med det ursprungliga uttrycket</p><p>Konstanten blir \\(-6\\), inte \\(+6\\). Rätt faktorisering är \\(-3(x-2)\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-3(x+2)=-3x-6\\)</p></div>",
     "ledtrad": "<p>Vilken konstant uppstår när −3 multipliceras med +2?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -40793,7 +41103,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Parentesräkning"
     ],
-    "alternativ": [{"txt": "\\(-3(x+2)=-3x+6\\)", "ratt": false, "kommentar": "−3 · 2 = −6, inte +6. Det är just det felet som ska upptäckas."}, {"txt": "\\(-3(x+2)=3x-6\\)", "ratt": false, "kommentar": "−3 · x = −3x, inte 3x."}, {"txt": "\\(-3(x+2)=-3x-6\\)", "ratt": true}, {"txt": "\\(-3(x+2)=3x+6\\)", "ratt": false, "kommentar": "−3 · x = −3x och −3 · 2 = −6."}]
+    "alternativ": [
+      {
+        "txt": "\\(-3(x+2)=-3x+6\\)",
+        "ratt": false,
+        "kommentar": "−3 · 2 = −6, inte +6. Det är just det felet som ska upptäckas."
+      },
+      {
+        "txt": "\\(-3(x+2)=3x-6\\)",
+        "ratt": false,
+        "kommentar": "−3 · x = −3x, inte 3x."
+      },
+      {
+        "txt": "\\(-3(x+2)=-3x-6\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(-3(x+2)=3x+6\\)",
+        "ratt": false,
+        "kommentar": "−3 · x = −3x och −3 · 2 = −6."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.967",
@@ -40872,7 +41203,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 2,
     "t": "<p>Förenkla \\((x+1)(x+2)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera varje term i den första parentesen med varje term i den andra</p><div class=\"facit-matte\">\\[(x+1)(x+2)=x^2+2x+x+2\\]</div></li><li><p class=\"facit-rubrik\">Samla variabeltermerna för sig och konstanterna för sig</p><div class=\"facit-matte\">\\[x^2+3x+2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+3x+2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(x\\) och 1 med både \\(x\\) och 2</p><div class=\"facit-matte\">\\[(x+1)(x+2)=x^2+2x+x+2\\]</div></li><li><p class=\"facit-rubrik\">Samla x-termerna: \\(2x+x=3x\\)</p><div class=\"facit-matte\">\\[x^2+3x+2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+3x+2\\)</p></div>",
     "ledtrad": "<p>Varje parentes har två termer; hur många produkter behöver du?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -40889,7 +41220,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.970",
@@ -43034,7 +43366,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Bestäm värdet av \\(3x-5\\) då \\(x=4\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt variabeln med talet och räkna</p><div class=\"facit-matte\">\\[3\\cdot4-5=12-5=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\)</p><div class=\"facit-matte\">\\[3\\cdot4-5\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationen före subtraktionen</p><div class=\"facit-matte\">\\[12-5=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7</p></div>",
     "familj": "Värdet av ett uttryck",
     "geogebra": false,
     "miniräknare": false,
@@ -43046,13 +43378,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Byt ut x mot talet. Tänk på att multiplikationen ska göras först.</p>",
+    "ledtrad": "<p>Vad är \\(3\\cdot4\\)? Dra sedan bort 5.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1033",
@@ -43066,7 +43399,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Bestäm värdet av \\(-2x+9\\) då \\(x=3\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt variabeln med talet och räkna</p><div class=\"facit-matte\">\\[-2\\cdot3+9=-6+9=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\)</p><div class=\"facit-matte\">\\[-2\\cdot3+9\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationen först: \\(-2\\cdot3=-6\\)</p><div class=\"facit-matte\">\\[-6+9=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></div>",
     "familj": "Värdet av ett uttryck",
     "geogebra": false,
     "miniräknare": false,
@@ -43078,13 +43411,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Byt ut x mot talet. Tänk på att multiplikationen ska göras först.</p>",
+    "ledtrad": "<p>Termen \\(-2x\\) är negativ när \\(x\\) är positivt. Vad blir \\(-2\\cdot3\\)?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1034",
@@ -43098,7 +43432,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Bestäm värdet av \\(6x+1\\) då \\(x=-2\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt variabeln med talet och räkna</p><div class=\"facit-matte\">\\[6\\cdot(-2)+1=-12+1=-11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-11\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=-2\\) med parentes</p><div class=\"facit-matte\">\\[6\\cdot(-2)+1\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationen först: \\(6\\cdot(-2)=-12\\)</p><div class=\"facit-matte\">\\[-12+1=-11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-11\\)</p></div>",
     "familj": "Värdet av ett uttryck",
     "geogebra": false,
     "miniräknare": false,
@@ -43110,13 +43444,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Byt ut x mot talet. Tänk på att multiplikationen ska göras först.</p>",
+    "ledtrad": "<p>Skriv \\(6\\cdot(-2)\\). Positivt gånger negativt blir negativt.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1108",
@@ -43130,7 +43465,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Tre heltal följer direkt efter varandra. Det minsta talet är \\(n\\).</p><p>Teckna ett så enkelt uttryck som möjligt för medelvärdet av de tre talen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Talen är \\(n\\),</p></li><li><p>\\(n+1\\) och \\(n+2\\).</p></li><li><p>Summan är \\(3n+3\\).</p></li><li><p>\\[\\text{medelvärde}=\\frac{3n+3}{3}=n+1.\\]</p></li><li><p>Medelvärdet är alltså alltid det mittersta talet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n+1\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv talen med \\(n\\)</p><div class=\"facit-matte\">\\[n,\\quad n+1,\\quad n+2\\]</div></li><li><p class=\"facit-rubrik\">Summan av talen</p><div class=\"facit-matte\">\\[n+(n+1)+(n+2)=3n+3\\]</div></li><li><p class=\"facit-rubrik\">Medelvärdet är summan delad med 3</p><div class=\"facit-matte\">\\[\\frac{3n+3}{3}=n+1\\]</div><p>Medelvärdet är alltid det mittersta talet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n+1\\)</p></div>",
     "familj": "Teckna och tolka uttryck",
     "formaga": [
       "procedur",
@@ -43146,7 +43481,8 @@ window.BANKMA1 = [
     "svarstyp": "uttryck",
     "rättSvar": "n+1",
     "tolerans": null,
-    "svarFormat": "uttryck"
+    "svarFormat": "uttryck",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1109",
@@ -43160,7 +43496,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Beräkna värdet av \\(3a^2-2ab\\) när \\(a=-2\\) och \\(b=3\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(a^2=(-2)^2=4\\), så \\(3a^2=12\\).</p></li><li><p>\\(2ab=2\\cdot(-2)\\cdot3=-12\\), så \\(-2ab=12\\).</p></li><li><div class=\"facit-matte\">\\[3a^2-2ab=12+12=24\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(a=-2\\) och \\(b=3\\) med parenteser</p><div class=\"facit-matte\">\\[3\\cdot(-2)^2-2\\cdot(-2)\\cdot3\\]</div></li><li><p class=\"facit-rubrik\">Första termen: \\((-2)^2=4\\)</p><div class=\"facit-matte\">\\[3\\cdot4=12\\]</div></li><li><p class=\"facit-rubrik\">Andra termen: \\(2\\cdot(-2)\\cdot3=-12\\)</p><div class=\"facit-matte\">\\[12-(-12)=12+12=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24</p></div>",
     "familj": "Värdet av ett uttryck",
     "formaga": [
       "procedur"
@@ -43174,7 +43510,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "svarstyp": "numeriskt",
     "rättSvar": 24,
-    "tolerans": null
+    "tolerans": null,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1110",
@@ -43188,7 +43525,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Med tändstickor bygger man en rad av \\(n\\) kvadrater bredvid varandra. Det kräver \\(3n+1\\) tändstickor.</p><p>Nu bygger man i stället en rektangel med två rader, där varje rad har \\(n\\) kvadrater. Raderna delar på tändstickorna i mitten.</p><p>Teckna ett uttryck för antalet tändstickor som behövs.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Räkna vågräta och lodräta stickor för sig.</p></li><li><p>Vågräta: det finns tre vågräta linjer (överst, i mitten, nederst) med \\(n\\) stickor var: \\(3n\\).</p></li><li><p>Lodräta: det finns \\(n+1\\) lodräta linjer med 2 stickor var: \\(2(n+1)=2n+2\\).</p></li><li><div class=\"facit-berakning\"><p>Totalt:</p><div class=\"facit-matte\">\\[3n+2n+2=5n+2\\].</div></div></li><li><p>Kontroll med \\(n=1\\): en 2 × 1-rektangel med två kvadrater kräver 7 stickor, och \\(5+2=7\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5n+2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vågräta stickor: tre linjer med \\(n\\) stickor var</p><p>Linjerna är överst, i mitten och nederst.</p><div class=\"facit-matte\">\\[3n\\]</div></li><li><p class=\"facit-rubrik\">Lodräta stickor: \\(n+1\\) linjer med 2 stickor var</p><div class=\"facit-matte\">\\[2(n+1)=2n+2\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop</p><div class=\"facit-matte\">\\[3n+2n+2=5n+2\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(n=1\\)</p><p>Två kvadrater ovanpå varandra kräver 7 stickor, och \\(5\\cdot1+2=7\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5n+2\\)</p></div>",
     "familj": "Teckna och tolka uttryck",
     "formaga": [
       "problemlösning",
@@ -43204,7 +43541,8 @@ window.BANKMA1 = [
     "svarstyp": "uttryck",
     "rättSvar": "5n+2",
     "tolerans": null,
-    "svarFormat": "uttryck"
+    "svarFormat": "uttryck",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1120",
@@ -43218,7 +43556,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Det gäller att \\(a+b=7\\) och \\(ab=10\\).</p><p>Beräkna \\(a^2b+ab^2\\) utan att först bestämma \\(a\\) och \\(b\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Bryt ut den gemensamma faktorn \\(ab\\):</p></li><li><p>\\[a^2b+ab^2=ab(a+b)=10\\cdot7=70.\\]</p></li><li><p>Kontroll: \\(a=2\\) och \\(b=5\\) uppfyller villkoren, och \\(4\\cdot5+2\\cdot25=70\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 70</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda termerna innehåller \\(ab\\): bryt ut det</p><div class=\"facit-matte\">\\[a^2b+ab^2=ab(a+b)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(ab=10\\) och \\(a+b=7\\)</p><div class=\"facit-matte\">\\[10\\cdot7=70\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(a=2\\) och \\(b=5\\)</p><p>De uppfyller villkoren, och \\(4\\cdot5+2\\cdot25=20+50=70\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 70</p></div>",
     "familj": "Värdet av ett uttryck",
     "formaga": [
       "problemlösning",
@@ -43233,7 +43571,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "svarstyp": "numeriskt",
     "rättSvar": 70,
-    "tolerans": null
+    "tolerans": null,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1121",
@@ -43247,7 +43586,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En vuxenbiljett kostar \\(x\\) kr. En barnbiljett är 40 % billigare.</p><p>Teckna ett förenklat uttryck för vad 2 vuxenbiljetter och 3 barnbiljetter kostar tillsammans.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En barnbiljett kostar \\(0{,}6x\\) kr.</p></li><li><div class=\"facit-matte\">\\[2x+3\\cdot0{,}6x=2x+1{,}8x=3{,}8x\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}8x\\) kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">40 % billigare: man betalar 60 % av priset</p><div class=\"facit-matte\">\\[0{,}6x\\,\\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">Två vuxenbiljetter och tre barnbiljetter</p><div class=\"facit-matte\">\\[2x+3\\cdot0{,}6x=2x+1{,}8x=3{,}8x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}8x\\) kr</p></div>",
     "familj": "Teckna och tolka uttryck",
     "formaga": [
       "procedur",
@@ -43263,7 +43602,8 @@ window.BANKMA1 = [
     "svarstyp": "uttryck",
     "rättSvar": "3.8x",
     "tolerans": null,
-    "svarFormat": "uttryck"
+    "svarFormat": "uttryck",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1035",
@@ -43376,7 +43716,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Multiplicera in och förenkla \\(4(x+3)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Varje term inuti parentesen multipliceras med faktorn framför.</p></li><li><p>Ett minustecken framför en parentes byter tecken på alla termer i den.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(4x+12\\)</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera 4 med både \\(x\\) och 3</p><div class=\"facit-matte\">\\[4\\cdot x+4\\cdot3=4x+12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4x+12\\)</p></div>",
     "familj": "Multiplicera in i en parentes",
     "geogebra": false,
     "miniräknare": true,
@@ -43388,13 +43728,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "förenklat_polynom",
-    "ledtrad": "<p>Multiplicera faktorn framför med <em>varje</em> term i parentesen.</p>",
+    "ledtrad": "<p>Fyra gånger \\(x+3\\) är fyra \\(x\\) och fyra treor.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1039",
@@ -43408,7 +43749,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Multiplicera in och förenkla \\(-2(3x-5)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Varje term inuti parentesen multipliceras med faktorn framför.</p></li><li><p>Ett minustecken framför en parentes byter tecken på alla termer i den.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(-6x+10\\)</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(-2\\) med båda termerna: minus gånger minus blir plus</p><div class=\"facit-matte\">\\[-2\\cdot3x+(-2)\\cdot(-5)=-6x+10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-6x+10\\)</p></div>",
     "familj": "Multiplicera in i en parentes",
     "geogebra": false,
     "miniräknare": true,
@@ -43420,13 +43761,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "förenklat_polynom",
-    "ledtrad": "<p>Multiplicera faktorn framför med <em>varje</em> term i parentesen.</p>",
+    "ledtrad": "<p>Vad blir \\((-2)\\cdot(-5)\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1040",
@@ -43440,7 +43782,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Multiplicera in och förenkla \\(x(x+5)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Varje term inuti parentesen multipliceras med faktorn framför.</p></li><li><p>Ett minustecken framför en parentes byter tecken på alla termer i den.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(x^2+5x\\)</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(x\\) med båda termerna: \\(x\\cdot x=x^2\\)</p><div class=\"facit-matte\">\\[x\\cdot x+x\\cdot5=x^2+5x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+5x\\)</p></div>",
     "familj": "Multiplicera in i en parentes",
     "geogebra": false,
     "miniräknare": true,
@@ -43452,13 +43794,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "förenklat_polynom",
-    "ledtrad": "<p>Multiplicera faktorn framför med <em>varje</em> term i parentesen.</p>",
+    "ledtrad": "<p>Vad blir \\(x\\) gånger \\(x\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1041",
@@ -43472,7 +43815,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Multiplicera in och förenkla \\(7-(2x-4)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Varje term inuti parentesen multipliceras med faktorn framför.</p></li><li><p>Ett minustecken framför en parentes byter tecken på alla termer i den.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(-2x+11\\)</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minustecknet framför parentesen byter tecken på båda termerna</p><div class=\"facit-matte\">\\[7-(2x-4)=7-2x+4\\]</div></li><li><p class=\"facit-rubrik\">Samla talen</p><div class=\"facit-matte\">\\[-2x+7+4=-2x+11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2x+11\\)</p></div>",
     "familj": "Multiplicera in i en parentes",
     "geogebra": false,
     "miniräknare": true,
@@ -43484,13 +43827,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "förenklat_polynom",
-    "ledtrad": "<p>Multiplicera faktorn framför med <em>varje</em> term i parentesen.</p>",
+    "ledtrad": "<p>Minustecknet framför parentesen gör \\(-4\\) till \\(+4\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1042",
@@ -43504,7 +43848,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Multiplicera in och förenkla \\(3(x+2)+2(x-4)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Varje term inuti parentesen multipliceras med faktorn framför.</p></li><li><p>Ett minustecken framför en parentes byter tecken på alla termer i den.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(5x-2\\)</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 3 och 2 i sina parenteser</p><div class=\"facit-matte\">\\[3x+6+2x-8\\]</div></li><li><p class=\"facit-rubrik\">Samla x-termerna och talen</p><div class=\"facit-matte\">\\[3x+2x+6-8=5x-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5x-2\\)</p></div>",
     "familj": "Multiplicera in i en parentes",
     "geogebra": false,
     "miniräknare": true,
@@ -43516,13 +43860,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "förenklat_polynom",
-    "ledtrad": "<p>Multiplicera faktorn framför med <em>varje</em> term i parentesen.</p>",
+    "ledtrad": "<p>Ta bort en parentes i taget. Samla sedan x-termerna för sig och talen för sig.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1043",
@@ -43536,7 +43881,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Multiplicera in och förenkla \\(5(2a-1)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Varje term inuti parentesen multipliceras med faktorn framför.</p></li><li><p>Ett minustecken framför en parentes byter tecken på alla termer i den.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(10a-5\\)</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera 5 med både \\(2a\\) och \\(-1\\)</p><div class=\"facit-matte\">\\[5\\cdot2a+5\\cdot(-1)=10a-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10a-5\\)</p></div>",
     "familj": "Multiplicera in i en parentes",
     "geogebra": false,
     "miniräknare": true,
@@ -43548,13 +43893,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "förenklat_polynom",
-    "ledtrad": "<p>Multiplicera faktorn framför med <em>varje</em> term i parentesen.</p>",
+    "ledtrad": "<p>Femman multiplicerar både \\(2a\\) och \\(-1\\).</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Parentesräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1044",
@@ -142851,7 +143197,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Hur många promille är talet 0,0075?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En promille är en tusendel.</p></li><li><p>Multiplicera därför decimalformen med 1000:</p><div class=\"facit-matte\">\\[0{,}0075\\cdot1000=7{,}5\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,5 ‰.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Promille betyder tusendelar: \\(1\\,‰=0{,}001\\)</p><p>Antalet promille är talet gånger 1 000.</p></li><li><p class=\"facit-rubrik\">Multiplicera med 1 000</p><div class=\"facit-matte\">\\[0{,}0075\\cdot1000=7{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,5 ‰</p></div>",
     "familj": "Jämföra och omvandla andelar",
     "geogebra": false,
     "miniräknare": false,
@@ -142870,7 +143216,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "familjTidigare": [
       "Omvandla mellan decimalform och promille"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.807",
@@ -142883,7 +143230,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Hur många procent är 54 ml av 12 liter?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skriv först mängderna i samma enhet: 12 liter = 12 000 ml.</p></li><li><div class=\"facit-berakning\"><p>Andelen är</p><div class=\"facit-matte\">\\[54/12000=0{,}0045\\].</div></div></li><li><div class=\"facit-berakning\"><p>I procent blir det</p><div class=\"facit-matte\">\\[0{,}0045\\cdot100=0{,}45\\,\\%\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,45 %.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv båda mängderna i milliliter</p><div class=\"facit-matte\">\\[12\\,\\text{liter}=12\\,000\\,\\text{ml}\\]</div></li><li><p class=\"facit-rubrik\">Andelen är delen genom det hela</p><div class=\"facit-matte\">\\[\\frac{54}{12\\,000}=0{,}0045\\]</div></li><li><p class=\"facit-rubrik\">Skriv andelen i procent</p><div class=\"facit-matte\">\\[0{,}0045=0{,}45\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,45 %</p></div>",
     "familj": "Andel i procent",
     "geogebra": false,
     "miniräknare": true,
@@ -142901,7 +143248,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "familjTidigare": [
       "Beräkna andel med olika enheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.808",
@@ -142913,8 +143261,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/1/0",
-    "t": "<p>Två målvakter jämförs. Nora har räddat 19 av 43 straffar och Sam har räddat 14 av 27. Vem har högst räddningsandel?</p><p>Svara <strong>Nora</strong> eller <strong>Sam</strong>.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Noras andel är \\(19/43\\approx44{,}2\\,\\%\\).</p></li><li><p>Sams andel är \\(14/27\\approx51{,}9\\,\\%\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sam har högst räddningsandel.</p></div>",
+    "t": "<p>Två målvakter jämförs. Nora har räddat 19 av 43 straffar och Sam har räddat 14 av 27. Vem har högst räddningsandel?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Noras räddningsandel</p><div class=\"facit-matte\">\\[\\frac{19}{43}\\approx0{,}442=44{,}2\\,\\%\\]</div></li><li><p class=\"facit-rubrik\">Sams räddningsandel</p><div class=\"facit-matte\">\\[\\frac{14}{27}\\approx0{,}519=51{,}9\\,\\%\\]</div></li><li><p class=\"facit-rubrik\">Jämför andelarna, inte antalen</p><p>Nora har räddat fler straffar, men hon har också mött många fler. Sam räddar en större andel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sam har högst räddningsandel.</p></div>",
     "familj": "Jämföra och omvandla andelar",
     "geogebra": false,
     "miniräknare": true,
@@ -142937,7 +143285,9 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Jämföra andelar i grupper av olika storlek"
-    ]
+    ],
+    "kgInstruktion": "Svara Nora eller Sam.",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.809",
@@ -142950,7 +143300,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>I vilken figur är den färgade andelen störst?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 180\" width=\"520\" height=\"180\" role=\"img\" aria-label=\"Två figurer A och B med färgade andelar\"><rect x=\"1\" y=\"1\" width=\"518\" height=\"178\" rx=\"12\" fill=\"#fff\" stroke=\"#E4E3E6\"/><text x=\"35\" y=\"36\" font-family=\"Arial,sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#2B2527\">A</text><g transform=\"translate(62,35)\" stroke=\"#2B2527\" stroke-width=\"1.5\"><rect x=\"0\" y=\"0\" width=\"48\" height=\"48\" fill=\"#D9E7B2\"/><rect x=\"48\" y=\"0\" width=\"48\" height=\"48\" fill=\"#fff\"/><rect x=\"96\" y=\"0\" width=\"48\" height=\"48\" fill=\"#D9E7B2\"/><rect x=\"144\" y=\"0\" width=\"48\" height=\"48\" fill=\"#fff\"/><rect x=\"192\" y=\"0\" width=\"48\" height=\"48\" fill=\"#D9E7B2\"/><rect x=\"0\" y=\"48\" width=\"48\" height=\"48\" fill=\"#fff\"/><rect x=\"48\" y=\"48\" width=\"48\" height=\"48\" fill=\"#D9E7B2\"/><rect x=\"96\" y=\"48\" width=\"48\" height=\"48\" fill=\"#fff\"/><rect x=\"144\" y=\"48\" width=\"48\" height=\"48\" fill=\"#fff\"/><rect x=\"192\" y=\"48\" width=\"48\" height=\"48\" fill=\"#D9E7B2\"/></g><text x=\"330\" y=\"36\" font-family=\"Arial,sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#2B2527\">B</text><g transform=\"translate(340,50)\" stroke=\"#2B2527\" stroke-width=\"1.5\"><rect x=\"0\" y=\"0\" width=\"42\" height=\"78\" fill=\"#D9E7B2\"/><rect x=\"42\" y=\"0\" width=\"42\" height=\"78\" fill=\"#D9E7B2\"/><rect x=\"84\" y=\"0\" width=\"42\" height=\"78\" fill=\"#fff\"/><rect x=\"126\" y=\"0\" width=\"42\" height=\"78\" fill=\"#fff\"/><line x1=\"84\" y1=\"39\" x2=\"126\" y2=\"39\"/><rect x=\"84\" y=\"0\" width=\"42\" height=\"39\" fill=\"#D9E7B2\"/></g></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I A är 5 av 10 lika stora rutor färgade, alltså 50 %.</p></li><li><div class=\"facit-berakning\"><p>I B är två hela fjärdedelar och en halv fjärdedel färgade:</p><div class=\"facit-matte\">\\[2{,}5/4=62{,}5\\,\\%\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Figur A: 5 av 10 lika stora rutor</p><div class=\"facit-matte\">\\[\\frac{5}{10}=50\\,\\%\\]</div></li><li><p class=\"facit-rubrik\">Figur B: två och en halv fjärdedel</p><div class=\"facit-matte\">\\[\\frac{2{,}5}{4}=0{,}625=62{,}5\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B</p></div>",
     "familj": "Jämföra och omvandla andelar",
     "geogebra": false,
     "miniräknare": false,
@@ -142971,7 +143321,18 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Jämföra andelar i figurer"
     ],
-    "alternativ": [{"txt": "A", "ratt": false, "kommentar": "I A är 5 av 10 rutor färgade, alltså 50 %. I B är 2,5 av 4 fjärdedelar färgade, alltså 62,5 %."}, {"txt": "B", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "A",
+        "ratt": false,
+        "kommentar": "I A är 5 av 10 rutor färgade, alltså 50 %. I B är 2,5 av 4 fjärdedelar färgade, alltså 62,5 %."
+      },
+      {
+        "txt": "B",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.810",
@@ -142985,7 +143346,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "t": "<p>En detalj ska vara 72,0 mm lång med toleransen ±0,3 mm. Hur många procent av längden är toleransen?</p>",
     "kgInstruktion": "Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Toleransen 0,3 mm jämförs med måttet 72,0 mm:</p><div class=\"facit-matte\">\\[\\frac{0{,}3}{72{,}0}\\cdot100\\approx0{,}4167\\,\\%\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,42 %.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen är toleransen genom måttet</p><div class=\"facit-matte\">\\[\\frac{0{,}3}{72{,}0}\\approx0{,}004167\\]</div></li><li><p class=\"facit-rubrik\">Skriv andelen i procent</p><div class=\"facit-matte\">\\[0{,}004167\\approx0{,}42\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,42 %</p></div>",
     "familj": "Andel i procent",
     "geogebra": false,
     "miniräknare": true,
@@ -143003,7 +143364,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "familjTidigare": [
       "Tolerans som andel"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.811",
@@ -143017,7 +143379,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "t": "<p>Vid en kvalitetskontroll kasseras 14 av 320 tillverkade delar. Hur många procent av delarna kasseras?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Andelen kasserade är</p><div class=\"facit-matte\">\\[14/320=0{,}04375\\].</div></div></li><li><p>I procent blir det 4,375 %, vilket avrundas till 4,4 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,4 %.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen kasserade är delen genom det hela</p><div class=\"facit-matte\">\\[\\frac{14}{320}=0{,}04375\\]</div></li><li><p class=\"facit-rubrik\">Skriv andelen i procent</p><div class=\"facit-matte\">\\[0{,}04375=4{,}375\\,\\%\\approx4{,}4\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,4 %</p></div>",
     "familj": "Andel i procent",
     "geogebra": false,
     "miniräknare": true,
@@ -143035,7 +143397,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "familjTidigare": [
       "Beräkna andelen när delen och det hela är kända"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.812",
@@ -143047,8 +143410,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En restaurangägare är på plats hela tiden som restaurangen är öppen: måndag–fredag 11–22, lördag 11–23 och söndag 11–18. Hur många procent av en arbetsvecka på 40 timmar arbetar han?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Måndag–fredag: \\(5\\cdot11=55\\) h.</p></li><li><p>Lördag: 12 h.</p></li><li><p>Söndag: 7 h.</p></li><li><p>Totalt blir det \\(55+12+7=74\\) h.</p></li><li><div class=\"facit-berakning\"><p>Jämfört med 40 h:</p><div class=\"facit-matte\">\\[74/40\\cdot100=185\\,\\%\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 185 %.</p></div>",
+    "t": "<p>En restaurangägare är på plats hela tiden som restaurangen är öppen: måndag–fredag 11–22, lördag 11–23 och söndag 11–18. Hur många procent av en arbetsvecka på 40 timmar arbetar restaurangägaren?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Timmar per dag</p><p>Måndag–fredag 11–22 är 11 h, lördag 11–23 är 12 h och söndag 11–18 är 7 h.</p></li><li><p class=\"facit-rubrik\">Timmar under veckan</p><div class=\"facit-matte\">\\[5\\cdot11+12+7=74\\,\\text{h}\\]</div></li><li><p class=\"facit-rubrik\">Jämför med en arbetsvecka på 40 timmar</p><div class=\"facit-matte\">\\[\\frac{74}{40}=1{,}85=185\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 185 %</p></div>",
     "familj": "Andel i procent",
     "geogebra": false,
     "miniräknare": true,
@@ -143066,7 +143429,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "familjTidigare": [
       "Andel större än 100 procent"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.813",
@@ -143078,9 +143442,9 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/1/0",
-    "t": "<p>På en verkstadsfaktura är arbetskostnaden 3 450 kr och reservdelarna kostar 6 150 kr, båda före moms. Hur många procent av beloppet före moms är arbetskostnad?</p>",
+    "t": "<p>På en verkstadsfaktura är arbetskostnaden 3 450 kr och reservdelarna kostar 6 150 kr, båda före moms. Hur många procent av beloppet före moms är arbetskostnad?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Beloppet före moms är \\(3450+6150=9600\\) kr.</p></li><li><div class=\"facit-berakning\"><p>Arbetskostnadens andel är</p><div class=\"facit-matte\">\\[3450/9600\\cdot100=35{,}9375\\,\\%\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35,9 %.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det hela är beloppet före moms</p><div class=\"facit-matte\">\\[3\\,450+6\\,150=9\\,600\\,\\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">Arbetskostnadens andel</p><div class=\"facit-matte\">\\[\\frac{3\\,450}{9\\,600}\\approx0{,}359=35{,}9\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35,9 %</p></div>",
     "familj": "Beräkningar när procentsatsen är känd",
     "geogebra": false,
     "miniräknare": true,
@@ -143098,7 +143462,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "familjTidigare": [
       "Andelar av en sammansatt totalsumma"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.814",
@@ -143110,8 +143475,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>I kommun A finns 90 arbetslösa och 510 ungdomar med arbete. I kommun B finns 120 arbetslösa och 1080 ungdomar med arbete.</p><p>En person säger: ”Det finns fler arbetslösa ungdomar i B.” En annan säger: ”Arbetslösheten bland ungdomar är högre i A.” Kan båda påståendena vara riktiga?</p><p>Svara ja eller nej.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Antalet arbetslösa är större i B: 120 jämfört med 90.</p></li><li><p>Men andelen arbetslösa är \\(90/600=15\\,\\%\\) i A och \\(120/1200=10\\,\\%\\) i B.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja. Det ena påståendet gäller antal och det andra andel.</p></div>",
+    "t": "<p>I kommun A finns 90 arbetslösa och 510 ungdomar med arbete. I kommun B finns 120 arbetslösa och 1080 ungdomar med arbete.</p><p>En person säger: ”Det finns fler arbetslösa ungdomar i B.” En annan säger: ”Arbetslösheten bland ungdomar är högre i A.” Kan båda påståendena vara riktiga?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför antalet arbetslösa</p><p>B har 120 arbetslösa ungdomar och A har 90. Det första påståendet stämmer.</p></li><li><p class=\"facit-rubrik\">Jämför andelen arbetslösa</p><div class=\"facit-matte\">\\[\\text{A: }\\frac{90}{90+510}=\\frac{90}{600}=15\\,\\%\\]</div><div class=\"facit-matte\">\\[\\text{B: }\\frac{120}{120+1\\,080}=\\frac{120}{1\\,200}=10\\,\\%\\]</div><p>Arbetslösheten är högre i A. Det andra påståendet stämmer också.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja. Det ena påståendet gäller antal och det andra andel.</p></div>",
     "familj": "Andel i procent",
     "geogebra": false,
     "miniräknare": true,
@@ -143134,7 +143499,9 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Skilja mellan antal och andel"
-    ]
+    ],
+    "kgInstruktion": "Svara ja eller nej.",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.815",
@@ -143148,7 +143515,7 @@ window.BANKMA1 = [
     "poang": "0/1/2",
     "t": "<p>Du har 12 liter bensin och ska tillsätta olja så att oljan blir exakt 3 % av den färdiga blandningen. Hur många deciliter olja ska du tillsätta?</p>",
     "kgInstruktion": "Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt \\(x\\) liter vara mängden olja.</p></li><li><p>Då är den färdiga mängden \\(12+x\\) liter.</p></li><li><div class=\"facit-matte\">\\[\\frac{x}{12+x}=0{,}03\\].</div></li><li><p>\\(x=0{,}03(12+x)\\Rightarrow0{,}97x=0{,}36\\Rightarrow x\\approx0{,}3711\\) liter.</p></li><li><p>Det är \\(3{,}711\\) dl.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,71 dl.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Oljan är 3 % av hela blandningen, \\(12+x\\) liter</p><div class=\"facit-matte\">\\[\\frac{x}{12+x}=0{,}03\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=0{,}03(12+x)=0{,}36+0{,}03x\\]</div><div class=\"facit-matte\">\\[0{,}97x=0{,}36\\]</div><div class=\"facit-matte\">\\[x=\\frac{0{,}36}{0{,}97}\\approx0{,}3711\\,\\text{liter}\\]</div></li><li><p class=\"facit-rubrik\">1 liter = 10 dl</p><div class=\"facit-matte\">\\[0{,}3711\\,\\text{liter}\\approx3{,}71\\,\\text{dl}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,71 dl</p></div>",
     "familj": "Jämföra och omvandla andelar",
     "geogebra": false,
     "miniräknare": true,
@@ -143167,7 +143534,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "familjTidigare": [
       "Andelar där totalmängden förändras"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.816",
@@ -143180,7 +143548,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En spellista innehåller 18 svenska och 42 engelska låtar. Hur många svenska låtar måste läggas till för att andelen svenska låtar ska bli 40 %?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt \\(x\\) vara antalet svenska låtar som läggs till.</p></li><li><p>Då finns \\(18+x\\) svenska låtar av totalt \\(60+x\\).</p></li><li><div class=\"facit-matte\">\\[\\frac{18+x}{60+x}=0{,}40\\].</div></li><li><div class=\"facit-matte\">\\[18+x=24+0{,}4x\\Rightarrow0{,}6x=6\\Rightarrow x=10\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 låtar.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Både de svenska låtarna och hela listan ökar med \\(x\\)</p><div class=\"facit-matte\">\\[\\frac{18+x}{60+x}=0{,}40\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera bort nämnaren</p><div class=\"facit-matte\">\\[18+x=24+0{,}4x\\]</div><div class=\"facit-matte\">\\[0{,}6x=6\\]</div><div class=\"facit-matte\">\\[x=10\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[\\frac{28}{70}=0{,}40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 låtar.</p></div>",
     "familj": "Jämföra och omvandla andelar",
     "geogebra": false,
     "miniräknare": false,
@@ -143199,7 +143567,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "familjTidigare": [
       "Förändra en andel genom att ändra totalen"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.817",
@@ -143212,7 +143581,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>En låda innehåller 30 röda och 70 blå kulor. Endast blå kulor tas bort. Hur många blå kulor måste tas bort för att de röda kulorna ska utgöra 40 % av kulorna som är kvar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt \\(x\\) vara antalet blå kulor som tas bort.</p></li><li><p>Antalet röda är fortfarande 30 och totalt finns \\(100-x\\) kulor kvar.</p></li><li><div class=\"facit-matte\">\\[\\frac{30}{100-x}=0{,}40\\].</div></li><li><div class=\"facit-matte\">\\[30=40-0{,}4x\\Rightarrow0{,}4x=10\\Rightarrow x=25\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 blå kulor.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De röda är kvar, men det hela minskar med \\(x\\)</p><div class=\"facit-matte\">\\[\\frac{30}{100-x}=0{,}40\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera bort nämnaren</p><div class=\"facit-matte\">\\[30=40-0{,}4x\\]</div><div class=\"facit-matte\">\\[0{,}4x=10\\]</div><div class=\"facit-matte\">\\[x=25\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[\\frac{30}{75}=0{,}40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 blå kulor.</p></div>",
     "familj": "Jämföra och omvandla andelar",
     "geogebra": false,
     "miniräknare": false,
@@ -143231,7 +143600,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "familjTidigare": [
       "Förändra en andel genom att minska totalen"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.818",
@@ -143279,7 +143649,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Förenkla förhållandet 1,5 m : 60 cm.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Skriv först båda längderna i samma enhet:</p><div class=\"facit-matte\">\\[1{,}5 m=150\\, \\mathrm{cm}\\]</div></div></li><li><div class=\"facit-matte\">\\[150:60=5:2\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5:2.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv båda längderna i centimeter</p><div class=\"facit-matte\">\\[1{,}5\\,\\text{m}=150\\,\\text{cm}\\]</div></li><li><p class=\"facit-rubrik\">Dela båda talen med 30</p><div class=\"facit-matte\">\\[150:60=5:2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5:2</p></div>",
     "familj": "Tolka och skala förhållanden",
     "geogebra": false,
     "miniräknare": false,
@@ -143300,7 +143670,8 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Förhållanden med olika enheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.820",
@@ -143313,7 +143684,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Förhållandet mellan pojkar och flickor i en grupp är 3:5. Hur många procent av gruppen är pojkar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Totalt motsvarar gruppen \\(3+5=8\\) delar.</p></li><li><p>Pojkarna är 3 av de 8 delarna.</p></li><li><div class=\"facit-matte\">\\[3/8=0{,}375=37{,}5\\,\\%\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 37,5 %.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet 3:5 har 8 delar</p><div class=\"facit-matte\">\\[3+5=8\\]</div></li><li><p class=\"facit-rubrik\">Pojkarna är 3 av de 8 delarna</p><div class=\"facit-matte\">\\[\\frac38=0{,}375=37{,}5\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 37,5 %</p></div>",
     "familj": "Dela i ett givet förhållande",
     "geogebra": false,
     "miniräknare": false,
@@ -143332,7 +143703,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "familjTidigare": [
       "Andel från ett förhållande"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.821",
@@ -143345,7 +143717,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Figuren visar lika stora rutor i tre färger. Skriv förhållandet orange : blå i enklaste form.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 110\" width=\"440\" height=\"110\" role=\"img\" aria-label=\"Fem orange, tre blå och två grå lika stora rutor\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"108\" rx=\"12\" fill=\"#fff\" stroke=\"#E4E3E6\"/><g transform=\"translate(36,31)\" stroke=\"#2B2527\" stroke-width=\"1.2\"><rect x=\"0\" y=\"0\" width=\"34\" height=\"34\" fill=\"#E9A45F\"/><rect x=\"36\" y=\"0\" width=\"34\" height=\"34\" fill=\"#E9A45F\"/><rect x=\"72\" y=\"0\" width=\"34\" height=\"34\" fill=\"#E9A45F\"/><rect x=\"108\" y=\"0\" width=\"34\" height=\"34\" fill=\"#E9A45F\"/><rect x=\"144\" y=\"0\" width=\"34\" height=\"34\" fill=\"#E9A45F\"/><rect x=\"198\" y=\"0\" width=\"34\" height=\"34\" fill=\"#7FA7D8\"/><rect x=\"234\" y=\"0\" width=\"34\" height=\"34\" fill=\"#7FA7D8\"/><rect x=\"270\" y=\"0\" width=\"34\" height=\"34\" fill=\"#7FA7D8\"/><rect x=\"324\" y=\"0\" width=\"34\" height=\"34\" fill=\"#D9DCE2\"/><rect x=\"360\" y=\"0\" width=\"34\" height=\"34\" fill=\"#D9DCE2\"/></g></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Det finns 5 orange och 3 blå rutor.</p></li><li><p>De har redan ingen gemensam faktor större än 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5:3.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna rutorna i frågans ordning</p><p>Det finns 5 orange och 3 blå rutor, alltså 5:3.</p></li><li><p class=\"facit-rubrik\">Förhållandet går inte att förenkla</p><p>5 och 3 har ingen gemensam faktor större än 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5:3</p></div>",
     "familj": "Tolka och skala förhållanden",
     "geogebra": false,
     "miniräknare": false,
@@ -143366,7 +143738,8 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Tolka förhållande i en figur"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.822",
@@ -143379,7 +143752,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>960 kr ska delas mellan A, B och C i förhållandet 2:3:7. Hur många kronor får B?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Totalt finns \\(2+3+7=12\\) delar.</p></li><li><p>En del är \\(960/12=80\\) kr.</p></li><li><p>B får 3 delar: \\(3\\cdot80=240\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 240 kr.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet 2:3:7 har 12 delar</p><div class=\"facit-matte\">\\[2+3+7=12\\]</div></li><li><p class=\"facit-rubrik\">En del av 960 kr</p><div class=\"facit-matte\">\\[960\\div12=80\\,\\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">B får 3 delar</p><div class=\"facit-matte\">\\[3\\cdot80=240\\,\\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 240 kr</p></div>",
     "familj": "Dela i ett givet förhållande",
     "geogebra": false,
     "miniräknare": true,
@@ -143390,14 +143763,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Räkna först hur många delar förhållandet består av sammanlagt.</p>",
+    "ledtrad": "<p>Hur många delar ska 960 kr delas i när förhållandet har tre tal?</p>",
     "spel": true,
     "traningsniva": 4,
     "arbetsinsats": 2,
     "svarFormat": "heltal",
     "familjTidigare": [
       "Dela en mängd i ett treledat förhållande"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.823",
@@ -143410,7 +143784,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Blandning A har förhållandet koncentrat : vatten = 2:7. Blandning B har förhållandet 3:11. Vilken blandning har störst andel koncentrat?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>I A är koncentratet</p><div class=\"facit-matte\">\\[2/(2+7)=2/9\\approx22{,}2\\,\\%\\].</div></div></li><li><div class=\"facit-berakning\"><p>I B är koncentratet</p><div class=\"facit-matte\">\\[3/(3+11)=3/14\\approx21{,}4\\,\\%\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Blandning A.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andel koncentrat i A: 2 av 9 delar</p><div class=\"facit-matte\">\\[\\frac{2}{2+7}=\\frac29\\approx22{,}2\\,\\%\\]</div></li><li><p class=\"facit-rubrik\">Andel koncentrat i B: 3 av 14 delar</p><div class=\"facit-matte\">\\[\\frac{3}{3+11}=\\frac3{14}\\approx21{,}4\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Blandning A</p></div>",
     "familj": "Tolka och skala förhållanden",
     "geogebra": false,
     "miniräknare": true,
@@ -143432,7 +143806,18 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Jämföra förhållanden som andelar"
     ],
-    "alternativ": [{"txt": "Blandning A", "ratt": true}, {"txt": "Blandning B", "ratt": false, "kommentar": "A har andelen 2/9 ≈ 22 %, och B har andelen 3/14 ≈ 21 %."}]
+    "alternativ": [
+      {
+        "txt": "Blandning A",
+        "ratt": true
+      },
+      {
+        "txt": "Blandning B",
+        "ratt": false,
+        "kommentar": "A har andelen 2/9 ≈ 22 %, och B har andelen 3/14 ≈ 21 %."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.824",
@@ -143445,7 +143830,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>I ett recept är förhållandet mjöl : socker = 7:2. Om 180 g socker används, hur mycket mjöl behövs?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Två delar motsvarar 180 g, så en del är 90 g.</p></li><li><p>Mjölet är 7 delar: \\(7\\cdot90=630\\) g.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 630 g.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sockret är 2 delar, så en del är 90 g</p><div class=\"facit-matte\">\\[180\\div2=90\\,\\text{g}\\]</div></li><li><p class=\"facit-rubrik\">Mjölet är 7 delar</p><div class=\"facit-matte\">\\[7\\cdot90=630\\,\\text{g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 630 g</p></div>",
     "familj": "Tolka och skala förhållanden",
     "geogebra": false,
     "miniräknare": true,
@@ -143463,7 +143848,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "familjTidigare": [
       "Skala upp ett förhållande"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.825",
@@ -143475,8 +143861,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/1/0",
-    "t": "<p>En lastbils framaxel får bära högst 7 500 kg och bakaxeln högst 15 500 kg. Skriv förhållandet mellan den största tillåtna vikten på framaxeln och på bakaxeln i enklaste form.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Förhållandet är \\(7500:15500\\).</p></li><li><p>Dividera båda talen med 500:</p><div class=\"facit-matte\">\\[7500:15500=15:31\\].</div></li><li><p>Förhållandet kan också skrivas som bråket \\(\\tfrac{15}{31}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15:31.</p></div>",
+    "t": "<p>En lastbils framaxel får bära högst 7 500 kg och bakaxeln högst 15 500 kg. Skriv förhållandet mellan den största tillåtna vikten på framaxeln och på bakaxeln i enklaste form.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp förhållandet</p><div class=\"facit-matte\">\\[7\\,500:15\\,500\\]</div></li><li><p class=\"facit-rubrik\">Dela båda talen med 500</p><div class=\"facit-matte\">\\[7\\,500:15\\,500=15:31\\]</div><p>15 och 31 har ingen gemensam faktor. Förhållandet kan också skrivas som bråket \\(\\tfrac{15}{31}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15:31</p></div>",
     "familj": "Tolka och skala förhållanden",
     "geogebra": false,
     "miniräknare": false,
@@ -143497,7 +143883,8 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Förenkla förhållanden med stora tal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.826",
@@ -143510,7 +143897,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Tre mängder A, B och C uppfyller \\(A:B=3:4\\) och \\(B:C=5:7\\). Bestäm förhållandet A:C i enklaste form.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Gör B lika stort i båda förhållandena.</p></li><li><p>Minsta gemensamma multipel av 4 och 5 är 20.</p></li><li><p>\\(A:B=15:20\\) och \\(B:C=20:28\\).</p></li><li><div class=\"facit-berakning\"><p>Alltså</p><div class=\"facit-matte\">\\[A:C=15:28\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15:28.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">B ska få samma tal i båda förhållandena: 20 är minsta gemensamma multipel av 4 och 5</p><div class=\"facit-matte\">\\[A:B=3:4=15:20\\]</div><div class=\"facit-matte\">\\[B:C=5:7=20:28\\]</div></li><li><p class=\"facit-rubrik\">Läs av A och C</p><div class=\"facit-matte\">\\[A:C=15:28\\]</div><p>15 och 28 har ingen gemensam faktor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15:28</p></div>",
     "familj": "Förhållanden i problemlösning",
     "geogebra": false,
     "miniräknare": false,
@@ -143531,7 +143918,8 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Kombinera två förhållanden"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.827",
@@ -143544,7 +143932,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>I en grupp är förhållandet flickor : pojkar = 5:4. När 6 flickor lämnar gruppen blir det lika många flickor som pojkar. Hur många pojkar fanns från början?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt en förhållandedel vara \\(k\\).</p></li><li><p>Då finns \\(5k\\) flickor och \\(4k\\) pojkar.</p></li><li><p>När 6 flickor lämnar gäller \\(5k-6=4k\\), alltså \\(k=6\\).</p></li><li><div class=\"facit-berakning\"><p>Antalet pojkar var</p><div class=\"facit-matte\">\\[4\\cdot6=24\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 pojkar.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv antalen med en förhållandedel \\(k\\)</p><div class=\"facit-matte\">\\[\\text{flickor: }5k\\]</div><div class=\"facit-matte\">\\[\\text{pojkar: }4k\\]</div></li><li><p class=\"facit-rubrik\">När 6 flickor har gått är grupperna lika stora</p><div class=\"facit-matte\">\\[5k-6=4k\\]</div><div class=\"facit-matte\">\\[k=6\\]</div></li><li><p class=\"facit-rubrik\">Pojkarna från början</p><div class=\"facit-matte\">\\[4k=4\\cdot6=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 pojkar.</p></div>",
     "familj": "Förhållanden i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -143563,7 +143951,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "familjTidigare": [
       "Förhållande som förändras"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.828",
@@ -143576,7 +143965,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>I en legering är förhållandet koppar : zink = 7:3. Sedan tillsätts 6 kg zink. Efter tillsatsen utgör kopparn 56 % av legeringen. Hur mycket vägde legeringen före tillsatsen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt en förhållandedel vara \\(k\\) kg.</p></li><li><p>Från början är kopparmassan \\(7k\\) och totalmassan \\(10k\\).</p></li><li><p>Efter tillsatsen är totalmassan \\(10k+6\\), medan kopparmassan fortfarande är \\(7k\\).</p></li><li><div class=\"facit-matte\">\\[\\frac{7k}{10k+6}=0{,}56\\].</div></li><li><div class=\"facit-matte\">\\[7k=5{,}6k+3{,}36\\Rightarrow1{,}4k=3{,}36\\Rightarrow k=2{,}4\\].</div></li><li><p>Ursprunglig massa: \\(10k=24\\) kg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 kg.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv legeringen med en förhållandedel \\(k\\) kg</p><p>Koppar \\(7k\\) kg och zink \\(3k\\) kg, totalt \\(10k\\) kg.</p></li><li><p class=\"facit-rubrik\">Kopparn är oförändrad, men massan ökar med 6 kg</p><div class=\"facit-matte\">\\[\\frac{7k}{10k+6}=0{,}56\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(k\\)</p><div class=\"facit-matte\">\\[7k=5{,}6k+3{,}36\\]</div><div class=\"facit-matte\">\\[1{,}4k=3{,}36\\]</div><div class=\"facit-matte\">\\[k=2{,}4\\]</div></li><li><p class=\"facit-rubrik\">Massan före tillsatsen</p><div class=\"facit-matte\">\\[10k=24\\,\\text{kg}\\]</div><p>Kontroll: 16,8 kg koppar av 30 kg är 56 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 kg</p></div>",
     "familj": "Förhållanden i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -143595,7 +143984,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "familjTidigare": [
       "Kombinera förhållande och andel"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.829",
@@ -143608,7 +143998,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>I en fruktskål är förhållandet äpplen : päron = 2 : 3. Sex päron byts ut mot sex äpplen. Då blir förhållandet 4 : 3. Hur många frukter finns i skålen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt det från början finnas \\(2k\\) äpplen och \\(3k\\) päron.</p></li><li><p>Efter omflyttningen är antalen \\(2k+6\\) och \\(3k-6\\).</p></li><li><div class=\"facit-matte\">\\[\\frac{2k+6}{3k-6}=\\frac43\\].</div></li><li><div class=\"facit-matte\">\\[3(2k+6)=4(3k-6)\\Rightarrow6k+18=12k-24\\Rightarrow k=7\\].</div></li><li><p>Från början fanns \\(5k=35\\) frukter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv antalen med en förhållandedel \\(k\\)</p><p>Från början \\(2k\\) äpplen och \\(3k\\) päron.</p></li><li><p class=\"facit-rubrik\">Efter bytet är förhållandet 4:3</p><div class=\"facit-matte\">\\[\\frac{2k+6}{3k-6}=\\frac43\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(k\\)</p><div class=\"facit-matte\">\\[3(2k+6)=4(3k-6)\\]</div><div class=\"facit-matte\">\\[6k+18=12k-24\\]</div><div class=\"facit-matte\">\\[k=7\\]</div></li><li><p class=\"facit-rubrik\">Antalet frukter ändras inte vid bytet</p><div class=\"facit-matte\">\\[2k+3k=5k=35\\]</div><p>Kontroll: 14 äpplen och 21 päron blir 20 och 15, och 20:15 = 4:3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35 frukter.</p></div>",
     "familj": "Förhållanden i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -143627,7 +144017,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "familjTidigare": [
       "Förhållande före och efter en förändring"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.830",
@@ -143640,7 +144031,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Tabellen visar ett proportionellt samband.</p><table style=\"border-collapse:collapse;margin:.7rem 0\"><tr><th style=\"padding:.35rem .7rem;border:1px solid #bbb\">x</th><td style=\"padding:.35rem .7rem;border:1px solid #bbb\">3</td><td style=\"padding:.35rem .7rem;border:1px solid #bbb\">7</td></tr><tr><th style=\"padding:.35rem .7rem;border:1px solid #bbb\">y</th><td style=\"padding:.35rem .7rem;border:1px solid #bbb\">13,5</td><td style=\"padding:.35rem .7rem;border:1px solid #bbb\">?</td></tr></table><p>Bestäm det saknade y-värdet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Proportionalitetskonstanten är</p><div class=\"facit-matte\">\\[k=13{,}5/3=4{,}5\\].</div></div></li><li><p>När \\(x=7\\) blir \\(y=4{,}5\\cdot7=31{,}5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 31,5.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Proportionalitetskonstanten ur kolumnen \\(x=3\\)</p><div class=\"facit-matte\">\\[k=\\frac{13{,}5}{3}=4{,}5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=7\\) i \\(y=4{,}5x\\)</p><div class=\"facit-matte\">\\[y=4{,}5\\cdot7=31{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 31,5</p></div>",
     "familj": "Direkt proportionalitet",
     "geogebra": false,
     "miniräknare": true,
@@ -143658,7 +144049,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "familjTidigare": [
       "Bestämma saknat värde i proportionell tabell"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.831",
@@ -143671,7 +144063,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilken tabell visar ett proportionellt samband?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I ”(x,y) = (2,7), (4,14), (7,24,5)” är kvoten \\(y/x=3{,}5\\) för alla tre punkter.</p></li><li><p>I ”(x,y) = (2,7), (4,13), (7,22)” ändras kvoten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> (x,y) = (2,7), (4,14), (7,24,5).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första tabellen: kvoten \\(\\frac yx\\) är alltid 3,5</p><div class=\"facit-matte\">\\[\\frac72=\\frac{14}{4}=\\frac{24{,}5}{7}=3{,}5\\]</div></li><li><p class=\"facit-rubrik\">Andra tabellen: kvoten ändras</p><div class=\"facit-matte\">\\[\\frac72=3{,}5\\]</div><div class=\"facit-matte\">\\[\\frac{13}{4}=3{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> (x,y) = (2,7), (4,14), (7,24,5)</p></div>",
     "familj": "Proportionalitetskonstant och samband",
     "geogebra": false,
     "miniräknare": true,
@@ -143692,7 +144084,18 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Avgöra om ett samband är proportionellt"
     ],
-    "alternativ": [{"txt": "(x,y) = (2,7), (4,14), (7,24,5)", "ratt": true}, {"txt": "(x,y) = (2,7), (4,13), (7,22)", "ratt": false, "kommentar": "Kvoten y/x är inte konstant: 7/2 = 3,5 men 13/4 = 3,25."}]
+    "alternativ": [
+      {
+        "txt": "(x,y) = (2,7), (4,14), (7,24,5)",
+        "ratt": true
+      },
+      {
+        "txt": "(x,y) = (2,7), (4,13), (7,22)",
+        "ratt": false,
+        "kommentar": "Kvoten y/x är inte konstant: 7/2 = 3,5 men 13/4 = 3,25."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.832",
@@ -143704,8 +144107,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En karta har skalan 1:40 000. En sträcka är 7,5 cm på kartan. Hur många kilometer är sträckan i verkligheten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>7,5 cm på kartan motsvarar \\(7{,}5\\cdot40\\,000=300\\,000\\) cm.</p></li><li><p>\\(300\\,000\\) cm = 3 000 m = 3,0 km.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,0 km.</p></div>",
+    "t": "<p>En karta har skalan 1:40 000. En sträcka är 7,5 cm på kartan. Hur många kilometer är sträckan i verkligheten?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 cm på kartan är 40 000 cm i verkligheten</p><div class=\"facit-matte\">\\[7{,}5\\cdot40\\,000=300\\,000\\,\\text{cm}\\]</div></li><li><p class=\"facit-rubrik\">Byt enhet till kilometer</p><div class=\"facit-matte\">\\[300\\,000\\,\\text{cm}=3\\,000\\,\\text{m}=3{,}0\\,\\text{km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,0 km</p></div>",
     "familj": "Proportionalitet i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -143723,7 +144126,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "familjTidigare": [
       "Proportionalitet och skala"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.833",
@@ -143736,7 +144140,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Grafen visar ett proportionellt samband. Punkten \\((5,20)\\) ligger på linjen. Bestäm \\(y\\) när \\(x=8\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 285\" width=\"430\" height=\"285\" role=\"img\" aria-label=\"Koordinatsystem med en rät linje genom origo och punkten 5,20\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"283\" rx=\"12\" fill=\"#fff\" stroke=\"#E4E3E6\"/><g stroke=\"#E5E9EF\" stroke-width=\"1\"><line x1=\"55\" y1=\"30\" x2=\"55\" y2=\"250\"/><line x1=\"95\" y1=\"30\" x2=\"95\" y2=\"250\"/><line x1=\"135\" y1=\"30\" x2=\"135\" y2=\"250\"/><line x1=\"175\" y1=\"30\" x2=\"175\" y2=\"250\"/><line x1=\"215\" y1=\"30\" x2=\"215\" y2=\"250\"/><line x1=\"255\" y1=\"30\" x2=\"255\" y2=\"250\"/><line x1=\"295\" y1=\"30\" x2=\"295\" y2=\"250\"/><line x1=\"335\" y1=\"30\" x2=\"335\" y2=\"250\"/><line x1=\"375\" y1=\"30\" x2=\"375\" y2=\"250\"/><line x1=\"55\" y1=\"250\" x2=\"375\" y2=\"250\"/><line x1=\"55\" y1=\"206\" x2=\"375\" y2=\"206\"/><line x1=\"55\" y1=\"162\" x2=\"375\" y2=\"162\"/><line x1=\"55\" y1=\"118\" x2=\"375\" y2=\"118\"/><line x1=\"55\" y1=\"74\" x2=\"375\" y2=\"74\"/><line x1=\"55\" y1=\"30\" x2=\"375\" y2=\"30\"/></g><g stroke=\"#2B2527\" stroke-width=\"2\"><line x1=\"55\" y1=\"250\" x2=\"390\" y2=\"250\"/><line x1=\"55\" y1=\"260\" x2=\"55\" y2=\"20\"/></g><polygon points=\"390,250 380,245 380,255\" fill=\"#2B2527\"/><polygon points=\"55,20 50,30 60,30\" fill=\"#2B2527\"/><g font-family=\"Arial,sans-serif\" font-size=\"14.11\" fill=\"#2B2527\"><text x=\"55\" y=\"270\" text-anchor=\"middle\">0</text><text x=\"135\" y=\"270\" text-anchor=\"middle\">2</text><text x=\"215\" y=\"270\" text-anchor=\"middle\">4</text><text x=\"295\" y=\"270\" text-anchor=\"middle\">6</text><text x=\"375\" y=\"270\" text-anchor=\"middle\">8</text><text x=\"45\" y=\"254\" text-anchor=\"end\">0</text><text x=\"45\" y=\"210\" text-anchor=\"end\">8</text><text x=\"45\" y=\"166\" text-anchor=\"end\">16</text><text x=\"45\" y=\"122\" text-anchor=\"end\">24</text><text x=\"45\" y=\"78\" text-anchor=\"end\">32</text><text x=\"45\" y=\"34\" text-anchor=\"end\">40</text></g><line x1=\"55\" y1=\"250\" x2=\"375\" y2=\"74\" stroke=\"#315F91\" stroke-width=\"3\"/><circle cx=\"255\" cy=\"140\" r=\"5\" fill=\"#B54B42\"/><text x=\"266\" y=\"132\" font-family=\"Arial,sans-serif\" font-size=\"15.29\" fill=\"#2B2527\" stroke=\"#fff\" stroke-width=\"3.4\" stroke-linejoin=\"round\" paint-order=\"stroke\">(5, 20)</text><text x=\"397\" y=\"254\" font-family=\"Arial,sans-serif\" font-size=\"15.29\" fill=\"#2B2527\">x</text><text x=\"61\" y=\"18\" font-family=\"Arial,sans-serif\" font-size=\"15.29\" fill=\"#2B2527\">y</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Punkten ger proportionalitetskonstanten</p><div class=\"facit-matte\">\\[k=20/5=4\\].</div></div></li><li><div class=\"facit-berakning\"><p>Sambandet är alltså</p><div class=\"facit-matte\">\\[y=4x\\].</div></div></li><li><p>När \\(x=8\\) blir \\(y=32\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 32.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Proportionalitetskonstanten ur punkten \\((5,20)\\)</p><div class=\"facit-matte\">\\[k=\\frac{20}{5}=4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=8\\) i \\(y=4x\\)</p><div class=\"facit-matte\">\\[y=4\\cdot8=32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=32\\)</p></div>",
     "familj": "Proportionalitetskonstant och samband",
     "geogebra": false,
     "miniräknare": true,
@@ -143755,7 +144159,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "familjTidigare": [
       "Proportionalitet från graf"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.834",
@@ -143769,7 +144174,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "t": "<p>En taxiresa kostar 35 kr i startavgift och därefter 15 kr per kilometer. Är priset proportionellt mot sträckan? Motivera ditt svar.</p>",
     "kgInstruktion": "Börja svaret med ja eller nej.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid direkt proportionalitet ska priset vara 0 när sträckan är 0.</p></li><li><p>Här kostar resan 35 kr redan vid 0 km.</p></li><li><p>Modellen är \\(y=15x+35\\), inte \\(y=kx\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vad kostar 0 km?</p><p>Resan kostar 35 kr redan innan bilen har kört. Ett proportionellt samband ger 0 kr vid 0 km.</p></li><li><p class=\"facit-rubrik\">Modellen har ett fast tillägg</p><div class=\"facit-matte\">\\[y=15x+35\\]</div><p>Det är inte av formen \\(y=kx\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej. Startavgiften gör att resan kostar 35 kr vid 0 km, så grafen går inte genom origo.</p></div>",
     "familj": "Proportionalitetskonstant och samband",
     "geogebra": false,
     "miniräknare": true,
@@ -143792,7 +144197,8 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Skilja proportionella från linjära samband"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.835",
@@ -143805,7 +144211,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Butik A tar 84 kr för 3,5 kg potatis. Butik B tar 115 kr för 5 kg. I båda butikerna är priset proportionellt mot massan. Vilken butik har lägst pris per kilogram?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna först ut värdet för en enhet</p><div class=\"facit-matte\">\\[\\text{A: }\\frac{84}{3{,}5}=24\\ \\text{kr/kg},\\qquad\\text{B: }\\frac{115}{5}=23\\ \\text{kr/kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Butik B</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kilopriset i varje butik</p><div class=\"facit-matte\">\\[\\text{A: }\\frac{84}{3{,}5}=24\\ \\text{kr/kg}\\]</div><div class=\"facit-matte\">\\[\\text{B: }\\frac{115}{5}=23\\ \\text{kr/kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Butik B</p></div>",
     "familj": "Proportionalitetskonstant och samband",
     "geogebra": false,
     "miniräknare": true,
@@ -143826,7 +144232,18 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Jämföra proportionalitetskonstanter"
     ],
-    "alternativ": [{"txt": "Butik A", "ratt": false, "kommentar": "A kostar 84/3,5 = 24 kr/kg och B kostar 115/5 = 23 kr/kg."}, {"txt": "Butik B", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Butik A",
+        "ratt": false,
+        "kommentar": "A kostar 84/3,5 = 24 kr/kg och B kostar 115/5 = 23 kr/kg."
+      },
+      {
+        "txt": "Butik B",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.836",
@@ -143839,7 +144256,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>En skrivare skriver ut 18 sidor på 45 sekunder. Hur många sekunder tar det att skriva ut 70 sidor?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Tid per sida är \\(45/18=2{,}5\\) s.</p></li><li><p>För 70 sidor blir tiden \\(70\\cdot2{,}5=175\\) s.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 175 s.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tid per sida</p><div class=\"facit-matte\">\\[45\\div18=2{,}5\\,\\text{s}\\]</div></li><li><p class=\"facit-rubrik\">Tid för 70 sidor</p><div class=\"facit-matte\">\\[70\\cdot2{,}5=175\\,\\text{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 175 s</p></div>",
     "familj": "Direkt proportionalitet",
     "geogebra": false,
     "miniräknare": true,
@@ -143857,7 +144274,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "familjTidigare": [
       "Proportionalitet med tid och antal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.837",
@@ -143870,7 +144288,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Ett recept för 8 portioner innehåller 600 g ris. Hur många kilogram ris behövs till 22 portioner?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Per portion behövs \\(600/8=75\\) g.</p></li><li><p>Till 22 portioner behövs \\(22\\cdot75=1650\\) g = 1,65 kg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,65 kg.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ris per portion</p><div class=\"facit-matte\">\\[600\\div8=75\\,\\text{g}\\]</div></li><li><p class=\"facit-rubrik\">Ris till 22 portioner, i kilogram</p><div class=\"facit-matte\">\\[22\\cdot75=1\\,650\\,\\text{g}=1{,}65\\,\\text{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,65 kg</p></div>",
     "familj": "Direkt proportionalitet",
     "geogebra": false,
     "miniräknare": true,
@@ -143889,7 +144307,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "familjTidigare": [
       "Proportionalitet och enhetsbyte"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.838",
@@ -143933,7 +144352,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>En rektangel på en ritning är 7,2 cm lång och 4,8 cm bred. Skalan är 1:250. Hur stor är rektangelns verkliga area i kvadratmeter?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>De verkliga längderna är \\(7{,}2\\cdot250=1800\\) cm = 18 m och \\(4{,}8\\cdot250=1200\\) cm = 12 m.</p></li><li><div class=\"facit-berakning\"><p>Arean är</p><div class=\"facit-matte\">\\[18\\cdot12=216\\ \\mathrm{m^2}\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 216 m².</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skalan gäller längder: multiplicera varje sida med 250</p><div class=\"facit-matte\">\\[7{,}2\\cdot250=1\\,800\\,\\text{cm}=18\\,\\text{m}\\]</div><div class=\"facit-matte\">\\[4{,}8\\cdot250=1\\,200\\,\\text{cm}=12\\,\\text{m}\\]</div></li><li><p class=\"facit-rubrik\">Den verkliga arean</p><div class=\"facit-matte\">\\[18\\cdot12=216\\,\\text{m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 216 m²</p></div>",
     "familj": "Proportionalitet i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -143952,7 +144371,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "familjTidigare": [
       "Skala och area"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.840",
@@ -143965,7 +144385,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Vilken av situationerna beskriver ett direkt proportionellt samband?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>”En parkering kostar 20 kr i startavgift och 8 kr per timme” har en startavgift och går därför inte genom origo.</p></li><li><p>”Temperaturen i Fahrenheit som funktion av temperaturen i Celsius” har sambandet \\(F=1{,}8C+32\\) och går inte heller genom origo.</p></li><li><p>Vid konstant fart gäller däremot \\(s=vt\\), vilket är av formen \\(y=kx\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vid konstant fart är färdsträckan proportionell mot tiden.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parkeringen har en startavgift</p><p>Den kostar 20 kr vid 0 timmar och går inte genom origo.</p></li><li><p class=\"facit-rubrik\">Fahrenheit: \\(F=1{,}8C+32\\)</p><p>0 °C är 32 °F, så inte heller den grafen går genom origo.</p></li><li><p class=\"facit-rubrik\">Konstant fart: \\(s=vt\\)</p><p>Sträckan är farten gånger tiden, av formen \\(y=kx\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vid konstant fart är färdsträckan proportionell mot tiden.</p></div>",
     "familj": "Proportionalitetskonstant och samband",
     "geogebra": false,
     "miniräknare": true,
@@ -143986,7 +144406,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Identifiera proportionalitet i olika modeller"
     ],
-    "alternativ": [{"txt": "En parkering kostar 20 kr i startavgift och 8 kr per timme.", "ratt": false, "kommentar": "Startavgiften gör att det kostar 20 kr redan vid 0 timmar. Då är det inte proportionellt."}, {"txt": "Vid konstant fart är färdsträckan proportionell mot tiden.", "ratt": true}, {"txt": "Temperaturen i Fahrenheit som funktion av temperaturen i Celsius.", "ratt": false, "kommentar": "0 °C är 32 °F, så sambandet går inte genom origo."}]
+    "alternativ": [
+      {
+        "txt": "En parkering kostar 20 kr i startavgift och 8 kr per timme.",
+        "ratt": false,
+        "kommentar": "Startavgiften gör att det kostar 20 kr redan vid 0 timmar. Då är det inte proportionellt."
+      },
+      {
+        "txt": "Vid konstant fart är färdsträckan proportionell mot tiden.",
+        "ratt": true
+      },
+      {
+        "txt": "Temperaturen i Fahrenheit som funktion av temperaturen i Celsius.",
+        "ratt": false,
+        "kommentar": "0 °C är 32 °F, så sambandet går inte genom origo."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.841",
@@ -143999,7 +144435,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>En maskin tillverkar 240 detaljer på 6 minuter. 8 % av detaljerna blir felaktiga och kasseras. Hur många godkända detaljer tillverkar maskinen på 17,5 minuter?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Maskinen tillverkar \\(240/6=40\\) detaljer per minut.</p></li><li><p>På 17,5 minuter tillverkas \\(40\\cdot17{,}5=700\\) detaljer.</p></li><li><div class=\"facit-berakning\"><p>92 % blir godkända:</p><div class=\"facit-matte\">\\[0{,}92\\cdot700=644\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 644 godkända detaljer.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Detaljer per minut</p><div class=\"facit-matte\">\\[240\\div6=40\\]</div></li><li><p class=\"facit-rubrik\">Detaljer på 17,5 minuter</p><div class=\"facit-matte\">\\[40\\cdot17{,}5=700\\]</div></li><li><p class=\"facit-rubrik\">92 % blir godkända</p><div class=\"facit-matte\">\\[0{,}92\\cdot700=644\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 644 godkända detaljer.</p></div>",
     "familj": "Proportionalitet i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -144018,7 +144454,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "familjTidigare": [
       "Proportionalitet och andel i flera steg"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.842",
@@ -148079,7 +148516,7 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Förläng bråket så att nämnaren blir 100.</p>",
+    "ledtrad": "<p>Hur många av 100 godisbitar skulle vara lakrits om andelen var densamma?</p>",
     "svarFormat": "heltal",
     "svarEnhet": "%",
     "traningsniva": 1,
@@ -148087,7 +148524,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Andel som del av helhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.957",
@@ -148195,8 +148633,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett mobilbatteri rymmer 4 000 mAh. Batteriet laddas från 20 % till 85 %. Hur många mAh har laddats in?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Batteriet har laddats \\(85-20=65\\) procentenheter.</p></li><li><p>\\[0{,}65\\cdot4\\,000=2\\,600\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2600 mAh</p></div></div>",
+    "t": "<p>Ett mobilbatteri rymmer 4 000 mAh. Batteriet laddas från 20 % till 85 %. Hur många mAh har laddats in?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Batteriet laddas 65 procentenheter</p><div class=\"facit-matte\">\\[85-20=65\\]</div></li><li><p class=\"facit-rubrik\">65 % av 4 000 mAh</p><div class=\"facit-matte\">\\[0{,}65\\cdot4\\,000=2\\,600\\,\\text{mAh}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 600 mAh</p></div>",
     "familj": "Beräkningar när procentsatsen är känd",
     "geogebra": false,
     "miniräknare": false,
@@ -148215,7 +148653,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Beräkna delen när andelen är känd"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.961",
@@ -148239,7 +148678,7 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Skriv 15 % i decimalform och multiplicera.</p>",
+    "ledtrad": "<p>Hur många gram är 10 % av 240 g? Och hur många är 5 %?</p>",
     "svarFormat": "heltal",
     "svarEnhet": "g",
     "traningsniva": 2,
@@ -148247,7 +148686,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Beräkna delen när andelen är känd"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.962",
@@ -148292,7 +148732,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>I en enkät med 400 svarande svarade 58 % ja och 30 % nej. Resten svarade ”vet ej”. Hur många svarade ”vet ej”?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Andelen som svarade ”vet ej” är</p><div class=\"facit-matte\">\\[100-58-30=12\\,\\%\\].</div></div></li><li><p>\\[0{,}12\\cdot400=48\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48 personer</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen som svarade ”vet ej”</p><div class=\"facit-matte\">\\[100-58-30=12\\,\\%\\]</div></li><li><p class=\"facit-rubrik\">12 % av 400 personer</p><div class=\"facit-matte\">\\[0{,}12\\cdot400=48\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48 personer.</p></div>",
     "familj": "Beräkningar när procentsatsen är känd",
     "geogebra": false,
     "miniräknare": false,
@@ -148311,7 +148751,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Beräkna delen när andelen är känd"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.964",
@@ -148324,7 +148765,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lag A vann 17 av 25 matcher. Lag B vann 20 av 30 matcher. Vilket lag vann störst andel av sina matcher?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[\\text{A: }\\frac{17}{25}=0{,}68\\qquad\\text{B: }\\frac{20}{30}=0{,}666\\ldots\\]</p></li><li><p>Lag A vann störst andel, trots att lag B vann fler matcher.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lag A</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lag A:s andel</p><div class=\"facit-matte\">\\[\\frac{17}{25}=\\frac{68}{100}=68\\,\\%\\]</div></li><li><p class=\"facit-rubrik\">Lag B:s andel</p><div class=\"facit-matte\">\\[\\frac{20}{30}=\\frac23\\approx66{,}7\\,\\%\\]</div></li><li><p class=\"facit-rubrik\">Jämför andelarna, inte antalen</p><p>Lag B vann fler matcher, men lag A vann en större andel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lag A</p></div>",
     "familj": "Jämföra och omvandla andelar",
     "geogebra": false,
     "miniräknare": true,
@@ -148343,7 +148784,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Jämföra andelar"
     ],
-    "alternativ": [{"txt": "Lag A", "ratt": true}, {"txt": "Lag B", "ratt": false, "kommentar": "A vann 17/25 = 68 % och B vann 20/30 ≈ 67 %."}, {"txt": "Andelarna är lika stora", "ratt": false, "kommentar": "A vann 17/25 = 68 % och B vann 20/30 ≈ 67 %."}]
+    "alternativ": [
+      {
+        "txt": "Lag A",
+        "ratt": true
+      },
+      {
+        "txt": "Lag B",
+        "ratt": false,
+        "kommentar": "A vann 17/25 = 68 % och B vann 20/30 ≈ 67 %."
+      },
+      {
+        "txt": "Andelarna är lika stora",
+        "ratt": false,
+        "kommentar": "A vann 17/25 = 68 % och B vann 20/30 ≈ 67 %."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.965",
@@ -148357,7 +148814,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "t": "<p>En skola har 540 elever, och 45 % av dem är pojkar. Av pojkarna går \\(\\frac13\\) på teknikprogrammet och av flickorna \\(\\frac19\\). Hur många procent av skolans elever går på teknikprogrammet?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Pojkar:</p><div class=\"facit-matte\">\\[0{,}45\\cdot540=243\\].</div></div></li><li><div class=\"facit-berakning\"><p>Flickor:</p><div class=\"facit-matte\">\\[540-243=297\\].</div></div></li><li><p>Teknik: \\(\\frac13\\cdot243=81\\) pojkar och \\(\\frac19\\cdot297=33\\) flickor, totalt 114 elever.</p></li><li><p>\\[\\frac{114}{540}\\approx0{,}2111=21{,}1\\,\\%\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21,1 %</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pojkar och flickor</p><div class=\"facit-matte\">\\[0{,}45\\cdot540=243\\ \\text{pojkar}\\]</div><div class=\"facit-matte\">\\[540-243=297\\ \\text{flickor}\\]</div></li><li><p class=\"facit-rubrik\">Elever på teknikprogrammet</p><div class=\"facit-matte\">\\[\\frac13\\cdot243=81\\]</div><div class=\"facit-matte\">\\[\\frac19\\cdot297=33\\]</div><div class=\"facit-matte\">\\[81+33=114\\]</div></li><li><p class=\"facit-rubrik\">Andelen av alla elever</p><div class=\"facit-matte\">\\[\\frac{114}{540}\\approx0{,}211=21{,}1\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21,1 %</p></div>",
     "familj": "Beräkningar när procentsatsen är känd",
     "geogebra": false,
     "miniräknare": true,
@@ -148377,7 +148834,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Andelar i flera steg"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.966",
@@ -148390,7 +148848,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>I en hink finns 8 liter saltvatten. 5 % av innehållet är salt. Hur många liter rent vatten ska tillsättas för att salthalten ska bli 2 %?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Mängden salt ändras inte: \\(0{,}05\\cdot8=0{,}4\\) liter.</p></li><li><p>Efter tillsatsen ska 0,4 liter vara 2 % av hela mängden:</p></li><li><p>\\[\\frac{0{,}4}{0{,}02}=20\\ \\text{liter}\\]</p></li><li><p>\\[20-8=12\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 liter</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Saltet ändras inte när vatten tillsätts</p><div class=\"facit-matte\">\\[0{,}05\\cdot8=0{,}4\\,\\text{liter salt}\\]</div></li><li><p class=\"facit-rubrik\">0,4 liter ska vara 2 % av den nya mängden</p><div class=\"facit-matte\">\\[\\frac{0{,}4}{0{,}02}=20\\,\\text{liter}\\]</div></li><li><p class=\"facit-rubrik\">Tillsatt vatten</p><div class=\"facit-matte\">\\[20-8=12\\,\\text{liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 liter.</p></div>",
     "familj": "Beräkningar när procentsatsen är känd",
     "geogebra": false,
     "miniräknare": true,
@@ -148410,7 +148868,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Andelar i blandningar"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.967",
@@ -148424,7 +148883,7 @@ window.BANKMA1 = [
     "poang": "0/0/1",
     "t": "<p>På ett företag är 60 % av de anställda kvinnor. 25 % av kvinnorna och 40 % av männen arbetar deltid. Hur många procent av dem som arbetar deltid är kvinnor?</p>",
     "kgInstruktion": "Avrunda till heltal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Tänk dig 100 anställda: 60 kvinnor och 40 män.</p></li><li><p>Deltid: \\(0{,}25\\cdot60=15\\) kvinnor och \\(0{,}40\\cdot40=16\\) män, totalt 31 personer.</p></li><li><p>\\[\\frac{15}{31}\\approx0{,}484=48\\,\\%\\]</p></li><li><p>Trots att kvinnorna är fler bland de anställda är de färre bland de deltidsarbetande.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48 %</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tänk dig 100 anställda: 60 kvinnor och 40 män</p><div class=\"facit-matte\">\\[0{,}25\\cdot60=15\\ \\text{kvinnor på deltid}\\]</div><div class=\"facit-matte\">\\[0{,}40\\cdot40=16\\ \\text{män på deltid}\\]</div></li><li><p class=\"facit-rubrik\">Det hela är alla som arbetar deltid</p><div class=\"facit-matte\">\\[15+16=31\\]</div></li><li><p class=\"facit-rubrik\">Kvinnornas andel</p><div class=\"facit-matte\">\\[\\frac{15}{31}\\approx0{,}48=48\\,\\%\\]</div><p>Kvinnorna är fler bland de anställda men färre bland dem som arbetar deltid.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48 %</p></div>",
     "familj": "Beräkningar när procentsatsen är känd",
     "geogebra": false,
     "miniräknare": true,
@@ -148444,7 +148903,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Andelar i flera steg"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.968",
@@ -148524,7 +148984,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Betong blandas av cement, sand och grus i förhållandet 1 : 2 : 3. Hur många kilogram sand finns i 90 kg torr betongblandning?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Blandningen består av \\(1+2+3=6\\) delar.</p></li><li><p>En del är \\(90\\div6=15\\) kg.</p></li><li><p>\\[\\text{Sand: }2\\cdot15=30\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 kg</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet 1:2:3 har 6 delar</p><div class=\"facit-matte\">\\[1+2+3=6\\]</div></li><li><p class=\"facit-rubrik\">En del av 90 kg</p><div class=\"facit-matte\">\\[90\\div6=15\\,\\text{kg}\\]</div></li><li><p class=\"facit-rubrik\">Sanden är 2 delar</p><div class=\"facit-matte\">\\[2\\cdot15=30\\,\\text{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 kg</p></div>",
     "familj": "Dela i ett givet förhållande",
     "geogebra": false,
     "miniräknare": true,
@@ -148543,7 +149003,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Dela en mängd i ett givet förhållande"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.971",
@@ -148555,8 +149016,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Två syskon delar 1 200 kr i förhållandet 5 : 3. Det äldre syskonet får den större delen. Hur mycket får det yngre?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Totalt \\(5+3=8\\) delar.</p></li><li><p>En del är \\(1\\,200\\div8=150\\) kr.</p></li><li><p>\\[\\text{Yngre: }3\\cdot150=450\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 450 kr</p></div></div>",
+    "t": "<p>Två syskon delar 1 200 kr i förhållandet 5 : 3. Det äldre syskonet får den större delen. Hur mycket får det yngre?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet 5:3 har 8 delar</p><div class=\"facit-matte\">\\[5+3=8\\]</div></li><li><p class=\"facit-rubrik\">En del av 1 200 kr</p><div class=\"facit-matte\">\\[1\\,200\\div8=150\\,\\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">Det yngre syskonet får 3 delar</p><div class=\"facit-matte\">\\[3\\cdot150=450\\,\\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 450 kr</p></div>",
     "familj": "Dela i ett givet förhållande",
     "geogebra": false,
     "miniräknare": true,
@@ -148567,7 +149028,7 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Hur många delar är det totalt?</p>",
+    "ledtrad": "<p>Vilket syskon får 3 delar? Hur mycket är en del av 1 200 kr?</p>",
     "svarFormat": "heltal",
     "svarEnhet": "kr",
     "traningsniva": 2,
@@ -148575,7 +149036,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Dela en mängd i ett givet förhållande"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.972",
@@ -148620,7 +149082,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>På en cykel har det främre drevet 48 kuggar och det bakre 16 kuggar. Hur många varv snurrar bakhjulet när pedalerna snurrar ett varv?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>När pedalerna snurrar ett varv drar kedjan fram 48 kuggar.</p></li><li><p>Det bakre drevet har 16 kuggar och snurrar då</p></li><li><p>\\[\\frac{48}{16}=3\\]</p></li><li><p>varv.</p></li><li><p>Bakhjulet sitter fast på det bakre drevet och snurrar lika många varv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 varv</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett pedalvarv drar kedjan 48 kuggar framåt</p><p>Lika många kuggar passerar det bakre drevet.</p></li><li><p class=\"facit-rubrik\">Det bakre drevet har 16 kuggar</p><div class=\"facit-matte\">\\[\\frac{48}{16}=3\\,\\text{varv}\\]</div><p>Bakhjulet sitter fast på det bakre drevet och snurrar lika många varv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 varv</p></div>",
     "familj": "Tolka och skala förhållanden",
     "geogebra": false,
     "miniräknare": false,
@@ -148639,7 +149101,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Skala upp och ned ett förhållande"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.974",
@@ -148684,7 +149147,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Två tal förhåller sig som 3 : 7. Deras summa är 250. Hur stor är skillnaden mellan talen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Summan består av \\(3+7=10\\) delar.</p></li><li><p>En del är 25.</p></li><li><p>Talen är \\(3\\cdot25=75\\) och \\(7\\cdot25=175\\).</p></li><li><p>\\[175-75=100\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summan är 10 delar</p><div class=\"facit-matte\">\\[3+7=10\\]</div><div class=\"facit-matte\">\\[250\\div10=25\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden är 4 delar</p><div class=\"facit-matte\">\\[7-3=4\\]</div><div class=\"facit-matte\">\\[4\\cdot25=100\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>Talen är 75 och 175. Summan är 250 och skillnaden 100.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100</p></div>",
     "familj": "Dela i ett givet förhållande",
     "geogebra": false,
     "miniräknare": true,
@@ -148703,7 +149166,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Dela en mängd i ett givet förhållande"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.976",
@@ -148716,7 +149180,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>I en kör är förhållandet sopraner : altar : tenorer : basar = 5 : 4 : 2 : 3. Det finns 6 fler sopraner än basar. Hur många sångare finns i kören?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sopranerna är 2 delar fler än basarna.</p></li><li><p>Två delar är alltså 6 personer, och en del är 3 personer.</p></li><li><p>\\[(5+4+2+3)\\cdot3=14\\cdot3=42\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 42 sångare</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sopranerna är 2 delar fler än basarna</p><div class=\"facit-matte\">\\[5-3=2\\]</div></li><li><p class=\"facit-rubrik\">Två delar är 6 sångare, så en del är 3</p><div class=\"facit-matte\">\\[6\\div2=3\\]</div></li><li><p class=\"facit-rubrik\">Kören har 14 delar</p><div class=\"facit-matte\">\\[5+4+2+3=14\\]</div><div class=\"facit-matte\">\\[14\\cdot3=42\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 42 sångare.</p></div>",
     "familj": "Förhållanden i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -148733,7 +149197,8 @@ window.BANKMA1 = [
     "svarEnhet": "sångare",
     "traningsniva": 4,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.977",
@@ -148746,7 +149211,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Blandning A består av saft och vatten i förhållandet 1 : 3, och det finns 2 liter av den. Blandning B har förhållandet 1 : 4, och det finns 5 liter av den. Blandningarna hälls ihop. Skriv förhållandet saft : vatten i den nya blandningen i enklaste form.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>A: \\(\\frac14\\) av 2 liter är saft, alltså 0,5 liter saft och 1,5 liter vatten.</p></li><li><p>B: \\(\\frac15\\) av 5 liter är saft, alltså 1 liter saft och 4 liter vatten.</p></li><li><p>\\[(0{,}5+1):(1{,}5+4)=1{,}5:5{,}5=3:11\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3:11</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Blandning A: en fjärdedel av 2 liter är saft</p><div class=\"facit-matte\">\\[0{,}5\\,\\text{liter saft och }1{,}5\\,\\text{liter vatten}\\]</div></li><li><p class=\"facit-rubrik\">Blandning B: en femtedel av 5 liter är saft</p><div class=\"facit-matte\">\\[1\\,\\text{liter saft och }4\\,\\text{liter vatten}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop och förenkla</p><div class=\"facit-matte\">\\[(0{,}5+1):(1{,}5+4)=1{,}5:5{,}5\\]</div><div class=\"facit-matte\">\\[1{,}5:5{,}5=3:11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3:11</p></div>",
     "familj": "Förhållanden i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -148766,7 +149231,8 @@ window.BANKMA1 = [
     "rättSvarAlternativ": [
       "3:11",
       "3 : 11"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.978",
@@ -148779,7 +149245,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Grön färg blandas av blå och gul färg i förhållandet 2 : 3. Du har 1,2 liter blå och 1,5 liter gul färg. Hur många liter grön färg kan du som mest blanda?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Om all blå färg används behövs \\(1{,}2\\cdot\\frac32=1{,}8\\) liter gul.</p></li><li><p>Det räcker inte.</p></li><li><p>Använd därför all gul färg: då behövs \\(1{,}5\\cdot\\frac23=1{,}0\\) liter blå.</p></li><li><p>\\[1{,}0+1{,}5=2{,}5\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,5 liter</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räcker den gula om all blå används?</p><div class=\"facit-matte\">\\[1{,}2\\cdot\\frac32=1{,}8\\,\\text{liter gul}\\]</div><p>Det finns bara 1,5 liter gul, så den gula tar slut först.</p></li><li><p class=\"facit-rubrik\">Använd all gul färg</p><div class=\"facit-matte\">\\[1{,}5\\cdot\\frac23=1{,}0\\,\\text{liter blå}\\]</div></li><li><p class=\"facit-rubrik\">Grön färg</p><div class=\"facit-matte\">\\[1{,}0+1{,}5=2{,}5\\,\\text{liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,5 liter</p></div>",
     "familj": "Förhållanden i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -148796,7 +149262,8 @@ window.BANKMA1 = [
     "svarEnhet": "liter",
     "traningsniva": 4,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.979",
@@ -148809,7 +149276,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/0/1",
     "t": "<p>Förhållandet mellan Adams och Bellas åldrar är 3 : 5. Om 8 år blir förhållandet 5 : 7. Hur gammal är Adam nu?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skriv åldrarna som \\(3k\\) och \\(5k\\).</p></li><li><p>Om 8 år är de \\(3k+8\\) och \\(5k+8\\):</p></li><li><p>\\[\\frac{3k+8}{5k+8}=\\frac57\\quad\\Longrightarrow\\quad7(3k+8)=5(5k+8)\\quad\\Longrightarrow\\quad21k+56=25k+40\\quad\\Longrightarrow\\quad k=4\\]</p></li><li><p>Adam är \\(3\\cdot4=12\\) år och Bella 20 år.</p></li><li><div class=\"facit-berakning\"><p>Kontroll: om 8 år är de 20 och 28 år, och</p><div class=\"facit-matte\">\\[20:28=5:7\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 år</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Åldrarna nu och om 8 år</p><div class=\"facit-matte\">\\[3k\\ \\text{och}\\ 5k\\]</div><div class=\"facit-matte\">\\[3k+8\\ \\text{och}\\ 5k+8\\]</div></li><li><p class=\"facit-rubrik\">Om 8 år är förhållandet 5:7</p><div class=\"facit-matte\">\\[\\frac{3k+8}{5k+8}=\\frac57\\]</div><div class=\"facit-matte\">\\[7(3k+8)=5(5k+8)\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(k\\)</p><div class=\"facit-matte\">\\[21k+56=25k+40\\]</div><div class=\"facit-matte\">\\[k=4\\]</div></li><li><p class=\"facit-rubrik\">Adams ålder och kontroll</p><div class=\"facit-matte\">\\[3\\cdot4=12\\]</div><p>Om 8 år är de 20 och 28 år, och 20:28 = 5:7.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 år</p></div>",
     "familj": "Förhållanden i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -148826,7 +149293,8 @@ window.BANKMA1 = [
     "svarEnhet": "år",
     "traningsniva": 5,
     "arbetsinsats": 3,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.980",
@@ -148868,7 +149336,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>3 pennor kostar 27 kr. Vad kostar 7 pennor?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna först ut värdet för en enhet</p><div class=\"facit-matte\">\\[\\frac{27}{3}=9\\ \\text{kr per penna}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med antalet</p><div class=\"facit-matte\">\\[7\\cdot9=63\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 63 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset för en penna</p><div class=\"facit-matte\">\\[\\frac{27}{3}=9\\ \\text{kr per penna}\\]</div></li><li><p class=\"facit-rubrik\">Sju pennor kostar sju gånger så mycket</p><div class=\"facit-matte\">\\[7\\cdot9=63\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 63 kr</p></div>",
     "familj": "Direkt proportionalitet",
     "geogebra": false,
     "miniräknare": true,
@@ -148884,7 +149352,8 @@ window.BANKMA1 = [
     "svarEnhet": "kr",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.982",
@@ -148896,8 +149365,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En karta har skalan 1 : 50 000. Två platser ligger 4 cm från varandra på kartan. Hur många kilometer är det mellan dem i verkligheten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skala \\(1:n\\): verkligheten är \\(n\\) gånger större än bilden</p><div class=\"facit-matte\">\\[4\\cdot50\\,000=200\\,000\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Enhetsbyte: 1 km = 1 000 m, 1 kg = 1 000 g, 1 h = 60 min, 1 l = 1 000 ml, 1 m³ = 1 000 l</p><div class=\"facit-matte\">\\[200\\,000\\ \\mathrm{cm}=2\\,000\\ \\mathrm m=2\\ \\mathrm{km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 km</p></div>",
+    "t": "<p>En karta har skalan 1 : 50 000. Två platser ligger 4 cm från varandra på kartan. Hur många kilometer är det mellan dem i verkligheten?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skala \\(1:n\\): verkligheten är \\(n\\) gånger större än bilden</p><div class=\"facit-matte\">\\[4\\cdot50\\,000=200\\,000\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">100 cm = 1 m och 1 000 m = 1 km</p><div class=\"facit-matte\">\\[200\\,000\\ \\mathrm{cm}=2\\,000\\ \\mathrm m=2\\ \\mathrm{km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 km</p></div>",
     "familj": "Proportionalitet i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -148916,7 +149385,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Proportionalitet och skala"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.983",
@@ -148990,7 +149460,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Under ett åskväder ser Elin blixten och räknar till 7 sekunder innan hon hör åskan. Ljudet färdas 340 m på en sekund. Hur många kilometer bort slog blixten ner?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[7\\cdot340=2\\,380\\ \\text{m}\\approx2{,}4\\ \\text{km}\\]</p></li><li><p>Ljuset från blixten når dig nästan direkt, så det är ljudets färd som tar tid.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,38 km (ungefär 2,4 km)</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ljudet färdas 340 m varje sekund</p><div class=\"facit-matte\">\\[7\\cdot340=2\\,380\\,\\text{m}\\]</div><p>Ljuset från blixten når Elin nästan direkt, så det är ljudets färd som tar tid.</p></li><li><p class=\"facit-rubrik\">Byt enhet till kilometer</p><div class=\"facit-matte\">\\[2\\,380\\,\\text{m}=2{,}38\\,\\text{km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,38 km, ungefär 2,4 km</p></div>",
     "familj": "Direkt proportionalitet",
     "geogebra": false,
     "miniräknare": true,
@@ -149006,7 +149476,8 @@ window.BANKMA1 = [
     "svarEnhet": "km",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.986",
@@ -149019,7 +149490,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilket av sambanden är direkt proportionellt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Priset för bensin är antalet liter gånger literpriset.</p></li><li><p>Noll liter kostar 0 kr, och dubbelt så många liter kostar dubbelt så mycket.</p></li><li><p>Taxiresan har en startavgift, så noll kilometer kostar inte 0 kr.</p></li><li><p>En persons längd ökar inte i takt med åldern.</p></li><li><p>Temperaturen i °F är inte proportionell mot temperaturen i °C, eftersom 0 °C är 32 °F.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Priset och antalet liter bensin</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bensin: priset är literpriset gånger antalet liter</p><p>Noll liter kostar 0 kr, och dubbelt så många liter kostar dubbelt så mycket.</p></li><li><p class=\"facit-rubrik\">Taxin och temperaturen går inte genom origo</p><p>Taxiresan kostar startavgiften vid 0 km, och 0 °C är 32 °F.</p></li><li><p class=\"facit-rubrik\">Längd och ålder</p><p>Man växer inte lika mycket varje år och slutar till slut att växa.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Priset och antalet liter bensin</p></div>",
     "familj": "Proportionalitetskonstant och samband",
     "geogebra": false,
     "miniräknare": true,
@@ -149037,7 +149508,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Avgöra om ett samband är proportionellt"
     ],
-    "alternativ": [{"txt": "priset och antalet liter bensin", "ratt": true}, {"txt": "priset och antalet kilometer för en taxiresa med startavgift", "ratt": false, "kommentar": "Startavgiften gör att resan kostar något redan vid 0 km."}, {"txt": "en persons längd och ålder", "ratt": false, "kommentar": "Man växer inte lika mycket varje år, och man slutar växa."}, {"txt": "temperaturen i °F och temperaturen i °C", "ratt": false, "kommentar": "0 °C är 32 °F, så sambandet går inte genom origo."}]
+    "alternativ": [
+      {
+        "txt": "priset och antalet liter bensin",
+        "ratt": true
+      },
+      {
+        "txt": "priset och antalet kilometer för en taxiresa med startavgift",
+        "ratt": false,
+        "kommentar": "Startavgiften gör att resan kostar något redan vid 0 km."
+      },
+      {
+        "txt": "en persons längd och ålder",
+        "ratt": false,
+        "kommentar": "Man växer inte lika mycket varje år, och man slutar växa."
+      },
+      {
+        "txt": "temperaturen i °F och temperaturen i °C",
+        "ratt": false,
+        "kommentar": "0 °C är 32 °F, så sambandet går inte genom origo."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.987",
@@ -149050,7 +149542,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Tabellen visar ett proportionellt samband.</p><table class=\"data\"><tr><th>\\(x\\)</th><td>2</td><td>5</td><td>\\(a\\)</td></tr><tr><th>\\(y\\)</th><td>7</td><td>\\(b\\)</td><td>21</td></tr></table><p>Bestäm \\(a+b\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Proportionalitetskonstanten är</p><div class=\"facit-matte\">\\[k=\\frac72=3{,}5\\].</div></div></li><li><p>\\[b=3{,}5\\cdot5=17{,}5\\]\\[a=\\frac{21}{3{,}5}=6\\]</p></li><li><p>\\[a+b=6+17{,}5=23{,}5\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23,5</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Proportionalitetskonstanten ur första kolumnen</p><div class=\"facit-matte\">\\[k=\\frac72=3{,}5\\]</div></li><li><p class=\"facit-rubrik\">\\(b\\) är y-värdet när \\(x=5\\)</p><div class=\"facit-matte\">\\[b=3{,}5\\cdot5=17{,}5\\]</div></li><li><p class=\"facit-rubrik\">\\(a\\) är x-värdet när \\(y=21\\)</p><div class=\"facit-matte\">\\[a=\\frac{21}{3{,}5}=6\\]</div></li><li><p class=\"facit-rubrik\">Summan</p><div class=\"facit-matte\">\\[a+b=6+17{,}5=23{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23,5</p></div>",
     "familj": "Proportionalitetskonstant och samband",
     "geogebra": false,
     "miniräknare": true,
@@ -149069,7 +149561,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Proportionalitetskonstant"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.988",
@@ -149082,7 +149575,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En bagare använder 2,5 kg mjöl till 40 bullar. Hur många bullar kan bagaren baka av 6 kg mjöl?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Varje kilogram mjöl räcker till \\(40\\div2{,}5=16\\) bullar.</p></li><li><p>\\[6\\cdot16=96\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 96 bullar</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bullar per kilogram mjöl</p><div class=\"facit-matte\">\\[40\\div2{,}5=16\\]</div></li><li><p class=\"facit-rubrik\">Bullar av 6 kg mjöl</p><div class=\"facit-matte\">\\[6\\cdot16=96\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 96 bullar.</p></div>",
     "familj": "Direkt proportionalitet",
     "geogebra": false,
     "miniräknare": true,
@@ -149098,7 +149591,8 @@ window.BANKMA1 = [
     "svarEnhet": "bullar",
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.989",
@@ -149111,7 +149605,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett modelltåg är byggt i skala 1 : 87. Det riktiga loket är 26,1 m långt. Hur många centimeter lång är modellen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skala \\(1:n\\): verkligheten är \\(n\\) gånger större än bilden</p><div class=\"facit-matte\">\\[\\frac{26{,}1}{87}=0{,}3\\ \\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Enhetsbyte: 1 km = 1 000 m, 1 kg = 1 000 g, 1 h = 60 min, 1 l = 1 000 ml, 1 m³ = 1 000 l</p><div class=\"facit-matte\">\\[0{,}3\\ \\mathrm m=30\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skala \\(1:n\\): verkligheten är \\(n\\) gånger större än bilden</p><div class=\"facit-matte\">\\[\\frac{26{,}1}{87}=0{,}3\\ \\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">1 m = 100 cm</p><div class=\"facit-matte\">\\[0{,}3\\ \\mathrm m=30\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 cm</p></div>",
     "familj": "Proportionalitet i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -149130,7 +149624,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Proportionalitet och skala"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.990",
@@ -149144,7 +149639,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Priset på skinka är proportionellt mot vikten, och 350 g kostar 42 kr. Hur många gram skinka får man för 100 kr?</p>",
     "kgInstruktion": "Avrunda till hela gram.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Priset per gram är \\(\\frac{42}{350}=0{,}12\\) kr.</p></li><li><p>\\[\\frac{100}{0{,}12}\\approx833\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 833 g</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pris per gram</p><div class=\"facit-matte\">\\[\\frac{42}{350}=0{,}12\\,\\text{kr/g}\\]</div></li><li><p class=\"facit-rubrik\">Gram för 100 kr</p><div class=\"facit-matte\">\\[\\frac{100}{0{,}12}\\approx833\\,\\text{g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 833 g</p></div>",
     "familj": "Direkt proportionalitet",
     "geogebra": false,
     "miniräknare": true,
@@ -149160,7 +149655,8 @@ window.BANKMA1 = [
     "svarEnhet": "g",
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.991",
@@ -149174,7 +149670,7 @@ window.BANKMA1 = [
     "poang": "2/0/0",
     "t": "<p>Bil A drar 0,55 liter bensin per mil och bil B drar 6,8 liter per 100 km. Hur många liter mindre bensin drar den snålare bilen på en resa som är 250 km?</p>",
     "kgInstruktion": "Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>1 mil är 10 km, så bil A drar 0,55 liter per 10 km, alltså 5,5 liter per 100 km.</p></li><li><p>Bil A är snålast.</p></li><li><p>Skillnaden är \\(6{,}8-5{,}5=1{,}3\\) liter per 100 km.</p></li><li><p>\\[2{,}5\\cdot1{,}3=3{,}25\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,25 liter</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 mil = 10 km, så skriv bil A:s förbrukning per 100 km</p><div class=\"facit-matte\">\\[10\\cdot0{,}55=5{,}5\\,\\text{liter per 100 km}\\]</div><p>Bil A är snålast.</p></li><li><p class=\"facit-rubrik\">Skillnaden per 100 km</p><div class=\"facit-matte\">\\[6{,}8-5{,}5=1{,}3\\,\\text{liter}\\]</div></li><li><p class=\"facit-rubrik\">250 km är 2,5 gånger 100 km</p><div class=\"facit-matte\">\\[2{,}5\\cdot1{,}3=3{,}25\\,\\text{liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,25 liter</p></div>",
     "familj": "Proportionalitet i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -149191,7 +149687,8 @@ window.BANKMA1 = [
     "svarEnhet": "liter",
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.992",
@@ -149205,7 +149702,7 @@ window.BANKMA1 = [
     "poang": "2/0/0",
     "t": "<p>En tom pool med raka väggar fylls med vatten från en pump. Efter 25 minuter är vattnet 18 cm djupt. Poolen ska fyllas till djupet 1,35 m. Hur många timmar tar det att fylla poolen?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2\"><p>Med konstant flöde och lodräta väggar ökar djupet proportionellt mot tiden. Måldjupet är 1,35 m = 135 cm.</p>\\[t=25\\cdot\\frac{135}{18}=187{,}5\\text{ min}.\\]<p>Dela med 60 för att få timmar:</p>\\[t=187{,}5/60=3{,}125\\text{ h}\\approx3{,}1\\text{ h}.\\]<p><strong>Svar: 3,1 timmar.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Djupet ökar proportionellt mot tiden</p><p>Flödet är konstant och väggarna lodräta. Måldjupet är 1,35 m = 135 cm.</p></li><li><p class=\"facit-rubrik\">Hur många gånger djupare är 135 cm än 18 cm?</p><div class=\"facit-matte\">\\[\\frac{135}{18}=7{,}5\\]</div></li><li><p class=\"facit-rubrik\">Tiden blir 7,5 gånger så lång</p><div class=\"facit-matte\">\\[7{,}5\\cdot25=187{,}5\\,\\text{min}\\]</div><div class=\"facit-matte\">\\[\\frac{187{,}5}{60}=3{,}125\\,\\text{h}\\approx3{,}1\\,\\text{h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,1 timmar.</p></div>",
     "familj": "Proportionalitet i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -149221,7 +149718,8 @@ window.BANKMA1 = [
     "svarEnhet": "h",
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.993",
@@ -149234,7 +149732,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>\\(y\\) är proportionell mot \\(x\\). När \\(x\\) ökar med 3 ökar \\(y\\) med 7,5. Vad är \\(y\\) när \\(x=10\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I ett proportionellt samband \\(y=kx\\) ökar \\(y\\) med \\(k\\) för varje steg i \\(x\\):</p></li><li><p>\\[k=\\frac{7{,}5}{3}=2{,}5\\]</p></li><li><p>\\[y=2{,}5\\cdot10=25\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I \\(y=kx\\) ökar \\(y\\) med \\(k\\) när \\(x\\) ökar med 1</p><div class=\"facit-matte\">\\[k=\\frac{7{,}5}{3}=2{,}5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=10\\)</p><div class=\"facit-matte\">\\[y=2{,}5\\cdot10=25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25</p></div>",
     "familj": "Proportionalitetskonstant och samband",
     "geogebra": false,
     "miniräknare": true,
@@ -149253,7 +149751,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Proportionalitetskonstant"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.994",
@@ -149266,7 +149765,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Storheten \\(a\\) är proportionell mot \\(b\\), och \\(a=12\\) när \\(b=8\\). Storheten \\(c\\) är också proportionell mot \\(b\\), och \\(c=5\\) när \\(b=4\\). Bestäm \\(a\\) när \\(c=20\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Från \\(c\\) till \\(b\\): \\(c=\\frac54b\\), så \\(c=20\\) ger \\(b=16\\).</p></li><li><p>Från \\(b\\) till \\(a\\): \\(a=\\frac{12}{8}b=1{,}5b\\), så \\(a=1{,}5\\cdot16=24\\).</p></li><li><p>Man kan också se att \\(a\\) är proportionell mot \\(c\\): \\(a=\\frac65c\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från \\(c\\) till \\(b\\): \\(c=\\frac54b\\)</p><div class=\"facit-matte\">\\[20=\\frac54b\\]</div><div class=\"facit-matte\">\\[b=16\\]</div></li><li><p class=\"facit-rubrik\">Från \\(b\\) till \\(a\\): \\(a=\\frac{12}{8}b=1{,}5b\\)</p><div class=\"facit-matte\">\\[a=1{,}5\\cdot16=24\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: \\(a\\) är proportionell mot \\(c\\)</p><div class=\"facit-matte\">\\[a=\\frac65c=\\frac65\\cdot20=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24</p></div>",
     "familj": "Proportionalitet i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -149282,7 +149781,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "traningsniva": 3,
     "arbetsinsats": 3,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.995",
@@ -150114,7 +150614,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Skriv \\(\\frac35\\) i procent.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng eller förkorta: multiplicera eller dividera täljare och nämnare med samma tal</p><div class=\"facit-matte\">\\[\\frac35=\\frac{60}{100}=60\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng med 20 så att nämnaren blir 100</p><div class=\"facit-matte\">\\[\\frac35=\\frac{60}{100}=60\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 %</p></div>",
     "familj": "Jämföra och omvandla andelar",
     "geogebra": false,
     "miniräknare": false,
@@ -150133,7 +150633,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Omvandla mellan bråk, decimalform och procent"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1016",
@@ -150274,7 +150775,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>I elevrådet är 7 av 12 ledamöter flickor. I klassrådet är 10 av 18 ledamöter flickor. Var är andelen flickor störst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[\\text{Elevrådet: }\\frac7{12}\\approx0{,}583\\qquad\\text{Klassrådet: }\\frac{10}{18}\\approx0{,}556\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> i elevrådet</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen flickor i elevrådet</p><div class=\"facit-matte\">\\[\\frac{7}{12}\\approx0{,}583=58{,}3\\,\\%\\]</div></li><li><p class=\"facit-rubrik\">Andelen flickor i klassrådet</p><div class=\"facit-matte\">\\[\\frac{10}{18}\\approx0{,}556=55{,}6\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> i elevrådet</p></div>",
     "familj": "Jämföra och omvandla andelar",
     "geogebra": false,
     "miniräknare": true,
@@ -150292,7 +150793,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Jämföra andelar"
     ],
-    "alternativ": [{"txt": "i elevrådet", "ratt": true}, {"txt": "i klassrådet", "ratt": false, "kommentar": "Elevrådet: 7/12 ≈ 58 %. Klassrådet: 10/18 ≈ 56 %."}, {"txt": "Andelarna är lika stora.", "ratt": false, "kommentar": "Elevrådet: 7/12 ≈ 58 %. Klassrådet: 10/18 ≈ 56 %."}]
+    "alternativ": [
+      {
+        "txt": "i elevrådet",
+        "ratt": true
+      },
+      {
+        "txt": "i klassrådet",
+        "ratt": false,
+        "kommentar": "Elevrådet: 7/12 ≈ 58 %. Klassrådet: 10/18 ≈ 56 %."
+      },
+      {
+        "txt": "Andelarna är lika stora.",
+        "ratt": false,
+        "kommentar": "Elevrådet: 7/12 ≈ 58 %. Klassrådet: 10/18 ≈ 56 %."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1021",
@@ -150305,7 +150822,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>En e-sportspelare har vunnit 45 av sina 60 matcher. Hur många matcher i rad måste spelaren vinna för att andelen vunna matcher ska bli 80 %?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Om hon vinner \\(x\\) matcher till har hon vunnit \\(45+x\\) av \\(60+x\\) matcher:</p></li><li><p>\\[\\frac{45+x}{60+x}=0{,}8\\quad\\Longrightarrow\\quad45+x=48+0{,}8x\\quad\\Longrightarrow\\quad0{,}2x=3\\quad\\Longrightarrow\\quad x=15\\]</p></li><li><div class=\"facit-berakning\"><p>Kontroll:</p><div class=\"facit-matte\">\\[\\frac{60}{75}=0{,}8\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 matcher</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Efter \\(x\\) vinster till: \\(45+x\\) vinster av \\(60+x\\) matcher</p><div class=\"facit-matte\">\\[\\frac{45+x}{60+x}=0{,}8\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera bort nämnaren</p><div class=\"facit-matte\">\\[45+x=48+0{,}8x\\]</div><div class=\"facit-matte\">\\[0{,}2x=3\\]</div><div class=\"facit-matte\">\\[x=15\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[\\frac{60}{75}=0{,}8=80\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 matcher.</p></div>",
     "familj": "Jämföra och omvandla andelar",
     "geogebra": false,
     "miniräknare": false,
@@ -150325,7 +150842,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Förändra en andel genom att ändra totalen"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1022",
@@ -150338,7 +150856,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>300 g av en blandning med 20 % socker blandas med 200 g av en blandning med 45 % socker. Hur många procent socker innehåller den nya blandningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Socker: \\(0{,}20\\cdot300=60\\) g och \\(0{,}45\\cdot200=90\\) g, alltså 150 g av totalt 500 g.</p></li><li><p>\\[\\frac{150}{500}=0{,}30=30\\,\\%\\]</p></li><li><p>Man kan inte ta medelvärdet av 20 % och 45 %, eftersom blandningarna har olika massa.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 %</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Socker i varje blandning</p><div class=\"facit-matte\">\\[0{,}20\\cdot300=60\\,\\text{g}\\]</div><div class=\"facit-matte\">\\[0{,}45\\cdot200=90\\,\\text{g}\\]</div></li><li><p class=\"facit-rubrik\">Socker och massa i den nya blandningen</p><div class=\"facit-matte\">\\[60+90=150\\,\\text{g}\\]</div><div class=\"facit-matte\">\\[300+200=500\\,\\text{g}\\]</div></li><li><p class=\"facit-rubrik\">Andelen socker</p><div class=\"facit-matte\">\\[\\frac{150}{500}=0{,}30=30\\,\\%\\]</div><p>Medelvärdet av 20 % och 45 % ger fel, eftersom blandningarna väger olika mycket.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 %</p></div>",
     "familj": "Beräkningar när procentsatsen är känd",
     "geogebra": false,
     "miniräknare": true,
@@ -150358,7 +150876,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Andelar i blandningar"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1023",
@@ -150372,7 +150891,7 @@ window.BANKMA1 = [
     "poang": "0/0/1",
     "t": "<p>Ett test för en viss sjukdom är positivt för 90 % av dem som har sjukdomen. Testet blir också positivt för 5 % av dem som är friska. 2 % av befolkningen har sjukdomen. Hur många procent av dem som får ett positivt test är sjuka?</p>",
     "kgInstruktion": "Avrunda till heltal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Tänk dig 10 000 personer: 200 sjuka och 9 800 friska.</p></li><li><p>Positiva test: \\(0{,}90\\cdot200=180\\) sjuka och \\(0{,}05\\cdot9\\,800=490\\) friska, totalt 670.</p></li><li><p>\\[\\frac{180}{670}\\approx0{,}27=27\\,\\%\\]</p></li><li><p>Bara ungefär var fjärde person med positivt test är sjuk, eftersom de friska är så många fler.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 27 %</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tänk dig 10 000 personer</p><div class=\"facit-matte\">\\[0{,}02\\cdot10\\,000=200\\ \\text{sjuka}\\]</div><div class=\"facit-matte\">\\[10\\,000-200=9\\,800\\ \\text{friska}\\]</div></li><li><p class=\"facit-rubrik\">Positiva test</p><div class=\"facit-matte\">\\[0{,}90\\cdot200=180\\ \\text{sjuka}\\]</div><div class=\"facit-matte\">\\[0{,}05\\cdot9\\,800=490\\ \\text{friska}\\]</div><div class=\"facit-matte\">\\[180+490=670\\]</div></li><li><p class=\"facit-rubrik\">Andelen sjuka bland de positiva</p><div class=\"facit-matte\">\\[\\frac{180}{670}\\approx0{,}27=27\\,\\%\\]</div><p>De friska är så många fler att de flesta positiva testen kommer från friska personer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 27 %</p></div>",
     "familj": "Beräkningar när procentsatsen är känd",
     "geogebra": false,
     "miniräknare": true,
@@ -150392,7 +150911,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Andelar i flera steg"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1024",
@@ -150472,7 +150992,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett lag har spelat 40 matcher utan oavgjorda resultat. Förhållandet vinster : förluster är 7 : 3. Hur många matcher har laget vunnit?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Totalt \\(7+3=10\\) delar.</p></li><li><p>En del är \\(40\\div10=4\\) matcher.</p></li><li><p>\\[7\\cdot4=28\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 28 matcher</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet 7:3 har 10 delar</p><div class=\"facit-matte\">\\[7+3=10\\]</div></li><li><p class=\"facit-rubrik\">En del av 40 matcher</p><div class=\"facit-matte\">\\[40\\div10=4\\]</div></li><li><p class=\"facit-rubrik\">Vinsterna är 7 delar</p><div class=\"facit-matte\">\\[7\\cdot4=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 28 matcher.</p></div>",
     "familj": "Dela i ett givet förhållande",
     "geogebra": false,
     "miniräknare": true,
@@ -150483,7 +151003,7 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Hur många delar är det totalt?</p>",
+    "ledtrad": "<p>Laget har spelat 40 matcher. Hur många matcher är en tiondel av dem?</p>",
     "svarFormat": "heltal",
     "svarEnhet": "matcher",
     "traningsniva": 2,
@@ -150491,7 +151011,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Dela en mängd i ett givet förhållande"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1027",
@@ -150504,7 +151025,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En fotbollsplan har längd och bredd i förhållandet 3 : 2. Omkretsen är 350 m. Hur lång är planen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Längd \\(3k\\) och bredd \\(2k\\).</p></li><li><p>Omkretsen är</p></li><li><p>\\[2(3k+2k)=10k=350\\quad\\Longrightarrow\\quad k=35\\]</p></li><li><p>\\[\\text{Längd: }3\\cdot35=105\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 105 m</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längd \\(3k\\) och bredd \\(2k\\)</p><div class=\"facit-matte\">\\[2(3k+2k)=10k\\]</div></li><li><p class=\"facit-rubrik\">Omkretsen är 350 m</p><div class=\"facit-matte\">\\[10k=350\\]</div><div class=\"facit-matte\">\\[k=35\\]</div></li><li><p class=\"facit-rubrik\">Längden</p><div class=\"facit-matte\">\\[3\\cdot35=105\\,\\text{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 105 m</p></div>",
     "familj": "Dela i ett givet förhållande",
     "geogebra": false,
     "miniräknare": true,
@@ -150524,7 +151045,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Dela en mängd i ett givet förhållande"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1028",
@@ -150573,7 +151095,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Mässing består av koppar och zink i förhållandet 3 : 2. Du ska tillverka 15 kg mässing och har redan 4 kg zink. Hur många kilogram zink behöver du köpa till?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Mässingen består av 5 delar, och zinken är 2 av dem:</p></li><li><p>\\[\\frac25\\cdot15=6\\ \\text{kg}\\]</p></li><li><p>\\[6-4=2\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 kg</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet 3:2 har 5 delar, och zinken är 2 av dem</p><div class=\"facit-matte\">\\[\\frac25\\cdot15=6\\,\\text{kg}\\]</div></li><li><p class=\"facit-rubrik\">Det som fattas</p><div class=\"facit-matte\">\\[6-4=2\\,\\text{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 kg</p></div>",
     "familj": "Tolka och skala förhållanden",
     "geogebra": false,
     "miniräknare": true,
@@ -150584,7 +151106,7 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Hur stor del av mässingen är zink?</p>",
+    "ledtrad": "<p>Hur många kilogram zink behövs till 15 kg mässing? Jämför med det du redan har.</p>",
     "svarFormat": "heltal",
     "svarEnhet": "kg",
     "traningsniva": 3,
@@ -150592,7 +151114,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Skala upp och ned ett förhållande"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1030",
@@ -150605,7 +151128,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>På en skola är förhållandet elever : lärare 15 : 1. Skolan har 420 elever. Hur många fler lärare behövs för att förhållandet ska bli 12 : 1?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Nu: \\(420\\div15=28\\) lärare.</p></li><li><p>Med 12 : 1 behövs \\(420\\div12=35\\) lärare.</p></li><li><p>\\[35-28=7\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 lärare</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lärare nu: en lärare per 15 elever</p><div class=\"facit-matte\">\\[420\\div15=28\\]</div></li><li><p class=\"facit-rubrik\">Lärare med en lärare per 12 elever</p><div class=\"facit-matte\">\\[420\\div12=35\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden</p><div class=\"facit-matte\">\\[35-28=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 lärare.</p></div>",
     "familj": "Förhållanden i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -150622,7 +151145,8 @@ window.BANKMA1 = [
     "svarEnhet": "lärare",
     "traningsniva": 4,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1031",
@@ -150636,7 +151160,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "t": "<p>Två kvadrater har sidorna i förhållandet 2 : 3. Vilket är förhållandet mellan kvadraternas areor?</p>",
     "kgInstruktion": "Svara i enklaste form.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sätt sidorna till \\(2k\\) och \\(3k\\).</p></li><li><p>Areorna är \\((2k)^2=4k^2\\) och \\((3k)^2=9k^2\\).</p></li><li><p>\\[4k^2:9k^2=4:9\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4:9</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sidorna är \\(2k\\) och \\(3k\\)</p><div class=\"facit-matte\">\\[(2k)^2=4k^2\\]</div><div class=\"facit-matte\">\\[(3k)^2=9k^2\\]</div></li><li><p class=\"facit-rubrik\">Areornas förhållande</p><div class=\"facit-matte\">\\[4k^2:9k^2=4:9\\]</div><p>Areorna förhåller sig som kvadraterna på sidornas förhållande.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4:9</p></div>",
     "familj": "Förhållanden i problemlösning",
     "geogebra": false,
     "miniräknare": false,
@@ -150656,7 +151180,8 @@ window.BANKMA1 = [
     "rättSvarAlternativ": [
       "4:9",
       "4 : 9"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1032",
@@ -150668,8 +151193,8 @@ window.BANKMA1 = [
     ],
     "niva": "A",
     "poang": "0/0/1",
-    "t": "<p>Tre vänner, A, B och C, driver ett företag och har gjort en vinst på 18 000 kr. Först får A 2 000 kr för extra arbete. Resten delas i förhållandet 2 : 3 : 5. Hur mycket får A totalt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kvar att dela: \\(18\\,000-2\\,000=16\\,000\\) kr.</p></li><li><p>Totalt 10 delar, alltså 1 600 kr per del.</p></li><li><p>\\[\\text{A: }2\\,000+2\\cdot1\\,600=5\\,200\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5200 kr</p></div></div>",
+    "t": "<p>Tre vänner, A, B och C, driver ett företag och har gjort en vinst på 18 000 kr. Först får A 2 000 kr för extra arbete. Resten delas i förhållandet 2 : 3 : 5. Hur mycket får A totalt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det som delas i förhållandet 2:3:5</p><div class=\"facit-matte\">\\[18\\,000-2\\,000=16\\,000\\,\\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">Förhållandet har 10 delar</p><div class=\"facit-matte\">\\[16\\,000\\div10=1\\,600\\,\\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">A får 2 000 kr och 2 delar</p><div class=\"facit-matte\">\\[2\\,000+2\\cdot1\\,600=5\\,200\\,\\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 200 kr</p></div>",
     "familj": "Förhållanden i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -150686,7 +151211,8 @@ window.BANKMA1 = [
     "svarEnhet": "kr",
     "traningsniva": 5,
     "arbetsinsats": 3,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1033",
@@ -150757,7 +151283,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett recept för 4 personer innehåller 300 g köttfärs. Hur mycket köttfärs behövs till 10 personer?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna först ut värdet för en enhet</p><div class=\"facit-matte\">\\[\\frac{300}{4}=75\\ \\mathrm g\\ \\text{per person}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med antalet</p><div class=\"facit-matte\">\\[10\\cdot75=750\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 750 g</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Köttfärs per person</p><div class=\"facit-matte\">\\[\\frac{300}{4}=75\\ \\mathrm g\\ \\text{per person}\\]</div></li><li><p class=\"facit-rubrik\">Tio personer behöver tio gånger så mycket</p><div class=\"facit-matte\">\\[10\\cdot75=750\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 750 g</p></div>",
     "familj": "Direkt proportionalitet",
     "geogebra": false,
     "miniräknare": true,
@@ -150773,7 +151299,8 @@ window.BANKMA1 = [
     "svarEnhet": "g",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1036",
@@ -150786,7 +151313,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilken tabell visar ett proportionellt samband mellan \\(x\\) och \\(y\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I ”(1, 3), (2, 6), (5, 15)” är \\(\\frac yx=3\\) i alla kolumner, alltså \\(y=3x\\).</p></li><li><p>I ”(1, 4), (2, 7), (3, 10)” är kvoterna 4, 3,5 och 3,33, i ”(2, 5), (4, 9), (6, 13)” 2,5, 2,25 och 2,17, och i ”(1, 2), (3, 9), (4, 16)” 2, 3 och 4.</p></li><li><p>De är inte konstanta.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> (1, 3), (2, 6), (5, 15)</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna \\(\\frac yx\\) för talparen (1, 3), (2, 6), (5, 15)</p><div class=\"facit-matte\">\\[\\frac31=\\frac62=\\frac{15}5=3\\]</div><p>Kvoten är konstant, så \\(y=3x\\).</p></li><li><p class=\"facit-rubrik\">De andra tabellerna har kvoter som ändras</p><p>(1, 4), (2, 7), (3, 10) ger 4, 3,5 och 3,33. (2, 5), (4, 9), (6, 13) ger 2,5, 2,25 och 2,17. (1, 2), (3, 9), (4, 16) ger 2, 3 och 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> (1, 3), (2, 6), (5, 15)</p></div>",
     "familj": "Proportionalitetskonstant och samband",
     "geogebra": false,
     "miniräknare": true,
@@ -150804,7 +151331,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Avgöra om ett samband är proportionellt"
     ],
-    "alternativ": [{"txt": "(1, 3), (2, 6), (5, 15)", "ratt": true}, {"txt": "(1, 4), (2, 7), (3, 10)", "ratt": false, "kommentar": "Kvoten y/x är inte konstant: 4/1 = 4 men 7/2 = 3,5."}, {"txt": "(2, 5), (4, 9), (6, 13)", "ratt": false, "kommentar": "Kvoten y/x är inte konstant: 5/2 = 2,5 men 9/4 = 2,25."}, {"txt": "(1, 2), (3, 9), (4, 16)", "ratt": false, "kommentar": "Kvoten y/x är inte konstant: 2/1 = 2 men 9/3 = 3."}]
+    "alternativ": [
+      {
+        "txt": "(1, 3), (2, 6), (5, 15)",
+        "ratt": true
+      },
+      {
+        "txt": "(1, 4), (2, 7), (3, 10)",
+        "ratt": false,
+        "kommentar": "Kvoten y/x är inte konstant: 4/1 = 4 men 7/2 = 3,5."
+      },
+      {
+        "txt": "(2, 5), (4, 9), (6, 13)",
+        "ratt": false,
+        "kommentar": "Kvoten y/x är inte konstant: 5/2 = 2,5 men 9/4 = 2,25."
+      },
+      {
+        "txt": "(1, 2), (3, 9), (4, 16)",
+        "ratt": false,
+        "kommentar": "Kvoten y/x är inte konstant: 2/1 = 2 men 9/3 = 3."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1037",
@@ -150816,8 +151364,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En karta har skalan 1 : 25 000. Hur många centimeter blir en sträcka på 3,5 km på kartan?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enhetsbyte: 1 km = 1 000 m, 1 kg = 1 000 g, 1 h = 60 min, 1 l = 1 000 ml, 1 m³ = 1 000 l</p><div class=\"facit-matte\">\\[3{,}5\\ \\mathrm{km}=350\\,000\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Skala \\(1:n\\): verkligheten är \\(n\\) gånger större än bilden</p><div class=\"facit-matte\">\\[\\frac{350\\,000}{25\\,000}=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14 cm</p></div>",
+    "t": "<p>En karta har skalan 1 : 25 000. Hur många centimeter blir en sträcka på 3,5 km på kartan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv sträckan i centimeter: 1 km = 100 000 cm</p><div class=\"facit-matte\">\\[3{,}5\\ \\mathrm{km}=350\\,000\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Skala \\(1:n\\): verkligheten är \\(n\\) gånger större än bilden</p><div class=\"facit-matte\">\\[\\frac{350\\,000}{25\\,000}=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14 cm</p></div>",
     "familj": "Proportionalitet i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -150836,7 +151384,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Proportionalitet och skala"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1038",
@@ -150849,7 +151398,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En cyklist håller jämn fart och cyklar 15 km på 40 minuter. Hur många minuter tar det att cykla 42 km i samma fart?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[\\frac{42}{15}\\cdot40=2{,}8\\cdot40=112\\]</p></li><li><p>Det tar 112 min, alltså 1 h 52 min.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 112 min</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hur många gånger längre är 42 km än 15 km?</p><div class=\"facit-matte\">\\[\\frac{42}{15}=2{,}8\\]</div></li><li><p class=\"facit-rubrik\">Tiden blir lika många gånger längre</p><div class=\"facit-matte\">\\[2{,}8\\cdot40=112\\,\\text{min}\\]</div><p>Det är 1 h 52 min.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 112 min</p></div>",
     "familj": "Direkt proportionalitet",
     "geogebra": false,
     "miniräknare": true,
@@ -150865,7 +151414,8 @@ window.BANKMA1 = [
     "svarEnhet": "min",
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1039",
@@ -150878,7 +151428,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>En elbil förbrukar 18 kWh per 100 km, och elen kostar 2,40 kr per kWh. En bensinbil förbrukar 0,6 liter per mil, och bensinen kostar 18,50 kr per liter. Hur många kronor billigare är det att köra 100 km med elbilen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Elbil: \\(18\\cdot2{,}40=43{,}20\\) kr.</p></li><li><p>Bensinbil: 100 km är 10 mil, så den drar \\(10\\cdot0{,}6=6\\) liter, som kostar \\(6\\cdot18{,}50=111\\) kr.</p></li><li><p>\\[111-43{,}20=67{,}80\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 67,8 kr</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elbilen kör 100 km</p><div class=\"facit-matte\">\\[18\\cdot2{,}40=43{,}20\\,\\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">Bensinbilen kör 10 mil</p><div class=\"facit-matte\">\\[10\\cdot0{,}6=6\\,\\text{liter}\\]</div><div class=\"facit-matte\">\\[6\\cdot18{,}50=111\\,\\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden</p><div class=\"facit-matte\">\\[111-43{,}20=67{,}80\\,\\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 67,80 kr</p></div>",
     "familj": "Proportionalitet i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -150894,7 +151444,8 @@ window.BANKMA1 = [
     "svarEnhet": "kr",
     "traningsniva": 4,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1040",
@@ -150907,7 +151458,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>En bild förstoras proportionellt så att bredden ökar från 12 cm till 18 cm. Bildens area var 96 cm². Vilken area har den förstorade bilden?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Längdskalan är</p><div class=\"facit-matte\">\\[\\frac{18}{12}=1{,}5\\].</div></div></li><li><p>Både bredd och höjd blir 1,5 gånger större, så arean blir \\(1{,}5^2=2{,}25\\) gånger större.</p></li><li><p>\\[2{,}25\\cdot96=216\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 216 cm²</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längdskalan</p><div class=\"facit-matte\">\\[\\frac{18}{12}=1{,}5\\]</div></li><li><p class=\"facit-rubrik\">Areaskalan är längdskalan i kvadrat</p><div class=\"facit-matte\">\\[1{,}5^2=2{,}25\\]</div><p>Både bredden och höjden blir 1,5 gånger större.</p></li><li><p class=\"facit-rubrik\">Den nya arean</p><div class=\"facit-matte\">\\[2{,}25\\cdot96=216\\,\\text{cm}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 216 cm²</p></div>",
     "familj": "Proportionalitet i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -150927,7 +151478,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Proportionalitet och skala"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1041",
@@ -150941,7 +151493,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "t": "<p>En kran läcker en droppe per sekund, och 20 droppar är 1 ml. Hur många liter vatten läcker ut på ett år (365 dygn)?</p>",
     "kgInstruktion": "Avrunda till tiotal liter.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Sekunder på ett år:</p><div class=\"facit-matte\">\\[365\\cdot24\\cdot3\\,600=31\\,536\\,000\\].</div></div></li><li><p>\\[\\frac{31\\,536\\,000}{20}=1\\,576\\,800\\ \\text{ml}\\approx1\\,577\\ \\text{liter}\\approx1\\,580\\ \\text{liter}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1580 liter</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sekunder på ett år</p><div class=\"facit-matte\">\\[365\\cdot24\\cdot3\\,600=31\\,536\\,000\\]</div></li><li><p class=\"facit-rubrik\">20 droppar är 1 ml</p><div class=\"facit-matte\">\\[\\frac{31\\,536\\,000}{20}=1\\,576\\,800\\,\\text{ml}\\]</div></li><li><p class=\"facit-rubrik\">Byt enhet till liter och avrunda till tiotal</p><div class=\"facit-matte\">\\[1\\,576\\,800\\,\\text{ml}\\approx1\\,577\\,\\text{liter}\\]</div><div class=\"facit-matte\">\\[1\\,577\\,\\text{liter}\\approx1\\,580\\,\\text{liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 580 liter</p></div>",
     "familj": "Proportionalitet i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -150957,7 +151509,8 @@ window.BANKMA1 = [
     "svarEnhet": "liter",
     "traningsniva": 4,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1042",
@@ -153726,7 +154279,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Hur många procent är 15 av 60?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Dividera delen med det hela och multiplicera med 100:</p>\\[\\frac{15}{60}\\cdot100=25\\,\\%\\]<p class=\"facit-svar\"><strong>Svar:</strong> 25 %</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andel: \\(\\frac{\\text{delen}}{\\text{det hela}}\\)</p><div class=\"facit-matte\">\\[\\frac{15}{60}=0{,}25\\]</div></li><li><p class=\"facit-rubrik\">Skriv andelen i procent</p><div class=\"facit-matte\">\\[0{,}25=25\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 %</p></div>",
   "familj": "Andelar i procent",
   "formaga": [
     "procedur"
@@ -153738,7 +154291,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>Vilket tal är delen och vilket är det hela?</p>",
+  "ledtrad": "<p>15 är delen och 60 är det hela. Hur många gånger ryms 15 i 60?</p>",
   "traningsniva": 1,
   "arbetsinsats": 1,
   "spel": true,
@@ -153747,7 +154300,8 @@ window.BANKMA1 = [
     "uppgift": 10,
     "variant": 0
   },
-  "svarEnhet": "%"
+  "svarEnhet": "%",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1107",
@@ -153760,7 +154314,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Hur många procent är 18 av 72?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Dividera delen med det hela och multiplicera med 100:</p>\\[\\frac{18}{72}\\cdot100=25\\,\\%\\]<p class=\"facit-svar\"><strong>Svar:</strong> 25 %</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andel: \\(\\frac{\\text{delen}}{\\text{det hela}}\\)</p><div class=\"facit-matte\">\\[\\frac{18}{72}=0{,}25\\]</div></li><li><p class=\"facit-rubrik\">Skriv andelen i procent</p><div class=\"facit-matte\">\\[0{,}25=25\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 %</p></div>",
   "familj": "Andelar i procent",
   "formaga": [
     "procedur"
@@ -153772,7 +154326,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>Vilket tal är delen och vilket är det hela?</p>",
+  "ledtrad": "<p>Dela 18 med 72. Vilken enkel andel blir det?</p>",
   "traningsniva": 1,
   "arbetsinsats": 1,
   "spel": true,
@@ -153781,7 +154335,8 @@ window.BANKMA1 = [
     "uppgift": 10,
     "variant": 1
   },
-  "svarEnhet": "%"
+  "svarEnhet": "%",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1108",
@@ -153794,7 +154349,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Hur många procent är 21 av 140?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Dividera delen med det hela och multiplicera med 100:</p>\\[\\frac{21}{140}\\cdot100=15\\,\\%\\]<p class=\"facit-svar\"><strong>Svar:</strong> 15 %</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andel: \\(\\frac{\\text{delen}}{\\text{det hela}}\\)</p><div class=\"facit-matte\">\\[\\frac{21}{140}=0{,}15\\]</div></li><li><p class=\"facit-rubrik\">Skriv andelen i procent</p><div class=\"facit-matte\">\\[0{,}15=15\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 %</p></div>",
   "familj": "Andelar i procent",
   "formaga": [
     "procedur"
@@ -153806,7 +154361,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>Vilket tal är delen och vilket är det hela?</p>",
+  "ledtrad": "<p>Sätt 21 i täljaren och 140 i nämnaren. Förkorta med 7 först om du vill.</p>",
   "traningsniva": 1,
   "arbetsinsats": 1,
   "spel": true,
@@ -153815,7 +154370,8 @@ window.BANKMA1 = [
     "uppgift": 10,
     "variant": 2
   },
-  "svarEnhet": "%"
+  "svarEnhet": "%",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1109",
@@ -153948,7 +154504,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>Beräkna den angivna andelen av priset.</p>",
+  "ledtrad": "<p>Hur många kronor är 10 % av 550 kr? Rabatten är dubbelt så stor.</p>",
   "traningsniva": 1,
   "arbetsinsats": 1,
   "spel": true,
@@ -153957,7 +154513,8 @@ window.BANKMA1 = [
     "uppgift": 12,
     "variant": 0
   },
-  "svarEnhet": "kr"
+  "svarEnhet": "kr",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1113",
@@ -153982,7 +154539,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>Beräkna den angivna andelen av priset.</p>",
+  "ledtrad": "<p>Skriv 15 % i decimalform och multiplicera med hjälmens pris.</p>",
   "traningsniva": 1,
   "arbetsinsats": 1,
   "spel": true,
@@ -153991,7 +154548,8 @@ window.BANKMA1 = [
     "uppgift": 12,
     "variant": 1
   },
-  "svarEnhet": "kr"
+  "svarEnhet": "kr",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1114",
@@ -154016,7 +154574,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>Beräkna den angivna andelen av priset.</p>",
+  "ledtrad": "<p>25 % är en fjärdedel. Hur mycket är en fjärdedel av 360 kr?</p>",
   "traningsniva": 1,
   "arbetsinsats": 1,
   "spel": true,
@@ -154025,7 +154583,8 @@ window.BANKMA1 = [
     "uppgift": 12,
     "variant": 2
   },
-  "svarEnhet": "kr"
+  "svarEnhet": "kr",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1115",
@@ -154718,107 +155277,110 @@ window.BANKMA1 = [
   "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
-    "id": "0.1130",
-    "kap": 0,
-    "omr": "proportionalitet_grunder",
-    "kurs": [
-      "1a",
-      "1b"
-    ],
-    "niva": "E",
-    "poang": "2/0/0",
-    "t": "<p>En löneökning på 1,5 % motsvarar 300 kr. Hur många kronor skulle en ökning på 4 % av samma lön motsvara?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Räkna först ut hur många kronor 1 % av lönen motsvarar:</p>\\[300/1{,}5=200\\]<p>Multiplicera sedan med 4:</p>\\[200\\cdot4=800\\]<p class=\"facit-svar\"><strong>Svar:</strong> 800 kr</p></div>",
-    "familj": "Proportionella samband",
-    "formaga": [
-      "procedur"
-    ],
-    "miniräknare": true,
-    "geogebra": false,
-    "svarstyp": "numeriskt",
-    "rättSvar": 800.0,
-    "tolerans": 1e-09,
-    "självrättning": true,
-    "svarFormat": "numeriskt",
-    "ledtrad": "<p>Hur många kronor motsvarar 1 % av lönen?</p>",
-    "traningsniva": 2,
-    "arbetsinsats": 2,
-    "spel": true,
-    "kallaProv": {
-      "prov": "Matematik 1a – Tal och beräkningar – HT2026",
-      "uppgift": 18,
-      "variant": 0
-    },
-    "svarEnhet": "kr"
+  "id": "0.1130",
+  "kap": 0,
+  "omr": "proportionalitet_grunder",
+  "kurs": [
+    "1a",
+    "1b"
+  ],
+  "niva": "E",
+  "poang": "2/0/0",
+  "t": "<p>En löneökning på 1,5 % motsvarar 300 kr. Hur många kronor skulle en ökning på 4 % av samma lön motsvara?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 % av lönen</p><div class=\"facit-matte\">\\[\\frac{300}{1{,}5}=200\\,\\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">4 % av lönen</p><div class=\"facit-matte\">\\[4\\cdot200=800\\,\\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 800 kr</p></div>",
+  "familj": "Proportionella samband",
+  "formaga": [
+    "procedur"
+  ],
+  "miniräknare": true,
+  "geogebra": false,
+  "svarstyp": "numeriskt",
+  "rättSvar": 800.0,
+  "tolerans": 1e-09,
+  "självrättning": true,
+  "svarFormat": "numeriskt",
+  "ledtrad": "<p>Om 1,5 % är 300 kr, hur mycket är då 0,5 %? Och 1 %?</p>",
+  "traningsniva": 2,
+  "arbetsinsats": 2,
+  "spel": true,
+  "kallaProv": {
+    "prov": "Matematik 1a – Tal och beräkningar – HT2026",
+    "uppgift": 18,
+    "variant": 0
   },
+  "svarEnhet": "kr",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
+},
 {
-    "id": "0.1131",
-    "kap": 0,
-    "omr": "proportionalitet_grunder",
-    "kurs": [
-      "1a",
-      "1b"
-    ],
-    "niva": "E",
-    "poang": "2/0/0",
-    "t": "<p>En löneökning på 2 % motsvarar 500 kr. Hur många kronor skulle en ökning på 5 % av samma lön motsvara?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Räkna först ut hur många kronor 1 % av lönen motsvarar:</p>\\[500/2=250\\]<p>Multiplicera sedan med 5:</p>\\[250\\cdot5=1250\\]<p class=\"facit-svar\"><strong>Svar:</strong> 1250 kr</p></div>",
-    "familj": "Proportionella samband",
-    "formaga": [
-      "procedur"
-    ],
-    "miniräknare": true,
-    "geogebra": false,
-    "svarstyp": "numeriskt",
-    "rättSvar": 1250.0,
-    "tolerans": 1e-09,
-    "självrättning": true,
-    "svarFormat": "numeriskt",
-    "ledtrad": "<p>Hur många kronor motsvarar 1 % av lönen?</p>",
-    "traningsniva": 2,
-    "arbetsinsats": 2,
-    "spel": true,
-    "kallaProv": {
-      "prov": "Matematik 1a – Tal och beräkningar – HT2026",
-      "uppgift": 18,
-      "variant": 1
-    },
-    "svarEnhet": "kr"
+  "id": "0.1131",
+  "kap": 0,
+  "omr": "proportionalitet_grunder",
+  "kurs": [
+    "1a",
+    "1b"
+  ],
+  "niva": "E",
+  "poang": "2/0/0",
+  "t": "<p>En löneökning på 2 % motsvarar 500 kr. Hur många kronor skulle en ökning på 5 % av samma lön motsvara?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 % av lönen</p><div class=\"facit-matte\">\\[\\frac{500}{2}=250\\,\\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">5 % av lönen</p><div class=\"facit-matte\">\\[5\\cdot250=1250\\,\\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1250 kr</p></div>",
+  "familj": "Proportionella samband",
+  "formaga": [
+    "procedur"
+  ],
+  "miniräknare": true,
+  "geogebra": false,
+  "svarstyp": "numeriskt",
+  "rättSvar": 1250.0,
+  "tolerans": 1e-09,
+  "självrättning": true,
+  "svarFormat": "numeriskt",
+  "ledtrad": "<p>Hur många kronor är 1 % av lönen om 2 % är 500 kr?</p>",
+  "traningsniva": 2,
+  "arbetsinsats": 2,
+  "spel": true,
+  "kallaProv": {
+    "prov": "Matematik 1a – Tal och beräkningar – HT2026",
+    "uppgift": 18,
+    "variant": 1
   },
+  "svarEnhet": "kr",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
+},
 {
-    "id": "0.1132",
-    "kap": 0,
-    "omr": "proportionalitet_grunder",
-    "kurs": [
-      "1a",
-      "1b"
-    ],
-    "niva": "E",
-    "poang": "2/0/0",
-    "t": "<p>En löneökning på 2,5 % motsvarar 450 kr. Hur många kronor skulle en ökning på 6 % av samma lön motsvara?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Räkna först ut hur många kronor 1 % av lönen motsvarar:</p>\\[450/2{,}5=180\\]<p>Multiplicera sedan med 6:</p>\\[180\\cdot6=1080\\]<p class=\"facit-svar\"><strong>Svar:</strong> 1080 kr</p></div>",
-    "familj": "Proportionella samband",
-    "formaga": [
-      "procedur"
-    ],
-    "miniräknare": true,
-    "geogebra": false,
-    "svarstyp": "numeriskt",
-    "rättSvar": 1080.0,
-    "tolerans": 1e-09,
-    "självrättning": true,
-    "svarFormat": "numeriskt",
-    "ledtrad": "<p>Hur många kronor motsvarar 1 % av lönen?</p>",
-    "traningsniva": 2,
-    "arbetsinsats": 2,
-    "spel": true,
-    "kallaProv": {
-      "prov": "Matematik 1a – Tal och beräkningar – HT2026",
-      "uppgift": 18,
-      "variant": 2
-    },
-    "svarEnhet": "kr"
+  "id": "0.1132",
+  "kap": 0,
+  "omr": "proportionalitet_grunder",
+  "kurs": [
+    "1a",
+    "1b"
+  ],
+  "niva": "E",
+  "poang": "2/0/0",
+  "t": "<p>En löneökning på 2,5 % motsvarar 450 kr. Hur många kronor skulle en ökning på 6 % av samma lön motsvara?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 % av lönen</p><div class=\"facit-matte\">\\[\\frac{450}{2{,}5}=180\\,\\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">6 % av lönen</p><div class=\"facit-matte\">\\[6\\cdot180=1080\\,\\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1080 kr</p></div>",
+  "familj": "Proportionella samband",
+  "formaga": [
+    "procedur"
+  ],
+  "miniräknare": true,
+  "geogebra": false,
+  "svarstyp": "numeriskt",
+  "rättSvar": 1080.0,
+  "tolerans": 1e-09,
+  "självrättning": true,
+  "svarFormat": "numeriskt",
+  "ledtrad": "<p>Dela 450 kr med 2,5 för att få 1 % av lönen.</p>",
+  "traningsniva": 2,
+  "arbetsinsats": 2,
+  "spel": true,
+  "kallaProv": {
+    "prov": "Matematik 1a – Tal och beräkningar – HT2026",
+    "uppgift": 18,
+    "variant": 2
   },
+  "svarEnhet": "kr",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
+},
 {
   "id": "0.1133",
   "kap": 0,
@@ -155058,7 +155620,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "2/0/0",
   "t": "<p>En burk energidryck innehåller 355 ml och kostar 23 kr. Vad är priset per liter?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>355 ml är 0,355 liter. Priset per liter är</p>\\[\\frac{23}{0{,}355}=64{,}7887323944\\text{ kr/l}\\]<p>Avrunda först i slutsvaret.</p><p class=\"facit-svar\"><strong>Svar:</strong> 64,79 kr/l</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv volymen i liter</p><div class=\"facit-matte\">\\[355\\,\\text{ml}=0{,}355\\,\\text{liter}\\]</div></li><li><p class=\"facit-rubrik\">Literpriset är priset genom volymen</p><div class=\"facit-matte\">\\[\\frac{23}{0{,}355}\\approx64{,}79\\,\\text{kr/l}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 64,79 kr/l</p></div>",
   "familj": "Proportionella samband",
   "formaga": [
     "procedur"
@@ -155070,7 +155632,7 @@ window.BANKMA1 = [
   "tolerans": 0.005,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>Skriv volymen i liter och dividera priset med volymen.</p>",
+  "ledtrad": "<p>Hur många liter är 355 ml? Dela priset med den volymen.</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -155079,7 +155641,8 @@ window.BANKMA1 = [
     "uppgift": 21,
     "variant": 0
   },
-  "svarEnhet": "kr/l"
+  "svarEnhet": "kr/l",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1140",
@@ -155092,7 +155655,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "2/0/0",
   "t": "<p>En flaska juice innehåller 500 ml och kostar 18 kr. Vad är literpriset?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>500 ml är 0,5 liter. Priset per liter är</p>\\[\\frac{18}{0{,}5}=36\\text{ kr/l}\\]<p>Avrunda först i slutsvaret.</p><p class=\"facit-svar\"><strong>Svar:</strong> 36 kr/l</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv volymen i liter</p><div class=\"facit-matte\">\\[500\\,\\text{ml}=0{,}5\\,\\text{liter}\\]</div></li><li><p class=\"facit-rubrik\">Literpriset är priset genom volymen</p><div class=\"facit-matte\">\\[\\frac{18}{0{,}5}=36\\,\\text{kr/l}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36 kr/l</p></div>",
   "familj": "Proportionella samband",
   "formaga": [
     "procedur"
@@ -155104,7 +155667,7 @@ window.BANKMA1 = [
   "tolerans": 0.005,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>Skriv volymen i liter och dividera priset med volymen.</p>",
+  "ledtrad": "<p>Flaskan är en halv liter. Vad kostar då en hel liter?</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -155113,7 +155676,8 @@ window.BANKMA1 = [
     "uppgift": 21,
     "variant": 1
   },
-  "svarEnhet": "kr/l"
+  "svarEnhet": "kr/l",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1141",
@@ -155126,7 +155690,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "2/0/0",
   "t": "<p>En flaska tvål innehåller 750 ml och kostar 49,50 kr. Vad är priset per liter?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>750 ml är 0,75 liter. Priset per liter är</p>\\[\\frac{49{,}5}{0{,}75}=66\\text{ kr/l}\\]<p>Avrunda först i slutsvaret.</p><p class=\"facit-svar\"><strong>Svar:</strong> 66 kr/l</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv volymen i liter</p><div class=\"facit-matte\">\\[750\\,\\text{ml}=0{,}75\\,\\text{liter}\\]</div></li><li><p class=\"facit-rubrik\">Literpriset är priset genom volymen</p><div class=\"facit-matte\">\\[\\frac{49{,}50}{0{,}75}=66\\,\\text{kr/l}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 66 kr/l</p></div>",
   "familj": "Proportionella samband",
   "formaga": [
     "procedur"
@@ -155138,7 +155702,7 @@ window.BANKMA1 = [
   "tolerans": 0.005,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>Skriv volymen i liter och dividera priset med volymen.</p>",
+  "ledtrad": "<p>750 ml är tre fjärdedels liter. Vad kostar en fjärdedels liter, och vad kostar en hel?</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -155147,7 +155711,8 @@ window.BANKMA1 = [
     "uppgift": 21,
     "variant": 2
   },
-  "svarEnhet": "kr/l"
+  "svarEnhet": "kr/l",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "3.547",
@@ -155781,7 +156346,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "2/0/0",
   "t": "<p>Cement och sand blandas i volymförhållandet 1:3. Blandningen ska bli 14 liter. Hur många liter sand behövs?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Blandningen består av 1 + 3 = 4 lika stora delar. En del är</p>\\[14/4=3{,}5\\text{ liter}\\]<p>Sand utgör 3 av delarna:</p>\\[3\\cdot3{,}5=10{,}5\\text{ liter}\\]<p class=\"facit-svar\"><strong>Svar:</strong> 10,5 liter</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet 1:3 har 4 delar</p><div class=\"facit-matte\">\\[1+3=4\\]</div></li><li><p class=\"facit-rubrik\">En del av 14 liter</p><div class=\"facit-matte\">\\[14\\div4=3{,}5\\,\\text{liter}\\]</div></li><li><p class=\"facit-rubrik\">Sanden är 3 delar</p><div class=\"facit-matte\">\\[3\\cdot3{,}5=10{,}5\\,\\text{liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10,5 liter</p></div>",
   "familj": "Blanda i ett givet förhållande",
   "formaga": [
     "procedur"
@@ -155793,7 +156358,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>Hur många delar består hela blandningen av?</p>",
+  "ledtrad": "<p>Sanden är 3 av 4 delar. Hur många liter är en fjärdedel av 14 liter?</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -155802,7 +156367,8 @@ window.BANKMA1 = [
     "uppgift": 26,
     "variant": 0
   },
-  "svarEnhet": "liter"
+  "svarEnhet": "liter",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1143",
@@ -155815,7 +156381,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "2/0/0",
   "t": "<p>Saftkoncentrat och vatten blandas i förhållandet 1:4. Det ska bli 15 liter saft. Hur många liter vatten behövs?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Blandningen består av 1 + 4 = 5 lika stora delar. En del är</p>\\[15/5=3\\text{ liter}\\]<p>Vatten utgör 4 av delarna:</p>\\[4\\cdot3=12\\text{ liter}\\]<p class=\"facit-svar\"><strong>Svar:</strong> 12 liter</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet 1:4 har 5 delar</p><div class=\"facit-matte\">\\[1+4=5\\]</div></li><li><p class=\"facit-rubrik\">En del av 15 liter</p><div class=\"facit-matte\">\\[15\\div5=3\\,\\text{liter}\\]</div></li><li><p class=\"facit-rubrik\">Vattnet är 4 delar</p><div class=\"facit-matte\">\\[4\\cdot3=12\\,\\text{liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 liter</p></div>",
   "familj": "Blanda i ett givet förhållande",
   "formaga": [
     "procedur"
@@ -155827,7 +156393,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>Hur många delar består hela blandningen av?</p>",
+  "ledtrad": "<p>Hur många delar har förhållandet 1:4? Vattnet är de flesta av dem.</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -155836,7 +156402,8 @@ window.BANKMA1 = [
     "uppgift": 26,
     "variant": 1
   },
-  "svarEnhet": "liter"
+  "svarEnhet": "liter",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1144",
@@ -155849,7 +156416,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "2/0/0",
   "t": "<p>Vit och blå färg blandas i förhållandet 2:3. Det ska bli 20 liter färg. Hur många liter blå färg behövs?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Blandningen består av 2 + 3 = 5 lika stora delar. En del är</p>\\[20/5=4\\text{ liter}\\]<p>Blå färg utgör 3 av delarna:</p>\\[3\\cdot4=12\\text{ liter}\\]<p class=\"facit-svar\"><strong>Svar:</strong> 12 liter</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet 2:3 har 5 delar</p><div class=\"facit-matte\">\\[2+3=5\\]</div></li><li><p class=\"facit-rubrik\">En del av 20 liter</p><div class=\"facit-matte\">\\[20\\div5=4\\,\\text{liter}\\]</div></li><li><p class=\"facit-rubrik\">Den blå färgen är 3 delar</p><div class=\"facit-matte\">\\[3\\cdot4=12\\,\\text{liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 liter</p></div>",
   "familj": "Blanda i ett givet förhållande",
   "formaga": [
     "procedur"
@@ -155861,7 +156428,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>Hur många delar består hela blandningen av?</p>",
+  "ledtrad": "<p>Hur många liter är en femtedel av 20 liter? Hur många femtedelar är blå?</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -155870,7 +156437,8 @@ window.BANKMA1 = [
     "uppgift": 26,
     "variant": 2
   },
-  "svarEnhet": "liter"
+  "svarEnhet": "liter",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1145",
@@ -156237,7 +156805,7 @@ window.BANKMA1 = [
   "niva": "C",
   "poang": "0/2/0",
   "t": "<p>Två kranar fyller samma tomma behållare. Den ena fyller den ensam på 12 minuter och den andra på 6 minuter. Hur lång tid tar det när båda är öppna samtidigt?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>På en minut fyller kranarna tillsammans denna del av behållaren:</p>\\[\\frac{1}{12}+\\frac{1}{6}=\\frac{1}{4}\\]<p>Hela behållare motsvarar 1. Tiden blir därför</p>\\[1\\div\\frac{1}{4}=4\\text{ min}\\]<p class=\"facit-svar\"><strong>Svar:</strong> 4 min</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Del av behållaren per minut</p><div class=\"facit-matte\">\\[\\frac1{12}+\\frac16=\\frac1{12}+\\frac2{12}=\\frac3{12}=\\frac14\\]</div></li><li><p class=\"facit-rubrik\">Hela behållaren är 1</p><div class=\"facit-matte\">\\[1\\div\\frac14=4\\,\\text{min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 min</p></div>",
   "familj": "Proportionella samband",
   "formaga": [
     "problemlösning",
@@ -156250,7 +156818,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>Hur stor del gör var och en per minut eller timme? Addera deras takter.</p>",
+  "ledtrad": "<p>Hur stor del av behållaren fyller varje kran på en minut? Lägg ihop delarna.</p>",
   "traningsniva": 3,
   "arbetsinsats": 2,
   "spel": true,
@@ -156259,7 +156827,8 @@ window.BANKMA1 = [
     "uppgift": 30,
     "variant": 0
   },
-  "svarEnhet": "min"
+  "svarEnhet": "min",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1155",
@@ -156272,7 +156841,7 @@ window.BANKMA1 = [
   "niva": "C",
   "poang": "0/2/0",
   "t": "<p>Två personer målar samma staket. Den ena skulle måla hela staketet på 12 timmar och den andra på 8 timmar. Hur lång tid tar det om båda arbetar samtidigt i sina vanliga takter?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>På en timme målar de tillsammans denna del av staketet:</p>\\[\\frac{1}{12}+\\frac{1}{8}=\\frac{5}{24}\\]<p>Hela staket motsvarar 1. Tiden blir därför</p>\\[1\\div\\frac{5}{24}=4{,}8\\text{ h}\\]<p class=\"facit-svar\"><strong>Svar:</strong> 4,8 h</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Del av staketet per timme</p><div class=\"facit-matte\">\\[\\frac1{12}+\\frac18=\\frac2{24}+\\frac3{24}=\\frac5{24}\\]</div></li><li><p class=\"facit-rubrik\">Hela staketet är 1</p><div class=\"facit-matte\">\\[1\\div\\frac5{24}=\\frac{24}5=4{,}8\\,\\text{h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,8 h</p></div>",
   "familj": "Proportionella samband",
   "formaga": [
     "problemlösning",
@@ -156285,7 +156854,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>Hur stor del gör var och en per minut eller timme? Addera deras takter.</p>",
+  "ledtrad": "<p>Hur stor del av staketet målar var och en på en timme? Lägg ihop delarna.</p>",
   "traningsniva": 3,
   "arbetsinsats": 2,
   "spel": true,
@@ -156294,7 +156863,8 @@ window.BANKMA1 = [
     "uppgift": 30,
     "variant": 1
   },
-  "svarEnhet": "h"
+  "svarEnhet": "h",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1156",
@@ -156307,7 +156877,7 @@ window.BANKMA1 = [
   "niva": "C",
   "poang": "0/2/0",
   "t": "<p>En tom tank fylls av två kranar. Den ena fyller den ensam på 10 minuter och den andra på 15 minuter. Ett utlopp tömmer en full tank på 30 minuter. Hur lång tid tar det att fylla tanken när båda kranarna och utloppet är öppna hela tiden?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Kranarna tillför och utloppet tar bort dessa delar av tankens volym per minut:</p>\\[\\frac1{10}+\\frac1{15}-\\frac1{30}\\]<p>Skriv bråken med samma nämnare:</p>\\[\\frac3{30}+\\frac2{30}-\\frac1{30}=\\frac4{30}=\\frac2{15}\\]<p>Tiden för att fylla hela tanken blir</p>\\[1\\div\\frac2{15}=\\frac{15}2=7{,}5\\text{ min}\\]<p class=\"facit-svar\"><strong>Svar:</strong> 7,5 min</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Del av tanken per minut: kranarna fyller och utloppet tömmer</p><div class=\"facit-matte\">\\[\\frac1{10}+\\frac1{15}-\\frac1{30}\\]</div></li><li><p class=\"facit-rubrik\">Skriv bråken som trettiondelar</p><div class=\"facit-matte\">\\[\\frac3{30}+\\frac2{30}-\\frac1{30}=\\frac4{30}=\\frac2{15}\\]</div></li><li><p class=\"facit-rubrik\">Hela tanken är 1</p><div class=\"facit-matte\">\\[1\\div\\frac2{15}=\\frac{15}2=7{,}5\\,\\text{min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,5 min</p></div>",
   "familj": "Proportionella samband",
   "formaga": [
     "problemlösning",
@@ -156329,7 +156899,8 @@ window.BANKMA1 = [
     "uppgift": 30,
     "variant": 2
   },
-  "svarEnhet": "min"
+  "svarEnhet": "min",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1136",
@@ -163120,7 +163691,7 @@ window.BANKMA1 = [
     "spel": true,
     "självrättning": true,
     "t": "<p>Två vänner delar lika på en avgift och betalar 210 kr var. Hur mycket mindre hade var och en betalat om en vän till hade varit med och de hade delat lika på tre?</p>",
-    "s": "<div class=\"facit-v2\"><p class=\"facit-rubrik\"><strong>Den sammanlagda avgiften är oförändrad.</strong></p><div class=\"facit-matte\">\\[2\\cdot210=420\\]</div><div class=\"facit-matte\">\\[420/3=140\\]</div><div class=\"facit-matte\">\\[210-140=70\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 70 kr mindre.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela avgiften ändras inte</p><div class=\"facit-matte\">\\[2\\cdot210=420\\,\\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">Tre personer delar lika</p><div class=\"facit-matte\">\\[420\\div3=140\\,\\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden per person</p><div class=\"facit-matte\">\\[210-140=70\\,\\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 70 kr mindre.</p></div>",
     "ledtrad": "<p>Bestäm hela avgiften innan du ändrar antalet personer.</p>",
     "rättSvar": 70,
     "svarFormat": "numeriskt",
@@ -163134,7 +163705,8 @@ window.BANKMA1 = [
     },
     "svarEnhet": "kr",
     "omrTidigare": "np_repetition",
-    "familjTidigare": "Algebra och ekvationer"
+    "familjTidigare": "Algebra och ekvationer",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "8.19",
@@ -171133,7 +171705,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>72 kr ska delas mellan Ella och Omar i förhållandet 4 : 5.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"366\" height=\"112\" viewBox=\"0 0 366 112\" role=\"img\" aria-label=\"Stapelmodell med nio lika rutor: fyra för Ella och fem för Omar. Hela stapeln är 72 kr.\"><title>Stapelmodell med nio lika rutor: fyra för Ella och fem för Omar. Hela stapeln är 72 kr.</title><rect x=\"1\" y=\"1\" width=\"364\" height=\"110\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"30\" y=\"40\" width=\"34\" height=\"34\" fill=\"#d1dff3\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><rect x=\"64\" y=\"40\" width=\"34\" height=\"34\" fill=\"#d1dff3\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><rect x=\"98\" y=\"40\" width=\"34\" height=\"34\" fill=\"#d1dff3\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><rect x=\"132\" y=\"40\" width=\"34\" height=\"34\" fill=\"#d1dff3\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><text x=\"98.0\" y=\"96.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">Ella</text><rect x=\"166\" y=\"40\" width=\"34\" height=\"34\" fill=\"#f2d5ca\" stroke=\"#c2410c\" stroke-width=\"1.8\"/><rect x=\"200\" y=\"40\" width=\"34\" height=\"34\" fill=\"#f2d5ca\" stroke=\"#c2410c\" stroke-width=\"1.8\"/><rect x=\"234\" y=\"40\" width=\"34\" height=\"34\" fill=\"#f2d5ca\" stroke=\"#c2410c\" stroke-width=\"1.8\"/><rect x=\"268\" y=\"40\" width=\"34\" height=\"34\" fill=\"#f2d5ca\" stroke=\"#c2410c\" stroke-width=\"1.8\"/><rect x=\"302\" y=\"40\" width=\"34\" height=\"34\" fill=\"#f2d5ca\" stroke=\"#c2410c\" stroke-width=\"1.8\"/><text x=\"251.0\" y=\"96.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">Omar</text><line x1=\"30.0\" y1=\"26.0\" x2=\"336.0\" y2=\"26.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"30.0\" y1=\"20.0\" x2=\"30.0\" y2=\"32.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"336.0\" y1=\"20.0\" x2=\"336.0\" y2=\"32.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"159.5\" y=\"8.0\" width=\"47.0\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"183.0\" y=\"20.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">72 kr</text></svg></span><p>Hur många kronor får Omar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet \\(a:b\\): helheten består av \\(a+b\\) lika stora delar</p><div class=\"facit-matte\">\\[4+5=9\\ \\text{delar},\\qquad\\text{en del}=\\frac{72}{9}=8\\ \\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">Omar får fem delar</p><div class=\"facit-matte\">\\[5\\cdot8=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet \\(a:b\\): helheten består av \\(a+b\\) lika stora delar</p><div class=\"facit-matte\">\\[4+5=9\\ \\text{delar}\\]</div><div class=\"facit-matte\">\\[\\text{en del}=\\frac{72}{9}=8\\ \\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">Omar får fem delar</p><div class=\"facit-matte\">\\[5\\cdot8=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 kr</p></div>",
     "familj": "Dela i ett givet förhållande",
     "formaga": [
       "procedur"
@@ -171149,7 +171721,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 40,
     "tolerans": 0,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1222",
@@ -171220,7 +171793,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En målare blandar vit, gul och röd färg i förhållandet 1 : 2 : 5. Blandningen ska bli 16 liter.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"332\" height=\"112\" viewBox=\"0 0 332 112\" role=\"img\" aria-label=\"Stapelmodell med åtta rutor: en vit, två gula och fem röda. Hela stapeln är 16 liter.\"><title>Stapelmodell med åtta rutor: en vit, två gula och fem röda. Hela stapeln är 16 liter.</title><rect x=\"1\" y=\"1\" width=\"330\" height=\"110\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"30\" y=\"40\" width=\"34\" height=\"34\" fill=\"#e9ebee\" stroke=\"#9aa5b1\" stroke-width=\"1.8\"/><text x=\"47.0\" y=\"96.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#9aa5b1\" font-weight=\"bold\">vit</text><rect x=\"64\" y=\"40\" width=\"34\" height=\"34\" fill=\"#f6eacc\" stroke=\"#d4a017\" stroke-width=\"1.8\"/><rect x=\"98\" y=\"40\" width=\"34\" height=\"34\" fill=\"#f6eacc\" stroke=\"#d4a017\" stroke-width=\"1.8\"/><text x=\"98.0\" y=\"96.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d4a017\" font-weight=\"bold\">gul</text><rect x=\"132\" y=\"40\" width=\"34\" height=\"34\" fill=\"#f1d3d0\" stroke=\"#c0392b\" stroke-width=\"1.8\"/><rect x=\"166\" y=\"40\" width=\"34\" height=\"34\" fill=\"#f1d3d0\" stroke=\"#c0392b\" stroke-width=\"1.8\"/><rect x=\"200\" y=\"40\" width=\"34\" height=\"34\" fill=\"#f1d3d0\" stroke=\"#c0392b\" stroke-width=\"1.8\"/><rect x=\"234\" y=\"40\" width=\"34\" height=\"34\" fill=\"#f1d3d0\" stroke=\"#c0392b\" stroke-width=\"1.8\"/><rect x=\"268\" y=\"40\" width=\"34\" height=\"34\" fill=\"#f1d3d0\" stroke=\"#c0392b\" stroke-width=\"1.8\"/><text x=\"217.0\" y=\"96.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c0392b\" font-weight=\"bold\">röd</text><line x1=\"30.0\" y1=\"26.0\" x2=\"302.0\" y2=\"26.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"30.0\" y1=\"20.0\" x2=\"30.0\" y2=\"32.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"302.0\" y1=\"20.0\" x2=\"302.0\" y2=\"32.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"130.8\" y=\"8.0\" width=\"70.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"166.0\" y=\"20.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">16 liter</text></svg></span><p>Hur många liter röd färg behövs?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet \\(a:b\\): helheten består av \\(a+b\\) lika stora delar</p><div class=\"facit-matte\">\\[1+2+5=8\\ \\text{delar},\\qquad\\text{en del}=\\frac{16}{8}=2\\ \\text{liter}\\]</div></li><li><p class=\"facit-rubrik\">Röd färg är fem delar</p><div class=\"facit-matte\">\\[5\\cdot2=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 liter</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet \\(a:b\\): helheten består av \\(a+b\\) lika stora delar</p><div class=\"facit-matte\">\\[1+2+5=8\\ \\text{delar}\\]</div><div class=\"facit-matte\">\\[\\text{en del}=\\frac{16}{8}=2\\ \\text{liter}\\]</div></li><li><p class=\"facit-rubrik\">Röd färg är fem delar</p><div class=\"facit-matte\">\\[5\\cdot2=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 liter</p></div>",
     "familj": "Blanda i ett givet förhållande",
     "formaga": [
       "procedur"
@@ -171236,7 +171809,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 10,
     "tolerans": 0,
-    "svarEnhet": "liter"
+    "svarEnhet": "liter",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1225",
@@ -171249,7 +171823,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Det stora kugghjulet driver det lilla.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"290\" height=\"200\" viewBox=\"0 0 290 200\" role=\"img\" aria-label=\"Ett stort kugghjul med 36 kuggar som driver ett litet kugghjul med 12 kuggar.\"><title>Ett stort kugghjul med 36 kuggar som driver ett litet kugghjul med 12 kuggar.</title><rect x=\"1\" y=\"1\" width=\"288\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"198.0,110.0 191.7,116.3 196.8,123.5 189.5,128.6 193.3,136.7 185.3,140.4 187.5,149.0 179.0,151.3 179.8,160.1 170.9,160.9 170.1,169.8 161.3,169.0 159.0,177.5 150.4,175.3 146.7,183.3 138.6,179.5 133.5,186.8 126.3,181.7 120.0,188.0 113.7,181.7 106.5,186.8 101.4,179.5 93.3,183.3 89.6,175.3 81.0,177.5 78.7,169.0 69.9,169.8 69.1,160.9 60.2,160.1 61.0,151.3 52.5,149.0 54.7,140.4 46.7,136.7 50.5,128.6 43.2,123.5 48.3,116.3 42.0,110.0 48.3,103.7 43.2,96.5 50.5,91.4 46.7,83.3 54.7,79.6 52.5,71.0 61.0,68.7 60.2,59.9 69.1,59.1 69.9,50.2 78.7,51.0 81.0,42.5 89.6,44.7 93.3,36.7 101.4,40.5 106.5,33.2 113.7,38.3 120.0,32.0 126.3,38.3 133.5,33.2 138.6,40.5 146.7,36.7 150.4,44.7 159.0,42.5 161.3,51.0 170.1,50.2 170.9,59.1 179.8,59.9 179.0,68.7 187.5,71.0 185.3,79.6 193.3,83.3 189.5,91.4 196.8,96.5 191.7,103.7\" fill=\"#d1dff3\" stroke=\"#2f6fca\" stroke-width=\"2\"/><circle cx=\"120\" cy=\"110\" r=\"6\" fill=\"#2f6fca\"/><polygon points=\"258.0,110.0 251.1,116.7 253.7,126.0 244.4,128.4 242.0,137.7 232.7,135.1 226.0,142.0 219.3,135.1 210.0,137.7 207.6,128.4 198.3,126.0 200.9,116.7 194.0,110.0 200.9,103.3 198.3,94.0 207.6,91.6 210.0,82.3 219.3,84.9 226.0,78.0 232.7,84.9 242.0,82.3 244.4,91.6 253.7,94.0 251.1,103.3\" fill=\"#f2d5ca\" stroke=\"#c2410c\" stroke-width=\"2\"/><circle cx=\"226\" cy=\"110\" r=\"6\" fill=\"#c2410c\"/><rect x=\"80.9\" y=\"104.0\" width=\"78.2\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"120.0\" y=\"116.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">36 kuggar</text><rect x=\"186.9\" y=\"148.0\" width=\"78.2\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"226.0\" y=\"160.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">12 kuggar</text></svg></span><p>Hur många varv snurrar det lilla hjulet när det stora snurrar 7 varv?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Förhållandet mellan kuggarna är \\(36:12=3:1\\). Det lilla hjulet snurrar 3 varv för varje varv på det stora.</p></li><li><div class=\"facit-matte\">\\[3\\cdot7=21\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21 varv.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lika många kuggar passerar båda hjulen</p><p>Kuggarna förhåller sig som \\(36:12=3:1\\), så det lilla hjulet snurrar 3 varv för varje varv på det stora.</p></li><li><p class=\"facit-rubrik\">Sju varv på det stora hjulet</p><div class=\"facit-matte\">\\[3\\cdot7=21\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21 varv.</p></div>",
     "familj": "Förhållanden i problemlösning",
     "formaga": [
       "begrepp",
@@ -171266,7 +171840,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 21,
     "tolerans": 0,
-    "svarEnhet": "varv"
+    "svarEnhet": "varv",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1226",
@@ -171309,7 +171884,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "t": "<p>I en klass med 30 elever är förhållandet tjejer : killar = 3 : 2. Sedan börjar 5 nya killar i klassen.</p><p>Vilket är det nya förhållandet tjejer : killar?</p>",
     "kgInstruktion": "Svara på formen a:b.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Tjejer: \\(\\frac35\\cdot30=18\\). Killar: 12.</p></li><li><p>Efter förändringen: 18 tjejer och 17 killar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 : 17</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet 3:2 har 5 delar, och en del är 6 elever</p><div class=\"facit-matte\">\\[30\\div5=6\\]</div><div class=\"facit-matte\">\\[3\\cdot6=18\\ \\text{tjejer}\\]</div><div class=\"facit-matte\">\\[2\\cdot6=12\\ \\text{killar}\\]</div></li><li><p class=\"facit-rubrik\">Fem nya killar</p><div class=\"facit-matte\">\\[12+5=17\\]</div><p>18 och 17 har ingen gemensam faktor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18:17</p></div>",
     "familj": "Förhållanden i problemlösning",
     "formaga": [
       "problemlösning"
@@ -171324,7 +171899,8 @@ window.BANKMA1 = [
     "svarstyp": "kort_text",
     "svarFormat": "kort_text",
     "rättSvar": "18:17",
-    "tolerans": null
+    "tolerans": null,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1228",
@@ -171337,7 +171913,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Tre glas med saft och vatten blandas i olika förhållanden saft : vatten.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"350\" height=\"200\" viewBox=\"0 0 350 200\" role=\"img\" aria-label=\"Tre glas: A har saft och vatten i förhållandet 1 : 3, B i förhållandet 2 : 5 och C i förhållandet 3 : 8.\"><title>Tre glas: A har saft och vatten i förhållandet 1 : 3, B i förhållandet 2 : 5 och C i förhållandet 3 : 8.</title><rect x=\"1\" y=\"1\" width=\"348\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"30\" y=\"130.0\" width=\"70\" height=\"30.0\" fill=\"#b03a6b\" stroke=\"none\"/><rect x=\"30\" y=\"40.0\" width=\"70\" height=\"90.0\" fill=\"#cfe6f7\" stroke=\"none\"/><line x1=\"30.0\" y1=\"130.0\" x2=\"100.0\" y2=\"130.0\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"30.0\" y1=\"100.0\" x2=\"100.0\" y2=\"100.0\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"30.0\" y1=\"70.0\" x2=\"100.0\" y2=\"70.0\" stroke=\"#ffffff\" stroke-width=\"1\"/><path d=\"M30 36 V160 H100 V36\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"65.0\" y=\"184.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A: 1 : 3</text><rect x=\"140\" y=\"125.7\" width=\"70\" height=\"34.3\" fill=\"#b03a6b\" stroke=\"none\"/><rect x=\"140\" y=\"40.0\" width=\"70\" height=\"85.7\" fill=\"#cfe6f7\" stroke=\"none\"/><line x1=\"140.0\" y1=\"142.9\" x2=\"210.0\" y2=\"142.9\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"140.0\" y1=\"125.7\" x2=\"210.0\" y2=\"125.7\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"140.0\" y1=\"108.6\" x2=\"210.0\" y2=\"108.6\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"140.0\" y1=\"91.4\" x2=\"210.0\" y2=\"91.4\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"140.0\" y1=\"74.3\" x2=\"210.0\" y2=\"74.3\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"140.0\" y1=\"57.1\" x2=\"210.0\" y2=\"57.1\" stroke=\"#ffffff\" stroke-width=\"1\"/><path d=\"M140 36 V160 H210 V36\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"175.0\" y=\"184.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">B: 2 : 5</text><rect x=\"250\" y=\"127.3\" width=\"70\" height=\"32.7\" fill=\"#b03a6b\" stroke=\"none\"/><rect x=\"250\" y=\"40.0\" width=\"70\" height=\"87.3\" fill=\"#cfe6f7\" stroke=\"none\"/><line x1=\"250.0\" y1=\"149.1\" x2=\"320.0\" y2=\"149.1\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"250.0\" y1=\"138.2\" x2=\"320.0\" y2=\"138.2\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"250.0\" y1=\"127.3\" x2=\"320.0\" y2=\"127.3\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"250.0\" y1=\"116.4\" x2=\"320.0\" y2=\"116.4\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"250.0\" y1=\"105.5\" x2=\"320.0\" y2=\"105.5\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"250.0\" y1=\"94.5\" x2=\"320.0\" y2=\"94.5\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"250.0\" y1=\"83.6\" x2=\"320.0\" y2=\"83.6\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"250.0\" y1=\"72.7\" x2=\"320.0\" y2=\"72.7\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"250.0\" y1=\"61.8\" x2=\"320.0\" y2=\"61.8\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"250.0\" y1=\"50.9\" x2=\"320.0\" y2=\"50.9\" stroke=\"#ffffff\" stroke-width=\"1\"/><path d=\"M250 36 V160 H320 V36\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"285.0\" y=\"184.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">C: 3 : 8</text></svg></span><p>Vilket glas har starkast saft?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Andel saft: A \\(\\frac14=0{,}25\\), B \\(\\frac27\\approx0{,}286\\), C \\(\\frac3{11}\\approx0{,}273\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen saft är saft genom hela glaset</p><div class=\"facit-matte\">\\[\\text{A: }\\frac{1}{4}=0{,}25\\]</div><div class=\"facit-matte\">\\[\\text{B: }\\frac{2}{7}\\approx0{,}286\\]</div><div class=\"facit-matte\">\\[\\text{C: }\\frac{3}{11}\\approx0{,}273\\]</div></li><li><p class=\"facit-rubrik\">Störst andel saft</p><p>Glas B har störst andel saft.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B</p></div>",
     "familj": "Blanda i ett givet förhållande",
     "formaga": [
       "begrepp",
@@ -171368,7 +171944,8 @@ window.BANKMA1 = [
         "ratt": false,
         "kommentar": "C har cirka 27 % saft, B cirka 29 %."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1229",
@@ -171392,12 +171969,13 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "ledtrad": "<p>Hur stor del av mässingen är zink?</p>",
+    "ledtrad": "<p>Förhållandet 3:2 har 5 delar. Hur många av dem är zink?</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 3.2,
     "tolerans": 1e-09,
-    "svarEnhet": "kg"
+    "svarEnhet": "kg",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1230",
@@ -171410,7 +171988,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/1",
     "t": "<p>Två tal förhåller sig som 4 : 7. Skillnaden mellan talen är 27. Vilket är det större talet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skillnaden motsvarar \\(7-4=3\\) delar, så en del är \\(\\frac{27}3=9\\).</p></li><li><div class=\"facit-matte\">\\[7\\cdot9=63\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 63</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden är 3 delar, så en del är 9</p><div class=\"facit-matte\">\\[7-4=3\\]</div><div class=\"facit-matte\">\\[27\\div3=9\\]</div></li><li><p class=\"facit-rubrik\">Det större talet är 7 delar</p><div class=\"facit-matte\">\\[7\\cdot9=63\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>Det mindre talet är 36, och 63 − 36 = 27.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 63</p></div>",
     "familj": "Förhållanden i problemlösning",
     "formaga": [
       "problemlösning"
@@ -171425,7 +172003,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 63,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1231",
@@ -171438,7 +172017,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Grafen visar priset för lösgodis. Priset är proportionellt mot vikten.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"300\" viewBox=\"0 0 360 300\" role=\"img\" aria-label=\"Rät linje genom origo och punkten (3, 45).\"><title>Rät linje genom origo och punkten (3, 45).</title><rect x=\"1\" y=\"1\" width=\"358\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"52.0\" y1=\"248.0\" x2=\"52.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"52.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">0</text><line x1=\"98.7\" y1=\"248.0\" x2=\"98.7\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"98.7\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">1</text><line x1=\"145.3\" y1=\"248.0\" x2=\"145.3\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"145.3\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">2</text><line x1=\"192.0\" y1=\"248.0\" x2=\"192.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"192.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">3</text><line x1=\"238.7\" y1=\"248.0\" x2=\"238.7\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"238.7\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">4</text><line x1=\"285.3\" y1=\"248.0\" x2=\"285.3\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"285.3\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">5</text><line x1=\"332.0\" y1=\"248.0\" x2=\"332.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"332.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">6</text><line x1=\"52.0\" y1=\"248.0\" x2=\"332.0\" y2=\"248.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"252.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">0</text><line x1=\"52.0\" y1=\"213.3\" x2=\"332.0\" y2=\"213.3\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"217.3\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">15</text><line x1=\"52.0\" y1=\"178.7\" x2=\"332.0\" y2=\"178.7\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"182.7\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">30</text><line x1=\"52.0\" y1=\"144.0\" x2=\"332.0\" y2=\"144.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"148.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">45</text><line x1=\"52.0\" y1=\"109.3\" x2=\"332.0\" y2=\"109.3\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"113.3\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">60</text><line x1=\"52.0\" y1=\"74.7\" x2=\"332.0\" y2=\"74.7\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"78.7\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">75</text><line x1=\"52.0\" y1=\"40.0\" x2=\"332.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"44.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">90</text><line x1=\"52.0\" y1=\"248.0\" x2=\"342.0\" y2=\"248.0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"52.0\" y1=\"248.0\" x2=\"52.0\" y2=\"30.0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><polyline points=\"52.0,248.0 53.4,247.0 54.8,245.9 56.2,244.9 57.6,243.8 59.0,242.8 60.4,241.8 61.8,240.7 63.2,239.7 64.6,238.6 66.0,237.6 67.4,236.6 68.8,235.5 70.2,234.5 71.6,233.4 73.0,232.4 74.4,231.4 75.8,230.3 77.2,229.3 78.6,228.2 80.0,227.2 81.4,226.2 82.8,225.1 84.2,224.1 85.6,223.0 87.0,222.0 88.4,221.0 89.8,219.9 91.2,218.9 92.6,217.8 94.0,216.8 95.4,215.8 96.8,214.7 98.2,213.7 99.6,212.6 101.0,211.6 102.4,210.6 103.8,209.5 105.2,208.5 106.6,207.4 108.0,206.4 109.4,205.4 110.8,204.3 112.2,203.3 113.6,202.2 115.0,201.2 116.4,200.2 117.8,199.1 119.2,198.1 120.6,197.0 122.0,196.0 123.4,195.0 124.8,193.9 126.2,192.9 127.6,191.8 129.0,190.8 130.4,189.8 131.8,188.7 133.2,187.7 134.6,186.6 136.0,185.6 137.4,184.6 138.8,183.5 140.2,182.5 141.6,181.4 143.0,180.4 144.4,179.4 145.8,178.3 147.2,177.3 148.6,176.2 150.0,175.2 151.4,174.2 152.8,173.1 154.2,172.1 155.6,171.0 157.0,170.0 158.4,169.0 159.8,167.9 161.2,166.9 162.6,165.8 164.0,164.8 165.4,163.8 166.8,162.7 168.2,161.7 169.6,160.6 171.0,159.6 172.4,158.6 173.8,157.5 175.2,156.5 176.6,155.4 178.0,154.4 179.4,153.4 180.8,152.3 182.2,151.3 183.6,150.2 185.0,149.2 186.4,148.2 187.8,147.1 189.2,146.1 190.6,145.0 192.0,144.0 193.4,143.0 194.8,141.9 196.2,140.9 197.6,139.8 199.0,138.8 200.4,137.8 201.8,136.7 203.2,135.7 204.6,134.6 206.0,133.6 207.4,132.6 208.8,131.5 210.2,130.5 211.6,129.4 213.0,128.4 214.4,127.4 215.8,126.3 217.2,125.3 218.6,124.2 220.0,123.2 221.4,122.2 222.8,121.1 224.2,120.1 225.6,119.0 227.0,118.0 228.4,117.0 229.8,115.9 231.2,114.9 232.6,113.8 234.0,112.8 235.4,111.8 236.8,110.7 238.2,109.7 239.6,108.6 241.0,107.6 242.4,106.6 243.8,105.5 245.2,104.5 246.6,103.4 248.0,102.4 249.4,101.4 250.8,100.3 252.2,99.3 253.6,98.2 255.0,97.2 256.4,96.2 257.8,95.1 259.2,94.1 260.6,93.0 262.0,92.0 263.4,91.0 264.8,89.9 266.2,88.9 267.6,87.8 269.0,86.8 270.4,85.8 271.8,84.7 273.2,83.7 274.6,82.6 276.0,81.6 277.4,80.6 278.8,79.5 280.2,78.5 281.6,77.4 283.0,76.4 284.4,75.4 285.8,74.3 287.2,73.3 288.6,72.2 290.0,71.2 291.4,70.2 292.8,69.1 294.2,68.1 295.6,67.0 297.0,66.0 298.4,65.0 299.8,63.9 301.2,62.9 302.6,61.8 304.0,60.8 305.4,59.8 306.8,58.7 308.2,57.7 309.6,56.6 311.0,55.6 312.4,54.6 313.8,53.5 315.2,52.5 316.6,51.4 318.0,50.4 319.4,49.4 320.8,48.3 322.2,47.3 323.6,46.2 325.0,45.2 326.4,44.2 327.8,43.1 329.2,42.1 330.6,41.0 332.0,40.0\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\"/><circle cx=\"192.0\" cy=\"144.0\" r=\"4.5\" fill=\"#c2410c\"/><rect x=\"129.6\" y=\"124.0\" width=\"58.4\" height=\"17\" rx=\"3\" fill=\"#fff\"/><text x=\"184.0\" y=\"135.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#c2410c\" font-weight=\"bold\">(3, 45)</text><text x=\"342.0\" y=\"284.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\" font-style=\"italic\">vikt (hg)</text><text x=\"46.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#5b6773\" font-style=\"italic\">pris (kr)</text></svg></span><p>Vad kostar 5 hg lösgodis?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna först ut värdet för en enhet</p><p>Läs av i grafen: 3 hg kostar 45 kr.</p><div class=\"facit-matte\">\\[\\frac{45}{3}=15\\ \\text{kr per hg}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med antalet</p><div class=\"facit-matte\">\\[5\\cdot15=75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 75 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset för 1 hg ur grafen</p><p>Läs av i grafen: 3 hg kostar 45 kr.</p><div class=\"facit-matte\">\\[\\frac{45}{3}=15\\ \\text{kr per hg}\\]</div></li><li><p class=\"facit-rubrik\">Priset för 5 hg</p><div class=\"facit-matte\">\\[5\\cdot15=75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 75 kr</p></div>",
     "familj": "Direkt proportionalitet",
     "formaga": [
       "procedur"
@@ -171454,7 +172033,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 75,
     "tolerans": 0,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1232",
@@ -171467,7 +172047,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Bilden visar ett erbjudande i en butik.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"300\" height=\"110\" viewBox=\"0 0 300 110\" role=\"img\" aria-label=\"Prislapp: juice, 3 för 45 kr.\"><title>Prislapp: juice, 3 för 45 kr.</title><rect x=\"1\" y=\"1\" width=\"298\" height=\"108\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><path d=\"M40 20 H270 V90 H40 L18 55.0 Z\" fill=\"#fff3c4\" stroke=\"#c99a06\" stroke-width=\"2\"/><circle cx=\"36\" cy=\"55.0\" r=\"5\" fill=\"#fff\" stroke=\"#c99a06\"/><text x=\"160.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\">Juice</text><text x=\"160.0\" y=\"80.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">3 för 45 kr</text></svg></span><p>Vad kostar 8 juice, om priset är proportionellt mot antalet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna först ut värdet för en enhet</p><div class=\"facit-matte\">\\[\\frac{45}{3}=15\\ \\text{kr per juice}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med antalet</p><div class=\"facit-matte\">\\[8\\cdot15=120\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Erbjudandet ger priset för en juice</p><div class=\"facit-matte\">\\[\\frac{45}{3}=15\\ \\text{kr per juice}\\]</div></li><li><p class=\"facit-rubrik\">Priset för åtta juice</p><div class=\"facit-matte\">\\[8\\cdot15=120\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120 kr</p></div>",
     "familj": "Direkt proportionalitet",
     "formaga": [
       "procedur"
@@ -171483,7 +172063,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 120,
     "tolerans": 0,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1233",
@@ -171597,7 +172178,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Receptkortet visar hur mycket mjöl som går åt.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"300\" height=\"162\" viewBox=\"0 0 300 162\" role=\"img\" aria-label=\"Receptkort för 12 muffins: 3 dl vetemjöl, 2 ägg och 1,5 dl socker.\"><title>Receptkort för 12 muffins: 3 dl vetemjöl, 2 ägg och 1,5 dl socker.</title><rect x=\"1\" y=\"1\" width=\"298\" height=\"160\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"20\" y=\"16\" width=\"260\" height=\"130\" rx=\"10\" fill=\"#fff7e6\" stroke=\"#d4a017\" stroke-width=\"2\"/><text x=\"150.0\" y=\"44.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">Muffins, 12 st</text><line x1=\"36.0\" y1=\"54.0\" x2=\"264.0\" y2=\"54.0\" stroke=\"#d4a017\" stroke-width=\"1.2\"/><text x=\"40.0\" y=\"78.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">3 dl vetemjöl</text><text x=\"40.0\" y=\"104.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">2 ägg</text><text x=\"40.0\" y=\"130.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">1,5 dl socker</text></svg></span><p>Hur mycket vetemjöl behövs till 20 muffins?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna först ut värdet för en enhet</p><div class=\"facit-matte\">\\[\\frac{3}{12}=0{,}25\\ \\mathrm{dl}\\ \\text{per muffin}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med antalet</p><div class=\"facit-matte\">\\[20\\cdot0{,}25=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 dl</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mjöl till en muffin</p><div class=\"facit-matte\">\\[\\frac{3}{12}=0{,}25\\ \\mathrm{dl}\\ \\text{per muffin}\\]</div></li><li><p class=\"facit-rubrik\">Mjöl till 20 muffins</p><div class=\"facit-matte\">\\[20\\cdot0{,}25=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 dl</p></div>",
     "familj": "Direkt proportionalitet",
     "formaga": [
       "procedur"
@@ -171613,7 +172194,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 5,
     "tolerans": 0,
-    "svarEnhet": "dl"
+    "svarEnhet": "dl",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1237",
@@ -171655,7 +172237,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Graferna visar priset för äpplen i två butiker, A och B.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"310\" viewBox=\"0 0 360 310\" role=\"img\" aria-label=\"Två räta linjer genom origo: butik A går genom (5, 170) och butik B genom (5, 130).\"><title>Två räta linjer genom origo: butik A går genom (5, 170) och butik B genom (5, 130).</title><rect x=\"1\" y=\"1\" width=\"358\" height=\"308\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"52.0\" y1=\"248.0\" x2=\"52.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"52.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">0</text><line x1=\"87.0\" y1=\"248.0\" x2=\"87.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"87.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">1</text><line x1=\"122.0\" y1=\"248.0\" x2=\"122.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"122.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">2</text><line x1=\"157.0\" y1=\"248.0\" x2=\"157.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"157.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">3</text><line x1=\"192.0\" y1=\"248.0\" x2=\"192.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"192.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">4</text><line x1=\"227.0\" y1=\"248.0\" x2=\"227.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"227.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">5</text><line x1=\"262.0\" y1=\"248.0\" x2=\"262.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"262.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">6</text><line x1=\"297.0\" y1=\"248.0\" x2=\"297.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"297.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">7</text><line x1=\"332.0\" y1=\"248.0\" x2=\"332.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"332.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">8</text><line x1=\"52.0\" y1=\"248.0\" x2=\"332.0\" y2=\"248.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"252.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">0</text><line x1=\"52.0\" y1=\"218.3\" x2=\"332.0\" y2=\"218.3\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"222.3\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">40</text><line x1=\"52.0\" y1=\"188.6\" x2=\"332.0\" y2=\"188.6\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"192.6\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">80</text><line x1=\"52.0\" y1=\"158.9\" x2=\"332.0\" y2=\"158.9\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"162.9\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">120</text><line x1=\"52.0\" y1=\"129.1\" x2=\"332.0\" y2=\"129.1\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"133.1\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">160</text><line x1=\"52.0\" y1=\"99.4\" x2=\"332.0\" y2=\"99.4\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"103.4\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">200</text><line x1=\"52.0\" y1=\"69.7\" x2=\"332.0\" y2=\"69.7\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"73.7\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">240</text><line x1=\"52.0\" y1=\"40.0\" x2=\"332.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"44.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">280</text><line x1=\"52.0\" y1=\"248.0\" x2=\"342.0\" y2=\"248.0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"52.0\" y1=\"248.0\" x2=\"52.0\" y2=\"30.0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"52.0\" y1=\"248.0\" x2=\"332.0\" y2=\"45.9\" stroke=\"#2f6fca\" stroke-width=\"2.6\"/><line x1=\"52.0\" y1=\"248.0\" x2=\"332.0\" y2=\"93.5\" stroke=\"#c2410c\" stroke-width=\"2.6\"/><circle cx=\"227.0\" cy=\"121.7\" r=\"4.5\" fill=\"#2f6fca\"/><circle cx=\"227.0\" cy=\"151.4\" r=\"4.5\" fill=\"#c2410c\"/><rect x=\"157.4\" y=\"101.7\" width=\"65.6\" height=\"17\" rx=\"3\" fill=\"#fff\"/><text x=\"219.0\" y=\"112.7\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#2f6fca\" font-weight=\"bold\">(5, 170)</text><rect x=\"231.0\" y=\"160.4\" width=\"65.6\" height=\"17\" rx=\"3\" fill=\"#fff\"/><text x=\"235.0\" y=\"171.4\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#c2410c\" font-weight=\"bold\">(5, 130)</text><rect x=\"315.6\" y=\"22.9\" width=\"16.4\" height=\"19\" rx=\"3\" fill=\"#fff\"/><text x=\"328.0\" y=\"35.9\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#2f6fca\" font-weight=\"bold\">A</text><rect x=\"315.6\" y=\"102.5\" width=\"16.4\" height=\"19\" rx=\"3\" fill=\"#fff\"/><text x=\"328.0\" y=\"115.5\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#c2410c\" font-weight=\"bold\">B</text><text x=\"342.0\" y=\"284.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#5b6773\">vikt (kg)</text><text x=\"46.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#5b6773\">pris (kr)</text></svg></span><p>Hur mycket billigare är 6 kg äpplen i butik B än i butik A?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>A: \\(\\frac{170}5=34\\) kr/kg. B: \\(\\frac{130}5=26\\) kr/kg.</p></li><li><div class=\"facit-matte\">\\[6\\cdot(34-26)=48\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48 kr.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kilopris ur graferna</p><div class=\"facit-matte\">\\[\\text{A: }\\frac{170}{5}=34\\,\\text{kr/kg}\\]</div><div class=\"facit-matte\">\\[\\text{B: }\\frac{130}{5}=26\\,\\text{kr/kg}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden för 6 kg</p><div class=\"facit-matte\">\\[6\\cdot(34-26)=48\\,\\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48 kr</p></div>",
     "familj": "Proportionalitet i problemlösning",
     "formaga": [
       "procedur"
@@ -171671,7 +172253,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 48,
     "tolerans": 0,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1239",
@@ -171727,7 +172310,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Grafen visar hur mycket vatten som finns i ett badkar när det fylls.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"300\" viewBox=\"0 0 360 300\" role=\"img\" aria-label=\"Rät linje genom origo och punkten (8, 40).\"><title>Rät linje genom origo och punkten (8, 40).</title><rect x=\"1\" y=\"1\" width=\"358\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"52.0\" y1=\"248.0\" x2=\"52.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"52.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">0</text><line x1=\"80.0\" y1=\"248.0\" x2=\"80.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"80.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">1</text><line x1=\"108.0\" y1=\"248.0\" x2=\"108.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"108.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">2</text><line x1=\"136.0\" y1=\"248.0\" x2=\"136.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"136.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">3</text><line x1=\"164.0\" y1=\"248.0\" x2=\"164.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"164.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">4</text><line x1=\"192.0\" y1=\"248.0\" x2=\"192.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"192.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">5</text><line x1=\"220.0\" y1=\"248.0\" x2=\"220.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"220.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">6</text><line x1=\"248.0\" y1=\"248.0\" x2=\"248.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"248.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">7</text><line x1=\"276.0\" y1=\"248.0\" x2=\"276.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"276.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">8</text><line x1=\"304.0\" y1=\"248.0\" x2=\"304.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"304.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">9</text><line x1=\"332.0\" y1=\"248.0\" x2=\"332.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"332.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">10</text><line x1=\"52.0\" y1=\"248.0\" x2=\"332.0\" y2=\"248.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"252.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">0</text><line x1=\"52.0\" y1=\"227.2\" x2=\"332.0\" y2=\"227.2\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"231.2\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">5</text><line x1=\"52.0\" y1=\"206.4\" x2=\"332.0\" y2=\"206.4\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"210.4\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">10</text><line x1=\"52.0\" y1=\"185.6\" x2=\"332.0\" y2=\"185.6\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"189.6\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">15</text><line x1=\"52.0\" y1=\"164.8\" x2=\"332.0\" y2=\"164.8\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"168.8\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">20</text><line x1=\"52.0\" y1=\"144.0\" x2=\"332.0\" y2=\"144.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"148.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">25</text><line x1=\"52.0\" y1=\"123.2\" x2=\"332.0\" y2=\"123.2\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"127.2\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">30</text><line x1=\"52.0\" y1=\"102.4\" x2=\"332.0\" y2=\"102.4\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"106.4\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">35</text><line x1=\"52.0\" y1=\"81.6\" x2=\"332.0\" y2=\"81.6\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"85.6\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">40</text><line x1=\"52.0\" y1=\"60.8\" x2=\"332.0\" y2=\"60.8\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"64.8\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">45</text><line x1=\"52.0\" y1=\"40.0\" x2=\"332.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"44.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">50</text><line x1=\"52.0\" y1=\"248.0\" x2=\"342.0\" y2=\"248.0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"52.0\" y1=\"248.0\" x2=\"52.0\" y2=\"30.0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><polyline points=\"52.0,248.0 53.4,247.0 54.8,245.9 56.2,244.9 57.6,243.8 59.0,242.8 60.4,241.8 61.8,240.7 63.2,239.7 64.6,238.6 66.0,237.6 67.4,236.6 68.8,235.5 70.2,234.5 71.6,233.4 73.0,232.4 74.4,231.4 75.8,230.3 77.2,229.3 78.6,228.2 80.0,227.2 81.4,226.2 82.8,225.1 84.2,224.1 85.6,223.0 87.0,222.0 88.4,221.0 89.8,219.9 91.2,218.9 92.6,217.8 94.0,216.8 95.4,215.8 96.8,214.7 98.2,213.7 99.6,212.6 101.0,211.6 102.4,210.6 103.8,209.5 105.2,208.5 106.6,207.4 108.0,206.4 109.4,205.4 110.8,204.3 112.2,203.3 113.6,202.2 115.0,201.2 116.4,200.2 117.8,199.1 119.2,198.1 120.6,197.0 122.0,196.0 123.4,195.0 124.8,193.9 126.2,192.9 127.6,191.8 129.0,190.8 130.4,189.8 131.8,188.7 133.2,187.7 134.6,186.6 136.0,185.6 137.4,184.6 138.8,183.5 140.2,182.5 141.6,181.4 143.0,180.4 144.4,179.4 145.8,178.3 147.2,177.3 148.6,176.2 150.0,175.2 151.4,174.2 152.8,173.1 154.2,172.1 155.6,171.0 157.0,170.0 158.4,169.0 159.8,167.9 161.2,166.9 162.6,165.8 164.0,164.8 165.4,163.8 166.8,162.7 168.2,161.7 169.6,160.6 171.0,159.6 172.4,158.6 173.8,157.5 175.2,156.5 176.6,155.4 178.0,154.4 179.4,153.4 180.8,152.3 182.2,151.3 183.6,150.2 185.0,149.2 186.4,148.2 187.8,147.1 189.2,146.1 190.6,145.0 192.0,144.0 193.4,143.0 194.8,141.9 196.2,140.9 197.6,139.8 199.0,138.8 200.4,137.8 201.8,136.7 203.2,135.7 204.6,134.6 206.0,133.6 207.4,132.6 208.8,131.5 210.2,130.5 211.6,129.4 213.0,128.4 214.4,127.4 215.8,126.3 217.2,125.3 218.6,124.2 220.0,123.2 221.4,122.2 222.8,121.1 224.2,120.1 225.6,119.0 227.0,118.0 228.4,117.0 229.8,115.9 231.2,114.9 232.6,113.8 234.0,112.8 235.4,111.8 236.8,110.7 238.2,109.7 239.6,108.6 241.0,107.6 242.4,106.6 243.8,105.5 245.2,104.5 246.6,103.4 248.0,102.4 249.4,101.4 250.8,100.3 252.2,99.3 253.6,98.2 255.0,97.2 256.4,96.2 257.8,95.1 259.2,94.1 260.6,93.0 262.0,92.0 263.4,91.0 264.8,89.9 266.2,88.9 267.6,87.8 269.0,86.8 270.4,85.8 271.8,84.7 273.2,83.7 274.6,82.6 276.0,81.6 277.4,80.6 278.8,79.5 280.2,78.5 281.6,77.4 283.0,76.4 284.4,75.4 285.8,74.3 287.2,73.3 288.6,72.2 290.0,71.2 291.4,70.2 292.8,69.1 294.2,68.1 295.6,67.0 297.0,66.0 298.4,65.0 299.8,63.9 301.2,62.9 302.6,61.8 304.0,60.8 305.4,59.8 306.8,58.7 308.2,57.7 309.6,56.6 311.0,55.6 312.4,54.6 313.8,53.5 315.2,52.5 316.6,51.4 318.0,50.4 319.4,49.4 320.8,48.3 322.2,47.3 323.6,46.2 325.0,45.2 326.4,44.2 327.8,43.1 329.2,42.1 330.6,41.0 332.0,40.0\" fill=\"none\" stroke=\"#2f8fca\" stroke-width=\"2.6\"/><circle cx=\"276.0\" cy=\"81.6\" r=\"4.5\" fill=\"#c2410c\"/><rect x=\"213.6\" y=\"61.6\" width=\"58.4\" height=\"17\" rx=\"3\" fill=\"#fff\"/><text x=\"268.0\" y=\"72.6\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#c2410c\" font-weight=\"bold\">(8, 40)</text><text x=\"342.0\" y=\"284.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\" font-style=\"italic\">tid (min)</text><text x=\"46.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#5b6773\" font-style=\"italic\">vatten (liter)</text></svg></span><p>Hur många minuter tar det att fylla en pool med 250 liter vatten, om vattnet rinner lika fort?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna först ut värdet för en enhet</p><p>Läs av i grafen: 40 liter på 8 minuter.</p><div class=\"facit-matte\">\\[\\frac{40}{8}=5\\ \\text{liter per minut}\\]</div></li><li><p class=\"facit-rubrik\">Dela den totala mängden</p><div class=\"facit-matte\">\\[\\frac{250}{5}=50\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 minuter</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vattenflödet ur grafen</p><p>Läs av i grafen: 40 liter på 8 minuter.</p><div class=\"facit-matte\">\\[\\frac{40}{8}=5\\ \\text{liter per minut}\\]</div></li><li><p class=\"facit-rubrik\">Tid för 250 liter med samma flöde</p><div class=\"facit-matte\">\\[\\frac{250}{5}=50\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 minuter</p></div>",
     "familj": "Proportionalitet i problemlösning",
     "formaga": [
       "procedur"
@@ -171743,7 +172326,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 50,
     "tolerans": 0,
-    "svarEnhet": "minuter"
+    "svarEnhet": "minuter",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1241",
@@ -171755,8 +172339,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/1/1",
-    "t": "<p>En bil drar 0,62 liter bensin per mil. Hur många liter bensin går åt på en resa som är 1 450 km?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enhetsbyte: 1 km = 1 000 m, 1 kg = 1 000 g, 1 h = 60 min, 1 l = 1 000 ml, 1 m³ = 1 000 l och 1 mil = 10 km</p><div class=\"facit-matte\">\\[1\\,450\\ \\mathrm{km}=145\\ \\text{mil}\\]</div></li><li><p class=\"facit-rubrik\">Förbrukning per mil gånger antal mil</p><div class=\"facit-matte\">\\[145\\cdot0{,}62=89{,}9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 89,9 liter</p></div>",
+    "t": "<p>En bil drar 0,62 liter bensin per mil. Hur många liter bensin går åt på en resa som är 1 450 km?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv sträckan i mil: 1 mil = 10 km</p><div class=\"facit-matte\">\\[1\\,450\\ \\mathrm{km}=145\\ \\text{mil}\\]</div></li><li><p class=\"facit-rubrik\">Förbrukning per mil gånger antal mil</p><div class=\"facit-matte\">\\[145\\cdot0{,}62=89{,}9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 89,9 liter</p></div>",
     "familj": "Proportionalitet i problemlösning",
     "formaga": [
       "procedur"
@@ -171772,7 +172356,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 89.9,
     "tolerans": 0.05,
-    "svarEnhet": "liter"
+    "svarEnhet": "liter",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.660",
@@ -173195,7 +173780,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Bestäm värdet av \\(7a-3\\) då \\(a=4\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt variabeln med talet och räkna</p><div class=\"facit-matte\">\\[7\\cdot4-3=28-3=25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(a=4\\)</p><div class=\"facit-matte\">\\[7\\cdot4-3\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationen före subtraktionen</p><div class=\"facit-matte\">\\[28-3=25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25</p></div>",
     "familj": "Värdet av ett uttryck",
     "formaga": [
       "procedur"
@@ -173210,7 +173795,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 25,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1541",
@@ -173224,7 +173810,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Bestäm värdet av \\(x^2-2x\\) då \\(x=-2\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt variabeln med talet och räkna</p><div class=\"facit-matte\">\\[(-2)^2-2\\cdot(-2)=4+4=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=-2\\) med parentes</p><div class=\"facit-matte\">\\[(-2)^2-2\\cdot(-2)\\]</div></li><li><p class=\"facit-rubrik\">Potensen och produkten: \\((-2)^2=4\\) och \\(2\\cdot(-2)=-4\\)</p><div class=\"facit-matte\">\\[4-(-4)\\]</div></li><li><p class=\"facit-rubrik\">Minus ett negativt tal blir plus</p><div class=\"facit-matte\">\\[4+4=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8</p></div>",
     "familj": "Värdet av ett uttryck",
     "formaga": [
       "procedur"
@@ -173239,7 +173825,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 8,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1542",
@@ -173508,7 +174095,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Medelvärdet av två tal \\(a\\) och \\(b\\) är \\(\\frac{a+b}2\\). Beräkna medelvärdet när \\(a=9\\) och \\(b=-4\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt variabeln med talet och räkna</p><div class=\"facit-matte\">\\[\\frac{9+(-4)}{2}=\\frac52=2{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,5</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(a=9\\) och \\(b=-4\\) i \\(\\frac{a+b}2\\)</p><div class=\"facit-matte\">\\[\\frac{9+(-4)}{2}\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut täljaren</p><div class=\"facit-matte\">\\[9+(-4)=9-4=5\\]</div></li><li><p class=\"facit-rubrik\">Dela med 2</p><div class=\"facit-matte\">\\[\\frac52=2{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,5</p></div>",
     "familj": "Värdet av ett uttryck",
     "formaga": [
       "procedur"
@@ -173523,7 +174110,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 2.5,
-    "tolerans": 1e-09
+    "tolerans": 1e-09,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.450",
@@ -176766,13 +177354,14 @@ window.BANKMA1 = [
     "spel": true,
     "självrättning": true,
     "t": "<p>Två pumpar fyller en tom tank samtidigt. Pump A ger 45 liter på 3 minuter och pump B 60 liter på 5 minuter. Hur många minuter tar det att fylla tanken med 300 liter?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 270\" style=\"width:100%;max-width:500px\" role=\"img\" aria-label=\"Två pumpar fyller samma tank. Pump A ger 45 liter på 3 minuter och pump B 60 liter på 5 minuter.\"><title>Två pumpar fyller samma tank. Pump A ger 45 liter på 3 minuter och pump B 60 liter på 5 minuter.</title><rect width=\"500\" height=\"270\" fill=\"white\" rx=\"10\"/><path d=\"M175 130V240H325V130\" fill=\"#e8f5fb\" stroke=\"#172e46\" stroke-width=\"3\"/><path d=\"M90 75H220V150 M410 75H280V150\" fill=\"none\" stroke=\"#096c9a\" stroke-width=\"5\"/><path d=\"M214 142L220 153L226 142 M274 142L280 153L286 142\" fill=\"none\" stroke=\"#096c9a\" stroke-width=\"3\"/><text x=\"105\" y=\"35\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">Pump A</text><text x=\"105\" y=\"60\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#172e46\">45 L på 3 min</text><text x=\"395\" y=\"35\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">Pump B</text><text x=\"395\" y=\"60\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#172e46\">60 L på 5 min</text><text x=\"250\" y=\"205\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">300 L</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Räkna först om båda flödena till liter per minut.</p><div class=\"facit-matte\">\\[45/3=15\\qquad60/5=12\\]</div></li><li><p>Tillsammans ger pumparna 15+12 = 27 liter per minut.</p><div class=\"facit-matte\">\\[t=300/27\\approx11{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: 11,1 min.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv båda flödena i liter per minut</p><div class=\"facit-matte\">\\[\\text{A: }45\\div3=15\\]</div><div class=\"facit-matte\">\\[\\text{B: }60\\div5=12\\]</div></li><li><p class=\"facit-rubrik\">Tillsammans</p><div class=\"facit-matte\">\\[15+12=27\\,\\text{liter per minut}\\]</div></li><li><p class=\"facit-rubrik\">Tid för 300 liter</p><div class=\"facit-matte\">\\[\\frac{300}{27}\\approx11{,}1\\,\\text{min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11,1 min</p></div>",
     "ledtrad": "<p>Lägg ihop flöden som anges i samma enhet.</p>",
     "rättSvar": 11.11111111111111,
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "tolerans": 0.05,
-    "svarEnhet": "min"
+    "svarEnhet": "min",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1254",
@@ -176796,13 +177385,14 @@ window.BANKMA1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Receptet gäller 12 portioner. Du har 2 000 g mjöl och 900 g socker. Övriga ingredienser räcker. Hur många hela portioner kan du som mest göra om proportionerna i receptet ska behållas?</p><table class=\"data\" style=\"width:100%;max-width:440px;border-collapse:collapse;text-align:center\"><thead><tr><th scope=\"col\" style=\"padding:8px;border:1px solid #8796a5\">Ingrediens</th><th scope=\"col\" style=\"padding:8px;border:1px solid #8796a5\">Till 12 portioner</th></tr></thead><tbody><tr><td style=\"padding:8px;border:1px solid #8796a5\">Mjöl</td><td style=\"padding:8px;border:1px solid #8796a5\">750 g</td></tr><tr><td style=\"padding:8px;border:1px solid #8796a5\">Socker</td><td style=\"padding:8px;border:1px solid #8796a5\">300 g</td></tr></tbody></table>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Per portion går det åt 750/12 = 62,5 g mjöl och 300/12 = 25 g socker.</p></li><li><p>Mjölet räcker till 2 000/62,5 = 32 portioner. Sockret räcker till 900/25 = 36 portioner. Det är alltså mjölet som begränsar antalet.</p></li></ol><p class=\"facit-svar\"><strong>Svar: 32 portioner.</strong></p></div>",
+    "t": "<p>Receptet gäller 12 portioner. Du har 2 000 g mjöl och 900 g socker. Övriga ingredienser räcker. Hur många hela portioner kan du som mest göra om proportionerna i receptet ska behållas?</p><table class=\"data\" style=\"width:100%;max-width:440px;border-collapse:collapse;text-align:center\"><thead><tr><th scope=\"col\" style=\"padding:8px;border:1px solid #8796a5\">Ingrediens</th><th scope=\"col\" style=\"padding:8px;border:1px solid #8796a5\">Till 12 portioner</th></tr></thead><tbody><tr><td style=\"padding:8px;border:1px solid #8796a5\">Mjöl</td><td style=\"padding:8px;border:1px solid #8796a5\">750 g</td></tr><tr><td style=\"padding:8px;border:1px solid #8796a5\">Socker</td><td style=\"padding:8px;border:1px solid #8796a5\">300 g</td></tr></tbody></table>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Per portion</p><div class=\"facit-matte\">\\[750\\div12=62{,}5\\,\\text{g mjöl}\\]</div><div class=\"facit-matte\">\\[300\\div12=25\\,\\text{g socker}\\]</div></li><li><p class=\"facit-rubrik\">Hur många portioner räcker varje ingrediens till?</p><div class=\"facit-matte\">\\[2\\,000\\div62{,}5=32\\]</div><div class=\"facit-matte\">\\[900\\div25=36\\]</div></li><li><p class=\"facit-rubrik\">Mjölet tar slut först</p><p>Det blir som mest 32 portioner.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 32 portioner.</p></div>",
     "ledtrad": "<p>Kontrollera hur många portioner varje ingrediens räcker till.</p>",
     "rättSvar": 32,
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
-    "tolerans": 1e-09
+    "tolerans": 1e-09,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1255",
@@ -176827,13 +177417,14 @@ window.BANKMA1 = [
     "spel": true,
     "självrättning": true,
     "t": "<p>Grafen visar en vandrings första 1,5 timmar, med en paus. Efter pausen fortsätter gruppen i samma fart som före pausen, utan fler stopp. Hur många timmar efter starten har gruppen gått 9 km?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 320\" style=\"width:100%;max-width:500px\" role=\"img\" aria-label=\"Gångsträckan ökar från 0 till 3 km under den första timmen och är sedan konstant fram till 1,5 timmar.\"><title>Gångsträckan ökar från 0 till 3 km under den första timmen och är sedan konstant fram till 1,5 timmar.</title><rect width=\"500\" height=\"320\" fill=\"white\" rx=\"10\"/><path d=\"M65.0 50V250\" stroke=\"#d6e1ea\"/><text x=\"65.0\" y=\"275\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">0</text><path d=\"M157.5 50V250\" stroke=\"#d6e1ea\"/><text x=\"157.5\" y=\"275\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">0,5</text><path d=\"M250.0 50V250\" stroke=\"#d6e1ea\"/><text x=\"250.0\" y=\"275\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">1</text><path d=\"M342.5 50V250\" stroke=\"#d6e1ea\"/><text x=\"342.5\" y=\"275\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">1,5</text><path d=\"M435.0 50V250\" stroke=\"#d6e1ea\"/><text x=\"435.0\" y=\"275\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">2</text><path d=\"M65 250.0H435\" stroke=\"#d6e1ea\"/><text x=\"52\" y=\"256.0\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">0</text><path d=\"M65 200.0H435\" stroke=\"#d6e1ea\"/><text x=\"52\" y=\"206.0\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">1</text><path d=\"M65 150.0H435\" stroke=\"#d6e1ea\"/><text x=\"52\" y=\"156.0\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">2</text><path d=\"M65 100.0H435\" stroke=\"#d6e1ea\"/><text x=\"52\" y=\"106.0\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">3</text><path d=\"M65 50.0H435\" stroke=\"#d6e1ea\"/><text x=\"52\" y=\"56.0\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">4</text><path d=\"M65 45V250H445\" fill=\"none\" stroke=\"#344c60\" stroke-width=\"2\"/><text x=\"250\" y=\"302\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">Tid från start (h)</text><text x=\"65\" y=\"28\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">Gångsträcka (km)</text><polyline points=\"65.000,250.000 250.000,100.000 342.500,100.000\" fill=\"none\" stroke=\"#096c9a\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Gruppen går 3 km på 1 timme, alltså 3 km/h. Den vågräta delen visar en paus på 0,5 timmar.</p></li><li><p>Att gå 9 km tar 9/3 = 3 timmar i rörelse. Lägg till pausen.</p><div class=\"facit-matte\">\\[3+0{,}5=3{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: 3,5 h.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Farten och pausen ur grafen</p><p>Gruppen går 3 km på 1 timme, alltså 3 km/h. Den vågräta delen är en paus på 0,5 h.</p></li><li><p class=\"facit-rubrik\">Tid i rörelse för 9 km</p><div class=\"facit-matte\">\\[9\\div3=3\\,\\text{h}\\]</div></li><li><p class=\"facit-rubrik\">Lägg till pausen</p><div class=\"facit-matte\">\\[3+0{,}5=3{,}5\\,\\text{h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,5 h</p></div>",
     "ledtrad": "<p>Skilj mellan tid i rörelse och tid för pausen.</p>",
     "rättSvar": 3.5,
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "tolerans": 1e-09,
-    "svarEnhet": "h"
+    "svarEnhet": "h",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1256",
@@ -176858,13 +177449,14 @@ window.BANKMA1 = [
     "spel": true,
     "självrättning": true,
     "t": "<p>En färgblandning innehåller 2,4 liter vit färg och 0,8 liter blå färg. Nora råkar hälla i ytterligare 0,4 liter blå färg. Hur mycket vit färg måste hon tillsätta för att få samma förhållande mellan färgerna som förut?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Från början går det 2,4/0,8 = 3 liter vit färg på varje liter blå.</p></li><li><p>Den nya mängden blå färg är 0,8+0,4 = 1,2 liter. Då behövs 3·1,2 = 3,6 liter vit färg totalt.</p></li><li><p>Det finns redan 2,4 liter vit färg.</p><div class=\"facit-matte\">\\[3{,}6-2{,}4=1{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: 1,2 liter.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vit färg per liter blå</p><div class=\"facit-matte\">\\[\\frac{2{,}4}{0{,}8}=3\\]</div></li><li><p class=\"facit-rubrik\">Ny mängd blå färg och vit färg som behövs</p><div class=\"facit-matte\">\\[0{,}8+0{,}4=1{,}2\\,\\text{liter blå}\\]</div><div class=\"facit-matte\">\\[3\\cdot1{,}2=3{,}6\\,\\text{liter vit}\\]</div></li><li><p class=\"facit-rubrik\">Vit färg som ska tillsättas</p><div class=\"facit-matte\">\\[3{,}6-2{,}4=1{,}2\\,\\text{liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,2 liter</p></div>",
     "ledtrad": "<p>Hur många liter vit färg behövs per liter blå?</p>",
     "rättSvar": 1.2,
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "tolerans": 1e-09,
-    "svarEnhet": "L"
+    "svarEnhet": "L",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1257",
@@ -176920,13 +177512,14 @@ window.BANKMA1 = [
     "spel": true,
     "självrättning": true,
     "t": "<p>En drönare har använt 20 % av ett fulladdat batteri för att flyga 12 km. Nu har den 80 % kvar. Batteriet laddas ur lika mycket för varje kilometer. Hur långt kan drönaren flyga till om minst 25 % av batteriet ska finnas kvar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Av de 80 procenten som återstår får 80−25 = 55 procentenheter användas.</p></li><li><p>20 procentenheter räcker till 12 km. Den återstående tillåtna sträckan blir</p><div class=\"facit-matte\">\\[12\\cdot\\frac{55}{20}=33\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: 33 km.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Batteri som får användas nu</p><div class=\"facit-matte\">\\[80-25=55\\,\\text{procentenheter}\\]</div></li><li><p class=\"facit-rubrik\">20 procentenheter räcker till 12 km</p><div class=\"facit-matte\">\\[12\\cdot\\frac{55}{20}=33\\,\\text{km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 33 km</p></div>",
     "ledtrad": "<p>Räkna först ut hur stor del av hela batteriet som får användas nu.</p>",
     "rättSvar": 33,
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "tolerans": 1e-09,
-    "svarEnhet": "km"
+    "svarEnhet": "km",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1259",
@@ -176951,13 +177544,14 @@ window.BANKMA1 = [
     "spel": true,
     "självrättning": true,
     "t": "<p>Ett liggande foto är 18 cm brett och 12 cm högt. Det ska förstoras, utan att beskäras eller vridas, så att det får plats i en ram vars öppning är 44 cm bred och 31 cm hög. Fotot görs så stort som möjligt. Hur många centimeter blir det tomt ovanför och under fotot tillsammans?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Om fotot fyller öppningens bredd blir höjden</p><div class=\"facit-matte\">\\[h=44\\cdot\\frac{12}{18}\\approx29{,}33\\text{ cm}\\]</div></li><li><p>Den höjden ryms inom 31 cm. Bredden begränsar därför hur stor bilden kan bli. Tomrummet ovanför och under blir sammanlagt</p><div class=\"facit-matte\">\\[31-29{,}33\\ldots\\approx1{,}7\\text{ cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: 1,7 cm.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Om fotot fyller hela bredden 44 cm</p><div class=\"facit-matte\">\\[h=44\\cdot\\frac{12}{18}\\approx29{,}33\\,\\text{cm}\\]</div><p>Höjden ryms inom 31 cm, så det är bredden som begränsar förstoringen.</p></li><li><p class=\"facit-rubrik\">Tomrum ovanför och under tillsammans</p><div class=\"facit-matte\">\\[31-29{,}33\\approx1{,}7\\,\\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,7 cm</p></div>",
     "ledtrad": "<p>Kontrollera vilken av öppningens två dimensioner som begränsar förstoringen.</p>",
     "rättSvar": 1.6666666666666679,
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "tolerans": 0.05,
-    "svarEnhet": "cm"
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1260",
@@ -176982,13 +177576,14 @@ window.BANKMA1 = [
     "spel": true,
     "självrättning": true,
     "t": "<p>Lea går en sträcka med farten 4 km/h och kommer fram efter 45 minuter. Sam går samma sträcka med farten 6 km/h, men startar 8 minuter efter Lea. Båda håller konstant fart. Hur många minuter före Lea kommer Sam fram?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Leas tid och fart ger sträckan</p><div class=\"facit-matte\">\\[45\\text{ min}=0{,}75\\text{ h},\\qquad 4\\cdot0{,}75=3\\text{ km}\\]</div></li><li><p class=\"facit-rubrik\">Sam går samma 3 km med 6 km/h</p><div class=\"facit-matte\">\\[\\frac{3}{6}=0{,}5\\text{ h}=30\\text{ min}\\]</div></li><li><p class=\"facit-rubrik\">Sam startar 8 minuter senare</p><p>Räknat från Leas start är Sam framme efter</p><div class=\"facit-matte\">\\[8+30=38\\text{ min}\\]</div></li><li><p class=\"facit-rubrik\">Jämför med Leas 45 minuter</p><div class=\"facit-matte\">\\[45-38=7\\text{ min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sam kommer fram 7 minuter före Lea.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Leas tid och fart ger sträckan</p><div class=\"facit-matte\">\\[45\\text{ min}=0{,}75\\text{ h}\\]</div><div class=\"facit-matte\">\\[4\\cdot0{,}75=3\\text{ km}\\]</div></li><li><p class=\"facit-rubrik\">Sam går samma 3 km med 6 km/h</p><div class=\"facit-matte\">\\[\\frac{3}{6}=0{,}5\\text{ h}=30\\text{ min}\\]</div></li><li><p class=\"facit-rubrik\">Sam startar 8 minuter senare</p><p>Räknat från Leas start är Sam framme efter</p><div class=\"facit-matte\">\\[8+30=38\\text{ min}\\]</div></li><li><p class=\"facit-rubrik\">Jämför med Leas 45 minuter</p><div class=\"facit-matte\">\\[45-38=7\\text{ min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sam kommer fram 7 minuter före Lea.</p></div>",
     "ledtrad": "<p>Ta reda på sträckan och skilj sedan mellan gångtid och starttid.</p>",
     "rättSvar": 7,
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "tolerans": 1e-09,
-    "svarEnhet": "min"
+    "svarEnhet": "min",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.632",
@@ -183929,7 +184524,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur mycket är \\(10\\,\\%\\) av \\(80\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[10\\,\\%=0{,}1\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}1\\cdot80=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8\\).</p></div>",
-      "ledtrad": "<p>Skriv procentsatsen i decimalform och multiplicera med det hela.</p>",
+      "ledtrad": "<p>Skriv \\(10\\,\\%\\) i decimalform och multiplicera med 80.</p>",
       "rättSvar": 8,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -183947,7 +184542,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur mycket är \\(50\\,\\%\\) av \\(36\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[50\\,\\%=0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}5\\cdot36=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(18\\).</p></div>",
-      "ledtrad": "<p>Skriv procentsatsen i decimalform och multiplicera med det hela.</p>",
+      "ledtrad": "<p>Skriv \\(50\\,\\%\\) i decimalform och multiplicera med 36.</p>",
       "rättSvar": 18,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -183965,7 +184560,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur mycket är \\(25\\,\\%\\) av \\(120\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[25\\,\\%=0{,}25\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}25\\cdot120=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(30\\).</p></div>",
-      "ledtrad": "<p>Skriv procentsatsen i decimalform och multiplicera med det hela.</p>",
+      "ledtrad": "<p>Skriv \\(25\\,\\%\\) i decimalform och multiplicera med 120.</p>",
       "rättSvar": 30,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184010,7 +184605,8 @@ window.BANKMA1 = [
   ],
   "t": "<div class=\"deluppgifter\"><p>a) Hur mycket är \\(10\\,\\%\\) av \\(80\\)?</p><p>b) Hur mycket är \\(50\\,\\%\\) av \\(36\\)?</p><p>c) Hur mycket är \\(25\\,\\%\\) av \\(120\\)?</p></div>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[10\\,\\%=0{,}1\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}1\\cdot80=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[50\\,\\%=0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}5\\cdot36=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(18\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[25\\,\\%=0{,}25\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}25\\cdot120=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(30\\).</p></div></div></div>",
-  "ledtrad": "<p>Skriv procentsatsen i decimalform och multiplicera med det hela.</p>"
+  "ledtrad": "<p><strong>a)</strong> Skriv \\(10\\,\\%\\) i decimalform och multiplicera med 80.</p><p><strong>b)</strong> Skriv \\(50\\,\\%\\) i decimalform och multiplicera med 36.</p><p><strong>c)</strong> Skriv \\(25\\,\\%\\) i decimalform och multiplicera med 120.</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1291",
@@ -184038,7 +184634,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur mycket är \\(20\\,\\%\\) av \\(150\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[20\\,\\%=0{,}2\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}2\\cdot150=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(30\\).</p></div>",
-      "ledtrad": "<p>Skriv procentsatsen i decimalform och multiplicera med det hela.</p>",
+      "ledtrad": "<p>Skriv \\(20\\,\\%\\) i decimalform och multiplicera med 150.</p>",
       "rättSvar": 30,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184056,7 +184652,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur mycket är \\(5\\,\\%\\) av \\(200\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[5\\,\\%=0{,}05\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}05\\cdot200=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10\\).</p></div>",
-      "ledtrad": "<p>Skriv procentsatsen i decimalform och multiplicera med det hela.</p>",
+      "ledtrad": "<p>Skriv \\(5\\,\\%\\) i decimalform och multiplicera med 200.</p>",
       "rättSvar": 10,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184074,7 +184670,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur mycket är \\(75\\,\\%\\) av \\(80\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[75\\,\\%=0{,}75\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}75\\cdot80=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(60\\).</p></div>",
-      "ledtrad": "<p>Skriv procentsatsen i decimalform och multiplicera med det hela.</p>",
+      "ledtrad": "<p>Skriv \\(75\\,\\%\\) i decimalform och multiplicera med 80.</p>",
       "rättSvar": 60,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184119,7 +184715,8 @@ window.BANKMA1 = [
   ],
   "t": "<div class=\"deluppgifter\"><p>a) Hur mycket är \\(20\\,\\%\\) av \\(150\\)?</p><p>b) Hur mycket är \\(5\\,\\%\\) av \\(200\\)?</p><p>c) Hur mycket är \\(75\\,\\%\\) av \\(80\\)?</p></div>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[20\\,\\%=0{,}2\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}2\\cdot150=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(30\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[5\\,\\%=0{,}05\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}05\\cdot200=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[75\\,\\%=0{,}75\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}75\\cdot80=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(60\\).</p></div></div></div>",
-  "ledtrad": "<p>Skriv procentsatsen i decimalform och multiplicera med det hela.</p>"
+  "ledtrad": "<p><strong>a)</strong> Skriv \\(20\\,\\%\\) i decimalform och multiplicera med 150.</p><p><strong>b)</strong> Skriv \\(5\\,\\%\\) i decimalform och multiplicera med 200.</p><p><strong>c)</strong> Skriv \\(75\\,\\%\\) i decimalform och multiplicera med 80.</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1292",
@@ -184147,7 +184744,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur mycket är \\(15\\,\\%\\) av \\(240\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[15\\,\\%=0{,}15\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}15\\cdot240=36\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(36\\).</p></div>",
-      "ledtrad": "<p>Skriv procentsatsen i decimalform och multiplicera med det hela.</p>",
+      "ledtrad": "<p>Skriv \\(15\\,\\%\\) i decimalform och multiplicera med 240.</p>",
       "rättSvar": 36,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184165,7 +184762,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur mycket är \\(30\\,\\%\\) av \\(450\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[30\\,\\%=0{,}3\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}3\\cdot450=135\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(135\\).</p></div>",
-      "ledtrad": "<p>Skriv procentsatsen i decimalform och multiplicera med det hela.</p>",
+      "ledtrad": "<p>Skriv \\(30\\,\\%\\) i decimalform och multiplicera med 450.</p>",
       "rättSvar": 135,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184183,7 +184780,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur mycket är \\(12\\,\\%\\) av \\(350\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[12\\,\\%=0{,}12\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}12\\cdot350=42\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(42\\).</p></div>",
-      "ledtrad": "<p>Skriv procentsatsen i decimalform och multiplicera med det hela.</p>",
+      "ledtrad": "<p>Skriv \\(12\\,\\%\\) i decimalform och multiplicera med 350.</p>",
       "rättSvar": 42,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184228,7 +184825,8 @@ window.BANKMA1 = [
   ],
   "t": "<div class=\"deluppgifter\"><p>a) Hur mycket är \\(15\\,\\%\\) av \\(240\\)?</p><p>b) Hur mycket är \\(30\\,\\%\\) av \\(450\\)?</p><p>c) Hur mycket är \\(12\\,\\%\\) av \\(350\\)?</p></div>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[15\\,\\%=0{,}15\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}15\\cdot240=36\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(36\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[30\\,\\%=0{,}3\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}3\\cdot450=135\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(135\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[12\\,\\%=0{,}12\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}12\\cdot350=42\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(42\\).</p></div></div></div>",
-  "ledtrad": "<p>Skriv procentsatsen i decimalform och multiplicera med det hela.</p>"
+  "ledtrad": "<p><strong>a)</strong> Skriv \\(15\\,\\%\\) i decimalform och multiplicera med 240.</p><p><strong>b)</strong> Skriv \\(30\\,\\%\\) i decimalform och multiplicera med 450.</p><p><strong>c)</strong> Skriv \\(12\\,\\%\\) i decimalform och multiplicera med 350.</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1293",
@@ -184256,7 +184854,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur mycket är \\(2\\,\\%\\) av \\(750\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[2\\,\\%=0{,}02\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}02\\cdot750=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(15\\).</p></div>",
-      "ledtrad": "<p>Skriv procentsatsen i decimalform och multiplicera med det hela.</p>",
+      "ledtrad": "<p>Skriv \\(2\\,\\%\\) i decimalform och multiplicera med 750.</p>",
       "rättSvar": 15,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184274,7 +184872,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur mycket är \\(8\\,\\%\\) av \\(125\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[8\\,\\%=0{,}08\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}08\\cdot125=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10\\).</p></div>",
-      "ledtrad": "<p>Skriv procentsatsen i decimalform och multiplicera med det hela.</p>",
+      "ledtrad": "<p>Skriv \\(8\\,\\%\\) i decimalform och multiplicera med 125.</p>",
       "rättSvar": 10,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184292,7 +184890,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur mycket är \\(35\\,\\%\\) av \\(180\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[35\\,\\%=0{,}35\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}35\\cdot180=63\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(63\\).</p></div>",
-      "ledtrad": "<p>Skriv procentsatsen i decimalform och multiplicera med det hela.</p>",
+      "ledtrad": "<p>Skriv \\(35\\,\\%\\) i decimalform och multiplicera med 180.</p>",
       "rättSvar": 63,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184337,7 +184935,8 @@ window.BANKMA1 = [
   ],
   "t": "<div class=\"deluppgifter\"><p>a) Hur mycket är \\(2\\,\\%\\) av \\(750\\)?</p><p>b) Hur mycket är \\(8\\,\\%\\) av \\(125\\)?</p><p>c) Hur mycket är \\(35\\,\\%\\) av \\(180\\)?</p></div>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[2\\,\\%=0{,}02\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}02\\cdot750=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(15\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[8\\,\\%=0{,}08\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}08\\cdot125=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[35\\,\\%=0{,}35\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}35\\cdot180=63\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(63\\).</p></div></div></div>",
-  "ledtrad": "<p>Skriv procentsatsen i decimalform och multiplicera med det hela.</p>"
+  "ledtrad": "<p><strong>a)</strong> Skriv \\(2\\,\\%\\) i decimalform och multiplicera med 750.</p><p><strong>b)</strong> Skriv \\(8\\,\\%\\) i decimalform och multiplicera med 125.</p><p><strong>c)</strong> Skriv \\(35\\,\\%\\) i decimalform och multiplicera med 180.</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1294",
@@ -184365,7 +184964,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur många procent är \\(6\\) av \\(24\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{6}{24}=0{,}25\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}25=25\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(25\\,\\%\\).</p></div>",
-      "ledtrad": "<p>Sätt delen i täljaren och det hela i nämnaren. Omvandla sedan kvoten till procent.</p>",
+      "ledtrad": "<p>Hur stor del av 24 är 6? Skriv kvoten \\(\\frac{6}{24}\\) i procent.</p>",
       "rättSvar": 25,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184383,7 +184982,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur många procent är \\(15\\) av \\(30\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{15}{30}=0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}5=50\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(50\\,\\%\\).</p></div>",
-      "ledtrad": "<p>Sätt delen i täljaren och det hela i nämnaren. Omvandla sedan kvoten till procent.</p>",
+      "ledtrad": "<p>Hur stor del av 30 är 15? Skriv kvoten \\(\\frac{15}{30}\\) i procent.</p>",
       "rättSvar": 50,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184401,7 +185000,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur många procent är \\(8\\) av \\(40\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{8}{40}=0{,}2\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}2=20\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(20\\,\\%\\).</p></div>",
-      "ledtrad": "<p>Sätt delen i täljaren och det hela i nämnaren. Omvandla sedan kvoten till procent.</p>",
+      "ledtrad": "<p>Hur stor del av 40 är 8? Skriv kvoten \\(\\frac{8}{40}\\) i procent.</p>",
       "rättSvar": 20,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184446,7 +185045,8 @@ window.BANKMA1 = [
   ],
   "t": "<div class=\"deluppgifter\"><p>a) Hur många procent är \\(6\\) av \\(24\\)?</p><p>b) Hur många procent är \\(15\\) av \\(30\\)?</p><p>c) Hur många procent är \\(8\\) av \\(40\\)?</p></div>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{6}{24}=0{,}25\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}25=25\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(25\\,\\%\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{15}{30}=0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}5=50\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(50\\,\\%\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{8}{40}=0{,}2\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}2=20\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(20\\,\\%\\).</p></div></div></div>",
-  "ledtrad": "<p>Sätt delen i täljaren och det hela i nämnaren. Omvandla sedan kvoten till procent.</p>"
+  "ledtrad": "<p><strong>a)</strong> Hur stor del av 24 är 6? Skriv kvoten \\(\\frac{6}{24}\\) i procent.</p><p><strong>b)</strong> Hur stor del av 30 är 15? Skriv kvoten \\(\\frac{15}{30}\\) i procent.</p><p><strong>c)</strong> Hur stor del av 40 är 8? Skriv kvoten \\(\\frac{8}{40}\\) i procent.</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1295",
@@ -184474,7 +185074,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur många procent är \\(9\\) av \\(12\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{9}{12}=0{,}75\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}75=75\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(75\\,\\%\\).</p></div>",
-      "ledtrad": "<p>Sätt delen i täljaren och det hela i nämnaren. Omvandla sedan kvoten till procent.</p>",
+      "ledtrad": "<p>Hur stor del av 12 är 9? Skriv kvoten \\(\\frac{9}{12}\\) i procent.</p>",
       "rättSvar": 75,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184492,7 +185092,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur många procent är \\(3\\) av \\(60\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{3}{60}=0{,}05\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}05=5\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5\\,\\%\\).</p></div>",
-      "ledtrad": "<p>Sätt delen i täljaren och det hela i nämnaren. Omvandla sedan kvoten till procent.</p>",
+      "ledtrad": "<p>Hur stor del av 60 är 3? Skriv kvoten \\(\\frac{3}{60}\\) i procent.</p>",
       "rättSvar": 5,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184510,7 +185110,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur många procent är \\(14\\) av \\(100\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{14}{100}=0{,}14\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}14=14\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(14\\,\\%\\).</p></div>",
-      "ledtrad": "<p>Sätt delen i täljaren och det hela i nämnaren. Omvandla sedan kvoten till procent.</p>",
+      "ledtrad": "<p>Hur stor del av 100 är 14? Skriv kvoten \\(\\frac{14}{100}\\) i procent.</p>",
       "rättSvar": 14,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184555,7 +185155,8 @@ window.BANKMA1 = [
   ],
   "t": "<div class=\"deluppgifter\"><p>a) Hur många procent är \\(9\\) av \\(12\\)?</p><p>b) Hur många procent är \\(3\\) av \\(60\\)?</p><p>c) Hur många procent är \\(14\\) av \\(100\\)?</p></div>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{9}{12}=0{,}75\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}75=75\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(75\\,\\%\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{3}{60}=0{,}05\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}05=5\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5\\,\\%\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{14}{100}=0{,}14\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}14=14\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(14\\,\\%\\).</p></div></div></div>",
-  "ledtrad": "<p>Sätt delen i täljaren och det hela i nämnaren. Omvandla sedan kvoten till procent.</p>"
+  "ledtrad": "<p><strong>a)</strong> Hur stor del av 12 är 9? Skriv kvoten \\(\\frac{9}{12}\\) i procent.</p><p><strong>b)</strong> Hur stor del av 60 är 3? Skriv kvoten \\(\\frac{3}{60}\\) i procent.</p><p><strong>c)</strong> Hur stor del av 100 är 14? Skriv kvoten \\(\\frac{14}{100}\\) i procent.</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1296",
@@ -184583,7 +185184,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur många procent är \\(18\\) av \\(120\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{18}{120}=0{,}15\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}15=15\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(15\\,\\%\\).</p></div>",
-      "ledtrad": "<p>Sätt delen i täljaren och det hela i nämnaren. Omvandla sedan kvoten till procent.</p>",
+      "ledtrad": "<p>Hur stor del av 120 är 18? Skriv kvoten \\(\\frac{18}{120}\\) i procent.</p>",
       "rättSvar": 15,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184601,7 +185202,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur många procent är \\(24\\) av \\(80\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{24}{80}=0{,}3\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}3=30\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(30\\,\\%\\).</p></div>",
-      "ledtrad": "<p>Sätt delen i täljaren och det hela i nämnaren. Omvandla sedan kvoten till procent.</p>",
+      "ledtrad": "<p>Hur stor del av 80 är 24? Skriv kvoten \\(\\frac{24}{80}\\) i procent.</p>",
       "rättSvar": 30,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184619,7 +185220,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur många procent är \\(42\\) av \\(140\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{42}{140}=0{,}3\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}3=30\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(30\\,\\%\\).</p></div>",
-      "ledtrad": "<p>Sätt delen i täljaren och det hela i nämnaren. Omvandla sedan kvoten till procent.</p>",
+      "ledtrad": "<p>Hur stor del av 140 är 42? Skriv kvoten \\(\\frac{42}{140}\\) i procent.</p>",
       "rättSvar": 30,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184664,7 +185265,8 @@ window.BANKMA1 = [
   ],
   "t": "<div class=\"deluppgifter\"><p>a) Hur många procent är \\(18\\) av \\(120\\)?</p><p>b) Hur många procent är \\(24\\) av \\(80\\)?</p><p>c) Hur många procent är \\(42\\) av \\(140\\)?</p></div>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{18}{120}=0{,}15\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}15=15\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(15\\,\\%\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{24}{80}=0{,}3\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}3=30\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(30\\,\\%\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{42}{140}=0{,}3\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}3=30\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(30\\,\\%\\).</p></div></div></div>",
-  "ledtrad": "<p>Sätt delen i täljaren och det hela i nämnaren. Omvandla sedan kvoten till procent.</p>"
+  "ledtrad": "<p><strong>a)</strong> Hur stor del av 120 är 18? Skriv kvoten \\(\\frac{18}{120}\\) i procent.</p><p><strong>b)</strong> Hur stor del av 80 är 24? Skriv kvoten \\(\\frac{24}{80}\\) i procent.</p><p><strong>c)</strong> Hur stor del av 140 är 42? Skriv kvoten \\(\\frac{42}{140}\\) i procent.</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1297",
@@ -184692,7 +185294,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur många procent är \\(7\\) av \\(200\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{7}{200}=0{,}035\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}035=3{,}5\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}5\\,\\%\\).</p></div>",
-      "ledtrad": "<p>Sätt delen i täljaren och det hela i nämnaren. Omvandla sedan kvoten till procent.</p>",
+      "ledtrad": "<p>Hur stor del av 200 är 7? Skriv kvoten \\(\\frac{7}{200}\\) i procent.</p>",
       "rättSvar": 3.5,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184710,7 +185312,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur många procent är \\(27\\) av \\(180\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{27}{180}=0{,}15\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}15=15\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(15\\,\\%\\).</p></div>",
-      "ledtrad": "<p>Sätt delen i täljaren och det hela i nämnaren. Omvandla sedan kvoten till procent.</p>",
+      "ledtrad": "<p>Hur stor del av 180 är 27? Skriv kvoten \\(\\frac{27}{180}\\) i procent.</p>",
       "rättSvar": 15,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184728,7 +185330,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur många procent är \\(36\\) av \\(240\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{36}{240}=0{,}15\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}15=15\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(15\\,\\%\\).</p></div>",
-      "ledtrad": "<p>Sätt delen i täljaren och det hela i nämnaren. Omvandla sedan kvoten till procent.</p>",
+      "ledtrad": "<p>Hur stor del av 240 är 36? Skriv kvoten \\(\\frac{36}{240}\\) i procent.</p>",
       "rättSvar": 15,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184773,7 +185375,8 @@ window.BANKMA1 = [
   ],
   "t": "<div class=\"deluppgifter\"><p>a) Hur många procent är \\(7\\) av \\(200\\)?</p><p>b) Hur många procent är \\(27\\) av \\(180\\)?</p><p>c) Hur många procent är \\(36\\) av \\(240\\)?</p></div>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{7}{200}=0{,}035\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}035=3{,}5\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}5\\,\\%\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{27}{180}=0{,}15\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}15=15\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(15\\,\\%\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{36}{240}=0{,}15\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}15=15\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(15\\,\\%\\).</p></div></div></div>",
-  "ledtrad": "<p>Sätt delen i täljaren och det hela i nämnaren. Omvandla sedan kvoten till procent.</p>"
+  "ledtrad": "<p><strong>a)</strong> Hur stor del av 200 är 7? Skriv kvoten \\(\\frac{7}{200}\\) i procent.</p><p><strong>b)</strong> Hur stor del av 180 är 27? Skriv kvoten \\(\\frac{27}{180}\\) i procent.</p><p><strong>c)</strong> Hur stor del av 240 är 36? Skriv kvoten \\(\\frac{36}{240}\\) i procent.</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1298",
@@ -184800,8 +185403,8 @@ window.BANKMA1 = [
   "spelDelar": [
     {
       "t": "<p>\\(50\\,\\%\\) av ett tal är \\(18\\). Vilket är talet?</p>",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[50\\,\\%=0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{18}{0{,}5}=36\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}5\\cdot36=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(36\\).</p></div>",
-      "ledtrad": "<p>Du känner till delen och procentsatsen. Dividera delen med andelen i decimalform för att få hela talet.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[50\\,\\%=0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{18}{0{,}5}=36\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 50 % av 36 ska vara 18</p><div class=\"facit-matte\">\\[0{,}5\\cdot36=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(36\\).</p></div>",
+      "ledtrad": "<p>\\(50\\,\\%\\) av talet är 18. Dividera 18 med 50 % skrivet i decimalform.</p>",
       "rättSvar": 36,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184818,8 +185421,8 @@ window.BANKMA1 = [
     },
     {
       "t": "<p>\\(25\\,\\%\\) av ett tal är \\(15\\). Vilket är talet?</p>",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[25\\,\\%=0{,}25\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{15}{0{,}25}=60\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}25\\cdot60=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(60\\).</p></div>",
-      "ledtrad": "<p>Du känner till delen och procentsatsen. Dividera delen med andelen i decimalform för att få hela talet.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[25\\,\\%=0{,}25\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{15}{0{,}25}=60\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 25 % av 60 ska vara 15</p><div class=\"facit-matte\">\\[0{,}25\\cdot60=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(60\\).</p></div>",
+      "ledtrad": "<p>\\(25\\,\\%\\) av talet är 15. Dividera 15 med 25 % skrivet i decimalform.</p>",
       "rättSvar": 60,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184836,8 +185439,8 @@ window.BANKMA1 = [
     },
     {
       "t": "<p>\\(10\\,\\%\\) av ett tal är \\(24\\). Vilket är talet?</p>",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[10\\,\\%=0{,}1\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{24}{0{,}1}=240\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}1\\cdot240=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(240\\).</p></div>",
-      "ledtrad": "<p>Du känner till delen och procentsatsen. Dividera delen med andelen i decimalform för att få hela talet.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[10\\,\\%=0{,}1\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{24}{0{,}1}=240\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 10 % av 240 ska vara 24</p><div class=\"facit-matte\">\\[0{,}1\\cdot240=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(240\\).</p></div>",
+      "ledtrad": "<p>\\(10\\,\\%\\) av talet är 24. Dividera 24 med 10 % skrivet i decimalform.</p>",
       "rättSvar": 240,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184881,8 +185484,9 @@ window.BANKMA1 = [
     null
   ],
   "t": "<div class=\"deluppgifter\"><p>a) \\(50\\,\\%\\) av ett tal är \\(18\\). Vilket är talet?</p><p>b) \\(25\\,\\%\\) av ett tal är \\(15\\). Vilket är talet?</p><p>c) \\(10\\,\\%\\) av ett tal är \\(24\\). Vilket är talet?</p></div>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[50\\,\\%=0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{18}{0{,}5}=36\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}5\\cdot36=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(36\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[25\\,\\%=0{,}25\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{15}{0{,}25}=60\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}25\\cdot60=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(60\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[10\\,\\%=0{,}1\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{24}{0{,}1}=240\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}1\\cdot240=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(240\\).</p></div></div></div>",
-  "ledtrad": "<p>Du känner till delen och procentsatsen. Dividera delen med andelen i decimalform för att få hela talet.</p>"
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[50\\,\\%=0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{18}{0{,}5}=36\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 50 % av 36 ska vara 18</p><div class=\"facit-matte\">\\[0{,}5\\cdot36=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(36\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[25\\,\\%=0{,}25\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{15}{0{,}25}=60\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 25 % av 60 ska vara 15</p><div class=\"facit-matte\">\\[0{,}25\\cdot60=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(60\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[10\\,\\%=0{,}1\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{24}{0{,}1}=240\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 10 % av 240 ska vara 24</p><div class=\"facit-matte\">\\[0{,}1\\cdot240=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(240\\).</p></div></div></div></div>",
+  "ledtrad": "<p><strong>a)</strong> \\(50\\,\\%\\) av talet är 18. Dividera 18 med 50 % skrivet i decimalform.</p><p><strong>b)</strong> \\(25\\,\\%\\) av talet är 15. Dividera 15 med 25 % skrivet i decimalform.</p><p><strong>c)</strong> \\(10\\,\\%\\) av talet är 24. Dividera 24 med 10 % skrivet i decimalform.</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1299",
@@ -184909,8 +185513,8 @@ window.BANKMA1 = [
   "spelDelar": [
     {
       "t": "<p>\\(20\\,\\%\\) av ett tal är \\(46\\). Vilket är talet?</p>",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[20\\,\\%=0{,}2\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{46}{0{,}2}=230\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}2\\cdot230=46\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(230\\).</p></div>",
-      "ledtrad": "<p>Du känner till delen och procentsatsen. Dividera delen med andelen i decimalform för att få hela talet.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[20\\,\\%=0{,}2\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{46}{0{,}2}=230\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 20 % av 230 ska vara 46</p><div class=\"facit-matte\">\\[0{,}2\\cdot230=46\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(230\\).</p></div>",
+      "ledtrad": "<p>\\(20\\,\\%\\) av talet är 46. Dividera 46 med 20 % skrivet i decimalform.</p>",
       "rättSvar": 230,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184927,8 +185531,8 @@ window.BANKMA1 = [
     },
     {
       "t": "<p>\\(30\\,\\%\\) av ett tal är \\(72\\). Vilket är talet?</p>",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[30\\,\\%=0{,}3\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{72}{0{,}3}=240\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}3\\cdot240=72\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(240\\).</p></div>",
-      "ledtrad": "<p>Du känner till delen och procentsatsen. Dividera delen med andelen i decimalform för att få hela talet.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[30\\,\\%=0{,}3\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{72}{0{,}3}=240\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 30 % av 240 ska vara 72</p><div class=\"facit-matte\">\\[0{,}3\\cdot240=72\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(240\\).</p></div>",
+      "ledtrad": "<p>\\(30\\,\\%\\) av talet är 72. Dividera 72 med 30 % skrivet i decimalform.</p>",
       "rättSvar": 240,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184945,8 +185549,8 @@ window.BANKMA1 = [
     },
     {
       "t": "<p>\\(75\\,\\%\\) av ett tal är \\(90\\). Vilket är talet?</p>",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[75\\,\\%=0{,}75\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{90}{0{,}75}=120\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}75\\cdot120=90\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(120\\).</p></div>",
-      "ledtrad": "<p>Du känner till delen och procentsatsen. Dividera delen med andelen i decimalform för att få hela talet.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[75\\,\\%=0{,}75\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{90}{0{,}75}=120\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 75 % av 120 ska vara 90</p><div class=\"facit-matte\">\\[0{,}75\\cdot120=90\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(120\\).</p></div>",
+      "ledtrad": "<p>\\(75\\,\\%\\) av talet är 90. Dividera 90 med 75 % skrivet i decimalform.</p>",
       "rättSvar": 120,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184990,8 +185594,9 @@ window.BANKMA1 = [
     null
   ],
   "t": "<div class=\"deluppgifter\"><p>a) \\(20\\,\\%\\) av ett tal är \\(46\\). Vilket är talet?</p><p>b) \\(30\\,\\%\\) av ett tal är \\(72\\). Vilket är talet?</p><p>c) \\(75\\,\\%\\) av ett tal är \\(90\\). Vilket är talet?</p></div>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[20\\,\\%=0{,}2\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{46}{0{,}2}=230\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}2\\cdot230=46\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(230\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[30\\,\\%=0{,}3\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{72}{0{,}3}=240\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}3\\cdot240=72\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(240\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[75\\,\\%=0{,}75\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{90}{0{,}75}=120\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}75\\cdot120=90\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(120\\).</p></div></div></div>",
-  "ledtrad": "<p>Du känner till delen och procentsatsen. Dividera delen med andelen i decimalform för att få hela talet.</p>"
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[20\\,\\%=0{,}2\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{46}{0{,}2}=230\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 20 % av 230 ska vara 46</p><div class=\"facit-matte\">\\[0{,}2\\cdot230=46\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(230\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[30\\,\\%=0{,}3\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{72}{0{,}3}=240\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 30 % av 240 ska vara 72</p><div class=\"facit-matte\">\\[0{,}3\\cdot240=72\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(240\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[75\\,\\%=0{,}75\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{90}{0{,}75}=120\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 75 % av 120 ska vara 90</p><div class=\"facit-matte\">\\[0{,}75\\cdot120=90\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(120\\).</p></div></div></div></div>",
+  "ledtrad": "<p><strong>a)</strong> \\(20\\,\\%\\) av talet är 46. Dividera 46 med 20 % skrivet i decimalform.</p><p><strong>b)</strong> \\(30\\,\\%\\) av talet är 72. Dividera 72 med 30 % skrivet i decimalform.</p><p><strong>c)</strong> \\(75\\,\\%\\) av talet är 90. Dividera 90 med 75 % skrivet i decimalform.</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1300",
@@ -185018,8 +185623,8 @@ window.BANKMA1 = [
   "spelDelar": [
     {
       "t": "<p>\\(15\\,\\%\\) av ett tal är \\(48\\). Vilket är talet?</p>",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[15\\,\\%=0{,}15\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{48}{0{,}15}=320\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}15\\cdot320=48\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(320\\).</p></div>",
-      "ledtrad": "<p>Du känner till delen och procentsatsen. Dividera delen med andelen i decimalform för att få hela talet.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[15\\,\\%=0{,}15\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{48}{0{,}15}=320\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 15 % av 320 ska vara 48</p><div class=\"facit-matte\">\\[0{,}15\\cdot320=48\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(320\\).</p></div>",
+      "ledtrad": "<p>\\(15\\,\\%\\) av talet är 48. Dividera 48 med 15 % skrivet i decimalform.</p>",
       "rättSvar": 320,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -185036,8 +185641,8 @@ window.BANKMA1 = [
     },
     {
       "t": "<p>\\(12\\,\\%\\) av ett tal är \\(54\\). Vilket är talet?</p>",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[12\\,\\%=0{,}12\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{54}{0{,}12}=450\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}12\\cdot450=54\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(450\\).</p></div>",
-      "ledtrad": "<p>Du känner till delen och procentsatsen. Dividera delen med andelen i decimalform för att få hela talet.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[12\\,\\%=0{,}12\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{54}{0{,}12}=450\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 12 % av 450 ska vara 54</p><div class=\"facit-matte\">\\[0{,}12\\cdot450=54\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(450\\).</p></div>",
+      "ledtrad": "<p>\\(12\\,\\%\\) av talet är 54. Dividera 54 med 12 % skrivet i decimalform.</p>",
       "rättSvar": 450,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -185054,8 +185659,8 @@ window.BANKMA1 = [
     },
     {
       "t": "<p>\\(8\\,\\%\\) av ett tal är \\(28\\). Vilket är talet?</p>",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[8\\,\\%=0{,}08\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{28}{0{,}08}=350\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}08\\cdot350=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(350\\).</p></div>",
-      "ledtrad": "<p>Du känner till delen och procentsatsen. Dividera delen med andelen i decimalform för att få hela talet.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[8\\,\\%=0{,}08\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{28}{0{,}08}=350\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 8 % av 350 ska vara 28</p><div class=\"facit-matte\">\\[0{,}08\\cdot350=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(350\\).</p></div>",
+      "ledtrad": "<p>\\(8\\,\\%\\) av talet är 28. Dividera 28 med 8 % skrivet i decimalform.</p>",
       "rättSvar": 350,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -185099,8 +185704,9 @@ window.BANKMA1 = [
     null
   ],
   "t": "<div class=\"deluppgifter\"><p>a) \\(15\\,\\%\\) av ett tal är \\(48\\). Vilket är talet?</p><p>b) \\(12\\,\\%\\) av ett tal är \\(54\\). Vilket är talet?</p><p>c) \\(8\\,\\%\\) av ett tal är \\(28\\). Vilket är talet?</p></div>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[15\\,\\%=0{,}15\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{48}{0{,}15}=320\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}15\\cdot320=48\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(320\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[12\\,\\%=0{,}12\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{54}{0{,}12}=450\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}12\\cdot450=54\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(450\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[8\\,\\%=0{,}08\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{28}{0{,}08}=350\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}08\\cdot350=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(350\\).</p></div></div></div>",
-  "ledtrad": "<p>Du känner till delen och procentsatsen. Dividera delen med andelen i decimalform för att få hela talet.</p>"
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[15\\,\\%=0{,}15\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{48}{0{,}15}=320\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 15 % av 320 ska vara 48</p><div class=\"facit-matte\">\\[0{,}15\\cdot320=48\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(320\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[12\\,\\%=0{,}12\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{54}{0{,}12}=450\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 12 % av 450 ska vara 54</p><div class=\"facit-matte\">\\[0{,}12\\cdot450=54\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(450\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[8\\,\\%=0{,}08\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{28}{0{,}08}=350\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 8 % av 350 ska vara 28</p><div class=\"facit-matte\">\\[0{,}08\\cdot350=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(350\\).</p></div></div></div></div>",
+  "ledtrad": "<p><strong>a)</strong> \\(15\\,\\%\\) av talet är 48. Dividera 48 med 15 % skrivet i decimalform.</p><p><strong>b)</strong> \\(12\\,\\%\\) av talet är 54. Dividera 54 med 12 % skrivet i decimalform.</p><p><strong>c)</strong> \\(8\\,\\%\\) av talet är 28. Dividera 28 med 8 % skrivet i decimalform.</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1301",
@@ -185127,8 +185733,8 @@ window.BANKMA1 = [
   "spelDelar": [
     {
       "t": "<p>\\(5\\,\\%\\) av ett tal är \\(35\\). Vilket är talet?</p>",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[5\\,\\%=0{,}05\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{35}{0{,}05}=700\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}05\\cdot700=35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(700\\).</p></div>",
-      "ledtrad": "<p>Du känner till delen och procentsatsen. Dividera delen med andelen i decimalform för att få hela talet.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[5\\,\\%=0{,}05\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{35}{0{,}05}=700\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 5 % av 700 ska vara 35</p><div class=\"facit-matte\">\\[0{,}05\\cdot700=35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(700\\).</p></div>",
+      "ledtrad": "<p>\\(5\\,\\%\\) av talet är 35. Dividera 35 med 5 % skrivet i decimalform.</p>",
       "rättSvar": 700,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -185145,8 +185751,8 @@ window.BANKMA1 = [
     },
     {
       "t": "<p>\\(40\\,\\%\\) av ett tal är \\(180\\). Vilket är talet?</p>",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[40\\,\\%=0{,}4\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{180}{0{,}4}=450\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}4\\cdot450=180\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(450\\).</p></div>",
-      "ledtrad": "<p>Du känner till delen och procentsatsen. Dividera delen med andelen i decimalform för att få hela talet.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[40\\,\\%=0{,}4\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{180}{0{,}4}=450\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 40 % av 450 ska vara 180</p><div class=\"facit-matte\">\\[0{,}4\\cdot450=180\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(450\\).</p></div>",
+      "ledtrad": "<p>\\(40\\,\\%\\) av talet är 180. Dividera 180 med 40 % skrivet i decimalform.</p>",
       "rättSvar": 450,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -185163,8 +185769,8 @@ window.BANKMA1 = [
     },
     {
       "t": "<p>\\(60\\,\\%\\) av ett tal är \\(156\\). Vilket är talet?</p>",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[60\\,\\%=0{,}6\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{156}{0{,}6}=260\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}6\\cdot260=156\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(260\\).</p></div>",
-      "ledtrad": "<p>Du känner till delen och procentsatsen. Dividera delen med andelen i decimalform för att få hela talet.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[60\\,\\%=0{,}6\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{156}{0{,}6}=260\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 60 % av 260 ska vara 156</p><div class=\"facit-matte\">\\[0{,}6\\cdot260=156\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(260\\).</p></div>",
+      "ledtrad": "<p>\\(60\\,\\%\\) av talet är 156. Dividera 156 med 60 % skrivet i decimalform.</p>",
       "rättSvar": 260,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -185208,8 +185814,9 @@ window.BANKMA1 = [
     null
   ],
   "t": "<div class=\"deluppgifter\"><p>a) \\(5\\,\\%\\) av ett tal är \\(35\\). Vilket är talet?</p><p>b) \\(40\\,\\%\\) av ett tal är \\(180\\). Vilket är talet?</p><p>c) \\(60\\,\\%\\) av ett tal är \\(156\\). Vilket är talet?</p></div>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[5\\,\\%=0{,}05\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{35}{0{,}05}=700\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}05\\cdot700=35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(700\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[40\\,\\%=0{,}4\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{180}{0{,}4}=450\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}4\\cdot450=180\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(450\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[60\\,\\%=0{,}6\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{156}{0{,}6}=260\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}6\\cdot260=156\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(260\\).</p></div></div></div>",
-  "ledtrad": "<p>Du känner till delen och procentsatsen. Dividera delen med andelen i decimalform för att få hela talet.</p>"
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[5\\,\\%=0{,}05\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{35}{0{,}05}=700\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 5 % av 700 ska vara 35</p><div class=\"facit-matte\">\\[0{,}05\\cdot700=35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(700\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[40\\,\\%=0{,}4\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{180}{0{,}4}=450\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 40 % av 450 ska vara 180</p><div class=\"facit-matte\">\\[0{,}4\\cdot450=180\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(450\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[60\\,\\%=0{,}6\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{156}{0{,}6}=260\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 60 % av 260 ska vara 156</p><div class=\"facit-matte\">\\[0{,}6\\cdot260=156\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(260\\).</p></div></div></div></div>",
+  "ledtrad": "<p><strong>a)</strong> \\(5\\,\\%\\) av talet är 35. Dividera 35 med 5 % skrivet i decimalform.</p><p><strong>b)</strong> \\(40\\,\\%\\) av talet är 180. Dividera 180 med 40 % skrivet i decimalform.</p><p><strong>c)</strong> \\(60\\,\\%\\) av talet är 156. Dividera 156 med 60 % skrivet i decimalform.</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
   {
     "id": "0.1302",
@@ -189093,7 +189700,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Skriv \\(0{,}35\\) i procent.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Procent betyder hundradelar: multiplicera med 100</p><div class=\"facit-matte\">\\[0{,}35=35\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(35\\) %</p></div>",
-        "ledtrad": "<p>Hur många hundradelar är talet?</p>",
+        "ledtrad": "<p>0,35 är 35 hundradelar. Hur många procent är det?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -189102,7 +189709,7 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Skriv \\(8\\,\\%\\) i decimalform.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Procent betyder hundradelar: dividera med 100</p><div class=\"facit-matte\">\\[8\\,\\%=\\frac{8}{100}=0{,}08\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}08\\)</p></div>",
-        "ledtrad": "<p>Procent betyder hundradelar.</p>",
+        "ledtrad": "<p>8 % är 8 hundradelar. Skriv 8 hundradelar som ett decimaltal.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -189111,20 +189718,21 @@ window.BANKMA1 = [
         "etikett": "c",
         "t": "<p>Skriv \\(1{,}2\\) i procent.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Procent betyder hundradelar: multiplicera med 100</p><div class=\"facit-matte\">\\[1{,}2=120\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(120\\) %</p></div>",
-        "ledtrad": "<p>Hur många hundradelar är talet?</p>",
+        "ledtrad": "<p>1,2 är mer än en hel. Hur många hundradelar är 1,2?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p><strong>a)</strong> Hur många hundradelar är talet?</p><p><strong>b)</strong> Procent betyder hundradelar.</p><p><strong>c)</strong> Hur många hundradelar är talet?</p>",
+    "ledtrad": "<p><strong>a)</strong> 0,35 är 35 hundradelar. Hur många procent är det?</p><p><strong>b)</strong> 8 % är 8 hundradelar. Skriv 8 hundradelar som ett decimaltal.</p><p><strong>c)</strong> 1,2 är mer än en hel. Hur många hundradelar är 1,2?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "svarEnhet": [
       "%",
       null,
       "%"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1369",
@@ -189164,7 +189772,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Skriv \\(42\\,\\%\\) i decimalform.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Procent betyder hundradelar: dividera med 100</p><div class=\"facit-matte\">\\[42\\,\\%=\\frac{42}{100}=0{,}42\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}42\\)</p></div>",
-        "ledtrad": "<p>Procent betyder hundradelar.</p>",
+        "ledtrad": "<p>42 % är 42 hundradelar. Skriv det som ett decimaltal.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -189173,19 +189781,20 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Skriv \\(0{,}075\\) i procent.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Procent betyder hundradelar: multiplicera med 100</p><div class=\"facit-matte\">\\[0{,}075=7{,}5\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}5\\) %</p></div>",
-        "ledtrad": "<p>Hur många hundradelar är talet?</p>",
+        "ledtrad": "<p>Hur många hundradelar är 0,075? Det kan bli ett tal med decimaler.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p><strong>a)</strong> Procent betyder hundradelar.</p><p><strong>b)</strong> Hur många hundradelar är talet?</p>",
+    "ledtrad": "<p><strong>a)</strong> 42 % är 42 hundradelar. Skriv det som ett decimaltal.</p><p><strong>b)</strong> Hur många hundradelar är 0,075? Det kan bli ett tal med decimaler.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "svarEnhet": [
       null,
       "%"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1370",
@@ -189229,7 +189838,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Hur många procent är \\(6\\) av \\(24\\)?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela delen 6 med det hela 24</p><div class=\"facit-matte\">\\[\\frac{6}{24}=0{,}25\\]</div></li><li><p class=\"facit-rubrik\">Skriv andelen i procent: gånger 100</p><div class=\"facit-matte\">\\[0{,}25=\\ 25\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(25\\) %</p></div>",
-        "ledtrad": "<p>Dela delen med det hela och skriv svaret i procent.</p>",
+        "ledtrad": "<p>Hur många gånger ryms 6 i 24? Vilken andel är det?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -189238,7 +189847,7 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Hur många procent är \\(18\\) av \\(40\\)?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela delen 18 med det hela 40</p><div class=\"facit-matte\">\\[\\frac{18}{40}=0{,}45\\]</div></li><li><p class=\"facit-rubrik\">Skriv andelen i procent: gånger 100</p><div class=\"facit-matte\">\\[0{,}45=\\ 45\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(45\\) %</p></div>",
-        "ledtrad": "<p>Dela delen med det hela och skriv svaret i procent.</p>",
+        "ledtrad": "<p>Skriv \\(\\frac{18}{40}\\) som ett decimaltal och sedan i procent.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -189247,7 +189856,7 @@ window.BANKMA1 = [
         "etikett": "c",
         "t": "<p>Hur många procent är \\(7\\) av \\(35\\)?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela delen 7 med det hela 35</p><div class=\"facit-matte\">\\[\\frac{7}{35}=0{,}2\\]</div></li><li><p class=\"facit-rubrik\">Skriv andelen i procent: gånger 100</p><div class=\"facit-matte\">\\[0{,}2=\\ 20\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(20\\) %</p></div>",
-        "ledtrad": "<p>Dela delen med det hela och skriv svaret i procent.</p>",
+        "ledtrad": "<p>Förkorta \\(\\frac{7}{35}\\) först. Vilken andel blir det?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -189256,13 +189865,13 @@ window.BANKMA1 = [
         "etikett": "d",
         "t": "<p>Hur många procent är \\(45\\) av \\(36\\)?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela delen 45 med det hela 36</p><div class=\"facit-matte\">\\[\\frac{45}{36}=1{,}25\\]</div></li><li><p class=\"facit-rubrik\">Skriv andelen i procent: gånger 100</p><div class=\"facit-matte\">\\[1{,}25=\\ 125\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(125\\) %</p></div>",
-        "ledtrad": "<p>Dela delen med det hela och skriv svaret i procent.</p>",
+        "ledtrad": "<p>45 är mer än 36. Blir svaret större eller mindre än 100 %?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Dela delen med det hela och skriv svaret i procent.</p>",
+    "ledtrad": "<p><strong>a)</strong> Hur många gånger ryms 6 i 24? Vilken andel är det?</p><p><strong>b)</strong> Skriv \\(\\frac{18}{40}\\) som ett decimaltal och sedan i procent.</p><p><strong>c)</strong> Förkorta \\(\\frac{7}{35}\\) först. Vilken andel blir det?</p><p><strong>d)</strong> 45 är mer än 36. Blir svaret större eller mindre än 100 %?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "svarEnhet": [
@@ -189270,7 +189879,8 @@ window.BANKMA1 = [
       "%",
       "%",
       "%"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1371",
@@ -189297,10 +189907,11 @@ window.BANKMA1 = [
     "rättSvar": 6,
     "tolerans": 1e-09,
     "svarFormat": "decimalform",
-    "ledtrad": "<p>Dela delen med det hela och skriv svaret i procent.</p>",
+    "ledtrad": "<p>Dela 9 med 150. Du kan också förkorta \\(\\frac{9}{150}\\) till \\(\\frac{3}{50}\\) och förlänga till hundradelar.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "svarEnhet": "%"
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1372",
@@ -189340,7 +189951,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Hur många procent är \\(4\\) av \\(5\\)?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela delen 4 med det hela 5</p><div class=\"facit-matte\">\\[\\frac{4}{5}=0{,}8\\]</div></li><li><p class=\"facit-rubrik\">Skriv andelen i procent: gånger 100</p><div class=\"facit-matte\">\\[0{,}8=\\ 80\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(80\\) %</p></div>",
-        "ledtrad": "<p>Dela delen med det hela och skriv svaret i procent.</p>",
+        "ledtrad": "<p>Förläng \\(\\frac45\\) så att nämnaren blir 100.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -189349,19 +189960,20 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Hur många procent är \\(13\\) av \\(20\\)?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela delen 13 med det hela 20</p><div class=\"facit-matte\">\\[\\frac{13}{20}=0{,}65\\]</div></li><li><p class=\"facit-rubrik\">Skriv andelen i procent: gånger 100</p><div class=\"facit-matte\">\\[0{,}65=\\ 65\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(65\\) %</p></div>",
-        "ledtrad": "<p>Dela delen med det hela och skriv svaret i procent.</p>",
+        "ledtrad": "<p>Förläng \\(\\frac{13}{20}\\) så att nämnaren blir 100.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Dela delen med det hela och skriv svaret i procent.</p>",
+    "ledtrad": "<p><strong>a)</strong> Förläng \\(\\frac45\\) så att nämnaren blir 100.</p><p><strong>b)</strong> Förläng \\(\\frac{13}{20}\\) så att nämnaren blir 100.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "svarEnhet": [
       "%",
       "%"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1373",
@@ -192025,15 +192637,16 @@ window.BANKMA1 = [
         "etikett": "d",
         "t": "<p>Multiplicera in och förenkla.</p><div class=\"spel-en-del\">\\(x(x+6)\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(x\\) i parentesen: \\(x(x+6)=x^{2}+6x\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^{2}+6x\\)</p></div>",
-        "ledtrad": "<p>Multiplicera \\(x\\) med varje term inne i parentesen.</p>",
+        "ledtrad": "<p>Vad blir \\(x\\cdot x\\)? Och \\(x\\cdot6\\)?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p><strong>a)</strong> Multiplicera \\(3\\) med varje term inne i parentesen.</p><p><strong>b)</strong> Multiplicera \\(5\\) med varje term inne i parentesen.</p><p><strong>c)</strong> Multiplicera \\(-2\\) med varje term inne i parentesen.</p><p><strong>d)</strong> Multiplicera \\(x\\) med varje term inne i parentesen.</p>",
+    "ledtrad": "<p><strong>a)</strong> Multiplicera \\(3\\) med varje term inne i parentesen.</p><p><strong>b)</strong> Multiplicera \\(5\\) med varje term inne i parentesen.</p><p><strong>c)</strong> Multiplicera \\(-2\\) med varje term inne i parentesen.</p><p><strong>d)</strong> Vad blir \\(x\\cdot x\\)? Och \\(x\\cdot6\\)?</p>",
     "traningsniva": 3,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1654",
@@ -192179,15 +192792,16 @@ window.BANKMA1 = [
         "etikett": "c",
         "t": "<p>Multiplicera in och förenkla.</p><div class=\"spel-en-del\">\\(x(4-x)+2x\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(x\\) i parentesen: \\(x(4-x)=4x-x^{2}\\)</p><div class=\"facit-matte\">\\[4x-x^{2}+2x\\]</div></li><li><p class=\"facit-rubrik\">Samla x-termerna: \\(4x+2x=6x\\)</p><div class=\"facit-matte\">\\[4x-x^{2}+2x=-x^{2}+6x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-x^{2}+6x\\)</p></div>",
-        "ledtrad": "<p>Multiplicera \\(x\\) med varje term inne i parentesen.</p>",
+        "ledtrad": "<p>Multiplicera in \\(x\\) och samla sedan med \\(2x\\) som står utanför parentesen.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p><strong>a)</strong> Multiplicera \\(2x\\) med varje term inne i parentesen.</p><p><strong>b)</strong> Multiplicera \\(3x\\) med varje term inne i parentesen.</p><p><strong>c)</strong> Multiplicera \\(x\\) med varje term inne i parentesen.</p>",
+    "ledtrad": "<p><strong>a)</strong> Multiplicera \\(2x\\) med varje term inne i parentesen.</p><p><strong>b)</strong> Multiplicera \\(3x\\) med varje term inne i parentesen.</p><p><strong>c)</strong> Multiplicera in \\(x\\) och samla sedan med \\(2x\\) som står utanför parentesen.</p>",
     "traningsniva": 3,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1657",
@@ -192288,7 +192902,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Multiplicera in och förenkla.</p><div class=\"spel-en-del\">\\((x+2)(x+3)\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera varje term i \\((x+2)\\) med varje term i \\((x+3)\\)</p><div class=\"facit-matte\">\\[(x+2)(x+3)=\\]</div><div class=\"facit-matte\">\\[=x\\cdot x+x\\cdot 3+2\\cdot x+2\\cdot 3\\]</div><div class=\"facit-matte\">\\[=x^{2}+3x+2x+6\\]</div></li><li><p class=\"facit-rubrik\">Samla x-termerna: \\(3x+2x=5x\\)</p><div class=\"facit-matte\">\\[x^{2}+3x+2x+6=x^{2}+5x+6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^{2}+5x+6\\)</p></div>",
-        "ledtrad": "<p>Varje term i den första parentesen ska multipliceras med varje term i den andra.</p>",
+        "ledtrad": "<p>Två termer gånger två termer ger fyra produkter. Samla sedan x-termerna.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 3
@@ -192297,7 +192911,7 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Multiplicera in och förenkla.</p><div class=\"spel-en-del\">\\((x+5)(x-1)\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera varje term i \\((x+5)\\) med varje term i \\((x-1)\\)</p><div class=\"facit-matte\">\\[(x+5)(x-1)=\\]</div><div class=\"facit-matte\">\\[=x\\cdot x+x\\cdot (-1)+5\\cdot x+5\\cdot (-1)\\]</div><div class=\"facit-matte\">\\[=x^{2}-x+5x-5\\]</div></li><li><p class=\"facit-rubrik\">Samla x-termerna: \\(-x+5x=4x\\)</p><div class=\"facit-matte\">\\[x^{2}-x+5x-5=x^{2}+4x-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^{2}+4x-5\\)</p></div>",
-        "ledtrad": "<p>Varje term i den första parentesen ska multipliceras med varje term i den andra.</p>",
+        "ledtrad": "<p>Tänk på tecknet när du multiplicerar med \\(-1\\).</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 3
@@ -192306,7 +192920,7 @@ window.BANKMA1 = [
         "etikett": "c",
         "t": "<p>Multiplicera in och förenkla.</p><div class=\"spel-en-del\">\\((x-4)(x-2)\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera varje term i \\((x-4)\\) med varje term i \\((x-2)\\)</p><div class=\"facit-matte\">\\[(x-4)(x-2)=\\]</div><div class=\"facit-matte\">\\[=x\\cdot x+x\\cdot (-2)-4\\cdot x-4\\cdot (-2)\\]</div><div class=\"facit-matte\">\\[=x^{2}-2x-4x+8\\]</div></li><li><p class=\"facit-rubrik\">Samla x-termerna: \\(-2x-4x=-6x\\)</p><div class=\"facit-matte\">\\[x^{2}-2x-4x+8=x^{2}-6x+8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^{2}-6x+8\\)</p></div>",
-        "ledtrad": "<p>Varje term i den första parentesen ska multipliceras med varje term i den andra.</p>",
+        "ledtrad": "<p>Båda parenteserna har en negativ term. Vilket tecken får \\((-4)\\cdot(-2)\\)?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 3
@@ -192315,15 +192929,16 @@ window.BANKMA1 = [
         "etikett": "d",
         "t": "<p>Multiplicera in och förenkla.</p><div class=\"spel-en-del\">\\((2x+1)(x+3)\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera varje term i \\((2x+1)\\) med varje term i \\((x+3)\\)</p><div class=\"facit-matte\">\\[(2x+1)(x+3)=\\]</div><div class=\"facit-matte\">\\[=2x\\cdot x+2x\\cdot 3+1\\cdot x+1\\cdot 3\\]</div><div class=\"facit-matte\">\\[=2x^{2}+6x+x+3\\]</div></li><li><p class=\"facit-rubrik\">Samla x-termerna: \\(6x+x=7x\\)</p><div class=\"facit-matte\">\\[2x^{2}+6x+x+3=2x^{2}+7x+3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x^{2}+7x+3\\)</p></div>",
-        "ledtrad": "<p>Varje term i den första parentesen ska multipliceras med varje term i den andra.</p>",
+        "ledtrad": "<p>Börja med \\(2x\\cdot x\\). Vilka produkter ger x-termer?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 4
       }
     ],
-    "ledtrad": "<p>Varje term i den första parentesen ska multipliceras med varje term i den andra.</p>",
+    "ledtrad": "<p><strong>a)</strong> Två termer gånger två termer ger fyra produkter. Samla sedan x-termerna.</p><p><strong>b)</strong> Tänk på tecknet när du multiplicerar med \\(-1\\).</p><p><strong>c)</strong> Båda parenteserna har en negativ term. Vilket tecken får \\((-4)\\cdot(-2)\\)?</p><p><strong>d)</strong> Börja med \\(2x\\cdot x\\). Vilka produkter ger x-termer?</p>",
     "traningsniva": 4,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1659",
@@ -192350,9 +192965,10 @@ window.BANKMA1 = [
     "rättSvar": "x^2+5x+4",
     "tolerans": 1e-09,
     "svarFormat": "förenklat_polynom",
-    "ledtrad": "<p>Varje term i den första parentesen ska multipliceras med varje term i den andra.</p>",
+    "ledtrad": "<p>Multiplicera \\(x\\) med båda termerna i \\((x+1)\\), och sedan 4 med båda.</p>",
     "traningsniva": 3,
-    "arbetsinsats": 1
+    "arbetsinsats": 1,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1660",
@@ -192392,7 +193008,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Multiplicera in och förenkla.</p><div class=\"spel-en-del\">\\((x-3)(x+6)\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera varje term i \\((x-3)\\) med varje term i \\((x+6)\\)</p><div class=\"facit-matte\">\\[(x-3)(x+6)=\\]</div><div class=\"facit-matte\">\\[=x\\cdot x+x\\cdot 6-3\\cdot x-3\\cdot 6\\]</div><div class=\"facit-matte\">\\[=x^{2}+6x-3x-18\\]</div></li><li><p class=\"facit-rubrik\">Samla x-termerna: \\(6x-3x=3x\\)</p><div class=\"facit-matte\">\\[x^{2}+6x-3x-18=x^{2}+3x-18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^{2}+3x-18\\)</p></div>",
-        "ledtrad": "<p>Varje term i den första parentesen ska multipliceras med varje term i den andra.</p>",
+        "ledtrad": "<p>Vilket tecken får produkten \\(-3\\cdot6\\)?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 3
@@ -192401,15 +193017,16 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Multiplicera in och förenkla.</p><div class=\"spel-en-del\">\\((3x-2)(x-1)\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera varje term i \\((3x-2)\\) med varje term i \\((x-1)\\)</p><div class=\"facit-matte\">\\[(3x-2)(x-1)=\\]</div><div class=\"facit-matte\">\\[=3x\\cdot x+3x\\cdot (-1)-2\\cdot x-2\\cdot (-1)\\]</div><div class=\"facit-matte\">\\[=3x^{2}-3x-2x+2\\]</div></li><li><p class=\"facit-rubrik\">Samla x-termerna: \\(-3x-2x=-5x\\)</p><div class=\"facit-matte\">\\[3x^{2}-3x-2x+2=3x^{2}-5x+2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x^{2}-5x+2\\)</p></div>",
-        "ledtrad": "<p>Varje term i den första parentesen ska multipliceras med varje term i den andra.</p>",
+        "ledtrad": "<p>Fyra produkter. Vad blir \\((-2)\\cdot(-1)\\)?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 4
       }
     ],
-    "ledtrad": "<p>Varje term i den första parentesen ska multipliceras med varje term i den andra.</p>",
+    "ledtrad": "<p><strong>a)</strong> Vilket tecken får produkten \\(-3\\cdot6\\)?</p><p><strong>b)</strong> Fyra produkter. Vad blir \\((-2)\\cdot(-1)\\)?</p>",
     "traningsniva": 4,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1661",
@@ -192462,7 +193079,7 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Beräkna värdet av \\(20-2x\\) då \\(x=7\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=7\\)</p><div class=\"facit-matte\">\\[20-2\\cdot 7\\]</div></li><li><p class=\"facit-rubrik\">Multiplikation före subtraktion: \\(2\\cdot 7=14\\)</p><div class=\"facit-matte\">\\[20-14\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera: \\(20-14=6\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6\\)</p></div>",
-        "ledtrad": "<p>Byt bokstaven mot talet. Vilken räkneoperation ska göras först: multiplikation eller subtraktion?</p>",
+        "ledtrad": "<p>Räkna ut \\(2\\cdot7\\) först och dra sedan bort det från 20.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -192471,7 +193088,7 @@ window.BANKMA1 = [
         "etikett": "c",
         "t": "<p>Beräkna värdet av \\(4x-9\\) då \\(x=-2\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=-2\\)</p><div class=\"facit-matte\">\\[4\\cdot (-2)-9\\]</div></li><li><p class=\"facit-rubrik\">Multiplikation före subtraktion: \\(4\\cdot (-2)=-8\\) (olika tecken ger minus)</p><div class=\"facit-matte\">\\[-8-9\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera: \\(-8-9=-17\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-17\\)</p></div>",
-        "ledtrad": "<p>Byt bokstaven mot talet. Håll koll på tecknet för det negativa talet. Vilken räkneoperation ska göras först: multiplikation eller subtraktion?</p>",
+        "ledtrad": "<p>Sätt in \\(x=-2\\) med parentes. Vad blir \\(4\\cdot(-2)\\)?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -192486,9 +193103,10 @@ window.BANKMA1 = [
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p><strong>a)</strong> Byt bokstaven mot talet. Vilken räkneoperation ska göras först: multiplikation eller addition?</p><p><strong>b)</strong> Byt bokstaven mot talet. Vilken räkneoperation ska göras först: multiplikation eller subtraktion?</p><p><strong>c)</strong> Byt bokstaven mot talet. Håll koll på tecknet för det negativa talet. Vilken räkneoperation ska göras först: multiplikation eller subtraktion?</p><p><strong>d)</strong> Byt bokstaven mot talet. Håll koll på tecknet för det negativa talet. Parentesen visar att hela \\(-5\\) ska upphöjas. Skriv potensen som en multiplikation och håll koll på tecknet.</p>",
+    "ledtrad": "<p><strong>a)</strong> Byt bokstaven mot talet. Vilken räkneoperation ska göras först: multiplikation eller addition?</p><p><strong>b)</strong> Räkna ut \\(2\\cdot7\\) först och dra sedan bort det från 20.</p><p><strong>c)</strong> Sätt in \\(x=-2\\) med parentes. Vad blir \\(4\\cdot(-2)\\)?</p><p><strong>d)</strong> Byt bokstaven mot talet. Håll koll på tecknet för det negativa talet. Parentesen visar att hela \\(-5\\) ska upphöjas. Skriv potensen som en multiplikation och håll koll på tecknet.</p>",
     "traningsniva": 3,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1662",
@@ -192528,7 +193146,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Beräkna värdet av \\(6a-a\\) då \\(a=3\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(a=3\\)</p><div class=\"facit-matte\">\\[6\\cdot 3-3\\]</div></li><li><p class=\"facit-rubrik\">Multiplikation före subtraktion: \\(6\\cdot 3=18\\)</p><div class=\"facit-matte\">\\[18-3\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera: \\(18-3=15\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(15\\)</p></div>",
-        "ledtrad": "<p>Byt bokstaven mot talet. Vilken räkneoperation ska göras först: multiplikation eller subtraktion?</p>",
+        "ledtrad": "<p>\\(6a\\) är \\(6\\cdot3\\). Dra sedan bort \\(a\\), alltså 3.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -192537,15 +193155,16 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Beräkna värdet av \\(5-3a\\) då \\(a=-4\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(a=-4\\)</p><div class=\"facit-matte\">\\[5-3\\cdot (-4)\\]</div></li><li><p class=\"facit-rubrik\">Multiplikation före subtraktion: \\(3\\cdot (-4)=-12\\) (olika tecken ger minus)</p><div class=\"facit-matte\">\\[5-(-12)\\]</div></li><li><p class=\"facit-rubrik\">Minus ett negativt tal blir plus: \\(5-(-12)=5+12=17\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(17\\)</p></div>",
-        "ledtrad": "<p>Byt bokstaven mot talet. Håll koll på tecknet för det negativa talet. Vilken räkneoperation ska göras först: multiplikation eller subtraktion?</p>",
+        "ledtrad": "<p>Vad blir \\(3\\cdot(-4)\\)? Tänk på att du sedan drar bort ett negativt tal.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p><strong>a)</strong> Byt bokstaven mot talet. Vilken räkneoperation ska göras först: multiplikation eller subtraktion?</p><p><strong>b)</strong> Byt bokstaven mot talet. Håll koll på tecknet för det negativa talet. Vilken räkneoperation ska göras först: multiplikation eller subtraktion?</p>",
+    "ledtrad": "<p><strong>a)</strong> \\(6a\\) är \\(6\\cdot3\\). Dra sedan bort \\(a\\), alltså 3.</p><p><strong>b)</strong> Vad blir \\(3\\cdot(-4)\\)? Tänk på att du sedan drar bort ett negativt tal.</p>",
     "traningsniva": 2,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1663",
@@ -192625,7 +193244,7 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Beräkna värdet av \\(4a-b\\) då \\(a=3\\) och \\(b=-6\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(a=3\\) och \\(b=-6\\)</p><div class=\"facit-matte\">\\[4\\cdot 3-(-6)\\]</div></li><li><p class=\"facit-rubrik\">Multiplikation före subtraktion: \\(4\\cdot 3=12\\)</p><div class=\"facit-matte\">\\[12-(-6)\\]</div></li><li><p class=\"facit-rubrik\">Minus ett negativt tal blir plus: \\(12-(-6)=12+6=18\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(18\\)</p></div>",
-        "ledtrad": "<p>Byt varje bokstav mot sitt tal. Håll koll på tecknet för det negativa talet. Vilken räkneoperation ska göras först: multiplikation eller subtraktion?</p>",
+        "ledtrad": "<p>Sätt in \\(b=-6\\) med parentes. Vad blir \\(12-(-6)\\)?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -192634,15 +193253,16 @@ window.BANKMA1 = [
         "etikett": "c",
         "t": "<p>Beräkna värdet av \\(ab-2b\\) då \\(a=-3\\) och \\(b=4\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(a=-3\\) och \\(b=4\\)</p><div class=\"facit-matte\">\\[-3\\cdot 4-2\\cdot 4\\]</div></li><li><p class=\"facit-rubrik\">Multiplikation före subtraktion: \\(-3\\cdot 4=-12\\) (olika tecken ger minus)</p><div class=\"facit-matte\">\\[-12-2\\cdot 4\\]</div></li><li><p class=\"facit-rubrik\">Multiplikation före subtraktion: \\(2\\cdot 4=8\\)</p><div class=\"facit-matte\">\\[-12-8\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera: \\(-12-8=-20\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-20\\)</p></div>",
-        "ledtrad": "<p>Byt varje bokstav mot sitt tal. Håll koll på tecknet för det negativa talet. Vilken räkneoperation ska göras först: multiplikation eller subtraktion?</p>",
+        "ledtrad": "<p>Termen \\(ab\\) är \\((-3)\\cdot4\\). Räkna den och \\(2b\\) var för sig.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p><strong>a)</strong> Byt varje bokstav mot sitt tal. Vilken räkneoperation ska göras först: multiplikation eller addition?</p><p><strong>b)</strong> Byt varje bokstav mot sitt tal. Håll koll på tecknet för det negativa talet. Vilken räkneoperation ska göras först: multiplikation eller subtraktion?</p><p><strong>c)</strong> Byt varje bokstav mot sitt tal. Håll koll på tecknet för det negativa talet. Vilken räkneoperation ska göras först: multiplikation eller subtraktion?</p>",
+    "ledtrad": "<p><strong>a)</strong> Byt varje bokstav mot sitt tal. Vilken räkneoperation ska göras först: multiplikation eller addition?</p><p><strong>b)</strong> Sätt in \\(b=-6\\) med parentes. Vad blir \\(12-(-6)\\)?</p><p><strong>c)</strong> Termen \\(ab\\) är \\((-3)\\cdot4\\). Räkna den och \\(2b\\) var för sig.</p>",
     "traningsniva": 3,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1665",
@@ -196271,14 +196891,15 @@ window.BANKMA1 = [
     "rättSvar": "5x",
     "tolerans": 1e-09,
     "spel": true,
-    "ledtrad": "<p>Multiplicera in \\(-x\\) i den andra parentesen. Vilka termer tar ut varandra?</p>",
+    "ledtrad": "<p>Multiplicera in \\(x\\) och \\(-x\\) var för sig. Vad blir \\(-x\\cdot(-3)\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "kallaBlad": {
       "prov": "Repetition algebra VVS & ventilation – grund",
       "blad": "Uttryck med parenteser",
       "uppgift": 9
-    }
+    },
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1749",
@@ -198036,21 +198657,22 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Förenkla följande uttryck så långt som möjligt.</p><p>\\(3(2+x)-x(3+2x)\\)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 3 och \\(-x\\)</p><div class=\"facit-matte\">\\[6+3x-3x-2x^2\\]</div></li><li><p class=\"facit-rubrik\">\\(3x\\) och \\(-3x\\) tar ut varandra</p><div class=\"facit-matte\">\\[6-2x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6-2x^2\\)</p></div>",
-        "ledtrad": "<p>Multiplicera in \\(-x\\) i den andra parentesen. Vilka termer tar ut varandra?</p>",
+        "ledtrad": "<p>Multiplicera in 3 och \\(-x\\). Vilka x-termer tar ut varandra?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       }
     ],
     "spel": true,
-    "ledtrad": "<p>Multiplicera ut parenteserna först. Var noga med minustecken framför en parentes eller term.</p>",
+    "ledtrad": "<p><strong>a)</strong> Använd konjugatregeln på produkten.</p><p><strong>b)</strong> Multiplicera in 3 och \\(-x\\). Vilka x-termer tar ut varandra?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "kallaBlad": {
       "prov": "Repetition algebra VVS & ventilation – grund",
       "blad": "Multiplikation av flera parenteser",
       "uppgift": 4
-    }
+    },
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1789",
@@ -198437,14 +199059,15 @@ window.BANKMA1 = [
       }
     ],
     "spel": true,
-    "ledtrad": "<p>Utveckla parenteserna först och samla sedan ihop termerna.</p>",
+    "ledtrad": "<p><strong>a)</strong> Kvadreringsregeln ger en \\(x\\)-term. Vad händer med den?</p><p><strong>b)</strong> Multiplicera in \\(-3\\) i båda termerna.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "kallaBlad": {
       "prov": "Repetition algebra VVS & ventilation – grund",
       "blad": "Multiplikation av flera parenteser",
       "uppgift": 11
-    }
+    },
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1796",
@@ -198503,14 +199126,15 @@ window.BANKMA1 = [
       }
     ],
     "spel": true,
-    "ledtrad": "<p>Utveckla parenteserna först och samla sedan ihop termerna.</p>",
+    "ledtrad": "<p><strong>a)</strong> Använd kvadreringsregeln och subtrahera sedan 9.</p><p><strong>b)</strong> Multiplicera in \\(-2\\) i den andra parentesen.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "kallaBlad": {
       "prov": "Repetition algebra VVS & ventilation – grund",
       "blad": "Multiplikation av flera parenteser",
       "uppgift": 12
-    }
+    },
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1797",
@@ -200803,7 +201427,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Du vet att \\(a=b+3\\). Vad är då \\(a-2\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt \\(a\\) med \\(b+3\\)</p><div class=\"facit-matte\">\\[a-2=(b+3)-2\\]</div></li><li><p class=\"facit-rubrik\">\\(3-2=1\\)</p><div class=\"facit-matte\">\\[b+1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b+1\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt \\(a\\) med \\(b+3\\)</p><div class=\"facit-matte\">\\[a-2=(b+3)-2\\]</div></li><li><p class=\"facit-rubrik\">Ta bort parentesen och räkna ihop talen: \\(3-2=1\\)</p><div class=\"facit-matte\">\\[b+1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b+1\\)</p></div>",
     "familj": "Teckna och tolka uttryck",
     "geogebra": false,
     "miniräknare": false,
@@ -200823,7 +201447,8 @@ window.BANKMA1 = [
       "prov": "Repetition algebra VVS & ventilation – C–A",
       "blad": "Blad 1 – Uttryck och förenkling",
       "uppgift": 3
-    }
+    },
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1842",
@@ -200932,7 +201557,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/0/1",
     "t": "<p>\\(n\\) är ett heltal. Vilket eller vilka av uttrycken ger alltid ett udda tal?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(2n\\) är alltid jämnt, så \\(2n+1\\) är alltid udda</p><div class=\"facit-matte\">\\[n=1:\\ 3\\qquad n=2:\\ 5\\]</div></li><li><p class=\"facit-rubrik\">\\(n+1\\), \\(n+2\\) och \\(n-3\\) beror på om \\(n\\) är jämnt eller udda</p><p>Pröva \\(n=1\\) och \\(n=2\\): \\(n+1\\) ger 2 och 3, \\(n+2\\) ger 3 och 4, \\(n-3\\) ger \\(-2\\) och \\(-1\\).</p></li><li><p class=\"facit-rubrik\">\\(2(n+2)\\) är 2 gånger ett heltal</p><p>Det är alltid jämnt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bara \\(2n+1\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(2n\\) är alltid jämnt, så \\(2n+1\\) är alltid udda</p><div class=\"facit-matte\">\\[n=1:\\ 3\\]</div><div class=\"facit-matte\">\\[n=2:\\ 5\\]</div></li><li><p class=\"facit-rubrik\">\\(n+1\\), \\(n+2\\) och \\(n-3\\) beror på om \\(n\\) är jämnt eller udda</p><p>Pröva \\(n=1\\) och \\(n=2\\): \\(n+1\\) ger 2 och 3, \\(n+2\\) ger 3 och 4, \\(n-3\\) ger \\(-2\\) och \\(-1\\).</p></li><li><p class=\"facit-rubrik\">\\(2(n+2)\\) är 2 gånger ett heltal</p><p>Det är alltid jämnt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bara \\(2n+1\\)</p></div>",
     "familj": "Teckna och tolka uttryck",
     "geogebra": false,
     "miniräknare": false,
@@ -200981,7 +201606,8 @@ window.BANKMA1 = [
       "prov": "Repetition algebra VVS & ventilation – C–A",
       "blad": "Blad 1 – Uttryck och förenkling",
       "uppgift": 7
-    }
+    },
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1846",

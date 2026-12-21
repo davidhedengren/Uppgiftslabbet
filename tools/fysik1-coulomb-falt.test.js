@@ -20,7 +20,7 @@ test('Coulomb, laddningsutjämning och fält räknas från givna data',()=>{
  }
 });
 test('Symmetrikortets slutsvar gäller kraftsumman, inte en grannes kraft',()=>{
- const b=q('8.71').spelDelar[1];assert.match(b.s,/0\\,\\mathrm N/);
+ const b=q('8.71').spelDelar[1];assert.match(b.s,/<strong>Svar:<\/strong> (?:\\\()?0(?:\\,\\mathrm)? N/);
  assert.doesNotMatch(b.s,/84/);assert.equal(q('8.71').svarEnhet[1],'N');
  assert.equal(q('8.71').tolerans[1],0);
 });

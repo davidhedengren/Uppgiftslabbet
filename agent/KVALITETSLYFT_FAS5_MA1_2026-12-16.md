@@ -1914,3 +1914,129 @@ Kontroller:
 - Testerna som läser Ma1-banken ger samma resultat som före ändringen.
 
 Nästa: `andelar`.
+
+## `andelar` (78 uppgifter, 2026-12-21)
+
+Byggskript: `tools/bygg-fas5-ma1-andelar-2026-12-21.py`. 59 av 78 uppgifter är ändrade.
+
+- Ett fyrtiotal facit saknade rubriker eller steg: 0.759–0.785, 0.806–0.817, 0.960–0.967, 0.1020–0.1023 och
+  provvarianterna 0.1106–0.1108. Facit visar nu det hela, andelen och omvandlingen till procent i egna steg, och
+  problemlösningen (0.815–0.817, 0.1021) visar ekvationen, hur den löses och en kontroll.
+- 0.762 och 0.964 jämförde andelar på en rad med `\qquad`. 0.776 och 0.1015 hade mallrubriken ”Förläng eller förkorta: …”
+  och säger nu ”Förläng med 5 så att nämnaren blir 100”.
+- Mängdträningen 0.1290–0.1301 (byggd av `tools/ma1-talrutin-2026-11-05.py`) hade samma ledtråd i alla delar av samma
+  slag. Varje del har nu en ledtråd med delens tal, och kontrollsteget heter till exempel ”Kontroll: 12 % av 450 ska vara 54”.
+  Rubrikerna med formeln står kvar.
+- Delade ledtrådar mellan provvarianter (0.1106–0.1108, 0.1112–0.1114), mellan 0.956 och 0.1015, mellan 0.961 och 0.1363c
+  och i 0.1368–0.1372 är utbytta mot egna.
+- Svarsinstruktionerna ”Svara A, B eller lika” (0.762), ”Svara Nora eller Sam” (0.808) och ”Svara ja eller nej” (0.814)
+  står nu i `kgInstruktion`. ”arbetar han” i 0.812 heter ”arbetar restaurangägaren”.
+- Låsta värden behålls: alternativen i 0.782.
+
+Kontroller:
+- `kg-fler.cjs` på de 59 ändrade uppgifterna (106 kort) gav 0 fel.
+- Mobil och dator med lösning gav inga breda rader.
+- Validatorn gav inga nya fynd (51 och 139).
+- Testerna som läser Ma1-banken ger samma resultat som före ändringen.
+
+Nästa: `forhallanden`.
+
+## `forhallanden` (63 uppgifter, 2026-12-21)
+
+Byggskript: `tools/bygg-fas5-ma1-forhallanden-2026-12-21.py`. 46 av 63 uppgifter är ändrade.
+
+- Ett fyrtiotal facit saknade rubriker: 0.765–0.795, 0.819–0.829, 0.970–0.979, 0.1026–0.1032, 0.1225–0.1230 och
+  provvarianterna 0.1142–0.1144, som saknade steg helt. Rubrikerna säger hur många delar förhållandet har, hur stor en
+  del är och hur många delar som söks (”Förhållandet 2:3:7 har 12 delar”, ”B får 3 delar”). Problemlösningen med en
+  förhållandedel \(k\) (0.795, 0.827–0.829, 0.979) har egna steg för ekvationen och en kontroll.
+- Rader med `\qquad` i 0.768, 0.1221 och 0.1224 är delade, så att de får plats på mobilen.
+- Delade ledtrådar mellan 0.766 och 0.822, 0.971 och 0.1026, 0.1029 och 0.1229 och mellan provvarianterna 0.1142–0.1144
+  är utbytta mot egna.
+- Låsta värden behålls: 0.825 visar fortfarande bråket \(\tfrac{15}{31}\), och svaren i 0.1220–0.1230 är oförändrade.
+- Ej ändrat: 0.795 och 0.827 är nästan samma uppgift (flickor : pojkar = 5:4, 6 flickor lämnar). Facit skiljer sig nu
+  åt, men uppgifterna är inte omgjorda eller borttagna. Användaren får avgöra om den ena ska bytas ut.
+
+Kontroller:
+- `kg-fler.cjs` på de 46 ändrade uppgifterna gav 0 fel (46 kort).
+- Mobil och dator med lösning gav inga breda rader.
+- Validatorn gav inga nya fynd (51 och 139).
+- Testerna som läser Ma1-banken ger samma resultat som före ändringen.
+
+Nästa: `proportionalitet_grunder`.
+
+## `proportionalitet_grunder` (92 uppgifter, 2026-12-21)
+
+Byggskript: `tools/bygg-fas5-ma1-proportionalitet-grunder-2026-12-21.py`. 67 av 92 uppgifter är ändrade.
+
+- Ett femtiotal facit saknade rubriker: 0.771–0.805, 0.830–0.841, 0.985–0.994, 0.1036–0.1041, 0.1238 och 0.1253–0.1259.
+  Rubrikerna säger vad som räknas ut med uppgiftens storheter, till exempel ”Kilopris i butik A”, ”Proportionalitets-
+  konstanten ur punkten \((4,12)\)” eller ”1 cm på kartan är 25 000 cm i verkligheten”.
+- Provvarianterna 0.1130–0.1132 (löneökning), 0.1139–0.1141 (literpris) och 0.1154–0.1156 (kranar som fyller) saknade
+  steg och delade ledtråd. De har nu steg och egna ledtrådar. Raden ”Avrunda först i slutsvaret” och det oavrundade
+  värdet i 0.1139 är borta; facit svarar 64,79 kr/l. 8.18 (avgift som delas på tre) fick också steg.
+- Mallrubrikerna ”Räkna först ut värdet för en enhet” (9 gånger), ”Multiplicera med antalet” (5) och den långa
+  enhetsbytesrubriken (4) är utbytta i 0.770, 0.796, 0.835, 0.981, 0.982, 0.989, 0.1035, 0.1037, 0.1231, 0.1232, 0.1236,
+  0.1240 och 0.1241.
+- Rader med `\qquad` i 0.835, 0.1253 och 0.1260 är delade.
+- Låsta värden behålls: texten i 0.987–0.992 (felrapport 2026-10-11, med avrundningen i `kgInstruktion`) och svaren i
+  0.1231–0.1241.
+
+Kontroller:
+- `kg-fler.cjs` på de 67 ändrade uppgifterna gav 0 fel (67 kort).
+- Mobil och dator med lösning gav inga breda rader.
+- Validatorn gav inga nya fynd (51 och 139).
+- Testerna som läser Ma1-banken ger samma resultat som före ändringen.
+
+Kapitel 0 är därmed klart. Nästa: kapitel 1, först `algebraiska_uttryck`.
+
+## `algebraiska_uttryck` (66 uppgifter, 2026-12-21)
+
+Byggskript: `tools/bygg-fas5-ma1-algebraiska-uttryck-2026-12-21.py`. 34 av 66 uppgifter är ändrade.
+
+- Sjutton facit hade bara mallrubriken ”Ersätt variabeln med talet och räkna” och hela beräkningen på en rad (1.01, 1.68,
+  1.140, 1.248–1.252, 1.461, 1.904, 1.906, 1.1032–1.1034, 1.1540, 1.1541 och 1.1550). De har nu steg som visar
+  insättningen med parentes runt negativa tal, potens och multiplikation först och sist summan eller kvoten. Rubrikerna
+  säger vad som händer, till exempel ”Kvadraten gäller bara \(x\), inte 2” eller ”Räkna ut täljaren först”.
+- Facit utan rubriker (1.145, 1.253, 1.257, 1.401, 1.1108, 1.1109, 1.1110, 1.1120 och 1.1121) och utan steg (1.188 och
+  1.199) har nu steglistor. Tändsticksuppgiften 1.1110 och 1.1120 (bryt ut \(ab\)) har en kontroll som eget steg.
+- 1.1841 hade bara \(3-2=1\) som rubrik. Rubriken säger nu vad som görs.
+- Rader med `\qquad` i 1.907 och 1.1845 är delade.
+- Delade ledtrådar i 1.1032–1.1034 och mellan delkorten 1.1661b och 1.1662a, 1.1661c och 1.1662b samt 1.1664b och
+  1.1664c är utbytta mot egna.
+- Svaren är oförändrade, och de låsta svaren i 1.1540–1.1550 (omgång F) står kvar.
+- Ej ändrat: 1.461 (\(2x^2-5x\), \(x=-3\)) och 1.1879 (\(2a^2-5a\), \(a=-3\)) är samma uppgift med olika bokstav.
+  Facit skiljer sig nu åt, men uppgifterna är inte omgjorda. Användaren får avgöra om den ena ska bytas ut.
+
+Kontroller:
+- `kg-fler.cjs` på de 34 ändrade uppgifterna gav 0 fel (43 kort).
+- Mobil och dator med lösning gav inga breda rader.
+- Validatorn gav inga nya fynd (51 och 139).
+- Testerna som läser Ma1-banken ger samma resultat som före ändringen.
+
+Nästa: `multiplicera_uttryck`.
+
+## `multiplicera_uttryck` (108 uppgifter, 2026-12-21)
+
+Byggskript: `tools/bygg-fas5-ma1-multiplicera-uttryck-2026-12-21.py`. 72 av 108 uppgifter är ändrade.
+
+- Ett fyrtiotal facit saknade rubriker eller steg: 1.02, 1.16, 1.18–1.23, 1.79–1.86, 1.147–1.151, 1.154–1.156, 1.196,
+  1.203, 1.418, 1.451, 1.458, 1.460, 1.963 och 1.966. De har nu steglistor som multiplicerar in, samlar termer och
+  jämför koefficienter med två villkor (”x-termerna måste vara lika: \(2k-3=7\)”), och de flesta har en kontroll.
+  Raden ”Kontrollera ditt resonemang: …” i 1.155 och 1.460 är borta.
+- 1.1038–1.1043 hade samma två allmänna meningar som facit, och meningen om minustecken framför en parentes stod även där
+  det inte fanns något. De har nu facit med uttryckets egna produkter och egna ledtrådar.
+- Mallrubrikerna ”Multiplicera in faktorn i varje term i parentesen” (19 gånger), ”Multiplicera varje term i den första
+  parentesen med varje term i den andra” (8), ”Samla variabeltermerna för sig och konstanterna för sig” (9) och ”Skriv
+  kvadraten som en produkt” (3) är utbytta mot rubriker med uppgiftens egna termer, till exempel ”Multiplicera \(-4\)
+  med båda termerna: \((-4)\cdot(-2a)=8a\)” eller ”Samla x-termerna: \(-5x+3x=-2x\)”.
+- Delade ledtrådar i 1.02 och 1.17, 1.20 och 1.20b, delkorten i 1.1653–1.1660, 1.1748 och 1.1788b samt 1.1795 och 1.1796
+  är utbytta mot egna.
+- Svaren är oförändrade.
+
+Kontroller:
+- `kg-fler.cjs` på de 72 ändrade uppgifterna gav 0 fel (108 kort).
+- Mobil och dator med lösning: tre för breda rader i 1.02b, 1.02c och 1.17c är delade. Därefter inga breda rader.
+- Validatorn gav inga nya fynd (51 och 139).
+- Testerna som läser Ma1-banken ger samma resultat som före ändringen.
+
+Nästa: `faktorisering`.

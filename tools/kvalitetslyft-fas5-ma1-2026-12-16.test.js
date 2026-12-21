@@ -1321,3 +1321,90 @@ test('brakrakning: rubriker i alla steg, inga mallrubriker och egna ledtrådar',
   for (const [i, svar] of [['0.949', '\\frac14'], ['0.952', '\\frac14'], ['0.954', '\\frac9{10}']])
     assert.match(id(i).s, new RegExp('facit-svar"><strong>Svar:</strong> [^<]*' + svar.replace(/\\/g, '\\\\').replace(/[{}]/g, '\\$&')), i);
 });
+
+test('andelar: rubriker i alla steg, inga mallrubriker och egna ledtrådar', () => {
+  const omr = bank.filter(q => q.omr === 'andelar');
+  assert.equal(omr.length, 78);
+  const lt = new Map();
+  for (const q of omr) {
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.ok((s.match(/<li>/g) || []).length > 0, q.id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/class="facit-rubrik"/g) || []).length, q.id);
+      assert.doesNotMatch(s, /Förläng eller förkorta: multiplicera|Kontrollera genom att beräkna delen igen|Steg \d:|\\qquad|\bEleven\b|\\\[[^\]]*<(?!\/)/, q.id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(q.id)); }
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+  assert.doesNotMatch(text(id('0.808').t), /Svara/);
+  assert.equal(id('0.808').kgInstruktion, 'Svara Nora eller Sam.');
+  assert.doesNotMatch(text(id('0.814').t), /Svara/);
+  assert.doesNotMatch(id('0.812').t, /\bhan\b/);
+});
+
+test('forhallanden: rubriker i alla steg och egna ledtrådar', () => {
+  const omr = bank.filter(q => q.omr === 'forhallanden');
+  assert.equal(omr.length, 63);
+  const lt = new Map();
+  for (const q of omr) {
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.ok((s.match(/<li>/g) || []).length > 0, q.id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/class="facit-rubrik"/g) || []).length, q.id);
+      assert.doesNotMatch(s, /Steg \d:|\\qquad|\bEleven\b|\\\[[^\]]*<(?!\/)/, q.id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(q.id)); }
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+  assert.match(id('0.825').s, /\\tfrac\{15\}\{31\}/);
+});
+
+test('proportionalitet_grunder: rubriker i alla steg och egna ledtrådar', () => {
+  const omr = bank.filter(q => q.omr === 'proportionalitet_grunder');
+  assert.equal(omr.length, 92);
+  const lt = new Map();
+  for (const q of omr) {
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.ok((s.match(/<li>/g) || []).length > 0, q.id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/class="facit-rubrik"/g) || []).length, q.id);
+      assert.doesNotMatch(s, /Räkna först ut värdet för en enhet|Multiplicera med antalet|Enhetsbyte: 1 km|Avrunda först i slutsvaret|Steg \d:|\\qquad|\bEleven\b|\\\[[^\]]*<(?!\/)/, q.id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(q.id)); }
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+  assert.match(id('0.991').kgInstruktion, /två decimaler/);
+  assert.match(text(id('0.992').t), /tom pool/);
+});
+
+test('algebraiska_uttryck: rubriker i alla steg och egna ledtrådar', () => {
+  const omr = bank.filter(q => q.omr === 'algebraiska_uttryck');
+  assert.equal(omr.length, 66);
+  const lt = new Map();
+  for (const q of omr) {
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.ok((s.match(/<li>/g) || []).length > 0, q.id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/class="facit-rubrik"/g) || []).length, q.id);
+      assert.doesNotMatch(s, /Ersätt variabeln med talet och räkna|facit-rubrik">\\\(3-2=1\\\)|Steg \d:|\\qquad|\bEleven\b|\\\[[^\]]*<(?!\/)/, q.id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(q.id + (d.etikett || ''))); }
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+});
+
+test('multiplicera_uttryck: rubriker i alla steg och egna ledtrådar', () => {
+  const omr = bank.filter(q => q.omr === 'multiplicera_uttryck');
+  assert.equal(omr.length, 108);
+  const lt = new Map();
+  for (const q of omr) {
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.ok((s.match(/<li>/g) || []).length > 0, q.id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/class="facit-rubrik"/g) || []).length, q.id);
+      assert.doesNotMatch(s, /Multiplicera in faktorn i varje term i parentesen|Multiplicera varje term i den första parentesen med varje term i den andra|Samla variabeltermerna för sig och konstanterna för sig|Skriv kvadraten som en produkt|Kontrollera ditt resonemang|Ett minustecken framför en parentes byter tecken på alla termer i den\. Svar|Steg \d:|\\qquad|\bEleven\b|\\\[[^\]]*<(?!\/)/, q.id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(q.id + (d.etikett || ''))); }
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+});
