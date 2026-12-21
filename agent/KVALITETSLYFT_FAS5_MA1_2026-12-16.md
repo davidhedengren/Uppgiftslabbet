@@ -1837,4 +1837,26 @@ Kontroller:
 - Validatorn gav inga nya fynd (51 och 139).
 - Testerna som läser Ma1-banken ger samma resultat som före ändringen.
 
-Nästa: `brakform`.
+## `brakform` (54 uppgifter, 2026-12-21)
+
+Byggskript: `tools/bygg-fas5-ma1-brakform-2026-12-21.py`. 40 av 54 uppgifter är ändrade.
+
+- Ett tjugotal facit saknade rubriker. Det gällde bland annat 0.81, 0.84, 0.93, 0.126, 0.129, 0.145–0.148, 0.155, 0.591,
+  0.950–0.955, 0.1043, 0.1210 och provvarianterna 0.1133–0.1135. I 0.155 och 0.591 stod formler i egna punkter utan text,
+  och 0.129 började med ”Steg 1:”. 0.129 visar nu också varför \(\frac{17}{20}\) valdes och jämför med gemensam nämnare.
+- Mallrubrikerna ”Förläng eller förkorta: multiplicera eller dividera täljare och nämnare med samma tal” och ”Skriv
+  decimaltalet som tiondelar, hundradelar eller tusendelar och förkorta” är ersatta med vad som görs med uppgiftens tal.
+- 0.1134 och 0.1135 hade olikheter med ett rått ”<” som visades trasigt. 0.1135 visar nu varför man förlänger till 48.
+- Raderna med `\qquad` i 0.1205 och mängdträningen 0.1373–0.1376 är delade, och rubrikerna säger vilka tal som divideras.
+- 0.591: ”Eleven använder” i bedömningsraden heter nu ”Lösningen använder”.
+- Låsta värden behålls: alternativen i 0.06, 0.306 och 0.941 och svaren i 0.1200–0.1213.
+- Ej ändrat: ”Svara med ett bråk (i enklaste form)” står kvar i några uppgifter på nivå 1, eftersom bråkformen är det som
+  tränas. ”Svara i bråkform” i 0.951 och 0.955 står också kvar, eftersom ett decimalsvar inte vore exakt.
+
+Kontroller:
+- `kg-fler.cjs` på alla 54 uppgifter (63 kort) gav 0 fel.
+- Mobil och dator med lösning gav inga breda rader.
+- Validatorn gav inga nya fynd (51 och 139).
+- Testerna som läser Ma1-banken ger samma resultat som före ändringen.
+
+Nästa: `brakrakning`.
