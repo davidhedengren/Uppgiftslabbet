@@ -188,3 +188,20 @@ test('bestamma_linjara_funktioner (1.1497–1.1528): inga ⇒-kedjor, specifika 
   assert.equal(id('1.1526').rättSvar, 3.5);
   assert.equal(id('1.1528').rättSvar, 'y=0.5x+4');
 });
+
+test('linjara_ekvationssystem (1.25–1.351): rubriker, hela lösningar och egna ledtrådar', () => {
+  const ids = ['1.25', '1.29', '1.30', '1.59', '1.79', '1.92', '1.108', '1.127', '1.140', '1.198', '1.257', '1.258',
+    '1.259', '1.260', '1.279', '1.281', '1.282', '1.283', '1.284', '1.306', '1.335', '1.351'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'linjara_ekvationssystem', x);
+    granskat(q);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.doesNotMatch(q.s, /\\iff|Eliminera en variabel och lös sedan|eleven har rätt/, x);
+    assert.doesNotMatch(q.ledtrad, /Försök få bort en av variablerna|Välj en metod som gör att en obekant/, x);
+  }
+  for (const x of ['1.281', '1.282', '1.283', '1.284']) assert.match(id(x).s, /Kontroll i/, x);
+  assert.deepEqual(id('1.306').rättSvar, ['28', '45', '7']);
+  assert.deepEqual(id('1.351').rättSvar, [25 / 3, 12.5]);
+  assert.deepEqual(id('1.284').rättSvar, [3, 5]);
+});

@@ -227,4 +227,28 @@ Kontroller:
 Området `bestamma_linjara_funktioner` (83 uppgifter, 80 ändrade) är klart, och därmed hela kortet Räta linjen
 (`rata_linjens_ekvation`, `linjara_representationer` och `bestamma_linjara_funktioner`: 281 uppgifter, 271 ändrade).
 
-Nästa: `linjara_ekvationssystem` (84 uppgifter), första området med ekvationssystem.
+Nästa: `linjara_ekvationssystem` (84 uppgifter), första området med ekvationssystem, se nedan.
+
+## `linjara_ekvationssystem`, första delen: 1.25–1.351
+
+Byggskript: `tools/bygg-fas5-ma2-linjara-ekvationssystem-a-2026-12-21.py`. Alla 22 uppgifter är ändrade, och svaren
+är desamma.
+
+- Facit saknade rubriker och hade ⇒- och ⟺-kedjor, hakparenteser med punkt efter och tomma meningar. Nu har varje
+  steg en rubrik som säger metoden och vad som görs, till exempel ”Additionsmetoden: subtrahera den andra ekvationen
+  från den första” (1.282).
+- 1.281–1.284 hade bara ”Eliminera en variabel och lös sedan den återstående ekvationen. Lösningen blir …”. Nu visar
+  de hela lösningen med kontroll i den andra ekvationen.
+- Sex uppgifter hade två mallar till ledtrådar (”Försök få bort en av variablerna …” och ”Välj en metod som gör att
+  en obekant kan elimineras.”). De har nu egna ledtrådar. Ledtråden i 1.258 (”Låt (v+e=26).”) är omskriven.
+- 1.198 säger ”Ja, Maja har rätt.” i stället för ”eleven”.
+- 1.257 visar alla tre fallen (\(a=1\), \(a=-1\) och övriga \(a\)) som egna steg.
+- 1.306 och 1.351 har facit uppdelat i a), b) och c). En rad i 1.306 var bredare än mobilskärmen och är delad.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (22 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `linjara_ekvationssystem`, andra delen (1.696–1.950).
