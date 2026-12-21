@@ -40,4 +40,45 @@ Kontroller:
 - Validatorn gav inga nya fynd.
 - Hela Ma2-sviten går igenom med samma fyra kända fel. Det nya testblocket fallerar på den gamla versionen.
 
-Nästa: `rata_linjens_ekvation`, andra delen (1.708–1.1162).
+Nästa: `rata_linjens_ekvation`, andra delen (1.708–1.1162), se nedan.
+
+## `rata_linjens_ekvation`, andra delen: 1.708–1.713, 1.1076–1.1089 och 1.1153–1.1162
+
+Byggskript: `tools/bygg-fas5-ma2-rata-linjens-ekvation-b-2026-12-21.py`. Alla 30 uppgifter är ändrade, och svaren är
+desamma.
+
+- 1.708–1.713 hade facit i löpande text. Nu är de steglistor med formeln i rubriken, till exempel
+  ”Vinkelräta linjer: \(k_1\cdot k_2=-1\)” i 1.708. 1.709 prövar också de felaktiga punkterna.
+- Elva facit hade ⇒-kedjor; nu en rad per steg.
+- Mallrubrikerna ”Lös ut x”, ”Lös ut a” och ”Lös ut \(k\)” säger nu vad som görs, till exempel ”Subtrahera 3 och
+  dela med 2” (1.1089).
+- 1.1076, 1.1086 och 1.1088 saknade rubriker.
+- Ledtrådarna har formlerna skrivna som matematik: ”Sätt \(y=0\).” i stället för ”Sätt y = 0.”.
+
+## `rata_linjens_ekvation`, tredje delen: 1.1369–1.1432
+
+Byggskript: `tools/bygg-fas5-ma2-rata-linjens-ekvation-c-2026-12-21.py`. 62 av 64 uppgifter är ändrade; 1.1371 och
+1.1390 var redan bra. Serien hade redan rubriker, kontroller och flerval med kommentarer, så ändringarna är riktade:
+
+- ⇒-kedjor och rader med flera likheter (`\qquad`, `\quad\text{och}\quad`, kommatecken) är delade i en rad per
+  steg. Fem av raderna var bredare än mobilskärmen (1.1392, 1.1397, 1.1420, 1.1425 och pq-raden i 1.1432).
+- Tolv mallrubriker (”Räkna”, ”Lös ut \(x\)”, ”Lös ut”) och sju rubriker som bara hette ”Kontroll” säger nu vad som
+  görs eller kontrolleras, till exempel ”Kontroll: intäkter och kostnader är båda 3600 kr” (1.1425).
+- 48 ledtrådar hade formler som vanlig text (”Skriv y = −2x + m …”). De är nu matematik. Ledtråden i 1.1399
+  pekar ut vilka två linjer som ska skäras först.
+- pq-stegen i 1.1399, 1.1400, 1.1430 och 1.1432 visar normalformen eller \(p\) och \(q\) före insättningen
+  (Ma2-undantaget i `agent/FACITMALL.md`, avsnitt 4: pq-formeln räcker, och ingen graf krävs).
+
+Följdrättning i första delen: `facitgranskning-2026-10-25.test.js` underkänner en ensam rubrik ”Kontroll”. Del B
+fick specifika kontrollrubriker, och de tre i 1.90, 1.317 och 1.349 (del A, redan levererade) rättades på samma
+sätt; byggskript a har samma text.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (95 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma fyra kända fel. De nya testblocken fallerar på den gamla versionen.
+
+Området `rata_linjens_ekvation` (114 uppgifter, 112 ändrade) är klart.
+
+Nästa: `linjara_representationer` (84 uppgifter), andra området i kortet Räta linjen.

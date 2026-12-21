@@ -49,3 +49,38 @@ test('rata_linjens_ekvation (1.10–1.349): rubriker, egna ledtrådar och delfac
   assert.equal(id('1.17').rättSvar, '1/2');
   assert.ok(Math.abs(id('1.349').rättSvar + 2 / 3) < 1e-12);
 });
+
+test('rata_linjens_ekvation (1.708–1.1162): steglista i 1.708–1.713, inga ⇒-kedjor och ledtrådar med formler', () => {
+  const ids = ['1.708', '1.709', '1.710', '1.711', '1.712', '1.713'];
+  for (let n = 1076; n <= 1089; n++) ids.push(`1.${n}`);
+  for (let n = 1153; n <= 1162; n++) ids.push(`1.${n}`);
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'rata_linjens_ekvation', x);
+    granskat(q);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.doesNotMatch(q.s, /facit-rubrik">Lös ut [xa]</, x);
+    assert.doesNotMatch(q.ledtrad, /[xy] = /, x);
+  }
+  assert.equal(id('1.708').rättSvar, -0.5);
+  assert.deepEqual(id('1.1153').rättSvar, [3, 4]);
+  assert.equal(id('1.1160').rättSvar, 12);
+});
+
+test('rata_linjens_ekvation (1.1369–1.1432): en formelrad per steg, rubriker för uppgiften och ledtrådar med formler', () => {
+  const GENERISK = /^(Räkna|Lös ut.{0,12}|Kontroll|Beräkna|Förenkla|Lös ekvationen)$/;
+  for (let n = 1369; n <= 1432; n++) {
+    const q = id(`1.${n}`);
+    assert.equal(q.omr, 'rata_linjens_ekvation', q.id);
+    granskat(q);
+    for (const m of q.s.matchAll(/facit-rubrik">([\s\S]*?)<\/p>/g)) assert.doesNotMatch(m[1].trim(), GENERISK, q.id);
+    assert.doesNotMatch(q.ledtrad.replace(/\\\(.*?\\\)/g, ''), /\b[xy] = |\b[xy] [+−]/, q.id);
+  }
+  // Ma2-undantaget i FACITMALL: pq-formeln med normalform, p och q.
+  for (const x of ['1.1399', '1.1400', '1.1430', '1.1432']) assert.match(id(x).s, /\\\(p=[^)]*\\\) och \\\(q=/, x);
+  // De redan levererade 1.90, 1.317 och 1.349 har inte heller en ensam rubrik ”Kontroll”.
+  for (const x of ['1.90', '1.317', '1.349']) assert.doesNotMatch(id(x).s, /facit-rubrik">Kontroll<\/p>/, x);
+  assert.deepEqual(id('1.1430').rättSvar, [-2, 3]);
+  assert.deepEqual(id('1.1432').rättSvar, [-1, -0.25]);
+  assert.equal(id('1.1397').rättSvar, 132);
+});

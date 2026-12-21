@@ -205,7 +205,7 @@ def u_1_316(g):
 def u_1_317(g):
     return en(
         [li(VINK, p(r'Den givna linjen har \(k_1=0{,}5\).'), mt(r'0{,}5\cdot k=-1'), mt(r'k=\dfrac{-1}{0{,}5}=-2')),
-         li('Kontroll', mt(r'0{,}5\cdot(-2)=-1'))],
+         li('Kontroll: produkten av riktningskoefficienterna är −1', mt(r'0{,}5\cdot(-2)=-1'))],
         r'\(k=-2\)', ledtrad=r'Vilket samband gäller mellan \(k\)-värdena för två vinkelräta linjer?')
 
 
@@ -269,7 +269,7 @@ def u_1_90(g):
             p(r'Om \(k=1\) ger \(m+m=0\) att \(m=0\). Då är \(f(x)=x\) och \(f(2)=2\), inte 7.'),
             p(r'Med \(k=-1\) är \(km+m=-m+m=0\) för alla \(m\).')),
          li(r'Bestäm \(m\) med \(f(2)=7\)', mt(r'-2+m=7'), mt(r'm=9')),
-         li('Kontroll', mt(r'f(f(x))=-(-x+9)+9=x'))],
+         li(r'Kontroll: \(f(f(x))\) blir \(x\)', mt(r'f(f(x))=-(-x+9)+9=x'))],
         r'\(f(x)=-x+9\)',
         ledtrad=r'Sätt \(f(x)=kx+m\) och beräkna \(f(f(x))\). Jämför sedan med uttrycket \(x\).')
 
@@ -282,7 +282,7 @@ def u_1_349(g):
          li(r'Triangelns area: \(A=\dfrac{b\cdot h}{2}\)', p(r'Kateterna är 6 och \(-\dfrac6k\).'),
             mt(r'\dfrac{6\cdot\left(-\dfrac6k\right)}{2}=27'), mt(r'-\dfrac{18}{k}=27'),
             mt(r'k=-\dfrac{18}{27}=-\dfrac23')),
-         li('Kontroll', p(r'Med \(k=-\frac23\) skär linjen \(x\)-axeln i \(x=9\), och arean blir '
+         li(r'Kontroll: triangelns area med \(k=-\frac23\)', p(r'Med \(k=-\frac23\) skär linjen \(x\)-axeln i \(x=9\), och arean blir '
                           r'\(\dfrac{6\cdot9}{2}=27\).'))],
         r'\(k=-\frac23\)', t=gt(g['t']))
 
