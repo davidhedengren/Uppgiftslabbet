@@ -1690,3 +1690,20 @@ test('representationer (2.660–2.752): rubriker och ledtrådar för just uppgif
   for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
   assert.match(bank.find(q => q.id === '2.719').s, /\\\(\(0,\\ 1\)\\\)/);
 });
+
+test('representationer (2.765–2.822): egna rubriker i ritningsuppgifterna och inga pronomen', () => {
+  const omr = bank.filter(q => q.omr === 'representationer' && q.id.startsWith('2.') && Number(q.id.split('.')[1]) >= 765);
+  assert.equal(omr.length, 58);
+  assert.equal(bank.filter(q => q.omr === 'representationer').length, 187);
+  const lt = new Map();
+  for (const q of omr) {
+    assert.doesNotMatch(JSON.stringify(q), /\b(han|hon|Han|Hon|hans|hennes|[Ee]leven|[Ee]levens|[Ee]n elev)\b/, q.id);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.doesNotMatch(s, /facit-rubrik">(Varje kolumn i tabellen är en punkt|Pricka in punkterna: först i sidled|Punkterna ligger på en rät linje, så dra|Kontrollera de andra formlerna|Pröva med talparen i tabellen|Läs av två punkter på grafen|Lös ekvationen|Kontrollera talparen)/, q.id);
+      assert.doesNotMatch(s, /\\qquad|\\quad\\Rightarrow|\\ \\Rightarrow\\ /, q.id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(q.id + (d.etikett || ''))); }
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+});

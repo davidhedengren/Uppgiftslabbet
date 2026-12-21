@@ -2471,3 +2471,30 @@ Kontroller:
 - Testerna som läser Ma1-banken ger samma resultat som före ändringen.
 
 Nästa: `representationer`, tredje delen (2.765–2.822).
+
+## `representationer`, tredje delen: 2.765–2.822 (58 uppgifter, 2026-12-21)
+
+Skript: `tools/bygg-fas5-ma1-representationer-c-2026-12-21.py`. 27 av 58 uppgifter ändrade; området har 187 uppgifter
+och är klart.
+
+- Ritningsuppgifterna 2.797–2.804 hade tre likadana rubriker (”Varje kolumn i tabellen är en punkt”, ”Pricka in
+  punkterna …”, ”Punkterna ligger på en rät linje …”). De beskriver nu just den tabellen, till exempel ”Fem punkter,
+  en för varje timme”, ”Pricka in \((1,\ 6)\) och \((4,\ 0)\)” och ”Linjen sjunker 2 liter per timme”.
+- ”Pröva med talparen i tabellen”, ”Kontrollera de andra formlerna”, ”Läs av två punkter på grafen”, ”Lös
+  ekvationen” och ”Kontrollera talparen” i 2.784–2.789, 2.792 och 2.807 säger nu vad som prövas, till exempel ”De
+  andra formlerna ger fel värde redan för \(x=0\)” och ”Grafen skär axlarna i \((0,\ 4)\) och \((2,\ 0)\)”.
+- 2.777 b hade samma rubrik som a; den är nu en kontroll med siffror.
+- Rader med `\qquad` och `\ \Rightarrow\ ` i 2.767, 2.770, 2.771 och 2.792 är delade i en rad per steg, så att de får
+  plats på mobil.
+- Pronomen och ”en elev” är utbytta mot namn eller omskrivna: 2.782 (Leon, texten och ledtråden skrivna om), 2.796
+  (Mia, ny ledtråd i a), 2.804 (Nora), 2.811 (Saga), 2.813 (Max), 2.815 (Nora, ny ledtråd om när två funktioner ger
+  samma \(y\)), 2.817 (Amir, texten skriven om) och 2.821 (Lin).
+- Orörda: 31 uppgifter som redan hade egna rubriker och ledtrådar. Svaren är oförändrade.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel på de 27 ändrade uppgifterna (32 kort).
+- Lösningarna visades på mobil och dator, och inga rader var för breda. 2.770 och 2.803 är granskade i mobilbild.
+- Validatorn gav inga nya fynd (51 och 139). Låst test `ma1-rita-graf-fran-tabell` går igenom.
+- Testerna som läser Ma1-banken ger samma resultat som före ändringen.
+
+Nästa: `definitionsmangd_vardemangd`.
