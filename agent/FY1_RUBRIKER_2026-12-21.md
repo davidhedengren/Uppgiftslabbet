@@ -31,6 +31,9 @@ rubrik som säger vad som görs, med formeln i rubriken. Facit skrivs om för ha
 | Tryck (`tryck`) | 97 | 2026-12-21 |
 | Vätsketryck (`vatsketryck`) | 104 | 2026-12-21 |
 | Arkimedes princip (`arkimedes`) | 128 | 2026-12-21 |
+| Värme (`varme`) | 126 | 2026-12-21 |
+| Fasändring (`fasandring`) | 100 | 2026-12-21 |
+| Gaslagarna (`gaslagen`) | 166 | 2026-12-21 |
 
 ## Rättningar på vägen
 
@@ -69,3 +72,10 @@ rubrik som säger vad som görs, med formeln i rubriken. Facit skrivs om för ha
 - 4.135, 4.141, 4.408 och 4.421 har fått jämviktsvillkoren i rubriken.
 - Åtta figurer visade index med understreck (”F_luft”). Nu är de nedsänkta: 4.56, 4.87, 4.414, 4.416, 4.418 och 4.422–4.424.
   Lyftkraften heter \(F_L\) även i 4.418 och 4.423.
+- Värme och fasändring: energi skrivs \(E=cm\Delta T\), \(E=l_s m\) och \(E=l_å m\) i alla nya facit. Ledtrådarna i 7.55 (”massvägt
+  medelvärde”) och 7.133 (avslöjade 66,8 kJ) är utbytta.
+- Gaslagarna: ledtrådarna i 6.513–6.548 var bara en formel och är nu frågor. Mellanled som aldrig räknades ut står med,
+  och svaren är avrundade. Förklaringar som stod efter svaret (6.38, 6.201, 6.203, 6.362) ligger i lösningen.
+- Frågetexter: 6.540 och 6.546 c frågar efter massan, inte vad något väger. 6.86 anger när däckets luft är 5,0 °C, 6.124 vart
+  luften leds och 7.159 b frågar efter tiden till kokpunkten.
+- Avrundningstesterna för värme, fasändring, gaslagarna och temperatur använder `tools/svarstal.js`.

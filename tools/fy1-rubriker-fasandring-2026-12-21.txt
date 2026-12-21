@@ -1,0 +1,1279 @@
+## 7.5
+? Vad används energin till så länge det finns is kvar?
+# Energin går åt till smältningen
+Temperaturen är cirka 0 °C så länge det finns både is och vatten. Först när all is har smält ökar temperaturen.
+= Temperaturen är cirka 0 °C hela tiden.
+
+## 7.85
+? Isen är redan vid smältpunkten. Vad ska energin göra?
+# Smältning: \(E=l_s m\)
+$ E=334\cdot0,100=33,4~kJ
+= 33,4 kJ.
+
+## 7.86
+? Hur mycket energi kräver ett kilogram is?
+# Smältning: \(E=l_s m\), lös ut \(m\)
+$ m=\frac{E}{l_s}=\frac{50,1}{334}=0,150~kg
+= 0,150 kg.
+
+## 7.6
+? Vattnet ska först värmas och sedan förångas. Vilket samband hör till varje del?
+?a Hur mycket ökar temperaturen?
+?b Temperaturen ändras inte när vattnet förångas.
+a)
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+Temperaturen ökar med 100 − 18 = 82 K.
+$ E=4,18\cdot1,8\cdot82\approx617~kJ
+= 617 kJ.
+b)
+# Förångning: \(E=l_å m\)
+$ E=2260\cdot1,8=4068~kJ
+= 4,07 MJ.
+
+## 7.87
+? Vattnet är redan vid fryspunkten. Avges eller tas energi upp när det fryser?
+# Frysning avger lika mycket energi som smältning tar upp: \(E=l_s m\)
+$ E=334\cdot0,420\approx140~kJ
+= 140 kJ.
+
+## 7.7
+? Vad händer med isen där grafen är vågrät?
+a)
+# Läs av var temperaturen når 0 °C
+Grafen blir vågrät vid cirka 21 kJ.
+= Cirka 21 kJ.
+b)
+# Läs av den vågräta delen
+Den börjar vid cirka 21 kJ och slutar vid cirka 188 kJ.
+$ 188-21=167~kJ
+= Cirka 167 kJ.
+c)
+# Smältning: \(E=l_s m\), lös ut \(l_s\)
+$ l_s=\frac{E}{m}=\frac{167}{0,500}=334~kJ/kg
+d)
+# Energin går åt till smältningen
+Temperaturen ändras inte medan isen smälter. Den ökar igen när all is har smält.
+
+## 7.88
+? Vattnet är redan vid kokpunkten. Vad ska energin göra?
+# Förångning: \(E=l_å m\)
+$ E=2260\cdot0,075=169,5~kJ
+= 170 kJ.
+
+## 7.14
+? Isen ska först smälta. Vad händer sedan med smältvattnet?
+# Smältning: \(E=l_s m\)
+$ E_1=334\cdot0,250=83,5~kJ
+# Värm smältvattnet: \(E=cm\Delta T\)
+$ E_2=4,18\cdot0,250\cdot20=20,9~kJ
+# Lägg ihop
+$ E=83,5+20,9=104,4~kJ
+= 104 kJ.
+
+## 7.89
+? Avges eller tas energi upp när ånga blir vatten?
+# Kondensation avger lika mycket energi som förångning tar upp: \(E=l_å m\)
+$ E=2260\cdot0,120\approx271~kJ
+= 271 kJ.
+
+## 7.90
+? Ångbildningsvärmet är energin som behövs för varje kilogram.
+# Förångning: \(E=l_å m\), lös ut \(l_å\)
+Energin är 4,0 MJ = 4 000 kJ.
+$ l_å=\frac{E}{m}=\frac{4000}{5,0}=800~kJ/kg
+= 800 kJ/kg.
+
+## 7.15
+? Isen går igenom fyra steg innan den har blivit ånga. Vilka?
+# Värm isen: \(E=cm\Delta T\)
+$ E_1=2,10\cdot0,80\cdot10=16,8~kJ
+# Smältning: \(E=l_s m\)
+$ E_2=334\cdot0,80=267,2~kJ
+# Värm vattnet: \(E=cm\Delta T\)
+$ E_3=4,18\cdot0,80\cdot100=334,4~kJ
+# Förångning: \(E=l_å m\)
+$ E_4=2260\cdot0,80=1808~kJ
+# Lägg ihop
+$ E=16,8+267,2+334,4+1808\approx2426~kJ
+= 2,43 MJ.
+
+## 7.91
+? Var i vätskan bildas gasen?
+# Avdunstning
+Vätskan blir gas vid ytan. Det kan ske vid alla temperaturer under kokpunkten.
+# Kokning
+Vid kokpunkten bildas ångbubblor också inne i vätskan.
+
+## 7.92
+? Hur mycket energi kräver ett kilogram is?
+# Smältning: \(E=l_s m\), lös ut \(m\)
+$ m=\frac{E}{l_s}=\frac{42,62}{334}\approx0,128~kg
+= 0,128 kg.
+
+## 7.16
+? Isen värms först och smälter sedan. Hur mycket energi kräver varje steg?
+?a Hur många grader ska isen värmas innan den börjar smälta?
+?b Temperaturen ändras inte när isen smälter.
+?c Hur mycket energi behövs sammanlagt?
+a)
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+Isen värms 6,0 K till 0 °C.
+$ E=2,10\cdot0,080\cdot6,0\approx1,01~kJ
+= 1,01 kJ.
+b)
+# Smältning: \(E=l_s m\)
+$ E=334\cdot0,080\approx26,7~kJ
+= 26,7 kJ.
+c)
+# Sammanlagd energi
+Uppvärmningen kräver 1,01 kJ och smältningen 26,72 kJ.
+$ E=1,01+26,72=27,73~kJ
+# Effekt: \(P=\dfrac{E}{t}\), lös ut \(t\)
+$ t=\frac{27 730}{150}\approx185~s
+$ \frac{185}{60}\approx3,08~min
+= 3,08 min.
+
+## 7.93
+? Går energin till att höja temperaturen eller till att smälta isen?
+# Vattnet: energin höjer temperaturen
+Vattnet är redan flytande, så det blir varmare.
+# Isen: energin går till smältningen
+Temperaturen är cirka 0 °C tills all is har smält.
+
+## 7.21
+? Vattnet går igenom tre steg innan isen är −18 °C. Vilka?
+# Vattnet svalnar till 0 °C: \(E=cm\Delta T\)
+$ E_1=4,18\cdot1,00\cdot20=83,6~kJ
+# Vattnet fryser: \(E=l_s m\)
+$ E_2=334\cdot1,00=334~kJ
+# Isen svalnar till −18 °C: \(E=cm\Delta T\)
+$ E_3=2,10\cdot1,00\cdot18=37,8~kJ
+# Lägg ihop
+$ E=83,6+334+37,8=455,4~kJ
+= 455 kJ.
+
+## 7.94
+? Smältning är motsatsen till frysning. Vad betyder det för energin?
+# Smältning och frysning: \(E=l_s m\) i båda fallen
+Samma massa smälter som tidigare frös. Isen tar därför upp lika mycket energi som vattnet avgav.
+= 83,5 kJ.
+
+## 7.22
+? Ångan avger energi när den blir vatten. Vart tar den energin vägen?
+?a Hur många kilogram är 5,0 g?
+?b Drycken tar upp all energi som ångan avger.
+a)
+# Kondensation avger energi: \(E=l_å m\)
+Massan är 5,0 g = 0,0050 kg.
+$ E=2260\cdot0,0050=11,3~kJ
+= 11,3 kJ.
+b)
+# Energi vid temperaturändring: \(E=cm\Delta T\), lös ut \(\Delta T\)
+Drycken tar upp 11,3 kJ.
+$ \Delta T=\frac{E}{cm}=\frac{11,3}{4,18\cdot0,200}\approx13,5~K
+= 13,5 K.
+
+## 7.95
+? Aluminiumet är redan vid smältpunkten. Vad ska energin göra?
+# Smältning: \(E=l_s m\)
+$ E=397\cdot0,180\approx71,5~kJ
+= 71,5 kJ.
+
+## 7.96
+? Hur mycket energi kräver ett kilogram vatten vid kokpunkten?
+# Förångning: \(E=l_å m\), lös ut \(m\)
+$ m=\frac{E}{l_å}=\frac{271,2}{2260}=0,120~kg
+= 0,120 kg.
+
+## 7.23
+? Hur stor massa har iskuben?
+# Kubens volym: \(V=s^3\)
+$ V=3,0^3=27~cm^3
+# Densitet: \(m=\rho V\)
+$ m=0,917\cdot27\approx24,76~g
+Det är 0,02476 kg.
+# Värm isen: \(E=cm\Delta T\)
+$ E_1=2,10\cdot0,02476\cdot15\approx0,78~kJ
+# Smältning: \(E=l_s m\)
+$ E_2=334\cdot0,02476\approx8,27~kJ
+# Lägg ihop
+$ E=0,78+8,27=9,05~kJ
+= 9,05 kJ.
+
+## 7.97
+? Etanolen är redan vid kokpunkten. Vad ska energin göra?
+# Förångning: \(E=l_å m\)
+$ E=840\cdot0,060=50,4~kJ
+= 50,4 kJ.
+
+## 7.98
+? Hur mycket energi kräver ett kilogram torris?
+# Sublimering: \(E=lm\)
+$ E=571\cdot0,200\approx114~kJ
+= 114 kJ.
+
+## 7.24
+? Isen tar upp energi i två steg. Vad händer med smältvattnet?
+# Drycken avger: \(E=cm\Delta T\)
+Temperaturen sjunker med 25 − 5 = 20 K.
+$ E=4,18\cdot0,250\cdot20=20,9~kJ
+# Isen tar upp: \(E=l_s m+cm\Delta T\)
+Isen smälter, och smältvattnet värms från 0 °C till 5 °C.
+$ E=334m+4,18\cdot m\cdot5=354,9m
+# Värmebalans: \(E_\text{avgiven}=E_\text{upptagen}\), lös ut \(m\)
+$ m=\frac{20,9}{354,9}\approx0,0589~kg
+= 0,059 kg, alltså 59 g.
+
+## 7.99
+? Isen går igenom tre steg innan vattnet är 30 °C. Vilka?
+# Värm isen: \(E=cm\Delta T\)
+$ E_1=2,10\cdot0,230\cdot14\approx6,76~kJ
+# Smältning: \(E=l_s m\)
+$ E_2=334\cdot0,230=76,82~kJ
+# Värm smältvattnet: \(E=cm\Delta T\)
+$ E_3=4,18\cdot0,230\cdot30\approx28,84~kJ
+# Lägg ihop
+$ E=6,76+76,82+28,84\approx112~kJ
+= 112 kJ.
+
+## 7.25
+? Blocket värms först och smälter sedan. Vilket samband hör till varje del?
+?a Hur mycket ökar temperaturen?
+?b Temperaturen ändras inte när blocket smälter.
+?c Vilka två energier ska läggas ihop?
+a)
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+Temperaturen ökar med 660 − 20 = 640 K.
+$ E=0,900\cdot2,0\cdot640=1152~kJ
+= 1,15 MJ.
+b)
+# Smältning: \(E=l_s m\)
+$ E=397\cdot2,0=794~kJ
+= 0,794 MJ.
+c)
+# Lägg ihop
+Uppvärmningen kräver 1,152 MJ och smältningen 0,794 MJ.
+$ E=1,152+0,794\approx1,95~MJ
+= 1,95 MJ.
+
+## 7.100
+? Hur mycket energi behövs för att smälta all is?
+# Smältning av all is: \(E=l_s m\)
+$ E=334\cdot0,400=133,6~kJ
+# Andelen som smälter
+Andelen av energin är lika stor som andelen av isen.
+$ \frac{100}{133,6}\approx0,749
+= 74,9 %.
+
+## 7.26
+? Silvret värms först och smälter sedan. Vilket samband hör till varje del?
+?a Hur mycket ökar temperaturen? Skriv massan i kilogram.
+?b Hur mycket energi behövs för själva smältningen?
+a)
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+Massan är 0,080 kg. Temperaturen ökar med 962 − 20 = 942 K.
+$ E=0,235\cdot0,080\cdot942\approx17,7~kJ
+= 17,7 kJ.
+b)
+# Smältning: \(E=l_s m\)
+$ E=105\cdot0,080=8,4~kJ
+# Lägg ihop
+Uppvärmningen kräver 17,7 kJ.
+$ 17,7+8,4=26,1~kJ
+= 26,1 kJ.
+
+## 7.101
+? Hur stor del av energin gick till smältningen och till att värma smältvattnet?
+# Smältning: \(E=l_s m\)
+$ E_1=334\cdot0,200=66,8~kJ
+# Värm smältvattnet: \(E=cm\Delta T\)
+$ E_2=4,18\cdot0,200\cdot20=16,72~kJ
+# Resten värmde isen till 0 °C
+$ E_3=87,72-66,8-16,72=4,2~kJ
+# Energi vid temperaturändring: \(E=cm\Delta T\), lös ut \(\Delta T\)
+$ \Delta T=\frac{4,2}{2,10\cdot0,200}=10~K
+Isen värmdes 10 K till 0 °C.
+= −10 °C.
+
+## 7.102
+? Vattnet värms först och förångas sedan. Vilket samband hör till varje del?
+?a Hur mycket ökar temperaturen?
+?b Hur mycket energi kräver förångningen?
+a)
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+Temperaturen ökar med 100 − 20 = 80 K.
+$ E=4,18\cdot0,100\cdot80\approx33,4~kJ
+= 33,4 kJ.
+b)
+# Förångning: \(E=l_å m\)
+$ E=2260\cdot0,100=226~kJ
+# Jämför energierna
+Uppvärmningen kräver 33,44 kJ.
+$ \frac{226}{33,44}\approx6,76
+= 6,76 gånger.
+
+## 7.29
+? Hur mycket energi kan vattnet avge innan det har svalnat till 0 °C?
+a)
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+Isen värms 8,0 K till 0 °C.
+$ E=2,10\cdot0,40\cdot8,0=6,72~kJ
+b)
+# Vattnet kan avge: \(E=cm\Delta T\)
+Vattnet kan svalna från 25 °C till 0 °C.
+$ E=4,18\cdot1,0\cdot25=104,5~kJ
+# Isen behöver: \(E=cm\Delta T+l_s m\)
+$ E=6,72+334\cdot0,40\approx140,3~kJ
+Isen behöver mer energi än vattnet kan avge.
+= Nej. Isen behöver cirka 140 kJ, men vattnet kan bara avge 104,5 kJ.
+c)
+# Energi som blir kvar till smältningen
+$ 104,5-6,72=97,78~kJ
+# Smältning: \(E=l_s m\), lös ut \(m\)
+$ m=\frac{97,78}{334}\approx0,293~kg
+# Is som är kvar
+$ 0,40-0,293=0,107~kg
+Is och vatten finns kvar tillsammans, så temperaturen är 0 °C.
+= Temperaturen blir 0 °C och cirka 0,107 kg is är kvar.
+
+## 7.103
+? Hur mycket energi får ämnet på 4,0 minuter?
+# Tillförd energi: \(E=Pt\)
+Tiden är 4,0 · 60 = 240 s.
+$ E=500\cdot240=120 000~J
+# Smältning: \(E=l_s m\), lös ut \(l_s\)
+Energin är 120 kJ.
+$ l_s=\frac{E}{m}=\frac{120}{0,300}=400~kJ/kg
+= 400 kJ/kg.
+
+## 7.104
+? Hur mycket vatten blir ånga?
+# Förångning: \(E=l_å m\), lös ut \(m\)
+$ m=\frac{E}{l_å}=\frac{339}{2260}=0,150~kg
+# Vatten som är kvar
+$ 0,400-0,150=0,250~kg
+= 0,250 kg.
+
+## 7.32
+? Avges eller tas energi upp när vatten fryser?
+a)
+# Frysning avger energi: \(E=l_s m\)
+$ E=334\cdot1,0=334~kJ
+b)
+# Effekt: \(P=\dfrac{E}{t}\), lös ut \(t\)
+$ t=\frac{334 000}{40}=8350~s
+$ \frac{8350}{3600}\approx2,3~h
+= 8 350 s, alltså cirka 2,3 timmar.
+c)
+# Frysningen håller temperaturen vid 0 °C
+Så länge vattnet fryser avges energi, och knopparna blir inte mycket kallare än 0 °C.
+# En begränsning
+När allt vatten har frusit avges ingen mer energi. Då kan knopparna bli kallare.
+
+## 7.105
+? Vattnet är redan vid fryspunkten. Vilket samband gäller när det fryser?
+# Frysning avger energi: \(E=l_s m\)
+$ E=334\cdot250=83 500~kJ
+= 83,5 MJ.
+
+## 7.45
+? Vattnet går igenom tre steg innan isen är −3,0 °C. Vilka?
+?a Hur många grader svalnar vattnet?
+?b Temperaturen ändras inte när vattnet fryser.
+?c Isen har en annan specifik värmekapacitet än vattnet.
+?d Vilka tre energier ska läggas ihop?
+a)
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+$ E=4,18\cdot3,0\cdot5,0=62,7~kJ
+= 62,7 kJ.
+b)
+# Frysning avger energi: \(E=l_s m\)
+$ E=334\cdot3,0=1002~kJ
+= 1,00 MJ, alltså 1 002 kJ.
+c)
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+$ E=2,10\cdot3,0\cdot3,0=18,9~kJ
+= 18,9 kJ.
+d)
+# Lägg ihop de tre stegen
+$ E=62,7+1002+18,9\approx1084~kJ
+= 1,08 MJ.
+
+## 7.106
+? Hur mycket energi avger ett kilogram ånga när den blir vatten?
+# Kondensation avger energi: \(E=l_å m\), lös ut \(m\)
+$ m=\frac{E}{l_å}=\frac{452}{2260}=0,200~kg
+= 0,200 kg.
+
+## 7.46
+? Vad händer först i skålen, och hur mycket vatten ska sedan värmas?
+?a Hur stor är hela vattenmassan när isen har smält?
+?b Hur mycket elenergi använder ugnen?
+a)
+# Smältning: \(E=l_s m\)
+$ E_1=334\cdot0,120=40,08~kJ
+# Värm allt vatten: \(E=cm\Delta T\)
+Vattnet har massan 0,250 + 0,120 = 0,370 kg.
+$ E_2=4,18\cdot0,370\cdot18\approx27,84~kJ
+# Lägg ihop
+$ E=40,08+27,84\approx67,9~kJ
+= 67,9 kJ.
+b)
+# Tillförd energi: \(E=Pt\)
+Tiden är 3,5 · 60 = 210 s.
+$ E=0,800\cdot210=168~kJ
+# Verkningsgrad: \(\eta=\dfrac{E_\text{nyttig}}{E_\text{tillförd}}\)
+Blandningen tar upp 67,92 kJ.
+$ \eta=\frac{67,92}{168}\approx0,404
+= 40,4 %.
+
+## 7.107
+? Hur mycket energi går åt innan isen börjar smälta?
+# Värm isen till 0 °C: \(E=cm\Delta T\)
+$ E_1=2,10\cdot0,200\cdot10=4,2~kJ
+# Resten smälter is
+$ E_2=50,0-4,2=45,8~kJ
+# Smältning: \(E=l_s m\), lös ut \(m\)
+$ m=\frac{45,8}{334}\approx0,1371~kg
+# Is som är kvar
+$ 0,200-0,1371=0,0629~kg
+= 62,9 g.
+
+## 7.108
+? Ångan avger energi i två steg. Vilka?
+# Kondensation: \(E=l_å m\)
+$ E_1=2260\cdot0,100=226~kJ
+# Vattnet svalnar: \(E=cm\Delta T\)
+Temperaturen sjunker med 100 − 40 = 60 K.
+$ E_2=4,18\cdot0,100\cdot60=25,08~kJ
+# Lägg ihop
+$ E=226+25,08\approx251~kJ
+= 251 kJ.
+
+## 7.47
+? Vattnet blir varmare. Vad händer med saltet när det tar upp energin?
+a)
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+$ E=4,18\cdot1,0\cdot20=83,6~kJ
+b)
+# Jämför energierna
+$ \frac{200}{83,6}\approx2,4
+= Saltet tar upp cirka 2,4 gånger så mycket energi.
+c)
+# Fördel
+Saltet lagrar mycket energi utan att temperaturen ändras så mycket.
+# Begränsning
+Smältenergin kan bara användas om temperaturen passerar smältpunkten, 32 °C.
+
+## 7.109
+? Räkna ut energin för varje steg. Vilket steg är smältningen?
+# Värm isen: \(E=cm\Delta T\)
+$ E_1=2,10\cdot0,500\cdot10=10,5~kJ
+# Smältning: \(E=l_s m\)
+$ E_2=334\cdot0,500=167~kJ
+# Värm smältvattnet: \(E=cm\Delta T\)
+$ E_3=4,18\cdot0,500\cdot20=41,8~kJ
+# Smältningens andel av hela energin
+$ E=10,5+167+41,8=219,3~kJ
+$ \frac{167}{219,3}\approx0,762
+= 76,2 %.
+
+## 7.110
+? Räkna ut energin för varje steg och jämför.
+# Värm isen till 0 °C: \(E=cm\Delta T\)
+$ E_1=2,10\cdot1,0\cdot10=21~kJ
+# Smältning: \(E=l_s m\)
+$ E_2=334\cdot1,0=334~kJ
+# Värm vattnet till 100 °C: \(E=cm\Delta T\)
+$ E_3=4,18\cdot1,0\cdot100=418~kJ
+# Förångning: \(E=l_å m\)
+$ E_4=2260\cdot1,0=2260~kJ
+
+## 7.48
+? Räkna ut vätskans ångbildningsvärme. Vilket tabellvärde ligger närmast?
+# Förångning: \(E=l_å m\), lös ut \(l_å\)
+Energin är 4,0 MJ = 4 000 kJ.
+$ l_å=\frac{E}{m}=\frac{4000}{5,0}=800~kJ/kg
+# Jämför med tabellvärden
+Etanol har ångbildningsvärmet 840 kJ/kg, och det ligger närmast. Skillnaden kan bero på osäkerhet i mätningen.
+
+## 7.111
+? Räcker energin till att smälta all is?
+# Värm isen till 0 °C: \(E=cm\Delta T\)
+$ E_1=2,10\cdot0,200\cdot10=4,2~kJ
+# Smältning: \(E=l_s m\)
+$ E_2=334\cdot0,200=66,8~kJ
+# Resten värmer vattnet
+Isen behöver 4,2 + 66,8 = 71,0 kJ, så all is smälter.
+$ E_3=80,0-71,0=9,0~kJ
+# Energi vid temperaturändring: \(E=cm\Delta T\), lös ut \(\Delta T\)
+$ \Delta T=\frac{9,0}{4,18\cdot0,200}\approx10,8~K
+Vattnet värms från 0 °C.
+= 10,8 °C.
+
+## 7.49
+? Hur stor del av värmarens effekt går till vattnet?
+?a Vattnet är redan vid kokpunkten. Vilket samband gäller?
+?b Hur stor effekt når vattnet?
+a)
+# Förångning: \(E=l_å m\)
+$ E=2260\cdot1,5=3390~kJ
+= 3,39 MJ.
+b)
+# Effekten till vattnet
+$ P=0,75\cdot1800=1350~W
+# Effekt: \(P=\dfrac{E}{t}\), lös ut \(t\)
+Vattnet behöver 3,39 MJ = 3 390 000 J.
+$ t=\frac{3 390 000}{1350}\approx2511~s
+$ \frac{2511}{60}\approx41,9~min
+= 41,9 min.
+
+## 7.112
+? Räcker vattnets energi till att smälta all is?
+# Vattnet kan avge: \(E=cm\Delta T\)
+Vattnet kan svalna från 35 °C till 0 °C.
+$ E_1=4,18\cdot0,410\cdot35\approx59,98~kJ
+# Isen behöver: \(E=cm\Delta T+l_s m\)
+$ E_2=2,10\cdot0,130\cdot15+334\cdot0,130\approx47,52~kJ
+All is smälter, eftersom vattnet kan avge mer energi än så.
+# Resten värmer allt vatten
+$ E_3=59,98-47,52=12,46~kJ
+# Energi vid temperaturändring: \(E=cm\Delta T\), lös ut \(\Delta T\)
+Vattnet har nu massan 0,410 + 0,130 = 0,540 kg och värms från 0 °C.
+$ \Delta T=\frac{12,46}{4,18\cdot0,540}\approx5,5~K
+= 5,5 °C.
+
+## 7.50
+? Vattnet går igenom tre steg innan isen är −18 °C. Vilka?
+a)
+# Vattnet svalnar till 0 °C: \(E=cm\Delta T\)
+$ E_1=4,18\cdot1,5\cdot20=125,4~kJ
+# Vattnet fryser: \(E=l_s m\)
+$ E_2=334\cdot1,5=501~kJ
+# Isen svalnar till −18 °C: \(E=cm\Delta T\)
+$ E_3=2,10\cdot1,5\cdot18=56,7~kJ
+# Lägg ihop
+$ E=125,4+501+56,7=683,1~kJ
+b)
+# Effekt: \(P=\dfrac{E}{t}\), lös ut \(t\)
+$ t=\frac{683 100}{90}=7590~s
+$ \frac{7590}{3600}\approx2,1~h
+= 7 590 s, alltså cirka 2,1 timmar.
+c)
+# Temperaturen är konstant under frysningen
+Vattnet är 0 °C tills allt har frusit.
+# Varför tiden kan avvika
+Kylskåpets effekt varierar, och även kärlet och luften ska kylas.
+
+## 7.113
+? Hur stor del av värmarens effekt går till vattnet?
+# Förångning: \(E=l_å m\)
+$ E=2260\cdot0,300=678~kJ
+# Effekten till vattnet
+$ P=0,78\cdot1500=1170~W
+# Effekt: \(P=\dfrac{E}{t}\), lös ut \(t\)
+$ t=\frac{678 000}{1170}\approx579,5~s
+$ \frac{579,5}{60}\approx9,66~min
+= 9,66 min.
+
+## 7.114
+? Hur mycket is smälter?
+# Smältning: \(E=l_s m\), lös ut \(m\)
+$ m=\frac{E}{l_s}=\frac{42,62}{334}\approx0,1276~kg
+# Is som är kvar
+$ 0,220-0,1276=0,0924~kg
+= 92,4 g.
+
+## 7.51
+? Hur många kilogram är 800 g?
+# Smältning: \(E=l_s m\)
+Massan är 0,800 kg.
+$ E=334\cdot0,800\approx267~kJ
+= 267 kJ.
+
+## 7.115
+? Hur mycket energi kan vattnet avge innan det har svalnat till 0 °C?
+# Vattnet kan avge: \(E=cm\Delta T\)
+$ E_1=4,18\cdot0,200\cdot20=16,72~kJ
+# Värm isen till 0 °C: \(E=cm\Delta T\)
+$ E_2=2,10\cdot0,200\cdot10=4,2~kJ
+# Resten smälter is
+$ E_3=16,72-4,2=12,52~kJ
+# Smältning: \(E=l_s m\), lös ut \(m\)
+$ m=\frac{12,52}{334}\approx0,0375~kg
+# Is som är kvar
+All is smälter inte, så temperaturen blir 0 °C.
+$ 0,200-0,0375=0,1625~kg
+= 163 g.
+
+## 7.116
+? Hur mycket energi tar vattnet upp, och hur mycket elenergi används?
+# Förångning: \(E=l_å m\)
+$ E_\text{nyttig}=2260\cdot0,360=813,6~kJ
+# Tillförd energi: \(E=Pt\)
+Tiden är 9,0 · 60 = 540 s.
+$ E_\text{tillförd}=1,800\cdot540=972~kJ
+# Verkningsgrad: \(\eta=\dfrac{E_\text{nyttig}}{E_\text{tillförd}}\)
+$ \eta=\frac{813,6}{972}\approx0,837
+= 83,7 %.
+
+## 7.52
+? Vad händer med ämnet där grafen är vågrät?
+?a Vad händer med ämnet vid den första vågräta delen?
+?b Vad händer med ämnet vid den andra vågräta delen?
+?c Hur mycket energi tar smältningen? Läs av var den börjar och slutar.
+?d Hur mycket energi tar förångningen? Läs av var den börjar och slutar.
+a)
+# Den första vågräta delen visar smältningen
+Temperaturen är 80 °C.
+= 80 °C.
+b)
+# Den andra vågräta delen visar kokningen
+Temperaturen är 210 °C.
+= 210 °C.
+c)
+# Läs av energin för smältningen
+Den första vågräta delen går från 15 kJ till 55 kJ.
+$ E=55-15=40~kJ
+# Smältning: \(E=l_s m\), lös ut \(l_s\)
+$ l_s=\frac{E}{m}=\frac{40}{0,200}=200~kJ/kg
+= 200 kJ/kg.
+d)
+# Läs av energin för förångningen
+Den andra vågräta delen går från 90 kJ till 130 kJ.
+$ E=130-90=40~kJ
+# Förångning: \(E=l_å m\), lös ut \(l_å\)
+$ l_å=\frac{E}{m}=\frac{40}{0,200}=200~kJ/kg
+= 200 kJ/kg.
+
+## 7.117
+? Hur många kilogram is har smält?
+# Massan som har smält
+$ m=0,65\cdot0,200=0,130~kg
+# Smältning: \(E=l_s m\)
+$ E=334\cdot0,130\approx43,4~kJ
+= 43,4 kJ.
+
+## 7.53
+? Ångan avger energi i två steg. Vilket av dem har det kokande vattnet också?
+a)
+# Vattnet svalnar: \(E=cm\Delta T\)
+Temperaturen sjunker med 100 − 37 = 63 K.
+$ E=4,18\cdot0,100\cdot63\approx26,3~kJ
+b)
+# Kondensation: \(E=l_å m\)
+$ E=2260\cdot0,100=226~kJ
+# Vattnet som bildas svalnar: \(E=cm\Delta T\)
+Det avger 26,3 kJ, precis som i a).
+$ 226+26,3\approx252~kJ
+c)
+# Jämför energierna
+$ \frac{252}{26,3}\approx9,6
+Ångan avger mycket mer energi till huden.
+# Modellens begränsning
+Vi har bara jämfört energierna, inte hur snabbt huden tar upp dem.
+= Ångan avger cirka 9,6 gånger så mycket energi. Modellen säger inget om hur snabbt huden tar upp den.
+
+## 7.118
+? Vilken temperatur har blandningen när den sista isen precis har smält?
+a)
+# Värmebalans: \(E_\text{avgiven}=E_\text{upptagen}\)
+Vattnet har massan \(m_v\) och starttemperaturen \(T_v\). Det svalnar till 0 °C. Isen har massan \(m_i\). Den värms \(\Delta T_i\) grader till 0 °C och smälter.
+$ c_vm_vT_v=c_im_i\Delta T_i+l_sm_i
+# Lös ut \(m_i\)
+$ m_i=\frac{c_vm_vT_v}{c_i\Delta T_i+l_s}
+= \(m_i=\dfrac{c_vm_vT_v}{c_i\Delta T_i+l_s}\).
+b)
+# Sätt in värdena
+Isen värms 10 K.
+$ m_i=\frac{4,18\cdot0,500\cdot30}{2,10\cdot10+334}\approx0,177~kg
+c)
+# Lite mer is
+All is smälter inte. Is och vatten blir kvar vid 0 °C.
+# Mycket mer is
+Den kalla isen tar upp så mycket energi att även vattnet börjar frysa. Om vattnet både svalnar till 0 °C och fryser avger det:
+$ 4,18\cdot0,500\cdot30+334\cdot0,500=229,7~kJ
+Varje kilogram is tar upp 2,10 · 10 = 21 kJ när det värms till 0 °C.
+$ \frac{229,7}{21}\approx10,9~kg
+Med mer än cirka 11 kg is fryser allt vatten, och temperaturen blir lägre än 0 °C.
+d)
+# Vattnets starttemperatur står i täljaren
+Om \(T_v\) fördubblas så fördubblas också ismassan som kan smälta.
+
+## 7.54
+? Avges eller tas energi upp när ånga blir vatten?
+# Kondensation avger energi: \(E=l_å m\)
+$ E=2260\cdot0,400=904~kJ
+= 904 kJ.
+
+## 7.119
+? Hur mycket energi tar vattnet upp, och hur mycket vatten blir ånga?
+# Energin till vattnet: \(E=0,80\cdot Pt\)
+Tiden är 4,0 · 60 = 240 s.
+$ E=0,80\cdot1000\cdot240=192 000~J
+# Massan som förångas
+$ m=0,800-0,715=0,085~kg
+# Förångning: \(E=l_å m\), lös ut \(l_å\)
+$ l_å=\frac{E}{m}=\frac{192}{0,085}\approx2260~kJ/kg
+= 2 260 kJ/kg.
+
+## 7.120
+? Hur mycket energi tillförs innan isen börjar smälta, och hur mycket under själva smältningen?
+a)
+# Tillförd energi: \(E=Pt\)
+Uppvärmningen tar 10 s.
+$ E=500\cdot10=5000~J
+# Energi vid temperaturändring: \(E=cm\Delta T\), lös ut \(c\)
+$ c=\frac{E}{m\Delta T}=\frac{5000}{0,200\cdot10}=2500~J/(kg·K)
+b)
+# Tillförd energi: \(E=Pt\)
+Smältningen tar 150 − 10 = 140 s.
+$ E=500\cdot140=70 000~J
+# Smältning: \(E=l_s m\), lös ut \(l_s\)
+$ l_s=\frac{E}{m}=\frac{70}{0,200}=350~kJ/kg
+c)
+# Jämför med tabellvärdena
+$ \frac{2,50}{2,10}\approx1,19
+$ \frac{350}{334}\approx1,048
+Båda värdena är för höga. Det tyder på att en del av energin går till kärlet och omgivningen. Mätosäkerhet kan också påverka.
+= Båda värdena är för höga, cirka 19 % och 4,8 %. All energi når alltså inte provet.
+d)
+# Minska förlusterna
+Isolera kärlet bättre och räkna med energin som värmer kärlet.
+# Mät noggrannare
+Mät den verkliga effekten, avläs temperaturen oftare och upprepa försöket.
+
+## 7.131
+? Vad används energin till så länge det finns is kvar?
+# Energin går åt till smältningen
+Temperaturen är cirka 0 °C så länge det finns både is och vatten.
+= 0 °C.
+
+## 7.132
+? Hur många gånger får 0,050 kg plats i 1 kg?
+# Smältvärme: \(l_s=\dfrac{E}{m}\)
+$ l_s=\frac{16,7}{0,050}=334~kJ/kg
+= 334 kJ.
+
+## 7.133
+? Hur mycket energi krävs för att smälta en isbit?
+# Smältning av en isbit: \(E=l_s m\)
+Massan är 0,020 kg.
+$ E=334\cdot0,020=6,68~kJ
+# Antalet isbitar
+$ \frac{15}{6,68}\approx2,2
+Energin räcker till två hela isbitar.
+= 2 isbitar.
+
+## 7.134
+? Vattnet är redan vid kokpunkten. Vad ska energin göra?
+# Förångning: \(E=l_å m\)
+$ E=2260\cdot0,050=113~kJ
+= 113 kJ.
+
+## 7.135
+? Vad används energin till medan vattnet kokar?
+# Energin går åt till förångningen
+Temperaturen ändras inte så länge det finns vatten kvar att förånga.
+= Den är konstant, cirka 100 °C.
+
+## 7.136
+? Ändras massan när isen smälter och sedan fryser?
+# Smältning och frysning: \(E=l_s m\) i båda fallen
+Massan är densamma. Smältningen tar upp lika mycket energi som frysningen avger.
+
+## 7.190
+? Vilken fasövergång sker i varje del?
+?a Aluminiumet är redan vid smältpunkten. Vad ska energin göra?
+?b Avges eller tas energi upp när ånga blir vätska?
+a)
+# Smältning: \(E=l_s m\)
+$ E=397\cdot1,2\approx476~kJ
+= 476 kJ, alltså 476 000 J.
+b)
+# Kondensation avger energi: \(E=l_å m\)
+Massan är 25 g = 0,025 kg.
+$ E=840\cdot0,025=21~kJ
+= 21 kJ, alltså 21 000 J.
+
+## 7.191
+? Varje del har två steg: en temperaturändring och en fasändring.
+?a Hur mycket ska järnet värmas innan det börjar smälta?
+?b Isen värms först till 0 °C och smälter sedan.
+?c Hur mycket energi behövs för ett kilogram vatten?
+a)
+# Värm järnet: \(E=cm\Delta T\)
+Massan är 0,055 kg. Temperaturen ökar med 1538 − 25 = 1 513 K.
+$ E_1=0,45\cdot0,055\cdot1513\approx37,4~kJ
+# Smältning: \(E=l_s m\)
+$ E_2=276\cdot0,055\approx15,2~kJ
+# Lägg ihop
+$ E=37,4+15,2=52,6~kJ
+= 52,6 kJ, alltså 52 600 J.
+b)
+# Värm isen: \(E=cm\Delta T\)
+Massan är 0,018 kg.
+$ E_1=2,2\cdot0,018\cdot18\approx0,71~kJ
+# Smältning: \(E=l_s m\)
+$ E_2=334\cdot0,018\approx6,01~kJ
+# Lägg ihop
+$ E=0,71+6,01=6,72~kJ
+= 6,72 kJ, alltså 6 720 J.
+c)
+# Energi för ett kilogram: \(c\Delta T+l_å\)
+Temperaturen ökar med 100 − 21 = 79 K.
+$ 4,18\cdot79+2260\approx2590~kJ/kg
+# Vattnets massa: energin delad med energin per kilogram
+Energin är 0,10 MJ = 100 kJ.
+$ m=\frac{100}{2590}\approx0,0386~kg
+= 0,0386 kg, alltså 38,6 g.
+
+## 7.192
+? Isen går igenom fem steg innan ångan är 110 °C. Vilka?
+# Värm isen till 0 °C: \(E=cm\Delta T\)
+Massan är 0,0400 kg.
+$ E_1=2,2\cdot0,0400\cdot10=0,88~kJ
+# Smältning: \(E=l_s m\)
+$ E_2=334\cdot0,0400=13,36~kJ
+# Värm vattnet till 100 °C: \(E=cm\Delta T\)
+$ E_3=4,18\cdot0,0400\cdot100=16,72~kJ
+# Förångning: \(E=l_å m\)
+$ E_4=2260\cdot0,0400=90,4~kJ
+# Värm ångan till 110 °C: \(E=cm\Delta T\)
+$ E_5=2,08\cdot0,0400\cdot10\approx0,83~kJ
+# Lägg ihop
+$ E=0,88+13,36+16,72+90,4+0,83\approx122~kJ
+= 122 kJ, alltså 122 000 J.
+
+## 7.193
+? Hur mycket energi kräver ett kilogram syre?
+# Förångning: \(E=l_å m\), lös ut \(m\)
+Energin är 0,340 MJ = 340 kJ.
+$ m=\frac{E}{l_å}=\frac{340}{213}\approx1,60~kg
+= 1,60 kg.
+
+## 7.194
+? Hur mycket energi behövs för att värma och smälta ett kilogram av metallen?
+?a Hur mycket ska silvret värmas innan det börjar smälta?
+?b Hur mycket ska guldet värmas innan det börjar smälta?
+a)
+# Energi för ett kilogram: \(c\Delta T+l_s\)
+Temperaturen ökar med 962 − 15 = 947 K.
+$ 0,235\cdot947+105\approx327,5~kJ/kg
+# Silvrets massa: energin delad med energin per kilogram
+$ m=\frac{100}{327,5}\approx0,305~kg
+= 0,305 kg.
+b)
+# Energi för ett kilogram: \(c\Delta T+l_s\)
+Temperaturen ökar med 1064 − 15 = 1 049 K.
+$ 0,13\cdot1049+64\approx200,4~kJ/kg
+# Guldets massa: energin delad med energin per kilogram
+$ m=\frac{100}{200,4}\approx0,499~kg
+= 0,499 kg.
+
+## 7.195
+? Hur mycket energi går åt innan vattnet börjar koka?
+# Värm vattnet till 100 °C: \(E=cm\Delta T\)
+Massan är 0,450 kg. Temperaturen ökar med 20 K.
+$ E_1=4,18\cdot0,450\cdot20=37,62~kJ
+# Resten förångar vatten
+$ E_2=270-37,62=232,38~kJ
+# Förångning: \(E=l_å m\), lös ut \(m\)
+$ m=\frac{232,38}{2260}\approx0,103~kg
+= 0,103 kg.
+
+## 7.196
+? Vad ska rörelseenergin räcka till? Räkna på ett kilogram järn.
+# Energi för ett kilogram: \(c\Delta T+l_s\)
+Temperaturen ökar med 1538 − (−105) = 1 643 K.
+$ 450\cdot1643+276 000=1 015 350~J/kg
+# Rörelseenergi: \(\dfrac{mv^2}{2}=(c\Delta T+l_s)m\)
+Massan förkortas bort.
+$ \frac{v^2}{2}=1 015 350
+# Lös ut \(v\)
+$ v=\sqrt{2\cdot1 015 350}\approx1430~m/s
+= 1 430 m/s, alltså 1,43 km/s.
+
+## 7.197
+? Hur mycket minskar rörelseenergin? Hur stor del blir värme i kulan?
+?a Hälften av den förlorade rörelseenergin blir värme i kulan.
+?b Vilken temperatur hade kulan från början?
+a)
+# Hälften av rörelseenergin blir värme: \(\dfrac12\left(\dfrac{mv_1^2}{2}-\dfrac{mv_2^2}{2}\right)=cm\Delta T\)
+# Lös ut \(\Delta T\)
+Massan förkortas bort.
+$ \Delta T=\frac{v_1^2-v_2^2}{4c}=\frac{220^2-160^2}{4\cdot130}\approx43,8~K
+= 43,8 K.
+b)
+# Sluttemperaturen: \(T=T_\text{start}+\Delta T\)
+Temperaturen ökar med 43,8 K.
+$ T=20+43,8\approx64~°C
+= 64 °C.
+
+## 7.198
+? Hur mycket energi tar vattnet upp varje sekund?
+?a Hur mycket energi tar vattnet upp innan det kokar?
+?b Hur länge kokar vattnet? Effekten är densamma som under uppvärmningen.
+a)
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+Massan är 0,250 kg och temperaturen ökar med 80 K.
+$ E=4180\cdot0,250\cdot80=83 600~J
+# Effekt: \(P=\dfrac{E}{t}\)
+Tiden är 60 + 45 = 105 s.
+$ P=\frac{83 600}{105}\approx796~W
+= 796 W.
+b)
+# Tiden som vattnet kokar
+Vattnet börjar koka efter 105 s.
+$ 120-105=15~s
+# Tillförd energi: \(E=Pt\)
+Effekten är 4180 · 0,250 · 80/105 ≈ 796 W.
+$ E=796\cdot15=11 940~J
+# Förångning: \(E=l_å m\), lös ut \(m\)
+$ m=\frac{11 940}{2 260 000}\approx0,0053~kg
+= 0,0053 kg, alltså 5,3 g.
+
+## 7.199
+? Isen ska först smälta. Vad händer sedan med smältvattnet?
+# Smältning: \(E=l_s m\)
+$ E_1=334\cdot5,0=1670~kJ
+# Värm smältvattnet: \(E=cm\Delta T\)
+$ E_2=4,18\cdot5,0\cdot30=627~kJ
+# Lägg ihop
+$ E=1670+627=2297~kJ
+= 2,30 MJ, alltså 2 300 000 J.
+
+## 7.200
+? Hur mycket energi förs bort innan vattnet börjar frysa?
+# Vattnet svalnar till 0 °C: \(E=cm\Delta T\)
+$ E_1=4,18\cdot0,600\cdot20=50,16~kJ
+# Resten förs bort när vatten fryser
+$ E_2=100-50,16=49,84~kJ
+# Frysning: \(E=l_s m\), lös ut \(m\)
+$ m=\frac{49,84}{334}\approx0,149~kg
+= 0,149 kg.
+
+## 7.201
+? Hur stor rörelseenergi har åkaren från början?
+# Rörelseenergi: \(E_k=\dfrac{mv^2}{2}\)
+$ E_k=\frac{64\cdot7,5^2}{2}=1800~J
+# Energin till isen: hälften av rörelseenergin
+$ E=\frac{1800}{2}=900~J
+# Smältning: \(E=l_s m\), lös ut \(m\)
+$ m=\frac{900}{334 000}\approx0,00269~kg
+= 0,00269 kg, alltså 2,69 g.
+
+## 7.202
+? Hur stor massa har isen, och hur stor effekt tar den upp?
+# Isens massa: \(m=\rho V\)
+Arean är 56 cm² = 0,0056 m² och tjockleken 0,0020 m.
+$ V=0,0056\cdot0,0020=1,12\cdot10^{-5}~m^3
+$ m=917\cdot1,12\cdot10^{-5}\approx0,01027~kg
+# Smältning: \(E=l_s m\)
+$ E=334 000\cdot0,01027\approx3430~J
+# Upptagen effekt: effekten per kvadratmeter gånger arean
+$ P=700\cdot0,0056=3,92~W
+# Effekt: \(P=\dfrac{E}{t}\), lös ut \(t\)
+$ t=\frac{3430}{3,92}=875~s
+= 875 s.
+
+## 7.203
+? Vattnet avger energi i två steg. Vilka?
+# Vattnet svalnar till 0 °C: \(E=cm\Delta T\)
+$ E_1=4,18\cdot50\cdot10=2090~kJ
+# Vattnet fryser: \(E=l_s m\)
+$ E_2=334\cdot50=16 700~kJ
+# Lägg ihop
+$ E=2090+16 700=18 790~kJ
+# Effekt: \(P=\dfrac{E}{t}\), lös ut \(t\)
+$ t=\frac{18 790}{1,2}\approx15 658~s
+$ \frac{15 658}{3600}\approx4,35~h
+= 4,35 h.
+
+## 7.204
+? Hur mycket energi avger kroppen?
+# Kroppen avger: \(E=cm\Delta T\)
+Temperaturen sjunker med 40 − 39 = 1 K.
+$ E=3,5\cdot60\cdot1=210~kJ
+# Smältning: \(E=l_s m\), lös ut \(m\)
+$ m=\frac{210}{334}\approx0,629~kg
+= 0,629 kg.
+
+## 7.205
+? Vad blir kulans rörelseenergi till?
+# Rörelseenergi: \(E_k=\dfrac{mv^2}{2}\)
+Massan är 0,055 kg.
+$ E_k=\frac{0,055\cdot250^2}{2}\approx1719~J
+# Smältning: \(E=l_s m\), lös ut \(m\)
+$ m=\frac{1719}{334 000}\approx0,00515~kg
+= 0,00515 kg, alltså 5,15 g.
+
+## 7.206
+? Vad ska rörelseenergin räcka till? Räkna på ett kilogram bly.
+# Energi för ett kilogram: \(c\Delta T+l_s\)
+Temperaturen ökar med 327 − 20 = 307 K.
+$ 130\cdot307+23 000=62 910~J/kg
+# Rörelseenergi: \(\dfrac{mv^2}{2}=(c\Delta T+l_s)m\)
+Massan förkortas bort.
+$ \frac{v^2}{2}=62 910
+# Lös ut \(v\)
+$ v=\sqrt{2\cdot62 910}\approx355~m/s
+= 355 m/s.
+
+## 7.207
+? Vad blir isbitens lägesenergi till?
+# Lägesenergin smälter isen: \(mgh=l_s m\)
+# Lös ut \(h\)
+Massan förkortas bort. Smältvärmet är 334 000 J/kg.
+$ h=\frac{l_s}{g}=\frac{334 000}{9,82}\approx34 000~m
+= 34 000 m, alltså 34 km.
+
+## 7.208
+? Effekten är densamma hela tiden. Vilken del kräver mest energi per kilogram?
+# Energi för att värma ett kilogram: \(c\Delta T\)
+$ 4,18\cdot100=418~kJ/kg
+# Energi för att förånga ett kilogram: \(l_å\)
+Ångbildningsvärmet är 2 260 kJ/kg.
+# Samma effekt: tiden är proportionell mot energin
+Uppvärmningen tog 120 s.
+$ t=120\cdot\frac{2260}{418}\approx649~s
+= 649 s, alltså cirka 11 minuter.
+
+## 7.209
+? Vattnet avger energi i två steg. Vilka?
+?a Vattnet ska både svalna till 0 °C och frysa.
+?b Vad mer ska kylas nu?
+a)
+# Vattnet svalnar till 0 °C: \(E=cm\Delta T\)
+$ E_1=4,18\cdot0,200\cdot16\approx13,38~kJ
+# Vattnet fryser: \(E=l_s m\)
+$ E_2=334\cdot0,200=66,8~kJ
+# Effekt: \(P=\dfrac{E}{t}\), lös ut \(t\)
+$ t=\frac{13,38+66,8}{0,100}\approx802~s
+= 802 s.
+b)
+# Kärlet svalnar till 0 °C: \(E=cm\Delta T\)
+$ E_3=0,385\cdot0,200\cdot16\approx1,23~kJ
+# Lägg ihop
+Vattnet avger 13,38 kJ när det svalnar och 66,8 kJ när det fryser.
+$ E=13,38+66,8+1,23=81,41~kJ
+# Effekt: \(P=\dfrac{E}{t}\), lös ut \(t\)
+$ t=\frac{81,41}{0,100}\approx814~s
+= 814 s.
+
+## 7.210
+? Hur mycket energi går åt innan vattnet börjar koka?
+# Värm vattnet till 100 °C: \(E=cm\Delta T\)
+2,0 liter vatten har massan 2,0 kg. Temperaturen ökar med 80 K.
+$ E_1=4,18\cdot2,0\cdot80=668,8~kJ
+# Resten förångar vatten
+$ E_2=1000-668,8=331,2~kJ
+# Förångning: \(E=l_å m\), lös ut \(m\)
+$ m=\frac{331,2}{2260}\approx0,147~kg
+= 0,147 kg.
+
+## 7.211
+? Hur stor massa har isen? Skriv arean i kvadratmeter.
+# Isens volym: \(V=Ah\)
+Arean är 2,2 km² = \(2,2\cdot10^6\) m².
+$ V=2,2\cdot10^6\cdot0,12=2,64\cdot10^5~m^3
+# Densitet: \(m=\rho V\)
+$ m=917\cdot2,64\cdot10^5\approx2,42\cdot10^8~kg
+# Smältning: \(E=l_s m\)
+$ E=334 000\cdot2,42\cdot10^8\approx8,09\cdot10^{13}~J
+= 8,09 · 10¹³ J.
+
+## 7.212
+? Hur stor effekt når vattnet? Det syns på de första två minuterna.
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+Temperaturen ökar med 15 K på 120 s.
+$ E=4180\cdot1,2\cdot15=75 240~J
+# Effekt: \(P=\dfrac{E}{t}\)
+$ P=\frac{75 240}{120}=627~W
+# Tillförd energi på 20 minuter: \(E=Pt\)
+$ E=627\cdot1200=752 400~J
+# Värm vattnet till 100 °C: \(E=cm\Delta T\)
+$ E_1=4180\cdot1,2\cdot85=426 360~J
+# Resten förångar vatten: \(E=l_å m\), lös ut \(m\)
+$ E_2=752 400-426 360=326 040~J
+$ m=\frac{326 040}{2 260 000}\approx0,144~kg
+# Vatten som är kvar
+$ 1,2-0,144=1,056~kg
+= 1,06 kg.
+
+## 7.213
+? Bären går igenom två steg. Hur mycket energi behövs sammanlagt?
+# Värm bären till 0 °C: \(E=cm\Delta T\)
+Massan är 0,750 kg.
+$ E_1=2,2\cdot0,750\cdot15=24,75~kJ
+# Smältning: \(E=l_s m\)
+$ E_2=334\cdot0,750=250,5~kJ
+# Effekten till bären
+$ P=0,80\cdot400=320~W
+# Effekt: \(P=\dfrac{E}{t}\), lös ut \(t\)
+Den sammanlagda energin är 24,75 + 250,5 = 275,25 kJ.
+$ t=\frac{275 250}{320}\approx860~s
+= 860 s.
+
+## 7.214
+? Hur stort arbete utförs mot friktionen?
+# Friktionskraft: \(F=\mu mg\)
+$ F=0,55\cdot3,0\cdot9,82\approx16,2~N
+# Arbete: \(W=Fs\)
+$ W=16,2\cdot15=243~J
+# Smältning: \(E=l_s m\), lös ut \(m\)
+$ m=\frac{243}{334 000}\approx0,000728~kg
+= 0,000728 kg, alltså 0,728 g.
+
+## 7.215
+? Räkna på en kvadratmeter is. Hur mycket energi tar den upp?
+# Tillförd energi på 1 m²: \(E=Pt\)
+Tiden är 6,0 · 3600 = 21 600 s.
+$ E=300\cdot21 600=6 480 000~J
+# Smältning: \(E=l_s m\), lös ut \(m\)
+$ m=\frac{6 480 000}{334 000}\approx19,4~kg
+# Densitet: \(m=\rho Ah\), lös ut \(h\)
+Arean är 1 m².
+$ h=\frac{19,4}{917\cdot1}\approx0,021~m
+= 0,021 m, alltså 2,1 cm.
+
+## 7.216
+? Hur mycket energi avger kulorna när de svalnar?
+# Kulorna svalnar till 0 °C: \(E=cm\Delta T\)
+Massan är 0,400 kg.
+$ E=0,90\cdot0,400\cdot30=10,8~kJ
+# Smältning: \(E=l_s m\), lös ut \(m\)
+$ m=\frac{10,8}{334}\approx0,032~kg
+= 0,032 kg, alltså 32 g.
+
+## 7.217
+? Hur mycket lägesenergi har bollen förlorat efter studsen?
+# Förlorad lägesenergi: \(E=mg\Delta h\)
+Höjdskillnaden är 2,0 − 1,8 = 0,2 m och massan 0,060 kg.
+$ E=0,060\cdot9,82\cdot0,2\approx0,118~J
+# Smältning: \(E=l_s m\), lös ut \(m\)
+$ m=\frac{0,118}{334 000}\approx3,53\cdot10^{-7}~kg
+= 3,53 · 10⁻⁷ kg.
+
+## 7.218
+? Hur mycket energi kan vattnet avge innan det har svalnat till 0 °C?
+?a Räcker vattnets energi till att smälta all is?
+?b Vattnet svalnar till 0 °C när isen precis har smält.
+?c Räcker vattnets energi till att smälta all is?
+a)
+# Vattnet kan avge: \(E=cm\Delta T\)
+$ E_1=4,18\cdot0,664\cdot20\approx55,5~kJ
+# Isen behöver: \(E=l_s m\)
+$ E_2=334\cdot0,100=33,4~kJ
+All is smälter, eftersom vattnet kan avge mer energi än så.
+# Resten värmer allt vatten
+$ E_3=55,5-33,4=22,1~kJ
+# Energi vid temperaturändring: \(E=cm\Delta T\), lös ut \(\Delta T\)
+Vattnet har nu massan 0,764 kg och värms från 0 °C.
+$ \Delta T=\frac{22,1}{4,18\cdot0,764}\approx6,9~K
+= 6,9 °C.
+b)
+# Isen behöver: \(E=l_s m\)
+$ E=334\cdot0,040=13,36~kJ
+# Vattnet avger lika mycket: \(E=cm\Delta T\), lös ut \(m\)
+Vattnet svalnar från 10 °C till 0 °C.
+$ m=\frac{E}{c\Delta T}=\frac{13,36}{4,18\cdot10}\approx0,320~kg
+= 0,320 kg.
+c)
+# Vattnet kan avge: \(E=cm\Delta T\)
+$ E=4,18\cdot0,200\cdot20=16,72~kJ
+All is kräver 334 · 0,100 = 33,4 kJ, så bara en del smälter.
+# Smältning: \(E=l_s m\), lös ut \(m\)
+$ m=\frac{16,72}{334}\approx0,050~kg
+= 0,050 kg, alltså 50 g.
+
+## 7.219
+? Staven tar upp energi från vattnet. Vad händer då med vatten som redan är 0 °C?
+# Kopparn tar upp: \(E=cm\Delta T\)
+Staven värms 130 K till 0 °C och har massan 0,250 kg.
+$ E=0,385\cdot0,250\cdot130\approx12,5~kJ
+# Vatten avger energin när det fryser: \(E=l_s m\), lös ut \(m\)
+$ m=\frac{12,5}{334}\approx0,037~kg
+= 0,037 kg, alltså 37 g.
+
+## 7.220
+? Räcker vattnets energi till att smälta all is?
+# Vattnet kan avge: \(E=cm\Delta T\)
+2,5 dl vatten har massan 0,25 kg.
+$ E_1=4,18\cdot0,25\cdot18=18,81~kJ
+# Isen behöver: \(E=cm\Delta T+l_s m\)
+Isbitarna har tillsammans massan 0,040 kg.
+$ E_2=2,2\cdot0,040\cdot18+334\cdot0,040\approx14,94~kJ
+All is smälter, eftersom vattnet kan avge mer energi än så.
+# Resten värmer allt vatten
+$ E_3=18,81-14,94=3,87~kJ
+# Energi vid temperaturändring: \(E=cm\Delta T\), lös ut \(\Delta T\)
+Vattnet har nu massan 0,29 kg och värms från 0 °C.
+$ \Delta T=\frac{3,87}{4,18\cdot0,29}\approx3,2~K
+= 3,2 °C.
+
+## 7.222
+? Ångan avger energi i två steg. Vilka?
+# Kondensation: \(E=l_å m\)
+$ E_1=2260\cdot8,0=18 080~kJ
+# Vattnet svalnar till 50 °C: \(E=cm\Delta T\)
+$ E_2=4,18\cdot8,0\cdot50=1672~kJ
+# Lägg ihop
+$ E=18 080+1672=19 752~kJ
+# Kylvattnet tar upp: \(E=cm\Delta T\), lös ut \(m\)
+Temperaturen ökar med 45 − 10 = 35 K.
+$ m=\frac{E}{c\Delta T}=\frac{19 752}{4,18\cdot35}\approx135~kg
+= 135 kg.
+
+## 7.223
+? Hur mycket energi behöver isen för att värmas till 0 °C och smälta?
+?a Räcker vattnets energi till att smälta all is?
+?b Vattnet svalnar till 0 °C när isen precis har smält.
+a)
+# Vattnet kan avge: \(E=cm\Delta T\)
+$ E_1=4,18\cdot0,200\cdot35=29,26~kJ
+# Isen behöver: \(E=cm\Delta T+l_s m\)
+$ E_2=2,2\cdot0,065\cdot8,0+334\cdot0,065\approx22,85~kJ
+All is smälter, eftersom vattnet kan avge mer energi än så.
+# Resten värmer allt vatten
+$ E_3=29,26-22,85=6,41~kJ
+# Energi vid temperaturändring: \(E=cm\Delta T\), lös ut \(\Delta T\)
+Vattnet har nu massan 0,265 kg och värms från 0 °C.
+$ \Delta T=\frac{6,41}{4,18\cdot0,265}\approx5,8~K
+= 5,8 °C.
+b)
+# Isen behöver: \(E=cm\Delta T+l_s m\)
+Massan är 0,065 kg.
+$ E=2,2\cdot0,065\cdot8,0+334\cdot0,065\approx22,85~kJ
+# Vattnet avger lika mycket: \(E=cm\Delta T\), lös ut \(m\)
+Vattnet svalnar från 35 °C till 0 °C.
+$ m=\frac{E}{c\Delta T}=\frac{22,85}{4,18\cdot35}\approx0,156~kg
+= 0,156 kg.
+
+## 7.224
+? Silvret avger energi i två steg. Vilka?
+?a Silvret stelnar och svalnar. Hur mycket energi avger det?
+?b Hur mycket energi tar ett kilogram vatten upp när det värms och förångas?
+a)
+# Silvret stelnar: \(E=l_s m\)
+Massan är 0,056 kg.
+$ E_1=105\cdot0,056=5,88~kJ
+# Silvret svalnar till 20 °C: \(E=cm\Delta T\)
+Temperaturen sjunker med 962 − 20 = 942 K.
+$ E_2=0,235\cdot0,056\cdot942\approx12,40~kJ
+# Vattnet tar upp all energi: \(E=cm\Delta T\), lös ut \(m\)
+Vattnet värms 20 − 10 = 10 K.
+$ m=\frac{5,88+12,40}{4,18\cdot10}\approx0,437~kg
+= 0,437 kg.
+b)
+# Silvret stelnar: \(E=l_s m\)
+Massan är 0,056 kg.
+$ E_1=105\cdot0,056=5,88~kJ
+# Silvret svalnar till 100 °C: \(E=cm\Delta T\)
+Temperaturen sjunker med 962 − 100 = 862 K.
+$ E_2=0,235\cdot0,056\cdot862\approx11,34~kJ
+# Energi för ett kilogram vatten: \(c\Delta T+l_å\)
+$ 4,18\cdot90+2260\approx2636~kJ/kg
+# Vattnets massa: energin delad med energin per kilogram
+$ m=\frac{5,88+11,34}{2636}\approx0,0065~kg
+= 0,0065 kg, alltså 6,5 g.
