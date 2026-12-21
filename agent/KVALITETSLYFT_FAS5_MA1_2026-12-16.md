@@ -2239,3 +2239,32 @@ Kontroller:
 - Testerna som läser Ma1-banken ger samma resultat som före ändringen.
 
 Nästa: `linjara_ekvationer`.
+
+## `linjara_ekvationer` (73 uppgifter, 2026-12-21)
+
+Byggskript: `tools/bygg-fas5-ma1-linjara-ekvationer-2026-12-21.py`. 54 av 73 uppgifter är ändrade.
+
+- 16 facit var punktlistor utan rubriker eller bara en svarsrad: flervalen 1.44, 1.48, 1.107, 1.200, 1.274 och 1.946,
+  och 1.115, 1.178, 1.1056–1.1058, 1.1061, 1.1062, 1.1117, 1.1118, 1.1125 och 1.1528. De har nu steglistor.
+  Flervalen förklarar varför det rätta alternativet stämmer, till exempel genom att pröva x = 5 i varje ekvation (1.48).
+  1.1118 har ett steg för fallet a ≠ 5, ett för a = 5 och ett grafiskt.
+- Mallrubriken ”Gör samma sak i båda leden” (20 facit) är ersatt med vad som görs, till exempel ”Subtrahera 16 från
+  båda leden” eller ”Gå baklänges: subtrahera 5 och dela med 3”. ”Kalla det okända talet x och ställ upp en ekvation”
+  säger nu vad x är (”Kalla Livs ålder x, så är mamma 3x år”). Rader med `\quad\Rightarrow\quad` och `\qquad` är delade.
+- Egna ledtrådar i 1.1056–1.1062, i delkorten i 1.1623, 1.1624 och 1.1626–1.1630, i 1.1625 och 1.1629, och i
+  1.1724–1.1737 i stället för delade (”Gör samma sak i båda leden tills x står ensamt.”).
+- Pronomen ersatta med namn: ”han spelar” i ledtråden till 1.107 (Samir), alternativen ”Eleven har …” i 1.200
+  (Daniel), ”Hon multiplicerar … får hon” i 1.1524 (Lina), ”har hon varit medlem” i 1.1525 (Emma), ”Elevens lösning” i
+  figuren i 1.1528 (Elias) och ”är han dubbelt så gammal som hon” i 1.1563 (pappan, dottern).
+- Orörda: uppgifter som redan hade specifika rubriker, bland annat 1.1562–1.1566, 1.1720–1.1723 och 1.1860–1.1868
+  (utom radbrytningen i 1.1868).
+- Svaren är oförändrade. `ma1-omgang-d-2026-10-24.test.js` fallerade redan före ändringen (1.1520 och 1.1739 har samma
+  facit) och fallerar på samma sätt efteråt.
+
+Kontroller:
+- `kg-fler.cjs` på de 54 ändrade uppgifterna gav 0 fel (72 kort).
+- Mobil och dator med lösning: inga breda rader.
+- Validatorn gav inga nya fynd (51 och 139).
+- Testerna som läser Ma1-banken ger samma resultat som före ändringen.
+
+Nästa: `ekv_parenteser`.
