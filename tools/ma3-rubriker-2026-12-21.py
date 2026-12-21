@@ -17,6 +17,7 @@ HÄR = os.path.dirname(os.path.abspath(__file__))
 spec = importlib.util.spec_from_file_location('fyrubriker', os.path.join(HÄR, 'fy1-rubriker-2026-12-21.py'))
 fy = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(fy)
+KURS, NYCKEL = 'ma3', 'mato1'  # tools/ma4-rubriker-2026-12-21.py byter till ma4 och mato2
 TYP = {'+-': r'\text{max}', '-+': r'\text{min}', '++': r'\text{terrass}', '--': r'\text{terrass}'}
 
 
@@ -45,7 +46,7 @@ def rad_html(rad, fig):
     if rad.startswith('% '):
         return teckentabell(rad[2:])
     if m := re.fullmatch(r'\[G (\S+)\]', rad):
-        s = importlib.util.spec_from_file_location('ma3figurer', os.path.join(HÄR, 'ma3-figurer-2026-12-21.py'))
+        s = importlib.util.spec_from_file_location(KURS + 'figurer', os.path.join(HÄR, f'{KURS}-figurer-2026-12-21.py'))
         figurer = importlib.util.module_from_spec(s)
         s.loader.exec_module(figurer)
         return '<p><span class="fig">' + figurer.FACIT[m[1]] + '</span></p>'
@@ -59,9 +60,9 @@ def main():
     arg = sys.argv[1:]
     visa = arg[arg.index('--visa') + 1:] if '--visa' in arg else []
     omr = [a for a in (arg[:arg.index('--visa')] if visa else arg) if not a.startswith('--')]
-    filer = [os.path.join(HÄR, f'ma3-rubriker-{o}-2026-12-21.txt') for o in omr] or sorted(
-        glob.glob(os.path.join(HÄR, 'ma3-rubriker-*-2026-12-21.txt')))
-    k = fy.Strangbyte('mato1')
+    filer = [os.path.join(HÄR, f'{KURS}-rubriker-{o}-2026-12-21.txt') for o in omr] or sorted(
+        glob.glob(os.path.join(HÄR, f'{KURS}-rubriker-*-2026-12-21.txt')))
+    k = fy.Strangbyte(NYCKEL)
     for fil in filer:
         kort = fy.las(fil)
         print(os.path.basename(fil), len(kort))

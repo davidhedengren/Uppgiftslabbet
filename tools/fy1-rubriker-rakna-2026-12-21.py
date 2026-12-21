@@ -1,15 +1,17 @@
-r"""Räknar efter likheterna i formelraderna i tools/fy1-rubriker-*-2026-12-21.txt, eller ma3-rubriker-* med ma3 först.
+r"""Räknar efter likheterna i formelraderna i tools/fy1-rubriker-*-2026-12-21.txt, eller ma3-rubriker-* och ma4-rubriker-* med ma3 eller ma4 först.
 
 Varje led som bara innehåller tal räknas ut och jämförs med ledet före. Avvikelser över 2,1 % skrivs ut.
 
-  python -X utf8 tools/fy1-rubriker-rakna-2026-12-21.py [ma3] [område …]
+  python -X utf8 tools/fy1-rubriker-rakna-2026-12-21.py [ma3|ma4] [område …]
 """
 import glob
 import math
 import os
 import re
 import sys
+import warnings
 HÄR = os.path.dirname(os.path.abspath(__file__))
+warnings.simplefilter("ignore", SyntaxWarning)  # t.ex. 2(x) i ett led med okända tecken
 
 
 def tal(t):
@@ -18,6 +20,10 @@ def tal(t):
     t = re.sub(r'(?<=\d) (?=\d{3}(?!\d))', '', t)
     t = t.split(r'\gt')[0].split(r'\lt')[0]
     t = t.replace(r'\left', '').replace(r'\right', '').replace(r'\cdot', '*').replace(r'\,', '').replace(r'\pi', 'pi').replace(r'\dfrac', r'\frac')
+    # Kortformer: \frac\pi2, \frac{2\pi}3 och \frac12
+    t = re.sub(r'\\frac(pi|\d)', r'\\frac{\1}', t)
+    t = re.sub(r'(\\frac\{[^{}]*\})(pi|\d)', r'\1{\2}', t)
+    t = re.sub(r'(?<=\d)pi', '*pi', t)
     t = re.sub(r'\\(sin|cos|tan)\s*(\d+)\^\\circ', lambda m: f'{m.group(1)}(radians({m.group(2)}))', t)
     t = re.sub(r'\\ln\s*([\d.]+)', r'log(\1)', t)
     for _ in range(6):
@@ -35,7 +41,7 @@ def tal(t):
 
 def main():
     fel = antal = 0
-    kurs, omr = ('ma3', sys.argv[2:]) if sys.argv[1:2] == ['ma3'] else ('fy1', sys.argv[1:])
+    kurs, omr = (sys.argv[1], sys.argv[2:]) if sys.argv[1:2] in (['ma3'], ['ma4']) else ('fy1', sys.argv[1:])
     for fil in [os.path.join(HÄR, f'{kurs}-rubriker-{o}-2026-12-21.txt') for o in omr] or sorted(
             glob.glob(os.path.join(HÄR, f'{kurs}-rubriker-*-2026-12-21.txt'))):
         uid = ''

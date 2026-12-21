@@ -112,6 +112,9 @@ def bygg(q, k):
     anvand = sum(x == '[F]' for d in k['delar'].values() for _, inne in d['steg'] for x in inne)
     assert anvand == len(figurer), (q['id'], 'figurer', anvand, len(figurer))
     gamla = SVAR.findall(q['s'])
+    # Steg före a) gäller alla delar. De står en gång på arbetsbladet och först i varje delkort.
+    gemensam = k['delar'].pop('') if len(k['delar']) > 1 and '' in k['delar'] else {'steg': []}
+    assert 'svar' not in gemensam and '[F]' not in repr(gemensam), (q['id'], 'gemensam del')
     # Kort med a) och b) men utan delkort kan ha haft ett enda svar för allt. Då måste varje del få ett nytt.
     assert len(gamla) == len(k['delar']) or all('svar' in d for d in k['delar'].values()), (q['id'], 'delar', len(gamla), list(k['delar']))
     delar, delkort = [], k.get('delkort') or list(k['delar'])
@@ -126,9 +129,9 @@ def bygg(q, k):
             kort = q['spelDelar'][delkort.index(m)]
             # Ett flervalskorts svar ska vara det rätta alternativet. Därför behålls det om inget nytt står i texten.
             eget = SVAR.findall(kort['s']) if kort.get('alternativ') and 'delsvar' not in d else []
-            kort['s'] = ('<div class="facit-v2 facit-stegvis">' + lista(d, figurer)
+            kort['s'] = ('<div class="facit-v2 facit-stegvis">' + lista({'steg': gemensam['steg'] + d['steg']}, figurer)
                          + svarsrad(text(d.get('delsvar', eget[0] if len(eget) == 1 else svar))) + '</div>')
-    q['s'] = '<div class="facit-v2 facit-stegvis">' + ''.join(delar) + '</div>'
+    q['s'] = '<div class="facit-v2 facit-stegvis">' + (lista(gemensam, []) if gemensam['steg'] else '') + ''.join(delar) + '</div>'
     for m, t in k['led'].items():
         ny = '<p>' + text(t) + '</p>'
         if m:

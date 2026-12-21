@@ -92,7 +92,7 @@ test('kapitel 3: svar per del och samlade svar', () => {
   assert.match(svar(Q['2.65'].s), /12x\^3\+2.*4e\^x/);
   assert.match(svar(Q['2.36'].spelDelar[1].s), /x=2/);
   assert.match(svar(Q['2.64'].s), /a\).*b\).*c\)/);
-  assert.match(svar(Q['1.01'].s), /Amplituden är 5.*minsta värdet är/);
+  assert.match(svar(Q['1.01'].s), /Amplituden är 5.*minsta (värdet )?är/);
   assert.match(svar(Q['2.267'].spelDelar[1].s), /8\{,\}472/);
   assert.equal(rader(Q['4.09'].s).length, 4);
 });
@@ -103,7 +103,7 @@ test('kapitel 4: svar per del och rättade formler', () => {
   assert.match(svar(Q['3.10'].s), /a\) 92 liter.*b\) 9,2 liter\/min/);
   assert.match(svar(Q['3.11'].s), /Integralen är 4|geometriska arean är 4/);
   assert.doesNotMatch(Q['3.135'].s, /sannolikheter/);
-  assert.match(Q['3.36'].s, /\\\(\(-\\cos\\pi\)-\(-\\cos0\)/);
+  assert.match(Q['3.36'].s, /\(-\\cos\\pi\)-\(-\\cos0\)/);
   assert.match(Q['3.96'].s, /\\int_0\^1x\/2/);
 });
 

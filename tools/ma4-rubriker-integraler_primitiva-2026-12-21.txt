@@ -1,0 +1,755 @@
+## 3.03
+a)
+# Primitiv funktion till \(x^n\): \(\frac{x^{n+1}}{n+1}\)
+$ F(x)=\frac{6x^3}{3}-\frac{4x^2}{2}+3x=2x^3-2x^2+3x
+b)
+# Skriv \(\frac{2}{x^2}\) som \(2x^{-2}\)
+$ G(x)=\frac{5x^5}{5}+\frac{2x^{-1}}{-1}=x^5-\frac2x
+c)
+# Skriv \(\sqrt x\) som \(x^{1/2}\)
+$ H(x)=3\cdot\frac{x^{3/2}}{3/2}=2x^{3/2}
+d)
+# Primitiv funktion till \(x^n\): \(\frac{x^{n+1}}{n+1}\)
+$ P(x)=\frac{4x^{-2}}{-2}=-\frac{2}{x^2}
+## 3.09
+a)
+# \(e^x\) är en primitiv funktion till sig själv
+b)
+# Primitiv funktion till \(e^{kx}\): \(\frac{e^{kx}}{k}\)
+$ G(x)=3\cdot\frac{e^{2x}}{2}=\frac32e^{2x}
+c)
+# \(\sin x\) ger \(-\cos x\) och \(\cos x\) ger \(\sin x\)
+$ H(x)=4\sin x-2\cdot(-\cos x)=4\sin x+2\cos x
+d)
+# Primitiv funktion till \(\frac1x\): \(\ln x\)
+## 3.12
+a)
+# Primitiv funktion till \(x^n\): \(\frac{x^{n+1}}{n+1}\)
+$ F(x)=\frac{6x^3}{3}=2x^3
+b)
+# Primitiv funktion till \(x^n\): \(\frac{x^{n+1}}{n+1}\)
+$ F(x)=\frac{4x^4}{4}-\frac{2x^2}{2}=x^4-x^2
+c)
+# \(e^x\) är en primitiv funktion till sig själv
+Faktorn 3 följer med.
+d)
+# Primitiv funktion till \(\frac1x\): \(\ln x\)
+Faktorn 5 följer med.
+## 3.14
+a)
+# Primitiv funktion till \(x^n\): \(\frac{x^{n+1}}{n+1}\)
+$ F(x)=\frac{8x^4}{4}=2x^4
+b)
+# \(e^x\) är en primitiv funktion till sig själv
+Konstanten \(-2\) ger termen \(-2x\).
+c)
+# Primitiv funktion till \(\frac1x\): \(\ln x\)
+Faktorn 3 följer med.
+d)
+# \(\sin x\) ger \(-\cos x\) och \(\cos x\) ger \(\sin x\)
+$ F(x)=4\cdot(-\cos x)+3\sin x=-4\cos x+3\sin x
+## 3.16
+a)
+# Alla primitiva funktioner: lägg till \(C\)
+$ F(x)=x^4+C
+# Villkoret \(F(1)=5\) ger \(C\)
+$ 1^4+C=5\quad\Leftrightarrow\quad C=4
+b)
+# Alla primitiva funktioner: lägg till \(C\)
+$ F(x)=2e^x+C
+# Villkoret \(F(0)=3\) ger \(C\)
+$ 2e^0+C=3\quad\Leftrightarrow\quad C=1
+c)
+# Alla primitiva funktioner: lägg till \(C\)
+$ F(x)=\sin x+C
+# Villkoret \(F\left(\frac\pi2\right)=4\) ger \(C\)
+$ \sin\frac\pi2+C=4\quad\Leftrightarrow\quad C=3
+## 3.23
+a)
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \int_0^2(3x^2+1)\,dx=\left[x^3+x\right]_0^2=(8+2)-0=10
+b)
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \int_1^3(2x-4)\,dx=\left[x^2-4x\right]_1^3=(9-12)-(1-4)=0
+Arean under \(x\)-axeln är lika stor som arean över den.
+c)
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \int_{-1}^{1}x^2\,dx=\left[\frac{x^3}{3}\right]_{-1}^{1}=\frac13-\left(-\frac13\right)=\frac23
+d)
+# Skriv \(\sqrt x\) som \(x^{1/2}\)
+$ \int_0^4x^{1/2}\,dx=\left[\frac23x^{3/2}\right]_0^4
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \frac23\cdot4^{3/2}-0=\frac23\cdot8=\frac{16}{3}
+## 3.141
+# Trigonometriska ettan: \(\sin^2x+\cos^2x=1\)
+$ \int_0^{\pi/2}(1+2\sin x)\,dx=\left[x-2\cos x\right]_0^{\pi/2}
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \left(\frac\pi2-0\right)-(0-2)=\frac\pi2+2
+## 3.24
+a)
+# Primitiv funktion till \(x^n\): \(\frac{x^{n+1}}{n+1}\)
+$ F(x)=\frac{3x^3}{3}+4x=x^3+4x
+# Kontrollera genom att derivera
+$ F'(x)=3x^2+4
+b)
+# Primitiv funktion till \(x^n\): \(\frac{x^{n+1}}{n+1}\)
+$ F(x)=\frac{2x^{-2}}{-2}-\frac{5x^2}{2}=-x^{-2}-\frac52x^2
+# Kontrollera genom att derivera
+$ F'(x)=2x^{-3}-5x
+c)
+# Primitiv funktion till \(e^{kx}\): \(\frac{e^{kx}}{k}\)
+$ F(x)=\frac{e^{2x}}{2}=\frac12e^{2x}
+# Kontrollera genom att derivera
+$ F'(x)=\frac12\cdot2e^{2x}=e^{2x}
+d)
+# Primitiv funktion till \(\cos(kx)\): \(\frac{\sin(kx)}{k}\)
+$ F(x)=\frac13\sin(3x)
+# Kontrollera genom att derivera
+$ F'(x)=\frac13\cdot3\cos(3x)=\cos(3x)
+= \(F(x)=\frac13\sin(3x)\).
+## 3.29
+a)
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \int_0^1e^x\,dx=\left[e^x\right]_0^1=e^1-e^0=e-1
+b)
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \int_1^e\frac1x\,dx=\left[\ln x\right]_1^e=\ln e-\ln1=1-0=1
+c)
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \int_0^{\pi/2}\cos x\,dx=\left[\sin x\right]_0^{\pi/2}=1-0=1
+d)
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \int_0^{\pi}\sin x\,dx=\left[-\cos x\right]_0^{\pi}=1-(-1)=2
+## 3.34
+a)
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \int_0^2(3x^2+2)\,dx=\left[x^3+2x\right]_0^2=(8+4)-0=12
+b)
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \int_0^{\pi/2}\cos x\,dx=\left[\sin x\right]_0^{\pi/2}=1-0=1
+c)
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \int_1^e\frac1x\,dx=\left[\ln x\right]_1^e=\ln e-\ln1=1-0=1
+d)
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \int_0^1e^x\,dx=\left[e^x\right]_0^1=e^1-e^0=e-1
+## 3.234
+# Beräkna integralen med ett digitalt verktyg
+$ \int_0^2e^{-x^2}\,dx\approx0,882
+\(e^{-x^2}\) har ingen primitiv funktion som går att skriva med de vanliga funktionerna.
+= Integralen är cirka 0,882.
+## 3.409
+# Primitiv funktion till \(\cos x\): \(\sin x\)
+Faktorn 3 följer med.
+= Till exempel \(F(x)=3\sin x\).
+## 3.148
+# Produktregeln baklänges: \(g\cdot h\) är en primitiv funktion
+$ \int_1^e\left(g'(x)h(x)+g(x)h'(x)\right)dx=\left[g(x)h(x)\right]_1^e=\left[x^2\ln x\right]_1^e
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ e^2\ln e-1^2\ln1=e^2-0=e^2
+## 3.142
+# Trigonometriska ettan: \(\sin^2x+\cos^2x=1\)
+$ \int_0^{\pi}(1-\cos x)\,dx=\left[x-\sin x\right]_0^{\pi}
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ (\pi-0)-(0-0)=\pi
+## 3.36
+a)
+# Primitiv funktion till \(\cos(kx)\): \(\frac{\sin(kx)}{k}\)
+$ \int_0^{\pi}\cos(2x)\,dx=\left[\frac{\sin(2x)}{2}\right]_0^{\pi}=0-0=0
+b)
+# Primitiv funktion till \(\sin(kx)\): \(-\frac{\cos(kx)}{k}\)
+$ \int_0^{\pi/2}2\sin(2x)\,dx=\left[-\cos(2x)\right]_0^{\pi/2}=(-\cos\pi)-(-\cos0)=1-(-1)=2
+c)
+# Primitiv funktion till \(\cos(kx)\): \(\frac{\sin(kx)}{k}\)
+$ \int_0^{\pi/8}4\cos(4x)\,dx=\left[\sin(4x)\right]_0^{\pi/8}=1-0=1
+d)
+# Primitiv funktion till \(\sin(kx)\): \(-\frac{\cos(kx)}{k}\)
+$ \int_0^{\pi/6}6\sin(3x)\,dx=\left[-2\cos(3x)\right]_0^{\pi/6}=0-(-2)=2
+## 3.38
+a)
+# Primitiv funktion till \(x^n\): \(\frac{x^{n+1}}{n+1}\)
+$ F(x)=\frac{6x^3}{3}-\frac{4x^2}{2}+3x=2x^3-2x^2+3x
+b)
+# Primitiv funktion till \(e^{kx}\): \(\frac{e^{kx}}{k}\)
+$ F(x)=5\cdot\frac{e^{2x}}{2}=\frac52e^{2x}
+c)
+# Primitiv funktion till \(\cos(kx)\): \(\frac{\sin(kx)}{k}\)
+$ F(x)=4\cdot\frac{\sin(3x)}{3}=\frac43\sin(3x)
+= \(F(x)=\frac43\sin(3x)\).
+d)
+# Primitiv funktion till \(\frac1x\): \(\ln x\)
+Faktorn 3 följer med.
+## 3.40
+a)
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \int_0^2(3x^2+1)\,dx=\left[x^3+x\right]_0^2=(8+2)-0=10
+b)
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \int_0^{\pi/2}\cos x\,dx=\left[\sin x\right]_0^{\pi/2}=1-0=1
+c)
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \int_1^e\frac1x\,dx=\left[\ln x\right]_1^e=\ln e-\ln1=1-0=1
+d)
+# Primitiv funktion till \(e^{kx}\): \(\frac{e^{kx}}{k}\)
+$ \int_0^12e^{2x}\,dx=\left[e^{2x}\right]_0^1=e^2-e^0=e^2-1
+## 3.145
+# Primitiv funktion till \(e^{kx}\): \(\frac{e^{kx}}{k}\)
+För \(e^{-x}\) är \(k=-1\).
+$ \int_0^{\ln2}(e^x+e^{-x})\,dx=\left[e^x-e^{-x}\right]_0^{\ln2}
+# Använd \(e^{\ln2}=2\) och \(e^{-\ln2}=\frac12\)
+$ \left(2-\frac12\right)-(1-1)=\frac32
+## 3.44
+a)
+# Dela upp området i trianglar
+Mellan 0 och 2 ligger en triangel med arean 2 ovanför \(x\)-axeln. Mellan 2 och 5 finns en triangel över och en lika stor under axeln, så de tar ut varandra. Grafen skär \(x\)-axeln även för \(x=7\).
+# Area under \(x\)-axeln räknas negativt
+Mellan 5 och 7 är arean \(\frac{2\cdot2}{2}=2\) under axeln. Mellan 7 och 8 är den \(\frac{1\cdot1}{2}=0,5\) över axeln.
+$ \int_0^8f(x)\,dx=2+0-2+0,5=0,5
+b)
+# Räkna alla areor som positiva
+Mellan 2 och 5 är de två trianglarna \(\frac{1,5\cdot2}{2}=1,5\) vardera.
+$ 2+1,5+1,5+2+0,5=7,5
+## 3.150
+# Produktregeln baklänges: \(g\cdot h\) är en primitiv funktion
+$ \int_0^1\left(g'(x)h(x)+g(x)h'(x)\right)dx=\left[g(x)h(x)\right]_0^1=\left[\frac{x^3}{x+1}\right]_0^1
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \frac12-0=\frac12
+## 3.144
+# Derivatan av \(\tan x\) är \(1+\tan^2x\)
+$ \int_0^{\pi/4}(1+\tan^2x)\,dx=\left[\tan x\right]_0^{\pi/4}
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \tan\frac\pi4-\tan0=1-0=1
+## 3.146
+# Produktregeln baklänges: \(g\cdot h\) är en primitiv funktion
+$ \int_0^{\pi/2}\left(g'(x)h(x)+g(x)h'(x)\right)dx=\left[g(x)h(x)\right]_0^{\pi/2}=\left[x^2\sin x\right]_0^{\pi/2}
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \left(\frac\pi2\right)^2\cdot\sin\frac\pi2-0=\frac{\pi^2}{4}
+## 3.235
+# Beräkna integralen med ett digitalt verktyg
+$ \int_0^{\pi}\sin\left(\frac{x^2}{2}\right)dx\approx0,846
+Ställ in räknaren på radianer.
+= Integralen är cirka 0,846.
+## 3.410
+# Primitiv funktion till \(e^{kx}\): \(\frac{e^{kx}}{k}\)
+$ F(x)=2\cdot\frac{e^{2x}}{2}=e^{2x}
+= Till exempel \(F(x)=e^{2x}\).
+## 3.45
+a)
+# Alla primitiva funktioner: lägg till \(C\)
+$ F(x)=x^2+C
+# Villkoret \(F(0)=3\) ger \(C\)
+$ 0^2+C=3\quad\Leftrightarrow\quad C=3
+b)
+# Alla primitiva funktioner: lägg till \(C\)
+$ F(x)=x^3+C
+# Villkoret \(F(1)=5\) ger \(C\)
+$ 1^3+C=5\quad\Leftrightarrow\quad C=4
+c)
+# Alla primitiva funktioner: lägg till \(C\)
+$ F(x)=e^x+C
+# Villkoret \(F(0)=0\) ger \(C\)
+$ e^0+C=0\quad\Leftrightarrow\quad C=-1
+d)
+# Alla primitiva funktioner: lägg till \(C\)
+$ F(x)=\sin x+C
+# Villkoret \(F\left(\frac\pi2\right)=4\) ger \(C\)
+$ \sin\frac\pi2+C=4\quad\Leftrightarrow\quad C=3
+## 3.47
+a)
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \int_0^23x^2\,dx=\left[x^3\right]_0^2=8-0=8
+b)
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \int_1^3(2x+1)\,dx=\left[x^2+x\right]_1^3=(9+3)-(1+1)=10
+c)
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \int_0^1e^x\,dx=\left[e^x\right]_0^1=e^1-e^0=e-1
+d)
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \int_0^{\pi/6}\cos x\,dx=\left[\sin x\right]_0^{\pi/6}=\frac12-0=\frac12
+## 3.48
+# Beräkna integralen uttryckt i \(a\) och \(b\)
+$ I(a,b)=\left[9x-\frac{x^3}{3}\right]_a^b=9(b-a)-\frac{b^3-a^3}{3}
+# Sätt \(I(a,b)=0\) och dela med \(b-a\)
+\(b^3-a^3=(b-a)(b^2+ab+a^2)\), och \(b-a\) är inte noll.
+$ 9-\frac{a^2+ab+b^2}{3}=0\quad\Leftrightarrow\quad a^2+ab+b^2=27
+# Inför mittpunkten \(m\) och längden \(d\)
+Sätt \(a=m-\frac d2\) och \(b=m+\frac d2\).
+$ 3m^2+\frac{d^2}{4}=27\quad\Leftrightarrow\quad d^2=108-12m^2
+# Störst längd när \(m=0\)
+$ d=\sqrt{108}=6\sqrt3
+Intervallet är då symmetriskt kring origo, \(a=-3\sqrt3\) och \(b=3\sqrt3\).
+= Den största längden är \(6\sqrt3\), eftersom \(d^2=108-12m^2\) är störst när intervallets mittpunkt är \(m=0\).
+## 3.60
+a)
+# Primitiv funktion till \(e^{kx}\): \(\frac{e^{kx}}{k}\)
+$ \int_0^1e^{2x}\,dx=\left[\frac{e^{2x}}{2}\right]_0^1=\frac{e^2}{2}-\frac12=\frac{e^2-1}{2}
+b)
+# Primitiv funktion till \(\sin(kx)\): \(-\frac{\cos(kx)}{k}\)
+$ \int_0^{\pi/4}\sin(2x)\,dx=\left[-\frac{\cos(2x)}{2}\right]_0^{\pi/4}=0-\left(-\frac12\right)=\frac12
+c)
+# Primitiv funktion till \(\cos(kx)\): \(\frac{\sin(kx)}{k}\)
+$ \int_0^{\pi/6}\cos(3x)\,dx=\left[\frac{\sin(3x)}{3}\right]_0^{\pi/6}=\frac13-0=\frac13
+d)
+# Primitiv funktion till \((kx+m)^n\): \(\frac{(kx+m)^{n+1}}{k(n+1)}\)
+$ \int_0^1(3x+1)^2\,dx=\left[\frac{(3x+1)^3}{9}\right]_0^1=\frac{64}{9}-\frac19=7
+## 3.67
+# Beräkna integralen uttryckt i \(k\)
+$ \int_0^2(kx+1)\,dx=\left[\frac{kx^2}{2}+x\right]_0^2=2k+2
+# Sätt integralen lika med 10
+$ 2k+2=10\quad\Leftrightarrow\quad k=4
+## 3.68
+a)
+# Primitiv funktion till \(x^n\): \(\frac{x^{n+1}}{n+1}\)
+$ F(x)=\frac{x^{-1}}{-1}=-x^{-1}
+b)
+# Skriv \(\sqrt x\) som \(x^{1/2}\)
+$ F(x)=\frac{x^{3/2}}{3/2}=\frac23x^{3/2}
+c)
+# Primitiv funktion till \(\cos x\): \(\sin x\)
+Faktorn 2 följer med.
+d)
+# Primitiv funktion till \(\sin x\): \(-\cos x\)
+Faktorn 5 följer med.
+## 3.72
+a)
+# Primitiv funktion till \(\cos x\): \(\sin x\)
+Faktorn 4 följer med.
+b)
+# Primitiv funktion till \(\sin x\): \(-\cos x\)
+Faktorn 3 följer med.
+c)
+# Primitiv funktion till \(e^{kx}\): \(\frac{e^{kx}}{k}\)
+$ H(x)=2\cdot\frac{e^{2x}}{2}=e^{2x}
+d)
+# Primitiv funktion till \(\frac1x\): \(\ln x\)
+Faktorn 5 följer med.
+## 3.75
+a)
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \int_0^{\pi}\sin x\,dx=\left[-\cos x\right]_0^{\pi}=1-(-1)=2
+b)
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \int_0^{2\pi}\cos x\,dx=\left[\sin x\right]_0^{2\pi}=0-0=0
+c)
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \int_0^{\pi/2}2\sin x\,dx=\left[-2\cos x\right]_0^{\pi/2}=0-(-2)=2
+d)
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \int_0^{\pi/3}3\cos x\,dx=\left[3\sin x\right]_0^{\pi/3}=3\cdot\frac{\sqrt3}{2}-0=\frac{3\sqrt3}{2}
+## 3.143
+# Dubbla vinkeln: \(\sin x\cos x=\frac12\sin(2x)\)
+$ \int_0^{\pi/2}\left(1+\frac12\sin(2x)\right)dx=\left[x-\frac{\cos(2x)}{4}\right]_0^{\pi/2}
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \left(\frac\pi2+\frac14\right)-\left(0-\frac14\right)=\frac\pi2+\frac12
+## 3.149
+# Produktregeln baklänges: \(g\cdot h\) är en primitiv funktion
+$ \int_0^{\pi}\left(g'(x)h(x)+g(x)h'(x)\right)dx=\left[g(x)h(x)\right]_0^{\pi}=\left[x\cos x\right]_0^{\pi}
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \pi\cos\pi-0=-\pi
+## 3.147
+# Produktregeln baklänges: \(g\cdot h\) är en primitiv funktion
+$ \int_0^{\ln2}\left(g'(x)h(x)+g(x)h'(x)\right)dx=\left[g(x)h(x)\right]_0^{\ln2}=\left[(x+1)e^x\right]_0^{\ln2}
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ (\ln2+1)\cdot2-1\cdot1=1+2\ln2
+## 3.236
+# Beräkna integralen med ett digitalt verktyg
+$ \int_1^4\frac{\ln(x^2+1)}{x+1}\,dx\approx1,597
+= Integralen är cirka 1,597.
+## 3.411
+# \(\sin x\) ger \(-\cos x\) och \(\cos x\) ger \(\sin x\)
+$ \int_0^{\pi/2}(2\sin x+\cos x)\,dx=\left[-2\cos x+\sin x\right]_0^{\pi/2}
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ (0+1)-(-2+0)=3
+= 3.
+## 3.82
+a)
+# Primitiv funktion till \(x^n\): \(\frac{x^{n+1}}{n+1}\)
+$ F(x)=\frac{12x^3}{3}-\frac{6x^2}{2}+x=4x^3-3x^2+x
+b)
+# \(e^x\) är en primitiv funktion till sig själv
+Faktorn 5 följer med.
+c)
+# Primitiv funktion till \(\cos x\): \(\sin x\)
+Faktorn 4 följer med.
+d)
+# Primitiv funktion till \(\frac1x\): \(\ln x\)
+Faktorn 3 följer med.
+## 3.85
+a)
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \int_{-1}^{1}x^2\,dx=\left[\frac{x^3}{3}\right]_{-1}^{1}=\frac13-\left(-\frac13\right)=\frac23
+b)
+# \(x^3\) är en udda funktion
+Intervallet är symmetriskt kring 0. Arean under \(x\)-axeln är lika stor som arean över den, så integralen är 0.
+c)
+# Skriv \(\frac{1}{\sqrt x}\) som \(x^{-1/2}\)
+$ \int_1^4x^{-1/2}\,dx=\left[2\sqrt x\right]_1^4=4-2=2
+d)
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \int_1^e\frac3x\,dx=\left[3\ln x\right]_1^e=3-0=3
+## 3.88
+a)
+# Primitiv funktion till \(x^n\): \(\frac{x^{n+1}}{n+1}\)
+$ F(x)=\frac{3x^3}{3}=x^3
+b)
+# Primitiv funktion till \(e^{kx}\): \(\frac{e^{kx}}{k}\)
+$ F(x)=\frac{e^{2x}}{2}=\frac12e^{2x}
+c)
+# Primitiv funktion till \(\cos(kx)\): \(\frac{\sin(kx)}{k}\)
+$ F(x)=\frac{\sin(3x)}{3}=\frac13\sin(3x)
+= \(F(x)=\frac13\sin(3x)\).
+d)
+# Primitiv funktion till \(\frac1x\): \(\ln x\)
+## 3.90
+a)
+# Medelvärdet: \(\frac{1}{b-a}\int_a^bf(x)\,dx\)
+$ \frac{1}{3-0}\int_0^3x^2\,dx=\frac13\left[\frac{x^3}{3}\right]_0^3=\frac13\cdot9=3
+b)
+# Medelvärdet: \(\frac{1}{b-a}\int_a^bg(x)\,dx\)
+$ \frac{1}{5-1}\int_1^5(2x+1)\,dx=\frac14\left[x^2+x\right]_1^5=\frac14\cdot(30-2)=7
+## 3.104
+a)
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \int_0^32x\,dx=\left[x^2\right]_0^3=9-0=9
+b)
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \int_1^23x^2\,dx=\left[x^3\right]_1^2=8-1=7
+c)
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \int_0^{\pi}\sin x\,dx=\left[-\cos x\right]_0^{\pi}=1-(-1)=2
+d)
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \int_0^{\ln3}e^x\,dx=\left[e^x\right]_0^{\ln3}=3-1=2
+## 3.109
+# Alla primitiva funktioner: lägg till \(C\)
+$ F(x)=x^3-2x^2+2x+C
+# Villkoret \(F(1)=5\) ger \(C\)
+$ 1-2+2+C=5\quad\Leftrightarrow\quad C=4
+## 3.112
+a)
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \int_0^2(4-x^2)\,dx=\left[4x-\frac{x^3}{3}\right]_0^2=\left(8-\frac83\right)-0=\frac{16}{3}
+b)
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \int_0^3(6-2x)\,dx=\left[6x-x^2\right]_0^3=(18-9)-0=9
+c)
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \int_{-1}^2(2x+3)\,dx=\left[x^2+3x\right]_{-1}^2=(4+6)-(1-3)=12
+d)
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \int_0^1(3x^2-2x+1)\,dx=\left[x^3-x^2+x\right]_0^1=(1-1+1)-0=1
+## 3.115
+a)
+# Primitiv funktion till \(x^n\): \(\frac{x^{n+1}}{n+1}\)
+$ F(x)=\frac{9x^3}{3}+\frac{2x^2}{2}-5x=3x^3+x^2-5x
+b)
+# Primitiv funktion till \(\cos x\): \(\sin x\)
+c)
+# \(e^x\) är en primitiv funktion till sig själv
+Faktorn 5 följer med.
+d)
+# Primitiv funktion till \(\frac1x\): \(\ln x\)
+Faktorn 7 följer med.
+## 3.165
+a)
+# Primitiv funktion till \(x^n\): \(\frac{x^{n+1}}{n+1}\)
+$ F(x)=\frac{x^4}{4}
+b)
+# Primitiv funktion till \(x^n\): \(\frac{x^{n+1}}{n+1}\)
+$ F(x)=\frac{4x^2}{2}=2x^2
+c)
+# En konstant \(k\) ger termen \(kx\)
+Derivatan av \(x\) är 1.
+d)
+# Primitiv funktion till \(x^n\): \(\frac{x^{n+1}}{n+1}\)
+$ F(x)=\frac{x^{-1}}{-1}=-x^{-1}
+## 3.166
+a)
+# Primitiv funktion till \(\sin x\): \(-\cos x\)
+Derivatan av \(-\cos x\) är \(\sin x\).
+b)
+# Primitiv funktion till \(\cos x\): \(\sin x\)
+c)
+# \(e^x\) är en primitiv funktion till sig själv
+d)
+# Primitiv funktion till \(\frac1x\): \(\ln x\)
+## 3.412
+# Beräkna integralen uttryckt i \(a\)
+$ \int_0^1(ax+1)\,dx=\left[\frac{ax^2}{2}+x\right]_0^1=\frac a2+1
+# Sätt integralen lika med 4
+$ \frac a2+1=4\quad\Leftrightarrow\quad a=6
+= \(a=6\).
+## 3.167
+a)
+# Primitiv funktion till \(x^n\): \(\frac{x^{n+1}}{n+1}\)
+$ F(x)=\frac{3x^3}{3}+\frac{2x^2}{2}=x^3+x^2
+b)
+# \(e^x\) är en primitiv funktion till sig själv
+Faktorn 5 följer med.
+c)
+# Primitiv funktion till \(\cos x\): \(\sin x\)
+Faktorn 2 följer med.
+d)
+# Primitiv funktion till \(\frac1x\): \(\ln x\)
+Faktorn 4 följer med.
+## 3.168
+a)
+# Primitiv funktion till \((kx+m)^n\): \(\frac{(kx+m)^{n+1}}{k(n+1)}\)
+$ F(x)=\frac{(2x+1)^3}{2\cdot3}=\frac{(2x+1)^3}{6}
+b)
+# Primitiv funktion till \(e^{kx}\): \(\frac{e^{kx}}{k}\)
+Här är \(k=3\).
+c)
+# Primitiv funktion till \(\cos(kx)\): \(\frac{\sin(kx)}{k}\)
+Här är \(k=2\).
+d)
+# Primitiv funktion till \(\frac{1}{kx+m}\): \(\frac{\ln(kx+m)}{k}\)
+Här är \(k=4\) och \(m=1\).
+## 3.169
+a)
+# Primitiv funktion till \(x^n\): \(\frac{x^{n+1}}{n+1}\)
+$ F(x)=\frac{2x^5}{5}-\frac{5x^3}{3}+3x=\frac25x^5-\frac53x^3+3x
+b)
+# Primitiv funktion till \(x^n\): \(\frac{x^{n+1}}{n+1}\)
+$ F(x)=\frac{6x^3}{3}-\frac{4x^2}{2}=2x^3-2x^2
+c)
+# Primitiv funktion till \(x^n\): \(\frac{x^{n+1}}{n+1}\)
+$ F(x)=\frac{x^{-2}}{-2}=-\frac{1}{2x^2}
+d)
+# En konstant \(k\) ger termen \(kx\)
+Derivatan av \(7x\) är 7.
+## 3.170
+a)
+# Primitiv funktion till \(\sin x\): \(-\cos x\)
+Faktorn 2 följer med.
+b)
+# Primitiv funktion till \(\cos x\): \(\sin x\)
+Faktorn 3 följer med.
+c)
+# \(e^x\) är en primitiv funktion till sig själv
+Faktorn 4 följer med.
+d)
+# Primitiv funktion till \(\frac1x\): \(\ln x\)
+Faktorn 5 följer med.
+## 3.171
+a)
+# Primitiv funktion till \(x^n\): \(\frac{x^{n+1}}{n+1}\)
+$ F(x)=\frac{5x^4}{4}-\frac{6x^2}{2}=\frac54x^4-3x^2
+b)
+# Primitiv funktion till \(x^n\): \(\frac{x^{n+1}}{n+1}\)
+$ F(x)=\frac{2x^3}{3}+3x=\frac23x^3+3x
+c)
+# \(e^x\) är en primitiv funktion till sig själv
+Faktorn 7 följer med.
+d)
+# \(\sin x\) ger \(-\cos x\) och \(\cos x\) ger \(\sin x\)
+$ F(x)=-\cos x+\sin x
+## 3.172
+a)
+# Primitiv funktion till \((kx+m)^n\): \(\frac{(kx+m)^{n+1}}{k(n+1)}\)
+$ F(x)=\frac{(3x-2)^3}{3\cdot3}=\frac{(3x-2)^3}{9}
+b)
+# Primitiv funktion till \(e^{kx}\): \(\frac{e^{kx}}{k}\)
+Här är \(k=2\).
+c)
+# Primitiv funktion till \(\sin(kx)\): \(-\frac{\cos(kx)}{k}\)
+Här är \(k=4\).
+d)
+# Primitiv funktion till \(\frac{1}{kx+m}\): \(\frac{\ln(kx+m)}{k}\)
+Här är \(k=2\) och \(m=3\).
+## 3.173
+a)
+# Primitiv funktion till \(x^n\): \(\frac{x^{n+1}}{n+1}\)
+$ F(x)=\frac{x^6}{6}
+b)
+# Primitiv funktion till \(x^n\): \(\frac{x^{n+1}}{n+1}\)
+$ F(x)=\frac{x^{1/2}}{1/2}=2\sqrt x
+c)
+# Primitiv funktion till \(x^n\): \(\frac{x^{n+1}}{n+1}\)
+$ F(x)=\frac{3x^3}{3}-\frac{4x^2}{2}+x=x^3-2x^2+x
+d)
+# Skriv \(\frac{2}{x^2}\) som \(2x^{-2}\)
+$ F(x)=\frac{2x^{-1}}{-1}=-\frac2x
+## 3.174
+a)
+# Primitiv funktion till \(\sin(kx)\): \(-\frac{\cos(kx)}{k}\)
+Här är \(k=2\).
+b)
+# Primitiv funktion till \(\cos(kx)\): \(\frac{\sin(kx)}{k}\)
+Här är \(k=3\).
+c)
+# Primitiv funktion till \(e^{kx}\): \(\frac{e^{kx}}{k}\)
+Här är \(k=-1\).
+$ F(x)=\frac{e^{-x}}{-1}=-e^{-x}
+d)
+# Primitiv funktion till \(\frac{1}{kx+m}\): \(\frac{\ln(kx+m)}{k}\)
+Här är \(k=1\) och \(m=2\).
+## 3.175
+a)
+# Primitiv funktion till \(x^n\): \(\frac{x^{n+1}}{n+1}\)
+$ F(x)=\frac{4x^4}{4}+\frac{x^2}{2}=x^4+\frac12x^2
+b)
+# Primitiv funktion till \(x^n\): \(\frac{x^{n+1}}{n+1}\)
+$ F(x)=\frac{6x^6}{6}-2x=x^6-2x
+c)
+# Ta en term i taget
+\(e^x\) är en primitiv funktion till sig själv, och \(\cos x\) ger \(\sin x\).
+$ F(x)=2e^x+3\sin x
+d)
+# Primitiv funktion till \(\frac1x\): \(\ln x\)
+Faktorn 4 följer med.
+## 3.176
+a)
+# Primitiv funktion till \((kx+m)^n\): \(\frac{(kx+m)^{n+1}}{k(n+1)}\)
+$ F(x)=\frac{(4x+1)^4}{4\cdot4}=\frac{(4x+1)^4}{16}
+b)
+# Primitiv funktion till \(e^{kx}\): \(\frac{e^{kx}}{k}\)
+Här är \(k=5\).
+c)
+# Primitiv funktion till \(\cos(kx)\): \(\frac{\sin(kx)}{k}\)
+Här är \(k=\frac12\), och \(\frac{1}{1/2}=2\).
+d)
+# Primitiv funktion till \(\frac{1}{kx+m}\): \(\frac{\ln(kx+m)}{k}\)
+Här är \(k=3\) och \(m=-1\).
+## 3.238
+# Hitta teckenbytet: \(\sin x=0,2x\)
+Rita \(y=\sin x\) och \(y=0,2x\). I intervallet skär de varandra för \(x=0\) och
+$ x\approx2,596
+Sinuskurvan ligger överst före skärningen och linjen överst efter.
+# Dela upp integralen vid teckenbytet
+$ \int_0^{2,596}(\sin x-0,2x)\,dx+\int_{2,596}^5(0,2x-\sin x)\,dx\approx4,145
+# Varför teckenbytet är viktigt
+Utan absolutbelopp räknas delen efter skärningen negativt. Då tar den ut en del av den första arean.
+= Integralen är cirka 4,145. Vid teckenbytet måste man byta ordning i differensen, annars tar positiva och negativa delar ut varandra.
+## 3.413
+# Beräkna integralen med \(G\)
+$ \int_a^bf(x)\,dx=G(b)-G(a)
+# Sätt in \(G(x)=F(x)+7\)
+$ G(b)-G(a)=(F(b)+7)-(F(a)+7)=F(b)-F(a)
+Konstanten försvinner, så värdet blir detsamma som med \(F\).
+## 3.199
+# Alla primitiva funktioner: lägg till \(C\)
+$ f(x)=x^3-2x^2+x+C
+# Villkoret \(f(0)=5\) ger \(C\)
+$ 0+C=5\quad\Leftrightarrow\quad C=5
+## 3.204
+a)
+# Primitiv funktion till \(x^n\): \(\frac{x^{n+1}}{n+1}\)
+$ F(x)=\frac{6x^6}{6}-\frac{4x^2}{2}=x^6-2x^2
+b)
+# Primitiv funktion till \(\frac1x\): \(\ln x\)
+Faktorn 3 följer med.
+c)
+# Primitiv funktion till \(e^{kx}\): \(\frac{e^{kx}}{k}\)
+$ H(x)=5\cdot\frac{e^{2x}}{2}=\frac52e^{2x}
+d)
+# \(\sin x\) ger \(-\cos x\) och \(\cos x\) ger \(\sin x\)
+$ P(x)=4\sin x-2\cdot(-\cos x)=4\sin x+2\cos x
+## 3.205
+a)
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \int_0^2(3x^2+1)\,dx=\left[x^3+x\right]_0^2=(8+2)-0=10
+b)
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \int_1^e\frac2x\,dx=\left[2\ln x\right]_1^e=2-0=2
+c)
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \int_0^{\pi/2}3\cos x\,dx=\left[3\sin x\right]_0^{\pi/2}=3-0=3
+d)
+# Primitiv funktion till \(e^{kx}\): \(\frac{e^{kx}}{k}\)
+$ \int_0^14e^{2x}\,dx=\left[2e^{2x}\right]_0^1=2e^2-2=2(e^2-1)
+## 3.213
+a)
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \int_0^1(4x^3-2x)\,dx=\left[x^4-x^2\right]_0^1=(1-1)-0=0
+b)
+# Primitiv funktion till \(x^n\): \(\frac{x^{n+1}}{n+1}\)
+$ \int_1^4x^{-1/2}\,dx=\left[2\sqrt x\right]_1^4=4-2=2
+c)
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \int_0^{\pi}3\sin x\,dx=\left[-3\cos x\right]_0^{\pi}=3-(-3)=6
+d)
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \int_0^23e^x\,dx=\left[3e^x\right]_0^2=3e^2-3=3(e^2-1)
+## 3.217
+a)
+# Primitiv funktion till \(x^n\): \(\frac{x^{n+1}}{n+1}\)
+$ F(x)=\frac{5x^5}{5}+\frac{2x^2}{2}=x^5+x^2
+b)
+# \(e^x\) är en primitiv funktion till sig själv
+Faktorn 4 följer med.
+c)
+# Primitiv funktion till \(\frac1x\): \(\ln x\)
+Faktorn 2 följer med.
+d)
+# \(\sin x\) ger \(-\cos x\) och \(\cos x\) ger \(\sin x\)
+$ F(x)=3\cdot(-\cos x)+5\sin x=-3\cos x+5\sin x
+## 3.222
+? Beräkna integralen uttryckt i \(a\) och sätt den lika med 12.
+# Beräkna integralen uttryckt i \(a\)
+$ \int_0^3(ax+1)\,dx=\left[\frac{ax^2}{2}+x\right]_0^3=4,5a+3
+# Sätt integralen lika med 12
+$ 4,5a+3=12\quad\Leftrightarrow\quad a=2
+= \(a=2\).
+## 3.233
+# Beräkna integralen uttryckt i \(a\)
+$ \int_0^ax^2\,dx=\left[\frac{x^3}{3}\right]_0^a=\frac{a^3}{3}
+# Sätt integralen lika med 9
+$ \frac{a^3}{3}=9\quad\Leftrightarrow\quad a^3=27\quad\Leftrightarrow\quad a=3
+## 3.482
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \int_1^32\,dx=\left[2x\right]_1^3=6-2=4
+# Kontrollera med arean
+Området är en rektangel med bredden \(3-1=2\) och höjden 2.
+$ 2\cdot2=4
+= 4.
+## 3.520
+# Beräkna integralen uttryckt i \(a\)
+$ \int_0^a\sin x\,dx=\left[-\cos x\right]_0^a=1-\cos a
+# Sätt integralen lika med 1,5
+$ 1-\cos a=1,5\quad\Leftrightarrow\quad\cos a=-\frac12
+I intervallet är \(a=\frac{2\pi}{3}\).
+# Rimlighet: hela bågen har arean 2
+1,5 är mer än hälften av 2, så \(a\) ska vara större än \(\frac\pi2\). Det stämmer.
+= \(a=\frac{2\pi}{3}\approx2,094\).
+## 4.621
+# Primitiv funktion till \(\sin x\): \(-\cos x\)
+$ \int_0^{\pi}\sin x\,dx=\left[-\cos x\right]_0^{\pi}
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ -\cos\pi-(-\cos0)=1-(-1)=2
+= 2.
+## 4.622
+# Beräkna integralen med ett digitalt verktyg
+$ \int_0^3e^{-x}\cos(x^2)\,dx\approx0,540
+Ställ in räknaren på radianer.
+= Integralen är cirka 0,540.
+## 4.623
+a)
+# Jämför areorna över och under \(x\)-axeln
+\(\sin(x^2)\) är positiv för \(0\lt x\lt\sqrt\pi\approx1,77\) och negativ för \(1,77\lt x\lt2,51\). Därefter är den positiv igen. De positiva areorna är sammanlagt störst.
+= Integralen är positiv.
+b)
+# Beräkna integralen med ett digitalt verktyg
+$ \int_0^3\sin(x^2)\,dx\approx0,774
+= Integralen är cirka 0,774.
+## 4.624
+# Jämför areorna över och under \(x\)-axeln
+Grafen ligger över axeln mellan 0 och \(\pi\) och under den mellan \(\pi\) och 4. Nämnaren \(1+x^2\) är mycket större när \(x\gt\pi\), så den negativa arean är liten. Integralen är positiv.
+# Beräkna integralen med ett digitalt verktyg
+$ \int_0^4\frac{\sin x}{1+x^2}\,dx\approx0,692
+= Integralen är positiv och har värdet \(0,692\).
+## 4.626
+a)
+# Jämför areorna över och under \(x\)-axeln
+\(\cos(x^2)\) är positiv för \(0\le x\lt\sqrt{\pi/2}\approx1,25\) och negativ mellan 1,25 och 2. Den positiva delen är längst och når höjden 1 under en stor del av sträckan.
+= Integralen är positiv.
+b)
+# Beräkna integralen med ett digitalt verktyg
+$ \int_0^2\cos(x^2)\,dx\approx0,461
+= Integralen är cirka 0,461.
+## 4.627
+# Beräkna integralen med ett digitalt verktyg
+$ \int_0^5e^{-0,3x}\sin x\,dx\approx0,918
+Sätt parentes runt exponenten och ställ in räknaren på radianer.
+= Integralen är cirka 0,918.
