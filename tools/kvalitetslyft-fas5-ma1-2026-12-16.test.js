@@ -1785,3 +1785,25 @@ test('linjara_funktioner (2.06–2.329): steglistor med rubriker och egna ledtr�
   }
   for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
 });
+
+test('linjara_funktioner (2.409–2.764, 8.10): steglistor, egna ledtrådar för k och m och inget ”en elev”', () => {
+  const ids = ['2.409', '2.410', '2.437', '2.438', '2.439', '2.440', '2.441', '2.442', '2.474', '2.475', '2.476', '2.477',
+    '2.478', '2.479', '8.10', '2.733', '2.754', '2.759', '2.764'];
+  const lt = new Map();
+  for (const id of ids) {
+    const q = bank.find(x => x.id === id);
+    assert.equal(q.omr, 'linjara_funktioner', id);
+    assert.doesNotMatch(q.t, /[Ee]levens?\b|en elev\b/, id);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.match(s, /facit-rubrik/, id);
+      assert.doesNotMatch(s, /Nyckelidé|Steg 1:|Slutsats:|<strong>Skilj|k = −|\\qquad|\\Rightarrow/, id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/<li><p class="facit-rubrik">/g) || []).length, id);
+      for (const m of s.matchAll(/\\\((.*?)\\\)|\\\[(.*?)\\\]/g)) assert.doesNotMatch((m[1] || m[2]).replace(/<[^>]*>/g, ''), /[<>]/, id);
+      const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(id + (d.etikett || '')));
+    }
+    if (q.kurs.includes('1a')) assert.doesNotMatch(JSON.stringify(q), /funktionsvärde|funktionsuttryck|riktningskoefficient/, id);
+  }
+  assert.doesNotMatch(bank.find(x => x.id === '2.764').s, /b=-3|\+b\\\)/);
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+});

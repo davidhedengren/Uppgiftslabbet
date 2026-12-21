@@ -2616,4 +2616,33 @@ Kontroller:
 - Låsta tester (`ma1-funktionstermer`, `ma1-xy`, `pq-formeln`, `rena-uppgifter`, `svarsetiketter` med flera) går
   igenom.
 
-Nästa: `linjara_funktioner`, andra delen (2.409–2.764 och 8.10).
+Nästa: `linjara_funktioner`, andra delen (2.409–2.764 och 8.10), se nedan.
+
+## `linjara_funktioner`, andra delen: 2.409–2.764 och 8.10
+
+Byggskript: `tools/bygg-fas5-ma1-linjara-funktioner-b-2026-12-21.py`. 17 av 19 uppgifter är ändrade.
+
+- 2.438 och 2.439 hade facit med ”Nyckelidé:”, ”Steg 1:” och ”Slutsats:”. De är nu steglistor där tom tank ger
+  \(h(t)=0\) och skärningen ger \((k_1-k_2)x=0\). 2.438 avslutas med en kontroll.
+- 2.474–2.479 (k och m ur formel och graf) saknade rubriker, skrev ”k = −3” i löptext och hade två gemensamma
+  ledtrådar. Varje uppgift har nu egna rubriker och en egen ledtråd. Grafuppgifterna räknar lutningen med
+  \(k=\dfrac{\Delta y}{\Delta x}\) mellan de markerade punkterna. Avläsningarna är kontrollerade mot figurerna.
+- 2.409, 2.437 och 2.440 har nya rubriker och kontroller. Variablerna i uppgiftstexten är satta som matematik, och
+  2.409 har fått en egen ledtråd: den gamla var en kopia av 2.29 a).
+- I 2.441 och 2.442 var huvudledtråden en kopia av delkort a). Den byggs nu av delkortens ledtrådar, och 2.442 a)
+  har en ny ledtråd. 2.441 b) visar att 7 timmar räcker men inte 8. 2.442 c) har två steg som förklarar varför
+  formeln inte går att lita på.
+- 8.10 hade en trasig rubrik (`<strong>` utan slut). Facit visar nu fast och rörlig kostnad i tre steg.
+- 2.754 sätter in punkten \((4,-1)\) i \(y=-0{,}5x+m\). I 2.759 är varje ekvation delad i rader och har en
+  kontroll.
+- 2.764 skrev ”en elev … eleven” och använde \(b\) i stället för \(m\). Uppgiften handlar nu om Alva, och facit
+  skriver \(y=2x+m\).
+- Orörda: 2.410 och 2.733, som redan följde facitmallen. Svaren är oförändrade.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (22 kort).
+- Lösningarna visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd (51 och 139).
+- De låsta testerna (`ma1-representationer-urval`, `ma1-xy`, `rena-uppgifter`) och hela Ma1-sviten går igenom.
+
+Nästa: `linjara_funktioner`, tredje delen (2.823–2.878).
