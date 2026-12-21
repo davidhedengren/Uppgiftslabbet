@@ -657,3 +657,19 @@ test('kvadreringsreglerna (1.23–1.350): regeln i rubriken, inga steg utan rubr
   for (const d of id('1.46').spelDelar) assert.ok(d.ledtrad && /facit-rubrik/.test(d.s), d.etikett);
   assert.match(id('1.69').s, /pq-formeln/);
 });
+
+test('kvadreringsreglerna (1.1015–1.1111): regeln med termerna i rubriken, dubbla produkten för sig, inga ⇒-kedjor', () => {
+  const ids = [];
+  for (let n = 1015; n <= 1030; n++) ids.push('1.' + n);
+  for (let n = 1101; n <= 1111; n++) ids.push('1.' + n);
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'kvadreringsreglerna', x);
+    const steg = q.s.split('<li>').length - 1;
+    assert.ok(steg >= 2, x);
+    assert.equal((q.s.match(/facit-rubrik/g) || []).length, steg, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\qquad|aligned|gathered|Utveckla den (första|andra) kvadraten|Lös ut xy/, x);
+  }
+  for (const x of ['1.1026', '1.1102']) assert.match(id(x).s, /\(A[+-]B\)\^2/, x);
+  for (const x of ['1.1103', '1.1107', '1.1110', '1.1111']) assert.match(id(x).s, /Kontroll/, x);
+});

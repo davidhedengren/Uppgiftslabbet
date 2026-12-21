@@ -899,4 +899,27 @@ Kontroller:
 - Validatorn gav inga nya fynd.
 - Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
 
-Nästa: `kvadreringsreglerna` 1.1015–1.1111.
+Nästa: `kvadreringsreglerna` 1.1015–1.1111, se nedan.
+
+## `kvadreringsreglerna`, andra delen: 1.1015–1.1030 och 1.1101–1.1111
+
+Byggskript: `tools/bygg-fas5-ma2-kvadreringsreglerna-b-2026-12-21.py`. Alla 27 uppgifter är omskrivna, och alla svar
+är omräknade och oförändrade.
+
+- Facit hade ofta bara regeln och en lång rad med tre likhetstecken. Nu står regeln i rubriken med vad \(a\) och
+  \(b\) är (\(A\) och \(B\) i 1.1026 och 1.1102), och dubbla produkten och kvadraterna räknas ut i ett eget
+  steg.
+- Steg utan rubrik (1.1019, 1.1025, 1.1029) har fått rubriker. Gathered-blocket i 1.1111 och ⇒-kedjorna och
+  \qquad-paren i 1.1103, 1.1107, 1.1110 och 1.1111 är uppdelade i rader.
+- 1.1107, 1.1110 och 1.1111 avslutas med en kontroll.
+- Ledtrådarna som bara upprepade regeln (1.1015, 1.1016, 1.1017, 1.1023, 1.1027) säger nu vad \(a\) och \(b\)
+  är eller vad som ska göras.
+- 1.1028 behåller \((a-b)^2=a^2-2ab+b^2\), som en äldre felrapport kräver.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (27 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `kvadreringsreglerna` 1.1337–1.1368.
