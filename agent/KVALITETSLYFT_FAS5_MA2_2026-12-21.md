@@ -425,4 +425,27 @@ Kontroller:
 - Validatorn gav inga nya fynd.
 - Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
 
-Nästa: `additionsmetoden`, sista delen (1.1241–1.1272).
+Nästa: `additionsmetoden`, sista delen (1.1241–1.1272), se nedan.
+
+## `additionsmetoden`, sista delen: 1.1241–1.1272
+
+Byggskript: `tools/bygg-fas5-ma2-additionsmetoden-c-2026-12-21.py`. 21 av 32 uppgifter är ändrade, och svaren är
+desamma. Serien hade redan steglistor där rubriken säger vilka termer som tar ut varandra, ledtrådar med matematik
+och flerval med kommentarer. Ändringarna är riktade:
+
+- ⇒-kedjor och rader med \qquad är delade i en rad per steg. I 1.1269 är kontrollraden delad i två rader, eftersom
+  den blev för bred på mobil.
+- Mallrubrikerna ”Ny ekvation”, ”Kontroll”, ”Ställ upp ett ekvationssystem” och ”Lös ut \(a\)” säger vad steget
+  gör, till exempel ”En ekvation för antalet rum och en för antalet sängar” (1.1259).
+- 1.1268 säger ”Vera” i stället för ”hon”, både i uppgiften och i svaret.
+- Redan bra: 1.1245, 1.1248–1.1252, 1.1260, 1.1263, 1.1265, 1.1266 och 1.1271.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (21 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Området `additionsmetoden` är klart: 75 uppgifter, varav 64 ändrade.
+
+Nästa: `grafisk_losning_ekvationssystem`.

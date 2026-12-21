@@ -326,3 +326,18 @@ test('additionsmetoden (1.918–1.935): rubriken säger vilka termer som tar ut 
   assert.equal(id('1.923').rättSvar, -2);
   assert.deepEqual(id('1.935').rättSvar, [3, -3]);
 });
+
+test('additionsmetoden (1.1241–1.1272): inga ⇒-kedjor eller mallrubriker, Vera i stället för hon', () => {
+  for (let n = 1241; n <= 1272; n++) {
+    const x = `1.${n}`;
+    const q = id(x);
+    assert.equal(q.omr, 'additionsmetoden', x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\qquad/, x);
+    assert.doesNotMatch(q.s, /facit-rubrik">(Kontroll|Ny ekvation|Ställ upp ett ekvationssystem|Lös ut \\\(a\\\))<\/p>/, x);
+  }
+  for (const x of ['1.1241', '1.1244', '1.1256', '1.1258', '1.1259', '1.1268', '1.1269', '1.1272']) granskat(id(x));
+  assert.doesNotMatch(id('1.1268').t + id('1.1268').s, /\b[Hh]on\b/);
+  assert.deepEqual(id('1.1268').rättSvar, [8, 4]);
+  assert.deepEqual(id('1.1269').rättSvar, [-6, -10]);
+  assert.equal(id('1.1272').rättSvar, 47);
+});
