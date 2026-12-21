@@ -137,3 +137,22 @@ test('linjara_representationer (1.1529–1.1560): inga ⇒-kedjor, specifika rub
   assert.equal(id('1.1559').rättSvar, 8);
   assert.deepEqual(id('1.1560').rättSvar, [1.2, 72]);
 });
+
+test('bestamma_linjara_funktioner (1.11–1.707): rubriker, egna ledtrådar och pq-formeln i 1.11', () => {
+  const ids = ['1.11', '1.14', '1.16', '1.19', '1.56', '1.72', '1.82', '1.87', '1.105', '1.114', '1.124', '1.138',
+    '1.144', '1.193', '1.202', '1.261', '1.262', '1.263', '1.264', '1.702', '1.703', '1.704', '1.705', '1.706', '1.707'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'bestamma_linjara_funktioner', x);
+    granskat(q);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.doesNotMatch(q.s, /\\\]\.|\(\d+-\(?-?\d+\)?\)\/\(/, x);
+    assert.doesNotMatch(q.ledtrad, /Skriv linjen som y=kx\+m/, x);
+  }
+  assert.match(id('1.11').s, /pq-formeln/);
+  assert.match(id('1.11').s, /<svg/);
+  assert.deepEqual(id('1.11').rättSvar, ['\\(y=-10x+30\\)', '\\(y=-2,5x+15\\)']);
+  assert.equal(id('1.193').rättSvar, '\\(a=2\\)');
+  assert.deepEqual(id('1.702').rättSvar, [22, 11]);
+  assert.equal(id('1.707').rättSvar, 6);
+});

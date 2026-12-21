@@ -152,4 +152,32 @@ Kontroller:
 
 Området `linjara_representationer` (84 uppgifter, 79 ändrade) är klart.
 
-Nästa: `bestamma_linjara_funktioner`, tredje området i kortet Räta linjen.
+Nästa: `bestamma_linjara_funktioner`, tredje området i kortet Räta linjen, se nedan.
+
+## `bestamma_linjara_funktioner`, första delen: 1.11–1.707
+
+Byggskript: `tools/bygg-fas5-ma2-bestamma-linjara-funktioner-a-2026-12-21.py`. Alla 25 uppgifter är ändrade, och
+svaren är desamma.
+
+- De flesta facit saknade rubriker och hade ⇒-kedjor, divisioner med snedstreck (”k=(3-(-5))/(4-0)=8/4=2”) och
+  hakparenteser med punkt efter. Nu har varje steg en rubrik, ofta med formeln, till exempel
+  ”Riktningskoefficienten: \(k=\dfrac{y_2-y_1}{x_2-x_1}\)”.
+- 1.702–1.707 hade facit i löpande text och är nu steglistor.
+- Fyra uppgifter (1.16, 1.19, 1.72 och 1.87) hade samma ledtråd (”Skriv linjen som y=kx+m. Använd de givna villkoren
+  …”). De har nu egna ledtrådar, och delkorten i 1.138 har fått ledtrådar.
+- 1.11 löses med pq-formeln (\(p=-9\), \(q=18\)) i stället för en gissad faktorisering, med kontroll i \(P\).
+  Figuren med de två linjerna står kvar sist i facit.
+- 1.16 visar båda fallen \(k=2\) och \(k=-2\) som egna steg, och 1.82 kontrollerar att \(P\) ligger i första
+  kvadranten.
+- En rad i 1.704 var bredare än mobilskärmen och är delad.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (27 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Sedan Fy1-ändringarna på main (fa2ae85c och ecf751de) fallerar
+  också `kvalitetsrapport-2026-11-27.test.js` (4.647) och `mangdtraning-omraden-2026-12-04.test.js` (dubbla data i
+  4.1377–4.1460). Båda fallerar likadant med den gamla Ma2-banken och rör inte det här arbetet.
+- Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `bestamma_linjara_funktioner`, andra delen (1.1061–1.1075 och 1.1142–1.1152).
