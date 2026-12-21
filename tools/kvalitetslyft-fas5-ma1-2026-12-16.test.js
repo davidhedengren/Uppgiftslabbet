@@ -1498,3 +1498,22 @@ test('linjara_olikheter: inga råa olikhetstecken i formler, inga mallrubriker o
   }
   for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
 });
+
+test('forenkla_uttryck: steglistor med egna rubriker, inga pronomen och egna ledtrådar', () => {
+  const omr = bank.filter(q => q.omr === 'forenkla_uttryck');
+  assert.equal(omr.length, 129);
+  const lt = new Map();
+  for (const q of omr) {
+    assert.doesNotMatch(JSON.stringify(q), /\b(han|hon|Han|Hon|hans|hennes|[Ee]leven|[Ee]levens)\b/, q.id);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      for (const m of s.matchAll(/\\\[(.*?)\\\]|\\\((.*?)\\\)/g)) assert.doesNotMatch(m[1] || m[2] || '', /[<>]/, q.id);
+      assert.ok((s.match(/<li>/g) || []).length > 0, q.id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/class="facit-rubrik"/g) || []).length, q.id);
+      assert.doesNotMatch(s, /Samla variabeltermerna för sig|Multiplicera in faktorn i varje term|Sätt ihop resultaten|Kontrollera ditt resonemang|\\qquad/, q.id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(q.id + (d.etikett || ''))); }
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+  assert.match(bank.find(q => q.id === '1.1151').alternativ.map(a => a.txt).join(' '), /Moa skulle/);
+});

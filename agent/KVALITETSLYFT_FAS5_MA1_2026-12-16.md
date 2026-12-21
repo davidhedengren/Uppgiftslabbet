@@ -2177,3 +2177,34 @@ Kontroller:
 - Testerna som läser Ma1-banken ger samma resultat som före ändringen.
 
 Nästa: `forenkla_uttryck`.
+
+## `forenkla_uttryck` (129 uppgifter, 2026-12-21)
+
+Byggskript: `tools/bygg-fas5-ma1-forenkla-uttryck-2026-12-21.py`. 103 av 129 uppgifter är ändrade.
+
+- 65 facit var punktlistor utan rubriker eller hade bara en fetstilt rad (8.03). De har nu steglistor där rubriken
+  säger vad som händer, till exempel ”Minustecknet byter tecken på både 4 och −x”, ”Rabatten gäller bara
+  smörgåsarna: var och en kostar x − 10 kr” eller ”Välj x = 1: den andra parentesen blir noll”. Breda rader är
+  delade, och rader som ”Kontrollera ditt resonemang …” är borta.
+- Mallrubrikerna ”Samla variabeltermerna för sig och konstanterna för sig” och ”Multiplicera in faktorn i varje term i
+  parentesen” (29 rubriker) är ersatta med rubriker som säger vilka termer som samlas eller vilket tal som multipliceras in,
+  till exempel ”Multiplicera 6 med både a och 2; minustecknet står kvar”. ”Sätt ihop resultaten” i 1.1718 f är ersatt.
+- Egna ledtrådar i 1.14 b, 1.1035–1.1037, 1.1645–1.1650 och 1.1652 c i stället för delade. Huvudledtrådarna i 1.09,
+  1.76, 1.144, 1.146 och 1.1156 är byggda av delarnas ledtrådar.
+- Pronomen ersatta med namn: ”hans lön” (1.198, Elias), ”Hon testar … Har hon rätt?” och ”elevens argument” (1.201,
+  Elvira), ”har han gjort” (1.223, Max) och ”hennes fel” och alternativet ”Hon skulle …” (1.1151, Moa). I
+  bedömningsraden i 1.141 och 1.201 står nu ”Lösningen använder” i stället för ”Eleven använder”.
+- 1.210 och 1.403: rader med `\qquad` är delade.
+- Orörda: 1.70, 1.137, 1.138, 1.191, 1.256, 1.430, 1.432, 1.908, 1.909, 1.1651, 1.1712–1.1719 och 1.1740–1.1880,
+  som redan hade specifika rubriker.
+- Svaren är oförändrade.
+- Att fråga läraren om: 1.1143 och 1.1649 c är samma uttryck (\(10-(4-x)\)), 1.900 och 1.1645 a likaså (\(3x+5x\)),
+  och 1.1745, 1.1850 och 1.1880 är tre nästan likadana drilluppgifter. De är inte ändrade.
+
+Kontroller:
+- `kg-fler.cjs` på de 103 ändrade uppgifterna gav 0 fel (142 kort).
+- Mobil och dator med lösning: inga breda rader.
+- Validatorn gav inga nya fynd (51 och 139).
+- Testerna som läser Ma1-banken ger samma resultat som före ändringen.
+
+Nästa: `ekv_brak`.
