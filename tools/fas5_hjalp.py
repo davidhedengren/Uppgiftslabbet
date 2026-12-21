@@ -73,6 +73,98 @@ def flerdel(delar, intro=None, ledtrad=None, g=None, byt=(), **ovrigt):
     return d
 
 
+def ers(g, **par):
+    r"""Byt text i facit. Nyckeln `_` gäller facit i en uppgift utan delar, `a`, `b` … gäller delfacit. I uppgifter med
+    delar byggs huvudfacit om av delfacit, eftersom de gamla huvudfacit ibland hade andra radbrytningar än delarna.
+    Varje gammal text måste finnas exakt en gång där den byts."""
+    if '_' in par:
+        assert not g.get('spelDelar'), g['id']
+        s = g['s']
+        for o, n in par['_']:
+            assert s.count(o) == 1, (g['id'], o)
+            s = s.replace(o, n)
+        return dict(s=s)
+    delar = [{} for _ in g['spelDelar']]
+    for et, byten in par.items():
+        i = 'abcdefgh'.index(et)
+        d = g['spelDelar'][i]['s']
+        for o, n in byten:
+            assert d.count(o) == 1, (g['id'], et, o)
+            d = d.replace(o, n)
+        delar[i]['s'] = d
+    nya = [dd.get('s', gd['s']) for dd, gd in zip(delar, g['spelDelar'])]
+    assert all(x.startswith('<div class="facit-v2 facit-stegvis"><ol') for x in nya), g['id']
+    return dict(s=delad(nya), delar=delar)
+
+
+def rub(gammal, ny):
+    return (f'<p class="facit-rubrik">{gammal}</p>', f'<p class="facit-rubrik">{ny}</p>')
+
+
+def lt_delar(g, **lt):
+    """Nya ledtrådar för de namngivna delkorten; övriga lämnas orörda. Huvudledtråden byggs om av delarnas ledtrådar."""
+    delar, rader = [], []
+    for d in g['spelDelar']:
+        e = d['etikett']
+        if e in lt:
+            delar.append(dict(ledtrad=p(lt[e])))
+            text = lt[e]
+        else:
+            delar.append({})
+            gammal = d['ledtrad']
+            assert gammal.startswith('<p>') and gammal.endswith('</p>') and gammal.count('<p>') == 1, (g['id'], e)
+            text = gammal[3:-4]
+        rader.append(f'<p><strong>{e})</strong> {text}</p>')
+    return dict(ledtrad=''.join(rader), delar=delar)
+
+
+def delf(g, *delar):
+    """Nya facit (och ledtrådar) per del: (steg, svar) eller (steg, svar, ledtråd). Uppgifter med delkort får nya
+    delfacit och ett huvudfacit byggt av dem. Uppgifter utan delkort får ett delat huvudfacit a), b) …"""
+    facitlista = [facit(d[0], d[1]) for d in delar]
+    ut = dict(s=delad(facitlista))
+    if not g.get('spelDelar'):
+        assert not any(len(d) > 2 for d in delar), g['id']
+        return ut
+    assert len(delar) == len(g['spelDelar']), g['id']
+    lt = {gd['etikett']: d[2] for d, gd in zip(delar, g['spelDelar']) if len(d) > 2}
+    if lt:
+        ut.update(lt_delar(g, **lt))
+    else:
+        ut['delar'] = [{} for _ in delar]
+    for dd, fs in zip(ut['delar'], facitlista):
+        dd['s'] = fs
+    return ut
+
+
+def utan_fras(g, fras, kg):
+    """Flytta en svarsinstruktion ur uppgiftstexten och delkortens texter till kgInstruktion i delkorten."""
+    assert g['t'].count(fras) == 1, (g['id'], fras)
+    ut = dict(t=g['t'].replace(fras, ''))
+    if g.get('spelDelar'):
+        ut['delar'] = []
+        for d in g['spelDelar']:
+            assert d['t'].count(fras) == 1 and not d.get('kgInstruktion'), (g['id'], d['etikett'])
+            ut['delar'].append(dict(t=d['t'].replace(fras, ''), kgInstruktion=kg))
+    else:
+        assert not g.get('kgInstruktion'), g['id']
+        ut['kgInstruktion'] = kg
+    return ut
+
+
+def sla_ihop(*dicts):
+    """Slå ihop ändringsdictar; delkortslistor slås ihop del för del."""
+    ut = {}
+    for d in dicts:
+        for k, v in d.items():
+            if k == 'delar' and 'delar' in ut:
+                ut['delar'] = [dict(a, **b) for a, b in zip(ut['delar'], v)]
+            else:
+                assert k not in ut, k
+                ut[k] = v
+    return ut
+
+
 def span(src, uid):
     nyckel = f'"id": "{uid}"'
     assert src.count(nyckel) == 1, uid

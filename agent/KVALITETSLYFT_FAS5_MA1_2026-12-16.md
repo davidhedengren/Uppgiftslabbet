@@ -1664,3 +1664,31 @@ Kontroller:
 - Tester som läser Ma1-banken: samma resultat som före ändringen, utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
 
 Nästa: `decimaltal_positionssystem`.
+
+## `decimaltal_positionssystem` (2026-12-17)
+
+Byggskript: `tools/bygg-fas5-ma1-decimaltal-positionssystem-2026-12-17.py`. 92 av 100 uppgifter är ändrade. Hjälpfunktionerna
+`ers`, `rub`, `lt_delar`, `delf`, `utan_fras` och `sla_ihop` ligger nu i `tools/fas5_hjalp.py`.
+
+- Ett sextiotal facit hade steg utan rubriker eller bara löpande text. Det gällde tallinjerna 0.01–0.43, positionsvärdena,
+  jämförelserna och problemlösningen 0.884–0.1054. Nu har varje steg en rubrik med uppgiftens tal. Tallinjefacit räknar
+  först ut steglängden (skillnaden delad med antalet mellanrum, kontrollerat mot figurerna) och räknar sedan steg.
+- Mallrubrikerna ”Positionssystemet: ental, tiondelar (0,1) …”, ”Jämför siffra för siffra från vänster; fyll på med
+  nollor …” och ”Multiplikation med 10, 100, 1 000 flyttar kommat …” är ersatta. Den sista stod också på divisionen i
+  0.103 b. 0.895 hade en lista med enhetsbyten som inte hörde till uppgiften, och nu står ”1 m = 10 dm”.
+- 0.896 påstod att 3 och 7 före kommat ger tal minst 1,7 från 5. Med 3 blir talet högst 3,750, alltså 1,25 från 5.
+- Svarsinstruktionerna ”Svara i decimalform eller bråkform.” (0.49), ”Svara med ett tal.” (0.61) och ”Svara ja eller nej.”
+  (0.109) står nu i delkortens `kgInstruktion`. ”Svara med talet i mitten.” i 0.419 upprepade bara frågan och är borttaget.
+  0.103 a skrev 3,7 utan {,} i formeln.
+- Delade ledtrådar är ersatta med egna (bland annat 0.46, 0.52, 0.73, 0.79, 0.82, 0.91, 0.109, 0.115, 0.693–0.698,
+  0.1088–0.1090, 0.1127–0.1129 och delkorten i 0.1343–0.1352). Provvarianterna behåller sina parallella frågor.
+- Låsta värden behålls: alternativen i 0.55 och 0.401–0.404, rättSvar och nivå i 0.1047, och rubrikerna med siffror i
+  0.1343–0.1352.
+
+Kontroller:
+- `kg-fler.cjs` på alla 100 uppgifter (172 kort), med prövade svar för 0.49, 0.61, 0.103, 0.109 och 0.419: 0 fel.
+- Mobil och dator med lösning (139 ändrade kort): inga breda rader. Genomlästa skärmbilder: 0.25 och 0.49a.
+- Validatorn: inga nya fynd (51 och 139).
+- Tester som läser Ma1-banken: samma resultat som före ändringen, utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
+
+Nästa: `avrundning`.

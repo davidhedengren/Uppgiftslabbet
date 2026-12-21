@@ -1151,3 +1151,24 @@ test('negativa_tal: rubriker överallt, inga mallrubriker eller delade ledtråda
   assert.doesNotMatch(text(id('0.407').t), /hiss/); assert.doesNotMatch(text(id('0.408').t), /dykare/);
   assert.match(id('0.107').s, /Jonna/); assert.match(id('0.62').s, /Hugos fel/);
 });
+
+test('decimaltal_positionssystem: rubriker i alla steg, inga mallrubriker eller svarsinstruktioner i texten', () => {
+  const omr = bank.filter(q => q.omr === 'decimaltal_positionssystem');
+  assert.equal(omr.length, 100);
+  const lt = new Map();
+  for (const q of omr) {
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.ok((s.match(/<li>/g) || []).length > 0, q.id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/class="facit-rubrik"/g) || []).length, q.id);
+      assert.doesNotMatch(s, /Positionssystemet: ental, tiondelar|Jämför siffra för siffra från vänster|flyttar kommat lika många steg|1 m³ = 1 000 l/, q.id);
+      assert.doesNotMatch(text(d.t), /Svara (i|med|ja)/, q.id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(q.id)); }
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+  for (const x of ['0.49', '0.61', '0.109']) for (const d of id(x).spelDelar) assert.match(d.kgInstruktion, /^Svara/, x);
+  assert.match(id('0.103').t, /=3\{,\}7\\\)/);
+  assert.match(text(id('0.896').s), /1,25/);
+  assert.equal(id('0.1047').rättSvar, 0.707);
+});
