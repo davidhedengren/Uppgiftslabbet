@@ -174,6 +174,50 @@ def normal(mu, sigma, a, b, orter=()):
     return ram(380, 204, f'Normalfördelningskurva med medelvärdet {tal(mu)}. Arean {gräns} är skuggad.', *ut)
 
 
+def talplan(R, punkter=(), cirkel=None, ytter=None, polygon=False, steg=1, namn='Komplext talplan'):
+    """Komplext talplan med lika skala. punkter: (x, y, etikett, plats) med plats h, v, u eller n."""
+    M, Q = 165, 142
+    ytter = ytter or R + 1
+
+    def X(x):
+        return round(M + x / ytter * Q, 1)
+
+    def Y(y):
+        return round(M + 6 - y / ytter * Q, 1)
+    ut = []
+    for i in range(-int(ytter / steg), int(ytter / steg) + 1):
+        v = i * steg
+        ut += [f'<line x1="{X(v)}" y1="{Y(-ytter)}" x2="{X(v)}" y2="{Y(ytter)}" stroke="#E2E6E7"/>', f'<line x1="{X(-ytter)}" y1="{Y(v)}" x2="{X(ytter)}" y2="{Y(v)}" stroke="#E2E6E7"/>']
+    ut += [f'<line x1="{X(-ytter)}" y1="{Y(0)}" x2="{X(ytter) + 8}" y2="{Y(0)}" stroke="#2B2527" stroke-width="1.5"/>',
+           f'<line x1="{X(0)}" y1="{Y(-ytter)}" x2="{X(0)}" y2="{Y(ytter) - 8}" stroke="#2B2527" stroke-width="1.5"/>',
+           ord_(X(ytter) + 10, Y(0) - 8, 'Re', storlek=13), ord_(X(0) + 15, Y(ytter) - 2, 'Im', storlek=13)]
+    for i in range(-int((ytter - .01) / steg), int((ytter - .01) / steg) + 1):
+        if i:
+            t = f'{i * steg:g}'.replace('-', '−')
+            kant = bool(cirkel) and abs(i * steg) == R  # där cirkeln skär axeln flyttas siffran åt sidan
+            ut += [ord_(X(i * steg) - 9 * kant * (1 if i > 0 else -1), Y(0) + 15, t, storlek=12), ord_(X(0) - 11, Y(i * steg) + 4 + 11 * kant * (1 if i > 0 else -1), t, storlek=12)]
+    if cirkel:
+        ut.append(f'<circle cx="{X(0)}" cy="{Y(0)}" r="{round(R / ytter * Q, 1)}" fill="none" stroke="{GRÅ}" stroke-width="1.5"' + (' stroke-dasharray="5 4"' if cirkel == 'streckad' else '') + '/>')
+    if polygon:
+        ut.append('<polygon points="' + ' '.join(f'{X(p[0])},{Y(p[1])}' for p in punkter) + '" fill="#2D70B3" fill-opacity="0.12" stroke="#2D70B3" stroke-width="1.5"/>')
+    for x, y, t, plats in punkter:
+        ut.append(f'<circle cx="{X(x)}" cy="{Y(y)}" r="4.5" fill="{RÖD}"/>')
+        if t:
+            dx, dy = {'h': (22, -8), 'v': (-22, -8), 'hn': (22, 20), 'vn': (-22, 20)}[plats]
+            ut.append(ord_(X(x) + dx, Y(y) + dy, t, storlek=13, farg=RÖD))
+    return ram(336, 322, namn, *ut)
+
+
+def rotter(R, n, v0, etiketter=None, **k):
+    """n rötter på cirkeln med radien R, den första med argumentet v0 grader"""
+    p = []
+    for i in range(n):
+        v = pi * (v0 + 360 * i / n) / 180
+        x, y = R * cos(v), R * sin(v)
+        p.append((x, y, (etiketter or [''] * n)[i], ('h' if x > -.01 else 'v') + ('n' if y < -.01 else '')))
+    return talplan(R, p, True, **k)
+
+
 F = Fraction
 FACIT = {
     '1.161': pigraf(lambda x: sin(x / 2), 4, 1, (-1, 1), 'Graf till y = sin(x/2) med perioden 4π.', 'y = sin(x/2)'),
@@ -240,9 +284,20 @@ FACIT = {
     '4.543': normal(266, 16, 240, 280),
     '4.544': normal(800, 39, None, 750.02, [(750.02, 'X'), (800, '800')]),
     '4.545': normal(171, 7, 162.03, 179.97, [(162.03, '171 − a'), (171, '171'), (179.97, '171 + a')]),
+    # Komplexa tal: rötterna till z^n = w
+    '4.13': rotter(3, 4, 30, ['z₁', 'z₂', 'z₃', 'z₄'], polygon=True, namn='Fyra rötter på cirkeln med radien 3. Argumenten är 30, 120, 210 och 300 grader. De bildar en kvadrat.'),
+    '4.19': rotter(2, 4, 0, ['2', '2i', '−2', '−2i'], namn='De fyra lösningarna 2, 2i, −2 och −2i på cirkeln med radien 2'),
+    '4.32': rotter(2, 3, 0, ['z₁', 'z₂', 'z₃'], namn='De tre rötterna på cirkeln med radien 2. En ligger på den positiva reella axeln, de andra i andra och tredje kvadranten.'),
+    '4.52': rotter(2, 4, 45, ['z₁', 'z₂', 'z₃', 'z₄'], namn='Fyra lösningar på cirkeln med radien 2, en mitt i varje kvadrant'),
+    '4.106': rotter(2, 5, 0, ['z₀', 'z₁', 'z₂', 'z₃', 'z₄'], polygon=True, namn='Fem rötter på cirkeln med radien 2. De bildar en regelbunden femhörning.'),
+    '4.109': rotter(2, 3, -30, ['√3 − i', '2i', '−√3 − i'], ytter=3.4, namn='De tre rötterna √3 − i, 2i och −√3 − i på cirkeln med radien 2'),
 }
 
 NYA = {
+    # Figuren visade lösningarna. Nu är det ett tomt talplan att markera i
+    '4.19': talplan(2, cirkel='streckad', namn='Tomt komplext talplan med en streckad cirkel med radien 2'),
+    '4.32': talplan(2, namn='Tomt komplext talplan'),
+    '4.52': talplan(2, namn='Tomt komplext talplan'),
     # Y-axeln: 3.153 var avklippt före skärningen och kurvorna saknade namn och skala
     '3.151': yaxel(lambda y: y ** 0.5, 3, (0, 3), (0, 4), 1, 1, 'y = x²', (1.75, 1.6)),
     '3.152': yaxel(lambda y: y ** (1 / 3), 2, (0, 2), (0, 3), 0.5, 1, 'y = x³', (1.35, 1)),
@@ -405,6 +460,42 @@ TEXT |= {
     '3.453': [('X har tätheten', r'En slumpvariabel \(X\) har täthetsfunktionen'), ('på [0,1]. Bestäm medianen m numeriskt.', r'för \(0\le x\le1\). Bestäm medianen \(m\).')],
     '3.110': [('<p>X har', r'<p>En slumpvariabel \(X\) har')],
     '3.118': [('<p>X är', r'<p>En slumpvariabel \(X\) är')],
+    # Komplexa tal: 1+i, −1+i, z⁴=16, z³=8 och z³=−8i fanns på fyra till nio kort var
+    '4.48': [(r'\(1+i\)', r'\(3+3i\)'), (r'\(-1+i\)', r'\(-4+4i\)'), (r'\(-\sqrt3-i\)', r'\(-2\sqrt3-2i\)'), (r'\(2i\)', r'\(5i\)')],
+    '4.75': [(r'\(z^3=8\)', r'\(z^3=27\)')],
+    '4.81': [(r'\(z^4=16\)', r'\(z^4=81\)')],
+    '4.82': [(r'z^6=64', r'z^8=256'), (r'har sex komplexa', r'har åtta komplexa'), (r'alla sex', r'alla åtta')],
+    '4.85': [(r'\(z=-\sqrt3+i\)', r'\(z=2-2\sqrt3\,i\)')],
+    '4.87': [(r'\(1+i\)', r'\(1-i\)'), (r'\(-1+i\)', r'\(-2+2\sqrt3\,i\)'), (r'\(-\sqrt3-i\)', r'\(3\sqrt3-3i\)'), (r'\(2i\)', r'\(-6\)')],
+    '4.111': [(r'\(z^3=8\)', r'\(z^3=125\)'), (r'\(z^4=16\)', r'\(z^4=10\,000\)')],
+    '4.114': [(r'\(1+i\)', r'\(5+5i\)'), (r'\(-\sqrt3+i\)', r'\(-3\sqrt3+3i\)'), (r'\(-2i\)', r'\(-7i\)')],
+    '4.162': [(r'\(z=-1+i\sqrt3\)', r'\(z=4-4i\)')],
+    '4.163': [(r'\(z^4=16\)', r'\(z^4=256\)')],
+    '4.197': [(r'\(1+i\)', r'\(4+4i\)'), (r'\(-1+i\)', r'\(-5+5i\)')],
+    '4.199': [(r'\(4(\cos\frac\pi3+i\sin\frac\pi3)\)', r'\(8(\cos\frac\pi6+i\sin\frac\pi6)\)'), (r'\(3(\cos\frac{3\pi}2+i\sin\frac{3\pi}2)\)', r'\(5(\cos\frac\pi2+i\sin\frac\pi2)\)')],
+    '4.212': [(r'\(z^3=8\)', r'\(z^3=64\)')],
+    '4.213': [(r'\(z^3=-8i\)', r'\(z^3=-64i\)')],
+    '4.214': [(r'\(z^4=16\)', r'\(z^4=1\)')],
+    '4.217': [(r'\(z^6=64\)', r'\(z^6=1\)')],
+    '4.248': [(r'\(z=-1+i\)', r'\(z=-6+6i\)')],
+    '4.249': [(r'\(z=-1-i\)', r'\(z=-4-4i\)')],
+    '4.250': [(r'\(z=0+3i\)', r'\(z=8i\)')],
+    '4.251': [(r'\(z=3+0i\)', r'\(z=3\)')],
+    '4.259': [(r'\(z^3=8\)', r'\(z^3=216\)')],
+    '4.260': [(r'\(z^4=16\)', r'\(z^5=243\)')],
+    '4.262': [(r'\(z^4=-16\)', r'\(z^4=-81\)')],
+    '4.275': [(r'\(z=-2i\)', r'\(z=-9i\)')],
+    '4.278': [(r'\(8i\)', r'\(27i\)')],
+    '4.285': [(r'\(z^4=16\)', r'\(z^4=81\)')],
+    '4.288': [(r'\(1+i\)', r'\(3-3i\)'), (r'\(-\sqrt3+i\)', r'\(-4\sqrt3+4i\)'), (r'\(3i\)', r'\(-5\)')],
+    '4.291': [(r'\[z^3=-8i.\]', r'\[z^3=-125i.\]')],
+    '4.297': [(r'\(-16\)', r'\(-256\)')],
+    '4.301': [(r'\(2+2i\)', r'\(1-i\)'), (r'\(-3i\)', r'\(6i\)'), (r'\(-1-\sqrt3i\)', r'\(-3-3\sqrt3\,i\)'), (r'\(4\)', r'\(-7\)')],
+    '4.303': [(r'\(z^3=8\)', r'\(z^3=1\)')],
+    '4.311': [(r'\(z^2=-9\)', r'\(z^2=-25\)')],
+    '4.432': [(r'\(z^4=16\)', r'\(z^4=625\)')],
+    '4.433': [(r'\(z^3=-8i\)', r'\(z^3=-27i\)')],
+    '4.452': [(r'\(z=-3+3\sqrt3 i\)', r'\(z=5\sqrt3-5i\)')],
     # Samma uppgift som 2.101
     '2.454': [(r'\(\sqrt{1+x^2}\) till \(1/(2\sqrt{1+x^2})\). Förklara exakt vilket', r'\((x^2+3)^5\) till \(5(x^2+3)^4\). Förklara vilket')],
     '2.417': [(r'f\prime(0)', "f'(0)")],
@@ -417,6 +508,11 @@ TEXT |= {
 
 
 # Ändringar som bara gäller delkortens frågor i Kunskapsgymmet, där ett tidigare resultat är givet
+UTAN_FIGUR = ['4.13', '4.106', '4.109']  # figuren visade svaret och finns nu i lösningen
+
+# Inledningar till delkorten som inte stämde med uppgiften
+INTRO = {'1.44': r'<p>Ange den horisontella fasförskjutningen jämfört med grundfunktionen.</p>'}  # c) är en cosinusfunktion
+
 DELTEXT = {
     '3.93': [(r'\(k=\frac34\), alltså \(f(x)=\frac34x(2-x)\) för \(0\le x\le2\)', r'\(k=\frac29\), alltså \(f(x)=\frac29x(3-x)\) för \(0\le x\le3\)')],
     '3.99': [(r'\(k=\frac12\), alltså \(f(x)=\frac12x\)', r'\(k=\frac{2}{25}\), alltså \(f(x)=\frac{2}{25}x\)'), ('P(X>1)', r'P(X\gt3)')],
@@ -440,6 +536,13 @@ def main():
             q['t'] = q['t'].replace(a, b)
             for d in q.get('spelDelar') or []:  # delkorten i Kunskapsgymmet har en egen kopia av frågan
                 d['fraga'] = d['fraga'].replace(a, b)
+            if q.get('spelIntro'):  # inledningen som visas före delkorten
+                q['spelIntro'] = q['spelIntro'].replace(a, b)
+        k.byt(q)
+    for uid in UTAN_FIGUR:
+        q = k.kopia(uid)
+        q['t'] = re.sub(r'\s*<span class="fig">\s*<svg.*?</svg>\s*</span>', '', q['t'], count=1, flags=re.S)
+        assert '<svg' not in q['t'], uid
         k.byt(q)
     for uid, byten in DELTEXT.items():
         q = k.kopia(uid)
@@ -449,6 +552,17 @@ def main():
             for d in q['spelDelar']:
                 d['fraga'] = d['fraga'].replace(a, b)
         k.byt(q)
+    for uid, text in INTRO.items():
+        q = k.kopia(uid)
+        q['spelIntro'] = text
+        k.byt(q)
+    # Inledningen till delkorten ska ha samma figur som uppgiften
+    svg = re.compile(r'<svg.*?</svg>', re.S)
+    for q in [k.kopia(uid) for uid in k.Q]:
+        a, b = svg.findall(q.get('spelIntro') or ''), svg.findall(q['t'])
+        if len(a) == len(b) == 1 and a != b:
+            q['spelIntro'] = q['spelIntro'].replace(a[0], b[0])
+            k.byt(q)
     k.spara('--skriv' in sys.argv)
 
 

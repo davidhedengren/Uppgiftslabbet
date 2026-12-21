@@ -1,0 +1,538 @@
+## 4.19
+? Skriv \(16\) i polär form. Vilket absolutbelopp och vilka argument kan \(z\) då ha?
+# Skriv högerledet i polär form
+$ 16=16(\cos0+i\sin0)
+# Använd de Moivres formel med \(z=r(\cos v+i\sin v)\)
+$ r^4(\cos4v+i\sin4v)=16(\cos0+i\sin0)
+$ r^4=16,\qquad r=\sqrt[4]{16}=2
+$ 4v=2\pi k,\qquad v=\frac{\pi k}{2}
+# Sätt in \(k=0\) till \(k=3\)
+$ v=0,\qquad v=\frac{\pi}{2},\qquad v=\pi,\qquad v=\frac{3\pi}{2}
+# Skriv lösningarna på formen \(a+bi\)
+$ 2(\cos0+i\sin0)=2
+$ 2\left(\cos\frac{\pi}{2}+i\sin\frac{\pi}{2}\right)=2i
+$ 2(\cos\pi+i\sin\pi)=-2
+$ 2\left(\cos\frac{3\pi}{2}+i\sin\frac{3\pi}{2}\right)=-2i
+[G 4.19]
+= \(z=2\), \(z=2i\), \(z=-2\) och \(z=-2i\). Punkterna ligger på cirkeln \(|z|=2\) med \(90^\circ\) mellanrum.
+## 4.32
+? Skriv \(8\) i polär form. Vilket absolutbelopp och vilka argument kan \(z\) då ha?
+# Skriv högerledet i polär form
+$ 8=8(\cos0+i\sin0)
+# Använd de Moivres formel med \(z=r(\cos v+i\sin v)\)
+$ r^3(\cos3v+i\sin3v)=8(\cos0+i\sin0)
+$ r^3=8,\qquad r=\sqrt[3]{8}=2
+$ 3v=2\pi k,\qquad v=\frac{2\pi k}{3}
+# Sätt in \(k=0\) till \(k=2\)
+$ v=0,\qquad v=\frac{2\pi}{3},\qquad v=\frac{4\pi}{3}
+# Skriv lösningarna på formen \(a+bi\)
+$ 2(\cos0+i\sin0)=2
+$ 2\left(\cos\frac{2\pi}{3}+i\sin\frac{2\pi}{3}\right)=-1+\sqrt3\,i
+$ 2\left(\cos\frac{4\pi}{3}+i\sin\frac{4\pi}{3}\right)=-1-\sqrt3\,i
+[G 4.32]
+= \(2(\cos0+i\sin0)=2\), \(2\left(\cos\frac{2\pi}{3}+i\sin\frac{2\pi}{3}\right)=-1+\sqrt3\,i\) och \(2\left(\cos\frac{4\pi}{3}+i\sin\frac{4\pi}{3}\right)=-1-\sqrt3\,i\).
+## 4.43
+? Skriv \(8i\) i polär form. Vilket absolutbelopp och vilka argument kan \(z\) då ha?
+# Skriv högerledet i polär form
+$ 8i=8\left(\cos\frac{\pi}{2}+i\sin\frac{\pi}{2}\right)
+# Använd de Moivres formel med \(z=r(\cos v+i\sin v)\)
+$ r^3(\cos3v+i\sin3v)=8\left(\cos\frac{\pi}{2}+i\sin\frac{\pi}{2}\right)
+$ r^3=8,\qquad r=\sqrt[3]{8}=2
+$ 3v=\frac{\pi}{2}+2\pi k,\qquad v=\frac{\pi}{6}+\frac{2\pi k}{3}
+# Sätt in \(k=0\) till \(k=2\)
+$ v=\frac{\pi}{6},\qquad v=\frac{5\pi}{6},\qquad v=\frac{3\pi}{2}
+= \(2\left(\cos\frac{\pi}{6}+i\sin\frac{\pi}{6}\right)\), \(2\left(\cos\frac{5\pi}{6}+i\sin\frac{5\pi}{6}\right)\) och \(2\left(\cos\frac{3\pi}{2}+i\sin\frac{3\pi}{2}\right)\).
+## 4.52
+? Skriv \(-16\) i polär form. Vilket absolutbelopp och vilka argument kan \(z\) då ha?
+# Skriv högerledet i polär form
+$ -16=16(\cos\pi+i\sin\pi)
+# Använd de Moivres formel med \(z=r(\cos v+i\sin v)\)
+$ r^4(\cos4v+i\sin4v)=16(\cos\pi+i\sin\pi)
+$ r^4=16,\qquad r=\sqrt[4]{16}=2
+$ 4v=\pi+2\pi k,\qquad v=\frac{\pi}{4}+\frac{\pi k}{2}
+# Sätt in \(k=0\) till \(k=3\)
+$ v=\frac{\pi}{4},\qquad v=\frac{3\pi}{4},\qquad v=\frac{5\pi}{4},\qquad v=\frac{7\pi}{4}
+# Skriv lösningarna på formen \(a+bi\)
+$ 2\left(\cos\frac{\pi}{4}+i\sin\frac{\pi}{4}\right)=\sqrt2+\sqrt2\,i
+$ 2\left(\cos\frac{3\pi}{4}+i\sin\frac{3\pi}{4}\right)=-\sqrt2+\sqrt2\,i
+$ 2\left(\cos\frac{5\pi}{4}+i\sin\frac{5\pi}{4}\right)=-\sqrt2-\sqrt2\,i
+$ 2\left(\cos\frac{7\pi}{4}+i\sin\frac{7\pi}{4}\right)=\sqrt2-\sqrt2\,i
+[G 4.52]
+= \(z=\sqrt2+\sqrt2\,i\), \(z=-\sqrt2+\sqrt2\,i\), \(z=-\sqrt2-\sqrt2\,i\) och \(z=\sqrt2-\sqrt2\,i\).
+## 4.81
+? Skriv \(81\) i polär form. Vilket absolutbelopp och vilka argument kan \(z\) då ha?
+# Skriv högerledet i polär form
+$ 81=81(\cos0+i\sin0)
+# Använd de Moivres formel med \(z=r(\cos v+i\sin v)\)
+$ r^4(\cos4v+i\sin4v)=81(\cos0+i\sin0)
+$ r^4=81,\qquad r=\sqrt[4]{81}=3
+$ 4v=2\pi k,\qquad v=\frac{\pi k}{2}
+# Sätt in \(k=0\) till \(k=3\)
+$ v=0,\qquad v=\frac{\pi}{2},\qquad v=\pi,\qquad v=\frac{3\pi}{2}
+# Skriv lösningarna på formen \(a+bi\)
+$ 3(\cos0+i\sin0)=3
+$ 3\left(\cos\frac{\pi}{2}+i\sin\frac{\pi}{2}\right)=3i
+$ 3(\cos\pi+i\sin\pi)=-3
+$ 3\left(\cos\frac{3\pi}{2}+i\sin\frac{3\pi}{2}\right)=-3i
+= \(3(\cos0+i\sin0)=3\), \(3\left(\cos\frac{\pi}{2}+i\sin\frac{\pi}{2}\right)=3i\), \(3(\cos\pi+i\sin\pi)=-3\) och \(3\left(\cos\frac{3\pi}{2}+i\sin\frac{3\pi}{2}\right)=-3i\).
+## 4.432
+? Skriv \(625\) i polär form. Vilket absolutbelopp och vilka argument kan \(z\) då ha?
+# Skriv högerledet i polär form
+$ 625=625(\cos0+i\sin0)
+# Använd de Moivres formel med \(z=r(\cos v+i\sin v)\)
+$ r^4(\cos4v+i\sin4v)=625(\cos0+i\sin0)
+$ r^4=625,\qquad r=\sqrt[4]{625}=5
+$ 4v=2\pi k,\qquad v=\frac{\pi k}{2}
+# Sätt in \(k=0\) till \(k=3\)
+$ v=0,\qquad v=\frac{\pi}{2},\qquad v=\pi,\qquad v=\frac{3\pi}{2}
+# Skriv lösningarna på formen \(a+bi\)
+$ 5(\cos0+i\sin0)=5
+$ 5\left(\cos\frac{\pi}{2}+i\sin\frac{\pi}{2}\right)=5i
+$ 5(\cos\pi+i\sin\pi)=-5
+$ 5\left(\cos\frac{3\pi}{2}+i\sin\frac{3\pi}{2}\right)=-5i
+= \(z=5\), \(z=5i\), \(z=-5\) och \(z=-5i\).
+## 4.109
+? Skriv \(-8i\) i polär form. Vilket absolutbelopp och vilka argument kan \(z\) då ha?
+# Skriv högerledet i polär form
+$ -8i=8\left(\cos\frac{3\pi}{2}+i\sin\frac{3\pi}{2}\right)
+# Använd de Moivres formel med \(z=r(\cos v+i\sin v)\)
+$ r^3(\cos3v+i\sin3v)=8\left(\cos\frac{3\pi}{2}+i\sin\frac{3\pi}{2}\right)
+$ r^3=8,\qquad r=\sqrt[3]{8}=2
+$ 3v=\frac{3\pi}{2}+2\pi k,\qquad v=\frac{\pi}{2}+\frac{2\pi k}{3}
+# Sätt in \(k=0\) till \(k=2\)
+$ v=\frac{\pi}{2},\qquad v=\frac{7\pi}{6},\qquad v=\frac{11\pi}{6}
+# Skriv lösningarna på formen \(a+bi\)
+$ 2\left(\cos\frac{\pi}{2}+i\sin\frac{\pi}{2}\right)=2i
+$ 2\left(\cos\frac{7\pi}{6}+i\sin\frac{7\pi}{6}\right)=-\sqrt3-i
+$ 2\left(\cos\frac{11\pi}{6}+i\sin\frac{11\pi}{6}\right)=\sqrt3-i
+[G 4.109]
+= \(2\left(\cos\frac{\pi}{2}+i\sin\frac{\pi}{2}\right)=2i\), \(2\left(\cos\frac{7\pi}{6}+i\sin\frac{7\pi}{6}\right)=-\sqrt3-i\) och \(2\left(\cos\frac{11\pi}{6}+i\sin\frac{11\pi}{6}\right)=\sqrt3-i\).
+## 4.112
+? Skriv \(16i\) i polär form. Vilket absolutbelopp och vilka argument kan \(z\) då ha?
+# Skriv högerledet i polär form
+$ 16i=16\left(\cos\frac{\pi}{2}+i\sin\frac{\pi}{2}\right)
+# Använd de Moivres formel med \(z=r(\cos v+i\sin v)\)
+$ r^4(\cos4v+i\sin4v)=16\left(\cos\frac{\pi}{2}+i\sin\frac{\pi}{2}\right)
+$ r^4=16,\qquad r=\sqrt[4]{16}=2
+$ 4v=\frac{\pi}{2}+2\pi k,\qquad v=\frac{\pi}{8}+\frac{\pi k}{2}
+# Sätt in \(k=0\) till \(k=3\)
+$ v=\frac{\pi}{8},\qquad v=\frac{5\pi}{8},\qquad v=\frac{9\pi}{8},\qquad v=\frac{13\pi}{8}
+= \(2\left(\cos\frac{\pi}{8}+i\sin\frac{\pi}{8}\right)\), \(2\left(\cos\frac{5\pi}{8}+i\sin\frac{5\pi}{8}\right)\), \(2\left(\cos\frac{9\pi}{8}+i\sin\frac{9\pi}{8}\right)\) och \(2\left(\cos\frac{13\pi}{8}+i\sin\frac{13\pi}{8}\right)\).
+## 4.433
+? Skriv \(-27i\) i polär form. Vilket absolutbelopp och vilka argument kan \(z\) då ha?
+# Skriv högerledet i polär form
+$ -27i=27\left(\cos\frac{3\pi}{2}+i\sin\frac{3\pi}{2}\right)
+# Använd de Moivres formel med \(z=r(\cos v+i\sin v)\)
+$ r^3(\cos3v+i\sin3v)=27\left(\cos\frac{3\pi}{2}+i\sin\frac{3\pi}{2}\right)
+$ r^3=27,\qquad r=\sqrt[3]{27}=3
+$ 3v=\frac{3\pi}{2}+2\pi k,\qquad v=\frac{\pi}{2}+\frac{2\pi k}{3}
+# Sätt in \(k=0\) till \(k=2\)
+$ v=\frac{\pi}{2},\qquad v=\frac{7\pi}{6},\qquad v=\frac{11\pi}{6}
+= \(3\left(\cos\frac{\pi}{2}+i\sin\frac{\pi}{2}\right)\), \(3\left(\cos\frac{7\pi}{6}+i\sin\frac{7\pi}{6}\right)\) och \(3\left(\cos\frac{11\pi}{6}+i\sin\frac{11\pi}{6}\right)\).
+## 4.163
+? Skriv \(256\) i polär form. Vilket absolutbelopp och vilka argument kan \(z\) då ha?
+# Skriv högerledet i polär form
+$ 256=256(\cos0+i\sin0)
+# Använd de Moivres formel med \(z=r(\cos v+i\sin v)\)
+$ r^4(\cos4v+i\sin4v)=256(\cos0+i\sin0)
+$ r^4=256,\qquad r=\sqrt[4]{256}=4
+$ 4v=2\pi k,\qquad v=\frac{\pi k}{2}
+# Sätt in \(k=0\) till \(k=3\)
+$ v=0,\qquad v=\frac{\pi}{2},\qquad v=\pi,\qquad v=\frac{3\pi}{2}
+# Skriv lösningarna på formen \(a+bi\)
+$ 4(\cos0+i\sin0)=4
+$ 4\left(\cos\frac{\pi}{2}+i\sin\frac{\pi}{2}\right)=4i
+$ 4(\cos\pi+i\sin\pi)=-4
+$ 4\left(\cos\frac{3\pi}{2}+i\sin\frac{3\pi}{2}\right)=-4i
+= \(z=4\), \(z=4i\), \(z=-4\) och \(z=-4i\).
+## 4.211
+? Skriv \(4i\) i polär form. Vilket absolutbelopp och vilka argument kan \(z\) då ha?
+# Skriv högerledet i polär form
+$ 4i=4\left(\cos\frac{\pi}{2}+i\sin\frac{\pi}{2}\right)
+# Använd de Moivres formel med \(z=r(\cos v+i\sin v)\)
+$ r^2(\cos2v+i\sin2v)=4\left(\cos\frac{\pi}{2}+i\sin\frac{\pi}{2}\right)
+$ r^2=4,\qquad r=\sqrt{4}=2
+$ 2v=\frac{\pi}{2}+2\pi k,\qquad v=\frac{\pi}{4}+\pi k
+# Sätt in \(k=0\) och \(k=1\)
+$ v=\frac{\pi}{4},\qquad v=\frac{5\pi}{4}
+# Skriv lösningarna på formen \(a+bi\)
+$ 2\left(\cos\frac{\pi}{4}+i\sin\frac{\pi}{4}\right)=\sqrt2+\sqrt2\,i
+$ 2\left(\cos\frac{5\pi}{4}+i\sin\frac{5\pi}{4}\right)=-\sqrt2-\sqrt2\,i
+= \(z=\sqrt2+\sqrt2\,i\) och \(z=-\sqrt2-\sqrt2\,i\).
+## 4.212
+? Skriv \(64\) i polär form. Vilket absolutbelopp och vilka argument kan \(z\) då ha?
+# Skriv högerledet i polär form
+$ 64=64(\cos0+i\sin0)
+# Använd de Moivres formel med \(z=r(\cos v+i\sin v)\)
+$ r^3(\cos3v+i\sin3v)=64(\cos0+i\sin0)
+$ r^3=64,\qquad r=\sqrt[3]{64}=4
+$ 3v=2\pi k,\qquad v=\frac{2\pi k}{3}
+# Sätt in \(k=0\) till \(k=2\)
+$ v=0,\qquad v=\frac{2\pi}{3},\qquad v=\frac{4\pi}{3}
+# Skriv lösningarna på formen \(a+bi\)
+$ 4(\cos0+i\sin0)=4
+$ 4\left(\cos\frac{2\pi}{3}+i\sin\frac{2\pi}{3}\right)=-2+2\sqrt3\,i
+$ 4\left(\cos\frac{4\pi}{3}+i\sin\frac{4\pi}{3}\right)=-2-2\sqrt3\,i
+= \(z=4\), \(z=-2+2\sqrt3\,i\) och \(z=-2-2\sqrt3\,i\).
+## 4.213
+? Skriv \(-64i\) i polär form. Vilket absolutbelopp och vilka argument kan \(z\) då ha?
+# Skriv högerledet i polär form
+$ -64i=64\left(\cos\frac{3\pi}{2}+i\sin\frac{3\pi}{2}\right)
+# Använd de Moivres formel med \(z=r(\cos v+i\sin v)\)
+$ r^3(\cos3v+i\sin3v)=64\left(\cos\frac{3\pi}{2}+i\sin\frac{3\pi}{2}\right)
+$ r^3=64,\qquad r=\sqrt[3]{64}=4
+$ 3v=\frac{3\pi}{2}+2\pi k,\qquad v=\frac{\pi}{2}+\frac{2\pi k}{3}
+# Sätt in \(k=0\) till \(k=2\)
+$ v=\frac{\pi}{2},\qquad v=\frac{7\pi}{6},\qquad v=\frac{11\pi}{6}
+# Skriv lösningarna på formen \(a+bi\)
+$ 4\left(\cos\frac{\pi}{2}+i\sin\frac{\pi}{2}\right)=4i
+$ 4\left(\cos\frac{7\pi}{6}+i\sin\frac{7\pi}{6}\right)=-2\sqrt3-2i
+$ 4\left(\cos\frac{11\pi}{6}+i\sin\frac{11\pi}{6}\right)=2\sqrt3-2i
+= \(z=4i\), \(z=-2\sqrt3-2i\) och \(z=2\sqrt3-2i\).
+## 4.214
+? Skriv \(1\) i polär form. Vilket absolutbelopp och vilka argument kan \(z\) då ha?
+# Skriv högerledet i polär form
+$ 1=\cos0+i\sin0
+# Använd de Moivres formel med \(z=r(\cos v+i\sin v)\)
+$ r^4(\cos4v+i\sin4v)=\cos0+i\sin0
+$ r^4=1,\qquad r=\sqrt[4]{1}=1
+$ 4v=2\pi k,\qquad v=\frac{\pi k}{2}
+# Sätt in \(k=0\) till \(k=3\)
+$ v=0,\qquad v=\frac{\pi}{2},\qquad v=\pi,\qquad v=\frac{3\pi}{2}
+# Skriv lösningarna på formen \(a+bi\)
+$ \cos0+i\sin0=1
+$ \cos\frac{\pi}{2}+i\sin\frac{\pi}{2}=i
+$ \cos\pi+i\sin\pi=-1
+$ \cos\frac{3\pi}{2}+i\sin\frac{3\pi}{2}=-i
+= \(z=1\), \(z=i\), \(z=-1\) och \(z=-i\).
+## 4.259
+? Skriv \(216\) i polär form. Vilket absolutbelopp och vilka argument kan \(z\) då ha?
+# Skriv högerledet i polär form
+$ 216=216(\cos0+i\sin0)
+# Använd de Moivres formel med \(z=r(\cos v+i\sin v)\)
+$ r^3(\cos3v+i\sin3v)=216(\cos0+i\sin0)
+$ r^3=216,\qquad r=\sqrt[3]{216}=6
+$ 3v=2\pi k,\qquad v=\frac{2\pi k}{3}
+# Sätt in \(k=0\) till \(k=2\)
+$ v=0,\qquad v=\frac{2\pi}{3},\qquad v=\frac{4\pi}{3}
+= \(6(\cos0+i\sin0)\), \(6\left(\cos\frac{2\pi}{3}+i\sin\frac{2\pi}{3}\right)\) och \(6\left(\cos\frac{4\pi}{3}+i\sin\frac{4\pi}{3}\right)\).
+## 4.260
+? Skriv \(243\) i polär form. Vilket absolutbelopp och vilka argument kan \(z\) då ha?
+# Skriv högerledet i polär form
+$ 243=243(\cos0+i\sin0)
+# Använd de Moivres formel med \(z=r(\cos v+i\sin v)\)
+$ r^5(\cos5v+i\sin5v)=243(\cos0+i\sin0)
+$ r^5=243,\qquad r=\sqrt[5]{243}=3
+$ 5v=2\pi k,\qquad v=\frac{2\pi k}{5}
+# Sätt in \(k=0\) till \(k=4\)
+$ v=0,\ \frac{2\pi}{5},\ \frac{4\pi}{5},\ \frac{6\pi}{5},\ \frac{8\pi}{5}
+= \(3(\cos0+i\sin0)\), \(3\left(\cos\frac{2\pi}{5}+i\sin\frac{2\pi}{5}\right)\), \(3\left(\cos\frac{4\pi}{5}+i\sin\frac{4\pi}{5}\right)\), \(3\left(\cos\frac{6\pi}{5}+i\sin\frac{6\pi}{5}\right)\) och \(3\left(\cos\frac{8\pi}{5}+i\sin\frac{8\pi}{5}\right)\).
+## 4.261
+? Skriv \(-8\) i polär form. Vilket absolutbelopp och vilka argument kan \(z\) då ha?
+# Skriv högerledet i polär form
+$ -8=8(\cos\pi+i\sin\pi)
+# Använd de Moivres formel med \(z=r(\cos v+i\sin v)\)
+$ r^3(\cos3v+i\sin3v)=8(\cos\pi+i\sin\pi)
+$ r^3=8,\qquad r=\sqrt[3]{8}=2
+$ 3v=\pi+2\pi k,\qquad v=\frac{\pi}{3}+\frac{2\pi k}{3}
+# Sätt in \(k=0\) till \(k=2\)
+$ v=\frac{\pi}{3},\qquad v=\pi,\qquad v=\frac{5\pi}{3}
+= \(2\left(\cos\frac{\pi}{3}+i\sin\frac{\pi}{3}\right)\), \(2(\cos\pi+i\sin\pi)\) och \(2\left(\cos\frac{5\pi}{3}+i\sin\frac{5\pi}{3}\right)\).
+## 4.262
+? Skriv \(-81\) i polär form. Vilket absolutbelopp och vilka argument kan \(z\) då ha?
+# Skriv högerledet i polär form
+$ -81=81(\cos\pi+i\sin\pi)
+# Använd de Moivres formel med \(z=r(\cos v+i\sin v)\)
+$ r^4(\cos4v+i\sin4v)=81(\cos\pi+i\sin\pi)
+$ r^4=81,\qquad r=\sqrt[4]{81}=3
+$ 4v=\pi+2\pi k,\qquad v=\frac{\pi}{4}+\frac{\pi k}{2}
+# Sätt in \(k=0\) till \(k=3\)
+$ v=\frac{\pi}{4},\qquad v=\frac{3\pi}{4},\qquad v=\frac{5\pi}{4},\qquad v=\frac{7\pi}{4}
+= \(3\left(\cos\frac{\pi}{4}+i\sin\frac{\pi}{4}\right)\), \(3\left(\cos\frac{3\pi}{4}+i\sin\frac{3\pi}{4}\right)\), \(3\left(\cos\frac{5\pi}{4}+i\sin\frac{5\pi}{4}\right)\) och \(3\left(\cos\frac{7\pi}{4}+i\sin\frac{7\pi}{4}\right)\).
+## 4.278
+? Skriv \(27i\) i polär form. Vilket absolutbelopp och vilka argument kan \(z\) då ha?
+# Skriv högerledet i polär form
+$ 27i=27\left(\cos\frac{\pi}{2}+i\sin\frac{\pi}{2}\right)
+# Använd de Moivres formel med \(z=r(\cos v+i\sin v)\)
+$ r^3(\cos3v+i\sin3v)=27\left(\cos\frac{\pi}{2}+i\sin\frac{\pi}{2}\right)
+$ r^3=27,\qquad r=\sqrt[3]{27}=3
+$ 3v=\frac{\pi}{2}+2\pi k,\qquad v=\frac{\pi}{6}+\frac{2\pi k}{3}
+# Sätt in \(k=0\) till \(k=2\)
+$ v=\frac{\pi}{6},\qquad v=\frac{5\pi}{6},\qquad v=\frac{3\pi}{2}
+= \(3e^{i\pi/6}\), \(3e^{i5\pi/6}\) och \(3e^{i3\pi/2}\).
+## 4.291
+? Skriv \(-125i\) i polär form. Vilket absolutbelopp och vilka argument kan \(z\) då ha?
+# Skriv högerledet i polär form
+$ -125i=125\left(\cos\frac{3\pi}{2}+i\sin\frac{3\pi}{2}\right)
+# Använd de Moivres formel med \(z=r(\cos v+i\sin v)\)
+$ r^3(\cos3v+i\sin3v)=125\left(\cos\frac{3\pi}{2}+i\sin\frac{3\pi}{2}\right)
+$ r^3=125,\qquad r=\sqrt[3]{125}=5
+$ 3v=\frac{3\pi}{2}+2\pi k,\qquad v=\frac{\pi}{2}+\frac{2\pi k}{3}
+# Sätt in \(k=0\) till \(k=2\)
+$ v=\frac{\pi}{2},\qquad v=\frac{7\pi}{6},\qquad v=\frac{11\pi}{6}
+= \(5\left(\cos\frac{\pi}{2}+i\sin\frac{\pi}{2}\right)\), \(5\left(\cos\frac{7\pi}{6}+i\sin\frac{7\pi}{6}\right)\) och \(5\left(\cos\frac{11\pi}{6}+i\sin\frac{11\pi}{6}\right)\).
+## 4.297
+? Skriv \(-256\) i polär form. Vilket absolutbelopp och vilka argument kan \(z\) då ha?
+# Skriv högerledet i polär form
+$ -256=256(\cos\pi+i\sin\pi)
+# Använd de Moivres formel med \(z=r(\cos v+i\sin v)\)
+$ r^4(\cos4v+i\sin4v)=256(\cos\pi+i\sin\pi)
+$ r^4=256,\qquad r=\sqrt[4]{256}=4
+$ 4v=\pi+2\pi k,\qquad v=\frac{\pi}{4}+\frac{\pi k}{2}
+# Sätt in \(k=0\) till \(k=3\)
+$ v=\frac{\pi}{4},\qquad v=\frac{3\pi}{4},\qquad v=\frac{5\pi}{4},\qquad v=\frac{7\pi}{4}
+= \(4\left(\cos\frac{\pi}{4}+i\sin\frac{\pi}{4}\right)\), \(4\left(\cos\frac{3\pi}{4}+i\sin\frac{3\pi}{4}\right)\), \(4\left(\cos\frac{5\pi}{4}+i\sin\frac{5\pi}{4}\right)\) och \(4\left(\cos\frac{7\pi}{4}+i\sin\frac{7\pi}{4}\right)\).
+## 4.303
+? Skriv \(1\) i polär form. Vilket absolutbelopp och vilka argument kan \(z\) då ha?
+# Skriv högerledet i polär form
+$ 1=\cos0+i\sin0
+# Använd de Moivres formel med \(z=r(\cos v+i\sin v)\)
+$ r^3(\cos3v+i\sin3v)=\cos0+i\sin0
+$ r^3=1,\qquad r=\sqrt[3]{1}=1
+$ 3v=2\pi k,\qquad v=\frac{2\pi k}{3}
+# Sätt in \(k=0\) till \(k=2\)
+$ v=0,\qquad v=\frac{2\pi}{3},\qquad v=\frac{4\pi}{3}
+# Skriv lösningarna på formen \(a+bi\)
+$ \cos0+i\sin0=1
+$ \cos\frac{2\pi}{3}+i\sin\frac{2\pi}{3}=-\frac{1}{2}+\frac{\sqrt3}{2}i
+$ \cos\frac{4\pi}{3}+i\sin\frac{4\pi}{3}=-\frac{1}{2}-\frac{\sqrt3}{2}i
+= \(z=1\), \(z=-\frac{1}{2}+\frac{\sqrt3}{2}i\) och \(z=-\frac{1}{2}-\frac{\sqrt3}{2}i\).
+## 4.311
+? Skriv \(-25\) i polär form. Vilket absolutbelopp och vilka argument kan \(z\) då ha?
+# Skriv högerledet i polär form
+$ -25=25(\cos\pi+i\sin\pi)
+# Använd de Moivres formel med \(z=r(\cos v+i\sin v)\)
+$ r^2(\cos2v+i\sin2v)=25(\cos\pi+i\sin\pi)
+$ r^2=25,\qquad r=\sqrt{25}=5
+$ 2v=\pi+2\pi k,\qquad v=\frac{\pi}{2}+\pi k
+# Sätt in \(k=0\) och \(k=1\)
+$ v=\frac{\pi}{2},\qquad v=\frac{3\pi}{2}
+# Skriv lösningarna på formen \(a+bi\)
+$ 5\left(\cos\frac{\pi}{2}+i\sin\frac{\pi}{2}\right)=5i
+$ 5\left(\cos\frac{3\pi}{2}+i\sin\frac{3\pi}{2}\right)=-5i
+= \(5\left(\cos\frac{\pi}{2}+i\sin\frac{\pi}{2}\right)=5i\) och \(5\left(\cos\frac{3\pi}{2}+i\sin\frac{3\pi}{2}\right)=-5i\).
+## 4.13
+? Vilket absolutbelopp och vilka argument kan \(z\) ha om \(z^4\) ska ha absolutbeloppet 81 och argumentet \(120^\circ\)?
+# Använd de Moivres formel med \(z=r(\cos v+i\sin v)\)
+$ r^4(\cos4v+i\sin4v)=81(\cos120^\circ+i\sin120^\circ)
+$ r^4=81,\qquad r=\sqrt[4]{81}=3
+$ 4v=120^\circ+k\cdot360^\circ,\qquad v=30^\circ+k\cdot90^\circ
+# Sätt in \(k=0\) till \(k=3\)
+$ v=30^\circ,\qquad v=120^\circ,\qquad v=210^\circ,\qquad v=300^\circ
+# Markera rötterna i talplanet
+Alla ligger på cirkeln \(|z|=3\) med \(90^\circ\) mellanrum.
+[G 4.13]
+= Rötterna är \(3(\cos30^\circ+i\sin30^\circ)\), \(3(\cos120^\circ+i\sin120^\circ)\), \(3(\cos210^\circ+i\sin210^\circ)\) och \(3(\cos300^\circ+i\sin300^\circ)\). De är hörnen i en kvadrat med centrum i origo.
+## 4.03
+? Skriv 64 i polär form. Vilket absolutbelopp och vilka argument kan \(z\) då ha? Tänk på hur rötterna ligger i förhållande till varandra.
+a)
+# Skriv högerledet i exponentiell form
+$ 64=64e^{i\cdot0}
+# Bestäm absolutbelopp och argument för \(z=re^{iv}\)
+$ r^6=64,\qquad r=\sqrt[6]{64}=2
+$ 6v=2\pi k,\qquad v=\frac{\pi k}{3}
+= \(z_k=2e^{ik\pi/3}\), där \(k=0\), 1, 2, 3, 4 och 5.
+b)
+# Imaginärdelen är positiv när argumentet ligger mellan 0 och \(\pi\)
+Argumenten är \(\frac{\pi k}{3}\). Det är \(k=1\) och \(k=2\) som ger vinklar mellan 0 och \(\pi\).
+$ v=\frac{\pi}{3},\qquad v=\frac{2\pi}{3}
+= \(2e^{i\pi/3}\) och \(2e^{i2\pi/3}\).
+c)
+# Para ihop rötter som ligger mitt emot varandra
+När \(k\) ökar med 3 ökar argumentet med \(\pi\), alltså ett halvt varv.
+$ z_{k+3}=-z_k
+$ z_k+z_{k+3}=0
+Sexhörningen har tre sådana par.
+= Rötterna ligger parvis mitt emot varandra, \(z_{k+3}=-z_k\). Varje par har summan 0, så hela summan är 0.
+## 4.325
+? Skriv \(32i\) i polär form. Vilket absolutbelopp och vilka argument kan \(z\) då ha? I vilken riktning från origo ligger \(2+2i\)?
+# Skriv högerledet i polär form
+$ 32i=32\left(\cos\frac{\pi}{2}+i\sin\frac{\pi}{2}\right)
+# Använd de Moivres formel med \(z=r(\cos v+i\sin v)\)
+$ r^5=32,\qquad r=\sqrt[5]{32}=2
+$ 5v=\frac{\pi}{2}+2\pi k,\qquad v=\frac{\pi}{10}+\frac{2\pi k}{5}
+För \(k=0\) till \(k=4\) blir argumenten \(18^\circ\), \(90^\circ\), \(162^\circ\), \(234^\circ\) och \(306^\circ\).
+# Jämför riktningen med \(2+2i\)
+Alla rötter ligger på samma cirkel. Närmast ligger därför den rot vars argument är närmast \(45^\circ\). Det är \(18^\circ\), alltså \(k=0\).
+$ z=2\left(\cos\frac{\pi}{10}+i\sin\frac{\pi}{10}\right)\approx1,902+0,618i
+## 4.75
+? I a) och b) räcker det att dra roten ur, med båda tecknen. I c) skriver du 27 i polär form.
+a)
+# Dra roten ur båda leden
+$ z=\pm\sqrt4=\pm2
+= \(z=2\) eller \(z=-2\).
+b)
+# Dra roten ur båda leden
+$ z=\pm\sqrt{-9}=\pm3i
+= \(z=3i\) eller \(z=-3i\).
+c)
+# Skriv högerledet i polär form
+$ 27=27(\cos0+i\sin0)
+# Använd de Moivres formel med \(z=r(\cos v+i\sin v)\)
+$ r^3=27,\qquad r=\sqrt[3]{27}=3
+$ 3v=2\pi k,\qquad v=\frac{2\pi k}{3}
+# Sätt in \(k=0\), 1 och 2
+$ 3(\cos0+i\sin0)=3
+$ 3\left(\cos\frac{2\pi}{3}+i\sin\frac{2\pi}{3}\right)=-\frac32+\frac{3\sqrt3}{2}i
+$ 3\left(\cos\frac{4\pi}{3}+i\sin\frac{4\pi}{3}\right)=-\frac32-\frac{3\sqrt3}{2}i
+= \(z=3\), \(z=-\frac32+\frac{3\sqrt3}{2}i\) eller \(z=-\frac32-\frac{3\sqrt3}{2}i\).
+## 4.82
+? Skriv 256 i polär form. Vilket absolutbelopp och vilka argument kan \(z\) då ha? Hur ligger lösningarna kring origo?
+a)
+# Skriv högerledet i polär form
+$ 256=256(\cos0+i\sin0)
+# Använd de Moivres formel med \(z=r(\cos v+i\sin v)\)
+$ r^8=256,\qquad r=\sqrt[8]{256}=2
+$ 8v=2\pi n,\qquad v=\frac{\pi n}{4}
+= \(z_n=2\left(\cos\frac{n\pi}{4}+i\sin\frac{n\pi}{4}\right)\), där \(n=0\), 1, 2, 3, 4, 5, 6 och 7.
+b)
+# Beskriv hur lösningarna ligger i talplanet
+De ligger jämnt fördelade på cirkeln \(|z|=2\) och är hörn i en regelbunden åttahörning med centrum i origo.
+# Para ihop lösningar som ligger mitt emot varandra
+Två sådana tal är motsatta, så deras summa är 0. Det finns fyra par.
+= Lösningarna ligger parvis mitt emot varandra i en regelbunden åttahörning. Varje par har summan 0, så hela summan är 0.
+## 4.326
+? Skriv 16 i polär form. Vilket absolutbelopp och vilka argument kan \(z\) då ha? Räkna sedan ut realdelen för varje rot.
+# Skriv högerledet i polär form
+$ 16=16(\cos0+i\sin0)
+# Använd de Moivres formel med \(z=r(\cos v+i\sin v)\)
+$ r^8=16,\qquad r=\sqrt[8]{16}=\sqrt2
+$ 8v=2\pi k,\qquad v=\frac{\pi k}{4}
+# Beräkna realdelen \(\sqrt2\cos v\)
+$ \sqrt2\cos0=\sqrt2\approx1,41
+$ \sqrt2\cos\frac{\pi}{4}=\sqrt2\cdot\frac{1}{\sqrt2}=1
+För \(v=\frac{7\pi}{4}\) är realdelen också exakt 1. För de övriga är den 0 eller negativ.
+## 4.106
+? Skriv 32 i polär form. Vilket absolutbelopp och vilka argument kan \(z\) då ha? Hur ligger rötterna kring origo?
+a)
+# Skriv högerledet i polär form
+$ 32=32(\cos0+i\sin0)
+# Använd de Moivres formel med \(z=r(\cos v+i\sin v)\)
+$ r^5=32,\qquad r=\sqrt[5]{32}=2
+$ 5v=2\pi k,\qquad v=\frac{2\pi k}{5}
+= \(z_k=2\left(\cos\frac{2k\pi}{5}+i\sin\frac{2k\pi}{5}\right)\), där \(k=0\), 1, 2, 3 och 4.
+b)
+# Beskriv hur rötterna ligger i talplanet
+De är hörn i en regelbunden femhörning med centrum i origo.
+[G 4.106]
+# Vrid figuren en femtedels varv
+Varje rot hamnar då på nästa rot, så summan är oförändrad. Samtidigt vrids summan en femtedels varv. Det enda tal som inte ändras när det vrids är 0.
+= Rötterna är hörn i en regelbunden femhörning med centrum i origo. De är jämnt fördelade runt origo och tar därför ut varandra.
+## 4.111
+? Skriv högerledet i polär form. Antalet rötter är lika med exponenten, och de ligger jämnt fördelade på en cirkel.
+a)
+# Bestäm absolutbelopp och argument
+Högerledet 9 har argumentet 0.
+$ r^2=9,\qquad r=3
+$ 2v=2\pi k,\qquad v=\pi k
+= \(3(\cos0+i\sin0)\) och \(3(\cos\pi+i\sin\pi)\).
+b)
+# Bestäm absolutbelopp och argument
+Högerledet \(-16\) har argumentet \(\pi\).
+$ r^2=16,\qquad r=4
+$ 2v=\pi+2\pi k,\qquad v=\frac{\pi}{2}+\pi k
+= \(4\left(\cos\frac{\pi}{2}+i\sin\frac{\pi}{2}\right)\) och \(4\left(\cos\frac{3\pi}{2}+i\sin\frac{3\pi}{2}\right)\).
+c)
+# Bestäm absolutbelopp och argument
+Högerledet 125 har argumentet 0.
+$ r^3=125,\qquad r=\sqrt[3]{125}=5
+$ 3v=2\pi k,\qquad v=\frac{2\pi k}{3}
+= \(5(\cos0+i\sin0)\), \(5\left(\cos\frac{2\pi}{3}+i\sin\frac{2\pi}{3}\right)\) och \(5\left(\cos\frac{4\pi}{3}+i\sin\frac{4\pi}{3}\right)\).
+d)
+# Bestäm absolutbelopp och argument
+Högerledet 10 000 har argumentet 0.
+$ r^4=10\,000,\qquad r=\sqrt[4]{10\,000}=10
+$ 4v=2\pi k,\qquad v=\frac{\pi k}{2}
+= \(10(\cos0+i\sin0)\), \(10\left(\cos\frac{\pi}{2}+i\sin\frac{\pi}{2}\right)\), \(10(\cos\pi+i\sin\pi)\) och \(10\left(\cos\frac{3\pi}{2}+i\sin\frac{3\pi}{2}\right)\).
+## 4.327
+? Hur många rötter finns det, och hur ligger de? Dela sedan upp arean i trianglar med ett hörn i origo.
+a)
+# En ekvation \(z^n=w\) har \(n\) rötter jämnt fördelade på en cirkel
+Här är \(n=6\), så vinkeln mellan två grannar är \(60^\circ\).
+= En regelbunden sexhörning.
+b)
+# Bestäm cirkelns radie
+$ r=\sqrt[6]{64}=2
+# Dela sexhörningen i sex liksidiga trianglar
+Varje triangel har ett hörn i origo, två sidor med längden 2 och vinkeln \(60^\circ\) mellan dem.
+# Areasatsen är \(T=\frac{ab\sin C}{2}\)
+$ T=\frac{2\cdot2\cdot\sin60^\circ}{2}=\sqrt3
+$ A=6\cdot\sqrt3=6\sqrt3
+= Arean är \(6\sqrt3\) areaenheter.
+## 4.328
+? Vilket absolutbelopp har rötterna till de två ekvationerna? Vilka argument är gemensamma?
+# Lös ekvationen \(z^4=16\)
+$ r=\sqrt[4]{16}=2
+$ v=0,\qquad v=\frac{\pi}{2},\qquad v=\pi,\qquad v=\frac{3\pi}{2}
+# Lös ekvationen \(z^6=64\)
+$ r=\sqrt[6]{64}=2
+$ v=0,\ \frac{\pi}{3},\ \frac{2\pi}{3},\ \pi,\ \frac{4\pi}{3},\ \frac{5\pi}{3}
+# Jämför argumenten
+Absolutbeloppen är lika. Argumenten 0 och \(\pi\) finns i båda listorna. De svarar mot talen 2 och \(-2\).
+## 4.217
+? Hur många lösningar finns det, och hur ligger de? Välj en som inte ligger på den reella axeln.
+# Bestäm absolutbelopp och argument
+Högerledet 1 har absolutbeloppet 1 och argumentet 0.
+$ r^6=1,\qquad r=1
+$ 6v=2\pi k,\qquad v=\frac{\pi k}{3}
+# Välj till exempel \(k=1\)
+$ z=\cos\frac{\pi}{3}+i\sin\frac{\pi}{3}=\frac12+\frac{\sqrt3}{2}i
+= Till exempel \(z=\frac12+\frac{\sqrt3}{2}i\).
+## 4.434
+? Skriv 1 i polär form. Vilket absolutbelopp har alla lösningar, och hur stor är vinkeln mellan två grannar?
+# Bestäm lösningarnas absolutbelopp och argument
+Högerledet 1 har absolutbeloppet 1 och argumentet 0.
+$ r^n=1,\qquad r=1
+$ nv=2\pi k,\qquad v=\frac{2\pi k}{n}
+# Jämför två lösningar intill varandra
+$ \frac{2\pi(k+1)}{n}-\frac{2\pi k}{n}=\frac{2\pi}{n}
+Alla lösningar ligger på samma cirkel, och vinkeln mellan två grannar är alltid lika stor. Då är också alla sidor i månghörningen lika långa.
+## 4.329
+? Bestäm absolutbelopp och argument för \(3-4i\) med räknare. Vilka argument får rötterna? Störst imaginärdel har roten närmast den positiva imaginära axeln.
+# Skriv högerledet i polär form
+$ |3-4i|=\sqrt{3^2+(-4)^2}=5
+Punkten ligger i fjärde kvadranten.
+$ v=-\arctan\frac43\approx-0,9273
+# Bestäm rötternas absolutbelopp och argument
+$ r=\sqrt[7]{5}\approx1,2585
+$ v\approx\frac{-0,9273+2\pi k}{7}
+# Välj argumentet närmast \(\frac{\pi}{2}\approx1,571\)
+Alla rötter ligger på samma cirkel. Den som ligger närmast den positiva imaginära axeln har störst imaginärdel. Vinkeln för \(k=2\) är cirka 1,663.
+$ z\approx1,2585(\cos1,663+i\sin1,663)\approx-0,116+1,253i
+## 4.285
+? Skriv 81 i polär form. Var i talplanet ligger de fyra lösningarna? Hur långa är fyrhörningens diagonaler?
+# Lös ekvationen
+$ r=\sqrt[4]{81}=3
+Argumenten är 0, \(\frac{\pi}{2}\), \(\pi\) och \(\frac{3\pi}{2}\), så lösningarna är \(3\), \(3i\), \(-3\) och \(-3i\).
+# Beräkna arean med diagonalerna
+Fyrhörningen är en kvadrat. Båda diagonalerna har längden 6 och delar kvadraten i två trianglar med basen 6 och höjden 3.
+$ A=2\cdot\frac{6\cdot3}{2}=18
+= Arean är 18 areaenheter.
+## 4.592
+# En ekvation \(z^n=w\) med \(w\ne0\) har \(n\) lösningar
+Här är \(n=5\). En lösning är reell, \(z=2\). De andra fyra ligger också på cirkeln \(|z|=2\).
+## 4.593
+# Läs av punkterna i figuren
+Alla ligger på cirkeln \(|z|=2\), två på den reella axeln och två på den imaginära.
+# Kontrollera en av lösningarna
+$ (2i)^4=2^4\cdot i^4=16\cdot1=16
+= \(z=2\), \(z=2i\), \(z=-2\) och \(z=-2i\).
+## 4.595
+# Dra kubikroten ur båda leden
+$ z=\sqrt[3]{-27}=-3
+# Kontrollera svaret
+$ (-3)^3=-27
+## 4.596
+# Vrid figuren en femtedels varv
+Varje lösning hamnar då på nästa lösning, så summan är oförändrad. Samtidigt vrids summan en femtedels varv. Det enda tal som inte ändras när det vrids är 0.
+## 4.598
+# Skriv högerledet i polär form
+$ 8i=8(\cos90^\circ+i\sin90^\circ)
+# Använd de Moivres formel med \(z=r(\cos v+i\sin v)\)
+$ 3v=90^\circ+k\cdot360^\circ,\qquad v=30^\circ+k\cdot120^\circ
+Vinklarna är \(30^\circ\), \(150^\circ\) och \(270^\circ\). Bara \(30^\circ\) ligger i första kvadranten.
+## 4.599
+# Antalet lösningar är lika med exponenten
+Figuren har sex punkter, så \(n=6\).
+# Sätt in den reella lösningen \(z=2\)
+$ a=2^6=64

@@ -62,3 +62,20 @@ test('Delkort som bara består av en formel har samma formel som arbetsbladet', 
   }
   assert.ok(antal > 200, `bara ${antal} delkort prövades`);
 });
+
+test('Inledningen till delkorten har samma formler och figur som uppgiften', () => {
+  // Kunskapsgymmet visar spelIntro + delens fråga. 2026-12-22 låg gamla funktioner kvar där när uppgiften hade fått nya tal.
+  const norm = (s) => s.replace(/<svg.*?<\/svg>/gs, '').replace(/<[^>]+>/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&')
+    .replace(/\{,\}/g, ',').replace(/\\(?:text|mathrm)\s*\{?C\}?/g, 'C').replace(/\\frac(\d)(?=\D)/g, '\\frac{$1}').replace(/\\[,;]/g, '').replace(/\s+/g, '');
+  const svg = (s) => s.match(/<svg.*?<\/svg>/gs) || [];
+  const fel = [];
+  for (const q of bank.filter((x) => x.spelIntro)) {
+    const t = norm(q.t);
+    for (const [, a, b] of q.spelIntro.replace(/<svg.*?<\/svg>/gs, '').matchAll(/\\\((.*?)\\\)|\\\[(.*?)\\\]/gs)) {
+      const f = norm(a ?? b).replace(/[.,]$/, '');
+      if (!t.includes(f) && !['1.45', '4.53'].includes(q.id)) fel.push(`${q.id}: ${f}`);
+    }
+    if (svg(q.spelIntro).some((x) => !q.t.includes(x))) fel.push(`${q.id}: figuren skiljer`);
+  }
+  assert.deepEqual(fel, []);
+});

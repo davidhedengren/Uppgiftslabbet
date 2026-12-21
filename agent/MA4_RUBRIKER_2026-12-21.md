@@ -20,6 +20,8 @@ Arbetssättet är detsamma som i [Ma3c](MA3_RUBRIKER_2026-12-21.md).
 | Integraler av storheter (`integraler_storheter`) | 67 | 2026-12-22 |
 | Skivmetoden och rotationsvolymer (`skivmetoden`) | 60 | 2026-12-22 |
 | Täthetsfunktioner och normalfördelning (`sannolikhetsfordelning`) | 67 | 2026-12-22 |
+| Polär form (`polar_form`) | 51 | 2026-12-22 |
+| Ekvationen zⁿ = w (`ekvationen_zn`) | 43 | 2026-12-22 |
 
 ## Fel och ändringar
 
@@ -57,7 +59,18 @@ Arbetssättet är detsamma som i [Ma3c](MA3_RUBRIKER_2026-12-21.md).
 - Sannolikheter som läses av i normalfördelningskurvan godtas med 0,5 procentenheters marginal (3.223 och 3.454). 3.130 godtar 63 % och 3.160 godtar svar från 977 till 987.
 - Formler som stod som vanlig text är skrivna i LaTeX: 3.428–3.430, 3.432, 3.433, 3.437–3.439, 3.442, 3.443, 3.453, 3.454, 3.456, 3.471 och 3.472.
 
+### Rond 4, 2026-12-22
+
+- **Eget fel, rättat:** åtta kort från rond 3 visade den gamla funktionen i inledningen till delkorten i Kunskapsgymmet, men hade nya svar. Det gällde 3.74, 3.93, 3.99, 3.102, 3.123, 3.129, 3.131 och 3.158. Figurskriptet ändrar nu också `spelIntro`, och ett test jämför inledningen med uppgiften för alla kort i banken.
+- 43 inledningar hade en äldre version av figuren än uppgiften. De har nu samma figur.
+- 1.44: inledningen jämförde med \(y=\sin x\), men c) är en cosinusfunktion.
+- 4.13, 4.32, 4.52, 4.106 och 4.109 visade rötterna redan i uppgiften. Figuren finns nu i facit. 4.32 och 4.52, där rötterna ska markeras, har ett tomt talplan i uppgiften.
+- Dubbletter med nya tal, polär form: 4.48, 4.85, 4.87, 4.114, 4.162, 4.197, 4.199, 4.248–4.251, 4.275, 4.288, 4.301 och 4.452.
+- Dubbletter med nya tal, ekvationen \(z^n=w\): \(z^4=16\) fanns på nio kort, \(z^3=8\) på sex och \(z^3=-8i\) på fyra. 4.75, 4.81, 4.82, 4.111, 4.163, 4.212, 4.213, 4.214, 4.217, 4.259, 4.260, 4.262, 4.278, 4.285, 4.291, 4.297, 4.303, 4.311, 4.432 och 4.433 har nya högerled.
+- 4.207 hade formeln för multiplikation i polär form som första steg, fast uppgiften gäller absolutbelopp.
+- Svaren är prövade numeriskt: varje rot är insatt i sin ekvation och varje polär form är jämförd med talet i uppgiften (90 svar).
+
 ## Kvar att göra
 
-- 4.10, 4.21, 4.31 och 4.52: figuren i uppgiften visar svaret. Den ska flyttas till facit när området görs. 4.124 har en siffra som krockar med punkten.
+- 4.10, 4.21 och 4.31: figuren i uppgiften visar svaret. Den ska flyttas till facit när området görs. 4.124 har en siffra som krockar med punkten.
 - 4.223–4.238 är 16 kort med samma fyra deluppgifter och olika tal.
