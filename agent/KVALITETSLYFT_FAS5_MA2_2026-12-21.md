@@ -520,4 +520,32 @@ Kontroller:
 - Validatorn gav inga nya fynd.
 - Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
 
-Nästa: `grafisk_losning_ekvationssystem` 1.1625–1.1656.
+Nästa: `grafisk_losning_ekvationssystem` 1.1625–1.1656, se nedan.
+
+## `grafisk_losning_ekvationssystem`, sista delen: 1.1625–1.1656
+
+Byggskript: `tools/bygg-fas5-ma2-grafisk-losning-d-2026-12-21.py`. Alla 32 uppgifter är omskrivna, och svaren och
+flervalen är desamma. Serien byggdes 2026-12-10 och hade redan steglistor. Linjerna i figurerna är kontrollerade
+mot facit.
+
+- Nio avläsningskort hade samma rubrik, ”Lösningen är skärningspunkten \((x,\ y)\), som ligger på båda linjerna”.
+  Nu säger rubriken var linjerna korsar varandra (till exempel ”i tredje kvadranten, i \((-2,-1)\)”), och en rad
+  säger hur punkten läses av.
+- Kontrollerna hade båda insättningarna på en rad med \qquad. Nu står en linje per rad.
+- ⇒-kedjor (1.1642, 1.1647, 1.1648, 1.1650–1.1656) har delats i en rad per steg.
+- Rubrikerna ”Kontroll” och ”Exakt värde” säger vad som kontrolleras. 1.1645 räknar ut det exakta värdet med
+  additionsmetoden.
+- pq-stegen i 1.1644, 1.1651, 1.1654 och 1.1655 anger \(p\) och \(q\).
+- Ledtrådar skriver \(x\), \(y\), \(k\) och \(m\) som matematik.
+- Det äldre testet `ma2-grafisk-losning-2026-12-10.test.js` går igenom. Det förbjuder bland annat ”vågrät” och
+  ”lodrät”, så linjerna \(y=-3\) och \(x=-1\) beskrivs som parallella med en axel.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (32 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Området `grafisk_losning_ekvationssystem` är klart: 85 uppgifter, alla omskrivna.
+
+Nästa: `speciella_ekvationssystem`.

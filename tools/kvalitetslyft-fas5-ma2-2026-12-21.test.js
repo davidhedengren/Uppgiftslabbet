@@ -398,3 +398,17 @@ test('grafisk lösning (1.1174–1.1181, 1.1229–1.1234): inga ⇒-kedjor, gath
   assert.deepEqual(id('1.1230').rättSvar, [3, -2]);
   assert.equal(id('1.1232').rättSvar, -16);
 });
+
+test('grafisk lösning (1.1625–1.1656): ingen mallrubrik, ingen \\qquad-kontroll, inga ensamma Kontroll-rubriker', () => {
+  for (let n = 1625; n <= 1656; n++) {
+    const x = `1.${n}`;
+    const q = id(x);
+    assert.equal(q.omr, 'grafisk_losning_ekvationssystem', x);
+    granskat(q);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\qquad|som ligger på båda linjerna<\/p>|facit-rubrik">Kontroll<\/p>|facit-rubrik">Exakt värde<\/p>/, x);
+    assert.doesNotMatch(q.ledtrad, /(?<![\wåäöÅÄÖ\\(])[xy]-(koordinat|värde|axel)|[xy] = |Läs av x\b|bestäm k och m/, x);
+  }
+  assert.deepEqual(id('1.1644').rättSvar, [-1, 2]);
+  assert.deepEqual(id('1.1655').rättSvar, [4, 2, 8]);
+  assert.equal(id('1.1653').rättSvar, 13);
+});
