@@ -723,4 +723,28 @@ Kontroller:
 Området `ekvationssystem_tillampningar` är klart: 88 uppgifter, alla omskrivna. Därmed är alla områden om
 ekvationssystem i kapitel 1 klara.
 
-Nästa: `multiplicera_parenteser`.
+Nästa: `multiplicera_parenteser`, se nedan.
+
+## `multiplicera_parenteser`, första delen: 1.01–1.337
+
+Området har 78 uppgifter och görs i tre delar: 1.01–1.337 (20), 1.1000–1.1100 (26) och 1.1305–1.1336 (32).
+Byggskript: `tools/bygg-fas5-ma2-multiplicera-parenteser-a-2026-12-21.py`. Alla 20 uppgifter är omskrivna, och alla
+svar är omräknade och oförändrade.
+
+- Mallrubriken ”Använd distributiva lagen” och ⇒-kedjorna är borta. Rubrikerna säger vilka termer som multipliceras
+  (”Multiplicera \(x\) och \(-7\) med båda termerna i \((x+3)\)”) och vilka termer som slås ihop.
+- Produktraderna är uppdelade som \((x-7)(x+3)\) och \(=x^2+3x-7x-21\) på två rader, så att de får plats på mobil.
+- ”Endast svar krävs.” är borttaget i 1.01, 1.83, 1.241 och 1.242. 1.01 och 1.241 fick samtidigt en annan
+  inledning (”Skriv … utan parenteser”, ”Multiplicera ut”), eftersom de annars blev mallkopior av 1.1000, 1.1305 och 1.41.
+- 1.330 är omformulerad till ”Produkten \((x+a)(x^2+bx+4)\) blir \(x^3+5x^2+10x+8\) när den multipliceras ut.
+  Bestäm konstanterna \(a\) och \(b\).” 1.331 visar de två exemplen på var sin rad i stället för ett \qquad-par.
+- Delkorten i 1.02, 1.134, 1.196 och 1.331 har egna delfacit. 1.02 har kvar en gemensam svarsrad i huvudfacit,
+  som `ma2-svarsrader-2026-12-18.test.js` kräver.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (26 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `multiplicera_parenteser` 1.1000–1.1100.

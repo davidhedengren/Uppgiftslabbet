@@ -544,3 +544,20 @@ test('tillämpningar (1.1657–1.1688): inga ⇒-kedjor eller \\qquad-par, kontr
   assert.equal(id('1.1683').rättSvar, 26);
   assert.equal(id('1.1682').rättSvar, -40);
 });
+
+test('multiplicera parenteser (1.01–1.337): rubriker som säger vilka termer som multipliceras, inga Endast svar', () => {
+  const ids = ['1.01', '1.02', '1.03', '1.04', '1.05', '1.06', '1.41', '1.67', '1.83', '1.119', '1.134', '1.196', '1.241',
+    '1.242', '1.243', '1.244', '1.330', '1.331', '1.336', '1.337'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'multiplicera_parenteser', x);
+    granskat(q);
+    assert.match(q.s, /facit-rubrik/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\qquad|Använd distributiva lagen|facit-rubrik">Multiplicera parenteserna<\/p>|Svar:<\/strong> et är/, x);
+    assert.doesNotMatch(q.t, /Endast svar/, x);
+    assert.doesNotMatch(q.ledtrad, /\(2x\)|\(-5\)|x-termerna/, x);
+  }
+  assert.match(id('1.02').s, /Svar:<\/strong> a\) \\\(a=4\\\) b\)/);
+  assert.deepEqual(id('1.336').rättSvar, [6, 10, 12]);
+  assert.deepEqual(id('1.331').rättSvar, ['(n^2+3n+1)^2', 131]);
+});
