@@ -922,4 +922,30 @@ Kontroller:
 - Validatorn gav inga nya fynd.
 - Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
 
-Nästa: `kvadreringsreglerna` 1.1337–1.1368.
+Nästa: `kvadreringsreglerna` 1.1337–1.1368, se nedan.
+
+## `kvadreringsreglerna`, tredje delen: 1.1337–1.1368
+
+Byggskript: `tools/bygg-fas5-ma2-kvadreringsreglerna-c-2026-12-21.py`. Alla 32 uppgifter är omskrivna, och alla svar
+är omräknade och oförändrade.
+
+- Påfyllnaden från 2026-12-09 hade redan regeln i rubriken, men många andra rubriker var allmänna (”Beräkna
+  termerna”, ”Ordna termerna”, ”Lägg ihop”, ”Räkna”, ”Subtrahera”, ”Sätt in”, ”Lös ut \(x\)”). Nu säger varje
+  rubrik vad som händer i just den uppgiften.
+- Aligned-blocken och ⇒ är uppdelade i rader.
+- Ekvationerna och konstantbestämningarna (1.1353, 1.1359, 1.1361, 1.1363–1.1366) har fått en kontroll.
+- Det äldre testet `ma2-kvadreringsreglerna-2026-12-09` kräver regeln med små \(a\) och \(b\) i varje facit.
+  Där variabeln heter \(a\) (1.1348, 1.1359, 1.1365) anges termerna därför med ord, ”Här är termerna \(3a\) och
+  1”, och i 1.1360 och 1.1364 heter talen \(x\) och \(y\).
+- Ledtrådar med x², s² och x + y i vanlig text är skrivna som matematik.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (32 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel, och det äldre kvadreringstestet går igenom. Det nya testblocket
+  fallerar på den gamla versionen.
+
+Området `kvadreringsreglerna` är klart: 81 uppgifter, alla omskrivna.
+
+Nästa: `faktorisering`.

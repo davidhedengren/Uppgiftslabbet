@@ -673,3 +673,16 @@ test('kvadreringsreglerna (1.1015–1.1111): regeln med termerna i rubriken, dub
   for (const x of ['1.1026', '1.1102']) assert.match(id(x).s, /\(A[+-]B\)\^2/, x);
   for (const x of ['1.1103', '1.1107', '1.1110', '1.1111']) assert.match(id(x).s, /Kontroll/, x);
 });
+
+test('kvadreringsreglerna (1.1337–1.1368): specifika rubriker, inga aligned-block, kontroll i ekvationerna', () => {
+  for (let n = 1337; n <= 1368; n++) {
+    const x = '1.' + n, q = id(x);
+    assert.equal(q.omr, 'kvadreringsreglerna', x);
+    const steg = q.s.split('<li>').length - 1;
+    assert.equal((q.s.match(/facit-rubrik/g) || []).length, steg, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\quad|aligned|gathered|facit-rubrik">(Beräkna termerna|Ordna termerna|Lägg ihop|Räkna|Subtrahera|Sätt in|Lös ut \\\(x\\\))</, x);
+    assert.doesNotMatch(q.s, /\\\((a|b)=\d*a\\\)/, x + ': a=3a');
+    assert.doesNotMatch(q.ledtrad, /x²|s²|x \+ y/, x);
+  }
+  for (const x of ['1.1353', '1.1359', '1.1361', '1.1363', '1.1364', '1.1365', '1.1366']) assert.match(id(x).s, /Kontroll/, x);
+});
