@@ -486,3 +486,24 @@ test('tre obekanta (1.969–1.1190): inga mallrubriker, inga ⇒-kedjor, variabl
   assert.deepEqual(id('1.1190').rättSvar, [10, 7, 7]);
   assert.deepEqual(id('1.980').rättSvar, [3, 3, 4]);
 });
+
+test('tillämpningar (1.37–1.326): steglistor med kontroll, samma variabler i ledtråd och facit, inga svarsordningar i texten', () => {
+  const ids = ['1.37', '1.38', '1.39', '1.64', '1.80', '1.88', '1.94', '1.117', '1.128', '1.200', '1.208', '1.223', '1.239',
+    '1.240', '1.270', '1.271', '1.296', '1.297', '1.298', '1.299', '1.300', '1.301', '1.302', '1.312', '1.313', '1.314',
+    '1.315', '1.325', '1.326'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'ekvationssystem_tillampningar', x);
+    granskat(q);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\qquad|aligned|facit-rubrik">Kontroll<\/p>/, x);
+    assert.doesNotMatch(q.t, /Ange först|Skriv först kombinationen/, x);
+  }
+  assert.doesNotMatch(id('1.313').spelDelar[0].s, /\(1;0\{,\}5\)|1;\s*0,5/);
+  assert.doesNotMatch(id('1.313').s.split('facit-mark">b)')[0], /0\{,\}5\)|bok 0,5/);
+  assert.match(id('1.88').s, /antalet smörgåsar och \\\(y\\\)/);
+  assert.deepEqual(id('1.117').rättSvar, ['192', '72', '36']);
+  assert.deepEqual(id('1.315').rättSvar, [[6, 8, 16, 1], null]);
+  assert.deepEqual(id('1.271').rättSvar, [13, 120, 406]);
+});

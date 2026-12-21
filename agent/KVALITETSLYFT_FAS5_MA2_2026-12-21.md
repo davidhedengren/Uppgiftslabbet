@@ -647,4 +647,32 @@ Kontroller:
 
 Området `ekvationssystem_tre_obekanta` är klart: 51 uppgifter, alla omskrivna.
 
-Nästa: `ekvationssystem_tillampningar`.
+Nästa: `ekvationssystem_tillampningar`, se nedan.
+
+## `ekvationssystem_tillampningar`, första delen: 1.37–1.326
+
+Området har 88 uppgifter. Det delas i tre delar: 1.37–1.326 (29), 1.951–1.968, 6.04 och 1.1200–1.1207 (27) samt
+1.1657–1.1688 (32).
+
+Byggskript: `tools/bygg-fas5-ma2-ekvationssystem-tillampningar-a-2026-12-21.py`. Alla 29 uppgifter är omskrivna, och
+svaren är desamma. Samtliga lösningar är räknade om.
+
+- Facit var löpande text, rader utan rubriker eller ⇒-kedjor. Nu är facit steglistor: vad variablerna står för,
+  ekvationssystemet, elimineringen eller insättningen med en rad per beräkning och en kontroll mot uppgiftens data.
+- Biljett- och prisuppgifterna löses omväxlande med substitution och addition. 1.297 förenklar prisekvationen först,
+  och 1.301 resonerar utifrån ”om alla vore juice”.
+- 1.88 hade \(x\), \(y\) i ledtråden men \(s\), \(t\) i facit. Nu är det \(x\) och \(y\) i båda.
+- 1.64 ger två exempel på avgifter som passar villkoret \(a-b=-320\).
+- 1.313 a visade b-delens svar \((1;\,0{,}5)\) som exempel. Nu används \((1{,}8;\,0{,}4)\) och \((2{,}6;\,0{,}3)\).
+- 1.314 a förklarar att cyklisten står still vid 3 km efter 15 minuter medan vandraren är vid 4,5 km.
+- 1.313, 1.314 och 1.315: svarsordningen (”Ange först …”) är borttagen ur uppgiftstexten. Delkorten behåller den
+  och har svarsetiketter.
+- 1.38 och 1.271 har en ledtråd för varje del.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (38 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `ekvationssystem_tillampningar` 1.951–1.968, 6.04 och 1.1200–1.1207.
