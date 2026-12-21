@@ -11,7 +11,7 @@ test('Diagrammens skalor, tidsdelar och mätarnas startvärden ger rätt resulta
  assert.ok(Math.abs(q('5.628').rättSvar-(12.7-12.4)/(15/60))<1e-12);
 });
 test('Kraft och rörelse har samma riktning vid positiv överförd effekt',()=>{
- assert.equal(q('5.627').rättSvar,60/.5);assert.match(q('5.627').t,/rör sig åt vänster/);assert.match(q('5.627').t,/M440 101L312 101/);assert.match(q('5.627').t,/M319.98 96.84L312 101L319.98 105.16/);assert.match(q('5.627').t,/M311 163L217 163/);
+ assert.equal(q('5.627').rättSvar,60/.5);assert.match(q('5.627').t,/rör sig åt vänster/);assert.match(q('5.627').t,/M440 101L312 101/);assert.match(q('5.627').t,/M319.98 96.84L312 101L319.98 105.16/);assert.match(q('5.627').t,/M145 155L278 155/);assert.match(q('5.627').t,/M278 155L217 155/);
 });
 test('Både jämförelsemetod och felalternativ förklaras',()=>{
  const p=q('5.624');assert.equal(6000/12,500);assert.equal(9000/30,300);assert.equal(p.alternativ.filter(a=>a.ratt).length,1);assert.match(p.alternativ.find(a=>a.ratt).txt,/Band A/);assert.ok(p.alternativ.every(a=>a.kommentar));assert.match(p.s,/300/);
