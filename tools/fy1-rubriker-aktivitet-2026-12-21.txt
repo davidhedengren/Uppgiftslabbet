@@ -1,0 +1,1096 @@
+## 9.1
+? Vad säger enheten Bq/m³ om varje kubikmeter luft?
+?a Vad säger enheten Bq/m³ om varje kubikmeter luft?
+?b Hur mycket måste halten minska? Vilket värde ska du jämföra minskningen med?
+a)
+# Aktivitet: halten gånger volymen
+Varje kubikmeter luft har aktiviteten 300 Bq, alltså 300 sönderfall per sekund.
+$ A=300\cdot120=36 000~Bq
+= 36 000 sönderfall per sekund.
+b)
+# Minskningen
+$ 300-200=100~Bq/m^3
+# Förändring i procent: \(\frac{\text{förändringen}}{\text{det ursprungliga värdet}}\)
+$ \frac{100}{300}\approx0,333
+= Med 33,3 %.
+c)
+# Tillförsel och sönderfall
+Radonet sönderfaller, men nytt radon tränger hela tiden in från marken. Halten sjunker först när tillförseln minskar eller när radonet förs bort, till exempel med ventilation eller radonsug.
+
+## 9.120
+? Hur stor del av aktiviteten återstår efter en halveringstid?
+# En halveringstid halverar aktiviteten: \(A=\frac{A_0}{2}\)
+$ A=\frac{800}{2}=400~Bq
+
+## 9.121
+? Halvera aktiviteten en gång för varje halveringstid.
+# Två halveringar: \(A=\frac{A_0}{2^2}\)
+$ 960\to480\to240~Bq
+$ A=\frac{960}{2^2}=240~Bq
+
+## 9.4
+? Leta efter två tidpunkter där aktiviteten har halverats.
+?a Leta efter två tidpunkter där aktiviteten har halverats.
+?b Hur hänger sönderfallskonstanten ihop med halveringstiden? Vilken enhet ska tiden ha?
+?c Hur många halveringstider är 60 minuter?
+a)
+# Halveringstiden är tiden det tar för aktiviteten att halveras
+Aktiviteten minskar från 800 Bq till 400 Bq på 20 minuter. Från 400 Bq till 200 Bq tar det också 20 minuter.
+b)
+# Halveringstiden i sekunder
+$ T_{1/2}=20\cdot60=1 200~s
+# Sönderfallskonstanten: \(\lambda=\frac{\ln 2}{T_{1/2}}\)
+$ \lambda=\frac{\ln 2}{1 200}\approx5,78\cdot10^{-4}~s^-1
+c)
+# Antal halveringstider: \(n=\frac{t}{T_{1/2}}\)
+$ n=\frac{60}{20}=3
+# Tre halveringar: \(A=\frac{A_0}{2^3}\)
+$ A=\frac{800}{2^3}=100~Bq
+
+## 9.5
+? Börja med substansmängden. Hur många kärnor finns i en mol?
+?a Hur stor är substansmängden? Hur många kärnor finns i en mol?
+?b Hur hänger sönderfallskonstanten ihop med halveringstiden? Vilken enhet ska tiden ha?
+?c Vilket samband finns mellan aktivitet, sönderfallskonstant och antal kärnor?
+a)
+# Substansmängd: \(n=\frac{m}{M}\)
+$ n=\frac{1,0}{226}\approx0,004425~mol
+# Antal kärnor: \(N=nN_A\)
+$ N=0,004425\cdot6,022\cdot10^{23}\approx2,66\cdot10^{21}
+b)
+# Halveringstiden i sekunder
+$ T_{1/2}=1 600\cdot3,156\cdot10^7\approx5,05\cdot10^{10}~s
+# Sönderfallskonstanten: \(\lambda=\frac{\ln 2}{T_{1/2}}\)
+$ \lambda=\frac{\ln 2}{5,05\cdot10^{10}}\approx1,37\cdot10^{-11}~s^-1
+c)
+# Aktivitet: \(A=\lambda N\)
+$ A=1,373\cdot10^{-11}\cdot2,665\cdot10^{21}\approx3,66\cdot10^{10}~Bq
+= \(3,66\cdot10^{10}\) Bq.
+
+## 9.124
+? Halvera 800 Bq tills du når 100 Bq. Hur många gånger halverade du?
+# Följ halveringarna: \(A=\frac{A_0}{2^n}\)
+$ 800\to400\to200\to100~Bq
+Aktiviteten har halverats tre gånger.
+
+## 9.11
+? Läs av när aktiviteten har sjunkit till hälften.
+?a Läs av när aktiviteten har sjunkit till hälften av startvärdet.
+?b Hur många halveringstider är 80 minuter?
+?c Vad händer om du halverar ett positivt tal om och om igen?
+a)
+# Halveringstiden är tiden det tar för aktiviteten att halveras
+Aktiviteten minskar från 800 Bq till 400 Bq på 20 minuter.
+b)
+# Antal halveringstider: \(n=\frac{t}{T_{1/2}}\)
+$ n=\frac{80}{20}=4
+# Fyra halveringar: \(A=\frac{A_0}{2^4}\)
+$ A=\frac{800}{2^4}=50~Bq
+c)
+# Hälften av ett positivt tal är också positivt
+Kurvan kommer allt närmare noll men når aldrig dit. I ett verkligt prov finns ett bestämt antal kärnor, och till slut kan även den sista sönderfalla.
+
+## 9.18
+? Hur många sekunder är ett dygn?
+?a Hur många timmar är ett dygn, och hur många sekunder är en timme?
+?b Hur hänger sönderfallskonstanten ihop med halveringstiden?
+?c Vilket samband finns mellan aktivitet, sönderfallskonstant och antal kärnor?
+a)
+# Från dygn till sekunder
+$ T_{1/2}=5,0\cdot24\cdot3 600=432 000~s
+b)
+# Sönderfallskonstanten: \(\lambda=\frac{\ln 2}{T_{1/2}}\)
+Halveringstiden är 5,0 dygn = 432 000 s.
+$ \lambda=\frac{\ln 2}{432 000}\approx1,60\cdot10^{-6}~s^-1
+= \(1,60\cdot10^{-6}\) s⁻¹.
+c)
+# Aktivitet: \(A=\lambda N\), lös ut \(N\)
+$ N=\frac{A}{\lambda}=\frac{2 000}{1,605\cdot10^{-6}}\approx1,25\cdot10^9
+
+## 9.126
+? Vad mäter enheten becquerel?
+# Aktivitet är antalet sönderfall per sekund: 1 Bq = 1 sönderfall per sekund
+Aktiviteten 25 Bq betyder alltså 25 sönderfall per sekund i genomsnitt.
+
+## 9.27
+? Hur många halveringstider har gått?
+?a Hur många halveringstider är 30 minuter?
+?b Hur många halveringstider är 45 minuter?
+a)
+# Antal halveringstider: \(n=\frac{t}{T_{1/2}}\)
+$ n=\frac{30}{15}=2
+# Två halveringar: \(m=\frac{m_0}{2^2}\)
+$ m=\frac{18}{2^2}=4,5~µg
+b)
+# Antal halveringstider: \(n=\frac{t}{T_{1/2}}\)
+$ n=\frac{45}{15}=3
+# Tre halveringar: \(m=\frac{m_0}{2^3}\)
+$ m=\frac{18}{2^3}=2,25~µg
+
+## 9.128
+? Hur många gånger ska du halvera för att få en åttondel?
+# Antal halveringar: \(\frac{1}{8}=\frac{1}{2^3}\)
+$ 1\to\frac{1}{2}\to\frac{1}{4}\to\frac{1}{8}
+Aktiviteten har halverats tre gånger.
+# Tiden: \(t=nT_{1/2}\)
+$ t=3\cdot10=30~min
+
+## 9.29
+? Vilket samband finns mellan aktivitet, sönderfallskonstant och antal kärnor?
+# Halveringstiden i sekunder
+$ T_{1/2}=30\cdot3,156\cdot10^7=9,468\cdot10^8~s
+# Sönderfallskonstanten: \(\lambda=\frac{\ln 2}{T_{1/2}}\)
+$ \lambda=\frac{\ln 2}{9,468\cdot10^8}\approx7,32\cdot10^{-10}~s^-1
+# Aktivitet: \(A=\lambda N\)
+$ A=7,32\cdot10^{-10}\cdot3,0\cdot10^{18}\approx2,2\cdot10^9~Bq
+
+## 9.129
+? Hur många halveringstider är 12 timmar?
+# Antal halveringstider: \(n=\frac{t}{T_{1/2}}\)
+$ n=\frac{12}{6}=2
+# Två halveringar: \(A=\frac{A_0}{2^2}\)
+$ A=\frac{320}{2^2}=80~Bq
+
+## 9.30
+? Hur hänger sönderfallskonstanten ihop med halveringstiden? Vilken enhet ska tiden ha?
+?a Hur hänger sönderfallskonstanten ihop med halveringstiden? Vilken enhet ska tiden ha?
+?b Vilket samband finns mellan aktivitet, sönderfallskonstant och antal kärnor?
+a)
+# Halveringstiden i sekunder
+$ T_{1/2}=2,4\cdot60=144~s
+# Sönderfallskonstanten: \(\lambda=\frac{\ln 2}{T_{1/2}}\)
+$ \lambda=\frac{\ln 2}{144}\approx4,81\cdot10^{-3}~s^-1
+b)
+# Aktivitet: \(A=\lambda N\)
+Halveringstiden 144 s ger \(\lambda\approx4,81\cdot10^{-3}\) s⁻¹.
+$ A=4,81\cdot10^{-3}\cdot5,0\cdot10^6\approx24 000~Bq
+Det är 24 kBq.
+= Cirka 24 kBq.
+
+## 9.130
+? Hur stor del av aktiviteten återstår efter en halveringstid?
+# En halveringstid halverar aktiviteten: \(A=\frac{A_0}{2}\)
+$ A=\frac{500}{2}=250~Bq
+
+## 9.37
+? Vad visar kurvan vid tiden noll?
+?a Vad visar kurvan vid tiden noll?
+?b När har aktiviteten sjunkit till hälften av startvärdet?
+?c Hur många halveringstider är 18 timmar?
+?d Hur många gånger ryms halveringstiden i 24 timmar?
+a)
+# Avläs vid \(t=0\)
+Kurvan börjar i 400 Bq.
+b)
+# Halveringstiden är tiden det tar för aktiviteten att halveras
+Hälften av 400 Bq är 200 Bq. Kurvan når 200 Bq efter 6 timmar.
+c)
+# Antal halveringstider: \(n=\frac{t}{T_{1/2}}\)
+Halveringstiden är 6 timmar enligt diagrammet.
+$ n=\frac{18}{6}=3
+# Tre halveringar: \(A=\frac{A_0}{2^3}\)
+$ A=\frac{400}{2^3}=50~Bq
+d)
+# Antal halveringstider: \(n=\frac{t}{T_{1/2}}\)
+Halveringstiden är 6 timmar enligt diagrammet.
+$ n=\frac{24}{6}=4
+
+## 9.131
+? Vad är det som halveras under en halveringstid?
+# Halveringstiden är tiden det tar för antalet radioaktiva kärnor att halveras
+Aktiviteten är proportionell mot antalet radioaktiva kärnor. Den halveras därför på samma tid.
+
+## 9.38
+? Halvera både andelen och aktiviteten en gång för varje halveringstid.
+?a Vad händer med andelen och aktiviteten efter en halveringstid?
+?b Halvera två gånger.
+?c Halvera tre gånger.
+?d Halvera fyra gånger.
+a)
+# En halveringstid: \(A=\frac{A_0}{2}\)
+Det har gått 15 minuter och hälften av kärnorna, 50 %, är kvar.
+$ A=\frac{640}{2}=320~Bq
+= 15 minuter, 50 % och 320 Bq.
+b)
+# Tiden: \(t=nT_{1/2}\)
+$ t=2\cdot15=30~min
+# Två halveringar: \(A=\frac{A_0}{2^2}\)
+Andelen kvar är \(\frac{1}{4}\), alltså 25 %.
+$ A=\frac{640}{2^2}=160~Bq
+= 30 minuter, 25 % och 160 Bq.
+c)
+# Tiden: \(t=nT_{1/2}\)
+$ t=3\cdot15=45~min
+# Tre halveringar: \(A=\frac{A_0}{2^3}\)
+Andelen kvar är \(\frac{1}{8}\), alltså 12,5 %.
+$ A=\frac{640}{2^3}=80~Bq
+= 45 minuter, 12,5 % och 80 Bq.
+d)
+# Tiden: \(t=nT_{1/2}\)
+$ t=4\cdot15=60~min
+# Fyra halveringar: \(A=\frac{A_0}{2^4}\)
+Andelen kvar är \(\frac{1}{16}\), alltså 6,25 %.
+$ A=\frac{640}{2^4}=40~Bq
+= 60 minuter, 6,25 % och 40 Bq.
+
+## 9.133
+? Hur stor andel av aktiviteten är kvar? Skriv den som en potens med basen 2.
+# Sönderfallslagen: \(\frac{A}{A_0}=2^{-t/T_{1/2}}\)
+$ 0,40=2^{-t/5 730}
+# Lös ut \(t\) med logaritmer
+$ \ln 0,40=-\frac{t}{5 730}\cdot\ln 2
+$ t=-5 730\cdot\frac{\ln 0,40}{\ln 2}\approx7 570~år
+= Cirka 7 570 år.
+
+## 9.41
+? Jämför tiden med halveringstiden.
+?a Hur många halveringstider är 5,27 år?
+?b Dela tiden med halveringstiden. Vad ska stå i exponenten?
+?c Dela tiden med halveringstiden. Vad ska stå i exponenten?
+a)
+# En halveringstid halverar aktiviteten: \(A=\frac{A_0}{2}\)
+$ A=\frac{40}{2}=20~kBq
+b)
+# Sönderfallslagen: \(A=A_0\cdot2^{-t/T_{1/2}}\)
+$ A=40\cdot2^{-10,5/5,27}\approx10,1~kBq
+c)
+# Sönderfallslagen: \(A=A_0\cdot2^{-t/T_{1/2}}\)
+$ A=40\cdot2^{-15,8/5,27}\approx5,01~kBq
+
+## 9.134
+? Halvera 1 200 Bq tills du når 300 Bq. Hur många halveringstider är 23 timmar?
+# Följ halveringarna: \(A=\frac{A_0}{2^n}\)
+$ 1 200\to600\to300~Bq
+Aktiviteten har halverats två gånger.
+# Tiden för en halvering: \(T_{1/2}=\frac{t}{n}\)
+$ T_{1/2}=\frac{23}{2}=11,5~h
+
+## 9.43
+? Vad mäter enheten becquerel?
+?a Vad mäter enheten becquerel?
+?b Du vet hur många sönderfall som sker varje sekund. Hur många sekunder är ett år?
+a)
+# Aktivitet är antalet sönderfall per sekund: 1 Bq = 1 sönderfall per sekund
+Aktiviteten 15 Bq betyder alltså 15 sönderfall per sekund i genomsnitt.
+b)
+# Antal sönderfall: \(N=At\)
+Aktiviteten är nästan konstant under året.
+$ N=15\cdot3,156\cdot10^7\approx4,73\cdot10^8
+
+## 9.55
+? Vilket av föremålen innehåller kol från något som har levt? Får det vara hur gammalt som helst?
+# Vad som går att datera med kol-14
+Metoden kräver kol från något som har levt och som har slutat ta upp nytt kol. Provet får inte heller vara för gammalt.
+# Pröva föremålen
+Träskålen: trädet tog upp kol medan det levde. När det höggs började mängden kol-14 minska.
+Järngrytan: järn kommer inte från något levande.
+Dinosauriefossilet: nästan allt kol-14 försvinner på cirka 50 000 år.
+Människan: den som lever tar hela tiden upp nytt kol.
+
+## 9.136
+? Halvera 1 600 Bq tills du når 400 Bq. Hur många halveringstider är 19 timmar?
+# Följ halveringarna: \(A=\frac{A_0}{2^n}\)
+$ 1 600\to800\to400~Bq
+Aktiviteten har halverats två gånger.
+# Tiden för en halvering: \(T_{1/2}=\frac{t}{n}\)
+$ T_{1/2}=\frac{19}{2}=9,5~h
+
+## 9.137
+? Hur stor andel av aktiviteten är kvar? Skriv den som en potens med basen 2.
+# Sönderfallslagen: \(\frac{A}{A_0}=2^{-t/T_{1/2}}\)
+$ 0,35=2^{-t/5 730}
+# Lös ut \(t\) med logaritmer
+$ \ln 0,35=-\frac{t}{5 730}\cdot\ln 2
+$ t=-5 730\cdot\frac{\ln 0,35}{\ln 2}\approx8 680~år
+= Cirka 8 680 år.
+
+## 9.138
+? Halvera 960 Bq tills du når 120 Bq. Hur många halveringstider är 20 timmar?
+# Följ halveringarna: \(A=\frac{A_0}{2^n}\)
+$ 960\to480\to240\to120~Bq
+Aktiviteten har halverats tre gånger.
+# Tiden för en halvering: \(T_{1/2}=\frac{t}{n}\)
+$ T_{1/2}=\frac{20}{3}\approx6,67~h
+= Cirka 6,67 timmar.
+
+## 9.58
+? Vad händer med aktiviteten för varje halveringstid du går bakåt i tiden?
+?a Vad händer med aktiviteten för varje halveringstid du går bakåt i tiden?
+?b Skriv 500 Bq i kilobecquerel. Hur många gånger ska 4,0 kBq halveras?
+a)
+# Antal halveringstider: \(n=\frac{t}{T_{1/2}}\)
+$ n=\frac{60}{20}=3
+# Bakåt i tiden fördubblas aktiviteten: \(A_0=A\cdot2^n\)
+$ A_0=4,0\cdot2^3=32~kBq
+b)
+# Följ halveringarna: \(A=\frac{A_0}{2^n}\)
+Aktiviteten 500 Bq är 0,50 kBq.
+$ 4,0\to2,0\to1,0\to0,50~kBq
+Aktiviteten ska halveras tre gånger.
+# Tiden: \(t=nT_{1/2}\)
+$ t=3\cdot20=60~min
+
+## 9.139
+? Vilket samband finns mellan aktivitet, sönderfallskonstant och antal kärnor?
+# Halveringstiden i sekunder
+$ T_{1/2}=8,0\cdot24\cdot3 600=691 200~s
+# Sönderfallskonstanten: \(\lambda=\frac{\ln 2}{T_{1/2}}\)
+$ \lambda=\frac{\ln 2}{691 200}\approx1,003\cdot10^{-6}~s^-1
+# Aktivitet: \(A=\lambda N\), lös ut \(N\)
+Aktiviteten 2,40 kBq är 2 400 Bq.
+$ N=\frac{2 400}{1,003\cdot10^{-6}}\approx2,39\cdot10^9
+
+## 9.140
+? Vilken andel av aktiviteten ska vara kvar? Skriv den som en potens med basen 2.
+# Sönderfallslagen: \(\frac{A}{A_0}=2^{-t/T_{1/2}}\)
+$ 0,10=2^{-t/12}
+# Lös ut \(t\) med logaritmer
+$ \ln 0,10=-\frac{t}{12}\cdot\ln 2
+$ t=-12\cdot\frac{\ln 0,10}{\ln 2}\approx39,9~h
+= Cirka 39,9 timmar.
+
+## 9.79
+? Dela tiden med halveringstiden. Vad ska stå i exponenten?
+?a Dela tiden med halveringstiden. Vad ska stå i exponenten?
+?b Dela tiden med halveringstiden. Vad ska stå i exponenten?
+?c Hur länge används en brandvarnare? Jämför med halveringstiden.
+a)
+# Sönderfallslagen: \(A=A_0\cdot2^{-t/T_{1/2}}\)
+$ A=37\cdot2^{-10/432}\approx36,4~kBq
+b)
+# Sönderfallslagen: \(A=A_0\cdot2^{-t/T_{1/2}}\)
+$ A=37\cdot2^{-100/432}\approx31,5~kBq
+c)
+# Jämför halveringstiden med användningstiden
+En brandvarnare används i några år. Det är mycket kortare tid än 432 år, så aktiviteten hinner knappt ändras och brandvarnaren fungerar likadant hela tiden.
+
+## 9.141
+? Hur stor andel av aktiviteten är kvar? Skriv den som en potens med basen 2.
+# Andelen kvar: \(\frac{A}{A_0}\)
+$ \frac{150}{800}=0,1875
+# Sönderfallslagen: \(\frac{A}{A_0}=2^{-t/T_{1/2}}\)
+Kobolt-60 har halveringstiden 5,27 år.
+$ 0,1875=2^{-t/5,27}
+# Lös ut \(t\) med logaritmer
+$ t=-5,27\cdot\frac{\ln 0,1875}{\ln 2}\approx12,7~år
+= Cirka 12,7 år.
+
+## 9.80
+? Hur många gånger ska du halvera för att få en fjärdedel?
+?a Hur många gånger ska du halvera för att få en fjärdedel?
+?b Hur lång tid tar två halveringar?
+?c Vad händer med den beräknade åldern om argon läcker ut ur berget?
+a)
+# Antal halveringar: \(\frac{1}{4}=\frac{1}{2^2}\)
+$ 1\to\frac{1}{2}\to\frac{1}{4}
+Mängden har halverats två gånger.
+b)
+# Tiden: \(t=nT_{1/2}\)
+En fjärdedel återstår efter två halveringstider.
+$ t=2\cdot1,25\cdot10^9=2,50\cdot10^9~år
+c)
+# Allt argon som räknas måste ha bildats i provet
+Åldern beräknas ur mängden argon som har bildats av kalium-40. Man måste därför veta hur mycket argon som fanns från början. Inget kalium eller argon får heller ha läckt ut eller tillkommit. Bara en del av sönderfallen ger argon, och det räknar man också med.
+
+## 9.81
+? Hur hänger sönderfallskonstanten ihop med halveringstiden? Vilken enhet ska tiden ha?
+?a Hur hänger sönderfallskonstanten ihop med halveringstiden? Vilken enhet ska tiden ha?
+?b Vilket samband finns mellan aktivitet, sönderfallskonstant och antal kärnor?
+?c Hur många halveringstider är 24 dygn?
+a)
+# Halveringstiden i sekunder
+$ T_{1/2}=8\cdot24\cdot3 600=691 200~s
+# Sönderfallskonstanten: \(\lambda=\frac{\ln 2}{T_{1/2}}\)
+$ \lambda=\frac{\ln 2}{691 200}\approx1,00\cdot10^{-6}~s^-1
+b)
+# Aktivitet: \(A=\lambda N\)
+$ A=1,003\cdot10^{-6}\cdot4,2\cdot10^{15}\approx4,21\cdot10^9~Bq
+Det är 4,21 GBq.
+c)
+# Antal halveringstider: \(n=\frac{t}{T_{1/2}}\)
+$ n=\frac{24}{8}=3
+# Tre halveringar: \(A=\frac{A_0}{2^3}\)
+$ A=\frac{4,21}{2^3}\approx0,526~GBq
+
+## 9.143
+? Hur hänger sönderfallskonstanten ihop med halveringstiden? Vilken enhet ska tiden ha?
+# Halveringstiden i sekunder
+$ T_{1/2}=10\cdot3 600=36 000~s
+# Sönderfallskonstanten: \(\lambda=\frac{\ln 2}{T_{1/2}}\)
+$ \lambda=\frac{\ln 2}{36 000}\approx1,93\cdot10^{-5}~s^-1
+
+## 9.82
+? Halvera 800 Bq tills du når 200 Bq.
+?a Halvera 800 Bq tills du når 200 Bq. Hur många gånger halverade du?
+?b Hur många halveringar sker på 15 timmar?
+?c Vad händer med aktiviteten under de första 15 timmarna? Samma sak händer en gång till.
+a)
+# Följ halveringarna: \(A=\frac{A_0}{2^n}\)
+$ 800\to400\to200~Bq
+Aktiviteten har halverats två gånger.
+b)
+# Följ halveringarna: \(A=\frac{A_0}{2^n}\)
+$ 800\to400\to200~Bq
+Aktiviteten har halverats två gånger.
+# Tiden för en halvering: \(T_{1/2}=\frac{t}{n}\)
+$ T_{1/2}=\frac{15}{2}=7,5~h
+c)
+# Lika lång tid ger lika många halveringar
+På 15 timmar minskar aktiviteten till en fjärdedel, från 800 Bq till 200 Bq. Under de följande 15 timmarna minskar den till en fjärdedel igen.
+$ A=\frac{200}{4}=50~Bq
+
+## 9.83
+? Hur hänger sönderfallskonstanten ihop med halveringstiden?
+?a Hur hänger sönderfallskonstanten ihop med halveringstiden? Vilken enhet ska tiden ha här?
+?b Hur stor andel av aktiviteten är kvar? Skriv den som en potens med basen 2.
+?c Hur mycket kol-14 finns kvar efter många halveringstider?
+a)
+# Sönderfallskonstanten: \(\lambda=\frac{\ln 2}{T_{1/2}}\)
+Halveringstiden ska vara i år, eftersom svaret ska ges i år⁻¹.
+$ \lambda=\frac{\ln 2}{5 730}\approx1,21\cdot10^{-4}~år^-1
+b)
+# Sönderfallslagen: \(\frac{A}{A_0}=2^{-t/T_{1/2}}\)
+$ 0,52=2^{-t/5 730}
+# Lös ut \(t\) med logaritmer
+$ \ln 0,52=-\frac{t}{5 730}\cdot\ln 2
+$ t=-5 730\cdot\frac{\ln 0,52}{\ln 2}\approx5 410~år
+= Cirka 5 410 år.
+c)
+# Andelen kol-14 efter lång tid: \(2^{-t/T_{1/2}}\)
+Efter 50 000 år återstår bara cirka 0,24 % av kol-14.
+$ 2^{-50 000/5 730}\approx0,0024
+Så svag strålning är svår att skilja från bakgrundsstrålningen. Även lite yngre kol i provet påverkar resultatet mycket.
+
+## 9.145
+? Halvera 1 600 Bq tills du når 100 Bq. Hur många gånger halverade du?
+# Följ halveringarna: \(A=\frac{A_0}{2^n}\)
+$ 1 600\to800\to400\to200\to100~Bq
+Aktiviteten har halverats fyra gånger.
+# Tiden: \(t=nT_{1/2}\)
+$ t=4\cdot6=24~h
+
+## 9.84
+? Läs av startvärdet för varje kurva. När har det halverats?
+?a Läs av startvärdet för X. När har det halverats?
+?b Läs av startvärdet för Y. När har det halverats?
+?c Var har kurvorna samma aktivitet?
+a)
+# Halveringstiden är tiden det tar för aktiviteten att halveras
+Kurvan för X börjar i 600 Bq. Den når hälften, 300 Bq, efter 20 dygn.
+b)
+# Halveringstiden är tiden det tar för aktiviteten att halveras
+Kurvan för Y börjar i 400 Bq. Den når hälften, 200 Bq, efter 80 dygn.
+c)
+# Aktiviteterna är lika stora där kurvorna skär varandra
+Skärningspunkten ligger vid cirka 16 dygn.
+= Efter cirka 16 dygn.
+
+## 9.85
+? Hur hänger sönderfallskonstanten ihop med halveringstiden? Vilken enhet ska tiden ha?
+?a Hur hänger sönderfallskonstanten ihop med halveringstiden? Vilken enhet ska tiden ha?
+?b Vilket samband finns mellan aktivitet, sönderfallskonstant och antal kärnor?
+a)
+# Halveringstiden i sekunder
+$ T_{1/2}=6,0\cdot3 600=21 600~s
+# Sönderfallskonstanten: \(\lambda=\frac{\ln 2}{T_{1/2}}\)
+$ \lambda=\frac{\ln 2}{21 600}\approx3,21\cdot10^{-5}~s^-1
+b)
+# Aktivitet: \(A=\lambda N\), lös ut \(N\)
+$ N=\frac{A}{\lambda}=\frac{4 000}{3,209\cdot10^{-5}}\approx1,25\cdot10^8
+
+## 9.148
+? Vad behöver du veta för att använda A = λN? Hur får du antalet kärnor ur massan?
+# Substansmängd: \(n=\frac{m}{M}\)
+Massan 1,0 µg är \(1,0\cdot10^{-6}\) g.
+$ n=\frac{1,0\cdot10^{-6}}{24}\approx4,17\cdot10^{-8}~mol
+# Antal kärnor: \(N=nN_A\)
+$ N=4,17\cdot10^{-8}\cdot6,022\cdot10^{23}\approx2,51\cdot10^{16}
+# Sönderfallskonstanten: \(\lambda=\frac{\ln 2}{T_{1/2}}\)
+Halveringstiden är 15 · 3 600 s = 54 000 s.
+$ \lambda=\frac{\ln 2}{54 000}\approx1,284\cdot10^{-5}~s^-1
+# Aktivitet: \(A=\lambda N\)
+$ A=1,284\cdot10^{-5}\cdot2,51\cdot10^{16}\approx3,22\cdot10^{11}~Bq
+
+## 9.87
+? Hur stor andel av aktiviteten är kvar efter 30 timmar?
+# Andelen kvar: \(\frac{A}{A_0}\)
+$ \frac{1,2}{5,0}=0,24
+# Sönderfallslagen: \(\frac{A}{A_0}=2^{-t/T_{1/2}}\)
+$ 0,24=2^{-30/T_{1/2}}
+# Lös ut \(T_{1/2}\) med logaritmer
+$ \ln 0,24=-\frac{30}{T_{1/2}}\cdot\ln 2
+$ T_{1/2}=-30\cdot\frac{\ln 2}{\ln 0,24}\approx14,6~h
+
+## 9.150
+? Hur stor aktivitet har det första ämnet kvar efter 16 timmar?
+# Det första ämnet: \(A=A_0\cdot2^{-t/T_{1/2}}\)
+$ A_1=1 000\cdot2^{-16/4}=62,5~Bq
+# Den totala aktiviteten är summan: \(A=A_1+A_2\)
+$ A_2=230-62,5=167,5~Bq
+# Det andra ämnet: \(A=A_0\cdot2^{-t/T_{1/2}}\), lös ut \(A_0\)
+$ A_0=\frac{167,5}{2^{-16/10}}\approx508~Bq
+= Cirka 508 Bq.
+
+## 9.88
+? Jämför aktiviteten före och efter.
+?a Dela aktiviteten före med aktiviteten efter.
+?b Halvera 800 Bq tills du når 50 Bq. Hur många gånger halverade du?
+?c Hur många halveringar behövs? Hur lång tid tar varje halvering?
+a)
+# Faktorn: \(\frac{A_0}{A}\)
+$ \frac{800}{50}=16
+b)
+# Följ halveringarna: \(A=\frac{A_0}{2^n}\)
+$ 800\to400\to200\to100\to50~Bq
+Aktiviteten har halverats fyra gånger.
+c)
+# Tiden: \(t=nT_{1/2}\)
+Aktiviteten halveras fyra gånger: 800 → 400 → 200 → 100 → 50 Bq.
+$ t=4\cdot20=80~min
+
+## 9.151
+? Hur mycket av aktiviteten kommer från det nya kolet?
+# Aktiviteten i ett gram av blandningen
+Låt \(f\) vara det gamla kolets aktivitet per gram, jämfört med levande material. I ett gram finns 0,10 g nytt kol och 0,90 g gammalt kol.
+$ 0,60=0,10\cdot1+0,90\cdot f
+$ f=\frac{0,60-0,10}{0,90}\approx0,556
+# Sönderfallslagen: \(f=2^{-t/T_{1/2}}\), lös ut \(t\)
+Kol-14 har halveringstiden 5 730 år.
+$ t=-5 730\cdot\frac{\ln 0,556}{\ln 2}\approx4 860~år
+= Cirka 4 860 år.
+
+## 9.330
+? Hur många halveringstider är 20 s?
+?a Vad händer med antalet kärnor för varje halveringstid du går bakåt i tiden?
+?b Hur många halveringstider går mellan 20 s och 40 s?
+a)
+# Bakåt i tiden fördubblas antalet: \(N_0=N\cdot2^n\)
+Tiden 20 s är två halveringstider.
+$ N_0=10 000\cdot2^2=40 000
+b)
+# Två halveringar: \(N=\frac{N_0}{2^2}\)
+Mellan 20 s och 40 s går två halveringstider.
+$ N=\frac{10 000}{2^2}=2 500
+
+## 9.331
+? Varje B-kärna har varit en A-kärna. Hur många A-kärnor är kvar?
+# A-kärnor som är kvar
+$ N=1 000-750=250
+# Följ halveringarna: \(N=\frac{N_0}{2^n}\)
+$ 1 000\to500\to250
+Antalet har halverats två gånger.
+# Tiden: \(t=nT_{1/2}\)
+$ t=2\cdot10=20~s
+
+## 9.332
+? Halvera 5 000 tills du når 625. Hur många gånger halverade du?
+# Följ halveringarna: \(N=\frac{N_0}{2^n}\)
+$ 5 000\to2 500\to1 250\to625
+Antalet har halverats tre gånger.
+# Tiden: \(t=nT_{1/2}\)
+Tritium har halveringstiden 12,3 år.
+$ t=3\cdot12,3=36,9~år
+
+## 9.333
+? Hur stor andel av massan är kvar? Skriv den som en potens med basen 2.
+# Sönderfallslagen: \(\frac{m}{m_0}=2^{-t/T_{1/2}}\)
+$ \frac{0,723}{1,000}=0,723
+$ 0,723=2^{-t/20,39}
+# Lös ut \(t\) med logaritmer
+$ \ln 0,723=-\frac{t}{20,39}\cdot\ln 2
+$ t=-20,39\cdot\frac{\ln 0,723}{\ln 2}\approx9,54~min
+
+## 9.334
+? Hur stor andel av aktiviteten är kvar efter 20 sekunder?
+# Andelen kvar: \(\frac{A}{A_0}\)
+$ \frac{20,3}{142}\approx0,143
+# Sönderfallslagen: \(\frac{A}{A_0}=2^{-t/T_{1/2}}\)
+$ 0,143=2^{-20/T_{1/2}}
+# Lös ut \(T_{1/2}\) med logaritmer
+$ \ln 0,143=-\frac{20}{T_{1/2}}\cdot\ln 2
+$ T_{1/2}=-20\cdot\frac{\ln 2}{\ln 0,143}\approx7,13~s
+
+## 9.335
+? Hur hänger sönderfallskonstanten ihop med halveringstiden?
+?a Hur hänger sönderfallskonstanten ihop med halveringstiden? Vilken enhet ska tiden ha?
+?b Hur hänger halveringstiden ihop med sönderfallskonstanten? Vilken enhet får tiden?
+a)
+# Halveringstiden i sekunder
+$ T_{1/2}=4,5\cdot10^9\cdot3,156\cdot10^7\approx1,42\cdot10^{17}~s
+# Sönderfallskonstanten: \(\lambda=\frac{\ln 2}{T_{1/2}}\)
+$ \lambda=\frac{\ln 2}{1,42\cdot10^{17}}\approx4,88\cdot10^{-18}~s^-1
+b)
+# Sönderfallskonstanten: \(\lambda=\frac{\ln 2}{T_{1/2}}\), lös ut \(T_{1/2}\)
+$ T_{1/2}=\frac{\ln 2}{3,2\cdot10^{-5}}\approx21 660~s
+# Från sekunder till timmar
+$ T_{1/2}=\frac{21 660}{3 600}\approx6,02~h
+
+## 9.336
+? Halvera 1 120 Bq tills du når 140 Bq. Hur många halveringstider är 3,6 timmar?
+# Följ halveringarna: \(A=\frac{A_0}{2^n}\)
+$ 1 120\to560\to280\to140~Bq
+Aktiviteten har halverats tre gånger.
+# Tiden för en halvering: \(T_{1/2}=\frac{t}{n}\)
+$ T_{1/2}=\frac{3,6}{3}=1,2~h
+
+## 9.337
+? Hur många dygn är 2,5 år? Jämför med halveringstiden.
+# Från år till dygn
+$ t=2,5\cdot365,25\approx913,1~dygn
+# Andelen kvar: \(2^{-t/T_{1/2}}\)
+$ 2^{-913,1/83,8}\approx0,000525
+= 0,000525, alltså 0,0525 %.
+
+## 9.338
+? Vilket samband finns mellan aktivitet, sönderfallskonstant och antal kärnor?
+?a Vilket samband finns mellan aktivitet, sönderfallskonstant och antal kärnor?
+?b Börja med sönderfallskonstanten. Hur får du sedan antalet kärnor ur aktiviteten?
+a)
+# Halveringstiden i sekunder
+$ T_{1/2}=5 730\cdot3,156\cdot10^7\approx1,808\cdot10^{11}~s
+# Sönderfallskonstanten: \(\lambda=\frac{\ln 2}{T_{1/2}}\)
+$ \lambda=\frac{\ln 2}{1,808\cdot10^{11}}\approx3,83\cdot10^{-12}~s^-1
+# Aktivitet: \(A=\lambda N\)
+$ A=3,83\cdot10^{-12}\cdot6,5\cdot10^{20}\approx2,49\cdot10^9~Bq
+b)
+# Halveringstiden i sekunder
+$ T_{1/2}=4,47\cdot10^9\cdot3,156\cdot10^7\approx1,411\cdot10^{17}~s
+# Sönderfallskonstanten: \(\lambda=\frac{\ln 2}{T_{1/2}}\)
+$ \lambda=\frac{\ln 2}{1,411\cdot10^{17}}\approx4,91\cdot10^{-18}~s^-1
+# Aktivitet: \(A=\lambda N\), lös ut \(N\)
+$ N=\frac{420}{4,91\cdot10^{-18}}\approx8,55\cdot10^{19}
+
+## 9.339
+? Hur stor andel av aktiviteten är kvar efter 22 timmar?
+# Andelen kvar: \(\frac{A}{A_0}\)
+$ \frac{135}{2 100}\approx0,0643
+# Sönderfallslagen: \(\frac{A}{A_0}=2^{-t/T_{1/2}}\)
+$ 0,0643=2^{-22/T_{1/2}}
+# Lös ut \(T_{1/2}\) med logaritmer
+$ \ln 0,0643=-\frac{22}{T_{1/2}}\cdot\ln 2
+$ T_{1/2}=-22\cdot\frac{\ln 2}{\ln 0,0643}\approx5,56~h
+
+## 9.340
+? Halvera talet 1 fem gånger.
+# Andelen kvar efter \(n\) halveringar: \(\left(\frac{1}{2}\right)^n\)
+$ \left(\frac{1}{2}\right)^5=\frac{1}{32}=0,03125
+= \(\frac{1}{32}=0,03125\), alltså 3,125 %.
+
+## 9.341
+? Hur får du antalet kärnor ur aktiviteten? Vilken massa har varje atom?
+?a Hur får du antalet kärnor ur aktiviteten? Vilken massa har varje atom?
+?b Hur får du antalet kärnor ur aktiviteten? Vilken massa har varje atom?
+?c Dela tiden med halveringstiden. Vad ska stå i exponenten?
+a)
+# Sönderfallskonstanten: \(\lambda=\frac{\ln 2}{T_{1/2}}\)
+$ T_{1/2}=5,27\cdot3,156\cdot10^7\approx1,663\cdot10^8~s
+$ \lambda=\frac{\ln 2}{1,663\cdot10^8}\approx4,168\cdot10^{-9}~s^-1
+# Aktivitet: \(A=\lambda N\), lös ut \(N\)
+Aktiviteten 8,0 PBq är \(8,0\cdot10^{15}\) Bq.
+$ N=\frac{8,0\cdot10^{15}}{4,168\cdot10^{-9}}\approx1,92\cdot10^{24}
+# Massan: antalet atomer gånger en atoms massa
+$ m=1,92\cdot10^{24}\cdot59,93\cdot1,6605\cdot10^{-27}\approx0,191~kg
+b)
+# Sönderfallskonstanten: \(\lambda=\frac{\ln 2}{T_{1/2}}\)
+$ T_{1/2}=1 600\cdot3,156\cdot10^7\approx5,05\cdot10^{10}~s
+$ \lambda=\frac{\ln 2}{5,05\cdot10^{10}}\approx1,373\cdot10^{-11}~s^-1
+# Aktivitet: \(A=\lambda N\), lös ut \(N\)
+Aktiviteten 150 kBq är \(1,50\cdot10^5\) Bq.
+$ N=\frac{1,50\cdot10^5}{1,373\cdot10^{-11}}\approx1,093\cdot10^{16}
+# Massan: antalet atomer gånger en atoms massa
+$ m=1,093\cdot10^{16}\cdot226,03\cdot1,6605\cdot10^{-27}\approx4,10\cdot10^{-9}~kg
+c)
+# Sönderfallslagen: \(A=A_0\cdot2^{-t/T_{1/2}}\)
+$ A=150\cdot2^{-75/1 600}\approx145~kBq
+
+## 9.342
+? Hur stor massa kalium finns i kroppen? Hur många av atomerna är kalium-40?
+# Massan kalium
+$ m=0,0030\cdot60=0,18~kg
+Det är 180 g.
+# Antal kaliumatomer: \(N=\frac{m}{M}\cdot N_A\)
+$ N=\frac{180}{39,10}\cdot6,022\cdot10^{23}\approx2,772\cdot10^{24}
+# Antal kalium-40-kärnor
+Andelen 0,012 % är 0,00012 i decimalform.
+$ N_{40}=0,00012\cdot2,772\cdot10^{24}\approx3,327\cdot10^{20}
+# Sönderfallskonstanten: \(\lambda=\frac{\ln 2}{T_{1/2}}\)
+$ T_{1/2}=1,28\cdot10^9\cdot3,156\cdot10^7\approx4,040\cdot10^{16}~s
+$ \lambda=\frac{\ln 2}{4,040\cdot10^{16}}\approx1,716\cdot10^{-17}~s^-1
+# Aktivitet: \(A=\lambda N\)
+$ A=1,716\cdot10^{-17}\cdot3,327\cdot10^{20}\approx5 710~Bq
+
+## 9.344
+? Hur får du antalet kärnor ur massan? Vilket samband ger sedan aktiviteten?
+# Antal kärnor: provets massa delad med en atoms massa
+Massan 6,7 µg är \(6,7\cdot10^{-9}\) kg.
+$ m_{\text{atom}}=31,97\cdot1,6605\cdot10^{-27}\approx5,309\cdot10^{-26}~kg
+$ N=\frac{6,7\cdot10^{-9}}{5,309\cdot10^{-26}}\approx1,262\cdot10^{17}
+# Sönderfallskonstanten: \(\lambda=\frac{\ln 2}{T_{1/2}}\)
+$ T_{1/2}=14,3\cdot24\cdot3 600=1 235 520~s
+$ \lambda=\frac{\ln 2}{1 235 520}\approx5,61\cdot10^{-7}~s^-1
+# Aktivitet: \(A=\lambda N\)
+$ A=5,61\cdot10^{-7}\cdot1,262\cdot10^{17}\approx7,08\cdot10^{10}~Bq
+
+## 9.345
+? Hur hänger sönderfallskonstanten ihop med halveringstiden? Vilken enhet ska tiden ha?
+?a Hur hänger sönderfallskonstanten ihop med halveringstiden? Vilken enhet ska tiden ha?
+?b Vilken massa har en atom i kilogram? Hur många sådana ryms i provet?
+?c Vilket samband finns mellan aktivitet, sönderfallskonstant och antal kärnor?
+?d Räkna om tiden till minuter och jämför med halveringstiden.
+a)
+# Halveringstiden i sekunder
+$ T_{1/2}=20,39\cdot60=1 223,4~s
+# Sönderfallskonstanten: \(\lambda=\frac{\ln 2}{T_{1/2}}\)
+$ \lambda=\frac{\ln 2}{1 223,4}\approx5,67\cdot10^{-4}~s^-1
+b)
+# En atoms massa i kilogram
+$ m_{\text{atom}}=11,011\cdot1,6605\cdot10^{-27}\approx1,828\cdot10^{-26}~kg
+# Antal kärnor: provets massa delad med en atoms massa
+Massan 3,50 µg är \(3,50\cdot10^{-9}\) kg.
+$ N=\frac{3,50\cdot10^{-9}}{1,828\cdot10^{-26}}\approx1,91\cdot10^{17}
+c)
+# Aktivitet: \(A=\lambda N\)
+$ A=5,67\cdot10^{-4}\cdot1,91\cdot10^{17}\approx1,08\cdot10^{14}~Bq
+d)
+# Tiden i minuter
+$ t=8,0\cdot60=480~min
+# Sönderfallslagen: \(A=A_0\cdot2^{-t/T_{1/2}}\)
+$ A=1,085\cdot10^{14}\cdot2^{-480/20,39}\approx8,89\cdot10^6~Bq
+= \(8,89\cdot10^6\) Bq.
+
+## 9.346
+? Hur många halveringstider är 365 dygn?
+# Sönderfallslagen: \(A=A_0\cdot2^{-t/T_{1/2}}\)
+Aktiviteten 0,37 GBq är \(3,7\cdot10^8\) Bq.
+$ A=3,7\cdot10^8\cdot2^{-365/5,01}\approx4,33\cdot10^{-14}~Bq
+# Tolka resultatet
+Det motsvarar mindre än ett sönderfall på en miljon år. I praktiken är alla kärnor borta.
+
+## 9.347
+? Hur stor andel av aktiviteten är kvar? Skriv den som en potens med basen 2.
+# Andelen kvar: \(\frac{A}{A_0}\)
+$ \frac{2,1}{5,0}=0,42
+# Sönderfallslagen: \(\frac{A}{A_0}=2^{-t/T_{1/2}}\)
+Jod-131 har halveringstiden 8,04 dygn.
+$ 0,42=2^{-t/8,04}
+# Lös ut \(t\) med logaritmer
+$ t=-8,04\cdot\frac{\ln 0,42}{\ln 2}\approx10,1~dygn
+
+## 9.348
+? Hur stor andel är kvar av varje isotop efter 15 år?
+# Andelen kvar av varje isotop: \(2^{-t/T_{1/2}}\)
+Strontium-90:
+$ 2^{-15/29,1}\approx0,6996
+Cesium-134:
+$ 2^{-15/2,06}\approx0,006428
+# Kvoten efter 15 år
+Täljaren minskar med den första faktorn och nämnaren med den andra.
+$ 0,0078\cdot\frac{0,6996}{0,006428}\approx0,849
+Cesium-134 sönderfaller snabbast, så kvoten ökar.
+
+## 9.349
+? Med vilken faktor minskar aktiviteten på två dygn? Hur många sådana perioder är sex dygn?
+# Förändringsfaktorn för två dygn
+$ \frac{285}{398}\approx0,716
+# Tre perioder: \(A=A_0\cdot f^3\)
+Lika lång tid ger samma faktor. Sex dygn är tre perioder på två dygn.
+$ A=398\cdot0,716^3\approx146
+= Cirka 146 sönderfall per minut.
+
+## 9.350
+? Hur får du antalet kärnor ur aktiviteten? Vilken massa har varje atom?
+# Aktiviteten i becquerel
+En curie är \(3,7\cdot10^{10}\) Bq.
+$ A=315\cdot3,7\cdot10^{10}\approx1,166\cdot10^{13}~Bq
+# Sönderfallskonstanten: \(\lambda=\frac{\ln 2}{T_{1/2}}\)
+$ T_{1/2}=2,69\cdot24\cdot3 600=232 416~s
+$ \lambda=\frac{\ln 2}{232 416}\approx2,982\cdot10^{-6}~s^-1
+# Aktivitet: \(A=\lambda N\), lös ut \(N\)
+$ N=\frac{1,166\cdot10^{13}}{2,982\cdot10^{-6}}\approx3,91\cdot10^{18}
+# Massan: antalet atomer gånger en atoms massa
+$ m=3,91\cdot10^{18}\cdot197,968\cdot1,6605\cdot10^{-27}\approx1,28\cdot10^{-6}~kg
+
+## 9.351
+? Vilken fart har neutronerna? Hur lång tid tar det tills 75 % är kvar?
+# Neutronens rörelseenergi i joule
+$ E_k=0,0050\cdot1,602\cdot10^{-19}=8,01\cdot10^{-22}~J
+# Rörelseenergi: \(E_k=\frac{mv^2}{2}\), lös ut \(v\)
+Neutronens massa är \(1,675\cdot10^{-27}\) kg.
+$ v=\sqrt{\frac{2\cdot8,01\cdot10^{-22}}{1,675\cdot10^{-27}}}\approx978~m/s
+# Sönderfallslagen: \(\frac{N}{N_0}=2^{-t/T_{1/2}}\), lös ut \(t\)
+När 25 % har sönderfallit är 75 % kvar. Halveringstiden är 10,4 · 60 s = 624 s.
+$ 0,75=2^{-t/624}
+$ t=-624\cdot\frac{\ln 0,75}{\ln 2}\approx259~s
+# Sträcka vid konstant fart: \(s=vt\)
+$ s=978\cdot259\approx253 000~m
+= 253 km.
+
+## 9.352
+? Hur stor andel av B-kärnorna är kvar efter 3,0 dygn?
+# Andelen B-kärnor kvar
+Tiden 3,0 dygn är två halveringstider för B. Då är \(\frac{1}{4}\) kvar.
+# Andelen A-kärnor kvar
+Startantalen är lika, och nu finns tre gånger så många A-kärnor som B-kärnor.
+$ 3\cdot\frac{1}{4}=0,75
+# Sönderfallslagen: \(\frac{N}{N_0}=2^{-t/T_{1/2}}\), lös ut \(T_{1/2}\)
+$ 0,75=2^{-3,0/T_{1/2}}
+$ T_{1/2}=-3,0\cdot\frac{\ln 2}{\ln 0,75}\approx7,23~dygn
+
+## 9.353
+? Hur får du antalet kärnor ur aktiviteten? Vilken massa har varje atom?
+# Aktiviteten i becquerel
+En curie är \(3,7\cdot10^{10}\) Bq, och 1 pCi är \(10^{-12}\) Ci.
+$ A=1,00\cdot10^{-12}\cdot3,7\cdot10^{10}=0,037~Bq
+# Sönderfallskonstanten: \(\lambda=\frac{\ln 2}{T_{1/2}}\)
+$ T_{1/2}=8,04\cdot24\cdot3 600=694 656~s
+$ \lambda=\frac{\ln 2}{694 656}\approx9,98\cdot10^{-7}~s^-1
+# Aktivitet: \(A=\lambda N\), lös ut \(N\)
+$ N=\frac{0,037}{9,98\cdot10^{-7}}\approx37 080
+# Massan: antalet atomer gånger en atoms massa
+$ m=37 080\cdot131\cdot1,6605\cdot10^{-27}\approx8,07\cdot10^{-21}~kg
+
+## 9.354
+? Hur många kärnor finns i provet? Hur får du sönderfallskonstanten ur aktiviteten?
+?a Hur många kärnor finns i provet? Hur får du sönderfallskonstanten ur aktiviteten?
+?b Hur många kärnor finns i provet? Hur får du sönderfallskonstanten ur aktiviteten?
+a)
+# Antal kärnor: provets massa delad med en atoms massa
+Massan 1,00 mg är \(1,00\cdot10^{-6}\) kg.
+$ N=\frac{1,00\cdot10^{-6}}{235\cdot1,6605\cdot10^{-27}}\approx2,563\cdot10^{18}
+# Aktivitet: \(A=\lambda N\), lös ut \(\lambda\)
+$ \lambda=\frac{80}{2,563\cdot10^{18}}\approx3,122\cdot10^{-17}~s^-1
+# Sönderfallskonstanten: \(\lambda=\frac{\ln 2}{T_{1/2}}\), lös ut \(T_{1/2}\)
+$ T_{1/2}=\frac{\ln 2}{3,122\cdot10^{-17}}\approx2,220\cdot10^{16}~s
+$ T_{1/2}=\frac{2,220\cdot10^{16}}{3,156\cdot10^7}\approx7,04\cdot10^8~år
+b)
+# Antal kärnor: provets massa delad med en atoms massa
+$ N=\frac{1,00}{50\cdot1,6605\cdot10^{-27}}\approx1,204\cdot10^{25}
+# Aktivitet: \(A=\lambda N\), lös ut \(\lambda\)
+$ \lambda=\frac{1,75}{1,204\cdot10^{25}}\approx1,453\cdot10^{-25}~s^-1
+# Sönderfallskonstanten: \(\lambda=\frac{\ln 2}{T_{1/2}}\), lös ut \(T_{1/2}\)
+$ T_{1/2}=\frac{\ln 2}{1,453\cdot10^{-25}}\approx4,770\cdot10^{24}~s
+$ T_{1/2}=\frac{4,770\cdot10^{24}}{3,156\cdot10^7}\approx1,51\cdot10^{17}~år
+
+## 9.355
+? Hur får du antalet kärnor ur massan? Vilket samband ger sedan aktiviteten?
+# Antal kärnor: provets massa delad med en atoms massa
+Massan 300 mg är \(3,00\cdot10^{-4}\) kg.
+$ m_{\text{atom}}=232\cdot1,6605\cdot10^{-27}\approx3,852\cdot10^{-25}~kg
+$ N=\frac{3,00\cdot10^{-4}}{3,852\cdot10^{-25}}\approx7,788\cdot10^{20}
+# Sönderfallskonstanten: \(\lambda=\frac{\ln 2}{T_{1/2}}\)
+$ T_{1/2}=1,405\cdot10^{10}\cdot3,156\cdot10^7\approx4,434\cdot10^{17}~s
+$ \lambda=\frac{\ln 2}{4,434\cdot10^{17}}\approx1,563\cdot10^{-18}~s^-1
+# Aktivitet: \(A=\lambda N\)
+$ A=1,563\cdot10^{-18}\cdot7,788\cdot10^{20}\approx1 220~Bq
+
+## 9.356
+? Hur stor andel av aktiviteten är kvar? Skriv den som en potens med basen 2.
+# Andelen kvar: \(\frac{A}{A_0}\)
+$ \frac{3 500}{5 000}=0,70
+# Sönderfallslagen: \(\frac{A}{A_0}=2^{-t/T_{1/2}}\)
+Kobolt-60 har halveringstiden 5,27 år.
+$ 0,70=2^{-t/5,27}
+# Lös ut \(t\) med logaritmer
+$ t=-5,27\cdot\frac{\ln 0,70}{\ln 2}\approx2,71~år
+
+## 9.357
+? Tänk dig 100 uranatomer i dag. Hur många av varje sort fanns för 4,5 miljarder år sedan?
+# Bakåt i tiden: \(N_0=N\cdot2^{t/T_{1/2}}\)
+Utgå från 100 uranatomer i dag. För uran-235 blir det
+$ N_{235}=0,720\cdot2^{4,5/0,704}\approx60,5
+och för uran-238
+$ N_{238}=99,275\cdot2^{4,5/4,468}\approx199,5
+# Andelen uran-235: delen genom det hela
+$ \frac{60,5}{60,5+199,5}\approx0,233
+= 23,3 %.
+
+## 9.358
+? Hur får du antalet kärnor ur massan? Vilket samband ger sedan aktiviteten?
+# Antal kärnor: provets massa delad med en atoms massa
+$ m_{\text{atom}}=238,05\cdot1,6605\cdot10^{-27}\approx3,953\cdot10^{-25}~kg
+$ N=\frac{0,060}{3,953\cdot10^{-25}}\approx1,518\cdot10^{23}
+# Sönderfallskonstanten: \(\lambda=\frac{\ln 2}{T_{1/2}}\)
+$ T_{1/2}=4,468\cdot10^9\cdot3,156\cdot10^7\approx1,410\cdot10^{17}~s
+$ \lambda=\frac{\ln 2}{1,410\cdot10^{17}}\approx4,916\cdot10^{-18}~s^-1
+# Aktivitet: \(A=\lambda N\)
+$ A=4,916\cdot10^{-18}\cdot1,518\cdot10^{23}\approx7,46\cdot10^5~Bq
+
+## 9.359
+? Hur får du antalet kärnor ur massan? Vilket samband ger sedan aktiviteten?
+?a Hur får du antalet kärnor ur massan? Vilket samband ger sedan aktiviteten?
+?b Hur många sönderfall sker varje sekund? Hur mycket energi ger varje sönderfall?
+?c Hur hänger energi, effekt och tid ihop?
+a)
+# Antal kärnor: provets massa delad med en atoms massa
+Massan 50,0 mg är \(5,00\cdot10^{-5}\) kg.
+$ N=\frac{5,00\cdot10^{-5}}{238,05\cdot1,6605\cdot10^{-27}}\approx1,265\cdot10^{20}
+# Sönderfallskonstanten: \(\lambda=\frac{\ln 2}{T_{1/2}}\)
+$ T_{1/2}=4,468\cdot10^9\cdot3,156\cdot10^7\approx1,410\cdot10^{17}~s
+$ \lambda=\frac{\ln 2}{1,410\cdot10^{17}}\approx4,916\cdot10^{-18}~s^-1
+# Aktivitet: \(A=\lambda N\)
+$ A=4,916\cdot10^{-18}\cdot1,265\cdot10^{20}\approx622~Bq
+b)
+# Energin från ett sönderfall i joule
+$ E_1=4,27\cdot10^6\cdot1,602\cdot10^{-19}\approx6,84\cdot10^{-13}~J
+# Effekt: sönderfall per sekund gånger energin per sönderfall, \(P=AE_1\)
+$ P=622\cdot6,84\cdot10^{-13}\approx4,25\cdot10^{-10}~W
+c)
+# Energi: \(E=Pt\)
+Effekten är nästan konstant, eftersom 40 år är mycket kort tid jämfört med halveringstiden.
+$ t=40\cdot3,156\cdot10^7\approx1,262\cdot10^9~s
+$ E=4,25\cdot10^{-10}\cdot1,262\cdot10^9\approx0,537~J
+
+## 9.360
+? Hur får du antalet kärnor ur massan? Vilket samband ger sedan aktiviteten?
+?a Hur får du antalet kärnor ur massan? Vilket samband ger sedan aktiviteten?
+?b Hur många sönderfall sker varje sekund? Hur mycket energi ger varje sönderfall?
+?c Effekten är proportionell mot aktiviteten. Hur minskar den med tiden?
+a)
+# Antal kärnor: provets massa delad med en atoms massa
+$ N=\frac{11,0}{238,05\cdot1,6605\cdot10^{-27}}\approx2,783\cdot10^{25}
+# Sönderfallskonstanten: \(\lambda=\frac{\ln 2}{T_{1/2}}\)
+$ T_{1/2}=87,7\cdot3,156\cdot10^7\approx2,768\cdot10^9~s
+$ \lambda=\frac{\ln 2}{2,768\cdot10^9}\approx2,504\cdot10^{-10}~s^-1
+# Aktivitet: \(A=\lambda N\)
+$ A=2,504\cdot10^{-10}\cdot2,783\cdot10^{25}\approx6,97\cdot10^{15}~Bq
+b)
+# Energin från ett sönderfall i joule
+$ E_1=5,59\cdot10^6\cdot1,602\cdot10^{-19}\approx8,955\cdot10^{-13}~J
+# Effekt: sönderfall per sekund gånger energin per sönderfall, \(P=AE_1\)
+$ P=6,97\cdot10^{15}\cdot8,955\cdot10^{-13}\approx6 240~W
+= 6 240 W.
+c)
+# Effekten avtar som aktiviteten: \(P=P_0\cdot2^{-t/T_{1/2}}\)
+$ P=6 240\cdot2^{-12,0/87,7}\approx5 680~W
+= 5 680 W.
+
+## 9.361
+? Hur stor andel av aktiviteten är kvar? Skriv den som en potens med basen 2.
+# Andelen kvar: \(\frac{A}{A_0}\)
+$ \frac{2 000}{2 900}\approx0,6897
+# Sönderfallslagen: \(\frac{A}{A_0}=2^{-t/T_{1/2}}\)
+$ 0,6897=2^{-t/8,04}
+# Lös ut \(t\) med logaritmer
+$ t=-8,04\cdot\frac{\ln 0,6897}{\ln 2}\approx4,31~dygn
+
+## 9.421
+? Hur stor andel av kol-14 är kvar? Skriv den som en potens med basen 2.
+# Sönderfallslagen: \(\frac{N}{N_0}=2^{-t/T_{1/2}}\)
+Andelen 4,5 % är 0,045 i decimalform.
+$ 0,045=2^{-t/5 730}
+# Lös ut \(t\) med logaritmer
+$ \ln 0,045=-\frac{t}{5 730}\cdot\ln 2
+$ t=-5 730\cdot\frac{\ln 0,045}{\ln 2}\approx25 600~år
+= Cirka 25 600 år.
+
+## 9.422
+? Vilken aktivitet hade 73 g kol när trädet levde?
+# Aktiviteten från början
+$ A_0=73\cdot0,23=16,79~Bq
+# Andelen kvar: \(\frac{A}{A_0}\)
+$ \frac{7,0}{16,79}\approx0,4169
+# Sönderfallslagen: \(\frac{A}{A_0}=2^{-t/T_{1/2}}\)
+$ 0,4169=2^{-t/5 730}
+# Lös ut \(t\) med logaritmer
+$ t=-5 730\cdot\frac{\ln 0,4169}{\ln 2}\approx7 230~år
+= Cirka 7 230 år.
+
+## 9.423
+? Vilket samband finns mellan aktivitet, sönderfallskonstant och antal kärnor?
+# Halveringstiden i sekunder
+Kol-14 har halveringstiden 5 730 år.
+$ T_{1/2}=5 730\cdot3,156\cdot10^7\approx1,808\cdot10^{11}~s
+# Sönderfallskonstanten: \(\lambda=\frac{\ln 2}{T_{1/2}}\)
+$ \lambda=\frac{\ln 2}{1,808\cdot10^{11}}\approx3,83\cdot10^{-12}~s^-1
+# Aktivitet: \(A=\lambda N\), lös ut \(N\)
+$ N=\frac{0,23}{3,83\cdot10^{-12}}\approx6,0\cdot10^{10}
+
+## 9.424
+? Hur stor andel av kol-14 är kvar? Skriv den som en potens med basen 2.
+?a Hur stor andel av kol-14 är kvar? Jämför de två kvoterna.
+?b Hur stor andel av aktiviteten är kvar? Skriv den som en potens med basen 2.
+?c Hur stor andel av aktiviteten är kvar? Skriv den som en potens med basen 2.
+?d Hur stor andel av kol-14 är kvar? Skriv den som en potens med basen 2.
+a)
+# Andelen kol-14 kvar
+$ \frac{4,34\cdot10^{-13}}{1,30\cdot10^{-12}}\approx0,3338
+# Sönderfallslagen: \(\frac{N}{N_0}=2^{-t/T_{1/2}}\), lös ut \(t\)
+$ 0,3338=2^{-t/5 730}
+$ t=-5 730\cdot\frac{\ln 0,3338}{\ln 2}\approx9 070~år
+= Cirka 9 070 år.
+b)
+# Andelen kvar: \(\frac{A}{A_0}\)
+$ \frac{0,121}{0,23}\approx0,5261
+# Sönderfallslagen: \(\frac{A}{A_0}=2^{-t/T_{1/2}}\), lös ut \(t\)
+$ 0,5261=2^{-t/5 730}
+$ t=-5 730\cdot\frac{\ln 0,5261}{\ln 2}\approx5 310~år
+= Cirka 5 310 år.
+c)
+# Andelen kvar: \(\frac{A}{A_0}\)
+$ \frac{0,0061}{0,23}\approx0,02652
+# Sönderfallslagen: \(\frac{A}{A_0}=2^{-t/T_{1/2}}\), lös ut \(t\)
+$ 0,02652=2^{-t/5 730}
+$ t=-5 730\cdot\frac{\ln 0,02652}{\ln 2}\approx30 000~år
+= Cirka 30 000 år.
+d)
+# Sönderfallslagen: \(\frac{N}{N_0}=2^{-t/T_{1/2}}\), lös ut \(t\)
+$ 0,92=2^{-t/5 730}
+$ t=-5 730\cdot\frac{\ln 0,92}{\ln 2}\approx689~år
+= Cirka 689 år.
+
+## 9.425
+? Vilken aktivitet hade allt kol i benet när djuret levde?
+# Aktiviteten från början
+Kolets massa 1,0 kg är 1 000 g.
+$ A_0=1 000\cdot0,23=230~Bq
+# Sönderfallslagen: \(A=A_0\cdot2^{-t/T_{1/2}}\)
+$ A=230\cdot2^{-60 000/5 730}\approx0,162~Bq
+
+## 9.426
+? Hur stor andel av kol-14 är kvar? Skriv den som en potens med basen 2.
+?a Hur stor andel av aktiviteten är kvar? Skriv den som en potens med basen 2.
+?b Hur stor andel av kol-14 är kvar? Kan du skriva den som ett enkelt bråk?
+?c Vilken aktivitet hade 200 g kol när trädet levde?
+?d Hur stor andel av kol-14 är kvar? Skriv den som en potens med basen 2.
+a)
+# Andelen kvar: \(\frac{A}{A_0}\)
+$ \frac{0,21}{0,23}\approx0,9130
+# Sönderfallslagen: \(\frac{A}{A_0}=2^{-t/T_{1/2}}\), lös ut \(t\)
+Kol-14 har halveringstiden 5 730 år.
+$ 0,9130=2^{-t/5 730}
+$ t=-5 730\cdot\frac{\ln 0,9130}{\ln 2}\approx752~år
+= Cirka 752 år.
+b)
+# Andelen kol-14 kvar
+$ \frac{3,25\cdot10^{-13}}{1,30\cdot10^{-12}}=0,25=\frac{1}{4}
+# Tiden: \(t=nT_{1/2}\)
+En fjärdedel är kvar efter två halveringstider. Kol-14 har halveringstiden 5 730 år.
+$ t=2\cdot5 730=11 460~år
+= Cirka 11 500 år.
+c)
+# Aktiviteten från början
+$ A_0=200\cdot0,23=46~Bq
+# Andelen kvar: \(\frac{A}{A_0}\)
+$ \frac{16}{46}\approx0,3478
+# Sönderfallslagen: \(\frac{A}{A_0}=2^{-t/T_{1/2}}\), lös ut \(t\)
+Kol-14 har halveringstiden 5 730 år.
+$ 0,3478=2^{-t/5 730}
+$ t=-5 730\cdot\frac{\ln 0,3478}{\ln 2}\approx8 730~år
+= Cirka 8 730 år.
+d)
+# Sönderfallslagen: \(\frac{N}{N_0}=2^{-t/T_{1/2}}\), lös ut \(t\)
+Kol-14 har halveringstiden 5 730 år.
+$ 0,785=2^{-t/5 730}
+$ t=-5 730\cdot\frac{\ln 0,785}{\ln 2}\approx2 000~år
+= Cirka 2 000 år.
+
+## 9.427
+? Skriv antalet kvarvarande kärnor för varje isotop. Vad blir kvoten mellan dem?
+# Sönderfallslagen för varje isotop: \(N=N_0\cdot2^{-t/T_{1/2}}\)
+Startantalen är lika, så de försvinner när kvoten bildas. Kalla halveringstiderna \(T_{235}\) och \(T_{238}\).
+$ 0,0072=\frac{2^{-t/T_{235}}}{2^{-t/T_{238}}}
+# Lös ut \(t\) med logaritmer
+$ \ln 0,0072=-t\cdot\ln 2\cdot\left(\frac{1}{T_{235}}-\frac{1}{T_{238}}\right)
+Parentesen är
+$ \frac{1}{7,04\cdot10^8}-\frac{1}{4,468\cdot10^9}\approx1,197\cdot10^{-9}~år^-1
+$ t=\frac{-\ln 0,0072}{\ln 2\cdot1,197\cdot10^{-9}}\approx5,95\cdot10^9~år

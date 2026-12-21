@@ -18,15 +18,16 @@ def tal(t):
     t = re.sub(r'(?<=\d) (?=\d{3}(?!\d))', '', t)
     t = t.replace(r'\left', '').replace(r'\right', '').replace(r'\cdot', '*').replace(r'\,', '').replace(r'\pi', 'pi').replace(r'\dfrac', r'\frac')
     t = re.sub(r'\\(sin|cos|tan)\s*(\d+)\^\\circ', lambda m: f'{m.group(1)}(radians({m.group(2)}))', t)
+    t = re.sub(r'\\ln\s*([\d.]+)', r'log(\1)', t)
     for _ in range(6):
         t = re.sub(r'\\frac\{([^{}]*)\}\{([^{}]*)\}', r'((\1)/(\2))', t)
         t = re.sub(r'\\sqrt\{([^{}]*)\}', r'sqrt(\1)', t)
         t = re.sub(r'\^\{([^{}]*)\}', r'**(\1)', t)
         t = re.sub(r'\^(\d)', r'**\1', t)
-    if not re.fullmatch(r'(?:[\d.+*/() -]|sqrt|pi|sin|cos|tan|radians)+', t) or not re.search(r'\d', t):
+    if not re.fullmatch(r'(?:[\d.+*/() -]|sqrt|log|pi|sin|cos|tan|radians)+', t) or not re.search(r'\d', t):
         return None
     try:
-        return eval(t.strip(), {'sqrt': math.sqrt, 'pi': math.pi, 'sin': math.sin, 'cos': math.cos, 'tan': math.tan, 'radians': math.radians})
+        return eval(t.strip(), {'sqrt': math.sqrt, 'log': math.log, 'pi': math.pi, 'sin': math.sin, 'cos': math.cos, 'tan': math.tan, 'radians': math.radians})
     except (SyntaxError, TypeError, ZeroDivisionError):
         return None
 

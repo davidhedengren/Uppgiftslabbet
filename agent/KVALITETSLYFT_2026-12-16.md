@@ -445,3 +445,5 @@ Bilderna visar dagens vy bredvid förslaget. Lokala tester av Uppgiftslabbet e86
 2026-12-21, Codex. Fas 5, [Fy1 Newtons lagar](FY1_NEWTON_2026-12-21.md). Rättade 4.237 och 4.721, granskade samtliga 122 uppgiftskedjor och bilder i både frågor och facit. 95 huvuduppgifter i avsnittet fick ändrade figurer. Även curlingstenen i 4.166 och kundvagnen i 4.201 rättade. 536 spelkort och 399 övningsblad provade i två bredder.
 
 2026-12-21, Codex. Fas 5, [Fy1, resten av kraftkapitlet](FY1_KRAFTKAPITEL_2026-12-21.md). Nio områden inklusive äldre kraftvektorer. 156 ändrade delkort och ändrade figurer i 69 huvuduppgifter. Kontrollerat 225 kedjor, 1 276 spelkort och 993 uppgifter för utskrift.
+
+2026-12-21, Claude. Fas 5, [Fy1, rubriker och formler i facit](FY1_RUBRIKER_2026-12-21.md), rond 16. Kapitel 9, del 1: 220 facit i aktivitet, sönderfall, nuklider och stråldoser. Kontrollerat 596 likheter, 1 950 formler och rättningen i Kunskapsgymmet. Åtta områden i kapitel 9 återstår.

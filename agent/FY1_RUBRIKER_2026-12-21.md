@@ -34,6 +34,10 @@ rubrik som säger vad som görs, med formeln i rubriken. Facit skrivs om för ha
 | Värme (`varme`) | 126 | 2026-12-21 |
 | Fasändring (`fasandring`) | 100 | 2026-12-21 |
 | Gaslagarna (`gaslagen`) | 166 | 2026-12-21 |
+| Aktivitet och halveringstid (`aktivitet`) | 82 | 2026-12-21 |
+| Radioaktivt sönderfall (`sonderfall`) | 41 | 2026-12-21 |
+| Nuklider och bindningsenergi (`nuklider`) | 58 | 2026-12-21 |
+| Stråldoser (`straldoser`) | 39 | 2026-12-21 |
 
 ## Rättningar på vägen
 
@@ -79,3 +83,7 @@ rubrik som säger vad som görs, med formeln i rubriken. Facit skrivs om för ha
 - Frågetexter: 6.540 och 6.546 c frågar efter massan, inte vad något väger. 6.86 anger när däckets luft är 5,0 °C, 6.124 vart
   luften leds och 7.159 b frågar efter tiden till kokpunkten.
 - Avrundningstesterna för värme, fasändring, gaslagarna och temperatur använder `tools/svarstal.js`.
+- Kapitel 9, del 1: 9.141, 9.347 och 9.356 nämner nu nukliden i frågan, så att eleven kan slå upp halveringstiden.
+- Delkort som gav ett avrundat värde från en tidigare del har nu en siffra till (9.5 c, 9.19 b, 9.345 d, 9.360 b och c, 9.386 b
+  och 9.395 b). Då leder delkortet till samma svar som huvudkortet.
+- Kontrollen av svarsraderna (`tools/svarstal-2026-12-21.test.js`) omfattar nu även kapitel 9.

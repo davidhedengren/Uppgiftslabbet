@@ -17,12 +17,13 @@ test('Kontrollen förstår prefix, tiopotenser och avrundning',()=>{
 const ORD=new Set(['2.11','2.228','2.229','2.247','3.19','4.730','6.490','6.786','7.228','8.4','8.52','8.154','8.256','8.738','8.878']);
 // 5.16 b svarar med tiopotens medan svarsfältet har potensen i etiketten.
 ORD.add('5.16');
-test('Fy1 kapitel 2–8: svarsraderna visar det beräknade värdet, rätt avrundat',()=>{
+for(const id of ['9.225','9.231','9.329','9.340','9.410','9.771','9.822','9.836'])ORD.add(id);
+test('Fy1: svarsraderna visar det beräknade värdet, rätt avrundat',()=>{
  let n=0;const fel=[];
- for(const t of c.window.BANK){if(t.kap===9||ORD.has(t.id))continue;const r=[].concat(t.rättSvar);if(r.some(x=>typeof x!=='number'))continue;
+ for(const t of c.window.BANK){if(ORD.has(t.id))continue;const r=[].concat(t.rättSvar);if(r.some(x=>typeof x!=='number'))continue;
   const rader=svarsrader(t.s);if(rader.length!==r.length)continue;
   r.forEach((x,i)=>{n++;const a=avvikelse(rader[i],x,[].concat(t.svarEnhet)[i]);if(a)fel.push(`${t.id} del ${i+1}: ${a}`);});}
- assert.deepEqual(fel,[]);assert.ok(n>5500,`kontrollerade svar: ${n}`);
+ assert.deepEqual(fel,[]);assert.ok(n>6100,`kontrollerade svar: ${n}`);
 });
 test('Fy1: figurtexter har nedsänkta index, inte synliga understreck',()=>{
  const fel=[];for(const t of c.window.BANK)for(const m of (t.t+t.s+(t.spelDelar||[]).map(d=>d.t+d.s).join('')).matchAll(/<text[^>]*>([^<]*_[^<]*)</g))fel.push(t.id+': '+m[1]);
