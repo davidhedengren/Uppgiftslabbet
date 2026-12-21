@@ -2040,3 +2040,28 @@ Kontroller:
 - Testerna som läser Ma1-banken ger samma resultat som före ändringen.
 
 Nästa: `faktorisering`.
+
+## `faktorisering` (95 uppgifter, 2026-12-21)
+
+Byggskript: `tools/bygg-fas5-ma1-faktorisering-2026-12-21.py`. 88 av 95 uppgifter är ändrade.
+
+- 24 facit saknade rubriker eller steg: 1.26–1.28, 1.88, 1.89, 1.91–1.93, 1.95, 1.96, 1.157–1.159, 1.163, 1.166, 1.258,
+  1.261, 1.265, 1.267, 1.405, 1.435–1.437 och 1.910. De har nu steglistor. Delbarhetsbevisen (1.93, 1.95, 1.163 och
+  1.166) har ett steg för varje faktor eller villkor. Raden ”Kontrollera ditt resonemang: …” är borta.
+- De byggda utbrytningsfacit (största gemensamma faktor, dividera varje term, skriv som produkt, kontroll) behåller sina
+  steg. Två saker är ändrade deterministiskt i hela området: raden med båda talens faktorer, till exempel
+  \(6=6\cdot1\qquad18=6\cdot3\), är nu två rader, och kontrollrubriken är kortad till ”Kontroll: multiplicera in …”.
+  Meningen om att inget mer går att bryta ut står som eget stycke efter kontrollraden.
+- Delade ledtrådar i 1.1044–1.1049 (sex uppgifter med samma ledtråd), 1.1688–1.1704 och 1.1813 och 1.1859 är utbytta mot
+  egna.
+- Ledtrådarna i 1.1685–1.1704 innehåller ”delbara med” eller ”bokstav”, som `ma1-faktorisering-2026-11-06.test.js`
+  kräver.
+- Svaren är oförändrade. 1.261 behåller sina två svarsfält.
+
+Kontroller:
+- `kg-fler.cjs` på de 88 ändrade uppgifterna gav 0 fel (128 kort).
+- Mobil och dator med lösning: en för bred rad i 1.91 är delad. Därefter inga breda rader.
+- Validatorn gav inga nya fynd (51 och 139).
+- Testerna som läser Ma1-banken ger samma resultat som före ändringen.
+
+Nästa: `formler`.
