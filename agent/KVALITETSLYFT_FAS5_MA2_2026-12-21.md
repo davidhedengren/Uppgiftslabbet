@@ -276,4 +276,27 @@ Kontroller:
 - Validatorn gav inga nya fynd.
 - Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
 
-Nästa: `linjara_ekvationssystem`, sista delen (1.1561–1.1592).
+Nästa: `linjara_ekvationssystem`, sista delen (1.1561–1.1592), se nedan.
+
+## `linjara_ekvationssystem`, sista delen: 1.1561–1.1592
+
+Byggskript: `tools/bygg-fas5-ma2-linjara-ekvationssystem-d-2026-12-21.py`. 31 av 32 uppgifter är ändrade (1.1568 är
+redan bra), och svaren är desamma. Serien hade redan steglistor med metoden i rubriken, så ändringarna är riktade:
+
+- ⇒-kedjor och rader med \qquad är delade i en rad per steg. Där ett steg hoppades över finns nu mellanledet,
+  till exempel \(-5f=-55\) i 1.1581 och \(80p=280\) i 1.1590.
+- Mallrubriken ”Kontroll: sätt in \(x\) och \(y\) i båda ekvationerna” säger nu vilka värden som prövas och var.
+  Den stod i nio uppgifter, och i 1.1565 och 1.1573 prövades bara en ekvation. I 1.1575 prövas nu båda
+  ekvationerna. ”Slutsats”, ”Lösningen” och ensamma ”Kontroll” säger vad steget visar.
+- Ledtrådar där variabler och formler stod som vanlig text (”Sätt in x = −1 och y = 4”, ”y-termerna”) är matematik.
+- I 1.1581 och 1.1588 står namnen Lisa och Åsa i stället för ”hon” och ”han”.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (31 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda. Rubrikerna i 1.1570 kortades efter skärmbilden.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Området `linjara_ekvationssystem` är klart: 84 uppgifter, varav 83 ändrade.
+
+Nästa: `substitutionsmetoden`.

@@ -224,3 +224,21 @@ test('linjara_ekvationssystem (1.696–1.1199): rubriker för just uppgiften och
   assert.deepEqual(id('1.1191').rättSvar, [3.6, 5.2]);
   assert.deepEqual(id('1.1198').rättSvar, [9, 8]);
 });
+
+test('linjara_ekvationssystem (1.1561–1.1592): kontroller med värden, inga ⇒-kedjor, ledtrådar med matematik', () => {
+  for (let n = 1561; n <= 1592; n++) {
+    const x = `1.${n}`;
+    const q = id(x);
+    assert.equal(q.omr, 'linjara_ekvationssystem', x);
+    if (x === '1.1568') continue;
+    granskat(q);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\qquad/, x);
+    assert.doesNotMatch(q.s, /facit-rubrik">(Kontroll|Slutsats|Lösningen|Kontroll: sätt in \\\(x\\\) och \\\(y\\\) i båda ekvationerna)<\/p>/, x);
+    assert.doesNotMatch(q.ledtrad, /(?<![\wåäöÅÄÖ\\(])[xy] =|[xy]-term/, x);
+  }
+  assert.doesNotMatch(id('1.1581').t, /\bhon\b/);
+  assert.doesNotMatch(id('1.1588').t, /(?<![\wåäöÅÄÖ])(hon|han)(?![\wåäöÅÄÖ])/);
+  assert.deepEqual(id('1.1584').rättSvar, [6, 4]);
+  assert.deepEqual(id('1.1590').rättSvar, [1.5, 3.5]);
+  assert.deepEqual(id('1.1592').rättSvar, [70, 50]);
+});
