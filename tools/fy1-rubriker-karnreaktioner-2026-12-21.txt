@@ -1,0 +1,668 @@
+## 9.6
+? Hur ändras masstalet och atomnumret vid varje sorts sönderfall?
+?a Vad består en alfapartikel av? Hur många protoner och neutroner förlorar kärnan?
+?b Vad händer med en neutron vid beta-minus-sönderfall?
+?c Vad händer med en proton vid beta-plus-sönderfall?
+?d Vad blir en proton när den fångar in en elektron?
+a)
+# Alfasönderfall: \(A\) minskar med 4 och \(Z\) med 2
+$ A=238-4=234
+$ Z=92-2=90
+Atomnumret 90 är torium.
+b)
+# Beta-minus: en neutron blir en proton, så \(Z\) ökar med 1 och \(A\) är oförändrat
+$ Z=6+1=7
+Atomnumret 7 är kväve. En elektron och en antineutrino sänds ut.
+c)
+# Beta-plus: en proton blir en neutron, så \(Z\) minskar med 1 och \(A\) är oförändrat
+$ Z=11-1=10
+Atomnumret 10 är neon. En positron och en neutrino sänds ut.
+d)
+# Elektroninfångning: en proton blir en neutron, så \(Z\) minskar med 1 och \(A\) är oförändrat
+Kärnan fångar in en elektron från atomens innersta skal. Elektronen står därför till vänster om pilen.
+$ Z=4-1=3
+Atomnumret 3 är litium. En neutrino sänds ut.
+
+## 9.10
+? Vilken partikel sänds ut vid alfasönderfall, och vad händer med massan?
+?a Hur många protoner och neutroner har en alfapartikel?
+?b Vilka atomer finns efter sönderfallet?
+?c Jämför massan före med massan efter.
+?d Hur många MeV motsvarar 1 u?
+a)
+# Alfasönderfall: \(A\) minskar med 4 och \(Z\) med 2
+$ A=226-4=222
+$ Z=88-2=86
+Atomnumret 86 är radon.
+b)
+# Produkternas massa: \(m_{\text{efter}}=m_{\mathrm{Rn}}+m_{\mathrm{He}}\)
+$ m_{\text{efter}}=222,017578+4,002602=226,020180~u
+c)
+# Massminskning: \(\Delta m=m_{\text{före}}-m_{\text{efter}}\)
+$ \Delta m=226,025410-226,020180=0,005230~u
+d)
+# Massa och energi: \(E=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+$ E=0,005230\cdot931,5\approx4,87~MeV
+
+## 9.17
+? Räkna ut vilket masstal och atomnummer som saknas i varje reaktion.
+?a Vilket masstal och atomnummer återstår när alfapartikeln har lämnat kärnan?
+?b En proton har blivit en neutron. Vilket atomnummer har den nya kärnan?
+?c En neutron har blivit en proton. Vilket atomnummer hade kärnan innan?
+?d Atomnumret ökar från 27 till 28. Vilken laddning måste den utsända partikeln ha?
+a)
+# Alfasönderfall: \(A\) minskar med 4 och \(Z\) med 2
+$ A=239-4=235
+$ Z=94-2=92
+Atomnumret 92 är uran.
+b)
+# Beta-plus: en proton blir en neutron, så \(Z\) minskar med 1 och \(A\) är oförändrat
+$ Z=11-1=10
+Atomnumret 10 är neon, och masstalet är fortfarande 22.
+c)
+# Räkna baklänges från beta-minus: \(Z\) ökade med 1 och \(A\) är oförändrat
+$ Z=7-1=6
+Atomnumret 6 är kol, och masstalet är fortfarande 14.
+d)
+# Laddningen bevaras
+Den utsända partikeln har laddningstalet x.
+$ 27=28+x
+$ x=-1
+Partikeln har laddningen \(-e\) och masstalet 0. Det är en elektron, som vid beta-minus-sönderfall.
+
+## 9.23
+? Skilj mellan heliumkärna, elektron, positron och foton.
+?a En proton blir en neutron. Vilken positiv partikel sänds ut, och vad mer?
+?b Vilken partikel består av två protoner och två neutroner?
+?c En neutron blir en proton. Vilken negativ partikel sänds ut, och vad mer?
+?d Kärnan gör sig bara av med energi. Hur lämnar energin kärnan?
+a)
+# Beta-plus-sönderfall: \(\mathrm p\to\mathrm n+\mathrm e^++\nu_{\mathrm e}\)
+En proton i kärnan blir en neutron. Då bildas en positron och en neutrino, som lämnar kärnan.
+b)
+# Alfasönderfall: en \({}^{4}_{2}\mathrm{He}\)-kärna lämnar kärnan
+Alfapartikeln består av två protoner och två neutroner. Den är alltså en heliumkärna.
+c)
+# Beta-minus-sönderfall: \(\mathrm n\to\mathrm p+\mathrm e^-+\bar\nu_{\mathrm e}\)
+En neutron i kärnan blir en proton. Då bildas en elektron och en antineutrino, som lämnar kärnan.
+d)
+# Gammasönderfall: kärnan går till en lägre energinivå
+Energin sänds ut som en foton. Antalet protoner och neutroner är oförändrat.
+
+## 9.25
+? Jämför massan före sönderfallet med massan efter.
+?a Jämför massan före sönderfallet med massan efter.
+?b Jämför kärnans massa med massan hos dess protoner och neutroner när de är fria.
+a)
+# Massa och energi: \(E=\Delta m\,c^2\)
+Vid sönderfallet minskar den totala massan. Massminskningen motsvarar den energi som frigörs. Energin blir rörelseenergi hos produkterna och ibland även strålning.
+b)
+# Massdefekt: \(\Delta m=m_{\text{fria nukleoner}}-m_{\text{kärna}}\)
+En kärna har mindre massa än vad dess protoner och neutroner har tillsammans när de är fria. Massdefekten motsvarar kärnans bindningsenergi.
+
+## 9.39
+? Hur ändras masstalet och atomnumret vid varje sorts sönderfall?
+?a Hur många protoner och neutroner har en alfapartikel?
+?b Vad händer med en neutron vid beta-minus-sönderfall?
+a)
+# Alfasönderfall: \(A\) minskar med 4 och \(Z\) med 2
+$ A=226-4=222
+$ Z=88-2=86
+Atomnumret 86 är radon.
+b)
+# Beta-minus: en neutron blir en proton, så \(Z\) ökar med 1 och \(A\) är oförändrat
+$ Z=15+1=16
+Atomnumret 16 är svavel. En elektron och en antineutrino sänds ut.
+
+## 9.48
+? Räkna ut vilket masstal och atomnummer som saknas i varje reaktion.
+?a Hur mycket minskar masstalet och atomnumret?
+?b Vad händer med atomnumret när en elektron sänds ut?
+?c Atomnumret minskar från 9 till 8. Vilken laddning har den utsända partikeln?
+?d En proton har blivit en neutron. Vilket atomnummer hade kärnan innan?
+a)
+# Masstalet och atomnumret bevaras
+$ A=210-206=4
+$ Z=83-81=2
+Masstal 4 och atomnummer 2 är en heliumkärna, alltså en alfapartikel.
+b)
+# Beta-minus: en neutron blir en proton, så \(Z\) ökar med 1 och \(A\) är oförändrat
+$ Z=38+1=39
+Atomnumret 39 är yttrium, och masstalet är fortfarande 90.
+c)
+# Laddningen bevaras
+Den utsända partikeln har laddningstalet x.
+$ 9=8+x
+$ x=1
+Partikeln har laddningen \(+e\) och masstalet 0. Det är en positron, som vid beta-plus-sönderfall.
+d)
+# Räkna baklänges från elektroninfångning: \(Z\) minskade med 1 och \(A\) är oförändrat
+$ Z=52+1=53
+Atomnumret 53 är jod, och masstalet är 125.
+
+## 9.49
+? Hur mycket minskar massan? Vad gäller för rörelsemängden när kärnan är i vila från början?
+?a Hur mycket minskar massan? Hur många MeV motsvarar 1 u?
+?b Hur stor är den totala rörelsemängden före sönderfallet? Skriv rörelseenergin med hjälp av \(p\) och \(m\).
+?c Rörelseenergin är omvänt proportionell mot massan. Hur stor del får den lätta partikeln?
+a)
+# Massminskning: \(\Delta m=m_{\text{före}}-m_{\text{efter}}\)
+$ m_{\text{efter}}=205,974465+4,002602=209,977067~u
+$ \Delta m=209,982874-209,977067=0,005807~u
+# Massa och energi: \(E=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+$ E=0,005807\cdot931,5\approx5,41~MeV
+b)
+# Rörelsemängden bevaras
+Kärnan är i vila från början, så den totala rörelsemängden är noll. Produkterna får därför lika stora rörelsemängder åt motsatta håll.
+$ p_\alpha=p_{\mathrm{Pb}}=p
+# Rörelseenergi uttryckt i rörelsemängd: \(E_k=\frac{p^2}{2m}\)
+$ \frac{E_\alpha}{E_{\mathrm{Pb}}}=\frac{p^2/(2m_\alpha)}{p^2/(2m_{\mathrm{Pb}})}=\frac{m_{\mathrm{Pb}}}{m_\alpha}
+Den lättare partikeln får alltså större rörelseenergi.
+= Rörelsemängderna är lika stora, så \(\frac{E_\alpha}{E_{\mathrm{Pb}}}=\frac{m_{\mathrm{Pb}}}{m_\alpha}\).
+c)
+# Alfapartikelns andel: \(\frac{m_{\mathrm{Pb}}}{m_{\mathrm{Pb}}+m_\alpha}\)
+Massorna är cirka 206 u för blykärnan och 4 u för alfapartikeln.
+$ \frac{206}{206+4}\approx0,981
+# Blykärnans andel: \(\frac{m_\alpha}{m_{\mathrm{Pb}}+m_\alpha}\)
+$ \frac{4}{206+4}\approx0,019
+
+## 9.50
+? Hur ändras masstalet och atomnumret vid sönderfallen?
+?a Vilket masstal och atomnummer återstår när alfapartikeln har lämnat kärnan?
+?b Atomnumret ökar från 15 till 16. Vilken laddning måste den utsända partikeln ha?
+a)
+# Alfasönderfall: \(A\) minskar med 4 och \(Z\) med 2
+$ A=226-4=222
+$ Z=88-2=86
+Atomnumret 86 är radon.
+b)
+# Laddningen bevaras
+Den utsända partikeln har laddningstalet x.
+$ 15=16+x
+$ x=-1
+Partikeln har laddningen \(-e\) och masstalet 0. Det är en elektron, som vid beta-minus-sönderfall.
+
+## 9.51
+? Hur många protoner och neutroner förlorar eller får kärnan vid varje sönderfall?
+?a Hur många protoner och neutroner förlorar eller får kärnan vid varje sönderfall?
+?b Vad händer med en proton vid beta-plus? Vad händer med en proton vid elektroninfångning?
+a)
+# Alfasönderfall: två protoner och två neutroner lämnar kärnan
+Masstalet \(A\) minskar med 4 och atomnumret \(Z\) med 2.
+# Beta-minus: en neutron blir en proton
+\(A\) är oförändrat och \(Z\) ökar med 1.
+# Beta-plus och elektroninfångning: en proton blir en neutron
+\(A\) är oförändrat och \(Z\) minskar med 1.
+<table style="width:100%;border-collapse:collapse"><thead><tr><th>Sönderfall</th><th>Ändring av A</th><th>Ändring av Z</th></tr></thead><tbody><tr><td>α</td><td>−4</td><td>−2</td></tr><tr><td>β⁻</td><td>0</td><td>+1</td></tr><tr><td>β⁺</td><td>0</td><td>−1</td></tr><tr><td>elektroninfångning</td><td>0</td><td>−1</td></tr></tbody></table>
+b)
+# Samma omvandling: en proton blir en neutron
+Kärnan får en proton mindre och en neutron mer i båda fallen. Därför hamnar dotterkärnan på samma plats. Det som skiljer är att en positron sänds ut vid beta-plus, medan en elektron fångas in vid elektroninfångning.
+
+## 9.197
+? Hur stort är det totala masstalet före reaktionen? Hur stort är det totala atomnumret?
+# Masstalet bevaras: summan av \(A\) är lika före och efter
+$ 27+4=30+A
+$ A=1
+# Laddningen bevaras: summan av \(Z\) är lika före och efter
+$ 13+2=15+Z
+$ Z=0
+# Vilken partikel är det?
+Masstal 1 och atomnummer 0 betyder en neutron.
+
+## 9.52
+? Hur många av sönderfallen är alfasönderfall och hur många är beta-minus?
+# Antal av varje sort
+Förhållandet är 3:1, så tre fjärdedelar av sönderfallen är alfasönderfall och en fjärdedel beta-minus.
+$ N_\alpha=3n
+$ N_\beta=n
+# Masstalet ändras bara vid alfasönderfall: \(A\) minskar med 4 varje gång
+$ A-4\cdot3n=A-12n
+# Atomnumret: alfa minskar \(Z\) med 2 och beta-minus ökar \(Z\) med 1
+$ Z-2\cdot3n+n=Z-5n
+
+## 9.54
+? Hur ändrar varje sorts sönderfall masstalet och atomnumret?
+?a Vilken sorts sönderfall ändrar masstalet, och med hur mycket?
+?b Hur ändras atomnumret vid ett alfasönderfall? Hur ändras det vid ett beta-minus-sönderfall?
+?c Vad blir neutronen vid beta-minus-sönderfall?
+a)
+# Bara alfasönderfallen ändrar masstalet: \(A\) minskar med 4 varje gång
+$ A-3\cdot4=A-12
+b)
+# Atomnumret: alfa minskar \(Z\) med 2 och beta-minus ökar \(Z\) med 1
+$ Z-3\cdot2+2\cdot1=Z-4
+c)
+# Beta-minus-sönderfall: \(\mathrm n\to\mathrm p+\mathrm e^-+\bar\nu_{\mathrm e}\)
+En neutron blir en proton, och båda är nukleoner. Masstalet räknar protoner och neutroner tillsammans och ändras därför inte.
+
+## 9.69
+? Hur många MeV motsvarar 1 u?
+?a Hur många MeV motsvarar 1 u?
+?b Hur många joule är 1 MeV?
+?c Vilka partiklar finns efter sönderfallet, och hur rör de sig?
+a)
+# Massa och energi: \(E=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+$ E=0,0056\cdot931,5\approx5,22~MeV
+b)
+# Från MeV till joule: \(1\ \mathrm{MeV}=1,602\cdot10^{-13}\ \mathrm J\)
+$ E=5,22\cdot1,602\cdot10^{-13}\approx8,36\cdot10^{-13}~J
+c)
+# Energin bevaras
+Massminskningen motsvarar energi som produkterna får. Det mesta blir rörelseenergi. En del kan sändas ut som gammafotoner eller följa med en neutrino.
+
+## 9.73
+? Vilket av sönderfallen ändrar masstalet?
+?a Hur mycket minskar masstalet vid ett alfasönderfall?
+?b Vilket atomnummer skulle kärnan ha efter bara alfasönderfallen?
+?c Vad visar start- och slutkärnan, och vad visar de inte?
+a)
+# Bara alfasönderfallen ändrar masstalet
+Masstalet minskar från 232 till 208, med 4 vid varje alfasönderfall.
+$ n_\alpha=\frac{232-208}{4}=6
+b)
+# Atomnumret: alfa minskar \(Z\) med 2 och beta-minus ökar \(Z\) med 1
+Efter sex alfasönderfall skulle atomnumret vara:
+$ 90-6\cdot2=78
+Bly har atomnumret 82. Skillnaden kommer från beta-minus-sönderfallen.
+$ n_\beta=82-78=4
+c)
+# Ordningen påverkar inte den totala ändringen
+Start- och slutkärnan visar bara hur mycket masstalet och atomnumret har ändrats totalt. För att veta ordningen behöver man känna till kärnorna däremellan.
+
+## 9.75
+? Hur ändras masstalet och atomnumret vid sönderfallen?
+?a Vilket masstal och atomnummer återstår när alfapartikeln har lämnat kärnan?
+?b Atomnumret ökar från 27 till 28. Vilken laddning måste den utsända partikeln ha?
+a)
+# Alfasönderfall: \(A\) minskar med 4 och \(Z\) med 2
+$ A=210-4=206
+$ Z=84-2=82
+Atomnumret 82 är bly.
+b)
+# Laddningen bevaras
+Den utsända partikeln har laddningstalet x.
+$ 27=28+x
+$ x=-1
+Partikeln har laddningen \(-e\) och masstalet 0. Det är en elektron, som vid beta-minus-sönderfall.
+
+## 9.76
+? Hur mycket minskar massan? Hur många MeV motsvarar 1 u?
+?a Hur mycket minskar massan? Hur många MeV motsvarar 1 u?
+?b Hur många protoner och neutroner har en alfapartikel?
+a)
+# Massminskning: \(\Delta m=m_{\text{före}}-m_{\text{efter}}\)
+$ m_{\text{efter}}=205,974465+4,002603=209,977068~u
+$ \Delta m=209,982874-209,977068=0,005806~u
+# Massa och energi: \(E=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+$ E=0,005806\cdot931,5\approx5,41~MeV
+b)
+# Alfasönderfall: \(A\) minskar med 4 och \(Z\) med 2
+$ A=210-4=206
+$ Z=84-2=82
+Atomnumret 82 är bly.
+
+## 9.78
+? Ta ett sönderfall i taget. Hur ändras masstalet och atomnumret?
+# Alfasönderfall: \(A\) minskar med 4 och \(Z\) med 2
+$ {}^{238}_{92}\mathrm U\to{}^{234}_{90}\mathrm{Th}+{}^{4}_{2}\mathrm{He}
+# Beta-minus: \(Z\) ökar med 1 och \(A\) är oförändrat
+Torium blir protaktinium.
+$ {}^{234}_{90}\mathrm{Th}\to{}^{234}_{91}\mathrm{Pa}+\mathrm e^-+\bar\nu_{\mathrm e}
+# Ännu ett beta-minus-sönderfall
+Protaktinium blir uran.
+$ {}^{234}_{91}\mathrm{Pa}\to{}^{234}_{92}\mathrm U+\mathrm e^-+\bar\nu_{\mathrm e}
+
+## 9.100
+? Vilken enhet måste massan ha i \(E=mc^2\)?
+# Massa och energi: \(E=mc^2\)
+Massan är 0,8 mg, alltså \(8\cdot10^{-7}\) kg.
+$ E=8\cdot10^{-7}\cdot(3,00\cdot10^8)^2=7,2\cdot10^{10}~J
+# Från joule till terajoule: \(1\ \mathrm{TJ}=10^{12}\ \mathrm J\)
+$ \frac{7,2\cdot10^{10}}{10^{12}}=0,072
+
+## 9.101
+? Vilken enhet måste massan ha i \(E=mc^2\)?
+# Massa och energi: \(E=mc^2\)
+Massan är 1,15 mg, alltså \(1,15\cdot10^{-6}\) kg.
+$ E=1,15\cdot10^{-6}\cdot(3,00\cdot10^8)^2=1,035\cdot10^{11}~J
+# Från joule till terajoule: \(1\ \mathrm{TJ}=10^{12}\ \mathrm J\)
+$ \frac{1,035\cdot10^{11}}{10^{12}}=0,1035
+= 0,1035 TJ.
+
+## 9.105
+? Hur många protoner och neutroner förlorar kärnan vid alfasönderfall?
+?a Hur många protoner och neutroner förlorar kärnan vid alfasönderfall?
+?b Vilket masstal och atomnummer får dotterkärnan?
+?c Vilket masstal och atomnummer får dotterkärnan?
+a)
+# Alfasönderfall: \(A\) minskar med 4 och \(Z\) med 2
+$ A=205-4=201
+$ Z=85-2=83
+Atomnumret 83 är vismut.
+b)
+# Alfasönderfall: \(A\) minskar med 4 och \(Z\) med 2
+$ A=216-4=212
+$ Z=86-2=84
+Atomnumret 84 är polonium.
+c)
+# Alfasönderfall: \(A\) minskar med 4 och \(Z\) med 2
+$ A=211-4=207
+$ Z=89-2=87
+Atomnumret 87 är francium.
+
+## 9.106
+? Hur många protoner och neutroner förlorar kärnan vid alfasönderfall?
+# Alfasönderfall: \(A\) minskar med 4 och \(Z\) med 2
+$ A=210-4=206
+$ Z=84-2=82
+Atomnumret 82 är bly.
+
+## 9.107
+? Hur många protoner och neutroner förlorar kärnan vid alfasönderfall?
+# Alfasönderfall: \(A\) minskar med 4 och \(Z\) med 2
+$ A=238-4=234
+$ Z=92-2=90
+Atomnumret 90 är torium.
+
+## 9.108
+? Summan av masstalen är lika på båda sidor om pilen. Detsamma gäller atomnumren.
+?a Räkna baklänges. Vilket masstal och atomnummer hade kärnan före sönderfallet?
+?b Vilket masstal och atomnummer återstår när alfapartikeln har lämnat kärnan?
+?c Vilket masstal och atomnummer återstår när alfapartikeln har lämnat kärnan?
+?d Hur mycket minskar masstalet och atomnumret?
+?e Vilket masstal och atomnummer återstår när alfapartikeln har lämnat kärnan?
+a)
+# Lägg ihop talen till höger: \(A\) och \(Z\) bevaras
+$ A=224+4=228
+$ Z=88+2=90
+Atomnumret 90 är torium.
+b)
+# Alfasönderfall: \(A\) minskar med 4 och \(Z\) med 2
+$ A=263-4=259
+$ Z=106-2=104
+Atomnumret 104 är rutherfordium.
+c)
+# Alfasönderfall: \(A\) minskar med 4 och \(Z\) med 2
+$ A=213-4=209
+$ Z=89-2=87
+Atomnumret 87 är francium.
+d)
+# Skillnaden mellan kärnorna: \(A\) och \(Z\) bevaras
+$ A=216-212=4
+$ Z=87-85=2
+Det är en heliumkärna, alltså en alfapartikel.
+e)
+# Alfasönderfall: \(A\) minskar med 4 och \(Z\) med 2
+$ A=216-4=212
+$ Z=84-2=82
+Atomnumret 82 är bly.
+
+## 9.109
+? Hur mycket minskar massan? Hur många MeV motsvarar 1 u?
+# Massminskning: \(\Delta m=m_{\text{före}}-m_{\text{efter}}\)
+$ m_{\text{efter}}=228,031071+4,002603=232,033674~u
+$ \Delta m=232,038056-232,033674=0,004382~u
+# Massa och energi: \(E=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+$ E=0,004382\cdot931,5\approx4,08~MeV
+
+## 9.110
+? Hur mycket minskar massan vid ett sönderfall? Hur mycket energi blir det?
+?a Hur många protoner och neutroner har en alfapartikel?
+?b Hur mycket minskar massan? Hur många MeV motsvarar 1 u?
+?c Skriv båda energierna i joule innan du delar.
+a)
+# Alfasönderfall: \(A\) minskar med 4 och \(Z\) med 2
+$ A=238-4=234
+$ Z=94-2=92
+Atomnumret 92 är uran.
+b)
+# Massminskning: \(\Delta m=m_{\text{före}}-m_{\text{efter}}\)
+$ m_{\text{efter}}=234,040952+4,002603=238,043555~u
+$ \Delta m=238,049560-238,043555=0,006005~u
+# Massa och energi: \(E=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+$ E=0,006005\cdot931,5\approx5,59~MeV
+c)
+# Båda energierna i joule
+En kilowattimme är \(3,6\cdot10^6\) J och 1 MeV är \(1,602\cdot10^{-13}\) J.
+$ E=9,0\cdot3,6\cdot10^6=3,24\cdot10^7~J
+$ E_1=5,59\cdot1,602\cdot10^{-13}\approx8,96\cdot10^{-13}~J
+# Antal sönderfall: \(N=\frac{E}{E_1}\)
+$ N=\frac{3,24\cdot10^7}{8,96\cdot10^{-13}}\approx3,62\cdot10^{19}
+
+## 9.111
+? Hur mycket minskar massan? Hur stor är rörelsemängden före sönderfallet?
+?a Hur många protoner och neutroner har en alfapartikel?
+?b Hur mycket minskar massan? Hur många MeV motsvarar 1 u?
+?c Hur stor är den totala rörelsemängden före sönderfallet?
+?d Rörelsemängderna är lika stora. Hur beror rörelseenergin då på massan?
+?e Hur mycket energi får varje fragment? Massorna måste vara i kilogram.
+a)
+# Alfasönderfall: \(A\) minskar med 4 och \(Z\) med 2
+$ A=239-4=235
+$ Z=94-2=92
+Atomnumret 92 är uran.
+b)
+# Massminskning: \(\Delta m=m_{\text{före}}-m_{\text{efter}}\)
+$ m_{\text{efter}}=235,043930+4,002603=239,046533~u
+$ \Delta m=239,052163-239,046533=0,005630~u
+# Massa och energi: \(E=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+$ E=0,005630\cdot931,5\approx5,24~MeV
+c)
+# Rörelsemängden bevaras: \(0=m_1v_1+m_2v_2\)
+Kärnan är i vila från början, så den totala rörelsemängden är noll. Den måste vara noll också efter sönderfallet. Produkterna får därför lika stora rörelsemängder åt motsatta håll.
+= Den sammanlagda rörelsemängden är noll både före och efter sönderfallet.
+d)
+# Rörelseenergi uttryckt i rörelsemängd: \(E_k=\frac{p^2}{2m}\)
+Rörelsemängderna är lika stora, så energin är omvänt proportionell mot massan. Alfapartikeln får därför den andel som svarar mot urankärnans massa.
+$ \frac{235}{235+4}\approx0,983
+e)
+# Energin i joule: \(1\ \mathrm{MeV}=1,602\cdot10^{-13}\ \mathrm J\)
+$ E=5,24\cdot1,602\cdot10^{-13}\approx8,39\cdot10^{-13}~J
+# Fördela energin
+Energin är omvänt proportionell mot massan.
+$ E_\alpha=8,39\cdot10^{-13}\cdot\frac{235}{239}\approx8,25\cdot10^{-13}~J
+$ E_{\mathrm U}=8,39\cdot10^{-13}\cdot\frac{4}{239}\approx1,404\cdot10^{-14}~J
+# Massorna i kilogram: \(1\ \mathrm u=1,6605\cdot10^{-27}\ \mathrm{kg}\)
+$ m_\alpha=4\cdot1,6605\cdot10^{-27}=6,642\cdot10^{-27}~kg
+$ m_{\mathrm U}=235\cdot1,6605\cdot10^{-27}\approx3,902\cdot10^{-25}~kg
+# Rörelseenergi: \(E_k=\frac{mv^2}{2}\), lös ut \(v=\sqrt{\frac{2E_k}{m}}\)
+$ v_\alpha=\sqrt{\frac{2\cdot8,25\cdot10^{-13}}{6,642\cdot10^{-27}}}\approx1,58\cdot10^7~m/s
+$ v_{\mathrm U}=\sqrt{\frac{2\cdot1,404\cdot10^{-14}}{3,902\cdot10^{-25}}}\approx2,68\cdot10^5~m/s
+
+## 9.112
+? Summan av masstalen är lika på båda sidor om pilen. Detsamma gäller atomnumren.
+?a Vilket masstal och atomnummer återstår när alfapartikeln har lämnat kärnan?
+?b Räkna baklänges. Vilket masstal och atomnummer hade kärnan före sönderfallet?
+a)
+# Alfasönderfall: \(A\) minskar med 4 och \(Z\) med 2
+$ A=234-4=230
+$ Z=92-2=90
+Atomnumret 90 är torium.
+b)
+# Lägg ihop talen till höger: \(A\) och \(Z\) bevaras
+$ A=224+4=228
+$ Z=86+2=88
+Atomnumret 88 är radium.
+
+## 9.113
+? Moderkärnan finns före sönderfallet och dotterkärnan efter.
+?a Vilket masstal och atomnummer får dotterkärnan?
+?b Räkna baklänges. Vilket masstal och atomnummer hade moderkärnan?
+a)
+# Alfasönderfall: \(A\) minskar med 4 och \(Z\) med 2
+$ A=211-4=207
+$ Z=85-2=83
+Atomnumret 83 är vismut.
+b)
+# Räkna baklänges: moderkärnans \(A\) är 4 större och \(Z\) är 2 större
+$ A=211+4=215
+$ Z=85+2=87
+Atomnumret 87 är francium.
+
+## 9.114
+? Hur mycket minskar masstalet vid ett alfasönderfall?
+# Varje alfasönderfall minskar \(A\) med 4
+$ \frac{244-212}{4}=8
+
+## 9.115
+? Hur mycket minskar massan? Hur många MeV motsvarar 1 u?
+# Massminskning: \(\Delta m=m_{\text{före}}-m_{\text{efter}}\)
+$ m_{\text{efter}}=237,048173+4,002603=241,050776~u
+$ \Delta m=241,056829-241,050776=0,006053~u
+# Massa och energi: \(E=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+$ E=0,006053\cdot931,5\approx5,64~MeV
+
+## 9.116
+? Hur stor massa motsvarar energin som frigörs? Är massan större före eller efter sönderfallet?
+# Massminskningen ur energin: \(\Delta m=\frac{E}{931,5\ \mathrm{MeV/u}}\)
+$ \Delta m=\frac{7,585}{931,5}\approx0,008143~u
+# Massan före: \(m_{\text{före}}=m_{\text{efter}}+\Delta m\)
+$ m_{\text{efter}}=206,975897+4,002603=210,978500~u
+$ m_{\text{före}}=210,978500+0,008143=210,986643~u
+
+## 9.117
+? Hur stor massa motsvarar energin som frigörs? Vilka atomer finns efter sönderfallet?
+# Massminskningen ur energin: \(\Delta m=\frac{E}{931,5\ \mathrm{MeV/u}}\)
+$ \Delta m=\frac{4,957}{931,5}\approx0,005322~u
+# Massan bevaras inte: \(m_{\mathrm{Np}}=m_{\mathrm{Pa}}+m_{\mathrm{He}}+\Delta m\)
+Lös ut protaktiniumatomens massa.
+$ m_{\mathrm{Pa}}=237,048174-4,002603-0,005322=233,040249~u
+
+## 9.118
+? Vilka atomer finns när alla fyra sönderfallen är klara?
+# Massan efter kedjan
+Då finns en blyatom och fyra heliumatomer.
+$ m_{\text{efter}}=211,991898+4\cdot4,002603=228,002310~u
+# Massminskning: \(\Delta m=m_{\text{före}}-m_{\text{efter}}\)
+$ \Delta m=228,028741-228,002310=0,026431~u
+# Massa och energi: \(E=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+$ E=0,026431\cdot931,5\approx24,6~MeV
+
+## 9.119
+? Kärnan är i vila från början. Vad gäller då för rörelsemängderna efter sönderfallet?
+?a Hur många protoner och neutroner har en alfapartikel?
+?b Radonkärnan får också rörelseenergi. Hur stor är den jämfört med alfapartikelns?
+?c Hur mycket mindre är den totala rörelseenergin i den andra grenen?
+?d Hur stor andel av sönderfallen går genom grenen med gammastrålning?
+a)
+# Alfasönderfall: \(A\) minskar med 4 och \(Z\) med 2
+$ A=226-4=222
+$ Z=88-2=86
+Atomnumret 86 är radon.
+b)
+# Rörelsemängderna är lika stora, så \(\frac{E_{\mathrm{Rn}}}{E_\alpha}=\frac{m_\alpha}{m_{\mathrm{Rn}}}\)
+$ E_{\mathrm{Rn}}=4,785\cdot\frac{4}{222}\approx0,086~MeV
+# Den totala rörelseenergin
+$ E=4,785+0,086=4,871~MeV
+c)
+# Skillnaden mellan alfapartiklarnas energier
+$ 4,785-4,602=0,183~MeV
+# Ta med radonkärnans rörelseenergi: \(E_\gamma=\Delta E_\alpha\left(1+\frac{m_\alpha}{m_{\mathrm{Rn}}}\right)\)
+$ E_\gamma=0,183\cdot\left(1+\frac{4}{222}\right)\approx0,186~MeV
+d)
+# Antalet är andelen gånger alla sönderfall
+Andelen är 5,5 % enligt schemat.
+$ 0,055\cdot5 300\approx292
+= Cirka 292 gammafotoner.
+
+## KG-FY1-ALFA-02
+? Hur många protoner och neutroner förlorar kärnan vid alfasönderfall?
+# Alfasönderfall: \(A\) minskar med 4 och \(Z\) med 2
+$ A=238-4=234
+$ Z=92-2=90
+Atomnumret 90 är torium.
+
+## KG-FY1-ALFA-03
+? Hur mycket minskar massan? Hur många MeV motsvarar 1 u?
+# Massminskning: \(\Delta m=m_{\text{före}}-m_{\text{efter}}\)
+$ m_{\text{efter}}=234,043601+4,002602=238,046203~u
+$ \Delta m=238,050788-238,046203=0,004585~u
+# Massa och energi: \(E=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+$ E=0,004585\cdot931,5\approx4,27~MeV
+
+## 9.246
+? Hur många protoner har en alfapartikel?
+# Alfasönderfall: \(Z\) minskar med 2
+En alfapartikel innehåller två protoner.
+$ Z=84-2=82
+
+## 9.321
+? Summan av atomnumren är lika före och efter reaktionen.
+# Laddningen bevaras: summan av \(Z\) är lika före och efter
+$ 7+2=8+Z
+$ Z=1
+Masstalet blir 1, så X är en proton.
+
+## 9.322
+? Vilket av sönderfallen ändrar masstalet?
+# Bara alfasönderfallen ändrar masstalet: \(A\) minskar med 4 varje gång
+$ n_\alpha=\frac{237-209}{4}=7
+# Atomnumret: alfa minskar \(Z\) med 2 och beta-minus ökar \(Z\) med 1
+Efter sju alfasönderfall skulle atomnumret vara:
+$ 93-7\cdot2=79
+Vismut har atomnumret 83. Skillnaden kommer från beta-minus-sönderfallen.
+$ n_\beta=83-79=4
+
+## 9.514
+? Summan av atomnumren är lika före och efter sönderfallet.
+# Laddningen bevaras: summan av \(Z\) är lika före och efter
+$ 95=93+Z
+$ Z=2
+Masstalet blir \(241-237=4\), så \(X\) är en alfapartikel.
+
+## 9.515
+? Räkna ut vilket masstal och atomnummer \(X\) har.
+# Masstalet bevaras: summan av \(A\) är lika före och efter
+$ 14+1=14+A
+$ A=1
+# Laddningen bevaras: summan av \(Z\) är lika före och efter
+$ 7+0=6+Z
+$ Z=1
+# Vilken partikel är det?
+Masstal 1 och atomnummer 1 är en vätekärna, alltså en proton.
+
+## 9.516
+? Det bildas två likadana partiklar. Vilket masstal och atomnummer får var och en?
+# Masstalet bevaras: summan av \(A\) är lika före och efter
+$ 7+1=2A
+$ A=4
+# Laddningen bevaras: summan av \(Z\) är lika före och efter
+$ 3+1=2Z
+$ Z=2
+# Vilken partikel är det?
+Masstal 4 och atomnummer 2 är en heliumkärna, alltså en alfapartikel.
+
+## 9.518
+? Hur många MeV motsvarar 1 u?
+# Massa och energi: \(E=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+$ E=0,0050\cdot931,5\approx4,7~MeV
+
+## 9.519
+? Vilken enhet måste massan ha i \(E=mc^2\)?
+# Massa och energi: \(E=mc^2\)
+Massan är 0,50 mg, alltså \(5,0\cdot10^{-7}\) kg.
+$ E=5,0\cdot10^{-7}\cdot(3,00\cdot10^8)^2=4,5\cdot10^{10}~J
+Det är 45 GJ, eftersom 1 GJ är \(10^9\) J.
+
+## 9.520
+? Vilka tal använder du när du kontrollerar en reaktionsformel?
+# Masstalet bevaras
+Summan av masstalen är lika före och efter reaktionen.
+# Laddningen bevaras
+Vid beta-minus-sönderfall ökar kärnans laddning med en elementarladdning. Samtidigt sänds en elektron med motsatt laddning ut. Den totala laddningen är alltså densamma.
+
+## 9.521
+? Ta ett sönderfall i taget. Hur ändras atomnumret?
+# Atomnumret: alfa minskar \(Z\) med 2 och beta-minus ökar \(Z\) med 1
+$ Z=90-2+1=89
+Atomnumret 89 är aktinium.
+
+## 9.522
+? Tänk på \({}^{4}_{2}\mathrm{He}\).
+# Alfapartikeln skrivs \({}^{4}_{2}\mathrm{He}\)
+Den har två protoner och två neutroner, precis som kärnan i en heliumatom.
+
+## 9.523
+? Jämför massan före med massan efter.
+# Massminskning: \(\Delta m=m_{\text{före}}-m_{\text{efter}}\)
+$ \Delta m=4,0280-4,0026=0,0254~u

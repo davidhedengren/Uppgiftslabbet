@@ -36,8 +36,8 @@ test('varje delkort har de data delen behöver och inga andra', () => {
 
 test('Uppgiftslabbets text, facit och rättning är oförändrade', () => {
   assert.equal(q.t, '<p>Ett kylskåp har effekten 120 W när kompressorn arbetar. Den arbetar 30 % av tiden. Elpriset är 2,5 kr/kWh.</p>'
-    + '<p>a) Hur mycket elenergi används under ett år?</p><p>b) Vad kostar elen?</p><p>c) Förklara vad som händer med rummets '
-    + 'temperatur om kylskåpsdörren lämnas öppen.</p>');
+    + '<ol type="a"><li>Hur mycket elenergi används under ett år?</li><li>Vad kostar elen?</li><li>Förklara vad som händer med rummets '
+    + 'temperatur om kylskåpsdörren lämnas öppen.</li></ol>');
   assert.deepEqual(q.rättSvar.slice(0, 1), [315.36]);
   assert.equal(del('a').rättSvar, 315.36);
   assert.equal(del('b').rättSvar, 788.5);

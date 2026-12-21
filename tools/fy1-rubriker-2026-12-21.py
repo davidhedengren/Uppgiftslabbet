@@ -8,7 +8,7 @@ Texten står i tools/fy1-rubriker-<område>-2026-12-21.txt, skriven för hand ko
   a)                 del a (kort utan delar saknar raden)
   # rubrik           nytt steg enligt agent/FACITMALL.md
   $ formel           facit-matte. 0,45 blir 0{,}45, 30 000 blir 30\,000 och ~kg·m/s en enhet
-  text               stycke, [F] är facits gamla figur
+  text               stycke, [F] är facits gamla figur, <table… en färdig tabell
   = svar             nytt svar, utan raden behålls det gamla. =d gäller bara delkortet
 
   python -X utf8 tools/fy1-rubriker-2026-12-21.py [område …] [--skriv] [--visa id …]
@@ -86,6 +86,8 @@ def las(fil):
 def rad_html(rad, figurer):
     if rad == '[F]':
         return '<p>' + figurer.pop(0) + '</p>'
+    if rad.startswith('<table'):
+        return rad
     if rad.startswith('$ '):
         return r'<div class="facit-matte">\[' + tex(rad[2:]) + r'\]</div>'
     return '<p>' + text(rad) + '</p>'
@@ -121,8 +123,11 @@ def bygg(q, k):
         delar.append(inne if not m else '<div class="facit-del"><span class="facit-mark">' + m
                      + ')</span><div class="facit-arbete">' + inne + '</div></div>')
         if q.get('spelDelar') and m in delkort:
-            q['spelDelar'][delkort.index(m)]['s'] = ('<div class="facit-v2 facit-stegvis">' + lista(d, figurer)
-                                      + svarsrad(text(d.get('delsvar', svar))) + '</div>')
+            kort = q['spelDelar'][delkort.index(m)]
+            # Ett flervalskorts svar ska vara det rätta alternativet. Därför behålls det om inget nytt står i texten.
+            eget = SVAR.findall(kort['s']) if kort.get('alternativ') and 'delsvar' not in d else []
+            kort['s'] = ('<div class="facit-v2 facit-stegvis">' + lista(d, figurer)
+                         + svarsrad(text(d.get('delsvar', eget[0] if len(eget) == 1 else svar))) + '</div>')
     q['s'] = '<div class="facit-v2 facit-stegvis">' + ''.join(delar) + '</div>'
     for m, t in k['led'].items():
         ny = '<p>' + text(t) + '</p>'

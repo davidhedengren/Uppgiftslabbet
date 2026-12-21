@@ -1,0 +1,178 @@
+## GY25-FY1-STD-01
+? Vilka av partiklarna består av mindre delar?
+# En elementarpartikel består inte av mindre delar
+Elektronen och kvarken har ingen känd inre uppbyggnad. Protonen består av tre kvarkar och är därför sammansatt.
+
+## GY25-FY1-STD-03
+? Vilka laddningar har de tre kvarkarna? Består neutronen av mindre delar?
+# Lägg ihop kvarkarnas laddningar: \(u=+\frac{2}{3}e\) och \(d=-\frac{1}{3}e\)
+$ \frac{2}{3}-\frac{1}{3}-\frac{1}{3}=0
+# En elementarpartikel består inte av mindre delar
+Neutronen består av tre kvarkar. Den är därför sammansatt, även om den är oladdad.
+
+## GY25-FY1-STD-04
+? Vilken av partiklarna består av kvarkar?
+# Leptoner
+Elektronen och elektronneutrinon är leptoner. De är elementarpartiklar.
+# Kvarkar
+Uppkvarken är en kvark och också en elementarpartikel.
+# Sammansatta partiklar
+Protonen består av tre kvarkar.
+
+## GY25-FY1-STD-05
+? Vilken laddning har varje partikel före och efter?
+# Laddningen före
+Neutronen är oladdad, så laddningen är 0.
+# Laddningen efter: \(+e-e+0\)
+Protonen har laddningen \(+e\), elektronen \(-e\) och antineutrinon 0. Summan är 0, precis som före sönderfallet.
+
+## 9.266
+? Leptoner är elementarpartiklar som inte är kvarkar.
+# Materiepartiklarna är kvarkar och leptoner
+Elektronen och neutrinerna är leptoner. Protoner och neutroner består av kvarkar och är därför inga leptoner.
+
+## 9.267
+? Vilken av partiklarna är uppbyggd av mindre partiklar?
+# En elementarpartikel består inte av mindre delar
+Protonen består av två uppkvarkar och en nedkvark. Den är alltså sammansatt.
+
+## 9.268
+? Vad skiljer en partikel från dess antipartikel?
+# En antipartikel har samma massa men motsatt laddning
+Elektronen har laddningen −e och positronen +e.
+
+## 9.269
+? Nukleoner är sammansatta partiklar. Av vad?
+# Nukleoner består av tre kvarkar
+Protonen består av två uppkvarkar och en nedkvark. Neutronen består av en uppkvark och två nedkvarkar.
+
+## 9.329
+? Låt n vara antalet u-kvarkar. Hur många d-kvarkar finns då?
+?a Låt n vara antalet u-kvarkar. Hur många d-kvarkar finns då?
+?b Låt n vara antalet u-kvarkar. Hur många d-kvarkar finns då?
+a)
+# Baryonens laddning: \(n\cdot\frac{2}{3}-(3-n)\cdot\frac{1}{3}=n-1\)
+Med n stycken u-kvarkar finns 3 − n d-kvarkar.
+$ n-1=2
+$ n=3
+b)
+# Baryonens laddning: \(n\cdot\frac{2}{3}-(3-n)\cdot\frac{1}{3}=n-1\)
+Med n stycken u-kvarkar finns 3 − n d-kvarkar.
+$ n-1=-1
+$ n=0
+Alla tre kvarkarna är alltså d-kvarkar.
+
+## 9.444
+? Vilka av delarna är själva uppbyggda av andra partiklar?
+# En elementarpartikel består inte av mindre delar
+Elektronen är en elementarpartikel. Protonen består av kvarkar, kärnan av protoner och neutroner och atomen av kärnan och elektroner.
+
+## 9.445
+? Vilken laddning ska kvarkarna ha tillsammans?
+# Lägg ihop kvarkarnas laddningar: \(u=+\frac{2}{3}e\) och \(d=-\frac{1}{3}e\)
+Neutronen är oladdad. Det stämmer med udd:
+$ \frac{2}{3}-\frac{1}{3}-\frac{1}{3}=0
+Bild A visar uud, som är en proton.
+
+## 9.446
+? Jämför bokstäverna före och efter omvandlingen.
+# Jämför kvarkarna: udd blir uud
+En d-kvark har blivit en u-kvark.
+# Laddningen bevaras: \(0=+e-e+0\)
+Nukleonens laddning ökar från 0 till \(+e\). Elektronen tar med sig \(-e\), och antineutrinon är oladdad.
+
+## 9.447
+? En antipartikel har motsatt laddning mot sin partikel. Vad blir summan här?
+# Antikvarkar har motsatt laddning: \(\bar u=-\frac{2}{3}e\) och \(\bar d=+\frac{1}{3}e\)
+$ -\frac{2}{3}+\frac{1}{3}+\frac{1}{3}=0
+Antineutronen är alltså oladdad, precis som neutronen. Ändå är de olika partiklar, eftersom den ena består av kvarkar och den andra av antikvarkar.
+
+## 9.448
+? Hur många protoner och neutroner finns i kärnan, och hur många kvarkar består var och en av?
+# Antal nukleoner: \(A=Z+N\)
+$ A=3+4=7
+# Tre kvarkar i varje nukleon: \(3A\)
+$ 3\cdot7=21
+Elektronerna är elementarpartiklar och innehåller inga kvarkar.
+
+## 9.449
+? Vilken av de oladdade partiklarna är uppbyggd av kvarkar?
+# En elementarpartikel består inte av mindre delar
+Neutronen är oladdad men består av tre kvarkar. Den är alltså ingen elementarpartikel, och Saga har fel. Fotonen och neutrinon är däremot både oladdade och elementära.
+
+## 9.450
+? Vilken laddning måste X ha?
+# Laddningen bevaras: \(+e=0+q_X+0\)
+Protonen har laddningen \(+e\). Neutronen och neutrinon är oladdade, så X har laddningen \(+e\).
+# Vilken partikel är det?
+Positronen är elektronens antipartikel och har laddningen \(+e\). Omvandlingen är ett beta-plus-sönderfall.
+
+## 9.451
+? Vilken laddning har varje partikel? Antikvarkar har motsatt laddning mot kvarkar.
+# Lägg ihop kvarkarnas laddningar: \(u=+\frac{2}{3}e\) och \(d=-\frac{1}{3}e\)
+Partikeln uud har laddningen \(+e\) och udd har laddningen 0.
+$ \frac{2}{3}+\frac{2}{3}-\frac{1}{3}=1
+$ \frac{2}{3}-\frac{1}{3}-\frac{1}{3}=0
+# Antikvarkar har motsatt laddning: \(\bar u=-\frac{2}{3}e\) och \(\bar d=+\frac{1}{3}e\)
+Den partikel som består av två anti-u och en anti-d har laddningen \(-e\).
+# Jämför paren
+Par C har laddningen \(+e-e=0\). De andra paren har laddningarna \(+2e\) (A), \(+e\) (B) och \(-e\) (D).
+
+## 9.524
+? Vilken laddning har en anti-uppkvark?
+# En antikvark har motsatt laddning: \(\bar u=-\frac{2}{3}e\)
+$ 3\cdot\left(-\frac{2}{3}\right)=-2
+
+## 9.525
+? Hur stor massa har de tre kvarkarna tillsammans?
+# Kvarkarnas sammanlagda massa: \(2m_u+m_d\)
+$ 2\cdot2,2+4,7=9,1~MeV
+Enheten är MeV/c², precis som i uppgiften.
+# Andel: \(\frac{\text{delen}}{\text{det hela}}\)
+$ \frac{9,1}{938}\approx0,0097
+Resten av protonens massa kommer från energin i den starka kraften mellan kvarkarna.
+= Cirka 1,0 %.
+
+## 9.526
+? Hur stor energi får varje foton? Hur beror våglängden på energin?
+# Massa och energi: \(E=mc^2\)
+Två partiklar med samma massa blir två lika fotoner. Varje foton får därför energin från en elektronmassa.
+$ E=9,11\cdot10^{-31}\cdot(3,00\cdot10^8)^2\approx8,20\cdot10^{-14}~J
+# Fotonens energi: \(E=\frac{hc}{\lambda}\), lös ut \(\lambda\)
+$ \lambda=\frac{6,63\cdot10^{-34}\cdot3,00\cdot10^8}{8,20\cdot10^{-14}}\approx2,43\cdot10^{-12}~m
+Det är 2,43 pm, eftersom 1 pm är \(10^{-12}\) m.
+
+## 9.527
+? Hur stor energi måste fotonen minst ha? Ger lägre energi längre eller kortare våglängd?
+# Den minsta energin: \(E=2m_ec^2\)
+Fotonen måste ha energi till både elektronens och positronens massa. Varje massa motsvarar 0,511 MeV.
+$ E=2\cdot0,511=1,022~MeV
+$ E=1,022\cdot1,602\cdot10^{-13}\approx1,637\cdot10^{-13}~J
+# Fotonens energi: \(E=\frac{hc}{\lambda}\), lös ut \(\lambda\)
+Den lägsta energin ger den längsta våglängden.
+$ \lambda=\frac{6,63\cdot10^{-34}\cdot3,00\cdot10^8}{1,637\cdot10^{-13}}\approx1,21\cdot10^{-12}~m
+Det är 1,21 pm, eftersom 1 pm är \(10^{-12}\) m.
+
+## 9.528
+? Lägg ihop laddningarna för varje kombination.
+# Kvarkarnas laddningar: \(u=+\frac{2}{3}e\), \(d=s=-\frac{1}{3}e\)
+Kombinationerna udd, uds och uss har alla en u-kvark och två kvarkar med laddningen \(-\frac{1}{3}e\).
+$ \frac{2}{3}-\frac{1}{3}-\frac{1}{3}=0
+# Den som skiljer sig är uud
+$ \frac{2}{3}+\frac{2}{3}-\frac{1}{3}=1
+
+## 9.529
+? Räkna protonernas och neutronernas kvarkar var för sig.
+# Antal uppkvarkar: \(2Z+N\)
+Varje proton har två uppkvarkar och varje neutron har en.
+$ 2\cdot6+6=18
+# Antal nedkvarkar: \(Z+2N\)
+Varje proton har en nedkvark och varje neutron har två.
+$ 6+2\cdot6=18
+
+## 9.530
+? Vad händer med den starka kraften när kvarkarna dras isär?
+# Kraften mellan kvarkar avtar inte med avståndet
+Ju längre isär kvarkarna dras, desto mer energi krävs.
+# Energin blir nya kvarkar
+Till slut är energin så stor att ett nytt kvark–antikvarkpar bildas. Då får man nya sammansatta partiklar i stället för en fri kvark.

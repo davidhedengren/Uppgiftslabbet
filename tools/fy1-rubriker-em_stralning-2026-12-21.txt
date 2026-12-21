@@ -1,0 +1,271 @@
+## GY25-FY1-EM-01
+? Tänk från lång våglängd till kort våglängd. Frekvensen går åt motsatt håll.
+# Vågekvationen: \(c=f\lambda\), så kort våglängd ger hög frekvens
+Radiovågor har längst våglängd av de fyra. Sedan kommer synligt ljus, ultraviolett strålning och sist gammastrålning med kortast våglängd. Radiovågor har alltså lägst frekvens och gammastrålning högst.
+
+## GY25-FY1-EM-02
+? Vilket samband gäller mellan ljusfarten, frekvensen och våglängden?
+# Vågekvationen: \(c=f\lambda\), lös ut \(\lambda\)
+Frekvensen är 100 MHz, alltså \(1,00\cdot10^8\) Hz.
+$ \lambda=\frac{c}{f}=\frac{3,00\cdot10^8}{1,00\cdot10^8}=3,0~m
+
+## GY25-FY1-EM-03
+? Jämför frekvenserna och använd att Plancks konstant är samma för båda strålslagen.
+# Fotonens energi: \(E=hf\)
+Ultraviolett strålning har mycket högre frekvens än radiovågor. Varje UV-foton har därför mycket större energi.
+# En foton i taget
+En kemisk förändring startar när en enda foton har tillräckligt stor energi. Många radiofotoner ger stor sammanlagd energi, men var och en har för liten energi för att starta förändringen.
+
+## GY25-FY1-EM-04
+? Fråga vad ”starkare” betyder, vilka frekvenser som jämförs och hur exponeringen har mätts.
+# Vad betyder ”starkare”?
+Ordet kan syfta på effekt, intensitet eller energi per foton. Det är olika storheter. Fotonenergin bestäms av frekvensen, medan intensiteten är energi per area och tid.
+# Vad måste man veta för att jämföra?
+Routern och solen sänder ut strålning med olika frekvenser. Man behöver mätvärden av samma storhet, avståndet till källan och hur länge man utsätts för strålningen. Hög signalstyrka nära en router räcker inte för att jämföra med solen.
+
+## GY25-FY1-VET-01
+? Kan det finnas andra orsaker till att antalet upptäckta fall ökar?
+# Ett samband visar inte vad som är orsaken
+Två saker kan öka samtidigt utan att den ena orsakar den andra. Antalet upptäckta cancerfall kan öka för att befolkningen blir äldre eller för att sjukvården hittar fler fall.
+# Vad som krävs
+För att visa en orsak måste man jämföra grupper och pröva andra förklaringar. Det gör inte artikeln.
+
+## 9.304
+? Vilket samband gäller mellan ljusfarten, frekvensen och våglängden?
+# Vågekvationen: \(c=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{c}{f}=\frac{3,00\cdot10^8}{5,0\cdot10^{14}}=6,0\cdot10^{-7}~m
+Det är 600 nm, eftersom 1 nm är \(10^{-9}\) m.
+
+## 9.305
+? Vilket samband gäller mellan ljusfarten, frekvensen och våglängden?
+# Vågekvationen: \(c=f\lambda\), lös ut \(f\)
+$ f=\frac{c}{\lambda}=\frac{3,00\cdot10^8}{3,2}\approx9,4\cdot10^7~Hz
+Det är 94 MHz, eftersom 1 MHz är \(10^6\) Hz.
+
+## 9.307
+? Tänk på hur stora antennerna för radio är.
+# Spektrumet från lång till kort våglängd
+Ordningen är radiovågor, mikrovågor, infraröd strålning, synligt ljus, ultraviolett strålning, röntgenstrålning och gammastrålning.
+
+## 9.308
+? Kort våglängd ger hög frekvens när farten är densamma.
+# Vågekvationen: \(c=f\lambda\), så kortast våglängd ger högst frekvens
+Alla elektromagnetiska vågor har samma fart i vakuum. Gammastrålning har kortast våglängd i spektrumet.
+
+## 9.309
+? Hur stor energi måste en foton ha för att slå loss en elektron?
+# Fotonens energi: \(E=hf\)
+För att jonisera en atom måste en enda foton ha så stor energi att den kan slå loss en elektron. Det har bara strålning med hög frekvens: kortvågig ultraviolett strålning, röntgenstrålning och gammastrålning.
+
+## 9.310
+? Hur beror fotonens energi på frekvensen? Hur många joule är 1 eV?
+# Fotonens energi: \(E=hf\)
+$ E=6,63\cdot10^{-34}\cdot6,0\cdot10^{14}\approx3,98\cdot10^{-19}~J
+# Elektronvolt: \(1\ \mathrm{eV}=1,602\cdot10^{-19}\ \mathrm J\)
+$ E=\frac{3,98\cdot10^{-19}}{1,602\cdot10^{-19}}\approx2,48~eV
+
+## 9.311
+? Hur beror fotonens energi på våglängden? Hur många joule är 1 eV?
+# Fotonens energi: \(E=\frac{hc}{\lambda}\)
+Våglängden är 250 nm, alltså \(250\cdot10^{-9}\) m.
+$ E=\frac{6,63\cdot10^{-34}\cdot3,00\cdot10^8}{250\cdot10^{-9}}\approx7,96\cdot10^{-19}~J
+# Elektronvolt: \(1\ \mathrm{eV}=1,602\cdot10^{-19}\ \mathrm J\)
+$ E=\frac{7,96\cdot10^{-19}}{1,602\cdot10^{-19}}\approx4,97~eV
+
+## 9.312
+? Vad heter konstanten \(c\)?
+# All elektromagnetisk strålning har samma fart i vakuum: \(c\approx3,00\cdot10^8\ \mathrm{m/s}\)
+Det som skiljer strålslagen åt är frekvensen och våglängden.
+
+## 9.313
+? Jämför energin per foton, inte den totala effekten.
+# Fotonens energi: \(E=hf\)
+UV-ljus har mycket högre frekvens än radiovågor. Varje UV-foton har därför så stor energi att den ensam kan starta en kemisk förändring. En radiofoton har alldeles för liten energi för det.
+# Radiovågor kan ändå värma
+Många radiofotoner tillsammans kan höja temperaturen, men ingen enskild foton bryter en kemisk bindning.
+
+## 9.323
+? Hur beror fotonens energi på våglängden? Hur många joule är 1 eV?
+# Fotonens energi: \(E=\frac{hc}{\lambda}\)
+Våglängden är 650 nm, alltså \(650\cdot10^{-9}\) m.
+$ E=\frac{6,63\cdot10^{-34}\cdot3,00\cdot10^8}{650\cdot10^{-9}}\approx3,06\cdot10^{-19}~J
+# Elektronvolt: \(1\ \mathrm{eV}=1,602\cdot10^{-19}\ \mathrm J\)
+$ E=\frac{3,06\cdot10^{-19}}{1,602\cdot10^{-19}}\approx1,91~eV
+
+## 9.324
+? Skriv energin i joule först. Hur beror våglängden på energin?
+# Elektronvolt: \(1\ \mathrm{eV}=1,602\cdot10^{-19}\ \mathrm J\)
+$ E=2,7\cdot1,602\cdot10^{-19}\approx4,325\cdot10^{-19}~J
+# Fotonens energi: \(E=\frac{hc}{\lambda}\), lös ut \(\lambda\)
+$ \lambda=\frac{hc}{E}=\frac{6,63\cdot10^{-34}\cdot3,00\cdot10^8}{4,325\cdot10^{-19}}\approx4,60\cdot10^{-7}~m
+Det är 460 nm.
+
+## 9.325
+? Hur beror fotonens energi på frekvensen? Hur många joule är 1 eV?
+# Fotonens energi: \(E=hf\)
+Frekvensen är 2,45 GHz, alltså \(2,45\cdot10^9\) Hz.
+$ E=6,63\cdot10^{-34}\cdot2,45\cdot10^9\approx1,624\cdot10^{-24}~J
+# Elektronvolt: \(1\ \mathrm{eV}=1,602\cdot10^{-19}\ \mathrm J\)
+$ E=\frac{1,624\cdot10^{-24}}{1,602\cdot10^{-19}}\approx1,01\cdot10^{-5}~eV
+Det är 10,1 µeV, eftersom 1 µeV är \(10^{-6}\) eV.
+
+## 9.327
+? Hur stor energi har en foton? Hur mycket energi sänder lasern ut på en sekund?
+# Fotonens energi: \(E=\frac{hc}{\lambda}\)
+$ E=\frac{6,63\cdot10^{-34}\cdot3,00\cdot10^8}{650\cdot10^{-9}}\approx3,06\cdot10^{-19}~J
+# Antal fotoner per sekund: \(N=\frac{P}{E}\)
+Effekten 5,0 mW betyder att lasern sänder ut \(5,0\cdot10^{-3}\) J varje sekund.
+$ N=\frac{5,0\cdot10^{-3}}{3,06\cdot10^{-19}}\approx1,63\cdot10^{16}
+
+## 9.473
+? Vilken strålning har lite högre frekvens än violett ljus?
+# Spektrumet efter ökande frekvens
+Ordningen är radiovågor, mikrovågor, infraröd strålning, synligt ljus, ultraviolett strålning, röntgenstrålning och gammastrålning.
+
+## 9.475
+? Vilket samband gäller mellan ljusfarten, frekvensen och våglängden?
+# Vågekvationen: \(c=f\lambda\), lös ut \(f\)
+$ f=\frac{c}{\lambda}=\frac{3,00\cdot10^8}{2,0}=1,5\cdot10^8~Hz
+Det är 150 MHz, eftersom 1 MHz är \(10^6\) Hz.
+
+## 9.476
+? Vilket samband gäller mellan ljusfarten, frekvensen och våglängden?
+# Vågekvationen: \(c=f\lambda\), lös ut \(\lambda\)
+Frekvensen är 2,45 GHz, alltså \(2,45\cdot10^9\) Hz.
+$ \lambda=\frac{c}{f}=\frac{3,00\cdot10^8}{2,45\cdot10^9}\approx0,122~m
+Det är 12,2 cm.
+
+## 9.477
+? Hur beror fotonens energi på frekvensen? Hur många joule är 1 eV?
+# Fotonens energi: \(E=hf\)
+$ E=6,63\cdot10^{-34}\cdot1,0\cdot10^{15}=6,63\cdot10^{-19}~J
+# Elektronvolt: \(1\ \mathrm{eV}=1,602\cdot10^{-19}\ \mathrm J\)
+$ E=\frac{6,63\cdot10^{-19}}{1,602\cdot10^{-19}}\approx4,1~eV
+
+## 9.478
+? Hur många joule är 1 eV?
+# Elektronvolt: \(1\ \mathrm{eV}=1,602\cdot10^{-19}\ \mathrm J\)
+$ E=\frac{8,0\cdot10^{-19}}{1,602\cdot10^{-19}}\approx5,0~eV
+
+## 9.479
+? Ju högre frekvens, desto större fotonenergi.
+# Fotonens energi: \(E=hf\)
+Blått ljus har högst frekvens av alternativen. Därför har en foton av blått ljus störst energi.
+
+## 9.481
+? Hur beror fotonens energi på våglängden? Hur många joule är 1 eV?
+# Fotonens energi: \(E=\frac{hc}{\lambda}\)
+Våglängden är 0,10 nm, alltså \(0,10\cdot10^{-9}\) m.
+$ E=\frac{6,63\cdot10^{-34}\cdot3,00\cdot10^8}{0,10\cdot10^{-9}}=1,989\cdot10^{-15}~J
+# Elektronvolt: \(1\ \mathrm{eV}=1,602\cdot10^{-19}\ \mathrm J\)
+$ E=\frac{1,989\cdot10^{-15}}{1,602\cdot10^{-19}}\approx12 400~eV
+Det är 12,4 keV.
+
+## 9.482
+? Hur ändras \(\frac{hc}{\lambda}\) när nämnaren halveras?
+# Fotonens energi: \(E=\frac{hc}{\lambda}\)
+Energin är omvänt proportionell mot våglängden. När våglängden halveras blir energin dubbelt så stor.
+
+## 9.538
+? Hur stor energi har en foton? Hur mycket energi sänder lysdioden ut på en sekund?
+# Fotonens energi: \(E=\frac{hc}{\lambda}\)
+$ E=\frac{6,63\cdot10^{-34}\cdot3,00\cdot10^8}{530\cdot10^{-9}}\approx3,75\cdot10^{-19}~J
+# Antal fotoner per sekund: \(N=\frac{P}{E}\)
+Effekten 0,20 W betyder att lysdioden sänder ut 0,20 J varje sekund.
+$ N=\frac{0,20}{3,75\cdot10^{-19}}\approx5,3\cdot10^{17}
+
+## 9.539
+? Skriv energin i joule först. Hur beror våglängden på energin?
+# Elektronvolt: \(1\ \mathrm{eV}=1,602\cdot10^{-19}\ \mathrm J\)
+$ E=2,5\cdot1,602\cdot10^{-19}=4,005\cdot10^{-19}~J
+# Fotonens energi: \(E=\frac{hc}{\lambda}\), lös ut \(\lambda\)
+$ \lambda=\frac{hc}{E}=\frac{6,63\cdot10^{-34}\cdot3,00\cdot10^8}{4,005\cdot10^{-19}}\approx4,97\cdot10^{-7}~m
+Det är 497 nm, alltså blågrönt ljus.
+
+## 9.540
+? Du behöver inte räkna ut energierna. Hur beror fotonens energi på våglängden?
+# Fotonens energi: \(E=\frac{hc}{\lambda}\)
+Energin är omvänt proportionell mot våglängden. Kvoten mellan energierna är därför kvoten mellan våglängderna, men omvänd.
+$ \frac{E_{\text{röntgen}}}{E_{\text{ljus}}}=\frac{\lambda_{\text{ljus}}}{\lambda_{\text{röntgen}}}
+$ \frac{500}{0,10}=5 000
+
+## 9.541
+? Ger längre våglängd större eller mindre energi? Vilken energi behövs minst?
+# Den minsta energin i joule: \(1\ \mathrm{eV}=1,602\cdot10^{-19}\ \mathrm J\)
+Längre våglängd ger mindre energi. Den längsta våglängden ger alltså precis 4,5 eV.
+$ E=4,5\cdot1,602\cdot10^{-19}=7,209\cdot10^{-19}~J
+# Fotonens energi: \(E=\frac{hc}{\lambda}\), lös ut \(\lambda\)
+$ \lambda=\frac{hc}{E}=\frac{6,63\cdot10^{-34}\cdot3,00\cdot10^8}{7,209\cdot10^{-19}}\approx2,76\cdot10^{-7}~m
+Det är 276 nm, alltså ultraviolett strålning. En foton av synligt ljus kan inte bryta bindningen.
+
+## 9.542
+? Skriv energin i joule först. Hur beror våglängden på energin?
+# Elektronvolt: \(1\ \mathrm{eV}=1,602\cdot10^{-19}\ \mathrm J\)
+$ E=1,33\cdot10^6\cdot1,602\cdot10^{-19}\approx2,131\cdot10^{-13}~J
+# Fotonens energi: \(E=\frac{hc}{\lambda}\), lös ut \(\lambda\)
+$ \lambda=\frac{hc}{E}=\frac{6,63\cdot10^{-34}\cdot3,00\cdot10^8}{2,131\cdot10^{-13}}\approx9,3\cdot10^{-13}~m
+Det är 0,93 pm, eftersom 1 pm är \(10^{-12}\) m.
+
+## 9.543
+? Hur stor energi har alla fotonerna tillsammans?
+# Fotonens energi: \(E=\frac{hc}{\lambda}\)
+$ E=\frac{6,63\cdot10^{-34}\cdot3,00\cdot10^8}{650\cdot10^{-9}}=3,06\cdot10^{-19}~J
+# Den totala energin
+$ E_{\text{tot}}=1,0\cdot10^{18}\cdot3,06\cdot10^{-19}=0,306~J
+# Effekt: \(P=\frac{E}{t}\), lös ut \(t\)
+$ t=\frac{0,306}{1,0\cdot10^{-3}}=306~s
+
+## 9.576
+? Hur stor energi har en enda foton? Hur många fotoner är en mol?
+# Fotonens energi: \(E=\frac{hc}{\lambda}\)
+$ E=\frac{6,63\cdot10^{-34}\cdot3,00\cdot10^8}{500\cdot10^{-9}}\approx3,98\cdot10^{-19}~J
+# En mol är \(6,02\cdot10^{23}\) fotoner
+$ E_{\text{tot}}=6,02\cdot10^{23}\cdot3,98\cdot10^{-19}\approx2,4\cdot10^5~J
+Det är 240 kJ. Så mycket energi behövs för att bryta en mol av många kemiska bindningar. Därför kan ljus driva till exempel fotosyntesen.
+= Cirka 240 kJ.
+
+## 9.577
+? Hur lång är våglängden vid varje frekvens?
+# Vågekvationen: \(c=f\lambda\), lös ut \(\lambda\)
+$ \lambda_1=\frac{3,00\cdot10^8}{90\cdot10^6}\approx3,33~m
+$ \lambda_2=\frac{3,00\cdot10^8}{100\cdot10^6}=3,00~m
+# Skillnaden
+$ 3,33-3,00=0,33~m
+= Cirka 33 cm kortare.
+
+## 9.578
+? Hur stor energi har en foton? Hur många sänds ut varje sekund?
+# Fotonens energi: \(E=\frac{hc}{\lambda}\)
+$ E=\frac{6,63\cdot10^{-34}\cdot3,00\cdot10^8}{470\cdot10^{-9}}\approx4,23\cdot10^{-19}~J
+# Effekten är energin som sänds ut varje sekund: \(P=NE\)
+$ P=4,0\cdot10^{17}\cdot4,23\cdot10^{-19}\approx0,17~W
+= Cirka 0,17 W.
+
+## 9.579
+? Vilken våglängd har fotonen? Jämför med det synliga området, cirka 400–700 nm.
+# Elektronvolt: \(1\ \mathrm{eV}=1,602\cdot10^{-19}\ \mathrm J\)
+$ E=5,0\cdot1,602\cdot10^{-19}=8,01\cdot10^{-19}~J
+# Fotonens energi: \(E=\frac{hc}{\lambda}\), lös ut \(\lambda\)
+$ \lambda=\frac{hc}{E}=\frac{6,63\cdot10^{-34}\cdot3,00\cdot10^8}{8,01\cdot10^{-19}}\approx2,5\cdot10^{-7}~m
+# Jämför med synligt ljus
+Synligt ljus har våglängder från cirka 400 nm till 700 nm. Våglängden 250 nm är kortare än så, alltså ultraviolett strålning.
+
+## 9.580
+? Vilken ände av intervallet ger lägst energi?
+# Fotonens energi: \(E=\frac{hc}{\lambda}\)
+Den längsta våglängden ger den lägsta energin.
+$ E_{700}=\frac{6,63\cdot10^{-34}\cdot3,00\cdot10^8}{700\cdot10^{-9}}\approx2,84\cdot10^{-19}~J
+$ E_{400}=\frac{6,63\cdot10^{-34}\cdot3,00\cdot10^8}{400\cdot10^{-9}}\approx4,97\cdot10^{-19}~J
+# Elektronvolt: \(1\ \mathrm{eV}=1,602\cdot10^{-19}\ \mathrm J\)
+$ E_{700}=\frac{2,84\cdot10^{-19}}{1,602\cdot10^{-19}}\approx1,8~eV
+$ E_{400}=\frac{4,97\cdot10^{-19}}{1,602\cdot10^{-19}}\approx3,1~eV
+= Mellan cirka 1,8 eV och 3,1 eV.
+
+## 9.581
+? Hur beror fotonens energi på frekvensen? Vilken frekvens har ljuset?
+# Ljusets frekvens: \(f=\frac{c}{\lambda}\)
+$ f=\frac{3,00\cdot10^8}{450\cdot10^{-9}}\approx6,67\cdot10^{14}~Hz
+# Fotonens energi: \(E=hf\), så energierna förhåller sig som frekvenserna
+Mobilen sänder med 900 MHz, alltså \(9,00\cdot10^8\) Hz.
+$ \frac{6,67\cdot10^{14}}{9,00\cdot10^8}\approx7,4\cdot10^5
+= Cirka \(7,4\cdot10^5\) gånger större.

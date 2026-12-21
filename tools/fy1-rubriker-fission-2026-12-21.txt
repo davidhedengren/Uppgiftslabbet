@@ -1,0 +1,411 @@
+## 9.9
+? Hur många joule är 1 eV? Hur mycket energi ger en klyvning?
+?a Hur många joule är 1 eV? Hur många elektronvolt är 200 MeV?
+?b Hur mycket energi ger en klyvning? Hur många behövs för 1,0 J?
+?c Hur mycket energi ger en klyvning? Hur många kärnor klyvs?
+a)
+# Elektronvolt: \(1\ \mathrm{eV}=1,602\cdot10^{-19}\ \mathrm J\)
+$ E_1=200\cdot10^6\cdot1,602\cdot10^{-19}=3,204\cdot10^{-11}~J
+b)
+# Antal klyvningar: \(N=\frac{E}{E_1}\)
+$ N=\frac{1,0}{3,204\cdot10^{-11}}\approx3,12\cdot10^{10}
+c)
+# Hela energin: \(E=NE_1\)
+$ E=2,56\cdot10^{21}\cdot3,204\cdot10^{-11}\approx8,2\cdot10^{10}~J
+
+## 9.16
+? Hur mycket energi ger en liter bensin i joule?
+?a Hur mycket energi ger en liter bensin i joule?
+?b Hur många liter drar bilen på en mil?
+?c Jämför massan uran med mängden bensin i de tidigare uppgifterna.
+a)
+# Volymen bensin: \(V=\frac{E}{\text{energi per liter}}\)
+En liter bensin ger 32 MJ, alltså \(32\cdot10^6\) J.
+$ V=\frac{8,20\cdot10^{10}}{32\cdot10^6}\approx2 560~L
+= Cirka 2 560 liter.
+b)
+# Sträckan: \(s=\frac{V}{\text{liter per mil}}\)
+$ s=\frac{2 560}{0,60}\approx4 270~mil
+= Cirka 4 270 mil.
+c)
+# Energi per massa
+Ett enda gram uran-235 ger lika mycket energi som nästan två ton bensin. Därför behövs mycket lite bränsle. I en verklig reaktor går det åt mer uran, eftersom bara en del av bränslet klyvs och en del av energin blir spillvärme.
+
+## 9.24
+? Vad bevaras vid en kärnreaktion?
+?a Summan av masstalen är lika före och efter. Glöm inte neutronerna.
+?b Summan av atomnumren är lika före och efter. Vilket atomnummer har en neutron?
+?c Vad kan en neutron göra när den träffar en urankärna?
+a)
+# Masstalet bevaras: summan av \(A\) är lika före och efter
+$ 235+1=140+A+2\cdot1
+$ A=236-140-2=94
+b)
+# Laddningen bevaras: summan av \(Z\) är lika före och efter
+Neutronerna saknar laddning.
+$ 92=54+Z
+$ Z=92-54=38
+Atomnumret 38 är strontium.
+c)
+# En klyvning kan starta nästa
+Neutronerna som frigörs kan träffa andra urankärnor och klyva dem. Då frigörs nya neutroner, och på så sätt kan klyvningarna fortsätta.
+
+## 9.42
+? Hur stor del av reaktorns värme blir el?
+?a Hur stor del av reaktorns värmeeffekt blir el?
+?b Hur hänger energi, effekt och tid ihop?
+?c Hur mycket energi ger ett gram uran-235?
+a)
+# Verkningsgrad: \(\eta=\frac{P_{\text{nyttig}}}{P_{\text{tillförd}}}\), lös ut \(P_{\text{tillförd}}\)
+$ P=\frac{1 000}{0,33}\approx3 030~MW
+= Cirka 3 030 MW.
+b)
+# Energi: \(E=Pt\)
+$ E=3 030\cdot10^6\cdot3,156\cdot10^7\approx9,56\cdot10^{16}~J
+c)
+# Massan: \(m=\frac{E}{\text{energi per gram}}\)
+$ m=\frac{9,56\cdot10^{16}}{8,2\cdot10^{10}}\approx1,17\cdot10^6~g
+Ett ton är \(10^6\) g, så det är 1,17 ton.
+= Cirka 1,17 ton.
+
+## 9.70
+? Var är kurvan högst, och vad visar höjden?
+?a Läs av vid kurvans högsta punkt.
+?b Hur mycket energi krävs för att ta loss en nukleon ur kärnan?
+?c Åt vilket håll på kurvan flyttas kärnorna vid fusion och vid fission?
+a)
+# Läs av kurvans maximum
+Kurvan är högst för järn och nickel, där \(A\approx56\).
+b)
+# Bindningsenergi per nukleon: \(\frac{E_b}{A}\)
+Värdet är den energi som i genomsnitt krävs för varje nukleon när kärnan delas upp i fria protoner och neutroner. Ett högt värde betyder att nukleonerna är hårt bundna.
+c)
+# Fusion: från vänster mot toppen
+Lätta kärnor slås ihop till en tyngre kärna, som ligger högre upp på kurvan.
+# Fission: från höger mot toppen
+En mycket tung kärna delas i två medelstora, som också ligger högre upp på kurvan.
+# Ökningen i bindningsenergi frigörs
+I båda fallen är nukleonerna hårdare bundna efteråt. Skillnaden i bindningsenergi blir rörelseenergi och strålning.
+
+## 9.99
+? Skriv båda energierna i joule.
+# Energin från en klyvning: \(1\ \mathrm{eV}=1,602\cdot10^{-19}\ \mathrm J\)
+$ E_1=200\cdot10^6\cdot1,602\cdot10^{-19}=3,204\cdot10^{-11}~J
+# Antal klyvningar: \(N=\frac{E}{E_1}\)
+En kilowattimme är \(3,6\cdot10^6\) J.
+$ N=\frac{3,6\cdot10^6}{3,204\cdot10^{-11}}\approx1,12\cdot10^{17}
+
+## 9.199
+? Hur många atomer finns i 0,50 kg uran-235?
+# Antal atomer: \(N=\frac{m}{M}\cdot N_A\)
+$ N=\frac{500}{235}\cdot6,022\cdot10^{23}\approx1,281\cdot10^{24}
+# Energin från en klyvning: \(1\ \mathrm{eV}=1,602\cdot10^{-19}\ \mathrm J\)
+$ E_1=190\cdot10^6\cdot1,602\cdot10^{-19}\approx3,044\cdot10^{-11}~J
+# Hela energin: \(E=NE_1\)
+$ E=1,281\cdot10^{24}\cdot3,044\cdot10^{-11}\approx3,9\cdot10^{13}~J
+
+## 9.102
+? Skriv båda energierna i joule.
+# Energin från en klyvning: \(1\ \mathrm{eV}=1,602\cdot10^{-19}\ \mathrm J\)
+$ E_1=200\cdot10^6\cdot1,602\cdot10^{-19}=3,204\cdot10^{-11}~J
+# Antal klyvningar: \(N=\frac{E}{E_1}\)
+Energin 1,0 GJ är \(1,0\cdot10^9\) J.
+$ N=\frac{1,0\cdot10^9}{3,204\cdot10^{-11}}\approx3,12\cdot10^{19}
+
+## 9.103
+? Hur stor del av värmeeffekten blir el?
+# Verkningsgrad: \(\eta=\frac{P_{\text{nyttig}}}{P_{\text{tillförd}}}\), lös ut \(P_{\text{nyttig}}\)
+$ P=0,34\cdot3 000=1 020~MW
+# Energi: \(E=Pt\)
+Med effekten i megawatt och tiden i timmar får energin enheten megawattimmar.
+$ E=1 020\cdot18=18 360~MWh
+
+## 9.104
+? All energi som frigörs i reaktorn kommer från massan, även den som blir spillvärme.
+# Elenergin i joule: \(1\ \mathrm{MWh}=3,6\cdot10^9\ \mathrm J\)
+$ E_{\text{el}}=900\cdot3,6\cdot10^9=3,24\cdot10^{12}~J
+# Verkningsgrad: \(\eta=\frac{E_{\text{nyttig}}}{E_{\text{tillförd}}}\), lös ut \(E_{\text{tillförd}}\)
+$ E=\frac{3,24\cdot10^{12}}{0,30}=1,08\cdot10^{13}~J
+# Massa och energi: \(E=mc^2\), lös ut \(m\)
+$ m=\frac{1,08\cdot10^{13}}{(3,00\cdot10^8)^2}=1,2\cdot10^{-4}~kg
+Det är 0,12 g, alltså 120 mg.
+
+## 9.200
+? Hur många klyvningar behövs? Hur stor massa har så många atomer?
+# Energin från en klyvning: \(1\ \mathrm{eV}=1,602\cdot10^{-19}\ \mathrm J\)
+$ E_1=195\cdot10^6\cdot1,602\cdot10^{-19}\approx3,124\cdot10^{-11}~J
+# Antal klyvningar: \(N=\frac{E}{E_1}\)
+$ N=\frac{4,80\cdot10^{13}}{3,124\cdot10^{-11}}\approx1,536\cdot10^{24}
+# Massan: \(m=\frac{N}{N_A}\cdot M\)
+$ m=\frac{1,536\cdot10^{24}}{6,022\cdot10^{23}}\cdot235\approx600~g
+
+## 9.201
+? Hur många sekunder är ett dygn?
+# Effekt: \(P=\frac{E}{t}\)
+Ett dygn är \(24\cdot3600=86\,400\) s.
+$ P=\frac{5,75\cdot10^{13}}{86 400}\approx6,66\cdot10^8~W
+Det är 666 MW.
+
+## 9.401
+? Vilka partiklar finns före klyvningen, och vilka finns efter?
+# Massan före
+Uranatomen fångar in en neutron.
+$ m_{\text{före}}=235,0439231+1,008665=236,0525881~u
+# Massan efter
+$ m_{\text{efter}}=140,914411+91,926156+3\cdot1,008665=235,866562~u
+# Massminskning: \(\Delta m=m_{\text{före}}-m_{\text{efter}}\)
+$ \Delta m=236,0525881-235,866562=0,1860261~u
+# Massa och energi: \(E=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+$ E=0,1860261\cdot931,5\approx173~MeV
+
+## 9.402
+? Summan av masstalen är lika före och efter. Hur många neutroner blir det?
+# Masstalet bevaras: summan av \(A\) är lika före och efter
+$ 235+1=133+98+x
+$ x=5
+# Massan före
+$ m_{\text{före}}=235,0439231+1,008665=236,0525881~u
+# Massan efter
+$ m_{\text{efter}}=132,91525+97,910328+5\cdot1,008665=235,868903~u
+# Massminskning: \(\Delta m=m_{\text{före}}-m_{\text{efter}}\)
+$ \Delta m=236,0525881-235,868903=0,1836851~u
+# Massa och energi: \(E=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+$ E=0,1836851\cdot931,5\approx171~MeV
+
+## 9.403
+? Hur stor massa motsvarar energin som frigörs? Vilka partiklar finns efter klyvningen?
+# Massminskningen ur energin: \(\Delta m=\frac{E}{931,5\ \mathrm{MeV/u}}\)
+$ \Delta m=\frac{225,0}{931,5}\approx0,2415~u
+# Massan före
+$ m_{\text{före}}=235,0439231+1,008665\approx236,0526~u
+# Massan efter: \(m_{\text{efter}}=m_{\text{före}}-\Delta m\)
+$ m_{\text{efter}}=236,0526-0,2415=235,8111~u
+# Dra bort de tre neutronerna
+$ 235,8111-3\cdot1,008665\approx232,79~u
+
+## 9.404
+? Hur stor del av energin har neutronen kvar efter en kollision?
+# Exponentiell minskning: \(E=E_0\cdot0,65^n\)
+Neutronen förlorar 35 % av energin vid varje kollision. Då är 65 % kvar.
+$ 0,040=1,5\cdot10^6\cdot0,65^n
+$ 0,65^n=\frac{0,040}{1,5\cdot10^6}\approx2,667\cdot10^{-8}
+# Logaritmera båda leden: \(n\ln0,65=\ln\left(2,667\cdot10^{-8}\right)\)
+$ n=\frac{\ln(2,667\cdot10^{-8})}{\ln0,65}\approx40,5
+# Antalet kollisioner är ett heltal
+Efter 40 kollisioner är energin fortfarande större än 0,040 eV. Det behövs alltså 41.
+
+## 9.405
+? Hur många generationer hinner det bli på 1,0 s?
+# Antal generationer
+En generation tar 1,0 ms, alltså 0,0010 s.
+$ n=\frac{1,0}{0,0010}=1 000
+# Exponentiell ökning: \(1,0004^n\)
+Antalet klyvningar per sekund multipliceras med 1,0004 för varje generation.
+$ 1,0004^{1000}\approx1,49
+
+## 9.406
+? Hur stor massa har marken? Hur stor del av den är uran?
+?a Hur stor volym undersöks? Hur stor massa har en kubikmeter mark?
+?b Hur mycket uran-235 finns under en markyta?
+a)
+# Massan av marken: \(m=\rho V\)
+Densiteten 4,00 g/cm³ är 4 000 kg/m³.
+$ V=100\cdot100\cdot1,0=10 000~m^3
+$ m=4 000\cdot10 000=4,0\cdot10^7~kg
+# En miljondel är uran: \(\frac{m}{10^6}\)
+$ \frac{4,0\cdot10^7}{10^6}=40~kg
+b)
+# Uran-235 under varje yta: delen = andelen · det hela
+$ 0,0070\cdot40=0,28~kg
+# Antal ytor
+$ \frac{1,0}{0,28}\approx3,6
+Tre ytor räcker inte. Det behövs fyra.
+
+## 9.407
+? Hur stor massa har en uranatom i kilogram?
+?a Hur stor massa har en uranatom i kilogram?
+?b Hur många joule ger en klyvning?
+?c Hur stor andel av det naturliga uranet är uran-235?
+a)
+# Massan av en atom: \(1\ \mathrm u=1,6605\cdot10^{-27}\ \mathrm{kg}\)
+$ m_{\text{atom}}=235,0439231\cdot1,6605\cdot10^{-27}\approx3,903\cdot10^{-25}~kg
+# Antal atomer: \(N=\frac{m}{m_{\text{atom}}}\)
+$ N=\frac{1,0\cdot10^{-3}}{3,903\cdot10^{-25}}\approx2,56\cdot10^{21}
+b)
+# Energin från en klyvning: \(1\ \mathrm{eV}=1,602\cdot10^{-19}\ \mathrm J\)
+$ E_1=200\cdot10^6\cdot1,602\cdot10^{-19}=3,204\cdot10^{-11}~J
+# Hela energin: \(E=NE_1\)
+$ E=2,562\cdot10^{21}\cdot3,204\cdot10^{-11}\approx8,21\cdot10^{10}~J
+c)
+# Det hela är delen delat med andelen
+Av naturligt uran är 0,70 % uran-235.
+$ m=\frac{1,0\cdot10^{-3}}{0,0070}\approx0,143~kg
+
+## 9.408
+? Effekten är energin som frigörs varje sekund. Hur mycket ger en klyvning?
+?a Effekten är energin som frigörs varje sekund. Hur mycket ger en klyvning?
+?b Hur stor massa har en uranatom i kilogram?
+?c Hur många sekunder är ett år?
+?d Hur stor andel av det naturliga uranet är uran-235?
+a)
+# Energin från en klyvning: \(1\ \mathrm{eV}=1,602\cdot10^{-19}\ \mathrm J\)
+$ E_1=200\cdot10^6\cdot1,602\cdot10^{-19}=3,204\cdot10^{-11}~J
+# Antal klyvningar per sekund: \(N=\frac{P}{E_1}\)
+$ N=\frac{240\cdot10^6}{3,204\cdot10^{-11}}\approx7,49\cdot10^{18}
+b)
+# Massan av en atom: \(1\ \mathrm u=1,6605\cdot10^{-27}\ \mathrm{kg}\)
+$ m_{\text{atom}}=235,04\cdot1,6605\cdot10^{-27}\approx3,903\cdot10^{-25}~kg
+# Massan per sekund: \(m=N\cdot m_{\text{atom}}\)
+$ m=7,49\cdot10^{18}\cdot3,903\cdot10^{-25}\approx2,92\cdot10^{-6}~kg
+c)
+# Massan på ett år
+Varje sekund klyvs 2,924 mg, alltså \(2,924\cdot10^{-6}\) kg.
+$ m=2,924\cdot10^{-6}\cdot3,156\cdot10^7\approx92,3~kg
+d)
+# Det hela är delen delat med andelen
+$ m=\frac{92,3}{0,0070}\approx13 200~kg
+
+## 9.409
+? Hur många klyvningar behövs för energin?
+?a Hur många klyvningar behövs? Hur stor massa har en uranatom?
+?b Vilket samband gäller mellan massa och energi?
+a)
+# Energin från en klyvning: \(1\ \mathrm{eV}=1,602\cdot10^{-19}\ \mathrm J\)
+$ E_1=200\cdot10^6\cdot1,602\cdot10^{-19}=3,204\cdot10^{-11}~J
+# Antal klyvningar: \(N=\frac{E}{E_1}\)
+$ N=\frac{1,0\cdot10^{14}}{3,204\cdot10^{-11}}\approx3,121\cdot10^{24}
+# Massan av en atom: \(1\ \mathrm u=1,6605\cdot10^{-27}\ \mathrm{kg}\)
+$ m_{\text{atom}}=235,04\cdot1,6605\cdot10^{-27}\approx3,903\cdot10^{-25}~kg
+# Hela massan: \(m=N\cdot m_{\text{atom}}\)
+$ m=3,121\cdot10^{24}\cdot3,903\cdot10^{-25}\approx1,22~kg
+b)
+# Massa och energi: \(E=\Delta m\,c^2\), lös ut \(\Delta m\)
+$ \Delta m=\frac{1,0\cdot10^{14}}{(3,00\cdot10^8)^2}\approx1,11\cdot10^{-3}~kg
+
+## 9.410
+? Skilj mellan elenergin och all energi som frigörs i reaktorn.
+?a Hur mycket elenergi blir det på ett år? Skriv båda energierna i samma enhet.
+?b Hur stor är reaktorns hela effekt?
+?c Hur många klyvningar behövs? Hur stor massa har en uranatom?
+?d Hur stor andel av bränslet är uran-235?
+a)
+# Elenergin på ett år: \(E=Pt\)
+$ E_{\text{el}}=1 400\cdot10^6\cdot3,156\cdot10^7\approx4,418\cdot10^{16}~J
+# En villas årsbehov: \(1\ \mathrm{kWh}=3,6\cdot10^6\ \mathrm J\)
+$ E_{\text{villa}}=5 000\cdot3,6\cdot10^6=1,8\cdot10^{10}~J
+# Antal villor
+$ \frac{4,418\cdot10^{16}}{1,8\cdot10^{10}}\approx2,45\cdot10^6
+= Cirka 2,45 miljoner villor.
+b)
+# Reaktorns hela effekt
+Effekten till omgivningen är dubbelt så stor som eleffekten.
+$ P=1 400+2\cdot1 400=4 200~MW
+# Energi: \(E=Pt\)
+$ E=4 200\cdot10^6\cdot3,156\cdot10^7\approx1,33\cdot10^{17}~J
+c)
+# Energin från en klyvning: \(1\ \mathrm{eV}=1,602\cdot10^{-19}\ \mathrm J\)
+$ E_1=200\cdot10^6\cdot1,602\cdot10^{-19}=3,204\cdot10^{-11}~J
+# Antal klyvningar: \(N=\frac{E}{E_1}\)
+$ N=\frac{1,3255\cdot10^{17}}{3,204\cdot10^{-11}}\approx4,137\cdot10^{27}
+# Massan av en atom: \(1\ \mathrm u=1,6605\cdot10^{-27}\ \mathrm{kg}\)
+$ m_{\text{atom}}=235,04\cdot1,6605\cdot10^{-27}\approx3,903\cdot10^{-25}~kg
+# Hela massan: \(m=N\cdot m_{\text{atom}}\)
+$ m=4,137\cdot10^{27}\cdot3,903\cdot10^{-25}\approx1 610~kg
+d)
+# Det hela är delen delat med andelen
+Av bränslet är 3,0 % uran-235. Räkna med det mer exakta värdet 1 615 kg.
+$ m=\frac{1 615}{0,030}\approx53 800~kg
+
+## 9.411
+? Hur stor andel av uranet är uran-235? Hur många atomer blir det?
+?a Hur många kilogram är ett ton? Hur stor andel är uran-235?
+?b Hur många atomer finns i reserven? Hur mycket energi ger en klyvning?
+?c Effekten är energi per sekund. Hur många sekunder räcker energin?
+a)
+# Delen är andelen gånger det hela
+Reserven är \(4,4\cdot10^6\) ton, alltså \(4,4\cdot10^9\) kg.
+$ m=0,00700\cdot4,4\cdot10^9=3,08\cdot10^7~kg
+b)
+# Massan av en atom: \(1\ \mathrm u=1,6605\cdot10^{-27}\ \mathrm{kg}\)
+$ m_{\text{atom}}=235,04\cdot1,6605\cdot10^{-27}\approx3,903\cdot10^{-25}~kg
+# Antal atomer: \(N=\frac{m}{m_{\text{atom}}}\)
+$ N=\frac{3,08\cdot10^7}{3,903\cdot10^{-25}}\approx7,891\cdot10^{31}
+# Energin från en klyvning: \(1\ \mathrm{eV}=1,602\cdot10^{-19}\ \mathrm J\)
+$ E_1=200\cdot10^6\cdot1,602\cdot10^{-19}=3,204\cdot10^{-11}~J
+# Hela energin: \(E=NE_1\)
+$ E=7,891\cdot10^{31}\cdot3,204\cdot10^{-11}\approx2,53\cdot10^{21}~J
+c)
+# Effekt: \(P=\frac{E}{t}\), lös ut \(t\)
+$ t=\frac{2,53\cdot10^{21}}{1,5\cdot10^{13}}\approx1,687\cdot10^8~s
+# Från sekunder till år
+$ t=\frac{1,687\cdot10^8}{3,156\cdot10^7}\approx5,34~år
+= Cirka 5,34 år.
+
+## 9.412
+? Hur mycket energi tar varje kilogram vatten upp?
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+$ \Delta T=287-216=71~°C
+Ett kilogram vatten tar upp:
+$ E_1=4 190\cdot71=297 490~J
+# Massan per sekund: \(\frac{P}{E_1}\)
+Vattnet ska ta upp 5 600 MJ varje sekund.
+$ \frac{5 600\cdot10^6}{297 490}\approx18 800
+
+## 9.413
+? Hur många gånger större ska effekten bli? Hur många generationer krävs?
+# Exponentiell ökning: \(P=P_0\cdot1,01^n\)
+$ 1,01^n=\frac{3 300\cdot10^6}{25\cdot10^3}=132 000
+# Logaritmera båda leden: \(n\ln1,01=\ln132\,000\)
+$ n=\frac{\ln132000}{\ln1,01}\approx1 185
+# Tiden: \(t=n\cdot12\ \mathrm{ns}\)
+$ t=1 185\cdot12\cdot10^{-9}\approx1,42\cdot10^{-5}~s
+
+## 9.452
+? Vilken partikel startar klyvningen och kommer sedan ut igen från varje klyvning?
+# Klyvningen startar med en neutron
+Kärnan fångar in en långsam neutron och blir instabil. Den delas i två mindre kärnor, och några nya neutroner frigörs.
+
+## 9.454
+? Vilket atomnummer har en neutron? Summan av atomnumren är lika före och efter.
+# Laddningen bevaras: summan av \(Z\) är lika före och efter
+Neutronerna saknar laddning och har atomnumret 0.
+$ 92=56+Z
+$ Z=36
+Atomnumret 36 är krypton.
+
+## 9.455
+? Vad kommer ut ur en klyvning som kan starta nästa?
+# Varje klyvning ger två eller tre nya neutroner
+Neutronerna kan träffa andra urankärnor och klyva dem. Då kommer nya neutroner, och klyvningarna kan fortsätta.
+
+## 9.456
+? Vilka neutroner fångas lättast in av uran-235, snabba eller långsamma?
+# Långsamma neutroner fångas lättare in
+Neutronerna från en klyvning är mycket snabba. När de krockar med moderatorns atomkärnor förlorar de fart. Då kan de lättare klyva nya urankärnor.
+
+## 9.457
+? Styrstavarna fångar neutroner. Vad betyder det för antalet klyvningar?
+# Styrstavarna fångar neutroner
+De innehåller till exempel bor. När stavarna sänks ner finns det färre neutroner som kan klyva uran.
+
+## 9.458
+? Hur mycket energi ger en klyvning? Hur många MeV är 1 GeV?
+# Hela energin: \(E=NE_1\)
+$ E=1 000\cdot200=200 000~MeV
+Det är 200 GeV, eftersom 1 GeV är 1 000 MeV.
+
+## 9.459
+? Hur många joule är 1 eV?
+# Elektronvolt: \(1\ \mathrm{eV}=1,602\cdot10^{-19}\ \mathrm J\)
+$ E=180\cdot10^6\cdot1,602\cdot10^{-19}\approx2,88\cdot10^{-11}~J
+Det är 28,8 pJ, eftersom 1 pJ är \(10^{-12}\) J.
+
+## 9.460
+? Hur stor andel av värmeeffekten blir el?
+# Verkningsgrad: \(\eta=\frac{P_{\text{nyttig}}}{P_{\text{tillförd}}}\), lös ut \(P_{\text{nyttig}}\)
+$ P=0,33\cdot3 000=990~MW
+
+## 9.461
+? Hur många MeV motsvarar 1 u?
+# Massa och energi: \(E=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+$ E=0,20\cdot931,5=186,3~MeV

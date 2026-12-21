@@ -38,6 +38,14 @@ rubrik som säger vad som görs, med formeln i rubriken. Facit skrivs om för ha
 | Radioaktivt sönderfall (`sonderfall`) | 41 | 2026-12-21 |
 | Nuklider och bindningsenergi (`nuklider`) | 58 | 2026-12-21 |
 | Stråldoser (`straldoser`) | 39 | 2026-12-21 |
+| Kärnreaktioner (`karnreaktioner`) | 49 | 2026-12-21 |
+| Elektromagnetisk strålning (`em_stralning`) | 38 | 2026-12-21 |
+| De fyra krafterna (`fyra_krafterna`) | 25 | 2026-12-21 |
+| Fission (`fission`) | 34 | 2026-12-21 |
+| Fusion (`fusion`) | 34 | 2026-12-21 |
+| Medicinska metoder (`medicinska_metoder`) | 38 | 2026-12-21 |
+| Standardmodellen (`standardmodellen`) | 24 | 2026-12-21 |
+| Strålning och materia (`stralning_materia`) | 28 | 2026-12-21 |
 
 ## Rättningar på vägen
 
@@ -87,3 +95,10 @@ rubrik som säger vad som görs, med formeln i rubriken. Facit skrivs om för ha
 - Delkort som gav ett avrundat värde från en tidigare del har nu en siffra till (9.5 c, 9.19 b, 9.345 d, 9.360 b och c, 9.386 b
   och 9.395 b). Då leder delkortet till samma svar som huvudkortet.
 - Kontrollen av svarsraderna (`tools/svarstal-2026-12-21.test.js`) omfattar nu även kapitel 9.
+- Kapitel 9, del 2: nu har alla facit i Fy1 rubriker. Ledtråden ”Bevara summan av masstalen …” stod på 40 delar och är utbytt
+  mot en fråga om just den reaktionen.
+- Tio delkort räknar vidare med en siffra till, så att de ger samma svar som huvudkortet (9.9, 9.46, 9.69, 9.407, 9.408, 9.410,
+  9.411 och 9.418). 9.10 a frågar åter efter kärnan som bildas, eftersom alternativen är kärnor.
+- 9.101 svarar 0,1035 TJ. 9.42, 9.410 och liknande har alla mellanled uträknade.
+- Skriptet behåller svaret på delkort med alternativ, så att det är samma som det rätta alternativet. En rad som börjar med
+  `<table` skrivs ut som den står (9.51).

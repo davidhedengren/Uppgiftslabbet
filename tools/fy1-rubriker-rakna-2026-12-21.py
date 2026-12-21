@@ -1,8 +1,8 @@
-r"""Räknar efter likheterna i formelraderna i tools/fy1-rubriker-*-2026-12-21.txt.
+r"""Räknar efter likheterna i formelraderna i tools/fy1-rubriker-*-2026-12-21.txt, eller ma3-rubriker-* med ma3 först.
 
 Varje led som bara innehåller tal räknas ut och jämförs med ledet före. Avvikelser över 2,1 % skrivs ut.
 
-  python -X utf8 tools/fy1-rubriker-rakna-2026-12-21.py [område …]
+  python -X utf8 tools/fy1-rubriker-rakna-2026-12-21.py [ma3] [område …]
 """
 import glob
 import math
@@ -16,6 +16,7 @@ def tal(t):
     t = re.sub(r'~\S+', '', t)
     t = re.sub(r'(?<=\d),(?=\d)', '.', t)
     t = re.sub(r'(?<=\d) (?=\d{3}(?!\d))', '', t)
+    t = t.split(r'\gt')[0].split(r'\lt')[0]
     t = t.replace(r'\left', '').replace(r'\right', '').replace(r'\cdot', '*').replace(r'\,', '').replace(r'\pi', 'pi').replace(r'\dfrac', r'\frac')
     t = re.sub(r'\\(sin|cos|tan)\s*(\d+)\^\\circ', lambda m: f'{m.group(1)}(radians({m.group(2)}))', t)
     t = re.sub(r'\\ln\s*([\d.]+)', r'log(\1)', t)
@@ -34,8 +35,9 @@ def tal(t):
 
 def main():
     fel = antal = 0
-    for fil in [os.path.join(HÄR, f'fy1-rubriker-{o}-2026-12-21.txt') for o in sys.argv[1:]] or sorted(
-            glob.glob(os.path.join(HÄR, 'fy1-rubriker-*-2026-12-21.txt'))):
+    kurs, omr = ('ma3', sys.argv[2:]) if sys.argv[1:2] == ['ma3'] else ('fy1', sys.argv[1:])
+    for fil in [os.path.join(HÄR, f'{kurs}-rubriker-{o}-2026-12-21.txt') for o in omr] or sorted(
+            glob.glob(os.path.join(HÄR, f'{kurs}-rubriker-*-2026-12-21.txt'))):
         uid = ''
         for rad in open(fil, encoding='utf-8'):
             if rad.startswith('## '):

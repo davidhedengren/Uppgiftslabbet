@@ -13,9 +13,9 @@ test('Kvarkladdning och motsatta laddningar räknas oberoende',()=>{
 test('Begreppsval och förklaringar följer den markerade bilden',()=>{
  const answers={'9.444':'A','9.445':'Bild B','9.446':'En d-kvark omvandlas till en u-kvark.','9.447':'Den är oladdad och består av antikvarkar.','9.449':'Neutronen','9.450':'En positron','9.451':'Par C'},positions=[];
  for(const[id,answer]of Object.entries(answers)){const p=q(id);assert.equal(p.alternativ.filter(a=>a.ratt).length,1,id);assert.equal(p.alternativ.find(a=>a.ratt).txt,answer);assert.ok(p.alternativ.every(a=>a.kommentar));positions.push(p.alternativ.findIndex(a=>a.ratt));}assert.equal(new Set(positions).size,4);
- assert.match(q('9.450').t,/proton i en atomkärna/);assert.match(q('9.446').s,/elektronen har laddningen −e/);
+ assert.match(q('9.450').t,/proton i en atomkärna/);assert.match(q('9.446').s,/Elektronen tar med sig \\\(-e\\\)/);
 });
 test('Kvarkladdningar finns i facit men inte som formelsamlingsledningar i frågorna',()=>{
- for(const id of ['GY25-FY1-STD-02','9.261','9.262','9.263','9.264','9.265','9.329']){const p=q(id);for(const text of [p.t,p.spelIntro||'',...(p.spelDelar||[]).map(d=>d.t)])assert.doesNotMatch(text,/laddningen [+-]?[−+]?2\/3|laddningen [−-]1\/3|\\frac\{?2\}?\{?3/);assert.match(p.s,/(2\/3|\\frac23)/);}
+ for(const id of ['GY25-FY1-STD-02','9.261','9.262','9.263','9.264','9.265','9.329']){const p=q(id);for(const text of [p.t,p.spelIntro||'',...(p.spelDelar||[]).map(d=>d.t)])assert.doesNotMatch(text,/laddningen [+-]?[−+]?2\/3|laddningen [−-]1\/3|\\frac\{?2\}?\{?3/);assert.match(p.s,/(2\/3|\\frac23|\\frac\{2\}\{3\})/);}
  for(const p of q('9.329').spelDelar){assert.match(p.t,/tre kvarkar av typerna u och d/);assert.match(p.t,/laddningen/);assert.doesNotMatch(p.t,/heltal/);assert.doesNotMatch(p.t,/föregående|svaret ovan/);}
 });

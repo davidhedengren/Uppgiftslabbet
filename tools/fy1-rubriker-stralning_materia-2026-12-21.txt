@@ -1,0 +1,229 @@
+## 9.2
+? Hur många halveringstjocklekar är blyet?
+?a Hur många gånger ryms 1,2 cm i 3,6 cm?
+?b Hur många gånger ryms 1,2 cm i 6,0 cm?
+?c Vad blir hälften av ett positivt tal?
+a)
+# Antal halveringstjocklekar: \(n=\frac{d}{d_{1/2}}\)
+$ n=\frac{3,6}{1,2}=3
+# Andelen som passerar: \(\left(\frac{1}{2}\right)^n\)
+$ \left(\frac{1}{2}\right)^3=0,125
+b)
+# Antal halveringstjocklekar: \(n=\frac{d}{d_{1/2}}\)
+$ n=\frac{6,0}{1,2}=5
+# Andelen som passerar: \(\left(\frac{1}{2}\right)^n\)
+$ \left(\frac{1}{2}\right)^5=0,03125
+c)
+# Hälften av något är aldrig noll
+Varje nytt skikt släpper igenom hälften av det som kommer in. Andelen blir därför mindre och mindre, men aldrig exakt noll.
+# Modell och verklighet
+Modellen beskriver ett genomsnitt för väldigt många fotoner. I verkligheten kan en svag strålning stoppas helt.
+
+## 9.7
+? Vilket strålslag har kortast räckvidd, och vilket har längst?
+?a Vilket strålslag har kortast räckvidd?
+?b Vilket strålslag är svårast att stoppa?
+?c Var avges alfapartikelns energi när källan finns inne i kroppen?
+a)
+# Alfastrålning har kortast räckvidd
+Alfapartiklarna är stora och har laddningen \(+2e\). De krockar med många atomer och stoppas redan av ett papper.
+b)
+# Gammastrålning är svårast att stoppa
+Gammafotonerna är oladdade och växelverkar sällan med materia. Tjockt bly dämpar strålningen kraftigt, men en del kan ändå passera.
+c)
+# Utanför kroppen: huden skyddar
+Alfapartiklarna stoppas av hudens yttersta, döda lager.
+# Inne i kroppen: all energi på en kort sträcka
+Där finns inget skydd. Alfapartiklarna avger all sin energi i de levande cellerna närmast källan, och skadan blir stor där.
+
+## 9.13
+? Hur många halveringstjocklekar är blyet?
+?a Hur många gånger ryms 1,2 cm i 2,4 cm?
+?b Hur många gånger ryms 1,2 cm i 6 cm?
+?c Skriv andelen som en potens av en halv. Hur löser du ut exponenten?
+a)
+# Antal halveringstjocklekar: \(n=\frac{d}{d_{1/2}}\)
+$ n=\frac{2,4}{1,2}=2
+# Andelen som passerar: \(\left(\frac{1}{2}\right)^n\)
+$ \left(\frac{1}{2}\right)^2=0,25
+b)
+# Antal halveringstjocklekar: \(n=\frac{d}{d_{1/2}}\)
+$ n=\frac{6}{1,2}=5
+# Andelen som passerar: \(\left(\frac{1}{2}\right)^n\)
+$ \left(\frac{1}{2}\right)^5=0,03125
+c)
+# Andelen som passerar: \(0,010=\left(\frac{1}{2}\right)^n\)
+Logaritmera båda leden för att lösa ut n.
+$ n=\frac{\ln0,010}{\ln0,5}\approx6,64
+# Tjockleken: \(d=n\cdot d_{1/2}\)
+$ d=6,64\cdot1,2\approx8,0~cm
+= Cirka 8,0 cm.
+
+## 9.93
+? Hur många gånger ska dosen halveras?
+# Antal halveringar: \(\left(\frac{1}{2}\right)^n=\frac{20}{640}\)
+Dosen per timme ska minska till en trettioandradel.
+$ \frac{20}{640}=\left(\frac{1}{2}\right)^5
+# Tjockleken: \(d=n\cdot d_{1/2}\)
+$ d=5\cdot1,2=6,0~cm
+
+## 9.184
+? Hur många halveringar ger 3,125 %?
+# Antal halveringar: \(\left(\frac{1}{2}\right)^n=0,03125\)
+Halvera steg för steg: 100 %, 50 %, 25 %, 12,5 %, 6,25 %, 3,125 %. Det är fem halveringar.
+# Tjockleken: \(d=n\cdot d_{1/2}\)
+$ d=5\cdot0,60=3,0~cm
+
+## 9.190
+? Hur många halveringar ger 3,125 %?
+# Antal halveringar: \(\left(\frac{1}{2}\right)^n=0,03125\)
+Halvera steg för steg: 100 %, 50 %, 25 %, 12,5 %, 6,25 %, 3,125 %. Det är fem halveringar.
+# Varje platta är en halveringstjocklek
+Plattorna är 0,80 cm tjocka, precis som halveringstjockleken. Det behövs alltså en platta för varje halvering.
+
+## 9.193
+? Hur många halveringar ger 3,125 %?
+# Antal halveringar: \(\left(\frac{1}{2}\right)^n=0,03125\)
+Halvera steg för steg: 100 %, 50 %, 25 %, 12,5 %, 6,25 %, 3,125 %. Det är fem halveringar.
+# Halveringstjockleken: \(d_{1/2}=\frac{d}{n}\)
+$ d_{1/2}=\frac{3,5}{5}=0,70~cm
+
+## GY25-FY1-VET-02
+? Hur många pulser per sekund mätte varje grupp?
+# Pulser per sekund: \(\frac{\text{antal pulser}}{\text{tid}}\)
+Grupperna mätte olika länge. Tio minuter är 600 sekunder.
+$ \frac{3}{10}=0,30
+$ \frac{180}{600}=0,30
+# Vad mätningen säger
+Strålningen är lika stark på båda platserna. Grupp A:s mätning är osäkrare, eftersom den var kort och gav få pulser. För att bedöma hur farlig strålningen är måste man också veta strålslaget, energin och dosen.
+
+## 9.260
+? Vad händer med en atom om en elektron slås loss?
+# Joniserande strålning kan göra atomer till joner
+Strålningen har så hög energi att den kan slå loss elektroner från atomer eller molekyler.
+
+## 9.281
+? Vad är en jon?
+# Joniserande strålning kan göra atomer till joner
+Strålningen har så hög energi att den slår loss elektroner. Då kan kemiska bindningar brytas, till exempel i cellernas DNA.
+
+## 9.282
+? Gammastrålning har stor genomträngningsförmåga. Vilket material är tätast?
+# Täta material med tunga atomer stoppar mest
+Bly har hög densitet, och atomerna har många elektroner som gammafotonerna kan växelverka med.
+
+## 9.283
+? Jämför vilka celler strålningen når utanför och inne i kroppen.
+# Utanför kroppen: huden skyddar
+Alfapartiklarna stoppas av hudens yttersta, döda lager.
+# Inne i kroppen: all energi på en kort sträcka
+Där når alfapartiklarna levande celler direkt. All energi avges i ett litet område, och skadan blir stor där.
+
+## 9.285
+? Hur många gånger har antalet pulser halverats?
+# Antal halveringar: \(\left(\frac{1}{2}\right)^n=\frac{100}{800}\)
+Halvera steg för steg: 800, 400, 200, 100. Det är tre halveringar.
+# Tjockleken: \(d=n\cdot d_{1/2}\)
+$ d=3\cdot2,0=6,0~cm
+= 6,0 cm.
+
+## 9.484
+? Hur många gånger ryms 0,4 cm i 2,0 cm?
+# Antal halveringstjocklekar: \(n=\frac{d}{d_{1/2}}\)
+$ n=\frac{2,0}{0,4}=5
+# Andelen som passerar: \(\left(\frac{1}{2}\right)^n\)
+$ \left(\frac{1}{2}\right)^5=0,03125
+
+## 9.485
+? Hur många halveringar behövs från 100 % till 25 %?
+# Antal halveringar: \(\left(\frac{1}{2}\right)^n=0,25\)
+Från 100 % till 50 % och sedan till 25 % är två halveringar.
+# Tjockleken: \(d=n\cdot d_{1/2}\)
+$ d=2\cdot1,2=2,4~cm
+
+## 9.486
+? Hur många gånger ska 1 halveras för att bli \(\frac{1}{16}\)?
+# Andelen som passerar: \(\left(\frac{1}{2}\right)^n\)
+$ \left(\frac{1}{2}\right)^4=\frac{1}{16}
+
+## 9.487
+? Beta går längre än alfa men stoppas lättare än gamma.
+# Betapartiklar är snabba elektroner
+De går igenom papper men stoppas av några millimeter aluminium.
+
+## 9.488
+? Den strålning som joniserar mest förlorar sin energi snabbast och har kortast räckvidd.
+# Alfapartiklar joniserar tätt
+De är tunga och har laddningen \(+2e\). Därför påverkar de nästan varje atom de passerar och förlorar sin energi på en mycket kort sträcka.
+
+## 9.489
+? Jämför med alfa och beta, som är laddade partiklar.
+# Gammafotoner är oladdade
+Laddade partiklar påverkar atomernas elektroner hela tiden och bromsas snabbt. En gammafoton kan däremot gå långt innan den träffar något.
+
+## 9.490
+? Vilken strålning stoppas av papper, och vilken går igenom aluminium?
+# Strålningen går igenom papper
+Då är det inte alfastrålning, som stoppas av papper.
+# Strålningen stoppas av 5 mm aluminium
+Då är det inte gammastrålning, som till stor del går igenom. Kvar är betastrålning.
+
+## 9.491
+? Hur stor andel passerar en halveringstjocklek?
+# Andelen som passerar: \(\left(\frac{1}{2}\right)^n\)
+$ 1 200\cdot\left(\frac{1}{2}\right)^3=150
+
+## 9.492
+? Hur många halveringar ger en fjärdedel?
+# Antal halveringar: \(\left(\frac{1}{2}\right)^n=\frac{1}{4}\)
+Hälften av hälften är en fjärdedel. Det är två halveringar.
+# Tjockleken: \(d=n\cdot d_{1/2}\)
+$ d=2\cdot4,5=9,0~cm
+
+## 9.544
+? Antalet halveringstjocklekar behöver inte vara ett heltal.
+# Antal halveringstjocklekar: \(n=\frac{d}{d_{1/2}}\)
+$ n=\frac{3,0}{1,2}=2,5
+# Andelen som passerar: \(\left(\frac{1}{2}\right)^n\)
+$ \left(\frac{1}{2}\right)^{2,5}\approx0,177
+
+## 9.545
+? Skriv andelen som en potens av en halv. Hur löser du ut exponenten?
+# Andelen som passerar: \(0,005=\left(\frac{1}{2}\right)^n\)
+Logaritmera båda leden för att lösa ut n.
+$ n=\frac{\ln0,005}{\ln0,5}\approx7,64
+# Tjockleken: \(d=n\cdot d_{1/2}\)
+$ d=7,64\cdot0,50\approx3,8~cm
+
+## 9.546
+? Hur många halveringar ger varje material?
+# Antal halveringar i blyet: \(n=\frac{d}{d_{1/2}}\)
+$ \frac{3,6}{1,2}=3
+# Antal halveringar i betongen
+$ \frac{13,5}{4,5}=3
+# Andelen som passerar båda: \(\left(\frac{1}{2}\right)^{3+3}\)
+$ \left(\frac{1}{2}\right)^6\approx0,0156
+
+## 9.547
+? Vilken del av strålningen kommer från källan? Bakgrunden skärmas inte.
+# Dra bort bakgrunden
+$ 820-20=800
+# Andelen som passerar skärmen: \(\left(\frac{1}{2}\right)^n\)
+$ 800\cdot\left(\frac{1}{2}\right)^2=200
+# Lägg till bakgrunden igen
+Bakgrundsstrålningen är oförändrad.
+$ 200+20=220
+
+## 9.548
+? Hur långt kommer beta i aluminium jämfört med gamma?
+# Betastrålningen stoppas
+Några millimeter aluminium räcker för att stoppa betapartiklarna.
+# Gammastrålningen går igenom
+Fem millimeter aluminium stoppar bara en liten del av gammafotonerna.
+
+## 9.549
+? Hur många gånger har antalet pulser halverats?
+# Antal halveringar: \(\left(\frac{1}{2}\right)^n=\frac{120}{960}\)
+Halvera steg för steg: 960, 480, 240, 120. Det är tre halveringar.
+# Halveringstjockleken: \(d_{1/2}=\frac{d}{n}\)
+$ d_{1/2}=\frac{6,0}{3}=2,0~cm

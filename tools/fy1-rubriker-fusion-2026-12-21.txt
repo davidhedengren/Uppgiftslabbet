@@ -1,0 +1,394 @@
+## 9.46
+? Hur mycket energi strålar solen ut på en sekund?
+?a Hur mycket energi strålar solen ut på en sekund?
+?b Hur många sekunder är ett år?
+?c Hur mycket massa omvandlas under hela tiden?
+a)
+# Massa och energi: \(E=mc^2\), lös ut \(m\)
+Effekten \(3,85\cdot10^{26}\) W betyder att solen strålar ut \(3,85\cdot10^{26}\) J varje sekund.
+$ m=\frac{3,85\cdot10^{26}}{(3,00\cdot10^8)^2}\approx4,28\cdot10^9~kg
+b)
+# Massan på ett år
+$ m=4,28\cdot10^9\cdot3,156\cdot10^7\approx1,35\cdot10^{17}~kg
+c)
+# Massan under 4,6 miljarder år
+$ m=1,35\cdot10^{17}\cdot4,6\cdot10^9\approx6,22\cdot10^{26}~kg
+# Andel: \(\frac{\text{delen}}{\text{det hela}}\)
+$ \frac{6,22\cdot10^{26}}{1,989\cdot10^{30}}\approx3,13\cdot10^{-4}
+
+## 9.53
+? Vilken massa har fyra väteatomer tillsammans?
+?a Vilken massa har fyra väteatomer tillsammans?
+?b Hur många MeV motsvarar 1 u?
+?c Vad ska massminskningen jämföras med?
+a)
+# Massminskning: \(\Delta m=4m_{\mathrm H}-m_{\mathrm{He}}\)
+$ 4\cdot1,007825=4,031300~u
+$ \Delta m=4,031300-4,002603=0,028697~u
+b)
+# Massa och energi: \(E=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+$ E=0,028697\cdot931,5\approx26,7~MeV
+c)
+# Andel: \(\frac{\Delta m}{4m_{\mathrm H}}\)
+$ \frac{0,028697}{4,031300}\approx0,00712
+
+## 9.71
+? Hur mycket minskar massan? Hur många atompar finns i 1,0 kg bränsle?
+?a Hur mycket minskar massan? Hur många MeV motsvarar 1 u?
+?b Hur många atompar finns i 1,0 kg bränsle? Hur mycket energi ger varje par?
+?c Hur mycket energi ger ett kilogram uran-235?
+a)
+# Massan före och efter
+$ m_{\text{före}}=2,014102+3,016049=5,030151~u
+$ m_{\text{efter}}=4,002603+1,008665=5,011268~u
+# Massminskning: \(\Delta m=m_{\text{före}}-m_{\text{efter}}\)
+$ \Delta m=5,030151-5,011268=0,018883~u
+# Massa och energi: \(E=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+$ E=0,018883\cdot931,5\approx17,6~MeV
+b)
+# Antal reaktioner: \(N=\frac{m}{m_{\text{par}}}\)
+Ett atompar har massan 5,030151 u, och 1 u är \(1,66054\cdot10^{-27}\) kg.
+$ m_{\text{par}}=5,030151\cdot1,66054\cdot10^{-27}\approx8,353\cdot10^{-27}~kg
+$ N=\frac{1,0}{8,353\cdot10^{-27}}\approx1,197\cdot10^{26}
+# Energin per reaktion: \(1\ \mathrm{MeV}=1,602\cdot10^{-13}\ \mathrm J\)
+$ E_1=17,59\cdot1,602\cdot10^{-13}\approx2,818\cdot10^{-12}~J
+# Hela energin: \(E=NE_1\)
+$ E=1,197\cdot10^{26}\cdot2,818\cdot10^{-12}\approx3,37\cdot10^{14}~J
+c)
+# Energin från 1,0 kg uran-235
+$ 1 000\cdot8,2\cdot10^{10}=8,2\cdot10^{13}~J
+# Kvoten: \(\frac{E_{\text{fusion}}}{E_{\text{fission}}}\)
+$ \frac{3,37\cdot10^{14}}{8,2\cdot10^{13}}\approx4,1
+= Cirka 4,1 gånger.
+
+## 9.287
+? Ordet betyder sammanslagning.
+# Fusion: lätta kärnor slås ihop
+Till exempel kan väteisotoper slås ihop till helium. Vid fission delas i stället en tung kärna.
+
+## 9.288
+? Hur påverkar temperaturen kärnornas rörelse?
+# Kärnorna stöter bort varandra
+Båda är positivt laddade. De måste ha stor fart för att komma tillräckligt nära varandra.
+# Hög temperatur betyder stor rörelseenergi
+Ju varmare bränslet är, desto fler kärnor har så stor fart att den starka kraften kan ta över.
+
+## 9.290
+? Vilka partiklar finns före reaktionen, och vilka finns efter?
+# Massan före och efter
+$ m_{\text{före}}=2,014102+3,016049=5,030151~u
+$ m_{\text{efter}}=4,002603+1,008665=5,011268~u
+# Massminskning: \(\Delta m=m_{\text{före}}-m_{\text{efter}}\)
+$ \Delta m=5,030151-5,011268=0,018883~u
+
+## 9.291
+? Hur mycket minskar massan? Hur många MeV motsvarar 1 u?
+# Massan före och efter
+$ m_{\text{före}}=2\cdot2,014102=4,028204~u
+$ m_{\text{efter}}=3,016029+1,008665=4,024694~u
+# Massminskning: \(\Delta m=m_{\text{före}}-m_{\text{efter}}\)
+$ \Delta m=4,028204-4,024694=0,003510~u
+# Massa och energi: \(E=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+$ E=0,003510\cdot931,5\approx3,27~MeV
+
+## 9.292
+? Vilken enhet måste massan ha i \(E=mc^2\)?
+# Massa och energi: \(E=mc^2\)
+Massan är 1,0 g, alltså 0,0010 kg.
+$ E=0,0010\cdot(3,00\cdot10^8)^2=9,0\cdot10^{13}~J
+Det är 90 TJ, eftersom 1 TJ är \(10^{12}\) J.
+
+## 9.293
+? Jämför bindningsenergin per nukleon före och efter.
+# Bindningsenergin per nukleon ökar: \(\frac{E_b}{A}\)
+Nukleonerna är mycket hårdare bundna i helium än i väteisotoperna.
+# Massan minskar
+När kärnorna binds hårdare minskar den totala massan. Skillnaden frigörs som energi.
+
+## 9.294
+? Hur många joule är 1 MeV?
+# Från MeV till joule: \(1\ \mathrm{MeV}=1,602\cdot10^{-13}\ \mathrm J\)
+$ E=17,6\cdot1,602\cdot10^{-13}\approx2,82\cdot10^{-12}~J
+Det är 2,82 pJ, eftersom 1 pJ är \(10^{-12}\) J.
+
+## 9.295
+? Tänk på var det finns väte.
+# Deuterium är en väteisotop
+En liten del av vätet i allt vatten är deuterium. Därför räcker tillgången mycket länge. Tritium, som är den andra delen av bränslet, måste däremot tillverkas.
+
+## 9.414
+? Hur mycket minskar massan i varje reaktion?
+?a Hur mycket minskar massan? Hur många MeV motsvarar 1 u?
+?b Hur mycket minskar massan? Hur många MeV motsvarar 1 u?
+a)
+# Massminskning: \(\Delta m=m_{\text{före}}-m_{\text{efter}}\)
+Gammafotonen har ingen massa.
+$ m_{\text{före}}=1,007825+1,0086649=2,0164899~u
+$ \Delta m=2,0164899-2,0141018=0,0023881~u
+# Massa och energi: \(E=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+$ E=0,0023881\cdot931,5\approx2,22~MeV
+b)
+# Massminskning: \(\Delta m=m_{\text{före}}-m_{\text{efter}}\)
+Gammafotonen har ingen massa.
+$ m_{\text{före}}=2,0141018+1,0086649=3,0227667~u
+$ \Delta m=3,0227667-3,0160493=0,0067174~u
+# Massa och energi: \(E=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+$ E=0,0067174\cdot931,5\approx6,26~MeV
+
+## 9.415
+? Vilket samband kopplar temperaturen till den genomsnittliga rörelseenergin?
+?a Vilket samband kopplar temperaturen till den genomsnittliga rörelseenergin?
+?b Hur beror rörelseenergin på farten? Vilken massa har en proton?
+a)
+# Genomsnittlig rörelseenergi: \(E_k=\frac{3}{2}kT\)
+$ E_k=1,5\cdot1,3806\cdot10^{-23}\cdot2,0\cdot10^7\approx4,1\cdot10^{-16}~J
+b)
+# Rörelseenergi: \(E_k=\frac{mv^2}{2}\), lös ut \(v=\sqrt{\frac{2E_k}{m}}\)
+$ v=\sqrt{\frac{2\cdot4,1\cdot10^{-16}}{1,6735\cdot10^{-27}}}\approx7,0\cdot10^5~m/s
+
+## 9.416
+? Hur mycket energi ger en reaktion? Hur stor massa går åt i den?
+?a Hur mycket minskar massan? Hur många MeV motsvarar 1 u?
+?b Skriv båda energierna i joule.
+?c Hur stor massa har ett atompar i kilogram?
+?d Hur många klyvningar behövs? Hur stor massa har en uranatom?
+a)
+# Massan före och efter
+$ m_{\text{före}}=2,0141018+3,0160493=5,0301511~u
+$ m_{\text{efter}}=4,0026033+1,0086649=5,0112682~u
+# Massminskning: \(\Delta m=m_{\text{före}}-m_{\text{efter}}\)
+$ \Delta m=5,0301511-5,0112682=0,0188829~u
+# Massa och energi: \(E=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+$ E=0,0188829\cdot931,5\approx17,6~MeV
+b)
+# Båda energierna i joule
+En kilowattimme är \(3,6\cdot10^6\) J och 1 MeV är \(1,602\cdot10^{-13}\) J.
+$ E=15 000\cdot3,6\cdot10^6=5,4\cdot10^{10}~J
+$ E_1=17,59\cdot1,602\cdot10^{-13}\approx2,818\cdot10^{-12}~J
+# Antal reaktioner: \(N=\frac{E}{E_1}\)
+$ N=\frac{5,4\cdot10^{10}}{2,818\cdot10^{-12}}\approx1,92\cdot10^{22}
+c)
+# Massan av ett atompar: \(1\ \mathrm u=1,6605\cdot10^{-27}\ \mathrm{kg}\)
+$ m_{\text{par}}=5,0301511\cdot1,6605\cdot10^{-27}\approx8,353\cdot10^{-27}~kg
+# Hela massan: \(m=N\cdot m_{\text{par}}\)
+$ m=1,916\cdot10^{22}\cdot8,353\cdot10^{-27}\approx1,60\cdot10^{-4}~kg
+d)
+# Antal klyvningar: \(N=\frac{E}{E_1}\)
+Varje klyvning ger 200 MeV.
+$ E_1=200\cdot1,602\cdot10^{-13}=3,204\cdot10^{-11}~J
+$ N=\frac{5,4\cdot10^{10}}{3,204\cdot10^{-11}}\approx1,685\cdot10^{21}
+# Hela massan: \(m=N\cdot m_{\text{atom}}\)
+$ m_{\text{atom}}=235,04\cdot1,6605\cdot10^{-27}\approx3,903\cdot10^{-25}~kg
+$ m=1,685\cdot10^{21}\cdot3,903\cdot10^{-25}\approx6,58\cdot10^{-4}~kg
+
+## 9.417
+? Effekten är energin som frigörs varje sekund. Hur mycket ger en reaktion?
+?a Hur mycket minskar massan? Hur många MeV motsvarar 1 u?
+?b Hur många reaktioner krävs varje sekund? Hur stor massa går åt i en reaktion?
+?c Hur många klyvningar krävs varje sekund? Hur stor massa har en uranatom?
+a)
+# Massan före och efter
+$ m_{\text{före}}=2\cdot2,0141018=4,0282036~u
+$ m_{\text{efter}}=3,0160293+1,0086649=4,0246942~u
+# Massminskning: \(\Delta m=m_{\text{före}}-m_{\text{efter}}\)
+$ \Delta m=4,0282036-4,0246942=0,0035094~u
+# Massa och energi: \(E=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+$ E=0,0035094\cdot931,5\approx3,27~MeV
+b)
+# Antal reaktioner per sekund: \(N=\frac{P}{E_1}\)
+$ E_1=3,27\cdot1,602\cdot10^{-13}\approx5,239\cdot10^{-13}~J
+$ N=\frac{1 500\cdot10^6}{5,239\cdot10^{-13}}\approx2,863\cdot10^{21}
+# Massan per sekund
+Varje reaktion förbrukar två deuteriumatomer, och 1 u är \(1,6605\cdot10^{-27}\) kg.
+$ m_{\text{par}}=4,0282036\cdot1,6605\cdot10^{-27}\approx6,689\cdot10^{-27}~kg
+$ m=2,863\cdot10^{21}\cdot6,689\cdot10^{-27}\approx1,92\cdot10^{-5}~kg
+c)
+# Antal klyvningar per sekund: \(N=\frac{P}{E_1}\)
+$ E_1=200\cdot1,602\cdot10^{-13}=3,204\cdot10^{-11}~J
+$ N=\frac{1 500\cdot10^6}{3,204\cdot10^{-11}}\approx4,682\cdot10^{19}
+# Massan per sekund
+$ m_{\text{atom}}=235,04\cdot1,6605\cdot10^{-27}\approx3,903\cdot10^{-25}~kg
+$ m=4,682\cdot10^{19}\cdot3,903\cdot10^{-25}\approx1,83\cdot10^{-5}~kg
+
+## 9.418
+? Hur mycket energi ger en reaktion? Hur stor massa går åt i den?
+?a Hur mycket minskar massan? Hur många MeV motsvarar 1 u?
+?b Hur många reaktioner blir det av 1,0 kg deuterium?
+?c Hur mycket energi måste frigöras när bara 40 % blir el?
+a)
+# Massan före och efter
+$ m_{\text{före}}=2\cdot2,0141018=4,0282036~u
+$ m_{\text{efter}}=3,0160493+1,007825=4,0238743~u
+# Massminskning: \(\Delta m=m_{\text{före}}-m_{\text{efter}}\)
+$ \Delta m=4,0282036-4,0238743=0,0043293~u
+# Massa och energi: \(E=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+$ E=0,0043293\cdot931,5\approx4,03~MeV
+b)
+# Antal reaktioner: \(N=\frac{m}{m_{\text{par}}}\)
+Varje reaktion förbrukar två deuteriumatomer, och 1 u är \(1,6605\cdot10^{-27}\) kg.
+$ m_{\text{par}}=4,0282036\cdot1,6605\cdot10^{-27}\approx6,689\cdot10^{-27}~kg
+$ N=\frac{1,0}{6,689\cdot10^{-27}}\approx1,495\cdot10^{26}
+# Hela energin: \(E=NE_1\)
+$ E_1=4,033\cdot1,602\cdot10^{-13}\approx6,461\cdot10^{-13}~J
+$ E=1,495\cdot10^{26}\cdot6,461\cdot10^{-13}\approx9,66\cdot10^{13}~J
+c)
+# Verkningsgrad: \(\eta=\frac{E_{\text{nyttig}}}{E_{\text{tillförd}}}\), lös ut \(E_{\text{tillförd}}\)
+$ E_{\text{el}}=140\cdot3,6\cdot10^{15}=5,04\cdot10^{17}~J
+$ E=\frac{5,04\cdot10^{17}}{0,40}=1,26\cdot10^{18}~J
+# Massan deuterium
+Ett kilogram ger \(9,66\cdot10^{13}\) J.
+$ m=\frac{1,26\cdot10^{18}}{9,66\cdot10^{13}}\approx13 000~kg
+
+## 9.419
+? Hur mycket energi ger en reaktion? Hur stor massa har en litiumatom?
+?a Hur mycket minskar massan? Hur många MeV motsvarar 1 u?
+?b Hur många reaktioner krävs? Hur stor massa har en litiumatom?
+?c Hur mycket energi ger ett kilogram olja?
+a)
+# Massan före och efter
+$ m_{\text{före}}=6,0151229+2,0141018=8,0292247~u
+$ m_{\text{efter}}=2\cdot4,0026033=8,0052066~u
+# Massminskning: \(\Delta m=m_{\text{före}}-m_{\text{efter}}\)
+$ \Delta m=8,0292247-8,0052066=0,0240181~u
+# Massa och energi: \(E=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+$ E=0,0240181\cdot931,5\approx22,4~MeV
+b)
+# Antal reaktioner: \(N=\frac{E}{E_1}\)
+$ E_1=22,4\cdot1,602\cdot10^{-13}\approx3,588\cdot10^{-12}~J
+$ N=\frac{3,8\cdot10^{10}}{3,588\cdot10^{-12}}\approx1,059\cdot10^{22}
+# Massan litium: \(m=N\cdot m_{\text{atom}}\)
+En reaktion förbrukar en litiumatom, och 1 u är \(1,6605\cdot10^{-27}\) kg.
+$ m_{\text{atom}}=6,0151229\cdot1,6605\cdot10^{-27}\approx9,988\cdot10^{-27}~kg
+$ m=1,059\cdot10^{22}\cdot9,988\cdot10^{-27}\approx1,06\cdot10^{-4}~kg
+c)
+# Massan olja: \(m=\frac{E}{\text{energi per kilogram}}\)
+$ m=\frac{3,8\cdot10^{10}}{5,0\cdot10^7}=760~kg
+
+## 9.420
+? Hur mycket energi strålar solen ut på ett år?
+?a Hur mycket energi strålar solen ut på ett år?
+?b Jämför den omvandlade massan med hela solens massa.
+a)
+# Energi: \(E=Pt\)
+$ E=4,0\cdot10^{26}\cdot3,156\cdot10^7\approx1,262\cdot10^{34}~J
+# Massa och energi: \(E=mc^2\), lös ut \(m\)
+$ m=\frac{1,262\cdot10^{34}}{(3,00\cdot10^8)^2}\approx1,40\cdot10^{17}~kg
+b)
+# Andel: \(\frac{\text{delen}}{\text{det hela}}\)
+$ \frac{1,40\cdot10^{17}}{2,0\cdot10^{30}}=7,0\cdot10^{-14}
+= \(7,0\cdot10^{-14}\).
+
+## 9.463
+? Summan av masstalen är lika före och efter reaktionen.
+# Masstalet bevaras: summan av \(A\) är lika före och efter
+$ 2+2=3+A
+$ A=1
+Atomnumret blir \(1+1-2=0\), så \(X\) är en neutron.
+
+## 9.464
+? Det bildas två likadana partiklar. Vilket masstal och atomnummer får var och en?
+# Masstalet bevaras: summan av \(A\) är lika före och efter
+$ 3+3=4+2A
+$ A=1
+# Laddningen bevaras: summan av \(Z\) är lika före och efter
+$ 2+2=2+2Z
+$ Z=1
+# Vilken partikel är det?
+Masstal 1 och atomnummer 1 är en vätekärna, alltså en proton.
+
+## 9.465
+? Var är det tillräckligt varmt för att kärnor ska kunna slås ihop?
+# Fusion kräver mycket hög temperatur
+I en stjärnas inre är det flera miljoner grader varmt och trycket är mycket högt. Där kommer lätta kärnor så nära varandra att de kan slås ihop.
+
+## 9.466
+? Vilket grundämne har atomnummer 2?
+# Fyra vätekärnor blir en heliumkärna
+Protonerna slås ihop i flera steg. Två av dem blir neutroner på vägen.
+
+## 9.467
+? Hur många MeV motsvarar 1 u?
+# Massa och energi: \(E=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+$ E=0,0034\cdot931,5\approx3,2~MeV
+
+## 9.468
+? Vilken enhet måste massan ha i \(E=mc^2\)?
+# Massa och energi: \(E=mc^2\)
+Massan är 2,0 mg, alltså \(2,0\cdot10^{-6}\) kg.
+$ E=2,0\cdot10^{-6}\cdot(3,00\cdot10^8)^2=1,8\cdot10^{11}~J
+Det är 180 GJ, eftersom 1 GJ är \(10^9\) J.
+
+## 9.469
+? Var kommer energin ifrån i båda reaktionerna?
+# Massa och energi: \(E=\Delta m\,c^2\)
+I båda reaktionerna har produkterna mindre massa än partiklarna hade före. Massminskningen motsvarar energin som frigörs.
+
+## 9.470
+? Hur många joule ger en reaktion?
+# Från MeV till joule: \(1\ \mathrm{MeV}=1,602\cdot10^{-13}\ \mathrm J\)
+$ E_1=17,6\cdot1,602\cdot10^{-13}\approx2,82\cdot10^{-12}~J
+# Hela energin: \(E=NE_1\)
+$ E=2,0\cdot10^6\cdot2,82\cdot10^{-12}\approx5,6\cdot10^{-6}~J
+
+## 9.471
+? Hur många nukleoner finns i deuterium och tritium tillsammans?
+# Antal nukleoner: \(A=2+3\)
+Deuterium har 2 nukleoner och tritium har 3, alltså 5 tillsammans.
+# Energi per nukleon: \(\frac{E}{A}\)
+$ \frac{17,6}{5}\approx3,5~MeV
+
+## 9.472
+? Tänk på vad som krävs för att positiva kärnor ska komma nära varandra.
+# Kärnorna stöter bort varandra
+Bränslet måste vara över hundra miljoner grader varmt för att kärnorna ska komma tillräckligt nära varandra.
+# Det heta bränslet måste hållas på plats
+Vid så hög temperatur är bränslet ett plasma. Det får inte röra väggarna, för då kyls det av. Därför hålls det på plats med till exempel magnetfält.
+
+## 9.564
+? Hur många joule ger en reaktion? Hur många kilogram bränsle går åt i den?
+# Energin per reaktion: \(1\ \mathrm{MeV}=1,602\cdot10^{-13}\ \mathrm J\)
+$ E_1=17,6\cdot1,602\cdot10^{-13}\approx2,820\cdot10^{-12}~J
+# Bränslets massa per reaktion: \(1\ \mathrm u=1,6605\cdot10^{-27}\ \mathrm{kg}\)
+$ m_1=5,0\cdot1,6605\cdot10^{-27}\approx8,303\cdot10^{-27}~kg
+# Energi per kilogram: \(\frac{E_1}{m_1}\)
+$ \frac{2,820\cdot10^{-12}}{8,303\cdot10^{-27}}\approx3,40\cdot10^{14}~J/kg
+Det är 340 TJ per kilogram, cirka tio miljoner gånger mer än när kol förbränns.
+
+## 9.565
+? Effekten är energin som frigörs varje sekund. Hur mycket ger en reaktion?
+# Energin per reaktion: \(1\ \mathrm{MeV}=1,602\cdot10^{-13}\ \mathrm J\)
+$ E_1=17,6\cdot1,602\cdot10^{-13}\approx2,82\cdot10^{-12}~J
+# Antal reaktioner per sekund: \(N=\frac{P}{E_1}\)
+$ N=\frac{500\cdot10^6}{2,82\cdot10^{-12}}\approx1,77\cdot10^{20}
+
+## 9.566
+? Hur många atomer av varje sort finns före och efter reaktionen?
+# Massan före och efter
+$ m_{\text{före}}=2\cdot3,016029=6,032058~u
+$ m_{\text{efter}}=4,002603+2\cdot1,007825=6,018253~u
+# Massminskning: \(\Delta m=m_{\text{före}}-m_{\text{efter}}\)
+$ \Delta m=6,032058-6,018253=0,013805~u
+# Massa och energi: \(E=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+$ E=0,013805\cdot931,5\approx12,9~MeV
+
+## 9.567
+? Hur mycket minskar massan? Hur många MeV motsvarar 1 u?
+# Massan före och efter
+$ m_{\text{före}}=2,014102+3,016029=5,030131~u
+$ m_{\text{efter}}=4,002603+1,007825=5,010428~u
+# Massminskning: \(\Delta m=m_{\text{före}}-m_{\text{efter}}\)
+$ \Delta m=5,030131-5,010428=0,019703~u
+# Massa och energi: \(E=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+$ E=0,019703\cdot931,5\approx18,4~MeV
+
+## 9.568
+? Vad ska massminskningen jämföras med?
+# Andel: \(\frac{\Delta m}{m_{\text{före}}}\)
+$ \frac{0,018883}{5,030151}\approx0,0038
+
+## 9.569
+? Var ligger järn i diagrammet över bindningsenergi per nukleon?
+# Bindningsenergin per nukleon: \(\frac{E_b}{A}\)
+Järn-56 har nästan högst bindningsenergi per nukleon av alla kärnor. Tyngre kärnor har lägre.
+# Då måste energi tillföras
+När två järnkärnor slås ihop blir nukleonerna svagare bundna än före. Skillnaden måste tillföras utifrån.
