@@ -1358,3 +1358,21 @@ test('forhallanden: rubriker i alla steg och egna ledtrådar', () => {
   for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
   assert.match(id('0.825').s, /\\tfrac\{15\}\{31\}/);
 });
+
+test('proportionalitet_grunder: rubriker i alla steg och egna ledtrådar', () => {
+  const omr = bank.filter(q => q.omr === 'proportionalitet_grunder');
+  assert.equal(omr.length, 92);
+  const lt = new Map();
+  for (const q of omr) {
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.ok((s.match(/<li>/g) || []).length > 0, q.id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/class="facit-rubrik"/g) || []).length, q.id);
+      assert.doesNotMatch(s, /Räkna först ut värdet för en enhet|Multiplicera med antalet|Enhetsbyte: 1 km|Avrunda först i slutsvaret|Steg \d:|\\qquad|\bEleven\b|\\\[[^\]]*<(?!\/)/, q.id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(q.id)); }
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+  assert.match(id('0.991').kgInstruktion, /två decimaler/);
+  assert.match(text(id('0.992').t), /tom pool/);
+});

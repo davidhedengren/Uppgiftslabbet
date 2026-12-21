@@ -1963,3 +1963,28 @@ Kontroller:
 - Testerna som läser Ma1-banken ger samma resultat som före ändringen.
 
 Nästa: `proportionalitet_grunder`.
+
+## `proportionalitet_grunder` (92 uppgifter, 2026-12-21)
+
+Byggskript: `tools/bygg-fas5-ma1-proportionalitet-grunder-2026-12-21.py`. 67 av 92 uppgifter är ändrade.
+
+- Ett femtiotal facit saknade rubriker: 0.771–0.805, 0.830–0.841, 0.985–0.994, 0.1036–0.1041, 0.1238 och 0.1253–0.1259.
+  Rubrikerna säger vad som räknas ut med uppgiftens storheter, till exempel ”Kilopris i butik A”, ”Proportionalitets-
+  konstanten ur punkten \((4,12)\)” eller ”1 cm på kartan är 25 000 cm i verkligheten”.
+- Provvarianterna 0.1130–0.1132 (löneökning), 0.1139–0.1141 (literpris) och 0.1154–0.1156 (kranar som fyller) saknade
+  steg och delade ledtråd. De har nu steg och egna ledtrådar. Raden ”Avrunda först i slutsvaret” och det oavrundade
+  värdet i 0.1139 är borta; facit svarar 64,79 kr/l. 8.18 (avgift som delas på tre) fick också steg.
+- Mallrubrikerna ”Räkna först ut värdet för en enhet” (9 gånger), ”Multiplicera med antalet” (5) och den långa
+  enhetsbytesrubriken (4) är utbytta i 0.770, 0.796, 0.835, 0.981, 0.982, 0.989, 0.1035, 0.1037, 0.1231, 0.1232, 0.1236,
+  0.1240 och 0.1241.
+- Rader med `\qquad` i 0.835, 0.1253 och 0.1260 är delade.
+- Låsta värden behålls: texten i 0.987–0.992 (felrapport 2026-10-11, med avrundningen i `kgInstruktion`) och svaren i
+  0.1231–0.1241.
+
+Kontroller:
+- `kg-fler.cjs` på de 67 ändrade uppgifterna gav 0 fel (67 kort).
+- Mobil och dator med lösning gav inga breda rader.
+- Validatorn gav inga nya fynd (51 och 139).
+- Testerna som läser Ma1-banken ger samma resultat som före ändringen.
+
+Kapitel 0 är därmed klart. Nästa: kapitel 1, först `algebraiska_uttryck`.
