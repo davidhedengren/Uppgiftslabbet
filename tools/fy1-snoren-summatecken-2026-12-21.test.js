@@ -43,7 +43,7 @@ test('4.317 har figur, enkel fråga och facit som stämmer', () => {
   assert.equal(u.svarVardesiffror, 2);
   assert.equal(u.svarEnhet, '°');
   assert.match(u.s, /F_\{\\text\{upp\}\}=F_\{\\text\{ned\}\}/);
-  assert.match(u.s, /2S\\sin\\alpha=F_g/);
+  assert.match(u.s, /2F_s\\sin\\alpha=F_g/); // spännkraften heter F_s sedan felrapport 4.896
   assert.match(u.s, /<svg/);
   assert.match(u.s, /minst 45°/);
 });
