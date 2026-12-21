@@ -2002,3 +2002,27 @@ test('exponentialfunktioner (2.09–2.375): egna rubriker, egna ledtrådar i del
   assert.equal(bank.find(x => x.id === '2.193').spelDelar[2].kgInstruktion, 'Avrunda till hela tusental kronor.');
   assert.match(bank.find(x => x.id === '2.237').s, /GeoGebra/);
 });
+
+test('exponentialfunktioner (2.401–2.547): steglistor, egna ledtrådar och avrundningskrav i kgInstruktion', () => {
+  const ids = ['2.401', '2.402', '2.403', '2.404', '2.405', '2.406', '2.411', '2.412', '2.417', '2.418', '2.419', '2.420',
+    '2.449', '2.450', '2.451', '2.452', '2.453', '2.520', '2.521', '2.522', '2.523', '2.524', '2.525', '2.547'];
+  const lt = new Map();
+  for (const id of ids) {
+    const q = bank.find(x => x.id === id);
+    assert.equal(q.omr, 'exponentialfunktioner', id);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.match(s, /facit-rubrik/, id);
+      assert.doesNotMatch(s, /Nyckelidé|Steg 1:|\\Rightarrow|\\qquad|Exponentialfunktion: \\\(y=C\\cdot a\^x\\\), där|Förändringsfaktor: \\\(a=1\+/, id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/<li><p class="facit-rubrik">/g) || []).length, id);
+      assert.doesNotMatch((d.t || '') + (d.ledtrad || ''), /I y = C · aˣ|decimaler|(^|[\s>])[txy](?=[\s<?.,=])/, id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(id + (d.etikett || ''))); }
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+  assert.equal(bank.find(x => x.id === '2.453').kgInstruktion, 'Avrunda till tre decimaler.');
+  const k547 = bank.find(x => x.id === '2.547');
+  assert.equal(k547.kgInstruktion, 'Svara i timmar med en decimal.');
+  assert.doesNotMatch(k547.s, /2\^\{1\/3\}/);
+  assert.doesNotMatch(bank.find(x => x.id === '2.453').s, /sqrt\[4\]/);
+});

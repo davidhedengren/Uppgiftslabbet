@@ -2868,4 +2868,31 @@ Kontroller:
 - Hela Ma1-sviten går igenom. `ma1-verktyg-2026-10-15.test.js` fallerade redan före ändringen (0.02 i ett annat
   område). Det nya testblocket fallerar på den gamla versionen.
 
-Nästa: `exponentialfunktioner`, andra delen (2.401–2.547 och resten, 24 uppgifter).
+Nästa: `exponentialfunktioner`, andra delen (2.401–2.547 och resten, 24 uppgifter), se nedan.
+
+## `exponentialfunktioner`, andra delen: 2.401–2.547
+
+Byggskript: `tools/bygg-fas5-ma1-exponentialfunktioner-b-2026-12-21.py`. Alla 24 uppgifter är ändrade, och svaren är
+desamma.
+
+- Facit med ”Nyckelidé:”, ”Steg 1:”, \(\Rightarrow\)-kedjor och mallrubriken ”Exponentialfunktion: \(y=C\cdot
+  a^x\), där …” är nu steglistor med rubriker för varje uppgift.
+- 2.520–2.525 hade samma ledtråd (”I y = C · aˣ är C startvärdet och a förändringsfaktorn.”). Delkorten i 2.420 hade
+  samma ledtråd och facit utan uträkning. Alla har nu egna ledtrådar och facit.
+- 2.453 och 2.547 hade avrundningskravet i uppgiften; det står nu i `kgInstruktion`. Uppgifterna finns i Ma1a, så
+  2.453 löses med två kvadratrötter i stället för fjärde roten, och 2.547 jämför tre timmar i taget
+  (\(1{,}2^3=1{,}728\) mot en fördubbling) i stället för att räkna med \(2^{1/3}\). 2.547 prövar 42,6 och 42,7
+  timmar och har GeoGebra som alternativ.
+- \(t\), \(x\) och \(y\) i löptext är matematik (2.520–2.523), och flervalet 2.404 förklarar de felaktiga
+  alternativen.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (26 kort).
+- Alla kort visades på mobil och dator. En rad i 2.522 var för bred på mobil och delades.
+- Validatorn gav inga nya fynd.
+- Hela Ma1-sviten går igenom (`ma1-verktyg-2026-10-15.test.js` fallerade redan före). Det nya testblocket fallerar på
+  den gamla versionen.
+
+Området `exponentialfunktioner` (52 uppgifter) är nu klart.
+
+Nästa: `potensfunktioner` (54 uppgifter).
