@@ -595,4 +595,30 @@ Kontroller:
 
 Området `speciella_ekvationssystem` är klart: 47 uppgifter, alla omskrivna.
 
-Nästa: `ekvationssystem_tre_obekanta`.
+Nästa: `ekvationssystem_tre_obekanta`, se nedan.
+
+## `ekvationssystem_tre_obekanta`, första delen: 1.32–1.345
+
+Byggskript: `tools/bygg-fas5-ma2-tre-obekanta-a-2026-12-21.py`. Alla 28 uppgifter är omskrivna, och svaren är
+desamma. Samtliga lösningar är räknade om.
+
+- Facit var rader utan rubriker med ⇒-kedjor. Nu är facit steglistor där rubriken säger vilka ekvationer som
+  adderas eller subtraheras och vilken variabel som försvinner. Varje steg har en rad per beräkning och en
+  kontroll i en ekvation som inte användes sist.
+- 1.291 och 1.295 hade bara en metodbeskrivning (”Sätt sedan in för att få z”) utan räkning. Nu genomförs
+  elimineringen.
+- 1.268 adderar alla tre ekvationerna (\(x+y+z=9\)).
+- 1.77 använder att intäkterna \(60x\) och \(150z\) är lika och tillsammans blir \(300z\). Kontrollen räknar
+  hela intäkten.
+- Textuppgifterna (1.32, 1.165, 1.269, 1.292, 1.294, 1.321, 1.322, 1.345) börjar med vad variablerna står för.
+- Breda rader är uppdelade så att de får plats på mobil, till exempel produkterna i 1.165 och 1.269.
+- `tools/fas5_hjalp.py`: `kor` behåller nu radbrytningarna även när ett objekt börjar efter `},` på
+  föregående rad (1.33 står direkt efter den kompakta första raden i Ma2-banken).
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (28 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `ekvationssystem_tre_obekanta` 1.969–1.982 och 1.1182–1.1190.

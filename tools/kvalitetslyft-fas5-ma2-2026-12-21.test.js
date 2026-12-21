@@ -449,3 +449,23 @@ test('speciella ekvationssystem (1.690–1.1228): steglistor, ingen upprepad rub
   assert.equal(id('1.1226').rättSvar, 0.5);
   assert.equal(id('1.1228').rättSvar, 8);
 });
+
+test('tre obekanta (1.32–1.345): rubriker som säger vilka ekvationer som kombineras, ingen metodbeskrivning utan räkning', () => {
+  const ids = ['1.32', '1.33', '1.65', '1.74', '1.75', '1.77', '1.78', '1.131', '1.163', '1.164', '1.165', '1.166', '1.167',
+    '1.168', '1.268', '1.269', '1.272', '1.289', '1.290', '1.291', '1.292', '1.293', '1.294', '1.295', '1.321', '1.322',
+    '1.344', '1.345'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'ekvationssystem_tre_obekanta', x);
+    granskat(q);
+    assert.match(q.s, /facit-rubrik/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\qquad|\\quad|aligned|Sätt sedan in för att få/, x);
+  }
+  const facit = ['1.291', '1.295'].map((x) => id(x).s);
+  assert.notEqual(facit[0].replace(/[\d=+-]/g, ''), '');
+  assert.match(id('1.291').s, /2x\+3y=9/);
+  assert.match(id('1.295').s, /-x\+2y=4/);
+  assert.deepEqual(id('1.344').rättSvar, [1, -3, 4]);
+  assert.equal(id('1.345').rättSvar, 682);
+  assert.equal(id('1.321').rättSvar, 60);
+});
