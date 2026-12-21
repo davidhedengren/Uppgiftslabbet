@@ -205,3 +205,22 @@ test('linjara_ekvationssystem (1.25–1.351): rubriker, hela lösningar och egna
   assert.deepEqual(id('1.351').rättSvar, [25 / 3, 12.5]);
   assert.deepEqual(id('1.284').rättSvar, [3, 5]);
 });
+
+test('linjara_ekvationssystem (1.696–1.1199): rubriker för just uppgiften och inga ⇒-kedjor', () => {
+  const ids = ['1.696', '1.697', '1.698', '1.699', '1.700', '1.701', '1.1191', '1.1192', '1.1193', '1.1194', '1.1195',
+    '1.1196', '1.1197', '1.1198', '1.1199'];
+  for (let n = 936; n <= 950; n++) ids.push(`1.${n}`);
+  const MALL = /facit-rubrik">(Kontroll|Sätt in värdet i en av ekvationerna|Kontrollera genom att sätta in värdena i båda ekvationerna|Ställ upp ett ekvationssystem med en obekant för varje okänd storhet)<\/p>/;
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'linjara_ekvationssystem', x);
+    granskat(q);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.doesNotMatch(q.s, MALL, x);
+    assert.doesNotMatch(q.s, /gathered/, x);
+  }
+  assert.doesNotMatch(id('1.698').t, /\b[Hh]on\b|kemist/);
+  assert.deepEqual(id('1.698').rättSvar, [10, 10]);
+  assert.deepEqual(id('1.1191').rättSvar, [3.6, 5.2]);
+  assert.deepEqual(id('1.1198').rättSvar, [9, 8]);
+});

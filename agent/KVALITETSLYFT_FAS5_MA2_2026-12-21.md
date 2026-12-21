@@ -251,4 +251,29 @@ Kontroller:
 - Validatorn gav inga nya fynd.
 - Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
 
-Nästa: `linjara_ekvationssystem`, andra delen (1.696–1.950).
+Nästa: `linjara_ekvationssystem`, andra delen (1.696–1.950), se nedan.
+
+## `linjara_ekvationssystem`, andra delen: 1.696–1.701, 1.936–1.950 och 1.1191–1.1199
+
+Byggskript: `tools/bygg-fas5-ma2-linjara-ekvationssystem-b-2026-12-21.py`. Alla 30 uppgifter är ändrade, och svaren
+är desamma.
+
+- 1.696–1.701 och 1.942–1.949 hade facit i löpande text eller utan rubriker. Nu är de steglistor där systemet står
+  uppställt och metoden står i rubriken, till exempel ”Substitutionsmetoden: sätt in \(a=b+4\) i \(a+b=30\)”
+  (1.944).
+- 1.936–1.950 hade samma mallrubriker i många uppgifter (”Kontrollera genom att sätta in värdena i båda
+  ekvationerna”, ”Sätt in värdet i en av ekvationerna”, ”Ställ upp ett ekvationssystem med en obekant för varje
+  okänd storhet”). Nu säger rubrikerna vad som görs i just den uppgiften, till exempel ”Pröva \((2,\ 4)\) i båda
+  ekvationerna” (1.938).
+- 1.1191–1.1199 hade ⇒-kedjor och rubriker som ”Lös ut x och räkna ut y”. Rubrikerna i 1.700 och 1.1197 som bara
+  hette ”Kontroll” säger vad som kontrolleras.
+- 1.698 handlar om Lina i stället för ”en kemist” och ”hon”.
+- Ledtrådar med formler som vanlig text (”Skriv talet som 10a + b.”) är nu matematik.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (30 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `linjara_ekvationssystem`, sista delen (1.1561–1.1592).
