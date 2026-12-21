@@ -1747,3 +1747,21 @@ test('grafisk_ekvationslosning (2.05–2.145): steglistor, formler som matematik
   }
   for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
 });
+
+test('grafisk_ekvationslosning (2.242–2.645, 6.12–6.72): egna ledtrådar i drillserien och inga dubbla kontrollrader', () => {
+  const omr = bank.filter(q => q.omr === 'grafisk_ekvationslosning');
+  assert.equal(omr.length, 68);
+  assert.ok(omr.filter(q => q.ändrad === 'kvalitetslyft fas 5 2026-12-16').length >= 61);
+  const lt = new Map();
+  for (const q of omr) {
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.doesNotMatch(s, /Kontrollera ditt resonemang|Lös ekvationen grafiskt: läs av|läs av där grafen skär x-axeln|Gå längs den streckade linjen|<p>Kontroll: |\\Rightarrow|\\quad\\text\{eller\}/, q.id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/<li><p class="facit-rubrik">/g) || []).length, q.id);
+      for (const m of s.matchAll(/\\\((.*?)\\\)|\\\[(.*?)\\\]/g)) assert.doesNotMatch((m[1] || m[2]).replace(/<[^>]*>/g, ''), /[<>]/, q.id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(q.id + (d.etikett || ''))); }
+    }
+    if (q.kurs.includes('1a')) assert.doesNotMatch(JSON.stringify(q), /funktionsvärde|funktionsuttryck|riktningskoefficient/, q.id);
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+});

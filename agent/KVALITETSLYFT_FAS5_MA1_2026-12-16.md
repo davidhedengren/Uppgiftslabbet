@@ -2557,3 +2557,34 @@ Kontroller:
 - Låst test `fellogg-2026-11-04-0757` går igenom.
 
 Nästa: `grafisk_ekvationslosning`, andra delen (2.242–2.473, 6.12–6.72 och 2.632–2.645).
+
+## `grafisk_ekvationslosning`, andra delen: 2.242–2.473, 6.12–6.72 och 2.632–2.645 (44 uppgifter, 2026-12-21)
+
+Skript: `tools/bygg-fas5-ma1-grafisk-ekv-b-2026-12-21.py`. 37 av 44 uppgifter ändrade; området har 68 uppgifter och är
+klart.
+
+- Alla avläsningar är kontrollerade mot figurerna, och alla digitala svar är omräknade (till exempel 6.70:
+  skärningarna vid \(x\approx3{,}68\) och \(x\approx15{,}46\); 6.68: \(1{,}8^{1/8}\approx1{,}0762\)). Inga svar behövde
+  rättas.
+- Drillserien 2.458–2.473 hade samma facittext (”Gå längs den streckade linjen … Läs sedan av x-koordinaten …”) och
+  samma ledtråd i varje uppgift. Nu har varje uppgift en egen ledtråd och en kontroll i rutnätet som bygger på just den
+  grafen, till exempel ”Grafen skär y-axeln vid \(-2\) och stiger 3 för varje steg åt höger: \(-2+3\cdot(-1)=-5\)”.
+  Parablerna 2.471–2.473 kontrolleras med symmetrin.
+- 6.12–6.72 hade löpande text som ”Den digitala lösaren ger …”. Nu är de steglistor som säger vilka grafer som ritas i
+  GeoGebra och som avslutas med en kontroll genom insättning. 6.68 a) löser \((1+p)^8=1{,}8\) grafiskt med
+  \(y=x^8\) och \(y=1{,}8\).
+- 2.632–2.645 hade redan rubriker. Där är dubbla rader borta (”Kontroll: …” under rubriken ”Kontrollera …” i 2.639
+  och 2.643, ”Kontroll med pq-formeln:” i 2.634, ”\(t^2\)-termerna tar ut varandra:” i 2.642), och raderna med
+  `\Rightarrow` är delade. pq-formeln står i rubriken i 2.634, 2.638 och 2.641. 2.638 kontrollerar nu med pq-formeln
+  i stället för faktorisering, och 2.641 börjar med avläsningen i grafen innan pq-formeln används som kontroll.
+- 2.633 och 2.638 hade samma ledtråd. Nu har de varsin.
+- Formler i 2.242 är satta som matematik.
+- Orörda: 2.632, 2.635, 2.636, 2.637, 2.640, 2.644 och 2.645, som redan följde facitmallen. Svaren är oförändrade.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (42 kort).
+- Lösningarna visades på mobil och dator, och inga rader var för breda. 2.641 och 6.68 är granskade i mobilbild.
+- Validatorn gav inga nya fynd (51 och 139).
+- Låsta tester `fellogg-2026-11-02-1319` och `ma1-digital-ekvationslosning-2026-10-25` går igenom.
+
+Nästa: `linjara_funktioner`.
