@@ -2208,3 +2208,34 @@ Kontroller:
 - Testerna som läser Ma1-banken ger samma resultat som före ändringen.
 
 Nästa: `ekv_brak`.
+
+## `ekv_brak` (131 uppgifter, 2026-12-21)
+
+Byggskript: `tools/bygg-fas5-ma1-ekv-brak-2026-12-21.py`. 46 av 131 uppgifter är ändrade.
+
+- 19 facit var punktlistor utan rubriker: 1.40, 1.109, 1.112, 1.189, 1.269, 1.272, 1.1092, 1.1094, 1.1095, 1.1097,
+  1.1100, 1.1111–1.1113, 1.1122, 1.1123, 1.1129, 1.1133 och 1.1362. De har nu steglistor där rubriken säger vilket tal
+  som tar bort nämnarna och varför, till exempel ”12 är delbart med 3, 4 och 2: multiplicera alla termer med 12” eller
+  ”Multiplicera alla termer med 6; täljarna behåller sina parenteser”. Kontrollen står i ett eget steg med båda leden.
+  I 1.1122 räknas dubbelbråket med 180-delar steg för steg.
+- Mallrubrikerna ”Multiplicera båda leden med nämnaren”, ”Gör samma sak i båda leden”, ”Ersätt variabeln med talet och
+  räkna”, regeln om att förlänga och förkorta, och rubrikerna i 1.271, 1.1093 och 1.1363 är ersatta med rubriker för
+  just ekvationen, till exempel ”Två tal med medelvärdet 8 har summan 16” (1.1350).
+- Egna ledtrådar i 1.1348–1.1351, 1.1360 och 1.1587 i stället för delade (”Multiplicera båda leden med 3.”).
+- Pronomen ersatta med namn: ”får hon” (1.1354, Malin), ”har hon gjort” och alternativen ”Hon har …”/”Hon skulle …”
+  (1.1362, Lova) och ”Han tittar … Hur ska han göra då?” (1.1765, Måns). Kommentaren till det felaktiga alternativet
+  5x + 5 = 20 i 1.1354 förklarar nu felet.
+- Rader med `\qquad` i 1.1128, 1.1571, 1.1592, 1.1599, 1.1600 och 1.1603 är delade, och i 1.40 är raderna som klipptes på
+  mobil delade.
+- Orörda: de flesta facit från 1.1567 och framåt, som redan hade specifika rubriker.
+- Svaren är oförändrade. 1.1764 b (\(-3x=-4x+2\)) har inga bråk och passar egentligen inte i området; den är inte
+  flyttad.
+
+Kontroller:
+- `kg-fler.cjs` på de 46 ändrade uppgifterna gav 0 fel (46 kort).
+- Mobil och dator med lösning: inga breda rader. Verktyget missade de klippta raderna i 1.40, så skärmbilderna lästes
+  igenom.
+- Validatorn gav inga nya fynd (51 och 139).
+- Testerna som läser Ma1-banken ger samma resultat som före ändringen.
+
+Nästa: `linjara_ekvationer`.
