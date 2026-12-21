@@ -2918,4 +2918,28 @@ Kontroller:
 - Validatorn gav inga nya fynd.
 - Hela Ma1-sviten går igenom. Det nya testblocket fallerar på den gamla versionen.
 
-Nästa: `potensfunktioner`, andra delen (2.407–2.611, 28 uppgifter).
+Nästa: `potensfunktioner`, andra delen (2.407–2.611, 28 uppgifter), se nedan.
+
+## `potensfunktioner`, andra delen: 2.407–2.611
+
+Byggskript: `tools/bygg-fas5-ma1-potensfunktioner-b-2026-12-21.py`. 27 uppgifter är ändrade, och svaren är desamma.
+
+- Mallrubrikerna är ersatta med rubriker för varje uppgift, till exempel ”Arean följer diametern i kvadrat” och
+  ”Minustecknet står utanför potensen”. 2.414, 2.416 och 2.455 har fått svarsrad.
+- 2.526–2.530 hade samma ledtråd (”Beräkna potensen först och multiplicera sedan med koefficienten.”); nu har alla
+  egna.
+- 2.413 och 2.416 var svåra att läsa (”När \(x\) multipliceras med 1,5 är det ursprungliga värdet på \(y\) 20”).
+  Nu står först \(y\)-värdet och sedan förändringen, som i 2.415.
+- 2.455 hade decimalkomma utan `{,}` i formlerna. Gulliveruppgiften 2.546 har ett facit per del.
+- 2.600 lämnades orörd, eftersom facit bestämdes vid felrapporten 2026-12-11 (`felrapporter-2026-12-11-0756.test.js`
+  kräver formeln i rubriken och en kontroll i grafen).
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (27 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma1-sviten går igenom. Det nya testblocket fallerar på den gamla versionen.
+
+Området `potensfunktioner` (54 uppgifter, 53 ändrade) är nu klart.
+
+Nästa: `jamfora_modeller` (64 uppgifter).

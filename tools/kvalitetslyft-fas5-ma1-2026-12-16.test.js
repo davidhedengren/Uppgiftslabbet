@@ -2048,3 +2048,22 @@ test('potensfunktioner (2.10–2.365): rubriker för varje uppgift, svarsrad och
   for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
   assert.ok(bank.find(x => x.id === '2.199').s.indexOf('Kontroll') < bank.find(x => x.id === '2.199').s.indexOf('Svar:'));
 });
+
+test('potensfunktioner (2.407–2.611): rubriker för varje uppgift, svarsrad, egna ledtrådar och tydligare frågor', () => {
+  const ids = ['2.407', '2.408', '2.413', '2.414', '2.415', '2.416', '2.454', '2.455', '2.526', '2.527', '2.528', '2.529',
+    '2.530', '2.531', '2.545', '2.546', '2.601', '2.602', '2.603', '2.604', '2.605', '2.606', '2.607', '2.608', '2.609',
+    '2.610', '2.611'];
+  const lt = new Map();
+  for (const id of ids) {
+    const q = bank.find(x => x.id === id);
+    assert.equal(q.omr, 'potensfunktioner', id);
+    assert.match(q.s, /<strong>Svar:<\/strong>/, id);
+    assert.match(q.s, /facit-rubrik/, id);
+    assert.doesNotMatch(q.s, /Nyckelidé|Steg 1:|\\Rightarrow|\\quad|Sätt in x-värdet i funktionsuttrycket|Gör samma sak i båda leden|När \\\(x\\\) multipliceras med \\\(t\\\)|[^{]\d,\d\d?\]/, id);
+    assert.equal((q.s.match(/<li>/g) || []).length, (q.s.match(/<li><p class="facit-rubrik">/g) || []).length, id);
+    assert.doesNotMatch(q.t.replace(/<svg[\s\S]*?<\/svg>/g, ''), /(^|[\s>])[axyr](?=[\s<?.,-])|ursprungliga värdet på/, id);
+    const k = text(q.ledtrad); lt.set(k, (lt.get(k) || []).concat(id));
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+  assert.match(bank.find(x => x.id === '2.413').t, /För ett visst \\\(x\\\)-värde är \\\(y=20\\\)/);
+});
