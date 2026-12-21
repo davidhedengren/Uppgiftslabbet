@@ -21,6 +21,9 @@ test('3.476–3.482: lindning med främre och bakre halvvarv i stället för lik
     // ledningarna finns kvar: upptill vid första varvet och nedtill vid sista
     assert.match(t, /<line x1="95\.0" y1="59\.0" x2="40\.0" y2="59\.0"/, id);
     assert.match(t, /<line x1="335\.5" y1="151\.0" x2="400\.0" y2="151\.0"/, id);
+    // strömmens riktning syns: pil in i spolen upptill till vänster och ut nedtill till höger
+    assert.match(t, /<polygon data-strompil="1" points="77\.0,59\.0 63\.0,53\.0 63\.0,65\.0"/, id);
+    assert.match(t, /<polygon data-strompil="1" points="379\.0,151\.0 365\.0,145\.0 365\.0,157\.0"/, id);
   }
   // järnkärnan ligger mellan bakre och främre halvvarven
   const t = q('3.479').t;

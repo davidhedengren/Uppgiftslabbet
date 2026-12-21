@@ -5,6 +5,7 @@ främre halvvarv mörka och tjocka, bakre halvvarv ljusa och tunna, utan pil ova
 
 - 3.476–3.482: varven var lika ellipser utan fram- och baksida. De ritas om som en lindning i
   samma stil som 3.97. I 3.479 ligger järnkärnan mellan bakre och främre halvvarven.
+  Pilar på ledningarna visar strömmens riktning (in upptill till vänster, ut nedtill till höger).
 - 3.34, 3.63, 3.70, 3.99, 3.102: spolen är redan ritad som i 3.97, men en strömpil låg ovanpå
   mittvarvet. Pilen flyttas till den vänstra ledningen (strömmen går upp mot spolen från
   batteriets pluspol). Lindningen och fysiken är oförändrade: spolens högra ände är nordpol.
@@ -75,6 +76,19 @@ def ny_ellipsfigur(svg):
     return ny[:ram.end()] + bak + ny[ram.end():]
 
 
+def strompilar(svg):
+    """Pilar på båda ledningarna i strömmens riktning: in i spolen upptill till vänster, ut nedtill
+    till höger (tillagt 2026-12-21: läraren vill att strömmens riktning syns, inte bara storleken)."""
+    if 'data-strompil' in svg:
+        return svg
+    assert '<line x1="95.0" y1="59.0" x2="40.0" y2="59.0"' in svg
+    assert '<line x1="335.5" y1="151.0" x2="400.0" y2="151.0"' in svg
+    pilar = ''.join(
+        f'<polygon data-strompil="1" points="{x + 7:.1f},{y:.1f} {x - 7:.1f},{y - 6:.1f} {x - 7:.1f},{y + 6:.1f}" '
+        f'fill="#b54b42"/>' for x, y in ((70.0, 59.0), (372.0, 151.0)))
+    return svg.replace('</svg>', pilar + '</svg>')
+
+
 PIL_RE = re.compile(r'<line x1="[\d.]+" y1="92\.866" x2="[\d.]+" y2="[\d.]+" stroke="#223047" stroke-width="2\.8"/>'
                     r'<polygon points="[^"]*" fill="#223047"/>'
                     r'<text x="[\d.]+" y="175\.00" font-family="Arial, sans-serif" font-size="17" fill="#223047" '
@@ -139,7 +153,7 @@ def main():
         svgs = re.findall(r'<svg.*?</svg>', u['t'], re.S)
         assert len(svgs) == 1 and json.dumps(u, ensure_ascii=False).count('<svg') == 1, uid
         gammal = svgs[0]
-        ny = ny_ellipsfigur(gammal) if uid in ELLIPSER else flytta_pil(gammal, uid)
+        ny = strompilar(ny_ellipsfigur(gammal)) if uid in ELLIPSER else flytta_pil(gammal, uid)
         byten.append((uid, gammal, ny))
     u = d['3.70']
     byten.append(('3.70', 'Strömriktningen är markerad på lindningen.', 'Strömriktningen är markerad i ledningen.'))

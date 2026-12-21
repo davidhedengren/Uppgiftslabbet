@@ -18,6 +18,8 @@ inom varje uppgifts objekt, eftersom 3.63 och 3.102 har exakt samma figur.
 - **3.476–3.482:** varven var 14 lika ellipser utan fram- och baksida. De har ritats om som en lindning med
   11 varv i 3.97:s stil. Ledningarna sitter kvar upptill vid första varvet och nedtill vid sista. I 3.479
   ligger järnkärnan mellan de bakre och främre halvvarven, så att den syns inne i spolen.
+  Läraren ville att strömmens riktning ska synas, inte bara storleken. Därför har båda ledningarna
+  fått en röd pil: in i spolen upptill till vänster och ut nedtill till höger.
 - **3.34, 3.63, 3.70, 3.99 och 3.102:** spolen var redan ritad som i 3.97, men en strömpil med ”I” låg ovanpå
   mittvarvet. Pilen sitter nu på den vänstra ledningen och pekar uppåt mot spolen, från batteriets pluspol.
   I 3.34 står ”I = 2,0 A” vid pilen, i stället för den lösa texten ”2,0 A”. Lindningen och batteriets poler är
