@@ -1690,3 +1690,445 @@ test('representationer (2.660–2.752): rubriker och ledtrådar för just uppgif
   for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
   assert.match(bank.find(q => q.id === '2.719').s, /\\\(\(0,\\ 1\)\\\)/);
 });
+
+test('representationer (2.765–2.822): egna rubriker i ritningsuppgifterna och inga pronomen', () => {
+  const omr = bank.filter(q => q.omr === 'representationer' && q.id.startsWith('2.') && Number(q.id.split('.')[1]) >= 765);
+  assert.equal(omr.length, 58);
+  assert.equal(bank.filter(q => q.omr === 'representationer').length, 187);
+  const lt = new Map();
+  for (const q of omr) {
+    assert.doesNotMatch(JSON.stringify(q), /\b(han|hon|Han|Hon|hans|hennes|[Ee]leven|[Ee]levens|[Ee]n elev)\b/, q.id);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.doesNotMatch(s, /facit-rubrik">(Varje kolumn i tabellen är en punkt|Pricka in punkterna: först i sidled|Punkterna ligger på en rät linje, så dra|Kontrollera de andra formlerna|Pröva med talparen i tabellen|Läs av två punkter på grafen|Lös ekvationen|Kontrollera talparen)/, q.id);
+      assert.doesNotMatch(s, /\\qquad|\\quad\\Rightarrow|\\ \\Rightarrow\\ /, q.id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(q.id + (d.etikett || ''))); }
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+});
+
+test('definitionsmangd_vardemangd: steglistor med rubriker, egna ledtrådar och inga råa olikhetstecken', () => {
+  const omr = bank.filter(q => q.omr === 'definitionsmangd_vardemangd');
+  assert.equal(omr.length, 45);
+  assert.ok(omr.filter(q => q.ändrad === 'kvalitetslyft fas 5 2026-12-16').length >= 44);
+  const lt = new Map();
+  for (const q of omr) {
+    assert.doesNotMatch(JSON.stringify(q), /\b(han|hon|Han|Hon|hans|hennes|[Ee]leven|[Ee]levens|[Ee]n elev)\b/, q.id);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.doesNotMatch(s, /Steg 1:|<strong>Svar<\/strong>|Definitionsmängd: de x-värden som får användas/, q.id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/<li><p class="facit-rubrik">/g) || []).length, q.id);
+      for (const m of s.matchAll(/\\\((.*?)\\\)|\\\[(.*?)\\\]/g)) assert.doesNotMatch((m[1] || m[2]).replace(/<[^>]*>/g, ''), /[<>]/, q.id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(q.id + (d.etikett || ''))); }
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+});
+
+test('grafisk_ekvationslosning (2.05–2.145): steglistor, formler som matematik och inga mallrader', () => {
+  const ids = ['2.05', '2.27', '2.28', '2.52', '2.96', '2.97', '2.98', '2.99', '2.100', '2.101', '2.102', '2.103', '2.104',
+    '2.105', '2.136', '2.137', '2.138', '2.139', '2.140', '2.141', '2.142', '2.143', '2.144', '2.145'];
+  const lt = new Map();
+  for (const id of ids) {
+    const q = bank.find(x => x.id === id);
+    assert.equal(q.omr, 'grafisk_ekvationslosning', id);
+    assert.equal(q.ändrad, 'kvalitetslyft fas 5 2026-12-16', id);
+    const synlig = q.t.replace(/<svg[\s\S]*?<\/svg>/g, '').replace(/\\\(.*?\\\)/g, '');
+    assert.doesNotMatch(synlig, /[a-z]\([a-z0-9 −-]+\) ?[=≥]|y = \d/, id);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.doesNotMatch(s, /Kontrollera ditt resonemang|Lös ekvationen grafiskt: läs av|x-koordinaten i graferna skärningspunkt/, id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/<li><p class="facit-rubrik">/g) || []).length, id);
+      for (const m of s.matchAll(/\\\((.*?)\\\)|\\\[(.*?)\\\]/g)) assert.doesNotMatch((m[1] || m[2]).replace(/<[^>]*>/g, ''), /[<>]/, id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(id + (d.etikett || ''))); }
+    }
+    if (q.kurs.includes('1a')) assert.doesNotMatch(JSON.stringify(q), /funktionsvärde|funktionsuttryck|riktningskoefficient/, id);
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+});
+
+test('grafisk_ekvationslosning (2.242–2.645, 6.12–6.72): egna ledtrådar i drillserien och inga dubbla kontrollrader', () => {
+  const omr = bank.filter(q => q.omr === 'grafisk_ekvationslosning');
+  assert.equal(omr.length, 68);
+  assert.ok(omr.filter(q => q.ändrad === 'kvalitetslyft fas 5 2026-12-16').length >= 61);
+  const lt = new Map();
+  for (const q of omr) {
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.doesNotMatch(s, /Kontrollera ditt resonemang|Lös ekvationen grafiskt: läs av|läs av där grafen skär x-axeln|Gå längs den streckade linjen|<p>Kontroll: |\\Rightarrow|\\quad\\text\{eller\}/, q.id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/<li><p class="facit-rubrik">/g) || []).length, q.id);
+      for (const m of s.matchAll(/\\\((.*?)\\\)|\\\[(.*?)\\\]/g)) assert.doesNotMatch((m[1] || m[2]).replace(/<[^>]*>/g, ''), /[<>]/, q.id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(q.id + (d.etikett || ''))); }
+    }
+    if (q.kurs.includes('1a')) assert.doesNotMatch(JSON.stringify(q), /funktionsvärde|funktionsuttryck|riktningskoefficient/, q.id);
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+});
+
+test('linjara_funktioner (2.06–2.329): steglistor med rubriker och egna ledtrådar i delkorten', () => {
+  const ids = ['2.06', '2.29', '2.30', '2.31', '2.106', '2.107', '2.108', '2.109', '2.110', '2.111', '2.112', '2.113', '2.114',
+    '2.115', '2.146', '2.147', '2.148', '2.149', '2.150', '2.151', '2.152', '2.153', '2.154', '2.155', '2.236', '2.239', '2.243',
+    '2.248', '2.254', '2.256', '2.259', '2.266', '2.320', '2.321', '2.322', '2.323', '2.324', '2.325', '2.326', '2.327', '2.328', '2.329'];
+  const lt = new Map();
+  for (const id of ids) {
+    const q = bank.find(x => x.id === id);
+    assert.equal(q.omr, 'linjara_funktioner', id);
+    assert.doesNotMatch(q.t, /\\qquad/, id);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.match(s, /facit-rubrik/, id);
+      assert.doesNotMatch(s, /Steg 1:|Så läser du av det|\\qquad|\\quad\\Rightarrow/, id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/<li><p class="facit-rubrik">/g) || []).length, id);
+      const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(id + (d.etikett || '')));
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+});
+
+test('linjara_funktioner (2.409–2.764, 8.10): steglistor, egna ledtrådar för k och m och inget ”en elev”', () => {
+  const ids = ['2.409', '2.410', '2.437', '2.438', '2.439', '2.440', '2.441', '2.442', '2.474', '2.475', '2.476', '2.477',
+    '2.478', '2.479', '8.10', '2.733', '2.754', '2.759', '2.764'];
+  const lt = new Map();
+  for (const id of ids) {
+    const q = bank.find(x => x.id === id);
+    assert.equal(q.omr, 'linjara_funktioner', id);
+    assert.doesNotMatch(q.t, /[Ee]levens?\b|en elev\b/, id);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.match(s, /facit-rubrik/, id);
+      assert.doesNotMatch(s, /Nyckelidé|Steg 1:|Slutsats:|<strong>Skilj|k = −|\\qquad|\\Rightarrow/, id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/<li><p class="facit-rubrik">/g) || []).length, id);
+      for (const m of s.matchAll(/\\\((.*?)\\\)|\\\[(.*?)\\\]/g)) assert.doesNotMatch((m[1] || m[2]).replace(/<[^>]*>/g, ''), /[<>]/, id);
+      const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(id + (d.etikett || '')));
+    }
+    if (q.kurs.includes('1a')) assert.doesNotMatch(JSON.stringify(q), /funktionsvärde|funktionsuttryck|riktningskoefficient/, id);
+  }
+  assert.doesNotMatch(bank.find(x => x.id === '2.764').s, /b=-3|\+b\\\)/);
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+});
+
+test('linjara_funktioner (2.823–2.842): inga mallrubriker och en egen ledtråd i varje uppgift', () => {
+  const ids = Array.from({ length: 20 }, (_, i) => '2.' + (823 + i));
+  const lt = new Map();
+  for (const id of ids) {
+    const q = bank.find(x => x.id === id);
+    assert.equal(q.omr, 'linjara_funktioner', id);
+    assert.doesNotMatch(q.t.replace(/<svg[\s\S]*?<\/svg>/g, ''), /(^|[\s>])[kmxy](?=[\s-])/, id);
+    assert.doesNotMatch(q.s, /facit-rubrik">(Jämför med \\\(y=kx\+m\\\)|Läs av k och m|Läs av där \\\(x=0\\\)|Hur mycket ändras y per steg åt höger\?)</, id);
+    assert.equal((q.s.match(/<li>/g) || []).length, (q.s.match(/<li><p class="facit-rubrik">/g) || []).length, id);
+    const k = text(q.ledtrad); lt.set(k, (lt.get(k) || []).concat(id));
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+});
+
+test('linjara_funktioner (2.843–2.858): egna facit och ledtrådar i varje delkort', () => {
+  const ids = Array.from({ length: 16 }, (_, i) => '2.' + (843 + i));
+  const lt = new Map();
+  for (const id of ids) {
+    const q = bank.find(x => x.id === id);
+    assert.equal(q.omr, 'linjara_funktioner', id);
+    assert.equal(q.spelDelar.length, 3, id);
+    for (const f of [q.t, q.spelIntro, ...q.spelDelar.map(d => d.t)]) {
+      assert.doesNotMatch(f.replace(/<svg[\s\S]*?<\/svg>/g, ''), /(^|[\s>])[kmxy](?=[\s<?-])/, id);
+    }
+    for (const d of q.spelDelar) {
+      assert.doesNotMatch(d.s, /facit-rubrik">(Talet framför \\\(x\\\) i \\\(y=kx\+m\\\)|\\\(m\\\) är \\\(y\\\) när \\\(x=0\\\)|Läs av där \\\(x=0\\\)|Hur mycket ändras y per steg åt höger\?|Lägg till \d|Dra bort \d)</, id + d.etikett);
+      assert.equal((d.s.match(/<li>/g) || []).length, (d.s.match(/<li><p class="facit-rubrik">/g) || []).length, id);
+      const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(id + d.etikett));
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+});
+
+test('linjara_funktioner (2.859–2.878): egna rubriker och ledtrådar i insättning, avläsning och prismodeller', () => {
+  const ids = Array.from({ length: 20 }, (_, i) => '2.' + (859 + i));
+  const lt = new Map();
+  for (const id of ids) {
+    const q = bank.find(x => x.id === id);
+    assert.equal(q.omr, 'linjara_funktioner', id);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      assert.doesNotMatch(d.t.replace(/<svg[\s\S]*?<\/svg>/g, ''), /(^|[\s>])[kmxy](?=[\s<?-])/, id);
+      assert.doesNotMatch(d.s, /facit-rubrik">(Lägg till \d+|Dra bort \d+|Priset per timme|Den fasta delen av priset|Lägg till den fasta avgiften|Kostnaden för \d+ timmar|Läs av vid [^<]*|Läs av där [^<]*)</, id);
+      assert.doesNotMatch(d.s, /1 timmar|\d\/\d/, id);
+      assert.equal((d.s.match(/<li>/g) || []).length, (d.s.match(/<li><p class="facit-rubrik">/g) || []).length, id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(id + (d.etikett || ''))); }
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+});
+
+test('rata_linjens_ekvation (2.07–2.165): steglistor med egna rubriker och ledtrådar', () => {
+  const ids = ['2.07', '2.17', '2.32', '2.33', '2.45', '2.47', '2.49', '2.51', '2.116', '2.117', '2.118', '2.119', '2.120',
+    '2.121', '2.122', '2.123', '2.124', '2.125', '2.156', '2.157', '2.158', '2.159', '2.160', '2.161', '2.162', '2.163',
+    '2.164', '2.165'];
+  const lt = new Map();
+  for (const id of ids) {
+    const q = bank.find(x => x.id === id);
+    assert.equal(q.omr, 'rata_linjens_ekvation', id);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.match(s, /facit-rubrik/, id);
+      assert.match(s, /facit-svar/, id);
+      assert.doesNotMatch(s, /Steg 1:|\\Rightarrow|\\quad|Räta linjens ekvation: \\\(y=kx\+m\\\), där|Sätt in x i linjens ekvation/, id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/<li><p class="facit-rubrik">/g) || []).length, id);
+      for (const m of s.matchAll(/\\\((.*?)\\\)|\\\[(.*?)\\\]/g)) assert.doesNotMatch((m[1] || m[2]).replace(/<[^>]*>/g, ''), /[<>]|&[lg]t;/, id);
+      assert.doesNotMatch(d.ledtrad || '', /&[lg]t;|formelbladet/, id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(id + (d.etikett || ''))); }
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+});
+
+test('rata_linjens_ekvation (2.176–2.485): steglistor, grafisk lösning i 2.212 och rättad decimal i 2.422', () => {
+  const ids = ['2.176', '2.177', '2.178', '2.179', '2.180', '2.181', '2.182', '2.183', '2.184', '2.185', '2.206', '2.207',
+    '2.208', '2.209', '2.210', '2.211', '2.212', '2.213', '2.214', '2.215', '2.421', '2.422', '2.423', '2.424', '2.447',
+    '2.456', '2.457', '2.480', '2.481', '2.482', '2.483', '2.484', '2.485'];
+  const lt = new Map();
+  for (const id of ids) {
+    const q = bank.find(x => x.id === id);
+    assert.equal(q.omr, 'rata_linjens_ekvation', id);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.match(s, /facit-rubrik/, id);
+      assert.match(s, /facit-svar/, id);
+      assert.doesNotMatch(s, /Steg 1:|Nyckelidé|Metod:|\\Rightarrow|\\quad|Räta linjens ekvation: \\\(y=kx\+m\\\), där/, id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/<li><p class="facit-rubrik">/g) || []).length, id);
+      for (const m of s.matchAll(/\\\((.*?)\\\)|\\\[(.*?)\\\]/g)) assert.doesNotMatch((m[1] || m[2]).replace(/<[^>]*>/g, ''), /[<>]|&[lg]t;/, id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(id + (d.etikett || ''))); }
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+  const q212 = bank.find(x => x.id === '2.212');
+  assert.equal(q212.geogebra, true);
+  assert.match(q212.s, /<svg/);
+  assert.doesNotMatch(bank.find(x => x.id === '2.422').s, /\(-0,5\)/);
+});
+
+test('bestamma_linjar_funktion (2.08–2.175): steglistor, grafisk lösning i 2.134 och 2.174, inga &lt; i 2.132', () => {
+  const ids = ['2.08', '2.34', '2.35', '2.46', '2.48', '2.50', '2.55', '2.66', '2.68', '2.70', '2.126', '2.127', '2.128',
+    '2.129', '2.130', '2.131', '2.132', '2.133', '2.134', '2.135', '2.166', '2.167', '2.168', '2.169', '2.170', '2.171',
+    '2.172', '2.173', '2.174', '2.175'];
+  const lt = new Map();
+  for (const id of ids) {
+    const q = bank.find(x => x.id === id);
+    assert.equal(q.omr, 'bestamma_linjar_funktion', id);
+    if (q.kurs.includes('1a')) assert.doesNotMatch(q.t + q.s + q.ledtrad, /riktningskoefficient|funktionsvärde|funktionsuttryck/i, id);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.match(s, /facit-rubrik/, id);
+      assert.match(s, /facit-svar/, id);
+      assert.doesNotMatch(s, /Steg 1:|Nyckelidé|Metod:|\\Rightarrow|\\quad|formelbladets/, id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/<li><p class="facit-rubrik">/g) || []).length, id);
+      for (const m of s.matchAll(/\\\((.*?)\\\)|\\\[(.*?)\\\]/g)) assert.doesNotMatch((m[1] || m[2]).replace(/<[^>]*>/g, ''), /[<>]|&[lg]t;/, id);
+      assert.doesNotMatch(d.t || '', /\\qquad/, id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(id + (d.etikett || ''))); }
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+  for (const id of ['2.134', '2.174']) {
+    const q = bank.find(x => x.id === id);
+    assert.equal(q.geogebra, true, id);
+    assert.match(q.s, /<svg/, id);
+  }
+});
+
+test('bestamma_linjar_funktion (2.216–2.491): steglistor, egna ledtrådar och förklarade flerval', () => {
+  const ids = ['2.216', '2.217', '2.218', '2.219', '2.220', '2.221', '2.222', '2.223', '2.224', '2.225', '2.240', '2.251',
+    '2.260', '2.265', '2.332', '2.333', '2.336', '2.338', '2.381', '2.382', '2.383', '2.384', '2.385', '2.386', '2.387',
+    '2.388', '2.389', '2.390', '2.432', '2.433', '2.434', '2.435', '2.436', '2.444', '2.486', '2.487', '2.488', '2.489',
+    '2.490', '2.491'];
+  const lt = new Map();
+  for (const id of ids) {
+    const q = bank.find(x => x.id === id);
+    assert.equal(q.omr, 'bestamma_linjar_funktion', id);
+    if (q.kurs.includes('1a')) assert.doesNotMatch(q.t + q.s + q.ledtrad, /riktningskoefficient|funktionsvärde|funktionsuttryck/i, id);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.match(s, /facit-rubrik/, id);
+      assert.match(s, /facit-svar/, id);
+      assert.doesNotMatch(s, /Steg 1:|Nyckelidé|Metod:|\\Rightarrow|\\quad|facit-metod/, id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/<li><p class="facit-rubrik">/g) || []).length, id);
+      for (const m of s.matchAll(/\\\((.*?)\\\)|\\\[(.*?)\\\]/g)) assert.doesNotMatch((m[1] || m[2]).replace(/<[^>]*>/g, ''), /[<>]|&[lg]t;/, id);
+      assert.doesNotMatch((d.t || '') + (d.ledtrad || ''), /\\qquad|&[lg]t;|(^|[\s>])[kmxy](?=[\s<?.,-])/, id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(id + (d.etikett || ''))); }
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+  assert.match(bank.find(x => x.id === '2.488').s, /k=0\{,\}5\\\) och \\\(m=1\{,\}5/);
+});
+
+test('bestamma_linjar_funktion (2.549–2.763, 8.15): egna rubriker och ledtrådar, också i Ma1a-tabellerna', () => {
+  const ids = ['2.549', '8.15', '2.620', '2.621', '2.622', '2.623', '2.624', '2.625', '2.626', '2.627', '2.628', '2.629',
+    '2.630', '2.631', '2.651', '2.652', '2.653', '2.654', '2.655', '2.665', '2.673', '2.678', '2.684', '2.687', '2.708',
+    '2.737', '2.742', '2.743', '2.744', '2.746', '2.748', '2.751', '2.753', '2.755', '2.756', '2.757', '2.758', '2.760',
+    '2.761', '2.762', '2.763'];
+  const lt = new Map(), rub = new Map();
+  for (const id of ids) {
+    const q = bank.find(x => x.id === id);
+    assert.equal(q.omr, 'bestamma_linjar_funktion', id);
+    assert.match(q.s, /facit-rubrik/, id);
+    assert.match(q.s, /<strong>Svar:<\/strong>/, id);
+    assert.doesNotMatch(q.s, /Steg 1:|\\Rightarrow|\\Leftrightarrow|\\quad|Räta linjens ekvation: \\\(y=kx\+m\\\), där|Jämför två kolumner|Bestäm värdet då/, id);
+    assert.equal((q.s.match(/<li>/g) || []).length, (q.s.match(/<li><p class="facit-rubrik">/g) || []).length, id);
+    assert.doesNotMatch(q.t + q.ledtrad, /\bHon\b|\bhan\b/, id);
+    for (const m of q.s.matchAll(/facit-rubrik">(.*?)<\/p>/g)) rub.set(m[1], (rub.get(m[1]) || []).concat(id));
+    const k = text(q.ledtrad); lt.set(k, (lt.get(k) || []).concat(id));
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+  const tab = ['2.665', '2.673', '2.678', '2.684', '2.687', '2.737', '2.742'];
+  for (const [r, v] of rub) assert.ok(v.filter(id => tab.includes(id)).length <= 2, `${v}: ${r}`);
+});
+
+test('exponentialfunktioner (2.09–2.375): egna rubriker, egna ledtrådar i delkorten och inga råa olikhetstecken', () => {
+  const ids = ['2.09', '2.36', '2.37', '2.38', '2.39', '2.186', '2.187', '2.188', '2.189', '2.190', '2.191', '2.192',
+    '2.193', '2.237', '2.241', '2.249', '2.253', '2.264', '2.366', '2.367', '2.368', '2.369', '2.370', '2.371', '2.372',
+    '2.373', '2.374', '2.375'];
+  const lt = new Map();
+  for (const id of ids) {
+    const q = bank.find(x => x.id === id);
+    assert.equal(q.omr, 'exponentialfunktioner', id);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.match(s, /facit-rubrik/, id);
+      assert.doesNotMatch(s, /Förändringsfaktor: \\\(a=1\+|Exponentialfunktion: \\\(y=C\\cdot a\^x\\\), där|\\Rightarrow|\\quad/, id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/<li><p class="facit-rubrik">/g) || []).length, id);
+      for (const m of ((d.t || '') + s).matchAll(/\\\((.*?)\\\)/g)) assert.doesNotMatch(m[1], /[<>]|&[lg]t;/, id);
+      assert.doesNotMatch(d.t || '', /Svara avrundat|\bhan\b/, id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(id + (d.etikett || ''))); }
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+  assert.equal(bank.find(x => x.id === '2.193').spelDelar[2].kgInstruktion, 'Avrunda till hela tusental kronor.');
+  assert.match(bank.find(x => x.id === '2.237').s, /GeoGebra/);
+});
+
+test('exponentialfunktioner (2.401–2.547): steglistor, egna ledtrådar och avrundningskrav i kgInstruktion', () => {
+  const ids = ['2.401', '2.402', '2.403', '2.404', '2.405', '2.406', '2.411', '2.412', '2.417', '2.418', '2.419', '2.420',
+    '2.449', '2.450', '2.451', '2.452', '2.453', '2.520', '2.521', '2.522', '2.523', '2.524', '2.525', '2.547'];
+  const lt = new Map();
+  for (const id of ids) {
+    const q = bank.find(x => x.id === id);
+    assert.equal(q.omr, 'exponentialfunktioner', id);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.match(s, /facit-rubrik/, id);
+      assert.doesNotMatch(s, /Nyckelidé|Steg 1:|\\Rightarrow|\\qquad|Exponentialfunktion: \\\(y=C\\cdot a\^x\\\), där|Förändringsfaktor: \\\(a=1\+/, id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/<li><p class="facit-rubrik">/g) || []).length, id);
+      assert.doesNotMatch((d.t || '') + (d.ledtrad || ''), /I y = C · aˣ|decimaler|(^|[\s>])[txy](?=[\s<?.,=])/, id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(id + (d.etikett || ''))); }
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+  assert.equal(bank.find(x => x.id === '2.453').kgInstruktion, 'Avrunda till tre decimaler.');
+  const k547 = bank.find(x => x.id === '2.547');
+  assert.equal(k547.kgInstruktion, 'Svara i timmar med en decimal.');
+  assert.doesNotMatch(k547.s, /2\^\{1\/3\}/);
+  assert.doesNotMatch(bank.find(x => x.id === '2.453').s, /sqrt\[4\]/);
+});
+
+test('potensfunktioner (2.10–2.365): rubriker för varje uppgift, svarsrad och egna ledtrådar i delkorten', () => {
+  const ids = ['2.10', '2.40', '2.41', '2.42', '2.194', '2.195', '2.196', '2.197', '2.198', '2.199', '2.350', '2.351',
+    '2.352', '2.353', '2.354', '2.355', '2.356', '2.357', '2.358', '2.359', '2.360', '2.361', '2.362', '2.363', '2.364',
+    '2.365'];
+  const lt = new Map();
+  for (const id of ids) {
+    const q = bank.find(x => x.id === id);
+    assert.equal(q.omr, 'potensfunktioner', id);
+    assert.match(q.s, /<strong>Svar:<\/strong>/, id);
+    assert.doesNotMatch(q.t, /(^|[\s>])[xy](?=[\s<?.,-])/, id);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.match(s, /facit-rubrik/, id);
+      assert.doesNotMatch(s, /Nyckelidé|Steg 1:|\\Rightarrow|\\qquad|\\quad|Eleven|Sätt in x-värdet i funktionsuttrycket|Gör samma sak i båda leden|Sätt in punkten<|När \\\(x\\\) multipliceras med \\\(t\\\)/, id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/<li><p class="facit-rubrik">/g) || []).length, id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(id + (d.etikett || ''))); }
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+  assert.ok(bank.find(x => x.id === '2.199').s.indexOf('Kontroll') < bank.find(x => x.id === '2.199').s.indexOf('Svar:'));
+});
+
+test('potensfunktioner (2.407–2.611): rubriker för varje uppgift, svarsrad, egna ledtrådar och tydligare frågor', () => {
+  const ids = ['2.407', '2.408', '2.413', '2.414', '2.415', '2.416', '2.454', '2.455', '2.526', '2.527', '2.528', '2.529',
+    '2.530', '2.531', '2.545', '2.546', '2.601', '2.602', '2.603', '2.604', '2.605', '2.606', '2.607', '2.608', '2.609',
+    '2.610', '2.611'];
+  const lt = new Map();
+  for (const id of ids) {
+    const q = bank.find(x => x.id === id);
+    assert.equal(q.omr, 'potensfunktioner', id);
+    assert.match(q.s, /<strong>Svar:<\/strong>/, id);
+    assert.match(q.s, /facit-rubrik/, id);
+    assert.doesNotMatch(q.s, /Nyckelidé|Steg 1:|\\Rightarrow|\\quad|Sätt in x-värdet i funktionsuttrycket|Gör samma sak i båda leden|När \\\(x\\\) multipliceras med \\\(t\\\)|[^{]\d,\d\d?\]/, id);
+    assert.equal((q.s.match(/<li>/g) || []).length, (q.s.match(/<li><p class="facit-rubrik">/g) || []).length, id);
+    assert.doesNotMatch(q.t.replace(/<svg[\s\S]*?<\/svg>/g, ''), /(^|[\s>])[axyr](?=[\s<?.,-])|ursprungliga värdet på/, id);
+    const k = text(q.ledtrad); lt.set(k, (lt.get(k) || []).concat(id));
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+  assert.match(bank.find(x => x.id === '2.413').t, /För ett visst \\\(x\\\)-värde är \\\(y=20\\\)/);
+});
+
+test('jamfora_modeller (2.11–2.349): rubriker, svarsrad, egna ledtrådar i delkorten och \\gt i formlerna', () => {
+  const ids = ['2.11', '2.43', '2.44', '2.53', '2.200', '2.201', '2.202', '2.203', '2.204', '2.205', '2.244', '2.257',
+    '2.340', '2.341', '2.342', '2.343', '2.344', '2.345', '2.346', '2.347', '2.348', '2.349'];
+  const lt = new Map();
+  for (const id of ids) {
+    const q = bank.find(x => x.id === id);
+    assert.equal(q.omr, 'jamfora_modeller', id);
+    assert.match(q.s, /<strong>Svar:<\/strong>/, id);
+    assert.doesNotMatch(q.t + JSON.stringify(q.alternativ || []), /\\\([^)]*&[lg]t;/, id);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.match(s, /facit-rubrik/, id);
+      assert.doesNotMatch(s, /Steg 1:|\\Rightarrow|\\qquad|\\propto|&[lg]t;/, id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/<li><p class="facit-rubrik">/g) || []).length, id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(id + (d.etikett || ''))); }
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+  assert.match(bank.find(x => x.id === '2.200').s, /<table class="data">/);
+});
+
+test('jamfora_modeller (2.532–2.544, 6.06–6.41): egna ledtrådar, inga enheter i formlerna och inget ord extrapolera', () => {
+  const ids = ['2.532', '2.533', '2.534', '2.535', '2.536', '2.537', '2.538', '2.539', '2.540', '2.541', '2.542', '2.543',
+    '2.544', '6.06', '6.07', '6.25', '6.26', '6.27', '6.41'];
+  const lt = new Map();
+  for (const id of ids) {
+    const q = bank.find(x => x.id === id);
+    assert.equal(q.omr, 'jamfora_modeller', id);
+    assert.match(q.s, /<strong>Svar:<\/strong>/, id);
+    assert.doesNotMatch(JSON.stringify(q), /extrapol|interpol/i, id);
+    assert.doesNotMatch(q.t, /(^|[\s>])[xy](?=[\s<?.,=-])/, id);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.match(s, /facit-rubrik/, id);
+      assert.doesNotMatch(s, /\\Rightarrow|\\qquad|facit-metod| k r\\\]/, id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/<li><p class="facit-rubrik">/g) || []).length, id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(id + (d.etikett || ''))); }
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+});
+
+test('jamfora_modeller (6.53–6.140, 8.19): rubriker och svarsrad, grafisk lösning i 6.88 och inget ord extrapolera', () => {
+  const ids = ['6.53', '6.54', '6.55', '6.56', '6.57', '6.58', '6.59', '6.60', '6.61', '6.62', '6.83', '6.84', '6.85',
+    '6.86', '6.87', '6.88', '6.89', '6.90', '6.91', '6.92', '6.133', '6.140', '8.19'];
+  for (const id of ids) {
+    const q = bank.find(x => x.id === id);
+    assert.equal(q.omr, 'jamfora_modeller', id);
+    assert.match(q.s, /<strong>Svar:<\/strong>/, id);
+    assert.doesNotMatch(JSON.stringify(q), /extrapol|interpol/i, id);
+    if (q.kurs.includes('1a')) assert.doesNotMatch(q.t + q.s + q.ledtrad, /riktningskoefficient|funktionsvärde|funktionsuttryck/i, id);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.match(s, /facit-rubrik/, id);
+      assert.doesNotMatch(s, /\\Rightarrow|\\qquad|&[lg]t;/, id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/<li><p class="facit-rubrik">/g) || []).length, id);
+    }
+  }
+  const q88 = bank.find(x => x.id === '6.88');
+  assert.match(q88.s, /<svg/);
+  assert.match(q88.s, /pq-formeln/);
+  assert.equal(q88.geogebra, true);
+  assert.match(bank.find(x => x.id === '8.19').t, /<table class="data">/);
+});

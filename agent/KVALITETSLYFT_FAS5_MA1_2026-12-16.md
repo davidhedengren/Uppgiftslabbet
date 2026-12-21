@@ -2471,3 +2471,545 @@ Kontroller:
 - Testerna som läser Ma1-banken ger samma resultat som före ändringen.
 
 Nästa: `representationer`, tredje delen (2.765–2.822).
+
+## `representationer`, tredje delen: 2.765–2.822 (58 uppgifter, 2026-12-21)
+
+Skript: `tools/bygg-fas5-ma1-representationer-c-2026-12-21.py`. 27 av 58 uppgifter ändrade; området har 187 uppgifter
+och är klart.
+
+- Ritningsuppgifterna 2.797–2.804 hade tre likadana rubriker (”Varje kolumn i tabellen är en punkt”, ”Pricka in
+  punkterna …”, ”Punkterna ligger på en rät linje …”). De beskriver nu just den tabellen, till exempel ”Fem punkter,
+  en för varje timme”, ”Pricka in \((1,\ 6)\) och \((4,\ 0)\)” och ”Linjen sjunker 2 liter per timme”.
+- ”Pröva med talparen i tabellen”, ”Kontrollera de andra formlerna”, ”Läs av två punkter på grafen”, ”Lös
+  ekvationen” och ”Kontrollera talparen” i 2.784–2.789, 2.792 och 2.807 säger nu vad som prövas, till exempel ”De
+  andra formlerna ger fel värde redan för \(x=0\)” och ”Grafen skär axlarna i \((0,\ 4)\) och \((2,\ 0)\)”.
+- 2.777 b hade samma rubrik som a; den är nu en kontroll med siffror.
+- Rader med `\qquad` och `\ \Rightarrow\ ` i 2.767, 2.770, 2.771 och 2.792 är delade i en rad per steg, så att de får
+  plats på mobil.
+- Pronomen och ”en elev” är utbytta mot namn eller omskrivna: 2.782 (Leon, texten och ledtråden skrivna om), 2.796
+  (Mia, ny ledtråd i a), 2.804 (Nora), 2.811 (Saga), 2.813 (Max), 2.815 (Nora, ny ledtråd om när två funktioner ger
+  samma \(y\)), 2.817 (Amir, texten skriven om) och 2.821 (Lin).
+- Orörda: 31 uppgifter som redan hade egna rubriker och ledtrådar. Svaren är oförändrade.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel på de 27 ändrade uppgifterna (32 kort).
+- Lösningarna visades på mobil och dator, och inga rader var för breda. 2.770 och 2.803 är granskade i mobilbild.
+- Validatorn gav inga nya fynd (51 och 139). Låst test `ma1-rita-graf-fran-tabell` går igenom.
+- Testerna som läser Ma1-banken ger samma resultat som före ändringen.
+
+Nästa: `definitionsmangd_vardemangd`.
+
+## `definitionsmangd_vardemangd` (45 uppgifter, 2026-12-21)
+
+Skript: `tools/bygg-fas5-ma1-definitionsmangd-2026-12-21.py`. 44 av 45 uppgifter ändrade. Alla uppgifter i området
+är Ma1b/Ma1c.
+
+- De flesta facit var löpande text utan rubriker. Några hade ”Steg 1:”, och i 2.80 låg svarsraderna mitt i listan. Nu
+  har alla en steglista med rubriker för just uppgiften, till exempel ”\(2x+1\) växer när \(x\) växer, så
+  ändpunkterna ger gränserna”, ”Värdet 10 finns två gånger men räknas en gång” och ”Lutningen 4 är positiv, så högra
+  ändpunkten \(x=1\) ger det största värdet”.
+- Mallrubriken ”Definitionsmängd: de x-värden som får användas. Värdemängd: de y-värden som funktionen ger” (7
+  uppgifter) är borta.
+- Fel: 2.81 hade råa `<` och `>` i facit, så att svaret visades som ”0”. Nu står \(0\lt x\lt10\).
+- Delade ledtrådar är ersatta med egna: 2.504–2.507, 2.508–2.509, 2.510–2.513 och delkorten i 2.54, 2.82 och 2.85.
+- 2.54 b hade en annan inledning än a. Nu har båda samma inledning, och b har raden ”Du kan använda att
+  \(b(h)=\frac{60}{h}\)”.
+- 2.85 b frågar nu ”Hur många vuxna måste det minst vara för att intäkten ska bli 45 000 kr?”.
+- 2.508, 2.510, 2.512 och 2.513 hade formler skrivna som vanlig text (”f(x) = x²”, ”K(x)”). De är nu satta som
+  matematik.
+- Pronomen är utbytta mot namn: 2.77 (Ida), 2.80 (Ebba) och 2.313 (Elias, i facit).
+- 2.548 har fått en värdetabell i facit.
+- 2.656–2.659 har fått rubriker som säger vad som prövas, och ”Svar:” med kolon.
+- Orörd: 2.22, som redan hade egna rubriker. Svaren är oförändrade.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel på de 44 ändrade uppgifterna (51 kort).
+- Lösningarna visades på mobil och dator. En rad i 2.80 var för bred och är delad; inga rader är nu för breda.
+  2.54 b, 2.80 och 2.548 är granskade i mobilbild.
+- Validatorn gav inga nya fynd (51 och 139).
+- Testerna som läser Ma1-banken ger samma resultat som före ändringen.
+
+Nästa: `grafisk_ekvationslosning`.
+
+## `grafisk_ekvationslosning`, första delen: 2.05–2.145 (24 uppgifter, 2026-12-21)
+
+Skript: `tools/bygg-fas5-ma1-grafisk-ekv-a-2026-12-21.py`. Alla 24 uppgifter är ändrade. Området har 68 uppgifter,
+varav 57 i Ma1a.
+
+- Alla avläsningar är kontrollerade mot figurerna, även de svåra fallen: 2.52 (exakta gränser \(\pm\frac{2}{3}\)),
+  2.101 och 2.137 (antal lösningar till \(f(x)=p\)), 2.139 och 2.145 (\(f(f(x))\)) och 2.105 (höjd över 4 m). Inga
+  svar behövde rättas.
+- Facit var löpande text, ofta med en ensam rad i `\[…\]`, eller hade mallrubriken ”Lös ekvationen grafiskt: läs av x
+  där grafen når den sökta nivån”. Nu är de steglistor som säger vad som läses av i just den grafen, till exempel
+  ”Den streckade linjen skär grafen där \(x=4\)”, ”Kalla det som står i parentesen \(u\)” och ”Ytterdelarna: höjden
+  ändras 3 på 2 steg”.
+- 2.102 och 2.138 har fått en algebraisk kontroll av avläsningen. 2.143 har ett grafiskt och ett algebraiskt steg.
+- Formler i uppgiftstexterna (”f(x) = 4”, ”y = 4”, ”t = 0”, ”f(x − 2) = 1”) är nu satta som matematik. Det gäller
+  även delkorten i 2.103.
+- Raden ”Kontrollera ditt resonemang: …” är borta ur 2.101, 2.137, 2.139 och 2.145.
+- Nya ledtrådar i 2.27, 2.99, 2.104 och delkorten i 2.103, som tidigare hade samma ledtråd.
+- Svaren är oförändrade.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (26 kort).
+- Lösningarna visades på mobil och dator, och inga rader var för breda. 2.139 är granskad i mobilbild.
+- Validatorn gav inga nya fynd (51 och 139).
+- Låst test `fellogg-2026-11-04-0757` går igenom.
+
+Nästa: `grafisk_ekvationslosning`, andra delen (2.242–2.473, 6.12–6.72 och 2.632–2.645).
+
+## `grafisk_ekvationslosning`, andra delen: 2.242–2.473, 6.12–6.72 och 2.632–2.645 (44 uppgifter, 2026-12-21)
+
+Skript: `tools/bygg-fas5-ma1-grafisk-ekv-b-2026-12-21.py`. 37 av 44 uppgifter ändrade; området har 68 uppgifter och är
+klart.
+
+- Alla avläsningar är kontrollerade mot figurerna, och alla digitala svar är omräknade (till exempel 6.70:
+  skärningarna vid \(x\approx3{,}68\) och \(x\approx15{,}46\); 6.68: \(1{,}8^{1/8}\approx1{,}0762\)). Inga svar behövde
+  rättas.
+- Drillserien 2.458–2.473 hade samma facittext (”Gå längs den streckade linjen … Läs sedan av x-koordinaten …”) och
+  samma ledtråd i varje uppgift. Nu har varje uppgift en egen ledtråd och en kontroll i rutnätet som bygger på just den
+  grafen, till exempel ”Grafen skär y-axeln vid \(-2\) och stiger 3 för varje steg åt höger: \(-2+3\cdot(-1)=-5\)”.
+  Parablerna 2.471–2.473 kontrolleras med symmetrin.
+- 6.12–6.72 hade löpande text som ”Den digitala lösaren ger …”. Nu är de steglistor som säger vilka grafer som ritas i
+  GeoGebra och som avslutas med en kontroll genom insättning. 6.68 a) löser \((1+p)^8=1{,}8\) grafiskt med
+  \(y=x^8\) och \(y=1{,}8\).
+- 2.632–2.645 hade redan rubriker. Där är dubbla rader borta (”Kontroll: …” under rubriken ”Kontrollera …” i 2.639
+  och 2.643, ”Kontroll med pq-formeln:” i 2.634, ”\(t^2\)-termerna tar ut varandra:” i 2.642), och raderna med
+  `\Rightarrow` är delade. pq-formeln står i rubriken i 2.634, 2.638 och 2.641. 2.638 kontrollerar nu med pq-formeln
+  i stället för faktorisering, och 2.641 börjar med avläsningen i grafen innan pq-formeln används som kontroll.
+- 2.633 och 2.638 hade samma ledtråd. Nu har de varsin.
+- Formler i 2.242 är satta som matematik.
+- Orörda: 2.632, 2.635, 2.636, 2.637, 2.640, 2.644 och 2.645, som redan följde facitmallen. Svaren är oförändrade.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (42 kort).
+- Lösningarna visades på mobil och dator, och inga rader var för breda. 2.641 och 6.68 är granskade i mobilbild.
+- Validatorn gav inga nya fynd (51 och 139).
+- Låsta tester `fellogg-2026-11-02-1319` och `ma1-digital-ekvationslosning-2026-10-25` går igenom.
+
+Nästa: `linjara_funktioner`.
+
+## `linjara_funktioner`, första delen: 2.06–2.329 (42 uppgifter, 2026-12-21)
+
+Skript: `tools/bygg-fas5-ma1-linjara-funktioner-a-2026-12-21.py`. 36 av 42 uppgifter ändrade. Området har 117
+uppgifter; 2.823–2.878 är serien från 2026-12-18.
+
+- Alla svar är omräknade (bland annat 2.107 djupet vid midnatt, 2.111 b \(u=150/3{,}35\approx44{,}8\), 2.151
+  \(g(8)=0{,}75\) och 2.248 de två möjliga funktionerna). Inga svar behövde rättas.
+- Facit som var löpande text, ofta med ”Steg 1:” eller ”Så läser du av det:”, är nu steglistor: 2.06, 2.30, 2.108,
+  2.111, 2.112, 2.146, 2.147, 2.149–2.152, 2.154, 2.155, 2.236, 2.248, 2.256, 2.266 och 2.320–2.329. Rubrikerna säger
+  vad som händer, till exempel ”Termen \(0{,}40i\) finns i båda leden och tar ut varandra” och ”Vinkelräta linjer:
+  \(k_f\cdot k_g=-1\)”. Riktningskoefficienten skrivs ut som \(k=\frac{\Delta y}{\Delta x}\) där den används.
+- 2.151 räknar \(g\) med \(m\) i stället för formen \(\frac12(x-6{,}5)\), som eleverna inte har mött.
+- Delkort med samma ledtråd i alla delar (2.111, 2.112, 2.149, 2.256, 2.109 a) har fått egna. I 2.29, 2.31, 2.107,
+  2.113, 2.115, 2.153 och 2.254 var huvudledtråden en kopia av ledtråden i a). Den byggs nu av delkortens ledtrådar.
+- Breda rader i uppgiftstexten (2.111 och 2.147 med `\qquad`) och i facit (2.109, 2.239, 2.155) är delade.
+- 2.259 hade mallrubriken ”Räta linjens ekvation: … där \(m\) är skärningen med y-axeln”. Den säger nu vad 72 och 6,5
+  betyder.
+- Orörda: 2.106, 2.110, 2.114, 2.148, 2.243 och 2.328, som redan följde facitmallen. Svaren är oförändrade.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (62 kort).
+- Lösningarna visades på mobil och dator. Fyra breda rader hittades och delades; inga rader är nu för breda. 2.111 b
+  är granskad i mobilbild.
+- Validatorn gav inga nya fynd (51 och 139).
+- Låsta tester (`ma1-funktionstermer`, `ma1-xy`, `pq-formeln`, `rena-uppgifter`, `svarsetiketter` med flera) går
+  igenom.
+
+Nästa: `linjara_funktioner`, andra delen (2.409–2.764 och 8.10), se nedan.
+
+## `linjara_funktioner`, andra delen: 2.409–2.764 och 8.10
+
+Byggskript: `tools/bygg-fas5-ma1-linjara-funktioner-b-2026-12-21.py`. 17 av 19 uppgifter är ändrade.
+
+- 2.438 och 2.439 hade facit med ”Nyckelidé:”, ”Steg 1:” och ”Slutsats:”. De är nu steglistor där tom tank ger
+  \(h(t)=0\) och skärningen ger \((k_1-k_2)x=0\). 2.438 avslutas med en kontroll.
+- 2.474–2.479 (k och m ur formel och graf) saknade rubriker, skrev ”k = −3” i löptext och hade två gemensamma
+  ledtrådar. Varje uppgift har nu egna rubriker och en egen ledtråd. Grafuppgifterna räknar lutningen med
+  \(k=\dfrac{\Delta y}{\Delta x}\) mellan de markerade punkterna. Avläsningarna är kontrollerade mot figurerna.
+- 2.409, 2.437 och 2.440 har nya rubriker och kontroller. Variablerna i uppgiftstexten är satta som matematik, och
+  2.409 har fått en egen ledtråd: den gamla var en kopia av 2.29 a).
+- I 2.441 och 2.442 var huvudledtråden en kopia av delkort a). Den byggs nu av delkortens ledtrådar, och 2.442 a)
+  har en ny ledtråd. 2.441 b) visar att 7 timmar räcker men inte 8. 2.442 c) har två steg som förklarar varför
+  formeln inte går att lita på.
+- 8.10 hade en trasig rubrik (`<strong>` utan slut). Facit visar nu fast och rörlig kostnad i tre steg.
+- 2.754 sätter in punkten \((4,-1)\) i \(y=-0{,}5x+m\). I 2.759 är varje ekvation delad i rader och har en
+  kontroll.
+- 2.764 skrev ”en elev … eleven” och använde \(b\) i stället för \(m\). Uppgiften handlar nu om Alva, och facit
+  skriver \(y=2x+m\).
+- Orörda: 2.410 och 2.733, som redan följde facitmallen. Svaren är oförändrade.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (22 kort).
+- Lösningarna visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd (51 och 139).
+- De låsta testerna (`ma1-representationer-urval`, `ma1-xy`, `rena-uppgifter`) och hela Ma1-sviten går igenom.
+
+Nästa: `linjara_funktioner`, tredje delen (2.823–2.878), se nedan.
+
+## `linjara_funktioner`, tredje delen: 2.823–2.842
+
+Byggskript: `tools/bygg-fas5-ma1-linjara-funktioner-c-2026-12-21.py`. Alla 20 uppgifter är ändrade.
+
+- Serien från 2026-12-18 hade samma rubriker i varje facit: ”Jämför med \(y=kx+m\)” och ”Läs av k och m” i
+  2.823–2.834, och ”Läs av där \(x=0\)” och ”Hur mycket ändras y per steg åt höger?” i 2.835–2.842. Nu säger
+  rubrikerna vad som händer i just den uppgiften, till exempel ”\(-x\) betyder \(-1\cdot x\)”, ”Byt plats på
+  termerna” och ”Från \((0,-3)\) till \((3,0)\): tre steg åt höger och tre steg uppåt”.
+- De åtta grafuppgifterna hade samma ledtråd. Nu har var och en en egen ledtråd som utgår från figuren. När
+  \(\Delta x\) inte är 1 visar facit \(k=\dfrac{\Delta y}{\Delta x}\).
+- Bokstäverna \(k\), \(m\), \(x\) och \(y\) i uppgiftstexterna är satta som matematik.
+- Figurerna är oförändrade. Axelsiffror som ligger på linjen eller på en punkt är flyttade åt sidan med flit, och
+  avläsningarna stämmer med figurerna.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (20 kort).
+- Lösningarna visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd (51 och 139).
+- Hela Ma1-sviten går igenom. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `linjara_funktioner`, 2.843–2.858 (delkort med formel, graf och tabell), se nedan.
+
+## `linjara_funktioner`: 2.843–2.858
+
+Byggskript: `tools/bygg-fas5-ma1-linjara-funktioner-d-2026-12-21.py`. Alla 16 uppgifter är ändrade (48 delkort).
+
+- Delkorten i serien hade samma rubriker (”Talet framför \(x\) i \(y=kx+m\)”, ”\(m\) är \(y\) när \(x=0\)”,
+  ”Läs av där \(x=0\)”, ”Lägg till 5”) och samma ledtrådar i flera uppgifter. Huvudledtråden var densamma i
+  2.843–2.846, i 2.847–2.848 och i 2.855–2.858. Varje delkort har nu ett facit och en ledtråd som utgår från just
+  den formeln, grafen eller tabellen. Huvudledtråden byggs av delkortens ledtrådar.
+- Insättningsdelarna visar multiplikationen först och sedan additionen, med parentes runt negativa tal. Tabell- och
+  grafdelarna som frågar efter \(y\) har en kontroll med linjens formel.
+- Bokstäverna \(k\), \(m\), \(x\) och \(y\) i uppgiftstexter, gemensamma inledningar, delkort och tabellhuvuden
+  är satta som matematik.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (64 kort).
+- Alla 48 delkort visades på mobil och dator, och inga rader är för breda. Ledtråden i 2.858 b) upprepade
+  inledningen och är omskriven.
+- Validatorn gav inga nya fynd (51 och 139).
+- Hela Ma1-sviten går igenom. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `linjara_funktioner`, 2.859–2.878 (insättning, avläsning och prismodeller), se nedan.
+
+## `linjara_funktioner`: 2.859–2.878
+
+Byggskript: `tools/bygg-fas5-ma1-linjara-funktioner-e-2026-12-21.py`. Alla 20 uppgifter är ändrade (28 kort).
+
+- Följande rubriker var mallrubriker och återkom i flera uppgifter: ”Lägg till 5”, ”Priset per timme”, ”Den fasta
+  delen av priset” och ”Lägg till den fasta avgiften”. Rubriken ”Kostnaden för 1 timmar” var dessutom felböjd. Även
+  ledtrådarna var desamma i flera uppgifter. Nu har varje facit rubriker för just den uppgiften, och varje uppgift
+  och delkort har en egen ledtråd.
+- Avläsningarna i 2.863 och 2.864 har en kontroll som utgår från de markerade punkterna. Prisformlerna i 2.868 och
+  2.875 c) och tidsuppgiften 2.878 c) slutar med en kontroll. Division skrivs som bråk.
+- \(x\) och \(y\) i uppgiftstexterna är satta som matematik.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (32 kort).
+- Alla kort visades på mobil och dator, och inga rader är för breda.
+- Validatorn gav inga nya fynd (51 och 139).
+- Hela Ma1-sviten går igenom, också `ma1a-linjara-funktioner-2026-12-18`. Det testet söker efter ”NaN” utan hänsyn
+  till skiftläge, så ordet ”innan” får inte stå i serien. Det nya testblocket fallerar på den gamla versionen.
+
+Området `linjara_funktioner` är nu klart.
+
+Nästa: `rata_linjens_ekvation` (61 uppgifter; rätta `(-0,5)` i 2.422), se nedan.
+
+## `rata_linjens_ekvation`, första delen: 2.07–2.165
+
+Byggskript: `tools/bygg-fas5-ma1-rata-linjens-ekvation-a-2026-12-21.py`. Alla 28 uppgifter är ändrade. Området gäller
+till stor del Ma1b och Ma1c, så ”riktningskoefficient” står kvar där.
+
+- 21 facit saknade rubriker och var löpande text med ”Steg 1:” och \(\Rightarrow\)-kedjor. 2.156 och 2.162 saknade
+  svarsrad. Nu är alla facit steglistor där varje ekvationsrad står för sig. Regeln står i rubriken: \(k_1\cdot
+  k_2=-1\) för vinkelräta linjer, \(k=\dfrac{\Delta y}{\Delta x}\) och \(A=\dfrac{b\cdot h}{2}\).
+- Mallrubrikerna ”Räta linjens ekvation: \(y=kx+m\), där \(m\) är skärningen med y-axeln” och ”Sätt in x i linjens
+  ekvation och jämför med punktens y” är ersatta. Delkorten i 2.51, 2.119 och 2.161 hade samma ledtråd om
+  formelbladet, och 2.32 och 2.165 upprepade huvudledtråden i varje delkort. Alla delkort har nu egna ledtrådar.
+- 2.51 c) läser själv av \(k\) och \(m\) i grafen, så delkortet går att lösa utan a) och b).
+- 2.118, 2.120, 2.156 och 2.162 slutar med en kontroll. Olikheterna i 2.118 skrivs med \(\lt\) och \(\gt\) i
+  stället för `&lt;` och `&gt;`.
+- Avläsningarna i 2.07, 2.17, 2.51, 2.122, 2.160 och 2.164 är kontrollerade mot figurerna.
+- Bokstäverna \(k\), \(m\), \(x\) och \(y\) i texter och ledtrådar är satta som matematik. Svarsraden i 2.160
+  skriver inte ”\(M:\)”, eftersom den bröts mitt i på mobil.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (43 kort).
+- Alla 38 kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd (51 och 139).
+- Hela Ma1-sviten går igenom. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `rata_linjens_ekvation`, andra delen (2.176–2.485, 33 uppgifter; rätta `(-0,5)` i 2.422), se nedan.
+
+## `rata_linjens_ekvation`, andra delen: 2.176–2.485
+
+Byggskript: `tools/bygg-fas5-ma1-rata-linjens-ekvation-b-2026-12-21.py`. Alla 33 uppgifter är ändrade.
+
+- De flesta facit var löpande text med ”Steg 1:”, ”Nyckelidé:”, ”Metod:” och \(\Rightarrow\)-kedjor. 2.182 och 2.208
+  saknade svarsrad. Nu är alla facit steglistor med regeln i rubriken: \(k=\dfrac{\Delta y}{\Delta x}\),
+  \(k=\dfrac{y_2-y_1}{x_2-x_1}\) och \(k_1\cdot k_2=-1\). 2.182 och 2.208 har delade facit för a), b) och c).
+- 2.212 leder till en andragradsekvation i parametern \(a\). Den löses nu grafiskt med en SVG-graf där nollställena
+  \(a=-2\) och \(a=1\) är markerade, och pq-formeln står som alternativ (`geogebra: true`, miniräknare tillåten).
+- 2.214 hade båda linjerna på en rad med `\qquad`, som blev för bred på mobil. Linjerna står nu i var sitt stycke.
+- 2.421 nämnde parallella linjer i en uppgift om vinkelräta linjer. 2.422 skrev `(-0,5)`, nu \(-0{,}5\).
+- Ledtråden om formelbladet i 2.179 och mallrubriken ”Räta linjens ekvation: \(y=kx+m\), där …” är ersatta. 2.447 har
+  fått en egen ledtråd.
+- Avläsningarna i 2.177, 2.185, 2.206, 2.209, 2.210 och 2.211 är kontrollerade mot figurerna. Punkter, \(k\), \(m\),
+  \(x\) och \(y\) i texterna är satta som matematik.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (44 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda. Grafen i 2.212 är granskad som bild.
+- Validatorn gav inga nya fynd, och ett äldre fynd försvann (51 och 138).
+- Hela Ma1-sviten går igenom. Det nya testblocket fallerar på den gamla versionen.
+
+Området `rata_linjens_ekvation` är nu klart.
+
+Nästa: `bestamma_linjar_funktion` (111 uppgifter), se nedan.
+
+## `bestamma_linjar_funktion`, första delen: 2.08–2.175
+
+Byggskript: `tools/bygg-fas5-ma1-bestamma-linjar-funktion-a-2026-12-21.py`. Alla 30 uppgifter är ändrade. 2.70
+omarbetades 2026-12-18 och har bara fått \(x\) och \(y\) som matematik.
+
+- De flesta facit var löpande text med ”Steg 1:”, ”Nyckelidé:”, ”Metod:” och \(\Rightarrow\)-kedjor. Nu är de
+  steglistor med regeln i rubriken. Delkorten i 2.50 och 2.130 hade samma metodtext och ledtråd om formelbladet, och
+  svarsraderna i b) och c) var uträkningar. Alla delkort har nu egna facit, svarsrader och ledtrådar.
+- Lösningarna varierar efter uppgiften: 2.133 går ett steg bakåt i tabellen till \(x=0\), 2.50 b) går fyra steg
+  bakåt från \(f(4)\), 2.173 tolkar \(m\) som plantans höjd vid start och flera uppgifter slutar med en kontroll.
+- 2.134 och 2.174 leder till \(a^2-a=0\) och \(p^2+p=0\). De löses nu grafiskt med en SVG-graf där nollställena är
+  markerade, och utbrytning står som alternativ (`geogebra: true`). Villkoren i 2.134, 2.168 och 2.174 står i
+  löptexten i stället för på en bred rad med `\qquad`.
+- 2.132 hade `&lt;` och `&gt;` i formlerna; nu \(\lt\) och \(\gt\).
+- 2.127 handlar nu om följare på ett nytt konto i stället för en abstrakt ”modell med startvärdet 120”. 2.170 och 2.173
+  säger vad \(x\) står för.
+- Ma1a-uppgifterna (2.34, 2.129, 2.172) säger ”lutningen”, inte riktningskoefficient. Punkter, \(f(x)\), \(k\),
+  \(m\), \(x\) och \(y\) i texter, tabeller och ledtrådar är satta som matematik.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (46 kort).
+- Alla 40 kort visades på mobil och dator; inga rader är för breda. Graferna i 2.134 och 2.174 är granskade som bild.
+- Validatorn gav inga nya fynd.
+- Hela Ma1-sviten går igenom. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `bestamma_linjar_funktion`, andra delen (2.216–2.491, 40 uppgifter), se nedan.
+
+## `bestamma_linjar_funktion`, andra delen: 2.216–2.491
+
+Byggskript: `tools/bygg-fas5-ma1-bestamma-linjar-funktion-b-2026-12-21.py`. Alla 40 uppgifter är ändrade.
+
+- De flesta facit var löpande text med ”Steg 1:”, ”Nyckelidé:”, `facit-metod` och \(\Rightarrow\)-kedjor. Nu är de
+  steglistor med regeln i rubriken. Delkorten i 2.218, 2.223 och 2.251 har egna facit och ledtrådar.
+- 2.486–2.491 hade samma ledtråd tre och tre, och 2.220 hade en allmän ledtråd om två punkter. Alla har nu egna
+  ledtrådar. Svarsraden i 2.488 gav hela funktionen fast frågan gällde \(k\) och \(m\).
+- Flervalen 2.381 och 2.385 förklarar nu i facit varför de andra alternativen är fel.
+- 2.216 handlar nu om en vattentank i stället för en abstrakt ”linjär modell”. 2.217 hade `&gt;` i texten, och
+  villkoren i 2.220 stod på en bred rad med `\qquad`.
+- De sex uppgifter som omarbetades 2026-12-18 (2.384, 2.386, 2.387, 2.388, 2.390, 2.433) har bara fått \(x\), \(y\),
+  \(k\) och \(m\) som matematik, även i rubriker som ”Sätt in \(x=2\) och \(y=1\)”. `ma1-xy-2026-12-18.test.js`
+  går fortfarande igenom.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (46 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma1-sviten går igenom. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `bestamma_linjar_funktion`, tredje delen (2.549–2.763 och 8.15, 41 uppgifter; Ma1a-tabellerna 2.665–2.742 har
+samma rubriker och ledtråd), se nedan.
+
+## `bestamma_linjar_funktion`, tredje delen: 2.549–2.763 och 8.15
+
+Byggskript: `tools/bygg-fas5-ma1-bestamma-linjar-funktion-c-2026-12-21.py`. Alla 41 uppgifter är ändrade.
+
+- Ma1a-tabellerna 2.665, 2.673, 2.678, 2.684, 2.687, 2.737 och 2.742 hade samma två rubriker (”Jämför två kolumner”,
+  ”Bestäm värdet då \(x=0\)”) och samma ledtråd. 2.673, 2.684 och 2.687 har dessutom samma tabell som 2.240, 2.338
+  och 2.444 för 1b/1c. Nu har de olika lösningsvägar: gå bakåt till \(x=0\) (2.673, 2.687), ta mitten mellan två
+  kolumner (2.742) och se att \(x+y=7\) i varje kolumn (2.737). Varje uppgift har en egen ledtråd.
+- 2.651–2.655 hade allmänna rubriker, räkningar i löptext och ”Svar” utan kolon. 2.620–2.631 hade mallrubriken ”Räta
+  linjens ekvation: \(y=kx+m\), där …” och \(\Rightarrow\)-kedjor. 2.549 hade en lång rad med \(\Leftrightarrow\), och
+  8.15 saknade steglista. Nu står räkningarna som formler i egna rader.
+- 2.630 förklarar varför B och C är fel. I 2.653 heter det ”Vandraren” i stället för ”Hon”.
+- Avläsningarna i 2.620–2.631, 2.743, 2.758 och 2.761 är kontrollerade mot figurerna.
+- Ma1a-uppgifterna har ingen funktionsnotation, så `ma1-xy-2026-12-18.test.js` går igenom.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (41 kort).
+- Alla kort visades på mobil och dator. En rad i 2.755 var för bred på mobil och delades.
+- Validatorn gav inga nya fynd.
+- Hela Ma1-sviten går igenom. `ma1-omgang-d-2026-10-24.test.js` fallerade redan före ändringen (1.1739 i ett annat
+  område). Det nya testblocket fallerar på den gamla versionen.
+
+Området `bestamma_linjar_funktion` (111 uppgifter) är nu klart.
+
+Nästa: `exponentialfunktioner` (52 uppgifter), se nedan.
+
+## `exponentialfunktioner`, första delen: 2.09–2.375
+
+Byggskript: `tools/bygg-fas5-ma1-exponentialfunktioner-a-2026-12-21.py`. Alla 28 uppgifter är ändrade, och svaren är
+desamma.
+
+- Mallrubrikerna ”Förändringsfaktor: \(a=1+\text{ökning}\) …” och ”Exponentialfunktion: \(y=C\cdot a^x\), där
+  \(C\) är startvärdet …” stod i många facit. Nu säger rubriken vad som händer i just uppgiften, till exempel
+  ”Förändringsfaktorn 0,82 betyder att 82 % av värdet finns kvar”.
+- Delkorten i 2.37, 2.189 och 2.192 saknade rubriker, och delkorten i 2.38, 2.190 och 2.193 hade samma metodtext eller
+  ledtråd. Alla delkort har nu egna facit och ledtrådar.
+- ”Första hela året”-frågorna 2.36 b, 2.38 b, 2.188 c och 2.237 prövar hela år på båda sidor om gränsen och har en
+  grafisk lösning i GeoGebra som alternativ.
+- 2.39, 2.188, 2.192 och 2.237 hade `<`, `>`, `&lt;` eller `&gt;` i formlerna; nu `\lt` och `\gt`.
+- 2.193: ”Svara avrundat till hela tusental kronor” står inte längre i uppgiften utan i del c:s `kgInstruktion`.
+- 2.374: ”han” blev ”Nils”, och facit visar att \(1{,}22^2\approx1{,}49\), inte 1,44.
+- Flervalen 2.253, 2.368, 2.369, 2.371 och 2.372 förklarar i facit varför de andra alternativen är fel.
+- 2.186, 2.249, 2.373, 2.374 och 2.375 har fått en kontroll.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (52 kort).
+- Alla kort visades på mobil och dator. Två rader (2.193 b och 2.375) var för breda på mobil och delades.
+- Validatorn gav inga nya fynd.
+- Hela Ma1-sviten går igenom. `ma1-verktyg-2026-10-15.test.js` fallerade redan före ändringen (0.02 i ett annat
+  område). Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `exponentialfunktioner`, andra delen (2.401–2.547 och resten, 24 uppgifter), se nedan.
+
+## `exponentialfunktioner`, andra delen: 2.401–2.547
+
+Byggskript: `tools/bygg-fas5-ma1-exponentialfunktioner-b-2026-12-21.py`. Alla 24 uppgifter är ändrade, och svaren är
+desamma.
+
+- Facit med ”Nyckelidé:”, ”Steg 1:”, \(\Rightarrow\)-kedjor och mallrubriken ”Exponentialfunktion: \(y=C\cdot
+  a^x\), där …” är nu steglistor med rubriker för varje uppgift.
+- 2.520–2.525 hade samma ledtråd (”I y = C · aˣ är C startvärdet och a förändringsfaktorn.”). Delkorten i 2.420 hade
+  samma ledtråd och facit utan uträkning. Alla har nu egna ledtrådar och facit.
+- 2.453 och 2.547 hade avrundningskravet i uppgiften; det står nu i `kgInstruktion`. Uppgifterna finns i Ma1a, så
+  2.453 löses med två kvadratrötter i stället för fjärde roten, och 2.547 jämför tre timmar i taget
+  (\(1{,}2^3=1{,}728\) mot en fördubbling) i stället för att räkna med \(2^{1/3}\). 2.547 prövar 42,6 och 42,7
+  timmar och har GeoGebra som alternativ.
+- \(t\), \(x\) och \(y\) i löptext är matematik (2.520–2.523), och flervalet 2.404 förklarar de felaktiga
+  alternativen.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (26 kort).
+- Alla kort visades på mobil och dator. En rad i 2.522 var för bred på mobil och delades.
+- Validatorn gav inga nya fynd.
+- Hela Ma1-sviten går igenom (`ma1-verktyg-2026-10-15.test.js` fallerade redan före). Det nya testblocket fallerar på
+  den gamla versionen.
+
+Området `exponentialfunktioner` (52 uppgifter) är nu klart.
+
+Nästa: `potensfunktioner` (54 uppgifter), se nedan.
+
+## `potensfunktioner`, första delen: 2.10–2.365
+
+Byggskript: `tools/bygg-fas5-ma1-potensfunktioner-a-2026-12-21.py`. Alla 26 uppgifter är ändrade, och svaren är
+desamma. Området finns bara i Ma1b och Ma1c.
+
+- Mallrubrikerna ”Sätt in x-värdet i funktionsuttrycket”, ”Gör samma sak i båda leden”, ”Sätt in punkten” och ”När
+  \(x\) multipliceras med \(t\) multipliceras \(Cx^a\) med \(t^a\)” är ersatta med rubriker för varje uppgift, till
+  exempel ”Exponenten 0,5: \(y\) multipliceras med kvadratroten ur faktorn”.
+- ”Nyckelidé:”, ”Steg 1:”, \(\Rightarrow\)- och \(\qquad\)-kedjor är borta. 2.353, 2.354 och 2.360 har fått en
+  svarsrad, och i 2.199 står kontrollen nu före svaret.
+- Delkorten i 2.194 och 2.195 hade samma ledtråd, och 2.350 och 2.352 hade samma ledtråd. Alla har nu egna.
+- 2.356 sa ”Eleven har glömt”; nu ”Tilde har glömt”. Flervalet 2.40 förklarar båda alternativen.
+- \(x\)- och \(y\)-värdet i 2.362–2.365 är matematik. De fyra uppgifterna har fortfarande samma text med olika
+  exponenter; de är kvar som de är.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (38 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma1-sviten går igenom. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `potensfunktioner`, andra delen (2.407–2.611, 28 uppgifter), se nedan.
+
+## `potensfunktioner`, andra delen: 2.407–2.611
+
+Byggskript: `tools/bygg-fas5-ma1-potensfunktioner-b-2026-12-21.py`. 27 uppgifter är ändrade, och svaren är desamma.
+
+- Mallrubrikerna är ersatta med rubriker för varje uppgift, till exempel ”Arean följer diametern i kvadrat” och
+  ”Minustecknet står utanför potensen”. 2.414, 2.416 och 2.455 har fått svarsrad.
+- 2.526–2.530 hade samma ledtråd (”Beräkna potensen först och multiplicera sedan med koefficienten.”); nu har alla
+  egna.
+- 2.413 och 2.416 var svåra att läsa (”När \(x\) multipliceras med 1,5 är det ursprungliga värdet på \(y\) 20”).
+  Nu står först \(y\)-värdet och sedan förändringen, som i 2.415.
+- 2.455 hade decimalkomma utan `{,}` i formlerna. Gulliveruppgiften 2.546 har ett facit per del.
+- 2.600 lämnades orörd, eftersom facit bestämdes vid felrapporten 2026-12-11 (`felrapporter-2026-12-11-0756.test.js`
+  kräver formeln i rubriken och en kontroll i grafen).
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (27 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma1-sviten går igenom. Det nya testblocket fallerar på den gamla versionen.
+
+Området `potensfunktioner` (54 uppgifter, 53 ändrade) är nu klart.
+
+Nästa: `jamfora_modeller` (64 uppgifter), se nedan.
+
+## `jamfora_modeller`, första delen: 2.11–2.349
+
+Byggskript: `tools/bygg-fas5-ma1-jamfora-modeller-a-2026-12-21.py`. Alla 22 uppgifter är ändrade, och svaren är
+desamma.
+
+- Facit med ”Steg 1:”, \(\Rightarrow\)-kedjor och utan rubriker är nu steglistor. I 2.200, 2.202 och 2.244 stod
+  svaret i fetstil mitt i facit utan ”Svar:”, och 2.203 och 2.347–2.349 saknade svarsrad.
+- Delkorten i 2.43, 2.44, 2.204 och 2.257 hade samma ledtråd och facit utan rubriker. Alla har nu egna.
+- 2.200 visar prövningen i en tabell (\(x\), \(2^x\), \(x^3\)) och har GeoGebra som alternativ.
+- 2.200, 2.244, 2.341 (även ett alternativ) och 2.345 hade `&gt;` eller `&lt;` i formlerna; nu `\gt` och `\lt`.
+  2.44 skrev \(s\propto v^2\), som inte ingår i Ma1a; nu \(s=k\cdot v^2\).
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (33 kort).
+- Alla kort visades på mobil och dator. Två rader (2.43 b och 2.202) var för breda på mobil och delades.
+- Validatorn gav inga nya fynd.
+- Hela Ma1-sviten går igenom (`ma1-dolda-omdomen-2026-11-02.test.js` fallerade redan före). Det nya testblocket
+  fallerar på den gamla versionen.
+
+Nästa: `jamfora_modeller`, andra delen (2.532–2.544 och 6.06–6.41, 19 uppgifter), se nedan.
+
+## `jamfora_modeller`, andra delen: 2.532–2.544 och 6.06–6.41
+
+Byggskript: `tools/bygg-fas5-ma1-jamfora-modeller-b-2026-12-21.py`. Alla 19 uppgifter är ändrade, och svaren är
+desamma.
+
+- 2.532–2.537 hade samma ledtråd, och 2.538–2.540 och 2.541–2.543 hade samma ledtråd tre och tre. Alla har nu egna.
+- I 2.538–2.540 stod ”k r” inne i formeln och metodetiketten ”A:” i facit. 2.541–2.543 hade båda modellerna på en rad
+  med `\qquad`; nu en rad per modell.
+- Flervalen 2.532–2.537 och 6.27 förklarar varför de andra alternativen är fel.
+- 6.27 sa att modellen ”extrapoleras”. Ordet används inte (användarbeslut 2026-10-22); facit räknar i stället ut
+  höjden efter 100 och 300 år.
+- 6.07 saknade svarsrad, och 6.25 och 6.41 har ett facit per del.
+- \(x\) och \(y\) i löptext är matematik (2.532, 2.533, 2.541–2.544). `ma1-dolda-modeller-2026-11-02.test.js`
+  krävde texten ”x antalet år” ordagrant; testet godtar nu också \(x\) som formel.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (21 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma1-sviten går igenom. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `jamfora_modeller`, tredje delen (6.53–6.62, 6.83–6.92, 6.133, 6.140 och 8.19, 23 uppgifter), se nedan.
+
+## `jamfora_modeller`, tredje delen: 6.53–6.140 och 8.19
+
+Byggskript: `tools/bygg-fas5-ma1-jamfora-modeller-c-2026-12-21.py`. Alla 23 uppgifter är ändrade, och svaren är
+desamma.
+
+- Ordet extrapolation är borta (användarbeslut 2026-10-22). I 6.59 säger det rätta alternativet nu att temperaturen
+  kan följa ett annat mönster senare på dagen, så att modellen är osäker långt utanför de tre timmar då den mättes;
+  facit visar \(T(24)=68\). Ledtrådarna i 6.60 och 6.84 är omskrivna på samma sätt.
+- Olikheten i 6.88 löses grafiskt: parabeln \(x(40-2x)\) och den streckade linjen \(y=150\) skär varandra i
+  \(x=5\) och \(x=15\). pq-formeln på \(x^2-20x+75=0\) står som alternativ.
+- 6.58 har ett alternativ med GeoGebra (\(x\approx13{,}2\)) efter prövningen.
+- Tabellen i 8.19 har klassen `data`, som de andra värdetabellerna.
+- Flervalen förklarar varför de andra alternativen är fel, och mallrubriker är utbytta mot rubriker för uppgiften.
+- Två rader var bredare än mobilskärmen (P(13) och P(14) i 6.58 och differenserna i 8.19). Båda är delade.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (30 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma1-sviten går igenom. Det nya testblocket fallerar på den gamla versionen.
+
+Området `jamfora_modeller` (64 uppgifter) är nu klart, och därmed hela kapitel 2. Alla områden i Ma1a är genomlästa
+en gång.
+
+Nästa: Ma2c i `uppgifterma2.js`, område för område i planeringens ordning, enligt samma arbetssätt.

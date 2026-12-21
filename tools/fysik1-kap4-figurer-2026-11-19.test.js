@@ -26,7 +26,7 @@ const FIGURER = {
   '4.74': ['b', 'c'], '4.354': null, '4.379': null, '4.753': null, '4.738': null, '4.739': null, '4.188': null,
   '4.474': null, '4.498': null, '4.887': null,
   // Newtons första lag, kraftmoment och fjädrar
-  '4.91': null, '4.97': null, '4.313': null, '4.500': null, '4.671': ['b', 'c'], '4.672': ['b', 'c'], '4.674': null, '4.172': null,
+  '4.91': null, '4.97': null, '4.313': null, '4.500': null, '4.671': null, '4.672': null, '4.674': null, '4.172': null,
   '4.451': null, '4.75': null, '4.301': null, '4.505': null, '4.508': ['a'], '4.510': null, '4.511': null,
   '4.181': null, '4.272': null, '4.308': null, '4.329': null, '4.327': null,
 };
@@ -46,10 +46,13 @@ test('kapitel 4: figuren finns i frågan och på rätt delkort', () => {
 
 test('kraftfigurerna visar de givna krafterna men inte de sökta', () => {
   for (const [id, tal] of [['4.463', ['48 kg', '72 kg']] /* nya tal 2026-12-17, fas 5 */, ['4.464', ['45 N', '15 kg']], ['4.496', ['20 N', '4,0 kg', '6,0 kg']],
-    ['4.501', ['a = 0,50 m/s²', 'koppling ?']], ['4.896', ['90 N', '10 kg', '20 kg']], ['4.477', ['40 N', '10 kg']],
+    ['4.501', ['a', '40 ton', 'lok']], ['4.896', ['90 N', '10 kg', '20 kg']], ['4.477', ['40 N', '10 kg']],
     ['4.502', ['80 N', '30°']], ['4.207', ['423 g', '257 g', 'visar ?']], ['4.217', ['75 kg', 'a = ?']], ['4.642', ['1,8 m']]]) {
     for (const s of tal) assert.ok(q(id).t.includes(`>${s}<`), `${id}: ${s}`);
   }
+  // 4.501 har accelerationen i uppgiftstexten och riktningen i bilden.
+  assert.match(q('4.501').t.replace(/<svg[\s\S]*?<\/svg>/g, ''), /0,50 m\/s².*koppling/);
+  assert.equal(q('4.501').t.match(/>40 ton</g).length, 2);
   // Normalkraft, kopplingskraft och spännkraft (svaren) är inte utritade.
   for (const id of ['4.477', '4.478', '4.502', '4.816']) assert.doesNotMatch(q(id).t.match(/<svg[\s\S]*?<\/svg>/)[0], />N</, id);
   assert.doesNotMatch(q('4.501').t, />40 kN|>20 kN/); assert.doesNotMatch(q('4.896').t, />30 N</);
@@ -74,9 +77,9 @@ test('jämvikt, moment och fjädrar: vinklar, avstånd och fjäderkonstanter st�
   assert.doesNotMatch(q('4.451').t, />200 N</); assert.doesNotMatch(q('4.505').t, />1,1/);
 });
 
-test('4.671 visar två händer om repet i arbetsbladet och i båda delkorten med bild',()=>{
+test('4.671 visar två händer om repet i arbetsbladet och i alla tre delkorten',()=>{
   const svg=fs.readFileSync(path.join(__dirname,'../agent/fy1-trissa-4.671.svg'),'utf8').trim();
   assert.match(svg,/håller i repet med båda händerna/);
   assert.ok(q('4.671').t.includes(svg));
-  assert.equal(q('4.671').spelDelar.filter(d=>d.t.includes(svg)).length,2);
+  assert.equal(q('4.671').spelDelar.filter(d=>d.t.includes(svg)).length,3);
 });

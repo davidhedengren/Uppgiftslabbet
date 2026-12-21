@@ -48,7 +48,10 @@ test('Numeriska facit har formel i rubriken och svarsraden stämmer med rättSva
   }
   assert.match(q('4.1355').s, /840 N/);
   assert.match(q('4.1362').s, /120 N/);
-  assert.match(q('4.1366').s, /420 N\. b\) 76 N/);
+  for (const [id, svar] of [['4.1360',['61 kg.', '1,6 m/s² uppåt.']], ['4.1361',['5,9 N.', '15 N.']], ['4.1366',['420 N.', '76 N.']]]) {
+    const delar = q(id).s.split('<div class="facit-del">').slice(1);
+    assert.deepEqual(delar.map(d => d.match(/<strong>Svar:<\/strong> (.*?)<\/p>/)[1]), svar, id);
+  }
 });
 
 test('Frågorna saknar konstanter, svarsinstruktioner och dolda tabellvärden', () => {
