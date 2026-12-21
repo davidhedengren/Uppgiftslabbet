@@ -2383,3 +2383,33 @@ Kontroller:
 - Testerna som läser Ma1-banken ger samma resultat som före ändringen.
 
 Nästa: `funktionsbegreppet`, andra halvan (2.226–2.519).
+
+## `funktionsbegreppet`, andra halvan: 2.226–2.519 (74 uppgifter, 2026-12-21)
+
+Skript: `tools/bygg-fas5-ma1-funktionsbegreppet-b-2026-12-21.py`. 72 av 74 uppgifter ändrade.
+
+- Facit med löpande text, ”Metod: …” eller bara en svarsrad i delkorten har fått steglistor (bland annat 2.226, 2.228,
+  2.267, 2.270, 2.271, 2.274–2.305 och 2.431). Rubrikerna säger var man läser av (”Rita den vågräta linjen \(y=3\)”,
+  ”Kalla \(x+1\) för \(u\) och lös \(f(u)=2\)”) eller vilket värde som sätts in. 2.226 a använder konjugatregeln i rubriken.
+- Mallrubrikerna ”Sätt in x-värdet i funktionsuttrycket”, ”Läs av i tabellen”, ”Läs av i grafen” och ”Lös ekvationen
+  grafiskt: läs av x …” är utbytta. Pilrader, `\qquad`-rader och breda rader är delade (2.227, 2.229, 2.258, 2.288,
+  2.306, 2.494–2.497, 2.515, 2.517, 2.519).
+- 24 uppgifter med delkort har fått egna ledtrådar per del. De fristående uppgifterna 2.492–2.494, 2.496 och 2.514–2.519, som delade en
+  allmän ledtråd, har fått ledtrådar för just den uppgiften.
+- 2.272 och 2.281: ”Har hon rätt?” blev ”Har Mira rätt?” och ”Har Linnea rätt?”. I 2.277 blev ”Elevens fel” ”Omars fel”.
+  Delkortet 2.274 b fick raden ”Du kan använda att \(f(x)=3x+1\).”
+- 2.294 (även Ma1a) löser systemet med insättning, \(b=5-a\), i stället för att subtrahera ekvationerna.
+- 2.290 förklarar symmetrin med de faktiska indata: \(-\frac13\) och \(\frac73\) ligger båda \(\frac43\) från \(x=1\).
+- Ingen ny text använder ”funktionsvärde” eller ”funktionsuttryck”.
+- Orörda: 2.273 och 2.307, som redan hade specifika rubriker och egna ledtrådar.
+- Svaren är oförändrade.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel på de 72 ändrade uppgifterna (132 kort).
+- Lösningarna visades på mobil och dator. Först var raderna i 2.227, 2.229, 2.258, 2.494, 2.515 och 2.517 för breda. Efter
+  delningen fanns inga breda rader. 2.274 b och 2.290 är granskade i mobilbild.
+- Validatorn gav inga nya fynd (51 och 139).
+- Testerna som läser Ma1-banken, `ma1-funktionstermer` inräknat, ger samma resultat som före ändringen.
+- Testet i `tools/kvalitetslyft-fas5-ma1-2026-12-16.test.js` täcker de 74 uppgifterna.
+
+Nästa: `representationer`.
