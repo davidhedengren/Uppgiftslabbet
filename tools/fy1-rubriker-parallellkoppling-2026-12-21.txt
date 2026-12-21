@@ -1,0 +1,704 @@
+## 8.16
+? Hur stor spänning ligger över varje resistor i en parallellkoppling?
+a)
+# Ohms lag: \(I=\dfrac{U}{R}\) för varje gren
+Båda resistorerna har batteriets spänning, 5,0 V.
+$ I_1=\frac{5,0}{100}=0,050~A
+$ I_2=\frac{5,0}{1000}=0,0050~A
+0,050 A = 50 mA och 0,0050 A = 5,0 mA.
+= 50 mA genom R₁ och 5,0 mA genom R₂.
+b)
+# Strömmen i huvudledningen: \(I=I_1+I_2\)
+$ I=50+5,0=55~mA
+c)
+# Parallellkoppling: \(\dfrac{1}{R}=\dfrac{1}{R_1}+\dfrac{1}{R_2}\)
+$ \frac{1}{R}=\frac{1}{100}+\frac{1}{1000}=\frac{11}{1000}
+# Vänd på bråket för att få \(R\)
+$ R=\frac{1000}{11}\approx90,9~Ω
+= 90,9 Ω.
+d)
+# Andelen av strömmen: \(\dfrac{I_1}{I}\)
+Genom R₁ går 50 mA och totalt går 55 mA.
+$ \frac{50}{55}\approx0,909
+# Ohms lag: \(I=\dfrac{U}{R}\)
+Grenarna har samma spänning. Den resistor som har minst resistans får störst ström, och det är R₁.
+= 90,9 %. R₁ leder mest ström eftersom den har minst resistans.
+
+## 8.17
+? Vilken spänning ligger över den första resistorn före och efter inkopplingen?
+a)
+# Ohms lag: \(I=\dfrac{U}{R}\)
+$ I=\frac{12}{200}=0,060~A
+0,060 A = 60 mA.
+b)
+# Parallellkoppling: \(\dfrac{1}{R}=\dfrac{1}{R_1}+\dfrac{1}{R_2}\)
+$ \frac{1}{R}=\frac{1}{200}+\frac{1}{300}=\frac{5}{600}
+# Vänd på bråket för att få \(R\)
+$ R=\frac{600}{5}=120~Ω
+c)
+# Ohms lag: \(I=\dfrac{U}{R}\)
+Ersättningsresistansen är 120 Ω.
+$ I=\frac{12}{120}=0,10~A
+0,10 A = 100 mA.
+d)
+# Ohms lag: \(I=\dfrac{U}{R}\) för den första resistorn
+Resistorn har fortfarande batteriets spänning, 12 V. Den andra grenen påverkar inte strömmen i den här.
+$ I=\frac{12}{200}=0,060~A
+0,060 A = 60 mA.
+
+## 8.19
+? Mellan vilka två punkter sitter voltmetern? Vilka andra delar sitter mellan samma punkter?
+a)
+# Spänningen \(U\) är lika över alla grenar
+Voltmetern sitter mellan samma två punkter som batteriet. Den visar batteriets spänning.
+= 6,0 V.
+b)
+# Ohms lag: \(I=\dfrac{U}{R}\) för varje gren
+Båda resistorerna har spänningen 6,0 V.
+$ I_1=\frac{6,0}{200}=0,030~A
+$ I_2=\frac{6,0}{300}=0,020~A
+0,030 A = 30 mA och 0,020 A = 20 mA.
+= 30 mA genom R₁ och 20 mA genom R₂.
+c)
+# Strömmen i huvudledningen: \(I=I_1+I_2\)
+Genom grenarna går 30 mA och 20 mA.
+$ I=30+20=50~mA
+d)
+# Parallellkoppling: \(\dfrac{1}{R}=\dfrac{1}{R_1}+\dfrac{1}{R_2}\)
+$ \frac{1}{R}=\frac{1}{200}+\frac{1}{300}=\frac{5}{600}
+# Vänd på bråket för att få \(R\)
+$ R=\frac{600}{5}=120~Ω
+
+## 8.245
+? Lägg ihop \(\dfrac{1}{R_1}\) och \(\dfrac{1}{R_2}\). Glöm inte att vända på summan.
+# Parallellkoppling: \(\dfrac{1}{R}=\dfrac{1}{R_1}+\dfrac{1}{R_2}\)
+$ \frac{1}{R}=\frac{1}{6}+\frac{1}{8}=\frac{7}{24}
+# Vänd på bråket för att få \(R\)
+$ R=\frac{24}{7}\approx3,43~Ω
+= 3,43 Ω.
+
+## 8.41
+? Bestäm först den totala strömmen. Hur stor spänning blir sedan kvar till de två parallella resistorerna?
+# Parallellkoppling: \(\dfrac{1}{R}=\dfrac{1}{R_2}+\dfrac{1}{R_3}\)
+$ \frac{1}{R}=\frac{1}{100}+\frac{1}{400}=\frac{5}{400}
+$ R=\frac{400}{5}=80~Ω
+# Seriekoppling: \(R=R_1+R_{23}\)
+$ R=100+80=180~Ω
+# Ohms lag: \(I=\dfrac{U}{R}\)
+$ I=\frac{18}{180}=0,10~A
+# Effekten i \(R_1\): \(P=RI^2\)
+Hela strömmen går genom \(R_1\).
+$ P_1=100\cdot0,10^2=1,0~W
+# Ohms lag: \(U=RI\) för parallelldelen
+$ U=80\cdot0,10=8,0~V
+# Effekten i \(R_2\) och \(R_3\): \(P=\dfrac{U^2}{R}\)
+$ P_2=\frac{8,0^2}{100}=0,64~W
+$ P_3=\frac{8,0^2}{400}=0,16~W
+= \(R_1\) utvecklar störst effekt: \(P_1=1,0\) W, \(P_2=0,64\) W och \(P_3=0,16\) W.
+
+## 8.42
+? Använd Ohms lag för hela kretsen. Hur stor resistans har parallelldelen?
+?a Använd Ohms lag för hela kretsen. Hur stor resistans har parallelldelen?
+?b Hur stor spänning ligger över \(R_1\)? Resten ligger över parallelldelen.
+a)
+# Ohms lag: \(R=\dfrac{U}{I}\) för hela kretsen
+Strömmen är 40 mA = 0,040 A.
+$ R=\frac{12}{0,040}=300~Ω
+# Seriekoppling: \(R=R_1+R_{23}\)
+\(R_1\) sitter i serie med parallelldelen.
+$ R_{23}=300-100=200~Ω
+# Parallellkoppling: \(\dfrac{1}{R_{23}}=\dfrac{1}{R_2}+\dfrac{1}{R_3}\), lös ut \(\dfrac{1}{R_3}\)
+$ \frac{1}{R_3}=\frac{1}{200}-\frac{1}{300}=\frac{1}{600}
+$ R_3=600~Ω
+= 600 Ω.
+b)
+# Ohms lag: \(U=RI\) för \(R_1\)
+$ U_1=100\cdot0,040=4,0~V
+# Spänningarna i en seriekrets: \(U=U_1+U_{23}\)
+$ U_{23}=12-4,0=8,0~V
+# Effekt i en resistans: \(P=\dfrac{U^2}{R}\)
+\(R_3\) är 600 Ω och har spänningen 8,0 V.
+$ P=\frac{8,0^2}{600}\approx0,107~W
+= 0,107 W.
+
+## 8.51
+? Hur stor spänning ligger över varje resistor i en parallellkoppling?
+a)
+# Ohms lag: \(I=\dfrac{U}{R}\) för varje gren
+Båda resistorerna har batteriets spänning, 4,7 V, och lika stor resistans.
+$ I=\frac{4,7}{470}=0,010~A
+0,010 A = 10 mA.
+= 10 mA genom var och en.
+b)
+# Strömmen i huvudledningen: \(I=I_1+I_2\)
+Genom varje gren går 10 mA.
+$ I=10+10=20~mA
+c)
+# Parallellkoppling: \(\dfrac{1}{R}=\dfrac{1}{R_1}+\dfrac{1}{R_2}\)
+$ \frac{1}{R}=\frac{1}{470}+\frac{1}{470}=\frac{2}{470}
+# Vänd på bråket för att få \(R\)
+$ R=\frac{470}{2}=235~Ω
+d)
+# Parallellkoppling: \(\dfrac{1}{R}=\dfrac{1}{R_1}+\dfrac{1}{R_2}+\dfrac{1}{R_3}\)
+$ \frac{1}{R}=\frac{1}{470}+\frac{1}{470}+\frac{1}{470}=\frac{3}{470}
+# Vänd på bråket för att få \(R\)
+$ R=\frac{470}{3}\approx157~Ω
+= 157 Ω.
+
+## 8.247
+? Lägg ihop \(\dfrac{1}{R_1}\) och \(\dfrac{1}{R_2}\). Glöm inte att vända på summan.
+# Parallellkoppling: \(\dfrac{1}{R}=\dfrac{1}{R_1}+\dfrac{1}{R_2}\)
+$ \frac{1}{R}=\frac{1}{10}+\frac{1}{12}=\frac{11}{60}
+# Vänd på bråket för att få \(R\)
+$ R=\frac{60}{11}\approx5,45~Ω
+= 5,45 Ω.
+
+## 8.249
+? Hur stor spänning ligger över varje resistor? Bestäm strömmen i en gren i taget.
+# Ohms lag: \(I=\dfrac{U}{R}\) för varje gren
+Båda resistorerna har spänningen 12 V.
+$ I_1=\frac{12}{8}=1,5~A
+$ I_2=\frac{12}{12}=1,0~A
+# Strömmen i huvudledningen: \(I=I_1+I_2\)
+$ I=1,5+1,0=2,5~A
+
+## 8.88
+? Hur stor spänning ligger över varje resistor i en parallellkoppling?
+a)
+# Spänningen \(U\) är lika över alla grenar
+Båda resistorerna sitter direkt mellan batteriets poler och har batteriets spänning.
+= 3,0 V över var och en.
+b)
+# Ohms lag: \(I=\dfrac{U}{R}\) för varje gren
+Båda resistorerna har spänningen 3,0 V.
+$ I_1=\frac{3,0}{400}=0,0075~A
+$ I_2=\frac{3,0}{600}=0,0050~A
+0,0075 A = 7,5 mA och 0,0050 A = 5,0 mA.
+= 7,5 mA genom resistorn på 400 Ω och 5,0 mA genom resistorn på 600 Ω.
+c)
+# Parallellkoppling: \(\dfrac{1}{R}=\dfrac{1}{R_1}+\dfrac{1}{R_2}\)
+$ \frac{1}{R}=\frac{1}{400}+\frac{1}{600}=\frac{5}{1200}
+# Vänd på bråket för att få \(R\)
+$ R=\frac{1200}{5}=240~Ω
+# Kontroll med Ohms lag: \(R=\dfrac{U}{I}\)
+Strömmen genom batteriet är 7,5 mA + 5,0 mA = 12,5 mA = 0,0125 A.
+$ R=\frac{3,0}{0,0125}=240~Ω
+
+## 8.91
+? Hur stor spänning ligger över varje resistor i en parallellkoppling?
+a)
+# Spänningen \(U\) är lika över alla grenar
+Båda resistorerna sitter direkt mellan batteriets poler och har batteriets spänning.
+= 9,0 V över var och en.
+b)
+# Ohms lag: \(I=\dfrac{U}{R}\) för varje gren
+Båda resistorerna har spänningen 9,0 V.
+$ I_1=\frac{9,0}{300}=0,030~A
+$ I_2=\frac{9,0}{600}=0,015~A
+0,030 A = 30 mA och 0,015 A = 15 mA.
+= 30 mA genom R₁ och 15 mA genom R₂.
+c)
+# Strömmen i huvudledningen: \(I=I_1+I_2\)
+Genom grenarna går 30 mA och 15 mA.
+$ I=30+15=45~mA
+d)
+# Parallellkoppling: \(\dfrac{1}{R}=\dfrac{1}{R_1}+\dfrac{1}{R_2}\)
+$ \frac{1}{R}=\frac{1}{300}+\frac{1}{600}=\frac{3}{600}
+# Vänd på bråket för att få \(R\)
+$ R=\frac{600}{3}=200~Ω
+
+## 8.250
+? Hur stor spänning ligger över varje resistor? Bestäm strömmen i en gren i taget.
+# Ohms lag: \(I=\dfrac{U}{R}\) för varje gren
+Båda resistorerna har spänningen 12 V.
+$ I_1=\frac{12}{10}=1,2~A
+$ I_2=\frac{12}{14}\approx0,857~A
+# Strömmen i huvudledningen: \(I=I_1+I_2\)
+$ I=1,2+0,857\approx2,06~A
+= 2,06 A.
+
+## 8.251
+? Hur stor spänning ligger över varje resistor? Bestäm strömmen i en gren i taget.
+# Ohms lag: \(I=\dfrac{U}{R}\) för varje gren
+Båda resistorerna har spänningen 12 V.
+$ I_1=\frac{12}{12}=1,0~A
+$ I_2=\frac{12}{16}=0,75~A
+# Strömmen i huvudledningen: \(I=I_1+I_2\)
+$ I=1,0+0,75=1,75~A
+
+## 8.129
+? Vad är lika för de två grenarna? Hur hänger strömmarna ihop?
+# Strömmen i huvudledningen: \(I=I_1+I_2\)
+Strömmen från batteriet delar sig i de två grenarna.
+# Ohms lag: \(I=\dfrac{U}{R}\) i varje term
+Spänningen \(U\) är lika över båda grenarna. Den är också spänningen över hela kopplingen, som har ersättningsresistansen \(R\).
+$ \frac{U}{R}=\frac{U}{R_1}+\frac{U}{R_2}
+# Dela med \(U\)
+$ \frac{1}{R}=\frac{1}{R_1}+\frac{1}{R_2}
+= \(\dfrac{1}{R}=\dfrac{1}{R_1}+\dfrac{1}{R_2}\).
+
+## 8.136
+? Lamporna är parallellkopplade. Hur stor spänning ligger över var och en?
+a)
+# Spänningen \(U\) är lika över alla grenar
+Båda lamporna sitter direkt mellan batteriets poler och har batteriets spänning.
+= 12 V över var och en.
+b)
+# Effekt: \(P=UI\), lös ut \(I\)
+$ I_1=\frac{24}{12}=2,0~A
+$ I_2=\frac{12}{12}=1,0~A
+= 2,0 A genom lampan på 24 W och 1,0 A genom lampan på 12 W.
+c)
+# Strömmen i huvudledningen: \(I=I_1+I_2\)
+Genom lamporna går 2,0 A och 1,0 A.
+$ I=2,0+1,0=3,0~A
+d)
+# Ohms lag: \(R=\dfrac{U}{I}\) för varje lampa
+Lamporna har spänningen 12 V och strömmarna 2,0 A och 1,0 A.
+$ R_1=\frac{12}{2,0}=6,0~Ω
+$ R_2=\frac{12}{1,0}=12~Ω
+= 6,0 Ω för lampan på 24 W och 12 Ω för lampan på 12 W.
+
+## 8.137
+? Hur stor spänning ligger över varje resistor? Hur hänger strömmarna ihop?
+?c Hur stor ström går genom R₂? Spänningen över den är batteriets.
+?d Du vet batteriets spänning och den totala strömmen. Använd Ohms lag för hela kretsen.
+a)
+# Ohms lag: \(I=\dfrac{U}{R}\)
+R₁ har batteriets spänning, 12 V.
+$ I_1=\frac{12}{400}=0,030~A
+0,030 A = 30 mA.
+b)
+# Strömmen i huvudledningen: \(I=I_1+I_2\), lös ut \(I_2\)
+Genom R₁ går 30 mA.
+$ I_2=45-30=15~mA
+c)
+# Ohms lag: \(R=\dfrac{U}{I}\)
+R₂ har spänningen 12 V, och strömmen är 45 − 30 = 15 mA = 0,015 A.
+$ R_2=\frac{12}{0,015}=800~Ω
+d)
+# Ohms lag: \(R=\dfrac{U}{I}\) för hela kretsen
+Den totala strömmen är 45 mA = 0,045 A.
+$ R=\frac{12}{0,045}\approx267~Ω
+# Jämför med resistorerna
+Resistorerna är 400 Ω och 800 Ω. Ersättningsresistansen är mindre än båda.
+= 267 Ω. Det är mindre än både 400 Ω och 800 Ω.
+
+## 8.139
+? Hur stor spänning ligger över varje resistor? Hur påverkas strömmen när det finns två vägar?
+a)
+# Parallellkoppling: \(\dfrac{1}{R}=\dfrac{1}{R_1}+\dfrac{1}{R_2}\)
+$ \frac{1}{R}=\frac{1}{220}+\frac{1}{330}=\frac{5}{660}
+# Vänd på bråket för att få \(R\)
+$ R=\frac{660}{5}=132~Ω
+b)
+# Ohms lag: \(I=\dfrac{U}{R}\)
+Ersättningsresistansen är 132 Ω.
+$ I=\frac{9,0}{132}\approx0,0682~A
+0,0682 A = 68,2 mA.
+c)
+# Strömmen i huvudledningen: \(I=I_1+I_2\)
+Strömmen har två vägar i stället för en. Den totala strömmen blir därför större än strömmen genom någon av resistorerna.
+# Ohms lag: \(R=\dfrac{U}{I}\)
+Större ström vid samma spänning betyder mindre resistans.
+
+## 8.141
+? Använd Ohms lag för hela kretsen först.
+?c Hur stor ström går genom parallelldelen, och hur stor spänning ligger över den? Hur delas strömmen mellan två lika stora resistorer?
+a)
+# Ohms lag: \(R=\dfrac{U}{I}\) för hela kretsen
+$ R=\frac{24}{0,20}=120~Ω
+b)
+# Ohms lag: \(U=RI\) för R₁
+Hela strömmen går genom R₁.
+$ U_1=80\cdot0,20=16~V
+# Spänningarna i en seriekrets: \(U=U_1+U_{23}\)
+Resten av spänningen ligger över parallelldelen.
+$ U_{23}=24-16=8,0~V
+c)
+# Strömmen delar sig: \(I=I_2+I_3\)
+R₂ och R₃ är lika stora, så strömmen 0,20 A delas lika.
+$ I_2=\frac{0,20}{2}=0,10~A
+# Ohms lag: \(R=\dfrac{U}{I}\)
+Spänningen över parallelldelen är 24 − 80 · 0,20 = 8,0 V.
+$ R_2=\frac{8,0}{0,10}=80~Ω
+
+## 8.142
+? Hur stor spänning ligger över varje resistor i en parallellkoppling?
+?c Använd Ohms lag för hela kretsen och jämför med formeln för parallellkoppling.
+a)
+# Ohms lag: \(I=\dfrac{U}{R}\) för varje gren
+Båda resistorerna har spänningen 12 V.
+$ I_1=\frac{12}{100}=0,12~A
+$ I_2=\frac{12}{150}=0,080~A
+0,12 A = 120 mA och 0,080 A = 80 mA.
+= 120 mA genom resistorn på 100 Ω och 80 mA genom resistorn på 150 Ω.
+b)
+# Strömmen i huvudledningen: \(I=I_1+I_2\)
+Genom grenarna går 120 mA och 80 mA.
+$ I=120+80=200~mA
+c)
+# Första sättet, Ohms lag: \(R=\dfrac{U}{I}\)
+Den totala strömmen är 200 mA = 0,20 A.
+$ R=\frac{12}{0,20}=60~Ω
+# Andra sättet, parallellkoppling: \(\dfrac{1}{R}=\dfrac{1}{R_1}+\dfrac{1}{R_2}\)
+$ \frac{1}{R}=\frac{1}{100}+\frac{1}{150}=\frac{5}{300}
+$ R=\frac{300}{5}=60~Ω
+
+## 8.155
+? Hur stor spänning ligger över varje resistor i en parallellkoppling?
+?d Använd Ohms lag för hela kretsen och jämför med formeln för parallellkoppling.
+a)
+# Spänningen \(U\) är lika över alla grenar
+Alla tre resistorerna sitter direkt mellan batteriets poler och har batteriets spänning.
+= 6,0 V över var och en.
+b)
+# Ohms lag: \(I=\dfrac{U}{R}\) för varje gren
+Alla resistorer har spänningen 6,0 V.
+$ I_1=\frac{6,0}{100}=0,060~A
+$ I_2=I_3=\frac{6,0}{200}=0,030~A
+0,060 A = 60 mA och 0,030 A = 30 mA.
+= 60 mA genom R₁ och 30 mA genom var och en av R₂ och R₃.
+c)
+# Strömmen i huvudledningen: \(I=I_1+I_2+I_3\)
+Genom grenarna går 60 mA, 30 mA och 30 mA.
+$ I=60+30+30=120~mA
+d)
+# Första sättet, Ohms lag: \(R=\dfrac{U}{I}\)
+Den totala strömmen är 120 mA = 0,12 A.
+$ R=\frac{6,0}{0,12}=50~Ω
+# Andra sättet, parallellkoppling: \(\dfrac{1}{R}=\dfrac{1}{R_1}+\dfrac{1}{R_2}+\dfrac{1}{R_3}\)
+$ \frac{1}{R}=\frac{1}{100}+\frac{1}{200}+\frac{1}{200}=\frac{4}{200}
+$ R=\frac{200}{4}=50~Ω
+
+## 8.362
+? Grenarna sitter mellan samma två punkter. Vilken storhet gäller mellan två punkter?
+# Spänningen \(U\) är lika över alla grenar
+Båda grenarna sitter mellan samma två punkter. Strömmen delar sig däremot mellan grenarna.
+
+## 8.364
+? Strömmen får två lika breda vägar. Blir resistansen större eller mindre än 15 Ω?
+# Parallellkoppling: \(\dfrac{1}{R}=\dfrac{1}{R_1}+\dfrac{1}{R_2}\)
+$ \frac{1}{R}=\frac{1}{15}+\frac{1}{15}=\frac{2}{15}
+# Vänd på bråket för att få \(R\)
+$ R=\frac{15}{2}=7,5~Ω
+
+## 8.366
+? Hur stor spänning ligger över resistorn?
+# Ohms lag: \(I=\dfrac{U}{R}\)
+Varje gren har hela spänningen, 12 V.
+$ I=\frac{12}{8,2}\approx1,46~A
+
+## 8.367
+? Strömmen in i förgreningen är lika stor som strömmarna ut tillsammans.
+# Strömmen i huvudledningen: \(I=I_1+I_2\)
+$ I=2,0+1,5=3,5~A
+
+## 8.368
+? Hur delas strömmen mellan två lika stora resistorer?
+# Strömmen i huvudledningen: \(I=I_1+I_2\)
+Resistorerna är lika stora och har samma spänning. Strömmen delas därför lika.
+$ I_1=\frac{3,4}{2}=1,7~A
+
+## 8.395
+? Koppla först alla på samma sätt: i serie och parallellt. Blanda sedan de två kopplingarna.
+# Alla i serie: \(R=R_1+R_2+R_3\)
+$ R=22+22+22=66~Ω
+# Alla parallellt: \(\dfrac{1}{R}=\dfrac{1}{R_1}+\dfrac{1}{R_2}+\dfrac{1}{R_3}\)
+$ \frac{1}{R}=\frac{3}{22}
+$ R=\frac{22}{3}\approx7,33~Ω
+# Två parallellt, i serie med den tredje
+Två lika stora resistorer parallellt ger hälften, 11 Ω.
+$ R=11+22=33~Ω
+# Två i serie, parallellt med den tredje
+Två i serie ger 44 Ω.
+$ \frac{1}{R}=\frac{1}{44}+\frac{1}{22}=\frac{3}{44}
+$ R=\frac{44}{3}\approx14,7~Ω
+
+## 8.610
+# Ohms lag: \(I=\dfrac{U}{R}\) för R₁
+$ I_1=\frac{9,0}{150}=0,060~A
+# Strömmen i huvudledningen: \(I=I_1+I_2\), lös ut \(I_2\)
+Den totala strömmen är 90 mA = 0,090 A.
+$ I_2=0,090-0,060=0,030~A
+# Ohms lag: \(R=\dfrac{U}{I}\) för R₂
+$ R_2=\frac{9,0}{0,030}=300~Ω
+
+## 8.616
+? Alla lampor har spänningen 12 V. Hur stor är deras sammanlagda effekt?
+# Den sammanlagda effekten: \(P=P_1+P_2+P_3\)
+$ P=2,4+3,6+6,0=12,0~W
+# Effekt: \(P=UI\), lös ut \(I\)
+$ I=\frac{12,0}{12}=1,0~A
+
+## 8.620
+? Strömmen in i punkten är lika stor som strömmarna ut tillsammans.
+# Kirchhoffs strömlag: \(I=I_1+I_2\), lös ut \(I_2\)
+Strömmen in i förgreningspunkten är lika stor som strömmarna ut tillsammans.
+$ I_2=0,90-0,40=0,50~A
+
+## 8.621
+# Spänningen \(U\) är lika över alla grenar
+Alla lampor sitter mellan samma två punkter som batteriet. Voltmetern visar batteriets spänning.
+
+## 8.622
+# Strömmen i huvudledningen: \(I_1=I_2+I_3\), lös ut \(I_3\)
+A₁ mäter hela strömmen. A₂ och A₃ mäter var sin gren.
+$ I_3=1,2-0,8=0,4~A
+
+## 8.623
+# Spänningen \(U\) är lika över alla grenar
+L₁ sitter i en egen gren direkt mellan batteriets poler. Spänningen över den är densamma som förut, och då är strömmen också det.
+
+## 8.624
+? Använd sambandet \(\dfrac{1}{R}=\dfrac{1}{R_1}+\dfrac{1}{R_2}\). Glöm inte att vända på summan.
+# Parallellkoppling: \(\dfrac{1}{R}=\dfrac{1}{R_1}+\dfrac{1}{R_2}\)
+$ \frac{1}{R}=\frac{1}{6,0}+\frac{1}{3,0}=\frac{3}{6,0}
+# Vänd på bråket för att få \(R\)
+$ R=\frac{6,0}{3}=2,0~Ω
+
+## 8.625
+# Parallellkoppling: \(\dfrac{1}{R}=\dfrac{1}{R_1}+\dfrac{1}{R_2}\)
+Strömmen har två vägar att gå. Det blir lättare för den än om bara resistorn på 10 Ω fanns, så resistansen är mindre än 10 Ω.
+$ \frac{1}{R}=\frac{1}{10}+\frac{1}{40}=\frac{5}{40}
+$ R=\frac{40}{5}=8,0~Ω
+
+## 8.626
+? Hur stor spänning ligger över lampan? Använd sedan Ohms lag.
+# Ohms lag: \(R=\dfrac{U}{I}\)
+Lampan har batteriets spänning, 9,0 V.
+$ R=\frac{9,0}{0,30}=30~Ω
+
+## 8.627
+? Hur delas strömmen mellan tre likadana grenar?
+# Strömmen i huvudledningen: \(I=I_1+I_2+I_3\)
+Lamporna är likadana och har samma spänning. Strömmen delas därför lika.
+$ I_1=\frac{1,5}{3}=0,50~A
+
+## 8.642
+# Parallellkoppling: \(\dfrac{1}{R}=\dfrac{1}{R_1}+\dfrac{1}{R_2}\), lös ut \(\dfrac{1}{R_2}\)
+$ \frac{1}{R_2}=\frac{1}{15}-\frac{1}{60}=\frac{3}{60}
+# Vänd på bråket för att få \(R_2\)
+$ R_2=\frac{60}{3}=20~Ω
+
+## 8.643
+# Strömmen i huvudledningen: \(I=I_1+I_2+I_3\)
+Lamporna är lika och delar strömmen lika.
+$ I_1=\frac{1,8}{3}=0,60~A
+# När en lampa går sönder: \(I=I_1+I_2\)
+De två andra lamporna har fortfarande 12 V och samma ström som förut.
+$ I=0,60+0,60=1,2~A
+
+## 8.644
+# Ohms lag: \(U=RI\) för \(R_1\)
+$ U=40\cdot0,30=12~V
+# Ohms lag: \(R=\dfrac{U}{I}\) för \(R_2\)
+Spänningen är densamma över båda grenarna.
+$ R_2=\frac{12}{0,20}=60~Ω
+
+## 8.645
+? Skriv bråken med den gemensamma nämnaren 30.
+# Parallellkoppling: \(\dfrac{1}{R}=\dfrac{1}{R_1}+\dfrac{1}{R_2}+\dfrac{1}{R_3}\)
+$ \frac{1}{R}=\frac{1}{10}+\frac{1}{15}+\frac{1}{30}=\frac{6}{30}
+# Vänd på bråket för att få \(R\)
+$ R=\frac{30}{6}=5,0~Ω
+= 5,0 Ω.
+
+## 8.646
+# Strömmen i huvudledningen: \(I=I_1+I_2+I_3+\dots\)
+Varje lampa har batteriets spänning och drar sin egen ström. Fler lampor ger större total ström.
+# Ohms lag: \(R=\dfrac{U}{I}\)
+Spänningen är densamma. När strömmen ökar är ersättningsresistansen mindre.
+
+## 8.647
+# Effekt: \(P=UI\), lös ut \(I\)
+$ I=\frac{1200}{230}\approx5,22~A
+# Strömmen i huvudledningen: \(I=I_1+I_2+I_3+\dots\)
+Tre apparater:
+$ 3\cdot5,22\approx15,7~A
+Fyra apparater:
+$ 4\cdot5,22\approx20,9~A
+Säkringen klarar 15,7 A men inte 20,9 A.
+
+## 8.648
+# Ohms lag: \(I=\dfrac{U}{R}\) för varje gren
+Båda resistorerna har spänningen 12 V.
+$ I_1=\frac{12}{30}=0,40~A
+$ I_2=\frac{12}{60}=0,20~A
+# Strömmen i huvudledningen: \(I=I_1+I_2\)
+$ I=0,40+0,20=0,60~A
+
+## 8.672
+# Parallellkoppling: \(\dfrac{1}{R}=\dfrac{1}{R_1}+\dfrac{1}{R_2}\)
+$ \frac{1}{R}=\frac{1}{20}+\frac{1}{60}=\frac{4}{60}
+$ R=\frac{60}{4}=15~Ω
+# Ohms lag: \(U=RI\) för hela kretsen
+$ U=15\cdot1,2=18~V
+# Ohms lag: \(I=\dfrac{U}{R}\) för resistorn på 20 Ω
+Spänningen är densamma över båda grenarna.
+$ I=\frac{18}{20}=0,90~A
+
+## 8.673
+# Strömmen genom en lampa
+Lamporna är likadana och delar strömmen lika.
+$ \frac{0,50}{2}=0,25~A
+# Strömmen i huvudledningen: \(I=I_1+I_2+I_3\)
+Den nya lampan har samma spänning som de andra och drar lika stor ström.
+$ I=3\cdot0,25=0,75~A
+# Ohms lag: \(R=\dfrac{U}{I}\) för hela kretsen
+$ R=\frac{9,0}{0,75}=12~Ω
+
+## 8.674
+# Strömmen i huvudledningen: \(I=I_1+I_2\), lös ut \(I_2\)
+$ I_2=1,0-0,40=0,60~A
+# Ohms lag: \(R=\dfrac{U}{I}\) för \(R_2\)
+Båda grenarna har spänningen 6,0 V.
+$ R_2=\frac{6,0}{0,60}=10~Ω
+
+## 8.675
+a)
+# Effekt: \(P=UI\), lös ut \(I\)
+Båda lamporna har spänningen 230 V och utvecklar 40 W och 60 W. Tillsammans blir det 100 W.
+$ I=\frac{100}{230}\approx0,43~A
+= 0,43 A.
+b)
+# Effekt i en resistans: \(P=\dfrac{U^2}{R}\), lös ut \(R\)
+$ R=\frac{U^2}{P}=\frac{230^2}{40}\approx1320~Ω
+= 1 320 Ω, alltså 1,32 kΩ.
+
+## 8.676
+# Kortslutning: \(I=\dfrac{U}{R}\) med \(R\approx0\)
+Ledningen har ingen resistans, och strömmen genom den blir mycket stor. Batteriet är kortslutet och kan bli varmt.
+# Spänningen \(U\) är lika över alla grenar
+Spänningen över ledningen är nästan noll. Lamporna sitter mellan samma punkter och får också nästan ingen spänning.
+
+## 8.677
+# Lika stora resistorer parallellt: \(\dfrac{1}{R}=n\cdot\dfrac{1}{150}\)
+$ R=\frac{150}{n}
+# Pröva antalet
+Sex resistorer:
+$ \frac{150}{6}=25~Ω
+Sju resistorer:
+$ \frac{150}{7}\approx21,4~Ω
+Först med sju resistorer är resistansen högst 22 Ω.
+
+## 8.707
+# Spänningen \(U\) är lika över alla grenar
+Voltmetern sitter mellan samma två ledningar som batteriet och lamporna. Den visar batteriets spänning.
+
+## 8.708
+# Strömmen i huvudledningen: \(I=I_1+I_2\)
+$ I=0,45+0,40=0,85~A
+
+## 8.709
+# Parallellkoppling: \(\dfrac{1}{R}=\dfrac{1}{R_1}+\dfrac{1}{R_2}\)
+$ \frac{1}{R}=\frac{1}{220}+\frac{1}{220}=\frac{2}{220}
+# Vänd på bråket för att få \(R\)
+$ R=\frac{220}{2}=110~Ω
+
+## 8.710
+# Spänningen \(U\) är lika över alla grenar
+Varje apparat sitter i en egen gren och får hela nätspänningen. När en gren bryts går strömmen fortfarande i de andra.
+
+## 8.711
+# Ohms lag: \(I=\dfrac{U}{R}\)
+Resistorn på 47 Ω har hela spänningen, 9,4 V.
+$ I_2=\frac{9,4}{47}=0,20~A
+
+## 8.712
+# Kirchhoffs strömlag: \(I=I_1+I_2+I_3\), lös ut \(I_3\)
+Strömmen in i förgreningspunkten är lika stor som strömmarna ut tillsammans.
+$ I_3=2,6-1,2-0,7=0,7~A
+
+## 8.713
+# Spänningen \(U\) är lika över alla grenar
+Brytaren sitter i grenen med L₂. L₁ har fortfarande batteriets spänning över sig, så strömmen genom den är densamma som förut.
+
+## 8.714
+? Skriv bråken med den gemensamma nämnaren 24. Glöm inte att vända på summan.
+# Parallellkoppling: \(\dfrac{1}{R}=\dfrac{1}{R_1}+\dfrac{1}{R_2}+\dfrac{1}{R_3}\)
+$ \frac{1}{R}=\frac{1}{8,0}+\frac{1}{24}+\frac{1}{24}=\frac{5}{24}
+# Vänd på bråket för att få \(R\)
+$ R=\frac{24}{5}=4,8~Ω
+
+## 8.715
+# Ohms lag: \(I=\dfrac{U}{R}\) för varje gren
+Båda resistorerna har spänningen 12 V.
+$ I_1=\frac{12}{24}=0,50~A
+$ I_2=\frac{12}{40}=0,30~A
+# Strömmen i huvudledningen: \(I=I_1+I_2\)
+$ I=0,50+0,30=0,80~A
+
+## 8.716
+# Strömmen i huvudledningen: \(I=I_1+I_2\), lös ut \(I_2\)
+$ I_2=0,45-0,20=0,25~A
+# Ohms lag: \(R=\dfrac{U}{I}\) för \(R_2\)
+\(R_2\) har batteriets spänning, 6,0 V.
+$ R_2=\frac{6,0}{0,25}=24~Ω
+
+## 8.717
+# Strömmen i huvudledningen: \(I=4\cdot I_1\)
+Varje lampa drar 0,18 A.
+$ I=4\cdot0,18=0,72~A
+# Ohms lag: \(R=\dfrac{U}{I}\) för hela kretsen
+$ R=\frac{9,0}{0,72}=12,5~Ω
+
+## 8.718
+# Ohms lag: \(I=\dfrac{U}{R}\) för grenen med 36 Ω
+Spänningen är 9,0 V över båda grenarna.
+$ I_2=\frac{9,0}{36}=0,25~A
+# Strömmen i huvudledningen: \(I=I_1+I_2\)
+$ I=0,30+0,25=0,55~A
+
+## 8.719
+# Parallellkoppling: \(\dfrac{1}{R}=\dfrac{1}{R_1}+\dfrac{1}{R_2}\)
+$ \frac{1}{R}=\frac{1}{10}+\frac{1}{1000}=\frac{101}{1000}
+# Vänd på bråket för att få \(R\)
+$ R=\frac{1000}{101}\approx9,9~Ω
+Nästan all ström går genom den lilla resistorn. Ersättningsresistansen är därför bara lite mindre än 10 Ω.
+= 9,9 Ω.
+
+## 8.720
+# Strömmen i huvudledningen: \(I=I_1+I_2+I_3\)
+$ I=3\cdot0,17=0,51~A
+
+## 8.721
+# Ohms lag: \(I=\dfrac{U}{R}\) för resistorn på 40 Ω
+$ I_1=\frac{12}{40}=0,30~A
+# Strömmen i huvudledningen: \(I=I_1+I_2\), lös ut \(I_2\)
+$ I_2=0,48-0,30=0,18~A
+# Ohms lag: \(R=\dfrac{U}{I}\) för \(R_2\)
+$ R_2=\frac{12}{0,18}\approx67~Ω
+= 67 Ω.
+
+## 8.722
+# Strömmen i huvudledningen: \(I=I_1+I_2\)
+Grenen med 60 Ω har 9,0 V hela tiden, så strömmen i den ändras inte. Ökningen är lika stor som strömmen i den nya grenen.
+# Ohms lag: \(I=\dfrac{U}{R}\) för grenen med 30 Ω
+$ I_2=\frac{9,0}{30}=0,30~A
+
+## 8.723
+# Ohms lag: \(I=\dfrac{U}{R}\)
+Grenarna har samma spänning. \(R_2\) har en tredjedel så stor resistans som \(R_1\) och får därför tre gånger så stor ström.
+# Strömmen i huvudledningen: \(I=I_1+I_2\)
+Strömmen fördelas på 1 + 3 = 4 lika delar, och 3 av dem går genom \(R_2\).
+$ I_2=\frac{3}{4}\cdot2,0=1,5~A
+
+## 8.724
+# Ohms lag: \(U=RI\) för L₂
+Brytaren är öppen, så ingen ström går genom L₂. Då är spänningen över L₂ noll.
+# Spänningarna i grenen: \(U=U_\text{lampa}+U_\text{brytare}\)
+Grenen har batteriets spänning, och hela spänningen ligger över brytaren.
+$ U_\text{brytare}=9,0-0=9,0~V
+
+## 8.725
+# Strömmen i huvudledningen: \(I=n\cdot I_\text{lampa}\)
+Med \(n\) lampor blir strömmen \(n\cdot0,25\) A. Den får vara högst 2,0 A.
+$ n=\frac{2,0}{0,25}=8
+Åtta lampor ger precis 2,0 A. Med nio lampor blir strömmen 2,25 A, och säkringen löser ut.
+
+## 8.726
+# Parallellkoppling: \(\dfrac{1}{R}=\dfrac{1}{R_1}+\dfrac{1}{R_2}\), lös ut \(\dfrac{1}{R_2}\)
+$ \frac{1}{R_2}=\frac{1}{20}-\frac{1}{28}=\frac{2}{140}
+# Vänd på bråket för att få \(R_2\)
+$ R_2=\frac{140}{2}=70~Ω

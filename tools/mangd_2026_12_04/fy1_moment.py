@@ -6,7 +6,7 @@ en hammares tyngdpunkt, en skottkärra, en mobil som hänger i taket, en parkeri
 med olika vikter och en planka med en låda nära ena stödet.
 
 Facit följer agent/FACITMALL.md: givet och sökt, formeln i en rubrik och en svarsrad. Momentjämvikt skrivs som
-\\(M_\\text{medurs}=M_\\text{moturs}\\), som i områdets övriga facit.
+\\(\\sum M_\\text{medurs}=\\sum M_\\text{moturs}\\), som i områdets övriga facit.
 """
 from .figurer import BLA, INK, ROD, linje, svg, text
 from .fy1_acceleration import pil
@@ -23,7 +23,7 @@ TYNG = 'Tyngdpunkt och tippning'
 KRAFT = 'Kraftmoment och momentarm'
 STOD = 'Stödkrafter och balkar'
 MOM = 'Kraftmoment: \\(M=F\\cdot l\\)'
-JMV = 'Momentjämvikt: \\(M_\\text{medurs}=M_\\text{moturs}\\)'
+JMV = 'Momentjämvikt: \\(\\sum M_\\text{medurs}=\\sum M_\\text{moturs}\\)'
 
 
 def givet(rader, sokt):
@@ -183,7 +183,7 @@ UPPG = [
            ('Punkten B', False, 'B är mitt på handtaget. Det vore tyngdpunkten om huvudet vore lika lätt som handtaget.'),
            ('Punkten C', True, 'Huvudet är mycket tyngre än handtaget, så tyngdpunkten ligger nära huvudet men lite ut på handtaget.'),
            ('Punkten D', False, 'Tyngdpunkten hamnar inte mitt i huvudet, eftersom handtaget också har en massa som drar den mot handtaget.')]),
-      [S('Tyngdpunkten ligger där hammaren balanserar: \\(M_\\text{medurs}=M_\\text{moturs}\\)',
+      [S('Tyngdpunkten ligger där hammaren balanserar: \\(\\sum M_\\text{medurs}=\\sum M_\\text{moturs}\\)',
          P('Om hammaren läggs på ett stöd i tyngdpunkten väger den jämnt.')),
        S('Den tunga delen behöver en kort momentarm', P('Järnhuvudet är tungt, så stödet måste ligga nära huvudet. '
                                                        'Handtaget är lätt men långt och drar tyngdpunkten en liten bit ut på handtaget.'))],

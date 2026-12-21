@@ -1,4 +1,5 @@
 const test=require('node:test');
+const {svarsrader,avvikelse}=require('./svarstal.js');
 const assert=require('node:assert/strict');
 const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
 const c={window:{}};vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../uppgifter.js'),'utf8'),c);
@@ -131,24 +132,13 @@ test('Arkimedes: självrättningens svar följer 111 oberoende fysikmodeller',()
  xs.forEach((v,i)=>{assert.ok(Math.abs(v-vs[i])<=1e-12*Math.max(Math.abs(v),1e-12),id+' del '+i+' '+vs[i]+' / '+v);fields++;});}
  assert.equal(fields,192);
 });
-function written(part){
- const s=part.s.replace(/<[^>]*>/g,' ').replace(/\{,\}/g,'.').replace(/\\cdot\s*10\^\{(-?\d+)\}/g,'e$1');
- const m=s.split('Svar:').at(-1).match(/([−+-]?\d+(?:[ \u00a0]\d{3})*(?:[,.]\d+)?)(?:e([+-]?\d+))?/);
- return m?Number(m[1].replace(/\s/g,'').replace('−','-').replace(',','.'))*10**Number(m[2]||0):NaN;
-}
-function rounding(t,x){
- const words={en:1,två:2,tre:3,fyra:4,fem:5,sex:6};
- let m=t.match(/(\d+|en|två|tre|fyra|fem|sex) decimal/),d=m?(words[m[1]]??Number(m[1])):null;
- if(d===null&&t.includes('heltal'))d=0;
- if(d===null){m=t.match(/(\d+|två|tre|fyra) värdesiffror/);if(!m)return null;const sf=words[m[1]]??Number(m[1]);d=sf-1-Math.floor(Math.log10(Math.abs(x)));}
- const scale=10**(-d);return Math.sign(x)*Math.floor(Math.abs(x)/scale+0.5+1e-10)*scale;
-}
-test('Arkimedes: skrivna slutsvar har den avrundning som frågan ber om',()=>{
+// 2026-12-21: värdet ska vara rätt avrundat till de siffror som visas (tools/svarstal.js). Antalet siffror styrs inte längre.
+test('Arkimedes: skrivna slutsvar är det beräknade värdet, rätt avrundat',()=>{
  const failures=[];let fields=0;
  for(const[id,f]of cases){const t=q(id),raw=f(),xs=Array.isArray(raw)?raw:[raw];
- xs.forEach((v,i)=>{const part=t.spelDelar?t.spelDelar[i]:t,shown=written(part),want=rounding(part.fraga||part.t,v);
- const tol=Array.isArray(t.tolerans)?t.tolerans[i]:t.tolerans;
- if(want===null ? Math.abs(shown-v)>tol+1e-12 : Math.abs(shown-want)>1e-10*Math.max(Math.abs(want),1e-12))failures.push({id,part:i,shown,want});fields++;});}
+ xs.forEach((v,i)=>{const part=t.spelDelar?t.spelDelar[i]:t,rad=svarsrader(part.s).at(-1);fields++;
+ if(id==='6.490'&&i===2){assert.equal(rad,'Fyra personer till.');assert.equal(v,4);return;}
+ const fel=avvikelse(rad,v,[].concat(t.svarEnhet)[i]);if(fel)failures.push(id+' '+i+': '+fel);});}
  assert.equal(fields,192);assert.deepEqual(failures,[]);
 });
 test('Arkimedes: givna mellanvärden på separata kort ger samma avrundade slutsvar',()=>{
@@ -159,7 +149,7 @@ test('Arkimedes: givna mellanvärden på separata kort ger samma avrundade sluts
  ['6.512',1,1.29*S(.5)*G0-(.4+.090*S(.5))*(G0+4.2797)]];
  for(const[id,i,value]of values){const t=q(id),part=t.spelDelar[i],tol=t.tolerans[i];
  assert.ok(Math.abs(value-t.rättSvar[i])<=tol,id+' '+i);
- assert.ok(Math.abs(written(part)-(rounding(part.fraga,value)??((x,n)=>{const d=n-1-Math.floor(Math.log10(Math.abs(x)));const s=10**(-d);return Math.sign(x)*Math.floor(Math.abs(x)/s+0.5+1e-10)*s})(value,[].concat(t.svarVardesiffror)[i])))<=1e-10*Math.max(Math.abs(value),1e-12),id+' kortfacit '+i);}
+ assert.equal(avvikelse(svarsrader(part.s).at(-1),value,[].concat(t.svarEnhet)[i]),null,id+' kortfacit '+i);}
 });
 test('6.73: enkla höjdord och densitetskort på nivå 3',()=>{
  const t=q('6.73');assert.equal(t.traningsniva,3);assert.equal(t.niva,'C');

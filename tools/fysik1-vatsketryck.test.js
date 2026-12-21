@@ -1,4 +1,5 @@
 const test=require('node:test');
+const {svarsrader,avvikelse}=require('./svarstal.js');
 const assert=require('node:assert/strict');
 const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
 const c={window:{}};vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../uppgifter.js'),'utf8'),c);
@@ -117,12 +118,12 @@ function rounding(t,x){
  if(d===null){m=t.match(/(\d+|två|tre|fyra) värdesiffror/);if(!m)return null;const sf=words[m[1]]??Number(m[1]);d=sf-1-Math.floor(Math.log10(Math.abs(x)));}
  const scale=10**(-d);return Math.sign(x)*Math.floor(Math.abs(x)/scale+0.5+1e-10)*scale;
 }
-test('Vätsketryck: skrivna slutsvar har den avrundning som frågan ber om',()=>{
+// 2026-12-21: värdet ska vara rätt avrundat till de siffror som visas (tools/svarstal.js). Antalet siffror styrs inte längre.
+test('Vätsketryck: skrivna slutsvar är det beräknade värdet, rätt avrundat',()=>{
  const failures=[];let fields=0;
  for(const[id,f]of cases){const t=q(id),raw=f(),xs=Array.isArray(raw)?raw:[raw];
- xs.forEach((v,i)=>{const part=t.spelDelar?t.spelDelar[i]:t,shown=written(part),want=rounding(part.fraga||part.t,v);
- const tol=Array.isArray(t.tolerans)?t.tolerans[i]:t.tolerans;
- if(want===null ? Math.abs(shown-v)>tol+1e-12 : Math.abs(shown-want)>1e-10*Math.max(Math.abs(want),1e-12))failures.push({id,part:i,shown,want});fields++;});}
+ xs.forEach((v,i)=>{const part=t.spelDelar?t.spelDelar[i]:t,rad=svarsrader(part.s).at(-1);fields++;
+ const fel=avvikelse(rad,v,[].concat(t.svarEnhet)[i]);if(fel)failures.push(id+' '+i+': '+fel);});}
  assert.equal(fields,141);assert.deepEqual(failures,[]);
 });
 test('Vätsketryck: nya enkla kort tränar omvandling och djupjämförelse',()=>{

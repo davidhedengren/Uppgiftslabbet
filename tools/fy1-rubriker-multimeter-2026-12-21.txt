@@ -1,0 +1,232 @@
+## 8.530
+# Uttag för spänning: COM och V
+En sladd sitter alltid i COM. Den andra ska sitta i uttaget som är märkt med V. 10A-uttaget är bara till för ström.
+
+## 8.531
+# COM är det gemensamma uttaget
+COM är en förkortning av engelskans common, gemensam. Den andra sladden flyttas beroende på vad du mäter.
+
+## 8.532
+# Jämför strömmen med mätområdet
+0,15 A = 150 mA, och det är mindre än 400 mA.
+# Välj det minsta området som räcker
+Uttaget µA mA V Ω Hz med vredet på 400 mA räcker till. 10A-uttaget fungerar också, men visar färre decimaler. Den andra sladden sitter i COM.
+
+## 8.533
+# Jämför strömmen med mätområdet
+2 A = 2000 mA, och det är mer än 400 mA.
+# Välj det uttag som klarar strömmen
+Bara 10A-uttaget klarar så stor ström. I det andra uttaget skulle mätarens säkring gå sönder. Den andra sladden sitter i COM.
+
+## 8.534
+# Kontrollera vredet
+Vredet står på V, och det är rätt för spänning.
+# Kontrollera uttagen
+Sladden i COM sitter rätt. Den andra sitter i 10A-uttaget, som bara är till för ström.
+
+## 8.535
+# Börja med det största mätområdet
+Strömmen kan vara flera ampere. I mA-uttaget skulle säkringen då gå sönder.
+# Byt om strömmen är liten
+Visar mätaren mindre än 400 mA kan du byta uttag och läge för att få fler decimaler.
+
+## 8.537
+# Resistans mäts i läget Ω
+Resistans har enheten ohm, Ω. Sladdarna ska sitta i COM och µA mA V Ω Hz.
+
+## 8.538
+# Mätområdet måste vara större än strömmen
+4000 µA = 4 mA räcker inte till 50 mA, men 400 mA gör det. Läget 10 A hör ihop med ett annat uttag.
+
+## 8.539
+# Välj det minsta området som räcker
+1,5 mA = 1500 µA ryms i området 4000 µA. Det området visar flest decimaler.
+
+## 8.540
+# OL betyder att värdet är större än mätområdet
+Strömmen är alltså större än 4000 µA = 4 mA.
+# Välj nästa mätområde
+Strömmen är mindre än 100 mA, så området 400 mA räcker.
+
+## 8.541
+# Uttag för spänning: COM och V
+Sladden i COM kan sitta kvar. Den andra måste flyttas från 10A, för i det uttaget har mätaren nästan ingen resistans. Över ett batteri skulle den ge en kortslutning, hur vredet än står.
+# Spänning mäts i läget V
+Vrid därför vredet till V.
+
+## 8.542
+# En amperemeter kopplas i serie
+Strömmen genom L1 ska också gå genom mätaren. Vid Q går bara strömmen genom L1. Vid R går i stället strömmen genom L2.
+
+## 8.543
+# En voltmeter kopplas parallellt
+A och B ligger på var sin sida om lampan. Mellan B och C finns bara ledning, så där är spänningen nästan noll.
+
+## 8.544
+# En voltmeter kopplas parallellt
+B och C ligger på var sin sida om L2. A och B ligger på var sin sida om L1.
+
+## 8.545
+# En amperemeter kopplas i serie
+Strömmen genom L2 ska också gå genom mätaren. Vid R går bara strömmen genom L2. Vid P går strömmen till båda lamporna.
+
+## 8.546
+# En amperemeter har mycket liten resistans
+Nästan all ström går genom mätaren i stället för genom lampan, så lampan slocknar.
+# Kortslutning
+Strömmen blir mycket stor, och då kan mätarens säkring gå sönder.
+
+## 8.547
+# En voltmeter har mycket stor resistans
+I serie med lampan gör mätaren att strömmen nästan blir noll. Lampan lyser därför inte.
+# Spänningarna i en seriekrets: \(U=U_\text{lampa}+U_\text{voltmeter}\)
+Mätaren har nästan hela kretsens resistans och får nästan hela batteriets spänning.
+
+## 8.548
+# Uttag och läge
+1,2 A är mer än 400 mA. Därför behövs uttagen COM och 10A och läget 10 A.
+# En amperemeter kopplas i serie
+Vid Q går bara strömmen genom L1. Vid P går strömmen till båda grenarna.
+
+## 8.549
+# Multimetern skickar en egen ström genom motståndet
+Mätaren räknar ut resistansen ur sin egen ström. Batteriet stör mätningen och kan skada mätaren.
+# Mät motståndet för sig
+Resten av kretsen kan också leda ström förbi motståndet. Därför ska R lossas innan du mäter.
+
+## 8.550
+# En voltmeter kopplas parallellt
+B och C ligger på var sin sida om R₂. B och F ligger på samma ledning, så mellan dem är spänningen noll. Mellan A och C mäts spänningen över båda motstånden.
+
+## 8.551
+# En voltmeter kopplas parallellt
+A ligger före R₁ och C efter R₂. Mellan A och C ligger alltså båda motstånden.
+
+## 8.552
+# En amperemeter kopplas i serie
+Strömmen genom R₂ ska också gå genom mätaren. Vid R går bara den strömmen. Vid P går strömmen till både R₁ och R₂.
+
+## 8.553
+# En amperemeter kopplas i serie
+Hela strömmen från batteriet går genom huvudledningen, och där ligger P. Vid Q går bara strömmen genom R₁ och vid R bara strömmen genom R₂. Var du bryter spelar alltså roll.
+
+## 8.554
+# En amperemeter kopplas i serie
+I bild B sitter en amperemeter i serie med motståndet. I A sitter den parallellt med motståndet. C och D visar voltmetrar.
+
+## 8.555
+# Uttag för spänning: COM och V
+En sladd sitter alltid i COM. Den andra ska sitta i uttaget som är märkt med V.
+
+## 8.556
+# Uttag för spänning: COM och V
+Den andra sladden ska sitta i uttaget som är märkt med V. Vredet ska också stå på V.
+
+## 8.557
+# Jämför strömmen med mätområdet
+85 mA är mindre än 400 mA. Då räcker uttaget som är märkt mA. Den andra sladden sitter i COM.
+
+## 8.558
+# Jämför strömmen med mätområdet
+0,65 A = 650 mA, och det är mer än 400 mA. Då behövs 10A-uttaget. Den andra sladden sitter i COM.
+
+## 8.560
+# Välj det minsta området som räcker
+250 µA ryms i området 4000 µA. Det området visar flest decimaler, och sladdarna sitter redan rätt.
+
+## 8.561
+# Ingen spänning längs en ledning
+B och F ligger på samma ledning, utan någon komponent mellan sig. För att mäta över R₂ ska den ena spetsen sitta vid C.
+
+## 8.562
+# Välj område efter den största möjliga strömmen
+Strömmen kan vara 1,5 A. Det är mer än 400 mA = 0,4 A, så bara läget 10 A räcker. Sladdarna sitter redan i rätt uttag.
+
+## 8.563
+# Jämför strömmen med mätområdet
+0,65 A = 650 mA, och det är mer än 400 mA.
+# Uttag och läge måste passa ihop
+Både sladden och vredet måste ändras. Sladden i COM kan sitta kvar.
+
+## 8.564
+# Ohms lag: \(I=\dfrac{U}{R}\)
+$ I=\frac{6}{300}=0,020~A
+0,020 A = 20 mA.
+# Välj det minsta området som räcker
+4000 µA = 4 mA är för litet, men 400 mA räcker. Mätaren kopplas i serie med motståndet.
+
+## 8.565
+# Tecknet visar hur mätspetsarna är vända
+Mätaren visar ett negativt värde när spetsen från COM sitter mot pluspolen. Uttagen och läget V är rätt.
+
+## 8.566
+# I en seriekrets går samma ström \(I\) genom alla delar
+Strömmen har bara en väg att gå. Den är lika stor vid P, Q och R. Mätaren kopplas i serie.
+
+## 8.567
+# En amperemeter kopplas i serie
+Vid R går bara strömmen genom motorn. Vid Q går strömmen genom lampan, och vid P går strömmen till båda grenarna.
+
+## 8.568
+# Parallellkopplade delar har samma spänning \(U\)
+Motstånden och batteriet sitter mellan samma två ledningar. Alla tre punktparen har en punkt på varje ledning, så spänningen är lika stor. A och C ligger däremot på samma ledning, och där är spänningen noll.
+
+## 8.569
+# En voltmeter kopplas parallellt
+B ligger före R₂ och D efter R₃. Mellan A och D ligger alla tre motstånden, och mellan B och C ligger bara R₂.
+
+## 8.570
+# Strömmen i huvudledningen: \(I=I_1+I_2\)
+Vid P har strömmen inte delat sig än. Vid S har grenarnas strömmar gått ihop igen. Vid Q och R går bara strömmen i en av grenarna.
+
+## 8.571
+# En voltmeter kopplas parallellt
+I bild C är voltmetern kopplad till de båda ändarna av R₂. I A mäter den över båda motstånden, i B sitter den i serie, och D visar en amperemeter.
+
+## 8.572
+# En öppen brytare bryter strömmen i sin gren
+Ingen ström går genom motorn. All ström från batteriet går genom lampan, så strömmen är lika stor vid P och Q. Vid R är strömmen 0 A.
+
+## 8.573
+# En amperemeter kopplas i serie
+Vid P går strömmen genom lampan också genom mätaren.
+# En voltmeter kopplas parallellt
+A och B ligger på var sin sida om R. Mellan C och D ligger hela seriekretsen.
+
+## 8.628
+# Prefixet milli: \(1~A=1000~mA\)
+Displayen visar 0,235 A.
+$ 0,235\cdot1000=235~mA
+
+## 8.629
+# Prefixet kilo: \(1~kΩ=1000~Ω\)
+Displayen visar 4,70 kΩ.
+$ 4,70\cdot1000=4700~Ω
+
+## 8.630
+# Titta på den sista decimalen
+Displayen visar två decimaler. Den sista siffran är hundradelar, så värdet ändras med 0,01 V i taget.
+
+## 8.631
+# OL betyder att värdet är större än mätområdet
+Mellan spetsarna finns bara luft, som inte leder ström. Resistansen är därför större än vad mätaren kan visa.
+
+## 8.632
+# Bestäm värdet av en smådel
+Från en hel volt till nästa är det fem smådelar.
+$ \frac{1}{5}=0,2~V
+# Läs av visaren: \(U=6+2\cdot0,2\)
+Visaren står två smådelar efter 6 V.
+$ U=6+2\cdot0,2=6,4~V
+
+## 8.633
+# Tolka resistansen
+0,3 Ω är nästan ingen resistans. Säkringen leder alltså ström. En trasig säkring har ett avbrott, och då visar mätaren OL.
+
+## 8.634
+# Spänningarna i en seriekrets: \(U=U_1+U_2\), lös ut \(U_2\)
+$ U_2=6,0-2,5=3,5~V
+
+## 8.635
+# I en seriekrets går samma ström \(I\) genom alla delar
+Lampan omvandlar energi, men den förbrukar ingen ström. A₂ visar lika mycket som A₁.

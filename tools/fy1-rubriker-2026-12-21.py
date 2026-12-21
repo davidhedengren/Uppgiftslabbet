@@ -36,6 +36,8 @@ def tex(t):
     def enhet(m):
         e = m.group(1).replace('·', r'\cdot ')
         return r'\ \mathrm{' + e + '}'
+    t = t.replace('\u00b5', '\u03bc')  # KaTeX kan inte mikrotecknet, bara grekiskt my
+    t = t.replace('~°C', r'\ ^\circ\mathrm C').replace('~J/(kg·K)', r'\ \mathrm{J/(kg\cdot K)}').replace('~kJ/(kg·K)', r'\ \mathrm{kJ/(kg\cdot K)}')
     t = re.sub(r'~([A-Za-zΩμ°/·^0-9]+)', enhet, t)
     t = re.sub(r'(?<=\d),(?=\d)', '{,}', t)
     return re.sub(r'(?<=\d) (?=\d{3}(?!\d))', r'\\,', t)
@@ -107,12 +109,13 @@ def bygg(q, k):
     anvand = sum(x == '[F]' for d in k['delar'].values() for _, inne in d['steg'] for x in inne)
     assert anvand == len(figurer), (q['id'], 'figurer', anvand, len(figurer))
     gamla = SVAR.findall(q['s'])
-    assert len(gamla) == len(k['delar']), (q['id'], 'delar', len(gamla), list(k['delar']))
+    # Kort med a) och b) men utan delkort kan ha haft ett enda svar för allt. Då måste varje del få ett nytt.
+    assert len(gamla) == len(k['delar']) or all('svar' in d for d in k['delar'].values()), (q['id'], 'delar', len(gamla), list(k['delar']))
     delar, delkort = [], k.get('delkort') or list(k['delar'])
     assert not q.get('spelDelar') or len(q['spelDelar']) == len(delkort), (q['id'], 'delkort', len(q['spelDelar']))
     for i, (m, d) in enumerate(k['delar'].items()):
-        assert m == ('' if len(gamla) == 1 else 'abcdefgh'[i]), (q['id'], m)
-        svar = text(d.get('svar', gamla[i]))
+        assert m == ('' if len(k['delar']) == 1 else 'abcdefgh'[i]), (q['id'], m)
+        svar = text(d['svar'] if 'svar' in d else gamla[i])
         inne = lista(d, figurer) + svarsrad(svar)
         delar.append(inne if not m else '<div class="facit-del"><span class="facit-mark">' + m
                      + ')</span><div class="facit-arbete">' + inne + '</div></div>')

@@ -31,7 +31,7 @@ test('inga svarsrader med e-notation (2,2475e-05) i någon bank', () => {
       assert.doesNotMatch(svar(s).replace(/\\[a-zA-Z]+/g, ' '), /\d[eE][-+]?\d/, `${f} ${t.id}`);
     }
   }
-  assert.match(svar(q('fy1', '8.119').s), /2\{,\}25\\cdot10\^\{-5\}/);
+  assert.match(svar(q('fy1', '8.119').s), /2\{,\}25\\cdot10\^\{-5\}|2,25 · 10⁻⁵/);
   assert.ok(Math.abs(q('fy1', '8.119').rättSvar[1] - 2.25e-5) < 5e-8);
 });
 

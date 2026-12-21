@@ -1,0 +1,1253 @@
+## 6.1
+? Trycket är lika stort på gränsytans nivå i båda sidorna. Vad vet du dessutom om summan av höjderna?
+?a Uttryck hₜ med hjälp av hᵥ. Vad är summan av höjderna?
+?b Uttryck hᵥ med hjälp av hₜ. Vad är summan av höjderna?
+a)
+# Lika tryck på gränsytans nivå: \(\rho_vh_v=\rho_th_t\)
+Lufttrycket är lika på båda sidor. Tyngdaccelerationen g finns i båda leden och kan förkortas bort.
+$ 1000h_v=1250h_t
+$ h_t=\frac{1000h_v}{1250}=0,80h_v
+# Summan av höjderna: \(h_v+h_t=24,0\)
+$ h_v+0,80h_v=24,0
+$ h_v=\frac{24,0}{1,80}\approx13,3~cm
+= 13,3 cm.
+b)
+# Lika tryck på gränsytans nivå: \(\rho_vh_v=\rho_th_t\)
+$ 1000h_v=1250h_t
+$ h_v=\frac{1250h_t}{1000}=1,25h_t
+# Summan av höjderna: \(h_v+h_t=24,0\)
+$ 1,25h_t+h_t=24,0
+$ h_t=\frac{24,0}{2,25}\approx10,7~cm
+= 10,7 cm.
+
+## 6.3
+? Hur hög kvicksilverpelare balanserar skillnaden mellan gasens tryck och lufttrycket?
+# Vätsketryck: \(\Delta p=\rho gh\)
+Kvicksilvret står lägre på gassidan, så gasens tryck är högre än lufttrycket. Nivåskillnaden är 18 mm = 0,018 m.
+$ \Delta p=13 600\cdot9,82\cdot0,018\approx2400~Pa
+= 2,40 kPa.
+
+## 6.251
+# Vätsketryck: \(\Delta p=\rho gh\)
+$ \Delta p=1000\cdot9,82\cdot1,5=14 730~Pa
+= 14 730 Pa, alltså cirka 14,7 kPa.
+
+## 6.8
+? Hur mycket bidrar vattnet med? Vilket tryck finns redan vid ytan?
+?c Dela det totala trycket med lufttrycket. Båda ska ha samma enhet.
+a)
+# Vätsketryck: \(\Delta p=\rho gh\)
+$ \Delta p=998\cdot9,82\cdot15\approx147 000~Pa
+= 147 kPa.
+b)
+# Absoluttryck: \(p=p_0+\Delta p\)
+Vattnet bidrar med 998 · 9,82 · 15 ≈ 147 000 Pa = 147 kPa.
+$ p=101+147=248~kPa
+= 248 kPa.
+c)
+# Dela med lufttrycket: \(\dfrac{p}{p_0}\)
+Det totala trycket är lufttrycket 101 kPa plus vattnets 147 kPa, alltså 248 kPa.
+$ \frac{p}{p_0}=\frac{248}{101}\approx2,46
+= 2,46 gånger så stort.
+
+## 6.9
+? De två pelarna över gränsytans nivå ger lika stort tryck. Hur höga är de?
+# Lika tryck på gränsytans nivå: \(\rho_xh_x=\rho_vh_v\)
+Lufttrycket är lika på båda sidor och g förkortas bort. Höjderna kan stå i cm, eftersom enheten är densamma i båda leden.
+$ \rho_x\cdot9,0=998\cdot7,5
+$ \rho_x=\frac{998\cdot7,5}{9,0}\approx832~kg/m^3
+= 832 kg/m³.
+
+## 6.252
+# Vätsketryck: \(\Delta p=\rho gh\)
+$ \Delta p=1000\cdot9,82\cdot2,0=19 640~Pa
+= 19 640 Pa, alltså cirka 19,6 kPa.
+
+## 6.300
+# Vätsketryck: \(\Delta p=\rho gh\)
+$ \Delta p=800\cdot9,82\cdot1,0=7856~Pa
+= 7 856 Pa, alltså cirka 7,9 kPa.
+
+## 6.301
+# Vätsketryck: \(\Delta p=\rho gh\)
+$ \Delta p=1000\cdot9,82\cdot0,50=4910~Pa
+= 4 910 Pa, alltså cirka 4,9 kPa.
+
+## 6.304
+? Sätt in vätskans densitet och djupet i sambandet för vätsketryck.
+# Vätsketryck: \(\Delta p=\rho gh\)
+$ \Delta p=1200\cdot9,82\cdot0,25=2946~Pa
+= 2 946 Pa, alltså cirka 2,9 kPa.
+
+## 6.150
+? Oljans och vattnets pelare över gränsytans nivå ger lika stort tryck.
+# Lika tryck på gränsytans nivå: \(\rho_oh_o=\rho_vh_v\)
+Lufttrycket är lika på båda sidor och g förkortas bort. Höjderna kan stå i cm, eftersom enheten är densamma i båda leden.
+$ 800\cdot10,0=1000h_v
+$ h_v=\frac{800\cdot10,0}{1000}=8,0~cm
+
+## 6.253
+? Skriv trycket i pascal och lös ut densiteten ur sambandet för vätsketryck.
+# Vätsketryck: \(\Delta p=\rho gh\), lös ut \(\rho\)
+Tryckökningen är 24,6 kPa = 24 600 Pa.
+$ \rho=\frac{\Delta p}{gh}=\frac{24 600}{9,82\cdot2,5}\approx1000~kg/m^3
+= 1 000 kg/m³.
+
+## 6.306
+? Skriv trycket i pascal och lös ut densiteten ur sambandet för vätsketryck.
+# Vätsketryck: \(\Delta p=\rho gh\), lös ut \(\rho\)
+Tryckökningen är 17,7 kPa = 17 700 Pa.
+$ \rho=\frac{\Delta p}{gh}=\frac{17 700}{9,82\cdot2,0}\approx900~kg/m^3
+
+## 6.26
+?a Vilket samband ger tryckökningen på ett visst djup?
+?b Samma vätska som i a, men större djup.
+?c Samma djup som i a, men en annan densitet.
+a)
+# Vätsketryck: \(\Delta p=\rho gh\)
+$ \Delta p=998\cdot9,82\cdot3,5\approx34 300~Pa
+= 34,3 kPa.
+b)
+# Vätsketryck: \(\Delta p=\rho gh\)
+$ \Delta p=998\cdot9,82\cdot5,0\approx49 000~Pa
+= 49,0 kPa.
+c)
+# Vätsketryck: \(\Delta p=\rho gh\)
+$ \Delta p=916\cdot9,82\cdot3,5\approx31 500~Pa
+= 31,5 kPa.
+
+## 6.151
+? Hur högt står vattnet över gränsytans nivå? Oljeytan ligger 3,0 cm högre än vattenytan.
+# Vattenpelarens höjd: \(h_v=h_o-3,0\)
+Höjderna räknas från gränsytans nivå. Vattenytan ligger 3,0 cm lägre än oljeytan.
+$ h_v=15,0-3,0=12,0~cm
+# Lika tryck på gränsytans nivå: \(\rho_oh_o=\rho_vh_v\)
+Lufttrycket är lika på båda sidor och g förkortas bort.
+$ \rho_o\cdot15,0=1000\cdot12,0
+$ \rho_o=\frac{1000\cdot12,0}{15,0}=800~kg/m^3
+
+## 6.30
+? Luftpelaren står stilla. Vilken kraft från marken bär hela dess tyngd?
+a)
+# Cirkelns area: \(A=\pi r^2\)
+Radien är 0,60 m.
+$ A=\pi\cdot0,60^2\approx1,131~m^2
+# Tryckkraften bär luftpelarens tyngd: \(pA=mg\)
+Trycket är 101,3 kPa = 101 300 Pa.
+$ m=\frac{pA}{g}=\frac{101 300\cdot1,131}{9,82}\approx11 700~kg
+= Cirka 11,7 ton.
+b)
+# Trycket vid marken kommer från hela pelaren: \(p=\dfrac{mg}{A}\)
+Trycket vid marken bestäms av hela luftpelarens tyngd. Luften på alla höjder är alltså redan medräknad, även om densiteten varierar med höjden.
+
+## 6.254
+? Skriv tryckökningen i pascal och lös ut djupet ur sambandet för vätsketryck.
+# Vätsketryck: \(\Delta p=\rho gh\), lös ut \(h\)
+Tryckökningen är 29,5 kPa = 29 500 Pa.
+$ h=\frac{\Delta p}{\rho g}=\frac{29 500}{1000\cdot9,82}\approx3,0~m
+
+## 6.305
+? Skriv tryckökningen i pascal och lös ut djupet ur sambandet för vätsketryck.
+# Vätsketryck: \(\Delta p=\rho gh\), lös ut \(h\)
+Tryckökningen är 3,9 kPa = 3900 Pa.
+$ h=\frac{\Delta p}{\rho g}=\frac{3900}{1000\cdot9,82}\approx0,40~m
+
+## 6.31
+? Det är lufttrycket på behållarens yta som pressar upp vattnet. Hur stor kan tryckskillnaden som mest bli?
+a)
+# Vätsketryck: \(\Delta p=\rho gh\), lös ut \(h\)
+Lufttrycket på behållarens yta pressar upp vattnet. När trycket över vattnet är noll är tryckskillnaden lika stor som hela lufttrycket.
+$ h=\frac{\Delta p}{\rho g}=\frac{101 325}{998\cdot9,82}\approx10,3~m
+= Cirka 10,3 m.
+b)
+# Tryckskillnaden kan inte bli större än lufttrycket: \(\Delta p\le p_0\)
+Pumpen kan som mest ta bort allt tryck över vattnet. Lägre än noll kan trycket inte bli, hur stark pumpen än är.
+I verkligheten blir höjden lite mindre, eftersom vattnet börjar koka när trycket är mycket lågt.
+
+## 6.32
+? Hur mycket bidrar vattnet med? Lägg till trycket vid ytan när du söker det totala trycket.
+?b Hur stor är höjdändringen?
+a)
+# Vätsketryck: \(\Delta p=\rho gh\)
+$ \Delta p=998\cdot9,82\cdot4,5\approx44 100~Pa
+# Absoluttryck: \(p=p_0+\Delta p\)
+$ p=101+44,1=145,1~kPa
+= 145,1 kPa.
+b)
+# Vätsketryck: \(\Delta p=\rho gh\)
+Räkna med höjdändringen 2,0 m.
+$ \Delta p=998\cdot9,82\cdot2,0\approx19 600~Pa
+= 19,6 kPa.
+
+## 6.255
+? Hur mycket bidrar vattnet med? Vilket tryck finns redan vid ytan?
+# Vätsketryck: \(\Delta p=\rho gh\)
+$ \Delta p=1000\cdot9,82\cdot3,5=34 370~Pa
+# Absoluttryck: \(p=p_0+\Delta p\)
+$ p=101+34,37\approx135,4~kPa
+= 135,4 kPa.
+
+## 6.302
+? Lägg ihop trycket vid ytan och tryckökningen.
+# Absoluttryck: \(p=p_0+\Delta p\)
+$ p=100+12=112~kPa
+
+## 6.309
+? Räkna först ut vattnets tryckökning. Skriv den i samma enhet som lufttrycket.
+# Vätsketryck: \(\Delta p=\rho gh\)
+$ \Delta p=1000\cdot9,82\cdot1,0=9820~Pa
+# Absoluttryck: \(p=p_0+\Delta p\)
+$ p=100+9,82\approx109,8~kPa
+= 109,8 kPa.
+
+## 6.33
+? Trycket vid locket beror på vattenhöjden i röret. Vilken area verkar trycket mot?
+a)
+# Cylinderns volym: \(V=\pi r^2h\)
+Radien är 4,0 mm = 0,0040 m.
+$ V=\pi\cdot0,0040^2\cdot4,0\approx2,01\cdot10^{-4}~m^3
+Det är 0,201 liter.
+# Vätsketryck: \(\Delta p=\rho gh\)
+$ \Delta p=998\cdot9,82\cdot4,0\approx39 200~Pa
+= 0,201 liter och 39,2 kPa.
+b)
+# Kraften från en tryckskillnad: \(F=\Delta p\cdot A\)
+Tryckskillnaden är 39 200 Pa över hela locket.
+$ F=39 200\cdot0,28\approx11 000~N
+= 11,0 kN uppåt.
+c)
+# Trycket beror på höjden, inte på vattenmängden: \(\Delta p=\rho gh\)
+Vattnet i röret är bara 0,2 liter, men det står 4,0 m högt. Trycket verkar mot hela det stora locket och ger därför en stor kraft.
+# Vad som avgör om locket håller
+Det beror på lockets material och hur det sitter fast. Det vet vi inget om.
+= Nej, det beror på lockets material och hur det sitter fast. Kraften är stor eftersom trycket beror på vattenhöjden och verkar på hela locket.
+
+## 6.43
+? Djupet är detsamma i alla fyra vätskorna. Vad är det som skiljer dem åt?
+a)
+# Vätsketryck: \(\Delta p=\rho gh\)
+Etanol:
+$ \Delta p=789\cdot9,82\cdot2,0\approx15 500~Pa
+Olja:
+$ \Delta p=920\cdot9,82\cdot2,0\approx18 100~Pa
+Vatten:
+$ \Delta p=998\cdot9,82\cdot2,0\approx19 600~Pa
+Kvicksilver:
+$ \Delta p=13 600\cdot9,82\cdot2,0\approx267 000~Pa
+= Etanol 15,5 kPa, olja 18,1 kPa, vatten 19,6 kPa och kvicksilver 267 kPa.
+b)
+# Samma djup: \(\Delta p=\rho gh\)
+När g och h är lika är tryckökningen proportionell mot densiteten. Dubbelt så hög densitet ger dubbelt så stor tryckökning.
+= Tryckökningen är proportionell mot densiteten: högre densitet ger större tryckökning.
+
+## 6.256
+? Hur stor är höjdskillnaden mellan punkterna?
+# Vätsketryck för höjdskillnaden: \(\Delta p=\rho g\Delta h\)
+$ \Delta h=4,0-1,0=3,0~m
+$ \Delta p=1000\cdot9,82\cdot3,0=29 460~Pa
+= 29,5 kPa.
+
+## 6.303
+? Trycket vid botten är trycket vid ytan plus tryckökningen.
+# Absoluttryck: \(p=p_0+\Delta p\), lös ut \(\Delta p\)
+$ \Delta p=p-p_0=125-101=24~kPa
+
+## 6.308
+? Hur stor är höjdskillnaden mellan punkterna?
+# Vätsketryck för höjdskillnaden: \(\Delta p=\rho g\Delta h\)
+$ \Delta h=2,0-0,50=1,5~m
+$ \Delta p=800\cdot9,82\cdot1,5=11 784~Pa
+= 11 784 Pa, alltså cirka 11,8 kPa.
+
+## 6.44
+? Dela den vertikala sidan i smala, vågräta remsor. Jämför två remsor som ligger lika långt över och under mitten.
+a)
+# Trycket inuti ändras inte
+Luften i lådan har samma volym och samma temperatur som vid ytan. Trycket inuti är fortfarande 101,3 kPa.
+# Vätsketryck: \(\Delta p=\rho gh\)
+$ \Delta p=998\cdot9,82\cdot6,0\approx58 800~Pa
+# Absoluttryck: \(p=p_0+\Delta p\)
+$ p=101,3+58,8=160,1~kPa
+= 101,3 kPa inuti och 160,1 kPa utanför.
+b)
+# Medelvärdet för två remsor: \(\dfrac{\Delta p_1+\Delta p_2}{2}\)
+Den ena remsan ligger sträckan x över mitten och den andra lika långt under. Djupen är då h − x och h + x.
+$ \frac{\rho g(h-x)+\rho g(h+x)}{2}=\rho gh
+Det gäller för alla sådana par. Medeltryckskillnaden är alltså lika stor som tryckskillnaden vid mittpunkten, 58 800 Pa.
+# Kraften från en tryckskillnad: \(F=\Delta p\cdot A\)
+$ F=58 800\cdot0,50^2=14 700~N
+= 14,7 kN inåt.
+c)
+# Kraften från en tryckskillnad: \(F=\Delta p\cdot A\)
+Medeltryckskillnaden är \(\rho gh\), av samma skäl som i b. Sidans area är \(bH\).
+$ F=\rho gh\cdot bH
+
+## 6.152
+? På vilken sida är trycket störst? Hur hög vattenpelare balanserar skillnaden?
+?a Räkna om nivåskillnaden till meter.
+a)
+# Vätsketryck: \(\Delta p=\rho gh\)
+Vattnet står lägre på gassidan, så gasens tryck är högre än lufttrycket. Nivåskillnaden är 18,0 cm = 0,180 m.
+$ \Delta p=1000\cdot9,82\cdot0,180\approx1770~Pa
+= 1,77 kPa.
+b)
+# Absoluttryck: \(p=p_0+\Delta p\)
+Övertrycket är 1000 · 9,82 · 0,180 ≈ 1770 Pa = 1,77 kPa.
+$ p=101,0+1,77\approx102,8~kPa
+= 102,8 kPa.
+
+## 6.52
+? Lufttrycket är lika på båda sidor av fönstret. Vad är det då som ger tryckskillnaden?
+?c Hur beror kraften på tryckskillnaden och arean?
+a)
+# Vätsketryck vid mittpunkten: \(\Delta p=\rho gh\)
+Lufttrycket är lika på båda sidor, så bara vattnets tryck räknas.
+$ \Delta p=998\cdot9,82\cdot3,0\approx29 400~Pa
+= 29,4 kPa.
+b)
+# Cirkelns area: \(A=\pi r^2\)
+Radien är 20 cm = 0,20 m.
+$ A=\pi\cdot0,20^2\approx0,1257~m^2
+= 0,126 m².
+c)
+# Kraften från en tryckskillnad: \(F=\Delta p\cdot A\)
+Tryckskillnaden är 998 · 9,82 · 3,0 ≈ 29 400 Pa. Arean är π · 0,20² ≈ 0,1257 m².
+$ F=29 400\cdot0,1257\approx3700~N
+= 3 700 N, in mot tunneln.
+
+## 6.257
+? Övertrycket kommer bara från vattnet ovanför punkten.
+# Vätsketryck: \(\Delta p=\rho gh\)
+$ \Delta p=1000\cdot9,82\cdot4,5=44 190~Pa
+= 44,2 kPa.
+
+## 6.61
+? Lufttrycket pressar upp vätskan. Hur hög pelare ger ett lika stort tryck?
+?a Hur hög etanolpelare ger trycket 101,3 kPa?
+?b Räkna ut den största höjden för båda vätskorna.
+a)
+# Vätsketryck: \(\Delta p=\rho gh\), lös ut \(h\)
+Tryckskillnaden är hela lufttrycket, 101,3 kPa = 101 300 Pa.
+$ h=\frac{\Delta p}{\rho g}=\frac{101 300}{789\cdot9,82}\approx13,07~m
+= 13,1 m.
+b)
+# Vätsketryck: \(\Delta p=\rho gh\), lös ut \(h\)
+Etanol:
+$ h_e=\frac{101 300}{789\cdot9,82}\approx13,07~m
+Vatten:
+$ h_v=\frac{101 300}{998\cdot9,82}\approx10,34~m
+# Skillnaden mellan höjderna
+$ h_e-h_v=13,07-10,34\approx2,7~m
+= 2,7 m.
+
+## 6.62
+? Trycket är lika stort på gränsytans nivå i båda sidorna. Vilken vätska behöver den kortaste pelaren?
+a)
+# Lika tryck på gränsytans nivå: \(\rho_xh_x=\rho_vh_v\)
+De två pelarna ger lika stort tryck. Vattenpelaren är kortare, så vattnet måste ha högre densitet.
+b)
+# Lika tryck på gränsytans nivå: \(\rho_xh_x=\rho_vh_v\)
+Lufttrycket är lika på båda sidor och g förkortas bort.
+$ \rho_x\cdot34=998\cdot28
+$ \rho_x=\frac{998\cdot28}{34}\approx822~kg/m^3
+= 822 kg/m³.
+
+## 6.258
+? Lufttrycket och djupet är lika i båda kärlen. Hur stor är skillnaden i densitet?
+# Skillnaden i vätsketryck: \(\Delta p=(\rho_2-\rho_1)gh\)
+Lufttrycket är lika över båda kärlen. Djupet är 16 cm = 0,16 m.
+$ \Delta p=(1450-1000)\cdot9,82\cdot0,16\approx707~Pa
+= 707 Pa.
+
+## 6.63
+? Trycket minskar uppåt och ökar nedåt i en stillastående vätska. Ligger huvudet över eller under hjärtat?
+a)
+# Vätsketryck: \(\Delta p=\rho gh\)
+$ \Delta p=1060\cdot9,82\cdot2,5\approx26 000~Pa
+# Från Pa till mmHg: \(1~mmHg=133,3~Pa\)
+$ \frac{26 000}{133,3}\approx195~mmHg
+= 26,0 kPa eller 195 mmHg.
+b)
+# Trycket är högre längre ned: \(p_\text{hjärta}=p_\text{huvud}+\Delta p\)
+Hjärtat ligger 2,5 m under huvudet. Det motsvarar 195 mmHg.
+$ p_\text{hjärta}=90+195=285~mmHg
+= 285 mmHg.
+c)
+# Vätsketryck: \(\Delta p=\rho gh\)
+Nu ligger huvudet 0,50 m under hjärtat.
+$ \Delta p=1060\cdot9,82\cdot0,50\approx5200~Pa
+$ \frac{5200}{133,3}\approx39~mmHg
+# Trycket är högre längre ned: \(p_\text{huvud}=p_\text{hjärta}+\Delta p\)
+$ p_\text{huvud}=285+39=324~mmHg
+# Vad modellen saknar
+Modellen gäller en vätska som står stilla. I kroppen pumpar hjärtat runt blodet, blodkärlen gör motstånd och kroppen reglerar blodtrycket.
+= Modellen ger 324 mmHg. Den tar bara med höjden, inte hjärtats pumpning, motståndet i blodkärlen eller kroppens reglering av blodtrycket.
+
+## 6.64
+? Trycket är lika stort på gränsytans nivå i båda sidorna. Vad gäller då för de två pelarna?
+a)
+# Lika tryck på gränsytans nivå: \(\rho_oh_o=\rho_vh_v\)
+Oljans densitet är 0,82 g/cm³ = 820 kg/m³. Lufttrycket är lika på båda sidor och g förkortas bort.
+$ 820\cdot5,0=998h_v
+$ h_v=\frac{820\cdot5,0}{998}\approx4,1~cm
+= 4,1 cm.
+b)
+# Lägre densitet kräver högre pelare: \(\rho_oh_o=\rho_vh_v\)
+Pelarna ska ge lika stort tryck på gränsytans nivå. Oljan har lägre densitet, så oljepelaren måste vara högre än vattenpelaren.
+
+## 6.259
+? Hur mycket bidrar vattnet med? Vilket tryck finns redan vid ytan?
+# Vätsketryck: \(\Delta p=\rho gh\)
+$ \Delta p=1000\cdot9,82\cdot14=137 480~Pa
+# Absoluttryck: \(p=p_0+\Delta p\)
+$ p=101,3+137,48\approx238,8~kPa
+= 238,8 kPa.
+
+## 6.65
+? Det totala trycket är lufttrycket plus vattnets bidrag.
+?a Hur mycket bidrar vattnet med? Lägg sedan till lufttrycket.
+?b Lufttrycket står för en tredjedel. Hur mycket ska vattnet bidra med?
+a)
+# Vätsketryck: \(\Delta p=\rho gh\)
+$ \Delta p=998\cdot9,82\cdot3,5\approx34 300~Pa
+# Absoluttryck: \(p=p_0+\Delta p\)
+$ p=101,3+34,3=135,6~kPa
+= 135,6 kPa.
+b)
+# Vattnets bidrag: \(\Delta p=3p_0-p_0=2p_0\)
+Luften bidrar med ett lufttryck. Vattnet ska bidra med två.
+$ \Delta p=2\cdot101 300=202 600~Pa
+# Vätsketryck: \(\Delta p=\rho gh\), lös ut \(h\)
+$ h=\frac{202 600}{998\cdot9,82}\approx20,7~m
+= 20,7 m.
+
+## 6.153
+? Oljan står högre på den sida där trycket är lägst. Vilken sida är det?
+a)
+# Vätsketryck: \(\Delta p=\rho gh\)
+Nivåskillnaden är 8,0 cm = 0,080 m.
+$ \Delta p=850\cdot9,82\cdot0,080\approx668~Pa
+# Gasens tryck: \(p=p_0-\Delta p\)
+Oljan står högre på gassidan, så gasens tryck är lägre än lufttrycket.
+$ p=101 000-668\approx100 300~Pa
+= 100,3 kPa.
+b)
+# Gasens tryck är lägre än lufttrycket: \(p\lt p_0\)
+Gasen har undertryck, 668 Pa lägre än lufttrycket.
+# Totalt tryck räknas från noll
+Totalt tryck räknas från vakuum, där trycket är noll. Lägre än så kan det inte bli.
+= Gasen har undertryck. Det totala trycket kan inte vara negativt.
+
+## 6.66
+? Övertrycket minskar ju högre upp i röret du kommer. Hur stort är det vid en öppen vattenyta?
+a)
+# Vätsketryck: \(\Delta p=\rho gh\), lös ut \(h\)
+Vid den öppna ytan är övertrycket noll. Hela övertrycket 300 000 Pa bär alltså vattenpelaren.
+$ h=\frac{300 000}{998\cdot9,82}\approx30,6~m
+= Cirka 31 m.
+b)
+# Vätsketryck: \(\Delta p=\rho gh\)
+Så mycket minskar trycket på 8,0 m:
+$ \Delta p=998\cdot9,82\cdot8,0\approx78 400~Pa
+# Övertrycket 8,0 m upp: \(p=p_\text{anslutning}-\Delta p\)
+$ p=300 000-78 400=221 600~Pa
+Det är 2,2 bar.
+= 2,2 bar.
+c)
+# Beräkningen gäller stillastående vatten
+Övertrycket räcker för att vattnet ska nå upp. När vattnet strömmar bromsas det i rören och i duschmunstycket, och då sjunker trycket.
+= Nej. Man måste också känna till motståndet i rören och i duschmunstycket.
+
+## 6.260
+? Hur hög oljepelare balanserar skillnaden mellan gasens tryck och lufttrycket?
+# Vätsketryck: \(\Delta p=\rho gh\)
+Oljan står lägre på gassidan, så gasens tryck är högre än lufttrycket. Nivåskillnaden är 10 cm = 0,10 m.
+$ \Delta p=700\cdot9,82\cdot0,10\approx687~Pa
+= 687 Pa.
+
+## 6.67
+? Vilket samband ger tryckökningen på ett visst djup?
+# Vätsketryck: \(\Delta p=\rho gh\)
+$ \Delta p=998\cdot9,82\cdot6,5\approx63 700~Pa
+= 63,7 kPa.
+
+## 6.157
+? Gasen med högst tryck pressar ned vattnet mest på sin sida.
+a)
+# Jämför vattenytorna
+Vattenytan ligger lägst på A-sidan. Gas A pressar alltså hårdare på vattnet än gas B.
+b)
+# Vätsketryck: \(\Delta p=\rho gh\)
+Nivåskillnaden är 6,0 cm = 0,060 m.
+$ \Delta p=1000\cdot9,82\cdot0,060\approx589~Pa
+= 589 Pa.
+
+## 6.261
+? Vilken del av trycket kommer från vattnet?
+# Absoluttryck: \(p=p_0+\Delta p\), lös ut \(\Delta p\)
+$ \Delta p=179,86-101,3=78,56~kPa
+# Vätsketryck: \(\Delta p=\rho gh\), lös ut \(h\)
+Tryckökningen är 78,56 kPa = 78 560 Pa.
+$ h=\frac{78 560}{1000\cdot9,82}=8,0~m
+
+## 6.68
+? Övertrycket är noll vid ytan och störst vid botten. Vilket medelvärde har det?
+a)
+# Vätsketryck vid botten: \(\Delta p=\rho gh\)
+Lufttrycket är lika på båda sidor av väggen, så bara vattnets tryck räknas.
+$ \Delta p=998\cdot9,82\cdot2,5\approx24 500~Pa
+# Medeltrycket: \(\Delta p_\text{medel}=\dfrac{\Delta p}{2}\)
+Övertrycket ökar linjärt från noll.
+$ \Delta p_\text{medel}=\frac{24 500}{2}=12 250~Pa
+# Kraften från en tryckskillnad: \(F=\Delta p_\text{medel}\cdot A\)
+$ A=25\cdot2,5=62,5~m^2
+$ F=12 250\cdot62,5\approx766 000~N
+= 24,5 kPa vid botten och nettokraften 766 kN.
+b)
+# Trycket är störst längst ned
+De nedre delarna av väggen får större kraft än de övre. Därför verkar kraften längre ned än mitt på höjden.
+# Triangelns tyngdpunkt: \(d=\dfrac{2h}{3}\)
+Trycket längs väggen bildar en triangel med spetsen vid ytan.
+$ d=\frac{2\cdot2,5}{3}\approx1,67~m
+= Kraften är större långt ned, där trycket är högre. Hela kraften kan tänkas verka 1,67 m under ytan.
+c)
+# Kraften: \(F=\Delta p_\text{medel}\cdot A\)
+Dubbelt djup ger dubbelt så stort medeltryck och dubbelt så stor area. Kraften blir 2 · 2 = 4 gånger så stor.
+# Momentet: \(M=F\cdot l\)
+Hävarmen från botten är en tredjedel av djupet och blir också dubbelt så lång. Momentet blir 4 · 2 = 8 gånger så stort.
+
+## 6.69
+? Hur högt över kranen ligger vattenytan?
+# Höjdskillnaden: \(h=h_\text{yta}-h_\text{kran}\)
+$ h=28-9,0=19~m
+# Vätsketryck: \(\Delta p=\rho gh\)
+$ \Delta p=998\cdot9,82\cdot19\approx186 000~Pa
+= 186 kPa.
+
+## 6.262
+? Oljans och vattnets pelare över gränsytans nivå ger lika stort tryck.
+# Lika tryck på gränsytans nivå: \(\rho_oh_o=\rho_vh_v\)
+Lufttrycket är lika på båda sidor och g förkortas bort. Höjderna kan stå i cm, eftersom enheten är densamma i båda leden.
+$ 850\cdot14=1000h_v
+$ h_v=\frac{850\cdot14}{1000}=11,9~cm
+
+## 6.70
+? Hur mycket bidrar vattnet med? Vilket tryck finns redan vid ytan?
+?a Vilket samband ger tryckökningen på ett visst djup?
+a)
+# Vätsketryck: \(\Delta p=\rho gh\)
+$ \Delta p=998\cdot9,82\cdot30\approx294 000~Pa
+= 294 kPa.
+b)
+# Absoluttryck: \(p=p_0+\Delta p\)
+Vattnet bidrar med 998 · 9,82 · 30 ≈ 294 000 Pa = 294 kPa.
+$ p=101+294=395~kPa
+= 395 kPa.
+
+## 6.154
+? När vänster yta sjunker måste höger yta stiga. Hur mycket, om sidorna är lika breda?
+# Nivåskillnaden: \(\Delta h=2,5+2,5\)
+Sidorna är lika breda, så höger yta stiger lika mycket som vänster yta sjunker.
+$ \Delta h=2,5+2,5=5,0~cm
+# Vätsketryck: \(\Delta p=\rho g\Delta h\)
+Nivåskillnaden är 0,050 m.
+$ \Delta p=1000\cdot9,82\cdot0,050=491~Pa
+
+## 6.101
+? Hur mycket bidrar vattnet med? Vilket tryck finns redan vid ytan?
+?a Vilket samband ger tryckökningen på ett visst djup?
+a)
+# Vätsketryck: \(\Delta p=\rho gh\)
+$ \Delta p=998\cdot9,82\cdot2,5\approx24 500~Pa
+= 24,5 kPa.
+b)
+# Absoluttryck: \(p=p_0+\Delta p\)
+Vattnet bidrar med 998 · 9,82 · 2,5 ≈ 24 500 Pa = 24,5 kPa.
+$ p=101,3+24,5=125,8~kPa
+= 125,8 kPa.
+
+## 6.263
+? Hur stor del av det uppmätta trycket kommer från vattnet?
+# Vätsketryck: \(\Delta p=\rho gh\)
+$ \Delta p=1000\cdot9,82\cdot12=117 840~Pa
+# Absoluttryck: \(p=p_0+\Delta p\), lös ut \(p_0\)
+$ p_0=219,14-117,84=101,3~kPa
+= 101,3 kPa.
+
+## 6.103
+? Luften i flaskan kan inte ta sig ut. Vad händer med trycket i den när volymen minskar?
+a)
+# Trycket utanför ökar
+Lufttrycket utanför blir högre än trycket i flaskan. Flaskan trycks ihop. Då får luften i den mindre plats, och trycket i flaskan ökar tills krafterna är i jämvikt.
+b)
+# Trycket utanför minskar
+Lufttrycket utanför sjunker igen. Luften i flaskan pressar ut plasten, och flaskan får ungefär sin gamla form.
+c)
+# Trycket i flaskan ändras också: \(\Delta p=p_\text{utanför}-p_\text{inuti}\)
+Skillnaden är 101 − 70 = 31 kPa bara om volymen är oförändrad. När flaskan trycks ihop ökar trycket i den.
+= Moa har fel. När volymen minskar ökar trycket i flaskan, så skillnaden blir mindre än 31 kPa.
+
+## 6.264
+? Skriv tryckökningen i pascal och lös ut djupet ur sambandet för vätsketryck.
+# Vätsketryck: \(\Delta p=\rho gh\), lös ut \(h\)
+Tryckökningen är 24 kPa = 24 000 Pa.
+$ h=\frac{\Delta p}{\rho g}=\frac{24 000}{870\cdot9,82}\approx2,81~m
+
+## 6.104
+? Varje lager ger sin egen tryckökning.
+?b Räkna ut tryckökningen i varje lager för sig.
+?c Hur stort är övertrycket vid botten? Hur djupt vatten ger samma tryck?
+a)
+# Vätsketryck i oljan: \(\Delta p=\rho gh\)
+Oljelagret är 20 cm = 0,20 m tjockt.
+$ \Delta p=920\cdot9,82\cdot0,20\approx1807~Pa
+= 1,81 kPa.
+b)
+# Vätsketryck i varje lager: \(\Delta p=\rho gh\)
+Olja:
+$ \Delta p_o=920\cdot9,82\cdot0,20\approx1807~Pa
+Vatten:
+$ \Delta p_v=998\cdot9,82\cdot0,30\approx2940~Pa
+# Lägg ihop lagren: \(\Delta p=\Delta p_o+\Delta p_v\)
+$ \Delta p=1807+2940=4747~Pa
+= 4,75 kPa.
+c)
+# Vätsketryck: \(\Delta p=\rho gh\), lös ut \(h\)
+Övertrycket vid botten är 1807 + 2940 = 4747 Pa.
+$ h=\frac{4747}{998\cdot9,82}\approx0,484~m
+= 0,484 m.
+
+## 6.265
+? Varje lager ger sin egen tryckökning. Vilket tryck finns redan vid ytan?
+# Vätsketryck i varje lager: \(\Delta p=\rho gh\)
+Olja:
+$ \Delta p_o=840\cdot9,82\cdot1,4\approx11 500~Pa
+Vatten:
+$ \Delta p_v=1000\cdot9,82\cdot2,8\approx27 500~Pa
+# Absoluttryck: \(p=p_0+\Delta p_o+\Delta p_v\)
+$ p=101+11,5+27,5=140~kPa
+= 140 kPa.
+
+## 6.106
+? Vad ingår i sambandet för vätsketryck? Är tankens bredd med?
+a)
+# Vätsketryck: \(\Delta p=\rho gh\)
+$ \Delta p=998\cdot9,82\cdot32\approx314 000~Pa
+b)
+# Tankens bredd ingår inte: \(\Delta p=\rho gh\)
+Trycket beror på densiteten och höjden till vattenytan. Den bredare tanken rymmer mer vatten, men höjden är densamma.
+
+## 6.155
+? Lika mycket vatten som lämnar vänster sida kommer till höger sida.
+?b Hur mycket sjunker vänster yta, och hur mycket stiger höger yta?
+a)
+# Samma volym vatten flyttas: \(A_1h_1=A_2h_2\)
+$ 2,0\cdot3,0=5,0h_2
+$ h_2=\frac{2,0\cdot3,0}{5,0}=1,2~cm
+b)
+# Nivåskillnaden: \(\Delta h=h_1+h_2\)
+Vänster yta sjunker 3,0 cm. Höger yta stiger 2,0 · 3,0/5,0 = 1,2 cm.
+$ \Delta h=3,0+1,2=4,2~cm
+# Vätsketryck: \(\Delta p=\rho g\Delta h\)
+Nivåskillnaden är 0,042 m.
+$ \Delta p=1000\cdot9,82\cdot0,042\approx412~Pa
+= 412 Pa.
+
+## 6.107
+? Övertrycket är vattnets bidrag. Absoluttrycket är lufttrycket plus övertrycket.
+?a Hur djupt måste vattnet vara för att ge trycket 101,3 kPa?
+?b Lägg ihop lufttrycket och övertrycket.
+a)
+# Vätsketryck: \(\Delta p=\rho gh\), lös ut \(h\)
+Vattnet ska ge tryckökningen 101,3 kPa = 101 300 Pa.
+$ h=\frac{101 300}{998\cdot9,82}\approx10,3~m
+= 10,3 m.
+b)
+# Absoluttryck: \(p=p_0+\Delta p\)
+Övertrycket är lika stort som lufttrycket.
+$ p=101,3+101,3=202,6~kPa
+
+## 6.266
+? Tryckskillnaden beror på höjdskillnaden mellan sensorerna. Skriv trycket i pascal.
+# Vätsketryck: \(\Delta p=\rho g\Delta h\), lös ut \(\Delta h\)
+Tryckskillnaden är 18 kPa = 18 000 Pa.
+$ \Delta h=\frac{\Delta p}{\rho g}=\frac{18 000}{910\cdot9,82}\approx2,01~m
+
+## 6.108
+? Jämför trycket i röret vid botten från det ena och det andra kärlet.
+a)
+# Lika tryck på samma nivå: \(p_0+\rho gh_1=p_0+\rho gh_2\)
+Lufttrycket, densiteten och g är lika på båda sidor. Då måste också höjderna vara lika.
+$ h_1=h_2
+b)
+# Den totala volymen: \(V=A_1h+A_2h\)
+Höjden h är densamma i båda kärlen.
+$ V=(A_1+A_2)h
+$ h=\frac{V}{A_1+A_2}
+= \(h=\dfrac{V}{A_1+A_2}\).
+c)
+# Jämför med formlerna: \(h=\dfrac{V}{A_1+A_2}\)
+Ytorna står alltid lika högt, oavsett hur breda kärlen är. Men hur högt de står beror på areorna: större area ger lägre höjd för samma volym.
+
+## 6.109
+? Lufttrycket är lika på båda sidor av bottnen. Vad är det då som ger tryckskillnaden?
+?c Hur beror kraften på tryckskillnaden och arean?
+a)
+# Vätsketryck: \(\Delta p=\rho gh\)
+$ \Delta p=998\cdot9,82\cdot0,60\approx5880~Pa
+= 5,88 kPa.
+b)
+# Rektangelns area: \(A=b\cdot h\)
+$ A=0,80\cdot0,35=0,28~m^2
+c)
+# Kraften från en tryckskillnad: \(F=\Delta p\cdot A\)
+Tryckskillnaden är 998 · 9,82 · 0,60 ≈ 5880 Pa. Arean är 0,80 · 0,35 = 0,28 m².
+$ F=5880\cdot0,28\approx1650~N
+= 1 650 N nedåt.
+
+## 6.267
+? Hur stor del av övertrycket kommer från oljan? Resten kommer från vattnet.
+# Vätsketryck i oljan: \(\Delta p=\rho gh\)
+$ \Delta p_o=800\cdot9,82\cdot1,0=7856~Pa
+# Vattnets bidrag: \(\Delta p_v=\Delta p-\Delta p_o\)
+Övertrycket vid botten är 27,5 kPa = 27 500 Pa.
+$ \Delta p_v=27 500-7856=19 644~Pa
+# Vätsketryck i vattnet: \(\Delta p=\rho gh\), lös ut \(h\)
+$ h=\frac{19 644}{1000\cdot9,82}\approx2,0~m
+
+## 6.110
+? Trycket minskar uppåt och ökar nedåt från hjärtat.
+a)
+# Från mmHg till Pa: \(1~mmHg=133,3~Pa\)
+$ 120\cdot133,3\approx16 000~Pa
+= 16,0 kPa.
+b)
+# Vätsketryck: \(\Delta p=\rho gh\)
+$ \Delta p=1060\cdot9,82\cdot0,40\approx4160~Pa
+# Lägre tryck uppåt och högre nedåt: \(p=p_\text{hjärta}\pm\Delta p\)
+Ovanför hjärtat:
+$ p=16,0-4,16\approx11,8~kPa
+Under hjärtat:
+$ p=16,0+4,16\approx20,2~kPa
+= 11,8 kPa ovanför hjärtat och 20,2 kPa under hjärtat.
+c)
+# Beräkningen gäller stillastående blod
+I kroppen strömmar blodet. Hjärtats pumpning, motståndet i blodkärlen och kroppens reglering påverkar också trycket.
+
+## 6.156
+? Trycket är lika stort på gränsytans nivå i båda sidorna. Vilka höjder ger den lägsta och den högsta densiteten?
+?a Vätskorna ger lika stort tryck på gränsytans nivå.
+?b En kvot blir liten när täljaren är liten och nämnaren är stor.
+?c En kvot blir stor när täljaren är stor och nämnaren är liten.
+a)
+# Lika tryck på gränsytans nivå: \(\rho_xh_x=\rho_vh_v\)
+Lufttrycket är lika på båda sidor och g förkortas bort.
+$ \rho_x\cdot15,0=1000\cdot12,0
+$ \rho_x=\frac{1000\cdot12,0}{15,0}=800~kg/m^3
+b)
+# Lägsta värdet: \(\rho_x=\dfrac{\rho_vh_v}{h_x}\)
+Kvoten blir minst med den minsta vattenhöjden och den största höjden på den okända vätskan.
+$ h_v=12,0-0,2=11,8~cm
+$ h_x=15,0+0,2=15,2~cm
+$ \rho_x=\frac{1000\cdot11,8}{15,2}\approx776~kg/m^3
+c)
+# Högsta värdet: \(\rho_x=\dfrac{\rho_vh_v}{h_x}\)
+Kvoten blir störst med den största vattenhöjden och den minsta höjden på den okända vätskan.
+$ h_v=12,0+0,2=12,2~cm
+$ h_x=15,0-0,2=14,8~cm
+$ \rho_x=\frac{1000\cdot12,2}{14,8}\approx824~kg/m^3
+
+## 6.268
+? Skriv övertrycket i pascal och lös ut densiteten ur sambandet för vätsketryck.
+# Vätsketryck: \(\Delta p=\rho gh\), lös ut \(\rho\)
+Övertrycket är 21,4 kPa = 21 400 Pa.
+$ \rho=\frac{\Delta p}{gh}=\frac{21 400}{9,82\cdot2,5}\approx870~kg/m^3
+
+## 6.133
+? Övertrycket är noll vid ytan och störst vid botten. Vilket medelvärde har det?
+?a Hur djupt är vattnet vid luckans botten?
+?b Trycket ökar linjärt från noll. Hur stort är då medelvärdet?
+?c Räkna med medeltryckskillnaden och den våta delen av luckan.
+a)
+# Vätsketryck: \(\Delta p=\rho gh\)
+$ \Delta p=998\cdot9,82\cdot1,5\approx14 700~Pa
+= 14,7 kPa.
+b)
+# Medeltryckskillnaden: \(\Delta p_\text{medel}=\dfrac{\Delta p}{2}\)
+Vid botten är övertrycket 998 · 9,82 · 1,5 ≈ 14 700 Pa. Det ökar linjärt från noll.
+$ \Delta p_\text{medel}=\frac{14 700}{2}=7350~Pa
+= 7,35 kPa.
+c)
+# Kraften från en tryckskillnad: \(F=\Delta p_\text{medel}\cdot A\)
+Medeltryckskillnaden är hälften av 14 700 Pa, alltså 7350 Pa.
+$ A=2,0\cdot1,5=3,0~m^2
+$ F=7350\cdot3,0=22 050~N
+= 22 050 N, alltså cirka 22 kN.
+
+## 6.307
+# Vätsketryck: \(\Delta p=\rho gh\)
+Djupet är 80 cm = 0,80 m.
+$ \Delta p=1000\cdot9,82\cdot0,80=7856~Pa
+= 7 856 Pa, alltså cirka 7,9 kPa.
+
+## 6.354
+? Kilo betyder tusen.
+# Från kPa till Pa: \(1~kPa=1000~Pa\)
+$ 9,82\cdot1000=9820~Pa
+= 9 820 Pa.
+
+## 6.355
+? Densiteten och g är desamma i båda punkterna. Vad är det som skiljer?
+# Vätsketryck: \(\Delta p=\rho gh\)
+Densiteten och g är desamma. Då är tryckökningen proportionell mot djupet, och dubbelt djup ger dubbel tryckökning.
+
+## 6.356
+? Skriv tryckökningen i pascal och lös ut djupet ur sambandet för vätsketryck.
+# Vätsketryck: \(\Delta p=\rho gh\), lös ut \(h\)
+Tryckökningen är 19,6 kPa = 19 600 Pa.
+$ h=\frac{\Delta p}{\rho g}=\frac{19 600}{1000\cdot9,82}\approx2,0~m
+
+## 6.357
+? Hur stor är höjdskillnaden mellan punkterna?
+# Vätsketryck för höjdskillnaden: \(\Delta p=\rho g\Delta h\)
+$ \Delta h=3,0-1,0=2,0~m
+$ \Delta p=1000\cdot9,82\cdot2,0=19 640~Pa
+= 19,6 kPa.
+
+## 6.436
+? Hur mycket bidrar vattnet med, och hur mycket bidrar luften med?
+?a Vilket samband ger tryckökningen på ett visst djup?
+?b Räkna ut vattnets bidrag och lägg till lufttrycket.
+?c Hur stor del av trycket ska komma från vattnet?
+a)
+# Vätsketryck: \(\Delta p=\rho gh\)
+$ \Delta p=998\cdot9,82\cdot10,0\approx98 000~Pa
+= 98,0 kPa.
+b)
+# Vätsketryck: \(\Delta p=\rho gh\)
+$ \Delta p=998\cdot9,82\cdot20,0\approx196 000~Pa
+# Absoluttryck: \(p=p_0+\Delta p\)
+$ p=101,3+196\approx297~kPa
+= 297 kPa.
+c)
+# Vattnets bidrag: \(\Delta p=p-p_0\)
+$ \Delta p=350-101,3=248,7~kPa
+# Vätsketryck: \(\Delta p=\rho gh\), lös ut \(h\)
+Tryckökningen är 248,7 kPa = 248 700 Pa.
+$ h=\frac{248 700}{998\cdot9,82}\approx25,4~m
+
+## 6.437
+? Hur mycket bidrar vattnet med, och hur mycket bidrar luften med?
+?a Räkna ut vattnets bidrag och lägg till lufttrycket.
+?b Skriv djupet i meter.
+?c Luften bidrar med ett lufttryck. Hur många lufttryck får vattnet bidra med?
+a)
+# Vätsketryck: \(\Delta p=\rho gh\)
+$ \Delta p=1025\cdot9,82\cdot55,0\approx553 600~Pa
+# Absoluttryck: \(p=p_0+\Delta p\)
+$ p=101,3+553,6\approx655~kPa
+= 655 kPa.
+b)
+# Vätsketryck: \(\Delta p=\rho gh\)
+Djupet är 3,2 km = 3200 m.
+$ \Delta p=1025\cdot9,82\cdot3200\approx3,22\cdot10^{7}~Pa
+= 3,22 · 10⁷ Pa, alltså 32,2 MPa.
+c)
+# Vattnets bidrag: \(\Delta p=1000p_0-p_0=999p_0\)
+$ \Delta p=999\cdot101 300\approx1,012\cdot10^{8}~Pa
+# Vätsketryck: \(\Delta p=\rho gh\), lös ut \(h\)
+$ h=\frac{1,012\cdot10^{8}}{1025\cdot9,82}\approx10 100~m
+= 10 100 m, alltså cirka 10 km.
+
+## 6.438
+? Räkna på luften som på en vätska med konstant densitet.
+# Tryckskillnad i luft: \(\Delta p=\rho gh\)
+Luftens densitet är konstant, så sambandet för vätsketryck kan användas.
+$ \Delta p=1,20\cdot9,82\cdot35,0\approx412~Pa
+
+## 6.439
+? På Mars är g mindre än på jorden. Vilket värde ska du räkna med?
+?a Skriv djupet i meter och räkna med Mars tyngdacceleration.
+?b Tryckökningen och densiteten är lika. Vad gäller då för \(gh\) på de två planeterna?
+a)
+# Vätsketryck: \(\Delta p=\rho gh\)
+Djupet är 0,50 km = 500 m. På Mars är g = 3,71 m/s².
+$ \Delta p=998\cdot3,71\cdot500\approx1,85\cdot10^{6}~Pa
+= 1,85 · 10⁶ Pa, alltså 1,85 MPa.
+b)
+# Lika stor tryckökning: \(\rho g_\text{jorden}h=\rho g_\text{Mars}h_\text{Mars}\)
+Densiteten är densamma och kan förkortas bort.
+$ 9,82h=3,71\cdot500
+$ h=\frac{3,71\cdot500}{9,82}\approx189~m
+
+## 6.440
+? Vattnet bidrar med det totala trycket minus lufttrycket.
+?a Luften bidrar med 1,0 atm. Hur mycket ska vattnet bidra med?
+?b Dra bort lufttrycket på jorden från trycket på Venus. Resten kommer från vattnet.
+a)
+# Vattnets bidrag: \(\Delta p=p-p_0\)
+Vattnet ska ge 5,0 − 1,0 = 4,0 atm.
+$ \Delta p=4,0\cdot101 300=405 200~Pa
+# Vätsketryck: \(\Delta p=\rho gh\), lös ut \(h\)
+$ h=\frac{405 200}{1000\cdot9,82}\approx41,3~m
+b)
+# Vattnets bidrag: \(\Delta p=p-p_0\)
+$ \Delta p=9 000 000-101 300=8 898 700~Pa
+# Vätsketryck: \(\Delta p=\rho gh\), lös ut \(h\)
+Havsvatten har densiteten 1025 kg/m³.
+$ h=\frac{8 898 700}{1025\cdot9,82}\approx884~m
+
+## 6.441
+? Hur högt når 100 ml vatten i mätglaset?
+# Cylinderns volym: \(V=\pi r^2h\), lös ut \(h\)
+Radien är 1,00 cm = 0,0100 m. Volymen är 100 ml = 0,000100 m³.
+$ h=\frac{V}{\pi r^2}=\frac{0,000100}{\pi\cdot0,0100^2}\approx0,3183~m
+# Vätsketryck: \(\Delta p=\rho gh\)
+$ \Delta p=1000\cdot9,82\cdot0,3183\approx3130~Pa
+= 3 130 Pa, alltså 3,13 kPa.
+
+## 6.442
+? Räkna på kvicksilvret och vinet som på vilken vätska som helst.
+?a Skriv kvicksilverpelarens höjd i meter.
+?b Pelarna ger lika stort tryck. Vad gäller då för densitet gånger höjd?
+?c Hur hög är pelaren nu?
+a)
+# Vätsketryck: \(\Delta p=\rho gh\)
+Höjden är 760 mm = 0,760 m.
+$ \Delta p=13 600\cdot9,82\cdot0,760\approx101 500~Pa
+= 101 kPa.
+b)
+# Pelarna ger lika stort tryck: \(\rho_1h_1=\rho_2h_2\)
+Tyngdaccelerationen g finns i båda leden och kan förkortas bort.
+$ 984h=13 600\cdot0,760
+$ h=\frac{13 600\cdot0,760}{984}\approx10,5~m
+c)
+# Vätsketryck: \(\Delta p=\rho gh\)
+Pelaren är nu 760 − 75,0 = 685 mm = 0,685 m hög.
+$ \Delta p=13 600\cdot9,82\cdot0,685\approx91 500~Pa
+= 91,5 kPa.
+
+## 6.443
+? Hur hög pelare av droppvätska ger samma tryck som övertrycket i venen?
+?a Skriv trycket i pascal och densiteten i kg/m³.
+?b Pelarna ger lika stort tryck. Vad gäller då för densitet gånger höjd?
+a)
+# Vätsketryck: \(\Delta p=\rho gh\), lös ut \(h\)
+Trycket är 1,33 kPa = 1330 Pa. Densiteten är 1,02 g/cm³ = 1020 kg/m³.
+$ h=\frac{\Delta p}{\rho g}=\frac{1330}{1020\cdot9,82}\approx0,133~m
+b)
+# Pelarna ger lika stort tryck: \(\rho_1h_1=\rho_2h_2\)
+Droppvätskans densitet är 1020 kg/m³. Tyngdaccelerationen g förkortas bort. Höjden är 0,610 m = 610 mm.
+$ 13 600h=1020\cdot610
+$ h=\frac{1020\cdot610}{13 600}\approx45,8~mm
+
+## 6.444
+? Trycket ökar nedåt och minskar uppåt från hjärtat.
+?a 104 mmHg är trycket från en 104 mm hög kvicksilverpelare.
+?b Hur högt över fötterna sitter hjärtat?
+?c Hur högt över hjärtat ligger huvudets topp?
+a)
+# Vätsketryck i kvicksilver: \(p=\rho gh\)
+104 mmHg är trycket från en 104 mm = 0,104 m hög kvicksilverpelare.
+$ p=13 600\cdot9,82\cdot0,104\approx13 900~Pa
+= 13,9 kPa.
+b)
+# Vätsketryck i blodet: \(\Delta p=\rho gh\)
+Hjärtat sitter 1,37 m över fötterna.
+$ \Delta p=1060\cdot9,82\cdot1,37\approx14 300~Pa
+# Högre tryck nedåt: \(p_\text{fot}=p_\text{hjärta}+\Delta p\)
+Trycket i hjärtat är 13 600 · 9,82 · 0,104 ≈ 13 900 Pa.
+$ p_\text{fot}=13 900+14 300=28 200~Pa
+= 28,2 kPa.
+c)
+# Vätsketryck i blodet: \(\Delta p=\rho gh\)
+Huvudets topp ligger 1,75 − 1,37 = 0,38 m över hjärtat.
+$ \Delta p=1060\cdot9,82\cdot0,38\approx3960~Pa
+# Lägre tryck uppåt: \(p_\text{huvud}=p_\text{hjärta}-\Delta p\)
+Trycket i hjärtat är 13 600 · 9,82 · 0,104 ≈ 13 900 Pa.
+$ p_\text{huvud}=13 900-3960\approx9900~Pa
+= 9,9 kPa.
+
+## 6.445
+? Räkna på blodet som på en stillastående vätska.
+?a Vilket samband ger tryckskillnaden mellan två höjder?
+?b Kraften beror på tryckskillnaden och arean. Skriv arean i m².
+a)
+# Vätsketryck: \(\Delta p=\rho gh\)
+$ \Delta p=1060\cdot9,82\cdot1,65\approx17 200~Pa
+= 17,2 kPa.
+b)
+# Kraften från en tryckskillnad: \(\Delta F=\Delta p\cdot A\)
+Tryckskillnaden är 17,2 kPa = 17 200 Pa. Arean är 0,94 cm² = \(9,4\cdot10^{-5}\) m².
+$ \Delta F=17 200\cdot9,4\cdot10^{-5}\approx1,6~N
+
+## 6.446
+? Hur mycket sjunker lufttrycket i pascal? Räkna sedan på luften som på en vätska med konstant densitet.
+# Tryckminskningen: \(\Delta p=\rho_\text{Hg}g\Delta h\)
+Kvicksilverpelaren blir 760 − 747,0 = 13,0 mm = 0,0130 m lägre.
+$ \Delta p=13 600\cdot9,82\cdot0,0130\approx1736~Pa
+# Tryckskillnad i luft: \(\Delta p=\rho gh\), lös ut \(h\)
+$ h=\frac{\Delta p}{\rho g}=\frac{1736}{1,29\cdot9,82}\approx137~m
+
+## 6.452
+? Lufttrycket är lika i ubåten och ovanför vattnet. Vad är det då som ger tryckskillnaden?
+# Vätsketryck vid mittpunkten: \(\Delta p=\rho gh\)
+Lufttrycket är lika på båda sidor, så bara vattnets tryck räknas.
+$ \Delta p=1025\cdot9,82\cdot27,5\approx276 800~Pa
+# Cirkelns area: \(A=\pi r^2\)
+Radien är 17,5 cm = 0,175 m.
+$ A=\pi\cdot0,175^2\approx0,0962~m^2
+# Kraften från en tryckskillnad: \(F=\Delta p\cdot A\)
+$ F=276 800\cdot0,0962\approx26 600~N
+= 26,6 kN.
+
+## 6.453
+? Hur mycket ökar fjäderkraften? Vilken tryckökning motsvarar det på kolvens area?
+# Hookes lag: \(\Delta F=k\cdot\Delta l\)
+Fjädern pressas ihop 0,75 cm = 0,0075 m till.
+$ \Delta F=1250\cdot0,0075=9,375~N
+# Tryck: \(\Delta p=\dfrac{\Delta F}{A}\)
+Radien är 1,20 cm = 0,0120 m.
+$ A=\pi\cdot0,0120^2\approx4,524\cdot10^{-4}~m^2
+$ \Delta p=\frac{9,375}{4,524\cdot10^{-4}}\approx20 700~Pa
+# Vätsketryck: \(\Delta p=\rho gh\), lös ut \(h\)
+$ h=\frac{20 700}{1000\cdot9,82}\approx2,11~m
+
+## 6.454
+? Luften i röret har samma tryck som luften vid ytan. Vad är det då som ger tryckskillnaden?
+?a Skriv djupet i meter.
+?b Hur stor är en tjugondel av lufttrycket? Vilket djup ger den tryckskillnaden?
+a)
+# Vätsketryck: \(\Delta p=\rho gh\)
+Djupet är 40 cm = 0,40 m.
+$ \Delta p=1025\cdot9,82\cdot0,40\approx4030~Pa
+= 4,03 kPa.
+b)
+# Den största tryckskillnaden: \(\Delta p=\dfrac{p_0}{20}\)
+$ \Delta p=\frac{101 300}{20}=5065~Pa
+# Vätsketryck: \(\Delta p=\rho gh\), lös ut \(h\)
+$ h=\frac{5065}{1025\cdot9,82}\approx0,503~m
+
+## 6.455
+? Räkna ut tryckskillnaden först. Vilket djup eller vilken höjd ger den?
+?a Vilken tryckskillnad ger kraften 1,5 N på trumhinnans area?
+?b Räkna på luften som på en vätska med konstant densitet.
+a)
+# Cirkelns area: \(A=\pi r^2\)
+Radien är 4,1 mm = 0,0041 m.
+$ A=\pi\cdot0,0041^2\approx5,28\cdot10^{-5}~m^2
+# Tryck: \(\Delta p=\dfrac{F}{A}\)
+$ \Delta p=\frac{1,5}{5,28\cdot10^{-5}}\approx28 400~Pa
+# Vätsketryck: \(\Delta p=\rho gh\), lös ut \(h\)
+$ h=\frac{28 400}{1030\cdot9,82}\approx2,81~m
+b)
+# Tryckskillnad i luft: \(\Delta p=\rho gh\), lös ut \(h\)
+Tryckminskningen är 28 kPa = 28 000 Pa.
+$ h=\frac{28 000}{0,80\cdot9,82}\approx3560~m
+= 3 560 m, alltså cirka 3,6 km.
+
+## 6.456
+? Lufttrycket är lika på båda sidor av proppen. Vad är det då som ger tryckskillnaden?
+# Vätsketryck: \(\Delta p=\rho gh\)
+$ \Delta p=1030\cdot9,82\cdot3,0\approx30 300~Pa
+# Cirkelns area: \(A=\pi r^2\)
+Radien är 0,50 cm = 0,0050 m.
+$ A=\pi\cdot0,0050^2\approx7,85\cdot10^{-5}~m^2
+# Kraften från en tryckskillnad: \(F=\Delta p\cdot A\)
+$ F=30 300\cdot7,85\cdot10^{-5}\approx2,38~N
+= 2,38 N, ut från behållaren.
+
+## 6.457
+? Träbiten flyter. Vad gäller då för massan av vattnet som den tränger undan?
+?a Vilket samband ger tryckökningen på ett visst djup?
+?b Bottnen bär nu även träbitens tyngd. Fördela den på bottenarean.
+a)
+# Vätsketryck: \(\Delta p=\rho gh\)
+Vattnet står 20 cm = 0,20 m högt.
+$ \Delta p=1000\cdot9,82\cdot0,20=1964~Pa
+= 1,96 kPa.
+b)
+# Tyngdkraft: \(F_g=mg\)
+Bottnen bär nu också träbiten med massan 0,100 kg.
+$ F_g=0,100\cdot9,82=0,982~N
+# Tryck: \(\Delta p=\dfrac{F}{A}\)
+Arean är 40 cm² = 0,0040 m².
+$ \Delta p=\frac{0,982}{0,0040}\approx246~Pa
+c)
+# Undanträngd volym: \(V=\dfrac{m}{\rho}\)
+Träbiten flyter och tränger undan vatten med samma massa som den själv, 0,100 kg.
+$ V=\frac{0,100}{1000}=1,00\cdot10^{-4}~m^3
+# Höjdökningen: \(\Delta h=\dfrac{V}{A}\)
+$ \Delta h=\frac{1,00\cdot10^{-4}}{0,0040}=0,025~m
+= 0,025 m, alltså 2,5 cm.
+
+## 6.458
+? Varje lager ger sin egen tryckökning.
+?a Räkna ut tryckökningen i varje lager för sig.
+?b Räkna ut tryckökningen i varje lager för sig.
+a)
+# Vätsketryck i varje lager: \(\Delta p=\rho gh\)
+Vatten:
+$ \Delta p_v=1000\cdot9,82\cdot0,420\approx4124~Pa
+Olja:
+$ \Delta p_o=850\cdot9,82\cdot0,180\approx1502~Pa
+# Lägg ihop lagren: \(\Delta p=\Delta p_v+\Delta p_o\)
+$ \Delta p=4124+1502=5626~Pa
+= 5,63 kPa.
+b)
+# Vätsketryck i varje lager: \(\Delta p=\rho gh\)
+Vatten:
+$ \Delta p_v=1000\cdot9,82\cdot0,040\approx393~Pa
+Olja:
+$ \Delta p_o=910\cdot9,82\cdot0,070\approx626~Pa
+# Lägg ihop lagren: \(\Delta p=\Delta p_v+\Delta p_o\)
+$ \Delta p=393+626=1019~Pa
+= 1,02 kPa.
+c)
+# Vätsketryck i sirapen: \(\Delta p=\rho gh\), lös ut \(h\)
+Den gamla vätskan ger lika stort tryck som förut. Sirapen ska alltså ge lika mycket till, 1,02 kPa = 1020 Pa.
+$ h=\frac{1020}{1300\cdot9,82}\approx0,0799~m
+= 0,0799 m, alltså cirka 8,0 cm.
+
+## 6.459
+? Hur stort tryck ska vätskorna ge tillsammans? Kalla kvicksilvrets tjocklek h. Hur tjockt är då vattnet?
+# Vätskornas bidrag: \(\Delta p=2p_0-p_0=p_0\)
+Kvicksilvret och vattnet ska tillsammans ge 101 300 Pa.
+# Vätsketryck i två lager: \(\rho_\text{Hg}gh+\rho_vg(1,00-h)=p_0\)
+Kvicksilvret har tjockleken h och vattnet 1,00 − h. Dela båda leden med g.
+$ 13 600h+1000(1,00-h)=\frac{101 300}{9,82}
+# Lös ut \(h\)
+$ 12 600h+1000=10 316
+$ h=\frac{10 316-1000}{12 600}\approx0,739~m
+
+## 6.460
+? Hur högt står vattnet över gränsytans nivå?
+# Lika tryck på gränsytans nivå: \(\rho_oh_o=\rho_vh_v\)
+Lufttrycket är lika på båda sidor och g förkortas bort.
+$ 780\cdot5,0=1000h_v
+$ h_v=\frac{780\cdot5,0}{1000}=3,9~cm
+# Höjdskillnaden: \(\Delta h=h_o-h_v\)
+$ \Delta h=5,0-3,9=1,1~cm
+= 0,011 m, alltså 1,1 cm.
+
+## 6.461
+? Räkna på luften som på en vätska med konstant densitet.
+# Tryckskillnad i luft: \(\Delta p=\rho gh\), lös ut \(h\)
+Trycket ökar från noll till 101,3 kPa = 101 300 Pa.
+$ h=\frac{\Delta p}{\rho g}=\frac{101 300}{0,645\cdot9,82}\approx16 000~m
+= 16 000 m, alltså 16 km.
+
+## 6.462
+? Hur högt står kvicksilvret i högra sidan över gränsytans nivå?
+# Lika tryck på gränsytans nivå: \(\rho_\text{Hg}h_\text{Hg}=\rho_vh_v\)
+Lufttrycket är lika på båda sidor och g förkortas bort.
+$ 13 600h_\text{Hg}=1000\cdot15,0
+$ h_\text{Hg}=\frac{1000\cdot15,0}{13 600}\approx1,10~cm
+# Höjdskillnaden: \(\Delta h=h_v-h_\text{Hg}\)
+$ \Delta h=15,0-1,10=13,9~cm
+= 0,139 m, alltså 13,9 cm.
+
+## 6.463
+? Vattnets tryck balanseras av nivåskillnaden i kvicksilvret.
+?a Hur stor volym har 100 g vatten? Dela med rörets area.
+?b Lika stor volym kvicksilver lämnar höger sida som kommer till vänster sida.
+a)
+# Vattnets volym: \(V=\dfrac{m}{\rho}\)
+Vattnets densitet är 1,00 g/cm³.
+$ V=\frac{100}{1,00}=100~cm^3
+# Pelarens höjd: \(h=\dfrac{V}{A}\)
+$ h=\frac{100}{5,00}=20,0~cm
+= 0,200 m, alltså 20,0 cm.
+b)
+# Nivåskillnaden i kvicksilvret: \(\rho_\text{Hg}\Delta h=\rho_vh_v\)
+Vattenpelaren är 100/5,00 = 20,0 cm hög.
+$ \Delta h=\frac{1000\cdot20,0}{13 600}\approx1,471~cm
+# Samma volym kvicksilver flyttas: \(A_1h_1=A_2h_2\)
+Vänster yta stiger sträckan y och höger yta sjunker sträckan x.
+$ 10y=5,00x
+$ x=2y
+# Nivåskillnaden: \(\Delta h=x+y\)
+$ 3y=1,471
+$ y=\frac{1,471}{3}\approx0,490~cm
+= 0,00490 m, alltså 4,90 mm.
+
+## 6.464
+? På vilken sida är trycket störst? Där står kvicksilvret lägst.
+?a Är gasens tryck högre eller lägre än lufttrycket?
+?b Är gasens tryck högre eller lägre än lufttrycket?
+?c Hur stor är skillnaden mellan gasens tryck och lufttrycket?
+a)
+# Vätsketryck: \(\Delta p=\rho gh\)
+Höjdskillnaden är 18,0 cm = 0,180 m.
+$ \Delta p=13 600\cdot9,82\cdot0,180\approx24 000~Pa
+# Gasens tryck: \(p=p_0+\Delta p\)
+Kvicksilvret står lägre på gassidan, så gasens tryck är högre än lufttrycket.
+$ p=101,3+24,0=125,3~kPa
+= 125 kPa.
+b)
+# Vätsketryck: \(\Delta p=\rho gh\)
+Höjdskillnaden är 55 mm = 0,055 m.
+$ \Delta p=13 600\cdot9,82\cdot0,055\approx7350~Pa
+# Gasens tryck: \(p=p_0-\Delta p\)
+Kvicksilvret står högre på gassidan, så gasens tryck är lägre än lufttrycket.
+$ p=101,3-7,35\approx94,0~kPa
+= 94,0 kPa.
+c)
+# Tryckskillnaden: \(\Delta p=p-p_0\)
+$ \Delta p=175-101,3=73,7~kPa
+# Vätsketryck: \(\Delta p=\rho gh\), lös ut \(h\)
+Tryckskillnaden är 73,7 kPa = 73 700 Pa.
+$ h=\frac{73 700}{13 600\cdot9,82}\approx0,552~m
+
+## 6.465
+? Hur stor är skillnaden mellan gasens tryck och lufttrycket?
+# Tryckskillnaden: \(\Delta p=p-p_0\)
+$ \Delta p=115-96=19~kPa
+# Vätsketryck: \(\Delta p=\rho gh\), lös ut \(\rho\)
+Tryckskillnaden är 19 000 Pa och nivåskillnaden 0,55 m.
+$ \rho=\frac{\Delta p}{gh}=\frac{19 000}{9,82\cdot0,55}\approx3520~kg/m^3
+= 3 520 kg/m³.
+
+## 6.557
+? Vilken punkt ligger djupast?
+# Trycket ökar med djupet: \(p=\rho gh\)
+B ligger djupast och har därför störst tryck. Hur långt åt sidan punkten ligger spelar ingen roll.
+
+## 6.558
+? Trycket beror på densiteten och djupet. Skiljer de sig åt mellan kärlen?
+# Vätsketryck: \(p=\rho gh\)
+Alla tre punkter ligger 0,50 m under ytan i samma vätska. Trycket är därför lika stort. Kärlets form och hur mycket vatten det rymmer spelar ingen roll.
+
+## 6.559
+# Vätsketryck: \(\Delta p=\rho gh\)
+Djupet är 40 cm = 0,40 m.
+$ \Delta p=1000\cdot9,82\cdot0,40=3928~Pa
+= 3,9 kPa.
+
+## 6.560
+? Övertrycket visar hur mycket högre trycket är än lufttrycket.
+# Absoluttryck: \(p=p_0+\Delta p\)
+$ p=101+30=131~kPa
+
+## 6.561
+# Jämför vattenytorna
+Vattnet trycks ned på den sida där trycket är störst. Det står lägst på gassidan, så gasens tryck är högre än lufttrycket.
+
+## 6.562
+? Hur många kilopascal är 1 bar?
+# Från bar till kPa: \(1~bar=100~kPa\)
+Mätaren visar 2,5 bar.
+$ 2,5\cdot100=250~kPa
+
+## 6.563
+? Skriv trycket i pascal och lös ut djupet ur sambandet för vätsketryck.
+# Vätsketryck: \(\Delta p=\rho gh\), lös ut \(h\)
+Tryckökningen är 49 kPa = 49 000 Pa.
+$ h=\frac{\Delta p}{\rho g}=\frac{49 000}{1000\cdot9,82}\approx5,0~m
+
+## 6.564
+? Hur stor är höjdskillnaden mellan punkterna?
+# Vätsketryck för höjdskillnaden: \(\Delta p=\rho g\Delta h\)
+$ \Delta h=5,0-2,0=3,0~m
+$ \Delta p=1000\cdot9,82\cdot3,0=29 460~Pa
+= 29 kPa.

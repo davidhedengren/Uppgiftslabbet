@@ -1,0 +1,481 @@
+## 8.244
+? Strömmen går först genom den ena resistorn och sedan genom den andra. Vad händer då med resistanserna?
+# Seriekoppling: \(R=R_1+R_2\)
+$ R=4+6=10~Ω
+
+## 8.20
+? Samma ström går genom båda resistorerna. Vilken resistor vet du både strömmen och spänningen för?
+?c Hur stor spänning ligger över den andra resistorn? Strömmen är densamma som genom den första.
+a)
+# Ohms lag: \(R=\dfrac{U}{I}\)
+Strömmen är 30 mA = 0,030 A.
+$ R_1=\frac{4,5}{0,030}=150~Ω
+b)
+# Spänningarna i en seriekrets: \(U=U_1+U_2\), lös ut \(U_2\)
+$ U_2=12-4,5=7,5~V
+c)
+# Spänningarna i en seriekrets: \(U=U_1+U_2\), lös ut \(U_2\)
+$ U_2=12-4,5=7,5~V
+# Ohms lag: \(R=\dfrac{U}{I}\)
+Strömmen är 30 mA = 0,030 A.
+$ R_2=\frac{7,5}{0,030}=250~Ω
+
+## 8.40
+? Börja med kretsens ersättningsresistans. Då kan du räkna ut strömmen.
+a)
+# Seriekoppling: \(R=R_1+R_2\)
+$ R=220+330=550~Ω
+b)
+# Ohms lag: \(I=\dfrac{U}{R}\)
+Ersättningsresistansen är 550 Ω.
+$ I=\frac{11}{550}=0,020~A
+0,020 A = 20 mA.
+c)
+# Effekt i en resistans: \(P=RI^2\)
+Samma ström, 0,020 A, går genom båda resistorerna.
+$ P_1=220\cdot0,020^2=0,088~W
+$ P_2=330\cdot0,020^2=0,132~W
+= 0,088 W i 220 Ω och 0,132 W i 330 Ω.
+d)
+# Effekt: \(P=UI\)
+$ P=11\cdot0,020=0,22~W
+= 0,22 W.
+
+## 8.246
+? Strömmen går först genom den ena resistorn och sedan genom den andra. Vad händer då med resistanserna?
+# Seriekoppling: \(R=R_1+R_2\)
+$ R=8+10=18~Ω
+
+## 8.55
+? Börja med kretsens ersättningsresistans. Då kan du räkna ut strömmen.
+a)
+# Seriekoppling: \(R=R_1+R_2\)
+$ R=280+120=400~Ω
+b)
+# Ohms lag: \(I=\dfrac{U}{R}\)
+Ersättningsresistansen är 400 Ω.
+$ I=\frac{6,0}{400}=0,015~A
+0,015 A = 15 mA.
+c)
+# Ohms lag: \(U=RI\) för varje resistor
+Samma ström, 0,015 A, går genom båda resistorerna.
+$ U_1=280\cdot0,015=4,2~V
+$ U_2=120\cdot0,015=1,8~V
+
+## 8.62
+? Börja med kretsens ersättningsresistans. Då kan du räkna ut strömmen.
+?c Resistorerna är lika stora. Hur delas batteriets spänning mellan dem?
+a)
+# Seriekoppling: \(R=R_1+R_2+R_3\)
+$ R=150+150+150=450~Ω
+b)
+# Ohms lag: \(I=\dfrac{U}{R}\)
+Ersättningsresistansen är 450 Ω.
+$ I=\frac{9,0}{450}=0,020~A
+0,020 A = 20 mA.
+c)
+# Spänningarna i en seriekrets: \(U=U_1+U_2+U_3\)
+Resistorerna är lika stora och får lika stor del av spänningen.
+$ \frac{9,0}{3}=3,0~V
+d)
+# Seriekoppling: \(R=R_1+R_2\)
+Två resistorer är kvar.
+$ R=150+150=300~Ω
+# Ohms lag: \(I=\dfrac{U}{R}\)
+$ I=\frac{9,0}{300}=0,030~A
+0,030 A = 30 mA.
+
+## 8.64
+? En amperemeter mäter strömmen som går igenom den. Hur måste den då sitta i förhållande till R?
+?c Du vet både spänningen över resistorn och strömmen genom den.
+a)
+# I en seriekrets går samma ström \(I\) genom alla delar
+Amperemetern mäter strömmen som går igenom den. Den måste därför sitta i serie med resistorn. Amperemetern har mycket liten resistans, så den påverkar knappt strömmen.
+b)
+# Ohms lag: \(R=\dfrac{U}{I}\)
+Strömmen är 40 mA = 0,040 A.
+$ R=\frac{12}{0,040}=300~Ω
+c)
+# Effekt: \(P=UI\)
+$ P=12\cdot0,040=0,48~W
+
+## 8.248
+? Strömmen går först genom den ena resistorn och sedan genom den andra. Vad händer då med resistanserna?
+# Seriekoppling: \(R=R_1+R_2\)
+$ R=12+6=18~Ω
+
+## 8.85
+? Du vet batteriets spänning och strömmen i kretsen. Vad kan du räkna ut med dem?
+?a Du vet batteriets spänning och strömmen i kretsen. Använd Ohms lag för hela kretsen.
+?b Ersättningsresistansen är summan av resistanserna.
+?c Samma ström går genom båda resistorerna. Använd Ohms lag för en i taget.
+?d Strömmen är lika stor genom resistorerna. Vad avgör då effekten i \(P=RI^2\)?
+a)
+# Ohms lag: \(R=\dfrac{U}{I}\) för hela kretsen
+Strömmen är 25 mA = 0,025 A.
+$ R=\frac{6,0}{0,025}=240~Ω
+= 240 Ω.
+b)
+# Seriekoppling: \(R=R_1+R_2\), lös ut \(R_2\)
+Ersättningsresistansen är 240 Ω.
+$ R_2=240-80=160~Ω
+= 160 Ω.
+c)
+# Ohms lag: \(U=RI\) för varje resistor
+Samma ström, 0,025 A, går genom båda resistorerna.
+$ U_1=80\cdot0,025=2,0~V
+$ U_2=160\cdot0,025=4,0~V
+d)
+# Effekt i en resistans: \(P=RI^2\)
+Strömmen är lika stor genom båda resistorerna. Då utvecklas mest effekt i den som har störst resistans.
+
+## 8.124
+? Följ strömmens väg från batteriets pluspol till minuspolen.
+a)
+# Följ strömmens väg
+Strömmen går genom resistorerna efter varandra. Den delar sig inte.
+b)
+# Seriekoppling: \(R=R_1+R_2\)
+$ R=120+180=300~Ω
+c)
+# Ohms lag: \(I=\dfrac{U}{R}\)
+Ersättningsresistansen är 300 Ω.
+$ I=\frac{9,0}{300}=0,030~A
+
+## 8.125
+? Börja med kretsens ersättningsresistans. Då kan du räkna ut strömmen.
+a)
+# Seriekoppling: \(R=R_1+R_2\)
+$ R=47+68=115~Ω
+b)
+# Ohms lag: \(I=\dfrac{U}{R}\)
+Ersättningsresistansen är 115 Ω.
+$ I=\frac{6,0}{115}\approx0,052~A
+= 0,052 A, alltså 52 mA.
+c)
+# I en seriekrets går samma ström \(I\) genom alla delar
+Strömmen har bara en väg att gå. Därför är den lika stor genom båda resistorerna.
+
+## 8.131
+? Börja med kretsens ersättningsresistans. Då kan du räkna ut strömmen.
+a)
+# Seriekoppling: \(R=R_1+R_2+R_3\)
+$ R=100+150+250=500~Ω
+b)
+# Ohms lag: \(I=\dfrac{U}{R}\)
+Ersättningsresistansen är 500 Ω.
+$ I=\frac{10}{500}=0,020~A
+0,020 A = 20 mA.
+c)
+# Ohms lag: \(U=RI\) för varje resistor
+Samma ström, 0,020 A, går genom alla tre.
+$ U_1=100\cdot0,020=2,0~V
+$ U_2=150\cdot0,020=3,0~V
+$ U_3=250\cdot0,020=5,0~V
+d)
+# Andelen av spänningen: \(\dfrac{U_3}{U}\)
+Över \(R_3\) ligger 5,0 V och batteriet ger 10 V.
+$ \frac{5,0}{10}=0,50
+0,50 är 50 %.
+
+## 8.132
+? Börja med kretsens ersättningsresistans. Då kan du räkna ut strömmen.
+a)
+# Seriekoppling: \(R=R_1+R_2\)
+$ R=150+250=400~Ω
+b)
+# Ohms lag: \(I=\dfrac{U}{R}\)
+Ersättningsresistansen är 400 Ω.
+$ I=\frac{12}{400}=0,030~A
+c)
+# Ohms lag: \(U=RI\) för varje resistor
+Samma ström, 0,030 A, går genom båda resistorerna.
+$ U_1=150\cdot0,030=4,5~V
+$ U_2=250\cdot0,030=7,5~V
+d)
+# Spänningarna i en seriekrets: \(U=U_1+U_2\)
+$ U=4,5+7,5=12~V
+Summan är lika stor som batteriets spänning.
+
+## 8.135
+? Använd Ohms lag för hela kretsen först.
+a)
+# Ohms lag: \(R=\dfrac{U}{I}\) för hela kretsen
+Strömmen är 50 mA = 0,050 A.
+$ R=\frac{12}{0,050}=240~Ω
+b)
+# Seriekoppling: \(R=R_1+R_2\), lös ut \(R_2\)
+Den totala resistansen är 240 Ω.
+$ R_2=240-150=90~Ω
+c)
+# Effekt i en resistans: \(P=RI^2\)
+Samma ström, 0,050 A, går genom båda resistorerna.
+$ P_1=150\cdot0,050^2=0,375~W
+$ P_2=90\cdot0,050^2=0,225~W
+
+## 8.138
+? Börja med kretsens ersättningsresistans. Då kan du räkna ut strömmen.
+a)
+# Seriekoppling: \(R=R_1+R_2\)
+$ R=220+330=550~Ω
+b)
+# Ohms lag: \(I=\dfrac{U}{R}\)
+Ersättningsresistansen är 550 Ω.
+$ I=\frac{9,0}{550}\approx0,0164~A
+= 0,0164 A, alltså 16,4 mA.
+c)
+# Ohms lag: \(U=RI\) för varje resistor
+Samma ström, 0,0164 A, går genom båda resistorerna.
+$ U_1=220\cdot0,0164\approx3,6~V
+$ U_2=330\cdot0,0164\approx5,4~V
+
+## 8.361
+? Hur många vägar har strömmen i en seriekoppling?
+# I en seriekrets går samma ström \(I\) genom alla delar
+Strömmen har bara en väg att gå. Spänningen delas däremot mellan resistorerna.
+
+## 8.363
+? Strömmen går först genom den ena resistorn och sedan genom den andra. Vad händer då med resistanserna?
+# Seriekoppling: \(R=R_1+R_2\)
+$ R=4,7+6,8=11,5~Ω
+
+## 8.365
+? Spänningarna över resistorerna ska tillsammans bli 9,0 V. Hur delas den mellan två lika stora resistorer?
+# Spänningarna i en seriekrets: \(U=U_1+U_2\)
+Resistorerna är lika stora och får lika stor del av spänningen.
+$ U_1=\frac{9,0}{2}=4,5~V
+
+## 8.369
+? Ersättningsresistansen är summan av resistanserna. Vad saknas för att det ska bli 15 Ω?
+# Seriekoppling: \(R=R_1+R_2\), lös ut \(R_2\)
+$ R_2=15-6,8=8,2~Ω
+
+## 8.392
+# Parallellkoppling: \(\dfrac{1}{R}=\dfrac{1}{R_1}+\dfrac{1}{R_2}\)
+Voltmetern på 3,0 kΩ sitter parallellt med \(R_2\) på 3,0 kΩ. Två lika stora resistanser parallellt ger hälften så stor resistans.
+$ \frac{3,0}{2}=1,5~kΩ
+# Seriekoppling: \(R=R_1+R_2\)
+$ R=2,0+1,5=3,5~kΩ
+# Ohms lag: \(I=\dfrac{U}{R}\)
+$ I=\frac{10,0}{3500}\approx0,002857~A
+# Ohms lag: \(U=RI\) för parallelldelen
+$ U=1500\cdot0,002857\approx4,29~V
+Voltmetern visar för lite, eftersom den släpper igenom ström och ändrar kretsen. En bra voltmeter har mycket större resistans än det den mäter över.
+= 4,29 V.
+
+## 8.593
+# Ohms lag: \(U=RI\) för varje resistor
+Samma ström, 6,40 mA = 0,00640 A, går genom båda resistorerna.
+$ U_1=2300\cdot0,00640\approx14,7~V
+$ U_2=1800\cdot0,00640\approx11,5~V
+= 14,7 V över R₁ och 11,5 V över R₂.
+
+## 8.599
+# Ohms lag: \(I=\dfrac{U}{R}\) för R₂
+4,9 MΩ är \(4,9\cdot10^{6}\) Ω.
+$ I=\frac{42,0}{4,9\cdot10^{6}}\approx8,57\cdot10^{-6}~A
+# Ohms lag: \(U=RI\) för R₁
+Samma ström går genom R₁.
+$ U_1=1,2\cdot10^{6}\cdot8,57\cdot10^{-6}\approx10,3~V
+
+## 8.604
+# Ohms lag: \(I=\dfrac{U}{R}\) för R₁
+1,2 MΩ är \(1,2\cdot10^{6}\) Ω.
+$ I=\frac{42,0}{1,2\cdot10^{6}}=3,50\cdot10^{-5}~A
+# Ohms lag: \(U=RI\) för R₂
+Samma ström går genom R₂.
+$ U_2=4,9\cdot10^{6}\cdot3,50\cdot10^{-5}=171,5~V
+
+## 8.617
+# Öppen brytare: \(R=R_1+R_2\)
+Strömmen går genom båda resistorerna.
+$ I=\frac{6,0}{100+200}=0,020~A
+# Stängd brytare: \(R=R_1\)
+Strömmen går genom brytaren i stället för genom R₂. Bara R₁ är kvar i kretsen.
+$ I=\frac{6,0}{100}=0,060~A
+0,020 A = 20 mA och 0,060 A = 60 mA.
+
+## 8.655
+# Spänningarna i en seriekrets: \(U=U_\text{lysdiod}+U_R\), lös ut \(U_R\)
+$ U_R=9,0-2,0=7,0~V
+# Ohms lag: \(R=\dfrac{U}{I}\)
+Samma ström, 20 mA = 0,020 A, går genom resistorn.
+$ R=\frac{7,0}{0,020}=350~Ω
+
+## 8.656
+# Ohms lag: \(I=\dfrac{U}{R}\) för resistorn
+Resistansen är 10 kΩ = 10 000 Ω.
+$ I=\frac{2,0}{10 000}=0,00020~A
+# Spänningarna i en seriekrets: \(U=U_1+U_2\)
+Resten av spänningen ligger över termistorn.
+$ 5,0-2,0=3,0~V
+# Ohms lag: \(R=\dfrac{U}{I}\) för termistorn
+$ R=\frac{3,0}{0,00020}=15 000~Ω
+15 000 Ω = 15 kΩ.
+
+## 8.657
+# Ohms lag: \(I=\dfrac{U}{R}\) för \(R_1\)
+$ I=\frac{2,0}{40}=0,050~A
+# Ohms lag: \(R=\dfrac{U}{I}\) för \(R_2\)
+Samma ström går genom alla tre resistorerna.
+$ R_2=\frac{4,0}{0,050}=80~Ω
+# Spänningarna i en seriekrets: \(U=U_1+U_2+U_3\), lös ut \(U_3\)
+$ U_3=9,0-2,0-4,0=3,0~V
+# Ohms lag: \(R=\dfrac{U}{I}\) för \(R_3\)
+$ R_3=\frac{3,0}{0,050}=60~Ω
+
+## 8.660
+# Strömmen är inte bruten
+Lampa 1 och 3 lyser, så det går fortfarande ström i kretsen. Strömmen måste alltså ha en väg förbi lampa 2.
+# Spänningarna i en seriekrets: \(U=U_1+U_3\)
+När lampa 2 är kortsluten delas batteriets spänning på två lampor i stället för tre. Lampa 1 och 3 får högre spänning och lyser starkare.
+
+## 8.684
+# Spänningarna i en seriekrets: \(U=U_1+U_2\)
+Lamporna är likadana och får lika stor del av spänningen.
+$ U_1=\frac{3,0}{2}=1,5~V
+
+## 8.685
+# I en seriekrets går samma ström \(I\) genom alla delar
+Strömmen har bara en väg att gå, och ingen ström förbrukas i resistorn. A₂ visar därför lika mycket som A₁.
+
+## 8.686
+# Seriekoppling: \(R=R_1+R_2+R_3\)
+$ R=47+22+10=79~Ω
+
+## 8.687
+# Spänningarna i en seriekrets: \(U=U_1+U_2\)
+$ U=2,4+3,6=6,0~V
+
+## 8.688
+# I en seriekrets går samma ström \(I\) genom alla delar
+Strömmen har bara en väg att gå. När L₂ skruvas ur blir det ett avbrott, och strömmen blir noll i hela kretsen.
+
+## 8.689
+# Seriekoppling: \(R=R_1+R_2\)
+$ R=680+320=1000~Ω
+# Ohms lag: \(I=\dfrac{U}{R}\)
+$ I=\frac{12}{1000}=0,012~A
+0,012 A = 12 mA.
+
+## 8.690
+# Seriekoppling: \(R=R_1+R_2\), lös ut \(R_2\)
+$ R_2=100-33=67~Ω
+
+## 8.691
+# Ohms lag: \(U=RI\) för \(R_2\)
+Voltmetern mäter spänningen över \(R_2\). Samma ström, 0,20 A, går genom båda resistorerna.
+$ U_2=33\cdot0,20=6,6~V
+
+## 8.692
+# Spänningarna i en seriekrets: \(U=10\cdot U_\text{lampa}\)
+Lamporna är likadana och får lika stor del av spänningen.
+$ U_\text{lampa}=\frac{24}{10}=2,4~V
+
+## 8.693
+# Seriekoppling: \(R=R_1+R_2+R_3\)
+$ R=100+220+180=500~Ω
+# Ohms lag: \(I=\dfrac{U}{R}\)
+$ I=\frac{12}{500}=0,024~A
+# Ohms lag: \(U=RI\) för resistorn på 220 Ω
+$ U=220\cdot0,024\approx5,3~V
+= 5,3 V.
+
+## 8.694
+# Seriekoppling: \(R=R_1+R_2\)
+$ R=330+230=560~Ω
+# Ohms lag: \(U=RI\) för hela kretsen
+Strömmen är 25 mA = 0,025 A.
+$ U=560\cdot0,025=14~V
+
+## 8.695
+# Ohms lag: \(U=RI\) för resistorerna
+Brytaren är öppen, så ingen ström går. Då är spänningen över resistorerna noll.
+# Spänningarna i en seriekrets: \(U=U_1+U_2+U_\text{brytare}\)
+Hela batteriets spänning ligger därför över brytaren.
+$ U_\text{brytare}=9,0-0-0=9,0~V
+
+## 8.696
+# Seriekoppling: \(R=R_1+R_2\)
+$ R=1,0+4,0=5,0~kΩ
+# Ohms lag: \(I=\dfrac{U}{R}\)
+$ I=\frac{10}{5000}=0,0020~A
+# Ohms lag: \(U=RI\) för resistorn på 4,0 kΩ
+$ U=4000\cdot0,0020=8,0~V
+
+## 8.697
+# Ohms lag: \(R=\dfrac{U}{I}\) för hela kretsen
+Strömmen är 1,2 mA = 0,0012 A.
+$ R=\frac{9,0}{0,0012}=7500~Ω
+# Seriekoppling: \(R=R_1+R_2\), lös ut LDR:ens resistans
+7 500 Ω = 7,5 kΩ.
+$ 7,5-4,7=2,8~kΩ
+
+## 8.698
+a)
+# Spänningarna i en seriekrets: \(U=U_1+U_2+U_3\), lös ut \(U_3\)
+$ U_3=9,0-1,8-3,0=4,2~V
+= 4,2 V.
+b)
+# Ohms lag: \(R=\dfrac{U}{I}\)
+Samma ström, 60 mA = 0,060 A, går genom \(R_3\).
+$ R_3=\frac{4,2}{0,060}=70~Ω
+= 70 Ω.
+
+## 8.699
+# Seriekoppling: \(R=R_1+R_2\)
+$ R=12+18=30~Ω
+# Ohms lag: \(I=\dfrac{U}{R}\)
+$ I=\frac{6,0}{30}=0,20~A
+# Ohms lag: \(U=RI\) för L₂
+$ U_2=18\cdot0,20=3,6~V
+
+## 8.700
+# Ohms lag: \(U=RI\) för den första kretsen
+Strömmen är 90 mA = 0,090 A. Resistorn på 100 Ω har hela batteriets spänning.
+$ U=100\cdot0,090=9,0~V
+# Seriekoppling: \(R=R_1+R_2\)
+$ R=100+50=150~Ω
+# Ohms lag: \(I=\dfrac{U}{R}\)
+$ I=\frac{9,0}{150}=0,060~A
+0,060 A = 60 mA.
+
+## 8.701
+# I en seriekrets går samma ström \(I\) genom alla delar
+Strömmen har bara en väg att gå. Den är därför lika stor i P, Q och R som genom lampa L₂.
+
+## 8.702
+# Spänningarna i en seriekrets: \(U=U_\text{lysdiod}+U_R\), lös ut \(U_R\)
+$ U_R=5,0-2,0=3,0~V
+# Ohms lag: \(I=\dfrac{U}{R}\) för resistorn
+Samma ström går genom lysdioden.
+$ I=\frac{3,0}{180}\approx0,0167~A
+0,0167 A = 16,7 mA.
+= 16,7 mA.
+
+## 8.703
+# Spänningarna i en seriekrets: \(U=U_1+U_2+U_3\)
+V₂ mäter över \(R_2\) och \(R_3\) tillsammans, så \(U_2+U_3=8,0\) V. Resten av spänningen ligger över \(R_1\).
+$ U_1=12-8,0=4,0~V
+
+## 8.704
+# Ohms lag: \(I=\dfrac{U}{R}\) för resistorn på 200 Ω
+$ I=\frac{1,5}{200}=0,0075~A
+# Spänningarna i en seriekrets: \(U=U_1+U_2\)
+Resten av spänningen ligger över den reglerbara resistorn.
+$ 6,0-1,5=4,5~V
+# Ohms lag: \(R=\dfrac{U}{I}\) för den reglerbara resistorn
+$ R=\frac{4,5}{0,0075}=600~Ω
+
+## 8.705
+# Kortslutning av L₃
+Ledningen har ingen resistans, så strömmen går genom den i stället för genom L₃. Spänningen över L₃ blir noll.
+# Spänningarna i en seriekrets: \(U=U_1+U_2\)
+L₁ och L₂ är likadana och delar batteriets spänning lika.
+$ U_1=\frac{15}{2}=7,5~V
+
+## 8.706
+# Ohms lag: \(U=RI\)
+Ingen lampa lyser, så ingen ström går. Då är spänningen noll över lampor som är hela.
+# Avbrottet
+Hela batteriets spänning ligger över stället där kretsen är bruten. Voltmetern visar 4,5 V över L₂, så avbrottet finns där.

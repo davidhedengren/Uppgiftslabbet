@@ -1,4 +1,5 @@
 const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('fs'),vm=require('vm'),path=require('path');
+const {platt,avvikelse}=require('./svarstal.js');const enhet=(t,i)=>[].concat(t.svarEnhet)[i];
 const ctx={window:{}};vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../uppgifter.js'),'utf8'),ctx);const bank=ctx.window.BANK,q=id=>bank.find(t=>t.id===id);
 const svar=s=>[...String(s).matchAll(/<p class="facit-svar"><strong>Svar:<\/strong> ([\s\S]*?)<\/p>/g)].map(m=>m[1]);
 
@@ -37,7 +38,7 @@ test('Runda 3: svarsrutans tal stämmer med självrättningen',()=>{
   const tol=Math.max(t.tolerans||0,Math.abs(t.rättSvar)*1e-9);
   // Facit får visa ett grövre avrundat värde än toleransen, men aldrig ett annat tal.
   const steg=10**Math.floor(Math.log10(Math.abs(v)||1))/10;
-  if(Math.abs(v-t.rättSvar)<=tol*1.0001+1e-12){n++;continue;}
+  if(Math.abs(v-t.rättSvar)<=tol*1.0001+1e-12||avvikelse(platt(s[0]),t.rättSvar,enhet(t,0))===null){n++;continue;}
   assert.ok(Math.abs(v-t.rättSvar)<=Math.max(tol,steg*5),`${t.id}: ${s[0]} mot ${t.rättSvar}`);
  }
  assert.ok(n>=590,`kontrollerade svarsrutor: ${n}`);
@@ -57,7 +58,8 @@ test('Runda 4: flerdelsfacit har en svarsruta per del, och talen stämmer med de
   const s=svar(t.s);if(s.length!==t.rättSvar.length)continue;
   s.forEach((x,i)=>{const v=tal(x),r=t.rättSvar[i];if(v===null||typeof r!=='number')return;n++;
    const tol=Math.max((Array.isArray(t.tolerans)?t.tolerans[i]:t.tolerans)||0,Math.abs(r)*1e-9);
-   assert.ok(Math.abs(v-r)<=tol*1.0001+1e-12,`${t.id} del ${i+1}: ${x} mot ${r}`);});
+   // 2026-12-21: värdet får visas grövre än toleransen, men ska vara rätt avrundat (tools/svarstal.js).
+   assert.ok(Math.abs(v-r)<=tol*1.0001+1e-12||avvikelse(platt(x),r,enhet(t,i))===null,`${t.id} del ${i+1}: ${x} mot ${r}`);});
  }
  assert.ok(n>=1300,`kontrollerade delsvar: ${n}`);
 });

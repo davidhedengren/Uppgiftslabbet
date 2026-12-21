@@ -1,0 +1,1806 @@
+## 4.403
+? Vilken kraft kommer från jorden, och vilken kommer från vattnet?
+# Krafter på blocket
+Jorden drar blocket nedåt med tyngdkraften. Vattnet trycker blocket uppåt med lyftkraften.
+[F]
+# Flyter stilla: \(F_L=F_g\)
+Blocket är i vila, så krafterna är lika stora och pilarna lika långa. Blocket rör inte botten, så där verkar ingen normalkraft.
+
+## 4.409
+? Vad finns runt ballongen som kan ge en kraft uppåt?
+# Krafter på hela ballongen
+Jorden drar ballongen nedåt med tyngdkraften. Luften runt ballongen ger en lyftkraft uppåt.
+[F]
+# Svävar stilla: \(F_L=F_g\)
+Ballongen är i vila, så krafterna är lika stora. Krafterna mellan ballongen och korgen ritas inte, eftersom båda hör till föremålet.
+
+## 4.418
+? Ett snöre kan dra men inte trycka. Åt vilket håll drar snöret i blocket?
+# Krafter på blocket
+Vattnets lyftkraft verkar uppåt. Tyngdkraften och snörets dragkraft verkar nedåt.
+[F]
+# Kraftjämvikt: \(F_L=F_g+F_s\)
+Blocket är i vila, så den resulterande kraften är noll. Lyftkraften är lika stor som tyngdkraften och snörkraften tillsammans. Den är alltså större än tyngdkraften.
+
+## 6.5
+? Lyftkraften och tyngdkraften är lika stora när föremålet flyter stilla. Hur skriver du dem med hjälp av densitet och volym?
+a)
+# Andel under ytan: \(\dfrac{V_\text{under}}{V}=\dfrac{\rho}{\rho_\text{vatten}}\)
+Kork:
+$ \frac{240}{998}\approx0,240
+Tall:
+$ \frac{520}{998}\approx0,521
+Ek:
+$ \frac{750}{998}\approx0,752
+Is:
+$ \frac{917}{998}\approx0,919
+= Kork 24,0 %, tall 52,1 %, ek 75,2 % och is 91,9 %.
+b)
+# Flyter stilla: \(F_L=F_g\)
+Lyftkraften är tyngden av det undanträngda vattnet.
+$ \rho_\text{vatten}V_\text{under}g=\rho Vg
+# Dela med \(\rho_\text{vatten}Vg\)
+$ \frac{V_\text{under}}{V}=\frac{\rho}{\rho_\text{vatten}}
+Bara volymer och densiteter ingår. Formen kan påverka hur föremålet lägger sig i vattnet, men inte hur stor volym som ligger under ytan.
+= \(\dfrac{V_\text{under}}{V}=\dfrac{\rho_\text{föremål}}{\rho_\text{vatten}}\). Bara densiteterna avgör andelen, inte formen.
+
+## 6.6
+? Hur stor volym vatten tränger föremålet undan? Skriv den i m³.
+?a Hur många kubikcentimeter går det på en kubikmeter?
+?b Föremålet tränger undan lika stor volym vatten som det själv har.
+?c Lyftkraften är lika stor som tyngdkraften på det undanträngda vattnet.
+a)
+# Från cm³ till m³: \(1~cm^3=10^{-6}~m^3\)
+$ V=250\cdot10^{-6}=2,50\cdot10^{-4}~m^3
+= 2,50 · 10⁻⁴ m³, alltså 0,000250 m³.
+b)
+# Densitet: \(m=\rho V\)
+Volymen är 250 cm³ = \(2,50\cdot10^{-4}\) m³.
+$ m=998\cdot2,50\cdot10^{-4}\approx0,250~kg
+= 0,250 kg.
+c)
+# Arkimedes princip: \(F_L=\rho Vg\)
+Volymen är 250 cm³ = \(2,50\cdot10^{-4}\) m³.
+$ F_L=998\cdot2,50\cdot10^{-4}\cdot9,82\approx2,45~N
+= 2,45 N.
+
+## 6.269
+? Hur många kubikmeter är 1,5 liter?
+# Arkimedes princip: \(F_L=\rho Vg\)
+Volymen är 1,5 liter = 0,0015 m³.
+$ F_L=1000\cdot0,0015\cdot9,82\approx14,7~N
+= 14,7 N.
+
+## 6.13
+? Jämför klossens densitet med vätskans. Vad krävs för att den ska flyta?
+a)
+# Jämför densiteterna: \(\rho_\text{kloss}\lt\rho_\text{vätska}\)
+Klossen flyter om den har lägre densitet än vätskan. 650 kg/m³ är lägre än bensinens 740 kg/m³, vattnets 998 kg/m³ och kvicksilvrets 13 600 kg/m³.
+b)
+# Andel under ytan: \(\dfrac{V_\text{under}}{V}=\dfrac{\rho}{\rho_\text{vätska}}\)
+Bensin:
+$ \frac{650}{740}\approx0,878
+Kvicksilver:
+$ \frac{650}{13 600}\approx0,0478
+= 87,8 % i bensin och 4,78 % i kvicksilver.
+c)
+# Flyter stilla: \(F_L=F_g\)
+Klossen har samma tyngdkraft i båda fallen, så lyftkraften är också lika stor. I kvicksilver räcker det att klossen tränger undan en mindre volym.
+
+## 6.14
+? När isen precis är helt nedsänkt ska vattnet bära både isen och lasten.
+a)
+# Isens volym: \(V=A\cdot h\)
+$ V=3,0\cdot0,12=0,36~m^3
+# Arkimedes princip: \(F_L=\rho Vg\)
+$ F_L=998\cdot0,36\cdot9,82\approx3530~N
+= 3,53 kN.
+b)
+# Flyter stilla: undanträngt vatten har samma massa som is och last
+$ m_\text{vatten}=998\cdot0,36\approx359,3~kg
+$ m_\text{is}=917\cdot0,36\approx330,1~kg
+# Lastens massa: \(m_\text{last}=m_\text{vatten}-m_\text{is}\)
+$ m_\text{last}=359,3-330,1=29,2~kg
+= 29,2 kg.
+c)
+# Lastens massa: \(m_\text{last}=(\rho_\text{vatten}-\rho_\text{is})Ah\), lös ut \(h\)
+$ 85=(998-917)\cdot3,0\cdot h
+$ h=\frac{85}{81\cdot3,0}\approx0,350~m
+Vid den tjockleken ligger ovansidan precis i vattenytan.
+= 35,0 cm. Isen måste vara tjockare än så för att ovansidan ska ligga ovanför vattnet.
+
+## 6.270
+? Vilken vätska trängs undan, och vilken densitet har den?
+# Arkimedes princip: \(F_L=\rho Vg\)
+Volymen är 1,75 liter = 0,00175 m³.
+$ F_L=800\cdot0,00175\cdot9,82\approx13,7~N
+= 13,7 N.
+
+## 6.15
+? Föremålet är stilla utan stöd. Hur mycket vatten tränger det då undan?
+?a Föremålet är stilla utan stöd. Hur stor massa har vattnet som det tränger undan?
+?b Du vet järnets massa och densitet.
+?c Hålrummet är skillnaden mellan hela volymen och järnets volym.
+a)
+# Svävar stilla: \(F_L=F_g\)
+Det undanträngda vattnet har samma massa som föremålet, 2,0 kg.
+# Densitet: \(V=\dfrac{m}{\rho}\)
+$ V=\frac{2,0}{998}\approx0,00200~m^3
+0,00200 m³ = 2,00 liter.
+= 2,00 liter.
+b)
+# Densitet: \(V=\dfrac{m}{\rho}\)
+$ V=\frac{2,0}{7870}\approx0,000254~m^3
+0,000254 m³ = 0,254 liter.
+= 0,254 liter.
+c)
+# Hela volymen: \(V=\dfrac{m}{\rho_\text{vatten}}\)
+Föremålet är stilla utan stöd. Det undanträngda vattnet har då massan 2,0 kg.
+$ V=\frac{2,0}{998}\approx0,002004~m^3
+# Järnets volym: \(V=\dfrac{m}{\rho_\text{järn}}\)
+$ V_\text{järn}=\frac{2,0}{7870}\approx0,000254~m^3
+# Hålrummets volym: \(V-V_\text{järn}\)
+$ 0,002004-0,000254=0,00175~m^3
+= 1,75 liter.
+
+## 6.16
+? Vilken luft trängs undan, och vilken luft finns i ballongen? De har olika densitet.
+?a Den undanträngda luften kommer från omgivningen. Vilken densitet har den?
+?b Vilken densitet har luften inne i ballongen?
+?c Den undanträngda luften ska bära både den varma luften och lasten.
+a)
+# Densitet: \(m=\rho V\)
+$ m=1,29\cdot3,0=3,87~kg
+b)
+# Densitet: \(m=\rho V\)
+$ m=1,00\cdot3,0=3,0~kg
+= 3,0 kg.
+c)
+# Svävar stilla: undanträngd luft har samma massa som varm luft och last
+Den undanträngda luften har massan 1,29 · 3,0 = 3,87 kg. Den varma luften har massan 1,00 · 3,0 = 3,00 kg.
+# Lastens massa: \(m_\text{last}=(\rho_\text{ute}-\rho_\text{inne})V\)
+$ m_\text{last}=3,87-3,00=0,87~kg
+
+## 6.17
+? Vilka krafter verkar på bollen när handen har släppt?
+?a Hela bollen är under vatten. Hur stor volym vatten tränger den undan?
+?b Lyftkraften verkar uppåt och tyngdkraften nedåt.
+?c Vilken lag kopplar ihop resulterande kraft, massa och acceleration?
+a)
+# Arkimedes princip: \(F_L=\rho Vg\)
+Volymen är 1,5 liter = 0,0015 m³.
+$ F_L=998\cdot0,0015\cdot9,82\approx14,7~N
+b)
+# Tyngdkraft: \(F_g=mg\)
+$ F_g=0,20\cdot9,82=1,964~N
+# Resulterande kraft: \(F_\text{res}=F_L-F_g\)
+Lyftkraften är 14,70 N.
+$ F_\text{res}=14,70-1,964\approx12,7~N
+= 12,7 N uppåt.
+c)
+# Newtons andra lag: \(a=\dfrac{F_\text{res}}{m}\)
+Den resulterande kraften är 14,70 − 1,964 ≈ 12,74 N uppåt.
+$ a=\frac{12,74}{0,20}=63,7~m/s^2
+= 63,7 m/s² uppåt.
+
+## 6.18
+? Underlaget och luften bär tillsammans hela tyngden.
+a)
+# Kraftjämvikt: \(N+F_L=mg\)
+Normalkraften och luftens lyftkraft verkar uppåt. Tyngdkraften verkar nedåt.
+# Arkimedes princip: \(F_L=\rho_\text{luft}Vg\)
+$ N=mg-\rho_\text{luft}Vg
+b)
+# Tyngdkraft: \(F_g=mg\)
+$ F_g=70\cdot9,82=687,4~N
+# Arkimedes princip: \(F_L=\rho_\text{luft}Vg\)
+$ F_L=1,29\cdot0,068\cdot9,82\approx0,861~N
+# Normalkraften: \(N=mg-F_L\)
+$ N=687,4-0,861\approx686,5~N
+# Andelen: \(\dfrac{F_L}{F_g}\)
+$ \frac{0,861}{687,4}\approx0,00125
+c)
+# Minskningen delad med tyngden: \(\dfrac{F_L}{F_g}\)
+$ \frac{\rho_\text{luft}Vg}{mg}=\frac{\rho_\text{luft}V}{m}
+Tyngdaccelerationen g finns i både täljare och nämnare och kan förkortas bort.
+
+## 6.34
+? Även sänkena tränger undan vatten. Hur mycket vatten tränger ett gram bly undan?
+# Undanträngt vatten: \(m=\rho V\)
+80 % av flötet är under ytan, alltså 0,80 · 9,0 = 7,2 cm³. Vattnets densitet är 0,998 g/cm³.
+$ 0,998\cdot7,2\approx7,186~g
+Sänkena med massan m har volymen \(\dfrac{m}{11,34}\) cm³. De tränger undan:
+$ 0,998\cdot\frac{m}{11,34}\approx0,0880m
+# Flyter stilla: undanträngt vatten har samma massa som flöte och sänken
+$ 7,186+0,0880m=1,8+m
+# Lös ut \(m\)
+$ 5,386=0,912m
+$ m=\frac{5,386}{0,912}\approx5,91~g
+
+## 6.272
+? Bara den del som är i vattnet tränger undan vatten. Hur stor är den?
+# Volymen under ytan
+$ V=0,75\cdot3,0=2,25~liter
+Det är 0,00225 m³.
+# Arkimedes princip: \(F_L=\rho Vg\)
+$ F_L=1000\cdot0,00225\cdot9,82\approx22,1~N
+= 22,1 N.
+
+## 6.327
+? Hur stor volym olja trängs undan när halva föremålet är nedsänkt?
+# Volymen under ytan
+Hälften av 4,0 liter är 2,0 liter = 0,0020 m³.
+# Arkimedes princip: \(F_L=\rho Vg\)
+$ F_L=800\cdot0,0020\cdot9,82\approx15,7~N
+= 15,7 N.
+
+## 6.35
+? Flötet, sänket och betet tränger alla undan vatten. Hur stor massa vatten blir det från varje del?
+a)
+# Undanträngt vatten: \(m=\rho V\)
+Två tredjedelar av flötet är under ytan, alltså 10 cm³. Vattnets densitet är 0,998 g/cm³.
+Flötet:
+$ 0,998\cdot10=9,98~g
+Betet har volymen \(\dfrac{1,2}{1,050}\) cm³ och tränger undan:
+$ 0,998\cdot\frac{1,2}{1,050}\approx1,141~g
+Sänket har volymen \(\dfrac{m}{11,34}\) cm³ och tränger undan:
+$ 0,998\cdot\frac{m}{11,34}\approx0,0880m
+# Flyter stilla: undanträngt vatten har samma massa som alla delar tillsammans
+$ 9,98+1,141+0,0880m=3,0+1,2+m
+# Lös ut \(m\)
+$ 6,921=0,912m
+$ m=\frac{6,921}{0,912}\approx7,59~g
+= 7,59 g.
+b)
+# Samma ekvation utan betet
+$ 9,98+0,0880m=3,0+m
+$ m=\frac{6,98}{0,912}\approx7,65~g
+# Relativt fel: \(\dfrac{\text{skillnaden}}{\text{rätt värde}}\)
+Utan avrundning är massorna 7,654 g och 7,588 g.
+$ \frac{7,654-7,588}{7,588}\approx0,0087
+= Sänket blir cirka 0,07 g för tungt. Felet är cirka 0,9 %, alltså mindre än 1 %, så förenklingen är rimlig.
+c)
+# Flyter stilla: undanträngt vatten har samma massa som alla delar tillsammans
+En del med massan m och densiteten ρ har volymen \(\dfrac{m}{\rho}\).
+$ \rho_vV_f+\rho_v\frac{m_s}{\rho_s}+\rho_v\frac{m_b}{\rho_b}=m_f+m_s+m_b
+# Lös ut \(m_s\)
+$ \rho_vV_f-m_f-m_b\left(1-\frac{\rho_v}{\rho_b}\right)=m_s\left(1-\frac{\rho_v}{\rho_s}\right)
+$ m_s=\frac{\rho_vV_f-m_f-m_b\left(1-\frac{\rho_v}{\rho_b}\right)}{1-\frac{\rho_v}{\rho_s}}
+# När är massan positiv?
+När \(\rho_s\gt\rho_v\) är nämnaren positiv. Då måste även täljaren vara positiv.
+$ \rho_vV_f\gt m_f+m_b\left(1-\frac{\rho_v}{\rho_b}\right)
+
+## 6.36
+? Den undanträngda luften ska bära heliumet, höljet och utrustningen.
+# Densitet: \(m=\rho V\)
+Undanträngd luft:
+$ m_\text{luft}=1,29\cdot8,0=10,32~kg
+Helium:
+$ m_\text{He}=0,179\cdot8,0=1,432~kg
+# Svävar stilla: \(m_\text{luft}=m_\text{He}+m_\text{hölje}+m_\text{utr}\)
+$ m_\text{utr}=10,32-1,432-1,2\approx7,69~kg
+= 7,69 kg.
+
+## 6.37
+? Varför visar kraftmätaren mindre i vatten än i luft?
+a)
+# Lyftkraften är skillnaden: \(F_L=F_\text{luft}-F_\text{vatten}\)
+$ F_L=2,45-2,28=0,17~N
+# Arkimedes princip: \(F_L=\rho Vg\), lös ut \(V\)
+$ V=\frac{F_L}{\rho g}=\frac{0,17}{998\cdot9,82}\approx1,73\cdot10^{-5}~m^3
+= Lyftkraften är 0,17 N och volymen är 17 cm³.
+b)
+# Tyngdkraft: \(F_g=mg\), lös ut \(m\)
+$ m=\frac{2,45}{9,82}\approx0,249~kg
+# Densitet: \(\rho=\dfrac{m}{V}\)
+Volymen är \(1,73\cdot10^{-5}\) m³.
+$ \rho=\frac{0,249}{1,73\cdot10^{-5}}\approx14 400~kg/m^3
+= Cirka 14 400 kg/m³.
+c)
+# Jämför med guldets densitet: \(19 300~kg/m^3\)
+Kronans densitet är lägre än guldets. En massiv krona av rent guld skulle ha densiteten 19 300 kg/m³.
+# Ett förseglat hålrum
+Ett hålrum ökar volymen men knappt massan. Då blir medeldensiteten lägre, även om metallen är rent guld.
+= Nej. En massiv krona med den densiteten är inte av rent guld, men ett förseglat hålrum kan också ge för låg medeldensitet.
+
+## 6.328
+? Föremålet tränger undan lika stor volym som förut. Vad är det då som ändras?
+# Arkimedes princip: \(F_L=\rho Vg\)
+Volymen och g är desamma. Då är lyftkraften proportionell mot vätskans densitet, och den ökar också med 25 %.
+$ F_L=1,25\cdot12=15~N
+
+## 6.45
+? Hur stor är kubens volym i m³?
+# Kubens volym: \(V=s^3\)
+Sidan är 2,0 cm = 0,020 m.
+$ V=0,020^3=8,0\cdot10^{-6}~m^3
+# Arkimedes princip: \(F_L=\rho Vg\)
+$ F_L=789\cdot8,0\cdot10^{-6}\cdot9,82\approx0,062~N
+0,062 N = 62 mN.
+
+## 6.46
+? Varför visar kraftmätaren mindre i vatten än i luft?
+?a I luft visar kraftmätaren föremålets tyngdkraft.
+?b Hur mycket mindre visar kraftmätaren i vatten än i luft?
+?c Hur stor volym vatten ger lyftkraften?
+?d Du behöver massan och volymen.
+a)
+# Tyngdkraft: \(F_g=mg\), lös ut \(m\)
+$ m=\frac{F_g}{g}=\frac{5,6}{9,82}\approx0,570~kg
+= 0,570 kg.
+b)
+# Lyftkraften är skillnaden: \(F_L=F_\text{luft}-F_\text{vatten}\)
+$ F_L=5,6-3,4=2,2~N
+c)
+# Arkimedes princip: \(F_L=\rho Vg\), lös ut \(V\)
+Lyftkraften är 5,6 − 3,4 = 2,2 N.
+$ V=\frac{F_L}{\rho g}=\frac{2,2}{998\cdot9,82}\approx2,24\cdot10^{-4}~m^3
+= 0,224 dm³.
+d)
+# Densitet: \(\rho=\dfrac{m}{V}\)
+Massan är 5,6/9,82 ≈ 0,570 kg. Lyftkraften 2,2 N ger volymen 2,2/(998 · 9,82) ≈ \(2,24\cdot10^{-4}\) m³.
+$ \rho=\frac{0,570}{2,24\cdot10^{-4}}\approx2540~kg/m^3
+= 2 540 kg/m³.
+
+## 6.274
+? Lös ut vätskans densitet ur sambandet för lyftkraft.
+# Arkimedes princip: \(F_L=\rho Vg\), lös ut \(\rho\)
+Volymen är 2,75 liter = 0,00275 m³.
+$ \rho=\frac{F_L}{Vg}=\frac{21,6}{0,00275\cdot9,82}\approx800~kg/m^3
+
+## 6.49
+? Den undanträngda luften ska bära heliumet och all övrig massa.
+a)
+# Densitet: \(m=\rho V\)
+Undanträngd luft:
+$ m_\text{luft}=1,29\cdot520=670,8~kg
+Helium:
+$ m_\text{He}=0,178\cdot520=92,56~kg
+# Svävar stilla: \(m_\text{luft}=m_\text{He}+m_\text{övrigt}\)
+$ m_\text{övrigt}=670,8-92,56\approx578~kg
+= Den undanträngda luften har massan 671 kg, och ballongen kan bära 578 kg.
+b)
+# Sand som ska bort
+Ballongen kan bära 578,2 kg men har 600 kg.
+$ 600-578,2=21,8~kg
+# Vad krävs för att stiga? \(F_L\gt F_g\)
+Vid jämvikt är den resulterande kraften noll. För att börja stiga måste lyftkraften vara större än tyngdkraften.
+= 21,8 kg för jämvikt. För att ballongen ska börja stiga måste mer än så kastas.
+c)
+# Avrunda uppåt till hela kilogram
+Mer än 21,8 kg måste kastas. Med 21 kg är ballongen fortfarande för tung.
+
+## 6.53
+? Hur räknar du ut volymen av en kub?
+?b Räkna om kubens sida till meter innan du räknar ut volymen.
+a)
+# Kubens volym: \(V=s^3\)
+$ V=8,0^3=512~cm^3
+b)
+# Kubens volym: \(V=s^3\)
+Sidan är 0,080 m.
+$ V=0,080^3=5,12\cdot10^{-4}~m^3
+# Arkimedes princip: \(F_L=\rho Vg\)
+$ F_L=998\cdot5,12\cdot10^{-4}\cdot9,82\approx5,02~N
+
+## 6.71
+? Lyftkraften och tyngdkraften är lika stora när klossen flyter stilla.
+?b Räkna först ut klossens densitet. Den ändras inte.
+a)
+# Flyter stilla: \(\dfrac{\rho}{\rho_\text{vatten}}=\dfrac{V_\text{under}}{V}\)
+70 % av volymen är under ytan. Klossens densitet är därför 70 % av vattnets.
+$ \rho=0,70\cdot998\approx699~kg/m^3
+= 699 kg/m³.
+b)
+# Klossens densitet
+$ \rho=0,70\cdot998=698,6~kg/m^3
+# Andel under ytan: \(\dfrac{V_\text{under}}{V}=\dfrac{\rho}{\rho_\text{vatten}}\)
+$ \frac{698,6}{1025}\approx0,682
+
+## 6.275
+? Vilken vätska trängs undan? Skriv volymen i m³.
+# Arkimedes princip: \(F_L=\rho Vg\)
+Volymen är 2,3 liter = 0,0023 m³.
+$ F_L=790\cdot0,0023\cdot9,82\approx17,8~N
+= 17,8 N.
+
+## 6.72
+? Varför visar kraftmätaren mindre i vatten än i luft?
+?a Hur mycket mindre visar kraftmätaren i vatten än i luft?
+?b Hur stor volym vatten ger lyftkraften?
+?c Mätningen i luft ger massan. Skillnaden mellan mätningarna ger volymen.
+a)
+# Lyftkraften är skillnaden: \(F_L=F_\text{luft}-F_\text{vatten}\)
+$ F_L=12,0-7,5=4,5~N
+b)
+# Arkimedes princip: \(F_L=\rho Vg\), lös ut \(V\)
+Lyftkraften är 12,0 − 7,5 = 4,5 N.
+$ V=\frac{F_L}{\rho g}=\frac{4,5}{998\cdot9,82}\approx4,59\cdot10^{-4}~m^3
+= 459 cm³.
+c)
+# Tyngdkraft: \(F_g=mg\), lös ut \(m\)
+$ m=\frac{12,0}{9,82}\approx1,222~kg
+# Densitet: \(\rho=\dfrac{m}{V}\)
+Lyftkraften 4,5 N ger volymen 4,5/(998 · 9,82) ≈ \(4,59\cdot10^{-4}\) m³.
+$ \rho=\frac{1,222}{4,59\cdot10^{-4}}\approx2660~kg/m^3
+= 2 660 kg/m³.
+
+## 6.73
+? Hur stor del av klossens höjd ligger under ytan?
+a)
+# Höjden under ytan
+$ 20-8,0=12~cm
+b)
+# Andel under ytan: \(\dfrac{V_\text{under}}{V}=\dfrac{h_\text{under}}{h}\)
+12 cm av höjden är under ytan. Sidorna är vertikala, så andelen av volymen är lika stor som andelen av höjden.
+$ \frac{12}{20}=0,60
+c)
+# Andel under ytan: \(\dfrac{V_\text{under}}{V}=\dfrac{h_\text{under}}{h}\)
+$ \frac{20-8,0}{20}=0,60
+# Arkimedes princip när klossen flyter: \(\rho_\text{vatten}V_\text{under}g=\rho Vg\)
+Lyftkraften är lika stor som tyngdkraften. Lös ut klossens densitet \(\rho\).
+$ \rho=\frac{V_\text{under}}{V}\cdot\rho_\text{vatten}=0,60\cdot998\approx599~kg/m^3
+= 599 kg/m³.
+
+## 6.276
+? Mätningen i luft ger massan. Skillnaden mellan mätningarna ger volymen.
+# Lyftkraften är skillnaden: \(F_L=F_\text{luft}-F_\text{vatten}\)
+$ F_L=9,8-6,3=3,5~N
+# Arkimedes princip: \(F_L=\rho Vg\), lös ut \(V\)
+$ V=\frac{3,5}{1000\cdot9,82}\approx3,56\cdot10^{-4}~m^3
+# Densitet: \(\rho=\dfrac{m}{V}\)
+Massan är 9,8/9,82 ≈ 0,998 kg.
+$ \rho=\frac{0,998}{3,56\cdot10^{-4}}\approx2800~kg/m^3
+= 2 800 kg/m³.
+
+## 6.74
+? När flotten precis är helt nedsänkt ska vattnet bära både flotten och lasten.
+?a Hela flotten är under ytan. Hur stor volym vatten trängs undan?
+?b Räkna först ut flottens massa.
+?c Hur stor massa har det undanträngda vattnet? En del av den motsvarar flotten själv.
+a)
+# Arkimedes princip: \(F_L=\rho Vg\)
+$ F_L=998\cdot0,80\cdot9,82\approx7840~N
+= 7,84 kN.
+b)
+# Densitet: \(m=\rho V\)
+$ m=25\cdot0,80=20~kg
+# Tyngdkraft: \(F_g=mg\)
+$ F_g=20\cdot9,82=196,4~N
+= 196 N.
+c)
+# Flyter stilla: undanträngt vatten har samma massa som flotte och last
+$ m_\text{vatten}=998\cdot0,80=798,4~kg
+Flotten har massan 25 · 0,80 = 20 kg.
+# Lastens massa: \(m_\text{last}=m_\text{vatten}-m_\text{flotte}\)
+$ m_\text{last}=798,4-20\approx778~kg
+= 778 kg.
+
+## 6.75
+? Hur mycket mer vatten måste pråmen tränga undan för att bära gruset?
+?b Den extra volymen är arean vid vattenytan gånger höjdökningen.
+a)
+# Extra undanträngt vatten har samma massa som gruset
+$ \Delta V=\frac{m}{\rho}=\frac{3000}{998}\approx3,01~m^3
+= 3,01 m³.
+b)
+# Extra volym: \(\Delta V=A\cdot\Delta h\), lös ut \(\Delta h\)
+Pråmen tränger undan 3000/998 ≈ 3,006 m³ mer. Arean är 12 · 4,0 = 48 m².
+$ \Delta h=\frac{3,006}{48}\approx0,0626~m
+
+## 6.76
+? Hur stor radie har linan? Skriv den i meter.
+?a Radien är hälften av diametern. Skriv den i meter.
+?b Du vet volymen och densiteten.
+?c Linan har samma volym som den andra men högre densitet.
+?d Hur stor är linans densitet jämfört med vattnets?
+?e Vattnet bär en del av linans tyngd. Stödkraften bär resten.
+a)
+# Cylinderns volym: \(V=\pi r^2l\)
+Radien är 0,70 mm = \(7,0\cdot10^{-4}\) m.
+$ V=\pi\cdot(7,0\cdot10^{-4})^2\cdot27\approx4,156\cdot10^{-5}~m^3
+= 41,6 cm³.
+b)
+# Densitet: \(m=\rho V\)
+Volymen är 41,56 cm³ = \(4,156\cdot10^{-5}\) m³.
+$ m=850\cdot4,156\cdot10^{-5}\approx0,0353~kg
+= 35,3 g.
+c)
+# Densitet: \(m=\rho V\)
+Volymen är 41,56 cm³ = \(4,156\cdot10^{-5}\) m³.
+$ m=1200\cdot4,156\cdot10^{-5}\approx0,0499~kg
+= 49,9 g.
+d)
+# Andel under ytan: \(\dfrac{V_\text{under}}{V}=\dfrac{\rho}{\rho_\text{vatten}}\)
+$ \frac{850}{998}\approx0,852
+= 85,2 %.
+e)
+# Tyngdkraft: \(F_g=\rho Vg\)
+Volymen är 41,56 cm³ = \(4,156\cdot10^{-5}\) m³.
+$ F_g=1200\cdot4,156\cdot10^{-5}\cdot9,82\approx0,4897~N
+# Arkimedes princip: \(F_L=\rho_\text{vatten}Vg\)
+$ F_L=998\cdot4,156\cdot10^{-5}\cdot9,82\approx0,4073~N
+# Kraftjämvikt: \(F+F_L=F_g\)
+$ F=0,4897-0,4073\approx0,082~N
+
+## 6.277
+? Lyftkraften och tyngdkraften är lika stora när föremålet flyter stilla.
+# Andel under ytan: \(\dfrac{V_\text{under}}{V}=\dfrac{\rho}{\rho_\text{vatten}}\)
+$ \frac{680}{1000}=0,68
+
+## 6.77
+? Hela stenen är under vatten. Hur stor volym vatten tränger den undan?
+?b Stenen tränger undan lika stor volym vatten som den själv har.
+a)
+# Arkimedes princip: \(F_L=\rho Vg\)
+Volymen är 350 cm³ = \(3,50\cdot10^{-4}\) m³.
+$ F_L=998\cdot3,50\cdot10^{-4}\cdot9,82\approx3,43~N
+b)
+# Densitet: \(m=\rho V\)
+Volymen är 350 cm³ = \(3,50\cdot10^{-4}\) m³.
+$ m=998\cdot3,50\cdot10^{-4}\approx0,349~kg
+Det är vattnets massa, inte stenens.
+= 0,349 kg.
+
+## 6.78
+? Den undanträngda luften ska bära heliumet, höljet och lasten.
+# Klotets volym: \(V=\dfrac{4\pi r^3}{3}\)
+$ V=\frac{4\pi\cdot0,20^3}{3}\approx0,0335~m^3
+# Densitet: \(m=\rho V\)
+Undanträngd luft:
+$ m_\text{luft}=1,29\cdot0,0335\approx0,0432~kg
+Helium:
+$ m_\text{He}=0,18\cdot0,0335\approx0,0060~kg
+# Svävar stilla: \(m_\text{luft}=m_\text{He}+m_\text{hölje}+m_\text{last}\)
+Räkna i gram.
+$ m_\text{last}=43,2-6,0-4,0=33,2~g
+= 33,2 g.
+
+## 6.79
+? Linan drar flötet nedåt. Vilka krafter verkar på sänket?
+a)
+# Arkimedes princip: \(F_L=\rho Vg\)
+Volymen är 12 cm³ = \(1,2\cdot10^{-5}\) m³.
+$ F_L=998\cdot1,2\cdot10^{-5}\cdot9,82\approx0,1176~N
+# Tyngdkraft: \(F_g=mg\)
+$ F_g=0,0024\cdot9,82\approx0,0236~N
+# Kraftjämvikt för flötet: \(F_L=F_g+F_\text{lina}\)
+$ F_\text{lina}=0,1176-0,0236=0,0940~N
+b)
+# Kraftjämvikt för sänket: \(F_\text{lina}+F_L=mg\)
+Även sänket får en lyftkraft från vattnet. Linan bär bara den del av tyngden som vattnet inte bär. Ellas metod ger:
+$ \frac{0,0940}{9,82}\approx0,00957~kg
+= Ella har fel. Sänket får också en lyftkraft, så linkraften är mindre än sänkets tyngdkraft. Massan är större än 9,57 g.
+c)
+# Lyftkraften på sänket: \(F_L=\rho_\text{vatten}\dfrac{m}{\rho_\text{bly}}g\)
+$ F_L=\frac{998}{11 340}mg\approx0,088mg
+# Kraftjämvikt för sänket: \(F_\text{lina}+F_L=mg\)
+Linkraften är 0,0940 N.
+$ 0,0940=mg-0,088mg=0,912mg
+$ m=\frac{0,0940}{0,912\cdot9,82}\approx0,0105~kg
+
+## 6.278
+? Mätningen i luft ger massan. Skillnaden mellan mätningarna ger volymen.
+# Lyftkraften är skillnaden: \(F_L=F_\text{luft}-F_\text{vatten}\)
+$ F_L=11,5-6,5=5,0~N
+# Arkimedes princip: \(F_L=\rho Vg\), lös ut \(V\)
+$ V=\frac{5,0}{1000\cdot9,82}\approx5,09\cdot10^{-4}~m^3
+# Densitet: \(\rho=\dfrac{m}{V}\)
+Massan är 11,5/9,82 ≈ 1,171 kg.
+$ \rho=\frac{1,171}{5,09\cdot10^{-4}}\approx2300~kg/m^3
+= 2 300 kg/m³.
+
+## 6.80
+? Den undanträngda volymen är hela kroppen plus den del av stickan som är under ytan.
+a)
+# Undanträngd volym: \(V=V_0+Ax\)
+# Flyter stilla: \(\rho Vg=mg\)
+$ \rho(V_0+Ax)=m
+# Lös ut \(x\)
+$ V_0+Ax=\frac{m}{\rho}
+$ x=\frac{1}{A}\left(\frac{m}{\rho}-V_0\right)
+b)
+# Mätarens massa: \(m=\rho(V_0+Ax)\)
+Vattnets densitet är 0,998 g/cm³.
+$ m=0,998\cdot(20+1,0\cdot8,0)\approx27,94~g
+# Undanträngd volym i havsvatten: \(V=\dfrac{m}{\rho}\)
+$ V=\frac{27,94}{1,030}\approx27,13~cm^3
+# Stickans del: \(x=\dfrac{V-V_0}{A}\)
+$ x=\frac{27,13-20}{1,0}=7,13~cm
+c)
+# Liams samband saknar kroppens volym
+Det gäller bara om hela mätaren är en jämntjock sticka, alltså om \(V_0=0\).
+# Är skalan jämn? \(\rho=\dfrac{m}{V_0+Ax}\)
+Densiteten är inte en linjär funktion av x. För lika stora steg i densitet ligger strecken tätare där densiteten är hög.
+
+## 6.90
+? Ubåten är i jämvikt när dess massa är lika stor som massan av det undanträngda vattnet.
+a)
+# Densitet: \(m=\rho V\)
+Undanträngt havsvatten:
+$ m=1025\cdot2000=2 050 000~kg
+# Vatten som ska tas in
+Ubåten har massan 1 800 000 kg.
+$ 2 050 000-1 800 000=250 000~kg
+b)
+# Resulterande kraft nedåt: \(F_g\gt F_L\)
+Vid 250 000 kg är krafterna lika stora och den resulterande kraften noll. Ubåten måste ta in mer vatten än så för att accelerera nedåt.
+c)
+# Densitet: \(m=\rho V\)
+Volymen är densamma, men sötvatten har lägre densitet.
+$ m=1000\cdot2000=2 000 000~kg
+$ 2 000 000-1 800 000=200 000~kg
+
+## 6.279
+? Räkna först ut hur stor andel som är under ytan.
+# Andel under ytan: \(\dfrac{V_\text{under}}{V}=\dfrac{\rho}{\rho_\text{vatten}}\)
+$ \frac{760}{1000}=0,76
+# Andel ovanför ytan
+$ 1-0,76=0,24
+
+## 6.111
+? Hur stor är den resulterande kraften på en planka som flyter stilla?
+a)
+# Krafter på plankan
+Tyngdkraften verkar nedåt och vattnets lyftkraft uppåt. Plankan är i vila, så pilarna är lika långa.
+[F]
+b)
+# Flyter stilla: \(F_L=mg\)
+Den resulterande kraften är noll.
+$ F_L=2,4\cdot9,82\approx23,6~N
+= Den resulterande kraften är 0 N och lyftkraften är 23,6 N.
+c)
+# Arkimedes princip: \(F_L=\rho Vg\), lös ut \(V\)
+$ V=\frac{F_L}{\rho g}=\frac{23,57}{998\cdot9,82}\approx0,00240~m^3
+
+## 6.112
+? Lyftkraften beror på vattnets densitet, inte på järnets.
+# Arkimedes princip: \(F_L=\rho Vg\)
+Volymen är 3,0 cm³ = \(3,0\cdot10^{-6}\) m³.
+$ F_L=998\cdot3,0\cdot10^{-6}\cdot9,82\approx0,0294~N
+= 29,4 mN, alltså 0,0294 N.
+
+## 6.113
+? Vilken volym har järnbiten? Den tränger undan lika mycket vatten.
+?a Du vet järnbitens massa och järnets densitet.
+?b Skriv järnbitens volym i m³.
+?c Vattnet bär en del av järnbitens tyngd. Kraftmätaren visar resten.
+a)
+# Densitet: \(V=\dfrac{m}{\rho}\)
+$ V=\frac{90}{7,87}\approx11,4~cm^3
+= 11,4 cm³.
+b)
+# Arkimedes princip: \(F_L=\rho Vg\)
+Volymen är 90/7,87 ≈ 11,44 cm³ = \(1,144\cdot10^{-5}\) m³.
+$ F_L=998\cdot1,144\cdot10^{-5}\cdot9,82\approx0,112~N
+c)
+# Tyngdkraft: \(F_g=mg\)
+$ F_g=0,090\cdot9,82\approx0,884~N
+# Kraftjämvikt: \(F+F_L=F_g\)
+Lyftkraften är 998 · \(1,144\cdot10^{-5}\) · 9,82 ≈ 0,112 N.
+$ F=0,884-0,112=0,772~N
+
+## 6.280
+? Vattnet bär en del av föremålets tyngd. Snöret bär resten.
+# Tyngdkraft: \(F_g=\rho Vg\)
+Volymen är 3,5 liter = 0,0035 m³.
+$ F_g=1500\cdot0,0035\cdot9,82\approx51,56~N
+# Arkimedes princip: \(F_L=\rho_\text{vatten}Vg\)
+$ F_L=1000\cdot0,0035\cdot9,82=34,37~N
+# Kraftjämvikt: \(F_s+F_L=F_g\)
+$ F_s=51,56-34,37\approx17,2~N
+= 17,2 N.
+
+## 6.114
+? Jämför föremålets densitet med etanolens. Vad krävs för att det ska flyta?
+?b Lyftkraften och tyngdkraften är lika stora när träbiten flyter stilla.
+a)
+# Jämför densiteterna: \(\rho_\text{föremål}\le\rho_\text{etanol}\)
+Ett föremål med högre densitet än etanolen sjunker. Gränsen är därför etanolens egen densitet.
+= 0,789 g/cm³.
+b)
+# Andel under ytan: \(\dfrac{V_\text{under}}{V}=\dfrac{\rho}{\rho_\text{etanol}}\)
+$ \frac{0,600}{0,789}\approx0,760
+= 76,0 %.
+
+## 6.115
+? Hur stor är klossens densitet jämfört med vattnets?
+?b Hur stor del av höjden ligger ovanför vattnet?
+a)
+# Andel under ytan: \(\dfrac{V_\text{under}}{V}=\dfrac{\rho}{\rho_\text{vatten}}\)
+$ \frac{600}{1000}=0,60
+= 60 %.
+b)
+# Andel ovanför ytan
+Under ytan ligger 600/1000 = 0,60 av klossen. Ovanför ligger då 0,40.
+# Höjden ovanför ytan: \(h=0,40\cdot12,0\)
+Sidorna är vertikala, så andelen av höjden är lika stor som andelen av volymen.
+$ h=0,40\cdot12,0=4,8~cm
+
+## 6.281
+? När flottens ovansida når vattenytan ska vattnet bära både flotten och lasten.
+# Undanträngt vatten: \(m=\rho V\)
+Vid gränsen är hela flotten under ytan.
+$ m_\text{vatten}=1000\cdot1,00=1000~kg
+# Flottens massa: \(m=\rho V\)
+$ m_\text{flotte}=800\cdot1,00=800~kg
+# Lastens massa: \(m_\text{last}=m_\text{vatten}-m_\text{flotte}\)
+$ m_\text{last}=1000-800=200~kg
+
+## 6.116
+? Hur mycket mer vatten måste båten tränga undan för att bära lasten?
+a)
+# Extra undanträngt vatten har samma massa som lasten
+$ \Delta V=\frac{m}{\rho}=\frac{450}{998}\approx0,451~m^3
+b)
+# Extra volym: \(\Delta V=A\cdot\Delta h\), lös ut \(\Delta h\)
+$ \Delta h=\frac{0,451}{6,0}\approx0,0752~m
+c)
+# Före lastningen: \(F_L=F_g\)
+Vattnet bär redan båten. När lasten kommer till behöver bara lyftkraften från det extra vattnet bära lasten.
+
+## 6.117
+? Hur stor del av klossens höjd ligger under ytan?
+?b Lyftkraften och tyngdkraften är lika stora när klossen flyter stilla. Jämför densiteterna.
+a)
+# Andel under ytan: \(\dfrac{V_\text{under}}{V}=\dfrac{h_\text{under}}{h}\)
+Sidorna är vertikala, så andelen av volymen är lika stor som andelen av höjden.
+$ \frac{13,0}{20,0}=0,65
+= 65 %.
+b)
+# Flyter stilla: \(\dfrac{\rho}{\rho_\text{vatten}}=\dfrac{V_\text{under}}{V}\)
+Andelen under ytan är 13,0/20,0 = 0,65.
+$ \rho=0,65\cdot1000=650~kg/m^3
+= 650 kg/m³.
+
+## 6.118
+? Hela flaskan tränger undan vatten. Hur stor är dess volym i m³?
+?b Skriv massan i kilogram.
+?c Lyftkraften verkar uppåt och tyngdkraften nedåt.
+a)
+# Arkimedes princip: \(F_L=\rho Vg\)
+Volymen är 25 cm³ = \(2,5\cdot10^{-5}\) m³.
+$ F_L=1000\cdot2,5\cdot10^{-5}\cdot9,82\approx0,246~N
+b)
+# Tyngdkraft: \(F_g=mg\)
+$ F_g=0,018\cdot9,82\approx0,177~N
+c)
+# Resulterande kraft: \(F_\text{res}=F_L-F_g\)
+Lyftkraften är 1000 · \(2,5\cdot10^{-5}\) · 9,82 = 0,2455 N. Tyngdkraften är 0,018 · 9,82 ≈ 0,1768 N.
+$ F_\text{res}=0,2455-0,1768\approx0,069~N
+
+## 6.282
+? Den undanträngda luften ska bära gasen, höljet och lasten.
+# Densitet: \(m=\rho V\)
+Undanträngd luft:
+$ m_\text{luft}=1,20\cdot0,030=0,0360~kg
+Gasen i ballongen:
+$ m_\text{gas}=0,23\cdot0,030=0,0069~kg
+# Svävar stilla: \(m_\text{luft}=m_\text{gas}+m_\text{hölje}+m_\text{last}\)
+Räkna i gram.
+$ m_\text{last}=36,0-6,9-12=17,1~g
+= 17,1 g.
+
+## 6.119
+? Vikterna har samma massa men olika volym. Vilken får störst lyftkraft?
+?a Du vet viktens massa och blyets densitet.
+?b Volfram har högre densitet än bly. Blir volymen då större eller mindre?
+?c Vattnet bär en del av viktens tyngd. Kraftmätaren visar resten.
+?d Vattnet bär en del av viktens tyngd. Kraftmätaren visar resten.
+a)
+# Densitet: \(V=\dfrac{m}{\rho}\)
+Blyets densitet är 11,34 g/cm³.
+$ V=\frac{8,0}{11,34}\approx0,705~cm^3
+= 0,705 cm³.
+b)
+# Densitet: \(V=\dfrac{m}{\rho}\)
+Volframets densitet är 19,30 g/cm³.
+$ V=\frac{8,0}{19,30}\approx0,415~cm^3
+= 0,415 cm³.
+c)
+# Tyngdkraft: \(F_g=mg\)
+$ F_g=0,0080\cdot9,82=0,07856~N
+# Arkimedes princip: \(F_L=\rho Vg\)
+Volymen är 8,0/11,34 ≈ 0,705 cm³ = \(7,05\cdot10^{-7}\) m³.
+$ F_L=1000\cdot7,05\cdot10^{-7}\cdot9,82\approx0,00692~N
+# Kraftjämvikt: \(F+F_L=F_g\)
+$ F=0,07856-0,00692\approx0,0716~N
+= 71,6 mN.
+d)
+# Tyngdkraft: \(F_g=mg\)
+$ F_g=0,0080\cdot9,82=0,07856~N
+# Arkimedes princip: \(F_L=\rho Vg\)
+Volymen är 8,0/19,30 ≈ 0,415 cm³ = \(4,15\cdot10^{-7}\) m³.
+$ F_L=1000\cdot4,15\cdot10^{-7}\cdot9,82\approx0,00408~N
+# Kraftjämvikt: \(F+F_L=F_g\)
+$ F=0,07856-0,00408\approx0,0745~N
+= 74,5 mN.
+
+## 6.120
+? Hur mycket vatten tränger isbiten undan före smältningen? Hur stor plats tar smältvattnet?
+a)
+# Flyter stilla: undanträngt vatten har samma massa som isen
+När isen smälter blir den vatten med samma massa. Smältvattnet fyller därför precis den volym som isen trängde undan.
+b)
+# Bara massan avgör hur mycket vatten som trängs undan
+Bubblan gör isbiten större men inte tyngre. Isbiten tränger undan lika mycket vatten som utan bubbla, och smältvattnet får samma massa.
+c)
+# Medan stenen sitter i isen: \(V=\dfrac{m}{\rho_\text{vatten}}\)
+Isen bär stenen. Då trängs lika stor massa vatten undan som stenens massa.
+# När stenen ligger på botten: \(V=\dfrac{m}{\rho_\text{sten}}\)
+Stenen tränger bara undan sin egen volym. Den är mindre, eftersom stenen har högre densitet än vattnet.
+
+## 6.283
+? Lyftkraften är större än tyngdkraften. Åt vilket håll måste snöret dra?
+# Arkimedes princip: \(F_L=\rho_\text{vatten}Vg\)
+Volymen är 3,0 liter = 0,0030 m³.
+$ F_L=1000\cdot0,0030\cdot9,82=29,46~N
+# Tyngdkraft: \(F_g=\rho Vg\)
+$ F_g=600\cdot0,0030\cdot9,82\approx17,68~N
+# Kraftjämvikt: \(F_L=F_g+F_s\)
+Snöret drar nedåt.
+$ F_s=29,46-17,68\approx11,8~N
+= 11,8 N.
+
+## 6.131
+? Räkna först ut vad beräkningen ger. Vad mer måste sättas i rörelse när klossen far uppåt i vattnet?
+a)
+# Arkimedes princip: \(F_L=\rho_\text{vatten}Vg\)
+$ F_L=998\cdot0,020\cdot9,82\approx196~N
+# Tyngdkraft: \(F_g=mg\)
+Massan är 30 · 0,020 = 0,60 kg.
+$ F_g=0,60\cdot9,82\approx5,89~N
+b)
+# Resulterande kraft: \(F_\text{res}=F_L-F_g\)
+$ F_\text{res}=196-5,89\approx190~N
+# Newtons andra lag: \(a=\dfrac{F_\text{res}}{m}\)
+$ a=\frac{190}{0,60}\approx317~m/s^2
+c)
+# Vad beräkningen saknar
+Klossen måste knuffa undan vattnet framför sig, och vattnet bromsar den. Därför blir den verkliga accelerationen mycket mindre.
+När klossen når ytan minskar också volymen under vatten, och då minskar lyftkraften.
+
+## 6.132
+? Skriv mutterns volym med hjälp av massan och stålets densitet. Vattnet bär en del av tyngden.
+# Lyftkraften på muttern: \(F_L=\rho_\text{vatten}\dfrac{m}{\rho_\text{stål}}g\)
+$ F_L=\frac{998}{7850}mg\approx0,127mg
+# Kraftjämvikt: \(F+F_L=mg\)
+Kraftmätaren visar 0,550 N.
+$ 0,550=mg-0,127mg=0,873mg
+$ m=\frac{0,550}{0,873\cdot9,82}\approx0,0642~kg
+= 64,2 g.
+
+## 6.135
+? Vilka krafter verkar innan någon rör klossen? Vilken kraft kommer från handen?
+a)
+# Krafter på klossen
+Tyngdkraften verkar nedåt och vattnets lyftkraft uppåt.
+[F]
+# Flyter stilla: \(F_L=F_g\)
+Klossen är i vila, så krafterna är lika stora.
+b)
+# Arkimedes princip: \(F_L=\rho Vg\)
+En större del av klossen är under vatten, så lyftkraften har ökat.
+# Kraftjämvikt: \(F_L=F_g+F_\text{hand}\)
+Handen trycker nedåt. Klossen hålls stilla, så lyftkraften är lika stor som tyngdkraften och handens kraft tillsammans.
+c)
+# Handens kraft försvinner: \(F_L\gt F_g\)
+Direkt efter släppet är klossen kvar i samma läge. Lyftkraften är då lika stor som nyss och större än tyngdkraften.
+
+## 6.284
+? Hur stor extra volym vatten trängs undan när flotten sjunker 5,5 cm?
+# Extra undanträngd volym: \(\Delta V=A\cdot\Delta h\)
+Flotten kan sjunka 5,5 cm = 0,055 m.
+$ \Delta V=5,20\cdot0,055=0,286~m^3
+# Lasten har samma massa som det extra vattnet: \(m=\rho\Delta V\)
+$ m=1000\cdot0,286=286~kg
+
+## 6.137
+? Räkna ballongen, gasen och lasten som ett enda föremål. Vilka krafter verkar på det?
+a)
+# Krafterna uppåt och nedåt
+Luftens lyftkraft är \(\rho_\text{luft}Vg\). Tyngdkraften verkar på gasen, höljet och lasten.
+# Kraftjämvikt: \(F_L=F_g\)
+$ \rho_\text{luft}Vg=(\rho_\text{gas}V+m_h+m_\text{last})g
+# Lös ut \(m_\text{last}\)
+$ m_\text{last}=(\rho_\text{luft}-\rho_\text{gas})V-m_h
+b)
+# Lastens massa måste vara större än noll: \(m_\text{last}\gt0\)
+$ (\rho_\text{luft}-\rho_\text{gas})V-m_h\gt0
+= \((\rho_\text{luft}-\rho_\text{gas})V\gt m_h\).
+c)
+# Sätt \(m_h=0\)
+$ m_\text{last}=(\rho_\text{luft}-\rho_\text{gas})V
+Lasten är då skillnaden i massa mellan den undanträngda luften och gasen.
+
+## 6.139
+? Vad säger läget i sötvatten om klossens densitet?
+# Klossens densitet: \(\rho=0,750\cdot\rho_\text{sötvatten}\)
+75,0 % av klossen är under ytan. Dess densitet är därför 75,0 % av vattnets.
+$ \rho=0,750\cdot998=748,5~kg/m^3
+# Andel under ytan: \(\dfrac{V_\text{under}}{V}=\dfrac{\rho}{\rho_\text{havsvatten}}\)
+$ \frac{748,5}{1025}\approx0,730
+
+## 6.285
+? Hur stor massa kan en kubikmeter helium bära utöver sig själv?
+# Svävar stilla: \((\rho_\text{luft}-\rho_\text{He})V=m_\text{hölje}+m_\text{last}\)
+Höljet och lasten har tillsammans massan 24,0 g = 0,0240 kg.
+$ (1,20-0,18)V=0,0240
+# Lös ut \(V\)
+$ V=\frac{0,0240}{1,02}\approx0,0235~m^3
+
+## 6.140
+? Isberget flyter och tränger undan vatten. Gör isen på land det?
+a)
+# Andel under ytan: \(\dfrac{V_\text{under}}{V}=\dfrac{\rho_\text{is}}{\rho_\text{havsvatten}}\)
+$ \frac{917}{1025}\approx0,895
+b)
+# Flyter stilla: undanträngt vatten har samma massa som isen
+Smältvattnet har samma massa som isberget. Med samma densitet som havsvattnet fyller det precis den volym som isberget trängde undan.
+c)
+# Is på land tränger inte undan havsvatten
+När isen på land smälter rinner nytt vatten ut i havet. Havets volym ökar, och ytan stiger.
+d)
+# Densiteten i verkligheten
+Smältvattnet är sött och har lägre densitet än havsvattnet. Samma massa tar därför lite större plats, och nivån stiger lite.
+
+## 6.315
+? Krafterna är motriktade. Vilken är störst?
+# Resulterande kraft: \(F_\text{res}=F_L-F_g\)
+$ F_\text{res}=30-18=12~N
+Lyftkraften är störst, så den resulterande kraften är riktad uppåt.
+
+## 6.319
+? Uppåt är positiv riktning. Vilken kraft är då negativ?
+# Resulterande kraft: \(F_\text{res}=F_L-F_g\)
+Uppåt är positiv riktning.
+$ F_\text{res}=32-45=-13~N
+Minustecknet visar att kraften är riktad nedåt.
+
+## 6.310
+? Lyftkraften är lika stor som tyngdkraften på det undanträngda vattnet.
+# Arkimedes princip: \(F_L=\rho Vg\)
+$ F_L=1000\cdot0,0020\cdot9,82\approx19,6~N
+
+## 6.311
+? Lyftkraften är lika stor som tyngdkraften på den undanträngda oljan.
+# Arkimedes princip: \(F_L=\rho Vg\)
+$ F_L=800\cdot0,0030\cdot9,82\approx23,6~N
+= 23,6 N.
+
+## 6.320
+? Hur många kubikmeter är 0,75 liter?
+# Arkimedes princip: \(F_L=\rho Vg\)
+Volymen är 0,75 liter = 0,00075 m³.
+$ F_L=1000\cdot0,00075\cdot9,82\approx7,37~N
+= 7,37 N.
+
+## 6.313
+? Hur stor är tyngdkraften när föremålet flyter stilla?
+# Flyter stilla: \(F_g=F_L\)
+Tyngdkraften är också 49,1 N.
+# Tyngdkraft: \(F_g=mg\), lös ut \(m\)
+$ m=\frac{49,1}{9,82}=5,0~kg
+= 5,0 kg.
+
+## 6.322
+? Föremålet har samma massa som det undanträngda vattnet.
+# Flyter stilla: \(F_g=F_L\)
+Det undanträngda vattnet har samma massa som föremålet.
+# Densitet: \(m=\rho V\)
+Volymen är 2,5 liter = 0,0025 m³.
+$ m=1000\cdot0,0025=2,5~kg
+
+## 6.316
+? Vattnet bär en del av stenens tyngd. Tråden bär resten.
+# Kraftjämvikt: \(F+F_L=F_g\)
+$ F=20-7=13~N
+
+## 6.324
+? Vattnet bär en del av föremålets tyngd. Tråden bär resten.
+# Tyngdkraft: \(F_g=mg\)
+$ F_g=2,0\cdot9,82=19,64~N
+# Kraftjämvikt: \(F+F_L=F_g\)
+$ F=19,64-7,0\approx12,6~N
+= 12,6 N.
+
+## 6.317
+? Hur stor är föremålets densitet jämfört med vattnets?
+# Andel under ytan: \(\dfrac{V_\text{under}}{V}=\dfrac{\rho}{\rho_\text{vatten}}\)
+$ \frac{600}{1000}=0,60
+
+## 6.325
+? Räkna först ut hur stor andel som är under ytan.
+# Andel under ytan: \(\dfrac{V_\text{under}}{V}=\dfrac{\rho}{\rho_\text{vatten}}\)
+$ \frac{750}{1000}=0,75
+# Andel ovanför ytan
+$ 1-0,75=0,25
+
+## 6.318
+? Andelen under ytan visar hur stor föremålets densitet är jämfört med vattnets.
+# Flyter stilla: \(\dfrac{\rho}{\rho_\text{vatten}}=\dfrac{V_\text{under}}{V}\)
+40 % av volymen är under ytan. Densiteten är därför 40 % av vattnets.
+$ \rho=0,40\cdot1000=400~kg/m^3
+
+## 6.326
+? Hur stor andel av klossen är under ytan?
+# Andel under ytan
+$ 1-0,30=0,70
+# Flyter stilla: \(\dfrac{\rho}{\rho_\text{vatten}}=\dfrac{V_\text{under}}{V}\)
+Klossens densitet är 70 % av vattnets.
+$ \rho=0,70\cdot1000=700~kg/m^3
+
+## 6.312
+? Hur stor är lyftkraften jämfört med tyngdkraften när föremålet flyter stilla?
+# Flyter stilla: \(F_L=mg\)
+$ F_L=2,0\cdot9,82\approx20~N
+
+## 6.329
+? Lyftkraften trycker bollen uppåt. Vilka krafter verkar nedåt?
+# Kraftjämvikt: \(F_L=F_g+F_\text{hand}\)
+$ F_\text{hand}=8,0-3,0=5,0~N
+= 5,0 N.
+
+## 6.358
+? Hur många kubikmeter är 1,0 liter?
+# Arkimedes princip: \(F_L=\rho Vg\)
+Volymen är 1,0 liter = 0,0010 m³.
+$ F_L=1000\cdot0,0010\cdot9,82=9,82~N
+= 9,8 N.
+
+## 6.359
+? Hur stor är lyftkraften jämfört med tyngdkraften när föremålet flyter stilla?
+# Flyter stilla: \(F_L=mg\)
+$ F_L=3,0\cdot9,82\approx29~N
+
+## 6.360
+? Tränger stenen undan mer vatten på det större djupet?
+# Arkimedes princip: \(F_L=\rho Vg\)
+Stenen tränger undan lika stor volym vatten på båda djupen, och vattnets densitet är densamma. Djupet ingår inte i sambandet.
+
+## 6.466
+? Sjunker eller flyter föremålet? Det avgör hur du räknar ut lyftkraften.
+?a Hela kuben är under vatten. Hur stor är dess volym i m³?
+?b Isbiten flyter stilla. Hur stor är då lyftkraften jämfört med tyngdkraften?
+a)
+# Kubens volym: \(V=s^3\)
+Sidan är 0,050 m.
+$ V=0,050^3=1,25\cdot10^{-4}~m^3
+# Arkimedes princip: \(F_L=\rho Vg\)
+$ F_L=1000\cdot1,25\cdot10^{-4}\cdot9,82\approx1,23~N
+b)
+# Isens massa: \(m=\rho V\)
+Volymen är 0,10 · 0,050 · 0,020 = \(1,0\cdot10^{-4}\) m³.
+$ m=917\cdot1,0\cdot10^{-4}=0,0917~kg
+# Flyter stilla: \(F_L=mg\)
+$ F_L=0,0917\cdot9,82\approx0,900~N
+
+## 6.467
+? Klotet är stilla utan stöd. Vad säger det om klotets och vätskans densitet?
+# Klotets volym: \(V=\dfrac{4\pi r^3}{3}\)
+$ V=\frac{4\pi\cdot0,0300^3}{3}\approx1,131\cdot10^{-4}~m^3
+# Svävar stilla: \(\rho_\text{vätska}Vg=mg\)
+Den undanträngda vätskan har samma volym och samma massa som klotet.
+$ \rho=\frac{m}{V}=\frac{0,0893}{1,131\cdot10^{-4}}\approx790~kg/m^3
+
+## 6.468
+? Hur stor volym har kulan? Den ger både massan och lyftkraften.
+?a Volymen och järnets densitet ger massan.
+?b Vattnet bär en del av kulans tyngd. Kraftmätaren visar resten.
+a)
+# Klotets volym: \(V=\dfrac{4\pi r^3}{3}\)
+$ V=\frac{4\pi\cdot0,030^3}{3}\approx1,131\cdot10^{-4}~m^3
+# Tyngdkraft: \(F_g=mg\), där \(m=\rho V\)
+$ m=7870\cdot1,131\cdot10^{-4}\approx0,890~kg
+$ F_g=0,890\cdot9,82\approx8,74~N
+b)
+# Arkimedes princip: \(F_L=\rho Vg\)
+Kulans volym är \(\dfrac{4\pi\cdot0,030^3}{3}\approx1,131\cdot10^{-4}\) m³.
+$ F_L=1000\cdot1,131\cdot10^{-4}\cdot9,82\approx1,11~N
+# Kraftjämvikt: \(F+F_L=F_g\)
+Tyngdkraften är 7870 · \(1,131\cdot10^{-4}\) · 9,82 ≈ 8,74 N.
+$ F=8,74-1,11=7,63~N
+
+## 6.469
+? Skillnaden mellan mätningarna är lyftkraften. Vad visar den om föremålets volym?
+?a Hur stor är lyftkraften jämfört med tyngdkraften?
+?b Hur stor är lyftkraften jämfört med tyngdkraften?
+?c Hur stor är lyftkraften jämfört med tyngdkraften?
+a)
+# Lyftkraften är skillnaden: \(F_L=F_\text{luft}-F_\text{vatten}\)
+$ F_L=0,624-0,544=0,080~N
+# Tyngd delat med lyftkraft: \(\dfrac{F_g}{F_L}=\dfrac{\rho Vg}{\rho_\text{vatten}Vg}=\dfrac{\rho}{\rho_\text{vatten}}\)
+$ \rho=1000\cdot\frac{0,624}{0,080}=7800~kg/m^3
+= 7 800 kg/m³.
+b)
+# Lyftkraften är skillnaden: \(F_L=F_\text{luft}-F_\text{vatten}\)
+$ F_L=91,1-60,1=31,0~N
+# Tyngd delat med lyftkraft: \(\dfrac{F_g}{F_L}=\dfrac{\rho Vg}{\rho_\text{vatten}Vg}=\dfrac{\rho}{\rho_\text{vatten}}\)
+$ \rho=1000\cdot\frac{91,1}{31,0}\approx2940~kg/m^3
+= 2 940 kg/m³.
+c)
+# Lyftkraften är skillnaden: \(F_L=F_\text{luft}-F_\text{vatten}\)
+$ F_L=144-132=12~N
+# Tyngd delat med lyftkraft: \(\dfrac{F_g}{F_L}=\dfrac{\rho Vg}{\rho_\text{vatten}Vg}=\dfrac{\rho}{\rho_\text{vatten}}\)
+$ \rho=1000\cdot\frac{144}{12}=12 000~kg/m^3
+= 12 000 kg/m³.
+
+## 6.470
+? Vid konstant fart är den resulterande kraften noll. Vilka krafter verkar uppåt?
+?a Räkna först ut blockets volym. Den ger lyftkraften.
+?b Vattnet bär en del av statyns tyngd. Vajern bär resten.
+?c Finns det någon lyftkraft från vattnet nu?
+a)
+# Tyngdkraft: \(F_g=mg\)
+$ F_g=18 000\cdot9,82=176 760~N
+# Arkimedes princip: \(F_L=\rho Vg\)
+Volymen är 18 000/7850 ≈ 2,293 m³.
+$ F_L=1000\cdot2,293\cdot9,82\approx22 500~N
+# Konstant fart: \(F+F_L=F_g\)
+$ F=176 760-22 500\approx154 000~N
+= 154 kN.
+b)
+# Tyngdkraft: \(F_g=mg\)
+$ F_g=70\cdot9,82=687,4~N
+# Arkimedes princip: \(F_L=\rho Vg\)
+Volymen är 30 liter = 0,030 m³.
+$ F_L=1000\cdot0,030\cdot9,82=294,6~N
+# Konstant fart: \(F+F_L=F_g\)
+$ F=687,4-294,6\approx393~N
+= 393 N.
+c)
+# Konstant fart: \(F=mg\)
+Statyn är ovanför vattnet, så vajern bär hela tyngden.
+$ F=70\cdot9,82\approx687~N
+= 687 N.
+
+## 6.471
+? Hur stor volym havsvatten tränger dykaren undan? Skriv den i m³.
+# Arkimedes princip: \(F_L=\rho Vg\)
+Volymen är 69,6 liter = 0,0696 m³.
+$ F_L=1025\cdot0,0696\cdot9,82\approx701~N
+
+## 6.472
+? Mätningen i luft ger bollens massa. Hur får du sedan volymen?
+# Lyftkraften är skillnaden: \(F_L=F_\text{luft}-F_\text{vätska}\)
+$ F_L=37,3-20,6=16,7~N
+# Bollens volym: \(V=\dfrac{m}{\rho}\)
+Massan är 37,3/9,82 ≈ 3,798 kg.
+$ V=\frac{3,798}{2700}\approx1,407\cdot10^{-3}~m^3
+# Arkimedes princip: \(F_L=\rho Vg\), lös ut \(\rho\)
+$ \rho=\frac{F_L}{Vg}=\frac{16,7}{1,407\cdot10^{-3}\cdot9,82}\approx1210~kg/m^3
+= 1 210 kg/m³.
+
+## 6.473
+? Oljan bär en del av klossens tyngd. Kraftmätaren visar resten.
+# Klossens volym: \(V=l\cdot b\cdot h\)
+$ V=0,020\cdot0,030\cdot0,050=3,0\cdot10^{-5}~m^3
+# Tyngdkraft: \(F_g=mg\), där \(m=\rho V\)
+$ m=2700\cdot3,0\cdot10^{-5}=0,081~kg
+$ F_g=0,081\cdot9,82\approx0,795~N
+# Arkimedes princip: \(F_L=\rho_\text{olja}Vg\)
+$ F_L=850\cdot3,0\cdot10^{-5}\cdot9,82\approx0,250~N
+# Kraftjämvikt: \(F+F_L=F_g\)
+$ F=0,795-0,250=0,545~N
+
+## 6.474
+? Kalla volymen V. Räkna ut den resulterande kraften och dela med massan.
+?a Tyngdkraften är störst. Hur stor är skillnaden mellan krafterna?
+?b Lyftkraften är störst. Hur stor är skillnaden mellan krafterna?
+a)
+# Resulterande kraft: \(F_\text{res}=F_g-F_L\)
+Densiteten är 5000 kg/m³. Kalla volymen V.
+$ F_\text{res}=5000Vg-1000Vg=4000Vg
+# Newtons andra lag: \(a=\dfrac{F_\text{res}}{m}\)
+Massan är 5000V. Volymen förkortas bort.
+$ a=\frac{4000Vg}{5000V}=0,80\cdot9,82\approx7,86~m/s^2
+b)
+# Resulterande kraft: \(F_\text{res}=F_L-F_g\)
+Densiteten är 160 kg/m³. Kalla volymen V.
+$ F_\text{res}=1000Vg-160Vg=840Vg
+# Newtons andra lag: \(a=\dfrac{F_\text{res}}{m}\)
+Massan är 160V. Volymen förkortas bort.
+$ a=\frac{840Vg}{160V}=5,25\cdot9,82\approx51,6~m/s^2
+
+## 6.475
+? Vid gränsen är hela fatet under vatten. Vad ska vattnet bära då?
+# Undanträngt vatten: \(m=\rho V\)
+Volymen är 210 liter = 0,210 m³.
+$ m_\text{vatten}=1000\cdot0,210=210~kg
+# Bensinens massa: \(m=\rho V\)
+$ m_\text{bensin}=750\cdot0,210=157,5~kg
+# Fatets massa: \(m_\text{fat}=m_\text{vatten}-m_\text{bensin}\)
+$ m_\text{fat}=210-157,5=52,5~kg
+
+## 6.476
+? Lyftkraften är större än tyngdkraften. Åt vilket håll drar kedjan?
+?a Hur stor volym har klotet?
+?b Tyngdkraften och kedjans kraft verkar nedåt.
+a)
+# Klotets volym: \(V=\dfrac{4\pi r^3}{3}\)
+Radien är 2,60 m.
+$ V=\frac{4\pi\cdot2,60^3}{3}\approx73,62~m^3
+# Arkimedes princip: \(F_L=\rho Vg\)
+$ F_L=1025\cdot73,62\cdot9,82\approx741 000~N
+= 741 kN.
+b)
+# Tyngdkraft: \(F_g=mg\)
+$ F_g=74 400\cdot9,82=730 608~N
+# Kraftjämvikt: \(F_L=F_g+F_s\)
+Räkna med fler siffror i lyftkraften, eftersom krafterna är nästan lika stora: \(F_L=1025\cdot73,622\cdot9,82\approx741 040\) N.
+$ F_s=741 040-730 608\approx10 400~N
+= 10,4 kN.
+
+## 6.477
+? Räkna ut lyftkraften först. Den ger träbitens volym.
+# Tyngdkraft: \(F_g=mg\)
+$ F_g=0,480\cdot9,82\approx4,714~N
+# Resulterande kraft: \(F_\text{res}=F_g-F_L\), lös ut \(F_L\)
+$ F_L=4,714-0,46=4,254~N
+# Arkimedes princip: \(F_L=\rho Vg\), lös ut \(V\)
+$ V=\frac{4,254}{790\cdot9,82}\approx5,484\cdot10^{-4}~m^3
+# Densitet: \(\rho=\dfrac{m}{V}\)
+$ \rho=\frac{0,480}{5,484\cdot10^{-4}}\approx875~kg/m^3
+
+## 6.478
+? Etanolen bär en del av blockets tyngd. Snöret bär resten.
+# Tyngdkraft: \(F_g=mg\), där \(m=\rho V\)
+Volymen är 100 cm³ = \(1,00\cdot10^{-4}\) m³.
+$ m=2700\cdot1,00\cdot10^{-4}=0,270~kg
+$ F_g=0,270\cdot9,82\approx2,651~N
+# Arkimedes princip: \(F_L=\rho_\text{etanol}Vg\)
+$ F_L=790\cdot1,00\cdot10^{-4}\cdot9,82\approx0,776~N
+# Kraftjämvikt: \(F_s+F_L=F_g\)
+$ F_s=2,651-0,776\approx1,88~N
+
+## 6.479
+? Fjädern håller nere kuben. Hur mycket större är lyftkraften än tyngdkraften?
+# Kubens volym: \(V=s^3\)
+$ V=0,0400^3=6,40\cdot10^{-5}~m^3
+# Arkimedes princip: \(F_L=\rho_\text{vatten}Vg\)
+$ F_L=1000\cdot6,40\cdot10^{-5}\cdot9,82\approx0,628~N
+# Tyngdkraft: \(F_g=\rho_\text{trä}Vg\)
+$ F_g=800\cdot6,40\cdot10^{-5}\cdot9,82\approx0,503~N
+# Kraftjämvikt: \(F_L=F_g+F\)
+$ F=0,628-0,503\approx0,1257~N
+# Hookes lag: \(F=k\cdot\Delta l\), lös ut \(k\)
+$ k=\frac{0,1257}{0,0100}\approx12,6~N/m
+
+## 6.480
+? Hur stor är föremålets densitet jämfört med vattnets?
+?a Hur stor är kubens densitet jämfört med vattnets?
+?b Hur stor är kubens densitet jämfört med saltvattnets?
+?c Hur mycket mer vatten måste båten tränga undan för att bära kolet?
+?d Hur stor del av klossens höjd är under ytan?
+a)
+# Andel under ytan: \(\dfrac{h_\text{under}}{h}=\dfrac{\rho}{\rho_\text{vatten}}\)
+Sidorna är vertikala, så andelen av höjden är lika stor som andelen av volymen.
+$ \frac{700}{1000}=0,70
+$ h_\text{under}=0,70\cdot0,100=0,070~m
+= 0,070 m, alltså 7,0 cm.
+b)
+# Andel under ytan: \(\dfrac{h_\text{under}}{h}=\dfrac{\rho}{\rho_\text{vatten}}\)
+$ \frac{700}{1030}\approx0,680
+$ h_\text{under}=0,680\cdot0,100=0,0680~m
+= 0,0680 m, alltså 6,80 cm.
+c)
+# Extra undanträngt vatten har samma massa som lasten
+300 ton är 300 000 kg.
+$ \Delta V=\frac{m}{\rho}=\frac{300 000}{1000}=300~m^3
+# Extra volym: \(\Delta V=A\cdot\Delta h\), lös ut \(\Delta h\)
+$ \Delta h=\frac{300}{20\cdot10}=1,5~m
+= 1,5 m.
+d)
+# Flyter stilla: \(\dfrac{\rho}{\rho_\text{vatten}}=\dfrac{h_\text{under}}{h}\)
+$ \rho=1000\cdot\frac{4,0}{6,0}\approx667~kg/m^3
+
+## 6.481
+? Hur stor massa har den fulla tuben? Vattnet bär en del av tyngden.
+# Tyngdkraft: \(F_g=mg\)
+Den fulla tuben har massan 14,0 + 3,0 = 17,0 kg.
+$ F_g=17,0\cdot9,82=166,94~N
+# Arkimedes princip: \(F_L=\rho Vg\)
+Volymen är 15,7 liter = 0,0157 m³.
+$ F_L=1025\cdot0,0157\cdot9,82\approx158,03~N
+# Resulterande kraft: \(F_\text{res}=F_g-F_L\)
+Nedåt är positiv riktning.
+$ F_\text{res}=166,94-158,03=8,91~N
+
+## 6.482
+? Hur stor är föremålets densitet jämfört med vätskans?
+?a Hur stor är isens densitet jämfört med havsvattnets?
+?b Räkna först ut hur stor andel som är under ytan.
+?c Vad säger läget i vatten om föremålets densitet?
+a)
+# Andel under ytan: \(\dfrac{V_\text{under}}{V}=\dfrac{\rho}{\rho_\text{vätska}}\)
+$ \frac{917}{1025}\approx0,895
+= 89,5 %.
+b)
+# Andel under ytan: \(\dfrac{V_\text{under}}{V}=\dfrac{\rho}{\rho_\text{vätska}}\)
+$ \frac{7870}{13 600}\approx0,579
+# Andel ovanför ytan
+$ 1-0,579=0,421
+= 42,1 %.
+c)
+# Föremålets densitet: \(\rho=0,14\cdot\rho_\text{vatten}\)
+$ \rho=0,14\cdot1000=140~kg/m^3
+# Andel under ytan: \(\dfrac{V_\text{under}}{V}=\dfrac{\rho}{\rho_\text{vätska}}\)
+$ \frac{140}{790}\approx0,177
+= 17,7 %.
+
+## 6.483
+? Flyter isen fritt, eller är hela isen under ytan?
+?a Hur stor är lyftkraften jämfört med tyngdkraften när isen flyter fritt?
+?b Hela isen är under ytan. Hur stor är dess volym?
+a)
+# Flyter stilla: \(F_L=mg\)
+$ F_L=0,90\cdot9,82\approx8,84~N
+b)
+# Isens volym: \(V=\dfrac{m}{\rho}\)
+$ V=\frac{0,90}{917}\approx9,815\cdot10^{-4}~m^3
+# Arkimedes princip: \(F_L=\rho Vg\)
+$ F_L=1000\cdot9,815\cdot10^{-4}\cdot9,82\approx9,64~N
+
+## 6.484
+? Kanoten flyter. Hur mycket vatten tränger den undan?
+?a Hur stor volym har vattnet som kanoten tränger undan? Jämför med hela kanotens volym.
+?b När vattnet når kanten tränger kanoten undan hela sin volym.
+a)
+# Halva cylinderns volym: \(V=\dfrac{\pi r^2l}{2}\)
+$ V=\frac{\pi\cdot0,475^2\cdot3,23}{2}\approx1,1447~m^3
+# Undanträngt vatten: \(V_\text{under}=\dfrac{m}{\rho}\)
+Kanoten flyter, så vattnet har samma massa som kanoten.
+$ V_\text{under}=\frac{85,0}{1000}=0,0850~m^3
+# Andel under ytan: \(\dfrac{V_\text{under}}{V}\)
+$ \frac{0,0850}{1,1447}\approx0,0743
+= 7,43 %.
+b)
+# Undanträngt vatten: \(m=\rho V\)
+När vattnet når kanten är hela volymen \(\dfrac{\pi\cdot0,475^2\cdot3,23}{2}\approx1,145\) m³ under ytan.
+$ m_\text{vatten}=1000\cdot1,145=1145~kg
+# Lastens massa: \(m_\text{last}=m_\text{vatten}-m_\text{kanot}\)
+$ m_\text{last}=1145-85,0=1060~kg
+= 1 060 kg.
+
+## 6.485
+? Vattnet lyfter både bollen och nyckeln. Hur mycket vatten tränger ett gram järn undan?
+# Bollens volym: \(V=\dfrac{4\pi r^3}{3}\)
+Radien är 2,5 cm.
+$ V=\frac{4\pi\cdot2,5^3}{3}\approx65,45~cm^3
+Bollen har massan 0,300 · 65,45 ≈ 19,6 g.
+# Undanträngt vatten: \(m=\rho V\)
+Vid gränsen är hela bollen under ytan och tränger undan 65,45 g vatten. Nyckeln med massan m tränger undan:
+$ 1,00\cdot\frac{m}{7,87}\approx0,127m
+# Flyter stilla: undanträngt vatten har samma massa som boll och nyckel
+$ 65,45+0,127m=19,6+m
+# Lös ut \(m\)
+$ 45,85=0,873m
+$ m=\frac{45,85}{0,873}\approx52,5~g
+
+## 6.486
+? Pråmen har samma massa i båda fallen. Vad gäller då för massan av det undanträngda vattnet?
+# Samma massa vatten trängs undan: \(\rho_1Ah_1=\rho_2Ah_2\)
+Arean är konstant och kan förkortas bort.
+$ 1025\cdot0,80=1000h_2
+$ h_2=\frac{1025\cdot0,80}{1000}=0,82~m
+
+## 6.487
+? Hur stor massa vatten tränger klossen undan i varje fall?
+?a Hur stor volym vatten tränger klossen undan när den flyter?
+?b När klossen precis är under ytan ska vattnet bära både klossen och blyet.
+?c Blyet är nu i vattnet och får också en lyftkraft.
+a)
+# Undanträngt vatten: \(V=\dfrac{m}{\rho}\)
+Klossen flyter, så vattnet har samma massa som klossen.
+$ V=\frac{3,65}{1000}=0,00365~m^3
+# Höjden under ytan: \(h=\dfrac{V}{A}\)
+$ h=\frac{0,00365}{0,60\cdot0,20}\approx0,0304~m
+b)
+# Klossens volym: \(V=\dfrac{m}{\rho}\)
+$ V=\frac{3,65}{500}=0,00730~m^3
+# Undanträngt vatten: \(m=\rho V\)
+$ m_\text{vatten}=1000\cdot0,00730=7,30~kg
+# Blyets massa: \(m_\text{bly}=m_\text{vatten}-m_\text{kloss}\)
+$ m_\text{bly}=7,30-3,65=3,65~kg
+c)
+# Undanträngt vatten: \(m=\rho V\)
+Klossen har volymen 3,65/500 = 0,00730 m³ och tränger undan 7,30 kg. Blyet med massan m tränger undan:
+$ 1000\cdot\frac{m}{11 340}\approx0,0882m
+# Flyter stilla: undanträngt vatten har samma massa som kloss och bly
+$ 7,30+0,0882m=3,65+m
+# Lös ut \(m\)
+$ 3,65=0,9118m
+$ m=\frac{3,65}{0,9118}\approx4,00~kg
+
+## 6.488
+? Lyftkraften är större än tyngdkraften. Handen måste ta upp skillnaden.
+# Klotets volym: \(V=\dfrac{4\pi r^3}{3}\)
+Radien är 0,125 m.
+$ V=\frac{4\pi\cdot0,125^3}{3}\approx0,00818~m^3
+# Arkimedes princip: \(F_L=\rho Vg\)
+$ F_L=1000\cdot0,00818\cdot9,82\approx80,3~N
+# Tyngdkraft: \(F_g=mg\)
+$ F_g=0,540\cdot9,82\approx5,3~N
+# Kraftjämvikt: \(F_L=F_g+F_\text{hand}\)
+$ F_\text{hand}=80,3-5,3=75,0~N
+
+## 6.489
+? Hur stor extra volym vatten tränger färjan undan när den sjunker 4,00 cm?
+# Extra undanträngd volym: \(\Delta V=A\cdot\Delta h\)
+$ \Delta V=6,00\cdot4,00\cdot0,0400=0,960~m^3
+# Lastbilen har samma massa som det extra vattnet: \(m=\rho\Delta V\)
+$ m=1000\cdot0,960=960~kg
+
+## 6.490
+? Hur stor volym vatten tränger blocket undan?
+?a Hur stor är volymen under vattnet?
+?b Vattnet bär både blocket och mannen. Räkna först ut blockets massa.
+?c Vid gränsen är hela blocket under ytan. Hur mycket kan vattnet bära då?
+a)
+# Volymen under ytan: \(V=l\cdot b\cdot h\)
+$ V=2,00\cdot2,00\cdot0,024=0,096~m^3
+# Arkimedes princip: \(F_L=\rho Vg\)
+$ F_L=1025\cdot0,096\cdot9,82\approx966~N
+b)
+# Flyter stilla: undanträngt vatten har samma massa som block och man
+Volymen under ytan är 2,00 · 2,00 · 0,024 = 0,096 m³.
+$ m_\text{vatten}=1025\cdot0,096=98,4~kg
+$ m_\text{block}=98,4-62,0=36,4~kg
+# Densitet: \(\rho=\dfrac{m}{V}\)
+Blockets volym är 2,00 · 2,00 · 0,0900 = 0,360 m³.
+$ \rho=\frac{36,4}{0,360}\approx101~kg/m^3
+c)
+# Undanträngt vatten när hela blocket är under ytan: \(m=\rho V\)
+$ m_\text{vatten}=1025\cdot0,360=369~kg
+# Personernas massa: \(m=m_\text{vatten}-m_\text{block}\)
+Blockets massa är 1025 · 0,096 − 62,0 = 36,4 kg.
+$ m=369-36,4=332,6~kg
+# Antalet personer
+$ \frac{332,6}{62,0}\approx5,36
+Blocket bär fem personer. Mannen är en av dem.
+= Fyra personer till.
+
+## 6.491
+? Hur stor massa vatten tränger träblocket undan? Det bär både blocket och bollen.
+# Undanträngt vatten: \(m=\rho V\)
+Volymen är 0,524 dm³ = \(5,24\cdot10^{-4}\) m³.
+$ m_\text{vatten}=1000\cdot5,24\cdot10^{-4}=0,524~kg
+# Träets massa: \(m_\text{trä}=m_\text{vatten}-m_\text{boll}\)
+$ m_\text{trä}=0,524-0,310=0,214~kg
+# Densitet: \(\rho=\dfrac{m}{V}\)
+$ \rho=\frac{0,214}{5,24\cdot10^{-4}}\approx408~kg/m^3
+
+## 6.492
+? Vattnet bär en del av klossens tyngd. Hur mycket mindre blir då kraften från fjädern?
+# Klossens volym: \(V=l\cdot b\cdot h\)
+$ V=0,120\cdot0,100\cdot0,100=0,00120~m^3
+# Arkimedes princip: \(F_L=\rho Vg\)
+$ F_L=1000\cdot0,00120\cdot9,82\approx11,78~N
+# Hookes lag: \(\Delta F=k\cdot\Delta l\), lös ut \(\Delta l\)
+Fjäderkraften minskar med lika mycket som lyftkraften.
+$ \Delta l=\frac{11,78}{450}\approx0,0262~m
+= 0,0262 m, alltså 2,62 cm.
+
+## 6.493
+? Vid konstant fart är den resulterande kraften noll. Vilka krafter verkar uppåt?
+# Klotets volym: \(V=\dfrac{4\pi r^3}{3}\)
+$ V=\frac{4\pi\cdot1,50^3}{3}\approx14,14~m^3
+# Arkimedes princip: \(F_L=\rho Vg\)
+$ F_L=1030\cdot14,14\cdot9,82\approx143 000~N
+# Konstant fart: \(F_g=F_L+F_\text{motstånd}\)
+$ F_g=143 000+1100=144 100~N
+# Tyngdkraft: \(F_g=mg\), lös ut \(m\)
+$ m=\frac{144 100}{9,82}\approx14 670~kg
+Kapseln har redan massan 12 000 kg.
+$ 14 670-12 000=2670~kg
+= 2 670 kg.
+
+## 6.494
+? Fjädern håller nere klossen. Hur mycket större är lyftkraften än tyngdkraften?
+# Klossens volym: \(V=\dfrac{m}{\rho}\)
+$ V=\frac{5,0}{650}\approx0,00769~m^3
+# Arkimedes princip: \(F_L=\rho Vg\)
+$ F_L=1000\cdot0,00769\cdot9,82\approx75,5~N
+# Tyngdkraft: \(F_g=mg\)
+$ F_g=5,0\cdot9,82=49,1~N
+# Kraftjämvikt: \(F_L=F_g+F\)
+$ F=75,5-49,1=26,4~N
+# Hookes lag: \(F=k\cdot\Delta l\), lös ut \(\Delta l\)
+$ \Delta l=\frac{26,4}{160}=0,165~m
+= 0,165 m, alltså 16,5 cm.
+
+## 6.495
+? Både oljan och vattnet ger lyftkraft. Kalla höjden i oljan h. Hur stor är då höjden i vattnet?
+# Flyter stilla: undanträngd vätska har samma massa som cylindern
+Höjden i oljan är h och höjden i vattnet 0,120 − h.
+$ 725Ah+1000A(0,120-h)=7,00
+# Cirkelns area: \(A=\pi r^2\)
+$ A=\pi\cdot0,150^2\approx0,07069~m^2
+# Dela med arean
+$ 725h+1000(0,120-h)=\frac{7,00}{0,07069}\approx99,0
+# Lös ut \(h\)
+$ 120-275h=99,0
+$ h=\frac{120-99,0}{275}\approx0,0763~m
+= 0,0763 m, alltså 7,63 cm.
+
+## 6.496
+? Skillnaden mellan mätningarna är lyftkraften. Föremålets volym är densamma i alla vätskor.
+?a Hur stor är lyftkraften jämfört med tyngdkraften?
+?b Räkna ut lyftkraften i båda vätskorna och jämför dem.
+?c Hur mycket större är lyftkraften i vatten än i etanol?
+a)
+# Lyftkraften är skillnaden: \(F_L=F_\text{luft}-F_\text{alkohol}\)
+$ F_L=300-200=100~N
+# Tyngd delat med lyftkraft: \(\dfrac{F_g}{F_L}=\dfrac{\rho Vg}{\rho_\text{alkohol}Vg}=\dfrac{\rho}{\rho_\text{alkohol}}\)
+$ \rho=700\cdot\frac{300}{100}=2100~kg/m^3
+= 2 100 kg/m³.
+b)
+# Lyftkraften i varje vätska: \(F_L=F_\text{luft}-F_\text{vätska}\)
+Vatten:
+$ 300-265=35~N
+Olja:
+$ 300-275=25~N
+# Samma volym: \(\dfrac{\rho_\text{olja}}{\rho_\text{vatten}}=\dfrac{F_\text{olja}}{F_\text{vatten}}\)
+$ \rho_\text{olja}=1000\cdot\frac{25}{35}\approx714~kg/m^3
+c)
+# Skillnaden i lyftkraft
+Kraftmätaren visar mindre i vatten, eftersom lyftkraften är större där.
+$ 15,2-13,7=1,5~N
+# Arkimedes princip: \((\rho_\text{vatten}-\rho_\text{etanol})Vg=1,5\)
+$ V=\frac{1,5}{(1000-790)\cdot9,82}\approx7,27\cdot10^{-4}~m^3
+= 7,27 · 10⁻⁴ m³, alltså 0,727 liter.
+
+## 6.497
+? Hur stor massa kan en stock bära utöver sig själv?
+# Cylinderns volym: \(V=\pi r^2l\)
+$ V=\pi\cdot0,0800^2\cdot3,00\approx0,0603~m^3
+# Vad en stock kan bära: \(m=(\rho_\text{vatten}-\rho_\text{trä})V\)
+Vid största last är hela stocken under ytan.
+$ m=(1000-725)\cdot0,0603\approx16,6~kg
+# Antalet stockar
+Personerna har tillsammans massan 4 · 80 = 320 kg.
+$ \frac{320}{16,6}\approx19,3
+19 stockar räcker inte, så det behövs 20.
+
+## 6.498
+? Hur stor massa vatten tränger personen och västen undan tillsammans?
+# Undanträngt vatten: \(m=\rho V\)
+Volymen under ytan är 62 + 20 = 82 dm³ = 0,082 m³.
+$ m_\text{vatten}=1000\cdot0,082=82~kg
+# Västens massa: \(m_\text{väst}=m_\text{vatten}-m_\text{person}\)
+$ m_\text{väst}=82-81,0=1,0~kg
+# Densitet: \(\rho=\dfrac{m}{V}\)
+$ \rho=\frac{1,0}{0,020}=50~kg/m^3
+= 50 kg/m³.
+
+## 6.499
+? Vid gränsen är hela flaket under ytan. Då ska vattnet bära både isen och bilen.
+# Flyter stilla: undanträngt vatten har samma massa som is och bil
+Kalla arean A. Flakets volym är 0,30A.
+$ 1000\cdot0,30A=917\cdot0,30A+1100
+# Lös ut \(A\)
+$ 24,9A=1100
+$ A=\frac{1100}{24,9}\approx44,2~m^2
+
+## 6.500
+? En tredjedel av lådan är under ytan. Vad säger det om lådans massa?
+# Lådans massa: \(m=\rho V_\text{under}\)
+Lådan flyter med 0,10 m under ytan.
+$ m=1000\cdot0,30^2\cdot0,10=9,0~kg
+# Undanträngt vatten när kanten når ytan: \(m=\rho V\)
+$ m_\text{vatten}=1000\cdot0,30^3=27~kg
+# Vattnet i lådan: \(m=\rho Ah\), lös ut \(h\)
+Vattnet i lådan har massan 27 − 9,0 = 18 kg.
+$ h=\frac{18}{1000\cdot0,30^2}=0,20~m
+= 0,20 m, alltså 20 cm.
+
+## 6.501
+? Räkna först ut accelerationen. Kalla myntets volym V.
+# Resulterande kraft: \(F_\text{res}=F_g-F_L\)
+$ F_\text{res}=8960Vg-1000Vg=7960Vg
+# Newtons andra lag: \(a=\dfrac{F_\text{res}}{m}\)
+Massan är 8960V. Volymen förkortas bort.
+$ a=\frac{7960Vg}{8960V}=\frac{7960}{8960}\cdot9,82\approx8,72~m/s^2
+# Konstant acceleration från vila: \(s=\dfrac{at^2}{2}\), lös ut \(t\)
+$ t=\sqrt{\frac{2s}{a}}=\sqrt{\frac{2\cdot3,0}{8,72}}\approx0,83~s
+= 0,83 s.
+
+## 6.502
+? Hur stort arbete gör den resulterande kraften på bollen under vattnet? Vad blir det för energi sedan?
+# Arkimedes princip: \(F_L=\rho Vg\)
+Bollens volym är \(\dfrac{4\pi\cdot0,10^3}{3}\approx0,00419\) m³.
+$ F_L=1000\cdot0,00419\cdot9,82\approx41,1~N
+# Resulterande kraft: \(F_\text{res}=F_L-F_g\)
+$ F_\text{res}=41,1-1,0\cdot9,82\approx31,3~N
+# Arbetet blir rörelseenergi: \(E_k=F_\text{res}\cdot s\)
+$ E_k=31,3\cdot2,0=62,6~J
+# Rörelseenergin blir lägesenergi: \(E_p=mgh\), lös ut \(h\)
+$ h=\frac{62,6}{1,0\cdot9,82}\approx6,4~m
+= 6,4 m.
+
+## 6.503
+? Både oljan och vattnet ger lyftkraft. Kalla höjden i vattnet h. Hur stor är då höjden i oljan?
+# Flyter stilla: undanträngd vätska har samma massa som klossen
+Höjden i vattnet är h och höjden i oljan 0,040 − h. Arean A finns i alla termer och förkortas bort.
+$ 1000h+930(0,040-h)=960\cdot0,040
+# Lös ut \(h\)
+$ 70h+37,2=38,4
+$ h=\frac{38,4-37,2}{70}\approx0,0171~m
+= 0,0171 m, alltså 1,71 cm.
+
+## 6.504
+? Järnet har samma massa som vattnet som hela bollen tränger undan.
+# Svävar stilla: \(\rho_\text{järn}V_\text{järn}=\rho_\text{vatten}V\)
+$ \frac{V_\text{järn}}{V}=\frac{1000}{7870}\approx0,127
+# Hålrummets andel av volymen
+$ 1-0,127=0,873
+# Klotets volym: \(V=\dfrac{4\pi r^3}{3}\)
+Volymen är proportionell mot radien i kubik.
+$ r_i^3=0,873\cdot0,600^3
+$ r_i=0,600\cdot\sqrt[3]{0,873}\approx0,573~m
+= 0,573 m, alltså 57,3 cm.
+
+## 6.505
+? Luften ger också en lyftkraft, precis som en vätska.
+?a Luften bär en liten del av klossens tyngd. Visar vågen då för mycket eller för lite?
+?b Hur stor volym luft tränger ballongen undan?
+a)
+# Lyftkraften på klossen: \(F_L=\rho_\text{luft}\dfrac{m}{\rho_\text{Al}}g\)
+$ F_L=\frac{1,29}{2700}mg\approx0,000478mg
+# Kraftjämvikt: \(F_N+F_L=mg\)
+Vågen visar 4,0000 kg, så normalkraften är 4,0000g. Dela med g.
+$ 4,0000=m-0,000478m
+$ m=\frac{4,0000}{0,999522}\approx4,0019~kg
+b)
+# Klotets volym: \(V=\dfrac{4\pi r^3}{3}\)
+$ V=\frac{4\pi\cdot1,00^3}{3}\approx4,189~m^3
+# Arkimedes princip: \(F_L=\rho_\text{luft}Vg\)
+$ F_L=1,29\cdot4,189\cdot9,82\approx53,1~N
+
+## 6.506
+? Hur stor massa kan en kubikmeter gas bära utöver sig själv?
+?a Hur stor massa kan en kubikmeter helium bära utöver sig själv?
+?b Hur stor massa kan en kubikmeter vätgas bära utöver sig själv?
+?c Räkna först ut ballongens volym. Hur stor massa kan den bära?
+?d Räkna först ut volymen som behövs. Hur får du radien från volymen?
+a)
+# Svävar stilla: \((\rho_\text{luft}-\rho_\text{He})V=m_\text{hölje}+m_\text{last}\)
+$ (1,29-0,179)V=10+180
+$ V=\frac{190}{1,111}\approx171~m^3
+= 171 m³.
+b)
+# Svävar stilla: \((\rho_\text{luft}-\rho_\text{vätgas})V=m_\text{hölje}+m_\text{last}\)
+$ (1,29-0,090)V=10+180
+$ V=\frac{190}{1,20}\approx158~m^3
+= 158 m³.
+c)
+# Klotets volym: \(V=\dfrac{4\pi r^3}{3}\)
+$ V=\frac{4\pi\cdot7,15^3}{3}\approx1531~m^3
+# Svävar stilla: \((\rho_\text{luft}-\rho_\text{He})V=m_\text{hölje}+m_\text{last}\)
+$ (1,29-0,179)\cdot1531\approx1701~kg
+$ m_\text{last}=1701-930=771~kg
+= 771 kg.
+d)
+# Svävar stilla: \((\rho_\text{luft}-\rho_\text{He})V=m_\text{övrigt}+m_\text{last}\)
+Den sammanlagda massan är 7700 + 196 = 7896 kg.
+$ V=\frac{7896}{1,111}\approx7107~m^3
+# Klotets volym: \(V=\dfrac{4\pi r^3}{3}\), lös ut \(r\)
+$ r=\sqrt[3]{\frac{3\cdot7107}{4\pi}}\approx11,9~m
+= 11,9 m.
+
+## 6.507
+? Lyftkraften verkar uppåt och tyngdkraften nedåt. Vad ger skillnaden?
+?a Räkna ut lyftkraften och tyngdkraften.
+?b Kalla volymen V. Räkna ut den resulterande kraften och dela med massan.
+?c Skriv upp Newtons andra lag för kulan. Massan finns på två ställen.
+a)
+# Arkimedes princip: \(F_L=\rho_\text{luft}Vg\)
+$ F_L=1,29\cdot0,12\cdot9,82\approx1,520~N
+# Tyngdkraft: \(F_g=mg\)
+$ F_g=0,12\cdot9,82\approx1,178~N
+# Newtons andra lag: \(a=\dfrac{F_L-F_g}{m}\)
+$ a=\frac{1,520-1,178}{0,12}=2,85~m/s^2
+b)
+# Resulterande kraft: \(F_\text{res}=F_L-F_g\)
+Kalla den varma luftens volym V.
+$ F_\text{res}=1,29Vg-0,93Vg=0,36Vg
+# Newtons andra lag: \(a=\dfrac{F_\text{res}}{m}\)
+Massan är 0,93V. Volymen förkortas bort.
+$ a=\frac{0,36Vg}{0,93V}=\frac{0,36\cdot9,82}{0,93}\approx3,80~m/s^2
+c)
+# Klotets volym: \(V=\dfrac{4\pi r^3}{3}\)
+Radien är 0,500 mm = \(5,00\cdot10^{-4}\) m.
+$ V=\frac{4\pi\cdot(5,00\cdot10^{-4})^3}{3}\approx5,236\cdot10^{-10}~m^3
+# Arkimedes princip: \(F_L=\rho Vg\)
+$ F_L=1000\cdot5,236\cdot10^{-10}\cdot9,82\approx5,142\cdot10^{-6}~N
+# Newtons andra lag: \(F_L-mg=ma\), lös ut \(m\)
+$ m=\frac{F_L}{g+a}=\frac{5,142\cdot10^{-6}}{9,82+0,225}\approx5,12\cdot10^{-7}~kg
+
+## 6.508
+? Vad trängs undan, luft eller vatten? Är ballongens volym densamma?
+?a Vilken densitet har det som trängs undan?
+?b Ballongen har fortfarande volymen 2,0 liter. Vad tränger den undan nu?
+?c Hur stort är det totala trycket på 20 m djup? Då kan du räkna ut den nya volymen.
+a)
+# Arkimedes princip: \(F_L=\rho_\text{luft}Vg\)
+Volymen är 2,0 liter = 0,0020 m³.
+$ F_L=1,29\cdot0,0020\cdot9,82\approx0,0253~N
+b)
+# Arkimedes princip: \(F_L=\rho_\text{vatten}Vg\)
+Volymen är 2,0 liter = 0,0020 m³.
+$ F_L=1000\cdot0,0020\cdot9,82\approx19,6~N
+c)
+# Absoluttryck: \(p=p_0+\rho gh\)
+$ p=101 300+1000\cdot9,82\cdot20=297 700~Pa
+# Samma temperatur: \(p_1V_1=p_2V_2\)
+$ V_2=\frac{101,3\cdot0,0020}{297,7}\approx6,805\cdot10^{-4}~m^3
+# Arkimedes princip: \(F_L=\rho_\text{vatten}Vg\)
+$ F_L=1000\cdot6,805\cdot10^{-4}\cdot9,82\approx6,68~N
+
+## 6.509
+? Den undanträngda luften kan bära heliumet, ballongen och muttern.
+# Densitet: \(m=\rho V\)
+Volymen är 11,0 liter = 0,0110 m³.
+Undanträngd luft:
+$ m_\text{luft}=1,29\cdot0,0110=0,01419~kg
+Helium:
+$ m_\text{He}=0,179\cdot0,0110\approx0,00197~kg
+# Svävar stilla: \(m_\text{luft}=m_\text{He}+m_\text{ballong}+m_\text{mutter}\)
+Räkna i gram.
+$ m_\text{mutter}=14,19-1,97-4,0=8,22~g
+
+## 6.510
+? Vattnet bär en del av guldets tyngd. Vad måste ballongen bära?
+# Tackans massa: \(m=\rho V\)
+Volymen är 0,25 · 0,060 · 0,040 = \(6,00\cdot10^{-4}\) m³.
+$ m_\text{guld}=19 300\cdot6,00\cdot10^{-4}=11,58~kg
+# Undanträngt vatten: \(m=\rho V\)
+$ m_\text{vatten}=1000\cdot6,00\cdot10^{-4}=0,600~kg
+# Vad ballongen måste bära
+Vattnet bär 0,600 kg. Ballongen bär resten av tackan och höljet.
+$ 11,58-0,600+0,750=11,73~kg
+# Svävar stilla: \((\rho_\text{luft}-\rho_\text{He})V=m\)
+$ V=\frac{11,73}{1,29-0,179}\approx10,6~m^3
+
+## 6.511
+? Ballongerna får lika stor lyftkraft men har olika massa. Vilken får störst acceleration?
+# Arkimedes princip: \(F_L=\rho_\text{luft}Vg\)
+Volymen är 35 liter = 0,035 m³.
+$ F_L=1,29\cdot0,035\cdot9,82\approx0,4434~N
+# Massan av hölje och gas
+Helium:
+$ m_1=0,0030+0,179\cdot0,035=0,009265~kg
+Vätgas:
+$ m_2=0,0030+0,090\cdot0,035=0,006150~kg
+# Newtons andra lag: \(a=\dfrac{F_L-mg}{m}=\dfrac{F_L}{m}-g\)
+$ a_1=\frac{0,4434}{0,009265}-9,82\approx38,0~m/s^2
+$ a_2=\frac{0,4434}{0,006150}-9,82\approx62,3~m/s^2
+# Konstant acceleration från vila: \(s=\dfrac{at^2}{2}\)
+Efter 1,0 s:
+$ s_2-s_1=\frac{62,3\cdot1,0^2}{2}-\frac{38,0\cdot1,0^2}{2}\approx12,1~m
+
+## 6.512
+? Ballongerna får samma acceleration. Räkna först på båda tillsammans.
+?a Räkna ballongerna som ett enda föremål. Då påverkar snörkraften inte resultatet.
+?b Vilka krafter verkar på den övre ballongen? Snöret drar den nedåt.
+a)
+# Lyftkraften på en ballong: \(F_L=\rho_\text{luft}Vg\)
+Volymen är \(\dfrac{4\pi\cdot0,500^3}{3}\approx0,5236\) m³.
+$ F_L=1,29\cdot0,5236\cdot9,82\approx6,633~N
+# Massan av hölje och gas
+Vätgas:
+$ m_1=0,400+0,090\cdot0,5236\approx0,4471~kg
+Helium:
+$ m_2=0,400+0,179\cdot0,5236\approx0,4937~kg
+# Newtons andra lag för båda: \(2F_L-(m_1+m_2)g=(m_1+m_2)a\)
+Den sammanlagda massan är 0,4471 + 0,4937 = 0,9408 kg.
+$ a=\frac{2\cdot6,633}{0,9408}-9,82\approx4,28~m/s^2
+b)
+# Lyftkraft och massa för den övre ballongen
+Volymen är \(\dfrac{4\pi\cdot0,500^3}{3}\approx0,5236\) m³.
+$ F_L=1,29\cdot0,5236\cdot9,82\approx6,633~N
+$ m=0,400+0,090\cdot0,5236\approx0,4471~kg
+# Newtons andra lag: \(F_L-mg-F_s=ma\), lös ut \(F_s\)
+Accelerationen är 4,28 m/s² uppåt.
+$ F_s=F_L-m(g+a)=6,633-0,4471\cdot(9,82+4,28)\approx0,33~N
+= 0,33 N.

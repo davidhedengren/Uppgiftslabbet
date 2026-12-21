@@ -1,0 +1,857 @@
+## 8.21
+? Har laddningarna samma tecken eller olika tecken?
+?a Har laddningarna samma tecken eller olika tecken?
+?b Vilken lag ger kraften mellan två laddningar? Skriv laddningarna i C och avståndet i m.
+?c Avståndet står i kvadrat i nämnaren. Hur ändras nämnaren när avståndet fördubblas?
+d a b c
+a)
+# Laddningar med samma tecken stöter bort varandra
+Båda laddningarna är positiva.
+b)
+# Coulombs lag: \(F=k\dfrac{|q_1q_2|}{r^2}\)
+Laddningarna är \(4,0\cdot10^{-9}\) C och \(6,0\cdot10^{-9}\) C. Avståndet är 3,0 cm = 0,030 m.
+$ F=8,99\cdot10^{9}\cdot\frac{4,0\cdot10^{-9}\cdot6,0\cdot10^{-9}}{0,030^2}\approx2,4\cdot10^{-4}~N
+\(2,4\cdot10^{-4}\) N = 0,24 mN.
+= 0,24 mN.
+c)
+# Dubbelt avstånd ger \(2^2=4\) gånger så stor nämnare
+Vid avståndet 3,0 cm är kraften 0,24 mN. Nu blir den en fjärdedel så stor.
+$ F=\frac{0,24}{4}=0,060~mN
+= 0,060 mN.
+d)
+# Kraften är omvänt proportionell mot \(r^2\)
+Kraften minskar när avståndet ökar. Dubbelt avstånd ger en fjärdedel så stor kraft, och tre gånger så stort avstånd ger en niondel.
+
+## 8.22
+a)
+# Coulombs lag: \(F_e=k\dfrac{e^2}{r^2}\)
+Båda protonerna har laddningen \(1,602\cdot10^{-19}\) C. Avståndet är 1,0 cm = 0,010 m.
+$ F_e=8,99\cdot10^{9}\cdot\frac{(1,602\cdot10^{-19})^2}{0,010^2}\approx2,31\cdot10^{-24}~N
+= 2,31 · 10⁻²⁴ N.
+b)
+# Gravitationslagen: \(F_g=G\dfrac{m^2}{r^2}\)
+En proton har massan \(1,673\cdot10^{-27}\) kg.
+$ F_g=6,674\cdot10^{-11}\cdot\frac{(1,673\cdot10^{-27})^2}{0,010^2}\approx1,87\cdot10^{-60}~N
+= 1,87 · 10⁻⁶⁰ N.
+c)
+# Jämför krafterna: \(\dfrac{F_e}{F_g}\)
+Den elektriska kraften är \(2,31\cdot10^{-24}\) N och gravitationskraften \(1,87\cdot10^{-60}\) N.
+$ \frac{F_e}{F_g}=\frac{2,31\cdot10^{-24}}{1,87\cdot10^{-60}}\approx1,24\cdot10^{36}
+= 1,24 · 10³⁶ gånger så stor.
+
+## 8.23
+? Har laddningarna samma tecken eller olika tecken?
+?a Har laddningarna samma tecken eller olika tecken?
+?b Vilken lag ger kraften mellan två laddningar? Skriv laddningarna i C och avståndet i m.
+?d Vad händer med laddningarnas produkt när båda fördubblas?
+a)
+# Laddningar med olika tecken dras mot varandra
+Den ena laddningen är positiv och den andra negativ.
+b)
+# Coulombs lag: \(F=k\dfrac{|q_1q_2|}{r^2}\)
+Båda laddningarna har storleken \(5,0\cdot10^{-9}\) C. Avståndet är 4,0 cm = 0,040 m.
+$ F=8,99\cdot10^{9}\cdot\frac{(5,0\cdot10^{-9})^2}{0,040^2}\approx1,4\cdot10^{-4}~N
+= 1,4 · 10⁻⁴ N.
+c)
+# Newtons tredje lag: krafterna är lika stora och motsatt riktade
+Kulorna påverkar varandra. Kraften på den högra kulan är därför lika stor som kraften på den vänstra.
+= 1,4 · 10⁻⁴ N. Krafterna är lika stora enligt Newtons tredje lag.
+d)
+# Kraften är proportionell mot produkten \(q_1q_2\)
+När båda laddningarna fördubblas blir produkten 2 · 2 = 4 gånger så stor.
+
+## 8.24
+a)
+# Laddningar med samma tecken stöter bort varandra
+Båda laddningarna är positiva.
+b)
+# Coulombs lag: \(F=k\dfrac{|q_1q_2|}{r^2}\)
+Laddningarna är \(7,0\cdot10^{-9}\) C och \(5,0\cdot10^{-9}\) C. Avståndet är 6,0 cm = 0,060 m.
+$ F=8,99\cdot10^{9}\cdot\frac{7,0\cdot10^{-9}\cdot5,0\cdot10^{-9}}{0,060^2}\approx8,74\cdot10^{-5}~N
+= 8,74 · 10⁻⁵ N.
+
+## 8.32
+? Vad gäller för de två fälten i punkten där det sammanlagda fältet är noll?
+?a Kalla avståndet till den vänstra laddningen x. Hur långt är det då till den högra? Sätt fältstyrkorna lika.
+?b Vilken kraft får en testladdning där fältet är noll?
+a)
+# Fälten är lika starka i nollpunkten: \(k\dfrac{Q_1}{x^2}=k\dfrac{Q_2}{(10-x)^2}\)
+Mellan två positiva laddningar pekar fälten åt motsatta håll. Avståndet till den vänstra laddningen är \(x\) cm och till den högra \(10-x\) cm. Konstanten \(k\) kan förkortas bort.
+$ \frac{9}{x^2}=\frac{4}{(10-x)^2}
+# Dra roten ur båda led
+Avstånden är positiva, så bara den positiva roten gäller.
+$ \frac{3}{x}=\frac{2}{10-x}
+$ 3(10-x)=2x
+$ 30=5x
+$ x=6~cm
+= 6 cm.
+b)
+# Kraften på testladdningen: \(F=qE\)
+Där fältet är noll blir kraften noll, vilken laddning testladdningen än har.
+
+## 8.33
+? Vilka två laddningar ger kraften från den vänstra kulan? Vilket avstånd är det mellan dem?
+?a Vilka två laddningar ger kraften från den vänstra kulan? Vilket avstånd är det mellan dem?
+?b Vilka två laddningar ger kraften från den nedre kulan? Vilket avstånd är det mellan dem?
+a)
+# Coulombs lag: \(F_x=k\dfrac{|q_1q_2|}{r^2}\)
+Laddningarna är 5,0 nC och 3,0 nC. Avståndet är 4,0 cm = 0,040 m.
+$ F_x=8,99\cdot10^{9}\cdot\frac{5,0\cdot10^{-9}\cdot3,0\cdot10^{-9}}{0,040^2}\approx8,43\cdot10^{-5}~N
+= 8,43 · 10⁻⁵ N.
+b)
+# Coulombs lag: \(F_y=k\dfrac{|q_1q_2|}{r^2}\)
+Laddningarna är 5,0 nC och 3,0 nC. Avståndet är 3,0 cm = 0,030 m.
+$ F_y=8,99\cdot10^{9}\cdot\frac{5,0\cdot10^{-9}\cdot3,0\cdot10^{-9}}{0,030^2}\approx1,50\cdot10^{-4}~N
+= 1,50 · 10⁻⁴ N.
+c)
+# Vinkelräta krafter: \(F=\sqrt{F_x^2+F_y^2}\)
+Kraften från den vänstra kulan är 84,3 µN åt höger. Kraften från den nedre är 150 µN uppåt.
+$ F=\sqrt{84,3^2+150^2}\approx172~μN
+# Vinkeln över riktningen åt höger: \(\tan\alpha=\dfrac{F_y}{F_x}\)
+$ \tan\alpha=\frac{150}{84,3}\approx1,78
+$ \alpha\approx61^\circ
+= 172 µN, 61° över riktningen åt höger.
+
+## 8.34
+? Vad gäller för de två fälten i punkten där det sammanlagda fältet är noll?
+?a Kalla avståndet till den vänstra laddningen x. Hur långt är det då till den högra? Sätt fältstyrkorna lika.
+a)
+# Fälten är lika starka i nollpunkten: \(k\dfrac{Q_1}{x^2}=k\dfrac{Q_2}{(12-x)^2}\)
+Mellan två positiva laddningar pekar fälten åt motsatta håll. Avståndet till den vänstra laddningen är \(x\) cm och till den högra \(12-x\) cm. Konstanten \(k\) kan förkortas bort.
+$ \frac{8}{x^2}=\frac{2}{(12-x)^2}
+Dela båda led med 2:
+$ \frac{4}{x^2}=\frac{1}{(12-x)^2}
+# Dra roten ur båda led
+Avstånden är positiva, så bara den positiva roten gäller.
+$ \frac{2}{x}=\frac{1}{12-x}
+$ 2(12-x)=x
+$ 24=3x
+$ x=8~cm
+= 8 cm.
+b)
+# Punktladdningens fält: \(E=k\dfrac{|Q|}{r^2}\)
+Den mindre laddningen ger ett svagare fält på samma avstånd. Ett kortare avstånd gör fältet starkare. Därför ligger nollpunkten närmare den mindre laddningen.
+
+## 8.302
+? Skriv laddningarna i C. Vilken lag ger kraften mellan två laddningar?
+# Coulombs lag: \(F=k\dfrac{|q_1q_2|}{r^2}\)
+Båda laddningarna har storleken \(1,4\cdot10^{-6}\) C.
+$ F=8,99\cdot10^{9}\cdot\frac{(1,4\cdot10^{-6})^2}{0,75^2}\approx0,0313~N
+0,0313 N = 31,3 mN.
+= 31,3 mN.
+
+## 8.57
+? Har laddningarna samma tecken eller olika tecken?
+?a Har laddningarna samma tecken eller olika tecken?
+?b Vilken lag ger kraften mellan två laddningar? Skriv laddningarna i C och avståndet i m.
+a)
+# Laddningar med samma tecken stöter bort varandra
+Båda laddningarna är positiva.
+b)
+# Coulombs lag: \(F=k\dfrac{|q_1q_2|}{r^2}\)
+Laddningarna är \(4,0\cdot10^{-9}\) C och \(6,0\cdot10^{-9}\) C. Avståndet är 5,0 cm = 0,050 m.
+$ F=8,99\cdot10^{9}\cdot\frac{4,0\cdot10^{-9}\cdot6,0\cdot10^{-9}}{0,050^2}\approx8,6\cdot10^{-5}~N
+= 8,6 · 10⁻⁵ N.
+
+## 8.303
+? Var står avståndet i Coulombs lag?
+# Coulombs lag: \(F=k\dfrac{|q_1q_2|}{r^2}\)
+Avståndet står i kvadrat i nämnaren. Dubbelt avstånd ger \(2^2=4\) gånger så stor nämnare. Kraften blir därför en fjärdedel så stor.
+
+## 8.58
+? Laddningarna är lika stora. Hur kan produkten av dem skrivas?
+d c d
+a)
+# Coulombs lag: \(F=k\dfrac{|q_1q_2|}{r^2}\)
+Båda laddningarna är \(q\), så produkten blir \(q^2\).
+= \(F=k\dfrac{q^2}{r^2}\).
+b)
+# Coulombs lag: \(F=k\dfrac{q^2}{r^2}\), lös ut \(q^2\)
+Kraften är 0,50 mN = \(0,50\cdot10^{-3}\) N och avståndet 6,0 cm = 0,060 m.
+$ q^2=\frac{Fr^2}{k}=\frac{0,50\cdot10^{-3}\cdot0,060^2}{8,99\cdot10^{9}}\approx2,0\cdot10^{-16}~C^2
+= \(q^2=\dfrac{Fr^2}{k}\approx2,0\cdot10^{-16}\) C².
+c)
+# Dra roten ur \(q^2\)
+Laddningen är positiv, så bara den positiva roten gäller.
+$ q=\sqrt{2,0\cdot10^{-16}}\approx1,4\cdot10^{-8}~C
+\(1,4\cdot10^{-8}\) C = 14 nC.
+= 14 nC.
+d)
+# Laddning och antal elementarladdningar: \(q=ne\), lös ut \(n\)
+Laddningen är 14 nC = \(14\cdot10^{-9}\) C.
+$ n=\frac{14\cdot10^{-9}}{1,602\cdot10^{-19}}\approx8,7\cdot10^{10}
+= 8,7 · 10¹⁰ elementarladdningar.
+=d 8,7 · 10¹⁰ elektroner.
+
+## 8.304
+? Skriv laddningarna i C. Vilken lag ger kraften mellan två laddningar?
+# Coulombs lag: \(F=k\dfrac{|q_1q_2|}{r^2}\)
+Laddningarna är \(2,0\cdot10^{-6}\) C och \(3,0\cdot10^{-6}\) C.
+$ F=8,99\cdot10^{9}\cdot\frac{2,0\cdot10^{-6}\cdot3,0\cdot10^{-6}}{0,50^2}\approx0,216~N
+= 0,216 N.
+
+## 8.305
+? Skriv laddningarnas storlek i C. Vilken lag ger kraften mellan två laddningar?
+# Coulombs lag: \(F=k\dfrac{|q_1q_2|}{r^2}\)
+Laddningarnas storlek är \(3,0\cdot10^{-6}\) C och \(2,0\cdot10^{-6}\) C.
+$ F=8,99\cdot10^{9}\cdot\frac{3,0\cdot10^{-6}\cdot2,0\cdot10^{-6}}{0,25^2}\approx0,863~N
+Laddningarna har olika tecken, så de dras mot varandra.
+= 0,863 N.
+
+## 8.68
+? Åt vilket håll verkar kraften från A på B? Och kraften från C på B?
+?a Åt vilket håll verkar kraften från A på B? Och kraften från C på B?
+?b Räkna ut kraften från A och kraften från C var för sig med Coulombs lag.
+a)
+# Lika laddningar stöter bort varandra, olika dras mot varandra
+A och B är positiva, så A stöter bort B åt höger. C är negativ och drar B åt höger. Båda krafterna verkar åt höger.
+b)
+# Coulombs lag: \(F_1=k\dfrac{|q_1q_2|}{r^2}\)
+Alla laddningar har storleken \(6,0\cdot10^{-9}\) C, och båda avstånden är 0,050 m. A och C påverkar därför B med lika stora krafter.
+$ F_1=8,99\cdot10^{9}\cdot\frac{(6,0\cdot10^{-9})^2}{0,050^2}\approx1,29\cdot10^{-4}~N
+# Krafterna verkar åt samma håll: \(F=2F_1\)
+$ F=2\cdot1,29\cdot10^{-4}\approx2,6\cdot10^{-4}~N
+\(2,6\cdot10^{-4}\) N = 260 µN.
+= 260 µN.
+
+## 8.306
+? Vilken storhet ska lösas ut ur Coulombs lag?
+# Coulombs lag: \(F=k\dfrac{|q_1q_2|}{r^2}\), lös ut \(r\)
+Laddningarnas storlek är \(3,0\cdot10^{-6}\) C och \(2,0\cdot10^{-6}\) C.
+$ r=\sqrt{\frac{k|q_1q_2|}{F}}
+$ r=\sqrt{\frac{8,99\cdot10^{9}\cdot3,0\cdot10^{-6}\cdot2,0\cdot10^{-6}}{0,713}}\approx0,275~m
+0,275 m = 27,5 cm.
+= 27,5 cm.
+
+## 8.70
+# Coulombs lag: \(F=k\dfrac{|q_1q_2|}{r^2}\), lös ut \(r\)
+Laddningarnas storlek är \(3,0\cdot10^{-9}\) C och \(4,0\cdot10^{-9}\) C. Kraften är 4,5 mN = \(4,5\cdot10^{-3}\) N.
+$ r=\sqrt{\frac{k|q_1q_2|}{F}}
+$ r=\sqrt{\frac{8,99\cdot10^{9}\cdot3,0\cdot10^{-9}\cdot4,0\cdot10^{-9}}{4,5\cdot10^{-3}}}\approx0,0049~m
+0,0049 m = 4,9 mm.
+= 4,9 mm.
+
+## 8.307
+? Kulorna påverkar varandra. Vad säger Newtons tredje lag om de två krafterna?
+# Newtons tredje lag: \(F_1=F_2\)
+Kulorna påverkar varandra med lika stora krafter åt motsatta håll. Det gäller även när laddningarna är olika stora.
+= 0,599 N.
+
+## 8.71
+? Vilket tecken har mittkulan, och vilket tecken har grannarna?
+?a Vilket tecken har mittkulan, och vilket tecken har grannarna?
+a)
+# Laddningar med olika tecken dras mot varandra
+Mittkulan är negativ och grannarna är positiva. Varje granne drar mittkulan mot sig.
+b)
+# Lika stora krafter åt motsatta håll: \(F=F_1-F_2=0\)
+Grannarna har lika stor laddning och ligger lika långt från mittkulan. Krafterna är därför lika stora och tar ut varandra.
+= 0 N.
+
+## 8.308
+? Hur många gånger så stort blir avståndet? Hur påverkar det nämnaren i Coulombs lag?
+# Kraften är omvänt proportionell mot \(r^2\)
+Avståndet blir dubbelt så stort, från 0,325 m till 0,650 m. Nämnaren blir då \(2^2=4\) gånger så stor.
+$ F=\frac{0,51}{4}\approx0,13~N
+= 0,13 N.
+
+## 8.72
+? Vilken lag ger kraften mellan två laddningar? Skriv laddningarna i C och avståndet i m.
+?a Vilken lag ger kraften mellan två laddningar? Skriv laddningarna i C och avståndet i m.
+?b Avståndet står i kvadrat i nämnaren. Hur ändras nämnaren när avståndet fördubblas?
+?c Hur ändras produkten av laddningarna när båda fördubblas?
+a)
+# Coulombs lag: \(F=k\dfrac{|q_1q_2|}{r^2}\)
+Laddningarna är \(6,0\cdot10^{-9}\) C och \(9,0\cdot10^{-9}\) C. Avståndet är 3,0 cm = 0,030 m.
+$ F=8,99\cdot10^{9}\cdot\frac{6,0\cdot10^{-9}\cdot9,0\cdot10^{-9}}{0,030^2}\approx5,4\cdot10^{-4}~N
+= 5,4 · 10⁻⁴ N.
+b)
+# Dubbelt avstånd ger \(2^2=4\) gånger så stor nämnare
+Kraften är \(5,4\cdot10^{-4}\) N från början. Nu blir den en fjärdedel så stor.
+$ F=\frac{5,4\cdot10^{-4}}{4}=1,35\cdot10^{-4}~N
+= 1,35 · 10⁻⁴ N.
+c)
+# Kraften är proportionell mot produkten \(q_1q_2\)
+När båda laddningarna fördubblas blir produkten 2 · 2 = 4 gånger så stor. Kraften är \(5,4\cdot10^{-4}\) N från början.
+$ F=4\cdot5,4\cdot10^{-4}=2,16\cdot10^{-3}~N
+= 2,16 · 10⁻³ N.
+
+## 8.309
+? Hur många gånger så stor blir varje laddning?
+# Kraften är proportionell mot produkten \(|q_1q_2|\)
+Den positiva laddningen blir dubbelt så stor. Den negativa får hälften så stor storlek.
+$ 2\cdot\frac{1}{2}=1
+Produkten är oförändrad, och avståndet är samma. Då är även kraften oförändrad.
+
+## 8.74
+? Har laddningarna samma tecken eller olika tecken?
+?a Har laddningarna samma tecken eller olika tecken?
+?b Vilken lag ger kraften mellan två laddningar? Skriv laddningarna i C och avståndet i m.
+a)
+# Laddningar med samma tecken stöter bort varandra
+Båda laddningarna är positiva.
+b)
+# Coulombs lag: \(F=k\dfrac{|q_1q_2|}{r^2}\)
+Laddningarna är \(5,0\cdot10^{-9}\) C och \(8,0\cdot10^{-9}\) C. Avståndet är 4,0 cm = 0,040 m.
+$ F=8,99\cdot10^{9}\cdot\frac{5,0\cdot10^{-9}\cdot8,0\cdot10^{-9}}{0,040^2}\approx2,25\cdot10^{-4}~N
+= 2,25 · 10⁻⁴ N.
+
+## 8.310
+? Skriv laddningarnas storlek i C. Vilken lag ger kraften mellan två laddningar?
+# Coulombs lag: \(F=k\dfrac{|q_1q_2|}{r^2}\)
+Laddningarnas storlek är \(4,0\cdot10^{-6}\) C och \(1,5\cdot10^{-6}\) C.
+$ F=8,99\cdot10^{9}\cdot\frac{4,0\cdot10^{-6}\cdot1,5\cdot10^{-6}}{0,32^2}\approx0,527~N
+Laddningarna har olika tecken, så de dras mot varandra.
+= 0,527 N.
+
+## 8.119
+? Den sammanlagda laddningen ändras inte vid kontakten. Hur fördelas den på två likadana kulor?
+?a Den sammanlagda laddningen ändras inte vid kontakten. Hur fördelas den på två likadana kulor?
+?b Hur stor laddning har varje kula efter kontakten? Använd Coulombs lag.
+a)
+# Lika metallkulor delar lika: \(Q=\dfrac{Q_1+Q_2}{2}\)
+$ Q=\frac{12+(-8,0)}{2}=2,0~nC
+b)
+# Coulombs lag: \(F=k\dfrac{|q_1q_2|}{r^2}\)
+Båda kulorna har laddningen \(2,0\cdot10^{-9}\) C. Avståndet är 4,0 cm = 0,040 m.
+$ F=8,99\cdot10^{9}\cdot\frac{(2,0\cdot10^{-9})^2}{0,040^2}\approx2,25\cdot10^{-5}~N
+= 2,25 · 10⁻⁵ N.
+
+## 8.311
+? Vilken storhet ska lösas ut ur Coulombs lag?
+# Coulombs lag: \(F=k\dfrac{q^2}{r^2}\), lös ut \(r\)
+Båda laddningarna är \(2,0\cdot10^{-6}\) C.
+$ r=\sqrt{\frac{kq^2}{F}}
+$ r=\sqrt{\frac{8,99\cdot10^{9}\cdot(2,0\cdot10^{-6})^2}{0,90}}\approx0,20~m
+= 0,20 m.
+
+## 8.312
+? Åt vilket håll verkar varje kraft på mittladdningen?
+# Krafternas riktning
+Den vänstra laddningen stöter bort mittladdningen åt höger. Den högra är negativ och drar den åt höger.
+# Coulombs lag: \(F=k\dfrac{|q_1q_2|}{r^2}\)
+$ F_1=8,99\cdot10^{9}\cdot\frac{2,0\cdot10^{-6}\cdot1,0\cdot10^{-6}}{0,20^2}\approx0,450~N
+$ F_2=8,99\cdot10^{9}\cdot\frac{3,0\cdot10^{-6}\cdot1,0\cdot10^{-6}}{0,30^2}\approx0,300~N
+# Krafterna verkar åt samma håll: \(F=F_1+F_2\)
+$ F=0,450+0,300=0,75~N
+= 0,75 N åt höger.
+
+## 8.121
+?a Vilket tecken har mittkulan, och vilket tecken har var och en av grannarna?
+?b Räkna ut kraften från varje granne för sig med Coulombs lag.
+?c Åt vilket håll verkar krafterna? Hur räknar du då ut resultanten?
+? Vilket tecken har mittkulan, och vilket tecken har var och en av grannarna?
+a)
+# Lika laddningar stöter bort varandra, olika dras mot varandra
+Vänsterkulan är positiv och stöter bort mittkulan åt höger. Högerkulan är negativ och drar mittkulan åt höger.
+b)
+# Coulombs lag: \(F=k\dfrac{|q_1q_2|}{r^2}\)
+Från vänsterkulan, på avståndet 0,030 m:
+$ F_1=8,99\cdot10^{9}\cdot\frac{5,0\cdot10^{-9}\cdot2,0\cdot10^{-9}}{0,030^2}\approx9,99\cdot10^{-5}~N
+Från högerkulan, på avståndet 0,050 m:
+$ F_2=8,99\cdot10^{9}\cdot\frac{4,0\cdot10^{-9}\cdot2,0\cdot10^{-9}}{0,050^2}\approx2,88\cdot10^{-5}~N
+c)
+# Krafterna verkar åt samma håll: \(F=F_1+F_2\)
+Krafterna är 99,9 µN och 28,8 µN, båda åt höger.
+$ F=99,9+28,8\approx129~μN
+= 129 µN åt höger.
+
+## 8.313
+? Hur stora är de två krafterna, och åt vilka håll verkar de?
+# Lika stora krafter åt motsatta håll: \(F=F_1-F_2=0\)
+Båda grannarna stöter bort laddningen i mitten. De har lika stor laddning och ligger lika långt bort, så krafterna är lika stora. De tar ut varandra.
+= 0 N.
+
+## 8.159
+? Vilken lag ger kraften mellan två laddningar? Skriv laddningarna i C och avståndet i m.
+?a Vilken lag ger kraften mellan två laddningar? Skriv laddningarna i C och avståndet i m.
+?b Har laddningarna samma tecken eller olika tecken?
+?c Avståndet står i kvadrat i nämnaren. Hur ändras nämnaren när avståndet fördubblas?
+a)
+# Coulombs lag: \(F=k\dfrac{|q_1q_2|}{r^2}\)
+Laddningarna är \(6,0\cdot10^{-9}\) C och \(5,0\cdot10^{-9}\) C. Avståndet är 8,0 cm = 0,080 m.
+$ F=8,99\cdot10^{9}\cdot\frac{6,0\cdot10^{-9}\cdot5,0\cdot10^{-9}}{0,080^2}\approx4,21\cdot10^{-5}~N
+= 4,21 · 10⁻⁵ N.
+b)
+# Laddningar med samma tecken stöter bort varandra
+Båda laddningarna är positiva.
+c)
+# Dubbelt avstånd ger \(2^2=4\) gånger så stor nämnare
+Kraften är \(4,21\cdot10^{-5}\) N från början. Nu blir den en fjärdedel så stor.
+$ F=\frac{4,21\cdot10^{-5}}{4}\approx1,05\cdot10^{-5}~N
+= 1,05 · 10⁻⁵ N.
+
+## 8.314
+? Vad gäller för de två fälten i punkten där det sammanlagda fältet är noll? Kalla det sökta avståndet x.
+# Fälten är lika starka i nollpunkten: \(k\dfrac{Q_1}{x^2}=k\dfrac{Q_2}{(0,75-x)^2}\)
+Mellan två positiva laddningar pekar fälten åt motsatta håll. Avståndet till den vänstra laddningen är \(x\) m och till den högra \(0,75-x\) m. Konstanten \(k\) kan förkortas bort.
+$ \frac{4}{x^2}=\frac{1}{(0,75-x)^2}
+# Dra roten ur båda led
+Avstånden är positiva, så bara den positiva roten gäller.
+$ \frac{2}{x}=\frac{1}{0,75-x}
+$ 2(0,75-x)=x
+$ 1,5=3x
+$ x=0,50~m
+= 0,50 m.
+
+## 8.160
+? Vilka två laddningar ger kraften från den vänstra kulan? Vilket avstånd är det mellan dem?
+?a Vilka två laddningar ger kraften från den vänstra kulan? Vilket avstånd är det mellan dem?
+?b Vilka två laddningar ger kraften från den övre kulan? Vilket avstånd är det mellan dem?
+a)
+# Coulombs lag: \(F_x=k\dfrac{|q_1q_2|}{r^2}\)
+Laddningarna är 4,0 nC och 5,0 nC. Avståndet är 3,0 cm = 0,030 m.
+$ F_x=8,99\cdot10^{9}\cdot\frac{4,0\cdot10^{-9}\cdot5,0\cdot10^{-9}}{0,030^2}\approx2,00\cdot10^{-4}~N
+= 2,00 · 10⁻⁴ N.
+b)
+# Coulombs lag: \(F_y=k\dfrac{|q_1q_2|}{r^2}\)
+Laddningarnas storlek är 6,0 nC och 5,0 nC. Avståndet är 4,0 cm = 0,040 m.
+$ F_y=8,99\cdot10^{9}\cdot\frac{6,0\cdot10^{-9}\cdot5,0\cdot10^{-9}}{0,040^2}\approx1,69\cdot10^{-4}~N
+= 1,69 · 10⁻⁴ N.
+c)
+# Vinkelräta krafter: \(F=\sqrt{F_x^2+F_y^2}\)
+Kraften från den vänstra kulan är 200 µN åt höger. Kraften från den övre är 169 µN uppåt.
+$ F=\sqrt{200^2+169^2}\approx262~μN
+# Vinkeln över riktningen åt höger: \(\tan\alpha=\dfrac{F_y}{F_x}\)
+$ \tan\alpha=\frac{169}{200}=0,845
+$ \alpha\approx40^\circ
+= 262 µN, 40° över riktningen åt höger.
+
+## 8.315
+# Lika metallkulor delar lika: \(Q=\dfrac{Q_1+Q_2}{2}\)
+$ Q=\frac{6,0+0}{2}=3,0~μC
+
+## 8.161
+?b Den sammanlagda laddningen ändras inte vid kontakten. Hur fördelas den på två likadana kulor?
+a)
+# Coulombs lag: \(F=k\dfrac{|q_1q_2|}{r^2}\)
+Laddningarna är \(8,0\cdot10^{-6}\) C och \(2,0\cdot10^{-6}\) C. Avståndet är 5,0 cm = 0,050 m.
+$ F=8,99\cdot10^{9}\cdot\frac{8,0\cdot10^{-6}\cdot2,0\cdot10^{-6}}{0,050^2}\approx57,5~N
+b)
+# Lika metallkulor delar lika: \(Q=\dfrac{Q_1+Q_2}{2}\)
+$ Q=\frac{8,0+2,0}{2}=5,0~μC
+c)
+# Coulombs lag: \(F=k\dfrac{|q_1q_2|}{r^2}\)
+Båda kulorna har laddningen 5,0 µC = \(5,0\cdot10^{-6}\) C.
+$ F=8,99\cdot10^{9}\cdot\frac{(5,0\cdot10^{-6})^2}{0,050^2}\approx89,9~N
+# Jämför produkterna \(q_1q_2\)
+Före kontakten är produkten 8,0 · 2,0 = 16. Efter kontakten är den 5,0 · 5,0 = 25. Kraften ökar därför.
+=d 89,9 N.
+
+## 8.316
+? Åt vilket håll verkar varje kraft på testladdningen?
+# Krafternas riktning
+Den vänstra laddningen stöter bort testladdningen åt höger. Den högra stöter bort den åt vänster.
+# Coulombs lag: \(F=k\dfrac{|q_1q_2|}{r^2}\)
+Testladdningen är 0,32 m från varje laddning.
+$ F_1=8,99\cdot10^{9}\cdot\frac{4,0\cdot10^{-6}\cdot1,0\cdot10^{-9}}{0,32^2}\approx3,5\cdot10^{-4}~N
+$ F_2=8,99\cdot10^{9}\cdot\frac{8,0\cdot10^{-6}\cdot1,0\cdot10^{-9}}{0,32^2}\approx7,0\cdot10^{-4}~N
+# Krafterna verkar åt motsatta håll: \(F=F_1-F_2\)
+Riktningen åt höger är positiv.
+$ F=3,5\cdot10^{-4}-7,0\cdot10^{-4}=-3,5\cdot10^{-4}~N
+= −3,5 · 10⁻⁴ N, alltså 3,5 · 10⁻⁴ N åt vänster.
+
+## 8.317
+? Fälten från de två laddningarna är lika starka i P. Skriv det som en ekvation.
+# Fälten är lika starka i P: \(k\dfrac{Q_1}{r_1^2}=k\dfrac{Q}{r_2^2}\)
+Konstanten \(k\) kan förkortas bort. Räkna med laddningarna i µC.
+$ \frac{4,0}{0,40^2}=\frac{Q}{0,20^2}
+# Lös ut \(Q\)
+$ Q=4,0\cdot\frac{0,20^2}{0,40^2}=1,0~μC
+= +1,0 µC.
+
+## 8.318
+# Lika metallkulor delar lika: \(Q=\dfrac{Q_1+Q_2}{2}\)
+$ Q=\frac{8,0+(-2,0)}{2}=3,0~μC
+# Coulombs lag: \(F=k\dfrac{|q_1q_2|}{r^2}\)
+Båda kulorna har laddningen \(3,0\cdot10^{-6}\) C.
+$ F=8,99\cdot10^{9}\cdot\frac{(3,0\cdot10^{-6})^2}{0,30^2}=0,899~N
+Båda laddningarna är positiva, så kulorna stöter bort varandra.
+= 0,899 N.
+
+## 8.319
+? De positiva laddningarna är lika stora. Vilken av dem ligger närmast?
+# Laddningar med olika tecken dras mot varandra
+Den negativa laddningen dras åt vänster av den vänstra kulan och åt höger av den högra.
+# Kraften är omvänt proportionell mot \(r^2\)
+Den högra kulan ligger hälften så långt bort. Kraften från den är därför fyra gånger så stor.
+
+## 8.320
+? Vad gäller för de två fälten i punkten där det sammanlagda fältet är noll? Kalla det sökta avståndet x.
+# Fälten är lika starka i nollpunkten: \(k\dfrac{Q_1}{x^2}=k\dfrac{Q_2}{(0,65-x)^2}\)
+Mellan två positiva laddningar pekar fälten åt motsatta håll. Avståndet till den vänstra laddningen är \(x\) m och till den högra \(0,65-x\) m. Konstanten \(k\) kan förkortas bort.
+$ \frac{9}{x^2}=\frac{4}{(0,65-x)^2}
+# Dra roten ur båda led
+Avstånden är positiva, så bara den positiva roten gäller.
+$ \frac{3}{x}=\frac{2}{0,65-x}
+$ 3(0,65-x)=2x
+$ 1,95=5x
+$ x=0,39~m
+= 0,39 m.
+
+## 8.387
+# Lika metallkulor delar lika: \(Q=\dfrac{Q_1+Q_2}{2}\)
+A och B rör vid varandra:
+$ \frac{12+0}{2}=6~nC
+B och C rör vid varandra:
+$ \frac{6+0}{2}=3~nC
+# Kontroll: den totala laddningen bevaras
+Till sist har A 6 nC, B 3 nC och C 3 nC. Summan är 12 nC, precis som från början.
+= +3 nC.
+
+## 8.388
+? Vad händer med laddningarna i papperet när den negativa kammen kommer nära?
+# Polarisering
+Den negativa kammen förskjuter laddningarna i papperet lite. Positiv laddning hamnar närmast kammen och negativ laddning längre bort.
+# Kraften är störst på nära håll
+Den närmaste, positiva laddningen dras starkare mot kammen än den bortre, negativa stöts bort. Papperet dras därför mot kammen, trots att det är oladdat som helhet.
+
+## 8.389
+? Elektronerna kan röra sig fritt i metallen och stöter bort varandra. Var hamnar de då?
+# Laddningar med samma tecken stöter bort varandra
+Elektronerna kan röra sig fritt i metallen. De hamnar så långt från varandra som möjligt, alltså på den yttre ytan.
+
+## 8.390
+# En ledare har elektroner som kan röra sig fritt
+Det har metaller, till exempel koppar. Därför används koppar i elektriska ledningar.
+
+## 8.477
+? Laddningarna dras mot varandra. Vilket tecken har då den andra?
+# Laddningens tecken
+Laddningarna dras mot varandra, så de har olika tecken. Den andra laddningen är negativ.
+# Coulombs lag: \(F=k\dfrac{|q_1q_2|}{r^2}\), lös ut \(|q_2|\)
+$ |q_2|=\frac{Fr^2}{k|q_1|}
+$ |q_2|=\frac{3,4\cdot0,26^2}{8,99\cdot10^{9}\cdot3,5\cdot10^{-6}}\approx7,3\cdot10^{-6}~C
+\(7,3\cdot10^{-6}\) C = 7,3 µC.
+= −7,3 µC.
+
+## 8.478
+a)
+# Coulombs lag: \(F=k\dfrac{|q_1q_2|}{r^2}\)
+Laddningarnas storlek är \(20,0\cdot10^{-6}\) C och \(50,0\cdot10^{-6}\) C. Avståndet är 2,50 cm = 0,0250 m.
+$ F=8,99\cdot10^{9}\cdot\frac{20,0\cdot10^{-6}\cdot50,0\cdot10^{-6}}{0,0250^2}\approx1,44\cdot10^{4}~N
+= 1,44 · 10⁴ N.
+b)
+# Coulombs lag: \(F=k\dfrac{|q_1q_2|}{r^2}\), lös ut \(r\)
+Laddningarnas storlek är \(15,0\cdot10^{-6}\) C och \(30\cdot10^{-6}\) C.
+$ r=\sqrt{\frac{k|q_1q_2|}{F}}
+$ r=\sqrt{\frac{8,99\cdot10^{9}\cdot15,0\cdot10^{-6}\cdot30\cdot10^{-6}}{6,0}}\approx0,82~m
+= 0,82 m.
+
+## 8.479
+a)
+# Coulombs lag: \(F=k\dfrac{Q\cdot10Q}{r^2}\), lös ut \(Q^2\)
+Produkten av laddningarna är \(10Q^2\). Avståndet är 3,0 cm = 0,030 m.
+$ Q^2=\frac{Fr^2}{10k}=\frac{1,6\cdot0,030^2}{10\cdot8,99\cdot10^{9}}\approx1,6\cdot10^{-14}~C^2
+# Dra roten ur \(Q^2\)
+$ Q=\sqrt{1,6\cdot10^{-14}}\approx1,27\cdot10^{-7}~C
+\(1,27\cdot10^{-7}\) C = 0,127 µC.
+= 0,127 µC.
+b)
+# Multiplicera \(Q\) med 10
+Laddningen \(Q\) är 0,127 µC.
+$ 10Q=10\cdot0,127=1,27~μC
+= 1,27 µC.
+
+## 8.480
+# Coulombs lag: \(F=k\dfrac{3e\cdot e}{r^2}\)
+Avståndet är 150 pm = \(150\cdot10^{-12}\) m.
+$ F=8,99\cdot10^{9}\cdot\frac{3\cdot(1,602\cdot10^{-19})^2}{(150\cdot10^{-12})^2}\approx3,1\cdot10^{-8}~N
+Kärnan är positiv och elektronen negativ, så de dras mot varandra.
+= 3,1 · 10⁻⁸ N.
+
+## 8.481
+# Laddning och antal elementarladdningar: \(|Q|=ne\)
+Det ena klotet förlorar elektroner och blir positivt. Det andra får lika stor negativ laddning.
+$ |Q|=1,3\cdot10^{9}\cdot1,602\cdot10^{-19}\approx2,08\cdot10^{-10}~C
+# Coulombs lag: \(F=k\dfrac{|q_1q_2|}{r^2}\)
+Avståndet är 5,0 cm = 0,050 m.
+$ F=8,99\cdot10^{9}\cdot\frac{(2,08\cdot10^{-10})^2}{0,050^2}\approx1,56\cdot10^{-7}~N
+Laddningarna har olika tecken, så kloten dras mot varandra.
+= 1,56 · 10⁻⁷ N.
+
+## 8.482
+?a Vilka två krafter drar den hängande kulan nedåt?
+?b Hur stor får den elektriska kraften vara om spännkraften är högst 0,15 N?
+? Vilka två krafter drar den hängande kulan nedåt?
+a)
+# Kraftjämvikt: \(F_s=F_g+F_e\)
+Kulan hänger stilla. Tyngdkraften och den elektriska kraften drar den nedåt. Spännkraften i tråden är lika stor som de två krafterna tillsammans.
+# Tyngdkraft: \(F_g=mg\)
+$ F_g=0,00750\cdot9,82\approx0,0737~N
+# Coulombs lag: \(F_e=k\dfrac{|q_1q_2|}{r^2}\)
+Avståndet är 2,00 cm = 0,0200 m.
+$ F_e=8,99\cdot10^{9}\cdot\frac{32,0\cdot10^{-9}\cdot58,0\cdot10^{-9}}{0,0200^2}\approx0,0417~N
+# Spännkraften
+$ F_s=0,0737+0,0417\approx0,115~N
+= 0,115 N.
+b)
+# Kraftjämvikt: \(F_s=F_g+F_e\), lös ut \(F_e\)
+Spännkraften får vara högst 0,15 N.
+$ F_g=0,00450\cdot9,82\approx0,0442~N
+$ F_e=0,15-0,0442\approx0,106~N
+# Coulombs lag: \(F_e=k\dfrac{|q_1q_2|}{r^2}\), lös ut \(r\)
+$ r=\sqrt{\frac{k|q_1q_2|}{F_e}}
+$ r=\sqrt{\frac{8,99\cdot10^{9}\cdot45,0\cdot10^{-9}\cdot78,0\cdot10^{-9}}{0,106}}\approx0,017~m
+Ett mindre avstånd ger en större elektrisk kraft, och då går tråden av.
+= 0,017 m, alltså 1,7 cm.
+
+## 8.483
+? Den andra kulan gör att fjädern förlängs. Vilken kraft motsvarar den extra förlängningen?
+?a Den andra kulan gör att fjädern förlängs. Vilken kraft motsvarar den extra förlängningen?
+?b Kulan är i jämvikt. Vilka två krafter är lika stora?
+a)
+# Coulombs lag: \(F_e=k\dfrac{|q_1q_2|}{r^2}\)
+Avståndet är 5,0 cm = 0,050 m.
+$ F_e=8,99\cdot10^{9}\cdot\frac{0,800\cdot10^{-6}\cdot0,600\cdot10^{-6}}{0,050^2}\approx1,73~N
+# Hookes lag: \(F_e=k_f\cdot\Delta l\), lös ut \(k_f\)
+Tyngdkraften var i jämvikt med fjäderkraften redan från början. Den extra förlängningen 3,50 cm = 0,0350 m beror därför bara på den elektriska kraften. Fjäderkonstanten kallas \(k_f\) för att inte blandas ihop med Coulombs konstant \(k\).
+$ k_f=\frac{1,73}{0,0350}\approx49~N/m
+= 49 N/m.
+b)
+# Coulombs lag: \(F_e=k\dfrac{|q_1q_2|}{r^2}\)
+Avståndet är 9,00 cm = 0,0900 m.
+$ F_e=8,99\cdot10^{9}\cdot\frac{2,70\cdot10^{-6}\cdot8,60\cdot10^{-6}}{0,0900^2}\approx25,8~N
+# Hookes lag: \(F_e=k_f\cdot\Delta l\), lös ut \(k_f\)
+I jämvikt är fjäderkraften lika stor som den elektriska kraften. Förlängningen är 5,0 mm = 0,0050 m.
+$ k_f=\frac{25,8}{0,0050}\approx5,2\cdot10^{3}~N/m
+= 5,2 · 10³ N/m.
+
+## 8.484
+? Vad gäller för de två fälten i punkten där kraften på testpartikeln är noll? Kalla det sökta avståndet x.
+# Fälten är lika starka i nollpunkten: \(k\dfrac{3q}{x^2}=k\dfrac{q}{(1,50-x)^2}\)
+Mellan två positiva laddningar pekar fälten åt motsatta håll. Avståndet till +3q är \(x\) m och till +q \(1,50-x\) m. Både \(k\) och \(q\) kan förkortas bort.
+$ \frac{3}{x^2}=\frac{1}{(1,50-x)^2}
+# Dra roten ur båda led
+Avstånden är positiva, så bara den positiva roten gäller.
+$ \frac{\sqrt{3}}{x}=\frac{1}{1,50-x}
+$ \sqrt{3}\,(1,50-x)=x
+$ 1,50\sqrt{3}=x(1+\sqrt{3})
+$ x=\frac{1,50\sqrt{3}}{1+\sqrt{3}}\approx0,95~m
+= 0,95 m.
+
+## 8.485
+? Vilken lag ger kraften mellan två laddningar?
+?a Vilken lag ger kraften mellan två laddningar?
+?b Vilken lag kopplar ihop kraft, massa och acceleration?
+a)
+# Coulombs lag: \(F=k\dfrac{|q_1q_2|}{r^2}\)
+Båda laddningarna är \(1,0\cdot10^{-6}\) C.
+$ F=8,99\cdot10^{9}\cdot\frac{(1,0\cdot10^{-6})^2}{1,0^2}\approx0,0090~N
+b)
+# Newtons andra lag: \(a=\dfrac{F}{m}\)
+Kraften är 0,0090 N.
+$ a=\frac{0,0090}{1,0}=0,0090~m/s^2
+
+## 8.486
+?b Hur stor är tyngdkraften på en kula?
+a)
+# Coulombs lag: \(F_e=k\dfrac{|q_1q_2|}{r^2}\)
+Båda laddningarna har storleken \(50,0\cdot10^{-9}\) C. Avståndet är 2,0 cm = 0,020 m.
+$ F_e=8,99\cdot10^{9}\cdot\frac{(50,0\cdot10^{-9})^2}{0,020^2}\approx0,056~N
+b)
+# Tyngdkraft: \(F_g=mg\)
+Massan är 2,0 g = 0,0020 kg.
+$ F_g=0,0020\cdot9,82\approx0,0196~N
+# Jämför krafterna: \(\dfrac{F_e}{F_g}\)
+Den elektriska kraften är 0,056 N.
+$ \frac{F_e}{F_g}=\frac{0,056}{0,0196}\approx2,9
+= 2,9 gånger.
+
+## 8.487
+? Vilken storhet ska lösas ut ur Coulombs lag?
+# Coulombs lag: \(F=k\dfrac{|q_1q_2|}{r^2}\), lös ut \(r\)
+Laddningarnas storlek är \(5,0\cdot10^{-9}\) C och \(12\cdot10^{-9}\) C.
+$ r=\sqrt{\frac{k|q_1q_2|}{F}}
+$ r=\sqrt{\frac{8,99\cdot10^{9}\cdot5,0\cdot10^{-9}\cdot12\cdot10^{-9}}{8,2\cdot10^{-4}}}\approx0,026~m
+= 0,026 m.
+
+## 8.488
+? Vad vet du om laddningarnas summa? Vad ger Coulombs lag för deras produkt?
+?a Vad vet du om laddningarnas summa? Vad ger Coulombs lag för deras produkt?
+?b Hur stora är de två laddningarna tillsammans?
+a)
+# Coulombs lag: \(F=k\dfrac{q_1q_2}{r^2}\), lös ut \(q_1q_2\)
+Avståndet är 5,0 cm = 0,050 m.
+$ q_1q_2=\frac{Fr^2}{k}=\frac{5,4\cdot10^{-4}\cdot0,050^2}{8,99\cdot10^{9}}\approx1,50\cdot10^{-16}~C^2
+\(1,50\cdot10^{-16}\) C² = 150 nC², eftersom 1 nC² = \(10^{-18}\) C².
+# Laddningen bevaras: \(q_1+q_2=25\) nC
+Kalla den ena laddningen \(x\) nC. Den andra är då \(25-x\) nC.
+$ x(25-x)=150
+$ x^2-25x+150=0
+# Lös ekvationen med pq-formeln
+$ x=12,5\pm\sqrt{12,5^2-150}
+Den större laddningen är den större roten.
+$ x=12,5+2,5=15
+= 15 nC.
+b)
+# Laddningen bevaras: \(q_1+q_2=25\) nC, lös ut \(q_2\)
+Den större laddningen är 15 nC.
+$ q_2=25-15=10~nC
+= 10 nC.
+
+## 8.489
+? Går kraften på glaskulan mot eller bort från plastkulan? Vad säger det om tecknen?
+# Laddningens tecken
+Kraften på glaskulan går nedåt, bort från plastkulan. Kulorna stöter alltså bort varandra. Plastkulan är positiv, precis som glaskulan.
+# Coulombs lag: \(F=k\dfrac{|q_1q_2|}{r^2}\), lös ut \(q_2\)
+Glaskulans laddning är \(20\cdot10^{-9}\) C och avståndet 1,0 cm = 0,010 m.
+$ q_2=\frac{Fr^2}{kq_1}
+$ q_2=\frac{0,018\cdot0,010^2}{8,99\cdot10^{9}\cdot20\cdot10^{-9}}\approx1,0\cdot10^{-8}~C
+\(1,0\cdot10^{-8}\) C = 10 nC.
+= +10 nC.
+
+## 8.490
+? Skriv laddningarnas storlek i C och avståndet i m. Vilken lag ger kraften?
+# Coulombs lag: \(F=k\dfrac{|q_1q_2|}{r^2}\)
+Laddningarnas storlek är \(10\cdot10^{-9}\) C och \(20\cdot10^{-9}\) C. Avståndet är 2,0 cm = 0,020 m.
+$ F=8,99\cdot10^{9}\cdot\frac{10\cdot10^{-9}\cdot20\cdot10^{-9}}{0,020^2}\approx0,0045~N
+# Newtons tredje lag: krafterna är lika stora och motsatt riktade
+Laddningarna har olika tecken, så föremålen dras mot varandra.
+= 0,0045 N på varje föremål.
+
+## 8.491
+?b Protonens laddning är lika stor som elektronens. Vad är det som skiljer dem åt?
+a)
+# Coulombs lag: \(F=k\dfrac{Qe}{r^2}\)
+Kulans laddning är \(20\cdot10^{-9}\) C och avståndet 1,0 cm = 0,010 m.
+$ F=8,99\cdot10^{9}\cdot\frac{20\cdot10^{-9}\cdot1,602\cdot10^{-19}}{0,010^2}\approx2,88\cdot10^{-13}~N
+# Newtons andra lag: \(a=\dfrac{F}{m}\)
+En elektron har massan \(9,109\cdot10^{-31}\) kg.
+$ a=\frac{2,88\cdot10^{-13}}{9,109\cdot10^{-31}}\approx3,2\cdot10^{17}~m/s^2
+Elektronen är negativ och dras mot kulan.
+= 3,2 · 10¹⁷ m/s².
+b)
+# Newtons andra lag: \(a=\dfrac{F}{m}\)
+Protonens laddning är lika stor som elektronens, så kraften är också \(2,88\cdot10^{-13}\) N. Protonens massa är \(1,673\cdot10^{-27}\) kg.
+$ a=\frac{2,88\cdot10^{-13}}{1,673\cdot10^{-27}}\approx1,7\cdot10^{14}~m/s^2
+Protonen är positiv och stöts bort från kulan.
+= 1,7 · 10¹⁴ m/s².
+
+## 8.492
+? Hur stor kraft behövs för att ge klotet accelerationen?
+# Newtons andra lag: \(F=ma\)
+Massan är 1,00 g = 0,00100 kg.
+$ F=0,00100\cdot225=0,225~N
+# Coulombs lag: \(F=k\dfrac{q^2}{r^2}\), lös ut \(q\)
+Avståndet är 2,00 cm = 0,0200 m.
+$ q=\sqrt{\frac{Fr^2}{k}}
+$ q=\sqrt{\frac{0,225\cdot0,0200^2}{8,99\cdot10^{9}}}\approx1,00\cdot10^{-7}~C
+\(1,00\cdot10^{-7}\) C = 100 nC.
+= 100 nC.
+
+## 8.493
+? Kalla B:s laddning q. Hur stor är då A:s laddning?
+?a Kalla B:s laddning q. Hur stor är då A:s laddning?
+a)
+# Coulombs lag: \(F=k\dfrac{2q\cdot q}{r^2}\), lös ut \(q\)
+B har laddningen \(q\) och A har \(2q\). Avståndet är 10 cm = 0,10 m.
+$ q=\sqrt{\frac{Fr^2}{2k}}
+$ q=\sqrt{\frac{0,45\cdot0,10^2}{2\cdot8,99\cdot10^{9}}}\approx5,0\cdot10^{-7}~C
+\(5,0\cdot10^{-7}\) C = 0,50 µC.
+= 0,50 µC.
+b)
+# A:s laddning är \(2q\)
+B:s laddning är 0,50 µC.
+$ 2q=2\cdot0,50=1,0~μC
+= 1,0 µC.
+
+## 8.494
+? Bestäm först fjäderkonstanten från försöket med vikten.
+# Hookes lag: \(mg=k_f\cdot\Delta l\), lös ut \(k_f\)
+Vikten förlänger fjädern 1,0 cm = 0,010 m. Fjäderkonstanten kallas \(k_f\) för att inte blandas ihop med Coulombs konstant \(k\).
+$ k_f=\frac{mg}{\Delta l}=\frac{0,0010\cdot9,82}{0,010}=0,982~N/m
+# Kraftjämvikt: \(F_e=k_f\cdot\Delta l\)
+På bordet är fjädern 4,5 cm lång. Förlängningen är 0,5 cm = 0,0050 m.
+$ F_e=0,982\cdot0,0050=0,00491~N
+# Coulombs lag: \(F_e=k\dfrac{q^2}{r^2}\), lös ut \(q\)
+Avståndet mellan kulorna är hela fjäderns längd, 4,5 cm = 0,045 m.
+$ q=\sqrt{\frac{F_er^2}{k}}
+$ q=\sqrt{\frac{0,00491\cdot0,045^2}{8,99\cdot10^{9}}}\approx3,3\cdot10^{-8}~C
+\(3,3\cdot10^{-8}\) C = 33 nC.
+= 33 nC.
+
+## 8.507
+? Hur många gånger så liten ska kraften bli? Vilken ändring av avståndet ger det?
+# Kraften är omvänt proportionell mot \(r^2\)
+Kraften ska minska till en fjärdedel:
+$ \frac{0,20}{0,80}=\frac{1}{4}
+Dubbelt avstånd ger \(2^2=4\) gånger så stor nämnare, alltså en fjärdedel så stor kraft.
+$ r=2\cdot10=20~cm
+= 20 cm.
+
+## 8.508
+# Jämför två rader i tabellen
+Från 10 cm till 20 cm fördubblas avståndet. Kraften minskar från 0,16 mN till 0,04 mN, alltså till en fjärdedel. Samma sak gäller från 20 cm till 40 cm.
+# Kraften är omvänt proportionell mot \(r^2\)
+Mätvärdena stämmer med Coulombs lag, där avståndet står i kvadrat i nämnaren.
+
+## 8.509
+? Hur ändras kraften om bara laddningen blir fyra gånger så stor? Hur ändras den om bara avståndet fördubblas?
+# Coulombs lag: \(F=k\dfrac{|q_1q_2|}{r^2}\)
+Täljaren blir 4 gånger så stor. Nämnaren blir \(2^2=4\) gånger så stor. Förändringarna tar ut varandra.
+
+## 8.510
+# Newtons tredje lag: krafterna är lika stora och motsatt riktade
+Kulorna påverkar varandra. I Coulombs lag ingår produkten av båda laddningarna, och den är samma för båda kulorna.
+
+## 8.511
+# Lika laddningar stöter bort varandra, olika dras mot varandra
+A och B är positiva, så A stöter bort B åt höger. C är negativ och drar B åt höger. Båda krafterna verkar åt höger.
+
+## 8.512
+? Vilken längdenhet ingår i enheten för konstanten k?
+# Coulombs lag: \(F=k\dfrac{|q_1q_2|}{r^2}\) med \(r\) i meter
+Konstanten \(k\) har enheten N·m²/C². Avståndet 20 cm måste därför skrivas som 0,20 m. Laddningarna är redan omgjorda till coulomb.
+$ F=k\frac{2,0\cdot10^{-6}\cdot3,0\cdot10^{-6}}{0,20^2}
+Kraftens storlek räknas med laddningarnas storlek. Därför ska minustecknet inte vara med.
+
+## 8.513
+# Kraften är proportionell mot produkten \(q_1q_2\)
+Försök A:
+$ 2\cdot8=16
+Försök B:
+$ 4\cdot4=16
+Produkterna är lika stora och avståndet är samma. Då är även krafterna lika stora.
+
+## 8.514
+# Laddningar med olika tecken dras mot varandra
+Den ena laddningen är nu negativ och den andra positiv.
+# Kraften är proportionell mot produkten \(|q_1q_2|\)
+Den ena laddningens storlek blir tre gånger så stor. Då blir även kraften tre gånger så stor.
+
+## 8.519
+? Var på axeln verkar krafterna åt motsatta håll? Undersök vänster om A, mellan kulorna och höger om B.
+# I vilket område kan krafterna ta ut varandra?
+Mellan kulorna verkar båda krafterna åt höger. Till höger om B är kraften från B alltid störst, eftersom B både har störst laddning och ligger närmast. Punkten måste alltså ligga till vänster om A.
+# Krafterna är lika stora: \(k\dfrac{1,5}{a^2}=k\dfrac{6,0}{(a+0,40)^2}\)
+Avståndet till A är \(a\) m. Avståndet till B är då \(a+0,40\) m. Testladdningen har förkortats bort.
+$ (a+0,40)^2=4a^2
+$ a+0,40=2a
+$ a=0,40~m
+# Läget på axeln
+Punkten ligger 0,40 m till vänster om A, som är i origo.
+= \(x=-0,40\) m.
+
+## 8.520
+? Åt vilket håll verkar kraften från A på O? Och kraften från B på O?
+# Krafternas riktning
+A och O är positiva, så A stöter bort O åt höger. B är negativ och drar O uppåt.
+# Coulombs lag: \(F=k\dfrac{|q_1q_2|}{r^2}\)
+$ F_x=8,99\cdot10^{9}\cdot\frac{3,0\cdot10^{-9}\cdot2,0\cdot10^{-9}}{0,20^2}\approx1,35\cdot10^{-6}~N
+$ F_y=8,99\cdot10^{9}\cdot\frac{4,0\cdot10^{-9}\cdot2,0\cdot10^{-9}}{0,30^2}\approx0,80\cdot10^{-6}~N
+# Vinkelräta krafter: \(F=\sqrt{F_x^2+F_y^2}\)
+Räkna i µN.
+$ F=\sqrt{1,35^2+0,80^2}\approx1,57~μN
+# Vinkeln: \(\tan\alpha=\dfrac{F_y}{F_x}\)
+$ \tan\alpha=\frac{0,799}{1,349}\approx0,592
+$ \alpha\approx30,7^\circ
+= 1,57 µN, 30,7° över positiva x-axeln.
+
+## 8.523
+# Lika metallkulor delar lika: \(Q=\dfrac{Q_1+Q_2}{2}\)
+$ Q=\frac{8,0+(-2,0)}{2}=3,0~nC
+# Coulombs lag: \(F=k\dfrac{|q_1q_2|}{r^2}\)
+Avståndet är samma före och efter. Därför räcker det att jämföra laddningarnas produkter.
+$ \frac{F_2}{F_1}=\frac{3,0\cdot3,0}{8,0\cdot2,0}=0,5625
+= 0,563 gånger så stor.

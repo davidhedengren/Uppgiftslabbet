@@ -44,7 +44,7 @@ test('Hage och kabel: kontrollera hela och delar, inte bara ekvationens rot',()=
 test('Cykelmötet är det första och ligger under pausen',()=>{
  const time=qs[8].rättSvar;
  assert.match(qs[8].t,/09.20/);// Språkomskrivning 2026-11-17: ”efter 30 minuters cykling” blev ”Efter 30 minuter stannar hon”.
- assert.match(qs[8].t,/Efter 30 minuter stannar hon/);assert.match(qs[8].t,/stannar hon i 10 minuter/);
+ assert.match(qs[8].t,/Efter 30 minuter stannar Nora/);assert.match(qs[8].t,/stannar Nora i 10 minuter/);// Kvalitetslyft fas 5 2026-12-21: könsneutralt, ”hon” blev ”Nora”.
  assert.ok(time>30&&time<40);near(24*(time-20)/60,15*.5);near(time,38.75);
  // Före Sams start är Nora framför; under 20–30 min minskar ett positivt avstånd.
  for(let t=20;t<=30;t+=.5)assert.ok(15*t/60>24*(t-20)/60);

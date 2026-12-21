@@ -1,4 +1,5 @@
 const test=require('node:test');
+const {svarsrader,avvikelse}=require('./svarstal.js');
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const vm=require('node:vm');
@@ -111,12 +112,10 @@ test('Tryck: alla numeriska uppgifter räknas från givna värden',()=>{
 test('De skrivna numeriska slutsvaren stämmer med beräkningarna',()=>{
  let checked=0;const failures=[];
  for(const[id,values]of cases){const t=q(id),vs=Array.isArray(values)?values:[values];
- vs.forEach((v,i)=>{const p=t.spelDelar?t.spelDelar[i]:t,plain=p.s.replace(/<[^>]*>/g,' ').replace(/&nbsp;/g,' ').replace(/\\,/g,' ').replace(/\{,\}/g,',').replace(/\\cdot10\^\{(-?\d+)\}/g,'e$1'),answer=plain.split('Svar:').at(-1);
- const m=answer.match(/([−+-]?\d+(?:[ \u00a0]\d{3})*(?:[,.]\d+)?)(?:e([+-]?\d+))?/);
- let shown=m?Number(m[1].replace(/\s/g,'').replace('−','-').replace(',','.')):NaN;
- if(m&&m[2])shown*=10**Number(m[2]);
- const tol=Array.isArray(t.tolerans)?t.tolerans[i]:t.tolerans;
- if(!(Math.abs(shown-v)<=tol+1e-10*Math.max(1,Math.abs(v))))failures.push(`${id} del ${i}: skrivet ${shown}, beräknat ${v} ± ${tol}`);checked++;
+ vs.forEach((v,i)=>{const p=t.spelDelar?t.spelDelar[i]:t;
+ // 2026-12-21: rätt avrundat till de siffror som visas, och prefix får användas (2,0 MPa för 2 000 000 Pa).
+ const fel=avvikelse(svarsrader(p.s).at(-1)||'',v,[].concat(t.svarEnhet)[i]);
+ if(fel)failures.push(`${id} del ${i}: ${fel}`);checked++;
  });}assert.equal(checked,135);assert.deepEqual(failures,[]);
 });
 
@@ -149,7 +148,7 @@ test('Tryck: gränsvärden, fysikmodeller och delkort har tillräckliga egna dat
  assert.match(q('6.434').s,/F_N-mg=ma/);
  assert.match(q('6.451').t,/Ovanför den lilla kolven/);
  assert.match(q('6.450').t,/summan av storlekarna/);
- assert.match(q('6.248').s,/p_\\mathrm\{max\}A/);
+ assert.match(q('6.248').s,/F=pA=80\\,000/);assert.match(q('6.248').s,/högst 80 kPa/);
  for(const t of c.window.BANK.filter(t=>t.kap===6&&t.omr==='tryck')){
   if(t.spelDelar)assert.match(t.t,/<ol type="a">/);
   for(const p of [t,...(t.spelDelar||[])]){
