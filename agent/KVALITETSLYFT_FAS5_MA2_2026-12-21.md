@@ -571,4 +571,28 @@ Kontroller:
 - Validatorn gav inga nya fynd.
 - Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
 
-Nästa: `speciella_ekvationssystem` 1.690–1.1228.
+Nästa: `speciella_ekvationssystem` 1.690–1.1228, se nedan.
+
+## `speciella_ekvationssystem`, andra delen: 1.690–1.695, 1.1163–1.1173 och 1.1223–1.1228
+
+Byggskript: `tools/bygg-fas5-ma2-speciella-ekvationssystem-b-2026-12-21.py`. Alla 23 uppgifter är omskrivna, och
+svaren och flervalen är desamma. Linjerna i figurerna (1.690, 1.691, 1.695, 1.1167) är kontrollerade mot facit.
+
+- 1.690–1.695 hade löpande stycken. Nu är facit steglistor med rubriker.
+- I 1.1163–1.1228 upprepade stycket ofta rubriken ordagrant. Nu visar stycket något nytt: ett exempel, en
+  skärningspunkt eller en kontroll.
+- 1.692, 1.1170 och 1.1225 ställer upp kostnaderna eller beloppen och jämför dem.
+- 1.1169 förklarar att varje linje med \(k\ne1\) ger en lösning, eftersom alternativen bara finns i
+  Kunskapsgymmet.
+- 1.1227 säger ”Kim säger” i stället för ”Han säger”.
+- \(k\), \(m\), \(x\) och \(y\) står som matematik i rubriker och ledtrådar.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (23 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Området `speciella_ekvationssystem` är klart: 47 uppgifter, alla omskrivna.
+
+Nästa: `ekvationssystem_tre_obekanta`.

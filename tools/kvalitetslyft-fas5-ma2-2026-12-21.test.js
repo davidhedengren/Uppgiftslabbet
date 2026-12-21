@@ -431,3 +431,21 @@ test('speciella ekvationssystem (1.31–1.343): rubriker som säger vad som jäm
   assert.deepEqual(id('1.343').rättSvar, [4, 8]);
   assert.deepEqual(id('1.31').rättSvar, [null, -1, 3]);
 });
+
+test('speciella ekvationssystem (1.690–1.1228): steglistor, ingen upprepad rubrik i stycket, Kim i stället för han', () => {
+  const ids = ['1.690', '1.691', '1.692', '1.693', '1.694', '1.695'];
+  for (let n = 1163; n <= 1173; n++) ids.push(`1.${n}`);
+  for (let n = 1223; n <= 1228; n++) ids.push(`1.${n}`);
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'speciella_ekvationssystem', x);
+    granskat(q);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\quad/, x);
+    for (const m of q.s.matchAll(/facit-rubrik">([^<]+)<\/p><p>([^<]+)/g)) assert.ok(!m[2].startsWith(m[1].slice(0, 25)), `${x}: ${m[1]}`);
+    assert.doesNotMatch(q.ledtrad, /(?<![\wåäöÅÄÖ\\(])[xy]-axeln|y = kx|samma k\b|m-värden/, x);
+  }
+  assert.doesNotMatch(id('1.1227').t, /\bHan\b/);
+  assert.equal(id('1.1226').rättSvar, 0.5);
+  assert.equal(id('1.1228').rättSvar, 8);
+});
