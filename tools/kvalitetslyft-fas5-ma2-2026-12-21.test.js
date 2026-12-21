@@ -527,3 +527,20 @@ test('tillämpningar (1.951–1.968, 6.04, 1.1200–1.1207): inga mallrubriker e
   assert.deepEqual(id('6.04').rättSvar, [9, 8]);
   assert.equal(id('1.1200').rättSvar, 150);
 });
+
+test('tillämpningar (1.1657–1.1688): inga ⇒-kedjor eller \\qquad-par, kontrollen säger vad som kontrolleras', () => {
+  for (let n = 1657; n <= 1688; n++) {
+    const x = `1.${n}`;
+    const q = id(x);
+    assert.equal(q.omr, 'ekvationssystem_tillampningar', x);
+    granskat(q);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\qquad|sätt in värdena i båda ekvationerna|facit-rubrik">(Kontroll|Slutsats|Rimlighet|Lös ut \\\(y\\\))<\/p>/, x);
+    assert.doesNotMatch(q.ledtrad, /siffrorna a och b|10a \+ b|längd vara L\.|F och C/, x);
+  }
+  assert.doesNotMatch(id('1.1678').t, /\bhon\b|\bhan\b/);
+  assert.doesNotMatch(id('1.1675').t, /\bHon\b/);
+  assert.deepEqual(id('1.1684').rättSvar, [1.3, 0.5, 98]);
+  assert.equal(id('1.1683').rättSvar, 26);
+  assert.equal(id('1.1682').rättSvar, -40);
+});

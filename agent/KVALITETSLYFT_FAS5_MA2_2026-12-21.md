@@ -697,4 +697,30 @@ Kontroller:
 - Validatorn gav inga nya fynd.
 - Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
 
-Nästa: `ekvationssystem_tillampningar` 1.1657–1.1688.
+Nästa: `ekvationssystem_tillampningar` 1.1657–1.1688, se nedan.
+
+## `ekvationssystem_tillampningar`, tredje delen: 1.1657–1.1688
+
+Byggskript: `tools/bygg-fas5-ma2-ekvationssystem-tillampningar-c-2026-12-21.py`. Alla 32 uppgifter är omskrivna, och
+svaren och flervalen är desamma. Linjerna i figurerna (1.1660, 1.1672, 1.1683) är kontrollerade mot facit.
+
+- Facit hade redan steglistor men med ⇒-kedjor, par av uträkningar på samma rad och mallrubriken ”Kontroll: sätt in
+  värdena i båda ekvationerna”, som ofta bara visade en ekvation. Nu har varje beräkning en egen rad, och kontrollen
+  säger vad som kontrolleras (intäkten, antalet ben, decemberräkningen …).
+- Ensamma rubriker som ”Kontroll”, ”Slutsats”, ”Rimlighet” och ”Lös ut \(y\)” är ersatta.
+- Ledtrådarna i 1.1673, 1.1682 och 1.1688 skriver variablerna som matematik.
+- 1.1675: ”Hon säljer … Hon ställer upp” blev ”Totalt säljer Emma … Ekvationssystemet för försäljningen har
+  lösningen”. 1.1678: ”Om 7 år är hon dubbelt så gammal som han” blev ”… är Saga dubbelt så gammal som Noah”.
+- Det äldre testet `ma2-ekvationssystem-tillampningar-2026-12-10.test.js` förbjuder bland annat ”alltså”; 1.1688
+  räknar därför ut tiden med en formel i stället.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (32 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Området `ekvationssystem_tillampningar` är klart: 88 uppgifter, alla omskrivna. Därmed är alla områden om
+ekvationssystem i kapitel 1 klara.
+
+Nästa: `multiplicera_parenteser`.
