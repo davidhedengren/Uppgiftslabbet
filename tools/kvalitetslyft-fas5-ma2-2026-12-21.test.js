@@ -611,3 +611,19 @@ test('konjugatregeln (1.07–1.674): rubriker i alla steg, egna ledtrådar, inga
   }
   assert.match(id('1.277').s, /\(5x\)\^2-2\^2/);
 });
+
+test('konjugatregeln (1.1112–1.1222): regeln utskriven i rubriken, inga gathered eller ⇒', () => {
+  const ids = ['1.1112', '1.1113', '1.1114', '1.1115', '1.1116', '1.1117', '1.1118', '1.1119', '1.1120', '1.1121', '1.1122',
+    '1.1215', '1.1216', '1.1217', '1.1218', '1.1219', '1.1220', '1.1221', '1.1222'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'konjugatregeln', x);
+    granskat(q);
+    const steg = q.s.split('<li>').length - 1;
+    assert.equal((q.s.match(/facit-rubrik/g) || []).length, steg, x);
+    assert.match(q.s, /facit-rubrik">[^<]*\^2/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\quad|aligned|gathered|Konjugatregeln med termerna/, x);
+  }
+  assert.doesNotMatch(id('1.1122').ledtrad, / som a | som b /);
+  assert.deepEqual(id('1.1120').rättSvar, [7, 4]);
+});

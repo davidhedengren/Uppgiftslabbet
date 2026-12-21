@@ -824,4 +824,27 @@ Kontroller:
 - Validatorn gav inga nya fynd.
 - Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
 
-Nästa: `konjugatregeln` 1.1112–1.1222.
+Nästa: `konjugatregeln` 1.1112–1.1222, se nedan.
+
+## `konjugatregeln`, andra delen: 1.1112–1.1122 och 1.1215–1.1222
+
+Byggskript: `tools/bygg-fas5-ma2-konjugatregeln-b-2026-12-21.py`. Alla 19 uppgifter är omskrivna, och alla svar är
+omräknade och oförändrade.
+
+- Rubriker som ”Konjugatregeln med termerna …” och ”Förenkla vänster led med konjugatregeln” visade inte regeln. Nu
+  står regeln utskriven med vad \(a\) och \(b\) är. I 1.1220, där variablerna heter \(a\) och \(b\), och i 1.1122,
+  där regeln används på hela parenteser, heter termerna \(A\) och \(B\).
+- gathered-block, ⇒ och \quad-par är uppdelade, och svaret \(x=\pm5\) skrivs ”\(x=-5\) eller \(x=5\)”.
+- Ekvationerna (1.1116, 1.1120, 1.1122, 1.1222) har fått en kontroll, och 1.1114 och 1.1218 kontrollerar
+  faktoriseringen genom att multiplicera ihop faktorerna.
+- `facitgranskning-2026-10-25.test.js` stoppade den ensamma rubriken ”Kontroll” i 1.1120; den säger nu vad som
+  kontrolleras.
+- Ledtrådarna i 1.1119, 1.1122 och 1.1220 är tydligare.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (19 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `konjugatregeln` 1.1273–1.1304.
