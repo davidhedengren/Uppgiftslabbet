@@ -1806,4 +1806,35 @@ Kontroller:
 - Validatorn gav inga nya fynd (51 och 139).
 - Testerna som läser Ma1-banken ger samma resultat som före ändringen.
 
-Nästa: `prefix`.
+## `prefix` (96 uppgifter, 2026-12-21)
+
+Byggskript: `tools/bygg-fas5-ma1-prefix-2026-12-21.py`. 86 av 96 uppgifter är ändrade.
+
+- Tjugoen enkla omvandlingar hade mallrubrikerna ”Använd sambandet mellan enheterna”/”Använd prefixets betydelse” och
+  ”Omvandla talvärdet”. Nu står sambandet i första rubriken (”1 kW = 1 000 W”), och den andra säger åt vilket håll talet
+  ändras (”Watt är mindre, så talet 3,2 blir större”).
+- Felläsningarna av prefix (0.412 och 0.673–0.682) hade bara en svarsrad. Nu skrivs båda värdena med tiopotenser, och
+  kvoten visar hur många gånger för stort eller litet värdet blir. ”han” och ”hon” i frågorna är ersatta med namnen
+  (Elias, Saga, Ali, Wilma, Adam, Lova och Ellen i 0.688).
+- Staplarna med två skikt (0.663–0.672) och kapningen med spill (0.417 och 0.683–0.692) hade samma tre mallrubriker och
+  mallmeningar (”Alla tjocklekar i jämförelsen är i millimeter …”, ”Varje färdig del kräver enligt frågan ett snitt …”).
+  Nu har rubrikerna uppgiftens tal, och svaret säger vad som räknas (”Som mest 14 lock”, inte ”14 hela dubbla skikt”).
+- 0.244, 0.246, 0.249, 0.327, 0.628, 0.633, 0.757, 0.1071, 0.1072 och provvarianterna 0.1097–0.1099 fick steg med
+  rubriker. I 0.1097–0.1099 avslöjade huvudledtråden b-svaret (”\(10^{-2}\) s är 10 ms”); nu har delarna egna ledtrådar.
+- ”Skriv mängderna i samma enhet” i 0.624–0.632 säger nu vad som skrivs om. Mängdträningen 0.1381–0.1383 säger med vilket
+  tal man multiplicerar eller dividerar.
+- Mallledtrådarna (”Blir talvärdet större eller mindre när du byter …”, ”Börja med att skriva båda mängderna i samma
+  enhet”, ”Räkna först ut vad som går åt per enhet tid …”, ”Hur många tiopotenser skiljer de två prefixen åt …”) är
+  ersatta med egna.
+- Låsta värden behålls: decimalformen i 0.244 och 0.246, figuren i 0.629, ”16 s” i 0.633, ”4,5 MW” i 0.757, svaren i
+  0.1261–0.1265 och formatet i 0.1383. 0.325, 0.332, 0.642, 0.1070, 0.1077 och 0.1261–0.1265 hade redan bra facit.
+- Ej ändrat: familjerna med staplar, kapning och omgångar har tio nästan likadana uppgifter var. De har olika sammanhang
+  men samma uppbyggnad; fler varianter i stället för fler kopior hör till en senare påfyllnad.
+
+Kontroller:
+- `kg-fler.cjs` på alla 96 uppgifter (108 kort) gav 0 fel.
+- Mobil och dator med lösning gav inga breda rader.
+- Validatorn gav inga nya fynd (51 och 139).
+- Testerna som läser Ma1-banken ger samma resultat som före ändringen.
+
+Nästa: `brakform`.

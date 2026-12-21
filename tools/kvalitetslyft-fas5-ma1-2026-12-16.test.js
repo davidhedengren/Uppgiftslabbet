@@ -1261,3 +1261,25 @@ test('tiopotenser_prefix: rubriker i alla steg, inga mallrubriker och egna ledtr
   assert.match(text(id('0.1151').t), /i minuter och sekunder, tar det/);
   assert.deepEqual(id('0.1151').rättSvar, [8, 19]);
 });
+
+test('prefix: rubriker i alla steg, inga mallrubriker och egna ledtrådar', () => {
+  const omr = bank.filter(q => q.omr === 'prefix');
+  assert.equal(omr.length, 96);
+  const lt = new Map();
+  for (const q of omr) {
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.ok((s.match(/<li>/g) || []).length > 0, q.id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/class="facit-rubrik"/g) || []).length, q.id);
+      assert.doesNotMatch(s, />Använd sambandet mellan enheterna<|>Använd prefixets betydelse<|>Omvandla talvärdet<|>Omvandla det givna värdet<|>Skriv mängderna i samma enhet<|Prefix: kilo = 1 000|Alla tjocklekar i jämförelsen|Varje färdig del kräver enligt frågan|\\qquad/, q.id);
+      assert.doesNotMatch(text(d.t), /Svara (i|med)|\bhan\b|\bhon\b/, q.id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(q.id)); }
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+  // Svaret säger vad som räknas, och felläsningarna visar kvoten mellan tiopotenserna.
+  assert.match(text(id('0.663').s), /Som mest 14 lock/);
+  assert.match(text(id('0.664').s), /Som mest 17 väggskivor/);
+  assert.match(id('0.673').s, /\\frac\{10\^\{-3\}\}\{10\^\{-6\}\}=10\^\{3\}/);
+  assert.match(text(id('0.683').s), /706/);
+});
