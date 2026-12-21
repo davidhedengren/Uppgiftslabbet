@@ -1,0 +1,99 @@
+## 2.141
+# Derivera båda funktionerna
+$ f'(x)=3x^2-4
+$ g'(x)=3x^2-4
+# Extrempunkter: \(f'(x)=0\) och teckenbyte
+Derivatorna är lika. De är alltså noll och byter tecken för samma \(x\)-värden.
+# Tolka konstanten
+\(g(x)=f(x)+12\). Grafen till \(g\) är grafen till \(f\) flyttad 12 steg uppåt, så \(x\)-värdena ändras inte.
+## 2.184
+? Derivera varje potens med potensregeln. Vad är \(4^{3/2}\) och \(4^{-1/2}\)?
+# Potensregeln: \(x^n\) har derivatan \(nx^{n-1}\)
+$ f'(x)=\frac52x^{3/2}-\frac52x^{-1/2}
+# Sätt in \(x=4\)
+$ 4^{3/2}=\left(\sqrt4\right)^3=8
+$ 4^{-1/2}=\frac{1}{\sqrt4}=\frac12
+$ f'(4)=\frac52\cdot8-\frac52\cdot\frac12=20-\frac54=\frac{75}{4}
+= \(f'(4)=\frac{75}{4}=18,75\).
+## 2.199
+? Vilka nollställen ska derivatan ha? Skriv derivatan i faktorform med en okänd konstant framför.
+# Derivatan har nollställena 1 och 3
+$ f'(x)=A(x-1)(x-3)
+# Använd \(f'(2)=-3\)
+$ A\cdot1\cdot(-1)=-3\quad\Leftrightarrow\quad A=3
+# Utveckla derivatan
+$ f'(x)=3(x^2-4x+3)=3x^2-12x+9
+# Vilka termer har dessa derivator?
+\(x^3\) har derivatan \(3x^2\), \(-6x^2\) har derivatan \(-12x\) och \(9x\) har derivatan 9.
+$ f(x)=x^3-6x^2+9x
+En konstant term kan läggas till, eftersom dess derivata är 0.
+## 2.222
+? Skriv \(\sqrt x\) som en potens. Derivera och sätt sedan in \(x=9\).
+# Skriv roten som en potens: \(\sqrt x=x^{1/2}\)
+$ f(x)=3x^{1/2}-\frac x2
+# Potensregeln: \(x^n\) har derivatan \(nx^{n-1}\)
+$ f'(x)=\frac32x^{-1/2}-\frac12=\frac{3}{2\sqrt x}-\frac12
+# Sätt in \(x=9\)
+$ f'(9)=\frac{3}{2\cdot3}-\frac12=0
+= \(f'(9)=0\).
+## 2.286
+? Derivera varje term för sig. Vad blir derivatan av en konstant?
+# Potensregeln: \(x^n\) har derivatan \(nx^{n-1}\)
+$ f'(x)=2\cdot3x^2+4\cdot2x-0=6x^2+8x
+= \(f'(x)=6x^2+8x\).
+## 2.289
+? Derivera varje term för sig. Vad blir derivatan av en konstant?
+# Potensregeln: \(x^n\) har derivatan \(nx^{n-1}\)
+$ f'(x)=6x^5+4\cdot3x^2-0=6x^5+12x^2
+= \(f'(x)=6x^5+12x^2\).
+## 2.292
+? Derivera varje term för sig med potensregeln. Behåll tecknet framför varje term.
+# Potensregeln: \(x^n\) har derivatan \(nx^{n-1}\)
+$ f'(x)=6\cdot4x^3-3x^2+2\cdot2x=24x^3-3x^2+4x
+= \(f'(x)=24x^3-3x^2+4x\).
+## 2.293
+? Skriv \(\sqrt x\) som en potens innan du deriverar.
+# Skriv roten som en potens: \(\sqrt x=x^{1/2}\)
+$ f(x)=x^{1/2}+3x^2
+# Potensregeln: \(x^n\) har derivatan \(nx^{n-1}\)
+$ f'(x)=\frac12x^{-1/2}+3\cdot2x=\frac{1}{2\sqrt x}+6x
+= \(f'(x)=\frac{1}{2\sqrt x}+6x\).
+## 2.294
+? Skriv \(\sqrt x\) som en potens innan du deriverar.
+# Skriv roten som en potens: \(\sqrt x=x^{1/2}\)
+$ f(x)=2x^{1/2}-x
+# Potensregeln: \(x^n\) har derivatan \(nx^{n-1}\)
+$ f'(x)=2\cdot\frac12x^{-1/2}-1=\frac{1}{\sqrt x}-1
+= \(f'(x)=\frac{1}{\sqrt x}-1\).
+## 2.297
+? Potensregeln gäller även när exponenten är ett bråk. Vad är \(\frac32-1\)?
+# Potensregeln: \(x^n\) har derivatan \(nx^{n-1}\)
+$ f'(x)=\frac32x^{1/2}+2=\frac32\sqrt x+2
+= \(f'(x)=\frac32\sqrt x+2\).
+## 2.298
+? Skriv \(\sqrt x\) som en potens innan du deriverar.
+# Skriv roten som en potens: \(\sqrt x=x^{1/2}\)
+$ f(x)=4x^{1/2}-x^2
+# Potensregeln: \(x^n\) har derivatan \(nx^{n-1}\)
+$ f'(x)=4\cdot\frac12x^{-1/2}-2x=\frac{2}{\sqrt x}-2x
+= \(f'(x)=\frac{2}{\sqrt x}-2x\).
+## 2.305
+? Skriv \(\sqrt x\) som \(x^{1/2}\). Vilken potens blir \(x\cdot x^{1/2}\), och vilken blir \(\frac{1}{x^{1/2}}\)?
+# Skriv om med potenser
+$ x\sqrt x=x^1\cdot x^{1/2}=x^{3/2}
+$ \frac{3}{\sqrt x}=3x^{-1/2}
+# Potensregeln: \(x^n\) har derivatan \(nx^{n-1}\)
+$ f'(x)=\frac32x^{1/2}+3\cdot\left(-\frac12\right)x^{-3/2}=\frac32x^{1/2}-\frac32x^{-3/2}
+## 2.306
+? Dela varje term i täljaren med \(x^2\) innan du deriverar.
+# Förkorta: dela varje term med \(x^2\)
+$ f(x)=\frac{2x^4}{x^2}+\frac{6x^2}{x^2}=2x^2+6
+# Derivera term för term
+$ f'(x)=2\cdot2x+0=4x
+= \(f'(x)=4x\).
+## 2.399
+? Derivera först term för term. Sätt sedan in \(x=1\) i derivatan, inte i funktionen.
+# Potensregeln: \(x^n\) har derivatan \(nx^{n-1}\)
+$ f'(x)=3x^2+4x+1
+# Sätt in \(x=1\)
+$ f'(1)=3+4+1=8

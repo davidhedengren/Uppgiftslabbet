@@ -1,0 +1,146 @@
+## 3.171
+? Vilket tecken får integralen där grafen ligger under \(x\)-axeln? Kan en area vara negativ?
+# Integralen räknar med tecken
+Mellan \(-2\) och 0 ligger grafen under \(x\)-axeln, så bidraget är negativt. Mellan 0 och 2 ligger den över, så bidraget är positivt.
+# Beräkna integralen
+$ \int_{-2}^{2}x^3\,dx=\left[\frac{x^4}{4}\right]_{-2}^{2}=4-4=0
+# En area är aldrig negativ
+De två områdena är lika stora, och båda areorna är positiva.
+$ A=4+4=8
+Det är alltså bidragen till integralen som tar ut varandra, inte areorna.
+= Ja, integralen är 0. Men det är inte areor som tar ut varandra: delen under \(x\)-axeln räknas negativt. Den geometriska arean är 8 areaenheter.
+## 3.183
+? Var skär kurvan \(x\)-axeln? Ligger den över eller under axeln mellan nollställena?
+# Nollställen: \(x^2-a^2=0\)
+$ x=\pm a
+# Arean under \(x\)-axeln: övre minus undre funktion
+Mellan nollställena är \(x^2-a^2\) negativt.
+$ A=\int_{-a}^{a}\left(0-(x^2-a^2)\right)\,dx=\int_{-a}^{a}(a^2-x^2)\,dx
+# Beräkna integralen
+$ A=\left[a^2x-\frac{x^3}{3}\right]_{-a}^{a}=\frac{2a^3}{3}-\left(-\frac{2a^3}{3}\right)=\frac{4a^3}{3}
+# Arean ska vara \(\frac{32}{3}\)
+$ \frac{4a^3}{3}=\frac{32}{3}\quad\Leftrightarrow\quad a^3=8\quad\Leftrightarrow\quad a=2
+## 3.187
+? Vilket värde får integralen om \(f(x)\) är mindre än 3 hela tiden? Och om \(f(x)\) är större än 3 hela tiden?
+# Jämför med linjen \(y=3\)
+$ \int_0^4 3\,dx=3\cdot4=12
+Arean under grafen till \(f\) är alltså lika stor som arean under linjen \(y=3\).
+# Funktionen kan inte ligga på samma sida om linjen hela tiden
+Om \(f(x)\lt3\) för alla \(x\) blir integralen mindre än 12. Om \(f(x)\gt3\) för alla \(x\) blir den större än 12. Inget av fallen stämmer.
+# Funktionen är kontinuerlig
+Grafen kan inte hoppa över linjen \(y=3\). Den måste därför skära eller nudda linjen någonstans i intervallet.
+= Integralen är lika stor som \(3\cdot4=12\). Därför kan \(f(x)\) inte vara mindre än 3 eller större än 3 i hela intervallet. Eftersom \(f\) är kontinuerlig finns ett \(c\) där \(f(c)=3\).
+## 3.195
+# Jämför funktionerna när \(0\lt x\lt1\)
+Multiplicera olikheten \(x\lt1\) med det positiva talet \(x\).
+$ x\cdot x\lt1\cdot x\quad\Leftrightarrow\quad x^2\lt x
+# Tolka integralerna som areor
+Båda graferna ligger över \(x\)-axeln. Grafen till \(y=x^2\) ligger under grafen till \(y=x\), så arean under \(y=x^2\) är mindre.
+## 3.199
+? Lägg först ihop de två givna integralerna. Dela sedan upp den sökta integralen term för term.
+# Lägg ihop intervallen
+$ \int_0^6f(x)\,dx=\int_0^2f(x)\,dx+\int_2^6f(x)\,dx=5+(-1)=4
+# Dela upp integralen term för term
+$ \int_0^6(2f(x)+3)\,dx=2\int_0^6f(x)\,dx+\int_0^63\,dx
+# Beräkna
+$ 2\cdot4+3\cdot6=8+18=26
+= Integralen är 26.
+## 3.234
+? Bestäm parabelns nollställen. Uttryck sedan båda areorna i \(a\) och nollstället.
+# Nollställen: \(a-bx^2=0\)
+$ x^2=\frac ab\quad\Leftrightarrow\quad x=\pm\sqrt{\frac ab}
+Kalla det positiva nollstället \(r\). Då är \(br^2=a\).
+# Rektangelns area
+Bredden är \(2r\) och höjden är \(a\), parabelns största värde.
+$ R=2r\cdot a=2ar
+# Arean under parabeln
+$ A=\int_{-r}^{r}(a-bx^2)\,dx=\left[ax-\frac{bx^3}{3}\right]_{-r}^{r}=2ar-\frac{2br^3}{3}
+# Byt ut \(br^2\) mot \(a\)
+$ A=2ar-\frac{2ar}{3}=\frac{4ar}{3}
+# Bilda förhållandet
+$ \frac AR=\frac{\frac{4ar}{3}}{2ar}=\frac23
+= \(\frac AR=\frac23\).
+## 3.269
+? Hur beräknar man en bestämd integral när man känner till en primitiv funktion?
+# Integralkalkylens fundamentalsats: \(\int_a^bf(x)\,dx=F(b)-F(a)\)
+$ \int_1^5f(x)\,dx=F(5)-F(1)=11-3=8
+= Integralen är 8. Integralkalkylens fundamentalsats används.
+## 3.419
+? Vad händer med \(A(x)\) när \(x\) ökar och grafen till \(f\) ligger över \(x\)-axeln?
+# Derivatan till en integral: \(A'(x)=f(x)\)
+\(A\) är en primitiv funktion till \(f\). Därför visar tecknet på \(f(x)\) om \(A\) växer eller avtar.
+# Avläs tecknet på \(f(x)\) i figuren
+Grafen skär \(x\)-axeln för \(x=-1\) och \(x=2\).
+% A x: - -1 + 2 -
+## 3.536
+? Var skär kurvan linjen? Vilken av graferna ligger överst fram till dess?
+# Skärningspunkten: \(e^{-x}=0,2\)
+$ -x=\ln0,2\quad\Leftrightarrow\quad x=-\ln0,2=\ln5\approx1,609
+# Arean mellan graferna: övre minus undre funktion
+$ A=\int_0^{\ln5}(e^{-x}-0,2)\,dx=\left[-e^{-x}-0,2x\right]_0^{\ln5}
+# Sätt in gränserna
+$ A=(-0,2-0,2\ln5)-(-1-0)=0,8-0,2\ln5\approx0,478
+= Cirka 0,478 areaenheter.
+## 3.539
+? Bestäm skärningspunkterna med digitalt verktyg. Vilken graf ligger överst mellan dem?
+# Skärningspunkterna: \(e^{0,3x}=3x\)
+Ett digitalt verktyg ger \(x_1\approx0,373\) och \(x_2\approx11,924\).
+# Arean mellan graferna: övre minus undre funktion
+Linjen ligger över kurvan mellan skärningspunkterna.
+$ A=\int_{x_1}^{x_2}(3x-e^{0,3x})\,dx
+# Beräkna integralen digitalt
+$ A\approx97,548
+= Cirka 97,5 areaenheter.
+## 3.540
+? Bestäm den andra skärningspunkten med digitalt verktyg. Vilken graf ligger överst mellan skärningspunkterna?
+# Skärningspunkterna: \(\ln(x+1)=0,5x\)
+\(x=0\) är en lösning, eftersom \(\ln1=0\). Ett digitalt verktyg ger den andra, \(x\approx2,513\).
+# Arean mellan graferna: övre minus undre funktion
+Logaritmkurvan ligger över linjen mellan skärningspunkterna.
+$ A=\int_0^{2,513}(\ln(x+1)-0,5x)\,dx
+# Beräkna integralen digitalt
+$ A\approx0,322
+= Cirka 0,322 areaenheter.
+## 3.725
+# Skärningspunkterna: \(4-x^2=x+2\)
+$ x^2+x-2=0\quad\Rightarrow\quad x=-0,5\pm\sqrt{0,25+2}=-0,5\pm1,5
+$ x=-2\ \text{ eller }\ x=1
+# Arean mellan graferna: övre minus undre funktion
+Parabeln ligger över linjen mellan skärningspunkterna.
+$ A=\int_{-2}^{1}\left(4-x^2-(x+2)\right)\,dx=\int_{-2}^{1}(2-x-x^2)\,dx
+# Beräkna integralen
+$ A=\left[2x-\frac{x^2}{2}-\frac{x^3}{3}\right]_{-2}^{1}=\frac76-\left(-\frac{10}{3}\right)=\frac92
+## 3.775
+# Maximipunkten ger \(a\): \(f'(3)=0\)
+$ f'(x)=-2x+a
+$ -2\cdot3+a=0\quad\Leftrightarrow\quad a=6
+# Nollställen: \(-x^2+6x=0\)
+$ x(6-x)=0\quad\Leftrightarrow\quad x=0\ \text{ eller }\ x=6
+# Beräkna arean med en integral
+$ A=\int_0^6(-x^2+6x)\,dx=\left[-\frac{x^3}{3}+3x^2\right]_0^6=-72+108=36
+= Arean är 36 areaenheter.
+## 3.778
+? Var skär linjen kurvan till höger om \(y\)-axeln? Vilken graf ligger överst fram till dess?
+# Skärningspunkten: \(12-2x=x^2+3\)
+$ x^2+2x-9=0\quad\Rightarrow\quad x=-1\pm\sqrt{1+9}
+Området ligger till höger om \(y\)-axeln, så den positiva lösningen gäller.
+$ x=\sqrt{10}-1\approx2,162
+# Arean mellan graferna: övre minus undre funktion
+Linjen ligger över kurvan.
+$ A=\int_0^{\sqrt{10}-1}\left(12-2x-(x^2+3)\right)\,dx=\int_0^{\sqrt{10}-1}(9-2x-x^2)\,dx
+# Beräkna integralen
+$ A=\left[9x-x^2-\frac{x^3}{3}\right]_0^{\sqrt{10}-1}
+$ A\approx9\cdot2,1623-2,1623^2-\frac{2,1623^3}{3}\approx11,42
+= Cirka 11,4 areaenheter. Exakt är arean \(\frac{20\sqrt{10}-29}{3}\).
+## 3.784
+? Kalla den positiva skärningspunkten \(a\). Uttryck både \(k\) och arean i \(a\).
+# Skärningspunkterna: \(4-x^2=k\)
+$ x^2=4-k
+Kalla lösningarna \(x=\pm a\). Då är \(4-k=a^2\).
+# Arean mellan graferna: övre minus undre funktion
+$ A=\int_{-a}^{a}(4-x^2-k)\,dx=\int_{-a}^{a}(a^2-x^2)\,dx=\left[a^2x-\frac{x^3}{3}\right]_{-a}^{a}=\frac{4a^3}{3}
+# Arean ska vara \(\frac{16}{3}\)
+$ \frac{4a^3}{3}=\frac{16}{3}\quad\Leftrightarrow\quad a^3=4\quad\Leftrightarrow\quad a=\sqrt[3]{4}
+# Beräkna \(k=4-a^2\)
+$ k=4-\left(\sqrt[3]{4}\right)^2=4-\sqrt[3]{16}\approx1,48
+= \(k=4-\sqrt[3]{16}\approx1,48\).

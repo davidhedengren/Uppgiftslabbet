@@ -111,12 +111,12 @@ $ f''(3)=18-12=6\gt0
 $ f(1)=1-6+9+1=5
 $ f(3)=27-54+27+1=1
 ## 3.241
-# \(f''(x)\gt0\): derivatan är växande
+# \(f''(x)\gt0\): derivatan är strikt växande
 För \(x\gt0\) ökar \(f'(x)\) hela tiden. Därför kan den vara noll högst en gång.
 # Derivatan byter tecken mellan 0 och 4
 \(f'(0)=-2\) är negativt och \(f'(4)=1\) är positivt. Derivatan av ett polynom är kontinuerlig, så den måste vara noll någonstans mellan 0 och 4.
 # Tecknet går från − till +
-Där har \(f\) en minimipunkt.
+Där har \(f\) en minimipunkt. Det finns alltså exakt en extrempunkt för \(x\gt0\).
 ## 3.257
 ? Bryt ut \(4x\) ur derivatan. Jämför dina svar med figuren.
 # Möjliga extrempunkter: \(f'(x)=0\)

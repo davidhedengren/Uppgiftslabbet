@@ -32,6 +32,20 @@ regeln eller formeln. Facit skrivs om för hand, område för område, på samma
 | Absolutbelopp (`absolutbelopp`) | 15 | 2026-12-21 |
 | Andraderivatan (`andraderivatan`) | 15 | 2026-12-21 |
 | Problemlösning med derivata (`problemlosning_derivata`) | 15 | 2026-12-21 |
+| Integralberäkning (`integralberakning`) | 15 | 2026-12-21 |
+| Deriveringsregler (`deriveringsregler`) | 14 | 2026-12-21 |
+| Derivata av polynom (`derivata_polynom`) | 10 | 2026-12-21 |
+| Fler extremvärdesproblem (`fler_extremvarde`) | 13 | 2026-12-21 |
+| Största och minsta värde (`storsta_minsta`) | 12 | 2026-12-21 |
+| Primitiva funktioner med villkor (`primitiva_villkor`) | 8 | 2026-12-21 |
+| Trigonometri, tillämpningar (`trig_tillampningar`) | 14 | 2026-12-21 |
+| Geometriska summor (`geometriska_summor`) | 11 | 2026-12-21 |
+| Polynomekvationer (`polynomekvationer`) | 10 | 2026-12-21 |
+| Sinussatsen, två fall (`sinussatsen_tva_fall`) | 10 | 2026-12-21 |
+| Begreppet derivata (`begreppet_derivata`) | 10 | 2026-12-21 |
+| Polynomfunktioner (`polynomfunktioner`) | 9 | 2026-12-21 |
+| Cosinussatsen (`cosinussatsen`) | 7 | 2026-12-21 |
+| 20 mindre områden (`ma3-rubriker-ovriga`) | 58 | 2026-12-21 |
 
 ## Ändringar utöver rubrikerna
 
@@ -48,6 +62,12 @@ regeln eller formeln. Facit skrivs om för hand, område för område, på samma
   det största värdet. 4.99 saknade skala. 4.253 och 4.254 ber eleven rita området, men figuren fanns redan i uppgiften med alla hörn utsatta.
   Den ligger nu i facit. 4.172, 3.351, 3.560, 2.175 och 2.180 är också ändrade. 1.253, 1.576 och 3.232 har fått en graf i facit.
 - Nio ledtrådar gav bort svaret och är omskrivna (1.10, 1.84, 1.85, 1.145, 1.151, 1.198, 2.180, 2.226 och 2.270).
+- Rond 21: 3.197 hade största värdet 29 i facit. Rätt är \(P(6)=41\). 4.205: \(\cos C\) är 0,0039, inte 0,0041.
+- Rond 21, figurer: i 3.419 hade grafen fel tecken jämfört med facit. I 4.206, 4.28 och 4.62 stämde hörnens namn eller höjden inte med
+  texten. 4.186 och 4.195 visade bara en av punkterna, och 3.784 avslöjade svaret på skalan. Sammanlagt 18 figurer är omritade, och 4.140
+  har fått en figur i facit.
+- 3.445 var samma uppgift som 3.246. Summan är ändrad från 10 till 12, och svaret är \(6\pm2\sqrt3\).
+- Alla facit i Ma3c har nu rubriker. Namnet ”trigonometriska ettan” hör till Ma4 och används inte här; skriv sambandet i stället.
 
 ## Att ta ställning till
 

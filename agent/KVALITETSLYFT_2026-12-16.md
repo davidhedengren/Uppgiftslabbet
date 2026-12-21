@@ -466,3 +466,5 @@ Bilderna visar dagens vy bredvid förslaget. Lokala tester av Uppgiftslabbet e86
 2026-12-21, Claude. Fas 5, [Ma3, rubriker och formler i facit](MA3_RUBRIKER_2026-12-21.md), rond 19. 91 facit i optimering, funktioner och integraltillämpningar. 13 figurer omritade. Kontrollerat 98 likheter, 1 232 formler och rättningen i Kunskapsgymmet. 324 facit i Ma3 återstår.
 
 2026-12-21, Claude. Fas 5, [Ma3, rubriker och formler i facit](MA3_RUBRIKER_2026-12-21.md), rond 20. 123 facit i sju områden, från linjär optimering till problemlösning med derivata. 10 figurer rättade och 5 nya grafer i facit. Kontrollerat 102 likheter, 2 163 formler och rättningen i Kunskapsgymmet. 201 facit i Ma3 återstår.
+
+2026-12-21, Claude. Fas 5, [Ma3, rubriker och formler i facit](MA3_RUBRIKER_2026-12-21.md), rond 21. De sista 201 faciten i Ma3c. 18 figurer omritade och fel i 3.197, 3.419, 4.205 och 4.206 rättade. Kontrollerat 120 likheter, 2 619 formler och rättningen i Kunskapsgymmet. Inget facit i Ma3c saknar rubriker. Ma4 är näst på tur med 1 593 facit.

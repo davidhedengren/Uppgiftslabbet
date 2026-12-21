@@ -49,7 +49,7 @@ def main():
                 if a is None or b is None:
                     continue
                 antal += 1
-                if abs(a - b) > 0.021 * max(abs(a), abs(b), 1e-300):
+                if abs(a - b) > 0.021 * max(abs(a), abs(b), 1e-12):
                     fel += 1
                     print(uid, rad.strip(), a, b)
     print(antal, 'likheter,', fel, 'avviker')

@@ -2,10 +2,11 @@ r"""Ma3c: nya grafer i 3.363 och 3.511 (kvalitetslyftet fas 5, 2026-12-21).
 
 3.363: derivatagrafen slutade i nollstället x = 3, så det syntes inte att derivatan blir positiv efteråt.
 3.511: den tredje extrempunkten, vid x ≈ 2,2, låg utanför bilden.
-Rond 19: tolv figurer med saknade eller krockande namn, fel axlar eller fel form, och ordet mur i 3.567.
+Rond 19–21: figurer med saknade eller krockande namn, fel axlar eller fel form. FACIT innehåller figurer som bara visas i lösningen.
 
   python -X utf8 tools/ma3-figurer-2026-12-21.py [--skriv]
 """
+import math
 import os
 import re
 import sys
@@ -82,15 +83,18 @@ def diagram(kurvor, xr, yr, xsteg, ysteg, namn, xnamn, ynamn, fyll=None, extra=(
 
     def bana(p):
         return 'M ' + ' '.join(f'{X(x)} {Y(y)}' for x, y in p)
+
+    def siffra(v):
+        return f'{v:g}'.replace('-', '−').replace('.', ',')
     ut = []
-    for i in range(round((xr[1] - xr[0]) / xsteg) + 1):
+    for i in range(round((xr[1] - xr[0]) / xsteg) + 1 if xsteg else 0):
         x = xr[0] + i * xsteg
         ut += [f'<line x1="{X(x)}" y1="{O}" x2="{X(x)}" y2="{N}" stroke="#E4E3E6"/>',
-               ord_(X(x), N + 17, str(x).replace('-', '−'), '#6B6670', storlek=12)]
-    for i in range(round((yr[1] - yr[0]) / ysteg) + 1):
+               ord_(X(x), N + 17, siffra(x), '#6B6670', storlek=12)]
+    for i in range(round((yr[1] - yr[0]) / ysteg) + 1 if ysteg else 0):
         y = yr[0] + i * ysteg
         ut += [f'<line x1="{V}" y1="{Y(y)}" x2="{H}" y2="{Y(y)}" stroke="#E4E3E6"/>',
-               ord_(V - 7, Y(y) + 4, str(y).replace('-', '−'), '#6B6670', 'end', storlek=12)]
+               ord_(V - 7, Y(y) + 4, siffra(y), '#6B6670', 'end', storlek=12)]
     if fyll:
         ut.append(f'<path d="{bana(fyll)} Z" fill="#2D70B3" fill-opacity="0.15"/>')
     ut += [f'<line x1="{V}" y1="{Y(max(0, yr[0]))}" x2="{H}" y2="{Y(max(0, yr[0]))}" stroke="#2B2527" stroke-width="1.5"/>',
@@ -174,7 +178,8 @@ NYA |= {
 # 3.506 har två figurer. Den första saknade namnet på y-axeln
 FORSTA = {'3.506': diagram([(punkter(lambda s: 2 * s, 0, 3, 1), BLÅ, '', (0, 0))], (0, 3), (0, 7), 1, 1, 'Kraft som funktion av sträcka.',
                            'sträcka (m)', 'kraft (N)')}
-TEXT = {'3.567': ('>vägg</text>', '>mur</text>')}
+TEXT = {'3.567': ('>vägg</text>', '>mur</text>'),
+        '3.445': ('två positiva tal är 10.', 'två positiva tal är 12.')}  # samma uppgift som 3.246 förut
 
 
 def omrade(horn, xr, yr, xsteg, ysteg, namn, visa_horn, linjer=()):
@@ -212,6 +217,129 @@ FACIT = {
     '1.576': diagram([(punkter(lambda x: x * x - 4 * x, -0.7, 4.7), BLÅ, 'y = f(x)', (3.2, 1.6)), ([(2, -5), (2, 4)], '#6B6670', 'x = 2', (2.45, 3.2))],
                      (-1, 5), (-5, 4), 1, 1, 'Parabeln med symmetrilinjen x = 2 och de två punkterna på samma höjd.', 'x', 'y',
                      extra=[(1.5, -3.75, '', 0, 0), (2.5, -3.75, '', 0, 0)]),
+}
+def geometri(horn, namn, streck, vinklar=(), ord_vid=(), b=330, h=240, marg=42, prickar=(), extra=''):
+    """Trianglar i egna mått. horn: namn → (x, y, etikettens dx, dy). streck: (från, till, färg, text, dx, dy, streckad).
+    vinklar: (vid, mot, mot, radie, text)."""
+    xs, ys = [p[0] for p in horn.values()], [p[1] for p in horn.values()]
+    skala = min((b - 2 * marg) / (max(xs) - min(xs)), (h - 2 * marg) / (max(ys) - min(ys)))
+    mx, my = (b - skala * (max(xs) - min(xs))) / 2, (h - skala * (max(ys) - min(ys))) / 2
+
+    def P(n):
+        x, y = horn[n][:2] if isinstance(n, str) else n
+        return mx + (x - min(xs)) * skala, h - my - (y - min(ys)) * skala
+    ut = []
+    for f, t, farg, text, dx, dy, streckad in streck:
+        (x1, y1), (x2, y2) = P(f), P(t)
+        ut.append(f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{farg}" stroke-width="{1.5 if streckad else 2.2}"'
+                  + (' stroke-dasharray="5 4"' if streckad else '') + '/>')
+        if text:
+            ut.append(ord_(round((x1 + x2) / 2 + dx, 1), round((y1 + y2) / 2 + dy, 1), text, farg))
+    for vid, m1, m2, r, text in vinklar:
+        x, y = P(vid)
+        v1, v2 = (math.atan2(y - P(m)[1], P(m)[0] - x) for m in (m1, m2))
+        if (v2 - v1) % (2 * math.pi) > math.pi:
+            v1, v2 = v2, v1
+        bred = (v2 - v1) % (2 * math.pi)
+        if text == 'rät':
+            c = [(x + 11 * math.cos(v), y - 11 * math.sin(v)) for v in (v1, v2)]
+            ut.append(f'<path d="M {c[0][0]:.1f} {c[0][1]:.1f} L {c[0][0] + c[1][0] - x:.1f} {c[0][1] + c[1][1] - y:.1f} L {c[1][0]:.1f} {c[1][1]:.1f}" '
+                      'fill="none" stroke="#2B2527" stroke-width="1.2"/>')
+            continue
+        ut.append(f'<path d="M {x + r * math.cos(v1):.1f} {y - r * math.sin(v1):.1f} A {r} {r} 0 0 0 {x + r * math.cos(v2):.1f} {y - r * math.sin(v2):.1f}" '
+                  'fill="none" stroke="#2B2527" stroke-width="1.2"/>')
+        m, d = v1 + bred / 2, r + 15
+        ut.append(ord_(round(x + d * math.cos(m), 1), round(y - d * math.sin(m) + 4, 1), text, storlek=12))
+    for n, v in horn.items():
+        if len(v) == 4:
+            x, y = P(n)
+            if n in prickar:
+                ut.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.5" fill="#2B2527"/>')
+            ut.append(ord_(round(x + v[2], 1), round(y + v[3], 1), n))
+    return ram(b, h, namn, *ut)
+
+
+def tva_trianglar(vinkel, langd, mot, namn, topp, bas, text_langd, text_mot):
+    """Tvåfallet: hörnet A med given vinkel, sidan langd upp till topp och sidan mot ner till baslinjen på två ställen."""
+    v = math.radians(vinkel)
+    x, y = langd * math.cos(v), langd * math.sin(v)
+    d = math.sqrt(mot ** 2 - y ** 2)
+    return geometri({'A': (0, 0, -12, 14), topp: (x, y, 0, -9), bas + '₁': (x + d, 0, 6, 18), bas + '₂': (x - d, 0, 0, 18), 'ände': (x + d + langd * .12, 0)}, namn,
+                    [('A', 'ände', '#2B2527', '', 0, 0, False), ('A', topp, '#2B2527', text_langd, -30, -6, False),
+                     (topp, bas + '₁', RÖD, text_mot, 32, -4, False), (topp, bas + '₂', BLÅ, '', 0, 0, False)],
+                    [('A', bas + '₁', topp, 24, f'{vinkel}°')], prickar=('A', topp, bas + '₁', bas + '₂'), h=220)
+
+
+def enhetscirkel(punkt, namn, *extra):
+    """Enhetscirkel med radier. punkt: (vinkel, etikett, dx, dy). Vinkelbågarna ritas för sig."""
+    X, Y, R = 165, 140, 100
+    ut = [f'<circle cx="{X}" cy="{Y}" r="{R}" fill="none" stroke="#6B6670" stroke-width="1.6"/>',
+          f'<line x1="{X - 125}" y1="{Y}" x2="{X + 125}" y2="{Y}" stroke="#2B2527" stroke-width="1.4"/>',
+          f'<line x1="{X}" y1="{Y + 120}" x2="{X}" y2="{Y - 120}" stroke="#2B2527" stroke-width="1.4"/>',
+          ord_(X + 134, Y + 4, 'x', kursiv=True), ord_(X, Y - 124, 'y', kursiv=True)]
+    for v, text, dx, dy, farg, bage, bagtext in punkt:
+        w = math.radians(v)
+        x, y = X + R * math.cos(w), Y - R * math.sin(w)
+        ut += [f'<line x1="{X}" y1="{Y}" x2="{x:.1f}" y2="{y:.1f}" stroke="{farg}" stroke-width="2.2"/>',
+               f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4" fill="{farg}"/>', ord_(round(x + dx, 1), round(y + dy, 1), text, farg)]
+        if bage:
+            m = math.radians(v / 2)
+            ut += [f'<path d="M {X + bage} {Y} A {bage} {bage} 0 0 0 {X + bage * math.cos(w):.1f} {Y - bage * math.sin(w):.1f}" fill="none" stroke="{farg}" stroke-width="1.3"/>',
+                   ord_(round(X + (bage + 14) * math.cos(m), 1), round(Y - (bage + 14) * math.sin(m) + 4, 1), bagtext, farg, storlek=12)]
+    return ram(330, 280, namn, *ut, *extra)
+
+
+MÖRK = '#2B2527'
+_r = math.sqrt(10) - 1
+NYA |= {
+    '3.234': diagram([(punkter(lambda x: 4 - x * x, -2.25, 2.25), RÖD, 'y = a − bx²', (3.02, 2.2)), ([(-2, 0), (-2, 4), (2, 4), (2, 0)], BLÅ, '', (0, 0))],
+                     (-3.4, 3.4), (-1.2, 5), None, None, 'Parabel och omslutande rektangel. Rektangelns övre sida går genom parabelns maximipunkt.', 'x', 'y',
+                     fyll=punkter(lambda x: 4 - x * x, -2, 2)),
+    '3.419': diagram([(punkter(lambda x: -(x + 1) * (x - 2), -2, 3), BLÅ, 'y = f(x)', (1.95, 2.0))], (-4, 5), (-4, 3), 1, 1,
+                     'Graf till f. Den skär x-axeln vid x = −1 och x = 2 och ligger över axeln mellan dem.', 'x', 'y'),
+    '3.536': diagram([(punkter(lambda x: math.exp(-x), 0, 3), BLÅ, 'y = e<tspan dy="-5" font-size="10">−x</tspan>', (0.9, 0.6)), ([(0, .2), (3, .2)], RÖD, 'y = 0,2', (2.6, 0.24))], (0, 3), (0, 1.2), 1, 0.2,
+                     'Exponentialkurva och horisontell linje. Området mellan dem och y-axeln är skuggat.', 'x', 'y',
+                     fyll=punkter(lambda x: math.exp(-x), 0, math.log(5)) + [(0, .2)]),
+    '3.539': diagram([(punkter(lambda x: math.exp(.3 * x), 0, 13), BLÅ, 'y = e<tspan dy="-5" font-size="10">0,3x</tspan>', (11.2, 14)), ([(0, 0), (14, 42)], RÖD, 'y = 3x', (6.2, 24))], (0, 14), (0, 50), 2, 10,
+                     'Exponentialkurva och linje med två positiva skärningar. Området mellan dem är skuggat.', 'x', 'y',
+                     fyll=punkter(lambda x: math.exp(.3 * x), 0.373, 11.924)),
+    '3.540': diagram([(punkter(lambda x: math.log(x + 1), 0, 3.4), BLÅ, 'y = ln(x + 1)', (0.95, 1.05)), ([(0, 0), (3.4, 1.7)], RÖD, 'y = 0,5x', (1.95, 0.7))], (0, 4), (0, 2), 1, 0.5,
+                     'Logaritmkurva och linje. Området mellan dem är skuggat.', 'x', 'y', fyll=punkter(lambda x: math.log(x + 1), 0, 2.513)),
+    '3.725': diagram([(punkter(lambda x: 4 - x * x, -2.4, 2.4), BLÅ, 'y = 4 − x²', (-2.1, 3.3)), ([(-3, -1), (3, 5)], RÖD, 'y = x + 2', (2.2, 3.2))], (-3, 3), (-2, 5), 1, 1,
+                     'Området mellan parabeln y = 4 − x² och linjen y = x + 2 är skuggat.', 'x', 'y', fyll=punkter(lambda x: 4 - x * x, -2, 1)),
+    '3.778': diagram([(punkter(lambda x: x * x + 3, 0, 3.2), BLÅ, 'y = x² + 3', (3.5, 10.4)), ([(0, 12), (4, 4)], RÖD, 'y = 12 − 2x', (1.35, 11))], (0, 4), (0, 14), 1, 2,
+                     'Området mellan y-axeln, linjen y = 12 − 2x och kurvan y = x² + 3 är skuggat.', 'x', 'y',
+                     fyll=punkter(lambda x: x * x + 3, 0, _r) + [(0, 12)]),
+    '3.784': diagram([(punkter(lambda x: 4 - x * x, -2.25, 2.25), BLÅ, 'y = 4 − x²', (2.2, 2.7)), ([(-3, 1.48), (3, 1.48)], RÖD, 'y = k', (2.7, 1.62))], (-3, 3), (-1, 5), None, None,
+                     'Området mellan parabeln y = 4 − x² och den horisontella linjen y = k är skuggat.', 'x', 'y', fyll=punkter(lambda x: 4 - x * x, -math.sqrt(2.52), math.sqrt(2.52))),
+    '3.576': diagram([(punkter(lambda x: x * x + 2, -2.8, 2.8), BLÅ, 'y = x² + 2', (1.3, 8.2))], (-3, 3), (0, 10), 1, 2,
+                     'Parabeln y = x² + 2 och punkten (0, 6).', 'x', 'y', extra=[(0, 6, '(0, 6)', 10, 4)]),
+    '3.403': diagram([(punkter(lambda t: t ** 3 - 9 * t * t + 24 * t, 0, 6), BLÅ, 's₁', (5.72, 20)), ([(0, 0), (6, 48)], RÖD, 's₂', (4.6, 41))], (0, 6), (0, 50), 1, 10,
+                     'Två cyklisters sträcka i kilometer som funktion av tiden i timmar.', 'tid (h)', 'sträcka (km)'),
+    '4.248': geometri({'A': (0, 0, -12, 14), 'B': (120, 0, 12, 14), 'T': (81.56, 90.57, 0, -9)}, 'Triangel med tornet T och de två mätpunkterna A och B.',
+                      [('A', 'B', MÖRK, '120 m', 0, 18, False), ('A', 'T', MÖRK, '', 0, 0, False), ('B', 'T', MÖRK, '', 0, 0, False)],
+                      [('A', 'B', 'T', 24, '48°'), ('B', 'A', 'T', 22, '67°')], prickar=('A', 'B', 'T'), h=250),
+    '4.250': geometri({'fot': (35, 0), 'topp': (35, 56), 'öga': (0, 0)}, 'Mast och höjdvinkel. Punkten på marken ligger 35 m från mastens fot.',
+                      [('öga', 'fot', MÖRK, '35 m', 0, 20, False), ('fot', 'topp', BLÅ, 'h', 14, 4, False), ('öga', 'topp', MÖRK, '', 0, 0, True)],
+                      [('öga', 'fot', 'topp', 24, '58°'), ('fot', 'öga', 'topp', 0, 'rät')], h=270),
+    '4.47': tva_trianglar(35, 14, 10, 'Två möjliga trianglar med vinkeln 35° och sidorna 14 cm och 10 cm.', 'C', 'B', 'b = 14 cm', 'a = 10 cm'),
+    '4.206': tva_trianglar(37, 4.4, 3.2, 'Två möjliga trianglar med samma givna vinkel och två sidor.', 'B', 'C', '4,4 cm', '3,2 cm'),
+    '4.28': geometri({'C': (0, 0, -12, 14), 'B': (9, 0, 12, 14), 'A': (4, 6, 0, -9), 'D': (4, 0)}, 'Triangel med vinkeln C, sidorna a och b samt höjden h mot sidan a.',
+                     [('C', 'B', MÖRK, 'a', 0, 20, False), ('C', 'A', MÖRK, 'b', -12, -4, False), ('B', 'A', MÖRK, 'c', 12, -4, False), ('A', 'D', BLÅ, 'h', 10, 4, True)],
+                     [('C', 'B', 'A', 24, 'C'), ('D', 'B', 'A', 0, 'rät')]),
+    '4.62': geometri({'C': (0, 0, -12, 14), 'A': (9, 0, 12, 14), 'B': (4, 6, 0, -9), 'D': (4, 0)}, 'Triangel ABC med höjden från B mot sidan AC.',
+                     [('C', 'A', MÖRK, 'b', 0, 20, False), ('C', 'B', MÖRK, 'a', -12, -4, False), ('A', 'B', MÖRK, 'c', 12, -4, False), ('B', 'D', BLÅ, '', 0, 0, True)],
+                     [('C', 'A', 'B', 24, 'C'), ('D', 'A', 'B', 0, 'rät')]),
+    '4.186': enhetscirkel([(40, 'P', 13, -4, BLÅ, 42, 'v'), (140, 'Q', -13, -4, RÖD, 24, '')], 'Enhetscirkel med punkten P för vinkeln v och punkten Q för vinkeln 180° − v.',
+                          ord_(199, 90, '180° − v', RÖD, storlek=12)),
+    '4.195': enhetscirkel([(112.62, 'P', -8, -9, BLÅ, 28, 'v'), (292.62, 'Q', 8, 17, RÖD, 0, '')],
+                          'Enhetscirkel med punkten P i andra kvadranten för vinkeln v och den diametralt motsatta punkten Q.'),
+}
+FACIT |= {
+    '4.140': geometri({'C': (0, 0, 0, 18), 'B': (7, 0, 12, 14), 'A': (-3, 5, 0, -9), 'D': (-3, 0)}, 'Trubbvinklig triangel där höjden från A mot förlängningen av sidan a ligger utanför triangeln.',
+                      [('C', 'B', MÖRK, 'a', 0, 20, False), ('C', 'A', MÖRK, 'b', 12, 0, False), ('B', 'A', MÖRK, 'c', 8, -8, False),
+                       ('A', 'D', BLÅ, 'h', -11, 4, True), ('D', 'C', '#6B6670', '', 0, 0, True)],
+                      [('C', 'B', 'A', 18, 'C'), ('D', 'C', 'A', 0, 'rät')]),
 }
 # Uppgifter där eleven själv ska rita området: figuren flyttas till facit
 UTAN = ('4.253', '4.254')
