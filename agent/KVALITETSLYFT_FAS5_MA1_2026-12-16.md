@@ -2120,3 +2120,32 @@ Kontroller:
   som läser Ma1-banken ger samma resultat som före ändringen.
 
 Nästa: `intervall`.
+
+## `intervall` (55 uppgifter, 2026-12-21)
+
+Byggskript: `tools/bygg-fas5-ma1-intervall-2026-12-21.py`. 45 av 55 uppgifter är ändrade.
+
+- **Trasiga formler.** Facit i 1.06, 1.53, 1.54, 1.126, 1.226 och 1.1069 hade rått `<` framför en bokstav, till exempel
+  `\[1<x\le7\]`. Webbläsaren läste `<x…` som början på en tagg, så formeln och svaret försvann. Facit med rått `<`
+  eller `>` i formler (även 1.51, 1.122, 1.124, 1.231, 1.933, 1.935, 1.936, 1.938 och 1.1068) är omskrivna med `\lt`
+  och `\gt`. Den gemensamma regelrubriken ”Olikhetstecken: < och > utesluter gränsen …” är ersatt med en rubrik för varje
+  gräns, till exempel ”Högst 7: gränsen 7 ingår”, och ett steg som skriver båda gränserna i en olikhet.
+  Samma fel finns utanför området i Ma1 1.278 och 1.280 (`linjara_olikheter`, nästa område) och 2.81
+  (`definitionsmangd_vardemangd`), och i Fy1 3.153.
+- 29 facit var punktlistor utan rubriker: 1.50, 1.52, 1.55–1.57, 1.117–1.119, 1.121, 1.123, 1.125, 1.227–1.230,
+  1.232–1.235, 1.447–1.450, 1.934, 1.939 och 1.1064–1.1067. De har nu steglistor. Resonemangsuppgifterna (1.56, 1.119,
+  1.447, 1.448 och 1.450) har ett steg för varje fall och ett steg som visar att villkoren räcker. Raderna
+  ”Kontrollera att du …” är borta.
+- Delade ledtrådar i 1.1064–1.1066 och 1.1067–1.1069 är utbytta mot egna.
+- ”Har han rätt?” i 1.123 blir ”Har Hampus rätt?”, och ”eleven” i facit och ledtråd i 1.227 och 1.229 blir Lisa och
+  Viggo.
+- 1.1555: raden med båda intervallen och `\qquad` är delad, och rubriken ”Skriv intervallen” säger vad som läses av.
+- Svaren är oförändrade.
+
+Kontroller:
+- `kg-fler.cjs` på de 45 ändrade uppgifterna gav 0 fel (45 kort).
+- Mobil och dator med lösning: inga breda rader.
+- Validatorn gav inga nya fynd (51 och 139).
+- Testerna som läser Ma1-banken ger samma resultat som före ändringen.
+
+Nästa: `linjara_olikheter`.

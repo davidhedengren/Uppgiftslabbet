@@ -1461,3 +1461,22 @@ test('ekv_problemlosning: rubriker i alla steg, egna ledtrådar och könsneutral
   // Felsvaren i 1.1380 förklaras, inte bara räknas upp.
   for (const a of id('1.1380').alternativ) if (!a.ratt) assert.ok(a.kommentar.length > 25, a.txt);
 });
+
+test('intervall: inga råa olikhetstecken i formler, rubriker i alla steg och egna ledtrådar', () => {
+  const omr = bank.filter(q => q.omr === 'intervall');
+  assert.equal(omr.length, 55);
+  const lt = new Map();
+  for (const q of omr) {
+    assert.doesNotMatch(JSON.stringify(q), /\b(han|hon|Han|Hon|hans|hennes|[Ee]leven|[Ee]levens)\b/, q.id);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      // \[1<x\le7\] tolkades som en tagg i webbläsaren, så formeln försvann.
+      for (const m of s.matchAll(/\\\[(.*?)\\\]|\\\((.*?)\\\)/g)) assert.doesNotMatch(m[1] || m[2] || '', /[<>]/, q.id);
+      assert.ok((s.match(/<li>/g) || []).length > 0, q.id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/class="facit-rubrik"/g) || []).length, q.id);
+      assert.doesNotMatch(s, /Olikhetstecken: < och >|Kontrollera ditt resonemang|Kontrollera att du|Steg \d:|\\qquad/, q.id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(q.id + (d.etikett || ''))); }
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+});
