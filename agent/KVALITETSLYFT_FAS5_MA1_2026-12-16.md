@@ -2440,3 +2440,34 @@ Kontroller:
 - Testerna som läser Ma1-banken ger samma resultat som före ändringen.
 
 Nästa: `representationer`, andra delen (2.660–2.752).
+
+## `representationer`, andra delen: 2.660–2.752 (79 uppgifter, 2026-12-21)
+
+Skript: `tools/bygg-fas5-ma1-representationer-b-2026-12-21.py`. 70 av 79 uppgifter ändrade.
+
+Serien hade redan steglistor men samma rubriker och ledtrådar i många uppgifter.
+
+- Mallrubriker är utbytta mot rubriker för just uppgiften:
+  - ”Kontrollera talparen” (23 uppgifter) blev till exempel ”Alla kolumner stämmer med \(y=240+35x\)”, eller ”Alla fyra
+    punkterna ligger på grafen” när tabellen fylls i från en graf.
+  - ”Läs av två punkter på grafen” blev ”Grafen går genom \((0,\ 3)\) och \((1,\ 5)\)”.
+  - ”Läs av värdetabellen” blev ”Använd kolumnerna …”.
+  - ”Läs av koordinaterna” blev ”Linjerna möts där …”.
+  - ”a) Skriv formeln” blev till exempel ”a) ”Två mer än \(x\)” blir \(x+2\)”.
+  - ”b) Läs av skärningspunkten” blev ”b) Linjerna möts i …”.
+  - ”Lös ekvationen” i delkorten blev ”Lös \(12-2x=2\)”.
+- 61 ledtrådar som var lika i flera uppgifter, eller i båda delkorten, har ersatts med ledtrådar för just uppgiften.
+- Fel: 2.719 angav skärningspunkten som \((-0,1)\) och \(x=-0\). Det är nu \((0,\ 1)\). (Ma1 2.422 i ett annat område
+  skriver \((-0,5)\) i stället för \(-0{,}5\). Det rättas när det området görs.)
+- 2.670: ”Ett av hennes \(y\)-värden” blev ”Ett av \(y\)-värdena”. 2.688: ”har han lagt ihop” blev ”har Ali lagt ihop”.
+- Orörda: 2.661, 2.663, 2.676, 2.680, 2.705, 2.723, 2.729, 2.745 och 2.752, som redan hade egna rubriker och
+  ledtrådar.
+- Svaren är oförändrade.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel på de 70 ändrade uppgifterna (82 kort).
+- Lösningarna visades på mobil och dator, och inga rader var för breda. 2.719 är granskad i mobilbild.
+- Validatorn gav inga nya fynd (51 och 139).
+- Testerna som läser Ma1-banken ger samma resultat som före ändringen.
+
+Nästa: `representationer`, tredje delen (2.765–2.822).

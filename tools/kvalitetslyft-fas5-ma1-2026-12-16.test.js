@@ -1671,3 +1671,22 @@ test('representationer (2.02–2.650, 6.10–6.82): steglistor med egna rubriker
   for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
   assert.match(bank.find(q => q.id === '2.446').spelDelar[1].t, /Du kan använda att \\\(s\(t\)=40\+70t\\\)/);
 });
+
+test('representationer (2.660–2.752): rubriker och ledtrådar för just uppgiften', () => {
+  const omr = bank.filter(q => q.omr === 'representationer' && q.id.startsWith('2.') && Number(q.id.split('.')[1]) >= 660 && Number(q.id.split('.')[1]) <= 752);
+  assert.equal(omr.length, 79);
+  const lt = new Map();
+  const mall = /facit-rubrik">(Kontrollera talparen|Läs av två punkter på grafen|Läs av värdetabellen|Läs av koordinaterna|Läs av talparet|a\) Skriv formeln|b\) Beräkna värdena|c\) Rita grafen|a\) Bestäm två punkter på varje linje|b\) Läs av skärningspunkten|Tolka sambandet|Lös ekvationen|Läs av grafen|Kontrollera hela värdetabellen)</;
+  for (const q of omr) {
+    assert.doesNotMatch(JSON.stringify(q), /\b(han|hon|Han|Hon|hans|hennes|[Ee]leven|[Ee]levens)\b/, q.id);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.doesNotMatch(s, mall, q.id);
+      assert.doesNotMatch(s, /-0[,)\\]/, q.id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/class="facit-rubrik"/g) || []).length, q.id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(q.id + (d.etikett || ''))); }
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+  assert.match(bank.find(q => q.id === '2.719').s, /\\\(\(0,\\ 1\)\\\)/);
+});
