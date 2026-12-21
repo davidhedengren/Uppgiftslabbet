@@ -4115,3 +4115,5 @@ Ma1a linjära funktioner 2.823–2.878 (2026-12-18). Läraren vill ha korta ruti
 Ma1, spårval för 99 uppgifter (2026-12-18). Läraren valde att reservera de äldre uppgifterna med riktningskoefficient, funktionsvärde eller funktionsuttryck i elevtext, ledtråd eller facit för Ma1b och Ma1c. Använd k, m och y i enkla uppgifter för Ma1a. Bevara befintlig spelstatus när kursfältet ändras. [Urval och kontroller](MA1_FUNKTIONSTERMER_2026-12-18.md).
 
 Ma1, linjer och priser (2026-12-18). Läraren vill använda x och y i gemensamma nybörjaruppgifter i alla tre spår. Skriv exempelvis ”Vad kostar varje extra timme?” eller ”Skriv en formel för priset y kr om du åker x kilometer.” Undvik ”kostnadsfunktion” och K(x) även i ledtrådar och facit. [Urval och kontroller](MA1_XY_2026-12-18.md).
+
+Ma1 5.672 och Ma3 1.1568 (2026-12-21). Ange riktningen i frågan när minsta resultatet för två åtskilda intervall avser en ökning. I 1.1568 behöver eleven välja uttryck före insättning. Visa villkoren på varsin rad och använd träningsnivå 2. [Beslut och jämförelser](FELRAPPORTER_2026-12-21_0824.md).
