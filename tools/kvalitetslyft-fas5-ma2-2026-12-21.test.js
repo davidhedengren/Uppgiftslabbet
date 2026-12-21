@@ -627,3 +627,17 @@ test('konjugatregeln (1.1112–1.1222): regeln utskriven i rubriken, inga gather
   assert.doesNotMatch(id('1.1122').ledtrad, / som a | som b /);
   assert.deepEqual(id('1.1120').rättSvar, [7, 4]);
 });
+
+test('konjugatregeln (1.1273–1.1304): specifika rubriker, inga aligned eller ⇒, A och B när variabeln heter a', () => {
+  for (let n = 1273; n <= 1304; n++) {
+    const x = '1.' + n, q = id(x);
+    assert.equal(q.omr, 'konjugatregeln', x);
+    granskat(q);
+    const steg = q.s.split('<li>').length - 1;
+    assert.equal((q.s.match(/facit-rubrik/g) || []).length, steg, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\qquad|aligned|gathered|Förenkla parenteserna|Räkna parenteserna först|Konjugatregeln igen|Och en gång till|facit-rubrik">Talen</, x);
+  }
+  for (const x of ['1.1274', '1.1301']) assert.match(id(x).s, /\(A\+B\)\(A-B\)=A\^2-B\^2/, x);
+  for (const x of ['1.1295', '1.1296', '1.1303']) assert.doesNotMatch(id(x).ledtrad, / a och b| a² − b²|emellan de två udda talen n\./, x);
+  assert.deepEqual(id('1.1303').rättSvar, [49, 51]);
+});

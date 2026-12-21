@@ -847,4 +847,29 @@ Kontroller:
 - Validatorn gav inga nya fynd.
 - Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
 
-Nästa: `konjugatregeln` 1.1273–1.1304.
+Nästa: `konjugatregeln` 1.1273–1.1304, se nedan.
+
+## `konjugatregeln`, tredje delen: 1.1273–1.1304
+
+Byggskript: `tools/bygg-fas5-ma2-konjugatregeln-c-2026-12-21.py`. Alla 32 uppgifter är omskrivna, och alla svar är
+omräknade och oförändrade.
+
+- Facit hade redan regeln i rubriken men också allmänna rubriker (”Förenkla parenteserna”, ”Räkna parenteserna
+  först”, ”Konjugatregeln igen”, ”Och en gång till”, ”Lös ut \(x\)”, ”Talen”). Nu säger varje rubrik vad som händer,
+  till exempel ”Summan är 100 och skillnaden 50” eller ”Samma regel med \(A=a^2\) och \(B=4\)”.
+- I 1.1274 och 1.1301 heter variabeln \(a\), så regeln skrivs med \(A\) och \(B\). Samma sak gäller när regeln
+  används baklänges på hela parenteser (1.1295, 1.1296, 1.1298).
+- aligned-block, ⇒, \qquad-par och långa rader med flera likhetstecken är uppdelade.
+- Faktoriseringarna och ekvationerna har fått en kontroll, till exempel \(x=1\) i 1.1287 och 1.1300.
+- Det äldre testet `ma2-konjugatregeln-2026-12-09.test.js` (rubrik med formel, ledtråd på minst 25 tecken, inga
+  förbjudna ord) går igenom.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (32 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Området `konjugatregeln` är klart: 77 uppgifter, alla omskrivna.
+
+Nästa: `kvadreringsreglerna`.
