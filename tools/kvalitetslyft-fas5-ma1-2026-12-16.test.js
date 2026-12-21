@@ -1215,3 +1215,25 @@ test('overslag_grunder: rubriker i alla steg, inga mallrubriker och egna ledtrå
   assert.doesNotMatch(text(id('0.194').t), /49/);
   assert.match(text(id('0.919').s), /Wilmas svar/); assert.match(text(id('0.1008').s), /Jespers svar/);
 });
+
+test('enhetsbyten: rubriker i alla steg, inga mallrubriker och egna ledtrådar', () => {
+  const omr = bank.filter(q => q.omr === 'enhetsbyten');
+  assert.equal(omr.length, 149);
+  const lt = new Map();
+  for (const q of omr) {
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = (d.s || '').replace(/<ul>[\s\S]*?<\/ul>/g, '');
+      assert.ok((s.match(/<li>/g) || []).length > 0, q.id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/class="facit-rubrik"/g) || []).length, q.id);
+      assert.doesNotMatch(s, /Använd sambandet mellan enheterna|Omvandla talvärdet|Enhetsbyte: 1 km = 1 000 m|\\qquad|\b[Ee]levens?\b/, q.id);
+      assert.doesNotMatch(text(d.t), /Svara (i|med)|\bhans\b|\bhon\b/, q.id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(q.id)); }
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+  // 0.746 och 0.748 var kopior av 0.1353 a (3,5 km) och 0.220 (2,4 h).
+  assert.equal(id('0.746').rättSvar, 2.6 * 1000);
+  assert.equal(id('0.748').rättSvar, Math.round(3.2 * 60));
+  assert.match(text(id('0.568').s), /Emils/);
+  assert.equal(id('0.572').rättSvar, 7.85);
+});

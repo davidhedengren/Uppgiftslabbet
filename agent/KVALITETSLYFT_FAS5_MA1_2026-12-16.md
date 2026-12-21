@@ -1755,4 +1755,31 @@ Kontroller:
 - Validatorn gav inga nya fynd (51 och 139).
 - Testerna som läser Ma1-banken ger samma resultat som före ändringen.
 
-Nästa: `enhetsbyten`.
+## `enhetsbyten` (149 uppgifter, 2026-12-21)
+
+Byggskript: `tools/bygg-fas5-ma1-enhetsbyten-2026-12-21.py`. 116 av 149 uppgifter är ändrade.
+
+- 51 enkla omvandlingar hade mallrubrikerna ”Använd sambandet mellan enheterna” och ”Omvandla talvärdet”. Nu står
+  sambandet i den första rubriken (”1 m = 100 cm”), och den andra säger åt vilket håll talet ändras (”Centimeter är
+  mindre, så talet 3,4 blir större”). Samma gäller 0.570, 0.749 och 0.750.
+- Mallrubriken ”Enhetsbyte: 1 km = 1 000 m, 1 kg = 1 000 g, 1 h = 60 min …” stod i åtta uppgifter och är ersatt.
+- Ett trettiotal facit saknade rubriker, bland annat 0.310, 0.500–0.588 (resonemangen) och provvarianterna 0.1094–0.1096,
+  0.1118–0.1120, 0.1124–0.1126, 0.1136–0.1138 och 0.1145–0.1147. I 0.1118–0.1120 avslöjar a-facit inte längre den
+  kortaste längden som b frågar efter.
+- 0.746 var samma uppgift som 0.1353 a (3,5 km i meter) och 0.748 samma som 0.220 (2,4 h i minuter). De använder nu
+  2,6 km och 3,2 h.
+- ”Eleven” och ”elevens” i facit heter nu Moa (0.411), Ida (0.576), Emil (0.568), Filip (0.585) och Sara (0.558).
+  0.568 skrev ”hans svar”, 0.582 och 0.1124 ”cyklar hon” och 0.586 ”hon”.
+- Breda rader med `\qquad` i 0.312, 0.513, 0.559, 0.570, 0.572 och 0.587 är delade för mobilen.
+- Delade ledtrådar och mallledtrådarna ”Hur många … motsvarar en enhet av den givna sorten?” är ersatta med egna.
+- Låsta värden behålls: alternativen i 0.540, 0.560 och 0.562 med `kgInstruktion`, verktygen i 0.1126 och rubrikerna
+  med siffror i mängdträningen 0.1353–0.1362.
+
+Kontroller:
+- `kg-fler.cjs` på alla 149 uppgifter (185 kort) gav 0 fel. Svaren provades för 0.746, 0.748 och 0.1146.
+- Mobil och dator med lösning (117 kort) gav inga breda rader efter delningarna. Genomlästa skärmbilder: 0.572 och
+  0.1119 b.
+- Validatorn gav inga nya fynd (51 och 139).
+- Testerna som läser Ma1-banken ger samma resultat som före ändringen.
+
+Nästa: `tiopotenser_prefix`.
