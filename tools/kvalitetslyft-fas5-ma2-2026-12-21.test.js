@@ -595,3 +595,19 @@ test('multiplicera parenteser (1.1305–1.1336): ingen mallrubrik (a+b)(c+d), ra
   assert.deepEqual(id('1.1336').rättSvar, [2, 3, 8]);
   assert.deepEqual(id('1.1332').rättSvar, [5, 3]);
 });
+
+test('konjugatregeln (1.07–1.674): rubriker i alla steg, egna ledtrådar, inga boxed eller ⇒', () => {
+  const ids = ['1.07', '1.08', '1.09', '1.20', '1.21', '1.22', '1.42', '1.68', '1.84', '1.120', '1.245', '1.246', '1.247',
+    '1.248', '1.277', '1.278', '2.666', '2.667', '2.670', '2.671', '2.672', '1.332', '1.333', '1.338', '1.339', '1.674'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'konjugatregeln', x);
+    granskat(q);
+    const steg = q.s.split('<li>').length - 1;
+    assert.equal((q.s.match(/facit-rubrik/g) || []).length, steg, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\qquad|\\boxed|aligned|gathered|Alltså|1,000,000/, x);
+    assert.doesNotMatch(q.ledtrad, /Leta efter två uttryck|Leta efter en kvadreringsregel/, x);
+    assert.doesNotMatch(q.t, /Endast svar|x>3/, x);
+  }
+  assert.match(id('1.277').s, /\(5x\)\^2-2\^2/);
+});

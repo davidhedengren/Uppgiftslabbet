@@ -798,4 +798,30 @@ Kontroller:
 
 Området `multiplicera_parenteser` är klart: 78 uppgifter, alla omskrivna.
 
-Nästa: `konjugatregeln`.
+Nästa: `konjugatregeln`, se nedan.
+
+## `konjugatregeln`, första delen: 1.07–1.674
+
+Området har 77 uppgifter och görs i tre delar: 1.07–1.674 (26), 1.1112–1.1222 (19) och 1.1273–1.1304 (32).
+Byggskript: `tools/bygg-fas5-ma2-konjugatregeln-a-2026-12-21.py`. Alla 26 uppgifter är omskrivna, och alla svar är
+omräknade och oförändrade.
+
+- Många steg saknade rubrik (”Konjugatregeln ger”, ”Alltså”, ”Därmed”), och 1.277 hade ingen uträkning före svaret.
+  Nu säger rubriken vad \(a\) och \(b\) är i konjugatregeln, eller vilka uttryck som är \(A\) och \(B\) när regeln
+  används baklänges. I 1.42, där variabeln heter \(a\), används \(A\) och \(B\) i regeln.
+- \qquad-par, \boxed, ⇒-kedjor och aligned är borta, och ”1,000,000” i 1.84 är rättat till \(1\,000\,000\).
+- Differenser av kvadrater (1.08, 1.22, 2.666) räknas med summan och skillnaden av \(A\) och \(B\) var för sig.
+  Produktkedjorna i 1.332 och 1.338 skriver \(P=(2-1)\cdot P\) i stället för hela produkten på en rad.
+- Ekvationerna har fått en kontroll, och 2.672 förklarar att \(x=-5\) inte gäller eftersom \(\sqrt{x}\) kräver
+  \(x\ge0\).
+- Ledtrådarna är skrivna för varje uppgift i stället för de gemensamma meningarna ”Leta efter två uttryck som bara
+  skiljer sig åt …” (sex uppgifter) och ”Leta efter en kvadreringsregel eller konjugatregeln …” (fem uppgifter).
+- ”Endast svar krävs.” är borttaget ur 1.84 och 1.674, och 1.22 skriver \(x\gt 3\).
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (26 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `konjugatregeln` 1.1112–1.1222.
