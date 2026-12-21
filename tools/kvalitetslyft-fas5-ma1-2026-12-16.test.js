@@ -1957,3 +1957,25 @@ test('bestamma_linjar_funktion (2.216–2.491): steglistor, egna ledtrådar och 
   for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
   assert.match(bank.find(x => x.id === '2.488').s, /k=0\{,\}5\\\) och \\\(m=1\{,\}5/);
 });
+
+test('bestamma_linjar_funktion (2.549–2.763, 8.15): egna rubriker och ledtrådar, också i Ma1a-tabellerna', () => {
+  const ids = ['2.549', '8.15', '2.620', '2.621', '2.622', '2.623', '2.624', '2.625', '2.626', '2.627', '2.628', '2.629',
+    '2.630', '2.631', '2.651', '2.652', '2.653', '2.654', '2.655', '2.665', '2.673', '2.678', '2.684', '2.687', '2.708',
+    '2.737', '2.742', '2.743', '2.744', '2.746', '2.748', '2.751', '2.753', '2.755', '2.756', '2.757', '2.758', '2.760',
+    '2.761', '2.762', '2.763'];
+  const lt = new Map(), rub = new Map();
+  for (const id of ids) {
+    const q = bank.find(x => x.id === id);
+    assert.equal(q.omr, 'bestamma_linjar_funktion', id);
+    assert.match(q.s, /facit-rubrik/, id);
+    assert.match(q.s, /<strong>Svar:<\/strong>/, id);
+    assert.doesNotMatch(q.s, /Steg 1:|\\Rightarrow|\\Leftrightarrow|\\quad|Räta linjens ekvation: \\\(y=kx\+m\\\), där|Jämför två kolumner|Bestäm värdet då/, id);
+    assert.equal((q.s.match(/<li>/g) || []).length, (q.s.match(/<li><p class="facit-rubrik">/g) || []).length, id);
+    assert.doesNotMatch(q.t + q.ledtrad, /\bHon\b|\bhan\b/, id);
+    for (const m of q.s.matchAll(/facit-rubrik">(.*?)<\/p>/g)) rub.set(m[1], (rub.get(m[1]) || []).concat(id));
+    const k = text(q.ledtrad); lt.set(k, (lt.get(k) || []).concat(id));
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+  const tab = ['2.665', '2.673', '2.678', '2.684', '2.687', '2.737', '2.742'];
+  for (const [r, v] of rub) assert.ok(v.filter(id => tab.includes(id)).length <= 2, `${v}: ${r}`);
+});

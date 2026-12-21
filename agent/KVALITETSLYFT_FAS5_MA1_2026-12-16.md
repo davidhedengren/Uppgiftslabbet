@@ -2815,4 +2815,30 @@ Kontroller:
 - Hela Ma1-sviten går igenom. Det nya testblocket fallerar på den gamla versionen.
 
 Nästa: `bestamma_linjar_funktion`, tredje delen (2.549–2.763 och 8.15, 41 uppgifter; Ma1a-tabellerna 2.665–2.742 har
-samma rubriker och ledtråd).
+samma rubriker och ledtråd), se nedan.
+
+## `bestamma_linjar_funktion`, tredje delen: 2.549–2.763 och 8.15
+
+Byggskript: `tools/bygg-fas5-ma1-bestamma-linjar-funktion-c-2026-12-21.py`. Alla 41 uppgifter är ändrade.
+
+- Ma1a-tabellerna 2.665, 2.673, 2.678, 2.684, 2.687, 2.737 och 2.742 hade samma två rubriker (”Jämför två kolumner”,
+  ”Bestäm värdet då \(x=0\)”) och samma ledtråd. 2.673, 2.684 och 2.687 har dessutom samma tabell som 2.240, 2.338
+  och 2.444 för 1b/1c. Nu har de olika lösningsvägar: gå bakåt till \(x=0\) (2.673, 2.687), ta mitten mellan två
+  kolumner (2.742) och se att \(x+y=7\) i varje kolumn (2.737). Varje uppgift har en egen ledtråd.
+- 2.651–2.655 hade allmänna rubriker, räkningar i löptext och ”Svar” utan kolon. 2.620–2.631 hade mallrubriken ”Räta
+  linjens ekvation: \(y=kx+m\), där …” och \(\Rightarrow\)-kedjor. 2.549 hade en lång rad med \(\Leftrightarrow\), och
+  8.15 saknade steglista. Nu står räkningarna som formler i egna rader.
+- 2.630 förklarar varför B och C är fel. I 2.653 heter det ”Vandraren” i stället för ”Hon”.
+- Avläsningarna i 2.620–2.631, 2.743, 2.758 och 2.761 är kontrollerade mot figurerna.
+- Ma1a-uppgifterna har ingen funktionsnotation, så `ma1-xy-2026-12-18.test.js` går igenom.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (41 kort).
+- Alla kort visades på mobil och dator. En rad i 2.755 var för bred på mobil och delades.
+- Validatorn gav inga nya fynd.
+- Hela Ma1-sviten går igenom. `ma1-omgang-d-2026-10-24.test.js` fallerade redan före ändringen (1.1739 i ett annat
+  område). Det nya testblocket fallerar på den gamla versionen.
+
+Området `bestamma_linjar_funktion` (111 uppgifter) är nu klart.
+
+Nästa: `exponentialfunktioner` (52 uppgifter).
