@@ -2268,3 +2268,33 @@ Kontroller:
 - Testerna som läser Ma1-banken ger samma resultat som före ändringen.
 
 Nästa: `ekv_parenteser`.
+
+## `ekv_parenteser` (83 uppgifter, 2026-12-21)
+
+Byggskript: `tools/bygg-fas5-ma1-ekv-parenteser-2026-12-21.py`. 70 av 83 uppgifter ändrade (Claude Code).
+
+- 37 facit saknade steglista med rubriker. Det gällde punktlistor utan rubriker (1.43, 1.111, 1.177, 1.180, 1.185,
+  1.1060, 1.1087, 1.1091, 1.1114–1.1116, 1.1124, 1.1329 och 1.1345) och löpande text med ett `gathered`-block
+  (1.1191–1.1198 och 1.1386–1.1400). Nu har de steglistor med ett led per rad och en kontroll där den hjälper.
+  Rubrikerna säger vad som händer, till exempel ”Börja med den inre parentesen”, ”Minustecknet gäller hela den andra
+  produkten” och ”Talen framför x måste vara lika” (1.1398). 1.1400 visar hur talet k i högerledet styr lösningen.
+  1.1396 behåller den snabbare lösningen med remsans bredd som sista steg.
+- Fem mallrubriker (”Multiplicera in faktorn i varje term i parentesen”, ”Gör samma sak i båda leden”, ”Samla
+  variabeltermerna för sig och konstanterna för sig”, ”Dela båda leden med talet framför parentesen” och ”Ett
+  minustecken framför en parentes byter tecken på alla termer i den”) i 1.1084–1.1090 och 1.1324–1.1344 säger nu
+  vilket tal det gäller, till exempel ”Multiplicera in \(-2\): \(-2\cdot(-3)=+6\)” eller ”Dela båda leden med 4: en
+  person betalar 95 kr”. Rader med `\quad\Rightarrow\quad` och `\qquad` är delade.
+- Egna ledtrådar ersätter delade i 1.1060, 1.1342, 1.1344, 1.1640, 1.1643 och i delkorten i 1.1638, 1.1639 b, 1.1641,
+  1.1642 och 1.1644. Huvudledtrådarna byggs av delarnas ledtrådar.
+- Orörda: 1.116 (lärarens förebild) och uppgifter som redan hade specifika rubriker (1.1638–1.1644 utom
+  ledtrådarna, 1.1752–1.1762 och 1.1878). Det fanns inga pronomen i området.
+- Svaren är oförändrade.
+
+Kontroller:
+- `kg-fler.cjs` på de 70 ändrade uppgifterna gav 0 fel (84 kort).
+- Mobil och dator med lösning: först åtta breda rader (bland annat 1.1392–1.1396), som delades vid likhetstecknet.
+  Därefter fanns inga breda rader. 1.1395 och 1.1400 är granskade i mobilbild, och 1.1400 fick ett saknat mellanled.
+- Validatorn gav inga nya fynd (51 och 139).
+- Testerna som läser Ma1-banken ger samma resultat som före ändringen.
+
+Nästa: `ekv_flera_variabeltermer`.
