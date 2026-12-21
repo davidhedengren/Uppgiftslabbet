@@ -2530,3 +2530,30 @@ Kontroller:
 - Testerna som läser Ma1-banken ger samma resultat som före ändringen.
 
 Nästa: `grafisk_ekvationslosning`.
+
+## `grafisk_ekvationslosning`, första delen: 2.05–2.145 (24 uppgifter, 2026-12-21)
+
+Skript: `tools/bygg-fas5-ma1-grafisk-ekv-a-2026-12-21.py`. Alla 24 uppgifter är ändrade. Området har 68 uppgifter,
+varav 57 i Ma1a.
+
+- Alla avläsningar är kontrollerade mot figurerna, även de svåra fallen: 2.52 (exakta gränser \(\pm\frac{2}{3}\)),
+  2.101 och 2.137 (antal lösningar till \(f(x)=p\)), 2.139 och 2.145 (\(f(f(x))\)) och 2.105 (höjd över 4 m). Inga
+  svar behövde rättas.
+- Facit var löpande text, ofta med en ensam rad i `\[…\]`, eller hade mallrubriken ”Lös ekvationen grafiskt: läs av x
+  där grafen når den sökta nivån”. Nu är de steglistor som säger vad som läses av i just den grafen, till exempel
+  ”Den streckade linjen skär grafen där \(x=4\)”, ”Kalla det som står i parentesen \(u\)” och ”Ytterdelarna: höjden
+  ändras 3 på 2 steg”.
+- 2.102 och 2.138 har fått en algebraisk kontroll av avläsningen. 2.143 har ett grafiskt och ett algebraiskt steg.
+- Formler i uppgiftstexterna (”f(x) = 4”, ”y = 4”, ”t = 0”, ”f(x − 2) = 1”) är nu satta som matematik. Det gäller
+  även delkorten i 2.103.
+- Raden ”Kontrollera ditt resonemang: …” är borta ur 2.101, 2.137, 2.139 och 2.145.
+- Nya ledtrådar i 2.27, 2.99, 2.104 och delkorten i 2.103, som tidigare hade samma ledtråd.
+- Svaren är oförändrade.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (26 kort).
+- Lösningarna visades på mobil och dator, och inga rader var för breda. 2.139 är granskad i mobilbild.
+- Validatorn gav inga nya fynd (51 och 139).
+- Låst test `fellogg-2026-11-04-0757` går igenom.
+
+Nästa: `grafisk_ekvationslosning`, andra delen (2.242–2.473, 6.12–6.72 och 2.632–2.645).

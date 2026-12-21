@@ -1725,3 +1725,25 @@ test('definitionsmangd_vardemangd: steglistor med rubriker, egna ledtrådar och 
   }
   for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
 });
+
+test('grafisk_ekvationslosning (2.05–2.145): steglistor, formler som matematik och inga mallrader', () => {
+  const ids = ['2.05', '2.27', '2.28', '2.52', '2.96', '2.97', '2.98', '2.99', '2.100', '2.101', '2.102', '2.103', '2.104',
+    '2.105', '2.136', '2.137', '2.138', '2.139', '2.140', '2.141', '2.142', '2.143', '2.144', '2.145'];
+  const lt = new Map();
+  for (const id of ids) {
+    const q = bank.find(x => x.id === id);
+    assert.equal(q.omr, 'grafisk_ekvationslosning', id);
+    assert.equal(q.ändrad, 'kvalitetslyft fas 5 2026-12-16', id);
+    const synlig = q.t.replace(/<svg[\s\S]*?<\/svg>/g, '').replace(/\\\(.*?\\\)/g, '');
+    assert.doesNotMatch(synlig, /[a-z]\([a-z0-9 −-]+\) ?[=≥]|y = \d/, id);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.doesNotMatch(s, /Kontrollera ditt resonemang|Lös ekvationen grafiskt: läs av|x-koordinaten i graferna skärningspunkt/, id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/<li><p class="facit-rubrik">/g) || []).length, id);
+      for (const m of s.matchAll(/\\\((.*?)\\\)|\\\[(.*?)\\\]/g)) assert.doesNotMatch((m[1] || m[2]).replace(/<[^>]*>/g, ''), /[<>]/, id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(id + (d.etikett || ''))); }
+    }
+    if (q.kurs.includes('1a')) assert.doesNotMatch(JSON.stringify(q), /funktionsvärde|funktionsuttryck|riktningskoefficient/, id);
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+});
