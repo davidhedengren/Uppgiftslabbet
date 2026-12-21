@@ -2689,4 +2689,27 @@ Kontroller:
 - Validatorn gav inga nya fynd (51 och 139).
 - Hela Ma1-sviten går igenom. Det nya testblocket fallerar på den gamla versionen.
 
-Nästa: `linjara_funktioner`, 2.859–2.878 (insättning, avläsning och prismodeller).
+Nästa: `linjara_funktioner`, 2.859–2.878 (insättning, avläsning och prismodeller), se nedan.
+
+## `linjara_funktioner`: 2.859–2.878
+
+Byggskript: `tools/bygg-fas5-ma1-linjara-funktioner-e-2026-12-21.py`. Alla 20 uppgifter är ändrade (28 kort).
+
+- Följande rubriker var mallrubriker och återkom i flera uppgifter: ”Lägg till 5”, ”Priset per timme”, ”Den fasta
+  delen av priset” och ”Lägg till den fasta avgiften”. Rubriken ”Kostnaden för 1 timmar” var dessutom felböjd. Även
+  ledtrådarna var desamma i flera uppgifter. Nu har varje facit rubriker för just den uppgiften, och varje uppgift
+  och delkort har en egen ledtråd.
+- Avläsningarna i 2.863 och 2.864 har en kontroll som utgår från de markerade punkterna. Prisformlerna i 2.868 och
+  2.875 c) och tidsuppgiften 2.878 c) slutar med en kontroll. Division skrivs som bråk.
+- \(x\) och \(y\) i uppgiftstexterna är satta som matematik.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (32 kort).
+- Alla kort visades på mobil och dator, och inga rader är för breda.
+- Validatorn gav inga nya fynd (51 och 139).
+- Hela Ma1-sviten går igenom, också `ma1a-linjara-funktioner-2026-12-18`. Det testet söker efter ”NaN” utan hänsyn
+  till skiftläge, så ordet ”innan” får inte stå i serien. Det nya testblocket fallerar på den gamla versionen.
+
+Området `linjara_funktioner` är nu klart.
+
+Nästa: `rata_linjens_ekvation` (61 uppgifter; rätta `(-0,5)` i 2.422).

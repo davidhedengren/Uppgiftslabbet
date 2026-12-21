@@ -1840,3 +1840,20 @@ test('linjara_funktioner (2.843–2.858): egna facit och ledtrådar i varje delk
   }
   for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
 });
+
+test('linjara_funktioner (2.859–2.878): egna rubriker och ledtrådar i insättning, avläsning och prismodeller', () => {
+  const ids = Array.from({ length: 20 }, (_, i) => '2.' + (859 + i));
+  const lt = new Map();
+  for (const id of ids) {
+    const q = bank.find(x => x.id === id);
+    assert.equal(q.omr, 'linjara_funktioner', id);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      assert.doesNotMatch(d.t.replace(/<svg[\s\S]*?<\/svg>/g, ''), /(^|[\s>])[kmxy](?=[\s<?-])/, id);
+      assert.doesNotMatch(d.s, /facit-rubrik">(Lägg till \d+|Dra bort \d+|Priset per timme|Den fasta delen av priset|Lägg till den fasta avgiften|Kostnaden för \d+ timmar|Läs av vid [^<]*|Läs av där [^<]*)</, id);
+      assert.doesNotMatch(d.s, /1 timmar|\d\/\d/, id);
+      assert.equal((d.s.match(/<li>/g) || []).length, (d.s.match(/<li><p class="facit-rubrik">/g) || []).length, id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(id + (d.etikett || ''))); }
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+});
