@@ -1,0 +1,669 @@
+## 8.1
+# Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\), lös ut \(A\)
+$ A=\frac{\rho l}{R}
+Guldets resistivitet är \(\frac{2,4}{1,7}\) gånger så stor som kopparns. Längden är 3 gånger så stor och resistansen en åttondel.
+# Jämför areorna
+$ \frac{A_\text{guld}}{A_\text{koppar}}=\frac{2,4}{1,7}\cdot3\cdot8\approx33,9
+# Cirkelns area: \(A=\pi r^2\)
+Arean växer med diametern i kvadrat. Dra därför roten ur.
+$ \sqrt{33,9}\approx5,8
+
+## 8.188
+# Ohms lag: \(I=\dfrac{U}{R}\)
+$ I=\frac{6,0}{4,7}\approx1,28~A
+
+## 8.8
+a)
+# Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\)
+Strömmen går genom båda ledarna, så längden är 2 · 25 = 50 m. Arean är \(1,5\cdot10^{-6}\) m².
+$ R=\frac{1,72\cdot10^{-8}\cdot50}{1,5\cdot10^{-6}}\approx0,573~Ω
+b)
+# Ohms lag: \(U=RI\)
+Kabelns resistans är 0,573 Ω.
+$ U=0,573\cdot10=5,73~V
+c)
+# Effekt i en resistans: \(P=RI^2\)
+Kabelns resistans är 0,573 Ω.
+$ P=0,573\cdot10^2=57,3~W
+d)
+# Värmen kommer inte ut: \(P=RI^2\)
+Lika mycket energi blir värme varje sekund i båda fallen. I en hoprullad kabel ligger varven tätt och värmer varandra, så värmen kommer inte ut lika lätt.
+= Varven i en hoprullad kabel ligger tätt. Värmen stannar kvar mellan dem, och kabeln blir varmare.
+
+## 8.189
+# Ohms lag: \(U=RI\)
+$ U=5,6\cdot1,8\approx10,1~V
+
+## 8.28
+a)
+# Cirkelns area: \(A=\pi r^2\)
+Radien är halva diametern, 0,25 mm = \(2,5\cdot10^{-4}\) m.
+$ A=\pi\cdot(2,5\cdot10^{-4})^2\approx1,96\cdot10^{-7}~m^2
+b)
+# Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\)
+Arean är \(1,96\cdot10^{-7}\) m².
+$ R=\frac{1,72\cdot10^{-8}\cdot8,0}{1,96\cdot10^{-7}}\approx0,70~Ω
+= 0,70 Ω.
+c)
+# Ohms lag: \(U=RI\)
+Trådens resistans är 0,70 Ω.
+$ U=0,70\cdot3,0=2,1~V
+= 2,1 V.
+
+## 8.190
+# Ohms lag: \(R=\dfrac{U}{I}\)
+$ R=\frac{12}{2,6}\approx4,6~Ω
+
+## 8.38
+a)
+# Ohms lag: \(I=\dfrac{U}{R}\)
+$ I=\frac{1,5}{400}=0,00375~A
+0,00375 A = 3,75 mA.
+= 0,00375 A, alltså 3,75 mA.
+b)
+# Ohms lag: \(R=\dfrac{U}{I}\)
+$ R=\frac{230}{0,50}=460~Ω
+
+## 8.192
+# Ohms lag: \(R=\dfrac{U}{I}\)
+$ R=\frac{10}{0,45}\approx22~Ω
+
+## 8.61
+a)
+# Cirkelns area: \(A=\pi r^2\)
+Radien är 0,50 mm = \(5,0\cdot10^{-4}\) m.
+$ A=\pi\cdot(5,0\cdot10^{-4})^2\approx7,85\cdot10^{-7}~m^2
+# Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\)
+$ R=\frac{1,7\cdot10^{-8}\cdot2,5}{7,85\cdot10^{-7}}\approx0,0541~Ω
+b)
+# Ohms lag: \(U=RI\)
+Trådens resistans är 0,0541 Ω.
+$ U=0,0541\cdot0,15\approx0,0081~V
+0,0081 V = 8,1 mV.
+= 0,0081 V, alltså 8,1 mV.
+
+## 8.76
+a)
+# Ohms lag: \(I=\dfrac{U}{R}\)
+Torr hud, 100 kΩ = 100 000 Ω:
+$ I=\frac{230}{100 000}=0,0023~A
+Våt hud, 1,0 kΩ = 1000 Ω:
+$ I=\frac{230}{1000}=0,23~A
+b)
+# Jämför med gränsen
+0,0023 A = 2,3 mA är mindre än 100 mA. 0,23 A = 230 mA är större än 100 mA.
+# Tolkning
+Det betyder inte att det andra fallet är ofarligt. Även en svagare ström genom kroppen kan vara farlig.
+c)
+# Ohms lag: \(I=\dfrac{U}{R}\)
+Resistansen står i nämnaren. När den är mindre blir strömmen större vid samma spänning.
+
+## 8.80
+a)
+# Omvandla arean: \(1\ \text{mm}^2=10^{-6}\ \text{m}^2\)
+1 mm är \(10^{-3}\) m. En area har två längder, så faktorn blir \(10^{-3}\cdot10^{-3}=10^{-6}\).
+$ A=1,0\cdot10^{-6}~m^2
+b)
+# Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\)
+$ R=\frac{1,7\cdot10^{-8}\cdot10}{1,0\cdot10^{-6}}=0,17~Ω
+c)
+# Resistansen är proportionell mot längden: \(R=\dfrac{\rho l}{A}\)
+Längden fördubblas från 10 m till 20 m, och då fördubblas resistansen.
+$ R=2\cdot0,17=0,34~Ω
+d)
+# Arean står i nämnaren: \(R=\dfrac{\rho l}{A}\)
+När arean fördubblas halveras resistansen.
+$ R=\frac{0,17}{2}=0,085~Ω
+
+## 8.195
+# Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\)
+Resistiviteten och längden är desamma. Arean står i nämnaren, så dubbelt så stor area ger hälften så stor resistans.
+
+## 8.81
+a)
+# Rita mätvärdena i ett diagram
+Rita strömmen i ampere på x-axeln och spänningen i volt på y-axeln. Dra en rät linje genom origo så nära punkterna som möjligt.
+# Ohms lag: \(U=RI\)
+Sambandet är en rät linje genom origo. Lutningen är resistansen \(R\).
+b)
+# Omvandla strömmarna till ampere
+12 mA = 0,012 A, 20 mA = 0,020 A och 29 mA = 0,029 A.
+# Linjens lutning: \(R=\dfrac{\Delta U}{\Delta I}\)
+Linjen går genom origo och nära punkten där strömmen är 0,020 A och spänningen 5,0 V.
+$ R=\frac{5,0-0}{0,020-0}=250~Ω
+= Cirka 250 Ω.
+
+## 8.82
+d a c
+a)
+# Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\)
+Dubbelt så stor längd ger dubbelt så stor resistans. Hälften så stor area ger också dubbelt så stor resistans.
+$ R=12\cdot2\cdot2=48~Ω
+b)
+# Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\)
+Längden står i täljaren. När den fördubblas blir resistansen dubbelt så stor. Arean står i nämnaren. När den halveras blir resistansen också dubbelt så stor.
+c)
+# Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\)
+Resistansen halveras om täljaren halveras eller nämnaren fördubblas. Det går med hälften så lång tråd eller dubbelt så stor area. Ett material med hälften så stor resistivitet ger samma resultat.
+= Halvera längden eller fördubbla arean. Allt annat måste vara oförändrat.
+=d Halvera längden, fördubbla arean eller välj ett material med halva resistiviteten.
+
+## 8.196
+# Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\), lös ut \(A\)
+$ A=\frac{\rho l}{R}=\frac{1,68\cdot10^{-8}\cdot16}{0,336}=8,0\cdot10^{-7}~m^2
+# Omvandla till mm²
+\(1\ \text{mm}^2=10^{-6}\ \text{m}^2\), så \(8,0\cdot10^{-7}\) m² är 0,80 mm².
+
+## 8.84
+a)
+# Effekt: \(P=UI\), lös ut \(I\)
+$ I=\frac{P}{U}=\frac{24}{12}=2,0~A
+b)
+# Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\)
+Strömmen går genom båda ledarna, så längden är 2 · 15 = 30 m. Arean är \(1,0\cdot10^{-6}\) m².
+$ R=\frac{1,72\cdot10^{-8}\cdot30}{1,0\cdot10^{-6}}=0,516~Ω
+c)
+# Seriekoppling: \(R=R_1+R_2\)
+Lampan och kabeln är seriekopplade. Kabelns resistans är 0,516 Ω.
+$ R=6,0+0,516=6,516~Ω
+# Ohms lag: \(I=\dfrac{U}{R}\)
+$ I=\frac{12}{6,516}\approx1,842~A
+# Ohms lag: \(U=RI\) för kabeln och lampan
+Kabeln:
+$ U=0,516\cdot1,842\approx0,95~V
+Lampan:
+$ U=6,0\cdot1,842\approx11,05~V
+= 0,95 V över kabeln och 11,05 V över lampan.
+
+## 8.108
+a)
+# Rita strömmen på x-axeln och spänningen på y-axeln
+[F]
+Punkterna ligger på en rät linje genom origo.
+b)
+# Ohms lag: \(U=RI\)
+Sambandet är en rät linje genom origo. Lutningen är resistansen \(R\).
+c)
+# Linjens lutning: \(R=\dfrac{\Delta U}{\Delta I}\)
+Använd två punkter på linjen. Strömmarna ska vara i ampere.
+$ R=\frac{5,44-1,36}{0,080-0,020}=68~Ω
+= 68 Ω.
+
+## 8.198
+# Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\), lös ut \(l\)
+Arean är 0,50 mm² = \(0,50\cdot10^{-6}\) m².
+$ l=\frac{RA}{\rho}=\frac{0,336\cdot0,50\cdot10^{-6}}{1,68\cdot10^{-8}}=10~m
+
+## 8.113
+# Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\), lös ut \(A\)
+$ A=\frac{\rho l}{R}=\frac{1,6\cdot10^{-8}\cdot0,25}{0,0080}=5,0\cdot10^{-7}~m^2
+# Cirkelns area: \(A=\pi r^2\), lös ut \(r\)
+$ r=\sqrt{\frac{5,0\cdot10^{-7}}{\pi}}\approx3,99\cdot10^{-4}~m
+Radien är 0,399 mm. Diametern är dubbelt så stor.
+$ 2\cdot0,399\approx0,80~mm
+
+## 8.200
+# Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\)
+Arean är 0,70 mm² = \(0,70\cdot10^{-6}\) m².
+$ R=\frac{1,68\cdot10^{-8}\cdot14}{0,70\cdot10^{-6}}\approx0,34~Ω
+
+## 8.157
+?b Dela lampans resistans när den lyser med resistansen när den är kall.
+?c Vilken resistans har lampan precis när den tänds?
+a)
+# Ohms lag: \(R=\dfrac{U}{I}\)
+$ R=\frac{230}{0,26}\approx885~Ω
+b)
+# Dela den varma resistansen med den kalla
+$ \frac{885}{30}=29,5
+= 29,5 gånger så stor.
+c)
+# Ohms lag: \(I=\dfrac{U}{R}\)
+Precis när lampan tänds är den kall och har resistansen 30 Ω.
+$ I=\frac{230}{30}\approx7,7~A
+# Varför strömmen minskar
+När glödtråden blir varm ökar resistansen. Spänningen är densamma, så strömmen blir mindre.
+= 7,7 A. När lampan blir varm ökar resistansen, och då minskar strömmen.
+
+## 8.158
+d a b d
+a)
+# Läs av i diagrammet
+Gå från 30 mA på x-axeln upp till linjen. Läs av spänningen på y-axeln.
+$ U=3~V
+b)
+# Ohms lag: \(R=\dfrac{U}{I}\)
+Strömmen är 30 mA = 0,030 A och spänningen 3,0 V.
+$ R=\frac{3,0}{0,030}=100~Ω
+c)
+# Linjens lutning: \(R=\dfrac{\Delta U}{\Delta I}\)
+Linjen går genom origo och punkten där strömmen är 60 mA = 0,060 A och spänningen 6 V.
+$ R=\frac{6-0}{0,060-0}=100~Ω
+= 100 Ω, samma som i b).
+d)
+# Ohms lag: \(U=RI\) med konstant \(R\)
+I en rät linje genom origo är spänningen proportionell mot strömmen. Kvoten \(\dfrac{U}{I}\) är lika stor överallt på linjen.
+
+## 8.201
+# Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\)
+Materialet är detsamma, så resistiviteten är lika. Längden är 3 gånger så stor och arean 0,75 gånger så stor.
+$ \frac{R_B}{R_A}=\frac{3}{0,75}=4
+= 4 gånger så stor.
+
+## 8.175
+# Ohms lag: \(I=\dfrac{U}{R}\)
+$ I=\frac{12}{30}=0,40~A
+
+## 8.176
+# Ohms lag: \(R=\dfrac{U}{I}\)
+$ R=\frac{9,0}{0,25}=36~Ω
+
+## 8.177
+# Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\)
+Arean är 2,5 mm² = \(2,5\cdot10^{-6}\) m².
+$ R=\frac{1,72\cdot10^{-8}\cdot20}{2,5\cdot10^{-6}}\approx0,14~Ω
+
+## 8.178
+# Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\)
+Dubbelt så stor längd ger dubbelt så stor resistans. Hälften så stor area ger också dubbelt så stor resistans.
+$ 2\cdot2=4
+
+## 8.179
+# Ohms lag: \(R=\dfrac{U}{I}\)
+$ R=\frac{6,0}{0,20}=30~Ω
+# Ohms lag: \(I=\dfrac{U}{R}\) med den nya spänningen
+$ I=\frac{9,0}{30}=0,30~A
+
+## 8.180
+# Ohms lag: \(R=\dfrac{U}{I}\)
+Strömmen är 75 mA = 0,075 A.
+$ R=\frac{12}{0,075}=160~Ω
+
+## 8.204
+# Volymen är oförändrad: \(V=Al\)
+När längden fördubblas måste arean halveras.
+# Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\)
+Dubbelt så stor längd och hälften så stor area gör var för sig resistansen dubbelt så stor.
+$ 2\cdot2=4
+= 4 gånger så stor.
+
+## 8.410
+# Cirkelns area: \(A=\pi r^2\)
+Radien är halva diametern, 0,050 mm = \(5,0\cdot10^{-5}\) m.
+$ A=\pi\cdot(5,0\cdot10^{-5})^2\approx7,85\cdot10^{-9}~m^2
+# Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\)
+$ R=\frac{1,6\cdot10^{-8}\cdot8,0}{7,85\cdot10^{-9}}\approx16~Ω
+
+## 8.411
+# Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\), lös ut \(\rho\)
+Arean är 0,50 mm² = \(0,50\cdot10^{-6}\) m².
+$ \rho=\frac{RA}{l}=\frac{3,0\cdot0,50\cdot10^{-6}}{15,0}=1,0\cdot10^{-7}~Ωm
+
+## 8.412
+# Cirkelns area: \(A=\pi r^2\)
+Radien är halva diametern, 0,20 mm = \(2,0\cdot10^{-4}\) m.
+$ A=\pi\cdot(2,0\cdot10^{-4})^2\approx1,257\cdot10^{-7}~m^2
+# Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\), lös ut \(l\)
+$ l=\frac{RA}{\rho}=\frac{10\cdot1,257\cdot10^{-7}}{1,7\cdot10^{-8}}\approx74~m
+
+## 8.413
+# Cirkelns area: \(A=\pi r^2\)
+Radien är halva diametern, 0,75 mm = \(7,5\cdot10^{-4}\) m.
+$ A=\pi\cdot(7,5\cdot10^{-4})^2\approx1,77\cdot10^{-6}~m^2
+# Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\)
+$ R=\frac{1,7\cdot10^{-8}\cdot5,4}{1,77\cdot10^{-6}}\approx0,052~Ω
+
+## 8.414
+# Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\), lös ut \(A\)
+$ A=\frac{\rho l}{R}=\frac{5,5\cdot10^{-8}\cdot1,00}{0,32}\approx1,72\cdot10^{-7}~m^2
+# Cirkelns area: \(A=\pi r^2\), lös ut \(r\)
+$ r=\sqrt{\frac{1,72\cdot10^{-7}}{\pi}}\approx2,34\cdot10^{-4}~m
+Radien är 0,234 mm. Diametern är dubbelt så stor.
+$ 2\cdot0,234\approx0,47~mm
+
+## 8.415
+# Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\) med \(A=\pi r^2\)
+Aluminiumtråden har radien 1,1 mm = \(1,1\cdot10^{-3}\) m:
+$ R_\text{Al}=\frac{2,7\cdot10^{-8}\cdot10,0}{\pi\cdot(1,1\cdot10^{-3})^2}\approx0,0710~Ω
+Koppartråden har radien 0,90 mm = \(0,90\cdot10^{-3}\) m:
+$ R_\text{Cu}=\frac{1,7\cdot10^{-8}\cdot24,0}{\pi\cdot(0,90\cdot10^{-3})^2}\approx0,160~Ω
+# Dela med koppartrådens resistans
+$ \frac{0,0710}{0,160}\approx0,44
+
+## 8.416
+a)
+# Dela upp resistansen
+Resistanserna förhåller sig som 3 till 1. Tråden motsvarar alltså 4 lika stora delar, och den längre biten är 3 av dem.
+# Resistansen är proportionell mot längden: \(R=\dfrac{\rho l}{A}\)
+$ R=\frac{3}{4}\cdot15,0=11,25~Ω
+b)
+# Dela upp resistansen
+Resistanserna förhåller sig som 3 till 1. Tråden motsvarar alltså 4 lika stora delar, och den kortare biten är 1 av dem.
+# Resistansen är proportionell mot längden: \(R=\dfrac{\rho l}{A}\)
+$ R=\frac{1}{4}\cdot15,0=3,75~Ω
+
+## 8.417
+# Volymen är oförändrad: \(V=Al\)
+Tråden blir tre gånger så lång. Då blir arean en tredjedel så stor.
+# Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\)
+Tre gånger så stor längd ger tre gånger så stor resistans. En tredjedel så stor area ger också tre gånger så stor resistans.
+$ R=21,0\cdot3\cdot3=189~Ω
+
+## 8.418
+# Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\)
+Längden och arean är lika. Då är resistansen proportionell mot resistiviteten.
+$ R=0,20\cdot\frac{1,7}{2,7}\approx0,126~Ω
+= 0,126 Ω.
+
+## 8.419
+# Volymen är oförändrad: \(V=Al\)
+När längden fördubblas måste arean halveras.
+# Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\)
+Dubbelt så stor längd och hälften så stor area gör var för sig resistansen dubbelt så stor.
+$ R=0,010\cdot2\cdot2=0,040~Ω
+
+## 8.420
+# Tvärsnittsarean
+Strömmen går längs bladet. Arean är därför bredden gånger tjockleken, 0,025 m gånger 0,00020 m.
+$ A=0,025\cdot0,00020=5,0\cdot10^{-6}~m^2
+# Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\), lös ut \(\rho\)
+Längden är 0,20 m och resistansen 2,0 MΩ = \(2,0\cdot10^{6}\) Ω.
+$ \rho=\frac{RA}{l}=\frac{2,0\cdot10^{6}\cdot5,0\cdot10^{-6}}{0,20}=50~Ωm
+
+## 8.421
+# Omvandla till meter och kvadratmeter
+10,0 km = 10 000 m och 4,9 cm² = \(4,9\cdot10^{-4}\) m².
+# Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\)
+$ R=\frac{2,7\cdot10^{-8}\cdot10 000}{4,9\cdot10^{-4}}\approx0,55~Ω
+
+## 8.422
+# Tvärsnittsarean: \(A=\pi r_\text{ytter}^2-\pi r_\text{inner}^2\)
+Strömmen går bara genom kopparn, inte genom hålet. Radierna är 0,0250 m och 0,0150 m.
+$ A=\pi\cdot0,0250^2-\pi\cdot0,0150^2\approx1,257\cdot10^{-3}~m^2
+# Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\)
+$ R=\frac{1,7\cdot10^{-8}\cdot10,0}{1,257\cdot10^{-3}}\approx1,35\cdot10^{-4}~Ω
+= 0,000135 Ω, alltså 0,135 mΩ.
+
+## 8.423
+# Resistansen är proportionell mot längden: \(R=\dfrac{\rho l}{A}\)
+Varje del är en sjättedel så lång som hela tråden.
+$ R=\frac{48}{6}=8,0~Ω
+# Parallellkoppling av sex lika delar: \(\dfrac{1}{R}=6\cdot\dfrac{1}{8,0}\)
+$ R=\frac{8,0}{6}\approx1,33~Ω
+= 1,33 Ω.
+
+## 8.424
+a)
+# Densitet: \(\rho=\dfrac{m}{V}\), lös ut volymen \(V\)
+$ V=\frac{1,00}{8,96}\approx0,1116~cm^3
+0,1116 cm³ = \(1,116\cdot10^{-7}\) m³.
+# Trådens volym: \(V=Al\) ger \(A=\dfrac{V}{l}\)
+# Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\), sätt in \(A=\dfrac{V}{l}\)
+$ R=\frac{\rho l^2}{V}
+# Lös ut \(l\)
+$ l=\sqrt{\frac{RV}{\rho}}=\sqrt{\frac{1,00\cdot1,116\cdot10^{-7}}{1,7\cdot10^{-8}}}\approx2,56~m
+b)
+# Trådens volym: \(V=Al\), lös ut \(A\)
+Volymen är \(1,116\cdot10^{-7}\) m³ och längden 2,56 m enligt a).
+$ A=\frac{1,116\cdot10^{-7}}{2,56}\approx4,36\cdot10^{-8}~m^2
+# Cirkelns area: \(A=\pi r^2\), lös ut \(r\)
+$ r=\sqrt{\frac{4,36\cdot10^{-8}}{\pi}}\approx1,178\cdot10^{-4}~m
+Radien är 0,1178 mm. Diametern är dubbelt så stor.
+$ 2\cdot0,1178\approx0,236~mm
+
+## 8.425
+# Cirkelns area: \(A=\pi r^2\)
+Radien är halva diametern, 0,20 mm = \(2,0\cdot10^{-4}\) m.
+$ A=\pi\cdot(2,0\cdot10^{-4})^2\approx1,257\cdot10^{-7}~m^2
+# Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\)
+$ R=\frac{2,7\cdot10^{-8}\cdot40}{1,257\cdot10^{-7}}\approx8,59~Ω
+# Ohms lag: \(U=RI\)
+$ U=8,59\cdot4,5\approx39~V
+
+## 8.426
+# Ohms lag: \(R=\dfrac{U}{I}\)
+$ R=\frac{12,0}{4,0}=3,0~Ω
+# Cirkelns area: \(A=\pi r^2\)
+Radien är halva diametern, 0,125 mm = \(1,25\cdot10^{-4}\) m.
+$ A=\pi\cdot(1,25\cdot10^{-4})^2\approx4,91\cdot10^{-8}~m^2
+# Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\), lös ut \(l\)
+$ l=\frac{RA}{\rho}=\frac{3,0\cdot4,91\cdot10^{-8}}{1,7\cdot10^{-8}}\approx8,7~m
+
+## 8.427
+# Cirkelns area: \(A=\pi r^2\)
+Radien är halva diametern, 0,50 mm = \(5,0\cdot10^{-4}\) m.
+$ A=\pi\cdot(5,0\cdot10^{-4})^2\approx7,85\cdot10^{-7}~m^2
+# Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\)
+$ R=\frac{1,7\cdot10^{-8}\cdot0,20}{7,85\cdot10^{-7}}\approx0,00433~Ω
+# Ohms lag: \(U=RI\)
+$ U=0,00433\cdot3,0\approx0,013~V
+= 0,013 V, alltså 13 mV.
+
+## 8.428
+# Cirkelns area: \(A=\pi r^2\)
+Radien är halva diametern, 0,40 mm = \(4,0\cdot10^{-4}\) m.
+$ A=\pi\cdot(4,0\cdot10^{-4})^2\approx5,03\cdot10^{-7}~m^2
+# Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\)
+$ R=\frac{1,0\cdot10^{-6}\cdot0,50}{5,03\cdot10^{-7}}\approx0,995~Ω
+# Ohms lag: \(I=\dfrac{U}{R}\)
+$ I=\frac{3,0}{0,995}\approx3,0~A
+
+## 8.429
+# Ohms lag: \(R=\dfrac{U}{I}\)
+$ R=\frac{1,5}{0,53}\approx2,83~Ω
+# Cirkelns area: \(A=\pi r^2\)
+Radien är halva diametern, 0,30 mm = \(3,0\cdot10^{-4}\) m.
+$ A=\pi\cdot(3,0\cdot10^{-4})^2\approx2,83\cdot10^{-7}~m^2
+# Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\), lös ut \(l\)
+$ l=\frac{RA}{\rho}=\frac{2,83\cdot2,83\cdot10^{-7}}{1,7\cdot10^{-8}}\approx47~m
+
+## 8.430
+# Ohms lag: \(R=\dfrac{U}{I}\)
+$ R=\frac{3,0}{6,7}\approx0,448~Ω
+# Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\), lös ut \(A\)
+$ A=\frac{\rho l}{R}=\frac{1,7\cdot10^{-8}\cdot50,0}{0,448}\approx1,90\cdot10^{-6}~m^2
+# Cirkelns area: \(A=\pi r^2\), lös ut \(r\)
+$ r=\sqrt{\frac{1,90\cdot10^{-6}}{\pi}}\approx7,77\cdot10^{-4}~m
+Radien är 0,777 mm. Diametern är dubbelt så stor.
+$ 2\cdot0,777\approx1,55~mm
+= 1,55 mm.
+
+## 8.431
+# Ohms lag: \(R=\dfrac{U}{I}\)
+Spänningen är densamma. Då är resistansen omvänt proportionell mot strömmen.
+$ \frac{R_\text{ny}}{R_\text{hel}}=\frac{2,4}{3,1}
+# Resistansen är proportionell mot längden: \(R=\dfrac{\rho l}{A}\)
+$ l=75\cdot\frac{2,4}{3,1}\approx58~m
+
+## 8.432
+# Cirkelns area: \(A=\pi r^2\)
+Ledningens radie är 1,0 cm = 0,010 m.
+$ A=\pi\cdot0,010^2\approx3,14\cdot10^{-4}~m^2
+# Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\)
+Räkna på biten mellan fötterna. Den är 2,0 cm = 0,020 m lång.
+$ R=\frac{2,7\cdot10^{-8}\cdot0,020}{3,14\cdot10^{-4}}\approx1,72\cdot10^{-6}~Ω
+# Ohms lag: \(U=RI\)
+$ U=1,72\cdot10^{-6}\cdot150\approx2,58\cdot10^{-4}~V
+= 2,58 · 10⁻⁴ V, alltså 0,258 mV.
+
+## 8.433
+# Densitet: \(\rho=\dfrac{m}{V}\), lös ut volymen \(V\)
+$ V=\frac{200}{8,96}\approx22,3~cm^3
+22,3 cm³ = \(2,23\cdot10^{-5}\) m³.
+# Cirkelns area: \(A=\pi r^2\)
+Radien är halva diametern, 0,40 mm = \(4,0\cdot10^{-4}\) m.
+$ A=\pi\cdot(4,0\cdot10^{-4})^2\approx5,03\cdot10^{-7}~m^2
+# Trådens volym: \(V=Al\), lös ut \(l\)
+$ l=\frac{V}{A}=\frac{2,23\cdot10^{-5}}{5,03\cdot10^{-7}}\approx44,4~m
+# Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\)
+$ R=\frac{1,7\cdot10^{-8}\cdot44,4}{5,03\cdot10^{-7}}\approx1,50~Ω
+# Ohms lag: \(I=\dfrac{U}{R}\)
+$ I=\frac{1,5}{1,50}=1,0~A
+= 1,0 A.
+
+## 8.434
+# Ohms lag: \(R=\dfrac{U}{I}\)
+$ R=\frac{0,300}{125}=0,00240~Ω
+# Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\), lös ut \(A\)
+$ A=\frac{\rho l}{R}=\frac{2,7\cdot10^{-8}\cdot175}{0,00240}\approx1,969\cdot10^{-3}~m^2
+# Kabelns volym: \(V=Al\)
+$ V=1,969\cdot10^{-3}\cdot175\approx0,3445~m^3
+# Densitet: \(\rho=\dfrac{m}{V}\), lös ut massan \(m\)
+Densiteten är 2,70 g/cm³ = 2700 kg/m³.
+$ m=2700\cdot0,3445\approx930~kg
+
+## 8.435
+a)
+# Seriekoppling: samma ström, \(U=RI\)
+Strömmen är lika genom stavarna. Då fördelas spänningen som resistanserna.
+# Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\)
+Längden och arean är lika. Då förhåller sig resistanserna som resistiviteterna, 1,7 för koppar och 10 för järn (i \(10^{-8}\) Ωm).
+$ U=12\cdot\frac{1,7}{1,7+10}\approx1,74~V
+b)
+# Parallellkoppling: samma spänning, \(I=\dfrac{U}{R}\)
+Spänningen är lika över stavarna. Den stav som har minst resistans får störst ström.
+# Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\)
+Resistanserna förhåller sig som 1,7 för koppar och 10 för järn. Strömmarna fördelas tvärtom: 10 delar genom kopparn och 1,7 delar genom järnet.
+$ I=5,0\cdot\frac{10}{10+1,7}\approx4,27~A
+
+## 8.436
+a)
+# Cirkelns area: \(A=\pi r^2\)
+Radien är halva diametern, 0,70 mm = \(7,0\cdot10^{-4}\) m.
+$ A=\pi\cdot(7,0\cdot10^{-4})^2\approx1,54\cdot10^{-6}~m^2
+# Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\)
+Koppardelen:
+$ R=\frac{1,7\cdot10^{-8}\cdot5,0}{1,54\cdot10^{-6}}\approx0,0552~Ω
+Aluminiumdelen:
+$ R=\frac{2,7\cdot10^{-8}\cdot5,0}{1,54\cdot10^{-6}}\approx0,0877~Ω
+# Seriekoppling: \(R=R_1+R_2\)
+$ R=0,0552+0,0877\approx0,143~Ω
+b)
+# Ohms lag: \(I=\dfrac{U}{R}\) för hela kabeln
+Koppardelen har resistansen 0,0552 Ω och aluminiumdelen 0,0877 Ω. Spänningen är 95 mV = 0,095 V.
+$ I=\frac{0,095}{0,0552+0,0877}\approx0,665~A
+# Ohms lag: \(U=RI\) för aluminiumdelen
+Strömmen är lika stor i hela kabeln.
+$ U=0,0877\cdot0,665\approx0,0583~V
+= 0,0583 V, alltså 58,3 mV.
+
+## 8.437
+# Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\)
+Arean är 1,3 mm² = \(1,3\cdot10^{-6}\) m².
+$ R=\frac{1,7\cdot10^{-8}\cdot80}{1,3\cdot10^{-6}}\approx1,046~Ω
+# Ohms lag: \(I=\dfrac{U}{R}\) för hela kretsen
+Kabeln och trimmern är seriekopplade.
+$ I=\frac{230}{15+1,046}\approx14,33~A
+# Ohms lag: \(U=RI\) för kabeln
+$ U=1,046\cdot14,33\approx15,0~V
+
+## 8.438
+# Effekt: \(P=UI\), lös ut \(I\)
+Lampan ska ha spänningen 200 V.
+$ I=\frac{P}{U}=\frac{60}{200}=0,30~A
+# Ohms lag: \(R=\dfrac{U}{I}\) för kabeln
+Kabeln ska ta 230 − 200 = 30 V.
+$ R=\frac{30}{0,30}=100~Ω
+# Cirkelns area: \(A=\pi r^2\)
+Radien är halva diametern, 0,20 mm = \(2,0\cdot10^{-4}\) m.
+$ A=\pi\cdot(2,0\cdot10^{-4})^2\approx1,257\cdot10^{-7}~m^2
+# Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\), lös ut \(l\)
+$ l=\frac{RA}{\rho}=\frac{100\cdot1,257\cdot10^{-7}}{1,7\cdot10^{-8}}\approx739~m
+Det är båda ledarnas längd tillsammans. Kabeln är hälften så lång.
+$ \frac{739}{2}\approx370~m
+
+## 8.439
+# Temperaturändringen
+$ \Delta T=34,0-20,0=14,0~K
+En ändring på 14 °C är lika stor som en ändring på 14 K.
+# Sambandet för temperaturen: \(R=R_0(1+\alpha\Delta T)\)
+$ R=6,0\cdot(1+0,0038\cdot14,0)\approx6,3~Ω
+
+## 8.440
+# Sambandet för temperaturen: \(R=R_0(1+\alpha\Delta T)\)
+Resistansen ska öka med 12 %, alltså bli \(1,12R_0\).
+$ 1,12=1+0,0043\cdot\Delta T
+# Lös ut \(\Delta T\)
+$ \Delta T=\frac{0,12}{0,0043}\approx28~K
+
+## 8.441
+# Temperaturändringen
+$ \Delta T=55-20=35~K
+# Sambandet för temperaturen: \(R=R_0(1+\alpha\Delta T)\)
+$ 43,7=38,0\cdot(1+\alpha\cdot35)
+Dela med 38,0:
+$ 1,15=1+35\alpha
+# Lös ut \(\alpha\)
+$ \alpha=\frac{0,15}{35}\approx0,0043~1/K
+
+## 8.442
+# Sambandet för temperaturen: \(R=R_0(1+\alpha\Delta T)\)
+$ 140=12\cdot(1+0,0045\cdot\Delta T)
+Dela med 12:
+$ 11,67=1+0,0045\cdot\Delta T
+# Lös ut \(\Delta T\)
+$ \Delta T=\frac{10,67}{0,0045}\approx2370~K
+# Lägg till starttemperaturen
+$ 20+2370\approx2400
+= 2 400 °C.
+
+## 8.443
+# Sambandet för temperaturen: \(R=R_0(1+\alpha\Delta T)\)
+Resistansen är 15,0 % lägre, alltså \(0,850R_0\).
+$ 0,850=1-0,0440\cdot\Delta T
+# Lös ut \(\Delta T\)
+$ \Delta T=\frac{0,150}{0,0440}\approx3,41~K
+Koefficienten är negativ, så resistansen minskar när temperaturen ökar.
+# Lägg till starttemperaturen
+$ 37,0+3,41\approx40,4
+
+## 8.472
+# Resistansen mellan fötterna
+Avståndet är 4,0 cm = 0,040 m. Varje meter har resistansen 0,25 µΩ.
+$ R=0,25\cdot10^{-6}\cdot0,040=1,0\cdot10^{-8}~Ω
+# Ohms lag: \(U=RI\)
+Strömmen är 4,1 kA = 4100 A.
+$ U=1,0\cdot10^{-8}\cdot4100=4,1\cdot10^{-5}~V
+= 4,1 · 10⁻⁵ V, alltså 41 µV.
+
+## 8.473
+a)
+# Ohms lag: \(I=\dfrac{U}{R}\)
+Spänningen är 75 mV = 0,075 V.
+$ I=\frac{0,075}{5,0\cdot10^{9}}=1,5\cdot10^{-11}~A
+b)
+# Laddning: \(Q=It\)
+Strömmen är \(1,5\cdot10^{-11}\) A.
+$ Q=1,5\cdot10^{-11}\cdot0,50=7,5\cdot10^{-12}~C
+# Antal joner: \(N=\dfrac{Q}{e}\)
+Varje jon har laddningen \(e=1,602\cdot10^{-19}\) C.
+$ N=\frac{7,5\cdot10^{-12}}{1,602\cdot10^{-19}}\approx4,7\cdot10^{7}
+= 4,7 · 10⁷ joner.
+
+## 8.474
+# Effekt: \(P=\dfrac{E}{t}\)
+Energin är 110 kJ = 110 000 J och tiden 6,0 h = 21 600 s.
+$ P=\frac{110 000}{21 600}\approx5,09~W
+# Effekt i en resistans: \(P=\dfrac{U^2}{R}\), lös ut \(R\)
+$ R=\frac{U^2}{P}=\frac{9,0^2}{5,09}\approx16~Ω
+
+## 8.580
+# Ohms lag: \(U=RI\)
+Voltmetern mäter spänningen över resistorn. Amperemetern visar strömmen genom den.
+$ U=48\cdot0,25=12~V
+
+## 8.582
+# Ohms lag: \(I=\dfrac{U}{R}\)
+Resistansen är 3,2 kΩ = 3200 Ω.
+$ I=\frac{24,0}{3200}=0,0075~A
+0,0075 A = 7,5 mA.
+
+## 8.584
+# Ohms lag: \(R=\dfrac{U}{I}\)
+Strömmen är 145 mA = 0,145 A.
+$ R=\frac{8,50}{0,145}\approx58,6~Ω
+
+## 8.590
+# Ohms lag: \(R=\dfrac{U}{I}\)
+Strömmen är 45,0 mA = 0,0450 A.
+$ R=\frac{12,7}{0,0450}\approx282~Ω

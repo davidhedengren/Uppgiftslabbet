@@ -4,6 +4,7 @@ Texten står i tools/fy1-rubriker-<område>-2026-12-21.txt, skriven för hand ko
 
   ## 5.32            kortet
   ? / ?a             ny ledtråd för hela kortet / för del a
+  d a c              delkorten hör till del a och c (utan raden: alla delar i ordning)
   a)                 del a (kort utan delar saknar raden)
   # rubrik           nytt steg enligt agent/FACITMALL.md
   $ formel           facit-matte. 0,45 blir 0{,}45, 30 000 blir 30\,000 och ~kg·m/s en enhet
@@ -59,6 +60,9 @@ def las(fil):
         if m := re.fullmatch(r'\?([a-h]?) (.+)', rad):
             k['led'][m.group(1)] = m.group(2)
             continue
+        if re.fullmatch(r'd( [a-h])+', rad):
+            k['delkort'] = rad[2:].split()
+            continue
         if m := re.fullmatch(r'([a-h])\)', rad):
             del_ = m.group(1)
             assert del_ not in k['delar'], (uid, del_)
@@ -104,21 +108,22 @@ def bygg(q, k):
     assert anvand == len(figurer), (q['id'], 'figurer', anvand, len(figurer))
     gamla = SVAR.findall(q['s'])
     assert len(gamla) == len(k['delar']), (q['id'], 'delar', len(gamla), list(k['delar']))
-    delar = []
+    delar, delkort = [], k.get('delkort') or list(k['delar'])
+    assert not q.get('spelDelar') or len(q['spelDelar']) == len(delkort), (q['id'], 'delkort', len(q['spelDelar']))
     for i, (m, d) in enumerate(k['delar'].items()):
         assert m == ('' if len(gamla) == 1 else 'abcdefgh'[i]), (q['id'], m)
         svar = text(d.get('svar', gamla[i]))
         inne = lista(d, figurer) + svarsrad(svar)
         delar.append(inne if not m else '<div class="facit-del"><span class="facit-mark">' + m
                      + ')</span><div class="facit-arbete">' + inne + '</div></div>')
-        if q.get('spelDelar'):
-            q['spelDelar'][i]['s'] = ('<div class="facit-v2 facit-stegvis">' + lista(d, figurer)
+        if q.get('spelDelar') and m in delkort:
+            q['spelDelar'][delkort.index(m)]['s'] = ('<div class="facit-v2 facit-stegvis">' + lista(d, figurer)
                                       + svarsrad(text(d.get('delsvar', svar))) + '</div>')
     q['s'] = '<div class="facit-v2 facit-stegvis">' + ''.join(delar) + '</div>'
     for m, t in k['led'].items():
         ny = '<p>' + text(t) + '</p>'
         if m:
-            q['spelDelar']['abcdefgh'.index(m)]['ledtrad'] = ny
+            q['spelDelar'][delkort.index(m)]['ledtrad'] = ny
         else:
             q['ledtrad'] = ny
     return q

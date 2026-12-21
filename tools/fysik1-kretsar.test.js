@@ -14,7 +14,7 @@ test('Fristående kort räknas från egna avrundade data',()=>{
 });
 test('Diameterformlerna kvadrerar hela radien och lampan använder kabelns ström',()=>{
  for(const id of ['8.410','8.412','8.413','8.425','8.427','8.428','8.436'])assert.doesNotMatch(q(id).s,/10\^\{-3\\,2\}/);
- assert.match(q('8.84').s,/6,516/);assert.match(q('8.438').t,/ska bli 200 V/);assert.doesNotMatch(q('8.438').t,/högst/);
+ assert.match(q('8.84').s,/6\{,\}516/);assert.match(q('8.438').t,/ska bli 200 V/);assert.doesNotMatch(q('8.438').t,/högst/);
  assert.doesNotMatch(q('8.416').spelDelar[0].ledtrad,/fem/);assert.doesNotMatch(q('8.416').spelDelar[0].s,/3\{,\}75|3,75/);
  for(const id of ['8.196','8.198','8.200'])assert.match(q(id).t,/1,68·10⁻⁸/);
 });

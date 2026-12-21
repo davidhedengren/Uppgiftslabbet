@@ -1,0 +1,750 @@
+## 8.7
+? Batterierna motverkar varandra. Hur stor spänning blir kvar till de två resistorerna?
+# Batterierna motverkar varandra
+$ 12-6,0=6,0~V
+Spänningen 6,0 V ligger över de två resistorerna tillsammans.
+# Ohms lag: \(R=\dfrac{U}{I}\) för hela kretsen
+Strömmen är 15 mA = 0,015 A.
+$ R=\frac{6,0}{0,015}=400~Ω
+# Seriekoppling: \(R=R_1+R_2\)
+$ R_2=400-100=300~Ω
+= 300 Ω.
+
+## 8.257
+# Elektrisk potentiell energi: \(\Delta E_p=qU\)
+Laddningen är 2,5 µC = \(2,5\cdot10^{-6}\) C.
+$ \Delta E_p=2,5\cdot10^{-6}\cdot4,6=1,15\cdot10^{-5}~J
+\(1,15\cdot10^{-5}\) J = 11,5 µJ.
+
+## 8.258
+# Elektrisk potentiell energi: \(\Delta E_p=qU\), lös ut \(U\)
+Energin är \(38\cdot10^{-6}\) J och laddningen \(3,5\cdot10^{-6}\) C.
+$ U=\frac{\Delta E_p}{q}=\frac{38\cdot10^{-6}}{3,5\cdot10^{-6}}\approx10,9~V
+
+## 8.12
+? Vilket samband finns mellan energi, laddning och spänning?
+?a Skriv spänningen i volt. Hur mycket energi får varje coulomb?
+?b Hur många joule är 1 kWh?
+?c I ett jämnt fält ökar spänningen lika mycket för varje meter. Jämför sträckan med molnets höjd.
+a)
+# Elektrisk energi: \(E=QU\)
+Spänningen är 100 MV = \(100\cdot10^{6}\) V.
+$ E=20\cdot100\cdot10^{6}=2,0\cdot10^{9}~J
+b)
+# Omvandla till kilowattimmar: \(1\ \text{kWh}=3,6\cdot10^{6}\ \text{J}\)
+$ \frac{2,0\cdot10^{9}}{3,6\cdot10^{6}}\approx556
+# Effekt: \(E=Pt\)
+En apparat med effekten 1 kW använder 1 kWh på en timme. Den skulle kunna gå i 556 timmar, ungefär 23 dygn.
+= 556 kWh. Det räcker till exempel för att driva en apparat på 1 kW i 556 timmar.
+c)
+# Jämnt fält: \(U=Ed\), lös ut \(d\)
+$ d=\frac{U}{E}=\frac{100}{3}\approx33~m
+Spänningen är i megavolt och fältstyrkan i megavolt per meter, så svaret blir i meter.
+# Jämför med höjden
+33 m är mycket mindre än 1 000 m. Över hela sträckan skulle ett jämnt fält vara för svagt för att luften ska leda ström. Blixten växer därför fram steg för steg i smala kanaler, där fältet är mycket starkare än runt omkring.
+= 33 m, vilket är mycket mindre än 1 000 m. Blixten växer fram steg för steg i kanaler, så fältet är ojämnt.
+
+## 8.259
+# Elektrisk potentiell energi: \(\Delta E_p=qU\), lös ut \(q\)
+Energin är 57 µJ = \(57\cdot10^{-6}\) J.
+$ q=\frac{\Delta E_p}{U}=\frac{57\cdot10^{-6}}{12}=4,75\cdot10^{-6}~C
+\(4,75\cdot10^{-6}\) C = 4,75 µC.
+
+## 8.31
+? Ställ upp en ekvation för den övre knutpunkten och en för varje slinga.
+?a Ställ upp en ekvation för den övre knutpunkten och en för varje slinga. Byt sedan ut \(I_3\) mot \(I_1+I_2\).
+?b Vilket samband ger effekten i en resistor när du vet strömmen?
+?c Ett batteri avger effekten \(P=UI\). Jämför summan med resistorernas effekter.
+a)
+# Kirchhoffs första lag: \(I_1+I_2=I_3\)
+Strömmarna in i den övre knutpunkten är tillsammans lika stora som strömmen ut.
+# Potentialvandring: \(U=RI\) i varje resistor
+Vänster slinga:
+$ 12-150I_1-100I_3=0
+Höger slinga:
+$ 9-150I_2-100I_3=0
+# Byt ut \(I_3\) mot \(I_1+I_2\)
+$ 12=250I_1+100I_2
+$ 9=100I_1+250I_2
+# Lös ekvationssystemet
+Multiplicera den första ekvationen med 2,5:
+$ 30=625I_1+250I_2
+Dra bort den andra ekvationen:
+$ 21=525I_1
+$ I_1=\frac{21}{525}=0,040~A
+Sätt in \(I_1\) i den första ekvationen:
+$ I_2=\frac{12-250\cdot0,040}{100}=0,020~A
+$ I_3=0,040+0,020=0,060~A
+= \(I_1=40\) mA, \(I_2=20\) mA och \(I_3=60\) mA.
+b)
+# Effekt i en resistans: \(P=RI^2\)
+Strömmen genom \(R_3\) är 60 mA = 0,060 A.
+$ P=100\cdot0,060^2=0,36~W
+= 0,36 W.
+c)
+# Batteriernas effekt: \(P=UI\)
+12-voltsbatteriet:
+$ P=12\cdot0,040=0,48~W
+9-voltsbatteriet:
+$ P=9,0\cdot0,020=0,18~W
+Tillsammans avger de 0,48 + 0,18 = 0,66 W.
+# Resistorernas effekt: \(P=RI^2\)
+$ 150\cdot0,040^2+150\cdot0,020^2+100\cdot0,060^2=0,66~W
+All effekt från batterierna blir värme i resistorerna.
+= 0,48 W och 0,18 W. Balansen stämmer: summan 0,66 W är lika med resistorernas sammanlagda effekt.
+
+## 8.260
+# Spänning: \(U=\dfrac{E}{q}\)
+Spänningen är energin per laddning. Enheten volt är därför detsamma som joule per coulomb.
+$ 1~V=1~J/C
+
+## 8.261
+# Elektrisk potentiell energi: \(\Delta E_p=qU\)
+$ \Delta E_p=2,5\cdot6,2=15,5~J
+
+## 8.49
+? Resistorerna är seriekopplade. Vilken resistans har de tillsammans?
+?a Resistorerna är seriekopplade. Vilken resistans har de tillsammans?
+?b Samma ström går genom båda resistorerna. Använd Ohms lag för en i taget.
+?c Börja vid minuspolen, där potentialen är 0 V. Hur ändras potentialen i batteriet och över resistorn på 200 Ω?
+a)
+# Seriekoppling: \(R=R_1+R_2\)
+$ R=200+400=600~Ω
+# Ohms lag: \(I=\dfrac{U}{R}\)
+$ I=\frac{9,0}{600}=0,015~A
+0,015 A = 15 mA.
+b)
+# Ohms lag: \(U=RI\)
+Strömmen är 0,015 A genom båda resistorerna.
+Över 200 Ω:
+$ U=200\cdot0,015=3,0~V
+Över 400 Ω:
+$ U=400\cdot0,015=6,0~V
+= 3,0 V över 200 Ω och 6,0 V över 400 Ω.
+c)
+# Potentialen i A
+Minuspolen är jordad och har potentialen 0 V. Batteriet höjer potentialen med 9,0 V, så A har potentialen 9,0 V.
+# Potentialen sjunker över resistorn: \(U=RI\)
+Strömmen är 0,015 A. Mellan A och B sitter resistorn på 200 Ω.
+$ V_B=9,0-200\cdot0,015=6,0~V
+= 9,0 V i A och 6,0 V i B.
+
+## 8.262
+? Hur stor energi är 1 eV?
+# Rörelse genom en spänning: \(\Delta E_p=eU\)
+1 eV är energin när en elektron passerar 1 V. När den passerar 7,5 V blir energiändringen 7,5 eV.
+= 7,5 eV.
+
+## 8.263
+# Elektrisk potentiell energi: \(\Delta E_p=q\Delta V\)
+Laddningen \(q\) är positiv. Potentialen minskar, så \(\Delta V\) är negativ. Då blir \(\Delta E_p\) negativ.
+
+## 8.50
+? Vilka strömmar går in i knutpunkten, och vilken går ut?
+?a Ställ upp en ekvation för knutpunkten och en för varje slinga. Potentialen sjunker med \(RI\) i strömmens riktning.
+?b Byt ut \(I_3\) mot \(I_1+I_2\) i slingornas ekvationer.
+?c Vad betyder det att en ström blir negativ när riktningen var antagen?
+a)
+# Kirchhoffs första lag: \(I_1+I_2=I_3\)
+Strömmarna in i knutpunkten är tillsammans lika stora som strömmen ut.
+# Potentialvandring: \(U=RI\) i varje resistor
+Vänster slinga:
+$ 12-100I_1-200I_3=0
+Höger slinga:
+$ 6,0-100I_2-200I_3=0
+b)
+# Byt ut \(I_3\) mot \(I_1+I_2\)
+$ 12=300I_1+200I_2
+$ 6,0=200I_1+300I_2
+# Lös ekvationssystemet
+Multiplicera den första ekvationen med 1,5:
+$ 18=450I_1+300I_2
+Dra bort den andra ekvationen:
+$ 12=250I_1
+$ I_1=\frac{12}{250}=0,048~A
+Sätt in \(I_1\) i den första ekvationen:
+$ I_2=\frac{12-300\cdot0,048}{200}=-0,012~A
+$ I_3=0,048-0,012=0,036~A
+c)
+# Kirchhoffs första lag: \(I_1+I_2=I_3\)
+Strömmen \(I_2=-12\) mA är negativ. Den går alltså åt motsatt håll mot pilen, nedåt i den högra grenen.
+$ 48+(-12)=36
+# Det svagare batteriet laddas
+Strömmen går in i det svagare batteriets pluspol. Det starkare batteriet laddar det svagare.
+
+## 8.264
+# Elektrisk potentiell energi: \(\Delta E_p=q\Delta V\)
+Laddningen \(q\) är negativ. Potentialen ökar, så \(\Delta V\) är positiv. Då blir \(\Delta E_p\) negativ.
+
+## 8.265
+# Spänning: \(U=\dfrac{E}{q}\)
+12 V är 12 J/C. Varje coulomb som passerar batteriet får 12 J.
+
+## 8.103
+? Resistorerna är seriekopplade. Vilken resistans har de tillsammans?
+?a Resistorerna är seriekopplade. Vilken resistans har de tillsammans?
+?b Samma ström går genom båda resistorerna. Använd Ohms lag för en i taget.
+?c Vilken potential har minuspolen? Hur mycket höjer batteriet den?
+?d Gå från pluspolen till A. Hur mycket sjunker potentialen på vägen?
+a)
+# Seriekoppling: \(R=R_1+R_2\)
+$ R=200+400=600~Ω
+# Ohms lag: \(I=\dfrac{U}{R}\)
+$ I=\frac{12}{600}=0,020~A
+0,020 A = 20 mA.
+b)
+# Ohms lag: \(U=RI\)
+Strömmen är 0,020 A genom båda resistorerna.
+Över \(R_1\):
+$ U=200\cdot0,020=4,0~V
+Över \(R_2\):
+$ U=400\cdot0,020=8,0~V
+= 4,0 V över \(R_1\) och 8,0 V över \(R_2\).
+c)
+# Batteriet höjer potentialen: \(V_+=V_-+U\)
+Minuspolen är jordad och har potentialen 0 V.
+$ V_+=0+12=12~V
+d)
+# Potentialen sjunker över resistorn: \(U=RI\)
+Pluspolen har potentialen 12 V och strömmen är 0,020 A. Mellan pluspolen och A sitter \(R_1\).
+$ V_A=12-200\cdot0,020=8,0~V
+
+## 8.266
+# Spänning: \(U=\dfrac{E}{q}\)
+$ U=\frac{26}{3,5}\approx7,4~V
+
+## 8.116
+? Gå runt kretsen i pilens riktning. Höjer eller sänker varje batteri potentialen?
+?a Gå runt kretsen i pilens riktning. Höjer eller sänker varje batteri potentialen?
+?b Samma ström går genom hela kretsen. Använd Ohms lag för \(R_2\).
+a)
+# Potentialvandring: \(U=RI\) i varje resistor
+Båda batterierna höjer potentialen när vi går i pilens riktning. Efter ett varv är ändringen noll.
+$ 6,0-150I+9,0-350I=0
+# Lös ut strömmen
+$ 15=500I
+$ I=\frac{15}{500}=0,030~A
+= 0,030 A.
+b)
+# Ohms lag: \(U=RI\)
+Strömmen är 0,030 A.
+$ U=350\cdot0,030=10,5~V
+
+## 8.267
+# Elektrisk energi: \(E=qU\)
+$ E=0,45\cdot24=10,8~J
+
+## 8.268
+# Spänning: \(U=\dfrac{E}{q}\)
+$ U=\frac{15}{3,5}\approx4,3~V
+
+## 8.117
+? Laddaren och batteriet motverkar varandra. Hur stor spänning ligger över resistorn?
+?a Laddaren och batteriet motverkar varandra. Hur stor spänning ligger över resistorn?
+?b Använd \(P=UI\) för laddaren och batteriet och \(P=RI^2\) för resistorn.
+a)
+# Spänningen över resistorn
+Laddaren och batteriet motverkar varandra.
+$ U=14-12=2~V
+# Ohms lag: \(I=\dfrac{U}{R}\)
+$ I=\frac{2}{20}=0,10~A
+b)
+# Effekt: \(P=UI\)
+Strömmen är 0,10 A. Laddaren avger:
+$ P=14\cdot0,10=1,4~W
+Batteriet tar upp:
+$ P=12\cdot0,10=1,2~W
+# Effekt i en resistans: \(P=RI^2\)
+$ P=20\cdot0,10^2=0,20~W
+Kontroll: 1,2 W + 0,20 W = 1,4 W.
+= Laddaren avger 1,4 W, batteriet tar upp 1,2 W och 0,20 W blir värme i resistorn.
+
+## 8.269
+# Elektrisk energi: \(E=qU\)
+Laddningen är 5,0 mC = 0,0050 C.
+$ E=0,0050\cdot12=0,060~J
+
+## 8.270
+# Elektrisk potentiell energi: \(\Delta E_p=qU\)
+Spänningen är densamma. Då är energiändringen proportionell mot laddningen, och dubbelt så stor laddning ger dubbelt så stor energiändring.
+
+## 8.118
+? Vilken spänning ligger över resistorn i mittgrenen?
+?a Vilken spänning ligger över resistorn i mittgrenen? Gå sedan ett varv i varje slinga.
+?b Jämför strömmarna in i knutpunkten med strömmen ut.
+a)
+# Ohms lag: \(U=RI\) för mittgrenen
+Strömmen är 60 mA = 0,060 A.
+$ U=100\cdot0,060=6,0~V
+# Potentialvandring i vänster slinga: \(U=RI\) i resistorn
+$ 12-150I_1-6,0=0
+$ I_1=\frac{6,0}{150}=0,040~A
+# Potentialvandring i höger slinga: \(U=RI\) i resistorn
+$ 9,0-150I_2-6,0=0
+$ I_2=\frac{3,0}{150}=0,020~A
+b)
+# Kirchhoffs första lag: \(I_1+I_2=I_3\)
+$ 40+20=60~mA
+Strömmarna in är tillsammans lika stora som strömmen genom mittgrenen.
+
+## 8.271
+# Spänning: \(U=\dfrac{E}{q}\)
+Energin mäts i joule och laddningen i coulomb. Enheten blir joule per coulomb.
+$ 1~V=1~J/C
+
+## 8.272
+# Elektrisk potentiell energi: \(\Delta E_p=qU\), lös ut \(U\)
+Laddningen är 3,0 µC = \(3,0\cdot10^{-6}\) C.
+$ U=\frac{\Delta E_p}{q}=\frac{0,005}{3,0\cdot10^{-6}}\approx1667~V
+= 1 667 V.
+
+## 8.143
+?a Hur stor laddning har en elektron och en proton? Hur mycket energi får de för varje volt?
+?b Gör om energin till joule och lös ut farten ur \(E_k=\dfrac{mv^2}{2}\).
+?c Partiklarna har samma rörelseenergi men olika massa. Dela elektronens fart med protonens.
+a)
+# Rörelse genom en spänning: \(E_k=eU\)
+Elektronen och protonen har lika stor laddning, \(e\). Varje volt ger därför 1 eV, och 400 V ger 400 eV till vardera.
+b)
+# Gör om energin till joule: \(E_k=eU\)
+$ E_k=1,602\cdot10^{-19}\cdot400=6,408\cdot10^{-17}~J
+# Rörelseenergi: \(E_k=\dfrac{mv^2}{2}\), lös ut \(v\)
+$ v=\sqrt{\frac{2E_k}{m}}=\sqrt{\frac{2\cdot6,408\cdot10^{-17}}{9,11\cdot10^{-31}}}\approx1,19\cdot10^{7}~m/s
+c)
+# Rörelseenergi: \(v=\sqrt{\dfrac{2E_k}{m}}\)
+Rörelseenergin är lika stor. Då beror kvoten bara på massorna.
+$ \frac{v_e}{v_p}=\sqrt{\frac{m_p}{m_e}}=\sqrt{\frac{1,67\cdot10^{-27}}{9,11\cdot10^{-31}}}\approx43
+= 43 gånger.
+
+## 8.273
+# Rörelse genom en spänning: \(E_k=eU\)
+Elektronen får 1 eV för varje volt. Spänningen 250 V ger 250 eV.
+
+## 8.144
+?a Spänningen är skillnaden mellan potentialerna i A och B.
+?b Bestäm först spänningen över resistorn. Går strömmen mot högre eller lägre potential?
+?c Hur mycket måste potentialen i B höjas? Alla punkter ändras lika mycket.
+? Spänningen är skillnaden mellan potentialerna i A och B.
+a)
+# Spänningen är potentialskillnaden: \(U=V_A-V_B\)
+$ U=7,5-(-2,5)=10~V
+b)
+# Ohms lag: \(I=\dfrac{U}{R}\)
+Spänningen över resistorn är 7,5 − (−2,5) = 10 V.
+$ I=\frac{10}{250}=0,040~A
+0,040 A = 40 mA. Strömmen går från högre till lägre potential, alltså från A till B.
+c)
+# Flytta nollnivån
+Potentialen i B höjs från −2,5 V till 0 V. Alla potentialer höjs då med 2,5 V.
+$ V_A=7,5+2,5=10~V
+# Spänningen ändras inte: \(U=V_A-V_B\)
+Skillnaden är fortfarande 10 V, så strömmen är densamma.
+= 10 V i A och 0 V i B.
+
+## 8.274
+# Elektrisk potentiell energi: \(\Delta E_p=qU\), lös ut \(U\)
+Laddningen är 3,0 µC = \(3,0\cdot10^{-6}\) C.
+$ U=\frac{\Delta E_p}{q}=\frac{0,003}{3,0\cdot10^{-6}}=1000~V
+= 1 000 V.
+
+## 8.275
+# Rörelse genom en spänning: \(E_k=eU\)
+Elektronen får 1 eV för varje volt. Spänningen 350 V ger 350 eV.
+
+## 8.145
+? Ställ upp en ekvation för knutpunkten och en för varje slinga. Batteriet i mitten motverkar de andra två.
+?a Ställ upp en ekvation för knutpunkten och en för varje slinga. Batteriet i mitten motverkar de andra två.
+?b Strömmen går in i batteriets pluspol. Vilket samband ger effekten?
+a)
+# Kirchhoffs första lag: \(I_1+I_2=I_3\)
+Strömmarna in i den övre knutpunkten är tillsammans lika stora som strömmen ut.
+# Potentialvandring: \(U=RI\) i varje resistor
+Batteriet i mitten är på 2,0 V och motverkar de andra två.
+Vänster slinga:
+$ 12-100I_1-50I_3-2,0=0
+Höger slinga:
+$ 9,0-150I_2-50I_3-2,0=0
+# Byt ut \(I_3\) mot \(I_1+I_2\)
+$ 10=150I_1+50I_2
+$ 7,0=50I_1+200I_2
+# Lös ekvationssystemet
+Multiplicera den första ekvationen med 4:
+$ 40=600I_1+200I_2
+Dra bort den andra ekvationen:
+$ 33=550I_1
+$ I_1=\frac{33}{550}=0,060~A
+Sätt in \(I_1\) i den första ekvationen:
+$ I_2=\frac{10-150\cdot0,060}{50}=0,020~A
+$ I_3=0,060+0,020=0,080~A
+= \(I_1=60\) mA, \(I_2=20\) mA och \(I_3=80\) mA.
+b)
+# Effekt: \(P=UI\)
+Strömmen 80 mA = 0,080 A går in i batteriets pluspol. Batteriet tar då upp energi och laddas.
+$ P=2,0\cdot0,080=0,16~W
+Resistorn i samma gren ska inte räknas med. Dess effekt blir värme.
+= 0,16 W.
+
+## 8.276
+# Elektrisk potentiell energi: \(\Delta E_p=q\Delta V\)
+Laddningen är 4,0 µC = \(4,0\cdot10^{-6}\) C. Den är positiv och potentialen ökar, så energin ökar.
+$ \Delta E_p=4,0\cdot10^{-6}\cdot120=4,8\cdot10^{-4}~J
+\(4,8\cdot10^{-4}\) J = 0,48 mJ.
+
+## 8.277
+# Rörelse genom en spänning: \(E_k=eU\)
+Elektronen får 1 eV för varje volt. Spänningen 200 V ger 200 eV.
+
+## 8.146
+?a Hur mycket energi får en elektron för varje volt?
+?b Gör om energin till joule och lös ut farten ur \(E_k=\dfrac{mv^2}{2}\).
+?c Dela elektronens fart med ljusets hastighet.
+a)
+# Rörelse genom en spänning: \(E_k=eU\)
+Elektronen får 1 eV för varje volt. Spänningen 250 V ger 250 eV.
+b)
+# Gör om energin till joule: \(E_k=eU\)
+$ E_k=1,602\cdot10^{-19}\cdot250=4,005\cdot10^{-17}~J
+# Rörelseenergi: \(E_k=\dfrac{mv^2}{2}\), lös ut \(v\)
+$ v=\sqrt{\frac{2E_k}{m}}=\sqrt{\frac{2\cdot4,005\cdot10^{-17}}{9,109\cdot10^{-31}}}\approx9,38\cdot10^{6}~m/s
+c)
+# Andel av ljusets hastighet: \(\dfrac{v}{c}\)
+Elektronens fart är \(9,38\cdot10^{6}\) m/s.
+$ \frac{9,38\cdot10^{6}}{2,998\cdot10^{8}}\approx0,0313
+0,0313 är 3,13 %.
+
+## 8.278
+# Rörelse genom en spänning: \(E_k=eU\)
+Protonens laddning är \(e\). Den får 1 keV för varje kilovolt, så 3,5 kV ger 3,5 keV.
+
+## 8.147
+? Gå runt kretsen i pilens riktning. Höjer eller sänker varje batteri potentialen?
+# Potentialvandring: \(U=RI\) i varje resistor
+Gå medurs, i pilens riktning. 12-voltsbatteriet höjer potentialen och 4-voltsbatteriet sänker den.
+$ 12-100I-300I-4=0
+# Lös ut strömmen
+$ 8=400I
+$ I=\frac{8}{400}=0,020~A
+0,020 A = 20 mA. Strömmen är positiv, så den går i pilens riktning.
+= 20 mA, medurs.
+
+## 8.279
+# Rörelse genom en spänning: \(E_k=eU\)
+Elektronen får 1 eV för varje volt. Spänningen 300 V ger 300 eV.
+
+## 8.280
+# Arbete i ett elektriskt fält: \(W=qU\)
+Laddningen är 2,5 nC = \(2,5\cdot10^{-9}\) C.
+$ W=2,5\cdot10^{-9}\cdot900=2,25\cdot10^{-6}~J
+\(2,25\cdot10^{-6}\) J = 2,25 µJ.
+
+## 8.148
+? Resistorerna är seriekopplade. Vilken resistans har de tillsammans?
+?a Resistorerna är seriekopplade. Vilken resistans har de tillsammans?
+?b Vilken potential har pluspolen? Hur mycket sjunker potentialen över 300 Ω?
+?c Pluspolen har nu potentialen 0 V. Hur mycket sjunker potentialen över 300 Ω?
+a)
+# Seriekoppling: \(R=R_1+R_2\)
+$ R=300+600=900~Ω
+# Ohms lag: \(I=\dfrac{U}{R}\)
+$ I=\frac{9,0}{900}=0,010~A
+0,010 A = 10 mA.
+b)
+# Potentialen sjunker över resistorn: \(U=RI\)
+Minuspolen är jordad, så pluspolen har potentialen 9,0 V. Strömmen är 0,010 A.
+$ V=9,0-300\cdot0,010=6,0~V
+c)
+# Potentialen sjunker över resistorn: \(U=RI\)
+Nu har pluspolen potentialen 0 V. Strömmen är fortfarande 0,010 A.
+$ V=0-300\cdot0,010=-3,0~V
+
+## 8.281
+# Rörelse genom en spänning: \(E_k=eU\)
+Elektronen får 1 eV för varje volt. Spänningen 400 V ger 400 eV.
+
+## 8.282
+# Elektrisk potentiell energi: \(\Delta E_p=qU\), lös ut \(U\)
+Laddningen är 6,0 µC = \(6,0\cdot10^{-6}\) C.
+$ U=\frac{\Delta E_p}{q}=\frac{0,012}{6,0\cdot10^{-6}}=2000~V
+= 2 000 V.
+
+## 8.149
+? Resistorerna är seriekopplade. Vilken resistans har de tillsammans?
+?a Resistorerna är seriekopplade. Vilken resistans har de tillsammans?
+?b Samma ström går genom båda resistorerna. Använd Ohms lag för en i taget.
+?c Punkten mellan resistorerna har potentialen 0 V. Ligger polerna över eller under den?
+a)
+# Seriekoppling: \(R=R_1+R_2\)
+$ R=100+200=300~Ω
+# Ohms lag: \(I=\dfrac{U}{R}\)
+$ I=\frac{12}{300}=0,040~A
+0,040 A = 40 mA.
+b)
+# Ohms lag: \(U=RI\)
+Strömmen är 0,040 A genom båda resistorerna.
+Över \(R_1\):
+$ U=100\cdot0,040=4,0~V
+Över \(R_2\):
+$ U=200\cdot0,040=8,0~V
+= 4,0 V över \(R_1\) och 8,0 V över \(R_2\).
+c)
+# Potentialen sjunker i strömmens riktning: \(U=RI\)
+Strömmen 0,040 A går från pluspolen genom \(R_1\) till den jordade punkten och vidare genom \(R_2\) till minuspolen.
+Pluspolen ligger över 0 V:
+$ V_+=0+100\cdot0,040=4,0~V
+Minuspolen ligger under 0 V:
+$ V_-=0-200\cdot0,040=-8,0~V
+= 4,0 V vid pluspolen och −8,0 V vid minuspolen.
+
+## 8.283
+# Rörelse genom en spänning: \(E_k=eU\)
+Elektronen får 1 eV för varje volt. Spänningen 180 V ger 180 eV.
+
+## 8.284
+# Elektrisk potentiell energi: \(\Delta E_p=q\Delta V\)
+Laddningen är \(-2e\) och potentialen ökar med 200 V. Räkna med laddningen i antal \(e\), så blir energin i eV.
+$ \Delta E_p=-2\cdot200=-400~eV
+= −400 eV.
+
+## 8.150
+a)
+# Spänningen är potentialskillnaden: \(U=V_A-V_B\)
+$ U=12-7,0=5,0~V
+b)
+# Spänningen är potentialskillnaden: \(U=V_B-V_C\)
+C är jordad och har potentialen 0 V.
+$ U=7,0-0=7,0~V
+c)
+# Ohms lag: \(I=\dfrac{U}{R}\)
+Spänningen över resistorn är 12 − 7,0 = 5,0 V.
+$ I=\frac{5,0}{250}=0,020~A
+0,020 A = 20 mA. Strömmen går från högre till lägre potential, alltså från A till B.
+d)
+# Flytta nollnivån
+Potentialen i A sänks från 12 V till 0 V. Alla potentialer sänks då med 12 V.
+$ V_B=7,0-12=-5,0~V
+$ V_C=0-12=-12~V
+# Spänningarna ändras inte: \(U=V_A-V_B\)
+Bara nollnivån ändras. Spänningarna och strömmen är desamma som förut.
+
+## 8.285
+# Potentialen sjunker med spänningen \(U\) över varje resistor
+Börja vid pluspolen, som har potentialen 12 V. Gå förbi de två första resistorerna.
+$ V=12-3-4=5~V
+
+## 8.151
+? Batteriet höjer potentialen. Vad händer med den i resistorerna?
+?a Vilken av polerna har högst potential?
+?b Strömmen går från högre till lägre potential.
+?c Efter ett helt varv är potentialen densamma som från början. Vad blir då summan av ändringarna?
+?d Samma ström går genom båda resistorerna. Använd Ohms lag för en i taget.
+a)
+# Batteriet höjer potentialen: \(V_+=V_-+U\)
+Pluspolen har högre potential än minuspolen. Skillnaden är batteriets spänning, 9,0 V.
+b)
+# Ohms lag: \(U=RI\)
+Strömmen går från högre till lägre potential. Över resistorn sjunker potentialen med \(RI\).
+c)
+# Potentialvandring: \(U=RI\) i varje resistor
+Batteriet höjer potentialen med 9,0 V och resistorerna sänker den. Efter ett varv är ändringen noll.
+$ 9,0-100I-200I=0
+# Lös ut strömmen
+$ I=\frac{9,0}{300}=0,030~A
+0,030 A = 30 mA.
+d)
+# Ohms lag: \(U=RI\)
+Strömmen är 0,030 A genom båda resistorerna.
+Över 100 Ω:
+$ U=100\cdot0,030=3,0~V
+Över 200 Ω:
+$ U=200\cdot0,030=6,0~V
+= 3,0 V över 100 Ω och 6,0 V över 200 Ω.
+
+## 8.286
+# Elektrisk potentiell energi: \(\Delta E_p=q\Delta V\)
+Laddningen är \(5,0\cdot10^{-6}\) C. Potentialen minskar, så \(\Delta V=-100\) V.
+$ \Delta E_p=5,0\cdot10^{-6}\cdot(-100)=-5,0\cdot10^{-4}~J
+
+## 8.287
+# Elektrisk potentiell energi: \(\Delta E_p=q\Delta V\)
+Laddningen är \(-2e\) och potentialen ökar med 150 V. Räkna med laddningen i antal \(e\), så blir energin i eV.
+$ \Delta E_p=-2\cdot150=-300~eV
+= −300 eV.
+
+## 8.152
+? Vilket samband finns mellan arbete, laddning och spänning?
+?a Skriv laddningen i coulomb. Vilket samband finns mellan arbete, laddning och spänning?
+?b Hur stor är spänningen mellan den negativa plattan och en punkt mitt emellan plattorna?
+?c Beror potentialskillnaden mellan två punkter på vägen mellan dem?
+a)
+# Arbete i ett elektriskt fält: \(W=qU\)
+Laddningen är 5,0 nC = \(5,0\cdot10^{-9}\) C.
+$ W=5,0\cdot10^{-9}\cdot200=1,0\cdot10^{-6}~J
+= 1,0 · 10⁻⁶ J, alltså 1,0 µJ.
+b)
+# Jämnt fält: \(U=Ed\)
+Hälften så lång sträcka ger hälften så stor spänning, 100 V.
+# Arbete i ett elektriskt fält: \(W=qU\)
+$ W=5,0\cdot10^{-9}\cdot100=5,0\cdot10^{-7}~J
+= 5,0 · 10⁻⁷ J, alltså 0,50 µJ.
+c)
+# Arbete i ett elektriskt fält: \(W=qU\)
+Spänningen är skillnaden i potential mellan målet och starten. Den är densamma vilken väg laddningen än tar.
+
+## 8.288
+# Potentialen sjunker med spänningen \(U\) över varje komponent
+Börja vid pluspolen, som har potentialen 18 V. Gå förbi de två första komponenterna.
+$ V=18-4-6=8~V
+
+## 8.289
+# Elektrisk potentiell energi: \(\Delta E_p=q\Delta V\)
+Laddningen är \(5,0\cdot10^{-6}\) C. Potentialen minskar, så \(\Delta V=-80\) V.
+$ \Delta E_p=5,0\cdot10^{-6}\cdot(-80)=-4,0\cdot10^{-4}~J
+
+## 8.165
+? Gå runt kretsen i pilens riktning. Höjer eller sänker varje batteri potentialen?
+?a Gå runt kretsen i pilens riktning. Höjer eller sänker varje batteri potentialen?
+?b Samma ström går genom hela kretsen. Använd Ohms lag för \(R_1\).
+a)
+# Batterierna tillsammans
+Gå i pilens riktning. Batterierna på 9,0 V och 3,0 V höjer potentialen. Batteriet på 4,5 V är vänt åt andra hållet och sänker den.
+$ U=9,0-4,5+3,0=7,5~V
+# Ohms lag: \(I=\dfrac{U}{R}\)
+Resistorerna är seriekopplade och har tillsammans resistansen 250 Ω.
+$ I=\frac{7,5}{250}=0,030~A
+= 0,030 A.
+b)
+# Ohms lag: \(U=RI\)
+Strömmen är 0,030 A.
+$ U=100\cdot0,030=3,0~V
+
+## 8.290
+# Elektrisk potentiell energi: \(\Delta E_p=q\Delta V\)
+Laddningen är \(-2e\) och potentialen ökar med 225 V. Räkna med laddningen i antal \(e\), så blir energin i eV.
+$ \Delta E_p=-2\cdot225=-450~eV
+= −450 eV.
+
+## 8.291
+# Lägg ihop ändringarna: \(V_B=V_A+\Delta V\)
+Från minus till plus höjs potentialen. Den sjunker över spänningsfallet och när vi går från plus till minus.
+$ V_B=0+12-3-5=4~V
+
+## 8.166
+? Resistorerna är lika stora. Hur delas spänningen mellan dem?
+?a Resistorerna är lika stora. Hur delas spänningen mellan dem?
+?b Börja vid minuspolen, där potentialen är 0 V. Hur mycket ökar potentialen över varje resistor?
+?c Vilken av storheterna behöver en nollnivå?
+a)
+# Lika stora resistorer får lika stor spänning: \(U=RI\)
+Samma ström går genom alla tre.
+$ U=\frac{12}{3}=4,0~V
+= 4,0 V.
+b)
+# Potentialen ökar med \(U=4,0\) V över varje resistor
+Börja vid minuspolen, som har potentialen 0 V, och gå mot pluspolen.
+$ 0+4,0=4,0~V
+$ 4,0+4,0=8,0~V
+c)
+# Spänningen är potentialskillnaden: \(U=V_A-V_B\)
+Potentialen har ett värde i varje punkt, och värdet beror på vilken punkt som är jordad. Spänningen gäller mellan två punkter och är densamma var vi än väljer nollnivån.
+
+## 8.292
+# Elektrisk potentiell energi: \(\Delta E_p=q\Delta V\)
+Laddningen är \(5,0\cdot10^{-6}\) C. Potentialen minskar, så \(\Delta V=-140\) V.
+$ \Delta E_p=5,0\cdot10^{-6}\cdot(-140)=-7,0\cdot10^{-4}~J
+
+## 8.167
+? Ställ upp en ekvation för knutpunkten och en för varje slinga.
+?a Ställ upp en ekvation för knutpunkten och en för varje slinga. Byt sedan ut \(I_3\) mot \(I_1+I_2\).
+?b Använd Ohms lag för resistorn i mittgrenen.
+?c Hur stor spänning blir kvar till resistorn i varje yttergren? Jämför också resistanserna.
+a)
+# Kirchhoffs första lag: \(I_1+I_2=I_3\)
+Strömmarna in i den övre knutpunkten är tillsammans lika stora som strömmen ut.
+# Potentialvandring: \(U=RI\) i varje resistor
+Vänster slinga:
+$ 12-300I_1-100I_3=0
+Höger slinga:
+$ 8-50I_2-100I_3=0
+# Byt ut \(I_3\) mot \(I_1+I_2\)
+$ 12=400I_1+100I_2
+$ 8=100I_1+150I_2
+# Lös ekvationssystemet
+Multiplicera den första ekvationen med 1,5:
+$ 18=600I_1+150I_2
+Dra bort den andra ekvationen:
+$ 10=500I_1
+$ I_1=\frac{10}{500}=0,020~A
+Sätt in \(I_1\) i den första ekvationen:
+$ I_2=\frac{12-400\cdot0,020}{100}=0,040~A
+$ I_3=0,020+0,040=0,060~A
+= \(I_1=20\) mA, \(I_2=40\) mA och \(I_3=60\) mA.
+b)
+# Ohms lag: \(U=RI\)
+Strömmen är 60 mA = 0,060 A.
+$ U=100\cdot0,060=6,0~V
+= 6,0 V.
+c)
+# Ohms lag: \(I=\dfrac{U}{R}\) i varje yttergren
+Spänningen över mittgrenen är 6,0 V. Resten av batteriets spänning ligger över resistorn i samma gren.
+8-voltsbatteriets gren har 2 V över 50 Ω:
+$ I_2=\frac{8-6,0}{50}=0,040~A
+12-voltsbatteriets gren har 6 V över 300 Ω:
+$ I_1=\frac{12-6,0}{300}=0,020~A
+Spänningen är en tredjedel så stor i 8-voltsgrenen, men resistansen är bara en sjättedel så stor.
+= Resistansen i dess gren är mycket mindre.
+
+## 8.293
+# Elektrisk potentiell energi: \(\Delta E_p=q\Delta V\)
+Laddningen är \(-2e\) och potentialen ökar med 175 V. Räkna med laddningen i antal \(e\), så blir energin i eV.
+$ \Delta E_p=-2\cdot175=-350~eV
+= −350 eV.
+
+## 8.515
+# Läs av potentialerna: \(\Delta V=V_B-V_A\)
+$ \Delta V=10-0=10~V
+# Elektrisk lägesenergi: \(\Delta E_p=q\Delta V\)
+Laddningen är 2,0 µC, så energin blir i mikrojoule.
+$ \Delta E_p=2,0\cdot10=20~μJ
+
+## 8.516
+# Elektrisk lägesenergi: \(\Delta E_p=q\Delta V\)
+B och C har samma potential, 10 V. Då är \(\Delta V=0\), och lägesenergin är oförändrad.
+
+## 8.678
+# Ohms lag: \(I=\dfrac{U}{R}\)
+Resistorerna är seriekopplade och har tillsammans resistansen 600 Ω.
+$ I=\frac{12}{600}=0,020~A
+# Potentialen sjunker över resistorn: \(U=RI\)
+Pluspolen är jordad och har potentialen 0 V. Strömmen går från pluspolen genom \(R_1\) till P.
+$ V_P=0-200\cdot0,020=-4,0~V
+
+## 8.679
+# Potentialskillnaden
+$ \Delta V=30-(-20)=50~V
+# Rörelse genom en spänning: \(E_k=eU\)
+Elektronen är negativ och dras mot högre potential. Lägesenergin minskar, och rörelseenergin ökar lika mycket: 1 eV för varje volt, alltså 50 eV.
+
+## 8.680
+# Rörelse genom en spänning: \(E_k=eU\)
+Protonens laddning är \(e\). Spänningen 2,0 kV ger 2,0 keV. När protonen bromsas av 500 V = 0,50 kV förlorar den 0,50 keV.
+$ E_k=2,0-0,50=1,5~keV
+
+## 8.681
+# Laddning: \(Q=It\)
+3 000 mAh = 3,0 Ah. Batteriet kan alltså ge 3,0 A under 3 600 s.
+$ Q=3,0\cdot3600=10 800~C
+# Elektrisk energi: \(E=QU\)
+$ E=10 800\cdot3,7\approx40 000~J
+40 000 J = 40 kJ.
+= 40 kJ.
+
+## 8.682
+# Läs av hur mycket potentialen sjunker
+Över \(R_1\) sjunker potentialen från 9 V till 6 V, alltså 3 V. Över \(R_2\) sjunker den från 6 V till 0 V, alltså 6 V.
+# Ohms lag: \(R=\dfrac{U}{I}\)
+$ R_1=\frac{3}{0,10}=30~Ω
+$ R_2=\frac{6}{0,10}=60~Ω
+
+## 8.683
+# Kraften på en laddning: \(F=qE\)
+Det elektriska fältet pekar mot lägre potential. En positiv laddning dras åt det hållet. Elektronen är negativ och dras åt andra hållet, mot högre potential.

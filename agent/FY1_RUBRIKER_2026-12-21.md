@@ -19,6 +19,8 @@ rubrik som säger vad som görs, med formeln i rubriken. Facit skrivs om för ha
 |---|---:|---|
 | Rörelsemängd (`rorelsemangd`) | 72 | 2026-12-21 |
 | Kollisioner (`kollisioner`) | 120 | 2026-12-21 |
+| Resistans och Ohms lag (`kretsar`) | 71 | 2026-12-21 |
+| Potential (`potential`) | 67 | 2026-12-21 |
 
 ## Rättningar på vägen
 
@@ -30,3 +32,8 @@ rubrik som säger vad som görs, med formeln i rubriken. Facit skrivs om för ha
 - Kollisioner: 58 ledtrådar som ”Rekyl.” och ”Stöt, sedan energiprincipen.” är utskrivna till hela frågor eller råd.
 - 5.41 c: ”väga 900 kg” → ”ha massan 900 kg”.
 - Testet för kollisioner på nivå 1 (2026-10-24) förbjöd steglistor. Facitmallen är senare och gäller alla facit, så testet kräver dem nu.
+- Potential: 34 ledtrådar gällde en annan sorts uppgift (”använd figurens värden” för en elektron i vakuum), var avhuggna
+  eller visade en del av facit (8.31, 8.118, 8.165). Alla är nya.
+- Svaret gav bara det första av två värden i 8.49 b och c, 8.103 b, 8.117 b, 8.144 c, 8.149 b och c och 8.151 d. Nu står alla.
+- 8.147: meningen om att en del ”behöver kontrolleras manuellt” är borttagen, och svaret anger även riktningen.
+- 8.31, 8.50, 8.145 och 8.167: ekvationssystemen löses nu med I₃ = I₁ + I₂ och additionsmetoden, med små tal i varje steg.
