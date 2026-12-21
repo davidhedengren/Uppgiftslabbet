@@ -165,12 +165,16 @@ def sla_ihop(*dicts):
     return ut
 
 
-def span(src, uid):
+def span(src, uid, med_form=False):
+    """Uppgiftens start och slut i bankfilen, och om den står kompakt på en rad (som en del av Ma2-banken)."""
     nyckel = f'"id": "{uid}"'
+    kompakt = src.count(nyckel) == 0
+    if kompakt:
+        nyckel = f'"id":"{uid}"'
     assert src.count(nyckel) == 1, uid
     start = src.rindex('{', 0, src.index(nyckel))
     _, slut = json.JSONDecoder().raw_decode(src, start)
-    return start, slut
+    return (start, slut, kompakt) if med_form else (start, slut)
 
 
 def hart_mellanslag(v):
@@ -182,7 +186,7 @@ def hart_mellanslag(v):
                    for d in delar)
 
 
-TEXTFALT = ('t', 's', 'ledtrad', 'kgInstruktion')
+TEXTFALT = ('t', 's', 'ledtrad', 'kgInstruktion', 'fraga')
 
 
 def ny_uppgift(gammal, fn):
@@ -205,7 +209,9 @@ def ny_uppgift(gammal, fn):
     # Tusentalsavgränsare i uppgiftstexten blir hårda mellanslag även när texten inte skrivs om (2 400 bröts över två rader).
     q['t'] = hart_mellanslag(q.get('t'))
     for dq in q.get('spelDelar', []):
-        dq['t'] = hart_mellanslag(dq.get('t'))
+        for k in ('t', 'fraga'):  # Ma2-delkort har sin fråga i `fraga` och ingen `t`
+            if k in dq:
+                dq[k] = hart_mellanslag(dq[k])
     q['ändrad'] = MARKERING
     return q
 
@@ -227,9 +233,12 @@ def kor(fil, omr, ANDRINGAR, skriv):
         if g.get('ändrad') == MARKERING:
             continue
         q = ny_uppgift(g, fn)
-        a, b = span(src, uid)
-        indrag = src[src.rindex('\n', 0, a) + 1:a]
-        src = src[:a] + json.dumps(q, ensure_ascii=False, indent=2).replace('\n', '\n' + indrag) + src[b:]
+        a, b, kompakt = span(src, uid, med_form=True)
+        if kompakt:
+            src = src[:a] + json.dumps(q, ensure_ascii=False, separators=(',', ':')) + src[b:]
+        else:
+            indrag = src[src.rindex('\n', 0, a) + 1:a]
+            src = src[:a] + json.dumps(q, ensure_ascii=False, indent=2).replace('\n', '\n' + indrag) + src[b:]
         antal += 1
     ut = json.loads(src[src.index('['):src.rindex(']') + 1])
     assert [q['id'] for q in ut] == [q['id'] for q in bank]
