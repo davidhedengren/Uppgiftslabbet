@@ -122,3 +122,18 @@ test('linjara_representationer (1.1048–1.1240): rubriker, inga ⇒-kedjor och 
   assert.deepEqual(id('1.1238').rättSvar, [27, 9]);
   assert.equal(id('1.1240').rättSvar, 3.6);
 });
+
+test('linjara_representationer (1.1529–1.1560): inga ⇒-kedjor, specifika rubriker och namn i stället för hon', () => {
+  for (let n = 1529; n <= 1560; n++) {
+    const q = id(`1.${n}`);
+    assert.equal(q.omr, 'linjara_representationer', q.id);
+    granskat(q);
+    assert.doesNotMatch(q.s, /facit-rubrik">(Kontroll|Formeln|Lös ekvationen|Sätt in värdena|Läs av två punkter)<\/p>/, q.id);
+    assert.doesNotMatch(q.ledtrad.replace(/\\\(.*?\\\)/g, ''), /\b[xyt] = /, q.id);
+  }
+  assert.doesNotMatch(id('1.1540').t + id('1.1540').s + id('1.1554').t, /\bhon\b|\bHon\b/);
+  assert.equal(id('1.1540').rättSvar, 15);
+  assert.equal(id('1.1554').rättSvar, 130);
+  assert.equal(id('1.1559').rättSvar, 8);
+  assert.deepEqual(id('1.1560').rättSvar, [1.2, 72]);
+});

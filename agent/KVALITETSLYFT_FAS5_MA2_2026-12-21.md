@@ -129,4 +129,27 @@ Kontroller:
 - Validatorn gav inga nya fynd.
 - Hela Ma2-sviten går igenom med samma fyra kända fel. Det nya testblocket fallerar på den gamla versionen.
 
-Nästa: `linjara_representationer`, tredje delen (1.1529–1.1560).
+Nästa: `linjara_representationer`, tredje delen (1.1529–1.1560), se nedan.
+
+## `linjara_representationer`, tredje delen: 1.1529–1.1560
+
+Byggskript: `tools/bygg-fas5-ma2-linjara-representationer-c-2026-12-21.py`. 28 av 32 uppgifter är ändrade; 1.1531,
+1.1539, 1.1546 och 1.1547 var redan bra. Serien hade redan rubriker med formler, kontroller och flerval med
+kommentarer, så ändringarna är riktade:
+
+- ⇒-kedjor och rader med `\qquad` är delade i en rad per steg. 1.1559 fick mellanledet \(32=4a\).
+- Sju mallrubriker (”Formeln”, ”Lös ekvationen”, ”Sätt in värdena”, ”Läs av två punkter” med flera) och fem rubriker
+  som bara hette ”Kontroll” säger nu vad som görs eller kontrolleras, till exempel ”Kontroll: båda tunnorna har
+  12 liter efter 9 minuter” (1.1552).
+- 15 ledtrådar hade formler som vanlig text (”Sätt in t = 2 i formeln.”). De är nu matematik.
+- 1.1540 och 1.1554 använder namn i stället för ”hon” (Elsa och Sara).
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (28 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma fyra kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Området `linjara_representationer` (84 uppgifter, 79 ändrade) är klart.
+
+Nästa: `bestamma_linjara_funktioner`, tredje området i kortet Räta linjen.
