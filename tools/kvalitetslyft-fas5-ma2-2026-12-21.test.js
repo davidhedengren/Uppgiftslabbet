@@ -380,3 +380,21 @@ test('grafisk lösning (1.675–1.683, 1.983–1.992): inga mallrubriker, kontro
   assert.deepEqual(id('1.989').rättSvar, [-3, 2]);
   assert.doesNotMatch(JSON.stringify(id('1.992').alternativ), /Räkna igen/);
 });
+
+test('grafisk lösning (1.1174–1.1181, 1.1229–1.1234): inga ⇒-kedjor, gathered eller allmänna avläsningsrubriker', () => {
+  const ids = [];
+  for (let n = 1174; n <= 1181; n++) ids.push(`1.${n}`);
+  for (let n = 1229; n <= 1234; n++) ids.push(`1.${n}`);
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'grafisk_losning_ekvationssystem', x);
+    granskat(q);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\qquad|\\quad|gathered|Läs av skärningspunkten i figuren|Läs av var linjerna skär varandra|Eleven har fel/, x);
+    assert.doesNotMatch(q.s, /facit-rubrik">[^<]*(?<![\wåäöÅÄÖ\\(])[xy] = /, x);
+    assert.doesNotMatch(q.ledtrad, /(?<![\wåäöÅÄÖ\\(])[xy]-(koordinat|värde|axel)|tiden t\b/, x);
+  }
+  assert.deepEqual(id('1.1174').rättSvar, [3, 2.5]);
+  assert.equal(id('1.1179').rättSvar, '8/3');
+  assert.deepEqual(id('1.1230').rättSvar, [3, -2]);
+  assert.equal(id('1.1232').rättSvar, -16);
+});

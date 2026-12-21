@@ -498,4 +498,26 @@ Kontroller:
 - Validatorn gav inga nya fynd.
 - Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
 
-Nästa: `grafisk_losning_ekvationssystem` 1.1174–1.1181 och 1.1229–1.1234.
+Nästa: `grafisk_losning_ekvationssystem` 1.1174–1.1181 och 1.1229–1.1234, se nedan.
+
+## `grafisk_losning_ekvationssystem`, tredje delen: 1.1174–1.1181 och 1.1229–1.1234
+
+Byggskript: `tools/bygg-fas5-ma2-grafisk-losning-c-2026-12-21.py`. Alla 14 uppgifter är omskrivna, och svaren är
+desamma. Serien hade redan steglistor. Linjerna i figurerna är kontrollerade mot facit.
+
+- ⇒-kedjor, \quad- och \qquad-rader och en gathered-miljö (1.1230) har ersatts av en rad per beräkning.
+- Allmänna rubriker (”Läs av skärningspunkten i figuren”, ”Läs av var linjerna skär varandra”) säger nu vilken
+  punkt det gäller, till exempel ”Skärningspunkten ligger på rutlinjen \(x=3\), mitt mellan \(y=2\) och \(y=3\)”.
+- Tunna facit har byggts ut. 1.1176 visar att linjerna möts i \((2,5)\), så att ekvationen har lösningen \(x=2\).
+  1.1177 jämför lutningen hos alla tre linjerna.
+- 1.1175 läser av grafen och kontrollerar med en ekvation. 1.1181 visar hur hörnen på \(x\)-axeln räknas ut.
+- 1.1233 säger ”Ella har fel” i stället för ”Eleven har fel”.
+- \(x\), \(y\), \(t\) och \(y=kx+m\) står som matematik i rubriker och ledtrådar.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (14 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `grafisk_losning_ekvationssystem` 1.1625–1.1656.
