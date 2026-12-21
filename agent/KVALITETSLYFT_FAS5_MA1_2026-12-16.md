@@ -2326,3 +2326,31 @@ Kontroller:
 - Testerna som läser Ma1-banken ger samma resultat som före ändringen.
 
 Nästa: `monster_samband`.
+
+## `monster_samband` (49 uppgifter, 2026-12-21)
+
+Byggskript: `tools/bygg-fas5-ma1-monster-samband-2026-12-21.py`. 41 av 49 uppgifter ändrade (Claude Code).
+
+- 22 facit var punktlistor utan rubriker eller löpande text: 6.02, 6.15, 6.16, 6.36, 6.134, 1.1104, 1.1119, 1.1126,
+  1.1184–1.1186, 1.1188, 1.1190, 8.20, 1.1501, 1.1503, 1.1506, 1.1507, 1.1509, 1.1511, 1.1513 och 1.1515. Nu har de
+  steglistor. I 6.15, 6.16, 6.36, 6.134 och ledtråden till 6.416 hade formlerna tappat sina matematikmarkeringar
+  (”(4+3(n-1)=) 3n+1”, ”(2=1·2)”, ”regeln (3n+1)”). Nu är de skrivna som formler. 6.15 har ett eget facit och en egen
+  ledtråd per del. I 6.134 visar a) tre exempel, och c) bryter ut 9. 1.1119 b) förklarar med prickfiguren varför
+  summan blir \(n^2\).
+- Mallrubriken ”Se hur talen ändras från ett steg till nästa” (13 facit) säger nu vad som händer, till exempel ”Varje
+  tal är dubbelt så stort som det före” eller ”Det behövs en stolpe mer än antalet sektioner”. Text som bara upprepade
+  rubriken är borttagen. ”Gör samma sak i båda leden” (1.1508) och ”Lös ekvationen” (1.1189) är också utbytta.
+  Rader med `\Rightarrow` och `\qquad` är delade, och i 1.1834, 1.1835, 1.1838 och 1.1870 står skillnaderna på egna rader.
+- 1.1514 har en egen ledtråd. Tidigare delade den ledtråden med 1.1188.
+- Orörda: 1.1187, 1.1512, 1.1516, 1.1836, 1.1837, 1.1869, 1.1885 och 1.1893, som redan hade specifika rubriker.
+  Det fanns inga pronomen i området.
+- Svaren är oförändrade.
+
+Kontroller:
+- `kg-fler.cjs` på de 41 ändrade uppgifterna gav 0 fel (50 kort).
+- Mobil och dator med lösning: två breda rader med skillnader (1.1834 och 1.1870) delades. Därefter fanns inga breda
+  rader. 6.134 är granskad i mobilbild.
+- Validatorn gav inga nya fynd (51 och 139).
+- Testerna som läser Ma1-banken ger samma resultat som före ändringen.
+
+Kapitel 1 i Ma1a är därmed genomgånget i fas 5. Nästa: kapitel 2, `funktionsbegreppet`.
