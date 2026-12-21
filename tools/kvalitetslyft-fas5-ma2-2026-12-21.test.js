@@ -277,3 +277,20 @@ test('substitutionsmetoden (1.900–1.1214): rubriken säger vad som sätts in v
   assert.deepEqual(id('1.1210').rättSvar, [2, -1]);
   assert.deepEqual(id('1.1212').rättSvar, [3, 7]);
 });
+
+test('substitutionsmetoden (1.1593–1.1624): inga mallrubriker eller ⇒-kedjor, pq med p och q, namn i stället för han/hon', () => {
+  for (let n = 1593; n <= 1624; n++) {
+    const x = `1.${n}`;
+    const q = id(x);
+    assert.equal(q.omr, 'substitutionsmetoden', x);
+    granskat(q);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\qquad/, x);
+    assert.doesNotMatch(q.s, /facit-rubrik">(Kontroll|Tolkning|Lös ekvationen|Theos fel|Med linjer|Sätt in \\\(x=-?\d+\\\)|Kontroll: sätt in \\\(x\\\) och \\\(y\\\) i båda ekvationerna)<\/p>/, x);
+    assert.doesNotMatch(q.ledtrad, /(?<![\wåäöÅÄÖ\\(])[xy] = |[xy]-term|(?<![\wåäöÅÄÖ\\(])[xy] är/, x);
+    assert.doesNotMatch(q.t, /(?<![\wåäöÅÄÖ])(han|hon)(?![\wåäöÅÄÖ])/, x);
+  }
+  for (const x of ['1.1615', '1.1623', '1.1624']) assert.match(id(x).s, /pq-formeln med \\\(p=/, x);
+  assert.deepEqual(id('1.1623').rättSvar, [-3, 4]);
+  assert.equal(id('1.1624').rättSvar, 6);
+  assert.deepEqual(id('1.1622').rättSvar, [27, 11]);
+});

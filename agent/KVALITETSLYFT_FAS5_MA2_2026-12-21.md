@@ -352,4 +352,27 @@ Kontroller:
 - Validatorn gav inga nya fynd.
 - Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
 
-Nästa: `substitutionsmetoden`, sista delen (1.1593–1.1624).
+Nästa: `substitutionsmetoden`, sista delen (1.1593–1.1624), se nedan.
+
+## `substitutionsmetoden`, sista delen: 1.1593–1.1624
+
+Byggskript: `tools/bygg-fas5-ma2-substitutionsmetoden-c-2026-12-21.py`. Alla 32 uppgifter är ändrade, och svaren
+är desamma.
+
+- ⇒-kedjor och rader med \qquad är delade i en rad per steg, med de mellanled som saknades.
+- Mallrubriker är utbytta: ”Lös ekvationen”, ”Tolkning”, ”Kontroll”, ”Theos fel”, ”Med linjer” och ”Kontroll:
+  sätt in \(x\) och \(y\) i båda ekvationerna”. Rubriker som ”Sätt in \(x=6\)” säger nu också i vilken ekvation.
+- pq-stegen i 1.1615, 1.1623 och 1.1624 visar normalform, \(p\) och \(q\). I 1.1623 delas ekvationen först med 2.
+- 1.1597, 1.1609 och 1.1622 säger Omar, Theo och Mira i stället för ”han” och ”hon”.
+- Ledtrådarna har formler som matematik.
+- `tools/ma2-substitutionsmetoden-2026-12-10.test.js` förbjuder ”alltså” i den här serien, och det ordet används inte.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (32 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Området `substitutionsmetoden` är klart: alla 84 uppgifter är ändrade.
+
+Nästa: `additionsmetoden`.
