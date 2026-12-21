@@ -202,4 +202,29 @@ Kontroller:
 - Validatorn gav inga nya fynd.
 - Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
 
-Nästa: `bestamma_linjara_funktioner`, tredje delen (1.1497–1.1528).
+Nästa: `bestamma_linjara_funktioner`, tredje delen (1.1497–1.1528), se nedan.
+
+## `bestamma_linjara_funktioner`, tredje delen: 1.1497–1.1528
+
+Byggskript: `tools/bygg-fas5-ma2-bestamma-linjara-funktioner-c-2026-12-21.py`. 29 av 32 uppgifter är ändrade;
+1.1508, 1.1515 och 1.1516 var redan bra. Serien hade redan rubriker med formler, kontroller och flerval med
+kommentarer, så ändringarna är riktade:
+
+- ⇒-kedjor och rader med `\qquad` är delade i en rad per steg. 1.1524 och 1.1528 fick mellanled (\(-18=12k\) och
+  \(3x=6\)).
+- Sju mallrubriker (”Tolkning”, ”Skriv funktionen”, ”Lös ut \(k\)”, ”Lös ut \(m\)”, ”Lös ut \(a\)”) och sex
+  rubriker som bara hette ”Kontroll” säger nu vad som görs eller kontrolleras, till exempel ”Kontroll: båda ljusen är
+  18 cm efter 4 timmar” (1.1525).
+- 22 ledtrådar hade formler som vanlig text (”Sätt in x = 4 och y = −3 i ekvationen.”). De är nu matematik.
+- En rad i 1.1527 var bredare än mobilskärmen och är delad.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (29 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Området `bestamma_linjara_funktioner` (83 uppgifter, 80 ändrade) är klart, och därmed hela kortet Räta linjen
+(`rata_linjens_ekvation`, `linjara_representationer` och `bestamma_linjara_funktioner`: 281 uppgifter, 271 ändrade).
+
+Nästa: `linjara_ekvationssystem` (84 uppgifter), första området med ekvationssystem.

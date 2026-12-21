@@ -174,3 +174,17 @@ test('bestamma_linjara_funktioner (1.1061–1.1152): rubriker, inga ⇒-kedjor o
   assert.equal(id('1.1150').rättSvar, 1.25);
   assert.equal(id('1.1151').rättSvar, 'f(x)=4x-1');
 });
+
+test('bestamma_linjara_funktioner (1.1497–1.1528): inga ⇒-kedjor, specifika rubriker och matematik i ledtrådarna', () => {
+  for (let n = 1497; n <= 1528; n++) {
+    const q = id(`1.${n}`);
+    assert.equal(q.omr, 'bestamma_linjara_funktioner', q.id);
+    granskat(q);
+    assert.doesNotMatch(q.s, /facit-rubrik">(Kontroll|Tolkning|Skriv funktionen|Lös ut \\\([kma]\\\))<\/p>/, q.id);
+    assert.doesNotMatch(q.ledtrad.replace(/\\\(.*?\\\)/g, ''), /(?<![\wåäöÅÄÖ])(?<!\d )[kmxy](?![\wåäöÅÄÖ–-])| = /, q.id);
+  }
+  assert.equal(id('1.1520').rättSvar, 575);
+  assert.equal(id('1.1524').rättSvar, -1.5);
+  assert.equal(id('1.1526').rättSvar, 3.5);
+  assert.equal(id('1.1528').rättSvar, 'y=0.5x+4');
+});
