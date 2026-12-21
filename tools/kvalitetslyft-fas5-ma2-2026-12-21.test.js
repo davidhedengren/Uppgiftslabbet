@@ -341,3 +341,24 @@ test('additionsmetoden (1.1241–1.1272): inga ⇒-kedjor eller mallrubriker, Ve
   assert.deepEqual(id('1.1269').rättSvar, [-6, -10]);
   assert.equal(id('1.1272').rättSvar, 47);
 });
+
+test('grafisk lösning (1.28–1.342): avläsning med kontroll, inget GeoGebra-stycke utan GeoGebra', () => {
+  const ids = ['1.28', '1.62', '1.107', '1.118', '1.129', '1.206', '1.217', '1.224', '1.225', '1.226', '1.227',
+    '1.228', '1.229', '1.230', '1.231', '1.303', '1.304', '1.305', '1.329', '1.342'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'grafisk_losning_ekvationssystem', x);
+    granskat(q);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\qquad|Läs av punktens x-värde/, x);
+    if (!q.geogebra) assert.doesNotMatch(q.s, /GeoGebra/, x);
+    assert.doesNotMatch(q.ledtrad, /(?<![\wåäöÅÄÖ\\(])[xy]-(koordinat|värde|skärning)/, x);
+  }
+  for (const x of ['1.206', '1.224', '1.226', '1.231', '1.304', '1.305']) assert.match(id(x).s, /Kontroll: /, x);
+  assert.deepEqual(id('1.226').rättSvar, [-2, 1]);
+  assert.deepEqual(id('1.304').rättSvar, [3, -1]);
+  assert.deepEqual(id('1.329').rättSvar, [-1, 5]);
+  assert.doesNotMatch(id('1.342').t, /tre decimaler/);
+  assert.match(id('1.342').kgInstruktion, /tre decimaler/);
+  assert.match(id('1.217').t, /mobilabonnemang/);
+});

@@ -448,4 +448,30 @@ Kontroller:
 
 Området `additionsmetoden` är klart: 75 uppgifter, varav 64 ändrade.
 
-Nästa: `grafisk_losning_ekvationssystem`.
+Nästa: `grafisk_losning_ekvationssystem`, se nedan.
+
+## `grafisk_losning_ekvationssystem`, första delen: 1.28–1.342
+
+Byggskript: `tools/bygg-fas5-ma2-grafisk-losning-a-2026-12-21.py`. Alla 20 uppgifter är omskrivna, och svaren är
+desamma. Linjerna i figurerna lästes ut ur SVG-koden och jämfördes med facit innan något skrevs.
+
+- Avläsningsuppgifterna hade ett kort stycke (”Läs av punktens x-värde och y-värde på axlarna”) eller samma
+  GeoGebra-stycke, också där GeoGebra inte är tillåtet. Nu säger rubriken var linjerna korsar varandra och hur
+  punkten läses av (rakt ner, rakt åt vänster, under \(x\)-axeln). En kontroll sätter in punkten i båda linjernas
+  ekvationer, avlästa i figuren.
+- 1.28, 1.107 och 1.227 har ett facit per del (a och b).
+- 1.129 sätter in punkten i båda systemen och visar varför bara B passar.
+- 1.118, 1.225, 1.229, 1.230 och 1.329 har en rad per steg i stället för ⇒-kedjor. 1.230 kontrollerar
+  gränsfallet \(a=0{,}25\) med punkten \((8,3)\).
+- 1.217 handlar nu om två mobilabonnemang (pris per gigabyte surf). Siffrorna är desamma.
+- I 1.342 står ”Ange \(g\) exakt eller med tre decimaler.” i `kgInstruktion`. Facit börjar med den grafiska
+  lösningen (linjen vrids kring \((0,-1)\)) och fortsätter algebraiskt.
+- Ledtrådar skriver \(x\) och \(y\) som matematik.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (20 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `grafisk_losning_ekvationssystem` 1.675–1.683 och 1.983–1.992.
