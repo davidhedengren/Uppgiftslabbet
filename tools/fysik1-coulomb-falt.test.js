@@ -33,5 +33,5 @@ test('Förändringskort har egna givna startvärden och entydigt utgångsläge',
  assert.match(q('8.72').spelDelar[2].t,/Avståndet är fortfarande 3,0 cm/);
  assert.match(q('8.72').t,/c\) Avståndet är 3,0 cm igen/);
  assert.equal(q('8.21').spelDelar.length,3);assert.match(q('8.21').t,/d\)/);
- assert.match(q('8.21').s,/<strong>d\)/);
+ assert.match(q('8.21').s,/facit-mark">d\)<\/span>/);
 });

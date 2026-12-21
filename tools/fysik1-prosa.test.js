@@ -25,7 +25,7 @@ test('Äldre fysikprosa och den nya facitmallen bevarar separata delbokstäver',
  visit(c.window.BANK.filter(t=>!((MALL.includes(t.omr)||ENSKILDA.includes(t.id))&&/facit-steglista/.test(t.s))));for(const mark of ['a','b','c'])assert.ok(q('2.315').s.includes('<span class="facit-mark">'+mark+')</span>'));
  // Kort prosa behöver inte den äldre layoutklassen facit-stegvis.
  // Delbokstäver ska finnas kvar även i de nya, enklare lösningarna.
- for(const id of ['8.49','8.103','8.117','8.149']){assert.match(q(id).s,/<strong>a\)/);assert.match(q(id).s,/<strong>b\)/);}
+ for(const id of ['8.49','8.103','8.117','8.149']){assert.match(q(id).s,/facit-mark">a\)<\/span>/);assert.match(q(id).s,/facit-mark">b\)<\/span>/);}
 });
 test('Upphinnandet avser tiden efter B:s start, och varje delkort anger riktning',()=>{
  const task=q('2.307'),t=625;assert.equal(4.2*t-5*(t-300),1000);assert.ok(t>=300);

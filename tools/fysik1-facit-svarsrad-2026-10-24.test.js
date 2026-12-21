@@ -20,7 +20,7 @@ test('Runda 1 och 2: styckeform, förklaring före formeln och kommentar före s
  }
  // 5.32 c: kommentaren om minustecknet står före svarsrutan, och värdet stämmer: 0,15·(−25) − 0,15·20.
  assert.ok(Math.abs(0.15*-25-0.15*20-(-6.75))<1e-12);
- assert.match(q('5.32').s,/<p>Minustecknet betyder att impulsen är riktad åt vänster\.<\/p><p class="facit-svar"><strong>Svar:<\/strong> −6,75 Ns\.<\/p>/);
+ assert.match(q('5.32').s,/<p>Minustecknet betyder att impulsen är riktad åt vänster\.<\/p><\/li><\/ol><p class="facit-svar"><strong>Svar:<\/strong> −6,75 Ns\.<\/p>/);
  assert.deepEqual(svar(q('4.64').s),['30 N.','180 N/m.','0,08 m (8 cm).']);
 });
 

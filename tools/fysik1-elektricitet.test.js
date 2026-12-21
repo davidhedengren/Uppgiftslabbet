@@ -73,7 +73,7 @@ test('Sammansatta lösningar har block som syskon och bevarar lärarens b-facit'
   assert.doesNotMatch(q(id).s,/<p><strong>[a-d]\)<\/strong>\s*<div/);
  }
  const task=q('8.73');
- assert.match(task.s,/<strong>b\)<\/strong>/);
+ assert.match(task.s,/facit-mark">b\)<\/span>/);
  assert.match(task.s,/Bladen blir negativt laddade/);
  assert.equal(task.spelDelar.length,2);
 });

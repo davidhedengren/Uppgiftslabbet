@@ -1,0 +1,164 @@
+# Svar till Fy1 kapitel 5–8, till de facit som saknade svar. Samma skrivsätt som i fy1-svar-kap9-2026-12-18.txt.
+4.403 | Tyngdkraften nedåt och vattnets lyftkraft uppåt. Krafterna är lika stora.
+4.409 | Tyngdkraften nedåt och luftens lyftkraft uppåt. Krafterna är lika stora.
+4.418 | Lyftkraften är större än tyngdkraften. Den resulterande kraften är noll.
+5.6 | $0{,}50\cdot3{,}0=0{,}50v_1+1{,}5v_2$ och $\frac{0{,}50\cdot3{,}0^2}{2}=\frac{0{,}50v_1^2}{2}+\frac{1{,}5v_2^2}{2}$. | Den lätta vagnen får hastigheten −1,50 m/s och den tunga +1,50 m/s. Rörelseenergin är 2,25 J både före och efter stöten. | Den lätta vagnen studsar tillbaka åt vänster, och höger är positiv riktning.
+5.13 | 56 m/s. | 11,2 m/s. | Man måste veta om farten är mätt från marken eller från raketen. Raketen får olika fart i de två fallen.
+5.17 | Vagnarnas impulser på varandra är lika stora och motriktade. Summan är noll, så den totala rörelsemängden bevaras. | $\Delta p_{\text{total}}=I_{\text{yttre}}$. | Nej. Varje vagns rörelsemängd kan ändras. Det är summan som bevaras.
+5.33 | 3,0 kg. | Ja, stöten är elastisk. Rörelseenergin är 8,64 J både före och efter.
+5.39 | Handbollsspelaren har 450 kg·m/s, mopeden med förare 1 140 kg·m/s och pingisbollen 0,0675 kg·m/s. | Mopeden med förare har störst rörelsemängd och pingisbollen har störst fart. Rörelsemängden beror på både massa och fart.
+5.44 | Cyklisten med cykel har 560 kg·m/s, bilen 30 000 kg·m/s och kulan 4,0 kg·m/s. | Bilen kräver både störst impuls och störst bromskraft.
+5.83 | 66 kg·m/s. | 0,943 m/s åt motsatt håll. | Rörelsemängderna har motsatta tecken och tar ut varandra. Rörelseenergierna är positiva och kommer från åkarnas muskelarbete.
+5.85 | 0,90 m/s. | 31,25 J före och 29,65 J efter. | Nej, stöten är inte elastisk. 1,60 J rörelseenergi har övergått till bland annat inre energi och ljud.
+5.88 | En kula med massan m och farten v ger samma rörelsemängd och samma rörelseenergi som före. | Nej. Rörelsemängden bevaras, men rörelseenergin blir bara hälften så stor. | $n=1$. Slutsatsen gäller bara om alla kulor som lämnar raden får samma fart och de andra står stilla.
+5.155 | Massan förkortas bort i båda sambanden, vilket ger $u_1+u_2=2{,}4$ och $u_1^2+u_2^2=2{,}4^2$. | $u_1=0$ och $u_2=2{,}4$ m/s, eller $u_1=2{,}4$ m/s och $u_2=0$. | $u_1=0$ och $u_2=2{,}4$ m/s. I den andra lösningen har vagnarna inte krockat än.
+5.159 | 5,63 m/s. | 101 kJ före och 38,0 kJ efter. | Ungefär 63,3 kJ omvandlas, främst till inre energi när bilarna deformeras och till ljud.
+5.292 | 0,477 m/s åt vänster. | 0,457 m/s åt vänster. | I det andra fallet får ryggsäcken lägre fart mätt från marken, eftersom personen rör sig åt andra hållet.
+6.5 | Kork 24,0 %, tall 52,1 %, ek 75,2 % och is 91,9 %. | $\frac{V_{\text{ned}}}{V_{\text{tot}}}=\frac{\rho_{\text{föremål}}}{\rho_{\text{vatten}}}$. Bara densiteterna avgör andelen, inte formen.
+6.13 | I alla tre, eftersom klossen har lägst densitet. | 87,8 % i bensin och 4,78 % i kvicksilver. | Nej. Lyftkraften är lika stor som klossens tyngdkraft i båda fallen.
+6.18 | $N=mg-\rho_{\text{luft}}gV$. | 686,5 N, vilket är 0,125 % mindre än $mg$. | Minskningen är $\frac{\rho_{\text{luft}}V}{m}$, där $g$ har förkortats bort.
+6.37 | Lyftkraften är 0,17 N och volymen är 17 cm³. | Ungefär 14 400 kg/m³. | Nej. En massiv krona med den densiteten är inte av rent guld, men ett förseglat hålrum kan också ge för låg medeldensitet.
+6.39 | 297 kPa. | 2,04 liter. | Trycket minskar under uppstigningen, så luften i lungorna utvidgas och kan skada dem om den inte kan komma ut.
+6.43 | Etanol 15,5 kPa, olja 18,1 kPa, vatten 19,6 kPa och kvicksilver 267 kPa. | Tryckökningen är proportionell mot densiteten.
+6.49 | Den undanträngda luften har massan 670,8 kg, och ballongen kan bära 578 kg. | 21,76 kg för jämvikt. För att ballongen ska stiga måste mer än så kastas. | 22 kg.
+6.62 | Vattnet har högst densitet, eftersom en kortare vattenpelare ger lika stort tryck. | 822 kg/m³.
+6.79 | 0,0940 N. | Ella har fel. Sänket får också en lyftkraft, så linkraften är mindre än sänkets tyngdkraft. Massan är större än 9,58 g. | 10,5 g.
+6.80 | $x=\frac{1}{A}\left(\frac{m}{\rho}-V_0\right)$. | 7,13 cm. | Liam har glömt kroppens volym $V_0$. Nej, skalan blir inte jämnt graderad.
+6.81 | 0,998 kg/m³. | 0,292 kg. | Densiteten är proportionell mot $\frac{1}{T}$, och den ändras allt mindre när temperaturen redan är hög.
+6.90 | 250 000 kg. | Mer än 250 000 kg vatten måste tas in, så att tyngdkraften blir större än lyftkraften. | Gränsen blir 50 000 kg lägre, alltså 200 000 kg.
+6.103 | Flaskan trycks ihop och trycket i den ökar. | Flaskan återfår ungefär sin form när trycket utanför minskar. | Moa har fel. När volymen minskar ökar trycket i flaskan, så skillnaden blir mindre än 31 kPa.
+6.106 | 314 kPa. | Nej. Trycket beror på höjden till vattenytan, och den är densamma.
+6.108 | Trycket är lika stort på samma nivå, och därför måste $h_1=h_2$. | $h=\frac{V}{A_1+A_2}$. | Det är rätt att ytorna alltid står lika högt. Men höjden beror på kärlens areor när vattenvolymen är given.
+6.111 | Tyngdkraften nedåt och lyftkraften uppåt. De är lika stora. | Kraftresultanten är 0 och lyftkraften är 23,6 N. | 2,40 liter.
+6.116 | 0,451 m³. | 7,52 cm. | Båtens egen tyngdkraft balanseras redan före lastningen. Bara lastens tyngdkraft ger en ökning.
+6.120 | Nej. Smältvattnet får samma volym som isen trängde undan. | Nej, bubblans volym påverkar inte slutsatsen. | Vattennivån sjunker.
+6.127 | $\frac{p_2}{p_1}=\frac{1}{1-r}$. | $\frac{\rho_2}{\rho_1}=\frac{1}{1-r}$. | Både trycket och densiteten ökar med 33,3 %.
+6.128 | 2,16 cm³. | Lyftkraften ökar, eftersom bubblan utvidgas och tränger undan mer vatten. | Vattnets motstånd ökar med farten. Farten slutar öka när krafterna är i jämvikt.
+6.131 | Lyftkraften är 196 N och tyngdkraften är 5,89 N. | 317 m/s² uppåt. | Klossen måste också sätta vatten i rörelse och möter vattenmotstånd. Det saknas i modellen.
+6.135 | Tyngdkraften nedåt och lyftkraften uppåt. De är lika stora. | Lyftkraften har ökat. Handens kraft nedåt har tillkommit. | Resultanten är riktad uppåt, eftersom lyftkraften är större än tyngdkraften.
+6.137 | $m_{\text{last}}=(\rho_{\text{luft}}-\rho_{\text{gas}})V-m_{\text{h}}$. | $(\rho_{\text{luft}}-\rho_{\text{gas}})V>m_{\text{h}}$. | $m_{\text{last}}=(\rho_{\text{luft}}-\rho_{\text{gas}})V$.
+6.140 | 89,5 %. | Smältvattnet får samma volym som isberget trängde undan. | Isen på land tränger inte undan något havsvatten, så smältvattnet är ett tillskott till havet. | Att smältvattnet har samma densitet som havsvattnet. I verkligheten är smältvattnet sött och har lägre densitet.
+6.177 | 1 310 m³. | Nej. En verklig ballong skulle spricka långt innan den blev så stor.
+7.7 | Ungefär 21 kJ. | Ungefär 167 kJ. | 334 kJ/kg. | Energin går åt till att smälta isen, så temperaturen ändras inte.
+7.9 | 21 °C. | 3 °C. | Temperaturskillnaden mellan kaffet och rummet blir mindre, så mindre energi överförs per sekund.
+7.19 | 78,9 °C. | När mjölken hälls i direkt. Då blir temperaturskillnaden mot rummet mindre och drycken förlorar mindre energi. | Till exempel att man kan bortse från avdunstning och från koppen.
+7.27 | Energin beror också på massan och ämnet, inte bara på temperaturen. | En stor tank med ljummet vatten kan avge mer energi än en kopp hett vatten. | Temperaturen beskriver hur varmt föremålet är. Den avgivna energin beror också på massan, ämnet och temperaturändringen.
+7.32 | 334 kJ. | 8 350 s, alltså ungefär 2,3 timmar. | Frysningen avger energi som håller knopparna nära 0 °C. Skyddet upphör när allt vatten har frusit.
+7.35 | Järn.
+7.47 | 83,6 kJ. | Saltet tar upp ungefär 2,4 gånger så mycket energi. | Saltet lagrar mycket energi vid nästan konstant temperatur, men bara om temperaturen når smältpunkten.
+7.50 | 683 kJ. | 7 590 s, alltså ungefär 2,1 timmar. | Temperaturen är konstant medan vattnet fryser. Tiden kan avvika eftersom effekten varierar och även kärlet och luften kyls.
+7.53 | 26,3 kJ. | 252 kJ. | Ångan avger ungefär 9,6 gånger så mycket energi. Modellen säger inget om hur snabbt huden tar upp den.
+7.63 | 83,6 %. | Vattnet blir varmare, så mer värme går till rummet. | Nej. Verkningsgraden sjunker från ungefär 91 % till 77 % under försöket. | Mät hur snabbt vattnet svalnar när värmaren är avstängd.
+7.118 | $m_{i,\max}=\frac{m_vc_vT_v}{c_i|T_i|+L_f}$. | 0,177 kg. | Med lite mer is blir is kvar vid 0 °C. Med mycket mer is fryser vattnet, och temperaturen kan bli lägre än 0 °C. | Gränsmassan är proportionell mot vattnets starttemperatur i °C.
+7.120 | 2,50 kJ/(kg·K). | 350 kJ/kg. | Båda värdena är för höga, ungefär 19 % och 4,8 %. All energi når alltså inte provet. | Isolera kärlet bättre, räkna med energin till kärlet och upprepa försöket.
+8.56 | Protoner med positiv laddning, elektroner med negativ laddning och neutroner utan laddning. | Protonernas och elektronernas laddningar är lika stora men har motsatta tecken, så summan blir noll.
+8.58 | $F=k\frac{q^2}{r^2}$. | $q^2=\frac{Fr^2}{k}\approx2{,}0\cdot10^{-16}\,\mathrm{C^2}$. | 14 nC. | Ungefär 8,8·10^10 elementarladdningar.
+8.81 | Rita spänningen mot strömmen. Linjens lutning är resistansen. | Ungefär 250 Ω.
+8.108 | Punkterna ligger på en rät linje genom origo. | Resistansen. | 68 Ω.
+8.169 | $E=k\frac{|Q|}{r^2}$.
+8.593 | $U_1\approx14{,}7$ V och $U_2\approx11{,}5$ V.
+8.617 | 20 mA när S är öppen och 60 mA när S är stängd.
+# Facit där bara några delar hade svar. = betyder att delens gamla svar står kvar.
+4.25 | = | = | Astronauten och verktyget ger varandra lika stora, motriktade impulser. Inget fast stöd behövs.
+5.41 | = | Satelliten ger gasen en impuls bakåt och får själv en lika stor impuls framåt. | Fördubbla gasens massa till 8,0 kg eller gasens fart till 5 000 m/s.
+5.89 | $2{,}0\cdot4{,}0+3{,}0\cdot(-1{,}0)=2{,}0v_A+3{,}0v_B$. | = | Rörelseenergin är 17,5 J både före och efter stöten, så den bevaras.
+5.163 | = | = | Krafterna är lika stora och motriktade. Personbilen har mindre massa och får därför större hastighetsändring.
+5.164 | = | = | Medelkraften halveras, eftersom impulsen är densamma.
+5.293 | $v_1=\frac{m_1-m_2}{m_1+m_2}u$. | Vagnen fortsätter framåt om $m_1\gt m_2$, stannar om $m_1=m_2$ och studsar tillbaka om $m_1\lt m_2$. | =
+6.7 | = | = | Nej. Beräkningen säger inte hur stort tryck huden klarar eller hur kraften fördelas mellan spetsarna.
+6.10 | = | = | Den stora kolven har större area. Samma tryckökning ger därför större kraft.
+6.14 | 3,53 kN. | = | 35,0 cm. Isen måste vara tjockare än så för att ovansidan ska ligga ovanför vattnet.
+6.25 | = | = | Nej, det beror på lyftkraften. Vattnet måste bära minst 263 N för att trycket ska bli högst 10 kPa.
+6.28 | = | Till exempel kan luft läcka in, eller så sluter sugarna inte tätt över hela ytan.
+6.29 | = | Nej. Sängen ger lägst tryck men störst kraft, 3 930 N jämfört med personens 687 N.
+6.30 | = | Trycket vid marken kommer från hela luftpelarens tyngd. Luftens densitet på olika höjder är alltså redan medräknad.
+6.31 | = | Pumpen kan inte sänka trycket under noll. Tryckskillnaden kan därför inte bli större än lufttrycket.
+6.33 | = | = | Nej, det beror på lockets material och hur det sitter fast. Kraften är stor eftersom trycket beror på vattenhöjden och verkar på hela locket.
+6.35 | = | = | $m_s=\frac{\rho_vV_f-m_f-m_b(1-\rho_v/\rho_b)}{1-\rho_v/\rho_s}$. Villkoret är $\rho_vV_f\gt m_f+m_b(1-\rho_v/\rho_b)$.
+6.44 | = | = | $F=\rho ghbH$.
+6.47 | = | Skidorna fördelar samma kraft över en större yta, så trycket mot snön blir lägre. | Nej. Man måste också veta vilket tryck snön klarar.
+6.48 | = | Lufttrycket verkar även utanför däcket, så tryckskillnaden ska användas. Theos area blir för liten, ungefär 107 cm². | =
+6.60 | = | Sidan 30 cm × 50 cm, eftersom den har störst kontaktyta.
+6.64 | = | Oljan har lägre densitet än vattnet. Därför behövs en högre oljepelare för att ge samma tryck.
+6.66 | = | = | Nej. Man måste också känna till motståndet i rören och i duschmunstycket.
+6.68 | = | = | Kraften blir 4 gånger så stor och momentet 8 gånger så stort.
+6.91 | = | = | Den största möjliga lyftkraften minskar, eftersom tryckskillnaden blir mindre.
+6.100 | = | = | = | Luft kan tryckas ihop. En del av pedalens rörelse går då åt till att trycka ihop luften.
+6.110 | = | = | Beräkningen gäller stillastående blod. Den tar inte med hjärtats pumpning eller motståndet när blodet strömmar.
+6.123 | Luft kan lämna lådan, så gasmängden är inte konstant. | $\rho=\frac{pM}{RT}$. Densiteten är proportionell mot trycket. | =
+6.134 | = | Kraften minskar, eftersom tryckskillnaden blir mindre.
+6.153 | = | Gasen har undertryck. Det totala trycket kan inte vara negativt.
+6.157 | Gas A har högst tryck. Den pressar ned vattenytan på sin sida. | =
+6.190 | $5=\left(\frac{288-0{,}0065h}{288}\right)^{-4{,}26}$. | = | Till exempel kan ballongens material göra att trycket i ballongen är högre än utanför.
+6.197 | 0,0251 mol. | 251 kPa. | =
+6.200 | 7,24 liter. | = | Till exempel att ingen luft läcker ut och att temperaturen är konstant.
+7.1 | = | = | Från omgivningen. Huset får både den värmen och elenergin.
+7.2 | Ungefär 428 W genom väggarna och 389 W genom fönstren. | = | Ungefär 47,6 %. | =
+7.3 | = | Ungefär 23,5 °C. | Kärlet och värmaren tar upp en del av energin, och värme går också till rummet.
+7.8 | = | Vattnet kan avge över 4 000 gånger så mycket energi per liter, och det överför energin snabbare till huden.
+7.10 | = | Havet kan ta upp och avge mycket energi utan att temperaturen ändras så mycket. Det jämnar ut temperaturen vid kusten. | Till exempel att vindar och havsströmmar flyttar energi, och att avdunstning och kondensation tar upp och avger energi.
+7.12 | = | = | Till exempel kan moln minska solljuset, eller så går värme ut från tanken och rören.
+7.17 | Ungefär 340 W/m². | = | Jorden absorberar mindre energi och blir kallare. Till exempel ger mer snö och is ett högre albedo, vilket förstärker avkylningen.
+7.29 | 6,72 kJ. | Nej. Det krävs ungefär 140 kJ, men vattnet kan bara avge 104,5 kJ. | =
+7.38 | = | Energin går till termosen och omgivningen. Isolerade väggar, reflekterande ytor och ett tätt lock bromsar värmeöverföringen.
+7.39 | = | Ungefär 388 J/(kg·K). | Koppar. | För lågt.
+7.44 | = | 20 personer. | Människor avger koldioxid och vattenånga, så luften måste bytas ut.
+8.8 | = | = | = | En hoprullad kabel avger värmen sämre, eftersom värmen stannar kvar mellan varven.
+8.12 | = | Ungefär 556 kWh. Det räcker till exempel för att driva en apparat på 1 kW i 556 timmar. | Ungefär 33 m, vilket är mycket mindre än 1 000 m. Blixten växer fram steg för steg i kanaler, så fältet är ojämnt.
+8.17 | 60 mA. | 120 Ω. | 100 mA. | 60 mA, eftersom spänningen över resistorn fortfarande är 12 V.
+8.20 | = | = | 250 Ω.
+8.21 | De stöter bort varandra. | = | 0,060 mN. | Kraften minskar när avståndet ökar. Dubbelt avstånd ger en fjärdedel så stor kraft.
+8.23 | De dras mot varandra. | = | 1,4·10^-4 N. Krafterna är lika stora och motriktade enligt Newtons tredje lag. | Kraften blir fyra gånger så stor.
+8.24 | De stöter bort varandra. | =
+8.25 | = | Från håret.
+8.31 | $I_1=40$ mA, $I_2=20$ mA och $I_3=60$ mA. | = | =
+8.33 | = | 1,50·10^-4 N. | Ungefär 172 µN, 61° över riktningen åt höger.
+8.42 | = | Ungefär 0,107 W.
+8.47 | 5 000 V/m. | = | = | Den elektriska kraften är ungefär 9·10^13 gånger så stor som tyngdkraften.
+8.50 | $I_1+I_2=I_3$, $12-100I_1-200I_3=0$ och $6{,}0-100I_2-200I_3=0$. | = | Strömmen i den högra grenen går nedåt, alltså mot den ritade pilen. Det svagare batteriet laddas.
+8.55 | = | = | 4,2 V över resistorn på 280 Ω och 1,8 V över resistorn på 120 Ω.
+8.57 | De stöter bort varandra. | =
+8.59 | 3,5·10^4 N/C. | 8,8·10^3 N/C. | Den blir en fjärdedel så stor.
+8.64 | I serie, så att samma ström går genom mätaren. | 300 Ω. | 0,48 W.
+8.68 | Åt höger. | =
+8.69 | 9,6·10^-11 N. | 9,8·10^-12 kg. | Droppen börjar falla.
+8.73 | = | Negativ laddning. | =
+8.74 | De stöter bort varandra. | =
+8.76 | 2,3 mA med torr hud och 230 mA med våt hud. | Fallet med våt hud. | Våt hud har lägre resistans. Då blir strömmen större vid samma spänning.
+8.79 | Ungefär 1,47 h, alltså 1 timme och 28 minuter. | 7,92 kC (7 920 C).
+8.82 | = | Dubbelt så stor längd fördubblar resistansen, och hälften så stor area fördubblar den också. | Halvera längden eller fördubbla arean. Allt annat måste vara oförändrat.
+8.84 | = | = | Ungefär 0,95 V över kabeln och 11,05 V över lampan.
+8.85 | = | = | 2,0 V över $R_1$ och 4,0 V över $R_2$. | $R_2$, eftersom strömmen är densamma och $R_2$ har störst resistans.
+8.86 | I serie med resistorn. | Parallellt med resistorn. | Då påverkar den strömmen så lite som möjligt.
+8.101 | = | = | Den elektriska kraften är störst, ungefär 20 gånger så stor som tyngdkraften.
+8.105 | 0,015 m. | 2,0·10^4 V/m. | = | Mot minusplattan.
+8.106 | 1,4·10^5 N/C. | 3,5·10^4 N/C. | Den blir en fjärdedel så stor.
+8.115 | De visar kraftens riktning på en positiv laddning, och den stöts bort från kulan. | Närmast kulan, där linjerna ligger tätast. | = | 2,25·10^5 V/m.
+8.116 | = | 10,5 V.
+8.119 | +2,0 nC. | =
+8.121 | Båda krafterna verkar åt höger. | 99,9 µN från vänsterkulan och 28,8 µN från högerkulan. | =
+8.125 | 115 Ω. | 0,052 A (52 mA). | Nej, strömmen är lika stor genom båda.
+8.131 | = | = | 2,0 V över $R_1$, 3,0 V över $R_2$ och 5,0 V över $R_3$. | 50 %.
+8.132 | = | = | 4,5 V över $R_1$ och 7,5 V över $R_2$. | Ja, 4,5 V + 7,5 V = 12 V.
+8.135 | = | 90 Ω. | 0,375 W i resistorn på 150 Ω och 0,225 W i resistorn på 90 Ω.
+8.136 | = | 2,0 A och 1,0 A. | 3,0 A. | 6,0 Ω och 12 Ω.
+8.137 | = | 15 mA. | 800 Ω. | Ungefär 267 Ω. Det är mindre än både 400 Ω och 800 Ω.
+8.138 | = | 0,0164 A (16,4 mA). | 3,6 V över resistorn på 220 Ω och 5,4 V över resistorn på 330 Ω.
+8.139 | = | = | Strömmen får fler vägar och blir större vid samma spänning. Det betyder att resistansen är lägre.
+8.140 | = | = | Parallellt med $R_1$.
+8.141 | = | = | 80 Ω.
+8.145 | $I_1=60$ mA, $I_2=20$ mA och $I_3=80$ mA. | =
+8.150 | 5,0 V. | 7,0 V. | 20 mA, från A till B. | =
+8.152 | = | = | Nej. Arbetet beror bara på potentialskillnaden mellan start och mål.
+8.157 | = | 29,5. | =
+8.159 | = | De stöter bort varandra. | 1,05·10^-5 N.
+8.160 | 2,00·10^-4 N. | 1,69·10^-4 N. | Ungefär 261 µN, 40° över riktningen åt höger.
+8.161 | 57,5 N. | +5,0 µC. | 89,9 N. Kraften ökar eftersom produkten av laddningarna blir större.
+8.165 | = | 3,0 V.
+8.166 | = | 4,0 V och 8,0 V. | Potentialen gäller i en punkt och beror på var nollnivån ligger. Spänningen är skillnaden i potential mellan två punkter.
+8.167 | $I_1=20$ mA, $I_2=40$ mA och $I_3=60$ mA. | = | Resistansen i dess gren är mycket mindre.
+8.170 | 1,2·10^-5 N. | 1,22 mg. | Den visar vilken massa som ger lika stor tyngdkraft. Det är inte kulans egen massa.
+8.482 | Ungefär 0,115 N. | =
+8.485 | 0,0090 N. | 0,0090 m/s².
+8.486 | 0,056 N. | Ungefär 2,9 gånger.
+8.493 | = | Ungefär 1,0 µC.
