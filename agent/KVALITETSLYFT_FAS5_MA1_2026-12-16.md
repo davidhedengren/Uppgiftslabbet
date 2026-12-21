@@ -2498,3 +2498,35 @@ Kontroller:
 - Testerna som läser Ma1-banken ger samma resultat som före ändringen.
 
 Nästa: `definitionsmangd_vardemangd`.
+
+## `definitionsmangd_vardemangd` (45 uppgifter, 2026-12-21)
+
+Skript: `tools/bygg-fas5-ma1-definitionsmangd-2026-12-21.py`. 44 av 45 uppgifter ändrade. Alla uppgifter i området
+är Ma1b/Ma1c.
+
+- De flesta facit var löpande text utan rubriker. Några hade ”Steg 1:”, och i 2.80 låg svarsraderna mitt i listan. Nu
+  har alla en steglista med rubriker för just uppgiften, till exempel ”\(2x+1\) växer när \(x\) växer, så
+  ändpunkterna ger gränserna”, ”Värdet 10 finns två gånger men räknas en gång” och ”Lutningen 4 är positiv, så högra
+  ändpunkten \(x=1\) ger det största värdet”.
+- Mallrubriken ”Definitionsmängd: de x-värden som får användas. Värdemängd: de y-värden som funktionen ger” (7
+  uppgifter) är borta.
+- Fel: 2.81 hade råa `<` och `>` i facit, så att svaret visades som ”0”. Nu står \(0\lt x\lt10\).
+- Delade ledtrådar är ersatta med egna: 2.504–2.507, 2.508–2.509, 2.510–2.513 och delkorten i 2.54, 2.82 och 2.85.
+- 2.54 b hade en annan inledning än a. Nu har båda samma inledning, och b har raden ”Du kan använda att
+  \(b(h)=\frac{60}{h}\)”.
+- 2.85 b frågar nu ”Hur många vuxna måste det minst vara för att intäkten ska bli 45 000 kr?”.
+- 2.508, 2.510, 2.512 och 2.513 hade formler skrivna som vanlig text (”f(x) = x²”, ”K(x)”). De är nu satta som
+  matematik.
+- Pronomen är utbytta mot namn: 2.77 (Ida), 2.80 (Ebba) och 2.313 (Elias, i facit).
+- 2.548 har fått en värdetabell i facit.
+- 2.656–2.659 har fått rubriker som säger vad som prövas, och ”Svar:” med kolon.
+- Orörd: 2.22, som redan hade egna rubriker. Svaren är oförändrade.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel på de 44 ändrade uppgifterna (51 kort).
+- Lösningarna visades på mobil och dator. En rad i 2.80 var för bred och är delad; inga rader är nu för breda.
+  2.54 b, 2.80 och 2.548 är granskade i mobilbild.
+- Validatorn gav inga nya fynd (51 och 139).
+- Testerna som läser Ma1-banken ger samma resultat som före ändringen.
+
+Nästa: `grafisk_ekvationslosning`.

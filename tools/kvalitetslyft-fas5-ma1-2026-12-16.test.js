@@ -1707,3 +1707,21 @@ test('representationer (2.765–2.822): egna rubriker i ritningsuppgifterna och 
   }
   for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
 });
+
+test('definitionsmangd_vardemangd: steglistor med rubriker, egna ledtrådar och inga råa olikhetstecken', () => {
+  const omr = bank.filter(q => q.omr === 'definitionsmangd_vardemangd');
+  assert.equal(omr.length, 45);
+  assert.ok(omr.filter(q => q.ändrad === 'kvalitetslyft fas 5 2026-12-16').length >= 44);
+  const lt = new Map();
+  for (const q of omr) {
+    assert.doesNotMatch(JSON.stringify(q), /\b(han|hon|Han|Hon|hans|hennes|[Ee]leven|[Ee]levens|[Ee]n elev)\b/, q.id);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.doesNotMatch(s, /Steg 1:|<strong>Svar<\/strong>|Definitionsmängd: de x-värden som får användas/, q.id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/<li><p class="facit-rubrik">/g) || []).length, q.id);
+      for (const m of s.matchAll(/\\\((.*?)\\\)|\\\[(.*?)\\\]/g)) assert.doesNotMatch((m[1] || m[2]).replace(/<[^>]*>/g, ''), /[<>]/, q.id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(q.id + (d.etikett || ''))); }
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+});
