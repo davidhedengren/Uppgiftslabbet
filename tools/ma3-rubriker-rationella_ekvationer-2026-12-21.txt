@@ -1,0 +1,192 @@
+## 1.58
+? Vilka \(x\)-värden gör en nämnare noll? Multiplicera sedan varje term med \((x+1)(x-1)\).
+# Nämnarna får inte vara noll
+\(x\ne-1\) och \(x\ne1\).
+# Multiplicera med den gemensamma nämnaren \((x+1)(x-1)\)
+$ (x-1)+(x+1)=(x+1)(x-1)
+$ 2x=x^2-1\quad\Leftrightarrow\quad x^2-2x-1=0
+# Lös med pq-formeln
+$ x=1\pm\sqrt{1+1}=1\pm\sqrt2
+Båda värdena är tillåtna.
+= \(x=1-\sqrt2\) och \(x=1+\sqrt2\).
+## 1.88
+? Vad är den gemensamma nämnaren till \(x-1\) och \(x+1\)? Skriv om vänsterledet.
+# Gemensam nämnare: \((x-1)(x+1)=x^2-1\)
+$ \text{VL}=\frac{x}{x-1}-\frac{1}{x+1}=\frac{x(x+1)}{x^2-1}-\frac{x-1}{x^2-1}
+# Förenkla täljaren
+$ \frac{x^2+x-(x-1)}{x^2-1}=\frac{x^2+1}{x^2-1}=\text{HL}
+Likheten gäller för alla \(x\) utom \(x=1\) och \(x=-1\), där nämnarna är noll.
+## 1.132
+? Vilka \(x\)-värden gör en nämnare noll? Multiplicera sedan varje term med båda nämnarna.
+# Nämnarna får inte vara noll
+\(x\ne2\) och \(x\ne-1\).
+# Multiplicera med den gemensamma nämnaren \((x-2)(x+1)\)
+$ (x+1)+2(x-2)=(x-2)(x+1)
+$ 3x-3=x^2-x-2\quad\Leftrightarrow\quad x^2-4x+1=0
+# Lös med pq-formeln
+$ x=2\pm\sqrt{4-1}=2\pm\sqrt3
+Båda värdena är tillåtna.
+## 1.147
+# Förkorta med konjugatregeln
+$ \frac{x^2-1}{x-1}=\frac{(x-1)(x+1)}{x-1}=x+1,\quad x\ne1
+Uttrycken är lika för alla \(x\) utom \(x=1\).
+# Jämför definitionsmängderna
+För \(x=1\) är nämnaren \(x-1\) noll, så bråket är inte definierat. Men \(x+1\) har värdet 2. Två funktioner är samma funktion bara om de också har samma definitionsmängd.
+## 1.153
+? Skriv om till en andragradsekvation. När har den exakt en lösning, och är den lösningen tillåten?
+# Nämnaren får inte vara noll
+\(x\ne1\).
+# Multiplicera med \(x-1\)
+$ x+a=x(x-1)\quad\Leftrightarrow\quad x^2-2x-a=0
+# Lös med pq-formeln
+$ x=1\pm\sqrt{1+a}
+# Fall 1: \(a=-1\)
+Då är \(x=1\) den enda lösningen till andragradsekvationen. Men \(x=1\) är inte tillåtet, så ekvationen saknar lösning.
+# Fall 2: \(a\gt-1\)
+Då finns två olika lösningar. Rotuttrycket är inte noll, så ingen av dem är \(x=1\). Båda är tillåtna.
+# Fall 3: \(a\lt-1\)
+Då är rotuttrycket negativt och det finns ingen reell lösning.
+= Det finns inget sådant värde på \(a\). Ekvationen har två lösningar om \(a\gt-1\) och annars ingen.
+## 1.159
+# Lös ut \(y\) ur \(xy=36\)
+$ y=\frac{36}{x}
+# Sätt in i formeln för \(H\)
+$ H(x)=\frac{2\cdot36}{x+\frac{36}{x}}=\frac{72}{x+\frac{36}{x}}
+# Förläng med \(x\)
+$ H(x)=\frac{72x}{x^2+36}
+# Möjliga värden på \(x\)
+Båda talen är positiva. När \(x\gt0\) är också \(y=\frac{36}{x}\) positivt. Alla positiva \(x\) är alltså möjliga.
+## 1.202
+# Nämnaren är noll för \(x=0\), \(x=2\) och \(x=5\)
+Faktorerna \(x\), \(x-2\) och \(x-5\) ger de tre värdena som inte är tillåtna.
+# Täljaren är noll för \(x=4\)
+Faktorn \(x-4\) ger värdet 0. För \(x=4\) är nämnaren \(4\cdot2\cdot(-1)=-8\), alltså inte noll.
+$ \frac{x-4}{x(x-2)(x-5)}
+= Till exempel \(\frac{x-4}{x(x-2)(x-5)}\).
+## 1.206
+? Vilka \(x\)-värden gör en nämnare noll? Vad ska du multiplicera med för att få bort alla tre nämnarna?
+# Nämnarna får inte vara noll
+\(x\ne2\) och \(x\ne-1\).
+# Multiplicera med den gemensamma nämnaren \(3(x-2)(x+1)\)
+$ 3(x+1)-6(x-2)=(x-2)(x+1)
+$ -3x+15=x^2-x-2\quad\Leftrightarrow\quad x^2+2x-17=0
+# Lös med pq-formeln
+$ x=-1\pm\sqrt{1+17}=-1\pm\sqrt{18}=-1\pm3\sqrt2
+Båda värdena är tillåtna.
+= \(x=-1-3\sqrt2\) och \(x=-1+3\sqrt2\).
+## 1.207
+? Skriv om till en andragradsekvation. Exakt en lösning kan uppstå på två sätt. Kom ihåg att \(x=2\) inte är tillåtet.
+# Nämnaren får inte vara noll
+\(x\ne2\).
+# Multiplicera med \(x-2\)
+$ x+a=x(x-2)\quad\Leftrightarrow\quad x^2-3x-a=0
+# Lös med pq-formeln
+$ x=\frac32\pm\sqrt{\frac94+a}
+# Fall 1: rotuttrycket är noll
+$ \frac94+a=0\quad\Leftrightarrow\quad a=-\frac94
+Då är \(x=\frac32\), som är tillåtet.
+# Fall 2: den ena lösningen är \(x=2\)
+$ 2^2-3\cdot2-a=0\quad\Leftrightarrow\quad a=-2
+Då har andragradsekvationen lösningarna \(x=1\) och \(x=2\). Bara \(x=1\) är tillåtet.
+= \(a=-2\) och \(a=-\frac94\).
+## 1.212
+? Skriv vänsterledet med gemensam nämnare. Var noga med minustecknet framför det andra bråket.
+# Gemensam nämnare: \((x-1)(x+1)=x^2-1\)
+$ \text{VL}=\frac{x+1}{x^2-1}-\frac{x-1}{x^2-1}
+# Förenkla täljaren
+$ \frac{x+1-(x-1)}{x^2-1}=\frac{2}{x^2-1}=\text{HL}
+# Nämnarna får inte vara noll
+$ x^2-1=0\quad\Leftrightarrow\quad x=\pm1
+= \(\frac{1}{x-1}-\frac{1}{x+1}=\frac{x+1-(x-1)}{x^2-1}=\frac{2}{x^2-1}\) för alla \(x\) utom \(x=-1\) och \(x=1\).
+## 1.213
+? Skriv \(y\) med hjälp av \(x\) och summan 18. Vad blir nämnaren \(x+y\)?
+a)
+# Lös ut \(y\) ur \(x+y=18\)
+$ y=18-x
+# Sätt in i formeln för \(H\)
+$ H(x)=\frac{2x(18-x)}{18}=\frac{x(18-x)}{9}
+= \(H(x)=\frac{x(18-x)}{9}\).
+b)
+# Båda talen är positiva
+$ x\gt0
+$ 18-x\gt0\quad\Leftrightarrow\quad x\lt18
+= \(0\lt x\lt18\).
+## 1.214
+a)
+# Sätt in punkterna i \(f(x)=c+\frac{k}{x-2}\)
+$ f(3)=5:\quad c+k=5
+$ f(4)=4:\quad c+\frac{k}{2}=4
+# Subtrahera den andra ekvationen från den första
+$ \frac{k}{2}=1\quad\Leftrightarrow\quad k=2
+$ c=5-2=3
+b)
+# Nämnaren får inte vara noll
+$ x-2=0\quad\Leftrightarrow\quad x=2
+= Funktionen är inte definierad för \(x=2\).
+c)
+# \(\frac{2}{x-2}\) går mot 0 när \(|x|\) blir stort
+Funktionen är \(f(x)=3+\frac{2}{x-2}\). När nämnaren blir mycket stor närmar sig bråket 0. Kvar är konstanten 3.
+= \(f(x)\) närmar sig 3.
+## 1.256
+# Förkorta med konjugatregeln
+$ f(x)=\frac{(x-2)(x+2)}{x-2}=x+2,\quad x\ne2
+Därför sammanfaller graferna för alla \(x\) utom \(x=2\).
+# Undersök \(x=2\)
+\(f(2)\) finns inte, eftersom nämnaren är noll. Grafen till \(f\) har ett hål i punkten \((2, 4)\). Men \(g(2)=4\). Hålet syns oftast inte i ett digitalt verktyg.
+## 1.258
+# Skärningspunkter: \(f(x)=g(x)\)
+$ \frac4x=x-1
+# Multiplicera med \(x\)
+$ 4=x^2-x\quad\Leftrightarrow\quad x^2-x-4=0
+# Lös med pq-formeln
+$ x=0,5\pm\sqrt{0,25+4}
+Det ger \(x\approx-1,56\) och \(x\approx2,56\).
+# Beräkna \(y\)-koordinaterna med \(g(x)=x-1\)
+$ g(-1,56)=-1,56-1=-2,56
+$ g(2,56)=2,56-1=1,56
+= \((-1,56;\ -2,56)\) och \((2,56;\ 1,56)\).
+## 1.423
+? Skriv om till en andragradsekvation. Exakt en lösning kan uppstå på två sätt. Kom ihåg att \(x=1\) inte är tillåtet.
+# Nämnaren får inte vara noll
+\(x\ne1\).
+# Multiplicera med \(x-1\)
+$ x+a=2x(x-1)\quad\Leftrightarrow\quad 2x^2-3x-a=0
+# Dela med 2 och lös med pq-formeln
+$ x=\frac34\pm\sqrt{\frac{9}{16}+\frac{a}{2}}
+# Fall 1: rotuttrycket är noll
+$ \frac{9}{16}+\frac{a}{2}=0\quad\Leftrightarrow\quad a=-\frac98
+Då är \(x=\frac34\), som är tillåtet.
+# Fall 2: den ena lösningen är \(x=1\)
+$ 2\cdot1^2-3\cdot1-a=0\quad\Leftrightarrow\quad a=-1
+Då har andragradsekvationen lösningarna \(x=1\) och \(x=\frac12\). Bara \(x=\frac12\) är tillåtet.
+= \(a=-1\) och \(a=-\frac98\).
+## 1.429
+# Täljaren är noll för \(x=-1\)
+Faktorn \(x+1\) i täljaren ger värdet 0.
+# Nämnaren är noll för \(x=3\) och \(x=-4\)
+Faktorerna \(x-3\) och \(x+4\) i nämnaren ger de värden som inte är tillåtna.
+$ \frac{x+1}{(x-3)(x+4)}
+För \(x=-1\) är nämnaren \(-4\cdot3=-12\), alltså inte noll.
+## 1.450
+# Nämnarna får inte vara noll
+\(x\ne0\) och \(x\ne1\).
+# Multiplicera med den gemensamma nämnaren \(x(1-x)\)
+$ 1=x(1-x)+x
+$ x^2-2x+1=0
+# Lös med pq-formeln
+$ x=1\pm\sqrt{1-1}=1
+# Kontrollera mot villkoret för nämnarna
+\(x=1\) är inte tillåtet, eftersom nämnaren \(1-x\) då är noll.
+= Ekvationen saknar lösning.
+## 1.452
+? Vilka \(x\)-värden gör en nämnare noll? Jämför dem med den lösning du får.
+# Nämnarna får inte vara noll
+\(x\ne0\) och \(x\ne3\).
+# Multiplicera med den gemensamma nämnaren \(x(x-3)\)
+$ 6x-18=2x(x-3)
+$ x^2-6x+9=0
+# Lös med pq-formeln
+$ x=3\pm\sqrt{9-9}=3
+# Kontrollera mot villkoret för nämnarna
+\(x=3\) är inte tillåtet, eftersom nämnaren \(x-3\) då är noll.
+= Ekvationen saknar lösning.

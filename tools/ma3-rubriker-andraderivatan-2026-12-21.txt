@@ -1,0 +1,142 @@
+## 2.160
+# Möjliga extrempunkter: \(f'(x)=0\)
+$ 3x^2-12x+9=0\quad\Leftrightarrow\quad x^2-4x+3=0
+$ x=2\pm\sqrt{4-3}=2\pm1
+# Derivera en gång till
+$ f''(x)=6x-12
+# Max om \(f''(x)\lt0\), min om \(f''(x)\gt0\)
+$ f''(1)=6-12=-6\lt0
+$ f''(3)=18-12=6\gt0
+## 2.175
+? Var har grafen horisontell tangent? Var slutar lutningen att öka och börjar minska, eller tvärtom?
+# \(f'(x)=0\) där tangenten är horisontell
+Grafen har två maximipunkter och en minimipunkt mellan dem. Derivatan har alltså tre nollställen.
+# \(f''(x)=0\) där lutningen byter mellan att öka och minska
+Kring maximipunkterna böjer grafen nedåt, så \(f''(x)\lt0\). Kring minimipunkten böjer den uppåt, så \(f''(x)\gt0\). Mellan varje maximipunkt och minimipunkten måste andraderivatan byta tecken. Det sker två gånger.
+= \(f'\) har tre nollställen och \(f''\) har två.
+## 2.180
+? Vilket tecken har derivatan strax före och strax efter \(x=0\)?
+# Derivera
+$ f'(x)=3x^2
+# Undersök tecknet på båda sidor om \(x=0\)
+$ f'(-1)=3\gt0
+$ f'(1)=3\gt0
+% + 0 +
+Derivatan byter inte tecken. Funktionen är växande både före och efter punkten.
+## 2.226
+? Hur ändras \(f'\) när andraderivatan är noll för alla \(x\)? Vilken sorts graf har \(f\) då?
+# \(f''(x)=0\) för alla \(x\): derivatan är konstant
+$ f'(x)=f'(0)=4
+Grafen till \(f\) är alltså en rät linje med lutningen 4.
+# Använd \(f(6)=11\) i \(f(x)=4x+m\)
+$ 4\cdot6+m=11\quad\Leftrightarrow\quad m=-13
+$ f(0)=m=-13
+= \(f(0)=-13\). Derivatan är konstant 4, så \(f(x)=4x-13\).
+## 2.268
+? Räkna punkterna med horisontell tangent. Hur böjer grafen kring maximipunkten och kring minimipunkten?
+a)
+# \(g'(x)=0\) där tangenten är horisontell
+Grafen har en maximipunkt och en minimipunkt.
+= \(g'\) har två nollställen.
+b)
+# \(g''(x)\) byter tecken mellan max och min
+Kring maximipunkten böjer grafen nedåt, så \(g''(x)\lt0\). Kring minimipunkten böjer den uppåt, så \(g''(x)\gt0\). Någonstans däremellan är andraderivatan noll.
+= \(g''\) har minst ett nollställe.
+c)
+# Derivatan har graden 1 lägre än funktionen
+Derivatan har två nollställen, så den har minst grad 2. Då har \(g\) minst grad 3.
+= Det lägsta möjliga gradtalet är 3.
+## 2.270
+? Är \(f'\) växande eller avtagande för \(x\gt0\)? Hur många gånger kan \(f'\) då vara noll?
+# \(f''(x)\lt0\): derivatan är avtagande
+För \(x\gt0\) minskar \(f'(x)\) hela tiden. Därför kan den vara noll högst en gång.
+# Derivatan byter tecken mellan 0 och 4
+\(f'(0)=2\) är positivt och \(f'(4)=-1\) är negativt. Derivatan av ett polynom är kontinuerlig, så den måste vara noll någonstans mellan 0 och 4.
+# Tecknet går från + till −
+Där har \(f\) en maximipunkt.
+= Exakt en extrempunkt för \(x\gt0\). Den är en maximipunkt och ligger mellan \(x=0\) och \(x=4\).
+## 3.19
+? Där grafen stiger är derivatan positiv. Åt vilket håll böjer grafen när andraderivatan är positiv?
+a)
+# \(f'(x)=0\) där tangenten är horisontell
+Grafen har en maximipunkt vid \(x\approx-1\) och en minimipunkt vid \(x\approx1\).
+= Vid \(x\approx-1\) och \(x\approx1\).
+b)
+# \(f'(x)\lt0\) där grafen sjunker
+Grafen sjunker mellan maximipunkten och minimipunkten.
+= Ungefär för \(-1\lt x\lt1\).
+c)
+# \(f''(x)\gt0\) där lutningen ökar
+Till höger om \(y\)-axeln böjer grafen uppåt. Där ökar lutningen hela tiden.
+= För \(x\gt0\).
+## 3.43
+? Lös \(f'(x)=0\). Sätt sedan in varje lösning i andraderivatan.
+# Möjliga extrempunkter: \(f'(x)=0\)
+$ f'(x)=3x^2-12x+9
+$ x^2-4x+3=0\quad\Rightarrow\quad x=2\pm\sqrt{4-3}=2\pm1
+# Max om \(f''(x)\lt0\), min om \(f''(x)\gt0\)
+$ f''(x)=6x-12
+$ f''(1)=6-12=-6\lt0
+$ f''(3)=18-12=6\gt0
+# Beräkna \(y\)-koordinaterna med \(f(x)\)
+$ f(1)=1-6+9=4
+$ f(3)=27-54+27=0
+## 3.49
+? Bryt ut \(4x\) ur derivatan. Sätt sedan in varje nollställe i andraderivatan.
+# Möjliga extrempunkter: \(f'(x)=0\)
+$ f'(x)=4x^3-16x=4x(x^2-4)
+Derivatan är noll för \(x=0\) och \(x=\pm2\).
+# Max om \(f''(x)\lt0\), min om \(f''(x)\gt0\)
+$ f''(x)=12x^2-16
+$ f''(0)=-16\lt0
+$ f''(\pm2)=48-16=32\gt0
+# Beräkna \(y\)-koordinaterna med \(f(x)\)
+$ f(0)=0
+$ f(\pm2)=16-32=-16
+## 3.55
+# \(f'(4)=0\): tangenten är horisontell
+# \(f''(4)=-3\lt0\): grafen böjer nedåt
+En horisontell tangent där grafen böjer nedåt ger en maximipunkt.
+# \(f(4)=7\) ger \(y\)-koordinaten
+Punkten är \((4, 7)\).
+## 3.93
+# Möjliga extrempunkter: \(f'(x)=0\)
+$ f'(x)=3x^2-12x+9
+$ x^2-4x+3=0\quad\Rightarrow\quad x=2\pm\sqrt{4-3}=2\pm1
+# Max om \(f''(x)\lt0\), min om \(f''(x)\gt0\)
+$ f''(x)=6x-12
+$ f''(1)=6-12=-6\lt0
+$ f''(3)=18-12=6\gt0
+# Beräkna \(y\)-koordinaterna med \(f(x)\)
+$ f(1)=1-6+9+1=5
+$ f(3)=27-54+27+1=1
+## 3.241
+# \(f''(x)\gt0\): derivatan är växande
+För \(x\gt0\) ökar \(f'(x)\) hela tiden. Därför kan den vara noll högst en gång.
+# Derivatan byter tecken mellan 0 och 4
+\(f'(0)=-2\) är negativt och \(f'(4)=1\) är positivt. Derivatan av ett polynom är kontinuerlig, så den måste vara noll någonstans mellan 0 och 4.
+# Tecknet går från − till +
+Där har \(f\) en minimipunkt.
+## 3.257
+? Bryt ut \(4x\) ur derivatan. Jämför dina svar med figuren.
+# Möjliga extrempunkter: \(f'(x)=0\)
+$ f'(x)=4x^3-4x=4x(x^2-1)
+Derivatan är noll för \(x=0\) och \(x=\pm1\).
+# Max om \(f''(x)\lt0\), min om \(f''(x)\gt0\)
+$ f''(x)=12x^2-4
+$ f''(0)=-4\lt0
+$ f''(\pm1)=12-4=8\gt0
+# Beräkna \(y\)-koordinaterna med \(f(x)\)
+$ f(0)=0
+$ f(\pm1)=1-2=-1
+## 2.638
+# \(f'(2)=0\): tangenten är horisontell
+# \(f''(2)=6\gt0\): grafen böjer uppåt
+En horisontell tangent där grafen böjer uppåt ger en minimipunkt.
+= \(x=2\) ger en lokal minimipunkt, eftersom \(f'(2)=0\) och \(f''(2)\gt0\).
+## 2.639
+? Åt vilket håll böjer grafen när andraderivatan är negativ?
+# \(f'(-1)=0\): tangenten är horisontell
+# \(f''(-1)=-4\lt0\): grafen böjer nedåt
+En horisontell tangent där grafen böjer nedåt ger en maximipunkt.
+= \(x=-1\) ger en lokal maximipunkt, eftersom \(f'(-1)=0\) och \(f''(-1)\lt0\).

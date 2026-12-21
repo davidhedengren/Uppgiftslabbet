@@ -1,0 +1,183 @@
+## 2.529
+# Derivera \(e^x+C\)
+Derivatan av en konstant är noll.
+$ F(x)=e^x+C\quad\Rightarrow\quad F'(x)=e^x
+Det gäller för alla värden på \(C\). Till exempel är både \(e^x\) och \(e^x+5\) primitiva funktioner till \(e^x\).
+= Nej. Alla funktioner \(F(x)=e^x+C\) är primitiva funktioner till \(e^x\), så det finns oändligt många.
+## 3.40
+? Vilken derivata ska \(F\) ha för att vara en primitiv funktion till \(f\)?
+# \(F\) är en primitiv funktion till \(f\) om \(F'(x)=f(x)\)
+# Derivera \(F\) term för term
+$ F'(x)=4x^3-3\cdot2x+2=4x^3-6x+2
+Det är samma uttryck som \(f(x)\).
+## 3.64
+# Alla primitiva funktioner till \(2x-4\)
+$ F(x)=x^2-4x+C
+# Horisontell tangent vid \(x=2\): \(F'(2)=0\)
+$ F'(x)=f(x)=2x-4
+$ F'(2)=2\cdot2-4=0
+Konstanten \(C\) försvinner när man deriverar. Alla primitiva funktioner har alltså horisontell tangent vid \(x=2\).
+## 3.70
+# En tangent på formen \(y=3\) är horisontell: \(F'(x)=0\)
+Eftersom \(F'(x)=f(x)\) löser vi \(f(x)=0\).
+$ x^2-4x-5=0\quad\Rightarrow\quad x=2\pm\sqrt{4+5}=2\pm3
+Tangeringspunkten har \(x=-1\) eller \(x=5\).
+# Alla primitiva funktioner till \(f\)
+$ F(x)=\frac{x^3}{3}-2x^2-5x+C
+# Tangeringspunkten \((-1, 3)\): \(F(-1)=3\)
+$ -\frac13-2+5+C=3\quad\Leftrightarrow\quad C=\frac13
+# Tangeringspunkten \((5, 3)\): \(F(5)=3\)
+$ \frac{125}{3}-50-25+C=3\quad\Leftrightarrow\quad C=\frac{109}{3}
+## 3.76
+? Öka exponenten med 1 och dela med den nya exponenten. Kontrollera genom att derivera.
+# Primitiv funktion till \(x^n\): \(\frac{x^{n+1}}{n+1}\)
+$ F(x)=\frac{x^4}{4}-\frac{2x^2}{2}+3x+C=\frac{x^4}{4}-x^2+3x+C
+# Kontrollera genom att derivera
+$ F'(x)=\frac{4x^3}{4}-2x+3=x^3-2x+3
+## 3.82
+? Vad blir den nya exponenten när du ökar \(-2\) med 1? Dela med den.
+# Primitiv funktion till \(x^n\): \(\frac{x^{n+1}}{n+1}\)
+$ F(x)=\frac{6x^3}{3}-\frac{4x^{-1}}{-1}+C=2x^3+4x^{-1}+C
+# Skriv \(x^{-1}\) som \(\frac1x\)
+$ F(x)=2x^3+\frac4x+C
+# Kontrollera genom att derivera
+$ F'(x)=6x^2-4x^{-2}
+## 3.94
+? Vilken derivata ska \(F\) ha för att vara en primitiv funktion till \(f\)?
+# \(F\) är en primitiv funktion till \(f\) om \(F'(x)=f(x)\)
+# Derivera: \(e^{kx}\) har derivatan \(ke^{kx}\)
+$ F'(x)=\frac12\cdot2e^{2x}-3=e^{2x}-3
+Det är samma uttryck som \(f(x)\).
+## 3.190
+? Undersök tecknet på \(F'(x)\) runt \(x=0\). Beror det på konstanten?
+# Derivatan av alla primitiva funktioner är \(f(x)\)
+$ F'(x)=3x^2-6x=3x(x-2)
+Derivatan är noll för \(x=0\) och \(x=2\). Den beror inte på konstanten \(C\).
+# Teckentabell
+% F x: + 0 - 2 +
+Alla primitiva funktioner har alltså en maximipunkt vid \(x=0\).
+= Nej, det är inte möjligt. Alla primitiva funktioner har en maximipunkt vid \(x=0\), eftersom derivatan går från + till − där.
+## 3.213
+? Derivera skillnaden \(f(x)-g(x)\). Vilka funktioner har derivatan noll?
+# Derivera skillnaden \(h(x)=f(x)-g(x)\)
+$ h'(x)=f'(x)-g'(x)=0
+En funktion med derivatan noll för alla \(x\) är konstant.
+# Bestäm konstanten med \(x=0\)
+$ h(0)=f(0)-g(0)=2-(-1)=3
+= \(f(x)-g(x)=3\) för alla \(x\).
+## 3.228
+? Linjen \(y=4\) är horisontell. Vilken derivata har \(F\) i tangeringspunkten, och vad är \(F\) där?
+# En tangent på formen \(y=4\) är horisontell: \(F'(x)=0\)
+Eftersom \(F'(x)=f(x)\) löser vi \(f(x)=0\).
+$ x^2-6x+5=0\quad\Rightarrow\quad x=3\pm\sqrt{9-5}=3\pm2
+Tangeringspunkten har \(x=1\) eller \(x=5\).
+# Alla primitiva funktioner till \(f\)
+$ F(x)=\frac{x^3}{3}-3x^2+5x+C
+# Tangeringspunkten \((1, 4)\): \(F(1)=4\)
+$ \frac13-3+5+C=4\quad\Leftrightarrow\quad C=\frac53
+# Tangeringspunkten \((5, 4)\): \(F(5)=4\)
+$ \frac{125}{3}-75+25+C=4\quad\Leftrightarrow\quad C=\frac{37}{3}
+= \(F_1(x)=\frac{x^3}{3}-3x^2+5x+\frac53\) och \(F_2(x)=\frac{x^3}{3}-3x^2+5x+\frac{37}{3}\).
+## 3.232
+? Var är \(f\) positiv och var är den negativ? Där växer respektive avtar \(F\).
+# Lutningen hos \(F\) är \(f(x)\)
+\(f\) är noll vid \(x=-1\) och \(x=2\). Där har \(F\) horisontell tangent.
+% F x: + -1 - 2 +
+# Skissa två grafer
+[G 3.232]
+# Samma derivata ger samma form
+Båda graferna har samma lutning för varje \(x\). De skiljer sig bara med en konstant.
+$ F_2(x)=F_1(x)+C
+= Två primitiva funktioner skiljer sig med en konstant, \(F_2(x)=F_1(x)+C\). Graferna har samma form men ligger på olika höjd.
+## 3.244
+? \(x\)-axeln är en horisontell tangent. Vad är \(F\) och \(F'\) i tangeringspunkten?
+# \(x\)-axeln är tangent: \(F'(x)=0\) och \(F(x)=0\)
+Eftersom \(F'(x)=f(x)\) löser vi först \(f(x)=0\).
+$ 3x^2-12x+9=0\quad\Leftrightarrow\quad x^2-4x+3=0
+$ x=2\pm\sqrt{4-3}=2\pm1
+Tangeringspunkten har \(x=1\) eller \(x=3\).
+# Alla primitiva funktioner till \(f\)
+$ F(x)=x^3-6x^2+9x+C
+# Tangeringspunkten \((1, 0)\): \(F(1)=0\)
+$ 1-6+9+C=0\quad\Leftrightarrow\quad C=-4
+# Tangeringspunkten \((3, 0)\): \(F(3)=0\)
+$ 27-54+27+C=0\quad\Leftrightarrow\quad C=0
+= \(F(x)=x^3-6x^2+9x-4\) och \(F(x)=x^3-6x^2+9x\).
+## 3.282
+? Linjen \(y=2\) är horisontell. Vilken derivata har \(F\) i tangeringspunkten, och vad är \(F\) där?
+# En tangent på formen \(y=2\) är horisontell: \(F'(x)=0\)
+Eftersom \(F'(x)=f(x)\) löser vi \(f(x)=0\).
+$ x^2-4x-5=0\quad\Rightarrow\quad x=2\pm\sqrt{4+5}=2\pm3
+Tangeringspunkten har \(x=-1\) eller \(x=5\).
+# Alla primitiva funktioner till \(f\)
+$ F(x)=\frac{x^3}{3}-2x^2-5x+C
+# Tangeringspunkten \((-1, 2)\): \(F(-1)=2\)
+$ -\frac13-2+5+C=2\quad\Leftrightarrow\quad C=-\frac23
+# Tangeringspunkten \((5, 2)\): \(F(5)=2\)
+$ \frac{125}{3}-50-25+C=2\quad\Leftrightarrow\quad C=\frac{106}{3}
+= \(F_1(x)=\frac{x^3}{3}-2x^2-5x-\frac23\) och \(F_2(x)=\frac{x^3}{3}-2x^2-5x+\frac{106}{3}\).
+## 3.351
+? Vad betyder det för lutningen att graferna bara är förskjutna i höjdled?
+# Graferna har samma lutning för varje \(x\)
+En förskjutning i höjdled ändrar inte grafens form. Därför har de tre graferna samma derivata.
+# En konstant försvinner när man deriverar
+$ F_2(x)=F_1(x)+C\quad\Rightarrow\quad F_2'(x)=F_1'(x)=f(x)
+## 3.352
+# Alla primitiva funktioner till \(f(x)=2x\)
+$ F(x)=x^2+C
+# Jämför med graferna
+Grafen ska vara en uppåtvänd parabel med symmetrilinjen \(x=0\). Det stämmer bara för graf A. Graf B är nedåtvänd och graf C är en rät linje.
+= Graf A.
+## 3.356
+? \(f\) är derivatan av \(F\). Var stiger grafen till \(F\) och var sjunker den?
+# \(f(x)\) är lutningen hos \(F\): \(F'(x)=f(x)\)
+Där grafen till \(F\) stiger är \(f(x)\) positiv. Där den sjunker är \(f(x)\) negativ.
+# Avläs i grafen
+\(F\) har en maximipunkt vid \(x=-1\) och en minimipunkt vid \(x=2\). Där är tangenten horisontell och \(f(x)=0\).
+% F x: + -1 - 2 +
+## 3.421
+? Vad händer med konstanten 4 när du deriverar? Jämför sedan \(F_2(x)\) med \(F_1(x)\).
+a)
+# Derivera båda funktionerna
+$ F_1'(x)=3x^2-3
+$ F_2'(x)=3x^2-3
+Derivatorna är lika. Båda är primitiva funktioner till \(f(x)=3x^2-3\).
+= \(F_1'(x)=F_2'(x)=3x^2-3\), så båda är primitiva funktioner till \(f(x)=3x^2-3\).
+b)
+# Skillnaden mellan funktionsvärdena
+$ F_2(x)-F_1(x)=4
+= Grafen till \(F_2\) är grafen till \(F_1\) förskjuten 4 steg uppåt.
+## 3.425
+? Hur måste maximipunkten och minimipunkten ligga för att grafen ska skära \(x\)-axeln tre gånger?
+# Lös \(F_C'(x)=0\)
+$ x^2-1=0\quad\Leftrightarrow\quad x=\pm1
+% F_C x: + -1 - 1 +
+# Beräkna \(y\)-koordinaterna
+$ F_C(-1)=-\frac13+1+C=C+\frac23
+$ F_C(1)=\frac13-1+C=C-\frac23
+# Tre nollställen: max ovanför och min under \(x\)-axeln
+$ C+\frac23\gt0\quad\Leftrightarrow\quad C\gt-\frac23
+$ C-\frac23\lt0\quad\Leftrightarrow\quad C\lt\frac23
+= \(-\frac23\lt C\lt\frac23\).
+## 3.621
+? Derivera \(2^x\). Vilken faktor måste du dela med?
+# Derivatan av \(a^x\) är \(a^x\ln a\)
+Derivatan av \(2^x\) är \(2^x\ln2\). Dela med \(\ln2\) för att få bort den faktorn.
+$ F(x)=\frac{5\cdot2^x}{\ln2}+C
+# Kontrollera genom att derivera
+$ F'(x)=\frac{5\cdot2^x\ln2}{\ln2}=5\cdot2^x
+## 3.745
+? Bestäm först en primitiv funktion. Hur får du enkelt en till?
+# Alla primitiva funktioner till \(7x+4\)
+$ F(x)=\frac{7x^2}{2}+4x+C
+# Välj två värden på \(C\)
+\(C=0\) och \(C=1\) ger två olika primitiva funktioner.
+= Till exempel \(F(x)=\frac{7x^2}{2}+4x\) och \(F(x)=\frac{7x^2}{2}+4x+1\).
+## 3.756
+? Derivera \(3e^x\) och jämför med \(e^{3x}\).
+# Kontrollera genom att derivera
+$ F'(x)=3e^x
+Det är inte samma funktion som \(e^{3x}\). För \(x=0\) är till exempel \(3e^0=3\), men \(e^{3\cdot0}=1\).
+# Primitiv funktion till \(e^{kx}\): \(\frac{e^{kx}}{k}\)
+En primitiv funktion till \(e^{3x}\) är \(\frac{e^{3x}}{3}\).
+= Nej. \(F'(x)=3e^x\), inte \(e^{3x}\). En primitiv funktion till \(e^{3x}\) är \(\frac{e^{3x}}{3}\).

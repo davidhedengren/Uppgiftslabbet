@@ -93,7 +93,7 @@ def diagram(kurvor, xr, yr, xsteg, ysteg, namn, xnamn, ynamn, fyll=None, extra=(
                ord_(V - 7, Y(y) + 4, str(y).replace('-', '−'), '#6B6670', 'end', storlek=12)]
     if fyll:
         ut.append(f'<path d="{bana(fyll)} Z" fill="#2D70B3" fill-opacity="0.15"/>')
-    ut += [f'<line x1="{V}" y1="{Y(0)}" x2="{H}" y2="{Y(0)}" stroke="#2B2527" stroke-width="1.5"/>',
+    ut += [f'<line x1="{V}" y1="{Y(max(0, yr[0]))}" x2="{H}" y2="{Y(max(0, yr[0]))}" stroke="#2B2527" stroke-width="1.5"/>',
            f'<line x1="{X(0)}" y1="{O}" x2="{X(0)}" y2="{N}" stroke="#2B2527" stroke-width="1.5"/>']
     en = len(xnamn) == 1
     ut.append(ord_(H + 10, Y(0) + 4, xnamn, kursiv=True) if en else ord_(H, N + 34, xnamn, ankare='end'))
@@ -177,6 +177,46 @@ FORSTA = {'3.506': diagram([(punkter(lambda s: 2 * s, 0, 3, 1), BLÅ, '', (0, 0)
 TEXT = {'3.567': ('>vägg</text>', '>mur</text>')}
 
 
+def omrade(horn, xr, yr, xsteg, ysteg, namn, visa_horn, linjer=()):
+    """Tillåtet område. I facit står hörnens koordinater, i uppgiften inte."""
+    return diagram([(horn + horn[:1], BLÅ, '', (0, 0))] + [(p, '#6B6670', namnet, plats) for p, namnet, plats in linjer], xr, yr, xsteg, ysteg,
+                   namn, 'x', 'y', fyll=horn, extra=[(x, y, n, 8, -6) for x, y, n in visa_horn])
+
+
+NYA |= {
+    '4.99': omrade([(0, 0), (0, 4), (4, 2), (5, 0)], (0, 6), (0, 5), 1, 1, 'Tillåtet område med fyra hörn i första kvadranten.', ()),
+    '4.172': omrade([(0, 0), (0, 8), (4, 4), (6, 0)], (0, 7), (0, 9), 1, 1, 'Tillåtet område med fyra hörn i första kvadranten.', ()),
+    '3.351': diagram([(punkter(lambda x: x * x / 4 + 3, -3, 3), RÖD, 'F₁', (3.3, 5.1)), (punkter(lambda x: x * x / 4, -3, 3), BLÅ, 'F₂', (3.3, 2.1)),
+                      (punkter(lambda x: x * x / 4 - 2, -3, 3), '#1B7F5C', 'F₃', (3.3, 0.35))], (-4, 4), (-3, 6), 1, 1,
+                     'Tre likadana grafer på olika höjd.', 'x', 'y'),
+    '3.560': diagram([(punkter(lambda t: -5 * t * t + 30 * t + 2, 0, 6), BLÅ, 'f(t)', (4.9, 41))], (0, 6), (0, 50), 1, 10,
+                     'Raketens höjd i meter som funktion av tiden i sekunder.', 'tid (s)', 'höjd (m)'),
+    '3.564': diagram([(punkter(lambda t: t ** 3 - 12 * t * t + 36 * t + 500, 0, 10), BLÅ, 'f(t)', (8.1, 600))], (0, 10), (450, 700), 1, 50,
+                     'Populationen som funktion av tiden i år.', 'tid (år)', 'antal individer'),
+    '3.744': diagram([(punkter(lambda x: 1 / x, 0.25, 4), BLÅ, 'y = 1/x', (0.95, 3.4)), ([(0, 4 / 3), (3, 0)], RÖD, '', (0, 0))], (0, 4), (0, 4), 1, 1,
+                     'Kurvan y = 1/x med tangenten i punkten (a, 1/a). Triangeln mellan tangenten och axlarna är skuggad.', 'x', 'y',
+                     fyll=[(0, 0), (0, 4 / 3), (3, 0)], extra=[(1.5, 2 / 3, '(a, 1/a)', 8, -8)]),
+}
+# Figurer som bara hör hemma i facit. Raden [G id] i ma3-rubriker-<område>-2026-12-21.txt hämtar dem
+FACIT = {
+    '4.253': omrade([(0, 0), (0, 24), (21.6, 16.8), (30, 0)], (0, 40), (0, 30), 10, 5, 'Det tillåtna området med hörnpunkterna utsatta.',
+                    [(0, 24, '(0, 24)'), (21.6, 16.8, '(21,6; 16,8)'), (30, 0, '(30, 0)'), (0, 0, '(0, 0)')]),
+    '4.254': omrade([(0, 0), (0, 40), (10, 30), (30, 0)], (0, 40), (0, 50), 10, 10, 'Det tillåtna området med hörnpunkterna utsatta.',
+                    [(0, 40, '(0, 40)'), (10, 30, '(10, 30)'), (30, 0, '(30, 0)'), (0, 0, '(0, 0)')]),
+    '3.232': diagram([(punkter(lambda x: x ** 3 / 3 - x * x / 2 - 2 * x + 3, -2.8, 3.6), RÖD, 'F₁', (-2.1, 5.4)),
+                      (punkter(lambda x: x ** 3 / 3 - x * x / 2 - 2 * x, -2.7, 3.8), BLÅ, 'F₂', (4.25, 3.1))], (-4, 5), (-5, 7), 1, 1,
+                     'Två grafer med samma form på olika höjd. Båda har maximipunkt vid x = −1 och minimipunkt vid x = 2.', 'x', 'y'),
+    '1.253': diagram([(punkter(lambda x: x ** 3 - 4 * x, -2.4, 2.5), BLÅ, 'y = f(x)', (0.75, -4)), ([(-3, 3), (3, 3)], RÖD, 'y = 3', (0.6, 3.4))],
+                     (-3, 3), (-5, 6), 1, 1, 'Grafen till f och linjen y = 3 skär varandra i tre punkter.', 'x', 'y',
+                     extra=[(-1.303, 3, '', 0, 0), (-1, 3, '', 0, 0), (2.303, 3, '', 0, 0)]),
+    '1.576': diagram([(punkter(lambda x: x * x - 4 * x, -0.7, 4.7), BLÅ, 'y = f(x)', (3.2, 1.6)), ([(2, -5), (2, 4)], '#6B6670', 'x = 2', (2.45, 3.2))],
+                     (-1, 5), (-5, 4), 1, 1, 'Parabeln med symmetrilinjen x = 2 och de två punkterna på samma höjd.', 'x', 'y',
+                     extra=[(1.5, -3.75, '', 0, 0), (2.5, -3.75, '', 0, 0)]),
+}
+# Uppgifter där eleven själv ska rita området: figuren flyttas till facit
+UTAN = ('4.253', '4.254')
+
+
 def main():
     k = Strangbyte('mato1')
     for uid, svg in NYA.items():
@@ -195,6 +235,15 @@ def main():
         q = k.kopia(uid)
         assert a in q['t'] or b in q['t'], uid
         q['t'] = q['t'].replace(a, b)
+        k.byt(q)
+    for uid in UTAN:
+        q = k.kopia(uid)
+        q['t'] = re.sub(r'<span class="fig[^"]*">\s*<svg.*?</svg>\s*</span>', '', q['t'], flags=re.S)
+        assert '<svg' not in q['t'], uid
+        k.byt(q)
+    for uid in ('2.175', '2.180'):
+        q = k.kopia(uid)
+        q['t'] = q['t'].replace('>y=f</text>', '>y = f(x)</text>')
         k.byt(q)
     k.spara('--skriv' in sys.argv)
 

@@ -25,6 +25,13 @@ regeln eller formeln. Facit skrivs om för hand, område för område, på samma
 | Optimering med derivata (`extremvarde_modellering`) | 40 | 2026-12-21 |
 | Funktioner (`funktioner`) | 27 | 2026-12-21 |
 | Integraler i tillämpningar (`integral_tillampningar`) | 24 | 2026-12-21 |
+| Linjär optimering (`linjar_optimering`) | 22 | 2026-12-21 |
+| Primitiva funktioner (`primitiva`) | 21 | 2026-12-21 |
+| Rationella ekvationer (`rationella_ekvationer`) | 18 | 2026-12-21 |
+| Kontinuitet (`kontinuitet`) | 17 | 2026-12-21 |
+| Absolutbelopp (`absolutbelopp`) | 15 | 2026-12-21 |
+| Andraderivatan (`andraderivatan`) | 15 | 2026-12-21 |
+| Problemlösning med derivata (`problemlosning_derivata`) | 15 | 2026-12-21 |
 
 ## Ändringar utöver rubrikerna
 
@@ -37,6 +44,10 @@ regeln eller formeln. Facit skrivs om för hand, område för område, på samma
   är omritade. I 3.567 står det nu ”mur” både i texten och i figuren.
 - Optimeringskorten visar nu alltid varför punkten är ett maximum eller minimum (andraderivata eller teckenbyte).
 - 3.737: lösningen jämför med de riktiga beloppen, 7200 kr mot 9100 kr.
+- Rond 20, figurer: i 3.744 låg punkten bredvid kurvan \(y=1/x\) och tangenten rörde den inte. I 3.564 var kurvan avskuren före
+  det största värdet. 4.99 saknade skala. 4.253 och 4.254 ber eleven rita området, men figuren fanns redan i uppgiften med alla hörn utsatta.
+  Den ligger nu i facit. 4.172, 3.351, 3.560, 2.175 och 2.180 är också ändrade. 1.253, 1.576 och 3.232 har fått en graf i facit.
+- Nio ledtrådar gav bort svaret och är omskrivna (1.10, 1.84, 1.85, 1.145, 1.151, 1.198, 2.180, 2.226 och 2.270).
 
 ## Att ta ställning till
 

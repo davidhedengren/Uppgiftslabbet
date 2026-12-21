@@ -4,6 +4,7 @@ Texten står i tools/ma3-rubriker-<område>-2026-12-21.txt, med samma format som
 
   % + -1 - 3 +            teckentabell för f'(x) med nollställena −1 och 3. Raden för f(x) räknas ut ur tecknen
   % V r: + 2 -            samma sak för V'(r)
+  [G 4.253]               figur ur FACIT i tools/ma3-figurer-2026-12-21.py
 
   python -X utf8 tools/ma3-rubriker-2026-12-21.py [område …] [--skriv] [--visa id …]
 """
@@ -38,7 +39,20 @@ def teckentabell(rad):
 
 
 gammal_rad = fy.rad_html
-fy.rad_html = lambda rad, fig: teckentabell(rad[2:]) if rad.startswith('% ') else gammal_rad(rad, fig)
+
+
+def rad_html(rad, fig):
+    if rad.startswith('% '):
+        return teckentabell(rad[2:])
+    if m := re.fullmatch(r'\[G (\S+)\]', rad):
+        s = importlib.util.spec_from_file_location('ma3figurer', os.path.join(HÄR, 'ma3-figurer-2026-12-21.py'))
+        figurer = importlib.util.module_from_spec(s)
+        s.loader.exec_module(figurer)
+        return '<p><span class="fig">' + figurer.FACIT[m[1]] + '</span></p>'
+    return gammal_rad(rad, fig)
+
+
+fy.rad_html = rad_html
 
 
 def main():
@@ -52,7 +66,10 @@ def main():
         kort = fy.las(fil)
         print(os.path.basename(fil), len(kort))
         for uid, v in kort.items():
-            k.byt(fy.bygg(k.kopia(uid), v))
+            q = k.kopia(uid)
+            if '[G ' in repr(v):  # figuren från en tidigare körning byts mot den nya
+                q['s'] = re.sub(r'<p><span class="fig"><svg.*?</svg></span></p>', '', q['s'], flags=re.S)
+            k.byt(fy.bygg(q, v))
             if uid in visa:
                 print(k.nya[uid]['s'])
     k.spara('--skriv' in arg)
