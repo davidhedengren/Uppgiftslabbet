@@ -772,4 +772,30 @@ Kontroller:
 - Validatorn gav inga nya fynd.
 - Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
 
-Nästa: `multiplicera_parenteser` 1.1305–1.1336.
+Nästa: `multiplicera_parenteser` 1.1305–1.1336, se nedan.
+
+## `multiplicera_parenteser`, tredje delen: 1.1305–1.1336
+
+Byggskript: `tools/bygg-fas5-ma2-multiplicera-parenteser-c-2026-12-21.py`. Alla 32 uppgifter är omskrivna, och alla
+svar är omräknade och oförändrade.
+
+- Alla 32 facit började med samma mallrubrik, ”Varje term gånger varje term: \((a+b)(c+d)=ac+ad+bc+bd\)”. Den
+  krockade med konstanterna \(a\) och \(b\) i 1.1323, 1.1327, 1.1330, 1.1332 och 1.1336. Nu säger rubriken vilka
+  termer som multipliceras med vilken parentes.
+- ”Identiska polynom har samma koefficienter …” följt av ett aligned-block med ⇒ är ersatt av en jämförelse i taget
+  (\(x^2\)-termerna, \(x\)-termerna, konstanttermen) och en kontroll.
+- Rader med flera likhetstecken är uppdelade, och ekvationerna (1.1322, 1.1334, 1.1335) har fått en kontroll.
+- I 1.1309 och 1.1333 står figuren före frågan. I 1.1332 och 1.1336 var likheten i frågan för bred på mobil; den står
+  nu i löptexten och radbryts.
+- Det äldre testet `ma2-multiplicera-parenteser-2026-12-09.test.js` kräver en rubrik med formel och ledtrådar på minst
+  25 tecken; det går igenom.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (32 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Området `multiplicera_parenteser` är klart: 78 uppgifter, alla omskrivna.
+
+Nästa: `konjugatregeln`.

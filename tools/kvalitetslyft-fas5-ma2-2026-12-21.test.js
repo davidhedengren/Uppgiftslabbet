@@ -580,3 +580,18 @@ test('multiplicera parenteser (1.1000–1.1100): rubriker i alla steg, radvisa u
   assert.deepEqual(id('1.1096').rättSvar, [3, -5]);
   assert.deepEqual(id('1.1099').rättSvar, [3, 2]);
 });
+
+test('multiplicera parenteser (1.1305–1.1336): ingen mallrubrik (a+b)(c+d), radvisa uträkningar, figur före frågan', () => {
+  for (let n = 1305; n <= 1336; n++) {
+    const x = '1.' + n, q = id(x);
+    assert.equal(q.omr, 'multiplicera_parenteser', x);
+    granskat(q);
+    const steg = q.s.split('<li>').length - 1;
+    assert.equal((q.s.match(/facit-rubrik/g) || []).length, steg, x);
+    assert.doesNotMatch(q.s, /Varje term gånger varje term|ac\+ad\+bc\+bd|\\Rightarrow|\\quad|aligned|gathered|Identiska polynom/, x);
+  }
+  for (const x of ['1.1332', '1.1336']) assert.doesNotMatch(id(x).t, /\\\[/, x);
+  for (const x of ['1.1309', '1.1333']) assert.ok(id(x).t.indexOf('<span class="fig">') < id(x).t.lastIndexOf('<p>'), x);
+  assert.deepEqual(id('1.1336').rättSvar, [2, 3, 8]);
+  assert.deepEqual(id('1.1332').rättSvar, [5, 3]);
+});
