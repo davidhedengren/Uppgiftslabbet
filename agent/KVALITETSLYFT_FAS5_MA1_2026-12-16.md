@@ -1782,4 +1782,28 @@ Kontroller:
 - Validatorn gav inga nya fynd (51 och 139).
 - Testerna som läser Ma1-banken ger samma resultat som före ändringen.
 
-Nästa: `tiopotenser_prefix`.
+## `tiopotenser_prefix` (76 uppgifter, 2026-12-21)
+
+Byggskript: `tools/bygg-fas5-ma1-tiopotenser-prefix-2026-12-21.py`. 71 av 76 uppgifter är ändrade.
+
+- Sexton omvandlingar från grundpotensform hade samma mallrubrik, ”Från grundpotensform: \(10^n\) flyttar kommat \(n\)
+  steg …”, och tretton till saknade rubriker. Nu säger första steget vad uppgiftens tiopotens betyder (”\(6{,}02\cdot10^4\)
+  betyder 6,02 · 10 000”) och andra steget åt vilket håll decimaltecknet flyttas.
+- Omvandlingarna till grundpotensform (0.232–0.235, 0.413, 0.414, 0.593–0.602 och 0.1109–0.1111) har två steg: hur långt
+  decimaltecknet flyttas och vilken exponent det ger. Mallrubriken ”Grundpotensform: \(a\cdot10^n\) med …” är borta.
+- Flervalen 0.328, 0.330 och 0.643–0.662 hade bara en svarsrad. Nu har de steg med rubriker. I de felaktiga likheterna
+  (0.330, 0.647, 0.653–0.662) står hur många gånger talfaktorn ändras och hur mycket exponenten ändras åt andra hållet.
+- 0.326 och 0.1151–0.1153 fick steg med rubriker. ”Svara i minuter och sekunder.” i 0.1151 och 0.1152 är nu en del av
+  frågan: ”Hur lång tid, i minuter och sekunder, tar det …?”
+- Delade ledtrådar är ersatta med egna. Det gällde 0.593–0.612, 0.653–0.660, 0.752–0.753, 0.1100–0.1102, 0.1109–0.1111,
+  0.1151–0.1152 och mängdträningen 0.1386–0.1387. Där säger rubrikerna nu också åt vilket håll decimaltecknet flyttas.
+- Låsta värden behålls: decimalformen i 0.236, 0.415, 0.607–0.612, 0.1100 och 0.1384, verktygen i 0.329, texten och
+  alternativen i 0.644, 0.648 och 0.649 och svaret i 0.1073. 0.329, 0.1073, 0.1078, 0.1384 och 0.1385 hade redan bra facit.
+
+Kontroller:
+- `kg-fler.cjs` på alla 76 uppgifter (86 kort) gav 0 fel.
+- Mobil och dator med lösning gav inga breda rader.
+- Validatorn gav inga nya fynd (51 och 139).
+- Testerna som läser Ma1-banken ger samma resultat som före ändringen.
+
+Nästa: `prefix`.

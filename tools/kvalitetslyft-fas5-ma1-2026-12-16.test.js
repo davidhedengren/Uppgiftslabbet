@@ -1237,3 +1237,27 @@ test('enhetsbyten: rubriker i alla steg, inga mallrubriker och egna ledtrådar',
   assert.match(text(id('0.568').s), /Emils/);
   assert.equal(id('0.572').rättSvar, 7.85);
 });
+
+test('tiopotenser_prefix: rubriker i alla steg, inga mallrubriker och egna ledtrådar', () => {
+  const omr = bank.filter(q => q.omr === 'tiopotenser_prefix');
+  assert.equal(omr.length, 76);
+  const lt = new Map();
+  for (const q of omr) {
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.ok((s.match(/<li>/g) || []).length > 0, q.id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/class="facit-rubrik"/g) || []).length, q.id);
+      assert.doesNotMatch(s, /Från grundpotensform: \\\(10\^n\\\) flyttar kommat|Grundpotensform: \\\(a\\cdot10\^n\\\) med|så att det står en siffra före det|\\qquad/, q.id);
+      assert.doesNotMatch(text(d.t), /Svara (i|med)/, q.id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(q.id)); }
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+  // Felaktiga likheter: exponenten ändras åt andra hållet mot talfaktorn.
+  for (const [x, svar] of [['0.653', /3\{,\}2\\cdot10\^7/], ['0.656', /8\\cdot10\^2/], ['0.659', /9\{,\}5\\cdot10\^\{-6\}/]]) {
+    assert.match(id(x).alternativ.find(a => a.ratt).txt, svar, x);
+    assert.match(id(x).s, svar, x);
+  }
+  assert.match(text(id('0.1151').t), /i minuter och sekunder, tar det/);
+  assert.deepEqual(id('0.1151').rättSvar, [8, 19]);
+});
