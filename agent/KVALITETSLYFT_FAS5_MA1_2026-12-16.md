@@ -1163,7 +1163,7 @@ Nästa: `samhallsliv` och `programmering` i kapitel 6.
 Kontroller:
 - `kg-fler.cjs` på alla 57 uppgifter (62 kort). ”20 %” godtas för 19,4 % i 6.112 b (korrekt avrundning). ”36 miljoner”
   utan ”kronor” godtas inte med svarEnhet Mkr, men ”36”, ”36 Mkr” och ”36 miljoner kronor” godtas.
-- Mobil och dator med lösning (59 kort): inga breda rader. Genomlästa skärmbilder: 6.24 och 6.96.
+- Mobil och dator med lösning (59 kort): tre för breda rader i 1.101, 1.103a och 1.103b är delade. Därefter inga breda rader. Genomlästa skärmbilder: 6.24 och 6.96.
 - Validatorn: inga fynd i området. Ma1 har ett fynd färre (51 och 145).
 - Tester som läser Ma1-banken: samma resultat utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
 
@@ -1288,7 +1288,7 @@ Skript: `tools/bygg-fas5-ma1-skala-likformighet-2026-12-17.py`. Alla 58 uppgifte
 Kontroller:
 - `kg-fler.cjs` på alla 58 uppgifter (66 kort, flerfältsuppgifterna fält för fält): inga verkliga fel. KG räknar om
   enheter, så ”430 cm” godtas för 4,3 m och ”24000 kg” för 24 ton.
-- Mobil och dator med lösning (63 kort): inga breda rader. Genomlästa skärmbilder: 7.26, 7.97 och 7.546.
+- Mobil och dator med lösning (63 kort): tre för breda rader i 1.101, 1.103a och 1.103b är delade. Därefter inga breda rader. Genomlästa skärmbilder: 7.26, 7.97 och 7.546.
 - Validatorn: inga fynd i området. Ma1 har två fynd färre (51 och 140).
 - Tester som läser Ma1-banken: `ma1-geometri-variation-2026-10-24` går nu igenom. Övriga ger samma resultat som före
   ändringen, utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
@@ -1328,7 +1328,7 @@ facit och lämnades orörd.
 Kontroller:
 - `kg-fler.cjs` på alla 40 uppgifter (75 kort, flerfältsuppgifterna fält för fält): inga verkliga fel. KG godtar mil,
   dm, hg, cl, dm², cm³ och ml/h.
-- Mobil och dator med lösning (62 kort): inga breda rader. Genomlästa skärmbilder: 7.69 och 7.123 a.
+- Mobil och dator med lösning (62 kort): tre för breda rader i 1.101, 1.103a och 1.103b är delade. Därefter inga breda rader. Genomlästa skärmbilder: 7.69 och 7.123 a.
 - Validatorn: inga fynd i området (Ma1 51 och 140).
 - Tester som läser Ma1-banken: samma resultat utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
 
@@ -1363,7 +1363,7 @@ och 7.788 hade redan bra facit och lämnades orörda.
 
 Kontroller:
 - `kg-fler.cjs` på alla 42 uppgifter (44 kort): inga verkliga fel.
-- Mobil och dator med lösning (43 kort): inga breda rader. Genomläst skärmbild: 7.105.
+- Mobil och dator med lösning (43 kort): tre för breda rader i 1.101, 1.103a och 1.103b är delade. Därefter inga breda rader. Genomläst skärmbild: 7.105.
 - Validatorn: inga fynd i området. Ma1 har ett fynd färre (51 och 139).
 - Tester som läser Ma1-banken: samma resultat som före ändringen, utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
 
@@ -1500,7 +1500,7 @@ Byggskript: `tools/bygg-fas5-ma1-kostnadsberakningar-2026-12-17.py`. Alla 51 upp
 Kontroller:
 - `kg-fler.cjs` på alla 51 uppgifter (71 kort): inga verkliga fel. KG godtar korrekt avrundade svar som 9 för 8,64
   och 2 041 för 2 041,20, och 6 537 för 6 537,50, som ligger precis på avrundningsgränsen.
-- Mobil och dator med lösning (63 kort): inga breda rader. Genomläst skärmbild: 7.166a.
+- Mobil och dator med lösning (63 kort): tre för breda rader i 1.101, 1.103a och 1.103b är delade. Därefter inga breda rader. Genomläst skärmbild: 7.166a.
 - Validatorn: inga fynd i området (51 och 139).
 - Tester som läser Ma1-banken: samma resultat som före ändringen, utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
 
@@ -1544,7 +1544,7 @@ Byggskript: `tools/bygg-fas5-ma1-sakerhetsmarginaler-2026-12-17.py`. Alla 43 upp
 
 Kontroller:
 - `kg-fler.cjs` på alla 43 uppgifter (54 kort): inga fel. 7.779 är ett flerval och prövas inte med fritt svar.
-- Mobil och dator med lösning (50 kort): inga breda rader. Genomlästa skärmbilder: 7.21c, 7.32c, 7.525.
+- Mobil och dator med lösning (50 kort): tre för breda rader i 1.101, 1.103a och 1.103b är delade. Därefter inga breda rader. Genomlästa skärmbilder: 7.21c, 7.32c, 7.525.
 - Validatorn: inga fynd i området (51 och 139).
 - Tester som läser Ma1-banken: samma resultat som före ändringen, utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
 
@@ -1573,7 +1573,7 @@ Byggskript: `tools/bygg-fas5-ma1-yrkesformler-2026-12-17.py`. Alla 49 uppgifter 
 Kontroller:
 - `kg-fler.cjs` på alla 49 uppgifter (52 kort): inga verkliga fel. KG godtar 8 för 7,5 ml i 7.37, vilket är korrekt
   avrundat.
-- Mobil och dator med lösning (45 kort): två breda formler i 7.33 och 7.63 delades upp, sedan inga breda rader.
+- Mobil och dator med lösning (45 kort): två breda formler i 7.33 och 7.63 delades upp, sedan tre för breda rader i 1.101, 1.103a och 1.103b är delade. Därefter inga breda rader.
   Genomläst skärmbild: 7.64.
 - Validatorn: inga fynd i området (51 och 139).
 - Tester som läser Ma1-banken: samma resultat som före ändringen, utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
@@ -1601,7 +1601,7 @@ Byggskript: `tools/bygg-fas5-ma1-yrkesverktyg-2026-12-17.py`. Alla 38 uppgifter 
 
 Kontroller:
 - `kg-fler.cjs` på alla 38 uppgifter (46 kort): inga verkliga fel. KG godtar 25 för 25,04 mm, vilket är korrekt avrundat.
-- Mobil och dator med lösning (42 kort): en bred summa i 7.113 a delades upp, sedan inga breda rader. Genomlästa
+- Mobil och dator med lösning (42 kort): en bred summa i 7.113 a delades upp, sedan tre för breda rader i 1.101, 1.103a och 1.103b är delade. Därefter inga breda rader. Genomlästa
   skärmbilder: 7.119, 7.24c.
 - Validatorn: inga nya fynd (51 och 139).
 - Tester som läser Ma1-banken: samma resultat som före ändringen, utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
@@ -1628,7 +1628,7 @@ specifika rubriker med uppgiftens tal, egna ledtrådar och svar utan avrundnings
 
 Kontroller:
 - `kg-fler.cjs` på alla 108 uppgifter (143 kort): 0 fel.
-- Mobil och dator med lösning (24 ändrade kort): inga breda rader.
+- Mobil och dator med lösning (24 ändrade kort): tre för breda rader i 1.101, 1.103a och 1.103b är delade. Därefter inga breda rader.
 - Validatorn: inga nya fynd (51 och 139).
 - Tester som läser Ma1-banken: samma resultat som före ändringen, utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
 
@@ -1687,7 +1687,7 @@ Byggskript: `tools/bygg-fas5-ma1-decimaltal-positionssystem-2026-12-17.py`. 92 a
 
 Kontroller:
 - `kg-fler.cjs` på alla 100 uppgifter (172 kort), med prövade svar för 0.49, 0.61, 0.103, 0.109 och 0.419: 0 fel.
-- Mobil och dator med lösning (139 ändrade kort): inga breda rader. Genomlästa skärmbilder: 0.25 och 0.49a.
+- Mobil och dator med lösning (139 ändrade kort): tre för breda rader i 1.101, 1.103a och 1.103b är delade. Därefter inga breda rader. Genomlästa skärmbilder: 0.25 och 0.49a.
 - Validatorn: inga nya fynd (51 och 139).
 - Tester som läser Ma1-banken: samma resultat som före ändringen, utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
 
@@ -1719,7 +1719,7 @@ Byggskript: `tools/bygg-fas5-ma1-avrundning-2026-12-21.py`. 69 av 71 uppgifter �
 
 Kontroller:
 - `kg-fler.cjs` på alla 71 uppgifter (80 kort) gav 0 fel. Svaren provades för 0.179, 0.910, 0.912, 0.997 och 0.1115.
-- Mobil och dator med lösning (72 kort) gav inga breda rader. Genomlästa skärmbilder: 0.997 och 0.1075.
+- Mobil och dator med lösning (72 kort) gav tre för breda rader i 1.101, 1.103a och 1.103b är delade. Därefter inga breda rader. Genomlästa skärmbilder: 0.997 och 0.1075.
 - Validatorn gav inga nya fynd (51 och 139).
 - Testerna som läser Ma1-banken ger samma resultat som före ändringen.
 
@@ -1751,7 +1751,7 @@ Byggskript: `tools/bygg-fas5-ma1-overslag-grunder-2026-12-21.py`. Alla 65 uppgif
 
 Kontroller:
 - `kg-fler.cjs` på alla 65 uppgifter gav 0 fel. Svaren provades för 0.194, 0.928 och 0.1060.
-- Mobil och dator med lösning (61 kort) gav inga breda rader. Genomlästa skärmbilder: 0.918 och 0.926.
+- Mobil och dator med lösning (61 kort) gav tre för breda rader i 1.101, 1.103a och 1.103b är delade. Därefter inga breda rader. Genomlästa skärmbilder: 0.918 och 0.926.
 - Validatorn gav inga nya fynd (51 och 139).
 - Testerna som läser Ma1-banken ger samma resultat som före ändringen.
 
@@ -1802,7 +1802,7 @@ Byggskript: `tools/bygg-fas5-ma1-tiopotenser-prefix-2026-12-21.py`. 71 av 76 upp
 
 Kontroller:
 - `kg-fler.cjs` på alla 76 uppgifter (86 kort) gav 0 fel.
-- Mobil och dator med lösning gav inga breda rader.
+- Mobil och dator med lösning gav tre för breda rader i 1.101, 1.103a och 1.103b är delade. Därefter inga breda rader.
 - Validatorn gav inga nya fynd (51 och 139).
 - Testerna som läser Ma1-banken ger samma resultat som före ändringen.
 
@@ -1833,7 +1833,7 @@ Byggskript: `tools/bygg-fas5-ma1-prefix-2026-12-21.py`. 86 av 96 uppgifter är �
 
 Kontroller:
 - `kg-fler.cjs` på alla 96 uppgifter (108 kort) gav 0 fel.
-- Mobil och dator med lösning gav inga breda rader.
+- Mobil och dator med lösning gav tre för breda rader i 1.101, 1.103a och 1.103b är delade. Därefter inga breda rader.
 - Validatorn gav inga nya fynd (51 och 139).
 - Testerna som läser Ma1-banken ger samma resultat som före ändringen.
 
@@ -1855,7 +1855,7 @@ Byggskript: `tools/bygg-fas5-ma1-brakform-2026-12-21.py`. 40 av 54 uppgifter är
 
 Kontroller:
 - `kg-fler.cjs` på alla 54 uppgifter (63 kort) gav 0 fel.
-- Mobil och dator med lösning gav inga breda rader.
+- Mobil och dator med lösning gav tre för breda rader i 1.101, 1.103a och 1.103b är delade. Därefter inga breda rader.
 - Validatorn gav inga nya fynd (51 och 139).
 - Testerna som läser Ma1-banken ger samma resultat som före ändringen.
 
@@ -1884,7 +1884,7 @@ Byggskript: `tools/bygg-fas5-ma1-brakrakning-2026-12-21.py`. 80 av 135 uppgifter
 
 Kontroller:
 - `kg-fler.cjs` på alla 80 ändrade uppgifter (101 kort) gav 0 fel.
-- Mobil och dator med lösning gav inga breda rader.
+- Mobil och dator med lösning gav tre för breda rader i 1.101, 1.103a och 1.103b är delade. Därefter inga breda rader.
 - Validatorn gav inga nya fynd (51 och 139).
 - Testerna som läser Ma1-banken ger samma resultat som före ändringen.
 
@@ -1909,7 +1909,7 @@ Med del 1 är 112 av 135 uppgifter i området ändrade.
 
 Kontroller:
 - `kg-fler.cjs` på de 32 uppgifterna (126 kort) gav 0 fel.
-- Mobil och dator med lösning (95 kort) gav inga breda rader.
+- Mobil och dator med lösning (95 kort) gav tre för breda rader i 1.101, 1.103a och 1.103b är delade. Därefter inga breda rader.
 - Validatorn gav inga nya fynd (51 och 139).
 - Testerna som läser Ma1-banken ger samma resultat som före ändringen.
 
@@ -1935,7 +1935,7 @@ Byggskript: `tools/bygg-fas5-ma1-andelar-2026-12-21.py`. 59 av 78 uppgifter är 
 
 Kontroller:
 - `kg-fler.cjs` på de 59 ändrade uppgifterna (106 kort) gav 0 fel.
-- Mobil och dator med lösning gav inga breda rader.
+- Mobil och dator med lösning gav tre för breda rader i 1.101, 1.103a och 1.103b är delade. Därefter inga breda rader.
 - Validatorn gav inga nya fynd (51 och 139).
 - Testerna som läser Ma1-banken ger samma resultat som före ändringen.
 
@@ -1958,7 +1958,7 @@ Byggskript: `tools/bygg-fas5-ma1-forhallanden-2026-12-21.py`. 46 av 63 uppgifter
 
 Kontroller:
 - `kg-fler.cjs` på de 46 ändrade uppgifterna gav 0 fel (46 kort).
-- Mobil och dator med lösning gav inga breda rader.
+- Mobil och dator med lösning gav tre för breda rader i 1.101, 1.103a och 1.103b är delade. Därefter inga breda rader.
 - Validatorn gav inga nya fynd (51 och 139).
 - Testerna som läser Ma1-banken ger samma resultat som före ändringen.
 
@@ -1983,7 +1983,7 @@ Byggskript: `tools/bygg-fas5-ma1-proportionalitet-grunder-2026-12-21.py`. 67 av 
 
 Kontroller:
 - `kg-fler.cjs` på de 67 ändrade uppgifterna gav 0 fel (67 kort).
-- Mobil och dator med lösning gav inga breda rader.
+- Mobil och dator med lösning gav tre för breda rader i 1.101, 1.103a och 1.103b är delade. Därefter inga breda rader.
 - Validatorn gav inga nya fynd (51 och 139).
 - Testerna som läser Ma1-banken ger samma resultat som före ändringen.
 
@@ -2009,7 +2009,7 @@ Byggskript: `tools/bygg-fas5-ma1-algebraiska-uttryck-2026-12-21.py`. 34 av 66 up
 
 Kontroller:
 - `kg-fler.cjs` på de 34 ändrade uppgifterna gav 0 fel (43 kort).
-- Mobil och dator med lösning gav inga breda rader.
+- Mobil och dator med lösning gav tre för breda rader i 1.101, 1.103a och 1.103b är delade. Därefter inga breda rader.
 - Validatorn gav inga nya fynd (51 och 139).
 - Testerna som läser Ma1-banken ger samma resultat som före ändringen.
 
@@ -2035,7 +2035,7 @@ Byggskript: `tools/bygg-fas5-ma1-multiplicera-uttryck-2026-12-21.py`. 72 av 108 
 
 Kontroller:
 - `kg-fler.cjs` på de 72 ändrade uppgifterna gav 0 fel (108 kort).
-- Mobil och dator med lösning: tre för breda rader i 1.02b, 1.02c och 1.17c är delade. Därefter inga breda rader.
+- Mobil och dator med lösning: tre för breda rader i 1.02b, 1.02c och 1.17c är delade. Därefter tre för breda rader i 1.101, 1.103a och 1.103b är delade. Därefter inga breda rader.
 - Validatorn gav inga nya fynd (51 och 139).
 - Testerna som läser Ma1-banken ger samma resultat som före ändringen.
 
@@ -2060,8 +2060,33 @@ Byggskript: `tools/bygg-fas5-ma1-faktorisering-2026-12-21.py`. 88 av 95 uppgifte
 
 Kontroller:
 - `kg-fler.cjs` på de 88 ändrade uppgifterna gav 0 fel (128 kort).
-- Mobil och dator med lösning: en för bred rad i 1.91 är delad. Därefter inga breda rader.
+- Mobil och dator med lösning: en för bred rad i 1.91 är delad. Därefter tre för breda rader i 1.101, 1.103a och 1.103b är delade. Därefter inga breda rader.
 - Validatorn gav inga nya fynd (51 och 139).
 - Testerna som läser Ma1-banken ger samma resultat som före ändringen.
 
 Nästa: `formler`.
+
+## `formler` (92 uppgifter, 2026-12-21)
+
+Byggskript: `tools/bygg-fas5-ma1-formler-2026-12-21.py`. 44 av 92 uppgifter är ändrade.
+
+- 29 facit saknade rubriker eller steg: 1.04, 1.32–1.35, 1.39, 1.97–1.99, 1.101, 1.104, 1.168–1.171, 1.173, 1.174,
+  1.193, 1.194, 1.208, 1.209, 1.215, 1.220, 1.438, 1.442, 1.444, 1.446, 1.1054 och 1.1055. De har nu steglistor där
+  formeln står i en rubrik, till exempel ”Ohms lag: \(U=IR\). Dela båda leden med \(I\)”, följd av insättning och svarsrad.
+- 1.1050–1.1053 hade mallrubriken ”Sätt in de kända värdena i formeln”. Rubriken säger nu vilken formel som används, och
+  uppgifterna har egna ledtrådar.
+- Huvudledtrådarna i 1.103 och 1.1668–1.1674 är byggda av delkortens ledtrådar (”a) …”), och delkorten i 1.1668–1.1671 och
+  1.1674 har egna ledtrådar.
+- Rader med `\qquad` i 1.36, 1.105, 1.175 och 1.1827 är delade i separata rader.
+- 1.446: ”Beräkna \(F\) med en decimal.” är nu ”Beräkna \(F\).”, och precisionen står i `kgInstruktion`.
+- 1.1827: ”han” är ersatt med ”teknikern” i uppgiften, delkortet och facit.
+- 1.1051 och 1.1672 är samma uppgift. De är inte ändrade, så användaren kan avgöra vilken som ska vara kvar.
+- Svaren är oförändrade.
+
+Kontroller:
+- `kg-fler.cjs` på de 44 ändrade uppgifterna gav 0 fel (61 kort).
+- Mobil och dator med lösning: tre för breda rader i 1.101, 1.103a och 1.103b är delade. Därefter inga breda rader.
+- Validatorn gav inga nya fynd (51 och 139).
+- Testerna som läser Ma1-banken ger samma resultat som före ändringen.
+
+Nästa: `ekv_problemlosning`.
