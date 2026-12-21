@@ -2588,3 +2588,32 @@ Kontroller:
 - Låsta tester `fellogg-2026-11-02-1319` och `ma1-digital-ekvationslosning-2026-10-25` går igenom.
 
 Nästa: `linjara_funktioner`.
+
+## `linjara_funktioner`, första delen: 2.06–2.329 (42 uppgifter, 2026-12-21)
+
+Skript: `tools/bygg-fas5-ma1-linjara-funktioner-a-2026-12-21.py`. 36 av 42 uppgifter ändrade. Området har 117
+uppgifter; 2.823–2.878 är serien från 2026-12-18.
+
+- Alla svar är omräknade (bland annat 2.107 djupet vid midnatt, 2.111 b \(u=150/3{,}35\approx44{,}8\), 2.151
+  \(g(8)=0{,}75\) och 2.248 de två möjliga funktionerna). Inga svar behövde rättas.
+- Facit som var löpande text, ofta med ”Steg 1:” eller ”Så läser du av det:”, är nu steglistor: 2.06, 2.30, 2.108,
+  2.111, 2.112, 2.146, 2.147, 2.149–2.152, 2.154, 2.155, 2.236, 2.248, 2.256, 2.266 och 2.320–2.329. Rubrikerna säger
+  vad som händer, till exempel ”Termen \(0{,}40i\) finns i båda leden och tar ut varandra” och ”Vinkelräta linjer:
+  \(k_f\cdot k_g=-1\)”. Riktningskoefficienten skrivs ut som \(k=\frac{\Delta y}{\Delta x}\) där den används.
+- 2.151 räknar \(g\) med \(m\) i stället för formen \(\frac12(x-6{,}5)\), som eleverna inte har mött.
+- Delkort med samma ledtråd i alla delar (2.111, 2.112, 2.149, 2.256, 2.109 a) har fått egna. I 2.29, 2.31, 2.107,
+  2.113, 2.115, 2.153 och 2.254 var huvudledtråden en kopia av ledtråden i a). Den byggs nu av delkortens ledtrådar.
+- Breda rader i uppgiftstexten (2.111 och 2.147 med `\qquad`) och i facit (2.109, 2.239, 2.155) är delade.
+- 2.259 hade mallrubriken ”Räta linjens ekvation: … där \(m\) är skärningen med y-axeln”. Den säger nu vad 72 och 6,5
+  betyder.
+- Orörda: 2.106, 2.110, 2.114, 2.148, 2.243 och 2.328, som redan följde facitmallen. Svaren är oförändrade.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (62 kort).
+- Lösningarna visades på mobil och dator. Fyra breda rader hittades och delades; inga rader är nu för breda. 2.111 b
+  är granskad i mobilbild.
+- Validatorn gav inga nya fynd (51 och 139).
+- Låsta tester (`ma1-funktionstermer`, `ma1-xy`, `pq-formeln`, `rena-uppgifter`, `svarsetiketter` med flera) går
+  igenom.
+
+Nästa: `linjara_funktioner`, andra delen (2.409–2.764 och 8.10).

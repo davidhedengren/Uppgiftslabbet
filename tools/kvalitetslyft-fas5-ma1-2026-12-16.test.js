@@ -1765,3 +1765,23 @@ test('grafisk_ekvationslosning (2.242–2.645, 6.12–6.72): egna ledtrådar i d
   }
   for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
 });
+
+test('linjara_funktioner (2.06–2.329): steglistor med rubriker och egna ledtrådar i delkorten', () => {
+  const ids = ['2.06', '2.29', '2.30', '2.31', '2.106', '2.107', '2.108', '2.109', '2.110', '2.111', '2.112', '2.113', '2.114',
+    '2.115', '2.146', '2.147', '2.148', '2.149', '2.150', '2.151', '2.152', '2.153', '2.154', '2.155', '2.236', '2.239', '2.243',
+    '2.248', '2.254', '2.256', '2.259', '2.266', '2.320', '2.321', '2.322', '2.323', '2.324', '2.325', '2.326', '2.327', '2.328', '2.329'];
+  const lt = new Map();
+  for (const id of ids) {
+    const q = bank.find(x => x.id === id);
+    assert.equal(q.omr, 'linjara_funktioner', id);
+    assert.doesNotMatch(q.t, /\\qquad/, id);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.match(s, /facit-rubrik/, id);
+      assert.doesNotMatch(s, /Steg 1:|Så läser du av det|\\qquad|\\quad\\Rightarrow/, id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/<li><p class="facit-rubrik">/g) || []).length, id);
+      const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(id + (d.etikett || '')));
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+});
