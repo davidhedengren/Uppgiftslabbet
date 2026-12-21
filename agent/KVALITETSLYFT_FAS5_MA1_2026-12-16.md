@@ -2895,4 +2895,27 @@ Kontroller:
 
 Området `exponentialfunktioner` (52 uppgifter) är nu klart.
 
-Nästa: `potensfunktioner` (54 uppgifter).
+Nästa: `potensfunktioner` (54 uppgifter), se nedan.
+
+## `potensfunktioner`, första delen: 2.10–2.365
+
+Byggskript: `tools/bygg-fas5-ma1-potensfunktioner-a-2026-12-21.py`. Alla 26 uppgifter är ändrade, och svaren är
+desamma. Området finns bara i Ma1b och Ma1c.
+
+- Mallrubrikerna ”Sätt in x-värdet i funktionsuttrycket”, ”Gör samma sak i båda leden”, ”Sätt in punkten” och ”När
+  \(x\) multipliceras med \(t\) multipliceras \(Cx^a\) med \(t^a\)” är ersatta med rubriker för varje uppgift, till
+  exempel ”Exponenten 0,5: \(y\) multipliceras med kvadratroten ur faktorn”.
+- ”Nyckelidé:”, ”Steg 1:”, \(\Rightarrow\)- och \(\qquad\)-kedjor är borta. 2.353, 2.354 och 2.360 har fått en
+  svarsrad, och i 2.199 står kontrollen nu före svaret.
+- Delkorten i 2.194 och 2.195 hade samma ledtråd, och 2.350 och 2.352 hade samma ledtråd. Alla har nu egna.
+- 2.356 sa ”Eleven har glömt”; nu ”Tilde har glömt”. Flervalet 2.40 förklarar båda alternativen.
+- \(x\)- och \(y\)-värdet i 2.362–2.365 är matematik. De fyra uppgifterna har fortfarande samma text med olika
+  exponenter; de är kvar som de är.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (38 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma1-sviten går igenom. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `potensfunktioner`, andra delen (2.407–2.611, 28 uppgifter).

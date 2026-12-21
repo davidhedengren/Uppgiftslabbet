@@ -2026,3 +2026,25 @@ test('exponentialfunktioner (2.401–2.547): steglistor, egna ledtrådar och avr
   assert.doesNotMatch(k547.s, /2\^\{1\/3\}/);
   assert.doesNotMatch(bank.find(x => x.id === '2.453').s, /sqrt\[4\]/);
 });
+
+test('potensfunktioner (2.10–2.365): rubriker för varje uppgift, svarsrad och egna ledtrådar i delkorten', () => {
+  const ids = ['2.10', '2.40', '2.41', '2.42', '2.194', '2.195', '2.196', '2.197', '2.198', '2.199', '2.350', '2.351',
+    '2.352', '2.353', '2.354', '2.355', '2.356', '2.357', '2.358', '2.359', '2.360', '2.361', '2.362', '2.363', '2.364',
+    '2.365'];
+  const lt = new Map();
+  for (const id of ids) {
+    const q = bank.find(x => x.id === id);
+    assert.equal(q.omr, 'potensfunktioner', id);
+    assert.match(q.s, /<strong>Svar:<\/strong>/, id);
+    assert.doesNotMatch(q.t, /(^|[\s>])[xy](?=[\s<?.,-])/, id);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.match(s, /facit-rubrik/, id);
+      assert.doesNotMatch(s, /Nyckelidé|Steg 1:|\\Rightarrow|\\qquad|\\quad|Eleven|Sätt in x-värdet i funktionsuttrycket|Gör samma sak i båda leden|Sätt in punkten<|När \\\(x\\\) multipliceras med \\\(t\\\)/, id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/<li><p class="facit-rubrik">/g) || []).length, id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(id + (d.etikett || ''))); }
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+  assert.ok(bank.find(x => x.id === '2.199').s.indexOf('Kontroll') < bank.find(x => x.id === '2.199').s.indexOf('Svar:'));
+});
