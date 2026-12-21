@@ -507,3 +507,23 @@ test('tillämpningar (1.37–1.326): steglistor med kontroll, samma variabler i 
   assert.deepEqual(id('1.315').rättSvar, [[6, 8, 16, 1], null]);
   assert.deepEqual(id('1.271').rättSvar, [13, 120, 406]);
 });
+
+test('tillämpningar (1.951–1.968, 6.04, 1.1200–1.1207): inga mallrubriker eller gathered, namn i stället för han och hon', () => {
+  const ids = ['6.04'];
+  for (let n = 951; n <= 968; n++) ids.push(`1.${n}`);
+  for (let n = 1200; n <= 1207; n++) ids.push(`1.${n}`);
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'ekvationssystem_tillampningar', x);
+    granskat(q);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\qquad|gathered|en obekant för varje okänd storhet|Sätt in värdet i en av ekvationerna|Substitutionsmetoden: sätt in|facit-rubrik">Kontroll<\/p>/, x);
+    assert.doesNotMatch(q.ledtrad, /(?<![\wåäöÅÄÖ\\(])[xylmab] (=|\+|med)|för x km|längre repet a\b/, x);
+  }
+  assert.doesNotMatch(id('1.961').t, /\bHan\b/);
+  assert.doesNotMatch(id('1.968').t, /\bhon\b/);
+  assert.deepEqual(id('1.1206').rättSvar, [200, 100]);
+  assert.deepEqual(id('6.04').rättSvar, [9, 8]);
+  assert.equal(id('1.1200').rättSvar, 150);
+});

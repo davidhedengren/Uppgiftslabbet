@@ -675,4 +675,26 @@ Kontroller:
 - Validatorn gav inga nya fynd.
 - Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
 
-Nästa: `ekvationssystem_tillampningar` 1.951–1.968, 6.04 och 1.1200–1.1207.
+Nästa: `ekvationssystem_tillampningar` 1.951–1.968, 6.04 och 1.1200–1.1207, se nedan.
+
+## `ekvationssystem_tillampningar`, andra delen: 1.951–1.968, 6.04 och 1.1200–1.1207
+
+Byggskript: `tools/bygg-fas5-ma2-ekvationssystem-tillampningar-b-2026-12-21.py`. Alla 27 uppgifter är omskrivna, och
+svaren och flervalen är desamma. Linjerna i figuren i 1.963 är kontrollerade (A: \(y=50+2x\), B: \(y=10+6x\)).
+
+- Facit var rader utan rubriker eller hade mallrubriker (”Ställ upp ett ekvationssystem med en obekant för varje
+  okänd storhet”, ”Sätt in värdet i en av ekvationerna”), ⇒-kedjor och `gathered`. Nu börjar facit med vad
+  variablerna står för. Rubrikerna säger vad som jämförs, till exempel ”Det andra köpet har ett dubbelrum mer”.
+- Flervalen 1.951, 1.958, 1.966 och 1.1202 förklarar varför varje ekvation i det rätta systemet stämmer.
+- 6.04 resonerar utifrån ”om alla vore tvåhjuliga” och visar sedan samma räkning med ekvationerna.
+- 1.1203 adderar och subtraherar köpen. 1.1206 visar de nya priserna i kontrollen.
+- 1.961 och 1.968 säger Malte och Sara i stället för han och hon.
+- Ledtrådarna skriver variablerna som matematik.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (27 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `ekvationssystem_tillampningar` 1.1657–1.1688.
