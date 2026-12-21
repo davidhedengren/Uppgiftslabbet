@@ -261,3 +261,19 @@ test('substitutionsmetoden (1.26–1.341): steglistor med insättningen i rubrik
   assert.deepEqual(id('1.235').rättSvar, ['\\frac{17}{9}', '- \\frac{7}{9}']);
   assert.deepEqual(id('1.154').rättSvar, ['5', '-3']);
 });
+
+test('substitutionsmetoden (1.900–1.1214): rubriken säger vad som sätts in var, inga mallrubriker', () => {
+  const ids = ['1.1208', '1.1209', '1.1210', '1.1211', '1.1212', '1.1213', '1.1214'];
+  for (let n = 900; n <= 917; n++) ids.push(`1.${n}`);
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'substitutionsmetoden', x);
+    granskat(q);
+    assert.doesNotMatch(q.s, /sätt in uttrycket för den ena variabeln|Sätt in värdet i en av ekvationerna|\\Rightarrow|aligned/, x);
+    assert.doesNotMatch(q.ledtrad, /(?<![\wåäöÅÄÖ\\(])[xy] = |[xy]-term|\b2x från/, x);
+  }
+  assert.doesNotMatch(id('1.904').t, /får hon/);
+  assert.ok(id('1.1213').alternativ.some((a) => a.txt === 'Lisa har räknat fel'));
+  assert.deepEqual(id('1.1210').rättSvar, [2, -1]);
+  assert.deepEqual(id('1.1212').rättSvar, [3, 7]);
+});

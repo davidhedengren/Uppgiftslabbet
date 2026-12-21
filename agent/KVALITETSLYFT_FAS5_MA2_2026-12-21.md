@@ -326,4 +326,30 @@ Kontroller:
 - Validatorn gav inga nya fynd.
 - Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
 
-Nästa: `substitutionsmetoden`, andra delen (1.900–1.917 och 1.1208–1.1214).
+Nästa: `substitutionsmetoden`, andra delen (1.900–1.917 och 1.1208–1.1214), se nedan.
+
+## `substitutionsmetoden`, andra delen: 1.900–1.917 och 1.1208–1.1214
+
+Byggskript: `tools/bygg-fas5-ma2-substitutionsmetoden-b-2026-12-21.py`. Alla 25 uppgifter är ändrade, och svaren
+är desamma.
+
+- 1.900–1.917 hade två mallrubriker i nästan alla facit:
+  - ”Substitutionsmetoden: sätt in uttrycket för den ena variabeln i den andra ekvationen”;
+  - ”Sätt in värdet i en av ekvationerna”.
+  Nu säger rubriken vilket uttryck som sätts in i vilken ekvation, till exempel ”Substitutionsmetoden: byt \(y\)
+  mot \(x+1\) i \(x+y=7\)”. ⇒-kedjorna är delade i en rad per steg.
+- 1.906, 1.910 och 1.916 förklarar parentesen, valet av variabel och kontrollen i egna steg.
+- 1.1208–1.1214: aligned-block och rubriker som ”x tar ut varandra” är utbytta. Kontrollerna i 1.1210 och 1.1212
+  står på formelrader.
+- Rubrikerna ”Pq-formeln: …” och ”Sätt in p och q” finns kvar i 1.1210 och 1.1212, eftersom
+  `tools/ma2-pq-metod-2026-11-04.test.js` kräver dem.
+- 1.904 säger ”Alva” och svarsalternativet i 1.1213 ”Lisa har räknat fel” i stället för ”hon”.
+- Ledtrådarna har formler som matematik.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (25 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `substitutionsmetoden`, sista delen (1.1593–1.1624).
