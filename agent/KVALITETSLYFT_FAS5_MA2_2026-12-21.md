@@ -81,4 +81,29 @@ Kontroller:
 
 Området `rata_linjens_ekvation` (114 uppgifter, 112 ändrade) är klart.
 
-Nästa: `linjara_representationer` (84 uppgifter), andra området i kortet Räta linjen.
+Nästa: `linjara_representationer` (84 uppgifter), andra området i kortet Räta linjen, se nedan.
+
+## `linjara_representationer`, första delen: 1.12–1.689
+
+Byggskript: `tools/bygg-fas5-ma2-linjara-representationer-a-2026-12-21.py`. Alla 23 uppgifter är ändrade, och svaren
+är desamma.
+
+- Facit fick rubriker med formeln, till exempel ”Riktningskoefficienten: \(k=\dfrac{y_2-y_1}{x_2-x_1}\)”. ⇒-kedjor
+  och meningar utan innehåll (”Det ger riktningskoefficienten och därefter kan konstanttermen bestämmas.”) är borta.
+- 1.684–1.689 och 1.234 hade facit i löpande text och är nu steglistor.
+- Fyra uppgifter hade samma ledtråd (”… förändringen i y proportionell mot förändringen i x …”). De har nu egna
+  ledtrådar, och delkorten i 1.12 och 1.123 har fått ledtrådar.
+- Delfacit a) i 1.104 och 1.123 räknar inte längre ut \(k\), som är svaret på b).
+- 1.233 löses med pq-formeln (\(p=-13\), \(q=36\), \(a=4\) eller \(a=9\)) i stället för en gissad faktorisering.
+  1.265 är kortare.
+- Tre rader var bredare än mobilskärmen (\(f(8)\) i 1.12, pq-raden i 1.233 och \(K(5)\) i 1.234) och är delade.
+- Ledtrådarna i 1.104 och 1.234 behåller orden ”riktningskoefficienten” och ”oberoende”, som
+  `delledtradar-2026-11-02.test.js` kräver.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (33 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma fyra kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `linjara_representationer`, andra delen (1.1048–1.1060, 1.1132–1.1141 och 1.1235–1.1240).

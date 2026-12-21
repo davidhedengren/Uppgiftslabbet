@@ -84,3 +84,21 @@ test('rata_linjens_ekvation (1.1369–1.1432): en formelrad per steg, rubriker f
   assert.deepEqual(id('1.1432').rättSvar, [-1, -0.25]);
   assert.equal(id('1.1397').rättSvar, 132);
 });
+
+test('linjara_representationer (1.12–1.689): rubriker, egna ledtrådar och pq-formeln i 1.233', () => {
+  const ids = ['1.12', '1.13', '1.15', '1.55', '1.76', '1.104', '1.112', '1.123', '1.207', '1.216', '1.232', '1.233',
+    '1.234', '1.265', '1.266', '1.267', '1.340', '1.684', '1.685', '1.686', '1.687', '1.688', '1.689'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'linjara_representationer', x);
+    granskat(q);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.doesNotMatch(q.ledtrad, /proportionell mot förändringen/, x);
+  }
+  assert.match(id('1.233').s, /pq-formeln/);
+  // Delfacit a) räknar inte ut k, som är en del av svaret på b).
+  assert.doesNotMatch(id('1.104').spelDelar[0].s, /k=/);
+  assert.doesNotMatch(id('1.123').spelDelar[0].s, /k=/);
+  assert.deepEqual(id('1.12').rättSvar, ['f(x)=-2x+5', -11]);
+  assert.deepEqual(id('1.340').rättSvar, [7, 26]);
+});
