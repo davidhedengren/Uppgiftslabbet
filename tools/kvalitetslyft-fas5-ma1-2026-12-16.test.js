@@ -2109,3 +2109,26 @@ test('jamfora_modeller (2.532–2.544, 6.06–6.41): egna ledtrådar, inga enhet
   }
   for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
 });
+
+test('jamfora_modeller (6.53–6.140, 8.19): rubriker och svarsrad, grafisk lösning i 6.88 och inget ord extrapolera', () => {
+  const ids = ['6.53', '6.54', '6.55', '6.56', '6.57', '6.58', '6.59', '6.60', '6.61', '6.62', '6.83', '6.84', '6.85',
+    '6.86', '6.87', '6.88', '6.89', '6.90', '6.91', '6.92', '6.133', '6.140', '8.19'];
+  for (const id of ids) {
+    const q = bank.find(x => x.id === id);
+    assert.equal(q.omr, 'jamfora_modeller', id);
+    assert.match(q.s, /<strong>Svar:<\/strong>/, id);
+    assert.doesNotMatch(JSON.stringify(q), /extrapol|interpol/i, id);
+    if (q.kurs.includes('1a')) assert.doesNotMatch(q.t + q.s + q.ledtrad, /riktningskoefficient|funktionsvärde|funktionsuttryck/i, id);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.match(s, /facit-rubrik/, id);
+      assert.doesNotMatch(s, /\\Rightarrow|\\qquad|&[lg]t;/, id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/<li><p class="facit-rubrik">/g) || []).length, id);
+    }
+  }
+  const q88 = bank.find(x => x.id === '6.88');
+  assert.match(q88.s, /<svg/);
+  assert.match(q88.s, /pq-formeln/);
+  assert.equal(q88.geogebra, true);
+  assert.match(bank.find(x => x.id === '8.19').t, /<table class="data">/);
+});

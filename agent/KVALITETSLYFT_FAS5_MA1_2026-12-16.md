@@ -2986,6 +2986,30 @@ Kontroller:
 - Validatorn gav inga nya fynd.
 - Hela Ma1-sviten går igenom. Det nya testblocket fallerar på den gamla versionen.
 
-Nästa: `jamfora_modeller`, tredje delen (6.53–6.62, 6.83–6.92, 6.133, 6.140 och 8.19, 23 uppgifter). Ordet
-extrapolation i 6.59, 6.60 och 6.84 ska bort enligt användarbeslutet 2026-10-22, och olikheten i 6.88 ska lösas
-grafiskt.
+Nästa: `jamfora_modeller`, tredje delen (6.53–6.62, 6.83–6.92, 6.133, 6.140 och 8.19, 23 uppgifter), se nedan.
+
+## `jamfora_modeller`, tredje delen: 6.53–6.140 och 8.19
+
+Byggskript: `tools/bygg-fas5-ma1-jamfora-modeller-c-2026-12-21.py`. Alla 23 uppgifter är ändrade, och svaren är
+desamma.
+
+- Ordet extrapolation är borta (användarbeslut 2026-10-22). I 6.59 säger det rätta alternativet nu att temperaturen
+  kan följa ett annat mönster senare på dagen, så att modellen är osäker långt utanför de tre timmar då den mättes;
+  facit visar \(T(24)=68\). Ledtrådarna i 6.60 och 6.84 är omskrivna på samma sätt.
+- Olikheten i 6.88 löses grafiskt: parabeln \(x(40-2x)\) och den streckade linjen \(y=150\) skär varandra i
+  \(x=5\) och \(x=15\). pq-formeln på \(x^2-20x+75=0\) står som alternativ.
+- 6.58 har ett alternativ med GeoGebra (\(x\approx13{,}2\)) efter prövningen.
+- Tabellen i 8.19 har klassen `data`, som de andra värdetabellerna.
+- Flervalen förklarar varför de andra alternativen är fel, och mallrubriker är utbytta mot rubriker för uppgiften.
+- Två rader var bredare än mobilskärmen (P(13) och P(14) i 6.58 och differenserna i 8.19). Båda är delade.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (30 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma1-sviten går igenom. Det nya testblocket fallerar på den gamla versionen.
+
+Området `jamfora_modeller` (64 uppgifter) är nu klart, och därmed hela kapitel 2. Alla områden i Ma1a är genomlästa
+en gång.
+
+Nästa: Ma2c i `uppgifterma2.js`, område för område i planeringens ordning, enligt samma arbetssätt.
