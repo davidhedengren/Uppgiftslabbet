@@ -872,4 +872,31 @@ Kontroller:
 
 Området `konjugatregeln` är klart: 77 uppgifter, alla omskrivna.
 
-Nästa: `kvadreringsreglerna`.
+Nästa: `kvadreringsreglerna`, se nedan.
+
+## `kvadreringsreglerna`, första delen: 1.23–1.350
+
+Området har 81 uppgifter och görs i tre delar: 1.23–1.350 (22), 1.1015–1.1111 (27) och 1.1337–1.1368 (32).
+Byggskript: `tools/bygg-fas5-ma2-kvadreringsreglerna-a-2026-12-21.py`. Alla 22 uppgifter är omskrivna, och alla svar
+är omräknade och oförändrade.
+
+- Många steg saknade rubrik (”Utveckla vänsterledet:”, ”Alltså”, ”Då är”), och uträkningar stod i löptext eller i
+  facit-berakning-block. Nu står kvadreringsregeln utskriven i rubriken med vad \(a\) och \(b\) är; i 1.69 och 1.85,
+  där variabeln heter \(a\), används \(A\) och \(B\).
+- De tre termerna (kvadraten, dubbla produkten och den sista kvadraten) räknas ut var för sig, och koefficienterna
+  jämförs en i taget med en kontroll.
+- 1.69 angav rötterna \(a=2\) och \(a=\frac{22}{3}\) utan metod. Nu löses ekvationen med pq-formeln
+  (Ma2-undantaget i FACITMALL) och båda rötterna prövas.
+- 1.48 förklarar Leos två fel och visar med \(x=5\) att hans uttryck inte stämmer.
+- Delkorten i 1.46 har fått egna ledtrådar och rubriker. 1.309 och 1.350 har delade facit med rubriker för varje del.
+- Ledtrådarna är skrivna för varje uppgift i stället för de gemensamma meningarna ”Jämför uttrycket med någon av
+  kvadreringsreglerna …” (sju uppgifter) och ”Leta efter en kvadreringsregel eller konjugatregeln …” (tre uppgifter).
+- ”Endast svar krävs.” är borttaget ur 1.222.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (24 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `kvadreringsreglerna` 1.1015–1.1111.

@@ -641,3 +641,19 @@ test('konjugatregeln (1.1273–1.1304): specifika rubriker, inga aligned eller �
   for (const x of ['1.1295', '1.1296', '1.1303']) assert.doesNotMatch(id(x).ledtrad, / a och b| a² − b²|emellan de två udda talen n\./, x);
   assert.deepEqual(id('1.1303').rättSvar, [49, 51]);
 });
+
+test('kvadreringsreglerna (1.23–1.350): regeln i rubriken, inga steg utan rubrik, egna ledtrådar', () => {
+  const ids = ['1.23', '1.24', '1.40', '1.43', '1.46', '1.48', '1.49', '1.69', '1.85', '1.95', '1.135', '1.212', '1.222',
+    '1.249', '1.250', '1.251', '1.252', '1.309', '2.668', '2.669', '2.673', '1.350'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'kvadreringsreglerna', x);
+    const steg = q.s.split('<li>').length - 1;
+    assert.equal((q.s.match(/facit-rubrik/g) || []).length, steg, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\qquad|aligned|gathered|facit-berakning|Alltså/, x);
+    assert.doesNotMatch(q.ledtrad, /Jämför uttrycket med någon av kvadreringsreglerna|Leta efter en kvadreringsregel/, x);
+    assert.doesNotMatch(q.t, /Endast svar/, x);
+  }
+  for (const d of id('1.46').spelDelar) assert.ok(d.ledtrad && /facit-rubrik/.test(d.s), d.etikett);
+  assert.match(id('1.69').s, /pq-formeln/);
+});
