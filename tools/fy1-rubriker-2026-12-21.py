@@ -6,6 +6,8 @@ Texten står i tools/fy1-rubriker-<område>-2026-12-21.txt, skriven för hand ko
   ? / ?a             ny ledtråd för hela kortet / för del a
   d a c              delkorten hör till del a och c (utan raden: alla delar i ordning)
   a)                 del a (kort utan delar saknar raden)
+  ihop               uppgiften har inga bokstäver men flera delkort. a), b) … är delkorten, och arbetsbladet
+                     får alla steg i följd med ett enda svar (= före a, annars det gamla)
   # rubrik           nytt steg enligt agent/FACITMALL.md
   $ formel           facit-matte. 0,45 blir 0{,}45, 30 000 blir 30\,000 och ~kg·m/s en enhet
   text               stycke, [F] är facits gamla figur, <table… en färdig tabell
@@ -63,6 +65,9 @@ def las(fil):
         if m := re.fullmatch(r'\?([a-h]?) (.+)', rad):
             k['led'][m.group(1)] = m.group(2)
             continue
+        if rad == 'ihop':
+            k['ihop'] = True
+            continue
         if re.fullmatch(r'd( [a-h])+', rad):
             k['delkort'] = rad[2:].split()
             continue
@@ -114,9 +119,11 @@ def bygg(q, k):
     gamla = SVAR.findall(q['s'])
     # Steg före a) gäller alla delar. De står en gång på arbetsbladet och först i varje delkort.
     gemensam = k['delar'].pop('') if len(k['delar']) > 1 and '' in k['delar'] else {'steg': []}
-    assert 'svar' not in gemensam and '[F]' not in repr(gemensam), (q['id'], 'gemensam del')
+    ihop = k.get('ihop')
+    assert ihop or 'svar' not in gemensam and '[F]' not in repr(gemensam), (q['id'], 'gemensam del')
     # Kort med a) och b) men utan delkort kan ha haft ett enda svar för allt. Då måste varje del få ett nytt.
-    assert len(gamla) == len(k['delar']) or all('svar' in d for d in k['delar'].values()), (q['id'], 'delar', len(gamla), list(k['delar']))
+    assert not ihop or len(gamla) == 1 or 'svar' in gemensam, (q['id'], 'ihop utan svar')
+    assert (not ihop and len(gamla) == len(k['delar'])) or all('svar' in d for d in k['delar'].values()), (q['id'], 'delar', len(gamla), list(k['delar']))
     delar, delkort = [], k.get('delkort') or list(k['delar'])
     assert not q.get('spelDelar') or len(q['spelDelar']) == len(delkort), (q['id'], 'delkort', len(q['spelDelar']))
     for i, (m, d) in enumerate(k['delar'].items()):
@@ -131,7 +138,11 @@ def bygg(q, k):
             eget = SVAR.findall(kort['s']) if kort.get('alternativ') and 'delsvar' not in d else []
             kort['s'] = ('<div class="facit-v2 facit-stegvis">' + lista({'steg': gemensam['steg'] + d['steg']}, figurer)
                          + svarsrad(text(d.get('delsvar', eget[0] if len(eget) == 1 else svar))) + '</div>')
-    q['s'] = '<div class="facit-v2 facit-stegvis">' + (lista(gemensam, []) if gemensam['steg'] else '') + ''.join(delar) + '</div>'
+    if ihop:
+        alla = {'steg': gemensam['steg'] + [x for d in k['delar'].values() for x in d['steg']]}
+        q['s'] = '<div class="facit-v2 facit-stegvis">' + lista(alla, figurer) + svarsrad(text(gemensam['svar'] if 'svar' in gemensam else gamla[0])) + '</div>'
+    else:
+        q['s'] = '<div class="facit-v2 facit-stegvis">' + (lista(gemensam, []) if gemensam['steg'] else '') + ''.join(delar) + '</div>'
     for m, t in k['led'].items():
         ny = '<p>' + text(t) + '</p>'
         if m:

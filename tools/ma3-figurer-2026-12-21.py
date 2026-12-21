@@ -100,7 +100,7 @@ def diagram(kurvor, xr, yr, xsteg, ysteg, namn, xnamn, ynamn, fyll=None, extra=(
     ut += [f'<line x1="{V}" y1="{Y(max(0, yr[0]))}" x2="{H}" y2="{Y(max(0, yr[0]))}" stroke="#2B2527" stroke-width="1.5"/>',
            f'<line x1="{X(0)}" y1="{O}" x2="{X(0)}" y2="{N}" stroke="#2B2527" stroke-width="1.5"/>']
     en = len(xnamn) == 1
-    ut.append(ord_(H + 10, Y(0) + 4, xnamn, kursiv=True) if en else ord_(H, N + 34, xnamn, ankare='end'))
+    ut.append(ord_(H + 10, Y(max(0, yr[0])) + 4, xnamn, kursiv=True) if en else ord_(H, N + 34, xnamn, ankare='end'))
     ut.append(ord_(X(0), 22, ynamn, kursiv=len(ynamn) < 6, ankare='middle' if len(ynamn) < 6 else 'start'))
     for p, farg, etikett, (ex, ey) in kurvor:
         ut.append(f'<path d="{bana(p)}" fill="none" stroke="{farg}" stroke-width="2.5"/>')

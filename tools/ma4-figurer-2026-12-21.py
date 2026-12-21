@@ -10,7 +10,7 @@ import os
 import re
 import sys
 from fractions import Fraction
-from math import cos, pi, sin
+from math import cos, exp, log, pi, sin
 HÄR = os.path.dirname(os.path.abspath(__file__))
 spec = importlib.util.spec_from_file_location('ma3figurer', os.path.join(HÄR, 'ma3-figurer-2026-12-21.py'))
 ma3 = importlib.util.module_from_spec(spec)
@@ -60,6 +60,15 @@ def pigraf(f, till, steg, yr, namn, etikett, streckad=None, medellinje=None):
     return ram(380, N + 30, namn, *ut)
 
 
+
+def modell(kurvor, niva, till, xsteg, yr, ysteg, namn):
+    """Modeller som funktion av tiden 0 ≤ t ≤ till. kurvor: (funktion, etikett, plats), niva: (värde, etikett, plats) för en vågrät linje."""
+    linjer = [(ma3.punkter(f, 0, till, 240), farg, e, p) for (f, e, p), farg in zip(kurvor, (RÖD, BLÅ))]
+    if niva:
+        linjer.append(([(0, niva[0]), (till, niva[0])], BLÅ, niva[1], niva[2]))
+    return ma3.diagram(linjer, (0, till), yr, xsteg, ysteg, namn, 't', 'y')
+
+
 F = Fraction
 FACIT = {
     '1.161': pigraf(lambda x: sin(x / 2), 4, 1, (-1, 1), 'Graf till y = sin(x/2) med perioden 4π.', 'y = sin(x/2)'),
@@ -82,8 +91,31 @@ FACIT = {
     '1.276': pigraf(lambda x: 2 * cos(2 * x) - 1, 2, F(1, 2), (-3, 1), 'Graf till y = 2 cos 2x − 1 med medellinjen y = −1.', 'y = 2 cos 2x − 1', medellinje=-1),
     '1.295': pigraf(lambda x: 2 * sin(x), 2, F(1, 2), (-2, 2), 'Graf till y = 2 sin x och, streckad, y = sin x.', 'y = 2 sin x', (sin, 'y = sin x')),
     '1.296': pigraf(lambda x: cos(2 * x), 2, F(1, 4), (-1, 1), 'Graf till y = cos 2x med perioden π.', 'y = cos 2x'),
+    '1.336': modell([(lambda t: 2.8 + 1.1 * sin(pi / 6 * (t - 1.5)), 'd(t)', (9, 3.95))], (3.4, '3,4 m', (20, 3.5)), 24, 4, (1, 4.5), 0.5,
+                    'Vattendjupet under ett dygn och linjen y = 3,4. Djupet är större än 3,4 m i två intervall.'),
+    '1.337': modell([(lambda t: 12.4 + 5.2 * sin(2 * pi / 365 * (t - 80)), 'L(t)', (225, 17.6))], (16, '16 h', (20, 16.4)), 365, 73, (6, 20), 2,
+                    'Antalet soltimmar under ett år och linjen y = 16. Grafen ligger över linjen mellan två dagar.'),
+    '1.339': modell([(lambda t: 8 + 10 * sin(2 * pi / 365 * (t - 100)), 'T₁', (150, 17.5)), (lambda t: 5 + 13 * sin(2 * pi / 365 * (t - 115)), 'T₂', (250, 16.5))],
+                    None, 365, 73, (-10, 20), 5, 'Temperaturerna T₁ och T₂ under ett år. Graferna skär varandra två gånger.'),
+    '1.340': modell([(lambda t: 1.6 + 0.9 * sin(0.7 * t) + 0.3 * sin(1.4 * t), 'H(t)', (2.6, 2.6))], None, 9, 1, (0, 3), 0.5,
+                    'Våghöjden under 9 sekunder. Den är som störst efter drygt 1,6 sekunder.'),
+    '1.500': modell([(lambda t: sin(pi * t / 6), '12 h', (15, 1.12)), (lambda t: sin(pi * t / 9), '18 h', (22.5, 1.12))], None, 36, 6, (-1.5, 1.5), 0.5,
+                    'Två sinuskurvor med samma medellinje och amplitud. Den ena har perioden 12 h och den andra 18 h.'),
+    '2.722': modell([(lambda t: 18 + 7 * sin(pi * t / 12), 'T(t)', (9.5, 24.2))], (22, '22 °C', (18, 22.5)), 24, 4, (10, 26), 2,
+                    'Temperaturen under ett dygn och linjen y = 22. Grafen ligger över linjen i ett intervall.'),
+    '2.279': ma3.diagram([(ma3.punkter(lambda x: sin(x * x / 3 + 0.5 * x), 0, 4, 240), RÖD, 'y = h(x)', (1.5, 1.08)), ([(0, 0.6), (4, 0.6)], BLÅ, 'y = 0,6', (2.9, 0.67))],
+                         (0, 4), (-1, 1.25), 0.5, 0.25, 'Grafen till h och linjen y = 0,6 för 0 ≤ x ≤ 4. De skär varandra tre gånger.', 'x', 'y'),
+    '2.110': ma3.diagram([(ma3.punkter(lambda x: log(x) - x / 3, 0.3, 8, 300), RÖD, 'h(x) = ln x − x/3', (4.2, 0.32))], (0, 8), (-1.5, 0.5), 1, 0.5,
+                         'Grafen till h(x) = ln x − x/3. Den skär x-axeln två gånger och har sitt största värde vid x = 3.', 'x', 'y'),
+    '2.278': ma3.diagram([(ma3.punkter(lambda x: exp(-x / 2) * (2 * x - x * x / 2), 0, 5, 240), RÖD, 'y = f′(x)', (2.75, 0.8)), ([(0, 0.5), (5, 0.5)], BLÅ, 'y = 0,5', (4.2, 0.56))],
+                         (0, 5), (-0.25, 1), 1, 0.25, 'Grafen till f′ och linjen y = 0,5. De skär varandra två gånger.', 'x', 'y'),
 }
 NYA = {
+    # 2.22 och 2.138 var samma uppgift
+    '2.138': ma3.diagram([([(-3 ** 0.5, 0), (-3 ** 0.5, 6), (3 ** 0.5, 6), (3 ** 0.5, 0)], BLÅ, '(x, 9 − x²)', (2.75, 6.1)),
+                          (ma3.punkter(lambda x: 9 - x * x, -3, 3), RÖD, 'y = 9 − x²', (1.7, 8.4))], (-4, 4), (0, 10), 1, 2,
+                         'Rektangel under parabeln y = 9 − x² med basen på x-axeln och symmetrisk kring y-axeln.', 'x', 'y',
+                         fyll=[(-3 ** 0.5, 0), (-3 ** 0.5, 6), (3 ** 0.5, 6), (3 ** 0.5, 0)]),
     '1.153': pigraf(lambda x: 2 * sin(x - pi / 3) + 1, 3, F(1, 3), (-1, 3), 'Sinuskurva med medellinjen y = 1 som passerar medellinjen uppåt vid x = π/3.', 'y = f(x)', medellinje=1),
     # A låg 0,3 till vänster om y-axeln
     '2.44': ma3.diagram([(ma3.punkter(lambda x: x * x, -2.4, 2.4), RÖD, 'y = x²', (-1.1, 5.2))], (-3, 3), (0, 6), 1, 1,
@@ -124,6 +156,30 @@ TEXT |= {
     '4.416': [(r'Bestäm alla z=a+bi som uppfyller \(z+\bar z=6\)', r'Bestäm alla \(z=a+bi\) som uppfyller \(z-\bar z=8i\)')],
     # Samma uppgift som 4.37
     '4.239': [(r'\frac{3+5i}{1+i}', r'\frac{7+i}{1+i}')],
+    # Hade samma deluppgifter som 2.40, 2.113, 2.120 och 2.148
+    '2.70': [(r'\ln(x^2+1)', r'\ln(x^3+1)'), (r'\ln(5-2x)', r'\ln(4-3x)'), ('e^{x^2}', 'e^{x^3}')],
+    '2.147': [(r'\ln(x-3)', r'\ln(x+4)'), (r'\ln(x^2-4)', r'\ln(x^2-9)')],
+    # Största värdet nås två gånger på 0 ≤ t ≤ 12
+    '1.340': [('under 12 sekunder', 'under 9 sekunder'), (r'\le t\le12.', r'\le t\le9.')],
+    # Lådan 30 cm × 20 cm fanns på fyra kort (2.121 har den kvar)
+    '2.131': [('30 cm × 20 cm', '40 cm × 25 cm')],
+    '2.457': [('30 cm × 20 cm', '24 cm × 15 cm'), ('med sidan x klipps', r'med sidan \(x\) klipps'), ('Bestäm x som', r'Bestäm det \(x\) som')],
+    '2.205': [('30 cm × 20 cm', '16 cm × 10 cm')],
+    # Samma uppgifter som 2.45, 2.22, 2.173, 2.97, 2.12 och 2.555
+    '2.251': [('1,0 liter', '0,33 liter')],
+    '2.138': [(r'\(y=12-x^2\)', r'\(y=9-x^2\)')],
+    '2.139': [('omkretsen 40 cm', 'omkretsen 60 cm')],
+    '2.242': [('12te^{-0{,}5t}', '12te^{-0{,}25t}')],
+    '2.260': [(r'\(y=12-x^2\)', r'\(y=27-x^2\)')],
+    '2.498': [(r'\(y=12-x^2\)', r'\(y=27-x^2\)')],
+    '2.529': [('omkretsen 20 cm', 'omkretsen 36 cm')],
+    # Samma uppgift som 2.101
+    '2.454': [(r'\(\sqrt{1+x^2}\) till \(1/(2\sqrt{1+x^2})\). Förklara exakt vilket', r'\((x^2+3)^5\) till \(5(x^2+3)^4\). Förklara vilket')],
+    '2.417': [(r'f\prime(0)', "f'(0)")],
+    '2.418': [(r'f\prime(0)', "f'(0)")],
+    '2.419': [(r'f\prime(', "f'(")],
+    '2.727': [('bestäm ungefär var grafen har tangentlutningen', 'bestäm var tangenten till grafen har lutningen')],
+    '2.262': [(r'\(x=e\)', r'\(x=e^2\)')],
     '4.418': [('Bestäm z om', r'Bestäm alla komplexa tal \(z\) som uppfyller')],
 }
 

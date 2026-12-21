@@ -1,0 +1,683 @@
+## 2.30
+a)
+# Kedjeregeln: \(\left(e^u\right)'=e^u\cdot u'\)
+$ f'(x)=e^{3x-2}\cdot3=3e^{3x-2}
+b)
+# Kedjeregeln: \(\left(\ln u\right)'=\frac{u'}{u}\)
+$ g'(x)=\frac{(2x+5)'}{2x+5}=\frac{2}{2x+5}
+c)
+# Kedjeregeln: \(\left(\sin u\right)'=\cos u\cdot u'\)
+$ h'(x)=\cos(4x-1)\cdot4=4\cos(4x-1)
+d)
+# Kedjeregeln: \(\left(\cos u\right)'=-\sin u\cdot u'\)
+$ p'(x)=-\sin(x^2)\cdot2x=-2x\sin(x^2)
+## 2.31
+# Kedjeregeln: \(\left(\ln f(x)\right)'=\frac{f'(x)}{f(x)}\)
+$ g'(x)=\frac{f'(x)}{f(x)}
+# Läs av \(f(1)\) i figuren och använd tangentens lutning
+$ f(1)=2,\qquad f'(1)=1
+# Sätt in \(x=1\)
+$ g'(1)=\frac{f'(1)}{f(1)}=\frac12
+## 2.40
+a)
+# Kedjeregeln: \(\left(u^n\right)'=nu^{n-1}\cdot u'\)
+$ f'(x)=7(1-2x)^6\cdot(-2)=-14(1-2x)^6
+b)
+# Kedjeregeln: \(\left(e^u\right)'=e^u\cdot u'\)
+$ g'(x)=e^{x^2}\cdot2x=2xe^{x^2}
+c)
+# Kedjeregeln: \(\left(\ln u\right)'=\frac{u'}{u}\)
+$ h'(x)=\frac{(x^2+4)'}{x^2+4}=\frac{2x}{x^2+4}
+d)
+# Kedjeregeln: \(\left(\sin u\right)'=\cos u\cdot u'\)
+$ p'(x)=\cos(5x^2)\cdot10x=10x\cos(5x^2)
+## 2.93
+a)
+# Kedjeregeln: \(\left(u^n\right)'=nu^{n-1}\cdot u'\)
+$ 4(1+e^x)^3\cdot e^x=4e^x(1+e^x)^3
+b)
+# Kedjeregeln: \(\left(e^u\right)'=e^u\cdot u'\)
+$ e^{\sin x}\cdot(\sin x)'=e^{\sin x}\cos x
+c)
+# Skriv \(\sin^3x=(\sin x)^3\) och använd kedjeregeln
+$ 3(\sin x)^2\cdot(\sin x)'=3\sin^2x\cos x
+d)
+# Den yttre funktionen är \(u^5\) och den inre \(\ln x\)
+$ 5(\ln x)^4\cdot(\ln x)'=5(\ln x)^4\cdot\frac1x=\frac{5(\ln x)^4}{x}
+## 2.145
+a)
+# Sätt in \(f(x)\) i \(g\)
+$ g(f(x))=\ln(f(x))=\ln(x^2+1)
+b)
+# Derivera direkt: \(\left(\ln u\right)'=\frac{u'}{u}\)
+$ \left(\ln(x^2+1)\right)'=\frac{2x}{x^2+1}
+# Bestäm \(g'(f(x))\) och \(f'(x)\)
+$ g'(x)=\frac1x\quad\Rightarrow\quad g'(f(x))=\frac{1}{x^2+1}
+$ f'(x)=2x
+# Kedjeregeln: \(g'(f(x))\cdot f'(x)\)
+$ g'(f(x))\cdot f'(x)=\frac{1}{x^2+1}\cdot2x=\frac{2x}{x^2+1}
+## 2.174
+a)
+# Kedjeregeln: \(\left(\ln u\right)'=\frac{u'}{u}\)
+$ \frac{(1+x^2)'}{1+x^2}=\frac{2x}{1+x^2}
+b)
+# Kedjeregeln: \(\left(e^u\right)'=e^u\cdot u'\)
+$ e^{\sin x}\cdot(\sin x)'=e^{\sin x}\cos x
+c)
+# Kedjeregeln: \(\left(u^n\right)'=nu^{n-1}\cdot u'\)
+$ 4(2+e^x)^3\cdot e^x=4e^x(2+e^x)^3
+d)
+# Kedjeregeln: \(\left(\cos u\right)'=-\sin u\cdot u'\)
+$ -\sin(x^3)\cdot3x^2=-3x^2\sin(x^3)
+## 2.175
+# Bestäm tangentpunktens \(y\)-koordinat
+$ y(1)=\ln(2\cdot1+1)=\ln3
+# Derivera och bestäm tangentens lutning
+$ y'=\frac{2}{2x+1}
+$ y'(1)=\frac{2}{2\cdot1+1}=\frac23
+# Tangentens ekvation: \(y-y_1=k(x-x_1)\)
+$ y-\ln3=\frac23(x-1)
+$ y=\frac23x+\ln3-\frac23
+## 2.194
+a)
+# Kedjeregeln: \(\left(u^n\right)'=nu^{n-1}\cdot u'\)
+$ 4(1+x^2)^3\cdot2x=8x(1+x^2)^3
+b)
+# Kedjeregeln: \(\left(e^u\right)'=e^u\cdot u'\)
+$ e^{3x^2}\cdot6x=6xe^{3x^2}
+c)
+# Kedjeregeln: \(\left(\ln u\right)'=\frac{u'}{u}\)
+$ \frac{(1+x^3)'}{1+x^3}=\frac{3x^2}{1+x^3}
+d)
+# Kedjeregeln: \(\left(\cos u\right)'=-\sin u\cdot u'\)
+$ -\sin(2x-1)\cdot2=-2\sin(2x-1)
+## 2.282
+ihop
+= \(x\approx-1,220\) och \(x\approx1,220\). Lösningarna är symmetriska eftersom \(h(-x)=h(x)\).
+# Skriv om logaritmen: \(\ln a=b\) betyder \(a=e^b\)
+$ 2+e^{-x^2}=e^{0,8}
+$ e^{-x^2}=e^{0,8}-2\approx0,22554
+# Ta den naturliga logaritmen av båda leden
+$ -x^2=\ln(e^{0,8}-2)\approx-1,4893
+$ x\approx\pm1,220
+a)
+= \(x\approx-1,220\).
+b)
+= \(x\approx1,220\).
+c)
+# Symmetrin: \(h(-x)=h(x)\)
+$ h(-x)=\ln\left(2+e^{-(-x)^2}\right)=\ln\left(2+e^{-x^2}\right)=h(x)
+Om \(x\) är en lösning är därför även \(-x\) en lösning.
+= Uttrycket innehåller \(x\) bara genom \(x^2\), så \(h(-x)=h(x)\). Därför är \(-x\) en lösning när \(x\) är det.
+## 2.195
+a)
+# Kedjeregeln: \(\left(\sin u\right)'=\cos u\cdot u'\)
+$ f'(x)=2x\cos(x^2)
+# Sätt in \(x=0\)
+$ f'(0)=2\cdot0\cdot\cos0=0
+b)
+# Kedjeregeln: \(\left(e^u\right)'=e^u\cdot u'\)
+$ g'(x)=2e^{2x+1}
+# Sätt in \(x=0\)
+$ g'(0)=2e^{2\cdot0+1}=2e
+c)
+# Kedjeregeln: \(\left(\ln u\right)'=\frac{u'}{u}\)
+$ h'(x)=\frac{2x}{1+x^2}
+# Sätt in \(x=1\)
+$ h'(1)=\frac{2\cdot1}{1+1^2}=1
+## 2.196
+a)
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ (x^2)'\cos x+x^2(\cos x)'=2x\cos x-x^2\sin x
+b)
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ (x^3)'e^x+x^3(e^x)'=3x^2e^x+x^3e^x=e^x(x^3+3x^2)
+c)
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ (x+2)'\ln x+(x+2)(\ln x)'=\ln x+\frac{x+2}{x}
+d)
+# Produktregeln, och kedjeregeln för \(\sin(2x)\)
+$ (x)'\sin(2x)+x(\sin(2x))'=\sin(2x)+2x\cos(2x)
+## 2.197
+a)
+# Kvotregeln: \(\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\)
+$ \frac{e^x(x+1)-e^x\cdot1}{(x+1)^2}
+# Bryt ut \(e^x\) i täljaren
+$ \frac{e^x(x+1-1)}{(x+1)^2}=\frac{xe^x}{(x+1)^2}
+b)
+# Kvotregeln: \(\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\)
+$ \frac{2x(x^2+1)-x^2\cdot2x}{(x^2+1)^2}
+# Förenkla täljaren
+$ \frac{2x^3+2x-2x^3}{(x^2+1)^2}=\frac{2x}{(x^2+1)^2}
+c)
+# Kvotregeln: \(\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\)
+$ \frac{-\sin x\cdot(1+x)-\cos x\cdot1}{(1+x)^2}=-\frac{(1+x)\sin x+\cos x}{(1+x)^2}
+d)
+# Kvotregeln: \(\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\)
+$ \frac{\frac1x\cdot(x+1)-\ln x\cdot1}{(x+1)^2}=\frac{\frac{x+1}{x}-\ln x}{(x+1)^2}
+## 2.03
+a)
+# Uttrycket i logaritmen måste vara positivt
+$ 3x-6\gt0\quad\Leftrightarrow\quad x\gt2
+# Kedjeregeln: \(\left(\ln u\right)'=\frac{u'}{u}\)
+$ f'(x)=\frac{3}{3x-6}=\frac{3}{3(x-2)}=\frac{1}{x-2}
+b)
+# Uttrycket i logaritmen måste vara positivt
+\(x^2\) är positivt för alla \(x\) utom \(x=0\).
+# Kedjeregeln: \(\left(\ln u\right)'=\frac{u'}{u}\)
+$ g'(x)=\frac{2x}{x^2}=\frac2x
+c)
+# Definitionsmängd: \(e^u\) är definierad för alla \(u\)
+Funktionen är definierad för alla reella \(x\).
+# Derivatan av \(e^{kx}\): \(ke^{kx}\)
+$ h'(x)=-0,4e^{-0,4x}
+## 2.08
+# Sätt in punkten \((1,2)\) och använd \(\ln1=0\)
+$ 2=a\ln1+b
+$ b=2
+# Sätt in punkten \((e,5)\) och använd \(\ln e=1\)
+$ 5=a\ln e+2=a+2
+$ a=3
+## 2.10
+? Derivatan av \(a^x\) är \(a^x\ln a\). Vad händer med \(\ln(7x)\) om du använder logaritmlagen för en produkt?
+a)
+# Derivera term för term: \((\ln x)'=\frac1x\)
+$ f'(x)=e^x+3\cdot\frac1x=e^x+\frac3x
+b)
+# Derivatan av \(e^{kx}\): \(ke^{kx}\)
+$ g'(x)=5\cdot2e^{2x}=10e^{2x}
+c)
+# Logaritmlagen: \(\ln(ab)=\ln a+\ln b\)
+$ h(x)=\ln7+\ln x
+# Derivera: \(\ln7\) är en konstant
+$ h'(x)=0+\frac1x=\frac1x
+d)
+# Derivatan av \(a^x\): \(a^x\ln a\)
+$ p'(x)=2^x\ln2
+## 2.13
+a)
+# Logaritmlagen: \(\ln(ab)=\ln a+\ln b\)
+$ \ln(2x)=\ln2+\ln x
+# Derivera: \(\ln2\) är en konstant
+$ 0+\frac1x=\frac1x
+b)
+# Logaritmlagen: \(\ln(a^p)=p\ln a\)
+$ \ln(x^3)=3\ln x
+# Derivera: \((\ln x)'=\frac1x\)
+$ 3\cdot\frac1x=\frac3x
+c)
+# Kedjeregeln: \(\left(e^u\right)'=e^u\cdot u'\)
+$ e^{2x^2}\cdot4x=4xe^{2x^2}
+d)
+# Kedjeregeln: \(\left(e^u\right)'=e^u\cdot u'\)
+$ e^{\cos x}\cdot(\cos x)'=-\sin x\,e^{\cos x}
+## 2.27
+a)
+# Derivatan av \(e^{kx}\): \(ke^{kx}\)
+$ 5e^{5x}
+b)
+# Derivatan av \(e^{kx}\): \(ke^{kx}\)
+$ 3\cdot(-1)\cdot e^{-x}=-3e^{-x}
+c)
+# Kedjeregeln: \(\left(e^u\right)'=e^u\cdot u'\)
+$ e^{x^2+2x}\cdot(x^2+2x)'=(2x+2)e^{x^2+2x}
+d)
+# Derivera exponenten: \((\sqrt x)'=\frac{1}{2\sqrt x}\)
+Konstanten 2 har derivatan 0.
+# Kedjeregeln: \(\left(e^u\right)'=e^u\cdot u'\)
+$ e^{\sqrt x}\cdot\frac{1}{2\sqrt x}=\frac{e^{\sqrt x}}{2\sqrt x}
+## 2.274
+# Derivera: \((\ln x)'=\frac1x\)
+$ f'(x)=\frac1x+0,8x
+# Tangentens lutning är 2: \(f'(x)=2\)
+$ \frac1x+0,8x=2
+# Multiplicera med \(x\) och lös andragradsekvationen
+$ 0,8x^2-2x+1=0
+$ x^2-2,5x+1,25=0
+$ x=1,25\pm\sqrt{1,25^2-1,25}=1,25\pm\sqrt{0,3125}
+$ x_1\approx0,691,\qquad x_2\approx1,809
+# Beräkna \(y\)-koordinaterna
+$ f(x_1)\approx-0,179,\qquad f(x_2)\approx1,902
+# Tangentens ekvation: \(y-y_1=k(x-x_1)\)
+Lutningen är 2. Räkna med oavrundade värden:
+$ m_1=f(x_1)-2x_1\approx-1,561
+$ m_2=f(x_2)-2x_2\approx-1,716
+= Punkterna är cirka \((0,691;\ -0,179)\) och \((1,809;\ 1,902)\). Tangenterna är \(y\approx2x-1,561\) och \(y\approx2x-1,716\).
+## 2.28
+a)
+# Uttrycket i logaritmen måste vara positivt
+$ x-3\gt0\quad\Leftrightarrow\quad x\gt3
+b)
+# Lodrät asymptot: uttrycket i logaritmen går mot 0
+När \(x\) närmar sig 3 från höger går \(\ln(x-3)\) mot \(-\infty\).
+c)
+# Sätt in \(x=4\) och använd \(\ln1=0\)
+$ f(4)=\ln(4-3)+2=\ln1+2=2
+d)
+# Sätt \(f(x)=2\) och lös ut logaritmen
+$ \ln(x-3)+2=2
+$ \ln(x-3)=0
+# Skriv om: \(\ln a=b\) betyder \(a=e^b\)
+$ x-3=e^0=1
+$ x=4
+## 2.33
+# Kurvan och tangenten har samma \(y\)-värde i \(x=1\)
+$ y(1)=5\cdot1-3=2
+$ f(1)=1^2+a\ln1+b=1+b
+$ 1+b=2\quad\Leftrightarrow\quad b=1
+# Kurvan och tangenten har samma lutning i \(x=1\)
+$ f'(x)=2x+\frac ax
+$ f'(1)=2+a=5\quad\Leftrightarrow\quad a=3
+= \(a=3\) och \(b=1\).
+## 2.34
+# Uttrycket i logaritmen måste vara positivt
+$ 5-2x\gt0\quad\Leftrightarrow\quad x\lt\frac52
+# Kedjeregeln: \(\left(\ln u\right)'=\frac{u'}{u}\)
+$ f'(x)=\frac{(5-2x)'}{5-2x}=-\frac{2}{5-2x}
+## 2.478
+# Kedjeregeln: \(\left(\ln u\right)'=\frac{u'}{u}\)
+$ f'(x)=\frac{2x}{x^2+4}
+# Tangentens lutning är derivatans värde i \(x=2\)
+$ f'(2)=\frac{2\cdot2}{2^2+4}=\frac48=\frac12
+## 2.36
+a)
+# Uttrycket i logaritmen måste vara positivt
+$ x-2\gt0\quad\Leftrightarrow\quad x\gt2
+b)
+# Lodrät asymptot: uttrycket i logaritmen går mot 0
+När \(x\) närmar sig 2 från höger går \(\ln(x-2)\) mot \(-\infty\).
+c)
+# Lös ut \(x\) ur \(y=\ln(x-2)+1\)
+$ y-1=\ln(x-2)
+$ e^{y-1}=x-2
+$ x=e^{y-1}+2
+# Byt plats på \(x\) och \(y\)
+$ f^{-1}(x)=e^{x-1}+2
+## 2.49
+# Skriv kvoten som en produkt
+$ y=e^{-4x}\ln(2x)
+# Derivera faktorerna var för sig
+$ \left(e^{-4x}\right)'=-4e^{-4x}
+$ \left(\ln(2x)\right)'=\frac{2}{2x}=\frac1x
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ y'=-4e^{-4x}\ln(2x)+e^{-4x}\cdot\frac1x
+# Bryt ut \(e^{-4x}\)
+$ y'=e^{-4x}\left(\frac1x-4\ln(2x)\right)
+## 2.275
+? Derivera med produktregeln och sätt \(f'(x)=0\). Kan du skriva om ekvationen så att den bara innehåller \(\tan x\)?
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ f'(x)=-0,3e^{-0,3x}\sin x+e^{-0,3x}\cos x
+$ f'(x)=e^{-0,3x}(\cos x-0,3\sin x)
+# Sätt \(f'(x)=0\): \(e^{-0,3x}\) är aldrig 0
+$ \cos x-0,3\sin x=0
+# Dela med \(\cos x\) och använd \(\tan x=\frac{\sin x}{\cos x}\)
+$ \tan x=\frac{1}{0,3}
+$ x=\arctan\frac{1}{0,3}\approx1,279
+# Avgör typen: derivatans tecken på båda sidor
+$ f'(1)\approx0,21,\qquad f'(1,5)\approx-0,15
+Derivatan går från positiv till negativ, så det är en maximipunkt.
+# Beräkna \(y\)-koordinaten
+$ f(1,279)=e^{-0,3\cdot1,279}\sin1,279\approx0,653
+= Cirka \((1,279;\ 0,653)\).
+## 2.427
+? Vad händer med uttrycket om du använder logaritmlagen för en produkt?
+# Logaritmlagen: \(\ln(ab)=\ln a+\ln b\)
+$ f(x)=\ln3+\ln x
+# Derivera: \(\ln3\) är en konstant
+$ f'(x)=0+\frac1x=\frac1x
+= \(f'(x)=\frac1x\).
+## 2.70
+a)
+# Kedjeregeln: \(\left(\ln u\right)'=\frac{u'}{u}\)
+$ f'(x)=\frac{(x^3+1)'}{x^3+1}=\frac{3x^2}{x^3+1}
+= \(f'(x)=\frac{3x^2}{x^3+1}\).
+b)
+# Kedjeregeln: \(\left(\ln u\right)'=\frac{u'}{u}\)
+$ g'(x)=\frac{(4-3x)'}{4-3x}=-\frac{3}{4-3x}
+= \(g'(x)=-\frac{3}{4-3x}\).
+c)
+# Kedjeregeln: \(\left(e^u\right)'=e^u\cdot u'\)
+$ h'(x)=e^{x^3}\cdot3x^2=3x^2e^{x^3}
+= \(h'(x)=3x^2e^{x^3}\).
+d)
+# Derivatan av \(a^{kx}\): \(ka^{kx}\ln a\)
+$ p'(x)=2\ln3\cdot3^{2x}
+= \(p'(x)=2\ln3\cdot3^{2x}\).
+## 2.71
+a)
+# Uttrycket i logaritmen måste vara positivt
+$ x-2\gt0\quad\Leftrightarrow\quad x\gt2
+b)
+# Kedjeregeln: \(\left(\ln u\right)'=\frac{u'}{u}\)
+$ f'(x)=\frac{(x-2)'}{x-2}=\frac{1}{x-2}
+c)
+# Bestäm tangentpunktens \(y\)-koordinat
+$ f(3)=\ln(3-2)=\ln1=0
+# Bestäm tangentens lutning med derivatan
+$ f'(3)=\frac{1}{3-2}=1
+# Tangentens ekvation: \(y-y_1=k(x-x_1)\)
+$ y-0=1\cdot(x-3)
+$ y=x-3
+## 2.75
+a)
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ f'(x)=2x\ln x+x^2\cdot\frac1x=2x\ln x+x
+b)
+# Kvotregeln: \(\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\)
+$ g'(x)=\frac{2e^{2x}(x+1)-e^{2x}\cdot1}{(x+1)^2}
+# Bryt ut \(e^{2x}\) i täljaren
+$ g'(x)=\frac{e^{2x}(2x+2-1)}{(x+1)^2}=\frac{e^{2x}(2x+1)}{(x+1)^2}
+c)
+# Kedjeregeln: \(\left(\ln u\right)'=\frac{u'}{u}\)
+$ h'(x)=\frac{(x^2+1)'}{x^2+1}=\frac{2x}{x^2+1}
+## 2.87
+a)
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ f'(x)=1\cdot\ln x+x\cdot\frac1x=\ln x+1
+b)
+# Bestäm tangentpunktens \(y\)-koordinat
+$ f(e)=e\ln e=e
+# Bestäm tangentens lutning med derivatan
+$ f'(e)=\ln e+1=2
+# Tangentens ekvation: \(y-y_1=k(x-x_1)\)
+$ y-e=2(x-e)
+$ y=2x-2e+e=2x-e
+## 2.95
+a)
+# Kedjeregeln: \(\left(\ln u\right)'=\frac{u'}{u}\)
+$ \frac{(e^{3x}+1)'}{e^{3x}+1}=\frac{3e^{3x}}{e^{3x}+1}
+b)
+# Förenkla: \(e^{\ln x}=x\)
+Derivatan av \(x\) är 1.
+c)
+# Skriv roten som en potens och använd \(\ln(a^p)=p\ln a\)
+$ \ln\sqrt x=\ln\left(x^{1/2}\right)=\frac12\ln x
+# Derivera: \((\ln x)'=\frac1x\)
+$ \frac12\cdot\frac1x=\frac{1}{2x}
+d)
+# Förenkla med \(p\ln a=\ln(a^p)\) och \(e^{\ln a}=a\)
+$ e^{2\ln x}=e^{\ln(x^2)}=x^2
+Derivatan av \(x^2\) är \(2x\).
+## 2.276
+# Derivera: \(\left(e^{kx}\right)'=ke^{kx}\) och \(\left(\ln u\right)'=\frac{u'}{u}\)
+$ f'(x)=0,2e^{0,2x}-\frac{1}{x+2}
+# Lös \(f'(x)=0\) med ett digitalt verktyg
+$ x\approx1,618
+# Avgör typen: derivatans tecken på båda sidor
+$ f'(1)\approx-0,09,\qquad f'(2)\approx0,05
+Derivatan går från negativ till positiv, så det är en minimipunkt.
+# Beräkna \(y\)-koordinaten
+$ f(1,618)=e^{0,2\cdot1,618}-\ln(1,618+2)\approx0,096
+= Extrempunkten är en minimipunkt, cirka \((1,618;\ 0,096)\).
+## 2.110
+? Samla allt i ett led och kalla uttrycket \(h(x)\). Var har \(h\) sitt största värde, och är det värdet positivt?
+# Samla allt i ett led
+$ h(x)=\ln x-\frac x3
+Ekvationens lösningar är nollställena till \(h\).
+# Derivera och sätt \(h'(x)=0\)
+$ h'(x)=\frac1x-\frac13=0\quad\Leftrightarrow\quad x=3
+Derivatan är positiv för \(0\lt x\lt3\) och negativ för \(x\gt3\).
+# Största värdet är positivt
+$ h(3)=\ln3-1\approx0,099\gt0
+[G 2.110]
+# Räkna nollställena
+När \(x\) närmar sig 0 och när \(x\) blir mycket stort går \(h(x)\) mot \(-\infty\). Grafen växer från negativa värden till ett positivt, och skär \(x\)-axeln en gång. Sedan avtar den och skär \(x\)-axeln en gång till. Fler nollställen finns inte.
+# Lös ekvationen med ett digitalt verktyg
+$ x\approx1,857\quad\text{och}\quad x\approx4,536
+= Ekvationen har exakt två lösningar, \(x\approx1,857\) och \(x\approx4,536\).
+## 2.113
+a)
+# Derivatan av \(\ln x\): \(\frac1x\)
+$ 3\cdot\frac1x=\frac3x
+b)
+# Kedjeregeln: \(\left(\ln u\right)'=\frac{u'}{u}\)
+$ \frac{(3x)'}{3x}=\frac{3}{3x}=\frac1x
+c)
+# Kedjeregeln: \(\left(\ln u\right)'=\frac{u'}{u}\)
+$ \frac{(x^2+1)'}{x^2+1}=\frac{2x}{x^2+1}
+d)
+# Kedjeregeln: \(\left(\ln u\right)'=\frac{u'}{u}\)
+$ \frac{(5-2x)'}{5-2x}=-\frac{2}{5-2x}
+## 2.479
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ f'(x)=1\cdot\ln x+x\cdot\frac1x=\ln x+1
+# Stationär punkt: \(f'(x)=0\)
+$ \ln x=-1
+# Skriv om: \(\ln a=b\) betyder \(a=e^b\)
+$ x=e^{-1}=\frac1e
+## 2.120
+a)
+# Uttrycket i logaritmen måste vara positivt
+$ x-3\gt0\quad\Leftrightarrow\quad x\gt3
+b)
+# Uttrycket i logaritmen måste vara positivt
+$ 7-x\gt0\quad\Leftrightarrow\quad x\lt7
+c)
+# Uttrycket i logaritmen måste vara positivt
+$ x^2-4\gt0\quad\Leftrightarrow\quad x^2\gt4
+Det gäller när \(x\) ligger längre bort från 0 än 2.
+d)
+# Uttrycket i logaritmen måste vara positivt
+$ 2x+5\gt0\quad\Leftrightarrow\quad x\gt-\frac52
+## 2.123
+a)
+# Skriv om: \(\ln a=b\) betyder \(a=e^b\)
+$ x=e^2
+b)
+# Skriv om: \(\ln a=b\) betyder \(a=e^b\)
+$ 2x=e^0=1
+$ x=\frac12
+c)
+# Lika logaritmer: uttrycken är lika
+$ x-1=5
+$ x=6
+## 2.494
+# Tangenten går genom \((1,0)\)
+# Kvotregeln: \(\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\)
+$ y'=\frac{\frac1x\cdot x-\ln x\cdot1}{x^2}=\frac{1-\ln x}{x^2}
+# Bestäm lutningen i \(x=1\) med \(\ln1=0\)
+$ y'(1)=\frac{1-0}{1^2}=1
+# Tangentens ekvation: \(y-y_1=k(x-x_1)\)
+$ y-0=1\cdot(x-1)
+$ y=x-1
+## 2.142
+? Skriv om med \(e\): \(\ln x=a\) betyder \(x=e^a\). I d) kan du använda en logaritmlag på \(2\ln x\).
+a)
+# Skriv om: \(\ln a=b\) betyder \(a=e^b\)
+$ x=e^0=1
+b)
+# Skriv om: \(\ln a=b\) betyder \(a=e^b\)
+$ x=e^3
+c)
+# Lika logaritmer: uttrycken är lika
+$ x+2=7
+$ x=5
+d)
+# Logaritmlagen: \(p\ln a=\ln(a^p)\)
+$ \ln(x^2)=\ln16
+# Lika logaritmer: uttrycken är lika
+$ x^2=16
+Eftersom \(x\gt0\) är bara den positiva roten en lösning.
+## 2.480
+? Hur kan du skriva \(\sqrt x\) som en potens? Använd sedan en logaritmlag innan du deriverar.
+# Skriv roten som en potens och använd \(\ln(a^p)=p\ln a\)
+$ f(x)=\ln\left(x^{1/2}\right)=\frac12\ln x
+# Derivera: \((\ln x)'=\frac1x\)
+$ f'(x)=\frac12\cdot\frac1x=\frac{1}{2x}
+## 2.146
+# Bilda skillnaden mellan leden
+$ g(x)=x-1-\ln x,\qquad x\gt0
+Olikheten gäller om \(g(x)\ge0\).
+# Derivera och sätt \(g'(x)=0\)
+$ g'(x)=1-\frac1x=\frac{x-1}{x}
+$ g'(x)=0\quad\Leftrightarrow\quad x=1
+# Bestäm derivatans tecken för \(x\gt0\)
+Derivatan är negativ för \(0\lt x\lt1\) och positiv för \(x\gt1\). Därför har \(g\) sitt minsta värde i \(x=1\).
+# Beräkna minsta värdet
+$ g(1)=1-1-\ln1=0
+Alla andra värden är större än 0.
+## 2.277
+# Derivera: \(\left(\ln u\right)'=\frac{u'}{u}\)
+$ f'(x)=\frac{2x}{x^2+1}+0,1
+# Tangentens lutning är 0,8: \(f'(x)=0,8\)
+$ \frac{2x}{x^2+1}=0,7
+# Multiplicera med \(x^2+1\) och lös andragradsekvationen
+$ 0,7x^2-2x+0,7=0
+$ x\approx0,408\quad\text{och}\quad x\approx2,449
+# Beräkna \(y\)-koordinaterna
+$ f(0,408)\approx0,195,\qquad f(2,449)\approx2,190
+## 2.147
+a)
+# Uttrycket i logaritmen måste vara positivt
+$ x\gt0
+= \(x\gt0\).
+b)
+# Uttrycket i logaritmen måste vara positivt
+$ x+4\gt0\quad\Leftrightarrow\quad x\gt-4
+= \(x\gt-4\).
+c)
+# Uttrycket i logaritmen måste vara positivt
+$ 5-2x\gt0\quad\Leftrightarrow\quad x\lt\frac52
+= \(x\lt\frac52\).
+d)
+# Uttrycket i logaritmen måste vara positivt
+$ x^2-9\gt0\quad\Leftrightarrow\quad x^2\gt9
+Det gäller när \(x\) ligger längre bort från 0 än 3.
+= \(x\lt-3\) eller \(x\gt3\).
+## 2.481
+# Bestäm tangentpunktens \(y\)-koordinat
+$ f(1)=\ln(2\cdot1-1)=\ln1=0
+# Derivera och bestäm tangentens lutning
+$ f'(x)=\frac{2}{2x-1}
+$ f'(1)=\frac{2}{2\cdot1-1}=2
+# Tangentens ekvation: \(y-y_1=k(x-x_1)\)
+$ y-0=2(x-1)
+$ y=2x-2
+## 2.148
+a)
+# Derivatan av \(\ln x\): \(\frac1x\)
+$ y'=\frac1x
+$ y'(e)=\frac1e
+b)
+# Bestäm lutningen i \(P\) med derivatan
+$ y'(e)=\frac1e
+# Tangentens ekvation: \(y-y_1=k(x-x_1)\)
+$ y-1=\frac1e(x-e)=\frac xe-1
+$ y=\frac xe
+## 2.191
+a)
+# Kedjeregeln: \(\left(\sin u\right)'=\cos u\cdot u'\)
+$ \cos(3x)\cdot3=3\cos(3x)
+b)
+# Kedjeregeln: \(\left(\cos u\right)'=-\sin u\cdot u'\)
+$ -\sin(5x)\cdot5=-5\sin(5x)
+c)
+# Derivatan av \(e^{kx}\): \(ke^{kx}\)
+$ 2e^{2x}
+d)
+# Kedjeregeln: \(\left(\ln u\right)'=\frac{u'}{u}\)
+$ \frac{(4x)'}{4x}=\frac{4}{4x}=\frac1x
+## 2.192
+a)
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ 1\cdot e^x+x\cdot e^x=e^x(x+1)
+b)
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ 1\cdot\sin x+x\cos x=\sin x+x\cos x
+c)
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ 2x\ln x+x^2\cdot\frac1x=2x\ln x+x
+d)
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ 1\cdot e^x+(x+1)e^x=e^x(x+2)
+## 2.207
+# Bestäm tangentpunktens \(y\)-koordinat
+$ y(1)=\ln1+1=1
+# Derivera och bestäm tangentens lutning
+$ y'=\frac1x+1
+$ y'(1)=1+1=2
+# Tangentens ekvation: \(y-y_1=k(x-x_1)\)
+$ y-1=2(x-1)
+$ y=2x-1
+## 2.430
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ f'(x)=1\cdot e^{-x}+x\cdot(-e^{-x})=e^{-x}(1-x)
+# Stationär punkt: \(f'(x)=0\)
+\(e^{-x}\) är aldrig 0, så
+$ 1-x=0\quad\Leftrightarrow\quad x=1
+# Teckentabell för \(f'(x)=e^{-x}(1-x)\)
+% + 1 -
+Funktionen växer före \(x=1\) och avtar efter, så det är en maximipunkt.
+# Beräkna \(y\)-koordinaten
+$ f(1)=1\cdot e^{-1}=\frac1e
+= Den enda stationära punkten är maximipunkten \(\left(1,\ \frac1e\right)\).
+## 2.278
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ f'(x)=2xe^{-x/2}+x^2\cdot\left(-\frac12e^{-x/2}\right)
+$ f'(x)=e^{-x/2}\left(2x-\frac{x^2}{2}\right)
+# Tangentens lutning är 0,5: \(f'(x)=0,5\)
+$ e^{-x/2}\left(2x-\frac{x^2}{2}\right)=0,5
+# Rita \(y=f'(x)\) och \(y=0,5\) och läs av skärningspunkterna
+[G 2.278]
+$ x\approx0,319\quad\text{och}\quad x\approx2,590
+# Tolka formen på grafen till \(f\)
+Grafen till \(f\) börjar vågrätt, blir brantare och planar sedan ut mot maximipunkten vid \(x=4\). Därför passerar lutningen 0,5 en gång på väg upp och en gång på väg ner.
+= \(x\approx0,319\) och \(x\approx2,590\). Lutningen ökar från 0 till över 0,5 och minskar sedan igen, så den är 0,5 i två punkter.
+## 2.208
+# Derivera: \((e^x)'=e^x\)
+$ f'(x)=e^x-2
+# Horisontell tangent: \(f'(x)=0\)
+$ e^x=2
+$ x=\ln2
+# Beräkna \(y\)-koordinaten med \(e^{\ln2}=2\)
+$ f(\ln2)=e^{\ln2}-2\ln2=2-2\ln2
+= Den enda punkten är \((\ln2;\ 2-2\ln2)\).
+## 2.227
+# Derivera och sätt \(f'(x)=0\)
+$ f'(x)=e^x-2=0
+$ x=\ln2
+# Andraderivatans tecken
+$ f''(x)=e^x\gt0
+Andraderivatan är positiv för alla \(x\), så funktionen har sitt minsta värde i \(x=\ln2\).
+# Beräkna minsta värdet med \(e^{\ln2}=2\)
+$ f(\ln2)=e^{\ln2}-2\ln2=2-2\ln2
+## 2.235
+a)
+# Derivatan av \(e^{kx}\): \(ke^{kx}\)
+$ f'(x)=7\cdot2e^{2x}=14e^{2x}
+b)
+# Derivatan av \(\ln x\): \(\frac1x\)
+$ g'(x)=5\cdot\frac1x=\frac5x
+c)
+# \((\sin x)'=\cos x\) och \((\cos x)'=-\sin x\)
+$ h'(x)=3\cos x-2\cdot(-\sin x)=3\cos x+2\sin x
+d)
+# Derivatan av \(a^x\): \(a^x\ln a\)
+$ p'(x)=5^x\ln5
+## 2.262
+# Bestäm tangentpunktens \(y\)-koordinat
+$ y(e^2)=\ln(e^2)=2
+# Derivera och bestäm tangentens lutning
+$ y'=\frac1x
+$ y'(e^2)=\frac{1}{e^2}
+# Tangentens ekvation: \(y-y_1=k(x-x_1)\)
+$ y-2=\frac{1}{e^2}(x-e^2)=\frac{x}{e^2}-1
+$ y=\frac{x}{e^2}+1
+= \(y=\frac{x}{e^2}+1\).
+## 2.495
+# Kontrollera att origo ligger på grafen
+$ f(0)=0\cdot e^0=0
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ f'(x)=1\cdot e^x+x\cdot e^x=e^x(1+x)
+# Bestäm tangentens lutning i \(x=0\)
+$ f'(0)=e^0(1+0)=1
+# Tangentens ekvation: \(y-y_1=k(x-x_1)\)
+$ y-0=1\cdot(x-0)
+$ y=x
+## 2.431
+? Skriv \(\tan x\) som en kvot och använd kvotregeln. Kan du förenkla täljaren med trigonometriska ettan?
+# Kvotregeln: \(\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\)
+$ \left(\frac{\sin x}{\cos x}\right)'=\frac{\cos x\cdot\cos x-\sin x\cdot(-\sin x)}{\cos^2x}=\frac{\cos^2x+\sin^2x}{\cos^2x}
+# Trigonometriska ettan: \(\sin^2x+\cos^2x=1\)
+$ \frac{\cos^2x+\sin^2x}{\cos^2x}=\frac{1}{\cos^2x}
+Det gäller för alla \(x\) där \(\cos x\ne0\), det vill säga där \(\tan x\) är definierad.

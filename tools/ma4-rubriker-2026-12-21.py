@@ -16,6 +16,13 @@ ma3.KURS, ma3.NYCKEL = 'ma4', 'mato2'
 
 # id: (gammalt, nytt) i andra fält än texterna
 VARDEN = {
+    '2.70': [('"(2x)/(x^2+1)"', '"(3x^2)/(x^3+1)"'), ('"(-2)/(5-2x)"', '"(-3)/(4-3x)"'), ('"2x*e^(x^2)"', '"3x^2*e^(x^3)"')],
+    '2.147': [('"x>3"', '"x>-4"'), ('"x<-2 eller x>2"', '"x<-3 eller x>3"')],
+    '2.205': [('"rättSvar": 3.9237478148923493', '"rättSvar": 2')],
+    '2.260': [('"rättSvar": 16', '"rättSvar": 54')],
+    '2.498': [('"rättSvar": 32', '"rättSvar": 108')],
+    '2.529': [('"rättSvar": 25', '"rättSvar": 81')],
+    '2.262': [('"rättSvar": "y=x/e"', '"rättSvar": "y=x/e^2+1"')],
     '3.222': [('"rättSvar": 4', '"rättSvar": 2')],
     '4.239': [('"rättSvar": "4+i"', '"rättSvar": "4-3i"')],
 }

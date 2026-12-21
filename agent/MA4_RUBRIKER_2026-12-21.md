@@ -13,6 +13,10 @@ Arbetssättet är detsamma som i [Ma3c](MA3_RUBRIKER_2026-12-21.md).
 | Sinus-, cosinus- och tangenskurvor (`kurvor_radianer`) | 115 | 2026-12-21 |
 | Primitiva funktioner och integraler (`integraler_primitiva`) | 75 | 2026-12-21 |
 | Räkning med komplexa tal (`konjugat_raknesatt`) | 69 | 2026-12-21 |
+| Derivator av eˣ och ln x (`exp_log_derivata`) | 56 | 2026-12-22 |
+| Problemlösning med trigonometriska modeller (`trig_problemlosning_2`) | 66 | 2026-12-22 |
+| Derivator av sammansatta funktioner (`derivata_sammansatta`) | 58 | 2026-12-22 |
+| Problemlösning med derivata (`derivata_problemlosning`) | 51 | 2026-12-22 |
 
 ## Fel och ändringar
 
@@ -24,6 +28,17 @@ Arbetssättet är detsamma som i [Ma3c](MA3_RUBRIKER_2026-12-21.md).
 - 1.519 svarade bara ”2, 6”. Nu står det vad talen betyder.
 - 4.622 ska ha tre decimaler och svarade 0,54. Nu står det 0,540.
 - De numeriska svaren i 1.331–1.335, 1.341–1.344, 3.234–3.238 och 4.622–4.627 är kontrollräknade.
+
+### Rond 2, 2026-12-22
+
+- 1.340 hade två lika höga maximum i intervallet men facit gav bara det ena. Intervallet är nu 9 sekunder.
+- 2.58 svarade inte på vilken den största effekten är. 2.233 hade fel beteckning på andraderivatan.
+- Nio lösningar har fått en graf: 1.336, 1.337, 1.339, 1.340, 1.500, 2.110, 2.278, 2.279 och 2.722.
+- Lådan 30 cm × 20 cm fanns på fyra kort. 2.121 har den kvar. 2.131, 2.205 och 2.457 har nya mått med jämna svar.
+- Rektangeln under \(y=12-x^2\) fanns på fem kort. 2.12 och 2.22 har den kvar. 2.138 (ny figur), 2.260 och 2.498 har andra parabler.
+- Fler dubbletter med nya tal: 2.70, 2.139, 2.147, 2.242, 2.251, 2.262, 2.454 och 2.529.
+- Ledtrådar som handlade om fel sak är utbytta i 2.10, 2.484, 2.485, 2.490, 2.491, 2.497, 2.727, 2.728, 2.729 och 2.732.
+- Kort med flera svarsrutor men utan a) och b) i frågan skrivs med `ihop` i textfilen. Arbetsbladet får då en sammanhållen lösning.
 
 ## Kvar att göra
 
