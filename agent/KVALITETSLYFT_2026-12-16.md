@@ -459,3 +459,5 @@ Bilderna visar dagens vy bredvid förslaget. Lokala tester av Uppgiftslabbet e86
 2026-12-21, Claude. Fas 5, [Fy1, rubriker och formler i facit](FY1_RUBRIKER_2026-12-21.md), rond 17. Kapitel 9, del 2: 270 facit i de åtta sista områdena. Alla 5 950 facit i Fy1 har nu rubriker. Kontrollerat 490 likheter, 1 854 formler och rättningen i Kunskapsgymmet.
 
 2026-12-21, Claude. Fas 5, [Ma3, rubriker och formler i facit](MA3_RUBRIKER_2026-12-21.md), rond 18. 207 facit i extrempunkter, derivatan och grafen, tangenter och digital derivering. Nya grafer i 3.363 och 3.511. Kontrollerat 211 likheter, 3 212 formler och rättningen i Kunskapsgymmet. 415 facit i Ma3 återstår.
+
+2026-12-21, Claude. Fas 5, [Ma3, rubriker och formler i facit](MA3_RUBRIKER_2026-12-21.md), rond 19. 91 facit i optimering, funktioner och integraltillämpningar. 13 figurer omritade. Kontrollerat 98 likheter, 1 232 formler och rättningen i Kunskapsgymmet. 324 facit i Ma3 återstår.

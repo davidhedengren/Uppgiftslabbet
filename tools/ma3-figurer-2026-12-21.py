@@ -2,6 +2,7 @@ r"""Ma3c: nya grafer i 3.363 och 3.511 (kvalitetslyftet fas 5, 2026-12-21).
 
 3.363: derivatagrafen slutade i nollstället x = 3, så det syntes inte att derivatan blir positiv efteråt.
 3.511: den tredje extrempunkten, vid x ≈ 2,2, låg utanför bilden.
+Rond 19: tolv figurer med saknade eller krockande namn, fel axlar eller fel form, och ordet mur i 3.567.
 
   python -X utf8 tools/ma3-figurer-2026-12-21.py [--skriv]
 """
@@ -58,12 +59,142 @@ NYA = {
 }
 
 
+def ram(b, h, namn, *delar):
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {b} {h}" role="img" aria-label="{namn}" '
+            f'style="width:100%;max-width:{b}px;height:auto"><rect x="1" y="1" width="{b - 2}" height="{h - 2}" rx="10" '
+            'fill="#fff" stroke="#E4E3E6"/>' + ''.join(delar) + '</svg>')
+
+
+def ord_(x, y, text, farg='#2B2527', ankare='middle', kursiv=False, storlek=13):
+    return (f'<text x="{x}" y="{y}" text-anchor="{ankare}" font-size="{storlek}"' + (' font-style="italic"' if kursiv else '')
+            + f' fill="{farg}">{text}</text>')
+
+
+def diagram(kurvor, xr, yr, xsteg, ysteg, namn, xnamn, ynamn, fyll=None, extra=()):
+    """Diagram med siffror i kanterna. kurvor: (punkter, färg, etikett, etikettens plats). fyll: punkter för en skuggad yta."""
+    V, H, O, N = 48, 350, 34, 250
+
+    def X(x):
+        return round(V + (x - xr[0]) / (xr[1] - xr[0]) * (H - V), 1)
+
+    def Y(y):
+        return round(N - (y - yr[0]) / (yr[1] - yr[0]) * (N - O), 1)
+
+    def bana(p):
+        return 'M ' + ' '.join(f'{X(x)} {Y(y)}' for x, y in p)
+    ut = []
+    for i in range(round((xr[1] - xr[0]) / xsteg) + 1):
+        x = xr[0] + i * xsteg
+        ut += [f'<line x1="{X(x)}" y1="{O}" x2="{X(x)}" y2="{N}" stroke="#E4E3E6"/>',
+               ord_(X(x), N + 17, str(x).replace('-', '−'), '#6B6670', storlek=12)]
+    for i in range(round((yr[1] - yr[0]) / ysteg) + 1):
+        y = yr[0] + i * ysteg
+        ut += [f'<line x1="{V}" y1="{Y(y)}" x2="{H}" y2="{Y(y)}" stroke="#E4E3E6"/>',
+               ord_(V - 7, Y(y) + 4, str(y).replace('-', '−'), '#6B6670', 'end', storlek=12)]
+    if fyll:
+        ut.append(f'<path d="{bana(fyll)} Z" fill="#2D70B3" fill-opacity="0.15"/>')
+    ut += [f'<line x1="{V}" y1="{Y(0)}" x2="{H}" y2="{Y(0)}" stroke="#2B2527" stroke-width="1.5"/>',
+           f'<line x1="{X(0)}" y1="{O}" x2="{X(0)}" y2="{N}" stroke="#2B2527" stroke-width="1.5"/>']
+    en = len(xnamn) == 1
+    ut.append(ord_(H + 10, Y(0) + 4, xnamn, kursiv=True) if en else ord_(H, N + 34, xnamn, ankare='end'))
+    ut.append(ord_(X(0), 22, ynamn, kursiv=len(ynamn) < 6, ankare='middle' if len(ynamn) < 6 else 'start'))
+    for p, farg, etikett, (ex, ey) in kurvor:
+        ut.append(f'<path d="{bana(p)}" fill="none" stroke="{farg}" stroke-width="2.5"/>')
+        if etikett:
+            ut.append(ord_(X(ex), Y(ey), etikett, farg))
+    for x, y, namnet, dx, dy in extra:
+        ut += [f'<circle cx="{X(x)}" cy="{Y(y)}" r="4" fill="#C74440"/>', ord_(X(x) + dx, Y(y) + dy, namnet, '#C74440', 'start')]
+    return ram(380, 292 if not en else 276, namn, *ut)
+
+
+def punkter(f, a, b, n=120):
+    return [(a + i * (b - a) / n, f(a + i * (b - a) / n)) for i in range(n + 1)]
+
+
+BLÅ, RÖD, BRUN = '#2D70B3', '#C74440', '#8C6A43'
+
+
+def lada(namn, lock):
+    """Låda med kvadratisk botten. Utan lock syns insidan och den öppna kanten."""
+    ovan = '#E7D4BA' if lock else '#fff'
+    inne = '' if lock else ('<polygon points="105,58 235,58 235,96 155,96" fill="#EFE3CF"/><polygon points="235,58 285,96 235,96" fill="#CFAE80"/>'
+                            '<polygon points="105,58 235,58 285,96 155,96" fill="none" stroke="#2B2527" stroke-width="2"/><line x1="235" y1="58" x2="235" y2="96" stroke="#2B2527"/>')
+    return ram(390, 260, namn,
+               f'<polygon points="105,58 235,58 285,96 155,96" fill="{ovan}" stroke="#2B2527" stroke-width="2"/>', inne,
+               '<polygon points="155,96 285,96 285,212 155,212" fill="#D9BD96" stroke="#2B2527" stroke-width="2"/>'
+               '<polygon points="105,58 155,96 155,212 105,174" fill="#CFAE80" stroke="#2B2527" stroke-width="2"/>',
+               ord_(220, 232, 'x', kursiv=True, storlek=15), ord_(300, 158, 'h', kursiv=True, storlek=15),
+               ord_(120, 208, 'x', kursiv=True, storlek=15))
+
+
+FLODE = [(0, 0.8), (1, 1.4), (2, 2.2), (3, 3.6), (4, 3.0), (5, 2.5), (6, 1.8), (7, 1.2), (8, 0.7)]
+NYA |= {
+    '3.250': ram(390, 260, 'L-formad rabatt med bredden x runt ett hushörn. Den fria ytterkanten är röd.',
+                 '<rect x="125" y="30" width="200" height="130" fill="#ECEBEE"/>',
+                 '<path d="M80 30 H125 V160 H325 V205 H80 Z" fill="#E3F0DE"/>',
+                 '<path d="M125 30 V160 H325" fill="none" stroke="#6B6670" stroke-width="4"/>',
+                 f'<path d="M125 30 H80 V205 H325 V160" fill="none" stroke="{RÖD}" stroke-width="2.5"/>',
+                 ord_(102, 24, 'x', kursiv=True, storlek=15), ord_(339, 187, 'x', kursiv=True, storlek=15),
+                 ord_(225, 100, 'hus', '#6B6670'), ord_(202, 187, 'rabatt', '#4F7A43'), ord_(202, 230, 'fri ytterkant, 8 m', RÖD)),
+    '3.254': ram(390, 240, 'Likbent triangel med basen b, två sidor s och höjden h.',
+                 '<path d="M95 190 L195 45 L295 190 Z" fill="#F6F8FB" stroke="#2B2527" stroke-width="2"/>',
+                 f'<line x1="195" y1="45" x2="195" y2="190" stroke="{BLÅ}" stroke-width="1.5" stroke-dasharray="5 4"/>',
+                 '<path d="M195 180 H205 V190" fill="none" stroke="#2B2527"/>',
+                 ord_(131, 115, 's', kursiv=True, storlek=15), ord_(259, 115, 's', kursiv=True, storlek=15),
+                 ord_(208, 135, 'h', BLÅ, kursiv=True, storlek=15), ord_(195, 213, 'b', kursiv=True, storlek=15)),
+    '3.300': ram(390, 250, 'Kartong där kvadrater med sidan x klipps bort i hörnen.',
+                 f'<rect x="85" y="35" width="240" height="160" fill="#F8E9C8" stroke="{BRUN}" stroke-width="2"/>',
+                 *[f'<rect x="{x}" y="{y}" width="34" height="34" fill="#fff" stroke="{RÖD}" stroke-dasharray="4 3"/>'
+                   for x in (85, 291) for y in (35, 161)],
+                 ord_(102, 57, 'x', RÖD, kursiv=True, storlek=15), ord_(205, 218, '30 cm'), ord_(75, 120, '20 cm', ankare='end')),
+    '3.304': diagram([(punkter(lambda x: x * x + 1, -2.6, 2.6), BLÅ, 'y = x² + 1', (-1.35, 6.4))], (-3, 3), (0, 8), 1, 1,
+                     'Parabeln y = x² + 1 och punkten (0, 3).', 'x', 'y', extra=[(0, 3, '(0, 3)', 8, 4)]),
+    '3.396': ram(390, 215, 'Rektangulärt område som två inre stängsel delar i tre lika stora delar.',
+                 f'<rect x="75" y="35" width="240" height="120" fill="#EEF3F8" stroke="{BLÅ}" stroke-width="2"/>',
+                 *[f'<line x1="{x}" y1="35" x2="{x}" y2="155" stroke="{BLÅ}" stroke-width="2"/>' for x in (155, 235)],
+                 ord_(60, 100, 'x', kursiv=True, storlek=15), ord_(195, 178, 'y', kursiv=True, storlek=15)),
+    '3.402': diagram([(punkter(lambda x: x * x, -2.8, 2.8), BLÅ, 'y = x²', (-1.55, 6.4))], (-3, 3), (0, 8), 1, 1,
+                     'Parabeln y = x² och punkten (0, 3).', 'x', 'y', extra=[(0, 3, '(0, 3)', 8, 4)]),
+    '3.404': lada('Låda med lock och kvadratisk botten. Bottenkanten är x och höjden h.', True),
+    '3.407': lada('Öppen låda med kvadratisk botten. Bottenkanten är x och höjden h.', False),
+    '3.524': ram(390, 250, 'Rektangel med hörnen på ellipsen. Origo ligger i mitten.',
+                 '<rect x="105" y="66" width="180" height="118" fill="#E7F0FA"/>',
+                 '<line x1="35" y1="125" x2="355" y2="125" stroke="#2B2527"/><line x1="195" y1="25" x2="195" y2="225" stroke="#2B2527"/>',
+                 f'<ellipse cx="195" cy="125" rx="120" ry="90" fill="none" stroke="{RÖD}" stroke-width="2.5"/>',
+                 f'<rect x="105" y="65.5" width="180" height="119" fill="none" stroke="{BLÅ}" stroke-width="2"/>',
+                 ord_(366, 129, 'x', kursiv=True), ord_(195, 18, 'y', kursiv=True), ord_(325, 142, '4'), ord_(204, 31, '3', ankare='start'),
+                 f'<circle cx="285" cy="65.5" r="4" fill="{BLÅ}"/>', ord_(293, 60, '(x, y)', BLÅ, 'start', True)),
+    '1.269': diagram([(punkter(lambda x: 0.5 * x + 2, 0, 8), RÖD, 'f', (3, 4.1)), (punkter(lambda x: 0.08 * x * x + 1, 0, 8), BLÅ, 'g', (4.5, 1.8))],
+                     (0, 8), (0, 8), 1, 1, 'Graferna till modellerna f och g.', 'x', 'y'),
+    '3.160': diagram([(FLODE, BLÅ, 'q(t)', (4.2, 3.35))], (0, 8), (0, 4), 1, 1, 'Vattenflödet q(t). Området under grafen mellan t = 2 och t = 7 är skuggat.',
+                     't', 'q', fyll=[(2, 0)] + FLODE[2:8] + [(7, 0)]),
+    '3.647': diagram([(punkter(lambda t: 4 - t, 0, 6, 1), BLÅ, 'q(t)', (2.6, 2.1))], (0, 7), (-3, 5), 1, 1, 'Nettoflödet q(t) i liter per minut.',
+                     't', 'q'),
+}
+# 3.506 har två figurer. Den första saknade namnet på y-axeln
+FORSTA = {'3.506': diagram([(punkter(lambda s: 2 * s, 0, 3, 1), BLÅ, '', (0, 0))], (0, 3), (0, 7), 1, 1, 'Kraft som funktion av sträcka.',
+                           'sträcka (m)', 'kraft (N)')}
+TEXT = {'3.567': ('>vägg</text>', '>mur</text>')}
+
+
 def main():
     k = Strangbyte('mato1')
     for uid, svg in NYA.items():
         q = k.kopia(uid)
         assert len(re.findall(r'<svg', q['t'])) == 1, uid
         q['t'] = re.sub(r'<svg.*?</svg>', lambda _: svg, q['t'], flags=re.S)
+        k.byt(q)
+    for uid, svg in FORSTA.items():
+        q = k.kopia(uid)
+        q['t'] = re.sub(r'<svg.*?</svg>', lambda _: svg, q['t'], count=1, flags=re.S)
+        for d in q.get('spelDelar') or []:
+            if 'sträcka (m)' in d.get('t', ''):
+                d['t'] = re.sub(r'<svg.*?</svg>', lambda _: svg, d['t'], count=1, flags=re.S)
+        k.byt(q)
+    for uid, (a, b) in TEXT.items():
+        q = k.kopia(uid)
+        assert a in q['t'] or b in q['t'], uid
+        q['t'] = q['t'].replace(a, b)
         k.byt(q)
     k.spara('--skriv' in sys.argv)
 

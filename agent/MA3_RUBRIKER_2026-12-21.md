@@ -22,6 +22,9 @@ regeln eller formeln. Facit skrivs om för hand, område för område, på samma
 | Derivatan och grafen (`derivatan_och_grafen`) | 48 | 2026-12-21 |
 | Tangenter (`tangenter`) | 47 | 2026-12-21 |
 | Derivera med digitalt verktyg (`numerisk_derivering`) | 42 | 2026-12-21 |
+| Optimering med derivata (`extremvarde_modellering`) | 40 | 2026-12-21 |
+| Funktioner (`funktioner`) | 27 | 2026-12-21 |
+| Integraler i tillämpningar (`integral_tillampningar`) | 24 | 2026-12-21 |
 
 ## Ändringar utöver rubrikerna
 
@@ -29,6 +32,11 @@ regeln eller formeln. Facit skrivs om för hand, område för område, på samma
 - 3.511: den tredje extrempunkten, vid \(x\approx2{,}2\), låg utanför bilden. Ny graf (`tools/ma3-figurer-2026-12-21.py`).
 - 2.369 och 2.371: ledtråden handlade om absolutbelopp. Den är utbytt.
 - 2.379 och 3.335: lösningen integrerade derivatan, men primitiva funktioner kommer senare. Nu söks funktionen baklänges.
+- Rond 19, figurer: 3.396 hade texten ”totalt minimera stängsellängden m stängsel”. I 3.524 gick \(x\)-axeln under ellipsen. 3.250 visade
+  varken huset eller bredden \(x\). 3.506 a saknade namn på \(y\)-axeln. Även 1.269, 3.160, 3.254, 3.300, 3.304, 3.402, 3.404, 3.407 och 3.647
+  är omritade. I 3.567 står det nu ”mur” både i texten och i figuren.
+- Optimeringskorten visar nu alltid varför punkten är ett maximum eller minimum (andraderivata eller teckenbyte).
+- 3.737: lösningen jämför med de riktiga beloppen, 7200 kr mot 9100 kr.
 
 ## Att ta ställning till
 

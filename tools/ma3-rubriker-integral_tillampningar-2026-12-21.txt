@@ -1,0 +1,248 @@
+## 3.54
+? Vad får du om du multiplicerar personer/minut med minuter?
+# En hastighet gånger tid ger ett antal
+\(r(t)\) är antalet personer per minut och \(dt\) är en kort tid. Produkten \(r(t)\,dt\) är antalet personer som går in under den korta tiden.
+# Integralen summerar från \(t=15\) till \(t=45\)
+Summan är antalet personer som går in mellan minut 15 och minut 45.
+# Enheten
+$ \frac{\text{personer}}{\text{minut}}\cdot\text{minut}=\text{personer}
+## 3.84
+a)
+? Integrera nettoflödet från 0 till 12.
+# Förändringen är integralen av nettoflödet
+$ \Delta V=\int_0^{12}(6-0,4t)\,dt=\left[6t-0,2t^2\right]_0^{12}
+# Sätt in gränserna
+$ \Delta V=6\cdot12-0,2\cdot12^2=72-28,8=43,2
+b)
+? Vad händer med vattenmängden när nettoflödet är negativt?
+# Nettoflödets tecken visar riktningen
+När nettoflödet är positivt ökar vattenmängden. När det är negativt minskar den. Integralen lägger ihop ökningar och minskningar med tecken.
+= Tecknet visar om vattenmängden ökar eller minskar. Här är integralen positiv, så den ökar.
+## 3.120
+? Vad måste \(r(t)\) mäta för att integralen ska ge ett antal personer? Vad vet Wilma inte om tiden mellan mätningarna?
+# Vad som måste vara sant
+\(r(t)\) måste vara antalet personer som kommer in per timme. Då ger integralen ett antal personer. Kurvan måste också beskriva flödet väl mellan mätningarna.
+# Orsak 1: kurvan är en gissning mellan mätningarna
+Wilma vet inte vad som händer mellan de hela timmarna. Kurvan kan missa en kort topp, till exempel precis före en match.
+# Orsak 2: besökare kommer en och en eller i grupp
+Modellen räknar med ett jämnt flöde. I verkligheten är antalet ett heltal som ökar i hopp.
+Andra orsaker kan vara mätfel eller att någon räknas två gånger.
+= Metoden kräver att \(r(t)\) är antalet personer per timme och att kurvan stämmer även mellan mätningarna. Värdet kan avvika för att kurvan missar korta toppar och för att besökare kommer en och en, inte i ett jämnt flöde.
+## 3.144
+? Sträckan är arean under grafen. Vilken geometrisk figur är det? Skriv sedan \(v(t)\) som en rät linje.
+# Geometriskt: arean av ett parallelltrapets
+$ s=\frac{(3+9)\cdot4}{2}=24
+# Hastigheten som funktion: \(v(t)=v_0+at\)
+$ a=\frac{9-3}{4}=1,5
+$ v(t)=3+1,5t
+# Med integral: \(s=\int_0^4v(t)\,dt\)
+$ s=\int_0^4(3+1,5t)\,dt=\left[3t+0,75t^2\right]_0^4
+$ s=3\cdot4+0,75\cdot4^2=24
+= Sträckan är 24 m med båda metoderna.
+## 3.148
+? Kalla tiden \(T\) och låt integralen från 0 till \(T\) vara 40. När är modellen rimlig?
+# Den påfyllda volymen är integralen av flödet
+$ \int_0^T(12-t)\,dt=\left[12t-\frac{t^2}{2}\right]_0^T=12T-\frac{T^2}{2}
+# Sätt volymen till 40 liter
+$ 12T-\frac{T^2}{2}=40\quad\Leftrightarrow\quad T^2-24T+80=0
+# Lös med pq-formeln
+$ T=12\pm\sqrt{144-80}=12\pm8
+Det ger \(T=4\) och \(T=20\).
+# Kontrollera i modellen
+Efter 12 minuter är flödet negativt, så då fylls inget på. Den första gången volymen är 40 liter är efter 4 minuter.
+## 3.156
+? Förbrukningen per mil gånger en kort sträcka ger en liten mängd bensin. Hur lägger du ihop alla delar från 0 till \(D\)?
+# Förbrukning gånger sträcka ger liter
+På den korta sträckan \(dx\) mil går det åt \(f(x)\,dx\) liter.
+# Summera från 0 till \(D\) med en integral
+$ \int_0^Df(x)\,dx=\int_0^D\left(0,4+0,2\cdot2^{-x}\right)dx
+= \(\displaystyle\int_0^D\left(0,4+0,2\cdot2^{-x}\right)dx\) liter.
+## 3.160
+? Multiplicera enheterna på axlarna. Vad får du om du multiplicerar ett flöde med en tid?
+# Flöde gånger tid ger volym
+Flödet är volym per tid. När det multipliceras med tid blir resultatet en volym.
+# Arean är integralen \(\int_2^7q(t)\,dt\)
+Arean lägger ihop volymen från alla korta tidsintervall mellan \(t=2\) och \(t=7\).
+## 3.164
+? Vad händer med hastighetens tecken när bilen byter riktning?
+# Riktningen byts där hastigheten byter tecken: \(v(t)=0\)
+$ t^2-4t+3=0\quad\Rightarrow\quad t=2\pm\sqrt{4-3}=2\pm1
+# Undersök tecknet runt nollställena
+$ v(0)=3
+$ v(2)=4-8+3=-1
+$ v(4)=16-16+3=3
+Hastigheten går från positiv till negativ vid \(t=1\) och från negativ till positiv vid \(t=3\). Bilen byter riktning båda gångerna.
+= Bilen byter riktning vid \(t=1\) s och \(t=3\) s.
+## 3.172
+# Integralen \(\int_0^6v(t)\,dt\) ger förflyttningen
+När hastigheten är negativ rör sig föremålet bakåt. De delarna räknas som negativa i integralen. Resultatet är skillnaden mellan slutläge och startläge.
+# Den totala sträckan: \(\int_0^6|v(t)|\,dt\)
+Alla delsträckor ska räknas positivt. Dela intervallet där \(v(t)=0\), integrera varje del för sig och byt tecken på de negativa delarna.
+## 3.184
+# Den volym som töms är integralen av flödet
+En primitiv funktion till \(2^{-t}\) är \(-\frac{2^{-t}}{\ln2}\).
+$ \int_0^420\cdot2^{-t}\,dt=\left[-\frac{20\cdot2^{-t}}{\ln2}\right]_0^4=\frac{20}{\ln2}\left(1-2^{-4}\right)
+$ \frac{20}{\ln2}\left(1-2^{-4}\right)\approx27,05
+# Jämför med startvolymen
+Det är mindre än 30 liter, så tanken blir inte tom.
+$ 30-27,05=2,95
+= Nej, tanken blir inte tom. Efter 4 minuter finns cirka 2,95 liter kvar.
+## 3.188
+# Förflyttningen: \(\int_0^5v(t)\,dt\)
+$ \int_0^5(3t^2-12t+9)\,dt=\left[t^3-6t^2+9t\right]_0^5=125-150+45=20
+# Hastighetens nollställen: \(v(t)=0\)
+$ t^2-4t+3=0\quad\Rightarrow\quad t=2\pm\sqrt{4-3}=2\pm1
+Bilen byter riktning vid \(t=1\) och \(t=3\).
+# Beräkna varje delsträcka med \(F(t)=t^3-6t^2+9t\)
+$ F(1)-F(0)=4-0=4
+$ F(3)-F(1)=0-4=-4
+$ F(5)-F(3)=20-0=20
+# Den totala sträckan: räkna alla delar positivt
+$ 4+4+20=28
+## 3.192
+? Produktionen ökar. Är den vid dagens slut större eller mindre än under resten av dagen?
+# Varje rektangels höjd är värdet i slutet av dagen
+Produktionshastigheten är ökande. Därför är värdet i slutet av dagen det största under dagen.
+# Jämför rektanglarna med arean under grafen
+Varje rektangel når över grafen under hela dagen utom vid dagens slut. Rektanglarnas sammanlagda area är alltså större än arean under grafen.
+= Uppskattningen blir större än integralen. Eftersom \(p\) är ökande är värdet i slutet av varje dag det största under dagen.
+## 3.196
+? Integralen från 0 till \(D\) ger den bensin som går åt. Vad händer med den när \(D\) ökar?
+# Bensinen räcker tills 4 liter har gått åt
+$ \int_0^D\left(0,3+0,5e^{-x}\right)dx=4
+# Förbrukningen är alltid positiv
+Eftersom \(e^{-x}\gt0\) är \(f(x)\gt0,3\) för alla \(x\). Vänsterledet ökar därför hela tiden när \(D\) ökar.
+En funktion som hela tiden ökar kan bara ha värdet 4 en gång. Det finns alltså högst en positiv lösning.
+## 3.200
+# Integralen av nettotillväxten är hela förändringen
+Integralen är noll. Populationen är alltså lika stor vid \(t=10\) som vid \(t=0\).
+# Förändringen kan ändå variera under tiden
+Populationen kan först öka och sedan minska lika mycket. Då tar ökningen och minskningen ut varandra i integralen, fast \(r(t)\) inte är noll hela tiden.
+= Nej. Populationen är lika stor i början och i slutet, men den kan ha ökat och minskat däremellan.
+## 3.291
+? Skriv de två gasmängderna som integraler och sätt dem lika. Konstanten \(k\) försvinner.
+# Mängden mellan dag 5 och dag 15
+$ \int_5^{15}kt\,dt=\left[\frac{kt^2}{2}\right]_5^{15}=\frac{225k-25k}{2}=100k
+# Mängden mellan dag 15 och dag \(a\)
+$ \int_{15}^akt\,dt=\left[\frac{kt^2}{2}\right]_{15}^a=\frac{k(a^2-225)}{2}
+# Sätt mängderna lika och dela med \(k\)
+$ \frac{a^2-225}{2}=100\quad\Leftrightarrow\quad a^2=425
+Eftersom \(a\gt15\) är \(a=\sqrt{425}=5\sqrt{17}\approx20,6\).
+= \(a=5\sqrt{17}\approx20,6\) dygn.
+## 3.292
+? Dela upp arean i en triangel och ett parallelltrapets. Var ligger gränsen mellan dem?
+# Förändringen är arean under grafen
+Dela området vid \(t=2\).
+# Från 0 till 2: triangelns area
+$ \frac{2\cdot4}{2}=4
+# Från 2 till 6: parallelltrapetsets area
+$ \frac{(4+2)\cdot4}{2}=12
+# Lägg ihop areorna
+$ 4+12=16
+= \(Q\) ökar med 16 kg.
+## 3.293
+? När är \(q(t)=0\)? Den tiden är den övre gränsen i integralen.
+a)
+? Lös ekvationen \(q(t)=0\) med logaritmer.
+# Flödet upphör när \(q(t)=0\)
+$ 0,8=0,05e^{0,1t}\quad\Leftrightarrow\quad e^{0,1t}=16
+# Logaritmera båda leden
+$ 0,1t=\ln16\quad\Leftrightarrow\quad t=10\ln16\approx27,7
+b)
+? Integrera flödet från 0 till \(10\ln16\). Använd att \(e^{\ln16}=16\).
+# Volymen är integralen av flödet
+$ V=\int_0^{10\ln16}\left(0,8-0,05e^{0,1t}\right)dt=\left[0,8t-0,5e^{0,1t}\right]_0^{10\ln16}
+# Sätt in gränserna: \(e^{\ln16}=16\)
+$ V=(8\ln16-0,5\cdot16)-(0-0,5)=8\ln16-7,5\approx14,7
+= Cirka 14,7 m³.
+## 3.489
+# Hastigheten: \(v(t)=v_0-kt\)
+Starthastigheten är \(v_0\) och accelerationen \(-k\).
+# Bilen stannar när \(v(t)=0\)
+$ v_0-kt=0\quad\Leftrightarrow\quad t=\frac{v_0}{k}
+# Bromssträckan är integralen av hastigheten
+$ s=\int_0^{v_0/k}(v_0-kt)\,dt=\left[v_0t-\frac{kt^2}{2}\right]_0^{v_0/k}
+$ s=\frac{v_0^2}{k}-\frac{v_0^2}{2k}=\frac{v_0^2}{2k}
+# Proportionell mot \(v_0^2\): \(s=\text{konstant}\cdot v_0^2\)
+Eftersom \(k\) är konstant är också \(\frac{1}{2k}\) konstant.
+## 3.494
+# Bilen stannar när \(v(t)=0\)
+$ 20-0,4t^2=0\quad\Leftrightarrow\quad t^2=50
+Eftersom \(t\gt0\) är \(t=\sqrt{50}\approx7,07\).
+# Bromssträckan är integralen av hastigheten
+$ s=\int_0^{\sqrt{50}}\left(20-0,4t^2\right)dt=\left[20t-\frac{0,4t^3}{3}\right]_0^{\sqrt{50}}
+# Sätt in gränserna
+$ s=20\sqrt{50}-\frac{0,4\cdot50\sqrt{50}}{3}=\frac{40\sqrt{50}}{3}\approx94,3
+= Bromssträckan är cirka 94 m.
+## 3.497
+# Hastighetens nollställen: \(v(t)=0\)
+$ t^2-4t+3=0\quad\Rightarrow\quad t=2\pm\sqrt{4-3}=2\pm1
+Partikeln byter riktning vid \(t=1\) och \(t=3\).
+# Primitiv funktion
+$ F(t)=\frac{t^3}{3}-2t^2+3t
+# Beräkna varje delsträcka
+$ F(1)-F(0)=\frac13-2+3=\frac43
+$ F(3)-F(1)=0-\frac43=-\frac43
+$ F(5)-F(3)=\frac{125}{3}-50+15=\frac{20}{3}
+# Den totala sträckan: räkna alla delar positivt
+$ \frac43+\frac43+\frac{20}{3}=\frac{28}{3}\approx9,33
+= Den totala sträckan är \(\frac{28}{3}\approx9,33\) m.
+## 3.506
+? Multiplicera enheten på \(y\)-axeln med enheten på \(x\)-axeln. Vilken storhet har den enheten?
+a)
+? Vad får du om du multiplicerar en kraft med en sträcka?
+# Kraft gånger sträcka: \(W=Fs\)
+Arean under grafen är det arbete som kraften utför.
+$ \text{N}\cdot\text{m}=\text{J}
+b)
+? Vad får du om du multiplicerar en hastighet med en tid?
+# Hastighet gånger tid: \(s=vt\)
+Arean under grafen är sträckan.
+$ \frac{\text{m}}{\text{s}}\cdot\text{s}=\text{m}
+## 3.647
+a)
+? Hur länge är nettoflödet positivt?
+# Vattenmängden ökar så länge \(q(t)\gt0\)
+Nettoflödet är positivt fram till \(t=4\) och negativt efter det. Vattenmängden är alltså störst vid \(t=4\).
+= Vid \(t=4\) minuter.
+b)
+? Vattenmängden är som störst när nettoflödet byter tecken. Arean under grafen fram till dess är ökningen.
+# Nettoflödet byter tecken vid \(t=4\)
+Då är vattenmängden som störst.
+# Ökningen är triangelns area
+$ \frac{4\cdot4}{2}=8
+# Lägg till startmängden
+$ 80+8=88
+= 88 liter.
+c)
+? En area under \(t\)-axeln betyder att vattenmängden minskar.
+# Ökningen från \(t=0\) till \(t=4\)
+$ \frac{4\cdot4}{2}=8
+# Minskningen från \(t=4\) till \(t=6\)
+Triangeln ligger under \(t\)-axeln.
+$ \frac{2\cdot2}{2}=2
+# Beräkna vattenmängden
+$ 80+8-2=86
+= 86 liter.
+## 3.737
+? Rita staplar med bredden 1 och höjden lika med varje insättning. Jämför dem med arean under kurvan.
+# Insättningarna sker en gång per år
+Pengarna i burken är en summa med sex termer.
+$ 100\cdot(1^2+2^2+3^2+4^2+5^2+6^2)=9100
+# Integralen är arean under kurvan
+$ \int_0^6100x^2\,dx=\left[\frac{100x^3}{3}\right]_0^6=7200
+# Jämför staplarna med kurvan
+Varje insättning kan ritas som en stapel med bredden 1. Kurvan \(y=100x^2\) växer och når stapelns höjd först vid årets slut. Därför ligger staplarna över kurvan, och summan är större än integralen.
+= Pengarna sätts in vid varje födelsedag, inte jämnt fördelat över året. Eftersom \(100x^2\) är växande blir integralen (7200 kr) mindre än summan av insättningarna (9100 kr).
+## 3.789
+? Vattenmängden ökar så länge nettoflödet är positivt. Beräkna sedan de två triangelareorna.
+# Vattenmängden är störst när \(q(t)=0\)
+$ 6-1,5t=0\quad\Leftrightarrow\quad t=4
+Nettoflödet är positivt före \(t=4\) och negativt efter det.
+# Ökningen från \(t=0\) till \(t=4\)
+$ \frac{4\cdot6}{2}=12
+$ 40+12=52
+# Minskningen från \(t=4\) till \(t=6\)
+$ q(6)=6-1,5\cdot6=-3
+$ \frac{2\cdot3}{2}=3
+$ 52-3=49
