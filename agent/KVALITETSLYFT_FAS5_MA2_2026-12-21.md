@@ -403,4 +403,26 @@ Kontroller:
 - Validatorn gav inga nya fynd.
 - Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
 
-Nästa: `additionsmetoden`, andra delen (1.918–1.935).
+Nästa: `additionsmetoden`, andra delen (1.918–1.935), se nedan.
+
+## `additionsmetoden`, andra delen: 1.918–1.935
+
+Byggskript: `tools/bygg-fas5-ma2-additionsmetoden-b-2026-12-21.py`. Alla 18 uppgifter är ändrade, och svaren är
+desamma.
+
+- Nästan alla facit hade samma två mallrubriker:
+  - ”Additionsmetoden: addera ekvationerna så att en variabel försvinner”;
+  - ”Sätt in värdet i en av ekvationerna”.
+  Nu säger rubriken vilka termer som tar ut varandra och i vilken ekvation värdet sätts in. ⇒-kedjorna är delade i
+  en rad per steg, och en kontroll avslutar.
+- 1.918, 1.921 och 1.922 var rader utan rubriker och har nu steglistor.
+- 1.923 och 1.930 visar både multiplikationen och vad som händer vid additionen.
+- 1.932 jämför med Ebbas rad i ett eget steg.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (18 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `additionsmetoden`, sista delen (1.1241–1.1272).

@@ -312,3 +312,17 @@ test('additionsmetoden (1.27–1.352): steglistor med vad som adderas, inga mall
   assert.deepEqual(id('1.238').rättSvar, ['2', '3', 2, 1]);
   assert.equal((id('1.149').s.match(/facit-del/g) || []).length >= 3, true);
 });
+
+test('additionsmetoden (1.918–1.935): rubriken säger vilka termer som tar ut varandra, inga mallrubriker', () => {
+  for (let n = 918; n <= 935; n++) {
+    const x = `1.${n}`;
+    const q = id(x);
+    assert.equal(q.omr, 'additionsmetoden', x);
+    granskat(q);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.doesNotMatch(q.s, /addera ekvationerna så att en variabel försvinner|Sätt in värdet i en av ekvationerna|\\Rightarrow/, x);
+    assert.doesNotMatch(q.ledtrad, /(?<![\wåäöÅÄÖ\\(])[xy]-term|med y /, x);
+  }
+  assert.equal(id('1.923').rättSvar, -2);
+  assert.deepEqual(id('1.935').rättSvar, [3, -3]);
+});
