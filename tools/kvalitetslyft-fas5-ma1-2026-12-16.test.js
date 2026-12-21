@@ -1612,3 +1612,22 @@ test('monster_samband: steglistor med egna rubriker, hela formler och egna ledtr
   }
   for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
 });
+
+test('funktionsbegreppet (2.01–2.95, 8.02, 8.05): steglistor med egna rubriker och egna ledtrådar', () => {
+  const omr = bank.filter(q => q.omr === 'funktionsbegreppet' && !(q.id.startsWith('2.') && Number(q.id.split('.')[1]) >= 226));
+  assert.equal(omr.length, 32);
+  const lt = new Map();
+  for (const q of omr) {
+    assert.doesNotMatch(JSON.stringify(q), /\b(han|hon|Han|Hon|hans|hennes|[Ee]leven|[Ee]levens)\b/, q.id);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      for (const m of s.matchAll(/\\\[(.*?)\\\]|\\\((.*?)\\\)/g)) assert.doesNotMatch(m[1] || m[2] || '', /[<>]/, q.id);
+      assert.ok((s.match(/<li>/g) || []).length > 0, q.id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/class="facit-rubrik"/g) || []).length, q.id);
+      assert.doesNotMatch(s, /Sätt in x-värdet i funktionsuttrycket|>(a\) |b\) |c\) )?Läs av i grafen<|>(a\) |b\) |c\) )?Läs av i tabellen<|\\qquad|\\quad\\Rightarrow/, q.id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(q.id + (d.etikett || ''))); }
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+  assert.match(bank.find(q => q.id === '2.94').spelDelar[1].t, /Du kan använda att \\\(f\(x\)=-2x\+9\\\)/);
+});

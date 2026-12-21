@@ -2354,3 +2354,32 @@ Kontroller:
 - Testerna som läser Ma1-banken ger samma resultat som före ändringen.
 
 Kapitel 1 i Ma1a är därmed genomgånget i fas 5. Nästa: kapitel 2, `funktionsbegreppet`.
+
+## `funktionsbegreppet`, första halvan: 2.01–2.95, 8.02 och 8.05 (32 uppgifter, 2026-12-21)
+
+Byggskript: `tools/bygg-fas5-ma1-funktionsbegreppet-a-2026-12-21.py`. 29 av 32 uppgifter ändrade (Claude Code).
+Området har 106 uppgifter och 40 med delkort, så det görs i två omgångar.
+
+- 25 facit var punktlistor utan rubriker, eller så hade delkorten bara en svarsrad (till exempel ”Svar: 3” i 2.59 och
+  2.60). Det gällde 2.01, 2.04, 2.12–2.15, 2.23–2.25, 2.56–2.62, 2.64, 2.65, 2.86, 2.88, 2.91, 2.94, 8.02 och 8.05. Nu
+  har de steglistor. Rubrikerna säger var man läser av (”Gå lodrätt från \(x=2\) till grafen”, ”Rita den vågräta linjen
+  \(y=3\)”, ”Leta upp kolumnen med \(x=5\)”) och när formeln behövs (”\(x=4\) ligger utanför den ritade delen, så använd
+  formeln”). 2.25 och 2.88 jämför koefficienterna i \(g(g(x))\) steg för steg och slutar med en kontroll.
+- Mallrubriken ”Sätt in x-värdet i funktionsuttrycket” säger nu vilket värde som sätts in (2.26, 2.87, 2.89 och 2.95).
+  Pilrader och breda rader i 2.90 är delade.
+- Delkort som delade samma ledtråd har fått egna (2.12, 2.13, 2.14, 2.23, 2.24, 2.56, 2.57, 2.59, 2.60, 2.61, 2.65, 2.86,
+  2.91 och 2.94). Huvudledtråden byggs av delarnas ledtrådar.
+- Delkortet 2.94 b fick raden ”Du kan använda att \(f(x)=-2x+9\).”, eftersom delfacit utgår från a)-svaret.
+- Ny text använder inte orden ”funktionsvärde” och ”funktionsuttryck”, eftersom de inte hör till Ma1a
+  (`ma1-funktionstermer-2026-12-18.test.js` stoppade första versionen i 2.14).
+- Orörda: 2.63, 2.92 och 2.93, som redan hade specifika rubriker och egna ledtrådar.
+- Svaren är oförändrade.
+
+Kontroller:
+- `kg-fler.cjs` på de 29 ändrade uppgifterna gav 0 fel (62 kort).
+- Mobil och dator med lösning: först fanns breda rader i 2.26 och 2.90. Efter delningen fanns inga breda rader. 2.94 b är
+  granskad i mobilbild.
+- Validatorn gav inga nya fynd (51 och 139).
+- Testerna som läser Ma1-banken ger samma resultat som före ändringen.
+
+Nästa: `funktionsbegreppet`, andra halvan (2.226–2.519).
