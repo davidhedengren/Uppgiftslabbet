@@ -747,4 +747,29 @@ Kontroller:
 - Validatorn gav inga nya fynd.
 - Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
 
-Nästa: `multiplicera_parenteser` 1.1000–1.1100.
+Nästa: `multiplicera_parenteser` 1.1000–1.1100, se nedan.
+
+## `multiplicera_parenteser`, andra delen: 1.1000–1.1014 och 1.1090–1.1100
+
+Byggskript: `tools/bygg-fas5-ma2-multiplicera-parenteser-b-2026-12-21.py`. Alla 26 uppgifter är omskrivna, och alla
+svar är omräknade och oförändrade.
+
+- Mallrubrikerna ”Distributiva lagen: …”, ”Multiplicera varje term i den första parentesen med varje term i den
+  andra” och ”Samla termer av samma slag” är ersatta av rubriker som säger vilka termer som multipliceras och slås
+  ihop. 1.1001, 1.1009 och 1.1014 hade steg utan rubriker.
+- Uträkningar i gathered och aligned, ⇒ och \qquad-par är uppdelade på egna rader.
+- 1.1014 multiplicerar \(x^2+3x+2\) med \(x\) och med 3 var för sig.
+- 1.1096 hittar \(a\) och \(b\) som talparet med summan \(-2\) och produkten \(-15\). Pq-formeln står kvar som
+  alternativ, eftersom `ma2-pq-runda3-2026-11-04.test.js` kräver den.
+- 1.1093 behåller rubriken ”Kontrollera i ursprungsekvationen”, som `facitgranskning-2026-10-25.test.js` kräver.
+- 1.1100 har fått en figur av tavlan med ramen, och frågan lyder ”Skriv ramens area, utan tavlan, som ett förenklat
+  polynom.”
+- Ledtrådarna skriver variablerna som matematik. 1.1000 och 1.1013 hade samma ledtråd och har nu var sin.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (26 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `multiplicera_parenteser` 1.1305–1.1336.

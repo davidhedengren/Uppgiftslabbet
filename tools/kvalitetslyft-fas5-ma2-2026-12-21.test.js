@@ -561,3 +561,22 @@ test('multiplicera parenteser (1.01–1.337): rubriker som säger vilka termer s
   assert.deepEqual(id('1.336').rättSvar, [6, 10, 12]);
   assert.deepEqual(id('1.331').rättSvar, ['(n^2+3n+1)^2', 131]);
 });
+
+test('multiplicera parenteser (1.1000–1.1100): rubriker i alla steg, radvisa uträkningar, figur i 1.1100', () => {
+  const ids = ['1.1000', '1.1001', '1.1002', '1.1003', '1.1004', '1.1005', '1.1006', '1.1007', '1.1008', '1.1009', '1.1010',
+    '1.1011', '1.1012', '1.1013', '1.1014', '1.1090', '1.1091', '1.1092', '1.1093', '1.1094', '1.1095', '1.1096', '1.1097',
+    '1.1098', '1.1099', '1.1100'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'multiplicera_parenteser', x);
+    granskat(q);
+    const steg = q.s.split('<li>').length - 1;
+    assert.equal((q.s.match(/facit-rubrik/g) || []).length, steg, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\qquad|\\quad|gathered|aligned|Distributiva lagen|Samla termer av samma slag/, x);
+    assert.doesNotMatch(q.ledtrad, / x-term| x\.| b | a>b/, x);
+  }
+  assert.notEqual(id('1.1000').ledtrad, id('1.1013').ledtrad);
+  assert.match(id('1.1100').t, /<svg[\s\S]*20 cm[\s\S]*30 cm/);
+  assert.deepEqual(id('1.1096').rättSvar, [3, -5]);
+  assert.deepEqual(id('1.1099').rättSvar, [3, 2]);
+});
