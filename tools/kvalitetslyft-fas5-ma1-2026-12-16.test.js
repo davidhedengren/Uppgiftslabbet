@@ -1442,3 +1442,22 @@ test('formler: rubriker i alla steg och egna ledtrådar', () => {
   assert.doesNotMatch(text(id('1.446').t), /med en decimal/);
   assert.equal(id('1.446').kgInstruktion, 'Svara med en decimal.');
 });
+
+test('ekv_problemlosning: rubriker i alla steg, egna ledtrådar och könsneutral text', () => {
+  const omr = bank.filter(q => q.omr === 'ekv_problemlosning');
+  assert.equal(omr.length, 139);
+  const lt = new Map();
+  for (const q of omr) {
+    assert.doesNotMatch(JSON.stringify(q), /\b(han|hon|Han|Hon|hans|hennes|Hennes)\b/, q.id);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.ok((s.match(/<li>/g) || []).length > 0, q.id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/class="facit-rubrik"/g) || []).length, q.id);
+      assert.doesNotMatch(s, /Kalla det okända talet x och ställ upp en ekvation|Gör samma sak i båda leden|class="facit-rubrik">Kontroll<|Kontrollera ditt resonemang|Steg \d:|\\qquad|\bEleven\b|\\\[[^\]]*<(?!\/)/, q.id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(q.id + (d.etikett || ''))); }
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+  // Felsvaren i 1.1380 förklaras, inte bara räknas upp.
+  for (const a of id('1.1380').alternativ) if (!a.ratt) assert.ok(a.kommentar.length > 25, a.txt);
+});

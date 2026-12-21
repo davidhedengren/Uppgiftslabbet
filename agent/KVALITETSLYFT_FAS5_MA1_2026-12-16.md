@@ -2090,3 +2090,33 @@ Kontroller:
 - Testerna som läser Ma1-banken ger samma resultat som före ändringen.
 
 Nästa: `ekv_problemlosning`.
+
+## `ekv_problemlosning` (139 uppgifter, 2026-12-21)
+
+Byggskript: `tools/bygg-fas5-ma1-ekv-problemlosning-2026-12-21.py`. 117 av 139 uppgifter är ändrade.
+
+- 80 facit var punktlistor utan rubriker: 1.45, 1.47, 1.49, 1.108, 1.110, 1.114, 1.183, 1.197, 1.202, 1.273,
+  1.275–1.277, 1.465–1.467, 1.469–1.474, 1.479, 1.949, 1.970–1.974, 1.976, 1.977, 1.979–1.981, 1.983–1.995,
+  1.998–1.1015, 1.1017–1.1030 och 8.04. De har nu steglistor: vad variabeln står för, ekvationen som texten ger,
+  vad som görs i båda leden (”Dra bort startavgiften”, ”Dela med kilometerpriset”) och en kontroll i situationen.
+  Där frågan gäller något annat än variabeln (arean i 1.984, Cem i 1.989, pennorna i 1.993) har det ett eget steg.
+- Mallrubrikerna ”Kalla det okända talet x och ställ upp en ekvation” och ”Gör samma sak i båda leden” i 1.224,
+  1.464, 1.948, 1.975, 1.978 och 1.1366–1.1384 är utbytta, liksom ”Förenkla och lös”, ”Lägg ihop”, ”Längden”,
+  ”Karin” och liknande i 1.1773–1.1891. Ensamma ”Kontroll”-rubriker säger nu vad som kontrolleras.
+- Rader med `\qquad` i 1.468, 1.477, 1.478, 1.1773, 1.1774 och 1.1783 är delade.
+- Könsneutral text: ”han” och ”hon” är utbytta mot namnet eller rollen i 1.949, 1.971, 1.973, 1.978, 1.983, 1.990,
+  1.993, 1.1026, 1.1366, 1.1374, 1.1376, 1.1379, 1.1380, 1.1384, 1.1683, 1.1775, 1.1777 och 1.1891. I 1.1775 och
+  1.1777 gäller det också delkortens svarsalternativ och `rättSvar`, som ändrats likadant.
+- 1.1380: felsvarens kommentarer förklarar nu felet (”Talet 18 ger 18 + 36 = 54, inte 36 …”) i stället för att bara
+  räkna.
+- Svaren är oförändrade.
+
+Kontroller:
+- `kg-fler.cjs` på de 117 ändrade uppgifterna gav 0 fel (123 kort).
+- Mobil och dator med lösning: sju för breda kontrollrader (1.108, 1.197, 1.985, 1.998, 1.1010, 1.1014 och 1.1874) är
+  delade. Därefter inga breda rader.
+- Validatorn gav inga nya fynd (51 och 139).
+- `ma1-ekvationsproblem-2026-11-06.test.js` låste ”stannar hon” i 1.1683 och kräver nu ”stannar Nora”. Övriga tester
+  som läser Ma1-banken ger samma resultat som före ändringen.
+
+Nästa: `intervall`.
