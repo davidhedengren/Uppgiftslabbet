@@ -4119,3 +4119,5 @@ Ma1, linjer och priser (2026-12-18). Läraren vill använda x och y i gemensamma
 Ma1 5.672 och Ma3 1.1568 (2026-12-21). Ange riktningen i frågan när minsta resultatet för två åtskilda intervall avser en ökning. I 1.1568 behöver eleven välja uttryck före insättning. Visa villkoren på varsin rad och använd träningsnivå 2. [Beslut och jämförelser](FELRAPPORTER_2026-12-21_0824.md).
 
 Ma3, deriverbarhet (2026-12-21). I en styckvis funktion kräver valet av uttryck före gränsvärde eller derivering normalt träningsnivå 2. Ange när tabellens mönster antas fortsätta. Kontrollera även att svarsalternativ som behövs på papperet visas och att ”Visa svar” före eget svar visar formlerna i rätt kommentar. [Granskning och tester](MA3_DERIVERBARHET_2026-12-21.md).
+
+Ma3, skarvar och parametrar (2026-12-21). Fråga vad lutningen närmar sig när ett ensidigt gränsvärde avses. ”Strax till vänster” anger ingen bestämd punkt. Låt elever jämföra sin motivering med facit först efter sista talsvaret. Prova avrundade svar på det inlästa spelkortet med `kgInstruktion`. Rådata saknade kravet ”Svara exakt.” i testet för 3.1213. [Granskning och tester](MA3_SKARVAR_2026-12-21.md).
