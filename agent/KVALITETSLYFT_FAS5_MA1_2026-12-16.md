@@ -1692,3 +1692,35 @@ Kontroller:
 - Tester som läser Ma1-banken: samma resultat som före ändringen, utom Ma3c-testet `fellogg-2026-11-03-0915` (4.125).
 
 Nästa: `avrundning`.
+
+## `avrundning` (2026-12-21)
+
+Byggskript: `tools/bygg-fas5-ma1-avrundning-2026-12-21.py`. 69 av 71 uppgifter är ändrade. 0.1004 och 0.1378 var redan bra.
+
+- Ett fyrtiotal facit var löpande text utan rubriker. Det gällde 0.176–0.193, 0.592, 0.901–0.914, 0.996–0.1003, 0.1075,
+  0.1085–0.1087 och 0.1115–0.1117. Nu har varje steg en rubrik med uppgiftens tal, till exempel ”Hundradelssiffran i
+  3,951 är 5, så tiondelen ska öka med 1”. Där en nia rullar över (3,951, 7,95, 0,9984, 2,998 och 19,996) visar facit
+  additionen och säger varför nollorna skrivs ut.
+- Mallrubriker är ersatta:
+  - ”Avrundning: titta på första siffran som tas bort; 5 eller mer avrundar uppåt, annars nedåt” stod i nio uppgifter;
+  - ”Hitta närmaste …” och ”Jämför avstånden” stod i 0.722–0.726;
+  - ”Hitta de … första värdesiffrorna” och ”Använd nästa siffra för avrundningen” stod i 0.729–0.731;
+  - ”Dividera”, ”Räkna talen” och ”Avrunda varje alternativ …” är också ersatta.
+- 0.997 (läkemedelsdos) hade ingen avrundning, eftersom 0,125 · 68 = 8,5 exakt. Patienten väger nu 67 kg och dosen avrundas
+  till tiondels milligram: 8,375 ≈ 8,4 mg.
+- 0.592 har nu fem steg med rubriker. ”Eleven använder …” i bedömningsraden är ändrat till ”Lösningen använder …”.
+- Delade ledtrådar är ersatta med egna. Det gäller 0.717–0.721, 0.723–0.730, 0.1085–0.1087, 0.1115–0.1117 och
+  delkorten i 0.1377, 0.1379 och 0.1380. Provvarianterna behåller sina parallella frågor.
+- Låsta värden behålls:
+  - alternativen i 0.727, 0.728 och 0.906;
+  - rubrikerna och 60,37 i 0.1004;
+  - rubrikerna med siffror i 0.1377–0.1380.
+- Alla flervalsuppgifter (0.186, 0.190, 0.192, 0.727, 0.728 och 0.906) hade redan kommentarer till felvalen.
+
+Kontroller:
+- `kg-fler.cjs` på alla 71 uppgifter (80 kort) gav 0 fel. Svaren provades för 0.179, 0.910, 0.912, 0.997 och 0.1115.
+- Mobil och dator med lösning (72 kort) gav inga breda rader. Genomlästa skärmbilder: 0.997 och 0.1075.
+- Validatorn gav inga nya fynd (51 och 139).
+- Testerna som läser Ma1-banken ger samma resultat som före ändringen.
+
+Nästa: `overslag_grunder`.

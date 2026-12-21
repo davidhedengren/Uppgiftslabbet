@@ -1172,3 +1172,27 @@ test('decimaltal_positionssystem: rubriker i alla steg, inga mallrubriker eller 
   assert.match(text(id('0.896').s), /1,25/);
   assert.equal(id('0.1047').rättSvar, 0.707);
 });
+
+test('avrundning: rubriker i alla steg, inga mallrubriker och egna ledtrådar', () => {
+  const omr = bank.filter(q => q.omr === 'avrundning');
+  assert.equal(omr.length, 71);
+  const lt = new Map();
+  for (const q of omr) {
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.ok((s.match(/<li>/g) || []).length > 0, q.id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/class="facit-rubrik"/g) || []).length, q.id);
+      assert.doesNotMatch(s, /titta på första siffran som tas bort|>Jämför avstånden<|>Hitta närmaste|Använd nästa siffra för avrundningen|>Dividera<|>Räkna talen<|\bEleven\b/, q.id);
+      assert.doesNotMatch(text(d.t), /Svara (i|med)|\bEleven\b/, q.id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(q.id)); }
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+  // 0.997 har en verklig avrundning: 0,125 · 67 = 8,375 ≈ 8,4 mg.
+  nara(id('0.997').rättSvar, Math.round(0.125 * 67 * 10) / 10);
+  assert.match(text(id('0.997').t), /67 kg/);
+  assert.match(text(id('0.997').t), /avrundas till tiondels milligram/);
+  // Provvarianterna behåller parallella frågor.
+  for (const [x, tal] of [['0.1115', '6,4'], ['0.1116', '7,8'], ['0.1117', '2,76']]) assert.match(text(id(x).t), new RegExp(tal));
+  assert.match(text(id('0.592').s), /7,45/);
+});
