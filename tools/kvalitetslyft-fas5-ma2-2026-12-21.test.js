@@ -412,3 +412,22 @@ test('grafisk lösning (1.1625–1.1656): ingen mallrubrik, ingen \\qquad-kontro
   assert.deepEqual(id('1.1655').rättSvar, [4, 2, 8]);
   assert.equal(id('1.1653').rättSvar, 13);
 });
+
+test('speciella ekvationssystem (1.31–1.343): rubriker som säger vad som jämförs, inget gemensamt mallfacit', () => {
+  const ids = ['1.31', '1.34', '1.35', '1.36', '1.63', '1.81', '1.89', '1.91', '1.93', '1.97', '1.115', '1.116', '1.130',
+    '1.141', '1.199', '1.209', '1.218', '1.285', '1.286', '1.287', '1.288', '1.323', '1.324', '1.343'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'speciella_ekvationssystem', x);
+    granskat(q);
+    assert.match(q.s, /facit-rubrik/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\qquad|Skriv ekvationerna på jämförbar form|a = 6/, x);
+    assert.doesNotMatch(q.ledtrad, /(?<![\wåäöÅÄÖ\\(])[xy]-axeln|y = kx/, x);
+  }
+  const facit = ['1.285', '1.286', '1.287', '1.288'].map((x) => id(x).s);
+  assert.equal(new Set(facit).size, 4);
+  assert.doesNotMatch(id('1.130').t, /Endast svar/);
+  assert.match(id('1.115').t, /utom två värden/);
+  assert.deepEqual(id('1.343').rättSvar, [4, 8]);
+  assert.deepEqual(id('1.31').rättSvar, [null, -1, 3]);
+});

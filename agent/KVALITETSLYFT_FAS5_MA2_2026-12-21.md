@@ -548,4 +548,27 @@ Kontroller:
 
 Området `grafisk_losning_ekvationssystem` är klart: 85 uppgifter, alla omskrivna.
 
-Nästa: `speciella_ekvationssystem`.
+Nästa: `speciella_ekvationssystem`, se nedan.
+
+## `speciella_ekvationssystem`, första delen: 1.31–1.343
+
+Byggskript: `tools/bygg-fas5-ma2-speciella-ekvationssystem-a-2026-12-21.py`. Alla 24 uppgifter är omskrivna, och
+svaren är desamma. Området har 47 uppgifter.
+
+- Facit var löpande text utan rubriker. 1.285–1.288 hade dessutom samma facit (”Skriv ekvationerna på jämförbar
+  form …”) oavsett system och svar. Nu säger rubriken vad som jämförs: vilken ekvation som delas eller
+  multipliceras, vilka \(k\) och \(m\) linjerna har och vad det betyder för antalet lösningar.
+- 1.31, 1.89, 1.115 och 1.141 har ett facit per del. 1.81 och 1.209 har fått ledtrådar i delkorten.
+- 1.36 och 1.89 förklarar med en gemensam punkt på \(y\)-axeln varför systemet aldrig saknar lösning.
+- 1.31 och 1.115 tar upp fallen där en koefficient blir 0 (systemet har då ändå en lösning).
+- 1.343 räknar med faktorn \(c\) mellan ekvationerna och förklarar varför \(a=-4\) utesluts.
+- 1.130: ”Endast svar krävs.” är borttaget ur uppgiften.
+- Ledtrådar skriver \(x\), \(y\), \(k\) och \(m\) som matematik.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (30 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `speciella_ekvationssystem` 1.690–1.1228.
