@@ -2738,4 +2738,30 @@ Kontroller:
 - Validatorn gav inga nya fynd (51 och 139).
 - Hela Ma1-sviten går igenom. Det nya testblocket fallerar på den gamla versionen.
 
-Nästa: `rata_linjens_ekvation`, andra delen (2.176–2.485, 33 uppgifter; rätta `(-0,5)` i 2.422).
+Nästa: `rata_linjens_ekvation`, andra delen (2.176–2.485, 33 uppgifter; rätta `(-0,5)` i 2.422), se nedan.
+
+## `rata_linjens_ekvation`, andra delen: 2.176–2.485
+
+Byggskript: `tools/bygg-fas5-ma1-rata-linjens-ekvation-b-2026-12-21.py`. Alla 33 uppgifter är ändrade.
+
+- De flesta facit var löpande text med ”Steg 1:”, ”Nyckelidé:”, ”Metod:” och \(\Rightarrow\)-kedjor. 2.182 och 2.208
+  saknade svarsrad. Nu är alla facit steglistor med regeln i rubriken: \(k=\dfrac{\Delta y}{\Delta x}\),
+  \(k=\dfrac{y_2-y_1}{x_2-x_1}\) och \(k_1\cdot k_2=-1\). 2.182 och 2.208 har delade facit för a), b) och c).
+- 2.212 leder till en andragradsekvation i parametern \(a\). Den löses nu grafiskt med en SVG-graf där nollställena
+  \(a=-2\) och \(a=1\) är markerade, och pq-formeln står som alternativ (`geogebra: true`, miniräknare tillåten).
+- 2.214 hade båda linjerna på en rad med `\qquad`, som blev för bred på mobil. Linjerna står nu i var sitt stycke.
+- 2.421 nämnde parallella linjer i en uppgift om vinkelräta linjer. 2.422 skrev `(-0,5)`, nu \(-0{,}5\).
+- Ledtråden om formelbladet i 2.179 och mallrubriken ”Räta linjens ekvation: \(y=kx+m\), där …” är ersatta. 2.447 har
+  fått en egen ledtråd.
+- Avläsningarna i 2.177, 2.185, 2.206, 2.209, 2.210 och 2.211 är kontrollerade mot figurerna. Punkter, \(k\), \(m\),
+  \(x\) och \(y\) i texterna är satta som matematik.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (44 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda. Grafen i 2.212 är granskad som bild.
+- Validatorn gav inga nya fynd, och ett äldre fynd försvann (51 och 138).
+- Hela Ma1-sviten går igenom. Det nya testblocket fallerar på den gamla versionen.
+
+Området `rata_linjens_ekvation` är nu klart.
+
+Nästa: `bestamma_linjar_funktion`.

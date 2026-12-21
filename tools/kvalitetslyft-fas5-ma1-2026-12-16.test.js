@@ -1879,3 +1879,28 @@ test('rata_linjens_ekvation (2.07–2.165): steglistor med egna rubriker och led
   }
   for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
 });
+
+test('rata_linjens_ekvation (2.176–2.485): steglistor, grafisk lösning i 2.212 och rättad decimal i 2.422', () => {
+  const ids = ['2.176', '2.177', '2.178', '2.179', '2.180', '2.181', '2.182', '2.183', '2.184', '2.185', '2.206', '2.207',
+    '2.208', '2.209', '2.210', '2.211', '2.212', '2.213', '2.214', '2.215', '2.421', '2.422', '2.423', '2.424', '2.447',
+    '2.456', '2.457', '2.480', '2.481', '2.482', '2.483', '2.484', '2.485'];
+  const lt = new Map();
+  for (const id of ids) {
+    const q = bank.find(x => x.id === id);
+    assert.equal(q.omr, 'rata_linjens_ekvation', id);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.match(s, /facit-rubrik/, id);
+      assert.match(s, /facit-svar/, id);
+      assert.doesNotMatch(s, /Steg 1:|Nyckelidé|Metod:|\\Rightarrow|\\quad|Räta linjens ekvation: \\\(y=kx\+m\\\), där/, id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/<li><p class="facit-rubrik">/g) || []).length, id);
+      for (const m of s.matchAll(/\\\((.*?)\\\)|\\\[(.*?)\\\]/g)) assert.doesNotMatch((m[1] || m[2]).replace(/<[^>]*>/g, ''), /[<>]|&[lg]t;/, id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(id + (d.etikett || ''))); }
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+  const q212 = bank.find(x => x.id === '2.212');
+  assert.equal(q212.geogebra, true);
+  assert.match(q212.s, /<svg/);
+  assert.doesNotMatch(bank.find(x => x.id === '2.422').s, /\(-0,5\)/);
+});
