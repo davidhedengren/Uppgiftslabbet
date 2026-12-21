@@ -299,4 +299,31 @@ Kontroller:
 
 Området `linjara_ekvationssystem` är klart: 84 uppgifter, varav 83 ändrade.
 
-Nästa: `substitutionsmetoden`.
+Nästa: `substitutionsmetoden`, se nedan.
+
+## `substitutionsmetoden`, första delen: 1.26–1.341
+
+Byggskript: `tools/bygg-fas5-ma2-substitutionsmetoden-a-2026-12-21.py`. Alla 27 uppgifter är ändrade, och svaren
+är desamma.
+
+- Facit skrevs förut efter en gemensam mall i löpande text: ”Den första ekvationen ger … Sätt in det uttrycket i
+  den andra ekvationen. Efter insättning och förenkling fås \(3y-9=0\).” Själva insättningen syntes inte. Nu är
+  varje facit en steglista:
+  - rubriken säger vilket uttryck som sätts in var, till exempel ”Substitutionsmetoden: sätt in \(x=y+4\) i
+    \(2x+y=17\)”;
+  - insättningen och varje förenkling står på egen rad;
+  - en kontroll i den andra ekvationen avslutar.
+- ⇒-kedjor, \Leftrightarrow-kedjor och \boxed är borta.
+- 1.153 säger ”Elias” i stället för ”eleven” och visar att felet är att \(-4\) flyttats utan teckenbyte.
+- 1.341 visar pq-formeln med \(p=-6\) och \(q=7-m\).
+- Ledtrådar med formler som vanlig text (”ett negativt x-värde”) är matematik.
+- Två äldre tester styr ordvalet: 1.328 säger ”ingen lösning” och 1.327 ”den vertikala linjen”.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (27 kort).
+- Alla kort visades på mobil och dator. Rubriker där formler bröts mitt i (1.60, 1.328) är omskrivna, och
+  kontrollrubrikerna heter ”Kontroll i \(2x+y=17\)”.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `substitutionsmetoden`, andra delen (1.900–1.917 och 1.1208–1.1214).

@@ -242,3 +242,22 @@ test('linjara_ekvationssystem (1.1561–1.1592): kontroller med värden, inga �
   assert.deepEqual(id('1.1590').rättSvar, [1.5, 3.5]);
   assert.deepEqual(id('1.1592').rättSvar, [70, 50]);
 });
+
+test('substitutionsmetoden (1.26–1.341): steglistor med insättningen i rubriken, ingen gammal mall', () => {
+  const ids = ['1.26', '1.60', '1.109', '1.151', '1.152', '1.153', '1.154', '1.155', '1.156', '1.177', '1.178', '1.179',
+    '1.180', '1.181', '1.182', '1.183', '1.184', '1.235', '1.236', '1.273', '1.274', '1.318', '1.319', '1.320', '1.327',
+    '1.328', '1.341'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'substitutionsmetoden', x);
+    granskat(q);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.doesNotMatch(q.s, /Efter insättning och förenkling|Sätt in det uttrycket i den andra|\\Rightarrow|\\Leftrightarrow|\\boxed/, x);
+    assert.doesNotMatch(q.ledtrad, /(?<![\wåäöÅÄÖ\\(])[xy]-(värde|term)/, x);
+  }
+  assert.match(id('1.341').s, /pq-formeln med \\\(p=-6\\\)/);
+  assert.doesNotMatch(id('1.153').s, /[Ee]leven/);
+  assert.deepEqual(id('1.60').rättSvar, ['1', 'nej']);
+  assert.deepEqual(id('1.235').rättSvar, ['\\frac{17}{9}', '- \\frac{7}{9}']);
+  assert.deepEqual(id('1.154').rättSvar, ['5', '-3']);
+});
