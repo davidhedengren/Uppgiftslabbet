@@ -28,7 +28,8 @@ for (const [OMR, TAG, START] of OMG) {
       if (np) assert.deepEqual([q.niva, q.poang], np, q.id);
     }
     // 2026-12-17 (gransvarde): 1.1664, 1.1665, 1.1667 och 1.1668 nivå 1 → 2; 1.1674, 1.1677 och 1.1681 nivå 2 → 3.
-    assert.deepEqual(niv, OMR === 'gransvarde' ? { 1: 8, 2: 11, 3: 8, 4: 3, 5: 2 } : { 1: 12, 2: 10, 3: 5, 4: 3, 5: 2 });
+    // 21 december, 1.1670 kräver val av uttryck och insättning av ett negativt tal.
+    assert.deepEqual(niv, OMR === 'gransvarde' ? { 1: 7, 2: 12, 3: 8, 4: 3, 5: 2 } : { 1: 12, 2: 10, 3: 5, 4: 3, 5: 2 });
   });
 
   test(`${OMR}: facit, ledtrådar och flerval följer reglerna`, () => {

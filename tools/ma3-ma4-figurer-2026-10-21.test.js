@@ -23,7 +23,7 @@ test('Ma3c deriverbarhet: hörn, hopp, ensidiga lutningar och lodrät tangent',(
  assert.deepEqual(ratt(m1,'3.1159').sort(),['B','D']);
  assert.deepEqual(Array.from(q(m1,'3.1162').rättSvar),[2*1,3]);
  const [a,b]=q(m1,'3.1163').rättSvar;assert.equal(2*a*2,8);assert.equal(a*4,16+b);
- assert.match(ratt(m1,'3.1161')[0],/^Ja/);assert.match(ratt(m1,'3.1164')[0],/lodrät/);
+ assert.match(ratt(m1,'3.1161')[0],/^Ja/);assert.match(ratt(m1,'3.1164')[0],/Tangenten i origo är vertikal/);
  for(let i=1157;i<=1164;i++){const t=q(m1,'3.'+i);assert.equal(t.omr,'deriverbarhet');}
  for(let i=1157;i<=1162;i++)assert.ok(q(m1,'3.'+i).t.includes('<svg'),'3.'+i);
  assert.ok(q(m1,'3.1164').t.includes('<svg'));

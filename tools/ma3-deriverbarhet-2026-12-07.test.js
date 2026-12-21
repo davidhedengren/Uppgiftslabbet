@@ -10,13 +10,14 @@ const bank = c.window.BANKMATO1;
 const nya = bank.filter((q) => q.tillagd === 'ma3 deriverbarhet 2026-12-07');
 const id = (x) => nya.find((q) => q.id === x);
 
-test('25 kort 3.1380–3.1404, nivå 1/2/3 = 9/10/6, två delmoment', () => {
+test('25 kort 3.1380–3.1404, nivå 1/2/3 = 8/11/6, två delmoment', () => {
   assert.strictEqual(nya.length, 25);
   assert.strictEqual(nya[0].id, '3.1380');
   assert.strictEqual(nya.at(-1).id, '3.1404');
   assert.ok(nya.every((q) => q.omr === 'deriverbarhet' && q.kap === 3));
   const niv = [1, 2, 3].map((n) => nya.filter((q) => q.traningsniva === n).length);
-  assert.strictEqual(JSON.stringify(niv), JSON.stringify([9, 10, 6]));
+  assert.strictEqual(id('3.1383').traningsniva, 2);
+  assert.strictEqual(JSON.stringify(niv), JSON.stringify([8, 11, 6]));
   const fam = ['Deriverbarhet', 'Deriverbarhet i grafer, tabeller och tillämpningar'].map((f) => nya.filter((q) => q.familj === f).length);
   assert.strictEqual(JSON.stringify(fam), JSON.stringify([11, 14]));
 });

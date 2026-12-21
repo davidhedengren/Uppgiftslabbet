@@ -27,7 +27,8 @@ test('32 kort 3.1529–3.1560 med rätt metadata och nivåer', () => {
     fam[q.familj] = (fam[q.familj] || 0) + 1;
     if (q.traningsniva === 4) { assert.equal(q.niva, 'C', q.id); assert.equal(q.poang, '0/2/0', q.id); }
   }
-  assert.deepEqual(niv, { 1: 11, 2: 10, 3: 6, 4: 5 });
+  for (const id of ['3.1532', '3.1533', '3.1534', '3.1538', '3.1539']) assert.equal(Q(id).traningsniva, 2, id);
+  assert.deepEqual(niv, { 1: 6, 2: 15, 3: 6, 4: 5 });
   assert.deepEqual(fam, { Deriverbarhet: 22, 'Deriverbarhet i grafer, tabeller och tillämpningar': 10 });
   assert.ok(nya.filter((q) => /\|/.test(q.t)).every((q) => q.id === '3.1548'), 'absolutbelopp bara i 1c-kortet');
 });

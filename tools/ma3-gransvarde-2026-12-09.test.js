@@ -27,7 +27,8 @@ test('32 kort 1.1496–1.1527 med rätt metadata och nivåer', () => {
     if (q.traningsniva === 4) { assert.equal(q.niva, 'C', q.id); assert.equal(q.poang, '0/2/0', q.id); }
   }
   // 2026-12-17: 1.1501, 1.1504, 1.1506 och 1.1507 nivå 1 → 2, 1.1515 nivå 2 → 3; 1.1502, 1.1516 och 1.1517 i deriverbarhet.
-  assert.deepEqual(niv, { 1: 8, 2: 13, 3: 7, 4: 4 });
+  assert.equal(Q('1.1502').traningsniva, 2); // 21 december, välj sida före insättning
+  assert.deepEqual(niv, { 1: 7, 2: 14, 3: 7, 4: 4 });
   assert.deepEqual(fam, { 'Beräkna gränsvärden': 14, 'Gränsvärden när x växer obegränsat och i modeller': 10, 'Gränsvärden med parameter': 5, 'Vänster- och högergränsvärden': 3 });
 });
 
