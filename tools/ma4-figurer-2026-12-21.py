@@ -69,6 +69,111 @@ def modell(kurvor, niva, till, xsteg, yr, ysteg, namn):
     return ma3.diagram(linjer, (0, till), yr, xsteg, ysteg, namn, 't', 'y')
 
 
+def rotation(R, r, a, b, xsteg, ysteg, ettR, ettr=None, pisteg=None):
+    """Området mellan R och r (r=None: ner till x-axeln) för a ≤ x ≤ b och kroppen när det roteras kring x-axeln.
+    Etiketterna står bredvid kurvorna. pisteg: x-axeln graderas i den bråkdelen av π."""
+    V, H, O, N = 48, 340, 34, 254
+    xs = [a + (b - a) * i / 200 for i in range(201)]
+    topp = max(R(x) for x in xs)
+    n = int(topp / ysteg + 1.25)
+    ym = n * ysteg
+    x0, x1 = a - (0.18 if a == 0 else 0.35) * (b - a), b + 0.3 * (b - a)
+    if a > 0:
+        x0 = min(0, x0) if a <= 0.6 * (b - a) or a / (b - a) <= 1.2 else x0
+
+    def X(x):
+        return round(V + (x - x0) / (x1 - x0) * (H - V), 1)
+
+    def Y(y):
+        return round((O + N) / 2 - y / ym * (N - O) / 2, 1)
+
+    def bana(p):
+        return 'M ' + ' '.join(f'{X(x)} {Y(y)}' for x, y in p)
+
+    def tal(v):
+        return f'{v:g}'.replace('-', '−').replace('.', ',')
+
+    def ellips(x, y, farg, stil):
+        ry = round(abs(Y(y) - Y(0)), 1)
+        return f'<ellipse cx="{X(x)}" cy="{Y(0)}" rx="{round(ry * 0.17, 1)}" ry="{ry}" fill="none" stroke="{farg}" {stil}/>' if ry > 1 else ''
+    ut = []
+    steg = pisteg * pi if pisteg else xsteg
+    i = int(x0 / steg)
+    while i * steg <= x1 + 1e-9:
+        x = i * steg
+        ut += [f'<line x1="{X(x)}" y1="{O}" x2="{X(x)}" y2="{N}" stroke="#E4E3E6"/>',
+               ord_(X(x), N + 17, pitext(i * pisteg) if pisteg else tal(round(x, 6)), '#6B6670', storlek=12)]
+        i += 1
+    for j in range(-n, n + 1):
+        y = j * ysteg
+        ut += [f'<line x1="{V}" y1="{Y(y)}" x2="{H}" y2="{Y(y)}" stroke="#E4E3E6"/>',
+               ord_(V - 7, Y(y) + 4, tal(round(y, 6)), '#6B6670', 'end', storlek=12)]
+    inre = r or (lambda x: 0)
+    for tecken, styrka in ((1, 0.22), (-1, 0.09)):
+        ut.append(f'<path d="{bana([(x, tecken * R(x)) for x in xs] + [(x, tecken * inre(x)) for x in reversed(xs)])} Z" fill="#2D70B3" fill-opacity="{styrka}"/>')
+    ut += [f'<line x1="{V}" y1="{Y(0)}" x2="{H}" y2="{Y(0)}" stroke="#2B2527" stroke-width="1.5"/>', ord_(H + 26, Y(0) + 4, 'x', kursiv=True),
+           f'<path d="M {H + 13} {Y(0) - 11} a 5 11 0 1 0 5 15" fill="none" stroke="#6B6670" stroke-width="1.8"/>',
+           f'<path d="M {H + 21} {Y(0) - 1} l -6.5 2 l 5 6 Z" fill="#6B6670"/>']
+    if x0 <= 0:
+        ut += [f'<line x1="{X(0)}" y1="{O}" x2="{X(0)}" y2="{N}" stroke="#2B2527" stroke-width="1.5"/>', ord_(X(0), 22, 'y', kursiv=True)]
+    tunn = 'stroke-width="1" stroke-dasharray="3 3"'
+    for d in (1 / 3, 2 / 3):
+        ut.append(ellips(a + (b - a) * d, R(a + (b - a) * d), GRÅ, tunn))
+    for f, farg in ((R, BLÅ), (r, RÖD)):
+        if f:
+            ut += [f'<path d="{bana([(x, -f(x)) for x in xs])}" fill="none" stroke="{farg}" stroke-width="1.5" stroke-dasharray="6 4"/>',
+                   ellips(a, f(a), farg, 'stroke-width="1.6"'), ellips(b, f(b), farg, 'stroke-width="1.6"'),
+                   f'<path d="{bana([(x, f(x)) for x in xs])}" fill="none" stroke="{farg}" stroke-width="2.5"/>']
+    halo = 'paint-order="stroke" stroke="#fff" stroke-width="4" '
+    m = a + (b - a) * 0.45
+    ut.append(ord_(X(ettR[1]) if len(ettR) > 1 else X(m), Y(ettR[2]) if len(ettR) > 1 else Y(R(m)) - 12, ettR[0], BLÅ,
+                   'end' if len(ettR) == 1 and R(b) > R(a) else 'start' if len(ettR) == 1 and R(b) < R(a) else 'middle').replace('<text ', '<text ' + halo, 1))
+    if r:
+        ut.append(ord_(X(ettr[1]), Y(ettr[2]), ettr[0], RÖD).replace('<text ', '<text ' + halo, 1))
+    namn = f'Området {"mellan " + ettR[0] + " och " + ettr[0] if r else "under " + ettR[0]} och kroppen som bildas när det roteras kring x-axeln.'
+    return ram(380, 284, namn, *[u for u in ut if u])
+
+
+def yaxel(f, topp, xr, yr, xsteg, ysteg, etikett, plats):
+    """Området mellan y-axeln, kurvan x = f(y) och linjen y = topp. Det ska roteras kring y-axeln."""
+    p = [(f(topp * i / 200), topp * i / 200) for i in range(201)]
+    t = f'{topp:g}'.replace('.', ',')
+    return ma3.diagram([([(0, topp), (f(topp), topp)], BLÅ, f'y = {t}', (f(topp) * 0.5, topp + (yr[1] - yr[0]) * 0.03)), (p, RÖD, etikett, plats)],
+                       xr, yr, xsteg, ysteg, f'Området i första kvadranten mellan y-axeln, kurvan {etikett} och linjen y = {t}.', 'x', 'y', fyll=[(0, 0)] + p + [(0, topp)])
+
+
+def normal(mu, sigma, a, b, orter=()):
+    """Normalfördelningskurva med arean mellan a och b skuggad (None = ända ut). orter: gränser som skrivs ut under axeln."""
+    V, H, O, N = 24, 356, 24, 170
+    lo, hi = mu - 3.5 * sigma, mu + 3.5 * sigma
+
+    def X(x):
+        return round(V + (x - lo) / (hi - lo) * (H - V), 1)
+
+    def Y(x):
+        return round(N - exp(-((x - mu) / sigma) ** 2 / 2) * (N - O), 1)
+
+    def bana(u, v):
+        return ' '.join(f'{X(u + (v - u) * i / 160)} {Y(u + (v - u) * i / 160)}' for i in range(161))
+
+    def tal(v):
+        return f'{v:g}'.replace('.', ',')
+    u, v = lo if a is None else a, hi if b is None else b
+    ut = [f'<path d="M {X(u)} {N} {bana(u, v)} {X(v)} {N} Z" fill="#2D70B3" fill-opacity="0.25"/>',
+          f'<path d="M {bana(lo, hi)}" fill="none" stroke="{BLÅ}" stroke-width="2.5"/>',
+          f'<line x1="{V}" y1="{N}" x2="{H}" y2="{N}" stroke="#2B2527" stroke-width="1.5"/>',
+          f'<line x1="{X(mu)}" y1="{Y(mu)}" x2="{X(mu)}" y2="{N}" stroke="{GRÅ}" stroke-width="1.2" stroke-dasharray="4 4"/>']
+    for x in (a, b):
+        if x is not None:
+            ut.append(f'<line x1="{X(x)}" y1="{Y(x)}" x2="{X(x)}" y2="{N}" stroke="{BLÅ}" stroke-width="1.5"/>')
+    for x, t in orter or [(x, tal(x)) for x in sorted({y for y in (a, mu, b) if y is not None})]:
+        ut += [f'<line x1="{X(x)}" y1="{N}" x2="{X(x)}" y2="{N + 5}" stroke="#2B2527"/>', ord_(X(x), N + 20, t, storlek=12)]
+    gräns = f'mellan {tal(a)} och {tal(b)}' if a is not None and b is not None else f'över {tal(a)}' if b is None else f'under {tal(b)}'
+    if any(isinstance(t, str) and not t.replace(',', '').isdigit() for _, t in orter):
+        gräns = 'mellan ' + orter[0][1] + ' och ' + orter[-1][1] if a is not None and b is not None else 'under ' + orter[0][1]
+    return ram(380, 204, f'Normalfördelningskurva med medelvärdet {tal(mu)}. Arean {gräns} är skuggad.', *ut)
+
+
 F = Fraction
 FACIT = {
     '1.161': pigraf(lambda x: sin(x / 2), 4, 1, (-1, 1), 'Graf till y = sin(x/2) med perioden 4π.', 'y = sin(x/2)'),
@@ -109,8 +214,90 @@ FACIT = {
                          'Grafen till h(x) = ln x − x/3. Den skär x-axeln två gånger och har sitt största värde vid x = 3.', 'x', 'y'),
     '2.278': ma3.diagram([(ma3.punkter(lambda x: exp(-x / 2) * (2 * x - x * x / 2), 0, 5, 240), RÖD, 'y = f′(x)', (2.75, 0.8)), ([(0, 0.5), (5, 0.5)], BLÅ, 'y = 0,5', (4.2, 0.56))],
                          (0, 5), (-0.25, 1), 1, 0.25, 'Grafen till f′ och linjen y = 0,5. De skär varandra två gånger.', 'x', 'y'),
+    # Hastigheter och nettoflöden där tecknet avgör
+    '3.89': ma3.diagram([(ma3.punkter(lambda t: t * t - 6 * t + 8, 0, 5), RÖD, 'v(t)', (0.75, 6))], (0, 5), (-2, 8), 1, 2,
+                        'Hastigheten v(t) för 0 ≤ t ≤ 5. Den är negativ mellan t = 2 och t = 4.', 't', 'v'),
+    '3.184': ma3.diagram([(ma3.punkter(lambda t: 3 * t * t - 18 * t + 15, 0, 6), RÖD, 'v(t)', (0.75, 10))], (0, 6), (-15, 15), 1, 5,
+                         'Hastigheten v(t) för 0 ≤ t ≤ 6. Den är negativ mellan t = 1 och t = 5.', 't', 'v'),
+    '3.196': ma3.diagram([([(0, 3), (5, -2)], RÖD, 'v(t) = 3 − t', (1.9, 2.1))], (0, 5), (-3, 4), 1, 1,
+                         'Hastigheten v(t) = 3 − t. Den byter tecken vid t = 3.', 't', 'v'),
+    '3.248': ma3.diagram([(ma3.punkter(lambda t: -10 + 2 * t + 20 * sin(pi * t / 6), 0, 12, 240), RÖD, 'q(t)', (5.6, 13))], (0, 12), (-15, 20), 2, 5,
+                         'Nettoflödet q(t) för 0 ≤ t ≤ 12. Det byter tecken tre gånger.', 't', 'q'),
+    '3.428': ma3.diagram([(ma3.punkter(lambda t: 6 * t - t * t, 0, 8), RÖD, 'v(t)', (4.9, 9))], (0, 8), (-20, 15), 1, 5,
+                         'Hastigheten v(t) för 0 ≤ t ≤ 8. Den är negativ efter t = 6.', 't', 'v'),
+    # Rotation kring en linje ovanför området
+    '3.122': ma3.diagram([([(0, 0), (2, 2)], BLÅ, 'y = x', (0.8, 1.15)), ([(2, 0), (2, 2)], BLÅ, '', (0, 0)), ([(0, 3), (3, 3)], GRÅ, 'rotationsaxel y = 3', (1.6, 3.12))],
+                         (0, 3), (0, 4), 1, 1, 'Området under y = x för 0 ≤ x ≤ 2 och rotationsaxeln y = 3.', 'x', 'y', fyll=[(0, 0), (2, 2), (2, 0)]),
+    '3.126': ma3.diagram([(ma3.punkter(lambda x: x ** 0.5, 0, 4, 200), BLÅ, 'y = √x', (1.7, 1.6)), ([(4, 0), (4, 2)], BLÅ, '', (0, 0)), ([(0, 3), (5, 3)], GRÅ, 'rotationsaxel y = 3', (2.5, 3.12))],
+                         (0, 5), (0, 4), 1, 1, 'Området under y = √x för 0 ≤ x ≤ 4 och rotationsaxeln y = 3.', 'x', 'y', fyll=ma3.punkter(lambda x: x ** 0.5, 0, 4, 200) + [(4, 0)]),
+    # Sannolikheter som areor
+    '3.41': ma3.diagram([([(0, 0), (2, 1)], RÖD, 'f(x) = x/2', (0.85, 0.62)), ([(1.5, 0), (1.5, 0.75)], BLÅ, '', (0, 0)), ([(2, 0), (2, 1)], BLÅ, '', (0, 0))], (0, 2.5), (0, 1.25), 0.5, 0.25,
+                        'Täthetsfunktionen f(x) = x/2. Arean mellan 1,5 och 2 är skuggad.', 'x', 'y', fyll=[(1.5, 0), (1.5, 0.75), (2, 1), (2, 0)]),
+    '3.257': normal(72, 8, 65, 80),
+    '3.160': normal(50, 4, 46, 58),
+    '3.223': normal(50, 4, 42, 58),
+    '4.541': normal(50, 10, 60, None),
+    '4.543': normal(266, 16, 240, 280),
+    '4.544': normal(800, 39, None, 750.02, [(750.02, 'X'), (800, '800')]),
+    '4.545': normal(171, 7, 162.03, 179.97, [(162.03, '171 − a'), (171, '171'), (179.97, '171 + a')]),
 }
+
 NYA = {
+    # Y-axeln: 3.153 var avklippt före skärningen och kurvorna saknade namn och skala
+    '3.151': yaxel(lambda y: y ** 0.5, 3, (0, 3), (0, 4), 1, 1, 'y = x²', (1.75, 1.6)),
+    '3.152': yaxel(lambda y: y ** (1 / 3), 2, (0, 2), (0, 3), 0.5, 1, 'y = x³', (1.35, 1)),
+    '3.153': yaxel(lambda y: y * y, 2, (0, 5), (0, 3), 1, 1, 'y = √x', (2.7, 1.25)),
+    '3.154': yaxel(lambda y: 2 * y, 1.5, (0, 4), (0, 2), 1, 0.5, 'y = x/2', (2.3, 0.75)),
+    '3.155': yaxel(lambda y: y ** 0.25, 2, (0, 2), (0, 3), 0.5, 1, 'y = x⁴', (1.4, 1)),
+    # Andra rotationsaxlar: skuggning, skala och namn på linjerna
+    '3.59': ma3.diagram([(ma3.punkter(lambda x: 2 + 0.2 * x * x, 0, 4), BLÅ, 'ytterkant', (2.3, 3.6)), (ma3.punkter(lambda x: 1.5 + 0.15 * x * x, 0, 4), RÖD, 'innerkant', (2.9, 2))],
+                        (0, 5), (0, 6), 1, 1, 'Vasens ytterkant och innerkant för 0 ≤ x ≤ 4. Materialet är området mellan dem.', 'x', 'y',
+                        fyll=ma3.punkter(lambda x: 2 + 0.2 * x * x, 0, 4) + ma3.punkter(lambda x: 1.5 + 0.15 * x * x, 0, 4)[::-1]),
+    '3.101': ma3.diagram([(ma3.punkter(lambda x: x ** 0.5, 0, 4, 200), BLÅ, 'y = √x', (1.4, 1.55)), ([(0, 0), (4, 2)], RÖD, 'y = x/2', (2.9, 0.95)), ([(0, -1), (5, -1)], GRÅ, 'rotationsaxel y = −1', (3.4, -0.85))],
+                         (0, 5), (-2, 3), 1, 1, 'Området mellan y = √x och y = x/2 för 0 ≤ x ≤ 4. Rotationsaxeln är linjen y = −1.', 'x', 'y', fyll=ma3.punkter(lambda x: x ** 0.5, 0, 4, 200)),
+    '3.108': ma3.diagram([(ma3.punkter(lambda x: x * x, -2.3, 2.3), RÖD, 'y = x²', (1.95, 2.2)), ([(-3, 4), (3, 4)], BLÅ, 'y = 4', (-2.65, 3.45)), ([(-3, 5), (3, 5)], GRÅ, 'rotationsaxel y = 5', (1.1, 5.15))],
+                         (-3, 3), (0, 6), 1, 1, 'Området mellan parabeln y = x² och linjen y = 4. Rotationsaxeln är linjen y = 5.', 'x', 'y', fyll=ma3.punkter(lambda x: x * x, -2, 2)),
+    '3.113': ma3.diagram([(ma3.punkter(lambda x: x * x, 0, 3), BLÅ, 'y = x²', (2.2, 6.4)), ([(3, 0), (3, 9)], BLÅ, '', (0, 0))], (0, 4), (0, 10), 1, 2,
+                         'Området under y = x² från x = 0 till x = 3.', 'x', 'y', fyll=ma3.punkter(lambda x: x * x, 0, 3) + [(3, 0)]),
+    # Rotationskropparna: etiketterna låg på kurvorna. Nya tal i 3.180, 3.219, 3.228, 3.431, 3.434, 3.435, 3.436 och 3.440 (dubbletter)
+    '3.28': rotation(lambda x: x, None, 0, 2, 0.5, 1, ('y = x',)),
+    '3.429': rotation(lambda x: x, None, 0, 1, 0.5, 0.5, ('y = x',)),
+    '3.46': rotation(lambda x: 1 + x ** 0.5, lambda x: 0.5 + x / 4, 0, 4, 1, 1, ('ytterkant',), ('innerkant', 2.2, 0.35)),
+    '3.430': rotation(lambda x: 2 * x, None, 0, 1, 0.5, 1, ('y = 2x',)),
+    '3.249': rotation(lambda x: exp(-x * x), None, 0, 1.5, 0.5, 0.5, ('y = e⁻ˣ²', 1.2, 0.62)),
+    '3.431': rotation(lambda x: x / 3, None, 0, 3, 1, 0.5, ('y = x/3',)),
+    '3.432': rotation(lambda x: 3 * x, None, 0, 1, 0.5, 1, ('y = 3x',)),
+    '3.433': rotation(lambda x: 2 * x, None, 0, 2, 0.5, 1, ('y = 2x',)),
+    '3.250': rotation(lambda x: log(x + 1), None, 0, 3, 1, 0.5, ('y = ln(x + 1)',)),
+    '3.111': rotation(lambda x: x ** 0.5, None, 0, 4, 1, 1, ('y = √x',)),
+    '3.434': rotation(lambda x: 3, lambda x: x, 0, 2, 0.5, 1, ('y = 3', 1, 3.35), ('y = x', 1.4, 0.55)),
+    '3.435': rotation(lambda x: x ** 0.5, None, 1, 3, 1, 0.5, ('y = √x',)),
+    '3.251': rotation(sin, lambda x: 0.3, 0.3047, pi - 0.3047, 1, 0.5, ('y = sin x', pi / 2, 1.08), ('y = 0,3', pi / 2, 0.08)),
+    '3.436': rotation(lambda x: x * x + 1, None, 0, 1, 0.5, 1, ('y = x² + 1',)),
+    '3.124': rotation(lambda x: 2 * x, lambda x: x, 0, 2, 0.5, 1, ('y = 2x',), ('y = x', 1.4, 0.45)),
+    '3.437': rotation(lambda x: 3, lambda x: 1, 0, 5, 1, 1, ('y = 3', 2.5, 3.35), ('y = 1', 2.5, 0.35)),
+    '3.438': rotation(sin, None, 0, pi, 1, 0.5, ('y = sin x', pi / 2, 1.08), pisteg=F(1, 2)),
+    '3.252': rotation(lambda x: (1 + x * x) ** 0.5 - 1, None, 0, 2, 0.5, 0.5, ('y = √(1 + x²) − 1', 0.8, 0.9)),
+    '3.180': rotation(lambda x: 2 * x ** 0.5, None, 0, 3, 1, 1, ('y = 2√x',)),
+    '3.181': rotation(lambda x: 2, lambda x: x * x, 0, 2 ** 0.5, 0.5, 1, ('y = 2', 0.7, 2.25), ('y = x²', 1.1, 0.3)),
+    '3.186': rotation(lambda x: 3 - x, None, 0, 3, 1, 1, ('y = 3 − x',)),
+    '3.440': rotation(lambda x: 2 * x, lambda x: x * x, 0, 2, 0.5, 1, ('y = 2x',), ('y = x²', 1.4, 0.5)),
+    '3.194': rotation(lambda x: x * x, None, 0, 1, 0.5, 0.5, ('y = x²',)),
+    '3.197': rotation(lambda x: x, lambda x: x * x, 0, 1, 0.5, 0.5, ('y = x',), ('y = x²', 0.72, 0.12)),
+    '3.203': rotation(lambda x: 2 - x, None, 0, 2, 0.5, 1, ('y = 2 − x',)),
+    '3.253': rotation(lambda x: exp(-x), lambda x: x / 5, 0, 1.32672, 0.5, 0.5, ('y = e⁻ˣ',), ('y = 0,2x', 1.5, 0.38)),
+    '3.207': rotation(lambda x: x * x, None, 0, 2, 0.5, 1, ('y = x²',)),
+    '3.215': rotation(lambda x: x ** 0.5, lambda x: x / 2, 0, 4, 1, 1, ('y = √x',), ('y = x/2', 2.7, 0.45)),
+    '3.219': rotation(lambda x: 4 - 2 * x, None, 0, 2, 0.5, 1, ('y = 4 − 2x',)),
+    '3.220': rotation(lambda x: x, lambda x: x * x / 4, 0, 4, 1, 1, ('y = x',), ('y = x²/4', 2.8, 0.5)),
+    '3.228': rotation(lambda x: x / 2 + 1, None, 0, 2, 0.5, 1, ('y = x/2 + 1',)),
+    '3.511': rotation(lambda x: 1, None, 0, 3, 1, 1, ('y = 1', 1.5, 1.15)),
+    '3.512': rotation(lambda x: 2, None, 0, 5, 1, 1, ('y = 2', 2.5, 2.25)),
+    '3.513': rotation(lambda x: x, None, 0, 3, 1, 1, ('y = x',)),
+    '3.514': rotation(lambda x: x ** 0.5, None, 0, 2, 0.5, 0.5, ('y = √x',)),
+    '3.515': rotation(lambda x: 1 / x, None, 1, 2, 0.5, 0.5, ('y = 1/x',)),
+    '3.516': rotation(lambda x: x / 2, None, 0, 6, 1, 1, ('y = x/2',)),
+    '3.517': rotation(lambda x: (2 * x) ** 0.5, None, 0, 3, 1, 1, ('y = √(2x)',)),
     # 2.22 och 2.138 var samma uppgift
     '2.138': ma3.diagram([([(-3 ** 0.5, 0), (-3 ** 0.5, 6), (3 ** 0.5, 6), (3 ** 0.5, 0)], BLÅ, '(x, 9 − x²)', (2.75, 6.1)),
                           (ma3.punkter(lambda x: 9 - x * x, -3, 3), RÖD, 'y = 9 − x²', (1.7, 8.4))], (-4, 4), (0, 10), 1, 2,
@@ -137,9 +324,7 @@ ARIA = {
     '2.121': 'Papper på 30 cm × 20 cm med en kvadrat med sidan x markerad i varje hörn.',
     '3.10': 'Flödet i liter per minut: från 0 till 12 på 2 minuter, konstant till 6 minuter och sedan ner till 4 vid 10 minuter.',
     '3.21': 'Området mellan linjerna y = 2 och y = x för 0 ≤ x ≤ 2.',
-    '3.59': 'Vasens ytterkant och innerkant för 0 ≤ x ≤ 4.',
     '3.80': 'Triangeln mellan linjen y = 2 − x och koordinataxlarna.',
-    '3.108': 'Parabeln y = x², linjen y = 4 och rotationsaxeln y = 5.',
     '3.139': 'Hastigheten v(t) för 0 ≤ t ≤ 4. Den är noll vid t = 1 och t = 3.',
     '4.29': 'Talen z₁ = −2 + 3i och z₂ = 3 − i i det komplexa talplanet.',
 }
@@ -173,6 +358,53 @@ TEXT |= {
     '2.260': [(r'\(y=12-x^2\)', r'\(y=27-x^2\)')],
     '2.498': [(r'\(y=12-x^2\)', r'\(y=27-x^2\)')],
     '2.529': [('omkretsen 20 cm', 'omkretsen 36 cm')],
+    # v(t)=t²−4t+3 för 0≤t≤4 fanns på fyra kort (3.139 har den kvar), 3.123 var nästan 3.55 och 3.84 var 3.69
+    '3.89': [(r'v(t)=t^2-4t+3,\qquad0\le t\le4', r'v(t)=t^2-6t+8,\qquad0\le t\le5'), ('<p>Bestäm både förflyttningen', '<p>Hastigheten mäts i m/s. Bestäm både förflyttningen')],
+    '3.184': [('v(t)=t^2-4t+3', 'v(t)=3t^2-18t+15'), (r'0\le t\le4', r'0\le t\le6')],
+    '3.426': [('v(t)=t^2-4t+3', 'v(t)=3t^2-8t+2'), ('från t=0 till t=4', r'från \(t=0\) till \(t=4\)')],
+    '3.123': [(r'v(t)=3t^2-12t+9,\qquad0\le t\le4', r'v(t)=6t^2-18t+12,\qquad0\le t\le3')],
+    '3.84': [('en molnfri tolvtimmarsdag', 'en molnfri dag med tio soltimmar'), (r'600\sin\left(\frac{\pi t}{12}\right),\qquad 0\le t\le12', r'900\sin\left(\frac{\pi t}{10}\right),\qquad 0\le t\le10')],
+    '3.428': [('0≤t≤8', r'\(0\le t\le8\)')],
+    '3.471': [('producera x enheter', r'producera \(x\) enheter')],
+    '3.472': [('där x mäts', r'där \(x\) mäts')],
+    # Rotationsvolymer: y=x, y=2x, y=√x och y=x² med samma gränser fanns på två till fem kort var
+    '3.74': [(r'\(y=x\) från', r'\(y=2x\) från')],
+    '3.78': [(r'\(y=4\), för \(-2\le x\le2\), roteras kring linjen \(y=4\)', r'\(y=1\), för \(-1\le x\le1\), roteras kring linjen \(y=1\)')],
+    '3.116': [(r'\(0\le x\le4\)', r'\(0\le x\le5\)')],
+    '3.156': [(r'\(y=x\)<br>för \(0\le x\le2\)', r'\(y=x+2\)<br>för \(0\le x\le1\)'), (r'\(y=2x\)', r'\(y=3x^2\)'),
+              (r'\(y=\sqrt{x}\)<br>för \(0\le x\le4\)', r'\(y=\sqrt{x+1}\)<br>för \(0\le x\le3\)')],
+    '3.180': [(r'\(y=\sqrt{x}\) mellan \(x=0\) och \(x=4\)', r'\(y=2\sqrt{x}\) mellan \(x=0\) och \(x=3\)')],
+    '3.219': [(r'\(y=2-x\)', r'\(y=4-2x\)')],
+    '3.228': [(r'\(y=3x\) för \(0\le x\le1\)', r'\(y=\frac x2+1\) för \(0\le x\le2\)')],
+    '3.431': [(r'\(y=x\) mellan x=0 och x=2', r'\(y=\frac x3\) mellan \(x=0\) och \(x=3\)')],
+    '3.434': [(r'\(y=2\) och \(y=x\) för 0≤x≤2', r'\(y=3\) och \(y=x\) för \(0\le x\le2\)')],
+    '3.435': [('0≤x≤4', r'\(1\le x\le3\)')],
+    '3.436': [(r'\(y=x^2\) för 0≤x≤1', r'\(y=x^2+1\) för \(0\le x\le1\)')],
+    '3.440': [(r'\(y=x\) och \(y=x^2\) för 0≤x≤1', r'\(y=2x\) och \(y=x^2\) för \(0\le x\le2\)')],
+    # Matematik som stod som vanlig text
+    '3.429': [('mellan x=0 och x=1', r'mellan \(x=0\) och \(x=1\)')],
+    '3.430': [('mellan x=0 och x=1', r'mellan \(x=0\) och \(x=1\)')],
+    '3.432': [('mellan x=0 och x=1', r'mellan \(x=0\) och \(x=1\)')],
+    '3.433': [('mellan x=0 och x=2', r'mellan \(x=0\) och \(x=2\)')],
+    '3.437': [('0≤x≤5', r'\(0\le x\le5\)')],
+    '3.438': [('0≤x≤π', r'\(0\le x\le\pi\)')],
+    '3.439': [('0≤x≤1', r'\(0\le x\le1\)'), ('volymen 12π. Bestäm k>0.', r'volymen \(12\pi\). Bestäm konstanten \(k\gt0\).')],
+    '3.442': [('0≤x≤4', r'\(0\le x\le4\)'), ('Bestäm a>0 om volymen är 32π.', r'Bestäm konstanten \(a\gt0\) om volymen är \(32\pi\).')],
+    '3.443': [('funktioner f och g uppfyller f(x)>g(x) på [a,b]', r'funktioner \(f\) och \(g\) uppfyller \(f(x)\gt g(x)\) för \(a\le x\le b\)'), (r'\int_a^b(f^2-g^2)dx', r'\int_a^b\left(f(x)^2-g(x)^2\right)dx')],
+    # Täthetsfunktionerna kx och kx(2−x) för 0≤x≤2 och 2x för 0≤x≤1 fanns på tre till fem kort var
+    '3.30': [(r'P(1\le X\le3)', r'P(X\le1)')],
+    '3.93': [(r'f(x)=kx(2-x),\qquad 0\le x\le2', r'f(x)=kx(3-x),\qquad 0\le x\le3'), (r'P(0,5\le X\le1,5)', r'P(1\le X\le2)')],
+    '3.99': [(r'0\le x\le2', r'0\le x\le5'), ('P(X&gt;1)', r'P(X\gt3)')],
+    '3.102': [(r'f(x)=k x(2-x),\qquad 0\le x\le2', r'f(x)=kx^2(3-x),\qquad 0\le x\le3'), ('P(X&gt;1,5)', r'P(X\gt2)')],
+    '3.129': [(r'\frac18', r'\frac14')],
+    '3.131': [('f(x)=2x', 'f(x)=3x^2')],
+    '3.158': [(r'0\le x\le2', r'0\le x\le6'), (r'P(1\le X\le2)', r'P(1\le X\le3)')],
+    '3.406': [(r'0\le x\le2', r'0\le x\le4')],
+    '3.454': [('En normalfördelning har μ=100 och σ=15. Ungefär hur många procent ligger mellan μ−σ och μ+σ?', r'En normalfördelning har medelvärdet \(\mu=100\) och standardavvikelsen \(\sigma=15\). Cirka hur många procent av värdena ligger mellan 70 och 130?')],
+    '3.456': [(r'\(f(x)=c(1-x^2)\) för −1≤x≤1. Bestäm c.', r'Funktionen \(f(x)=c\left(1-x^2\right)\) för \(-1\le x\le1\), och \(f(x)=0\) annars, ska vara en täthetsfunktion. Bestäm \(c\).')],
+    '3.453': [('X har tätheten', r'En slumpvariabel \(X\) har täthetsfunktionen'), ('på [0,1]. Bestäm medianen m numeriskt.', r'för \(0\le x\le1\). Bestäm medianen \(m\).')],
+    '3.110': [('<p>X har', r'<p>En slumpvariabel \(X\) har')],
+    '3.118': [('<p>X är', r'<p>En slumpvariabel \(X\) är')],
     # Samma uppgift som 2.101
     '2.454': [(r'\(\sqrt{1+x^2}\) till \(1/(2\sqrt{1+x^2})\). Förklara exakt vilket', r'\((x^2+3)^5\) till \(5(x^2+3)^4\). Förklara vilket')],
     '2.417': [(r'f\prime(0)', "f'(0)")],
@@ -181,6 +413,16 @@ TEXT |= {
     '2.727': [('bestäm ungefär var grafen har tangentlutningen', 'bestäm var tangenten till grafen har lutningen')],
     '2.262': [(r'\(x=e\)', r'\(x=e^2\)')],
     '4.418': [('Bestäm z om', r'Bestäm alla komplexa tal \(z\) som uppfyller')],
+}
+
+
+# Ändringar som bara gäller delkortens frågor i Kunskapsgymmet, där ett tidigare resultat är givet
+DELTEXT = {
+    '3.93': [(r'\(k=\frac34\), alltså \(f(x)=\frac34x(2-x)\) för \(0\le x\le2\)', r'\(k=\frac29\), alltså \(f(x)=\frac29x(3-x)\) för \(0\le x\le3\)')],
+    '3.99': [(r'\(k=\frac12\), alltså \(f(x)=\frac12x\)', r'\(k=\frac{2}{25}\), alltså \(f(x)=\frac{2}{25}x\)'), ('P(X>1)', r'P(X\gt3)')],
+    '3.102': [(r'\(k=\frac34\), alltså \(f(x)=\frac34x(2-x)\) för \(0\le x\le2\). Bestäm \(P(X>1,5)\)', r'\(k=\frac{4}{27}\), alltså \(f(x)=\frac{4}{27}x^2(3-x)\) för \(0\le x\le3\). Bestäm \(P(X\gt2)\)')],
+    '3.129': [(r'\(a=3\)', r'\(a=2\)')],
+    '3.158': [(r'\(k=\frac12\), alltså \(f(x)=\frac12x\)', r'\(k=\frac{1}{18}\), alltså \(f(x)=\frac{1}{18}x\)')],
 }
 
 
@@ -196,6 +438,16 @@ def main():
         for a, b in byten:
             assert (a in q['t']) != (b in q['t']), uid
             q['t'] = q['t'].replace(a, b)
+            for d in q.get('spelDelar') or []:  # delkorten i Kunskapsgymmet har en egen kopia av frågan
+                d['fraga'] = d['fraga'].replace(a, b)
+        k.byt(q)
+    for uid, byten in DELTEXT.items():
+        q = k.kopia(uid)
+        for a, b in byten:
+            hela = ' '.join(d['fraga'] for d in q['spelDelar'])
+            assert (a in hela) != (b in hela), uid
+            for d in q['spelDelar']:
+                d['fraga'] = d['fraga'].replace(a, b)
         k.byt(q)
     k.spara('--skriv' in sys.argv)
 

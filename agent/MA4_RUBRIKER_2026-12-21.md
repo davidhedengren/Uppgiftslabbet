@@ -17,6 +17,9 @@ Arbetssättet är detsamma som i [Ma3c](MA3_RUBRIKER_2026-12-21.md).
 | Problemlösning med trigonometriska modeller (`trig_problemlosning_2`) | 66 | 2026-12-22 |
 | Derivator av sammansatta funktioner (`derivata_sammansatta`) | 58 | 2026-12-22 |
 | Problemlösning med derivata (`derivata_problemlosning`) | 51 | 2026-12-22 |
+| Integraler av storheter (`integraler_storheter`) | 67 | 2026-12-22 |
+| Skivmetoden och rotationsvolymer (`skivmetoden`) | 60 | 2026-12-22 |
+| Täthetsfunktioner och normalfördelning (`sannolikhetsfordelning`) | 67 | 2026-12-22 |
 
 ## Fel och ändringar
 
@@ -39,6 +42,20 @@ Arbetssättet är detsamma som i [Ma3c](MA3_RUBRIKER_2026-12-21.md).
 - Fler dubbletter med nya tal: 2.70, 2.139, 2.147, 2.242, 2.251, 2.262, 2.454 och 2.529.
 - Ledtrådar som handlade om fel sak är utbytta i 2.10, 2.484, 2.485, 2.490, 2.491, 2.497, 2.727, 2.728, 2.729 och 2.732.
 - Kort med flera svarsrutor men utan a) och b) i frågan skrivs med `ihop` i textfilen. Arbetsbladet får då en sammanhållen lösning.
+
+### Rond 3, 2026-12-22
+
+- 38 figurer med rotationskroppar är omritade, eftersom namnen låg på kurvorna. 3.153 var avklippt innan kurvan nådde \(y=2\). 3.59, 3.108 och 3.113 saknade skuggning och 3.101 och 3.151–3.155 saknade skala.
+- 15 lösningar har fått en figur. Åtta av dem visar en sannolikhet som en area: 3.41, 3.160, 3.223, 3.257, 4.541, 4.543, 4.544 och 4.545.
+- Dubbletter med nya tal, integraler av storheter: 3.84, 3.89, 3.123, 3.184 och 3.426.
+- Dubbletter med nya tal, skivmetoden: 3.74, 3.78, 3.116 b, 3.156, 3.180, 3.219, 3.228, 3.431, 3.434, 3.435, 3.436 och 3.440.
+- Dubbletter med nya tal, täthetsfunktioner: 3.30 b, 3.93, 3.99, 3.102, 3.129, 3.131, 3.158, 3.406 och 3.454. \(f(x)=kx\) och \(f(x)=kx(2-x)\) på \(0\le x\le2\) fanns på flera kort.
+- Delkorten i Kunskapsgymmet ger ibland ett tidigare resultat, till exempel värdet på \(k\). Sådana ändringar står i `DELTEXT` i figurskriptet.
+- 3.13: ledtråden kallade området till vänster om \(x=3\) en triangel. Det är en parallelltrapets.
+- 3.476, 3.477 och 3.478 hade ledtrådar som handlade om fel sak. 3.135 hade en mening om statistik som inte hörde dit.
+- 3.37 svarar nu också med det största värdet.
+- Sannolikheter som läses av i normalfördelningskurvan godtas med 0,5 procentenheters marginal (3.223 och 3.454). 3.130 godtar 63 % och 3.160 godtar svar från 977 till 987.
+- Formler som stod som vanlig text är skrivna i LaTeX: 3.428–3.430, 3.432, 3.433, 3.437–3.439, 3.442, 3.443, 3.453, 3.454, 3.456, 3.471 och 3.472.
 
 ## Kvar att göra
 

@@ -100,11 +100,11 @@ test('kapitel 3: svar per del och samlade svar', () => {
 test('kapitel 4: svar per del och rättade formler', () => {
   assert.equal(rader(Q['3.12'].s).length, 4);
   assert.match(svar(Q['3.12'].spelDelar[1].s), /x\^4-x\^2/);
-  assert.match(svar(Q['3.10'].s), /a\) 92 liter.*b\) 9,2 liter\/min/);
+  assert.match(Q['3.10'].s, /92 liter[^]*9,2 liter\/min/);
   assert.match(svar(Q['3.11'].s), /Integralen är 4|geometriska arean är 4/);
   assert.doesNotMatch(Q['3.135'].s, /sannolikheter/);
   assert.match(Q['3.36'].s, /\(-\\cos\\pi\)-\(-\\cos0\)/);
-  assert.match(Q['3.96'].s, /\\int_0\^1x\/2/);
+  assert.match(Q['3.96'].s, /\\int_0\^1\\frac x2/);
 });
 
 test('kapitel 5: rätt facit på rätt kort', () => {

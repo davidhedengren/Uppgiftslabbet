@@ -1,0 +1,462 @@
+## 3.21
+# Tvärsnittet är en cirkelring: \(V=\pi\int_a^b\left(R^2-r^2\right)dx\)
+Ytterradien är 2 och innerradien är \(x\).
+$ V=\pi\int_0^2\left(2^2-x^2\right)dx=\pi\left[4x-\frac{x^3}{3}\right]_0^2
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ V=\pi\left(8-\frac83-0\right)=\frac{16\pi}{3}
+= \(\frac{16\pi}{3}\) volymenheter.
+## 3.28
+# Varje tvärsnitt är en cirkelskiva: \(V=\pi\int_a^by^2\,dx\)
+$ V=\pi\int_0^2x^2\,dx=\pi\left[\frac{x^3}{3}\right]_0^2
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ V=\pi\left(\frac83-0\right)=\frac{8\pi}{3}
+## 3.42
+# Lägg klotets medelpunkt i origo
+Klotet fås när cirkeln \(x^2+y^2=25\) roteras kring \(x\)-axeln. Biten är 2 cm tjock, så den går från \(x=3\) till \(x=5\).
+$ y^2=25-x^2
+# Varje tvärsnitt är en cirkelskiva: \(V=\pi\int_a^by^2\,dx\)
+$ V=\pi\int_3^5\left(25-x^2\right)dx=\pi\left[25x-\frac{x^3}{3}\right]_3^5
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ V=\pi\left(\left(125-\frac{125}{3}\right)-(75-9)\right)=\frac{52\pi}{3}\approx54,5
+= Volymen är \(\frac{52\pi}{3}\approx54,5\) cm³.
+## 3.429
+# Varje tvärsnitt är en cirkelskiva: \(V=\pi\int_a^by^2\,dx\)
+$ V=\pi\int_0^1x^2\,dx=\pi\left[\frac{x^3}{3}\right]_0^1
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ V=\pi\left(\frac13-0\right)=\frac{\pi}{3}
+= \(\frac{\pi}{3}\approx1,05\) volymenheter.
+## 3.46
+# Tvärsnittet är en cirkelring: \(V=\pi\int_a^b\left(R^2-r^2\right)dx\)
+Ytterradien är \(1+\sqrt x\) och innerradien är \(\frac12+\frac x4\).
+$ V=\pi\int_0^4\left(\left(1+\sqrt x\right)^2-\left(\frac12+\frac x4\right)^2\right)dx
+# Utveckla kvadraterna och förenkla
+$ 1+2\sqrt x+x-\left(\frac14+\frac x4+\frac{x^2}{16}\right)=\frac34+2\sqrt x+\frac{3x}{4}-\frac{x^2}{16}
+# Bestäm en primitiv funktion och sätt in gränserna
+$ V=\pi\left[\frac{3x}{4}+\frac{4x\sqrt x}{3}+\frac{3x^2}{8}-\frac{x^3}{48}\right]_0^4
+$ V=\pi\left(3+\frac{32}{3}+6-\frac43\right)=\frac{55\pi}{3}
+= Volymen är \(\frac{55\pi}{3}\) volymenheter.
+## 3.49
+# Tvärsnittet är en cirkelring: \(V=\pi\int_a^b\left(R^2-r^2\right)dx\)
+För \(0\le x\le1\) är \(\sqrt x\ge x\). Ytterradien är \(\sqrt x\) och innerradien är \(x\).
+$ V=\pi\int_0^1\left(\left(\sqrt x\right)^2-x^2\right)dx=\pi\int_0^1\left(x-x^2\right)dx
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ V=\pi\left[\frac{x^2}{2}-\frac{x^3}{3}\right]_0^1=\pi\left(\frac12-\frac13\right)=\frac{\pi}{6}
+= Volymen är \(\frac{\pi}{6}\) volymenheter.
+## 3.52
+# Radien är avståndet från axeln \(y=4\) till kurvan
+$ r=4-x^2
+Kurvan skär linjen när \(x^2=4\), alltså vid \(x=-2\) och \(x=2\).
+# Volymen är integralen av skivornas area \(\pi r^2\)
+$ V=\pi\int_{-2}^2\left(4-x^2\right)^2dx=\pi\int_{-2}^2\left(16-8x^2+x^4\right)dx
+# Kroppen är symmetrisk, så räkna halva och dubbla
+$ V=2\pi\left[16x-\frac{8x^3}{3}+\frac{x^5}{5}\right]_0^2
+$ V=2\pi\left(32-\frac{64}{3}+\frac{32}{5}\right)=\frac{512\pi}{15}
+## 3.430
+# Varje tvärsnitt är en cirkelskiva: \(V=\pi\int_a^by^2\,dx\)
+$ V=\pi\int_0^1(2x)^2\,dx=\pi\int_0^14x^2\,dx=\pi\left[\frac{4x^3}{3}\right]_0^1
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ V=\pi\left(\frac43-0\right)=\frac{4\pi}{3}
+= \(\frac{4\pi}{3}\approx4,19\) volymenheter.
+## 3.155
+# Lös ut \(x\) ur \(y=x^4\)
+$ x=y^{1/4}
+# Skivans radie är \(x\), så \(g(y)=x^2\)
+$ g(y)=x^2=\left(y^{1/4}\right)^2=y^{1/2}=\sqrt y
+## 3.249
+# Varje tvärsnitt är en cirkelskiva: \(V=\pi\int_a^by^2\,dx\)
+$ V=\pi\int_0^{1,5}\left(e^{-x^2}\right)^2dx=\pi\int_0^{1,5}e^{-2x^2}\,dx
+# Beräkna integralen med ett digitalt verktyg
+$ V\approx1,963
+= Volymen är cirka 1,963 volymenheter.
+## 3.431
+# Varje tvärsnitt är en cirkelskiva: \(V=\pi\int_a^by^2\,dx\)
+$ V=\pi\int_0^3\left(\frac x3\right)^2dx=\pi\int_0^3\frac{x^2}{9}\,dx=\pi\left[\frac{x^3}{27}\right]_0^3
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ V=\pi\left(\frac{27}{27}-0\right)=\pi
+= \(\pi\approx3,14\) volymenheter.
+## 3.59
+# Tvärsnittet är en cirkelring: \(V=\pi\int_a^b\left(R^2-r^2\right)dx\)
+Ytterradien är \(2+0,2x^2\) och innerradien är \(1,5+0,15x^2\).
+$ V=\pi\int_0^4\left(\left(2+0,2x^2\right)^2-\left(1,5+0,15x^2\right)^2\right)dx
+# Utveckla kvadraterna och förenkla
+$ 4+0,8x^2+0,04x^4-\left(2,25+0,45x^2+0,0225x^4\right)=1,75+0,35x^2+0,0175x^4
+# Bestäm en primitiv funktion och sätt in gränserna
+$ V=\pi\left[1,75x+\frac{0,35x^3}{3}+0,0035x^5\right]_0^4
+$ V=\pi\left(7+\frac{22,4}{3}+3,584\right)=\frac{6769\pi}{375}\approx56,7
+= Volymen är \(\frac{6769\pi}{375}\approx56,7\) volymenheter.
+## 3.74
+a)
+# Varje tvärsnitt är en cirkelskiva: \(V=\pi\int_a^by^2\,dx\)
+$ V=\pi\int_0^3(2x)^2\,dx=\pi\int_0^34x^2\,dx
+= \(V=\pi\int_0^3(2x)^2\,dx\).
+b)
+# Beräkna \(V=\pi\int_0^3(2x)^2\,dx\)
+$ V=\pi\left[\frac{4x^3}{3}\right]_0^3
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ V=\pi(36-0)=36\pi
+= \(36\pi\) volymenheter.
+c)
+# Se vad linjen beskriver när den roterar
+Linjen går från origo till punkten \((3,\ 6)\). Radien växer jämnt från 0 till 6.
+= En kon med radien 6 och höjden 3.
+## 3.78
+? Rotationsaxeln är linjen \(y=1\). Hur långt är det från axeln ner till parabeln?
+# Radien är avståndet från axeln \(y=1\) till parabeln
+$ r=1-x^2
+# Volymen är integralen av skivornas area \(\pi r^2\)
+$ V=\pi\int_{-1}^1\left(1-x^2\right)^2dx=\pi\int_{-1}^1\left(1-2x^2+x^4\right)dx
+# Kroppen är symmetrisk, så räkna halva och dubbla
+$ V=2\pi\left[x-\frac{2x^3}{3}+\frac{x^5}{5}\right]_0^1
+$ V=2\pi\left(1-\frac23+\frac15\right)=\frac{16\pi}{15}
+= Volymen är \(\frac{16\pi}{15}\) volymenheter.
+## 3.432
+# Varje tvärsnitt är en cirkelskiva: \(V=\pi\int_a^by^2\,dx\)
+$ V=\pi\int_0^1(3x)^2\,dx=\pi\int_0^19x^2\,dx=\pi\left[3x^3\right]_0^1
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ V=\pi(3-0)=3\pi
+= \(3\pi\approx9,42\) volymenheter.
+## 3.101
+# Radierna är avstånden från axeln \(y=-1\)
+Ytterradien är \(\sqrt x+1\) och innerradien är \(\frac x2+1\).
+# Tvärsnittet är en cirkelring: \(V=\pi\int_a^b\left(R^2-r^2\right)dx\)
+$ V=\pi\int_0^4\left(\left(\sqrt x+1\right)^2-\left(\frac x2+1\right)^2\right)dx
+# Utveckla kvadraterna och förenkla
+$ x+2\sqrt x+1-\left(\frac{x^2}{4}+x+1\right)=2\sqrt x-\frac{x^2}{4}
+# Bestäm en primitiv funktion och sätt in gränserna
+$ V=\pi\left[\frac{4x\sqrt x}{3}-\frac{x^3}{12}\right]_0^4
+$ V=\pi\left(\frac{32}{3}-\frac{16}{3}\right)=\frac{16\pi}{3}
+## 3.107
+# Lös ut \(x\) ur båda sambanden
+Vid rotation kring \(y\)-axeln är radien \(x\).
+$ x=y\quad\text{och}\quad x=y^{1/3}
+Kurvorna skär varandra i \((0,\ 0)\) och \((1,\ 1)\). Däremellan är \(y^{1/3}\gt y\), så ytterradien är \(y^{1/3}\).
+# Tvärsnittet är en cirkelring: \(V=\pi\int\left(R^2-r^2\right)dy\)
+$ V=\pi\int_0^1\left(y^{2/3}-y^2\right)dy=\pi\left[\frac{3y^{5/3}}{5}-\frac{y^3}{3}\right]_0^1
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ V=\pi\left(\frac35-\frac13\right)=\frac{4\pi}{15}
+= Volymen är \(\frac{4\pi}{15}\) volymenheter.
+## 3.433
+# Varje tvärsnitt är en cirkelskiva: \(V=\pi\int_a^by^2\,dx\)
+$ V=\pi\int_0^2(2x)^2\,dx=\pi\int_0^24x^2\,dx=\pi\left[\frac{4x^3}{3}\right]_0^2
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ V=\pi\left(\frac{32}{3}-0\right)=\frac{32\pi}{3}
+= \(\frac{32\pi}{3}\approx33,5\) volymenheter.
+## 3.250
+# Varje tvärsnitt är en cirkelskiva: \(V=\pi\int_a^by^2\,dx\)
+$ V=\pi\int_0^3\left(\ln(x+1)\right)^2dx
+# Beräkna integralen med ett digitalt verktyg
+$ V\approx8,158
+= Volymen är cirka 8,158 volymenheter.
+## 3.108
+# Radierna är avstånden från axeln \(y=5\)
+Till parabeln är det \(5-x^2\) och till linjen \(y=4\) är det 1.
+# Tvärsnittet är en cirkelring: \(V=\pi\int_a^b\left(R^2-r^2\right)dx\)
+$ V=\pi\int_{-2}^2\left(\left(5-x^2\right)^2-1^2\right)dx=\pi\int_{-2}^2\left(24-10x^2+x^4\right)dx
+# Kroppen är symmetrisk, så räkna halva och dubbla
+$ V=2\pi\left[24x-\frac{10x^3}{3}+\frac{x^5}{5}\right]_0^2
+$ V=2\pi\left(48-\frac{80}{3}+\frac{32}{5}\right)=\frac{832\pi}{15}
+## 3.434
+? Vilken linje ligger längst från x-axeln? Den ger ytterradien och den andra ger innerradien.
+# Tvärsnittet är en cirkelring: \(V=\pi\int_a^b\left(R^2-r^2\right)dx\)
+Ytterradien är 3 och innerradien är \(x\).
+$ V=\pi\int_0^2\left(3^2-x^2\right)dx=\pi\left[9x-\frac{x^3}{3}\right]_0^2
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ V=\pi\left(18-\frac83-0\right)=\frac{46\pi}{3}
+= \(\frac{46\pi}{3}\approx48,2\) volymenheter.
+## 3.113
+a)
+# Varje tvärsnitt är en cirkelskiva: \(V=\pi\int_a^by^2\,dx\)
+$ V=\pi\int_0^3\left(x^2\right)^2dx=\pi\int_0^3x^4\,dx
+= \(V=\pi\int_0^3x^4\,dx\).
+b)
+# Beräkna \(V=\pi\int_0^3x^4\,dx\)
+$ V=\pi\left[\frac{x^5}{5}\right]_0^3
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ V=\pi\left(\frac{243}{5}-0\right)=\frac{243\pi}{5}
+= \(\frac{243\pi}{5}\) volymenheter.
+## 3.152
+# Lös ut \(x\) ur \(y=x^3\)
+$ x=y^{1/3}
+# Skivans radie är \(x\), så \(g(y)=x^2\)
+$ g(y)=x^2=\left(y^{1/3}\right)^2=y^{2/3}
+## 3.153
+# Lös ut \(x\) ur \(y=\sqrt x\)
+$ x=y^2
+# Skivans radie är \(x\), så \(g(y)=x^2\)
+$ g(y)=x^2=\left(y^2\right)^2=y^4
+## 3.435
+# Varje tvärsnitt är en cirkelskiva: \(V=\pi\int_a^by^2\,dx\)
+$ V=\pi\int_1^3\left(\sqrt x\right)^2dx=\pi\int_1^3x\,dx=\pi\left[\frac{x^2}{2}\right]_1^3
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ V=\pi\left(\frac92-\frac12\right)=4\pi
+= \(4\pi\approx12,6\) volymenheter.
+## 3.116
+# Varje tvärsnitt är en cirkelskiva: \(V=\pi\int_a^by^2\,dx\)
+a)
+# Sätt in \(y=x+1\) och utveckla kvadraten
+$ V=\pi\int_0^2(x+1)^2\,dx=\pi\int_0^2\left(x^2+2x+1\right)dx
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ V=\pi\left[\frac{x^3}{3}+x^2+x\right]_0^2=\pi\left(\frac83+4+2\right)=\frac{26\pi}{3}
+= \(\frac{26\pi}{3}\) volymenheter.
+b)
+# Sätt in \(y=\sqrt x\): \(y^2=x\)
+$ V=\pi\int_0^5x\,dx=\pi\left[\frac{x^2}{2}\right]_0^5=\frac{25\pi}{2}
+= \(\frac{25\pi}{2}\) volymenheter.
+c)
+# Sätt in \(y=2\): \(y^2=4\)
+$ V=\pi\int_0^34\,dx=\pi\left[4x\right]_0^3=12\pi
+= \(12\pi\) volymenheter.
+## 3.122
+# Radierna är avstånden från axeln \(y=3\)
+Till \(x\)-axeln är det 3 och till linjen \(y=x\) är det \(3-x\).
+[G 3.122]
+# Tvärsnittet är en cirkelring: \(V=\pi\int_a^b\left(R^2-r^2\right)dx\)
+$ V=\pi\int_0^2\left(3^2-(3-x)^2\right)dx=\pi\int_0^2\left(6x-x^2\right)dx
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ V=\pi\left[3x^2-\frac{x^3}{3}\right]_0^2=\pi\left(12-\frac83\right)=\frac{28\pi}{3}
+= Volymen är \(\frac{28\pi}{3}\) volymenheter.
+## 3.251
+# Lös \(\sin x=0,3\) för \(0\lt x\lt\pi\)
+$ x\approx0,3047\quad\text{och}\quad x\approx2,8369
+# Tvärsnittet är en cirkelring: \(V=\pi\int_a^b\left(R^2-r^2\right)dx\)
+Ytterradien är \(\sin x\) och innerradien är 0,3.
+$ V=\pi\int_{0,3047}^{2,8369}\left(\sin^2x-0,3^2\right)dx
+# Beräkna integralen med ett digitalt verktyg
+$ V\approx4,161
+= Volymen är cirka 4,161 volymenheter.
+## 3.436
+? Varje tvärsnitt är en cirkelskiva med radien \(y\). Utveckla \(\left(x^2+1\right)^2\) innan du integrerar.
+# Varje tvärsnitt är en cirkelskiva: \(V=\pi\int_a^by^2\,dx\)
+$ V=\pi\int_0^1\left(x^2+1\right)^2dx=\pi\int_0^1\left(x^4+2x^2+1\right)dx
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ V=\pi\left[\frac{x^5}{5}+\frac{2x^3}{3}+x\right]_0^1=\pi\left(\frac15+\frac23+1\right)=\frac{28\pi}{15}
+= \(\frac{28\pi}{15}\approx5,86\) volymenheter.
+## 3.124
+a)
+# Jämför avstånden till \(x\)-axeln
+För \(0\le x\le2\) ligger \(y=2x\) längst bort från \(x\)-axeln.
+= Ytterradien är \(2x\) och innerradien är \(x\).
+b)
+# Tvärsnittet är en cirkelring: \(V=\pi\int_a^b\left(R^2-r^2\right)dx\)
+$ V=\pi\int_0^2\left((2x)^2-x^2\right)dx
+= \(V=\pi\int_0^2\left((2x)^2-x^2\right)dx\).
+c)
+# Förenkla \((2x)^2-x^2=3x^2\) och integrera
+$ V=\pi\int_0^23x^2\,dx=\pi\left[x^3\right]_0^2
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ V=\pi(8-0)=8\pi
+= \(8\pi\) volymenheter.
+## 3.151
+# Lös ut \(x\) ur \(y=x^2\)
+$ x=\sqrt y
+# Skivans radie är \(x\), så \(g(y)=x^2\)
+$ g(y)=x^2=\left(\sqrt y\right)^2=y
+## 3.154
+# Lös ut \(x\) ur \(y=\frac x2\)
+$ x=2y
+# Skivans radie är \(x\), så \(g(y)=x^2\)
+$ g(y)=x^2=(2y)^2=4y^2
+## 3.437
+# Tvärsnittet är en cirkelring: \(V=\pi\int_a^b\left(R^2-r^2\right)dx\)
+Ytterradien är 3 och innerradien är 1.
+$ V=\pi\int_0^5\left(3^2-1^2\right)dx=\pi\int_0^58\,dx=\pi\left[8x\right]_0^5
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ V=\pi(40-0)=40\pi
+= \(40\pi\approx126\) volymenheter.
+## 3.126
+# Radierna är avstånden från axeln \(y=3\)
+Till \(x\)-axeln är det 3 och till kurvan är det \(3-\sqrt x\).
+[G 3.126]
+# Tvärsnittet är en cirkelring: \(V=\pi\int_a^b\left(R^2-r^2\right)dx\)
+$ V=\pi\int_0^4\left(3^2-\left(3-\sqrt x\right)^2\right)dx=\pi\int_0^4\left(6\sqrt x-x\right)dx
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ V=\pi\left[4x\sqrt x-\frac{x^2}{2}\right]_0^4=\pi(32-8)=24\pi
+= Volymen är \(24\pi\) volymenheter.
+## 3.127
+# Lös ut \(x\) ur cirkelns ekvation
+$ (x-3)^2=1-y^2
+$ x=3\pm\sqrt{1-y^2}
+Ytterradien är \(R=3+\sqrt{1-y^2}\) och innerradien är \(r=3-\sqrt{1-y^2}\).
+# Tvärsnittet är en cirkelring: \(V=\pi\int\left(R^2-r^2\right)dy\)
+Med konjugatregeln blir \(R^2-r^2=(R+r)(R-r)\).
+$ (R+r)(R-r)=6\cdot2\sqrt{1-y^2}=12\sqrt{1-y^2}
+$ V=12\pi\int_{-1}^1\sqrt{1-y^2}\,dy
+# Integralen är arean av en halvcirkel med radien 1
+$ V=12\pi\cdot\frac{\pi}{2}=6\pi^2
+## 3.156
+# Varje tvärsnitt är en cirkelskiva: \(V=\pi\int_a^by^2\,dx\)
+a)
+# Sätt in \(y=x+2\) och utveckla kvadraten
+$ V=\pi\int_0^1(x+2)^2\,dx=\pi\int_0^1\left(x^2+4x+4\right)dx
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ V=\pi\left[\frac{x^3}{3}+2x^2+4x\right]_0^1=\pi\left(\frac13+2+4\right)=\frac{19\pi}{3}
+= \(\frac{19\pi}{3}\) volymenheter.
+b)
+# Sätt in \(y=3x^2\): \(y^2=9x^4\)
+$ V=\pi\int_0^19x^4\,dx=\pi\left[\frac{9x^5}{5}\right]_0^1=\frac{9\pi}{5}
+= \(\frac{9\pi}{5}\) volymenheter.
+c)
+# Sätt in \(y=\sqrt{x+1}\): \(y^2=x+1\)
+$ V=\pi\int_0^3(x+1)\,dx=\pi\left[\frac{x^2}{2}+x\right]_0^3
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ V=\pi\left(\frac92+3-0\right)=\frac{15\pi}{2}
+= \(\frac{15\pi}{2}\) volymenheter.
+## 3.438
+# Varje tvärsnitt är en cirkelskiva: \(V=\pi\int_a^by^2\,dx\)
+$ V=\pi\int_0^{\pi}\sin^2x\,dx
+# Skriv om med \(\sin^2x=\frac{1-\cos2x}{2}\)
+$ V=\pi\int_0^{\pi}\left(\frac12-\frac{\cos2x}{2}\right)dx=\pi\left[\frac x2-\frac{\sin2x}{4}\right]_0^{\pi}
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ V=\pi\left(\frac{\pi}{2}-0\right)=\frac{\pi^2}{2}
+= \(\frac{\pi^2}{2}\approx4,93\) volymenheter.
+## 3.164
+# Rotation kring \(y\)-axeln: \(V=\pi\int_a^bx^2\,dy\)
+$ V=\pi\int_0^2\left(y^2\right)^2dy=\pi\int_0^2y^4\,dy=\pi\left[\frac{y^5}{5}\right]_0^2
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ V=\pi\left(\frac{32}{5}-0\right)=\frac{32\pi}{5}
+## 3.252
+# Varje tvärsnitt är en cirkelskiva: \(V=\pi\int_a^by^2\,dx\)
+$ V=\pi\int_0^2\left(\sqrt{1+x^2}-1\right)^2dx
+# Beräkna integralen med ett digitalt verktyg
+$ V\approx2,359
+= Volymen är cirka 2,359 volymenheter.
+## 3.180
+? Varje tvärsnitt är en cirkelskiva med radien \(y\). Vad blir \(\left(2\sqrt x\right)^2\)?
+# Varje tvärsnitt är en cirkelskiva: \(V=\pi\int_a^by^2\,dx\)
+$ V=\pi\int_0^3\left(2\sqrt x\right)^2dx=\pi\int_0^34x\,dx=\pi\left[2x^2\right]_0^3
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ V=\pi(18-0)=18\pi
+= Volymen är \(18\pi\) volymenheter.
+## 3.439
+# Varje tvärsnitt är en cirkelskiva: \(V=\pi\int_a^by^2\,dx\)
+$ V=\pi\int_0^1(kx)^2\,dx=\pi\left[\frac{k^2x^3}{3}\right]_0^1=\frac{\pi k^2}{3}
+# Sätt volymen lika med \(12\pi\)
+$ \frac{\pi k^2}{3}=12\pi
+$ k^2=36
+Eftersom \(k\gt0\) är \(k=6\).
+= \(k=6\).
+## 3.181
+# Tvärsnittet är en cirkelring: \(V=\pi\int_a^b\left(R^2-r^2\right)dx\)
+Ytterradien är 2 och innerradien är \(x^2\).
+$ V=\pi\int_0^{\sqrt2}\left(2^2-\left(x^2\right)^2\right)dx=\pi\left[4x-\frac{x^5}{5}\right]_0^{\sqrt2}
+# Sätt in gränserna och använd \(\left(\sqrt2\right)^5=4\sqrt2\)
+$ V=\pi\left(4\sqrt2-\frac{4\sqrt2}{5}\right)=\frac{16\sqrt2\,\pi}{5}
+## 3.186
+# Varje tvärsnitt är en cirkelskiva: \(V=\pi\int_a^by^2\,dx\)
+$ V=\pi\int_0^3(3-x)^2\,dx=\pi\int_0^3\left(9-6x+x^2\right)dx
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ V=\pi\left[9x-3x^2+\frac{x^3}{3}\right]_0^3=\pi(27-27+9)=9\pi
+Kroppen är en kon med radien 3 och höjden 3.
+## 3.440
+? Vilken kurva ligger överst på \(0\le x\le2\)? Den ger ytterradien och den andra innerradien.
+# Tvärsnittet är en cirkelring: \(V=\pi\int_a^b\left(R^2-r^2\right)dx\)
+För \(0\le x\le2\) är \(2x\ge x^2\). Ytterradien är \(2x\) och innerradien är \(x^2\).
+$ V=\pi\int_0^2\left((2x)^2-\left(x^2\right)^2\right)dx=\pi\int_0^2\left(4x^2-x^4\right)dx
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ V=\pi\left[\frac{4x^3}{3}-\frac{x^5}{5}\right]_0^2=\pi\left(\frac{32}{3}-\frac{32}{5}\right)=\frac{64\pi}{15}
+= \(\frac{64\pi}{15}\approx13,4\) volymenheter.
+## 3.197
+# Tvärsnittet är en cirkelring: \(V=\pi\int_a^b\left(R^2-r^2\right)dx\)
+För \(0\le x\le1\) är \(x\ge x^2\). Ytterradien är \(x\) och innerradien är \(x^2\).
+$ V=\pi\int_0^1\left(x^2-\left(x^2\right)^2\right)dx=\pi\int_0^1\left(x^2-x^4\right)dx
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ V=\pi\left[\frac{x^3}{3}-\frac{x^5}{5}\right]_0^1=\pi\left(\frac13-\frac15\right)=\frac{2\pi}{15}
+## 3.441
+# Se vilken form ett tvärsnitt har
+När området roterar kring \(x\)-axeln blir varje tvärsnitt en cirkel med radien \(f(x)\).
+# Cirkelns area: \(A=\pi r^2\)
+$ A(x)=\pi f(x)^2
+# Volymen är integralen av tvärsnittens area
+$ V=\int_a^b\pi f(x)^2\,dx
+## 3.253
+# Lös \(e^{-x}=0,2x\) med ett digitalt verktyg
+$ x\approx1,3267
+# Tvärsnittet är en cirkelring: \(V=\pi\int_a^b\left(R^2-r^2\right)dx\)
+Ytterradien är \(e^{-x}\) och innerradien är \(0,2x\).
+$ V=\pi\int_0^{1,3267}\left(e^{-2x}-0,04x^2\right)dx
+# Beräkna integralen med ett digitalt verktyg
+$ V\approx1,362
+= Volymen är cirka 1,362 volymenheter.
+## 3.207
+# Varje tvärsnitt är en cirkelskiva: \(V=\pi\int_a^by^2\,dx\)
+$ V=\pi\int_0^2\left(x^2\right)^2dx=\pi\int_0^2x^4\,dx=\pi\left[\frac{x^5}{5}\right]_0^2
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ V=\pi\left(\frac{32}{5}-0\right)=\frac{32\pi}{5}
+## 3.208
+# Rotation kring \(y\)-axeln: \(V=\pi\int_a^bx^2\,dy\)
+$ V=\pi\int_0^4\left(\sqrt y\right)^2dy=\pi\int_0^4y\,dy=\pi\left[\frac{y^2}{2}\right]_0^4
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ V=\pi(8-0)=8\pi
+## 3.442
+# Varje tvärsnitt är en cirkelskiva: \(V=\pi\int_a^by^2\,dx\)
+$ V=\pi\int_0^4\left(a\sqrt x\right)^2dx=\pi\int_0^4a^2x\,dx=\pi\left[\frac{a^2x^2}{2}\right]_0^4=8\pi a^2
+# Sätt volymen lika med \(32\pi\)
+$ 8\pi a^2=32\pi
+$ a^2=4
+Eftersom \(a\gt0\) är \(a=2\).
+= \(a=2\).
+## 3.215
+# Bestäm skärningspunkterna: \(\sqrt x=\frac x2\)
+$ x=\frac{x^2}{4}
+$ x(x-4)=0
+$ x=0\quad\text{eller}\quad x=4
+# Tvärsnittet är en cirkelring: \(V=\pi\int_a^b\left(R^2-r^2\right)dx\)
+Däremellan är \(\sqrt x\ge\frac x2\). Ytterradien är \(\sqrt x\) och innerradien är \(\frac x2\).
+$ V=\pi\int_0^4\left(\left(\sqrt x\right)^2-\left(\frac x2\right)^2\right)dx=\pi\int_0^4\left(x-\frac{x^2}{4}\right)dx
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ V=\pi\left[\frac{x^2}{2}-\frac{x^3}{12}\right]_0^4=\pi\left(8-\frac{16}{3}\right)=\frac{8\pi}{3}
+## 3.219
+# Varje tvärsnitt är en cirkelskiva: \(V=\pi\int_a^by^2\,dx\)
+$ V=\pi\int_0^2(4-2x)^2\,dx=\pi\int_0^2\left(16-16x+4x^2\right)dx
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ V=\pi\left[16x-8x^2+\frac{4x^3}{3}\right]_0^2=\pi\left(32-32+\frac{32}{3}\right)=\frac{32\pi}{3}
+Kroppen är en kon med radien 4 och höjden 2.
+= Volymen är \(\frac{32\pi}{3}\) volymenheter.
+## 3.220
+# Tvärsnittet är en cirkelring: \(V=\pi\int_a^b\left(R^2-r^2\right)dx\)
+För \(0\le x\le4\) är \(x\ge\frac{x^2}{4}\). Ytterradien är \(x\) och innerradien är \(\frac{x^2}{4}\).
+$ V=\pi\int_0^4\left(x^2-\left(\frac{x^2}{4}\right)^2\right)dx=\pi\int_0^4\left(x^2-\frac{x^4}{16}\right)dx
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ V=\pi\left[\frac{x^3}{3}-\frac{x^5}{80}\right]_0^4=\pi\left(\frac{64}{3}-\frac{64}{5}\right)=\frac{128\pi}{15}
+= \(\frac{128\pi}{15}\) volymenheter.
+## 3.443
+# Se vilken form ett tvärsnitt har
+När området roterar kring \(x\)-axeln blir varje tvärsnitt en cirkelring. Ytterradien är \(f(x)\) och innerradien är \(g(x)\).
+# Ringens area är skillnaden mellan två cirkelareor
+$ A(x)=\pi f(x)^2-\pi g(x)^2=\pi\left(f(x)^2-g(x)^2\right)
+# Volymen är integralen av tvärsnittens area
+$ V=\pi\int_a^b\left(f(x)^2-g(x)^2\right)dx
+## 3.228
+? Varje tvärsnitt är en cirkelskiva med radien \(y\). Utveckla \(\left(\frac x2+1\right)^2\) innan du integrerar.
+# Varje tvärsnitt är en cirkelskiva: \(V=\pi\int_a^by^2\,dx\)
+$ V=\pi\int_0^2\left(\frac x2+1\right)^2dx=\pi\int_0^2\left(\frac{x^2}{4}+x+1\right)dx
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ V=\pi\left[\frac{x^3}{12}+\frac{x^2}{2}+x\right]_0^2=\pi\left(\frac23+2+2\right)=\frac{14\pi}{3}
+= Volymen är \(\frac{14\pi}{3}\) volymenheter.
+## 3.229
+# Rotation kring \(y\)-axeln: \(V=\pi\int_a^bx^2\,dy\)
+$ V=\pi\int_0^6\left(\frac y2\right)^2dy=\pi\int_0^6\frac{y^2}{4}\,dy=\pi\left[\frac{y^3}{12}\right]_0^6
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ V=\pi(18-0)=18\pi
+## 3.511
+# Varje tvärsnitt är en cirkelskiva: \(V=\pi\int_a^by^2\,dx\)
+$ V=\pi\int_0^31^2\,dx=\pi\left[x\right]_0^3=3\pi
+Kroppen är en cylinder med radien 1 och höjden 3.
+= \(3\pi\) volymenheter.
+## 3.513
+# Varje tvärsnitt är en cirkelskiva: \(V=\pi\int_a^by^2\,dx\)
+$ V=\pi\int_0^3x^2\,dx=\pi\left[\frac{x^3}{3}\right]_0^3
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ V=\pi(9-0)=9\pi
+Kroppen är en kon med radien 3 och höjden 3.
+= \(9\pi\) volymenheter.
+## 3.515
+# Varje tvärsnitt är en cirkelskiva: \(V=\pi\int_a^by^2\,dx\)
+$ V=\pi\int_1^2\left(\frac1x\right)^2dx=\pi\int_1^2\frac{1}{x^2}\,dx=\pi\left[-\frac1x\right]_1^2
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ V=\pi\left(-\frac12+1\right)=\frac{\pi}{2}
+= \(\frac{\pi}{2}\) volymenheter.
+## 3.518
+# Se vad linjen beskriver när den roterar
+Alla punkter på linjen \(y=3\) har avståndet 3 till \(x\)-axeln. Radien är därför lika stor överallt.
+= En cylinder med radien 3 och höjden 4.
