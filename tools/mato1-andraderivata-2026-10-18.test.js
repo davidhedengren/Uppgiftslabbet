@@ -7,8 +7,8 @@ test('Grafavläsningens numeriska svar bevarar grafens stationära punkter',()=>
   for(const [id,roots] of cases){const t=q(id),actual=[t.rättSvar[0]].flat();assert.equal(actual.length,roots.length);roots.forEach((r,i)=>assert.ok(Math.abs(actual[i]-r)<.001));assert.match(t.s,/tangenten är (vågrät|horisontell)/);assert.match(t.s,/visade området/);assert.doesNotMatch(t.s,/f\(x\)=/);}
 });
 test('Derivatagrafen ger både konkreta intervall och rätt extrema',()=>{
-  const t=q('2.380');assert.match(t.s,/x\\lt-1/);assert.match(t.s,/x\\gt1/);assert.match(t.s,/-1\\lt x\\lt1/);
-  assert.match(t.s,/x=-1[\s\S]*maximipunkt/);assert.match(t.s,/x=1[\s\S]*minimipunkt/);
+  const t=q('2.380');assert.match(t.s,/x\\le-1/);assert.match(t.s,/x\\ge1/);assert.match(t.s,/-1\\le x\\le1/); // ändpunkterna ingår, rubrikronden 2026-12-21
+  assert.match(t.s,/Maximipunkt vid \\\(x=-1\\\) och minimipunkt vid \\\(x=1\\\)/);
   // f′ = x² − 1 är positiv, negativ, positiv runt de två nollställena.
   assert.deepEqual([-2,0,2].map(x=>Math.sign(x*x-1)),[1,-1,1]);
 });

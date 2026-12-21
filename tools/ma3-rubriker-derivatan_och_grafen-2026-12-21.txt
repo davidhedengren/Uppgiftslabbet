@@ -1,0 +1,499 @@
+## 2.125
+? Grafen visar derivatan. Var ligger den ovanför \(x\)-axeln och var ligger den under?
+a)
+# \(f\) är växande där \(f'(x)\ge0\)
+Derivatagrafen når \(x\)-axeln vid \(x=-1\) och \(x=1\). Utanför dessa värden ligger den ovanför axeln.
+= \(x\le-1\) och \(x\ge1\).
+b)
+# \(f\) är avtagande där \(f'(x)\le0\)
+Mellan nollställena ligger derivatagrafen under \(x\)-axeln.
+= \(-1\le x\le1\).
+c)
+# Extrempunkterna finns där \(f'(x)\) byter tecken
+% + -1 - 1 +
+= Maximipunkt vid \(x=-1\) och minimipunkt vid \(x=1\).
+## 2.130
+? Lös \(x^2-5x+6=0\). Är derivatan positiv eller negativ mellan nollställena?
+# Lös \(f'(x)=0\) med pq-formeln
+$ x=2,5\pm\sqrt{2,5^2-6}=2,5\pm0,5
+Nollställena är \(x=2\) och \(x=3\).
+# Pröva ett värde i varje intervall
+$ f'(0)=6\gt0
+$ f'(2,5)=6,25-12,5+6=-0,25\lt0
+$ f'(4)=16-20+6=2\gt0
+# Teckentabell
+% + 2 - 3 +
+## 2.165
+? Räkna de punkter där tangenten är horisontell. Vad händer med graden när man deriverar?
+# Horisontell tangent betyder \(f'(x)=0\)
+Grafen har två dalar och en topp mellan dem. I alla tre punkterna är tangenten horisontell. Derivatan har alltså tre nollställen.
+# Graden minskar med ett: \(D(x^4)=4x^3\)
+En fjärdegradsfunktion har därför en derivata av tredje graden.
+# De två resultaten stämmer överens
+En tredjegradsfunktion har högst tre nollställen. Här finns alla tre.
+= Grafen har tre punkter med horisontell tangent, så \(f'\) har tre nollställen. När en fjärdegradsfunktion deriveras blir derivatan en tredjegradsfunktion.
+## 2.170
+? Var är lutningen noll, var är den positiv och var är den negativ? Vilken grad får derivatan?
+# Derivatan av en tredjegradsfunktion är en andragradsfunktion
+Grafen till \(f'\) är därför en parabel.
+# Nollställen: \(f'(x)=0\) vid \(x=-1\) och \(x=1\)
+Där har grafen till \(f\) horisontell tangent.
+# Derivatans tecken avgör åt vilket håll parabeln öppnar
+Funktionen växer före \(x=-1\), avtar mellan \(-1\) och 1 och växer efter \(x=1\). Parabeln ligger alltså under \(x\)-axeln mellan nollställena. Den öppnar uppåt och har ett minimum.
+# Symmetrilinjen ligger mitt mellan nollställena
+$ x=\frac{-1+1}{2}=0
+Där är grafen till \(f\) som brantast nedåt.
+= Grafen till \(f'\) är en parabel som öppnar uppåt och har nollställena \(x=-1\) och \(x=1\). Derivatan har ett minimum vid \(x=0\).
+## 2.243
+? Hur många gånger kan grafen skära \(x\)-axeln om den hela tiden går uppåt? Tänk på hur grafen ser ut långt till vänster och långt till höger.
+# En växande funktion har högst ett nollställe
+\(f'(x)\gt0\) för alla \(x\), så grafen går hela tiden uppåt. Den kan inte skära \(x\)-axeln två gånger.
+# Polynomet har udda grad
+Ett polynom av jämn grad har samma riktning långt till vänster och långt till höger och måste därför vända. Det kan inte växa för alla \(x\).
+# Grafen måste passera \(x\)-axeln
+$ f(x)\to-\infty\ \text{ när }\ x\to-\infty
+$ f(x)\to\infty\ \text{ när }\ x\to\infty
+Grafen är sammanhängande och går från negativa till positiva värden. Därför finns minst ett nollställe.
+= Ekvationen har exakt en reell lösning.
+## 2.247
+? Skriv \(f(x)\) som \(ax^{-2}\) och derivera. Vilket tecken har \(x^3\) när \(x\) är negativt?
+a)
+# Derivera \(f(x)=ax^{-2}\)
+$ f'(x)=-2ax^{-3}=-\frac{2a}{x^3}
+# Bestäm tecknet när \(a\gt0\)
+För \(x\lt0\) är \(x^3\) negativt, så \(f'(x)\gt0\). För \(x\gt0\) är \(x^3\) positivt, så \(f'(x)\lt0\).
+= \(f\) är växande för \(x\lt0\) och avtagande för \(x\gt0\).
+b)
+# Bestäm tecknet när \(a\lt0\)
+Nu är \(-2a\) positivt, och \(f'(x)=-\frac{2a}{x^3}\) har samma tecken som \(x\).
+= \(f\) är avtagande för \(x\lt0\) och växande för \(x\gt0\).
+## 2.266
+? Var ligger derivatagrafen ovanför \(x\)-axeln? Vad händer vid \(x=-1\) och \(x=3\)?
+a)
+# \(f\) är växande där \(f'(x)\ge0\)
+Derivatagrafen ligger ovanför \(x\)-axeln till vänster om \(-1\) och till höger om 3.
+= \(x\le-1\) och \(x\ge3\).
+b)
+# Extrempunkterna finns där \(f'(x)\) byter tecken
+% + -1 - 3 +
+= Maximipunkt vid \(x=-1\) och minimipunkt vid \(x=3\).
+## 2.267
+? Vad händer med derivatan om du lägger till en konstant till \(f(x)\)?
+a)
+# Avläs tecknet för \(f'(x)\)
+% + 0 - 2 +
+Teckenbytena finns vid \(x=0\) och \(x=2\).
+= Maximipunkt vid \(x=0\) och minimipunkt vid \(x=2\).
+b)
+# Derivatan av en konstant är noll: \(D(f(x)+C)=f'(x)\)
+Om \(f\) har den givna derivatan har även \(f(x)+C\) det.
+# Konstanten flyttar grafen i \(y\)-led
+Lutningen är densamma vid varje \(x\)-värde. Därför har alla grafer samma form och extrempunkter vid samma \(x\)-värden.
+= Funktioner med samma derivata skiljer sig bara med en konstant. Graferna har samma form men är förskjutna i \(y\)-led.
+## 2.272
+? Vad är \(f'(x)\)? Hitta på en derivata som är mindre än den när \(x\gt0\).
+# Derivera \(f(x)=x^2\)
+$ f'(x)=2x
+# Välj en derivata som är mindre: \(g'(x)=x\)
+$ x\lt2x\ \text{ när }\ x\gt0
+# Bestäm \(g(x)\)
+$ g(x)=\frac{x^2}{2}
+Kontroll: \(D\left(\frac{x^2}{2}\right)=x\).
+= Till exempel \(g(x)=\frac{x^2}{2}\). Då är \(g'(x)=x\), och \(x\lt2x\) för alla \(x\gt0\).
+## 2.273
+? Var vänder grafen? I vilka delar går den uppåt?
+a)
+# Leta efter toppen och dalen
+Grafen har en topp nära \(x=-1\) och en dal nära \(x=1\).
+= Ungefär vid \(x=-1\) och \(x=1\).
+b)
+# Följ grafen från vänster till höger
+Den går uppåt till toppen, nedåt till dalen och sedan uppåt igen.
+= Växande för \(x\le-1\) och \(x\ge1\), avtagande för \(-1\le x\le1\).
+## 2.274
+? Lös \(3x^2=12\). Undersök sedan derivatans tecken mellan lösningarna.
+a)
+# Derivera
+$ f'(x)=3x^2-12
+# Lös \(f'(x)=0\)
+$ 3x^2=12\quad\Leftrightarrow\quad x^2=4\quad\Leftrightarrow\quad x=\pm2
+= \(x=-2\) och \(x=2\).
+b)
+# \(f\) är avtagande där \(f'(x)\le0\)
+$ f'(0)=-12\lt0
+Derivatan är negativ mellan nollställena. Utanför är den positiv, till exempel är \(f'(3)=15\).
+= \(f\) är avtagande för \(-2\le x\le2\).
+## 2.279
+? Kom ihåg att figuren visar \(f'\), inte \(f\). Vad betyder det att derivatagrafen ligger under \(x\)-axeln?
+a)
+# Avläs tecknet för \(f'(x)\)
+Derivatagrafen ligger ovanför \(x\)-axeln för \(x\lt-1\) och \(x\gt1\). Den ligger under axeln mellan \(-1\) och 1.
+= Växande för \(x\le-1\) och \(x\ge1\), avtagande för \(-1\le x\le1\).
+b)
+# Extrempunkterna finns där \(f'(x)\) byter tecken
+Derivatagrafen korsar \(x\)-axeln på två ställen.
+= Ungefär vid \(x=-1\) och \(x=1\).
+## 2.375
+? Pröva till exempel \(x=-3\), \(x=0\) och \(x=2\) i derivatan.
+# Nollställen till \(f'(x)=3(x+2)(x-1)\)
+Derivatan är noll för \(x=-2\) och \(x=1\).
+# Pröva ett värde i varje intervall
+$ f'(-3)=3\cdot(-1)\cdot(-4)=12\gt0
+$ f'(0)=3\cdot2\cdot(-1)=-6\lt0
+$ f'(2)=3\cdot4\cdot1=12\gt0
+# Teckentabell
+% + -2 - 1 +
+## 2.379
+? Multiplicera ut derivatan. Vilken funktion har den derivatan? Använd \(f(0)=1\) för att bestämma konstanten.
+# Multiplicera ut derivatan
+$ f'(x)=x^3-2x^2
+# Sök en funktion med derivatan \(x^3-2x^2\)
+Derivatan av \(x^4\) är \(4x^3\), så \(\frac{x^4}{4}\) har derivatan \(x^3\). På samma sätt har \(\frac{2x^3}{3}\) derivatan \(2x^2\). En konstant \(C\) har derivatan 0.
+$ f(x)=\frac{x^4}{4}-\frac{2x^3}{3}+C
+# Bestäm \(C\) med \(f(0)=1\)
+$ f(0)=C=1
+# Teckentabell för \(f'(x)=x^2(x-2)\)
+\(x^2\) är aldrig negativ, så tecknet bestäms av \(x-2\).
+% - 0 - 2 +
+# Beräkna \(y\)-koordinaterna
+$ f(0)=1
+$ f(2)=\frac{16}{4}-\frac{2\cdot8}{3}+1=5-\frac{16}{3}=-\frac{1}{3}
+= \(f(x)=\frac{x^4}{4}-\frac{2x^3}{3}+1\). Terrasspunkt i \((0, 1)\) och minimipunkt i \(\left(2, -\tfrac13\right)\).
+## 2.380
+a)
+# \(f\) är växande där \(f'(x)\ge0\)
+Derivatagrafen ligger ovanför \(x\)-axeln till vänster om \(-1\) och till höger om 1. Mellan dem ligger den under axeln, och där är \(f\) avtagande.
+= Växande för \(x\le-1\) och \(x\ge1\), avtagande för \(-1\le x\le1\).
+b)
+# Teckenbytena hos \(f'(x)\)
+% + -1 - 1 +
+= Maximipunkt vid \(x=-1\) och minimipunkt vid \(x=1\).
+## 2.418
+? Funktionen \(f\) växer där derivatagrafen ligger ovanför \(x\)-axeln.
+# Ovanför \(x\)-axeln är \(f'(x)\gt0\)
+Det gäller för \(x\lt-1\) och \(x\gt1\). Där växer \(f\).
+# Under \(x\)-axeln är \(f'(x)\lt0\)
+Det gäller mellan \(-1\) och 1. Där avtar \(f\).
+## 3.01
+a)
+# Derivera och bryt ut \(3x\)
+$ f'(x)=3x^2-6x=3x(x-2)
+# Nollproduktmetoden: \(3x=0\) eller \(x-2=0\)
+$ x=0\ \text{ eller }\ x=2
+= \(x=0\) och \(x=2\).
+b)
+# Pröva ett värde i varje intervall
+$ f'(-1)=3+6=9\gt0
+$ f'(1)=3-6=-3\lt0
+$ f'(3)=27-18=9\gt0
+% + 0 - 2 +
+= Växande för \(x\le0\) och \(x\ge2\), avtagande för \(0\le x\le2\).
+## 3.07
+? Lös \(3x^2-12=0\). Positiv derivata betyder växande funktion och negativ derivata avtagande funktion.
+a)
+# Derivera
+$ f'(x)=3x^2-12
+# Lös \(f'(x)=0\)
+$ 3x^2=12\quad\Leftrightarrow\quad x^2=4\quad\Leftrightarrow\quad x=\pm2
+= \(x=-2\) och \(x=2\).
+b)
+# Pröva ett värde i varje intervall
+$ f'(-3)=27-12=15\gt0
+$ f'(0)=-12\lt0
+$ f'(3)=27-12=15\gt0
+% + -2 - 2 +
+= Växande för \(x\le-2\) och \(x\ge2\), avtagande för \(-2\le x\le2\).
+## 3.13
+? Bryt ut \(4x\) ur derivatan. Pröva sedan ett tal i vart och ett av de fyra intervallen.
+a)
+# Derivera och bryt ut \(4x\)
+$ f'(x)=4x^3-8x=4x(x^2-2)
+# Nollproduktmetoden: \(4x=0\) eller \(x^2-2=0\)
+$ x=0\ \text{ eller }\ x=\pm\sqrt2
+= \(x=-\sqrt2\), \(x=0\) och \(x=\sqrt2\).
+b)
+# Pröva ett värde i varje intervall
+Eftersom \(\sqrt2\approx1,4\) kan du pröva \(-2\), \(-1\), 1 och 2.
+$ f'(-2)=-32+16=-16\lt0
+$ f'(-1)=-4+8=4\gt0
+$ f'(1)=4-8=-4\lt0
+$ f'(2)=32-16=16\gt0
+% - -\sqrt2 + 0 - \sqrt2 +
+= Växande för \(-\sqrt2\le x\le0\) och \(x\ge\sqrt2\), avtagande för \(x\le-\sqrt2\) och \(0\le x\le\sqrt2\).
+## 3.31
+? Börja med att avläsa var \(f'(x)\) är positiv och var den är negativ.
+# Avläs tecknet för \(f'(x)\)
+Derivatagrafen skär \(x\)-axeln vid \(x=-1\) och \(x=2\). Den ligger under axeln mellan nollställena och ovanför den i övrigt.
+% + -1 - 2 +
+# Beskriv grafen till \(f\)
+Den går uppåt till \(x=-1\), nedåt till \(x=2\) och sedan uppåt igen.
+# Höjden går inte att avgöra
+Alla funktioner \(f(x)+C\) har samma derivata. Grafen kan därför ligga högre eller lägre.
+## 3.73
+? Lös \(x^2+x-2=0\) och pröva sedan ett tal i varje intervall.
+a)
+# Lös \(f'(x)=0\) med pq-formeln
+$ x=-0,5\pm\sqrt{0,5^2+2}=-0,5\pm1,5
+= \(x=-2\) och \(x=1\).
+b)
+# Pröva ett värde i varje intervall
+$ f'(-3)=9-3-2=4\gt0
+$ f'(0)=-2\lt0
+$ f'(2)=4+2-2=4\gt0
+% + -2 - 1 +
+= Växande för \(x\le-2\) och \(x\ge1\), avtagande för \(-2\le x\le1\).
+## 3.79
+? Lös \(x^2-x-2=0\). Var ligger parabeln \(y=x^2-x-2\) under \(x\)-axeln?
+a)
+# Lös \(f'(x)=0\) med pq-formeln
+$ x=0,5\pm\sqrt{0,5^2+2}=0,5\pm1,5
+= \(x=-1\) och \(x=2\).
+b)
+# Grafen till \(f'\) är en parabel som öppnar uppåt
+Den ligger under \(x\)-axeln mellan nollställena och ovanför den i övrigt.
+% + -1 - 2 +
+= Växande för \(x\le-1\) och \(x\ge2\), avtagande för \(-1\le x\le2\).
+## 3.97
+? Lös \(x^2=4\). Är derivatan positiv eller negativ när \(x=0\)?
+a)
+# Lös \(f'(x)=0\)
+$ x^2-4=0\quad\Leftrightarrow\quad x^2=4\quad\Leftrightarrow\quad x=\pm2
+= \(x=-2\) och \(x=2\).
+b)
+# Pröva ett värde i varje intervall
+$ f'(-3)=9-4=5\gt0
+$ f'(0)=-4\lt0
+$ f'(3)=9-4=5\gt0
+% + -2 - 2 +
+= Växande för \(x\le-2\) och \(x\ge2\), avtagande för \(-2\le x\le2\).
+## 3.103
+? Lös \(x^2-2x-3=0\). Undersök sedan hur derivatans tecken ändras vid varje lösning.
+a)
+# Lös \(f'(x)=0\) med pq-formeln
+$ x=1\pm\sqrt{1+3}=1\pm2
+= \(x=-1\) och \(x=3\).
+b)
+# Pröva ett värde i varje intervall
+$ f'(-2)=4+4-3=5\gt0
+$ f'(0)=-3\lt0
+$ f'(4)=16-8-3=5\gt0
+# Teckenbytena avgör typen
+% + -1 - 3 +
+= Maximipunkt vid \(x=-1\) och minimipunkt vid \(x=3\).
+## 3.109
+? Lös \(x^2+x-6=0\) och pröva ett tal i vart och ett av de tre intervallen.
+# Lös \(f'(x)=0\) med pq-formeln
+$ x=-0,5\pm\sqrt{0,5^2+6}=-0,5\pm2,5
+Nollställena är \(x=-3\) och \(x=2\).
+# Pröva ett värde i varje intervall
+$ f'(-4)=16-4-6=6\gt0
+$ f'(0)=-6\lt0
+$ f'(3)=9+3-6=6\gt0
+# Teckentabell
+% + -3 - 2 +
+## 3.115
+# Nollställen till \(f'(x)=-(x+4)(x-2)\)
+Derivatan är noll för \(x=-4\) och \(x=2\).
+# Pröva ett värde i varje intervall
+$ f'(-5)=-(-1)\cdot(-7)=-7\lt0
+$ f'(0)=-4\cdot(-2)=8\gt0
+$ f'(3)=-7\cdot1=-7\lt0
+# Teckentabell
+% - -4 + 2 -
+## 3.221
+? Grafen visar \(f'\). Var ligger den ovanför \(x\)-axeln?
+a)
+# \(f\) är växande där \(f'(x)\ge0\)
+Derivatagrafen ligger ovanför \(x\)-axeln till vänster om \(-1\) och till höger om 2.
+= \(x\le-1\) och \(x\ge2\).
+b)
+# Derivatan byter tecken i båda nollställena
+% + -1 - 2 +
+= \(x=-1\) (maximipunkt) och \(x=2\) (minimipunkt).
+## 3.233
+? Var är derivatan noll? Undersök vad som händer med grafen till \(f\) om du lägger till en konstant.
+# Avläs tecknet för \(f'(x)\)
+Derivatagrafen skär \(x\)-axeln vid \(x=-2\) och \(x=2\) och ligger ovanför axeln mellan dem.
+% - -2 + 2 -
+# Skissa en möjlig graf
+Låt grafen gå nedåt till en dal vid \(x=-2\), uppåt till en topp vid \(x=2\) och sedan nedåt.
+# Flytta grafen i \(y\)-led: \(D(f(x)+C)=f'(x)\)
+Den andra skissen får samma form men ligger högre eller lägre. Lutningen är densamma vid varje \(x\)-värde.
+## 3.237
+a)
+# \(f'(x)=0\) där tangenten är horisontell
+Det är den i maximipunkten och i minimipunkten.
+= \(x\approx-1\) och \(x\approx1\).
+b)
+# \(f'(x)\lt0\) där grafen till \(f\) går nedåt
+Grafen går nedåt mellan maximipunkten och minimipunkten.
+= \(-1\lt x\lt1\).
+## 3.245
+# Avläs tecknet för \(f'(x)\)
+Derivatagrafen skär \(x\)-axeln vid \(x=-2\), \(x=0\) och \(x=2\).
+% - -2 + 0 - 2 +
+# Räkna teckenbytena
+Från − till + sker vid \(x=-2\) och \(x=2\). Från + till − sker vid \(x=0\).
+= \(f\) har två minimipunkter och en maximipunkt. Från vänster till höger kommer minimipunkt, maximipunkt, minimipunkt.
+## 3.253
+? Skriv \(\frac2x\) som \(2x^{-1}\) innan du deriverar. Vilket \(x\)-värde är inte tillåtet?
+a)
+# Derivera \(f(x)=x+2x^{-1}\)
+$ f'(x)=1-2x^{-2}=1-\frac{2}{x^2}
+# Lös \(f'(x)=0\)
+$ \frac{2}{x^2}=1\quad\Leftrightarrow\quad x^2=2\quad\Leftrightarrow\quad x=\pm\sqrt2
+# Undersök tecknet på båda sidor om lösningarna
+$ f'(\pm2)=1-\frac{2}{4}=0,5\gt0
+$ f'(\pm1)=1-2=-1\lt0
+Vid \(x=-\sqrt2\) går derivatan från + till −. Vid \(x=\sqrt2\) går den från − till +.
+# Beräkna \(y\)-koordinaterna
+$ f(\sqrt2)=\sqrt2+\frac{2}{\sqrt2}=\sqrt2+\sqrt2=2\sqrt2
+$ f(-\sqrt2)=-2\sqrt2
+= Maximipunkt \(\left(-\sqrt2, -2\sqrt2\right)\) och minimipunkt \(\left(\sqrt2, 2\sqrt2\right)\).
+b)
+# Funktionen är inte definierad för \(x=0\)
+Man kan inte dela med noll. Grafen kan därför inte passera \(y\)-axeln, och den delas i en gren för \(x\lt0\) och en för \(x\gt0\).
+= \(x=0\) ingår inte i definitionsmängden, så grafen kan inte passera \(y\)-axeln.
+## 3.336
+? Vad betyder det för \(f\) att derivatagrafen ligger under \(x\)-axeln?
+# Till vänster om \(x=2\) är \(f'(x)\lt0\)
+Derivatagrafen ligger under \(x\)-axeln, så \(f\) är avtagande.
+# Till höger om \(x=2\) är \(f'(x)\gt0\)
+Derivatagrafen ligger ovanför \(x\)-axeln, så \(f\) är växande.
+# Teckentabell
+% - 2 +
+## 3.363
+# Avläs var \(f'(x)=0\)
+Derivatagrafen skär \(x\)-axeln vid \(x=-1\) och \(x=3\).
+# Avläs tecknet i varje intervall
+Mellan \(-1\) och 3 ligger grafen under \(x\)-axeln. Till vänster om \(-1\) och till höger om 3 ligger den ovanför.
+# Teckentabell
+% + -1 - 3 +
+## 3.507
+a)
+# Horisontell tangent betyder \(f'(x)=0\)
+Tangenten är horisontell i grafens topp och i dess dal.
+= \(x=-1\) och \(x=1\).
+b)
+# Följ grafen från vänster till höger
+Den går uppåt till \(x=-1\), nedåt till \(x=1\) och sedan uppåt igen.
+= Växande för \(x\le-1\) och \(x\ge1\), avtagande för \(-1\le x\le1\).
+## 3.509
+# Följ grafen från vänster till höger
+Den går nedåt, uppåt, nedåt och uppåt igen.
+# Avläs de horisontella tangenterna: \(f'(x)=0\)
+De finns vid \(x\approx-1,4\), \(x=0\) och \(x\approx1,4\).
+# Teckentabell
+% - -1,4 + 0 - 1,4 +
+## 3.510
+# Horisontell tangent räcker inte
+\(f'(x)=0\) gäller både i maximipunkter och i minimipunkter. Det avgörande är hur grafen går före och efter punkten.
+# Vid \(x=0\)
+Grafen går först uppåt och sedan nedåt. Där finns en maximipunkt.
+# Vid \(x=2\)
+Grafen går först nedåt och sedan uppåt. Där finns en minimipunkt.
+= Oscar har fel, eftersom en horisontell tangent kan finnas både i en maximipunkt och i en minimipunkt. Grafen har en maximipunkt vid \(x=0\) och en minimipunkt vid \(x=2\).
+## 3.511
+# Avläs punkterna där \(f'(x)=0\)
+Tangenten är horisontell vid \(x\approx-0,7\), \(x=0\) och \(x\approx2,2\).
+# Följ grafen från vänster till höger
+Den går nedåt till den första punkten, uppåt till den andra, nedåt till den tredje och sedan uppåt.
+% - -0,7 + 0 - 2,2 +
+= Minimipunkt vid \(x\approx-0,7\), maximipunkt vid \(x=0\) och minimipunkt vid \(x\approx2,2\).
+## 3.553
+# \(f\) är växande där \(f'(x)\ge0\)
+Där ligger derivatagrafen ovanför \(x\)-axeln.
+# Avläs intervallen
+Grafen skär \(x\)-axeln vid \(x=-2\) och \(x=1\). Den ligger ovanför axeln till vänster om \(-2\) och till höger om 1.
+= \(x\le-2\) och \(x\ge1\).
+## 3.554
+? Var skär derivatagrafen \(x\)-axeln? Går den nedåt eller uppåt genom axeln?
+a)
+# Extrempunkterna finns där \(f'(x)\) byter tecken
+Derivatagrafen skär \(x\)-axeln vid \(x=-1\) och \(x=2\).
+= \(x=-1\) och \(x=2\).
+b)
+# Teckentabell
+% + -1 - 2 +
+Från + till − ger en maximipunkt och från − till + en minimipunkt.
+= Maximipunkt vid \(x=-1\) och minimipunkt vid \(x=2\).
+## 3.611
+a)
+# Avläs punkten där grafen vänder
+Grafen har en dal ungefär i \((1, -4)\). Någon topp finns inte.
+= Minimipunkt ungefär i \((1, -4)\).
+b)
+# Följ grafen från vänster till höger
+Den går nedåt till \(x=1\) och sedan uppåt.
+= Avtagande för \(x\le1\) och växande för \(x\ge1\).
+## 3.612
+a)
+# \(f'(x)=0\) där tangenten är horisontell
+Grafen har en dal vid \(x=-1\) och en topp vid \(x=1\).
+= \(x=-1\) och \(x=1\).
+b)
+# Går grafen uppåt är \(f'(x)\gt0\)
+Grafen går nedåt före \(x=-1\), uppåt mellan \(-1\) och 1 och nedåt efter \(x=1\).
+% - -1 + 1 -
+= \(f'(x)\) är negativ för \(x\lt-1\), positiv för \(-1\lt x\lt1\) och negativ för \(x\gt1\).
+c)
+# Teckenbytena avgör typen
+Från − till + ger en minimipunkt och från + till − en maximipunkt.
+= Minimipunkt vid \(x=-1\) och maximipunkt vid \(x=1\).
+## 3.613
+? Vilket tecken har \(x+2\) och \(x-1\) när \(x\) är mindre än \(-2\), mellan \(-2\) och 1 och större än 1?
+# Nollställen till \(f'(x)=(x+2)(x-1)\)
+Derivatan är noll för \(x=-2\) och \(x=1\).
+# Tecknet är produkten av faktorernas tecken
+För \(x\lt-2\) är båda faktorerna negativa, så produkten är positiv. Mellan nollställena har faktorerna olika tecken, så produkten är negativ. För \(x\gt1\) är båda positiva.
+# Teckentabell
+% + -2 - 1 +
+= \(f\) är växande för \(x\le-2\) och \(x\ge1\) och avtagande för \(-2\le x\le1\).
+## 3.614
+# Lös \(f'(x)=0\)
+$ 4-2x=0\quad\Leftrightarrow\quad x=2
+# Pröva ett värde på varje sida
+$ f'(0)=4\gt0
+$ f'(3)=4-6=-2\lt0
+# Teckentabell
+% + 2 -
+= Derivatans nollställe är \(x=2\). \(f\) är växande för \(x\le2\) och avtagande för \(x\ge2\).
+## 2.575
+# Derivatans tecken visar riktningen i varje punkt
+\(f'(1)\gt0\) betyder att grafen går uppåt genom \((1, 3)\). \(f'(3)\lt0\) betyder att den går nedåt genom \((3, 3)\). \(f'(5)\gt0\) betyder att den går uppåt genom \((5, 3)\).
+# Bind ihop punkterna
+Mellan \(x=1\) och \(x=3\) måste grafen ha en topp ovanför \(y=3\). Mellan \(x=3\) och \(x=5\) måste den ha en dal under \(y=3\).
+# Flera skisser är rätt
+Det viktiga är att grafen är sammanhängande och har rätt riktning i de tre punkterna.
+## 2.577
+? Kan \(f'(x)\) bli noll eller negativ? Tänk också på hur grafen går för mycket stora och mycket små \(x\).
+# Derivatan är alltid positiv
+$ f'(x)=3x^2+3\ge3\gt0
+Funktionen växer för alla \(x\). Konstanten \(c\) påverkar inte derivatan.
+# En växande funktion har högst ett nollställe
+Grafen går hela tiden uppåt och kan inte skära \(x\)-axeln två gånger.
+# Grafen måste skära \(x\)-axeln
+$ f(x)\to-\infty\ \text{ när }\ x\to-\infty
+$ f(x)\to\infty\ \text{ när }\ x\to\infty
+Grafen är sammanhängande, så minst ett nollställe finns.
+= \(f'(x)=3x^2+3\gt0\), så \(f\) växer för alla \(x\) och har högst ett nollställe. Grafen går från \(-\infty\) till \(\infty\) och har därför också minst ett. Alltså finns exakt ett nollställe för varje värde på \(c\).
+## 3.780
+# Avläs nollställena till \(f'(x)\)
+Derivatagrafen skär \(x\)-axeln vid \(x=-2\) och \(x=1\).
+# Avläs tecknet i varje intervall
+Mellan nollställena ligger grafen under \(x\)-axeln. I övrigt ligger den ovanför.
+# Teckentabell
+% + -2 - 1 +
+## 3.786
+? Dela in \(x\)-axeln vid derivatans tre nollställen. Är derivatan positiv eller negativ i varje del?
+# Avläs nollställena till \(f'(x)\)
+Derivatagrafen skär \(x\)-axeln vid \(x=-2\), \(x=1\) och \(x=3\).
+# Avläs tecknet i varje intervall
+Grafen ligger under axeln, ovanför, under och ovanför igen.
+# Teckentabell
+% - -2 + 1 - 3 +
+## 2.678
+# Negativ derivata betyder avtagande funktion
+\(f'(x)\lt0\) för \(-2\lt x\lt3\), så grafen går nedåt i hela intervallet.
+# Jämför med extrempunkterna
+Efter en maximipunkt går grafen nedåt. Före en minimipunkt går grafen också nedåt. Det stämmer med att derivatan är negativ mellan \(x=-2\) och \(x=3\).
