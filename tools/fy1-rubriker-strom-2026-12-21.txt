@@ -1,0 +1,403 @@
+## 8.26
+? Skriv laddningen i coulomb. Hur stor laddning passerar varje sekund?
+# Ström: \(I=\dfrac{Q}{t}\)
+Laddningen är 18 mC = 0,018 C.
+$ I=\frac{0,018}{4,0}=0,0045~A
+0,0045 A = 4,5 mA.
+= 4,5 mA.
+
+## 8.191
+? Hur stor laddning passerar varje sekund?
+# Ström: \(I=\dfrac{Q}{t}\)
+$ I=\frac{7,5}{3,2}\approx2,34~A
+= 2,34 A.
+
+## 8.78
+?a Strömmen anger hur många coulomb som passerar varje sekund.
+a)
+# Ström: \(I=\dfrac{Q}{t}\), lös ut \(Q\)
+$ Q=It=0,35\cdot45=15,75~C
+b)
+# Laddning och antal elementarladdningar: \(Q=ne\), lös ut \(n\)
+Laddningen är 0,35 · 45 = 15,75 C.
+$ n=\frac{15,75}{1,602\cdot10^{-19}}\approx9,83\cdot10^{19}
+= 9,83 · 10¹⁹ elektroner.
+
+## 8.79
+? Vad betyder enheten Ah? Läs den som ampere gånger timmar.
+a)
+# Ström: \(I=\dfrac{Q}{t}\), lös ut \(t\)
+Laddningen är i amperetimmar, så tiden blir i timmar.
+$ t=\frac{Q}{I}=\frac{2,2}{1,5}\approx1,47~h
+0,47 timmar är 0,47 · 60 ≈ 28 minuter.
+= 1,47 h, alltså 1 timme och 28 minuter.
+b)
+# Laddning: \(Q=It\)
+2,2 Ah är strömmen 2,2 A under en timme, och en timme är 3600 s.
+$ Q=2,2\cdot3600=7920~C
+7 920 C = 7,92 kC.
+= 7,92 kC.
+
+## 8.83
+?a Strömmen anger hur många coulomb som passerar varje sekund.
+a)
+# Ström: \(I=\dfrac{Q}{t}\), lös ut \(Q\)
+$ Q=It=0,8\cdot180=144~C
+b)
+# Laddning och antal elementarladdningar: \(Q=ne\), lös ut \(n\)
+Laddningen är 0,8 · 180 = 144 C.
+$ n=\frac{144}{1,602\cdot10^{-19}}\approx8,99\cdot10^{20}
+= 8,99 · 10²⁰ elektroner.
+
+## 8.197
+? Strömmen anger hur många coulomb som passerar varje sekund.
+# Ström: \(I=\dfrac{Q}{t}\), lös ut \(Q\)
+$ Q=It=0,90\cdot150=135~C
+
+## 8.86
+a)
+# I en seriekrets går samma ström \(I\) genom alla delar
+Amperemetern mäter strömmen som går igenom den. Den måste därför sitta i serie med resistorn.
+b)
+# Parallellkopplade delar har samma spänning \(U\)
+Voltmetern mäter spänningen mellan två punkter. Den kopplas till resistorns båda ändar.
+c)
+# Ohms lag: \(I=\dfrac{U}{R}\)
+Amperemeterns resistans läggs till kretsens. Om den vore stor skulle strömmen minska, och mätaren skulle visa för lite.
+
+## 8.110
+?a Strömmen anger hur många coulomb som passerar varje sekund.
+a)
+# Ström: \(I=\dfrac{Q}{t}\), lös ut \(Q\)
+$ Q=It=0,35\cdot120=42~C
+b)
+# Laddning och antal elementarladdningar: \(Q=ne\), lös ut \(n\)
+Laddningen är 0,35 · 120 = 42 C.
+$ n=\frac{42}{1,602\cdot10^{-19}}\approx2,62\cdot10^{20}
+= 2,62 · 10²⁰ elektroner.
+
+## 8.199
+? Strömmen anger hur många coulomb som passerar varje sekund.
+# Ström: \(I=\dfrac{Q}{t}\), lös ut \(Q\)
+$ Q=It=0,60\cdot210=126~C
+
+## 8.140
+? Motstånden är seriekopplade. Vilken resistans har de tillsammans?
+a)
+# Seriekoppling: \(R=R_1+R_2\)
+$ R=150+220=370~Ω
+# Ohms lag: \(I=\dfrac{U}{R}\)
+$ I=\frac{9,0}{370}\approx0,0243~A
+0,0243 A = 24,3 mA.
+= 24,3 mA.
+b)
+# Ohms lag: \(U=RI\) för R₁
+Samma ström, 0,0243 A, går genom båda motstånden.
+$ U_1=150\cdot0,0243\approx3,65~V
+= 3,65 V.
+c)
+# Parallellkopplade delar har samma spänning \(U\)
+Voltmetern mäter spänningen mellan två punkter. Den kopplas till de båda ändarna av R₁.
+
+## 8.377
+# Ström: \(I=\dfrac{Q}{t}\), lös ut \(Q\)
+$ Q=It=0,50\cdot60=30~C
+
+## 8.378
+# Ström: \(I=\dfrac{Q}{t}\)
+Laddningen är \(2,1\cdot10^{-3}\) C och tiden \(0,75\cdot10^{-3}\) s.
+$ I=\frac{2,1\cdot10^{-3}}{0,75\cdot10^{-3}}=2,8~A
+
+## 8.379
+# Ström: \(I=\dfrac{Q}{t}\), lös ut \(t\)
+$ t=\frac{Q}{I}=\frac{900}{2,5}=360~s
+360 s är 6 minuter.
+
+## 8.380
+# Ström: \(I=\dfrac{Q}{t}\), lös ut \(Q\)
+Strömmen är 250 mA = 0,250 A och tiden 2,0 minuter = 120 s.
+$ Q=It=0,250\cdot120=30~C
+
+## 8.381
+# Ström: \(I=\dfrac{Q}{t}\), lös ut \(t\)
+Strömmen är 40 mA = 0,040 A.
+$ t=\frac{Q}{I}=\frac{1,0}{0,040}=25~s
+
+## 8.383
+# Parallellkopplade delar har samma spänning \(U\)
+Voltmetern mäter spänningen mellan två punkter. Den ska sitta parallellt med motståndet, kopplad till dess båda ändar.
+
+## 8.384
+# Kretsen måste vara sluten
+Strömmen behöver en obruten väg från pluspolen, genom lampan och tillbaka till minuspolen. Här saknas vägen tillbaka.
+
+## 8.385
+# I en seriekrets går samma ström \(I\) genom alla delar
+Laddningen har bara en väg att gå och försvinner inte. Lampan omvandlar energi, men den förbrukar ingen ström.
+
+## 8.386
+# Strömriktningen är vald för positiv laddning
+I en metall är det elektronerna som rör sig. De är negativa och rör sig därför åt motsatt håll mot strömriktningen.
+
+## 8.393
+? Lös ut \(v\) ur det givna sambandet. Kom ihåg att 1 mm² = 10⁻⁶ m².
+# Strömmen i en tråd: \(I=nAve\), lös ut \(v\)
+Arean är 1,5 mm² = \(1,5\cdot10^{-6}\) m² och \(e=1,602\cdot10^{-19}\) C.
+$ v=\frac{I}{nAe}=\frac{10}{8,5\cdot10^{28}\cdot1,5\cdot10^{-6}\cdot1,602\cdot10^{-19}}\approx4,90\cdot10^{-4}~m/s
+\(4,90\cdot10^{-4}\) m/s = 0,490 mm/s.
+# Rimlighet
+Elektronerna rör sig långsamt. Lampan tänds ändå direkt, eftersom elektronerna i hela tråden börjar röra sig nästan samtidigt.
+
+## 8.397
+# Ohms lag: \(I=\dfrac{U}{R}\) utan amperemetern
+$ I=\frac{6,0}{10}=0,600~A
+# Seriekoppling: \(R=R_1+R_2\) med amperemetern
+$ R=10+0,50=10,50~Ω
+$ I=\frac{6,0}{10,50}\approx0,5714~A
+# Jämför strömmarna
+$ \frac{0,5714}{0,600}\approx0,952
+Strömmen är 95,2 % av den tidigare, alltså 4,8 % lägre.
+= 0,571 A, vilket är 4,8 % lägre.
+
+## 8.464
+?a Hur stor laddning passerar varje sekund? Hur många elektroner motsvarar det?
+?b Skriv tiden i sekunder. Strömmen anger hur många coulomb som passerar varje sekund.
+?c Bestäm först den sammanlagda laddningen hos alla joner.
+a)
+# Laddning och antal elementarladdningar: \(Q=ne\), lös ut \(n\)
+Strömmen 1,60 A betyder att 1,60 C passerar varje sekund.
+$ n=\frac{1,60}{1,602\cdot10^{-19}}\approx9,99\cdot10^{18}
+= 9,99 · 10¹⁸ elektroner per sekund.
+b)
+# Ström: \(I=\dfrac{Q}{t}\), lös ut \(Q\)
+Tiden är 5,0 h = 18 000 s.
+$ Q=It=6,7\cdot18 000=120 600~C
+= 1,2 · 10⁵ C.
+c)
+# Laddning och antal elementarladdningar: \(Q=ne\)
+$ Q=1200\cdot1,602\cdot10^{-19}\approx1,922\cdot10^{-16}~C
+# Ström: \(I=\dfrac{Q}{t}\)
+Tiden är 3,7 µs = \(3,7\cdot10^{-6}\) s.
+$ I=\frac{1,922\cdot10^{-16}}{3,7\cdot10^{-6}}\approx5,2\cdot10^{-11}~A
+= 5,2 · 10⁻¹¹ A.
+
+## 8.465
+? Vad betyder enheten Ah? Läs den som ampere gånger timmar.
+?a Hur många sekunder är en timme?
+?b Laddningen är i amperetimmar. Vilken enhet ska tiden då ha?
+?c Skriv laddningen i Ah och tiden i timmar.
+a)
+# Laddning: \(Q=It\)
+90 Ah är strömmen 90 A under en timme, och en timme är 3600 s.
+$ Q=90\cdot3600=324 000~C
+= 3,24 · 10⁵ C.
+b)
+# Ström: \(I=\dfrac{Q}{t}\)
+Laddningen är i amperetimmar och tiden i timmar, så strömmen blir i ampere.
+$ I=\frac{90}{24}=3,75~A
+c)
+# Ström: \(I=\dfrac{Q}{t}\)
+Laddningen är 2 100 mAh = 2,1 Ah och tiden 2 dygn = 48 h.
+$ I=\frac{2,1}{48}\approx0,044~A
+= 0,044 A, alltså 44 mA.
+
+## 8.466
+? Skriv tiden i sekunder. Hur stor laddning passerar per sekund?
+# Ström: \(I=\dfrac{Q}{t}\)
+Tiden är 0,20 ms = 0,00020 s.
+$ I=\frac{2,5}{0,00020}=12 500~A
+= 12 500 A, alltså 12,5 kA.
+
+## 8.467
+# Laddningen som lämnar kulan
+13 % är kvar, så 87 % av laddningen har lämnat kulan.
+$ Q=0,87\cdot6,0\cdot10^{-7}=5,22\cdot10^{-7}~C
+# Ström: \(I=\dfrac{Q}{t}\)
+Tiden är 40 µs = \(40\cdot10^{-6}\) s.
+$ I=\frac{5,22\cdot10^{-7}}{40\cdot10^{-6}}\approx0,013~A
+= 0,013 A.
+
+## 8.468
+# Laddning och antal elementarladdningar: \(Q=ne\)
+De positiva jonerna har laddningen \(2e\). Varje sekund passerar:
+$ Q_1=5,0\cdot10^{15}\cdot2\cdot1,602\cdot10^{-19}=1,602\cdot10^{-3}~C
+De negativa jonerna har laddningen \(-e\). Laddningens storlek varje sekund är:
+$ Q_2=6,0\cdot10^{15}\cdot1,602\cdot10^{-19}\approx0,961\cdot10^{-3}~C
+# Ström: \(I=\dfrac{Q}{t}\)
+Negativ laddning åt vänster ger ström åt höger. Båda jonslagen ger alltså ström åt höger, och bidragen läggs ihop.
+$ I=\frac{1,602\cdot10^{-3}+0,961\cdot10^{-3}}{1}\approx0,0026~A
+= 0,0026 A åt höger, alltså 2,6 mA.
+
+## 8.469
+# Laddning och antal elementarladdningar: \(Q=ne\)
+Elektronernas laddning varje sekund:
+$ Q_1=3,8\cdot10^{16}\cdot1,602\cdot10^{-19}\approx6,09\cdot10^{-3}~C
+Jonernas laddning varje sekund:
+$ Q_2=1,2\cdot10^{16}\cdot1,602\cdot10^{-19}\approx1,92\cdot10^{-3}~C
+# Ström: \(I=\dfrac{Q}{t}\)
+Laddningarna har olika tecken och rör sig åt olika håll. Därför ger de ström åt samma håll, och bidragen läggs ihop.
+$ I=\frac{6,09\cdot10^{-3}+1,92\cdot10^{-3}}{1}\approx0,0080~A
+= 0,0080 A, alltså 8,0 mA.
+
+## 8.470
+?a Hur stor laddning träffar målet på 15 s? Varje proton har laddningen \(e\).
+?b Hur stor energi har alla protoner tillsammans? Använd sedan \(E=mc\Delta T\).
+? Hur stor laddning träffar målet på 15 s? Varje proton har laddningen \(e\).
+a)
+# Ström: \(I=\dfrac{Q}{t}\), lös ut \(Q\)
+Strömmen är 0,50 µA = \(0,50\cdot10^{-6}\) A.
+$ Q=It=0,50\cdot10^{-6}\cdot15=7,5\cdot10^{-6}~C
+# Laddning och antal elementarladdningar: \(Q=ne\), lös ut \(n\)
+$ n=\frac{7,5\cdot10^{-6}}{1,602\cdot10^{-19}}\approx4,68\cdot10^{13}
+= 4,7 · 10¹³ protoner.
+b)
+# Protonernas energi tillsammans
+Det är \(4,68\cdot10^{13}\) protoner.
+$ E=4,68\cdot10^{13}\cdot4,9\cdot10^{-12}\approx229~J
+# Värme: \(E=mc\Delta T\), lös ut \(\Delta T\)
+Massan är 15 g = 0,015 kg. Aluminium har specifika värmekapaciteten 900 J/(kg·K).
+$ \Delta T=\frac{E}{mc}=\frac{229}{0,015\cdot900}\approx17~K
+= 17 K, alltså 17 °C.
+
+## 8.471
+? Hur ofta passerar elektronerna samma punkt? Börja med tiden för ett varv.
+# Tiden för ett varv: \(T=\dfrac{\pi d}{v}\)
+Diametern är 20 km = 20 000 m och farten 0,999 av ljusets hastighet.
+$ T=\frac{\pi\cdot20 000}{0,999\cdot2,998\cdot10^{8}}\approx2,098\cdot10^{-4}~s
+# Laddning och antal elementarladdningar: \(Q=ne\)
+$ Q=9,5\cdot10^{10}\cdot1,602\cdot10^{-19}\approx1,522\cdot10^{-8}~C
+# Ström: \(I=\dfrac{Q}{T}\)
+Hela laddningen passerar en punkt en gång per varv.
+$ I=\frac{1,522\cdot10^{-8}}{2,098\cdot10^{-4}}\approx7,3\cdot10^{-5}~A
+= 7,3 · 10⁻⁵ A.
+
+## 8.517
+# Laddning: \(Q=It\)
+Amperetimmar är ström gånger tid, alltså laddning. 2,0 Ah är 2,0 A under 3600 s.
+$ Q=2,0\cdot3600=7200~C
+Batteriet kan till exempel ge strömmen 2,0 A i en timme eller 1,0 A i två timmar. Märkningen säger inget om spänningen.
+
+## 8.574
+# Ström: \(I=\dfrac{Q}{t}\)
+Diagrammet visar att 18 C har passerat efter 6 s. Linjen är rak, så strömmen är konstant.
+$ I=\frac{18}{6}=3~A
+
+## 8.575
+# Ström: \(I=\dfrac{\Delta Q}{\Delta t}\)
+Tabellen visar 1 C efter 2 s och 7 C efter 5 s.
+$ I=\frac{7-1}{5-2}=2~A
+
+## 8.576
+# Ström: \(I=\dfrac{Q}{t}\), lös ut \(Q\) för varje del
+$ Q_1=0,40\cdot10=4,0~C
+$ Q_2=0,10\cdot20=2,0~C
+# Lägg ihop laddningarna
+$ Q=4,0+2,0=6,0~C
+
+## 8.577
+# Laddningen bevaras i en förgrening: \(I=I_1+I_2\), lös ut \(I_2\)
+Strömmen in i förgreningen är lika stor som strömmarna ut tillsammans.
+$ I_2=1,20-0,45=0,75~A
+
+## 8.578
+# Ström: \(I=\dfrac{Q}{t}\), lös ut \(Q\) för signalen
+Strömmen är 0,60 A under 0,20 s. Resten av tiden är den noll.
+$ Q=0,60\cdot0,20=0,12~C
+# Medelströmmen: \(I=\dfrac{Q}{t}\)
+Hela perioden är 2,0 s.
+$ I=\frac{0,12}{2,0}=0,060~A
+0,060 A = 60 mA.
+
+## 8.579
+# Ström: \(I=\dfrac{Q}{t}\), alltså grafens lutning
+Vid konstant ström passerar lika stor laddning varje sekund. Då har grafen samma lutning hela tiden. Bara diagram B är en rät linje.
+
+## 8.636
+# Laddningen som ska tillföras
+Från 20 % till 100 % är 80 % av 4 500 mAh = 4,5 Ah.
+$ Q=0,80\cdot4,5=3,6~Ah
+# Ström: \(I=\dfrac{Q}{t}\), lös ut \(t\)
+$ t=\frac{Q}{I}=\frac{3,6}{1,5}=2,4~h
+0,4 timmar är 24 minuter.
+= 2,4 h, det vill säga 2 h 24 min.
+
+## 8.637
+# Ström: \(I=\dfrac{\Delta Q}{\Delta t}\), alltså grafens lutning
+Laddningen är 12 C vid 6 s och 26 C vid 10 s.
+$ I=\frac{26-12}{10-6}=3,5~A
+
+## 8.638
+# Ström: \(I=\dfrac{Q}{t}\), lös ut \(Q\)
+En minut är 60 s.
+$ Q=It=13\cdot60=780~C
+# Laddning och antal elementarladdningar: \(Q=ne\), lös ut \(n\)
+$ n=\frac{780}{1,602\cdot10^{-19}}\approx4,9\cdot10^{21}
+= 4,9 · 10²¹ elektroner.
+
+## 8.639
+# Laddningen är arean under \(I\)–\(t\)-grafen
+Först är strömmen 0,40 A i 3 s. Det är en rektangel.
+$ Q_1=0,40\cdot3=1,2~C
+Sedan minskar strömmen till noll på 2 s. Det är en triangel.
+$ Q_2=\frac{0,40\cdot2}{2}=0,40~C
+# Lägg ihop laddningarna
+$ Q=1,2+0,40=1,6~C
+
+## 8.640
+# Laddningen bevaras i en förgrening: \(I_\text{in}=I_\text{ut}\)
+$ 2,5+0,8=1,2+I
+$ I=3,3-1,2=2,1~A
+
+## 8.641
+# Ström: \(I=\dfrac{Q}{t}\), lös ut \(Q\)
+Strömmen är 20 kA = \(20\cdot10^{3}\) A och tiden 50 µs = \(50\cdot10^{-6}\) s.
+$ Q=It=20\cdot10^{3}\cdot50\cdot10^{-6}=1,0~C
+# Laddning och antal elementarladdningar: \(Q=ne\), lös ut \(n\)
+$ n=\frac{1,0}{1,602\cdot10^{-19}}\approx6,2\cdot10^{18}
+= 6,2 · 10¹⁸ elektroner.
+
+## 8.667
+a)
+# Ohms lag: \(R=\dfrac{U}{I}\) för A
+Läs av en tydlig punkt på linjen, till exempel 12 V vid 0,30 A.
+$ R=\frac{12}{0,30}=40~Ω
+= 40 Ω.
+b)
+# Ohms lag: \(R=\dfrac{U}{I}\) för B
+Läs av till exempel 9,0 V vid 0,60 A.
+$ R=\frac{9,0}{0,60}=15~Ω
+# Ohms lag: \(I=\dfrac{U}{R}\)
+$ I=\frac{6,0}{15}=0,40~A
+= 0,40 A.
+
+## 8.668
+# Ohms lag: \(R=\dfrac{U}{I}\) i varje punkt
+Vid 2,0 V är strömmen 0,25 A.
+$ R_1=\frac{2,0}{0,25}=8,0~Ω
+Vid 6,0 V är strömmen 0,40 A.
+$ R_2=\frac{6,0}{0,40}=15~Ω
+# Jämför resistanserna
+$ \frac{15}{8,0}\approx1,9
+Glödtråden blir varmare när strömmen ökar, och då ökar resistansen.
+= 1,9 gånger så stor.
+
+## 8.669
+# Laddning och antal elementarladdningar: \(Q=ne\)
+En mol är \(6,022\cdot10^{23}\) elektroner.
+$ Q=6,022\cdot10^{23}\cdot1,602\cdot10^{-19}\approx9,65\cdot10^{4}~C
+# Ström: \(I=\dfrac{Q}{t}\), lös ut \(t\)
+$ t=\frac{Q}{I}=\frac{9,65\cdot10^{4}}{2,0}=48 250~s
+# Gör om till timmar
+$ \frac{48 250}{3600}\approx13,4~h
+= 13,4 h.
+
+## 8.670
+# Voltmeterns resistans är mycket stor: \(I=\dfrac{U}{R}\)
+I serie med lampan gör voltmetern att strömmen nästan blir noll. Lampan lyser därför inte.
+# Spänningarna i en seriekrets: \(U=U_\text{lampa}+U_\text{voltmeter}\)
+Voltmetern har nästan hela kretsens resistans och får därför nästan hela batteriets spänning.
+
+## 8.671
+# Ohms lag: \(U=RI\) för ändringarna
+Spänningen är proportionell mot strömmen. Då gäller \(\Delta U=R\cdot\Delta I\).
+$ R=\frac{3,0}{0,15}=20~Ω

@@ -30,6 +30,6 @@ test('Fy1 8.72: svaren är oförändrade och räknas lika från formeln och frå
   }
   // Med dubbla laddningar och 6,0 cm från del b blir kraften 5,4·10⁻⁴ N, vilket är fel i c.
   assert.ok(Math.abs(cc.rättSvar - F(12e-9, 18e-9, 0.06)) > cc.tolerans);
-  assert.match(b.s, /\\frac\{5\{,\}4\\cdot10\^\{-4\}\}\{4\}\\approx1\{,\}35\\cdot10\^\{-4\}/);
-  assert.match(cc.s, /F_\{\\mathrm\{ny\}\}\\approx2\{,\}16\\cdot10\^\{-3\}/);
+  assert.match(b.s, /\\frac\{5\{,\}4\\cdot10\^\{-4\}\}\{4\}(?:=|\\approx)1\{,\}35\\cdot10\^\{-4\}/);
+  assert.match(cc.s, /F(?:_\{\\mathrm\{ny\}\})?(?:=4\\cdot5\{,\}4\\cdot10\^\{-4\}=|\\approx)2\{,\}16\\cdot10\^\{-3\}/);
 });

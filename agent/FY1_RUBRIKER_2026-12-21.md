@@ -23,6 +23,11 @@ rubrik som säger vad som görs, med formeln i rubriken. Facit skrivs om för ha
 | Potential (`potential`) | 67 | 2026-12-21 |
 | Seriekoppling (`seriekoppling`) | 51 | 2026-12-21 |
 | Parallellkoppling (`parallellkoppling`) | 69 | 2026-12-21 |
+| Ström (`strom`) | 47 | 2026-12-21 |
+| Laddning (`laddning`) | 52 | 2026-12-21 |
+| Multimeter (`multimeter`) | 50 | 2026-12-21 |
+| Elektriska fält (`falt`) | 67 | 2026-12-21 |
+| Coulombs lag (`coulomb`) | 71 | 2026-12-21 |
 
 ## Rättningar på vägen
 
@@ -44,3 +49,10 @@ rubrik som säger vad som görs, med formeln i rubriken. Facit skrivs om för ha
 - Ledtrådar som visade lösningen eller var likadana för alla delar är nya (bland annat 8.42, 8.64, 8.85 och 8.124).
 - 8.675 och 8.698 hade a) och b) i ett gemensamt svar. Nu har varje del sitt eget.
 - Testet för omgång 8 (2026-10-25) förbjöd steglistor. Facitmallen är senare, så förbudet är borta.
+- Ledtrådar som hörde till en annan uppgift (bland annat 8.140, 8.197 och 8.199) och allmänna råd som ”Tänk på definitionen” är nya.
+- 8.667 och 8.650 har nu ett eget svar för varje del. Delkorten till 8.73 är kopplade till del a och c.
+- Svar som ”3,99556 · 10⁵” är avrundade, och 8.312 anger även kraftens riktning.
+- Långa facit om influens är uppdelade i korta steg.
+- Åtta äldre tester krävde en viss formulering. Där testet skyddade innehåll (10A-uttaget i 8.532, valet av gren i 8.553, den
+  mindre laddningen i 8.488 a, 2 h 24 min i 8.636) ändrades facit. Där det bara gällde formen (`=` eller `≈`, steglistor)
+  ändrades testet.

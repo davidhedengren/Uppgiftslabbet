@@ -1,0 +1,599 @@
+## 8.11
+a)
+# Homogent fält mellan plattor: \(E=\dfrac{U}{d}\)
+Avståndet är 5 cm = 0,05 m.
+$ E=\frac{200}{0,05}=4000~V/m
+b)
+# Kraften i ett elektriskt fält: \(F=|q|E\)
+Laddningens storlek är 5 nC = \(5\cdot10^{-9}\) C.
+$ F=5\cdot10^{-9}\cdot4000=2\cdot10^{-5}~N
+c)
+# Kraften på en negativ laddning går mot fältets riktning
+Fältet går från plusplattan till minusplattan. Kraften på den negativa kulan går åt motsatt håll.
+
+## 8.321
+? Fältstyrkan visar hur stor kraft varje coulomb påverkas av. Skriv laddningen i coulomb.
+# Fältstyrka: \(E=\dfrac{F}{q}\)
+Laddningen är 2,0 µC = \(2,0\cdot10^{-6}\) C.
+$ E=\frac{0,040}{2,0\cdot10^{-6}}=20 000~N/C
+= 20 000 N/C.
+
+## 8.322
+# Kraften i ett elektriskt fält: \(F=qE\)
+Laddningen är 3,0 µC = \(3,0\cdot10^{-6}\) C.
+$ F=3,0\cdot10^{-6}\cdot4000=0,012~N
+
+## 8.29
+? Åt vilket håll skulle en positiv laddning påverkas mellan plattorna?
+?a Åt vilket håll skulle en positiv laddning påverkas mellan plattorna?
+a)
+# Fältets riktning är kraftens riktning på en positiv laddning
+Fältet går från plus till minus. Plusplattan ligger överst i figuren, så fältet pekar nedåt.
+b)
+# Homogent fält mellan plattor: \(E=\dfrac{U}{d}\)
+Avståndet är 4,0 cm = 0,040 m.
+$ E=\frac{120}{0,040}=3000~V/m
+
+## 8.323
+? Du vet kraften och fältstyrkan. Vilket samband innehåller också laddningen?
+# Fältstyrka: \(E=\dfrac{F}{|q|}\), lös ut \(|q|\)
+$ |q|=\frac{F}{E}=\frac{0,028}{6500}\approx4,31\cdot10^{-6}~C
+\(4,31\cdot10^{-6}\) C = 4,31 µC.
+= 4,3 µC.
+
+## 8.324
+? Vilket tecken har den testladdning som bestämmer fältets riktning?
+# Fältets riktning är kraftens riktning på en positiv laddning
+Testladdningen är positiv. Kraften på den visar därför fältets riktning.
+
+## 8.30
+# Homogent fält mellan plattor: \(E=\dfrac{U}{d}\)
+Avståndet är 4 mm = 0,004 m.
+$ E=\frac{230}{0,004}=57 500~V/m
+57 500 V/m = 57,5 kV/m.
+= 57,5 kV/m.
+
+## 8.325
+? Fältets riktning är kraftens riktning på en positiv laddning. Vad ändras när laddningen är negativ?
+# Kraften på en negativ laddning går mot fältets riktning
+En positiv laddning påverkas i fältets riktning. En negativ laddning påverkas åt motsatt håll.
+
+## 8.326
+? Fältstyrkan visar hur stor kraft varje coulomb påverkas av. Skriv laddningen i coulomb.
+# Fältstyrka: \(E=\dfrac{F}{q}\)
+Laddningen är 2,5 µC = \(2,5\cdot10^{-6}\) C.
+$ E=\frac{0,075}{2,5\cdot10^{-6}}=30 000~N/C
+= 30 000 N/C.
+
+## 8.47
+a)
+# Homogent fält mellan plattor: \(E=\dfrac{U}{d}\)
+Avståndet mellan plattorna är 1,2 cm = 0,012 m.
+$ E=\frac{60}{0,012}=5000~V/m
+b)
+# Kraften i ett elektriskt fält: \(F=eE\)
+$ F=1,602\cdot10^{-19}\cdot5000=8,01\cdot10^{-16}~N
+# Newtons andra lag: \(a=\dfrac{F}{m}\)
+$ a=\frac{8,01\cdot10^{-16}}{9,109\cdot10^{-31}}\approx8,79\cdot10^{14}~m/s^2
+= 8,79 · 10¹⁴ m/s².
+c)
+# Tiden mellan plattorna: \(t=\dfrac{s}{v}\)
+Kraften är lodrät, så farten i vågrät led ändras inte. Plattorna är 4,0 cm = 0,040 m långa.
+$ t=\frac{0,040}{2,0\cdot10^7}=2,0\cdot10^{-9}~s
+# Sträckan i lodrät led: \(y=\dfrac{at^2}{2}\)
+Elektronen har ingen fart i lodrät led från början.
+$ y=\frac{8,79\cdot10^{14}\cdot(2,0\cdot10^{-9})^2}{2}\approx0,00176~m
+0,00176 m = 1,76 mm.
+= 1,8 mm.
+d)
+# Jämför krafterna: \(\dfrac{F_e}{F_g}\)
+Den elektriska kraften är \(8,01\cdot10^{-16}\) N. Tyngdkraften är:
+$ F_g=mg=9,109\cdot10^{-31}\cdot9,82\approx8,95\cdot10^{-30}~N
+$ \frac{F_e}{F_g}=\frac{8,01\cdot10^{-16}}{8,95\cdot10^{-30}}\approx9\cdot10^{13}
+= Den elektriska kraften är cirka 9 · 10¹³ gånger så stor som tyngdkraften.
+
+## 8.327
+# Kraften i ett elektriskt fält: \(F=eE\)
+En elektrons laddning har storleken \(1,602\cdot10^{-19}\) C.
+$ F=1,602\cdot10^{-19}\cdot2500\approx4,0\cdot10^{-16}~N
+= 4,0 · 10⁻¹⁶ N.
+
+## 8.328
+? Skriv fältstyrkan i N/C. Vilket samband innehåller kraft, laddning och fältstyrka?
+# Fältstyrka: \(E=\dfrac{F}{|q|}\), lös ut \(|q|\)
+Fältstyrkan är 16 kN/C = 16 000 N/C.
+$ |q|=\frac{F}{E}=\frac{0,050}{16 000}\approx3,1\cdot10^{-6}~C
+\(3,1\cdot10^{-6}\) C = 3,1 µC.
+= 3,1 µC.
+
+## 8.48
+# Fältstyrka: \(E=\dfrac{F}{e}\)
+$ E=\frac{7,2\cdot10^{-16}}{1,602\cdot10^{-19}}\approx4494~N/C
+# Homogent fält mellan plattor: \(E=\dfrac{U}{d}\), lös ut \(d\)
+$ d=\frac{U}{E}=\frac{180}{4494}\approx0,040~m
+0,040 m = 4,0 cm.
+= 4,0 cm.
+
+## 8.329
+# Homogent fält: \(E=\dfrac{U}{d}\), lös ut \(U\)
+Avståndet är 8,0 cm = 0,080 m.
+$ U=Ed=3500\cdot0,080=280~V
+
+## 8.330
+# Kraften i ett elektriskt fält: \(F=eE\)
+En protons laddning är \(1,602\cdot10^{-19}\) C.
+$ F=1,602\cdot10^{-19}\cdot2,5\cdot10^{6}\approx4,0\cdot10^{-13}~N
+= 4,0 · 10⁻¹³ N.
+
+## 8.59
+d a b
+a)
+# Punktladdningens fält: \(E=k\dfrac{|Q|}{r^2}\)
+Laddningen är 25 nC = \(25\cdot10^{-9}\) C och avståndet 8 cm = 0,08 m.
+$ E=8,99\cdot10^{9}\cdot\frac{25\cdot10^{-9}}{0,08^2}\approx3,5\cdot10^{4}~N/C
+= 3,5 · 10⁴ N/C.
+b)
+# Punktladdningens fält: \(E=k\dfrac{|Q|}{r^2}\)
+Avståndet är 16 cm = 0,16 m.
+$ E=8,99\cdot10^{9}\cdot\frac{25\cdot10^{-9}}{0,16^2}\approx8,8\cdot10^{3}~N/C
+= 8,8 · 10³ N/C.
+c)
+# Dubbelt avstånd ger \(2^2=4\) gånger så stor nämnare
+Avståndet står i kvadrat i nämnaren. Därför delas fältstyrkan med 4.
+
+## 8.331
+# Kraften i ett elektriskt fält: \(F=|q|E\)
+Laddningens storlek är 6,0 nC = \(6,0\cdot10^{-9}\) C.
+$ F=6,0\cdot10^{-9}\cdot1,2\cdot10^{5}=7,2\cdot10^{-4}~N
+= 7,2 · 10⁻⁴ N.
+
+## 8.332
+# Kraften i ett elektriskt fält: \(F=qE\)
+Laddningen är 3 nC = \(3\cdot10^{-9}\) C.
+$ F=3\cdot10^{-9}\cdot4\cdot10^{4}=1,2\cdot10^{-4}~N
+= 1,2 · 10⁻⁴ N.
+
+## 8.60
+?c Åt vilket håll går fältet? Hur påverkas en negativ laddning?
+a)
+# Homogent fält mellan plattor: \(E=\dfrac{U}{d}\)
+Avståndet är 2,5 cm = 0,025 m.
+$ E=\frac{12}{0,025}=480~V/m
+b)
+# Kraften i ett elektriskt fält: \(F=|q|E\)
+Laddningens storlek är 4 nC = \(4\cdot10^{-9}\) C.
+$ F=4\cdot10^{-9}\cdot480=1,92\cdot10^{-6}~N
+c)
+# Kraften på en negativ laddning går mot fältets riktning
+Fältet går från plusplattan till minusplattan. Kraften på den negativa kulan går åt motsatt håll.
+
+## 8.333
+# Homogent fält mellan plattor: \(E=\dfrac{U}{d}\)
+Avståndet är 3 cm = 0,03 m.
+$ E=\frac{600}{0,03}=20 000~V/m
+= 20 000 V/m.
+
+## 8.334
+? Du vet kraften och fältstyrkan. Vilket samband innehåller också laddningen?
+# Fältstyrka: \(E=\dfrac{F}{|q|}\), lös ut \(|q|\)
+$ |q|=\frac{F}{E}=\frac{0,018}{6000}=3,0\cdot10^{-6}~C
+\(3,0\cdot10^{-6}\) C = 3,0 µC.
+
+## 8.65
+? Skriv kraften i newton och laddningens storlek i coulomb. Hur stor kraft påverkas varje coulomb av?
+# Fältstyrka: \(E=\dfrac{F}{|q|}\)
+Kraften är 52 µN = \(52\cdot10^{-6}\) N och laddningens storlek 7,5 nC = \(7,5\cdot10^{-9}\) C.
+$ E=\frac{52\cdot10^{-6}}{7,5\cdot10^{-9}}\approx6,9\cdot10^{3}~V/m
+Laddningen är negativ. Det påverkar kraftens riktning men inte fältets styrka.
+= 6,9 kV/m.
+
+## 8.335
+# Kraften i ett elektriskt fält: \(F=qE\)
+Laddningen är 5 nC = \(5\cdot10^{-9}\) C.
+$ F=5\cdot10^{-9}\cdot8\cdot10^{4}=4\cdot10^{-4}~N
+= 4 · 10⁻⁴ N.
+
+## 8.336
+# Fältstyrka: \(E=\dfrac{F}{q}\)
+Laddningen är 4,0 µC = \(4,0\cdot10^{-6}\) C.
+$ E=\frac{0,12}{4,0\cdot10^{-6}}=30 000~N/C
+= 30 000 N/C.
+
+## 8.69
+? Vilket samband finns mellan elektrisk kraft, laddning och fältstyrka?
+?a Vilket samband finns mellan elektrisk kraft, laddning och fältstyrka?
+?b Droppen svävar stilla. Hur stor är då tyngdkraften?
+a)
+# Kraften i ett elektriskt fält: \(F_e=qE\)
+$ F_e=8\cdot10^{-16}\cdot1,2\cdot10^{5}=9,6\cdot10^{-11}~N
+b)
+# Kraftjämvikt: \(mg=F_e\), lös ut \(m\)
+Droppen svävar stilla. Tyngdkraften är därför lika stor som den elektriska kraften, \(9,6\cdot10^{-11}\) N.
+$ m=\frac{F_e}{g}=\frac{9,6\cdot10^{-11}}{9,82}\approx9,8\cdot10^{-12}~kg
+c)
+# Tyngdkraften blir ensam kvar
+När fältet stängs av försvinner den elektriska kraften uppåt. Tyngdkraften drar droppen nedåt.
+
+## 8.100
+? Åt vilket håll påverkas en positiv testladdning nära en positiv och nära en negativ laddning?
+# Fältet pekar bort från positiv och mot negativ laddning
+En positiv testladdning stöts bort från en positiv laddning och dras mot en negativ.
+# Kraften på en negativ laddning går mot fältets riktning
+En positiv laddning påverkas i fältets riktning. En negativ laddning påverkas åt motsatt håll.
+= Kraften på en negativ laddning är motsatt fältets riktning, och fältet nära en negativ laddning är riktat in mot laddningen.
+
+## 8.337
+# Punktladdningens fält: \(E=k\dfrac{|Q|}{r^2}\)
+Laddningen är 3,0 µC = \(3,0\cdot10^{-6}\) C.
+$ E=8,99\cdot10^{9}\cdot\frac{3,0\cdot10^{-6}}{0,25^2}\approx4,3\cdot10^{5}~N/C
+= 4,3 · 10⁵ N/C.
+
+## 8.338
+# Kraften i ett elektriskt fält: \(F=qE\)
+Laddningen är −3,0 µC = \(-3,0\cdot10^{-6}\) C. Riktningen åt höger är positiv.
+$ F=-3,0\cdot10^{-6}\cdot1600=-0,0048~N
+Minustecknet visar att kraften går åt vänster, mot fältets riktning.
+= −0,0048 N, alltså 0,0048 N åt vänster.
+
+## 8.101
+?c Hur många gånger får den mindre kraften plats i den större?
+a)
+# Kraften i ett elektriskt fält: \(F_e=qE\)
+$ F_e=1,0\cdot10^{-15}\cdot10^{6}=1,0\cdot10^{-9}~N
+b)
+# Tyngdkraft: \(F_g=mg\)
+$ F_g=5,0\cdot10^{-12}\cdot9,82=4,91\cdot10^{-11}~N
+c)
+# Jämför krafterna: \(\dfrac{F_e}{F_g}\)
+Den elektriska kraften är \(1,0\cdot10^{-9}\) N och tyngdkraften \(4,91\cdot10^{-11}\) N.
+$ \frac{F_e}{F_g}=\frac{1,0\cdot10^{-9}}{4,91\cdot10^{-11}}\approx20
+= Den elektriska kraften är störst, cirka 20 gånger så stor som tyngdkraften.
+
+## 8.339
+? Vilket tecken har en laddning som fältet pekar bort från? Lös sedan ut laddningen ur sambandet för fältstyrkan.
+# Laddningens tecken
+Fältet pekar bort från laddningen. Den är alltså positiv.
+# Punktladdningens fält: \(E=k\dfrac{Q}{r^2}\), lös ut \(Q\)
+$ Q=\frac{Er^2}{k}=\frac{3,67\cdot10^{5}\cdot0,35^2}{8,99\cdot10^{9}}\approx5,0\cdot10^{-6}~C
+\(5,0\cdot10^{-6}\) C = 5,0 µC.
+= +5,0 µC.
+
+## 8.340
+# Laddningens tecken
+Kraften går åt motsatt håll mot fältet. Laddningen är alltså negativ.
+# Fältstyrka: \(E=\dfrac{F}{q}\), lös ut \(q\)
+Åt höger är positiv riktning, så kraften är −0,0060 N.
+$ q=\frac{F}{E}=\frac{-0,0060}{2000}=-3,0\cdot10^{-6}~C
+\(-3,0\cdot10^{-6}\) C = −3,0 µC.
+
+## 8.102
+# Homogent fält mellan plattor: \(E=\dfrac{U}{d}\)
+Avståndet är 2,5 cm = 0,025 m.
+$ E=\frac{60}{0,025}=2400~V/m
+= 2 400 V/m.
+
+## 8.341
+# Punktladdningens fält: \(E=k\dfrac{|Q|}{r^2}\)
+Laddningen är 2,0 µC = \(2,0\cdot10^{-6}\) C.
+$ E=8,99\cdot10^{9}\cdot\frac{2,0\cdot10^{-6}}{0,20^2}\approx4,5\cdot10^{5}~N/C
+= 4,5 · 10⁵ N/C.
+
+## 8.342
+# Kraften i ett elektriskt fält: \(F=qE\)
+Laddningen är −3,0 µC = \(-3,0\cdot10^{-6}\) C. Riktningen åt höger är positiv.
+$ F=-3,0\cdot10^{-6}\cdot1400=-0,0042~N
+Minustecknet visar att kraften går åt vänster, mot fältets riktning.
+= −0,0042 N, alltså 0,0042 N åt vänster.
+
+## 8.104
+?c Vilka krafter verkar på droppen, och åt vilket håll?
+?d Vilken lag kopplar ihop resulterande kraft, massa och acceleration?
+a)
+# Kraften i ett elektriskt fält: \(F_e=qE\)
+Laddningen är 4,0 nC = \(4,0\cdot10^{-9}\) C.
+$ F_e=4,0\cdot10^{-9}\cdot8000=3,2\cdot10^{-5}~N
+b)
+# Tyngdkraft: \(F_g=mg\)
+$ F_g=2,0\cdot10^{-9}\cdot9,82=1,964\cdot10^{-8}~N
+c)
+# Resulterande kraft: \(F_\text{res}=F_e-F_g\)
+Den elektriska kraften på den positiva droppen går uppåt, i fältets riktning. Tyngdkraften går nedåt. Uppåt är positiv riktning.
+$ F_\text{res}=3,2\cdot10^{-5}-1,964\cdot10^{-8}\approx3,2\cdot10^{-5}~N
+Tyngdkraften är så liten att den knappt påverkar resultatet.
+= +3,2 · 10⁻⁵ N, alltså uppåt.
+d)
+# Newtons andra lag: \(a=\dfrac{F_\text{res}}{m}\)
+Den resulterande kraften är \(3,2\cdot10^{-5}\) N uppåt.
+$ a=\frac{3,2\cdot10^{-5}}{2,0\cdot10^{-9}}=1,6\cdot10^{4}~m/s^2
+= +1,6 · 10⁴ m/s², alltså uppåt.
+
+## 8.343
+# Punktladdningens fält: \(E=k\dfrac{|Q|}{r^2}\)
+Laddningen är 4,0 µC = \(4,0\cdot10^{-6}\) C.
+$ E=8,99\cdot10^{9}\cdot\frac{4,0\cdot10^{-6}}{0,30^2}\approx4,0\cdot10^{5}~N/C
+= 4,0 · 10⁵ N/C.
+
+## 8.344
+# Kraften på en negativ laddning går mot fältets riktning
+Färgdroppen är negativ och fältet pekar åt höger. Kraften går därför åt vänster.
+
+## 8.105
+a)
+# Gör om till meter: \(1~cm=0,01~m\)
+$ d=1,5\cdot0,01=0,015~m
+b)
+# Homogent fält mellan plattor: \(E=\dfrac{U}{d}\)
+Avståndet är 0,015 m.
+$ E=\frac{300}{0,015}=20 000~V/m
+= 20 000 V/m.
+c)
+# Kraften i ett elektriskt fält: \(F=qE\)
+Laddningen är 4,0 nC = \(4,0\cdot10^{-9}\) C.
+$ F=4,0\cdot10^{-9}\cdot20 000=8,0\cdot10^{-5}~N
+= 8,0 · 10⁻⁵ N.
+d)
+# Kraften på en positiv laddning går i fältets riktning
+Fältet går från plusplattan till minusplattan.
+
+## 8.345
+# Punktladdningens fält: \(E=k\dfrac{|Q|}{r^2}\)
+Laddningen är 6,0 µC = \(6,0\cdot10^{-6}\) C.
+$ E=8,99\cdot10^{9}\cdot\frac{6,0\cdot10^{-6}}{0,40^2}\approx3,4\cdot10^{5}~N/C
+= 3,4 · 10⁵ N/C.
+
+## 8.346
+# Kraften i ett elektriskt fält: \(F=qE\)
+Laddningen är −3,0 µC = \(-3,0\cdot10^{-6}\) C. Riktningen åt höger är positiv.
+$ F=-3,0\cdot10^{-6}\cdot1200=-0,0036~N
+Minustecknet visar att kraften går åt vänster, mot fältets riktning.
+= −0,0036 N, alltså 0,0036 N åt vänster.
+
+## 8.106
+d a b
+a)
+# Punktladdningens fält: \(E=k\dfrac{|Q|}{r^2}\)
+Laddningen är 25 nC = \(25\cdot10^{-9}\) C och avståndet 4 cm = 0,04 m.
+$ E=8,99\cdot10^{9}\cdot\frac{25\cdot10^{-9}}{0,04^2}\approx1,4\cdot10^{5}~N/C
+= 1,4 · 10⁵ N/C.
+b)
+# Punktladdningens fält: \(E=k\dfrac{|Q|}{r^2}\)
+Avståndet är 8 cm = 0,08 m.
+$ E=8,99\cdot10^{9}\cdot\frac{25\cdot10^{-9}}{0,08^2}\approx3,5\cdot10^{4}~N/C
+= 3,5 · 10⁴ N/C.
+c)
+# Dubbelt avstånd ger \(2^2=4\) gånger så stor nämnare
+Avståndet står i kvadrat i nämnaren. Därför delas fältstyrkan med 4.
+
+## 8.347
+# Punktladdningens fält: \(E=k\dfrac{|Q|}{r^2}\)
+Laddningen är 4,5 µC = \(4,5\cdot10^{-6}\) C.
+$ E=8,99\cdot10^{9}\cdot\frac{4,5\cdot10^{-6}}{0,18^2}\approx1,25\cdot10^{6}~N/C
+= 1,25 · 10⁶ N/C.
+
+## 8.348
+# Fälten pekar åt samma håll i P
+Fältet från plusladdningen pekar bort från den. Fältet från minusladdningen pekar mot den. I P pekar alltså båda åt höger.
+# Punktladdningens fält: \(E_1=k\dfrac{|Q|}{r^2}\)
+Laddningens storlek är 2 µC = \(2\cdot10^{-6}\) C.
+$ E_1=8,99\cdot10^{9}\cdot\frac{2\cdot10^{-6}}{0,10^2}\approx1,8\cdot10^{6}~N/C
+# Lägg ihop fälten: \(E=2E_1\)
+Laddningarna är lika stora och ligger lika långt bort. Fälten är därför lika starka.
+$ E=2\cdot1,8\cdot10^{6}=3,6\cdot10^{6}~N/C
+= 3,6 · 10⁶ N/C.
+
+## 8.107
+# Kraften i ett elektriskt fält: \(F=qE\)
+Laddningen är 3,6 nC = \(3,6\cdot10^{-9}\) C.
+$ F=3,6\cdot10^{-9}\cdot4500=1,62\cdot10^{-5}~N
+\(1,62\cdot10^{-5}\) N = 16,2 µN.
+= 16,2 µN.
+
+## 8.349
+# Kraften i ett elektriskt fält: \(F=eE\)
+$ F=1,602\cdot10^{-19}\cdot2\cdot10^{4}\approx3,2\cdot10^{-15}~N
+# Newtons andra lag: \(a=\dfrac{F}{m}\)
+En elektron har massan \(9,109\cdot10^{-31}\) kg.
+$ a=\frac{3,2\cdot10^{-15}}{9,109\cdot10^{-31}}\approx3,5\cdot10^{15}~m/s^2
+= 3,5 · 10¹⁵ m/s².
+
+## 8.350
+# Vinkelräta fält: \(E=\sqrt{E_x^2+E_y^2}\)
+Det ena fältet går åt höger och det andra uppåt. Summan blir hypotenusan i en rätvinklig triangel.
+$ E=\sqrt{1600^2+1000^2}\approx1887~N/C
+= 1 890 N/C.
+
+## 8.114
+# Newtons andra lag: \(F=ma\)
+En proton har massan \(1,673\cdot10^{-27}\) kg.
+$ F=1,673\cdot10^{-27}\cdot8,0\cdot10^{10}\approx1,34\cdot10^{-16}~N
+# Fältstyrka: \(E=\dfrac{F}{e}\)
+$ E=\frac{1,34\cdot10^{-16}}{1,602\cdot10^{-19}}\approx835~N/C
+# Homogent fält mellan plattor: \(E=\dfrac{U}{d}\), lös ut \(U\)
+Avståndet är 5,0 cm = 0,050 m.
+$ U=Ed=835\cdot0,050\approx42~V
+= 42 V.
+
+## 8.351
+# Fälten pekar åt samma håll i P
+Fältet från plusladdningen pekar bort från den. Fältet från minusladdningen pekar mot den. I P pekar alltså båda från plus mot minus.
+# Punktladdningens fält: \(E_1=k\dfrac{|Q|}{r^2}\)
+Laddningens storlek är 3 µC = \(3\cdot10^{-6}\) C.
+$ E_1=8,99\cdot10^{9}\cdot\frac{3\cdot10^{-6}}{0,34^2}\approx2,33\cdot10^{5}~N/C
+# Lägg ihop fälten: \(E=2E_1\)
+Laddningarna är lika stora och ligger lika långt bort. Fälten är därför lika starka.
+$ E=2\cdot2,33\cdot10^{5}\approx4,7\cdot10^{5}~N/C
+= 4,7 · 10⁵ N/C.
+
+## 8.352
+# Kraften i ett elektriskt fält: \(F=eE\)
+$ F=1,602\cdot10^{-19}\cdot2,6\cdot10^{4}\approx4,17\cdot10^{-15}~N
+# Newtons andra lag: \(a=\dfrac{F}{m}\)
+En elektron har massan \(9,109\cdot10^{-31}\) kg.
+$ a=\frac{4,17\cdot10^{-15}}{9,109\cdot10^{-31}}\approx4,6\cdot10^{15}~m/s^2
+= 4,6 · 10¹⁵ m/s².
+
+## 8.115
+?a Åt vilket håll påverkas en positiv testladdning nära kulan?
+? Åt vilket håll påverkas en positiv testladdning nära kulan?
+a)
+# Fältets riktning är kraftens riktning på en positiv laddning
+Kulan är positiv och stöter bort en positiv testladdning. Fältlinjerna pekar därför utåt.
+= En positiv testladdning stöts bort av kulan, och fältlinjerna visar kraftens riktning på den.
+b)
+# Tätare fältlinjer betyder starkare fält
+Linjerna ligger tätast nära kulan och glesare längre bort.
+c)
+# Punktladdningens fält: \(E=k\dfrac{|Q|}{r^2}\)
+Laddningen är 40 nC = \(40\cdot10^{-9}\) C och avståndet 2,0 cm = 0,020 m.
+$ E=8,99\cdot10^{9}\cdot\frac{40\cdot10^{-9}}{0,020^2}=8,99\cdot10^{5}~N/C
+= 8,99 · 10⁵ N/C.
+d)
+# Punktladdningens fält: \(E=k\dfrac{|Q|}{r^2}\)
+Avståndet är 4,0 cm = 0,040 m.
+$ E=8,99\cdot10^{9}\cdot\frac{40\cdot10^{-9}}{0,040^2}\approx2,25\cdot10^{5}~N/C
+Avståndet är dubbelt så stort som i c. Därför är fältstyrkan en fjärdedel så stor.
+= 2,25 · 10⁵ N/C.
+
+## 8.353
+# Vinkelräta fält: \(E=\sqrt{E_x^2+E_y^2}\)
+Det ena fältet går åt höger och det andra uppåt. Summan blir hypotenusan i en rätvinklig triangel.
+$ E=\sqrt{1500^2+900^2}\approx1749~N/C
+= 1 750 N/C.
+
+## 8.354
+? Åt vilket håll pekar fältet från en positiv laddning? Och från en negativ?
+# Fältet pekar bort från positiv och mot negativ laddning
+I P pekar båda fälten från plusladdningen mot minusladdningen. Summan har samma riktning.
+
+## 8.168
+?b Spänningen är oförändrad. Vad händer med kvoten \(\dfrac{U}{d}\) när avståndet fördubblas?
+a)
+# Homogent fält mellan plattor: \(E=\dfrac{U}{d}\)
+Avståndet är 3,0 cm = 0,030 m.
+$ E=\frac{90}{0,030}=3000~V/m
+b)
+# Homogent fält mellan plattor: \(E=\dfrac{U}{d}\)
+Nämnaren blir dubbelt så stor, men täljaren är oförändrad. Då blir kvoten hälften så stor.
+
+## 8.355
+# Kraften i ett elektriskt fält: \(F=eE\)
+$ F=1,602\cdot10^{-19}\cdot2,4\cdot10^{4}\approx3,84\cdot10^{-15}~N
+# Newtons andra lag: \(a=\dfrac{F}{m}\)
+En elektron har massan \(9,109\cdot10^{-31}\) kg.
+$ a=\frac{3,84\cdot10^{-15}}{9,109\cdot10^{-31}}\approx4,2\cdot10^{15}~m/s^2
+= 4,2 · 10¹⁵ m/s².
+
+## 8.356
+# Vinkelräta fält: \(E=\sqrt{E_x^2+E_y^2}\)
+Det ena fältet går åt höger och det andra uppåt. Summan blir hypotenusan i en rätvinklig triangel.
+$ E=\sqrt{1800^2+1200^2}\approx2163~N/C
+= 2 160 N/C.
+
+## 8.169
+? Hur stor är kraften på en testladdning \(q\) på avståndet \(r\)? Vad är fältstyrka?
+# Coulombs lag: \(F=k\dfrac{|Q|q}{r^2}\)
+Tänk dig en positiv testladdning \(q\) på avståndet \(r\) från laddningen \(Q\). Coulombs lag ger kraften på den.
+# Fältstyrka: \(E=\dfrac{F}{q}\)
+Dela kraften med testladdningen. Då förkortas \(q\) bort.
+$ E=\frac{F}{q}=\frac{k|Q|q}{r^2\cdot q}=k\frac{|Q|}{r^2}
+Fältstyrkan beror alltså bara på laddningen \(Q\) och avståndet \(r\).
+= \(E=k\dfrac{|Q|}{r^2}\).
+
+## 8.357
+# Fälten pekar åt motsatta håll i P
+Båda laddningarna är positiva, så fälten pekar bort från dem. I P pekar det vänstra fältet åt höger och det högra åt vänster.
+# Lika starka fält tar ut varandra: \(E=E_1-E_2=0\)
+Laddningarna är lika stora och ligger lika långt från P. Fälten är därför lika starka.
+
+## 8.358
+# Kraften i ett elektriskt fält: \(F=eE\)
+$ F=1,602\cdot10^{-19}\cdot2,2\cdot10^{4}\approx3,52\cdot10^{-15}~N
+# Newtons andra lag: \(a=\dfrac{F}{m}\)
+En elektron har massan \(9,109\cdot10^{-31}\) kg.
+$ a=\frac{3,52\cdot10^{-15}}{9,109\cdot10^{-31}}\approx3,9\cdot10^{15}~m/s^2
+= 3,9 · 10¹⁵ m/s².
+
+## 8.170
+?b Tyngdkraften ska vara lika stor som den elektriska kraften. Vilken storhet söker du?
+?c Vilka två krafter är lika stora i uppgift b?
+a)
+# Kraften i ett elektriskt fält: \(F_e=qE\)
+Laddningen är 4,0 nC = \(4,0\cdot10^{-9}\) C.
+$ F_e=4,0\cdot10^{-9}\cdot3000=1,2\cdot10^{-5}~N
+b)
+# Tyngdkraft: \(F_g=mg\), lös ut \(m\)
+Tyngdkraften ska vara \(1,2\cdot10^{-5}\) N.
+$ m=\frac{1,2\cdot10^{-5}}{9,82}\approx1,22\cdot10^{-6}~kg
+\(1,22\cdot10^{-6}\) kg = 1,22 mg.
+c)
+# Krafterna är lika stora: \(F_g=F_e\)
+Ett föremål med massan 1,22 mg har en tyngdkraft som är lika stor som den elektriska kraften på kulan. Kulans egen massa kan vara en annan.
+= Krafterna är lika stora för den angivna massan. Den säger inget om kulans egen massa.
+
+## 8.359
+# Vinkelräta fält: \(E=\sqrt{E_x^2+E_y^2}\)
+Det ena fältet går åt höger och det andra uppåt. Summan blir hypotenusan i en rätvinklig triangel.
+$ E=\sqrt{1700^2+1100^2}\approx2025~N/C
+= 2 020 N/C.
+
+## 8.360
+# Fälten pekar åt samma håll i P
+Fältet från plusladdningen pekar bort från den. Fältet från minusladdningen pekar mot den. I P pekar alltså båda från plus mot minus.
+# Punktladdningens fält: \(E_1=k\dfrac{|Q|}{r^2}\)
+Laddningens storlek är 3 µC = \(3\cdot10^{-6}\) C.
+$ E_1=8,99\cdot10^{9}\cdot\frac{3\cdot10^{-6}}{0,36^2}\approx2,08\cdot10^{5}~N/C
+# Lägg ihop fälten: \(E=2E_1\)
+Laddningarna är lika stora och ligger lika långt bort. Fälten är därför lika starka.
+$ E=2\cdot2,08\cdot10^{5}\approx4,2\cdot10^{5}~N/C
+= 4,2 · 10⁵ N/C.
+
+## 8.661
+# Kraftjämvikt: \(|q|E=mg\), lös ut \(|q|\)
+Droppen svävar stilla. Den elektriska kraften uppåt är därför lika stor som tyngdkraften.
+$ |q|=\frac{mg}{E}=\frac{1,3\cdot10^{-14}\cdot9,82}{4,0\cdot10^{4}}\approx3,19\cdot10^{-18}~C
+# Laddning och antal elementarladdningar: \(|q|=ne\), lös ut \(n\)
+$ n=\frac{3,19\cdot10^{-18}}{1,602\cdot10^{-19}}\approx20
+Kraften går uppåt men fältet nedåt. Droppen är alltså negativ och har 20 extra elektroner.
+
+## 8.662
+? Hur ändras fältstyrkan när avståndet ökar men spänningen är densamma?
+# Kraften mellan plattorna: \(F=qE=\dfrac{qU}{d}\)
+Laddningen och spänningen är oförändrade. Kraften är då omvänt proportionell mot avståndet.
+# Jämför avstånden: \(\dfrac{F_2}{F_1}=\dfrac{d_1}{d_2}\)
+$ F_2=6,0\cdot\frac{4,0}{6,0}=4,0~μN
+
+## 8.663
+? Skriv fältstyrkan i N/C. Lös ut avståndet ur sambandet för en punktladdnings fält.
+# Punktladdningens fält: \(E=k\dfrac{|Q|}{r^2}\), lös ut \(r\)
+Laddningen är 8,0 nC = \(8,0\cdot10^{-9}\) C och fältstyrkan 2,0 kN/C = 2 000 N/C.
+$ r=\sqrt{\frac{k|Q|}{E}}
+$ r=\sqrt{\frac{8,99\cdot10^{9}\cdot8,0\cdot10^{-9}}{2000}}\approx0,19~m
+0,19 m = 19 cm.
+= 19 cm.
+
+## 8.664
+? Åt vilket håll pekar fältet från varje laddning i P?
+# Fälten pekar åt motsatta håll i P
+Båda laddningarna är positiva, så fälten pekar bort från dem. I P pekar det vänstra fältet åt höger och det högra åt vänster.
+# Punktladdningens fält: \(E=k\dfrac{|Q|}{r^2}\)
+Avstånden till P är 5,0 cm = 0,050 m och 15 cm = 0,15 m.
+$ E_1=8,99\cdot10^{9}\cdot\frac{4,0\cdot10^{-9}}{0,050^2}\approx1,44\cdot10^{4}~N/C
+$ E_2=8,99\cdot10^{9}\cdot\frac{4,0\cdot10^{-9}}{0,15^2}\approx0,16\cdot10^{4}~N/C
+# Resultanten: \(E=E_1-E_2\)
+$ E=1,44\cdot10^{4}-0,16\cdot10^{4}\approx1,3\cdot10^{4}~N/C
+Den vänstra laddningen ligger närmast. Resultanten pekar därför åt höger.
+= 1,3 · 10⁴ N/C åt höger.
+
+## 8.665
+? Räkna först ut hur stor kraft varje coulomb påverkas av. Åt vilket håll går kraften på en negativ laddning?
+# Fältstyrka: \(E=\dfrac{F}{|q|}\)
+Laddningens storlek är 3,0 nC = \(3,0\cdot10^{-9}\) C.
+$ E=\frac{1,2\cdot10^{-5}}{3,0\cdot10^{-9}}=4,0\cdot10^{3}~N/C
+# Kraften på en negativ laddning går mot fältets riktning
+Kraften går åt väster. Fältet är alltså riktat åt öster.
+
+## 8.666
+? Hur ändras fältstyrkan om bara laddningen fördubblas? Hur ändras den om bara avståndet blir tre gånger så stort?
+# Punktladdningens fält: \(E=k\dfrac{|Q|}{r^2}\)
+Dubbel laddning ger dubbelt så stor fältstyrka. Tre gånger så stort avstånd ger \(3^2=9\) gånger så liten.
+$ E=900\cdot\frac{2}{9}=200~N/C
