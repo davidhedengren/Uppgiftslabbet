@@ -2963,5 +2963,29 @@ Kontroller:
 - Hela Ma1-sviten går igenom (`ma1-dolda-omdomen-2026-11-02.test.js` fallerade redan före). Det nya testblocket
   fallerar på den gamla versionen.
 
-Nästa: `jamfora_modeller`, andra delen (2.532–2.544 och 6.06–6.41, 19 uppgifter). Ordet extrapolation i 6.27, 6.59,
-6.60 och 6.84 ska bort enligt användarbeslutet 2026-10-22.
+Nästa: `jamfora_modeller`, andra delen (2.532–2.544 och 6.06–6.41, 19 uppgifter), se nedan.
+
+## `jamfora_modeller`, andra delen: 2.532–2.544 och 6.06–6.41
+
+Byggskript: `tools/bygg-fas5-ma1-jamfora-modeller-b-2026-12-21.py`. Alla 19 uppgifter är ändrade, och svaren är
+desamma.
+
+- 2.532–2.537 hade samma ledtråd, och 2.538–2.540 och 2.541–2.543 hade samma ledtråd tre och tre. Alla har nu egna.
+- I 2.538–2.540 stod ”k r” inne i formeln och metodetiketten ”A:” i facit. 2.541–2.543 hade båda modellerna på en rad
+  med `\qquad`; nu en rad per modell.
+- Flervalen 2.532–2.537 och 6.27 förklarar varför de andra alternativen är fel.
+- 6.27 sa att modellen ”extrapoleras”. Ordet används inte (användarbeslut 2026-10-22); facit räknar i stället ut
+  höjden efter 100 och 300 år.
+- 6.07 saknade svarsrad, och 6.25 och 6.41 har ett facit per del.
+- \(x\) och \(y\) i löptext är matematik (2.532, 2.533, 2.541–2.544). `ma1-dolda-modeller-2026-11-02.test.js`
+  krävde texten ”x antalet år” ordagrant; testet godtar nu också \(x\) som formel.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (21 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma1-sviten går igenom. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `jamfora_modeller`, tredje delen (6.53–6.62, 6.83–6.92, 6.133, 6.140 och 8.19, 23 uppgifter). Ordet
+extrapolation i 6.59, 6.60 och 6.84 ska bort enligt användarbeslutet 2026-10-22, och olikheten i 6.88 ska lösas
+grafiskt.

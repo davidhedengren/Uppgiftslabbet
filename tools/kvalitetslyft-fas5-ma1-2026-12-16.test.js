@@ -2088,3 +2088,24 @@ test('jamfora_modeller (2.11–2.349): rubriker, svarsrad, egna ledtrådar i del
   for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
   assert.match(bank.find(x => x.id === '2.200').s, /<table class="data">/);
 });
+
+test('jamfora_modeller (2.532–2.544, 6.06–6.41): egna ledtrådar, inga enheter i formlerna och inget ord extrapolera', () => {
+  const ids = ['2.532', '2.533', '2.534', '2.535', '2.536', '2.537', '2.538', '2.539', '2.540', '2.541', '2.542', '2.543',
+    '2.544', '6.06', '6.07', '6.25', '6.26', '6.27', '6.41'];
+  const lt = new Map();
+  for (const id of ids) {
+    const q = bank.find(x => x.id === id);
+    assert.equal(q.omr, 'jamfora_modeller', id);
+    assert.match(q.s, /<strong>Svar:<\/strong>/, id);
+    assert.doesNotMatch(JSON.stringify(q), /extrapol|interpol/i, id);
+    assert.doesNotMatch(q.t, /(^|[\s>])[xy](?=[\s<?.,=-])/, id);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.match(s, /facit-rubrik/, id);
+      assert.doesNotMatch(s, /\\Rightarrow|\\qquad|facit-metod| k r\\\]/, id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/<li><p class="facit-rubrik">/g) || []).length, id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(id + (d.etikett || ''))); }
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+});
