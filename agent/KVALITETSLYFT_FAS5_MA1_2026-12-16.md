@@ -1889,3 +1889,28 @@ Kontroller:
 - Testerna som läser Ma1-banken ger samma resultat som före ändringen.
 
 Nästa: `brakrakning` del 2 (mängdträningen).
+
+## `brakrakning` del 2: mängdträningen (2026-12-21)
+
+Samma byggskript. 32 uppgifter är ändrade: talrutinen 0.1266–0.1289 (24 uppgifter med tre delar var) och 0.1330–0.1342.
+Med del 1 är 112 av 135 uppgifter i området ändrade.
+
+- Talrutinen byggdes av `tools/ma1-talrutin-2026-11-05.py` med samma rubriker och samma fyra ledtrådar i alla 72 delar.
+  Mallrubrikerna ”Skriv bråken med gemensam nämnare” (50), ”Förkorta täljare och nämnare” (64) och ”Skriv heltalet som
+  ett bråk” (22) visar nu delens tal: ”Förläng \(\frac12\) med 5 till tiondelar”, ”Skriv heltalet 2 som tredjedelar”,
+  ”Förkorta med 6”. Rubrikerna med räkneregeln (”Addera täljarna: …”, ”Multiplicera: …”, ”Division: …”) står kvar,
+  eftersom regeln ska stå i rubriken och testet för talrutinen kräver det.
+- Varje del har en egen ledtråd som utgår från delens tal, och huvudledtråden visar delarnas ledtrådar i stället för
+  bara del a:s.
+- 0.1330–0.1342 hade redan rubriker med uppgiftens tal. Ledtrådar som var gemensamma för flera delar (”Nämnarna är redan
+  lika. Vad händer med täljarna?”, ”Multiplicera täljarna för sig och nämnarna för sig …”) är utbytta mot egna.
+- Ej ändrat: att samma regelrubrik står i alla tre delar av en serie. Det är en följd av mängdträningen, där varje del
+  tränar samma räknesätt med nya tal.
+
+Kontroller:
+- `kg-fler.cjs` på de 32 uppgifterna (126 kort) gav 0 fel.
+- Mobil och dator med lösning (95 kort) gav inga breda rader.
+- Validatorn gav inga nya fynd (51 och 139).
+- Testerna som läser Ma1-banken ger samma resultat som före ändringen.
+
+Nästa: `andelar`.

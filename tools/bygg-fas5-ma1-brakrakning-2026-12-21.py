@@ -4,12 +4,16 @@ r"""Kvalitetslyft fas 5, Ma1a kapitel 0, området `brakrakning` (2026-12-21).
 - Facit utan rubriker eller utan steg får egna steglistor med rubriker som säger vad som görs med uppgiftens tal.
 - Delade ledtrådar mellan huvuduppgift och delkort och mellan provvarianter byts mot egna ledtrådar.
 - Text: ”Eleven” i facit heter nu som personen i uppgiften, och ett mellanslag före punkt i 0.137 är borttaget.
+- Del 2, mängdträningen 0.1266–0.1289 och 0.1330–0.1342: rubrikerna ”Skriv bråken med gemensam nämnare”, ”Förkorta
+  täljare och nämnare” och ”Skriv heltalet som ett bråk” visar delens tal, och varje del har en egen ledtråd. Rubrikerna
+  med räkneregeln står kvar.
 - Låsta värden behålls: alternativen i 0.36, 0.51, 0.87, 0.301 och 0.309 och svaren i 0.1242–0.1252.
 
 Logg: agent/KVALITETSLYFT_FAS5_MA1_2026-12-16.md. Test: tools/kvalitetslyft-fas5-ma1-2026-12-16.test.js.
 
   python tools/bygg-fas5-ma1-brakrakning-2026-12-21.py [--skriv]
 """
+import math
 import re
 import sys
 from pathlib import Path
@@ -17,7 +21,7 @@ from pathlib import Path
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(Path(__file__).parent))
 from a_uppgifter_hjalp import mt, p, li, facit  # noqa: E402
-from fas5_hjalp import enkel, andringar, kor, ers, rub, delf, lt_delar  # noqa: E402
+from fas5_hjalp import enkel, andringar, kor, ers, rub, delf, lt_delar, sla_ihop  # noqa: E402
 
 FIL, OMR = 'uppgifterma1.js', 'brakrakning'
 
@@ -771,6 +775,121 @@ def u_0_1252(g):
         li('Den del av klassen som åker buss', mt(r'1-\frac12-\frac14=\frac44-\frac24-\frac14=\frac14')),
         li('En fjärdedel av klassen är 7 elever', mt(r'4\cdot7=28')),
     ], '28 elever.')
+
+
+# --- Del 2: mängdträningen 0.1266–0.1289 och 0.1330–0.1342 ---------------------------------------------------------
+# Serierna byggdes av tools/ma1-talrutin-2026-11-05.py med samma rubriker och ledtrådar i alla 72 delar. Rubrikerna med
+# räkneregeln står kvar (regeln ska stå i rubriken). Mallrubrikerna byts mot rubriker med delens egna tal, och varje
+# del får en ledtråd som utgår från delens tal.
+
+NAMN = {2: 'halvor', 3: 'tredjedelar', 4: 'fjärdedelar', 5: 'femtedelar', 6: 'sjättedelar', 7: 'sjundedelar',
+        8: 'åttondelar', 9: 'niondelar', 10: 'tiondelar', 11: 'elftedelar', 12: 'tolftedelar', 15: 'femtondelar'}
+TAL = r'\\frac\{(\d+)\}\{(\d+)\}|\d+'
+
+
+def _tal(x):
+    m = re.fullmatch(r'\\frac\{(\d+)\}\{(\d+)\}', x)
+    return (int(m[1]), int(m[2])) if m else (int(x), 1)
+
+
+def _tex(x):
+    return rf'\frac{{{x[0]}}}{{{x[1]}}}' if x[1] != 1 else str(x[0])
+
+
+def _mangd_del(d):
+    """Nya rubriker och ledtråd för en del i talrutinen, räknade ur delens egen fråga."""
+    m = re.fullmatch(rf'<p>Beräkna \\\(({TAL})(\+|-|\\cdot|\\div)({TAL})\\\)\.</p>', d['t'])
+    assert m, d['t']
+    A, op, Bt = _tal(m[1]), m[4], _tal(m[5])
+    s, byt = d['s'], []
+    if 'Skriv bråken med gemensam nämnare' in s:
+        n = math.lcm(A[1], Bt[1])
+        heltal = [x for x in (A, Bt) if x[1] == 1]
+        om = [x for x in (A, Bt) if x[1] != n]
+        if heltal:
+            ny = f'Skriv heltalet {heltal[0][0]} som {NAMN[n]}'
+        elif len(om) == 1:
+            ny = rf'Förläng \({_tex(om[0])}\) med {n // om[0][1]} till {NAMN[n]}'
+        else:
+            ny = f'Den minsta gemensamma nämnaren för {A[1]} och {Bt[1]} är {n}'
+        byt.append(rub('Skriv bråken med gemensam nämnare', ny))
+    f = re.search(r'<p>Dividera både täljaren och nämnaren med (\d+)\.</p>', s)
+    if f:
+        t1, t2 = re.search(rf'\\frac\{{(\d+)\\div{f[1]}\}}\{{(\d+)\\div{f[1]}\}}', s).groups()
+        byt += [rub('Förkorta täljare och nämnare', f'Förkorta med {f[1]}'),
+                (f[0], f'<p>Både {t1} och {t2} är delbara med {f[1]}.</p>')]
+    if 'Skriv heltalet som ett bråk' in s:
+        k = A[0] if A[1] == 1 else Bt[0]
+        byt.append(rub('Skriv heltalet som ett bråk', f'Skriv heltalet {k} med nämnaren 1'))
+    a, b = _tex(A), _tex(Bt)
+    if op in '+-' and A[1] == Bt[1]:
+        lt = (rf'Både \({a}\) och \({b}\) räknar {NAMN[A[1]]}. Hur många {NAMN[A[1]]} blir det '
+              + ('tillsammans?' if op == '+' else f'kvar när du tar bort {Bt[0]}?'))
+    elif op in '+-':
+        n = math.lcm(A[1], Bt[1])
+        heltal = [x for x in (A, Bt) if x[1] == 1]
+        om = [x for x in (A, Bt) if x[1] != n]
+        if heltal:
+            lt = f'Hur många {NAMN[n]} är heltalet {heltal[0][0]}? Skriv om det och räkna sedan med täljarna.'
+        elif len(om) == 1:
+            lt = rf'Hur många {NAMN[n]} är \({_tex(om[0])}\)? Räkna sedan ut \({a}{op}{b}\) med {NAMN[n]}.'
+        else:
+            lt = (f'Vilket är det minsta tal som både {A[1]} och {Bt[1]} går jämnt upp i? '
+                  rf'Räkna ut \({a}{op}{b}\) med den nämnaren.')
+    elif op == r'\cdot' and 1 in (A[1], Bt[1]):
+        k, br = (A, Bt) if A[1] == 1 else (Bt, A)
+        lt = rf'Skriv {k[0]} som \(\frac{{{k[0]}}}{{1}}\). Bara täljaren {br[0]} multipliceras med {k[0]}. Går svaret att förkorta?'
+    elif op == r'\cdot':
+        lt = f'Multiplicera täljarna {A[0]} och {Bt[0]} och nämnarna {A[1]} och {Bt[1]}. Går svaret att förkorta?'
+    elif Bt[1] == 1:
+        lt = rf'Att dela \({a}\) med {Bt[0]} är detsamma som att multiplicera med \(\frac1{{{Bt[0]}}}\). Vad blir nämnaren då?'
+    elif A[1] == 1:
+        lt = rf'Vänd på \({b}\) och multiplicera {A[0]} med det bråket i stället.'
+    else:
+        lt = rf'Vänd på \({b}\) och multiplicera \({a}\) med det inverterade bråket. Går svaret att förkorta?'
+    return byt, lt
+
+
+def _mangd(g):
+    assert g['t'].startswith('<p>Beräkna.</p><div class="deluppgifter">'), g['id']
+    byten, lt = {}, {}
+    for d in g['spelDelar']:
+        b, l = _mangd_del(d)
+        if b:
+            byten[d['etikett']] = b
+        lt[d['etikett']] = l
+    if byten:
+        return sla_ihop(ers(g, **byten), lt_delar(g, **lt))
+    # Inga rubriker att byta: delfacit och huvudfacit står kvar.
+    return lt_delar(g, **lt)
+
+
+for _n in range(1266, 1290):
+    globals()[f'u_0_{_n}'] = _mangd
+
+
+def _lt(**lt):
+    return lambda g: lt_delar(g, **lt)
+
+
+u_0_1330 = _lt(a='Femtedelarna är lika stora. Hur många femtedelar blir en och två femtedelar?',
+               c=r'Skriv både \(\frac23\) och \(\frac34\) som tolftedelar innan du adderar.')
+u_0_1331 = _lt(a='Hur många niondelar är kvar när fyra niondelar tas bort från sju? Går svaret att förkorta?')
+u_0_1333 = _lt(a='Tre tiondelar och en tiondel: hur många tiondelar blir det? Förkorta sedan.',
+               c=r'Skriv \(\frac16\) och \(\frac34\) som tolftedelar. Blir skillnaden positiv eller negativ?')
+u_0_1335 = _lt(c=r'Börja på \(-\frac23\) och lägg till \(\frac14\). Skriv båda som tolftedelar.',
+               d=r'Båda termerna drar nedåt. Skriv \(\frac56\) och \(\frac14\) som tolftedelar och lägg ihop.')
+u_0_1337 = _lt(a=r'Multiplicera 2 med 4 och 3 med 5. Går \(\frac{8}{15}\) att förkorta?',
+               b='Täljarna blir 3 · 2 och nämnarna 4 · 9. Vilket tal delar både 6 och 36?',
+               c=r'Skriv 6 som \(\frac61\). Bara täljaren 5 multipliceras med 6. Förkorta sedan.',
+               d='Bestäm tecknet först. Förkorta 5 mot 10 och 9 mot 6 innan du multiplicerar.')
+u_0_1340 = _lt(a='Sjuan i täljaren och sjuan i nämnaren tar ut varandra. Vad blir kvar av 4 och 8?')
+u_0_1341 = _lt(a=r'Skriv 4 som \(\frac41\). Bara täljaren 3 multipliceras med 4. Förkorta sedan.')
+
+
+def u_0_1342(g):
+    har(g, r'Beräkna \(\frac{9}{10}\cdot \frac{5}{6}\).')
+    return dict(ledtrad=p('Förkorta 9 mot 6 och 5 mot 10 innan du multiplicerar. Vad blir kvar?'))
 
 
 ANDRINGAR = andringar(globals())
