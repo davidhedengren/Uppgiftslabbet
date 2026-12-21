@@ -2667,4 +2667,26 @@ Kontroller:
 - Validatorn gav inga nya fynd (51 och 139).
 - Hela Ma1-sviten går igenom. Det nya testblocket fallerar på den gamla versionen.
 
-Nästa: `linjara_funktioner`, 2.843–2.858 (delkort med formel, graf och tabell).
+Nästa: `linjara_funktioner`, 2.843–2.858 (delkort med formel, graf och tabell), se nedan.
+
+## `linjara_funktioner`: 2.843–2.858
+
+Byggskript: `tools/bygg-fas5-ma1-linjara-funktioner-d-2026-12-21.py`. Alla 16 uppgifter är ändrade (48 delkort).
+
+- Delkorten i serien hade samma rubriker (”Talet framför \(x\) i \(y=kx+m\)”, ”\(m\) är \(y\) när \(x=0\)”,
+  ”Läs av där \(x=0\)”, ”Lägg till 5”) och samma ledtrådar i flera uppgifter. Huvudledtråden var densamma i
+  2.843–2.846, i 2.847–2.848 och i 2.855–2.858. Varje delkort har nu ett facit och en ledtråd som utgår från just
+  den formeln, grafen eller tabellen. Huvudledtråden byggs av delkortens ledtrådar.
+- Insättningsdelarna visar multiplikationen först och sedan additionen, med parentes runt negativa tal. Tabell- och
+  grafdelarna som frågar efter \(y\) har en kontroll med linjens formel.
+- Bokstäverna \(k\), \(m\), \(x\) och \(y\) i uppgiftstexter, gemensamma inledningar, delkort och tabellhuvuden
+  är satta som matematik.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (64 kort).
+- Alla 48 delkort visades på mobil och dator, och inga rader är för breda. Ledtråden i 2.858 b) upprepade
+  inledningen och är omskriven.
+- Validatorn gav inga nya fynd (51 och 139).
+- Hela Ma1-sviten går igenom. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `linjara_funktioner`, 2.859–2.878 (insättning, avläsning och prismodeller).

@@ -1821,3 +1821,22 @@ test('linjara_funktioner (2.823–2.842): inga mallrubriker och en egen ledtråd
   }
   for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
 });
+
+test('linjara_funktioner (2.843–2.858): egna facit och ledtrådar i varje delkort', () => {
+  const ids = Array.from({ length: 16 }, (_, i) => '2.' + (843 + i));
+  const lt = new Map();
+  for (const id of ids) {
+    const q = bank.find(x => x.id === id);
+    assert.equal(q.omr, 'linjara_funktioner', id);
+    assert.equal(q.spelDelar.length, 3, id);
+    for (const f of [q.t, q.spelIntro, ...q.spelDelar.map(d => d.t)]) {
+      assert.doesNotMatch(f.replace(/<svg[\s\S]*?<\/svg>/g, ''), /(^|[\s>])[kmxy](?=[\s<?-])/, id);
+    }
+    for (const d of q.spelDelar) {
+      assert.doesNotMatch(d.s, /facit-rubrik">(Talet framför \\\(x\\\) i \\\(y=kx\+m\\\)|\\\(m\\\) är \\\(y\\\) när \\\(x=0\\\)|Läs av där \\\(x=0\\\)|Hur mycket ändras y per steg åt höger\?|Lägg till \d|Dra bort \d)</, id + d.etikett);
+      assert.equal((d.s.match(/<li>/g) || []).length, (d.s.match(/<li><p class="facit-rubrik">/g) || []).length, id);
+      const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(id + d.etikett));
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+});
