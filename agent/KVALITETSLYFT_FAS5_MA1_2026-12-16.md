@@ -2014,3 +2014,29 @@ Kontroller:
 - Testerna som läser Ma1-banken ger samma resultat som före ändringen.
 
 Nästa: `multiplicera_uttryck`.
+
+## `multiplicera_uttryck` (108 uppgifter, 2026-12-21)
+
+Byggskript: `tools/bygg-fas5-ma1-multiplicera-uttryck-2026-12-21.py`. 72 av 108 uppgifter är ändrade.
+
+- Ett fyrtiotal facit saknade rubriker eller steg: 1.02, 1.16, 1.18–1.23, 1.79–1.86, 1.147–1.151, 1.154–1.156, 1.196,
+  1.203, 1.418, 1.451, 1.458, 1.460, 1.963 och 1.966. De har nu steglistor som multiplicerar in, samlar termer och
+  jämför koefficienter med två villkor (”x-termerna måste vara lika: \(2k-3=7\)”), och de flesta har en kontroll.
+  Raden ”Kontrollera ditt resonemang: …” i 1.155 och 1.460 är borta.
+- 1.1038–1.1043 hade samma två allmänna meningar som facit, och meningen om minustecken framför en parentes stod även där
+  det inte fanns något. De har nu facit med uttryckets egna produkter och egna ledtrådar.
+- Mallrubrikerna ”Multiplicera in faktorn i varje term i parentesen” (19 gånger), ”Multiplicera varje term i den första
+  parentesen med varje term i den andra” (8), ”Samla variabeltermerna för sig och konstanterna för sig” (9) och ”Skriv
+  kvadraten som en produkt” (3) är utbytta mot rubriker med uppgiftens egna termer, till exempel ”Multiplicera \(-4\)
+  med båda termerna: \((-4)\cdot(-2a)=8a\)” eller ”Samla x-termerna: \(-5x+3x=-2x\)”.
+- Delade ledtrådar i 1.02 och 1.17, 1.20 och 1.20b, delkorten i 1.1653–1.1660, 1.1748 och 1.1788b samt 1.1795 och 1.1796
+  är utbytta mot egna.
+- Svaren är oförändrade.
+
+Kontroller:
+- `kg-fler.cjs` på de 72 ändrade uppgifterna gav 0 fel (108 kort).
+- Mobil och dator med lösning: tre för breda rader i 1.02b, 1.02c och 1.17c är delade. Därefter inga breda rader.
+- Validatorn gav inga nya fynd (51 och 139).
+- Testerna som läser Ma1-banken ger samma resultat som före ändringen.
+
+Nästa: `faktorisering`.
