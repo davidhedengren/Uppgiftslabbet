@@ -1940,3 +1940,26 @@ Kontroller:
 - Testerna som läser Ma1-banken ger samma resultat som före ändringen.
 
 Nästa: `forhallanden`.
+
+## `forhallanden` (63 uppgifter, 2026-12-21)
+
+Byggskript: `tools/bygg-fas5-ma1-forhallanden-2026-12-21.py`. 46 av 63 uppgifter är ändrade.
+
+- Ett fyrtiotal facit saknade rubriker: 0.765–0.795, 0.819–0.829, 0.970–0.979, 0.1026–0.1032, 0.1225–0.1230 och
+  provvarianterna 0.1142–0.1144, som saknade steg helt. Rubrikerna säger hur många delar förhållandet har, hur stor en
+  del är och hur många delar som söks (”Förhållandet 2:3:7 har 12 delar”, ”B får 3 delar”). Problemlösningen med en
+  förhållandedel \(k\) (0.795, 0.827–0.829, 0.979) har egna steg för ekvationen och en kontroll.
+- Rader med `\qquad` i 0.768, 0.1221 och 0.1224 är delade, så att de får plats på mobilen.
+- Delade ledtrådar mellan 0.766 och 0.822, 0.971 och 0.1026, 0.1029 och 0.1229 och mellan provvarianterna 0.1142–0.1144
+  är utbytta mot egna.
+- Låsta värden behålls: 0.825 visar fortfarande bråket \(\tfrac{15}{31}\), och svaren i 0.1220–0.1230 är oförändrade.
+- Ej ändrat: 0.795 och 0.827 är nästan samma uppgift (flickor : pojkar = 5:4, 6 flickor lämnar). Facit skiljer sig nu
+  åt, men uppgifterna är inte omgjorda eller borttagna. Användaren får avgöra om den ena ska bytas ut.
+
+Kontroller:
+- `kg-fler.cjs` på de 46 ändrade uppgifterna gav 0 fel (46 kort).
+- Mobil och dator med lösning gav inga breda rader.
+- Validatorn gav inga nya fynd (51 och 139).
+- Testerna som läser Ma1-banken ger samma resultat som före ändringen.
+
+Nästa: `proportionalitet_grunder`.

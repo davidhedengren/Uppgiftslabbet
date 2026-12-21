@@ -1341,3 +1341,20 @@ test('andelar: rubriker i alla steg, inga mallrubriker och egna ledtrådar', () 
   assert.doesNotMatch(text(id('0.814').t), /Svara/);
   assert.doesNotMatch(id('0.812').t, /\bhan\b/);
 });
+
+test('forhallanden: rubriker i alla steg och egna ledtrådar', () => {
+  const omr = bank.filter(q => q.omr === 'forhallanden');
+  assert.equal(omr.length, 63);
+  const lt = new Map();
+  for (const q of omr) {
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.ok((s.match(/<li>/g) || []).length > 0, q.id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/class="facit-rubrik"/g) || []).length, q.id);
+      assert.doesNotMatch(s, /Steg \d:|\\qquad|\bEleven\b|\\\[[^\]]*<(?!\/)/, q.id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(q.id)); }
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+  assert.match(id('0.825').s, /\\tfrac\{15\}\{31\}/);
+});
