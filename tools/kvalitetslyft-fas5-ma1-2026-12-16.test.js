@@ -1932,3 +1932,28 @@ test('bestamma_linjar_funktion (2.08–2.175): steglistor, grafisk lösning i 2.
     assert.match(q.s, /<svg/, id);
   }
 });
+
+test('bestamma_linjar_funktion (2.216–2.491): steglistor, egna ledtrådar och förklarade flerval', () => {
+  const ids = ['2.216', '2.217', '2.218', '2.219', '2.220', '2.221', '2.222', '2.223', '2.224', '2.225', '2.240', '2.251',
+    '2.260', '2.265', '2.332', '2.333', '2.336', '2.338', '2.381', '2.382', '2.383', '2.384', '2.385', '2.386', '2.387',
+    '2.388', '2.389', '2.390', '2.432', '2.433', '2.434', '2.435', '2.436', '2.444', '2.486', '2.487', '2.488', '2.489',
+    '2.490', '2.491'];
+  const lt = new Map();
+  for (const id of ids) {
+    const q = bank.find(x => x.id === id);
+    assert.equal(q.omr, 'bestamma_linjar_funktion', id);
+    if (q.kurs.includes('1a')) assert.doesNotMatch(q.t + q.s + q.ledtrad, /riktningskoefficient|funktionsvärde|funktionsuttryck/i, id);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.match(s, /facit-rubrik/, id);
+      assert.match(s, /facit-svar/, id);
+      assert.doesNotMatch(s, /Steg 1:|Nyckelidé|Metod:|\\Rightarrow|\\quad|facit-metod/, id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/<li><p class="facit-rubrik">/g) || []).length, id);
+      for (const m of s.matchAll(/\\\((.*?)\\\)|\\\[(.*?)\\\]/g)) assert.doesNotMatch((m[1] || m[2]).replace(/<[^>]*>/g, ''), /[<>]|&[lg]t;/, id);
+      assert.doesNotMatch((d.t || '') + (d.ledtrad || ''), /\\qquad|&[lg]t;|(^|[\s>])[kmxy](?=[\s<?.,-])/, id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(id + (d.etikett || ''))); }
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+  assert.match(bank.find(x => x.id === '2.488').s, /k=0\{,\}5\\\) och \\\(m=1\{,\}5/);
+});

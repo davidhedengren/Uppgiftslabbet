@@ -2791,4 +2791,28 @@ Kontroller:
 - Validatorn gav inga nya fynd.
 - Hela Ma1-sviten går igenom. Det nya testblocket fallerar på den gamla versionen.
 
-Nästa: `bestamma_linjar_funktion`, andra delen (2.216–2.491, 39 uppgifter).
+Nästa: `bestamma_linjar_funktion`, andra delen (2.216–2.491, 40 uppgifter), se nedan.
+
+## `bestamma_linjar_funktion`, andra delen: 2.216–2.491
+
+Byggskript: `tools/bygg-fas5-ma1-bestamma-linjar-funktion-b-2026-12-21.py`. Alla 40 uppgifter är ändrade.
+
+- De flesta facit var löpande text med ”Steg 1:”, ”Nyckelidé:”, `facit-metod` och \(\Rightarrow\)-kedjor. Nu är de
+  steglistor med regeln i rubriken. Delkorten i 2.218, 2.223 och 2.251 har egna facit och ledtrådar.
+- 2.486–2.491 hade samma ledtråd tre och tre, och 2.220 hade en allmän ledtråd om två punkter. Alla har nu egna
+  ledtrådar. Svarsraden i 2.488 gav hela funktionen fast frågan gällde \(k\) och \(m\).
+- Flervalen 2.381 och 2.385 förklarar nu i facit varför de andra alternativen är fel.
+- 2.216 handlar nu om en vattentank i stället för en abstrakt ”linjär modell”. 2.217 hade `&gt;` i texten, och
+  villkoren i 2.220 stod på en bred rad med `\qquad`.
+- De sex uppgifter som omarbetades 2026-12-18 (2.384, 2.386, 2.387, 2.388, 2.390, 2.433) har bara fått \(x\), \(y\),
+  \(k\) och \(m\) som matematik, även i rubriker som ”Sätt in \(x=2\) och \(y=1\)”. `ma1-xy-2026-12-18.test.js`
+  går fortfarande igenom.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (46 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma1-sviten går igenom. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `bestamma_linjar_funktion`, tredje delen (2.549–2.763 och 8.15, 41 uppgifter; Ma1a-tabellerna 2.665–2.742 har
+samma rubriker och ledtråd).
