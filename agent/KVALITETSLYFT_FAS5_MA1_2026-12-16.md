@@ -2712,4 +2712,30 @@ Kontroller:
 
 Området `linjara_funktioner` är nu klart.
 
-Nästa: `rata_linjens_ekvation` (61 uppgifter; rätta `(-0,5)` i 2.422).
+Nästa: `rata_linjens_ekvation` (61 uppgifter; rätta `(-0,5)` i 2.422), se nedan.
+
+## `rata_linjens_ekvation`, första delen: 2.07–2.165
+
+Byggskript: `tools/bygg-fas5-ma1-rata-linjens-ekvation-a-2026-12-21.py`. Alla 28 uppgifter är ändrade. Området gäller
+till stor del Ma1b och Ma1c, så ”riktningskoefficient” står kvar där.
+
+- 21 facit saknade rubriker och var löpande text med ”Steg 1:” och \(\Rightarrow\)-kedjor. 2.156 och 2.162 saknade
+  svarsrad. Nu är alla facit steglistor där varje ekvationsrad står för sig. Regeln står i rubriken: \(k_1\cdot
+  k_2=-1\) för vinkelräta linjer, \(k=\dfrac{\Delta y}{\Delta x}\) och \(A=\dfrac{b\cdot h}{2}\).
+- Mallrubrikerna ”Räta linjens ekvation: \(y=kx+m\), där \(m\) är skärningen med y-axeln” och ”Sätt in x i linjens
+  ekvation och jämför med punktens y” är ersatta. Delkorten i 2.51, 2.119 och 2.161 hade samma ledtråd om
+  formelbladet, och 2.32 och 2.165 upprepade huvudledtråden i varje delkort. Alla delkort har nu egna ledtrådar.
+- 2.51 c) läser själv av \(k\) och \(m\) i grafen, så delkortet går att lösa utan a) och b).
+- 2.118, 2.120, 2.156 och 2.162 slutar med en kontroll. Olikheterna i 2.118 skrivs med \(\lt\) och \(\gt\) i
+  stället för `&lt;` och `&gt;`.
+- Avläsningarna i 2.07, 2.17, 2.51, 2.122, 2.160 och 2.164 är kontrollerade mot figurerna.
+- Bokstäverna \(k\), \(m\), \(x\) och \(y\) i texter och ledtrådar är satta som matematik. Svarsraden i 2.160
+  skriver inte ”\(M:\)”, eftersom den bröts mitt i på mobil.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (43 kort).
+- Alla 38 kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd (51 och 139).
+- Hela Ma1-sviten går igenom. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `rata_linjens_ekvation`, andra delen (2.176–2.485, 33 uppgifter; rätta `(-0,5)` i 2.422).
