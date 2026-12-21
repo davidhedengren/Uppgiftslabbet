@@ -2067,3 +2067,24 @@ test('potensfunktioner (2.407–2.611): rubriker för varje uppgift, svarsrad, e
   for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
   assert.match(bank.find(x => x.id === '2.413').t, /För ett visst \\\(x\\\)-värde är \\\(y=20\\\)/);
 });
+
+test('jamfora_modeller (2.11–2.349): rubriker, svarsrad, egna ledtrådar i delkorten och \\gt i formlerna', () => {
+  const ids = ['2.11', '2.43', '2.44', '2.53', '2.200', '2.201', '2.202', '2.203', '2.204', '2.205', '2.244', '2.257',
+    '2.340', '2.341', '2.342', '2.343', '2.344', '2.345', '2.346', '2.347', '2.348', '2.349'];
+  const lt = new Map();
+  for (const id of ids) {
+    const q = bank.find(x => x.id === id);
+    assert.equal(q.omr, 'jamfora_modeller', id);
+    assert.match(q.s, /<strong>Svar:<\/strong>/, id);
+    assert.doesNotMatch(q.t + JSON.stringify(q.alternativ || []), /\\\([^)]*&[lg]t;/, id);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      const s = d.s || '';
+      assert.match(s, /facit-rubrik/, id);
+      assert.doesNotMatch(s, /Steg 1:|\\Rightarrow|\\qquad|\\propto|&[lg]t;/, id);
+      assert.equal((s.match(/<li>/g) || []).length, (s.match(/<li><p class="facit-rubrik">/g) || []).length, id);
+      if (d !== q || !q.spelDelar) { const k = text(d.ledtrad); lt.set(k, (lt.get(k) || []).concat(id + (d.etikett || ''))); }
+    }
+  }
+  for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
+  assert.match(bank.find(x => x.id === '2.200').s, /<table class="data">/);
+});

@@ -2942,4 +2942,26 @@ Kontroller:
 
 Området `potensfunktioner` (54 uppgifter, 53 ändrade) är nu klart.
 
-Nästa: `jamfora_modeller` (64 uppgifter).
+Nästa: `jamfora_modeller` (64 uppgifter), se nedan.
+
+## `jamfora_modeller`, första delen: 2.11–2.349
+
+Byggskript: `tools/bygg-fas5-ma1-jamfora-modeller-a-2026-12-21.py`. Alla 22 uppgifter är ändrade, och svaren är
+desamma.
+
+- Facit med ”Steg 1:”, \(\Rightarrow\)-kedjor och utan rubriker är nu steglistor. I 2.200, 2.202 och 2.244 stod
+  svaret i fetstil mitt i facit utan ”Svar:”, och 2.203 och 2.347–2.349 saknade svarsrad.
+- Delkorten i 2.43, 2.44, 2.204 och 2.257 hade samma ledtråd och facit utan rubriker. Alla har nu egna.
+- 2.200 visar prövningen i en tabell (\(x\), \(2^x\), \(x^3\)) och har GeoGebra som alternativ.
+- 2.200, 2.244, 2.341 (även ett alternativ) och 2.345 hade `&gt;` eller `&lt;` i formlerna; nu `\gt` och `\lt`.
+  2.44 skrev \(s\propto v^2\), som inte ingår i Ma1a; nu \(s=k\cdot v^2\).
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (33 kort).
+- Alla kort visades på mobil och dator. Två rader (2.43 b och 2.202) var för breda på mobil och delades.
+- Validatorn gav inga nya fynd.
+- Hela Ma1-sviten går igenom (`ma1-dolda-omdomen-2026-11-02.test.js` fallerade redan före). Det nya testblocket
+  fallerar på den gamla versionen.
+
+Nästa: `jamfora_modeller`, andra delen (2.532–2.544 och 6.06–6.41, 19 uppgifter). Ordet extrapolation i 6.27, 6.59,
+6.60 och 6.84 ska bort enligt användarbeslutet 2026-10-22.
