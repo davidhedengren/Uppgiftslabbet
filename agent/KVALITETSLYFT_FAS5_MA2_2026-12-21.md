@@ -3157,4 +3157,20 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och `granska-svg` ger 0 ERROR och inga varningar för de nya figurerna.
 
-Nästa: `sats_bevis` 3.225–3.329.
+Nästa: `sats_bevis` 3.225–3.329, se nedan.
+
+## `sats_bevis`, andra delen: 3.225–3.239
+
+Den här delen omfattar 15 uppgifter med bevis med vinklar (`tools/bygg-fas5-ma2-sats-bevis-b-2026-12-22.py`).
+
+- Rubrikerna säger vilken sats som används och skriver ut sambandet, till exempel ”Vinkelsumman i en triangel: \(A+B+C=180^\circ\)”, ”Sidovinklar: \(u+z=180^\circ\)” och ”Likbelägna vinklar: \(\angle B=\angle ADE=70^\circ\)”.
+- Kedjor med ⇒ och \quad står nu en räkning per rad.
+- 3.238 och 3.239 har samma tydliga bevismönster: två summor som båda är \(180^\circ\), sätt dem lika och ta bort \(z\).
+- 3.237 använder vinkeln \(y\) från figuren.
+- Ledtrådarna i 3.227 och 3.233 nämner alternatvinklar och likbelägna vinklar utan att ge svaret.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `sats_bevis` 3.248–3.356.

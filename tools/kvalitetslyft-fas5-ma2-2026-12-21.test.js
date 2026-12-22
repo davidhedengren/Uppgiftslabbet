@@ -2049,3 +2049,15 @@ test('sats_bevis (3.11–3.207): stegfacit som prövar riktningarna, ingen mallm
   assert.match(id('3.11').s, /Svar:<\/strong> Nej/);
   assert.doesNotMatch(id('3.107').ledtrad, /är alltid delbart med 3/);
 });
+
+test('sats_bevis (3.225–3.239): vinkelbevis med sambandet i rubriken och en räkning per rad', () => {
+  for (let n = 225; n <= 239; n++) {
+    const q = id(`3.${n}`);
+    assert.match(q.s, /facit-steglista/, q.id);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, q.id);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\q?quad|[Aa]lltså/, q.id);
+  }
+  assert.match(id('3.238').s, /Sidovinklar: \\\(u\+z=180\^\\circ\\\)/);
+  assert.match(id('3.237').s, /y=192\^\\circ-2x/);
+  assert.equal(id('3.237').ledtrad.includes('\\(y\\)'), true);
+});
