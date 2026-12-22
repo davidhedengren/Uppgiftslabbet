@@ -1,0 +1,240 @@
+## 3.13
+? Vad är en kompassnål egentligen? Vilket fält påverkar den?
+# Kompassnålen är en liten magnet
+Jorden har ett magnetfält. Det vrider nålen tills den ligger längs fältet.
+= Den magnetiska växelverkan mellan nålen och jordens magnetfält.
+## 3.14
+? Vilken rätvinklig triangel bildar fältet och de två komposanterna? Vilken katet ligger intill vinkeln 68°?
+# Horisontell komposant: \(B_h=B\cos v\)
+$ B_h=52\cdot\cos68^\circ\approx19~\mu T
+# Vertikal komposant: \(B_v=B\sin v\)
+$ B_v=52\cdot\sin68^\circ\approx48~\mu T
+= Den horisontella komposanten är 19 µT och den vertikala är 48 µT nedåt.
+## 3.15
+? Hur stort är fältet från ledningen vid sensorn? Åt vilket håll pekar det?
+# Fältet kring en lång rak ledare: \(B=\dfrac{\mu_0I}{2\pi r}\)
+$ B=\frac{4\pi\cdot10^{-7}\cdot900}{2\pi\cdot12}=1,5\cdot10^{-5}~T
+# Högerhandsregeln
+Tummen pekar mot öster längs strömmen. Under ledningen pekar fingrarna då mot norr.
+# Fälten har samma riktning
+Ledningens fält är 15 µT mot norr och jordens fält 18 µT mot norr.
+$ B=15+18=33~\mu T
+= Det resulterande fältet är 33 µT mot norr.
+## 3.29
+? Vilken vinkel bildar ledningens fält med jordens? Hur stort måste ledningens fält vara för att nålen ska vridas 30°?
+# Fälten är vinkelräta: \(\tan v=\dfrac{B_{\text{ledning}}}{B_{\text{jord}}}\)
+Nålen ställer in sig längs det resulterande fältet.
+$ B_{\text{ledning}}=17\cdot\tan30^\circ\approx9,81~\mu T
+# Fältet kring en lång rak ledare: \(B=\dfrac{\mu_0I}{2\pi r}\), lös ut \(I\)
+$ I=\frac{2\pi\cdot0,050\cdot9,81\cdot10^{-6}}{4\pi\cdot10^{-7}}\approx2,5~A
+= Strömmen i ledningen är 2,5 A.
+## 3.35
+? Vid vilken pol går fältlinjerna ut ur magneten? Finns det magneter med bara en pol?
+# Fältlinjerna utanför en magnet går från nordpol till sydpol
+Inne i magneten går de tillbaka från sydpol till nordpol.
+# Varje bit är en hel magnet
+Magnetiska poler finns alltid i par.
+= Utanför magneten pekar fältlinjerna från nordpolen till sydpolen. Nej, varje bit får både en nordpol och en sydpol.
+## 3.38
+? Hur många tesla är jordens magnetfält? Vad händer med järn i ett starkt magnetfält?
+# Jämför fälten i samma enhet
+Jordens magnetfält är 50·10⁻⁶ T.
+$ \frac{1,5}{50\cdot10^{-6}}=30000
+# Järn i ett starkt magnetfält
+Järn blir magnetiskt i fältet och dras mot kameran med stor kraft.
+= Kamerans fält är 30 000 gånger starkare. Järnföremål kan slungas mot kameran och skada någon.
+## 3.110
+? Vilken rätvinklig triangel bildar fältet och de två komposanterna? Vilken katet ligger intill vinkeln 70°?
+# Horisontell komposant: \(B_h=B\cos v\)
+$ B_h=48\cdot\cos70^\circ\approx16~\mu T
+# Vertikal komposant: \(B_v=B\sin v\)
+$ B_v=48\cdot\sin70^\circ\approx45~\mu T
+= Den horisontella komposanten är 16 µT och den vertikala är 45 µT.
+## 3.229
+? Åt vilket håll går fältlinjerna utanför magneten? Hur ställer sig kompassens nordända i fältet?
+# Fältlinjerna utanför en magnet går från nordpol till sydpol
+Till vänster om nordpolen går fältet ut från magneten, åt vänster.
+# Kompassens nordända pekar i fältets riktning
+= Nordändan pekar åt vänster.
+## 3.230
+? Hur går fältet utanför en stavmagnet? Åt vilket håll går det i punkten P?
+# Fältet utanför en stavmagnet går från N till S
+Till höger om sydpolen går fältet in mot magneten.
+# Nordänden pekar i fältets riktning
+= Kompassnålens nordände pekar åt vänster.
+## 3.231
+? Hur går fältet utanför en stavmagnet? Åt vilket håll går det i punkten P?
+# Fältet utanför en stavmagnet går från N till S
+Mitt ovanför magneten går fältet från den vänstra nordpolen mot den högra sydpolen.
+# Nordänden pekar i fältets riktning
+= Kompassnålens nordände pekar åt höger.
+## 3.232
+? Hur går fältet utanför en stavmagnet? Åt vilket håll går det i punkten P?
+# Fältet utanför en stavmagnet går från N till S
+Mitt nedanför magneten går fältet från den vänstra nordpolen mot den högra sydpolen.
+# Nordänden pekar i fältets riktning
+= Kompassnålens nordände pekar åt höger.
+## 3.233
+? Hur går fältet utanför en stavmagnet? Åt vilket håll går det i punkten P?
+# Fältet utanför en stavmagnet går från N till S
+Till vänster om sydpolen går fältet in mot magneten.
+# Nordänden pekar i fältets riktning
+= Kompassnålens nordände pekar åt höger.
+## 3.234
+? Hur går fältet utanför en stavmagnet? Åt vilket håll går det i punkten P?
+# Fältet utanför en stavmagnet går från N till S
+Till höger om nordpolen går fältet ut från magneten.
+# Nordänden pekar i fältets riktning
+= Kompassnålens nordände pekar åt höger.
+## 3.235
+? Hur går fältet utanför en stavmagnet? Åt vilket håll går det i punkten P?
+# Fältet utanför en stavmagnet går från N till S
+Mitt ovanför magneten går fältet från den högra nordpolen mot den vänstra sydpolen.
+# Nordänden pekar i fältets riktning
+= Kompassnålens nordände pekar åt vänster.
+## 3.236
+? Hur går fältet utanför en stavmagnet? Åt vilket håll går det i punkten P?
+# Fältet utanför en stavmagnet går från N till S
+Mitt nedanför magneten går fältet från den högra nordpolen mot den vänstra sydpolen.
+# Nordänden pekar i fältets riktning
+= Kompassnålens nordände pekar åt vänster.
+## 3.237
+? Hur går fältet utanför en stavmagnet? Åt vilket håll går det i punkten P?
+# Fältet utanför en stavmagnet går från N till S
+Ovanför nordpolen i bilden går fältet ut från magneten.
+# Nordänden pekar i fältets riktning
+= Kompassnålens nordände pekar uppåt.
+## 3.238
+? Hur går fältet utanför en stavmagnet? Åt vilket håll går det i punkten P?
+# Fältet utanför en stavmagnet går från N till S
+Nedanför sydpolen i bilden går fältet in mot magneten.
+# Nordänden pekar i fältets riktning
+= Kompassnålens nordände pekar uppåt.
+## 3.239
+? Hur går fältet utanför en stavmagnet? Åt vilket håll går det i punkten P?
+# Fältet utanför en stavmagnet går från N till S
+Till vänster om magnetens mitt går fältet från nordpolen överst mot sydpolen nederst.
+# Nordänden pekar i fältets riktning
+= Kompassnålens nordände pekar nedåt.
+## 3.240
+? Hur går fältet utanför en stavmagnet? Åt vilket håll går det i punkten P?
+# Fältet utanför en stavmagnet går från N till S
+Till höger om magnetens mitt går fältet från nordpolen överst mot sydpolen nederst.
+# Nordänden pekar i fältets riktning
+= Kompassnålens nordände pekar nedåt.
+## 3.308
+? Rita fältvektorn med dess två komposanter. Vilken vinkel ligger mellan vektorn och horisontalplanet?
+# Horisontell komposant: \(B_h=B\cos v\), lös ut \(B\)
+$ B=\frac{15}{\cos72^\circ}\approx48,5~\mu T
+# Vertikal komposant: \(B_v=B\sin v\)
+$ B_v=48,5\cdot\sin72^\circ\approx46~\mu T
+= Fältets totala styrka är 49 µT och den vertikala komposanten är 46 µT.
+## 3.441
+? Vilka poler dras mot varandra?
+# Olika poler dras mot varandra
+Kompassnålens nordände är en magnetisk nordpol. Den dras mot en magnetisk sydpol.
+= Nära den geografiska nordpolen finns en magnetisk sydpol.
+## 3.442
+? Hur går fältlinjerna kring en stavmagnet mitt emellan polerna?
+# Fältlinjerna mitt emellan polerna är parallella med jordytan
+Nära polerna går de i stället nästan lodrätt.
+= Fältet är ungefär horisontellt nära ekvatorn.
+## 3.443
+? Vilken rätvinklig triangel bildar fältet och komposanterna? Vilken katet ligger intill vinkeln 70°?
+# Horisontell komposant: \(B_h=B\cos v\)
+$ B_h=54\cdot\cos70^\circ\approx18,5~\mu T
+= Den horisontella komposanten är 18,5 µT.
+## 3.444
+? Hur rör sig laddade partiklar i ett magnetfält? Vart leder fältlinjerna?
+# Laddade partiklar följer fältlinjerna
+Den magnetiska kraften är vinkelrät mot rörelsen. Partiklarna rör sig därför i spiraler längs fältlinjerna.
+# Fältlinjerna når atmosfären nära polerna
+Där går de nästan lodrätt ned mot jorden.
+= Jordens magnetfält leder partiklarna ned i atmosfären nära polerna.
+## 3.445
+? Hur stort är fältet från ledningen vid kompassen? Vilken vinkel bildar det med jordens fält?
+# Fältet kring en lång rak ledare: \(B=\dfrac{\mu_0I}{2\pi r}\)
+$ B=\frac{4\pi\cdot10^{-7}\cdot10}{2\pi\cdot0,040}=5,0\cdot10^{-5}~T
+# Fälten är vinkelräta: \(\tan v=\dfrac{B_{\text{ledning}}}{B_{\text{jord}}}\)
+Nålen ställer in sig längs det resulterande fältet.
+$ \tan v=\frac{50}{15}\approx3,33
+$ v\approx73^\circ
+= Nålen vrids 73°.
+## 3.446
+? Vilka storheter bestämmer kraften på en ledare? I vilken enhet ska flödestätheten vara?
+# Kraften på en ledare vinkelrätt mot fältet: \(F=BIl\)
+$ F=30\cdot10^{-6}\cdot500\cdot100=1,5~N
+= Kraften på ledningen är 1,5 N.
+## 3.508
+? Vilken katet i den rätvinkliga triangeln ligger intill vinkeln 70°?
+# Horisontell komponent: \(B_h=B\cos v\)
+$ B_h=50\cdot\cos70^\circ\approx17~\mu T
+= Den horisontella komponenten är 17 µT.
+## 3.509
+? Vilken katet i den rätvinkliga triangeln ligger mittemot vinkeln 70°?
+# Vertikal komponent: \(B_v=B\sin v\)
+$ B_v=50\cdot\sin70^\circ\approx47~\mu T
+= Den vertikala komponenten är 47 µT.
+## 3.511
+? Vilka två sidor i den rätvinkliga triangeln är kända?
+# Vinkeln mot markytan: \(\tan i=\dfrac{B_v}{B_h}\)
+$ \tan i=\frac{45}{15}=3
+$ i\approx72^\circ
+= Inklinationen är 72°.
+## 3.512
+? Vilka poler dras mot varandra?
+# Olika poler dras mot varandra
+Kompassnålens nordände är en magnetisk nordpol. Den dras mot en magnetisk sydpol.
+= Nära den geografiska nordpolen ligger en magnetisk sydpol.
+## 3.513
+? Hur går fältlinjerna mitt emellan polerna?
+# Fältlinjerna vid ekvatorn är nästan parallella med markytan
+Ekvatorn ligger mitt emellan polerna.
+= Inklinationen vid ekvatorn är nära 0°.
+## 3.514
+? Hur påverkas laddade partiklar av ett magnetfält?
+# Laddade partiklar följer fältlinjerna
+Nära polerna går fältlinjerna ned mot jorden.
+= Magnetfältet styr partiklarna mot polerna.
+## 3.515
+? Vilka poler dras mot varandra?
+# Olika poler dras mot varandra
+Nålens nordände dras mot magnetens sydpol, som ligger till höger om kompassen.
+= Nordänden pekar åt höger, mot magnetens sydpol.
+## 3.538
+? Rita en rätvinklig triangel med de två komposanterna som kateter. Var i triangeln ligger inklinationen?
+# Vinkeln under horisontalplanet: \(\tan v=\dfrac{B_v}{B_h}\)
+$ \tan v=\frac{44}{16}=2,75
+$ v\approx70^\circ
+= Fältet lutar 70° under horisontalplanet.
+## 3.539
+? Vilken vinkel bildar ledningens fält med jordens? Hur stort måste ledningens fält vara för att nålen ska vridas 25°?
+# Fälten är vinkelräta: \(\tan v=\dfrac{B_{\text{ledning}}}{B_{\text{jord}}}\)
+Nålen ställer in sig längs det resulterande fältet.
+$ B_{\text{ledning}}=15\cdot\tan25^\circ\approx6,995~\mu T
+# Fältet kring en lång rak ledare: \(B=\dfrac{\mu_0I}{2\pi r}\), lös ut \(I\)
+$ I=\frac{2\pi\cdot0,050\cdot6,995\cdot10^{-6}}{4\pi\cdot10^{-7}}\approx1,749~A
+= Strömmen i ledningen är 1,7 A.
+## 3.540
+? Vilken av fältets komposanter är vinkelrät mot ledningen?
+# Bara den vertikala komposanten ger en kraft
+Den horisontella komposanten är parallell med ledningen.
+# Kraften på en ledare vinkelrätt mot fältet: \(F=BIl\)
+$ F=45\cdot10^{-6}\cdot800\cdot250=9,0~N
+= Kraften på ledningen är 9,0 N.
+## 3.541
+? Vilken av fältets komposanter är vinkelrät mot både axeln och rörelsen?
+# Inducerad spänning i en rörlig ledare: \(e=Blv\)
+Den vertikala komposanten är vinkelrät mot både axeln och rörelsen.
+$ e=48\cdot10^{-6}\cdot1,6\cdot30\approx2,3\cdot10^{-3}~V
+= Spänningen mellan axelns ändar är 2,3 mV.
+## 3.542
+? Åt vilket håll pekar jordens magnetfält nära polerna? Vilken del av fältet vrider en vågrät kompassnål?
+# Fältet är nästan lodrätt nära den magnetiska polen
+En kompassnål vrids bara av den horisontella komposanten.
+= Den horisontella komposanten är mycket liten där.
+## 3.543
+? Vilken kraft håller protonen i cirkelbanan?
+# Den magnetiska kraften är centripetalkraften: \(evB=\dfrac{mv^2}{r}\), lös ut \(r\)
+$ r=\frac{mv}{eB}=\frac{1,673\cdot10^{-27}\cdot4,0\cdot10^5}{1,602\cdot10^{-19}\cdot30\cdot10^{-6}}\approx140~m
+= Banans radie är 140 m.

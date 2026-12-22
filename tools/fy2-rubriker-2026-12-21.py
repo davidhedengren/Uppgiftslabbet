@@ -9,7 +9,7 @@ import importlib.util
 import os
 import re
 import sys
-from math import cos, floor, log10, pi, sin, sqrt
+from math import atan, cos, floor, log10, pi, sin, sqrt
 HÄR = os.path.dirname(os.path.abspath(__file__))
 spec = importlib.util.spec_from_file_location('ma3rubriker', os.path.join(HÄR, 'ma3-rubriker-2026-12-21.py'))
 ma3 = importlib.util.module_from_spec(spec)
@@ -47,6 +47,9 @@ TEXT = {
     '2.521': [('massan 240 g svänger med amplituden 4,5 cm och frekvensen 2,5 Hz', 'massan 350 g svänger med amplituden 6,0 cm och frekvensen 1,8 Hz')],
     '2.522': [('massan 2,7 kg', 'massan 1,8 kg'), ('fjäderkonstanten 310 N/m', 'fjäderkonstanten 250 N/m'), ('När det är 0,020 m', 'När det är 0,030 m'), ('farten 0,55 m/s', 'farten 0,64 m/s')],
     '2.523': [('massan 885 g', 'massan 640 g'), ('fjäderkonstanten 184 N/m', 'fjäderkonstanten 125 N/m'), ('farten 2,26 m/s', 'farten 1,45 m/s')],
+    # 3.443 och 3.538 hade samma tal som 3.508 respektive samma kvot som 3.511.
+    '3.443': [('jordmagnetfältet 50 µT', 'jordmagnetfältet 54 µT'), ('vektor B, 50 mikrotesla', 'vektor B, 54 mikrotesla'), ('B = 50 µT', 'B = 54 µT')],
+    '3.538': [('vertikala komposanten 48 µT', 'vertikala komposanten 44 µT')],
     '2.524': [('3 600 varv/min', '2 400 varv/min'), ('amplituden 5,00 cm', 'amplituden 4,00 cm')],
 }
 FIGUR = {
@@ -79,6 +82,8 @@ NYA_SVAR = {
     '2.522': [2, sqrt(0.03**2 + 1.8 * 0.64**2 / 250), sqrt(0.64**2 + 250 * 0.03**2 / 1.8)],
     '2.523': [3, 2 * pi * sqrt(0.64 / 125), 1.45 / sqrt(125 / 0.64), 1.45 * sqrt(125 / 0.64)],
     '2.524': [3, 0.04 * 80 * pi, 0.04 * (80 * pi)**2],
+    '3.443': [3, 54 * cos(70 * pi / 180)],
+    '3.538': [2, atan(44 / 16) * 180 / pi],
     '2.45': [2, 0.64 * 7200**2 / 1.5**2 / 1000],
 }
 

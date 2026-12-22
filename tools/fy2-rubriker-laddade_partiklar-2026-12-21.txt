@@ -1,0 +1,779 @@
+## 3.10
+? Vilken vinkel bildar hastigheten med fältet? Vilken vinkel har kraften mot rörelseriktningen?
+# Magnetisk kraft på en laddning vinkelrätt mot fältet: \(F=evB\)
+$ F=1,602\cdot10^{-19}\cdot2,0\cdot10^6\cdot0,35\approx1,1\cdot10^{-13}~N
+# Kraften är alltid vinkelrät mot hastigheten
+Den ändrar protonens riktning men uträttar inget arbete.
+= Kraften är 1,1·10⁻¹³ N. Farten ändras inte.
+## 3.11
+? Vilken vinkel bildar den magnetiska kraften med hastigheten? Vilken rörelse ger en sådan kraft?
+?a Vilken vinkel bildar den magnetiska kraften med hastigheten? Vad gör en sådan kraft med rörelsen?
+?b Vilken kraft håller protonen i cirkelbanan?
+a)
+# Kraften är alltid vinkelrät mot hastigheten
+Den ändrar bara riktningen, inte farten. Då är även kraftens storlek \(F=evB\) konstant.
+# En lika stor kraft vinkelrätt mot hastigheten
+Banan kröker lika mycket överallt. Kraften är centripetalkraft och pekar hela tiden mot samma punkt.
+= Banan är en cirkel, eftersom kraften är lika stor och vinkelrät mot hastigheten hela tiden.
+b)
+# Den magnetiska kraften är centripetalkraften: \(evB=\dfrac{mv^2}{r}\), lös ut \(r\)
+$ r=\frac{mv}{eB}=\frac{1,673\cdot10^{-27}\cdot3,0\cdot10^6}{1,602\cdot10^{-19}\cdot0,20}\approx0,16~m
+= Banradien är 0,16 m.
+## 3.12
+? Vad gäller för de två krafterna när jonerna går rakt fram? Vilken kraft håller jonerna i cirkelbanan?
+# Jonerna går rakt fram: \(qE=qvB\), lös ut \(v\)
+$ v=\frac{E}{B}=\frac{3,0\cdot10^4}{0,12}=2,5\cdot10^5~m/s
+# Den magnetiska kraften är centripetalkraften: \(qvB=\dfrac{mv^2}{r}\), lös ut \(m\)
+$ m=\frac{qBr}{v}=\frac{1,602\cdot10^{-19}\cdot0,12\cdot0,145}{2,5\cdot10^5}\approx1,115\cdot10^{-26}~kg
+# Massan i atommassenheter: \(1~\text{u}=1,66\cdot10^{-27}~\text{kg}\)
+$ \frac{1,115\cdot10^{-26}}{1,66\cdot10^{-27}}\approx6,7
+= Jonens massa är 1,1·10⁻²⁶ kg och masstalet är 7.
+## 3.28
+? Vilken kraft håller protonen i cirkelbanan? Hur beror omloppstiden på radien och farten?
+# Den magnetiska kraften är centripetalkraften: \(evB=\dfrac{mv^2}{r}\), lös ut \(r\)
+$ r=\frac{mv}{eB}
+# Omloppstiden: \(T=\dfrac{2\pi r}{v}\)
+$ T=\frac{2\pi}{v}\cdot\frac{mv}{eB}=\frac{2\pi m}{eB}
+Farten förkortas bort. Omloppstiden är alltså densamma för alla farter.
+$ T=\frac{2\pi\cdot1,67\cdot10^{-27}}{1,602\cdot10^{-19}\cdot1,5}\approx4,37\cdot10^{-8}~s
+# Antalet varv per sekund: \(f=\dfrac{1}{T}\)
+$ f=\frac{1}{4,37\cdot10^{-8}}\approx2,3\cdot10^7~Hz
+= Omloppstiden beror inte på farten. Protonen gör 2,3·10⁷ varv per sekund.
+## 3.45
+? Hur stor är den magnetiska kraften? Hur många gånger större är den än tyngdkraften?
+# Magnetisk kraft på en laddning vinkelrätt mot fältet: \(F=evB\)
+$ F=1,602\cdot10^{-19}\cdot3,0\cdot10^6\cdot0,25\approx1,20\cdot10^{-13}~N
+# Tyngdkraften: \(F_g=mg\)
+$ F_g=9,109\cdot10^{-31}\cdot9,82\approx8,95\cdot10^{-30}~N
+# Jämför krafterna
+$ \frac{1,20\cdot10^{-13}}{8,95\cdot10^{-30}}\approx1,34\cdot10^{16}
+= Den magnetiska kraften är 1,2·10⁻¹³ N. Den är cirka 10¹⁶ gånger större än tyngdkraften, som därför inte spelar någon roll.
+## 3.46
+? Vilka storheter bestämmer den magnetiska kraften? Hur beror banradien på massan?
+# Magnetisk kraft på en laddning vinkelrätt mot fältet: \(F=evB\)
+Elektronen och protonen har lika stor laddning, men med olika tecken. Krafterna är därför lika stora och motsatt riktade.
+$ F=1,602\cdot10^{-19}\cdot2,0\cdot10^6\cdot0,30\approx9,6\cdot10^{-14}~N
+# Den magnetiska kraften är centripetalkraften: \(evB=\dfrac{mv^2}{r}\), lös ut \(r\)
+$ r=\frac{mv}{eB}
+Radien är proportionell mot massan när resten är lika.
+# Jämför massorna
+$ \frac{1,673\cdot10^{-27}}{9,109\cdot10^{-31}}\approx1840
+= Kraften är lika stor på båda. Protonen går i den största cirkeln, med cirka 1 800 gånger större radie.
+## 3.47
+? Åt vilket håll ska tummen peka, och åt vilket håll ska fingrarna peka? Hur blir det för en negativ laddning?
+# Högerhandsregeln för en positiv laddning
+Tummen pekar åt höger längs hastigheten och fingrarna ut ur pappret längs fältet. Handflatan är då vänd nedåt.
+# En negativ laddning påverkas åt motsatt håll
+= Jonen böjer av nedåt. En negativ partikel hade böjt av uppåt.
+## 3.48
+? Hur stor vinkel är det mellan hastigheten och fältet i de två fallen? Hur beror kraften på vinkeln?
+?a Vad händer när en kraft hela tiden är vinkelrät mot hastigheten?
+?b Hur stor vinkel är det mellan hastigheten och fältet? Hur beror kraften på vinkeln?
+a)
+# Magnetisk kraft på en laddning vinkelrätt mot fältet: \(F=qvB\)
+Kraften är hela tiden vinkelrät mot hastigheten. Den ändrar riktningen men inte farten, och därför är den lika stor hela tiden.
+= Banan är en cirkel, eftersom den magnetiska kraften är centripetalkraft.
+b)
+# Magnetisk kraft på en laddning: \(F=qvB\sin\alpha\)
+Hastigheten är parallell med fältet. Vinkeln är 0°, och \(\sin0^\circ=0\).
+= Partikeln fortsätter rakt fram med samma fart, eftersom kraften är noll.
+## 3.49
+? Vilken kraft håller elektronen i cirkelbanan? Hur beror radien på flödestätheten?
+# Den magnetiska kraften är centripetalkraften: \(evB=\dfrac{mv^2}{r}\), lös ut \(r\)
+$ r=\frac{mv}{eB}=\frac{9,109\cdot10^{-31}\cdot5,0\cdot10^6}{1,602\cdot10^{-19}\cdot0,40}\approx7,1\cdot10^{-5}~m
+# Radien är omvänt proportionell mot flödestätheten
+Dubbelt så starkt fält ger halva radien.
+= Radien är 7,1·10⁻⁵ m. Den halveras om fältet görs dubbelt så starkt.
+## 3.50
+? Vilken kraft håller elektronen i cirkelbanan? Hur hör omloppstiden ihop med radien och farten?
+# Den magnetiska kraften är centripetalkraften: \(evB=\dfrac{mv^2}{r}\), lös ut \(r\)
+$ r=\frac{mv}{eB}
+# Omloppstiden: \(T=\dfrac{2\pi r}{v}\)
+Sätt in uttrycket för radien. Farten förkortas bort.
+$ T=\frac{2\pi m}{eB}=\frac{2\pi\cdot9,109\cdot10^{-31}}{1,602\cdot10^{-19}\cdot0,50}\approx7,15\cdot10^{-11}~s
+# Antalet varv per sekund: \(f=\dfrac{1}{T}\)
+$ f=\frac{1}{7,15\cdot10^{-11}}\approx1,4\cdot10^{10}~Hz
+= Omloppstiden är 7,1·10⁻¹¹ s. Elektronen hinner 1,4·10¹⁰ varv per sekund.
+## 3.51
+? Vilken kraft håller jonerna i cirkelbanan? Hur långt från ingången är en jon efter en halv cirkel?
+# Den magnetiska kraften är centripetalkraften: \(evB=\dfrac{mv^2}{r}\), lös ut \(r\)
+$ r=\frac{mv}{eB}
+# Jonernas massor: \(1~\text{u}=1,66\cdot10^{-27}~\text{kg}\)
+$ m_6=6,0\cdot1,66\cdot10^{-27}=9,96\cdot10^{-27}~kg
+$ m_7=7,0\cdot1,66\cdot10^{-27}=1,162\cdot10^{-26}~kg
+# Banradierna
+$ r_6=\frac{9,96\cdot10^{-27}\cdot2,4\cdot10^5}{1,602\cdot10^{-19}\cdot0,45}\approx0,0332~m
+$ r_7=\frac{1,162\cdot10^{-26}\cdot2,4\cdot10^5}{1,602\cdot10^{-19}\cdot0,45}\approx0,0387~m
+# Efter en halv cirkel är avståndet till ingången \(2r\)
+$ 2\cdot0,0387-2\cdot0,0332=0,011~m
+= Radierna är 3,3 cm för Li-6 och 3,9 cm för Li-7. Jonerna träffar detektorn 1,1 cm från varandra.
+## 3.52
+? Vilken energi får elektronen av spänningen? Vilken kraft håller den i cirkelbanan?
+# Fältets arbete blir rörelseenergi: \(eU=\dfrac{mv^2}{2}\), lös ut \(v\)
+$ v=\sqrt{\frac{2\cdot1,602\cdot10^{-19}\cdot250}{9,109\cdot10^{-31}}}\approx9,38\cdot10^6~m/s
+# Den magnetiska kraften är centripetalkraften: \(evB=\dfrac{mv^2}{r}\), lös ut \(r\)
+$ r=\frac{mv}{eB}=\frac{9,109\cdot10^{-31}\cdot9,38\cdot10^6}{1,602\cdot10^{-19}\cdot1,2\cdot10^{-3}}\approx0,044~m
+= Elektronens fart är 9,4·10⁶ m/s och banradien är 4,4 cm.
+## 3.53
+? Vilken kraft håller partikeln i cirkelbanan? Hur många atommassenheter väger den?
+# Den magnetiska kraften är centripetalkraften: \(evB=\dfrac{mv^2}{r}\), lös ut \(m\)
+$ m=\frac{eBr}{v}=\frac{1,602\cdot10^{-19}\cdot0,25\cdot0,15}{1,8\cdot10^6}\approx3,34\cdot10^{-27}~kg
+# Massan i atommassenheter: \(1~\text{u}=1,66\cdot10^{-27}~\text{kg}\)
+$ \frac{3,34\cdot10^{-27}}{1,66\cdot10^{-27}}\approx2,0
+Partikeln har laddningen \(+e\) och massan 2 u. Den består alltså av en proton och en neutron.
+= Massan är 3,3·10⁻²⁷ kg. Partikeln kan vara en deuteron, kärnan i tungt väte.
+## 3.54
+? Vilken kraft håller partikeln i cirkelbanan? Hur syns rörelsemängden i det sambandet?
+# Den magnetiska kraften är centripetalkraften: \(evB=\dfrac{mv^2}{r}\)
+Förkorta med \(v\) och multiplicera med \(r\).
+$ mv=eBr
+# Rörelsemängden: \(p=mv\)
+$ p=eBr=1,602\cdot10^{-19}\cdot0,80\cdot0,12\approx1,54\cdot10^{-20}~kg\,m/s
+# Laddningens tecken
+Högerhandsregeln visar åt vilket håll en positiv partikel böjer av. En negativ partikel böjer av åt motsatt håll.
+= Rörelsemängden är 1,5·10⁻²⁰ kg·m/s. Böjningens riktning visar om partikeln var positiv eller negativ.
+## 3.55
+? Vilken fart får jonerna av spänningen? Hur långt från ingången är en jon efter en halv cirkel?
+# Jonernas massor: \(1~\text{u}=1,66\cdot10^{-27}~\text{kg}\)
+$ m_{20}=20\cdot1,66\cdot10^{-27}=3,32\cdot10^{-26}~kg
+$ m_{22}=22\cdot1,66\cdot10^{-27}=3,652\cdot10^{-26}~kg
+# Fältets arbete blir rörelseenergi: \(eU=\dfrac{mv^2}{2}\), lös ut \(v\)
+$ v_{20}=\sqrt{\frac{2\cdot1,602\cdot10^{-19}\cdot500}{3,32\cdot10^{-26}}}\approx6,946\cdot10^4~m/s
+$ v_{22}=\sqrt{\frac{2\cdot1,602\cdot10^{-19}\cdot500}{3,652\cdot10^{-26}}}\approx6,623\cdot10^4~m/s
+# Den magnetiska kraften är centripetalkraften: \(evB=\dfrac{mv^2}{r}\), lös ut \(r\)
+$ r_{20}=\frac{3,32\cdot10^{-26}\cdot6,946\cdot10^4}{1,602\cdot10^{-19}\cdot0,30}\approx0,04798~m
+$ r_{22}=\frac{3,652\cdot10^{-26}\cdot6,623\cdot10^4}{1,602\cdot10^{-19}\cdot0,30}\approx0,05033~m
+# Efter en halv cirkel är avståndet till ingången \(2r\)
+$ 2\cdot0,05033-2\cdot0,04798=0,0047~m
+= Jonerna träffar detektorn 4,7 mm från varandra.
+## 3.56
+? Vilken del av hastigheten ger en magnetisk kraft? Vad händer med den andra delen?
+# Dela upp hastigheten längs fältet och vinkelrätt mot fältet
+$ v_{\text{längs}}=4,0\cdot10^6\cdot\cos25^\circ\approx3,63\cdot10^6~m/s
+$ v_{\text{vinkelrätt}}=4,0\cdot10^6\cdot\sin25^\circ\approx1,69\cdot10^6~m/s
+# Den vinkelräta delen ger en cirkelrörelse: \(evB=\dfrac{mv^2}{r}\), lös ut \(r\)
+$ r=\frac{9,109\cdot10^{-31}\cdot1,69\cdot10^6}{1,602\cdot10^{-19}\cdot0,15}\approx6,41\cdot10^{-5}~m
+# Tiden för ett varv: \(T=\dfrac{2\pi r}{v}\)
+$ T=\frac{2\pi\cdot6,41\cdot10^{-5}}{1,69\cdot10^6}\approx2,38\cdot10^{-10}~s
+# Längs fältet är hastigheten konstant: \(s=vT\)
+$ s=3,63\cdot10^6\cdot2,38\cdot10^{-10}\approx8,6\cdot10^{-4}~m
+= Komposanterna är 3,6·10⁶ m/s längs fältet och 1,7·10⁶ m/s vinkelrätt mot det. Radien är 6,4·10⁻⁵ m, och elektronen kommer 0,86 mm framåt per varv.
+## 3.61
+? Åt vilket håll ska tummen peka, och åt vilket håll ska fingrarna peka?
+# Högerhandsregeln för en positiv laddning
+Tummen pekar uppåt längs hastigheten och fingrarna in i pappret längs fältet. Handflatan är då vänd åt vänster.
+= Den magnetiska kraften verkar åt vänster.
+## 3.62
+? Åt vilket håll verkar kraften på en positiv laddning? Hur blir det för elektronen?
+# Högerhandsregeln för en positiv laddning
+Tummen pekar åt höger längs hastigheten och fingrarna in i pappret längs fältet. Handflatan är då vänd uppåt.
+# Elektronen är negativ
+Kraften verkar då åt motsatt håll.
+= Kraften på elektronen verkar nedåt.
+## 3.68
+? Åt vilket håll verkar kraften på jonen? Hur måste fingrarna då peka i högerhandsregeln?
+# Kraftens riktning
+Jonen böjer av nedåt, så kraften verkar nedåt.
+# Högerhandsregeln för en positiv laddning
+Tummen pekar åt höger längs hastigheten och handflatan är vänd nedåt längs kraften. Då pekar fingrarna ut ur pappret.
+= Magnetfältet är riktat ut ur pappret.
+## 4.16
+? Vilka av partiklarna i alfapartikeln har laddning? Vilka partiklar räknas i masstalet?
+# Laddningen kommer från protonerna
+Varje proton har laddningen \(+e\). Neutronerna är oladdade.
+$ q=2\cdot1,602\cdot10^{-19}\approx3,2\cdot10^{-19}~C
+# Masstalet är antalet protoner och neutroner
+$ A=2+2=4
+= Laddningen är +2e, alltså 3,2·10⁻¹⁹ C, och masstalet är 4.
+## 4.32
+? Åt vilket håll ska tummen peka, och åt vilket håll ska fingrarna peka? Åt vilket håll böjer en kraft en bana?
+?a Åt vilket håll ska tummen peka, och åt vilket håll ska fingrarna peka?
+?b Åt vilket håll verkar kraften på protonen? Hur påverkar den banan?
+a)
+# Högerhandsregeln för en positiv laddning
+Tummen pekar åt höger längs hastigheten och fingrarna in i pappret längs fältet. Handflatan är då vänd uppåt.
+= Kraften på protonen är riktad uppåt.
+b)
+# Högerhandsregeln för en positiv laddning
+Tummen pekar åt höger längs hastigheten och fingrarna in i pappret längs fältet. Handflatan är då vänd uppåt.
+# Banan böjer av åt samma håll som kraften
+Kraften är hela tiden vinkelrät mot hastigheten. Protonen följer därför en cirkelbåge.
+= Banan böjer av uppåt och fortsätter moturs i en cirkelbåge.
+## 4.33
+? Vilken laddning har partikeln? Vilken vinkel bildar hastigheten med fältet?
+# Magnetisk kraft på en laddning vinkelrätt mot fältet: \(F=qvB\)
+Laddningen är \(2e\).
+$ F=2\cdot1,602\cdot10^{-19}\cdot3,0\cdot10^6\cdot0,18\approx1,7\cdot10^{-13}~N
+= Kraften på partikeln är 1,7·10⁻¹³ N.
+## 4.34
+? Vilken kraft håller elektronen i cirkelbanan?
+# Den magnetiska kraften är centripetalkraften: \(evB=\dfrac{mv^2}{r}\), lös ut \(r\)
+$ r=\frac{mv}{eB}=\frac{9,109\cdot10^{-31}\cdot4,2\cdot10^6}{1,602\cdot10^{-19}\cdot0,012}\approx2,0\cdot10^{-3}~m
+= Radien är 2,0 mm.
+## 4.35
+? Vilken kraft håller protonen i cirkelbanan? Hur lång är en halvcirkel?
+?a Vilken kraft håller protonen i cirkelbanan?
+?b Vilken fart har protonen? Hur lång är en halvcirkel?
+# Den magnetiska kraften är centripetalkraften: \(evB=\dfrac{mv^2}{r}\), lös ut \(v\)
+$ v=\frac{eBr}{m}=\frac{1,602\cdot10^{-19}\cdot0,025\cdot0,080}{1,673\cdot10^{-27}}\approx1,92\cdot10^5~m/s
+a)
+= Protonens fart är 1,9·10⁵ m/s.
+b)
+# Halvcirkelns längd är \(\pi r\): \(t=\dfrac{\pi r}{v}\)
+$ t=\frac{\pi\cdot0,080}{1,92\cdot10^5}\approx1,3\cdot10^{-6}~s
+= Protonen är i magnetfältet i 1,3·10⁻⁶ s.
+## 4.37
+? Vad gäller för de två krafterna när jonen går rakt fram? Hur hör fältstyrkan ihop med spänningen?
+?a Vad gäller för de två krafterna när jonen går rakt fram?
+?b Hur hör fältstyrkan ihop med spänningen?
+a)
+# Jonen går rakt fram: \(qE=qvB\), lös ut \(v\)
+$ v=\frac{E}{B}=\frac{18\cdot10^3}{6,0\cdot10^{-3}}=3,0\cdot10^6~m/s
+= Jonens fart är 3,0 Mm/s.
+b)
+# Homogent fält mellan plattor: \(E=\dfrac{U}{d}\), lös ut \(U\)
+$ U=18\cdot10^3\cdot8,0\cdot10^{-3}=144~V
+= Spänningen mellan plattorna är 144 V.
+## 4.38
+? Åt vilket håll verkar den magnetiska kraften på elektronerna? Vad måste den elektriska kraften då göra?
+?a Åt vilket håll verkar den magnetiska kraften på elektronerna? Åt vilket håll måste då den elektriska kraften verka?
+?b Vad gäller för de två krafterna när elektronerna går rakt fram? Hur hör fältstyrkan ihop med spänningen?
+a)
+# Högerhandsregeln
+Tummen pekar åt höger längs hastigheten och fingrarna in i pappret längs fältet. En positiv laddning påverkas då uppåt. Elektronerna är negativa och påverkas nedåt.
+# Den elektriska kraften måste verka uppåt
+Elektronerna är negativa och dras mot den positiva plattan.
+= Den övre plattan ska vara positiv.
+b)
+# Elektronerna går rakt fram: \(eE=evB\)
+$ E=vB=2,4\cdot10^6\cdot5,0\cdot10^{-3}=1,2\cdot10^4~V/m
+# Homogent fält mellan plattor: \(E=\dfrac{U}{d}\), lös ut \(U\)
+$ U=1,2\cdot10^4\cdot0,012=144~V
+= Det krävs spänningen 144 V.
+## 4.39
+? Vilken energi får protonerna av spänningen? Vilken kraft håller dem i cirkelbanan?
+?a Vilken energi får protonerna av spänningen?
+?b Vilken fart har protonerna? Vilken kraft håller dem i cirkelbanan?
+# Fältets arbete blir rörelseenergi: \(eU=\dfrac{mv^2}{2}\), lös ut \(v\)
+$ v=\sqrt{\frac{2\cdot1,602\cdot10^{-19}\cdot1800}{1,673\cdot10^{-27}}}\approx5,87\cdot10^5~m/s
+a)
+= Protonernas fart är 5,9·10⁵ m/s.
+b)
+# Den magnetiska kraften är centripetalkraften: \(evB=\dfrac{mv^2}{r}\), lös ut \(r\)
+$ r=\frac{mv}{eB}=\frac{1,673\cdot10^{-27}\cdot5,87\cdot10^5}{1,602\cdot10^{-19}\cdot0,22}\approx0,028~m
+= Banradien är 2,8 cm.
+## 4.40
+? Vilken fart får jonerna av spänningen? Hur kan farten bestämmas ur cirkelbanan?
+?a Vilken fart får jonerna av spänningen? Hur kan farten bestämmas ur cirkelbanan?
+?b Hur stor är massan i kilogram? Hur många kilogram är en atommassenhet?
+# Den magnetiska kraften är centripetalkraften: \(evB=\dfrac{mv^2}{r}\), lös ut \(v\)
+$ v=\frac{eBr}{m}
+# Fältets arbete blir rörelseenergi: \(eU=\dfrac{mv^2}{2}\)
+Sätt in uttrycket för farten och lös ut massan.
+$ eU=\frac{e^2B^2r^2}{2m}
+$ m=\frac{eB^2r^2}{2U}
+$ m=\frac{1,602\cdot10^{-19}\cdot0,20^2\cdot0,191^2}{2\cdot2500}\approx4,68\cdot10^{-26}~kg
+a)
+= Jonens massa är 4,7·10⁻²⁶ kg.
+b)
+# Massan i atommassenheter: \(1~\text{u}=1,66\cdot10^{-27}~\text{kg}\)
+$ \frac{4,68\cdot10^{-26}}{1,66\cdot10^{-27}}\approx28
+= Jonens massa är 28 u.
+## 4.41
+? Vilken fart får jonerna av spänningen? Hur långt från ingången är en jon efter en halvcirkel?
+# Jonernas massor: \(1~\text{u}=1,66\cdot10^{-27}~\text{kg}\)
+$ m_{20}=20\cdot1,66\cdot10^{-27}=3,32\cdot10^{-26}~kg
+$ m_{22}=22\cdot1,66\cdot10^{-27}=3,652\cdot10^{-26}~kg
+# Fältets arbete blir rörelseenergi: \(eU=\dfrac{mv^2}{2}\), lös ut \(v\)
+$ v_{20}=\sqrt{\frac{2\cdot1,602\cdot10^{-19}\cdot1500}{3,32\cdot10^{-26}}}\approx1,203\cdot10^5~m/s
+$ v_{22}=\sqrt{\frac{2\cdot1,602\cdot10^{-19}\cdot1500}{3,652\cdot10^{-26}}}\approx1,147\cdot10^5~m/s
+# Den magnetiska kraften är centripetalkraften: \(evB=\dfrac{mv^2}{r}\), lös ut \(r\)
+$ r_{20}=\frac{3,32\cdot10^{-26}\cdot1,203\cdot10^5}{1,602\cdot10^{-19}\cdot0,25}\approx0,09972~m
+$ r_{22}=\frac{3,652\cdot10^{-26}\cdot1,147\cdot10^5}{1,602\cdot10^{-19}\cdot0,25}\approx0,10459~m
+# Efter en halvcirkel är avståndet till ingången \(2r\)
+$ 2\cdot0,10459-2\cdot0,09972\approx0,0097~m
+= Isotoperna träffar detektorplattan 9,7 mm från varandra.
+## 4.43
+? Vilken kraft håller partikeln i cirkelbanan? Vilken kvot har en proton, och vilken har en alfapartikel?
+?a Vilken kraft håller partikeln i cirkelbanan?
+?b Vilken kvot har en proton, och vilken har en alfapartikel?
+# Den magnetiska kraften är centripetalkraften: \(qvB=\dfrac{mv^2}{r}\), lös ut \(\dfrac{q}{m}\)
+$ \frac{q}{m}=\frac{v}{Br}=\frac{2,30\cdot10^6}{0,50\cdot0,048}\approx9,58\cdot10^7~C/kg
+a)
+= Kvoten q/m är 9,6·10⁷ C/kg.
+b)
+# Kvoten för en proton
+$ \frac{1,602\cdot10^{-19}}{1,673\cdot10^{-27}}\approx9,58\cdot10^7~C/kg
+# Kvoten för en alfapartikel
+Laddningen är dubbelt så stor men massan fyra gånger så stor. Kvoten är därför hälften av protonens.
+= Partikeln är en proton.
+## 4.44
+? Vilken fart behöver elektronerna i cirkelbanan? Vilken spänning ger den farten?
+# Den magnetiska kraften är centripetalkraften: \(evB=\dfrac{mv^2}{r}\), lös ut \(v\)
+$ v=\frac{eBr}{m}=\frac{1,602\cdot10^{-19}\cdot4,0\cdot10^{-3}\cdot0,030}{9,109\cdot10^{-31}}\approx2,11\cdot10^7~m/s
+# Fältets arbete blir rörelseenergi: \(eU=\dfrac{mv^2}{2}\), lös ut \(U\)
+$ U=\frac{9,109\cdot10^{-31}\cdot(2,11\cdot10^7)^2}{2\cdot1,602\cdot10^{-19}}\approx1,27\cdot10^3~V
+= Spänningen ska vara 1,3 kV.
+## 4.45
+? Hur ändras farten när spänningen fyrdubblas? Hur beror radien på farten?
+# Fältets arbete blir rörelseenergi: \(eU=\dfrac{mv^2}{2}\), lös ut \(v\)
+$ v=\sqrt{\frac{2eU}{m}}
+Fyra gånger så stor spänning ger dubbelt så stor fart, eftersom \(\sqrt{4}=2\).
+# Den magnetiska kraften är centripetalkraften: \(evB=\dfrac{mv^2}{r}\), lös ut \(r\)
+$ r=\frac{mv}{eB}
+Dubbelt så stor fart ger dubbelt så stor radie.
+$ 2\cdot2,0=4,0~cm
+= Radien fördubblas. Om den först var 2,0 cm blir den 4,0 cm.
+## 4.46
+? Vad gäller för de två krafterna när jonerna går rakt fram? Vilken kraft håller dem i halvcirkeln?
+?a Vad gäller för de två krafterna när jonerna går rakt fram?
+?b Vilken fart har jonerna? Vilken kraft håller dem i halvcirkeln?
+?c Hur stor massa har jonen? Vilket av ämnena har den atommassan?
+# Jonerna går rakt fram: \(qE=qvB_1\), lös ut \(v\)
+$ v=\frac{E}{B_1}=\frac{24\cdot10^3}{40\cdot10^{-3}}=6,0\cdot10^5~m/s
+a)
+= Strålens fart är 6,0·10⁵ m/s.
+b)
+# Den magnetiska kraften är centripetalkraften: \(evB_2=\dfrac{mv^2}{r}\), lös ut \(m\)
+$ m=\frac{eB_2r}{v}=\frac{1,602\cdot10^{-19}\cdot0,20\cdot0,120}{6,0\cdot10^5}\approx6,41\cdot10^{-27}~kg
+# Massan i atommassenheter: \(1~\text{u}=1,66\cdot10^{-27}~\text{kg}\)
+$ \frac{6,41\cdot10^{-27}}{1,66\cdot10^{-27}}\approx3,9
+= Jonens massa är 6,4·10⁻²⁷ kg, alltså 3,9 u.
+c)
+# Den magnetiska kraften är centripetalkraften: \(evB_2=\dfrac{mv^2}{r}\), lös ut \(m\)
+$ m=\frac{eB_2r}{v}=\frac{1,602\cdot10^{-19}\cdot0,20\cdot0,120}{6,0\cdot10^5}\approx6,41\cdot10^{-27}~kg
+# Massan i atommassenheter: \(1~\text{u}=1,66\cdot10^{-27}~\text{kg}\)
+$ \frac{6,41\cdot10^{-27}}{1,66\cdot10^{-27}}\approx3,9
+Väte har massan 1 u, helium 4 u, litium 7 u och beryllium 9 u.
+= Partikeln är \(\mathrm{He}^+\).
+## 4.47
+? Vilken fart får jonerna av spänningen? Hur långt från ingången är en jon efter en halvcirkel?
+?a Vilken fart får jonerna av spänningen? Hur långt från ingången är en jon efter en halvcirkel?
+?b Hur långt från varandra träffar isotoperna? Hur nära klarar detektorn att skilja på?
+# Jonernas massor: \(1~\text{u}=1,66\cdot10^{-27}~\text{kg}\)
+$ m_{16}=16\cdot1,66\cdot10^{-27}=2,656\cdot10^{-26}~kg
+$ m_{18}=18\cdot1,66\cdot10^{-27}=2,988\cdot10^{-26}~kg
+# Fältets arbete blir rörelseenergi: \(eU=\dfrac{mv^2}{2}\), lös ut \(v\)
+$ v_{16}=\sqrt{\frac{2\cdot1,602\cdot10^{-19}\cdot2000}{2,656\cdot10^{-26}}}\approx1,553\cdot10^5~m/s
+$ v_{18}=\sqrt{\frac{2\cdot1,602\cdot10^{-19}\cdot2000}{2,988\cdot10^{-26}}}\approx1,464\cdot10^5~m/s
+# Den magnetiska kraften är centripetalkraften: \(evB=\dfrac{mv^2}{r}\), lös ut \(r\)
+$ r_{16}=\frac{2,656\cdot10^{-26}\cdot1,553\cdot10^5}{1,602\cdot10^{-19}\cdot0,30}\approx0,0858~m
+$ r_{18}=\frac{2,988\cdot10^{-26}\cdot1,464\cdot10^5}{1,602\cdot10^{-19}\cdot0,30}\approx0,0910~m
+# Efter en halvcirkel är avståndet till ingången \(2r\)
+$ 2\cdot0,0910-2\cdot0,0858=0,0104~m
+a)
+= Avståndet mellan träffpunkterna är 10 mm.
+b)
+# Jämför med detektorns gräns
+$ 10,4~mm\gt3,0~mm
+= Ja, isotoperna kan särskiljas.
+## 4.48
+? Vad gäller för de två krafterna när partikeln går rakt fram? Vilken kraft håller den i cirkelbanan?
+?a Vad gäller för de två krafterna när partikeln går rakt fram?
+?b Vilken fart har partikeln? Vilken kraft håller den i cirkelbanan?
+?c Hur stor massa har partikeln? Hur många atommassenheter är det?
+# Partikeln går rakt fram: \(qE=qvB_1\), lös ut \(v\)
+$ v=\frac{E}{B_1}=\frac{15\cdot10^3}{5,0\cdot10^{-3}}=3,0\cdot10^6~m/s
+a)
+= Partikelns fart är 3,0·10⁶ m/s.
+b)
+# Den magnetiska kraften är centripetalkraften: \(evB_2=\dfrac{mv^2}{r}\), lös ut \(m\)
+$ m=\frac{eB_2r}{v}=\frac{1,602\cdot10^{-19}\cdot0,25\cdot0,25}{3,0\cdot10^6}\approx3,3\cdot10^{-27}~kg
+= Partikelns massa är 3,3·10⁻²⁷ kg.
+c)
+# Den magnetiska kraften är centripetalkraften: \(evB_2=\dfrac{mv^2}{r}\), lös ut \(m\)
+$ m=\frac{eB_2r}{v}=\frac{1,602\cdot10^{-19}\cdot0,25\cdot0,25}{3,0\cdot10^6}\approx3,34\cdot10^{-27}~kg
+# Massan i atommassenheter: \(1~\text{u}=1,66\cdot10^{-27}~\text{kg}\)
+$ \frac{3,34\cdot10^{-27}}{1,66\cdot10^{-27}}\approx2,0
+Protonen har massan 1 u, deuteronen 2 u och alfapartikeln 4 u.
+= Partikeln är en deuteron.
+## 4.50
+? Vad gäller för de två krafterna när jonen går rakt fram? Vilken kraft håller den i halvcirkeln?
+?a Vad gäller för de två krafterna när jonen går rakt fram?
+?b Vilken fart har jonen? Vilken kraft håller den i halvcirkeln?
+?c Hur stor massa har jonen? Vilket av ämnena ligger närmast?
+# Jonen går rakt fram: \(qE=qvB_1\), lös ut \(v\)
+$ v=\frac{E}{B_1}=\frac{12\cdot10^3}{30\cdot10^{-3}}=4,0\cdot10^5~m/s
+a)
+= Jonens fart är 4,0·10⁵ m/s.
+b)
+# Den magnetiska kraften är centripetalkraften: \(qvB_2=\dfrac{mv^2}{r}\), lös ut \(m\)
+Laddningen är \(2e\).
+$ m=\frac{qB_2r}{v}=\frac{2\cdot1,602\cdot10^{-19}\cdot0,25\cdot0,140}{4,0\cdot10^5}\approx2,80\cdot10^{-26}~kg
+# Massan i atommassenheter: \(1~\text{u}=1,66\cdot10^{-27}~\text{kg}\)
+$ \frac{2,80\cdot10^{-26}}{1,66\cdot10^{-27}}\approx17
+= Jonens massa är 17 u.
+c)
+# Den magnetiska kraften är centripetalkraften: \(qvB_2=\dfrac{mv^2}{r}\), lös ut \(m\)
+Laddningen är \(2e\).
+$ m=\frac{qB_2r}{v}=\frac{2\cdot1,602\cdot10^{-19}\cdot0,25\cdot0,140}{4,0\cdot10^5}\approx2,80\cdot10^{-26}~kg
+# Massan i atommassenheter: \(1~\text{u}=1,66\cdot10^{-27}~\text{kg}\)
+$ \frac{2,80\cdot10^{-26}}{1,66\cdot10^{-27}}\approx17
+Helium har massan 4 u, syre 16 u och magnesium 24 u. Syre ligger närmast.
+= Jonen är \(\mathrm{O}^{2+}\).
+## 4.57
+? Vilken kraft håller jonen i cirkelbanan?
+# Den magnetiska kraften är centripetalkraften: \(evB=\dfrac{mv^2}{r}\), lös ut \(r\)
+$ r=\frac{mv}{eB}=\frac{3,32\cdot10^{-26}\cdot1,5\cdot10^5}{1,602\cdot10^{-19}\cdot0,45}\approx0,069~m
+= Radien är 6,9 cm.
+## 3.113
+? Vad gäller för de två krafterna när partiklarna går rakt fram?
+# Partiklarna går rakt fram: \(qE=qvB\), lös ut \(v\)
+Laddningen förkortas bort.
+$ v=\frac{E}{B}=\frac{2,4\cdot10^4}{0,060}=4,0\cdot10^5~m/s
+= Partiklarnas fart är 4,0·10⁵ m/s.
+## 3.114
+? Vad gäller för de två krafterna när jonerna går rakt fram? Vilken av krafterna beror på farten?
+?a Vad gäller för de två krafterna när jonerna går rakt fram?
+?b Hur stor är fältstyrkan? Hur hör den ihop med spänningen?
+?c Vilken av de två krafterna beror på farten?
+a)
+# Jonerna går rakt fram: \(qE=qvB\)
+$ E=vB=2,5\cdot10^5\cdot0,080=2,0\cdot10^4~V/m
+= Den elektriska fältstyrkan är 2,0·10⁴ V/m.
+b)
+# Jonerna går rakt fram: \(qE=qvB\)
+$ E=vB=2,5\cdot10^5\cdot0,080=2,0\cdot10^4~V/m
+# Homogent fält mellan plattor: \(E=\dfrac{U}{d}\), lös ut \(U\)
+$ U=2,0\cdot10^4\cdot0,012=240~V
+= Spänningen mellan plattorna är 240 V.
+c)
+# Jämför krafterna: \(qE\) och \(qvB\)
+Den elektriska kraften beror inte på farten. Den magnetiska kraften är större ju högre farten är. För en snabbare jon är den magnetiska kraften därför störst.
+= Snabbare joner böjs av åt den magnetiska kraftens håll och släpps inte igenom.
+## 3.173
+? Åt vilket håll ska tummen peka, och åt vilket håll ska fingrarna peka?
+# Högerhandsregeln för en positiv laddning
+Tummen pekar åt höger längs hastigheten och fingrarna ut ur pappret längs fältet. Handflatan är då vänd nedåt.
+= Kraften på protonen verkar nedåt.
+## 3.174
+? Åt vilket håll ska tummen peka, och åt vilket håll ska fingrarna peka?
+# Högerhandsregeln för en positiv laddning
+Tummen pekar uppåt längs hastigheten och fingrarna ut ur pappret längs fältet. Handflatan är då vänd åt höger.
+= Kraften på jonen verkar åt höger.
+## 3.175
+? Åt vilket håll ska tummen peka, och åt vilket håll ska fingrarna peka?
+# Högerhandsregeln för en positiv laddning
+Tummen pekar åt vänster längs hastigheten och fingrarna in i pappret längs fältet. Handflatan är då vänd nedåt.
+= Kraften på alfapartikeln verkar nedåt.
+## 3.176
+? Åt vilket håll ska tummen peka, och åt vilket håll ska fingrarna peka?
+# Högerhandsregeln för en positiv laddning
+Tummen pekar nedåt längs hastigheten och fingrarna in i pappret längs fältet. Handflatan är då vänd åt höger.
+= Kraften på protonen verkar åt höger.
+## 3.177
+? Åt vilket håll verkar kraften på en positiv laddning? Hur blir det för en negativ?
+# Högerhandsregeln för en positiv laddning
+Tummen pekar åt höger längs hastigheten och fingrarna ut ur pappret längs fältet. Handflatan är då vänd nedåt.
+# Elektronen är negativ
+Kraften verkar då åt motsatt håll.
+= Kraften på elektronen verkar uppåt.
+## 3.178
+? Åt vilket håll verkar kraften på en positiv laddning? Hur blir det för en negativ?
+# Högerhandsregeln för en positiv laddning
+Tummen pekar uppåt längs hastigheten och fingrarna ut ur pappret längs fältet. Handflatan är då vänd åt höger.
+# Jonen är negativ
+Kraften verkar då åt motsatt håll.
+= Kraften på jonen verkar åt vänster.
+## 3.179
+? Åt vilket håll verkar kraften på en positiv laddning? Hur blir det för en negativ?
+# Högerhandsregeln för en positiv laddning
+Tummen pekar åt vänster längs hastigheten och fingrarna in i pappret längs fältet. Handflatan är då vänd nedåt.
+# Elektronen är negativ
+Kraften verkar då åt motsatt håll.
+= Kraften på elektronen verkar uppåt.
+## 3.180
+? Åt vilket håll verkar kraften på en positiv laddning? Hur blir det för en negativ?
+# Högerhandsregeln för en positiv laddning
+Tummen pekar nedåt längs hastigheten och fingrarna in i pappret längs fältet. Handflatan är då vänd åt höger.
+# β⁻-partikeln är negativ
+Kraften verkar då åt motsatt håll.
+= Kraften på β⁻-partikeln verkar åt vänster.
+## 3.181
+? Åt vilket håll ska tummen peka, och åt vilket håll ska fingrarna peka?
+# Högerhandsregeln för en positiv laddning
+Tummen pekar ut ur pappret längs hastigheten och fingrarna åt höger längs fältet. Handflatan är då vänd uppåt.
+= Kraften på partikeln verkar uppåt.
+## 3.182
+? Åt vilket håll verkar kraften på en positiv laddning? Hur blir det för en negativ?
+# Högerhandsregeln för en positiv laddning
+Tummen pekar in i pappret längs hastigheten och fingrarna uppåt längs fältet. Handflatan är då vänd åt höger.
+# Partikeln är negativ
+Kraften verkar då åt motsatt håll.
+= Kraften på partikeln verkar åt vänster.
+## 3.183
+? Åt vilket håll ska tummen peka, och åt vilket håll ska fingrarna peka?
+# Högerhandsregeln för en positiv laddning
+Tummen pekar åt höger längs hastigheten och fingrarna uppåt längs fältet. Handflatan är då vänd ut ur pappret.
+= Kraften på protonen verkar ut ur pappret.
+## 3.184
+? Åt vilket håll verkar kraften på en positiv laddning? Hur blir det för en negativ?
+# Högerhandsregeln för en positiv laddning
+Tummen pekar nedåt längs hastigheten och fingrarna åt vänster längs fältet. Handflatan är då vänd in i pappret.
+# Elektronen är negativ
+Kraften verkar då åt motsatt håll.
+= Kraften på elektronen verkar ut ur pappret.
+## 3.312
+? Vilken laddning har elektronen? Vilken vinkel bildar hastigheten med fältet?
+# Magnetisk kraft på en laddning vinkelrätt mot fältet: \(F=evB\)
+$ F=1,602\cdot10^{-19}\cdot3,0\cdot10^6\cdot1,2\cdot10^3\approx5,8\cdot10^{-10}~N
+= Den magnetiska kraften är 5,8·10⁻¹⁰ N.
+## 3.313
+? Vilken del av hastigheten är vinkelrät mot fältet?
+# Magnetisk kraft på en laddning: \(F=evB\sin\alpha\)
+$ F=1,602\cdot10^{-19}\cdot50\cdot10^3\cdot45\cdot10^{-3}\cdot\sin72^\circ\approx3,4\cdot10^{-16}~N
+= Den magnetiska kraften är 3,4·10⁻¹⁶ N.
+## 3.314
+? Vilken laddning har en kloridjon?
+# Magnetisk kraft på en laddning vinkelrätt mot fältet: \(F=evB\)
+Kloridjonen har laddningen \(-e\).
+$ F=1,602\cdot10^{-19}\cdot0,15\cdot0,20\approx4,8\cdot10^{-21}~N
+= Kraften på jonen är 4,8·10⁻²¹ N.
+## 3.315
+? Vilka storheter bestämmer den magnetiska kraften på elektronen?
+# Magnetisk kraft på en laddning vinkelrätt mot fältet: \(F=evB\), lös ut \(B\)
+$ B=\frac{3,2\cdot10^{-13}}{1,602\cdot10^{-19}\cdot5,0\cdot10^6}\approx0,40~T
+= Flödestätheten är 0,40 T.
+## 3.317
+? Hur beror den magnetiska kraften på vinkeln mellan hastigheten och fältet?
+# Magnetisk kraft på en laddning: \(F=evB\sin\alpha\), lös ut \(\sin\alpha\)
+$ \sin\alpha=\frac{4,8\cdot10^{-13}}{1,602\cdot10^{-19}\cdot2,4\cdot10^6\cdot2,5}\approx0,499
+$ \alpha\approx30^\circ
+= Vinkeln α är 30°.
+## 3.318
+? Vilka storheter bestämmer den magnetiska kraften? Hur många coulomb är laddningen?
+# Magnetisk kraft på en laddning vinkelrätt mot fältet: \(F=qvB\)
+$ F=1280\cdot10^{-6}\cdot120\cdot5,0\cdot10^{-5}\approx7,7\cdot10^{-6}~N
+= Den magnetiska kraften är 7,7·10⁻⁶ N.
+## 3.319
+? Hur stor kraft ger den här accelerationen? Vilken kraft är det som verkar?
+# Kraftekvationen: \(F_{\text{res}}=ma\)
+$ F_{\text{res}}=6,64\cdot10^{-27}\cdot1,0\cdot10^{14}=6,64\cdot10^{-13}~N
+# Magnetisk kraft på en laddning vinkelrätt mot fältet: \(F=qvB\), lös ut \(B\)
+Laddningen är \(2e\).
+$ B=\frac{6,64\cdot10^{-13}}{2\cdot1,602\cdot10^{-19}\cdot2,0\cdot10^6}\approx1,04~T
+= Flödestätheten är 1,0 T.
+## 3.320
+? Hur hör rörelseenergin ihop med farten? Vilken kraft håller elektronen i cirkelbanan?
+?a Hur hör rörelseenergin ihop med farten?
+?b Vilken fart har elektronen? Vilken kraft håller den i cirkelbanan?
+# Rörelseenergi: \(E_k=\dfrac{mv^2}{2}\), lös ut \(v\)
+$ v=\sqrt{\frac{2\cdot3,30\cdot10^{-19}}{9,109\cdot10^{-31}}}\approx8,51\cdot10^5~m/s
+a)
+= Elektronens fart är 8,5·10⁵ m/s.
+b)
+# Den magnetiska kraften är centripetalkraften: \(evB=\dfrac{mv^2}{r}\), lös ut \(r\)
+$ r=\frac{mv}{eB}=\frac{9,109\cdot10^{-31}\cdot8,51\cdot10^5}{1,602\cdot10^{-19}\cdot0,235}\approx2,1\cdot10^{-5}~m
+= Banradien är 2,1·10⁻⁵ m.
+## 3.322
+? Hur många joule är rörelseenergin? Vilken fart har elektronen?
+# Från elektronvolt till joule: \(1~\text{eV}=1,602\cdot10^{-19}~\text{J}\)
+$ E_k=5,0\cdot1,602\cdot10^{-19}=8,01\cdot10^{-19}~J
+# Rörelseenergi: \(E_k=\dfrac{mv^2}{2}\), lös ut \(v\)
+$ v=\sqrt{\frac{2\cdot8,01\cdot10^{-19}}{9,109\cdot10^{-31}}}\approx1,33\cdot10^6~m/s
+# Den magnetiska kraften är centripetalkraften: \(evB=\dfrac{mv^2}{r}\), lös ut \(B\)
+$ B=\frac{mv}{er}=\frac{9,109\cdot10^{-31}\cdot1,33\cdot10^6}{1,602\cdot10^{-19}\cdot0,045}\approx1,7\cdot10^{-4}~T
+= Flödestätheten är 0,00017 T.
+## 3.324
+? Hur beror banradien på farten när fältet är detsamma?
+?a Hur beror banradien på farten när fältet är detsamma?
+?b Vilken fart har elektronen i slutet? Hur stor är rörelseenergin före och efter?
+?c Vilken kraft håller elektronen i banan? Vilken fart och radie är kända?
+a)
+# Den magnetiska kraften är centripetalkraften: \(evB=\dfrac{mv^2}{r}\), lös ut \(r\)
+$ r=\frac{mv}{eB}
+# Farten är proportionell mot radien
+$ v=\frac{2,0}{5,0}\cdot1,5\cdot10^7=6,0\cdot10^6~m/s
+= Elektronens fart är 6,0·10⁶ m/s.
+b)
+# Farten är proportionell mot radien: \(r=\dfrac{mv}{eB}\)
+$ v=\frac{2,0}{5,0}\cdot1,5\cdot10^7=6,0\cdot10^6~m/s
+# Rörelseenergi: \(E_k=\dfrac{mv^2}{2}\)
+$ E_1=\frac{9,109\cdot10^{-31}\cdot(1,5\cdot10^7)^2}{2}\approx1,025\cdot10^{-16}~J
+$ E_2=\frac{9,109\cdot10^{-31}\cdot(6,0\cdot10^6)^2}{2}\approx0,164\cdot10^{-16}~J
+# Minskningen i elektronvolt
+$ \frac{(1,025-0,164)\cdot10^{-16}}{1,602\cdot10^{-19}}\approx540~eV
+= Rörelseenergin har minskat med 0,54 keV.
+c)
+# Den magnetiska kraften är centripetalkraften: \(evB=\dfrac{mv^2}{r}\), lös ut \(B\)
+$ B=\frac{mv}{er}=\frac{9,109\cdot10^{-31}\cdot1,5\cdot10^7}{1,602\cdot10^{-19}\cdot0,050}\approx1,7\cdot10^{-3}~T
+= Flödestätheten är 0,0017 T.
+## 3.325
+? Vilken fart har protonen i P och i Q? Hur hör farten ihop med banradien?
+# Den magnetiska kraften är centripetalkraften: \(evB=\dfrac{mv^2}{r}\), lös ut \(v\)
+$ v_P=\frac{eBr}{m}=\frac{1,602\cdot10^{-19}\cdot0,010\cdot10,0\cdot10^{-3}}{1,673\cdot10^{-27}}\approx9576~m/s
+$ v_Q=\frac{1,602\cdot10^{-19}\cdot0,010\cdot8,5\cdot10^{-3}}{1,673\cdot10^{-27}}\approx8139~m/s
+# Rörelseenergi: \(E_k=\dfrac{mv^2}{2}\)
+$ E_P=\frac{1,673\cdot10^{-27}\cdot9576^2}{2}\approx7,67\cdot10^{-20}~J
+$ E_Q=\frac{1,673\cdot10^{-27}\cdot8139^2}{2}\approx5,54\cdot10^{-20}~J
+# Förlusten i elektronvolt
+$ \frac{(7,67-5,54)\cdot10^{-20}}{1,602\cdot10^{-19}}\approx0,133~eV
+= Protonen har förlorat rörelseenergin 0,13 eV.
+## 3.326
+? Vilken fart får elektronerna av spänningen? Vilken kraft håller dem i cirkelbanan?
+# Fältets arbete blir rörelseenergi: \(eU=\dfrac{mv^2}{2}\), lös ut \(v\)
+$ v=\sqrt{\frac{2\cdot1,602\cdot10^{-19}\cdot154}{9,109\cdot10^{-31}}}\approx7,36\cdot10^6~m/s
+# Den magnetiska kraften är centripetalkraften: \(evB=\dfrac{mv^2}{r}\), lös ut \(B\)
+$ B=\frac{mv}{er}=\frac{9,109\cdot10^{-31}\cdot7,36\cdot10^6}{1,602\cdot10^{-19}\cdot0,193}\approx2,17\cdot10^{-4}~T
+= Flödestätheten är 0,000217 T.
+## 3.327
+? Vilken fart får jonen av spänningen? Vilken kraft håller den i cirkelbanan?
+# Fältets arbete blir rörelseenergi: \(eU=\dfrac{mv^2}{2}\), lös ut \(v\)
+$ v=\sqrt{\frac{2\cdot1,602\cdot10^{-19}\cdot250}{2,50\cdot10^{-26}}}\approx5,66\cdot10^4~m/s
+# Den magnetiska kraften är centripetalkraften: \(evB=\dfrac{mv^2}{r}\), lös ut \(r\)
+$ r=\frac{mv}{eB}=\frac{2,50\cdot10^{-26}\cdot5,66\cdot10^4}{1,602\cdot10^{-19}\cdot0,500}\approx0,0177~m
+= Banradien är 0,0177 m.
+## 3.328
+? Vilken kraft håller alfapartikeln i cirkelbanan? Hur hör farten ihop med rörelseenergin?
+?a Vilken kraft håller alfapartikeln i cirkelbanan?
+?b Vilken fart har alfapartikeln? Hur många joule är en megaelektronvolt?
+?c Hur stor är rörelseenergin i joule? Hur mycket energi får en laddning av en spänning?
+# Den magnetiska kraften är centripetalkraften: \(qvB=\dfrac{mv^2}{r}\), lös ut \(v\)
+$ v=\frac{qBr}{m}=\frac{3,2\cdot10^{-19}\cdot1,5\cdot0,25}{6,64\cdot10^{-27}}\approx1,807\cdot10^7~m/s
+a)
+= Alfapartikelns fart är 1,8·10⁷ m/s.
+b)
+# Rörelseenergi: \(E_k=\dfrac{mv^2}{2}\)
+$ E_k=\frac{6,64\cdot10^{-27}\cdot(1,807\cdot10^7)^2}{2}\approx1,084\cdot10^{-12}~J
+# Från joule till megaelektronvolt: \(1~\text{MeV}=1,602\cdot10^{-13}~\text{J}\)
+$ \frac{1,084\cdot10^{-12}}{1,602\cdot10^{-13}}\approx6,8~MeV
+= Rörelseenergin är 6,8 MeV.
+c)
+# Rörelseenergi: \(E_k=\dfrac{mv^2}{2}\)
+$ E_k=\frac{6,64\cdot10^{-27}\cdot(1,807\cdot10^7)^2}{2}\approx1,084\cdot10^{-12}~J
+# Fältets arbete blir rörelseenergi: \(qU=E_k\), lös ut \(U\)
+$ U=\frac{1,084\cdot10^{-12}}{3,2\cdot10^{-19}}\approx3,4\cdot10^6~V
+= Det krävs spänningen 3,4 MV.
+## 3.329
+? Vilken fart har protonen i cirkelbanan? Vilken spänning ger den farten?
+# Den magnetiska kraften är centripetalkraften: \(evB=\dfrac{mv^2}{r}\), lös ut \(v\)
+$ v=\frac{eBr}{m}=\frac{1,602\cdot10^{-19}\cdot1,16\cdot8,30\cdot10^{-3}}{1,673\cdot10^{-27}}\approx9,219\cdot10^5~m/s
+# Fältets arbete blir rörelseenergi: \(eU=\dfrac{mv^2}{2}\), lös ut \(U\)
+$ U=\frac{1,673\cdot10^{-27}\cdot(9,219\cdot10^5)^2}{2\cdot1,602\cdot10^{-19}}\approx4440~V
+= Accelerationsspänningen är 4 440 V.
+## 3.330
+? Hur beror banradien på farten? Hur beror farten på massan när rörelseenergin är densamma?
+# Rörelseenergi: \(E_k=\dfrac{mv^2}{2}\), lös ut \(v\)
+$ v=\sqrt{\frac{2E_k}{m}}
+# Den magnetiska kraften är centripetalkraften: \(evB=\dfrac{mv^2}{r}\), lös ut \(r\)
+$ r=\frac{mv}{eB}=\frac{\sqrt{2mE_k}}{eB}
+# Radien är proportionell mot \(\sqrt{m}\)
+Energin, laddningen och fältet är lika för båda.
+$ \frac{r_p}{r_e}=\sqrt{\frac{1,673\cdot10^{-27}}{9,109\cdot10^{-31}}}\approx43
+= Protonens banradie är 43 gånger så stor som elektronens.
+## 3.331
+? Hur beror banradien på massan och spänningen?
+# Fältets arbete blir rörelseenergi: \(qU=\dfrac{mv^2}{2}\), lös ut \(v\)
+$ v=\sqrt{\frac{2qU}{m}}
+# Den magnetiska kraften är centripetalkraften: \(qvB=\dfrac{mv^2}{r}\), lös ut \(r\)
+$ r=\frac{mv}{qB}=\frac{1}{B}\sqrt{\frac{2mU}{q}}
+# Lös ut massan
+$ m=\frac{qB^2r^2}{2U}
+# Jämför partiklarna
+Laddningen och fältet är lika för båda och förkortas bort.
+$ \frac{m_A}{m_B}=\frac{R^2}{U}\cdot\frac{3U}{(2R)^2}=\frac{3}{4}
+= Förhållandet är \(\dfrac{3}{4}\).
+## 3.332
+? Vilken kraft håller protonen i cirkelbanan? Hur långt rör den sig på ett varv?
+?a Vilken kraft håller protonen i cirkelbanan?
+?b Hur stor är banradien? Hur långt rör sig protonen på ett varv?
+# Den magnetiska kraften är centripetalkraften: \(evB=\dfrac{mv^2}{r}\), lös ut \(r\)
+$ r=\frac{mv}{eB}=\frac{1,673\cdot10^{-27}\cdot5,0\cdot10^5}{1,602\cdot10^{-19}\cdot0,67}\approx7,79\cdot10^{-3}~m
+a)
+= Banradien är 0,0078 m.
+b)
+# Omloppstiden: \(T=\dfrac{2\pi r}{v}\)
+$ T=\frac{2\pi\cdot7,79\cdot10^{-3}}{5,0\cdot10^5}\approx9,8\cdot10^{-8}~s
+= Omloppstiden är 9,8·10⁻⁸ s.
+## 3.333
+? Vilken energi får jonen av spänningen? Vilken kraft håller den i cirkelbanan?
+?a Vilken energi får jonen av spänningen? Vilken laddning har den?
+?b Vilken fart har jonen? Vilken kraft håller den i cirkelbanan?
+?c Hur stor är banradien? Hur långt rör sig jonen på ett varv?
+# Fältets arbete blir rörelseenergi: \(qU=\dfrac{mv^2}{2}\), lös ut \(v\)
+Laddningen är \(2e\).
+$ v=\sqrt{\frac{2\cdot2\cdot1,602\cdot10^{-19}\cdot2700}{6,64\cdot10^{-27}}}\approx5,10\cdot10^5~m/s
+a)
+= Jonens fart är 5,1·10⁵ m/s.
+b)
+# Den magnetiska kraften är centripetalkraften: \(qvB=\dfrac{mv^2}{r}\), lös ut \(r\)
+$ r=\frac{mv}{qB}=\frac{6,64\cdot10^{-27}\cdot5,10\cdot10^5}{2\cdot1,602\cdot10^{-19}\cdot0,340}\approx0,031~m
+= Banradien är 0,031 m.
+c)
+# Den magnetiska kraften är centripetalkraften: \(qvB=\dfrac{mv^2}{r}\), lös ut \(r\)
+$ r=\frac{mv}{qB}=\frac{6,64\cdot10^{-27}\cdot5,10\cdot10^5}{2\cdot1,602\cdot10^{-19}\cdot0,340}\approx0,0311~m
+# Omloppstiden: \(T=\dfrac{2\pi r}{v}\)
+$ T=\frac{2\pi\cdot0,0311}{5,10\cdot10^5}\approx3,8\cdot10^{-7}~s
+= Ett varv tar 3,8·10⁻⁷ s.
+## 3.335
+? Vilken del av hastigheten ger en magnetisk kraft? Vad händer med den andra delen?
+?a Vilken del av hastigheten är vinkelrät mot fältet?
+?b Hur långt rör sig elektronen längs fältet under ett varv?
+# Den del av hastigheten som är vinkelrät mot fältet
+$ v_{\text{vinkelrätt}}=3,0\cdot10^6\cdot\sin45^\circ\approx2,12\cdot10^6~m/s
+# Den vinkelräta delen ger en cirkelrörelse: \(evB=\dfrac{mv^2}{r}\), lös ut \(r\)
+$ r=\frac{9,109\cdot10^{-31}\cdot2,12\cdot10^6}{1,602\cdot10^{-19}\cdot0,23}\approx5,24\cdot10^{-5}~m
+a)
+= Spiralens radie är 5,2·10⁻⁵ m.
+b)
+# Tiden för ett varv: \(T=\dfrac{2\pi r}{v}\)
+$ T=\frac{2\pi\cdot5,24\cdot10^{-5}}{2,12\cdot10^6}\approx1,55\cdot10^{-10}~s
+# Längs fältet är hastigheten konstant: \(s=vT\)
+$ v_{\text{längs}}=3,0\cdot10^6\cdot\cos45^\circ\approx2,12\cdot10^6~m/s
+$ s=2,12\cdot10^6\cdot1,55\cdot10^{-10}\approx3,3\cdot10^{-4}~m
+= Avståndet mellan två varv är 0,00033 m.
+## 3.484
+? Vilken laddning har elektronen? Vilka storheter bestämmer kraften?
+# Magnetisk kraft på en laddning vinkelrätt mot fältet: \(F=evB\)
+$ F=1,602\cdot10^{-19}\cdot2,0\cdot10^6\cdot0,050\approx1,6\cdot10^{-14}~N
+= Kraften på elektronen är 1,6·10⁻¹⁴ N.
+## 3.485
+? Vilken laddning har protonen? Vilka storheter bestämmer kraften?
+# Magnetisk kraft på en laddning vinkelrätt mot fältet: \(F=evB\)
+$ F=1,602\cdot10^{-19}\cdot3,0\cdot10^5\cdot0,20\approx9,6\cdot10^{-15}~N
+= Kraften på protonen är 9,6·10⁻¹⁵ N.
+## 3.486
+? Vilken kraft håller protonen i cirkelbanan?
+# Den magnetiska kraften är centripetalkraften: \(evB=\dfrac{mv^2}{r}\), lös ut \(r\)
+$ r=\frac{mv}{eB}=\frac{1,673\cdot10^{-27}\cdot1,0\cdot10^6}{1,602\cdot10^{-19}\cdot0,50}\approx0,021~m
+= Banans radie är 0,021 m.
+## 3.487
+? Vilken kraft håller elektronen i cirkelbanan? I vilken enhet ska flödestätheten vara?
+# Den magnetiska kraften är centripetalkraften: \(evB=\dfrac{mv^2}{r}\), lös ut \(r\)
+$ r=\frac{mv}{eB}=\frac{9,109\cdot10^{-31}\cdot5,0\cdot10^6}{1,602\cdot10^{-19}\cdot2,0\cdot10^{-3}}\approx0,014~m
+= Banans radie är 0,014 m.
+## 3.488
+? Hur stor vinkel är det mellan hastigheten och fältet?
+# Magnetisk kraft på en laddning: \(F=evB\sin\alpha\)
+Hastigheten är parallell med fältet. Vinkeln är 0°, och \(\sin0^\circ=0\).
+= Den magnetiska kraften på protonen är noll.
+## 3.489
+? Vilken vinkel har kraften mot rörelseriktningen?
+# Kraften är alltid vinkelrät mot hastigheten
+Den ändrar elektronens riktning men uträttar inget arbete.
+= Farten ändras inte.
+## 3.490
+? Vad gäller för de två krafterna när partiklarna går rakt fram?
+# Partiklarna går rakt fram: \(qE=qvB\), lös ut \(v\)
+Laddningen förkortas bort.
+$ v=\frac{E}{B}=\frac{4,0\cdot10^4}{0,020}=2,0\cdot10^6~m/s
+= Partiklarnas fart är 2,0·10⁶ m/s.
+## 3.491
+? Åt vilket håll ska tummen peka, och åt vilket håll ska fingrarna peka?
+# Högerhandsregeln för en positiv laddning
+Tummen pekar uppåt längs hastigheten och fingrarna ut ur bilden längs fältet. Handflatan är då vänd åt höger.
+= Kraften på jonen verkar åt höger.
+## 3.534
+? Vilket avstånd i figuren är banradien? Hur kan jonens fart bestämmas ur spänningen och ur banan?
+# Banradien är halva avståndet till detektorn
+$ r=\frac{16,6}{2}=8,3~cm
+# Den magnetiska kraften är centripetalkraften: \(qvB=\dfrac{mv^2}{r}\), lös ut \(v\)
+$ v=\frac{qBr}{m}
+# Fältets arbete blir rörelseenergi: \(qU=\dfrac{mv^2}{2}\)
+Sätt in uttrycket för farten och lös ut massan. Laddningen är \(2e\).
+$ qU=\frac{q^2B^2r^2}{2m}
+$ m=\frac{qB^2r^2}{2U}
+$ m=\frac{2\cdot1,602\cdot10^{-19}\cdot0,30^2\cdot0,083^2}{2\cdot1500}\approx6,62\cdot10^{-26}~kg
+# Massan i atommassenheter: \(1~\text{u}=1,66\cdot10^{-27}~\text{kg}\)
+$ \frac{6,62\cdot10^{-26}}{1,66\cdot10^{-27}}\approx40
+= Jonens massa är 40 u.

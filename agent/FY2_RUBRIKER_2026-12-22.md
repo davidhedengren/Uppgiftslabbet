@@ -28,6 +28,8 @@ Kvalitetslyftet fas 5, påbörjat 2026-12-22 (Claude Code). 1 471 av 1 928 facit
 | Kast i elfält (`kast_elfalt`) | 33 | 2026-12-22 |
 | Magnetism (`magnetism`) | 39 | 2026-12-22 |
 | Örsted (`orsted`) | 43 | 2026-12-22 |
+| Laddade partiklar (`laddade_partiklar`) | 80 | 2026-12-22 |
+| Jordens magnetfält (`jordens_magnetfalt`) | 39 | 2026-12-22 |
 
 ## Ronder
 
@@ -87,6 +89,15 @@ Kvalitetslyftet fas 5, påbörjat 2026-12-22 (Claude Code). 1 471 av 1 928 facit
 - Sambandet \(B=\dfrac{\mu_0I}{2\pi r}\) skrivs likadant i alla facit.
 - De oavslutade ledtrådarna i 3.27 och 3.39 är ersatta.
 
+### Rond 8, 2026-12-22
+
+- Cirkelbanorna börjar alltid med att den magnetiska kraften är centripetalkraften. Hastighetsfiltren börjar med \(qE=qvB\).
+- I facit om masspektrometrar räknas farten och radien ut var för sig i stället för med en färdig formel.
+- För negativa laddningar bestäms riktningen först för en positiv laddning och vänds sedan.
+- Facit i 3.54 och 4.16 innehöll textstycken från andra områden (kollisioner och fotoner). De är borttagna.
+- 3.443 och 3.538 hade samma svar som 3.508 och 3.511 och har fått nya tal.
+- Två äldre tester är anpassade till de nya ledtrådarna och facitformatet. Reglerna de kontrollerar gäller fortfarande.
+
 ## Kvar att göra
 
-- 796 facit utan rubriker.
+- 677 facit utan rubriker.
