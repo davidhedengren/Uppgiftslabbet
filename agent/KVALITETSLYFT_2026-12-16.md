@@ -519,3 +519,5 @@ Bilderna visar dagens vy bredvid förslaget. Lokala tester av Uppgiftslabbet e86
 2026-12-22, Claude. Fas 5, [Ma4, rubriker och formler i facit](MA4_RUBRIKER_2026-12-21.md), rond 8. 74 facit i produktregeln och förändringshastigheter. 8 dubbletter har nya tal, och ett felaktigt värde i 3.536 är rättat. 505 facit i Ma4 återstår.
 
 2026-12-22, Claude. Fas 5, [Ma4, rubriker och formler i facit](MA4_RUBRIKER_2026-12-21.md), rond 9. 98 facit i cirkelsektorn, areor mellan kurvor och integraler och areor. 15 facit har fått en graf. 19 dubbletter har nya tal. Svarsformen står nu bara i instruktionen på 36 kort. 407 facit i Ma4 återstår.
+
+2026-12-22, Claude. Fas 5, [Ma4, rubriker och formler i facit](MA4_RUBRIKER_2026-12-21.md), rond 10. 78 facit i sneda asymptoter, kvotregeln och olika grafer. 13 facit har fått en graf, och 9 dubbletter har nya tal. 329 facit i Ma4 återstår.

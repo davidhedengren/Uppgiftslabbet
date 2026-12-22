@@ -1,4 +1,4 @@
-r"""Ma4: svarsformen ("med tre decimaler") stod i uppgiftstexten på 35 kort. Den ska bara stå i kgInstruktion (CLAUDE.md).
+r"""Ma4: svarsformen ("med tre decimaler") stod i uppgiftstexten på 40 kort. Den ska bara stå i kgInstruktion (CLAUDE.md).
 
   python -X utf8 tools/ma4-svarsform-2026-12-22.py [--skriv]
 """
@@ -10,6 +10,7 @@ from kortbyte import Kortbyte  # noqa: E402
 
 TRE, TVÅ = 'Avrunda till tre decimaler.', 'Avrunda till två decimaler.'
 BORT = [(' med tre decimaler', '')]
+RV = (r'<p>Ange \(R\) exakt och \(v\) med en decimal.</p>', '')
 INTEGRAL = [(r'\,dx\]</p><p>med tre decimaler.</p>', r'\,dx.\]</p>')]
 # id: (byten i t, kgInstruktion). None: delarna har redan sina instruktioner
 FORM = {
@@ -50,8 +51,14 @@ FORM = {
     '4.626': ([(', med tre decimaler', '')], TRE),
     '4.627': (INTEGRAL, TRE),
     '4.628': ([], TRE),  # saknade instruktion helt
+    '1.81': ([RV], None),
+    '1.131': ([RV], None),
+    '2.564': ([(r' Ange \(x\) i grader med en decimal.', '')], r'Ange \(x\) i grader. Avrunda till en decimal.'),
+    '2.594': ([(' Ange vinkeln med en decimal.', '')], 'Avrunda vinkeln till en decimal.'),
+    '3.59': ([(' Svara både exakt och med en decimal.', '')], 'Svara både exakt och avrundat till en decimal.'),
 }
-DELAR = {'3.258': {0: 'Avrunda till fyra decimaler.'}, '4.331': {0: TRE, 1: TRE}}
+EN = r'Svara exakt för \(R\). Avrunda \(v\) till en decimal.'
+DELAR = {'1.81': dict.fromkeys(range(4), EN), '1.131': dict.fromkeys(range(2), EN), '3.258': {0: 'Avrunda till fyra decimaler.'}, '4.331': {0: TRE, 1: TRE}}
 
 k = Kortbyte('mato2')
 for uid, (byten, instruktion) in FORM.items():
@@ -63,8 +70,10 @@ for uid, (byten, instruktion) in FORM.items():
     for a, b in byten:
         q['t'] = q['t'].replace(a, b)
         assert a not in q['t'], uid
+        if 'spelIntro' in q:
+            q['spelIntro'] = q['spelIntro'].replace(a, b)
     text = q['t'].split('<svg')[0] + q['t'].split('</svg>')[-1]
-    assert 'decimaler' not in text, uid
+    assert 'decimal' not in text, uid
     if instruktion:
         q['kgInstruktion'] = instruktion
     k.byt(q)

@@ -407,6 +407,20 @@ FACIT = {
     '4.177': uppstallning([1, 0, -7, 6], [1, -1]),
     '4.182': uppstallning([6, 1, -10, 4], [2, -1]),
     '4.266': uppstallning([1, 0, 2, 5], [1, -1]),
+    # Sneda asymptoter, kvotregeln och olika grafer
+    '2.461': grenar(lambda x: x + 1 + 4 / (x + 1), (-8, 6), (-12, 12), 2, 4, 'Kurvan och de streckade asymptoterna x = −1 och y = x + 1.', [-1], [(1, 1)]),
+    '2.155': grenar(lambda x: 3 * x - 1 + 2 / (x + 1), (-5, 4), (-16, 12), 1, 4, 'Kurvan och de streckade asymptoterna x = −1 och y = 3x − 1.', [-1], [(3, -1)]),
+    '2.496': grenar(lambda x: x + 1 + 3 / (x - 1), (-6, 8), (-8, 12), 2, 4, 'Kurvan och de streckade asymptoterna x = 1 och y = x + 1. Kurvan skär inte den sneda asymptoten.', [1], [(1, 1)]),
+    '2.572': grenar(lambda x: x + 3 + 1 / (x + 2), (-7, 3), (-4, 6), 1, 2, 'Kurvan och de streckade asymptoterna x = −2 och y = x + 3. Kurvan skär inte den sneda asymptoten.', [-2], [(1, 3)]),
+    '2.623': grenar(lambda x: x + 1 + 1 / (x - 2), (-4, 8), (-4, 10), 2, 2, 'Kurvan ligger över den sneda asymptoten y = x + 1 till höger om x = 2 och under den till vänster.', [2], [(1, 1)]),
+    '2.625': grenar(lambda x: x + (x - 4) / (x * x + 1), (-4, 8), (-6, 8), 2, 2, 'Kurvan skär sin sneda asymptot y = x i punkten (4, 4).', [], [(1, 0)], [(4, 4, '(4, 4)', 8, 16)]),
+    '2.103': grenar(log, (-1, 6), (-4, 3), 1, 1, 'Grafen till y = ln x går genom (1, 0) och närmar sig y-axeln.', punkter=[(1, 0, '(1, 0)', 6, 18)], fran=0),
+    '2.487': grenar(lambda x: exp(-x * x), (-3, 3), (0, 1.2), 1, .2, 'Klockformad kurva med maximipunkten (0, 1).', punkter=[(0, 1, '(0, 1)', 8, -6)]),
+    '2.488': grenar(lambda x: x * exp(-x), (0, 5), (0, .5), 1, .1, 'Grafen till f startar i origo, har maximum för x = 1 och går sedan mot 0.', punkter=[(1, exp(-1), '(1; 1/e)', 4, -8)], fran=0),
+    '2.571': grenar(lambda x: x * log(x), (0, 2), (-.5, 1.5), .5, .5, 'Grafen till f har sin minimipunkt för x = 1/e.', punkter=[(exp(-1), -exp(-1), '(1/e; −1/e)', 6, 16)], fran=0),
+    '2.582': grenar(lambda x: exp(x) / x, (0, 4), (0, 12), 1, 2, 'Grafen till f har sin minimipunkt för x = 1.', punkter=[(1, exp(1), '(1; e)', 0, 18)], fran=0),
+    '2.569': grenar(lambda x: x / (x * x + 4), (-10, 10), (-.3, .3), 2, .15, 'Grafen till f har maximum för x = 2 och minimum för x = −2 och går mot 0 långt ut.', punkter=[(2, .25, '(2; 0,25)', 6, -6)]),
+    '2.581': grenar(lambda x: (x * x - 3) / (x - 2), (-4, 8), (-6, 12), 2, 2, 'Grafen till f med asymptoterna x = 2 och y = x + 2, maximipunkten (1, 2) och minimipunkten (3, 6).', [2], [(1, 2)], [(1, 2, '(1, 2)', -34, 20), (3, 6, '(3, 6)', -4, -12)]),
     # Areor mellan grafer
     '3.01': omrade(lambda x: 3 ** .5 * cos(x), sin, 0, pi / 2, (0, 2), (0, 2), .5, .5, 'Kurvorna y = √3 cos x och y = sin x med områdena på var sida om skärningen vid x = π/3 skuggade.', (0, pi / 2)),
     '3.240': omrade(lambda x: exp(-x), lambda x: x / 4, 0, 1.2022, (0, 3), (0, 1), .5, .2, 'Området mellan y-axeln, kurvan y = e⁻ˣ och linjen y = 0,25x är skuggat.'),
@@ -484,6 +498,9 @@ FACIT = {
 }
 
 NYA = {
+    # 2.128 hade svaret utskrivet i figuren. I 2.232 låg etiketterna över kurvan
+    '2.128': grenar(lambda x: 2 * x + 3 + 6 / (x - 1), (-6, 6), (-12, 18), 2, 6, 'Graf till en rationell funktion med en lodrät och en sned asymptot', [1], [(2, 3)]),
+    '2.232': grenar(lambda x: 2 * x + 1 + 3 / (x - 1), (-5, 5), (-10, 12), 1, 2, 'Funktionsgraf med en lodrät och en sned asymptot', [1], [(2, 1)]),
     # 4.31 och 4.38 visade den nya triangeln
     '4.31': talplan(5, former=[('månghörning', [(0, 0), (2, 0), (0, 2)], BLÅ)], ytter=5, namn='Triangel i det komplexa talplanet med hörnen 0, 2 och 2i'),
     '4.38': talplan(5, former=[('månghörning', [(0, 0), (2, 0), (0, 2)], BLÅ)], ytter=5, namn='Triangel i det komplexa talplanet med hörnen 0, 2 och 2i'),
@@ -713,6 +730,21 @@ TEXT |= {
     '4.426': [(r'Beskriv området \(|z-1|≤2\) och avgör om punkten 2+2i tillhör', r'Beskriv området \(|z+2|\le3\) och avgör om punkten \(2i\) tillhör')],
     '4.427': [('|z|=5', '|z|=13'), (r'\operatorname{Re}z=3', r'\operatorname{Re}z=5')],
     '4.428': [('som har lika långt till 2 och 2i är', r'som ligger lika långt från \(4\) som från \(2i\) är')],
+    # Kvotregeln och sneda asymptoter: samma funktion på två eller tre kort
+    '2.155': [(r'\frac{2x^2+x+1}{x-1}', r'\frac{3x^2+2x+1}{x+1}')],
+    '2.414': [(r'\frac{x^2+3x+5}{x+1}', r'\frac{x^2+7x+5}{x+3}')],
+    '2.415': [(r'\frac{2x^2-x+4}{x-2}', r'\frac{3x^2-x+2}{x-2}')],
+    '2.572': [(r'\dfrac{x^2+3x+1}{x+1}', r'\dfrac{x^2+5x+7}{x+2}')],
+    '2.434': [(r'\frac{x^2+1}{x}', r'\frac{x^3+4}{x}')],
+    '2.80': [(r'\dfrac{x^2+1}{x}', r'\dfrac{x^2+3}{x+1}')],
+    '2.89': [(r'\frac{\sin x}{1+\cos x}', r'\frac{\cos x}{1+\sin x}')],
+    '2.102': [(r'\frac{\sin x}{x}', r'\frac{\cos x}{x}'), (r'\frac{x^2}{e^x}', r'\frac{x^3}{e^x}'), (r'\frac{\ln x}{x}', r'\frac{\ln x}{x^2}')],
+    '2.413': [('f(x)=(x^2+1)/(x+1)', r'f(x)=\frac{x^2+5}{x+1}'), ("f'(2)", "f'(1)")],
+    # Bråk som stod med snedstreck
+    '2.460': [('f(x)=(2x+1)/(x-3)', r'f(x)=\frac{2x+1}{x-3}')],
+    '2.461': [('f(x)=(x^2+2x+5)/(x+1)', r'f(x)=\frac{x^2+2x+5}{x+1}')],
+    '2.462': [('f(x)=(x^2-4)/(x-2)', r'f(x)=\frac{x^2-4}{x-2}'), ('asymptoten x=2', r'asymptoten \(x=2\)'), ('nära x=2.', r'nära \(x=2\).')],
+    '2.463': [('f(x)=(x^2+ax+b)/(x-2)', r'f(x)=\frac{x^2+ax+b}{x-2}'), ('alla värden på a och b', r'alla värden på \(a\) och \(b\)')],
     # Areor: sin x på 0–π, x och x², x² och 4 − x², kx − x² med arean 9/2 med flera fanns på två till fyra kort var
     '3.01': [(r'\(y=\cos x\)', r'\(y=\sqrt3\cos x\)')],
     '3.56': [(r'\(y=4\) och \(y=x^2\)<br>för \(0\le x\le2\)', r'\(y=9\) och \(y=x^2\)<br>för \(0\le x\le3\)')],

@@ -32,6 +32,9 @@ Arbetssättet är detsamma som i [Ma3c](MA3_RUBRIKER_2026-12-21.md).
 | Cirkelsektorn (`cirkelsektorn`) | 32 | 2026-12-22 |
 | Areor mellan kurvor (`areor_mellan_kurvor`) | 36 | 2026-12-22 |
 | Integraler och areor (`integraler_areor`) | 30 | 2026-12-22 |
+| Sneda asymptoter (`sneda_asymptoter`) | 27 | 2026-12-22 |
+| Kvotregeln (`kvotregeln`) | 26 | 2026-12-22 |
+| Olika grafer (`olika_grafer`) | 25 | 2026-12-22 |
 | Multiplikation och division i polär form (`mult_div_polar`) | 35 | 2026-12-22 |
 
 ## Fel och ändringar
@@ -123,6 +126,14 @@ Arbetssättet är detsamma som i [Ma3c](MA3_RUBRIKER_2026-12-21.md).
 - Svarsformen (”med tre decimaler”) stod i uppgiftstexten på 35 kort. Den står nu bara i `kgInstruktion`. 4.628 saknade instruktion helt (`tools/ma4-svarsform-2026-12-22.py`).
 - Ledtrådarna i 1.40 och 1.64 hörde till fel metod. 1.118 säger nu ”från siffran 12 till siffran 4 på urtavlan”, eftersom ”klockan 12 till klockan 4” kunde läsas som en tid.
 - Olikheter och intervall som stod som vanlig text i 3.415, 3.416, 3.420, 3.421 och 3.422 är satta som matematik.
+
+### Rond 10, 2026-12-22
+
+- 13 facit har fått en graf. 2.128 hade den sneda asymptotens ekvation utskriven i figuren till uppgiften, och i 2.232 låg etiketterna över kurvan. Båda har nya figurer.
+- Dubbletter med nya tal: 2.80 a, 2.89 c, 2.102 b–d, 2.155, 2.413, 2.414, 2.415, 2.434 och 2.572.
+- 2.437 och 2.434 saknade uträkning helt. 2.413 svarade bara med ett decimaltal.
+- Ledtrådarna till kvotregeln skrev ut formeln på nio kort. Nu frågar de efter delarna.
+- Svarsformen är flyttad till `kgInstruktion` även på 1.81, 1.131, 2.564, 2.594 och 3.59.
 
 ## Kvar att göra
 
