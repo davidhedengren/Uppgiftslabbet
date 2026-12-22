@@ -3734,4 +3734,22 @@ Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är of
 
 Tre tester som inte läser Ma2-banken fallerar på main efter ändringar i andra sessioner: `felrapporter-2026-10-23-1345` (Fy2, ordet magnitud), `ma1-dolda-modeller-2026-11-02` och `ma1-verktyg-2026-10-15`. De är inte åtgärdade här.
 
-Nästa: `koordinatgeometri_problemlosning` 3.268–3.2164.
+Nästa: `koordinatgeometri_problemlosning` 3.268–3.2164, se nedan.
+
+## `koordinatgeometri_problemlosning`, andra delen: 3.268–3.2164
+
+37 uppgifter (`tools/bygg-fas5-ma2-koordgeo-b-2026-12-22.py`). Därmed är området klart: alla 63 uppgifter som behövde arbete är omskrivna.
+
+- Allmänna rubriker (”Arean”, ”Lös”, ”Förenkla”, ”Sidornas längder”) har ersatts av rubriker för just uppgiften. Areaformlerna, avståndsformeln, mittpunktsformeln och Pythagoras sats står utskrivna i rubrikerna.
+- \qquad, \Rightarrow och gathered är borta. I 3.2044 står de tre trianglarna utanför fyrhörningen på var sin rad.
+- Ledtråden i 3.362 sa att basen ligger på \(x\)-axeln, men den ligger på \(y=-1\). Den är rättad.
+- Svaren skriver ”areaenheter” och ”cirka” i stället för ”a.e.”, ”ca” och ”ungefär”.
+- 3.2042 och 3.2114 har fått koordinatfigurer med de givna punkterna. Figurerna ritas med den nya `koordfig` i `tools/fas5_geo_hjalp.py`: mörkt rutnät som syns på papper och en vit platta bakom punktetiketterna.
+- 3.2046 och 3.2043 har ingen figur, eftersom figuren skulle avslöja det som prövas.
+- `ma2-geometri-s2` räknar nu 31 figurer bland 3.2000–3.2052.
+
+Svaren och alternativen är oförändrade.
+
+Kontroller: KG 0 fel, inga för breda rader och inga SVG-varningar i de nya figurerna. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `geometri_problemlosning`.

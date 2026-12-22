@@ -503,3 +503,35 @@ def fig_kordor(tPA, tPB, tPC, tPD, label='Två kordor AB och CD som skär varand
         lv = math.hypot(vx, vy)
         b.append(tt(P[0] + 17 * vx / lv, P[1] + 17 * vy / lv + 5, 'P', 15, halo=True))
     return svg(350, 266, ''.join(b), label)
+
+
+def koordfig(xr, yr, punkter, label, linjer=(), u=28, ytor=(), xtal_nere=False):
+    """Rutnät med axlar. punkter: (x, y, text, dx, dy) i koordinater respektive pixlar.
+    linjer: (x1, y1, x2, y2, färg, streckning). ytor: (lista med hörn, färg). Bredden står som max-width i px.
+    xtal_nere: talen på x-axeln står under rutnätet i stället för under axeln (när figuren går under axeln)."""
+    xmin, xmax = xr
+    ymin, ymax = yr
+    X = lambda x: 30 + (x - xmin) * u  # noqa: E731
+    Y = lambda y: 18 + (ymax - y) * u  # noqa: E731
+    W, H = X(xmax) + 24, Y(ymin) + 26
+    kropp = ''.join(linje(X(x), Y(ymin), X(x), Y(ymax), '#A29EA8', 1.2) for x in range(xmin, xmax + 1))  # mörkt rutnät, syns på papper (felrapport 2026-12-01)
+    kropp += ''.join(linje(X(xmin), Y(y), X(xmax), Y(y), '#A29EA8', 1.2) for y in range(ymin, ymax + 1))
+    kropp += pil(X(xmin), Y(0), X(xmax) + 16, Y(0), INK, 1.5, 8) + pil(X(0), Y(ymin), X(0), Y(ymax) - 12, INK, 1.5, 8)
+    kropp += tt(X(xmax) + 14, Y(0) - 8, 'x', 13, italic=True) + tt(X(0) + 10, Y(ymax) - 4, 'y', 13, italic=True)
+    for x in range(xmin, xmax + 1):
+        if x:
+            kropp += tt(X(x), (Y(ymin) if xtal_nere else Y(0)) + 15, str(x).replace('-', '−'), 11, fill=GRA, halo=True)
+    for y in range(ymin, ymax + 1):
+        if y:
+            kropp += tt(X(0) - 6, Y(y) + 4, str(y).replace('-', '−'), 11, 'end', fill=GRA, halo=True)
+    for hörn, färg in ytor:
+        kropp += polygon([(X(a), Y(b)) for a, b in hörn], fill=färg, stroke=färg, w=2, opacity=0.12)
+    for x1, y1, x2, y2, färg, streck in linjer:
+        kropp += linje(X(x1), Y(y1), X(x2), Y(y2), färg, 2.2, streck)
+    for x, y, text, dx, dy in punkter:
+        bredd = 6.6 * len(text) + 8  # vit platta bakom etiketten, så att rutnätet inte går genom texten
+        kropp += prick(X(x), Y(y)) + (f'<rect x="{X(x) + dx - bredd / 2:.1f}" y="{Y(y) + dy - 13:.1f}" '
+                                      f'width="{bredd:.1f}" height="18" rx="3" fill="#fff"/>')
+        kropp += tt(X(x) + dx, Y(y) + dy, text, 13, bold=True)
+    return svg(round(W), round(H), kropp, label).replace('style="max-width:100%;height:auto"',
+                                                          f'style="width:100%;max-width:{round(W)}px;height:auto"')

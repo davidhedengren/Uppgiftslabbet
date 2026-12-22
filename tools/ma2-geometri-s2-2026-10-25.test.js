@@ -43,7 +43,7 @@ test('Exakta decimalsvar kräver exakthet i frågan',()=>{
 
 test('Flerval och figurer',()=>{
   for(const id of NYA.filter(id=>get(id).svarstyp==='alternativ')){const a=get(id).alternativ,r=a.filter(x=>x.ratt).length;assert.ok(r>=1&&a.length-r>=2,id);if(r===1)assert.equal(a[0].ratt,false,id);}
-  const fig=NYA.filter(id=>/<svg/.test(get(id).t));assert.equal(fig.length,30); // 3.2026 fick figur i fas 5 (2026-12-22)
+  const fig=NYA.filter(id=>/<svg/.test(get(id).t));assert.equal(fig.length,31); // 3.2026 och 3.2042 fick figur i fas 5 (2026-12-22)
   for(const id of fig)for(const svg of get(id).t.match(/<svg[^>]*>/g)){assert.match(svg,/max-width:\d+px/,id);assert.match(svg,/aria-label="[^"]{20,}"/,id);}
   // cirklar ritas ofyllda
   for(const id of fig)for(const c of get(id).t.match(/<circle[^>]*r="(?:[2-9]\d|\d{3})[^>]*>/g)||[])assert.match(c,/fill="none"/,id);

@@ -2600,3 +2600,19 @@ test('koordinatgeometri, problemlösning (3.12–3.205): steglista, formler i ru
   assert.equal((id('3.112').s.match(/<svg/g) || []).length, 1);
   assert.match(id('3.66').s, /Svar:<\/strong> Ja, vinkeln vid B är rät</);
 });
+
+test('koordinatgeometri, problemlösning (3.268–3.2164): steglista, rättad ledtråd i 3.362 och nya figurer', () => {
+  const ids = ['3.268', '3.269', '3.287', '3.288', '3.289', '3.290', '3.319', '3.320', '3.344', '3.362', '3.413', '3.515',
+    '3.663', '3.664', '3.665', '3.666', '3.667', '3.668', '3.669', '3.670', '3.671', '3.673', '3.2041', '3.2042', '3.2043',
+    '3.2044', '3.2045', '3.2046', '3.2107', '3.2108', '3.2109', '3.2110', '3.2111', '3.2112', '3.2113', '3.2114', '3.2164'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.doesNotMatch(q.s, /\\q?quad|aligned|gathered|\\Rightarrow|alltså|ungefär|a\.e\.|\bca\b/i, x);
+    assert.doesNotMatch(q.s, /<p class="facit-rubrik">(Arean|Lös|Kontroll|Förenkla|Sidornas längder|Omkretsen)<\/p>/, x);
+  }
+  assert.doesNotMatch(id('3.362').ledtrad, /x-axeln/);
+  for (const x of ['3.2042', '3.2114']) assert.match(id(x).t, /<svg[^>]*max-width:\d+px/, x);
+  assert.doesNotMatch(id('3.2046').t, /<svg/);
+  assert.doesNotMatch(id('3.515').s, /B\\'/);
+});
