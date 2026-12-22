@@ -4139,3 +4139,5 @@ Fy2, spolar från sidan (2026-12-21). Rita lindningen som spole 1 i 3.97: främr
 [Fy2, figurer i flerdelade uppgifter](FY2_FIGURKORT_2026-12-22.md) (2026-12-22). Granska även banans form och figurens alternativtext. I 1.65 avslöjade den ritade banan svaret i c. Kontrollera hastighetspilens tangent och låt fältkryss lämna plats åt pilar och mått. Se `tools/fy2-figurkort-2026-12-22.test.js`.
 
 [Kraftpilar och fält i Fy2](FY2_KRAFTFALT_2026-12-22.md) (2026-12-22). Rita båda fälten i hastighetsväljaren. Kontrollera partikelns ingångshöjd, banans tangent och cirkelradier vid samma fart respektive samma accelerationsspänning. Håll isär laddningens tecken och beloppet vid kraftberäkningar. Se `tools/fy2-kraftfalt-2026-12-22.test.js`.
+
+2026-12-22. [Fy2 – induktionsfigurer](FY2_INDUKTIONSFIGURER_2026-12-22.md). Visa försöket utan att rita svaret (3.474). Placera magneten mellan bakre och främre halvvarv när den ligger i spolen (3.497). Vid konstant fält och växande slinga ska fältsymbolerna ligga kvar (3.197).
