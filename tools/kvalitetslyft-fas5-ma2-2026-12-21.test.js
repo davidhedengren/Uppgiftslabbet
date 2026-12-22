@@ -988,3 +988,19 @@ test('mer_om_andragradsekvationer (2.1518–2.1549): en beräkning per rad, spec
   assert.equal(omr.length, 71);
   for (const q of omr) assert.doesNotMatch(q.s, /\\Rightarrow|aligned/, q.id);
 });
+
+test('samband_roter_koefficienter (2.22–2.756): rubriker med summa, produkt eller faktorer, 2.756 b avslöjar inte a', () => {
+  const ids = ['2.22', '2.33', '2.63', '2.75', '2.104', '2.114', '2.135', '2.154', '2.163', '2.272', '2.489', '2.490',
+    '2.491', '2.492', '2.610', '2.719', '2.720', '2.756'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'samband_roter_koefficienter', x);
+    const steg = q.s.split('<li>').length - 1;
+    assert.ok(steg >= 2, x);
+    assert.equal((q.s.match(/facit-rubrik/g) || []).length, steg, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\quad|aligned|<strong>\\\(/, x);
+  }
+  const b = id('2.756').s.split('facit-mark">b)')[1];
+  assert.doesNotMatch(b, /19/);
+  assert.match(id('2.154').s, /f\(m-h\)/);
+});

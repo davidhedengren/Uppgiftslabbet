@@ -1429,4 +1429,32 @@ Kontroller:
 
 Området har 71 uppgifter, och alla är omskrivna i fas 5.
 
-Nästa: `samband_roter_koefficienter`.
+Nästa: `samband_roter_koefficienter`, se nedan.
+
+## `samband_roter_koefficienter`, första delen: 2.22–2.756
+
+Området har 68 uppgifter. Den här delen omfattar 18 av dem: 2.22, 2.33, 2.63, 2.75, 2.104, 2.114, 2.135, 2.154,
+2.163, 2.272, 2.489, 2.490, 2.491, 2.492, 2.610, 2.719, 2.720 och 2.756. Byggskript:
+`tools/bygg-fas5-ma2-samband-a-2026-12-22.py`. Svaren är omräknade och oförändrade.
+
+Vad som var fel:
+- Tolv facit var löpande stycken utan rubriker, flera med ⇒ och fet text.
+- 2.154 slutade mitt i en mening.
+- Delfacit b i 2.756 kontrollerade svaret i a.
+
+Vad som ändrades:
+- Varje steg har en rubrik som säger vilket samband som används: faktorerna \((x-r)(x-s)\), rötternas summa
+  \(-p\) eller produkten \(q\).
+- Uppgifter med samma rötter löses på olika sätt:
+  - 2.114 med symmetri kring medelvärdet;
+  - 2.492 med summa och skillnad;
+  - 2.135 och 2.610 med faktorer respektive summa och produkt.
+- 2.154 visar \(f(m+h)=f(m-h)\) steg för steg.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (18 kort).
+- Alla kort visades på mobil och dator. Breda rader i 2.22, 2.154 och 2.610 delades.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel.
+
+Nästa: `samband_roter_koefficienter` 2.792–2.1035.
