@@ -9339,7 +9339,7 @@
 ?c Hur många timmar är 2 dygn? Hur många milliamperetimmar delas på dem?
 
 ## 8.469
-? Motverkar jonernas rörelse elektronernas ström, eller förstärker den den?
+? Motverkar jonernas rörelse elektronernas ström, eller bidrar den till strömmen?
 
 ## 8.575
 ? Hur stor är laddningen vid 2 s och vid 5 s? Hur många sekunder går däremellan?

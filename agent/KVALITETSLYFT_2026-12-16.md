@@ -762,3 +762,5 @@ Bilderna visar dagens vy bredvid förslaget. Lokala tester av Uppgiftslabbet e86
 - 2026-12-22, omgång 22: 30 dubbletter som doldes av olika TeX-skrivsätt (\frac23 mot \frac{2}{3}, \left( mot ( osv.) har fått egna tal: 1 i Fy1, 14 i Ma1, 3 kort (4 delar) i Ma3c och 12 i Ma4. Nytt test jämför alla kort och delkort i sex banker utan hänsyn till TeX-skrivsätt.
 
 2026-12-22, Codex. Fas 5, [Fy2 – fotoner, de Broglie-vågor och atomstruktur](FY2_ATOM_2026-12-22.md). 20 ändrade figurer och tre kortare uppgifter om Bohrs modell.
+
+- 2026-12-22, omgång 23: 62 delfrågor presenterade samma föremål en gång till (”En tråd har resistansen …” direkt efter att tråden beskrivits) eller frågade om ”den” när två apparater nämnts; nu pekar de tillbaka på rätt föremål. 9.66 c säger vad densiteten jämförs med. ”Endast svar krävs” borttaget i 21 kort i Ma1 och Ma3c, tre avbrutna delfrågor i Ma3c avslutade, facitrubriken ”två trianglar triangel … rektangel rektangel” rättad i fyra kort och tio instruktionsrutor i Fy1 upprepar inte längre frågans egna värden. Skript: `tools/delfragor-samma-foremal-…`, `smafel-text-…` och `onodiga-tabellvarden-2026-12-22.py`.

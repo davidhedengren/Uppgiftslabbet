@@ -88068,7 +88068,7 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "b",
-        "fraga": "<p>Ett polynom med reella koefficienter har rötterna \\(2+3i\\) och \\(2-3i\\). Bilda ett andragradspolynom med koefficienten 1 framför \\(x^2\\) som har just dessa två rötter.</p>",
+        "fraga": "<p>Polynomet har också roten \\(2-3i\\). Bilda ett andragradspolynom med koefficienten 1 framför \\(x^2\\) som har just dessa två rötter.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En rot \\(r\\) ger faktorn \\(x-r\\)</p><div class=\"facit-matte\">\\[(x-(2+3i))(x-(2-3i))\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera de konjugerade faktorerna först</p><div class=\"facit-matte\">\\[(x-2-3i)(x-2+3i)=(x-2)^2+9\\]</div><div class=\"facit-matte\">\\[(x-2)^2+9=x^2-4x+13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-4x+13\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
