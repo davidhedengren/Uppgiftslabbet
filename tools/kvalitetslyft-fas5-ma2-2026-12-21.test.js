@@ -1410,3 +1410,13 @@ test('symmetrilinje_extrempunkt (2.08–2.323): kvadratkomplettering och symmetr
   assert.match(id('2.315').s, /Alternativ: kvadratkomplettera/);
   assert.match(id('2.315').s, /<svg /);
 });
+
+test('symmetrilinje_extrempunkt (2.504–2.1071): symmetrilinje och extrempunkt med motivering', () => {
+  for (const x of ['2.504', '2.505', '2.547', '2.548', '2.565', '2.566', '2.612', '2.735', '2.748', '2.1061', '2.1062', '2.1064', '2.1065', '2.1068', '2.1069', '2.1070', '2.1071']) {
+    const q = id(x);
+    assert.equal(q.omr, 'symmetrilinje_extrempunkt', x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\Leftrightarrow|\\q?quad|aligned|[Aa]lltså/, x);
+  }
+  assert.match(id('2.1068').s, /Här är \\\(p=-4\\\) och \\\(q=-5\\\)/);
+});

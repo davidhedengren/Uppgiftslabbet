@@ -2175,4 +2175,23 @@ Detta är kvar:
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `symmetrilinje_extrempunkt` 2.504–2.1072.
+Nästa: `symmetrilinje_extrempunkt` 2.504–2.1072, se nedan.
+
+## `symmetrilinje_extrempunkt`, andra delen: 2.504–2.1071
+
+Den här delen omfattar 17 uppgifter (`tools/bygg-fas5-ma2-symmetrilinje-b-2026-12-22.py`).
+
+Vad som var fel:
+- Facit bestod av stycken utan rubriker eller hade en enda rubrik utan matematikläge.
+- Det fanns ⇒, ⇔, `\quad` och ”alltså”.
+
+Vad som ändrades:
+- Facit har nu steg som säger varför symmetrilinjen eller extrempunkten ligger där den ligger.
+- 2.1068 bestämmer nollställena med pq-formeln, med p och q utskrivna.
+- I 2.1068 står \(-(2^2)\) i stället för \(-2^2\), så att uträkningen inte kan läsas fel.
+
+Uppgiftstexterna är orörda. 2.1063, 2.1066, 2.1067 och 2.1072 hade redan steg och är också orörda. Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `symmetrilinje_extrempunkt` 2.1454–2.1485.
