@@ -2816,3 +2816,17 @@ test('normalfördelning med digitala verktyg (4.13–4.528): μ och σ i rubrike
   assert.deepEqual(id('4.288').rättSvar, [2.41, 0.194]);
   assert.deepEqual(id('4.295').rättSvar, [7.8, 25]);
 });
+
+test('normalfördelning med digitala verktyg (4.529–4.2324): μ, σ och P(...) i rubrikerna, en räkning per rad', () => {
+  const ids = ['4.529', '4.530', '4.2086', '4.2087', '4.2088', '4.2089', '4.2090', '4.2091', '4.2092', '4.2093', '4.2094', '4.2095',
+    '4.2120', '4.2121', '4.2122', '4.2123', '4.2124', '4.2125', '4.2126', '4.2127', '4.2199', '4.2201', '4.2206', '4.2213', '4.2214',
+    '4.2220', '4.2221', '4.2224', '4.2225', '4.2227', '4.2228', '4.2229', '4.2312', '4.2322', '4.2323', '4.2324'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, q.alternativ, (q.spelDelar || []).map(d => [d.s, d.ledtrad, d.alternativ])]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|aligned|gathered|alltså|[Uu]ngefär|dessutom|\bCa\b/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /<li><p>/, x);
+  }
+  assert.match(id('4.2322').s, /P\(50\\le X\\le60\)\\approx23\{,\}56/);
+});

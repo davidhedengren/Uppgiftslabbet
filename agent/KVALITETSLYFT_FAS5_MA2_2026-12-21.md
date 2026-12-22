@@ -3968,4 +3968,18 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
 
-Nästa: `normalfordelning_digitala_verktyg` 4.529–4.2324.
+Nästa: `normalfordelning_digitala_verktyg` 4.529–4.2324, se nedan.
+
+## `normalfordelning_digitala_verktyg`, andra delen: 4.529–4.2324
+
+36 uppgifter (`tools/bygg-fas5-ma2-normaldigital-b-2026-12-22.py`). Därmed är området klart med alla 72 uppgifter.
+
+- Kalkylatorrubrikerna har \(\mu\) och \(\sigma\). 4.2127 har \(2\cdot P(X\ge1{,}5)\) i rubriken, och 4.529 har fått en rubrik.
+- I 4.2322 står andelarna på var sin rad med \(P(40\le X\le50)\) och \(P(50\le X\le60)\). Breda rader i 4.2092 och 4.2228 är uppdelade.
+- 4.2220–4.2229 kallar antalet standardavvikelser från medelvärdet för \(z\). Det definieras med GeoGebras jämförelsefördelning och förklaras i facit, så det står kvar. 4.2199 (95 %-regeln) och 4.2201 (symmetri) behöver inget verktyg och har fortfarande `geogebra: false`.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `linjar_regression` (63).
