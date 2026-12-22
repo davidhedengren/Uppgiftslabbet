@@ -4165,3 +4165,5 @@ Fy2, spolar från sidan (2026-12-21). Rita lindningen som spole 1 i 3.97: främr
 2026-12-22. [Fy1 och Fy2 – helhetsgranskning](FYSIK_HELHET_2026-12-22.md). Lägg gemensamma villkor i samma inledning på varje delkort. Visa bara figurer som stämmer med den aktuella delen. Lägg nödvändiga antaganden i frågan och spara förklaringen till facit. Märk kraftpilar och kontrollera både angreppspunkt och riktning.
 
 2026-12-22. [Pedagogiska lösningsförslag i Fy1 och Fy2](FYSIK_PEDAGOGISKA_FACIT_2026-12-22.md). Skilj på kraftens tecken och storlek. Visa hur en fartändring fås ur impulsen. Behåll oavrundade mellanvärden och visa den slutliga avrundningen direkt, särskilt i 5.814 i Fy1 och 5.332 i Fy2.
+
+2026-12-22. [Fy1 och Fy2 – språk på nivå 1–3](FYSIK_SPRAK_NIVA123_2026-12-22.md). Fråga direkt efter det eleven ska ta reda på. Ange om en fjäders förlängning är total eller tillkommer. Fråga efter att nå gränsen när beräkningen använder likhet. Ange rörelseriktningen när den påverkar tecknet på arbetet.
