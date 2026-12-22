@@ -1110,4 +1110,26 @@ Kontroller:
 
 Området `enkla_andragradsekvationer` är klart: 70 uppgifter, alla omskrivna.
 
-Nästa: `nollproduktmetoden`.
+Nästa: `nollproduktmetoden`, se nedan.
+
+## `nollproduktmetoden`, första delen: 2.122–2.762
+
+Byggskript: `tools/bygg-fas5-ma2-nollproduktmetoden-a-2026-12-22.py`. Området har 66 uppgifter. I den här delen är
+alla 22 omskrivna, och svaren är omräknade och oförändrade.
+
+- Många facit var en enda rad utan rubrik med en ⇒-kedja. Delkorten i 2.123 och 2.256 visade bara den faktoriserade
+  ekvationen utan att lösa den, och inget delkort hade en ledtråd. Nu står nollproduktmetoden i en rubrik och ger en
+  rad per faktor, utbrytningen och konjugatregeln har egna steg, och delkorten har egna ledtrådar.
+- I 2.127, 2.729, 2.749 och 2.750 delar någon med \(x\) eller med en parentes. Där förklarar ett eget steg vilken
+  lösning som försvinner.
+- 2.761 förklarar fallen \(a\lt0\), \(a=0\) och \(a\gt0\) i ett steg i stället för i en punktlista.
+- ”Endast svar krävs.” är borttaget ur 2.762.
+- Ekvationen i 2.729 står på två rader så att den får plats på mobilen.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (38 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel, också `ma2-nollprodukt-2026-12-08`.
+
+Nästa: `nollproduktmetoden` 2.1139–2.1335.

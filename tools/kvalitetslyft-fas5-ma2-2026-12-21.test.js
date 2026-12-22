@@ -794,3 +794,18 @@ test('enkla_andragradsekvationer (2.1500–2.1517): inga aligned-block, egna rub
   }
   assert.match(id('2.1516').s, /Pq-formeln: \\\(k=-\\frac\{p\}\{2\}/);
 });
+
+test('nollproduktmetoden (2.122–2.762): en rad per faktor, utbrytningen i eget steg, delkort som löser ekvationen', () => {
+  const ids = ['2.122', '2.123', '2.124', '2.125', '2.126', '2.127', '2.133', '2.134', '2.151', '2.160', '2.256', '2.519', '2.520',
+    '2.521', '2.531', '2.533', '2.609', '2.729', '2.749', '2.750', '2.761', '2.762'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'nollproduktmetoden', x);
+    const steg = q.s.split('<li>').length - 1;
+    assert.equal((q.s.match(/facit-rubrik/g) || []).length, steg, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\Leftrightarrow|\\quad|<ul>|facit-rubrik">(Kontroll|Faktorisera först)</, x);
+    for (const d of q.spelDelar || []) { assert.ok(d.ledtrad, x + d.del); assert.match(d.s, /Nollproduktmetoden|f\(0\)/, x + d.del); }
+  }
+  assert.doesNotMatch(id('2.762').t, /Endast svar/);
+  assert.match(id('2.729').t, /\\\[=\(x-1\)\(x-2\)\(5-x\)\.\\\]/);
+});
