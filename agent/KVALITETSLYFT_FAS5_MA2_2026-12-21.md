@@ -1507,4 +1507,31 @@ Kontroller:
 
 Området har 68 uppgifter, och alla är omskrivna i fas 5.
 
-Nästa: `andragradsekvationer_tillampningar`.
+Nästa: `andragradsekvationer_tillampningar`, se nedan.
+
+## `andragradsekvationer_tillampningar`, första delen: 2.21–2.288
+
+Området har 75 uppgifter. Den här delen omfattar 14 av dem: 2.21, 2.32, 2.34, 2.61, 2.73, 2.102, 2.113, 2.138, 2.152,
+2.284, 2.285, 2.286, 2.287 och 2.288. Byggskript: `tools/bygg-fas5-ma2-tillampningar-a-2026-12-22.py`. Svaren är
+omräknade och oförändrade.
+
+Vad som var fel:
+- Åtta facit var löpande stycken utan rubriker, med pq-formeln i fet stil och ⇒ i kedjor.
+- Sex facit hade aligned-block och rubriker som ”Beräkna båda rötterna”.
+- 2.21 och 2.61 visade aldrig den förkastade roten.
+
+Vad som ändrades:
+- Varje modell har ett eget steg med figurens mått i rubriken.
+- Den förkastade roten prövas mot situationen, och svaret kontrolleras mot villkoren.
+- 2.286 löses med summa och produkt av sidorna i stället för en bråkekvation.
+- Ledtrådarna i 2.21, 2.34, 2.287 och 2.288 skriver matematik i matematikläge.
+- Rubrikerna ”Pq-formeln” och ”Sätt in p och q”, som de äldre pq-testerna kräver, står kvar. I 2.32 står också
+  ”pq-formeln” (`pq-formeln-2026-11-06`).
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (14 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel.
+
+Nästa: `andragradsekvationer_tillampningar` 2.289–6.19.

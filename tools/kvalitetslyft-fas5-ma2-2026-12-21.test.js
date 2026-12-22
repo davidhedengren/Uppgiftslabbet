@@ -1032,3 +1032,19 @@ test('samband_roter_koefficienter (2.1358–2.1389): inga mallrubriker eller ⇒
   assert.equal(omr.length, 68);
   for (const q of omr) assert.doesNotMatch(q.s, /\\Rightarrow|aligned/, q.id);
 });
+
+test('andragradsekvationer_tillampningar (2.21–2.288): modell, pq och prövning av roten i egna steg', () => {
+  const ids = ['2.21', '2.32', '2.34', '2.61', '2.73', '2.102', '2.113', '2.138', '2.152', '2.284', '2.285', '2.286',
+    '2.287', '2.288'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'andragradsekvationer_tillampningar', x);
+    const steg = q.s.split('<li>').length - 1;
+    assert.ok(steg >= 3, x);
+    assert.equal((q.s.match(/facit-rubrik/g) || []).length, steg, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\quad|aligned|<strong>pq/, x);
+  }
+  for (const x of ['2.21', '2.34', '2.287', '2.288']) assert.match(id(x).ledtrad, /^<p>[^<]*\\\(/, x);
+  for (const x of ['2.21', '2.61']) assert.match(id(x).s, /Två fall/, x);
+  assert.match(id('2.286').s, /x\+y=30/);
+});
