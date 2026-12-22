@@ -1685,5 +1685,28 @@ Vad som ändrades:
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och områdets test
 från 2026-12-09 går igenom.
 
-Nästa: `rotekvationer` 2.1850–2.1869 (2.1860, 2.1867 och 2.1869 ska enligt det äldre testet nämna ”pq-formeln”
-med litet p).
+Nästa: `rotekvationer` 2.1850–2.1869, se nedan.
+
+## `rotekvationer`, fjärde delen: 2.1850–2.1869 (området klart)
+
+Den här delen omfattar 20 uppgifter (`tools/bygg-fas5-ma2-rotekvationer-d-2026-12-22.py`).
+
+Vad som var fel:
+- Mallrubriken \(\sqrt{A}=B\Rightarrow A=B^2\) stod i nästan varje facit.
+- Räkningarna stod i aligned-block.
+- Prövningen saknades i tio av uppgifterna.
+
+Vad som ändrades:
+- Facit har egna steg för att isolera roten, kvadrera, lösa och pröva med siffror, med rubriker för varje uppgift.
+- 2.1866 löses med kvadratrotsmetoden, och 2.1865 och 2.1867 med variabelbyte.
+- ”pq-formeln” står kvar i 2.1860, 2.1867 och 2.1869.
+
+Området har 78 uppgifter, alla omskrivna. Ingen har ⇒, ⇔, aligned, gathered eller ”ungefär”.
+
+För beslut:
+- 2.38 och 2.251 är exakt samma uppgift.
+- 2.475 och 2.722 har samma ekvation.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `funktionsskrivsatt_rep`.

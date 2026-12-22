@@ -1146,3 +1146,15 @@ test('rotekvationer (2.1207–2.1216, 2.1838–2.1849): egna rubriker och prövn
   assert.match(id('2.1215').s, /t=\\sqrt\{x\}/);
   for (const x of ['2.1207', '2.1208', '2.1209', '2.1212', '2.1213']) assert.match(id(x).s, /Pröva/, x);
 });
+
+test('rotekvationer (2.1850–2.1869) och hela området: ingen mallrubrik, aligned eller ⇒', () => {
+  for (let n = 1850; n <= 1869; n++) {
+    const x = '2.' + n, q = id(x);
+    assert.ok((q.s.match(/facit-rubrik/g) || []).length >= 3, x);
+    assert.doesNotMatch(q.s, /\\sqrt\{A\}=B/, x);
+  }
+  for (const x of ['2.1860', '2.1867', '2.1869']) assert.match(id(x).s, /pq-formeln/, x);
+  const omr = bank.filter((q) => q.omr === 'rotekvationer');
+  assert.equal(omr.length, 78);
+  for (const q of omr) assert.doesNotMatch(q.s, /\\Rightarrow|\\iff|aligned|gathered|<strong>pq|ungefär/i, q.id);
+});
