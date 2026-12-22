@@ -1491,3 +1491,14 @@ test('andragradsfunktioner_tillampningar (2.1278–2.1290) och hela området: st
     assert.doesNotMatch(s, /\\Rightarrow|\\iff|aligned|\\q?quad|[Aa]lltså|ungefär|2a\)/, q.id);
   }
 });
+
+test('potensregler (2.172–2.680): potenslagen i rubriken, en lag per steg och egna ledtrådar', () => {
+  for (const x of ['2.172', '2.173', '2.174', '2.187', '2.189', '2.192', '2.224', '2.526', '2.674', '2.675', '2.676',
+    '2.677', '2.678', '2.679', '2.680']) {
+    const q = id(x);
+    assert.equal(q.omr, 'potensregler', x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|aligned|\\q?quad|[Aa]lltså|Svar:<\/strong> et|potenslagarna stegvis|1\/3/, x);
+    assert.doesNotMatch(q.ledtrad, /Försök först skriva om/, x);
+  }
+});

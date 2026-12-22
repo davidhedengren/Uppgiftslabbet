@@ -2325,4 +2325,28 @@ Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten �
 Området är därmed klart: alla 76 uppgifter har specifika rubriker utan aligned, ⇒, ⇔ och \(-\frac{b}{2a}\). Ett områdestest
 låser det.
 
-Nästa: `potensregler`.
+Nästa: `potensregler`, se nedan.
+
+## `potensregler`, första delen: 2.172–2.680
+
+Området har 75 uppgifter. Av dem har 33 facit utan rubriker, eller med ⇒, aligned eller \quad.
+
+Den här delen omfattar 15 uppgifter (`tools/bygg-fas5-ma2-potensregler-a-2026-12-22.py`).
+
+Vad som var fel:
+- Facit var korta stycken utan rubriker, ofta med flera regler på en rad.
+- I 2.174 stod ”Svar: et är”.
+- 2.192 hade en mallmening i stället för en lösning.
+- 2.674–2.680 hade samma allmänna ledtråd.
+- 2.679 räknade med exponenten 1/3.
+
+Vad som ändrades:
+- Rubrikerna skriver nu ut potenslagen som används, och varje steg har en lag.
+- I 2.679 är kubroten ersatt av frågan ”vad blir \(27x^{15}\) upphöjt till 3?” och en kontroll.
+- Ledtrådarna pekar nu på uppgiftens eget första steg.
+
+Uppgiftstexterna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `potensregler` 2.682–2.1805.
