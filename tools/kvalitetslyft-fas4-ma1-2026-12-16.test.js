@@ -24,7 +24,7 @@ const RATT = {
   '2.659': '\\(4{,}5\\le x\\le7\\)',
   '0.1391': 'Bok',
   '0.1398': 'Provbit C',
-  '2.647': '\\(L=160\\cdot(1/2)^{t/2}\\)',
+  '2.647': '\\(L=160\\cdot\\left(\\dfrac{1}{2}\\right)^{t/2}\\)',
   '7.798': '3:1',
   '7.799': '1:80',
 };
@@ -72,16 +72,16 @@ test('Ma1 har inga felaktiga alternativ utan kommentar i spelbara kort', () => {
 test('kommentarerna utgår från tankefelet i just det svaret (stickprov)', () => {
   const k = (id, txt) => ren(uppgift(id).alternativ.find((a) => a.txt === txt).kommentar);
   assert.match(k('2.653', '\\(s=8{,}4-0{,}08t\\)'), /första avläsningen/);
-  assert.match(k('2.653', '\\(s=6{,}0-0{,}8t\\)'), /2,4\/30 = 0,08/);
+  assert.match(k('2.653', '\\(s=6{,}0-0{,}8t\\)'), /\\frac\{2\{,\}4\}\{30\}=0\{,\}08/);
   // Ändrad 2026-12-16 (dubbla förklaringar): felkommentaren upprepar inte längre avrundningen, som den rätta förklarar.
   assert.match(k('2.656', '\\(2{,}35\\le m\\le2{,}45\\)'), /kan inte visas både som 2,4 kg och som 2,5 kg/);
   assert.match(k('2.657', '0,81 cm²'), /9 mm/);
   assert.match(k('2.657', '146,41 cm²'), /121 mm/);
   assert.match(k('2.659', '\\(4{,}5\\le x\\le9\\)'), /9 − 9 = 0/);
   assert.match(k('0.1391', 'Ek'), /50 kr/);
-  assert.match(k('0.1391', 'Ek'), /15 kr\/kg.*16 kr\/kg/);
-  assert.match(k('0.1398', 'Provbit D'), /8\/16 = 0,5/);
+  assert.match(k('0.1391', 'Ek'), /=15\\\) kr\/kg.*=16\\\) kr\/kg/);
+  assert.match(k('0.1398', 'Provbit D'), /\\frac\{8\}\{16\}=0\{,\}5/);
   assert.match(k('2.647', '\\(L=160-40t\\)'), /kvoten som är konstant/);
   assert.match(k('7.798', '2:1'), /54 − 18 = 36/);
-  assert.match(k('7.799', '1:50'), /24 cm/);
+  assert.match(k('7.799', '1:50'), /=24\\\) cm/);
 });
