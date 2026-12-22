@@ -365,7 +365,7 @@ test('Fy2 vagrorelser: 2.628–2.637 räknas om från vågekvationen, s = vt och
   assert.equal(ratt('2.628'), 'Linan är helt rak.');
   assert.match(ratt('2.629'), /^Som före mötet, och de fortsätter/);
   assert.match(ratt('2.632'), /Frekvensen är densamma och våglängden blir kortare/);
-  assert.match(ratt('2.634'), /våglängd är ungefär lika stor som dörröppningen/);
+  assert.match(ratt('2.634'), /^Ljudets våglängd är mycket längre än ljusets/);
 });
 
 test('Ma4 areor_mellan_kurvor: 4.649–4.656 räknas om med numerisk integration', () => {
@@ -643,7 +643,7 @@ test('Ma4 andragradsekv_komplexa: 4.678–4.685 löser rätt ekvationer med komp
   assert.deepEqual(sorterad(q2('4.681').rättSvar), ['3+4*i', '3-4*i']);
   assert.equal(q2('4.682').rättSvar, -rotter(-2, 17)[1]);
   assert.deepEqual(rotter(6, 13), [-3, 2]);
-  assert.match(q2('4.683').alternativ.find((a) => a.ratt).txt, /-3\\pm2i/);
+  assert.match(q2('4.683').alternativ.find((a) => a.ratt).kommentar, /-3\\pm2i/);
   assert.deepEqual(rotter(2, 10), [-1, 3]);
   assert.equal(q2('4.684').alternativ.find((a) => a.ratt).txt, 'A och C');
   assert.equal(rotter(2, q2('4.685').rättSvar)[1], 5);
@@ -699,7 +699,7 @@ test('Ma4 sneda_asymptoter: 2.744–2.751 räknas om med polynomdivision', () =>
   assert.equal(q2('2.749').rättSvar, div([2, 3, 6], -1)[1]);
   assert.equal(q2('2.750').rättSvar, 'y=2x');
   assert.deepEqual(div([1, 0, 0, 1], 1), [[1, 1, 1], 2]);
-  assert.match(q2('2.751').alternativ.find((a) => a.ratt).txt, /^Nej\. Kvoten/);
+  assert.match(q2('2.751').alternativ.find((a) => a.ratt).txt, /^Nej\. Grafen närmar sig en parabel/);
 });
 
 test('Fy2 tidsdilatation: 6.366–6.373 räknas om med Δt = Δt0/√(1 − v²/c²) och tål c = 3,00·10⁸', () => {
@@ -2078,7 +2078,7 @@ test('Fy1 strålning i medicin: 9.805–9.814, bara nivå 1–2 enligt lärarens
   assert.equal(qm('9.813').rättSvar, 9);
   const ratt = (id) => qm(id).alternativ.find((a) => a.ratt).txt;
   assert.equal(ratt('9.805'), 'Område A');
-  assert.match(ratt('9.806'), /^Bly absorberar/);
+  assert.match(ratt('9.806'), /^Blyet absorberar/);
   assert.match(ratt('9.808'), /^Barium absorberar/);
   assert.match(ratt('9.812'), /rakt underifrån/);
   assert.equal(ratt('9.814'), 'Röntgen, CT och PET');
@@ -2305,7 +2305,7 @@ test('Fy1 strålning möter materia, andra omgången: 9.865–9.874, sju på niv
   assert.equal(qs('9.873').rättSvar, 430);
   const ratt = (id) => qs(id).alternativ.find((a) => a.ratt).txt;
   assert.match(ratt('9.866'), /^Metall absorberar/);
-  assert.match(ratt('9.867'), /^Avståndet till källan/);
+  assert.match(ratt('9.867'), /när avståndet är större/);
   assert.match(ratt('9.870'), /^Den joniserar gasen/);
 });
 
@@ -2407,7 +2407,7 @@ test('Fy1 sönderfall: 9.895–9.904, sex på nivå 1 och fyra på nivå 2 (2026
   const ratt = (id) => qb(id).alternativ.find((a) => a.ratt).txt;
   assert.equal(ratt('9.895'), 'kol-14');
   assert.match(ratt('9.897'), /\{\}\^\{90\}_\{39\}\\mathrm\{Y\}\+e\^-\+\\bar\\nu/);
-  assert.match(ratt('9.898'), /förintas/);
+  assert.match(ratt('9.898'), /två gammafotoner bildas/);
   assert.equal(ratt('9.899'), 'Med beta-plus');
   assert.match(ratt('9.901'), /antineutrino/);
 });
@@ -2436,8 +2436,8 @@ test('Fy1 Coulombs lag: 8.896–8.905, åtta på nivå 1 och två på nivå 2 (2
   const ratt = (id) => qb(id).alternativ.find((a) => a.ratt).txt;
   assert.equal(ratt('8.896'), 'Par 1 och par 3');
   assert.equal(ratt('8.897'), 'Bild 1');
-  assert.match(ratt('8.898'), /samma slag/);
-  assert.match(ratt('8.899'), /jämnas ut/);
+  assert.match(ratt('8.898'), /^Båda bladen blir negativa/);
+  assert.match(ratt('8.899'), /elektroner hoppar mellan dig och handtaget/);
 });
 
 test('Fy1 kollisioner: 5.838–5.847, sex på nivå 1 och fyra på nivå 2 (2026-12-08)', () => {
@@ -2615,7 +2615,7 @@ test('Fy1 elektriskt fält: 8.916–8.926, nio på nivå 1 och två på nivå 2 
   assert.equal(ratt('8.920'), 'Pil A');
   assert.equal(ratt('8.921'), 'Fältet är noll');
   assert.equal(ratt('8.923'), 'Negativt laddad');
-  assert.equal(ratt('8.926'), 'Fältet finns kvar och är lika starkt');
+  assert.equal(ratt('8.926'), 'Fältet är oförändrat');
 });
 
 test('Fy1 densitet: 2.401–2.411, nio på nivå 1 och två på nivå 2 (2026-12-08)', () => {
@@ -2711,7 +2711,7 @@ test('Fy1 Coulombs lag: 8.936–8.944, sju på nivå 1 och två på nivå 2 (202
   const ratt = (id) => qc(id).alternativ.find((a) => a.ratt).txt;
   assert.equal(ratt('8.937'), 'En fjärdedel så stor');
   assert.match(ratt('8.939'), /leder bort laddningen/);
-  assert.match(ratt('8.940'), /positiv laddning hamnar närmast/);
+  assert.match(ratt('8.940'), /^Positiv laddning i väggens yta hamnar närmast/);
   assert.equal(ratt('8.942'), 'Åt höger');
   assert.equal(ratt('8.944'), 'Kulornas massor');
 });
@@ -3205,7 +3205,7 @@ test('Fy1 laddning: 8.974–8.983, sex på nivå 1 och fyra på nivå 2 (2026-12
   }
   near(qf('8.977').rättSvar, 0.40e-6 / e, 1, '8.977');
   assert.match(ratt('8.978'), /^Båda bladen har fått negativ/);
-  assert.match(ratt('8.979'), /^Laddning som bildas/);
+  assert.match(ratt('8.979'), /^Laddning leds bort/);
   // Bara 5,6·10⁻¹⁹ C ger inget heltal av elementarladdningar.
   const Q = { 'Droppe A': 3.2, 'Droppe B': 8.0, 'Droppe C': 5.6, 'Droppe D': 9.6 };
   const fel = Object.entries(Q).filter(([, q]) => Math.abs(q / 1.6 - Math.round(q / 1.6)) > 0.1).map(([n]) => n);

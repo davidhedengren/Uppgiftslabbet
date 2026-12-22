@@ -1,0 +1,244 @@
+@fy1
+4.903
+0>Isaacs. När bommen lutar ändras momentarmarna så att den stannar i ett nytt läge.
+5.843
+0>Stålkulans stöt är nästan elastisk, men lerklumpens är oelastisk
+0+Lerklumpens rörelseenergi blir värme och formändring.
+1>Rörelsemängden bevaras i stålkulans stöt men inte i lerklumpens
+2>Lerklumpen har mindre massa och kan därför inte studsa
+9.288
+0>Kärnorna rör sig snabbare och kan komma närmare varandra.
+0#Kärnorna stöter bort varandra. Högre rörelseenergi ökar chansen för fusion.
+1>Värmen behövs för att klyva kärnorna.
+9.303
+0>Elektromagnetisk strålning med hög energi
+0#Röntgenstrålning passerar mjukdelar lättare än ben.
+1>Alfastrålning från ett radioaktivt ämne
+2>Radiovågor med lång våglängd
+3>Neutronstrålning från en reaktor
+9.812
+0>Den släpper bara igenom strålning som kommer rakt underifrån
+9.92c
+0>Tumören får hög dos, och frisk vävnad hinner återhämta sig.
+3.888
+2>Han har räknat ut medelhastigheten under de fyra sekunderna
+2#Den streckade linjen är en sekant. Tangenten vid 4,0 s är brantare, så hastigheten är större än 10 m/s.
+8.899
+0>Du är laddad, och elektroner hoppar mellan dig och handtaget
+4.895
+3>Marken ger A en större friktionskraft än den ger B
+3+Lagen drar lika hårt i repet.
+9.33a
+0>Det krävs mycket energi per nukleon för att ta isär kärnan.
+9.877
+0>Frisk vävnad hinner reparera sig bättre än tumören
+8.940
+2>Positiv laddning i väggens yta hamnar närmast ballongen
+9.297
+0>Gammastrålningen når en kamera utanför kroppen.
+0#Den går lätt igenom kroppens vävnader.
+9.520
+0>Summan av masstalen, men inte laddningen
+1>Antalet protoner, men inte antalet neutroner
+2>Summan av masstalen och den totala laddningen
+3>Den exakta massan, mätt i enheten u
+9.804
+1>Både stationen och astronauterna faller fritt runt jorden
+9.858
+0>Neutriner är oladdade och reagerar mycket sällan med materia
+4.462
+1>Hästens dragkraft på vagnen är större än friktionen på vagnen.
+9.917
+0>De är tunga och sönderfaller nästan direkt
+2#Alla kvarkar påverkas av den starka kraften.
+9.293
+0>Heliumkärnan är hårdare bunden än väteisotoperna.
+0#Bindningsenergin per nukleon är högre hos produkterna, så massan minskar.
+9.69c
+0>Den blir främst rörelseenergi hos produkterna.
+9.83c
+0>Det finns så lite kol-14 kvar att störningar får stor betydelse.
+8.37c
+0>Skillnaden är för liten för en säker slutsats.
+9.278
+0>Stora kroppar har stor massa men är nästan neutrala.
+9.533
+1>Den starka kraften når bara de närmaste nukleonerna
+9.569
+0>Järnkärnor är för kalla för att slås ihop
+1>Järn är radioaktivt och faller sönder direkt
+3>Nukleonerna är svagare bundna i den nya kärnan
+4.906
+0>A blir vågrät igen, B stannar där den är och C tippar över.
+8.710
+1>Varje apparat får full spänning oberoende av de andra
+1#Slocknar en lampa lyser de andra ändå.
+9.878
+0>Elektronerna bromsas in hastigt när de träffar anoden
+0+En del av rörelseenergin blir då röntgenfotoner.
+9.898
+0>Den möter en elektron, och två gammafotoner bildas
+0+Båda partiklarna förintas.
+9.80c
+0>Argonets startmängd är känd och inget argon har läckt ut.
+9.875
+0>Tumören får en hög dos och frisk vävnad en mindre
+9.881
+0>Gammastrålning från sköldkörteln når personer nära patienten
+8.122c
+0>Klotet är fortfarande oladdat.
+0+Elektronerna fördelas jämnt igen.
+9.876
+0>Gammastrålningen dödar bakterierna men gör inte sprutorna radioaktiva
+8.164c
+0>Totalströmmen ökar, så batteriets polspänning sjunker.
+9.67c
+0>De ökar bindningen utan att öka den elektriska repulsionen.
+9.280
+0>Neutronerna påverkas också av den starka kraften.
+4.1102
+0>Den är oförändrad, eftersom den undre boken är densamma
+2>Den minskar, eftersom den övre boken trycker nedåt
+3>Den fördubblas alltid när man lägger till en bok
+9.507
+3>Röntgenstrålning från många olika vinklar
+3#Datorn räknar fram snittbilden ur bilderna från alla vinklar.
+9.820
+0>Hålen är mycket mindre än mikrovågornas våglängd
+9.840
+0>Den motsvarar den rörelseenergi som partiklarna får
+0+Alfapartikeln får det mesta av energin.
+8.979
+0>Laddning leds bort, så att ingen gnista uppstår
+8.546
+2>Nästan all ström går genom mätaren, och lampan slocknar.
+2#Amperemetern har mycket liten resistans och kortsluter lampan. Mätarens säkring kan gå sönder.
+9.522
+0>En elektron med stor fart från en atomkärna
+2>En foton med hög energi från en atomkärna
+3>En väteatom med en proton och en elektron
+9.806
+0>Blyet absorberar det mesta av röntgenstrålningen
+8.96c
+0>Den bryter strömmen innan ledningarna blir för varma.
+5.634
+0>Den totala rörelsemängden är noll före och efter skottet.
+8.660
+1>Lampa 2 har kortslutits
+5.832
+0>Kraften på föraren under inbromsningen
+0#Inbromsningen tar längre tid. Impulsen är densamma, men den fördelas på en längre tid.
+9.36c
+0>De har lika många elektroner.
+9.530
+3>Energin som krävs för att dra isär dem bildar nya kvarkar
+9.867
+0>Mindre strålning når händerna när avståndet är större
+9.880
+0>Strålen ska träffa tumören och inte frisk vävnad
+9.318
+2>En proton omvandlas till en neutron, en positron och en neutrino.
+9.535
+0>Nästan alla neutriner går rakt genom jorden
+8.898
+0>Båda bladen blir negativa och stöter bort varandra
+0#Elektroner flyttar från staven ner i bladen.
+8.910
+0>Punkten har valts som nollnivå för potentialen
+8.93d
+0>Strömmen utvecklar värme i batteriets inre resistans.
+4.834
+0>Lådan trycker Kim åt vänster
+0#Motkraften är lika stor som F, motsatt riktad och verkar på Kim.
+9.506
+1>Skelettet absorberar mer strålning än mjukvävnaden
+1#Mindre röntgenstrålning når fram bakom skelettet, och där blir bilden ljus.
+4.916
+0>0 N, ingen riktning
+4.917
+0>0 N, ingen riktning
+4.920
+0>0 N, ingen riktning
+4.924
+0>0 N, ingen riktning
+4.1388
+0>Drivkraften är lika stor som motståndskrafterna
+8.926
+2>Fältet är oförändrat
+9.281
+0>Den kan slå loss elektroner från atomer.
+9.456
+1>Att bromsa ner de snabba neutronerna
+1#När snabba neutroner kolliderar med atomkärnor i vattnet förlorar de rörelseenergi. De långsammare neutronerna fångas lättare in av uran-235.
+8.851
+1>Elektroner leds från kulan till jorden
+4.950d
+0>Den har ingen riktning.
+4.945d
+0>Den har ingen riktning.
+4.946d
+0>Resultanten är noll.
+9.301
+0>Tumören får hög dos, men frisk vävnad får lägre dos.
+8.71a
+2>Den vänstra drar åt höger och den högra åt vänster.
+2#Det betyder att grannarna stöter bort mittkulan. Laddningar med olika tecken dras mot varandra.
+@fy2
+5.14
+0>Det avgörs av om den mörka energin består eller avtar med tiden.
+0#Förblir den mörka energin ungefär konstant fortsätter accelerationen. En kontraktion kräver att den avtar, så att gravitationen kan vända expansionen.
+5.51
+0>Big Crunch är en framtida kollaps och Big Freeze en evig expansion.
+0#Vid Big Freeze blir universum kallt och glest. Tätheten och den mörka energin avgör utvecklingen.
+5.468
+2>Nej, alla observatörer ser de andra galaxerna röra sig bort
+2#Så är det i ett universum som expanderar likformigt.
+5.24c
+0>Apparent magnitud gäller sett härifrån, absolut på avståndet 10 pc
+3.574
+2>Krafterna på PQ och RS tar ut varandra.
+2#Kraften på PQ går ut ur pappret och kraften på RS in i pappret, eftersom strömmen går åt motsatta håll. Sträckorna är lika långa, så krafterna är lika stora. QR ligger längs fältet och är kraftfri.
+5.49b
+0>Den exploderar som supernova
+0#Kvar blir en neutronstjärna eller ett svart hål.
+5.315
+1>De förbrukar bränslet mycket snabbare
+1#Deras luminositet är mycket större än solens.
+3.628
+0>Magneten bromsas av den inducerade strömmen i ringen.
+0#Strömmen ger ringen en nordpol uppåt, som stöter bort magneten. Den motverkar att flödet genom ringen ökar.
+3.542
+1>Fältet är nästan lodrätt vid polen
+1#Den vågräta komposanten, som styr nålen, är mycket liten.
+5.47b
+0>Den har mycket stor radie
+0#Den strålande ytan är enorm.
+5.52c
+0>Ljusets våglängd sträcks ut när universum expanderar
+5.305
+3>Den påverkar hur universum expanderar
+4.517
+0>Bollens våglängd är alldeles för kort för att märkas.
+0+Våglängden är omkring \(10^{-34}\) m.
+3.514
+0>Magnetfältet styr partiklarna mot polerna
+2.634
+0>Ljudets våglängd är mycket längre än ljusets.
+0#Diffraktionen märks när öppningen inte är mycket större än våglängden. Ljudets våglängd är ungefär lika stor som dörröppningen.
+5.380
+0>De kretsar båda runt sin gemensamma tyngdpunkt.
+6.339
+0>Samma längd som i vila
+0#Skeppet är i vila i förhållande till astronauten.
+5.301
+1>Avlägsna galaxer blir allt mer isolerade
+2.541
+0>Samma frekvens, i motfas
+0#Med samma amplitud möter topp dal, och ljudet släcks ut.
+3.550
+1>De båda reaktanserna är lika stora
+5.325
+2>Avlägsna galaxer blir allt mer separerade.
+5.475
+3>Stjärnans radialhastighet
+3#Radialhastigheten ger planetens massa.

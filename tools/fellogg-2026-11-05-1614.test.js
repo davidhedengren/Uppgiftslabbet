@@ -4,7 +4,7 @@ const c={window:{}};
 for(const bank of ['ma1','ma2'])vm.runInNewContext(fs.readFileSync(`uppgifter${bank}.js`,'utf8'),c);
 const q=(bank,id)=>c.window['BANK'+bank.toUpperCase()].find(q=>q.id===id);
 const ids={ma1:['0.06','0.305','0.306','0.401','0.402','0.782','0.941'],ma2:['4.245','4.2082','4.2084','4.2143']};
-const html=fs.readFileSync('index.html','utf8'),ctx={};
+const html=fs.readFileSync('index.html','utf8'),ctx={bankBildadresser:h=>h};
 for(const name of ['altVisas','uppgiftsText','altFacit']){const i=html.indexOf('function '+name+'(');vm.runInNewContext(html.slice(i,html.indexOf('\n}',i)+2),ctx)}
 ctx.altBokstav=i=>String.fromCharCode(65+i);
 test('Alla elva frågor visar alternativen en gång i lärar- och exportunderlaget',()=>{

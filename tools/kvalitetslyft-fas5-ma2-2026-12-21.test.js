@@ -2600,3 +2600,183 @@ test('koordinatgeometri, problemlösning (3.12–3.205): steglista, formler i ru
   assert.equal((id('3.112').s.match(/<svg/g) || []).length, 1);
   assert.match(id('3.66').s, /Svar:<\/strong> Ja, vinkeln vid B är rät</);
 });
+
+test('koordinatgeometri, problemlösning (3.268–3.2164): steglista, rättad ledtråd i 3.362 och nya figurer', () => {
+  const ids = ['3.268', '3.269', '3.287', '3.288', '3.289', '3.290', '3.319', '3.320', '3.344', '3.362', '3.413', '3.515',
+    '3.663', '3.664', '3.665', '3.666', '3.667', '3.668', '3.669', '3.670', '3.671', '3.673', '3.2041', '3.2042', '3.2043',
+    '3.2044', '3.2045', '3.2046', '3.2107', '3.2108', '3.2109', '3.2110', '3.2111', '3.2112', '3.2113', '3.2114', '3.2164'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.doesNotMatch(q.s, /\\q?quad|aligned|gathered|\\Rightarrow|alltså|ungefär|a\.e\.|\bca\b/i, x);
+    assert.doesNotMatch(q.s, /<p class="facit-rubrik">(Arean|Lös|Kontroll|Förenkla|Sidornas längder|Omkretsen)<\/p>/, x);
+  }
+  assert.doesNotMatch(id('3.362').ledtrad, /x-axeln/);
+  for (const x of ['3.2042', '3.2114']) assert.match(id(x).t, /<svg[^>]*max-width:\d+px/, x);
+  assert.doesNotMatch(id('3.2046').t, /<svg/);
+  assert.doesNotMatch(id('3.515').s, /B\\'/);
+});
+
+test('geometri, problemlösning (3.478–3.554): steglista med satserna utskrivna', () => {
+  const ids = ['3.530', '3.478', '3.479', '3.484', '3.485', '3.486'].concat(Array.from({ length: 24 }, (_, i) => `3.${531 + i}`));
+  for (const x of ids) {
+    const q = id(x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.doesNotMatch(q.s, /\\q?quad|aligned|\\Rightarrow|alltså/, x);
+  }
+  for (const x of ['3.530', '3.535', '3.542', '3.554']) assert.match(id(x).s, /Bisektrissatsen: \\\(\\dfrac\{BD\}\{DC\}/, x);
+  assert.match(id('3.541').s, /Kordasatsen: \\\(AP\\cdot PB=CP\\cdot PD/);
+  assert.match(id('3.538').s, /mitt mellan nollställena/);
+  assert.doesNotMatch(id('3.538').s, /\(h-4\)\^2/);
+});
+
+test('geometri, problemlösning (3.650–3.2162): steglista, formler i rubrikerna och cirka i 3.2101', () => {
+  const ids = Array.from({ length: 12 }, (_, i) => `3.${650 + i}`)
+    .concat(['3.2047', '3.2048', '3.2049', '3.2050', '3.2051', '3.2052'])
+    .concat(Array.from({ length: 11 }, (_, i) => `3.${2096 + i}`))
+    .concat(Array.from({ length: 7 }, (_, i) => `3.${2156 + i}`));
+  for (const x of ids) {
+    const q = id(x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.doesNotMatch(q.s, /\\q?quad|gathered|\\Rightarrow|alltså|ungefär/, x);
+  }
+  assert.ok(id('3.2101').alternativ.every(a => !/ungefär/.test(a.txt)));
+  assert.match(id('3.2102').s, /50 m/);
+});
+
+test('lägesmått (4.01–4.206): en räkning per rad, formel i en rubrik och GeoGebrarader med symboler', () => {
+  const ids = ['4.01', '4.10', '4.11', '4.16', '4.17', '4.23', '4.25', '4.30', '4.31', '4.32', '4.41', '4.46', '4.47', '4.54',
+    '4.55', '4.60', '4.61', '4.62', '4.74', '4.76', '4.77', '4.85', '4.91', '4.96', '4.101', '4.111', '4.112', '4.119',
+    '4.191', '4.192', '4.200', '4.203', '4.204', '4.205', '4.206'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.doesNotMatch(q.s, /\\q?quad|aligned|gathered|\\Rightarrow|alltså/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+  }
+  assert.match(id('4.11').s, /Läs av medelvärdet \\\(\\bar x\\\)/);
+  assert.match(id('4.54').ledtrad, /\\\(a\+b\\\)/);
+});
+
+test('lägesmått (4.239–4.2022): en räkning per rad, formel i rubriken och inga ord som ungefär och alltså', () => {
+  const ids = ['4.239', '4.240', '4.242', '4.243', '4.244', '4.279', '4.280', '4.310', '4.311', '4.317', '4.319', '4.321',
+    '4.322', '4.323', '4.324', '4.325', '4.326', '4.327', '4.367', '4.368', '4.369', '4.370', '4.373', '4.375', '6.18',
+    '4.2012', '4.2013', '4.2014', '4.2015', '4.2016', '4.2017', '4.2018', '4.2019', '4.2020', '4.2021', '4.2022'];
+  const utanFormel = ['4.310', '4.317', '4.2015'];
+  for (const x of ids) {
+    const q = id(x);
+    const allt = JSON.stringify([q.t, q.s, q.alternativ, q.spelDelar]);
+    assert.doesNotMatch(allt, /\\\\q?quad|aligned|gathered|\\\\Rightarrow|alltså|ungefär/, x);
+    if (!utanFormel.includes(x)) assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+  }
+  assert.match(id('4.279').t, /\\\(12\\\) och \\\(x\\\)/);
+});
+
+test('kvartiler och percentiler (4.02–4.363): beteckningar i rubrikerna och cirka i facit och alternativ', () => {
+  const ids = ['4.02', '4.09', '4.22', '4.29', '4.33', '4.40', '4.48', '4.59', '4.63', '4.71', '4.78', '4.92', '4.98', '4.113',
+    '4.120', '4.163', '4.164', '4.171', '4.183', '4.193', '4.202', '4.207', '4.208', '4.233', '4.234', '4.281', '4.293',
+    '4.315', '4.352', '4.353', '4.354', '4.355', '4.358', '4.363'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, q.alternativ, (q.spelDelar || []).map(d => [d.s, d.ledtrad, d.alternativ])]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|alltså|[Uu]ngefär|dessutom/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /facit-rubrik">[^<]*\b[QP]\d/, x);
+  }
+  const ratt = id('4.78').alternativ.find(a => a.ratt).txt;
+  assert.match(ratt, /^Cirka/);
+  assert.ok(id('4.78').s.replace(/\u00a0/g, ' ').includes(ratt.replace(/\u00a0/g, ' ')));
+});
+
+test('kvartiler och percentiler (4.512–4.2165): beteckningar i rubrikerna och cirka i facit', () => {
+  const ids = ['4.512', '4.513', '4.514', '4.515', '4.516', '4.517', '4.518', '4.519', '4.520', '4.521', '4.2023', '4.2024',
+    '4.2025', '4.2026', '4.2027', '4.2028', '4.2029', '4.2030', '4.2031', '4.2074', '4.2075', '4.2076', '4.2077', '4.2078',
+    '4.2079', '4.2156', '4.2157', '4.2158', '4.2159', '4.2165'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, q.alternativ]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|aligned|alltså|[Uu]ngefär|dessutom/, x);
+    if (x !== '4.521') assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /facit-rubrik">[^<]*\b[QP]\d/, x);
+  }
+  assert.match(id('4.2079').ledtrad, /\\\(x\\\)/);
+});
+
+test('lådagram (4.03–4.278): beteckningar i rubrikerna, cirka och en räkning per rad', () => {
+  const ids = ['4.03', '4.12', '4.18', '4.34', '4.42', '4.52', '4.64', '4.67', '4.79', '4.82', '4.88', '4.103', '4.108', '4.118',
+    '4.125', '4.165', '4.166', '4.172', '4.194', '4.209', '4.210', '4.246', '4.247', '4.265', '4.266', '4.267', '4.268',
+    '4.269', '4.270', '4.271', '4.272', '4.273', '4.274', '4.275', '4.276', '4.277', '4.278'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, q.alternativ, (q.spelDelar || []).map(d => [d.s, d.ledtrad, d.alternativ])]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|aligned|alltså|[Uu]ngefär|dessutom/, x);
+    if (!['4.194', '4.209'].includes(x)) assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /facit-rubrik">[^<]*\bQ[13]\b/, x);
+  }
+  assert.doesNotMatch(id('4.274').s, /<p>Q1/);
+});
+
+test('lådagram (4.282–4.2147): beteckningar i rubrikerna, cirka och en räkning per rad', () => {
+  const ids = ['4.282', '4.294', '4.296', '4.297', '4.305', '4.316', '4.356', '4.357', '4.359', '4.360', '4.361', '4.362', '6.11',
+    '4.2032', '4.2033', '4.2034', '4.2035', '4.2036', '4.2037', '4.2038', '4.2039', '4.2040', '4.2041', '4.2080', '4.2081',
+    '4.2082', '4.2083', '4.2085', '4.2139', '4.2140', '4.2141', '4.2142', '4.2143', '4.2144', '4.2145', '4.2146', '4.2147'];
+  const utanFormel = ['4.297', '4.2032', '4.2085', '4.2144', '4.2147'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, q.alternativ, (q.spelDelar || []).map(d => [d.s, d.ledtrad, d.alternativ])]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|aligned|gathered|alltså|[Uu]ngefär|dessutom/, x);
+    if (!utanFormel.includes(x)) assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+  }
+});
+
+test('standardavvikelse (4.04–4.241): s och x̄ i rubrikerna, ingen formel för s, cirka och en räkning per rad', () => {
+  const ids = ['4.04', '4.05', '4.14', '4.21', '4.28', '4.35', '4.36', '4.43', '4.49', '4.56', '4.65', '4.68', '4.75', '4.84', '4.86',
+    '4.90', '4.93', '4.97', '4.102', '4.109', '4.114', '4.121', '4.156', '4.157', '4.173', '4.174', '4.175', '4.195', '4.201',
+    '4.211', '4.212', '4.213', '4.235', '4.236', '4.241'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, q.alternativ, (q.spelDelar || []).map(d => [d.s, d.ledtrad, d.alternativ])]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|aligned|gathered|alltså|[Uu]ngefär|dessutom|\\\\sqrt/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+  }
+  assert.match(id('4.109').spelDelar[0].s, /2\\bar x\+7=47/);
+  assert.doesNotMatch(JSON.stringify(id('4.109')), /S_x|\\\\mu/);
+});
+
+test('standardavvikelse (4.283–4.392): s och x̄ i GeoGebra-rubrikerna, ingen formel för s', () => {
+  const ids = ['4.283', '4.284', '4.299', '4.302', '4.328', '4.330', '4.332', '4.339', '4.341', '4.343', '4.344', '4.345', '4.346',
+    '4.347', '4.348', '4.349', '4.350', '4.365', '4.366', '4.371', '4.372', '4.374', '4.384', '4.385', '4.386', '4.387', '4.388',
+    '4.389', '4.390', '4.391', '4.392'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, q.alternativ, (q.spelDelar || []).map(d => [d.s, d.ledtrad, d.alternativ])]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|aligned|gathered|alltså|[Uu]ngefär|dessutom|\\\\sqrt/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+  }
+  assert.match(id('4.372').s, /s_y=\\dfrac\{s_x\}\{3\}/);
+});
+
+test('standardavvikelse (4.393–4.2164): s och x̄ i rubrikerna, ingen formel för s', () => {
+  const ids = ['4.393', '4.394', '4.395', '4.450', '4.451', '4.452', '4.453', '4.454', '4.455', '4.456', '4.457', '4.458', '4.459',
+    '4.460', '4.461', '4.462', '4.463', '4.464', '4.480', '6.09', '4.2152', '4.2153', '4.2154', '4.2155', '4.2163', '4.2164'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, q.alternativ, (q.spelDelar || []).map(d => [d.s, d.ledtrad, d.alternativ])]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|aligned|gathered|alltså|[Uu]ngefär|dessutom|\\\\sqrt/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+  }
+  assert.match(id('4.2154').s, /s=\\dfrac\{1\{,\}2\}\{2\}=0\{,\}6/);
+});
+
+test('normalfördelat material (4.06–4.253): μ och σ i rubrikerna, cirka och rubriker i alla steg', () => {
+  const ids = ['4.06', '4.07', '4.08', '4.19', '4.20', '4.37', '4.38', '4.39', '4.44', '4.51', '4.66', '4.69', '4.72', '4.80', '4.94',
+    '4.99', '4.105', '4.106', '4.107', '4.115', '4.122', '4.155', '4.176', '4.177', '4.181', '4.184', '4.197', '4.215', '4.216',
+    '4.226', '4.231', '4.232', '4.248', '4.249', '4.250', '4.251', '4.252', '4.253'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, q.alternativ, (q.spelDelar || []).map(d => [d.s, d.ledtrad, d.alternativ])]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|aligned|gathered|alltså|[Uu]ngefär|dessutom|\bCa\b/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /<li><p>/, x);
+  }
+  assert.match(id('4.80').s, /sannolikhetskalkylator: \\\(\\mu=500\\\), \\\(\\sigma=12\\\)/);
+});

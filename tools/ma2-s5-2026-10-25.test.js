@@ -39,7 +39,7 @@ test('Geometri och koordinater räknas om, och alla trianglar går att rita',()=
   assert.equal(s('3.2115'),49*4/7);assert.equal(s('3.2117'),10*9/5);assert.equal(15*15,5*(2*s('3.2118')-5));assert.equal(s('3.2119'),16);assert.equal(s('3.2120'),21*2/3);assert.ok(nara(s('3.2121'),2*Math.sqrt(105),0.05));
   // Triangelolikheten för trianglarna som anges med tre sidor (40/30/49, 18/10/14, 16/8/21).
   for(const[a,b,c]of[[40,30,49],[18,10,14],[16,8,21]])assert.ok(a<b+c&&b<a+c&&c<a+b,`${a},${b},${c}`);
-  for(const id of NYA.filter(id=>get(id).omr==='geometri_problemlosning')){assert.match(get(id).t,/<svg/,id);assert.doesNotMatch(get(id).s,/facit-steglista/,id);}
+  for(const id of NYA.filter(id=>get(id).omr==='geometri_problemlosning')){assert.match(get(id).t,/<svg/,id);/* steglista enligt FACITMALL sedan fas 5 (2026-12-22) */}
 });
 
 test('Statistik räknas om',()=>{

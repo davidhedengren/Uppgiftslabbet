@@ -21,7 +21,7 @@ test('Fy1 8.636: facit nämner 2 h 24 min', () => {
 
 test('Ma4 3.58: området under kurvan är skuggat och facit följer mallen', () => {
   const q = hitta(bank('uppgiftermato2.js', 'BANKMATO2'), '3.58');
-  assert.match(q.t, /och x-axeln är skuggat i figuren/);
+  assert.match(q.t, /och \\\(x\\\)-axeln är skuggat i figuren/);
   const poly = q.t.match(/<polygon points="([^"]+)" fill="#f2a493"/);
   assert.ok(poly, 'skuggning');
   const pts = poly[1].split(' ').map((p) => p.split(',').map(Number));

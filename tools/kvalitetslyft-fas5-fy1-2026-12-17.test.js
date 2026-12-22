@@ -51,7 +51,7 @@ test('Flerval och tryckt lösning avser samma riktning, även vid jämvikt', () 
     const valt=d.alternativ.filter(o=>o.ratt);
     assert.equal(valt.length,1);
     const svar=valt[0].txt;
-    for (const facit of [t.s,d.s]) assert.ok(facit.includes('<strong>Svar:</strong> '+svar+'</p>'), t.id);
+    for (const facit of [t.s,d.s]) assert.ok(facit.includes('<strong>Svar:</strong> '+(t.rättSvar[2]===0?'Resultanten är noll och har ingen riktning.':svar)+'</p>'), t.id);
     if (t.rättSvar[2]===0) assert.doesNotMatch(t.t,/Rita resultanten/);
     for (const a of d.alternativ) {
       assert.ok(a.kommentar.length>20);

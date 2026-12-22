@@ -1534,7 +1534,7 @@ test('ekv_brak: steglistor med egna rubriker, inga pronomen och egna ledtrådar'
     }
   }
   for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
-  assert.match(bank.find(q => q.id === '1.1362').alternativ.map(a => a.txt).join(' '), /Lova har dividerat/);
+  assert.match(bank.find(q => q.id === '1.1362').alternativ.map(a => a.txt).join(' '), /Lova skulle ha multiplicerat med 4/);
 });
 
 test('linjara_ekvationer: steglistor med egna rubriker, inga pronomen och egna ledtrådar', () => {

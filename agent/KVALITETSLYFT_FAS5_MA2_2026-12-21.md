@@ -3734,4 +3734,208 @@ Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är of
 
 Tre tester som inte läser Ma2-banken fallerar på main efter ändringar i andra sessioner: `felrapporter-2026-10-23-1345` (Fy2, ordet magnitud), `ma1-dolda-modeller-2026-11-02` och `ma1-verktyg-2026-10-15`. De är inte åtgärdade här.
 
-Nästa: `koordinatgeometri_problemlosning` 3.268–3.2164.
+Nästa: `koordinatgeometri_problemlosning` 3.268–3.2164, se nedan.
+
+## `koordinatgeometri_problemlosning`, andra delen: 3.268–3.2164
+
+37 uppgifter (`tools/bygg-fas5-ma2-koordgeo-b-2026-12-22.py`). Därmed är området klart: alla 63 uppgifter som behövde arbete är omskrivna.
+
+- Allmänna rubriker (”Arean”, ”Lös”, ”Förenkla”, ”Sidornas längder”) har ersatts av rubriker för just uppgiften. Areaformlerna, avståndsformeln, mittpunktsformeln och Pythagoras sats står utskrivna i rubrikerna.
+- \qquad, \Rightarrow och gathered är borta. I 3.2044 står de tre trianglarna utanför fyrhörningen på var sin rad.
+- Ledtråden i 3.362 sa att basen ligger på \(x\)-axeln, men den ligger på \(y=-1\). Den är rättad.
+- Svaren skriver ”areaenheter” och ”cirka” i stället för ”a.e.”, ”ca” och ”ungefär”.
+- 3.2042 och 3.2114 har fått koordinatfigurer med de givna punkterna. Figurerna ritas med den nya `koordfig` i `tools/fas5_geo_hjalp.py`: mörkt rutnät som syns på papper och en vit platta bakom punktetiketterna.
+- 3.2046 och 3.2043 har ingen figur, eftersom figuren skulle avslöja det som prövas.
+- `ma2-geometri-s2` räknar nu 31 figurer bland 3.2000–3.2052.
+
+Svaren och alternativen är oförändrade.
+
+Kontroller: KG 0 fel, inga för breda rader och inga SVG-varningar i de nya figurerna. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `geometri_problemlosning`, se nedan.
+
+## `geometri_problemlosning`, första delen: 3.478–3.554
+
+30 uppgifter (`tools/bygg-fas5-ma2-geopl-a-2026-12-22.py`). I området behöver 66 uppgifter arbete.
+
+- Löpande stycken har blivit numrerade steg. Satsen som används står utskriven i rubriken: bisektrissatsen, kordasatsen, areaskalan \(\dfrac{A_1}{A_2}=k^2\), randvinkeln över en diameter, vinkelsumman, Pythagoras sats och areaformlerna.
+- aligned och \Rightarrow är borta, och varje rad har en räkning.
+- 3.538 tar fram största arean med nollställena \(h=0\) och \(h=8\) och symmetrilinjen mitt emellan, i stället för kvadratkomplettering.
+- 3.479 och 3.544 använder likformighet, inte höjdsatsen.
+- I 3.544 står felrapportens krav kvar (2026-10-28: ”Bestäm vinkeln vid C”, ”Använd likformighet”, ”Bestäm radien”), nu som rubriker med formler.
+- Två äldre tester (`ma2-problemlosning`, `ma2-problemlosning-15-till`) krävde att områdets facit inte hade steglista. Det kravet strider mot FACITMALL och är borttaget, med en kommentar i testerna.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `geometri_problemlosning` 3.650–3.2162, se nedan.
+
+## `geometri_problemlosning`, andra delen: 3.650–3.2162
+
+36 uppgifter (`tools/bygg-fas5-ma2-geopl-b-2026-12-22.py`). Därmed är området klart: alla 66 uppgifter som behövde arbete är omskrivna, och alla tre problemlösningsområden i kapitel 3 är färdiga.
+
+- Rubrikerna har formeln eller satsen utskriven: cirkelns area och omkrets, vinkelsumman i triangel och fyrhörning, randvinkelsatsen, kordasatsen, Pythagoras sats och areaformlerna. Allmänna rubriker som ”Ta skillnaden” och ”Lägg ihop” är borta.
+- \Rightarrow, \qquad och gathered är borta, och varje rad har en räkning.
+- 3.2101 skriver ”cirka” i stället för ”ungefär” i alternativen. Kommentarerna står i matematikläge.
+- 3.2102 behåller raden om att 50 m (en värdesiffra) godtas, enligt felrapporten 2026-11-05.
+- Fyra äldre tester krävde att områdets facit var löpande stycken utan steglista: `ma2-facit-rubriker-2026-10-25`, `ma2-kap3-problemlosning-2026-10-26`, `ma2-s5-2026-10-25` och `ma2-s6-2026-10-25`. De kräver nu rubriker, enligt FACITMALL.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: kapitel 4 (statistik) i Ma2c, se nedan.
+
+## Kapitel 4: inventering och `lagesmatt` 4.01–4.206
+
+Uppgifter som behöver arbete per område: lagesmatt 71, kvartiler_percentiler 64, ladagram 74, standardavvikelse 92, normalfordelat_material 75, normalfordelning_digitala_verktyg 72, linjar_regression 63, korrelation_koefficient 55, tabeller_diagram 62. Det mesta har redan numrerade steg. Det som saknas är formler i rubrikerna, och en del rader har \qquad eller \Rightarrow.
+
+Första delen av `lagesmatt` omfattar 35 uppgifter (`tools/bygg-fas5-ma2-lagesmatt-a-2026-12-22.py`):
+
+- Varje rad har en räkning. Två räkningar med \qquad emellan och rader med \Rightarrow är uppdelade.
+- En rubrik per uppgift visar sambandet, till exempel \(\text{summa}=\text{antal}\cdot\bar x\), \(\bar x=\dfrac{\text{summa}}{\text{antal}}\) eller \(5\cdot12\).
+- GeoGebrastegen har \(\bar x\) och \(s\) i rubrikerna, till exempel ”Läs av medelvärdet \(\bar x\) … på raden Medel”. Bilder och instruktioner är oförändrade.
+- ”alltså” är borta. I rubrikerna och i ledtråden i 4.54 står bokstäverna i matematikläge.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `lagesmatt` 4.239–4.2022, se nedan.
+
+## `lagesmatt`, andra delen: 4.239–4.2022
+
+36 uppgifter (`tools/bygg-fas5-ma2-lagesmatt-b-2026-12-22.py`). Därmed är området klart med alla 71 uppgifter.
+
+- Samma arbetssätt som i första delen: en räkning per rad, en rubrik med sambandet och \(\bar x\) och \(s\) i GeoGebrastegen.
+- 4.310, 4.317 och 4.2015 använder GeoGebra bara för median eller typvärde. De har inget samband att visa i rubriken.
+- I 4.279 står talen i löptext i stället för en formelrad med \quad.
+- 4.244 och 6.18 skriver ”cirka” och ”så” i flervalskommentarerna.
+- I 4.2018 står \(\bar x\) och medianen på var sin rad, och i 4.375 står kontrollsummorna på var sin rad.
+- Breda rader i 4.239 b) och 4.280 är uppdelade.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `kvartiler_percentiler` (64), se nedan.
+
+## `kvartiler_percentiler`, första delen: 4.02–4.363
+
+34 uppgifter (`tools/bygg-fas5-ma2-kvartiler-a-2026-12-22.py`).
+
+- Q1, Q3 och P90 i rubrikerna står som \(Q_1\), \(Q_3\) och \(P_{90}\). Tolkningsuppgifterna har percentilens beteckning i rubriken, till exempel ”Den 80:e percentilen, \(P_{80}\), är en lönegräns”.
+- ”Ungefär” är ”cirka” i facit, ledtrådar och flervalsalternativ, och svarsraden följer alternativet. Frågor som ”Ungefär hur många …” står kvar.
+- 4.09 skriver ”Kevin” i stället för ”eleven”. 4.113 har olikheterna i matematikläge. 4.29 har rubriken ”Varför svaret är en uppskattning”.
+- En räkning per rad, och ”alltså” och ”dessutom” är borta.
+- `kor` gör tusentalsmellanslag i tabeller till hårda mellanslag. `ma2-statistik-referenser` godtar nu båda sorterna.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `kvartiler_percentiler` 4.512–4.2165, se nedan.
+
+## `kvartiler_percentiler`, andra delen: 4.512–4.2165
+
+30 uppgifter (`tools/bygg-fas5-ma2-kvartiler-b-2026-12-22.py`). Därmed är området klart med alla 64 uppgifter.
+
+- Samma arbetssätt som i första delen. Rubrikerna har \(Q_1\), \(Q_3\), \(Q_3-Q_1\) och \(P_{90}\), och facit skriver ”cirka”.
+- En räkning per rad i 4.2024, 4.2156 och 4.2165. I 4.2156 står uträkningarna i matematikläge.
+- Allmänna rubriker som ”Bestäm gränsen” och ”Kontroll” har fått innehåll (4.2157, 4.2165).
+- 4.521 (största värdet läses vid morrhårets ände) har inget samband att visa i rubriken.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `ladagram` (74), se nedan.
+
+## `ladagram`, första delen: 4.03–4.278
+
+37 uppgifter (`tools/bygg-fas5-ma2-ladagram-a-2026-12-22.py`), med samma arbetssätt som i `kvartiler_percentiler`.
+
+- Rubrikerna visar vad som läses av eller räknas ut, till exempel ”Lådan går från \(Q_1=10\) till \(Q_3=20\) minuter”, ”Kvartilavståndet \(Q_3-Q_1\) …” och ”Variationsbredden: \(\text{största}-\text{minsta}\)”.
+- Facit, ledtrådar och alternativ skriver ”cirka”, och ”alltså” är borta ur två flervalskommentarer (4.52, 4.269).
+- I 4.274 står \(Q_1\) och \(Q_3\) i matematikläge, och den breda raden ”16 − 3 = 13 i stället för 13 − 3 = 10” är uppdelad.
+- 4.194 och 4.209 läser bara av medianstrecket och har ingen formel i rubriken.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `ladagram` 4.282–4.2147, se nedan.
+
+## `ladagram`, andra delen: 4.282–4.2147
+
+37 uppgifter (`tools/bygg-fas5-ma2-ladagram-b-2026-12-22.py`). Därmed är området klart med alla 74 uppgifter.
+
+- Samma arbetssätt som i första delen. `rader` delar nu också \Rightarrow utan mellanslag (4.360).
+- Breda rader i 4.282 (summorna står i tre rader) och 4.296 (den sorterade listan står på två rader) är uppdelade.
+- 4.297, 4.2032, 4.2085, 4.2144 och 4.2147 är rena tolkningar eller avläsningar och har ingen formel i rubriken.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `standardavvikelse` (92), se nedan.
+
+## `standardavvikelse`, första delen: 4.04–4.241
+
+35 uppgifter (`tools/bygg-fas5-ma2-standardavvikelse-a-2026-12-22.py`).
+
+- Formeln för standardavvikelsen visas inte (Ma2-beslutet 2026-11-05). Rubrikerna använder i stället \(s\), \(\bar x\) och omvandlingsreglerna \(\bar y=a\bar x+b\) och \(s_y=\lvert a\rvert\cdot s_x\) (4.21, 4.43, 4.56, 4.68, 4.86, 4.93, 4.97, 4.109). I 4.195 står \(\bar x\pm2s\) och i 4.201 \(\frac{x-\bar x}{s}\).
+- I 4.97 står \(3\cdot3{,}87298\) i stället för \(3\cdot\sqrt{15}\), som pekade mot formeln.
+- I 4.109 står medelvärdet som \(\bar x\) i stället för \(\mu\) och standardavvikelsen som \(s_x\), eftersom det är ett datamaterial.
+- Nytt i det allmänna steget: ”Läs av raden s” och ”Läs av raden Medel” får \(s\) och \(\bar x\) i rubriken, `rader` delar vid ”:\quad” och ”, alltså” blir ”, det vill säga”.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `standardavvikelse` 4.283–4.2164, se nedan.
+
+## `standardavvikelse`, andra delen: 4.283–4.392
+
+31 uppgifter (`tools/bygg-fas5-ma2-standardavvikelse-b-2026-12-22.py`).
+
+- GeoGebra-rubrikerna får \(\bar x\) och \(s\) också i formerna ”Läs av medelvärdet och s”, ”läs av Medel och s”, ”Jämför raden s” och ”Jämför raderna σ och s”.
+- I 4.372 står omvandlingen som \(\bar y=\frac{\bar x-60}{3}\) och \(s_y=\frac{s_x}{3}\). I 4.374 säger rubriken att \(s\) är densamma.
+- Formeln för standardavvikelsen visas inte.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Delkort med `spel: false` (till exempel 4.328 a, b och d) visas inte i Kunskapsgymmet och renderades därför inte. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `standardavvikelse` 4.393–4.2164, se nedan.
+
+## `standardavvikelse`, tredje delen: 4.393–4.2164
+
+26 uppgifter (`tools/bygg-fas5-ma2-standardavvikelse-c-2026-12-22.py`). Därmed är området klart med alla 92 uppgifter.
+
+- Begreppsuppgifterna (4.394, 4.395, 4.460, 4.462, 4.464, 4.480, 4.2152–4.2155) har \(s\) och \(\bar x\) i rubriken.
+- I 4.2154 står räkningen som matematik: \(15{,}8-14{,}6=1{,}2\) och \(s=\frac{1{,}2}{2}=0{,}6\).
+- I 4.2164 står GeoGebras \(s\approx4{,}69\) i stället för \(\sqrt{22}\), som pekade mot formeln.
+- Den långa listan i 4.455 står på två rader.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `normalfordelat_material` (75), se nedan.
+
+## `normalfordelat_material`, första delen: 4.06–4.253
+
+38 uppgifter (`tools/bygg-fas5-ma2-normalfordelat-a-2026-12-22.py`).
+
+- Nytt allmänt steg (`kalk`): rubriken där GeoGebras sannolikhetskalkylator ställs in, eller där en jämförelsegräns läses av, får fördelningens \(\mu\) och \(\sigma\) ur steget, till exempel ”Ställ in GeoGebras sannolikhetskalkylator: \(\mu=500\), \(\sigma=12\)”.
+- Facit utan rubriker (4.226, 4.248, 4.249, 4.253) har fått rubriker som \(\mu+2\sigma\) och ”Smal kurva ger liten \(\sigma\)”.
+- 4.232: \(P(X\ge1)\) i rubriken. 4.250: ”Det blå området ligger under \(\mu-2\sigma\)”.
+- 4.248: ”Ca” blir ”Cirka” även i alternativen.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `normalfordelat_material` 4.254–4.2151.

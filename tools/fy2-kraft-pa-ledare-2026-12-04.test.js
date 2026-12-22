@@ -55,7 +55,7 @@ test('Riktnings- och jämförelsefrågorna har ett korrekt, synligt svarsalterna
   const correct = new Map([
     [568, 'A uppåt, B snett nedåt åt höger'], [569, 'A åt höger, B nedåt'],
     [570, 'Lodrätt uppåt'], [572, '59 mN åt väster'], [573, '0,10 mN uppåt'],
-    [574, 'Kraften på PQ går ut ur pappret och kraften på RS in i pappret. Nettokraften är noll.'],
+    [574, 'Krafterna på PQ och RS tar ut varandra.'],
     [579, '6,0 mN uppåt'], [580, 'Den ökar med 2,0 g'], [581, '140°'],
     [582, 'A snett uppåt åt vänster, B åt höger, C nedåt'], [583, '15 mT snett uppåt åt vänster'],
   ]);

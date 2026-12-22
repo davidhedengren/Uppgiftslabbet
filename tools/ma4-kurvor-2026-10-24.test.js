@@ -43,11 +43,11 @@ test('Facit räknas om',()=>{
 
 test('Flervalskort har rätt alternativ',()=>{
   const ratt=id=>get(id).alternativ.filter(a=>a.ratt).map(a=>a.txt).sort();
-  assert.deepEqual(ratt('2.659'),['y = cos x']);assert.deepEqual(ratt('2.670'),['y = cos x − 3']);assert.deepEqual(ratt('2.687'),['y = 2 sin x + 3']);
-  assert.deepEqual(ratt('2.696'),['90°']);assert.deepEqual(ratt('2.708'),['R = √(a² + b²)']);
-  assert.deepEqual(ratt('2.675'),['y = sin(x + 360°)','y = sin(x − 360°)']);
+  assert.deepEqual(ratt('2.659'),['\\(y=\\cos x\\)']);assert.deepEqual(ratt('2.670'),['\\(y=\\cos x-3\\)']);assert.deepEqual(ratt('2.687'),['\\(y=2\\sin x+3\\)']);
+  assert.deepEqual(ratt('2.696'),['90°']);assert.deepEqual(ratt('2.708'),['\\(R=\\sqrt{a^2+b^2}\\)']);
+  assert.deepEqual(ratt('2.675'),['\\(y=\\sin(x+360^\\circ)\\)','\\(y=\\sin(x-360^\\circ)\\)']);
   assert.deepEqual(ratt('2.667'),['Grafen går genom punkten (0°, 3).','Perioden är 360°.','Största värdet är 3.']);
-  assert.deepEqual(ratt('2.705'),['Grafen går genom origo.','Grafen har en lodrät asymptot vid x = 45°.','Perioden är 90°.']);
+  assert.deepEqual(ratt('2.705'),['Grafen går genom origo.','Grafen har en lodrät asymptot vid \\(x=45^\\circ\\).','Perioden är 90°.']);
 });
 
 test('Grafer: bredd, ofyllda kurvor och tangens bruten vid asymptoter',()=>{

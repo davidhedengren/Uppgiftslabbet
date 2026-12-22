@@ -60,7 +60,7 @@ test('tabell, grafer, sekantlutning och gränsvärdesfråga', () => {
   assert.notEqual(end,2);
   assert.equal((curve(end)-curve(2))/(end-2),-9);
   assert.equal(task(1109).visaAlternativ,true);
-  assert.deepEqual(task(1109).alternativ.filter(a=>a.ratt).map(a=>a.txt),['Kvoten saknar värde vid h = 0 men närmar sig 7 när h närmar sig noll.']);
+  assert.deepEqual(task(1109).alternativ.filter(a=>a.ratt).map(a=>a.txt),['Kvoten saknar värde vid \\(h=0\\) men närmar sig 7 när \\(h\\) närmar sig noll.']);
   assert.equal(task(1112).självrättning,false);
   assert.match(task(1112).s,/g\(x\)-f\(x\)=g\(0\)-f\(0\)=3/);
 });

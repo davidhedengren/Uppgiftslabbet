@@ -4,7 +4,7 @@ test('Värde, lutning och andraderivata hålls isär',()=>{
  assert.equal(q('3.1201').rättSvar,(0-2)/(3-1));assert.equal(q('3.1202').rättSvar,(-4-(-4))/(3-1));
  assert.equal(q('3.1203').alternativ.find(a=>a.ratt).txt,'Positivt.');assert.ok((-1-(-3))/4>0);
  assert.equal(q('3.1204').rättSvar,6);const h=.0001,f=x=>x**3-3*x;assert.ok(Math.abs((f(1+h)-2*f(1)+f(1-h))/(h*h)-6)<1e-6);
- assert.equal(q('3.1205').alternativ.find(a=>a.ratt).txt,'x=3');for(const x of [0,1,2,3])assert.equal(3-(x-2)**2>0&&-2*(x-2)<0,x===3);
+ assert.equal(q('3.1205').alternativ.find(a=>a.ratt).txt,'\\(x=3\\)');for(const x of [0,1,2,3])assert.equal(3-(x-2)**2>0&&-2*(x-2)<0,x===3);
  assert.match(q('3.1206').alternativ.find(a=>a.ratt).txt,/kan vara negativ/);
  for(const x of [.1,.5,1,1.5,1.9]){assert.ok(2*x-6<0);assert.ok(2*x+1>0);} // Båda förstaderivatorna har derivatan 2.
 });

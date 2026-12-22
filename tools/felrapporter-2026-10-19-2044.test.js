@@ -28,7 +28,7 @@ test('Grafskärningarnas lösningar svarar på frågan och använder rätt model
  assert.ok(Math.abs(Math.exp(q('2.420').rättSvar)-3)<1e-12);
  assert.equal(Math.log(q('2.421').rättSvar-2),0);
  for(const id of ['2.420','2.421']){
-  assert.match(q(id).t,/punktens x-koordinat/);assert.doesNotMatch(q(id).s,/asymptot|polynomdivision/);
+  assert.match(q(id).t,/punktens \\\(x\\\)-koordinat/);assert.doesNotMatch(q(id).s,/asymptot|polynomdivision/);
   assert.match(q(id).t,/<svg/);assert.deepEqual(q(id).svarEtiketter,['x']);
  }
  assert.equal(q('2.420').traningsniva,2);assert.equal(q('2.420').tolerans,.005);

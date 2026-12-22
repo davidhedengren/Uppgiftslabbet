@@ -48,7 +48,7 @@ test('Inkoppling: amperemeter i serie, voltmeter parallellt',()=>{
  assert.deepEqual(ratta('8.543'),['Mellan A och B.']);
  assert.deepEqual(ratta('8.544'),['Parallellt med L2: mellan B och C.']);
  assert.deepEqual(ratta('8.545'),['I serie med L2: bryt ledningen vid R.']);
- assert.match(ratta('8.546')[0],/säkring/);
+ assert.match(ratta('8.546')[0],/lampan slocknar/);
  assert.match(ratta('8.547')[0],/Lampan lyser inte/);
  assert.match(ratta('8.548')[0],/10A.*10 A.*vid Q/);
  assert.match(ratta('8.549')[0],/Koppla bort batteriet/);

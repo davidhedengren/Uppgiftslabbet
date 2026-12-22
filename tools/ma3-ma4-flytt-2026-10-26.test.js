@@ -33,7 +33,7 @@ test('De flyttade korten finns bara i Ma4, med spår till sitt gamla Ma3-id',()=
 const text=x=>[x.t,x.s,x.ledtrad,JSON.stringify(x.alternativ||''),JSON.stringify(x.spelDelar||'')].join(' ');
 test('Ma3 innehåller inte längre nivå 2-innehåll som ämnesplanen lägger i Ma4',()=>{
   for(const x of A){const t=text(x);
-    assert.doesNotMatch(t,/radian|trigonometriska ettan|produktregeln(?! för logaritmer| ger ln)|kedjeregeln|inre derivata/i,x.id);
+    assert.doesNotMatch(t,/radian|trigonometriska ettan|produktregeln(?! för logaritmer| ger (?:[\\(]*)ln)|kedjeregeln|inre derivata/i,x.id);
     // sinus, cosinus och tangens hör bara hemma i Ma3c:s trigonometrikapitel, och där i grader
     if(/\\(sin|cos|tan)(?![a-z])/.test(x.t))assert.deepEqual(x.kurs,['1c'],x.id);
     if(x.kap!==4&&x.kap!==5)assert.doesNotMatch(x.t,/\\(sin|cos|tan)(?![a-z])/,x.id);

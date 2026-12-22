@@ -18,10 +18,10 @@ const GENERISK = /^(pröva sambandet för de givna villkoren|(se|jämför med) f
 
 /* Kort-id → det rätta alternativet (rättningen ska vara oförändrad). */
 const RATT = {
-  '2.653': 's = 6,0 − 0,08t',
-  '2.656': '2,35 ≤ m < 2,45',
+  '2.653': '\\(s=6{,}0-0{,}08t\\)',
+  '2.656': '\\(2{,}35\\le m\\lt2{,}45\\)',
   '2.657': '12,25 cm²',
-  '2.659': '4,5 ≤ x ≤ 7',
+  '2.659': '\\(4{,}5\\le x\\le7\\)',
   '0.1391': 'Bok',
   '0.1398': 'Provbit C',
   '2.647': '\\(L=160\\cdot(1/2)^{t/2}\\)',
@@ -71,13 +71,13 @@ test('Ma1 har inga felaktiga alternativ utan kommentar i spelbara kort', () => {
 
 test('kommentarerna utgår från tankefelet i just det svaret (stickprov)', () => {
   const k = (id, txt) => ren(uppgift(id).alternativ.find((a) => a.txt === txt).kommentar);
-  assert.match(k('2.653', 's = 8,4 − 0,08t'), /första avläsningen/);
-  assert.match(k('2.653', 's = 6,0 − 0,8t'), /2,4\/30 = 0,08/);
+  assert.match(k('2.653', '\\(s=8{,}4-0{,}08t\\)'), /första avläsningen/);
+  assert.match(k('2.653', '\\(s=6{,}0-0{,}8t\\)'), /2,4\/30 = 0,08/);
   // Ändrad 2026-12-16 (dubbla förklaringar): felkommentaren upprepar inte längre avrundningen, som den rätta förklarar.
-  assert.match(k('2.656', '2,35 ≤ m ≤ 2,45'), /kan inte visas både som 2,4 kg och som 2,5 kg/);
+  assert.match(k('2.656', '\\(2{,}35\\le m\\le2{,}45\\)'), /kan inte visas både som 2,4 kg och som 2,5 kg/);
   assert.match(k('2.657', '0,81 cm²'), /9 mm/);
   assert.match(k('2.657', '146,41 cm²'), /121 mm/);
-  assert.match(k('2.659', '4,5 ≤ x ≤ 9'), /9 − 9 = 0/);
+  assert.match(k('2.659', '\\(4{,}5\\le x\\le9\\)'), /9 − 9 = 0/);
   assert.match(k('0.1391', 'Ek'), /50 kr/);
   assert.match(k('0.1391', 'Ek'), /15 kr\/kg.*16 kr\/kg/);
   assert.match(k('0.1398', 'Provbit D'), /8\/16 = 0,5/);

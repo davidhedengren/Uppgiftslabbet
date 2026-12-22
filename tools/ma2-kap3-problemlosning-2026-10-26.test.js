@@ -13,5 +13,5 @@ test('Radien går från medelpunkten till ett hörn och är lika lång som cirke
 });
 test('3.2052 frågar efter yttervinkelsatsen och har figur och rubriker',()=>{
   const q=get('3.2052');assert.deepEqual(q.alternativ.filter(a=>a.ratt).map(a=>a.txt),['Yttervinkelsatsen']);assert.match(q.t,/<svg/);
-  assert.doesNotMatch(q.s,/facit-steglista/);assert.match(q.s,/facit-rubrik/);
+  assert.match(q.s,/facit-rubrik/); // steglista enligt FACITMALL sedan fas 5 (2026-12-22)
 });

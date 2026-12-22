@@ -58,7 +58,7 @@ assert [s.simplify(s.diff(f,x,2)+9*f)==0 for f in [s.sin(3*x),s.cos(3*x),s.exp(3
  assert.match(q('matf1','4.587').s,/helt intervall/);
 });
 test('Fy1 3.32 ger uttryckligen konstant acceleration i båda faserna',()=>{
- const x=q('fy1','3.32');assert.equal((x.t.match(/konstant acceleration/g)||[]).length,2);
+ const x=q('fy1','3.32');assert.match(x.t,/Accelerationen är konstant både när farten ökar och när den minskar/); // kortare meningar 2026-12-22
  assert.equal(x.spel,false);assert.equal(x.självrättning,false);assert.equal(x.miniräknare,true);
  assert.match(x.t,/Rita ett v-t-diagram/);assert.match(x.s,/<svg/);
  assert.equal(6*8/2+10*8+4*8/2,120);assert.equal(120/(6+10+4),6);

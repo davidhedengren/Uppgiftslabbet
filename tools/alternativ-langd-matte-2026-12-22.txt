@@ -1,0 +1,323 @@
+@ma1
+5.90
+3>Resultatet vore ovanligt om nollhypotesen stämde.
+3#Ett minst lika extremt resultat är så ovanligt att p-värdet ligger under den valda signifikansnivån.
+5.683
+3>Sambandet beror på elevernas ålder.
+3#Elever i årskurs 9 är både längre och har mer läxor. Inom varje årskurs syns ingen trend.
+5.545
+3>Att skillnaden är svår att förklara med slumpen
+3#Så stora skillnader är ovanliga om grupperna egentligen inte skiljer sig.
+6.61
+3>Modellen ger till slut negativa värden, och det är orimligt.
+3#En bil kan inte ha ett negativt värde. Dessutom minskar värdet oftast mest de första åren.
+5.675
+3>Resultatet är inget starkt belägg för att myntet är orättvist.
+3#Ett rättvist mynt ger minst lika många krona i ungefär 6 % av serierna, så slumpen kan mycket väl förklara resultatet.
+5.669
+2>Urval B är bättre, eftersom det är lottat och liknar befolkningen.
+2#Urval A har mer än dubbelt så stor andel äldre och når bara biblioteksbesökare.
+5.199
+3>Det finns positiv korrelation, men orsaken är inte bevisad.
+3#Undersökningen visar inte att mer studietid orsakar hela skillnaden.
+5.682
+1>Sambandet är starkt och negativt, men det visar ingen orsak.
+1#Korrelationskoefficienten r är ingen procentsats, och den visar inte att frånvaron orsakar de lägre resultaten.
+1.1777c
+0>Hur många kWh Anna kan använda på dagtid om räkningen blir 295 kr.
+1>Hur mycket räkningen blir om Anna använder 295 kWh på dagtid.
+3>Hur många kWh Anna använder på natten om räkningen blir 295 kr.
+5.44
+3>Det går inte, eftersom 10 inte är delbart med 3.
+3#De 10 fält som inte är gröna ska delas i förhållandet 2:1, alltså i tre lika stora delar.
+5.228
+3>I genomsnitt väntas cirka 30 händelser i lika stora grupper.
+3#En enskild grupp kan få fler eller färre händelser.
+6.53
+2>Modellen förutsätter att trädet aldrig slutar växa.
+2#Träd växer långsammare när de blir gamla och når till slut en största höjd.
+6.59
+1>Temperaturen kan följa ett annat mönster senare på dagen.
+1#Modellen bygger bara på de tre timmar då temperaturen mättes.
+1.1777a
+0>Hela räkningen för 200 kWh på dagtid och 150 kWh på natten.
+1>Hela räkningen för 350 kWh på dagtid.
+3>Hela räkningen för 200 kWh på natten och 150 kWh på dagtid.
+6.27
+0>Ett träd kan inte växa 0,35 m per år hur länge som helst.
+0#Tillväxten avtar när trädet blir gammalt.
+5.508
+1>Det finns en korrelation, men orsaken är okänd
+1#Undersökningen bevisar inte att frukosten ger högre betyg.
+5.563
+1>Man borde ha frågat på en onsdag i stället.
+2>Elever som inte äter i matsalen saknas i urvalet.
+2#De 40 första i kön är inte heller slumpmässigt valda.
+5.215
+3>A leder i stickprovet, men skillnaden kan bero på slumpen.
+3#Skillnaden är liten och stickprovet är litet, så man kan inte dra någon säker slutsats om hela populationen.
+5.492
+2>Risken fördubblades, men den är fortfarande mycket liten
+2#Den relativa risken fördubblades, men den absoluta risken är liten.
+6.23
+1>Den avklippta y-axeln gör att skillnaden ser större ut än den är.
+1#Skillnaden är bara 4 enheter.
+6.54
+0>Modellen ger en negativ volym, men en tank kan inte vara mer än tom.
+0#\(V(20)=180-300=-120\) liter.
+7.117
+2>Instrument B är bäst, eftersom dess osäkerhet är mindre än toleransen.
+2#Då går det lättare att skilja godkända detaljer från underkända.
+5.95
+2>I små grupper kan slumpen påverka medelvärdet mycket.
+2#Skillnaden kan ändras mycket om några få observationer byts ut.
+5.513
+0>Båda hänger ihop med ländernas ekonomi
+0#Ett rikare land har ofta både fler mobiler och bättre sjukvård.
+5.655
+1>Fallet med två krona räknas dubbelt. Rätt är \(\frac34\)
+1#Händelserna kan inträffa samtidigt, så \(\frac14\) måste dras bort från summan.
+5.512
+3>En korrelation bevisar inte ett orsakssamband
+3#Den visar bara att variablerna samvarierar.
+7.501
+3>För att ta hänsyn till osäkerheter
+3#Osäkerheterna finns i material, laster och beräkningar.
+1.1775c
+0>De hyrde maskiner olika många gånger.
+0#Avgiften 45 kr betalas för varje uthyrning. Månadsavgiften och timkostnaden är lika för båda.
+5.204
+3>Trenden är positiv, men den avvikande punkten bör undersökas.
+3#Punkten kan vara ett mätfel eller ett ovanligt men riktigt värde.
+4.42
+0>Noor borde använda tangens eftersom båda kateterna är kända.
+1>Noor har räknat hypotenusan fel; den är \(\sqrt7\).
+2>Noor har valt fel katet som motstående sida till vinkeln.
+2#Den minsta vinkeln ligger mitt emot den kortaste sidan, alltså sidan 2.
+3>Noors svar är korrekt eftersom \(\sqrt5\) är en katet.
+5.87
+0>En allvarlig brand ger både större skador och fler brandmän.
+0#Brandens storlek är en bakomliggande variabel.
+5.536
+1>De som inte svarar kan skilja sig från de andra
+5.535
+0>Urvalet saknar de som inte reser kollektivt
+0#De som reser men saknar appen kommer inte heller med.
+4.202
+2>Den kända katetens kvadrat ska subtraheras, inte adderas.
+2#När en katet söks är \(x^2=17^2-8^2\).
+3>Det finns inget fel i Alis uppställning.
+1.1719c
+0>Den ena har haft fler besök än den andra.
+3.513
+0>Samma totala ökning som 2 % varje år skulle ge
+0#Ökningen kan ha varit större vissa år och mindre andra år.
+5.112
+2>Samma person kan räknas flera gånger
+2#Då blir antalet besökare för högt.
+6.40
+1>Besökarna på webbsidan behöver inte likna hela befolkningen.
+1#De har dessutom själva valt att svara, så urvalet är inte slumpmässigt.
+5.224
+1>Det är billigare än att undersöka alla
+1#Det går också snabbare.
+5.546
+2>Osäkerheten när bara ett urval undersöks
+5.559
+1>Tio kast är för få för en säker slutsats.
+1.1362
+0>Lova skulle ha multiplicerat med 4. Rätt svar är x = 12.
+0#Lova har dividerat med 4 i stället.
+5.203
+2>Det kan finnas ett samband, men det är inte linjärt.
+2#Punkterna följer snarare en kurva som är lägst i mitten.
+5.280
+3>Slumpen gör att två stickprov sällan ger samma resultat.
+3#Resultaten kan skilja sig fast stickproven kommer från samma population.
+1.1559
+2>Det är fel: olikhetstecknet ska vändas, så \(x&lt;-4\).
+2#Man vänder tecknet när man delar med ett negativt tal.
+5.188
+2>Det finns ett samband mellan dem
+2#Andra faktorer kan också påverka livslängden.
+5.192
+2>Orsak kan undersökas med experiment
+2#I ett kontrollerat experiment ändrar man bara en sak i taget.
+5.567
+2>Den slumpmässiga osäkerheten minskar, men inte det systematiska felet.
+6.56
+3>\(x\) är en körsträcka och kan inte vara negativ.
+6.94
+0>Andelen ökade med 5 procentenheter och 25 % relativt.
+0#\(25-20=5\) procentenheter, och \(\frac{5}{20}=25\ \%\).
+6.62
+0>Befolkningen ökar med 4 % per tidsenhet.
+0#Förändringsfaktorn är 1,04 varje tidsenhet.
+5.177
+0>Urvalsfel – de som svarar liknar inte resten av skolan.
+5.187
+3>Sömn och provresultat samvarierar, men orsaken är okänd.
+5.447
+2>Antalet kulor i påsen har minskat
+2#Kanske har också antalet av den sökta färgen minskat.
+5.510
+2>Om grupperna skiljer sig åt på andra sätt
+2#En sådan skillnad kan förklara resultatet i stället för kaffet.
+6.415
+0>De saknar ett positionssystem
+0#Ett X betyder tio var det än står, men en etta i 100 betyder något annat än i 10.
+5.432
+3>Att den ena inte påverkar den andras sannolikhet
+5.504
+2>Att en variabel påverkar en annan
+2#Ändras den ena så ändras den andra som en följd av det.
+5.548
+0>Skillnaden kan vara mycket liten
+0#Med många deltagare kan även en liten skillnad bli säkerställd.
+1.1095
+1>Tvåan skulle också multipliceras med 3.
+1#Rätt är \(x+6=15\).
+7.440
+1>Kabeln väger ungefär 4,5 kg
+1#\(60\cdot0{,}075=4{,}5\) kg, så svaret 450 kg är orimligt.
+4.481
+0>De är motsatt riktade
+0#De är också lika långa.
+5.502
+0>Det finns ett samband som inte är linjärt
+7.466
+3>En del går förlorat vid kapning
+7.439
+3>Beloppet borde vara knappt 300 kr
+3#Tre kilo kostar cirka 270 kr, så 2 864 kr är orimligt.
+7.467
+0>Spillet ska läggas till
+0#Moa har dragit bort det. Rätt är \(50\cdot1{,}10=55\) m².
+3.470
+1>Priserna är 2,5 gånger så höga som år 2000
+1#Index 250 betyder 250 % av priset under basåret.
+5.527
+2>Att det liknar populationen
+2#Likheten ska gälla sådant som kan påverka svaren, till exempel ålder.
+5.516
+3>Fördela deltagarna slumpmässigt
+5.528
+1>Låta en dator slumpa 400 kunder
+1#Alla 8 000 kunder i registret har då samma chans att komma med.
+2.640
+1>Bollen passerar 25 m två gånger
+1#En gång på väg upp och en gång på väg ner.
+3.525
+1>Du får ränta även på räntan från år 1
+@matf1
+2.546
+3>Ett av talen \(n\) och \(n+1\) är alltid jämnt.
+2.541
+1>Lådprincipen: dela in heltalen i jämna och udda lådor.
+2>Numerisk approximation: testa många värden på \(n\).
+3>Partiell integration: integrera \(n^2\) i flera steg.
+2.575
+1>Ett av talen \(n\) och \(n+1\) är alltid jämnt.
+2.301
+3>Anta att \(\sqrt3\) är ett rationellt tal.
+3#Då kan \(\sqrt3\) skrivas \(p/q\) i förkortad form.
+2.305
+0>Induktion över reella tal: visa steget från \(n\) till \(n+1\).
+2>Numerisk approximation: testa många värden på \(n\).
+3>Rita en graf: läs av var \(n^2\) är jämnt.
+2.304
+2>Anta att ett heltal är både jämnt och udda.
+2.543
+0>Anta att det finns sådana heltal \(a,b\).
+@mato1
+3.1055
+0>Nej. Nivån har ett lokalt maximum vid \(t=5\).
+0#Vid \(t=5\) går nivån från att stiga till att sjunka. Det lokala minimet är vid \(t=8\). Att \(h'(5)=0\) räcker inte för att avgöra om punkten är ett maximum eller minimum.
+1.1325
+2>Det ska vara \(x(x-9)\).
+2#Man bryter ut \(x\). Konjugatregeln gäller en skillnad mellan två kvadrater, till exempel \(x^2-9\).
+2.1427
+2>Det ska vara \(3^x\ln3\).
+2#Potensregeln gäller bara när \(x\) är basen.
+4.719
+1>Det ska vara \(x=8\sin35^\circ\).
+1#Sidan \(x\) ligger mitt emot vinkeln.
+1.1379
+2>Uttrycket kan inte förkortas.
+2#\(x\) är en term i täljaren, inte en faktor.
+2.1307
+0>Tangenten i \(x=2\) har lutningen \(-0{,}75\).
+0#Derivatan är tangentens lutning. Grafen lutar nedåt där.
+1.962
+0>Minsta värdet är 4 och nås för alla \(x\) från −2 till 2.
+3.1536
+1>Nej, kvoten närmar sig två olika värden
+4.747
+2>Sidan 10 cm ligger mitt emot vinkeln 75°.
+2#\(C=180^\circ-40^\circ-65^\circ=75^\circ\), så sidan 10 cm hör ihop med \(\sin75^\circ\).
+1.1516
+1>Nej, gränsvärde saknas
+4.600
+2>Sinussatsen med vinkeln C
+2#Vinkelsumman ger först \(C=75^\circ\).
+1.954
+1>Nej, andra funktioner kan ge samma tabellvärden.
+2.1131
+0>Sekantens lutning närmar sig tangentens lutning.
+0#Q närmar sig P. Det är grundidén bakom derivatan.
+2.1768
+1>Kostnaden ökar i genomsnitt med 35 kr per tröja
+1#Det gäller när antalet ökar från 10 till 20 tröjor.
+1.951
+0>Värdena är lika där båda är definierade.
+3.1414
+0>Lutningen ökar hela tiden.
+0#Grafen böjer uppåt.
+1.1286
+1>Uttrycket är definierat för alla \(x\).
+1#\(x^2+4\) kan aldrig bli 0.
+3.809
+1>Punkten är en terrasspunkt.
+1#Tangenten är horisontell, men derivatan är positiv på båda sidor.
+2.1255
+3>f′(x) måste vara 0 någonstans.
+2.1340
+0>Nej, kvoten \(f^{\prime}(x)/f(x)\) är inte konstant.
+0#Kvoten är 2 när \(x=1\) men 1 när \(x=2\).
+2.516
+3>Inget av nollställena är positivt.
+1.955
+2>Nej, 45 kr ligger mellan delarnas priser.
+2.1621
+2>Ökningstakten är 2 % av antalet djur.
+3.1175
+0>Den kan vara en extrempunkt eller en terrasspunkt.
+0#\(x^4\) har en minimipunkt, \(-x^4\) en maximipunkt och \(x^3\) en terrasspunkt i origo.
+3.1388
+1>\(f(x)=x^2\) för \(x\lt 0\) och \(f(x)=x^3\) för \(x\ge0\)
+1#Delarna möts i origo, och båda har lutningen 0 där. Då blir det inget hörn.
+3.1508
+0>Bara derivatans nollställen i intervallet
+1>Bara intervallets ändpunkter, \(a\) och \(b\)
+2>Derivatans nollställen i intervallet samt \(a\) och \(b\)
+1.1599
+0>\(f(a)\) finns och \(\lim\limits_{x\to a}f(x)\) finns
+0#Det räcker inte. De två måste också vara lika, annars ligger punkten utanför resten av grafen.
+@mato2
+2.751
+0>Nej. Grafen närmar sig en parabel, inte en rät linje.
+0#Kvoten blir \(x^2+x+1\) plus en rest. En sned asymptot kräver att täljarens grad är exakt ett högre än nämnarens.
+4.587
+0>\(\operatorname{Im}z=\operatorname{Re}z\)
+0#Mittpunktsnormalen till sträckan mellan 2 och 2i är linjen \(y=x\).
+4.557
+0>Två icke-reella lösningar
+0#Uttrycket under roten är −3. Lösningarna är konjugat till varandra.
+4.683
+0>Under rottecknet ska det stå \(-4\).
+0#\(9-13=-4\), så lösningarna blir \(-3\pm2i\). Under rottecknet står ett negativt tal, så lösningarna är inte reella.
+2.645
+0>Grafen har den vågräta asymptoten y = 0.
+0#Nämnaren växer obegränsat långt ut åt båda hållen, så funktionsvärdet närmar sig 0.
+4.693
+0>Ja. Ett reellt tal \(a\) kan skrivas \(a+0i\).

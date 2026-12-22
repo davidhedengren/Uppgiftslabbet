@@ -27,7 +27,7 @@ test('Rätt alternativ följer momentmodellen för vridpunktens läge',()=>{
  for(const d of [0,30,60,89])assert.ok((51-50)*Math.cos(rad(d))>0);assert.match(ratt('4.904')[0],/lodrätt/);
  // h = 0 och lika massor: momenten är lika i alla lägen.
  assert.match(ratt('4.905')[0],/kvar/);
- assert.match(ratt('4.906')[0],/A går tillbaka.*B blir kvar.*C tippar/);
+ assert.match(ratt('4.906')[0],/A blir vågrät.*B stannar.*C tippar/);
  assert.ok(vila(100,101,15,1)>vila(100,101,15,3));assert.ok(vila(100,101,10,3)<vila(100,101,15,3));assert.ok(vila(200,201,15,3)<vila(100,101,15,3));
  assert.match(ratt('4.909')[0],/^Minska h/);
 });
