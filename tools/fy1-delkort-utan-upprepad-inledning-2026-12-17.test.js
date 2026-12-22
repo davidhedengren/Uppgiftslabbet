@@ -5,7 +5,7 @@ vm.runInNewContext(fs.readFileSync(path.join(__dirname, '..', 'uppgifter.js'), '
 const B = JSON.parse(JSON.stringify(c.window.BANK));
 const Q = (id) => { const t = B.find((q) => q.id === id); assert.ok(t, id); return t; };
 const del = (id, e) => Q(id).spelDelar.find((d) => d.etikett === e);
-const tal = (s) => [...new Set((s || '').replace(/<[^>]+>/g, ' ').match(/\d+(?:,\d+)?/g) || [])];
+const tal = (s) => [...new Set((s || '').replace(/<[^>]+>/g, ' ').replace(/_\d/g, '').match(/\d+(?:,\d+)?/g) || [])];
 const UNDANTAG = new Set(['3.301', '3.302', '3.303', '3.304', '3.305', '3.306', '3.307', '3.308', '7.30', '8.127', '8.164', '9.36', '9.49', '6.72']);
 
 test('inget delkort börjar med inledningen och upprepar sedan alla dess tal', () => {

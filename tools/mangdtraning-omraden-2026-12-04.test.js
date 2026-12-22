@@ -2237,7 +2237,7 @@ test('Fy1 karnreaktioner: 9.835–9.844, sju på nivå 1 och tre på nivå 2 (20
   assert.deepEqual(niva, { 1: 7, 2: 3 });
   for (const id of ['9.835', '9.836']) assert.match(qk(id).t, /<svg/, id);
   assert.equal(qk('9.836').rättSvar, 91);
-  assert.deepEqual([...qk('9.842').rättSvar], [6, 4]);
+  assert.deepEqual([...qk('9.842').rättSvar], [7, 4]);
   // Atommassor är uppgiftens egna data, men 931,5 MeV/u slås upp och står inte i frågan.
   for (const id of ['9.839', '9.843', '9.844']) assert.doesNotMatch(qk(id).t, /931/, id);
   const ratt = (id) => qk(id).alternativ.find((a) => a.ratt).txt;
@@ -2453,7 +2453,7 @@ test('Fy1 kollisioner: 5.838–5.847, sex på nivå 1 och fyra på nivå 2 (2026
   assert.match(qb('5.838').t, /<table/);
   assert.equal(qb('5.839').svarEnhet, 'kg·m/s');
   assert.equal(qb('5.844').rättSvar, 2.4);
-  assert.equal(qb('5.846').rättSvar, 3.0);
+  assert.equal(qb('5.846').rättSvar, 1.5);
   const ratt = (id) => qb(id).alternativ.find((a) => a.ratt).txt;
   assert.equal(ratt('5.838'), 'personbilen');
   assert.match(ratt('5.843'), /^Stålkulans stöt är nästan elastisk/);

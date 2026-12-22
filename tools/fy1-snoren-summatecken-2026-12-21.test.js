@@ -36,7 +36,7 @@ test('4.317 har figur, enkel fråga och facit som stämmer', () => {
   assert.match(u.t, /<svg[^>]*role="img"/);
   assert.match(u.t, /ljuskrona med massan 72 kg/);
   assert.match(u.t, /Varje lina tål högst 500 N/);
-  assert.match(u.t, /Hur liten får vinkeln α vara\?/);
+  assert.match(u.t, /Hur liten får vinkeln \\\(\\alpha\\\) vara\?/);
   assert.doesNotMatch(u.t, /symmetriskt|horisontalplanet/);
   const vinkel = (Math.asin((72 * g) / 1000) * 180) / Math.PI;
   assert.ok(Math.abs(vinkel - u.rättSvar) < 0.005);

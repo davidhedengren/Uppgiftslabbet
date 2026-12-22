@@ -17,7 +17,7 @@ test('Givna modellvärden, riktningar, sträckor och experimentdata finns kvar',
  assert.match(q('4.378').kgInstruktion,/6 370 km/);/* 2026-11-27: jordradien är ett tabellvärde och står bara i kgInstruktion; svaret rättas mot samma radie (agent/FY1_GRANSKNING_2026-11-27.md) */assert.match(q('4.9').t,/4\{,\}0\\cdot10\^\{24\}\\\) kg/);
  assert.match(q('4.19').t,/Bortse från energiförluster/);
  assert.match(q('9.71').t,/2,014102 u/);assert.match(q('9.71').t,/4,002603 u/);
- assert.match(q('4.368').t,/En elev skriver g = 9,82/); // själva felsökningsexemplet, inte en ledning
+ assert.match(q('4.368').t,/En elev skriver \\\(g=9\{,\}82/); // själva felsökningsexemplet, inte en ledning
  assert.match(fy2.find(q=>q.id==='2.503').t,/9\{,\}788/); // lokala g-värden är själva jämförelsens data
  for(const id of ['8.22','9.12','6.347'])for(const t of texts(q(id)))assert.doesNotMatch(t,/6\{,\}674|8\{,\}99|R=8,31|Använd/);
 });

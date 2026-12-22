@@ -20,9 +20,9 @@ test('Figurerna ger inte räknealgoritmen; permutationernas facit oförändrade'
  assert.ok(!/Blocken kan byta plats|ett block/.test(q(matf,'1.26').t));
 });
 test('Bläckdroppens krafttecken och fullständiga självständiga delkort',()=>{
- const p=q(fy2,'3.346'),a=1.5e-13*1.4e6/1.3e-10-9.82,t=.016/18;
- near(p.rättSvar[0],a*t*t/2);near(p.rättSvar[1],Math.atan(a*t/18)*180/Math.PI);
- for(const d of p.spelDelar){assert.match(d.t,/fältet är riktat nedåt/);assert.match(d.t,/tyngdkraften/);assert.match(d.t,/<svg/);assert.match(d.s,/1606/);assert.match(d.s,/8\{,\}89/);assert.match(d.s,/facit-rubrik/);assert.equal(d.miniräknare,true);}
+ const p=q(fy2,'3.346'),a=2.0e-13*1.0e6/1.5e-10-9.82,t=.020/20;
+ near(p.rättSvar[0],a*t*t/2);near(p.rättSvar[1],Math.atan(a*t/20)*180/Math.PI);
+ for(const d of p.spelDelar){assert.match(d.t,/fältet är riktat nedåt/);assert.match(d.t,/tyngdkraften/);assert.match(d.t,/<svg/);assert.match(d.s,/1324/);assert.match(d.s,/1\{,\}0\\cdot10\^\{-3\}/);assert.match(d.s,/facit-rubrik/);assert.equal(d.miniräknare,true);}
  assert.ok(!/försumbar/.test(JSON.stringify(p)));assert.equal(p.spelDelar[1].traningsniva,4);
 });
 test('Oljedroppens tyngd behövs; b använder samma data och mål som facit',()=>{

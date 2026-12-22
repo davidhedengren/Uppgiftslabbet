@@ -4184,4 +4184,67 @@ Svaren är kontrollräknade och oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
 
-Nästa: `vvs_fastighetsprogrammet` (43).
+Nästa: `vvs_fastighetsprogrammet`, se nedan.
+
+## `vvs_fastighetsprogrammet`, första delen: 5.69–5.89
+
+21 uppgifter (`tools/bygg-fas5-ma2-vvs-a-2026-12-22.py`). Området har 42 uppgifter.
+
+- Uppgifter med flera svarsfält men utan a)/b) i texten har fått ett sammanhängande facit.
+- Exponentialekvationerna löses grafiskt i GeoGebra.
+- 5.82 löses med pq-formeln.
+- 5.79 kvadratkompletteras.
+- `\qquad` i uppgiftstexten till 5.76, 5.78 och 5.83 är ersatt med två formelrader.
+- Ordet ”extrapolationer” är borttaget ur 5.83, både i facit och i ledtråden.
+
+Svaren är kontrollräknade och oförändrade.
+
+Här står `id` inte först i uppgiftsobjekten. `span` i `fas5_hjalp.py` letar nu bakåt tills objektet med rätt id hittas.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `vvs_fastighetsprogrammet` 5.90–5.182, se nedan.
+
+## `vvs_fastighetsprogrammet`, andra delen: 5.90–5.182 (området klart)
+
+21 uppgifter (`tools/bygg-fas5-ma2-vvs-b-2026-12-22.py`).
+
+- Andragradsekvationerna i 5.91, 5.101 och 5.164 löses med pq-formeln.
+- Maxvärden hittas med symmetrilinjen.
+- Exponentialekvationerna i 5.95 och 5.182 löses grafiskt i GeoGebra.
+- 5.181:
+  - Regressionen görs med RegLin i GeoGebra.
+  - Handkontrollen med summor är borttagen, eftersom summaformeln inte hör till Ma2.
+  - Ordet extrapolation är borttaget.
+- 5.162 saknade lösning och har fått en.
+- I 5.95 är det interna ”På nivå 2a …” borttaget.
+
+Svaren är kontrollräknade och oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Därmed har alla programområden i kapitel 5 gått igenom fas 5.
+
+Nästa: kontrollera kvarvarande Ma2-områden med tomma rubriker, se nedan.
+
+## Hela Ma2: kontroll och sista städning (fas 4 och 5)
+
+Hela `uppgifterma2.js` är genomsökt. Alla facit har rubriker, och inga facit har tomma rubriker (”—”). `\Rightarrow` finns
+bara kvar i `sats_bevis`, där implikationspilen är det som tränas.
+
+Städningen (`tools/bygg-fas5-ma2-stadning-2026-12-22.py`) ändrar 28 uppgifter:
+
+- ”Alltså” i 26 facit är ersatt, valt för hand efter sammanhanget: ”det vill säga”, ”så”, ”därför” eller ingenting.
+- Felvalen i 5.185 och 5.188 har fått kommentarer med uträkning. Nu har varje felval i Ma2 en kommentar.
+- Ma2 hade 214 korta kommentarer. De är specifika (”Det är en tangent.”) och står kvar.
+
+`felrapporter-2026-12-08-1817.test.js` godtar nu ”det vill säga” i svarsraden till 2.569. Beslutet att facit svarar med
+uttrycket gäller fortfarande.
+
+Kontroller:
+
+- KG 0 fel.
+- Validatorn har två anmärkningar färre (167 → 165).
+- Ma2-sviten är oförändrad.
+
+Nästa: Ma2 är klar i fas 4 och 5. Öppna beslut: dubbletterna 2.38/2.251 och 2.475/2.722 i `rotekvationer`.

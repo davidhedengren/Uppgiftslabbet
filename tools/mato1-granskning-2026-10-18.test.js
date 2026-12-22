@@ -12,7 +12,7 @@ test('Definitionsvillkor och uttryck kräver separata svar',()=>{
 test('Gränstider och kontinuitet kontrolleras matematiskt',()=>{
  const a=12*Math.asin(4/7)/Math.PI,b=12-a,T=t=>18+7*Math.sin(Math.PI*t/12);
  assert.ok(Math.abs(T(a)-22)<1e-12);assert.ok(Math.abs(T(b)-22)<1e-12);assert.ok(T(6)>22&&T(12)<22);
- assert.equal(a.toFixed(2),'2.32');assert.equal(b.toFixed(2),'9.68');assert.match(flyttat('1.272').s,/2\{,\}32/);assert.match(q('1.187').t,/kontinuerliga/);assert.match(q('1.435').t,/miljarder/);
+ assert.equal(a.toFixed(2),'2.32');assert.equal(b.toFixed(2),'9.68');assert.match(flyttat('1.272').s,/2\{,\}32/);assert.match(q('1.187').t,/kontinuerliga/);assert.match(q('1.435').t,/antalet rådjur/);
 });
 test('Faktoriseringens fyra rötter och sekantens gränsvärde',()=>{
  for(const x of q('1.580').rättSvar[1])assert.equal(x**4-5*x*x+4,0);

@@ -3057,3 +3057,51 @@ test('vård och omsorg (5.53–5.180): steglistor, grafisk lösning och eget huv
   assert.match(id('5.179').s, /221\{,\}7/);
   assert.match(id('5.160').alternativ.find(a => a.ratt).txt, /^Cirka 90 %/);
 });
+
+test('VVS och fastighet (5.69–5.89): steglistor, sammanhängande facit och inga extrapolationer', () => {
+  const ids = ['5.69', '5.72', '5.73', '5.75', '5.76', '5.77', '5.78', '5.79', '5.80', '5.81', '5.82', '5.83', '5.84',
+    '5.85', '5.86', '5.87', '5.88', '5.89'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, q.alternativ, q.spelDelar]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|aligned|gathered|alltså|[Uu]ngefär|dessutom|\bCa\b|[Ee]xtrapol/, x);
+    assert.doesNotMatch(q.s, /facit-rubrik">—</, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.t, /qquad/, x);
+    if (!/<p>a\)/.test(q.t)) assert.doesNotMatch(q.s, /facit-mark/, x);
+  }
+  assert.match(id('5.82').s, /pq-formeln/);
+  assert.match(id('5.79').s, /7\{,\}04/);
+});
+
+test('VVS och fastighet (5.90–5.182): steglistor, pq-formeln och regression utan summor', () => {
+  const ids = ['5.90', '5.91', '5.92', '5.95', '5.96', '5.97', '5.98', '5.99', '5.100', '5.101', '5.102', '5.161', '5.162',
+    '5.164', '5.181', '5.182'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, q.alternativ, q.spelDelar]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|\\\\sum|\\\\boxed|aligned|gathered|alltså|[Uu]ngefär|[Dd]essutom|\bCa\b|[Ee]xtrapol/, x);
+    assert.doesNotMatch(q.s, /facit-rubrik">—</, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.t, /qquad/, x);
+    if (!/<p>(?:<strong>)?a\)/.test(q.t)) assert.doesNotMatch(q.s, /facit-mark/, x);
+  }
+  assert.match(id('5.181').s, /RegLin/);
+  assert.match(id('5.101').s, /pq-formeln/);
+  assert.doesNotMatch(id('5.95').s, /nivå 2a/);
+});
+
+test('hela Ma2 efter fas 5: inget ”alltså” i facit och kommentar till varje felval', () => {
+  const s = require('fs').readFileSync(require('path').join(__dirname, '..', 'uppgifterma2.js'), 'utf8');
+  const bank = JSON.parse(s.slice(s.indexOf('['), s.lastIndexOf(']') + 1)).filter(q => !q.historisk);
+  for (const q of bank) {
+    const facit = JSON.stringify([q.s, (q.spelDelar || []).map(d => d.s)]);
+    assert.doesNotMatch(facit, /[Aa]lltså/, q.id);
+    for (const k of [q, ...(q.spelDelar || [])]) {
+      for (const a of k.alternativ || []) {
+        if (!a.ratt) assert.ok((a.kommentar || '').trim(), `${q.id}: ${a.txt}`);
+      }
+    }
+  }
+  assert.match(id('5.188').alternativ.find(a => a.txt === 'Hälften.').kommentar, /21 minuter/);
+});
