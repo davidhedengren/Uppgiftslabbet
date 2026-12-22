@@ -3134,4 +3134,27 @@ Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten �
 
 Området är klart. Alla 81 uppgifter har stegfacit utan aligned, ⇒ och ⇔, och ett områdestest kontrollerar det.
 
-Nästa: `sats_bevis`.
+Nästa: `sats_bevis`, se nedan.
+
+## `sats_bevis`, första delen: 3.11–3.207
+
+Området har 79 uppgifter, och 78 av dem behöver arbete. Den här delen omfattar 20 uppgifter (`tools/bygg-fas5-ma2-sats-bevis-a-2026-12-22.py`).
+
+I det här området är ⇒ och ⇔ själva ämnet. Där står de kvar, i rubriker som ”Pröva \(A\Rightarrow B\)”, men de används inte som räknepilar.
+
+Vad som var fel:
+- Facit saknade rubriker.
+- 3.11, 3.21 och 3.207 började med samma mallmening: ”Kontrollera riktningen i påståendet …”.
+- 3.11 svarade ”Påståendet är inte en ekvivalens”, fast frågan gällde om det omvända påståendet är sant. Nu är svaret ”Nej. En romb behöver inte ha räta vinklar …”.
+- Ledtråden i 3.107 var svaret, och flera ledtrådar hade x²=16 och liknande som vanlig text.
+- 3.105 hade en bred `\qquad`-visning i uppgiftstexten. Den är nu löptext.
+
+Vad som ändrades:
+- Varje facit prövar riktningarna var för sig och ger motexemplet i rubriken, till exempel ”Motexempel: \(x=-4\)” eller ”Motexempel: \(n=40\)”.
+- Nya motexempelfigurer: en romb med \(60^\circ\) och \(120^\circ\) (3.11), en likbent triangel som inte är liksidig (3.71) och en likbent parallelltrapets med lika långa diagonaler (3.136).
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och `granska-svg` ger 0 ERROR och inga varningar för de nya figurerna.
+
+Nästa: `sats_bevis` 3.225–3.329.

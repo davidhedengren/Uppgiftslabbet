@@ -2034,3 +2034,18 @@ test('geometriska_begrepp_definitioner (3.2191–3.2209): en räkning per rad, o
     assert.doesNotMatch(q.s, /aligned|\\Rightarrow|\\Leftrightarrow/, q.id);
   }
 });
+
+test('sats_bevis (3.11–3.207): stegfacit som prövar riktningarna, ingen mallmening, motexempelfigurer', () => {
+  const ids = ['3.11', '3.21', '3.40', '3.51', '3.71', '3.72', '3.83', '3.104', '3.105', '3.106', '3.107', '3.117', '3.118',
+    '3.124', '3.125', '3.136', '3.137', '3.194', '3.196', '3.207'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'sats_bevis', x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(JSON.stringify([q.t, q.s, q.ledtrad]), /Kontrollera riktningen i påståendet|[Aa]lltså|\\\\q?quad/, x);
+  }
+  for (const x of ['3.11', '3.71', '3.136']) assert.match(id(x).s, /<svg/, x);
+  assert.match(id('3.11').s, /Svar:<\/strong> Nej/);
+  assert.doesNotMatch(id('3.107').ledtrad, /är alltid delbart med 3/);
+});

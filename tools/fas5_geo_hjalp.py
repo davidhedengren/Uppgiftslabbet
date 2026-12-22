@@ -291,3 +291,28 @@ def fig_triangel_bisektris(vA, vB, etiketter):
     if etiketter.get('D'):
         b += [bage(*D, 22, 0, halv - 180, ORA), btext(*D, 44, 0, halv - 180, etiketter['D'])]
     return svg(340, 200, ''.join(b), 'Triangeln ABC med bisektrisen CD från den största vinkeln C')
+
+
+def fig_romb():
+    """Romb med vinklarna 60° och 120°: alla sidor lika långa men inga räta vinklar."""
+    A, s = (40, 150), 130
+    B = (A[0] + s, A[1])
+    D = pkt(*A, s, 60)
+    C = (D[0] + s, D[1])
+    b = [polygon([A, B, C, D], fill='#edf4f8'), streck_mitt(*A, *B), streck_mitt(*B, *C), streck_mitt(*C, *D),
+         streck_mitt(*D, *A), bage(*A, 24, 0, 60), btext(*A, 44, 0, 60, '60°'),
+         bage(*B, 20, 60, 180, BLA), btext(*B, 40, 60, 180, '120°', BLA),
+         tt(A[0] - 12, A[1] + 6, 'A', 15), tt(B[0] + 10, B[1] + 14, 'B', 15), tt(C[0] + 12, C[1] - 2, 'C', 15),
+         tt(D[0] - 12, D[1] - 2, 'D', 15)]
+    return svg(320, 175, ''.join(b), 'Romb ABCD med fyra lika långa sidor och vinklarna 60 och 120 grader')
+
+
+def fig_trapets_diagonaler():
+    """Likbent parallelltrapets: diagonalerna är lika långa men vinklarna är inte räta."""
+    A, B, C, D = (25, 155), (275, 155), (205, 50), (95, 50)
+    b = [polygon([A, B, C, D], fill='#edf4f8'), linje(*A, *C, BLA, 2.4), linje(*B, *D, BLA, 2.4),
+         streck_mitt(*A, *D), streck_mitt(*B, *C),
+         parallellmarke(*A, *B, 1, GRA), parallellmarke(*D, *C, 1, GRA),
+         tt(A[0] - 12, A[1] + 6, 'A', 15), tt(B[0] + 12, B[1] + 6, 'B', 15), tt(C[0] + 12, C[1] - 4, 'C', 15),
+         tt(D[0] - 12, D[1] - 4, 'D', 15)]
+    return svg(300, 180, ''.join(b), 'Likbent parallelltrapets ABCD med de lika långa diagonalerna AC och BD')
