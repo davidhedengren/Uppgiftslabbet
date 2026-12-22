@@ -2134,3 +2134,13 @@ test('yttervinkelsatsen (3.181–3.355): satsen med uppgiftens vinklar i rubrike
   for (const x of ['3.270', '3.272', '3.273', '3.276', '3.292', '3.346', '3.355']) assert.match(id(x).s, /<svg/, x);
   assert.match(id('3.182').s, /x_1=8\\text\{ eller \}x_2=-5/);
 });
+
+test('yttervinkelsatsen (3.383–3.392): egna ledtrådar i stället för mallen, en räkning per rad', () => {
+  for (let n = 383; n <= 392; n++) {
+    const q = id(`3.${n}`);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, q.id);
+    assert.doesNotMatch(q.s, /gathered|\\Rightarrow|\\q?quad|facit-rubrik">Kontroll/, q.id);
+    assert.doesNotMatch(q.ledtrad, /I vissa uppgifter/, q.id);
+  }
+  assert.match(id('3.389').s, /angle B=90\^\\circ\\\): triangeln är rätvinklig/);
+});

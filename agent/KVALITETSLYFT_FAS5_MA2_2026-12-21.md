@@ -3254,4 +3254,18 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `yttervinkelsatsen` 3.383–3.562.
+Nästa: `yttervinkelsatsen` 3.383–3.562, se nedan.
+
+## `yttervinkelsatsen`, tredje delen: 3.383–3.392
+
+Den här delen omfattar 10 uppgifter (`tools/bygg-fas5-ma2-yttervinkelsatsen-c-2026-12-22.py`).
+
+- Satsen står i rubriken med uppgiftens vinklar, och varje räkning står på en egen rad. Prövningen heter ”Pröva …”.
+- 3.385–3.392 hade samma långa mallledtråd (”… I vissa uppgifter kan du också behöva …”). Nu har varje uppgift en egen ledtråd som pekar mot nästa tanke utan att ge ekvationen.
+- I 3.389 motiveras ”rätvinklig” med \(\angle B=90^\circ\) i rubriken.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `yttervinkelsatsen` 3.490–3.562.
