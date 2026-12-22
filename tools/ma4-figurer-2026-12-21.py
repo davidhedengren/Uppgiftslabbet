@@ -636,7 +636,7 @@ TEXT |= {
     '4.44': [('x^4-5x^2+4=0', 'x^4-10x^2+9=0')],
     '4.270': [(r'nollställena \(2+i\) och \(-1\), där \(-1\) är', r'nollställena \(1+3i\) och \(2\), där \(2\) är')],
     '4.281': [(r'\(1+2i\) och \(-3\)', r'\(2+i\) och \(-1\)')],
-    '4.334': [('x^5-4x^3+x+1', 'x^5-5x^3+2x+3'), (r'har de två komplexa rötterna som nollställen.', r'har de två icke-reella rötterna som nollställen. Svara med tre decimaler.')],
+    '4.334': [('x^5-4x^3+x+1', 'x^5-5x^3+2x+3'), (r'har de två komplexa rötterna som nollställen.', r'har de två icke-reella rötterna som nollställen')],
     '4.404': [('x^4+5x^2+4', 'x^4+8x^2-9')],
     '4.447': [(r'\(1+i\) och \(2i\)', r'\(1+i\) och \(3i\)')],
     '4.604': [('x^4-5x^2+4', 'x^4-13x^2+36')],
