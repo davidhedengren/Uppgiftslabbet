@@ -944,3 +944,20 @@ test('mer_om_andragradsekvationer (2.30–2.486): rubrik på varje steg, värdet
   assert.match(id('2.168').s, /Kvadratkomplettera/);
   assert.match(id('2.246').s, /Pq-formeln/);
 });
+
+test('mer_om_andragradsekvationer (2.487–6.20): varje del har egna steg med rubriker, delkorten i 2.630 har ledtrådar', () => {
+  const ids = ['2.487', '2.620', '2.630', '2.692', '2.785', '2.786', '2.787', '2.788', '2.789', '2.790', '2.791', '6.14', '6.20'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'mer_om_andragradsekvationer', x);
+    const steg = q.s.split('<li>').length - 1;
+    assert.ok(steg >= 3, x);
+    assert.equal((q.s.match(/facit-rubrik/g) || []).length, steg, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\qquad|aligned/, x);
+    for (const d of q.spelDelar || []) {
+      assert.match(d.s, /facit-rubrik/, x + d.etikett);
+      assert.ok((d.ledtrad || '').length > 25, x + d.etikett);
+    }
+  }
+  assert.match(id('2.630').spelDelar[0].s, /x\^2-\(6\+k\)x\+9=0/);
+});

@@ -1354,4 +1354,30 @@ Kontroller:
 - Hela Ma2-sviten går igenom med samma kända fel. Det gäller också `ma2-mer-andragrad-2026-12-08`,
   `ma2-pq-runda3-2026-11-04` och `ma2-felrapporter-2026-11-05-2156`.
 
-Nästa: `mer_om_andragradsekvationer` 2.487–6.20.
+Nästa: `mer_om_andragradsekvationer` 2.487–6.20, se nedan.
+
+## `mer_om_andragradsekvationer`, andra delen: 2.487–6.20
+
+Byggskript: `tools/bygg-fas5-ma2-mer-andragrad-b-2026-12-22.py`. Alla 13 uppgifter är omskrivna, och svaren är
+omräknade och oförändrade.
+
+Vad som var fel:
+- Sju facit saknade rubriker eller bestod av en enda mening.
+- 2.630 räknade ut den gemensamma ekvationen före delarna, så delkorten saknade den.
+- Fem facit hade aligned-block och ⇒.
+- Delkorten i 2.630 saknade ledtrådar.
+
+Vad som ändrades:
+- Varje del har egna steg med rubriker.
+- 2.692 visar tre metoder: kvadratrotsmetoden, att bryta ut \(x\) och pq-formeln.
+- Delkorten i 2.630 har egna ledtrådar.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (18 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det gäller också `ma2-pq-metod-2026-11-04` och
+  `ma2-pq-runda3-2026-11-04`; där finns rubrikerna ”Pq-formeln”, ”Sätt in p och q” och ”Bryt ut den gemensamma
+  faktorn” kvar.
+
+Nästa: `mer_om_andragradsekvationer` 2.1036–2.1048.
