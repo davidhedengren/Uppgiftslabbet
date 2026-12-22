@@ -1957,4 +1957,27 @@ Hela området har 74 uppgifter. Alla har rubriker, och inget facit i området ha
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn, SVG-testerna och hela Ma2-sviten är oförändrade.
 
-Nästa: `andragradsfunktion_graf`.
+Nästa: `andragradsfunktion_graf`, se nedan.
+
+## `andragradsfunktion_graf`, första delen: 2.06–2.239
+
+Den här delen omfattar 14 uppgifter (`tools/bygg-fas5-ma2-andragradsfunktion-graf-a-2026-12-22.py`). Området har
+69 uppgifter.
+
+Vad som var fel:
+- Facit var stycken utan rubriker.
+- ”x-axeln” stod som vanlig text.
+- Det fanns ⇒-kedjor och aligned-block.
+- Svaren var skrivna med semikolon.
+
+Vad som ändrades:
+- Facit har nu steg som säger vad man läser av i grafen.
+- Avläsningarna är kontrollerade mot kurvornas koordinater. I 2.83 ger axeln på pixel 155,2 och toppen på 217 \(f(4)=-4{,}5\).
+- 2.141b avslöjar inte längre formeln från c).
+- 2.139 förklarar var graferna ligger.
+
+Skissfigurerna i 2.45 och 2.143 står kvar, och inga prickar läggs till i avläsningsgraferna. Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `andragradsfunktion_graf` 2.244–2.313.

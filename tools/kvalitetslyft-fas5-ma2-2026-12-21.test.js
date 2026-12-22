@@ -1303,3 +1303,15 @@ test('andragradsfunktioner (2.1662–2.1677) och hela området', () => {
     assert.doesNotMatch(q.s, /\\Rightarrow|aligned|vågrät|lodrät|[Aa]lltså|[Dd]essutom/, q.id);
   }
 });
+
+test('andragradsfunktion_graf (2.06–2.239): avläsning i steg med rubriker', () => {
+  for (const x of ['2.06', '2.45', '2.83', '2.86', '2.107', '2.139', '2.140', '2.141', '2.142', '2.143', '2.144', '2.145', '2.146', '2.239']) {
+    const q = id(x);
+    assert.equal(q.omr, 'andragradsfunktion_graf', x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|aligned|[Aa]lltså| x-axeln| y-axeln/, x);
+    for (const d of q.spelDelar || []) assert.match(d.s, /facit-rubrik/, x + d.etikett);
+  }
+  for (const x of ['2.45', '2.143']) assert.match(id(x).s, /<span class="fig smal"><svg/, x);
+  assert.doesNotMatch(id('2.141').spelDelar[1].s, /x\^2-3x-4|a=1/);
+});
