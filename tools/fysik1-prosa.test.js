@@ -4,7 +4,7 @@ const c={window:{}};vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../u
 test('Bilen: beräkna reaktion, bromsning, stopp och träfffart oberoende',()=>{
  const v=80/3.6,brake=v*v/14;const short=v*.8+brake,long=v*2.3+brake,impact=Math.sqrt(v*v-14*(60-v*2.3))*3.6;
  assert.ok(Math.abs(short-53.0511463845)<1e-9);assert.ok(Math.abs(long-86.3844797178)<1e-9);assert.ok(short<60&&long>60);assert.ok(Math.abs(impact-69.18959459)<1e-7);
- const task=q('3.172');assert.match(task.t,/<p>a\)/);assert.match(task.t,/<p>b\)/);assert.match(task.s,/v_0t_r/);assert.match(task.s,/17\{,\}78\+35\{,\}27/);assert.match(task.s,/51\{,\}11\+35\{,\}27/);
+ const task=q('3.172');assert.match(task.t,/<ol type=\"a\"><li>Beräkna stoppsträckan[^<]*<\/li><li>Hinner bilen/);assert.match(task.s,/v_0t_r/);assert.match(task.s,/17\{,\}78\+35\{,\}27/);assert.match(task.s,/51\{,\}11\+35\{,\}27/);
 });
 test('Äldre fysikprosa och den nya facitmallen bevarar separata delbokstäver',()=>{
  function visit(x){if(Array.isArray(x))x.forEach(visit);else if(x&&typeof x==='object')for(const[k,v]of Object.entries(x)){if(k==='s'&&typeof v==='string'){assert.doesNotMatch(v,/<span class="facit-mark">\d+<\/span>/); /* 2026-12-17: FACITMALL (steglista) gäller numera nya kort i alla områden; bara numrerade prosamarkeringar är förbjudna */assert.match(v,/facit-v2/);}else if(v&&typeof v==='object')visit(v);}}

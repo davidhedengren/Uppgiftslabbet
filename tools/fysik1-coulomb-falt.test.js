@@ -31,7 +31,7 @@ test('Förändringskort har egna givna startvärden och entydigt utgångsläge',
  for(const part of q('8.72').spelDelar.filter(p=>['b','c'].includes(p.etikett)))
   assert.match(part.t,/Vid avståndet 3,0 cm är kraften 5,4·10⁻⁴ N/);
  assert.match(q('8.72').spelDelar[2].t,/Avståndet är fortfarande 3,0 cm/);
- assert.match(q('8.72').t,/c\) Avståndet är 3,0 cm igen/);
- assert.equal(q('8.21').spelDelar.length,3);assert.match(q('8.21').t,/d\)/);
+ assert.match(q('8.72').t,/<li>Avståndet är 3,0 cm igen/);
+ assert.equal(q('8.21').spelDelar.length,3);assert.match(q('8.21').t,/<li>Beskriv med ord hur kraften ändras/);
  assert.match(q('8.21').s,/facit-mark">d\)<\/span>/);
 });

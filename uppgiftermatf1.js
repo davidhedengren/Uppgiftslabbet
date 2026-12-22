@@ -28874,7 +28874,7 @@ window.BANKMATF1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>För \\(y'=-y\\) gäller \\(y(0)=1\\).</p><div class=\"spel-en-del\">Approximera \\(y(1)\\) med Eulers metod och \\(h=0,5\\).</div>",
+        "t": "<p>För \\(y'=-y\\) gäller \\(y(0)=1\\).</p><div class=\"spel-en-del\">Approximera \\(y(1)\\) med Eulers metod och \\(h=0{,}5\\).</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Eulers metod: \\(y_{n+1}=y_n+h\\cdot f(x_n,\\ y_n)\\)</p><div class=\"facit-matte\">\\[y_{n+1}=y_n+0{,}5\\cdot(-y_n)=0{,}5y_n\\]</div><p>Två steg behövs för att nå \\(x=1\\).</p><div class=\"facit-matte\">\\[y(1)\\approx0{,}5^2=0{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y(1)\\approx0{,}25\\).</p></div>",
         "niva": "C"
       },
@@ -28886,7 +28886,7 @@ window.BANKMATF1 = [
       },
       {
         "etikett": "c",
-        "t": "<p>För \\(y'=-y\\) gäller \\(y(0)=1\\).</p><div class=\"spel-en-del\">Det exakta värdet är \\(e^{-1}\\approx0{,}3679\\). Vilken av steglängderna \\(h=0,5\\) och \\(h=0{,}25\\) ger den bästa approximationen av \\(y(1)\\) med Eulers metod? Ange steglängden.</div>",
+        "t": "<p>För \\(y'=-y\\) gäller \\(y(0)=1\\).</p><div class=\"spel-en-del\">Det exakta värdet är \\(e^{-1}\\approx0{,}3679\\). Vilken av steglängderna \\(h=0{,}5\\) och \\(h=0{,}25\\) ger den bästa approximationen av \\(y(1)\\) med Eulers metod? Ange steglängden.</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför närmevärdena med det exakta värdet</p><p>Med \\(h=0{,}5\\) är närmevärdet 0,25 och med \\(h=0{,}25\\) är det 0,3164.</p><div class=\"facit-matte\">\\[0{,}3679-0{,}25=0{,}1179\\]</div><div class=\"facit-matte\">\\[0{,}3679-0{,}3164=0{,}0515\\]</div><p>Felet är minst med den mindre steglängden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h=0{,}25\\) ger den bästa approximationen.</p></div>",
         "niva": "C"
       }
@@ -32731,9 +32731,9 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "grundläggande kombinatorisk sannolikhet",
     "poang": "1/1/0",
-    "t": "<p>En grupp har 10 personer, varav 4 tillhör grupp A. 2 personer väljs slumpmässigt utan återläggning. Bestäm sannolikheten att exakt 2 av de valda tillhör A.</p>",
+    "t": "<p>I en låda ligger 10 batterier, varav 4 är urladdade. Två batterier tas slumpmässigt ur lådan. Bestäm sannolikheten att båda är urladdade.</p>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-rubrik\">Resonemang och beräkning</p><p>Alla grupper med 2 av de 10 föremålen är lika sannolika. För ett gynnsamt urval väljs 2 bland de 4 av den efterfrågade sorten och 0 bland de 6 övriga. Ordningen räknas inte.</p><div class=\"facit-matte\">\\[P=\\frac{\\binom{4}{2}\\binom{6}{0}}{\\binom{10}{2}}=\\frac{6}{45}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{2}{15}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-rubrik\">Resonemang och beräkning</p><p>Alla grupper med 2 av de 10 batterierna är lika sannolika. För ett gynnsamt urval väljs 2 bland de 4 urladdade och 0 bland de 6 laddade. Ordningen räknas inte.</p><div class=\"facit-matte\">\\[P=\\frac{\\binom{4}{2}\\binom{6}{0}}{\\binom{10}{2}}=\\frac{6}{45}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{2}{15}\\).</p></div>",
     "id": "1.561",
     "miniräknare": true,
     "geogebra": false,
@@ -32748,7 +32748,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 3,
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>På hur många sätt kan båda väljas ur grupp A? Hur många urval finns det totalt?</p>"
+    "ledtrad": "<p>På hur många sätt kan båda väljas bland de urladdade? Hur många urval finns det totalt?</p>"
   },
   {
     "kap": 1,
@@ -32756,9 +32756,9 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "grundläggande kombinatorisk sannolikhet",
     "poang": "1/1/0",
-    "t": "<p>En grupp har 9 personer, varav 3 tillhör grupp A. 3 personer väljs slumpmässigt utan återläggning. Bestäm sannolikheten att exakt 1 av de valda tillhör A.</p>",
+    "t": "<p>I ett elevråd sitter 9 elever, varav 3 går i årskurs 1. Tre av eleverna väljs slumpmässigt till en arbetsgrupp. Bestäm sannolikheten att exakt en av dem går i årskurs 1.</p>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-rubrik\">Resonemang och beräkning</p><p>Alla grupper med 3 av de 9 föremålen är lika sannolika. För ett gynnsamt urval väljs 1 bland de 3 av den efterfrågade sorten och 2 bland de 6 övriga. Ordningen räknas inte.</p><div class=\"facit-matte\">\\[P=\\frac{\\binom{3}{1}\\binom{6}{2}}{\\binom{9}{3}}=\\frac{45}{84}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{15}{28}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-rubrik\">Resonemang och beräkning</p><p>Alla grupper med 3 av de 9 eleverna är lika sannolika. För ett gynnsamt urval väljs 1 bland de 3 i årskurs 1 och 2 bland de 6 övriga. Ordningen räknas inte.</p><div class=\"facit-matte\">\\[P=\\frac{\\binom{3}{1}\\binom{6}{2}}{\\binom{9}{3}}=\\frac{45}{84}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{15}{28}\\).</p></div>",
     "id": "1.562",
     "miniräknare": true,
     "geogebra": false,
@@ -32773,7 +32773,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 3,
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Hur många av de tre ska komma från de andra? På hur många sätt kan varje del väljas?</p>"
+    "ledtrad": "<p>Hur många av de tre ska komma från de andra årskurserna? På hur många sätt kan varje del väljas?</p>"
   },
   {
     "id": "1.619",

@@ -17,7 +17,7 @@ test('Fy1 8.72: b och c säger vilket avstånd som gäller', () => {
   }
   assert.match(b.fraga, /avståndet 6,0 cm/);
   assert.match(cc.fraga, /\+12 nC och \+18 nC\. Avståndet är fortfarande 3,0 cm/);
-  assert.match(q.t, /<p>c\) Avståndet är 3,0 cm igen\./);
+  assert.match(q.t, /<li>Avståndet är 3,0 cm igen\./);
 });
 
 test('Fy1 8.72: svaren är oförändrade och räknas lika från formeln och från a-svaret', () => {

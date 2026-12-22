@@ -10125,7 +10125,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För \\(f(x)=x^2+2x\\) dras en sekant genom punkterna på grafen där \\(x=1\\) och \\(x=1,1\\).</p><p>Bestäm sekantens lutning.</p>",
+    "t": "<p>För \\(f(x)=x^2+2x\\) dras en sekant genom punkterna på grafen där \\(x=1\\) och \\(x=1{,}1\\).</p><p>Bestäm sekantens lutning.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Funktionsvärdena</p><div class=\"facit-matte\">\\[f(1)=1+2=3\\]</div><div class=\"facit-matte\">\\[f(1{,}1)=1{,}21+2{,}2=3{,}41\\]</div></li><li><p class=\"facit-rubrik\">Sekantens lutning</p><div class=\"facit-matte\">\\[k=\\frac{3{,}41-3}{1{,}1-1}=\\frac{0{,}41}{0{,}1}=4{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,1</p></div>",
     "familj": "Sekant, tangent och gränsvärde",
     "geogebra": false,
@@ -10272,7 +10272,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En bil startar från stillastående. Sträckan efter \\(t\\) sekunder är \\(s(t)=2t^2\\) meter.</p><p>a) Bestäm bilens medelhastighet mellan \\(t=3\\) och \\(t=3,1\\).</p><p>b) Bestäm bilens hastighet i ögonblicket \\(t=3\\) genom att låta tidsintervallet krympa.</p>",
+    "t": "<p>En bil startar från stillastående. Sträckan efter \\(t\\) sekunder är \\(s(t)=2t^2\\) meter.</p><p>a) Bestäm bilens medelhastighet mellan \\(t=3\\) och \\(t=3{,}1\\).</p><p>b) Bestäm bilens hastighet i ögonblicket \\(t=3\\) genom att låta tidsintervallet krympa.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Medelhastighet = sträckans ändring delat med tiden</p><div class=\"facit-matte\">\\[s(3)=2\\cdot9=18,\\qquad s(3{,}1)=2\\cdot3{,}1^2=19{,}22\\]</div></li><li><p class=\"facit-rubrik\">a) Sekantens lutning</p><div class=\"facit-matte\">\\[\\frac{19{,}22-18}{3{,}1-3}=\\frac{1{,}22}{0{,}1}=12{,}2\\ \\text{m/s}\\]</div></li><li><p class=\"facit-rubrik\">b) Allmänt intervall från \\(t=3\\) till \\(t=3+h\\)</p><div class=\"facit-matte\">\\[\\frac{2(3+h)^2-18}{h}=\\frac{18+12h+2h^2-18}{h}=12+2h\\]</div></li><li><p class=\"facit-rubrik\">b) Låt intervallet krympa: \\(h\\to0\\)</p><div class=\"facit-matte\">\\[\\lim_{h\\to0}(12+2h)=12\\ \\text{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 12,2 m/s &nbsp; b) 12 m/s</p></div>",
     "familj": "Sekant, tangent och gränsvärde",
     "geogebra": false,
@@ -13180,7 +13180,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En växt är \\(h(t)\\) cm hög \\(t\\) veckor efter planteringen.</p><p>\\[h(2)=13,4\\qquad\\text{och}\\qquad h(6)=18,2\\]</p><p>Bestäm växtens genomsnittliga förändringshastighet mellan vecka 2 och vecka 6.</p>",
+    "t": "<p>En växt är \\(h(t)\\) cm hög \\(t\\) veckor efter planteringen.</p><p>\\[h(2)=13{,}4\\qquad\\text{och}\\qquad h(6)=18{,}2\\]</p><p>Bestäm växtens genomsnittliga förändringshastighet mellan vecka 2 och vecka 6.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Genomsnittlig förändringshastighet är en ändringskvot</p><div class=\"facit-matte\">\\[\\frac{h(6)-h(2)}{6-2}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in mätvärdena</p><div class=\"facit-matte\">\\[\\frac{18{,}2-13{,}4}{4}=\\frac{4{,}8}{4}=1{,}2\\]</div></li><li><p class=\"facit-rubrik\">Enhet: cm per vecka</p><p>Växten blev i genomsnitt 1,2 cm högre varje vecka.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,2 cm/vecka</p></div>",
     "familj": "Genomsnittlig förändringshastighet i sammanhang",
     "geogebra": false,
@@ -82649,8 +82649,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En rektangel har omkretsen \\(12\\) cm. Om ena sidan är \\(x\\) cm blir den andra \\(6-x\\) cm. Vilket \\(x\\)-värde ger störst area?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arean är en nedåtvänd parabel</p><div class=\"facit-matte\">\\[A(x)=x(6-x)=-x^2+6x\\]</div></li><li><p class=\"facit-rubrik\">Nollställena 0 och 6 – symmetrilinjen mitt emellan</p><div class=\"facit-matte\">\\[x=\\frac{0+6}{2}=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></div>",
+    "t": "<p>Två positiva tal har summan 6. Det ena talet är \\(x\\) och det andra är \\(6-x\\). För vilket värde på \\(x\\) blir produkten av talen störst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktens graf är en nedåtvänd parabel</p><div class=\"facit-matte\">\\[P(x)=x(6-x)=-x^2+6x\\]</div></li><li><p class=\"facit-rubrik\">Nollställena 0 och 6 – symmetrilinjen mitt emellan</p><div class=\"facit-matte\">\\[x=\\frac{0+6}{2}=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></div>",
     "familj": "Rektanglar och trianglar i figurer",
     "geogebra": false,
     "miniräknare": true,
@@ -82661,7 +82661,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Hur skriver du arean som en funktion av \\(x\\)? För vilket \\(x\\) är den störst?</p>",
+    "ledtrad": "<p>Hur skriver du produkten som en funktion av \\(x\\)? För vilket \\(x\\) är den störst?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -82800,7 +82800,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En rektangel har omkretsen \\(60\\) cm. Om ena sidan är \\(x\\) cm blir den andra \\(30-x\\) cm. Vilket \\(x\\)-värde ger störst area?</p>",
+    "t": "<p>Ett 60 cm långt snöre läggs ut så att det bildar en rektangel. Ena sidan är \\(x\\) cm och den andra blir då \\(30-x\\) cm. För vilket värde på \\(x\\) blir rektangelns area störst?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arean är en nedåtvänd parabel</p><div class=\"facit-matte\">\\[A(x)=x(30-x)=-x^2+30x\\]</div></li><li><p class=\"facit-rubrik\">Nollställena 0 och 30 – symmetrilinjen mitt emellan</p><div class=\"facit-matte\">\\[x=\\frac{0+30}{2}=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15</p></div>",
     "familj": "Rektanglar och trianglar i figurer",
     "geogebra": false,
@@ -83805,8 +83805,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En rektangulär hage ska byggas mot en vägg. Väggen ersätter en långsida, och 60 m stängsel räcker till de tre andra sidorna. Hur långa ska sidorna vinkelräta mot väggen vara för att arean ska bli så stor som möjligt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sidan längs väggen är \\(60-2x\\)</p><div class=\"facit-matte\">\\[A(x)=x(60-2x)=60x-2x^2\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(A'(x)=0\\)</p><div class=\"facit-matte\">\\[A'(x)=60-4x=0\\quad\\Rightarrow\\quad x=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 m</p></div>",
+    "t": "<p>En rektangulär badplats vid en rak strand ska avgränsas med 60 m flytlina. Ingen lina behövs längs stranden. Hur långt ut från stranden ska badplatsen gå för att arean ska bli så stor som möjligt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sidan längs stranden är \\(60-2x\\)</p><div class=\"facit-matte\">\\[A(x)=x(60-2x)=60x-2x^2\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(A'(x)=0\\)</p><div class=\"facit-matte\">\\[A'(x)=60-4x=0\\quad\\Rightarrow\\quad x=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 m</p></div>",
     "familj": "Rektanglar och trianglar i figurer",
     "geogebra": false,
     "miniräknare": true,
@@ -83815,7 +83815,7 @@ window.BANKMATO1 = [
       "procedur",
       "modellering"
     ],
-    "ledtrad": "<p>Hur mycket stängsel blir kvar till sidan längs väggen om de andra två är \\(x\\)?</p>",
+    "ledtrad": "<p>Hur mycket lina blir kvar till sidan längs stranden om de andra två är \\(x\\)?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
@@ -84043,8 +84043,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett företags vinst per dag är \\(V(x)=-2x^2+60x-50\\) kr när \\(x\\) varor tillverkas. Bestäm den största möjliga vinsten.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös \\(V'(x)=0\\)</p><div class=\"facit-matte\">\\[V'(x)=-4x+60=0\\quad\\Rightarrow\\quad x=15\\]</div></li><li><p class=\"facit-rubrik\">Största vinsten vid 15 varor</p><div class=\"facit-matte\">\\[V(15)=-450+900-50=400\\ \\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 400 kr</p></div>",
+    "t": "<p>Ett kafé säljer kakor för \\(x\\) kr styck. Vinsten per dag är då \\(V(x)=-2x^2+60x-50\\) kr. Bestäm den största möjliga vinsten.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös \\(V'(x)=0\\)</p><div class=\"facit-matte\">\\[V'(x)=-4x+60=0\\quad\\Rightarrow\\quad x=15\\]</div></li><li><p class=\"facit-rubrik\">Största vinsten när en kaka kostar 15 kr</p><div class=\"facit-matte\">\\[V(15)=-450+900-50=400\\ \\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 400 kr</p></div>",
     "familj": "Extremvärden och värdemängd",
     "geogebra": false,
     "miniräknare": true,
@@ -84052,7 +84052,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Hur många varor ger störst vinst? Hur stor är vinsten då?</p>",
+    "ledtrad": "<p>Vilket pris ger störst vinst? Hur stor är vinsten då?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -84646,7 +84646,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En rektangel har omkretsen \\(44\\) cm. Om ena sidan är \\(x\\) cm blir den andra \\(22-x\\) cm. Vilket \\(x\\)-värde ger störst area?</p>",
+    "t": "<p>En rektangulär rabatt ska få en kant av sten som är totalt 44 m lång. Ena sidan är \\(x\\) m och den andra blir då \\(22-x\\) m. För vilket värde på \\(x\\) blir rabattens area störst?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arean är en nedåtvänd parabel</p><div class=\"facit-matte\">\\[A(x)=x(22-x)=-x^2+22x\\]</div></li><li><p class=\"facit-rubrik\">Nollställena 0 och 22 – symmetrilinjen mitt emellan</p><div class=\"facit-matte\">\\[x=\\frac{0+22}{2}=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11</p></div>",
     "familj": "Rektanglar och trianglar i figurer",
     "geogebra": false,
@@ -86553,8 +86553,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En tank töms. Vattenvolymen är \\(V(t)=500-2t^2\\) liter efter \\(t\\) minuter. Med vilken hastighet minskar volymen när \\(t=4\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(V'(t)\\) anger hur snabbt volymen ändras</p><div class=\"facit-matte\">\\[V'(t)=-4t\\]</div></li><li><p class=\"facit-rubrik\">Vid \\(t=4\\)</p><div class=\"facit-matte\">\\[V'(4)=-16\\]</div><p>Volymen minskar med 16 liter per minut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 liter/minut</p></div>",
+    "t": "<p>Ett isblock smälter. Massan är \\(m(t)=500-2t^2\\) gram efter \\(t\\) minuter. Hur snabbt minskar massan när \\(t=4\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(m'(t)\\) anger hur snabbt massan ändras</p><div class=\"facit-matte\">\\[m'(t)=-4t\\]</div></li><li><p class=\"facit-rubrik\">Vid \\(t=4\\)</p><div class=\"facit-matte\">\\[m'(4)=-16\\]</div><p>Massan minskar med 16 gram per minut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 gram/minut</p></div>",
     "familj": "Derivata som förändringshastighet",
     "geogebra": false,
     "miniräknare": false,
@@ -86562,7 +86562,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Vad är derivatan av volymen när \\(t=4\\)? Vad betyder dess tecken?</p>",
+    "ledtrad": "<p>Vad är derivatan av massan när \\(t=4\\)? Vad betyder dess tecken?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -86576,7 +86576,7 @@ window.BANKMATO1 = [
     "rättSvar": 16,
     "tolerans": null,
     "svarFormat": "numeriskt",
-    "svarEnhet": "liter/minut"
+    "svarEnhet": "gram/minut"
   },
   {
     "id": "3.988",
@@ -86656,8 +86656,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En vagn rör sig så att läget är \\(s(t)=t^2-10t+3\\) meter. Vid vilken tidpunkt står vagnen stilla?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stilla: hastigheten är noll</p><div class=\"facit-matte\">\\[v(t)=2t-10=0\\]</div></li><li><p class=\"facit-rubrik\">Lös ut t</p><div class=\"facit-matte\">\\[t=5\\ \\text{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(t=5\\) s</p></div>",
+    "t": "<p>En drönare sjunker mot marken och stiger sedan igen. Höjden är \\(h(t)=t^2-10t+30\\) meter efter \\(t\\) sekunder. Vid vilken tidpunkt är drönaren som lägst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">När drönaren är som lägst är hastigheten i höjdled noll</p><div class=\"facit-matte\">\\[h'(t)=2t-10=0\\]</div></li><li><p class=\"facit-rubrik\">Lös ut t</p><div class=\"facit-matte\">\\[t=5\\ \\text{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(t=5\\) s</p></div>",
     "familj": "Derivata som förändringshastighet",
     "geogebra": false,
     "miniräknare": false,
@@ -86665,7 +86665,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Vad är vagnens hastighet när den står stilla? Hur får du hastigheten av läget?</p>",
+    "ledtrad": "<p>Vilken hastighet har drönaren i höjdled när den är som lägst? Hur får du hastigheten av höjden?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -87073,8 +87073,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En boll kastas rakt upp. Höjden över marken är \\(h(t)=-5t^2+10t+1\\) meter efter \\(t\\) sekunder. Hur högt når bollen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bollen är som högst när \\(h'(t)=0\\)</p><div class=\"facit-matte\">\\[h'(t)=-10t+10=0\\quad\\Rightarrow\\quad t=1\\]</div></li><li><p class=\"facit-rubrik\">Höjden efter 1 s</p><div class=\"facit-matte\">\\[h(1)=-5+10+1=6\\ \\text{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 m</p></div>",
+    "t": "<p>En leksaksraket skjuts rakt upp från en ramp. Höjden över marken är \\(h(t)=-5t^2+10t+1\\) meter efter \\(t\\) sekunder. Hur högt når raketen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Raketen är som högst när \\(h'(t)=0\\)</p><div class=\"facit-matte\">\\[h'(t)=-10t+10=0\\quad\\Rightarrow\\quad t=1\\]</div></li><li><p class=\"facit-rubrik\">Höjden efter 1 s</p><div class=\"facit-matte\">\\[h(1)=-5+10+1=6\\ \\text{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 m</p></div>",
     "familj": "Extremvärden och värdemängd",
     "geogebra": false,
     "miniräknare": false,
@@ -87082,7 +87082,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Vad är derivatan när bollen är som högst? Vilken höjd har den då?</p>",
+    "ledtrad": "<p>Vad är derivatan när raketen är som högst? Vilken höjd har den då?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -88568,8 +88568,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Antalet invånare i en ort beskrivs av \\(N(t)=4000+10t+t^2\\), där \\(t\\) är år efter 2020. Med hur många invånare per år ökar befolkningen år 2023?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">År 2023 motsvarar \\(t=3\\)</p><div class=\"facit-matte\">\\[N'(t)=10+2t\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=3\\)</p><div class=\"facit-matte\">\\[N'(3)=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 invånare per år</p></div>",
+    "t": "<p>En app har \\(N(t)=4000+10t+t^2\\) användare \\(t\\) veckor efter lanseringen. Med hur många användare per vecka ökar antalet när det har gått 3 veckor?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan anger ökningen per vecka</p><div class=\"facit-matte\">\\[N'(t)=10+2t\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=3\\)</p><div class=\"facit-matte\">\\[N'(3)=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 användare per vecka</p></div>",
     "familj": "Derivata som förändringshastighet",
     "geogebra": false,
     "miniräknare": false,
@@ -88577,7 +88577,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Vilket t-värde motsvarar år 2023?</p>",
+    "ledtrad": "<p>Vad berättar derivatan av \\(N\\) om antalet användare? Vilket värde har \\(t\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -90928,7 +90928,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En elvärmare har effekten 2 kW och är på i 3 timmar. Hur mycket energi förbrukas i kWh?</p>",
+    "t": "<p>En elbil laddas från ett vanligt vägguttag med effekten 2 kW i 3 timmar. Hur mycket energi tar bilen emot?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konstant effekt: energi = effekt · tid</p><div class=\"facit-matte\">\\[2\\cdot3=6\\ \\text{kWh}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 kWh</p></div>",
     "familj": "Ackumulerad mängd från förändringshastighet",
     "geogebra": false,
@@ -91263,8 +91263,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En boll kastas uppåt. Höjden är \\(h(t)=15t-5t^2\\) meter. Bestäm bollens hastighet efter 1 sekund. Är bollen på väg upp eller ner?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bollens hastighet är \\(h'(t)\\)</p><div class=\"facit-matte\">\\[h'(t)=15-10t\\]</div></li><li><p class=\"facit-rubrik\">Efter 1 s</p><div class=\"facit-matte\">\\[h'(1)=5\\ \\text{m/s}\\]</div><p>Positivt tecken: bollen stiger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 m/s, uppåt</p></div>",
+    "t": "<p>En pappersraket skjuts rakt upp. Höjden är \\(h(t)=15t-5t^2\\) meter efter \\(t\\) sekunder. Vilken hastighet har raketen efter 1 sekund? Är den på väg upp eller ner?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Raketens hastighet är \\(h'(t)\\)</p><div class=\"facit-matte\">\\[h'(t)=15-10t\\]</div></li><li><p class=\"facit-rubrik\">Efter 1 s</p><div class=\"facit-matte\">\\[h'(1)=5\\ \\text{m/s}\\]</div><p>Positivt tecken: raketen stiger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 m/s, uppåt</p></div>",
     "familj": "Derivata som förändringshastighet",
     "geogebra": false,
     "miniräknare": false,
@@ -95198,8 +95198,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En slang ger först 4 liter/minut i 3 minuter och sedan 2 liter/minut i 6 minuter. Hur många liter har runnit ut totalt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två perioder med konstant flöde</p><div class=\"facit-matte\">\\[4\\cdot3+2\\cdot6=12+12=24\\ \\text{liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 liter</p></div>",
+    "t": "<p>Under ett oväder regnar det först 4 mm per timme i 3 timmar och sedan 2 mm per timme i 6 timmar. Hur mycket regn faller totalt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två perioder med konstant regnintensitet</p><div class=\"facit-matte\">\\[4\\cdot3+2\\cdot6=12+12=24\\ \\text{mm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 mm</p></div>",
     "familj": "Ackumulerad mängd från förändringshastighet",
     "geogebra": false,
     "miniräknare": false,
@@ -95207,7 +95207,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Hur många liter rinner ut under de första 3 minuterna? Hur många under de följande 6?</p>",
+    "ledtrad": "<p>Hur många millimeter regn faller under de första 3 timmarna? Hur många under de följande 6?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -95221,7 +95221,7 @@ window.BANKMATO1 = [
     "rättSvar": 24,
     "tolerans": null,
     "svarFormat": "numeriskt",
-    "svarEnhet": "liter"
+    "svarEnhet": "mm"
   },
   {
     "id": "3.1097",
@@ -95499,8 +95499,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En tank töms. Vattenvolymen är \\(V(t)=500-3t^2\\) liter efter \\(t\\) minuter. Med vilken hastighet minskar volymen när \\(t=5\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av volymen</p><div class=\"facit-matte\">\\[V'(t)=-6t\\]</div></li><li><p class=\"facit-rubrik\">Vid \\(t=5\\)</p><div class=\"facit-matte\">\\[V'(5)=-30\\]</div><p>Negativt: volymen minskar med 30 liter per minut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 liter/minut</p></div>",
+    "t": "<p>En ballong läcker luft. Volymen är \\(V(t)=500-3t^2\\) cm³ efter \\(t\\) sekunder. Hur snabbt minskar volymen när \\(t=5\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av volymen</p><div class=\"facit-matte\">\\[V'(t)=-6t\\]</div></li><li><p class=\"facit-rubrik\">Vid \\(t=5\\)</p><div class=\"facit-matte\">\\[V'(5)=-30\\]</div><p>Negativt: volymen minskar med 30 cm³ per sekund.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 cm³/s</p></div>",
     "familj": "Derivata som förändringshastighet",
     "geogebra": false,
     "miniräknare": false,
@@ -95522,7 +95522,7 @@ window.BANKMATO1 = [
     "rättSvar": 30,
     "tolerans": null,
     "svarFormat": "numeriskt",
-    "svarEnhet": "liter/minut"
+    "svarEnhet": "cm³/s"
   },
   {
     "id": "3.1106",
@@ -95639,8 +95639,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En slang ger först 5 liter/minut i 2 minuter och sedan 2 liter/minut i 5 minuter. Hur många liter har runnit ut totalt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två perioder med konstant flöde</p><div class=\"facit-matte\">\\[5\\cdot2+2\\cdot5=10+10=20\\ \\text{liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 liter</p></div>",
+    "t": "<p>En vandrare går först med farten 5 km/h i 2 timmar och sedan uppför med farten 2 km/h i 5 timmar. Hur långt går vandraren totalt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två perioder med konstant fart</p><div class=\"facit-matte\">\\[5\\cdot2+2\\cdot5=10+10=20\\ \\text{km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 km</p></div>",
     "familj": "Sträcka och förflyttning från hastighet",
     "geogebra": false,
     "miniräknare": false,
@@ -95648,7 +95648,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Hur många liter rinner ut under de första 2 minuterna? Hur många under de följande 5?</p>",
+    "ledtrad": "<p>Hur långt går vandraren under de första 2 timmarna? Hur långt under de följande 5?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -95662,7 +95662,7 @@ window.BANKMATO1 = [
     "rättSvar": 20,
     "tolerans": null,
     "svarFormat": "numeriskt",
-    "svarEnhet": "liter"
+    "svarEnhet": "km"
   },
   {
     "id": "3.1108",
