@@ -2430,3 +2430,20 @@ test('bevis_likformighet (3.22–3.206): bevis som steglista, egna ledtrådar oc
   assert.match(id('3.149').s, /\\frac hp=\\frac qh/);
   assert.equal(16 / 10, 1.6);
 });
+
+test('bevis_likformighet (3.253–3.410): steglistor, svar som alternativtexten och delkort som räknar själva', () => {
+  const ids = ['3.253', '3.254', '3.255', '3.256', '3.257', '3.258', '3.282', '3.283', '3.284', '3.286', '3.314', '3.406', '3.410'];
+  for (const x of ids) {
+    const q = id(x);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      assert.match(d.s, /facit-steglista/, x);
+      assert.match(d.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+      assert.doesNotMatch(d.s, /facit-metod|\\Rightarrow|[Aa]lltså|[Dd]essutom/, x);
+    }
+    const ratt = (q.alternativ || []).find(a => a.ratt);
+    if (ratt) assert.ok(q.s.includes(ratt.txt), x);
+  }
+  assert.doesNotMatch(id('3.286').t, /dessutom/);
+  assert.match(id('3.410').spelDelar[2].s, /16\\text\{ cm\}\^2/);
+  assert.equal((18 + 8) * 13 / 2, 169);
+});

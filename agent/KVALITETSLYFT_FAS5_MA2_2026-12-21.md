@@ -3578,4 +3578,19 @@ Svaren är oförändrade i sak.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade. granska-svg ger ERROR=0, och de nya figurerna har inga varningar.
 
-Nästa: `bevis_likformighet` 3.253–3.487.
+Nästa: `bevis_likformighet` 3.253–3.487, se nedan.
+
+## `bevis_likformighet`, andra delen: 3.253–3.410
+
+Den här delen omfattar 13 uppgifter (`tools/bygg-fas5-ma2-bevis-likformighet-b-2026-12-22.py`).
+
+- Nivå 1-uppgifterna 3.253–3.314 har fått steglistor där rubriken visar vinklarna eller kvoterna.
+- Svarsraderna i 3.282, 3.286 och 3.314 har samma text som det rätta alternativet.
+- 3.406 och 3.410 hade ”facit-metod”-stycken. Nu står ett steg per beräkning, och delkort c i 3.410 räknar själv ut arean av \(CDP\).
+- I frågan i 3.286 har ”dessutom” strukits: ”Vad mer behöver du visa om vinklarna?”
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `bevis_likformighet` 3.438–3.487.
