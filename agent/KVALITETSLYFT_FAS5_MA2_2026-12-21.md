@@ -3938,4 +3938,20 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
 
-Nästa: `normalfordelat_material` 4.254–4.2151.
+Nästa: `normalfordelat_material` 4.254–4.2151, se nedan.
+
+## `normalfordelat_material`, andra delen: 4.254–4.2151
+
+37 uppgifter (`tools/bygg-fas5-ma2-normalfordelat-b-2026-12-22.py`). Därmed är området klart med alla 75 uppgifter.
+
+- Kalkylatorrubrikerna har \(\mu\) och \(\sigma\) som i första delen. 4.286 har \(P(X\le197)\) i rubrikerna, 4.2047 har \(P(-1\le X\le3)\) och 4.2050 har \(\frac{x-\mu}{\sigma}\).
+- Facit utan rubriker (4.475–4.479) har fått rubriker. 6.10 saknade steglista och har skrivits om med två steg.
+- Breda rader i 4.285 och 4.286 är uppdelade.
+- 4.475, 4.476 och 4.2048 handlar om att känna igen klockformen och har ingen formel i rubriken.
+- Två äldre tester är anpassade: ”cirka” i 4.479 och hårda tusentalsmellanslag i 4.2045.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `normalfordelning_digitala_verktyg` (72).

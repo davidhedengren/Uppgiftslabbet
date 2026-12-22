@@ -2780,3 +2780,19 @@ test('normalfördelat material (4.06–4.253): μ och σ i rubrikerna, cirka och
   }
   assert.match(id('4.80').s, /sannolikhetskalkylator: \\\(\\mu=500\\\), \\\(\\sigma=12\\\)/);
 });
+
+test('normalfördelat material (4.254–4.2151): μ och σ i rubrikerna, rubriker i alla steg', () => {
+  const ids = ['4.254', '4.255', '4.256', '4.257', '4.258', '4.259', '4.260', '4.261', '4.262', '4.263', '4.264', '4.285', '4.286',
+    '4.298', '4.301', '4.304', '4.306', '4.475', '4.476', '4.477', '4.478', '4.479', '6.10', '4.2042', '4.2043', '4.2044', '4.2045',
+    '4.2046', '4.2047', '4.2048', '4.2049', '4.2050', '4.2051', '4.2148', '4.2149', '4.2150', '4.2151'];
+  const utanFormel = ['4.475', '4.476', '4.2048'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, q.alternativ, (q.spelDelar || []).map(d => [d.s, d.ledtrad, d.alternativ])]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|aligned|gathered|alltså|[Uu]ngefär|dessutom|\bCa\b/, x);
+    if (!utanFormel.includes(x)) assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /<li><p>/, x);
+  }
+  assert.match(id('6.10').s, /facit-steglista/);
+  assert.match(id('4.285').s, /80\\,920/);
+});
