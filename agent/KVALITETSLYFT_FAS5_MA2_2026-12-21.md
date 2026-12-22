@@ -3894,4 +3894,18 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
 
-Nästa: `standardavvikelse` 4.283–4.2164.
+Nästa: `standardavvikelse` 4.283–4.2164, se nedan.
+
+## `standardavvikelse`, andra delen: 4.283–4.392
+
+31 uppgifter (`tools/bygg-fas5-ma2-standardavvikelse-b-2026-12-22.py`).
+
+- GeoGebra-rubrikerna får \(\bar x\) och \(s\) också i formerna ”Läs av medelvärdet och s”, ”läs av Medel och s”, ”Jämför raden s” och ”Jämför raderna σ och s”.
+- I 4.372 står omvandlingen som \(\bar y=\frac{\bar x-60}{3}\) och \(s_y=\frac{s_x}{3}\). I 4.374 säger rubriken att \(s\) är densamma.
+- Formeln för standardavvikelsen visas inte.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Delkort med `spel: false` (till exempel 4.328 a, b och d) visas inte i Kunskapsgymmet och renderades därför inte. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `standardavvikelse` 4.393–4.2164.

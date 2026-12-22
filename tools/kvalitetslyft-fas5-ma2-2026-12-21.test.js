@@ -2741,3 +2741,16 @@ test('standardavvikelse (4.04–4.241): s och x̄ i rubrikerna, ingen formel fö
   assert.match(id('4.109').spelDelar[0].s, /2\\bar x\+7=47/);
   assert.doesNotMatch(JSON.stringify(id('4.109')), /S_x|\\\\mu/);
 });
+
+test('standardavvikelse (4.283–4.392): s och x̄ i GeoGebra-rubrikerna, ingen formel för s', () => {
+  const ids = ['4.283', '4.284', '4.299', '4.302', '4.328', '4.330', '4.332', '4.339', '4.341', '4.343', '4.344', '4.345', '4.346',
+    '4.347', '4.348', '4.349', '4.350', '4.365', '4.366', '4.371', '4.372', '4.374', '4.384', '4.385', '4.386', '4.387', '4.388',
+    '4.389', '4.390', '4.391', '4.392'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, q.alternativ, (q.spelDelar || []).map(d => [d.s, d.ledtrad, d.alternativ])]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|aligned|gathered|alltså|[Uu]ngefär|dessutom|\\\\sqrt/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+  }
+  assert.match(id('4.372').s, /s_y=\\dfrac\{s_x\}\{3\}/);
+});
