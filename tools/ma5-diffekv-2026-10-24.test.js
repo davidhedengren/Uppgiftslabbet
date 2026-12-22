@@ -61,7 +61,7 @@ test('Logistisk tillväxt räknas om',()=>{
 test('Flervalskort har rätt alternativ',()=>{
   const ratt=id=>get(id).alternativ.filter(a=>a.ratt).map(a=>a.txt);
   assert.deepEqual(ratt('4.605'),['\\(y=e^{5x}\\)']);assert.deepEqual(ratt('4.610'),['C']);assert.deepEqual(ratt('4.619'),['\\(y=4\\)']);
-  assert.deepEqual(ratt('4.626'),['De rör sig bort från y = 3.']);assert.deepEqual(ratt('4.630'),['\\(r^2+4r-5=0\\)']);
+  assert.deepEqual(ratt('4.626'),['De rör sig bort från \\(y=3\\).']);assert.deepEqual(ratt('4.630'),['\\(r^2+4r-5=0\\)']);
   assert.deepEqual(ratt('4.635'),['De svänger och amplituden avtar.']);assert.deepEqual(ratt('4.636'),["\\(y''+2y'+10y=0\\)"]);
   assert.deepEqual(ratt('4.644'),['\\(y_p=ax+b\\)']);assert.deepEqual(ratt('4.645'),['\\(y_p=a\\cos2x+b\\sin2x\\)']);
   assert.equal(ratt('4.657').length,1);assert.deepEqual(ratt('4.665'),['B']);

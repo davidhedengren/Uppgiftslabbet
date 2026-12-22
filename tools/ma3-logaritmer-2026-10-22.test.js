@@ -3,7 +3,7 @@ const ctx={window:{}};vm.runInNewContext(fs.readFileSync(path.join(__dirname,'..
 test('Naturlig logaritm, inverse funktioner och definitionsmängd',()=>{
  assert.equal(q('2.1150').rättSvar,'e^(-2)');assert.ok(Math.abs(Math.log(Math.exp(-2))+2)<1e-12);assert.equal(q('2.1151').rättSvar,Math.round(Math.exp(Math.log(8))));assert.equal(q('2.1153').rättSvar,Math.log(Math.exp(4)));assert.ok(Math.abs(q('2.1154').rättSvar-Math.log(3))<1e-12);
  assert.equal(q('2.1156').svarFormat,'en_logaritm');assert.equal(q('2.1156').rättSvar,'ln(14)');assert.ok(Math.abs(Math.log(2)+Math.log(7)-Math.log(14))<1e-12);assert.ok(Math.abs(Math.log(2)+Math.log(3)-Math.log(5))>.1);
- assert.match(q('2.1152').alternativ.find(a=>a.ratt).txt,/Negativt/);assert.deepEqual(Array.from(q('2.1155').alternativ.filter(a=>a.ratt),a=>a.txt),['0,5','3']);assert.match(q('2.1157').alternativ.find(a=>a.ratt).txt,/ln 6/);
+ assert.match(q('2.1152').alternativ.find(a=>a.ratt).txt,/Negativt/);assert.deepEqual(Array.from(q('2.1155').alternativ.filter(a=>a.ratt),a=>a.txt),['0,5','3']);assert.match(q('2.1157').alternativ.find(a=>a.ratt).txt,/är \\\(\\ln6\\\)/);
 });
 test('Verktyg bedöms efter begreppet och metadata stämmer på varje nytt kort',()=>{
  const levels={1:0,2:0};for(const id of ids){const t=q(id);levels[t.traningsniva]++;assert.equal(t.omr,'naturliga_logaritmer');assert.deepEqual(Array.from(t.kurs),['1b','1c']);assert.equal(t.spel,true);assert.equal(t.självrättning,true);assert.equal(t.geogebra,false);assert.equal(t.miniräknare,!['2.1151','2.1153','2.1156'].includes(id));assert.equal(t.spelDelning,undefined);assert.match(t.s,/facit-svar/);assert.doesNotMatch(t.t+t.s,/[\u0000-\u0008\u000b-\u001f]|<p><\/p>/);}

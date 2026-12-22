@@ -87,7 +87,7 @@ test('Krafter längs en linje: facit och svar stämmer med figurens krafter', ()
     } else {
       const ratt = t.alternativ.filter((a) => a.ratt);
       assert.equal(ratt.length, 1, t.id);
-      const väntat = net ? `${Math.abs(net)} N åt ${net > 0 ? 'höger' : 'vänster'}` : '0 N, krafterna tar ut varandra';
+      const väntat = net ? `${Math.abs(net)} N åt ${net > 0 ? 'höger' : 'vänster'}` : '0 N, ingen riktning';
       assert.equal(ratt[0].txt, väntat, t.id);
       assert.ok(t.alternativ.every((a) => a.kommentar && a.kommentar.length > 20), t.id);
       assert.equal(new Set(t.alternativ.map((a) => a.txt)).size, t.alternativ.length, t.id);
@@ -131,7 +131,8 @@ test('Rutnätsuppgifter: komposanter, storlek, vinkel och riktning stämmer med 
         assert.equal(ratt[0].txt, riktning(-fx, -fy), t.id);
         assert.ok(d[3].alternativ.some(a => !a.ratt && a.txt === riktning(fx, fy)), t.id);
       } else {
-        assert.equal(ratt[0].txt, riktning(fx, fy), t.id);
+        if (!fx && !fy) assert.match(ratt[0].txt, /^(Den har ingen riktning|Resultanten är noll)\.$/, t.id);
+        else assert.equal(ratt[0].txt, riktning(fx, fy), t.id);
       }
       assert.equal(d[3].rättSvar, ratt[0].txt, t.id);
       assert.equal(new Set(d[3].alternativ.map((a) => a.txt)).size, 4, t.id);

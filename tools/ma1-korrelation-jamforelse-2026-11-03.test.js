@@ -2,7 +2,7 @@
 const { test } = require('node:test'), assert = require('node:assert/strict'), fs = require('node:fs'), vm = require('node:vm');
 const context = { window: {} }; vm.runInNewContext(fs.readFileSync('uppgifterma1.js', 'utf8'), context);
 const question = id => context.window.BANKMA1.find(q => q.id === id);
-const html = fs.readFileSync('index.html', 'utf8'), rendering = {};
+const html = fs.readFileSync('index.html', 'utf8'), rendering={bankBildadresser:h=>h};
 for (const name of ['altVisas', 'uppgiftsText']) { const start = html.indexOf('function ' + name + '('); vm.runInNewContext(html.slice(start, html.indexOf('\n}', start) + 2), rendering); }
 rendering.altBokstav = i => String.fromCharCode(65 + i);
 function correlation(points) { const n = points.length, mx = points.reduce((s,p) => s+p[0],0)/n, my = points.reduce((s,p) => s+p[1],0)/n; let xy=0,xx=0,yy=0; for (const [x,y] of points) { xy+=(x-mx)*(y-my); xx+=(x-mx)**2; yy+=(y-my)**2; } return xy/Math.sqrt(xx*yy); }

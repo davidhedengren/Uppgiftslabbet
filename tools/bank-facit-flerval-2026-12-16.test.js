@@ -49,6 +49,6 @@ test('Kontroll av flervalsfacit i alla sju matematik- och fysikbanker',t=>{
       förenade.push(q.id);
     }
     t.diagnostic(fil+' med en gemensam svarsrad: '+förenade.length);
-    if(fil==='uppgifter') for(const id of ['9.469','9.520','9.569']) assert.ok(förenade.includes(id));
+    if(fil==='uppgifter') for(const id of ['9.469','9.472','9.534']) assert.ok(förenade.includes(id));
   }
 });

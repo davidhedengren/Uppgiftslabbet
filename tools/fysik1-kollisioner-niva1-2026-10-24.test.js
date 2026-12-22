@@ -12,7 +12,7 @@ test('Kollisioner: åtta nivå 1-kort i alla tre delmomenten, med figur och svar
  assert.equal(fam.size,3);
  // 5.630: rörelsemängden 1,0·4,0 fördelas på 2,0 kg.
  assert.equal(1.0*4.0/2.0,2.0);assert.equal(q('5.630').alternativ.find(a=>a.ratt).txt,'2,0 m/s');
- assert.match(q('5.634').alternativ.find(a=>a.ratt).txt,/noll före skottet/);
+ assert.match(q('5.634').alternativ.find(a=>a.ratt).txt,/noll före och efter skottet/);
  // 5.636: 10 J före och 7 J efter, alltså inte elastisk.
  assert.match(q('5.636').t,/>10 J</);assert.match(q('5.636').t,/>7 J</);assert.match(q('5.636').alternativ.find(a=>a.ratt).txt,/^Nej/);
 });

@@ -3,7 +3,7 @@ const load=f=>{const c={window:{}};vm.runInNewContext(fs.readFileSync(path.join(
 const ren=h=>String(h||'').replace(/<svg[\s\S]*?<\/svg>/g,'').replace(/<[^>]+>/g,' ');
 
 // Se agent/FLERVAL_BOKSTAVSUPPGIFTER_2026-10-24.md.
-const KONTROLL={'uppgifter2.js':['3.145','3.161','4.305','5.301','2.301'],'uppgiftermato1.js':['1.401','1.539','3.636'],'uppgiftermato2.js':['1.410','1.401'],'uppgiftermatf1.js':['2.301','2.572'],'uppgifterma1.js':['0.06','5.531','1.223','5.84','0.924']};
+const KONTROLL={'uppgifter2.js':['3.145','3.161','4.305','5.301','2.301'],'uppgiftermato1.js':['1.401','1.539','3.636'],'uppgiftermato2.js':['1.410','1.401'],'uppgiftermatf1.js':['2.572','2.303'],'uppgifterma1.js':['0.06','5.531','1.223','5.84','0.924']};
 test('Omgjorda bokstavsuppgifter är flervalskort utan hårdkodade alternativ',()=>{
  for(const[f,ids]of Object.entries(KONTROLL)){const b=load(f);
   for(const id of ids){const t=b.find(x=>x.id===id);
@@ -12,7 +12,7 @@ test('Omgjorda bokstavsuppgifter är flervalskort utan hårdkodade alternativ',(
    assert.doesNotMatch(ren(t.t),/\bSvara\s+[A-H]\s*,|\bB\s*[.:)]\s/,id);
    const lt=h=>h.replace(/\s*(?:&lt;|\\lt(?![a-z]))\s*/g,'<'); // &lt; och \lt är samma tecken
    const ratt=t.alternativ.find(a=>a.ratt).txt;
-   assert.ok(t.s.includes('Svar:')&&lt(t.s).includes(lt(ratt)),`${id}: facit ska nämna "${ratt}"`);
+   assert.ok(t.s.includes('Svar:')&&lt(t.s).toLowerCase().includes(lt(ratt).toLowerCase()),`${id}: facit ska nämna "${ratt}"`);
   }
  }
 });

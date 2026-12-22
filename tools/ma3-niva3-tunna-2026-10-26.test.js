@@ -24,7 +24,7 @@ test('deriveringsregler: derivatorna räknas om numeriskt',()=>{
   nara(d(x=>(x*x+4)/Math.sqrt(x),4),get('2.1260').rättSvar,'2.1260');
   const [x3,y3]=get('2.1261').rättSvar,f3=x=>2*Math.sqrt(x);nara(d(f3,x3),0.5,'2.1261');assert.equal(f3(x3),y3);
   const [v5,tt]=get('2.1262').rättSvar,V=t=>200+30*t-t*t;nara(d(V,5),v5,'2.1262');nara(d(V,tt),0,'2.1262');
-  assert.equal(get('2.1263').alternativ.find(a=>a.ratt).txt,'f(x) = x³ − 12x');nara(d(x=>x**3-12*x,2),0,'2.1263');
+  assert.equal(get('2.1263').alternativ.find(a=>a.ratt).txt,'\\(f(x)=x^3-12x\\)');nara(d(x=>x**3-12*x,2),0,'2.1263');
   nara(d(x=>(x**3-4*x)/(x*x),2),get('2.1264').rättSvar,'2.1264');
 });
 test('derivata_a_x: svaren räknas om',()=>{
@@ -32,7 +32,7 @@ test('derivata_a_x: svaren räknas om',()=>{
   const t2=ln(4/(40*-ln(0.8)))/ln(0.8),u2=get('2.1266');assert.ok(Math.abs(u2.rättSvar-t2)<=u2.tolerans,'2.1266');
   const u3=get('2.1267');[8*ln(2),8-24*ln(2)].forEach((x,i)=>assert.ok(Math.abs(u3.rättSvar[i]-x)<=u3.tolerans[i],'2.1267'));
   assert.ok(Math.abs(get('2.1268').rättSvar-Math.exp(2))<=get('2.1268').tolerans);
-  assert.equal(get('2.1269').alternativ.find(a=>a.ratt).txt,'f′(x) = −ln 2 · 2^(−x)');nara(d(x=>2**-x,1.3),-ln(2)*2**-1.3,'2.1269');
+  assert.equal(get('2.1269').alternativ.find(a=>a.ratt).txt,'\\(f^{\\prime}(x)=-\\ln2\\cdot2^{-x}\\)');nara(d(x=>2**-x,1.3),-ln(2)*2**-1.3,'2.1269');
   assert.deepEqual(get('2.1270').rättSvar,[Math.round(10000*1.04**5*ln(1.04)),Math.round(10000*(1.04**6-1.04**5))]);
 });
 test('forkorta_rationella: förenklingarna prövas i flera punkter',()=>{
@@ -40,7 +40,7 @@ test('forkorta_rationella: förenklingarna prövas i flera punkter',()=>{
   lika(x=>(x*x+5*x)/(x*x+10*x+25),x=>x/(x+5),[],'1.965');assert.deepEqual(get('1.965').rättSvar,['x/(x+5)',[-5]]);
   lika(x=>(x**3-4*x*x+4*x)/(x*x-4),x=>x*(x-2)/(x+2),[],'1.966');assert.deepEqual(get('1.966').rättSvar[1],[-2,2]);
   const x7=get('1.967').rättSvar;nara((x7*x7-x7-6)/(x7*x7-9),0.5,'1.967');
-  assert.equal(get('1.968').alternativ.find(a=>a.ratt).txt,'(x − 1)/(x² − 1)');lika(x=>(x-1)/(x*x-1),x=>1/(x+1),[],'1.968');
+  assert.equal(get('1.968').alternativ.find(a=>a.ratt).txt,'\\((x-1)/(x^2-1)\\)');lika(x=>(x-1)/(x*x-1),x=>1/(x+1),[],'1.968');
   lika(x=>(x*x-6*x+9)/(9-x*x),x=>(3-x)/(x+3),[],'1.969');assert.deepEqual(get('1.969').rättSvar[1],[-3,3]);
   assert.deepEqual(get('1.970').rättSvar,[1,2]);assert.doesNotMatch(get('1.970').t,/<circle/);
 });
@@ -48,9 +48,9 @@ test('rationella_uttryck: svaren räknas om',()=>{
   const [n0,ute]=get('1.971').rättSvar;assert.equal(n0-3,0);assert.notEqual(n0*n0-4,0);for(const x of ute)assert.equal(x*x-4,0);
   const [c,x2]=get('1.972').rättSvar;assert.equal(4+8+c,0);assert.equal(x2*x2+4*x2+c,0);assert.notEqual(x2,2);
   const n=get('1.973').rättSvar;assert.equal((5000+40*n)/n,65);
-  assert.equal(get('1.974').alternativ.find(a=>a.ratt).txt,'a måste vara större än 0');
+  assert.equal(get('1.974').alternativ.find(a=>a.ratt).txt,'\\(a\\) måste vara större än 0');
   for(const x of get('1.975').rättSvar)assert.ok(x-1===0||x*x-4*x===0);
-  assert.equal(get('1.976').alternativ.find(a=>a.ratt).txt,'(x + 3)/(x² − 3x)');
+  assert.equal(get('1.976').alternativ.find(a=>a.ratt).txt,'\\((x+3)/(x^2-3x)\\)');
 });
 test('problemlosning_derivata: svaren räknas om',()=>{
   const v=t=>8*t-3*t*t,[t1,v1]=get('3.1246').rättSvar;assert.ok(Math.abs(t1-4/3)<0.005&&Math.abs(v1-16/3)<0.005);for(let t=0.01;t<=2.5;t+=0.01)assert.ok(v(t)>0&&v(t)<=16/3+1e-12);
@@ -58,7 +58,7 @@ test('problemlosning_derivata: svaren räknas om',()=>{
   const [x,y]=get('3.1248').rättSvar,f=x=>x*x-2*x,tan=a=>X=>f(a)+d(f,a)*(X-a);nara(tan(3)(x),y,'3.1248');nara(tan(-1)(x),y,'3.1248');
   const V=x=>-0.5*x*x+80*x-1200,[m,xm]=get('3.1249').rättSvar;nara(d(V,50),m,'3.1249');nara(d(V,xm),0,'3.1249');
   const s=t=>6*t-0.75*t*t,[ts,ss]=get('3.1250').rättSvar;nara(d(s,ts),0,'3.1250');assert.equal(s(ts),ss);
-  assert.equal(get('3.1251').alternativ.find(a=>a.ratt).txt,'f(2) = 5 och f′(2) = 3');
+  assert.equal(get('3.1251').alternativ.find(a=>a.ratt).txt,'\\(f(2)=5\\) och \\(f^{\\prime}(2)=3\\)');
 });
 test('integral_area: svaren räknas om',()=>{
   const F=x=>x**3/3-4*x;nara(get('3.1252').rättSvar,-(F(2)-F(0))+(F(3)-F(2)),'3.1252');
@@ -66,7 +66,7 @@ test('integral_area: svaren räknas om',()=>{
   const b=get('3.1254').rättSvar,G=x=>x**4/4+5*x;nara(G(b)-G(-b),130,'3.1254');
   assert.equal(get('3.1255').rättSvar,(12*6-36));
   assert.equal(get('3.1256').rättSvar,2+3);
-  assert.equal(get('3.1257').alternativ.find(a=>a.ratt).txt,'∫₀¹ x³ dx < ∫₀¹ x² dx < ∫₀¹ x dx');
+  assert.equal(get('3.1257').alternativ.find(a=>a.ratt).txt,'\\(\\int_0^1x^3\\,dx\\) &lt; \\(\\int_0^1x^2\\,dx\\) &lt; \\(\\int_0^1x\\,dx\\)');
 });
 test('areasatsen: svaren räknas om',()=>{
   const sin=v=>Math.sin(v*Math.PI/180),ar=(a,b,v)=>a*b*sin(v)/2;
@@ -125,7 +125,7 @@ test('primitiva_villkor och storsta_minsta: svaren räknas om',()=>{
   const f=x=>x**3-2*x*x+5;nara(d(f,1.5),3*2.25-6,'3.1259');assert.equal(f(2),5);assert.equal(get('3.1259').rättSvar,f(3));
   assert.equal(get('3.1260').rättSvar,'x^3+2x');const F=x=>x**3+2*x;nara(d(F,1),5,'3.1260');assert.equal(F(1),3);
   const V=t=>50+20*t-2*t*t,[tm,vm]=get('3.1261').rättSvar;nara(d(V,tm),0,'3.1261');assert.equal(V(tm),vm);
-  assert.equal(get('3.1262').alternativ.find(a=>a.ratt).txt,'F(5) − G(5) = 3');
+  assert.equal(get('3.1262').alternativ.find(a=>a.ratt).txt,'\\(F(5)-G(5)=3\\)');
   const L=x=>x*(30-2*x)**2,[x1,v1]=get('3.1263').rättSvar;assert.equal(L(x1),v1);for(let x=0.1;x<15;x+=0.1)assert.ok(L(x)<=v1+1e-9);
   const g=x=>x**3-6*x*x+9*x,xs=[];for(let x=0;x<=5.0001;x+=0.001)xs.push(g(x));assert.deepEqual(get('3.1264').rättSvar,[Math.round(Math.max(...xs)),Math.round(Math.min(...xs))+0]);
   const A=x=>x*(40-2*x);let m=0;for(let x=0;x<=20;x+=0.01)m=Math.max(m,A(x));nara(m,get('3.1265').rättSvar,'3.1265');
@@ -139,13 +139,13 @@ test('polynomfunktioner och tangent_sekant: svaren räknas om',()=>{
   assert.equal(get('1.981').rättSvar,(16-1)/3/2);
   const g=x=>0.5*x*x;assert.deepEqual(get('1.982').rättSvar,[(g(3)-g(1))/2,3]);nara(d(g,3),3,'1.982');
   const s=t=>5*t*t,h=get('1.983').rättSvar;nara((s(2+h)-s(2))/h,21,'1.983');
-  assert.equal(get('1.984').alternativ.find(a=>a.ratt).txt,'gränsvärdet av (f(a + h) − f(a)) / h när h går mot 0');
+  assert.equal(get('1.984').alternativ.find(a=>a.ratt).txt,'gränsvärdet av \\((f(a+h)-f(a))/h\\) när \\(h\\) går mot 0');
 });
 test('trig_tillampningar: svaren räknas om',()=>{
   const D=DEG(Math.acos((35**2+25**2-50**2)/(2*35*25)));inom(get('4.597'),0,600+0.5*35*25*SIN(D));
   inom(get('4.598'),0,5*SIN(30)/SIN(40));
   inom(get('4.599'),0,2000*SIN(50)/SIN(95)*SIN(35));
-  assert.equal(get('4.600').alternativ.find(a=>a.ratt).txt,'Beräkna vinkeln C och använd sedan sinussatsen');
+  assert.equal(get('4.600').alternativ.find(a=>a.ratt).txt,'Sinussatsen med vinkeln C');
 });
 test('kap 1 omgång 3: svaren räknas om',()=>{
   for(const x of [-2,0.5,3])nara((x+3)**2-(x-3)**2,12*x,'1.985');assert.equal(get('1.985').rättSvar,'12x');

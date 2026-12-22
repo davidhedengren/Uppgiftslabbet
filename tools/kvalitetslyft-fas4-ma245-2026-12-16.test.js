@@ -9,22 +9,22 @@ const facit = {
     "4.2153": "Ersätt 2 och 10 med 4 och 8."
   },
   "mato2": {
-    "4.635": "z² − 2z + 2 = 0",
+    "4.635": "\\(z^2-2z+2=0\\)",
     "4.647": "Produkten är −6. De två faktorerna i ger tillsammans −1.",
     "2.738": "\\(-41\\pi/36\\)",
     "2.741": "\\(\\pi/6+\\pi t/12\\)",
-    "2.743": "Formeln kräver radianer. Bågen är en femtedel av omkretsen och är 8π cm."
+    "2.743": "Formeln kräver radianer. Bågen är en femtedel av omkretsen och är \\(8\\pi\\) cm."
   },
   "matf1": {
     "4.676": "Rad B.",
     "2.726": "1 + 2 + 3 + 4 + 5 = 15, men summan ska vara 22.",
     "2.727": "Ada och Cleo.",
-    "2.728": "Anta att a − b är jämnt. Då är a + b = (a − b) + 2b också jämnt.",
+    "2.728": "Anta att \\(a-b\\) är jämnt. Då är \\(a+b=(a-b)+2b\\) också jämnt.",
     "2.729": "Alla tre är jämna. Då måste summan vara jämn.",
     "1.816": "{{1, 2}, 3}",
-    "1.817": "9a + 7 för heltal 1 ≤ a ≤ 7.",
-    "4.667": "y = 2",
-    "4.669": "Kurvan har en vågrät tangent vid t = 2.",
+    "1.817": "\\(9a+7\\) för heltal \\(1\\le a\\le7\\).",
+    "4.667": "\\(y=2\\)",
+    "4.669": "Kurvan har en vågrät tangent vid \\(t=2\\).",
     "4.672": "Båda rör sig bort från jämviktslinjen."
   }
 };

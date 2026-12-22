@@ -76,7 +76,7 @@ test('svaren räknas om från modellerna', () => {
 test('flervalens rätta svar', () => {
   assert.equal(Q('3.1499').alternativ.find((a) => a.ratt).txt, 'En lokal maximipunkt');
   assert.equal(Q('3.1503').alternativ.find((a) => a.ratt).txt, 'En maximipunkt');
-  assert.match(Q('3.1508').alternativ.find((a) => a.ratt).txt, /nollställen i intervallet och intervallets ändpunkter/);
+  assert.match(Q('3.1508').alternativ.find((a) => a.ratt).txt, /nollställen i intervallet samt \\\(a\\\) och \\\(b\\\)/);
   assert.match(Q('3.1518').alternativ.find((a) => a.ratt).txt, /terrasspunkt/);
 });
 
