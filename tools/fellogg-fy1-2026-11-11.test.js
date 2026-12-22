@@ -12,7 +12,7 @@ test('Energiomvandlingar introduceras i energikapitlet utan nya ID eller svar',(
  for(const id of ['2.58','2.60','2.61','2.62','2.76'])assert.equal(q(id).kap,2,id);
 });
 test('8.294 är märkt fördjupning med given modell och visas inte i vanlig träning',()=>{
- const t=q('8.294');assert.equal(t.spel,false);assert.match(t.t,/Fördjupning.*potential från punktladdningar/);assert.match(t.t,/V=kq\/r/);near(t.rättSvar,8.99e9*(3e-6-1e-6)/.2);
+ const t=q('8.294');assert.equal(t.spel,false);assert.match(t.t,/Fördjupning.*potential från punktladdningar/);assert.match(t.t,/V=\\dfrac\{kq\}\{r\}/);near(t.rättSvar,8.99e9*(3e-6-1e-6)/.2);
  for(const id of ['8.280','8.281','8.282','8.283','8.284'])assert.notEqual(q(id).spel,false,id);
 });
 test('Vattnets alternativa densiteter räknas in i energibalansen, inte i toleransen',()=>{

@@ -22,7 +22,7 @@ test('Impuls och medelkraft skiljer mellan riktning och storlek', () => {
   assert.match(fy1(809,.046*70/.00050), /0,046 kg.*0,00050 s/);
   assert.match(fy1(810,.60*(8-(-10))), /8\{,\}0-\(-10\)/);
   assert.match(fy1(811,400000*(25-15)/50), /-80\\,000.*storlek/);
-  assert.match(fy1(812,1.5+4*.5/2), /\\Delta v=I\/m/);
+  assert.match(fy1(812,1.5+4*.5/2), /\\Delta v=\\dfrac\{I\}\{m\}/);
   assert.match(fy1(813,1200*5/300), /6\\,000.*300/);
 });
 

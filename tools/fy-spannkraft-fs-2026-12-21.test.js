@@ -97,6 +97,6 @@ test('4.896: repet till Elsa är vågrätt', () => {
 });
 
 test('4.239 och 4.418 har formlerna i formelformat', () => {
-  assert.match(fy1.find((x) => x.id === '4.239').s, /\\\(F_s\(x\)=30\(1-x\/3\{,\}0\)\\\) N\./);
+  assert.match(fy1.find((x) => x.id === '4.239').s, /\\\(F_s\(x\)=30\\left\(1-\\dfrac\{x\}\{3\{,\}0\}\\right\)\\\) N\./);
   assert.match(fy1.find((x) => x.id === '4.418').s, /Kraftjämvikt: \\\(F_L=F_g\+F_s\\\)/); // facit enligt mallen 2026-12-21
 });
