@@ -3002,4 +3002,22 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `regressionsanalys_olika_modeller` 2.454–2.777.
+Nästa: `regressionsanalys_olika_modeller` 2.454–2.777, se nedan.
+
+## `regressionsanalys_olika_modeller`, tredje delen: 2.454–2.711
+
+Den här delen omfattar 13 uppgifter (`tools/bygg-fas5-ma2-regression-modeller-c-2026-12-22.py`).
+
+Ändringar:
+- Facit har numrerade steg. Rubriken säger vad som jämförs, till exempel ”Differenserna \(6, 12, 24\) växer, kvoten är alltid \(2\)”.
+- Flervalen 2.582–2.613 har matematik i rubriken.
+- 2.477, 2.480 och 2.711 har delade facit.
+- I 2.711 står räkningen i matematikläge, i stället för texten ”Q(0) = 1 ger”.
+- Ledtråden i 2.480 sa ”extrapolera”. Nu står det ”långt utanför”.
+- I uppgiftstexterna i 2.478 och 2.480 står ”cirka” och ”nästan” i stället för ”ungefär”.
+
+Svaren är kontrollräknade och oförändrade, till exempel \(E(40)\approx2730\) i 2.454 och skärningen \(t\approx19{,}9\) i 2.480.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `regressionsanalys_olika_modeller` 2.769–2.907 och 2.1934–2.1965.

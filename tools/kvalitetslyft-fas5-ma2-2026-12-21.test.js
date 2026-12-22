@@ -1938,3 +1938,17 @@ test('regressionsanalys_olika_modeller (2.240–2.374): stegfacit, flervalen fö
   assert.match(id('2.372').s, /geogebra-kalkylblad-perspektiv\.png/);
   assert.match(id('2.369').s, /Liams påstående/);
 });
+
+test('regressionsanalys_olika_modeller (2.454–2.711): stegfacit, delade facit, ingen ungefär i uppgiftstexterna', () => {
+  for (const x of ['2.454', '2.455', '2.477', '2.478', '2.479', '2.480', '2.513', '2.514', '2.582', '2.583', '2.600', '2.613',
+    '2.711']) {
+    const q = id(x);
+    assert.equal(q.omr, 'regressionsanalys_olika_modeller', x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    const text = JSON.stringify([q.t, q.s, q.ledtrad, q.kgInstruktion, q.alternativ, q.spelDelar]);
+    assert.doesNotMatch(text, /[Ee]xtrapol|[Aa]lltså|[Uu]ngefär|[Dd]essutom|\\\\q?quad|facit-metod/, x);
+  }
+  assert.doesNotMatch(id('2.711').ledtrad, /x = 0/);
+  assert.match(id('2.480').t, /vid vilken tidpunkt/);
+});
