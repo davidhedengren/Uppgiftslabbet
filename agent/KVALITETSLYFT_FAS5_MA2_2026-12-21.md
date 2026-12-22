@@ -3752,4 +3752,21 @@ Svaren och alternativen är oförändrade.
 
 Kontroller: KG 0 fel, inga för breda rader och inga SVG-varningar i de nya figurerna. Validatorn och Ma2-sviten är oförändrade.
 
-Nästa: `geometri_problemlosning`.
+Nästa: `geometri_problemlosning`, se nedan.
+
+## `geometri_problemlosning`, första delen: 3.478–3.554
+
+30 uppgifter (`tools/bygg-fas5-ma2-geopl-a-2026-12-22.py`). I området behöver 66 uppgifter arbete.
+
+- Löpande stycken har blivit numrerade steg. Satsen som används står utskriven i rubriken: bisektrissatsen, kordasatsen, areaskalan \(\dfrac{A_1}{A_2}=k^2\), randvinkeln över en diameter, vinkelsumman, Pythagoras sats och areaformlerna.
+- aligned och \Rightarrow är borta, och varje rad har en räkning.
+- 3.538 tar fram största arean med nollställena \(h=0\) och \(h=8\) och symmetrilinjen mitt emellan, i stället för kvadratkomplettering.
+- 3.479 och 3.544 använder likformighet, inte höjdsatsen.
+- I 3.544 står felrapportens krav kvar (2026-10-28: ”Bestäm vinkeln vid C”, ”Använd likformighet”, ”Bestäm radien”), nu som rubriker med formler.
+- Två äldre tester (`ma2-problemlosning`, `ma2-problemlosning-15-till`) krävde att områdets facit inte hade steglista. Det kravet strider mot FACITMALL och är borttaget, med en kommentar i testerna.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `geometri_problemlosning` 3.650–3.2162.

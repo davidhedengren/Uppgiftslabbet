@@ -2616,3 +2616,16 @@ test('koordinatgeometri, problemlösning (3.268–3.2164): steglista, rättad le
   assert.doesNotMatch(id('3.2046').t, /<svg/);
   assert.doesNotMatch(id('3.515').s, /B\\'/);
 });
+
+test('geometri, problemlösning (3.478–3.554): steglista med satserna utskrivna', () => {
+  const ids = ['3.530', '3.478', '3.479', '3.484', '3.485', '3.486'].concat(Array.from({ length: 24 }, (_, i) => `3.${531 + i}`));
+  for (const x of ids) {
+    const q = id(x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.doesNotMatch(q.s, /\\q?quad|aligned|\\Rightarrow|alltså/, x);
+  }
+  for (const x of ['3.530', '3.535', '3.542', '3.554']) assert.match(id(x).s, /Bisektrissatsen: \\\(\\dfrac\{BD\}\{DC\}/, x);
+  assert.match(id('3.541').s, /Kordasatsen: \\\(AP\\cdot PB=CP\\cdot PD/);
+  assert.match(id('3.538').s, /mitt mellan nollställena/);
+  assert.doesNotMatch(id('3.538').s, /\(h-4\)\^2/);
+});
