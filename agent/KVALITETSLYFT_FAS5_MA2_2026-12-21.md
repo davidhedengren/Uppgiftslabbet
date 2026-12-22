@@ -1403,4 +1403,30 @@ Kontroller:
 - Validatorn gav inga nya fynd.
 - Hela Ma2-sviten går igenom med samma kända fel.
 
-Nästa: `mer_om_andragradsekvationer` 2.1518–2.1549.
+Nästa: `mer_om_andragradsekvationer` 2.1518–2.1549, se nedan.
+
+## `mer_om_andragradsekvationer`, sista delen: 2.1518–2.1549 (området klart)
+
+Byggskript: `tools/bygg-fas5-ma2-mer-andragrad-d-2026-12-22.py`. Alla 32 uppgifter är omskrivna, och svaren är
+omräknade och oförändrade.
+
+Vad som var fel:
+- Korten från 2026-12-08 hade redan steglistor, men 24 hade aligned-block, ⇒ eller ⇔.
+- Flera rubriker var allmänna: ”Kontroll”, ”Lös båda”, ”Två tal”, ”Tolka”, ”Båda går”, ”Alla lösningar” och
+  ”Gränsfallen”.
+
+Vad som ändrades:
+- En beräkning per rad.
+- Rubriker som säger vad som görs i just den uppgiften.
+- Kontroller som visar vilken ekvation som prövas.
+- ”eller” mellan lösningarna i svarsraderna.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (32 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel.
+
+Området har 71 uppgifter, och alla är omskrivna i fas 5.
+
+Nästa: `samband_roter_koefficienter`.

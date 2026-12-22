@@ -974,3 +974,17 @@ test('mer_om_andragradsekvationer (2.1036–2.1048): rubrik på varje steg, graf
   assert.match(id('2.1038').s, /2\\pm\\sqrt5/);
   assert.match(id('2.1039').s, /x\(x-4\)=0/);
 });
+
+test('mer_om_andragradsekvationer (2.1518–2.1549): en beräkning per rad, specifika rubriker, området klart', () => {
+  const ALLMAN = /facit-rubrik">(Kontroll|Lös båda|Två tal|Tolka|Båda går|Alla lösningar|Lösningarna|Gränsfallen|Två lösningar)<\/p>/;
+  for (let n = 1518; n <= 1549; n++) {
+    const x = '2.' + n, q = id(x);
+    const steg = q.s.split('<li>').length - 1;
+    assert.equal((q.s.match(/facit-rubrik/g) || []).length, steg, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\Leftrightarrow|\\quad|aligned/, x);
+    assert.doesNotMatch(q.s, ALLMAN, x);
+  }
+  const omr = bank.filter((q) => q.omr === 'mer_om_andragradsekvationer');
+  assert.equal(omr.length, 71);
+  for (const q of omr) assert.doesNotMatch(q.s, /\\Rightarrow|aligned/, q.id);
+});
