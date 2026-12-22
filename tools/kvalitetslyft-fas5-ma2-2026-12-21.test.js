@@ -1118,3 +1118,17 @@ test('rotekvationer (2.18–2.516): villkor, kvadrering och prövning i egna ste
   assert.match(id('2.29').s, /Rötternas summa/);
   assert.match(id('2.515').s, /PB=3x-13/);
 });
+
+test('rotekvationer (2.604–6.13, 2.1119–2.1128): isolera, kvadrera och pröva med siffror', () => {
+  const ids = ['2.604', '2.624', '2.697', '2.721', '2.722', '2.767', '6.13'];
+  for (let n = 1119; n <= 1128; n++) ids.push('2.' + n);
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'rotekvationer', x);
+    assert.ok((q.s.match(/facit-rubrik/g) || []).length >= 2, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\iff|\\quad|aligned|alltså|dvs\.|Ungefär|Idé\./, x);
+    assert.match(q.ledtrad, /\\\(/, x);
+  }
+  assert.match(id('2.722').s, /\(x-3\)\(x\+1\)=0/);
+  assert.match(id('2.1128').s, /cirka 44,2 m/);
+});

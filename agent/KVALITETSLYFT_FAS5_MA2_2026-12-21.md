@@ -1644,4 +1644,25 @@ Kontroller:
 - De breda raderna i 2.515 är delade.
 - Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `rotekvationer` 2.604–6.13.
+Nästa: `rotekvationer` 2.604–6.13, se nedan.
+
+## `rotekvationer`, andra delen: 2.604–6.13 och 2.1119–2.1128
+
+Den här delen omfattar 17 uppgifter (`tools/bygg-fas5-ma2-rotekvationer-b-2026-12-22.py`).
+
+Vad som var fel:
+- 2.624, 2.722 och 2.767 hade löpande stycken med ⇔, ”alltså” och ”dvs.”.
+- 2.624 inleddes med ”Idé.” utanför stegen.
+- 2.1119–2.1128 hade ⇒, prövning i ord och ”Ungefär” i svaren.
+
+Vad som ändrades:
+- Att isolera roten, kvadrera, lösa och pröva står i egna steg, och varje rot prövas med siffror.
+- 2.722 och 2.1124 faktoriseras.
+- 2.1127 och 2.1128 svarar med ”cirka”.
+- 2.624 har breda rader delade för mobil.
+
+För beslut: 2.722 och 2.475 har samma ekvation (\(\sqrt{2x+3}=x\)). De har olika frågeform och olika facit.
+
+Kontroller: KG 0 fel (19 kort) och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `rotekvationer` 2.1207–2.1216 och 2.1838–2.1869.
