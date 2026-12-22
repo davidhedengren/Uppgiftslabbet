@@ -21,6 +21,27 @@ FACIT = {
 NYA = {
 }
 TEXT = {
+    # Kongruens och bevis: dubbletter
+    '2.535': [('<p>Idag är det tisdag. Vilken veckodag är det om 1000 dagar?</p>',
+               '<p>En hiss ska kontrolleras var 1 000:e dag. Den senaste kontrollen gjordes på en tisdag.</p><p>På vilken veckodag infaller nästa kontroll?</p>')],
+    '2.536': [('<p>Idag är det måndag. Vilken veckodag är det om 100 dagar?</p>',
+               '<p>Studentdagen är en fredag. Vilken veckodag är det 100 dagar före studentdagen?</p>')],
+    '2.538': [('<p>Idag är det onsdag. Vilken veckodag är det om 365 dagar?</p>',
+               '<p>Ett år infaller julafton på en onsdag. Det går 365 dagar till nästa julafton. Vilken veckodag infaller den på?</p>')],
+    '2.586': [('<p>Bestäm den sista siffran i talet \\(7^{2026}\\).</p>',
+               '<p>Bestäm den sista siffran i talet \\(3^{2026}+7^{2026}\\).</p>')],
+    '2.93': [('<p>Bestäm resten när \\(7^{2027}\\) divideras med 10.</p>',
+               '<p>Bestäm resten när \\(8^{2027}\\) divideras med 10.</p>')],
+    '2.95': [('<p>En måndag inträffar en händelse. Vilken veckodag är det \\(2^{20}\\) dagar senare?</p>',
+               '<p>En måndag inträffar en händelse. Vilken veckodag är det \\(5^8\\) dagar senare?</p>')],
+    '2.196': [('<p>Bestäm resten när \\(58+79\\) divideras med 9.</p>',
+               '<p>På en idrottsdag ska 58 elever i årskurs 1 och 79 elever i årskurs 2 tillsammans delas in i lag med 9 elever i varje.</p><p>Hur många elever blir över?</p>')],
+    '2.92': [('<p>Beräkna \\(46\\cdot29\\pmod7\\).</p>',
+               '<p>46 lådor med 29 äpplen i varje packas om i påsar med 7 äpplen.</p><p>Hur många äpplen blir över?</p>')],
+    '2.558': [('<p>Bestäm resten när 1 734 divideras med 17.</p>',
+               '<p>Bestäm resten när 1 750 divideras med 17.</p>')],
+    '2.150': [('<p>Visa med ett direkt bevis att produkten av tre på varandra följande heltal alltid är delbar med 6.</p>',
+               '<p>Visa med ett direkt bevis att \\(n^3-n\\) är delbart med 24 för alla udda heltal \\(n\\).</p>')],
     # Delbarhet, gemensamma faktorer och talbaser: dubbletter och enhetligt skrivsätt
     '2.335': [('<p>Bestäm det minsta icke-negativa heltalet \\(k\\) så att \\(2+k\\) är delbart med 7.</p>',
                '<p>Bestäm det minsta icke-negativa heltalet \\(k\\) så att \\(52+k\\) är delbart med 9.</p>')],

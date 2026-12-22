@@ -26,6 +26,10 @@ Från början saknade 1 185 av 1 784 facit rubriker.
 | Delbarhet och primtal (`delbarhet_primtal`) | 33 | 2026-12-22 |
 | Gemensamma faktorer (`gemensamma_faktorer`) | 33 | 2026-12-22 |
 | Talbaser (`talbaser`) | 31 | 2026-12-22 |
+| Kongruens (`kongruens`) | 71 | 2026-12-22 |
+| Induktionsbevis (`induktionsbevis`) | 25 | 2026-12-22 |
+| Indirekta bevis (`indirekta_bevis`) | 30 | 2026-12-22 |
+| Direkta bevis (`direkta_bevis`) | 23 | 2026-12-22 |
 
 ### Rond 1, 2026-12-22
 
@@ -90,6 +94,17 @@ Från början saknade 1 185 av 1 784 facit rubriker.
 - 2.666 visar hur många \(n\) som ger varje värde i en tabell i stället för Eulers φ-funktion.
 - Ledtrådar som gav hela regeln är omskrivna till frågor.
 
+### Rond 9, 2026-12-22
+
+- Induktionsbevisen har samma tre rubriker: Basfall, Induktionsantagande och Induktionssteg. Induktionssteget visar varje omskrivning på en egen rad.
+- Ett direkt bevis börjar med att antagandet skrivs med variabler. Ett indirekt bevis säger först vad som ska visas eller antas.
+- 2.30 och 2.586 var samma uppgift. 2.586 frågar nu efter den sista siffran i \(3^{2026}+7^{2026}\).
+- 2.150 var samma bevis som 2.136. Kortet handlar nu om att \(n^3-n\) är delbart med 24 för udda \(n\).
+- Nya frågor eller sammanhang: 2.92 (äpplen), 2.93, 2.95, 2.196 (lag), 2.535 (hisskontroll), 2.536 (räkna bakåt), 2.538 (julafton) och 2.558.
+- 2.66 löses med delbarhet och slutsiffra i stället för tre kongruenser i följd.
+- 2.59 visar också varför \(\sqrt6\) är irrationellt.
+- Ledtråden till 2.77 gällde kontraposition, men uppgiften är ett motsägelsebevis. Den är omskriven.
+
 ## Kvar att göra
 
-- 456 facit utan rubriker.
+- 307 facit utan rubriker.

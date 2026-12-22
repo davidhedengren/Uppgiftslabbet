@@ -1,0 +1,202 @@
+## 2.141
+? Hur kan ett jämnt heltal skrivas med en variabel?
+# Skriv de jämna talen med variabler
+$ a=2m\qquad b=2n
+Här är \(m\) och \(n\) heltal.
+# Addera och bryt ut 2
+$ a+b=2m+2n=2(m+n)
+\(m+n\) är ett heltal. Summan är alltså 2 gånger ett heltal.
+= \(a+b=2(m+n)\), som är jämnt.
+## 2.142
+? Hur kan ett udda heltal skrivas med en variabel?
+# Skriv de udda talen med variabler
+$ a=2m+1\qquad b=2n+1
+Här är \(m\) och \(n\) heltal.
+# Addera och bryt ut 2
+$ a+b=2m+1+2n+1=2m+2n+2=2(m+n+1)
+\(m+n+1\) är ett heltal. Summan är alltså 2 gånger ett heltal.
+= \(a+b=2(m+n+1)\), som är jämnt.
+## 2.143
+? Hur kan ett rationellt tal skrivas?
+# Skriv talen som bråk
+$ x=\frac ab\qquad y=\frac cd
+Här är \(a\), \(b\), \(c\) och \(d\) heltal, och \(b\) och \(d\) är inte 0.
+# Addera bråken
+$ x+y=\frac ab+\frac cd=\frac{ad+bc}{bd}
+Täljaren och nämnaren är heltal, och \(bd\ne0\).
+= \(x+y=\frac{ad+bc}{bd}\) är en kvot av två heltal. Summan är alltså rationell.
+## 2.146
+? Vad betyder \(a\mid b\) skrivet som en likhet?
+# Skriv delbarheten som likheter
+$ b=am\qquad c=bn
+Här är \(m\) och \(n\) heltal.
+# Sätt in det första uttrycket i det andra
+$ c=bn=(am)n=a(mn)
+\(mn\) är ett heltal.
+= \(c=a(mn)\), alltså gäller \(a\mid c\).
+## 2.147
+? Hur kan ett udda tal skrivas? Vad gäller för två heltal i följd?
+# Skriv det udda talet med en variabel
+$ n=2k+1
+Här är \(k\) ett heltal.
+# Kvadrera
+$ n^2=(2k+1)^2=4k^2+4k+1=4k(k+1)+1
+# Använd att \(k(k+1)\) är jämnt
+Ett av två heltal i följd är jämnt. Därför är \(k(k+1)=2m\) för något heltal \(m\).
+$ n^2=4\cdot2m+1=8m+1
+= \(n^2=8m+1\). Resten vid division med 8 är alltså 1.
+## 2.150
+? Hur kan \(n^3-n\) faktoriseras? Vad vet du om faktorerna när \(n\) är udda?
+# Faktorisera med konjugatregeln
+$ n^3-n=n(n^2-1)=(n-1)n(n+1)
+Faktorerna är tre heltal i följd.
+# Delbarhet med 3
+Ett av tre heltal i följd är delbart med 3.
+# Delbarhet med 8
+\(n\) är udda. Därför är \(n-1\) och \(n+1\) två jämna tal i följd. Ett av dem är delbart med 4 och det andra med 2. Produkten är då delbar med \(4\cdot2=8\).
+# Kombinera faktorerna
+3 och 8 har ingen gemensam faktor. Produkten är därför delbar med \(3\cdot8=24\).
+= \(n^3-n=(n-1)n(n+1)\) är delbart med både 3 och 8 och därför med 24.
+## 2.315
+? Hur kan ett tal som är delbart med 5 skrivas?
+# Skriv talen som multipler av 5
+$ a=5m\qquad b=5n
+Här är \(m\) och \(n\) heltal.
+# Addera och bryt ut 5
+$ a+b=5m+5n=5(m+n)
+\(m+n\) är ett heltal.
+= \(a+b=5(m+n)\), som är delbart med 5.
+## 2.317
+? Hur kan ett tal som är delbart med 6 skrivas? Leder det direkt till slutsatsen?
+# Direkt bevis: börja med antagandet
+Talet \(n\) är delbart med 6.
+$ n=6k
+Här är \(k\) ett heltal.
+# Bryt ut 3
+$ n=6k=3\cdot2k
+\(2k\) är ett heltal.
+= Direkt bevis: \(n=3\cdot2k\), alltså är \(n\) delbart med 3.
+## 2.508
+? Vad betyder \(a\mid b\) och \(a\mid c\) skrivet som likheter?
+# Direkt bevis: skriv delbarheten som likheter
+$ b=am\qquad c=an
+Här är \(m\) och \(n\) heltal.
+# Sätt in och bryt ut \(a\)
+$ 3b-2c=3am-2an=a(3m-2n)
+\(3m-2n\) är ett heltal.
+= Direkt bevis: \(3b-2c=a(3m-2n)\), alltså gäller \(a\mid(3b-2c)\).
+## 2.510
+? Hur kan två heltal i följd skrivas? Hur ser ett udda tal ut?
+# Skriv talen med en variabel
+Talen är \(n\) och \(n+1\), där \(n\) är ett heltal.
+# Kvadrera och addera
+$ n^2+(n+1)^2=n^2+n^2+2n+1=2n^2+2n+1
+# Bryt ut 2 ur de två första termerna
+$ 2n^2+2n+1=2(n^2+n)+1
+\(n^2+n\) är ett heltal. Summan är alltså ett jämnt tal plus 1.
+= \(n^2+(n+1)^2=2(n^2+n)+1\), som är udda.
+## 2.542
+? Vad betyder det att 3 går jämnt upp i \(n\)?
+# Definitionen av delbarhet
+\(3\mid n\) betyder att \(n\) är 3 gånger ett heltal.
+= \(n=3k\) för något heltal \(k\).
+## 2.569
+? Hur skrivs ett jämnt heltal med en variabel?
+# Skriv antagandet med variabler
+Ett jämnt heltal är 2 gånger ett heltal. Talen kan därför skrivas \(2a\) och \(2b\).
+# Kontrollera att det leder fram
+$ 2a+2b=2(a+b)
+= Skriv talen som \(2a\) och \(2b\).
+## 2.571
+? Vilka rester kan ett tal ge vid division med 3?
+# Räkna upp resterna
+Resten vid division med 3 är 0, 1 eller 2. Resten 0 betyder att talet är delbart med 3.
+= \(3k+1\) och \(3k+2\).
+## 2.574
+? Vad betyder det att 5 går jämnt upp i \(n\)?
+# Definitionen av delbarhet
+\(5\mid n\) betyder att \(n\) är 5 gånger ett heltal.
+= \(n=5k\) för något heltal \(k\).
+## 2.575
+? Vad vet du om två heltal som följer direkt på varandra?
+# Undersök faktorerna
+\(n\) och \(n+1\) är två heltal i följd. Ett av dem är jämnt, så produkten innehåller faktorn 2.
+= Av två på varandra följande heltal är ett alltid jämnt.
+## 2.583
+? Vad blir produkten för små värden på \(n\)? Vad finns alltid bland tre tal i rad?
+# Hitta tal som alltid delar produkten
+Bland tre heltal i följd är minst ett jämnt och ett delbart med 3. 2 och 3 saknar gemensam faktor, så produkten är alltid delbar med \(2\cdot3=6\).
+# Visa att inget större tal fungerar
+Sätt in \(n=1\).
+$ 1\cdot2\cdot3=6
+Ett tal som är större än 6 kan inte dela 6.
+= 6.
+## 2.588
+? Vad blir uttrycket för \(n=2\)? Hur kan det faktoriseras?
+# Pröva ett litet värde
+$ 2^5-2=32-2=30
+Talet vi söker måste dela 30. Det kan alltså inte vara större än 30.
+# Faktorisera
+$ n^5-n=n(n^4-1)=(n-1)n(n+1)(n^2+1)
+# Delbarhet med 2 och 3
+\(n-1\), \(n\) och \(n+1\) är tre heltal i följd. Minst ett är jämnt och ett är delbart med 3.
+# Delbarhet med 5
+$ n\equiv0\pmod5:\quad n\equiv0
+$ n\equiv1\pmod5:\quad n-1\equiv0
+$ n\equiv2\pmod5:\quad n^2+1\equiv5\equiv0
+$ n\equiv3\pmod5:\quad n^2+1\equiv10\equiv0
+$ n\equiv4\pmod5:\quad n+1\equiv5\equiv0
+I alla fall är en av faktorerna delbar med 5. Uttrycket är alltså alltid delbart med \(2\cdot3\cdot5=30\).
+= 30.
+## 2.708
+? För vilket värde på \(n\) får \(n^2+n\) och 41 en gemensam faktor?
+# Bryt ut \(n\) ur de två första termerna
+$ n^2+n+41=n(n+1)+41
+Om \(n+1=41\) har båda termerna faktorn 41.
+# Pröva \(n=40\)
+$ 40\cdot41+41=41\cdot41=1681
+Talet är inte ett primtal.
+# Kontrollera de mindre värdena
+För \(n=1\) till \(n=39\) är alla talen primtal. Det kan kontrolleras med ett kalkylblad eller ett program.
+= \(n=40\).
+## 2.709
+? Finns det ett jämnt tal som inte är delbart med 6?
+# Sök ett motexempel till omvändningen
+Talet 4 är jämnt men inte delbart med 6.
+Ett sant påstående kan alltså ha en falsk omvändning.
+= Omvändningen är falsk. Till exempel är 4 jämnt men inte delbart med 6.
+## 2.710
+? Vilka figurer bildas av diagonalen? Vad vet du om deras vinklar?
+# Dela fyrhörningen i trianglar
+Diagonalen \(AC\) delar fyrhörningen i två trianglar. Trianglarnas vinklar bildar tillsammans fyrhörningens vinklar.
+# Addera vinkelsummorna
+$ 2\cdot180^\circ=360^\circ
+= Diagonalen delar fyrhörningen i två trianglar, så vinkelsumman är \(2\cdot180^\circ=360^\circ\).
+## 2.711
+? Vad måste gälla för \(a\) och \(b\) i ett motexempel? Hur påverkas ett negativt tal av en kvadrering?
+# Kontrollera förutsättningen
+Välj \(a=-3\) och \(b=2\).
+$ a^2=(-3)^2=9\qquad b^2=2^2=4
+$ 9\gt4
+# Kontrollera slutsatsen
+$ -3\lt2
+Förutsättningen gäller, men slutsatsen gäller inte.
+= Till exempel \(a=-3\) och \(b=2\).
+## 2.712
+? Vilket värde har \(a-b\) när \(a=b\)?
+# Undersök divisionen
+$ a=b
+$ a-b=0
+Division med \(a-b\) är alltså division med 0. Det är inte tillåtet.
+= Divisionen med \(a-b\), eftersom \(a-b=0\).
+## 2.713
+? Vad måste gälla för siffersumman?
+# Undersök siffersumman
+Kalla siffran \(x\).
+$ 4+7+x+2=13+x
+Den närmaste multipeln av 9 är 18.
+$ 13+x=18
+$ x=5
+# Kontrollera
+$ 4752=528\cdot9
+= 5.

@@ -1,0 +1,289 @@
+## 2.12
+? Vad startar kedjan? Vad för den vidare från ett heltal till nästa?
+# Basfall
+Kontrollera att påståendet gäller för det första värdet, \(n=n_0\).
+# Induktionsantagande
+Anta att påståendet gäller för ett heltal \(n=k\), där \(k\ge n_0\).
+# Induktionssteg
+Visa med hjälp av antagandet att påståendet också gäller för \(n=k+1\).
+# Varför stegen räcker
+Basfallet ger att påståendet gäller för \(n_0\). Induktionssteget ger då att det gäller för \(n_0+1\), sedan för \(n_0+2\) och så vidare.
+= Basfall, induktionsantagande och induktionssteg. Basfallet startar kedjan, och induktionssteget för den vidare till alla \(n\ge n_0\).
+## 2.36
+? Vad blir vänsterledet när \(n=1\)? Vilken term tillkommer när antalet termer ökar med 1?
+# Basfall
+För \(n=1\) är vänsterledet \(a\). Högerledet är
+$ a\cdot\frac{k^1-1}{k-1}=a
+# Induktionsantagande
+Bokstaven \(k\) är upptagen, så vi använder \(p\). Anta att formeln gäller för \(n=p\):
+$ a+ak+\cdots+ak^{p-1}=a\cdot\frac{k^p-1}{k-1}
+# Induktionssteg
+Nästa term är \(ak^p\). Addera den till båda leden.
+$ a+ak+\cdots+ak^p=a\cdot\frac{k^p-1}{k-1}+ak^p
+$ =a\cdot\frac{k^p-1+k^p(k-1)}{k-1}
+$ =a\cdot\frac{k^{p+1}-1}{k-1}
+Det är formeln för \(n=p+1\).
+= Basfallet och induktionssteget gäller. Därför gäller formeln för alla heltal \(n\ge1\).
+## 2.37
+? Hur kan \((k+1)^3+2(k+1)\) skrivas så att \(k^3+2k\) syns?
+# Basfall
+$ 1^3+2\cdot1=3
+3 är delbart med 3.
+# Induktionsantagande
+Anta att \(k^3+2k\) är delbart med 3.
+# Induktionssteg
+$ (k+1)^3+2(k+1)=k^3+3k^2+3k+1+2k+2
+$ =(k^3+2k)+3k^2+3k+3
+$ =(k^3+2k)+3(k^2+k+1)
+Den första delen är delbar med 3 enligt antagandet. Den andra har faktorn 3.
+= Basfallet och induktionssteget gäller. Därför gäller \(3\mid(n^3+2n)\) för alla positiva heltal \(n\).
+## 2.40
+? Vilken term tillkommer när summan går till \(k+1\) i stället för \(k\)?
+# Basfall
+För \(n=1\) är vänsterledet 1 och högerledet \(\frac{1\cdot2}{2}=1\).
+# Induktionsantagande
+Anta att formeln gäller för \(n=k\):
+$ 1+2+\cdots+k=\frac{k(k+1)}{2}
+# Induktionssteg
+Addera nästa term, \(k+1\), till båda leden.
+$ 1+2+\cdots+k+(k+1)=\frac{k(k+1)}{2}+(k+1)
+$ =\frac{k(k+1)+2(k+1)}{2}
+$ =\frac{(k+1)(k+2)}{2}
+Det är formeln för \(n=k+1\).
+= Basfallet och induktionssteget gäller. Därför är \(1+2+\cdots+n=\frac{n(n+1)}{2}\) för alla positiva heltal \(n\).
+## 2.42
+? Vad vet man om talen som inte har prövats?
+# Några exempel räcker inte
+Prövningen visar bara att påståendet gäller för just de prövade talen. Det kan vara falskt för något större tal.
+# Det som måste visas
+Anta att påståendet gäller för ett godtyckligt heltal \(n=k\). Visa sedan att det också gäller för \(n=k+1\). Då följer varje fall av det föregående.
+= Några exempel visar inte att påståendet gäller för alla \(n\). Man måste visa att om det gäller för \(n=k\), så gäller det för \(n=k+1\).
+## 2.43
+? Hur många tidigare tal använder rekursionsformeln? Hur många basfall behövs då?
+# Två basfall
+Formeln för \(a_{n+1}\) använder de två föregående talen. Därför behövs två basfall.
+$ a_0=3^0-2^0=1-1=0
+$ a_1=3^1-2^1=3-2=1
+Båda stämmer med de givna värdena.
+# Induktionsantagande
+Anta att formeln gäller för \(n=k-1\) och \(n=k\).
+$ a_{k-1}=3^{k-1}-2^{k-1}\qquad a_k=3^k-2^k
+# Induktionssteg
+$ a_{k+1}=5a_k-6a_{k-1}
+$ =5\cdot3^k-5\cdot2^k-6\cdot3^{k-1}+6\cdot2^{k-1}
+Skriv om med \(6\cdot3^{k-1}=2\cdot3^k\) och \(6\cdot2^{k-1}=3\cdot2^k\).
+$ =5\cdot3^k-2\cdot3^k-5\cdot2^k+3\cdot2^k
+$ =3\cdot3^k-2\cdot2^k=3^{k+1}-2^{k+1}
+Det är formeln för \(n=k+1\).
+= Basfallen och induktionssteget gäller. Därför är \(a_n=3^n-2^n\) för alla heltal \(n\ge0\).
+## 2.45
+? Vilken term tillkommer när summan går ett steg längre? Vad kan sedan brytas ut?
+# Basfall
+För \(n=1\) är vänsterledet \(1^3=1\) och högerledet \(\frac{1^2\cdot2^2}{4}=1\).
+# Induktionsantagande
+Bokstaven \(k\) är upptagen, så vi använder \(p\). Anta att formeln gäller för \(n=p\):
+$ 1^3+2^3+\cdots+p^3=\frac{p^2(p+1)^2}{4}
+# Induktionssteg
+Addera nästa term, \((p+1)^3\), till båda leden.
+$ 1^3+2^3+\cdots+p^3+(p+1)^3=\frac{p^2(p+1)^2}{4}+(p+1)^3
+$ =\frac{(p+1)^2\left(p^2+4(p+1)\right)}{4}
+$ =\frac{(p+1)^2(p^2+4p+4)}{4}
+$ =\frac{(p+1)^2(p+2)^2}{4}
+Det är formeln för \(n=p+1\).
+= Basfallet och induktionssteget gäller. Därför gäller formeln för alla positiva heltal \(n\).
+## 2.46
+? Vilken term tillkommer när summan går ett steg längre? Hur kan två tal i följd i Fibonacciföljden adderas?
+# Basfall
+För \(k=1\) är vänsterledet \(F_1=1\).
+$ F_3=F_2+F_1=1+1=2
+Högerledet är \(F_3-1=2-1=1\).
+# Induktionsantagande
+Anta att formeln gäller för \(k=p\):
+$ F_1+F_2+\cdots+F_p=F_{p+2}-1
+# Induktionssteg
+Addera nästa term, \(F_{p+1}\), till båda leden.
+$ F_1+F_2+\cdots+F_p+F_{p+1}=F_{p+2}-1+F_{p+1}
+Enligt rekursionsformeln är \(F_{p+2}+F_{p+1}=F_{p+3}\).
+$ F_1+F_2+\cdots+F_{p+1}=F_{p+3}-1
+Det är formeln för \(k=p+1\).
+= Basfallet och induktionssteget gäller. Därför gäller formeln för alla heltal \(k\ge1\).
+## 2.47
+? Vilken är nästa term i summan när \(n\) ökar från \(k\) till \(k+1\)?
+# Basfall
+För \(n=1\) är vänsterledet 2 och högerledet \(\frac{1\cdot4}{2}=2\).
+# Induktionsantagande
+Anta att formeln gäller för \(n=k\):
+$ 2+5+\cdots+(3k-1)=\frac{k(3k+1)}{2}
+# Induktionssteg
+Nästa term är \(3(k+1)-1=3k+2\). Addera den till båda leden.
+$ 2+5+\cdots+(3k-1)+(3k+2)=\frac{k(3k+1)}{2}+(3k+2)
+$ =\frac{3k^2+k+6k+4}{2}
+$ =\frac{3k^2+7k+4}{2}
+$ =\frac{(k+1)(3k+4)}{2}
+Eftersom \(3(k+1)+1=3k+4\) är det formeln för \(n=k+1\).
+= Basfallet och induktionssteget gäller. Därför är \(2+5+\cdots+(3n-1)=\frac{n(3n+1)}{2}\) för alla positiva heltal \(n\).
+## 2.48
+? Hur hänger \(2^{k+1}\) ihop med \(2^k\)?
+# Basfall
+$ 2^0=1\qquad0+1=1
+Olikheten gäller för \(n=0\).
+# Induktionsantagande
+Anta att olikheten gäller för \(n=k\):
+$ 2^k\ge k+1
+# Induktionssteg
+$ 2^{k+1}=2\cdot2^k\ge2(k+1)=2k+2
+Eftersom \(k\ge0\) är \(2k+2\ge k+2\).
+$ 2^{k+1}\ge k+2=(k+1)+1
+Det är olikheten för \(n=k+1\).
+= Basfallet och induktionssteget gäller. Därför är \(2^n\ge n+1\) för alla heltal \(n\ge0\).
+## 2.50
+? Vad händer i steget från \(k=1\) till \(k=2\)? Överlappar mängderna då?
+# Undersök induktionssteget
+Argumentet kräver att mängderna \(\{1, \ldots, k\}\) och \(\{2, \ldots, k+1\}\) har minst ett gemensamt element.
+# Pröva \(k=1\)
+Mängderna är då \(\{1\}\) och \(\{2\}\). De har inget gemensamt element, så inget säger att 1 och 2 är lika.
+= Argumentet brister i steget från \(k=1\) till \(k=2\). Mängderna \(\{1\}\) och \(\{2\}\) överlappar inte.
+## 2.60
+? Hur kan \(5^{2(k+1)}\) skrivas så att \(5^{2k}\) syns?
+# Basfall
+$ 5^2-1=24
+Påståendet gäller för \(n=1\).
+# Induktionsantagande
+Anta att \(5^{2k}-1\) är delbart med 24:
+$ 5^{2k}-1=24m
+Här är \(m\) ett heltal. Då är \(5^{2k}=24m+1\).
+# Induktionssteg
+$ 5^{2(k+1)}-1=5^2\cdot5^{2k}-1
+$ =25(24m+1)-1
+$ =25\cdot24m+24
+$ =24(25m+1)
+\(25m+1\) är ett heltal.
+= Basfallet och induktionssteget gäller. Därför är \(5^{2n}-1\) delbart med 24 för alla heltal \(n\ge1\).
+## 2.75
+? Vilken är nästa term i summan när \(n\) ökar från \(k\) till \(k+1\)?
+# Basfall
+För \(n=1\) är vänsterledet 1 och högerledet \(1^2=1\).
+# Induktionsantagande
+Anta att formeln gäller för \(n=k\):
+$ 1+3+5+\cdots+(2k-1)=k^2
+# Induktionssteg
+Nästa term är \(2(k+1)-1=2k+1\). Addera den till båda leden.
+$ 1+3+5+\cdots+(2k-1)+(2k+1)=k^2+2k+1
+$ =(k+1)^2
+Det är formeln för \(n=k+1\).
+= Basfallet och induktionssteget gäller. Därför är \(1+3+5+\cdots+(2n-1)=n^2\) för alla heltal \(n\ge1\).
+## 2.76
+? Hur kan \(7^{2(k+1)}\) skrivas så att \(7^{2k}\) syns?
+# Basfall
+$ 7^2-1=48
+Påståendet gäller för \(n=1\).
+# Induktionsantagande
+Anta att \(7^{2k}-1\) är delbart med 48:
+$ 7^{2k}-1=48m
+Här är \(m\) ett heltal. Då är \(7^{2k}=48m+1\).
+# Induktionssteg
+$ 7^{2(k+1)}-1=7^2\cdot7^{2k}-1
+$ =49(48m+1)-1
+$ =49\cdot48m+48
+$ =48(49m+1)
+\(49m+1\) är ett heltal.
+= Basfallet och induktionssteget gäller. Därför är \(7^{2n}-1\) delbart med 48 för alla heltal \(n\ge1\).
+## 2.111
+? Vilken är nästa term i summan när \(n\) ökar från \(k\) till \(k+1\)?
+# Basfall
+För \(n=1\) är vänsterledet 2 och högerledet \(1\cdot2=2\).
+# Induktionsantagande
+Anta att formeln gäller för \(n=k\):
+$ 2+4+6+\cdots+2k=k(k+1)
+# Induktionssteg
+Addera nästa term, \(2(k+1)\), till båda leden.
+$ 2+4+6+\cdots+2k+2(k+1)=k(k+1)+2(k+1)
+$ =(k+1)(k+2)
+Det är formeln för \(n=k+1\).
+= Basfallet och induktionssteget gäller. Därför är \(2+4+6+\cdots+2n=n(n+1)\) för alla heltal \(n\ge1\).
+## 2.112
+? Hur kan \(4^{k+1}\) skrivas så att \(4^k\) syns?
+# Basfall
+$ 4^1-1=3
+Påståendet gäller för \(n=1\).
+# Induktionsantagande
+Anta att \(4^k-1\) är delbart med 3:
+$ 4^k-1=3m
+Här är \(m\) ett heltal. Då är \(4^k=3m+1\).
+# Induktionssteg
+$ 4^{k+1}-1=4\cdot4^k-1
+$ =4(3m+1)-1
+$ =12m+3
+$ =3(4m+1)
+\(4m+1\) är ett heltal.
+= Basfallet och induktionssteget gäller. Därför är \(4^n-1\) delbart med 3 för alla heltal \(n\ge1\).
+## 2.133
+? Vilken är nästa term i summan när \(n\) ökar från \(k\) till \(k+1\)?
+# Basfall
+För \(n=0\) är vänsterledet 1 och högerledet \(2^1-1=1\).
+# Induktionsantagande
+Anta att formeln gäller för \(n=k\):
+$ 1+2+4+\cdots+2^k=2^{k+1}-1
+# Induktionssteg
+Addera nästa term, \(2^{k+1}\), till båda leden.
+$ 1+2+4+\cdots+2^k+2^{k+1}=2^{k+1}-1+2^{k+1}
+$ =2\cdot2^{k+1}-1
+$ =2^{k+2}-1
+Det är formeln för \(n=k+1\).
+= Basfallet och induktionssteget gäller. Därför är \(1+2+4+\cdots+2^n=2^{n+1}-1\) för alla heltal \(n\ge0\).
+## 2.322
+? Hur kan två jämna heltal skrivas? Leder det direkt till slutsatsen?
+# Pröva att börja med antagandet
+Skriv de jämna talen som \(2a\) och \(2b\).
+$ 2a+2b=2(a+b)
+Antagandet leder direkt till att summan är jämn.
+= Direkt bevis.
+## 2.544
+? Vad måste vara sant innan induktionssteget kan användas?
+# Ordningen i ett induktionsbevis
+Först kontrolleras att påståendet gäller för det första värdet, ofta \(n=1\). Sedan kommer induktionsantagandet och induktionssteget.
+= Basfallet.
+## 2.545
+? Vilket heltal kommer efter \(k\)?
+# Induktionssteg
+Antagandet gäller för \(n=k\). Steget ska visa att påståendet då också gäller för nästa heltal.
+= Att det gäller för \(n=k+1\).
+## 2.702
+? Vilken del av beviset sätter igång kedjan?
+# Jämför med dominobrickorna
+Den första brickan motsvarar basfallet: påståendet gäller för det första värdet.
+Att varje bricka fäller nästa motsvarar induktionssteget: om påståendet gäller för \(n=k\), så gäller det för \(n=k+1\).
+= Basfallet.
+## 2.703
+? För vilka små värden på \(n\) gäller olikheten? Från vilket värde gäller den alltid?
+# Pröva värden på \(n\)
+<table><tbody><tr><th>\(n\)</th><td>\(1\)</td><td>\(2\)</td><td>\(3\)</td><td>\(4\)</td><td>\(5\)</td><td>\(6\)</td></tr><tr><th>\(2^n\)</th><td>\(2\)</td><td>\(4\)</td><td>\(8\)</td><td>\(16\)</td><td>\(32\)</td><td>\(64\)</td></tr><tr><th>\(n^2\)</th><td>\(1\)</td><td>\(4\)</td><td>\(9\)</td><td>\(16\)</td><td>\(25\)</td><td>\(36\)</td></tr></tbody></table>
+Olikheten gäller för 1, men inte för 2, 3 och 4.
+# Från \(n=5\) gäller olikheten alltid
+När \(n\) ökar med 1 fördubblas \(2^n\), medan \(n^2\) ökar med mindre än det dubbla.
+= \(n_0=5\).
+## 2.704
+? Hur skrivs termerna på gemensamt bråkstreck? Vad kan sedan brytas ut?
+# Skriv på gemensamt bråkstreck
+$ \frac{k(k+1)}{2}+(k+1)=\frac{k(k+1)+2(k+1)}{2}
+# Bryt ut \(k+1\)
+$ \frac{k(k+1)+2(k+1)}{2}=\frac{(k+1)(k+2)}{2}
+Det är formeln för \(n=k+1\).
+= \(\frac{(k+1)(k+2)}{2}\).
+## 2.705
+? Hur kan \(7^{k+1}\) skrivas så att \(7^k-1\) syns?
+# Skriv om så att \(7^k-1\) syns
+$ 7^{k+1}-1=7\cdot7^k-1
+$ =7\cdot7^k-7+6
+$ =7(7^k-1)+6
+# Kontrollera delbarheten
+Den första termen är delbar med 6 enligt antagandet. Den andra är 6.
+= \(7^{k+1}-1=7(7^k-1)+6\).
+## 2.706
+? Vad händer med de två grupperna när det bara finns två hästar?
+# Undersök induktionssteget
+Argumentet kräver att de två grupperna med \(k\) hästar har minst en gemensam häst.
+# Pröva \(k=1\)
+Med två hästar består den ena gruppen av häst 1 och den andra av häst 2. Ingen häst finns i båda grupperna.
+Steget från \(k=1\) till \(k=2\) fungerar alltså inte. Då faller hela kedjan.
+= Steget från \(k=1\) till \(k+1=2\): de två grupperna med en häst har ingen gemensam häst.
