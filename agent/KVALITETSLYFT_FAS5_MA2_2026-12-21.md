@@ -2443,4 +2443,22 @@ Uppgiftstexterna och svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade. `mangdtraning-omraden` passerar nu, eftersom en annan session har rättat Fy1-felen. Testet är därför struket ur listan över kända fel.
 
-Nästa: `potensekvationer` 2.1806–2.1837.
+Nästa: `potensekvationer` 2.1806–2.1837, se nedan.
+
+## `potensekvationer`, sista delen: 2.1806–2.1837
+
+Den här delen omfattar 15 uppgifter från påfyllnaden 2026-12-09 (`tools/bygg-fas5-ma2-potensekvationer-d-2026-12-22.py`).
+
+Vad som ändrades:
+- Lösningarna stod på en rad med \quad. Nu står de på var sin rad med ”eller” emellan.
+- Aligned och ⇒ är ersatta av en räkning per rad.
+- Rubriken ”Jämn exponent” anger nu vilken bas det gäller, till exempel \((x+1)^2=36\) ger \(x+1=\pm\sqrt{36}\).
+- Pq-stegen i 2.1836 och 2.1837 har p och q utskrivna. ”pq-formeln” står kvar med liten bokstav, som testet `ma2-potensekvationer` kräver.
+
+Uppgiftstexterna, ledtrådarna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Området är klart: 49 av 77 uppgifter är omskrivna. Ett områdestest kräver en rubrik med matematik i alla 77 och förbjuder ⇒, aligned och ”Kontroll”.
+
+Nästa: `potensfunktioner`.

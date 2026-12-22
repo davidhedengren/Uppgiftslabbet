@@ -1560,3 +1560,16 @@ test('potensekvationer (2.1251–2.1261): kontrollrubriker som säger vad som pr
   }
   for (const x of ['2.1252', '2.1253']) assert.match(id(x).s, /<svg/, x);
 });
+
+test('potensekvationer (2.1806–2.1837) och hela området: en räkning per rad och basen i rubriken', () => {
+  for (const x of ['2.1816', '2.1821', '2.1825', '2.1828', '2.1834', '2.1837']) {
+    assert.match(id(x).s, /Jämn exponent: \\\(\(/, x);
+  }
+  const omr = bank.filter((q) => q.omr === 'potensekvationer');
+  assert.equal(omr.length, 77);
+  for (const q of omr) {
+    const s = q.s + (q.spelDelar || []).map((d) => d.s || '').join('');
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, q.id);
+    assert.doesNotMatch(s, /\\Rightarrow|\\iff|aligned|\\q?quad|[Aa]lltså|ungefär|>Kontroll</, q.id);
+  }
+});
