@@ -2864,3 +2864,20 @@ test('linjär regression (4.198–4.2261): rubriker med modellen, flervalens sva
   assert.deepEqual(id('4.396').alternativ.map(a => a.txt), ['Diagram A', 'Diagram B', 'Diagram C']);
   assert.doesNotMatch(id('4.2100').t, /qquad/);
 });
+
+test('korrelationskoefficient (4.126–4.190): rubriker om r, flervalens svar börjar med alternativets text', () => {
+  const ids = ['4.126', '4.127', '4.128', '4.129', '4.130', '4.131', '4.132', '4.133', '4.134', '4.135', '4.149', '4.150',
+    '4.161', '4.162', '4.167', '4.168', '4.169', '4.170', '4.179', '4.180', '4.185', '4.186', '4.187', '4.188', '4.189', '4.190'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, q.alternativ, (q.spelDelar || []).map(d => [d.s, d.ledtrad, d.alternativ])]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|aligned|gathered|alltså|[Uu]ngefär|dessutom|\bCa\b/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /<li><p>/, x);
+    if (q.alternativ) {
+      const ratt = q.alternativ.filter(a => a.ratt).map(a => a.txt);
+      assert.ok(ratt.some(t => q.s.includes('<strong>Svar:</strong> ' + t)), x);
+    }
+  }
+  assert.ok(id('4.128').alternativ.some(a => a.ratt && a.txt === 'Sambanden är lika starka men har motsatt riktning'));
+});

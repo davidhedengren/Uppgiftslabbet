@@ -4013,4 +4013,18 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
 
-Nästa: `korrelation_koefficient` (55).
+Nästa: `korrelation_koefficient` (55), se nedan.
+
+## `korrelation_koefficient`, första delen: 4.126–4.190
+
+26 uppgifter (`tools/bygg-fas5-ma2-korrelation-a-2026-12-22.py`). Facit saknade rubriker.
+
+- Varje steg har nu en rubrik om vad \(r\) visar, till exempel ”\(r=-0{,}92\) ligger nära \(-1\)” eller ”Punkterna faller: \(r\) är negativ”. Orsak och samband står i ett eget steg.
+- I flervalen börjar svarsraden med det rätta alternativets text. I 4.128 heter det rätta alternativet ”Sambanden är lika starka men har motsatt riktning”, eftersom \(|r|\) är exakt lika i båda.
+- 4.168 och 4.179 har fått delat facit a) och b).
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `korrelation_koefficient` 4.221–4.2290.
