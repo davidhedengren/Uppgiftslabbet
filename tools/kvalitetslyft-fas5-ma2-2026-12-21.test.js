@@ -2061,3 +2061,15 @@ test('sats_bevis (3.225–3.239): vinkelbevis med sambandet i rubriken och en r�
   assert.match(id('3.237').s, /y=192\^\\circ-2x/);
   assert.equal(id('3.237').ledtrad.includes('\\(y\\)'), true);
 });
+
+test('sats_bevis (3.248–3.356): riktning eller motexempel i rubriken, inga räknepilar', () => {
+  for (const x of ['3.248', '3.249', '3.250', '3.251', '3.252', '3.277', '3.278', '3.279', '3.280', '3.281', '3.300', '3.304',
+    '3.324', '3.328', '3.329', '3.348', '3.352', '3.356']) {
+    const q = id(x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Leftrightarrow x|[Aa]lltså/, x);
+  }
+  assert.match(id('3.281').s, /x\(x-4\)=0/);
+  assert.match(id('3.348').s, /Motexempel: \\\(n=3\\\)/);
+});

@@ -3173,4 +3173,20 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `sats_bevis` 3.248–3.356.
+Nästa: `sats_bevis` 3.248–3.356, se nedan.
+
+## `sats_bevis`, tredje delen: 3.248–3.356
+
+Den här delen omfattar 18 uppgifter (`tools/bygg-fas5-ma2-sats-bevis-c-2026-12-22.py`).
+
+- Varje facit har riktningen eller motexemplet i rubriken, till exempel ”Pröva Lovas \(Q\Rightarrow P\): motexempel \(x=3\)” och ”Motexempel: \(n=3\)”.
+- 3.281 löses genom att bryta ut \(x\) i stället för med en ⇔-kedja.
+- 3.356 jämför tydligt \(x^3=8\) med \(x^2=4\).
+- 3.249 och 3.328 har konkreta motexempel med mått.
+- Ledtrådarna har matematik i matematikläge.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `sats_bevis` 3.426–3.506.
