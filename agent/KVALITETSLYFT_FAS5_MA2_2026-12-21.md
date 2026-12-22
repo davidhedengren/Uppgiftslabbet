@@ -2981,4 +2981,25 @@ Regressionerna är kontrollräknade:
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `regressionsanalys_olika_modeller` 2.240–2.374.
+Nästa: `regressionsanalys_olika_modeller` 2.240–2.374, se nedan.
+
+## `regressionsanalys_olika_modeller`, andra delen: 2.240–2.374
+
+Den här delen omfattar 12 uppgifter (`tools/bygg-fas5-ma2-regression-modeller-b-2026-12-22.py`).
+
+Ändringar:
+- Facit har numrerade steg. Rubriken säger vad som jämförs, till exempel ”\(r=0{,}91\) visar samband, inte orsak”.
+- Flervalsuppgifterna förklarar varför det rätta alternativet stämmer.
+- 2.370 har nya delfacit.
+- GeoGebraguiden med bilder i 2.372 står kvar. Den är bara rättad riktat: kvoterna står på var sin rad och ”ungefär” heter ”cirka”.
+
+Språkrättelser:
+- I 2.369 står ”Liams påstående” i stället för ”Elevens påstående”.
+- I 2.282 är den trasiga ”mätintervalleten” borta, och tränarens citat har ”cirka”.
+- En felkommentar i 2.374 hade ”alltså”, som är borttaget.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `regressionsanalys_olika_modeller` 2.454–2.777.

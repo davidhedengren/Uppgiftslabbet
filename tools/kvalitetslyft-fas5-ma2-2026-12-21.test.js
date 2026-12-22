@@ -1925,3 +1925,16 @@ test('regressionsanalys_olika_modeller (2.17–2.119): stegfacit för resonemang
   }
   for (const x of ['2.39', '2.100']) assert.match(id(x).s, /max-width:380px/, x);
 });
+
+test('regressionsanalys_olika_modeller (2.240–2.374): stegfacit, flervalen förklarar det rätta alternativet, 2.372 riktat', () => {
+  for (const x of ['2.240', '2.254', '2.266', '2.282', '2.367', '2.368', '2.369', '2.370', '2.371', '2.372', '2.373', '2.374']) {
+    const q = id(x);
+    assert.equal(q.omr, 'regressionsanalys_olika_modeller', x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    const text = JSON.stringify([q.t, q.s, q.ledtrad, q.kgInstruktion, q.alternativ, q.spelDelar]);
+    assert.doesNotMatch(text, /[Ee]xtrapol|[Aa]lltså|[Uu]ngefär|[Dd]essutom|\\\\q?quad|[Ee]levens|intervalleten/, x);
+  }
+  assert.match(id('2.372').s, /geogebra-kalkylblad-perspektiv\.png/);
+  assert.match(id('2.369').s, /Liams påstående/);
+});
