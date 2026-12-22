@@ -9,7 +9,7 @@ import importlib.util
 import os
 import re
 import sys
-from math import asin, atan, cos, floor, log10, pi, sin, sqrt
+from math import asin, atan, cos, floor, log10, pi, sin, sqrt, tan
 HÄR = os.path.dirname(os.path.abspath(__file__))
 spec = importlib.util.spec_from_file_location('ma3rubriker', os.path.join(HÄR, 'ma3-rubriker-2026-12-21.py'))
 ma3 = importlib.util.module_from_spec(spec)
@@ -86,6 +86,24 @@ TEXT = {
     '5.327': [('1,0 %', '0,81 %'), ('1,0 solradier', '1,2 solradier')],
     '5.316': [('50 Mpc', '90 Mpc')],
     '5.335': [('8400', '9100')],
+    '5.16': [(' Svara i meter.', ''), (' Svara i kilometer.', '')],
+    '5.25': [('Hur långt bort ligger stjärnan? Svara i parsec.', 'Hur långt bort ligger stjärnan i parsec?')],
+    '5.20': [('Hur långt bort ligger stjärnan? Svara i parsec.', 'Hur långt bort ligger stjärnan i parsec?'),
+             ('Hur långt bort ligger stjärnan? Svara i meter.', 'Hur långt bort ligger stjärnan i meter?')],
+    '5.53': [('log<em>', 'lg <em>')],
+    # Samma tal som i 5.17: nu ses jorden från månen.
+    '5.339': [('Månens diameter är 3 474 km. Månens synvinkel varierar mellan 0,4908° och 0,5683°.',
+               'En rymdfarare på månen ser jorden, som har diametern 12 742 km. Jordens synvinkel varierar mellan 1,80° och 2,05°.'),
+              ('avståndet till månen', 'avståndet till jorden')],
+    # Mars diameter är 6 779 km som i 5.18.
+    '5.341': [('6 679', '6 779')],
+    '5.344': [('0,393', '0,176'), ('2,54 pc', '5,68 pc')],
+    '5.345': [('Procyon är 11,40 ljusår', 'Stjärnan Epsilon Eridani är 10,5 ljusår'), ('3,49 pc', '3,22 pc')],
+    '5.351': [('3,529', '3,53')],
+    '5.355': [('Med blotta ögat syns stjärnor ned till magnitud +6,0. Hur långt bort kan man vara och fortfarande se solen?',
+               'I en handkikare syns stjärnor ned till magnitud +9,0. Hur långt bort kan man vara och fortfarande se solen i kikaren?')],
+    '5.430': [('+7,5', '+8,0')],
+    '5.43': [('<p>Magnituderna gäller all strålning från stjärnan.</p>', '')],
     '3.443': [('jordmagnetfältet 50 µT', 'jordmagnetfältet 54 µT'), ('vektor B, 50 mikrotesla', 'vektor B, 54 mikrotesla'), ('B = 50 µT', 'B = 54 µT')],
     '3.438': [('En 0,50 m lång stav rör sig med farten 4,0 m/s', 'En 0,35 m lång stav rör sig med farten 6,0 m/s')],
     '3.533': [('utvecklas sammanlagt', 'utvecklas totalt')],
@@ -104,6 +122,8 @@ VARDEN = {
     '2.498': [('"id": "2.498"', '"kgInstruktion": "Tyngdaccelerationen på månen är 1,62 m/s².",\n    "id": "2.498"')],
     '2.510': [('"id": "2.510"', '"kgInstruktion": "Ett negativt värde betyder under jämviktsläget.",\n    "id": "2.510"')],
     '2.184': [('"rättSvar": 400', '"rättSvar": 600')],
+    # Den som räknar med 1 pc = 3,26 ljusår får 4,242.
+    '5.22': [('0.0015', '0.004')],
     '1.13': [('"rättSvar": 1.910861718095857', '"rättSvar": 3.351873187285558')],
     '1.83': [('"rättSvar": 36.24877850747886', '"rättSvar": 24.61954656753544')],
 }
@@ -142,6 +162,14 @@ NYA_SVAR = {
     '5.327': [3, 0.09 * 1.2],
     '5.316': [3, 6300],
     '5.335': [3, 130],
+    # Med 1 % tolerans underkändes 17 m.
+    '5.16': [3, 0.6 / tan(2 * pi / 180), 0.6 / tan(pi / 5400) / 1000, 0.6 / tan(pi / 324000) / 1000],
+    '5.339': [3, 12742e3 / tan(1.80 * pi / 180), 12742e3 / tan(2.05 * pi / 180)],
+    '5.341': [3, 6779 / 55.76e6 * 180 / pi],
+    '5.344': [3, 1 / 0.176, 3.086e16 / 0.176],
+    '5.345': [3, 10.5 / 3.26, 3.26 / 10.5],
+    '5.355': [2, 10**7.148 * 1.496e11 / 3.086e16],
+    '5.430': [1, 10**2.6],
     '3.443': [3, 54 * cos(70 * pi / 180)],
     '3.538': [2, atan(44 / 16) * 180 / pi],
     '2.45': [2, 0.64 * 7200**2 / 1.5**2 / 1000],
@@ -175,6 +203,8 @@ def byt_text(uid, t, byten, funna):
 
 def forbered(q):
     byten, funna = TEXT.get(q['id'], []), set()
+    if q['id'] == '5.42':  # figuren efter hela inledningen, som är samma i delkorten
+        q['t'] = re.sub(r'(<span class="fig">.*?</span>)(<p>.*?)(<ol)', r'\2\1\3', q['t'], flags=re.S)
     for d in [q] + (q.get('spelDelar') or []):
         for f in ('t', 'fraga', 'spelIntro'):
             if isinstance(d.get(f), str):
@@ -190,7 +220,25 @@ def forbered(q):
 gammal_lista = ma3.fy.lista
 ma3.fy.lista = lambda d, figurer: gammal_lista(d, figurer) if d['steg'] else ''
 gammal_bygg = ma3.fy.bygg
-ma3.fy.bygg = lambda q, k: gammal_bygg(forbered(q), k)
+# Delkort som bygger på tidigare delar får deras steg också, så att facit går att följa från början.
+KEDJA = {
+    '5.20': {'b': 'a'}, '5.25': {'b': 'a'}, '5.27': {'b': 'a'}, '5.30': {'b': 'a'}, '5.35': {'b': 'a', 'c': 'ab'}, '5.37': {'b': 'a'},
+    '5.40': {'b': 'a', 'c': 'ab', 'd': 'abc'}, '5.42': {'b': 'a', 'd': 'ab', 'e': 'abd', 'f': 'abde'}, '5.53': {'b': 'a', 'c': 'ab'},
+}
+
+
+def bygg(q, k):
+    q = gammal_bygg(forbered(q), k)
+    lista = '<ol class="facit-steglista" role="list">'
+    for m, tidigare in KEDJA.get(q['id'], {}).items():
+        d = next(d for d in q['spelDelar'] if d['etikett'] == m)
+        steg = gammal_lista({'steg': [x for t in tidigare for x in k['delar'][t]['steg']]}, [])
+        assert d['s'].count(lista) == 1, (q['id'], m)
+        d['s'] = d['s'].replace(lista, steg[:-len('</ol>')])
+    return q
+
+
+ma3.fy.bygg = bygg
 
 if __name__ == '__main__':
     ma3.main()

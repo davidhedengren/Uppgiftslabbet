@@ -1,0 +1,449 @@
+## 5.24
+? Vilka två tal beskriver hur ljusa stjärnorna ser ut från jorden?
+?a Vilka två tal beskriver hur ljusa stjärnorna ser ut från jorden?
+?b På vilket avstånd är apparent och absolut magnitud lika stora? Ser stjärnan ljusare eller svagare ut än så?
+?c Vad händer med de två magnituderna om stjärnan flyttas längre bort?
+a)
+# Lägst apparent magnitud ser ljusast ut
+Talet +3,2 är mindre än +9,1.
+= Stjärna A ser ljusast ut.
+b)
+# Absolut magnitud är magnituden på avståndet 10 pc
+Stjärna A ser ljusare ut än den skulle göra på 10 pc, eftersom +3,2 är mindre än +5,0.
+= Stjärna A ligger närmare än 10 pc.
+c)
+# Avståndet skiljer de två magnituderna åt
+Den apparenta magnituden ändras om stjärnan flyttas. Den absoluta gör det inte.
+= Apparent magnitud är hur ljus stjärnan ser ut härifrån. Absolut magnitud är hur ljus den skulle se ut på 10 pc.
+## 5.25
+? Hur hör avståndet ihop med de två magnituderna?
+?a Hur hör avståndet ihop med de två magnituderna?
+?b Hur långt bort är stjärnan? Hur hör det ihop med parallaxen?
+a)
+# Avstånd och magnitud: \(m-M=5\lg\dfrac{d}{10}\), lös ut \(d\)
+$ \lg\frac{d}{10}=\frac{4,10-1,30}{5}=0,56
+$ d=10\cdot10^{0,56}\approx36,3~pc
+= Avståndet är 36,3 pc.
+b)
+# Parallaxen ur avståndet: \(p=\dfrac{1}{d}\)
+$ p=\frac{1}{36,3}\approx0,0275''
+= Parallaxen är 0,0275″.
+## 5.26
+? Vilken storhet får du direkt ur parallaxen? Hur hör den ihop med magnituderna?
+# Avståndet ur parallaxen: \(d=\dfrac{1}{p}\)
+$ d=\frac{1}{0,125}=8,00~pc
+# Avstånd och magnitud: \(m-M=5\lg\dfrac{d}{10}\), lös ut \(M\)
+$ M=6,80-5\lg\frac{8,00}{10}\approx7,28
+= Stjärnans absoluta magnitud är +7,28.
+## 5.27
+? Vilken storhet får du direkt ur parallaxen? Hur hör den ihop med magnituderna?
+?a Vilken storhet får du direkt ur parallaxen? Hur hör den ihop med magnituderna?
+?b Vilken apparent magnitud har stjärnan? Har ljussvaga stjärnor höga eller låga tal?
+a)
+# Avståndet ur parallaxen: \(d=\dfrac{1}{p}\)
+$ d=\frac{1}{0,200}=5,00~pc
+# Avstånd och magnitud: \(m-M=5\lg\dfrac{d}{10}\), lös ut \(m\)
+$ m=9,20+5\lg\frac{5,00}{10}\approx7,69
+= Den apparenta magnituden är +7,69.
+b)
+# Jämför med gränsen
+Den apparenta magnituden +7,69 är större än +6,0. Större tal betyder svagare ljus.
+= Nej, stjärnan är för ljussvag för att ses med blotta ögat.
+## 5.28
+? Vilka två storheter är kända för varje stjärna? Vilket samband innehåller just dem?
+# Stjärna A: \(d=\dfrac{1}{p}\)
+$ d=\frac{1}{0,100}=10,0~pc
+På avståndet 10 pc är de två magnituderna lika, så \(M=+1,00\).
+# Stjärna B: \(p=\dfrac{1}{d}\) och \(M=m-5\lg\dfrac{d}{10}\)
+$ p=\frac{1}{25,0}=0,0400''
+$ M=4,00-5\lg\frac{25,0}{10}\approx2,01
+# Stjärna C: \(d=\dfrac{1}{p}\) och \(m=M+5\lg\dfrac{d}{10}\)
+$ d=\frac{1}{0,0500}=20,0~pc
+$ m=-1,50+5\lg\frac{20,0}{10}\approx0,0051
+# Stjärna D: \(m-M=5\lg\dfrac{d}{10}\) och \(p=\dfrac{1}{d}\)
+$ \lg\frac{d}{10}=\frac{8,00-3,00}{5}=1
+$ d=10\cdot10^1=100~pc
+$ p=\frac{1}{100}=0,0100''
+= A: d = 10,0 pc och M = +1,00. B: p = 0,0400″ och M = +2,01. C: d = 20,0 pc och m = 0,01. D: d = 100 pc och p = 0,0100″.
+## 5.29
+? Hur mycket får magnituden öka? Hur många gånger längre bort motsvarar det?
+# Samma stjärna på två avstånd: \(m_2-m_1=5\lg\dfrac{d_2}{d_1}\)
+$ \lg\frac{d_2}{d_1}=\frac{6,0-(-26,74)}{5}=6,548
+$ \frac{d_2}{d_1}=10^{6,548}\approx3,532\cdot10^6
+# Räkna om från AU till meter och parsec
+$ d_2=3,532\cdot10^6\cdot1,496\cdot10^{11}\approx5,284\cdot10^{17}~m
+$ d_2=\frac{5,284\cdot10^{17}}{3,086\cdot10^{16}}\approx17,1~pc
+# Räkna om till ljusår: \(1~\text{pc}=3,26~\text{ljusår}\)
+$ d_2=17,12\cdot3,26\approx55,8~\text{ljusår}
+= Solen syns på avstånd upp till 17,1 pc, vilket är 55,8 ljusår.
+## 5.30
+? Hur stor är skillnaden i magnitud mellan stjärnan och solen?
+?a Hur hör skillnaden i absolut magnitud ihop med stjärnornas effekter?
+?b Hur många gånger större är effekten än solens? Hur stor är solens effekt?
+a)
+# Absolut magnitud jämfört med solen: \(M=4,74-2,5\lg\dfrac{L}{L_\odot}\), lös ut \(\dfrac{L}{L_\odot}\)
+$ \lg\frac{L}{L_\odot}=\frac{4,74-0,58}{2,5}=1,664
+$ \frac{L}{L_\odot}=10^{1,664}\approx46,1
+= Stjärnan strålar ut 46,1 gånger solens effekt.
+b)
+# Multiplicera med solens effekt
+$ L=46,1\cdot3,83\cdot10^{26}\approx1,77\cdot10^{28}~W
+= Stjärnan strålar ut effekten 1,77·10²⁸ W.
+## 5.31
+? Hur stor är stjärnans effekt jämfört med solens?
+# Jämför med solens luminositet
+$ \frac{L}{L_\odot}=\frac{6,89\cdot10^{23}}{3,83\cdot10^{26}}\approx0,001799
+# Absolut magnitud jämfört med solen: \(M=4,74-2,5\lg\dfrac{L}{L_\odot}\)
+$ M=4,74-2,5\lg0,001799\approx11,6
+= Stjärnans absoluta magnitud är +11,6.
+## 5.35
+? Vad säger radien och temperaturen om effekten? Vilken storhet får du ur effekten?
+?a Hur hör effekten ihop med radien och temperaturen? Jämför med solen.
+?b Vad får du veta om stjärnornas effekt ur tabellen? Hur hör effekten ihop med den absoluta magnituden?
+?c Vilken absolut magnitud har stjärnorna? Hur hör den ihop med avståndet?
+a)
+# Stefan–Boltzmanns lag jämfört med solen: \(\dfrac{L}{L_\odot}=\left(\dfrac{R}{R_\odot}\right)^2\left(\dfrac{T}{T_\odot}\right)^4\)
+$ \frac{L_A}{L_\odot}=2,8^2\cdot\left(\frac{10300}{5772}\right)^4\approx79,5
+$ \frac{L_B}{L_\odot}=8,8^2\cdot\left(\frac{4700}{5772}\right)^4\approx34,0
+= A strålar ut 79,5 och B 34,0 gånger solens effekt.
+b)
+# Absolut magnitud jämfört med solen: \(M=4,74-2,5\lg\dfrac{L}{L_\odot}\)
+$ M_A=4,74-2,5\lg79,5\approx-0,011
+$ M_B=4,74-2,5\lg34,0\approx0,91
+= Den absoluta magnituden är −0,01 för A och +0,91 för B.
+c)
+# Avstånd och magnitud: \(m-M=5\lg\dfrac{d}{10}\), lös ut \(d\)
+$ \lg\frac{d_A}{10}=\frac{1,58-(-0,011)}{5}\approx0,3182
+$ d_A=10\cdot10^{0,3182}\approx20,8~pc
+$ \lg\frac{d_B}{10}=\frac{1,14-0,91}{5}=0,046
+$ d_B=10\cdot10^{0,046}\approx11,1~pc
+= A ligger 20,8 pc bort och B 11,1 pc bort.
+## 5.36
+? Hur många gånger större luminositet har A? Vilken storhet skiljer stjärnorna åt?
+# Skillnaden i magnitud: \(\Delta M=2,5\lg\dfrac{L_A}{L_B}\)
+$ \lg\frac{L_A}{L_B}=\frac{3,0-2,0}{2,5}=0,40
+$ \frac{L_A}{L_B}=10^{0,40}\approx2,51
+# Samma radie ger \(\dfrac{L_A}{L_B}=\left(\dfrac{T_A}{T_B}\right)^4\)
+$ \frac{T_A}{T_B}=2,51^{0,25}\approx1,26
+= Stjärna A har 1,26 gånger högre yttemperatur än B.
+## 5.37
+? Hur beror luminositeten på radien och på temperaturen?
+?a Hur beror luminositeten på radien och på temperaturen?
+?b Hur många gånger större luminositet har B? Vad betyder det i magnituder?
+a)
+# Stefan–Boltzmanns lag: \(L=4\pi R^2\sigma T^4\)
+Luminositeten är proportionell mot \(R^2T^4\).
+$ \frac{L_B}{L_A}=0,5^2\cdot2^4=4
+= Stjärna B har 4 gånger större luminositet än A.
+b)
+# Skillnaden i magnitud: \(\Delta M=2,5\lg\dfrac{L_B}{L_A}\)
+$ \Delta M=2,5\lg4\approx1,51
+= Skillnaden är 1,51 magnituder.
+## 5.40
+? Vilken storhet får du direkt ur parallaxen? Vad kan du räkna ut med hjälp av den?
+?a Hur hör avståndet ihop med parallaxen?
+?b Hur långt bort är stjärnan? Hur hör det ihop med magnituderna?
+?c Vilken absolut magnitud har stjärnan? Jämför med solens.
+?d Vilken luminositet har stjärnan? Hur hör den ihop med radien och temperaturen?
+a)
+# Avståndet ur parallaxen: \(d=\dfrac{1}{p}\)
+$ d=\frac{1}{0,00451}\approx222~pc
+= Avståndet är 222 pc.
+b)
+# Avstånd och magnitud: \(m-M=5\lg\dfrac{d}{10}\), lös ut \(M\)
+$ M=0,50-5\lg\frac{221,7}{10}\approx-6,23
+= Den absoluta magnituden är −6,23.
+c)
+# Absolut magnitud jämfört med solen: \(M=4,74-2,5\lg\dfrac{L}{L_\odot}\), lös ut \(\dfrac{L}{L_\odot}\)
+$ \lg\frac{L}{L_\odot}=\frac{4,74-(-6,23)}{2,5}=4,388
+$ \frac{L}{L_\odot}=10^{4,388}\approx2,44\cdot10^4
+= Luminositeten är 2,44·10⁴ gånger solens.
+d)
+# Stefan–Boltzmanns lag jämfört med solen, lös ut radien: \(\dfrac{R}{R_\odot}=\sqrt{\dfrac{L}{L_\odot}}\cdot\left(\dfrac{T_\odot}{T}\right)^2\)
+$ \frac{R}{R_\odot}=\sqrt{2,44\cdot10^4}\cdot\left(\frac{5772}{3500}\right)^2\approx425
+= Radien är 425 solradier.
+## 5.41
+? På vilket avstånd jämförs stjärnorna när absolut magnitud används?
+# Lägst absolut magnitud ger störst effekt
+Absolut magnitud jämför stjärnorna på samma avstånd. Talet −1,83 är lägst.
+= Stjärna A strålar ut mest energi per sekund.
+## 5.42
+? Vilka storheter får du ur parallaxen och ur våglängden? Vad kan du räkna ut med dem?
+?a Hur hör avståndet ihop med parallaxen?
+?b Hur långt bort är stjärnan? Hur hör det ihop med magnituderna?
+?c Hur hör våglängden vid maximum ihop med temperaturen?
+?d Vilken absolut magnitud har stjärnan? Jämför med solens.
+?e Hur stor effekt strålar stjärnan ut? Hur stor yta har strålningen spridit sig över vid jorden?
+?f Hur stor effekt tar teleskopet emot? Hur stor energi har en foton?
+a)
+# Avståndet ur parallaxen: \(d=\dfrac{1}{p}\)
+$ d=\frac{1}{0,01925}\approx51,95~pc
+= Avståndet är 51,9 pc.
+b)
+# Avstånd och magnitud: \(m-M=5\lg\dfrac{d}{10}\), lös ut \(M\)
+$ M=4,36-5\lg\frac{51,95}{10}\approx0,782
+= Den absoluta magnituden är +0,78.
+c)
+# Wiens förskjutningslag: \(\lambda_{\text{max}}T=2,898\cdot10^{-3}\), lös ut \(T\)
+$ T=\frac{2,898\cdot10^{-3}}{632\cdot10^{-9}}\approx4590~K
+= Yttemperaturen är 4 590 K.
+d)
+# Absolut magnitud jämfört med solen: \(M=4,74-2,5\lg\dfrac{L}{L_\odot}\), lös ut \(\dfrac{L}{L_\odot}\)
+$ \lg\frac{L}{L_\odot}=\frac{4,74-0,782}{2,5}\approx1,583
+$ \frac{L}{L_\odot}=10^{1,583}\approx38,3
+= Stjärnan strålar ut 38,3 gånger solens effekt.
+e)
+# Stjärnans effekt i watt
+$ L=38,3\cdot3,83\cdot10^{26}\approx1,467\cdot10^{28}~W
+# Avståndet i meter: \(1~\text{pc}=3,086\cdot10^{16}~\text{m}\)
+$ d=51,95\cdot3,086\cdot10^{16}\approx1,603\cdot10^{18}~m
+# Strålningen sprids över en sfär: \(I=\dfrac{L}{4\pi d^2}\)
+$ I=\frac{1,467\cdot10^{28}}{4\pi\cdot(1,603\cdot10^{18})^2}\approx4,54\cdot10^{-10}~W/m^2
+= Intensiteten är 4,54·10⁻¹⁰ W/m².
+f)
+# Teleskopets öppning tar emot effekten \(P=IA\)
+$ P=4,54\cdot10^{-10}\cdot\pi\cdot3,0^2\approx1,284\cdot10^{-8}~W
+# Fotonens energi: \(E=\dfrac{hc}{\lambda}\)
+$ E=\frac{6,626\cdot10^{-34}\cdot2,998\cdot10^8}{632\cdot10^{-9}}\approx3,143\cdot10^{-19}~J
+# Antalet fotoner per sekund: \(\dfrac{P}{E}\)
+$ \frac{1,284\cdot10^{-8}}{3,143\cdot10^{-19}}\approx4,1\cdot10^{10}~\text{s}^{-1}
+= Varje sekund träffar 4,1·10¹⁰ fotoner öppningen.
+## 5.43
+? Hur hör effekten ihop med radien och temperaturen? Hur minskar strålningen med avståndet?
+# Strålningsflödet: \(I=\dfrac{L}{4\pi d^2}\) med \(L=4\pi R^2\sigma T^4\)
+Flödet är proportionellt mot \(\left(\dfrac{R}{d}\right)^2T^4\). Radien kan stå i solradier, avståndet i ljusår och temperaturen i tusental kelvin, eftersom bara ordningen söks.
+# Jämför stjärnorna
+Altair:
+$ \left(\frac{1,75}{16,6}\right)^2\cdot7,992^4\approx45
+Canopus:
+$ \left(\frac{71,4}{310}\right)^2\cdot7,350^4\approx155
+Sigma Draconis:
+$ \left(\frac{0,776}{18,6}\right)^2\cdot5,255^4\approx1,33
+Vega:
+$ \left(\frac{2,50}{25,0}\right)^2\cdot9,602^4\approx85
+= Ordningen är Canopus, Vega, Altair, Sigma Draconis.
+## 5.48
+? Beskriver den skenbara magnituden hur stjärnan ser ut härifrån eller hur mycket den strålar ut?
+# Lägst skenbar magnitud ser ljusast ut
+Sirius har det lägsta talet. En stjärna kan se ljus ut bara för att den ligger nära.
+= Sirius ser ljusast ut, men avstånden behövs för att jämföra utstrålad effekt.
+## 5.61
+? Hur hör avståndet ihop med de två magnituderna?
+# Avstånd och magnitud: \(m-M=5\lg\dfrac{d}{10}\), lös ut \(d\)
+$ \lg\frac{d}{10}=\frac{10-5}{5}=1
+$ d=10\cdot10^1=100~pc
+= Avståndet är 100 pc.
+## 5.62
+? Hur hör avståndet ihop med de två magnituderna?
+# Avstånd och magnitud: \(m-M=5\lg\dfrac{d}{10}\), lös ut \(d\)
+$ \lg\frac{d}{10}=\frac{15-0}{5}=3
+$ d=10\cdot10^3=10000~pc
+= Avståndet är 10 000 pc.
+## 5.63
+? Ligger stjärnan närmare eller längre bort än 10 pc? Blir den apparenta magnituden större eller mindre?
+# Avstånd och magnitud: \(m-M=5\lg\dfrac{d}{10}\), lös ut \(m\)
+$ m=4,0+5\lg\frac{250}{10}\approx10,99
+= Den apparenta magnituden är +11,0.
+## 5.349
+? Hur hör avståndet ihop med de två magnituderna?
+?a Hur hör avståndet ihop med de två magnituderna?
+?b Hur hör parallaxen ihop med avståndet?
+a)
+# Avstånd och magnitud: \(m-M=5\lg\dfrac{d}{10}\), lös ut \(d\)
+$ \lg\frac{d}{10}=\frac{3,49-5,69}{5}=-0,44
+$ d=10\cdot10^{-0,44}\approx3,63~pc
+= Avståndet är 3,63 pc.
+b)
+# Parallaxen ur avståndet: \(p=\dfrac{1}{d}\)
+$ p=\frac{1}{3,63}\approx0,275''
+= Parallaxen är 0,275″.
+## 5.350
+? Vilken storhet får du direkt ur parallaxen? Hur hör den ihop med magnituderna?
+?a Hur hör avståndet ihop med parallaxen?
+?b Hur hör avståndet ihop med de två magnituderna?
+a)
+# Avståndet ur parallaxen: \(d=\dfrac{1}{p}\)
+$ d=\frac{1}{0,2758}\approx3,63~pc
+= Avståndet är 3,63 pc.
+b)
+# Avstånd och magnitud: \(m-M=5\lg\dfrac{d}{10}\), lös ut \(M\)
+$ M=14,78-5\lg\frac{3,626}{10}\approx16,98
+= Den absoluta magnituden är +16,98.
+## 5.351
+? Hur många parsec bort är stjärnan?
+?a Hur många parsec är avståndet? Hur hör det ihop med parallaxen?
+?b Hur hör avståndet ihop med de två magnituderna?
+a)
+# Räkna om till parsec: \(1~\text{pc}=3,26~\text{ljusår}\)
+$ d=\frac{11,52}{3,26}\approx3,53~pc
+# Parallaxen ur avståndet: \(p=\dfrac{1}{d}\)
+$ p=\frac{1}{3,53}\approx0,283''
+= Parallaxen är 0,283″.
+b)
+# Avstånd och magnitud: \(m-M=5\lg\dfrac{d}{10}\), lös ut \(M\)
+$ M=6,09-5\lg\frac{3,53}{10}\approx8,35
+= Den absoluta magnituden är +8,35.
+## 5.352
+? Vilken storhet får du direkt ur parallaxen? Hur hör den ihop med magnituderna?
+?a Hur hör avståndet ihop med parallaxen?
+?b Hur hör avståndet ihop med de två magnituderna?
+a)
+# Avståndet ur parallaxen: \(d=\dfrac{1}{p}\)
+$ d=\frac{1}{0,250}=4,00~pc
+= Avståndet är 4,00 pc.
+b)
+# Avstånd och magnitud: \(m-M=5\lg\dfrac{d}{10}\), lös ut \(m\)
+$ m=10,89+5\lg\frac{4,00}{10}\approx8,90
+= Den apparenta magnituden är +8,90.
+## 5.355
+? Hur mycket får magnituden öka? Hur många gånger längre bort motsvarar det?
+# Samma stjärna på två avstånd: \(m_2-m_1=5\lg\dfrac{d_2}{d_1}\)
+$ \lg\frac{d_2}{d_1}=\frac{9,0-(-26,74)}{5}=7,148
+$ \frac{d_2}{d_1}=10^{7,148}\approx1,406\cdot10^7
+# Räkna om från AU till meter och parsec
+$ d_2=1,406\cdot10^7\cdot1,496\cdot10^{11}\approx2,103\cdot10^{18}~m
+$ d_2=\frac{2,103\cdot10^{18}}{3,086\cdot10^{16}}\approx68~pc
+= Solen syns i kikaren på avstånd upp till 68 pc.
+## 5.356
+? Hur stor är skillnaden mot solens absoluta magnitud?
+# Absolut magnitud jämfört med solen: \(M=4,74-2,5\lg\dfrac{L}{L_\odot}\), lös ut \(\dfrac{L}{L_\odot}\)
+$ \lg\frac{L}{L_\odot}=\frac{4,74-2,2}{2,5}=1,016
+$ \frac{L}{L_\odot}=10^{1,016}\approx10,4
+= Altair har cirka 10 gånger större luminositet än solen.
+## 5.357
+? Ska den absoluta magnituden bli större eller mindre än solens?
+# Absolut magnitud jämfört med solen: \(M=4,74-2,5\lg\dfrac{L}{L_\odot}\)
+$ M=4,74-2,5\lg0,0010\approx12,2
+= Den absoluta magnituden är +12,2.
+## 5.358
+? Ska den absoluta magnituden bli större eller mindre än solens?
+# Absolut magnitud jämfört med solen: \(M=4,74-2,5\lg\dfrac{L}{L_\odot}\)
+$ M=4,74-2,5\lg10700\approx-5,33
+= Den absoluta magnituden är −5,3.
+## 5.420
+? På vilket avstånd är de två magnituderna lika stora?
+# Absolut magnitud är magnituden på avståndet 10 pc
+Stjärnan ligger redan på avståndet 10 pc, så de två magnituderna är lika.
+= Den absoluta magnituden är +3,2.
+## 5.421
+? Vilken av stjärnorna är ljusstarkast? Hur stor är skillnaden i magnitud?
+# Skillnaden i magnitud: \(\Delta M=2,5\lg\dfrac{L_A}{L_B}\)
+$ \lg\frac{L_A}{L_B}=\frac{6-1}{2,5}=2
+$ \frac{L_A}{L_B}=10^2=100
+= Stjärna A har 100 gånger större luminositet.
+## 5.422
+? Vilket samband innehåller skillnaden mellan de två magnituderna?
+# Avstånd och magnitud: \(m-M=5\lg\dfrac{d}{10}\), lös ut \(d\)
+$ \lg\frac{d}{10}=\frac{10}{5}=2
+$ d=10\cdot10^2=1000~pc
+= Stjärnan ligger 1 000 pc bort.
+## 5.423
+? Om två lampor är lika starka, vilken ser svagast ut?
+# Samma absoluta magnitud betyder samma luminositet
+Stjärna B har störst apparent magnitud och ser svagast ut. Den måste alltså ligga längre bort.
+= Stjärna B ligger längst bort.
+## 5.426
+? Ligger stjärnan närmare eller längre bort än 10 pc? Blir den apparenta magnituden större eller mindre?
+# Avstånd och magnitud: \(m-M=5\lg\dfrac{d}{10}\), lös ut \(m\)
+$ m=-2,0+5\lg\frac{500}{10}\approx6,49
+= Den apparenta magnituden är +6,5.
+## 5.428
+? Hur stor är skillnaden mot solens absoluta magnitud?
+# Absolut magnitud jämfört med solen: \(M=4,74-2,5\lg\dfrac{L}{L_\odot}\), lös ut \(\dfrac{L}{L_\odot}\)
+$ \lg\frac{L}{L_\odot}=\frac{4,74-(-0,26)}{2,5}=2
+$ \frac{L}{L_\odot}=10^2=100
+= Stjärnan har 100 gånger större luminositet än solen.
+## 5.429
+? Vilken absolut magnitud har S? Vad säger skillnaden mot den apparenta?
+# Läs av den lodräta axeln
+Stjärnan S ligger på linjen för \(M=+5\).
+# Avstånd och magnitud: \(m-M=5\lg\dfrac{d}{10}\), lös ut \(d\)
+$ \lg\frac{d}{10}=\frac{10-5}{5}=1
+$ d=10\cdot10^1=100~pc
+= Den absoluta magnituden är +5 och avståndet är 100 pc.
+## 5.430
+? Vilken absolut magnitud har C? Vad säger skillnaden mot den apparenta?
+# Läs av den lodräta axeln
+Stjärnan C ligger på linjen för \(M=0\).
+# Avstånd och magnitud: \(m-M=5\lg\dfrac{d}{10}\), lös ut \(d\)
+$ \lg\frac{d}{10}=\frac{8,0-0}{5}=1,6
+$ d=10\cdot10^{1,6}\approx398~pc
+= Stjärna C ligger cirka 400 pc bort.
+## 5.447
+? Vilken storhet får du direkt ur parallaxen? Vad kan du räkna ut med hjälp av den?
+# Avståndet ur parallaxen: \(d=\dfrac{1}{p}\)
+$ d=\frac{1}{0,0889}\approx11,25~pc
+# Avstånd och magnitud: \(m-M=5\lg\dfrac{d}{10}\), lös ut \(M\)
+$ M=-0,05-5\lg\frac{11,25}{10}\approx-0,306
+# Absolut magnitud jämfört med solen: \(M=4,74-2,5\lg\dfrac{L}{L_\odot}\), lös ut \(\dfrac{L}{L_\odot}\)
+$ \lg\frac{L}{L_\odot}=\frac{4,74-(-0,306)}{2,5}\approx2,018
+$ \frac{L}{L_\odot}=10^{2,018}\approx104
+# Stefan–Boltzmanns lag jämfört med solen, lös ut radien: \(\dfrac{R}{R_\odot}=\sqrt{\dfrac{L}{L_\odot}}\cdot\left(\dfrac{T_\odot}{T}\right)^2\)
+$ \frac{R}{R_\odot}=\sqrt{104}\cdot\left(\frac{5772}{4290}\right)^2\approx18,5
+= Avståndet är 11,2 pc och den absoluta magnituden −0,31. Luminositeten är 104 gånger solens och radien 18 solradier.
+## 5.448
+? Ska den absoluta magnituden bli större eller mindre än solens?
+# Absolut magnitud jämfört med solen: \(M=4,74-2,5\lg\dfrac{L}{L_\odot}\)
+$ M=4,74-2,5\lg1000=-2,76
+= Den absoluta magnituden är −2,8.
+## 5.449
+? Vad betyder det att stjärnorna ligger på samma avstånd?
+# Skillnaden i magnitud: \(\Delta M=2,5\lg\dfrac{L_A}{L_B}\)
+På samma avstånd är skillnaden lika stor i apparent som i absolut magnitud.
+$ \lg\frac{L_A}{L_B}=\frac{4,5-2,0}{2,5}=1
+$ \frac{L_A}{L_B}=10^1=10
+= Stjärna A har 10 gånger större luminositet.
+## 5.450
+? Hur stor är skillnaden i magnitud? Vad betyder den för strålningen som når jorden?
+# Skillnaden i magnitud: \(\Delta m=2,5\lg\dfrac{I_1}{I_2}\)
+$ \lg\frac{I_1}{I_2}=\frac{1,98-(-1,46)}{2,5}=1,376
+$ \frac{I_1}{I_2}=10^{1,376}\approx23,8
+= Sirius ser cirka 24 gånger ljusare ut.
+## 5.451
+? Vad kallas den magnitud en stjärna har på avståndet 10 pc?
+# Magnituden på 10 pc är den absoluta: \(m-M=5\lg\dfrac{d}{10}\), lös ut \(M\)
+$ M=-1,46-5\lg\frac{2,64}{10}\approx1,43
+= Sirius skulle ha den apparenta magnituden +1,4.
+## 5.452
+? Betyder ett lågt eller ett högt tal att stjärnan är ljusstark?
+# Lägst absolut magnitud ger störst luminositet
+Talet −3,5 är lägst i tabellen.
+= Stjärna B har störst luminositet.
+## 5.453
+? Hur långt under den streckade linjen ligger hopens stjärnor? Vad betyder den skillnaden?
+# Läs av förskjutningen vid samma temperatur
+Hopens stjärnor ligger 7,5 magnituder under den streckade linjen, så \(m-M=7,5\).
+# Avstånd och magnitud: \(m-M=5\lg\dfrac{d}{10}\), lös ut \(d\)
+$ \lg\frac{d}{10}=\frac{7,5}{5}=1,5
+$ d=10\cdot10^{1,5}\approx316~pc
+= Stjärnhopen ligger cirka 320 pc bort.
+## 5.483
+? Går det att addera magnituder? Vilken storhet kan adderas?
+# Intensiteterna adderas: \(I\propto10^{-m/2,5}\)
+$ 10^{-2,0/2,5}+10^{-3,0/2,5}\approx0,2216
+# Räkna tillbaka till magnitud: \(m=-2,5\lg I\)
+$ m=-2,5\lg0,2216\approx1,64
+= Den apparenta magnituden är +1,64.
+## 5.484
+? Hur mycket måste magnituden minska? Hur många gånger närmare motsvarar det?
+# Samma stjärna på två avstånd: \(m_2-m_1=5\lg\dfrac{d_2}{d_1}\)
+$ \lg\frac{d_2}{50}=\frac{6,0-8,2}{5}=-0,44
+$ d_2=50\cdot10^{-0,44}\approx18,2~pc
+= Stjärnan måste ligga närmare än 18 pc.
+## 5.485
+? Hur många gånger närmare kommer stjärnan? Vad händer då med strålningsflödet?
+# Strålningsflödet avtar med kvadraten på avståndet: \(I\propto\dfrac{1}{d^2}\)
+$ \frac{I_2}{I_1}=\left(\frac{40}{10}\right)^2=16
+# Skillnaden i magnitud: \(\Delta m=2,5\lg\dfrac{I_2}{I_1}\)
+$ \Delta m=2,5\lg16\approx3,0
+Stjärnan ser ljusare ut, så magnituden minskar.
+= Magnituden minskar med 3,0 och strålningsflödet blir 16 gånger större.
+## 5.486
+? Vad är känt om alla supernovor av typ Ia? Hur hör avståndet ihop med farten?
+# Avstånd och magnitud: \(m-M=5\lg\dfrac{d}{10}\), lös ut \(d\)
+$ \lg\frac{d}{10}=\frac{16,2-(-19,3)}{5}=7,1
+$ d=10\cdot10^{7,1}\approx1,26\cdot10^8~pc
+Avståndet är 126 Mpc.
+# Hubbles lag: \(v=H_0d\)
+$ v=70\cdot126=8820~km/s
+= Galaxen ligger 126 Mpc bort och rör sig bort från oss med farten 8,8·10³ km/s.

@@ -38,6 +38,8 @@ SOLMAG = 'Solens absoluta magnitud är +4,74.'
 HELA2 |= {i: SOLMAG for i in '5.32 5.33 5.34 5.39 5.360 5.361 5.362 5.365 5.366 5.367 5.368 5.455 5.457'.split()}
 DELAR2 |= {i: (d, SOLMAG) for i, d in (('5.32', 'b'), ('5.39', 'b'), ('5.360', 'b'), ('5.361', 'a'), ('5.362', 'b'), ('5.365', 'b'),
                                       ('5.366', 'c'), ('5.368', 'c'))}
+HELA2 |= {i: SOLMAG for i in '5.30 5.31 5.35 5.40 5.42 5.356 5.357 5.358 5.428 5.447 5.448'.split()}
+DELAR2 |= {i: (d, SOLMAG) for i, d in (('5.30', 'ab'), ('5.35', 'bc'), ('5.40', 'cd'), ('5.42', 'def'))}
 VATTENINDEX = 'Vattnets brytningsindex är 1,33.'
 DELAR2 |= {i: (d, VATTENINDEX) for i, d in (('4.368', 'b'), ('4.369', 'b'), ('4.389', 'b'), ('4.410', 'bc'), ('4.441', 'b'))}
 DELAR2['4.394'] = ('ab', 'Isens brytningsindex är 1,309. Vattnets brytningsindex är 1,333.')

@@ -627,3 +627,5 @@ Bilderna visar dagens vy bredvid förslaget. Lokala tester av Uppgiftslabbet e86
 2026-12-22, Claude. Fas 5, [Fy2, rubriker och formler i facit](FY2_RUBRIKER_2026-12-22.md), rond 15. 70 facit om stjärnor, HR-diagram och exoplaneter. 146 facit i Fy2 återstår.
 
 2026-12-22, Claude. Fas 5, [Fy2, rubriker och formler i facit](FY2_RUBRIKER_2026-12-22.md), rond 16. 55 facit om stjärnors liv, Hubbles lag och universums framtid. 85 facit i Fy2 återstår.
+
+2026-12-22, Claude. Fas 5, [Fy2, rubriker och formler i facit](FY2_RUBRIKER_2026-12-22.md), rond 17. Med de här 85 har alla facit i Fysik 2 rubriker. 0 facit i Fy2 återstår.

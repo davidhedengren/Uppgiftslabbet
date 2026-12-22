@@ -13,7 +13,7 @@ test('Magnituder, stjärneffekt och fem liknande modeller räknas självständig
 test('Teleskopets fotonantal följer effekt dividerad med fotonenergi',()=>{
  const d=1/.01925,M=4.36+5-5*Math.log10(d),T=2.898e-3/632e-9,Lrel=100**((4.74-M)/5),I=Lrel*3.828e26/(4*Math.PI*(d*3.086e16)**2),P=I*Math.PI*3**2,E=6.626e-34*3e8/632e-9;
  [d,M,T,Lrel,I,P/E].forEach((v,i)=>close(q('5.42').rättSvar[i],v));
- const s=q('5.42').spelDelar[5].s;for(const word of ['Parallaxen','magnitud','effekt','sfär','foton'])assert.match(s,new RegExp(word,'i'));for(const f of ['A&=','P&=','E&=','\\frac{N}{t}'])assert.ok(s.includes(f));
+ const s=q('5.42').spelDelar[5].s;for(const word of ['Parallaxen','magnitud','effekt','sfär','foton'])assert.match(s,new RegExp(word,'i'));for(const f of ['P=','E=','I='])assert.ok(s.includes(f));
 });
 test('Kalibrering, språk och hjälpmedel fungerar även på fristående delkort',()=>{
  for(const id of ids)for(const d of [q(id),...(q(id).spelDelar||[])]){assert.equal(d.miniräknare,true,id);assert.equal(d.geogebra,false,id);assert.ok(d.traningsniva>=1&&d.traningsniva<=5,id);assert.doesNotMatch(d.t+d.s,/bolometr|enfärgsmodell/i);assert.match(d.s,/facit-svar/);}

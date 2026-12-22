@@ -46,6 +46,8 @@ Kvalitetslyftet fas 5, påbörjat 2026-12-22 (Claude Code). 1 471 av 1 928 facit
 | Exoplaneter (`exoplaneter`) | 27 | 2026-12-22 |
 | Stjärnornas utveckling (`stjarnornas_utveckling`) | 27 | 2026-12-22 |
 | Kosmologi (`kosmologi`) | 28 | 2026-12-22 |
+| Avståndsmätning (`avstandsmatning`) | 39 | 2026-12-22 |
+| Magnituder (`magnituder`) | 46 | 2026-12-22 |
 
 ## Ronder
 
@@ -173,6 +175,16 @@ Kvalitetslyftet fas 5, påbörjat 2026-12-22 (Claude Code). 1 471 av 1 928 facit
 - 5.376 räknade med solens temperatur 5 778 K. Nu används 5 772 K som i de andra uppgifterna.
 - Rubriken "Fysikalisk idé" är borta.
 
+### Rond 17, 2026-12-22
+
+- Solens absoluta magnitud +4,74 står nu i kgInstruktion på elva kort till och på deras delkort.
+- Delkort som bygger på tidigare delar har hela räkningen i facit, till exempel fotonerna i 5.42 f.
+- 5.16, 5.18 och 5.53 hade ledtrådar om cirkelrörelse och svängningar.
+- 5.341 hade fel diameter för Mars. Den är 6 779 km, inte 6 679 km.
+- 5.339, 5.344, 5.345, 5.355 och 5.430 hade samma tal eller svar som ett annat kort och har fått egna tal.
+- 5.16 underkände 17 m och 5.22 underkände 4,242 ljusår. Toleransen är rättad.
+- 5.43 hade en mening om magnituder som inte hörde dit.
+
 ## Kvar att göra
 
-- 85 facit utan rubriker.
+- 0 facit utan rubriker.
