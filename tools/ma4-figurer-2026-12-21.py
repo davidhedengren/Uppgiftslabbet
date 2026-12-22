@@ -407,6 +407,16 @@ FACIT = {
     '4.177': uppstallning([1, 0, -7, 6], [1, -1]),
     '4.182': uppstallning([6, 1, -10, 4], [2, -1]),
     '4.266': uppstallning([1, 0, 2, 5], [1, -1]),
+    # Rötter med de Moivres formel, och trigonometriska funktioner i ett intervall
+    '4.215': rotter(2, 3, 30, ['z₁', 'z₂', 'z₃'], polygon=True, namn='Tre rötter på cirkeln med radien 2. Argumenten är 30, 150 och 270 grader. De bildar en liksidig triangel.'),
+    '4.216': rotter(2, 4, 45, ['z₁', 'z₂', 'z₃', 'z₄'], polygon=True, namn='Fyra rötter på cirkeln med radien 2, en mitt i varje kvadrant. De bildar en kvadrat.'),
+    '4.218': rotter(2, 5, 0, ['z₁', 'z₂', 'z₃', 'z₄', 'z₅'], polygon=True, namn='Fem rötter på cirkeln med radien 2. De bildar en regelbunden femhörning.'),
+    '2.104': grenar(lambda x: 2 * sin(x) + cos(2 * x), (0, 7), (-4, 2), 1, 1, 'Grafen till f med de fyra punkterna där derivatan är 0.', punkter=[(pi / 6, 1.5, '', 0, 0), (pi / 2, 1, '', 0, 0), (5 * pi / 6, 1.5, '', 0, 0), (3 * pi / 2, -3, '', 0, 0)]),
+    '2.562': grenar(lambda x: sin(x) + cos(x), (0, 7), (-2, 2), 1, 1, 'Grafen till f har maximum för x = π/4 och minimum för x = 5π/4.', punkter=[(pi / 4, 2 ** .5, 'max', 6, -6), (5 * pi / 4, -2 ** .5, 'min', 6, 18)]),
+    '2.723': grenar(lambda x: 2 * sin(x) + .15 * x, (0, 10), (-2, 4), 1, 1, 'Grafen till f i intervallet 0 till 10. Det största värdet finns i den andra maximipunkten och det minsta i minimipunkten.', punkter=[(1.6459, 2.2412, 'x₁', 6, -6), (4.6373, -1.2988, 'x₂', 6, 18), (7.9291, 3.1837, 'x₃', 6, -6)]),
+    '2.724': grenar(lambda x: .2 * x + sin(x), (0, 8), (-1, 3), 1, 1, 'Grafen till f i intervallet 0 till 8. Det största värdet finns i den högra ändpunkten och det minsta i minimipunkten.', punkter=[(1.7722, 1.3342, 'x₁', 6, -6), (4.511, -.0776, 'x₂', 6, 18), (8, 2.5894, '', 0, 0)]),
+    '2.725': grenar(lambda x: x * x + 3 * cos(x), (-4, 4), (0, 16), 1, 4, 'Grafen till f i intervallet −4 till 4. Det finns två minimipunkter, och de största värdena finns i ändpunkterna.', punkter=[(-1.4958, 2.4622, 'x₁', -4, 20), (1.4958, 2.4622, 'x₃', -4, 20), (-4, 14.0391, '', 0, 0), (4, 14.0391, '', 0, 0)]),
+    '2.726': grenar(lambda x: .25 * x + 2 * sin(x), (0, 12), (-2, 5), 1, 1, 'Grafen till f i intervallet 0 till 12 med två maximipunkter och två minimipunkter.', punkter=[(1.6961, 2.4083, 'x₁', 6, -6), (4.5871, -.8375, 'x₂', 6, 18), (7.9793, 3.9791, 'x₃', 6, -6), (10.8702, .7332, 'x₄', 0, 18)]),
     # Sneda asymptoter, kvotregeln och olika grafer
     '2.461': grenar(lambda x: x + 1 + 4 / (x + 1), (-8, 6), (-12, 12), 2, 4, 'Kurvan och de streckade asymptoterna x = −1 och y = x + 1.', [-1], [(1, 1)]),
     '2.155': grenar(lambda x: 3 * x - 1 + 2 / (x + 1), (-5, 4), (-16, 12), 1, 4, 'Kurvan och de streckade asymptoterna x = −1 och y = 3x − 1.', [-1], [(3, -1)]),
@@ -730,6 +740,34 @@ TEXT |= {
     '4.426': [(r'Beskriv området \(|z-1|≤2\) och avgör om punkten 2+2i tillhör', r'Beskriv området \(|z+2|\le3\) och avgör om punkten \(2i\) tillhör')],
     '4.427': [('|z|=5', '|z|=13'), (r'\operatorname{Re}z=3', r'\operatorname{Re}z=5')],
     '4.428': [('som har lika långt till 2 och 2i är', r'som ligger lika långt från \(4\) som från \(2i\) är')],
+    # De Moivre: (1 + i)⁸ stod på fyra kort, (1 + √3i)⁶ och (√3 + i)⁶ på tre
+    '4.102': [('(1+i)^8', '(-1+i)^4')],
+    '4.116': [(r'\sin(\pi/6)\right)]^3', r'\sin(\pi/6)\right)]^5')],
+    '4.125': [(r'(1+i\sqrt3)^6', r'(1+i\sqrt3)^5')],
+    '4.210': [('(1+i)^8', '(1+i)^5')],
+    '4.263': [('(1+i)^8', '(1+i)^7')],
+    '4.264': [(r'(\sqrt3+i)^6', r'(\sqrt3+i)^5')],
+    '4.610': [(r'(\sqrt3+i)^6', r'(\sqrt3-i)^3')],
+    # Faktorsatsen: x³ − 2x² − 5x + 6 stod på fyra kort och x³ + 2x² − 5x − 6 på fyra. På 4.101 var alla svar ja
+    '4.58': [('x^3+2x^2-5x-6', 'x^3-x^2-10x-8')],
+    '4.93': [('p(z)=z^3+az^2+bz-6', 'p(z)=z^3+az^2+bz+12')],
+    '4.101': [('x^3-4x^2+x+6', 'x^3-4x^2+2x+6'), ('x^3+2x^2-5x-6', 'x^3+3x^2-x-3'), ('2x^3-3x^2-8x+12', '2x^3-3x^2-8x+10')],
+    '4.121': [('x^3-2x^2-5x+6', 'x^3-3x^2-6x+8')],
+    '4.267': [('x^3-2x^2-5x+6', 'x^3-4x^2-7x+10')],
+    '4.268': [('x^3+ax^2-4x-4', 'x^3+ax^2-9x-9')],
+    '4.435': [('att x=2 är', r'att \(x=2\) är'), ('x^3-3x^2-4x+12', 'x^3+4x^2-7x-10')],
+    '4.455': [('x^3-2x^2-5x+6', 'x^3+6x^2+5x-12')],
+    '4.461': [('x^3-4x^2+x+6', 'x^3-4x^2-11x+30')],
+    # Derivatan av sin x och cos x
+    '2.25': [(r'\(\tan x\)', r'\(x+\tan x\)')],
+    '2.149': [(r'\(f(x)=\tan x\)', r'\(f(x)=x-\tan x\)')],
+    '2.473': [(r'2\sin x-3\cos x', r'5\cos x-2\sin x')],
+    '2.474': [(r"f'(\pi/4)", r"f'\left(\frac\pi3\right)"), (r'f(x)=\sin x+\cos x', r'f(x)=\sqrt3\sin x+\cos x')],
+    '2.475': [(r'\frac{\sin x}{x}', r'\frac{\sin x}{x^2}')],
+    '2.724': [(r'0,2 x + \sin{\left(x \right)}', r'0{,}2x+\sin x')],
+    '2.725': [(r'x^{2} + 3 \cos{\left(x \right)}', r'x^2+3\cos x')],
+    '2.726': [(r'0{,}25 x + 2 \sin{\left(x \right)}', r'0{,}25x+2\sin x')],
+    '2.72': [(r'T(x)=15+5\sin(0,26x)', r'T(x)=15+5\sin(0{,}26x)')],
     # Kvotregeln och sneda asymptoter: samma funktion på två eller tre kort
     '2.155': [(r'\frac{2x^2+x+1}{x-1}', r'\frac{3x^2+2x+1}{x+1}')],
     '2.414': [(r'\frac{x^2+3x+5}{x+1}', r'\frac{x^2+7x+5}{x+3}')],
@@ -842,6 +880,7 @@ UTAN_FIGUR = ['4.10', '4.13', '4.18', '4.21', '4.100', '4.106', '4.109', '4.128'
 INTRO = {'1.44': r'<p>Ange den horisontella fasförskjutningen jämfört med grundfunktionen.</p>'}  # c) är en cosinusfunktion
 
 DELTEXT = {
+    '4.93': [(r'\(a=2\) och \(b=-5\), så \(p(z)=z^3+2z^2-5z-6\)', r'\(a=-7\) och \(b=4\), så \(p(z)=z^3-7z^2+4z+12\)')],
     '2.96': [(r"\(f'(x)=3x^2-3\)", r"\(f'(x)=3x^2-12\)"), (r"\(f'(x)=3(x-1)(x+1)\)", r"\(f'(x)=3(x-2)(x+2)\)"), (r'\(x=-1\) och \(x=1\)', r'\(x=-2\) och \(x=2\)')],
     '3.93': [(r'\(k=\frac34\), alltså \(f(x)=\frac34x(2-x)\) för \(0\le x\le2\)', r'\(k=\frac29\), alltså \(f(x)=\frac29x(3-x)\) för \(0\le x\le3\)')],
     '3.99': [(r'\(k=\frac12\), alltså \(f(x)=\frac12x\)', r'\(k=\frac{2}{25}\), alltså \(f(x)=\frac{2}{25}x\)'), ('P(X>1)', r'P(X\gt3)')],

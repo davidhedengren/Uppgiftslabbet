@@ -35,6 +35,9 @@ Arbetssättet är detsamma som i [Ma3c](MA3_RUBRIKER_2026-12-21.md).
 | Sneda asymptoter (`sneda_asymptoter`) | 27 | 2026-12-22 |
 | Kvotregeln (`kvotregeln`) | 26 | 2026-12-22 |
 | Olika grafer (`olika_grafer`) | 25 | 2026-12-22 |
+| De Moivres formel (`de_moivre`) | 26 | 2026-12-22 |
+| Faktorsatsen (`faktorsatsen`) | 25 | 2026-12-22 |
+| Derivatan av sin x och cos x (`derivatan_sin_cos`) | 24 | 2026-12-22 |
 | Multiplikation och division i polär form (`mult_div_polar`) | 35 | 2026-12-22 |
 
 ## Fel och ändringar
@@ -134,6 +137,13 @@ Arbetssättet är detsamma som i [Ma3c](MA3_RUBRIKER_2026-12-21.md).
 - 2.437 och 2.434 saknade uträkning helt. 2.413 svarade bara med ett decimaltal.
 - Ledtrådarna till kvotregeln skrev ut formeln på nio kort. Nu frågar de efter delarna.
 - Svarsformen är flyttad till `kgInstruktion` även på 1.81, 1.131, 2.564, 2.594 och 3.59.
+
+### Rond 11, 2026-12-22
+
+- \((1+i)^8\) stod på fyra kort, \(x^3-2x^2-5x+6\) på fyra och \(\tan x\) på tre. Nya tal i 4.58, 4.93, 4.102 a, 4.116 a, 4.121, 4.125, 4.210 a, 4.263, 4.264, 4.267, 4.268, 4.435, 4.455, 4.461, 4.610, 2.25 a, 2.149 a, 2.473, 2.474 och 2.475.
+- Alla fyra svar i 4.101 var ja. Nu är två av dem nej.
+- 2.473 hade en ledtråd om en helt annan uppgift. 2.723–2.725 hade ledtrådar om det digitala verktyget i allmänhet.
+- 2.723–2.726 visar nu derivatans nollställen, alla funktionsvärden som jämförs och en graf.
 
 ## Kvar att göra
 
