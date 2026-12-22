@@ -534,3 +534,5 @@ Bilderna visar dagens vy bredvid förslaget. Lokala tester av Uppgiftslabbet e86
 2026-12-22, Claude. Fas 5, [Ma4, rubriker och formler i facit](MA4_RUBRIKER_2026-12-21.md), rond 13. 79 facit i förskjutna kurvor, trigonometrisk problemlösning 1, sinus- och cosinuskurvor och tangenskurvan. 14 facit har fått en graf och 5 dubbletter har nya tal. 110 facit i Ma4 återstår.
 
 2026-12-22, Claude. Fas 5, [Ma4, rubriker och formler i facit](MA4_RUBRIKER_2026-12-21.md), rond 14. De sista 110 faciten. Alla facit i Ma4 har nu rubriker. Ett fel intervall är rättat (1.516), 19 kort har nya tal eller nya identiteter och 7 facit har fått en graf.
+
+2026-12-22, Claude. Fas 5, [Matf1, rubriker och formler i facit](MATF1_RUBRIKER_2026-12-21.md), rond 1. 92 facit i aritmetiska och geometriska talföljder och deras tillämpningar. 3 dubbletter har nya tal, 4 uppgifter har nya sammanhang och kvoten heter \(k\) genomgående. 1 093 facit i Matf1 återstår.
