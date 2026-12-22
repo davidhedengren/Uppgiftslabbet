@@ -2196,3 +2196,16 @@ test('randvinkel_medelpunkt (3.91–3.208): stegfacit, begreppsfigurer och Thale
   assert.match(id('3.158').ledtrad, /Thales/);
   for (const x of ['3.132', '3.180']) assert.match(id(x).spelDelar[1].ledtrad, /\\\(/, x);
 });
+
+test('randvinkel_medelpunkt (3.293–3.382): vinklar och båge i rubrikerna, ekvationer rad för rad', () => {
+  const ids = ['3.293', '3.307', '3.308', '3.331', '3.332', '3.345', '3.361'];
+  for (let n = 363; n <= 382; n++) ids.push(`3.${n}`);
+  for (const x of ids) {
+    const q = id(x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\q?quad|gathered|aligned|facit-rubrik">(Lös ekvationen|Kontrollera)/, x);
+  }
+  for (const x of ['3.307', '3.332', '3.345']) assert.match(id(x).s, /<svg/, x);
+  assert.match(id('3.374').s, /behövs inte/);
+});

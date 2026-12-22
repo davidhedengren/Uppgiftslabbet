@@ -3332,4 +3332,19 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och `granska-svg` ger 0 ERROR. Varningarna gäller bisektrisfiguren, som redan används i andra uppgifter, och den markerade bågen i 3.113.
 
-Nästa: `randvinkel_medelpunkt` 3.293–3.382.
+Nästa: `randvinkel_medelpunkt` 3.293–3.382, se nedan.
+
+## `randvinkel_medelpunkt`, tredje och fjärde delen: 3.293–3.382
+
+De här delarna omfattar 27 uppgifter i två skript (`tools/bygg-fas5-ma2-randvinkel-c-2026-12-22.py` och `-d-`). Påfyllnadsuppgifterna hade stegfacit och egna figurer, men rubrikerna saknade matematik. 3.375–3.377 hade dessutom ⇒-kedjor, \quad och gathered.
+
+- Rubrikerna namnger vinklarna och bågen, till exempel ”\(x=\angle BDC\) och \(\angle BAC\) har benen mot \(B\) och \(C\)” och ”Randvinkelsatsen: \(y=2\cdot\angle ACB\)”.
+- Ekvationerna löses en rad i taget, och prövningen heter ”Pröva …”.
+- I 3.373, 3.374 och 3.378 finns en vinkel som inte behövs. Facit har en egen rubrik som säger vilken båge den står på.
+- 3.307, 3.332 och 3.345 saknade figur och får en facitfigur.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och `granska-svg` ger 0 ERROR och inga varningar i de nya figurerna.
+
+Nästa: `randvinkel_medelpunkt` 3.414–3.516.
