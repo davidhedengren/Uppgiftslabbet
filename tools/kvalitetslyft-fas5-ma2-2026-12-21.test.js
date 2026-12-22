@@ -2346,3 +2346,16 @@ test('likformighet (3.409–3.517): stegfacit, pq-formeln i 3.412 och 3.411 a av
   assert.doesNotMatch(id('3.411').spelDelar[0].s, /\\frac\{8\\cdot 4/);
   assert.match(id('3.411').spelDelar[0].s, /25h=72/);
 });
+
+test('likformighet (3.636–3.2170, 6.08): skalan i rubriken och svar som stämmer med frågan', () => {
+  const ids = ['3.636', '3.637', '3.638', '3.639', '3.640', '3.641', '3.642', '3.643', '3.644', '3.645', '3.647', '6.08',
+    '3.2009', '3.2010', '3.2011', '3.2012', '3.2013', '3.2014', '3.2015', '3.2016', '3.2169', '3.2170'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\Leftarrow|\\q?quad|[Aa]lltså|facit-rubrik">(Lös|Multiplicera|Sidan|Priset|Proportionen)</, x);
+  }
+  assert.match(id('3.645').s, /Svar:<\/strong> Ja, eftersom vinklarna är lika stora/);
+  assert.match(id('3.2014').s, /Svar:<\/strong> 202,5 kr/);
+});

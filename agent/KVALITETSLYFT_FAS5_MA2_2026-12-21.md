@@ -3492,4 +3492,22 @@ Svaren är oförändrade. Inga figurer har ändrats.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `likformighet` 3.636–3.2170 och 6.08.
+Nästa: `likformighet` 3.636–3.2170 och 6.08, se nedan.
+
+## `likformighet`, sista delen: 3.636–3.647, 6.08, 3.2009–3.2016, 3.2169 och 3.2170
+
+Den här delen omfattar 22 uppgifter, främst på nivå 1 (`tools/bygg-fas5-ma2-likformighet-d-2026-12-22.py`).
+
+- Skalan eller proportionen står i rubriken, till exempel ”Skala \(1:20\): verkligheten är \(20\) gånger så lång”.
+- Enhetsbyten har ett eget steg, och kartuppgiften 3.2010 motiverar \(1\text{ km}^2=10^{10}\text{ cm}^2\).
+- ⇒ och \quad har tagits bort.
+- Svaret i 3.645 är samma som det rätta alternativet.
+- 3.2014 svarar 202,5 kr i stället för 202,50 kr, eftersom frågan ber om en decimal.
+
+Svaren är i övrigt oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+`likformighet` är klart: 75 uppgifter, varav 64 omskrivna.
+
+Nästa: `topptriangel_transversal`.
