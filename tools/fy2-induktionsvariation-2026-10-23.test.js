@@ -6,7 +6,7 @@ test('16 unika kort med fullständig metadata och figurer, utan formelledningar'
  assert.deepEqual(counts,{1:3,2:9,3:4});assert.equal(new Set(ids.map(id=>get(id).t)).size,16);
 });
 test('Numeriska facit beräknade från modellerna, inklusive nya okända storheter',()=>{
- const expected={'3.516':100*.18/(.4*3),'3.517':.1/(.25*2),'3.519':.3*.4*3,'3.520':(.36-.12)/(.5*.3*.4),'3.523':.6*.12*2.5,'3.524':(.8*.5*3)**2/2*4,'3.525':.4*.25*(5-2)/1.5,'3.528':50*.004/.5,'3.529':.6*.04/(.002*.12),'3.531':2*.2/.5,'3.198':20*.008*.3/.12,'3.421':.8*.5*4*Math.sin(Math.PI/6),'3.436':(1/5)/.4,'3.438':.6*.5*4*Math.sin(Math.PI/6),'3.439':(.5*.4*5)**2/2};
+ const expected={'3.516':100*.18/(.4*3),'3.517':.1/(.25*2),'3.519':.3*.4*3,'3.520':(.36-.12)/(.5*.3*.4),'3.523':.6*.12*2.5,'3.524':(.8*.5*3)**2/2*4,'3.525':.4*.25*(5-2)/1.5,'3.528':50*.004/.5,'3.529':.6*.04/(.002*.12),'3.531':2*.2/.5,'3.198':20*.008*.3/.12,'3.421':.8*.5*4*Math.sin(Math.PI/6),'3.436':(1/5)/.4,'3.438':.6*.35*6*Math.sin(Math.PI/6),'3.439':(.5*.4*5)**2/2};
  for(const [id,v]of Object.entries(expected))near(get(id).rättSvar,v);
  assert.equal(get('3.529').tolerans,0);assert.equal(get('3.529').svarVardesiffror,undefined);
 });

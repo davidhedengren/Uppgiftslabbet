@@ -1,0 +1,354 @@
+## 3.16
+? Hur stor är flödesändringen? Hur beror spänningen på hur snabbt den sker?
+# Faradays induktionslag: \(|e|=N\dfrac{|\Delta\Phi|}{\Delta t}\)
+$ |e|=200\cdot\frac{3,0\cdot10^{-4}}{0,050}=1,2~V
+# Dubbelt så lång tid ger halva spänningen
+$ |e|=200\cdot\frac{3,0\cdot10^{-4}}{0,10}=0,60~V
+= Spänningen är 1,2 V. Om minskningen tar 0,10 s blir den 0,60 V.
+## 3.30
+? Vad gör magneten med stålsträngen? Vad händer med flödet genom spolen när strängen svänger?
+# Stålsträngen blir magnetisk
+Den lilla magneten magnetiserar strängen. Strängen har då ett eget magnetfält.
+# Flödet genom spolen ändras
+När strängen svänger ökar och minskar flödet i samma takt. Då induceras en växelspänning med tonens frekvens.
+# Nylon blir inte magnetiskt
+En svängande nylonsträng ändrar inte flödet genom spolen.
+= Den svängande stålsträngen ändrar flödet genom spolen, och då induceras en spänning. En nylonsträng blir inte magnetisk och ändrar därför inte flödet.
+## 3.75
+? Vad händer med flödet genom spolen när magneten närmar sig? Vad säger Lenz lag om strömmens riktning?
+# Flödet genom spolen ökar
+En flödesändring ger en inducerad spänning. Kretsen är sluten, så det går en ström.
+# Lenz lag: strömmen motverkar flödesändringen
+Spolens ände närmast magneten blir en nordpol, som stöter bort magnetens nordpol.
+= Mätaren ger utslag eftersom flödet genom spolen ändras. Strömmen motverkar magnetens rörelse.
+## 3.76
+? Ökar eller minskar flödet in i pappret genom slingan? Åt vilket håll måste slingans eget fält då peka?
+# Slingan dras ut: flödet in i pappret minskar
+Enligt Lenz lag skapar strömmen ett fält in i pappret, som motverkar minskningen. Högerhandsregeln ger då en ström medurs.
+# Slingan förs in: flödet in i pappret ökar
+Strömmen skapar i stället ett fält ut ur pappret. Högerhandsregeln ger då en ström moturs.
+= Strömmen går medurs när slingan dras ut och moturs när den förs in.
+## 3.86
+? Hur beror flödet på vinkeln mellan fältet och spolens normal? Hur stor är arean i kvadratmeter?
+# Magnetiskt flöde: \(\Phi=BA\cos v\)
+Vinkeln mäts mellan fältet och spolens normal. Först är den 0°, och \(\cos0^\circ=1\).
+$ \Phi=0,40\cdot25\cdot10^{-4}=1,0\cdot10^{-3}~Wb
+# Spolen vrids till 60°
+$ \Phi=0,40\cdot25\cdot10^{-4}\cdot\cos60^\circ=5,0\cdot10^{-4}~Wb
+= Flödet genom ett varv är 1,0·10⁻³ Wb. Efter vridningen är det 5,0·10⁻⁴ Wb.
+## 3.87
+? Vad händer med flödet genom en del av plattan när den rör sig in i fältet? Vad kan då uppstå i en ledare?
+# Flödet genom plattan ändras
+När plattan rör sig in i och ut ur fältet induceras spänningar i metallen. Aluminium leder ström, så det uppstår virvelströmmar.
+# Lenz lag: strömmarna motverkar rörelsen
+Plattan bromsas, och rörelseenergin blir värme i metallen.
+# Sågspåren hindrar strömmarna
+De stora strömslingorna bryts, så strömmarna och bromskraften blir mycket mindre.
+= Virvelströmmar i plattan bromsar rörelsen. En platta med sågspår bromsas mycket mindre och svänger längre.
+## 3.90
+? Hur snabbt ändras fältet under de första 0,20 s? Hur snabbt ändras det därefter?
+# Faradays induktionslag: \(|e|=N\dfrac{|\Delta\Phi|}{\Delta t}\)
+Arean är konstant, så flödesändringen är \(A\cdot\Delta B\).
+$ \Delta\Phi=15\cdot10^{-4}\cdot0,60=9,0\cdot10^{-4}~Wb
+$ |e|=80\cdot\frac{9,0\cdot10^{-4}}{0,20}=0,36~V
+# Efter 0,20 s är fältet konstant
+Flödet ändras inte, och då induceras ingen spänning.
+# Skissen
+Spänningen är konstant så länge fältet växer jämnt.
+[F]
+= Spänningen är 0,36 V under de första 0,20 s och därefter 0 V.
+## 3.92
+? Ökar eller minskar flödet genom spolen? Ska spolen stöta bort eller dra till sig magneten?
+# Lenz lag: strömmen motverkar flödesändringen
+Flödet genom spolen ökar när magneten närmar sig. Spolen motverkar det genom att stöta bort magneten.
+# Lika poler stöter bort varandra
+Magnetens nordpol är närmast spolen.
+= Spolens vänstra ände blir en nordpol.
+## 3.93
+? Ska spolen stöta bort eller dra till sig magneten? Vilken pol är närmast spolen?
+# Lenz lag: strömmen motverkar flödesändringen
+Flödet genom spolen ökar när magneten närmar sig. Spolen motverkar det genom att stöta bort magneten.
+# Lika poler stöter bort varandra
+Sydpolen är närmast, så spolens vänstra ände blir en sydpol. Med nordpolen först hade den blivit en nordpol, och det kräver en ström åt andra hållet.
+= Spolens vänstra ände blir en sydpol. Strömmen går åt motsatt håll jämfört med när nordpolen förs in först.
+## 3.94
+? Ökar eller minskar flödet genom spolen? Ska spolen stöta bort eller dra till sig magneten?
+# Lenz lag: strömmen motverkar flödesändringen
+Flödet genom spolen minskar när magneten dras ut. Spolen motverkar det genom att dra till sig magneten.
+# Olika poler dras mot varandra
+Magnetens nordpol är närmast spolen, så spolens ände blir en sydpol. När magneten fördes in blev den en nordpol.
+= Spolens vänstra ände blir en sydpol. Strömmen går åt motsatt håll jämfört med när magneten fördes in.
+## 3.95
+? Vad måste hända med flödet för att en spänning ska induceras?
+# Faradays induktionslag: \(|e|=N\dfrac{|\Delta\Phi|}{\Delta t}\)
+Spänningen beror på hur snabbt flödet ändras, inte på hur stort det är. När magneten är stilla ändras inte flödet.
+= Mätaren visar inget utslag. Flödet genom spolen måste ändras, till exempel genom att magneten rör sig.
+## 3.96
+? Hur påverkar järnkärnan flödet genom spolen? Vad händer med flödet när den dras ut?
+# Järnkärnan förstärker flödet genom spolen
+När den dras ut minskar flödet. Då induceras en spänning, och lampan lyser till.
+# Faradays induktionslag: \(|e|=N\dfrac{|\Delta\Phi|}{\Delta t}\)
+Samma flödesändring på kortare tid ger högre spänning.
+# Kärnan skjuts in: flödet ökar i stället
+Enligt Lenz lag går strömmen då åt motsatt håll.
+= Flödet genom spolen minskar när kärnan dras ut, och då induceras en spänning. Lampan lyser starkare ju snabbare kärnan dras ut. När kärnan skjuts in lyser lampan till igen, med ström åt motsatt håll.
+## 3.97
+? Vad händer med flödet genom spole 2 när strömmen i spole 1 ändras? Vad händer när den är konstant?
+# Strömbrytaren slås till
+Strömmen i spole 1 växer. Flödet genom spole 2 ökar, och en ström induceras under en kort stund.
+# Strömmen i spole 1 är konstant
+Flödet genom spole 2 ändras inte, så ingen ström induceras.
+# Strömbrytaren slås ifrån
+Flödet genom spole 2 minskar till noll. Enligt Lenz lag går strömmen då åt motsatt håll.
+= Mätaren ger ett kort utslag när strömbrytaren slås till. Den visar noll medan strömmen är konstant. När strömbrytaren slås ifrån ger den ett kort utslag åt andra hållet.
+## 3.98
+? Vilken av magnetens poler närmar sig röret under magneten? Vilken pol avlägsnar sig från röret ovanför?
+# Flödet genom röret ändras när magneten faller
+Då induceras virvelströmmar i kopparn. Enligt Lenz lag motverkar de rörelsen.
+# Under magneten
+Nordpolen närmar sig. Strömmen stöter bort den, så sidan mot magneten är en nordpol.
+# Ovanför magneten
+Sydpolen avlägsnar sig. Strömmen drar tillbaka den, så sidan mot magneten är även här en nordpol.
+# Energin
+Magneten faller långsamt och får liten rörelseenergi. Resten av lägesenergin blir värme i röret.
+= Inducerade virvelströmmar bromsar magneten. Strömmarna både under och ovanför magneten har en nordpol mot magneten. Lägesenergin blir främst värme i kopparröret.
+## 3.103
+? Hur stort är flödet före och efter vridningen? Hur beror spänningen på flödesändringen?
+?a Hur stort är flödet före och efter vridningen?
+?b Hur stor är medelspänningen? Åt vilket håll måste spolens eget fält peka enligt Lenz lag?
+# Flödesändringen: \(\Phi=BA\)
+Först är planet vinkelrätt mot fältet och flödet störst. Efter vridningen är flödet noll.
+$ \Delta\Phi=0,25\cdot0,15^2=5,625\cdot10^{-3}~Wb
+# Faradays induktionslag: \(|e|=N\dfrac{|\Delta\Phi|}{\Delta t}\)
+$ |e|=40\cdot\frac{5,625\cdot10^{-3}}{0,050}=4,5~V
+a)
+= Medelvärdet av spänningen är 4,5 V.
+b)
+# Ohms lag: \(U=RI\), lös ut \(I\)
+$ I=\frac{4,5}{2,0}=2,25~A
+# Lenz lag: strömmen motverkar flödesändringen
+Flödet minskar. Strömmen skapar därför ett fält åt samma håll som det yttre fältet, in i pappret. Högerhandsregeln ger då en ström medurs.
+= Medelströmmen är 2,3 A och går medurs sett i fältets riktning.
+## 3.193
+? Ökar eller minskar flödet genom slingan? Åt vilket håll måste slingans eget fält då peka?
+# Flödet ut ur pappret ökar
+# Lenz lag: strömmen motverkar flödesändringen
+Strömmen skapar ett fält in i pappret.
+# Högerhandsregeln
+Tummen pekar in i pappret längs slingans eget fält. Fingrarna böjer sig då medurs.
+= Den inducerade strömmen går medurs.
+## 3.194
+? Ökar eller minskar flödet genom slingan? Åt vilket håll måste slingans eget fält då peka?
+# Flödet ut ur pappret minskar
+# Lenz lag: strömmen motverkar flödesändringen
+Strömmen skapar ett fält ut ur pappret.
+# Högerhandsregeln
+Tummen pekar ut ur pappret längs slingans eget fält. Fingrarna böjer sig då moturs.
+= Den inducerade strömmen går moturs.
+## 3.195
+? Ökar eller minskar flödet genom slingan? Åt vilket håll måste slingans eget fält då peka?
+# Flödet in i pappret ökar
+# Lenz lag: strömmen motverkar flödesändringen
+Strömmen skapar ett fält ut ur pappret.
+# Högerhandsregeln
+Tummen pekar ut ur pappret längs slingans eget fält. Fingrarna böjer sig då moturs.
+= Den inducerade strömmen går moturs.
+## 3.196
+? Ökar eller minskar flödet genom slingan? Åt vilket håll måste slingans eget fält då peka?
+# Flödet in i pappret minskar
+# Lenz lag: strömmen motverkar flödesändringen
+Strömmen skapar ett fält in i pappret.
+# Högerhandsregeln
+Tummen pekar in i pappret längs slingans eget fält. Fingrarna böjer sig då medurs.
+= Den inducerade strömmen går medurs.
+## 3.197
+? Ändras flödet när slingans area ändras, även om fältstyrkan är konstant?
+# Flödet ut ur bilden ökar
+Fältet är konstant men arean växer.
+# Lenz lag: strömmen motverkar flödesändringen
+Strömmen skapar ett fält in i bilden. Högerhandsregeln ger då en ström medurs.
+= Den inducerade strömmen går medurs.
+## 3.198
+? Hur stort är flödet genom ett varv före och efter vridningen?
+# Flödesändringen: \(\Phi=BA\)
+Först är flödet genom ett varv \(BA\). Efter vridningen är det noll.
+$ \Delta\Phi=0,30\cdot80\cdot10^{-4}=2,4\cdot10^{-3}~Wb
+# Faradays induktionslag: \(|e|=N\dfrac{|\Delta\Phi|}{\Delta t}\)
+$ |e|=20\cdot\frac{2,4\cdot10^{-3}}{0,12}=0,40~V
+= Medelspänningen under vridningen är 0,40 V.
+## 3.199
+? Tänk på fältet som ett tal på en tallinje. Åt vilket håll ändras talet hela tiden?
+# Flödesändringen är hela tiden riktad ut ur bilden
+Först minskar flödet in i bilden. Sedan växer flödet ut ur bilden.
+# Lenz lag: strömmen motverkar flödesändringen
+Strömmens fält är därför riktat in i bilden hela tiden. Det byter inte riktning när det yttre fältet är noll.
+= Strömmens magnetfält är riktat in i bilden under hela förändringen.
+## 3.200
+? Vad är det enligt Lenz lag som ska motverkas?
+# Lenz lag: strömmen motverkar flödesändringen
+Den motverkar alltså inte själva flödet. Här minskar flödet ut ur bilden, och strömmen skapar ett fält ut ur bilden.
+= Här har fälten samma riktning.
+## 3.201
+? Ökar flödet, är det konstant eller minskar det i varje intervall?
+# 0–1 s: flödet ut ur bilden ökar
+Enligt Lenz lag skapar strömmen ett fält in i bilden. Den går medurs.
+# 1–2 s: flödet är konstant
+Ingen ström induceras.
+# 2–3 s: flödet ut ur bilden minskar
+Strömmen skapar ett fält ut ur bilden. Den går moturs.
+= Medurs, ingen ström, moturs.
+## 3.202
+? Vad bestämmer strömmens riktning? Hur kan den vändas utan att slingan flyttas?
+# Lenz lag: strömmen motverkar flödesändringen
+Strömmen byter riktning om flödet ökar i stället för att minska. En snabbare minskning eller en annan resistans ändrar bara strömmens storlek.
+= Fältet ska öka i stället för att minska.
+## 3.203
+? Ökar eller minskar flödet genom slingan? Åt vilket håll måste slingans eget fält då peka?
+# Flödet in i pappret ökar
+# Lenz lag: strömmen motverkar flödesändringen
+Strömmen skapar ett fält ut ur pappret.
+# Högerhandsregeln
+Tummen pekar ut ur pappret längs slingans eget fält. Fingrarna böjer sig då moturs.
+= Den inducerade strömmen går moturs.
+## 3.204
+? Ökar eller minskar flödet genom slingan? Åt vilket håll måste slingans eget fält då peka?
+# Flödet in i pappret minskar
+# Lenz lag: strömmen motverkar flödesändringen
+Strömmen skapar ett fält in i pappret.
+# Högerhandsregeln
+Tummen pekar in i pappret längs slingans eget fält. Fingrarna böjer sig då medurs.
+= Den inducerade strömmen går medurs.
+## 3.205
+? Ökar eller minskar flödet genom slingan? Åt vilket håll måste slingans eget fält då peka?
+# Flödet ut ur pappret ökar
+# Lenz lag: strömmen motverkar flödesändringen
+Strömmen skapar ett fält in i pappret.
+# Högerhandsregeln
+Tummen pekar in i pappret längs slingans eget fält. Fingrarna böjer sig då medurs.
+= Den inducerade strömmen går medurs.
+## 3.206
+? Ökar eller minskar flödet genom slingan? Åt vilket håll måste slingans eget fält då peka?
+# Flödet ut ur pappret minskar
+# Lenz lag: strömmen motverkar flödesändringen
+Strömmen skapar ett fält ut ur pappret.
+# Högerhandsregeln
+Tummen pekar ut ur pappret längs slingans eget fält. Fingrarna böjer sig då moturs.
+= Den inducerade strömmen går moturs.
+## 3.207
+? Ökar eller minskar flödet genom slingan? Åt vilket håll måste slingans eget fält då peka?
+# Flödet in i pappret ökar
+# Lenz lag: strömmen motverkar flödesändringen
+Strömmen skapar ett fält ut ur pappret.
+# Högerhandsregeln
+Tummen pekar ut ur pappret längs slingans eget fält. Fingrarna böjer sig då moturs.
+= Den inducerade strömmen går moturs.
+## 3.208
+? Ökar eller minskar flödet genom slingan? Åt vilket håll måste slingans eget fält då peka?
+# Flödet in i pappret minskar
+# Lenz lag: strömmen motverkar flödesändringen
+Strömmen skapar ett fält in i pappret.
+# Högerhandsregeln
+Tummen pekar in i pappret längs slingans eget fält. Fingrarna böjer sig då medurs.
+= Den inducerade strömmen går medurs.
+## GY25-FY2-EXP-01
+? Vilken variabel ändrar Adam, och vilken mäts? Vad mer kan påverka spänningen?
+# Variabeln som ändras och variabeln som mäts
+Adam ändrar magnetens fart och mäter den största inducerade spänningen.
+# Variabler som hålls konstanta
+Magneten, spolen och antalet varv ska vara desamma. Magneten ska också röra sig längs samma bana och åt samma håll.
+# Tillförlitlighet
+Farten mäts nära spolen, till exempel med fotoceller, i stället för att uppskattas. Flera mätningar vid varje fart ger ett medelvärde och visar hur stor spridningen är. Ett diagram visar sedan hur spänningen beror på farten.
+= Magneten, spolen, antalet varv och magnetens bana hålls konstanta. Försöket blir mer tillförlitligt om farten mäts nära spolen och varje mätning upprepas flera gånger.
+## 3.492
+? Hur beror flödet på flödestätheten och arean?
+# Magnetiskt flöde vinkelrätt mot ytan: \(\Phi=BA\)
+$ \Phi=0,40\cdot0,050=0,020~Wb
+= Flödet genom slingan är 0,020 Wb.
+## 3.493
+? Hur stor är slingans area i kvadratmeter?
+# Kvadratens area: \(A=s^2\)
+$ A=0,10^2=0,010~m^2
+# Magnetiskt flöde vinkelrätt mot ytan: \(\Phi=BA\)
+$ \Phi=0,30\cdot0,010=3,0\cdot10^{-3}~Wb
+= Flödet genom slingan är 3,0·10⁻³ Wb.
+## 3.494
+? Hur beror spänningen på flödesändringen, tiden och antalet varv?
+# Faradays induktionslag: \(|e|=N\dfrac{|\Delta\Phi|}{\Delta t}\)
+$ |e|=200\cdot\frac{3,0\cdot10^{-3}}{0,10}=6,0~V
+= Spänningen i spolen är 6,0 V.
+## 3.495
+? Hur mycket ändras flödet på en sekund? Hur många varv har slingan?
+# Faradays induktionslag: \(|e|=N\dfrac{|\Delta\Phi|}{\Delta t}\)
+Slingan har ett varv, så \(N=1\).
+$ |e|=\frac{0,020}{0,50}=0,040~V
+= Den inducerade spänningen är 0,040 V.
+## 3.496
+? Den inducerade strömmen motverkar magnetens rörelse. Ska spolen då stöta bort eller dra till sig magneten?
+# Lenz lag: strömmen motverkar flödesändringen
+Magneten närmar sig, så spolen stöter bort den.
+# Lika poler stöter bort varandra
+Magnetens nordpol är närmast spolen.
+= Spolens ände närmast magneten blir en nordpol.
+## 3.497
+? Vad måste hända med flödet för att en spänning ska induceras?
+# En ström induceras bara när flödet ändras
+Magneten ligger stilla, så flödet genom spolen är konstant.
+= Nej, det induceras ingen ström.
+## 3.498
+? Hur beror spänningen på hur snabbt flödet ändras?
+# Faradays induktionslag: \(|e|=N\dfrac{|\Delta\Phi|}{\Delta t}\)
+Flödesändringen är densamma men sker på halva tiden.
+= Spänningen blir dubbelt så stor.
+## 3.499
+? Hur mycket ändras flödet genom ett varv?
+# Flödesändringen: \(\Delta\Phi=A\cdot\Delta B\)
+$ \Delta\Phi=0,020\cdot(0,50-0,10)=8,0\cdot10^{-3}~Wb
+# Faradays induktionslag: \(|e|=N\dfrac{|\Delta\Phi|}{\Delta t}\)
+$ |e|=50\cdot\frac{8,0\cdot10^{-3}}{0,20}=2,0~V
+= Den inducerade spänningen är 2,0 V.
+## 3.528
+? I vilken del av grafen ändras flödet snabbast?
+# Flödet ändras snabbast där grafen är brantast
+Det är när flödet minskar från 4 mWb till noll mellan 2,0 s och 2,5 s.
+# Faradays induktionslag: \(|e|=N\dfrac{|\Delta\Phi|}{\Delta t}\)
+$ |e|=50\cdot\frac{4\cdot10^{-3}}{0,50}=0,40~V
+= Den största inducerade spänningen är 0,40 V.
+## 3.529
+? Hur stor är flödesändringen genom ett enda varv?
+# Flödesändringen: \(\Delta\Phi=A\cdot\Delta B\)
+$ \Delta\Phi=20\cdot10^{-4}\cdot0,12=2,4\cdot10^{-4}~Wb
+# Faradays induktionslag: \(|e|=N\dfrac{|\Delta\Phi|}{\Delta t}\), lös ut \(N\)
+$ N=\frac{0,60\cdot0,040}{2,4\cdot10^{-4}}=100
+= Spolen har 100 varv.
+## 3.530
+? I vilken ring kan en ström gå hela vägen runt?
+# Den inducerade strömmen bromsar magneten
+Enligt Lenz lag motverkar strömmens magnetfält magnetens rörelse.
+# Springan bryter strömmen
+I ringen med springa kan strömmen inte gå runt. Därför blir bromsningen mycket mindre.
+= Bromskraften märks tydligast vid den hela ringen.
+## 3.531
+? När ändras flödet genom slingan, och när är det konstant?
+# Flödet ändras bara när slingan går in i eller ut ur fältet
+När hela slingan är inne i fältet är flödet konstant, och ingen spänning induceras.
+# Tiden för att passera en gräns: \(t=\dfrac{s}{v}\)
+Slingan är 0,20 m bred.
+$ t=\frac{0,20}{0,50}=0,40~s
+# Slingan passerar två gränser
+$ 2\cdot0,40=0,80~s
+= Spänning induceras under totalt 0,80 s.
+## 3.537
+? Skriv ett uttryck för arean och ett för fältet. När slutar flödet att öka?
+# Arean och fältet som funktioner av tiden
+Höjden är 0,20 m och bredden är \(0,10+0,050t\) meter.
+$ A(t)=0,20(0,10+0,050t)=0,020+0,010t
+$ B(t)=0,80-0,20t
+# Magnetiskt flöde: \(\Phi=BA\)
+$ \Phi(t)=(0,020+0,010t)(0,80-0,20t)
+$ \Phi(t)=0,016+0,0040t-0,0020t^2
+# Strömmen byter riktning när flödet är som störst
+Före maximum ökar flödet och efter maximum minskar det. I maximum är derivatan noll.
+$ \Phi'(t)=0,0040-0,0040t
+$ 0,0040-0,0040t=0
+$ t=1,0
+= Strömmen byter riktning efter 1,0 s.

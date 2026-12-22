@@ -30,6 +30,8 @@ Kvalitetslyftet fas 5, påbörjat 2026-12-22 (Claude Code). 1 471 av 1 928 facit
 | Örsted (`orsted`) | 43 | 2026-12-22 |
 | Laddade partiklar (`laddade_partiklar`) | 80 | 2026-12-22 |
 | Jordens magnetfält (`jordens_magnetfalt`) | 39 | 2026-12-22 |
+| Induktion (`induktion`) | 45 | 2026-12-22 |
+| Induktion i ledare (`induktion_ledare`) | 40 | 2026-12-22 |
 
 ## Ronder
 
@@ -98,6 +100,13 @@ Kvalitetslyftet fas 5, påbörjat 2026-12-22 (Claude Code). 1 471 av 1 928 facit
 - 3.443 och 3.538 hade samma svar som 3.508 och 3.511 och har fått nya tal.
 - Två äldre tester är anpassade till de nya ledtrådarna och facitformatet. Reglerna de kontrollerar gäller fortfarande.
 
+### Rond 9, 2026-12-22
+
+- 3.91 underkände 2,05 m/s, eftersom det rätta svaret var lagrat som 2 med liten tolerans. Det exakta värdet 2,046 är nu inlagt. En sökning i de färdiga områdena hittade inga fler fall.
+- Lenz lag beskrivs likadant i alla facit: ökar eller minskar flödet, åt vilket håll pekar slingans eget fält och vart går strömmen.
+- 3.438 var nästan samma uppgift som 3.421 och har fått ny längd och fart.
+- 3.76, 3.92–3.96 och 3.18 hade en ledtråd som bara räknade upp formler. De har fått egna frågor.
+
 ## Kvar att göra
 
-- 677 facit utan rubriker.
+- 592 facit utan rubriker.

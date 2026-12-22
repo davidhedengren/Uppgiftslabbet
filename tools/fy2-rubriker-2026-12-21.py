@@ -49,6 +49,8 @@ TEXT = {
     '2.523': [('massan 885 g', 'massan 640 g'), ('fjäderkonstanten 184 N/m', 'fjäderkonstanten 125 N/m'), ('farten 2,26 m/s', 'farten 1,45 m/s')],
     # 3.443 och 3.538 hade samma tal som 3.508 respektive samma kvot som 3.511.
     '3.443': [('jordmagnetfältet 50 µT', 'jordmagnetfältet 54 µT'), ('vektor B, 50 mikrotesla', 'vektor B, 54 mikrotesla'), ('B = 50 µT', 'B = 54 µT')],
+    '3.438': [('En 0,50 m lång stav rör sig med farten 4,0 m/s', 'En 0,35 m lång stav rör sig med farten 6,0 m/s')],
+    '3.533': [('utvecklas sammanlagt', 'utvecklas totalt')],
     '3.538': [('vertikala komposanten 48 µT', 'vertikala komposanten 44 µT')],
     '2.524': [('3 600 varv/min', '2 400 varv/min'), ('amplituden 5,00 cm', 'amplituden 4,00 cm')],
 }
@@ -82,6 +84,9 @@ NYA_SVAR = {
     '2.522': [2, sqrt(0.03**2 + 1.8 * 0.64**2 / 250), sqrt(0.64**2 + 250 * 0.03**2 / 1.8)],
     '2.523': [3, 2 * pi * sqrt(0.64 / 125), 1.45 / sqrt(125 / 0.64), 1.45 * sqrt(125 / 0.64)],
     '2.524': [3, 0.04 * 80 * pi, 0.04 * (80 * pi)**2],
+    '3.438': [2, 0.60 * 0.35 * 3.0],
+    # 3.91: rätt svar var avrundat till 2, så 2,05 underkändes.
+    '3.91': [2, 0.012 * 9.82 * 0.25 / (0.80 * 0.15)**2],
     '3.443': [3, 54 * cos(70 * pi / 180)],
     '3.538': [2, atan(44 / 16) * 180 / pi],
     '2.45': [2, 0.64 * 7200**2 / 1.5**2 / 1000],

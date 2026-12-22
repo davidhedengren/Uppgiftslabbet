@@ -1,0 +1,325 @@
+## 3.17
+? Vad händer med laddningarna i staven när den rör sig genom fältet?
+?a Vilka storheter bestämmer spänningen i en ledare som rör sig genom ett magnetfält?
+?b Vilken kraft verkar på laddningar som rör sig genom ett magnetfält?
+a)
+# Inducerad spänning i en rörlig ledare: \(e=Blv\)
+$ e=0,75\cdot0,40\cdot6,0=1,8~V
+= Spänningen mellan stavens ändar är 1,8 V.
+b)
+# Laddningarna rör sig med staven genom fältet
+Då verkar en magnetisk kraft på dem längs staven. Elektronerna samlas i ena änden, och den andra änden får ett underskott.
+# Separationen upphör när krafterna är lika stora
+Den elektriska kraften mellan ändarna växer tills den är lika stor som den magnetiska.
+= Den magnetiska kraften driver elektronerna mot stavens ena ände.
+## 3.18
+? Vilken del av slingan ger en inducerad spänning? Vilken kraft verkar på en ledare med ström i ett magnetfält?
+?a Hur stor spänning induceras i den sida som är kvar i fältet?
+?b Hur stor ström går genom slingan? Vilken kraft verkar på en ledare med ström i ett magnetfält?
+?c Hur stor är dragkraften när farten är konstant? Hur räknar man ut effekt ur kraft och fart?
+# Inducerad spänning i sidan som är kvar i fältet: \(e=Blv\)
+$ e=0,60\cdot0,20\cdot1,5=0,18~V
+# Ohms lag: \(U=RI\), lös ut \(I\)
+$ I=\frac{0,18}{0,80}=0,225~A
+a)
+= Strömmen i slingan är 0,23 A.
+b)
+# Kraften på en ledare vinkelrätt mot fältet: \(F=BIl\)
+$ F=0,60\cdot0,225\cdot0,20=0,027~N
+= Bromskraften är 0,027 N.
+c)
+# Kraften på en ledare vinkelrätt mot fältet: \(F=BIl\)
+$ F=0,60\cdot0,225\cdot0,20=0,027~N
+# Mekanisk effekt: \(P=Fv\)
+Farten är konstant, så dragkraften är lika stor som bromskraften.
+$ P=0,027\cdot1,5=0,0405~W
+# Elektrisk effekt: \(P=RI^2\)
+$ P=0,80\cdot0,225^2=0,0405~W
+= Båda effekterna är 0,041 W.
+## 3.88
+? Hur stor spänning induceras i staven? Hur stor är dragkraften när farten är konstant?
+# Inducerad spänning i en rörlig ledare: \(e=Blv\)
+$ e=0,55\cdot0,30\cdot4,0=0,66~V
+# Ohms lag: \(U=RI\), lös ut \(I\)
+$ I=\frac{0,66}{1,5}=0,44~A
+# Elektrisk effekt: \(P=UI\)
+$ P=0,66\cdot0,44\approx0,29~W
+# Kraften på en ledare vinkelrätt mot fältet: \(F=BIl\)
+Farten är konstant, så dragkraften är lika stor som den magnetiska bromskraften.
+$ F=0,55\cdot0,44\cdot0,30=0,0726~N
+# Mekanisk effekt: \(P=Fv\)
+$ P=0,0726\cdot4,0\approx0,29~W
+= Spänningen är 0,66 V, strömmen 0,44 A och effekten 0,29 W. Den mekaniska effekten är lika stor, 0,29 W.
+## 3.91
+? Hur stor ström går genom slingan vid farten v? Vilka två krafter är lika stora vid gränsfarten?
+# Inducerad spänning i den övre sidan: \(e=Blv\)
+Bara den övre sidan är kvar i fältet och ger en spänning.
+# Ohms lag: \(U=RI\), lös ut \(I\)
+$ I=\frac{Blv}{R}
+# Kraften på den övre sidan: \(F=BIl\)
+$ F=B\cdot\frac{Blv}{R}\cdot l=\frac{B^2l^2v}{R}
+# Vid gränsfarten är krafterna lika stora: \(F_{\text{upp}}=F_{\text{ned}}\)
+$ \frac{B^2l^2v}{R}=mg
+$ v=\frac{mgR}{B^2l^2}
+# Sätt in värdena
+$ v=\frac{0,012\cdot9,82\cdot0,25}{0,80^2\cdot0,15^2}\approx2,05~m/s
+= Gränsfarten är 2,0 m/s.
+## 3.133
+? Vilka tre storheter bestämmer spänningen i en rörlig ledare?
+# Inducerad spänning i en rörlig ledare: \(e=Blv\)
+$ e=0,8\cdot0,25\cdot3=0,6~V
+= Den inducerade spänningen är 0,6 V.
+## 3.134
+? Vilka tre storheter bestämmer spänningen i en rörlig ledare?
+# Inducerad spänning i en rörlig ledare: \(e=Blv\)
+$ e=0,45\cdot0,4\cdot5=0,9~V
+= Den inducerade spänningen är 0,9 V.
+## 3.416
+? Hur stor spänning induceras i staven? Vad ger den för ström i kretsen?
+# Inducerad spänning i en rörlig ledare: \(e=Blv\)
+$ e=0,80\cdot0,25\cdot2,5=0,50~V
+# Ohms lag: \(U=RI\), lös ut \(I\)
+$ I=\frac{0,50}{2,0}=0,25~A
+= Strömmen genom motståndet är 0,25 A.
+## 3.417
+? Vilka storheter bestämmer spänningen i en rörlig ledare? Vilken av dem är okänd?
+# Inducerad spänning i en rörlig ledare: \(e=Blv\), lös ut \(v\)
+$ v=\frac{1,2}{0,40\cdot0,60}=5,0~m/s
+= Farten måste vara 5,0 m/s.
+## 3.418
+? Vingen är en ledare som rör sig genom fältet. Vilken komponent av fältet är vinkelrät mot både vingen och hastigheten?
+# Inducerad spänning i en rörlig ledare: \(e=Blv\)
+Bara fältets vertikala komponent är vinkelrät mot både vingen och hastigheten.
+$ e=45\cdot10^{-6}\cdot34\cdot250\approx0,38~V
+= Spänningen mellan vingspetsarna är 0,38 V.
+## 3.419
+? Ökar eller minskar flödet genom kretsen när staven rör sig åt höger?
+# Flödet in i pappret ökar
+Kretsens area blir större när staven rör sig åt höger.
+# Lenz lag: strömmen motverkar flödesändringen
+Strömmen skapar ett fält ut ur pappret inne i kretsen. Högerhandsregeln ger då en ström moturs. Staven är kretsens högra sida, så strömmen går uppåt i den.
+= Strömmen går uppåt i staven.
+## 3.420
+? Hur stor ström går genom staven? Vilken kraft verkar på en ledare med ström i ett magnetfält?
+# Inducerad spänning i en rörlig ledare: \(e=Blv\)
+$ e=0,50\cdot0,40\cdot3,0=0,60~V
+# Ohms lag: \(U=RI\), lös ut \(I\)
+$ I=\frac{0,60}{1,2}=0,50~A
+# Kraften på en ledare vinkelrätt mot fältet: \(F=BIl\)
+$ F=0,50\cdot0,50\cdot0,40=0,10~N
+= Den magnetiska kraften på staven är 0,10 N.
+## 3.421
+? Vilken del av hastigheten är vinkelrät mot magnetfältet?
+# Bara den del av hastigheten som är vinkelrät mot fältet bidrar
+$ v_{\text{vinkelrätt}}=4,0\cdot\sin30^\circ=2,0~m/s
+# Inducerad spänning i en rörlig ledare: \(e=Blv\)
+$ e=0,80\cdot0,50\cdot2,0=0,80~V
+= Spänningen mellan ledarens ändar är 0,80 V.
+## 3.422
+? Vad gäller för krafterna på staven när farten inte längre ändras?
+# Konstant fart: dragkraften är lika stor som bromskraften \(F=BIl\), lös ut \(I\)
+$ I=\frac{0,30}{0,60\cdot0,50}=1,0~A
+# Ohms lag: \(U=RI\)
+$ U=1,5\cdot1,0=1,5~V
+# Inducerad spänning i en rörlig ledare: \(e=Blv\), lös ut \(v\)
+$ v=\frac{1,5}{0,60\cdot0,50}=5,0~m/s
+= Stavens konstanta fart är 5,0 m/s.
+## 3.435
+? Åt vilket håll verkar kraften på en positiv laddning som följer med staven?
+# Högerhandsregeln för en positiv laddning
+Tummen pekar åt höger längs hastigheten och fingrarna in i pappret längs fältet. Handflatan är då vänd uppåt.
+# Elektronerna drivs nedåt
+De samlas vid Q, och P får ett underskott av elektroner.
+= Den övre änden P blir positiv.
+## 3.436
+? Vad motsvarar lutningen i grafen?
+# Inducerad spänning i en rörlig ledare: \(e=Blv\)
+Spänningen är proportionell mot farten. Lutningen är \(Bl\).
+# Avläs lutningen
+$ k=\frac{2,0}{10}=0,20
+# Flödestätheten: \(k=Bl\), lös ut \(B\)
+$ B=\frac{0,20}{0,40}=0,50~T
+= Flödestätheten är 0,50 T.
+## 3.437
+? Påverkas en laddning som rör sig längs fältlinjerna av någon magnetisk kraft?
+# Ingen magnetisk kraft på laddningarna
+Laddningarna i staven rör sig parallellt med fältet. Då verkar ingen magnetisk kraft på dem, och de separeras inte.
+= Spänningen är 0 V.
+## 3.438
+? Vilken del av hastigheten är vinkelrät mot magnetfältet?
+# Bara den del av hastigheten som är vinkelrät mot fältet bidrar
+$ v_{\text{vinkelrätt}}=6,0\cdot\sin30^\circ=3,0~m/s
+# Inducerad spänning i en rörlig ledare: \(e=Blv\)
+$ e=0,60\cdot0,35\cdot3,0=0,63~V
+= Den inducerade spänningen är 0,63 V.
+## 3.439
+? Hur stor spänning induceras i staven? Hur stor ström ger den genom motståndet?
+# Inducerad spänning i en rörlig ledare: \(e=Blv\)
+$ e=0,50\cdot0,40\cdot5,0=1,0~V
+# Ohms lag: \(U=RI\), lös ut \(I\)
+$ I=\frac{1,0}{2,0}=0,50~A
+# Elektrisk effekt: \(P=UI\)
+$ P=1,0\cdot0,50=0,50~W
+= Effekten i motståndet är 0,50 W.
+## 3.440
+? Vilken del av jordens magnetfält är vinkelrät mot både axeln och rörelsen?
+# Inducerad spänning i en rörlig ledare: \(e=Blv\)
+Hjulaxeln är en ledare som rör sig vinkelrätt mot fältets vertikala komponent.
+$ e=40\cdot10^{-6}\cdot1,435\cdot30\approx1,7\cdot10^{-3}~V
+= Spänningen mellan rälerna är 1,7 mV.
+## 3.500
+? Vilka tre storheter bestämmer spänningen i en rörlig ledare?
+# Inducerad spänning i en rörlig ledare: \(e=Blv\)
+$ e=0,50\cdot0,20\cdot3,0=0,30~V
+= Spänningen i staven är 0,30 V.
+## 3.501
+? Vilken komponent av fältet är vinkelrät mot både vingen och hastigheten?
+# Inducerad spänning i en rörlig ledare: \(e=Blv\)
+Längden är hela vingbredden.
+$ e=4,5\cdot10^{-5}\cdot30\cdot250\approx0,34~V
+= Spänningen mellan vingspetsarna är 0,34 V.
+## 3.502
+? Vilka storheter bestämmer spänningen i en rörlig ledare? Vilken av dem är okänd?
+# Inducerad spänning i en rörlig ledare: \(e=Blv\), lös ut \(v\)
+$ v=\frac{0,12}{0,40\cdot0,15}=2,0~m/s
+= Staven rör sig med farten 2,0 m/s.
+## 3.503
+? Vilket samband finns mellan spänning, resistans och ström?
+# Ohms lag: \(U=RI\), lös ut \(I\)
+$ I=\frac{0,60}{3,0}=0,20~A
+= Strömmen i kretsen är 0,20 A.
+## 3.504
+? Påverkas en laddning som rör sig längs fältlinjerna av någon magnetisk kraft?
+# Ingen magnetisk kraft på laddningarna
+Staven rör sig parallellt med fältet. Laddningarna i den separeras därför inte.
+= Nej, ingen spänning induceras.
+## 3.505
+? Hur beror spänningen på farten?
+# Spänningen är proportionell mot farten: \(e=Blv\)
+Dubbelt så stor fart ger dubbelt så stor spänning.
+$ e=2\cdot0,25=0,50~V
+= Den inducerade spänningen blir 0,50 V.
+## 3.507
+? Vad händer med flödet genom spolen när magneten roterar?
+# Flödet genom spolen ändras hela tiden
+Magneten roterar bredvid spolen. När flödet ändras induceras en spänning.
+= Fenomenet är elektromagnetisk induktion.
+## 3.516
+? Vilka storheter bestämmer spänningen i en rörlig ledare? Vilken av dem är okänd?
+# Inducerad spänning i en rörlig ledare: \(e=Blv\), lös ut \(l\)
+$ l=\frac{0,18}{0,40\cdot3,0}=0,15~m
+= Staven är 15 cm lång.
+## 3.517
+? Vilka storheter bestämmer spänningen i en rörlig ledare? Vilket värdepar i tabellen kan du använda?
+# Välj ett värdepar ur tabellen
+Vid farten 2,0 m/s är spänningen 100 mV, alltså 0,100 V.
+# Inducerad spänning i en rörlig ledare: \(e=Blv\), lös ut \(B\)
+$ B=\frac{0,100}{0,25\cdot2,0}=0,20~T
+= Flödestätheten är 0,20 T.
+## 3.518
+? Vilka storheter bestämmer spänningen i en rörlig ledare?
+# Inducerad spänning i en rörlig ledare: \(e=Blv\)
+Fältet, stavens längd och farten är oförändrade. Resistansen påverkar bara strömmen, som halveras.
+= Den inducerade spänningen är oförändrad.
+## 3.519
+? Vilken fart har staven efter 3,0 s?
+# Avläs farten i grafen
+Efter 3,0 s är farten 3,0 m/s.
+# Inducerad spänning i en rörlig ledare: \(e=Blv\)
+$ e=0,30\cdot0,40\cdot3,0=0,36~V
+= Spänningen efter 3,0 s är 0,36 V.
+## 3.520
+? Vilka farter motsvarar spänningen i början och i slutet?
+# Inducerad spänning i en rörlig ledare: \(e=Blv\), lös ut \(v\)
+$ v_1=\frac{0,12}{0,50\cdot0,30}=0,80~m/s
+$ v_2=\frac{0,36}{0,50\cdot0,30}=2,4~m/s
+# Acceleration: \(a=\dfrac{\Delta v}{\Delta t}\)
+$ a=\frac{2,4-0,80}{0,40}=4,0~m/s^2
+= Stavens acceleration är 4,0 m/s².
+## 3.522
+? Ändras flödet genom slingan när den flyttas?
+# En ström induceras bara när flödet ändras
+Slingans area, dess riktning och fältet är oförändrade. Då är flödet konstant.
+= Nej, flödet genom slingan är konstant.
+## 3.523
+? Vilken del av staven påverkas av magnetfältet?
+# Inducerad spänning i en rörlig ledare: \(e=Blv\)
+Bara de 12 cm som är inne i fältet bidrar.
+$ e=0,60\cdot0,12\cdot2,5=0,18~V
+= Spänningen mellan P och Q är 0,18 V.
+## 3.524
+? Vart tar arbetet vägen när farten är konstant?
+# Arbetet blir värme i kretsen
+Farten är konstant, så rörelseenergin ändras inte.
+# Inducerad spänning i en rörlig ledare: \(e=Blv\)
+$ e=0,80\cdot0,50\cdot3,0=1,2~V
+# Ohms lag: \(U=RI\), lös ut \(I\)
+$ I=\frac{1,2}{2,0}=0,60~A
+# Elektrisk energi: \(W=UIt\)
+$ W=1,2\cdot0,60\cdot4,0\approx2,9~J
+= Det krävs arbetet 2,9 J.
+## 3.525
+? Jämför stavarnas spänningar. Hjälper de varandra eller motverkar de varandra runt kretsen?
+# Inducerad spänning i varje stav: \(e=Blv\)
+$ e_1=0,40\cdot0,25\cdot2,0=0,20~V
+$ e_2=0,40\cdot0,25\cdot5,0=0,50~V
+# Spänningarna motverkar varandra
+Den övre änden blir positiv i båda stavarna.
+$ e=0,50-0,20=0,30~V
+# Ohms lag: \(U=RI\), lös ut \(I\)
+$ I=\frac{0,30}{1,5}=0,20~A
+= Strömmen runt kretsen är 0,20 A.
+## 3.526
+? Vad händer om bara rörelsen vänds? Vad händer om även fältet vänds?
+# Kraften på laddningarna byter riktning två gånger
+Först vänds den när rörelsen vänds. Sedan vänds den tillbaka när fältet vänds.
+# Spänningens storlek: \(e=Blv\)
+Flödestätheten, längden och farten är oförändrade.
+= P är fortfarande positiv och spänningen är lika stor.
+## 3.527
+? Åt vilket håll verkar den magnetiska kraften på laddningarna?
+# Kraften är vinkelrät mot rörelsen
+Staven rör sig i sin egen längdriktning. Kraften på laddningarna verkar därför tvärs över staven, inte mot P eller Q.
+= Nej, det induceras ingen spänning mellan P och Q.
+## 3.532
+? Rita krafterna på vikten och på staven var för sig. Vilken kraft bromsar staven?
+# Kraftekvationen för vikten: \(mg-F_s=ma\), lös ut \(F_s\)
+$ F_s=0,080\cdot(9,82-1,2)=0,6896~N
+# Kraftekvationen för staven: \(F_s-F=Ma\), lös ut \(F\)
+Staven har samma acceleration som vikten. \(F\) är den magnetiska bromskraften.
+$ F=0,6896-0,12\cdot1,2=0,5456~N
+# Kraften på en ledare vinkelrätt mot fältet: \(F=BIl\), lös ut \(I\)
+$ I=\frac{0,5456}{0,60\cdot0,40}\approx2,273~A
+# Inducerad spänning i en rörlig ledare: \(e=Blv\)
+$ e=0,60\cdot0,40\cdot1,8=0,432~V
+# Ohms lag: \(U=RI\), lös ut \(R\)
+$ R=\frac{0,432}{2,273}\approx0,19~\Omega
+= Kretsens resistans är 0,19 Ω.
+## 3.533
+? Vilka magnetiska krafter verkar på stavarna? Vad bevaras för båda stavarna tillsammans?
+# Krafterna på stavarna är lika stora och motsatt riktade
+Strömmen bromsar den högra staven och driver den vänstra. Därför bevaras stavarnas rörelsemängd.
+# Rörelsemängden bevaras: \(m_1v_1+m_2v_2=(m_1+m_2)v\)
+Till slut har stavarna samma fart, och då går det ingen ström.
+$ 0,30\cdot4,0=0,40v
+$ v=\frac{1,2}{0,40}=3,0~m/s
+# Rörelseenergi: \(E_k=\dfrac{mv^2}{2}\)
+$ E_{\text{före}}=\frac{0,30\cdot4,0^2}{2}=2,4~J
+$ E_{\text{efter}}=\frac{0,40\cdot3,0^2}{2}=1,8~J
+# Skillnaden har blivit värme
+$ 2,4-1,8=0,60~J
+= Det utvecklas 0,60 J värme.
+## 3.536
+? Vilken av de två spänningarna är störst? Åt vilket håll går strömmen genom batteriet?
+# Inducerad spänning i en rörlig ledare: \(e=Blv\)
+$ e=0,80\cdot0,50\cdot20=8,0~V
+# Strömmen går in i batteriets pluspol
+Den inducerade spänningen är större än batteriets 6,0 V, så batteriet laddas. Skillnaden driver strömmen genom resistansen.
+$ I=\frac{8,0-6,0}{2,0}=1,0~A
+# Elektrisk effekt: \(P=UI\)
+Arbetet per sekund på staven blir elektrisk effekt i kretsen.
+$ P_{\text{staven}}=8,0\cdot1,0=8,0~W
+$ P_{\text{batteriet}}=6,0\cdot1,0=6,0~W
+# Andelen som lagras
+$ \frac{6,0}{8,0}=0,75
+= 75 % av arbetet lagras i batteriet.

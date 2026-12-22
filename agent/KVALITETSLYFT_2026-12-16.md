@@ -608,3 +608,5 @@ Bilderna visar dagens vy bredvid förslaget. Lokala tester av Uppgiftslabbet e86
 2026-12-22, Claude. Fas 5, [Fy2, rubriker och formler i facit](FY2_RUBRIKER_2026-12-22.md), rond 7. 82 facit om krafter på ledare och fält kring ledare. Inga svar har ändrats. 796 facit i Fy2 återstår.
 
 2026-12-22, Claude. Fas 5, [Fy2, rubriker och formler i facit](FY2_RUBRIKER_2026-12-22.md), rond 8. 119 facit om laddningar i magnetfält och jordens magnetfält. Två kort har fått nya tal och svar. 677 facit i Fy2 återstår.
+
+2026-12-22, Claude. Fas 5, [Fy2, rubriker och formler i facit](FY2_RUBRIKER_2026-12-22.md), rond 9. 85 facit om induktion. Ett kort rättade fel och ett har fått nya tal. 592 facit i Fy2 återstår.
