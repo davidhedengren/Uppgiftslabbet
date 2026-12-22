@@ -1799,4 +1799,24 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `funktionsskrivsatt_rep` 2.422–2.439 och 2.530–2.593.
+Nästa: `funktionsskrivsatt_rep` 2.422–2.439 och 2.530–2.593, se nedan.
+
+## `funktionsskrivsatt_rep`, femte delen: 2.422–2.431
+
+Den här delen omfattar 10 uppgifter (`tools/bygg-fas5-ma2-funktioner-e-2026-12-22.py`).
+
+Vad som var fel:
+- 2.423 var ett stycke utan rubriker.
+- I övriga stod matematiken som vanlig text, med ”vågräta”, ”lodräta” och ”Alltså”.
+- 2.426 hade ⇒.
+
+Vad som ändrades:
+- Facit har steg med rubriker för uppgiften och formler i matematikläge.
+- Delkorten har nya ledtrådar.
+- Graferna är avlästa i figurerna (2.423, 2.425, 2.427, 2.429, 2.430 och 2.431).
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `funktionsskrivsatt_rep` 2.432–2.439 och 2.530–2.593.

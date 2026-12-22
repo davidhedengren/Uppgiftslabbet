@@ -1216,3 +1216,17 @@ test('funktionsskrivsatt_rep (2.408–2.421): rubriker, formler i matematikläge
   }
   assert.match(id('2.419').spelDelar[2].s, /\\frac\{4\}\{3\}/);
 });
+
+test('funktionsskrivsatt_rep (2.422–2.431): rubriker, formler i matematikläge och nya delkortsledtrådar', () => {
+  for (let n = 422; n <= 431; n++) {
+    const x = '2.' + n, q = id(x);
+    assert.equal(q.omr, 'funktionsskrivsatt_rep', x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s + q.t + q.ledtrad, /\\Rightarrow|aligned|[Aa]lltså|vågrät|lodrät/, x);
+    assert.doesNotMatch(q.s + q.ledtrad, /[xy] = −?\d|f\(−?\d\) = /, x);
+    for (const d of q.spelDelar || []) {
+      assert.match(d.s, /facit-rubrik/, x + d.etikett);
+      assert.doesNotMatch(d.ledtrad || '', /[xy] = −?\d|vågrät|lodrät/, x + d.etikett);
+    }
+  }
+});
