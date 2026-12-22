@@ -2028,4 +2028,29 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `andragradsfunktion_graf` 2.1390–2.1421.
+Nästa: `andragradsfunktion_graf` 2.1390–2.1421, se nedan.
+
+## `andragradsfunktion_graf`, fjärde delen: 2.1390–2.1421 (området klart)
+
+Den här delen omfattar 32 kort, varav 12 ändrades (`tools/bygg-fas5-ma2-andragradsfunktion-graf-d-2026-12-22.py`).
+Korten kommer från påfyllnaden 2026-12-08.
+
+Vad som var fel i de tolv korten:
+- Aligned-block med flera rader.
+- `\quad` och ⇒.
+- ”x-axeln” som vanlig text.
+- Tomma rubriker ”Kontroll”.
+
+Vad som ändrades:
+- De tolv korten har nu en räkning per rad.
+- Varje kontroll säger i rubriken vad som kontrolleras.
+
+Orörda: övriga 20 kort.
+
+Ledtrådarna och svaren är oförändrade.
+
+Hela området har 69 uppgifter. Alla har steglista och en rubrik med formel, och inget facit har ⇒, aligned, `\quad`, ”alltså” eller ”Dessutom”.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `fran_graf_till_formel`.

@@ -1339,3 +1339,13 @@ test('andragradsfunktion_graf (2.506–2.759 och 6.03): steg med rubriker, pq i 
   assert.match(id('2.759').s, /k=3\\pm2/);
   assert.match(id('2.734').s, /x\^2-2x\+2m-12=0/);
 });
+
+test('andragradsfunktion_graf (2.1390–2.1421) och hela området', () => {
+  const omr = bank.filter((q) => q.omr === 'andragradsfunktion_graf');
+  assert.equal(omr.length, 69);
+  for (const q of omr) {
+    assert.match(q.s, /facit-steglista/, q.id);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, q.id);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\Leftrightarrow|aligned|\\quad|[Aa]lltså|[Dd]essutom|>Kontroll</, q.id);
+  }
+});
