@@ -4149,3 +4149,5 @@ Fy2, spolar från sidan (2026-12-21). Rita lindningen som spole 1 i 3.97: främr
 2026-12-22. [Fy2 – elektromagnetiska vågor och temperaturstrålning](FY2_STRALNING_2026-12-22.md). Kontrollera både topparnas våglängd och kurvornas gemensamma skala (4.8, 4.59, 4.71). Kontrollera även att beräknad temperatur är rimlig för föremålet (4.477) och att ett exempelavstånd inte kallas minimiavstånd (4.497).
 
 2026-12-22. [Fy2 – fotoner, de Broglie-vågor och atomstruktur](FY2_ATOM_2026-12-22.md). Fotoelektroner lämnar den belysta ytan (4.14–4.15). Rita energinivåerna proportionellt och låt eleven själv hitta möjliga övergångar i ett prov med många atomer (4.527, 4.550). Kontrollera både delkortets text och dess separata frågefält (4.509 b).
+
+2026-12-22. [Fy2 – avståndsmätning och magnituder](FY2_PARALLAX_2026-12-22.md). Ange ytterlägen och korrigering för egenrörelse när en uppmätt förskjutning ska halveras (5.436). Kontrollera att stjärnans och solens magnituder avser samma strålning (5.447).
