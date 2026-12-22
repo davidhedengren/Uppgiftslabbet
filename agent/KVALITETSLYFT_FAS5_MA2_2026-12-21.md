@@ -1866,4 +1866,29 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `andragradsfunktioner` 2.297–2.724 och 6.16.
+Nästa: `andragradsfunktioner` 2.297–2.724 och 6.16, se nedan.
+
+## `andragradsfunktioner`, andra delen: 2.297–2.724 och 6.16
+
+Den här delen omfattar 16 uppgifter (`tools/bygg-fas5-ma2-andragradsfunktioner-b-2026-12-22.py`).
+
+Vad som var fel:
+- Facit var stycken utan rubriker.
+- Hela pq-räkningar stod i ett aligned-block.
+- Rader hade ⇒ och `\quad`.
+- 2.628 hade ”Dessutom” och ”Alltså”.
+
+Vad som ändrades:
+- 2.627 löses nu med kvadratkomplettering. Konstanten som blir kvar är det minsta värdet, och det ger \(a^2+4a-32=0\).
+- 2.627 och 6.16 har nya ledtrådar.
+
+De äldre testernas krav står kvar:
+- pq-formeln med exakt \(p\) och \(q\) i 2.297, 2.302 och 2.303.
+- 2.297b säger inget om det andra nollstället.
+- 6.16 har ingen pq-formel.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `andragradsfunktioner` 2.1159–2.1677.

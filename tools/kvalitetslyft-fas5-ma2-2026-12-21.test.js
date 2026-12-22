@@ -1258,3 +1258,16 @@ test('andragradsfunktioner (2.05–2.296): steg med rubriker, inga aligned-block
   assert.match(id('2.05').spelDelar[1].s, /frac\{b\}\{2a\}/);
   assert.match(id('2.294').s, /a\\gt4/);
 });
+
+test('andragradsfunktioner (2.297–2.724 och 6.16): steg med rubriker, inga ⇒, Dessutom eller Alltså', () => {
+  for (const x of ['2.297', '2.298', '2.299', '2.300', '2.301', '2.302', '2.303', '2.564', '2.567', '2.627', '2.628', '2.629', '2.631', '2.723', '2.724', '6.16']) {
+    const q = id(x);
+    assert.equal(q.omr, 'andragradsfunktioner', x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s + q.ledtrad, /\\Rightarrow|aligned|[Aa]lltså|[Dd]essutom|\\quad/, x);
+    for (const d of q.spelDelar || []) assert.match(d.s, /facit-rubrik/, x + d.etikett);
+  }
+  const f = (a, b) => (x) => x * x + a * x + b;
+  for (const [a, b] of [[4, 3], [-8, 15]]) { assert.equal(f(a, b)(1), 8); assert.equal(f(a, b)(-a / 2), -1); }
+  assert.match(id('2.627').s, /a\^2\+4a-32=0/);
+});
