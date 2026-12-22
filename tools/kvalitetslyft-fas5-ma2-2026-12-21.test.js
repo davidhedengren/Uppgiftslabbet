@@ -2184,3 +2184,15 @@ test('randvinkel_medelpunkt (3.03–3.87): satsen i rubriken, figurer vid diamet
   assert.match(id('3.41').s, /360\^\\circ-b/);
   for (const x of ['3.03', '3.42', '3.78']) assert.match(id(x).spelDelar[1].ledtrad, /\\\(/, x);
 });
+
+test('randvinkel_medelpunkt (3.91–3.208): stegfacit, begreppsfigurer och Thales-figurer', () => {
+  for (const x of ['3.91', '3.92', '3.95', '3.113', '3.114', '3.132', '3.157', '3.158', '3.159', '3.180', '3.208']) {
+    const q = id(x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\q?quad|[Aa]lltså/, x);
+  }
+  for (const x of ['3.91', '3.92', '3.95', '3.113', '3.114', '3.158', '3.159', '3.180', '3.208']) assert.match(id(x).s, /<svg/, x);
+  assert.match(id('3.158').ledtrad, /Thales/);
+  for (const x of ['3.132', '3.180']) assert.match(id(x).spelDelar[1].ledtrad, /\\\(/, x);
+});

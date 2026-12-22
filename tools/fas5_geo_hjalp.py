@@ -337,3 +337,79 @@ def fig_yttervinkel(vA, vB, ytter, inre=None, label='Triangel ABC där sidan BC 
         b += [bage(*C, 18, aCA, 180, GRA), btext(*C, 38, aCA, 180, inre, GRA)]
     b += [tt(A[0], A[1] - 10, 'A', 15), tt(B[0] - 4, B[1] + 20, 'B', 15), tt(C[0], C[1] + 20, 'C', 15)]
     return svg(320, 185, ''.join(b), label)
+
+
+GRO = '#2f855a'
+
+
+def rikt(P, Q):
+    return math.degrees(math.atan2(-(Q[1] - P[1]), Q[0] - P[0])) % 360
+
+
+def vbage(V, P1, P2, r, farg):
+    a1, a2 = rikt(V, P1), rikt(V, P2)
+    if (a2 - a1) % 360 > 180:
+        a1, a2 = a2, a1
+    a2 = a1 + (a2 - a1) % 360  # så att mitten (a1 + a2) / 2 hamnar inne i vinkeln
+    return a1, a2, bage(*V, r, a1, a2, farg, 2.4)
+
+
+def fig_thales(phi, vA=None, vB=None, vM=None, rat=True, label=''):
+    """Cirkel med diametern AB, medelpunkten M och C på cirkeln (medelpunktsvinkeln BMC = phi grader)."""
+    O, r = (150, 126), 95
+    A, B, C = pkt(*O, r, 180), pkt(*O, r, 0), pkt(*O, r, phi)
+    b = [f'<circle cx="{O[0]}" cy="{O[1]}" r="{r}" fill="#edf4f8" stroke="{INK}" stroke-width="2.2"/>',
+         polygon([A, B, C], fill='#d9e8f5', stroke=INK, w=2.4)]
+    if vM:
+        b.append(linje(*O, *C, ORA, 2.4))
+        a1, a2, s = vbage(O, B, C, 20, ORA)
+        b += [s, btext(*O, 36, a1, a2, vM, ORA)]
+    if vA:
+        a1, a2, s = vbage(A, B, C, 44, BLA)
+        b += [s, btext(*A, 60, a1, a2, vA, BLA)]
+    if vB:
+        a1, a2, s = vbage(B, A, C, 34, GRO)
+        b += [s, btext(*B, 56, a1, a2, vB, GRO)]
+    if rat:
+        rCA, rCB = rikt(C, A), rikt(C, B)
+        b.append(ratvinkel(*C, rCB if (rCA - rCB) % 360 == 90 or abs((rCA - rCB) % 360 - 90) < 1 else rCA, 13))
+    b += [prick(*A), prick(*B), prick(*C), prick(*O),
+          tt(A[0] - 14, A[1] + 5, 'A', 16), tt(B[0] + 14, B[1] + 5, 'B', 16),
+          tt(*pkt(*O, r + 16, phi), 'C', 16), tt(O[0], O[1] + 20, 'M', 15)]
+    return svg(300, 245, ''.join(b), label or 'Cirkel med diametern AB och medelpunkten M. Punkten C ligger på cirkeln')
+
+
+def fig_kordafyrhorning():
+    O, r = (178, 125), 92
+    A, B, C, D = (pkt(*O, r, a) for a in (210, 280, 20, 120))
+    b = [f'<circle cx="{O[0]}" cy="{O[1]}" r="{r}" fill="#f6f9fb" stroke="{INK}" stroke-width="1.6"/>',
+         bage(*O, r, 280, 120, BLA, 5), bage(*O, r, 120, 280, ORA, 5),
+         polygon([A, B, C, D], fill='#edf4f8', stroke=INK, w=2.4)]
+    a1, a2, s = vbage(A, B, D, 30, BLA)
+    b.append(s)
+    a1, a2, s = vbage(C, B, D, 30, ORA)
+    b.append(s)
+    b += [prick(*A), prick(*B), prick(*C), prick(*D),
+          tt(*pkt(*O, r + 16, 210), 'A', 16, fill=BLA, bold=True), tt(*pkt(*O, r + 22, 280), 'B', 16),
+          tt(*pkt(*O, r + 16, 20), 'C', 16, fill=ORA, bold=True), tt(*pkt(*O, r + 16, 120), 'D', 16),
+          tt(*pkt(*O, r + 22, 340), 'b', 17, fill=BLA, bold=True, italic=True, halo=True),
+          tt(*pkt(*O, r + 34, 165), '360° − b', 15, fill=ORA, bold=True, halo=True)]
+    return svg(345, 262, ''.join(b), 'Fyrhörningen ABCD inskriven i en cirkel. Bågen BCD (b) ligger mitt emot A och '
+                                     'bågen DAB (360° − b) mitt emot C')
+
+
+def fig_tva_randvinklar(u, v, label='Två randvinklar u och v som står på samma båge AB'):
+    """Cirkel med kordan AB nedtill och två randvinklar, u vid C och v vid D, som står på samma båge AB."""
+    O, r = (150, 120), 95
+    A, B, C, D = (pkt(*O, r, a) for a in (215, 325, 120, 60))
+    b = [f'<circle cx="{O[0]}" cy="{O[1]}" r="{r}" fill="#edf4f8" stroke="{INK}" stroke-width="2.2"/>',
+         bage(*O, r, 215, 325, ORA, 5),
+         linje(*C, *A, BLA, 2.4), linje(*C, *B, BLA, 2.4), linje(*D, *A, GRO, 2.4), linje(*D, *B, GRO, 2.4)]
+    a1, a2, s = vbage(C, A, B, 34, BLA)
+    b += [s, btext(*C, 54, a1, a2, u, BLA)]
+    a1, a2, s = vbage(D, A, B, 34, GRO)
+    b += [s, btext(*D, 54, a1, a2, v, GRO)]
+    b += [prick(*A), prick(*B), prick(*C), prick(*D),
+          tt(*pkt(*O, r + 16, 215), 'A', 16), tt(*pkt(*O, r + 16, 325), 'B', 16),
+          tt(*pkt(*O, r + 16, 120), 'C', 16), tt(*pkt(*O, r + 16, 60), 'D', 16)]
+    return svg(300, 240, ''.join(b), label)

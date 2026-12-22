@@ -3316,4 +3316,20 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och `granska-svg` ger 0 ERROR. Två etikettvarningar i 3.27 är granskade visuellt.
 
-Nästa: `randvinkel_medelpunkt` 3.91–3.208.
+Nästa: `randvinkel_medelpunkt` 3.91–3.208, se nedan.
+
+## `randvinkel_medelpunkt`, andra delen: 3.91–3.208
+
+Den här delen omfattar 11 uppgifter (`tools/bygg-fas5-ma2-randvinkel-b-2026-12-22.py`). Figurfunktionerna `fig_thales` och `fig_kordafyrhorning` är flyttade till `tools/fas5_geo_hjalp.py`, som också har fått `fig_tva_randvinklar`. Första delens skript ger samma resultat som tidigare.
+
+- Begreppsuppgifterna 3.91, 3.92 och 3.95 visar kordan, diametern och bisektrisen med figurer. Facit förklarar också vad de felaktiga alternativen beskriver (radie, tangent och båge).
+- 3.113 får en figur med två randvinklar på samma båge, och 3.114 får figuren med bågarna \(b\) och \(360^\circ-b\).
+- 3.158 hade en ledtråd om medelpunktsvinkeln, fast uppgiften gäller Thales sats. Den har nu en ny ledtråd och en Thales-figur. 3.180 har också fått Thales-figuren.
+- Delkorten i 3.132 och 3.180 får egna delfacit och ledtrådar.
+- 3.208 behåller lösningsfiguren med den markerade bågen \(ABC\).
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och `granska-svg` ger 0 ERROR. Varningarna gäller bisektrisfiguren, som redan används i andra uppgifter, och den markerade bågen i 3.113.
+
+Nästa: `randvinkel_medelpunkt` 3.293–3.382.
