@@ -2224,3 +2224,18 @@ test('randvinkel_medelpunkt (3.414–3.425): stegfacit på nivå 3–5, delfacit
   assert.match(id('3.423').s, /<svg/);
   assert.doesNotMatch(id('3.422').spelDelar[0].s, /85\^\\circ/);
 });
+
+test('randvinkel_medelpunkt (3.500–3.2163): sista delen, området klart', () => {
+  const ids = ['3.500', '3.501', '3.507', '3.511', '3.516', '3.2029', '3.2030', '3.2031', '3.2032', '3.2033', '3.2034',
+    '3.2131', '3.2132', '3.2133', '3.2134', '3.2135', '3.2136', '3.2137', '3.2138', '3.2139', '3.2163'];
+  for (const x of ids) assert.doesNotMatch(id(x).s, /facit-rubrik">(Lös|Kontroll|Kommentar|Randvinkelsatsen|Vinkelsumman)</, x);
+  assert.doesNotMatch(id('3.500').t, /\\q?quad/);
+  for (const x of ['3.501', '3.2032', '3.2034', '3.2135']) assert.match(id(x).s, /<svg/, x);
+  const omr = bank.filter((q) => q.omr === 'randvinkel_medelpunkt');
+  assert.equal(omr.length, 83);
+  for (const q of omr) {
+    assert.match(q.s, /facit-steglista/, q.id);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, q.id);
+    assert.doesNotMatch(q.s, /aligned|gathered|\\q?quad|\\Rightarrow|\\Leftrightarrow|\\Longrightarrow/, q.id);
+  }
+});

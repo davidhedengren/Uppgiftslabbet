@@ -3363,4 +3363,22 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och `granska-svg` ger 0 ERROR. Etikettvarningarna i de nya figurerna är granskade visuellt.
 
-Nästa: `randvinkel_medelpunkt` 3.500–3.2163.
+Nästa: `randvinkel_medelpunkt` 3.500–3.2163, se nedan.
+
+## `randvinkel_medelpunkt`, sjätte delen: 3.500–3.2163
+
+Den här delen omfattar 21 uppgifter (`tools/bygg-fas5-ma2-randvinkel-f-2026-12-22.py`). I 3.500–3.516 var facit löpande text med ⇔-kedjor och \quad. Påfyllnaden 3.2029–3.2163 hade korta rubriker utan matematik, till exempel ”Randvinkelsatsen”, ”Lös” och ”Kommentar”.
+
+- Satsen står i rubriken med uppgiftens vinklar, och varje räkning står på en egen rad.
+- I 3.500 står vinklarna som \((2x+10)^\circ\) i löpande text, som i 3.422. Den gamla uppgiftstexten hade \quad.
+- 3.501 och 3.2034 får Thales-figuren med sidorna utsatta. Där kombineras Thales sats med Pythagoras sats.
+- 3.2032 får figuren med bågarna \(b\) och \(360^\circ-b\), och 3.2135 (vinkelhaken) får Thales-figuren.
+- I 3.516 prövas svaret med motstående vinklar i fyrhörningen \(ABCD\).
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och `granska-svg` ger 0 ERROR.
+
+Området är klart. Alla 83 uppgifter har stegfacit med matematik i rubriken och utan aligned, gathered, quad och pilkedjor, och ett områdestest kontrollerar det.
+
+Nästa: `pythagoras`.
