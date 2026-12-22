@@ -24,8 +24,9 @@ def tal(t):
     t = re.sub(r'\\frac(pi|\d)', r'\\frac{\1}', t)
     t = re.sub(r'(\\frac\{[^{}]*\})(pi|\d)', r'\1{\2}', t)
     t = re.sub(r'(?<=\d)pi', '*pi', t)
-    t = re.sub(r'\\(sin|cos|tan)\s*(\d+)\^\\circ', lambda m: f'{m.group(1)}(radians({m.group(2)}))', t)
+    t = re.sub(r'\\(sin|cos|tan)\s*([\d.]+)\^\\circ', lambda m: f'{m.group(1)}(radians({m.group(2)}))', t)
     t = re.sub(r'\\ln\s*([\d.]+)', r'log(\1)', t)
+    t = re.sub(r'(?<=pi)\s*(?=\\sqrt|\\frac)', '*', t)
     for _ in range(6):
         t = re.sub(r'\\frac\{([^{}]*)\}\{([^{}]*)\}', r'((\1)/(\2))', t)
         t = re.sub(r'\\sqrt\{([^{}]*)\}', r'sqrt(\1)', t)
@@ -35,13 +36,13 @@ def tal(t):
         return None
     try:
         return eval(t.strip(), {'sqrt': math.sqrt, 'log': math.log, 'pi': math.pi, 'sin': math.sin, 'cos': math.cos, 'tan': math.tan, 'radians': math.radians})
-    except (SyntaxError, TypeError, ZeroDivisionError):
+    except (SyntaxError, TypeError, NameError, ZeroDivisionError):
         return None
 
 
 def main():
     fel = antal = 0
-    kurs, omr = (sys.argv[1], sys.argv[2:]) if sys.argv[1:2] in (['ma1'], ['ma3'], ['ma4'], ['matf1']) else ('fy1', sys.argv[1:])
+    kurs, omr = (sys.argv[1], sys.argv[2:]) if sys.argv[1:2] in (['fy2'], ['ma1'], ['ma3'], ['ma4'], ['matf1']) else ('fy1', sys.argv[1:])
     for fil in [os.path.join(HÄR, f'{kurs}-rubriker-{o}-2026-12-21.txt') for o in omr] or sorted(
             glob.glob(os.path.join(HÄR, f'{kurs}-rubriker-*-2026-12-21.txt'))):
         uid = ''

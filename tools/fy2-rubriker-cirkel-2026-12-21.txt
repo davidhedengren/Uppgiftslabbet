@@ -1,0 +1,782 @@
+## 1.1
+? Åt vilket håll skulle vagnen fortsätta om banan plötsligt tog slut? Åt vilket håll ändras hastigheten hela tiden?
+?a Åt vilket håll skulle vagnen fortsätta om banan plötsligt tog slut?
+?b Farten är konstant men hastigheten ändrar riktning. Åt vilket håll sker ändringen?
+a)
+# Hastigheten är riktad längs tangenten
+Hastigheten pekar åt det håll vagnen rör sig just då. Det är alltid vinkelrätt mot radien.
+= Pil A visar hastighetens riktning.
+b)
+# Accelerationen är riktad in mot mitten
+Farten är konstant men hastigheten ändrar riktning. Ändringen sker hela tiden in mot cirkelns mitt.
+Accelerationen är vinkelrät mot hastigheten. Därför ändras riktningen men inte farten.
+= Pil B visar accelerationens riktning.
+## 1.3
+? Hur lång är cirkelns omkrets? Hur får du farten när du vet sträckan och tiden för ett varv?
+?a Vilken sträcka motsvarar ett helt varv?
+?b Hur lång sträcka går personen på ett varv? Hur lång tid tar det?
+a)
+# Cirkelns omkrets: \(s=2\pi r\)
+$ s=2\pi\cdot5,5\approx34,6~m
+= Personen går cirka 35 m på ett varv.
+b)
+# Farten vid konstant fart: \(v=\dfrac{2\pi r}{T}\)
+$ v=\frac{2\pi\cdot5,5}{11}\approx3,14~m/s
+= Farten är cirka 3,1 m/s.
+## 1.4
+? Vilket samband ger centripetalaccelerationen när farten och radien är kända? Hur hör kraft och acceleration ihop?
+?a Vilket samband ger centripetalaccelerationen när farten och radien är kända?
+?b Vilken acceleration har bollen? Hur hör kraft och acceleration ihop?
+a)
+# Centripetalacceleration: \(a_c=\dfrac{v^2}{r}\)
+$ a_c=\frac{7,2^2}{0,60}=86,4~m/s^2
+= Centripetalaccelerationen är cirka 86 m/s².
+b)
+# Bollens centripetalacceleration: \(a_c=\dfrac{v^2}{r}\)
+$ a_c=\frac{7,2^2}{0,60}=86,4~m/s^2
+# Newtons andra lag: \(F_\text{res}=ma_c\)
+$ F_\text{res}=0,18\cdot86,4\approx15,6~N
+= Den resulterande kraften är cirka 16 N, riktad in mot cirkelns mitt.
+## 1.5
+? Vagnarna har samma fart. Hur beror centripetalaccelerationen på radien?
+?a Vad händer med \(\dfrac{v^2}{r}\) när \(r\) blir större men \(v\) är densamma?
+?b Skriv ett uttryck för varje vagns acceleration. Vad blir kvoten mellan dem?
+a)
+# Centripetalacceleration: \(a_c=\dfrac{v^2}{r}\)
+Farten är densamma för båda vagnarna. En mindre radie ger då en större acceleration.
+= Vagn A har störst centripetalacceleration.
+b)
+# Skriv accelerationen för varje vagn
+$ a_A=\frac{v^2}{r}
+$ a_B=\frac{v^2}{2r}
+# Jämför accelerationerna
+$ \frac{a_A}{a_B}=\frac{v^2}{r}\cdot\frac{2r}{v^2}=2
+= Accelerationen är dubbelt så stor för vagn A.
+## 1.6
+? I vilket samband finns fart, radie och centripetalacceleration? Hur löser du ut radien?
+# Centripetalacceleration: \(a_c=\dfrac{v^2}{r}\), lös ut \(r\)
+$ r=\frac{v^2}{a_c}
+$ r=\frac{9,0^2}{3,6}=22,5~m
+= Banans radie är cirka 23 m.
+## 1.7
+? Vilka krafter verkar på bilen? Vilken av dem är vågrät?
+?a Vilka krafter verkar på bilen? Vilken av dem är vågrät?
+?b Vad menas med resulterande kraft? Vilka verkliga krafter kan peka in mot mitten i olika situationer?
+a)
+# Rita ut krafterna på bilen
+Tyngdkraften och normalkraften är lodräta. Friktionskraften från vägen är den enda vågräta kraften in mot kurvans mitt.
+= Friktionskraften från vägen på däcken pekar in mot mitten.
+b)
+# Centripetalkraften är en resulterande kraft
+Centripetalkraft är namnet på den resulterande kraften in mot mitten. I kurvan är det friktionskraften. För en boll i ett snöre är det snörkraften och för en satellit gravitationskraften.
+Rita bara ut de verkliga krafterna. Lägg inte till en extra centripetalkraft.
+= Nej, centripetalkraften är den resulterande kraften in mot mitten.
+## 1.8
+? Hur lång sträcka rör sig punkten under ett varv? Hur många varv hinns med på 60 s?
+?a Hur lång är cirkelns omkrets?
+?b Hur lång sträcka går punkten på ett varv, och med vilken fart?
+?c Hur lång tid tar ett varv? Hur många varv blir det på 60 s?
+a)
+# Cirkelns omkrets: \(s=2\pi r\)
+$ s=2\pi\cdot0,32\approx2,01~m
+= Punkten går cirka 2,0 m på ett varv.
+b)
+# Tid vid konstant fart: \(T=\dfrac{2\pi r}{v}\)
+$ T=\frac{2\pi\cdot0,32}{6,4}\approx0,314~s
+= Ett varv tar cirka 0,31 s.
+c)
+# Tiden för ett varv: \(T=\dfrac{2\pi r}{v}\)
+$ T=\frac{2\pi\cdot0,32}{6,4}\approx0,3142~s
+# Varvtal: antalet varv på 60 s
+$ \frac{60}{0,3142}\approx191
+= Stenen snurrar cirka 190 varv per minut.
+## 1.9
+? Vilka krafter verkar på bilen i krönets högsta punkt? Åt vilket håll ligger cirkelns mitt?
+# Rita ut krafterna på bilen
+Tyngdkraften \(mg\) är riktad nedåt och normalkraften \(F_N\) uppåt. Cirkelns mitt ligger under bilen, så den resulterande kraften är riktad nedåt.
+[F]
+# Newtons andra lag mot mitten: \(mg-F_N=\dfrac{mv^2}{r}\)
+$ F_N=mg-\frac{mv^2}{r}
+$ F_N=1 450\cdot9,82-\frac{1 450\cdot24^2}{85}\approx4 410~N
+Normalkraften är mindre än tyngdkraften. Därför känner man sig lättare på ett krön.
+= Normalkraften är cirka 4,4 kN.
+## 1.10
+? Vilka krafter verkar på passageraren? Åt vilket håll ligger cirkelns mitt när vagnen är i dalens botten?
+?a Vilka krafter verkar på passageraren? Åt vilket håll är den resulterande kraften riktad?
+?b Hur stor är normalkraften i dalens botten? Vilken normalkraft skulle passageraren känna på en plan bana?
+a)
+# Newtons andra lag mot mitten: \(F_N-mg=\dfrac{mv^2}{r}\)
+Cirkelns mitt ligger ovanför passageraren. Den resulterande kraften är riktad uppåt.
+$ F_N=mg+\frac{mv^2}{r}
+$ F_N=65\cdot9,82+\frac{65\cdot18^2}{24}\approx1 516~N
+= Sätet trycker med kraften 1,5 kN.
+b)
+# Normalkraften i dalens botten: \(F_N=mg+\dfrac{mv^2}{r}\)
+$ F_N=65\cdot9,82+\frac{65\cdot18^2}{24}\approx1 516~N
+# Jämför med normalkraften på en plan bana
+På en plan bana är normalkraften lika stor som tyngdkraften.
+$ \frac{F_N}{mg}=\frac{1 516}{65\cdot9,82}\approx2,4
+= Passageraren känner sig cirka 2,4 gånger tyngre än vanligt.
+## 1.11
+? Vilken kraft får bilen att svänga? Hur stor kan den kraften högst bli?
+# Friktionskraften är den resulterande kraften mot mitten
+På en plan väg är \(F_N=mg\). Den största friktionskraften är
+$ F_\mu=\mu F_N=\mu mg
+# Newtons andra lag mot mitten: \(\mu mg=\dfrac{mv^2}{r}\)
+Massan förkortas bort.
+$ v=\sqrt{\mu gr}
+$ v=\sqrt{0,58\cdot9,82\cdot42}\approx15,5~m/s
+# Gör om till km/h
+$ 15,47\cdot3,6\approx55,7~km/h
+= Bilen kan köra i högst cirka 15 m/s, alltså 56 km/h.
+## 1.12
+? Dela upp snörkraften i en lodrät och en vågrät komposant. Vad vet du om accelerationen i de två riktningarna?
+?a Dela upp snörkraften i komposanter. Hur beror cirkelns radie på vinkeln \(\theta\)?
+?b Hur stor är cirkelns radie? Hur långt rör sig lampan på ett varv?
+a)
+# Dela upp snörkraften i komposanter
+Lampan rör sig i ett vågrätt plan. De lodräta krafterna är därför lika stora:
+$ F_s\cos\theta=mg
+Den vågräta komposanten är den resulterande kraften mot mitten:
+$ F_s\sin\theta=m\frac{4\pi^2r}{T^2}
+# Skriv radien med snörets längd: \(r=L\sin\theta\)
+$ \begin{aligned}&F_s\sin\theta=m\frac{4\pi^2L\sin\theta}{T^2}\\&F_s=\frac{4\pi^2mL}{T^2}\end{aligned}
+# Sätt in snörkraften i det lodräta sambandet
+Massan förkortas bort.
+$ \cos\theta=\frac{mg}{F_s}=\frac{gT^2}{4\pi^2L}
+$ \cos\theta=\frac{9,82\cdot1,85^2}{4\pi^2\cdot1,20}\approx0,709
+$ \theta\approx44,8^\circ
+= Vinkeln är cirka 45°.
+b)
+# Vinkeln mot lodlinjen
+Lodrätt gäller \(F_s\cos\theta=mg\) och vågrätt \(F_s\sin\theta=\dfrac{4\pi^2mL\sin\theta}{T^2}\). Det ger
+$ \cos\theta=\frac{gT^2}{4\pi^2L}=\frac{9,82\cdot1,85^2}{4\pi^2\cdot1,20}\approx0,709
+$ \theta\approx44,8^\circ
+# Cirkelns radie: \(r=L\sin\theta\)
+$ r=1,20\cdot\sin44,8^\circ\approx0,846~m
+# Farten vid konstant fart: \(v=\dfrac{2\pi r}{T}\)
+$ v=\frac{2\pi\cdot0,846}{1,85}\approx2,87~m/s
+= Lampans fart är cirka 2,9 m/s.
+## 1.13
+? Från vilken punkt ska banradien mätas? Vilken kraft håller kvar sonden i banan?
+# Banradien mäts från asteroidens mitt
+$ r=260+140=400~km
+I meter är radien \(4,00\cdot10^5\) m.
+# Gravitationskraften är centripetalkraft
+$ \frac{GMm}{r^2}=m\frac{4\pi^2r}{T^2}
+Sondens massa förkortas bort.
+$ T=2\pi\sqrt{\frac{r^3}{GM}}
+$ T=2\pi\sqrt{\frac{(4,00\cdot10^5)^3}{6,67\cdot10^{-11}\cdot2,6\cdot10^{20}}}\approx12 070~s
+# Gör om till timmar
+$ \frac{12 070}{3 600}\approx3,35~h
+= Ett varv tar cirka 3,4 h.
+## 1.14
+? Vilka krafter verkar på vagnen i loopens högsta punkt? Vad händer med normalkraften precis när vagnen håller på att lossna?
+?a Vad är normalkraften precis när vagnen håller på att lossna?
+?b Vilken fart måste vagnen ha högst upp? Vilka energier har den i starten och högst upp i loopen?
+a)
+# I gränsfallet är normalkraften noll
+Då är tyngdkraften den enda kraften mot mitten.
+$ mg=\frac{mv^2}{r}
+$ v=\sqrt{gr}
+$ v=\sqrt{9,82\cdot5,0}\approx7,0~m/s
+= Farten måste vara minst 7,0 m/s.
+b)
+# Den minsta farten högst upp
+I gränsfallet är normalkraften noll. Då är \(mg=\dfrac{mv^2}{r}\), så \(v^2=gr\).
+# Energin bevaras: \(mgh=mg\cdot2r+\dfrac{mv^2}{2}\)
+Loopens högsta punkt ligger \(2r\) över den lägsta. Dela med \(mg\) och sätt in \(v^2=gr\).
+$ h=2r+\frac{v^2}{2g}=2r+\frac{r}{2}=2,5r
+$ h=2,5\cdot5,0=12,5~m
+= Vagnen måste släppas från minst 12,5 m höjd.
+## 1.15
+? Vilken kraft från golvet ger personen centripetalacceleration? Hur beror accelerationen på avståndet till mitten när alla delar har samma omloppstid?
+?a Vilken centripetalacceleration ska personen vid golvet ha? Hur hör den ihop med omloppstiden?
+?b Hur långt från mitten är huvudet? Hur beror accelerationen på avståndet när omloppstiden är densamma?
+a)
+# Normalkraften är centripetalkraft
+Normalkraften är \(0,90mg\), så centripetalaccelerationen vid golvet är
+$ a_c=0,90\cdot9,82\approx8,84~m/s^2
+# Centripetalacceleration: \(a_c=\dfrac{4\pi^2r}{T^2}\), lös ut \(T\)
+$ T=2\pi\sqrt{\frac{r}{a_c}}
+$ T=2\pi\sqrt{\frac{120}{8,84}}\approx23,2~s
+# Varvtal: antalet varv på 60 s
+$ \frac{60}{23,2}\approx2,6
+= Ringen ska snurra cirka 2,6 varv per minut.
+b)
+# Huvudet är närmare mitten
+$ r=120-1,8=118,2~m
+# Accelerationen är proportionell mot radien
+Huvudet och fötterna har samma omloppstid. Enligt \(a_c=\dfrac{4\pi^2r}{T^2}\) är kvoten mellan accelerationerna lika stor som kvoten mellan radierna.
+$ \frac{118,2}{120}=0,985
+Accelerationen är alltså 1,5 % mindre vid huvudet.
+# Beräkna accelerationen vid huvudet
+$ 0,985\cdot0,90\cdot9,82\approx8,7~m/s^2
+= Accelerationen är 8,7 m/s² vid huvudet, 1,5 % mindre än vid fötterna.
+## 1.31
+? Hur många varv är 2 400 varv per minut räknat per sekund? Vilka samband innehåller vinkelhastigheten?
+?a Hur många sekunder går det på en minut?
+?b Hur stor vinkel i radianer motsvarar ett varv? Hur många varv blir det per sekund?
+?c Vilken vinkelhastighet har centrifugen? Hur hör fart och acceleration ihop med vinkelhastighet och radie?
+a)
+# Frekvens är antal varv per sekund
+$ f=\frac{2 400}{60}=40~Hz
+= Rotationsfrekvensen är 40 Hz.
+b)
+# Vinkelhastighet: \(\omega=2\pi f\)
+$ f=\frac{2 400}{60}=40~Hz
+$ \omega=2\pi\cdot40\approx251~rad/s
+= Vinkelhastigheten är 251 rad/s.
+c)
+# Vinkelhastighet: \(\omega=2\pi f\)
+$ \omega=2\pi\cdot\frac{2 400}{60}\approx251,3~rad/s
+# Fart: \(v=\omega r\)
+$ v=251,3\cdot0,18\approx45,2~m/s
+# Centripetalacceleration: \(a_c=\omega^2r\)
+$ a_c=251,3^2\cdot0,18\approx11 370~m/s^2
+# Jämför med tyngdaccelerationen
+$ \frac{11 370}{9,82}\approx1 160
+= Farten är 45 m/s. Accelerationen är cirka 11 000 m/s², vilket är cirka 1 200g.
+## 1.32
+? Båda personerna sitter ihop med samma karusell. Vilken storhet är lika för dem? Vad beror på avståndet till mitten?
+?a Hur lång sträcka går varje person på ett varv?
+?b Vilket samband ger centripetalaccelerationen när omloppstiden och radien är kända?
+?c Omloppstiden är densamma. Hur beror farten och accelerationen på radien?
+a)
+# Farten vid konstant fart: \(v=\dfrac{2\pi r}{T}\)
+$ v_A=\frac{2\pi\cdot2,0}{8,0}\approx1,57~m/s
+$ v_B=\frac{2\pi\cdot5,0}{8,0}\approx3,93~m/s
+= A har farten 1,6 m/s och B har farten 3,9 m/s.
+b)
+# Centripetalacceleration: \(a_c=\dfrac{4\pi^2r}{T^2}\)
+$ a_A=\frac{4\pi^2\cdot2,0}{8,0^2}\approx1,23~m/s^2
+$ a_B=\frac{4\pi^2\cdot5,0}{8,0^2}\approx3,08~m/s^2
+= A har accelerationen 1,2 m/s² och B har 3,1 m/s².
+c)
+# Fart och acceleration är proportionella mot radien
+Omloppstiden \(T\) är densamma i \(v=\dfrac{2\pi r}{T}\) och \(a_c=\dfrac{4\pi^2r}{T^2}\). Båda kvoterna är därför lika med kvoten mellan radierna.
+$ \frac{r_B}{r_A}=\frac{5,0}{2,0}=2,5
+= Både farten och accelerationen är 2,5 gånger större för B.
+## 1.33
+? Vilka två krafter verkar på bilen när friktionen inte behövs? Vilken komposant balanserar tyngdkraften, och vilken pekar in mot kurvans mitt?
+?a Vad vet du om krafterna i lodrät riktning? Vilken komposant pekar in mot kurvans mitt?
+?b Vilken fart har bilen i m/s? Använd sambandet i uppgiften.
+?c Hur stor är vinkeln? Vilken komposant av normalkraften är lika stor som tyngdkraften?
+a)
+# Rita ut normalkraftens komposanter
+[F]
+# Lodrätt är krafterna lika stora
+$ F_N\cos\theta=mg
+# Vågrätt är komposanten centripetalkraft
+$ F_N\sin\theta=\frac{mv^2}{r}
+# Dela det vågräta sambandet med det lodräta
+Normalkraften och massan förkortas bort.
+$ \begin{aligned}&\frac{F_N\sin\theta}{F_N\cos\theta}=\frac{mv^2}{r\cdot mg}\\&\tan\theta=\frac{v^2}{rg}\end{aligned}
+= Komposanterna ger \(\tan\theta=\dfrac{v^2}{rg}\), vilket skulle visas.
+b)
+# Gör om farten till m/s
+$ \frac{72}{3,6}=20~m/s
+# Doseringsvinkel: \(\tan\theta=\dfrac{v^2}{rg}\)
+$ \tan\theta=\frac{20^2}{75\cdot9,82}\approx0,543
+$ \theta\approx28,5^\circ
+= Doseringsvinkeln är cirka 29°.
+c)
+# Doseringsvinkel: \(\tan\theta=\dfrac{v^2}{rg}\)
+Farten är 72 km/h = 20 m/s.
+$ \tan\theta=\frac{20^2}{75\cdot9,82}\approx0,543
+$ \theta\approx28,5^\circ
+# Lodrätt är krafterna lika stora: \(F_N\cos\theta=mg\)
+$ F_N=\frac{mg}{\cos\theta}
+$ F_N=\frac{1 200\cdot9,82}{\cos28,5^\circ}\approx13 400~N
+= Normalkraften är cirka 13 kN.
+## 1.34
+? Bilen svänger och ökar farten samtidigt. Vilken acceleration hör till varje ändring, och hur ligger de mot varandra?
+?a Vilken acceleration beror på att bilen svänger? Vilken beror på att farten ökar?
+?b Vilka två accelerationer har bilen? Vilken vinkel är det mellan dem?
+?c Rita de två accelerationerna som kateter i en rätvinklig triangel. Vilken vinkel söks?
+a)
+# Centripetalacceleration: \(a_c=\dfrac{v^2}{r}\)
+$ a_c=\frac{16^2}{40}=6,4~m/s^2
+# Tangentiell acceleration: fartens ändring per sekund
+Farten ökar med 1,8 m/s varje sekund, så \(a_t=1,8\) m/s².
+= Accelerationen är 6,4 m/s² in mot mitten och 1,8 m/s² framåt.
+b)
+# Accelerationens två komposanter
+$ a_c=\frac{v^2}{r}=\frac{16^2}{40}=6,4~m/s^2
+Den tangentiella accelerationen är \(a_t=1,8\) m/s².
+# Pythagoras sats: \(a=\sqrt{a_c^2+a_t^2}\)
+Komposanterna är vinkelräta mot varandra.
+$ a=\sqrt{6,4^2+1,8^2}\approx6,65~m/s^2
+= Accelerationen är cirka 6,6 m/s².
+c)
+# Accelerationens två komposanter
+$ a_c=\frac{v^2}{r}=\frac{16^2}{40}=6,4~m/s^2
+Den tangentiella accelerationen är \(a_t=1,8\) m/s².
+# Vinkeln från riktningen mot mitten: \(\tan\alpha=\dfrac{a_t}{a_c}\)
+$ \tan\alpha=\frac{1,8}{6,4}\approx0,281
+$ \alpha\approx15,7^\circ
+= Accelerationen är riktad cirka 16° framåt från riktningen mot mitten.
+## 1.35
+? Vilka krafter verkar på personen? Vilken av dem är vågrät, och vilken balanserar tyngdkraften?
+?a Vilka krafter verkar på personen? Vilken pekar in mot mitten och vilken pekar uppåt?
+?b Hur stor kan friktionskraften högst vara? Hur hör normalkraften ihop med vinkelhastigheten?
+?c Hur många varv per sekund motsvarar vinkelhastigheten? Vad är friktionskraften lika stor som?
+a)
+# Rita ut krafterna på personen
+Väggens normalkraft pekar in mot mitten. Tyngdkraften pekar nedåt och friktionskraften från väggen uppåt.
+= Normalkraften ger centripetalaccelerationen. Friktionskraften håller personen uppe.
+b)
+# Lodrätt är krafterna lika stora
+I gränsfallet är friktionskraften så stor som möjligt.
+$ \mu F_N=mg
+# Normalkraften är centripetalkraft: \(F_N=m\omega^2r\)
+$ \mu m\omega^2r=mg
+Massan förkortas bort.
+$ \omega=\sqrt{\frac{g}{\mu r}}
+$ \omega=\sqrt{\frac{9,82}{0,40\cdot3,2}}\approx2,77~rad/s
+= Vinkelhastigheten måste vara minst 2,8 rad/s.
+c)
+# Den minsta vinkelhastigheten
+I gränsfallet är \(\mu F_N=mg\) och \(F_N=m\omega^2r\). Det ger
+$ \omega=\sqrt{\frac{g}{\mu r}}=\sqrt{\frac{9,82}{0,40\cdot3,2}}\approx2,77~rad/s
+# Varvtal: ett varv är \(2\pi\) radianer
+$ \frac{2,77}{2\pi}\cdot60\approx26,5
+# Normalkraften i gränsfallet: \(\mu F_N=mg\)
+$ F_N=\frac{62\cdot9,82}{0,40}\approx1 520~N
+= Varvtalet är cirka 26 varv/min och normalkraften cirka 1,5 kN.
+## 1.36
+? Vilka krafter verkar på vagnen i de två punkterna? Åt vilket håll ligger cirkelns mitt i varje punkt?
+?a Åt vilket håll ligger cirkelns mitt när vagnen är längst ned?
+?b Hur mycket högre är den högsta punkten än den lägsta? Vad händer med rörelseenergin?
+?c Vilken fart har vagnen högst upp? Åt vilket håll verkar normalkraften där?
+?d Vad är normalkraften högst upp i gränsfallet? Hur hör farten där ihop med farten i botten?
+a)
+# Newtons andra lag mot mitten: \(F_N-mg=\dfrac{mv^2}{r}\)
+Cirkelns mitt ligger ovanför vagnen.
+$ F_N=mg+\frac{mv^2}{r}
+$ F_N=250\cdot9,82+\frac{250\cdot11,2^2}{2,5}\approx15 000~N
+= Normalkraften är cirka 15 kN.
+b)
+# Energin bevaras: \(\dfrac{mv_1^2}{2}=\dfrac{mv_2^2}{2}+mg\cdot2r\)
+Den högsta punkten ligger \(2r\) över den lägsta. Massan förkortas bort.
+$ v_2^2=v_1^2-4gr
+$ v_2^2=11,2^2-4\cdot9,82\cdot2,5=27,24
+$ v_2=\sqrt{27,24}\approx5,22~m/s
+= Farten är cirka 5,2 m/s.
+c)
+# Farten högst upp
+Energin bevaras: \(\dfrac{mv_1^2}{2}=\dfrac{mv_2^2}{2}+mg\cdot2r\).
+$ v_2^2=v_1^2-4gr=11,2^2-4\cdot9,82\cdot2,5=27,24
+# Newtons andra lag mot mitten: \(F_N+mg=\dfrac{mv_2^2}{r}\)
+Högst upp pekar både normalkraften och tyngdkraften mot mitten.
+$ F_N=\frac{250\cdot27,24}{2,5}-250\cdot9,82=269~N
+Banan trycker fortfarande på vagnen, eftersom normalkraften är större än noll.
+= Normalkraften är cirka 270 N. Vagnen behåller kontakten med banan.
+d)
+# I gränsfallet är normalkraften noll högst upp
+Då är tyngdkraften den enda kraften mot mitten: \(mg=\dfrac{mv_2^2}{r}\).
+$ v_2^2=gr
+# Energin bevaras: \(v_1^2=v_2^2+4gr\)
+$ v_1^2=gr+4gr=5gr
+$ v_1=\sqrt{5\cdot9,82\cdot2,5}\approx11,1~m/s
+= Farten i botten måste vara minst 11,1 m/s.
+## 2.43
+? Dela upp snörkraften i en lodrät och en vågrät komposant. Hur beror cirkelns radie på snörets längd och vinkeln?
+# Dela upp snörkraften i komposanter
+Lodrätt är krafterna lika stora:
+$ F_s\cos\theta=mg
+Den vågräta komposanten är centripetalkraft. Radien är \(r=L\sin\theta\).
+$ F_s\sin\theta=m\frac{4\pi^2L\sin\theta}{T^2}
+Dela båda leden med \(\sin\theta\).
+$ F_s=\frac{4\pi^2mL}{T^2}
+# Sätt in snörkraften i det lodräta sambandet
+Massan förkortas bort.
+$ \frac{4\pi^2L\cos\theta}{T^2}=g
+$ T=2\pi\sqrt{\frac{L\cos\theta}{g}}
+$ T=2\pi\sqrt{\frac{0,75\cdot\cos30^\circ}{9,82}}\approx1,62~s
+= Omloppstiden är cirka 1,6 s.
+## 1.80
+? Vilka krafter verkar på vattnet högst upp? Åt vilket håll ligger cirkelns mitt när hinken är längst ned?
+?a Hur stor är kraften mellan vattnet och hinkens botten i gränsfallet?
+?b Åt vilket håll är den resulterande kraften riktad längst ned?
+a)
+# I gränsfallet trycker vattnet inte mot hinkens botten
+Då är tyngdkraften den enda kraften mot mitten.
+$ mg=\frac{mv^2}{r}
+$ v=\sqrt{gr}
+$ v=\sqrt{9,82\cdot0,90}\approx2,97~m/s
+= Farten måste vara minst 3,0 m/s.
+b)
+# Newtons andra lag mot mitten: \(F-mg=\dfrac{mv^2}{r}\)
+Längst ned ligger cirkelns mitt ovanför hinken. Handens kraft \(F\) måste därför vara större än tyngdkraften.
+$ F=mg+\frac{mv^2}{r}
+$ F=1,8\cdot9,82+\frac{1,8\cdot4,0^2}{0,90}\approx49,7~N
+= Handen drar i hinken med kraften 50 N.
+## 1.81
+? Vad händer med normalkraften när bilen lättar? Vilken kraft är då ensam centripetalkraft?
+# Bilen lättar när normalkraften är noll
+Då är tyngdkraften den enda kraften mot mitten.
+$ mg=\frac{mv^2}{r}
+Massan förkortas bort. En lastbil lättar alltså vid samma fart som en personbil.
+$ v=\sqrt{gr}
+$ v=\sqrt{9,82\cdot45}\approx21,0~m/s
+# Gör om till km/h
+$ 21,02\cdot3,6\approx75,7~km/h
+= Bilen lättar vid 21 m/s, alltså 76 km/h.
+## 1.82
+? Snöret, lodlinjen och cirkelns radie bildar en rätvinklig triangel. Vilken sida är hypotenusa?
+# Rita en rätvinklig triangel
+Snöret är hypotenusa. Radien är motstående katet till vinkeln 20° och höjden \(h\) under upphängningspunkten är närliggande katet.
+# Radien: \(r=L\sin\theta\)
+$ r=0,80\cdot\sin20^\circ\approx0,27~m
+# Höjden: \(h=L\cos\theta\)
+$ h=0,80\cdot\cos20^\circ\approx0,75~m
+= Radien är 0,27 m. Kulan är 0,75 m under upphängningspunkten.
+## 1.83
+? Vilka krafter verkar på bilen när ingen friktion behövs? Vad blir sambandet mellan vinkeln, farten och radien?
+# Dela upp normalkraften i komposanter
+Lodrätt är krafterna lika stora. Vågrätt är komposanten centripetalkraft.
+$ F_N\cos\theta=mg
+$ F_N\sin\theta=\frac{mv^2}{r}
+# Dela det vågräta sambandet med det lodräta
+$ \tan\theta=\frac{v^2}{rg}
+$ \tan\theta=\frac{15^2}{50\cdot9,82}\approx0,458
+$ \theta\approx24,6^\circ
+= Doseringsvinkeln är cirka 25°.
+## 1.84
+# Rita ut krafterna på bilen
+Tyngdkraften \(mg\) är riktad nedåt. Normalkraften \(F_N\) är vinkelrät mot vägen. När vägen lutar vinkeln \(\theta\) från vågrätt lutar normalkraften samma vinkel från lodrätt.
+[F]
+# Lodrätt är krafterna lika stora
+$ F_N\cos\theta=mg
+# Vågrätt är komposanten centripetalkraft
+$ F_N\sin\theta=\frac{mv^2}{r}
+# Dela det vågräta sambandet med det lodräta
+Normalkraften och massan förkortas bort.
+$ \begin{aligned}&\frac{F_N\sin\theta}{F_N\cos\theta}=\frac{mv^2}{r\cdot mg}\\&\tan\theta=\frac{v^2}{rg}\end{aligned}
+# Beräkna vinkeln
+$ \tan\theta=\frac{24^2}{80\cdot9,82}\approx0,733
+$ \theta\approx36,2^\circ
+= Vägen ska luta cirka 36,2°.
+## 1.85
+? Dela upp normalkraften i komposanter. Vilket samband får du mellan vinkeln, farten och radien?
+# Dela upp normalkraften i komposanter
+Lodrätt är krafterna lika stora. Vågrätt är komposanten centripetalkraft.
+$ F_N\cos\theta=mg
+$ F_N\sin\theta=\frac{mv^2}{r}
+# Dela det vågräta sambandet med det lodräta
+$ \tan\theta=\frac{v^2}{rg}
+# Lös ut farten
+$ v=\sqrt{rg\tan\theta}
+$ v=\sqrt{60\cdot9,82\cdot\tan12^\circ}\approx11,2~m/s
+= Bilen ska ha farten 11 m/s.
+## 1.86
+? Vilket samband ger centripetalaccelerationen när farten och radien är kända?
+# Centripetalacceleration: \(a_c=\dfrac{v^2}{r}\)
+$ a_c=\frac{7,5^2}{5,0}\approx11,3~m/s^2
+= Centripetalaccelerationen är cirka 11 m/s².
+## 1.87
+? Vilket samband ger centripetalaccelerationen när farten och radien är kända?
+# Centripetalacceleration: \(a_c=\dfrac{v^2}{r}\)
+$ a_c=\frac{32^2}{2,4}\approx427~m/s^2
+= Centripetalaccelerationen är cirka 430 m/s².
+## 1.88
+? Hur lång sträcka rör sig kapseln under ett varv?
+# Farten vid konstant fart: \(v=\dfrac{2\pi r}{T}\)
+$ v=\frac{2\pi\cdot12}{8,0}\approx9,42~m/s
+= Farten är cirka 9,4 m/s.
+## 2.177
+? Kulan rör sig varken uppåt eller nedåt. Vad säger det om snörkraftens lodräta komposant?
+# Lodrätt är krafterna lika stora: \(F_s\cos\theta=mg\)
+$ \cos\theta=\frac{mg}{F_s}
+$ \cos\theta=\frac{0,60\cdot9,82}{8,0}\approx0,737
+$ \theta\approx42,6^\circ
+Den vågräta komposanten är centripetalkraft. Därför måste snörkraften vara större än tyngdkraften.
+= Snöret bildar vinkeln 43° mot lodlinjen.
+## 1.89
+? Alla punkter på skivan snurrar lika många varv. Vilken storhet är lika för dem, och vilken beror på avståndet till mitten?
+?a Hur många sekunder tar 45 varv?
+?b Hur stor vinkel i radianer motsvarar ett varv?
+?c Hur beror farten på vinkelhastigheten och avståndet till mitten?
+?d Hur beror farten på vinkelhastigheten och avståndet till mitten?
+a)
+# Omloppstid: tiden för ett varv
+Skivan snurrar 45 varv på 60 s.
+$ T=\frac{60}{45}\approx1,33~s
+= Omloppstiden är cirka 1,3 s.
+b)
+# Vinkelhastighet: \(\omega=2\pi f\)
+$ \omega=2\pi\cdot\frac{45}{60}\approx4,71~rad/s
+= Vinkelhastigheten är cirka 4,7 rad/s.
+c)
+# Fart: \(v=\omega r\)
+Vinkelhastigheten är \(\omega=2\pi\cdot\dfrac{45}{60}\approx4,71\) rad/s.
+$ v=4,71\cdot0,15\approx0,71~m/s
+= Farten är cirka 0,71 m/s.
+d)
+# Fart: \(v=\omega r\)
+Vinkelhastigheten är \(\omega=2\pi\cdot\dfrac{45}{60}\approx4,71\) rad/s, lika stor som vid ytterkanten.
+$ v=4,71\cdot0,050\approx0,24~m/s
+= Farten är cirka 0,24 m/s.
+## 1.90
+? Hur många varv per sekund snurrar centrifugen? Hur hör farten ihop med vinkelhastigheten?
+?a Hur många sekunder går det på en minut?
+?b Hur många varv snurrar centrifugen per sekund? Hur stor vinkel är ett varv?
+?c Vilken vinkelhastighet har provröret? Hur långt från mitten är änden?
+a)
+# Frekvens är antal varv per sekund
+$ f=\frac{5 400}{60}=90~Hz
+= Frekvensen är 90 Hz.
+b)
+# Vinkelhastighet: \(\omega=2\pi f\)
+$ \omega=2\pi\cdot\frac{5 400}{60}\approx565~rad/s
+= Vinkelhastigheten är cirka 570 rad/s.
+c)
+# Vinkelhastighet: \(\omega=2\pi f\)
+$ \omega=2\pi\cdot\frac{5 400}{60}\approx565~rad/s
+# Fart: \(v=\omega r\)
+$ v=565\cdot0,14\approx79~m/s
+= Farten är cirka 79 m/s.
+## 1.91
+# Ett varv motsvarar omkretsen: \(O=\pi d\)
+$ O=\pi\cdot0,16\approx0,503~m
+# Dela sträckan med omkretsen
+$ \frac{18}{0,503}\approx35,8
+= Bollen snurrar cirka 36 varv.
+## 1.93
+? Kabeln lindas av trumman utan att glida. Vilken fart har då en punkt på trummans kant?
+?a Vilken fart har en punkt på trummans kant?
+?b Hur lång kabel lindas av på ett varv?
+a)
+# Vinkelhastighet: \(\omega=\dfrac{v}{r}\)
+En punkt på trummans kant har samma fart som kabeln.
+$ \omega=\frac{1,5}{0,900}\approx1,67~rad/s
+= Vinkelhastigheten är cirka 1,7 rad/s.
+b)
+# Ett varv motsvarar omkretsen: \(O=2\pi r\)
+$ O=2\pi\cdot0,900\approx5,65~m
+# Dela sträckan med omkretsen
+$ \frac{6,0}{5,65}\approx1,06
+= Trumman har snurrat cirka 1,1 varv.
+## 1.94
+? Vilket samband ger centripetalaccelerationen? Hur hör kraft och acceleration ihop?
+?a Vilket samband ger centripetalaccelerationen när farten och radien är kända?
+?b Vilken acceleration har Stina? Hur hör kraft och acceleration ihop?
+a)
+# Centripetalacceleration: \(a_c=\dfrac{v^2}{r}\)
+$ a_c=\frac{2,10^2}{1,20}=3,675~m/s^2
+= Centripetalaccelerationen är 3,68 m/s².
+b)
+# Centripetalkraft: \(F_c=\dfrac{mv^2}{r}\)
+$ F_c=\frac{22,5\cdot2,10^2}{1,20}\approx82,7~N
+= Centripetalkraften är 82,7 N.
+## 1.95
+? Vilka enheter ska farten och radien ha i sambandet för centripetalacceleration?
+?a Vad är farten i m/s och radien i meter?
+?b Hur stor är centripetalaccelerationen? Vilket värde har \(g\)?
+a)
+# Gör om till m/s
+$ v=\frac{1 890}{3,6}=525~m/s
+# Centripetalacceleration: \(a_c=\dfrac{v^2}{r}\)
+$ a_c=\frac{525^2}{5 200}\approx53,0~m/s^2
+= Centripetalaccelerationen är 53,0 m/s².
+b)
+# Centripetalacceleration: \(a_c=\dfrac{v^2}{r}\)
+Farten är 1 890 km/h = 525 m/s.
+$ a_c=\frac{525^2}{5 200}\approx53,0~m/s^2
+# Jämför med tyngdaccelerationen
+$ \frac{53,0}{9,82}\approx5,40
+= Accelerationen motsvarar 5,40g.
+## 1.96
+# Snörkraften är centripetalkraft: \(F_s=\dfrac{mv^2}{r}\)
+Den största farten får pucken när snörkraften är 25,0 N.
+$ v=\sqrt{\frac{F_sr}{m}}
+$ v=\sqrt{\frac{25,0\cdot0,800}{0,30}}\approx8,16~m/s
+= Pucken kan röra sig med högst 8,2 m/s.
+## 1.97
+? Vilket samband ger centripetalaccelerationen när omloppstiden och radien är kända?
+# Centripetalacceleration: \(a_c=\dfrac{4\pi^2r}{T^2}\)
+$ a_c=\frac{4\pi^2\cdot2,5}{4,5^2}\approx4,874~m/s^2
+# Newtons andra lag: \(F_\text{res}=ma_c\)
+$ F_\text{res}=35\cdot4,874\approx171~N
+= Den resulterande kraften är cirka 170 N, riktad in mot karusellens mitt.
+## 1.99
+? Vilket samband ger centripetalaccelerationen när omloppstiden och radien är kända? Vilka enheter ska de ha?
+# Gör om till sekunder och meter
+$ T=24\cdot3 600=86 400~s
+Radien är 6 370 km = \(6,37\cdot10^6\) m.
+# Centripetalacceleration: \(a_c=\dfrac{4\pi^2r}{T^2}\)
+$ a_c=\frac{4\pi^2\cdot6,37\cdot10^6}{86 400^2}\approx0,0337~m/s^2
+= Centripetalaccelerationen är cirka 0,034 m/s².
+## 1.102
+? Vilken fart har bilen i m/s? Åt vilket håll ligger cirkelns mitt på krönet och i svackan?
+?a Bilen accelererar inte uppåt eller nedåt. Vad vet du då om krafterna?
+?b Åt vilket håll ligger cirkelns mitt på krönet? Vilken av krafterna är då störst?
+?c Åt vilket håll ligger cirkelns mitt i svackan? Vilken av krafterna är då störst?
+a)
+# På en plan väg är krafterna lika stora: \(F_N=mg\)
+$ F_N=1 200\cdot9,82=11 784~N
+= Normalkraften är cirka 12 kN.
+b)
+# Gör om till m/s
+$ \frac{72}{3,6}=20~m/s
+# Newtons andra lag mot mitten: \(mg-F_N=\dfrac{mv^2}{r}\)
+På krönet ligger cirkelns mitt under bilen.
+$ F_N=mg-\frac{mv^2}{r}
+$ F_N=1 200\cdot9,82-\frac{1 200\cdot20^2}{50}=2 184~N
+= Normalkraften är cirka 2,2 kN.
+c)
+# Gör om till m/s
+$ \frac{72}{3,6}=20~m/s
+# Newtons andra lag mot mitten: \(F_N-mg=\dfrac{mv^2}{r}\)
+I svackan ligger cirkelns mitt ovanför bilen.
+$ F_N=mg+\frac{mv^2}{r}
+$ F_N=1 200\cdot9,82+\frac{1 200\cdot20^2}{50}=21 384~N
+= Normalkraften är cirka 21 kN.
+## 1.103
+? Åt vilket håll är accelerationen riktad när kulan är längst ned? Vilken kraft måste då vara störst?
+# Newtons andra lag mot mitten: \(F_s-mg=\dfrac{mv^2}{r}\)
+Längst ned ligger cirkelns mitt ovanför kulan. Snörkraften är därför större än tyngdkraften.
+$ F_s=mg+\frac{mv^2}{r}
+$ F_s=0,120\cdot9,82+\frac{0,120\cdot2,5^2}{0,75}\approx2,18~N
+= Snörkraften är cirka 2,2 N.
+## 1.104
+? Hur mycket lägesenergi har kulan förlorat när den är längst ned? Vilka krafter verkar på kulan där?
+# Energin bevaras: \(mgL=\dfrac{mv^2}{2}\)
+Kulan släpps från höjden \(L\) över den lägsta punkten.
+$ v^2=2gL
+# Newtons andra lag mot mitten: \(F_s-mg=\dfrac{mv^2}{L}\)
+$ F_s=mg+\frac{m\cdot2gL}{L}=mg+2mg=3mg
+Snörets längd förkortas bort.
+$ F_s=3\cdot0,50\cdot9,82=14,73~N
+= Snörkraften är cirka 15 N.
+## 1.105
+? Åt vilket håll pekar krafterna på bilen i loopens högsta punkt? Vad händer med normalkraften när bilen tappar kontakten?
+?a Åt vilket håll pekar tyngdkraften och normalkraften i loopens högsta punkt?
+?b Vad är normalkraften precis när bilen håller på att tappa kontakten?
+a)
+# Newtons andra lag mot mitten: \(F_N+mg=\dfrac{mv^2}{r}\)
+Högst upp pekar både normalkraften och tyngdkraften mot mitten.
+$ F_N=\frac{mv^2}{r}-mg
+$ F_N=\frac{0,150\cdot2,2^2}{0,35}-0,150\cdot9,82\approx0,60~N
+= Normalkraften är cirka 0,60 N.
+b)
+# I gränsfallet är normalkraften noll
+Då är tyngdkraften den enda kraften mot mitten.
+$ mg=\frac{mv^2}{r}
+$ v=\sqrt{gr}
+$ v=\sqrt{9,82\cdot0,35}\approx1,85~m/s
+= Den lägsta farten är cirka 1,9 m/s.
+## 1.106
+? Åt vilket håll ligger cirkelns mitt när bilen är på krönet? Vad händer med normalkraften när bilen lättar?
+?a Vilken fart har bilen i m/s? Vilken av krafterna är störst på krönet?
+?b Vad är normalkraften precis när bilen lättar?
+a)
+# Gör om till m/s
+$ \frac{70}{3,6}\approx19,44~m/s
+# Newtons andra lag mot mitten: \(mg-F_N=\dfrac{mv^2}{r}\)
+Cirkelns mitt ligger under bilen.
+$ F_N=mg-\frac{mv^2}{r}
+$ F_N=1 350\cdot9,82-\frac{1 350\cdot19,44^2}{60}\approx4 750~N
+= Normalkraften är cirka 4,8 kN.
+b)
+# Bilen lättar när normalkraften är noll
+Då är tyngdkraften den enda kraften mot mitten.
+$ mg=\frac{mv^2}{r}
+$ v=\sqrt{gr}
+$ v=\sqrt{9,82\cdot60}\approx24,27~m/s
+# Gör om till km/h
+$ 24,27\cdot3,6\approx87,4~km/h
+= Bilen kan köra i högst 87 km/h.
+## 1.107
+? Var i banan är snörkraften som störst? Hur hör vinkelhastigheten ihop med antalet varv per sekund?
+?a Vilken kraft är centripetalkraft när banan är vågrät? Hur hör vinkelhastighet och frekvens ihop?
+?b I vilken punkt av den lodräta banan är snörkraften störst?
+a)
+# Snörkraften är centripetalkraft: \(F_s=m\omega^2r\)
+$ \omega=\sqrt{\frac{F_s}{mr}}
+$ \omega=\sqrt{\frac{5,0}{0,200\cdot0,80}}\approx5,59~rad/s
+# Frekvens: \(f=\dfrac{\omega}{2\pi}\)
+$ f=\frac{5,59}{2\pi}\approx0,89~Hz
+= Den högsta frekvensen är 0,89 Hz.
+b)
+# Snörkraften är störst längst ned: \(F_s-mg=m\omega^2r\)
+Där ska snörkraften både bära tyngdkraften och ge centripetalaccelerationen.
+$ \omega=\sqrt{\frac{F_s-mg}{mr}}
+$ \omega=\sqrt{\frac{5,0-0,200\cdot9,82}{0,200\cdot0,80}}\approx4,36~rad/s
+# Frekvens: \(f=\dfrac{\omega}{2\pi}\)
+$ f=\frac{4,36}{2\pi}\approx0,69~Hz
+= Den högsta frekvensen är 0,69 Hz.
+## 1.108
+? Vilken är planets största tillåtna centripetalacceleration? Åt vilket håll ligger loopens mitt i varje punkt?
+?a Vad är farten i m/s? Vilken radie ger centripetalaccelerationen \(6g\)?
+?b Centripetalaccelerationen är \(6g\). Åt vilket håll ligger loopens mitt när planet är längst ned?
+?c Centripetalaccelerationen är \(6g\). Vilka krafter pekar mot mitten när planet är högst upp?
+a)
+# Gör om till m/s
+$ \frac{840}{3,6}\approx233,3~m/s
+# Centripetalacceleration: \(\dfrac{v^2}{r}=6g\), lös ut \(r\)
+$ r=\frac{v^2}{6g}
+$ r=\frac{233,3^2}{6\cdot9,82}\approx924~m
+= Radien måste vara minst 924 m.
+b)
+# Newtons andra lag mot mitten: \(F_N-mg=m\cdot6g\)
+Längst ned ligger mitten ovanför piloten.
+$ F_N=7mg
+$ F_N=7\cdot78\cdot9,82\approx5 360~N
+= Stolen trycker på piloten med kraften 5,4 kN.
+c)
+# Newtons andra lag mot mitten: \(F_N+mg=m\cdot6g\)
+Högst upp pekar både stolens kraft och tyngdkraften mot mitten.
+$ F_N=5mg
+$ F_N=5\cdot78\cdot9,82\approx3 830~N
+= Stolen trycker på piloten med kraften 3,8 kN.
+## 1.109
+? Vilken kraft ger personen centripetalacceleration? Hur stor är radien?
+# Normalkraften är centripetalkraft: \(m\omega^2r=0,9mg\)
+Radien är hälften av diametern, 45 m. Massan förkortas bort.
+$ \omega=\sqrt{\frac{0,9g}{r}}
+$ \omega=\sqrt{\frac{0,9\cdot9,82}{45}}\approx0,4432~rad/s
+# Antal varv på ett dygn
+Ett varv är \(2\pi\) radianer och ett dygn är 86 400 s.
+$ \frac{0,4432}{2\pi}\cdot86 400\approx6 090
+= Stationen roterar cirka 6 100 varv per dygn.
+## 1.110
+? Hur lång sträcka åker Kalle på ett varv? Åt vilket håll ligger hjulets mitt i den högsta och den lägsta punkten?
+?a Hur lång sträcka åker Kalle på ett varv?
+?b Åt vilket håll ligger hjulets mitt när Kalle är högst upp?
+?c Åt vilket håll ligger hjulets mitt när Kalle är längst ned?
+a)
+# Tiden för ett varv: \(T=\dfrac{2\pi r}{v}\)
+$ T=\frac{2\pi\cdot10}{6,1}\approx10,3~s
+= Perioden är cirka 10 s.
+b)
+# Newtons andra lag mot mitten: \(mg-F_N=\dfrac{mv^2}{r}\)
+Högst upp ligger hjulets mitt under Kalle.
+$ F_N=mg-\frac{mv^2}{r}
+$ F_N=80\cdot9,82-\frac{80\cdot6,1^2}{10}\approx488~N
+= Normalkraften är cirka 490 N.
+c)
+# Newtons andra lag mot mitten: \(F_N-mg=\dfrac{mv^2}{r}\)
+Längst ned ligger hjulets mitt ovanför Kalle.
+$ F_N=mg+\frac{mv^2}{r}
+$ F_N=80\cdot9,82+\frac{80\cdot6,1^2}{10}\approx1 083~N
+= Normalkraften är cirka 1,1 kN.
+## 1.111
+# Tyngdlös betyder att normalkraften är noll
+Högst upp är då tyngdkraften den enda kraften mot mitten. Radien är 12,5 m.
+$ mg=m\omega^2r
+$ \omega=\sqrt{\frac{g}{r}}
+$ \omega=\sqrt{\frac{9,82}{12,5}}\approx0,886~rad/s
+# Antal varv på 60 s
+Ett varv är \(2\pi\) radianer.
+$ \frac{0,886}{2\pi}\cdot60\approx8,46
+= Hjulet måste snurra cirka 8,5 varv per minut.
+## 1.112
+? Farten är konstant. Vad vet du då om centripetalkraften i de två punkterna?
+# Centripetalkraften högst upp: \(F_c=mg-F_N\)
+$ F_c=667-556=111~N
+# Längst ned är centripetalkraften lika stor
+Farten och radien är desamma. Där pekar normalkraften mot mitten: \(F_N-mg=F_c\).
+$ F_N=667+111=778~N
+= Normalkraften är 778 N.
