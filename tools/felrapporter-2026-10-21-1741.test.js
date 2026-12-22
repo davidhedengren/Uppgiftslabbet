@@ -29,7 +29,7 @@ test('Oljedroppens tyngd behövs; b använder samma data och mål som facit',()=
  const p=q(fy2,'3.354'),m=820*4*Math.PI*(.5e-6)**3/3,e=1.602176634e-19;
  near(p.rättSvar[0],m*9.82/(5*e));near(p.rättSvar[1],m*9.82*.0225/(5*e));assert.equal(p.rättSvar[2],8);
  for(const d of p.spelDelar){assert.match(d.t,/1,00 µm/);assert.match(d.t,/0,820 g\/cm³/);assert.match(d.s,/820/);assert.match(d.t,/<svg/);assert.ok(!/elektroner och protoner|5\{,\}3/.test(d.t));}
- assert.match(p.spelDelar[1].t,/5 överskottselektroner/);assert.match(p.spelDelar[1].s,/118\{,\}42/);assert.equal(p.spelDelar[1].traningsniva,3);
+ assert.match(p.spelDelar[1].t,/5 överskottselektroner/);assert.match(p.spelDelar[1].s,/118\{,\}44/);assert.equal(p.spelDelar[1].traningsniva,3);
  assert.ok(p.svarTabell[1].some(n=>Math.abs(n-118.43333653448713)<1e-9));
  assert.ok(!/tyngdkraften på elektroner och protoner/.test(JSON.stringify(q(fy2,'3.353'))));
 });

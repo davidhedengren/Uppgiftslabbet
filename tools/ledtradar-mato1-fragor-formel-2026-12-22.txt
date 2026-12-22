@@ -2460,7 +2460,7 @@
 ## 2.1609
 ? Vilket tal får du framför funktionen när du deriverar den?
 ?a Vad är derivatan av \(3e^{2x}\)? Vilket tal står framför \(f(x)\) i den?
-?b Vilket tal kommer från exponenten? Är det det talet eller \(-5\) som blir \(k\)?
+?b Vilket tal kommer från exponenten? Vilket av det talet och \(-5\) blir \(k\)?
 ?c Hur skriver du \(\frac x4\) som ett tal gånger \(x\)?
 
 ## 2.1616
@@ -6608,7 +6608,7 @@
 ? Vad blir \(-2x+5y\) i varje hörnpunkt? Var är värdet störst?
 
 ## 4.54
-? Vad blir \(2x-3y\) i varje hörnpunkt? Är det det största eller det minsta värdet som söks?
+? Vad blir \(2x-3y\) i varje hörnpunkt? Söks det största eller det minsta värdet?
 
 ## 4.59
 ? Vilket villkor ger arbetstiden, och vilket ger råvaran? Vilka hörnpunkter får området då?

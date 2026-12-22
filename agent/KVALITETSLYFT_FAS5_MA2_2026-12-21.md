@@ -2981,4 +2981,757 @@ Regressionerna är kontrollräknade:
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `regressionsanalys_olika_modeller` 2.240–2.374.
+Nästa: `regressionsanalys_olika_modeller` 2.240–2.374, se nedan.
+
+## `regressionsanalys_olika_modeller`, andra delen: 2.240–2.374
+
+Den här delen omfattar 12 uppgifter (`tools/bygg-fas5-ma2-regression-modeller-b-2026-12-22.py`).
+
+Ändringar:
+- Facit har numrerade steg. Rubriken säger vad som jämförs, till exempel ”\(r=0{,}91\) visar samband, inte orsak”.
+- Flervalsuppgifterna förklarar varför det rätta alternativet stämmer.
+- 2.370 har nya delfacit.
+- GeoGebraguiden med bilder i 2.372 står kvar. Den är bara rättad riktat: kvoterna står på var sin rad och ”ungefär” heter ”cirka”.
+
+Språkrättelser:
+- I 2.369 står ”Liams påstående” i stället för ”Elevens påstående”.
+- I 2.282 är den trasiga ”mätintervalleten” borta, och tränarens citat har ”cirka”.
+- En felkommentar i 2.374 hade ”alltså”, som är borttaget.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `regressionsanalys_olika_modeller` 2.454–2.777, se nedan.
+
+## `regressionsanalys_olika_modeller`, tredje delen: 2.454–2.711
+
+Den här delen omfattar 13 uppgifter (`tools/bygg-fas5-ma2-regression-modeller-c-2026-12-22.py`).
+
+Ändringar:
+- Facit har numrerade steg. Rubriken säger vad som jämförs, till exempel ”Differenserna \(6, 12, 24\) växer, kvoten är alltid \(2\)”.
+- Flervalen 2.582–2.613 har matematik i rubriken.
+- 2.477, 2.480 och 2.711 har delade facit.
+- I 2.711 står räkningen i matematikläge, i stället för texten ”Q(0) = 1 ger”.
+- Ledtråden i 2.480 sa ”extrapolera”. Nu står det ”långt utanför”.
+- I uppgiftstexterna i 2.478 och 2.480 står ”cirka” och ”nästan” i stället för ”ungefär”.
+
+Svaren är kontrollräknade och oförändrade, till exempel \(E(40)\approx2730\) i 2.454 och skärningen \(t\approx19{,}9\) i 2.480.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `regressionsanalys_olika_modeller` 2.769–2.907 och 2.1934–2.1965, se nedan.
+
+## `regressionsanalys_olika_modeller`, fjärde delen: 2.769–2.907
+
+Den här delen omfattar 15 uppgifter (`tools/bygg-fas5-ma2-regression-modeller-d-2026-12-22.py`).
+
+Ändringar:
+- Facit har numrerade steg. Rubriken säger vad som avgör modellvalet, till exempel ”Kvoten är nästan densamma: cirka \(1{,}6\)” eller ”\(R^2\) nära \(1\)”.
+- 2.769 bad om kvadratisk regression ”på räknaren” (QuadReg). Nu görs regressionen i GeoGebra med `RegPoly` och lista med punkter, och uppgiften har `geogebra: true`.
+- 2.774 och 2.775 visar vägen till Tvåvariabels regressionsanalys.
+- I 2.777 är ”Det kallas att extrapolera” och ”Extrapolation …” borta (beslut 2026-10-22).
+- GeoGebraguiden med bilder i 2.773 är riktat rättad: värdena står på var sin rad, och rubriken heter ”\(k\) och \(m\) med en decimal”.
+
+Regressionerna är kontrollräknade och svaren oförändrade:
+- 2.769: \(-9{,}37x^2+4633x-443\,200\), toppen vid 247 kPa
+- 2.773: \(3{,}97x+52{,}01\)
+- 2.774 och 2.775: \(3{,}00\cdot1{,}40^x\) och \(y(8)\approx44{,}6\)
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och utdata från `ma2-geogebra-regression` är densamma som före ändringen.
+
+Nästa: `regressionsanalys_olika_modeller` 2.1934–2.1965, se nedan.
+
+## `regressionsanalys_olika_modeller`, femte delen: 2.1934–2.1965, och 2.769 b
+
+Den här delen omfattar 13 uppgifter (`tools/bygg-fas5-ma2-regression-modeller-e-2026-12-22.py`).
+
+Påfyllnaden hade redan stegfacit och rättas riktat:
+- aligned, ⇒ och quad är delade till en räkning per rad
+- i 2.1954 och 2.1961 står modellen och \(R^2\) på var sin rad
+- rubrikerna ”Kontroll”, ”Tolkning” och ”Rimlighet” säger nu vad som prövas
+- ledtrådarna har matematiken i matematikläge
+
+2.1965 är omskriven. Symmetrilinjen kom förut från \(x=-\frac{b}{2a}\), som kursen inte använder. Nu kommer den från normalformen \(x^2-4{,}4x-7{,}2=0\) som \(-\frac{p}{2}\), och landningen löses med pq-formeln.
+
+I förra omgången fick 2.769 b av misstag \(-\frac{b}{2a}\). Den är rättad i D-skriptet, som har byggts om från banken före D-leveransen. 2.769 b använder nu `Extrempunkt` i GeoGebra och kontrollerar med \(-\frac{p}{2}\) efter utbrytning.
+
+Alla svar är kontrollräknade och oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och utdata från `ma2-geogebra-regression` och `matematik-kommunikation` är densamma som före ändringen.
+
+Området är klart: alla 87 uppgifter har stegfacit utan aligned, ⇒, ⇔ och ”extrapolera”. Ett områdestest kontrollerar det.
+
+Nästa: kapitel 3, Geometri, se nedan.
+
+## `geometriska_begrepp_definitioner`, första delen: 3.01–3.224
+
+Kapitel 1 och 2 är klara. Kapitel 3, Geometri, börjar här, i strukturens ordning. Området har 81 uppgifter, och 61 av dem behöver arbete. Den här delen omfattar 24 uppgifter (`tools/bygg-fas5-ma2-geometriska-begrepp-a-2026-12-22.py`).
+
+Vad som var fel:
+- Facit var en eller två meningar utan rubriker, eller en rubrik som bara upprepade regeln.
+- Ingen definitionsuppgift hade en figur.
+- Flera ledtrådar gav svaret direkt (3.31, 3.93, 3.94, 3.210, 3.211, 3.214, 3.219), och 3.220–3.224 hade mallen ”Identifiera först vilken vinkelregel som gäller.”
+
+Vad som ändrades:
+- 16 uppgifter har en egen SVG-figur i facit som visar begreppet. Figurerna visar diagonal, bisektris, höjd, transversal, alternatvinklar, likbelägna vinklar, sidovinklar, vertikalvinklar, korda, radie och diameter, randvinkel och medelpunktsvinkel, sträcka och stråle, och likbent triangel. Rubriken använder figurens beteckningar, till exempel ”Alternatvinkeln \(v\) ligger på andra sidan transversalen”.
+- Figurerna står bara i facit, eftersom uppgifterna prövar om eleven känner begreppen.
+- I 3.189 och 3.190 förklarar huvudfacit begreppen. Delkorten, som frågar efter namnet, har egna facit och ledtrådar.
+
+Svaren är oförändrade.
+
+Kontroller:
+- KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+- `granska-svg` med Chromium ger 0 ERROR i Ma2. En etikett som låg utanför bilden i 3.224 är flyttad.
+- Varningen ANGLE_ARC_DIRECTION_MISMATCH på bisektrisfigurerna är en heuristik. Bågarna slutar på den streckade bisektrisen, och figuren är rätt.
+
+Nästa: `geometriska_begrepp_definitioner` 3.291–3.505 och 6.07, se nedan.
+
+## `geometriska_begrepp_definitioner`, andra delen: 3.291–3.2081 och 6.07
+
+Den här delen omfattar 25 uppgifter (`tools/bygg-fas5-ma2-geometriska-begrepp-b-2026-12-22.py`). Figurhjälpen ligger nu i `tools/fas5_geo_hjalp.py`. A-skriptet använder den också och ger samma bank som förut, vilket är kontrollerat med `cmp`.
+
+Vad som var fel:
+- Rubrikerna var allmänna: ”Definition”, ”Lös”, ”Kontroll”, ”Slutsats” och ”Känn igen höjden”.
+- 3.494–3.505 var löptext utan rubriker, och 3.494 hade lösa stycken som ”Kl.”.
+- Det fanns ⇔-kedjor (3.495), ⇒ (3.2074–3.2080) och `\qquad` (3.2079).
+- Ledtrådarna i 3.321 och 3.351 upprepade frågan.
+
+Vad som ändrades:
+- Rubrikerna visar regeln med uppgiftens vinklar, till exempel ”Vertikalvinklar är lika stora: \(4x-35=2x+15\)” eller ”Minutvisaren: \(6^\circ\) per minut”.
+- Nya figurer i facit:
+  - medianen
+  - parallellogram och parallelltrapets med pilar för de parallella sidorna
+  - höjden
+  - urtavlan kl. 3.40
+  - komplementvinklar
+  - en regelbunden sexhörning med vinkeln \(120^\circ\)
+  - en femhörning delad i tre trianglar
+  - triangeln med bisektrisen i 3.505
+- 3.496 löses med pq-formeln, med p = 3 och q = −180.
+
+Svaren är kontrollräknade och oförändrade.
+
+Kontroller:
+- KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+- `granska-svg` ger 0 ERROR. I 3.327 ger komplementvinkeln två heuristiska varningar, och figuren är rätt.
+
+Nästa: `geometriska_begrepp_definitioner` 3.2191–3.2209, se nedan.
+
+## `geometriska_begrepp_definitioner`, tredje delen: 3.2191–3.2209
+
+Den här delen omfattar 12 uppgifter (`tools/bygg-fas5-ma2-geometriska-begrepp-c-2026-12-22.py`). Påfyllnaden hade redan stegfacit och rättas riktat.
+
+Ändringar:
+- aligned och quad är delade till en räkning per rad. De breda raderna i 3.2205 och 3.2208 är delade på två rader.
+- ”Kontroll” heter nu ”Pröva …” och säger vad som prövas. Rubriken upprepar inte raden under.
+- Rubriker som blandade ihop regeln \(u+v=180^\circ\) med uppgiftens vinkel \(v\) visar nu uppgiftens ekvation, till exempel ”Vinkelsumman: \(v+v+2v=180^\circ\)”.
+- Ledtrådarna har variablerna i matematikläge.
+
+Figurerna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Området är klart. Alla 81 uppgifter har stegfacit utan aligned, ⇒ och ⇔, och ett områdestest kontrollerar det.
+
+Nästa: `sats_bevis`, se nedan.
+
+## `sats_bevis`, första delen: 3.11–3.207
+
+Området har 79 uppgifter, och 78 av dem behöver arbete. Den här delen omfattar 20 uppgifter (`tools/bygg-fas5-ma2-sats-bevis-a-2026-12-22.py`).
+
+I det här området är ⇒ och ⇔ själva ämnet. Där står de kvar, i rubriker som ”Pröva \(A\Rightarrow B\)”, men de används inte som räknepilar.
+
+Vad som var fel:
+- Facit saknade rubriker.
+- 3.11, 3.21 och 3.207 började med samma mallmening: ”Kontrollera riktningen i påståendet …”.
+- 3.11 svarade ”Påståendet är inte en ekvivalens”, fast frågan gällde om det omvända påståendet är sant. Nu är svaret ”Nej. En romb behöver inte ha räta vinklar …”.
+- Ledtråden i 3.107 var svaret, och flera ledtrådar hade x²=16 och liknande som vanlig text.
+- 3.105 hade en bred `\qquad`-visning i uppgiftstexten. Den är nu löptext.
+
+Vad som ändrades:
+- Varje facit prövar riktningarna var för sig och ger motexemplet i rubriken, till exempel ”Motexempel: \(x=-4\)” eller ”Motexempel: \(n=40\)”.
+- Nya motexempelfigurer: en romb med \(60^\circ\) och \(120^\circ\) (3.11), en likbent triangel som inte är liksidig (3.71) och en likbent parallelltrapets med lika långa diagonaler (3.136).
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och `granska-svg` ger 0 ERROR och inga varningar för de nya figurerna.
+
+Nästa: `sats_bevis` 3.225–3.329, se nedan.
+
+## `sats_bevis`, andra delen: 3.225–3.239
+
+Den här delen omfattar 15 uppgifter med bevis med vinklar (`tools/bygg-fas5-ma2-sats-bevis-b-2026-12-22.py`).
+
+- Rubrikerna säger vilken sats som används och skriver ut sambandet, till exempel ”Vinkelsumman i en triangel: \(A+B+C=180^\circ\)”, ”Sidovinklar: \(u+z=180^\circ\)” och ”Likbelägna vinklar: \(\angle B=\angle ADE=70^\circ\)”.
+- Kedjor med ⇒ och \quad står nu en räkning per rad.
+- 3.238 och 3.239 har samma tydliga bevismönster: två summor som båda är \(180^\circ\), sätt dem lika och ta bort \(z\).
+- 3.237 använder vinkeln \(y\) från figuren.
+- Ledtrådarna i 3.227 och 3.233 nämner alternatvinklar och likbelägna vinklar utan att ge svaret.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `sats_bevis` 3.248–3.356, se nedan.
+
+## `sats_bevis`, tredje delen: 3.248–3.356
+
+Den här delen omfattar 18 uppgifter (`tools/bygg-fas5-ma2-sats-bevis-c-2026-12-22.py`).
+
+- Varje facit har riktningen eller motexemplet i rubriken, till exempel ”Pröva Lovas \(Q\Rightarrow P\): motexempel \(x=3\)” och ”Motexempel: \(n=3\)”.
+- 3.281 löses genom att bryta ut \(x\) i stället för med en ⇔-kedja.
+- 3.356 jämför tydligt \(x^3=8\) med \(x^2=4\).
+- 3.249 och 3.328 har konkreta motexempel med mått.
+- Ledtrådarna har matematik i matematikläge.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `sats_bevis` 3.426–3.506, se nedan.
+
+## `sats_bevis`, fjärde delen: 3.426–3.506
+
+Den här delen omfattar 13 uppgifter med bevis och motexempel (`tools/bygg-fas5-ma2-sats-bevis-d-2026-12-22.py`).
+
+- Stegfacit med satsen i rubriken, till exempel ”Yttervinkelsatsen: yttervinkeln \(=\angle A+\angle B\)” och ”Steg 1: alternatvinklar vid \(l\parallel AB\) ger \(\angle1=\angle A\)”.
+- Kedjorna med \Longrightarrow och \quad står nu en räkning per rad.
+- 3.433 använder summan \(S\) i stället för långa rader med \text.
+- 3.429 pekar ut antagandet och slutsatsen hos Iris i stället för ”eleven”.
+- Delkorten i 3.427, 3.432, 3.434 och 3.506 har egna delfacit.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade. `felrapporter-2026-10-23-1345` faller på Fy2-banken, som inte är ändrad.
+
+Nästa: `sats_bevis` 3.2122–3.2168, se nedan.
+
+## `sats_bevis`, femte delen: 3.2122–3.2168
+
+Den här delen omfattar 12 uppgifter (`tools/bygg-fas5-ma2-sats-bevis-e-2026-12-22.py`). Påfyllnaden hade redan stegfacit, men rubrikerna saknade matematik, till exempel ”Ett motexempel”, ”Slutsats”, ”Beviset” och ”Q ⇒ P” i vanlig text.
+
+- Rubrikerna har uppgiftens matematik, till exempel ”Motexempel: \(2\) är ett jämnt primtal” och ”Pröva Omars \(P\Rightarrow Q\): motexempel \(x=0\)”.
+- Varje räkning står på en egen rad.
+- 3.2168 löses genom att bryta ut \(x\).
+- I 3.2130 står det felaktiga ”beviset” för \(2=1\) med ett steg per rad i stället för som en lång ⇒-kedja.
+- Alternativen i 3.2123 och 3.2125 har inte längre ”alltså”.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Området är klart. Alla 79 uppgifter har stegfacit med matematik i någon rubrik och utan aligned, quad och \Longrightarrow, och ett områdestest kontrollerar det.
+
+Nästa: `yttervinkelsatsen`, se nedan.
+
+## `yttervinkelsatsen`, första delen: 3.02–3.173
+
+Området har 67 uppgifter som behöver arbete. Den här delen omfattar 12 (`tools/bygg-fas5-ma2-yttervinkelsatsen-a-2026-12-22.py`).
+
+- Satsen står i rubriken: ”Yttervinkelsatsen: yttervinkeln vid \(C\) är \(\angle A+\angle B\)”. Under den följer uppgiftens ekvation och en räkning per rad, utan ⇒-kedjor.
+- 3.02 räknar nu ut yttervinkeln \(3\cdot23^\circ=69^\circ\), som frågan gällde. Förut slutade facit vid \(x=23\).
+- Ny figur `fig_yttervinkel` i `tools/fas5_geo_hjalp.py`: triangeln med \(BC\) förlängd, de motstående inre vinklarna i blått, yttervinkeln i orange och vid behov den inre vinkeln \(v\) i grått. Den används i facit till de nio uppgifterna utan figur.
+- Den tredje vinkeln har rubriken ”Sidovinklar: \(v=180^\circ-72^\circ\)”.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och `granska-svg` ger 0 ERROR och inga varningar för de nya figurerna.
+
+Nästa: `yttervinkelsatsen` 3.181–3.392, se nedan.
+
+## `yttervinkelsatsen`, andra delen: 3.181–3.355
+
+Den här delen omfattar 17 uppgifter (`tools/bygg-fas5-ma2-yttervinkelsatsen-b-2026-12-22.py`).
+
+- Satsen står i rubriken med uppgiftens vinklar, till exempel ”Yttervinkelsatsen: \(x=\angle D+\angle E\)”.
+- gathered, aligned, ⇒ och \qquad är borta, och varje räkning står på en egen rad. ”Kontrollera” heter nu ”Pröva …”.
+- 3.182 löses som förut med pq-formeln. Raderna är delade, och roten \(x=-5\) förkastas med \(2\cdot(-5)+10=0\).
+- 3.276 visar varför satsen gäller: två summor som båda är \(180^\circ\).
+- Sju uppgifter utan figur får `fig_yttervinkel` i facit.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `yttervinkelsatsen` 3.383–3.562, se nedan.
+
+## `yttervinkelsatsen`, tredje delen: 3.383–3.392
+
+Den här delen omfattar 10 uppgifter (`tools/bygg-fas5-ma2-yttervinkelsatsen-c-2026-12-22.py`).
+
+- Satsen står i rubriken med uppgiftens vinklar, och varje räkning står på en egen rad. Prövningen heter ”Pröva …”.
+- 3.385–3.392 hade samma långa mallledtråd (”… I vissa uppgifter kan du också behöva …”). Nu har varje uppgift en egen ledtråd som pekar mot nästa tanke utan att ge ekvationen.
+- I 3.389 motiveras ”rätvinklig” med \(\angle B=90^\circ\) i rubriken.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `yttervinkelsatsen` 3.490–3.562, se nedan.
+
+## `yttervinkelsatsen`, fjärde delen: 3.490–3.562
+
+Den här delen omfattar 12 uppgifter (`tools/bygg-fas5-ma2-yttervinkelsatsen-d-2026-12-22.py`).
+
+- Stegfacit med satsen i rubriken, och 3.491 räknas en rad i taget.
+- 3.490 (stjärnan) får en facitfigur. Triangeln \(APQ\) är skuggad, vinkeln vid \(P\) och spetsarna \(B\) och \(D\) är orange och vinkeln vid \(Q\) och spetsarna \(C\) och \(E\) gröna. Då syns vilka trianglar yttervinkelsatsen används i.
+- 3.556 och 3.560 får en facitfigur med hjälplinjen från \(A\) genom \(D\) till \(E\). Där delas \(\angle BDC\) i \(u\) och \(w\), och de givna vinklarna \(\angle ABD\) och \(\angle ACD\) är markerade som i uppgiftens figur.
+- I 3.562 är yttervinkelsatsen huvudvägen, och vinkelsumman står som prövning.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och `granska-svg` ger 0 ERROR. De nya figurerna får samma heuristiska varningar som uppgiftens egna figurer (vinkelbågar i trånga hörn). De är granskade visuellt.
+
+Nästa: `yttervinkelsatsen` 3.2053–3.2165, se nedan.
+
+## `yttervinkelsatsen`, femte delen: 3.2053–3.2165
+
+Den här delen omfattar 16 uppgifter (`tools/bygg-fas5-ma2-yttervinkelsatsen-e-2026-12-22.py`). Påfyllnaden hade stegfacit, men rubrikerna saknade matematik, till exempel ”Yttervinkelsatsen”, ”Lös”, ”Kontroll” och ”Allmänt”, och det fanns ⇒-kedjor och rader med \quad.
+
+- Satsen står i rubriken med uppgiftens vinklar, och varje räkning står på en egen rad. Prövningen heter ”Pröva …”.
+- 3.2060 och 3.2061 får `fig_yttervinkel` i facit.
+- 3.2067 använder yttervinkelsatsen två gånger, med triangeln i rubriken.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Området är klart. Alla 67 uppgifter har stegfacit med matematik i rubriken och utan aligned, gathered, quad och ⇒, och ett områdestest kontrollerar det.
+
+Nästa: `randvinkel_medelpunkt`, se nedan.
+
+## `randvinkel_medelpunkt`, första delen: 3.03–3.87
+
+Inventeringen visar att alla 83 uppgifter i området behöver arbete. Många facit är löpande text utan rubriker, och de övriga har rubriker utan matematik. Den här delen omfattar 12 uppgifter (`tools/bygg-fas5-ma2-randvinkel-a-2026-12-22.py`).
+
+- Stegfacit där satsen står i rubriken, till exempel ”Randvinkelsatsen: \(\angle AMB=2\cdot\angle ACB\)” och ”Thales sats: \(\angle ACB=90^\circ\)”.
+- Uppgifterna med en diameter (3.27, 3.33, 3.56 och 3.78) får en facitfigur med den räta vinkeln vid \(C\) och de vinklar som används.
+- 3.41 får en figur där bågarna \(b\) och \(360^\circ-b\) ligger mitt emot de motstående vinklarna \(A\) och \(C\).
+- 3.61 visar kordan och vinklarna med figurer, och 3.87 använder figuren med randvinkeln \(u\) och medelpunktsvinkeln \(v\).
+- Delkorten i 3.03, 3.42 och 3.78 får egna delfacit och ledtrådar med beteckningarna i matematikläge.
+- 3.67 räknas en rad i taget genom de två likbenta trianglarna.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och `granska-svg` ger 0 ERROR. Två etikettvarningar i 3.27 är granskade visuellt.
+
+Nästa: `randvinkel_medelpunkt` 3.91–3.208, se nedan.
+
+## `randvinkel_medelpunkt`, andra delen: 3.91–3.208
+
+Den här delen omfattar 11 uppgifter (`tools/bygg-fas5-ma2-randvinkel-b-2026-12-22.py`). Figurfunktionerna `fig_thales` och `fig_kordafyrhorning` är flyttade till `tools/fas5_geo_hjalp.py`, som också har fått `fig_tva_randvinklar`. Första delens skript ger samma resultat som tidigare.
+
+- Begreppsuppgifterna 3.91, 3.92 och 3.95 visar kordan, diametern och bisektrisen med figurer. Facit förklarar också vad de felaktiga alternativen beskriver (radie, tangent och båge).
+- 3.113 får en figur med två randvinklar på samma båge, och 3.114 får figuren med bågarna \(b\) och \(360^\circ-b\).
+- 3.158 hade en ledtråd om medelpunktsvinkeln, fast uppgiften gäller Thales sats. Den har nu en ny ledtråd och en Thales-figur. 3.180 har också fått Thales-figuren.
+- Delkorten i 3.132 och 3.180 får egna delfacit och ledtrådar.
+- 3.208 behåller lösningsfiguren med den markerade bågen \(ABC\).
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och `granska-svg` ger 0 ERROR. Varningarna gäller bisektrisfiguren, som redan används i andra uppgifter, och den markerade bågen i 3.113.
+
+Nästa: `randvinkel_medelpunkt` 3.293–3.382, se nedan.
+
+## `randvinkel_medelpunkt`, tredje och fjärde delen: 3.293–3.382
+
+De här delarna omfattar 27 uppgifter i två skript (`tools/bygg-fas5-ma2-randvinkel-c-2026-12-22.py` och `-d-`). Påfyllnadsuppgifterna hade stegfacit och egna figurer, men rubrikerna saknade matematik. 3.375–3.377 hade dessutom ⇒-kedjor, \quad och gathered.
+
+- Rubrikerna namnger vinklarna och bågen, till exempel ”\(x=\angle BDC\) och \(\angle BAC\) har benen mot \(B\) och \(C\)” och ”Randvinkelsatsen: \(y=2\cdot\angle ACB\)”.
+- Ekvationerna löses en rad i taget, och prövningen heter ”Pröva …”.
+- I 3.373, 3.374 och 3.378 finns en vinkel som inte behövs. Facit har en egen rubrik som säger vilken båge den står på.
+- 3.307, 3.332 och 3.345 saknade figur och får en facitfigur.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och `granska-svg` ger 0 ERROR och inga varningar i de nya figurerna.
+
+Nästa: `randvinkel_medelpunkt` 3.414–3.516, se nedan.
+
+## `randvinkel_medelpunkt`, femte delen: 3.414–3.425
+
+Den här delen omfattar 12 uppgifter på nivå 3–5 (`tools/bygg-fas5-ma2-randvinkel-e-2026-12-22.py`). Facit var löpande text utan rubriker, med ⇒-kedjor, \quad, ”alltså” och kontrollrader.
+
+- Stegfacit med satsen i rubriken: randvinkelsatsen, Thales sats, yttervinkelsatsen och motstående vinklar i en inskriven fyrhörning.
+- Delkorten får egna delfacit. En senare del får räkna om en tidigare dels svar (3.418 b och 3.422 b), men en tidigare del avslöjar aldrig en senare.
+- 3.419 b (spelaren i \(R\) ser målet under en större vinkel) får en facitfigur. Där är \(AR\) förlängd till \(S\), och vinkeln vid \(S\) är \(28^\circ\) även i figuren, eftersom bågen \(AB\) är \(56^\circ\).
+- 3.423 (Thales sats bevisad med radierna) får en facitfigur med basvinklarna \(u\) och \(v\).
+- Ledtrådarna har beteckningarna i matematikläge.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och `granska-svg` ger 0 ERROR. Etikettvarningarna i de nya figurerna är granskade visuellt.
+
+Nästa: `randvinkel_medelpunkt` 3.500–3.2163, se nedan.
+
+## `randvinkel_medelpunkt`, sjätte delen: 3.500–3.2163
+
+Den här delen omfattar 21 uppgifter (`tools/bygg-fas5-ma2-randvinkel-f-2026-12-22.py`). I 3.500–3.516 var facit löpande text med ⇔-kedjor och \quad. Påfyllnaden 3.2029–3.2163 hade korta rubriker utan matematik, till exempel ”Randvinkelsatsen”, ”Lös” och ”Kommentar”.
+
+- Satsen står i rubriken med uppgiftens vinklar, och varje räkning står på en egen rad.
+- I 3.500 står vinklarna som \((2x+10)^\circ\) i löpande text, som i 3.422. Den gamla uppgiftstexten hade \quad.
+- 3.501 och 3.2034 får Thales-figuren med sidorna utsatta. Där kombineras Thales sats med Pythagoras sats.
+- 3.2032 får figuren med bågarna \(b\) och \(360^\circ-b\), och 3.2135 (vinkelhaken) får Thales-figuren.
+- I 3.516 prövas svaret med motstående vinklar i fyrhörningen \(ABCD\).
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och `granska-svg` ger 0 ERROR.
+
+Området är klart. Alla 83 uppgifter har stegfacit med matematik i rubriken och utan aligned, gathered, quad och pilkedjor, och ett områdestest kontrollerar det.
+
+Nästa: `pythagoras`, se nedan.
+
+## `pythagoras`, första delen: 3.04–3.145
+
+Inventeringen visar att 66 av områdets 73 uppgifter behöver arbete. Den här delen omfattar 15 uppgifter (`tools/bygg-fas5-ma2-pythagoras-a-2026-12-22.py`).
+
+- Stegfacit där sambandet står i rubriken, till exempel ”Pythagoras sats: \(c^2=9^2+12^2\)”, ”Kvadreringsregeln: \((a+b)^2=a^2+b^2+2ab\)” och pq-formeln. Varje räkning står på en egen rad.
+- Två nya figurfunktioner i `tools/fas5_geo_hjalp.py`: `fig_rattri` (rätvinklig triangel med den sökta sidan i orange) och `fig_rekt_diag` (rektangel med diagonal). Nio uppgifter som saknade figur i facit har fått en.
+- Romben i 3.76 och koordinatfiguren i 3.90 (mittpunkten på hypotenusan) ritas i skriptet.
+- 3.141 och 3.143 behåller pq-formeln, med stegen ”Pq-formeln” och ”Sätt in p och q” enligt `ma2-pq-metod-2026-11-04.test.js`. 3.140 löses med kvadreringsregeln.
+- 3.145 får egna delfacit för höjden och arean.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och `granska-svg` ger 0 ERROR.
+
+Nästa: `pythagoras` 3.187–3.353, se nedan.
+
+## `pythagoras`, andra delen: 3.187–3.353
+
+Den här delen omfattar 12 uppgifter (`tools/bygg-fas5-ma2-pythagoras-b-2026-12-22.py`).
+
+- Pythagoras sats står i rubriken med uppgiftens tal. Rubriken ”Dra roten ur” har fått roten utskriven, till exempel ”Dra roten ur: \(x=\sqrt{5{,}76}\)”.
+- 3.193 och 3.243 (kvadratens diagonal) förenklar roten steg för steg.
+- Sex uppgifter utan figur får `fig_rattri` eller `fig_rekt_diag` i facit.
+- 3.187 behåller pq-formeln med stegen ”Pq-formeln” och ”Sätt in p och q”, utan aligned.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och `granska-svg` ger 0 ERROR och inga varningar i de nya figurerna.
+
+Nästa: `pythagoras` 3.455–3.503, se nedan.
+
+## `pythagoras`, tredje delen: 3.455–3.503
+
+Den här delen omfattar 11 uppgifter på nivå 3–5 (`tools/bygg-fas5-ma2-pythagoras-c-2026-12-22.py`).
+
+- De långa ⇒-kedjorna har blivit stegfacit, och varje delkort har fått egna delfacit.
+- En senare del räknar själv om det den behöver: höjden i 3.459, \(x\) i 3.460 och \(a=4d\) i 3.462.
+- Myran (3.456) och spindeln (3.503) har fått en figur av de utvikta ytorna, med vägen som diagonal.
+- Ramen i 3.465 har fått en figur. Svarsraden i 3.465 stämmer nu med det rätta alternativet.
+- I 3.463 står ”cirka 2000 år” i stället för ”ungefär 2000 år”.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och `granska-svg` ger 0 ERROR och inga varningar i de nya figurerna.
+
+Nästa: `pythagoras` 3.624–3.634, se nedan.
+
+## `pythagoras`, sista delen: 3.624–3.634, 3.2000–3.2008 och 3.2148–3.2155
+
+Den här delen omfattar 28 uppgifter, främst på nivå 1–2 (`tools/bygg-fas5-ma2-pythagoras-d-2026-12-22.py` och `-e-`).
+
+- Pythagoras sats och roten står i rubrikerna med uppgiftens tal.
+- Omvändningen till Pythagoras sats prövas triangel för triangel (3.633, 3.634 och 3.2008).
+- Flervalens svarsrader är samma som det rätta alternativet.
+- I horisontuppgiften (3.2154) förenklas \((R+h)^2-R^2=2Rh+h^2\), så att räknaren inte behöver subtrahera två nästan lika stora tal.
+- ”ungefär” har ersatts med ”cirka”.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och `granska-svg` ger 0 ERROR.
+
+`pythagoras` är klart: 73 uppgifter, varav 66 omskrivna.
+
+Nästa: `likformighet`, se nedan.
+
+## `likformighet`, första delen: 3.07–3.161
+
+Inventeringen visar att 64 av områdets 75 uppgifter behöver arbete. Den här delen omfattar 14 uppgifter (`tools/bygg-fas5-ma2-likformighet-a-2026-12-22.py`).
+
+- Proportionen eller skalan står i rubriken, till exempel ”Likformiga trianglar: \(\frac{h}{14}=\frac{1{,}8}{2{,}4}\)” och ”Areaskalan \(=(\text{längdskalan})^2\)”.
+- Skugguppgifterna 3.57, 3.86 och 3.160 har fått en figur med föremålet och personen. Personen ritas förstorad men med samma form, så att båda trianglarna syns tydligt.
+- 3.161 löses nu med likformigheten mellan de två små trianglarna, \(\frac h4=\frac9h\), i stället för höjdsatsen \(h^2=pq\), som inte ingår i kursen. Ledtråden har skrivits om.
+- 3.43 har fått egna delfacit och ledtrådar.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och `granska-svg` ger 0 ERROR och inga varningar i figurerna.
+
+Nästa: `likformighet` 3.209–3.412, se nedan.
+
+## `likformighet`, andra delen: 3.209–3.404
+
+Den här delen omfattar 13 uppgifter (`tools/bygg-fas5-ma2-likformighet-b-2026-12-22.py`).
+
+- Facit 3.398–3.404 bestod bara av ”facit-metod”-stycken, med räkningar i löptext. Nu är de stegfacit där proportionen står i rubriken, till exempel ”Likformiga trianglar: \(\frac{x}{x+8}=\frac{9}{15}\)”, och varje räkning står på en egen rad.
+- Varför trianglarna är likformiga står i facit: gemensam vinkel och rät vinkel, eller parallella sidor.
+- Senare delar räknar själva om det de behöver: \(DB\) i 3.402 b och arean i 3.404 b.
+- 3.398 b räknar omkretsen direkt med längdskalan.
+- 3.399 och 3.400 har bara ett delkort. Där har ”a)” tagits bort ur ledtrådarna, och bokstäverna står i matematikläge.
+
+Svaren är oförändrade. Inga figurer har ändrats.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `likformighet` 3.409–3.517, se nedan.
+
+## `likformighet`, tredje delen: 3.409–3.517
+
+Den här delen omfattar 15 uppgifter (`tools/bygg-fas5-ma2-likformighet-c-2026-12-22.py`).
+
+- Löptexten med ”facit-metod” och ⇒-kedjor har blivit stegfacit där proportionen står i rubriken.
+- I 3.466–3.470 står det i rubriken vilka sidor som motsvarar varandra, till exempel ”Kortaste sidan \(9\) motsvarar \(6\), och \(x\) motsvarar \(8\)”.
+- 3.412 b löste \(y^2-9y+18=0\) genom faktorisering. Nu används pq-formeln.
+- 3.411 a löser \(\frac{h}{4{,}5}+\frac h8=1\) genom att multiplicera med 72. Formeln \(h=\frac{ab}{a+b}\) avslöjas därför inte före del b.
+- I A4-uppgiften (3.504) har den långa raden delats upp i tre steg.
+- ”Ungefär” har ersatts med ”cirka” i 3.512.
+
+Svaren är oförändrade. Inga figurer har ändrats.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `likformighet` 3.636–3.2170 och 6.08, se nedan.
+
+## `likformighet`, sista delen: 3.636–3.647, 6.08, 3.2009–3.2016, 3.2169 och 3.2170
+
+Den här delen omfattar 22 uppgifter, främst på nivå 1 (`tools/bygg-fas5-ma2-likformighet-d-2026-12-22.py`).
+
+- Skalan eller proportionen står i rubriken, till exempel ”Skala \(1:20\): verkligheten är \(20\) gånger så lång”.
+- Enhetsbyten har ett eget steg, och kartuppgiften 3.2010 motiverar \(1\text{ km}^2=10^{10}\text{ cm}^2\).
+- ⇒ och \quad har tagits bort.
+- Svaret i 3.645 är samma som det rätta alternativet.
+- 3.2014 svarar 202,5 kr i stället för 202,50 kr, eftersom frågan ber om en decimal.
+
+Svaren är i övrigt oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+`likformighet` är klart: 75 uppgifter, varav 64 omskrivna.
+
+Nästa: `topptriangel_transversal`, se nedan.
+
+## `topptriangel_transversal`, första delen: 3.08–3.186
+
+Inventeringen visar att 69 av områdets 71 uppgifter behöver arbete. Den här delen omfattar 18 uppgifter (`tools/bygg-fas5-ma2-topptriangel-a-2026-12-22.py`).
+
+- Satsen står utskriven i rubriken: ”Topptriangelsatsen: \(\frac{DE}{BC}=\frac{AD}{AB}\)” eller ”Transversalsatsen: \(\frac{AD}{DB}=\frac{AE}{EC}\)”.
+- Hela sidan \(AB=AD+DB\) har ett eget steg, och ⇒-kedjorna har delats upp på egna rader.
+- Ledtrådarna skrev sträckor utan matematikläge (”AB=AD+DB”). Nu står de i matematikläge.
+- 3.99 och 3.176 har fått egna delfacit.
+- I uppgiftstexten för 3.36, 3.69 och 3.100 har ”Dessutom är \(DE=8\) cm” blivit ”Sträckan \(DE\) är 8 cm”.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `topptriangel_transversal` 3.259–3.513, se nedan.
+
+## `topptriangel_transversal`, andra delen: 3.259–3.513
+
+Den här delen omfattar 22 uppgifter (`tools/bygg-fas5-ma2-topptriangel-b-2026-12-22.py`).
+
+- Facit 3.393–3.408 bestod av ”facit-metod”-stycken med räkningar i löptext. Nu är de stegfacit, och satsen står utskriven i rubriken.
+- 3.482–3.498 hade ⇒- och ⇔-kedjor. Varje räkning står nu på en egen rad.
+- 3.489 löser \(x^2-4x-20=0\) med pq-formeln i egna steg.
+- Senare delar räknar själva om det de behöver: längdskalan i 3.396 b, \(x\) i 3.408 b och lampans höjd i 3.498 b.
+- Ledtrådarna har sträckor i matematikläge, och ”a)” har tagits bort på ensamma delkort (3.393–3.397).
+- I 3.407 skriver Felix ”…, så \(DE=6\) cm” i stället för ”alltså är”. Figurens beskrivning säger nu ”Felix” i stället för ”En elev”.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `topptriangel_transversal` 3.600–3.2175, se nedan.
+
+## `topptriangel_transversal`, sista delen: 3.600–3.2175
+
+Den här delen omfattar 29 uppgifter (`tools/bygg-fas5-ma2-topptriangel-c-2026-12-22.py`). Därmed är området klart: 69 av 71 uppgifter är omskrivna.
+
+- Nivå 1-uppgifterna 3.600–3.611 hade rubriker utan matematik, till exempel ”Halvera BC” och ”Lös ut x”. Nu står delningsförhållandet eller satsen i rubriken.
+- ⇒-kedjorna i 3.607, 3.2017–3.2021, 3.2142, 3.2143, 3.2146 och 3.2172 har delats upp, så att varje räkning står på en egen rad.
+- 3.2174 och 3.2175 hade aligned-block. 3.2175 har nu pq-formeln i stegen ”Pq-formeln” och ”Sätt in p och q”, och ”Kontroll” heter ”Pröva: …”.
+- 3.2146 behåller rubriken ”Hela sidan: \(AB=AD+DB\)” från felrapporten 2026-12-11.
+- Ledtrådarna i 3.2017, 3.2019, 3.2021, 3.2022, 3.2141, 3.2143, 3.2146, 3.2174 b och 3.2175 har sträckor och variabler i matematikläge.
+- I 3.611 har ”alltså” strukits.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `bevis_likformighet`, se nedan.
+
+## `bevis_likformighet`, första delen: 3.22–3.206
+
+Området har 76 uppgifter, och 74 av dem behöver arbete. Den här delen omfattar 16 uppgifter (`tools/bygg-fas5-ma2-bevis-likformighet-a-2026-12-22.py`).
+
+- De flesta bevisen var lösa stycken. Nu är de steglistor där rubriken säger vad som visas, till exempel ”Gemensam vinkel: \(\angle A\)” eller ”Två par lika vinklar: \(\triangle ADE\sim\triangle ABC\)”.
+- Nio uppgifter hade samma mallfras som ledtråd (”Utgå från lika vinklar eller proportionella motsvarande sidor …”). Nu har varje uppgift en egen ledtråd.
+- 3.109 har fått en figur av parallelltrapetsen med diagonalerna. 3.146 har fått en figur med de två trianglarna.
+- 3.149 visar \(h^2=pq\) genom att först motivera \(\angle DCB=\angle A\). Satsen namnges inte, eftersom höjdsatsen inte ingår i kursen.
+- 3.152 hade ett gathered-block. Nu står ett led per rad.
+- 3.177 b visade ”0{,}4cdot15”. Felet är rättat.
+- ”Alltså” och ”Dessutom” har strukits ur svarsraderna.
+
+Svaren är oförändrade i sak.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade. granska-svg ger ERROR=0, och de nya figurerna har inga varningar.
+
+Nästa: `bevis_likformighet` 3.253–3.487, se nedan.
+
+## `bevis_likformighet`, andra delen: 3.253–3.410
+
+Den här delen omfattar 13 uppgifter (`tools/bygg-fas5-ma2-bevis-likformighet-b-2026-12-22.py`).
+
+- Nivå 1-uppgifterna 3.253–3.314 har fått steglistor där rubriken visar vinklarna eller kvoterna.
+- Svarsraderna i 3.282, 3.286 och 3.314 har samma text som det rätta alternativet.
+- 3.406 och 3.410 hade ”facit-metod”-stycken. Nu står ett steg per beräkning, och delkort c i 3.410 räknar själv ut arean av \(CDP\).
+- I frågan i 3.286 har ”dessutom” strukits: ”Vad mer behöver du visa om vinklarna?”
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `bevis_likformighet` 3.438–3.487, se nedan.
+
+## `bevis_likformighet`, tredje delen: 3.438–3.487
+
+Den här delen omfattar 16 uppgifter (`tools/bygg-fas5-ma2-bevis-likformighet-c-2026-12-22.py`).
+
+- A-bevisen 3.438–3.446 (bisektrissatsen, parallellogrammen, skuggan, stolparna, medianerna, kvadraten, Novas slutsats och omvändningen till \(h^2=pq\)) var lösa stycken med ”Steg 1”, punktlistor och ⟹-kedjor. Nu är de steglistor, och svarsraden är slutsatsen.
+- I 3.438 och 3.443 stod tidigare halva beviset i svarsraden.
+- 3.438 behåller bedömningsraden ”Kommunikation (1 A-poäng)”, eftersom analysverktyget läser den.
+- I Novas citat i 3.445 står ”Därför är” i stället för ”Alltså är”.
+- Delkort b i 3.440 och 3.441 motiverar likformigheten kort på nytt.
+- 3.471–3.487 har fått rubriker med vinklarna eller kvoterna, och ⇒-kedjorna har delats upp.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `bevis_likformighet` 3.686–3.2171, se nedan.
+
+## `bevis_likformighet`, sista delen: 3.686–3.2173
+
+Den här delen omfattar 27 uppgifter (`tools/bygg-fas5-ma2-bevis-likformighet-d-2026-12-22.py`). Därmed är området klart: 72 av 76 uppgifter är omskrivna, och 2 var redan bra.
+
+- Nivå 1-uppgifterna 3.686–3.697 var lösa stycken med \quad-rader, och svaret var bara ”Ja.” eller ”Nej.” Nu är de steglistor, och svarsraden har det rätta alternativets text.
+- 3.2082–3.2173 hade rubriker utan matematik, till exempel ”Lös”, ”Längdskala” och ”Kommentar”, och ⇒-kedjor. Nu visar rubrikerna vinklarna, kvoterna eller sambandet, och varje räkning står på en egen rad.
+- 3.2083 och 3.2084 löser ut höjden och kateten ur likformigheten, utan att namnge någon sats.
+- I Noahs citat i 3.2088 och i en alternativkommentar har ”alltså” strukits.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `kordasatsen_biskarningssatsen`, se nedan.
+
+## `kordasatsen_biskarningssatsen`, första delen: 3.09–3.204
+
+Området har 76 uppgifter, och 66 av dem behöver arbete. Den här delen omfattar 22 uppgifter (`tools/bygg-fas5-ma2-korda-a-2026-12-22.py`).
+
+- Pq-lösningarna hade aligned-block och rubrikerna ”Utveckla och samla termer” och ”Beräkna båda rötterna”. Nu står ”Kordasatsen: produkterna av delarna är lika, \(a\cdot b=c\cdot d\)”, normalformen, ”Pq-formeln” och ”Sätt in p och q” i egna steg, och sist ett steg som väljer den positiva roten.
+- Tio uppgifter beskrev kordorna bara i ord: 3.30, 3.37, 3.44, 3.111, 3.119, 3.133, 3.168, 3.169, 3.178 och 3.179. De har fått en schematisk figur med två kordor (`fig_kordor` i `tools/fas5_geo_hjalp.py`). I 3.30, 3.111 och 3.169 ligger P exakt mitt på kordan.
+- Flera ledtrådar gav hela ekvationen, till exempel ”Kordasatsen ger 4·6=8x” i 3.89. Nu pekar de mot metoden.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade. granska-svg ger ERROR=0, och de tio nya figurerna har inga varningar.
+
+Nästa: `kordasatsen_biskarningssatsen` 3.299–3.529, se nedan.
+
+## `kordasatsen_biskarningssatsen`, andra delen: 3.299–3.529
+
+24 uppgifter (`tools/bygg-fas5-ma2-korda-b-2026-12-22.py`).
+
+- Bevisen 3.447 och 3.448 var punktlistor med ⟹. Nu har de ett steg för varje vinkelpar, ett för likformigheten och ett för förhållandet. 3.447 behåller raden om kommunikationspoängen (C-nivå).
+- Tallriken 3.449, cirkeln 3.450 och bron 3.453 var löpande text. Nu får diametern genom kordans mittpunkt ett eget steg. 3.453 förklarar den andra roten i ett eget steg.
+- Pq-formeln står i egna steg i 3.451, 3.453, 3.510 och 3.527.
+- Bisektrissatsen (3.514–3.529) står i rubriken som \(\dfrac{BD}{DC}=\dfrac{AB}{AC}\), och varje räkning står på en egen rad. 3.525 jämför de två kvoterna.
+- 3.299 har fått en figur. ”Ungefär” har ersatts med ”Cirka”, och ledtrådarna har bokstäverna i matematikläge.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel (35 kort) och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade. granska-svg ger ERROR=0, och den nya figuren har inga varningar.
+
+Nästa: `kordasatsen_biskarningssatsen` 3.612–3.2121, se nedan.
+
+## `kordasatsen_biskarningssatsen`, sista delen: 3.612–3.2121
+
+20 uppgifter (`tools/bygg-fas5-ma2-korda-c-2026-12-22.py`). Därmed är området klart: 76 uppgifter, varav 66 omskrivna.
+
+- Nivå 1-korten 3.612–3.621 hade facit med ett enda stycke och ⇒. 3.2023–3.2121 hade allmänna rubriker som ”Kordasatsen”, ”Lös” och ”Radien”. Nu står satsen i rubriken med uppgiftens egna beteckningar, och varje räkning står på en egen rad.
+- 3.2026 har pq-formeln i egna steg i stället för ett aligned-block.
+- Flervalens svarsrad är det rätta alternativets text (3.614, 3.619, 3.2116).
+- 3.2026, 3.2120 och 3.2121 har fått figur. `fig_kordor` kan nu markera medelpunkten (`medel`), vilket används i 3.2121. I 3.2026 är cirkeln ofylld och största bredden satt i px, som testet för 3.2000–3.2052 kräver. Det testets antal figurer har höjts från 29 till 30.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade. granska-svg ger ERROR=0, och de tre nya figurerna har inga varningar.
+
+Nästa: `avstandsformeln_mittpunktsformeln`, se nedan.
+
+## `avstandsformeln_mittpunktsformeln`, första delen: 3.05–3.358
+
+Området har 65 uppgifter som behöver arbete. Den här delen omfattar 27 av dem (`tools/bygg-fas5-ma2-avstand-a-2026-12-22.py`).
+
+- Facit var oftast stycken utan rubriker, med \((1+x_B)/2=4\Rightarrow x_B=7\) och \(\Delta x=6,\qquad\Delta y=8\) på samma rad.
+- Nu visar en rubrik formeln: ”Avståndsformeln: \(d=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\)” eller ”Mittpunktsformeln: …”. Förflyttningen i \(x\)- och \(y\)-led står på egna rader, och när mittpunktsformeln används baklänges får varje koordinat ett eget steg.
+- 3.201 b räknar \(AB=2\cdot MB\) med de givna \(M\) och \(B\), som `felrapporter-2026-10-14-1325` kräver.
+- I 3.06 och 3.183 är de långa kvadreringsraderna delade på \(PA^2\) och \(PB^2\).
+- Ledtråden i 3.128 gav siffrorna, och ledtrådarna i 3.174 och 3.183 var allmänna. Alla tre är omskrivna.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel (33 kort) och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `avstandsformeln_mittpunktsformeln` 3.492–3.2040, se nedan.
+
+## `avstandsformeln_mittpunktsformeln`, andra delen: 3.492–3.2040
+
+16 uppgifter (`tools/bygg-fas5-ma2-avstand-b-2026-12-22.py`).
+
+- Formeln står i en rubrik. Varje sida eller koordinat räknas i ett eget steg, och varje räkning står på en egen rad. Raderna med ⇔, \quad och aligned är uppdelade.
+- 3.493 har pq-formeln i egna steg. 3.518 svarar i längdenheter i stället för ”l.e.”.
+- **Fel i 3.2036:** alternativkommentarerna var kopierade från 3.508. Det rätta alternativet ”Rätvinklig” hade kommentaren ”Ingen kombination uppfyller Pythagoras sats”, och de andra talade om sidorna √40 och √32. Alternativet ”Alla sidor är olika långa” var också sant. Kommentarerna är omskrivna, och det alternativet har ersatts med ”Trubbvinklig”, så att bara ett alternativ är rätt.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `avstandsformeln_mittpunktsformeln` 3.2176–3.2241, se nedan.
+
+## `avstandsformeln_mittpunktsformeln`, sista delen: 3.2176–3.2241
+
+22 uppgifter (`tools/bygg-fas5-ma2-avstand-c-2026-12-22.py`). Därmed är området klart: alla 65 uppgifter som behövde arbete är omskrivna.
+
+- Facit hade redan formeln i rubriken men flera räkningar på samma rad, med aligned, \qquad, \quad och ⇒. `dela_matte` delar varje sådant block i rader, och en rad som börjar med ”=” får vänsterledet från raden ovanför. Varje uppgift är kontrollerad för sig i mobilvyn.
+- Sex rader blev för breda när de delades upp: \(PA^2=PB^2\) med båda leden utskrivna. Nu står \(PA^2\) och \(PB^2\) på var sin rad, i 3.2176, 3.2177, 3.2234, 3.2238, 3.2239 och 3.2241.
+- Allmänna rubriker (”Kontroll”, ”Utveckla”, ”Två punkter”) har fått uppgiftens innehåll. Text och ledtrådar med koordinater utan matematikläge är rättade.
+
+Svaren och figurerna i facit är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `koordinatgeometri_problemlosning`, se nedan.
+
+## `koordinatgeometri_problemlosning`, första delen: 3.12–3.205
+
+26 uppgifter (`tools/bygg-fas5-ma2-koordgeo-a-2026-12-22.py`).
+
+- Facit var stycken utan rubriker. Nu är det numrerade steg, och avståndsformeln, mittpunktsformeln, Pythagoras sats, triangelns area och cirkelns ekvation står utskrivna i rubrikerna.
+- \Rightarrow och \qquad är borta, och varje rad har en räkning.
+- 3.12 och 3.53 löses med pq-formeln. I 3.53 visar ett eget steg varför bara en av rötterna ger en punkt ovanför \(A\).
+- Bevisen (3.15, 3.28, 3.55) har steg för val av koordinater, beräkning och slutsats.
+- Ledtrådar som var allmänna (3.195, 3.205) eller gav basen och höjden (3.112) är omskrivna.
+- Kommentarerna till flervalsalternativen i 3.66, 3.135 och 3.203 står i matematikläge, och ”alltså” är borta.
+- Figuren i facit till 3.112 står kvar.
+
+Svaren och alternativen är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Tre tester som inte läser Ma2-banken fallerar på main efter ändringar i andra sessioner: `felrapporter-2026-10-23-1345` (Fy2, ordet magnitud), `ma1-dolda-modeller-2026-11-02` och `ma1-verktyg-2026-10-15`. De är inte åtgärdade här.
+
+Nästa: `koordinatgeometri_problemlosning` 3.268–3.2164.

@@ -3590,7 +3590,7 @@
 ? Beror motkraftens storlek på satellitens massa?
 
 ## 4.827
-? Vem utövar kraften på A? Hur stor kraft får den personen tillbaka?
+? Vem utövar kraften på A? Hur stor kraft får det barnet tillbaka?
 
 ## 4.829
 ? Kan motkraften till en gravitationskraft vara av något annat slag?
@@ -7295,7 +7295,7 @@
 ? Hur stor rörelsemängd har varje vagn åt sitt håll? Vad blir skillnaden?
 
 ## 5.80
-? Vad bevaras när kulan fastnar? Vad bromsar klossen sedan?
+? Vad bevaras när kulan fastnar? Vad bromsar blocket sedan?
 
 ## 5.81
 ?a Vad är 4,0 kg gånger 5,0 m/s?
@@ -9339,7 +9339,7 @@
 ?c Hur många timmar är 2 dygn? Hur många milliamperetimmar delas på dem?
 
 ## 8.469
-? Motverkar jonernas rörelse elektronernas ström, eller förstärker den den?
+? Motverkar jonernas rörelse elektronernas ström, eller bidrar den till strömmen?
 
 ## 8.575
 ? Hur stor är laddningen vid 2 s och vid 5 s? Hur många sekunder går däremellan?

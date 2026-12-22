@@ -26,12 +26,12 @@ test('Symmetrikortets slutsvar gäller kraftsumman, inte en grannes kraft',()=>{
 });
 test('Förändringskort har egna givna startvärden och entydigt utgångsläge',()=>{
  for(const part of q('8.21').spelDelar.filter(p=>['b','c'].includes(p.etikett)&&p.t))
-  assert.match(part.t,/Kraften mellan två/);
+  assert.match(part.t,/Kraften mellan kulorna är 0,24 mN/);
  // 8.72: felrapport 2026-12-08 08:35. ”Avståndet ändras inte” efter b (6,0 cm) var tvetydigt; avståndet skrivs ut.
  for(const part of q('8.72').spelDelar.filter(p=>['b','c'].includes(p.etikett)))
   assert.match(part.t,/Vid avståndet 3,0 cm är kraften 5,4·10⁻⁴ N/);
  assert.match(q('8.72').spelDelar[2].t,/Avståndet är fortfarande 3,0 cm/);
- assert.match(q('8.72').t,/c\) Avståndet är 3,0 cm igen/);
- assert.equal(q('8.21').spelDelar.length,3);assert.match(q('8.21').t,/d\)/);
+ assert.match(q('8.72').t,/<li>Avståndet är 3,0 cm igen/);
+ assert.equal(q('8.21').spelDelar.length,3);assert.match(q('8.21').t,/<li>Beskriv med ord hur kraften ändras/);
  assert.match(q('8.21').s,/facit-mark">d\)<\/span>/);
 });

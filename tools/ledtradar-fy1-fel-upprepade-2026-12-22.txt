@@ -1,0 +1,431 @@
+## 9.5
+?b Hur många sekunder är 1 600 år?
+?c Hur stor andel av kärnorna sönderfaller varje sekund? Hur många blir det av alla kärnor?
+
+## 9.18
+?c Aktiviteten är känd den här gången. Vad ska den delas med för att ge antalet kärnor?
+
+## 9.29
+? Hur många sekunder är 30 år? Vad behöver du räkna ut av halveringstiden innan du får aktiviteten?
+
+## 9.30
+?,a Hur många sekunder är 2,4 minuter? Vad är sambandet mellan halveringstid och sönderfallskonstant?
+?b Hur många av de 5,0 miljoner kärnorna sönderfaller per sekund?
+
+## 9.139
+? Hur många sönderfall per sekund är 2,40 kBq? Vad behöver du räkna ut av halveringstiden?
+
+## 9.81
+?,a Hur många sekunder går det på 8 dygn?
+?b Vad ger sönderfallskonstanten gånger antalet kärnor?
+
+## 9.85
+?,a Hur många sekunder är 6,0 timmar?
+?b Är antalet kärnor större eller mindre än aktiviteten? Vilket samband visar det?
+
+## 9.338
+?,a Vad är halveringstiden i sekunder? Hur får du sedan aktiviteten ur antalet kärnor?
+
+## 9.345
+?,a Hur många sekunder är 20,39 minuter?
+?c Hur stor andel av kärnorna sönderfaller varje sekund?
+
+## 9.423
+? Vad är 0,23 Bq i sönderfall per sekund? Hur får du sönderfallskonstanten ur halveringstiden?
+
+## 9.4
+?b Vilken halveringstid visar tabellen? Hur många sekunder är den?
+
+## 9.143
+? Hur många sekunder är 10 timmar? Vad ska \(\ln2\) delas med?
+
+## 9.335
+?a Hur många sekunder är halveringstiden? Blir sönderfallskonstanten stor eller liten när kärnan lever så länge?
+
+## 9.133
+? Har det gått mer eller mindre än två halveringstider när 40 % är kvar? Vilken ekvation ger tiden?
+
+## 9.137
+? Hur gammalt vore tyget om hälften var kvar? Vilken ekvation får du när 35 % är kvar?
+
+## 9.141
+? Hur många gånger måste aktiviteten halveras för att gå från 800 Bq till 150 Bq?
+
+## 9.83
+?b Är träbiten yngre eller äldre än en halveringstid när 52 % är kvar?
+
+## 9.347
+? Hur stor andel av aktiviteten fanns kvar vid ankomsten? Är det mer eller mindre än hälften?
+
+## 9.356
+? Hur stor andel är 3 500 Ci av 5 000 Ci? Hinner det gå en hel halveringstid?
+
+## 9.361
+? Hur stor andel av aktiviteten är kvar vid 2 000 Bq per liter? Vad ska exponenten vara?
+
+## 9.424
+?b Hur stor andel är 0,121 av 0,23? Vad säger det om åldern jämfört med halveringstiden?
+?c Hur många gånger mindre är aktiviteten än i levande material? Ungefär hur många halveringar är det?
+
+## 9.426
+?a Hur stor andel av aktiviteten är kvar? Hur gammalt kan benet då vara jämfört med en halveringstid?
+
+## 9.41
+?b Hur många halveringstider är 10,5 år?
+?c Hur många halveringstider är 15,8 år? Hur stor del är då kvar?
+
+## 9.79
+?,a Hur stor del av en halveringstid är 10 år? Vad ska stå i exponenten?
+?b Hur stor del av en halveringstid är 100 år? Hinner aktiviteten halveras?
+
+## 9.341
+?,a Hur många kärnor behövs för aktiviteten 150 kBq? Vilken massa har varje atom?
+?c Hur stor del av en halveringstid är 75 år?
+
+## 9.71
+?a Vad är bränslets massa i u, och vad är produkternas?
+
+## 9.291
+? Hur stor massa har två deuteriumkärnor tillsammans? Hur mycket mindre är massan efteråt?
+
+## 9.414
+?a Fotonen har ingen massa. Hur mycket lättare är deuteriumatomen än väteatomen och neutronen tillsammans?
+?b Vad blir massan när deuterium tar upp en neutron, om inget försvinner? Vad väger tritium i verkligheten?
+
+## 9.416
+?a Vilka två massor ska du addera före reaktionen, och vilka två efter?
+
+## 9.417
+?a Båda atomerna före reaktionen är likadana. Hur mycket massa saknas efteråt?
+
+## 9.418
+?a Vad är skillnaden mellan massan före och efter reaktionen? Hur räknar du om den till MeV?
+
+## 9.419
+?a Det bildas två heliumatomer. Vad är deras massa tillsammans jämfört med massan före?
+
+## 9.567
+? Vilka atommassor hör till vänster sida, och vilka till höger? Hur stor är skillnaden?
+
+## 9.49
+?a Hur mycket väger blyatomen och heliumatomen tillsammans? Vad är skillnaden mot polonium?
+
+## 9.76
+?,a Vilka två atomer finns efter sönderfallet? Hur mycket massa saknas då?
+?b Vad händer med masstalet 210 när två protoner och två neutroner försvinner?
+
+## 9.109
+? Hur mycket lättare är radium och helium tillsammans än torium?
+
+## 9.110
+?a Vilket masstal blir kvar? Vilket ämne har två protoner färre än plutonium?
+?b Vad är massan efter sönderfallet? Hur gör du om skillnaden från u till MeV?
+
+## 9.111
+?a Hur många protoner förlorar plutoniumkärnan? Hur många nukleoner är kvar?
+?b Hur stor är massminskningen i u?
+
+## 9.115
+? Vad är summan av massorna efter sönderfallet? Vart har resten av massan tagit vägen?
+
+## KG-FY1-ALFA-03
+? Hur mycket mindre är massan efter sönderfallet än före? Vad motsvarar 1 u i MeV?
+
+## 9.10
+?a Vilket ämne har två protoner färre än radium?
+?d Vad blir 0,005230 u i MeV om 1 u motsvarar 931,5 MeV?
+
+## 9.39
+?a Vad ska summan av masstalen och summan av atomnumren bli på höger sida?
+
+## 9.119
+?a Båda sönderfallen ger samma kärna. Hur många protoner och hur många nukleoner har den?
+
+## 9.69
+?,a Blir energin större eller mindre än 931,5 MeV när massan minskar med 0,0056 u?
+
+## 9.198
+? Ungefär hur stor del av 1 u försvinner? Hur stor del av 931,5 MeV blir det?
+
+## 9.839
+? Den här gången är energin känd. Vad ska den delas med för att ge massan i u?
+
+## 9.17
+?a Plutoniumkärnan förlorar fyra nukleoner. Hur många av dem är protoner?
+
+## 9.50
+?a Vilket masstal ger summan 226 tillsammans med 4? Gör likadant med atomnumren.
+
+## 9.75
+?a Vad är 210 minus alfapartikelns masstal? Vilket grundämne har två protoner färre än polonium?
+
+## 9.108
+?b Vilket grundämne har två protoner färre än seaborgium?
+?c Hur många protoner har kärnan kvar när aktinium har förlorat två?
+?e Vad blir masstalet när 216 minskar med fyra? Vilket grundämne är det?
+
+## 9.112
+?a Vilket masstal och atomnummer har \(\alpha\)? Vad måste \(X\) ha för att summorna ska stämma?
+
+## 9.218
+? Vad blir 92,16 MeV delat lika på nukleonerna?
+
+## 9.220
+? Hur stor del av de 492,2 MeV får varje nukleon i järnkärnan?
+
+## 9.221
+? Heliumkärnan har få nukleoner. Hur mycket bindningsenergi går det på var och en?
+
+## 9.222
+? Vad betyder ”per nukleon”? Vad ska 104,7 MeV delas med?
+
+## 9.394
+?b Ska du dela med antalet protoner, antalet neutroner eller alla nukleoner?
+
+## 9.395
+?b Hur många nukleoner har bly-206? Brukar värdet för tunga kärnor vara större eller mindre än 10 MeV?
+
+## 9.61
+?a Vilka partiklar bygger upp en atomkärna, och hur många av varje sort finns här?
+
+## 9.62
+?a Vad betyder talet 56 i järn-56? Räknas elektronerna in?
+
+## 9.63
+?a Vad räknar masstalet, och vad räknar atomnumret?
+?b Av 40 nukleoner i kalium-40 är några protoner. Hur många är resten?
+?c Vilken skillnad finns mellan jodkärnans masstal och atomnummer?
+?d Vad blir kvar av de 137 nukleonerna när du räknar bort protonerna?
+
+## 9.159
+? Vilken viktfaktor har gammastrålning? Vad gör den med dosens värde?
+
+## 9.163
+? Vad räknas den absorberade dosen om med? För vilken strålning är den faktorn störst?
+
+## 9.15
+?,a Vilken viktfaktor hör till gammastrålning och vilken till alfastrålning? Räkna en i taget.
+
+## 9.170
+? Gör gammastrålning mer eller lika stor biologisk skada som den absorberade dosen anger?
+
+## 9.181
+? Neutronstrålning är mer skadlig än gammastrålning. Hur många gånger räknas dosen här?
+
+## GY25-FY1-EM-02
+? Hur många svängningar per sekund är 100 MHz? Hur långt hinner vågen på en svängning?
+
+## 9.304
+? Vilken storhet ska lösas ut, frekvensen eller våglängden? Hur många nanometer går det på en meter?
+
+## 9.305
+? Hur många våglängder på 3,2 m ryms i sträckan ljuset går på en sekund?
+
+## 9.475
+? Vad blir frekvensen när ljusfarten delas med våglängden 2,0 m?
+
+## 9.476
+? Hur många hertz är 2,45 GHz? Blir våglängden närmast en millimeter, en decimeter eller en meter?
+
+## 9.344
+? Hur många kilogram är 6,7 µg? Hur många fosforatomer motsvarar det?
+
+## 9.355
+? Hur många toriumatomer finns i 300 mg? Hur stor andel av dem sönderfaller varje sekund?
+
+## 9.358
+? Hur många uranatomer finns i 60 g? Vad är halveringstiden i sekunder?
+
+## 9.359
+?,a Hur många uranatomer finns i glasyren? Hur får du sönderfallskonstanten?
+
+## 9.360
+?,a Hur många plutoniumatomer finns i 11,0 kg? Hur många av dem sönderfaller varje sekund?
+
+## 3.369
+?c Stenen stannar till slut. Vilket samband binder ihop farten 12 m/s och sträckan 32 m?
+
+## 3.370
+?a Vilken fart har elektronerna från början? Hur många meter är 15 cm?
+
+## 3.380
+?c Du känner farten i A, accelerationen och sträckan. Vilket samband innehåller just dem och slutfarten?
+
+## 3.381
+?c Vilket tecken har accelerationen när tåget bromsar? Vad är skillnaden mellan farterna i kvadrat?
+
+## 3.382
+?c Du känner båda farterna och sträckan. Vilket samband ger accelerationen direkt?
+
+## 3.383
+?c Var farten i A större eller mindre än 13 m/s? Vilket samband innehåller inte tiden?
+
+## 3.384
+?b Vilka tre storheter är givna när tåget bromsar? I vilket samband saknas tiden?
+?c Farten fördubblas på 162 m. Vilket samband binder ihop farterna och sträckan?
+
+## 3.387
+?a Titta bara på sträckan AB. Vilka farter gäller där, och vilket samband klarar sig utan tiden?
+
+## 6.26
+?a Hur tung är en vattenpelare som är 3,5 m hög och har arean 1 m²?
+
+## 6.67
+? Vilka tre storheter bestämmer hur mycket trycket ökar med djupet?
+
+## 6.70
+?a Ska lufttrycket räknas med när frågan gäller skillnaden mot ytan?
+
+## 6.101
+?a Vad ger trycket från bara vattnet, utan luften ovanför?
+
+## 6.436
+?a Hur många kilopascal ger 10,0 m vatten? Behövs lufttrycket i den här delen?
+
+## 6.457
+?a Hur många meter är 20 cm? Spelar glasets bredd någon roll?
+
+## 7.4
+? Hur mycket energi behövs för att värma 1 kg järn 1 K? Hur ändras den för 2,5 kg och 60 K?
+
+## 7.66
+? Vilket värde hör till järn? Vad betyder det för 1 kg som värms 1 K?
+
+## 7.67
+? Vilken specifik värmekapacitet har koppar? Vad ska den multipliceras med?
+
+## 7.36
+?b Behövs effekten här, eller räcker massan, värmekapaciteten och temperaturändringen?
+
+## 7.83
+?a Behöver du verkningsgraden för den här delen? Vilka värden gäller själva aluminiumet?
+
+## 7.76
+? Hur mycket energi tar vattnet upp? Hur många grader måste aluminiumet då ha svalnat?
+
+## 7.168
+? Hur många grader svalnar kopparn? Hur mycket energi måste den lämna till vattnet?
+
+## 7.169
+? Vattnet värms bara 4,0 °C, men det är 10,0 kg. Hur mycket energi har aluminiumet lämnat?
+
+## 7.173
+? Hur mycket energi får vattnet? Bly har låg värmekapacitet. Vad betyder det för temperaturen från början?
+
+## 7.182
+? Hur mycket energi får vattnet när det värms 0,20 °C? Hur många grader svalnar kulan?
+
+## 7.186
+? Hur stor energi har järnet lämnat till vattnet? Vilken temperaturändring ger det hos 0,40 kg järn?
+
+## 7.33
+?a Vilka av talen i texten beskriver vattnet, och vilket beskriver värmaren?
+
+## 7.42
+?a Hur många grader värms vattnet? Behövs stenen i den här delen?
+
+## 7.137
+?a Hur stor är temperaturändringen, och vilken specifik värmekapacitet har vatten?
+
+## 7.139
+?a Hur många grader värms metallbiten? Vad blir energin per kilogram och grad?
+
+## 7.112
+? Isen måste först värmas till 0 °C. Räcker vattnets energi sedan till att smälta allt?
+
+## 7.218
+?a Hur mycket energi krävs för att smälta 100 g is? Kan vattnet lämna så mycket utan att frysa?
+?c Hur mycket energi lämnar vattnet när det kyls till 0 °C? Hur mycket is räcker det till?
+
+## 7.220
+? Hur stor massa har isbitarna tillsammans? Vilka steg går isen igenom innan den har samma temperatur som vattnet?
+
+## 7.223
+?a Vad kräver mest energi, att värma isen till 0 °C eller att smälta den? Räcker vattnets energi till båda?
+
+## 6.163
+? Vad är temperaturerna i kelvin? Hur hänger tryck och temperatur ihop när volymen är låst?
+
+## 6.167
+? Hur många kelvin är −33,0 °C och 100 °C? Hur många gånger större blir trycket?
+
+## 6.364
+? Vad händer med volymen när trycket är detsamma och kelvintemperaturen fördubblas?
+
+## 6.520
+? Varför blir det fel att säga att temperaturen tredubblas? Vad är kvoten i kelvin?
+
+## 6.523
+? Hur många kelvin är −20 °C? Hur många gånger större är sluttemperaturen?
+
+## 6.286
+? Skulle volymen öka eller minska om bara trycket ändrades? Vad gör den högre temperaturen?
+
+## 6.288
+? Vilka tre storheter ändras? Vilken kvot är densamma i båda tillstånden?
+
+## 6.179
+? Vad är temperaturerna i kelvin? Vilken ändring påverkar volymen mest, trycket eller temperaturen?
+
+## 6.530
+?a Vilken kvot av tryck, volym och temperatur är konstant? Vilken enhet måste temperaturen ha?
+?d Trycket blir 2,60 gånger så stort. Hur mycket ändras temperaturen i kelvin?
+
+## 8.11
+?,a Hur många meter är 5 cm? Hur många volt går det då på varje meter?
+
+## 8.29
+?b Vad blir 120 V fördelat på avståndet i meter?
+
+## 8.47
+?,a Vilket avstånd avgör fältet, plattornas längd eller avståndet mellan dem?
+
+## 8.60
+?,a Hur många meter är 2,5 cm? Vad gör det korta avståndet med antalet volt per meter?
+
+## 8.105
+?b Hur många meter är 1,5 cm? Blir fältet starkare eller svagare när plattorna står tätt?
+
+## 8.168
+?,a Vad betyder enheten V/m? Vilka två värden behöver du?
+
+## 8.23
+?b Påverkar minustecknet hur stor kraften blir? Hur många meter är 4,0 cm?
+
+## 8.57
+?b Hur många coulomb är 4,0 nC och 6,0 nC? Vad ska avståndet göras med i Coulombs lag?
+
+## 8.72
+?,a Vilka värden ska in i Coulombs lag? Hur skriver du 3,0 cm i meter?
+
+## 8.74
+?b Vad blir produkten av laddningarna i C²? Vad blir avståndet i kvadrat?
+
+## 8.159
+?,a Är kraften lika stor på båda partiklarna? Vilken lag ger den?
+
+## 8.40
+?a Laddningarna måste passera båda resistorerna. Blir den totala resistansen större eller mindre än 330 Ω?
+
+## 8.124
+?b Hur stort motstånd möter strömmen på hela vägen genom kretsen?
+?c Vilken lag kopplar ihop 9,0 V, 300 Ω och strömmen?
+
+## 8.125
+?a Finns det mer än en väg för strömmen? Vad betyder det för resistansen?
+
+## 8.132
+?a Läs av resistanserna i figuren. Vad händer med dem när resistorerna sitter efter varandra?
+
+## 8.138
+?a Kan man byta båda resistorerna mot en enda? Vilken resistans måste den ha?
+?b Hela spänningen 9,0 V ligger över båda resistorerna tillsammans. Vilken resistans ska du räkna med?
+
+## 8.55
+?b Räcker det att räkna på en av resistorerna när batteriets spänning ligger över båda?
+
+## 8.62
+?b Vilken resistans har de tre resistorerna tillsammans? Vad är batteriets spänning?
+
+## 8.131
+?b Hur stor är resistansen i hela kretsen? Vilken lag ger sedan strömmen?

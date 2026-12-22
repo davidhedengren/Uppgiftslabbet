@@ -1925,3 +1925,678 @@ test('regressionsanalys_olika_modeller (2.17–2.119): stegfacit för resonemang
   }
   for (const x of ['2.39', '2.100']) assert.match(id(x).s, /max-width:380px/, x);
 });
+
+test('regressionsanalys_olika_modeller (2.240–2.374): stegfacit, flervalen förklarar det rätta alternativet, 2.372 riktat', () => {
+  for (const x of ['2.240', '2.254', '2.266', '2.282', '2.367', '2.368', '2.369', '2.370', '2.371', '2.372', '2.373', '2.374']) {
+    const q = id(x);
+    assert.equal(q.omr, 'regressionsanalys_olika_modeller', x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    const text = JSON.stringify([q.t, q.s, q.ledtrad, q.kgInstruktion, q.alternativ, q.spelDelar]);
+    assert.doesNotMatch(text, /[Ee]xtrapol|[Aa]lltså|[Uu]ngefär|[Dd]essutom|\\\\q?quad|[Ee]levens|intervalleten/, x);
+  }
+  assert.match(id('2.372').s, /geogebra-kalkylblad-perspektiv\.png/);
+  assert.match(id('2.369').s, /Liams påstående/);
+});
+
+test('regressionsanalys_olika_modeller (2.454–2.711): stegfacit, delade facit, ingen ungefär i uppgiftstexterna', () => {
+  for (const x of ['2.454', '2.455', '2.477', '2.478', '2.479', '2.480', '2.513', '2.514', '2.582', '2.583', '2.600', '2.613',
+    '2.711']) {
+    const q = id(x);
+    assert.equal(q.omr, 'regressionsanalys_olika_modeller', x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    const text = JSON.stringify([q.t, q.s, q.ledtrad, q.kgInstruktion, q.alternativ, q.spelDelar]);
+    assert.doesNotMatch(text, /[Ee]xtrapol|[Aa]lltså|[Uu]ngefär|[Dd]essutom|\\\\q?quad|facit-metod/, x);
+  }
+  assert.doesNotMatch(id('2.711').ledtrad, /x = 0/);
+  assert.match(id('2.480').t, /vid vilken tidpunkt/);
+});
+
+test('regressionsanalys_olika_modeller (2.769–2.907): stegfacit, inget extrapolera, GeoGebra i 2.769', () => {
+  for (const x of ['2.769', '2.770', '2.771', '2.772', '2.773', '2.774', '2.775', '2.776', '2.777', '2.900', '2.901', '2.902',
+    '2.904', '2.905', '2.907']) {
+    const q = id(x);
+    assert.equal(q.omr, 'regressionsanalys_olika_modeller', x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    const text = JSON.stringify([q.t, q.s, q.ledtrad, q.kgInstruktion, q.alternativ, q.spelDelar]);
+    assert.doesNotMatch(text, /[Ee]xtrapol|[Aa]lltså|[Uu]ngefär|[Dd]essutom|\\\\q?quad|QuadReg|på räknaren/, x);
+  }
+  assert.equal(id('2.769').geogebra, true);
+  assert.match(id('2.773').s, /geogebra-kalkylblad-perspektiv\.png/);
+});
+
+test('regressionsanalys_olika_modeller (2.1934–2.1965): en räkning per rad, ingen -b/(2a), området klart', () => {
+  for (const x of ['2.1934', '2.1935', '2.1940', '2.1950', '2.1951', '2.1954', '2.1955', '2.1957', '2.1958', '2.1960', '2.1961',
+    '2.1962', '2.1965']) {
+    const q = id(x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /aligned|\\q?quad|\\Rightarrow|facit-rubrik">(Kontroll|Tolkning|Rimlighet)</, x);
+  }
+  for (const x of ['2.769', '2.1965']) assert.doesNotMatch(id(x).s, /frac\{b\}\{2a\}|2a\)/, x);
+  assert.match(id('2.1965').s, /x\^2-4\{,\}4x-7\{,\}2=0/);
+  const omr = bank.filter((q) => q.omr === 'regressionsanalys_olika_modeller');
+  assert.equal(omr.length, 87);
+  for (const q of omr) {
+    assert.match(q.s, /facit-steglista/, q.id);
+    assert.doesNotMatch(q.s, /aligned|\\Rightarrow|\\Leftrightarrow|[Ee]xtrapol/, q.id);
+  }
+});
+
+test('geometriska_begrepp_definitioner (3.01–3.224): stegfacit med figur, ledtrådar som inte ger svaret', () => {
+  const ids = ['3.01', '3.31', '3.93', '3.94', '3.96', '3.189', '3.190', '3.191', '3.192', '3.210', '3.211', '3.212', '3.213',
+    '3.214', '3.215', '3.216', '3.217', '3.218', '3.219', '3.220', '3.221', '3.222', '3.223', '3.224'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'geometriska_begrepp_definitioner', x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(JSON.stringify([q.t, q.s, q.ledtrad, q.spelDelar]), /[Aa]lltså|[Uu]ngefär|Rätt svar:|Identifiera först/, x);
+  }
+  for (const x of ['3.01', '3.31', '3.93', '3.94', '3.189', '3.190', '3.191', '3.210', '3.211', '3.215', '3.216', '3.217',
+    '3.218', '3.219', '3.221', '3.224']) assert.match(id(x).s, /<svg/, x);
+  assert.doesNotMatch(id('3.93').ledtrad, /motsvarande position/);
+  assert.doesNotMatch(id('3.210').ledtrad, /begränsad i båda ändar/);
+  assert.match(id('3.189').spelDelar[0].s, /Korda\./);
+});
+
+test('geometriska_begrepp_definitioner (3.291–3.2081, 6.07): stegfacit, nya figurer, inga ⇒', () => {
+  const ids = ['3.291', '3.303', '3.321', '3.327', '3.347', '3.351', '3.494', '3.495', '3.496', '3.505', '6.07', '3.2068',
+    '3.2069', '3.2070', '3.2071', '3.2072', '3.2073', '3.2074', '3.2075', '3.2076', '3.2077', '3.2078', '3.2079', '3.2080',
+    '3.2081'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'geometriska_begrepp_definitioner', x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\Leftrightarrow|\\q?quad|facit-rubrik">(Definition|Lös|Kontroll|Slutsats)</, x);
+  }
+  for (const x of ['3.321', '3.327', '3.351', '3.494', '3.505', '3.2069', '3.2070', '3.2071', '3.2073']) {
+    assert.match(id(x).s, /<svg/, x);
+  }
+  assert.match(id('3.496').s, /p=3/);
+  assert.doesNotMatch(id('3.494').s, /<p>Kl\.<\/p>/);
+});
+
+test('geometriska_begrepp_definitioner (3.2191–3.2209): en räkning per rad, området klart', () => {
+  for (const x of ['3.2191', '3.2192', '3.2196', '3.2197', '3.2200', '3.2202', '3.2203', '3.2205', '3.2206', '3.2207', '3.2208',
+    '3.2209']) {
+    const q = id(x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /aligned|\\q?quad|\\Rightarrow|facit-rubrik">Kontroll</, x);
+    assert.doesNotMatch(q.ledtrad, /(^|[ (])[vnxk]( |\.|\?|$)/, x);
+  }
+  const omr = bank.filter((q) => q.omr === 'geometriska_begrepp_definitioner');
+  assert.equal(omr.length, 81);
+  for (const q of omr) {
+    assert.match(q.s, /facit-steglista/, q.id);
+    assert.doesNotMatch(q.s, /aligned|\\Rightarrow|\\Leftrightarrow/, q.id);
+  }
+});
+
+test('sats_bevis (3.11–3.207): stegfacit som prövar riktningarna, ingen mallmening, motexempelfigurer', () => {
+  const ids = ['3.11', '3.21', '3.40', '3.51', '3.71', '3.72', '3.83', '3.104', '3.105', '3.106', '3.107', '3.117', '3.118',
+    '3.124', '3.125', '3.136', '3.137', '3.194', '3.196', '3.207'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'sats_bevis', x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(JSON.stringify([q.t, q.s, q.ledtrad]), /Kontrollera riktningen i påståendet|[Aa]lltså|\\\\q?quad/, x);
+  }
+  for (const x of ['3.11', '3.71', '3.136']) assert.match(id(x).s, /<svg/, x);
+  assert.match(id('3.11').s, /Svar:<\/strong> Nej/);
+  assert.doesNotMatch(id('3.107').ledtrad, /är alltid delbart med 3/);
+});
+
+test('sats_bevis (3.225–3.239): vinkelbevis med sambandet i rubriken och en räkning per rad', () => {
+  for (let n = 225; n <= 239; n++) {
+    const q = id(`3.${n}`);
+    assert.match(q.s, /facit-steglista/, q.id);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, q.id);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\q?quad|[Aa]lltså/, q.id);
+  }
+  assert.match(id('3.238').s, /Sidovinklar: \\\(u\+z=180\^\\circ\\\)/);
+  assert.match(id('3.237').s, /y=192\^\\circ-2x/);
+  assert.equal(id('3.237').ledtrad.includes('\\(y\\)'), true);
+});
+
+test('sats_bevis (3.248–3.356): riktning eller motexempel i rubriken, inga räknepilar', () => {
+  for (const x of ['3.248', '3.249', '3.250', '3.251', '3.252', '3.277', '3.278', '3.279', '3.280', '3.281', '3.300', '3.304',
+    '3.324', '3.328', '3.329', '3.348', '3.352', '3.356']) {
+    const q = id(x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Leftrightarrow x|[Aa]lltså/, x);
+  }
+  assert.match(id('3.281').s, /x\(x-4\)=0/);
+  assert.match(id('3.348').s, /Motexempel: \\\(n=3\\\)/);
+});
+
+test('sats_bevis (3.426–3.506): stegfacit, delfacit per del och området klart', () => {
+  for (const x of ['3.426', '3.427', '3.428', '3.429', '3.430', '3.431', '3.432', '3.433', '3.434', '3.435', '3.436', '3.437',
+    '3.506']) {
+    const q = id(x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Longrightarrow|\\q?quad|\\text\{summan|[Aa]lltså|Kontroll:/, x);
+    for (const d of q.spelDelar || []) assert.match(d.s, /facit-steglista/, `${x} ${d.etikett}`);
+  }
+  assert.doesNotMatch(id('3.429').s, /[Ee]leven/);
+  assert.doesNotMatch(id('3.432').spelDelar[0].s, /70\^\\circ/);
+  const omr = bank.filter((q) => q.omr === 'sats_bevis');
+  assert.equal(omr.length, 79);
+  for (const q of omr) assert.match(q.s, /facit-steglista/, q.id);
+});
+
+test('sats_bevis (3.2122–3.2168): rubriker med matematik, området klart', () => {
+  for (const x of ['3.2122', '3.2123', '3.2124', '3.2125', '3.2126', '3.2127', '3.2128', '3.2129', '3.2130', '3.2166', '3.2167',
+    '3.2168']) {
+    const q = id(x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(JSON.stringify([q.s, q.alternativ || []]), /[Aa]lltså|\\\\Leftrightarrow x|\\\\ \\\\Rightarrow/, x);
+  }
+  assert.doesNotMatch(id('3.2130').t, /Rightarrow/);
+  assert.match(id('3.2130').t, /\(a\+b\)\(a-b\)=b\(a-b\)/);
+  const omr = bank.filter((q) => q.omr === 'sats_bevis');
+  assert.equal(omr.length, 79);
+  for (const q of omr) {
+    assert.match(q.s, /facit-steglista/, q.id);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, q.id);
+    assert.doesNotMatch(q.s, /aligned|\\q?quad|\\Longrightarrow/, q.id);
+  }
+});
+
+test('yttervinkelsatsen (3.02–3.173): satsen i rubriken, figur i facit och yttervinkeln i 3.02 uträknad', () => {
+  for (const x of ['3.02', '3.16', '3.32', '3.46', '3.68', '3.120', '3.127', '3.154', '3.155', '3.156', '3.172', '3.173']) {
+    const q = id(x);
+    assert.equal(q.omr, 'yttervinkelsatsen', x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\q?quad|[Aa]lltså/, x);
+  }
+  for (const x of ['3.02', '3.16', '3.32', '3.46', '3.68', '3.120', '3.155', '3.172', '3.173']) assert.match(id(x).s, /<svg/, x);
+  assert.match(id('3.02').s, /3\\cdot23\^\\circ=69\^\\circ/);
+  assert.match(id('3.68').s, /Sidovinklar: \\\(v=180\^\\circ-72\^\\circ\\\)/);
+});
+
+test('yttervinkelsatsen (3.181–3.355): satsen med uppgiftens vinklar i rubriken, en räkning per rad', () => {
+  const ids = ['3.181', '3.182', '3.197', '3.198', '3.270', '3.271', '3.272', '3.273', '3.274', '3.275', '3.276', '3.292', '3.306',
+    '3.322', '3.330', '3.346', '3.355'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /aligned|gathered|\\Rightarrow|\\q?quad|[Aa]lltså|facit-rubrik">Kontroll/, x);
+    for (const d of q.spelDelar || []) assert.doesNotMatch(d.s, /\\Rightarrow|\\q?quad/, `${x} ${d.etikett}`);
+  }
+  for (const x of ['3.270', '3.272', '3.273', '3.276', '3.292', '3.346', '3.355']) assert.match(id(x).s, /<svg/, x);
+  assert.match(id('3.182').s, /x_1=8\\text\{ eller \}x_2=-5/);
+});
+
+test('yttervinkelsatsen (3.383–3.392): egna ledtrådar i stället för mallen, en räkning per rad', () => {
+  for (let n = 383; n <= 392; n++) {
+    const q = id(`3.${n}`);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, q.id);
+    assert.doesNotMatch(q.s, /gathered|\\Rightarrow|\\q?quad|facit-rubrik">Kontroll/, q.id);
+    assert.doesNotMatch(q.ledtrad, /I vissa uppgifter/, q.id);
+  }
+  assert.match(id('3.389').s, /angle B=90\^\\circ\\\): triangeln är rätvinklig/);
+});
+
+test('yttervinkelsatsen (3.490–3.562): stegfacit, figurer med hjälplinje och stjärnans trianglar', () => {
+  for (const x of ['3.490', '3.491', '3.499', '3.509', '3.555', '3.556', '3.557', '3.558', '3.559', '3.560', '3.561', '3.562']) {
+    const q = id(x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\q?quad|[Aa]lltså|Kontroll/, x);
+  }
+  for (const x of ['3.490', '3.556', '3.560']) assert.match(id(x).s, /<svg/, x);
+  assert.match(id('3.556').s, /hjälplinjen från \\\(A\\\) genom \\\(D\\\)/i);
+});
+
+test('yttervinkelsatsen (3.2053–3.2165): matematik i rubrikerna, området klart', () => {
+  for (const x of ['3.2053', '3.2054', '3.2055', '3.2056', '3.2057', '3.2058', '3.2059', '3.2060', '3.2061', '3.2062', '3.2063',
+    '3.2064', '3.2065', '3.2066', '3.2067', '3.2165']) {
+    const q = id(x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\q?quad|facit-rubrik">(Kontroll|Lös|Allmänt|Yttervinkelsatsen)</, x);
+  }
+  const omr = bank.filter((q) => q.omr === 'yttervinkelsatsen');
+  assert.equal(omr.length, 67);
+  for (const q of omr) {
+    assert.match(q.s, /facit-steglista/, q.id);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, q.id);
+    assert.doesNotMatch(q.s, /aligned|gathered|\\q?quad|\\Rightarrow/, q.id);
+  }
+});
+
+test('randvinkel_medelpunkt (3.03–3.87): satsen i rubriken, figurer vid diameter och inskriven fyrhörning', () => {
+  for (const x of ['3.03', '3.17', '3.27', '3.33', '3.41', '3.42', '3.47', '3.56', '3.61', '3.67', '3.78', '3.87']) {
+    const q = id(x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\q?quad|[Aa]lltså|Rätt svar:/, x);
+  }
+  for (const x of ['3.27', '3.33', '3.41', '3.56', '3.61', '3.78', '3.87']) assert.match(id(x).s, /<svg/, x);
+  assert.match(id('3.27').s, /Thales sats/);
+  assert.match(id('3.41').s, /360\^\\circ-b/);
+  for (const x of ['3.03', '3.42', '3.78']) assert.match(id(x).spelDelar[1].ledtrad, /\\\(/, x);
+});
+
+test('randvinkel_medelpunkt (3.91–3.208): stegfacit, begreppsfigurer och Thales-figurer', () => {
+  for (const x of ['3.91', '3.92', '3.95', '3.113', '3.114', '3.132', '3.157', '3.158', '3.159', '3.180', '3.208']) {
+    const q = id(x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\q?quad|[Aa]lltså/, x);
+  }
+  for (const x of ['3.91', '3.92', '3.95', '3.113', '3.114', '3.158', '3.159', '3.180', '3.208']) assert.match(id(x).s, /<svg/, x);
+  assert.match(id('3.158').ledtrad, /Thales/);
+  for (const x of ['3.132', '3.180']) assert.match(id(x).spelDelar[1].ledtrad, /\\\(/, x);
+});
+
+test('randvinkel_medelpunkt (3.293–3.382): vinklar och båge i rubrikerna, ekvationer rad för rad', () => {
+  const ids = ['3.293', '3.307', '3.308', '3.331', '3.332', '3.345', '3.361'];
+  for (let n = 363; n <= 382; n++) ids.push(`3.${n}`);
+  for (const x of ids) {
+    const q = id(x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\q?quad|gathered|aligned|facit-rubrik">(Lös ekvationen|Kontrollera)/, x);
+  }
+  for (const x of ['3.307', '3.332', '3.345']) assert.match(id(x).s, /<svg/, x);
+  assert.match(id('3.374').s, /behövs inte/);
+});
+
+test('randvinkel_medelpunkt (3.414–3.425): stegfacit på nivå 3–5, delfacit och figurer i 3.419 och 3.423', () => {
+  for (let n = 414; n <= 425; n++) {
+    const x = `3.${n}`;
+    const q = id(x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\Longrightarrow|\\q?quad|[Aa]lltså|<p>Kontroll/, x);
+    for (const d of q.spelDelar || []) assert.match(d.s, /facit-steglista/, `${x}${d.etikett}`);
+  }
+  assert.match(id('3.419').spelDelar[1].s, /<svg/);
+  assert.doesNotMatch(id('3.419').spelDelar[0].s, /<svg/);
+  assert.match(id('3.423').s, /<svg/);
+  assert.doesNotMatch(id('3.422').spelDelar[0].s, /85\^\\circ/);
+});
+
+test('randvinkel_medelpunkt (3.500–3.2163): sista delen, området klart', () => {
+  const ids = ['3.500', '3.501', '3.507', '3.511', '3.516', '3.2029', '3.2030', '3.2031', '3.2032', '3.2033', '3.2034',
+    '3.2131', '3.2132', '3.2133', '3.2134', '3.2135', '3.2136', '3.2137', '3.2138', '3.2139', '3.2163'];
+  for (const x of ids) assert.doesNotMatch(id(x).s, /facit-rubrik">(Lös|Kontroll|Kommentar|Randvinkelsatsen|Vinkelsumman)</, x);
+  assert.doesNotMatch(id('3.500').t, /\\q?quad/);
+  for (const x of ['3.501', '3.2032', '3.2034', '3.2135']) assert.match(id(x).s, /<svg/, x);
+  const omr = bank.filter((q) => q.omr === 'randvinkel_medelpunkt');
+  assert.equal(omr.length, 83);
+  for (const q of omr) {
+    assert.match(q.s, /facit-steglista/, q.id);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, q.id);
+    assert.doesNotMatch(q.s, /aligned|gathered|\\q?quad|\\Rightarrow|\\Leftrightarrow|\\Longrightarrow/, q.id);
+  }
+});
+
+test('pythagoras (3.04–3.145): sambandet i rubriken, figurer med den sökta sidan och pq rad för rad', () => {
+  const ids = ['3.04', '3.34', '3.76', '3.90', '3.103', '3.123', '3.129', '3.138', '3.139', '3.140', '3.141', '3.142',
+    '3.143', '3.144', '3.145'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\q?quad|aligned|[Aa]lltså|ungefär/, x);
+  }
+  for (const x of ['3.04', '3.34', '3.76', '3.90', '3.103', '3.129', '3.138', '3.139', '3.144']) assert.match(id(x).s, /<svg/, x);
+  for (const x of ['3.123', '3.141', '3.143']) assert.match(id(x).s, /Pq-formeln: \\\(x=-\\frac p2/, x);
+  assert.match(id('3.145').spelDelar[0].s, /h=6/);
+  assert.doesNotMatch(id('3.145').spelDelar[0].s, /48/);
+});
+
+test('pythagoras (3.187–3.353): roten utskriven i rubriken och figurer där de saknades', () => {
+  const ids = ['3.187', '3.193', '3.199', '3.200', '3.240', '3.241', '3.242', '3.243', '3.302', '3.310', '3.333', '3.353'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\q?quad|aligned|facit-rubrik">(Dra roten ur|Lös ut x²|Pythagoras sats)</, x);
+  }
+  for (const x of ['3.193', '3.199', '3.241', '3.242', '3.243', '3.302']) assert.match(id(x).s, /<svg/, x);
+  assert.match(id('3.187').s, /Sätt in p och q/);
+});
+
+test('pythagoras (3.455–3.503): problemlösning i steg, utvikta ytor som figur och egna delfacit', () => {
+  const ids = ['3.455', '3.456', '3.457', '3.458', '3.459', '3.460', '3.461', '3.462', '3.463', '3.465', '3.503'];
+  for (const x of ids) {
+    const q = id(x);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      assert.match(d.s, /facit-steglista/, x);
+      assert.doesNotMatch(d.s, /\\Rightarrow|\\Longrightarrow|\\q?quad|aligned|[Aa]lltså|ungefär/, x);
+    }
+  }
+  for (const x of ['3.456', '3.503', '3.465']) assert.match(id(x).s, /<svg/, x);
+  assert.doesNotMatch(id('3.462').spelDelar[0].s, /15 cm|54/);
+  assert.match(id('3.465').s, /Svar:<\/strong> Nej, med räta hörn skulle diagonalen vara 100 cm\./);
+});
+
+test('pythagoras (3.624–3.634, 3.2000–3.2008, 3.2148–3.2155): sambandet i rubriken och flervalens svar motiveras', () => {
+  const ids = ['3.624', '3.625', '3.626', '3.627', '3.628', '3.629', '3.630', '3.631', '3.632', '3.633', '3.634',
+    '3.2000', '3.2001', '3.2002', '3.2003', '3.2004', '3.2005', '3.2006', '3.2007', '3.2008',
+    '3.2148', '3.2149', '3.2150', '3.2151', '3.2152', '3.2153', '3.2154', '3.2155'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\q?quad|aligned|gathered|[Aa]lltså|[Uu]ngefär/, x);
+    assert.doesNotMatch(q.s, /facit-rubrik">(Pythagoras sats|Dra roten ur|Arean|Skillnad|Tolka|Rimlighet)</, x);
+  }
+  assert.match(id('3.633').s, /Svar:<\/strong> Ja, eftersom/);
+  assert.match(id('3.634').s, /Svar:<\/strong> Nej, eftersom/);
+  assert.match(id('3.2154').s, /2Rh\+h\^2/);
+  assert.match(id('3.2007').s, /<svg/);
+});
+
+test('likformighet (3.07–3.161): proportionen i rubriken, skuggfigurer och 3.161 utan höjdsatsen', () => {
+  const ids = ['3.07', '3.14', '3.29', '3.35', '3.43', '3.48', '3.57', '3.73', '3.77', '3.86', '3.121', '3.130', '3.160',
+    '3.161'];
+  for (const x of ids) {
+    const q = id(x);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      assert.match(d.s, /facit-steglista/, x);
+      assert.match(d.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+      assert.doesNotMatch(d.s, /\\Rightarrow|\\q?quad|aligned|[Aa]lltså|ungefär/, x);
+    }
+  }
+  for (const x of ['3.57', '3.86', '3.160']) assert.match(id(x).s, /<svg[\s\S]*person/, x);
+  assert.doesNotMatch(id('3.161').s + id('3.161').ledtrad, /höjdsats|h\^2=pq/);
+  assert.match(id('3.161').s, /\\frac\{h\}\{4\}=\\frac\{9\}\{h\}/);
+});
+
+test('likformighet (3.209–3.404): proportionen i rubriken och delfacit som står på egna ben', () => {
+  const ids = ['3.209', '3.246', '3.247', '3.297', '3.311', '3.335', '3.398', '3.399', '3.400', '3.401', '3.402', '3.403',
+    '3.404'];
+  for (const x of ids) {
+    const q = id(x);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      assert.match(d.s, /facit-steglista/, x);
+      assert.match(d.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+      assert.doesNotMatch(d.s, /facit-metod|\\Rightarrow|\\q?quad|[Aa]lltså/, x);
+    }
+  }
+  for (const x of ['3.399', '3.400']) assert.doesNotMatch(id(x).ledtrad, /^<p>a\)/, x);
+  assert.match(id('3.402').spelDelar[1].s, /x=2\{,\}0/);
+  assert.match(id('3.404').spelDelar[1].s, /24\\cdot\\frac94/);
+});
+
+test('likformighet (3.409–3.517): stegfacit, pq-formeln i 3.412 och 3.411 a avslöjar inte formeln i b', () => {
+  const ids = ['3.409', '3.411', '3.412', '3.466', '3.467', '3.468', '3.469', '3.470', '3.475', '3.476', '3.477', '3.481',
+    '3.504', '3.512', '3.517'];
+  for (const x of ids) {
+    const q = id(x);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      assert.match(d.s, /facit-steglista/, x);
+      assert.match(d.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+      assert.doesNotMatch(d.s, /facit-metod|\\Rightarrow|\\q?quad|[Aa]lltså|[Uu]ngefär|facit-rubrik">Räkna x/, x);
+    }
+  }
+  assert.match(id('3.412').spelDelar[1].s, /Pq-formeln/);
+  assert.doesNotMatch(id('3.412').s, /\(y-3\)/);
+  assert.doesNotMatch(id('3.411').spelDelar[0].s, /\\frac\{8\\cdot 4/);
+  assert.match(id('3.411').spelDelar[0].s, /25h=72/);
+});
+
+test('likformighet (3.636–3.2170, 6.08): skalan i rubriken och svar som stämmer med frågan', () => {
+  const ids = ['3.636', '3.637', '3.638', '3.639', '3.640', '3.641', '3.642', '3.643', '3.644', '3.645', '3.647', '6.08',
+    '3.2009', '3.2010', '3.2011', '3.2012', '3.2013', '3.2014', '3.2015', '3.2016', '3.2169', '3.2170'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\Leftarrow|\\q?quad|[Aa]lltså|facit-rubrik">(Lös|Multiplicera|Sidan|Priset|Proportionen)</, x);
+  }
+  assert.match(id('3.645').s, /Svar:<\/strong> Ja, eftersom vinklarna är lika stora/);
+  assert.match(id('3.2014').s, /Svar:<\/strong> 202,5 kr/);
+});
+
+test('topptriangel_transversal (3.08–3.186): satsen utskriven i rubriken och ledtrådar i matematikläge', () => {
+  const ids = ['3.08', '3.36', '3.69', '3.97', '3.98', '3.99', '3.100', '3.101', '3.102', '3.110', '3.131', '3.162', '3.163',
+    '3.164', '3.165', '3.176', '3.185', '3.186'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.doesNotMatch(q.t, /Dessutom/, x);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      assert.match(d.s, /facit-steglista/, x);
+      assert.match(d.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+      assert.doesNotMatch(d.s, /\\Rightarrow|\\q?quad|[Aa]lltså|facit-rubrik">(Topptriangelsatsen|Räkna AB|Areaskalan)</, x);
+      assert.doesNotMatch(d.ledtrad || '', /(^|[ >])(AB|AD|DB|AC|AE|EC|CD|CA)([=/ .,]|$)/, x);
+    }
+  }
+  assert.match(id('3.98').s, /Topptriangelsatsen: \\\(\\frac\{DE\}\{BC\}=\\frac\{AD\}\{AB\}\\\)/);
+  assert.match(id('3.186').s, /Transversalsatsen: \\\(\\frac\{AD\}\{DB\}=\\frac\{AE\}\{EC\}\\\)/);
+});
+
+test('topptriangel_transversal (3.259–3.513): satsen i rubriken, pq i 3.489 och delfacit som står på egna ben', () => {
+  const ids = ['3.259', '3.260', '3.261', '3.262', '3.298', '3.313', '3.323', '3.359', '3.393', '3.394', '3.395', '3.396',
+    '3.397', '3.405', '3.407', '3.408', '3.482', '3.488', '3.489', '3.497', '3.498', '3.513'];
+  for (const x of ids) {
+    const q = id(x);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      assert.match(d.s, /facit-steglista/, x);
+      assert.match(d.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+      assert.doesNotMatch(d.s, /facit-metod|\\Rightarrow|\\Leftrightarrow|\\q?quad|[Aa]lltså/, x);
+      assert.doesNotMatch(d.ledtrad || '', /^<p>a\)|(^|[ >])(AB|AC|CA|CF|CD|EB|BC|AD|AE)([=/ .,?]|$)/, x);
+    }
+  }
+  assert.match(id('3.489').s, /Pq-formeln/);
+  assert.match(id('3.408').spelDelar[1].s, /x=4/);
+  assert.match(id('3.498').s, /H=4\{,\}8/);
+  assert.doesNotMatch(id('3.407').t, /alltså/);
+});
+
+test('topptriangel_transversal (3.600–3.2175): satsen i rubriken, en räkning per rad och pq i 3.2175', () => {
+  const ids = ['3.600', '3.601', '3.602', '3.603', '3.604', '3.605', '3.606', '3.607', '3.608', '3.609', '3.610', '3.611',
+    '3.2017', '3.2018', '3.2019', '3.2020', '3.2021', '3.2022', '3.2140', '3.2141', '3.2142', '3.2143', '3.2144', '3.2145',
+    '3.2146', '3.2147', '3.2172', '3.2174', '3.2175'];
+  for (const x of ids) {
+    const q = id(x);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      assert.match(d.s, /facit-steglista/, x);
+      assert.match(d.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+      assert.doesNotMatch(d.s, /facit-metod|\\Rightarrow|\\q?quad|aligned|facit-rubrik">(Lös|Längdskala|Kontroll|Tolka)</, x);
+    }
+  }
+  assert.match(id('3.2175').s, /Pq-formeln/); assert.match(id('3.2175').s, /Sätt in p och q/);
+  assert.match(id('3.2174').spelDelar[1].ledtrad, /höjd \\\(h\\\)/);
+  assert.match(id('3.2174').s, /<svg/);
+  assert.doesNotMatch(id('3.611').s, /alltså/);
+});
+
+test('bevis_likformighet (3.22–3.206): bevis som steglista, egna ledtrådar och figurer i 3.109 och 3.146', () => {
+  const ids = ['3.22', '3.26', '3.52', '3.60', '3.81', '3.109', '3.146', '3.147', '3.148', '3.149', '3.150', '3.151',
+    '3.152', '3.153', '3.177', '3.206'];
+  for (const x of ids) {
+    const q = id(x);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      assert.match(d.s, /facit-steglista/, x);
+      assert.match(d.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+      assert.doesNotMatch(d.s, /\\Rightarrow|\\q?quad|gathered|[Aa]lltså|[Dd]essutom|cdot15(?<!\\cdot15)/, x);
+    }
+    assert.doesNotMatch(q.ledtrad, /Utgå från lika vinklar eller proportionella/, x);
+  }
+  assert.match(id('3.109').t, /<svg/); assert.match(id('3.146').t, /<svg/);
+  assert.match(id('3.177').spelDelar[1].s, /0\{,\}4\\cdot15/);
+  assert.match(id('3.149').s, /\\frac hp=\\frac qh/);
+  assert.equal(16 / 10, 1.6);
+});
+
+test('bevis_likformighet (3.253–3.410): steglistor, svar som alternativtexten och delkort som räknar själva', () => {
+  const ids = ['3.253', '3.254', '3.255', '3.256', '3.257', '3.258', '3.282', '3.283', '3.284', '3.286', '3.314', '3.406', '3.410'];
+  for (const x of ids) {
+    const q = id(x);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      assert.match(d.s, /facit-steglista/, x);
+      assert.match(d.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+      assert.doesNotMatch(d.s, /facit-metod|\\Rightarrow|[Aa]lltså|[Dd]essutom/, x);
+    }
+    const ratt = (q.alternativ || []).find(a => a.ratt);
+    if (ratt) assert.ok(q.s.includes(ratt.txt), x);
+  }
+  assert.doesNotMatch(id('3.286').t, /dessutom/);
+  assert.match(id('3.410').spelDelar[2].s, /16\\text\{ cm\}\^2/);
+  assert.equal((18 + 8) * 13 / 2, 169);
+});
+
+test('bevis_likformighet (3.438–3.487): A-bevisen som steglistor med slutsatsen som svar', () => {
+  const ids = ['3.438', '3.439', '3.440', '3.441', '3.442', '3.443', '3.444', '3.445', '3.446', '3.471', '3.472', '3.473',
+    '3.474', '3.480', '3.483', '3.487'];
+  for (const x of ids) {
+    const q = id(x);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      assert.match(d.s, /facit-steglista/, x);
+      assert.match(d.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+      assert.doesNotMatch(d.s, /facit-metod|\\Rightarrow|\\Longrightarrow|\\q?quad|[Aa]lltså|[Dd]essutom|<ul>|Steg \d/, x);
+    }
+  }
+  assert.match(id('3.438').s, /Kommunikation \(1 A-poäng\)/);
+  assert.doesNotMatch(id('3.446').s, /Kommunikation/);
+  assert.match(id('3.438').s, /facit-svar"><strong>Svar:<\/strong> \\\(\\dfrac\{BD\}\{DC\}=\\dfrac\{AB\}\{AC\}\\\)/);
+  assert.doesNotMatch(id('3.445').t, /Alltså/);
+  assert.equal(60 / 16, 3.75);
+});
+
+test('bevis_likformighet (3.686–3.2173): steglistor, svar som alternativtexten och inga ⇒-kedjor', () => {
+  const ids = ['3.686', '3.687', '3.688', '3.689', '3.690', '3.691', '3.692', '3.693', '3.695', '3.696', '3.697', '3.2082',
+    '3.2083', '3.2084', '3.2085', '3.2086', '3.2087', '3.2088', '3.2089', '3.2090', '3.2091', '3.2092', '3.2093', '3.2094',
+    '3.2095', '3.2171', '3.2173'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\q?quad|[Aa]lltså|facit-rubrik">(Lös|Längdskala|Motsvarande sidor|Kommentar)</, x);
+    const ratt = (q.alternativ || []).filter(a => a.ratt);
+    if (ratt.length === 1) assert.ok(q.s.includes(ratt[0].txt), x);
+  }
+  assert.doesNotMatch(JSON.stringify(id('3.2088')), /[Aa]lltså/);
+  assert.equal(12 * 25 / 4 - 12, 63);
+});
+
+test('kordasatsen (3.09–3.204): satsen i rubriken, pq i egna steg och figurer där de saknades', () => {
+  const ids = ['3.09', '3.10', '3.20', '3.30', '3.37', '3.44', '3.49', '3.59', '3.70', '3.79', '3.89', '3.111', '3.119', '3.122',
+    '3.133', '3.166', '3.168', '3.169', '3.170', '3.178', '3.179', '3.204'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\q?quad|aligned|[Aa]lltså|Utveckla och samla termer|Beräkna båda rötterna/, x);
+    assert.match(q.t, /<svg/, x);
+  }
+  for (const x of ['3.09', '3.37', '3.49', '3.59', '3.119', '3.122', '3.133', '3.168', '3.179', '3.204']) {
+    assert.match(id(x).s, /Pq-formeln/, x); assert.match(id(x).s, /Sätt in p och q/, x);
+  }
+  assert.doesNotMatch(id('3.89').ledtrad, /8x/);
+  const x = -3 + 2 * Math.sqrt(13);
+  assert.ok(Math.abs((x + 1) * (x + 5) - 48) < 1e-9);
+});
+
+test('kordasatsen och bisektrissatsen (3.299–3.529): satsen i rubriken, pq i egna steg och bevis i steg', () => {
+  const ids = ['3.299', '3.315', '3.340', '3.447', '3.448', '3.449', '3.450', '3.451', '3.452', '3.453', '3.454', '3.510',
+    '3.514', '3.519', '3.520', '3.521', '3.522', '3.523', '3.524', '3.525', '3.526', '3.527', '3.528', '3.529'];
+  for (const x of ids) {
+    const q = id(x);
+    for (const s of [q.s, ...(q.spelDelar || []).map(d => d.s)]) {
+      assert.match(s, /facit-steglista/, x);
+      assert.match(s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+      assert.doesNotMatch(s, /\\Rightarrow|\\Longrightarrow|\\q?quad|aligned|[Aa]lltså|[Uu]ngefär|<ul>/, x);
+    }
+  }
+  for (const x of ['3.451', '3.453', '3.510', '3.527']) {
+    assert.match(id(x).s, /Pq-formeln/, x); assert.match(id(x).s, /Sätt in p och q/, x);
+  }
+  for (const x of ['3.514', '3.519', '3.520', '3.521', '3.526', '3.527', '3.529']) assert.match(id(x).s, /Bisektrissatsen: \\\(\\dfrac\{BD\}\{DC\}=\\dfrac\{AB\}\{AC\}\\\)/, x);
+  assert.match(id('3.299').t, /<svg/);
+  assert.match(id('3.447').s, /Kommunikation \(1 C-poäng\)/);
+  assert.match(id('3.454').spelDelar[0].s, /5 cm/);
+});
+
+test('kordasatsen och bisektrissatsen (3.612–3.2121): satsen i rubriken och figurer där de saknades', () => {
+  const ids = ['3.612', '3.613', '3.614', '3.617', '3.619', '3.620', '3.621', '3.2023', '3.2024', '3.2025', '3.2026', '3.2027',
+    '3.2028', '3.2115', '3.2116', '3.2117', '3.2118', '3.2119', '3.2120', '3.2121'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\q?quad|aligned|[Aa]lltså|<strong>(Lös|Radien|Kordasatsen|Bisektrissatsen|Satsen)<\/strong>/, x);
+    assert.match(q.t, /<svg/, x);
+  }
+  for (const x of ['3.614', '3.619', '3.2116']) {
+    const ratt = id(x).alternativ.find(a => a.ratt).txt;
+    assert.ok(id(x).s.includes('<strong>Svar:</strong> ' + ratt), x);
+  }
+  assert.match(id('3.2026').s, /Pq-formeln/); assert.match(id('3.2026').s, /Sätt in p och q/);
+  assert.ok(Math.abs(2 * Math.sqrt(13 ** 2 - 8 ** 2) - 2 * Math.sqrt(105)) < 1e-12);
+});
+
+test('avstånds- och mittpunktsformeln (3.05–3.358): formeln i rubriken och en räkning per rad', () => {
+  const ids = ['3.05', '3.06', '3.19', '3.24', '3.38', '3.50', '3.64', '3.75', '3.84', '3.85', '3.128', '3.134', '3.174', '3.175',
+    '3.183', '3.201', '3.263', '3.264', '3.265', '3.266', '3.296', '3.317', '3.326', '3.341', '3.342', '3.343', '3.358'];
+  for (const x of ids) {
+    const q = id(x);
+    for (const s of [q.s, ...(q.spelDelar || []).map(d => d.s)]) {
+      assert.match(s, /facit-steglista/, x);
+      assert.match(s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+      assert.doesNotMatch(s, /\\Rightarrow|\\q?quad|aligned|[Aa]lltså/, x);
+    }
+  }
+  for (const x of ['3.05', '3.38', '3.128', '3.264', '3.342']) assert.match(id(x).s, /Avståndsformeln: \\\(d=\\sqrt\{\(x_2-x_1\)\^2\+\(y_2-y_1\)\^2\}\\\)/, x);
+  for (const x of ['3.19', '3.50', '3.84', '3.134', '3.265', '3.263']) assert.match(id(x).s, /Mittpunktsformeln: /, x);
+  assert.match(id('3.201').spelDelar[1].s, /MB=/);
+  assert.doesNotMatch(id('3.128').ledtrad, /6 och 8/);
+});
+
+test('avstånds- och mittpunktsformeln (3.492–3.2040): formeln i rubriken och rättade alternativ i 3.2036', () => {
+  const ids = ['3.492', '3.493', '3.502', '3.508', '3.518', '3.681', '3.682', '3.684', '3.685', '6.15', '3.2035', '3.2036',
+    '3.2037', '3.2038', '3.2039', '3.2040'];
+  for (const x of ids) {
+    const s = id(x).s;
+    assert.match(s, /facit-steglista/, x);
+    assert.match(s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(s, /\\Rightarrow|\\Leftrightarrow|\\q?quad|aligned|[Aa]lltså|l\.e\./, x);
+  }
+  assert.match(id('3.493').s, /Pq-formeln/); assert.match(id('3.493').s, /Sätt in p och q/);
+  const alt = id('3.2036').alternativ;
+  assert.deepEqual(alt.filter(a => a.ratt).map(a => a.txt), ['Rätvinklig']);
+  assert.ok(alt.some(a => a.txt === 'Trubbvinklig') && !alt.some(a => a.txt === 'Alla sidor är olika långa'));
+  assert.ok(alt.every(a => !/√40|√32|Ingen kombination/.test(a.kommentar || '')));
+  for (const x of ['3.681', '3.682']) assert.ok(id(x).s.includes('<strong>Svar:</strong> ' + id(x).alternativ.find(a => a.ratt).txt), x);
+});
+
+test('avstånds- och mittpunktsformeln (3.2176–3.2241): en räkning per rad och inga allmänna rubriker', () => {
+  const ids = ['3.2176', '3.2177', '3.2210', '3.2215', '3.2219', '3.2221', '3.2222', '3.2223', '3.2224', '3.2229', '3.2230',
+    '3.2231', '3.2232', '3.2233', '3.2234', '3.2235', '3.2236', '3.2237', '3.2238', '3.2239', '3.2240', '3.2241'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.doesNotMatch(q.s, /\\q?quad|aligned|\\Rightarrow|<p class="facit-rubrik">(Kontroll|Utveckla|Två punkter|Kvadrera och lös)<\/p>/, x);
+    assert.doesNotMatch(q.s + q.ledtrad, /Bara y = |\(0, p\)|PA² = |MB = √/, x);
+  }
+  assert.equal((id('3.2176').s.match(/<svg/g) || []).length, 1);
+  assert.equal((id('3.2177').s.match(/<svg/g) || []).length, 1);
+});
+
+test('koordinatgeometri, problemlösning (3.12–3.205): steglista, formler i rubrikerna och pq-formeln', () => {
+  const ids = ['3.12', '3.13', '3.15', '3.23', '3.25', '3.28', '3.39', '3.45', '3.53', '3.55', '3.58', '3.63', '3.66',
+    '3.74', '3.80', '3.82', '3.88', '3.112', '3.116', '3.126', '3.135', '3.188', '3.195', '3.202', '3.203', '3.205'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.doesNotMatch(q.s, /\\q?quad|aligned|\\Rightarrow|alltså/i, x);
+    assert.doesNotMatch(q.ledtrad, /Översätt den geometriska|längden 8/, x);
+    for (const a of q.alternativ || []) assert.doesNotMatch(a.kommentar || '', /alltså|²/, x);
+  }
+  for (const x of ['3.12', '3.53']) assert.match(id(x).s, /Pq-formeln/, x);
+  assert.match(id('3.53').s, /p=2\\\) och \\\(q=-40/);
+  assert.equal((id('3.112').s.match(/<svg/g) || []).length, 1);
+  assert.match(id('3.66').s, /Svar:<\/strong> Ja, vinkeln vid B är rät</);
+});

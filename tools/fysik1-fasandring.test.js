@@ -148,9 +148,9 @@ test('7.118: stora mängder kall is kan frysa allt vatten och ge temperatur unde
  assert.match(q('7.118').s,/temperaturen blir lägre än 0 °C/);
 });
 test('Fasändring: lärarbladets deluppgifter och energienheter är tydliga',()=>{
- const t=q('7.45').t;assert.match(t,/<strong>a\)<\/strong>[^<]*svalnar från 5,0 °C till 0 °C/);
- assert.match(t,/<strong>b\)<\/strong>[^<]*fryser vid 0 °C/);
- assert.match(t,/<strong>c\)<\/strong>[^<]*svalnar från 0 °C till −3,0 °C/);
+ const t=q('7.45').t;assert.match(t,/<ol type=\"a\"><li>[^<]*svalnar från 5,0 °C till 0 °C/);
+ assert.match(t,/<li>[^<]*fryser vid 0 °C/);
+ assert.match(t,/<li>[^<]*svalnar från 0 °C till −3,0 °C/);
  assert.match(q('7.223').t,/vatten vid 35 °C behövs för att precis smälta/);
  assert.match(q('7.212').s,/752\\,400\\ \\mathrm\{J\}/);
  assert.doesNotMatch(q('7.212').s,/752\\,400\\ \\mathrm\{kJ\}/);

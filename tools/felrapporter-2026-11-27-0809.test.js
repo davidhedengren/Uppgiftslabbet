@@ -10,13 +10,13 @@ const ma3 = las('uppgiftermato1.js');
 const hitta = (b, id) => b.find((x) => x.id === id);
 const svarsrader = (s) => [...s.matchAll(/<p(?: class="facit-svar")?>(?:<strong>Svar:<\/strong>|Svar:)(.*?)<\/p>|<p><strong>Svar:((?!<\/strong>).*?)<\/strong>/g)].map((m) => (m[1] ?? m[2]).trim());
 
-test('Fy1 4.271: två värdesiffror och exakt rättSvar; facit oförändrat', () => {
+test('Fy1 4.271: rättSvar är exakt och svarsraden har tre värdesiffror (2026-12-22)', () => {
   const q = hitta(fy1, '4.271');
-  assert.deepEqual(q.svarVardesiffror, [2, 2, 2]);
+  assert.deepEqual(q.svarVardesiffror, [3, 3, 2]);
   assert.equal(q.rättSvar[0], 122.75);
   assert.equal(q.rättSvar[1], 3068.75);
   assert.ok(Math.abs(q.rättSvar[2] - 16 / 3) < 1e-12);
-  assert.deepEqual(svarsrader(q.s), ['122,75 N.', '3068,75 N/m.', '5,33 cm.']);
+  assert.deepEqual(svarsrader(q.s), ['123 N.', '3070 N/m.', '5,33 cm.']);
   assert.match(q.t, /Den extra lasten fördelas lika/);
   assert.doesNotMatch(JSON.stringify(q), /Bortse från övrig deformation|Extra lasten/);
 });
