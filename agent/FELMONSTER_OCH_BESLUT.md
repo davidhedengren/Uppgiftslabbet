@@ -4151,3 +4151,5 @@ Fy2, spolar från sidan (2026-12-21). Rita lindningen som spole 1 i 3.97: främr
 2026-12-22. [Fy2 – fotoner, de Broglie-vågor och atomstruktur](FY2_ATOM_2026-12-22.md). Fotoelektroner lämnar den belysta ytan (4.14–4.15). Rita energinivåerna proportionellt och låt eleven själv hitta möjliga övergångar i ett prov med många atomer (4.527, 4.550). Kontrollera både delkortets text och dess separata frågefält (4.509 b).
 
 2026-12-22. [Fy2 – avståndsmätning och magnituder](FY2_PARALLAX_2026-12-22.md). Ange ytterlägen och korrigering för egenrörelse när en uppmätt förskjutning ska halveras (5.436). Kontrollera att stjärnans och solens magnituder avser samma strålning (5.447).
+
+2026-12-22. [Fy2 – HR-diagram och stjärnors utveckling](FY2_HR_2026-12-22.md). Skriv inte ut namnet på det band eleven ska identifiera (5.47). Rita riktningspilar från den markerade stjärnan (5.386). Ta bara med resultat från a om b behöver det (5.49).
