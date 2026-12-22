@@ -36,6 +36,6 @@ test('4.18: två värdesiffror godtas, facit för b räknat om, ledtråden handl
 
 test('4.17 och 4.27: ingen ledtråd om fältkrafter i uppgifter utan fält',()=>{
  for(const id of ['4.17','4.18','4.27']){const u=q(id);for(const l of [u.ledtrad,...(u.spelDelar||[]).map(p=>p.ledtrad||'')])a.doesNotMatch(l,/Skriv kraften från varje fält/,id);}
- a.match(q('4.17').ledtrad,/Spänningens arbete blir elektronens rörelseenergi\./);
+ a.match(q('4.17').ledtrad,/Vilket arbete uträttar spänningen på elektronen\?/);
  a.match(q('4.27').ledtrad,/de Broglies samband ger den rörelsemängd som krävs\./);
 });

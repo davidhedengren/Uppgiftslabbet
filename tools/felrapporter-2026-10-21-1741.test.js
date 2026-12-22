@@ -22,7 +22,7 @@ test('Figurerna ger inte räknealgoritmen; permutationernas facit oförändrade'
 test('Bläckdroppens krafttecken och fullständiga självständiga delkort',()=>{
  const p=q(fy2,'3.346'),a=1.5e-13*1.4e6/1.3e-10-9.82,t=.016/18;
  near(p.rättSvar[0],a*t*t/2);near(p.rättSvar[1],Math.atan(a*t/18)*180/Math.PI);
- for(const d of p.spelDelar){assert.match(d.t,/fältet är riktat nedåt/);assert.match(d.t,/tyngdkraften/);assert.match(d.t,/<svg/);assert.match(d.s,/1606/);assert.match(d.s,/8\{,\}89/);assert.ok(!/facit-steglista/.test(d.s));assert.equal(d.miniräknare,true);}
+ for(const d of p.spelDelar){assert.match(d.t,/fältet är riktat nedåt/);assert.match(d.t,/tyngdkraften/);assert.match(d.t,/<svg/);assert.match(d.s,/1606/);assert.match(d.s,/8\{,\}89/);assert.match(d.s,/facit-rubrik/);assert.equal(d.miniräknare,true);}
  assert.ok(!/försumbar/.test(JSON.stringify(p)));assert.equal(p.spelDelar[1].traningsniva,4);
 });
 test('Oljedroppens tyngd behövs; b använder samma data och mål som facit',()=>{
@@ -46,7 +46,7 @@ test('Fem jämförelser: partikel, inträdesriktning och talvärden',()=>{
 });
 test('Kondensatorer: enheter, prefix, svar och tillåten miniräknare',()=>{
  const expected={'3.115':22*9,'3.116':100*5,'3.117':470*12,'3.118':360/12,'3.119':150/25,'3.120':.5*220e-6*12**2*1000,'3.121':.5*47e-6*24**2*1000,'3.122':Math.sqrt(2*.020/100e-6)};
- for(const [id,value] of Object.entries(expected)){const p=q(fy2,id);near(p.rättSvar,value);assert.equal(p.miniräknare,true);assert.equal(p.geogebra,false);assert.ok(/\(Svara i /.test(p.t)||p.svarEnhet);assert.match(p.t,/<svg/);assert.ok(!/facit-steglista/.test(p.s));}
+ for(const [id,value] of Object.entries(expected)){const p=q(fy2,id);near(p.rättSvar,value);assert.equal(p.miniräknare,true);assert.equal(p.geogebra,false);assert.ok(/\(Svara i /.test(p.t)||p.svarEnhet);assert.match(p.t,/<svg/);assert.match(p.s,/facit-rubrik/);}
 });
 test('Avancerad resonans förblir tillgänglig för lärare men väljs inte i elevträning',()=>{
  for(const id of ['4.30','4.153','4.32','4.34','4.490']){const p=q(matf,id);assert.equal(p.spel,false);assert.equal(p.traningsniva,5);assert.doesNotMatch(p.t,/<strong><\/strong>/);/* språkomskrivningen 2026-11-19: metatexten 'Fördjupning utanför …' är borttagen; spel:false och nivå 5 håller uppgiften utanför elevträningen */assert.equal(p.geogebra,true);assert.equal(p.miniräknare,true);}

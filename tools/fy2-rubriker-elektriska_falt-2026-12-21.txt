@@ -1,0 +1,329 @@
+## 3.1
+? Vilket samband finns mellan kraft, laddning och fältstyrka? Vilket tecken har elektronens laddning?
+# Kraften i ett elektriskt fält: \(F=eE\)
+$ F=1,602\cdot10^{-19}\cdot3,5\cdot10^4\approx5,6\cdot10^{-15}~N
+# Kraften på en negativ laddning går mot fältets riktning
+Fältets riktning är kraftens riktning på en positiv laddning.
+= Kraften är 5,6·10⁻¹⁵ N och verkar motsatt fältets riktning.
+## 3.3
+? Vilka krafter verkar på droppen när den svävar? Åt vilket håll måste den elektriska kraften vara riktad?
+?a Vilka krafter verkar på droppen när den svävar? Åt vilket håll måste den elektriska kraften vara riktad?
+?b Hur stor är en elementarladdning?
+a)
+# Droppen svävar: \(F_{\text{upp}}=F_{\text{ned}}\)
+$ qE=mg
+$ q=\frac{4,8\cdot10^{-15}\cdot9,82}{1,5\cdot10^5}\approx3,14\cdot10^{-19}~C
+# Laddningens tecken
+Den elektriska kraften är riktad uppåt och fältet nedåt. Kraften är motsatt fältet, så laddningen är negativ.
+= Droppens laddning är −3,1·10⁻¹⁹ C.
+b)
+# Laddning och antal elementarladdningar: \(Q=ne\), lös ut \(n\)
+$ n=\frac{3,14\cdot10^{-19}}{1,602\cdot10^{-19}}\approx1,96
+Antalet måste vara ett heltal. Skillnaden från 2 beror på avrundade mätvärden.
+= Laddningen motsvarar 2 elementarladdningar.
+## 3.4
+? Vilket samband finns mellan laddning, kapacitans och spänning?
+# Kondensatorns laddning: \(Q=CU\)
+$ Q=47\cdot10^{-6}\cdot12\approx5,6\cdot10^{-4}~C
+$ Q=47\cdot10^{-6}\cdot3,0\approx1,4\cdot10^{-4}~C
+= Laddningen är 5,6·10⁻⁴ C vid 12 V och 1,4·10⁻⁴ C vid 3,0 V.
+## 3.5
+? Vilket samband finns mellan energi, kapacitans och spänning? Hur ändras \(U^2\) när spänningen fördubblas?
+?a Vilket samband finns mellan energi, kapacitans och spänning?
+?b Hur ändras \(U^2\) när spänningen fördubblas?
+a)
+# Kondensatorns energi: \(W=\dfrac{CU^2}{2}\)
+$ W=\frac{220\cdot10^{-6}\cdot9,0^2}{2}\approx8,9\cdot10^{-3}~J
+= Energin är 8,9 mJ.
+b)
+# Kondensatorns energi: \(W=\dfrac{CU^2}{2}\)
+Energin är proportionell mot \(U^2\). Kapacitansen ändras inte.
+$ 2^2=4
+= Energin blir fyra gånger så stor.
+## 3.6
+? Vilken storhet håller batteriet konstant? Hur beror fältstyrkan och kapacitansen på plattavståndet?
+?a Vilken storhet håller batteriet konstant? Hur beror fältstyrkan på plattavståndet?
+?b Hur beror kapacitansen på plattavståndet? Vad händer då med energin när spänningen är konstant?
+?c Vad händer med laddningen på plattorna när kapacitansen minskar? Vem uträttar arbetet när plattorna dras isär?
+a)
+# Batteriet håller spänningen konstant: \(E=\dfrac{U}{d}\)
+$ E_1=\frac{200}{2,0\cdot10^{-3}}=1,0\cdot10^5~V/m
+$ E_2=\frac{200}{5,0\cdot10^{-3}}=4,0\cdot10^4~V/m
+= Fältstyrkan minskar från 1,0·10⁵ V/m till 4,0·10⁴ V/m.
+b)
+# Kapacitansen är omvänt proportionell mot plattavståndet: \(C=\dfrac{\varepsilon A}{d}\)
+$ \frac{C_2}{C_1}=\frac{2,0}{5,0}=0,40
+# Energin är proportionell mot kapacitansen när spänningen är konstant: \(W=\dfrac{CU^2}{2}\)
+$ \frac{W_2}{W_1}=0,40
+= Både kapacitansen och energin minskar till 40 % av de ursprungliga värdena.
+c)
+# Laddningen minskar: \(Q=CU\)
+Kapacitansen minskar medan spänningen är konstant. Då går laddning tillbaka till batteriet, som tar emot energi.
+# Plattorna dras isär
+Plattorna har olika laddning och dras mot varandra. Det krävs därför ett arbete för att öka avståndet, och även det tillför energi.
+= Batteriet tar emot både den energi som kondensatorn förlorar och det arbete som uträttas när plattorna dras isär.
+## 3.25
+? Vilket samband finns mellan spänning, fältstyrka och plattavstånd i ett homogent fält?
+# Homogent fält mellan plattor: \(E=\dfrac{U}{d}\), lös ut \(U\)
+$ U=3,0\cdot10^6\cdot2,0\cdot10^{-3}=6000~V
+# Lös ut avståndet: \(d=\dfrac{U}{E}\)
+$ d=\frac{25\cdot10^3}{3,0\cdot10^6}\approx8,3\cdot10^{-3}~m
+= Det krävs 6,0 kV för gapet 2,0 mm. Spänningen 25 kV kan slå över 8,3 mm.
+## 3.72
+? Vilket samband finns mellan kraft, laddningar och avstånd? Vilka tecken har laddningarna?
+# Coulombs lag: \(F=k\dfrac{|Q_1Q_2|}{r^2}\)
+$ F=8,99\cdot10^9\cdot\frac{3,0\cdot10^{-9}\cdot5,0\cdot10^{-9}}{0,040^2}\approx8,4\cdot10^{-5}~N
+# Laddningar med samma tecken stöter bort varandra
+Båda laddningarna är positiva.
+= Kraften är 8,4·10⁻⁵ N och kulorna stöter bort varandra.
+## 3.73
+? Hur beror fältstyrkan kring en punktladdning på avståndet? Vad händer när avståndet fördubblas?
+# Punktladdningens fält: \(E=k\dfrac{|Q|}{r^2}\)
+$ E=8,99\cdot10^9\cdot\frac{12\cdot10^{-9}}{0,060^2}\approx3,0\cdot10^4~N/C
+# Dubbelt avstånd ger en fjärdedel av fältstyrkan
+Avståndet kvadreras, och \(2^2=4\).
+$ \frac{3,0\cdot10^4}{4}=7,5\cdot10^3~N/C
+= Fältstyrkan är 3,0·10⁴ N/C på 6,0 cm och 7,5·10³ N/C på 12 cm.
+## 3.81
+? Åt vilket håll går fältet mellan plattorna? Vad skiljer en proton från en elektron?
+# Fältet går från den positiva till den negativa plattan
+I figuren är fältet riktat nedåt.
+# Kraftens riktning
+Den positiva laddningen A får en kraft i fältets riktning. Den negativa laddningen B får en kraft åt motsatt håll.
+# Accelerationen: \(a=\dfrac{F}{m}\)
+Protonen och elektronen har lika stor laddning, så krafterna är lika stora. Elektronens massa är ungefär 1 800 gånger mindre än protonens.
+= A accelereras nedåt och B uppåt. Elektronen B får störst acceleration.
+## 3.83
+? Åt vilket håll pekar fältet från varje laddning i punkten M? Hur långt är det till M?
+# Punktladdningens fält: \(E=k\dfrac{|Q|}{r^2}\)
+Avståndet till M är 3,0 cm från båda laddningarna.
+$ E_1=8,99\cdot10^9\cdot\frac{8,0\cdot10^{-9}}{0,030^2}\approx7,99\cdot10^4~N/C
+# Fälten har samma riktning i M
+Fältet från +Q pekar bort från +Q. Fältet från −Q pekar mot −Q. Båda pekar alltså från +Q mot −Q.
+$ E=2\cdot7,99\cdot10^4\approx1,6\cdot10^5~N/C
+= Fältstyrkan i M är 1,6·10⁵ N/C. Bidragen adderas eftersom båda är riktade mot −Q.
+## 3.84
+? Åt vilka håll pekar fälten från laddningarna mellan dem, och åt vilka håll utanför?
+# Fälten är lika stora i den sökta punkten: \(E=k\dfrac{|Q|}{r^2}\)
+Kalla avståndet från den mindre laddningen för \(x\) cm. Avståndet till den andra är då \(20-x\).
+$ \frac{4,0}{x^2}=\frac{9,0}{(20-x)^2}
+# Dra roten ur båda leden
+$ \frac{2}{x}=\frac{3}{20-x}
+$ 2(20-x)=3x
+$ x=\frac{40}{5}=8,0~cm
+# Fälten utanför laddningarna
+Där pekar båda fälten åt samma håll, bort från laddningarna. De kan därför inte ta ut varandra.
+= Punkten ligger 8,0 cm från den mindre laddningen. Utanför laddningarna kan fältet inte bli noll.
+## 3.104
+? Vad är konstant när kondensatorn är bortkopplad? Hur beror kapacitansen på plattavståndet?
+?a Vilket samband finns mellan laddning, kapacitans och spänning?
+?b Vad är konstant när kondensatorn är bortkopplad? Hur beror kapacitansen på plattavståndet?
+?c Hur stor är energin före och efter? Vad krävs för att dra isär plattor med olika laddning?
+a)
+# Kondensatorns laddning: \(Q=CU\)
+$ Q=4,7\cdot10^{-6}\cdot12=5,64\cdot10^{-5}~C
+= Laddningen är 56 µC.
+b)
+# Kapacitansen är omvänt proportionell mot plattavståndet
+Dubbelt avstånd ger halva kapacitansen.
+$ C=\frac{4,7}{2}=2,35~\mu F
+# Laddningen är oförändrad: \(U=\dfrac{Q}{C}\)
+Kondensatorn är bortkopplad, så laddningen kan inte lämna plattorna.
+$ Q=4,7\cdot10^{-6}\cdot12=5,64\cdot10^{-5}~C
+$ U=\frac{5,64\cdot10^{-5}}{2,35\cdot10^{-6}}=24~V
+= Kapacitansen blir 2,4 µF och spänningen 24 V.
+c)
+# Kondensatorns energi: \(W=\dfrac{CU^2}{2}\)
+Efter ändringen är kapacitansen hälften så stor och spänningen dubbelt så stor.
+$ W_1=\frac{4,7\cdot10^{-6}\cdot12^2}{2}\approx3,4\cdot10^{-4}~J
+$ W_2=\frac{2,35\cdot10^{-6}\cdot24^2}{2}\approx6,8\cdot10^{-4}~J
+# Plattorna dras mot varandra
+De har olika laddning. Det krävs därför ett arbete för att dra isär dem, och det lagras i kondensatorn.
+= Energin fördubblas från 0,34 mJ till 0,68 mJ. Skillnaden är arbetet som uträttas när plattorna dras isär.
+## 3.105
+? Vilket samband finns mellan energi, kapacitans och spänning?
+# Kondensatorns energi: \(W=\dfrac{CU^2}{2}\)
+$ W=\frac{100\cdot10^{-6}\cdot24^2}{2}\approx0,029~J
+= Energin är 29 mJ.
+## 3.115
+? Vilket samband finns mellan laddning, kapacitans och spänning?
+# Kondensatorns laddning: \(Q=CU\)
+$ Q=22\cdot10^{-6}\cdot9=198\cdot10^{-6}~C
+= Laddningen är 198 µC.
+## 3.116
+? Vilket samband finns mellan laddning, kapacitans och spänning?
+# Kondensatorns laddning: \(Q=CU\)
+$ Q=100\cdot10^{-6}\cdot5=500\cdot10^{-6}~C
+= Laddningen är 500 µC.
+## 3.117
+? Vilket samband finns mellan laddning, kapacitans och spänning?
+# Kondensatorns laddning: \(Q=CU\)
+$ Q=470\cdot10^{-6}\cdot12=5640\cdot10^{-6}~C
+= Laddningen är 5 640 µC.
+## 3.118
+? Vilket samband finns mellan laddning, kapacitans och spänning?
+# Kondensatorns laddning: \(Q=CU\), lös ut \(C\)
+$ C=\frac{360\cdot10^{-6}}{12}=30\cdot10^{-6}~F
+= Kapacitansen är 30 µF.
+## 3.119
+? Vilket samband finns mellan laddning, kapacitans och spänning?
+# Kondensatorns laddning: \(Q=CU\), lös ut \(U\)
+$ U=\frac{150\cdot10^{-6}}{25\cdot10^{-6}}=6~V
+= Spänningen är 6 V.
+## 3.120
+? Vilket samband finns mellan energi, kapacitans och spänning?
+# Kondensatorns energi: \(W=\dfrac{CU^2}{2}\)
+$ W=\frac{220\cdot10^{-6}\cdot12^2}{2}=0,01584~J
+= Energin är cirka 16 mJ.
+## 3.121
+? Vilket samband finns mellan energi, kapacitans och spänning?
+# Kondensatorns energi: \(W=\dfrac{CU^2}{2}\)
+$ W=\frac{47\cdot10^{-6}\cdot24^2}{2}\approx0,0135~J
+= Energin är cirka 14 mJ.
+## 3.122
+? Vilket samband finns mellan energi, kapacitans och spänning?
+# Kondensatorns energi: \(W=\dfrac{CU^2}{2}\), lös ut \(U\)
+$ U=\sqrt{\frac{2\cdot20\cdot10^{-3}}{100\cdot10^{-6}}}=20~V
+= Spänningen är 20 V.
+## 3.111
+? Hur beror fältstyrkan kring en punktladdning på laddningen och avståndet?
+?a Hur beror fältstyrkan kring en punktladdning på laddningen och avståndet?
+?b Hur många gånger svagare ska fältet bli? Hur många gånger längre blir då avståndet?
+a)
+# Punktladdningens fält: \(E=k\dfrac{|Q|}{r^2}\), lös ut \(|Q|\)
+$ |Q|=\frac{4,5\cdot10^4\cdot0,080^2}{8,99\cdot10^9}\approx3,2\cdot10^{-8}~C
+= Laddningen är 3,2·10⁻⁸ C.
+b)
+# Laddningen är densamma: \(E_1r_1^2=E_2r_2^2\)
+$ r_2^2=\frac{4,5\cdot10^4\cdot8,0^2}{1,0\cdot10^4}=288
+$ r_2=\sqrt{288}\approx17~cm
+= Avståndet är 17 cm.
+## 3.350
+? Vilket avstånd ger precis fältstyrkan 3,0 MV/m?
+# Homogent fält mellan plattor: \(E=\dfrac{U}{d}\), lös ut \(d\)
+$ d=\frac{4500}{3,0\cdot10^6}=1,5\cdot10^{-3}~m
+# Avståndet minskar från 2,0 mm till 1,5 mm
+$ 2,0-1,5=0,5~mm
+= Avståndet måste minskas med 0,00050 m.
+## 3.351
+? Hur stor är fältstyrkan mellan plattorna? Vilket samband finns mellan kraft, laddning och fältstyrka?
+# Homogent fält mellan plattor: \(E=\dfrac{U}{d}\)
+$ E=\frac{750}{0,015}=5,0\cdot10^4~V/m
+# Kraften i ett elektriskt fält: \(F=qE\), lös ut \(q\)
+$ q=\frac{1,2\cdot10^{-7}}{5,0\cdot10^4}=2,4\cdot10^{-12}~C
+= Kulans laddning är 2,4·10⁻¹² C.
+## 3.352
+? Vilka tecken har dropparnas laddningar? Vad händer med laddningen när de slås ihop?
+# Laddningarnas tecken
+Den första droppen dras mot den positiva plattan och är negativ. Den andra är positiv.
+# Kraften är proportionell mot laddningen: \(F=qE\)
+Laddningen bevaras när dropparna slås ihop. Laddningarna tar delvis ut varandra, och det gör krafterna också.
+$ F=2,4-1,6=0,8~\mu N
+= Kraften är 8,0·10⁻⁷ N, riktad mot den negativa plattan.
+## 3.353
+? Vilka krafter verkar på droppen när den svävar? Hur stor är fältstyrkan mellan plattorna?
+?a Vilka krafter verkar på droppen när den svävar? Hur stor är fältstyrkan mellan plattorna?
+?b Hur stor laddning har droppen? Hur stor är en elementarladdning?
+# Homogent fält mellan plattor: \(E=\dfrac{U}{d}\)
+$ E=\frac{120}{0,0050}=2,4\cdot10^4~V/m
+# Droppen svävar: \(F_{\text{upp}}=F_{\text{ned}}\)
+$ qE=mg
+$ q=\frac{4,7\cdot10^{-15}\cdot9,82}{2,4\cdot10^4}\approx1,92\cdot10^{-18}~C
+a)
+= Droppens laddning är 1,9·10⁻¹⁸ C.
+b)
+# Laddning och antal elementarladdningar: \(Q=ne\), lös ut \(n\)
+$ n=\frac{1,92\cdot10^{-18}}{1,602\cdot10^{-19}}\approx12
+= Laddningen motsvarar 12 elementarladdningar.
+## 3.354
+? Hur stor massa har droppen? Vilka krafter verkar på den när den svävar?
+?a Hur stor massa har droppen? Vilka krafter verkar på den när den svävar?
+?b Vilken fältstyrka behövs för att droppen ska sväva? Hur hör den ihop med spänningen?
+?c Hur stor är fältstyrkan vid 73,8 V? Hur stor laddning har droppen då?
+# Droppens massa: \(m=\rho V\) och \(V=\dfrac{4\pi r^3}{3}\)
+Radien är 0,500 µm och densiteten 820 kg/m³.
+$ m=820\cdot\frac{4\pi\cdot(0,500\cdot10^{-6})^3}{3}\approx4,29\cdot10^{-16}~kg
+a)
+# Droppen svävar: \(F_{\text{upp}}=F_{\text{ned}}\)
+Droppens laddning är \(5e\).
+$ 5eE=mg
+$ E=\frac{4,29\cdot10^{-16}\cdot9,82}{5\cdot1,602\cdot10^{-19}}\approx5263~V/m
+= Fältstyrkan måste vara 5 260 V/m.
+b)
+# Droppen svävar: \(F_{\text{upp}}=F_{\text{ned}}\)
+Droppens laddning är \(5e\).
+$ 5eE=mg
+$ E=\frac{4,29\cdot10^{-16}\cdot9,82}{5\cdot1,602\cdot10^{-19}}\approx5263~V/m
+# Homogent fält mellan plattor: \(E=\dfrac{U}{d}\), lös ut \(U\)
+$ U=5263\cdot0,0225\approx118,42~V
+= Spänningen måste vara 118 V.
+c)
+# Homogent fält mellan plattor: \(E=\dfrac{U}{d}\)
+$ E=\frac{73,8}{0,0225}=3280~V/m
+# Droppen svävar: \(F_{\text{upp}}=F_{\text{ned}}\)
+$ qE=mg
+$ q=\frac{4,29\cdot10^{-16}\cdot9,82}{3280}\approx1,28\cdot10^{-18}~C
+# Laddning och antal elementarladdningar: \(Q=ne\), lös ut \(n\)
+$ n=\frac{1,28\cdot10^{-18}}{1,602\cdot10^{-19}}\approx8,0
+= Droppen har 8 överskottselektroner.
+## 3.355
+? Vilka tre krafter verkar på kulan? Vilken triangel bildar tyngdkraften och den elektriska kraften?
+# Kulan hänger stilla
+Snörkraftens lodräta del är lika stor som tyngdkraften. Den vågräta delen är lika stor som den elektriska kraften.
+# Vinkeln mot lodlinjen: \(\tan v=\dfrac{qE}{mg}\), lös ut \(q\)
+$ q=\frac{0,0050\cdot9,82\cdot\tan20^\circ}{1,0\cdot10^5}\approx1,8\cdot10^{-7}~C
+= Kulans laddning är 1,8·10⁻⁷ C.
+## 3.356
+? Vilka tre krafter verkar på kulan? Vilken triangel bildar tyngdkraften och den elektriska kraften?
+# Kulan hänger stilla
+Snörkraftens lodräta del är lika stor som tyngdkraften. Den vågräta delen är lika stor som den elektriska kraften.
+# Vinkeln mot lodlinjen: \(\tan v=\dfrac{qE}{mg}\)
+$ qE=25\cdot10^{-9}\cdot2,0\cdot10^5=0,0050~N
+$ mg=0,0020\cdot9,82\approx0,0196~N
+$ \tan v=\frac{0,0050}{0,0196}\approx0,255
+$ v\approx14^\circ
+= Snöret bildar vinkeln 14° med lodlinjen.
+## 3.560
+? Vad berättar fältstyrkan om kraften på en laddning?
+# Fältstyrka: \(E=\dfrac{F}{q}\)
+$ E=\frac{6,0\cdot10^{-5}}{3,0\cdot10^{-9}}=2,0\cdot10^4~N/C
+= Fältstyrkan är 2,0·10⁴ N/C.
+## 3.561
+? Hur beror fältstyrkan kring en punktladdning på laddningen och avståndet?
+# Punktladdningens fält: \(E=k\dfrac{|Q|}{r^2}\)
+$ E=8,99\cdot10^9\cdot\frac{5,0\cdot10^{-9}}{0,10^2}\approx4,5\cdot10^3~N/C
+= Fältstyrkan är 4,5·10³ N/C.
+## 3.562
+? Fältlinjerna visar kraften på en positiv laddning. Hur är det för en negativ?
+# Kraften på en negativ laddning går mot fältets riktning
+Fältlinjerna går nedåt, från den positiva till den negativa plattan. Elektronen är negativ.
+= Kraften på elektronen verkar uppåt, mot fältriktningen.
+## 3.563
+? Hur beror fältstyrkan kring en punktladdning på avståndet?
+# Punktladdningens fält: \(E=k\dfrac{|Q|}{r^2}\)
+Dubbelt avstånd gör \(r^2\) fyra gånger så stort. Då blir fältstyrkan en fjärdedel.
+$ E=\frac{800}{4}=200~N/C
+= Fältstyrkan är 200 N/C.
+## 3.564
+? Vilket samband finns mellan kraft, laddningar och avstånd?
+# Coulombs lag: \(F=k\dfrac{|Q_1Q_2|}{r^2}\), lös ut \(r\)
+$ r^2=8,99\cdot10^9\cdot\frac{(2,0\cdot10^{-6})^2}{3,6}\approx0,00999
+$ r=\sqrt{0,00999}\approx0,10~m
+= Kulorna är 10 cm från varandra.
+## 3.565
+? Hur mycket energi får varje coulomb när spänningen är 120 V?
+# Arbete i ett elektriskt fält: \(W=qU\)
+$ W=5,0\cdot10^{-6}\cdot120=6,0\cdot10^{-4}~J
+= Fältet uträttar arbetet 0,60 mJ.
+## 3.566
+? Vilket samband finns mellan spänning, fältstyrka och avstånd i ett homogent fält?
+# Homogent fält: \(E=\dfrac{U}{d}\), lös ut \(U\)
+$ U=500\cdot0,080=40~V
+= Potentialskillnaden är 40 V.
+## 3.567
+? Hur stor kraft verkar på protonen? Vilken massa har den?
+# Kraften i ett elektriskt fält: \(F=eE\)
+$ F=1,602\cdot10^{-19}\cdot2,0\cdot10^4\approx3,20\cdot10^{-15}~N
+# Kraftekvationen: \(F_{\text{res}}=ma\), lös ut \(a\)
+$ a=\frac{3,20\cdot10^{-15}}{1,673\cdot10^{-27}}\approx1,9\cdot10^{12}~m/s^2
+= Accelerationen är 1,9·10¹² m/s².

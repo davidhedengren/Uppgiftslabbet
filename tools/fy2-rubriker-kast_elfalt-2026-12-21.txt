@@ -1,0 +1,399 @@
+## 3.26
+? Hur länge är droppen mellan plattorna? Åt vilket håll verkar den elektriska kraften på en negativ laddning?
+# Vågrätt är hastigheten konstant: \(t=\dfrac{s}{v}\)
+$ t=\frac{0,016}{18}\approx8,89\cdot10^{-4}~s
+# Kraften i ett elektriskt fält: \(F=qE\)
+Droppen är negativ, så kraften är riktad uppåt, mot fältet.
+$ F=1,5\cdot10^{-13}\cdot1,4\cdot10^6=2,1\cdot10^{-7}~N
+# Kraftekvationen: \(F_{\text{res}}=ma\), lös ut \(a\)
+$ a=\frac{2,1\cdot10^{-7}}{1,3\cdot10^{-10}}\approx1615~m/s^2
+# Avböjningen: \(y=\dfrac{at^2}{2}\)
+$ y=\frac{1615\cdot(8,89\cdot10^{-4})^2}{2}\approx6,4\cdot10^{-4}~m
+# Jämför med tyngdkraften
+$ mg=1,3\cdot10^{-10}\cdot9,82\approx1,28\cdot10^{-9}~N
+$ \frac{2,1\cdot10^{-7}}{1,28\cdot10^{-9}}\approx164
+= Droppen har avböjts 0,64 mm uppåt. Den elektriska kraften är cirka 160 gånger större än tyngdkraften, så man kan bortse från tyngdkraften.
+## 3.74
+? Vilket arbete uträttar fältet på en laddning? Vilken energi får elektronen av arbetet?
+# Arbete i ett elektriskt fält: \(W=eU\)
+$ W=1,602\cdot10^{-19}\cdot350\approx5,61\cdot10^{-17}~J
+# Arbetet blir rörelseenergi: \(W=\dfrac{mv^2}{2}\), lös ut \(v\)
+$ v=\sqrt{\frac{2\cdot5,61\cdot10^{-17}}{9,11\cdot10^{-31}}}\approx1,1\cdot10^7~m/s
+= Fältet uträttar arbetet 5,6·10⁻¹⁷ J. Elektronens fart blir 1,1·10⁷ m/s.
+## 3.80
+? Hur mycket energi får en laddning av en spänning? Hur stora laddningar har alfapartikeln och protonen?
+# Fältets arbete blir rörelseenergi: \(E_k=qU\), lös ut \(U\)
+Energin 2,0 MeV är den energi som laddningen \(e\) får av spänningen 2,0 MV.
+# Alfapartikeln har laddningen \(2e\)
+$ U=\frac{2,0}{2}=1,0~MV
+# Protonen har laddningen \(e\)
+$ U=\frac{2,0}{1}=2,0~MV
+= Alfapartikeln kräver 1,0 MV och protonen 2,0 MV.
+## 3.82
+? Hur länge är elektronen mellan plattorna? Hur stor är fältstyrkan mellan dem?
+# Längs plattorna är hastigheten konstant: \(t=\dfrac{s}{v}\)
+$ t=\frac{0,040}{2,5\cdot10^7}=1,6\cdot10^{-9}~s
+# Homogent fält mellan plattor: \(E=\dfrac{U}{d}\)
+$ E=\frac{120}{0,012}=1,0\cdot10^4~V/m
+# Kraftekvationen med den elektriska kraften: \(eE=ma\), lös ut \(a\)
+$ a=\frac{1,602\cdot10^{-19}\cdot1,0\cdot10^4}{9,11\cdot10^{-31}}\approx1,76\cdot10^{15}~m/s^2
+# Avböjningen: \(y=\dfrac{at^2}{2}\)
+$ y=\frac{1,76\cdot10^{15}\cdot(1,6\cdot10^{-9})^2}{2}\approx2,3\cdot10^{-3}~m
+# Hastigheten vinkelrätt mot plattorna: \(v_y=at\)
+$ v_y=1,76\cdot10^{15}\cdot1,6\cdot10^{-9}\approx2,82\cdot10^6~m/s
+# Vinkeln: \(\tan\alpha=\dfrac{v_y}{v_x}\)
+$ \tan\alpha=\frac{2,82\cdot10^6}{2,5\cdot10^7}\approx0,113
+$ \alpha\approx6,4^\circ
+= Elektronen har avböjts 2,3 mm och vinkeln är 6,4°.
+## 3.85
+? Hur stor acceleration får elektronen? Vilken hastighet har den när den vänder?
+# Kraftekvationen med den elektriska kraften: \(eE=ma\), lös ut \(a\)
+$ a=\frac{1,602\cdot10^{-19}\cdot4,5\cdot10^3}{9,11\cdot10^{-31}}\approx7,91\cdot10^{14}~m/s^2
+# Tiden till vändpunkten: \(v=v_0-at\) med \(v=0\)
+$ t=\frac{3,0\cdot10^6}{7,91\cdot10^{14}}\approx3,79\cdot10^{-9}~s
+# Sträckan till vändpunkten: \(s=\dfrac{v_0t}{2}\)
+Medelhastigheten är hälften av starthastigheten.
+$ s=\frac{3,0\cdot10^6\cdot3,79\cdot10^{-9}}{2}\approx5,7\cdot10^{-3}~m
+# Vägen tillbaka tar lika lång tid
+$ 2\cdot3,79\cdot10^{-9}\approx7,6\cdot10^{-9}~s
+# Jämför med ett lodrätt kast
+Accelerationen är konstant och riktad mot starthastigheten i båda fallen. Här är det den elektriska kraften som bromsar, i kastet är det tyngdkraften.
+= Elektronen vänder efter 5,7 mm och är tillbaka efter 7,6·10⁻⁹ s. Rörelsen är som ett lodrätt kast uppåt.
+## 4.17
+? Vilket arbete uträttar spänningen på elektronen? Vilken energi får den av arbetet?
+?a Vilket arbete uträttar spänningen på elektronen?
+?b Hur stor är elektronens kinetiska energi? Hur hör den ihop med farten?
+# Fältets arbete blir kinetisk energi: \(E_k=eU\)
+$ E_k=1,602\cdot10^{-19}\cdot5,0\cdot10^3\approx8,01\cdot10^{-16}~J
+a)
+= Den kinetiska energin är 8,0·10⁻¹⁶ J, alltså 5,0 keV.
+b)
+# Kinetisk energi: \(E_k=\dfrac{mv^2}{2}\), lös ut \(v\)
+$ v=\sqrt{\frac{2\cdot8,01\cdot10^{-16}}{9,11\cdot10^{-31}}}\approx4,2\cdot10^7~m/s
+= Farten är 4,2·10⁷ m/s.
+## 4.31
+? Hur stor energi får en elektron av spänningen 1 V? Hur räknar man om elektronvolt till joule?
+?a Hur stor energi får en elektron av spänningen 1 V?
+?b Hur många joule är en elektronvolt?
+?c Hur stor rörelseenergi har elektronen i joule? Hur hör den ihop med farten?
+a)
+# Fältets arbete blir rörelseenergi: \(E_k=eU\)
+En elektronvolt är energin som laddningen \(e\) får av spänningen 1 V.
+= Rörelseenergin är 250 eV.
+b)
+# Från elektronvolt till joule: \(1~\text{eV}=1,602\cdot10^{-19}~\text{J}\)
+$ E_k=250\cdot1,602\cdot10^{-19}\approx4,0\cdot10^{-17}~J
+= Rörelseenergin är 4,0·10⁻¹⁷ J.
+c)
+# Fältets arbete blir rörelseenergi: \(eU=\dfrac{mv^2}{2}\), lös ut \(v\)
+$ v=\sqrt{\frac{2\cdot1,602\cdot10^{-19}\cdot250}{9,11\cdot10^{-31}}}\approx9,4\cdot10^6~m/s
+= Elektronens fart är 9,4·10⁶ m/s.
+## 4.49
+? Vad är konstant längs plattorna? Hur långt måste elektronerna avböjas för att nå kanten?
+?a Ändras farten längs plattorna?
+?b Hur långt måste elektronerna avböjas för att nå kanten? Hur lång tid har de på sig?
+?c Vilken acceleration behövs? Vilken fältstyrka ger den?
+?d Vilken hastighet uppåt har elektronerna när de lämnar plattorna?
+# Längs plattorna är hastigheten konstant: \(t=\dfrac{s}{v}\)
+$ t=\frac{0,060}{2,0\cdot10^7}=3,0\cdot10^{-9}~s
+a)
+= Elektronerna är mellan plattorna i 3,0·10⁻⁹ s.
+b)
+# Avböjningen är halva plattavståndet: \(y=\dfrac{at^2}{2}\), lös ut \(a\)
+$ a=\frac{2\cdot0,010}{(3,0\cdot10^{-9})^2}\approx2,2\cdot10^{15}~m/s^2
+= Accelerationen måste vara 2,2·10¹⁵ m/s².
+c)
+# Avböjningen är halva plattavståndet: \(y=\dfrac{at^2}{2}\), lös ut \(a\)
+$ a=\frac{2\cdot0,010}{(3,0\cdot10^{-9})^2}\approx2,22\cdot10^{15}~m/s^2
+# Kraftekvationen med den elektriska kraften: \(eE=ma\), lös ut \(E\)
+$ E=\frac{9,11\cdot10^{-31}\cdot2,22\cdot10^{15}}{1,602\cdot10^{-19}}\approx1,26\cdot10^4~V/m
+# Homogent fält mellan plattor: \(E=\dfrac{U}{d}\), lös ut \(U\)
+$ U=1,26\cdot10^4\cdot0,020\approx250~V
+= Spänningen måste vara 250 V.
+d)
+# Avböjningen är halva plattavståndet: \(y=\dfrac{at^2}{2}\), lös ut \(a\)
+$ a=\frac{2\cdot0,010}{(3,0\cdot10^{-9})^2}\approx2,22\cdot10^{15}~m/s^2
+# Hastigheten uppåt: \(v_y=at\)
+$ v_y=2,22\cdot10^{15}\cdot3,0\cdot10^{-9}=6,66\cdot10^6~m/s
+# Vinkeln: \(\tan\alpha=\dfrac{v_y}{v_x}\)
+$ \tan\alpha=\frac{6,66\cdot10^6}{2,0\cdot10^7}=0,333
+$ \alpha\approx18^\circ
+= Vinkeln är 18°.
+## 3.336
+? I vilken riktning är hastigheten konstant? I vilken riktning accelererar elektronen?
+?a Ändras farten längs plattorna?
+?b Hur stor kraft verkar på elektronen i fältet?
+?c Hur länge är elektronen i fältet, och vilken acceleration har den?
+?d Vilken hastighet har elektronen vinkelrätt mot plattorna när den lämnar fältet?
+a)
+# Längs plattorna är hastigheten konstant: \(t=\dfrac{s}{v}\)
+$ t=\frac{0,050}{3,00\cdot10^6}\approx1,7\cdot10^{-8}~s
+= Elektronen är i fältet i 1,7·10⁻⁸ s.
+b)
+# Kraftekvationen med den elektriska kraften: \(eE=ma\), lös ut \(a\)
+$ a=\frac{1,602\cdot10^{-19}\cdot114}{9,109\cdot10^{-31}}\approx2,00\cdot10^{13}~m/s^2
+= Accelerationen är 2,0·10¹³ m/s².
+c)
+# Längs plattorna är hastigheten konstant: \(t=\dfrac{s}{v}\)
+$ t=\frac{0,050}{3,00\cdot10^6}\approx1,667\cdot10^{-8}~s
+# Kraftekvationen med den elektriska kraften: \(eE=ma\), lös ut \(a\)
+$ a=\frac{1,602\cdot10^{-19}\cdot114}{9,109\cdot10^{-31}}\approx2,005\cdot10^{13}~m/s^2
+# Avlänkningen: \(y=\dfrac{at^2}{2}\)
+$ y=\frac{2,005\cdot10^{13}\cdot(1,667\cdot10^{-8})^2}{2}\approx2,8\cdot10^{-3}~m
+= Elektronen har avlänkats 0,0028 m.
+d)
+# Längs plattorna är hastigheten konstant: \(t=\dfrac{s}{v}\)
+$ t=\frac{0,050}{3,00\cdot10^6}\approx1,667\cdot10^{-8}~s
+# Kraftekvationen med den elektriska kraften: \(eE=ma\), lös ut \(a\)
+$ a=\frac{1,602\cdot10^{-19}\cdot114}{9,109\cdot10^{-31}}\approx2,005\cdot10^{13}~m/s^2
+# Hastigheten vinkelrätt mot plattorna: \(v_y=at\)
+$ v_y=2,005\cdot10^{13}\cdot1,667\cdot10^{-8}\approx3,34\cdot10^5~m/s
+# Vinkeln: \(\tan\alpha=\dfrac{v_y}{v_x}\)
+$ \tan\alpha=\frac{3,34\cdot10^5}{3,00\cdot10^6}\approx0,111
+$ \alpha\approx6,4^\circ
+= Vinkeln är 6,4°.
+## 3.337
+? Hur länge är elektronen i fältet? Vilken acceleration ger avlänkningen 0,618 cm på den tiden?
+?a Hur länge är elektronen i fältet? Vilken acceleration ger avlänkningen 0,618 cm på den tiden?
+?b Vilken hastighet har elektronen vinkelrätt mot plattorna? Hur kombinerar man två vinkelräta hastigheter?
+# Längs plattorna är hastigheten konstant: \(t=\dfrac{s}{v}\)
+$ t=\frac{0,0225}{5,4\cdot10^6}\approx4,167\cdot10^{-9}~s
+# Avlänkningen: \(y=\dfrac{at^2}{2}\), lös ut \(a\)
+$ a=\frac{2\cdot0,00618}{(4,167\cdot10^{-9})^2}\approx7,12\cdot10^{14}~m/s^2
+a)
+# Kraftekvationen med den elektriska kraften: \(eE=ma\), lös ut \(E\)
+$ E=\frac{9,109\cdot10^{-31}\cdot7,12\cdot10^{14}}{1,602\cdot10^{-19}}\approx4050~N/C
+= Fältstyrkan är cirka 4 000 N/C.
+b)
+# Hastigheten vinkelrätt mot plattorna: \(v_y=at\)
+$ v_y=7,12\cdot10^{14}\cdot4,167\cdot10^{-9}\approx2,97\cdot10^6~m/s
+# Farten med Pythagoras sats: \(v=\sqrt{v_x^2+v_y^2}\)
+$ v=\sqrt{(5,4\cdot10^6)^2+(2,97\cdot10^6)^2}\approx6,2\cdot10^6~m/s
+= Farten är 6,2·10⁶ m/s.
+## 3.338
+? Hur stor är fältstyrkan mellan plattorna? Vilken acceleration får elektronen?
+?a Hur stor är fältstyrkan mellan plattorna? Vilken acceleration får elektronen?
+?b Vilken hastighet har elektronen vinkelrätt mot plattorna när den lämnar fältet?
+# Längs plattorna är hastigheten konstant: \(t=\dfrac{s}{v}\)
+$ t=\frac{0,050}{1,0\cdot10^7}=5,0\cdot10^{-9}~s
+# Homogent fält mellan plattor: \(E=\dfrac{U}{d}\)
+$ E=\frac{90}{0,020}=4500~V/m
+# Kraftekvationen med den elektriska kraften: \(eE=ma\), lös ut \(a\)
+$ a=\frac{1,602\cdot10^{-19}\cdot4500}{9,109\cdot10^{-31}}\approx7,91\cdot10^{14}~m/s^2
+a)
+# Avlänkningen: \(y=\dfrac{at^2}{2}\)
+$ y=\frac{7,91\cdot10^{14}\cdot(5,0\cdot10^{-9})^2}{2}\approx9,9\cdot10^{-3}~m
+= Elektronen har avlänkats 0,0099 m.
+b)
+# Hastigheten vinkelrätt mot plattorna: \(v_y=at\)
+$ v_y=7,91\cdot10^{14}\cdot5,0\cdot10^{-9}\approx3,96\cdot10^6~m/s
+# Vinkeln: \(\tan\alpha=\dfrac{v_y}{v_x}\)
+$ \tan\alpha=\frac{3,96\cdot10^6}{1,0\cdot10^7}=0,396
+$ \alpha\approx22^\circ
+= Vinkeln är 22°.
+## 3.339
+? Hur länge är protonen i fältet? Vilken acceleration får den?
+?a Hur länge är protonen i fältet? Vilken acceleration får den?
+?b Vilken hastighet har protonen vinkelrätt mot plattorna när den lämnar fältet?
+# Längs plattorna är hastigheten konstant: \(t=\dfrac{s}{v}\)
+$ t=\frac{0,120}{1,5\cdot10^7}=8,0\cdot10^{-9}~s
+# Kraftekvationen med den elektriska kraften: \(eE=ma\), lös ut \(a\)
+$ a=\frac{1,602\cdot10^{-19}\cdot4,0\cdot10^5}{1,673\cdot10^{-27}}\approx3,83\cdot10^{13}~m/s^2
+a)
+# Avlänkningen: \(y=\dfrac{at^2}{2}\)
+$ y=\frac{3,83\cdot10^{13}\cdot(8,0\cdot10^{-9})^2}{2}\approx1,2\cdot10^{-3}~m
+= Protonen har avlänkats 0,0012 m.
+b)
+# Hastigheten vinkelrätt mot plattorna: \(v_y=at\)
+$ v_y=3,83\cdot10^{13}\cdot8,0\cdot10^{-9}\approx3,06\cdot10^5~m/s
+# Vinkeln: \(\tan\alpha=\dfrac{v_y}{v_x}\)
+$ \tan\alpha=\frac{3,06\cdot10^5}{1,5\cdot10^7}=0,0204
+$ \alpha\approx1,2^\circ
+= Avlänkningsvinkeln är 1,2°.
+## 3.340
+? Vilken hastighet vinkelrätt mot plattorna ger vinkeln 10,0°? Hur länge är elektronen i fältet?
+# Hastigheten vinkelrätt mot plattorna: \(\tan\alpha=\dfrac{v_y}{v_x}\), lös ut \(v_y\)
+$ v_y=3,00\cdot10^6\cdot\tan10,0^\circ\approx5,29\cdot10^5~m/s
+# Längs plattorna är hastigheten konstant: \(t=\dfrac{s}{v}\)
+$ t=\frac{2,00}{3,00\cdot10^6}\approx6,667\cdot10^{-7}~s
+# Accelerationen: \(v_y=at\), lös ut \(a\)
+$ a=\frac{5,29\cdot10^5}{6,667\cdot10^{-7}}\approx7,935\cdot10^{11}~m/s^2
+# Kraftekvationen med den elektriska kraften: \(eE=ma\), lös ut \(E\)
+$ E=\frac{9,109\cdot10^{-31}\cdot7,935\cdot10^{11}}{1,602\cdot10^{-19}}\approx4,51~N/C
+= Fältstyrkan är 4,51 N/C.
+## 3.341
+? Hur länge är elektronerna mellan plattorna? Vilken acceleration får de?
+# Längs plattorna är hastigheten konstant: \(t=\dfrac{s}{v}\)
+$ t=\frac{0,030}{2,7\cdot10^6}\approx1,11\cdot10^{-8}~s
+# Kraftekvationen med den elektriska kraften: \(eE=ma\), lös ut \(a\)
+$ a=\frac{1,602\cdot10^{-19}\cdot1000}{9,109\cdot10^{-31}}\approx1,76\cdot10^{14}~m/s^2
+# Avlänkningen: \(y=\dfrac{at^2}{2}\)
+$ y=\frac{1,76\cdot10^{14}\cdot(1,11\cdot10^{-8})^2}{2}\approx0,011~m
+= Elektronerna har förflyttats 0,011 m åt sidan.
+## 3.342
+? Hur långt får protonen avlänkas innan den träffar en platta? Hur lång tid har den på sig?
+# Längs plattorna är hastigheten konstant: \(t=\dfrac{s}{v}\)
+$ t=\frac{0,120}{1,37\cdot10^4}\approx8,76\cdot10^{-6}~s
+# Avlänkningen får vara halva plattavståndet: \(y=\dfrac{at^2}{2}\), lös ut \(a\)
+$ y=\frac{13,86}{2}=6,93~mm
+$ a=\frac{2\cdot6,93\cdot10^{-3}}{(8,76\cdot10^{-6})^2}\approx1,81\cdot10^8~m/s^2
+# Kraftekvationen med den elektriska kraften: \(eE=ma\), lös ut \(E\)
+$ E=\frac{1,673\cdot10^{-27}\cdot1,81\cdot10^8}{1,602\cdot10^{-19}}\approx1,89~V/m
+# Homogent fält mellan plattor: \(E=\dfrac{U}{d}\), lös ut \(U\)
+$ U=1,89\cdot0,01386\approx0,026~V
+= Den största möjliga spänningen är 0,026 V.
+## 3.343
+? Vilken fart får elektronen av de 600 volten? Hur långt måste den avlänkas för att träffa en platta?
+# Fältets arbete blir rörelseenergi: \(eU=\dfrac{mv^2}{2}\), lös ut \(v\)
+$ v=\sqrt{\frac{2\cdot1,602\cdot10^{-19}\cdot600}{9,109\cdot10^{-31}}}\approx1,453\cdot10^7~m/s
+# Längs plattorna är hastigheten konstant: \(t=\dfrac{s}{v}\)
+$ t=\frac{0,016}{1,453\cdot10^7}\approx1,101\cdot10^{-9}~s
+# Avlänkningen ska vara halva plattavståndet: \(y=\dfrac{at^2}{2}\), lös ut \(a\)
+$ a=\frac{2\cdot0,0020}{(1,101\cdot10^{-9})^2}\approx3,30\cdot10^{15}~m/s^2
+# Kraftekvationen med den elektriska kraften: \(eE=ma\), lös ut \(E\)
+$ E=\frac{9,109\cdot10^{-31}\cdot3,30\cdot10^{15}}{1,602\cdot10^{-19}}\approx1,88\cdot10^4~V/m
+# Homogent fält mellan plattor: \(E=\dfrac{U}{d}\), lös ut \(U\)
+$ U=1,88\cdot10^4\cdot0,0040\approx75~V
+= Den minsta spänningen är 75 V.
+## 3.344
+? Vilken kraft verkar på elektronen? Hur långt måste den avlänkas för att träffa plattan?
+?a Vilken kraft verkar på elektronen i fältet?
+?b Hur långt måste elektronen avlänkas för att träffa plattan?
+?c Ändras farten längs plattorna?
+# Kraftekvationen med den elektriska kraften: \(eE=ma\), lös ut \(a\)
+$ a=\frac{1,602\cdot10^{-19}\cdot5500}{9,109\cdot10^{-31}}\approx9,67\cdot10^{14}~m/s^2
+a)
+= Accelerationen är 9,7·10¹⁴ m/s².
+b)
+# Avlänkningen är halva plattavståndet: \(y=\dfrac{at^2}{2}\), lös ut \(t\)
+$ t=\sqrt{\frac{2\cdot0,0150}{9,67\cdot10^{14}}}\approx5,6\cdot10^{-9}~s
+= Det tar 5,6·10⁻⁹ s.
+c)
+# Avlänkningen är halva plattavståndet: \(y=\dfrac{at^2}{2}\), lös ut \(t\)
+$ t=\sqrt{\frac{2\cdot0,0150}{9,67\cdot10^{14}}}\approx5,57\cdot10^{-9}~s
+# Längs plattorna är hastigheten konstant: \(s=vt\)
+$ s=2,0\cdot10^6\cdot5,57\cdot10^{-9}\approx0,011~m
+= Elektronen har hunnit 0,011 m.
+## 3.345
+? Hur långt får elektronen avlänkas? Hur lång tid tar det i det här fältet?
+# Kraftekvationen med den elektriska kraften: \(eE=ma\), lös ut \(a\)
+$ a=\frac{1,602\cdot10^{-19}\cdot8,00\cdot10^4}{9,109\cdot10^{-31}}\approx1,407\cdot10^{16}~m/s^2
+# Tiden till plattan: \(y=\dfrac{at^2}{2}\), lös ut \(t\)
+Elektronen får avlänkas högst halva plattavståndet, 1,00 cm.
+$ t=\sqrt{\frac{2\cdot0,0100}{1,407\cdot10^{16}}}\approx1,192\cdot10^{-9}~s
+# Elektronen måste hinna förbi plattorna på den tiden: \(v=\dfrac{s}{t}\)
+$ v=\frac{0,0500}{1,192\cdot10^{-9}}\approx4,19\cdot10^7~m/s
+= Farten måste vara minst 4,19·10⁷ m/s.
+## 3.346
+? Vilka krafter verkar på droppen, och åt vilka håll? Hur länge är den mellan plattorna?
+?a Vilka krafter verkar på droppen, och åt vilka håll? Hur länge är den mellan plattorna?
+?b Vilken hastighet uppåt har droppen när den lämnar plattorna?
+# Vågrätt är hastigheten konstant: \(t=\dfrac{s}{v}\)
+$ t=\frac{0,016}{18}\approx8,89\cdot10^{-4}~s
+# Den resulterande kraften: \(F_{\text{res}}=qE-mg\)
+Droppen är negativ, så den elektriska kraften är riktad uppåt. Tyngdkraften är riktad nedåt.
+$ qE=1,5\cdot10^{-13}\cdot1,4\cdot10^6=2,100\cdot10^{-7}~N
+$ mg=1,3\cdot10^{-10}\cdot9,82\approx0,0128\cdot10^{-7}~N
+$ F_{\text{res}}=(2,100-0,0128)\cdot10^{-7}\approx2,0872\cdot10^{-7}~N
+# Kraftekvationen: \(F_{\text{res}}=ma\), lös ut \(a\)
+$ a=\frac{2,0872\cdot10^{-7}}{1,3\cdot10^{-10}}\approx1606~m/s^2
+a)
+# Förflyttningen uppåt: \(y=\dfrac{at^2}{2}\)
+$ y=\frac{1606\cdot(8,89\cdot10^{-4})^2}{2}\approx6,3\cdot10^{-4}~m
+= Droppen har förflyttats 6,3·10⁻⁴ m uppåt.
+b)
+# Hastigheten uppåt: \(v_y=at\)
+$ v_y=1606\cdot8,89\cdot10^{-4}\approx1,43~m/s
+# Vinkeln: \(\tan\alpha=\dfrac{v_y}{v_x}\)
+$ \tan\alpha=\frac{1,43}{18}\approx0,0794
+$ \alpha\approx4,5^\circ
+= Vinkeln är 4,5°.
+## 3.429
+? Åt vilket håll verkar kraften på elektronen? Är kraften konstant?
+# Elektronen dras mot den positiva plattan
+Den elektriska kraften är konstant och riktad uppåt. Farten längs plattorna ändras inte.
+# Banan mellan plattorna är som vid ett kast
+Den böjer uppåt i en parabel. Efter plattorna verkar ingen kraft, och då fortsätter elektronen rakt fram.
+= Elektronen följer bana A.
+## 3.430
+? Jämför krafterna på partiklarna. Jämför sedan deras massor.
+# Krafterna är lika stora: \(F=eE\)
+Partiklarna har lika stor laddning men olika tecken. Krafterna är därför motsatt riktade.
+# Elektronen får störst acceleration: \(a=\dfrac{F}{m}\)
+Elektronens massa är ungefär 1 800 gånger mindre än protonens.
+= Elektronen böjs av mycket mer, och åt motsatt håll.
+## 3.431
+? Vilka storheter i \(y=\dfrac{at^2}{2}\) ändras?
+# Accelerationen fördubblas: \(a=\dfrac{eU}{md}\)
+Kraften är proportionell mot fältstyrkan \(E=\dfrac{U}{d}\), och spänningen fördubblas.
+# Avböjningen: \(y=\dfrac{at^2}{2}\)
+Tiden mellan plattorna är oförändrad, eftersom farten och längden är desamma.
+= Avböjningen fördubblas.
+## 3.432
+? Hur ändras tiden mellan plattorna? Hur beror avböjningen på tiden?
+# Tiden halveras när farten fördubblas: \(t=\dfrac{s}{v}\)
+Plattorna är lika långa som tidigare.
+# Avböjningen är proportionell mot tiden i kvadrat: \(y=\dfrac{at^2}{2}\)
+Accelerationen är densamma, eftersom spänningen inte ändras.
+$ 0,5^2=0,25
+= Avböjningen blir 0,25 gånger så stor.
+## 3.433
+? I vilken riktning är farten konstant?
+# Längs plattorna är hastigheten konstant: \(t=\dfrac{s}{v}\)
+Den elektriska kraften verkar vinkelrätt mot plattorna.
+$ t=\frac{0,040}{2,0\cdot10^7}=2,0\cdot10^{-9}~s
+= Elektronen är mellan plattorna i 2,0·10⁻⁹ s.
+## 3.434
+? Vilka två krafter tar ut varandra? Hur stor laddning har droppen?
+# Droppens laddning: \(q=ne\)
+$ q=3\cdot1,602\cdot10^{-19}\approx4,81\cdot10^{-19}~C
+# Droppen svävar: \(F_{\text{upp}}=F_{\text{ned}}\)
+$ qE=mg
+$ E=\frac{3,2\cdot10^{-15}\cdot9,82}{4,81\cdot10^{-19}}\approx6,5\cdot10^4~V/m
+= Fältstyrkan är 6,5·10⁴ V/m.
+## 3.552
+? Vad betyder enheten elektronvolt?
+# Fältets arbete blir rörelseenergi: \(E_k=eU\)
+En elektronvolt är energin som laddningen \(e\) får av spänningen 1 V. Elektronen får spänningen 200 V.
+= Rörelseenergin är 200 eV.
+## 3.553
+? Hur mycket energi får en laddning av en spänning? Hur stor laddning har elektronen?
+# Fältets arbete blir rörelseenergi: \(E_k=eU\)
+$ E_k=1,602\cdot10^{-19}\cdot1500\approx2,4\cdot10^{-16}~J
+= Rörelseenergin är 2,4·10⁻¹⁶ J.
+## 3.554
+? Vilken energi får elektronen av spänningen? Hur hör energin ihop med farten?
+# Fältets arbete blir rörelseenergi: \(eU=\dfrac{mv^2}{2}\), lös ut \(v\)
+$ v=\sqrt{\frac{2\cdot1,602\cdot10^{-19}\cdot1500}{9,109\cdot10^{-31}}}\approx2,3\cdot10^7~m/s
+Farten är bara 8 % av ljusets, så det går bra att bortse från relativistiska effekter.
+= Elektronens fart är 2,3·10⁷ m/s.
+## 3.555
+? Hur stor kraft verkar på elektronen? Vilken massa har den?
+# Kraften i ett elektriskt fält: \(F=eE\)
+$ F=1,602\cdot10^{-19}\cdot2000\approx3,20\cdot10^{-16}~N
+# Kraftekvationen: \(F_{\text{res}}=ma\), lös ut \(a\)
+$ a=\frac{3,20\cdot10^{-16}}{9,109\cdot10^{-31}}\approx3,5\cdot10^{14}~m/s^2
+= Accelerationen är 3,5·10¹⁴ m/s².
+## 3.556
+? Ändras farten längs plattorna?
+# Längs plattorna är hastigheten konstant: \(t=\dfrac{s}{v}\)
+Den elektriska kraften verkar vinkelrätt mot plattorna.
+$ t=\frac{0,050}{2,0\cdot10^7}=2,5\cdot10^{-9}~s
+= Elektronen är mellan plattorna i 2,5·10⁻⁹ s.
+## 3.557
+? Vilken hastighet har elektronen vinkelrätt mot plattorna när den kommer in?
+# Avböjningen: \(y=\dfrac{at^2}{2}\)
+Vinkelrätt mot plattorna är starthastigheten noll och accelerationen konstant.
+$ y=\frac{4,0\cdot10^{14}\cdot(2,5\cdot10^{-9})^2}{2}=1,25\cdot10^{-3}~m
+= Elektronen har böjts av 1,3 mm.
+## 3.558
+? Dras en negativ laddning mot plusplattan eller minusplattan?
+# Laddningar med olika tecken dras mot varandra
+Elektronen är negativ och dras mot den positiva plattan, som är den övre.
+= Banan böjs uppåt, mot den positiva plattan.
+## 3.559
+? Hur mycket energi hade en elektron fått av samma spänning? Hur mycket större är alfapartikelns laddning?
+# Fältets arbete blir rörelseenergi: \(E_k=qU\)
+Laddningen \(e\) får energin 5,0 keV av spänningen 5,0 kV. Alfapartikelns laddning är dubbelt så stor.
+$ E_k=2\cdot5,0=10~keV
+= Rörelseenergin är 10 keV.

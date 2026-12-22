@@ -24,6 +24,8 @@ Kvalitetslyftet fas 5, påbörjat 2026-12-22 (Claude Code). 1 471 av 1 928 facit
 | Ljud och hörsel (`ljud_horsel`) | 44 | 2026-12-22 |
 | Ljudvågor (`ljudvagor`) | 49 | 2026-12-22 |
 | Interferens (`interferens`) | 77 | 2026-12-22 |
+| Elektriska fält (`elektriska_falt`) | 37 | 2026-12-22 |
+| Kast i elfält (`kast_elfalt`) | 33 | 2026-12-22 |
 
 ## Ronder
 
@@ -69,6 +71,13 @@ Kvalitetslyftet fas 5, påbörjat 2026-12-22 (Claude Code). 1 471 av 1 928 facit
 - 2.161 provar frekvenserna i en tabell i stället för att lösa ett heltalsvillkor.
 - Ledtrådarna avslöjar inte längre att vägskillnaden är en halv våglängd.
 
+### Rond 6, 2026-12-22
+
+- Alla facit om avböjning följer samma gång: tiden längs plattorna, accelerationen från den elektriska kraften, avböjningen och sist vinkeln.
+- Droppar som svävar börjar med \(F_{\text{upp}}=F_{\text{ned}}\).
+- Delkorten räknar fram de mellanresultat de behöver, så att de går att lösa var för sig.
+- Fyra äldre tester letade efter ledtrådar och klassnamn i det gamla facitformatet och är anpassade till det nya. Räknekontrollerna är oförändrade.
+
 ## Kvar att göra
 
-- 948 facit utan rubriker.
+- 878 facit utan rubriker.
