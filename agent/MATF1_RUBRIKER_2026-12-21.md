@@ -33,6 +33,9 @@ Från början saknade 1 185 av 1 784 facit rubriker.
 | Generaliserade integraler (`generaliserade_integraler`) | 31 | 2026-12-22 |
 | Förändringshastigheter (`forandringshastigheter`) | 80 | 2026-12-22 |
 | Tillväxt med begränsning (`tillvaxt_begransning`) | 24 | 2026-12-22 |
+| Homogena differentialekvationer av andra ordningen (`homogena_andra`) | 35 | 2026-12-22 |
+| Inhomogena differentialekvationer av andra ordningen (`inhomogena_andra`) | 33 | 2026-12-22 |
+| Riktningsfält och Eulers metod (`riktningsfalt_euler`) | 33 | 2026-12-22 |
 
 ### Rond 1, 2026-12-22
 
@@ -118,6 +121,16 @@ Från början saknade 1 185 av 1 784 facit rubriker.
 - Ledtrådarna visade ofta hela den deriverade formeln. De är nu frågor.
 - `facit-enhet-2026-11-06` väntar sig nu cm² och cm³ i text i stället för i formel.
 
+### Rond 11, 2026-12-22
+
+- Andra ordningens ekvationer har samma gång överallt: karakteristisk ekvation, lösningsform efter rötterna, partikulärlösning, villkor.
+- Resonansfallen visar varför ansatsen måste multipliceras med \(x\) och har hela insättningen.
+- Eulers metod räknas steg för steg med startpunkten i rubriken.
+- Dubbletter har fått nya ekvationer: 4.12 b, 4.30, 4.32, 4.34, 4.39, 4.81, 4.102, 4.128, 4.155, 4.169, 4.171, 4.173 och 4.26. 4.111 handlar nu om en bakterieodling.
+- 4.05 är nu en flervalsfråga och rättas automatiskt. Det gör också 4.119 och 4.153. 4.386 hade fel svarsformat.
+- Kunskapsgymmet godtar nu Ccos3x+Dsin3x utan mellanslag.
+- 4.130, 4.170 och 4.167 hade ledtrådar som hörde till andra uppgifter. Alla ledtrådar är nu frågor.
+
 ## Kvar att göra
 
-- 172 facit utan rubriker.
+- 71 facit utan rubriker.

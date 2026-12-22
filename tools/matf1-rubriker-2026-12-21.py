@@ -16,6 +16,19 @@ ma3.KURS, ma3.NYCKEL = 'matf1', 'matf1'
 
 # id: (gammalt, nytt) i andra fält än texterna
 VARDEN = {
+    '4.102': [('"rättSvar": "e^(-2*x)*(2*cos(3*x)+4*sin(3*x)/3)"', '"rättSvar": "e^(-3*x)*(2*cos(2*x)+3*sin(2*x))"')],
+    '4.128': [('"rättSvar": "y=3*sin(2*x)"', '"rättSvar": "y=2*sin(5*x)"')],
+    '4.169': [('"rättSvar": "y=4*cos(3*x)-sin(3*x)"', '"rättSvar": "y=4*cos(7*x)-sin(7*x)"')],
+    '4.30': [('"rättSvar": "C_1e^x+C_2e^{2x}-xe^x"', '"rättSvar": "C_1e^x+C_2e^{3x}-2xe^x"')],
+    '4.171': [('"rättSvar": "-2\\\\cos x+\\\\sin x+2"', '"rättSvar": "-2*cos(2*x)+sin(2*x)+2"')],
+    '4.155': [('"rättSvar": "C_1\\\\cos2x+C_2\\\\sin2x+\\\\frac13\\\\cos x"', '"rättSvar": "C_1*cos(4*x)+C_2*sin(4*x)+2*sin(x)"')],
+    '4.39': [('"rättSvar": 0.625', '"rättSvar": 1')],
+    '4.173': [('"rättSvar": 1.48', '"rättSvar": 1.52')],
+    '4.111': [('"rättSvar": 1.728', '"rättSvar": 675'), ('"tolerans": 0.001', '"tolerans": 0.5'), ('"typ": "tre Eulersteg"', '"typ": "tre Eulersteg för en bakterieodling"')],
+    '4.386': [('"svarFormat": "uttryck"', '"svarFormat": "diffekv_losning"')],
+    '4.119': [('"rättSvar": null', '"rättSvar": "(C_1+C_2*x)*e^x+5"'), ('"självrättning": false', '"självrättning": true,\n    "svarFormat": "diffekv_losning"')],
+    '4.153': [('"rättSvar": null', '"rättSvar": "C_1*e^(2*x)+C_2*e^(3*x)-x*e^(2*x)"'), ('"självrättning": false', '"självrättning": true,\n    "svarFormat": "diffekv_losning"')],
+    '4.05': [('"typ": "ange en partikulär lösning till homogen differentialekvation"', '"typ": "välja en lösning till en homogen differentialekvation"'), ('"svarstyp": "text"', '"svarstyp": "alternativ",\n    "visaAlternativ": true,\n    "alternativ": [\n      {\n        "txt": "\\\\(y=e^{-x}\\\\)",\n        "ratt": false,\n        "kommentar": "Insättning ger 1 − 8 − 9 = −16, inte 0."\n      },\n      {\n        "txt": "\\\\(y=e^{9x}\\\\)",\n        "ratt": false,\n        "kommentar": "Roten är −9, inte 9."\n      },\n      {\n        "txt": "\\\\(y=e^{-9x}\\\\)",\n        "ratt": true,\n        "kommentar": "Talet −9 är en rot till den karakteristiska ekvationen."\n      },\n      {\n        "txt": "\\\\(y=e^{8x}\\\\)",\n        "ratt": false,\n        "kommentar": "Talet 8 är koefficienten framför y′, inte en rot."\n      }\n    ]'), ('"självrättning": false', '"självrättning": true')],
     '3.270': [('"rättSvar": 1,', '"rättSvar": 2,')],
     '3.271': [('"rättSvar": "1/2",', '"rättSvar": "1/8",')],
     '3.274': [('"rättSvar": 2,', '"rättSvar": 6,')],

@@ -1,0 +1,500 @@
+## 4.386
+? Ingår högerledet redan i den homogena lösningen? Hur måste ansatsen i så fall ändras?
+# Lös den homogena ekvationen
+$ r^2+4=0
+$ r=\pm2i
+$ y_h=C_1\cos2x+C_2\sin2x
+# Multiplicera ansatsen med \(x\) när högerledet ingår i \(y_h\)
+Högerledet \(\cos2x\) löser den homogena ekvationen. Pröva därför \(y_p=Ax\sin2x\).
+$ y_p'=A\sin2x+2Ax\cos2x
+$ y_p''=4A\cos2x-4Ax\sin2x
+# Sätt in ansatsen i differentialekvationen
+$ 4A\cos2x-4Ax\sin2x+4Ax\sin2x=\cos2x
+$ 4A\cos2x=\cos2x
+$ A=\frac14
+# Den allmänna lösningen är \(y=y_h+y_p\)
+= \(y=C_1\cos2x+C_2\sin2x+\frac14x\sin2x\).
+## 4.27
+? Vilken sorts funktion har derivatan 0 och kan ge ett konstant högerled?
+# Lös den homogena ekvationen
+$ r^2-3r+2=0
+$ (r-1)(r-2)=0
+$ y_h=Ce^x+De^{2x}
+# Högerledet är konstant: pröva \(y_p=A\)
+En konstant har derivatan 0, så bara termen \(2y\) blir kvar.
+$ 2A=6
+$ A=3
+# Den allmänna lösningen är \(y=y_h+y_p\)
+= \(y=Ce^x+De^{2x}+3\).
+## 4.28
+? Vilken sorts funktion bör partikulärlösningen vara när högerledet är \(4x\)?
+# Lös den homogena ekvationen
+$ r^2+r-2=0
+$ (r-1)(r+2)=0
+$ y_h=C_1e^x+C_2e^{-2x}
+# Högerledet är en linjär funktion: pröva \(y_p=ax+b\)
+Då är \(y_p'=a\) och \(y_p''=0\).
+$ a-2(ax+b)=4x
+$ -2ax+(a-2b)=4x
+# Jämför koefficienterna i båda leden
+$ -2a=4
+$ a=-2
+$ a-2b=0
+$ b=-1
+# Den allmänna lösningen är \(y=y_h+y_p\)
+= \(y=C_1e^x+C_2e^{-2x}-2x-1\).
+## 4.29
+? Är exponenten i högerledet en rot till den karakteristiska ekvationen? Vilken ansats passar?
+# Lös den homogena ekvationen
+$ r^2-5r+6=0
+$ (r-2)(r-3)=0
+$ y_h=C_1e^{2x}+C_2e^{3x}
+# Högerledet är en exponentialfunktion: pröva \(y_p=Ae^x\)
+Talet 1 är ingen rot till den karakteristiska ekvationen, så ansatsen fungerar.
+$ Ae^x-5Ae^x+6Ae^x=3e^x
+$ 2A=3
+$ A=\frac32
+# Den allmänna lösningen är \(y=y_h+y_p\)
+= \(y=C_1e^{2x}+C_2e^{3x}+\frac32e^x\).
+## 4.30
+? Ingår \(e^x\) redan i den homogena lösningen? Vad gör du då med ansatsen?
+# Lös den homogena ekvationen
+$ r^2-4r+3=0
+$ (r-1)(r-3)=0
+$ y_h=C_1e^x+C_2e^{3x}
+# Multiplicera ansatsen med \(x\) när högerledet ingår i \(y_h\)
+Funktionen \(e^x\) ingår i den homogena lösningen. Pröva därför \(y_p=Axe^x\).
+$ y_p'=A(1+x)e^x
+$ y_p''=A(2+x)e^x
+# Sätt in ansatsen i differentialekvationen
+$ A(2+x)e^x-4A(1+x)e^x+3Axe^x=4e^x
+Termerna med \(x\) tar ut varandra.
+$ -2A=4
+$ A=-2
+# Den allmänna lösningen är \(y=y_h+y_p\)
+= \(y=C_1e^x+C_2e^{3x}-2xe^x\).
+## 4.31
+? Har högerledet samma frekvens som den homogena lösningen? Vilka funktioner bör ansatsen innehålla?
+# Lös den homogena ekvationen
+$ r^2+4=0
+$ r=\pm2i
+$ y_h=C_1\cos2x+C_2\sin2x
+# Högerledet är en cosinusfunktion: pröva \(y_p=A\cos x+B\sin x\)
+$ y_p''=-A\cos x-B\sin x
+$ y_p''+4y_p=3A\cos x+3B\sin x
+# Jämför koefficienterna i båda leden
+$ 3A=8
+$ A=\frac83
+$ 3B=0
+$ B=0
+# Den allmänna lösningen är \(y=y_h+y_p\)
+= \(y=C_1\cos2x+C_2\sin2x+\frac83\cos x\).
+## 4.32
+? Vilka funktioner löser den homogena ekvationen? Hur många gånger måste ansatsen multipliceras med \(x\) för att inte vara en av dem?
+a)
+# Lös den homogena ekvationen
+$ r^2+2r+1=0
+$ (r+1)^2=0
+$ y_h=(C_1+C_2x)e^{-x}
+# En homogen lösning ger 0 i vänsterledet
+Ansatsen \(Ae^{-x}\) ingår i \(y_h\). Vänsterledet blir 0 för alla \(A\) och kan aldrig bli \(e^{-x}\).
+= Funktionen \(e^{-x}\) löser den homogena ekvationen. Ansatsen ger därför 0 i vänsterledet, inte \(e^{-x}\).
+b)
+# Multiplicera ansatsen med \(x\) tills den inte ingår i \(y_h\)
+Roten \(-1\) är en dubbelrot, så även \(xe^{-x}\) ingår i \(y_h\). Det behövs två faktorer \(x\).
+= \(y_p=Ax^2e^{-x}\).
+## 4.33
+? Vilken sorts funktion passar som partikulärlösning? När i lösningen ska villkoren användas?
+# Lös den homogena ekvationen
+$ r^2-1=0
+$ r=\pm1
+$ y_h=C_1e^{-x}+C_2e^x
+# Högerledet är en linjär funktion: pröva \(y_p=ax+b\)
+$ 0-(ax+b)=2x+1
+$ a=-2
+$ b=-1
+# Den allmänna lösningen är \(y=y_h+y_p\)
+$ y=C_1e^{-x}+C_2e^x-2x-1
+$ y'=-C_1e^{-x}+C_2e^x-2
+# Bestäm konstanterna med villkoren
+$ y(0)=C_1+C_2-1=0
+$ y'(0)=-C_1+C_2-2=0
+Addera ekvationerna.
+$ 2C_2=3
+$ C_2=\frac32
+$ C_1=1-\frac32=-\frac12
+= \(y=-\frac12e^{-x}+\frac32e^x-2x-1\).
+## 4.34
+? Jämför frekvensen i högerledet med frekvensen i den homogena lösningen. Vad betyder det för ansatsen?
+# Lös den homogena ekvationen
+$ r^2+9=0
+$ r=\pm3i
+$ y_h=C_1\cos3x+C_2\sin3x
+# Multiplicera ansatsen med \(x\) när högerledet ingår i \(y_h\)
+Högerledet har samma frekvens som den homogena lösningen. Pröva \(y_p=Ax\sin3x\).
+$ y_p'=A\sin3x+3Ax\cos3x
+$ y_p''=6A\cos3x-9Ax\sin3x
+$ y_p''+9y_p=6A\cos3x
+$ 6A=6
+$ A=1
+# Den allmänna lösningen är \(y=y_h+y_p\)
+$ y=C_1\cos3x+C_2\sin3x+x\sin3x
+$ y'=-3C_1\sin3x+3C_2\cos3x+\sin3x+3x\cos3x
+# Bestäm konstanterna med villkoren
+$ y(0)=C_1=0
+$ y'(0)=3C_2=0
+$ y=x\sin3x
+# Faktorn framför sinus är amplituden
+Amplituden är \(x\) och växer utan gräns. Det kallas resonans: kraften svänger i takt med systemets egen frekvens.
+= \(y=x\sin3x\). Amplituden är inte konstant utan växer obegränsat.
+## 4.35
+? Vad ska vänsterledet bli när du sätter in partikulärlösningen?
+# En partikulärlösning uppfyller differentialekvationen
+$ y_p=x^2
+$ y_p'=2x
+$ y_p''=2
+# Sätt in i vänsterledet
+$ g(x)=y_p''-2y_p'+y_p
+$ g(x)=2-2\cdot2x+x^2
+= \(g(x)=x^2-4x+2\).
+## 4.79
+? Högerledet är konstant. Vad blir \(y'\) och \(y''\) om även partikulärlösningen är konstant?
+# Lös den homogena ekvationen
+$ r^2+r-2=0
+$ (r-1)(r+2)=0
+$ y_h=C_1e^x+C_2e^{-2x}
+# Högerledet är konstant: pröva \(y_p=A\)
+$ -2A=8
+$ A=-4
+# Den allmänna lösningen är \(y=y_h+y_p\)
+= \(y=C_1e^x+C_2e^{-2x}-4\).
+## 4.80
+? Vilken sorts funktion är högerledet? Vad blir andraderivatan av en sådan funktion?
+# Högerledet är en linjär funktion: pröva \(y_p=ax+b\)
+Andraderivatan av en linjär funktion är 0.
+$ 0-(ax+b)=6x
+# Jämför koefficienterna i båda leden
+$ a=-6
+$ b=0
+= \(y_p=-6x\).
+## 4.103
+? Är 2 en rot till den karakteristiska ekvationen? Vilken ansats passar till högerledet?
+# Lös den homogena ekvationen
+$ r^2-1=0
+$ r=\pm1
+$ y_h=C_1e^x+C_2e^{-x}
+# Högerledet är en exponentialfunktion: pröva \(y_p=Ae^{2x}\)
+$ y_p''=4Ae^{2x}
+$ 4Ae^{2x}-Ae^{2x}=4e^{2x}
+$ 3A=4
+$ A=\frac43
+# Den allmänna lösningen är \(y=y_h+y_p\)
+= \(y=C_1e^x+C_2e^{-x}+\frac43e^{2x}\).
+## 4.104
+? Vilka två trigonometriska funktioner bör ansatsen innehålla?
+# Högerledet är en cosinusfunktion: pröva \(y_p=A\cos2x+B\sin2x\)
+$ y_p''=-4A\cos2x-4B\sin2x
+$ y_p''+9y_p=5A\cos2x+5B\sin2x
+# Jämför koefficienterna i båda leden
+$ 5A=8
+$ A=\frac85
+$ 5B=0
+$ B=0
+= \(y_p=\frac85\cos2x\).
+## 4.105
+? Vilka funktioner löser \(y''+y=0\)? Vilken sorts funktion är högerledet?
+# Lös den homogena ekvationen
+$ r^2+1=0
+$ r=\pm i
+$ y_h=C_1\cos x+C_2\sin x
+# Högerledet är en linjär funktion: pröva \(y_p=ax+b\)
+Andraderivatan är 0.
+$ 0+ax+b=3x-2
+$ a=3
+$ b=-2
+# Den allmänna lösningen är \(y=y_h+y_p\)
+= \(y=C_1\cos x+C_2\sin x+3x-2\).
+## 4.106
+? Är 2 en enkel rot eller en dubbelrot till den karakteristiska ekvationen? Vad betyder det för ansatsen?
+# Lös den homogena ekvationen
+$ r^2-4r+4=0
+$ (r-2)^2=0
+$ y_h=(C_1+C_2x)e^{2x}
+# Multiplicera ansatsen med \(x\) när högerledet ingår i \(y_h\)
+Både \(e^{2x}\) och \(xe^{2x}\) ingår i \(y_h\). Det behövs två faktorer \(x\).
+$ y_p=Ax^2e^{2x}
+$ y_p'=A(2x+2x^2)e^{2x}
+$ y_p''=A(2+8x+4x^2)e^{2x}
+# Sätt in ansatsen i differentialekvationen
+$ A\left(2+8x+4x^2-8x-8x^2+4x^2\right)e^{2x}=e^{2x}
+$ 2A=1
+$ A=\frac12
+= \(y_p=\frac12x^2e^{2x}\).
+## 4.119
+? Hur många olika rötter har den karakteristiska ekvationen? Vilken konstant uppfyller hela ekvationen?
+# Lös den homogena ekvationen
+$ r^2-2r+1=0
+$ (r-1)^2=0
+$ y_h=(C_1+C_2x)e^x
+# Högerledet är konstant: pröva \(y_p=A\)
+$ 0-2\cdot0+A=5
+$ A=5
+# Den allmänna lösningen är \(y=y_h+y_p\)
+= \(y=(C_1+C_2x)e^x+5\).
+## 4.151
+? Vilka funktioner är lika med sin egen andraderivata? Vilken konstant löser hela ekvationen?
+# Lös den homogena ekvationen
+$ r^2-1=0
+$ r=\pm1
+$ y_h=C_1e^x+C_2e^{-x}
+# Högerledet är konstant: pröva \(y_p=A\)
+$ 0-A=6
+$ A=-6
+# Den allmänna lösningen är \(y=y_h+y_p\)
+= \(y=C_1e^x+C_2e^{-x}-6\).
+## 4.152
+? Är 4 en rot till den karakteristiska ekvationen? Vilken ansats passar till högerledet?
+# Lös den homogena ekvationen
+$ r^2-3r+2=0
+$ (r-1)(r-2)=0
+$ y_h=C_1e^x+C_2e^{2x}
+# Högerledet är en exponentialfunktion: pröva \(y_p=Ae^{4x}\)
+$ y_p'=4Ae^{4x}
+$ y_p''=16Ae^{4x}
+$ (16A-12A+2A)e^{4x}=e^{4x}
+$ 6A=1
+$ A=\frac16
+# Den allmänna lösningen är \(y=y_h+y_p\)
+= \(y=C_1e^x+C_2e^{2x}+\frac16e^{4x}\).
+## 4.153
+? Är exponenten i högerledet en rot till den karakteristiska ekvationen? Hur ändras ansatsen då?
+# Lös den homogena ekvationen
+$ r^2-5r+6=0
+$ (r-2)(r-3)=0
+$ y_h=C_1e^{2x}+C_2e^{3x}
+# Multiplicera ansatsen med \(x\) när högerledet ingår i \(y_h\)
+Funktionen \(e^{2x}\) ingår i den homogena lösningen. Pröva därför \(y_p=Axe^{2x}\).
+$ y_p'=A(1+2x)e^{2x}
+$ y_p''=A(4+4x)e^{2x}
+# Sätt in ansatsen i differentialekvationen
+$ A(4+4x-5-10x+6x)e^{2x}=e^{2x}
+$ -A=1
+$ A=-1
+# Den allmänna lösningen är \(y=y_h+y_p\)
+= \(y=C_1e^{2x}+C_2e^{3x}-xe^{2x}\).
+## 4.155
+? Svänger högerledet i samma takt som den homogena lösningen? Vilken ansats passar?
+# Lös den homogena ekvationen
+$ r^2+16=0
+$ r=\pm4i
+$ y_h=C_1\cos4x+C_2\sin4x
+# Högerledet är en sinusfunktion: pröva \(y_p=A\cos x+B\sin x\)
+$ y_p''=-A\cos x-B\sin x
+$ y_p''+16y_p=15A\cos x+15B\sin x
+# Jämför koefficienterna i båda leden
+$ 15A=0
+$ A=0
+$ 15B=30
+$ B=2
+# Den allmänna lösningen är \(y=y_h+y_p\)
+= \(y=C_1\cos4x+C_2\sin4x+2\sin x\).
+## 4.490
+? Vilken rot har den karakteristiska ekvationen, och är den enkel eller dubbel? Vad betyder det för ansatsen?
+a)
+# Lös den homogena ekvationen
+$ r^2-6r+9=0
+$ (r-3)^2=0
+$ y_h=(C_1+C_2x)e^{3x}
+# Ansatsen misslyckas när den löser den homogena ekvationen
+För \(a=3\) ingår \(Ae^{ax}\) i \(y_h\) och ger 0 i vänsterledet. För andra värden på \(a\) fungerar ansatsen.
+= \(a=3\), eftersom \(e^{3x}\) då löser den homogena ekvationen.
+b)
+# Multiplicera ansatsen med \(x\) när högerledet ingår i \(y_h\)
+Både \(e^{3x}\) och \(xe^{3x}\) ingår i \(y_h\). Det behövs två faktorer \(x\).
+$ y_p=Ax^2e^{3x}
+$ y_p'=A(2x+3x^2)e^{3x}
+$ y_p''=A(2+12x+9x^2)e^{3x}
+# Sätt in ansatsen i differentialekvationen
+$ A\left(2+12x+9x^2-12x-18x^2+9x^2\right)e^{3x}=e^{3x}
+$ 2A=1
+$ A=\frac12
+= \(y_p=\frac12x^2e^{3x}\).
+## 4.400
+? Vilken funktion har derivatan 2? Vilket villkor kan du använda redan efter den första integrationen?
+# Integrera en gång och använd \(y'(0)=3\)
+$ y'=2x+C_1
+$ y'(0)=C_1=3
+$ y'=2x+3
+# Integrera en gång till och använd \(y(0)=2\)
+$ y=x^2+3x+C_2
+$ y(0)=C_2=2
+$ y=x^2+3x+2
+# Sätt in \(x=3\)
+$ y(3)=3^2+3\cdot3+2=20
+= \(y(3)=20\).
+## 4.108
+? Vilken konstant löser \(y''+y=2\)? Vad blir \(y(0)\) när både den homogena delen och partikulärlösningen räknas med?
+# Lös den homogena ekvationen
+$ r^2+1=0
+$ r=\pm i
+$ y_h=C_1\cos x+C_2\sin x
+# Högerledet är konstant: pröva \(y_p=A\)
+$ 0+A=2
+$ A=2
+# Den allmänna lösningen är \(y=y_h+y_p\)
+$ y=C_1\cos x+C_2\sin x+2
+$ y'=-C_1\sin x+C_2\cos x
+# Bestäm konstanterna med villkoren
+$ y(0)=C_1+2=0
+$ C_1=-2
+$ y'(0)=C_2=1
+= \(y=-2\cos x+\sin x+2\).
+## 4.131
+? Vilken konstant löser hela ekvationen? Ska villkoren användas på \(y_h\) eller på hela lösningen?
+# Lös den homogena ekvationen
+$ r^2-3r+2=0
+$ (r-1)(r-2)=0
+$ y_h=C_1e^x+C_2e^{2x}
+# Högerledet är konstant: pröva \(y_p=A\)
+$ 2A=4
+$ A=2
+# Den allmänna lösningen är \(y=y_h+y_p\)
+$ y=C_1e^x+C_2e^{2x}+2
+$ y'=C_1e^x+2C_2e^{2x}
+# Bestäm konstanterna med villkoren
+$ y(0)=C_1+C_2+2=1
+$ y'(0)=C_1+2C_2=0
+Den andra ekvationen ger \(C_1=-2C_2\). Sätt in det i den första.
+$ -2C_2+C_2=-1
+$ C_2=1
+$ C_1=-2
+= \(y=-2e^x+e^{2x}+2\).
+## 4.171
+? Vilken frekvens har den homogena lösningen? Vilken konstant löser hela ekvationen?
+# Lös den homogena ekvationen
+$ r^2+4=0
+$ r=\pm2i
+$ y_h=C_1\cos2x+C_2\sin2x
+# Högerledet är konstant: pröva \(y_p=A\)
+$ 0+4A=8
+$ A=2
+# Den allmänna lösningen är \(y=y_h+y_p\)
+$ y=C_1\cos2x+C_2\sin2x+2
+$ y'=-2C_1\sin2x+2C_2\cos2x
+# Bestäm konstanterna med villkoren
+$ y(0)=C_1+2=0
+$ C_1=-2
+$ y'(0)=2C_2=2
+$ C_2=1
+= \(y=-2\cos2x+\sin2x+2\).
+## 4.41
+? Vilka krafter verkar på vikten i rörelsens riktning? Vad vet du om läge och hastighet i starten?
+a)
+# Newtons andra lag
+Fjäderkraften är \(-ky\), eftersom den alltid är riktad mot jämviktsläget.
+$ F_{\text{res}}=ma
+$ F(t)-ky=my''
+$ 6\cos2t-9y=1\cdot y''
+Vikten startar i jämviktsläget utan hastighet, så \(y(0)=0\) och \(y'(0)=0\).
+= \(y''+9y=6\cos2t\) med \(y(0)=0\) och \(y'(0)=0\).
+b)
+# Lös den homogena ekvationen
+$ r^2+9=0
+$ r=\pm3i
+$ y_h=C_1\cos3t+C_2\sin3t
+# Högerledet är en cosinusfunktion: pröva \(y_p=A\cos2t+B\sin2t\)
+$ y_p''+9y_p=5A\cos2t+5B\sin2t
+Jämför med \(6\cos2t\).
+$ A=\frac65
+$ B=0
+# Den allmänna lösningen är \(y=y_h+y_p\)
+$ y=C_1\cos3t+C_2\sin3t+\frac65\cos2t
+$ y'=-3C_1\sin3t+3C_2\cos3t-\frac{12}{5}\sin2t
+# Bestäm konstanterna med villkoren
+$ y(0)=C_1+\frac65=0
+$ C_1=-\frac65
+$ y'(0)=3C_2=0
+$ C_2=0
+= \(y(t)=\frac65(\cos2t-\cos3t)\).
+## 4.42
+? Vilken konstant löser hela ekvationen? Vad händer med den homogena delen när tiden går?
+a)
+# Lös den homogena ekvationen
+$ r^2+2r+5=0
+$ r=-1\pm\sqrt{1-5}=-1\pm2i
+$ y_h=e^{-t}(C_1\cos2t+C_2\sin2t)
+# Högerledet är konstant: pröva \(y_p=A\)
+$ 5A=10
+$ A=2
+# Den allmänna lösningen är \(y=y_h+y_p\)
+$ y=2+e^{-t}(C_1\cos2t+C_2\sin2t)
+$ y'=-e^{-t}(C_1\cos2t+C_2\sin2t)+e^{-t}(-2C_1\sin2t+2C_2\cos2t)
+# Bestäm konstanterna med villkoren
+$ y(0)=2+C_1=0
+$ C_1=-2
+$ y'(0)=-C_1+2C_2=0
+$ C_2=-1
+= \(y=2-e^{-t}(2\cos2t+\sin2t)\).
+b)
+# Den homogena delen går mot 0
+Faktorn \(e^{-t}\) går mot 0 när \(t\to\infty\). Parentesen är begränsad, så bara 2 blir kvar.
+# Vid jämvikt är både \(y'\) och \(y''\) lika med 0
+$ 0+2\cdot0+5y=10
+$ y=2
+= \(y(t)\to2\). Det är rimligt, eftersom \(y=2\) är det läge där systemet kan vara i vila.
+## 4.598
+? Vad händer med \(e^{-x}\) när \(x\) blir stort? Vilken konstant löser hela ekvationen?
+# Lös den homogena ekvationen
+$ r^2+3r+2=0
+$ (r+1)(r+2)=0
+$ y_h=C_1e^{-x}+C_2e^{-2x}
+Båda termerna går mot 0 när \(x\) blir stort.
+# Högerledet är konstant: pröva \(y_p=A\)
+$ 2A=6
+$ A=3
+# Den allmänna lösningen är \(y=y_h+y_p\)
+$ y=C_1e^{-x}+C_2e^{-2x}+3
+Oavsett konstanterna närmar sig lösningen 3. Det är nivån som kurvorna planar ut mot i figuren.
+= Alla lösningar närmar sig 3.
+## 4.599
+? Vilken sorts funktion är högerledet? Löser den redan den homogena ekvationen?
+# Högerledet är en exponentialfunktion: pröva samma exponentialfunktion
+$ y_p=Ae^x
+# Kontrollera att ansatsen inte ingår i den homogena lösningen
+$ r^2+r-6=0
+$ (r-2)(r+3)=0
+Rötterna är 2 och \(-3\). Talet 1 är ingen rot, så ansatsen fungerar.
+$ A+A-6A=5
+$ A=-\frac54
+= \(y_p=Ae^x\).
+## 4.601
+? Vad blir andraderivatan av \(A\cos x\)?
+# Sätt in ansatsen i differentialekvationen
+$ y_p=A\cos x
+$ y_p''=-A\cos x
+$ -A\cos x+4A\cos x=6\cos x
+$ 3A=6
+$ A=2
+= \(A=2\).
+## 4.603
+? Vilken funktion har derivatan \(6x\)? Vilket villkor bestämmer den första konstanten?
+# Integrera en gång och använd \(y'(0)=2\)
+$ y'=3x^2+C_1
+$ y'(0)=C_1=2
+$ y'=3x^2+2
+# Integrera en gång till och använd \(y(0)=1\)
+$ y=x^3+2x+C_2
+$ y(0)=C_2=1
+$ y=x^3+2x+1
+# Sätt in \(x=1\)
+$ y(1)=1+2+1=4
+= \(y(1)=4\).
+## 4.604
+? Hur kan högerledet \(x+3\) byggas av högerleden \(x\) och 1?
+# Linjär ekvation: summan av lösningar ger summan av högerleden
+Funktionen \(y_1\) ger högerledet \(x\) och \(y_2\) ger högerledet 1. För att få \(x+3\) behövs \(y_1\) och tre gånger \(y_2\).
+# Kontrollera genom insättning
+$ (y_1+3y_2)''+(y_1+3y_2)
+$ =(y_1''+y_1)+3(y_2''+y_2)
+$ =x+3\cdot1
+= \(y_1+3y_2\).
