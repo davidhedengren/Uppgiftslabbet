@@ -3299,4 +3299,21 @@ Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten �
 
 Området är klart. Alla 67 uppgifter har stegfacit med matematik i rubriken och utan aligned, gathered, quad och ⇒, och ett områdestest kontrollerar det.
 
-Nästa: `randvinkel_medelpunkt`.
+Nästa: `randvinkel_medelpunkt`, se nedan.
+
+## `randvinkel_medelpunkt`, första delen: 3.03–3.87
+
+Inventeringen visar att alla 83 uppgifter i området behöver arbete. Många facit är löpande text utan rubriker, och de övriga har rubriker utan matematik. Den här delen omfattar 12 uppgifter (`tools/bygg-fas5-ma2-randvinkel-a-2026-12-22.py`).
+
+- Stegfacit där satsen står i rubriken, till exempel ”Randvinkelsatsen: \(\angle AMB=2\cdot\angle ACB\)” och ”Thales sats: \(\angle ACB=90^\circ\)”.
+- Uppgifterna med en diameter (3.27, 3.33, 3.56 och 3.78) får en facitfigur med den räta vinkeln vid \(C\) och de vinklar som används.
+- 3.41 får en figur där bågarna \(b\) och \(360^\circ-b\) ligger mitt emot de motstående vinklarna \(A\) och \(C\).
+- 3.61 visar kordan och vinklarna med figurer, och 3.87 använder figuren med randvinkeln \(u\) och medelpunktsvinkeln \(v\).
+- Delkorten i 3.03, 3.42 och 3.78 får egna delfacit och ledtrådar med beteckningarna i matematikläge.
+- 3.67 räknas en rad i taget genom de två likbenta trianglarna.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och `granska-svg` ger 0 ERROR. Två etikettvarningar i 3.27 är granskade visuellt.
+
+Nästa: `randvinkel_medelpunkt` 3.91–3.208.

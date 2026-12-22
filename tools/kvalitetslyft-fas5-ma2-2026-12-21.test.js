@@ -2171,3 +2171,16 @@ test('yttervinkelsatsen (3.2053–3.2165): matematik i rubrikerna, området klar
     assert.doesNotMatch(q.s, /aligned|gathered|\\q?quad|\\Rightarrow/, q.id);
   }
 });
+
+test('randvinkel_medelpunkt (3.03–3.87): satsen i rubriken, figurer vid diameter och inskriven fyrhörning', () => {
+  for (const x of ['3.03', '3.17', '3.27', '3.33', '3.41', '3.42', '3.47', '3.56', '3.61', '3.67', '3.78', '3.87']) {
+    const q = id(x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\q?quad|[Aa]lltså|Rätt svar:/, x);
+  }
+  for (const x of ['3.27', '3.33', '3.41', '3.56', '3.61', '3.78', '3.87']) assert.match(id(x).s, /<svg/, x);
+  assert.match(id('3.27').s, /Thales sats/);
+  assert.match(id('3.41').s, /360\^\\circ-b/);
+  for (const x of ['3.03', '3.42', '3.78']) assert.match(id(x).spelDelar[1].ledtrad, /\\\(/, x);
+});
