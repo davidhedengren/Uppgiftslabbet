@@ -1476,3 +1476,18 @@ test('andragradsfunktioner_tillampningar (2.1088–2.1274): rubriker i sammanhan
   }
   for (const x of ['2.1095', '2.1271', '2.1274']) assert.match(id(x).s, /Här är \\\(p=/, x);
 });
+
+test('andragradsfunktioner_tillampningar (2.1278–2.1290) och hela området: steg utan aligned, ⇒ och b/2a', () => {
+  for (const x of ['2.1278', '2.1279', '2.1280', '2.1281', '2.1282', '2.1283', '2.1287', '2.1288', '2.1289', '2.1290']) {
+    assert.match(id(x).s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(id(x).ledtrad || '', /[VAhT]\([xt]\) = /, x);
+  }
+  for (const x of ['2.1287', '2.1288', '2.1289', '2.1290']) assert.match(id(x).s, /Här är \\\(p=/, x);
+  const omr = bank.filter((q) => q.omr === 'andragradsfunktioner_tillampningar');
+  assert.equal(omr.length, 76);
+  for (const q of omr) {
+    const s = q.s + (q.spelDelar || []).map((d) => d.s || '').join('');
+    assert.match(q.s, /facit-rubrik/, q.id);
+    assert.doesNotMatch(s, /\\Rightarrow|\\iff|aligned|\\q?quad|[Aa]lltså|ungefär|2a\)/, q.id);
+  }
+});

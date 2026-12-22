@@ -2301,4 +2301,28 @@ Uppgiftstexterna och svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `andragradsfunktioner_tillampningar` 2.1278–2.1290.
+Nästa: `andragradsfunktioner_tillampningar` 2.1278–2.1290, se nedan.
+
+## `andragradsfunktioner_tillampningar`, sista delen: 2.1278–2.1290
+
+Den här delen omfattar 10 uppgifter (`tools/bygg-fas5-ma2-agf-tillampningar-e-2026-12-22.py`).
+
+Vad som var fel:
+- Det fanns aligned, \quad och ⇒.
+- Rubrikerna var allmänna: ”Nollställen”, ”Största arean” och ”Kontroll av vinsten”.
+- Pq-stegen saknade p och q.
+- Ledtrådarna hade matematik som vanlig text.
+
+Vad som ändrades:
+- Facit följer nu sammanhanget, med en räkning per rad.
+- Symmetrilinjen ligger mitt mellan två x med samma värde.
+- Pq-stegen har p och q utskrivna.
+
+Uppgiftstexterna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Området är därmed klart: alla 76 uppgifter har specifika rubriker utan aligned, ⇒, ⇔ och \(-\frac{b}{2a}\). Ett områdestest
+låser det.
+
+Nästa: `potensregler`.
