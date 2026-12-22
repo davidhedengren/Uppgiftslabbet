@@ -2567,4 +2567,15 @@ Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten �
 
 Området är klart: 51 av 72 uppgifter är omskrivna. Ett områdestest kräver en rubrik med matematik i alla 72 och förbjuder ⇒, aligned, \quad, ”alltså” och ”ungefär”.
 
+Nästa: `exponentialgraf`, se nedan.
+
+## Fyra ord i områden som redan är klara
+
+Inventeringsskriptet letade bara efter ”ungefär” och ”dessutom” med liten bokstav. När det skärptes hittades fyra förekomster i facit som redan var genomgångna:
+- 2.1132 och 2.1137 hade ”ungefär” i svarsraden.
+- 2.1152 hade ”Ungefär” i svarsraden.
+- 1.345 hade ”Dessutom” i prövningen.
+
+Orden är bytta mot ”cirka” och ”Siffrorna stämmer också” (`tools/fas5-ma2-cirka-2026-12-22.py`). Inget annat är ändrat. Ett test kontrollerar de fyra uppgifterna.
+
 Nästa: `exponentialgraf`.

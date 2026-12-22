@@ -1648,3 +1648,12 @@ test('exponentialfunktioner (2.768, 2.1550–2.1581) och hela området: rubriker
     assert.doesNotMatch(s, /\\Rightarrow|\\iff|aligned|\\q?quad|[Aa]lltså|[Uu]ngefär/, q.id);
   }
 });
+
+test('cirka i stället för ungefär och dessutom i klara områden (1.345, 2.1132, 2.1137, 2.1152)', () => {
+  for (const x of ['1.345', '2.1132', '2.1137', '2.1152']) {
+    const q = id(x);
+    const s = q.s + (q.spelDelar || []).map((d) => d.s || '').join('');
+    assert.doesNotMatch(s, /[Uu]ngefär|[Dd]essutom/, x);
+  }
+  assert.match(id('2.1152').s, /Cirka 6,2 cm/);
+});
