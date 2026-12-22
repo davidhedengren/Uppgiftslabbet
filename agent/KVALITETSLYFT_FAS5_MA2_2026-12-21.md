@@ -2839,4 +2839,20 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `logaritmlagar` 2.642–2.698 och 6.06.
+Nästa: `logaritmlagar` 2.642–2.698 och 6.06, se nedan.
+
+## `logaritmlagar`, tredje delen: 2.642–2.698 och 6.06
+
+Den här delen omfattar 11 uppgifter (`tools/bygg-fas5-ma2-logaritmlagar-c-2026-12-22.py`).
+
+Vad som ändrades:
+- Ekvationerna på nivå 3 (2.642–2.649) hade löptext med ”Därför”, ”Alltså” och ⇔ mellan korta rader. Nu har de numrerade steg, med definitionsvillkoret först och lagen i rubriken, till exempel ”Skriv 1 som \(\lg10\)”.
+- 2.643 och 2.646 löste andragradsekvationen genom faktorisering. Nu används pq-formeln.
+- 2.693 har delat facit.
+- 2.698 och 6.06 har fått rubriker med matematik.
+
+Uppgiftstexterna, ledtrådarna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `logaritmlagar` 2.1302–2.1325.
