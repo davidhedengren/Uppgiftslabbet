@@ -413,3 +413,34 @@ def fig_tva_randvinklar(u, v, label='Två randvinklar u och v som står på samm
           tt(*pkt(*O, r + 16, 215), 'A', 16), tt(*pkt(*O, r + 16, 325), 'B', 16),
           tt(*pkt(*O, r + 16, 120), 'C', 16), tt(*pkt(*O, r + 16, 60), 'D', 16)]
     return svg(300, 240, ''.join(b), label)
+
+
+def fig_rattri(a, b, ta, tb, tc, okand=None, label='Rätvinklig triangel'):
+    """Rätvinklig triangel med den räta vinkeln nere till vänster. a är den lodräta kateten och b den vågräta, i
+    samma enhet (för skalan). ta, tb och tc är etiketterna, och okand ('a', 'b' eller 'c') blir orange."""
+    s = min(220 / b, 150 / a)
+    C = (60, 25 + a * s)
+    A, B = (60, 25), (60 + b * s, 25 + a * s)
+    f = {k: (ORA if k == okand else INK) for k in 'abc'}
+    n = math.hypot(b, a)
+    mx, my = (A[0] + B[0]) / 2, (A[1] + B[1]) / 2
+    d = [polygon([A, B, C], fill='#edf4f8', stroke=INK, w=2.4), ratvinkel(*C, 0, 13),
+         tt(C[0] - 9, (A[1] + C[1]) / 2 + 5, ta, 15, 'end', f['a'], True, True),
+         tt((C[0] + B[0]) / 2, C[1] + 22, tb, 15, 'middle', f['b'], True, True),
+         tt(mx + 12 * a / n + 4, my - 12 * b / n + 5, tc, 15, 'start', f['c'], True, True)]
+    return svg(round(B[0] + 70), round(C[1] + 34), ''.join(d), label)
+
+
+def fig_rekt_diag(b, h, tb, th, td, okand=None, label='Rektangel med en diagonal'):
+    """Rektangel med diagonalen från nedre vänstra till övre högra hörnet. b och h ger skalan."""
+    s = min(230 / b, 140 / h)
+    x0, y0 = 30, 20
+    P = [(x0, y0 + h * s), (x0 + b * s, y0 + h * s), (x0 + b * s, y0), (x0, y0)]
+    f = {k: (ORA if k == okand else INK) for k in 'bhd'}
+    n = math.hypot(b, h)
+    mx, my = (P[0][0] + P[2][0]) / 2, (P[0][1] + P[2][1]) / 2
+    d = [polygon(P, fill='#edf4f8', stroke=INK, w=2.4), linje(*P[0], *P[2], BLA, 2.6), ratvinkel(*P[1], 90, 13),
+         tt(mx, P[0][1] + 22, tb, 15, 'middle', f['b'], True, True),
+         tt(P[1][0] + 9, my + 5, th, 15, 'start', f['h'], True, True),
+         tt(mx - 12 * h / n, my - 12 * b / n + 4, td, 15, 'end', f['d'], True, True)]
+    return svg(round(P[1][0] + 70), round(P[0][1] + 34), ''.join(d), label)

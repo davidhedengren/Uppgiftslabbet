@@ -2239,3 +2239,18 @@ test('randvinkel_medelpunkt (3.500–3.2163): sista delen, området klart', () =
     assert.doesNotMatch(q.s, /aligned|gathered|\\q?quad|\\Rightarrow|\\Leftrightarrow|\\Longrightarrow/, q.id);
   }
 });
+
+test('pythagoras (3.04–3.145): sambandet i rubriken, figurer med den sökta sidan och pq rad för rad', () => {
+  const ids = ['3.04', '3.34', '3.76', '3.90', '3.103', '3.123', '3.129', '3.138', '3.139', '3.140', '3.141', '3.142',
+    '3.143', '3.144', '3.145'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\q?quad|aligned|[Aa]lltså|ungefär/, x);
+  }
+  for (const x of ['3.04', '3.34', '3.76', '3.90', '3.103', '3.129', '3.138', '3.139', '3.144']) assert.match(id(x).s, /<svg/, x);
+  for (const x of ['3.123', '3.141', '3.143']) assert.match(id(x).s, /Pq-formeln: \\\(x=-\\frac p2/, x);
+  assert.match(id('3.145').spelDelar[0].s, /h=6/);
+  assert.doesNotMatch(id('3.145').spelDelar[0].s, /48/);
+});

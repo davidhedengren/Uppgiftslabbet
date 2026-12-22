@@ -3381,4 +3381,20 @@ Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten �
 
 Området är klart. Alla 83 uppgifter har stegfacit med matematik i rubriken och utan aligned, gathered, quad och pilkedjor, och ett områdestest kontrollerar det.
 
-Nästa: `pythagoras`.
+Nästa: `pythagoras`, se nedan.
+
+## `pythagoras`, första delen: 3.04–3.145
+
+Inventeringen visar att 66 av områdets 73 uppgifter behöver arbete. Den här delen omfattar 15 uppgifter (`tools/bygg-fas5-ma2-pythagoras-a-2026-12-22.py`).
+
+- Stegfacit där sambandet står i rubriken, till exempel ”Pythagoras sats: \(c^2=9^2+12^2\)”, ”Kvadreringsregeln: \((a+b)^2=a^2+b^2+2ab\)” och pq-formeln. Varje räkning står på en egen rad.
+- Två nya figurfunktioner i `tools/fas5_geo_hjalp.py`: `fig_rattri` (rätvinklig triangel med den sökta sidan i orange) och `fig_rekt_diag` (rektangel med diagonal). Nio uppgifter som saknade figur i facit har fått en.
+- Romben i 3.76 och koordinatfiguren i 3.90 (mittpunkten på hypotenusan) ritas i skriptet.
+- 3.141 och 3.143 behåller pq-formeln, med stegen ”Pq-formeln” och ”Sätt in p och q” enligt `ma2-pq-metod-2026-11-04.test.js`. 3.140 löses med kvadreringsregeln.
+- 3.145 får egna delfacit för höjden och arean.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och `granska-svg` ger 0 ERROR.
+
+Nästa: `pythagoras` 3.187–3.353.
