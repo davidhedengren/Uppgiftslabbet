@@ -1872,3 +1872,17 @@ test('exponentialekvationer (2.14–2.279): potensen isoleras och logaritmeras, 
   for (const x of ['2.221', '2.223']) assert.doesNotMatch(id(x).ledtrad, /digital/, x);
   for (const x of ['2.56', '2.221', '2.223', '2.229']) assert.doesNotMatch(id(x).s, /GeoGebra/, x);
 });
+
+test('exponentialekvationer (2.378–2.622): potenser i båda leden samlas till en kvot, nivå 1 utan ⇒-kedja', () => {
+  for (const x of ['2.378', '2.379', '2.440', '2.441', '2.442', '2.443', '2.508', '2.509', '2.510', '2.542', '2.552', '2.576',
+    '2.586', '2.588', '2.611', '2.622']) {
+    const q = id(x);
+    assert.equal(q.omr, 'exponentialekvationer', x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\iff|\\q?quad|aligned|[Aa]lltså|[Uu]ngefär|Idé/, x);
+  }
+  for (const x of ['2.440', '2.508', '2.510', '2.622']) assert.match(id(x).s, /blir en kvot/, x);
+  assert.doesNotMatch(id('2.622').t, /\\qquad/);
+  for (const x of ['2.379', '2.441']) assert.doesNotMatch(id(x).ledtrad, /digital|[Aa]vrunda|NLös/, x);
+});

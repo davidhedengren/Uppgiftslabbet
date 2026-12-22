@@ -2897,4 +2897,21 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Hela Ma2-sviten är oförändrad. Validatorn har en varning mindre (168 → 167).
 
-Nästa: `exponentialekvationer` 2.378–2.665.
+Nästa: `exponentialekvationer` 2.378–2.665, se nedan.
+
+## `exponentialekvationer`, andra delen: 2.378–2.622
+
+Den här delen omfattar 16 uppgifter (`tools/bygg-fas5-ma2-exponentialekvationer-b-2026-12-22.py`). Mönstret är detsamma som i första delen.
+
+Ändringar:
+- Uppgifterna på nivå 1–2 med heltalssvar skriver båda leden med samma bas, utan ⇒-kedja.
+- Ekvationerna med potenser i båda leden (2.440, 2.508, 2.510 och 2.622 b) samlar potenserna till en kvot \(\left(\frac{a}{b}\right)^x\). Rubriken säger det.
+- 2.510 prövar hela år på var sin sida om skärningen.
+- Kaffeuppgiften 2.622 har ett delat facit utan ”Idé” och ⇔. De två modellerna står på var sin rad i uppgiftstexten, eftersom raden med \qquad blev för bred på mobil.
+- Ledtrådarna i 2.379 och 2.441 talade om ”digitalt verktyg” och avrundning. Nu säger de vad man gör först.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `exponentialekvationer` 2.650–2.715.
