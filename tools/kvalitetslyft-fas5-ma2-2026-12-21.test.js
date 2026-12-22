@@ -2089,3 +2089,21 @@ test('sats_bevis (3.426–3.506): stegfacit, delfacit per del och området klart
   assert.equal(omr.length, 79);
   for (const q of omr) assert.match(q.s, /facit-steglista/, q.id);
 });
+
+test('sats_bevis (3.2122–3.2168): rubriker med matematik, området klart', () => {
+  for (const x of ['3.2122', '3.2123', '3.2124', '3.2125', '3.2126', '3.2127', '3.2128', '3.2129', '3.2130', '3.2166', '3.2167',
+    '3.2168']) {
+    const q = id(x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(JSON.stringify([q.s, q.alternativ || []]), /[Aa]lltså|\\\\Leftrightarrow x|\\\\ \\\\Rightarrow/, x);
+  }
+  assert.doesNotMatch(id('3.2130').t, /Rightarrow/);
+  assert.match(id('3.2130').t, /\(a\+b\)\(a-b\)=b\(a-b\)/);
+  const omr = bank.filter((q) => q.omr === 'sats_bevis');
+  assert.equal(omr.length, 79);
+  for (const q of omr) {
+    assert.match(q.s, /facit-steglista/, q.id);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, q.id);
+    assert.doesNotMatch(q.s, /aligned|\\q?quad|\\Longrightarrow/, q.id);
+  }
+});

@@ -3205,4 +3205,22 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade. `felrapporter-2026-10-23-1345` faller på Fy2-banken, som inte är ändrad.
 
-Nästa: `sats_bevis` 3.2122–3.2168, som har stegfacit men rubriker utan matematik.
+Nästa: `sats_bevis` 3.2122–3.2168, se nedan.
+
+## `sats_bevis`, femte delen: 3.2122–3.2168
+
+Den här delen omfattar 12 uppgifter (`tools/bygg-fas5-ma2-sats-bevis-e-2026-12-22.py`). Påfyllnaden hade redan stegfacit, men rubrikerna saknade matematik, till exempel ”Ett motexempel”, ”Slutsats”, ”Beviset” och ”Q ⇒ P” i vanlig text.
+
+- Rubrikerna har uppgiftens matematik, till exempel ”Motexempel: \(2\) är ett jämnt primtal” och ”Pröva Omars \(P\Rightarrow Q\): motexempel \(x=0\)”.
+- Varje räkning står på en egen rad.
+- 3.2168 löses genom att bryta ut \(x\).
+- I 3.2130 står det felaktiga ”beviset” för \(2=1\) med ett steg per rad i stället för som en lång ⇒-kedja.
+- Alternativen i 3.2123 och 3.2125 har inte längre ”alltså”.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Området är klart. Alla 79 uppgifter har stegfacit med matematik i någon rubrik och utan aligned, quad och \Longrightarrow, och ett områdestest kontrollerar det.
+
+Nästa: `yttervinkelsatsen`.
