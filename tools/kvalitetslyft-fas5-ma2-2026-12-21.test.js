@@ -2643,3 +2643,16 @@ test('geometri, problemlösning (3.650–3.2162): steglista, formler i rubrikern
   assert.ok(id('3.2101').alternativ.every(a => !/ungefär/.test(a.txt)));
   assert.match(id('3.2102').s, /50 m/);
 });
+
+test('lägesmått (4.01–4.206): en räkning per rad, formel i en rubrik och GeoGebrarader med symboler', () => {
+  const ids = ['4.01', '4.10', '4.11', '4.16', '4.17', '4.23', '4.25', '4.30', '4.31', '4.32', '4.41', '4.46', '4.47', '4.54',
+    '4.55', '4.60', '4.61', '4.62', '4.74', '4.76', '4.77', '4.85', '4.91', '4.96', '4.101', '4.111', '4.112', '4.119',
+    '4.191', '4.192', '4.200', '4.203', '4.204', '4.205', '4.206'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.doesNotMatch(q.s, /\\q?quad|aligned|gathered|\\Rightarrow|alltså/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+  }
+  assert.match(id('4.11').s, /Läs av medelvärdet \\\(\\bar x\\\)/);
+  assert.match(id('4.54').ledtrad, /\\\(a\+b\\\)/);
+});

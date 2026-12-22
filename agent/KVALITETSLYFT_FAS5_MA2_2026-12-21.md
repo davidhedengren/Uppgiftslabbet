@@ -3785,4 +3785,21 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
 
-Nästa: kapitel 4 (statistik) i Ma2c. Börja med en inventering av områdena.
+Nästa: kapitel 4 (statistik) i Ma2c, se nedan.
+
+## Kapitel 4: inventering och `lagesmatt` 4.01–4.206
+
+Uppgifter som behöver arbete per område: lagesmatt 71, kvartiler_percentiler 64, ladagram 74, standardavvikelse 92, normalfordelat_material 75, normalfordelning_digitala_verktyg 72, linjar_regression 63, korrelation_koefficient 55, tabeller_diagram 62. Det mesta har redan numrerade steg. Det som saknas är formler i rubrikerna, och en del rader har \qquad eller \Rightarrow.
+
+Första delen av `lagesmatt` omfattar 35 uppgifter (`tools/bygg-fas5-ma2-lagesmatt-a-2026-12-22.py`):
+
+- Varje rad har en räkning. Två räkningar med \qquad emellan och rader med \Rightarrow är uppdelade.
+- En rubrik per uppgift visar sambandet, till exempel \(\text{summa}=\text{antal}\cdot\bar x\), \(\bar x=\dfrac{\text{summa}}{\text{antal}}\) eller \(5\cdot12\).
+- GeoGebrastegen har \(\bar x\) och \(s\) i rubrikerna, till exempel ”Läs av medelvärdet \(\bar x\) … på raden Medel”. Bilder och instruktioner är oförändrade.
+- ”alltså” är borta. I rubrikerna och i ledtråden i 4.54 står bokstäverna i matematikläge.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `lagesmatt` 4.239–4.2022.
