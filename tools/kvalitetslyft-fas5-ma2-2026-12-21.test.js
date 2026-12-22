@@ -1585,3 +1585,15 @@ test('potensfunktioner (2.243–2.358): x = 1 ger a, kvoten tar bort a och k^n i
   assert.match(id('2.357').s, /125 %.*237,5 %/s);
   assert.match(id('2.358').s, /Alices påstående är fel/);
 });
+
+test('potensfunktioner (2.462–2.1182): rubriker med sambandet och delsteg i A-uppgifterna', () => {
+  for (const x of ['2.462', '2.463', '2.464', '2.465', '2.518', '2.573', '2.606', '2.737', '2.758', '2.1171', '2.1173',
+    '2.1175', '2.1179', '2.1180', '2.1182']) {
+    const q = id(x);
+    assert.equal(q.omr, 'potensfunktioner', x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|aligned|\\q?quad|[Aa]lltså|Sätt in x-värdet i funktionsuttrycket/, x);
+    for (const d of q.spelDelar || []) assert.match(d.s, /facit-rubrik/, x);
+  }
+  for (const x of ['2.737', '2.758']) assert.equal((id(x).s.match(/facit-svar/g) || []).length, 2, x);
+});

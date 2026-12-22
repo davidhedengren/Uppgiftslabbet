@@ -2479,4 +2479,19 @@ Uppgiftstexterna och svaren är oförändrade. 2.346 och 2.353 har samma punkter
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `potensfunktioner` 2.462–2.1182.
+Nästa: `potensfunktioner` 2.462–2.1182, se nedan.
+
+## `potensfunktioner`, andra delen: 2.462–2.1182
+
+Den här delen omfattar 15 uppgifter (`tools/bygg-fas5-ma2-potensfunktioner-b-2026-12-22.py`).
+
+Vad som ändrades:
+- ⇒, \quad och ”alltså” är borta. Allmänna rubriker som ”Sätt in x-värdet i funktionsuttrycket” har bytts mot rubriker med uttrycket, till exempel ”Sätt in \(x=3\) i \(f(x)=2x^3\)”.
+- A-uppgifterna 2.737 (vilopuls) och 2.758 (Kleibers lag) hade hela lösningen i en lång rad. Nu har de delsteg. 2.737 anger att massan omvandlas till gram och varför exponenten \(-4\) används i b.
+- Ledtrådarna har fått \(x\), \(y\), \(a\), \(C\) och \(s\) i matematikläge, även i delkorten. Ledtrådar som testet `ma2-potensfunktioner` (2026-12-09) har godkänt står kvar.
+
+Uppgiftstexterna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `potensfunktioner` 2.1715–2.1740.
