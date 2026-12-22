@@ -854,3 +854,17 @@ test('kvadratkomplettering (2.19–2.755): kvadreringsregeln för uppgiftens hal
   assert.notEqual(id('2.19').s, id('2.376').s);
   assert.match(id('2.376').s, /13-9=4/);
 });
+
+test('kvadratkomplettering (2.1000–2.1011, 2.1229–2.1234): uppgiftens egen kvadreringsregel i rubriken, inga gathered-block', () => {
+  const ids = [];
+  for (let n = 1000; n <= 1011; n++) ids.push('2.' + n);
+  for (let n = 1229; n <= 1234; n++) ids.push('2.' + n);
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'kvadratkomplettering', x);
+    const steg = q.s.split('<li>').length - 1;
+    assert.ok(steg >= 2, x);
+    assert.equal((q.s.match(/facit-rubrik/g) || []).length, steg, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\qquad|\\quad|gathered|frac b2\\right\)\^2/, x);
+  }
+});

@@ -1201,4 +1201,23 @@ Kontroller:
 - Hela Ma2-sviten går igenom med samma kända fel. Det gäller också `ma2-kvadratkomplettering-2026-12-09`,
   `ma2-pq-runda3-2026-11-04` och `ma2-omgang-2-2026-10-24`.
 
-Nästa: `kvadratkomplettering` 2.1000–2.1234.
+Nästa: `kvadratkomplettering` 2.1000–2.1234, se nedan.
+
+## `kvadratkomplettering`, andra delen: 2.1000–2.1011 och 2.1229–2.1234
+
+Byggskript: `tools/bygg-fas5-ma2-kvadratkomplettering-b-2026-12-22.py`. Alla 18 uppgifter är omskrivna, och svaren
+är omräknade och oförändrade.
+
+- Sex facit bestod av den allmänna regeln \(x^2+bx+c=\left(x+\frac b2\right)^2-\ldots\) och en enda lång rad.
+- 2.1010 hade fyra formelrader utan rubrik.
+- 2.1002, 2.1007 och 2.1008 hade ⇒ och \qquad, och 2.1229–2.1234 hade gathered-block.
+- Nu visar rubriken kvadreringsregeln för uppgiftens egen halva \(x\)-koefficient. Konstanten justeras i ett eget
+  steg, och varje beräkning står på en egen rad.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (18 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel, också `ma2-niva3-tunna-2026-10-26` och `ma2-omgang-2-2026-10-24`.
+
+Nästa: `kvadratkomplettering` 2.1582–2.1613.
