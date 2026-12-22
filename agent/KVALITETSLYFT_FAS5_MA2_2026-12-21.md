@@ -1152,4 +1152,26 @@ Kontroller:
 - Validatorn gav inga nya fynd.
 - Hela Ma2-sviten går igenom med samma kända fel, också `ma2-nollprodukt-2026-12-08` och `a-uppgifter-ma2c-2026-12-07`.
 
-Nästa: `nollproduktmetoden` 2.1336–2.1357.
+Nästa: `nollproduktmetoden` 2.1336–2.1357, se nedan.
+
+## `nollproduktmetoden`, sista delen: 2.1336–2.1357
+
+Byggskript: `tools/bygg-fas5-ma2-nollproduktmetoden-c-2026-12-22.py`. Alla 22 uppgifter är omskrivna, och svaren är
+omräknade och oförändrade.
+
+- Påfyllnaden 2026-12-08 hade aligned-block med ⇒ i nästan varje facit. Den hade också samma rubrik överallt
+  (”Nollproduktmetoden: \(A\cdot B=0\) ger …”), följd av lösningarna i löptext.
+- Allmänna rubriker som ”Kontroll”, ”Slutsats” och ”Läs av nollställena” säger nu vad steget gör.
+- Nollproduktmetoden ger en rad per faktor, och varje beräkning står en rad i taget.
+- Svarsraderna säger ”eller”.
+- 2.1356 har fått ett exempel (\(a=4\)) på ett värde som ger tre lösningar.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (22 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel.
+
+Området `nollproduktmetoden` är klart: 66 uppgifter, alla omskrivna.
+
+Nästa: `kvadratkomplettering`.

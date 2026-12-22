@@ -826,3 +826,15 @@ test('nollproduktmetoden (2.1139–2.1148, 2.1235–2.1236, 2.1326–2.1335): in
   assert.match(id('2.1236').s, /<svg/);
   assert.match(id('2.1235').s, /pq-formeln/);
 });
+
+test('nollproduktmetoden (2.1336–2.1357): inga aligned-block, en rad per faktor, egna kontrollrubriker; området klart', () => {
+  for (let n = 1336; n <= 1357; n++) {
+    const x = '2.' + n, q = id(x);
+    assert.equal(q.omr, 'nollproduktmetoden', x);
+    const steg = q.s.split('<li>').length - 1;
+    assert.equal((q.s.match(/facit-rubrik/g) || []).length, steg, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\quad|aligned|A\\cdot B=0|facit-rubrik">(Kontroll|Slutsats|Läs av nollställena)</, x);
+    assert.doesNotMatch(q.s, /facit-svar">.*\\\) och \\\(x=/, x);
+  }
+  assert.match(id('2.1356').s, /a=4/);
+});
