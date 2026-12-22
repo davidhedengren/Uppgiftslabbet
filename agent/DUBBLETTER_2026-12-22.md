@@ -24,3 +24,12 @@ Tal och svar är oförändrade. Figuren till 4.345 visade ljuset uppifrån fast 
 vinkeletiketterna i 4.344–4.346 ligger inte längre på strålarna.
 
 `tools/dubbletter-2026-12-22.py` gör ändringarna. `.test.js` jämför uppgifterna utan hänsyn till mellanslag och formelkod.
+
+## Omgång 11: fler sammanhang och skrivsätt
+
+- Sjutton Fy2-uppgifter till har fått ett sammanhang (`tools/fy2-sammanhang-2026-12-22.py`). Tal och svar är oförändrade.
+- Figuren till 4.302 är vänd så att den stämmer med texten. Vinkeletiketterna i 4.301, 4.302 och 4.306 ligger inte på strålarna.
+- ”Papperet” heter ”pappret” överallt. Långa tal är grupperade med mellanslag i de uppgifter som blandade skrivsätt.
+- 44 formler i Ma4 hade intervallet på en egen rad och skrivs nu i samma mening (`tools/skiljetecken-2026-12-22.py`).
+
+Kontrollerat: alla tester som rör bankerna, figurgranskningen och rättningen i Kunskapsgymmet.

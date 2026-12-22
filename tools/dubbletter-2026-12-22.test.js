@@ -48,3 +48,13 @@ test('de nya svaren', () => {
     for (const d of u.spelDelar) { a.ok(u.t.includes(d.fraga.slice(3, -4)), id); a.match(d.s, /facit-rubrik/); }
   }
 });
+
+test('pappret stavas likadant och långa tal i frågor är grupperade', () => {
+  const fel = [];
+  for (const f of BANKER) for (const u of las(f)) {
+    if (/papperet/.test([u.t, u.s, u.ledtrad, ...(u.spelDelar || []).flatMap(d => [d.t, d.fraga, d.s, d.ledtrad])].join(' ').replace(/<svg[\s\S]*?<\/svg>/g, ''))) fel.push(`${f}: ${u.id} papperet`);
+    const x = String(u.t || '').replace(/<svg[\s\S]*?<\/svg>|<(code|pre)[\s\S]*?<\/\1>|\\\(.*?\\\)|\\\[[\s\S]*?\\\]|<[^>]+>/g, ' ');
+    if (/(?<![\d,.])\d{5,} ?(km|kr|cm|m|K|timmar|är|delbart)\b/.test(x)) fel.push(`${f}: ${u.id} långt tal`);
+  }
+  a.deepEqual(fel, []);
+});
