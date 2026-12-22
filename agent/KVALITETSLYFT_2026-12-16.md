@@ -668,3 +668,5 @@ Bilderna visar dagens vy bredvid förslaget. Lokala tester av Uppgiftslabbet e86
 2026-12-22, Claude. Fas 5, [Ledtrådar och svarsform](LEDTRADAR_SVARSFORM_2026-12-22.md), omgång 6–7. 252 ledtrådar i Ma1 och 436 i Ma4 som skrev ut formeln är nu frågor. 88 delkort i Ma4 har fått en egen ledtråd.
 
 2026-12-22, Claude. Fas 5, [Ledtrådar och svarsform](LEDTRADAR_SVARSFORM_2026-12-22.md), omgång 8–9. 412 ledtrådar i Ma3c som skrev ut lösningen är nu frågor. 16 ledtrådar i Fy1, Fy2 och Ma3c hade gamla tal eller hörde till en annan uppgift och är rättade.
+
+2026-12-22, Claude. Fas 5, [Dubbletter och sammanhang](DUBBLETTER_2026-12-22.md), omgång 10. Tio uppgifter i Ma1, Ma3c och Ma4 var samma som en annan och har fått nya tal och facit. Tjugo Fy2-uppgifter har fått ett sammanhang.

@@ -12554,7 +12554,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Antalet fiskar i en sjö kan beskrivas med</p><p>\\[N(t)=\\frac{15000}{3+2\\cdot 0{,}6^{t}}.\\]</p><p>där \\(t\\) är tiden i år. Vilket värde närmar sig antalet fiskar enligt modellen?</p>",
+    "t": "<p>Antalet fiskar i en sjö kan beskrivas med</p><p>\\[N(t)=\\frac{15000}{3+2\\cdot 0{,}6^{t}}\\]</p><p>där \\(t\\) är tiden i år. Vilket värde närmar sig antalet fiskar enligt modellen?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vad händer med \\(0{,}6^{t}\\) när t blir stort?</p><p>Basen ligger mellan 0 och 1. Varje år multipliceras potensen med 0,6, så den blir mindre och mindre.</p><div class=\"facit-matte\">\\[0{,}6^{t}\\to0\\]</div></li><li><p class=\"facit-rubrik\">Nämnaren går mot 3</p><div class=\"facit-matte\">\\[N(t)\\ \\to\\ \\frac{15000}{3+0}=5000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5000 fiskar</p></div>",
     "familj": "Gränsvärden när x växer obegränsat och i modeller",
     "geogebra": false,
@@ -12692,7 +12692,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Enligt en modell kan antalet människor på jorden, i miljarder, beskrivas med</p><p>\\[N(t)=\\frac{11}{1+3{,}4\\cdot 0{,}97^{t}}.\\]</p><p>där \\(t\\) är antalet år efter 1950. Vilket värde närmar sig antalet människor enligt modellen när tiden går?</p>",
+    "t": "<p>Enligt en modell kan antalet människor på jorden, i miljarder, beskrivas med</p><p>\\[N(t)=\\frac{11}{1+3{,}4\\cdot 0{,}97^{t}}\\]</p><p>där \\(t\\) är antalet år efter 1950. Vilket värde närmar sig antalet människor enligt modellen när tiden går?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(0{,}97^{t}\\to0\\) när t växer</p><div class=\"facit-matte\">\\[3{,}4\\cdot 0{,}97^{t}\\to0\\]</div></li><li><p class=\"facit-rubrik\">Nämnaren går mot 1</p><div class=\"facit-matte\">\\[N(t)\\to\\frac{11}{1+0}=11\\]</div></li><li><p class=\"facit-rubrik\">Befolkningen planar ut</p><p>Modellen säger att jordens befolkning planar ut mot 11 miljarder.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11 miljarder</p></div>",
     "familj": "Gränsvärden när x växer obegränsat och i modeller",
     "geogebra": false,
@@ -40933,20 +40933,20 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Beräkna</p><p>\\[\\int_1^4(2x+1)\\,dx.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion term för term</p><div class=\"facit-matte\">\\[F(x)=x^2+x\\]</div></li><li><p class=\"facit-rubrik\">Integralkalkylens huvudsats: \\(\\int_a^b f(x)\\,dx=F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[F(4)-F(1)=20-2=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18</p></div>",
+    "t": "<p>Beräkna</p><p>\\[\\int_1^3(2x+3)\\,dx.\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion term för term</p><div class=\"facit-matte\">\\[F(x)=x^2+3x\\]</div></li><li><p class=\"facit-rubrik\">Integralkalkylens huvudsats: \\(\\int_a^b f(x)\\,dx=F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[F(3)-F(1)=18-4=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14</p></div>",
     "familj": "Beräkna bestämda integraler",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 18,
+    "rättSvar": 14,
     "tolerans": null,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm en primitiv funktion till \\(2x+1\\) och beräkna \\(F(4)-F(1)\\).</p>",
+    "ledtrad": "<p>Vilken funktion har derivatan \\(2x+3\\)? Vad gör du sedan med gränserna 1 och 3?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -95272,8 +95272,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Beräkna \\(\\int_0^2 3x^2\\,dx\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\dfrac{x^{n+1}}{n+1}\\)</p><div class=\"facit-matte\">\\[F(x)=x^3\\]</div></li><li><p class=\"facit-rubrik\">Integralkalkylens huvudsats: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[2^3-0^3=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8</p></div>",
+    "t": "<p>Beräkna \\(\\int_1^2 4x^3\\,dx\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\dfrac{x^{n+1}}{n+1}\\)</p><div class=\"facit-matte\">\\[F(x)=4\\cdot\\frac{x^4}{4}=x^4\\]</div></li><li><p class=\"facit-rubrik\">Integralkalkylens huvudsats: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[2^4-1^4=16-1=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15</p></div>",
     "familj": "Integral som area under en graf",
     "geogebra": false,
     "miniräknare": false,
@@ -95281,7 +95281,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Vilken funktion har derivatan \\(3x^2\\)?</p>",
+    "ledtrad": "<p>Vilken funktion har derivatan \\(4x^3\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -95292,7 +95292,7 @@ window.BANKMATO1 = [
       "Bestämd integral från styckvis linjär graf"
     ],
     "svarstyp": "numeriskt",
-    "rättSvar": 8,
+    "rättSvar": 15,
     "tolerans": null,
     "svarFormat": "numeriskt"
   },
@@ -153916,9 +153916,9 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Lös ekvationen \\(x^3-9x=0\\).</p>",
+    "t": "<p>Lös ekvationen \\(2x^3-18x=0\\).</p>",
     "kgInstruktion": "Skriv en lösning i varje svarsfält. Ordningen spelar ingen roll.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut den gemensamma faktorn: \\(ab+ac=a(b+c)\\)</p><div class=\"facit-matte\">\\[x^3-9x=x(x^2-9)=x(x+3)(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(ab=0\\) om \\(a=0\\) eller \\(b=0\\)</p><div class=\"facit-matte\">\\[x=0\\quad x=-3\\quad x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0\\), \\(x=-3\\) och \\(x=3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut den gemensamma faktorn: \\(ab+ac=a(b+c)\\)</p><div class=\"facit-matte\">\\[2x^3-18x=2x(x^2-9)\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[2x(x+3)(x-3)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(ab=0\\) om \\(a=0\\) eller \\(b=0\\)</p><div class=\"facit-matte\">\\[x=0\\quad x=-3\\quad x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0\\), \\(x=-3\\) och \\(x=3\\)</p></div>",
     "familj": "Faktorform och nollställen",
     "formaga": [
       "procedur"
@@ -153952,7 +153952,7 @@ window.BANKMATO1 = [
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Faktorisera vänsterledet först. Dela inte med x, då försvinner en lösning.</p>",
+    "ledtrad": "<p>Vilken faktor finns i båda termerna? Vilken lösning försvinner om du i stället delar med \\(x\\)?</p>",
     "tillagd": "ma3 faktorisera_polynom 2026-12-08"
   },
   {

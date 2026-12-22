@@ -1,0 +1,26 @@
+# Dubbletter och sammanhang (2026-12-22)
+
+Del av fas 5 i [kvalitetslyftet](KVALITETSLYFT_2026-12-16.md).
+
+## Omgång 10: dubbletter som bara skilde sig i skrivsättet
+
+Testet från 2026-12-15 jämförde texten tecken för tecken. Uppgifter som skilde sig i ett mellanslag, en radbrytning eller
+ordningen på delarna slank igenom. Den senare i varje par har fått nya tal, nytt facit och ny ledtråd:
+
+| Kort | Var samma som | Är nu |
+|---|---|---|
+| Ma1 1.1767 | 1.1349 | \((4x-2)/3=6\) |
+| Ma3c 1.1321 | 1.283 | \(2x^3-18x=0\) |
+| Ma3c 3.1103 | 3.05 | \(\int_1^2 4x^3\,dx\) |
+| Ma3c 3.286 | 3.11 | \(\int_1^3(2x+3)\,dx\) |
+| Ma4 1.38 | 1.29 | sinus och cosinus för 255° och 345° |
+| Ma4 1.145 | 1.41 | additionsformlerna baklänges |
+| Ma4 1.70 | 1.51 | exakta värden med dubbla vinkeln, nivå 2 |
+| Ma4 1.243 | 1.197 | \(\sin2x=\sqrt3\sin x\) |
+| Ma4 3.40 och 3.34 | 3.06, 3.29 och 3.190 | nya integraler |
+
+Tjugo uppgifter i Fy2 var samma mening med olika tal, till exempel ”En foton har våglängden 450 nm”. De har fått ett sammanhang.
+Tal och svar är oförändrade. Figuren till 4.345 visade ljuset uppifrån fast det går från vatten till luft. Den är vänd, och
+vinkeletiketterna i 4.344–4.346 ligger inte längre på strålarna.
+
+`tools/dubbletter-2026-12-22.py` gör ändringarna. `.test.js` jämför uppgifterna utan hänsyn till mellanslag och formelkod.
