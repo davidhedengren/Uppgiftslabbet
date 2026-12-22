@@ -948,4 +948,29 @@ Kontroller:
 
 Området `kvadreringsreglerna` är klart: 81 uppgifter, alla omskrivna.
 
-Nästa: `faktorisering`.
+Nästa: `faktorisering`, se nedan.
+
+## `faktorisering`, första delen: 1.44–6.02
+
+Området har 114 uppgifter och görs i fyra delar: 1.44–6.02 (24), 1.1031–1.1131 (26), 1.1433–1.1464 (32) och
+1.1465–1.1496 (32). Byggskript: `tools/bygg-fas5-ma2-faktorisering-a-2026-12-21.py`. Alla 24 uppgifter är
+omskrivna, och alla svar är omräknade och oförändrade.
+
+- Sju uppgifter delade ledtråden ”Leta först efter en gemensam faktor. Kontrollera sedan …”, även när det inte
+  fanns någon gemensam faktor (1.44, 1.53, 1.86). Nu har varje uppgift en egen ledtråd.
+- Steg utan rubrik och svar i fetstil mitt i facit är borta. Konjugatregeln och kvadreringsreglerna står baklänges
+  i rubriken med vad \(a\) och \(b\) är.
+- Den gemensamma faktorn motiveras: vilket tal som delar koefficienterna och att alla termer har \(x\).
+- Nollproduktmetoden ger en rad per faktor i stället för ⇒-kedjor, och ekvationerna har en kontroll.
+- 6.02 har fått en steglista. 1.307 har rubriker i alla tre delar. Delkorten i 1.52, 1.136 och 1.256 har egna
+  ledtrådar och uträkningar.
+- ”Endast svar krävs.” är borttaget ur 1.280. Den har fått formuleringen ”Faktorisera uttrycket fullständigt.” så
+  att den inte blir en kopia av 1.310.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (30 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `faktorisering` 1.1031–1.1131.

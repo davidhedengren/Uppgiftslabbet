@@ -686,3 +686,21 @@ test('kvadreringsreglerna (1.1337–1.1368): specifika rubriker, inga aligned-bl
   }
   for (const x of ['1.1353', '1.1359', '1.1361', '1.1363', '1.1364', '1.1365', '1.1366']) assert.match(id(x).s, /Kontroll/, x);
 });
+
+test('faktorisering (1.44–6.02): regeln baklänges i rubriken, nollproduktmetoden utan ⇒, egna ledtrådar', () => {
+  const ids = ['1.44', '1.45', '1.47', '1.50', '1.51', '1.52', '1.53', '1.70', '1.86', '1.96', '1.136', '1.143', '1.204', '1.221',
+    '1.253', '1.254', '1.255', '1.256', '1.280', '1.307', '1.310', '1.311', '1.346', '6.02'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'faktorisering', x);
+    const steg = q.s.split('<li>').length - 1;
+    assert.ok(steg >= 2, x);
+    assert.equal((q.s.match(/facit-rubrik/g) || []).length, steg, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\qquad|aligned|gathered|facit-berakning|<p><strong>\\\(/, x);
+    assert.doesNotMatch(q.ledtrad, /Leta först efter en gemensam faktor\. Kontrollera sedan/, x);
+    assert.doesNotMatch(q.t, /Endast svar/, x);
+  }
+  assert.notEqual(id('1.280').t, id('1.310').t);
+  for (const x of ['1.52', '1.136', '1.256']) for (const d of id(x).spelDelar) assert.ok(d.ledtrad && /facit-rubrik/.test(d.s), x + d.etikett);
+  for (const x of ['1.51', '1.53', '1.143', '1.311', '1.346']) assert.match(id(x).s, /Kontroll/, x);
+});
