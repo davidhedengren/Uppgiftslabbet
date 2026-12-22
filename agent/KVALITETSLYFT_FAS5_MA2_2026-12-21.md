@@ -3543,4 +3543,21 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `topptriangel_transversal` 3.600–3.2175.
+Nästa: `topptriangel_transversal` 3.600–3.2175, se nedan.
+
+## `topptriangel_transversal`, sista delen: 3.600–3.2175
+
+Den här delen omfattar 29 uppgifter (`tools/bygg-fas5-ma2-topptriangel-c-2026-12-22.py`). Därmed är området klart: 69 av 71 uppgifter är omskrivna.
+
+- Nivå 1-uppgifterna 3.600–3.611 hade rubriker utan matematik, till exempel ”Halvera BC” och ”Lös ut x”. Nu står delningsförhållandet eller satsen i rubriken.
+- ⇒-kedjorna i 3.607, 3.2017–3.2021, 3.2142, 3.2143, 3.2146 och 3.2172 har delats upp, så att varje räkning står på en egen rad.
+- 3.2174 och 3.2175 hade aligned-block. 3.2175 har nu pq-formeln i stegen ”Pq-formeln” och ”Sätt in p och q”, och ”Kontroll” heter ”Pröva: …”.
+- 3.2146 behåller rubriken ”Hela sidan: \(AB=AD+DB\)” från felrapporten 2026-12-11.
+- Ledtrådarna i 3.2017, 3.2019, 3.2021, 3.2022, 3.2141, 3.2143, 3.2146, 3.2174 b och 3.2175 har sträckor och variabler i matematikläge.
+- I 3.611 har ”alltså” strukits.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `bevis_likformighet`.

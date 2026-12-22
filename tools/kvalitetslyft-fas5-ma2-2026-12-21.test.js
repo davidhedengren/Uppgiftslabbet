@@ -2394,3 +2394,21 @@ test('topptriangel_transversal (3.259–3.513): satsen i rubriken, pq i 3.489 oc
   assert.match(id('3.498').s, /H=4\{,\}8/);
   assert.doesNotMatch(id('3.407').t, /alltså/);
 });
+
+test('topptriangel_transversal (3.600–3.2175): satsen i rubriken, en räkning per rad och pq i 3.2175', () => {
+  const ids = ['3.600', '3.601', '3.602', '3.603', '3.604', '3.605', '3.606', '3.607', '3.608', '3.609', '3.610', '3.611',
+    '3.2017', '3.2018', '3.2019', '3.2020', '3.2021', '3.2022', '3.2140', '3.2141', '3.2142', '3.2143', '3.2144', '3.2145',
+    '3.2146', '3.2147', '3.2172', '3.2174', '3.2175'];
+  for (const x of ids) {
+    const q = id(x);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      assert.match(d.s, /facit-steglista/, x);
+      assert.match(d.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+      assert.doesNotMatch(d.s, /facit-metod|\\Rightarrow|\\q?quad|aligned|facit-rubrik">(Lös|Längdskala|Kontroll|Tolka)</, x);
+    }
+  }
+  assert.match(id('3.2175').s, /Pq-formeln/); assert.match(id('3.2175').s, /Sätt in p och q/);
+  assert.match(id('3.2174').spelDelar[1].ledtrad, /höjd \\\(h\\\)/);
+  assert.match(id('3.2174').s, /<svg/);
+  assert.doesNotMatch(id('3.611').s, /alltså/);
+});
