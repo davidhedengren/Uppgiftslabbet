@@ -4141,3 +4141,5 @@ Fy2, spolar från sidan (2026-12-21). Rita lindningen som spole 1 i 3.97: främr
 [Kraftpilar och fält i Fy2](FY2_KRAFTFALT_2026-12-22.md) (2026-12-22). Rita båda fälten i hastighetsväljaren. Kontrollera partikelns ingångshöjd, banans tangent och cirkelradier vid samma fart respektive samma accelerationsspänning. Håll isär laddningens tecken och beloppet vid kraftberäkningar. Se `tools/fy2-kraftfalt-2026-12-22.test.js`.
 
 2026-12-22. [Fy2 – induktionsfigurer](FY2_INDUKTIONSFIGURER_2026-12-22.md). Visa försöket utan att rita svaret (3.474). Placera magneten mellan bakre och främre halvvarv när den ligger i spolen (3.497). Vid konstant fält och växande slinga ska fältsymbolerna ligga kvar (3.197).
+
+2026-12-22. [Fy2 – jordens magnetfält och växelström](FY2_JORDFALT_VAXELSTROM_2026-12-22.md). Kontrollera nålens sida med högerhandsregeln även när frågan bara gäller beloppet (3.29 och 3.539). Ta bort bokstavsinstruktioner när svarsknapparna visar ord (3.230–3.240). Visa en last när det går sekundärström (3.77).
