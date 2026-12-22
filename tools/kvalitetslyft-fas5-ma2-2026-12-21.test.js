@@ -1201,3 +1201,18 @@ test('funktionsskrivsatt_rep (2.394–2.407): rubriker, formler i matematikläge
   assert.equal(id('2.395').spelDelar.length, 2);
   assert.match(id('2.395').s, /facit-mark">c\)/);
 });
+
+test('funktionsskrivsatt_rep (2.408–2.421): rubriker, formler i matematikläge och nya delkortsledtrådar', () => {
+  for (let n = 408; n <= 421; n++) {
+    const x = '2.' + n, q = id(x);
+    assert.equal(q.omr, 'funktionsskrivsatt_rep', x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s + q.t + q.ledtrad, /\\Rightarrow|aligned|[Aa]lltså|[Dd]essutom|vågrät|lodrät|4\/3/, x);
+    assert.doesNotMatch(q.s + q.ledtrad, /[xy] = −?\d|f\(\d\) = /, x);
+    for (const d of q.spelDelar || []) {
+      assert.match(d.s, /facit-rubrik/, x + d.etikett);
+      assert.doesNotMatch(d.ledtrad || '', /[xy] = −?\d|vågrät|lodrät|x \+ \d/, x + d.etikett);
+    }
+  }
+  assert.match(id('2.419').spelDelar[2].s, /\\frac\{4\}\{3\}/);
+});

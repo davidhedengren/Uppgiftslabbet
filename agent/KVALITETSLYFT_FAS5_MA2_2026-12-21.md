@@ -1777,4 +1777,26 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `funktionsskrivsatt_rep` 2.408–2.439 och 2.530–2.593.
+Nästa: `funktionsskrivsatt_rep` 2.408–2.439 och 2.530–2.593, se nedan.
+
+## `funktionsskrivsatt_rep`, fjärde delen: 2.408–2.421
+
+Den här delen omfattar 14 uppgifter (`tools/bygg-fas5-ma2-funktioner-d-2026-12-22.py`).
+
+Vad som var fel:
+- Fyra facit var stycken utan rubriker.
+- I 2.409 bröts en mening mitt i ”kl. 07.30”.
+- I övriga stod matematiken som vanlig text, med ”vågrät”, ”Alltså” och ⇒.
+- Flera delkortsledtrådar hade ”nivån y = 2” och liknande.
+
+Vad som ändrades:
+- Facit har steg med rubriker för uppgiften och formler i matematikläge.
+- Alla delkort har nya ledtrådar.
+- Graferna är avlästa i figurerna (2.411, 2.414, 2.415, 2.416, 2.420 och 2.421).
+- ”Dessutom” i 2.417 är borta, och 4/3 i 2.419 står som bråk.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `funktionsskrivsatt_rep` 2.422–2.439 och 2.530–2.593.
