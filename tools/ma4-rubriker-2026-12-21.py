@@ -16,6 +16,11 @@ ma3.KURS, ma3.NYCKEL = 'ma4', 'mato2'
 
 # id: (gammalt, nytt) i andra fält än texterna
 VARDEN = {
+    '4.84': [('"2x^2-x-6"', '"3x^2-10x+3"')],
+    '4.95': [('"2x^2-x-6"', '"4x^2+5x-3"')],
+    '4.142': [('"x+3"', '"x+4"'), ('"x^2+2x+4"', '"x^2+6x+5"')],
+    '4.165': [('"x+3"', '"x-2"')],
+    '4.265': [('"2x^2-3x-2"', '"2x^2+x-1"')],
     '4.48': [('"sqrt(2)*(cos(pi/4)+i*sin(pi/4))"', '"3*sqrt(2)*(cos(pi/4)+i*sin(pi/4))"'), ('"sqrt(2)*(cos(3*pi/4)+i*sin(3*pi/4))"', '"4*sqrt(2)*(cos(3*pi/4)+i*sin(3*pi/4))"'), ('"2*(cos(7*pi/6)+i*sin(7*pi/6))"', '"4*(cos(7*pi/6)+i*sin(7*pi/6))"'), ('"2*(cos(pi/2)+i*sin(pi/2))"', '"5*(cos(pi/2)+i*sin(pi/2))"')],
     '4.87': [('"\\\\sqrt2\\\\left(\\\\cos(\\\\pi/4)+i\\\\sin(\\\\pi/4)\\\\right)"', '"sqrt(2)*(cos(7*pi/4)+i*sin(7*pi/4))"'), ('"\\\\sqrt2\\\\left(\\\\cos(3\\\\pi/4)+i\\\\sin(3\\\\pi/4)\\\\right)"', '"4*(cos(2*pi/3)+i*sin(2*pi/3))"'), ('"2\\\\left(\\\\cos(7\\\\pi/6)+i\\\\sin(7\\\\pi/6)\\\\right)"', '"6*(cos(11*pi/6)+i*sin(11*pi/6))"'), ('"2\\\\left(\\\\cos(\\\\pi/2)+i\\\\sin(\\\\pi/2)\\\\right)"', '"6*(cos(pi)+i*sin(pi))"')],
     '4.114': [('"\\\\sqrt2(\\\\cos\\\\frac\\\\pi4+i\\\\sin\\\\frac\\\\pi4)"', '"5*sqrt(2)*(cos(pi/4)+i*sin(pi/4))"'), ('"2(\\\\cos\\\\frac{5\\\\pi}{6}+i\\\\sin\\\\frac{5\\\\pi}{6})"', '"6*(cos(5*pi/6)+i*sin(5*pi/6))"'), ('"2(\\\\cos\\\\frac{3\\\\pi}{2}+i\\\\sin\\\\frac{3\\\\pi}{2})"', '"7*(cos(3*pi/2)+i*sin(3*pi/2))"')],

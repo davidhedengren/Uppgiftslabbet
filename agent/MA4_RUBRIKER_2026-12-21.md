@@ -22,6 +22,8 @@ Arbetssättet är detsamma som i [Ma3c](MA3_RUBRIKER_2026-12-21.md).
 | Täthetsfunktioner och normalfördelning (`sannolikhetsfordelning`) | 67 | 2026-12-22 |
 | Polär form (`polar_form`) | 51 | 2026-12-22 |
 | Ekvationen zⁿ = w (`ekvationen_zn`) | 43 | 2026-12-22 |
+| Polynomdivision (`polynomdivision`) | 42 | 2026-12-22 |
+| Mängder i det komplexa talplanet (`avlasa_rita`) | 41 | 2026-12-22 |
 
 ## Fel och ändringar
 
@@ -70,7 +72,17 @@ Arbetssättet är detsamma som i [Ma3c](MA3_RUBRIKER_2026-12-21.md).
 - 4.207 hade formeln för multiplikation i polär form som första steg, fast uppgiften gäller absolutbelopp.
 - Svaren är prövade numeriskt: varje rot är insatt i sin ekvation och varje polär form är jämförd med talet i uppgiften (90 svar).
 
+### Rond 5, 2026-12-22
+
+- **Rättat:** 4.174 b) godkände bara resten som svar, fast frågan gällde hela divisionen. Alla tre delar rättas nu med kvot och rest, och det står i frågan.
+- **Rättat:** facit till 4.152 stämde inte med figuren. Figuren visar \(z_1=2+i\) och \(z_2=-1+2i\), men facit räknade med \(4+i\) och \(-1+3i\). Ledtråden till 4.97 gällde fel linje.
+- Uppställda divisioner finns nu som figur i facit till 4.16, 4.30, 4.141, 4.166, 4.172, 4.177, 4.182 och 4.266.
+- 4.06, 4.10, 4.18, 4.21 och 4.100 visade svaret i uppgiftens figur. Figuren finns nu i facit. 4.06, där mängden ska ritas, har ett tomt talplan.
+- 4.124 och 4.302 har nya figurer med skala och etiketter. 18 facit har en figur av mängden.
+- Dubbletter med nya tal: 4.16, 4.84, 4.95, 4.142, 4.165, 4.174, 4.183, 4.265 och 4.293 (polynomdivision), 4.18, 4.271, 4.272, 4.289, 4.306, 4.423, 4.426, 4.427 och 4.428 (talplanet).
+- Alla divisioner, kvoter, rester och delprodukter är prövade numeriskt (246 kontroller).
+
 ## Kvar att göra
 
-- 4.10, 4.21 och 4.31: figuren i uppgiften visar svaret. Den ska flyttas till facit när området görs. 4.124 har en siffra som krockar med punkten.
+- 4.31 och 4.38: figuren i uppgiften visar svaret. Den ska flyttas till facit när området görs.
 - 4.223–4.238 är 16 kort med samma fyra deluppgifter och olika tal.

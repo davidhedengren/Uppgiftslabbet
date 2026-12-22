@@ -111,8 +111,8 @@ test('kapitel 5: rätt facit på rätt kort', () => {
   assert.match(svar(Q['4.416'].s), /z=3\+4i/);
   assert.match(svar(Q['4.417'].s), /a\^2\+b\^2=\|z\|\^2/);
   assert.match(svar(Q['4.418'].s), /\(b\+4\)\+bi/);
-  assert.match(svar(Q['4.426'].s), /ligger utanför/);
-  assert.match(svar(Q['4.428'].s), /y=x/);
+  assert.match(svar(Q['4.426'].s), /tillhör området/);
+  assert.match(svar(Q['4.428'].s), /y=2x-3/);
   const samma = ['4.416', '4.417', '4.418', '4.425', '4.426', '4.428'].map((id) => Q[id].s);
   assert.equal(new Set(samma).size, samma.length);
 });

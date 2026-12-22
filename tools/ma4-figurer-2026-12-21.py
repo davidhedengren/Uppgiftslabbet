@@ -174,8 +174,10 @@ def normal(mu, sigma, a, b, orter=()):
     return ram(380, 204, f'Normalfördelningskurva med medelvärdet {tal(mu)}. Arean {gräns} är skuggad.', *ut)
 
 
-def talplan(R, punkter=(), cirkel=None, ytter=None, polygon=False, steg=1, namn='Komplext talplan'):
-    """Komplext talplan med lika skala. punkter: (x, y, etikett, plats) med plats h, v, u eller n."""
+def talplan(R, punkter=(), cirkel=None, ytter=None, polygon=False, steg=1, namn='Komplext talplan', former=(), text=()):
+    """Komplext talplan med lika skala. punkter: (x, y, etikett, plats) med plats h, v, hn eller vn.
+    former: ('cirkel', x, y, r), ('skiva', x, y, r, randen ingår), ('linje', punkt, riktning), ('stråle', punkt, riktning) och ('streck', p, q).
+    text: (x, y, etikett, färg)."""
     M, Q = 165, 142
     ytter = ytter or R + 1
 
@@ -184,7 +186,7 @@ def talplan(R, punkter=(), cirkel=None, ytter=None, polygon=False, steg=1, namn=
 
     def Y(y):
         return round(M + 6 - y / ytter * Q, 1)
-    ut = []
+    ut, siffror = [], []
     for i in range(-int(ytter / steg), int(ytter / steg) + 1):
         v = i * steg
         ut += [f'<line x1="{X(v)}" y1="{Y(-ytter)}" x2="{X(v)}" y2="{Y(ytter)}" stroke="#E2E6E7"/>', f'<line x1="{X(-ytter)}" y1="{Y(v)}" x2="{X(ytter)}" y2="{Y(v)}" stroke="#E2E6E7"/>']
@@ -195,11 +197,27 @@ def talplan(R, punkter=(), cirkel=None, ytter=None, polygon=False, steg=1, namn=
         if i:
             t = f'{i * steg:g}'.replace('-', '−')
             kant = bool(cirkel) and abs(i * steg) == R  # där cirkeln skär axeln flyttas siffran åt sidan
-            ut += [ord_(X(i * steg) - 9 * kant * (1 if i > 0 else -1), Y(0) + 15, t, storlek=12), ord_(X(0) - 11, Y(i * steg) + 4 + 11 * kant * (1 if i > 0 else -1), t, storlek=12)]
+            siffror += [ord_(X(i * steg) - 9 * kant * (1 if i > 0 else -1), Y(0) + 15, t, storlek=12), ord_(X(0) - 11, Y(i * steg) + 4 + 11 * kant * (1 if i > 0 else -1), t, storlek=12)]
     if cirkel:
         ut.append(f'<circle cx="{X(0)}" cy="{Y(0)}" r="{round(R / ytter * Q, 1)}" fill="none" stroke="{GRÅ}" stroke-width="1.5"' + (' stroke-dasharray="5 4"' if cirkel == 'streckad' else '') + '/>')
     if polygon:
         ut.append('<polygon points="' + ' '.join(f'{X(p[0])},{Y(p[1])}' for p in punkter) + '" fill="#2D70B3" fill-opacity="0.12" stroke="#2D70B3" stroke-width="1.5"/>')
+    for typ, *d in former:
+        if typ in ('cirkel', 'skiva'):
+            x, y, r = d[:3]
+            fyll = f'fill="{BLÅ}" fill-opacity="0.15"' if typ == 'skiva' else 'fill="none"'
+            ut.append(f'<circle cx="{X(x)}" cy="{Y(y)}" r="{round(r / ytter * Q, 1)}" {fyll} stroke="{BLÅ}" stroke-width="2.5"' + (' stroke-dasharray="6 5"' if typ == 'skiva' and not d[3] else '') + '/>')
+        elif typ == 'streck':
+            (x1, y1), (x2, y2) = d
+            ut.append(f'<line x1="{X(x1)}" y1="{Y(y1)}" x2="{X(x2)}" y2="{Y(y2)}" stroke="{GRÅ}" stroke-width="1.5" stroke-dasharray="5 4"/>')
+        else:
+            (x0, y0), (dx, dy) = d
+            kvoter = [(s * ytter - o) / v for o, v in ((x0, dx), (y0, dy)) if v for s in (-1, 1)]
+            fram, bak = min(k for k in kvoter if k > 0), 0 if typ == 'stråle' else max(k for k in kvoter if k < 0)
+            ut.append(f'<line x1="{X(x0 + bak * dx)}" y1="{Y(y0 + bak * dy)}" x2="{X(x0 + fram * dx)}" y2="{Y(y0 + fram * dy)}" stroke="{BLÅ if len(former) == 1 or typ == "linje" and former[0][0] == "streck" else RÖD}" stroke-width="2.5"/>')
+    ut += [s.replace('<text ', '<text paint-order="stroke" stroke="#fff" stroke-width="3" ') for s in siffror]  # vit kant där en linje korsar siffran
+    for x, y, t, farg in text:
+        ut.append(ord_(X(x), Y(y), t, storlek=13, farg=farg))
     for x, y, t, plats in punkter:
         ut.append(f'<circle cx="{X(x)}" cy="{Y(y)}" r="4.5" fill="{RÖD}"/>')
         if t:
@@ -216,6 +234,51 @@ def rotter(R, n, v0, etiketter=None, **k):
         x, y = R * cos(v), R * sin(v)
         p.append((x, y, (etiketter or [''] * n)[i], ('h' if x > -.01 else 'v') + ('n' if y < -.01 else '')))
     return talplan(R, p, True, **k)
+
+
+def uppstallning(T, N):
+    """Polynomdivision, uppställd med kvoten överst och nämnaren till höger. T och N: koefficienter från högsta graden."""
+    B, V = 58, 58
+    n, m = len(T) - 1, len(N) - 1
+    ex = {0: '', 1: 'x', 2: 'x²', 3: 'x³', 4: 'x⁴'}
+
+    def X(g):
+        return V + (n - g) * B
+
+    def term(c, g, forst):
+        tal = '' if abs(c) == 1 and g else f'{abs(c):g}'
+        return ('−' if forst else '− ') * (c < 0) + ('' if forst or c < 0 else '+ ') + tal + ex[g]
+
+    def rad(p, y, farg='#2B2527', noll=False, parentes=False):
+        """p: {grad: koefficient}"""
+        g = sorted((k for k in p if p[k] or noll), reverse=True)
+        ut = [ord_(X(k), y, term(p[k], k, k == g[0]), storlek=16, farg=farg) for k in g]
+        if parentes:
+            ut += [ord_(X(g[0]) - 27, y, '−(', storlek=16), ord_(X(g[-1]) + 23, y, ')', storlek=16)]
+        return ut
+    kvot, rest, y = {}, list(T), 62
+    ut = rad({n - i: c for i, c in enumerate(T)}, y, noll=True)
+    xh = X(0) + 32
+    ut += [f'<path d="M {V - 34} {y - 21} H {xh} V {y + 8} H {xh + 70}" fill="none" stroke="#2B2527" stroke-width="1.5"/>']
+    ut.append(ord_(xh + 36, y, ' '.join(term(c, m - i, i == 0) for i, c in enumerate(N) if c), storlek=16))
+    while len(rest) > m:
+        g = len(rest) - 1
+        q = rest[0] / N[0]
+        kvot[g - m] = q
+        y += 27
+        ut += rad({g - i: q * c for i, c in enumerate(N)}, y, farg=RÖD, parentes=True)
+        ut.append(f'<line x1="{X(g) - 34}" y1="{y + 8}" x2="{X(g - m) + 30}" y2="{y + 8}" stroke="{GRÅ}"/>')
+        rest = [a - q * b for a, b in zip(rest, list(N) + [0] * (g - m))][1:]
+        y += 27
+        d = {g - 1 - i: c for i, c in enumerate(rest[:m + 1])}
+        if len(rest) <= m:
+            sista = {k: c for k, c in d.items() if c} or {0: 0}
+            ut += rad(sista, y, noll=True)
+        else:
+            ut += rad(d, y, noll=True)
+    ut += rad(kvot, 34, farg=BLÅ)
+    namn = 'Uppställd polynomdivision: ' + ' '.join(term(c, n - i, i == 0) for i, c in enumerate(T) if c) + ' delat med ' + ' '.join(term(c, m - i, i == 0) for i, c in enumerate(N) if c)
+    return ram(int(xh + 84), y + 20, namn, *ut)
 
 
 F = Fraction
@@ -291,9 +354,42 @@ FACIT = {
     '4.52': rotter(2, 4, 45, ['z₁', 'z₂', 'z₃', 'z₄'], namn='Fyra lösningar på cirkeln med radien 2, en mitt i varje kvadrant'),
     '4.106': rotter(2, 5, 0, ['z₀', 'z₁', 'z₂', 'z₃', 'z₄'], polygon=True, namn='Fem rötter på cirkeln med radien 2. De bildar en regelbunden femhörning.'),
     '4.109': rotter(2, 3, -30, ['√3 − i', '2i', '−√3 − i'], ytter=3.4, namn='De tre rötterna √3 − i, 2i och −√3 − i på cirkeln med radien 2'),
+    # Polynomdivision
+    '4.16': uppstallning([1, 2, -11, -12], [1, -3]),
+    '4.30': uppstallning([2, -3, 0, 5, -4], [1, -2]),
+    '4.141': uppstallning([2, -3, -11, 12, 9], [1, 0, -3]),
+    '4.166': uppstallning([2, 3, -8, -12], [1, 2]),
+    '4.172': uppstallning([1, 2, -5, 1], [1, -2]),
+    '4.177': uppstallning([1, 0, -7, 6], [1, -1]),
+    '4.182': uppstallning([6, 1, -10, 4], [2, -1]),
+    '4.266': uppstallning([1, 0, 2, 5], [1, -1]),
+    # Mängder i det komplexa talplanet
+    '4.06': talplan(5, [(1, -1, '1 − i', 'hn')], former=[('cirkel', 1, -1, 3)], ytter=5, namn='Cirkel med centrum i 1 − i och radien 3'),
+    '4.10': talplan(6, [(2, 1, '2 + i', 'h'), (2 + 8 ** .5, 0, '', 'h'), (2 - 8 ** .5, 0, '', 'h')], former=[('cirkel', 2, 1, 3)], ytter=6, namn='Cirkel med centrum i 2 + i och radien 3. Den skär den reella axeln i två punkter.'),
+    '4.18': talplan(6, [(1, -2, '1 − 2i', 'hn'), (1 + 5 ** .5, 0, '', 'h'), (1 - 5 ** .5, 0, '', 'h')], former=[('cirkel', 1, -2, 3)], ytter=6, namn='Cirkel med centrum i 1 − 2i och radien 3. Den skär den reella axeln i två punkter.'),
+    '4.21': talplan(5, [(-1, 0, '', 'h'), (2, 0, '', 'h')], former=[('cirkel', -2, 0, 2)], ytter=5, namn='Cirkel med centrum i −2 och radien 2. Talen −1 och 2 är markerade.'),
+    '4.92': talplan(5, [(2, 0, '', 'h'), (2, 4, '2 + 4i', 'h')], former=[('streck', (2, 0), (2, 4)), ('linje', (0, 2), (1, 0))], ytter=5, namn='Den vågräta linjen y = 2 går genom mittpunkten på sträckan mellan 2 och 2 + 4i.'),
+    '4.100': talplan(4, [(-1, 0, '', 'h'), (1, 0, '', 'h')], former=[('cirkel', -5 / 3, 0, 4 / 3)], ytter=4, namn='Cirkel med centrum i −5/3 och radien 4/3. Talen −1 och 1 är markerade.'),
+    '4.151': talplan(5, former=[('linje', (0, 2), (1, 1))], ytter=5, namn='Den räta linjen y = x + 2'),
+    '4.152': talplan(5, former=[('linje', (0, -1), (1, 1))], ytter=5, namn='Den räta linjen y = x − 1'),
+    '4.153': talplan(5, former=[('linje', (0, 2), (1, 1))], ytter=5, namn='Den räta linjen y = x + 2'),
+    '4.154': talplan(4, [(1, 0, '', 'h')], former=[('cirkel', 1, 0, 2)], ytter=4, namn='Cirkel med centrum i 1 och radien 2'),
+    '4.155': talplan(6, [(0, -2, '', 'h')], former=[('cirkel', 0, -2, 3)], ytter=6, namn='Cirkel med centrum i −2i och radien 3'),
+    '4.164': talplan(4, [(1, 0, '', 'h'), (-3, 0, '', 'h')], former=[('linje', (-1, 0), (0, 1))], ytter=4, namn='Den lodräta linjen genom −1, mitt emellan −3 och 1'),
+    '4.220': talplan(6, [(2, 0, '', 'h')], former=[('cirkel', 2, 0, 3)], ytter=6, namn='Cirkel med centrum i 2 och radien 3'),
+    '4.272': talplan(5, [(1, 0, '', 'h'), (4, 0, '', 'h')], former=[('cirkel', 0, 0, 2)], ytter=5, namn='Cirkel med centrum i origo och radien 2. Talen 1 och 4 är markerade.'),
+    '4.282': talplan(4, former=[('linje', (2, 0), (0, 1))], ytter=4, namn='Den lodräta linjen genom 2 på den reella axeln'),
+    '4.283': talplan(6, [(-2, 1, '−2 + i', 'v')], former=[('skiva', -2, 1, 3, False)], ytter=6, namn='Skuggad cirkelskiva med centrum i −2 + i och radien 3. Randen är streckad.'),
+    '4.299': talplan(4, [(2, 0, '', 'h'), (0, -2, '', 'h')], former=[('streck', (2, 0), (0, -2)), ('linje', (0, 0), (1, -1))], ytter=4, namn='Linjen y = −x går vinkelrätt genom mitten av sträckan mellan 2 och −2i.'),
+    '4.426': talplan(6, [(-2, 0, '', 'h'), (0, 2, '2i', 'h')], former=[('skiva', -2, 0, 3, True)], ytter=6, namn='Skuggad cirkelskiva med centrum i −2 och radien 3. Punkten 2i ligger i området.'),
 }
 
 NYA = {
+    # 4.06 visade svaret. 4.289 var samma cirkel som i 4.97. 4.124 och 4.302 saknade skala
+    '4.06': talplan(5, ytter=5, namn='Tomt komplext talplan'),
+    '4.289': talplan(5, [(-1, -2, '', 'h')], former=[('cirkel', -1, -2, 2)], ytter=5, namn='Cirkel i det komplexa talplanet. Medelpunkten −1 − 2i är markerad och cirkeln går genom 1 − 2i.'),
+    '4.124': talplan(5, former=[('cirkel', 0, 0, 10 ** .5), ('stråle', (1, 0), (1, 1))], ytter=5, text=[(-3.2, 3, '|z| = √10', BLÅ), (3.2, 4.3, 'arg(z − 1) = π/4', RÖD)], namn='Cirkeln med absolutbeloppet roten ur 10 och en stråle som börjar i 1 och går snett uppåt åt höger med lutningen 1'),
+    '4.302': talplan(4, former=[('cirkel', 1, 0, 2), ('linje', (0, -1), (1, 1))], ytter=4, namn='Cirkel med centrum i 1 och radien 2 och linjen genom 1 och −i'),
     # Figuren visade lösningarna. Nu är det ett tomt talplan att markera i
     '4.19': talplan(2, cirkel='streckad', namn='Tomt komplext talplan med en streckad cirkel med radien 2'),
     '4.32': talplan(2, namn='Tomt komplext talplan'),
@@ -496,6 +592,25 @@ TEXT |= {
     '4.432': [(r'\(z^4=16\)', r'\(z^4=625\)')],
     '4.433': [(r'\(z^3=-8i\)', r'\(z^3=-27i\)')],
     '4.452': [(r'\(z=-3+3\sqrt3 i\)', r'\(z=5\sqrt3-5i\)')],
+    # Polynomdivision: x³−8, 2x³+3x²−8x−12, x²+5x+6 och x³−2x²−5x+6 fanns på två till fyra kort var
+    '4.16': [('x^3-2x^2-5x+6', 'x^3+2x^2-11x-12'), (r'\(x-1\)', r'\(x-3\)')],
+    '4.84': [('2x^3+3x^2-8x-12', '3x^3-4x^2-17x+6')],
+    '4.95': [(r'\frac{2x^3+3x^2-8x-12}{x+2}', r'\frac{4x^3-3x^2-13x+6}{x-2}')],
+    '4.142': [('(x^2+5x+6)/(x+2)', '(x^2+7x+12)/(x+3)'), ('(x^3-8)/(x-2)', '(x^3+4x^2-7x-10)/(x-2)')],
+    '4.165': [(r'\frac{x^2+5x+6}{x+2}', r'\frac{x^2+3x-10}{x+5}')],
+    '4.174': [(r'\frac{x^3-7x+6}{x-1}', r'\frac{x^3-13x+12}{x-3}'), ('Utför divisionerna.', 'Utför divisionerna och ange kvot och rest.')],
+    '4.183': [(r'\frac{2x^4-3x^3-11x^2+12x+9}{x^2-3}', r'\frac{3x^4+2x^3-5x^2+x-7}{x^2+1}')],
+    '4.265': [('(2x^3+x^2-8x-4)/(x+2)', '(2x^3-7x^2-5x+4)/(x-4)')],
+    '4.293': [('P(x)=x^3-4x^2+x+6', 'P(x)=x^3-3x^2-10x+24')],
+    # Cirklarna |z−2|=3, |z−(2+i)|=3 och |z−(2−i)|=3 och tre andra villkor fanns på två till tre kort var
+    '4.18': [('|z-(2+i)|=3', '|z-(1-2i)|=3')],
+    '4.271': [('|z-(2-i)|=3', '|z+3-2i|=4')],
+    '4.272': [('|z-2|=2|z+1|', '|z-4|=2|z-1|')],
+    '4.306': [('Komplexa talet', 'Det komplexa talet'), ('|z|=2', '|z|=4'), ('|z+3|', '|z-3i|')],
+    '4.423': [('|z-2|=3', '|z+4|=2')],
+    '4.426': [(r'Beskriv området \(|z-1|≤2\) och avgör om punkten 2+2i tillhör', r'Beskriv området \(|z+2|\le3\) och avgör om punkten \(2i\) tillhör')],
+    '4.427': [('|z|=5', '|z|=13'), (r'\operatorname{Re}z=3', r'\operatorname{Re}z=5')],
+    '4.428': [('som har lika långt till 2 och 2i är', r'som ligger lika långt från \(4\) som från \(2i\) är')],
     # Samma uppgift som 2.101
     '2.454': [(r'\(\sqrt{1+x^2}\) till \(1/(2\sqrt{1+x^2})\). Förklara exakt vilket', r'\((x^2+3)^5\) till \(5(x^2+3)^4\). Förklara vilket')],
     '2.417': [(r'f\prime(0)', "f'(0)")],
@@ -508,7 +623,7 @@ TEXT |= {
 
 
 # Ändringar som bara gäller delkortens frågor i Kunskapsgymmet, där ett tidigare resultat är givet
-UTAN_FIGUR = ['4.13', '4.106', '4.109']  # figuren visade svaret och finns nu i lösningen
+UTAN_FIGUR = ['4.10', '4.13', '4.18', '4.21', '4.100', '4.106', '4.109']  # figuren visade svaret och finns nu i lösningen
 
 # Inledningar till delkorten som inte stämde med uppgiften
 INTRO = {'1.44': r'<p>Ange den horisontella fasförskjutningen jämfört med grundfunktionen.</p>'}  # c) är en cosinusfunktion
@@ -543,6 +658,8 @@ def main():
         q = k.kopia(uid)
         q['t'] = re.sub(r'\s*<span class="fig">\s*<svg.*?</svg>\s*</span>', '', q['t'], count=1, flags=re.S)
         assert '<svg' not in q['t'], uid
+        if q.get('spelIntro'):
+            q['spelIntro'] = re.sub(r'\s*<span class="fig">\s*<svg.*?</svg>\s*</span>', '', q['spelIntro'], flags=re.S)
         k.byt(q)
     for uid, byten in DELTEXT.items():
         q = k.kopia(uid)
