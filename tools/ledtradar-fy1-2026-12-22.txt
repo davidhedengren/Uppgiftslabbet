@@ -1,0 +1,604 @@
+## 3.369
+? Vilka storheter är kända i varje del? Vilket samband innehåller dem och den du söker?
+?a Hur många m/s ändras farten? Hur mycket ändras den varje sekund?
+?b Vilken medelfart har bilen under inbromsningen?
+?c Tiden är inte känd. Vilket samband klarar sig utan den?
+?d Accelerationen är inte känd. Hur hör sträckan ihop med medelfarten?
+## 3.370
+? Vilka storheter är kända i varje del? Vilket samband innehåller dem och den du söker?
+?a Tiden är inte känd. Vilket samband klarar sig utan den?
+?b Vilken medelfart har elektronerna under fartökningen?
+?c Vad är farten i m/s? Tiden är inte känd, så vilket samband passar?
+## 3.372
+? Vilken fart har bilen i början och i slutet av inbromsningen?
+?a Vilken medelfart har bilen under inbromsningen?
+?b Vilken fart har bilen när den når övergångsstället? Vilket samband klarar sig utan tiden?
+## 3.373
+? Vilka storheter är kända i varje del? Vilket samband innehåller dem och den du söker?
+?a Vilken medelfart har Kalle? Hur hör den ihop med farten längst ner?
+?b Hur många m/s ändras farten? Hur mycket ändras den varje sekund?
+?c Hur lång tid tar fartökningen? Vilken medelfart har bilen under tiden?
+## 3.374
+? Hur långt hinner cyklisten under accelerationen? Hur långt är det kvar sedan?
+?a Hur mycket ökar farten varje sekund?
+## 3.375
+? Vilken fart har bilen när den börjar bromsa? Dela upp rörelsen i två delar.
+?a Hur mycket ökar farten på 6,2 s? Vilken fart hade bilen från början?
+## 3.376
+? Hur beror stopptiden på farten? Hur beror bromssträckan på den?
+?a Hur ändras stopptiden om farten blir dubbelt så stor?
+?b Hur ändras bromssträckan om farten blir dubbelt så stor?
+## 3.377
+? Vad är farten i m/s? Vilka andra storheter är kända?
+?a Vad är farten i m/s? Hur mycket ökar farten varje sekund?
+?b Vilket samband mellan fart och sträcka klarar sig utan tiden?
+?c Vilken fart har planet i början och i slutet av landningen?
+## 3.379
+? Vilken fart har bollen när den har stannat? Vilket samband klarar sig utan tiden?
+?a Vilken fart har bollen i slutet? Vilket samband klarar sig utan tiden?
+?b Hur långt har bollen rullat när den når hålet? Vilket samband klarar sig utan tiden?
+## 3.380
+? Vilka storheter är kända i varje del? Vilket samband innehåller dem och den du söker?
+?a Hur mycket minskar farten på 11 s?
+?b Hur långt hade bilen kommit utan att bromsa? Hur mycket kortare blir sträckan?
+?c Tiden är inte känd. Vilket samband klarar sig utan den?
+?d Vilken medelfart har bilen mellan A och B?
+## 3.381
+? Vilka storheter är kända i varje del? Vilket samband innehåller dem och den du söker?
+?a Hur mycket ska farten minska? Hur mycket minskar den varje sekund?
+?b Hur långt hade tåget kommit på 3,5 s utan att bromsa?
+?c Tiden är inte känd. Vilket samband klarar sig utan den?
+?d Vilken medelfart har tåget mellan A och B?
+## 3.382
+? Vilka storheter är kända i varje del? Vilket samband innehåller dem och den du söker?
+?a Vilken medelfart har motorcykeln? Vilken fart hade den då i A?
+?b Hur stor del av sträckan beror på accelerationen? Vad är kvar?
+?c Tiden är inte känd. Vilket samband klarar sig utan den?
+?d Vilken medelfart har motorcykeln mellan A och B?
+## 3.383
+? Vilka storheter är kända i varje del? Vilket samband innehåller dem och den du söker?
+?c Tiden är inte känd. Vilket samband klarar sig utan den?
+?d Vilken medelfart har bilen mellan A och B?
+## 3.384
+? Vilka storheter är kända i varje del? Vilket samband innehåller dem och den du söker?
+?a Hur långt hade tåget kommit på 6,0 s med konstant fart?
+?b Tiden är inte känd. Vilket samband klarar sig utan den?
+?c Tiden är inte känd. Vilket samband klarar sig utan den?
+?d Vilken medelfart har tåget? Vilken fart hade det då i A?
+## 3.385
+? Vilka hastigheter kan partikeln ha i A? Kan den röra sig bakåt där?
+## 3.386
+? Vilka storheter är kända på varje sträcka? Accelerationen är densamma hela vägen.
+?a Hur lång är hela sträckan AC? Hur långt hade bilen kommit med konstant fart?
+?b Vilken acceleration har bilen? Vilket samband klarar sig utan tiden?
+?d Vilken acceleration har den andra bilen? Hur många m/s ökar farten?
+## 3.387
+? Vilken fart har bilen i B? Räkna på de två delsträckorna var för sig.
+?a Tiden är inte känd. Vilket samband klarar sig utan den?
+?b Vilken fart har bilen i B? Hur långt hade den kommit på 45 s med den farten?
+## 3.388
+? Vilken medelfart har bilen från A till B? Vad är accelerationen?
+?a Vilken medelfart har bilen från A till B?
+## 3.389
+? Hur kan läget skrivas för var och en av dem? När är de på samma plats?
+## 3.390
+? Hur långt springer hästarna, och hur lång tid tar det?
+?b Hur lång tid tar det för Pålle att nå målet? Vilken medelfart måste Grålle ha?
+## 3.391
+? Hur långt hinner varje bil? Hur stor ska skillnaden vara när de krockar?
+## 3.392
+? Vilken fart har föremålet när det släpps? Vilken storhet är okänd i varje del?
+?a Hur beror fallsträckan på tiden?
+?b Hur beror fallsträckan på tiden? Vilken storhet är okänd?
+?c Tiden är inte känd. Hur hör farten ihop med höjden?
+?d Hur beror fallsträckan på tiden? Vilken storhet är okänd?
+## 3.393
+? Hur stor är tyngdaccelerationen? Hur beror fallsträckan på tiden?
+?a Hur stor är tyngdaccelerationen på månen? Hur beror fallsträckan på tiden?
+?b Hur stor är tyngdaccelerationen på månen? Hur hör farten ihop med höjden?
+?c Hur beror fallsträckan på tiden? Vilken storhet är okänd?
+## 3.394
+? Hur beror fallsträckan på tiden? Hur beror farten på tiden?
+?a Hur beror fallsträckan på tiden?
+?b Hur mycket ökar farten varje sekund i fallet?
+?c Faller stenen första eller andra halvan snabbast? Hur beror sträckan på tiden?
+## 3.395
+? Vad är farten i m/s? Hur hör farten ihop med fallhöjden?
+?a Vad är farten i m/s? Hur hör den ihop med fallhöjden?
+?b Hur ändras fartens kvadrat när höjden blir dubbelt så stor?
+?c Hur ändras fartens kvadrat när farten blir dubbelt så stor?
+## 3.397
+? Vilken riktning har tyngdaccelerationen jämfört med hastigheten från början?
+?a Hur långt hade simhopparen kommit utan tyngdkraft? Hur mycket drar tyngdkraften ner läget?
+?b Hur mycket ändras hastigheten varje sekund? Åt vilket håll?
+?c Kan läget vara negativt? Vad betyder det?
+## 3.398
+? Vilken hastighet har ett föremål i högsta punkten? Hur lång tid tar vägen upp jämfört med vägen ner?
+?a Vilken hastighet har katten i högsta punkten?
+## 3.399
+? Stenen är på samma höjd två gånger. Vilken av tiderna hör till vägen upp?
+## 3.400
+? Var ligger marken om läget räknas från taket? Vilken hastighet har bollen i högsta punkten?
+?c Var ligger marken om läget räknas från taket? Vilket samband klarar sig utan tiden?
+## 3.401
+? Vilket läge har föremålet när det når marken? Vad är känt om farten?
+## 3.402
+?a Hur långt hade bollen kommit utan tyngdkraft? Hur mycket drar tyngdkraften ner läget?
+## 3.404
+?b Vilken fart har stenen när den passerar balkongen på väg ner?
+## 3.407
+? Hur skiljer sig falltiderna åt? Hur långt har föremålen kommit när de når marken?
+## 3.408
+?b Vilken riktning har hastigheten vid landningen? Hur mycket har den ändrats på 8,00 s?
+## 4.559
+?c Hur mycket ökar farten varje sekund?
+## 4.572
+?a Vilken fart har systemet från början? Hur beror sträckan då på tiden?
+## 4.630
+? Hur stor del av tyngdkraften på lådan verkar längs planet? Vad ska den vara lika stor som?
+## 4.655
+?a Tiden är inte känd. Vilket samband klarar sig utan den?
+## 4.675
+?a Vilken lag kopplar ihop kraft, massa och acceleration?
+?b Vilken lag kopplar ihop kraft, massa och acceleration?
+## 4.676
+?a Hur stor acceleration ger kraften varje kilogram av föremålet?
+?c Hur skriver du kraften i grundpotensform? Vad ska den delas med?
+## 4.677
+?a Hur många newton är 34,0 kN? Vilken storhet är okänd?
+?b Vilken lag kopplar ihop kraft, massa och acceleration? Vilken storhet är okänd?
+?d Vilken lag kopplar ihop kraft, massa och acceleration? Vilken storhet är okänd?
+## 4.678
+?a Vilken lag kopplar ihop kraft, massa och acceleration?
+?b Vilken acceleration har Pelle? Vilken fart hade han från början?
+## 4.679
+?a Vilken lag kopplar ihop kraft, massa och acceleration?
+?b Vilken acceleration har cyklisten? Vilken fart hade cyklisten från början?
+## 4.680
+?a Vilken kraft bromsar slalomåkaren? Hur hör den ihop med accelerationen?
+?b Hur stor är retardationen? Vilket samband klarar sig utan tiden?
+## 4.681
+?a Vad är massan i kilogram? Hur hör den ihop med kraften och accelerationen?
+?b Hur stor acceleration får bollen? Hur länge varar sparken?
+## 4.682
+?b Hur många m/s ökar farten? Hur mycket blir det varje sekund?
+?c Hur stor är accelerationen? Hur hör den ihop med kraften?
+## 4.683
+?b Hur lång tid tar inbromsningen? Hur mycket minskar farten under tiden?
+?c Hur stor är retardationen? Hur hör den ihop med kraften?
+## 4.684
+?a Vad är farten i m/s? Vilket samband klarar sig utan tiden?
+?b Hur stor är retardationen? Hur hör den ihop med kraften?
+## 4.685
+?a Hur stor kraft ger de två motorerna tillsammans?
+?b Vilken fart hade planet från början? Hur mycket ökar den varje sekund?
+?c Vilken fart hade planet från början? Hur beror sträckan då på tiden?
+## 4.686
+?b Hur många m/s ökar farten? Hur mycket blir det varje sekund?
+?c Hur stor är accelerationen? Hur hör den ihop med kraften?
+## 4.687
+?a Vad är massan i kilogram? Hur hör den ihop med kraften och retardationen?
+?c Hur stor är retardationen? Vilket samband klarar sig utan tiden?
+## 4.689
+?a Vilken massa har en proton? Hur hör den ihop med kraften och accelerationen?
+?b Vilken fart hade protonen från början? Hur beror sträckan då på tiden?
+?c Hur länge accelereras protonen? Hur mycket ökar farten varje sekund?
+## 4.691
+?a Vad är planets massa i kilogram? Hur hör den ihop med kraften och accelerationen?
+?b Vilken acceleration har piloten jämfört med planet?
+## 4.694
+? Hur stor acceleration får sonden? Vad är 120 km/h i m/s?
+## 4.695
+? Hur stor är accelerationen? Tiden är inte känd, så vilket samband passar?
+## 4.696
+? Hur stor är accelerationen? Tiden är inte känd, så vilket samband passar?
+## 4.697
+? Hur stor är accelerationen? Tiden är inte känd, så vilket samband passar?
+## 4.698
+? På hur lång sträcka stannar bollen? Hur stor blir då accelerationen?
+## 4.699
+? Hur stor acceleration ger kraften? Vad är farten i m/s?
+## 4.700
+? Hur stor är retardationen i m/s²?
+?a Hur stor är retardationen i m/s²? Hur hör den ihop med kraften?
+?b Vad är farten i m/s? Vilket samband klarar sig utan tiden?
+## 4.703
+? Vilket av föremålen är svårast att accelerera? Hur beror massan på accelerationen när kraften är lika?
+## 4.704
+? Hur beror accelerationen på kraften? Hur beror den på massan?
+?a Hur beror accelerationen på kraften?
+?b Är det lättare eller svårare att accelerera ett föremål med mindre massa?
+?c Vad händer med kvoten mellan kraft och massa när båda halveras?
+?d Hur påverkar var och en av ändringarna accelerationen?
+## 4.705
+? Hur beror kraften på massan? Hur beror den på accelerationen?
+?a Hur beror kraften på massan?
+?b Hur beror kraften på accelerationen?
+?c Hur påverkar var och en av ändringarna kraften?
+?d Hur påverkar var och en av ändringarna kraften?
+## 4.711
+?a Hur stor resulterande kraft behövs? Hur mycket av den ger Kalle?
+## 4.712
+?a Hur stor ska den resulterande kraften vara? Hur mycket av den ger \(F_1\)?
+?b Åt vilket håll ska den resulterande kraften verka? Hur stor ska den vara?
+?c Hur stor är den resulterande kraften när accelerationen är noll?
+## 4.715
+?a Hur hör tyngdkraften ihop med massan?
+## 4.716
+? Hur stor resulterande kraft behövs? Vilka krafter bromsar bilen?
+?a Vad är massan i kilogram? Hur hör den ihop med accelerationen?
+## 4.717
+?a Vad är massan i kilogram? Hur hör den ihop med retardationen?
+## 4.718
+?b Hur stor är den resulterande kraften? Hur mycket mindre är den än tyngdkraften?
+## 4.719
+?a Hur stor del av tyngden är kvar som resulterande kraft?
+## 4.720
+? Vilken av krafterna är störst i varje fall? Hur stor är skillnaden?
+?a Vilken kraft är störst när hopparen accelererar nedåt? Hur stor är skillnaden?
+?b Hur stor är den resulterande kraften när farten är konstant?
+## 4.724
+?b Vilken acceleration har brandmannen? Vilket samband klarar sig utan tiden?
+?c Vilken fart har brandmannen vid golvet? På hur lång sträcka bromsas den bort?
+## 4.726
+? Hur stor acceleration ger kraften? Hur mycket ökar farten varje sekund?
+## 4.727
+? Vad är farten i m/s? Vilken acceleration har planet och piloten?
+## 4.729
+?b Hur stor är retardationen? Vilken storhet är okänd när kraften är given?
+## 4.732
+?a Hur stor är retardationen? Vilket samband klarar sig utan tiden?
+## 4.733
+?a Hur stor acceleration har vagnen om den startar från stillastående?
+## 5.473
+? Vilka två sorters energi ingår i den mekaniska energin?
+?a Vilka två sorters energi har hopparen?
+?b Vilken av pilens energier är redan given? Vilken saknas?
+## 5.474
+? Vilka två sorters energi har bollen? Vad händer med summan när luftmotståndet är noll?
+?a Vilka två sorters energi har bollen?
+## 5.475
+? Vilken energi har stenen i starten? Vad blir den till när stenen faller?
+?a Hur beror lägesenergin på höjden?
+?b Vad har lägesenergin blivit när stenen når marken?
+## 5.476
+? Vilken energi har föremålet längst ner och högst upp?
+?a Vad är massan i kilogram? Hur beror rörelseenergin på farten?
+?b Vad har rörelseenergin blivit när raketen vänder?
+?c Vilken energi har bollen högst upp? Vad var den när bollen kastades?
+## 5.477
+? Vilken energi har föremålet längst ner och högst upp?
+?a Vad har lägesenergin blivit när hammaren når marken?
+?b Vad har rörelseenergin blivit när pilen vänder?
+?c Vad har rörelseenergin blivit när loppan är högst upp?
+## 5.479
+? Hur mycket av rörelseenergin blir lägesenergi? Behövs massan?
+## 5.480
+? Vilka energier har simhopparen från början? Vad händer med summan?
+?a Hur långt har hon fallit? Vad har lägesenergin blivit?
+?b Hur långt har hon fallit? Vad har lägesenergin blivit?
+## 5.481
+? Vilka energier finns i början och i slutet? Behövs massan?
+?b Vad har rörelseenergin blivit när vikten vänder?
+## 5.482
+? Vilka energier har hopparen vid avstampet? Vad händer med summan?
+?a Hur mycket har rörelseenergin minskat i högsta läget? Vad har den blivit?
+?b Hur mycket lägre är tyngdpunkten vid landningen än vid avstampet?
+## 5.483
+? Vilka energier finns i början? Hur mycket har bytt form?
+?c Hur mycket har rörelseenergin minskat i högsta läget? Vad har den blivit?
+## 5.484
+? Vilka energier har kulan 0,60 m över sitt lägsta läge?
+?a Vilka energier har kulan 0,60 m över sitt lägsta läge? Vad blir de längst ner?
+## 5.485
+? Hur mycket lägesenergi har vattnet när det lämnar slangen? Vad blir den till?
+## 5.487
+? Hur mycket högre än det lägsta läget är kulan i starten? Rita en rätvinklig triangel.
+## 5.495
+?c Hur hör den energi som friktionen tar bort ihop med sträckan?
+## 5.503
+? Hur beror rörelseenergin på massan och på farten?
+?a Hur beror rörelseenergin på massan och på farten?
+?c Vad är farten i m/s? Hur beror rörelseenergin på den?
+## 5.504
+? Hur beror rörelseenergin på massan och på farten? Vilken storhet är okänd?
+?a Vad är massan i kilogram? Vilken storhet är okänd i rörelseenergin?
+?b Vilken storhet är okänd i rörelseenergin?
+?c Hur många gånger lättare är bilen? Vad betyder det för fartens kvadrat?
+## 5.505
+? Hur beror rörelseenergin på farten?
+?a Vilken storhet är okänd i rörelseenergin?
+?b Vad händer med fartens kvadrat när farten fördubblas?
+?c Vad händer med fartens kvadrat när farten halveras?
+## 5.507
+? Hur kan de två rörelseenergierna skrivas i en ekvation? Vilken kvot söks?
+## 5.508
+? Hur kan villkoren skrivas som två ekvationer? Vad händer med massan i dem?
+## 5.511
+?a Vad är farten i m/s? Vad blir arbetet till?
+?b Hur hör arbetet ihop med kraften och sträckan?
+?c Hur stor kraft ger motorerna tillsammans? Hur hör den ihop med arbetet?
+?d Hur beror lägesenergin på höjden?
+## 5.512
+? Hur stort arbete uträttar kraften? Vad blir det till?
+## 5.513
+?a Hur stor är rörelseenergin före och efter fartökningen?
+?b Hur stor är rörelseenergin före och efter fartökningen?
+## 5.544
+?a Hur stor kraft framåt behövs när farten är konstant? Hur hör den ihop med effekten?
+## 5.548
+?a Hur stor är motorns kraft vid den farten? Vilka krafter bromsar bilen?
+## 5.551
+? Vad betyder effekt? Hur många sekunder tar det?
+## 5.552
+? Hur stort arbete krävs för lyftet? Hur hör det ihop med effekten och tiden?
+## 5.555
+? Hur stort arbete uträttas, och på hur lång tid? Hur många watt är en hästkraft?
+## 5.556
+?a Hur många watt är 1,0 kW? Hur länge räcker energin med 40 W?
+?c Hur många joule är 1,0 kWh? Hur beror lägesenergin på höjden?
+?d Hur många joule är 1,0 kWh? Hur beror rörelseenergin på farten?
+## 5.558
+? Hur mycket ökar rörelseenergin, och på hur lång tid?
+## 5.559
+? Hur stort arbete krävs för lyftet? Hur hör det ihop med effekten och tiden?
+?a Hur stort arbete krävs för lyftet? Hur mycket uträttar motorn varje sekund?
+?b Hur många watt är en hästkraft? Hur mycket ökar lägesenergin?
+?c Hur mycket ökar vattnets lägesenergi varje minut? Hur många sekunder är det?
+?d Hur mycket ökar skidåkarnas lägesenergi varje timme? Hur många sekunder är det?
+## 5.560
+? Hur mycket energi ger motorn på 4,2 s? Vad blir den till?
+## 5.561
+? Hur många joule är en kalori? Hur många sekunder är ett dygn?
+## 5.564
+? Vilka energier ökar när hissen åker uppåt? Vilka ökar när farten är konstant?
+## 5.565
+? Vilka energier ökar i varje fall? Hur många watt är en hästkraft?
+## 5.588
+? Vilken effekt är nyttig, och vilken tar maskinen emot?
+?a Vilken effekt är nyttig? Är den tillförda effekten större eller mindre?
+?b Vilken effekt är nyttig, och vilken är tillförd?
+?c Vilken effekt är nyttig? Är den tillförda effekten större eller mindre?
+## 5.590
+? Vilken energi eller effekt är nyttig, och vilken är tillförd?
+?a Hur stor area har solcellen i m²? Hur stor effekt träffar den?
+## 5.591
+? Hur många timmar om året är vindkraftverket igång?
+?a Hur många timmar om året är vindkraftverket igång? Hur hör energin ihop med effekten?
+## 5.592
+? Hur mycket energi blir lägesenergi? Är den tillförda energin större eller mindre?
+?a Hur mycket ökar hissens lägesenergi varje sekund? Är den tillförda effekten större eller mindre?
+?b Hur mycket ökar brandmannens lägesenergi varje sekund? Hur stor del av effekten är det?
+?c Hur stor del av effekten går till lyftet? Hur mycket ökar lägesenergin?
+?d Hur stor effekt går till lyftet? Hur hör den ihop med kraften och farten?
+## 5.594
+? Vilken massa har vattnet? Hur mycket ökar dess lägesenergi?
+## 5.595
+? Vilken massa har vattnet som passerar? Hur mycket lägesenergi förlorar det?
+## 5.598
+?a Hur mycket av bensinens energi blir arbete? Hur hör arbetet ihop med kraften och sträckan?
+## 5.600
+? Vilken energi är nyttig, och vilken är tillförd? Har de samma enhet?
+## 3.96
+?a Hur många centimeter är en meter?
+## 2.291
+? Hur hör sträcka, fart och tid ihop? Har de enheter som passar ihop?
+?b Hur många kilometer är 2,5 mil? Vilken enhet får tiden?
+?c Hur många kilometer är 2,5 mil? Vilken enhet får tiden?
+?d Hur många kilometer är 2,5 mil? Vilken enhet får tiden?
+## 2.292
+? Hur långt har ljudet eller ljuset gått på den givna tiden?
+?a Vilken fart har ljudet i luft? Hur långt hinner det?
+?b Hur många meter och sekunder är det?
+## 2.293
+? Hur många minuter tar resan? Hur stor del av en timme är det?
+?a Hur många minuter tar resan? Hur stor del av en timme är det?
+?b Vilken fart har Johan? Vilken enhet får tiden?
+## 2.294
+? Hur hör sträcka, fart och tid ihop? Har de enheter som passar ihop?
+## 2.295
+? Hur lång tid tar Annas cykeltur? Hur mycket kortare tid tar Stinas?
+?a Hur stor del av en timme tar Annas cykeltur?
+## 2.298
+? Hur många gånger 100 m är ett maraton?
+## 2.299
+? Hur lång är varje del av sträckan? Hur många sekunder tar den?
+?a Hur många sekunder tar varje del? Hur lång blir den?
+?b Hur lång är vägen tillbaka? Hur många sekunder tar den?
+## 2.300
+? Hur lång tid behöver var och en av dem för 400 m?
+## 2.305
+? Hur lång tid har var och en på sig? Hur långt hinner de då?
+## 2.306
+?c Hur länge har Olle kört? Hur långt hinner han på den tiden?
+## 2.308
+? Hur lång tid tar varje del av vägen?
+?a Hur lång tid tar vägen till sargen? Hur lång tid tar vägen tillbaka?
+## 2.312
+? Hur långt går pulsen fram och tillbaka jämfört med rörets längd?
+## 2.314
+? Hur lång tid behöver var och en av dem?
+## 2.346
+? Hur många meter är en kilometer? Hur många sekunder är en timme?
+## 4.578
+?c Hur stor är friktionskraften jämfört med normalkraften?
+## 4.579
+?c Hur stor är friktionskraften jämfört med normalkraften?
+## 4.580
+?a Hur stor är normalkraften när planet lutar?
+## 4.582
+?c Vilka krafter längs planet ska vara lika stora vid konstant fart?
+## 4.583
+?b Hur stor är normalkraften? Hur stor är friktionskraften jämfört med den?
+## 4.585
+?a Hur stor del av tyngdkraften verkar längs backen?
+?c Vilka krafter längs backen ska vara lika stora vid konstant fart?
+## 4.586
+?a Hur stor del av tyngdkraften verkar längs backen? Vilken storhet är okänd?
+## 4.589
+? Vilka krafter verkar längs planet? Hur stor är normalkraften?
+## 4.592
+? Vilka krafter längs underlaget är precis lika stora när patienten börjar glida?
+## 4.607
+? Vilken acceleration får skidåkaren? Hur beror sträckan på tiden från stillastående?
+## 4.608
+? Vilken acceleration får tvålen? Hur beror sträckan på tiden från stillastående?
+## 4.612
+? Vilken acceleration får klossen i varje fall? Vilket samband klarar sig utan tiden?
+?a Vilken acceleration får klossen? Vilket samband klarar sig utan tiden?
+## 4.618
+? Hur stor är backens lutning? Vilka krafter bromsar Arnold?
+## 4.624
+?a Vilken del av tyngdkraften verkar vinkelrätt mot backen?
+?b Hur stor del av tyngdkraften verkar längs backen?
+## 4.625
+?b Vilken kraft verkar längs backen när repet har gått av?
+## 4.633
+? Hur stor del av tyngdkraften verkar längs backen? Vilken acceleration ger den?
+?a Vilken acceleration får Oskar? Hur beror sträckan på tiden från stillastående?
+?b Vilken acceleration får Oskar? Vilket samband klarar sig utan tiden?
+## 4.635
+? Vilken acceleration har Johan i varje backe? Hur hör den ihop med lutningen?
+## 4.735
+?a Vad händer med gravitationskraften när avståndet ökar? Hur beror den på massorna?
+?b Vad är avståndet i meter? Hur beror gravitationskraften på det?
+?c Vad är rymdskeppets massa i kilogram? Hur beror gravitationskraften på massorna?
+## 4.736
+?a Hur beror gravitationskraften på massorna och på avståndet?
+?b Vilka massor har protonen och elektronen?
+## 4.737
+? Hur beror gravitationskraften på avståndet? Vilken storhet är okänd?
+## 4.742
+? Vad är radien i meter? Hur beror tyngdaccelerationen på massan och på radien?
+## 4.743
+?a Hur långt är det från jordytan till jordens centrum?
+## 4.747
+?a Hur beror gravitationskraften på massorna?
+?b Hur beror gravitationskraften på avståndet?
+## 4.749
+?b Hur beror fallsträckan på tiden? Vilken storhet är okänd?
+?c Hur stor är tyngdaccelerationen på asteroiden? Hur beror fallsträckan på tiden?
+## 4.751
+? Hur ändras tyngden när massan ändras? Hur ändras den när radien ändras?
+?a Hur beror tyngden på planetens massa?
+?b Vad händer med radien i kvadrat när radien fördubblas?
+?c Vad händer med radien i kvadrat när radien fördubblas?
+?d Vad händer med radien i kvadrat när radien halveras?
+?e Hur påverkar var och en av ändringarna tyngden?
+## 4.752
+? Hur stor är tyngdaccelerationen på Mars? Vad är lika för de två hoppen?
+## 4.518
+? Hur stor är normalkraften på ett horisontellt underlag? Vilken storhet är okänd?
+## 4.519
+? Hur stor är friktionskraften när farten är konstant? Hur beror den på normalkraften?
+?b Hur ändras normalkraften när massan fördubblas?
+## 4.520
+? Hur stor är normalkraften? Hur stor blir friktionskraften precis innan kylskåpet glider?
+## 4.521
+? Hur stor är friktionskraften precis när spisen börjar glida? Hur stor är normalkraften?
+## 4.522
+? Hur många gånger tyngre blir lådan? Vad betyder det för friktionskraften?
+## 4.526
+?a Hur stor är friktionskraften när farten är konstant? Hur stor är normalkraften?
+?b Hur stor är normalkraften? Hur stor ska dragkraften vara när farten är konstant?
+?c Hur stor är friktionskraften när farten är konstant? Vilken storhet är okänd?
+## 4.530
+?b Hur stor är friktionskraften jämfört med normalkraften?
+## 4.532
+? Hur stor retardation ger friktionen? Vilket samband klarar sig utan tiden?
+## 4.533
+? Hur stor är retardationen? Vilken kraft ger den?
+## 4.536
+?a Tiden är inte känd. Vilket samband klarar sig utan den?
+?b Vilken kraft bromsar pulkan? Behövs massan?
+## 4.537
+? Hur stor retardation ger friktionen? Hur beror bromssträckan på farten?
+## 4.538
+? Hur stor retardation ger friktionen? Vilket samband klarar sig utan tiden?
+## 4.545
+?a Vilka krafter verkar lodrätt på blocket?
+## 5.368
+? Hur hör impulsen ihop med kraften och tiden?
+?a Hur hör impulsen ihop med kraften och tiden?
+?b Hur hör impulsen ihop med kraften och tiden? Vilken storhet är okänd?
+## 5.370
+? Hur stor impuls får bilen? Vad blir den till?
+## 5.371
+? Hur mycket ändras pråmens rörelsemängd? Hur hör det ihop med kraften och tiden?
+?c Hur stor rörelsemängd ska tas bort? Hur många sekunder tar det?
+## 5.381
+?b Hur stor är ändringen av rörelsemängden? Hur lång tid tar den?
+## 5.384
+?b Hur stor impuls får bollen? Hur lång tid tar det?
+## 5.388
+? Hur mycket ändrar impulsen farten? Åt vilket håll?
+## 5.398
+?a Hur många sekunder är 20 ms? Hur hör impulsen ihop med kraften?
+## 5.809
+? Hur mycket ändras bollens rörelsemängd? Hur många sekunder är 0,50 ms?
+## 5.497
+? Hur beror lägesenergin på massan och på höjden?
+?a Hur beror lägesenergin på massan och på höjden?
+?b Hur stor massa har faten tillsammans?
+?c Vad är lägesenergin i joule? Vilken storhet är okänd?
+?d Hur många meter högre upp kommer cyklisten?
+## 5.498
+? Hur många joule är en kalori? Hur beror lyftarbetet på höjden?
+## 5.500
+? Hur stor är höjdskillnaden? Rita en rätvinklig triangel.
+## 5.501
+?a Hur beror lägesenergin på massan och på höjden?
+## 5.525
+? Hur beror lyftarbetet på massan och på höjden? Vilken storhet är okänd?
+## 5.529
+? Hur stor del av kraften verkar i rörelsens riktning?
+## 5.535
+? Hur beror arbetet på hur långt fjädern är utdragen? Är den spänd redan från början?
+## 4.636
+?b Vilken kraft är störst när lådan accelererar uppåt? Hur stor är skillnaden?
+## 4.637
+? Hur stor är tyngdkraften? Hur mycket mer kan kabeln dra?
+## 4.640
+? Är kabelkraften störst när hissen accelererar uppåt eller nedåt?
+## 4.644
+?a Hur stor är accelerationen? Är normalkraften större eller mindre än tyngdkraften?
+## 4.645
+? Hur stor är normalkraften jämfört med tyngdkraften? Åt vilket håll verkar resultanten?
+## 4.647
+? Vilka krafter verkar på vikten? När är fjäderkraften större än tyngdkraften?
+?b Vilken kraft är störst när hissen accelererar uppåt? Hur stor är skillnaden?
+## 6.741
+? Hur många m² är 1 mm²?
+## 6.743
+? Hur många m² är 1 cm²? Vilken kraft trycker mot isen?
+## 6.747
+? Hur många m² är 1 mm²?
+## 3.368
+?b Vilken medelfart har trucken under tiden?
+?c Vilken medelfart har cyklisten under tiden?
+## 8.464
+? Vad betyder strömmen 1 A? Hur stor laddning har en elektron?
+## 8.830
+? Hur många sekunder är 0,50 ms? Hur hör strömmen ihop med laddningen?
+## 4.1161
+? Hur många meter är 4,0 mm? Hur hör kraften ihop med hoptryckningen?
+## 4.1165
+? Hur många meter är 18 cm? Hur hör kraften ihop med utdragningen?
+## 3.668
+? Är den vertikala komposanten motstående eller närliggande till vinkeln?
+## 3.700
+? Är den horisontella komposanten motstående eller närliggande till vinkeln?
+## 7.144
+? Hur hör energin ihop med massan och temperaturökningen? Vilken storhet är okänd?
+## 5.447
+?b Hur många sekunder är 100 ms? Hur hör impulsen ihop med kraften?
+## 6.713
+? Hur stort är trycket på 12 cm djup? Hur många m² är 30 cm²?
+## 8.628
+? Hur många milliampere är en ampere?
+## 3.640
+? Är x-komposanten motstående eller närliggande till vinkeln?
+## 8.849
+? Hur många coulomb är 1 µC? Hur stor laddning har en elektron?
+## 6.720
+? Hur många m³ är 0,80 dm³? Vad väger vattnet som stenen tränger undan?

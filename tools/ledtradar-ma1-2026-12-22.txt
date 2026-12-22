@@ -1,0 +1,18 @@
+## 7.14
+?c Hur många gram är ett kilogram?
+## 7.124
+?a Hur många rutor med sidan 1 cm får plats i en kvadratmeter?
+## 7.126
+?a Hur många decimeter är en meter?
+## 7.513
+? Hur många milliampere är en ampere?
+## 1.1336
+? Vad blir produkten av −2 och −3? Vilket tecken får den?
+## 2.610
+? Vad betyder exponenten −1?
+## 2.611
+? Vilken rot betyder nämnaren i exponenten 0,75, skriven som \(\frac34\)?
+## 7.762
+? Hur många meter är 5 % av 120 m?
+## 7.771
+? Hur skriver du 80 % i decimalform?

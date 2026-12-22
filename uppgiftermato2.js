@@ -2981,7 +2981,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "enhetscirkeln_formler__symmetrier_och_periodicitet_i_enhetscirkeln",
-    "ledtrad": "<p>\\(\\sin(-v)=-\\sin v\\).</p>",
+    "ledtrad": "<p>Var på enhetscirkeln ligger \\(-30^\\circ\\) jämfört med \\(30^\\circ\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -8541,7 +8541,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(\\tan v=\\frac{\\sin v}{\\cos v}\\).</p>",
+    "ledtrad": "<p>Hur hör tangens ihop med sinus och cosinus?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -64263,7 +64263,7 @@ window.BANKMATO2 = [
         "arbetsinsats": 1
       }
     ],
-    "ledtrad": "<p>\\(P(a\\lt x\\lt b)=\\int_a^bf(x)\\,dx\\).</p>",
+    "ledtrad": "<p>Vilken area under grafen motsvarar sannolikheten? Mellan vilka gränser ligger den?</p>",
     "traningsniva": 2,
     "kurs": [
       "2c"
@@ -67316,7 +67316,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>\\(V=\\pi\\int_a^b y^2\\,dx\\).</p>",
+    "ledtrad": "<p>Vilken form har ett tvärsnitt? Vilken radie har det?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -67382,7 +67382,7 @@ window.BANKMATO2 = [
       "begrepp"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>\\((\\sqrt x)^2=x\\).</p>",
+    "ledtrad": "<p>Vad blir radien i kvadrat för ett tvärsnitt?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -67448,7 +67448,7 @@ window.BANKMATO2 = [
       "begrepp"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>\\(\\left(\\frac x2\\right)^2=\\frac{x^2}{4}\\).</p>",
+    "ledtrad": "<p>Vad blir radien i kvadrat för ett tvärsnitt?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -67481,7 +67481,7 @@ window.BANKMATO2 = [
       "begrepp"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>\\((\\sqrt{2x})^2=2x\\).</p>",
+    "ledtrad": "<p>Vad blir radien i kvadrat för ett tvärsnitt?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -74515,7 +74515,7 @@ window.BANKMATO2 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(|a+bi|=\\sqrt{a^2+b^2}\\).</p>",
+    "ledtrad": "<p>Hur långt från origo ligger talet i det komplexa talplanet?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -95512,7 +95512,7 @@ window.BANKMATO2 = [
         "fraga": "\\(f(x)=e^x\\sin x\\)",
         "t": "<p>Derivera funktionen med produktregeln.</p><p>\\(f(x)=e^x\\sin x\\)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[f'(x)=e^x\\sin x+e^x\\cos x\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(e^x\\) ur båda termerna</p><div class=\"facit-matte\">\\[f'(x)=e^x(\\sin x+\\cos x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(x)=e^x(\\sin x+\\cos x)\\)</p></div>",
-        "ledtrad": "<p>\\((uv)^{\\prime}=u^{\\prime}v+uv^{\\prime}\\).</p>",
+        "ledtrad": "<p>Vilka är de två faktorerna? Vad blir derivatan av var och en?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -95807,7 +95807,7 @@ window.BANKMATO2 = [
         "fraga": "\\(f(x)=\\dfrac{x+1}{x-1}\\)",
         "t": "<p>Derivera funktionen med kvotregeln. Förenkla så långt som möjligt.</p><p>\\(f(x)=\\dfrac{x+1}{x-1}\\)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvotregeln \\(\\left(\\frac uv\\right)'=\\frac{u'v-uv'}{v^2}\\)</p><div class=\"facit-matte\">\\[f'(x)=\\frac{1\\cdot(x-1)-(x+1)\\cdot1}{(x-1)^2}\\]</div></li><li><p class=\"facit-rubrik\">Byt tecken i den andra parentesen</p><div class=\"facit-matte\">\\[x-1-x-1=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(x)=-\\dfrac{2}{(x-1)^2}\\)</p></div>",
-        "ledtrad": "<p>\\(\\left(\\dfrac uv\\right)^{\\prime}=\\dfrac{u^{\\prime}v-uv^{\\prime}}{v^2}\\).</p>",
+        "ledtrad": "<p>Vad blir derivatan av täljaren och av nämnaren?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,

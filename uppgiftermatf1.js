@@ -106,7 +106,7 @@ window.BANKMATF1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>\\(|n|<4\\) betyder att n ligger strikt mellan −4 och 4.</p>",
+    "ledtrad": "<p>Vilka heltal ligger närmare 0 än 4? Glöm inte de negativa.</p>",
     "traningsniva": 2,
     "svarFormat": "mängd",
     "omrTidigare": [
@@ -20577,7 +20577,7 @@ window.BANKMATF1 = [
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Bestäm alla primitiva funktioner med partiell integration.</p>",
     "spelDelar": [{"etikett": "a", "fraga": "\\(\\displaystyle\\int2xe^x\\,dx\\)", "t": "<p>Bestäm alla primitiva funktioner med partiell integration.</p><p>\\(\\displaystyle\\int2xe^x\\,dx\\)</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera 2x och integrera eˣ</p><p>Välj \\(u=2x\\), \\(u\\prime=2\\) och \\(v=e^x\\).</p>\\[\\int2xe^x\\,dx=2xe^x-2\\int e^x\\,dx\\]</li><li><p class=\"facit-rubrik\">Integrera eˣ och samla termerna</p>\\[=2xe^x-2e^x+C\\]\\[=2(x-1)e^x+C\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2(x-1)e^x+C\\).</p></div>", "ledtrad": "<p>Låt 2x vara faktorn som deriveras. Vad blir dess derivata?</p>", "niva": "E", "poang": "1/0/0", "traningsniva": 2}, {"etikett": "b", "fraga": "\\(\\displaystyle\\int(x+1)\\sin x\\,dx\\)", "t": "<p>Bestäm alla primitiva funktioner med partiell integration.</p><p>\\(\\displaystyle\\int(x+1)\\sin x\\,dx\\)</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera x+1 och integrera sinus</p><p>Välj \\(u=x+1\\), \\(u\\prime=1\\) och \\(v=-\\cos x\\).</p>\\[\\int(x+1)\\sin x\\,dx\\]\\[=-(x+1)\\cos x+\\int\\cos x\\,dx\\]</li><li><p class=\"facit-rubrik\">Integrera den återstående cosinusfunktionen</p><p>En primitiv funktion till cos x är sin x. Lägg till en godtycklig konstant.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-(x+1)\\cos x+\\sin x+C\\).</p></div>", "ledtrad": "<p>Låt x+1 deriveras. Kontrollera minustecknet i en primitiv funktion till sin x.</p>", "niva": "E", "poang": "1/0/0", "traningsniva": 2}, {"etikett": "c", "fraga": "\\(\\displaystyle\\int t\\cos3t\\,dt\\)", "t": "<p>Bestäm alla primitiva funktioner med partiell integration.</p><p>\\(\\displaystyle\\int t\\cos3t\\,dt\\)</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd t som integrationsvariabel</p><p>Välj \\(u=t\\), \\(u\\prime=1\\) och \\(v=\\sin(3t)/3\\).</p>\\[\\int t\\cos(3t)\\,dt\\]\\[=\\frac{t\\sin(3t)}3-\\frac13\\int\\sin(3t)\\,dt\\]</li><li><p class=\"facit-rubrik\">Integrera sinus med rätt tecken</p><p>En primitiv funktion till \\(\\sin(3t)\\) är \\(-\\cos(3t)/3\\). Produkten av de två negativa faktorerna ger plus.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(t\\sin(3t)/3+\\cos(3t)/9+C\\).</p></div>", "ledtrad": "<p>Derivera t och integrera cos(3t). Ta hänsyn till den inre derivatan 3.</p>", "niva": "E", "poang": "1/0/0", "traningsniva": 2}, {"etikett": "d", "fraga": "\\(\\displaystyle\\int xe^{-2x}\\,dx\\)", "t": "<p>Bestäm alla primitiva funktioner med partiell integration.</p><p>\\(\\displaystyle\\int xe^{-2x}\\,dx\\)</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera x och integrera exponentialfunktionen</p><p>Välj \\(u=x\\), \\(u\\prime=1\\) och \\(v=-e^{-2x}/2\\).</p>\\[\\int xe^{-2x}\\,dx\\]\\[=-\\frac{xe^{-2x}}2+\\frac12\\int e^{-2x}\\,dx\\]</li><li><p class=\"facit-rubrik\">Integrera exponentialfunktionen en gång till</p>\\[=-\\frac{xe^{-2x}}2-\\frac{e^{-2x}}4+C\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-xe^{-2x}/2-e^{-2x}/4+C\\).</p></div>", "ledtrad": "<p>Derivera x och integrera e⁻²ˣ. Kontrollera både minustecknet och faktorn 1/2.</p>", "niva": "E", "poang": "1/0/0", "traningsniva": 2}],
-    "ledtrad": "<p>\\(\\displaystyle\\int uv^{\\prime}\\,dx=uv-\\int u^{\\prime}v\\,dx\\).</p>",
+    "ledtrad": "<p>Vilken av faktorerna blir enklare när den deriveras? Integrera den andra.</p>",
     "traningsniva": 2
   },
   {
@@ -31659,7 +31659,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(6!=6\\cdot5\\cdot4\\cdot3\\cdot2\\cdot1\\).</p>",
+    "ledtrad": "<p>Vilka tal ska multipliceras med varandra i en fakultet?</p>",
     "omrTidigare": [
       "permutationer_kombinationer"
     ]

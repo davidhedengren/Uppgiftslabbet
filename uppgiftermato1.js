@@ -23392,7 +23392,7 @@ window.BANKMATO1 = [
         "etikett": "b",
         "t": "<p>För funktionen \\(f\\) gäller att \\(f'(x)=6e^{2x}+5e^{-x}\\). Bestäm \\(f'(0)\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid \\(x=0\\) blir båda e-potenserna 1</p><div class=\"facit-matte\">\\[f'(0)=6\\cdot1+5\\cdot1=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11</p></div>",
-        "ledtrad": "<p>e⁰ = 1.</p>",
+        "ledtrad": "<p>Vilket värde har \\(e^x\\) när \\(x=0\\)?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
