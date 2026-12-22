@@ -14,6 +14,8 @@ Från början saknade 1 185 av 1 784 facit rubriker.
 | Tillämpningar av talföljder (`talfoljder_tillampningar`) | 55 | 2026-12-22 |
 | Inledning till talföljder (`inledning_talfoljder`) | 32 | 2026-12-22 |
 | Rekursionsformler (`rekursionsformler`) | 30 | 2026-12-22 |
+| Multiplikations- och additionsprincipen (`mult_add_principen`) | 50 | 2026-12-22 |
+| Lådprincipen (`ladprincipen`) | 41 | 2026-12-22 |
 
 ### Rond 1, 2026-12-22
 
@@ -31,6 +33,13 @@ Från början saknade 1 185 av 1 784 facit rubriker.
 - 2.699 hade avrundningen i uppgiftstexten. Den står nu i instruktionen, tillsammans med att svaret ska vara i procent.
 - Rekursioner räknas nu ut steg för steg med insatta tal. Förut stod ofta bara värdena.
 
+### Rond 3, 2026-12-22
+
+- 7 kort frågade samma sak som ett annat kort och har fått nya tal eller nya sammanhang: 1.506, 1.575, 1.577, 1.581, 1.610, 1.611 och 1.613. Beviset i 1.151 var samma som i 1.51 och 1.64 och gäller nu tal med skillnaden 10.
+- 1.387 och 1.389 hade villkor som var svåra att förstå (”förbjudna, oberoende av de andra platserna”). Nu är det ett passernummer och ett bokningsnummer med samma svar som förut.
+- Inledningen till 1.172 visade decimaltalet 1,2 i stället för talen 1, 2, …
+- Bevis med lådprincipen har alltid samma gång: lådor och föremål, hur många som ryms, slutsats.
+
 ## Kvar att göra
 
-- 1 031 facit utan rubriker.
+- 940 facit utan rubriker.

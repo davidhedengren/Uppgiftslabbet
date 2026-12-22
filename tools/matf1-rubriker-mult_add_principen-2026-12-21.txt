@@ -1,0 +1,439 @@
+## 1.171
+? Hur många av talen är delbara med 3 och hur många är delbara med 5? Vilka tal räknas då två gånger?
+# Räkna multiplarna av 3 och av 5
+$ \text{3:}\quad\frac{300}{3}=100
+$ \text{5:}\quad\frac{300}{5}=60
+# Räkna talen som är delbara med både 3 och 5
+De talen är delbara med 15.
+$ \frac{300}{15}=20
+# Dra bort talen som har räknats två gånger
+$ 100+60-20=140
+= 140 tal.
+## 1.172
+? Vilka tal räknas två gånger när du adderar antalen? Vad händer med de tal som är delbara med alla tre?
+# Räkna multiplarna av 2, 3 och 5
+Avrunda nedåt till heltal.
+$ |T_2|=\frac{1 000}{2}=500
+$ |T_3|=333\quad\text{eftersom}\quad\frac{1 000}{3}\approx333,3
+$ |T_5|=\frac{1 000}{5}=200
+# Räkna multiplarna av 6, 10, 15 och 30
+<table><tbody><tr><th>Delbara med</th><th>Samma som delbara med</th><th>Antal</th></tr><tr><td>2 och 3</td><td>6</td><td>166</td></tr><tr><td>2 och 5</td><td>10</td><td>100</td></tr><tr><td>3 och 5</td><td>15</td><td>66</td></tr><tr><td>2, 3 och 5</td><td>30</td><td>33</td></tr></tbody></table>
+# Dra bort det som har räknats två gånger och lägg tillbaka det gemensamma
+De 33 tal som är delbara med alla tre har först räknats tre gånger och sedan dragits bort tre gånger.
+$ 500+333+200-166-100-66+33=734
+a)
+# Tolka resultatet
+Summan är antalet tal som är delbara med minst ett av talen 2, 3 och 5.
+= 734.
+b)
+# Resten av talen är inte delbara med något av dem
+$ 1 000-734=266
+= 266.
+## 1.23
+? Hur många val finns för hjärterkortet? Hur många ruterkort kan det kombineras med?
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Varje hjärterkort kan kombineras med varje ruterkort.
+$ 13\cdot13=169
+= 169 sätt.
+## 1.24
+? Hur många siffror går att välja på den första platsen? Ändras antalet på nästa plats?
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Siffrorna får upprepas, så det finns 10 val på varje plats.
+$ 10\cdot10\cdot10\cdot10=10^4=10 000
+= 10 000 pinkoder.
+## 1.25
+? Hur många val finns i varje kategori? Kan alla val kombineras med varandra?
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Välj byxor, strumpor, skjorta och skor.
+$ 5\cdot10\cdot6\cdot7=2 100
+= 2 100 outfits.
+## 1.37
+? Vilka nummer är nya? Hur många val finns på varje plats i dem?
+# De nya numren har en bokstav på den sista platsen
+Platserna är bokstav, bokstav, bokstav, siffra, siffra, bokstav.
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+$ 23\cdot23\cdot23\cdot10\cdot10\cdot23=27 984 100
+= 27 984 100 nummer.
+## 1.67
+? Hur många olika rester kan ett tal ge vid division med \(n\)? Vad säger lådprincipen om \(n+1\) tal?
+# Bestäm lådorna och föremålen
+Vid division med \(n\) kan resten vara \(0, 1, \ldots, n-1\). De \(n\) resterna är lådorna och de \(n+1\) talen är föremålen.
+# Lådprincipen: fler föremål än lådor ger minst två föremål i någon låda
+Minst två av talen, \(a\) och \(b\), ger alltså samma rest \(r\).
+# Skriv talen med resten \(r\)
+$ a=pn+r\qquad b=qn+r
+# Beräkna differensen
+$ a-b=pn+r-(qn+r)=(p-q)n
+Differensen innehåller faktorn \(n\) och är därför delbar med \(n\).
+= Det finns bara \(n\) möjliga rester vid division med \(n\). Bland \(n+1\) tal ger därför två tal samma rest, och deras differens är delbar med \(n\).
+## 1.387
+? Hur många siffror är tillåtna på den första platsen? Hur många är tillåtna på de andra?
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Den första siffran har \(10-2=8\) val. De fem andra platserna har \(10-3=7\) val var.
+$ 8\cdot7^5=134 456
+= 134 456 nummer.
+## 1.389
+? Hur många siffror finns kvar att välja mellan?
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Det finns \(10-2=8\) val på varje plats.
+$ 8\cdot8\cdot8\cdot8\cdot8=8^5=32 768
+= 32 768 bokningsnummer.
+## 1.39
+? Vilken plats har färre val än de andra av samma sort?
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Varje bokstav har 26 val. Den första siffran har 9 val och de två sista har 10 val var.
+$ 26\cdot26\cdot9\cdot10\cdot10=608 400
+= 608 400 koder.
+## 1.52
+? Hur många bokstäver återstår när den första är vald? Gäller samma sak för siffrorna?
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Bokstäverna är olika, så den andra bokstaven har ett val mindre. Siffrorna får upprepas.
+$ 24\cdot23\cdot10\cdot10=55 200
+= 55 200 koder.
+## 1.53
+? Hur många val finns i varje kategori? Kan alla val kombineras med varandra?
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Välj frisyr, jacka, skor och bakgrund.
+$ 6\cdot4\cdot5\cdot3=360
+= 360 avatarer.
+## 1.54
+? Hur många desserter skulle det finnas utan begränsningen? Hur många av dem är förbjudna?
+# Räkna alla kombinationer
+Välj botten, topping och sås.
+$ 4\cdot6\cdot3=72
+# Räkna de förbjudna kombinationerna
+De har chokladbotten, en av de två frukttoppingarna och valfri sås.
+$ 1\cdot2\cdot3=6
+# Dra bort de förbjudna
+$ 72-6=66
+= 66 desserter.
+## 1.55
+? Hur många val har det första fältet? Hur många färger är tillåtna i fältet bredvid?
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Det första fältet har 5 val. Varje fält därefter får ha alla färger utom färgen till vänster.
+$ 5\cdot4\cdot4\cdot4=320
+= 320 flaggor.
+## 1.117
+? Hur många val gör du? Kan alla val kombineras med varandra?
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Välj bägare, glassmak och topping.
+$ 3\cdot6\cdot4=72
+= 72 sätt.
+## 1.118
+? Hur många val finns för varje bokstav och för varje siffra?
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Varje bokstav har 26 val och varje siffra har 10 val.
+$ 26\cdot26\cdot10\cdot10\cdot10=676 000
+= 676 000 koder.
+## 1.130
+? Hur många drycker kan varje huvudrätt kombineras med?
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Varje huvudrätt kan kombineras med varje dryck.
+$ 4\cdot3=12
+= 12 luncher.
+## 1.131
+? Vilken plats har färre val än de andra siffrorna?
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Bokstaven har 20 val. Den första siffran har 9 val och de tre sista har 10 val var.
+$ 20\cdot9\cdot10\cdot10\cdot10=180 000
+= 180 000 koder.
+## 1.132
+? Paketen är av två olika slag. Hur många finns det av varje slag?
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+$ \text{Popcorn och dryck:}\quad5\cdot4=20
+$ \text{Godis och dryck:}\quad7\cdot4=28
+# Additionsprincipen: addera antalen när bara ett av fallen väljs
+$ 20+28=48
+= 48 paket.
+## 1.149
+? Hur många bokstäver återstår efter varje val? Och hur många siffror?
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Tecknen är olika, så antalet val minskar med 1 för varje bokstav och för varje siffra.
+$ 8\cdot7\cdot6\cdot10\cdot9=30 240
+= 30 240 koder.
+## 1.229
+? Räkna först utan kravet att alla ska få en uppgift. Vilka fördelningar ska sedan räknas bort?
+# Räkna alla fördelningar
+Var och en av de 6 uppgifterna kan gå till 3 elever.
+$ 3^6=729
+# Dra bort fördelningar där en bestämd elev blir utan
+Då kan varje uppgift gå till 2 elever. Det finns 3 val av den elev som blir utan.
+$ 3\cdot2^6=192
+# Lägg tillbaka det som har dragits bort två gånger
+När en elev får alla uppgifter blir två elever utan. De 3 fördelningarna har dragits bort två gånger.
+$ 729-192+3=540
+= 540 sätt.
+## 1.575
+? Hur många siffror finns kvar att välja på till varje ny plats?
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Varje siffra används en gång, så antalet val minskar med 1 för varje plats.
+$ 4\cdot3\cdot2\cdot1=24
+= 24 tal.
+## 1.577
+? Vilken siffra avgör om ett tal är jämnt? Börja med den platsen.
+# Börja med platsen som har ett villkor
+Talet är jämnt när det slutar på 2 eller 4. Den sista siffran har alltså 2 val.
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Sedan återstår 3 val till den första platsen och 2 val till den andra.
+$ 2\cdot3\cdot2=12
+= 12 tal.
+## 1.579
+? Hur många bokstäver återstår när den första är vald?
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Ingen bokstav får upprepas, så antalet val minskar med 1 för varje bokstav.
+$ 29\cdot28\cdot27=21 924
+= 21 924 koder.
+## 1.580
+? Hur många val finns för bokstaven och för varje siffra?
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Bokstaven har 26 val och varje siffra har 10 val.
+$ 26\cdot10\cdot10\cdot10=26 000
+= 26 000 nummer.
+## 1.581
+? Hur många olika märkningar går det att göra? Jämför med antalet hyllor.
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Bokstaven har 26 val och varje siffra har 10 val.
+$ 26\cdot10\cdot10=2 600
+# Jämför med antalet hyllor
+$ 2 600\gt1 500
+= Ja, det finns 2 600 märkningar.
+=d Ja.
+## 1.583
+? Hur många siffror är tillåtna på den första platsen?
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Den första siffran har 8 val. De sex andra platserna har 10 val var.
+$ 8\cdot10^6=8 000 000
+= 8 000 000 telefonnummer.
+## 1.584
+? Hur många siffror är tillåtna på den första platsen?
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Den första siffran har 9 val. De tre andra platserna har 10 val var.
+$ 9\cdot10\cdot10\cdot10=9 000
+= 9 000 koder.
+## 1.586
+? Väljer man en rätt ur varje grupp eller bara en enda rätt?
+# Additionsprincipen: addera antalen när bara ett av fallen väljs
+Man väljer en förrätt eller en huvudrätt, inte båda.
+$ 3+5=8
+= 8 val.
+## 1.616
+? Är det lättare att räkna talen som saknar siffran 7?
+# Räkna alla fyrsiffriga tal
+Den första siffran har 9 val och de andra har 10 val var.
+$ 9\cdot10\cdot10\cdot10=9 000
+# Räkna talen utan siffran 7
+Den första siffran har 8 val, eftersom 0 och 7 inte är tillåtna. De andra har 9 val var.
+$ 8\cdot9\cdot9\cdot9=5 832
+# Resten innehåller minst en sjua
+$ 9 000-5 832=3 168
+= 3 168 tal.
+## 1.626
+? Vilka platser är redan bestämda? Hur många val finns på de andra?
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+De två första bokstäverna är B och A. De två sista har 6 val var.
+$ 1\cdot1\cdot6\cdot6=36
+= 36 koder.
+## 1.627
+? Erbjudandena är av två olika slag. Hur många finns det av varje slag?
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+$ \text{Smörgås och dryck:}\quad4\cdot5=20
+$ \text{Bulle och dryck:}\quad3\cdot5=15
+# Additionsprincipen: addera antalen när bara ett av fallen väljs
+$ 20+15=35
+= 35 erbjudanden.
+## 1.732
+? Hur många möjligheter finns i varje steg? Hur många steg är det?
+a)
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Varje barn är en pojke eller en flicka. Det ger 2 möjligheter för vart och ett av de fyra barnen.
+$ 2\cdot2\cdot2\cdot2=2^4=16
+= 16 ordningar.
+b)
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Varje fråga har 2 svar.
+$ 2^{10}=1 024
+= 1 024 sätt.
+## 1.733
+? Hur många val finns på varje plats? Minskar antalet när en siffra har använts?
+a)
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Varje siffra används en gång, så antalet val minskar med 1 för varje plats.
+$ 5\cdot4\cdot3\cdot2\cdot1=120
+= 120 tal.
+b)
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Siffrorna får upprepas, så det finns 5 val på varje plats.
+$ 5\cdot5\cdot5\cdot5\cdot5=5^5=3 125
+= 3 125 tal.
+## 1.734
+? Vilken siffra avgör om ett tal är udda? Börja med den platsen.
+# Börja med platsen som har ett villkor
+Talet är udda när det slutar på 1. Den sista siffran har alltså 1 val.
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Sedan återstår 3 val till den första platsen och 2 val till den andra.
+$ 1\cdot3\cdot2=6
+= 6 tal.
+## 1.735
+? Hur många val finns för bokstaven och för varje siffra?
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Bokstaven har 26 val och varje siffra har 10 val.
+$ 26\cdot10\cdot10=2 600
+Märkningarna räcker alltså inte till 2 844 skåp.
+= 2 600 märkningar.
+## 1.737
+? Hur många olika tecken finns det sammanlagt?
+# Räkna antalet tecken
+$ 10+29=39
+a)
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Det första tecknet är en av 29 bokstäver. De två andra har 39 val var.
+$ 29\cdot39\cdot39=44 109
+= 44 109 koder.
+b)
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Det första tecknet får vara alla tecken utom 0, alltså 38 val. De två andra har 39 val var.
+$ 38\cdot39\cdot39=57 798
+= 57 798 koder.
+## 1.738
+? Hur många val finns för varje bokstav och för varje siffra?
+a)
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Varje bokstav har 21 val och varje siffra har 10 val.
+$ 21^3\cdot10^3=9 261 000
+= 9 261 000 skyltar.
+b)
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Nu är det fyra bokstäver och tre siffror.
+$ 21^4\cdot10^3=194 481 000
+= 194 481 000 skyltar.
+## 1.741
+? Hur många av bokstäverna kan du välja fritt?
+# De tre första bokstäverna bestämmer hela ordet
+Den fjärde bokstaven är samma som den andra, och den femte är samma som den första.
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+$ 29\cdot29\cdot29\cdot1\cdot1=24 389
+= 24 389 palindromer.
+## 1.743
+? Hur många mynt finns kvar att välja på till varje ny plats?
+a)
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Mynten är olika, så antalet val minskar med 1 för varje plats.
+$ 4\cdot3\cdot2\cdot1=24
+= 24 sätt.
+b)
+# Räkna sätten att ordna mynten
+$ 4\cdot3\cdot2\cdot1=24
+# Räkna sätten att vända mynten
+Varje mynt visar krona eller klave.
+$ 2\cdot2\cdot2\cdot2=16
+# Varje ordning kan kombineras med varje sätt att vända mynten
+$ 24\cdot16=384
+= 384 sätt.
+## 1.744
+? Hur många linjer finns att välja på för varje delsträcka?
+a)
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Välj en av 4 linjer från A till B och en av 3 linjer från B till C.
+$ 4\cdot3=12
+= 12 sätt.
+b)
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Resan har fyra delsträckor: A–B, B–C, C–B och B–A.
+$ 4\cdot3\cdot3\cdot4=144
+= 144 sätt.
+c)
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+På hemresan är en linje redan använd på varje delsträcka. Då återstår 2 linjer från C till B och 3 linjer från B till A.
+$ 4\cdot3\cdot2\cdot3=72
+= 72 sätt.
+## 1.745
+? Hur många nummer börjar inte på 0? Vilka av dem är också förbjudna?
+# Räkna alla nummer som inte börjar på 0
+Den första siffran har 9 val. De sex andra har 10 val var.
+$ 9\cdot10^6=9 000 000
+# Räkna de förbjudna numren
+De två första siffrorna är 11, 90 eller 95. De fem andra har 10 val var.
+$ 3\cdot10^5=300 000
+# Dra bort de förbjudna
+$ 9 000 000-300 000=8 700 000
+= 8 700 000 nummer.
+## 1.746
+? Posterna är olika. Hur många kan väljas till den första posten och hur många återstår till den andra?
+a)
+# Räkna de två fallen med multiplikationsprincipen
+$ \text{Kille ordförande, tjej sekreterare:}\quad20\cdot12=240
+$ \text{Tjej ordförande, kille sekreterare:}\quad12\cdot20=240
+# Additionsprincipen: addera antalen när bara ett av fallen väljs
+$ 240+240=480
+= 480 sätt.
+b)
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Ordföranden är en av 20 killar. Sedan återstår 19 killar till posten som sekreterare.
+$ 20\cdot19=380
+= 380 sätt.
+c)
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Klassen har \(12+20=32\) elever. När ordföranden är vald återstår 31.
+$ 32\cdot31=992
+= 992 sätt.
+## 1.748
+? Vilka poster har villkor? Börja med dem.
+# Börja med posterna som har villkor
+Sekreteraren är en av 30 män och kassören en av 20 kvinnor. Till posten som ordförande återstår \(50-2=48\) personer.
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+$ 30\cdot20\cdot48=28 800
+= 28 800 sätt.
+## 1.751
+? Vilken plats har ett villkor? Börja med den.
+a)
+# Börja med platsen som har ett villkor
+Talet är mindre än 700 när den första siffran är 2, 4 eller 5.
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+$ 3\cdot4\cdot4=48
+= 48 tal.
+b)
+# Börja med platsen som har ett villkor
+Talet är jämnt när den sista siffran är 2 eller 4.
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+$ 4\cdot4\cdot2=32
+= 32 tal.
+c)
+# Bestäm den sista siffran
+Tal som slutar på 2 eller 4 är delbara med 2, och tal som slutar på 5 är delbara med 5. Primtalen slutar därför på 7.
+$ 4\cdot4\cdot1=16
+# Pröva de 16 talen
+<table><tbody><tr><th>Inte primtal</th><th>Primtal</th></tr><tr><td>\(247=13\cdot19\)</td><td>227, 257, 277</td></tr><tr><td>\(427=7\cdot61\), \(447=3\cdot149\), \(477=9\cdot53\)</td><td>457</td></tr><tr><td>\(527=17\cdot31\)</td><td>547, 557, 577</td></tr><tr><td>\(747=9\cdot83\), \(777=7\cdot111\)</td><td>727, 757</td></tr></tbody></table>
+= 9 tal.
+## 1.795
+? Hur många val finns kvar på den andra platsen när den första siffran är vald?
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Siffrorna får upprepas, så det finns 3 val på båda platserna.
+$ 3\cdot3=3^2=9
+= Uttrycket \(3^2\).
+## 1.796
+? Hur många siffror återstår efter det första valet?
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Siffrorna är olika, så den andra platsen har ett val mindre.
+$ 3\cdot2=6
+= 6 koder.
+## 1.797
+? Gör du ett enda val eller ett val ur varje grupp?
+# Additionsprincipen: addera antalen när bara ett av fallen väljs
+Du väljer en juice eller ett vatten, inte båda.
+$ 3+2=5
+= Uttrycket \(3+2\).
+## 1.798
+? Hur många smörgåsar kan du göra med bröd A?
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Varje bröd kan kombineras med båda påläggen.
+$ 3\cdot2=6
+Ella adderade antalen. Då räknar man val av ett bröd eller ett pålägg, inte båda.
+= 6 smörgåsar.
+## 1.800
+? Jämför den första bokstaven i AB med den första bokstaven i BA.
+# I en kod har varje plats sin betydelse
+AB och BA har olika bokstav på den första platsen. De är därför olika koder.
+# Kontrollera med multiplikationsprincipen
+$ 2\cdot2=4
+De fyra koderna är AA, AB, BA och BB.
+= AB och BA är olika eftersom bokstäverna står på olika platser.

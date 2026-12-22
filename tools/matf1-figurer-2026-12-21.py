@@ -21,6 +21,23 @@ FACIT = {
 NYA = {
 }
 TEXT = {
+    # Kombinatorik: samma uppgift på två kort
+    '1.575': [('Hur många femsiffriga tal kan bildas med siffrorna 2, 4, 6, 8 och 9', 'Hur många fyrsiffriga tal kan bildas med siffrorna 3, 5, 7 och 8')],
+    '1.577': [('Hur många udda tresiffriga tal kan bildas av siffrorna 1, 2, 4 och 6', 'Hur många jämna tresiffriga tal kan bildas av siffrorna 1, 2, 4 och 5')],
+    '1.581': [('Ett företag vill märka 2844 skåp med en bokstav från A–Z följd av två siffror 00–99. Räcker märkningarna för att alla skåp ska få en unik kod?',
+               'Ett bibliotek vill märka 1 500 hyllor med en bokstav från A–Z följd av två siffror 0–9. Räcker märkningarna för att alla hyllor ska få en egen kod?')],
+    '1.506': [('minst 3 kulor av samma färg? Det finns minst tre av varje färg.', 'minst 5 kulor av samma färg? Det finns minst fem av varje färg.')],
+    '1.610': [('minst 3 kort i samma färg', 'minst 5 kort i samma färg')],
+    '1.611': [('minst 3 kort av samma valör', '4 kort av samma valör')],
+    '1.613': [('En enkät har 5 frågor med 3 svarsalternativ per fråga. Hur många elever behövs för att garantera att två elever har exakt samma svarsrad?',
+               'På en pizzeria väljer varje kund en av 3 bottnar, en av 4 ostar och en av 6 toppingar. Hur många kunder behövs för att garantera att två kunder beställer exakt likadana pizzor?')],
+    '1.151': [('Visa att två av de valda talen är på varandra följande.', 'Visa att två av de valda talen har skillnaden 10.')],
+    # Svårlästa villkor
+    '1.387': [('Ett 6-siffrigt identitetsnummer ska börja med en av 8 tillåtna första siffror. På varje återstående plats är 3 av de tio siffrorna förbjudna, oberoende av de andra platserna.',
+               'Ett passernummer har sex siffror. Den första siffran får inte vara 0 eller 1. På de andra platserna får siffrorna 0, 1 och 8 inte användas.')],
+    '1.389': [('Ett 5-siffrigt identitetsnummer ska börja med en av 8 tillåtna första siffror. På varje återstående plats är 2 av de tio siffrorna förbjudna, oberoende av de andra platserna.',
+               'Ett bokningsnummer har fem siffror. Siffrorna 0 och 1 används inte, eftersom de liknar bokstäverna O och l.'),
+              ('Hur många nummer är möjliga?', 'Hur många bokningsnummer är möjliga?')],
     # Inledning till talföljder: samma räkning på flera kort
     '2.421': [(r'\sum_{k=1}^{9}k^2', r'\sum_{k=4}^{9}k^2')],
     '2.430': [(r'\sum_{k=1}^{10}(2+3(k-1))', r'\sum_{k=1}^{6}3\cdot2^{k-1}')],
@@ -49,6 +66,11 @@ TEXT = {
                'Skriv ett uttryck för hur mycket vatten som finns kvar efter den \\(n\\):te påfyllningen.')],
 }
 
+# Byten som bara gäller inledningen till delkorten
+INTRO = {
+    '1.172': [(r'\(1{,}2,', r'\(1,2,')],  # talen 1, 2, … stod som decimaltalet 1,2
+}
+
 
 def main():
     k = ma3.Strangbyte('matf1')
@@ -69,6 +91,12 @@ def main():
                         d[f] = d[f].replace(a, b)
             if q.get('spelIntro'):
                 q['spelIntro'] = q['spelIntro'].replace(a, b)
+        k.byt(q)
+    for uid, byten in INTRO.items():
+        q = k.kopia(uid)
+        for a, b in byten:
+            assert a in q['spelIntro'] or b in q['spelIntro'], uid
+            q['spelIntro'] = q['spelIntro'].replace(a, b)
         k.byt(q)
     # Delkorten och deras inledning ska ha samma figur som uppgiften
     svg = re.compile(r'<svg.*?</svg>', re.S)

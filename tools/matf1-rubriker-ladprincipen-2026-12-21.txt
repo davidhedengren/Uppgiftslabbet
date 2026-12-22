@@ -1,0 +1,408 @@
+## 1.19
+? Vilka är lådorna och vilka är föremålen? Hur många elever ryms om inget land får ha 7?
+# Bestäm lådorna och föremålen
+De 5 länderna är lådorna och de 31 eleverna är föremålen.
+# Räkna med högst 6 elever från varje land
+$ 5\cdot6=30
+# Det finns en elev till
+Den 31:a eleven gör att minst ett land har minst 7 elever.
+= Med högst 6 elever per land ryms bara 30 elever. Med 31 elever har minst ett land minst 7.
+## 1.38
+? Hur många personer kan det finnas utan att tre fyller år i samma månad?
+# Bestäm lådorna och föremålen
+De 12 månaderna är lådorna och personerna är föremålen.
+# Räkna med högst 2 personer i varje månad
+$ 12\cdot2=24
+# Lägg till ett föremål
+$ 24+1=25
+= 25 personer.
+## 1.51
+? Dela in talen i par så att talen i varje par är på varandra följande. Hur många par blir det?
+# Bestäm lådorna och föremålen
+Dela in talen i par med på varandra följande tal.
+$ (1, 2),\ (3, 4),\ \ldots,\ (143, 144)
+De \(\frac{144}{2}=72\) paren är lådorna och de 73 valda talen är föremålen.
+# Lådprincipen: fler föremål än lådor ger minst två föremål i någon låda
+Det finns 73 tal men bara 72 par. Minst ett par innehåller därför två valda tal, och de är på varandra följande.
+= De 73 talen fördelas på 72 par, \((1, 2), \ldots, (143, 144)\). Något par innehåller därför två valda tal, och de är på varandra följande.
+## 1.58
+? Vilka är lådorna och vilka är föremålen? Hur många ord ryms om varje bokstav bara får användas en gång?
+# Bestäm lådorna och föremålen
+Alfabetets 29 bokstäver är lådorna och de 30 orden är föremålen. Varje ord hör till sin första bokstav.
+# Lådprincipen: fler föremål än lådor ger minst två föremål i någon låda
+Det finns 30 ord men bara 29 bokstäver. Minst två ord börjar därför på samma bokstav.
+= De 30 orden fördelas på alfabetets 29 bokstäver, så minst två ord börjar på samma bokstav.
+## 1.59
+? Hur många strumpor kan du ta upp utan att få tre av samma färg?
+# Bestäm lådorna och föremålen
+De 8 färgerna är lådorna och strumporna är föremålen.
+# Räkna med högst 2 strumpor av varje färg
+$ 8\cdot2=16
+# Lägg till ett föremål
+$ 16+1=17
+= 17 strumpor.
+## 1.60
+? Vilka är lådorna och vilka är föremålen? Hur många personer ryms om ingen månad får ha fyra?
+# Bestäm lådorna och föremålen
+De 12 månaderna är lådorna och de 37 personerna är föremålen.
+# Räkna med högst 3 personer i varje månad
+$ 12\cdot3=36
+# Det finns en person till
+Den 37:e personen gör att minst fyra fyller år i samma månad.
+= Med högst tre personer per månad ryms bara 36 personer. Med 37 personer fyller minst fyra år i samma månad.
+## 1.61
+? Hur många olika rester kan ett tal ge vid division med 9?
+# Bestäm lådorna och föremålen
+Vid division med 9 kan resten vara 0, 1, 2, …, 8. De 9 resterna är lådorna och de 10 talen är föremålen.
+# Lådprincipen: fler föremål än lådor ger minst två föremål i någon låda
+Det finns 10 tal men bara 9 rester. Minst två av talen ger därför samma rest.
+= Det finns bara 9 möjliga rester. Bland 10 tal ger därför två samma rest.
+## 1.62
+? Hur många olika heltal finns från 150 till 159? Hur många mätvärden ryms om inget heltal får förekomma sex gånger?
+# Bestäm lådorna och föremålen
+Det finns \(159-150+1=10\) möjliga avrundade värden. De är lådorna och de 51 mätvärdena är föremålen.
+# Räkna med högst 5 mätvärden för varje heltal
+$ 10\cdot5=50
+# Det finns ett mätvärde till
+Det 51:a mätvärdet gör att minst sex får samma avrundade värde.
+= Med högst fem mätvärden per heltal ryms bara 50. Med 51 mätvärden får minst sex samma avrundade värde.
+## 1.63
+? Dela in talen i par där summan är 13. Hur många par blir det?
+# Bestäm lådorna och föremålen
+Dela in talen i par med summan 13.
+[F]
+De 6 paren är lådorna och de 7 valda talen är föremålen.
+# Lådprincipen: fler föremål än lådor ger minst två föremål i någon låda
+Det finns 7 tal men bara 6 par. Minst ett par innehåller därför två valda tal, och deras summa är 13.
+= De 7 talen fördelas på 6 par med summan 13, så två valda tal hör till samma par.
+## 1.64
+? Dela in talen i par så att talen i varje par är på varandra följande. Hur många par blir det?
+# Bestäm lådorna och föremålen
+Dela in talen i par med på varandra följande tal.
+$ (1, 2),\ (3, 4),\ (5, 6),\ (7, 8),\ (9, 10)
+De 5 paren är lådorna och de 6 valda talen är föremålen.
+# Lådprincipen: fler föremål än lådor ger minst två föremål i någon låda
+Det finns 6 tal men bara 5 par. Minst ett par innehåller därför två valda tal, och de är på varandra följande.
+= De 6 talen fördelas på 5 par, \((1, 2), \ldots, (9, 10)\), så två valda tal är på varandra följande.
+## 1.65
+? Vilka är lådorna och vilka är föremålen? Hur många elever ryms om ingen aktivitet får ha fyra?
+# Bestäm lådorna och föremålen
+De 4 aktiviteterna är lådorna och de 13 eleverna är föremålen.
+# Räkna med högst 3 elever på varje aktivitet
+$ 4\cdot3=12
+# Det finns en elev till
+Den 13:e eleven gör att minst en aktivitet har minst fyra elever.
+= Med högst tre elever per aktivitet ryms bara 12 elever. Med 13 elever har minst fyra valt samma aktivitet.
+## 1.66
+? Dela in kvadraten i fyra lika stora kvadrater. Hur långt ifrån varandra kan två punkter i samma lilla kvadrat ligga?
+# Bestäm lådorna och föremålen
+Dela in kvadraten i fyra kvadrater med sidan \(\frac12\). De är lådorna och de 5 punkterna är föremålen. En punkt på en delningslinje räknas till en av kvadraterna bredvid.
+[F]
+# Lådprincipen: fler föremål än lådor ger minst två föremål i någon låda
+Det finns 5 punkter men bara 4 små kvadrater. Minst två punkter ligger därför i samma lilla kvadrat.
+# Det längsta avståndet i en kvadrat är diagonalen
+Använd Pythagoras sats.
+$ \sqrt{\left(\frac12\right)^2+\left(\frac12\right)^2}=\sqrt{\frac12}=\frac{\sqrt2}{2}
+= Två av punkterna ligger i samma kvadrat med sidan \(\frac12\). Avståndet mellan dem är högst diagonalen, som är \(\frac{\sqrt2}{2}\).
+## 1.68
+? Vilka är lådorna och vilka är föremålen? Hur många filer ryms om ingen mapp får ha sju?
+# Bestäm lådorna och föremålen
+De 12 mapparna är lådorna och de 73 filerna är föremålen.
+# Räkna med högst 6 filer i varje mapp
+$ 12\cdot6=72
+# Det finns en fil till
+Den 73:e filen gör att minst en mapp innehåller minst sju filer.
+= Med högst sex filer per mapp ryms bara 72 filer. Med 73 filer har minst en mapp minst sju.
+## 1.119
+? Vilka är lådorna och vilka är föremålen?
+# Bestäm lådorna och föremålen
+De 12 månaderna är lådorna och de 13 personerna är föremålen.
+# Lådprincipen: fler föremål än lådor ger minst två föremål i någon låda
+Det finns 13 personer men bara 12 månader. Minst två personer är därför födda i samma månad.
+= De 13 personerna fördelas på 12 månader, så minst två är födda i samma månad.
+## 1.120
+? Hur många strumpor kan man ta upp utan att få två av samma färg?
+# Bestäm lådorna och föremålen
+De 3 färgerna är lådorna och strumporna är föremålen.
+# Räkna med högst 1 strumpa av varje färg
+$ 3\cdot1=3
+# Lägg till ett föremål
+$ 3+1=4
+= 4 strumpor.
+## 1.133
+? Hur många personer kan det finnas utan att två är födda på samma veckodag?
+# Bestäm lådorna och föremålen
+De 7 veckodagarna är lådorna och personerna är föremålen.
+# Räkna med högst 1 person på varje veckodag
+$ 7\cdot1=7
+# Lägg till ett föremål
+$ 7+1=8
+= 8 personer.
+## 1.134
+? Hur många olika rester kan ett tal ge vid division med 5?
+# Bestäm lådorna och föremålen
+Vid division med 5 kan resten vara 0, 1, 2, 3 eller 4. De 5 resterna är lådorna och de 6 talen är föremålen.
+# Lådprincipen: fler föremål än lådor ger minst två föremål i någon låda
+Det finns 6 tal men bara 5 rester. Minst två av talen ger därför samma rest.
+= De 6 talen fördelas på 5 möjliga rester, så minst två ger samma rest.
+## 1.135
+? Hur många elever kan skolan ha utan att någon klass har 31?
+# Bestäm lådorna och föremålen
+De 10 klasserna är lådorna och eleverna är föremålen.
+# Räkna med högst 30 elever i varje klass
+$ 10\cdot30=300
+# Lägg till ett föremål
+$ 300+1=301
+= 301 elever.
+## 1.150
+? Hur många pennor kan du ta utan att få tre av samma färg?
+# Bestäm lådorna och föremålen
+De 4 färgerna är lådorna och pennorna är föremålen.
+# Räkna med högst 2 pennor av varje färg
+$ 4\cdot2=8
+# Lägg till ett föremål
+$ 8+1=9
+= 9 pennor.
+## 1.151
+? Dela in talen i par så att talen i varje par har skillnaden 10. Hur många par blir det?
+# Bestäm lådorna och föremålen
+Dela in talen i par med skillnaden 10.
+$ (1, 11),\ (2, 12),\ \ldots,\ (10, 20)
+De 10 paren är lådorna och de 11 valda talen är föremålen.
+# Lådprincipen: fler föremål än lådor ger minst två föremål i någon låda
+Det finns 11 tal men bara 10 par. Minst ett par innehåller därför två valda tal, och deras skillnad är 10.
+= De 11 talen fördelas på 10 par, \((1, 11), \ldots, (10, 20)\), så två valda tal har skillnaden 10.
+## 1.393
+? Hur många olika rester kan ett tal ge vid division med 10? Hur många tal ryms om ingen rest får förekomma fyra gånger?
+# Bestäm lådorna och föremålen
+Vid division med 10 kan resten vara 0, 1, 2, …, 9. De 10 resterna är lådorna och de 31 talen är föremålen.
+# Räkna med högst 3 tal för varje rest
+$ 10\cdot3=30
+# Det finns ett tal till
+Det 31:a talet gör att minst fyra ger samma rest.
+= Med högst tre tal per rest ryms bara 30 tal. Med 31 tal ger minst fyra samma rest.
+## 1.396
+? Hur många olika rester kan ett tal ge vid division med 6? Hur många tal ryms om ingen rest får förekomma fem gånger?
+# Bestäm lådorna och föremålen
+Vid division med 6 kan resten vara 0, 1, 2, 3, 4 eller 5. De 6 resterna är lådorna och de 25 talen är föremålen.
+# Räkna med högst 4 tal för varje rest
+$ 6\cdot4=24
+# Det finns ett tal till
+Det 25:e talet gör att minst fem ger samma rest.
+= Med högst fyra tal per rest ryms bara 24 tal. Med 25 tal ger minst fem samma rest.
+## 1.504
+? Hur många olika entalssiffror finns det?
+# Bestäm lådorna och föremålen
+De 10 entalssiffrorna 0–9 är lådorna och de 11 talen är föremålen.
+# Lådprincipen: fler föremål än lådor ger minst två föremål i någon låda
+Det finns 11 tal men bara 10 entalssiffror. Minst två av talen har därför samma entalssiffra.
+# Kontrollera att det inte måste vara fler
+Bland talen 1, 2, …, 11 är det bara 1 och 11 som har samma entalssiffra.
+= Minst två.
+## 1.505
+? Vilka är lådorna och vilka är föremålen?
+# Bestäm lådorna och föremålen
+Alfabetets 29 bokstäver är lådorna och de 32 eleverna är föremålen.
+# Lådprincipen: fler föremål än lådor ger minst två föremål i någon låda
+Det finns 32 elever men bara 29 bokstäver. Minst två elever har därför förnamn som börjar på samma bokstav.
+# Kontrollera att det inte måste vara fler
+Tre bokstäver kan användas två gånger och de andra 26 en gång.
+$ 3\cdot2+26\cdot1=32
+= Minst två.
+## 1.506
+? Hur många kulor kan man dra utan att få fem av samma färg?
+# Bestäm lådorna och föremålen
+De 6 färgerna är lådorna och kulorna är föremålen.
+# Räkna med högst 4 kulor av varje färg
+$ 6\cdot4=24
+# Lägg till ett föremål
+$ 24+1=25
+= 25 kulor.
+## 1.507
+? Hur många personer ryms om alla bilar har högst tre?
+# Bestäm lådorna och föremålen
+De 7 bilarna är lådorna och de 26 personerna är föremålen.
+# Räkna med högst 3 personer i varje bil
+$ 7\cdot3=21
+Det räcker inte till 26 personer. Någon bil har därför minst fyra.
+# Kontrollera att det inte måste vara fler
+Fem bilar kan ha fyra personer och två bilar tre.
+$ 5\cdot4+2\cdot3=26
+= Minst fyra.
+## 1.508
+? Hur många personer ryms om varje veckodag har högst två?
+# Bestäm lådorna och föremålen
+De 7 veckodagarna är lådorna och de 15 personerna är föremålen.
+# Räkna med högst 2 personer på varje veckodag
+$ 7\cdot2=14
+Den 15:e personen gör att minst tre är födda på samma veckodag.
+# Kontrollera att det inte måste vara fler
+En veckodag kan ha tre personer och de andra sex kan ha två.
+$ 1\cdot3+6\cdot2=15
+= Minst tre.
+## 1.610
+? Hur många kort kan du dra utan att få fem i samma färg?
+# Bestäm lådorna och föremålen
+De 4 färgerna är lådorna och korten är föremålen.
+# Räkna med högst 4 kort i varje färg
+$ 4\cdot4=16
+# Lägg till ett föremål
+$ 16+1=17
+= 17 kort.
+## 1.611
+? Hur många kort kan du dra utan att få fyra av samma valör?
+# Bestäm lådorna och föremålen
+De 13 valörerna är lådorna och korten är föremålen.
+# Räkna med högst 3 kort av varje valör
+$ 13\cdot3=39
+# Lägg till ett föremål
+$ 39+1=40
+= 40 kort.
+## 1.612
+? Hur många olika poängresultat finns det från 0 till 30?
+# Bestäm lådorna och föremålen
+Det finns \(30-0+1=31\) möjliga resultat. De är lådorna och eleverna är föremålen.
+# Räkna med högst 1 elev för varje resultat
+$ 31\cdot1=31
+# Lägg till ett föremål
+$ 31+1=32
+= 32 elever.
+## 1.613
+? Hur många olika pizzor går det att beställa?
+# Räkna lådorna med multiplikationsprincipen
+De olika pizzorna är lådorna och kunderna är föremålen.
+$ 3\cdot4\cdot6=72
+# Räkna med högst 1 kund för varje pizza
+$ 72\cdot1=72
+# Lägg till ett föremål
+$ 72+1=73
+= 73 kunder.
+## 1.617
+? Vilka par av tal har summan 21? Hur många tal kan du välja utan att få med ett helt par?
+# Bestäm lådorna och föremålen
+Dela in talen i par med summan 21.
+$ (1, 20),\ (2, 19),\ \ldots,\ (10, 11)
+De 10 paren är lådorna och de valda talen är föremålen.
+# Räkna med högst 1 tal ur varje par
+$ 10\cdot1=10
+# Lägg till ett föremål
+$ 10+1=11
+Då kommer två tal från samma par, och deras summa är 21.
+= 11 tal.
+## 1.621
+? Hur många elever kan det finnas utan att fem fyller år i samma månad?
+# Bestäm lådorna och föremålen
+De 12 månaderna är lådorna och eleverna är föremålen.
+# Räkna med högst 4 elever i varje månad
+$ 12\cdot4=48
+# Lägg till ett föremål
+$ 48+1=49
+= 49 elever.
+## 1.622
+? Vad är det sämsta som kan hända med de första karamellerna?
+# Bestäm lådorna och föremålen
+De 2 färgerna är lådorna och karamellerna är föremålen.
+# Räkna med högst 1 karamell av varje färg
+$ 2\cdot1=2
+# Lägg till ett föremål
+$ 2+1=3
+= 3 karameller.
+## 1.623
+? Vad är det sämsta som kan hända innan du får någon gul karamell?
+# Räkna på det värsta fallet
+I värsta fall tar du först alla 6 gröna karameller.
+# Sedan är alla karameller gula
+Du behöver ta två till.
+$ 6+2=8
+= 8 karameller.
+## 1.624
+? Hur många olika koder går det att välja?
+# Räkna lådorna med multiplikationsprincipen
+Koderna är lådorna och personerna är föremålen. Varje hjul har 6 val.
+$ 6\cdot6\cdot6\cdot6=6^4=1 296
+# Räkna med högst 1 person för varje kod
+$ 1 296\cdot1=1 296
+# Lägg till ett föremål
+$ 1 296+1=1 297
+= 1 297 personer.
+## 1.776
+? Vad är det sämsta som kan hända innan du får de tröjor du vill ha?
+a)
+# Räkna på det värsta fallet
+Du kan ta en röd, en svart och en vit utan att få två av samma färg.
+$ 1+1+1=3
+# Lägg till ett föremål
+$ 3+1=4
+= 4 tröjor.
+b)
+# Räkna på det värsta fallet
+I värsta fall tar du först alla röda och svarta tröjor.
+$ 5+10=15
+# Sedan är alla tröjor vita
+Du behöver ta två till.
+$ 15+2=17
+= 17 tröjor.
+c)
+# Räkna på det värsta fallet
+I värsta fall tar du först alla röda och svarta tröjor.
+$ 5+10=15
+# Sedan är alla tröjor vita
+Du behöver ta sju till.
+$ 15+7=22
+= 22 tröjor.
+d)
+# Räkna på det värsta fallet
+Det finns bara 5 röda tröjor. I värsta fall tar du dem och 5 av varje annan färg.
+$ 5+5+5=15
+# Lägg till ett föremål
+Nästa tröja är svart eller vit och blir den sjätte av sin färg.
+$ 15+1=16
+= 16 tröjor.
+## 1.777
+? Hur många personer kan det finnas utan att tre fyller år samma dag?
+# Bestäm lådorna och föremålen
+De 366 dagarna är lådorna och personerna är föremålen.
+# Räkna med högst 2 personer på varje dag
+$ 366\cdot2=732
+# Lägg till ett föremål
+$ 732+1=733
+= 733 personer.
+## 1.778
+? Vilka är lådorna när det gäller färger? Och när det gäller valörer?
+a)
+# Bestäm lådorna och föremålen
+De 4 färgerna är lådorna och korten är föremålen.
+# Räkna med högst 2 kort i varje färg
+$ 4\cdot2=8
+# Lägg till ett föremål
+$ 8+1=9
+= 9 kort.
+b)
+# Bestäm lådorna och föremålen
+De 13 valörerna är lådorna och korten är föremålen.
+# Räkna med högst 2 kort av varje valör
+$ 13\cdot2=26
+# Lägg till ett föremål
+$ 26+1=27
+= 27 kort.
+## 1.779
+? Hur många olika sätt finns det att fylla i enkäten?
+# Räkna lådorna med multiplikationsprincipen
+Svarsmönstren är lådorna och personerna är föremålen. Varje fråga har 3 val.
+$ 3\cdot3\cdot3\cdot3\cdot3=3^5=243
+# Räkna med högst 1 person för varje svarsmönster
+$ 243\cdot1=243
+# Lägg till ett föremål
+$ 243+1=244
+= 244 personer.
+## 1.780
+? Hur många olika vikter är möjliga? Hur många tomater ryms om varje vikt förekommer högst sex gånger?
+# Bestäm lådorna och föremålen
+Det finns \(110-75+1=36\) möjliga vikter. De är lådorna och de 250 tomaterna är föremålen.
+# Räkna med högst 6 tomater för varje vikt
+$ 36\cdot6=216
+Det räcker inte till 250 tomater. Minst sju tomater har därför samma vikt.
+# Kontrollera att det inte måste vara fler
+Med sju tomater för varje vikt ryms alla 250.
+$ 36\cdot7=252
+= Minst sju tomater.
