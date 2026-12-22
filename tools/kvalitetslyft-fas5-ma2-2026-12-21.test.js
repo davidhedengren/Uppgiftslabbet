@@ -766,3 +766,18 @@ test('enkla_andragradsekvationer (2.01–6.01): metoden i rubriken, plus- och mi
   assert.notEqual(id('2.128').s, id('2.562').s);
   assert.notEqual(id('2.727').s, id('2.743').s);
 });
+
+test('enkla_andragradsekvationer (2.1129–2.1138, 2.1486–2.1499): förkastad rot i eget steg, inga ensamma Kontroll, eller i svarsraden', () => {
+  const ids = [];
+  for (let n = 1129; n <= 1138; n++) ids.push('2.' + n);
+  for (let n = 1486; n <= 1499; n++) ids.push('2.' + n);
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'enkla_andragradsekvationer', x);
+    const steg = q.s.split('<li>').length - 1;
+    assert.equal((q.s.match(/facit-rubrik/g) || []).length, steg, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\quad|gathered|aligned|facit-rubrik">(Kontroll|Lös ut x|Lös båda ekvationerna)</, x);
+    assert.doesNotMatch(q.s, /facit-svar">.*\\\) och \\\(x=/, x);
+  }
+  for (const x of ['2.1130', '2.1131', '2.1132', '2.1135', '2.1137', '2.1495']) assert.match(id(x).s, /positiv|negativ/, x);
+});

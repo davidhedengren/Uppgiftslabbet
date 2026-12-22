@@ -1066,4 +1066,26 @@ Kontroller:
 - Alla kort visades på mobil och dator; inga rader är för breda.
 - Validatorn gav inga nya fynd, och hela Ma2-sviten går igenom med samma kända fel.
 
-Nästa: `enkla_andragradsekvationer` 2.1129–2.1499.
+Nästa: `enkla_andragradsekvationer` 2.1129–2.1499, se nedan.
+
+## `enkla_andragradsekvationer`, andra delen: 2.1129–2.1138 och 2.1486–2.1499
+
+Byggskript: `tools/bygg-fas5-ma2-enkla-andragradsekvationer-b-2026-12-22.py`. Alla 24 uppgifter är omskrivna, och
+svaren är omräknade och oförändrade.
+
+- 2.1129–2.1138 hade ⇒-kedjor, \quad och gathered. Sidan, radien, tiden och förändringsfaktorn förkastade den
+  negativa roten inom parentes i en formelrad. Nu står det i ett eget steg eller en mening.
+- Rubrikerna namnger formeln, till exempel ”Cirkelns area: \(A=\pi r^2\), med den nya radien \(r+2\)” och
+  ”Pythagoras sats: \(a^2+b^2=c^2\) med två lika långa kateter”.
+- 2.1486–2.1499 (påfyllnaden 2026-12-08) hade ett ensamt ”Kontroll” som rubrik, aligned och ⇒. Nu har varje
+  uppgift en egen kontroll med en av lösningarna.
+- Svarsraderna säger nu ”eller” om två lösningar, inte ”och”.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (24 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel, också de äldre testerna `ma2-enkla-andragrad-2026-12-08` och
+  `ma2-omgang-6-2026-10-25`.
+
+Nästa: `enkla_andragradsekvationer` 2.1500–2.1517.
