@@ -3038,3 +3038,22 @@ test('vård och omsorg (5.31–5.52): steglistor, egna ledtrådar och eget huvud
   assert.match(id('5.43').s, /17\s520/);
   assert.match(id('5.51').s, /x_T=10/);
 });
+
+test('vård och omsorg (5.53–5.180): steglistor, grafisk lösning och eget huvudfacit', () => {
+  const ids = ['5.54', '5.55', '5.56', '5.57', '5.58', '5.59', '5.60', '5.64', '5.68', '5.146', '5.147', '5.157', '5.158',
+    '5.175', '5.179'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, q.alternativ, q.spelDelar]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|aligned|gathered|alltså|[Uu]ngefär|dessutom|\bCa\b|extrapol/, x);
+    assert.doesNotMatch(q.s, /facit-rubrik">—</, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+  }
+  for (const x of ['5.56', '5.57', '5.60']) {
+    const d = id(x).spelDelar;
+    assert.equal(new Set(d.map(k => k.ledtrad)).size, 3, x);
+  }
+  assert.match(id('5.56').s, /pq-formeln/);
+  assert.match(id('5.179').s, /221\{,\}7/);
+  assert.match(id('5.160').alternativ.find(a => a.ratt).txt, /^Cirka 90 %/);
+});

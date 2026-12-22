@@ -4168,4 +4168,20 @@ Svaren är kontrollräknade och oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
 
-Nästa: `vard_omsorgsprogrammet` 5.53–5.180.
+Nästa: `vard_omsorgsprogrammet` 5.53–5.180, se nedan.
+
+## `vard_omsorgsprogrammet`, andra delen: 5.53–5.180 (området klart)
+
+21 uppgifter (`tools/bygg-fas5-ma2-vard-b-2026-12-22.py`).
+
+- 5.56 löses med pq-formeln, och maxvärdet hittas med symmetrilinjen.
+- 5.54, 5.59 och 5.175 b löses grafiskt i GeoGebra.
+- 5.56, 5.57 och 5.60 har eget huvudfacit, och varje delkort har en egen ledtråd.
+- 5.160 har alternativet ”Cirka 90 % …” i stället för ”Ungefär 90 % …”.
+- 5.179 räknas dos för dos. Ett avrundningsfel i mellanledet är rättat till 221,7 mg.
+
+Svaren är kontrollräknade och oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `vvs_fastighetsprogrammet` (43).
