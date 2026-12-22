@@ -707,3 +707,5 @@ Bilderna visar dagens vy bredvid förslaget. Lokala tester av Uppgiftslabbet e86
 - 2026-12-22, omgång 15: alla 3 365 ledtrådar i Ma3c som bara gav en metod eller formel ställer nu en eller två frågor i stället (50 områden). Dessutom borttaget onödig etta i ”−1x” på fyra ställen, enheten kW·min visas rätt i facit till 3.42 och metertecknet i Ma1 2.652 står inte längre som variabel.
 
 - 2026-12-22, omgång 16: alla 3 112 ledtrådar i Ma1 som bara gav en uppmaning eller ett samband ställer nu frågor. Varje ledtråd är egen inom sitt område. Källa: `tools/ledtradar-ma1-fragor-formel-2026-12-22.txt`. Testet för ledtrådar som frågor gäller nu även Ma1. Rättningen är kontrollerad i alla sex kurser.
+
+- 2026-12-22, omgång 17: 4 492 ledtrådar i Fy1 som bara gav en formel eller en uppmaning är omskrivna till frågor, i alla 56 områden. Därmed frågar alla ledtrådar i de sex kurserna. Några gamla ledtrådar avslöjade svaret eller hade fel tal (2.296, 3.262, 3.693, 4.623a). Testet i `tools/variation-2026-12-22.test.js` gäller nu även Fy1. Texterna står i `tools/ledtradar-fy1-fragor-formel-2026-12-22.txt`.

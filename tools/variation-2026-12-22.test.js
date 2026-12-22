@@ -75,9 +75,9 @@ test('lösningarna stämmer', () => {
   a.deepEqual(Q('uppgiftermato2.js')['1.582'].rättSvar, [0, 180]);
 });
 
-test('alla ledtrådar i Fy2, Matf1, Ma1, Ma3c och Ma4 ställer en fråga', () => {
+test('alla ledtrådar i Fy1, Fy2, Matf1, Ma1, Ma3c och Ma4 ställer en fråga', () => {
   const fel = [];
-  for (const u of [...las('uppgifter2.js'), ...las('uppgiftermatf1.js'), ...las('uppgifterma1.js'), ...las('uppgiftermato1.js'), ...las('uppgiftermato2.js')]) if (!u.historisk) for (const [e, h] of [['', u.ledtrad], ...(u.spelDelar || []).map(d => [d.etikett, d.ledtrad])])
+  for (const u of [...las('uppgifter.js'), ...las('uppgifter2.js'), ...las('uppgiftermatf1.js'), ...las('uppgifterma1.js'), ...las('uppgiftermato1.js'), ...las('uppgiftermato2.js')]) if (!u.historisk) for (const [e, h] of [['', u.ledtrad], ...(u.spelDelar || []).map(d => [d.etikett, d.ledtrad])])
     if (ren(h).trim() && !h.includes('?')) fel.push(u.id + e);
   a.deepEqual(fel, []);
 });
