@@ -1502,3 +1502,15 @@ test('potensregler (2.172–2.680): potenslagen i rubriken, en lag per steg och 
     assert.doesNotMatch(q.ledtrad, /Försök först skriva om/, x);
   }
 });
+
+test('potensregler (2.682–2.691): nivå 4–5 med tricket i rubriken och egna ledtrådar', () => {
+  for (const x of ['2.682', '2.683', '2.684', '2.685', '2.686', '2.687', '2.688', '2.689', '2.690', '2.691']) {
+    const q = id(x);
+    assert.equal(q.omr, 'potensregler', x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|aligned|\\q?quad|[Aa]lltså|Därmed/, x);
+    assert.doesNotMatch(q.ledtrad, /Försök först skriva om/, x);
+  }
+  for (const x of ['2.686', '2.691']) assert.match(id(x).s, /Dela det/, x);
+  assert.match(id('2.689').s, /Multiplicera de två sambanden/);
+});

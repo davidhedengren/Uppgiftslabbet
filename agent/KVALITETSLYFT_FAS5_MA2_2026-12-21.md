@@ -2349,4 +2349,23 @@ Uppgiftstexterna och svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `potensregler` 2.682–2.1805.
+Nästa: `potensregler` 2.682–2.1805, se nedan.
+
+## `potensregler`, andra delen: 2.682–2.691
+
+Den här delen omfattar 10 uppgifter på nivå 4–5 (`tools/bygg-fas5-ma2-potensregler-b-2026-12-22.py`).
+
+Vad som var fel:
+- Facit var stycken med ”Alltså”, ”Därmed” och ⇒.
+- Flera facit slutade mitt i en mening (”och”, ”Därför”) före svarsraden.
+- Alla tio hade samma allmänna ledtråd.
+
+Vad som ändrades:
+- Rubrikerna skriver nu ut potenslagen och tricket: att dela eller multiplicera sambanden (2.686, 2.689, 2.691) eller att skriva \(x^9\) och \(x^6\) med \(x^3\) (2.684).
+- Ledtrådarna pekar på uppgiftens eget första steg.
+
+Uppgiftstexterna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `potensregler` 2.1781–2.1805.
