@@ -3283,4 +3283,20 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och `granska-svg` ger 0 ERROR. De nya figurerna får samma heuristiska varningar som uppgiftens egna figurer (vinkelbågar i trånga hörn). De är granskade visuellt.
 
-Nästa: `yttervinkelsatsen` 3.2053–3.2165.
+Nästa: `yttervinkelsatsen` 3.2053–3.2165, se nedan.
+
+## `yttervinkelsatsen`, femte delen: 3.2053–3.2165
+
+Den här delen omfattar 16 uppgifter (`tools/bygg-fas5-ma2-yttervinkelsatsen-e-2026-12-22.py`). Påfyllnaden hade stegfacit, men rubrikerna saknade matematik, till exempel ”Yttervinkelsatsen”, ”Lös”, ”Kontroll” och ”Allmänt”, och det fanns ⇒-kedjor och rader med \quad.
+
+- Satsen står i rubriken med uppgiftens vinklar, och varje räkning står på en egen rad. Prövningen heter ”Pröva …”.
+- 3.2060 och 3.2061 får `fig_yttervinkel` i facit.
+- 3.2067 använder yttervinkelsatsen två gånger, med triangeln i rubriken.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Området är klart. Alla 67 uppgifter har stegfacit med matematik i rubriken och utan aligned, gathered, quad och ⇒, och ett områdestest kontrollerar det.
+
+Nästa: `randvinkel_medelpunkt`.

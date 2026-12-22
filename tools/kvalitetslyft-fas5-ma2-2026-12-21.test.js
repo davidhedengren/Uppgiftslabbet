@@ -2155,3 +2155,19 @@ test('yttervinkelsatsen (3.490–3.562): stegfacit, figurer med hjälplinje och 
   for (const x of ['3.490', '3.556', '3.560']) assert.match(id(x).s, /<svg/, x);
   assert.match(id('3.556').s, /hjälplinjen från \\\(A\\\) genom \\\(D\\\)/i);
 });
+
+test('yttervinkelsatsen (3.2053–3.2165): matematik i rubrikerna, området klart', () => {
+  for (const x of ['3.2053', '3.2054', '3.2055', '3.2056', '3.2057', '3.2058', '3.2059', '3.2060', '3.2061', '3.2062', '3.2063',
+    '3.2064', '3.2065', '3.2066', '3.2067', '3.2165']) {
+    const q = id(x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\q?quad|facit-rubrik">(Kontroll|Lös|Allmänt|Yttervinkelsatsen)</, x);
+  }
+  const omr = bank.filter((q) => q.omr === 'yttervinkelsatsen');
+  assert.equal(omr.length, 67);
+  for (const q of omr) {
+    assert.match(q.s, /facit-steglista/, q.id);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, q.id);
+    assert.doesNotMatch(q.s, /aligned|gathered|\\q?quad|\\Rightarrow/, q.id);
+  }
+});
