@@ -1,0 +1,489 @@
+## 0.1070
+? Vilka tiopotenser står prefixen mega, giga och nano för?
+## 0.760
+? Hur skriver du 35 % i decimalform? Vad är det hela i uppgiften?
+## 0.772
+? Hur många gånger större är \(y\) än \(x\)?
+## 0.800
+? Vad gäller alltid för grafen till ett proportionellt samband? Hur många gånger större är \(y\) än \(x\) i punkten?
+## 2.07
+? Var skär linjen \(y\)-axeln? Hur mycket ändras \(y\) när du går ett steg åt höger?
+## 2.10
+? Vad är bas och vad är exponent i uttrycket? Vilken av dem varierar?
+## 2.23
+? Vad betyder \(f(4)=17\)? Vilket tal måste stå inne i funktionen för att värdet ska bli 17?
+?a Vad ska stå i stället för \(x\) i uttrycket, och vad ska uttrycket bli lika med?
+## 2.25
+? Vad händer när hela uttrycket för \(g(x)\) sätts in i stället för \(x\)? Vad måste gälla för koefficienterna om uttrycken ska vara lika för alla \(x\)?
+## 2.26
+? Vad ska stå i stället för \(x\)? Vilket tecken får produkten?
+## 2.32
+? Vilket tal i ekvationen saknas? Hur hjälper den givna punkten dig att hitta det?
+?a Hur hjälper punkten dig att hitta \(m\)? Vilket värde har \(y\) i ett nollställe?
+?c Hur hjälper punkten dig att hitta \(m\)? Vad ska du göra när hela ekvationen är känd?
+## 2.35
+? Hur mycket ökar \(y\) varje gång \(x\) ökar med 2? Vilket tal i tabellen visar startvärdet?
+## 2.41
+? Vilken storhet är känd och vilken söks i varje deluppgift?
+?a Vad ska stå i stället för \(r\) i formeln? Vilken räkneoperation ska göras först?
+?b Vilken storhet i formeln känner du till? Hur får du \(r\) ensamt?
+## 2.42
+? I vilka deluppgifter är \(x\) känt? Vad är känt i den sista?
+## 2.45
+? Vilket av talen \(k\) och \(m\) känner du redan? Hur ger punkten det andra?
+## 2.49
+? Vilken av punkterna ger \(m\) direkt? Hur mycket ändras \(y\) mellan punkterna?
+## 2.50
+?a Vilka två punkter på linjen beskriver villkoren? Hur mycket ändras \(y\) mellan dem?
+## 2.55
+? Vilket tal i funktionen beskriver ökningen per steg? Vad är funktionsvärdet tre steg tidigare?
+## 2.63
+?a Vilket av talen sätts in i funktionen och vilket kommer ut?
+?b Vilket av talen hör till \(x\)-axeln?
+## 2.72
+? Vilket värde får du av formeln för varje \(x\) i tabellen?
+## 2.74
+? Vilket uttryck blir 0 för just de tre \(x\)-värdena i tabellen men inte för andra?
+## 2.83
+? Var har parabeln sin lägsta punkt? I vilken ände av intervallet ligger grafen högst?
+## 2.89
+? Vad ska stå i stället för \(x\)? Vilken räkneoperation ska göras först?
+## 2.108
+? Vilket tal visar hur mycket \(y\) ändras när \(x\) ökar med 1?
+## 2.109
+?b Hur mycket ändras funktionsvärdet mellan två punkter som stämmer? Hur mycket blir det på tre steg?
+## 2.116
+? Vilken lutning har den givna linjen? Vad gäller för produkten av två vinkelräta linjers lutningar?
+## 2.117
+? Hur får du \(y\) ensamt på ena sidan?
+## 2.121
+? Vilken koordinat är noll på \(x\)-axeln? Vilken är noll på \(y\)-axeln?
+## 2.123
+? Vilket av talen i ekvationen är lutningen, och vilket visar var linjen skär \(y\)-axeln?
+## 2.124
+? Vilket av talen \(k\) och \(m\) saknas? Hur kan punkten ge det?
+## 2.125
+? Vilket tal hör ihop med \(x\)? Vilket tecken har det?
+## 2.129
+? Vilken av punkterna ligger på \(y\)-axeln, och vad säger den? Hur mycket ökar \(y\) mellan punkterna?
+## 2.134
+? Vad säger \(f(0)\) om funktionen? Hur kan du skriva lutningen med hjälp av \(a\)?
+## 2.147
+? Vilken ekvation ger det första påståendet, och vilken ger det andra? Vad säger de om \(kp\) och \(kq\) jämfört med \(m\)?
+## 2.150
+? Vilket av talen ska multipliceras med \(x\)? Vilket ska stå ensamt?
+## 2.151
+? Vilken lutning och vilket nollställe har \(f\)? Vad vet du då om \(g\)?
+## 2.154
+? Vilket värde har funktionen i ett nollställe?
+## 2.157
+? Hur mycket har \(y\) ändrats när du går från punkten tillbaka till \(y\)-axeln?
+## 2.158
+? Vilken av linjerna känner du helt? Vad är dess \(y\)-värde när \(x=3\)?
+## 2.159
+? Vad måste gälla för en punkts koordinater om punkten ligger på linjen?
+## 2.160
+? Vilken lutning har \(L\), och vilken lutning måste då \(M\) ha? Hur beror triangelns kateter på var \(M\) skär axlarna?
+## 2.161
+?c Vilket av talen ska multipliceras med \(x\)?
+## 2.165
+?c Vilket \(y\)-värde har linjen när \(x=4\)? Är det samma som punktens?
+## 2.167
+? Vilken av punkterna ger startvärdet? Hur mycket ökar funktionsvärdet för varje steg i \(x\)-led?
+## 2.168
+? Vad händer med de tre villkoren om \(a=0\)? Vilken lutning får linjen annars?
+## 2.170
+? Vad kostar resan innan bilen har börjat rulla? Hur mycket kostar själva kilometrarna?
+## 2.171
+? Hur mycket ändras funktionsvärdet när \(x\) ökar med 3? Vad säger \(f(0)\) om funktionen?
+## 2.174
+? Vad säger \(f(0)\) om funktionen? Hur kan du skriva lutningen med hjälp av \(p\)?
+## 2.175
+? Hur mycket ökar funktionsvärdet när \(x\) ökar från 1 till 2? Vad är det då vid \(x=0\)?
+## 2.183
+? Hur mycket ökar \(y\) när \(x\) ökar med 1? Vilket tal ger skärningen med \(y\)-axeln?
+## 2.184
+? Vad har två parallella linjer gemensamt? Vad blir \(m\) när linjen går genom origo?
+## 2.195
+?c Var står \(x\) i uttrycket, som bas eller som exponent? Vilken potens av \(x\) är det?
+## 2.202
+? Vad är värdet efter 10 år i varje modell? Vad växer för varje år i modell B men inte i modell A?
+## 2.207
+? Vilken lutning har den givna linjen? Vad behöver du punkten till?
+## 2.212
+? Var skär linjen axlarna, uttryckt med \(a\)? Hur hör de längderna ihop med triangelns area?
+## 2.213
+?b Vilken koordinat är noll på \(x\)-axeln?
+## 2.217
+? Vad händer när hela uttrycket för \(f(x)\) sätts in i stället för \(x\)? Vad måste gälla för koefficienterna om uttrycken ska vara lika för alla \(x\)?
+## 2.222
+? Vilken kolumn visar var linjen skär \(y\)-axeln? Hur mycket ändras funktionsvärdet när \(x\) ökar med 1?
+## 2.224
+? Vilket av talen \(k\) och \(m\) saknas? Vilken punkt ger villkoret?
+## 2.226
+? Hur kan du faktorisera skillnaden mellan två kvadrater? Vad får du göra med faktorn \(a-b\) när talen är olika?
+## 2.229
+? Vad ska stå i stället för \(x\)? Hur många decimaler får produkten?
+## 2.232
+? Vad händer när hela uttrycket för \(f(x)\) sätts in i stället för \(x\)? Hur många fall ger det, och vilka uppfyller det andra villkoret?
+## 2.234
+? Vad händer med uttrycket när \(x\) byts mot 4? Vad ska räknas ut först?
+## 2.246
+? Vilket värde har \(y\) när \(x=0\)? Hur mycket ökar \(y\) för varje steg?
+## 2.249
+? Hur många gånger har populationen multiplicerats med samma faktor på två år?
+## 2.252
+? När börjar modellen gälla? Vad är mängden när behållaren är tom?
+## 2.253
+? Hur ser du skillnad på en rät linje och en exponentialkurva? Var skär grafen \(y\)-axeln?
+## 2.258
+? Vad ska stå i stället för \(x\)? Vilket tecken får produkten av två negativa tal?
+## 2.260
+? Vilken av punkterna ligger på \(y\)-axeln? Hur mycket ökar \(y\) mellan punkterna?
+## 2.262
+? Vad får man betala även om hyrtiden är noll? Vilken del beror på antalet timmar?
+## 2.265
+? Hur mycket ökar funktionen när \(x\) ökar med 3? Vad är då ökningen per steg?
+## 2.282
+? Vad händer när hela uttrycket för \(f(x)\) sätts in i stället för \(x\)? Vad måste gälla för koefficienterna om uttrycken ska vara lika för alla \(x\)?
+## 2.287
+? Vilken av koordinaterna sätts in i funktionen? Vilken är funktionsvärdet?
+## 2.288
+?b Vad ska uttrycket vara lika med? Hur många tal har samma kvadrat?
+## 2.290
+? Var har grafen sin symmetrilinje? När har två olika \(x\)-värden samma funktionsvärde?
+## 2.307
+? Vilken storhet är 12 och vilken är 38? Vilka enheter har de?
+## 2.309
+? Vilka värden har funktionen i intervallets ändpunkter? Finns det värden däremellan som hoppas över?
+## 2.318
+? Kan tiden vara negativ? När är behållaren tom?
+## 2.320
+? Vilket tal visar hur mycket funktionen ändras när \(x\) ökar med 1?
+## 2.323
+? Hur mycket ändras värdet när \(x\) ökar med 1? Hur mycket blir det på tre steg?
+## 2.327
+? Vilka tal känner du till i linjens ekvation? Vilket är det enda som saknas?
+## 2.331
+? Vad är \(y\) när \(x=0\)? Ökar eller minskar \(y\) sedan, och med hur mycket?
+## 2.333
+? Vilken del av uttrycket är värdet vid start? Vilket tecken ska ändringen ha?
+## 2.334
+? Vad kostar resan innan bilen har börjat rulla? Vilken del av priset beror på sträckan?
+## 2.358
+? Vad ska stå i stället för \(x\), och vad ska uttrycket bli lika med?
+## 2.359
+? Vad blir \(x^3\) i den givna punkten? Vilket tal ska det då multipliceras med?
+## 2.368
+? Vad blir värdet av modellen när \(t=0\)?
+## 2.383
+? Hur mycket ökar \(y\) när \(x\) ökar med 1? Hur kan du då räkna dig bakåt till \(x=0\)?
+## 2.417
+? Vilken räkneoperation ska göras först, potensen eller multiplikationen?
+## 2.418
+? Vilken räkneoperation ska göras först? Ska svaret bli större eller mindre än startvärdet?
+## 2.419
+? Hur många gånger större har värdet blivit från \(x=0\) till \(x=2\)?
+## 2.422
+? Hur ser linjen ut när \(y\) står ensamt? Hur lutar en linje som skär den i rät vinkel?
+## 2.424
+? Vad har två parallella linjer gemensamt? Hur får du fram det ur den givna ekvationen?
+## 2.438
+? Hur högt står vattnet när tanken är tom?
+## 2.443
+? Vad ska stå i stället för \(x\)? Vilken räkneoperation ska göras först?
+## 2.447
+? Vad säger punkten på \(y\)-axeln om formeln? Vilken koordinat är noll på \(x\)-axeln?
+## 2.453
+? Hur många gånger fler celler är det efter fyra timmar? Hur många gånger har samma faktor då använts?
+## 2.482
+? Hur mycket ändras \(y\) mellan punkterna, och hur mycket ändras \(x\)? Vad händer när du subtraherar ett negativt tal?
+## 2.483
+? Vilka tal i linjens ekvation känner du till? Vilket är det enda som saknas?
+## 2.495
+? Är det \(x\) eller funktionsvärdet som är känt? Vilken ekvation ger det?
+## 2.497
+? Vad måste \(\frac{x}{2}\) vara för att summan ska bli noll?
+## 2.539
+? Vad läggs till varje år i plan A? Vad multipliceras beloppet med varje år i plan B?
+## 3.114
+? Vilken förändringsfaktor har varje lön? Vad vet du om de två nya lönerna?
+## 3.139
+? Vilken förändringsfaktor gäller de två första åren, och vilken gäller de tre följande? Vad ska produkten av alla fem bli?
+## 3.160
+? Vilka två förändringsfaktorer multipliceras? Vad säger produkten av dem när du redan vet summan av procentsatserna?
+## 3.164
+? Vilka två förändringsfaktorer multipliceras? Känner du igen någon räkneregel i den produkten?
+## 3.179
+?b Hur räknar du ut en kvadrats area? Vilken av ekvationens lösningar kan vara en längd?
+## 3.403
+? Hur många gånger har samma förändringsfaktor använts? Vad händer om du prövar Leos svar tre gånger om?
+## 3.537
+? Hur många gånger har samma förändringsfaktor använts på 20 år? Vad är det som söks i b, basen eller exponenten?
+## 3.440
+? Hur stor del av 360 är 25 %? Kan du räkna det i huvudet?
+## 3.441
+? Hur mycket är 10 % av 80? Hur mycket till behövs?
+## 3.442
+? Vad är delen och vad är det hela? Hur blir kvoten till procent?
+## 3.443
+? Hur många hundradelar är 0,35?
+## 3.444
+? Vad betyder promille? Hur mycket är en tusendel av 25 000?
+## 3.448
+? Är 30 kr delen eller det hela? Hur mycket är då 1 %?
+## 3.451
+? Hur många procent av priset utan moms ska kunden betala?
+## 3.452
+? Är det skillnaden mellan två procentsatser eller en procentuell förändring som söks?
+## 4.03
+? Vilka två sidor känner du till, sett från vinkeln? Vilket trigonometriskt samband använder just dem?
+## 4.11
+? Vilken av sidorna är hypotenusan? Var ska den stå i Pythagoras sats?
+## 4.21
+? Hur långt är det i \(x\)-led från A till C? Hur långt måste det då vara i \(y\)-led, och åt vilka håll?
+## 4.38
+? Vad betyder tangens som förhållande mellan två sidor? Vilka sidlängder kan du välja?
+## 4.51
+? Vilken av de kända sidorna ligger mitt emot vinkeln? Vilken funktion hör ihop med den och hypotenusan?
+## 4.54
+? Hur många meter stiger vägen på 100 m vågrätt? Vilka sidor är det i en rätvinklig triangel?
+## 4.58
+? Vilka sidor i en rätvinklig triangel beskriver procenttalet? Söks vinkeln eller förhållandet mellan sidorna?
+## 4.60
+? Hur långa blir de två sidorna om du väljer kateten till 1? Vilket trigonometriskt samband använder dem?
+## 4.67
+? Vilka två sidor beskriver lutningen, sett från vinkeln? Blir vinkeln dubbelt så stor när förhållandet blir det?
+## 4.71
+? Vilken sida är det som söks, en katet eller hypotenusan?
+## 4.112
+? Hur många gånger större är vektorns \(y\)-komponent än 3? Vad händer då med \(x\)-komponenten?
+## 4.116
+? Vilka sidor är motstående, närliggande och hypotenusa, sett från \(v\)? Söker du en kvot eller en vinkel?
+## 4.149
+? Kan du skriva båda längderna med hjälp av \(|\vec u|\) och \(k\)? När är \(1-k\) positivt och när är det negativt?
+## 4.158
+? Vad måste gälla för \(x\)-komponenterna, och vad måste gälla för \(y\)-komponenterna?
+## 4.174
+? Vad är det som fördubblas i a, och vad är det som fördubblas i b? Vilken vinkel behöver du känna till i b?
+## 4.187
+? Vilka komponenter ska räknas ihop? Vad händer med tecknen när en vektor subtraheras?
+## 4.197
+? Vilken sida ligger mitt emot den räta vinkeln? Vad är summan av kateternas kvadrater?
+## 4.203
+? Är 50 cm en katet eller hypotenusan? Ska kvadraterna adderas eller subtraheras?
+## 4.224
+? Vilka två sidor är det fråga om, sett från vinkeln? Vilket trigonometriskt samband använder just dem?
+## 4.415
+? Hur tar du dig från slutpunkten tillbaka till startpunkten?
+## 5.44
+? Hur många fält ska vara gröna? Hur många delar ska resten fördelas på?
+## 5.154
+? På hur många sätt kan man lyckas exakt en gång på två försök? Hur stor är sannolikheten för varje sätt?
+## 5.160
+? Av dem som har rätt på uppgift 1, hur många har också rätt på uppgift 2? Hur många har då stannat vid en rätt?
+## 6.12
+? Mellan vilka två heltalspotenser av 2 ligger 35?
+## 6.41
+?b Hur många gånger ryms 8 procentenheter i hela laddningen?
+## 6.45
+? Vilka två värden på Miras rad behövs för att räkna ut lönen? Vad börjar en formel med?
+## 6.65
+? Hur kan du rita de båda leden som två grafer? Vad visar skärningen?
+## 6.66
+? Vilka värden har modellerna vid \(t=0\)? Vilken graf ligger överst mellan skärningarna?
+## 6.68
+? Vad är den linjära modellens värde vid \(t=8\)? Hur många gånger större än startvärdet är det?
+## 6.71
+? Vad visar grafen till vänsterledet, och var når den höjden 180?
+## 6.83
+? Hur många detaljer finns när passet börjar? Hur många tillkommer varje timme?
+## 6.90
+? Vad säger omkretsen om summan av \(a\) och \(b\)? Vilka par av positiva heltal passar?
+## 6.106
+? Med vilken faktor ändras befolkningen varje år, och med vilken ändras utsläppen per person? Vad ska produkten bli efter 8 år?
+## 6.133
+? Hur mycket vatten finns från början? Vilket tecken ska ändringen per minut ha?
+## 6.141
+? Hur många dagar växer skillnaden med varje år? Vilken punkt vet du att modellen går genom?
+## 7.14
+?b Hur många milliliter går det på en liter? Ska talet bli större eller mindre?
+## 7.62
+?a Hur många liter rymmer en kubikmeter?
+## 7.89
+? Hur stor del av maxvärdet får användas när marginalen är borträknad?
+## 7.123
+? Hur lång tid tar det att pumpa 7,50 m³ vid det flödet? Vilka enheter behöver stämma överens?
+?a Hur lång tid tar det att pumpa 7,50 m³ vid det flödet? Vilka enheter behöver stämma överens?
+## 7.124
+? Hur många kvadratcentimeter får plats i en kvadrat med sidan 1 m?
+## 7.127
+?a Hur många kubikcentimeter går det på en liter?
+## 7.130
+?b Hur många gram går det på ett kilogram? Ska talet bli större eller mindre?
+## 7.131
+?c En kubikmeter är hur många liter? Ska svaret bli större eller mindre än talet du börjar med?
+## 7.166
+?b Vad gäller för kostnaderna när bergvärmen precis har betalat sig?
+## 7.516
+? Hur många kubikmeter skiljer det mellan avläsningarna? Hur många liter är en kubikmeter?
+## 0.840
+? Vad måste värdet vara när den andra storheten är noll? Vad händer vid en fördubbling?
+## 0.879
+? Vad händer med tecknet när ett negativt tal kvadreras? Hör minustecknet framför till kvadraten?
+## 0.986
+? Vad blir \(y\) när \(x=0\)? Vad händer med \(y\) när \(x\) fördubblas?
+## 0.987
+? Hur många gånger större är \(y\) än \(x\) i den första kolumnen?
+## 0.994
+? Vad måste \(b\) vara när \(c=20\)?
+## 1.1156
+?b Vilket av uttrycken är lättast att räkna med, det ursprungliga eller det förenklade?
+## 1.1176
+? Vad blir uttrycket om du förenklar det först? Vilket tecken får produkten av två negativa tal?
+## 1.1191
+? Hur räknar du ut en rektangels area? Vad måste stå runt en sida som är en summa?
+## 4.594
+? Hur djupt är gruset i meter? Hur många liter är en kubikmeter?
+## 4.595
+? Hur stor är radien? Hur många liter är en kubikmeter?
+## 1.1315
+? Vad måste gälla för de båda leden när \(x=2\)?
+## 1.1316
+? Vad blir högerledet när \(x=5\)? Vad måste då \(a\) vara?
+## 1.1334
+? Vad blir vänsterledet när \(x=2\), och vad blir högerledet?
+## 4.714
+? Hur många kubikcentimeter är 30 liter? Över hur stor bottenyta fördelas vattnet?
+## 4.716
+? Hur många liter jord rymmer pallkragen? Vad gör du om det sista inte fyller en hel säck?
+## 4.717
+? Vad visar arean, längden runt om eller hur mycket yta som täcks?
+## 4.721
+? Är det radien eller diametern du känner till? Vad ska kvadreras?
+## 4.722
+? Är det radien eller diametern du känner till? Ungefär hur många gånger längre än diametern är omkretsen?
+## 4.723
+? Vilket av måtten är vinkelrätt mot basen?
+## 4.759
+? Vilken storhet i formeln för cirkelns area känner du till? Hur får du radien ur \(r^2\)?
+## 3.622
+? Vad blir den totala förändringsfaktorn vid en fördubbling? Hur många gånger har den årliga faktorn använts?
+## 3.625
+? Hur stor del av värdet finns kvar efter tre år? Hur många gånger har den årliga faktorn använts?
+## 3.626
+? Vilken förändringsfaktor motsvarar en halvering? Hur många gånger har faktorn per timme använts?
+## 2.605
+? Vad ska stå i stället för \(v\)? Vad ska räknas ut först, kvadraten eller multiplikationen?
+## 2.606
+? Vad blir \(x^n\) när \(x=1\)? Hur många gånger större blir \(y\) när \(x\) fördubblas?
+## 2.609
+? Hur många gånger större blir hastigheten? Vad händer när den ökningen upphöjs till 3?
+## 3.655
+? Vilken förändringsfaktor har varje år? Vad ska produkten av dem vara?
+## 6.433
+? Vilket värde har x innan varv 3 börjar? Vad gör programraden med det?
+## 7.746
+? Hur många timmar är beredaren igång totalt? Hur mycket energi använder den på en timme?
+## 2.628
+? Hur mycket ändras \(x\) och hur mycket ändras \(y\) mellan punkterna? Stiger eller faller linjen?
+## 2.631
+? Hur många grader Fahrenheit ökar temperaturen när Celsius ökar från 0 till 100? Hur stor del av den vägen är 25 °C?
+## 1.1545
+? Vad ska stå i stället för \(L\)? Vilken räkneoperation ska göras först?
+## 4.796
+? Vilka sidor i en rätvinklig triangel motsvarar komponenterna och längden?
+## 5.660
+? Hur räknar du ut sannolikheten för att båda inträffar när händelserna är oberoende? Vad räknas två gånger när du adderar?
+## 5.661
+? Hur stor är sannolikheten att inte få någon sexa alls på ett kast, två kast, tre kast?
+## 5.663
+? Vad skulle sannolikheten för att båda inträffar vara om händelserna var oberoende?
+## 0.1263
+? Vad är sidorna i meter? Hur många gånger får transistorns sida plats längs kvadratens sida?
+## 1.1562
+? Vilket tecken får varje term när minustecknet framför den andra parentesen räknas med?
+## 7.781
+? Hur många liter rymmer poolen till det djupet? Hur många minuter tar det då?
+## 7.784
+? Hur många sekunder är hela tiden, och hur stor del av en timme är den?
+## 7.793
+? Hur stor är den totala effekten? Vilken storhet i formeln söks?
+## 0.1321
+? Vad ska räknas ut först: parentes, potens, multiplikation eller addition?
+?a Hur många tvåor ska multipliceras? Vad ska göras sist?
+?b Hör exponenten till trean eller bara till tvåan?
+## 1.1663
+? Hör exponenten till tvåan eller bara till \(x\)? Vad ska räknas ut först?
+## 1.1669
+? Vilka storheter i formeln känner du till, och vilken söks?
+?b Vilka storheter känner du till? Hur blir du av med division med 2?
+## 1.1674
+?c Vilka storheter känner du till? Kan du räkna ihop två av dem först?
+## 1.1707
+? Vilket tecken får \(4x\)? Vad händer när du subtraherar ett negativt tal?
+## 1.1719
+?b Vad ska stå i stället för \(t\)? Vilken avgift betalas bara en gång?
+## 1.1776
+?b Vad ska uttrycket för omkretsen vara lika med? Vilken av sidorna blir längst då?
+## 1.1785
+?b Vad betyder det att en parentes är i kvadrat? Hur många produkter blir det innan du förenklar?
+## 1.1793
+? Hur många produkter blir det? Vilken av dem är produkten av två negativa termer?
+## 1.1803
+? Hur många termer ger kvadraten innan du förenklar? Vilken av dem glöms lätt bort?
+## 1.1823
+? Vilken storhet i formeln känner du till, och vilken söks?
+?b Är det trycket eller höjden som är känt?
+## 1.1824
+? Är det höjden eller temperaturen som är given? Vad betyder minustecknet i formeln?
+?b Vilket värde har \(T\) när det är noll grader?
+## 1.1827
+? Hur lång tid tar resan dit, och hur lång tid tar resan hem? Vilken sträcka och tid hör till hela resan?
+## 1.1828
+? Är det förbrukningen eller kostnaden som är given? Vilken del av kostnaden är fast?
+?b Är det kostnaden eller förbrukningen som är känd?
+## 1.1829
+?c Är det kostnaden eller tiden som är känd? Vad ska räknas bort först?
+## 1.1831
+?c Är det rörlängden eller golvytan som är känd? Vad ska räknas bort först?
+## 1.1838
+?b Är det numret eller talet i följden som är känt?
+## 1.1846
+? Vad är en och en halv gång Kalles lön? Tjänar Lisa mer eller mindre än det?
+## 1.1848
+? Vilken gemensam nämnare har bråken i nämnaren? Vad händer när du dividerar med ett bråk?
+## 1.1858
+? Vilka termer får du när varje term i den första parentesen multipliceras med varje term i den andra? Finns det några som kan slås ihop?
+## 1.1872
+?a Vad ger varje formel vid 30 °C?
+## 1.1881
+? Hur många produkter blir det? Vilka av termerna kan läggas ihop?
+## 1.1882
+? Är det golvytan eller effekten som är given? Vad står talet 2 för i formeln?
+?b Är det effekten eller golvytan som är känd?
+## 1.1893
+?a Hur många rader har figuren, och hur många rör ligger i varje rad?
+## 2.701
+? Vilken koordinat är noll på \(x\)-axeln?
+## 2.706
+? Vilken koordinat är noll på \(y\)-axeln?
+## 2.741
+?a Vilket värde har \(x\) på \(y\)-axeln? Vad blir termen \(-2x\) då?
+## 2.744
+? Vilken kolumn i tabellen är helt ifylld och har ett \(x\) som inte är noll? Vad säger den om \(a\)?
+## 2.749
+? Vilken koordinat är noll på varje axel?
+## 2.751
+? Vilken av linjerna känner du helt? Vad är dess \(y\)-värde i skärningspunkten?
+## 2.768
+? Hur många kakor finns kvar när påsen är tom?
+## 2.769
+? Är det kostnaden eller tiden som är känd? Vad ska räknas bort först?
+## 2.791
+? Vilket värde har \(x\) där grafen skär \(y\)-axeln? Vad blir då kvar av formeln?
+## 2.792
+? Vilket värde har \(y\) där grafen skär \(x\)-axeln? Vilken ekvation ger det?
+## 2.853
+? Vad ska stå i stället för \(x\)? Vilken räkneoperation ska göras först?
+?a Vad ska stå i stället för \(x\)?

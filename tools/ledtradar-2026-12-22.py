@@ -12,12 +12,13 @@ ledtradar-<kurs>-formel-… får också byta ledtrådar som skriver ut ett samba
   python -X utf8 tools/ledtradar-2026-12-22.py [--skriv]
 """
 import glob
+import json
 import os
 import re
 import sys
 HÄR = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HÄR, 'sprak'))
-from strangbyte import Strangbyte  # noqa: E402
+from strangbyte import Strangbyte, objektspann  # noqa: E402
 
 
 def bara_formel(h):
@@ -52,9 +53,33 @@ def las(fil):
     return kort
 
 
+def lagg_till(kurs, led):
+    """Tomma ledtrådsfält i de delkort som hittills visat kortets ledtråd. De fylls sedan som vanligt."""
+    k = Strangbyte(kurs)
+    saknas = {uid: [m for m in d if m and 'ledtrad' not in next(x for x in k.Q[uid]['spelDelar'] if x['etikett'] == m)]
+              for uid, d in led.items()}
+    src, spann, n = k.src, objektspann(k.src), 0
+    for uid in sorted((u for u in saknas if saknas[u]), key=lambda u: -spann[u][0]):
+        a, b = spann[uid]
+        txt = src[a:b]
+        for m in saknas[uid]:
+            traff = re.compile(r'"etikett"(:\s*)"%s"' % m).search(txt, txt.index('"spelDelar"'))
+            txt = txt[:traff.start()] + '"ledtrad"' + traff[1] + '"", ' + txt[traff.start():]
+            n += 1
+        json.loads(txt)
+        src = src[:a] + txt + src[b:]
+    if n:
+        with open(k.fil, 'w', encoding='utf-8', newline='') as fh:
+            fh.write(src.replace('\n', '\r\n') if k.crlf else src)
+        print(kurs, 'nya fält:', n)
+
+
 def main():
     for fil in sorted(glob.glob(os.path.join(HÄR, 'ledtradar-*-2026-12-22.txt'))):
-        k, n = Strangbyte(re.search(r'ledtradar-(\w+)-', fil)[1]), 0
+        kurs, n = re.search(r'ledtradar-(\w+)-', fil)[1], 0
+        if '--skriv' in sys.argv:
+            lagg_till(kurs, las(fil))
+        k = Strangbyte(kurs)
         for uid, led in las(fil).items():
             q = k.kopia(uid)
             for m, ny in led.items():

@@ -46,4 +46,13 @@ annan session arbetar med den.
 
 324 ledtrådar i Fy1, 63 i Fy2 och 22 i Matematik fortsättning gav hela formeln eller ett mellanresultat, till exempel ”Använd Ohms lag
 \(U=RI\) och lös ut det som frågan söker”. De är nu frågor om just den uppgiften. I Fy1 4.711 stod kraftsumman uträknad.
-Texten står i `tools/ledtradar-<bank>-formel-2026-12-22.txt`. Ma1, Ma3c och Ma4 återstår.
+Texten står i `tools/ledtradar-<bank>-formel-2026-12-22.txt`.
+
+## Omgång 6: Ma1
+
+252 ledtrådar på 237 kort skrev ut formeln eller första räknesteget, till exempel ”Använd \(y=kx+m\) och sätt in punkten”. De är nu
+frågor. Uppgifter i samma område har egna ledtrådar, även när de är lika varandra.
+
+## Omgång 7: Ma4
+
+436 ledtrådar på 347 kort. 88 delkort visade kortets gemensamma ledtråd och har fått en egen, främst i räkning med komplexa tal.

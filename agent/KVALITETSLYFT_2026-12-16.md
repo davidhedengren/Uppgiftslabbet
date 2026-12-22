@@ -661,3 +661,5 @@ Bilderna visar dagens vy bredvid förslaget. Lokala tester av Uppgiftslabbet e86
 2026-12-22, Claude. Fas 5, [Ledtrådar och svarsform](LEDTRADAR_SVARSFORM_2026-12-22.md), omgång 3–5. ”Totalt” i stället för ”sammanlagt”, ”cirka” före tal i 876 facit, och 409 ledtrådar som skrev ut sambandet är nu frågor.
 
 2026-12-22, Codex. Fas 5, [Fy2 – jordens magnetfält och växelström](FY2_JORDFALT_VAXELSTROM_2026-12-22.md). 54 uppgifter med figurer granskade, 28 uppgifter ändrade.
+
+2026-12-22, Claude. Fas 5, [Ledtrådar och svarsform](LEDTRADAR_SVARSFORM_2026-12-22.md), omgång 6–7. 252 ledtrådar i Ma1 och 436 i Ma4 som skrev ut formeln är nu frågor. 88 delkort i Ma4 har fått en egen ledtråd.
