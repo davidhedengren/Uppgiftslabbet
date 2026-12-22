@@ -4247,4 +4247,23 @@ Kontroller:
 - Validatorn har två anmärkningar färre (167 → 165).
 - Ma2-sviten är oförändrad.
 
-Nästa: Ma2 är klar i fas 4 och 5. Öppna beslut: dubbletterna 2.38/2.251 och 2.475/2.722 i `rotekvationer`.
+Nästa: Ma2 är klar i fas 4 och 5. Öppna beslut: dubbletterna 2.38/2.251 och 2.475/2.722 i `rotekvationer`., se nedan.
+
+## Den sista mallserien i Ma2
+
+`tools/bygg-mallserier.js` hittade en mallserie kvar: fyra uppgifter i `potensfunktioner` med samma text, ”går genom
+punkterna … Bestäm a och n”. Talen och svaren behålls, men uppgifterna visas nu på olika sätt
+(`tools/bygg-fas5-ma2-potens-varianter-2026-12-22.py`):
+
+- 2.1729 (nivå 2) behåller texten med två punkter.
+- 2.1182 ger värdena i en tabell.
+- 2.1732 visar grafen med två utsatta punkter, med rutnät i #A29EA8.
+- 2.1738 ger värdena med funktionsbeteckning: f(4) = 10 och f(9) = 15.
+
+Facit och ledtrådar följer med i den nya representationen.
+
+Ma2 har nu 0 mallserier. Validatorn har 163 anmärkningar (tidigare 165). Kortserierna (46) är avsiktlig mängdträning enligt fas 1.
+
+Kontroller: KG 0 fel och inga för breda rader. Ma2-sviten är oförändrad.
+
+Nästa: Ma2 är klar. Öppna beslut: dubbletterna 2.38/2.251 och 2.475/2.722 i `rotekvationer`.
