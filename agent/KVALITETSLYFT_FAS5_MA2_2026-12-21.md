@@ -3510,4 +3510,20 @@ Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten �
 
 `likformighet` är klart: 75 uppgifter, varav 64 omskrivna.
 
-Nästa: `topptriangel_transversal`.
+Nästa: `topptriangel_transversal`, se nedan.
+
+## `topptriangel_transversal`, första delen: 3.08–3.186
+
+Inventeringen visar att 69 av områdets 71 uppgifter behöver arbete. Den här delen omfattar 18 uppgifter (`tools/bygg-fas5-ma2-topptriangel-a-2026-12-22.py`).
+
+- Satsen står utskriven i rubriken: ”Topptriangelsatsen: \(\frac{DE}{BC}=\frac{AD}{AB}\)” eller ”Transversalsatsen: \(\frac{AD}{DB}=\frac{AE}{EC}\)”.
+- Hela sidan \(AB=AD+DB\) har ett eget steg, och ⇒-kedjorna har delats upp på egna rader.
+- Ledtrådarna skrev sträckor utan matematikläge (”AB=AD+DB”). Nu står de i matematikläge.
+- 3.99 och 3.176 har fått egna delfacit.
+- I uppgiftstexten för 3.36, 3.69 och 3.100 har ”Dessutom är \(DE=8\) cm” blivit ”Sträckan \(DE\) är 8 cm”.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `topptriangel_transversal` 3.259–3.513.

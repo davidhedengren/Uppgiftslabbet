@@ -2359,3 +2359,20 @@ test('likformighet (3.636–3.2170, 6.08): skalan i rubriken och svar som stämm
   assert.match(id('3.645').s, /Svar:<\/strong> Ja, eftersom vinklarna är lika stora/);
   assert.match(id('3.2014').s, /Svar:<\/strong> 202,5 kr/);
 });
+
+test('topptriangel_transversal (3.08–3.186): satsen utskriven i rubriken och ledtrådar i matematikläge', () => {
+  const ids = ['3.08', '3.36', '3.69', '3.97', '3.98', '3.99', '3.100', '3.101', '3.102', '3.110', '3.131', '3.162', '3.163',
+    '3.164', '3.165', '3.176', '3.185', '3.186'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.doesNotMatch(q.t, /Dessutom/, x);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      assert.match(d.s, /facit-steglista/, x);
+      assert.match(d.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+      assert.doesNotMatch(d.s, /\\Rightarrow|\\q?quad|[Aa]lltså|facit-rubrik">(Topptriangelsatsen|Räkna AB|Areaskalan)</, x);
+      assert.doesNotMatch(d.ledtrad || '', /(^|[ >])(AB|AD|DB|AC|AE|EC|CD|CA)([=/ .,]|$)/, x);
+    }
+  }
+  assert.match(id('3.98').s, /Topptriangelsatsen: \\\(\\frac\{DE\}\{BC\}=\\frac\{AD\}\{AB\}\\\)/);
+  assert.match(id('3.186').s, /Transversalsatsen: \\\(\\frac\{AD\}\{DB\}=\\frac\{AE\}\{EC\}\\\)/);
+});
