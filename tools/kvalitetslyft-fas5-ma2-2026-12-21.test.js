@@ -1359,3 +1359,13 @@ test('fran_graf_till_formel (2.07–2.325): vald form och insättning i steg', (
   }
   assert.match(id('2.259').t, /<circle/);
 });
+
+test('fran_graf_till_formel (2.326–2.747): vald form och insättning i steg', () => {
+  for (const x of ['2.326', '2.327', '2.328', '2.329', '2.330', '2.331', '2.332', '2.333', '2.572', '2.736', '2.747']) {
+    const q = id(x);
+    assert.equal(q.omr, 'fran_graf_till_formel', x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s + q.ledtrad, /\\Rightarrow|\\Leftrightarrow|\\quad|aligned|[Aa]lltså| x²| y-axeln|[Vv]ertex|1213203/, x);
+    for (const d of q.spelDelar || []) assert.match(d.s, /facit-rubrik/, x + d.etikett);
+  }
+});

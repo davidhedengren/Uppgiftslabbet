@@ -2074,4 +2074,25 @@ Delkorten i 2.259 börjar fortfarande med ”Funktionen är”, och figuren har 
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `fran_graf_till_formel` 2.326–2.1060.
+Nästa: `fran_graf_till_formel` 2.326–2.1060, se nedan.
+
+## `fran_graf_till_formel`, andra delen: 2.326–2.747
+
+Den här delen omfattar 11 uppgifter (`tools/bygg-fas5-ma2-fran-graf-till-formel-b-2026-12-22.py`).
+
+Vad som var fel:
+- Facit bestod av stycken utan rubriker, eller hade rubriker utan matematikläge.
+- Det fanns ⇒, ⇔, `\quad` och ”Alltså”.
+- ”x²” stod som vanlig text.
+- 2.333 visade sju decimaler.
+
+Vad som ändrades:
+- Facit har nu steg för vald form och insättning.
+- 2.747 säger ”maximipunkt” i stället för ”vertex”.
+- 2.326, 2.328 och 2.747 har fått nya ledtrådar.
+
+Graferna i 2.331 och 2.332 är kontrollerade mot kurvorna. Delkortens texter i 2.330 och 2.333 är orörda. Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `fran_graf_till_formel` 2.1049–2.1060.
