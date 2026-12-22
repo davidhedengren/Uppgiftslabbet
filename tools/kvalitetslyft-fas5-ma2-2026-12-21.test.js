@@ -734,3 +734,18 @@ test('faktorisering (1.1433–1.1464): nollproduktmetoden utan ⇒ och \\quad, s
   for (const x of ['1.1439', '1.1440', '1.1441', '1.1448', '1.1449', '1.1450', '1.1452', '1.1457', '1.1458', '1.1460', '1.1464'])
     assert.match(id(x).s, /Kontroll/, x);
 });
+
+test('faktorisering (1.1465–1.1496): nollproduktmetoden utan ⇒ och \\quad, inga regelkrockar, matematik i ledtrådarna', () => {
+  for (let n = 1465; n <= 1496; n++) {
+    const x = '1.' + n, q = id(x);
+    assert.equal(q.omr, 'faktorisering', x);
+    const steg = q.s.split('<li>').length - 1;
+    assert.equal((q.s.match(/facit-rubrik/g) || []).length, steg, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\quad|facit-rubrik">(Räkna|Lös varje ekvation|Jämför koefficienterna|Kontroll)</, x);
+    assert.doesNotMatch(q.ledtrad, /Bryt ut x[ .]|ut x\.|x²|x⁴|x − |x \+ \d|x = 0|x-axeln/, x);
+  }
+  for (const x of ['1.1467', '1.1495']) assert.doesNotMatch(id(x).s, /ab\+ac|x\^2\+px\+q/, x);
+  assert.match(id('1.1494').s, /t=-\\frac\{p\}\{2\}/);
+  for (const x of ['1.1471', '1.1472', '1.1473', '1.1480', '1.1481', '1.1482', '1.1489', '1.1490', '1.1492'])
+    assert.match(id(x).s, /Kontroll/, x);
+});

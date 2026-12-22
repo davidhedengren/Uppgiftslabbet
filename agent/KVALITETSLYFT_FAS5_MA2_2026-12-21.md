@@ -1018,4 +1018,29 @@ Kontroller:
 - Hela Ma2-sviten går igenom med samma kända fel, och det äldre testet `ma2-faktorisering-2026-12-10` går igenom.
   Det nya testblocket fallerar på den gamla versionen.
 
-Nästa: `faktorisering` 1.1465–1.1496.
+Nästa: `faktorisering` 1.1465–1.1496, se nedan.
+
+## `faktorisering`, fjärde delen: 1.1465–1.1496
+
+Byggskript: `tools/bygg-fas5-ma2-faktorisering-d-2026-12-21.py`. Alla 32 uppgifter är omskrivna, och alla svar är
+omräknade och oförändrade.
+
+- Precis som i tredje delen stod nollproduktmetoden som rader med \quad och ⇒. Nu ger den en rad per faktor.
+- Allmänna rubriker (”Räkna”, ”Lös varje ekvation”, ”Jämför koefficienterna”, ett ensamt ”Kontroll”) säger nu vad
+  som händer.
+- Ekvationerna avslutas med en kontroll, och femton ledtrådar skriver matematiken som matematik.
+- I 1.1467 och 1.1495 heter variablerna \(a\) och \(b\), så regeln \(ab+ac=a(b+c)\) krockade. I 1.1495 krockade
+  dessutom \(x^2+px+q\) med polynomet \(p(x)\). Båda förklaras nu med ord.
+- I 1.1494 skrivs pq-formeln nu med \(t\), som är variabeln där.
+- Svarsraderna har faktorerna i samma ordning som rättSvar.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (32 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel, och det äldre testet `ma2-faktorisering-2-2026-12-10` går igenom.
+  Det nya testblocket fallerar på den gamla versionen.
+
+Området `faktorisering` är klart: 114 uppgifter, alla omskrivna. Därmed är alla områden i kapitel 1 klara.
+
+Nästa: kapitel 2, `enkla_andragradsekvationer`.
