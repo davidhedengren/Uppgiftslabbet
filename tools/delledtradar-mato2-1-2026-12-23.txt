@@ -1,0 +1,206 @@
+## 1.19
+a: Vilket samband ger cosinus när du vet sinus? Vilket tecken har cosinus i andra kvadranten?
+b: Vilken axel speglas punkten i? Vad händer med \(y\)-koordinaten?
+c: Vilken axel speglas punkten i? Vad händer med \(x\)-koordinaten?
+## 1.302
+a: Vilken faktor finns i båda termerna? Vad är \(1-\sin^2x\)?
+b: Vilken faktor finns i båda termerna? Vad är \(1-\cos^2x\)?
+c: Vad är de två första termerna tillsammans?
+d: Vilken formel för dubbla vinkeln har samma form?
+## 1.122
+a: Vad blir \(\cos x\) när det står ensamt? I vilka kvadranter är cosinus negativt?
+b: Var på enhetscirkeln är \(y\)-koordinaten 1?
+## 1.156
+a: Hur mycket måste \(x\) öka för att \(2x\) ska öka med ett helt varv, \(2\pi\)?
+b: Vilket är det minsta värde som \(\cos(2x)\) kan få?
+## 2.57
+a: Vad är \(u\), \(u'\), \(v\) och \(v'\)? Vad blir \(\dfrac1x\cdot x\) i täljaren?
+b: Vad är \(u\), \(u'\), \(v\) och \(v'\)? Vilken faktor kan du förkorta bort?
+c: Vad är \(u\), \(u'\), \(v\) och \(v'\)? Vilket trigonometriskt samband förenklar täljaren?
+## 2.67
+a: Vilka är de två faktorerna? Vad är den inre derivatan till \(e^{2x}\)?
+b: Vilka är de två faktorerna? Vad är derivatan av \(\ln x\)?
+c: Vilka är de två faktorerna? Vilket tecken får derivatan av \(\cos x\)?
+d: Vilka är de två faktorerna? Vad är den inre derivatan till \(\sin(2x)\)?
+## 2.94
+a: Vad är den inre derivatan till \(e^{-x}\)? Vilka faktorer kan brytas ut?
+b: Vad blir derivatan av \((1+x)^5\)? Vilken potens av \(1+x\) kan brytas ut?
+c: Vad är derivatorna av \(\sin x\) och \(\cos x\)? Vilken formel för dubbla vinkeln känner du igen?
+d: Hur kan \(\ln(x^2)\) skrivas med en logaritmlag innan du deriverar?
+## 2.13
+a: Hur kan \(\ln(2x)\) delas upp i två logaritmer? Vad är derivatan av en konstant?
+b: Vart kan exponenten 3 flyttas enligt logaritmlagarna?
+c: Vad är derivatan av exponenten \(2x^2\)?
+d: Vad är derivatan av exponenten \(\cos x\)?
+## 2.78
+a: För vilket \(x\) blir nämnaren 0? Vad blir kvar när bråket går mot 0?
+b: För vilket \(x\) blir nämnaren 0? Vilket tal närmar sig kvoten när \(x\) blir mycket stort?
+c: För vilket \(x\) blir nämnaren 0? Vilken linje blir kvar när bråket går mot 0?
+## 2.105
+a: För vilket \(x\) blir nämnaren 0? Vad är täljaren där?
+b: Hur många gånger går \(x\) i \(2x^2\)? Vad blir resten till sist?
+c: Vilken del av divisionen går mot 0 när \(x\) blir mycket stort?
+## 2.114
+a: För vilket \(x\) blir nämnaren 0? Vad blir kvar när bråket går mot 0?
+b: För vilket \(x\) blir nämnaren 0? Vad blir kvoten när du bara ser på termerna med \(x\)?
+c: För vilket \(x\) är funktionen inte definierad? Vilken linje blir kvar när bråket går mot 0?
+d: För vilket \(x\) blir nämnaren 0? Vad blir kvoten när du delar täljaren med \(x+2\)?
+## 3.03
+a: Vilka funktioner har derivatorna \(6x^2\), \(-4x\) och 3?
+b: Hur skriver du bråket som en potens? Vad händer med exponenten när du går baklänges från derivatan?
+c: Hur skriver du roten som en potens? Vad ska du dela med?
+d: Vad blir exponenten när den ökar med 1? Vad ska du dela med?
+## 3.24
+a: Vilka funktioner har derivatorna \(3x^2\) och 4?
+b: Vad blir exponenten i \(2x^{-3}\) när den ökar med 1? Vad ska du dela med?
+c: Vilken faktor kommer fram när \(e^{2x}\) deriveras? Hur tar du bort den?
+d: Vad blir derivatan av \(\sin(3x)\)? Vilken faktor behöver du ta bort?
+## 3.29
+a: Vilken funktion är sin egen derivata? Vad är \(e^0\)?
+b: Vilken funktion har derivatan \(\dfrac1x\)? Vad är \(\ln e\) och \(\ln1\)?
+c: Vilken funktion har derivatan \(\cos x\)? Vad är dess värde i gränserna?
+d: Vilken funktion har derivatan \(\sin x\)? Tänk på tecknet. Vad är \(\cos\pi\)?
+## 3.38
+a: Vilka funktioner har derivatorna \(6x^2\), \(-4x\) och 3?
+b: Vilken faktor kommer fram när \(e^{2x}\) deriveras? Hur tar du hänsyn till den?
+c: Vad blir derivatan av \(\sin3x\)? Hur tar du hänsyn till den inre derivatan?
+d: Vilken funktion har derivatan \(\dfrac1x\) när \(x\) är positivt?
+## 3.60
+a: Vilken faktor kommer fram när \(e^{2x}\) deriveras? Vad ska du alltså dela med?
+b: Vad blir derivatan av \(\cos(2x)\)? Tänk på både tecknet och den inre derivatan.
+c: Vad blir derivatan av \(\sin(3x)\)? Vilken vinkel får du i den övre gränsen?
+d: Vill du utveckla kvadraten först, eller använda den inre derivatan 3?
+## 3.72
+a: Vilken funktion har derivatan \(\cos x\)?
+b: Vad blir derivatan av \(\cos x\)? Vilket tecken behöver du då?
+c: Vad blir derivatan av \(e^{2x}\)?
+d: Vilken funktion har derivatan \(\dfrac1x\) när \(x\) är positivt?
+## 3.204
+a: Vilka funktioner har derivatorna \(6x^5\) och \(-4x\)?
+b: Vilken funktion har derivatan \(\dfrac1x\) när \(x\) är positivt?
+c: Vilken faktor kommer fram när \(e^{2x}\) deriveras? Hur tar du hänsyn till den?
+d: Vilken funktion har derivatan \(\cos x\)? Vilken har derivatan \(-\sin x\)?
+## 3.04
+a: Vilken figur bildar området under linjen? Hur långa är de parallella sidorna?
+b: Vilken figur bildar området under linjen? Vad är basen och höjden?
+c: Vilken funktion har derivatan \(x^2\)? Vilka gränser gäller?
+## 3.139
+a: Vilken integral ger förflyttningen? Hur räknas delen under tidsaxeln?
+b: Vid vilka tider byter partikeln riktning? Hur räknas delen under tidsaxeln nu?
+## 3.96
+a: Vilken figur bildar området under grafen? Hur stor ska arean vara?
+b: Hur bred och hur hög är triangeln från 0 till 1?
+c: Hur stor är hela arean? Vilken del av den ligger till vänster om 1?
+## 3.128
+a: Vilka två krav ställs på en täthetsfunktion?
+b: Vilka gränser får integralen? Vilken funktion har derivatan \(2x\)?
+c: Vilka gränser får integralen? Var slutar intervallet där \(f(x)\) är större än 0?
+## 3.133
+a: Vilken figur bildar området under grafen? Hur stor ska arean vara?
+b: Hur bred och hur hög är triangeln från 2 till 4?
+c: Vilka gränser får integralen? Vilken funktion har derivatan \(4-x\)?
+## 3.134
+a: Vilken figur bildar området? Vad ska arean vara?
+b: Vilken figur bildar området? Hur hög är den vid \(x=2\)?
+c: Vilken funktion har derivatan \(x^2\)? Vad ska integralen vara lika med?
+## 4.01
+a: Hur är talet \(i\) definierat?
+b: Vad blir resten när exponenten delas med 4?
+c: Vilka delar kan läggas ihop?
+d: Vilka fyra produkter får du? Vad blir \(i\cdot i\)?
+## 4.07
+a: Vad händer med tecknen i den andra parentesen när den tas bort?
+b: Vad kallas de två faktorerna i förhållande till varandra? Vad är \(i^2\)?
+c: Vad blir \((1-i)^2\)? Vad återstår sedan att multiplicera med?
+d: Vilket tal gör nämnaren reell när du förlänger med det?
+## 4.28
+a: Vilken del av talet byter tecken i konjugatet?
+b: Hur långt från origo ligger talet? Vilka är kateterna?
+c: Hur hör produkten ihop med talets absolutbelopp?
+## 4.134
+a: Vad är \(i^2\)?
+b: Hur kan \(i^3\) skrivas med hjälp av \(i^2\)?
+c: Vad är \(i^2\)? Vad blir det i kvadrat?
+d: Vad händer med både talet 2 och \(i\) när parentesen upphöjs till 4?
+## 4.135
+a: Vad blir resten när 23 delas med 4?
+b: Är 48 delbart med 4? Vad betyder det för potensen?
+c: Vilken rest ger var och en av exponenterna när de delas med 4?
+d: Vad kan du förlänga med så att nämnaren blir reell?
+## 4.186
+a: Vilka är realdelarna och vilka är imaginärdelarna?
+b: Vad händer med tecknen i den andra parentesen när den tas bort?
+c: Vilka är realdelarna? Vad är \(i\)-termen i den andra parentesen?
+d: Vad händer med \(-4i\) när minustecknet framför parentesen tas bort?
+## 4.190
+a: Vad är \(i^2\)? Vilka termer är reella?
+b: Hur kan \(i^3\) skrivas med hjälp av \(i^2\)?
+c: Vilken kvadreringsregel kan du använda? Vilka termer tar ut varandra?
+d: Vilken regel passar när faktorerna är varandras konjugat?
+## 4.307
+a: Vilka är realdelarna och vilka är imaginärdelarna?
+b: Vad händer med tecknen i den andra parentesen när den tas bort?
+c: Vad kallas de två faktorerna i förhållande till varandra?
+d: Kan du bryta ut något ur täljaren?
+## 4.97
+a: Vad betyder absolutbeloppet av en skillnad mellan två komplexa tal? Vilka punkter ligger lika långt från en given punkt?
+b: Vilken punkt mäts avståndet från? Hur stort är avståndet?
+c: Vilken imaginärdel har medelpunkten? Hur långt åt vänster och åt höger kan du då gå?
+## 4.104
+a: Vilken del av talet byter tecken i konjugatet?
+b: Vad blir \(i\cdot3i\)?
+c: Var ligger punkten före och efter multiplikationen? Har avståndet till origo ändrats?
+## 4.56
+a: Vad är cosinus och sinus för vinkeln \(\pi\)?
+b: Vad är cosinus och sinus för vinkeln \(\dfrac{\pi}{3}\)?
+c: Kan ett absolutbelopp vara negativt? Hur mycket ändrar minustecknet argumentet?
+## 4.117
+a: Vad gör du med absolutbeloppen vid en multiplikation? Vad gör du med argumenten?
+b: Vad gör du med absolutbeloppen vid en division? Vad gör du med argumenten?
+c: Hur många gånger multipliceras \(z_2\) med sig självt? Vad händer med argumentet varje gång?
+## 4.296
+a: Vad gör du med absolutbeloppen vid en multiplikation? Vad gör du med argumenten?
+b: Vad gör du med absolutbeloppen vid en division? Vad gör du med argumenten?
+c: Vilken potenslag gäller när två potenser med samma bas multipliceras?
+d: Vilken potenslag gäller när två potenser med samma bas divideras?
+## 4.75
+a: Vilka två tal har kvadraten 4?
+b: Vilket tal har kvadraten \(-1\)? Hur kan du använda det?
+c: Hur många rötter har ekvationen? Hur stor är vinkeln mellan dem?
+## 4.44
+a: Vilken faktor finns i alla termer? Vad kan du göra med det som blir kvar?
+b: Vilken faktor finns i alla termer? Vilken ekvation blir kvar?
+c: Vad händer om du sätter \(u=x^2\)?
+d: Vad blir gemensamt om du grupperar termerna två och två?
+## 4.58
+a: Vad blir varje term när du sätter in 2?
+b: Vad ska \(p(2)\) vara om \(x-2\) är en faktor?
+c: Vad blir \((-1)^3\) och \((-1)^2\)? Vad ska värdet vara om \(x+1\) är en faktor?
+## 4.70
+a: Vilket tal gör \(x-1\) till 0? Vad ska polynomet bli där?
+b: Vilket tal gör \(x+2\) till 0? Vad ska polynomet bli där?
+c: Vilket tal gör \(x-2\) till 0? Vad ska polynomet bli där?
+d: Vilket tal gör \(x-3\) till 0? Vad ska polynomet bli där?
+## 4.90
+a: Vad ska \(p(2)\) vara om \(x-2\) är en faktor?
+b: Vad blir kvar när du delar bort \(x-2\)? Vilka nollställen har det?
+## 4.101
+a: Vilket tal gör \(x-2\) till 0? Vad ska polynomet bli där?
+b: Vilket tal gör \(x+1\) till 0? Vad ska polynomet bli där?
+c: Vilket tal gör \(x-2\) till 0? Vad ska polynomet bli där?
+d: Vilket tal gör \(x+2\) till 0? Vad ska polynomet bli där?
+## 4.115
+a: Vilken faktor finns i båda termerna?
+b: Vad blir gemensamt om du grupperar termerna två och två?
+c: Vilken substitution ger en andragradsekvation?
+## 4.129
+a: Vad ska \(p(2)\) vara om \(x-2\) är en faktor?
+b: Vad blir gemensamt om du grupperar termerna två och två?
+c: Vilka värden på \(x\) gör någon av faktorerna till 0?
+## 4.145
+a: Vad blir \(x^2\)? Vilket tal har kvadraten \(-1\)?
+b: Vad blir talet under rottecknet i pq-formeln?
+c: Vad måste du dela med innan du använder pq-formeln?
+d: Vad blir talet under rottecknet i pq-formeln?
+## 2.264
+c: Vilken ekvation får du av \(f(x)=0\) när du multiplicerar med nämnaren? Vad blir uttrycket under rottecknet?

@@ -1,0 +1,211 @@
+## 2.03
+a: Vilka tal är en logaritm definierad för? Vad är derivatan av \(3x-6\)?
+b: För vilka \(x\) är \(x^2\) positivt? Vad är den inre derivatan?
+c: Vad är derivatan av exponenten? Finns det något \(x\) som inte får sättas in?
+## 2.10
+a: Vilken funktion är sin egen derivata? Vad är derivatan av \(\ln x\)?
+b: Vad är derivatan av exponenten?
+c: Hur kan \(\ln(7x)\) delas upp i två logaritmer?
+d: Vilken extra faktor får derivatan när basen är 2 i stället för \(e\)?
+## 2.17
+a: Vad är derivatorna av \(\sin x\) och \(\cos x\)? Vad händer med minustecknet?
+b: Hur skrivs \(\tan x\) som en kvot? Vad blir \(\sin^2x+\cos^2x\)?
+c: Vad är den inre derivatan? Vilket tecken får derivatan av cosinus?
+d: Vad är de inre derivatorna i de två termerna? Vad händer med minustecknet?
+## 2.18
+a: Vad är derivatan av \(3x\)?
+b: Vad är derivatan av \(5x\)? Vilket tecken får derivatan av cosinus?
+c: Vad är derivatan av \(\tan x\)? Vad är den inre derivatan?
+d: Vad är derivatorna av \(\sin x\) och \(\cos x\)? Vad händer med minustecknet?
+## 2.25
+a: Vad är derivatan av \(\tan x\)?
+b: Vad är den inre derivatan? Vilket tecken får derivatan av cosinus?
+c: Vad är derivatan av \(\frac x2\)?
+d: Vad är derivatorna av \(\sin x\) och \(\cos x\)? Vad händer med minustecknet?
+## 2.27
+a: Vad är derivatan av exponenten?
+b: Vad är derivatan av exponenten? Vilket tecken får svaret?
+c: Vad är derivatan av \(x^2+2x\)?
+d: Vad händer med konstanten? Hur skriver du roten som en potens när du deriverar exponenten?
+## 2.28
+a: Vilka tal är en logaritm definierad för?
+b: Vad händer med logaritmen när uttrycket i parentesen närmar sig noll?
+c: Vad är \(\ln1\)?
+d: Vad ska logaritmen vara? Vilket tal ger det värdet?
+## 2.36
+a: Vilka tal är en logaritm definierad för?
+b: Vad händer med logaritmen när uttrycket i parentesen närmar sig noll?
+c: Vad får du om du löser ut \(x\) ur \(y=\ln(x-2)+1\)?
+## 2.38
+a: Vilken funktion är derivatan av sinus?
+b: Vilket tecken får derivatan av cosinus?
+c: Vad är derivatan av \(2x\)?
+d: Vad är derivatan av \(4x-1\)? Vilket tecken får derivatan av cosinus?
+## 2.56
+a: Vad är derivatan av \(5x\)?
+b: Vad är derivatan av \(7x\)? Vilket tecken får derivatan av cosinus?
+c: Vad är derivatan av \(\tan x\)? Vad är den inre derivatan?
+d: Vad är derivatan av \(\pi x\)? Vilket tecken får derivatan av cosinus?
+## 2.70
+a: Vad är derivatan av \(x^3+1\)? Var hamnar den?
+b: Vad är derivatan av \(4-3x\)? Vilket tecken får svaret?
+c: Vad är derivatan av exponenten?
+d: Vad är derivatan av exponenten? Vilken extra faktor får du när basen är 3?
+## 2.71
+a: Vilka tal är en logaritm definierad för?
+b: Vad är derivatan av \(\ln x\)? Vad är den inre derivatan?
+c: Vad blir \(f(3)\) och \(f'(3)\)? Hur skrivs linjen med en punkt och en lutning?
+## 2.72
+a: Vad kallas förändringshastigheten matematiskt? Vad är den inre derivatan?
+b: Hur många timmar efter klockan 08.00 är klockan 12.00?
+## 2.75
+a: Vilka är de två faktorerna? Vad är derivatan av \(\ln x\)?
+b: Vad är den inre derivatan till \(e^{2x}\)? Vilken faktor kan du bryta ut?
+c: Vad är derivatan av \(x^2+1\)? Var hamnar den?
+## 2.87
+a: Vilka är de två faktorerna? Vad är deras derivator?
+b: Vad är \(\ln e\)? Vad blir \(f(e)\) och \(f'(e)\)?
+## 2.95
+a: Vad är derivatan av \(e^{3x}+1\)? Var hamnar den?
+b: Vad är \(e^{\ln x}\) när \(x\) är positivt?
+c: Hur skriver du roten som en potens? Vart kan exponenten flyttas?
+d: Vart kan tvåan i exponenten flyttas? Vad är sedan \(e\) upphöjt till en logaritm?
+## 2.113
+a: Vad händer med konstanten framför när du deriverar?
+b: Hur kan \(\ln(3x)\) delas upp i två logaritmer?
+c: Vad är derivatan av \(x^2+1\)? Var hamnar den?
+d: Vad är derivatan av \(5-2x\)? Vilket tecken får svaret?
+## 2.120
+a: Vad måste gälla för \(x-3\)?
+b: Vad måste gälla för \(7-x\)?
+c: Vad måste gälla för \(x^2\)? Finns det negativa \(x\) som passar?
+d: Vad måste gälla för \(2x+5\)?
+## 2.123
+a: Vilket tal ska \(e\) upphöjas till?
+b: Vilket tal har logaritmen 0?
+c: Vad gäller för argumenten när två logaritmer är lika?
+## 2.127
+a: Vilken funktion är derivatan av sinus?
+b: Vilket tecken får derivatan av cosinus? Vad händer med minustecknet framför?
+c: Vad är derivatorna av \(\sin x\) och \(\cos x\)?
+d: Vad blir derivatan av en konstant? Vad händer med minustecknet framför cosinus?
+## 2.142
+a: Vilket tal har logaritmen 0?
+b: Vilket tal ska \(e\) upphöjas till?
+c: Vad gäller för argumenten när två logaritmer är lika?
+d: Vart kan tvåan framför logaritmen flyttas? Kan \(x\) vara negativt?
+## 2.147
+a: Vilka tal är en logaritm definierad för?
+b: Vad måste gälla för \(x+4\)?
+c: Vad händer med olikhetstecknet när du delar med ett negativt tal?
+d: Vad måste gälla för \(x^2\)? Finns det negativa \(x\) som passar?
+## 2.148
+a: Vad är derivatan av \(\ln x\)? Vilket \(x\)-värde har punkten?
+b: Vilken lutning har tangenten? Hur skrivs linjen med en punkt och en lutning?
+## 2.149
+a: Vad är derivatan av \(\tan x\)?
+b: Vad är derivatan av \(\tan x\)? Vad är den inre derivatan?
+c: Vilken term har en inre funktion? Vad händer med minustecknet framför cosinus?
+d: Vad är derivatan av \(3x+1\)? Vilket tecken får derivatan av cosinus?
+## 2.151
+a: Vilken funktion är derivatan av sinus?
+b: Vilket tecken får derivatan av cosinus?
+c: Vilken derivata har \(\tan x\)?
+d: Vad är derivatorna av \(\sin x\) och \(\cos x\)? Vad händer med minustecknet?
+## 2.215
+a: Vad är derivatan av exponenten?
+b: Vad är derivatan av \(3x+1\)? Var hamnar den?
+c: Vad är derivatan av \(5x\)?
+d: Vad är derivatan av \(2x\)? Vilket tecken får derivatan av cosinus?
+## 2.235
+a: Vad är derivatan av exponenten? Vad händer med sjuan framför?
+b: Vad är derivatan av \(\ln x\)? Vad händer med femman framför?
+c: Vad är derivatorna av \(\sin x\) och \(\cos x\)? Vad händer med minustecknet?
+d: Vilken extra faktor får derivatan när basen är 5 i stället för \(e\)?
+## 2.255
+a: Vad är derivatan av exponenten? Vilket tecken får svaret?
+b: Vad är derivatan av \(x^2+3\)? Var hamnar den?
+c: Vad är derivatan av \(6x\)?
+d: Vad är derivatan av \(\frac x3\)? Vilket tecken får derivatan av cosinus?
+## 2.11
+a: Vad blir \(y\) och \(y'\) när \(x=1\)?
+b: Var skär tangenten axlarna? Vilken bas och höjd ger det?
+## 2.76
+a: Vad händer med exponenten när du deriverar? Vad blir derivatan av \(-4x\)?
+b: Vad blir \(f'(3)\)?
+c: Vad blir \(f(3)\)? Hur skrivs linjen med en punkt och en lutning?
+## 2.83
+a: Vad blir derivatan? För vilket \(x\) är den 0?
+b: Vilka två \(x\) gör derivatan till 0? Vilket tecken har andraderivatan i vart och ett?
+## 2.119
+a: Hur mycket stängsel är kvar till sidan längs ån när de två andra är \(x\)?
+b: Vad gäller för derivatan när arean är störst? Hur lång blir sidan längs ån?
+## 2.125
+a: Hur skrivs volymen som en funktion av radien? Hur hänger volymens och radiens förändringshastigheter ihop?
+## 2.129
+a: För vilket positivt \(x\) är derivatan 0? Vad händer med \(\frac9x\) nära noll?
+b: Vilken faktor kan du bryta ut ur derivatan? För vilket positivt \(x\) är den andra faktorn 0?
+## 2.184
+b: Hur hänger \(\frac{dA}{dt}\), \(\frac{dA}{ds}\) och \(\frac{ds}{dt}\) ihop?
+## 2.187
+a: Hur skrivs arean som en funktion av radien?
+b: Hur hänger \(\frac{dA}{dt}\), \(\frac{dA}{dr}\) och \(\frac{dr}{dt}\) ihop?
+## 2.188
+a: Hur beror omkretsen på radien? Vad blir derivatan av omkretsen med avseende på radien?
+b: Hur beror arean på radien? Hur snabbt ökar radien?
+## 2.02
+a: Var ligger derivatans graf över \(x\)-axeln?
+b: Var ligger derivatans graf under \(x\)-axeln?
+c: Hur byter derivatan tecken i var och en av punkterna?
+## 2.42
+a: Vilket tecken har derivatan på var sida om skärningarna med \(x\)-axeln?
+b: Hur byter derivatan tecken i var och en av punkterna?
+## 2.77
+a: Vilket tecken har derivatan på var sida om skärningarna med \(x\)-axeln?
+b: Var är derivatan 0? Hur byter den tecken där?
+## 2.55
+a: För vilket \(x\) blir nämnaren 0? Vad får du när du delar täljaren med nämnaren?
+b: För vilka \(x\) är derivatan 0? Hur byter den tecken där?
+## 2.90
+a: För vilka \(x\) är derivatan 0? Var är produkten positiv?
+b: För vilka \(x\) är derivatan 0? Var är produkten negativ?
+c: För vilka \(x\) är derivatan 0? Byter den tecken där?
+## 2.96
+a: Vad händer med exponenten när du deriverar? Vad blir derivatan av \(-12x\)?
+b: Vad ska \(x^2\) vara för att derivatan ska bli 0?
+c: Vilket tecken har derivatan på var sida om \(-2\) och 2?
+d: Vad blir \(f(-2)\) och \(f(2)\)?
+## 2.106
+a: Var ligger derivatans graf över \(x\)-axeln?
+b: Var ligger derivatans graf under \(x\)-axeln?
+c: Hur byter derivatan tecken i var och en av punkterna?
+## 2.109
+a: För vilket \(x\) blir nämnaren 0? Vad blir kvar när bråket går mot 0?
+b: För vilket \(x\) blir nämnaren 0? Vad blir kvoten av \(x\)-termerna?
+c: Kan nämnaren bli 0? Vad blir kvoten av \(x^2\)-termerna?
+d: För vilka två \(x\) blir nämnaren 0? Vad händer med bråket när nämnaren blir mycket stor?
+## 2.111
+a: För vilket \(x\) blir nämnaren 0? Vad blir kvoten av \(x\)-termerna?
+b: För vilket \(x\) blir nämnaren 0? Vad händer med bråket när nämnaren blir mycket stor?
+## 2.122
+a: För vilket \(x\) blir nämnaren 0? Är täljaren också 0 där?
+b: Hur många gånger går \(x\) i \(2x^2\)? Vilken del av resultatet går mot 0?
+## 2.137
+a: Lutar tangenten uppåt eller nedåt åt höger?
+b: Åt vilket håll går kurvan när \(x\) ökar lite från \(P\)?
+c: Vad är sambandet mellan derivatan och tangentens lutning?
+## 2.158
+a: Vad blir förstaderivatan? Vad blir den när du deriverar en gång till?
+b: För vilka \(x\) är andraderivatan 0? Vilket tecken har den på var sida?
+c: För vilka \(x\) är andraderivatan 0?
+## 2.203
+a: Vad får du när du delar täljaren med nämnaren? Vilken del går mot 0?
+b: För vilka \(x\) är derivatan 0? Hur byter den tecken där?
+## 2.240
+a: Var ligger derivatans graf över \(x\)-axeln?
+b: Var skär derivatans graf \(x\)-axeln?
+c: Hur byter derivatan tecken i var och en av skärningarna?
+## 2.253
+a: För vilka \(x\) är derivatan 0? Var är produkten positiv?
+b: För vilka \(x\) är derivatan 0? Byter den tecken där?
+c: Vilket tecken har derivatan strax före och strax efter varje nollställe?

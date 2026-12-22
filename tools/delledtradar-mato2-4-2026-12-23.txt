@@ -1,0 +1,220 @@
+## 2.04
+a: Vad händer med exponenten när du deriverar? Vad blir derivatan av en konstant?
+b: Hur skriver du bråket som en potens av \(x\)?
+c: Hur skriver du roten som en potens av \(x\)?
+d: Blir en negativ exponent större eller mindre när du drar bort 1?
+## 2.05
+a: Vilka räknesätt binder ihop termerna? Finns det någon inre funktion?
+b: Vad görs sist när du räknar ut funktionsvärdet: multiplikationen med 3 eller upphöjningen till 5?
+c: Vad händer mellan \(x\) och \(e^x\)?
+d: Var finns \(x\): i täljaren, i nämnaren eller i båda?
+## 2.163
+a: Vilken regel gäller för ett bråk? Vad är den inre derivatan till \(e^{2x}\)?
+b: Vad är derivatan av \(\ln x\)? I vilken ordning står termerna i kvotregeln?
+c: Vad är derivatorna av täljaren och nämnaren? I vilken ordning står termerna i kvotregeln?
+## 2.162
+a: Vad är den inre funktionen? Vilket tecken får derivatan av cosinus?
+b: Vad är den inre funktionen? Vad är dess derivata?
+c: Vilka är de två faktorerna? Vad är derivatan av \(\ln x\)?
+## 2.06
+derivata: Vilka är de två faktorerna? Vilken av dem har en inre funktion?
+värde: Vad blir \(3x\) när \(x=\frac\pi3\)? Vad är sinus och cosinus för den vinkeln?
+## 2.15
+a: Vilka är de två faktorerna? Vilket tecken får derivatan av cosinus?
+b: Vilka är de två faktorerna? Vad är derivatan av \(\ln x\)?
+c: Vilka är de två faktorerna? Vad är den inre derivatan till \(e^{2x}\)?
+## 2.37
+a: Hur ser produktregeln ut med \(u\) och \(v\)? Vilka fyra värden behövs?
+b: Hur ser kvotregeln ut med \(u\) och \(v\)? Vilken term står först i täljaren?
+## 2.164
+a: Hur kan \(\sin^3x\) skrivas med en parentes? Vad är då den inre funktionen?
+b: Vilka är de två faktorerna? Vad är den inre derivatan till \(e^{3x}\)?
+c: Vad är den inre funktionen? Var hamnar dess derivata?
+## 2.59
+a: Vad händer med exponenten när du deriverar?
+b: Vad är den inre funktionen? Vad är dess derivata?
+c: Vad är den inre funktionen? Vad är dess derivata?
+d: Vad är derivatan av exponenten?
+## 2.65
+a: Vad händer med exponenten när du deriverar? Vad blir derivatan av en konstant?
+b: Hur skriver du \(\frac5x\) som en potens av \(x\)?
+c: Hur skriver du roten och bråket som potenser av \(x\)?
+d: Vilken funktion är sin egen derivata? Vad blir derivatan av en konstant?
+## 2.165
+a: Vad är derivatorna av täljaren och nämnaren? Vad blir \(\sin^2x+\cos^2x\)?
+b: Vad är derivatorna av täljaren och nämnaren? I vilken ordning står termerna i kvotregeln?
+c: Vad är derivatorna av täljaren och nämnaren? Vilken faktor kan du bryta ut?
+## 2.69
+derivata: Vilka är de två faktorerna? Vad är den inre derivatan till \(e^{-x}\)?
+tangent: Vad blir derivatan när \(x=1\)? Vilket \(y\)-värde har punkten?
+## 2.73
+derivata: Vilka är de två faktorerna? Hur många termer ger produktregeln?
+förklaring: Hur många termer ger produktregeln? Hur många har Saga?
+## 2.81
+a: Vad är den inre funktionen? Vad är dess derivata?
+b: Vilka är de två faktorerna? Vad är deras derivator?
+c: Vad är den inre funktionen, eller hur kan logaritmen delas upp?
+d: Vad är den inre funktionen? Vad är dess derivata?
+## 2.82
+a: Vad blir derivatan innan du sätter in 2?
+b: Hur skriver du roten som en potens av \(x\)? Vad är \(\sqrt4\)?
+c: Vad blir derivatan innan du sätter in 0? Vad är \(e^0\)?
+d: Hur skriver du bråket som en potens av \(x\)? Vad blir \((-1)^2\)?
+## 2.89
+a: Vad blir derivatan av \((x+1)^2\)? Vilken faktor finns i båda termerna i täljaren?
+b: Vad är den inre derivatan till \(e^{2x}\)? Vilken faktor kan du bryta ut?
+c: Vad är derivatorna av täljaren och nämnaren? Vad blir \(\sin^2x+\cos^2x\)?
+d: Vilken regel behöver täljaren för sig? Vad är derivatan av \(\ln x\)?
+## 2.107
+a: Vad händer med exponenten när du deriverar? Vad blir derivatan av en konstant?
+b: Hur skriver du roten som en potens av \(x\)?
+c: Hur skriver du bråket som en potens av \(x\)?
+d: Vilken funktion är sin egen derivata?
+## 2.161
+a: Vad är den inre funktionen? Vad är dess derivata?
+b: Vad är den inre funktionen? Vad är dess derivata?
+c: Vilka är de två faktorerna? Vad är deras derivator?
+## 2.115
+a: Vad blir derivatan? Vilket värde har den när \(x=1\)?
+b: Vad blir derivatan? Vilket tecken får \((-2)^2\)?
+c: Vilken funktion är sin egen derivata? Vad är \(e^0\)?
+## 2.117
+a: Vad blir \(f'(0)\) när du har deriverat produkten? Vad säger \(f(0)=2\) om \(b\)?
+b: Vad blir \(f(0)\) när du sätter in \(x=0\)?
+## 2.135
+a: Vad är \(u\), \(u'\), \(v\) och \(v'\)? I vilken ordning står termerna i kvotregeln?
+b: Vad är \(\ln1\)? Vilken punkt och vilken lutning får tangenten?
+## 2.136
+a: Vilka är de två faktorerna? Vad är den inre derivatan till \(e^{3x}\)?
+b: Vad är derivatorna av täljaren och nämnaren? Vilken faktor kan förkortas?
+c: Vad är den inre funktionen? Vad är dess derivata?
+d: Vad är den inre funktionen? Vad är dess derivata?
+## 2.153
+a: Vad görs sist när du räknar ut värdet?
+b: Var finns \(x\): i täljaren, i nämnaren eller i båda?
+c: Vad står inne i sinus? Är det bara \(x\)?
+## 2.154
+derivata: Vad får du om du delar varje term i täljaren med \(x\) innan du deriverar?
+förklaring: Vilka fyra delar ingår i kvotregeln? Vilka av dem saknas hos Noah?
+## 2.189
+a: Vad händer med exponenten när du deriverar?
+b: Vad händer med exponenten när du deriverar? Vad händer med talet framför?
+c: Hur skriver du bråket som en potens av \(x\)?
+d: Hur skriver du roten som en potens av \(x\)?
+## 2.190
+a: Vilken lutning har sinuskurvan i origo? Vilken funktion har det värdet där?
+b: Lutar cosinuskurvan uppåt eller nedåt strax till höger om \(y\)-axeln?
+c: Vilken egenskap är speciell för basen \(e\)?
+d: Hur ändras lutningen på logaritmkurvan när \(x\) växer?
+## 2.440
+derivata: Hur kan täljaren faktoriseras? Vad blir kvar efter förkortningen?
+förklaring: Vad händer med det ursprungliga bråket när \(x=1\)?
+## 2.229
+a: Vilken ekvation ger \(f(1)=4\)? Vilken ekvation får du av \(f'(1)=3\) när du har deriverat kvoten?
+b: Vilken ekvation ger \(f(1)=4\)? Hur kan du kombinera den med villkoret \(f'(1)=3\)?
+## 2.257
+derivata: Vad är \(u\), \(u'\), \(v\) och \(v'\)? Vilka termer tar ut varandra i täljaren?
+resonemang: Kan nämnaren vara negativ? Vilket tecken har täljaren när \(x>0\)?
+## 2.07
+a: Vad blir \(x^2+1\) när hela \(3x-2\) sätts in i stället för \(x\)?
+b: Vad blir \(3x-2\) när hela \(x^2+1\) sätts in i stället för \(x\)?
+c: Vad blir derivatan innan du sätter in 2?
+## 2.09
+sammansättning: Vad händer när hela \(x-3\) sätts in i stället för \(x\)?
+definitionsmängd: Vilka värden får stå under rottecknet?
+lösning: Vilket tal ska stå under rottecknet för att roten ska bli 2?
+## 2.24
+a: Vad är den inre funktionen? Vad är dess derivata?
+b: Vad är derivatan av \(x^2+4\)? Var hamnar den?
+c: Hur skriver du roten som en potens? Vad är den inre derivatan?
+d: Vad är derivatan av \(5-2x\)? Vad händer med exponenten \(-3\)?
+## 2.30
+a: Vad är derivatan av exponenten?
+b: Vad är derivatan av \(2x+5\)? Var hamnar den?
+c: Vad är derivatan av \(4x-1\)? Vilken funktion är derivatan av sinus?
+d: Vad är derivatan av \(x^2\)? Vilket tecken får derivatan av cosinus?
+## 2.279
+a: Var skär grafen till \(h\) linjen \(y=0{,}6\)?
+b: Vad är derivatan av \(\frac{x^2}{3}+0{,}5x\)? Vilken funktion är derivatan av sinus?
+## 2.40
+a: Vad är derivatan av \(1-2x\)? Vilket tecken får svaret?
+b: Vad är derivatan av exponenten?
+c: Vad är derivatan av \(x^2+4\)? Var hamnar den?
+d: Vad är derivatan av \(5x^2\)? Vilken funktion är derivatan av sinus?
+## 2.61
+a: Vad står under rottecknet när \(g(x)\) har satts in? Vilka \(x\) ger ett tal som inte är negativt?
+b: Vad blir kvadraten av roten? Vilka \(x\) kan du sätta in i den inre funktionen?
+## 2.91
+a: Vad händer när hela \(3x-1\) sätts in i stället för \(x\)?
+b: När är uttrycket under rottecknet minst noll?
+c: Vad är \(g(2)\)?
+## 2.92
+a: Vad är derivatan av \(4x\)?
+b: Vad är derivatan av \(3x-1\)? Vilket tecken får derivatan av cosinus?
+c: Vad är derivatan av \(x^2\)?
+d: Vad är derivatan av \(2x^2+1\)? Vilket tecken får derivatan av cosinus?
+## 2.93
+a: Vad görs sist när du räknar ut värdet? Vad är derivatan av \(1+e^x\)?
+b: Vad är derivatan av exponenten?
+c: Hur kan \(\sin^3x\) skrivas med en parentes? Vad är då den inre funktionen?
+d: Vad är den inre funktionen? Vad är dess derivata?
+## 2.101
+a: Vad står under rottecknet? Vad är dess derivata?
+b: Vilken faktor ger den inre funktionen? Finns den med i Leos svar?
+## 2.126
+värde: Vad är \(f(1)\)? Vad gör den yttre funktionen med det?
+derivata: Vad är den yttre och den inre funktionen? Vilka två värden från figuren behövs?
+## 2.133
+a: Vad är derivatan av \(5x+1\)?
+b: Hur skriver du roten som en potens? Vad är den inre derivatan?
+c: Vad är den inre derivatan? Vilket tecken får derivatan av cosinus?
+d: Vad är derivatan av exponenten?
+## 2.144
+g: Vad står inne i sinus?
+derivata: Vad är derivatan av \(x^2-3x+2\)? Vilken funktion är derivatan av sinus?
+## 2.145
+a: Vad händer när hela \(x^2+1\) sätts in i stället för \(x\) i logaritmen?
+b: Vilken funktion är yttre och vilken är inre? Vad är derivatan av var och en?
+## 2.172
+a: Vad är den inre funktionen? Vad är dess derivata?
+b: Vad blir \(f(1)\) och \(f'(1)\)? Hur skrivs linjen med en punkt och en lutning?
+## 2.174
+a: Vad är derivatan av \(1+x^2\)? Var hamnar den?
+b: Vad är derivatan av exponenten?
+c: Vad är derivatan av \(2+e^x\)?
+d: Vad är derivatan av \(x^3\)? Vilket tecken får derivatan av cosinus?
+## 2.194
+a: Vad är derivatan av \(1+x^2\)?
+b: Vad är derivatan av exponenten?
+c: Vad är derivatan av \(1+x^3\)? Var hamnar den?
+d: Vad är derivatan av \(2x-1\)? Vilket tecken får derivatan av cosinus?
+## 2.282
+negativ: Vad ska uttrycket i parentesen vara när logaritmen är 0,8? Vilken av de två rötterna är negativ?
+positiv: Vad ska uttrycket i parentesen vara när logaritmen är 0,8? Vilken av de två rötterna är positiv?
+förklaring: Vad händer med \(x^2\) när \(x\) byter tecken?
+## 2.195
+a: Vad är derivatan av \(x^2\)? Vad blir den när \(x=0\)?
+b: Vad är derivatan av exponenten? Vad blir exponenten när \(x=0\)?
+c: Vad är derivatan av \(1+x^2\)? Vad blir nämnaren när \(x=1\)?
+## 2.196
+a: Vad är derivatorna av \(x^2\) och \(\cos x\)?
+b: Vad är derivatorna av \(x^3\) och \(e^x\)?
+c: Vad är derivatorna av \(x+2\) och \(\ln x\)?
+d: Vad är den inre derivatan till \(\sin(2x)\)?
+## 2.209
+a: Vad blir \(x^2+1\) när \(x\) byts mot \(\sin x\)?
+b: Vad är den inre funktionen i \((\sin x)^2+1\)? Vad är dess derivata?
+## 2.210
+g: Vad står i exponenten?
+derivata: Vad är derivatan av \(x^2+1\)? Vilken funktion är sin egen derivata?
+## 2.230
+a: Vad händer när hela \(3x-1\) sätts in på båda ställena där \(x\) står i \(f\)?
+b: Vad är \(f'\) och \(g'\)? Vad ska stå i stället för \(x\) i \(f'\)?
+c: Vad blir derivatan innan du sätter in 2?
+## 2.243
+a: Vad händer när hela \(x^2+1\) sätts in i stället för \(x\)?
+b: Hur skriver du roten som en potens? Vad är den inre derivatan?
+c: Vad står under rottecknet när \(x=2\)?
+## 2.247
+derivata: Vad är derivatan av exponenten? Hur ser kedjeregeln ut med \(f\) och \(g\)?
+resonemang: Hur ser kedjeregeln ut med \(f\) och \(g\)? Vilken faktor saknas?

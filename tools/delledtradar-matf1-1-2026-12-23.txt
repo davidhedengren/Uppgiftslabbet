@@ -1,0 +1,147 @@
+## 1.04
+a: Vad betyder \(\cap\)? Vilka tal finns i båda mängderna?
+b: Vad betyder \(\cup\)? Hur många gånger skrivs ett tal som finns i båda?
+## 1.06
+a: Vad betyder \(\cup\)? Finns det något i \(B\) som inte redan finns i \(A\)?
+b: Vad betyder \(\cap\)? Vilka element har den tomma mängden?
+c: Vad händer när en mängd förenas med den tomma mängden?
+d: Vad blir parentesen först? Vilka element har den gemensamt med \(B\)?
+## 1.08
+a: Vilka tal finns i båda mängderna?
+b: Vilka tal finns i grundmängden? Vilka av dem hör till \(M\)?
+c: Vilka tal ligger utanför \(A\)? Vilka tal i \(M\) saknas bland dem?
+d: Vilka tal i \(M\) finns också i \(A\)? Vad händer med dem?
+## 1.115
+a: Vilket område hör till båda mängderna?
+b: Vilka tre områden ligger i minst en av mängderna?
+c: Vilket område ligger utanför båda cirklarna?
+## 1.161
+a: Vilka element står i det område som hör till båda mängderna?
+b: Vilka element står i \(A\) men inte i \(B\)?
+c: Vilka element står utanför båda cirklarna?
+## 1.15
+a: Vilka är de tre elementen mellan de yttre klamrarna? Står talet 2 där utan egna klamrar?
+b: Vilka är de tre elementen mellan de yttre klamrarna? Kan en mängd vara ett element?
+## 1.113
+a: Vad betyder \(\cup\)? Hur många gånger skrivs ett tal som finns i båda?
+b: Vad betyder \(\cap\)? Vilka tal finns i båda mängderna?
+## 1.114
+a: Vad betyder \(\setminus\)? Vilka element i \(U\) finns inte i \(A\)?
+b: Vad betyder komplement? Vilka element i grundmängden ligger utanför \(A\)?
+## 1.167
+a: Vilka områden ligger inne i \(A\)? Vad ska deras summa bli?
+b: Vilka områden ligger i bara en cirkel?
+c: Vilka områden ligger i två cirklar? Vilket ligger i alla tre?
+## 1.164
+a: Vilka tre områden ligger i minst en av grupperna?
+b: Vilka två områden ligger i bara en av grupperna?
+## 1.166
+a: Vilka områden ligger i två cirklar men inte i den tredje?
+b: Hur många personer finns i cirklarna tillsammans? Hur många finns det totalt?
+## 1.172
+a: Vilka tal räknas två gånger när du adderar antalen? Vad händer med de tal som är delbara med alla tre?
+b: Hur många av de 1 000 talen är delbara med minst ett av talen? Hur kan du använda komplementet?
+## 1.207
+a: Hur många provar bara A, och hur många provar bara B?
+b: Hur många provar minst en aktivitet? Hur många räknas två gånger om 64 och 51 adderas?
+## 1.29
+a: Hur skrivs kombinationstalet med fakulteter? Vad kan du förkorta innan du multiplicerar?
+b: Hur många faktorer blir kvar i täljaren när du har förkortat med 15!?
+c: Att välja 13 av 17 är samma sak som att välja bort hur många?
+## 1.32
+a: Blir det en ny kö om två av de valda eleverna byter plats?
+b: Blir det en ny grupp om två av de valda eleverna byter plats? Hur många köer ger samma grupp?
+## 1.33
+a: Att välja 8 av 9 är samma sak som att välja bort hur många?
+b: Att välja 18 av 20 är samma sak som att välja bort hur många?
+c: Att välja 102 av 105 är samma sak som att välja bort hur många?
+## 1.122
+a: På hur många sätt kan sex olika bokstäver ordnas?
+b: Hur många ord börjar på en bokstav som kommer före K? Hur fortsätter du med nästa bokstav?
+## 1.125
+b: Hur många burkar är kvar att välja fritt när en av varje smak redan är vald?
+## 1.34
+a: Vilka binomialkoefficienter hör till exponenten 5? Vad blir exponenten på \(x\) i varje term?
+b: Vilka binomialkoefficienter hör till exponenten 5? I vilka termer blir tecknet minus?
+## 1.36
+a: Hur många av de 11 parenteserna ska bidra med ett \(y\)?
+b: Hur många av de 9 parenteserna ska bidra med \(y^2\) för att det ska bli \(y^8\)? Vad händer med tvåan framför \(x\)?
+## 1.35
+a: Hur många olika rader med 5 nummer finns det? Hur många av dem har alla rätt?
+b: Vilka antal rätt räknas som ”minst 3 rätt”? Varifrån väljs de nummer som är fel?
+## 1.129
+a: Hur många steg åt höger och hur många steg uppåt har varje väg? Vad skiljer två vägar åt?
+b: Hur många vägar går från A till mittpunkten? Hur många går därifrån till B?
+## 2.62
+a,b: Vad är siffersumman? Vad ska den vara delbar med?
+c: Vad blir summan av siffrorna om du byter tecken på varannan?
+## 2.160
+a: Vilka siffror avgör om ett tal är delbart med 4?
+b: Vad är siffersumman? Vad ska den vara delbar med?
+c: Vad blir summan av siffrorna om du byter tecken på varannan?
+## 2.29
+a: Vilken rest ger varje term vid division med 5?
+b: Vilken rest ger varje faktor vid division med 5?
+c: Vilken rest ger \(2^2\) vid division med 3?
+d: Vilken potens av 2 är kongruent med 1 eller \(-1\) modulo 5?
+## 2.55
+a: Hur skiljer sig varje term från ett kvadrattal? Vilket kvadrattal hör till term nummer \(n\)?
+b: Vilket värde har \(n\) för den sökta termen?
+## 2.67
+a: Vad är skillnaden mellan två termer som följer på varandra?
+b: Är skillnaden mellan termerna lika stor hela tiden? Är kvoten det?
+## 2.153
+a: Kan \(\frac{1}{k(k+1)}\) skrivas som en differens av två enkla bråk? Vad tar ut varandra i summan?
+b: Vilket värde har \(n\)?
+## 2.05
+a: Vad ska en term multipliceras med för att ge nästa? Hur många gånger har det gjorts vid term nummer \(n\)?
+b: Vad är första termen, kvoten och antalet termer?
+## 2.07
+a: Vad är skillnaden mellan de två första termerna? Hur många steg är det från den första till den tionde?
+b: Vad är den sista termen? Vad är medelvärdet av den första och den sista?
+## 2.125
+a₁: Hur stor är differensen? Hur många steg bakåt är det från \(a_5\) till \(a_1\)?
+d: Hur många steg är det från \(a_5\) till \(a_{12}\)? Hur mycket har termerna ökat?
+## 2.185
+typ: Är skillnaden mellan termerna lika stor hela tiden? Är kvoten det?
+q: Vad får du när du delar en term med termen före?
+## 2.470
+a: Vad gäller för \(P_n\) och \(P_{n+1}\) när talföljden har nått sitt gränsvärde?
+b: Vad händer med avståndet \(P_n-100\) i varje steg?
+## 2.110
+a: Vad händer först med saldot under ett år? Vad läggs till efter det?
+b: Vad blir \(a_1\)? Hur kommer du vidare till \(a_2\) och \(a_3\)?
+## 2.131
+a: Hur kommer man från en term till nästa? Hur många gånger har det gjorts vid term nummer \(n\)?
+b: Vilket värde har \(n\)? Vad blir exponenten?
+## 2.156
+a: Vad får du när du sätter in \(a_1\) i rekursionsformeln? Hur fortsätter du?
+b: Vad ska du visa för \(n=1\)? Vad får du anta när du visar formeln för nästa tal?
+## 2.178
+a: Vad händer först med saldot under ett år? Vad läggs till efter det?
+b: Vad blir \(S_1\)? Hur kommer du vidare till \(S_2\) och \(S_3\)?
+## 2.204
+a: Vad gäller för \(a_n\) och \(a_{n+1}\) när \(n\) är mycket stort?
+b: Vilket värde har \(n\)? Vad blir potensen?
+## 4.52
+a: Vilken temperatur närmar sig kaffet? Hur stor är temperaturskillnaden i starten?
+b: Hur stor är temperaturskillnaden vid 50 °C jämfört med i starten?
+## 4.485
+a: Hur många gånger fler bakterier finns det efter 8,0 h? Vilken ekvation ger det för \(k\)?
+b: Vilken funktionstyp följer av att tillväxthastigheten är proportionell mot antalet? Vad är startvärdet?
+c: Hur många timmar är 1,0 dygn? Hur många perioder på 8,0 h är det?
+## 4.487
+a: Vilken funktionstyp följer av att tillväxthastigheten är proportionell mot mängden? Vad är startvärdet?
+b: Vad blir exponenten när \(t=5\)?
+c: Vilken mängd alger skulle vara oförändrad trots skörden? Hur långt från den är startmängden?
+## 4.134
+a,b,c: Vad anger högerledet i en punkt? Vilken koordinat är \(x\) och vilken är \(y\)?
+## 4.136
+a: Hur många steg behövs? Med vilken faktor ändras värdet i varje steg?
+b: Hur många steg behövs när \(h=0{,}25\)? Med vilken faktor ändras värdet i varje steg?
+c: Vilka närmevärden ger de två steglängderna? Vilket ligger närmast det exakta värdet?
+## 4.172
+a,b,c: Vad anger högerledet i en punkt? Vilken koordinat ska kvadreras?
+## 4.167
+a: Hur långt från det analytiska värdet ligger närmevärdet?
+b: Hur stort är det absoluta felet? Vilket värde ska det jämföras med?

@@ -1,0 +1,331 @@
+## 4.08
+a: Vilka termer är reella, och vilka är imaginära?
+b: Vad händer med tecknen när parentesen efter minustecknet dras bort?
+c: Vad blir \(-3\) gånger \(-i\)?
+d: Vad händer med tecknen när parentesen efter minustecknet dras bort? Vilka termer hör ihop?
+## 4.15
+a: Vilka fyra produkter får du? Vad är \(i^2\)?
+b: Vilken kvadreringsregel passar? Vad blir \((2i)^2\)?
+c: Vilken regel gäller för en summa gånger en skillnad av samma tal? Vad är \(i^2\)?
+d: Vilka fyra produkter får du? Vad är \(i\cdot4i\)?
+## 4.22
+a: Vilket är konjugatet till \(1-i\)?
+b: Vilket är konjugatet till \(1+i\)?
+c: Vilket är konjugatet till \(2-i\)?
+d: Nämnaren har ingen realdel. Vad räcker det att förlänga med?
+## 4.35
+a: Vad ska du subtrahera från båda leden?
+b: Vad ska båda delarna av högerledet delas med?
+c: Vad ska du dela med? Vad kan du förlänga bråket med?
+## 4.47
+a: Vilka fyra produkter får du? Vad är \(i^2\)?
+b: Vilken kvadreringsregel passar? Vad är \(i^2\)?
+c: Vilken regel gäller för en summa gånger en skillnad av samma tal? Vad är \(i^2\)?
+d: Vad blir \(i\) gånger varje term i parentesen?
+## 4.50
+a: Vilken del av talet byter tecken i konjugatet?
+b: Vilka kateter har den rätvinkliga triangeln från origo till talet?
+c: Hur hör produkten av ett tal och dess konjugat ihop med absolutbeloppet?
+## 4.73
+a: Vilken del av talet byter tecken i konjugatet?
+b: Vilka kateter har den rätvinkliga triangeln från origo till talet?
+c: Hur hör produkten av ett tal och dess konjugat ihop med absolutbeloppet?
+d: Vad kan du förlänga bråket med för att nämnaren ska bli reell?
+## 4.83
+a: Vilka termer är reella, och vilka är imaginära?
+b: Vilka fyra produkter får du? Vad är \(i^2\)?
+c: Vad blir \(i\) gånger varje term i parentesen?
+d: Vilken kvadreringsregel passar? Vad är \(i^2\)?
+## 4.94
+a: Vad är \(i^2\)? Finns det någon imaginärdel kvar?
+b: Hur kan \(i^3\) skrivas med hjälp av \(i^2\)?
+c: Vad är \(i^2\)? Vad är då \(i^4\)?
+## 4.96
+a: Vilka termer är reella, och vilka är imaginära?
+b: Vad händer med tecknen när parentesen efter minustecknet dras bort?
+c: Vad blir \(-2\) gånger varje term i den första parentesen?
+d: Vilka termer tar ut varandra?
+## 4.99
+a: Vad ska du subtrahera från båda leden?
+b: Vad ska båda delarna av högerledet delas med?
+c: Vad ska du dela med? Vad kan du förlänga bråket med?
+d: Vad ska båda leden multipliceras med?
+## 4.119
+a: Vilket är konjugatet till \(1-i\)?
+b: Vilket är konjugatet till \(2+i\)?
+c: Vilket är konjugatet till \(1+2i\)?
+d: Vilket är konjugatet till \(1+i\)? Vad blir \(i\cdot(-i)\)?
+## 4.187
+a: Vilka fyra produkter får du? Vad är \(i^2\)?
+b: Vilka fyra produkter får du? Vad är \(3i\cdot i\)?
+c: Vilka fyra produkter får du? Vilket tecken får \(-i\cdot(-2i)\)?
+d: Vilken kvadreringsregel passar? Vad blir \((3i)^2\)?
+## 4.191
+a: Vad ska du subtrahera från båda leden?
+b: Vad ska du addera till båda leden?
+c: Vad ska båda delarna av högerledet delas med?
+d: Vad händer med tecknen när du delar med ett negativt tal?
+## 4.193
+a: Vilken kvadreringsregel passar? Vad är \(i^2\)?
+b: Hur kan \((1+i)^3\) delas upp i \((1+i)^2\) och en faktor till?
+c: Vad blir \((1-i)^2\)? Hur kommer du därifrån till fjärde potensen?
+d: Vilken kvadreringsregel passar? Vad är \(\left(\sqrt3\right)^2\)?
+## 4.194
+a: Vad är \(\overline z\)? Vilka delar tar ut varandra?
+b: Vad är \(\overline z\)? Vad händer med tecknen när du subtraherar det?
+c: Vilken regel gäller för en summa gånger en skillnad av samma tal? Vad är \(i^2\)?
+d: Vad kan du förlänga bråket med för att nämnaren ska bli reell?
+## 4.195
+a: Vad måste gälla för realdelarna och imaginärdelarna när två komplexa tal är lika?
+b: Vilken ekvation ger realdelarna? Vilken ger imaginärdelarna?
+c: Vad blir realdelen och imaginärdelen i vänsterledet?
+d: Hur ser vänsterledet ut efter multiplikationen? Vilka två ekvationer får du?
+## 4.196
+a: Vilken del står utan \(i\)? Hör minustecknet till imaginärdelen?
+b: Vilken del står utan \(i\)? Vad är koefficienten framför \(i\)?
+c: Vad är realdelen när bara en \(i\)-term finns?
+d: Vad är imaginärdelen när ingen \(i\)-term finns? Kan ett avstånd vara negativt?
+## 4.274
+a: Vilka kateter har den rätvinkliga triangeln från origo till talet?
+b: Vilken del av talet byter tecken i konjugatet?
+c: Hur hör produkten av ett tal och dess konjugat ihop med absolutbeloppet?
+## 4.295
+a: Vad händer med exponenterna när potenser med samma bas multipliceras?
+b: Vad händer med exponenterna när en potens upphöjs till ett tal?
+c: Vad händer med exponenterna när potenser med samma bas divideras?
+d: Vad blir minustecknet när exponenten är jämn?
+## 4.10
+a: Mellan vilka två punkter mäter \(|z-(2+i)|\) avståndet?
+b: Vad är imaginärdelen för ett tal på den reella axeln? Vilken ekvation får du då för \(x\)?
+## 4.31
+a: Vad blir \(w\) när du sätter in hörnen ett i taget?
+b: Vilket absolutbelopp och vilket argument har \(1+i\)?
+## 4.36
+a: Vilken koordinat är realdelen och vilken är imaginärdelen?
+b: Vilken del av talet byter tecken i konjugatet?
+c: Vilka kateter har den rätvinkliga triangeln från origo till talet?
+## 4.38
+a: Vad blir \(T(z)\) när du sätter in hörnen ett i taget?
+b: Vilket absolutbelopp och vilket argument har \(1+i\)? Vad gör termen \(2-i\)?
+c: Hur stor är den första triangelns area? Hur ändras en area när alla längder ändras med samma faktor?
+## 4.66
+a: Vad blir \(w\) när du sätter in hörnen ett i taget?
+b: Vilket absolutbelopp och vilket argument har \(1-i\)?
+## 4.317
+a: Vad blir \(w\) när du sätter in hörnen ett i taget?
+b: Vilket absolutbelopp har \(2+i\)? Hur ändras en area när alla längder ändras med samma faktor?
+## 4.113
+a: Vad är skillnaden mellan talen i varje par? Vilket absolutbelopp har den?
+b: Vilken sida är vågrät och passar som bas? Hur högt över den ligger det tredje hörnet?
+## 4.161
+a: Vilken koordinat är realdelen, och vilken är imaginärdelen?
+b: Hur långt från origo ligger punkten?
+c: Vilken del av talet byter tecken i konjugatet?
+## 4.222
+a: Vad blir \(i\) gånger varje term? Vad är \(i^2\)?
+b: Vilket absolutbelopp och vilket argument har \(i\)?
+## 4.294
+a: Vad blir \(w\) när du sätter in talen ett i taget?
+b: Vad händer med avståndet mellan två punkter när båda multipliceras med samma tal? Vad gör tvåan?
+## 4.308
+a: Vilken del av talet står utan \(i\)?
+b: Vad är koefficienten framför \(i\)?
+c: Vilka kateter har den rätvinkliga triangeln från origo till talet?
+d: Vilken del av talet byter tecken i konjugatet?
+## 4.04
+a: Vad händer med beloppen och med argumenten när talen multipliceras?
+b: Vad händer med beloppen och med argumenten när talen divideras? Vad blir det av minus minus?
+## 4.09
+a: Vad händer med beloppen och med argumenten när talen multipliceras?
+b: Vad händer med beloppen och med argumenten när talen divideras?
+c: Vad blir summan av argumenten? Blir den ett helt varv eller mer?
+d: Vad händer med beloppen och med argumenten när talen divideras?
+## 4.12
+a: I vilken kvadrant ligger talet? Hur långa är kateterna från origo?
+b: På vilken axel ligger talet? Åt vilket håll pekar det från origo?
+c: I vilken kvadrant ligger talet? Vilken rätvinklig triangel ger vinkeln?
+## 4.24
+a: I vilken kvadrant ligger talet? Hur långa är kateterna från origo?
+b: I vilken kvadrant ligger talet? Hur stor är vinkeln till den negativa reella axeln?
+c: På vilken axel ligger talet? Vilken vinkel mellan 0 och \(2\pi\) pekar ditåt?
+## 4.48
+a: I vilken kvadrant ligger talet? Hur långa är kateterna från origo?
+b: I vilken kvadrant ligger talet? Hur stor är vinkeln till den negativa reella axeln?
+c: I vilken kvadrant ligger talet? Hur mycket mer än ett halvt varv är vinkeln?
+d: På vilken axel ligger talet?
+## 4.51
+a: Vad händer med beloppen och argumenten i en produkt? Vad är cosinus och sinus för den nya vinkeln?
+b: Vad händer med beloppen och argumenten i en kvot?
+## 4.53
+a: Vad händer med beloppen och argumenten i en produkt?
+b: Vad händer med beloppen och argumenten i en kvot? Kan argumentet bli negativt?
+c: Hur kan en kvadrat skrivas som en produkt?
+d: Vilket belopp och vilket argument har talet 1?
+## 4.61
+a: Vad händer med beloppen och argumenten i en produkt?
+b: Vad händer med beloppen och argumenten i en kvot?
+c: Vad blir summan av argumenten? Behöver du dra bort ett helt varv?
+## 4.64
+a: I vilken kvadrant ligger talet? Vilken rätvinklig triangel ger vinkeln?
+b: I vilken kvadrant ligger talet? Hur mycket mer än ett halvt varv är vinkeln?
+c: På vilken axel ligger talet?
+## 4.87
+a: I vilken kvadrant ligger talet? Hur mycket fattas det till ett helt varv?
+b: I vilken kvadrant ligger talet? Hur stor är vinkeln till den negativa reella axeln?
+c: I vilken kvadrant ligger talet? Hur mycket fattas det till ett helt varv?
+d: På vilken axel ligger talet? Kan absolutbeloppet vara negativt?
+## 4.88
+a: Vad är cosinus och sinus för vinkeln \(\frac\pi3\)?
+b: Åt vilket håll pekar vinkeln \(\pi\)?
+c: Åt vilket håll pekar vinkeln \(-\frac\pi2\)? Vad gör tvåan framför?
+## 4.105
+a: I vilken kvadrant ligger talet? Hur långt är det till origo?
+b: Vad händer med absolutbeloppet och argumentet när talet upphöjs till 3?
+## 4.107
+a: Vilket belopp och argument har \(z\)? Vad händer med dem när talet upphöjs till 5?
+b: Vad kan du förlänga bråket med? Vilket argument får talet 1 delat med \(z\)?
+c: Hur hör beloppet av en kvot ihop med beloppen av täljaren och nämnaren?
+## 4.114
+a: I vilken kvadrant ligger talet? Hur långa är kateterna från origo?
+b: I vilken kvadrant ligger talet? Hur stor är vinkeln till den negativa reella axeln?
+c: På vilken axel ligger talet? Vilken vinkel mellan 0 och \(2\pi\) pekar ditåt?
+## 4.197
+a: I vilken kvadrant ligger talet? Är kateterna lika långa?
+b: I vilken kvadrant ligger talet? Hur stor är vinkeln till den negativa reella axeln?
+c: I vilken kvadrant ligger talet? Vilken rätvinklig triangel ger vinkeln?
+d: I vilken kvadrant ligger talet? Vilken rätvinklig triangel ger vinkeln?
+## 4.205
+a: Vilket belopp och argument har \(1+i\)? Vad händer med dem i en produkt?
+b: Vilket belopp och argument har \(-1+i\)? Vad händer med dem i en kvot?
+## 4.206
+a: Är vinkeln större än ett halvt varv? Hur mycket är ett helt varv?
+b: Är vinkeln större än ett halvt varv? Hur mycket är ett helt varv?
+c: Hur många hela varv ryms i vinkeln?
+## 4.207
+a: Vilket belopp har varje faktor för sig?
+b: Vilket belopp har täljaren, och vilket har nämnaren?
+c: Vilket belopp har talet i parentesen? Vad händer med beloppet i en potens?
+## 4.208
+a: Vilket tal är \(r\) och vilket är \(v\) i \(r(\cos v+i\sin v)\)?
+b: Vilket tal är \(r\) och vilket är \(v\)? Får argumentet vara negativt?
+c: Vilket tal är \(r\) och vilket är \(v\) i \(r(\cos v+i\sin v)\)?
+## 4.288
+a: I vilken kvadrant ligger talet? Hur mycket fattas det till ett helt varv?
+b: I vilken kvadrant ligger talet? Hur stor är vinkeln till den negativa reella axeln?
+c: I vilken kvadrant ligger talet? Hur mycket mer än ett halvt varv är vinkeln?
+d: På vilken axel ligger talet? Kan absolutbeloppet vara negativt?
+## 4.301
+a: I vilken kvadrant ligger talet? Hur mycket fattas det till ett helt varv?
+b: På vilken axel ligger talet?
+c: I vilken kvadrant ligger talet? Hur mycket mer än ett halvt varv är vinkeln?
+d: På vilken axel ligger talet? Kan absolutbeloppet vara negativt?
+## 4.03
+a: Vilket belopp och argument har 64? Hur stort är steget mellan argumenten?
+b: I vilken halva av talplanet är imaginärdelen positiv?
+c: Vilka rötter ligger mitt emot varandra? Vad blir summan av ett sådant par?
+## 4.91
+a: Vad händer med vinkeln när talet upphöjs till 3?
+b: Vad händer med tvåan och med vinkeln när talet upphöjs till 2?
+c: Vad händer med trean och med exponenten när talet upphöjs till 4?
+## 4.102
+a: I vilken kvadrant ligger \(-1+i\)? Vad händer med belopp och argument i potensen?
+b: I vilken kvadrant ligger \(\sqrt3-i\)? Vad händer med belopp och argument i potensen?
+## 4.111
+a: Hur många rötter finns det? Vilket argument har 9?
+b: Hur många rötter finns det? Vilket argument har \(-16\)?
+c: Hur många rötter finns det? Hur stort är steget mellan argumenten?
+d: Hur många rötter finns det? Vilket positivt tal upphöjt till 4 ger 10 000?
+## 4.327
+a: Hur många rötter finns det? Hur stort är steget mellan argumenten?
+b: Hur långt från origo ligger hörnen? Vad får du när du drar linjer från origo till hörnen?
+## 4.210
+a: Vilket belopp och argument har \(1+i\)? Vad händer med dem i potensen?
+b: Vilket belopp och argument har \(1-i\)? Vad händer med dem i potensen?
+c: Vilket belopp och argument har \(\sqrt3+i\)? Vad händer med dem i potensen?
+## 4.45
+a: Vad ska \(p(1)\) vara om \(x-1\) är en faktor?
+b: Vad blir kvoten när du dividerar med \(x-1\)? Vilka nollställen har den?
+## 4.84
+a: Vilka potenser av \(x\) saknas i polynomet?
+b: Vad ska \(x\) multipliceras med för att ge \(3x^3\)? Vad händer med tecknen när du subtraherar?
+## 4.93
+a: Vad ska polynomets värde vara för \(z=2\) och för \(z=-1\)? Vilka ekvationer får du?
+b: Vilka två rötter känner du redan? Vad blir kvar när deras faktorer har dividerats bort?
+## 4.95
+a: Vilka potenser av \(x\) saknas i täljaren?
+b: Vad ska \(x\) multipliceras med för att ge \(x^3\)? Vad händer med tecknen när du subtraherar?
+c: Vad ska \(x\) multipliceras med för att ge \(4x^3\)?
+d: Vilka potenser av \(x\) saknas i täljaren?
+## 4.331
+a: Hur kan du hitta de reella nollställena med en graf? Hur många är de?
+b: Vad blir kvar när faktorerna till de reella nollställena har dividerats bort?
+## 4.108
+a: Vilket tal ska du sätta in för \(x\)? Vad ska \(p(x)\) då bli?
+b: Vilket tal ska du sätta in för \(x\)? Vad blir \((-3)^3\)?
+c: Vilket tal ska du sätta in för \(x\)? Vad ska \(r(x)\) då bli?
+## 4.118
+a: Vad ska \(x\) multipliceras med för att ge \(x^3\)? Vad blir kvar till sist?
+b: Vilken potens av \(x\) saknas i polynomet? När är divisionen klar?
+## 4.121
+a: Vad ska \(x\) multipliceras med för att ge \(x^3\)?
+b: Vad blir kvoten när du dividerar med \(x-1\)? Hur kan den faktoriseras?
+c: När är en produkt lika med noll?
+## 4.131
+a: Vad gäller för icke-reella rötter när koefficienterna är reella?
+b: Vad blir summan och produkten av rötterna? Hur hör de ihop med koefficienterna?
+c: Vad blir \((2+3i)^2\)? Vad blir summan av de tre termerna?
+## 4.142
+a: Vad ska \(x\) multipliceras med för att ge \(x^2\)? Går täljaren att faktorisera?
+b: Vilken potens av \(x\) saknas? Vilken regel passar för täljaren?
+c: Vad ska \(x\) multipliceras med för att ge \(x^3\)? Vad händer med tecknen när du subtraherar?
+d: Vad ska \(x\) multipliceras med för att ge \(2x^3\)?
+## 4.144
+a: Vad blir \(z^2\) ensamt? Hur skriver du roten ur ett negativt tal med hjälp av \(i\)?
+b: Vad är \(p\) och \(q\) i pq-formeln? Vad blir det under rottecknet?
+c: Vad är \(p\) och \(q\) i pq-formeln? Vilket tecken får \(-\frac p2\)?
+## 4.165
+a: Vad ska \(x\) multipliceras med för att ge \(x^2\)? Går täljaren att faktorisera?
+b: Vilka potenser av \(x\) saknas i täljaren?
+c: Vad ska \(x\) multipliceras med för att ge \(2x^3\)? Vad händer med tecknen när du subtraherar?
+d: Vad ska \(x\) multipliceras med för att ge \(3x^3\)?
+## 4.167
+a: Vad ska \(x\) multipliceras med för att ge \(x^2\)? Vad blir kvar till sist?
+b: Vilken potens av \(x\) saknas i täljaren?
+c: Vad ska \(x\) multipliceras med för att ge \(x^3\)? Vad händer med tecknen när du subtraherar?
+d: Vad ska \(x\) multipliceras med för att ge \(3x^2\)? Vad blir kvar till sist?
+## 4.168
+a: Vad ska \(x\) multipliceras med för att ge \(x^3\)? Vad blir kvar till sist?
+b: Vilken potens av \(x\) saknas i polynomet? Vad är \(a\) när nämnaren är \(x+1\)?
+c: Vad ska \(x\) multipliceras med för att ge \(2x^2\)? Vad blir kvar till sist?
+## 4.170
+a: Vilket värde har polynomet när \(x=2\)?
+b: Vad ska \(x\) multipliceras med för att ge \(x^3\)? Vad ska resten bli?
+## 4.171
+a: Vad ska \(x^2\) multipliceras med för att ge \(x^4\)? Vad blir \(-5x^2\) minus \(-x^2\)?
+b: Vad ska \(x^2\) multipliceras med för att ge \(x^4\)? Vad blir kvar efter den första subtraktionen?
+## 4.174
+a: Vilken potens av \(x\) saknas i täljaren? Vad händer med tecknen när du subtraherar?
+b: Vilken potens av \(x\) saknas i täljaren? Vad ska \(x\) multipliceras med för att ge \(2x^3\)?
+c: Vilka potenser av \(x\) saknas i täljaren? Vad ska \(x\) multipliceras med för att ge \(x^4\)?
+## 4.181
+a: Vad ska \(x^2\) multipliceras med för att ge \(x^4\)? Vad blir kvar efter den första subtraktionen?
+b: Vad ska \(x^2\) multipliceras med för att ge \(2x^4\)? Vad blir \(-5x^2\) minus \(-2x^2\)?
+## 4.265
+a: Vad ska \(x\) multipliceras med för att ge \(x^3\)? Vad blir kvar efter den första subtraktionen?
+b: Vilka potenser av \(x\) saknas i täljaren?
+c: Vad ska \(x\) multipliceras med för att ge \(2x^3\)? Vad blir \(-7x^2\) minus \(-8x^2\)?
+## 4.279
+a: Vilken regel passar för en skillnad mellan två kvadrater?
+b: Vilka potenser av \(x\) saknas i täljaren?
+c: Vad blir kvar efter den första subtraktionen? Vad händer med \(x^2\)-termen?
+## 4.292
+a: Vad ska \(x\) multipliceras med för att ge \(x^3\)? Vad händer med \(x^2\)-termen?
+b: Vad ska \(x\) multipliceras med för att ge \(2x^3\)? Vad blir kvar till sist?
+c: Vilka potenser av \(x\) saknas i täljaren? Vad ska \(x^2\) multipliceras med för att ge \(x^4\)?
+d: Vad ska \(x\) multipliceras med för att ge \(3x^3\)? Vad blir kvar till sist?
+## 4.304
+a: Vilka potenser av \(x\) saknas i täljaren? Vad ska \(x\) multipliceras med för att ge \(x^4\)?
+b: Vilka potenser av \(x\) saknas i täljaren? Vad ska \(x\) multipliceras med för att ge \(2x^4\)?
+## 4.312
+a: Vad ska \(x\) multipliceras med för att ge \(x^3\)? Vad blir \(-4x^2\) minus \(-2x^2\)?
+b: Vad ska \(x\) multipliceras med för att ge \(2x^3\)? Vad händer med tecknen när du subtraherar?

@@ -1,0 +1,197 @@
+## 1.26
+a: Hur långt är det från \(120^\circ\) till \(180^\circ\)? Vilka tecken har koordinaterna i andra kvadranten?
+b: Vilken av punktens koordinater är cosinus och vilken är sinus?
+## 1.34
+a: Vilken axel speglas punkten i? Vad händer med höjden över \(x\)-axeln?
+b: Vilken axel speglas punkten i? Vad händer med \(x\)-koordinaten?
+c: Åt vilket håll går vinkeln \(-x\)? Vad händer med \(y\)-koordinaten?
+d: Åt vilket håll går vinkeln \(-x\)? Vad händer med \(x\)-koordinaten?
+## 1.95
+a: Vilken triangel har vinkeln \(30^\circ\)? Vilken sida hör till cosinus?
+b: Åt vilket håll går en negativ vinkel? I vilken kvadrant hamnar du?
+c: Hur långt förbi \(180^\circ\) är vinkeln? Vilket tecken har tangens i den kvadranten?
+## 1.117
+a: Vilken av koordinaterna är \(\sin v\)? Vilken vinkel i andra kvadranten passar?
+b: Vilken formel gäller för sinus av dubbla vinkeln? Vad är \(\sin v\) och \(\cos v\) här?
+## 1.121
+a: Vilket samband ger cosinus när du vet sinus? Vilket tecken har cosinus i andra kvadranten?
+b: Vilken axel speglas punkten i? Vad händer med \(y\)-koordinaten?
+c: Vad händer med tangens när vinkeln byter tecken? Hur får du tangens ur sinus och cosinus?
+## 1.126
+a: Hur långt förbi \(180^\circ\) är vinkeln? Vilket tecken har sinus där?
+b: Hur långt är det kvar till \(360^\circ\)? Vilket tecken har cosinus där?
+c: Hur långt är det kvar till \(360^\circ\)? Vilket tecken har tangens där?
+d: Var på enhetscirkeln ligger punkterna för \(180^\circ\) och \(270^\circ\)?
+## 1.139
+a: Vilken axel speglas punkten i? Vad händer med höjden över \(x\)-axeln?
+b: Åt vilket håll går vinkeln \(-x\)? Vad händer med \(x\)-koordinaten?
+c: Var hamnar punkten efter ett helt varv?
+d: Hur lång är perioden för tangens?
+## 1.267
+a: Hur långt ligger punkten från origo? Vilket tecken har \(y\) i tredje kvadranten?
+b: Hur får du tangens ur punktens båda koordinater?
+## 1.268
+a: Vilket tecken har cosinus i andra kvadranten? Vilken formel gäller för sinus av dubbla vinkeln?
+b: Vilken av formlerna för cosinus av dubbla vinkeln behöver bara \(\sin v\)?
+## 1.288
+a: Hur långt ligger punkten från origo? Vilket tecken har \(x\) i tredje kvadranten?
+b: Hur får du tangens ur punktens båda koordinater?
+## 1.318
+a: Hur långt ligger punkten från origo? Ligger den över eller under \(x\)-axeln?
+b: Hur får du tangens ur punktens båda koordinater?
+## 1.25
+a: Vilka två termer blir tillsammans 1?
+b: Vad är \(1-\sin^2x\)?
+c: Vad kan täljaren skrivas som?
+d: Vad kan nämnaren skrivas som?
+## 1.31
+a: Vad blir \(\cos^2v\)? Vilket tecken har cosinus i första kvadranten?
+b: Vad blir \(\cos^2v\)? Vilket tecken har cosinus i andra kvadranten?
+c: Hur får du tangens ur sinus och cosinus? Vilket tecken blir det i varje kvadrant?
+## 1.33
+a: Vilket tecken har sinus i andra kvadranten? Vilken formel gäller för sinus av dubbla vinkeln?
+b: Vad är \(\sin v\) i andra kvadranten? Vilken additionsformel passar, och vad är cosinus och sinus för \(60^\circ\)?
+## 1.36
+a: Vilket samband gäller mellan sinus och cosinus? Vilket tecken har cosinus i första kvadranten?
+b: Vilket samband gäller mellan sinus och cosinus? Vilket tecken har sinus i andra kvadranten?
+c: Vilket samband gäller mellan sinus och cosinus? Vilket tecken har cosinus i fjärde kvadranten?
+d: Vilket samband gäller mellan sinus och cosinus? Vilket tecken har sinus i fjärde kvadranten?
+## 1.143
+a: Vilket samband gäller mellan sinus och cosinus? Vilket tecken har cosinus i första kvadranten?
+b: Vilket samband gäller mellan sinus och cosinus? Vilket tecken har sinus i andra kvadranten?
+c: Vilket samband gäller mellan sinus och cosinus? Vilket tecken har cosinus i fjärde kvadranten?
+d: Vilket samband gäller mellan sinus och cosinus? Vilket tecken har sinus i tredje kvadranten?
+## 1.58
+a: Vilken formel för dubbla vinkeln är en produkt av sinus och cosinus?
+b: Vilka två kvadrater ingår i formeln för cosinus av dubbla vinkeln?
+c: Vad är \(\sin2x\) och \(\cos2x\)? Hur får du tangens ur dem?
+## 1.61
+a: Vad blir \(\cos^2x\)? Vilket tecken har cosinus i första kvadranten?
+b: Vad blir \(\sin^2x\)? Vilket tecken har sinus i andra kvadranten?
+c: Hur kan 1 skrivas med sinus och cosinus?
+d: Vad kan täljaren skrivas som? Vilken faktor kan sedan förkortas?
+## 1.80
+a: Vilka kateter kan en rätvinklig triangel ha när tangens är 2? Vilken formel gäller för sinus av dubbla vinkeln?
+b: Vad blir \(\sin^2v\) och \(\cos^2v\) i en triangel där tangens är 2?
+## 1.85
+a: Vilka två standardvinklar har summan \(75^\circ\)?
+b: Vilka två standardvinklar har skillnaden \(15^\circ\)? Vilken formel gäller för sinus av en skillnad?
+## 1.130
+a: Vad är \(\sin^2v\)? Vilket tecken har cosinus när vinkeln är spetsig?
+b: Hur får du tangens ur sinus och cosinus?
+c: Vad säger trigonometriska ettan? Spelar vinkeln någon roll?
+## 1.135
+a: Vad säger trigonometriska ettan?
+b: Hur kan 1 skrivas med sinus och cosinus?
+c: Vad är täljaren alltid lika med?
+d: Vad kan täljaren skrivas som? Vilken faktor kan sedan förkortas?
+## 1.142
+a: Hur kan 1 skrivas med sinus och cosinus?
+b: Vad är \(1-\cos^2x\)? Vad händer när ordningen är omvänd?
+c: Vad kan täljaren skrivas som? Vilken faktor kan sedan förkortas?
+d: Hur kan du dela upp \(2\cos^2x\) så att trigonometriska ettan syns?
+## 1.146
+a: Hur många gånger ryms \(2\sin x\cos x\) i uttrycket?
+b: Vilken faktor kan du bryta ut? Vilken formel för dubbla vinkeln blir kvar i parentesen?
+c: Vilken faktor kan du bryta ut? Vad blir \(\cos^2x-\sin^2x\)?
+d: Hur kan täljaren skrivas som en produkt? Vilken faktor kan sedan förkortas?
+## 1.22
+a: Vilka värden kan \(2x\) ha när sinus är 0? Hur många varv går \(2x\) när \(x\) går ett varv?
+b: Vilka två vinklar på ett varv har cosinusvärdet \(\frac12\)? Hur många varv går \(2x\) när \(x\) går ett varv?
+c: Vilken vinkel har sinusvärdet 1? Hur många varv går \(3x\) när \(x\) går ett varv?
+d: Vilken vinkel har tangensvärdet \(-1\)? Hur ofta upprepar sig lösningarna för \(2x\)?
+## 1.68
+a: När är en produkt noll?
+b: Vilka två tecken är möjliga när du drar roten ur?
+c: Vad blir \(\cos^2x\) när det står ensamt? Vilka två tecken är möjliga för \(\cos x\)?
+d: När är en produkt noll? Vad blir \(\cos x\) i den andra ekvationen?
+## 1.69
+a: Var på enhetscirkeln är \(y\)-koordinaten 0?
+b: Var på enhetscirkeln är \(x\)-koordinaten 0?
+c: Vilken standardvinkel har tangensvärdet \(\sqrt3\)? Hur lång är perioden för tangens?
+d: Var på enhetscirkeln är \(x\)-koordinaten 1?
+## 1.326
+a: Var på enhetscirkeln är \(y\)-koordinaten 0?
+b: Var på enhetscirkeln är \(x\)-koordinaten 1?
+c: Vad måste sinus vara för att tangens ska vara 0?
+d: Vad blir \(\sin x\) när det står ensamt? Var på enhetscirkeln är \(y\)-koordinaten så stor?
+## 1.78
+a: Vilka värden kan \(2x\) ha när tangens är 0? Hur lång är perioden för tangens?
+b: Vilka värden kan \(3x\) ha när cosinus är 1? Hur många varv går \(3x\) när \(x\) går ett varv?
+c: Vilka värden kan parentesen ha när sinus är 0?
+d: Vilka värden kan parentesen ha när cosinus är 0? När lägger du till perioden, före eller efter att \(x\) löses ut?
+## 1.92
+a: I vilka kvadranter är sinus negativt? Vilken standardvinkel har sinusvärdet \(\frac12\)?
+b: I vilka kvadranter är cosinus positivt? Vilken standardvinkel har det värdet?
+c: Vilken standardvinkel har det tangensvärdet? Hur långt är det till nästa lösning?
+d: Vad blir \(\cos x\) när det står ensamt? I vilka kvadranter ligger lösningarna?
+## 1.101
+a: Vilken standardvinkel har tangensvärdet 1? Hur lång är perioden för tangens?
+b: Vad blir \(\sin(2x-60^\circ)\) när det står ensamt? Vilka två värden kan parentesen då ha på ett varv?
+c: När är en produkt noll?
+## 1.289
+a: I vilka kvadranter är sinus negativt? Hur skrivs de vinklarna mellan \(-180^\circ\) och \(0^\circ\)?
+b: Vilka två vinklar på första varvet passar? Vilken av dem ligger i intervallet, och vad händer om du lägger till ett varv?
+c: Vilken standardvinkel har tangensvärdet 1? Vad får du om du går ett halvt varv bakåt?
+d: Vad blir \(\cos x\) när det står ensamt? Hur mycket lägger du till för att hamna på det andra varvet?
+## 1.299
+a: Vad blir \(\sin x\) när det står ensamt? Vilka två vinklar på varvet har det värdet?
+b: Vad blir \(\cos x\) när det står ensamt? I vilka kvadranter ligger lösningarna?
+c: I vilka kvadranter är tangens negativt?
+d: Vad blir \(\cos^2x\) när det står ensamt? Vilka två tecken är möjliga för \(\cos x\)?
+## 1.316
+a: I vilka kvadranter är sinus negativt? Vilken standardvinkel har sinusvärdet \(\frac12\)?
+b: Var på enhetscirkeln är \(x\)-koordinaten 0?
+c: Vilken standardvinkel har tangensvärdet \(\sqrt3\)? Hur långt är det till nästa lösning?
+d: Vad blir \(\sin x\) när det står ensamt? I vilka kvadranter ligger lösningarna?
+## 1.108
+a: Vad blir \(\sin x\) när det står ensamt? Vilka två vinklar på varvet har det värdet?
+b: Vad blir \(\cos x\) när det står ensamt? I vilka kvadranter ligger lösningarna?
+c: I vilka kvadranter är tangens negativt?
+d: Vad måste \(\cos x\) vara? Var på enhetscirkeln är \(x\)-koordinaten så stor?
+## 1.01
+a: Vilket tal bestämmer hur högt grafen svänger? Kan en amplitud vara negativ?
+b: Hur mycket måste \(x\) öka för att \(4x\) ska öka med ett helt varv?
+c: Vilket tal flyttar hela grafen uppåt eller nedåt?
+d: Hur långt över och under medellinjen svänger grafen?
+## 1.10
+a: Hur lång period har \(\tan x\)? Vad gör faktorn 2 med den?
+b: För vilka vinklar är tangens inte definierad? Vad ska \(2x\) alltså vara?
+c: Vad blir \(2x\) när \(x=\frac{\pi}{8}\)? Vad är tangens för den vinkeln?
+## 1.56
+a: Hur lång är perioden för \(\tan x\)? Vad gör faktorn 2 med den?
+b: För vilka vinklar är cosinus noll? Vad ska \(2x\) alltså vara?
+c: Vad blir \(2x\) när \(x=\frac{\pi}{8}\)? Vad är tangens för den vinkeln?
+## 1.17
+a: Vilket tal bestämmer hur högt grafen svänger?
+b: Hur mycket måste \(x\) öka för att \(3x\) ska öka med ett helt varv?
+c: För vilket \(x\) är den inre parentesen noll?
+d: Vilket tal flyttar hela grafen uppåt? Hur skrivs ekvationen för en vågrät linje?
+## 1.23
+a: För vilket \(x\) är parentesen noll? Åt vilket håll har grafen då flyttats?
+b: Vad händer med varje funktionsvärde när det multipliceras med 2?
+c: Vad händer med varje funktionsvärde när 4 dras ifrån?
+## 1.30
+a: Hur lång period har \(\tan x\)? Vad gör faktorn 2 med den?
+b: För vilken vinkel är tangens noll? Vad blir \(x\) då?
+c: För vilka vinklar är tangens inte definierad? Vad ska \(2x\) alltså vara?
+d: Vad händer med funktionsvärdet när \(x\) byter tecken?
+## 1.35
+a: Vad blir uttrycket när \(\sin x\) är 1, och när det är \(-1\)?
+b: Vilket värde på \(\cos x\) gör \(-5\cos x\) så stort som möjligt?
+c: Vilka värden kan \(\sin(3x)\) ha? Har talet 3 någon betydelse här?
+d: Vad blir uttrycket när \(\cos(2x)\) är 1, och när det är \(-1\)?
+## 1.157
+a: Hur långt måste \(x\) gå för att \(\frac x2\) ska gå ett helt varv?
+b: Vilket är det minsta värde sinus kan ha? Vad blir hela uttrycket då?
+## 1.159
+a: Hur mycket måste \(x\) öka för att \(4x\) ska öka med ett helt varv?
+b: Vilket är det minsta värde sinus kan ha? Vad blir hela uttrycket då?
+## 1.44
+a: För vilket \(x\) är parentesen noll?
+b: För vilket \(x\) är parentesen noll? Vad betyder ett negativt sådant värde?
+c: För vilket \(x\) är parentesen noll? Påverkar faktorn 2 framför läget i sidled?
+d: Vad får du om du bryter ut 2 ur parentesen? För vilket \(x\) är parentesen noll?
+## 1.53
+a: Var ligger grafens högsta och lägsta värde? Hur lång är en period?
+b: Vad ska \(\cos\frac x2\) vara i ett nollställe? Hur många vinklar i intervallet har det värdet?

@@ -1,0 +1,364 @@
+## 3.06
+a: Vilken funktion har derivatan \(3x^2+1\)?
+b: Vilken funktion har derivatan \(\cos x\)? Vad är sinus för \(\frac\pi2\) och för 0?
+c: Vilken funktion har derivatan \(\frac1x\)? Vad är \(\ln e\) och \(\ln1\)?
+d: Vad får du om du deriverar \(e^{2x}\)? Vilken faktor måste du kompensera för?
+## 3.09
+a: Vilken funktion är sin egen derivata?
+b: Vad får du om du deriverar \(e^{2x}\)? Vilken faktor måste du kompensera för?
+c: Vilken funktion har derivatan \(\cos x\)? Vilket tecken får derivatan av cosinus?
+d: Vilken funktion har derivatan \(\frac1x\)?
+## 3.12
+a: Vilken exponent får termen efter ett steg baklänges? Vad ska du dela med?
+b: Vilken exponent får varje term efter ett steg baklänges?
+c: Vilken funktion är sin egen derivata? Vad händer med trean?
+d: Vilken funktion har derivatan \(\frac1x\)? Vad händer med femman?
+## 3.14
+a: Vilken exponent får termen efter ett steg baklänges? Vad ska du dela med?
+b: Vilken funktion är sin egen derivata? Vad har derivatan \(-2\)?
+c: Vilken funktion har derivatan \(\frac1x\)?
+d: Vilken funktion har derivatan \(\sin x\)? Vilken har derivatan \(\cos x\)?
+## 3.16
+a: Vilka funktioner har derivatan \(4x^3\)? Vad blir ekvationen för konstanten när \(x=1\)?
+b: Vilka funktioner har derivatan \(2e^x\)? Vad är \(e^0\)?
+c: Vilka funktioner har derivatan \(\cos x\)? Vad är sinus för \(\frac\pi2\)?
+## 3.23
+a: Vilken funktion har derivatan \(3x^2+4\)?
+b: Vilken funktion har derivatan \(2x-4\)? I vilken ordning sätts gränserna in?
+c: Vad blir \((-1)^3\)? Hur ligger området på var sida om \(y\)-axeln?
+d: Vilken exponent motsvarar roten? Vad är \(4^{3/2}\)?
+## 3.34
+a: Vilken funktion har derivatan \(3x^2+2\)?
+b: Vilken funktion har derivatan \(\cos x\)? Vad är sinus för \(\frac\pi6\)?
+c: Vilken funktion har derivatan \(\frac1x\)? Vad är \(\ln(e^4)\)?
+d: Vilken funktion är sin egen derivata? Vad är \(e^{\ln5}\)?
+## 3.36
+a: Vad får du om du deriverar \(\sin(2x)\)? Vad är sinus vid de båda gränserna?
+b: Vad får du om du deriverar \(\cos(2x)\)? Vilket tecken får den primitiva funktionen?
+c: Vad får du om du deriverar \(\sin(4x)\)? Vad blir \(4x\) vid den övre gränsen?
+d: Vad får du om du deriverar \(\cos(3x)\)? Vad blir \(3x\) vid den övre gränsen?
+## 3.40
+a: Vilken funktion har integranden som derivata? Vad blir \((-1)^3\) och \((-1)^2\)?
+b: Vilken funktion har derivatan \(\sin x\)? Vad är cosinus för \(\frac\pi3\) och för 0?
+c: Vilken funktion har derivatan \(\frac1x\)? Vad är \(\ln(e^2)\)?
+d: Vad får du om du deriverar \(e^{3x}\)? Vilken faktor måste du kompensera för?
+## 3.44
+a: Vilka enkla figurer består området av? Vilket tecken får delarna under \(x\)-axeln?
+b: Hur räknas ett område under \(x\)-axeln när du söker den geometriska arean?
+## 3.45
+a: Vilka funktioner har derivatan \(2x\)? Vad säger värdet i \(x=0\) om konstanten?
+b: Vilka funktioner har derivatan \(3x^2\)? Vad blir ekvationen för konstanten när \(x=1\)?
+c: Vilka funktioner har derivatan \(e^x\)? Vad är \(e^0\)?
+d: Vilka funktioner har derivatan \(\cos x\)? Vad är sinus för \(\frac\pi2\)?
+## 3.47
+a: Vilken funktion har derivatan \(3x^2\)?
+b: Vilken funktion har derivatan \(2x+1\)? I vilken ordning sätts gränserna in?
+c: Vilken funktion är sin egen derivata? Vad är \(e^0\)?
+d: Vilken funktion har derivatan \(\cos x\)? Vad är sinus för \(\frac\pi6\)?
+## 3.68
+a: Vad blir \(-2+1\)? Vad ska du dela med?
+b: Hur skrivs roten som en potens? Vilken exponent får den efter ett steg baklänges?
+c: Vilken funktion har derivatan \(\cos x\)?
+d: Vilken funktion har derivatan \(\sin x\)? Vilket tecken får den?
+## 3.75
+a: Vilken funktion har derivatan \(\sin x\)? Vad är cosinus för \(\pi\) och för 0?
+b: Vilken funktion har derivatan \(\cos x\)? Hur mycket av området ligger under \(x\)-axeln?
+c: Vilken funktion har derivatan \(\sin x\)? Vad är cosinus för \(\frac\pi2\) och för 0?
+d: Vilken funktion har derivatan \(\cos x\)? Vad är sinus för \(\frac\pi3\)?
+## 3.82
+a: Vilken exponent får varje term efter ett steg baklänges? Vad har derivatan 1?
+b: Vilken funktion är sin egen derivata?
+c: Vilken funktion har derivatan \(\cos x\)?
+d: Vilken funktion har derivatan \(\frac1x\)?
+## 3.85
+a: Vad blir \((-1)^3\)? Hur ligger området på var sida om \(y\)-axeln?
+b: Hur stora är områdena på var sida om \(y\)-axeln? Vilka tecken får de?
+c: Hur skrivs \(\frac1{\sqrt x}\) som en potens? Vilken exponent får den efter ett steg baklänges?
+d: Vilken funktion har derivatan \(\frac1x\)? Vad är \(\ln e\) och \(\ln1\)?
+## 3.86
+a: Vilken exponent får varje term efter ett steg baklänges? Vad har derivatan 1?
+b: Vilken funktion har derivatan \(\cos x\)? Vad är sinus för \(\frac\pi2\)?
+c: Vilken funktion har derivatan \(\frac1x\)? Vad är \(\ln(e^2)\)?
+## 3.88
+a: Vilken exponent får termen efter ett steg baklänges? Vad ska du dela med?
+b: Vad får du om du deriverar \(e^{2x}\)? Vad måste du kompensera för?
+c: Vad får du om du deriverar \(\sin3x\)? Vad måste du kompensera för?
+d: Vilken funktion har derivatan \(\frac1x\)?
+## 3.90
+a: Hur stor är integralen från 0 till 3? Hur brett är intervallet?
+b: Hur stor är integralen från 1 till 5? Hur brett är intervallet?
+## 3.104
+a: Vilken funktion har derivatan \(2x\)?
+b: Vilken funktion har derivatan \(3x^2\)? I vilken ordning sätts gränserna in?
+c: Vilken funktion har derivatan \(\sin x\)? Vad är cosinus för \(\pi\) och för \(\frac\pi2\)?
+d: Vilken funktion är sin egen derivata? Vad är \(e^{\ln3}\)?
+## 3.112
+a: Vad har derivatan 4? Vilken funktion har derivatan \(x^2\)?
+b: Vad har derivatan 6? Vilken funktion har derivatan \(2x\)?
+c: Vad blir den primitiva funktionen vid \(-1\)? Vad händer med tecknen när du subtraherar?
+d: Vilken exponent får varje term efter ett steg baklänges? Vad har derivatan 1?
+## 3.115
+a: Vilken exponent får varje term efter ett steg baklänges? Vad har derivatan \(-5\)?
+b: Vilken funktion har derivatan \(\cos x\)?
+c: Vilken funktion är sin egen derivata?
+d: Vilken funktion har derivatan \(\frac1x\)?
+## 3.165
+a: Vilken exponent får potensen efter ett steg baklänges? Vad ska du dela med?
+b: Vilken exponent har \(x\)? Vilken exponent får det efter ett steg baklänges?
+c: Vilken funktion har lutningen 1 överallt?
+d: Vad blir \(-2+1\)? Vad ska du dela med?
+## 3.166
+a: Vilket tecken får derivatan av cosinus? Hur kompenserar du för det?
+b: Vilken funktion har derivatan \(\cos x\)?
+c: Vilken funktion är sin egen derivata?
+d: Vilken funktion får du \(\frac1x\) av när du deriverar? Vad gäller för negativa \(x\)?
+## 3.167
+a: Vilken exponent får varje term efter ett steg baklänges?
+b: Vilken funktion är sin egen derivata? Vad händer med femman?
+c: Vilken funktion har derivatan \(\cos x\)? Vad händer med tvåan?
+d: Vilken funktion har derivatan \(\frac1x\)? Vad händer med fyran?
+## 3.168
+a: Vad får du om du deriverar \((2x+1)^3\)? Vad måste du kompensera för?
+b: Vad får du om du deriverar \(e^{3x}\)? Vad måste du kompensera för?
+c: Vad får du om du deriverar \(\sin(2x)\)? Vad måste du kompensera för?
+d: Vad får du om du deriverar \(\ln|4x+1|\)? Vad måste du kompensera för?
+## 3.169
+a: Vilken exponent får varje term efter ett steg baklänges? Vad har derivatan 3?
+b: Vilken exponent får varje term efter ett steg baklänges? Vad ska du dela med?
+c: Vad blir \(-3+1\)? Vad ska du dela med?
+d: Vilken funktion har lutningen 7 överallt?
+## 3.170
+a: Vilket tecken får derivatan av cosinus? Hur kompenserar du för det?
+b: Vilken funktion har derivatan \(\cos x\)?
+c: Vilken funktion är sin egen derivata?
+d: Vilken funktion har derivatan \(\frac1x\)?
+## 3.171
+a: Vilken exponent får varje term efter ett steg baklänges? Vad ska du dela med?
+b: Vilken exponent får varje term efter ett steg baklänges? Vad har derivatan 3?
+c: Vilken funktion är sin egen derivata?
+d: Vilken funktion har derivatan \(\sin x\)? Vilken har derivatan \(\cos x\)?
+## 3.172
+a: Vad får du om du deriverar \((3x-2)^3\)? Vad måste du kompensera för?
+b: Vad får du om du deriverar \(e^{2x}\)? Vad måste du kompensera för?
+c: Vad får du om du deriverar \(\cos(4x)\)? Vilket tecken och vilken faktor måste du kompensera för?
+d: Vad får du om du deriverar \(\ln|2x+3|\)? Vad måste du kompensera för?
+## 3.173
+a: Vilken exponent får potensen efter ett steg baklänges? Vad ska du dela med?
+b: Vad blir \(-\frac12+1\)? Vad betyder det att dela med det talet?
+c: Vilken exponent får varje term efter ett steg baklänges? Vad har derivatan 1?
+d: Hur skrivs \(\frac2{x^2}\) som en potens? Vad blir exponenten efter ett steg baklänges?
+## 3.174
+a: Vad får du om du deriverar \(\cos(2x)\)? Vilket tecken och vilken faktor måste du kompensera för?
+b: Vad får du om du deriverar \(\sin(3x)\)? Vad måste du kompensera för?
+c: Vad är derivatan av exponenten? Hur kompenserar du för den?
+d: Vilken funktion har derivatan \(\frac1x\)? Vad är den inre derivatan här?
+## 3.175
+a: Vilken exponent får varje term efter ett steg baklänges? Vad ska du dela med?
+b: Vilken exponent får den första termen efter ett steg baklänges? Vad har derivatan \(-2\)?
+c: Vilken funktion är sin egen derivata? Vilken har derivatan \(\cos x\)?
+d: Vilken funktion har derivatan \(\frac1x\)?
+## 3.176
+a: Vad får du om du deriverar \((4x+1)^4\)? Vad måste du kompensera för?
+b: Vad får du om du deriverar \(e^{5x}\)? Vad måste du kompensera för?
+c: Vad får du om du deriverar \(\sin(\frac x2)\)? Vad betyder det att dela med en halv?
+d: Vad får du om du deriverar \(\ln(3x-1)\)? Vad måste du kompensera för?
+## 3.190
+a: Vilken funktion har derivatan \(x^2\)?
+b: Vilken funktion har derivatan \(\cos x\)? Vad är sinus för \(\frac\pi2\) och för \(\frac\pi6\)?
+c: Vilken funktion är sin egen derivata? Vad är \(e^0\)?
+d: Vilken funktion har derivatan \(\frac1x\)? Vad är \(\ln e\) och \(\ln1\)?
+## 3.205
+a: Vilken funktion har derivatan \(3x^2+1\)?
+b: Vilken funktion har derivatan \(\frac1x\)? Vad är \(\ln e\) och \(\ln1\)?
+c: Vilken funktion har derivatan \(\cos x\)? Vad är sinus för \(\frac\pi2\)?
+d: Vad får du om du deriverar \(e^{2x}\)? Vad måste du kompensera för?
+## 3.213
+a: Vilken exponent får varje term efter ett steg baklänges?
+b: Vad blir \(-\frac12+1\)? Vad är \(\sqrt4\) och \(\sqrt1\)?
+c: Vilken funktion har derivatan \(\sin x\)? Vad är cosinus för \(\pi\) och för 0?
+d: Vilken funktion är sin egen derivata? Vad är \(e^0\)?
+## 3.217
+a: Vilken exponent får varje term efter ett steg baklänges? Vad ska du dela med?
+b: Vilken funktion är sin egen derivata?
+c: Vilken funktion har derivatan \(\frac1x\)?
+d: Vilken funktion har derivatan \(\sin x\)? Vilken har derivatan \(\cos x\)?
+## 3.226
+a: Vilken funktion har derivatan \(2x\)?
+b: Vilken exponent får den första termen efter ett steg baklänges? Vad har derivatan 2?
+c: Vilken funktion har derivatan \(\frac1x\)? Vad är \(\ln e\) och \(\ln1\)?
+d: Vilken funktion har derivatan \(\sin x\)? Vad är cosinus för \(\frac\pi2\) och för 0?
+## 3.11
+a: Ligger linjen någonstans under \(x\)-axeln i intervallet?
+b: Var byter funktionen tecken? Hur stora är de två trianglarna?
+c: Vilket tecken har sinus mellan 0 och \(\pi\)?
+d: Vilket tecken har sinus mellan \(\pi\) och \(2\pi\)?
+## 3.22
+a: Var skär linjen \(x\)-axeln? Vilka två trianglar får du?
+b: Var skär linjen \(x\)-axeln? Vilka två trianglar får du?
+c: Var mellan 0 och \(\pi\) är cosinus noll? Vilken del ligger under \(x\)-axeln?
+## 3.43
+a: Är funktionen positiv i hela intervallet? Vilken funktion har derivatan \(2x+2\)?
+b: Är \(4-x^2\) positivt mellan 0 och 2? Vilken funktion har derivatan \(4-x^2\)?
+c: Vilken funktion är sin egen derivata? Vad är \(e^0\)?
+## 3.56
+a: Vilken linje ligger överst? Vad blir skillnaden mellan funktionerna?
+b: Vad blir skillnaden mellan funktionerna? Beror den på \(x\)?
+c: Vilken kurva ligger överst mellan 0 och 3? Vad blir skillnaden mellan funktionerna?
+## 3.65
+a: Vilken linje ligger överst när \(x\) är positivt? Vad blir skillnaden?
+b: Vilken linje ligger överst när \(x=0\)? Var möts linjerna?
+c: Vilken kurva ligger överst mellan 0 och 2? Vad blir skillnaden mellan funktionerna?
+## 3.71
+a: När är \(x^2=2x\)? Vilken kurva ligger överst mellan skärningarna?
+b: När är \(x^2-1=3\)? Vilken kurva ligger överst mellan skärningarna?
+c: När är \(x^2=4x-x^2\)? Vilken kurva ligger överst mellan skärningarna?
+## 3.100
+a: Vid vilka \(x\)-värden börjar och slutar området?
+b: När är arean lika med integralen? Stämmer det här?
+c: Vilket tecken får integralen där grafen ligger under \(x\)-axeln? Kan en area ha det tecknet?
+## 3.114
+a: Var är integranden positiv? Vad händer med integralen om intervallet görs större än så?
+b: Hur stort får bidraget under \(x\)-axeln vara om summan ska bli noll? Hur är parabeln symmetrisk?
+## 3.08
+a: Vad ska effekten multipliceras med för att bli energi? Vilka tider börjar och slutar du vid?
+b: Vilken funktion har derivatan \(2t+5\)?
+c: Vad får du om du multiplicerar kW med h?
+## 3.10
+a: Vilka enkla figurer består området under grafen av?
+b: Vilket jämnt flöde hade gett lika många liter på samma tid?
+## 3.17
+a: Vad är derivatan när effekten är som störst? Hur ligger toppen i förhållande till nollställena?
+b: Vad betyder arean under effektkurvan? Vad får du när du multiplicerar in \(t\)?
+## 3.51
+a: När byter \(q(t)\) tecken? Vad händer med vattenmängden före och efter det?
+b: Hur mycket har vattenmängden ändrats från start till \(t=2\)? Vad fanns från början?
+c: Hur mycket har vattenmängden ändrats från start till \(t=8\)? Vad fanns från början?
+## 3.55
+a: Vad betyder integralen av hastigheten över hela intervallet?
+b: När byter hastigheten tecken? Hur räknas sträckan när partikeln rör sig bakåt?
+## 3.76
+a: Vad ska effekten multipliceras med för att bli energi? Vilka tider börjar och slutar du vid?
+b: Vilken funktion har derivatan \(200+50t\)? Vilken enhet får watt gånger timmar?
+## 3.83
+a: Vad betyder arean under flödeskurvan? Vilken funktion har derivatan \(30-2t\)?
+b: Hur mycket rinner in under de tio minuterna? Vad fanns redan i tanken?
+## 3.94
+a: Vilken figur bildar området under grafen? Hur hög är den när \(t=4\)?
+b: Är hastigheten positiv i hela intervallet? Vilken figur bildar området?
+c: Hur lång tid varar rörelsen? Vilken figur bildar området?
+## 3.120
+a: När är \(q(t)=0\)? Vilket tecken har \(q\) i varje delintervall?
+b: Vid vilken tid går \(q\) från negativt till positivt? Vad ska jämföras med startvolymen?
+c: Vad betyder integralen av \(q\) över hela perioden?
+## 3.123
+a: Vad betyder integralen av hastigheten över hela intervallet?
+b: När byter hastigheten tecken? Hur räknas sträckan när partikeln rör sig bakåt?
+## 3.136
+a: Vad betyder integralen av förändringshastigheten?
+b: Vad är förändringshastigheten när mängden står stilla?
+c: Hur hör mängden från början, förändringen och mängden efteråt ihop?
+## 3.138
+a: Vad betyder integralen av hastigheten? Vilka gränser får den?
+b: Vad är \(t\) i formeln för hastigheten?
+c: Hur hör startläget, förflyttningen och slutläget ihop?
+## 3.247
+a: Vad betyder integralen av tillförselhastigheten? Vilka gränser får den?
+b: Vilken gräns i integralen är okänd? Vad ska integralen bli?
+## 3.140
+a: Vilken figur bildar området under grafen? Vilka mått har den?
+b: Vad är flödet när \(t=0\) och när \(t=5\)? Vilken figur bildar området?
+c: Vad är flödet när \(t=0\) och när \(t=10\)? Vilken figur bildar området?
+## 3.209
+a: Hur mycket har runnit in på 10 minuter? Vad fanns från början?
+b: Hur mycket rinner in på 20 minuter? Vad ska det delas med?
+## 3.231
+a: Hur mycket har vattenmängden ändrats på 8 timmar? Vad fanns från början?
+b: När är \(q(t)=0\)? Vilket tecken har \(q\) före och efter det?
+## 3.02
+a: Hur stor ska hela arean under grafen vara? Vilken ekvation får du för \(k\)?
+b: Mellan vilka gränser ligger \(X\lt1\)?
+## 3.05
+a: Hur stor är hela arean under en täthetsfunktion? Vilken ekvation får du för \(a\)?
+b: Hur stor del av arean ligger till vänster om medianen? Vilken gräns är okänd?
+## 3.15
+a: Var börjar täthetsfunktionen? Var ska integralen sluta?
+b: Vilka två gränser gäller? Vilken funktion har derivatan \(\frac x8\)?
+c: Var slutar täthetsfunktionen? Var ska integralen börja?
+d: Hur stor area har en enda punkt?
+## 3.30
+a: Vilken ekvation ger villkoret att hela arean är 1?
+b: Vilka gränser gäller för \(X\le1\)? Vad får du när du multiplicerar in \(x\)?
+## 3.254
+a: Hur stor ska hela arean vara? Vad får du om du deriverar \(e^{-0{,}5x}\)?
+b: Var ska integralen börja, och var slutar täthetsfunktionen?
+## 3.32
+a: Vad blir integralen från 0 till \(\frac12\) uttryckt i \(a\)? Hur skrivs \(\frac18\) som en potens av \(\frac12\)?
+b: Hur stor är sannolikheten för \(X\lt\frac34\)? Hur kan du använda komplementet?
+c: Vad blir \(x\) gånger täthetsfunktionen?
+## 3.39
+a: Hur stor ska hela arean vara? Vilken ekvation får du för \(k\)?
+b: Hur stor area ligger till vänster om medianen? Vilken av ekvationens rötter ligger i intervallet?
+## 3.41
+a: Vilken figur bildar området under grafen? Vilken area ska den ha?
+b: Var ska integralen börja och sluta?
+## 3.255
+a: Hur stor ska hela arean vara? Vilken ekvation får du för \(k\)?
+b: Vilken ekvation får du när den övre gränsen är \(m\)? Kan den lösas digitalt?
+## 3.93
+a: Hur stor är hela arean under en täthetsfunktion? Vilken ekvation får du för \(k\)?
+b: Vilka gränser får integralen? Vad får du när du multiplicerar in \(x\)?
+## 3.97
+a: Hur stor är hela arean under en täthetsfunktion? Vilken ekvation får du för \(k\)?
+b: Hur delar symmetrilinjen arean? Vad betyder medianen?
+c: Vilka \(x\) ligger högst 1 från 2?
+## 3.99
+a: Vilken figur bildar området under grafen? Vilken area ska den ha?
+b: Var ska integralen börja och sluta?
+## 3.102
+a: Vad blir uttrycket när du multiplicerar in \(x^2\)? Hur stor ska hela arean vara?
+b: Var ska integralen börja och sluta?
+## 3.103
+a: Vilken bas och höjd har triangeln? Hur stor ska arean vara?
+b: Mellan vilka två \(x\)-värden ligger området? Hur kan symmetrin hjälpa dig?
+## 3.119
+a: Hur stor är hela arean under en täthetsfunktion? Vilken ekvation får du för \(k\)?
+b: Var ska integralen börja och sluta?
+c: Vad blir integralen från 0 till \(a\)? Vad ska den vara lika med?
+## 3.129
+a: Vad blir integralen från 0 till \(\frac12\) uttryckt i \(a\)? Hur skrivs \(\frac14\) som en potens av \(\frac12\)?
+b: Hur stor är sannolikheten för \(X\lt\frac34\)? Hur kan du använda komplementet?
+## 3.257
+a: Vilka fyra värden behöver det digitala verktyget?
+b: Hur stor area ligger till vänster om det sökta värdet? Vilken funktion går från area till värde?
+## 3.131
+a: Var börjar täthetsfunktionen? Vilken funktion har derivatan \(3x^2\)?
+b: Var slutar täthetsfunktionen? Kan du använda komplementet?
+c: Vilka två gränser gäller? I vilken ordning sätts de in?
+## 3.132
+a: Var börjar täthetsfunktionen? Vad får du om du deriverar \(e^{-0{,}25t}\)?
+b: Hur stor är sannolikheten för högst 6 minuter? Hur kan du använda komplementet?
+## 3.158
+a: Vilken figur bildar området under grafen? Vilken area ska den ha?
+b: Vilka gränser får integralen? Vilken funktion har derivatan \(x\)?
+## 3.258
+a: Hur stor ska hela arean vara? Går integralen att beräkna för hand?
+b: Vilka värden på \(x\) uppfyller \(|x|\lt1\)?
+## 3.74
+a: Vilken form har varje tvärsnitt? Hur stor är radien vid \(x\)?
+b: Vad blir \((2x)^2\)? Vilken funktion har den derivatan?
+c: Hur stor är radien vid \(x=0\) och vid \(x=3\)?
+## 3.113
+a: Vilken form har varje tvärsnitt? Hur stor är radien vid \(x\)?
+b: Vad blir \((x^2)^2\)? Vilken funktion har den derivatan?
+## 3.116
+a: Hur stor är radien vid \(x\)? Vad blir den i kvadrat?
+b: Vad blir roten i kvadrat? Vilken funktion har den derivatan?
+c: Ändras radien längs \(x\)-axeln? Vilken kropp bildas?
+## 3.124
+a: Vilken linje ligger längst från \(x\)-axeln?
+b: Hur stor area har ringen mellan de två cirklarna?
+c: Vad blir skillnaden mellan kvadraterna på radierna?
+## 3.156
+a: Hur stor är radien vid \(x\)? Vad blir den i kvadrat?
+b: Vad blir \((3x^2)^2\)? Vad händer med trean?
+c: Vad blir roten i kvadrat? Vilken funktion har den derivatan?
