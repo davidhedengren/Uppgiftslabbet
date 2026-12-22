@@ -4163,3 +4163,5 @@ Fy2, spolar från sidan (2026-12-21). Rita lindningen som spole 1 i 3.97: främr
 2026-12-22. [Fy2 – relativistisk energi](FY2_ENERGI_2026-12-22.md). Skilj på en ändring i vilomassa och den massa som motsvarar rörelseenergin (6.36). Visa mätvärdet i figuren utan att ge formeln som eleven ska välja (6.340). Kontrollera om grafen visar total energi eller rörelseenergi (6.345, 6.363–6.364).
 
 2026-12-22. [Fy1 och Fy2 – helhetsgranskning](FYSIK_HELHET_2026-12-22.md). Lägg gemensamma villkor i samma inledning på varje delkort. Visa bara figurer som stämmer med den aktuella delen. Lägg nödvändiga antaganden i frågan och spara förklaringen till facit. Märk kraftpilar och kontrollera både angreppspunkt och riktning.
+
+2026-12-22. [Pedagogiska lösningsförslag i Fy1 och Fy2](FYSIK_PEDAGOGISKA_FACIT_2026-12-22.md). Skilj på kraftens tecken och storlek. Visa hur en fartändring fås ur impulsen. Behåll oavrundade mellanvärden och visa den slutliga avrundningen direkt, särskilt i 5.814 i Fy1 och 5.332 i Fy2.

@@ -55772,7 +55772,7 @@ window.BANK = [
     "poang": "(2/0/0)",
     "t": "<p>En boll med massan 0,45 kg rullar åt höger med farten 18 m/s och bromsas tills den stannar. Hur stor impuls får bollen under inbromsningen?</p>",
     "kgInstruktion": "Höger räknas som positiv riktning.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Impulslagen: \\(I=mv-mv_0\\), höger positivt</p><p>Hastigheten är 18 m/s från början och 0 när bollen har stannat.</p><div class=\"facit-matte\">\\[I=0{,}45\\cdot0-0{,}45\\cdot18=-8{,}1\\ \\mathrm{Ns}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −8,1 Ns.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Bollen väger 0,45 kg och stannar. Vi söker impulsen och räknar åt höger som positiv riktning.</p></li><li><p class=\"facit-rubrik\">Impulslagen: \\(I=m(v-v_0)\\)</p><p>Hastigheten går från 18 m/s till 0. Ändringen är därför −18 m/s.</p><div class=\"facit-matte\">\\[I=0{,}45\\,\\mathrm{kg}\\cdot(-18\\,\\mathrm{m/s})\\]</div><div class=\"facit-matte\">\\[I=-8{,}1\\,\\mathrm{Ns}\\]</div><p>Minustecknet visar att impulsen är riktad åt vänster.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −8,1 Ns, alltså 8,1 Ns åt vänster.</p></div>",
     "familj": "Impuls och medelkraft",
     "formaga": [
       "begrepp",
@@ -244473,7 +244473,7 @@ window.BANK = [
     "typ": "krockkudde",
     "poang": "(1/0/0)",
     "t": "<p>En krockkudde bromsar en förare med massan 75 kg från 15 m/s till stillastående på 0,15 s. Hur stor är medelkraften på föraren?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Impuls: \\(I=F\\Delta t=\\Delta p\\), lös ut \\(F\\)</p><div class=\"facit-matte\">\\[F=\\frac{75\\cdot15}{0{,}15}=7\\,500\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,5·10³ N.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Föraren har massan 75 kg. Vi söker medelkraften under de 0,15 s som inbromsningen tar.</p></li><li><p class=\"facit-rubrik\">Hastighetsändringen: \\(\\Delta v=v-v_0\\)</p><p>Vi räknar framåt som positiv riktning. Föraren stannar, så sluthastigheten är noll.</p><div class=\"facit-matte\">\\[\\Delta v=(0-15)\\,\\mathrm{m/s}=-15\\,\\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Medelkraften: \\(F=\\dfrac{m\\Delta v}{\\Delta t}\\)</p><div class=\"facit-matte\">\\[F=\\frac{75\\,\\mathrm{kg}\\cdot(-15\\,\\mathrm{m/s})}{0{,}15\\,\\mathrm{s}}\\]</div><div class=\"facit-matte\">\\[F=-7\\,500\\,\\mathrm N\\]</div><p>Minustecknet visar att kraften är riktad bakåt. Frågan gäller kraftens storlek.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,5·10³ N.</p></div>",
     "familj": "Impuls och medelkraft",
     "familjNyckel": "rorelsemangd__impuls_och_medelkraft",
     "formaga": [
@@ -244501,7 +244501,7 @@ window.BANK = [
     "typ": "golfslag",
     "poang": "(1/0/0)",
     "t": "<p>En golfboll med massan 46 g ligger stilla. Efter ett slag som varar 0,50 ms har den farten 70 m/s. Hur stor är medelkraften från klubban?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Impuls: \\(I=F\\Delta t=\\Delta p\\), lös ut \\(F\\)</p><div class=\"facit-matte\">\\[F=\\frac{0{,}046\\cdot70}{0{,}00050}=6\\,440\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,44·10³ N.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Vi söker klubbans medelkraft på bollen. Dela med 1 000 för att omvandla gram till kilogram och millisekunder till sekunder. 46 g blir 0,046 kg och 0,50 ms blir 0,00050 s.</p></li><li><p class=\"facit-rubrik\">Impulslagen: \\(F\\Delta t=m\\Delta v\\)</p><p>Bollen ligger stilla före slaget. Hastigheten ökar alltså med 70 m/s i slagriktningen.</p><div class=\"facit-matte\">\\[F=\\frac{m\\Delta v}{\\Delta t}\\]</div><div class=\"facit-matte\">\\[F=\\frac{0{,}046\\,\\mathrm{kg}\\cdot70\\,\\mathrm{m/s}}{0{,}00050\\,\\mathrm{s}}\\]</div><div class=\"facit-matte\">\\[F=6\\,440\\,\\mathrm{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,44·10³ N.</p></div>",
     "familj": "Impuls och medelkraft",
     "familjNyckel": "rorelsemangd__impuls_och_medelkraft",
     "formaga": [
@@ -244530,7 +244530,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>En boll med massan 0,60 kg kastas mot en vägg med farten 10 m/s och studsar rakt tillbaka med farten 8,0 m/s. Hur stor impuls får bollen?</p>",
     "kgInstruktion": "Riktningen ut från väggen räknas som positiv.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Impuls: \\(I=F\\Delta t=\\Delta p\\), ut från väggen positivt</p><div class=\"facit-matte\">\\[I=0{,}60\\cdot8{,}0-0{,}60\\cdot(-10)=10{,}8\\ \\mathrm{Ns}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10,8 Ns, riktad ut från väggen.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Bollen har massan 0,60 kg. Vi söker impulsen och räknar riktningen ut från väggen som positiv.</p></li><li><p class=\"facit-rubrik\">Under studsen byter hastigheten tecken: \\(\\Delta v=v-v_0\\)</p><p>På väg in mot väggen är hastigheten −10 m/s. Efter studsen är den +8,0 m/s.</p><div class=\"facit-matte\">\\[\\Delta v=(8{,}0-(-10))\\,\\mathrm{m/s}\\]</div><div class=\"facit-matte\">\\[\\Delta v=18\\,\\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Impulslagen: \\(I=m\\Delta v\\)</p><div class=\"facit-matte\">\\[I=0{,}60\\,\\mathrm{kg}\\cdot18\\,\\mathrm{m/s}\\]</div><div class=\"facit-matte\">\\[I=10{,}8\\,\\mathrm{Ns}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10,8 Ns, riktad ut från väggen.</p></div>",
     "familj": "Impuls och medelkraft",
     "familjNyckel": "rorelsemangd__impuls_och_medelkraft",
     "formaga": [
@@ -244559,7 +244559,7 @@ window.BANK = [
     "typ": "tåg som saktar in",
     "poang": "(1/0/0)",
     "t": "<p>Ett tåg med massan 400 ton saktar in från 25 m/s till 15 m/s på 50 s. Hur stor är den bromsande medelkraften?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Impuls: \\(I=F\\Delta t=\\Delta p\\), lös ut \\(F\\)</p><div class=\"facit-matte\">\\[F=\\frac{400\\,000\\cdot(25-15)}{50}=80\\,000\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8,0·10⁴ N.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Tågets massa är 400 ton = 400 000 kg. Vi söker den bromsande medelkraften under 50 s.</p></li><li><p class=\"facit-rubrik\">Hastighetsändringen: \\(\\Delta v=v-v_0\\)</p><p>Vi räknar framåt som positiv riktning. Tåget rör sig fortfarande framåt, men långsammare.</p><div class=\"facit-matte\">\\[\\Delta v=(15-25)\\,\\mathrm{m/s}=-10\\,\\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Medelkraften: \\(F=\\dfrac{m\\Delta v}{\\Delta t}\\)</p><div class=\"facit-matte\">\\[F=\\frac{400\\,000\\,\\mathrm{kg}\\cdot(-10\\,\\mathrm{m/s})}{50\\,\\mathrm{s}}\\]</div><div class=\"facit-matte\">\\[F=-80\\,000\\,\\mathrm N\\]</div><p>Minustecknet visar att kraften är riktad bakåt. Frågan gäller kraftens storlek.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8,0·10⁴ N.</p></div>",
     "familj": "Impuls och medelkraft",
     "familjNyckel": "rorelsemangd__impuls_och_medelkraft",
     "formaga": [
@@ -244587,7 +244587,7 @@ window.BANK = [
     "typ": "ny fart efter en knuff",
     "poang": "(1/0/0)",
     "t": "<p>En vagn med massan 2,0 kg rullar med farten 1,5 m/s. Den knuffas med kraften 4,0 N i rörelseriktningen i 0,50 s. Vilken fart får vagnen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Impuls: \\(I=F\\Delta t=\\Delta p\\)</p><div class=\"facit-matte\">\\[\\Delta p=4{,}0\\cdot0{,}50=2{,}0\\ \\mathrm{Ns}\\]</div></li><li><p class=\"facit-rubrik\">Den nya farten</p><div class=\"facit-matte\">\\[v=1{,}5+\\frac{2{,}0}{2{,}0}=2{,}5\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,5 m/s.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Vagnen har massan 2,0 kg och farten 1,5 m/s. Vi söker farten efter knuffen.</p></li><li><p class=\"facit-rubrik\">Knuffens impuls: \\(I=F\\Delta t\\)</p><div class=\"facit-matte\">\\[I=4{,}0\\,\\mathrm N\\cdot0{,}50\\,\\mathrm s=2{,}0\\,\\mathrm{Ns}\\]</div></li><li><p class=\"facit-rubrik\">Fartökningen: \\(\\Delta v=I/m\\)</p><p>Knuffen verkar i rörelseriktningen. För att få fartökningen delar vi impulsen med vagnens massa.</p><div class=\"facit-matte\">\\[\\Delta v=\\frac{2{,}0\\,\\mathrm{Ns}}{2{,}0\\,\\mathrm{kg}}=1{,}0\\,\\mathrm{m/s}\\]</div><div class=\"facit-matte\">\\[v=(1{,}5+1{,}0)\\,\\mathrm{m/s}=2{,}5\\,\\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,5 m/s.</p></div>",
     "familj": "Impuls och medelkraft",
     "familjNyckel": "rorelsemangd__impuls_och_medelkraft",
     "formaga": [
@@ -244615,7 +244615,7 @@ window.BANK = [
     "typ": "tid för att ge en bil fart",
     "poang": "(1/0/0)",
     "t": "<p>En bil med massan 1 200 kg står stilla. Hur länge måste den resulterande kraften 300 N verka för att bilen ska få farten 5,0 m/s?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Impuls: \\(I=F\\Delta t=\\Delta p\\), lös ut \\(\\Delta t\\)</p><div class=\"facit-matte\">\\[\\Delta t=\\frac{1\\,200\\cdot5{,}0}{300}=20\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 s.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Bilen startar från vila. Vi söker tiden det tar att nå 5,0 m/s med kraften 300 N.</p></li><li><p class=\"facit-rubrik\">Impulsen som behövs: \\(I=m\\Delta v\\)</p><div class=\"facit-matte\">\\[I=1\\,200\\,\\mathrm{kg}\\cdot5{,}0\\,\\mathrm{m/s}\\]</div><div class=\"facit-matte\">\\[I=6\\,000\\,\\mathrm{Ns}\\]</div></li><li><p class=\"facit-rubrik\">Tiden: \\(\\Delta t=I/F\\)</p><p>Kraften ger bilen en impuls på 300 Ns varje sekund.</p><div class=\"facit-matte\">\\[\\Delta t=\\frac{6\\,000\\,\\mathrm{Ns}}{300\\,\\mathrm N}=20\\,\\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 s.</p></div>",
     "familj": "Impuls och medelkraft",
     "familjNyckel": "rorelsemangd__impuls_och_medelkraft",
     "formaga": [
@@ -244643,7 +244643,7 @@ window.BANK = [
     "typ": "landning efter ett hopp",
     "poang": "(0/1/0)",
     "t": "<p>Maja har massan 70 kg och hoppar ned från en mur som är 1,25 m hög. När hon landar böjer hon knäna, och inbromsningen tar 0,25 s. Hur stor är medelkraften från marken på Maja?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Farten vid landningen: \\(v=\\sqrt{2gh}\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{2\\cdot9{,}82\\cdot1{,}25}\\approx4{,}95\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Impuls: \\(I=F\\Delta t=\\Delta p\\) med tyngden, uppåt positivt: \\((F-mg)\\Delta t=mv\\)</p><div class=\"facit-matte\">\\[F=70\\cdot\\left(\\frac{4{,}95}{0{,}25}+9{,}82\\right)\\approx2\\,075\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,07·10³ N.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Maja har massan 70 kg. Vi söker medelkraften från marken under inbromsningen. Vi räknar uppåt som positiv riktning.</p></li><li><p class=\"facit-rubrik\">Farten före kontakten: \\(v=\\sqrt{2gh}\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{2\\cdot9{,}82\\,\\mathrm{m/s^2}\\cdot1{,}25\\,\\mathrm m}\\]</div><div class=\"facit-matte\">\\[v\\approx 4{,}95\\,\\mathrm{m/s}\\]</div><p>Behåll det oavrundade värdet på räknaren.</p></li><li><p class=\"facit-rubrik\">Impulslagen: \\((F-mg)\\Delta t=m\\Delta v\\)</p><p>Precis före kontakten är hastigheten \\(-v\\). Den ändras till noll, så \\(\\Delta v=0-(-v)=v\\).</p><p>Kraften från marken verkar uppåt och tyngdkraften nedåt. Skillnaden mellan dem bromsar fallet.</p><div class=\"facit-matte\">\\[F=mg+\\frac{mv}{\\Delta t}\\]</div><div class=\"facit-matte\">\\[F=70\\left(9{,}82+\\frac{\\sqrt{2\\cdot9{,}82\\cdot1{,}25}}{0{,}25}\\right)\\mathrm N\\]</div><div class=\"facit-matte\">\\[F\\approx 2\\,074{,}74\\,\\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2,07·10³ N uppåt.</p></div>",
     "familj": "Impuls och medelkraft",
     "familjNyckel": "rorelsemangd__impuls_och_medelkraft",
     "formaga": [
@@ -244672,7 +244672,7 @@ window.BANK = [
     "typ": "ägg som landar på en kudde",
     "poang": "(0/1/0)",
     "t": "<p>Ett ägg med massan 60 g släpps från höjden 1,0 m och landar på en kudde. Kudden bromsar ägget på 0,10 s. Hur stor är medelkraften från kudden?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Farten vid landningen: \\(v=\\sqrt{2gh}\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{2\\cdot9{,}82\\cdot1{,}0}\\approx4{,}43\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Impuls: \\(I=F\\Delta t=\\Delta p\\) med tyngden: \\((F-mg)\\Delta t=mv\\)</p><div class=\"facit-matte\">\\[F=0{,}060\\cdot\\left(\\frac{4{,}43}{0{,}10}+9{,}82\\right)\\approx3{,}25\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,25 N.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Äggets massa är 60 g = 0,060 kg. Vi söker medelkraften från kudden under inbromsningen. Vi räknar uppåt som positiv riktning.</p></li><li><p class=\"facit-rubrik\">Farten före kontakten: \\(v=\\sqrt{2gh}\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{2\\cdot9{,}82\\,\\mathrm{m/s^2}\\cdot1{,}0\\,\\mathrm m}\\]</div><div class=\"facit-matte\">\\[v\\approx 4{,}43\\,\\mathrm{m/s}\\]</div><p>Behåll det oavrundade värdet på räknaren.</p></li><li><p class=\"facit-rubrik\">Impulslagen: \\((F-mg)\\Delta t=m\\Delta v\\)</p><p>Precis före kontakten är hastigheten \\(-v\\). Den ändras till noll, så \\(\\Delta v=0-(-v)=v\\).</p><p>Kraften från kudden verkar uppåt och tyngdkraften nedåt. Skillnaden mellan dem bromsar fallet.</p><div class=\"facit-matte\">\\[F=mg+\\frac{mv}{\\Delta t}\\]</div><div class=\"facit-matte\">\\[F=0{,}060\\left(9{,}82+\\frac{\\sqrt{2\\cdot9{,}82\\cdot1{,}0}}{0{,}10}\\right)\\mathrm N\\]</div><div class=\"facit-matte\">\\[F\\approx 3{,}248\\,\\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 3,25 N uppåt.</p></div>",
     "familj": "Impuls och medelkraft",
     "familjNyckel": "rorelsemangd__impuls_och_medelkraft",
     "formaga": [
