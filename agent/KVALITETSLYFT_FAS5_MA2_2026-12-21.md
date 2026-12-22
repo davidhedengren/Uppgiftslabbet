@@ -3998,4 +3998,19 @@ Svaren är oförändrade. `ma2-geogebra-regression-2026-11-05` godtar nu också 
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn är oförändrad.
 
-Nästa: `linjar_regression` 4.198–4.2261.
+Nästa: `linjar_regression` 4.198–4.2261, se nedan.
+
+## `linjar_regression`, andra delen: 4.198–4.2261
+
+45 uppgifter (`tools/bygg-fas5-ma2-regression-b-2026-12-22.py`). Därmed är området klart med alla 63 uppgifter.
+
+- Mallrubriker som ”Lös”, ”Tolka” och ”Regression” har bytts mot rubriker med modellen eller ekvationen. Rader med ⇒, \qquad och aligned står nu en räkning per rad.
+- Facit utan steg har fått steg: 4.290 (regressionslinjen går genom medelpunkten), 4.291, 4.396–4.401 och 6.17. 4.401 visar var \(r\) läses av i GeoGebra.
+- I flervalen är svarsraden det rätta alternativets text. I 4.396 heter alternativen ”Diagram A”, ”Diagram B” och ”Diagram C”.
+- Uppgiftstexterna i 4.2100, 4.2119, 4.2246 och 4.2253 visar de två modellerna på var sin rad, eftersom de blev för breda i mobilen. Breda facitrader i 4.2112, 4.2119 och 4.2162 b) är uppdelade.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `korrelation_koefficient` (55).

@@ -2844,3 +2844,23 @@ test('linjär regression (4.15–4.182): rubriker med modellen, en räkning per 
   assert.match(id('4.138').s, /Välj Linjär och läs av modellen för tabellens värden: \\\(y=2\{,\}5x\+4\{,\}7\\\)/);
   assert.doesNotMatch(id('4.136').spelDelar[0].s, /5\{,\}09/);
 });
+
+test('linjär regression (4.198–4.2261): rubriker med modellen, flervalens svar är alternativets text', () => {
+  const ids = ['4.198', '4.230', '4.290', '4.291', '4.396', '4.397', '4.398', '4.399', '4.400', '4.401', '6.17', '4.2056',
+    '4.2057', '4.2058', '4.2059', '4.2060', '4.2096', '4.2097', '4.2098', '4.2099', '4.2100', '4.2101', '4.2102', '4.2103',
+    '4.2104', '4.2105', '4.2112', '4.2113', '4.2114', '4.2115', '4.2116', '4.2117', '4.2118', '4.2119', '4.2162', '4.2245',
+    '4.2246', '4.2248', '4.2250', '4.2252', '4.2253', '4.2255', '4.2256', '4.2260', '4.2261'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, q.alternativ, (q.spelDelar || []).map(d => [d.s, d.ledtrad, d.alternativ])]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|aligned|gathered|alltså|[Uu]ngefär|dessutom|\bCa\b|[Ee]xtrapol/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /<li><p>/, x);
+    if (q.alternativ) {
+      const ratt = q.alternativ.filter(a => a.ratt).map(a => a.txt);
+      assert.ok(ratt.some(t => q.s.includes('<strong>Svar:</strong> ' + t)), x);
+    }
+  }
+  assert.deepEqual(id('4.396').alternativ.map(a => a.txt), ['Diagram A', 'Diagram B', 'Diagram C']);
+  assert.doesNotMatch(id('4.2100').t, /qquad/);
+});
