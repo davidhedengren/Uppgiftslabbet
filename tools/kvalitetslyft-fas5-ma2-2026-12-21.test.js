@@ -1452,3 +1452,14 @@ test('andragradsfunktioner_tillampningar (2.267–2.453): sammanhang, symmetri o
   }
   for (const x of ['2.335', '2.343', '2.453']) assert.match(id(x).s, /Här är \\\(p=/, x);
 });
+
+test('andragradsfunktioner_tillampningar (2.517–2.1087): steg i A-uppgifter och delkort', () => {
+  for (const x of ['2.517', '2.614', '2.615', '2.619', '2.623', '2.703', '2.707', '2.708', '2.710', '6.12', '2.1085', '2.1087']) {
+    const q = id(x);
+    assert.equal(q.omr, 'andragradsfunktioner_tillampningar', x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\iff|aligned|\\q?quad|[Aa]lltså|[Uu]ngefär|2\\cdot\(-2\)\}|<strong>Idé/, x);
+    for (const d of q.spelDelar || []) assert.match(d.s, /facit-rubrik/, x);
+  }
+  for (const x of ['2.517', '2.614', '2.623']) assert.match(id(x).s, /p=-/, x);
+});
