@@ -4137,3 +4137,5 @@ Fy2, spolar från sidan (2026-12-21). Rita lindningen som spole 1 i 3.97: främr
 [Fy1 kapitel 8 och 9, fristående frågor och deluppgifter](FY1_FRISTAENDE_8_9_2026-12-22.md) (2026-12-22). Kontrollera om inledning, figur eller alternativtext namnger den kärna som eleven ska bestämma. Lägg data för senare beräkningar i rätt del. Räkna om facit utifrån visade siffror när spelet och övningsbladet har olika precision, som i 8.424 b. Se `tools/fy1-fristaende-8-9-2026-12-22.test.js`.
 
 [Fy2, figurer i flerdelade uppgifter](FY2_FIGURKORT_2026-12-22.md) (2026-12-22). Granska även banans form och figurens alternativtext. I 1.65 avslöjade den ritade banan svaret i c. Kontrollera hastighetspilens tangent och låt fältkryss lämna plats åt pilar och mått. Se `tools/fy2-figurkort-2026-12-22.test.js`.
+
+[Kraftpilar och fält i Fy2](FY2_KRAFTFALT_2026-12-22.md) (2026-12-22). Rita båda fälten i hastighetsväljaren. Kontrollera partikelns ingångshöjd, banans tangent och cirkelradier vid samma fart respektive samma accelerationsspänning. Håll isär laddningens tecken och beloppet vid kraftberäkningar. Se `tools/fy2-kraftfalt-2026-12-22.test.js`.
