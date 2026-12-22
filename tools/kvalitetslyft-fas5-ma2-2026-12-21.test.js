@@ -1387,3 +1387,14 @@ test('fran_graf_till_formel (2.1422–2.1443): en räkning per rad och rubriker 
     assert.doesNotMatch(q.s, /aligned|\\Rightarrow|>Kontroll<|>Läs av<|>Svaret</, q.id);
   }
 });
+
+test('fran_graf_till_formel (2.1444–2.1453) och hela området', () => {
+  for (const x of ['2.1452', '2.1453']) assert.match(id(x).s, /Här är \\\(p=/, x);
+  const omr = bank.filter((q) => q.omr === 'fran_graf_till_formel');
+  assert.equal(omr.length, 69);
+  for (const q of omr) {
+    assert.match(q.s, /facit-steglista/, q.id);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, q.id);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\Leftrightarrow|aligned|\\quad|[Aa]lltså|[Dd]essutom|>Kontroll<|>Svaret<|>Läs av</, q.id);
+  }
+});

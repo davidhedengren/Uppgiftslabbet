@@ -26,7 +26,7 @@ def en(steg, svar, ledtrad=None, **ovr):
 
 def u_2_1049(g):
     return en(
-        [li(r'Sätt in \(x=0\): \(y=0^2+b\cdot0+c=c\)', p(r'\(c\) är alltså \(y\)-värdet där grafen skär \(y\)-axeln.')),
+        [li(r'Sätt in \(x=0\): \(y=0^2+b\cdot0+c=c\)', p(r'\(c\) är därför \(y\)-värdet där grafen skär \(y\)-axeln.')),
          li(r'Läs av skärningen med \(y\)-axeln', p(r'Grafen skär \(y\)-axeln i \((0,\ 3)\).'), mt(r'c=3'))],
         r'\(c=3\)')
 

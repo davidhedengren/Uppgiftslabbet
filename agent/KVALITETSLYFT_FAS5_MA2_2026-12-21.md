@@ -2134,4 +2134,23 @@ Orörda: övriga nio kort. Ledtrådarna och svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `fran_graf_till_formel` 2.1444–2.1453.
+Nästa: `fran_graf_till_formel` 2.1444–2.1453, se nedan.
+
+## `fran_graf_till_formel`, femte delen: 2.1444–2.1453 (området klart)
+
+Den här delen omfattar de tio svåraste korten från påfyllnaden, på nivå 3–5 (`tools/bygg-fas5-ma2-fran-graf-till-formel-e-2026-12-22.py`).
+
+Vad som var fel:
+- Alla hade aligned-block.
+- De flesta hade rubrikerna ”Svaret” eller ”Kontroll” utan innehåll.
+
+Vad som ändrades:
+- Korten har nu en räkning per rad, och varje rubrik säger vad som görs.
+- I 2.1452 och 2.1453 står p och q utskrivna före pq-formeln.
+- I 2.1049 (tredje delen) ersattes ett ”alltså” med ”därför”. Byggskriptet hoppar över kort som redan är markerade, så ändringen gjordes både i skriptet och direkt i banken.
+
+Hela området har 69 uppgifter. Alla har steglista och en rubrik med formel, och inget facit har ⇒, aligned, `\quad`, ”alltså”, ”Dessutom” eller tomma rubriker som ”Kontroll”, ”Svaret” och ”Läs av”.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `symmetrilinje_extrempunkt`.
