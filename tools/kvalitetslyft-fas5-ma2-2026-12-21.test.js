@@ -1657,3 +1657,15 @@ test('cirka i stället för ungefär och dessutom i klara områden (1.345, 2.113
   }
   assert.match(id('2.1152').s, /Cirka 6,2 cm/);
 });
+
+test('exponentialgraf (2.12–2.366): rubriker som säger vad som läses av, ledtråd i alla delkort', () => {
+  for (const x of ['2.12', '2.52', '2.90', '2.101', '2.248', '2.260', '2.359', '2.360', '2.361', '2.362', '2.363',
+    '2.364', '2.365', '2.366']) {
+    const q = id(x);
+    assert.equal(q.omr, 'exponentialgraf', x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|aligned|\\q?quad|[Aa]lltså|[Dd]essutom|Elevens/, x);
+    for (const d of q.spelDelar || []) { assert.match(d.s, /facit-rubrik/, x); assert.ok(d.ledtrad, x + d.etikett); }
+  }
+  assert.match(id('2.366').s, /<svg/);
+});

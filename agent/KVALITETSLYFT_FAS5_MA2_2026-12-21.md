@@ -2578,4 +2578,22 @@ Inventeringsskriptet letade bara efter ”ungefär” och ”dessutom” med lit
 
 Orden är bytta mot ”cirka” och ”Siffrorna stämmer också” (`tools/fas5-ma2-cirka-2026-12-22.py`). Inget annat är ändrat. Ett test kontrollerar de fyra uppgifterna.
 
-Nästa: `exponentialgraf`.
+Nästa: `exponentialgraf`, se nedan.
+
+## `exponentialgraf`, första delen: 2.12–2.366
+
+Området har 81 uppgifter. Av dem behöver cirka 51 arbete.
+
+Den här delen omfattar 14 uppgifter (`tools/bygg-fas5-ma2-exponentialgraf-a-2026-12-22.py`).
+
+Vad som ändrades:
+- Grafkorten hade facit utan rubriker och lösa formler som ”\[y=1\].” mitt i texten. De hade också ”Elevens modell” om Saga och ”Dessutom” och ”Alltså”.
+- Nu säger rubrikerna vad som läses av i grafen, till exempel \(y\)-värdet där \(x=0\) eller om grafen stiger, och vilket samband som används, till exempel \(a\gt1\) ger en växande graf.
+- Sju delkort i 2.12, 2.248 och 2.365 saknade ledtråd och har fått en egen.
+- Figuren i facit i 2.366 står kvar.
+
+Uppgiftstexterna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `exponentialgraf` 2.493–2.784.
