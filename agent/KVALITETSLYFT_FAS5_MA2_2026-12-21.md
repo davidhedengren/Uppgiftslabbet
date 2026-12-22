@@ -3116,4 +3116,22 @@ Kontroller:
 - KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 - `granska-svg` ger 0 ERROR. I 3.327 ger komplementvinkeln två heuristiska varningar, och figuren är rätt.
 
-Nästa: `geometriska_begrepp_definitioner` 3.2191–3.2209.
+Nästa: `geometriska_begrepp_definitioner` 3.2191–3.2209, se nedan.
+
+## `geometriska_begrepp_definitioner`, tredje delen: 3.2191–3.2209
+
+Den här delen omfattar 12 uppgifter (`tools/bygg-fas5-ma2-geometriska-begrepp-c-2026-12-22.py`). Påfyllnaden hade redan stegfacit och rättas riktat.
+
+Ändringar:
+- aligned och quad är delade till en räkning per rad. De breda raderna i 3.2205 och 3.2208 är delade på två rader.
+- ”Kontroll” heter nu ”Pröva …” och säger vad som prövas. Rubriken upprepar inte raden under.
+- Rubriker som blandade ihop regeln \(u+v=180^\circ\) med uppgiftens vinkel \(v\) visar nu uppgiftens ekvation, till exempel ”Vinkelsumman: \(v+v+2v=180^\circ\)”.
+- Ledtrådarna har variablerna i matematikläge.
+
+Figurerna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Området är klart. Alla 81 uppgifter har stegfacit utan aligned, ⇒ och ⇔, och ett områdestest kontrollerar det.
+
+Nästa: `sats_bevis`.

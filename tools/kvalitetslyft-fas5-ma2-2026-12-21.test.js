@@ -2018,3 +2018,19 @@ test('geometriska_begrepp_definitioner (3.291–3.2081, 6.07): stegfacit, nya fi
   assert.match(id('3.496').s, /p=3/);
   assert.doesNotMatch(id('3.494').s, /<p>Kl\.<\/p>/);
 });
+
+test('geometriska_begrepp_definitioner (3.2191–3.2209): en räkning per rad, området klart', () => {
+  for (const x of ['3.2191', '3.2192', '3.2196', '3.2197', '3.2200', '3.2202', '3.2203', '3.2205', '3.2206', '3.2207', '3.2208',
+    '3.2209']) {
+    const q = id(x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /aligned|\\q?quad|\\Rightarrow|facit-rubrik">Kontroll</, x);
+    assert.doesNotMatch(q.ledtrad, /(^|[ (])[vnxk]( |\.|\?|$)/, x);
+  }
+  const omr = bank.filter((q) => q.omr === 'geometriska_begrepp_definitioner');
+  assert.equal(omr.length, 81);
+  for (const q of omr) {
+    assert.match(q.s, /facit-steglista/, q.id);
+    assert.doesNotMatch(q.s, /aligned|\\Rightarrow|\\Leftrightarrow/, q.id);
+  }
+});
