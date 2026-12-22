@@ -2280,4 +2280,25 @@ Delkortens texter och ledtrådar är orörda. Uppgiftstexterna och svaren är of
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `andragradsfunktioner_tillampningar` 2.1088–2.1290.
+Nästa: `andragradsfunktioner_tillampningar` 2.1088–2.1290, se nedan.
+
+## `andragradsfunktioner_tillampningar`, fjärde delen: 2.1088–2.1274
+
+Den här delen omfattar 19 uppgifter på nivå 1–3 (`tools/bygg-fas5-ma2-agf-tillampningar-d-2026-12-22.py`).
+
+Vad som var fel:
+- Ekvationer stod utan rubriker, eller i korta stycken.
+- Det fanns aligned, \quad och ⇒.
+- Rubrikerna var allmänna: ”Kontroll”, ”Tolka” och ”Högsta höjden”.
+- Pq-stegen saknade p och q.
+
+Vad som ändrades:
+- Rubrikerna säger nu vad som händer i sammanhanget, och varje rad har en räkning.
+- Pq-stegen har p och q utskrivna.
+- Tolv ledtrådar har fått \(h(t)=0\), \(t\) och \(b\) i matematikläge.
+
+Uppgiftstexterna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `andragradsfunktioner_tillampningar` 2.1278–2.1290.

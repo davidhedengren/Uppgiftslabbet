@@ -1463,3 +1463,16 @@ test('andragradsfunktioner_tillampningar (2.517–2.1087): steg i A-uppgifter oc
   }
   for (const x of ['2.517', '2.614', '2.623']) assert.match(id(x).s, /p=-/, x);
 });
+
+test('andragradsfunktioner_tillampningar (2.1088–2.1274): rubriker i sammanhanget och ledtrådar i matematikläge', () => {
+  const ids = ['2.1088', '2.1089', '2.1090', '2.1091', '2.1093', '2.1094', '2.1095', '2.1096', '2.1262', '2.1264',
+    '2.1266', '2.1267', '2.1268', '2.1269', '2.1270', '2.1271', '2.1272', '2.1273', '2.1274'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'andragradsfunktioner_tillampningar', x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|aligned|\\q?quad|[Aa]lltså|>(Kontroll|Tolka|Tolka lösningarna|Högsta höjden)</, x);
+    assert.doesNotMatch(q.ledtrad || '', /h\([tx]\) = /, x);
+  }
+  for (const x of ['2.1095', '2.1271', '2.1274']) assert.match(id(x).s, /Här är \\\(p=/, x);
+});
