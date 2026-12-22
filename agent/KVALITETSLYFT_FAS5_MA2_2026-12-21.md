@@ -3769,4 +3769,20 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
 
-Nästa: `geometri_problemlosning` 3.650–3.2162.
+Nästa: `geometri_problemlosning` 3.650–3.2162, se nedan.
+
+## `geometri_problemlosning`, andra delen: 3.650–3.2162
+
+36 uppgifter (`tools/bygg-fas5-ma2-geopl-b-2026-12-22.py`). Därmed är området klart: alla 66 uppgifter som behövde arbete är omskrivna, och alla tre problemlösningsområden i kapitel 3 är färdiga.
+
+- Rubrikerna har formeln eller satsen utskriven: cirkelns area och omkrets, vinkelsumman i triangel och fyrhörning, randvinkelsatsen, kordasatsen, Pythagoras sats och areaformlerna. Allmänna rubriker som ”Ta skillnaden” och ”Lägg ihop” är borta.
+- \Rightarrow, \qquad och gathered är borta, och varje rad har en räkning.
+- 3.2101 skriver ”cirka” i stället för ”ungefär” i alternativen. Kommentarerna står i matematikläge.
+- 3.2102 behåller raden om att 50 m (en värdesiffra) godtas, enligt felrapporten 2026-11-05.
+- Fyra äldre tester krävde att områdets facit var löpande stycken utan steglista: `ma2-facit-rubriker-2026-10-25`, `ma2-kap3-problemlosning-2026-10-26`, `ma2-s5-2026-10-25` och `ma2-s6-2026-10-25`. De kräver nu rubriker, enligt FACITMALL.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: kapitel 4 (statistik) i Ma2c. Börja med en inventering av områdena.

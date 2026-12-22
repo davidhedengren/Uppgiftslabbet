@@ -2629,3 +2629,17 @@ test('geometri, problemlösning (3.478–3.554): steglista med satserna utskrivn
   assert.match(id('3.538').s, /mitt mellan nollställena/);
   assert.doesNotMatch(id('3.538').s, /\(h-4\)\^2/);
 });
+
+test('geometri, problemlösning (3.650–3.2162): steglista, formler i rubrikerna och cirka i 3.2101', () => {
+  const ids = Array.from({ length: 12 }, (_, i) => `3.${650 + i}`)
+    .concat(['3.2047', '3.2048', '3.2049', '3.2050', '3.2051', '3.2052'])
+    .concat(Array.from({ length: 11 }, (_, i) => `3.${2096 + i}`))
+    .concat(Array.from({ length: 7 }, (_, i) => `3.${2156 + i}`));
+  for (const x of ids) {
+    const q = id(x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.doesNotMatch(q.s, /\\q?quad|gathered|\\Rightarrow|alltså|ungefär/, x);
+  }
+  assert.ok(id('3.2101').alternativ.every(a => !/ungefär/.test(a.txt)));
+  assert.match(id('3.2102').s, /50 m/);
+});

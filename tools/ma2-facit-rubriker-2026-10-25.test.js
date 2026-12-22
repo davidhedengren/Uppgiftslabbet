@@ -21,6 +21,7 @@ test('Facit i serien S har en rubrik per steg och ett svar',()=>{
     for(const d of q.spelDelar||[]){kontrollera(`${q.id}${d.etikett}`,d.s);assert.ok((d.ledtrad||'').length>10,`${q.id}${d.etikett}: ledtråd saknas`);}
   }
 });
-test('Problemlösning: löpande facit med rubriker, utan steglista',()=>{
-  for(const q of SERIE.filter(q=>q.omr==='geometri_problemlosning')){assert.doesNotMatch(q.s,/facit-steglista/,q.id);assert.match(q.s,/facit-stycke/,q.id);}
+// Fas 5 (2026-12-22): områdets facit är numrerade steglistor enligt FACITMALL i stället för löpande stycken.
+test('Problemlösning: facit med rubriker',()=>{
+  for(const q of SERIE.filter(q=>q.omr==='geometri_problemlosning')){assert.match(q.s,/facit-steglista/,q.id);assert.match(q.s,/facit-rubrik/,q.id);}
 });

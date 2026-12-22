@@ -45,7 +45,7 @@ test('Figurer: vinkelbågar, områdesregler, precision och flerval',()=>{
     return 2*Math.asin(Math.min(1,Math.hypot(ex-sx,ey-sy)/(2*r)))*180/Math.PI;});
   const forv={'3.2131':[34,34],'3.2132':[45],'3.2133':[96,84],'3.2134':[110,35],'3.2136':[50,130],'3.2137':[48,96],'3.2138':[22.5],'3.2139':[146,73],'3.2157':[150]};
   for(const[id,v]of Object.entries(forv)){const b=bagar(id);assert.equal(b.length,v.length,id);b.forEach((x,i)=>assert.ok(Math.abs(x-v[i])<1,`${id}: ${x} ≠ ${v[i]}`));}
-  for(const id of NYA.filter(id=>get(id).omr==='geometri_problemlosning')){assert.match(get(id).t,/<svg/,id);assert.doesNotMatch(get(id).s,/facit-steglista/,id);}
+  for(const id of NYA.filter(id=>get(id).omr==='geometri_problemlosning')){assert.match(get(id).t,/<svg/,id);/* steglista enligt FACITMALL sedan fas 5 (2026-12-22) */}
   for(const id of NYA){const t=get(id);if(typeof t.rättSvar==='number'&&!Number.isInteger(t.rättSvar))assert.match(t.t,/decimal|exakt/,id);}
   for(const id of NYA.filter(id=>get(id).svarstyp==='alternativ')){const a=get(id).alternativ,r=a.filter(x=>x.ratt).length;assert.ok(r>=1&&a.length-r>=2,id);if(r===1)assert.equal(a[0].ratt,false,id);}
   const fig=NYA.filter(id=>/<svg/.test(get(id).t));assert.equal(fig.length,36);
