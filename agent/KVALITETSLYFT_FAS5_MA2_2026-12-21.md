@@ -1891,4 +1891,25 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `andragradsfunktioner` 2.1159–2.1677.
+Nästa: `andragradsfunktioner` 2.1159–2.1677, se nedan.
+
+## `andragradsfunktioner`, tredje delen: 2.1159–2.1170
+
+Den här delen omfattar 12 uppgifter (`tools/bygg-fas5-ma2-andragradsfunktioner-c-2026-12-22.py`).
+
+Vad som var fel: korten hade rubriker, men också:
+- ⇒-rader;
+- flera led på samma rad;
+- semikolon i rubrikerna;
+- \(x\)-axeln, \(y\)-värdet och \(a\) som vanlig text.
+
+Vad som ändrades:
+- Varje facit har en räkning per rad och rubriker i matematikläge.
+- 2.1160 förklarar svaret med ett räknat exempel.
+- 2.1168 och 2.1169 har en kontroll.
+
+Ledtrådarna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `andragradsfunktioner` 2.1646–2.1677.

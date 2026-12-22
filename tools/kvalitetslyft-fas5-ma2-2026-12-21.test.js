@@ -1271,3 +1271,13 @@ test('andragradsfunktioner (2.297–2.724 och 6.16): steg med rubriker, inga ⇒
   for (const [a, b] of [[4, 3], [-8, 15]]) { assert.equal(f(a, b)(1), 8); assert.equal(f(a, b)(-a / 2), -1); }
   assert.match(id('2.627').s, /a\^2\+4a-32=0/);
 });
+
+test('andragradsfunktioner (2.1159–2.1170): en räkning per rad, inga ⇒ eller axlar som vanlig text', () => {
+  for (let n = 1159; n <= 1170; n++) {
+    const x = '2.' + n, q = id(x);
+    assert.equal(q.omr, 'andragradsfunktioner', x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\quad|aligned|[^(] [xy]-axeln| [xy]-värde/, x);
+  }
+  assert.match(id('2.1169').s, /c-9=2/);
+});
