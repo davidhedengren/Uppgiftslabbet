@@ -23,6 +23,9 @@ Från början saknade 1 185 av 1 784 facit rubriker.
 | Mängdoperatorer (`mangdoperatorer`) | 22 | 2026-12-22 |
 | Venndiagram (`venndiagram`) | 54 | 2026-12-22 |
 | Kombinatorik och sannolikhet (`kombinatorik_sannolikhet`) | 92 | 2026-12-22 |
+| Delbarhet och primtal (`delbarhet_primtal`) | 33 | 2026-12-22 |
+| Gemensamma faktorer (`gemensamma_faktorer`) | 33 | 2026-12-22 |
+| Talbaser (`talbaser`) | 31 | 2026-12-22 |
 
 ### Rond 1, 2026-12-22
 
@@ -78,6 +81,15 @@ Från början saknade 1 185 av 1 784 facit rubriker.
 - 1.686 handlade om kaniner som inte överlever året. Den handlar nu om honor och hanar, med samma svar.
 - ”Svara med ett helt antal” är borttaget ur 1.696, 1.708, 1.725 och 1.728. Frågorna börjar med ”Hur många” eller ”Vilket antal”.
 
+### Rond 8, 2026-12-22
+
+- Delbarhet kommer före kongruens i kapitlet. Facit räknar därför med rester och multipler, inte med kongruenser.
+- Skrivsättet är detsamma överallt: \(\text{SGD}(84, 126)\) och \(\text{MGM}(18, 24)\). Förut fanns sgd, SGD, mgm och MGM om vartannat.
+- 2.555 var samma uppgift som 2.61. Den har nu två tal utan gemensam faktor.
+- Tolv kort med samma frågetyp har fått en ny fråga: 2.335, 2.336, 2.517, 2.522 (delbarhet med 11), 2.549 (jämna delare), 2.551, 2.555, 2.584 (minsta talet med 10 delare), 2.163 (brädor), 2.556 (cyklister), 2.664 (lyktstolpar) och 2.62 (deluppgifter).
+- 2.666 visar hur många \(n\) som ger varje värde i en tabell i stället för Eulers φ-funktion.
+- Ledtrådar som gav hela regeln är omskrivna till frågor.
+
 ## Kvar att göra
 
-- 553 facit utan rubriker.
+- 456 facit utan rubriker.

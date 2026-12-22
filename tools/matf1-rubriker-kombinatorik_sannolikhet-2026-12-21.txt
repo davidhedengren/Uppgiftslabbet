@@ -1273,6 +1273,7 @@ $ P=0,95^{10}\cdot0,83^{10}\approx0,0929
 = Cirka 9,29 %.
 c)
 # Dela upp i fall efter var bommen kommer
+Bommen kommer antingen stående eller liggande.
 # Fall 1: bommen kommer stående
 Ett av tio skott stående missar. Alla tio skott liggande träffar.
 $ 10\cdot0,17\cdot0,83^9\cdot0,95^{10}\approx0,1903

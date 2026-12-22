@@ -1,0 +1,326 @@
+## 2.35
+? Vad måste gälla för antalet kassor om alla mynt ska räcka jämnt?
+# Antalet kassor ska dela alla tre antalen
+Vi söker alltså SGD för 462, 105 och 182.
+# Primtalsfaktorisera
+$ 462=2\cdot3\cdot7\cdot11
+$ 105=3\cdot5\cdot7
+$ 182=2\cdot7\cdot13
+# SGD: gemensamma primfaktorer med minsta exponenten
+Bara 7 finns i alla tre talen.
+$ \text{SGD}(462, 105, 182)=7
+= 7 kassor.
+## 2.325
+? Vilken är den första multipeln av 7 som är minst 4?
+# Hitta nästa multipel av 7
+Den minsta multipeln av 7 som är minst 4 är 7.
+$ 4+k=7
+$ k=3
+= \(k=3\).
+## 2.326
+? Hur kan ett tal som är delbart med 3 skrivas?
+# Skriv \(n\) som en multipel av 3
+\(n\) är delbart med 3, så \(n=3k\) för något heltal \(k\).
+# Sätt in och bryt ut 3
+$ n^2+3n=(3k)^2+3\cdot3k=9k^2+9k=3(3k^2+3k)
+Parentesen är ett heltal, eftersom \(k\) är ett heltal.
+= \(n^2+3n=3(3k^2+3k)\), som är delbart med 3.
+## 2.62
+? Vad säger siffersumman? Vilken regel gäller för 11?
+a)
+# Delbarhet med 3: undersök siffersumman
+$ 6+9+3=18
+18 är delbart med 3.
+= Ja, 693 är delbart med 3.
+b)
+# Delbarhet med 9: undersök siffersumman
+$ 6+9+3=18
+18 är delbart med 9.
+= Ja, 693 är delbart med 9.
+c)
+# Delbarhet med 11: växla mellan plus och minus
+$ 6-9+3=0
+0 är delbart med 11.
+= Ja, 693 är delbart med 11.
+## 2.79
+? Vilka små primtal går jämnt upp i 360?
+# Dela med primtal tills kvoten är ett primtal
+$ 360=2\cdot180
+$ =2\cdot2\cdot90
+$ =2\cdot2\cdot2\cdot45
+$ =2\cdot2\cdot2\cdot3\cdot3\cdot5
+= \(360=2^3\cdot3^2\cdot5\).
+## 2.81
+? Vilka primfaktorer måste talet innehålla för att vara delbart med båda?
+# Primtalsfaktorisera
+$ 18=2\cdot3^2
+$ 24=2^3\cdot3
+# MGM: alla primfaktorer med största exponenten
+$ \text{MGM}(18, 24)=2^3\cdot3^2=72
+= 72.
+## 2.136
+? Vilka rester kan tre heltal i följd ge vid division med 2 och med 3?
+# Delbarhet med 2
+Vartannat heltal är jämnt. Bland tre heltal i följd finns därför minst ett jämnt tal.
+# Delbarhet med 3
+Vart tredje heltal är delbart med 3. Bland tre heltal i följd finns därför exakt ett sådant tal.
+# Kombinera faktorerna
+2 och 3 är olika primtal. Produkten innehåller båda och är därför delbar med \(2\cdot3=6\).
+= Produkten innehåller alltid faktorerna 2 och 3 och är därför delbar med 6.
+## 2.155
+? Vilka primtal är 30 uppbyggt av? Vad visar uttryckets faktorer när det är helt faktoriserat?
+# Dela upp 30 i primfaktorer
+$ 30=2\cdot3\cdot5
+Det räcker att visa att uttrycket är delbart med 2, 3 och 5.
+# Faktorisera med konjugatregeln
+$ n^5-n=n(n^4-1)=n(n^2-1)(n^2+1)
+$ n^5-n=(n-1)n(n+1)(n^2+1)
+# Delbarhet med 2 och 3
+\(n-1\), \(n\) och \(n+1\) är tre heltal i följd. Minst ett av dem är jämnt och exakt ett är delbart med 3.
+# Delbarhet med 5: undersök resten när \(n\) delas med 5
+<table><tbody><tr><th>\(n\)</th><th>Faktor som är delbar med 5</th></tr><tr><td>\(5k\)</td><td>\(n=5k\)</td></tr><tr><td>\(5k+1\)</td><td>\(n-1=5k\)</td></tr><tr><td>\(5k+2\)</td><td>\(n^2+1=25k^2+20k+5\)</td></tr><tr><td>\(5k+3\)</td><td>\(n^2+1=25k^2+30k+10\)</td></tr><tr><td>\(5k+4\)</td><td>\(n+1=5k+5\)</td></tr></tbody></table>
+I alla fall är en av faktorerna delbar med 5.
+= \(n^5-n\) är delbart med 2, 3 och 5 och därför med \(2\cdot3\cdot5=30\).
+## 2.157
+? Vilka små primtal går jämnt upp i 756?
+# Dela med primtal tills kvoten är ett primtal
+$ 756=2\cdot378
+$ =2^2\cdot189
+$ =2^2\cdot3\cdot63
+$ =2^2\cdot3^2\cdot21
+$ =2^2\cdot3^3\cdot7
+= \(756=2^2\cdot3^3\cdot7\).
+## 2.335
+? Vilken är den första multipeln av 9 som är minst 52?
+# Hitta nästa multipel av 9
+$ 9\cdot5=45
+$ 9\cdot6=54
+Den minsta multipeln av 9 som är minst 52 är 54.
+$ 52+k=54
+$ k=2
+= \(k=2\).
+## 2.336
+? Hur kan ett tal som är delbart med 6 skrivas?
+# Skriv \(n\) som en multipel av 6
+\(n\) är delbart med 6, så \(n=6k\) för något heltal \(k\).
+# Kvadrera
+$ n^2=(6k)^2=36k^2
+\(k^2\) är ett heltal, eftersom \(k\) är ett heltal.
+= \(n^2=36k^2\), som är delbart med 36.
+## 2.160
+? Vilka siffror behöver man titta på för 4, för 9 och för 11?
+a)
+# Delbarhet med 4: undersök de två sista siffrorna
+$ 72=4\cdot18
+= Ja, 2772 är delbart med 4.
+b)
+# Delbarhet med 9: undersök siffersumman
+$ 2+7+7+2=18
+18 är delbart med 9.
+= Ja, 2772 är delbart med 9.
+c)
+# Delbarhet med 11: växla mellan plus och minus
+$ 2-7+7-2=0
+0 är delbart med 11.
+= Ja, 2772 är delbart med 11.
+## 2.161
+? Vad måste gälla för antalet paket om inget band får bli över?
+# Primtalsfaktorisera
+Antalet paket ska dela båda antalen.
+$ 180=2^2\cdot3^2\cdot5
+$ 252=2^2\cdot3^2\cdot7
+# SGD: gemensamma primfaktorer med minsta exponenten
+$ \text{SGD}(180, 252)=2^2\cdot3^2=36
+# Fördela banden
+$ \frac{180}{36}=5\text{ röda}
+$ \frac{252}{36}=7\text{ blå}
+= 36 paket med 5 röda och 7 blå reflexband i varje.
+## 2.162
+? Vilka primfaktorer finns i 84 men saknas i 18?
+# Primtalsfaktorisera
+$ 18=2\cdot3^2
+$ 84=2^2\cdot3\cdot7
+# Lägg till de faktorer som saknas
+18 har en faktor 2, men 84 kräver två. 18 saknar också faktorn 7.
+$ k=2\cdot7=14
+# Kontrollera
+$ 18\cdot14=252=3\cdot84
+= \(k=14\).
+## 2.164
+? Vilka exponenter kan varje primfaktor ha i en delare till 720?
+# Primtalsfaktorisera
+$ 720=2^4\cdot3^2\cdot5
+# Antalet delare: addera 1 till varje exponent och multiplicera
+En delare har formen \(2^a\cdot3^b\cdot5^c\), där \(a\) är 0–4, \(b\) är 0–2 och \(c\) är 0–1.
+$ (4+1)(2+1)(1+1)=5\cdot3\cdot2=30
+= 30 delare.
+## 2.209
+? Vilka små primtal går jämnt upp i 840?
+# Dela upp i två faktorer och fortsätt med varje faktor
+$ 840=84\cdot10
+$ =(2\cdot2\cdot3\cdot7)\cdot(2\cdot5)
+$ =2^3\cdot3\cdot5\cdot7
+= \(840=2^3\cdot3\cdot5\cdot7\).
+## 2.213
+? Vilka primfaktorer finns i 168 men saknas i 90?
+# Primtalsfaktorisera
+$ 90=2\cdot3^2\cdot5
+$ 168=2^3\cdot3\cdot7
+# Lägg till de faktorer som saknas
+90 har en faktor 2, men 168 kräver tre. 90 saknar också faktorn 7.
+$ k=2^2\cdot7=28
+# Kontrollera
+$ 90\cdot28=2520=15\cdot168
+= \(k=28\).
+## 2.345
+? Vad måste gälla för siffersumman?
+# Delbarhet med 9: undersök siffersumman
+$ 5+8+2+x=15+x
+Den närmaste multipeln av 9 är 18.
+$ 15+x=18
+$ x=3
+Nästa multipel är 27, men då blir \(x=12\), som inte är en siffra.
+= \(x=3\).
+## 2.214
+? Vad måste gälla för antalet matkassar om inget får bli över?
+# Primtalsfaktorisera
+Antalet kassar ska dela alla tre antalen.
+$ 210=2\cdot3\cdot5\cdot7
+$ 294=2\cdot3\cdot7^2
+$ 378=2\cdot3^3\cdot7
+# SGD: gemensamma primfaktorer med minsta exponenten
+$ \text{SGD}(210, 294, 378)=2\cdot3\cdot7=42
+# Fördela innehållet
+$ \frac{210}{42}=5\text{ bananer}
+$ \frac{294}{42}=7\text{ äpplen}
+$ \frac{378}{42}=9\text{ juicepaket}
+= 42 matkassar med 5 bananer, 7 äpplen och 9 juicepaket i varje.
+## 2.216
+? Vilka exponenter kan varje primfaktor ha i en delare till 900?
+# Primtalsfaktorisera
+$ 900=2^2\cdot3^2\cdot5^2
+# Antalet delare: addera 1 till varje exponent och multiplicera
+En delare har formen \(2^a\cdot3^b\cdot5^c\), där \(a\), \(b\) och \(c\) är 0, 1 eller 2.
+$ (2+1)(2+1)(2+1)=3\cdot3\cdot3=27
+= 27 delare.
+## 2.514
+? Vad måste gälla för siffersumman?
+# Delbarhet med 9: undersök siffersumman
+$ 5+a+3+8=16+a
+Den närmaste multipeln av 9 är 18.
+$ 16+a=18
+$ a=2
+Nästa multipel är 27, men då blir \(a=11\), som inte är en siffra.
+= \(a=2\).
+## 2.517
+? Vilka exponenter kan varje primfaktor ha i en delare till \(N\)?
+# Antalet delare: addera 1 till varje exponent och multiplicera
+En delare har formen \(2^a\cdot5^b\), där \(a\) är 0–3 och \(b\) är 0–2.
+$ (3+1)(2+1)=4\cdot3=12
+= 12 delare.
+## 2.519
+? Vad gäller för exponenterna i en jämn kvadrat? Vilken primfaktor passar inte?
+# Primtalsfaktorisera
+$ 50=2\cdot5^2
+# I en jämn kvadrat är alla exponenter jämna
+Faktorn 2 har exponenten 1. Det behövs en tvåa till.
+$ 50\cdot2=100=10^2
+= \(n=2\).
+## 2.522
+? Hur ska siffrorna kombineras när man undersöker delbarhet med 11?
+# Delbarhet med 11: växla mellan plus och minus
+$ 4-a+7-2=9-a
+Resultatet ska vara delbart med 11. För siffrorna 0–9 ligger \(9-a\) mellan 0 och 9, så resultatet måste vara 0.
+$ 9-a=0
+$ a=9
+# Kontrollera
+$ 4972=11\cdot452
+= \(a=9\).
+## 2.549
+? Vilken primfaktor måste finnas i en jämn delare?
+# Primtalsfaktorisera
+$ 100=2^2\cdot5^2
+# Räkna de möjliga exponenterna
+En jämn delare har minst en faktor 2. Exponenten för 2 är då 1 eller 2, och exponenten för 5 är 0, 1 eller 2.
+$ 2\cdot3=6
+# Kontrollera
+Delarna är 2, 4, 10, 20, 50 och 100.
+= 6 delare.
+## 2.551
+? Vad gäller för exponenterna i en jämn kvadrat? Vilka primfaktorer passar inte?
+# Primtalsfaktorisera
+$ 540=2^2\cdot3^3\cdot5
+# I en jämn kvadrat är alla exponenter jämna
+Faktorerna 3 och 5 har udda exponenter. Det behövs en till av varje.
+$ n=3\cdot5=15
+# Kontrollera
+$ 540\cdot15=8100=90^2
+= \(n=15\).
+## 2.584
+? Hur kan 10 skrivas som en produkt? Vad säger det om exponenterna i primtalsfaktoriseringen?
+# Samband mellan exponenter och antal delare
+Antalet delare fås om man adderar 1 till varje exponent och multiplicerar. Produkten ska bli 10.
+$ 10=10\qquad\text{eller}\qquad10=5\cdot2
+# Dela upp i fall efter hur 10 kan skrivas
+$ \text{En primfaktor med exponenten 9:}\quad2^9=512
+$ \text{Exponenterna 4 och 1:}\quad2^4\cdot3=48
+Talet blir minst när det minsta primtalet får den största exponenten.
+# Kontrollera
+Delarna är 1, 2, 3, 4, 6, 8, 12, 16, 24 och 48, alltså 10 stycken.
+= 48.
+## 2.667
+? Vad blir \(x^2+1\) för små värden på \(x\)?
+# Pröva positiva heltal i ordning
+<table><tbody><tr><th>\(x\)</th><td>\(1\)</td><td>\(2\)</td><td>\(3\)</td><td>\(4\)</td><td>\(5\)</td></tr><tr><th>\(x^2+1\)</th><td>\(2\)</td><td>\(5\)</td><td>\(10\)</td><td>\(17\)</td><td>\(26\)</td></tr></tbody></table>
+Det första talet som är delbart med 13 är \(26=2\cdot13\).
+= \(x=5\).
+## 2.668
+? Vilka primtal är 124 uppbyggt av?
+?b Hur kan primfaktorerna kombineras till delare?
+# Primtalsfaktorisera
+$ 124=2^2\cdot31
+a)
+# Jämför primfaktorerna
+Primfaktorerna är 2 och 31.
+= 31.
+b)
+# Räkna upp delarna
+Delarna är 1, 2, 4, 31, 62 och 124. Fem av dem är större än 1.
+= 5 delare.
+## 2.670
+? Vad gäller för exponenterna i en heltalskub?
+# Primtalsfaktorisera
+$ 396=2^2\cdot3^2\cdot11
+# I en kub är alla exponenter delbara med 3
+Det behövs en faktor 2, en faktor 3 och två faktorer 11.
+$ 2\cdot3\cdot11^2=726
+# Kontrollera
+$ 396\cdot726=287 496=66^3
+= 726.
+## 2.671
+? Hur kan fyra heltal i följd skrivas med en variabel?
+# Ställ upp en ekvation
+Kalla det minsta talet \(n\).
+$ n+(n+1)+(n+2)+(n+3)=210
+$ 4n+6=210
+$ n=51
+# Undersök talen
+Talen är 51, 52, 53 och 54.
+52 och 54 är jämna, och \(51=3\cdot17\). Inget av primtalen 2, 3, 5 och 7 delar 53.
+= 53.
+## 2.672
+? Vilka rester kan de tre talen ge vid division med 3?
+# Undersök resten när \(n\) delas med 3
+<table><tbody><tr><th>\(n\)</th><th>Tal som är delbart med 3</th></tr><tr><td>\(3k\)</td><td>\(n\)</td></tr><tr><td>\(3k+1\)</td><td>\(n+14=3k+15\)</td></tr><tr><td>\(3k+2\)</td><td>\(n+10=3k+12\)</td></tr></tbody></table>
+Ett av de tre talen är alltid delbart med 3. Är det ett primtal måste det vara 3.
+# Pröva vart och ett av fallen
+$ n=3:\quad\text{talen är 3, 13 och 17, alla primtal}
+$ n+10=3:\quad n=-7\text{, inte ett primtal}
+$ n+14=3:\quad n=-11\text{, inte ett primtal}
+= \(n=3\).
+## 2.673
+? Vilka par av heltal har produkten 100? När blir summan minst?
+# Gå igenom faktorparen
+<table><tbody><tr><th>\(x\)</th><td>\(1\)</td><td>\(2\)</td><td>\(4\)</td><td>\(5\)</td><td>\(10\)</td></tr><tr><th>\(y\)</th><td>\(100\)</td><td>\(50\)</td><td>\(25\)</td><td>\(20\)</td><td>\(10\)</td></tr><tr><th>\(x+y\)</th><td>\(101\)</td><td>\(52\)</td><td>\(29\)</td><td>\(25\)</td><td>\(20\)</td></tr></tbody></table>
+Summan är minst när båda talen är 10.
+= 20.
