@@ -4159,3 +4159,5 @@ Fy2, spolar från sidan (2026-12-21). Rita lindningen som spole 1 i 3.97: främr
 2026-12-22. [Fy2 – kosmologi](FY2_KOSMOLOGI_2026-12-22.md). Rita samma relativa våglängdsändring för alla linjer från samma galax (5.10 och 5.488). Ange att fart beräknad med v ≈ zc är en grov uppskattning vid z = 0,25 (5.52).
 
 2026-12-22. [Fy2 – tidsdilatation och längdkontraktion](FY2_TID_LANGD_2026-12-22.md). Fråga i vilket referenssystem båda utsändningarna sker på samma plats (6.366). Ingen klocka är i vila relativt en ljuspuls. Visa mätstaven respektive kuben när uppgiften gäller deras längder (6.331 och 6.333).
+
+2026-12-22. [Fy2 – relativistisk energi](FY2_ENERGI_2026-12-22.md). Skilj på en ändring i vilomassa och den massa som motsvarar rörelseenergin (6.36). Visa mätvärdet i figuren utan att ge formeln som eleven ska välja (6.340). Kontrollera om grafen visar total energi eller rörelseenergi (6.345, 6.363–6.364).
