@@ -22,6 +22,7 @@ Från början saknade 1 185 av 1 784 facit rubriker.
 | Mängder, grunder (`mangdlara_grund`) | 21 | 2026-12-22 |
 | Mängdoperatorer (`mangdoperatorer`) | 22 | 2026-12-22 |
 | Venndiagram (`venndiagram`) | 54 | 2026-12-22 |
+| Kombinatorik och sannolikhet (`kombinatorik_sannolikhet`) | 92 | 2026-12-22 |
 
 ### Rond 1, 2026-12-22
 
@@ -69,6 +70,14 @@ Från början saknade 1 185 av 1 784 facit rubriker.
 - 1.18 och 1.472 visar alla områden i en tabell, så att det syns varför gränserna blir som de blir.
 - Ledtrådarna till bevisen 1.340 och 1.346 gällde en annan sorts bevis. De är omskrivna.
 
+### Rond 7, 2026-12-22
+
+- Facit räknar alla urval, sedan de gynnsamma, och delar till sist. ”Minst” delas upp i fall eller löses med komplementhändelsen.
+- Rättade ledtrådar: 1.695 b frågade om kungar i stället för spader. 1.719 a och 1.720 b hörde till den andra deluppgiften. 1.712 b, 1.713 a och b, 1.714 a och 1.728 b visade hela formeln.
+- 1.619 var samma uppgift som 1.709 b. Den frågar nu efter minst 5 rätt.
+- 1.686 handlade om kaniner som inte överlever året. Den handlar nu om honor och hanar, med samma svar.
+- ”Svara med ett helt antal” är borttaget ur 1.696, 1.708, 1.725 och 1.728. Frågorna börjar med ”Hur många” eller ”Vilket antal”.
+
 ## Kvar att göra
 
-- 645 facit utan rubriker.
+- 553 facit utan rubriker.

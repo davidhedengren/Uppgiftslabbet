@@ -7212,7 +7212,7 @@ window.BANKMATF1 = [
     "poang": "2/2/0",
     "t": "<p>I ett lotteri väljer man 5 olika nummer av 25. Därefter dras 5 vinnarnummer.</p><ol type=\"a\"><li>Bestäm sannolikheten att få alla 5 rätt.</li><li>Bestäm sannolikheten att få minst 3 rätt.</li></ol>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Det finns \\(\\binom{25}{5}=53\\,130\\) lika sannolika femmängder och exakt en av dem ger fem rätt.</p><div class=\"facit-matte\">\\[P=\\frac1{53130}\\approx0{,}00188\\%\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> cirka \\(0{,}00188\\%\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>”Minst 3 rätt” är de disjunkta fallen 3, 4 eller 5 rätt:</p><div class=\"facit-matte\">\\[P=\\frac{\\binom53\\binom{20}2+\\binom54\\binom{20}1+\\binom55}{\\binom{25}5}\\approx0{,}03766\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> cirka \\(3{,}77\\%\\).</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{25}{5}=53\\,130\\]</div><p>Alla rader är lika sannolika.</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><p>Exakt en rad har alla fem vinnarnumren.</p><div class=\"facit-matte\">\\[P(5\\text{ rätt})=\\frac{1}{53\\,130}\\approx0{,}0000188\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{53\\,130}\\), cirka 0,00188 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp i fall efter antalet rätt</p><div class=\"facit-matte\">\\[\\text{3 rätt:}\\quad\\binom53\\binom{20}{2}=10\\cdot190=1900\\]</div><div class=\"facit-matte\">\\[\\text{4 rätt:}\\quad\\binom54\\binom{20}{1}=5\\cdot20=100\\]</div><div class=\"facit-matte\">\\[\\text{5 rätt:}\\quad\\binom55=1\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{1900+100+1}{53\\,130}=\\frac{2001}{53\\,130}=\\frac{29}{770}\\approx0{,}0377\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{29}{770}\\), cirka 3,77 %.</p></div></div></div>",
     "id": "1.35",
     "miniräknare": true,
     "geogebra": false,
@@ -7246,7 +7246,7 @@ window.BANKMATF1 = [
       {
         "etikett": "a",
         "t": "<p>I ett lotteri väljer man 5 olika nummer av 25. Därefter dras 5 vinnarnummer.</p><div class=\"spel-en-del\">Bestäm sannolikheten att få alla 5 rätt.</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Det finns \\(\\binom{25}{5}=53\\,130\\) lika sannolika femmängder och exakt en av dem ger fem rätt.</p><div class=\"facit-matte\">\\[P=\\frac1{53130}\\approx0{,}00188\\%\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> cirka \\(0{,}00188\\%\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{25}{5}=53\\,130\\]</div><p>Alla rader är lika sannolika.</p></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><p>Exakt en rad har alla fem vinnarnumren.</p><div class=\"facit-matte\">\\[P(5\\text{ rätt})=\\frac{1}{53\\,130}\\approx0{,}0000188\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{53\\,130}\\), cirka 0,00188 %.</p></div>",
         "niva": "E",
         "poang": "2/0/0",
         "traningsniva": 2
@@ -7254,13 +7254,13 @@ window.BANKMATF1 = [
       {
         "etikett": "b",
         "t": "<p>I ett lotteri väljer man 5 olika nummer av 25. Därefter dras 5 vinnarnummer.</p><div class=\"spel-en-del\">Bestäm sannolikheten att få minst 3 rätt.</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>”Minst 3 rätt” är de disjunkta fallen 3, 4 eller 5 rätt:</p><div class=\"facit-matte\">\\[P=\\frac{\\binom53\\binom{20}2+\\binom54\\binom{20}1+\\binom55}{\\binom{25}5}\\approx0{,}03766\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> cirka \\(3{,}77\\%\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{25}{5}=53\\,130\\]</div><p>Alla rader är lika sannolika.</p></li><li><p class=\"facit-rubrik\">Dela upp i fall efter antalet rätt</p><div class=\"facit-matte\">\\[\\text{3 rätt:}\\quad\\binom53\\binom{20}{2}=10\\cdot190=1900\\]</div><div class=\"facit-matte\">\\[\\text{4 rätt:}\\quad\\binom54\\binom{20}{1}=5\\cdot20=100\\]</div><div class=\"facit-matte\">\\[\\text{5 rätt:}\\quad\\binom55=1\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{1900+100+1}{53\\,130}=\\frac{2001}{53\\,130}=\\frac{29}{770}\\approx0{,}0377\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{29}{770}\\), cirka 3,77 %.</p></div>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Sannolikheten är antalet gynnsamma urval delat med antalet möjliga urval. Räkna båda med \\(\\binom nk\\). För minst 3 rätt delar du upp i 3, 4 och 5 rätt.</p>",
+    "ledtrad": "<p>Hur många rader med 5 nummer finns det? Vilka antal rätt räknas som ”minst 3 rätt”?</p>",
     "traningsniva": 3
   },
   {
@@ -7271,7 +7271,7 @@ window.BANKMATF1 = [
     "poang": "0/1/2",
     "t": "<p>Ur en grupp med 8 kvinnor och 6 män väljs slumpmässigt 5 personer. Givet att gruppen innehåller minst 3 kvinnor, bestäm sannolikheten att den innehåller exakt 4 kvinnor.</p>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Villkoret begränsar utfallsrummet till grupper med 3, 4 eller 5 kvinnor.</p><div class=\"facit-matte\">\\[P=\\frac{\\binom84\\binom61}{\\binom83\\binom62+\\binom84\\binom61+\\binom85\\binom60}=\\frac{420}{840+420+56}=\\frac{105}{329}\\approx\\mathbf{0{,}319}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{15}{47}\\) ≈ \\(0{,}3191\\) ≈ \\(31{,}9\\,\\%\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Villkoret begränsar vilka urval som är möjliga</p><p>Gruppen har 3, 4 eller 5 kvinnor.</p><div class=\"facit-matte\">\\[\\text{3 kvinnor:}\\quad\\binom83\\binom62=56\\cdot15=840\\]</div><div class=\"facit-matte\">\\[\\text{4 kvinnor:}\\quad\\binom84\\binom61=70\\cdot6=420\\]</div><div class=\"facit-matte\">\\[\\text{5 kvinnor:}\\quad\\binom85=56\\]</div><div class=\"facit-matte\">\\[840+420+56=1316\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{420}{1316}=\\frac{15}{47}\\approx0{,}319\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{15}{47}\\), cirka 31,9 %.</p></div>",
     "id": "1.45",
     "miniräknare": true,
     "geogebra": false,
@@ -7287,7 +7287,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Villkoret skapar ett nytt utfallsrum. Räkna först hur många utfall som uppfyller villkoret och därefter hur många av dessa som också uppfyller det som efterfrågas.</p>",
+    "ledtrad": "<p>Vilka grupper är möjliga när man vet att det finns minst 3 kvinnor? Hur många av dem har exakt 4 kvinnor?</p>",
     "traningsniva": 5
   },
   {
@@ -7298,7 +7298,7 @@ window.BANKMATF1 = [
     "poang": "0/1/2",
     "t": "<p>Ur en samling med 44 olika kort, varav 4 är märkta, väljs två kort utan återläggning. Man vet att minst ett av de två är märkt.</p><p>Vad är sannolikheten att båda är märkta?</p>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>När villkoret ”minst ett märkt” redan är känt begränsas utfallsrummet. Antalet möjliga par som uppfyller villkoret är</p><div class=\"facit-matte\">\\[\\binom{44}2-\\binom{40}2\\]</div><p>Gynnsamma par är \\(\\binom{4}2\\). Därför</p><div class=\"facit-matte\">\\[P=\\frac{\\binom{4}2}{\\binom{44}2-\\binom{40}2}=0{,}036145\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 0,0361.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{83}\\) ≈ \\(0{,}03614\\) ≈ \\(3{,}61\\,\\%\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Villkoret begränsar vilka urval som är möjliga</p><p>Dra bort paren utan märkta kort från alla par.</p><div class=\"facit-matte\">\\[\\binom{44}{2}-\\binom{40}{2}=946-780=166\\]</div></li><li><p class=\"facit-rubrik\">Räkna de gynnsamma urvalen</p><div class=\"facit-matte\">\\[\\binom42=6\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{6}{166}=\\frac{3}{83}\\approx0{,}0361\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{83}\\), cirka 3,61 %.</p></div>",
     "id": "1.433",
     "miniräknare": true,
     "geogebra": false,
@@ -7313,7 +7313,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Villkoret skapar ett nytt utfallsrum. Räkna först hur många utfall som uppfyller villkoret och därefter hur många av dessa som också uppfyller det som efterfrågas.</p>",
+    "ledtrad": "<p>Vilka par är möjliga när man vet att minst ett kort är märkt? Hur många av dem har två märkta kort?</p>",
     "traningsniva": 5
   },
   {
@@ -7324,7 +7324,7 @@ window.BANKMATF1 = [
     "poang": "0/3/0",
     "t": "<p>En låda innehåller 8 röda, 6 blå och 4 gröna kulor. Fem kulor dras samtidigt utan återläggning.</p><p>Bestäm sannolikheten att exakt två av kulorna är röda och att minst en av de övriga tre är grön.</p>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Totalt finns \\(\\binom{18}{5}\\) möjliga femgrupper. Välj först exakt två röda: \\(\\binom{8}{2}\\). Bland de tre återstående ska minst en vara grön. Från de 10 icke-röda kulorna finns totalt \\(\\binom{10}{3}\\) val, men \\(\\binom63\\) av dem innehåller bara blå kulor.</p><div class=\"facit-matte\">\\[P=\\frac{\\binom{8}{2}\\left(\\binom{10}{3}-\\binom63\\right)}{\\binom{18}{5}}=\\frac{28(120-20)}{8568}=\\frac{350}{1071}\\approx\\mathbf{0{,}327}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{50}{153}\\) ≈ \\(0{,}3268\\) ≈ \\(32{,}7\\,\\%\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{18}{5}=8568\\]</div></li><li><p class=\"facit-rubrik\">Välj två röda kulor</p><div class=\"facit-matte\">\\[\\binom82=28\\]</div></li><li><p class=\"facit-rubrik\">Välj de tre övriga så att minst en är grön</p><p>Dra bort valen med bara blå kulor från alla val bland de 10 kulor som inte är röda.</p><div class=\"facit-matte\">\\[\\binom{10}{3}-\\binom63=120-20=100\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{28\\cdot100}{8568}=\\frac{2800}{8568}=\\frac{50}{153}\\approx0{,}327\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{50}{153}\\), cirka 32,7 %.</p></div>",
     "id": "1.50",
     "miniräknare": true,
     "geogebra": false,
@@ -7340,7 +7340,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Dela upp händelsen i disjunkta fall eller använd ett komplement inom det givna villkoret. Addera först när fallen inte överlappar.</p>",
+    "ledtrad": "<p>Hur kan de tre kulorna som inte är röda väljas? Vilka av de valen saknar grön kula?</p>",
     "traningsniva": 4
   },
   {
@@ -7351,7 +7351,7 @@ window.BANKMATF1 = [
     "poang": "0/3/0",
     "t": "<p>En påse innehåller 5 röda och 7 gröna kulor. Du drar 4 kulor slumpmässigt. Kulorna läggs inte tillbaka mellan dragen.</p><p>Hur stor är sannolikheten att minst 2 av kulorna är röda? Visa hur du räknar de olika fallen.</p>",
     "kgInstruktion": "Svara med bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2\"><p>Minst två röda innebär exakt två, tre eller fyra röda. Välj de röda och de gröna i varje fall. Fallen överlappar inte, så antalen kan adderas. Dividera med alla möjliga urval av fyra kulor.</p><div class=\"facit-matte\">\\[\\begin{aligned}N_2&=\\binom52\\binom72=210\\\\N_3&=\\binom53\\binom71=70\\\\N_4&=\\binom54=5\\\\P&=\\frac{210+70+5}{495}=\\frac{19}{33}\\end{aligned}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 19/33 ≈ 0,576 ≈ 57,6 %.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{12}{4}=495\\]</div></li><li><p class=\"facit-rubrik\">Dela upp i fall efter antalet röda kulor</p><div class=\"facit-matte\">\\[\\text{2 röda:}\\quad\\binom52\\binom72=10\\cdot21=210\\]</div><div class=\"facit-matte\">\\[\\text{3 röda:}\\quad\\binom53\\binom71=10\\cdot7=70\\]</div><div class=\"facit-matte\">\\[\\text{4 röda:}\\quad\\binom54=5\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{210+70+5}{495}=\\frac{285}{495}=\\frac{19}{33}\\approx0{,}576\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{19}{33}\\), cirka 57,6 %.</p></div>",
     "id": "1.435",
     "miniräknare": true,
     "geogebra": false,
@@ -7366,7 +7366,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Dela upp efter hur många röda kulor som kan finnas bland de fyra.</p>",
+    "ledtrad": "<p>Vilka antal röda kulor räknas som ”minst 2”? Hur många urval finns det i varje fall?</p>",
     "traningsniva": 4,
     "manuellKomplettering": true
   },
@@ -7378,7 +7378,7 @@ window.BANKMATF1 = [
     "poang": "1/0/0",
     "t": "<p>Fyra personer väljs slumpmässigt ur en grupp med 10 personer. Hur stor är sannolikheten att två bestämda personer, A och B, båda blir valda?</p>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Alla fyrgrupper är lika sannolika. Totalt finns \\(\\binom{10}{4}=210\\) grupper. Om A och B måste vara med återstår två platser bland de övriga 8:</p><div class=\"facit-matte\">\\[\\binom{8}{2}=28\\]</div><div class=\"facit-matte\">\\[P=\\frac{28}{210}=\\mathbf{\\frac{2}{15}}\\approx0{,}133\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{2}{15}\\) ≈ \\(0{,}1333\\) ≈ \\(13{,}3\\,\\%\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{10}{4}=210\\]</div></li><li><p class=\"facit-rubrik\">Räkna de gynnsamma urvalen</p><p>A och B är med. De två andra väljs bland 8 personer.</p><div class=\"facit-matte\">\\[\\binom82=28\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{28}{210}=\\frac{2}{15}\\approx0{,}133\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{2}{15}\\), cirka 13,3 %.</p></div>",
     "id": "1.102",
     "miniräknare": true,
     "geogebra": false,
@@ -7392,7 +7392,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Sannolikheten är antalet gynnsamma urval delat med antalet möjliga urval. Räkna båda med \\(\\binom nk\\). Om A och B båda väljs ska bara två till väljas bland de övriga åtta.</p>",
+    "ledtrad": "<p>Hur många grupper finns det totalt? Hur många platser är kvar när A och B redan är med?</p>",
     "traningsniva": 2
   },
   {
@@ -7403,7 +7403,7 @@ window.BANKMATF1 = [
     "poang": "0/2/0",
     "t": "<span class=\"fig\"><svg height=\"235\" width=\"430\" viewBox=\"0 0 430 235\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Låda med tolv komponenter varav tre markerade som defekta\">\n<rect width=\"430\" height=\"235\" fill=\"white\"/>\n<rect x=\"55\" y=\"30\" width=\"320\" height=\"165\" rx=\"8\" fill=\"none\" stroke=\"#333\" stroke-width=\"2.5\"/>\n<g stroke=\"#333\" stroke-width=\"1.8\">\n<circle cx=\"100\" cy=\"70\" r=\"15\" fill=\"#aaa\"/><circle cx=\"175\" cy=\"70\" r=\"15\" fill=\"#aaa\"/><circle cx=\"250\" cy=\"70\" r=\"15\" fill=\"#aaa\"/><circle cx=\"325\" cy=\"70\" r=\"15\" fill=\"white\"/>\n<circle cx=\"100\" cy=\"120\" r=\"15\" fill=\"white\"/><circle cx=\"175\" cy=\"120\" r=\"15\" fill=\"white\"/><circle cx=\"250\" cy=\"120\" r=\"15\" fill=\"white\"/><circle cx=\"325\" cy=\"120\" r=\"15\" fill=\"white\"/>\n<circle cx=\"100\" cy=\"170\" r=\"15\" fill=\"white\"/><circle cx=\"175\" cy=\"170\" r=\"15\" fill=\"white\"/><circle cx=\"250\" cy=\"170\" r=\"15\" fill=\"white\"/><circle cx=\"325\" cy=\"170\" r=\"15\" fill=\"white\"/>\n</g>\n<text x=\"80\" y=\"220\" font-size=\"14\">3 markerade komponenter är defekta</text>\n</svg></span><p>En låda innehåller 12 komponenter, varav 3 är defekta. Fyra komponenter väljs slumpmässigt utan återläggning.</p><p>Bestäm sannolikheten att exakt en av de valda komponenterna är defekt.</p>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Totalt finns \\(\\binom{12}{4}\\) lika sannolika fyrgrupper. För ett gynnsamt urval väljs 1 av de 3 defekta och 3 av de 9 fungerande:</p><div class=\"facit-matte\">\\[P=\\frac{\\binom{3}{1}\\binom93}{\\binom{12}{4}}=\\frac{3\\cdot84}{495}=\\mathbf{\\frac{28}{55}}\\approx0{,}509\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{28}{55}\\) ≈ \\(0{,}5091\\) ≈ \\(50{,}9\\,\\%\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{12}{4}=495\\]</div></li><li><p class=\"facit-rubrik\">Räkna de gynnsamma urvalen</p><p>Välj 1 av 3 defekta och 3 av 9 hela.</p><div class=\"facit-matte\">\\[\\binom31\\binom93=3\\cdot84=252\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{252}{495}=\\frac{28}{55}\\approx0{,}509\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{28}{55}\\), cirka 50,9 %.</p></div>",
     "id": "1.103",
     "miniräknare": true,
     "geogebra": false,
@@ -7416,7 +7416,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Sannolikheten är antalet gynnsamma urval delat med antalet möjliga urval. Räkna båda med \\(\\binom nk\\). Exakt en defekt betyder 1 av 3 defekta och 3 av 9 hela.</p>",
+    "ledtrad": "<p>Hur många defekta och hur många hela komponenter ska väljas?</p>",
     "traningsniva": 3
   },
   {
@@ -7427,7 +7427,7 @@ window.BANKMATF1 = [
     "poang": "0/2/0",
     "t": "<p>En jury med 7 personer väljs slumpmässigt bland 9 vuxna och 5 ungdomar. Bestäm sannolikheten att juryn innehåller exakt 2 ungdomar.</p>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Totalt finns \\(\\binom{14}{7}\\) juryer. För exakt 2 ungdomar väljs 2 av de 5 ungdomarna och 5 av de 9 vuxna:</p><div class=\"facit-matte\">\\[P=\\frac{\\binom{5}{2}\\binom95}{\\binom{14}{7}}=\\frac{1260}{3432}=\\mathbf{\\frac{105}{286}}\\approx0{,}367\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{105}{286}\\) ≈ \\(0{,}3671\\) ≈ \\(36{,}7\\,\\%\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{14}{7}=3432\\]</div></li><li><p class=\"facit-rubrik\">Räkna de gynnsamma urvalen</p><p>Välj 2 av 5 ungdomar och 5 av 9 vuxna.</p><div class=\"facit-matte\">\\[\\binom52\\binom95=10\\cdot126=1260\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{1260}{3432}=\\frac{105}{286}\\approx0{,}367\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{105}{286}\\), cirka 36,7 %.</p></div>",
     "id": "1.104",
     "miniräknare": true,
     "geogebra": false,
@@ -7440,7 +7440,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Sannolikheten är antalet gynnsamma urval delat med antalet möjliga urval. Räkna båda med \\(\\binom nk\\).</p>",
+    "ledtrad": "<p>Hur många ungdomar och hur många vuxna ska väljas?</p>",
     "traningsniva": 3
   },
   {
@@ -7451,7 +7451,7 @@ window.BANKMATF1 = [
     "poang": "0/2/0",
     "t": "<p>Fem kort dras slumpmässigt ur en vanlig kortlek med 52 kort. Bestäm sannolikheten att exakt två av korten är hjärter.</p>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Totalt finns \\(\\binom{52}{5}\\) femkortshänder. För exakt två hjärter väljs 2 av de 13 hjärterkorten och 3 av de 39 övriga:</p><div class=\"facit-matte\">\\[P=\\frac{\\binom{13}{2}\\binom{39}{3}}{\\binom{52}{5}}\\approx\\mathbf{0{,}274}\\]</div><p>Det är ungefär <strong>27,4 %</strong>.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{9139}{33320}\\) ≈ \\(0{,}2743\\) ≈ \\(27{,}4\\,\\%\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{52}{5}=2\\,598\\,960\\]</div></li><li><p class=\"facit-rubrik\">Räkna de gynnsamma urvalen</p><p>Välj 2 av 13 hjärter och 3 av 39 övriga kort.</p><div class=\"facit-matte\">\\[\\binom{13}{2}\\binom{39}{3}=78\\cdot9139=712\\,842\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{712\\,842}{2\\,598\\,960}\\approx0{,}274\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 27,4 %.</p></div>",
     "id": "1.105",
     "miniräknare": true,
     "geogebra": false,
@@ -7464,7 +7464,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Sannolikheten är antalet gynnsamma urval delat med antalet möjliga urval. Räkna båda med \\(\\binom nk\\).</p>",
+    "ledtrad": "<p>Hur många hjärter och hur många andra kort finns det i leken? Hur många av varje ska väljas?</p>",
     "traningsniva": 3
   },
   {
@@ -7475,7 +7475,7 @@ window.BANKMATF1 = [
     "poang": "0/1/2",
     "t": "<p>Fem personer väljs slumpmässigt bland 7 personer från grupp A och 6 från grupp B. Givet att den valda gruppen innehåller minst 2 personer från grupp B, bestäm sannolikheten att den innehåller exakt 3 personer från grupp B.</p>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Viktigt:</strong> Eftersom sannolikheten är villkorad ska nämnaren bara innehålla grupper som uppfyller villkoret ”minst 2 från B”. Exakt 3 från B: \\[\\binom63\\binom72=420.\\] Villkoret tillåter 2, 3, 4 eller 5 från B:</p><div class=\"facit-matte\">\\[N=\\binom62\\binom73+\\binom63\\binom72+\\binom{6}{4}\\binom71+\\binom65\\binom70=1056\\]</div><div class=\"facit-matte\">\\[P=\\frac{420}{1056}=\\mathbf{\\frac{35}{88}}\\approx0{,}398\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{35}{88}\\) ≈ \\(0{,}3977\\) ≈ \\(39{,}8\\,\\%\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Villkoret begränsar vilka urval som är möjliga</p><p>Gruppen har 2, 3, 4 eller 5 personer från B.</p><div class=\"facit-matte\">\\[\\text{2 från B:}\\quad\\binom62\\binom73=15\\cdot35=525\\]</div><div class=\"facit-matte\">\\[\\text{3 från B:}\\quad\\binom63\\binom72=20\\cdot21=420\\]</div><div class=\"facit-matte\">\\[\\text{4 från B:}\\quad\\binom64\\binom71=15\\cdot7=105\\]</div><div class=\"facit-matte\">\\[\\text{5 från B:}\\quad\\binom65=6\\]</div><div class=\"facit-matte\">\\[525+420+105+6=1056\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{420}{1056}=\\frac{35}{88}\\approx0{,}398\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{35}{88}\\), cirka 39,8 %.</p></div>",
     "id": "1.106",
     "miniräknare": true,
     "geogebra": false,
@@ -7490,7 +7490,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Villkoret skapar ett nytt utfallsrum. Räkna först hur många utfall som uppfyller villkoret och därefter hur många av dessa som också uppfyller det som efterfrågas.</p>",
+    "ledtrad": "<p>Vilka grupper är möjliga när man vet att minst 2 kommer från B? Hur många av dem har exakt 3 från B?</p>",
     "traningsniva": 5
   },
   {
@@ -7501,7 +7501,7 @@ window.BANKMATF1 = [
     "poang": "0/2/0",
     "t": "<p>Fem uppgifter väljs slumpmässigt ur 8 algebrauppgifter och 6 kombinatorikuppgifter. Bestäm sannolikheten att minst en kombinatorikuppgift väljs.</p>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Komplementmetod:</strong> Räkna sannolikheten för motsatsen: att alla fem är algebrauppgifter.</p><div class=\"facit-matte\">\\[P=1-\\frac{\\binom85}{\\binom{14}{5}}=1-\\frac{56}{2002}=\\mathbf{\\frac{973}{1001}}\\approx0{,}972\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{139}{143}\\) ≈ \\(0{,}972\\) = \\(97{,}2\\,\\%\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><div class=\"facit-matte\">\\[P(\\text{minst en})=1-P(\\text{ingen})\\]</div></li><li><p class=\"facit-rubrik\">Räkna urvalen med bara algebrauppgifter</p><div class=\"facit-matte\">\\[\\binom85=56\\]</div><div class=\"facit-matte\">\\[\\binom{14}{5}=2002\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P=1-\\frac{56}{2002}=\\frac{139}{143}\\approx0{,}972\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{139}{143}\\), cirka 97,2 %.</p></div>",
     "id": "1.107",
     "miniräknare": true,
     "geogebra": false,
@@ -7516,7 +7516,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>För ”minst en” är komplementet ofta enklast: räkna sannolikheten för ingen och använd \\(1-P(\\text{ingen})\\).</p>",
+    "ledtrad": "<p>Vad är motsatsen till ”minst en kombinatorikuppgift”?</p>",
     "traningsniva": 3
   },
   {
@@ -7527,7 +7527,7 @@ window.BANKMATF1 = [
     "poang": "0/2/0",
     "t": "<p>Åtta personer ställer sig slumpmässigt på led. Bestäm sannolikheten att två bestämda personer, A och B, hamnar bredvid varandra.</p>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Totalt finns \\(8!\\) ordningar. Om A och B står bredvid varandra behandlas de som ett block: \\(7!\\) ordningar av blocket och de sex andra, och 2 ordningar inom blocket.</p><div class=\"facit-matte\">\\[P=\\frac{2\\cdot7!}{8!}=\\mathbf{\\frac14}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{4}\\) = \\(0{,}25\\) = \\(25\\,\\%\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla ordningar</p><div class=\"facit-matte\">\\[8!\\]</div></li><li><p class=\"facit-rubrik\">Behandla dem som hör ihop som ett block</p><p>Blocket och de 6 andra kan ordnas på \\(7!\\) sätt. A och B kan stå på 2 sätt i blocket.</p><div class=\"facit-matte\">\\[2\\cdot7!\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma ordningar med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{2\\cdot7!}{8!}=\\frac28=\\frac14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac14\\), alltså 25 %.</p></div>",
     "id": "1.108",
     "miniräknare": true,
     "geogebra": false,
@@ -7541,7 +7541,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Räkna ordningar där de två bestämda personerna behandlas som ett block och dividera med antalet möjliga ordningar.</p>",
+    "ledtrad": "<p>Hur många ordningar finns det om A och B räknas som ett block? Hur kan de två stå inom blocket?</p>",
     "traningsniva": 3
   },
   {
@@ -7552,7 +7552,7 @@ window.BANKMATF1 = [
     "poang": "0/2/0",
     "t": "<p>I ett lotteri väljer en spelare 6 olika nummer av 30. Sex vinnarnummer dras slumpmässigt. Bestäm sannolikheten att spelaren får exakt 4 rätt.</p>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Totalt finns \\(\\binom{30}{6}\\) möjliga vinnarrader. För exakt 4 rätt väljs 4 av spelarens 6 nummer och 2 av de 24 nummer spelaren inte valde:</p><div class=\"facit-matte\">\\[P=\\frac{\\binom{6}{4}\\binom{24}{2}}{\\binom{30}{6}}\\approx\\mathbf{0{,}00697}\\]</div><p>Det motsvarar ungefär <strong>0,697 %</strong>.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{92}{13195}\\) ≈ \\(0{,}006972\\) = \\(0{,}6972\\,\\%\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{30}{6}=593\\,775\\]</div></li><li><p class=\"facit-rubrik\">Räkna de gynnsamma urvalen</p><p>Fyra vinnarnummer finns bland spelarens 6. De två andra finns bland de 24 som spelaren inte har valt.</p><div class=\"facit-matte\">\\[\\binom64\\binom{24}{2}=15\\cdot276=4140\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{4140}{593\\,775}=\\frac{92}{13\\,195}\\approx0{,}00697\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{92}{13\\,195}\\), cirka 0,697 %.</p></div>",
     "id": "1.109",
     "miniräknare": true,
     "geogebra": false,
@@ -7565,7 +7565,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Sannolikheten är antalet gynnsamma urval delat med antalet möjliga urval. Räkna båda med \\(\\binom nk\\). Exakt 4 rätt betyder 4 av de 6 vinnarnumren och 2 av de 24 övriga.</p>",
+    "ledtrad": "<p>Hur många av spelarens nummer ska vara rätt? Varifrån kommer de andra vinnarnumren?</p>",
     "traningsniva": 4
   },
   {
@@ -7576,7 +7576,7 @@ window.BANKMATF1 = [
     "poang": "0/2/0",
     "t": "<p>En urna innehåller 10 röda och 12 blå kulor. Tre kulor dras utan återläggning.</p><p>Bestäm sannolikheten att båda färgerna förekommer.</p>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>De gynnsamma fallen är två röda och en blå eller en röd och två blå:</p><div class=\"facit-matte\">\\[P=\\frac{\\binom{10}2\\binom{12}1+\\binom{10}1\\binom{12}2}{\\binom{22}3}\\approx 0{,}77922\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{60}{77}\\) ≈ \\(0{,}7792\\) ≈ \\(77{,}9\\,\\%\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><p>Motsatsen är att alla tre kulorna har samma färg.</p><div class=\"facit-matte\">\\[\\text{3 röda:}\\quad\\binom{10}{3}=120\\]</div><div class=\"facit-matte\">\\[\\text{3 blå:}\\quad\\binom{12}{3}=220\\]</div></li><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{22}{3}=1540\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P=1-\\frac{120+220}{1540}=\\frac{1200}{1540}=\\frac{60}{77}\\approx0{,}779\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{60}{77}\\), cirka 77,9 %.</p></div>",
     "id": "1.444",
     "miniräknare": true,
     "geogebra": false,
@@ -7590,7 +7590,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Använd komplementet: P(båda färgerna) = 1 − P(bara en färg). Räkna sannolikheten för bara röda och bara blå.</p>",
+    "ledtrad": "<p>Vad är motsatsen till att båda färgerna förekommer?</p>",
     "traningsniva": 3
   },
   {
@@ -7601,7 +7601,7 @@ window.BANKMATF1 = [
     "poang": "0/2/0",
     "t": "<p>Fem produkter väljs slumpmässigt ur ett parti med 15 produkter, varav 4 är premiumprodukter. Bestäm sannolikheten att minst 2 premiumprodukter väljs.</p>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Totalt finns \\(\\binom{15}{5}\\) femgrupper. ”Minst 2” innebär 2, 3 eller 4 premiumprodukter:</p><div class=\"facit-matte\">\\[N=\\binom42\\binom{11}{3}+\\binom43\\binom{11}{2}+\\binom44\\binom{11}{1}=1221\\]</div><div class=\"facit-matte\">\\[P=\\frac{1221}{\\binom{15}{5}}=\\frac{1221}{3003}\\approx\\mathbf{0{,}407}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{37}{91}\\) ≈ \\(0{,}4066\\) ≈ \\(40{,}7\\,\\%\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{15}{5}=3003\\]</div></li><li><p class=\"facit-rubrik\">Dela upp i fall efter antalet premiumprodukter</p><div class=\"facit-matte\">\\[\\text{2 st:}\\quad\\binom42\\binom{11}{3}=6\\cdot165=990\\]</div><div class=\"facit-matte\">\\[\\text{3 st:}\\quad\\binom43\\binom{11}{2}=4\\cdot55=220\\]</div><div class=\"facit-matte\">\\[\\text{4 st:}\\quad\\binom44\\binom{11}{1}=11\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{990+220+11}{3003}=\\frac{1221}{3003}=\\frac{37}{91}\\approx0{,}407\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{37}{91}\\), cirka 40,7 %.</p></div>",
     "id": "1.110",
     "miniräknare": true,
     "geogebra": false,
@@ -7617,7 +7617,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Dela upp händelsen i disjunkta fall eller använd ett komplement inom det givna villkoret. Addera först när fallen inte överlappar.</p>",
+    "ledtrad": "<p>Vilka antal premiumprodukter räknas som ”minst 2”? Hur många urval finns det i varje fall?</p>",
     "traningsniva": 4
   },
   {
@@ -7629,7 +7629,7 @@ window.BANKMATF1 = [
     "id": "1.128",
     "t": "<p>I en påse finns 5 röda och 3 blå kulor. Du drar två kulor slumpmässigt utan att lägga tillbaka den första.</p><p>Hur stor är sannolikheten att båda är röda?</p>",
     "kgInstruktion": "Svara med bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2\"><p>Första kulan är röd med sannolikheten 5/8. Efter en röd kula finns fyra röda bland de sju kvarvarande kulorna.</p><div class=\"facit-matte\">\\[P=\\frac58\\cdot\\frac47=\\frac5{14}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 5/14 ≈ 0,357 ≈ 35,7 %. </p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beroende händelser: sannolikheten ändras efter varje dragning</p><p>Först är 5 av 8 kulor röda. Efter en röd kula är 4 av 7 röda.</p></li><li><p class=\"facit-rubrik\">Multiplicera längs grenen</p><div class=\"facit-matte\">\\[P=\\frac58\\cdot\\frac47=\\frac{20}{56}=\\frac{5}{14}\\approx0{,}357\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{14}\\), cirka 35,7 %.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Kombinatorisk sannolikhet",
@@ -7641,7 +7641,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Sannolikheten är antalet gynnsamma urval delat med antalet möjliga urval. Räkna båda med \\(\\binom nk\\).</p>",
+    "ledtrad": "<p>Hur många röda kulor och hur många kulor totalt finns kvar efter det första draget?</p>",
     "traningsniva": 2
   },
   {
@@ -7709,7 +7709,7 @@ window.BANKMATF1 = [
     "poang": "0/3/0",
     "t": "<p>En grupp har 22 personer. Fem av dem har gått en viss utbildning. Sex personer väljs slumpmässigt.</p><p>Hur stor är sannolikheten att minst tre av de valda har gått utbildningen?</p>",
     "kgInstruktion": "Svara med bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2\"><p>Räkna fallen med tre, fyra eller fem utbildade. Fyll de återstående platserna med personer bland de 17 andra. Dividera summan med alla möjliga sexgrupper.</p><div class=\"facit-matte\">\\[\\begin{aligned}N_3&=\\binom53\\binom{17}3=6800\\\\N_4&=\\binom54\\binom{17}2=680\\\\N_5&=\\binom55\\binom{17}1=17\\\\P&=\\frac{6800+680+17}{74613}=\\frac{21}{209}\\end{aligned}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 21/209 ≈ 0,1005 ≈ 10,05 %. </p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{22}{6}=74\\,613\\]</div></li><li><p class=\"facit-rubrik\">Dela upp i fall efter antalet med utbildningen</p><div class=\"facit-matte\">\\[\\text{3 st:}\\quad\\binom53\\binom{17}{3}=10\\cdot680=6800\\]</div><div class=\"facit-matte\">\\[\\text{4 st:}\\quad\\binom54\\binom{17}{2}=5\\cdot136=680\\]</div><div class=\"facit-matte\">\\[\\text{5 st:}\\quad\\binom55\\binom{17}{1}=17\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{6800+680+17}{74\\,613}=\\frac{7497}{74\\,613}=\\frac{21}{209}\\approx0{,}100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{21}{209}\\), cirka 10,0 %.</p></div>",
     "id": "1.448",
     "miniräknare": true,
     "geogebra": false,
@@ -7724,7 +7724,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Räkna tre, fyra och fem utbildade var för sig. Fallen kan inte inträffa samtidigt.</p>",
+    "ledtrad": "<p>Vilka antal räknas som ”minst tre”? Hur många av de valda saknar utbildningen i varje fall?</p>",
     "traningsniva": 4
   },
   {
@@ -7735,7 +7735,7 @@ window.BANKMATF1 = [
     "poang": "1/1/0",
     "t": "<p>En låda innehåller 6 vita och 4 svarta kulor. Tre kulor dras samtidigt. Bestäm sannolikheten att exakt en är svart.</p>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Gynnsamma val: välj 1 svart av 4 och 2 vita av 6. Totalt väljs 3 av 10:</p><div class=\"facit-matte\">\\[P=\\frac{\\binom41\\binom62}{\\binom{10}{3}}=\\frac{60}{120}=\\frac12\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\) = \\(0{,}5\\) = \\(50\\,\\%\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{10}{3}=120\\]</div></li><li><p class=\"facit-rubrik\">Räkna de gynnsamma urvalen</p><p>Välj 1 av 4 svarta och 2 av 6 vita.</p><div class=\"facit-matte\">\\[\\binom41\\binom62=4\\cdot15=60\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{60}{120}=\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac12\\), alltså 50 %.</p></div>",
     "id": "1.159",
     "miniräknare": true,
     "geogebra": false,
@@ -7749,7 +7749,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Sannolikheten är antalet gynnsamma urval delat med antalet möjliga urval. Räkna båda med \\(\\binom nk\\).</p>",
+    "ledtrad": "<p>Hur många svarta och hur många vita kulor ska väljas?</p>",
     "traningsniva": 3
   },
   {
@@ -7760,7 +7760,7 @@ window.BANKMATF1 = [
     "poang": "0/2/0",
     "t": "<p>Fyra kort dras ur en vanlig kortlek. Bestäm sannolikheten att minst ett kort är ett ess.</p>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Det är enklare att använda komplementet: inga ess. Det finns 48 icke-ess.</p><div class=\"facit-matte\">\\[P(\\text{minst ett ess})=1-\\frac{\\binom{48}{4}}{\\binom{52}{4}}\\approx0{,}281\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{15229}{54145}\\) ≈ \\(0{,}2813\\) ≈ \\(28{,}1\\,\\%\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><div class=\"facit-matte\">\\[P(\\text{minst ett ess})=1-P(\\text{inget ess})\\]</div></li><li><p class=\"facit-rubrik\">Räkna urvalen utan ess</p><p>Det finns 48 kort som inte är ess.</p><div class=\"facit-matte\">\\[\\binom{48}{4}=194\\,580\\]</div><div class=\"facit-matte\">\\[\\binom{52}{4}=270\\,725\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P=1-\\frac{194\\,580}{270\\,725}\\approx0{,}281\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 28,1 %.</p></div>",
     "id": "1.160",
     "miniräknare": true,
     "geogebra": false,
@@ -7775,7 +7775,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>För ”minst en” är komplementet ofta enklast: räkna sannolikheten för ingen och använd \\(1-P(\\text{ingen})\\).</p>",
+    "ledtrad": "<p>Vad är motsatsen till ”minst ett ess”? Hur många kort i leken är inte ess?</p>",
     "traningsniva": 3
   },
   {
@@ -7786,7 +7786,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "t": "<p>Två olika tal väljs slumpmässigt ur \\(\\{1,2,\\ldots,10\\}\\). Vad är sannolikheten att båda talen är jämna?</p>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Det finns \\(\\binom{10}{2}=45\\) möjliga par. Fem av talen är jämna, så gynnsamma par är</p><div class=\"facit-matte\">\\[\\binom52=10\\]</div><div class=\"facit-matte\">\\[P=\\frac{10}{45}=\\frac29\\]</div><p class=\"facit-svar\"><strong>Svar: \\(\\frac29\\).</strong></p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{2}{9}\\) ≈ \\(0{,}2222\\) ≈ \\(22{,}2\\,\\%\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{10}{2}=45\\]</div></li><li><p class=\"facit-rubrik\">Räkna de gynnsamma urvalen</p><p>Fem av talen är jämna: 2, 4, 6, 8 och 10.</p><div class=\"facit-matte\">\\[\\binom52=10\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{10}{45}=\\frac29\\approx0{,}222\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac29\\), cirka 22,2 %.</p></div>",
     "id": "1.197",
     "miniräknare": true,
     "geogebra": false,
@@ -7799,7 +7799,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Sannolikheten är antalet gynnsamma urval delat med antalet möjliga urval. Räkna båda med \\(\\binom nk\\).</p>",
+    "ledtrad": "<p>Hur många av talen är jämna? På hur många sätt kan två av dem väljas?</p>",
     "traningsniva": 2
   },
   {
@@ -7810,7 +7810,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "t": "<p>I en klass finns 8 flickor och 12 pojkar. Två elever väljs slumpmässigt.</p><p>Vad är sannolikheten att båda är flickor?</p>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Alla par:</p><div class=\"facit-matte\">\\[\\binom{20}{2}=190\\]</div><p>Gynnsamma par:</p><div class=\"facit-matte\">\\[\\binom82=28\\]</div><div class=\"facit-matte\">\\[P=\\frac{28}{190}=\\frac{14}{95}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{14}{95}\\) ≈ \\(0{,}1474\\) ≈ \\(14{,}7\\,\\%\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><p>Klassen har 20 elever.</p><div class=\"facit-matte\">\\[\\binom{20}{2}=190\\]</div></li><li><p class=\"facit-rubrik\">Räkna de gynnsamma urvalen</p><div class=\"facit-matte\">\\[\\binom82=28\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{28}{190}=\\frac{14}{95}\\approx0{,}147\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{14}{95}\\), cirka 14,7 %.</p></div>",
     "id": "1.198",
     "miniräknare": true,
     "geogebra": false,
@@ -7823,7 +7823,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Sannolikheten är antalet gynnsamma urval delat med antalet möjliga urval. Räkna båda med \\(\\binom nk\\).</p>",
+    "ledtrad": "<p>På hur många sätt kan två elever väljas? Hur många av valen består av två flickor?</p>",
     "traningsniva": 2
   },
   {
@@ -7834,7 +7834,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "t": "<p>En påse innehåller 6 röda och 4 blå kulor. Tre kulor väljs utan återläggning.</p><p>Vad är sannolikheten att alla tre är röda?</p>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Alla möjliga tregrupper:</p><div class=\"facit-matte\">\\[\\binom{10}{3}=120\\]</div><p>Tre röda kan väljas på \\(\\binom63=20\\) sätt.</p><div class=\"facit-matte\">\\[P=\\frac{20}{120}=\\frac16\\]</div><p class=\"facit-svar\"><strong>Svar: \\(\\frac16\\).</strong></p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{6}\\) ≈ \\(0{,}1667\\) ≈ \\(16{,}7\\,\\%\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{10}{3}=120\\]</div></li><li><p class=\"facit-rubrik\">Räkna de gynnsamma urvalen</p><div class=\"facit-matte\">\\[\\binom63=20\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{20}{120}=\\frac16\\approx0{,}167\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac16\\), cirka 16,7 %.</p></div>",
     "id": "1.199",
     "miniräknare": true,
     "geogebra": false,
@@ -7847,7 +7847,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Sannolikheten är antalet gynnsamma urval delat med antalet möjliga urval. Räkna båda med \\(\\binom nk\\).</p>",
+    "ledtrad": "<p>På hur många sätt kan tre kulor väljas? Hur många av valen består av tre röda?</p>",
     "traningsniva": 2
   },
   {
@@ -7858,7 +7858,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "t": "<p>En grupp med 3 personer väljs slumpmässigt bland 10 personer.</p><p>Hur stor är sannolikheten att Alex blir vald?</p>",
     "kgInstruktion": "Svara med bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2\"><p>Alla tio har samma chans att bli valda. Tre av dem får plats i gruppen, så varje persons chans är 3 av 10.</p><div class=\"facit-matte\">\\[P=\\frac3{10}=0{,}30\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 3/10 = 0,30 = 30 %. </p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alla har lika stor chans</p><p>Tre av de tio personerna får plats i gruppen.</p><div class=\"facit-matte\">\\[P=\\frac{3}{10}=0{,}30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{10}\\), alltså 30 %.</p></div>",
     "id": "1.200",
     "miniräknare": true,
     "geogebra": false,
@@ -7871,7 +7871,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Sannolikheten är antalet gynnsamma urval delat med antalet möjliga urval. Räkna båda med \\(\\binom nk\\). Om Alex väljs ska två till väljas bland de övriga nio.</p>",
+    "ledtrad": "<p>Har någon person större chans än de andra? Hur många av de 10 får plats?</p>",
     "traningsniva": 1
   },
   {
@@ -7882,7 +7882,7 @@ window.BANKMATF1 = [
     "poang": "0/2/0",
     "t": "<p>En låda innehåller 5 röda och 7 blå komponenter. Fyra komponenter väljs slumpmässigt utan återläggning.</p><p>Vad är sannolikheten att exakt två är röda?</p>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Alla fyrgrupper:</p><div class=\"facit-matte\">\\[\\binom{12}{4}=495\\]</div><p>För exakt två röda väljer vi 2 av 5 röda och 2 av 7 blå:</p><div class=\"facit-matte\">\\[\\binom52\\binom72=10\\cdot21=210\\]</div><div class=\"facit-matte\">\\[P=\\frac{210}{495}=\\frac{14}{33}\\]</div><p class=\"facit-svar\"><strong>Svar: \\(\\frac{14}{33}\\approx42{,}4\\%\\).</strong></p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{14}{33}\\) ≈ \\(0{,}4242\\) ≈ \\(42{,}4\\,\\%\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{12}{4}=495\\]</div></li><li><p class=\"facit-rubrik\">Räkna de gynnsamma urvalen</p><p>Välj 2 av 5 röda och 2 av 7 blå.</p><div class=\"facit-matte\">\\[\\binom52\\binom72=10\\cdot21=210\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{210}{495}=\\frac{14}{33}\\approx0{,}424\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{14}{33}\\), cirka 42,4 %.</p></div>",
     "id": "1.201",
     "miniräknare": true,
     "geogebra": false,
@@ -7895,7 +7895,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Sannolikheten är antalet gynnsamma urval delat med antalet möjliga urval. Räkna båda med \\(\\binom nk\\).</p>",
+    "ledtrad": "<p>Hur många blå komponenter ska väljas om exakt två är röda?</p>",
     "traningsniva": 3
   },
   {
@@ -7906,7 +7906,7 @@ window.BANKMATF1 = [
     "poang": "0/2/0",
     "t": "<p>I ett parti med 20 produkter är 2 defekta. Tre produkter väljs slumpmässigt utan återläggning.</p><p>Bestäm sannolikheten att minst en av de valda produkterna är defekt.</p>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Det är enklast att använda komplementhändelsen ”ingen defekt”.</p><div class=\"facit-matte\">\\[P(\\text{ingen defekt})=\\frac{\\binom{18}{3}}{\\binom{20}{3}}=\\frac{816}{1140}\\]</div><p>Därför</p><div class=\"facit-matte\">\\[P(\\text{minst en defekt})=1-\\frac{816}{1140}=\\frac{324}{1140}=\\frac{27}{95}\\]</div><p class=\"facit-svar\"><strong>\\(\\frac{27}{95}\\approx28{,}4\\%\\).</strong></p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{27}{95}\\) ≈ \\(0{,}2842\\) ≈ \\(28{,}4\\,\\%\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><div class=\"facit-matte\">\\[P(\\text{minst en defekt})=1-P(\\text{ingen defekt})\\]</div></li><li><p class=\"facit-rubrik\">Räkna urvalen utan defekta produkter</p><p>Det finns 18 hela produkter.</p><div class=\"facit-matte\">\\[\\binom{18}{3}=816\\]</div><div class=\"facit-matte\">\\[\\binom{20}{3}=1140\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P=1-\\frac{816}{1140}=\\frac{324}{1140}=\\frac{27}{95}\\approx0{,}284\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{27}{95}\\), cirka 28,4 %.</p></div>",
     "id": "1.202",
     "miniräknare": true,
     "geogebra": false,
@@ -7921,7 +7921,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>För ”minst en” är komplementet ofta enklast: räkna sannolikheten för ingen och använd \\(1-P(\\text{ingen})\\).</p>",
+    "ledtrad": "<p>Vad är motsatsen till ”minst en defekt”? Hur många produkter är hela?</p>",
     "traningsniva": 3
   },
   {
@@ -7932,7 +7932,7 @@ window.BANKMATF1 = [
     "poang": "0/2/0",
     "t": "<p>En grupp består av 7 kvinnor och 5 män. Fyra personer väljs slumpmässigt.</p><p>Vad är sannolikheten att exakt en kvinna väljs?</p>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Alla fyrgrupper:</p><div class=\"facit-matte\">\\[\\binom{12}{4}=495\\]</div><p>Gynnsamt: välj 1 av 7 kvinnor och 3 av 5 män:</p><div class=\"facit-matte\">\\[\\binom71\\binom53=7\\cdot10=70\\]</div><div class=\"facit-matte\">\\[P=\\frac{70}{495}=\\frac{14}{99}\\]</div><p class=\"facit-svar\"><strong>\\(P\\approx14{,}1\\%\\).</strong></p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{14}{99}\\) ≈ \\(0{,}1414\\) ≈ \\(14{,}1\\,\\%\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{12}{4}=495\\]</div></li><li><p class=\"facit-rubrik\">Räkna de gynnsamma urvalen</p><p>Välj 1 av 7 kvinnor och 3 av 5 män.</p><div class=\"facit-matte\">\\[\\binom71\\binom53=7\\cdot10=70\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{70}{495}=\\frac{14}{99}\\approx0{,}141\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{14}{99}\\), cirka 14,1 %.</p></div>",
     "id": "1.203",
     "miniräknare": true,
     "geogebra": false,
@@ -7945,7 +7945,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Sannolikheten är antalet gynnsamma urval delat med antalet möjliga urval. Räkna båda med \\(\\binom nk\\).</p>",
+    "ledtrad": "<p>Hur många män ska väljas om exakt en kvinna är med?</p>",
     "traningsniva": 3
   },
   {
@@ -7956,7 +7956,7 @@ window.BANKMATF1 = [
     "poang": "0/3/0",
     "t": "<p>Av 12 böcker är 4 signerade. Fyra böcker väljs slumpmässigt.</p><p>Vad är sannolikheten att minst två signerade böcker väljs?</p>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Alla fyrgrupper:</p><div class=\"facit-matte\">\\[\\binom{12}{4}=495\\]</div><p>”Minst två” betyder exakt 2, exakt 3 eller exakt 4 signerade:</p><div class=\"facit-matte\">\\[\\binom42\\binom82+\\binom43\\binom81+\\binom44\\binom80\\]</div><div class=\"facit-matte\">\\[=6\\cdot28+4\\cdot8+1=201\\]</div><div class=\"facit-matte\">\\[P=\\frac{201}{495}=\\frac{67}{165}\\]</div><p class=\"facit-svar\"><strong>\\(P\\approx40{,}6\\%\\).</strong></p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{67}{165}\\) ≈ \\(0{,}4061\\) ≈ \\(40{,}6\\,\\%\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{12}{4}=495\\]</div></li><li><p class=\"facit-rubrik\">Dela upp i fall efter antalet signerade böcker</p><div class=\"facit-matte\">\\[\\text{2 st:}\\quad\\binom42\\binom82=6\\cdot28=168\\]</div><div class=\"facit-matte\">\\[\\text{3 st:}\\quad\\binom43\\binom81=4\\cdot8=32\\]</div><div class=\"facit-matte\">\\[\\text{4 st:}\\quad\\binom44=1\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{168+32+1}{495}=\\frac{201}{495}=\\frac{67}{165}\\approx0{,}406\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{67}{165}\\), cirka 40,6 %.</p></div>",
     "id": "1.204",
     "miniräknare": true,
     "geogebra": false,
@@ -7972,7 +7972,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Dela upp händelsen i disjunkta fall eller använd ett komplement inom det givna villkoret. Addera först när fallen inte överlappar.</p>",
+    "ledtrad": "<p>Vilka antal signerade böcker räknas som ”minst två”? Hur många urval finns det i varje fall?</p>",
     "traningsniva": 4
   },
   {
@@ -7983,7 +7983,7 @@ window.BANKMATF1 = [
     "typ": "kortkombination med exakt antal hjärter och kungar",
     "poang": "0/3/0",
     "t": "<p>Ur en vanlig kortlek med 52 kort väljs 5 kort utan hänsyn till ordning.</p><p>Hur många femkortshänder innehåller exakt 2 hjärter och exakt 1 kung?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Vi måste skilja på två fall eftersom hjärter kung både är hjärter och kung. <strong>Fall 1: hjärter kung är med.</strong> Välj ytterligare 1 hjärter bland de 12 hjärter som inte är kung och 3 kort bland de 36 kort som varken är hjärter eller kung:</p><div class=\"facit-matte\">\\[12\\binom{36}{3}=85\\,680\\]</div><p><strong>Fall 2: den enda kungen är inte hjärter kung.</strong> Välj 1 av de 3 kungarna utanför hjärter, 2 hjärter bland de 12 hjärter som inte är kung och 2 övriga kort bland de 36 kort som varken är hjärter eller kung:</p><div class=\"facit-matte\">\\[3\\binom{12}{2}\\binom{36}{2}=124\\,740\\]</div><p>Totalt</p><div class=\"facit-matte\">\\[85\\,680+124\\,740=210\\,420\\]</div><p class=\"facit-svar\"><strong>Svar: 210 420 händer.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp i fall efter om hjärter kung är med</p><p>36 kort är varken hjärter eller kung.</p></li><li><p class=\"facit-rubrik\">Fall 1: hjärter kung är med</p><p>Välj 1 hjärter till av de 12 andra och 3 av de 36 övriga korten.</p><div class=\"facit-matte\">\\[\\binom{12}{1}\\binom{36}{3}=12\\cdot7140=85\\,680\\]</div></li><li><p class=\"facit-rubrik\">Fall 2: hjärter kung är inte med</p><p>Välj 1 av de 3 andra kungarna, 2 av de 12 andra hjärterna och 2 av de 36 övriga korten.</p><div class=\"facit-matte\">\\[\\binom31\\binom{12}{2}\\binom{36}{2}=3\\cdot66\\cdot630=124\\,740\\]</div></li><li><p class=\"facit-rubrik\">Additionsprincipen: addera antalen när bara ett av fallen väljs</p><div class=\"facit-matte\">\\[85\\,680+124\\,740=210\\,420\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 210 420 händer.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Kombinatorisk sannolikhet",
@@ -7998,7 +7998,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Dela upp efter om hjärter kung är med eller inte, och räkna varje fall för sig.</p>",
+    "ledtrad": "<p>Vilket kort är både hjärter och kung? Vad ändras när det kortet är med?</p>",
     "traningsniva": 4
   },
   {
@@ -8010,7 +8010,7 @@ window.BANKMATF1 = [
     "poang": "0/3/0",
     "t": "<p>Fem kort dras slumpmässigt ur en vanlig kortlek med 52 kort.</p><p>Bestäm sannolikheten att handen innehåller minst ett ess och minst en kung.</p>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Totalt finns \\(\\binom{52}{5}\\) femkortshänder. Vi använder komplement och additionsprincipen. Från alla händer tar vi bort händer utan ess och händer utan kung, men då har händer utan både ess och kung tagits bort två gånger och måste läggas tillbaka:</p><div class=\"facit-matte\">\\[N=\\binom{52}{5}-2\\binom{48}{5}+\\binom{44}{5}=260\\,360\\]</div><p>Sannolikheten blir</p><div class=\"facit-matte\">\\[P=\\frac{260360}{\\binom{52}{5}}\\approx0{,}1002\\]</div><p class=\"facit-svar\"><strong>Sannolikheten är cirka 10,0 %.</strong></p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{6509}{64974}\\) ≈ \\(0{,}1002\\) ≈ \\(10\\,\\%\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{52}{5}=2\\,598\\,960\\]</div></li><li><p class=\"facit-rubrik\">Räkna händerna som saknar ess eller kung</p><div class=\"facit-matte\">\\[\\text{Utan ess:}\\quad\\binom{48}{5}=1\\,712\\,304\\]</div><div class=\"facit-matte\">\\[\\text{Utan kung:}\\quad\\binom{48}{5}=1\\,712\\,304\\]</div><div class=\"facit-matte\">\\[\\text{Utan båda:}\\quad\\binom{44}{5}=1\\,086\\,008\\]</div></li><li><p class=\"facit-rubrik\">Dra bort händerna och lägg tillbaka dem som dragits bort två gånger</p><div class=\"facit-matte\">\\[2\\,598\\,960-2\\cdot1\\,712\\,304+1\\,086\\,008=260\\,360\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{260\\,360}{2\\,598\\,960}\\approx0{,}100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 10,0 %.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Kombinatorisk sannolikhet",
@@ -8025,7 +8025,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>För ”minst en” är komplementet ofta enklast: räkna sannolikheten för ingen och använd \\(1-P(\\text{ingen})\\).</p>",
+    "ledtrad": "<p>Vilka händer ska inte räknas med? Vilka av dem har tagits bort två gånger?</p>",
     "traningsniva": 4
   },
   {
@@ -8037,7 +8037,7 @@ window.BANKMATF1 = [
     "typ": "bestämma okänt antal från kombinatorisk sannolikhet",
     "poang": "0/1/2",
     "t": "<p>En urna innehåller \\(n\\) röda och 6 blå kulor, där \\(n>6\\). Två kulor dras slumpmässigt utan återläggning.</p><p>Sannolikheten att de två kulorna har samma färg är \\(\\frac12\\).</p><p>Bestäm \\(n\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Nyckelidé:</strong> Både ”två röda” och ”två blå” ger samma färg. Antalet gynnsamma par är därför \\(\\binom n2+\\binom62\\), medan alla par är \\(\\binom{n+6}{2}\\). Villkoret ger</p><div class=\"facit-matte\">\\[\\frac{\\binom n2+15}{\\binom{n+6}{2}}=\\frac12\\]</div><p>Efter förenkling:</p><div class=\"facit-matte\">\\[2n(n-1)+60=(n+6)(n+5)\\]</div><div class=\"facit-matte\">\\[n^2-13n+30=0=(n-3)(n-10)\\]</div><p>De algebraiska lösningarna är \\(n=3\\) och \\(n=10\\). Eftersom \\(n&gt;6\\) återstår endast</p><p class=\"facit-svar\"><strong>\\(n=10\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna de gynnsamma urvalen</p><p>Samma färg betyder två röda eller två blå.</p><div class=\"facit-matte\">\\[\\binom n2+\\binom62=\\frac{n(n-1)}{2}+15\\]</div></li><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{n+6}{2}=\\frac{(n+6)(n+5)}{2}\\]</div></li><li><p class=\"facit-rubrik\">Ställ upp ekvationen</p><p>Hälften av alla par ska vara gynnsamma.</p><div class=\"facit-matte\">\\[\\frac{n(n-1)}{2}+15=\\frac12\\cdot\\frac{(n+6)(n+5)}{2}\\]</div></li><li><p class=\"facit-rubrik\">Förenkla</p><div class=\"facit-matte\">\\[2n(n-1)+60=(n+6)(n+5)\\]</div><div class=\"facit-matte\">\\[2n^2-2n+60=n^2+11n+30\\]</div><div class=\"facit-matte\">\\[n^2-13n+30=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden</p><div class=\"facit-matte\">\\[(n-3)(n-10)=0\\]</div><div class=\"facit-matte\">\\[n_1=3\\qquad n_2=10\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera villkoret</p><p>Eftersom \\(n\\gt6\\) förkastas \\(n=3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=10\\).</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Kombinatorisk sannolikhet",
@@ -8052,7 +8052,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skriv sannolikheten som antalet gynnsamma tvåkulorsurval dividerat med alla tvåkulorsurval. Samma färg betyder två röda eller två blå.</p>"
+    "ledtrad": "<p>Vilka två fall ger samma färg? Hur många par finns det totalt, uttryckt i \\(n\\)?</p>"
   },
   {
     "kap": 2,
@@ -32623,7 +32623,7 @@ window.BANKMATF1 = [
     "poang": "1/0/0",
     "t": "<p>En vanlig tärning kastas fyra gånger.</p><p>Hur stor är sannolikheten att ingen etta kommer upp?</p>",
     "kgInstruktion": "Svara med bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2\"><p>I varje kast är fem av de sex resultaten tillåtna. Kasten är oberoende, så multiplicera sannolikheten 5/6 fyra gånger.</p><div class=\"facit-matte\">\\[P=\\left(\\frac56\\right)^4=\\frac{625}{1296}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 625/1296 ≈ 0,482 ≈ 48,2 %. </p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett kast</p><div class=\"facit-matte\">\\[P(\\text{inte etta})=\\frac56\\]</div></li><li><p class=\"facit-rubrik\">Oberoende händelser: multiplicera sannolikheterna</p><div class=\"facit-matte\">\\[P=\\left(\\frac56\\right)^4=\\frac{625}{1296}\\approx0{,}482\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{625}{1296}\\), cirka 48,2 %.</p></div>",
     "id": "1.558",
     "miniräknare": true,
     "geogebra": false,
@@ -32638,7 +32638,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Varje kast ger ingen etta med sannolikheten 5/6. Kasten är oberoende.</p>"
+    "ledtrad": "<p>Hur stor är sannolikheten att ett kast inte ger en etta? Påverkar kasten varandra?</p>"
   },
   {
     "kap": 1,
@@ -32746,9 +32746,9 @@ window.BANKMATF1 = [
     "omr": "kombinatorik_sannolikhet",
     "niva": "A",
     "poang": "0/1/2",
-    "t": "<p>I ett lotteri dras 7 nummer av 35. Du har en rad med 7 nummer.</p><p>Hur stor är sannolikheten att du får exakt 5 rätt?</p>",
+    "t": "<p>I ett lotteri dras 7 nummer av 35. Du har en rad med 7 nummer.</p><p>Hur stor är sannolikheten att du får minst 5 rätt?</p>",
     "kgInstruktion": "Svara i grundpotensform med tre värdesiffror.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Antal möjliga dragningar:</p><div class=\"facit-matte\">\\[\\binom{35}{7}=6\\,724\\,520\\]</div><p>Gynnsamma: 5 av dina 7 nummer dras, och 2 av de 28 andra:</p><div class=\"facit-matte\">\\[\\binom75\\binom{28}{2}=21\\cdot378=7\\,938\\]</div><div class=\"facit-matte\">\\[P=\\frac{7\\,938}{6\\,724\\,520}\\approx1{,}18\\cdot10^{-3}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> cirka \\(1{,}18\\cdot10^{-3}\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{35}{7}=6\\,724\\,520\\]</div></li><li><p class=\"facit-rubrik\">Dela upp i fall efter antalet rätt</p><div class=\"facit-matte\">\\[\\text{5 rätt:}\\quad\\binom75\\binom{28}{2}=21\\cdot378=7938\\]</div><div class=\"facit-matte\">\\[\\text{6 rätt:}\\quad\\binom76\\binom{28}{1}=7\\cdot28=196\\]</div><div class=\"facit-matte\">\\[\\text{7 rätt:}\\quad\\binom77=1\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{7938+196+1}{6\\,724\\,520}=\\frac{8135}{6\\,724\\,520}\\approx1{,}21\\cdot10^{-3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(1{,}21\\cdot10^{-3}\\).</p></div>",
     "familj": "Kombinatorisk sannolikhet",
     "formaga": [
       "procedur"
@@ -32756,11 +32756,11 @@ window.BANKMATF1 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Hur många sätt finns det att välja vilka 5 av dina nummer som är rätt, och vilka 2 felaktiga nummer som dras?</p>",
+    "ledtrad": "<p>Vilka antal rätt räknas som ”minst 5”? Hur många nummer ska vara fel i varje fall?</p>",
     "spel": true,
     "traningsniva": 5,
     "svarstyp": "numeriskt",
-    "rättSvar": 0.0011804560028076353,
+    "rättSvar": 0.0012097517741043228,
     "tolerans": 5e-06,
     "typ": "lotto med exakt k rätt"
   },
@@ -32772,7 +32772,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "t": "<p>I en låda ligger 10 röda och 15 gula lappar. Man drar 4 lappar samtidigt.</p><p>Hur stor är sannolikheten att alla fyra är röda?</p>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Gynnsamma:</p><div class=\"facit-matte\">\\[\\binom{10}4=210\\]</div><p>Möjliga:</p><div class=\"facit-matte\">\\[\\binom{25}4=12\\,650\\]</div><div class=\"facit-matte\">\\[P=\\frac{210}{12\\,650}=\\frac{21}{1\\,265}\\approx0{,}017\\]</div><p class=\"facit-svar\"><strong>Sannolikheten är \\(21/1265\\).</strong></p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{21}{1265}\\) ≈ \\(0{,}0166\\) = \\(1{,}66\\,\\%\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><p>Det finns 25 lappar.</p><div class=\"facit-matte\">\\[\\binom{25}{4}=12\\,650\\]</div></li><li><p class=\"facit-rubrik\">Räkna de gynnsamma urvalen</p><div class=\"facit-matte\">\\[\\binom{10}{4}=210\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{210}{12\\,650}=\\frac{21}{1265}\\approx0{,}0166\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{21}{1265}\\), cirka 1,66 %.</p></div>",
     "familj": "Kombinatorisk sannolikhet",
     "formaga": [
       "procedur"
@@ -32780,7 +32780,7 @@ window.BANKMATF1 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Sannolikheten är antalet sätt att välja fyra röda delat med antalet sätt att välja fyra lappar.</p>",
+    "ledtrad": "<p>På hur många sätt kan fyra lappar väljas? Hur många av valen består av fyra röda?</p>",
     "spel": true,
     "traningsniva": 2,
     "svarstyp": "numeriskt",
@@ -32797,7 +32797,7 @@ window.BANKMATF1 = [
     "poang": "1/0/0",
     "t": "<p>En basketspelare sätter ett straffkast med sannolikheten 0,8, oberoende av de andra kasten. Hon skjuter 5 straffkast.</p><p>Hur stor är sannolikheten att alla fem går i?</p>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Kasten är oberoende. Därför multipliceras sannolikheten 0,8 för vart och ett av de fem lyckade kasten.</p><div class=\"facit-matte\">\\[P=0{,}8^5\\approx0{,}328\\]</div><p class=\"facit-svar\"><strong>Sannolikheten är \\(\\approx0{,}3277\\).</strong></p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1024}{3125}\\) ≈ \\(0{,}3277\\) ≈ \\(32{,}8\\,\\%\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Oberoende händelser: multiplicera sannolikheterna</p><div class=\"facit-matte\">\\[P=0{,}8^5=0{,}32768\\approx0{,}328\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 32,8 %.</p></div>",
     "familj": "Kombinatorisk sannolikhet",
     "formaga": [
       "procedur"
@@ -32805,7 +32805,7 @@ window.BANKMATF1 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Kasten är oberoende. Hur räknar man sannolikheten att flera oberoende händelser alla inträffar?</p>",
+    "ledtrad": "<p>Påverkar kasten varandra? Hur räknar man då sannolikheten att alla lyckas?</p>",
     "spel": true,
     "traningsniva": 2,
     "svarstyp": "numeriskt",
@@ -32822,7 +32822,7 @@ window.BANKMATF1 = [
     "poang": "1/1/0",
     "t": "<p>En basketspelare sätter ett straffkast med sannolikheten 0,8, oberoende av de andra kasten. Hon skjuter 5 straffkast.</p><p>Hur stor är sannolikheten att precis tre går i?</p>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>De tre lyckade kasten kan ligga på \\(\\binom53=10\\) sätt bland de fem.</p><div class=\"facit-matte\">\\[P=\\binom53\\cdot0{,}8^3\\cdot0{,}2^2=10\\cdot0{,}512\\cdot0{,}04=0{,}2048\\]</div><p class=\"facit-svar\"><strong>Sannolikheten är \\(128/625\\).</strong></p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{128}{625}\\) = \\(0{,}2048\\) ≈ \\(20{,}5\\,\\%\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sannolikheten för en bestämd ordning</p><div class=\"facit-matte\">\\[0{,}8^3\\cdot0{,}2^2=0{,}512\\cdot0{,}04=0{,}02048\\]</div></li><li><p class=\"facit-rubrik\">Räkna ordningarna</p><p>Välj vilka tre av de fem kasten som går i.</p><div class=\"facit-matte\">\\[\\binom53=10\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P=10\\cdot0{,}02048=0{,}2048\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,2048, cirka 20,5 %.</p></div>",
     "familj": "Kombinatorisk sannolikhet",
     "formaga": [
       "procedur",
@@ -32831,7 +32831,7 @@ window.BANKMATF1 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Hur stor är sannolikheten för en bestämd ordning med tre träffar och två missar? På hur många sätt kan träffarna ligga?</p>",
+    "ledtrad": "<p>Hur stor är sannolikheten för en bestämd ordning med tre träffar och två missar? Hur många sådana ordningar finns det?</p>",
     "spel": true,
     "traningsniva": 3,
     "svarstyp": "numeriskt",
@@ -32848,7 +32848,7 @@ window.BANKMATF1 = [
     "poang": "1/1/0",
     "t": "<p>I en tombola finns 60 lotter, varav 6 är vinstlotter. Du köper 4 lotter.</p><p>Hur stor är sannolikheten att exakt en av dina lotter vinner?</p>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Gynnsamma: en vinstlott och tre nitlotter,</p><div class=\"facit-matte\">\\[\\binom61\\cdot\\binom{54}3=6\\cdot24\\,804=148\\,824\\]</div><p>Möjliga:</p><div class=\"facit-matte\">\\[\\binom{60}4=487\\,635\\]</div><div class=\"facit-matte\">\\[P=\\frac{148\\,824}{487\\,635}\\approx0{,}305\\]</div><p class=\"facit-svar\"><strong>Sannolikheten är \\(\\approx0{,}3052\\).</strong></p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{49608}{162545}\\) ≈ \\(0{,}3052\\) ≈ \\(30{,}5\\,\\%\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{60}{4}=487\\,635\\]</div></li><li><p class=\"facit-rubrik\">Räkna de gynnsamma urvalen</p><p>Välj 1 av 6 vinstlotter och 3 av 54 nitlotter.</p><div class=\"facit-matte\">\\[\\binom61\\binom{54}{3}=6\\cdot24\\,804=148\\,824\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{148\\,824}{487\\,635}\\approx0{,}305\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 30,5 %.</p></div>",
     "familj": "Kombinatorisk sannolikhet",
     "formaga": [
       "procedur"
@@ -32856,7 +32856,7 @@ window.BANKMATF1 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Välj vinstlotterna och nitlotterna var för sig. Dela med antalet sätt att välja fyra lotter.</p>",
+    "ledtrad": "<p>Hur många vinstlotter och hur många nitlotter ska väljas?</p>",
     "spel": true,
     "traningsniva": 3,
     "svarstyp": "numeriskt",
@@ -32873,7 +32873,7 @@ window.BANKMATF1 = [
     "poang": "0/1/2",
     "t": "<p>En smyckesmakare tar slumpmässigt 12 pärlor med återläggning ur en burk där pärlorna är jämnt fördelade på fyra färger.</p><p>Hur stor är sannolikheten att hon får exakt 3 pärlor av varje färg?</p>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Återläggningen gör att varje färg har sannolikheten \\(\\frac14\\), oberoende av de andra. En bestämd färgföljd har sannolikheten \\(\\left(\\frac14\\right)^{12}\\). Antalet färgföljder med tre av varje färg är</p><div class=\"facit-matte\">\\[\\frac{12!}{3!\\,3!\\,3!\\,3!}=369\\,600\\]</div><div class=\"facit-matte\">\\[P=\\frac{369\\,600}{4^{12}}\\approx0{,}022\\]</div><p class=\"facit-svar\"><strong>Sannolikheten är \\(\\approx0{,}02203\\).</strong></p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5775}{262144}\\) ≈ \\(0{,}02203\\) ≈ \\(2{,}2\\,\\%\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sannolikheten för en bestämd ordning</p><p>Varje färg har sannolikheten \\(\\frac14\\) i varje drag.</p><div class=\"facit-matte\">\\[\\left(\\frac14\\right)^{12}=\\frac{1}{16\\,777\\,216}\\]</div></li><li><p class=\"facit-rubrik\">Räkna ordningarna med tre av varje färg</p><div class=\"facit-matte\">\\[\\frac{12!}{3!\\cdot3!\\cdot3!\\cdot3!}=369\\,600\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P=\\frac{369\\,600}{16\\,777\\,216}\\approx0{,}0220\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2,20 %.</p></div>",
     "familj": "Kombinatorisk sannolikhet",
     "formaga": [
       "problemlösning",
@@ -32882,7 +32882,7 @@ window.BANKMATF1 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Hur stor är sannolikheten för en bestämd ordning av färgerna? Hur många ordningar har exakt tre av varje färg?</p>",
+    "ledtrad": "<p>Hur stor är sannolikheten för en bestämd ordning av färgerna? Hur många ordningar har tre av varje färg?</p>",
     "spel": true,
     "traningsniva": 5,
     "svarstyp": "numeriskt",
@@ -32899,7 +32899,7 @@ window.BANKMATF1 = [
     "poang": "3/1/0",
     "t": "<p>Ett lyckohjul har 32 lika stora sektorer numrerade 1–32. Varje sektor är i sin tur delad i tre lika stora delar: en röd och två gröna.</p><ol type=\"a\"><li>Man vinner om talet är en potens av 2 (räkna även \\(1=2^0\\)). Hur stor är sannolikheten att vinna?</li><li>Man vinner om talet är ett primtal. Hur stor är sannolikheten att vinna?</li><li>Man vinner bara om hjulet stannar på den röda delen av ett tal som är delbart med 6. Hur stor är sannolikheten att vinna?</li></ol>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Potenserna av 2 är 1, 2, 4, 8, 16 och 32, alltså 6 av 32 tal.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{3}{16}\\approx0{,}188\\), alltså cirka \\(18{,}8\\,\\%\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Primtalen är 2, 3, 5, 7, 11, 13, 17, 19, 23, 29 och 31, alltså 11 av 32.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{11}{32}\\approx0{,}344\\), alltså cirka \\(34{,}4\\,\\%\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Talen 6, 12, 18, 24 och 30 ger \\(\\dfrac{5}{32}\\). Den röda delen är \\(\\dfrac13\\) av varje sektor.</p><div class=\"facit-matte\">\\[\\dfrac{5}{32}\\cdot\\dfrac13=\\dfrac{5}{96}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5}{96}\\approx0{,}0521\\), alltså cirka \\(5{,}21\\,\\%\\)</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna de gynnsamma sektorerna</p><p>Potenserna är 1, 2, 4, 8, 16 och 32, alltså 6 tal.</p><div class=\"facit-matte\">\\[P=\\frac{6}{32}=\\frac{3}{16}\\approx0{,}188\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{16}\\), cirka 18,8 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna de gynnsamma sektorerna</p><p>Primtalen är 2, 3, 5, 7, 11, 13, 17, 19, 23, 29 och 31, alltså 11 tal.</p><div class=\"facit-matte\">\\[P=\\frac{11}{32}\\approx0{,}344\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{11}{32}\\), cirka 34,4 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna de gynnsamma sektorerna</p><p>Talen är 6, 12, 18, 24 och 30, alltså 5 tal.</p><div class=\"facit-matte\">\\[\\frac{5}{32}\\]</div></li><li><p class=\"facit-rubrik\">Ta med färgen</p><p>En tredjedel av varje sektor är röd.</p><div class=\"facit-matte\">\\[P=\\frac{5}{32}\\cdot\\frac13=\\frac{5}{96}\\approx0{,}0521\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{96}\\), cirka 5,21 %.</p></div></div></div>",
     "id": "1.673",
     "miniräknare": true,
     "geogebra": false,
@@ -32939,7 +32939,7 @@ window.BANKMATF1 = [
         "fraga": "Man vinner om talet är en potens av 2 (räkna även \\(1=2^0\\)). Hur stor är sannolikheten att vinna?",
         "t": "<p>Ett lyckohjul har 32 lika stora sektorer numrerade 1–32. Varje sektor är i sin tur delad i tre lika stora delar: en röd och två gröna.</p><p>Man vinner om talet är en potens av 2 (räkna även \\(1=2^0\\)). Hur stor är sannolikheten att vinna?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Potenserna av 2 är 1, 2, 4, 8, 16 och 32, alltså 6 av 32 tal.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{3}{16}\\approx0{,}188\\), alltså cirka \\(18{,}8\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna de gynnsamma sektorerna</p><p>Potenserna är 1, 2, 4, 8, 16 och 32, alltså 6 tal.</p><div class=\"facit-matte\">\\[P=\\frac{6}{32}=\\frac{3}{16}\\approx0{,}188\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{16}\\), cirka 18,8 %.</p></div>",
         "ledtrad": "<p>Räkna upp alla potenser av 2 som är högst 32.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -32950,7 +32950,7 @@ window.BANKMATF1 = [
         "fraga": "Man vinner om talet är ett primtal. Hur stor är sannolikheten att vinna?",
         "t": "<p>Ett lyckohjul har 32 lika stora sektorer numrerade 1–32. Varje sektor är i sin tur delad i tre lika stora delar: en röd och två gröna.</p><p>Man vinner om talet är ett primtal. Hur stor är sannolikheten att vinna?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Primtalen är 2, 3, 5, 7, 11, 13, 17, 19, 23, 29 och 31, alltså 11 av 32.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{11}{32}\\approx0{,}344\\), alltså cirka \\(34{,}4\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna de gynnsamma sektorerna</p><p>Primtalen är 2, 3, 5, 7, 11, 13, 17, 19, 23, 29 och 31, alltså 11 tal.</p><div class=\"facit-matte\">\\[P=\\frac{11}{32}\\approx0{,}344\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{11}{32}\\), cirka 34,4 %.</p></div>",
         "ledtrad": "<p>Räkna upp primtalen upp till 32. Kom ihåg att 1 inte är ett primtal.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -32961,14 +32961,14 @@ window.BANKMATF1 = [
         "fraga": "Man vinner bara om hjulet stannar på den röda delen av ett tal som är delbart med 6. Hur stor är sannolikheten att vinna?",
         "t": "<p>Ett lyckohjul har 32 lika stora sektorer numrerade 1–32. Varje sektor är i sin tur delad i tre lika stora delar: en röd och två gröna.</p><p>Man vinner bara om hjulet stannar på den röda delen av ett tal som är delbart med 6. Hur stor är sannolikheten att vinna?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Talen 6, 12, 18, 24 och 30 ger \\(\\dfrac{5}{32}\\). Den röda delen är \\(\\dfrac13\\) av varje sektor.</p><div class=\"facit-matte\">\\[\\dfrac{5}{32}\\cdot\\dfrac13=\\dfrac{5}{96}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5}{96}\\approx0{,}0521\\), alltså cirka \\(5{,}21\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna de gynnsamma sektorerna</p><p>Talen är 6, 12, 18, 24 och 30, alltså 5 tal.</p><div class=\"facit-matte\">\\[\\frac{5}{32}\\]</div></li><li><p class=\"facit-rubrik\">Ta med färgen</p><p>En tredjedel av varje sektor är röd.</p><div class=\"facit-matte\">\\[P=\\frac{5}{32}\\cdot\\frac13=\\frac{5}{96}\\approx0{,}0521\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{96}\\), cirka 5,21 %.</p></div>",
         "ledtrad": "<p>Bestäm först sannolikheten för rätt tal och sedan för rätt färg inom sektorn.</p>",
         "niva": "C",
         "poang": "1/1/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Alla sektorer är lika stora.</p>",
+    "ledtrad": "<p>Hur många av de 32 talen uppfyller villkoret?</p>",
     "traningsniva": 3
   },
   {
@@ -32979,7 +32979,7 @@ window.BANKMATF1 = [
     "poang": "1/1/0",
     "t": "<p>Ett lotteri har 100 lotter och en enda vinstlott.</p><ol type=\"a\"><li>Du köper två lotter i lotteriet. Hur stor är sannolikheten att du vinner?</li><li>Det finns i stället två sådana lotterier, och du köper en lott i vart och ett. Hur stor är sannolikheten att du vinner minst en gång?</li></ol>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Två av de 100 lotterna är dina: \\(\\dfrac{2}{100}\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{50}\\approx0{,}02\\), alltså cirka \\(2\\,\\%\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Ingen vinst:</p><div class=\"facit-matte\">\\[0{,}99\\cdot0{,}99=0{,}9801\\]</div><p>Minst en vinst:</p><div class=\"facit-matte\">\\[1-0{,}9801=0{,}0199\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{199}{10000}\\approx0{,}0199\\), alltså cirka \\(1{,}99\\,\\%\\)</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela dina lotter med alla lotter</p><div class=\"facit-matte\">\\[P=\\frac{2}{100}=\\frac{1}{50}=0{,}02\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{50}\\), alltså 2 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><div class=\"facit-matte\">\\[P(\\text{minst en vinst})=1-P(\\text{ingen vinst})\\]</div></li><li><p class=\"facit-rubrik\">Oberoende händelser: multiplicera sannolikheterna</p><div class=\"facit-matte\">\\[P(\\text{ingen vinst})=0{,}99\\cdot0{,}99=0{,}9801\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P=1-0{,}9801=0{,}0199\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0199, alltså 1,99 %.</p></div></div></div>",
     "id": "1.674",
     "miniräknare": true,
     "geogebra": false,
@@ -33015,7 +33015,7 @@ window.BANKMATF1 = [
         "fraga": "Du köper två lotter i lotteriet. Hur stor är sannolikheten att du vinner?",
         "t": "<p>Ett lotteri har 100 lotter och en enda vinstlott.</p><p>Du köper två lotter i lotteriet. Hur stor är sannolikheten att du vinner?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Två av de 100 lotterna är dina: \\(\\dfrac{2}{100}\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{50}\\approx0{,}02\\), alltså cirka \\(2\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela dina lotter med alla lotter</p><div class=\"facit-matte\">\\[P=\\frac{2}{100}=\\frac{1}{50}=0{,}02\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{50}\\), alltså 2 %.</p></div>",
         "ledtrad": "<p>Hur många av lotterna har du?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -33026,14 +33026,14 @@ window.BANKMATF1 = [
         "fraga": "Det finns två sådana lotterier, och du köper en lott i vart och ett. Hur stor är sannolikheten att du vinner minst en gång?",
         "t": "<p>Ett lotteri har 100 lotter och en enda vinstlott.</p><p>Det finns två sådana lotterier, och du köper en lott i vart och ett. Hur stor är sannolikheten att du vinner minst en gång?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Ingen vinst:</p><div class=\"facit-matte\">\\[0{,}99\\cdot0{,}99=0{,}9801\\]</div><p>Minst en vinst:</p><div class=\"facit-matte\">\\[1-0{,}9801=0{,}0199\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{199}{10000}\\approx0{,}0199\\), alltså cirka \\(1{,}99\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><div class=\"facit-matte\">\\[P(\\text{minst en vinst})=1-P(\\text{ingen vinst})\\]</div></li><li><p class=\"facit-rubrik\">Oberoende händelser: multiplicera sannolikheterna</p><div class=\"facit-matte\">\\[P(\\text{ingen vinst})=0{,}99\\cdot0{,}99=0{,}9801\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P=1-0{,}9801=0{,}0199\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0199, alltså 1,99 %.</p></div>",
         "ledtrad": "<p>Räkna ut sannolikheten att inte vinna någon gång.</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Jämför de två situationerna.</p>",
+    "ledtrad": "<p>I vilket fall kan man vinna två gånger? Hur påverkar det sannolikheten?</p>",
     "traningsniva": 3
   },
   {
@@ -33044,7 +33044,7 @@ window.BANKMATF1 = [
     "poang": "2/1/0",
     "t": "<p>I ett land röker 68 % av alla vuxna män. Man väljer slumpvis ut män och antar att de är oberoende av varandra.</p><ol type=\"a\"><li>Hur stor är sannolikheten att 3 utvalda män alla röker?</li><li>Hur stor är sannolikheten att ingen av 5 utvalda män röker?</li><li>Hur stor är sannolikheten att minst en av 5 utvalda män röker?</li></ol>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Tre oberoende personer ska alla röka. Multiplicera sannolikheten 0,68 tre gånger.</p><div class=\"facit-matte\">\\[0{,}68^3\\approx0{,}314\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{4913}{15625}\\approx0{,}314\\), alltså cirka \\(31{,}4\\,\\%\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Sannolikheten att en person inte röker är 1 − 0,68 = 0,32. Alla fem ska vara icke-rökare.</p><div class=\"facit-matte\">\\[0{,}32^5\\approx0{,}0034\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{32768}{9765625}\\approx0{,}00336\\), alltså cirka \\(0{,}336\\,\\%\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Använd komplementet: ingen av de fem röker. Dra den sannolikheten från 1.</p><div class=\"facit-matte\">\\[1-0{,}32^5\\approx0{,}997\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{9732857}{9765625}\\approx0{,}997\\), alltså cirka \\(99{,}7\\,\\%\\)</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Oberoende händelser: multiplicera sannolikheterna</p><div class=\"facit-matte\">\\[P=0{,}68^3\\approx0{,}314\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 31,4 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En man som inte röker</p><div class=\"facit-matte\">\\[1-0{,}68=0{,}32\\]</div></li><li><p class=\"facit-rubrik\">Oberoende händelser: multiplicera sannolikheterna</p><div class=\"facit-matte\">\\[P=0{,}32^5\\approx0{,}00336\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 0,336 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><div class=\"facit-matte\">\\[P(\\text{minst en röker})=1-P(\\text{ingen röker})\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><p>En man röker inte med sannolikheten \\(1-0{,}68=0{,}32\\).</p><div class=\"facit-matte\">\\[P=1-0{,}32^5\\approx0{,}997\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 99,7 %.</p></div></div></div>",
     "id": "1.675",
     "miniräknare": true,
     "geogebra": false,
@@ -33083,7 +33083,7 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att 3 utvalda män alla röker?",
         "t": "<p>I ett land röker 68 % av alla vuxna män. Man väljer slumpvis ut män och antar att de är oberoende av varandra.</p><p>Hur stor är sannolikheten att 3 utvalda män alla röker?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Tre oberoende personer ska alla röka. Multiplicera sannolikheten 0,68 tre gånger.</p><div class=\"facit-matte\">\\[0{,}68^3\\approx0{,}314\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{4913}{15625}\\approx0{,}314\\), alltså cirka \\(31{,}4\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Oberoende händelser: multiplicera sannolikheterna</p><div class=\"facit-matte\">\\[P=0{,}68^3\\approx0{,}314\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 31,4 %.</p></div>",
         "ledtrad": "<p>Multiplicera sannolikheterna.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -33094,7 +33094,7 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att ingen av 5 utvalda män röker?",
         "t": "<p>I ett land röker 68 % av alla vuxna män. Man väljer slumpvis ut män och antar att de är oberoende av varandra.</p><p>Hur stor är sannolikheten att ingen av 5 utvalda män röker?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Sannolikheten att en person inte röker är 1 − 0,68 = 0,32. Alla fem ska vara icke-rökare.</p><div class=\"facit-matte\">\\[0{,}32^5\\approx0{,}0034\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{32768}{9765625}\\approx0{,}00336\\), alltså cirka \\(0{,}336\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En man som inte röker</p><div class=\"facit-matte\">\\[1-0{,}68=0{,}32\\]</div></li><li><p class=\"facit-rubrik\">Oberoende händelser: multiplicera sannolikheterna</p><div class=\"facit-matte\">\\[P=0{,}32^5\\approx0{,}00336\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 0,336 %.</p></div>",
         "ledtrad": "<p>Hur stor är sannolikheten att en man inte röker?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -33105,14 +33105,14 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att minst en av 5 utvalda män röker?",
         "t": "<p>I ett land röker 68 % av alla vuxna män. Man väljer slumpvis ut män och antar att de är oberoende av varandra.</p><p>Hur stor är sannolikheten att minst en av 5 utvalda män röker?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Använd komplementet: ingen av de fem röker. Dra den sannolikheten från 1.</p><div class=\"facit-matte\">\\[1-0{,}32^5\\approx0{,}997\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{9732857}{9765625}\\approx0{,}997\\), alltså cirka \\(99{,}7\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><div class=\"facit-matte\">\\[P(\\text{minst en röker})=1-P(\\text{ingen röker})\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><p>En man röker inte med sannolikheten \\(1-0{,}68=0{,}32\\).</p><div class=\"facit-matte\">\\[P=1-0{,}32^5\\approx0{,}997\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 99,7 %.</p></div>",
         "ledtrad": "<p>Vad är motsatsen till ”minst en röker”?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Använd multiplikationsprincipen för oberoende händelser.</p>",
+    "ledtrad": "<p>Påverkar männen varandra? Vad är motsatsen till att minst en röker?</p>",
     "traningsniva": 3
   },
   {
@@ -33123,7 +33123,7 @@ window.BANKMATF1 = [
     "poang": "2/1/0",
     "t": "<p>I en klass med 29 elever har 5 elever betyget A. Rektorn väljer slumpvis 3 elever för en intervju.</p><ol type=\"a\"><li>Hur stor är sannolikheten att alla tre har A?</li><li>Hur stor är sannolikheten att ingen av dem har A?</li><li>Hur stor är sannolikheten att minst en av dem har A?</li></ol>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Välj alla tre bland de fem A-eleverna och dividera med antalet möjliga tregrupper bland de 29 eleverna.</p><div class=\"facit-matte\">\\[\\dfrac{\\binom53}{\\binom{29}{3}}=\\dfrac{10}{3\\,654}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5}{1827}\\approx0{,}00274\\), alltså cirka \\(0{,}274\\,\\%\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>De 24 elever som inte har A ska fylla alla tre platserna. Dividera antalet sådana grupper med alla möjliga grupper.</p><div class=\"facit-matte\">\\[\\dfrac{\\binom{24}{3}}{\\binom{29}{3}}=\\dfrac{2\\,024}{3\\,654}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1012}{1827}\\approx0{,}554\\), alltså cirka \\(55{,}4\\,\\%\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Räkna först sannolikheten att ingen har A. Motsatsen är att minst en har A. Inget A:</p><div class=\"facit-matte\">\\[\\dfrac{\\binom{24}{3}}{\\binom{29}{3}}=\\dfrac{2\\,024}{3\\,654}\\]</div><p>Minst ett A:</p><div class=\"facit-matte\">\\[1-\\dfrac{2\\,024}{3\\,654}=\\dfrac{1\\,630}{3\\,654}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{815}{1827}\\approx0{,}446\\), alltså cirka \\(44{,}6\\,\\%\\)</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{29}{3}=3654\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><p>Alla tre väljs bland de 5 som har A.</p><div class=\"facit-matte\">\\[P=\\frac{\\binom53}{3654}=\\frac{10}{3654}=\\frac{5}{1827}\\approx0{,}00274\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{1827}\\), cirka 0,274 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><p>Alla tre väljs bland de 24 som inte har A.</p><div class=\"facit-matte\">\\[P=\\frac{\\binom{24}{3}}{3654}=\\frac{2024}{3654}=\\frac{1012}{1827}\\approx0{,}554\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1012}{1827}\\), cirka 55,4 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><div class=\"facit-matte\">\\[P(\\text{minst en har A})=1-P(\\text{ingen har A})\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P=1-\\frac{\\binom{24}{3}}{3654}=1-\\frac{2024}{3654}=\\frac{1630}{3654}=\\frac{815}{1827}\\approx0{,}446\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{815}{1827}\\), cirka 44,6 %.</p></div></div></div>",
     "id": "1.676",
     "miniräknare": true,
     "geogebra": false,
@@ -33163,7 +33163,7 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att alla tre har A?",
         "t": "<p>I en klass med 29 elever har 5 elever betyget A. Rektorn väljer slumpvis 3 elever för en intervju.</p><p>Hur stor är sannolikheten att alla tre har A?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Välj alla tre bland de fem A-eleverna och dividera med antalet möjliga tregrupper bland de 29 eleverna.</p><div class=\"facit-matte\">\\[\\dfrac{\\binom53}{\\binom{29}{3}}=\\dfrac{10}{3\\,654}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5}{1827}\\approx0{,}00274\\), alltså cirka \\(0{,}274\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{29}{3}=3654\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><p>Alla tre väljs bland de 5 som har A.</p><div class=\"facit-matte\">\\[P=\\frac{\\binom53}{3654}=\\frac{10}{3654}=\\frac{5}{1827}\\approx0{,}00274\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{1827}\\), cirka 0,274 %.</p></div>",
         "ledtrad": "<p>Välj tre bland de fem med A och dela med alla sätt att välja tre.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -33174,7 +33174,7 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att ingen av dem har A?",
         "t": "<p>I en klass med 29 elever har 5 elever betyget A. Rektorn väljer slumpvis 3 elever för en intervju.</p><p>Hur stor är sannolikheten att ingen av dem har A?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>De 24 elever som inte har A ska fylla alla tre platserna. Dividera antalet sådana grupper med alla möjliga grupper.</p><div class=\"facit-matte\">\\[\\dfrac{\\binom{24}{3}}{\\binom{29}{3}}=\\dfrac{2\\,024}{3\\,654}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1012}{1827}\\approx0{,}554\\), alltså cirka \\(55{,}4\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{29}{3}=3654\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><p>Alla tre väljs bland de 24 som inte har A.</p><div class=\"facit-matte\">\\[P=\\frac{\\binom{24}{3}}{3654}=\\frac{2024}{3654}=\\frac{1012}{1827}\\approx0{,}554\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1012}{1827}\\), cirka 55,4 %.</p></div>",
         "ledtrad": "<p>Hur många elever har inte A?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -33185,14 +33185,14 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att minst en av dem har A?",
         "t": "<p>I en klass med 29 elever har 5 elever betyget A. Rektorn väljer slumpvis 3 elever för en intervju.</p><p>Hur stor är sannolikheten att minst en av dem har A?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Räkna först sannolikheten att ingen har A. Motsatsen är att minst en har A. Inget A:</p><div class=\"facit-matte\">\\[\\dfrac{\\binom{24}{3}}{\\binom{29}{3}}=\\dfrac{2\\,024}{3\\,654}\\]</div><p>Minst ett A:</p><div class=\"facit-matte\">\\[1-\\dfrac{2\\,024}{3\\,654}=\\dfrac{1\\,630}{3\\,654}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{815}{1827}\\approx0{,}446\\), alltså cirka \\(44{,}6\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{29}{3}=3654\\]</div></li><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><div class=\"facit-matte\">\\[P(\\text{minst en har A})=1-P(\\text{ingen har A})\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P=1-\\frac{\\binom{24}{3}}{3654}=1-\\frac{2024}{3654}=\\frac{1630}{3654}=\\frac{815}{1827}\\approx0{,}446\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{815}{1827}\\), cirka 44,6 %.</p></div>",
         "ledtrad": "<p>Använd komplementet till ”inget A”.</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Eleverna väljs utan återläggning.</p>",
+    "ledtrad": "<p>Hur många elever har A, och hur många har inte A? På hur många sätt kan tre elever väljas?</p>",
     "traningsniva": 3
   },
   {
@@ -33203,7 +33203,7 @@ window.BANKMATF1 = [
     "poang": "1/1/0",
     "t": "<p>Ett provfiske visar att fisken i en sjö består av 5 % gädda, 37 % abborre, 42 % mört, 13 % braxen och resten gös. Tre fiskar fångas.</p><p>Hur stor är sannolikheten att minst en av dem är en gös? Antag att fångsterna är oberoende.</p>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Andelen gös är \\(100-5-37-42-13=3\\) %. Ingen gös: \\(0{,}97^3\\approx0{,}913\\). Minst en gös: \\(1-0{,}97^3\\approx0{,}087\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{87327}{1000000}\\approx0{,}0873\\), alltså cirka \\(8{,}73\\,\\%\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm andelen gös</p><div class=\"facit-matte\">\\[100-5-37-42-13=3\\]</div><p>Andelen är 3 %, så en fisk är inte en gös med sannolikheten 0,97.</p></li><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><div class=\"facit-matte\">\\[P(\\text{minst en gös})=1-P(\\text{ingen gös})\\]</div></li><li><p class=\"facit-rubrik\">Oberoende händelser: multiplicera sannolikheterna</p><div class=\"facit-matte\">\\[P=1-0{,}97^3\\approx0{,}0873\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 8,73 %.</p></div>",
     "id": "1.677",
     "miniräknare": true,
     "geogebra": false,
@@ -33217,7 +33217,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Hur stor är andelen gös? Räkna sedan med komplementet.</p>",
+    "ledtrad": "<p>Hur stor är andelen gös? Vad är motsatsen till ”minst en gös”?</p>",
     "traningsniva": 3
   },
   {
@@ -33228,7 +33228,7 @@ window.BANKMATF1 = [
     "poang": "1/0/0",
     "t": "<p>Bland 6 kvinnor och 1 man väljs slumpvis en grupp på 3 personer.</p><p>Hur stor är sannolikheten att mannen inte är med?</p>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Det finns 7 personer totalt. För att mannen inte ska vara med måste alla tre väljas bland de 6 kvinnorna. Dividera antalet sådana grupper med antalet möjliga tregrupper.</p><div class=\"facit-matte\">\\[\\dfrac{\\binom63}{\\binom73}=\\dfrac{20}{35}=\\dfrac47\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{4}{7}\\approx0{,}571\\), alltså cirka \\(57{,}1\\,\\%\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom73=35\\]</div></li><li><p class=\"facit-rubrik\">Räkna de gynnsamma urvalen</p><p>Alla tre väljs bland de 6 kvinnorna.</p><div class=\"facit-matte\">\\[\\binom63=20\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{20}{35}=\\frac47\\approx0{,}571\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac47\\), cirka 57,1 %.</p></div>",
     "id": "1.678",
     "miniräknare": true,
     "geogebra": false,
@@ -33241,7 +33241,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Hur många grupper består bara av kvinnor?</p>",
+    "ledtrad": "<p>Hur många grupper finns det totalt? Hur många av dem består bara av kvinnor?</p>",
     "traningsniva": 2
   },
   {
@@ -33252,7 +33252,7 @@ window.BANKMATF1 = [
     "poang": "3/1/0",
     "t": "<p>Ett mynt kastas flera gånger. Krona och klave är lika sannolika.</p><ol type=\"a\"><li>Myntet kastas tre gånger. Hur stor är sannolikheten för exakt en krona?</li><li>Myntet kastas fyra gånger. Hur stor är sannolikheten för minst en krona?</li><li>Myntet kastas fyra gånger. Hur stor är sannolikheten för exakt två krona och två klave?</li></ol>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Det finns \\(2^3=8\\) lika sannolika utfall. Exakt en krona: KLL, LKL, LLK, alltså 3.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{3}{8}\\approx0{,}375\\), alltså cirka \\(37{,}5\\,\\%\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Ingen krona:</p><div class=\"facit-matte\">\\[\\left(\\tfrac12\\right)^4=\\tfrac1{16}\\]</div><p>Minst en:</p><div class=\"facit-matte\">\\[1-\\tfrac1{16}=\\tfrac{15}{16}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{15}{16}\\approx0{,}938\\), alltså cirka \\(93{,}8\\,\\%\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Platserna för de två kronorna kan väljas på \\(\\binom42=6\\) sätt av \\(2^4=16\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{3}{8}\\approx0{,}375\\), alltså cirka \\(37{,}5\\,\\%\\)</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla utfall</p><div class=\"facit-matte\">\\[2^3=8\\]</div></li><li><p class=\"facit-rubrik\">Räkna de gynnsamma utfallen</p><p>Kronan kan komma i första, andra eller tredje kastet, alltså 3 utfall.</p><div class=\"facit-matte\">\\[P=\\frac38=0{,}375\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac38\\), alltså 37,5 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla utfall</p><div class=\"facit-matte\">\\[2^4=16\\]</div></li><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><p>Bara ett utfall saknar krona: klave i alla fyra kasten.</p><div class=\"facit-matte\">\\[P=1-\\frac{1}{16}=\\frac{15}{16}\\approx0{,}938\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{15}{16}\\), cirka 93,8 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla utfall</p><div class=\"facit-matte\">\\[2^4=16\\]</div></li><li><p class=\"facit-rubrik\">Räkna de gynnsamma utfallen</p><p>Välj vilka två av de fyra kasten som ger krona.</p><div class=\"facit-matte\">\\[\\binom42=6\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P=\\frac{6}{16}=\\frac38=0{,}375\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac38\\), alltså 37,5 %.</p></div></div></div>",
     "id": "1.679",
     "miniräknare": true,
     "geogebra": false,
@@ -33292,7 +33292,7 @@ window.BANKMATF1 = [
         "fraga": "Myntet kastas tre gånger. Hur stor är sannolikheten för exakt en krona?",
         "t": "<p>Ett mynt kastas flera gånger. Krona och klave är lika sannolika.</p><p>Myntet kastas tre gånger. Hur stor är sannolikheten för exakt en krona?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Det finns \\(2^3=8\\) lika sannolika utfall. Exakt en krona: KLL, LKL, LLK, alltså 3.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{3}{8}\\approx0{,}375\\), alltså cirka \\(37{,}5\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla utfall</p><div class=\"facit-matte\">\\[2^3=8\\]</div></li><li><p class=\"facit-rubrik\">Räkna de gynnsamma utfallen</p><p>Kronan kan komma i första, andra eller tredje kastet, alltså 3 utfall.</p><div class=\"facit-matte\">\\[P=\\frac38=0{,}375\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac38\\), alltså 37,5 %.</p></div>",
         "ledtrad": "<p>Skriv upp alla utfall eller räkna ut på hur många platser kronan kan hamna.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -33303,8 +33303,8 @@ window.BANKMATF1 = [
         "fraga": "Myntet kastas fyra gånger. Hur stor är sannolikheten för minst en krona?",
         "t": "<p>Ett mynt kastas flera gånger. Krona och klave är lika sannolika.</p><p>Myntet kastas fyra gånger. Hur stor är sannolikheten för minst en krona?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Ingen krona:</p><div class=\"facit-matte\">\\[\\left(\\tfrac12\\right)^4=\\tfrac1{16}\\]</div><p>Minst en:</p><div class=\"facit-matte\">\\[1-\\tfrac1{16}=\\tfrac{15}{16}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{15}{16}\\approx0{,}938\\), alltså cirka \\(93{,}8\\,\\%\\)</p></div>",
-        "ledtrad": "<p>Binomialfördelningen: \\(P(X=k)=\\binom nk p^k(1-p)^{n-k}\\). Sannolikheten för krona är 1/2.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla utfall</p><div class=\"facit-matte\">\\[2^4=16\\]</div></li><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><p>Bara ett utfall saknar krona: klave i alla fyra kasten.</p><div class=\"facit-matte\">\\[P=1-\\frac{1}{16}=\\frac{15}{16}\\approx0{,}938\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{15}{16}\\), cirka 93,8 %.</p></div>",
+        "ledtrad": "<p>Vad är motsatsen till ”minst en krona”? Hur många utfall har den?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -33314,14 +33314,14 @@ window.BANKMATF1 = [
         "fraga": "Myntet kastas fyra gånger. Hur stor är sannolikheten för exakt två krona och två klave?",
         "t": "<p>Ett mynt kastas flera gånger. Krona och klave är lika sannolika.</p><p>Myntet kastas fyra gånger. Hur stor är sannolikheten för exakt två krona och två klave?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Platserna för de två kronorna kan väljas på \\(\\binom42=6\\) sätt av \\(2^4=16\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{3}{8}\\approx0{,}375\\), alltså cirka \\(37{,}5\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla utfall</p><div class=\"facit-matte\">\\[2^4=16\\]</div></li><li><p class=\"facit-rubrik\">Räkna de gynnsamma utfallen</p><p>Välj vilka två av de fyra kasten som ger krona.</p><div class=\"facit-matte\">\\[\\binom42=6\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P=\\frac{6}{16}=\\frac38=0{,}375\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac38\\), alltså 37,5 %.</p></div>",
         "ledtrad": "<p>På hur många sätt kan två av fyra kast bli krona?</p>",
         "niva": "C",
         "poang": "1/1/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Varje kast har två lika sannolika utfall.</p>",
+    "ledtrad": "<p>Hur många lika sannolika utfall finns det när myntet kastas flera gånger?</p>",
     "traningsniva": 3
   },
   {
@@ -33332,7 +33332,7 @@ window.BANKMATF1 = [
     "poang": "3/0/0",
     "t": "<p>En påse innehåller 5 röda och 4 vita kulor. Man drar två kulor efter varandra.</p><ol type=\"a\"><li>Kulan läggs tillbaka efter första dragningen. Hur stor är sannolikheten att båda kulorna är röda?</li><li>Kulan läggs inte tillbaka. Hur stor är sannolikheten att båda kulorna är röda?</li><li>Kulan läggs inte tillbaka. Hur stor är sannolikheten att den första är röd och den andra vit?</li></ol>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Återläggningen gör att det fortfarande finns 5 röda av 9 kulor vid andra dragningen.</p><div class=\"facit-matte\">\\[\\dfrac59\\cdot\\dfrac59=\\dfrac{25}{81}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{25}{81}\\approx0{,}309\\), alltså cirka \\(30{,}9\\,\\%\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Efter en röd kula finns 4 röda bland de 8 kvarvarande kulorna. Sannolikheten ändras efter första dragningen.</p><div class=\"facit-matte\">\\[\\dfrac59\\cdot\\dfrac48=\\dfrac{20}{72}=\\dfrac{5}{18}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5}{18}\\approx0{,}278\\), alltså cirka \\(27{,}8\\,\\%\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Efter den första röda kulan finns alla 4 vita kvar bland de 8 kulorna. Ordningen är bestämd: röd först, vit sedan.</p><div class=\"facit-matte\">\\[\\dfrac59\\cdot\\dfrac48=\\dfrac{5}{18}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5}{18}\\approx0{,}278\\), alltså cirka \\(27{,}8\\,\\%\\)</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Oberoende händelser: multiplicera sannolikheterna</p><p>Påsen ser likadan ut vid båda dragningarna.</p><div class=\"facit-matte\">\\[P=\\frac59\\cdot\\frac59=\\frac{25}{81}\\approx0{,}309\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{25}{81}\\), cirka 30,9 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beroende händelser: sannolikheten ändras efter varje dragning</p><p>Efter en röd kula är 4 av de 8 kulorna röda.</p><div class=\"facit-matte\">\\[P=\\frac59\\cdot\\frac48=\\frac{20}{72}=\\frac{5}{18}\\approx0{,}278\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{18}\\), cirka 27,8 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beroende händelser: sannolikheten ändras efter varje dragning</p><p>Efter en röd kula är 4 av de 8 kulorna vita.</p><div class=\"facit-matte\">\\[P=\\frac59\\cdot\\frac48=\\frac{20}{72}=\\frac{5}{18}\\approx0{,}278\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{18}\\), cirka 27,8 %.</p></div></div></div>",
     "id": "1.680",
     "miniräknare": true,
     "geogebra": false,
@@ -33371,7 +33371,7 @@ window.BANKMATF1 = [
         "fraga": "Kulan läggs tillbaka efter första dragningen. Hur stor är sannolikheten att båda kulorna är röda?",
         "t": "<p>En påse innehåller 5 röda och 4 vita kulor. Man drar två kulor efter varandra.</p><p>Kulan läggs tillbaka efter första dragningen. Hur stor är sannolikheten att båda kulorna är röda?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Återläggningen gör att det fortfarande finns 5 röda av 9 kulor vid andra dragningen.</p><div class=\"facit-matte\">\\[\\dfrac59\\cdot\\dfrac59=\\dfrac{25}{81}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{25}{81}\\approx0{,}309\\), alltså cirka \\(30{,}9\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Oberoende händelser: multiplicera sannolikheterna</p><p>Påsen ser likadan ut vid båda dragningarna.</p><div class=\"facit-matte\">\\[P=\\frac59\\cdot\\frac59=\\frac{25}{81}\\approx0{,}309\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{25}{81}\\), cirka 30,9 %.</p></div>",
         "ledtrad": "<p>Påsen ser likadan ut vid båda dragningarna.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -33382,7 +33382,7 @@ window.BANKMATF1 = [
         "fraga": "Kulan läggs inte tillbaka. Hur stor är sannolikheten att båda kulorna är röda?",
         "t": "<p>En påse innehåller 5 röda och 4 vita kulor. Man drar två kulor efter varandra.</p><p>Kulan läggs inte tillbaka. Hur stor är sannolikheten att båda kulorna är röda?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Efter en röd kula finns 4 röda bland de 8 kvarvarande kulorna. Sannolikheten ändras efter första dragningen.</p><div class=\"facit-matte\">\\[\\dfrac59\\cdot\\dfrac48=\\dfrac{20}{72}=\\dfrac{5}{18}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5}{18}\\approx0{,}278\\), alltså cirka \\(27{,}8\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beroende händelser: sannolikheten ändras efter varje dragning</p><p>Efter en röd kula är 4 av de 8 kulorna röda.</p><div class=\"facit-matte\">\\[P=\\frac59\\cdot\\frac48=\\frac{20}{72}=\\frac{5}{18}\\approx0{,}278\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{18}\\), cirka 27,8 %.</p></div>",
         "ledtrad": "<p>Hur många kulor och hur många röda finns kvar vid andra dragningen?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -33393,14 +33393,14 @@ window.BANKMATF1 = [
         "fraga": "Kulan läggs inte tillbaka. Hur stor är sannolikheten att den första är röd och den andra vit?",
         "t": "<p>En påse innehåller 5 röda och 4 vita kulor. Man drar två kulor efter varandra.</p><p>Kulan läggs inte tillbaka. Hur stor är sannolikheten att den första är röd och den andra vit?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Efter den första röda kulan finns alla 4 vita kvar bland de 8 kulorna. Ordningen är bestämd: röd först, vit sedan.</p><div class=\"facit-matte\">\\[\\dfrac59\\cdot\\dfrac48=\\dfrac{5}{18}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5}{18}\\approx0{,}278\\), alltså cirka \\(27{,}8\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beroende händelser: sannolikheten ändras efter varje dragning</p><p>Efter en röd kula är 4 av de 8 kulorna vita.</p><div class=\"facit-matte\">\\[P=\\frac59\\cdot\\frac48=\\frac{20}{72}=\\frac{5}{18}\\approx0{,}278\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{18}\\), cirka 27,8 %.</p></div>",
         "ledtrad": "<p>Multiplicera sannolikheterna längs grenen i ett träddiagram.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Rita gärna ett träddiagram.</p>",
+    "ledtrad": "<p>Vad finns i påsen vid den andra dragningen? Rita gärna ett träddiagram.</p>",
     "traningsniva": 2
   },
   {
@@ -33411,7 +33411,7 @@ window.BANKMATF1 = [
     "poang": "1/1/0",
     "t": "<p>En påse innehåller 5 vita och 8 blå bollar. Man drar en boll, noterar färgen och lägger tillbaka den. Detta görs tre gånger.</p><ol type=\"a\"><li>Hur stor är sannolikheten att alla tre bollarna är vita?</li><li>Hur stor är sannolikheten att minst en boll är vit?</li></ol>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Med återläggning är sannolikheten 5/13 vid varje dragning. Alla tre ska vara vita.</p><div class=\"facit-matte\">\\[\\left(\\dfrac{5}{13}\\right)^3=\\dfrac{125}{2\\,197}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{125}{2197}\\approx0{,}0569\\), alltså cirka \\(5{,}69\\,\\%\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Komplementet är att alla tre är blå. Vid varje dragning är den sannolikheten 8/13. Ingen vit:</p><div class=\"facit-matte\">\\[\\left(\\dfrac{8}{13}\\right)^3=\\dfrac{512}{2\\,197}\\]</div><p>Minst en vit:</p><div class=\"facit-matte\">\\[1-\\dfrac{512}{2\\,197}=\\dfrac{1\\,685}{2\\,197}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1685}{2197}\\approx0{,}767\\), alltså cirka \\(76{,}7\\,\\%\\)</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Oberoende händelser: multiplicera sannolikheterna</p><div class=\"facit-matte\">\\[P=\\left(\\frac{5}{13}\\right)^3=\\frac{125}{2197}\\approx0{,}0569\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{125}{2197}\\), cirka 5,69 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><div class=\"facit-matte\">\\[P(\\text{minst en vit})=1-P(\\text{alla är blå})\\]</div></li><li><p class=\"facit-rubrik\">Oberoende händelser: multiplicera sannolikheterna</p><div class=\"facit-matte\">\\[P(\\text{alla är blå})=\\left(\\frac{8}{13}\\right)^3=\\frac{512}{2197}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P=1-\\frac{512}{2197}=\\frac{1685}{2197}\\approx0{,}767\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1685}{2197}\\), cirka 76,7 %.</p></div></div></div>",
     "id": "1.681",
     "miniräknare": true,
     "geogebra": false,
@@ -33446,7 +33446,7 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att alla tre bollarna är vita?",
         "t": "<p>En påse innehåller 5 vita och 8 blå bollar. Man drar en boll, noterar färgen och lägger tillbaka den. Detta görs tre gånger.</p><p>Hur stor är sannolikheten att alla tre bollarna är vita?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Med återläggning är sannolikheten 5/13 vid varje dragning. Alla tre ska vara vita.</p><div class=\"facit-matte\">\\[\\left(\\dfrac{5}{13}\\right)^3=\\dfrac{125}{2\\,197}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{125}{2197}\\approx0{,}0569\\), alltså cirka \\(5{,}69\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Oberoende händelser: multiplicera sannolikheterna</p><div class=\"facit-matte\">\\[P=\\left(\\frac{5}{13}\\right)^3=\\frac{125}{2197}\\approx0{,}0569\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{125}{2197}\\), cirka 5,69 %.</p></div>",
         "ledtrad": "<p>Dragningarna är oberoende.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -33457,14 +33457,14 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att minst en boll är vit?",
         "t": "<p>En påse innehåller 5 vita och 8 blå bollar. Man drar en boll, noterar färgen och lägger tillbaka den. Detta görs tre gånger.</p><p>Hur stor är sannolikheten att minst en boll är vit?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Komplementet är att alla tre är blå. Vid varje dragning är den sannolikheten 8/13. Ingen vit:</p><div class=\"facit-matte\">\\[\\left(\\dfrac{8}{13}\\right)^3=\\dfrac{512}{2\\,197}\\]</div><p>Minst en vit:</p><div class=\"facit-matte\">\\[1-\\dfrac{512}{2\\,197}=\\dfrac{1\\,685}{2\\,197}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1685}{2197}\\approx0{,}767\\), alltså cirka \\(76{,}7\\,\\%\\)</p></div>",
-        "ledtrad": "<p>Med återläggning är dragningarna oberoende. Multiplicera sannolikheterna för varje dragning.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><div class=\"facit-matte\">\\[P(\\text{minst en vit})=1-P(\\text{alla är blå})\\]</div></li><li><p class=\"facit-rubrik\">Oberoende händelser: multiplicera sannolikheterna</p><div class=\"facit-matte\">\\[P(\\text{alla är blå})=\\left(\\frac{8}{13}\\right)^3=\\frac{512}{2197}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P=1-\\frac{512}{2197}=\\frac{1685}{2197}\\approx0{,}767\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1685}{2197}\\), cirka 76,7 %.</p></div>",
+        "ledtrad": "<p>Vad är motsatsen till att minst en boll är vit?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Med återläggning är dragningarna oberoende.</p>",
+    "ledtrad": "<p>Hur många bollar finns i påsen vid varje dragning? Vad är motsatsen till ”minst en vit”?</p>",
     "traningsniva": 3
   },
   {
@@ -33475,7 +33475,7 @@ window.BANKMATF1 = [
     "poang": "0/3/0",
     "t": "<p>I en plånbok finns fem 1-kronor, fyra 2-kronor och fyra 5-kronor. Fyra mynt ramlar ut slumpmässigt.</p><ol type=\"a\"><li>Hur stor är sannolikheten att mynten tillsammans är värda 4 kr?</li><li>Hur stor är sannolikheten att mynten tillsammans är värda 8 kr?</li></ol>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>4 kr med fyra mynt kräver fyra 1-kronor:</p><div class=\"facit-matte\">\\[\\dfrac{\\binom54}{\\binom{13}{4}}=\\dfrac{5}{715}=\\dfrac{1}{143}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{143}\\approx0{,}00699\\), alltså cirka \\(0{,}699\\,\\%\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>8 kr med fyra mynt: \\(1+1+1+5\\) eller \\(2+2+2+2\\). \\(\\binom53\\binom41+\\binom44=40+1=41\\) gynnsamma av \\(\\binom{13}{4}=715\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{41}{715}\\approx0{,}0573\\), alltså cirka \\(5{,}73\\,\\%\\)</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><p>Fyra av 13 mynt väljs.</p><div class=\"facit-matte\">\\[\\binom{13}{4}=715\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta kombinationerna</p><p>Fyra mynt kan bara bli 4 kr om alla är 1-kronor.</p><div class=\"facit-matte\">\\[\\binom54=5\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{5}{715}=\\frac{1}{143}\\approx0{,}00699\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{143}\\), cirka 0,699 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta kombinationerna</p><div class=\"facit-matte\">\\[1+1+1+5:\\quad\\binom53\\binom41=10\\cdot4=40\\]</div><div class=\"facit-matte\">\\[2+2+2+2:\\quad\\binom44=1\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{40+1}{715}=\\frac{41}{715}\\approx0{,}0573\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{41}{715}\\), cirka 5,73 %.</p></div></div></div>",
     "id": "1.682",
     "miniräknare": true,
     "geogebra": false,
@@ -33511,7 +33511,7 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att mynten tillsammans är värda 4 kr?",
         "t": "<p>I en plånbok finns fem 1-kronor, fyra 2-kronor och fyra 5-kronor. Fyra mynt ramlar ut slumpmässigt.</p><p>Hur stor är sannolikheten att mynten tillsammans är värda 4 kr?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>4 kr med fyra mynt kräver fyra 1-kronor:</p><div class=\"facit-matte\">\\[\\dfrac{\\binom54}{\\binom{13}{4}}=\\dfrac{5}{715}=\\dfrac{1}{143}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{143}\\approx0{,}00699\\), alltså cirka \\(0{,}699\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><p>Fyra av 13 mynt väljs.</p><div class=\"facit-matte\">\\[\\binom{13}{4}=715\\]</div></li><li><p class=\"facit-rubrik\">Hitta kombinationerna</p><p>Fyra mynt kan bara bli 4 kr om alla är 1-kronor.</p><div class=\"facit-matte\">\\[\\binom54=5\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{5}{715}=\\frac{1}{143}\\approx0{,}00699\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{143}\\), cirka 0,699 %.</p></div>",
         "ledtrad": "<p>Vilka fyra mynt kan tillsammans bli 4 kr?</p>",
         "niva": "C",
         "poang": "0/1/0",
@@ -33522,14 +33522,14 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att mynten tillsammans är värda 8 kr?",
         "t": "<p>I en plånbok finns fem 1-kronor, fyra 2-kronor och fyra 5-kronor. Fyra mynt ramlar ut slumpmässigt.</p><p>Hur stor är sannolikheten att mynten tillsammans är värda 8 kr?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>8 kr med fyra mynt: \\(1+1+1+5\\) eller \\(2+2+2+2\\). \\(\\binom53\\binom41+\\binom44=40+1=41\\) gynnsamma av \\(\\binom{13}{4}=715\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{41}{715}\\approx0{,}0573\\), alltså cirka \\(5{,}73\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><p>Fyra av 13 mynt väljs.</p><div class=\"facit-matte\">\\[\\binom{13}{4}=715\\]</div></li><li><p class=\"facit-rubrik\">Hitta kombinationerna</p><div class=\"facit-matte\">\\[1+1+1+5:\\quad\\binom53\\binom41=10\\cdot4=40\\]</div><div class=\"facit-matte\">\\[2+2+2+2:\\quad\\binom44=1\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{40+1}{715}=\\frac{41}{715}\\approx0{,}0573\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{41}{715}\\), cirka 5,73 %.</p></div>",
         "ledtrad": "<p>Leta upp alla kombinationer av fyra mynt som ger 8 kr och räkna varje fall för sig.</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 4
       }
     ],
-    "ledtrad": "<p>Fyra mynt väljs utan återläggning bland 13.</p>",
+    "ledtrad": "<p>Vilka kombinationer av fyra mynt ger rätt summa? Hur många sätt finns det att välja mynten i varje kombination?</p>",
     "traningsniva": 4
   },
   {
@@ -33540,7 +33540,7 @@ window.BANKMATF1 = [
     "poang": "0/2/0",
     "t": "<p>I en burk finns 20 sega råttor och 15 kolor. Du tar 4 godisbitar utan att titta.</p><p>Hur stor är sannolikheten att du får minst en kola?</p>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Ingen kola:</p><div class=\"facit-matte\">\\[\\dfrac{\\binom{20}{4}}{\\binom{35}{4}}=\\dfrac{4\\,845}{52\\,360}\\]</div><p>Minst en kola:</p><div class=\"facit-matte\">\\[1-\\dfrac{4\\,845}{52\\,360}=\\dfrac{47\\,515}{52\\,360}\\approx0{,}907\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{559}{616}\\approx0{,}907\\), alltså cirka \\(90{,}7\\,\\%\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><div class=\"facit-matte\">\\[P(\\text{minst en kola})=1-P(\\text{ingen kola})\\]</div></li><li><p class=\"facit-rubrik\">Räkna urvalen utan kola</p><p>Alla fyra bitarna är då sega råttor.</p><div class=\"facit-matte\">\\[\\binom{20}{4}=4845\\]</div><div class=\"facit-matte\">\\[\\binom{35}{4}=52\\,360\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P=1-\\frac{4845}{52\\,360}=\\frac{47\\,515}{52\\,360}=\\frac{559}{616}\\approx0{,}907\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{559}{616}\\), cirka 90,7 %.</p></div>",
     "id": "1.683",
     "miniräknare": true,
     "geogebra": false,
@@ -33565,7 +33565,7 @@ window.BANKMATF1 = [
     "poang": "1/2/2",
     "t": "<p>Skål 1 innehåller 2 röda och 2 vita kulor, skål 2 innehåller 3 röda och 1 vit kula och skål 3 innehåller 3 vita kulor.</p><ol type=\"a\"><li>Du väljer en skål på måfå och tar en kula. Hur stor är sannolikheten att den är röd?</li><li>Du flyttar en slumpvis vald kula från skål 1 till skål 2, sedan en slumpvis vald kula från skål 2 till skål 3. Till sist drar du en kula ur skål 3. Hur stor är sannolikheten att den är vit?</li></ol>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Skålarna är lika sannolika att väljas. Räkna röd från var och en av dem och addera de tre disjunkta fallen.</p><div class=\"facit-matte\">\\[\\dfrac13\\cdot\\dfrac24+\\dfrac13\\cdot\\dfrac34+\\dfrac13\\cdot0=\\dfrac13\\cdot\\dfrac54=\\dfrac{5}{12}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5}{12}\\approx0{,}417\\), alltså cirka \\(41{,}7\\,\\%\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Dela först upp efter färgen på kulan som flyttas till skål 2. Villkora sedan på färgen på den kula som flyttas vidare till skål 3. Efter första flytten har skål 2 antingen 4 röda och 1 vit eller 3 röda och 2 vita, med sannolikheten \\(\\tfrac12\\) vardera. Röd flyttas till skål 3:</p><div class=\"facit-matte\">\\[\\tfrac12\\cdot\\tfrac45+\\tfrac12\\cdot\\tfrac35=\\tfrac{7}{10}\\]</div><p>Vit: \\(\\tfrac{3}{10}\\). Skål 3 har sedan 3 vita och en flyttad kula:</p><div class=\"facit-matte\">\\[P(\\text{vit})=\\tfrac{7}{10}\\cdot\\tfrac34+\\tfrac{3}{10}\\cdot1=\\tfrac{33}{40}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{33}{40}\\approx0{,}825\\), alltså cirka \\(82{,}5\\,\\%\\)</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp efter vilken skål som väljs</p><p>Varje skål väljs med sannolikheten \\(\\frac13\\).</p><div class=\"facit-matte\">\\[\\text{Skål 1:}\\quad\\frac13\\cdot\\frac24=\\frac16\\]</div><div class=\"facit-matte\">\\[\\text{Skål 2:}\\quad\\frac13\\cdot\\frac34=\\frac14\\]</div><div class=\"facit-matte\">\\[\\text{Skål 3:}\\quad\\frac13\\cdot0=0\\]</div></li><li><p class=\"facit-rubrik\">Addera grenarna</p><div class=\"facit-matte\">\\[P=\\frac16+\\frac14=\\frac{5}{12}\\approx0{,}417\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{12}\\), cirka 41,7 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första flytten: från skål 1 till skål 2</p><p>Kulan är röd eller vit med sannolikheten \\(\\frac12\\) vardera. Skål 2 har sedan 5 kulor, varav 4 eller 3 är röda.</p></li><li><p class=\"facit-rubrik\">Andra flytten: från skål 2 till skål 3</p><div class=\"facit-matte\">\\[P(\\text{röd})=\\frac12\\cdot\\frac45+\\frac12\\cdot\\frac35=\\frac{7}{10}\\]</div><div class=\"facit-matte\">\\[P(\\text{vit})=1-\\frac{7}{10}=\\frac{3}{10}\\]</div></li><li><p class=\"facit-rubrik\">Dragningen ur skål 3</p><p>Skål 3 har 3 vita kulor och den flyttade kulan. Är den röd är 3 av 4 kulor vita, annars är alla vita.</p><div class=\"facit-matte\">\\[P=\\frac{7}{10}\\cdot\\frac34+\\frac{3}{10}\\cdot1=\\frac{21}{40}+\\frac{12}{40}=\\frac{33}{40}=0{,}825\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{33}{40}\\), alltså 82,5 %.</p></div></div></div>",
     "id": "1.684",
     "miniräknare": true,
     "geogebra": false,
@@ -33601,7 +33601,7 @@ window.BANKMATF1 = [
         "fraga": "Du väljer en skål på måfå och tar en kula. Hur stor är sannolikheten att den är röd?",
         "t": "<p>Skål 1 innehåller 2 röda och 2 vita kulor, skål 2 innehåller 3 röda och 1 vit kula och skål 3 innehåller 3 vita kulor.</p><p>Du väljer en skål på måfå och tar en kula. Hur stor är sannolikheten att den är röd?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Skålarna är lika sannolika att väljas. Räkna röd från var och en av dem och addera de tre disjunkta fallen.</p><div class=\"facit-matte\">\\[\\dfrac13\\cdot\\dfrac24+\\dfrac13\\cdot\\dfrac34+\\dfrac13\\cdot0=\\dfrac13\\cdot\\dfrac54=\\dfrac{5}{12}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5}{12}\\approx0{,}417\\), alltså cirka \\(41{,}7\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp efter vilken skål som väljs</p><p>Varje skål väljs med sannolikheten \\(\\frac13\\).</p><div class=\"facit-matte\">\\[\\text{Skål 1:}\\quad\\frac13\\cdot\\frac24=\\frac16\\]</div><div class=\"facit-matte\">\\[\\text{Skål 2:}\\quad\\frac13\\cdot\\frac34=\\frac14\\]</div><div class=\"facit-matte\">\\[\\text{Skål 3:}\\quad\\frac13\\cdot0=0\\]</div></li><li><p class=\"facit-rubrik\">Addera grenarna</p><div class=\"facit-matte\">\\[P=\\frac16+\\frac14=\\frac{5}{12}\\approx0{,}417\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{12}\\), cirka 41,7 %.</p></div>",
         "ledtrad": "<p>Rita ett träddiagram: först skål, sedan färg.</p>",
         "niva": "E",
         "poang": "1/1/0",
@@ -33612,14 +33612,14 @@ window.BANKMATF1 = [
         "fraga": "Du flyttar en slumpvis vald kula från skål 1 till skål 2, sedan en slumpvis vald kula från skål 2 till skål 3. Till sist drar du en kula ur skål 3. Hur stor är sannolikheten att den är vit?",
         "t": "<p>Skål 1 innehåller 2 röda och 2 vita kulor, skål 2 innehåller 3 röda och 1 vit kula och skål 3 innehåller 3 vita kulor.</p><p>Du flyttar en slumpvis vald kula från skål 1 till skål 2, sedan en slumpvis vald kula från skål 2 till skål 3. Till sist drar du en kula ur skål 3. Hur stor är sannolikheten att den är vit?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Dela först upp efter färgen på kulan som flyttas till skål 2. Villkora sedan på färgen på den kula som flyttas vidare till skål 3. Efter första flytten har skål 2 antingen 4 röda och 1 vit eller 3 röda och 2 vita, med sannolikheten \\(\\tfrac12\\) vardera. Röd flyttas till skål 3:</p><div class=\"facit-matte\">\\[\\tfrac12\\cdot\\tfrac45+\\tfrac12\\cdot\\tfrac35=\\tfrac{7}{10}\\]</div><p>Vit: \\(\\tfrac{3}{10}\\). Skål 3 har sedan 3 vita och en flyttad kula:</p><div class=\"facit-matte\">\\[P(\\text{vit})=\\tfrac{7}{10}\\cdot\\tfrac34+\\tfrac{3}{10}\\cdot1=\\tfrac{33}{40}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{33}{40}\\approx0{,}825\\), alltså cirka \\(82{,}5\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första flytten: från skål 1 till skål 2</p><p>Kulan är röd eller vit med sannolikheten \\(\\frac12\\) vardera. Skål 2 har sedan 5 kulor, varav 4 eller 3 är röda.</p></li><li><p class=\"facit-rubrik\">Andra flytten: från skål 2 till skål 3</p><div class=\"facit-matte\">\\[P(\\text{röd})=\\frac12\\cdot\\frac45+\\frac12\\cdot\\frac35=\\frac{7}{10}\\]</div><div class=\"facit-matte\">\\[P(\\text{vit})=1-\\frac{7}{10}=\\frac{3}{10}\\]</div></li><li><p class=\"facit-rubrik\">Dragningen ur skål 3</p><p>Skål 3 har 3 vita kulor och den flyttade kulan. Är den röd är 3 av 4 kulor vita, annars är alla vita.</p><div class=\"facit-matte\">\\[P=\\frac{7}{10}\\cdot\\frac34+\\frac{3}{10}\\cdot1=\\frac{21}{40}+\\frac{12}{40}=\\frac{33}{40}=0{,}825\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{33}{40}\\), alltså 82,5 %.</p></div>",
         "ledtrad": "<p>Följ kulorna steg för steg i ett träddiagram. Vilka två sorters skål 3 kan det bli?</p>",
         "niva": "A",
         "poang": "0/1/2",
         "traningsniva": 5
       }
     ],
-    "ledtrad": "<p>Rita träddiagram.</p>",
+    "ledtrad": "<p>Vilka grenar i ett träddiagram leder till rätt färg?</p>",
     "traningsniva": 5
   },
   {
@@ -33630,7 +33630,7 @@ window.BANKMATF1 = [
     "poang": "2/3/0",
     "t": "<p>En kartong innehåller 20 datorer, varav 3 är felinstallerade. Fem elever får var sin dator ur kartongen.</p><ol type=\"a\"><li>Hur stor är sannolikheten att ingen elev får en felinstallerad dator?</li><li>Hur stor är sannolikheten att exakt två elever får en felinstallerad dator?</li><li>Hur stor är sannolikheten att minst två elever får en felinstallerad dator?</li></ol>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Välj alla fem bland de 17 fungerande datorerna. Dividera med antalet möjliga femgrupper bland alla 20 datorer.</p><div class=\"facit-matte\">\\[\\dfrac{\\binom{17}{5}}{\\binom{20}{5}}=\\dfrac{6\\,188}{15\\,504}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{91}{228}\\approx0{,}399\\), alltså cirka \\(39{,}9\\,\\%\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Välj 2 bland de 3 felinstallerade och 3 bland de 17 fungerande. Varje sådant val ger en gynnsam femgrupp.</p><div class=\"facit-matte\">\\[\\dfrac{\\binom32\\binom{17}{3}}{\\binom{20}{5}}=\\dfrac{3\\cdot680}{15\\,504}=\\dfrac{2\\,040}{15\\,504}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5}{38}\\approx0{,}132\\), alltså cirka \\(13{,}2\\,\\%\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Minst två betyder exakt två eller exakt tre felinstallerade. Fallen överlappar inte och deras antal kan adderas. Exakt två:</p><div class=\"facit-matte\">\\[\\binom32\\binom{17}{3}=2\\,040\\]</div><p>Exakt tre:</p><div class=\"facit-matte\">\\[\\binom33\\binom{17}{2}=136\\]</div><div class=\"facit-matte\">\\[\\dfrac{2\\,040+136}{15\\,504}=\\dfrac{2\\,176}{15\\,504}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{8}{57}\\approx0{,}14\\), alltså cirka \\(14\\,\\%\\)</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{20}{5}=15\\,504\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><p>Alla fem väljs bland de 17 hela datorerna.</p><div class=\"facit-matte\">\\[P=\\frac{\\binom{17}{5}}{15\\,504}=\\frac{6188}{15\\,504}=\\frac{91}{228}\\approx0{,}399\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{91}{228}\\), cirka 39,9 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna de gynnsamma urvalen</p><p>Välj 2 av 3 felinstallerade och 3 av 17 hela.</p><div class=\"facit-matte\">\\[\\binom32\\binom{17}{3}=3\\cdot680=2040\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{2040}{15\\,504}=\\frac{5}{38}\\approx0{,}132\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{38}\\), cirka 13,2 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp i fall efter antalet felinstallerade datorer</p><div class=\"facit-matte\">\\[\\text{2 st:}\\quad\\binom32\\binom{17}{3}=3\\cdot680=2040\\]</div><div class=\"facit-matte\">\\[\\text{3 st:}\\quad\\binom33\\binom{17}{2}=136\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{2040+136}{15\\,504}=\\frac{2176}{15\\,504}=\\frac{8}{57}\\approx0{,}140\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{8}{57}\\), cirka 14,0 %.</p></div></div></div>",
     "id": "1.685",
     "miniräknare": true,
     "geogebra": false,
@@ -33670,7 +33670,7 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att ingen elev får en felinstallerad dator?",
         "t": "<p>En kartong innehåller 20 datorer, varav 3 är felinstallerade. Fem elever får var sin dator ur kartongen.</p><p>Hur stor är sannolikheten att ingen elev får en felinstallerad dator?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Välj alla fem bland de 17 fungerande datorerna. Dividera med antalet möjliga femgrupper bland alla 20 datorer.</p><div class=\"facit-matte\">\\[\\dfrac{\\binom{17}{5}}{\\binom{20}{5}}=\\dfrac{6\\,188}{15\\,504}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{91}{228}\\approx0{,}399\\), alltså cirka \\(39{,}9\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{20}{5}=15\\,504\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><p>Alla fem väljs bland de 17 hela datorerna.</p><div class=\"facit-matte\">\\[P=\\frac{\\binom{17}{5}}{15\\,504}=\\frac{6188}{15\\,504}=\\frac{91}{228}\\approx0{,}399\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{91}{228}\\), cirka 39,9 %.</p></div>",
         "ledtrad": "<p>Alla fem datorer ska väljas bland de fungerande.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -33681,7 +33681,7 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att exakt två elever får en felinstallerad dator?",
         "t": "<p>En kartong innehåller 20 datorer, varav 3 är felinstallerade. Fem elever får var sin dator ur kartongen.</p><p>Hur stor är sannolikheten att exakt två elever får en felinstallerad dator?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Välj 2 bland de 3 felinstallerade och 3 bland de 17 fungerande. Varje sådant val ger en gynnsam femgrupp.</p><div class=\"facit-matte\">\\[\\dfrac{\\binom32\\binom{17}{3}}{\\binom{20}{5}}=\\dfrac{3\\cdot680}{15\\,504}=\\dfrac{2\\,040}{15\\,504}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5}{38}\\approx0{,}132\\), alltså cirka \\(13{,}2\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{20}{5}=15\\,504\\]</div></li><li><p class=\"facit-rubrik\">Räkna de gynnsamma urvalen</p><p>Välj 2 av 3 felinstallerade och 3 av 17 hela.</p><div class=\"facit-matte\">\\[\\binom32\\binom{17}{3}=3\\cdot680=2040\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{2040}{15\\,504}=\\frac{5}{38}\\approx0{,}132\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{38}\\), cirka 13,2 %.</p></div>",
         "ledtrad": "<p>Välj två felaktiga och tre fungerande.</p>",
         "niva": "C",
         "poang": "1/1/0",
@@ -33692,14 +33692,14 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att minst två elever får en felinstallerad dator?",
         "t": "<p>En kartong innehåller 20 datorer, varav 3 är felinstallerade. Fem elever får var sin dator ur kartongen.</p><p>Hur stor är sannolikheten att minst två elever får en felinstallerad dator?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Minst två betyder exakt två eller exakt tre felinstallerade. Fallen överlappar inte och deras antal kan adderas. Exakt två:</p><div class=\"facit-matte\">\\[\\binom32\\binom{17}{3}=2\\,040\\]</div><p>Exakt tre:</p><div class=\"facit-matte\">\\[\\binom33\\binom{17}{2}=136\\]</div><div class=\"facit-matte\">\\[\\dfrac{2\\,040+136}{15\\,504}=\\dfrac{2\\,176}{15\\,504}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{8}{57}\\approx0{,}14\\), alltså cirka \\(14\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{20}{5}=15\\,504\\]</div></li><li><p class=\"facit-rubrik\">Dela upp i fall efter antalet felinstallerade datorer</p><div class=\"facit-matte\">\\[\\text{2 st:}\\quad\\binom32\\binom{17}{3}=3\\cdot680=2040\\]</div><div class=\"facit-matte\">\\[\\text{3 st:}\\quad\\binom33\\binom{17}{2}=136\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{2040+136}{15\\,504}=\\frac{2176}{15\\,504}=\\frac{8}{57}\\approx0{,}140\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{8}{57}\\), cirka 14,0 %.</p></div>",
         "ledtrad": "<p>”Minst två” betyder två eller tre. Räkna fallen var för sig.</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Datorerna delas ut utan återläggning.</p>",
+    "ledtrad": "<p>Hur många datorer är hela? Hur många av varje sort ska väljas?</p>",
     "traningsniva": 3
   },
   {
@@ -33708,9 +33708,9 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "alla av ett slag",
     "poang": "1/0/0",
-    "t": "<p>En uppfödare har 10 kaniner, och exakt 3 av dem inte överlever det kommande året och de övriga 7 överlever. En familj köper 2 slumpvis valda kaniner.</p><p>Hur stor är sannolikheten att båda familjens kaniner lever efter ett år?</p>",
+    "t": "<p>En uppfödare har 10 kaninungar, 7 honor och 3 hanar. En familj köper 2 slumpvis valda ungar.</p><p>Hur stor är sannolikheten att båda är honor?</p>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Båda ska väljas bland de 7 som överlever:</p><div class=\"facit-matte\">\\[\\dfrac{\\binom72}{\\binom{10}{2}}=\\dfrac{21}{45}=\\dfrac{7}{15}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{7}{15}\\approx0{,}467\\), alltså cirka \\(46{,}7\\,\\%\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{10}{2}=45\\]</div></li><li><p class=\"facit-rubrik\">Räkna de gynnsamma urvalen</p><div class=\"facit-matte\">\\[\\binom72=21\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{21}{45}=\\frac{7}{15}\\approx0{,}467\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{15}\\), cirka 46,7 %.</p></div>",
     "id": "1.686",
     "miniräknare": true,
     "geogebra": false,
@@ -33723,7 +33723,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Hur många av kaninerna överlever?</p>",
+    "ledtrad": "<p>På hur många sätt kan två kaninungar väljas? Hur många av valen består av två honor?</p>",
     "traningsniva": 2
   },
   {
@@ -33734,7 +33734,7 @@ window.BANKMATF1 = [
     "poang": "2/2/0",
     "t": "<p>Vid ett nordiskt möte finns 7 delegater från Sverige, 5 från Norge och 2 från Danmark. Sex personer väljs slumpvis till en arbetsgrupp.</p><ol type=\"a\"><li>Hur stor är sannolikheten att gruppen består av 2 svenskar, 3 norrmän och 1 dansk?</li><li>Hur stor är sannolikheten att gruppen består av 3 svenskar och 3 norrmän?</li></ol>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Välj 2 av de 7 svenskarna, 3 av de 5 norrmännen och 1 av de 2 danskarna. Dividera med alla möjliga sexgrupper.</p><div class=\"facit-matte\">\\[\\dfrac{\\binom72\\binom53\\binom21}{\\binom{14}{6}}=\\dfrac{21\\cdot10\\cdot2}{3\\,003}=\\dfrac{420}{3\\,003}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{20}{143}\\approx0{,}14\\), alltså cirka \\(14\\,\\%\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Välj 3 svenskar och 3 norrmän. Inga danskar ska väljas. Dividera antalet gynnsamma grupper med alla sexgrupper.</p><div class=\"facit-matte\">\\[\\dfrac{\\binom73\\binom53}{\\binom{14}{6}}=\\dfrac{35\\cdot10}{3\\,003}=\\dfrac{350}{3\\,003}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{50}{429}\\approx0{,}117\\), alltså cirka \\(11{,}7\\,\\%\\)</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><p>Sex av 14 delegater väljs.</p><div class=\"facit-matte\">\\[\\binom{14}{6}=3003\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna de gynnsamma urvalen</p><p>Välj 2 av 7 svenskar, 3 av 5 norrmän och 1 av 2 danskar.</p><div class=\"facit-matte\">\\[\\binom72\\binom53\\binom21=21\\cdot10\\cdot2=420\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{420}{3003}=\\frac{20}{143}\\approx0{,}140\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{20}{143}\\), cirka 14,0 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna de gynnsamma urvalen</p><p>Välj 3 av 7 svenskar och 3 av 5 norrmän.</p><div class=\"facit-matte\">\\[\\binom73\\binom53=35\\cdot10=350\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{350}{3003}=\\frac{50}{429}\\approx0{,}117\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{50}{429}\\), cirka 11,7 %.</p></div></div></div>",
     "id": "1.687",
     "miniräknare": true,
     "geogebra": false,
@@ -33769,7 +33769,7 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att gruppen består av 2 svenskar, 3 norrmän och 1 dansk?",
         "t": "<p>Vid ett nordiskt möte finns 7 delegater från Sverige, 5 från Norge och 2 från Danmark. Sex personer väljs slumpvis till en arbetsgrupp.</p><p>Hur stor är sannolikheten att gruppen består av 2 svenskar, 3 norrmän och 1 dansk?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Välj 2 av de 7 svenskarna, 3 av de 5 norrmännen och 1 av de 2 danskarna. Dividera med alla möjliga sexgrupper.</p><div class=\"facit-matte\">\\[\\dfrac{\\binom72\\binom53\\binom21}{\\binom{14}{6}}=\\dfrac{21\\cdot10\\cdot2}{3\\,003}=\\dfrac{420}{3\\,003}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{20}{143}\\approx0{,}14\\), alltså cirka \\(14\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><p>Sex av 14 delegater väljs.</p><div class=\"facit-matte\">\\[\\binom{14}{6}=3003\\]</div></li><li><p class=\"facit-rubrik\">Räkna de gynnsamma urvalen</p><p>Välj 2 av 7 svenskar, 3 av 5 norrmän och 1 av 2 danskar.</p><div class=\"facit-matte\">\\[\\binom72\\binom53\\binom21=21\\cdot10\\cdot2=420\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{420}{3003}=\\frac{20}{143}\\approx0{,}140\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{20}{143}\\), cirka 14,0 %.</p></div>",
         "ledtrad": "<p>Välj ur varje land för sig och dela med alla sätt att välja sex.</p>",
         "niva": "E",
         "poang": "1/1/0",
@@ -33780,14 +33780,14 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att gruppen består av 3 svenskar och 3 norrmän?",
         "t": "<p>Vid ett nordiskt möte finns 7 delegater från Sverige, 5 från Norge och 2 från Danmark. Sex personer väljs slumpvis till en arbetsgrupp.</p><p>Hur stor är sannolikheten att gruppen består av 3 svenskar och 3 norrmän?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Välj 3 svenskar och 3 norrmän. Inga danskar ska väljas. Dividera antalet gynnsamma grupper med alla sexgrupper.</p><div class=\"facit-matte\">\\[\\dfrac{\\binom73\\binom53}{\\binom{14}{6}}=\\dfrac{35\\cdot10}{3\\,003}=\\dfrac{350}{3\\,003}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{50}{429}\\approx0{,}117\\), alltså cirka \\(11{,}7\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><p>Sex av 14 delegater väljs.</p><div class=\"facit-matte\">\\[\\binom{14}{6}=3003\\]</div></li><li><p class=\"facit-rubrik\">Räkna de gynnsamma urvalen</p><p>Välj 3 av 7 svenskar och 3 av 5 norrmän.</p><div class=\"facit-matte\">\\[\\binom73\\binom53=35\\cdot10=350\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{350}{3003}=\\frac{50}{429}\\approx0{,}117\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{50}{429}\\), cirka 11,7 %.</p></div>",
         "ledtrad": "<p>Välj ur varje land för sig.</p>",
         "niva": "E",
         "poang": "1/1/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Hypergeometrisk sannolikhet med flera grupper.</p>",
+    "ledtrad": "<p>Hur många ska väljas från varje land? På hur många sätt kan det göras?</p>",
     "traningsniva": 3
   },
   {
@@ -33798,7 +33798,7 @@ window.BANKMATF1 = [
     "poang": "1/1/0",
     "t": "<p>I en grupp med 16 elever har 4 betyget A, 6 betyget B, 4 betyget C och 2 betyget D. Man väljer slumpvis 8 elever.</p><p>Hur stor är sannolikheten att det blir 3 med A, 2 med B, 2 med C och 1 med D?</p>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Alla grupper med åtta av de sexton eleverna är lika sannolika. Välj eleverna inom varje betygsgrupp och multiplicera. Dividera sedan med antalet möjliga åttagrupper.</p><div class=\"facit-matte\">\\[\\dfrac{\\binom43\\binom62\\binom42\\binom21}{\\binom{16}{8}}=\\dfrac{4\\cdot15\\cdot6\\cdot2}{12\\,870}=\\dfrac{720}{12\\,870}=\\dfrac{8}{143}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{8}{143}\\approx0{,}0559\\), alltså cirka \\(5{,}59\\,\\%\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{16}{8}=12\\,870\\]</div></li><li><p class=\"facit-rubrik\">Räkna de gynnsamma urvalen</p><p>Välj eleverna ur varje betygsgrupp för sig.</p><div class=\"facit-matte\">\\[\\binom43\\binom62\\binom42\\binom21=4\\cdot15\\cdot6\\cdot2=720\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{720}{12\\,870}=\\frac{8}{143}\\approx0{,}0559\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{8}{143}\\), cirka 5,59 %.</p></div>",
     "id": "1.688",
     "miniräknare": true,
     "geogebra": false,
@@ -33811,7 +33811,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Välj ur varje betygsgrupp för sig.</p>",
+    "ledtrad": "<p>Hur många ska väljas ur varje betygsgrupp? På hur många sätt kan det göras?</p>",
     "traningsniva": 3
   },
   {
@@ -33822,7 +33822,7 @@ window.BANKMATF1 = [
     "poang": "1/1/0",
     "t": "<p>I en bokhylla står 5 kemiböcker och 4 matematikböcker. Du tar 3 böcker slumpmässigt.</p><p>Hur stor är sannolikheten att exakt en av dem är en matematikbok?</p>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Exakt en matematikbok betyder också exakt två kemiböcker. Välj dessa oberoende av varandra och dividera med antalet möjliga grupper av tre böcker.</p><div class=\"facit-matte\">\\[\\dfrac{\\binom41\\binom52}{\\binom93}=\\dfrac{4\\cdot10}{84}=\\dfrac{10}{21}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{10}{21}\\approx0{,}476\\), alltså cirka \\(47{,}6\\,\\%\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom93=84\\]</div></li><li><p class=\"facit-rubrik\">Räkna de gynnsamma urvalen</p><p>Välj 1 av 4 matematikböcker och 2 av 5 kemiböcker.</p><div class=\"facit-matte\">\\[\\binom41\\binom52=4\\cdot10=40\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{40}{84}=\\frac{10}{21}\\approx0{,}476\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{10}{21}\\), cirka 47,6 %.</p></div>",
     "id": "1.689",
     "miniräknare": true,
     "geogebra": false,
@@ -33835,7 +33835,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Välj en matematikbok och två kemiböcker.</p>",
+    "ledtrad": "<p>Hur många kemiböcker ska väljas om exakt en bok är en matematikbok?</p>",
     "traningsniva": 2
   },
   {
@@ -33846,7 +33846,7 @@ window.BANKMATF1 = [
     "poang": "0/2/0",
     "t": "<p>En tennisklubb har 8 spelare, bland dem Eva och Lars. Fyra spelare väljs slumpvis till en dubbelmatch.</p><p>Hur stor är sannolikheten att exakt en av Eva och Lars är med?</p>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Välj vem av dem (2 sätt) och 3 av de 6 andra:</p><div class=\"facit-matte\">\\[2\\cdot\\binom63=40\\]</div><p>Alla urval:</p><div class=\"facit-matte\">\\[\\binom84=70\\]</div><div class=\"facit-matte\">\\[\\dfrac{40}{70}=\\dfrac47\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{4}{7}\\approx0{,}571\\), alltså cirka \\(57{,}1\\,\\%\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom84=70\\]</div></li><li><p class=\"facit-rubrik\">Räkna de gynnsamma urvalen</p><p>Välj vem av Eva och Lars som är med. Välj sedan 3 av de 6 andra.</p><div class=\"facit-matte\">\\[\\binom21\\binom63=2\\cdot20=40\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{40}{70}=\\frac47\\approx0{,}571\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac47\\), cirka 57,1 %.</p></div>",
     "id": "1.690",
     "miniräknare": true,
     "geogebra": false,
@@ -33860,7 +33860,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Vem av dem är med, och hur många platser återstår?</p>",
+    "ledtrad": "<p>Vem av de två är med? Hur många platser är sedan kvar till de andra spelarna?</p>",
     "traningsniva": 3
   },
   {
@@ -33871,7 +33871,7 @@ window.BANKMATF1 = [
     "poang": "0/2/0",
     "t": "<p>I en låda ligger 6 mobiler av ett märke och 8 av ett annat. Noah tar 4 mobiler på en gång.</p><p>Hur stor är sannolikheten att minst en av dem är av det första märket?</p>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Inga av det första märket:</p><div class=\"facit-matte\">\\[\\dfrac{\\binom84}{\\binom{14}{4}}=\\dfrac{70}{1\\,001}\\]</div><p>Minst en:</p><div class=\"facit-matte\">\\[1-\\dfrac{70}{1\\,001}=\\dfrac{931}{1\\,001}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{133}{143}\\approx0{,}93\\), alltså cirka \\(93\\,\\%\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><p>Motsatsen är att alla fyra är av det andra märket.</p></li><li><p class=\"facit-rubrik\">Räkna urvalen med bara det andra märket</p><div class=\"facit-matte\">\\[\\binom84=70\\]</div><div class=\"facit-matte\">\\[\\binom{14}{4}=1001\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P=1-\\frac{70}{1001}=\\frac{931}{1001}=\\frac{133}{143}\\approx0{,}930\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{133}{143}\\), cirka 93,0 %.</p></div>",
     "id": "1.691",
     "miniräknare": true,
     "geogebra": false,
@@ -33885,7 +33885,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Använd komplementet: P(minst en) = 1 − P(ingen). Ingen av första märket betyder att alla fyra är av det andra.</p>",
+    "ledtrad": "<p>Vad är motsatsen till att minst en mobil är av det första märket?</p>",
     "traningsniva": 3
   },
   {
@@ -33896,7 +33896,7 @@ window.BANKMATF1 = [
     "poang": "0/2/0",
     "t": "<p>Bokstäverna R, Ö, N, T, G, E och N skrivs på var sin lapp. Lapparna dras en i taget och läggs i rad.</p><p>Hur stor är sannolikheten att det bildas ordet RÖNTGEN?</p>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Det finns \\(7!=5\\,040\\) lika sannolika ordningar av de sju lapparna. Två av dem ger RÖNTGEN, eftersom de två N-lapparna kan byta plats.</p><div class=\"facit-matte\">\\[\\dfrac{2}{5\\,040}=\\dfrac{1}{2\\,520}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{2520}\\approx0{,}000397\\), alltså cirka \\(0{,}0397\\,\\%\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla ordningar</p><p>Räkna de två N-lapparna som olika.</p><div class=\"facit-matte\">\\[7!=5040\\]</div></li><li><p class=\"facit-rubrik\">Räkna de gynnsamma ordningarna</p><p>De två N-lapparna kan byta plats, så 2 ordningar ger rätt ord.</p></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma ordningar med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{2}{5040}=\\frac{1}{2520}\\approx0{,}000397\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2520}\\), cirka 0,0397 %.</p></div>",
     "id": "1.692",
     "miniräknare": true,
     "geogebra": false,
@@ -33921,7 +33921,7 @@ window.BANKMATF1 = [
     "poang": "3/0/0",
     "t": "<p>Bokstäverna M, A, M, M och A skrivs på fem klossar. Klossarna dras på måfå och läggs i rad.</p><ol type=\"a\"><li>Hur stor är sannolikheten att ordet börjar på A?</li><li>Hur stor är sannolikheten att ordet börjar på AA?</li><li>Hur stor är sannolikheten att ordet börjar på MMM?</li></ol>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Två av de fem klossarna är A. Varje kloss är lika sannolik att dras först. 2 av 5 klossar är A: \\(\\dfrac25\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{2}{5}\\approx0{,}4\\), alltså cirka \\(40\\,\\%\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Efter ett A finns ett A kvar bland de fyra klossarna. Multiplicera de två sannolikheterna.</p><div class=\"facit-matte\">\\[\\dfrac25\\cdot\\dfrac14=\\dfrac{1}{10}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{10}\\approx0{,}1\\), alltså cirka \\(10\\,\\%\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Efter varje M finns ett färre M och en färre kloss kvar. De första tre dragen måste alla vara M.</p><div class=\"facit-matte\">\\[\\dfrac35\\cdot\\dfrac24\\cdot\\dfrac13=\\dfrac{1}{10}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{10}\\approx0{,}1\\), alltså cirka \\(10\\,\\%\\)</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bara den första klossen spelar roll</p><p>Två av de fem klossarna är A.</p><div class=\"facit-matte\">\\[P=\\frac25=0{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac25\\), alltså 40 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beroende händelser: sannolikheten ändras efter varje dragning</p><p>Efter ett A är 1 av de 4 klossarna A.</p><div class=\"facit-matte\">\\[P=\\frac25\\cdot\\frac14=\\frac{2}{20}=\\frac{1}{10}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{10}\\), alltså 10 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beroende händelser: sannolikheten ändras efter varje dragning</p><p>Efter varje M finns ett M färre och en kloss färre.</p><div class=\"facit-matte\">\\[P=\\frac35\\cdot\\frac24\\cdot\\frac13=\\frac{6}{60}=\\frac{1}{10}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{10}\\), alltså 10 %.</p></div></div></div>",
     "id": "1.693",
     "miniräknare": true,
     "geogebra": false,
@@ -33960,7 +33960,7 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att ordet börjar på A?",
         "t": "<p>Bokstäverna M, A, M, M och A skrivs på fem klossar. Klossarna dras på måfå och läggs i rad.</p><p>Hur stor är sannolikheten att ordet börjar på A?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Två av de fem klossarna är A. Varje kloss är lika sannolik att dras först. 2 av 5 klossar är A: \\(\\dfrac25\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{2}{5}\\approx0{,}4\\), alltså cirka \\(40\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bara den första klossen spelar roll</p><p>Två av de fem klossarna är A.</p><div class=\"facit-matte\">\\[P=\\frac25=0{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac25\\), alltså 40 %.</p></div>",
         "ledtrad": "<p>Bara första klossen spelar roll.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -33971,7 +33971,7 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att ordet börjar på AA?",
         "t": "<p>Bokstäverna M, A, M, M och A skrivs på fem klossar. Klossarna dras på måfå och läggs i rad.</p><p>Hur stor är sannolikheten att ordet börjar på AA?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Efter ett A finns ett A kvar bland de fyra klossarna. Multiplicera de två sannolikheterna.</p><div class=\"facit-matte\">\\[\\dfrac25\\cdot\\dfrac14=\\dfrac{1}{10}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{10}\\approx0{,}1\\), alltså cirka \\(10\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beroende händelser: sannolikheten ändras efter varje dragning</p><p>Efter ett A är 1 av de 4 klossarna A.</p><div class=\"facit-matte\">\\[P=\\frac25\\cdot\\frac14=\\frac{2}{20}=\\frac{1}{10}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{10}\\), alltså 10 %.</p></div>",
         "ledtrad": "<p>Hur många A finns kvar till andra platsen?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -33982,14 +33982,14 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att ordet börjar på MMM?",
         "t": "<p>Bokstäverna M, A, M, M och A skrivs på fem klossar. Klossarna dras på måfå och läggs i rad.</p><p>Hur stor är sannolikheten att ordet börjar på MMM?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Efter varje M finns ett färre M och en färre kloss kvar. De första tre dragen måste alla vara M.</p><div class=\"facit-matte\">\\[\\dfrac35\\cdot\\dfrac24\\cdot\\dfrac13=\\dfrac{1}{10}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{10}\\approx0{,}1\\), alltså cirka \\(10\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beroende händelser: sannolikheten ändras efter varje dragning</p><p>Efter varje M finns ett M färre och en kloss färre.</p><div class=\"facit-matte\">\\[P=\\frac35\\cdot\\frac24\\cdot\\frac13=\\frac{6}{60}=\\frac{1}{10}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{10}\\), alltså 10 %.</p></div>",
         "ledtrad": "<p>Multiplicera sannolikheterna för de tre första platserna.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Klossarna dras utan återläggning.</p>",
+    "ledtrad": "<p>Vilka klossar finns kvar efter varje dragning?</p>",
     "traningsniva": 2
   },
   {
@@ -34000,7 +34000,7 @@ window.BANKMATF1 = [
     "poang": "1/2/0",
     "t": "<p>En vanlig kortlek har 52 kort i fyra färger (spader, hjärter, ruter, klöver) med 13 valörer i varje. Man drar ett kort.</p><ol type=\"a\"><li>Hur stor är sannolikheten att kortet är en kung?</li><li>Hur stor är sannolikheten att kortet är en fyra, en femma eller en spader?</li><li>Hur stor är sannolikheten att kortet är en sjua, en åtta, en spader eller en hjärter?</li></ol>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>4 kungar av 52 kort:</p><div class=\"facit-matte\">\\[\\dfrac{4}{52}=\\dfrac{1}{13}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{13}\\approx0{,}0769\\), alltså cirka \\(7{,}69\\,\\%\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Fyror och femmor: 8 kort. Spader: 13 kort. Spader fyra och spader femma räknas två gånger.</p><div class=\"facit-matte\">\\[\\dfrac{8+13-2}{52}=\\dfrac{19}{52}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{19}{52}\\approx0{,}365\\), alltså cirka \\(36{,}5\\,\\%\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Sjuor och åttor: 8. Spader och hjärter: 26. Sjuor och åttor i spader eller hjärter räknas två gånger: 4.</p><div class=\"facit-matte\">\\[\\dfrac{8+26-4}{52}=\\dfrac{30}{52}=\\dfrac{15}{26}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{15}{26}\\approx0{,}577\\), alltså cirka \\(57{,}7\\,\\%\\)</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela antalet gynnsamma kort med alla kort</p><p>Det finns 4 kungar.</p><div class=\"facit-matte\">\\[P=\\frac{4}{52}=\\frac{1}{13}\\approx0{,}0769\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{13}\\), cirka 7,69 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna de gynnsamma korten</p><p>Det finns 8 fyror och femmor och 13 spader. Spader fyra och spader femma räknas två gånger, så dra bort 2.</p><div class=\"facit-matte\">\\[8+13-2=19\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma kort med alla kort</p><div class=\"facit-matte\">\\[P=\\frac{19}{52}\\approx0{,}365\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{19}{52}\\), cirka 36,5 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna de gynnsamma korten</p><p>Det finns 8 sjuor och åttor och 26 spader och hjärter. Fyra av sjuorna och åttorna är spader eller hjärter och räknas två gånger.</p><div class=\"facit-matte\">\\[8+26-4=30\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma kort med alla kort</p><div class=\"facit-matte\">\\[P=\\frac{30}{52}=\\frac{15}{26}\\approx0{,}577\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{15}{26}\\), cirka 57,7 %.</p></div></div></div>",
     "id": "1.694",
     "miniräknare": true,
     "geogebra": false,
@@ -34040,7 +34040,7 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att kortet är en kung?",
         "t": "<p>En vanlig kortlek har 52 kort i fyra färger (spader, hjärter, ruter, klöver) med 13 valörer i varje. Man drar ett kort.</p><p>Hur stor är sannolikheten att kortet är en kung?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>4 kungar av 52 kort:</p><div class=\"facit-matte\">\\[\\dfrac{4}{52}=\\dfrac{1}{13}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{13}\\approx0{,}0769\\), alltså cirka \\(7{,}69\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela antalet gynnsamma kort med alla kort</p><p>Det finns 4 kungar.</p><div class=\"facit-matte\">\\[P=\\frac{4}{52}=\\frac{1}{13}\\approx0{,}0769\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{13}\\), cirka 7,69 %.</p></div>",
         "ledtrad": "<p>Hur många kungar finns i leken?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -34051,7 +34051,7 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att kortet är en fyra, en femma eller en spader?",
         "t": "<p>En vanlig kortlek har 52 kort i fyra färger (spader, hjärter, ruter, klöver) med 13 valörer i varje. Man drar ett kort.</p><p>Hur stor är sannolikheten att kortet är en fyra, en femma eller en spader?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Fyror och femmor: 8 kort. Spader: 13 kort. Spader fyra och spader femma räknas två gånger.</p><div class=\"facit-matte\">\\[\\dfrac{8+13-2}{52}=\\dfrac{19}{52}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{19}{52}\\approx0{,}365\\), alltså cirka \\(36{,}5\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna de gynnsamma korten</p><p>Det finns 8 fyror och femmor och 13 spader. Spader fyra och spader femma räknas två gånger, så dra bort 2.</p><div class=\"facit-matte\">\\[8+13-2=19\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma kort med alla kort</p><div class=\"facit-matte\">\\[P=\\frac{19}{52}\\approx0{,}365\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{19}{52}\\), cirka 36,5 %.</p></div>",
         "ledtrad": "<p>Räkna korten i varje grupp och dra bort dem som räknats två gånger.</p>",
         "niva": "C",
         "poang": "0/1/0",
@@ -34062,14 +34062,14 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att kortet är en sjua, en åtta, en spader eller en hjärter?",
         "t": "<p>En vanlig kortlek har 52 kort i fyra färger (spader, hjärter, ruter, klöver) med 13 valörer i varje. Man drar ett kort.</p><p>Hur stor är sannolikheten att kortet är en sjua, en åtta, en spader eller en hjärter?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Sjuor och åttor: 8. Spader och hjärter: 26. Sjuor och åttor i spader eller hjärter räknas två gånger: 4.</p><div class=\"facit-matte\">\\[\\dfrac{8+26-4}{52}=\\dfrac{30}{52}=\\dfrac{15}{26}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{15}{26}\\approx0{,}577\\), alltså cirka \\(57{,}7\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna de gynnsamma korten</p><p>Det finns 8 sjuor och åttor och 26 spader och hjärter. Fyra av sjuorna och åttorna är spader eller hjärter och räknas två gånger.</p><div class=\"facit-matte\">\\[8+26-4=30\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma kort med alla kort</p><div class=\"facit-matte\">\\[P=\\frac{30}{52}=\\frac{15}{26}\\approx0{,}577\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{15}{26}\\), cirka 57,7 %.</p></div>",
         "ledtrad": "<p>Använd additionsprincipen och dra bort överlappet.</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Varje kort är lika sannolikt.</p>",
+    "ledtrad": "<p>Hur många kort uppfyller villkoret? Räknas något kort två gånger?</p>",
     "traningsniva": 3
   },
   {
@@ -34080,7 +34080,7 @@ window.BANKMATF1 = [
     "poang": "1/1/0",
     "t": "<p>Man drar två kort ur en vanlig kortlek med 52 kort utan återläggning.</p><ol type=\"a\"><li>Hur stor är sannolikheten att båda korten är kungar?</li><li>Hur stor är sannolikheten att minst ett av korten är en spader?</li></ol>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>\\(\\dfrac{4}{52}\\cdot\\dfrac{3}{51}=\\dfrac{12}{2\\,652}=\\dfrac{1}{221}\\), eller \\(\\dfrac{\\binom42}{\\binom{52}{2}}=\\dfrac{6}{1\\,326}=\\dfrac{1}{221}\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{221}\\approx0{,}00452\\), alltså cirka \\(0{,}452\\,\\%\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Ingen spader:</p><div class=\"facit-matte\">\\[\\dfrac{\\binom{39}{2}}{\\binom{52}{2}}=\\dfrac{741}{1\\,326}\\]</div><p>Minst en spader:</p><div class=\"facit-matte\">\\[1-\\dfrac{741}{1\\,326}=\\dfrac{585}{1\\,326}=\\dfrac{15}{34}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{15}{34}\\approx0{,}441\\), alltså cirka \\(44{,}1\\,\\%\\)</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beroende händelser: sannolikheten ändras efter varje dragning</p><p>Efter en kung är 3 av de 51 korten kungar.</p><div class=\"facit-matte\">\\[P=\\frac{4}{52}\\cdot\\frac{3}{51}=\\frac{12}{2652}=\\frac{1}{221}\\approx0{,}00452\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{221}\\), cirka 0,452 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><div class=\"facit-matte\">\\[P(\\text{minst en spader})=1-P(\\text{ingen spader})\\]</div></li><li><p class=\"facit-rubrik\">Räkna urvalen utan spader</p><p>Det finns 39 kort som inte är spader.</p><div class=\"facit-matte\">\\[\\binom{39}{2}=741\\]</div><div class=\"facit-matte\">\\[\\binom{52}{2}=1326\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P=1-\\frac{741}{1326}=\\frac{585}{1326}=\\frac{15}{34}\\approx0{,}441\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{15}{34}\\), cirka 44,1 %.</p></div></div></div>",
     "id": "1.695",
     "miniräknare": true,
     "geogebra": false,
@@ -34115,7 +34115,7 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att båda korten är kungar?",
         "t": "<p>Man drar två kort ur en vanlig kortlek med 52 kort utan återläggning.</p><p>Hur stor är sannolikheten att båda korten är kungar?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>\\(\\dfrac{4}{52}\\cdot\\dfrac{3}{51}=\\dfrac{12}{2\\,652}=\\dfrac{1}{221}\\), eller \\(\\dfrac{\\binom42}{\\binom{52}{2}}=\\dfrac{6}{1\\,326}=\\dfrac{1}{221}\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{221}\\approx0{,}00452\\), alltså cirka \\(0{,}452\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beroende händelser: sannolikheten ändras efter varje dragning</p><p>Efter en kung är 3 av de 51 korten kungar.</p><div class=\"facit-matte\">\\[P=\\frac{4}{52}\\cdot\\frac{3}{51}=\\frac{12}{2652}=\\frac{1}{221}\\approx0{,}00452\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{221}\\), cirka 0,452 %.</p></div>",
         "ledtrad": "<p>Använd ett träddiagram eller kombinationer.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -34126,14 +34126,14 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att minst ett av korten är en spader?",
         "t": "<p>Man drar två kort ur en vanlig kortlek med 52 kort utan återläggning.</p><p>Hur stor är sannolikheten att minst ett av korten är en spader?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Ingen spader:</p><div class=\"facit-matte\">\\[\\dfrac{\\binom{39}{2}}{\\binom{52}{2}}=\\dfrac{741}{1\\,326}\\]</div><p>Minst en spader:</p><div class=\"facit-matte\">\\[1-\\dfrac{741}{1\\,326}=\\dfrac{585}{1\\,326}=\\dfrac{15}{34}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{15}{34}\\approx0{,}441\\), alltså cirka \\(44{,}1\\,\\%\\)</p></div>",
-        "ledtrad": "<p>Använd komplementet: P(minst en) = 1 − P(ingen). Räkna sannolikheten att inget kort är en kung.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><div class=\"facit-matte\">\\[P(\\text{minst en spader})=1-P(\\text{ingen spader})\\]</div></li><li><p class=\"facit-rubrik\">Räkna urvalen utan spader</p><p>Det finns 39 kort som inte är spader.</p><div class=\"facit-matte\">\\[\\binom{39}{2}=741\\]</div><div class=\"facit-matte\">\\[\\binom{52}{2}=1326\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P=1-\\frac{741}{1326}=\\frac{585}{1326}=\\frac{15}{34}\\approx0{,}441\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{15}{34}\\), cirka 44,1 %.</p></div>",
+        "ledtrad": "<p>Vad är motsatsen till ”minst en spader”? Hur många kort i leken är inte spader?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Korten dras utan återläggning.</p>",
+    "ledtrad": "<p>Hur många kort finns kvar efter det första draget? Vad är motsatsen till ”minst en spader”?</p>",
     "traningsniva": 3
   },
   {
@@ -34142,9 +34142,9 @@ window.BANKMATF1 = [
     "niva": "A",
     "typ": "bridgehänder",
     "poang": "2/3/2",
-    "t": "<p>I bridge får man 13 kort ur en vanlig kortlek med 52 kort. Antag att korten blandas inför varje giv och att givarna är oberoende.</p><ol type=\"a\"><li>Hur stor är sannolikheten att få exakt 2 ess?</li><li>Hur stor är sannolikheten att få alla fyra ess?</li><li>Hur många givar måste man få för att sannolikheten att minst en gång få alla fyra ess ska vara större än 0,50? Svara med ett helt antal.</li></ol>",
+    "t": "<p>I bridge får man 13 kort ur en vanlig kortlek med 52 kort. Antag att korten blandas inför varje giv och att givarna är oberoende.</p><ol type=\"a\"><li>Hur stor är sannolikheten att få exakt 2 ess?</li><li>Hur stor är sannolikheten att få alla fyra ess?</li><li>Hur många givar måste man få för att sannolikheten att minst en gång få alla fyra ess ska vara större än 0,50?</li></ol>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Exakt två ess innebär två av de fyra essen och elva av de 48 andra korten. Ordningen i handen saknar betydelse.</p><div class=\"facit-matte\">\\[\\dfrac{\\binom42\\binom{48}{11}}{\\binom{52}{13}}\\approx0{,}213\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{4446}{20825}\\approx0{,}213\\), alltså cirka \\(21{,}3\\,\\%\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Alla fyra ess måste vara med. De övriga nio korten väljs bland de 48 icke-essen.</p><div class=\"facit-matte\">\\[\\dfrac{\\binom44\\binom{48}{9}}{\\binom{52}{13}}\\approx0{,}0026\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{11}{4165}\\approx0{,}00264\\), alltså cirka \\(0{,}264\\,\\%\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Ingen giv med fyra ess på n oberoende givar har sannolikheten (1 − p)ⁿ. Kravet på minst en sådan giv gäller komplementet. Sannolikheten för fyra ess på en giv är</p><div class=\"facit-matte\">\\[p=\\dfrac{\\binom{48}{9}}{\\binom{52}{13}}\\approx0{,}00264\\]</div><div class=\"facit-matte\">\\[1-(1-p)^n\\gt0{,}5\\iff n\\gt\\dfrac{\\ln0{,}5}{\\ln(1-p)}\\approx262{,}1\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 263 givar</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><p>Välj 2 av 4 ess och 11 av de 48 andra korten.</p><div class=\"facit-matte\">\\[P=\\frac{\\binom42\\binom{48}{11}}{\\binom{52}{13}}\\approx0{,}213\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 21,3 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><p>Alla 4 ess är med. De övriga 9 korten väljs bland 48.</p><div class=\"facit-matte\">\\[P=\\frac{\\binom44\\binom{48}{9}}{\\binom{52}{13}}\\approx0{,}00264\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 0,264 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fyra ess i en giv</p><div class=\"facit-matte\">\\[p=\\frac{\\binom{48}{9}}{\\binom{52}{13}}=\\frac{11}{4165}\\approx0{,}00264\\]</div></li><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><div class=\"facit-matte\">\\[P(\\text{minst en gång})=1-P(\\text{aldrig})=1-(1-p)^n\\]</div></li><li><p class=\"facit-rubrik\">Ställ upp olikheten</p><div class=\"facit-matte\">\\[1-(1-p)^n\\gt0{,}5\\]</div><div class=\"facit-matte\">\\[(1-p)^n\\lt0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Lös olikheten med logaritmer</p><p>\\(\\lg(1-p)\\) är negativt, så olikheten vänder vid divisionen.</p><div class=\"facit-matte\">\\[n\\gt\\frac{\\lg0{,}5}{\\lg(1-p)}\\approx262{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 263 givar.</p></div></div></div>",
     "id": "1.696",
     "miniräknare": true,
     "geogebra": false,
@@ -34184,7 +34184,7 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att få exakt 2 ess?",
         "t": "<p>I bridge får man 13 kort ur en vanlig kortlek med 52 kort. Antag att korten blandas inför varje giv och att givarna är oberoende.</p><p>Hur stor är sannolikheten att få exakt 2 ess?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Exakt två ess innebär två av de fyra essen och elva av de 48 andra korten. Ordningen i handen saknar betydelse.</p><div class=\"facit-matte\">\\[\\dfrac{\\binom42\\binom{48}{11}}{\\binom{52}{13}}\\approx0{,}213\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{4446}{20825}\\approx0{,}213\\), alltså cirka \\(21{,}3\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><p>Välj 2 av 4 ess och 11 av de 48 andra korten.</p><div class=\"facit-matte\">\\[P=\\frac{\\binom42\\binom{48}{11}}{\\binom{52}{13}}\\approx0{,}213\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 21,3 %.</p></div>",
         "ledtrad": "<p>Välj två ess och elva kort som inte är ess.</p>",
         "niva": "C",
         "poang": "1/1/0",
@@ -34195,7 +34195,7 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att få alla fyra ess?",
         "t": "<p>I bridge får man 13 kort ur en vanlig kortlek med 52 kort. Antag att korten blandas inför varje giv och att givarna är oberoende.</p><p>Hur stor är sannolikheten att få alla fyra ess?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Alla fyra ess måste vara med. De övriga nio korten väljs bland de 48 icke-essen.</p><div class=\"facit-matte\">\\[\\dfrac{\\binom44\\binom{48}{9}}{\\binom{52}{13}}\\approx0{,}0026\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{11}{4165}\\approx0{,}00264\\), alltså cirka \\(0{,}264\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><p>Alla 4 ess är med. De övriga 9 korten väljs bland 48.</p><div class=\"facit-matte\">\\[P=\\frac{\\binom44\\binom{48}{9}}{\\binom{52}{13}}\\approx0{,}00264\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 0,264 %.</p></div>",
         "ledtrad": "<p>Alla ess är med. Hur många andra kort ska väljas?</p>",
         "niva": "C",
         "poang": "1/1/0",
@@ -34203,16 +34203,16 @@ window.BANKMATF1 = [
       },
       {
         "etikett": "c",
-        "fraga": "Hur många givar måste man få för att sannolikheten att minst en gång få alla fyra ess ska vara större än 0,50? Svara med ett helt antal.",
+        "fraga": "Hur många givar måste man få för att sannolikheten att minst en gång få alla fyra ess ska vara större än 0,50?",
         "t": "<p>I bridge får man 13 kort ur en vanlig kortlek med 52 kort. Antag att korten blandas inför varje giv och att givarna är oberoende. Svara med ett helt antal.</p><p>Hur många givar måste man få för att sannolikheten att minst en gång få alla fyra ess ska vara större än 0,50?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Ingen giv med fyra ess på n oberoende givar har sannolikheten (1 − p)ⁿ. Kravet på minst en sådan giv gäller komplementet. Sannolikheten för fyra ess på en giv är</p><div class=\"facit-matte\">\\[p=\\dfrac{\\binom{48}{9}}{\\binom{52}{13}}\\approx0{,}00264\\]</div><div class=\"facit-matte\">\\[1-(1-p)^n\\gt0{,}5\\iff n\\gt\\dfrac{\\ln0{,}5}{\\ln(1-p)}\\approx262{,}1\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 263 givar</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fyra ess i en giv</p><div class=\"facit-matte\">\\[p=\\frac{\\binom{48}{9}}{\\binom{52}{13}}=\\frac{11}{4165}\\approx0{,}00264\\]</div></li><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><div class=\"facit-matte\">\\[P(\\text{minst en gång})=1-P(\\text{aldrig})=1-(1-p)^n\\]</div></li><li><p class=\"facit-rubrik\">Ställ upp olikheten</p><div class=\"facit-matte\">\\[1-(1-p)^n\\gt0{,}5\\]</div><div class=\"facit-matte\">\\[(1-p)^n\\lt0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Lös olikheten med logaritmer</p><p>\\(\\lg(1-p)\\) är negativt, så olikheten vänder vid divisionen.</p><div class=\"facit-matte\">\\[n\\gt\\frac{\\lg0{,}5}{\\lg(1-p)}\\approx262{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 263 givar.</p></div>",
         "ledtrad": "<p>Använd komplementet: sannolikheten att aldrig få fyra ess på \\(n\\) givar.</p>",
         "niva": "A",
         "poang": "0/1/2",
         "traningsniva": 5
       }
     ],
-    "ledtrad": "<p>Hypergeometrisk sannolikhet.</p>",
+    "ledtrad": "<p>Hur många ess och hur många andra kort ska finnas i handen? Vad är motsatsen till ”minst en gång”?</p>",
     "traningsniva": 5
   },
   {
@@ -34223,7 +34223,7 @@ window.BANKMATF1 = [
     "poang": "0/1/0",
     "t": "<p>I poker har du fått fyra kort: ruter 2, spader 5, klöver 8 och hjärter dam. Det femte kortet tas slumpvis bland de 48 kort du inte har sett.</p><p>Hur stor är sannolikheten att du får ett par?</p>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Ett par uppstår om det femte kortet är en tvåa, femma, åtta eller dam. Av varje valör finns 3 kvar: \\(4\\cdot3=12\\) gynnsamma kort av 48.</p><div class=\"facit-matte\">\\[\\dfrac{12}{48}=\\dfrac14\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{4}\\approx0{,}25\\), alltså cirka \\(25\\,\\%\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna de gynnsamma korten</p><p>En tvåa, femma, åtta eller dam ger ett par. Det finns 3 kvar av varje.</p><div class=\"facit-matte\">\\[4\\cdot3=12\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma kort med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{12}{48}=\\frac14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac14\\), alltså 25 %.</p></div>",
     "id": "1.697",
     "miniräknare": true,
     "geogebra": false,
@@ -34237,7 +34237,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Hur många kort finns kvar som ger ett par?</p>",
+    "ledtrad": "<p>Vilka valörer ger ett par? Hur många kort av varje finns kvar?</p>",
     "traningsniva": 3
   },
   {
@@ -34248,7 +34248,7 @@ window.BANKMATF1 = [
     "poang": "0/2/1",
     "t": "<p>I poker har du tre kungar, en klöver 10 och en hjärter 2. Du lägger bort tian och tvåan och får två nya kort ur de 47 kort som återstår i leken.</p><ol type=\"a\"><li>Hur stor är sannolikheten att du får fyrtal (fyra kungar)?</li><li>Hur stor är sannolikheten att du får kåk (tre kungar och ett par)?</li></ol>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Den sista kungen och vilket annat kort som helst:</p><div class=\"facit-matte\">\\[\\dfrac{1\\cdot46}{\\binom{47}{2}}=\\dfrac{46}{1\\,081}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{2}{47}\\approx0{,}0426\\), alltså cirka \\(4{,}26\\,\\%\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Paret får inte vara kungar. Tior och tvåor har 3 kort kvar var, övriga 10 valörer har 4 kvar:</p><div class=\"facit-matte\">\\[2\\binom32+10\\binom42=6+60=66\\]</div><div class=\"facit-matte\">\\[\\dfrac{66}{1\\,081}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{66}{1081}\\approx0{,}0611\\), alltså cirka \\(6{,}11\\,\\%\\)</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{47}{2}=1081\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna de gynnsamma urvalen</p><p>Den sista kungen ska vara med. Det andra kortet är något av de 46 övriga.</p><div class=\"facit-matte\">\\[1\\cdot46=46\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{46}{1081}=\\frac{2}{47}\\approx0{,}0426\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{2}{47}\\), cirka 4,26 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna paren valör för valör</p><p>De nya korten ska bilda ett par, men inte av kungar. En tia och en tvåa är borta, så av de valörerna finns 3 kort kvar. Av de 10 andra valörerna finns 4 kort kvar.</p><div class=\"facit-matte\">\\[2\\cdot\\binom32+10\\cdot\\binom42=6+60=66\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{66}{1081}\\approx0{,}0611\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{66}{1081}\\), cirka 6,11 %.</p></div></div></div>",
     "id": "1.698",
     "miniräknare": true,
     "geogebra": false,
@@ -34284,7 +34284,7 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att du får fyrtal (fyra kungar)?",
         "t": "<p>I poker har du tre kungar, en klöver 10 och en hjärter 2. Du lägger bort tian och tvåan och får två nya kort ur de 47 kort som återstår i leken.</p><p>Hur stor är sannolikheten att du får fyrtal (fyra kungar)?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Den sista kungen och vilket annat kort som helst:</p><div class=\"facit-matte\">\\[\\dfrac{1\\cdot46}{\\binom{47}{2}}=\\dfrac{46}{1\\,081}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{2}{47}\\approx0{,}0426\\), alltså cirka \\(4{,}26\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{47}{2}=1081\\]</div></li><li><p class=\"facit-rubrik\">Räkna de gynnsamma urvalen</p><p>Den sista kungen ska vara med. Det andra kortet är något av de 46 övriga.</p><div class=\"facit-matte\">\\[1\\cdot46=46\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{46}{1081}=\\frac{2}{47}\\approx0{,}0426\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{2}{47}\\), cirka 4,26 %.</p></div>",
         "ledtrad": "<p>Ett av de nya korten måste vara den sista kungen.</p>",
         "niva": "C",
         "poang": "0/1/0",
@@ -34295,14 +34295,14 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att du får kåk (tre kungar och ett par)?",
         "t": "<p>I poker har du tre kungar, en klöver 10 och en hjärter 2. Du lägger bort tian och tvåan och får två nya kort ur de 47 kort som återstår i leken.</p><p>Hur stor är sannolikheten att du får kåk (tre kungar och ett par)?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Paret får inte vara kungar. Tior och tvåor har 3 kort kvar var, övriga 10 valörer har 4 kvar:</p><div class=\"facit-matte\">\\[2\\binom32+10\\binom42=6+60=66\\]</div><div class=\"facit-matte\">\\[\\dfrac{66}{1\\,081}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{66}{1081}\\approx0{,}0611\\), alltså cirka \\(6{,}11\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{47}{2}=1081\\]</div></li><li><p class=\"facit-rubrik\">Räkna paren valör för valör</p><p>De nya korten ska bilda ett par, men inte av kungar. En tia och en tvåa är borta, så av de valörerna finns 3 kort kvar. Av de 10 andra valörerna finns 4 kort kvar.</p><div class=\"facit-matte\">\\[2\\cdot\\binom32+10\\cdot\\binom42=6+60=66\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{66}{1081}\\approx0{,}0611\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{66}{1081}\\), cirka 6,11 %.</p></div>",
         "ledtrad": "<p>Räkna paren valör för valör. Tänk på vilka kort som redan har lagts bort.</p>",
         "niva": "A",
         "poang": "0/1/1",
         "traningsniva": 4
       }
     ],
-    "ledtrad": "<p>Två kort väljs bland 47.</p>",
+    "ledtrad": "<p>Vilka kort finns kvar i leken? Hur många sätt finns det att få rätt par av nya kort?</p>",
     "traningsniva": 4
   },
   {
@@ -34313,7 +34313,7 @@ window.BANKMATF1 = [
     "poang": "0/3/1",
     "t": "<p>I poker har du hjärter 4, hjärter 5, hjärter 7, spader 2 och ruter knekt. Du lägger bort spader 2 och ruter knekt och får två nya kort ur de 47 som återstår.</p><ol type=\"a\"><li>Hur stor är sannolikheten att du får en stege som inte är färgstege?</li><li>Hur stor är sannolikheten att du får färg som inte är färgstege?</li></ol>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Stege kräver 3 och 6 eller 6 och 8: \\(4\\cdot4+4\\cdot4=32\\) par. Två av dem (hjärter 3 och 6, hjärter 6 och 8) ger färgstege.</p><div class=\"facit-matte\">\\[\\dfrac{30}{1\\,081}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{30}{1081}\\approx0{,}0278\\), alltså cirka \\(2{,}78\\,\\%\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Två av de 10 återstående hjärterkorten:</p><div class=\"facit-matte\">\\[\\binom{10}{2}=45\\]</div><p>Två av dem ger färgstege.</p><div class=\"facit-matte\">\\[\\dfrac{43}{1\\,081}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{43}{1081}\\approx0{,}0398\\), alltså cirka \\(3{,}98\\,\\%\\)</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{47}{2}=1081\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla stegar</p><p>Korten 4, 5 och 7 behöver 3 och 6 eller 6 och 8. Det finns 4 kort av varje valör.</p><div class=\"facit-matte\">\\[4\\cdot4+4\\cdot4=32\\]</div></li><li><p class=\"facit-rubrik\">Ta bort färgstegarna</p><p>Två av valen har bara hjärter.</p><div class=\"facit-matte\">\\[32-2=30\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{30}{1081}\\approx0{,}0278\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{30}{1081}\\), cirka 2,78 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla sätt att få färg</p><p>Det finns 10 hjärter kvar, och två av dem behövs.</p><div class=\"facit-matte\">\\[\\binom{10}{2}=45\\]</div></li><li><p class=\"facit-rubrik\">Ta bort färgstegarna</p><p>Hjärter 3 och 6 samt hjärter 6 och 8 ger färgstege.</p><div class=\"facit-matte\">\\[45-2=43\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{43}{1081}\\approx0{,}0398\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{43}{1081}\\), cirka 3,98 %.</p></div></div></div>",
     "id": "1.699",
     "miniräknare": true,
     "geogebra": false,
@@ -34349,7 +34349,7 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att du får en stege som inte är färgstege?",
         "t": "<p>I poker har du hjärter 4, hjärter 5, hjärter 7, spader 2 och ruter knekt. Du lägger bort spader 2 och ruter knekt och får två nya kort ur de 47 som återstår.</p><p>Hur stor är sannolikheten att du får en stege som inte är färgstege?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Stege kräver 3 och 6 eller 6 och 8: \\(4\\cdot4+4\\cdot4=32\\) par. Två av dem (hjärter 3 och 6, hjärter 6 och 8) ger färgstege.</p><div class=\"facit-matte\">\\[\\dfrac{30}{1\\,081}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{30}{1081}\\approx0{,}0278\\), alltså cirka \\(2{,}78\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{47}{2}=1081\\]</div></li><li><p class=\"facit-rubrik\">Räkna alla stegar</p><p>Korten 4, 5 och 7 behöver 3 och 6 eller 6 och 8. Det finns 4 kort av varje valör.</p><div class=\"facit-matte\">\\[4\\cdot4+4\\cdot4=32\\]</div></li><li><p class=\"facit-rubrik\">Ta bort färgstegarna</p><p>Två av valen har bara hjärter.</p><div class=\"facit-matte\">\\[32-2=30\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{30}{1081}\\approx0{,}0278\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{30}{1081}\\), cirka 2,78 %.</p></div>",
         "ledtrad": "<p>Vilka två kort kompletterar 4, 5, 7 till fem kort i följd?</p>",
         "niva": "A",
         "poang": "0/1/1",
@@ -34360,14 +34360,14 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att du får färg som inte är färgstege?",
         "t": "<p>I poker har du hjärter 4, hjärter 5, hjärter 7, spader 2 och ruter knekt. Du lägger bort spader 2 och ruter knekt och får två nya kort ur de 47 som återstår.</p><p>Hur stor är sannolikheten att du får färg som inte är färgstege?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Två av de 10 återstående hjärterkorten:</p><div class=\"facit-matte\">\\[\\binom{10}{2}=45\\]</div><p>Två av dem ger färgstege.</p><div class=\"facit-matte\">\\[\\dfrac{43}{1\\,081}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{43}{1081}\\approx0{,}0398\\), alltså cirka \\(3{,}98\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{47}{2}=1081\\]</div></li><li><p class=\"facit-rubrik\">Räkna alla sätt att få färg</p><p>Det finns 10 hjärter kvar, och två av dem behövs.</p><div class=\"facit-matte\">\\[\\binom{10}{2}=45\\]</div></li><li><p class=\"facit-rubrik\">Ta bort färgstegarna</p><p>Hjärter 3 och 6 samt hjärter 6 och 8 ger färgstege.</p><div class=\"facit-matte\">\\[45-2=43\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{43}{1081}\\approx0{,}0398\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{43}{1081}\\), cirka 3,98 %.</p></div>",
         "ledtrad": "<p>Hur många hjärterkort finns kvar?</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 4
       }
     ],
-    "ledtrad": "<p>Två kort väljs bland 47.</p>",
+    "ledtrad": "<p>Vilka två kort behövs? Vilka av de valen ger färgstege och ska tas bort?</p>",
     "traningsniva": 4
   },
   {
@@ -34378,7 +34378,7 @@ window.BANKMATF1 = [
     "poang": "4/0/0",
     "t": "<p>Du kastar en vanlig tärning två gånger. Det finns 36 lika sannolika utfall.</p><ol type=\"a\"><li>Hur stor är sannolikheten att summan blir 6?</li><li>Hur stor är sannolikheten att minst en tärning visar 4?</li><li>Hur stor är sannolikheten att exakt en tärning visar 5?</li><li>Hur stor är sannolikheten att summan blir större än 4?</li></ol>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>(1,5), (2,4), (3,3), (4,2), (5,1): 5 utfall.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5}{36}\\approx0{,}139\\), alltså cirka \\(13{,}9\\,\\%\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Ingen fyra: \\(5\\cdot5=25\\) utfall. Minst en fyra:</p><div class=\"facit-matte\">\\[36-25=11\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{11}{36}\\approx0{,}306\\), alltså cirka \\(30{,}6\\,\\%\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Femma på första men inte andra: 5 utfall, och tvärtom: 5 utfall.</p><div class=\"facit-matte\">\\[\\dfrac{10}{36}=\\dfrac{5}{18}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5}{18}\\approx0{,}278\\), alltså cirka \\(27{,}8\\,\\%\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Summa högst 4: (1,1), (1,2), (2,1), (1,3), (2,2), (3,1): 6 utfall.</p><div class=\"facit-matte\">\\[1-\\dfrac{6}{36}=\\dfrac56\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5}{6}\\approx0{,}833\\), alltså cirka \\(83{,}3\\,\\%\\)</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna de gynnsamma utfallen</p><p>Summan 6 fås av (1, 5), (2, 4), (3, 3), (4, 2) och (5, 1), alltså 5 utfall.</p><div class=\"facit-matte\">\\[P=\\frac{5}{36}\\approx0{,}139\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{36}\\), cirka 13,9 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><p>Ingen fyra ger \\(5\\cdot5=25\\) utfall.</p><div class=\"facit-matte\">\\[36-25=11\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P=\\frac{11}{36}\\approx0{,}306\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{11}{36}\\), cirka 30,6 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp i fall efter vilket kast som ger femman</p><p>Femman kommer i ett av kasten. Det andra kastet kan visa 5 olika tal.</p><div class=\"facit-matte\">\\[5+5=10\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P=\\frac{10}{36}=\\frac{5}{18}\\approx0{,}278\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{18}\\), cirka 27,8 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><p>Summan är högst 4 för (1, 1), (1, 2), (2, 1), (1, 3), (2, 2) och (3, 1), alltså 6 utfall.</p></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P=1-\\frac{6}{36}=\\frac56\\approx0{,}833\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac56\\), cirka 83,3 %.</p></div></div></div>",
     "id": "1.700",
     "miniräknare": true,
     "geogebra": false,
@@ -34422,7 +34422,7 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att summan blir 6?",
         "t": "<p>Du kastar en vanlig tärning två gånger. Det finns 36 lika sannolika utfall.</p><p>Hur stor är sannolikheten att summan blir 6?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>(1,5), (2,4), (3,3), (4,2), (5,1): 5 utfall.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5}{36}\\approx0{,}139\\), alltså cirka \\(13{,}9\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna de gynnsamma utfallen</p><p>Summan 6 fås av (1, 5), (2, 4), (3, 3), (4, 2) och (5, 1), alltså 5 utfall.</p><div class=\"facit-matte\">\\[P=\\frac{5}{36}\\approx0{,}139\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{36}\\), cirka 13,9 %.</p></div>",
         "ledtrad": "<p>Räkna upp alla utfall med summan 6.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -34433,7 +34433,7 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att minst en tärning visar 4?",
         "t": "<p>Du kastar en vanlig tärning två gånger. Det finns 36 lika sannolika utfall.</p><p>Hur stor är sannolikheten att minst en tärning visar 4?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Ingen fyra: \\(5\\cdot5=25\\) utfall. Minst en fyra:</p><div class=\"facit-matte\">\\[36-25=11\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{11}{36}\\approx0{,}306\\), alltså cirka \\(30{,}6\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><p>Ingen fyra ger \\(5\\cdot5=25\\) utfall.</p><div class=\"facit-matte\">\\[36-25=11\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P=\\frac{11}{36}\\approx0{,}306\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{11}{36}\\), cirka 30,6 %.</p></div>",
         "ledtrad": "<p>Räkna de gynnsamma utfallen bland de 36. För minst en fyra kan du använda komplementet.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -34444,7 +34444,7 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att exakt en tärning visar 5?",
         "t": "<p>Du kastar en vanlig tärning två gånger. Det finns 36 lika sannolika utfall.</p><p>Hur stor är sannolikheten att exakt en tärning visar 5?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Femma på första men inte andra: 5 utfall, och tvärtom: 5 utfall.</p><div class=\"facit-matte\">\\[\\dfrac{10}{36}=\\dfrac{5}{18}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5}{18}\\approx0{,}278\\), alltså cirka \\(27{,}8\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp i fall efter vilket kast som ger femman</p><p>Femman kommer i ett av kasten. Det andra kastet kan visa 5 olika tal.</p><div class=\"facit-matte\">\\[5+5=10\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P=\\frac{10}{36}=\\frac{5}{18}\\approx0{,}278\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{18}\\), cirka 27,8 %.</p></div>",
         "ledtrad": "<p>Vilken tärning visar femman?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -34455,14 +34455,14 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att summan blir större än 4?",
         "t": "<p>Du kastar en vanlig tärning två gånger. Det finns 36 lika sannolika utfall.</p><p>Hur stor är sannolikheten att summan blir större än 4?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Summa högst 4: (1,1), (1,2), (2,1), (1,3), (2,2), (3,1): 6 utfall.</p><div class=\"facit-matte\">\\[1-\\dfrac{6}{36}=\\dfrac56\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5}{6}\\approx0{,}833\\), alltså cirka \\(83{,}3\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><p>Summan är högst 4 för (1, 1), (1, 2), (2, 1), (1, 3), (2, 2) och (3, 1), alltså 6 utfall.</p></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P=1-\\frac{6}{36}=\\frac56\\approx0{,}833\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac56\\), cirka 83,3 %.</p></div>",
         "ledtrad": "<p>Det är lättare att räkna de utfall som inte uppfyller villkoret.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Gör gärna en tabell över de 36 utfallen.</p>",
+    "ledtrad": "<p>Vilka av de 36 utfallen uppfyller villkoret? Är det lättare att räkna dem som inte gör det?</p>",
     "traningsniva": 2
   },
   {
@@ -34473,7 +34473,7 @@ window.BANKMATF1 = [
     "poang": "2/1/0",
     "t": "<p>En tärning T\\(n\\) har \\(n\\) sidor numrerade 1 till \\(n\\). Alla sidor är lika sannolika och kasten är oberoende. Två tärningar kastas och man vill ha summan 8.</p><ol type=\"a\"><li>Hur stor är sannolikheten för summan 8 med två T8?</li><li>Hur stor är sannolikheten för summan 8 med en T6 och en T4?</li><li>Hur stor är sannolikheten för summan 8 med en T20 och en T12?</li></ol>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>(1,7), (2,6), …, (7,1): 7 utfall av</p><div class=\"facit-matte\">\\[8^2=64\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{7}{64}\\approx0{,}109\\), alltså cirka \\(10{,}9\\,\\%\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>(4,4), (5,3), (6,2): 3 utfall av</p><div class=\"facit-matte\">\\[6\\cdot4=24\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{8}\\approx0{,}125\\), alltså cirka \\(12{,}5\\,\\%\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>(1,7), (2,6), …, (7,1): 7 utfall av</p><div class=\"facit-matte\">\\[20\\cdot12=240\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{7}{240}\\approx0{,}0292\\), alltså cirka \\(2{,}92\\,\\%\\)</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla utfall</p><div class=\"facit-matte\">\\[8\\cdot8=64\\]</div></li><li><p class=\"facit-rubrik\">Räkna de gynnsamma utfallen</p><p>Den första tärningen kan visa 1 till 7. Den andra är sedan bestämd.</p><div class=\"facit-matte\">\\[P=\\frac{7}{64}\\approx0{,}109\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{64}\\), cirka 10,9 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla utfall</p><div class=\"facit-matte\">\\[6\\cdot4=24\\]</div></li><li><p class=\"facit-rubrik\">Räkna de gynnsamma utfallen</p><p>Paren är (4, 4), (5, 3) och (6, 2).</p><div class=\"facit-matte\">\\[P=\\frac{3}{24}=\\frac18=0{,}125\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac18\\), alltså 12,5 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla utfall</p><div class=\"facit-matte\">\\[20\\cdot12=240\\]</div></li><li><p class=\"facit-rubrik\">Räkna de gynnsamma utfallen</p><p>Paren är (1, 7), (2, 6), (3, 5), (4, 4), (5, 3), (6, 2) och (7, 1).</p><div class=\"facit-matte\">\\[P=\\frac{7}{240}\\approx0{,}0292\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{240}\\), cirka 2,92 %.</p></div></div></div>",
     "id": "1.701",
     "miniräknare": true,
     "geogebra": false,
@@ -34513,7 +34513,7 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten för summan 8 med två T8?",
         "t": "<p>En tärning T\\(n\\) har \\(n\\) sidor numrerade 1 till \\(n\\). Alla sidor är lika sannolika och kasten är oberoende. Två tärningar kastas och man vill ha summan 8.</p><p>Hur stor är sannolikheten för summan 8 med två T8?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>(1,7), (2,6), …, (7,1): 7 utfall av</p><div class=\"facit-matte\">\\[8^2=64\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{7}{64}\\approx0{,}109\\), alltså cirka \\(10{,}9\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla utfall</p><div class=\"facit-matte\">\\[8\\cdot8=64\\]</div></li><li><p class=\"facit-rubrik\">Räkna de gynnsamma utfallen</p><p>Den första tärningen kan visa 1 till 7. Den andra är sedan bestämd.</p><div class=\"facit-matte\">\\[P=\\frac{7}{64}\\approx0{,}109\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{64}\\), cirka 10,9 %.</p></div>",
         "ledtrad": "<p>Räkna utfallen med summan 8 och dela med antalet utfall.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -34524,7 +34524,7 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten för summan 8 med en T6 och en T4?",
         "t": "<p>En tärning T\\(n\\) har \\(n\\) sidor numrerade 1 till \\(n\\). Alla sidor är lika sannolika och kasten är oberoende. Två tärningar kastas och man vill ha summan 8.</p><p>Hur stor är sannolikheten för summan 8 med en T6 och en T4?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>(4,4), (5,3), (6,2): 3 utfall av</p><div class=\"facit-matte\">\\[6\\cdot4=24\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{8}\\approx0{,}125\\), alltså cirka \\(12{,}5\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla utfall</p><div class=\"facit-matte\">\\[6\\cdot4=24\\]</div></li><li><p class=\"facit-rubrik\">Räkna de gynnsamma utfallen</p><p>Paren är (4, 4), (5, 3) och (6, 2).</p><div class=\"facit-matte\">\\[P=\\frac{3}{24}=\\frac18=0{,}125\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac18\\), alltså 12,5 %.</p></div>",
         "ledtrad": "<p>T4 visar högst 4. Vilka par ger 8?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -34535,14 +34535,14 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten för summan 8 med en T20 och en T12?",
         "t": "<p>En tärning T\\(n\\) har \\(n\\) sidor numrerade 1 till \\(n\\). Alla sidor är lika sannolika och kasten är oberoende. Två tärningar kastas och man vill ha summan 8.</p><p>Hur stor är sannolikheten för summan 8 med en T20 och en T12?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>(1,7), (2,6), …, (7,1): 7 utfall av</p><div class=\"facit-matte\">\\[20\\cdot12=240\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{7}{240}\\approx0{,}0292\\), alltså cirka \\(2{,}92\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla utfall</p><div class=\"facit-matte\">\\[20\\cdot12=240\\]</div></li><li><p class=\"facit-rubrik\">Räkna de gynnsamma utfallen</p><p>Paren är (1, 7), (2, 6), (3, 5), (4, 4), (5, 3), (6, 2) och (7, 1).</p><div class=\"facit-matte\">\\[P=\\frac{7}{240}\\approx0{,}0292\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{240}\\), cirka 2,92 %.</p></div>",
         "ledtrad": "<p>Vilka värden kan T12 visa för att summan ska bli 8?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Alla sidor är lika sannolika.</p>",
+    "ledtrad": "<p>Hur många utfall finns det totalt? Vilka par ger summan 8?</p>",
     "traningsniva": 3
   },
   {
@@ -34553,7 +34553,7 @@ window.BANKMATF1 = [
     "poang": "0/4/0",
     "t": "<p>Nils kastar två vanliga tärningar och räknar summan. Jesper kastar en tärning T12 som visar 1–12. Den som får högst vinner. Lika betyder oavgjort.</p><ol type=\"a\"><li>Hur stor är sannolikheten att Nils vinner?</li><li>Hur stor är sannolikheten att Jesper vinner?</li></ol>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Det finns \\(36\\cdot12=432\\) lika sannolika utfall. Nils summa \\(s\\) slår Jespers tal i \\(s-1\\) fall av 12. Summera över Nils 36 utfall:</p><div class=\"facit-matte\">\\[\\sum(s-1)=36\\cdot7-36=216\\]</div><div class=\"facit-matte\">\\[\\dfrac{216}{432}=\\dfrac12\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{2}\\approx0{,}5\\), alltså cirka \\(50\\,\\%\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Jesper vinner om hans tal är större än \\(s\\): \\(12-s\\) av 12 fall.</p><div class=\"facit-matte\">\\[\\sum(12-s)=36\\cdot12-36\\cdot7=180\\]</div><div class=\"facit-matte\">\\[\\dfrac{180}{432}=\\dfrac{5}{12}\\]</div><p>Resten, \\(\\dfrac{1}{12}\\), blir oavgjort.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5}{12}\\approx0{,}417\\), alltså cirka \\(41{,}7\\,\\%\\)</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla utfall</p><div class=\"facit-matte\">\\[36\\cdot12=432\\]</div></li><li><p class=\"facit-rubrik\">Addera summorna för två tärningar</p><p>Medelvärdet av de 36 summorna är 7. Tillsammans blir de</p><div class=\"facit-matte\">\\[36\\cdot7=252\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna utfallen där Nils vinner</p><p>När Nils har summan \\(s\\) är \\(s-1\\) av Jespers tal mindre. Addera \\(s-1\\) för alla 36 utfall.</p><div class=\"facit-matte\">\\[252-36\\cdot1=216\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P=\\frac{216}{432}=\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac12\\), alltså 50 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna utfallen där Jesper vinner</p><p>När Nils har summan \\(s\\) är \\(12-s\\) av Jespers tal större. Addera \\(12-s\\) för alla 36 utfall.</p><div class=\"facit-matte\">\\[36\\cdot12-252=180\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P=\\frac{180}{432}=\\frac{5}{12}\\approx0{,}417\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{12}\\), cirka 41,7 %.</p></div></div></div>",
     "id": "1.702",
     "miniräknare": true,
     "geogebra": false,
@@ -34588,7 +34588,7 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att Nils vinner?",
         "t": "<p>Nils kastar två vanliga tärningar och räknar summan. Jesper kastar en tärning T12 som visar 1–12. Den som får högst vinner. Lika betyder oavgjort.</p><p>Hur stor är sannolikheten att Nils vinner?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Det finns \\(36\\cdot12=432\\) lika sannolika utfall. Nils summa \\(s\\) slår Jespers tal i \\(s-1\\) fall av 12. Summera över Nils 36 utfall:</p><div class=\"facit-matte\">\\[\\sum(s-1)=36\\cdot7-36=216\\]</div><div class=\"facit-matte\">\\[\\dfrac{216}{432}=\\dfrac12\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{2}\\approx0{,}5\\), alltså cirka \\(50\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla utfall</p><div class=\"facit-matte\">\\[36\\cdot12=432\\]</div></li><li><p class=\"facit-rubrik\">Addera summorna för två tärningar</p><p>Medelvärdet av de 36 summorna är 7. Tillsammans blir de</p><div class=\"facit-matte\">\\[36\\cdot7=252\\]</div></li><li><p class=\"facit-rubrik\">Räkna utfallen där Nils vinner</p><p>När Nils har summan \\(s\\) är \\(s-1\\) av Jespers tal mindre. Addera \\(s-1\\) för alla 36 utfall.</p><div class=\"facit-matte\">\\[252-36\\cdot1=216\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P=\\frac{216}{432}=\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac12\\), alltså 50 %.</p></div>",
         "ledtrad": "<p>Om Nils får summan \\(s\\), hur många av Jespers tal är mindre?</p>",
         "niva": "C",
         "poang": "0/2/0",
@@ -34599,14 +34599,14 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att Jesper vinner?",
         "t": "<p>Nils kastar två vanliga tärningar och räknar summan. Jesper kastar en tärning T12 som visar 1–12. Den som får högst vinner. Lika betyder oavgjort.</p><p>Hur stor är sannolikheten att Jesper vinner?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Jesper vinner om hans tal är större än \\(s\\): \\(12-s\\) av 12 fall.</p><div class=\"facit-matte\">\\[\\sum(12-s)=36\\cdot12-36\\cdot7=180\\]</div><div class=\"facit-matte\">\\[\\dfrac{180}{432}=\\dfrac{5}{12}\\]</div><p>Resten, \\(\\dfrac{1}{12}\\), blir oavgjort.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5}{12}\\approx0{,}417\\), alltså cirka \\(41{,}7\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla utfall</p><div class=\"facit-matte\">\\[36\\cdot12=432\\]</div></li><li><p class=\"facit-rubrik\">Addera summorna för två tärningar</p><p>Medelvärdet av de 36 summorna är 7. Tillsammans blir de</p><div class=\"facit-matte\">\\[36\\cdot7=252\\]</div></li><li><p class=\"facit-rubrik\">Räkna utfallen där Jesper vinner</p><p>När Nils har summan \\(s\\) är \\(12-s\\) av Jespers tal större. Addera \\(12-s\\) för alla 36 utfall.</p><div class=\"facit-matte\">\\[36\\cdot12-252=180\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P=\\frac{180}{432}=\\frac{5}{12}\\approx0{,}417\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{12}\\), cirka 41,7 %.</p></div>",
         "ledtrad": "<p>Om Nils får summan \\(s\\), hur många av Jespers tal är större? Medelvärdet av summan av två tärningar är 7.</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 4
       }
     ],
-    "ledtrad": "<p>Räkna utfall i en tabell eller använd medelvärden.</p>",
+    "ledtrad": "<p>Hur många av Jespers tal är mindre, och hur många är större, än summan \\(s\\)?</p>",
     "traningsniva": 4
   },
   {
@@ -34682,7 +34682,7 @@ window.BANKMATF1 = [
     "poang": "0/2/0",
     "t": "<p>En parkering har 12 rutor i rad, numrerade 1–12. Fyra slumpvis valda rutor är lediga.</p><p>Hur stor är sannolikheten att de fyra lediga rutorna ligger bredvid varandra?</p>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Fyra rutor i följd kan börja på ruta 1, 2, …, 9: 9 gynnsamma fall. Alla urval:</p><div class=\"facit-matte\">\\[\\binom{12}{4}=495\\]</div><div class=\"facit-matte\">\\[\\dfrac{9}{495}=\\dfrac{1}{55}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{55}\\approx0{,}0182\\), alltså cirka \\(1{,}82\\,\\%\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{12}{4}=495\\]</div></li><li><p class=\"facit-rubrik\">Räkna de gynnsamma urvalen</p><p>Den första av de fyra rutorna kan vara ruta 1 till 9, alltså 9 urval.</p></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{9}{495}=\\frac{1}{55}\\approx0{,}0182\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{55}\\), cirka 1,82 %.</p></div>",
     "id": "1.704",
     "miniräknare": true,
     "geogebra": false,
@@ -34695,7 +34695,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>På hur många ställen kan fyra rutor i följd börja?</p>",
+    "ledtrad": "<p>På vilka rutor kan en följd av fyra lediga rutor börja?</p>",
     "traningsniva": 3
   },
   {
@@ -34706,7 +34706,7 @@ window.BANKMATF1 = [
     "poang": "0/2/0",
     "t": "<p>En gul, en blå, en röd, en grön och en svart kula läggs i slumpvis ordning på en rad.</p><p>Hur stor är sannolikheten att den svarta kulan inte ligger bredvid den blå?</p>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Bredvid varandra: svart och blå som ett block, \\(2\\cdot4!=48\\) av \\(5!=120\\) ordningar.</p><div class=\"facit-matte\">\\[1-\\dfrac{48}{120}=\\dfrac35\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{3}{5}\\approx0{,}6\\), alltså cirka \\(60\\,\\%\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><p>Räkna ordningarna där svart och blå ligger bredvid varandra.</p></li><li><p class=\"facit-rubrik\">Behandla dem som hör ihop som ett block</p><p>Blocket och de tre andra kan ordnas på \\(4!\\) sätt. Kulorna i blocket kan ligga på 2 sätt.</p><div class=\"facit-matte\">\\[2\\cdot4!=48\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><p>Det finns \\(5!=120\\) ordningar.</p><div class=\"facit-matte\">\\[P=1-\\frac{48}{120}=\\frac35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac35\\), alltså 60 %.</p></div>",
     "id": "1.705",
     "miniräknare": true,
     "geogebra": false,
@@ -34720,7 +34720,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Räkna först ordningarna där de ligger bredvid varandra.</p>",
+    "ledtrad": "<p>I hur många ordningar ligger den svarta och den blå bredvid varandra?</p>",
     "traningsniva": 3
   },
   {
@@ -34731,7 +34731,7 @@ window.BANKMATF1 = [
     "poang": "1/1/0",
     "t": "<p>Ett kombinationslås har 5 skivor med siffrorna 0–9. En kod ställs in slumpmässigt.</p><ol type=\"a\"><li>Hur stor är sannolikheten att alla fem siffrorna är olika?</li><li>Hur stor är sannolikheten att alla siffrorna är olika och den första inte är 0?</li></ol>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Det finns 10⁵ lika sannolika koder. För en kod med olika siffror minskar antalet val med ett för varje ny position.</p><div class=\"facit-matte\">\\[\\dfrac{10\\cdot9\\cdot8\\cdot7\\cdot6}{10^5}=\\dfrac{30\\,240}{100\\,000}\\approx0{,}302\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{189}{625}\\approx0{,}302\\), alltså cirka \\(30{,}2\\,\\%\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>På första positionen finns 9 tillåtna siffror. På den andra finns också 9: nollan är nu tillåten, men den första siffran är förbrukad.</p><div class=\"facit-matte\">\\[\\dfrac{9\\cdot9\\cdot8\\cdot7\\cdot6}{10^5}=\\dfrac{27\\,216}{100\\,000}\\approx0{,}272\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1701}{6250}\\approx0{,}272\\), alltså cirka \\(27{,}2\\,\\%\\)</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla koder</p><div class=\"facit-matte\">\\[10^5=100\\,000\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Antalet val minskar med ett för varje skiva.</p><div class=\"facit-matte\">\\[10\\cdot9\\cdot8\\cdot7\\cdot6=30\\,240\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P=\\frac{30\\,240}{100\\,000}\\approx0{,}302\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 30,2 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Den första siffran får inte vara 0. För den andra är 0 tillåten, men inte den första siffran. Det ger 9 val i båda.</p><div class=\"facit-matte\">\\[9\\cdot9\\cdot8\\cdot7\\cdot6=27\\,216\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P=\\frac{27\\,216}{100\\,000}\\approx0{,}272\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 27,2 %.</p></div></div></div>",
     "id": "1.706",
     "miniräknare": true,
     "geogebra": false,
@@ -34766,7 +34766,7 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att alla fem siffrorna är olika?",
         "t": "<p>Ett kombinationslås har 5 skivor med siffrorna 0–9. En kod ställs in slumpmässigt.</p><p>Hur stor är sannolikheten att alla fem siffrorna är olika?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Det finns 10⁵ lika sannolika koder. För en kod med olika siffror minskar antalet val med ett för varje ny position.</p><div class=\"facit-matte\">\\[\\dfrac{10\\cdot9\\cdot8\\cdot7\\cdot6}{10^5}=\\dfrac{30\\,240}{100\\,000}\\approx0{,}302\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{189}{625}\\approx0{,}302\\), alltså cirka \\(30{,}2\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla koder</p><div class=\"facit-matte\">\\[10^5=100\\,000\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Antalet val minskar med ett för varje skiva.</p><div class=\"facit-matte\">\\[10\\cdot9\\cdot8\\cdot7\\cdot6=30\\,240\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P=\\frac{30\\,240}{100\\,000}\\approx0{,}302\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 30,2 %.</p></div>",
         "ledtrad": "<p>Hur många koder har bara olika siffror?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -34777,14 +34777,14 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att alla siffrorna är olika och den första inte är 0?",
         "t": "<p>Ett kombinationslås har 5 skivor med siffrorna 0–9. En kod ställs in slumpmässigt.</p><p>Hur stor är sannolikheten att alla siffrorna är olika och den första inte är 0?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>På första positionen finns 9 tillåtna siffror. På den andra finns också 9: nollan är nu tillåten, men den första siffran är förbrukad.</p><div class=\"facit-matte\">\\[\\dfrac{9\\cdot9\\cdot8\\cdot7\\cdot6}{10^5}=\\dfrac{27\\,216}{100\\,000}\\approx0{,}272\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1701}{6250}\\approx0{,}272\\), alltså cirka \\(27{,}2\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla koder</p><div class=\"facit-matte\">\\[10^5=100\\,000\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Den första siffran får inte vara 0. För den andra är 0 tillåten, men inte den första siffran. Det ger 9 val i båda.</p><div class=\"facit-matte\">\\[9\\cdot9\\cdot8\\cdot7\\cdot6=27\\,216\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P=\\frac{27\\,216}{100\\,000}\\approx0{,}272\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 27,2 %.</p></div>",
         "ledtrad": "<p>Börja med den första skivan. Hur många val finns sedan för den andra?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Det finns \\(10^5\\) koder.</p>",
+    "ledtrad": "<p>Hur många val finns för varje skiva när ingen siffra får komma igen?</p>",
     "traningsniva": 3
   },
   {
@@ -34795,7 +34795,7 @@ window.BANKMATF1 = [
     "poang": "0/2/2",
     "t": "<p>I en garderob finns 6 par skor, alltså 12 skor. I mörkret tar du skor slumpmässigt.</p><ol type=\"a\"><li>Du tar 2 skor. Hur stor är sannolikheten att de bildar ett par?</li><li>Du tar 4 skor. Hur stor är sannolikheten att det finns minst ett par bland dem?</li></ol>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Den andra skon ska vara partnern till den första: 1 av 11 kvarvarande.</p><div class=\"facit-matte\">\\[\\dfrac{1}{11}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{11}\\approx0{,}0909\\), alltså cirka \\(9{,}09\\,\\%\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Inget par: välj 4 olika par och en sko ur varje, \\(\\binom64\\cdot2^4=240\\) av \\(\\binom{12}{4}=495\\).</p><div class=\"facit-matte\">\\[1-\\dfrac{240}{495}=\\dfrac{255}{495}=\\dfrac{17}{33}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{17}{33}\\approx0{,}515\\), alltså cirka \\(51{,}5\\,\\%\\)</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utgå från den första skon</p><p>Bara 1 av de 11 skor som är kvar passar till den första.</p><div class=\"facit-matte\">\\[P=\\frac{1}{11}\\approx0{,}0909\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{11}\\), cirka 9,09 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><p>Räkna urvalen utan något par. Välj 4 av de 6 paren och sedan en sko ur varje.</p><div class=\"facit-matte\">\\[\\binom64\\cdot2^4=15\\cdot16=240\\]</div></li><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{12}{4}=495\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P=1-\\frac{240}{495}=\\frac{255}{495}=\\frac{17}{33}\\approx0{,}515\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{17}{33}\\), cirka 51,5 %.</p></div></div></div>",
     "id": "1.707",
     "miniräknare": true,
     "geogebra": false,
@@ -34830,7 +34830,7 @@ window.BANKMATF1 = [
         "fraga": "Du tar 2 skor. Hur stor är sannolikheten att de bildar ett par?",
         "t": "<p>I en garderob finns 6 par skor, alltså 12 skor. I mörkret tar du skor slumpmässigt.</p><p>Du tar 2 skor. Hur stor är sannolikheten att de bildar ett par?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Den andra skon ska vara partnern till den första: 1 av 11 kvarvarande.</p><div class=\"facit-matte\">\\[\\dfrac{1}{11}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{11}\\approx0{,}0909\\), alltså cirka \\(9{,}09\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utgå från den första skon</p><p>Bara 1 av de 11 skor som är kvar passar till den första.</p><div class=\"facit-matte\">\\[P=\\frac{1}{11}\\approx0{,}0909\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{11}\\), cirka 9,09 %.</p></div>",
         "ledtrad": "<p>Vilken sko måste den andra vara?</p>",
         "niva": "C",
         "poang": "0/1/0",
@@ -34841,14 +34841,14 @@ window.BANKMATF1 = [
         "fraga": "Du tar 4 skor. Hur stor är sannolikheten att det finns minst ett par bland dem?",
         "t": "<p>I en garderob finns 6 par skor, alltså 12 skor. I mörkret tar du skor slumpmässigt.</p><p>Du tar 4 skor. Hur stor är sannolikheten att det finns minst ett par bland dem?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Inget par: välj 4 olika par och en sko ur varje, \\(\\binom64\\cdot2^4=240\\) av \\(\\binom{12}{4}=495\\).</p><div class=\"facit-matte\">\\[1-\\dfrac{240}{495}=\\dfrac{255}{495}=\\dfrac{17}{33}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{17}{33}\\approx0{,}515\\), alltså cirka \\(51{,}5\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><p>Räkna urvalen utan något par. Välj 4 av de 6 paren och sedan en sko ur varje.</p><div class=\"facit-matte\">\\[\\binom64\\cdot2^4=15\\cdot16=240\\]</div></li><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{12}{4}=495\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P=1-\\frac{240}{495}=\\frac{255}{495}=\\frac{17}{33}\\approx0{,}515\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{17}{33}\\), cirka 51,5 %.</p></div>",
         "ledtrad": "<p>Räkna urvalen utan något par: från hur många olika par ska skorna komma?</p>",
         "niva": "A",
         "poang": "0/1/2",
         "traningsniva": 5
       }
     ],
-    "ledtrad": "<p>Två skor: hur många av de 11 återstående skorna passar ihop med den första? Fyra skor: räkna sannolikheten att inget par bildas och använd komplementet.</p>",
+    "ledtrad": "<p>Vilka skor passar till en sko som redan är tagen? Vad är motsatsen till ”minst ett par”?</p>",
     "traningsniva": 5
   },
   {
@@ -34857,9 +34857,9 @@ window.BANKMATF1 = [
     "niva": "A",
     "typ": "födelsedagsproblemet",
     "poang": "0/6/1",
-    "t": "<p>Antag att året har 366 dagar som alla är lika sannolika som födelsedag. Antag att personernas födelsedagar är oberoende.</p><ol type=\"a\"><li>Tre personer träffas. Hur stor är sannolikheten att minst två av dem fyller år samma dag?</li><li>Jan fyller år den 1 maj. Han träffar tre andra personer. Hur stor är sannolikheten att minst en av dem fyller år samma dag som Jan?</li><li>Hur många personer måste träffas för att sannolikheten att minst två fyller år samma dag ska vara minst 0,5? Svara med ett helt antal.</li><li>Hur många personer måste Jan träffa för att sannolikheten att minst en av dem fyller år den 1 maj ska vara minst 0,5? Svara med ett helt antal.</li></ol>",
+    "t": "<p>Antag att året har 366 dagar som alla är lika sannolika som födelsedag. Antag att personernas födelsedagar är oberoende.</p><ol type=\"a\"><li>Tre personer träffas. Hur stor är sannolikheten att minst två av dem fyller år samma dag?</li><li>Jan fyller år den 1 maj. Han träffar tre andra personer. Hur stor är sannolikheten att minst en av dem fyller år samma dag som Jan?</li><li>Hur många personer måste träffas för att sannolikheten att minst två fyller år samma dag ska vara minst 0,5?</li><li>Hur många personer måste Jan träffa för att sannolikheten att minst en av dem fyller år den 1 maj ska vara minst 0,5?</li></ol>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Alla olika: \\(\\dfrac{365}{366}\\cdot\\dfrac{364}{366}\\). Minst två samma: \\(1-\\dfrac{365\\cdot364}{366^2}\\approx0{,}0082\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{274}{33489}\\approx0{,}00818\\), alltså cirka \\(0{,}818\\,\\%\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Ingen av dem: \\(\\left(\\dfrac{365}{366}\\right)^3\\). Minst en: \\(1-\\left(\\dfrac{365}{366}\\right)^3\\approx0{,}0082\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{400771}{49027896}\\approx0{,}00817\\), alltså cirka \\(0{,}817\\,\\%\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Sannolikheten att alla \\(n\\) har olika födelsedagar är \\(\\dfrac{366\\cdot365\\cdots(366-n+1)}{366^n}\\). Prövning ger att den första gången understiger 0,5 vid</p><div class=\"facit-matte\">\\[n=23\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 23 personer</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><div class=\"facit-matte\">\\[1-\\left(\\dfrac{365}{366}\\right)^n\\ge0{,}5\\iff n\\ge\\dfrac{\\ln0{,}5}{\\ln(365/366)}\\approx253{,}4\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 254 personer</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><p>Motsatsen är att alla tre fyller år olika dagar. Den första kan ha vilken dag som helst.</p><div class=\"facit-matte\">\\[P(\\text{alla olika})=\\frac{365}{366}\\cdot\\frac{364}{366}\\approx0{,}99182\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P\\approx1-0{,}99182=0{,}00818\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 0,818 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><p>Motsatsen är att ingen av de tre fyller år den 1 maj.</p><div class=\"facit-matte\">\\[P(\\text{ingen})=\\left(\\frac{365}{366}\\right)^3\\approx0{,}99183\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P\\approx1-0{,}99183=0{,}00817\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 0,817 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><p>Motsatsen är att alla \\(n\\) personerna fyller år olika dagar.</p><div class=\"facit-matte\">\\[P(\\text{alla olika})=\\frac{366}{366}\\cdot\\frac{365}{366}\\cdot\\frac{364}{366}\\cdot\\ldots\\cdot\\frac{366-n+1}{366}\\]</div></li><li><p class=\"facit-rubrik\">Pröva olika \\(n\\)</p><p>Sannolikheten ska vara högst 0,5.</p><div class=\"facit-matte\">\\[n=22:\\quad P(\\text{alla olika})\\approx0{,}525\\]</div><div class=\"facit-matte\">\\[n=23:\\quad P(\\text{alla olika})\\approx0{,}494\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23 personer.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><div class=\"facit-matte\">\\[P(\\text{minst en})=1-\\left(\\frac{365}{366}\\right)^n\\]</div></li><li><p class=\"facit-rubrik\">Ställ upp olikheten</p><div class=\"facit-matte\">\\[1-\\left(\\frac{365}{366}\\right)^n\\ge0{,}5\\]</div><div class=\"facit-matte\">\\[\\left(\\frac{365}{366}\\right)^n\\le0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Lös olikheten med logaritmer</p><p>\\(\\lg\\frac{365}{366}\\) är negativt, så olikheten vänder vid divisionen.</p><div class=\"facit-matte\">\\[n\\ge\\frac{\\lg0{,}5}{\\lg\\frac{365}{366}}\\approx253{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 254 personer.</p></div></div></div>",
     "id": "1.708",
     "miniräknare": true,
     "geogebra": false,
@@ -34903,7 +34903,7 @@ window.BANKMATF1 = [
         "fraga": "Tre personer träffas. Hur stor är sannolikheten att minst två av dem fyller år samma dag?",
         "t": "<p>Antag att året har 366 dagar som alla är lika sannolika som födelsedag. Antag att personernas födelsedagar är oberoende.</p><p>Tre personer träffas. Hur stor är sannolikheten att minst två av dem fyller år samma dag?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Alla olika: \\(\\dfrac{365}{366}\\cdot\\dfrac{364}{366}\\). Minst två samma: \\(1-\\dfrac{365\\cdot364}{366^2}\\approx0{,}0082\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{274}{33489}\\approx0{,}00818\\), alltså cirka \\(0{,}818\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><p>Motsatsen är att alla tre fyller år olika dagar. Den första kan ha vilken dag som helst.</p><div class=\"facit-matte\">\\[P(\\text{alla olika})=\\frac{365}{366}\\cdot\\frac{364}{366}\\approx0{,}99182\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P\\approx1-0{,}99182=0{,}00818\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 0,818 %.</p></div>",
         "ledtrad": "<p>Räkna sannolikheten att alla fyller år olika dagar.</p>",
         "niva": "C",
         "poang": "0/2/0",
@@ -34914,7 +34914,7 @@ window.BANKMATF1 = [
         "fraga": "Jan fyller år den 1 maj. Han träffar tre andra personer. Hur stor är sannolikheten att minst en av dem fyller år samma dag som Jan?",
         "t": "<p>Antag att året har 366 dagar som alla är lika sannolika som födelsedag. Antag att personernas födelsedagar är oberoende.</p><p>Jan fyller år den 1 maj. Han träffar tre andra personer. Hur stor är sannolikheten att minst en av dem fyller år samma dag som Jan?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Ingen av dem: \\(\\left(\\dfrac{365}{366}\\right)^3\\). Minst en: \\(1-\\left(\\dfrac{365}{366}\\right)^3\\approx0{,}0082\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{400771}{49027896}\\approx0{,}00817\\), alltså cirka \\(0{,}817\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><p>Motsatsen är att ingen av de tre fyller år den 1 maj.</p><div class=\"facit-matte\">\\[P(\\text{ingen})=\\left(\\frac{365}{366}\\right)^3\\approx0{,}99183\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P\\approx1-0{,}99183=0{,}00817\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 0,817 %.</p></div>",
         "ledtrad": "<p>Nu ska de matcha en bestämd dag. Använd komplementet.</p>",
         "niva": "C",
         "poang": "0/1/0",
@@ -34922,9 +34922,9 @@ window.BANKMATF1 = [
       },
       {
         "etikett": "c",
-        "fraga": "Hur många personer måste träffas för att sannolikheten att minst två fyller år samma dag ska vara minst 0,5? Svara med ett helt antal.",
+        "fraga": "Hur många personer måste träffas för att sannolikheten att minst två fyller år samma dag ska vara minst 0,5?",
         "t": "<p>Antag att året har 366 dagar som alla är lika sannolika som födelsedag. Antag att personernas födelsedagar är oberoende. Svara med ett helt antal.</p><p>Hur många personer måste träffas för att sannolikheten att minst två fyller år samma dag ska vara minst 0,5?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Sannolikheten att alla \\(n\\) har olika födelsedagar är \\(\\dfrac{366\\cdot365\\cdots(366-n+1)}{366^n}\\). Prövning ger att den första gången understiger 0,5 vid</p><div class=\"facit-matte\">\\[n=23\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 23 personer</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><p>Motsatsen är att alla \\(n\\) personerna fyller år olika dagar.</p><div class=\"facit-matte\">\\[P(\\text{alla olika})=\\frac{366}{366}\\cdot\\frac{365}{366}\\cdot\\frac{364}{366}\\cdot\\ldots\\cdot\\frac{366-n+1}{366}\\]</div></li><li><p class=\"facit-rubrik\">Pröva olika \\(n\\)</p><p>Sannolikheten ska vara högst 0,5.</p><div class=\"facit-matte\">\\[n=22:\\quad P(\\text{alla olika})\\approx0{,}525\\]</div><div class=\"facit-matte\">\\[n=23:\\quad P(\\text{alla olika})\\approx0{,}494\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23 personer.</p></div>",
         "ledtrad": "<p>Ställ upp sannolikheten att alla har olika födelsedagar och pröva olika \\(n\\), till exempel i ett kalkylblad.</p>",
         "niva": "A",
         "poang": "0/1/1",
@@ -34932,16 +34932,16 @@ window.BANKMATF1 = [
       },
       {
         "etikett": "d",
-        "fraga": "Hur många personer måste Jan träffa för att sannolikheten att minst en av dem fyller år den 1 maj ska vara minst 0,5? Svara med ett helt antal.",
+        "fraga": "Hur många personer måste Jan träffa för att sannolikheten att minst en av dem fyller år den 1 maj ska vara minst 0,5?",
         "t": "<p>Antag att året har 366 dagar som alla är lika sannolika som födelsedag. Antag att personernas födelsedagar är oberoende. Svara med ett helt antal.</p><p>Hur många personer måste Jan träffa för att sannolikheten att minst en av dem fyller år den 1 maj ska vara minst 0,5?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-matte\">\\[1-\\left(\\dfrac{365}{366}\\right)^n\\ge0{,}5\\iff n\\ge\\dfrac{\\ln0{,}5}{\\ln(365/366)}\\approx253{,}4\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 254 personer</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><div class=\"facit-matte\">\\[P(\\text{minst en})=1-\\left(\\frac{365}{366}\\right)^n\\]</div></li><li><p class=\"facit-rubrik\">Ställ upp olikheten</p><div class=\"facit-matte\">\\[1-\\left(\\frac{365}{366}\\right)^n\\ge0{,}5\\]</div><div class=\"facit-matte\">\\[\\left(\\frac{365}{366}\\right)^n\\le0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Lös olikheten med logaritmer</p><p>\\(\\lg\\frac{365}{366}\\) är negativt, så olikheten vänder vid divisionen.</p><div class=\"facit-matte\">\\[n\\ge\\frac{\\lg0{,}5}{\\lg\\frac{365}{366}}\\approx253{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 254 personer.</p></div>",
         "ledtrad": "<p>Ställ upp en olikhet och lös den med logaritmer.</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 4
       }
     ],
-    "ledtrad": "<p>Använd komplementet: P(minst en) = 1 − P(ingen). Sannolikheten att alla har olika födelsedag är \\(\\frac{366}{366}\\cdot\\frac{365}{366}\\cdot\\frac{364}{366}\\cdots\\).</p>",
+    "ledtrad": "<p>Ska personerna fylla år samma dag som varandra eller en bestämd dag? Vad är motsatsen i varje fråga?</p>",
     "traningsniva": 4
   },
   {
@@ -34952,7 +34952,7 @@ window.BANKMATF1 = [
     "poang": "3/2/0",
     "t": "<p>På Lotto väljer man 7 nummer av 35, och 7 vinstnummer dras.</p><ol type=\"a\"><li>Hur stor är sannolikheten att få 7 rätt?</li><li>Hur stor är sannolikheten att få exakt 5 rätt?</li><li>Hur stor är sannolikheten att få exakt 4 rätt?</li></ol>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Bara en av de möjliga sjunummerraderna har alla sju vinstnummer.</p><div class=\"facit-matte\">\\[\\dfrac{1}{\\binom{35}{7}}=\\dfrac{1}{6\\,724\\,520}\\approx1{,}5\\cdot10^{-7}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{6724520}\\approx1{,}49\\cdot10^{-7}\\), alltså cirka \\(1{,}49\\cdot10^{-5}\\,\\%\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Välj fem av de sju vinstnumren och två av de 28 andra numren. Dividera med antalet möjliga rader.</p><div class=\"facit-matte\">\\[\\dfrac{\\binom75\\binom{28}{2}}{\\binom{35}{7}}=\\dfrac{21\\cdot378}{6\\,724\\,520}=\\dfrac{7\\,938}{6\\,724\\,520}\\approx0{,}0012\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{3969}{3362260}\\approx0{,}00118\\), alltså cirka \\(0{,}118\\,\\%\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Välj fyra av vinstnumren och tre av de 28 övriga. Exakt fyra rätt betyder att alla tre övriga måste vara fel.</p><div class=\"facit-matte\">\\[\\dfrac{\\binom74\\binom{28}{3}}{\\binom{35}{7}}=\\dfrac{35\\cdot3\\,276}{6\\,724\\,520}=\\dfrac{114\\,660}{6\\,724\\,520}\\approx0{,}017\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5733}{336226}\\approx0{,}0171\\), alltså cirka \\(1{,}71\\,\\%\\)</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{35}{7}=6\\,724\\,520\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><p>Bara en rad har alla sju vinstnumren.</p><div class=\"facit-matte\">\\[P=\\frac{1}{6\\,724\\,520}\\approx1{,}49\\cdot10^{-7}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{6\\,724\\,520}\\approx1{,}49\\cdot10^{-7}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna de gynnsamma urvalen</p><p>Välj 5 av 7 vinstnummer och 2 av de 28 andra.</p><div class=\"facit-matte\">\\[\\binom75\\binom{28}{2}=21\\cdot378=7938\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{7938}{6\\,724\\,520}\\approx0{,}00118\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 0,118 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna de gynnsamma urvalen</p><p>Välj 4 av 7 vinstnummer och 3 av de 28 andra.</p><div class=\"facit-matte\">\\[\\binom74\\binom{28}{3}=35\\cdot3276=114\\,660\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{114\\,660}{6\\,724\\,520}\\approx0{,}0171\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 1,71 %.</p></div></div></div>",
     "id": "1.709",
     "miniräknare": true,
     "geogebra": false,
@@ -34991,7 +34991,7 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att få 7 rätt?",
         "t": "<p>På Lotto väljer man 7 nummer av 35, och 7 vinstnummer dras.</p><p>Hur stor är sannolikheten att få 7 rätt?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Bara en av de möjliga sjunummerraderna har alla sju vinstnummer.</p><div class=\"facit-matte\">\\[\\dfrac{1}{\\binom{35}{7}}=\\dfrac{1}{6\\,724\\,520}\\approx1{,}5\\cdot10^{-7}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{6724520}\\approx1{,}49\\cdot10^{-7}\\), alltså cirka \\(1{,}49\\cdot10^{-5}\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{35}{7}=6\\,724\\,520\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><p>Bara en rad har alla sju vinstnumren.</p><div class=\"facit-matte\">\\[P=\\frac{1}{6\\,724\\,520}\\approx1{,}49\\cdot10^{-7}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{6\\,724\\,520}\\approx1{,}49\\cdot10^{-7}\\).</p></div>",
         "ledtrad": "<p>Hur många rader finns det?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -35002,7 +35002,7 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att få exakt 5 rätt?",
         "t": "<p>På Lotto väljer man 7 nummer av 35, och 7 vinstnummer dras.</p><p>Hur stor är sannolikheten att få exakt 5 rätt?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Välj fem av de sju vinstnumren och två av de 28 andra numren. Dividera med antalet möjliga rader.</p><div class=\"facit-matte\">\\[\\dfrac{\\binom75\\binom{28}{2}}{\\binom{35}{7}}=\\dfrac{21\\cdot378}{6\\,724\\,520}=\\dfrac{7\\,938}{6\\,724\\,520}\\approx0{,}0012\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{3969}{3362260}\\approx0{,}00118\\), alltså cirka \\(0{,}118\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{35}{7}=6\\,724\\,520\\]</div></li><li><p class=\"facit-rubrik\">Räkna de gynnsamma urvalen</p><p>Välj 5 av 7 vinstnummer och 2 av de 28 andra.</p><div class=\"facit-matte\">\\[\\binom75\\binom{28}{2}=21\\cdot378=7938\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{7938}{6\\,724\\,520}\\approx0{,}00118\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 0,118 %.</p></div>",
         "ledtrad": "<p>Välj 5 av vinstnumren och 2 av de övriga.</p>",
         "niva": "C",
         "poang": "1/1/0",
@@ -35013,14 +35013,14 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att få exakt 4 rätt?",
         "t": "<p>På Lotto väljer man 7 nummer av 35, och 7 vinstnummer dras.</p><p>Hur stor är sannolikheten att få exakt 4 rätt?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Välj fyra av vinstnumren och tre av de 28 övriga. Exakt fyra rätt betyder att alla tre övriga måste vara fel.</p><div class=\"facit-matte\">\\[\\dfrac{\\binom74\\binom{28}{3}}{\\binom{35}{7}}=\\dfrac{35\\cdot3\\,276}{6\\,724\\,520}=\\dfrac{114\\,660}{6\\,724\\,520}\\approx0{,}017\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5733}{336226}\\approx0{,}0171\\), alltså cirka \\(1{,}71\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{35}{7}=6\\,724\\,520\\]</div></li><li><p class=\"facit-rubrik\">Räkna de gynnsamma urvalen</p><p>Välj 4 av 7 vinstnummer och 3 av de 28 andra.</p><div class=\"facit-matte\">\\[\\binom74\\binom{28}{3}=35\\cdot3276=114\\,660\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{114\\,660}{6\\,724\\,520}\\approx0{,}0171\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 1,71 %.</p></div>",
         "ledtrad": "<p>Välj 4 av vinstnumren och 3 av de övriga.</p>",
         "niva": "C",
         "poang": "1/1/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Hypergeometrisk sannolikhet.</p>",
+    "ledtrad": "<p>Hur många vinstnummer och hur många andra nummer ska finnas på raden?</p>",
     "traningsniva": 3
   },
   {
@@ -35031,7 +35031,7 @@ window.BANKMATF1 = [
     "poang": "1/2/0",
     "t": "<p>I Keno dras 20 vinstnummer bland talen 1–70. Spelaren har valt några egna nummer i förväg.</p><ol type=\"a\"><li>Spelaren har valt ett nummer. Hur stor är sannolikheten att det dras?</li><li>Spelaren har valt tre nummer och vinner om minst två av dem dras. Hur stor är sannolikheten att vinna?</li></ol>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Alla 70 nummer har samma chans att vara ett av de 20 dragna numren. 20 av 70 nummer dras:</p><div class=\"facit-matte\">\\[\\dfrac{20}{70}=\\dfrac27\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{2}{7}\\approx0{,}286\\), alltså cirka \\(28{,}6\\,\\%\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>De tre egna numren bildar, relativt vinstnumren, ett lika sannolikt urval bland de 70. Minst två rätt är exakt två eller exakt tre rätt. Välj därför två bland 20 vinstnummer och ett bland 50 övriga, eller tre bland vinstnumren.</p><div class=\"facit-matte\">\\[\\dfrac{\\binom{20}{2}\\binom{50}{1}+\\binom{20}{3}}{\\binom{70}{3}}=\\dfrac{9\\,500+1\\,140}{54\\,740}=\\dfrac{10\\,640}{54\\,740}\\approx0{,}19\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{76}{391}\\approx0{,}194\\), alltså cirka \\(19{,}4\\,\\%\\)</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alla nummer har lika stor chans</p><p>20 av de 70 numren dras.</p><div class=\"facit-matte\">\\[P=\\frac{20}{70}=\\frac27\\approx0{,}286\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac27\\), cirka 28,6 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><p>Spelarens tre nummer är ett av alla möjliga urval.</p><div class=\"facit-matte\">\\[\\binom{70}{3}=54\\,740\\]</div></li><li><p class=\"facit-rubrik\">Dela upp i fall efter antalet rätt</p><div class=\"facit-matte\">\\[\\text{2 rätt:}\\quad\\binom{20}{2}\\binom{50}{1}=190\\cdot50=9500\\]</div><div class=\"facit-matte\">\\[\\text{3 rätt:}\\quad\\binom{20}{3}=1140\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{9500+1140}{54\\,740}=\\frac{10\\,640}{54\\,740}=\\frac{76}{391}\\approx0{,}194\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{76}{391}\\), cirka 19,4 %.</p></div></div></div>",
     "id": "1.710",
     "miniräknare": true,
     "geogebra": false,
@@ -35067,7 +35067,7 @@ window.BANKMATF1 = [
         "fraga": "Spelaren har valt ett nummer. Hur stor är sannolikheten att det dras?",
         "t": "<p>I Keno dras 20 vinstnummer bland talen 1–70. Spelaren har valt några egna nummer i förväg.</p><p>Spelaren har valt ett nummer. Hur stor är sannolikheten att det dras?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Alla 70 nummer har samma chans att vara ett av de 20 dragna numren. 20 av 70 nummer dras:</p><div class=\"facit-matte\">\\[\\dfrac{20}{70}=\\dfrac27\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{2}{7}\\approx0{,}286\\), alltså cirka \\(28{,}6\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alla nummer har lika stor chans</p><p>20 av de 70 numren dras.</p><div class=\"facit-matte\">\\[P=\\frac{20}{70}=\\frac27\\approx0{,}286\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac27\\), cirka 28,6 %.</p></div>",
         "ledtrad": "<p>Hur stor andel av numren dras?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -35078,14 +35078,14 @@ window.BANKMATF1 = [
         "fraga": "Spelaren har valt tre nummer och vinner om minst två av dem dras. Hur stor är sannolikheten att vinna?",
         "t": "<p>I Keno dras 20 vinstnummer bland talen 1–70. Spelaren har valt några egna nummer i förväg.</p><p>Spelaren har valt tre nummer och vinner om minst två av dem dras. Hur stor är sannolikheten att vinna?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>De tre egna numren bildar, relativt vinstnumren, ett lika sannolikt urval bland de 70. Minst två rätt är exakt två eller exakt tre rätt. Välj därför två bland 20 vinstnummer och ett bland 50 övriga, eller tre bland vinstnumren.</p><div class=\"facit-matte\">\\[\\dfrac{\\binom{20}{2}\\binom{50}{1}+\\binom{20}{3}}{\\binom{70}{3}}=\\dfrac{9\\,500+1\\,140}{54\\,740}=\\dfrac{10\\,640}{54\\,740}\\approx0{,}19\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{76}{391}\\approx0{,}194\\), alltså cirka \\(19{,}4\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><p>Spelarens tre nummer är ett av alla möjliga urval.</p><div class=\"facit-matte\">\\[\\binom{70}{3}=54\\,740\\]</div></li><li><p class=\"facit-rubrik\">Dela upp i fall efter antalet rätt</p><div class=\"facit-matte\">\\[\\text{2 rätt:}\\quad\\binom{20}{2}\\binom{50}{1}=190\\cdot50=9500\\]</div><div class=\"facit-matte\">\\[\\text{3 rätt:}\\quad\\binom{20}{3}=1140\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{9500+1140}{54\\,740}=\\frac{10\\,640}{54\\,740}=\\frac{76}{391}\\approx0{,}194\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{76}{391}\\), cirka 19,4 %.</p></div>",
         "ledtrad": "<p>Tänk på spelarens tre nummer: hur många av dem hör till de 20 dragna och hur många till de 50 andra?</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 4
       }
     ],
-    "ledtrad": "<p>Hypergeometrisk sannolikhet.</p>",
+    "ledtrad": "<p>Hur många nummer dras, och hur många dras inte? Vilka antal rätt ger vinst?</p>",
     "traningsniva": 4
   },
   {
@@ -35096,7 +35096,7 @@ window.BANKMATF1 = [
     "poang": "0/2/0",
     "t": "<p>I ett lotteri har varje lott ett nummer från 000000 till 999999. Ett vinstnummer väljs slumpmässigt, och alla nummer har samma chans. Femte pris kräver att lottens två första siffror är rätt och den tredje är fel. De tre sista siffrorna spelar ingen roll.</p><p>Hur stor är sannolikheten att en lott får femte pris?</p>",
     "kgInstruktion": "Svara med bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2\"><p>Var och en av de två första siffrorna ska stämma, med chans 1/10. Den tredje ska skilja sig från vinstnumrets tredje siffra, med chans 9/10.</p><div class=\"facit-matte\">\\[P=\\frac1{10}\\cdot\\frac1{10}\\cdot\\frac9{10}=\\frac9{1000}=0{,}009\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 9/1000 = 0,009 = 0,9 %. </p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm sannolikheten för varje siffra</p><p>En siffra är rätt med sannolikheten \\(\\frac{1}{10}\\) och fel med sannolikheten \\(\\frac{9}{10}\\).</p></li><li><p class=\"facit-rubrik\">Oberoende händelser: multiplicera sannolikheterna</p><p>Två siffror ska vara rätt och den tredje fel. De tre sista spelar ingen roll.</p><div class=\"facit-matte\">\\[P=\\frac{1}{10}\\cdot\\frac{1}{10}\\cdot\\frac{9}{10}=\\frac{9}{1000}=0{,}009\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{9}{1000}\\), alltså 0,9 %.</p></div>",
     "id": "1.711",
     "miniräknare": true,
     "geogebra": false,
@@ -35109,7 +35109,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Vilka siffror måste stämma och vilken måste vara fel?</p>",
+    "ledtrad": "<p>Vilka siffror måste stämma och vilken måste vara fel? Hur stor är chansen för varje siffra?</p>",
     "traningsniva": 3
   },
   {
@@ -35120,7 +35120,7 @@ window.BANKMATF1 = [
     "poang": "3/2/0",
     "t": "<p>En vanlig tärning kastas 4 gånger.</p><ol type=\"a\"><li>Hur stor är sannolikheten att få fyra ettor?</li><li>Hur stor är sannolikheten att få exakt tre ettor?</li><li>Hur stor är sannolikheten att få exakt två ettor?</li></ol>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Alla fyra kast ska vara ettor. Multiplicera sannolikheten 1/6 fyra gånger.</p><div class=\"facit-matte\">\\[\\left(\\dfrac16\\right)^4=\\dfrac{1}{1\\,296}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{1296}\\approx7{,}72\\cdot10^{-4}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Välj de tre positionerna för ettor. På den återstående positionen får tärningen visa vilket som helst av de fem andra resultaten. Det kast som inte blir etta kan vara vilket som helst av de fyra:</p><div class=\"facit-matte\">\\[\\binom43\\left(\\dfrac16\\right)^3\\cdot\\dfrac56=\\dfrac{20}{1\\,296}=\\dfrac{5}{324}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5}{324}\\approx0{,}0154\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Välj de två positionerna för ettor. De andra två kasten ska vara något av de fem andra resultaten.</p><div class=\"facit-matte\">\\[\\binom42\\left(\\dfrac16\\right)^2\\left(\\dfrac56\\right)^2=6\\cdot\\dfrac{25}{1\\,296}=\\dfrac{150}{1\\,296}=\\dfrac{25}{216}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{25}{216}\\approx0{,}116\\)</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Oberoende händelser: multiplicera sannolikheterna</p><div class=\"facit-matte\">\\[P=\\left(\\frac16\\right)^4=\\frac{1}{1296}\\approx7{,}72\\cdot10^{-4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{1296}\\), cirka 0,0772 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Binomialfördelning</p><div class=\"facit-matte\">\\[P(X=k)=\\binom nk p^k(1-p)^{n-k}\\]</div><p>Här är \\(n=4\\), \\(p=\\frac16\\) och \\(k=3\\).</p><div class=\"facit-matte\">\\[P(X=3)=\\binom43\\left(\\frac16\\right)^3\\cdot\\frac56=\\frac{4\\cdot5}{1296}=\\frac{5}{324}\\approx0{,}0154\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{324}\\), cirka 1,54 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Binomialfördelning</p><div class=\"facit-matte\">\\[P(X=k)=\\binom nk p^k(1-p)^{n-k}\\]</div><p>Här är \\(n=4\\), \\(p=\\frac16\\) och \\(k=2\\).</p><div class=\"facit-matte\">\\[P(X=2)=\\binom42\\left(\\frac16\\right)^2\\left(\\frac56\\right)^2=\\frac{6\\cdot25}{1296}=\\frac{25}{216}\\approx0{,}116\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{25}{216}\\), cirka 11,6 %.</p></div></div></div>",
     "id": "1.712",
     "miniräknare": true,
     "geogebra": false,
@@ -35160,7 +35160,7 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att få fyra ettor?",
         "t": "<p>En vanlig tärning kastas 4 gånger.</p><p>Hur stor är sannolikheten att få fyra ettor?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Alla fyra kast ska vara ettor. Multiplicera sannolikheten 1/6 fyra gånger.</p><div class=\"facit-matte\">\\[\\left(\\dfrac16\\right)^4=\\dfrac{1}{1\\,296}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{1296}\\approx7{,}72\\cdot10^{-4}\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Oberoende händelser: multiplicera sannolikheterna</p><div class=\"facit-matte\">\\[P=\\left(\\frac16\\right)^4=\\frac{1}{1296}\\approx7{,}72\\cdot10^{-4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{1296}\\), cirka 0,0772 %.</p></div>",
         "ledtrad": "<p>Alla fyra kasten ska bli etta.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -35171,8 +35171,8 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att få exakt tre ettor?",
         "t": "<p>En vanlig tärning kastas 4 gånger.</p><p>Hur stor är sannolikheten att få exakt tre ettor?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Välj de tre positionerna för ettor. På den återstående positionen får tärningen visa vilket som helst av de fem andra resultaten. Det kast som inte blir etta kan vara vilket som helst av de fyra:</p><div class=\"facit-matte\">\\[\\binom43\\left(\\dfrac16\\right)^3\\cdot\\dfrac56=\\dfrac{20}{1\\,296}=\\dfrac{5}{324}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5}{324}\\approx0{,}0154\\)</p></div>",
-        "ledtrad": "<p>Vilket kast är inte en etta? Använd \\(\\binom nk p^k(1-p)^{n-k}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Binomialfördelning</p><div class=\"facit-matte\">\\[P(X=k)=\\binom nk p^k(1-p)^{n-k}\\]</div><p>Här är \\(n=4\\), \\(p=\\frac16\\) och \\(k=3\\).</p><div class=\"facit-matte\">\\[P(X=3)=\\binom43\\left(\\frac16\\right)^3\\cdot\\frac56=\\frac{4\\cdot5}{1296}=\\frac{5}{324}\\approx0{,}0154\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{324}\\), cirka 1,54 %.</p></div>",
+        "ledtrad": "<p>Vilket av kasten är inte en etta? På hur många sätt kan det väljas?</p>",
         "niva": "E",
         "poang": "1/1/0",
         "traningsniva": 3
@@ -35182,14 +35182,14 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att få exakt två ettor?",
         "t": "<p>En vanlig tärning kastas 4 gånger.</p><p>Hur stor är sannolikheten att få exakt två ettor?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Välj de två positionerna för ettor. De andra två kasten ska vara något av de fem andra resultaten.</p><div class=\"facit-matte\">\\[\\binom42\\left(\\dfrac16\\right)^2\\left(\\dfrac56\\right)^2=6\\cdot\\dfrac{25}{1\\,296}=\\dfrac{150}{1\\,296}=\\dfrac{25}{216}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{25}{216}\\approx0{,}116\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Binomialfördelning</p><div class=\"facit-matte\">\\[P(X=k)=\\binom nk p^k(1-p)^{n-k}\\]</div><p>Här är \\(n=4\\), \\(p=\\frac16\\) och \\(k=2\\).</p><div class=\"facit-matte\">\\[P(X=2)=\\binom42\\left(\\frac16\\right)^2\\left(\\frac56\\right)^2=\\frac{6\\cdot25}{1296}=\\frac{25}{216}\\approx0{,}116\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{25}{216}\\), cirka 11,6 %.</p></div>",
         "ledtrad": "<p>På hur många sätt kan de två ettorna fördelas på fyra kast?</p>",
         "niva": "E",
         "poang": "1/1/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Sannolikheten för exakt \\(k\\) lyckade av \\(n\\) är \\(\\binom nk p^k(1-p)^{n-k}\\).</p>",
+    "ledtrad": "<p>Hur stor är sannolikheten för en bestämd ordning? Hur många ordningar finns det?</p>",
     "traningsniva": 3
   },
   {
@@ -35200,7 +35200,7 @@ window.BANKMATF1 = [
     "poang": "2/1/0",
     "t": "<p>En slumpvariabel är binomialfördelad med \\(n\\) försök och sannolikheten \\(p\\) att lyckas i varje försök.</p><ol type=\"a\"><li>Beräkna \\(P(X=3)\\) när \\(n=9\\) och \\(p=0{,}4\\).</li><li>Beräkna \\(P(X=6)\\) när \\(n=16\\) och \\(p=0{,}3\\).</li><li>Beräkna \\(P(X\\ge2)\\) när \\(n=20\\) och \\(p=0{,}25\\).</li></ol>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>För en bestämd följd med tre lyckade och sex misslyckade försök är sannolikheten p³(1 − p)⁶. De tre lyckade försöken kan placeras på nio över tre sätt.</p><div class=\"facit-matte\">\\[\\binom93\\cdot0{,}4^3\\cdot0{,}6^6=84\\cdot0{,}064\\cdot0{,}046656\\approx0{,}251\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}251\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Välj de sex lyckade försökens positioner. Multiplicera med sannolikheten för sex lyckade och tio misslyckade försök.</p><div class=\"facit-matte\">\\[\\binom{16}{6}\\cdot0{,}3^6\\cdot0{,}7^{10}\\approx0{,}165\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}165\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Komplementet till minst två lyckade är noll eller ett lyckat försök. Beräkna och dra bort båda dessa sannolikheter.</p><div class=\"facit-matte\">\\[P(X\\ge2)=1-P(0)-P(1)=1-0{,}75^{20}-20\\cdot0{,}25\\cdot0{,}75^{19}\\approx0{,}976\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}976\\)</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Binomialfördelning</p><div class=\"facit-matte\">\\[P(X=k)=\\binom nk p^k(1-p)^{n-k}\\]</div><div class=\"facit-matte\">\\[P(X=3)=\\binom93\\cdot0{,}4^3\\cdot0{,}6^6\\approx0{,}251\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 0,251.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Binomialfördelning</p><div class=\"facit-matte\">\\[P(X=k)=\\binom nk p^k(1-p)^{n-k}\\]</div><div class=\"facit-matte\">\\[P(X=6)=\\binom{16}{6}\\cdot0{,}3^6\\cdot0{,}7^{10}\\approx0{,}165\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 0,165.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><div class=\"facit-matte\">\\[P(X\\ge2)=1-P(X=0)-P(X=1)\\]</div></li><li><p class=\"facit-rubrik\">Binomialfördelning</p><div class=\"facit-matte\">\\[P(X=k)=\\binom nk p^k(1-p)^{n-k}\\]</div><div class=\"facit-matte\">\\[P(X=0)=0{,}75^{20}\\approx0{,}0032\\]</div><div class=\"facit-matte\">\\[P(X=1)=20\\cdot0{,}25\\cdot0{,}75^{19}\\approx0{,}0211\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P(X\\ge2)\\approx1-0{,}0032-0{,}0211\\approx0{,}976\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 0,976.</p></div></div></div>",
     "id": "1.713",
     "miniräknare": true,
     "geogebra": false,
@@ -35239,8 +35239,8 @@ window.BANKMATF1 = [
         "fraga": "Beräkna \\(P(X=3)\\) när \\(n=9\\) och \\(p=0{,}4\\).",
         "t": "<p>En slumpvariabel är binomialfördelad med \\(n\\) försök och sannolikheten \\(p\\) att lyckas i varje försök.</p><p>Beräkna \\(P(X=3)\\) när \\(n=9\\) och \\(p=0{,}4\\).</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>För en bestämd följd med tre lyckade och sex misslyckade försök är sannolikheten p³(1 − p)⁶. De tre lyckade försöken kan placeras på nio över tre sätt.</p><div class=\"facit-matte\">\\[\\binom93\\cdot0{,}4^3\\cdot0{,}6^6=84\\cdot0{,}064\\cdot0{,}046656\\approx0{,}251\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}251\\)</p></div>",
-        "ledtrad": "<p>Sätt in i \\(\\binom nk p^k(1-p)^{n-k}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Binomialfördelning</p><div class=\"facit-matte\">\\[P(X=k)=\\binom nk p^k(1-p)^{n-k}\\]</div><div class=\"facit-matte\">\\[P(X=3)=\\binom93\\cdot0{,}4^3\\cdot0{,}6^6\\approx0{,}251\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 0,251.</p></div>",
+        "ledtrad": "<p>Vilka värden har \\(n\\), \\(p\\) och \\(k\\)? Hur många försök misslyckas?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -35250,8 +35250,8 @@ window.BANKMATF1 = [
         "fraga": "Beräkna \\(P(X=6)\\) när \\(n=16\\) och \\(p=0{,}3\\).",
         "t": "<p>En slumpvariabel är binomialfördelad med \\(n\\) försök och sannolikheten \\(p\\) att lyckas i varje försök.</p><p>Beräkna \\(P(X=6)\\) när \\(n=16\\) och \\(p=0{,}3\\).</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Välj de sex lyckade försökens positioner. Multiplicera med sannolikheten för sex lyckade och tio misslyckade försök.</p><div class=\"facit-matte\">\\[\\binom{16}{6}\\cdot0{,}3^6\\cdot0{,}7^{10}\\approx0{,}165\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}165\\)</p></div>",
-        "ledtrad": "<p>Sätt in i formeln.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Binomialfördelning</p><div class=\"facit-matte\">\\[P(X=k)=\\binom nk p^k(1-p)^{n-k}\\]</div><div class=\"facit-matte\">\\[P(X=6)=\\binom{16}{6}\\cdot0{,}3^6\\cdot0{,}7^{10}\\approx0{,}165\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 0,165.</p></div>",
+        "ledtrad": "<p>Vilka värden har \\(n\\), \\(p\\) och \\(k\\)? Hur många försök misslyckas?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -35261,14 +35261,14 @@ window.BANKMATF1 = [
         "fraga": "Beräkna \\(P(X\\ge2)\\) när \\(n=20\\) och \\(p=0{,}25\\).",
         "t": "<p>En slumpvariabel är binomialfördelad med \\(n\\) försök och sannolikheten \\(p\\) att lyckas i varje försök.</p><p>Beräkna \\(P(X\\ge2)\\) när \\(n=20\\) och \\(p=0{,}25\\).</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Komplementet till minst två lyckade är noll eller ett lyckat försök. Beräkna och dra bort båda dessa sannolikheter.</p><div class=\"facit-matte\">\\[P(X\\ge2)=1-P(0)-P(1)=1-0{,}75^{20}-20\\cdot0{,}25\\cdot0{,}75^{19}\\approx0{,}976\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}976\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><div class=\"facit-matte\">\\[P(X\\ge2)=1-P(X=0)-P(X=1)\\]</div></li><li><p class=\"facit-rubrik\">Binomialfördelning</p><div class=\"facit-matte\">\\[P(X=k)=\\binom nk p^k(1-p)^{n-k}\\]</div><div class=\"facit-matte\">\\[P(X=0)=0{,}75^{20}\\approx0{,}0032\\]</div><div class=\"facit-matte\">\\[P(X=1)=20\\cdot0{,}25\\cdot0{,}75^{19}\\approx0{,}0211\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P(X\\ge2)\\approx1-0{,}0032-0{,}0211\\approx0{,}976\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 0,976.</p></div>",
         "ledtrad": "<p>Använd komplementet: vilka utfall uppfyller inte villkoret?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Använd \\(P(X=k)=\\binom nk p^k(1-p)^{n-k}\\).</p>",
+    "ledtrad": "<p>Vilka värden har \\(n\\), \\(p\\) och \\(k\\)? Vad blir sannolikheten att misslyckas?</p>",
     "traningsniva": 3
   },
   {
@@ -35279,7 +35279,7 @@ window.BANKMATF1 = [
     "poang": "2/2/0",
     "t": "<p>En vanlig tärning kastas 10 gånger.</p><ol type=\"a\"><li>Hur stor är sannolikheten att få exakt 2 sexor?</li><li>Hur stor är sannolikheten att få högst en sexa?</li><li>Hur stor är sannolikheten att få minst 2 sexor?</li></ol>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Välj de två positionerna för sexor. Övriga åtta kast ska inte vara sexor.</p><div class=\"facit-matte\">\\[\\binom{10}{2}\\left(\\dfrac16\\right)^2\\left(\\dfrac56\\right)^8\\approx0{,}291\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}291\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Högst en sexa betyder noll eller exakt en. Dessa två händelser överlappar inte.</p><div class=\"facit-matte\">\\[P(0)+P(1)=\\left(\\dfrac56\\right)^{10}+10\\cdot\\dfrac16\\left(\\dfrac56\\right)^9\\approx0{,}485\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}485\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Minst två sexor är motsatsen till noll eller en sexa. Dra bort de två sannolikheterna från 1.</p><div class=\"facit-matte\">\\[1-P(0)-P(1)=1-\\left(\\dfrac56\\right)^{10}-10\\cdot\\dfrac16\\left(\\dfrac56\\right)^9\\approx0{,}515\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}515\\)</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Binomialfördelning</p><div class=\"facit-matte\">\\[P(X=k)=\\binom nk p^k(1-p)^{n-k}\\]</div><p>Här är \\(n=10\\), \\(p=\\frac16\\) och \\(k=2\\).</p><div class=\"facit-matte\">\\[P(X=2)=\\binom{10}{2}\\left(\\frac16\\right)^2\\left(\\frac56\\right)^8\\approx0{,}291\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 29,1 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp i fall efter antalet sexor</p><div class=\"facit-matte\">\\[P(X=0)=\\left(\\frac56\\right)^{10}\\approx0{,}1615\\]</div><div class=\"facit-matte\">\\[P(X=1)=10\\cdot\\frac16\\cdot\\left(\\frac56\\right)^9\\approx0{,}3230\\]</div></li><li><p class=\"facit-rubrik\">Addera sannolikheterna</p><div class=\"facit-matte\">\\[P(X\\le1)\\approx0{,}1615+0{,}3230\\approx0{,}485\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 48,5 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><div class=\"facit-matte\">\\[P(X\\ge2)=1-P(X=0)-P(X=1)\\]</div></li><li><p class=\"facit-rubrik\">Beräkna de två sannolikheterna</p><div class=\"facit-matte\">\\[P(X=0)=\\left(\\frac56\\right)^{10}\\approx0{,}1615\\]</div><div class=\"facit-matte\">\\[P(X=1)=10\\cdot\\frac16\\cdot\\left(\\frac56\\right)^9\\approx0{,}3230\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P(X\\ge2)\\approx1-0{,}1615-0{,}3230\\approx0{,}515\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 51,5 %.</p></div></div></div>",
     "id": "1.714",
     "miniräknare": true,
     "geogebra": false,
@@ -35318,8 +35318,8 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att få exakt 2 sexor?",
         "t": "<p>En vanlig tärning kastas 10 gånger.</p><p>Hur stor är sannolikheten att få exakt 2 sexor?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Välj de två positionerna för sexor. Övriga åtta kast ska inte vara sexor.</p><div class=\"facit-matte\">\\[\\binom{10}{2}\\left(\\dfrac16\\right)^2\\left(\\dfrac56\\right)^8\\approx0{,}291\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}291\\)</p></div>",
-        "ledtrad": "<p>Binomialfördelningen: \\(P(X=k)=\\binom nk p^k(1-p)^{n-k}\\). Här är \\(n=10\\) och \\(p=1/6\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Binomialfördelning</p><div class=\"facit-matte\">\\[P(X=k)=\\binom nk p^k(1-p)^{n-k}\\]</div><p>Här är \\(n=10\\), \\(p=\\frac16\\) och \\(k=2\\).</p><div class=\"facit-matte\">\\[P(X=2)=\\binom{10}{2}\\left(\\frac16\\right)^2\\left(\\frac56\\right)^8\\approx0{,}291\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 29,1 %.</p></div>",
+        "ledtrad": "<p>Hur stor är sannolikheten för en bestämd ordning med två sexor? Hur många sådana ordningar finns det?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -35329,7 +35329,7 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att få högst en sexa?",
         "t": "<p>En vanlig tärning kastas 10 gånger.</p><p>Hur stor är sannolikheten att få högst en sexa?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Högst en sexa betyder noll eller exakt en. Dessa två händelser överlappar inte.</p><div class=\"facit-matte\">\\[P(0)+P(1)=\\left(\\dfrac56\\right)^{10}+10\\cdot\\dfrac16\\left(\\dfrac56\\right)^9\\approx0{,}485\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}485\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp i fall efter antalet sexor</p><div class=\"facit-matte\">\\[P(X=0)=\\left(\\frac56\\right)^{10}\\approx0{,}1615\\]</div><div class=\"facit-matte\">\\[P(X=1)=10\\cdot\\frac16\\cdot\\left(\\frac56\\right)^9\\approx0{,}3230\\]</div></li><li><p class=\"facit-rubrik\">Addera sannolikheterna</p><div class=\"facit-matte\">\\[P(X\\le1)\\approx0{,}1615+0{,}3230\\approx0{,}485\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 48,5 %.</p></div>",
         "ledtrad": "<p>”Högst en” betyder noll eller en.</p>",
         "niva": "E",
         "poang": "1/1/0",
@@ -35340,14 +35340,14 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att få minst 2 sexor?",
         "t": "<p>En vanlig tärning kastas 10 gånger.</p><p>Hur stor är sannolikheten att få minst 2 sexor?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Minst två sexor är motsatsen till noll eller en sexa. Dra bort de två sannolikheterna från 1.</p><div class=\"facit-matte\">\\[1-P(0)-P(1)=1-\\left(\\dfrac56\\right)^{10}-10\\cdot\\dfrac16\\left(\\dfrac56\\right)^9\\approx0{,}515\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}515\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><div class=\"facit-matte\">\\[P(X\\ge2)=1-P(X=0)-P(X=1)\\]</div></li><li><p class=\"facit-rubrik\">Beräkna de två sannolikheterna</p><div class=\"facit-matte\">\\[P(X=0)=\\left(\\frac56\\right)^{10}\\approx0{,}1615\\]</div><div class=\"facit-matte\">\\[P(X=1)=10\\cdot\\frac16\\cdot\\left(\\frac56\\right)^9\\approx0{,}3230\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P(X\\ge2)\\approx1-0{,}1615-0{,}3230\\approx0{,}515\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 51,5 %.</p></div>",
         "ledtrad": "<p>Komplementet till ”minst 2” är ”högst 1”.</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Varje kast är ett oberoende försök med \\(p=\\tfrac16\\).</p>",
+    "ledtrad": "<p>Vilka värden har \\(n\\) och \\(p\\)? Vilka antal sexor räknas i varje fråga?</p>",
     "traningsniva": 3
   },
   {
@@ -35358,7 +35358,7 @@ window.BANKMATF1 = [
     "poang": "0/2/0",
     "t": "<p>En sjukdom har dödligheten 80 %. I ett försök får 10 sjuka en ny medicin, och 7 av dem överlever. Antag att personernas överlevnad utan medicin är oberoende.</p><ol type=\"a\"><li>Hur stor är sannolikheten att minst 7 av 10 sjuka skulle överleva utan medicin?</li></ol>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><p>Utan medicin är överlevnaden</p><div class=\"facit-matte\">\\[p=0{,}2\\]</div><div class=\"facit-matte\">\\[P(X\\ge7)=\\sum_{k=7}^{10}\\binom{10}{k}0{,}2^k0{,}8^{10-k}\\approx0{,}00086\\]</div><p>Sannolikheten är under 0,1 %. Utfallet är alltså mycket osannolikt om medicinen inte har effekt, vilket talar för att den fungerar.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(X\\ge7)\\approx8{,}64\\cdot10^{-4}\\). Det talar för att medicinen fungerar.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sannolikheten att en person överlever</p><div class=\"facit-matte\">\\[p=1-0{,}8=0{,}2\\]</div></li><li><p class=\"facit-rubrik\">Binomialfördelning</p><div class=\"facit-matte\">\\[P(X=k)=\\binom nk p^k(1-p)^{n-k}\\]</div><div class=\"facit-matte\">\\[P(X=7)=\\binom{10}{7}\\cdot0{,}2^7\\cdot0{,}8^3\\approx7{,}86\\cdot10^{-4}\\]</div><div class=\"facit-matte\">\\[P(X=8)=\\binom{10}{8}\\cdot0{,}2^8\\cdot0{,}8^2\\approx7{,}37\\cdot10^{-5}\\]</div><div class=\"facit-matte\">\\[P(X=9)=10\\cdot0{,}2^9\\cdot0{,}8\\approx4{,}10\\cdot10^{-6}\\]</div><div class=\"facit-matte\">\\[P(X=10)=0{,}2^{10}\\approx1{,}02\\cdot10^{-7}\\]</div></li><li><p class=\"facit-rubrik\">Addera sannolikheterna</p><div class=\"facit-matte\">\\[P(X\\ge7)\\approx8{,}64\\cdot10^{-4}\\]</div><p>Resultatet är mycket osannolikt om medicinen inte hjälper. Det talar för att den fungerar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(X\\ge7)\\approx8{,}64\\cdot10^{-4}\\), cirka 0,0864 %.</p></div>",
     "id": "1.715",
     "miniräknare": true,
     "geogebra": false,
@@ -35390,14 +35390,14 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att minst 7 av 10 sjuka skulle överleva utan medicin?",
         "t": "<p>En sjukdom har dödligheten 80 %. I ett försök får 10 sjuka en ny medicin, och 7 av dem överlever. Antag att personernas överlevnad utan medicin är oberoende.</p><p>Hur stor är sannolikheten att minst 7 av 10 sjuka skulle överleva utan medicin?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Utan medicin är överlevnaden</p><div class=\"facit-matte\">\\[p=0{,}2\\]</div><div class=\"facit-matte\">\\[P(X\\ge7)=\\sum_{k=7}^{10}\\binom{10}{k}0{,}2^k0{,}8^{10-k}\\approx0{,}00086\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx8{,}64\\cdot10^{-4}\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sannolikheten att en person överlever</p><div class=\"facit-matte\">\\[p=1-0{,}8=0{,}2\\]</div></li><li><p class=\"facit-rubrik\">Binomialfördelning</p><div class=\"facit-matte\">\\[P(X=k)=\\binom nk p^k(1-p)^{n-k}\\]</div><div class=\"facit-matte\">\\[P(X=7)=\\binom{10}{7}\\cdot0{,}2^7\\cdot0{,}8^3\\approx7{,}86\\cdot10^{-4}\\]</div><div class=\"facit-matte\">\\[P(X=8)=\\binom{10}{8}\\cdot0{,}2^8\\cdot0{,}8^2\\approx7{,}37\\cdot10^{-5}\\]</div><div class=\"facit-matte\">\\[P(X=9)=10\\cdot0{,}2^9\\cdot0{,}8\\approx4{,}10\\cdot10^{-6}\\]</div><div class=\"facit-matte\">\\[P(X=10)=0{,}2^{10}\\approx1{,}02\\cdot10^{-7}\\]</div></li><li><p class=\"facit-rubrik\">Addera sannolikheterna</p><div class=\"facit-matte\">\\[P(X\\ge7)\\approx8{,}64\\cdot10^{-4}\\]</div><p>Resultatet är mycket osannolikt om medicinen inte hjälper. Det talar för att den fungerar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(X\\ge7)\\approx8{,}64\\cdot10^{-4}\\), cirka 0,0864 %.</p></div>",
         "ledtrad": "<p>Räkna \\(P(7)+P(8)+P(9)+P(10)\\) med \\(p=0{,}2\\).</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 4
       }
     ],
-    "ledtrad": "<p>Jämför med vad som skulle hända utan medicin.</p>",
+    "ledtrad": "<p>Hur stor är sannolikheten att en person överlever utan medicin? Vilka antal räknas som ”minst 7”?</p>",
     "traningsniva": 4
   },
   {
@@ -35408,7 +35408,7 @@ window.BANKMATF1 = [
     "poang": "1/1/0",
     "t": "<p>Man kastar 6 vanliga tärningar.</p><p>Hur stor är sannolikheten att få exakt 2 sexor?</p>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Välj de två tärningar som visar sexa. En bestämd sådan fördelning har sannolikheten (1/6)²(5/6)⁴. Det finns sex över två möjliga val av de två tärningarna.</p><div class=\"facit-matte\">\\[\\binom62\\left(\\dfrac16\\right)^2\\left(\\dfrac56\\right)^4=15\\cdot\\dfrac{625}{46\\,656}=\\dfrac{9\\,375}{46\\,656}\\approx0{,}201\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{3125}{15552}\\approx0{,}201\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Binomialfördelning</p><div class=\"facit-matte\">\\[P(X=k)=\\binom nk p^k(1-p)^{n-k}\\]</div><p>Här är \\(n=6\\), \\(p=\\frac16\\) och \\(k=2\\).</p><div class=\"facit-matte\">\\[P(X=2)=\\binom62\\left(\\frac16\\right)^2\\left(\\frac56\\right)^4=\\frac{15\\cdot625}{46\\,656}=\\frac{3125}{15\\,552}\\approx0{,}201\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3125}{15\\,552}\\), cirka 20,1 %.</p></div>",
     "id": "1.716",
     "miniräknare": true,
     "geogebra": false,
@@ -35421,7 +35421,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Använd binomialformeln med \\(n=6\\).</p>",
+    "ledtrad": "<p>Hur stor är sannolikheten att två bestämda tärningar visar sexa och de andra inte gör det? Hur kan de två tärningarna väljas?</p>",
     "traningsniva": 2
   },
   {
@@ -35511,7 +35511,7 @@ window.BANKMATF1 = [
     "poang": "1/1/0",
     "t": "<p>Sannolikheten att en fästing bär på borrelia är 10 %. Jesper hittar 4 fästingar på kroppen. Antag att fästingarna bär smittan oberoende av varandra.</p><p>Hur stor är sannolikheten att minst en av dem bär på borrelia?</p>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Anta att fästingarna är oberoende. Motsatsen till minst en smittbärande fästing är att alla fyra är fria från borrelia. Sannolikheten för det är 0,9⁴.</p><div class=\"facit-matte\">\\[1-0{,}9^4=1-0{,}6561=0{,}3439\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{3439}{10000}\\approx0{,}344\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><div class=\"facit-matte\">\\[P(\\text{minst en})=1-P(\\text{ingen})\\]</div></li><li><p class=\"facit-rubrik\">Oberoende händelser: multiplicera sannolikheterna</p><p>En fästing är smittfri med sannolikheten 0,9.</p><div class=\"facit-matte\">\\[P(\\text{ingen})=0{,}9^4=0{,}6561\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P=1-0{,}6561=0{,}3439\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,3439, cirka 34,4 %.</p></div>",
     "id": "1.718",
     "miniräknare": true,
     "geogebra": false,
@@ -35524,7 +35524,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Hur stor är sannolikheten att ingen bär på borrelia?</p>",
+    "ledtrad": "<p>Hur stor är sannolikheten att ingen av fästingarna bär på borrelia?</p>",
     "traningsniva": 2
   },
   {
@@ -35535,7 +35535,7 @@ window.BANKMATF1 = [
     "poang": "1/2/0",
     "t": "<p>En skadad person behöver blod från minst 4 givare med blodgrupp 0. På platsen finns 10 personer. Andelen med blodgrupp 0 är 38 %. Antag att personernas blodgrupper är oberoende.</p><ol type=\"a\"><li>Hur stor är sannolikheten att exakt 4 av de 10 har blodgrupp 0?</li><li>Hur stor är sannolikheten att minst 4 av de 10 har blodgrupp 0?</li></ol>",
     "kgInstruktion": "Du kan svara med ett exakt uttryck, ett decimaltal eller procent. Avrundade svar ska ha minst två värdesiffror.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Välj de fyra positionerna för blodgrupp 0. De sex övriga ska ha en annan blodgrupp.</p><div class=\"facit-matte\">\\[\\binom{10}{4}0{,}38^4\\,0{,}62^6\\approx0{,}249\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}249\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Använd komplementet: färre än fyra med blodgrupp 0 är noll, en, två eller tre. För varje k gäller P(k) = tio över k gånger 0,38ᵏ gånger 0,62¹⁰⁻ᵏ. \\(1-P(0)-P(1)-P(2)-P(3)\\approx0{,}566\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}566\\)</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Binomialfördelning</p><div class=\"facit-matte\">\\[P(X=k)=\\binom nk p^k(1-p)^{n-k}\\]</div><p>Här är \\(n=10\\), \\(p=0{,}38\\) och \\(k=4\\).</p><div class=\"facit-matte\">\\[P(X=4)=\\binom{10}{4}\\cdot0{,}38^4\\cdot0{,}62^6\\approx0{,}249\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 24,9 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><p>Motsatsen till minst 4 är 0, 1, 2 eller 3.</p></li><li><p class=\"facit-rubrik\">Binomialfördelning</p><div class=\"facit-matte\">\\[P(X=k)=\\binom nk p^k(1-p)^{n-k}\\]</div><div class=\"facit-matte\">\\[P(X=0)=0{,}62^{10}\\approx0{,}0084\\]</div><div class=\"facit-matte\">\\[P(X=1)=10\\cdot0{,}38\\cdot0{,}62^9\\approx0{,}0514\\]</div><div class=\"facit-matte\">\\[P(X=2)=\\binom{10}{2}\\cdot0{,}38^2\\cdot0{,}62^8\\approx0{,}1419\\]</div><div class=\"facit-matte\">\\[P(X=3)=\\binom{10}{3}\\cdot0{,}38^3\\cdot0{,}62^7\\approx0{,}2319\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P(X\\ge4)\\approx1-(0{,}0084+0{,}0514+0{,}1419+0{,}2319)\\approx0{,}566\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 56,6 %.</p></div></div></div>",
     "id": "1.719",
     "miniräknare": true,
     "geogebra": false,
@@ -35570,8 +35570,8 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att exakt 4 av de 10 har blodgrupp 0?",
         "t": "<p>En skadad person behöver blod från minst 4 givare med blodgrupp 0. På platsen finns 10 personer. Andelen med blodgrupp 0 är 38 %. Antag att personernas blodgrupper är oberoende.</p><p>Hur stor är sannolikheten att exakt 4 av de 10 har blodgrupp 0?</p>",
         "kgInstruktion": "Du kan svara med ett exakt uttryck, ett decimaltal eller procent. Avrundade svar ska ha minst två värdesiffror.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Välj de fyra positionerna för blodgrupp 0. De sex övriga ska ha en annan blodgrupp.</p><div class=\"facit-matte\">\\[\\binom{10}{4}0{,}38^4\\,0{,}62^6\\approx0{,}249\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}249\\)</p></div>",
-        "ledtrad": "<p>Binomialfördelningen: \\(P(X=k)=\\binom nk p^k(1-p)^{n-k}\\). Minst 4 givare: räkna komplementet, alltså 0–3 givare.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Binomialfördelning</p><div class=\"facit-matte\">\\[P(X=k)=\\binom nk p^k(1-p)^{n-k}\\]</div><p>Här är \\(n=10\\), \\(p=0{,}38\\) och \\(k=4\\).</p><div class=\"facit-matte\">\\[P(X=4)=\\binom{10}{4}\\cdot0{,}38^4\\cdot0{,}62^6\\approx0{,}249\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 24,9 %.</p></div>",
+        "ledtrad": "<p>Hur stor är sannolikheten att fyra bestämda personer har blodgrupp 0 och de andra inte har det? Hur kan de fyra väljas?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -35581,14 +35581,14 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att minst 4 av de 10 har blodgrupp 0?",
         "t": "<p>En skadad person behöver blod från minst 4 givare med blodgrupp 0. På platsen finns 10 personer. Andelen med blodgrupp 0 är 38 %. Antag att personernas blodgrupper är oberoende.</p><p>Hur stor är sannolikheten att minst 4 av de 10 har blodgrupp 0?</p>",
         "kgInstruktion": "Du kan svara med ett exakt uttryck, ett decimaltal eller procent. Avrundade svar ska ha minst två värdesiffror.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Använd komplementet: färre än fyra med blodgrupp 0 är noll, en, två eller tre. För varje k gäller P(k) = tio över k gånger 0,38ᵏ gånger 0,62¹⁰⁻ᵏ. \\(1-P(0)-P(1)-P(2)-P(3)\\approx0{,}566\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}566\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><p>Motsatsen till minst 4 är 0, 1, 2 eller 3.</p></li><li><p class=\"facit-rubrik\">Binomialfördelning</p><div class=\"facit-matte\">\\[P(X=k)=\\binom nk p^k(1-p)^{n-k}\\]</div><div class=\"facit-matte\">\\[P(X=0)=0{,}62^{10}\\approx0{,}0084\\]</div><div class=\"facit-matte\">\\[P(X=1)=10\\cdot0{,}38\\cdot0{,}62^9\\approx0{,}0514\\]</div><div class=\"facit-matte\">\\[P(X=2)=\\binom{10}{2}\\cdot0{,}38^2\\cdot0{,}62^8\\approx0{,}1419\\]</div><div class=\"facit-matte\">\\[P(X=3)=\\binom{10}{3}\\cdot0{,}38^3\\cdot0{,}62^7\\approx0{,}2319\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P(X\\ge4)\\approx1-(0{,}0084+0{,}0514+0{,}1419+0{,}2319)\\approx0{,}566\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 56,6 %.</p></div>",
         "ledtrad": "<p>Det är enklast att räkna komplementet: högst 3.</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 4
       }
     ],
-    "ledtrad": "<p>Antalet med blodgrupp 0 är binomialfördelat.</p>",
+    "ledtrad": "<p>Vilka värden har \\(n\\) och \\(p\\)? Vad är motsatsen till ”minst 4”?</p>",
     "traningsniva": 4
   },
   {
@@ -35599,7 +35599,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "t": "<p>I ett land är sannolikheten 0,52 att ett nyfött barn är en pojke. En familj har 10 barn. Antag att barnens kön är oberoende.</p><ol type=\"a\"><li>Hur stor är sannolikheten att alla barnen är flickor?</li><li>Hur stor är sannolikheten att det är fem pojkar och fem flickor?</li></ol>",
     "kgInstruktion": "Du kan svara med ett exakt uttryck, ett decimaltal eller procent. Avrundade svar ska ha minst två värdesiffror.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Sannolikheten för en flicka är 1 − 0,52 = 0,48. Alla tio ska vara flickor.</p><div class=\"facit-matte\">\\[0{,}48^{10}\\approx0{,}00065\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx6{,}49\\cdot10^{-4}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Välj vilka fem av de tio barnen som är pojkar. En bestämd följd med fem pojkar och fem flickor har sannolikheten 0,52⁵·0,48⁵.</p><div class=\"facit-matte\">\\[\\binom{10}{5}0{,}52^5\\,0{,}48^5\\approx0{,}244\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}244\\)</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sannolikheten för en flicka</p><div class=\"facit-matte\">\\[1-0{,}52=0{,}48\\]</div></li><li><p class=\"facit-rubrik\">Oberoende händelser: multiplicera sannolikheterna</p><div class=\"facit-matte\">\\[P=0{,}48^{10}\\approx0{,}000649\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}49\\cdot10^{-4}\\), cirka 0,0649 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Binomialfördelning</p><div class=\"facit-matte\">\\[P(X=k)=\\binom nk p^k(1-p)^{n-k}\\]</div><p>Här är \\(n=10\\), \\(p=0{,}52\\) och \\(k=5\\).</p><div class=\"facit-matte\">\\[P(X=5)=\\binom{10}{5}\\cdot0{,}52^5\\cdot0{,}48^5\\approx0{,}244\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 24,4 %.</p></div></div></div>",
     "id": "1.720",
     "miniräknare": true,
     "geogebra": false,
@@ -35634,7 +35634,7 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att alla barnen är flickor?",
         "t": "<p>I ett land är sannolikheten 0,52 att ett nyfött barn är en pojke. En familj har 10 barn. Antag att barnens kön är oberoende.</p><p>Hur stor är sannolikheten att alla barnen är flickor?</p>",
         "kgInstruktion": "Du kan svara med ett exakt uttryck, ett decimaltal eller procent. Avrundade svar ska ha minst två värdesiffror.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Sannolikheten för en flicka är 1 − 0,52 = 0,48. Alla tio ska vara flickor.</p><div class=\"facit-matte\">\\[0{,}48^{10}\\approx0{,}00065\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx6{,}49\\cdot10^{-4}\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sannolikheten för en flicka</p><div class=\"facit-matte\">\\[1-0{,}52=0{,}48\\]</div></li><li><p class=\"facit-rubrik\">Oberoende händelser: multiplicera sannolikheterna</p><div class=\"facit-matte\">\\[P=0{,}48^{10}\\approx0{,}000649\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}49\\cdot10^{-4}\\), cirka 0,0649 %.</p></div>",
         "ledtrad": "<p>Sannolikheten för flicka är \\(1-0{,}52\\).</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -35645,14 +35645,14 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att det är fem pojkar och fem flickor?",
         "t": "<p>I ett land är sannolikheten 0,52 att ett nyfött barn är en pojke. En familj har 10 barn. Antag att barnens kön är oberoende.</p><p>Hur stor är sannolikheten att det är fem pojkar och fem flickor?</p>",
         "kgInstruktion": "Du kan svara med ett exakt uttryck, ett decimaltal eller procent. Avrundade svar ska ha minst två värdesiffror.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Välj vilka fem av de tio barnen som är pojkar. En bestämd följd med fem pojkar och fem flickor har sannolikheten 0,52⁵·0,48⁵.</p><div class=\"facit-matte\">\\[\\binom{10}{5}0{,}52^5\\,0{,}48^5\\approx0{,}244\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}244\\)</p></div>",
-        "ledtrad": "<p>Binomialfördelningen: \\(P(X=k)=\\binom nk p^k(1-p)^{n-k}\\). Alla flickor betyder att ingen är pojke.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Binomialfördelning</p><div class=\"facit-matte\">\\[P(X=k)=\\binom nk p^k(1-p)^{n-k}\\]</div><p>Här är \\(n=10\\), \\(p=0{,}52\\) och \\(k=5\\).</p><div class=\"facit-matte\">\\[P(X=5)=\\binom{10}{5}\\cdot0{,}52^5\\cdot0{,}48^5\\approx0{,}244\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 24,4 %.</p></div>",
+        "ledtrad": "<p>Hur stor är sannolikheten för en bestämd ordning med fem pojkar och fem flickor? Hur många sådana ordningar finns det?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Barnens kön är oberoende.</p>",
+    "ledtrad": "<p>Hur stor är sannolikheten för en flicka? Hur många ordningar har fem pojkar och fem flickor?</p>",
     "traningsniva": 2
   },
   {
@@ -35663,7 +35663,7 @@ window.BANKMATF1 = [
     "poang": "1/1/0",
     "t": "<p>I ett stort parti äpplen är 5 av 100 ruttna. Äpplena packas i påsar om 10. Antag att varje äpple är ruttet med sannolikheten 0,05, oberoende av de andra.</p><p>Hur stor är sannolikheten att en påse innehåller exakt tre ruttna äpplen?</p>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Antalet ruttna äpplen modelleras binomialt: varje äpple är ruttet med sannolikheten 0,05. Välj de tre platserna för ruttna äpplen; de sju andra ska vara friska.</p><div class=\"facit-matte\">\\[\\binom{10}{3}0{,}05^3\\,0{,}95^7\\approx0{,}010\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}0105\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Binomialfördelning</p><div class=\"facit-matte\">\\[P(X=k)=\\binom nk p^k(1-p)^{n-k}\\]</div><p>Här är \\(n=10\\), \\(p=0{,}05\\) och \\(k=3\\).</p><div class=\"facit-matte\">\\[P(X=3)=\\binom{10}{3}\\cdot0{,}05^3\\cdot0{,}95^7\\approx0{,}0105\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 1,05 %.</p></div>",
     "id": "1.721",
     "miniräknare": true,
     "geogebra": false,
@@ -35676,7 +35676,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Använd binomialformeln med \\(p=0{,}05\\).</p>",
+    "ledtrad": "<p>Hur stor är sannolikheten att tre bestämda äpplen är ruttna och de andra är friska? Hur kan de tre väljas?</p>",
     "traningsniva": 2
   },
   {
@@ -35687,7 +35687,7 @@ window.BANKMATF1 = [
     "poang": "1/1/0",
     "t": "<p>En felinställd maskin gör 2 % trasiga säkringar. Varje timme kontrolleras 10 slumpvis valda säkringar, och hela timmens produktion kasseras om minst en är trasig. Antag att säkringarna är trasiga oberoende av varandra.</p><p>Hur stor är sannolikheten att partiet kasseras vid nästa kontroll?</p>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Ett parti godkänns om alla tio kontrollerade säkringar är hela. Under antagandet om oberoende är sannolikheten för det 0,98¹⁰. Dra den från 1.</p><div class=\"facit-matte\">\\[1-0{,}98^{10}\\approx0{,}183\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}183\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><div class=\"facit-matte\">\\[P(\\text{minst en trasig})=1-P(\\text{alla är hela})\\]</div></li><li><p class=\"facit-rubrik\">Oberoende händelser: multiplicera sannolikheterna</p><p>En säkring är hel med sannolikheten 0,98.</p><div class=\"facit-matte\">\\[P(\\text{alla är hela})=0{,}98^{10}\\approx0{,}817\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P\\approx1-0{,}817=0{,}183\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 18,3 %.</p></div>",
     "id": "1.722",
     "miniräknare": true,
     "geogebra": false,
@@ -35711,7 +35711,7 @@ window.BANKMATF1 = [
     "poang": "0/2/2",
     "t": "<p>I ett rollspel måste Pelle träffa ett rep 4 gånger med ett slött svärd. Ett hugg träffar om han slår högst 3 med en tärning T20 (sidor 1–20), alltså med sannolikheten 0,15. Han hugger tills han har träffat 4 gånger. Antag att tärningskasten är oberoende.</p><ol type=\"a\"><li>Hur stor är sannolikheten att han lyckas på exakt 4 hugg?</li><li>Hur stor är sannolikheten att den fjärde träffen kommer på exakt det tionde hugget?</li></ol>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Alla fyra hugg ska träffa: \\(0{,}15^4\\approx0{,}00051\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx5{,}06\\cdot10^{-4}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Bland de nio första huggen ska det vara exakt 3 träffar, och det tionde ska träffa:</p><div class=\"facit-matte\">\\[\\binom93\\,0{,}15^3\\,0{,}85^6\\cdot0{,}15\\approx0{,}016\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}016\\)</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Oberoende händelser: multiplicera sannolikheterna</p><div class=\"facit-matte\">\\[P=0{,}15^4\\approx5{,}06\\cdot10^{-4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5{,}06\\cdot10^{-4}\\), cirka 0,0506 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De nio första huggen: exakt tre träffar</p><div class=\"facit-matte\">\\[\\binom93\\cdot0{,}15^3\\cdot0{,}85^6\\approx0{,}1069\\]</div></li><li><p class=\"facit-rubrik\">Det tionde hugget: träff</p><div class=\"facit-matte\">\\[P\\approx0{,}1069\\cdot0{,}15\\approx0{,}0160\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 1,60 %.</p></div></div></div>",
     "id": "1.723",
     "miniräknare": true,
     "geogebra": false,
@@ -35746,7 +35746,7 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att han lyckas på exakt 4 hugg?",
         "t": "<p>I ett rollspel måste Pelle träffa ett rep 4 gånger med ett slött svärd. Ett hugg träffar om han slår högst 3 med en tärning T20 (sidor 1–20), alltså med sannolikheten 0,15. Han hugger tills han har träffat 4 gånger. Antag att tärningskasten är oberoende.</p><p>Hur stor är sannolikheten att han lyckas på exakt 4 hugg?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Alla fyra hugg ska träffa: \\(0{,}15^4\\approx0{,}00051\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx5{,}06\\cdot10^{-4}\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Oberoende händelser: multiplicera sannolikheterna</p><div class=\"facit-matte\">\\[P=0{,}15^4\\approx5{,}06\\cdot10^{-4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5{,}06\\cdot10^{-4}\\), cirka 0,0506 %.</p></div>",
         "ledtrad": "<p>Vad måste hända i vart och ett av de fyra huggen?</p>",
         "niva": "C",
         "poang": "0/1/0",
@@ -35757,14 +35757,14 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att den fjärde träffen kommer på exakt det tionde hugget?",
         "t": "<p>I ett rollspel måste Pelle träffa ett rep 4 gånger med ett slött svärd. Ett hugg träffar om han slår högst 3 med en tärning T20 (sidor 1–20), alltså med sannolikheten 0,15. Han hugger tills han har träffat 4 gånger. Antag att tärningskasten är oberoende.</p><p>Hur stor är sannolikheten att den fjärde träffen kommer på exakt det tionde hugget?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Bland de nio första huggen ska det vara exakt 3 träffar, och det tionde ska träffa:</p><div class=\"facit-matte\">\\[\\binom93\\,0{,}15^3\\,0{,}85^6\\cdot0{,}15\\approx0{,}016\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}016\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De nio första huggen: exakt tre träffar</p><div class=\"facit-matte\">\\[\\binom93\\cdot0{,}15^3\\cdot0{,}85^6\\approx0{,}1069\\]</div></li><li><p class=\"facit-rubrik\">Det tionde hugget: träff</p><div class=\"facit-matte\">\\[P\\approx0{,}1069\\cdot0{,}15\\approx0{,}0160\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 1,60 %.</p></div>",
         "ledtrad": "<p>Vad måste gälla för de nio första huggen, och vad måste gälla för det tionde?</p>",
         "niva": "A",
         "poang": "0/1/2",
         "traningsniva": 5
       }
     ],
-    "ledtrad": "<p>Den sista träffen kommer på det sista hugget.</p>",
+    "ledtrad": "<p>Vad måste hända i det sista hugget? Hur många träffar ska finnas bland de tidigare huggen?</p>",
     "traningsniva": 5
   },
   {
@@ -35775,7 +35775,7 @@ window.BANKMATF1 = [
     "poang": "2/1/0",
     "t": "<p>Ett läkemedel mot sjösjuka gör att 75 % slipper bli sjösjuka. Sex personer som brukar bli sjösjuka tar medlet och åker båt. Antag att personerna blir sjösjuka oberoende av varandra.</p><ol type=\"a\"><li>Hur stor är sannolikheten att ingen av dem blir sjösjuk?</li><li>Hur stor är sannolikheten att exakt 3 blir sjösjuka?</li><li>Hur stor är sannolikheten att minst 2 blir sjösjuka?</li></ol>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Var och en undgår sjösjuka med sannolikheten 0,75. Alla sex ska göra det.</p><div class=\"facit-matte\">\\[0{,}75^6\\approx0{,}178\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{729}{4096}\\approx0{,}178\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Sannolikheten att bli sjösjuk är 0,25. Välj de tre personerna som blir sjösjuka och multiplicera med sannolikheten för en bestämd fördelning.</p><div class=\"facit-matte\">\\[\\binom63\\,0{,}25^3\\,0{,}75^3\\approx0{,}132\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{135}{1024}\\approx0{,}132\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Komplementet är noll eller en sjösjuk person. Dessa händelser överlappar inte och kan subtraheras från 1.</p><div class=\"facit-matte\">\\[1-P(0)-P(1)=1-0{,}75^6-6\\cdot0{,}25\\cdot0{,}75^5\\approx0{,}466\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1909}{4096}\\approx0{,}466\\)</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Oberoende händelser: multiplicera sannolikheterna</p><p>En person slipper bli sjösjuk med sannolikheten 0,75.</p><div class=\"facit-matte\">\\[P=0{,}75^6\\approx0{,}178\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 17,8 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Binomialfördelning</p><div class=\"facit-matte\">\\[P(X=k)=\\binom nk p^k(1-p)^{n-k}\\]</div><p>Här är \\(n=6\\), \\(p=1-0{,}75=0{,}25\\) och \\(k=3\\).</p><div class=\"facit-matte\">\\[P(X=3)=\\binom63\\cdot0{,}25^3\\cdot0{,}75^3\\approx0{,}132\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 13,2 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><div class=\"facit-matte\">\\[P(X\\ge2)=1-P(X=0)-P(X=1)\\]</div></li><li><p class=\"facit-rubrik\">Binomialfördelning</p><div class=\"facit-matte\">\\[P(X=k)=\\binom nk p^k(1-p)^{n-k}\\]</div><p>Här är \\(n=6\\) och \\(p=1-0{,}75=0{,}25\\).</p><div class=\"facit-matte\">\\[P(X=0)=0{,}75^6\\approx0{,}1780\\]</div><div class=\"facit-matte\">\\[P(X=1)=6\\cdot0{,}25\\cdot0{,}75^5\\approx0{,}3560\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P(X\\ge2)\\approx1-0{,}1780-0{,}3560=0{,}466\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 46,6 %.</p></div></div></div>",
     "id": "1.724",
     "miniräknare": true,
     "geogebra": false,
@@ -35814,7 +35814,7 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att ingen av dem blir sjösjuk?",
         "t": "<p>Ett läkemedel mot sjösjuka gör att 75 % slipper bli sjösjuka. Sex personer som brukar bli sjösjuka tar medlet och åker båt. Antag att personerna blir sjösjuka oberoende av varandra.</p><p>Hur stor är sannolikheten att ingen av dem blir sjösjuk?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Var och en undgår sjösjuka med sannolikheten 0,75. Alla sex ska göra det.</p><div class=\"facit-matte\">\\[0{,}75^6\\approx0{,}178\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{729}{4096}\\approx0{,}178\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Oberoende händelser: multiplicera sannolikheterna</p><p>En person slipper bli sjösjuk med sannolikheten 0,75.</p><div class=\"facit-matte\">\\[P=0{,}75^6\\approx0{,}178\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 17,8 %.</p></div>",
         "ledtrad": "<p>Alla sex ska slippa.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -35825,7 +35825,7 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att exakt 3 blir sjösjuka?",
         "t": "<p>Ett läkemedel mot sjösjuka gör att 75 % slipper bli sjösjuka. Sex personer som brukar bli sjösjuka tar medlet och åker båt. Antag att personerna blir sjösjuka oberoende av varandra.</p><p>Hur stor är sannolikheten att exakt 3 blir sjösjuka?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Sannolikheten att bli sjösjuk är 0,25. Välj de tre personerna som blir sjösjuka och multiplicera med sannolikheten för en bestämd fördelning.</p><div class=\"facit-matte\">\\[\\binom63\\,0{,}25^3\\,0{,}75^3\\approx0{,}132\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{135}{1024}\\approx0{,}132\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Binomialfördelning</p><div class=\"facit-matte\">\\[P(X=k)=\\binom nk p^k(1-p)^{n-k}\\]</div><p>Här är \\(n=6\\), \\(p=1-0{,}75=0{,}25\\) och \\(k=3\\).</p><div class=\"facit-matte\">\\[P(X=3)=\\binom63\\cdot0{,}25^3\\cdot0{,}75^3\\approx0{,}132\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 13,2 %.</p></div>",
         "ledtrad": "<p>Sannolikheten att bli sjösjuk är 0,25.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -35836,14 +35836,14 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att minst 2 blir sjösjuka?",
         "t": "<p>Ett läkemedel mot sjösjuka gör att 75 % slipper bli sjösjuka. Sex personer som brukar bli sjösjuka tar medlet och åker båt. Antag att personerna blir sjösjuka oberoende av varandra.</p><p>Hur stor är sannolikheten att minst 2 blir sjösjuka?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Komplementet är noll eller en sjösjuk person. Dessa händelser överlappar inte och kan subtraheras från 1.</p><div class=\"facit-matte\">\\[1-P(0)-P(1)=1-0{,}75^6-6\\cdot0{,}25\\cdot0{,}75^5\\approx0{,}466\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1909}{4096}\\approx0{,}466\\)</p></div>",
-        "ledtrad": "<p>Använd komplementet: P(minst en) = 1 − P(ingen). Varje person blir sjösjuk med sannolikheten 0,25.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><div class=\"facit-matte\">\\[P(X\\ge2)=1-P(X=0)-P(X=1)\\]</div></li><li><p class=\"facit-rubrik\">Binomialfördelning</p><div class=\"facit-matte\">\\[P(X=k)=\\binom nk p^k(1-p)^{n-k}\\]</div><p>Här är \\(n=6\\) och \\(p=1-0{,}75=0{,}25\\).</p><div class=\"facit-matte\">\\[P(X=0)=0{,}75^6\\approx0{,}1780\\]</div><div class=\"facit-matte\">\\[P(X=1)=6\\cdot0{,}25\\cdot0{,}75^5\\approx0{,}3560\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P(X\\ge2)\\approx1-0{,}1780-0{,}3560=0{,}466\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 46,6 %.</p></div>",
+        "ledtrad": "<p>Vad är motsatsen till att minst 2 blir sjösjuka?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Antalet sjösjuka är binomialfördelat med \\(p=0{,}25\\).</p>",
+    "ledtrad": "<p>Hur stor är sannolikheten att en person blir sjösjuk trots medlet? Vilka antal räknas i varje fråga?</p>",
     "traningsniva": 3
   },
   {
@@ -35852,9 +35852,9 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "telefonförsäljning",
     "poang": "0/4/0",
-    "t": "<p>En telefonförsäljare säljer till 2,0 % av dem hen ringer, oberoende av varandra. Hen ringer 100 samtal per skift.</p><ol type=\"a\"><li>Hur stor är sannolikheten att hen säljer till minst 2 personer under ett skift?</li><li>Hur många samtal måste hen minst ringa för att sannolikheten att sälja till minst en person ska vara större än 0,50? Svara med ett helt antal.</li></ol>",
+    "t": "<p>En telefonförsäljare säljer till 2,0 % av dem hen ringer, oberoende av varandra. Hen ringer 100 samtal per skift.</p><ol type=\"a\"><li>Hur stor är sannolikheten att hen säljer till minst 2 personer under ett skift?</li><li>Hur många samtal måste hen minst ringa för att sannolikheten att sälja till minst en person ska vara större än 0,50?</li></ol>",
     "kgInstruktion": "Du kan svara med ett exakt uttryck, ett decimaltal eller procent. Avrundade svar ska ha minst två värdesiffror.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Minst två försäljningar är motsatsen till noll eller en. Under oberoende används binomialmodellen.</p><div class=\"facit-matte\">\\[1-0{,}98^{100}-100\\cdot0{,}02\\cdot0{,}98^{99}\\approx0{,}597\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}597\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Ingen försäljning på n samtal har sannolikheten 0,98ⁿ. Formulera kravet på minst en försäljning och lös olikheten.</p><div class=\"facit-matte\">\\[1-0{,}98^n\\gt0{,}5\\iff n\\gt\\dfrac{\\ln0{,}5}{\\ln0{,}98}\\approx34{,}3\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 35 samtal</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><div class=\"facit-matte\">\\[P(X\\ge2)=1-P(X=0)-P(X=1)\\]</div></li><li><p class=\"facit-rubrik\">Binomialfördelning</p><div class=\"facit-matte\">\\[P(X=k)=\\binom nk p^k(1-p)^{n-k}\\]</div><p>Här är \\(n=100\\) och \\(p=0{,}02\\).</p><div class=\"facit-matte\">\\[P(X=0)=0{,}98^{100}\\approx0{,}1326\\]</div><div class=\"facit-matte\">\\[P(X=1)=100\\cdot0{,}02\\cdot0{,}98^{99}\\approx0{,}2707\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P(X\\ge2)\\approx1-0{,}1326-0{,}2707\\approx0{,}597\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 59,7 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><div class=\"facit-matte\">\\[P(\\text{minst en})=1-0{,}98^n\\]</div></li><li><p class=\"facit-rubrik\">Ställ upp olikheten</p><div class=\"facit-matte\">\\[1-0{,}98^n\\gt0{,}5\\]</div><div class=\"facit-matte\">\\[0{,}98^n\\lt0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Lös olikheten med logaritmer</p><p>\\(\\lg0{,}98\\) är negativt, så olikheten vänder vid divisionen.</p><div class=\"facit-matte\">\\[n\\gt\\frac{\\lg0{,}5}{\\lg0{,}98}\\approx34{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35 samtal.</p></div></div></div>",
     "id": "1.725",
     "miniräknare": true,
     "geogebra": false,
@@ -35889,7 +35889,7 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att hen säljer till minst 2 personer under ett skift?",
         "t": "<p>En telefonförsäljare säljer till 2,0 % av dem hen ringer, oberoende av varandra. Hen ringer 100 samtal per skift.</p><p>Hur stor är sannolikheten att hen säljer till minst 2 personer under ett skift?</p>",
         "kgInstruktion": "Du kan svara med ett exakt uttryck, ett decimaltal eller procent. Avrundade svar ska ha minst två värdesiffror.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Minst två försäljningar är motsatsen till noll eller en. Under oberoende används binomialmodellen.</p><div class=\"facit-matte\">\\[1-0{,}98^{100}-100\\cdot0{,}02\\cdot0{,}98^{99}\\approx0{,}597\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}597\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><div class=\"facit-matte\">\\[P(X\\ge2)=1-P(X=0)-P(X=1)\\]</div></li><li><p class=\"facit-rubrik\">Binomialfördelning</p><div class=\"facit-matte\">\\[P(X=k)=\\binom nk p^k(1-p)^{n-k}\\]</div><p>Här är \\(n=100\\) och \\(p=0{,}02\\).</p><div class=\"facit-matte\">\\[P(X=0)=0{,}98^{100}\\approx0{,}1326\\]</div><div class=\"facit-matte\">\\[P(X=1)=100\\cdot0{,}02\\cdot0{,}98^{99}\\approx0{,}2707\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sannolikheten</p><div class=\"facit-matte\">\\[P(X\\ge2)\\approx1-0{,}1326-0{,}2707\\approx0{,}597\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 59,7 %.</p></div>",
         "ledtrad": "<p>Använd komplementet: noll eller en försäljning.</p>",
         "niva": "C",
         "poang": "0/2/0",
@@ -35897,16 +35897,16 @@ window.BANKMATF1 = [
       },
       {
         "etikett": "b",
-        "fraga": "Hur många samtal måste hen minst ringa för att sannolikheten att sälja till minst en person ska vara större än 0,50? Svara med ett helt antal.",
+        "fraga": "Hur många samtal måste hen minst ringa för att sannolikheten att sälja till minst en person ska vara större än 0,50?",
         "t": "<p>En telefonförsäljare säljer till 2,0 % av dem hen ringer, oberoende av varandra. Hen ringer 100 samtal per skift. Svara med ett helt antal.</p><p>Hur många samtal måste hen minst ringa för att sannolikheten att sälja till minst en person ska vara större än 0,50?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Ingen försäljning på n samtal har sannolikheten 0,98ⁿ. Formulera kravet på minst en försäljning och lös olikheten.</p><div class=\"facit-matte\">\\[1-0{,}98^n\\gt0{,}5\\iff n\\gt\\dfrac{\\ln0{,}5}{\\ln0{,}98}\\approx34{,}3\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 35 samtal</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><div class=\"facit-matte\">\\[P(\\text{minst en})=1-0{,}98^n\\]</div></li><li><p class=\"facit-rubrik\">Ställ upp olikheten</p><div class=\"facit-matte\">\\[1-0{,}98^n\\gt0{,}5\\]</div><div class=\"facit-matte\">\\[0{,}98^n\\lt0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Lös olikheten med logaritmer</p><p>\\(\\lg0{,}98\\) är negativt, så olikheten vänder vid divisionen.</p><div class=\"facit-matte\">\\[n\\gt\\frac{\\lg0{,}5}{\\lg0{,}98}\\approx34{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35 samtal.</p></div>",
         "ledtrad": "<p>Ställ upp en olikhet för ”minst en” och lös med logaritmer.</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Antalet försäljningar är binomialfördelat.</p>",
+    "ledtrad": "<p>Vad är motsatsen till ”minst 2” och till ”minst en”?</p>",
     "traningsniva": 3
   },
   {
@@ -35917,7 +35917,7 @@ window.BANKMATF1 = [
     "poang": "3/0/0",
     "t": "<p>En skytt träffar 95 % av lerduvorna, oberoende av varandra. En serie har 25 lerduvor.</p><ol type=\"a\"><li>Hur stor är sannolikheten att skytten inte missar någon?</li><li>Hur stor är sannolikheten att skytten missar exakt en?</li><li>Hur stor är sannolikheten att skytten missar exakt två?</li></ol>",
     "kgInstruktion": "Du kan svara med ett exakt uttryck, ett decimaltal eller procent. Avrundade svar ska ha minst två värdesiffror.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Alla 25 skott ska träffa. Multiplicera 0,95 för varje skott.</p><div class=\"facit-matte\">\\[0{,}95^{25}\\approx0{,}277\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}277\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Den enda missen kan ligga på 25 olika positioner. En sådan följd har sannolikheten 0,05·0,95²⁴.</p><div class=\"facit-matte\">\\[25\\cdot0{,}05\\cdot0{,}95^{24}\\approx0{,}365\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}365\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Välj de två positionerna för missar. Alla övriga 23 skott ska träffa.</p><div class=\"facit-matte\">\\[\\binom{25}{2}0{,}05^2\\,0{,}95^{23}\\approx0{,}231\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}231\\)</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Oberoende händelser: multiplicera sannolikheterna</p><div class=\"facit-matte\">\\[P=0{,}95^{25}\\approx0{,}277\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 27,7 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Binomialfördelning</p><div class=\"facit-matte\">\\[P(X=k)=\\binom nk p^k(1-p)^{n-k}\\]</div><p>Räkna missarna: \\(n=25\\), \\(p=0{,}05\\) och \\(k=1\\).</p><div class=\"facit-matte\">\\[P(X=1)=25\\cdot0{,}05\\cdot0{,}95^{24}\\approx0{,}365\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 36,5 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Binomialfördelning</p><div class=\"facit-matte\">\\[P(X=k)=\\binom nk p^k(1-p)^{n-k}\\]</div><p>Räkna missarna: \\(n=25\\), \\(p=0{,}05\\) och \\(k=2\\).</p><div class=\"facit-matte\">\\[P(X=2)=\\binom{25}{2}\\cdot0{,}05^2\\cdot0{,}95^{23}\\approx0{,}231\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 23,1 %.</p></div></div></div>",
     "id": "1.726",
     "miniräknare": true,
     "geogebra": false,
@@ -35956,7 +35956,7 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att skytten inte missar någon?",
         "t": "<p>En skytt träffar 95 % av lerduvorna, oberoende av varandra. En serie har 25 lerduvor.</p><p>Hur stor är sannolikheten att skytten inte missar någon?</p>",
         "kgInstruktion": "Du kan svara med ett exakt uttryck, ett decimaltal eller procent. Avrundade svar ska ha minst två värdesiffror.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Alla 25 skott ska träffa. Multiplicera 0,95 för varje skott.</p><div class=\"facit-matte\">\\[0{,}95^{25}\\approx0{,}277\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}277\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Oberoende händelser: multiplicera sannolikheterna</p><div class=\"facit-matte\">\\[P=0{,}95^{25}\\approx0{,}277\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 27,7 %.</p></div>",
         "ledtrad": "<p>Alla 25 ska träffas.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -35967,7 +35967,7 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att skytten missar exakt en?",
         "t": "<p>En skytt träffar 95 % av lerduvorna, oberoende av varandra. En serie har 25 lerduvor.</p><p>Hur stor är sannolikheten att skytten missar exakt en?</p>",
         "kgInstruktion": "Du kan svara med ett exakt uttryck, ett decimaltal eller procent. Avrundade svar ska ha minst två värdesiffror.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Den enda missen kan ligga på 25 olika positioner. En sådan följd har sannolikheten 0,05·0,95²⁴.</p><div class=\"facit-matte\">\\[25\\cdot0{,}05\\cdot0{,}95^{24}\\approx0{,}365\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}365\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Binomialfördelning</p><div class=\"facit-matte\">\\[P(X=k)=\\binom nk p^k(1-p)^{n-k}\\]</div><p>Räkna missarna: \\(n=25\\), \\(p=0{,}05\\) och \\(k=1\\).</p><div class=\"facit-matte\">\\[P(X=1)=25\\cdot0{,}05\\cdot0{,}95^{24}\\approx0{,}365\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 36,5 %.</p></div>",
         "ledtrad": "<p>Vilken av lerduvorna missas?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -35978,14 +35978,14 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att skytten missar exakt två?",
         "t": "<p>En skytt träffar 95 % av lerduvorna, oberoende av varandra. En serie har 25 lerduvor.</p><p>Hur stor är sannolikheten att skytten missar exakt två?</p>",
         "kgInstruktion": "Du kan svara med ett exakt uttryck, ett decimaltal eller procent. Avrundade svar ska ha minst två värdesiffror.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Välj de två positionerna för missar. Alla övriga 23 skott ska träffa.</p><div class=\"facit-matte\">\\[\\binom{25}{2}0{,}05^2\\,0{,}95^{23}\\approx0{,}231\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}231\\)</p></div>",
-        "ledtrad": "<p>Binomialfördelningen: \\(P(X=k)=\\binom nk p^k(1-p)^{n-k}\\). Här är \\(n=25\\) och \\(p=0{,}95\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Binomialfördelning</p><div class=\"facit-matte\">\\[P(X=k)=\\binom nk p^k(1-p)^{n-k}\\]</div><p>Räkna missarna: \\(n=25\\), \\(p=0{,}05\\) och \\(k=2\\).</p><div class=\"facit-matte\">\\[P(X=2)=\\binom{25}{2}\\cdot0{,}05^2\\cdot0{,}95^{23}\\approx0{,}231\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 23,1 %.</p></div>",
+        "ledtrad": "<p>Hur stor är sannolikheten att två bestämda skott missar och de andra träffar? Hur kan de två skotten väljas?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Antalet träffar är binomialfördelat.</p>",
+    "ledtrad": "<p>Hur många missar ska det bli? På hur många sätt kan de fördelas på serien?</p>",
     "traningsniva": 2
   },
   {
@@ -35996,7 +35996,7 @@ window.BANKMATF1 = [
     "poang": "2/2/0",
     "t": "<p>En skidskytt träffar 95 % av skotten liggande och 83 % stående. Hon skjuter 10 skott liggande och 10 stående. Skotten är oberoende.</p><ol type=\"a\"><li>Hur stor är sannolikheten att hon träffar med alla tio stående skott?</li><li>Hur stor är sannolikheten att hon träffar med alla 20 skott?</li><li>Hur stor är sannolikheten att hon får exakt en bom totalt?</li></ol>",
     "kgInstruktion": "Du kan svara med ett exakt uttryck, ett decimaltal eller procent. Avrundade svar ska ha minst två värdesiffror.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Alla tio stående skott ska träffa.</p><div class=\"facit-matte\">\\[0{,}83^{10}\\approx0{,}155\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}155\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Fullt i båda omgångarna kräver både tio träffar stående och tio liggande. Multiplicera sannolikheterna.</p><div class=\"facit-matte\">\\[0{,}83^{10}\\cdot0{,}95^{10}\\approx0{,}093\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}0929\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Dela upp efter om den enda bommen kommer stående eller liggande. Fallen kan inte inträffa samtidigt, så deras sannolikheter adderas. Bommen stående: \\(10\\cdot0{,}17\\cdot0{,}83^9\\cdot0{,}95^{10}\\). Bommen liggande: \\(0{,}83^{10}\\cdot10\\cdot0{,}05\\cdot0{,}95^9\\). Summa \\(\\approx0{,}190+0{,}049\\approx0{,}239\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}239\\)</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Oberoende händelser: multiplicera sannolikheterna</p><div class=\"facit-matte\">\\[P=0{,}83^{10}\\approx0{,}155\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 15,5 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Oberoende händelser: multiplicera sannolikheterna</p><div class=\"facit-matte\">\\[P=0{,}95^{10}\\cdot0{,}83^{10}\\approx0{,}0929\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 9,29 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp i fall efter var bommen kommer</p></li><li><p class=\"facit-rubrik\">Fall 1: bommen kommer stående</p><p>Ett av tio skott stående missar. Alla tio skott liggande träffar.</p><div class=\"facit-matte\">\\[10\\cdot0{,}17\\cdot0{,}83^9\\cdot0{,}95^{10}\\approx0{,}1903\\]</div></li><li><p class=\"facit-rubrik\">Fall 2: bommen kommer liggande</p><p>Ett av tio skott liggande missar. Alla tio skott stående träffar.</p><div class=\"facit-matte\">\\[10\\cdot0{,}05\\cdot0{,}95^9\\cdot0{,}83^{10}\\approx0{,}0489\\]</div></li><li><p class=\"facit-rubrik\">Addera fallen</p><div class=\"facit-matte\">\\[P\\approx0{,}1903+0{,}0489\\approx0{,}239\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 23,9 %.</p></div></div></div>",
     "id": "1.727",
     "miniräknare": true,
     "geogebra": false,
@@ -36036,7 +36036,7 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att hon träffar med alla tio stående skott?",
         "t": "<p>En skidskytt träffar 95 % av skotten liggande och 83 % stående. Hon skjuter 10 skott liggande och 10 stående. Skotten är oberoende.</p><p>Hur stor är sannolikheten att hon träffar med alla tio stående skott?</p>",
         "kgInstruktion": "Du kan svara med ett exakt uttryck, ett decimaltal eller procent. Avrundade svar ska ha minst två värdesiffror.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Alla tio stående skott ska träffa.</p><div class=\"facit-matte\">\\[0{,}83^{10}\\approx0{,}155\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}155\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Oberoende händelser: multiplicera sannolikheterna</p><div class=\"facit-matte\">\\[P=0{,}83^{10}\\approx0{,}155\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 15,5 %.</p></div>",
         "ledtrad": "<p>Alla tio stående skott ska träffa.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -36047,7 +36047,7 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att hon träffar med alla 20 skott?",
         "t": "<p>En skidskytt träffar 95 % av skotten liggande och 83 % stående. Hon skjuter 10 skott liggande och 10 stående. Skotten är oberoende.</p><p>Hur stor är sannolikheten att hon träffar med alla 20 skott?</p>",
         "kgInstruktion": "Du kan svara med ett exakt uttryck, ett decimaltal eller procent. Avrundade svar ska ha minst två värdesiffror.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Fullt i båda omgångarna kräver både tio träffar stående och tio liggande. Multiplicera sannolikheterna.</p><div class=\"facit-matte\">\\[0{,}83^{10}\\cdot0{,}95^{10}\\approx0{,}093\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}0929\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Oberoende händelser: multiplicera sannolikheterna</p><div class=\"facit-matte\">\\[P=0{,}95^{10}\\cdot0{,}83^{10}\\approx0{,}0929\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 9,29 %.</p></div>",
         "ledtrad": "<p>Båda serierna ska bli fulla.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -36058,14 +36058,14 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att hon får exakt en bom totalt?",
         "t": "<p>En skidskytt träffar 95 % av skotten liggande och 83 % stående. Hon skjuter 10 skott liggande och 10 stående. Skotten är oberoende.</p><p>Hur stor är sannolikheten att hon får exakt en bom totalt?</p>",
         "kgInstruktion": "Du kan svara med ett exakt uttryck, ett decimaltal eller procent. Avrundade svar ska ha minst två värdesiffror.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Dela upp efter om den enda bommen kommer stående eller liggande. Fallen kan inte inträffa samtidigt, så deras sannolikheter adderas. Bommen stående: \\(10\\cdot0{,}17\\cdot0{,}83^9\\cdot0{,}95^{10}\\). Bommen liggande: \\(0{,}83^{10}\\cdot10\\cdot0{,}05\\cdot0{,}95^9\\). Summa \\(\\approx0{,}190+0{,}049\\approx0{,}239\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}239\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp i fall efter var bommen kommer</p></li><li><p class=\"facit-rubrik\">Fall 1: bommen kommer stående</p><p>Ett av tio skott stående missar. Alla tio skott liggande träffar.</p><div class=\"facit-matte\">\\[10\\cdot0{,}17\\cdot0{,}83^9\\cdot0{,}95^{10}\\approx0{,}1903\\]</div></li><li><p class=\"facit-rubrik\">Fall 2: bommen kommer liggande</p><p>Ett av tio skott liggande missar. Alla tio skott stående träffar.</p><div class=\"facit-matte\">\\[10\\cdot0{,}05\\cdot0{,}95^9\\cdot0{,}83^{10}\\approx0{,}0489\\]</div></li><li><p class=\"facit-rubrik\">Addera fallen</p><div class=\"facit-matte\">\\[P\\approx0{,}1903+0{,}0489\\approx0{,}239\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 23,9 %.</p></div>",
         "ledtrad": "<p>Dela upp i två fall: bommen kommer stående eller liggande.</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 4
       }
     ],
-    "ledtrad": "<p>Liggande och stående har olika träffsannolikhet.</p>",
+    "ledtrad": "<p>Vilken träffsannolikhet gäller i varje skjutställning? I vilken ställning kan en bom komma?</p>",
     "traningsniva": 4
   },
   {
@@ -36074,9 +36074,9 @@ window.BANKMATF1 = [
     "niva": "A",
     "typ": "slumpvis tippning",
     "poang": "2/3/1",
-    "t": "<p>På Stryktipset tippar man 13 matcher med 1, X eller 2. Antag att man tippar helt slumpmässigt, så att varje match blir rätt med sannolikheten \\(\\tfrac13\\).</p><ol type=\"a\"><li>Hur stor är sannolikheten att få exakt 12 rätt?</li><li>Hur stor är sannolikheten att få exakt 10 rätt?</li><li>Vilket antal rätt är mest sannolikt? Svara med ett helt antal.</li></ol>",
+    "t": "<p>På Stryktipset tippar man 13 matcher med 1, X eller 2. Antag att man tippar helt slumpmässigt, så att varje match blir rätt med sannolikheten \\(\\tfrac13\\).</p><ol type=\"a\"><li>Hur stor är sannolikheten att få exakt 12 rätt?</li><li>Hur stor är sannolikheten att få exakt 10 rätt?</li><li>Vilket antal rätt är mest sannolikt?</li></ol>",
     "kgInstruktion": "Du kan svara med ett exakt uttryck, ett decimaltal eller procent. Avrundade svar ska ha minst två värdesiffror.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Välj vilken av de tretton matcherna som är fel. En match blir rätt med sannolikheten 1/3 och fel med sannolikheten 2/3.</p><div class=\"facit-matte\">\\[\\binom{13}{12}\\left(\\tfrac13\\right)^{12}\\tfrac23=\\dfrac{26}{1\\,594\\,323}\\approx1{,}6\\cdot10^{-5}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx1{,}63\\cdot10^{-5}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Välj de tio rätta matchernas positioner. De tre övriga ska bli fel.</p><div class=\"facit-matte\">\\[\\binom{13}{10}\\left(\\tfrac13\\right)^{10}\\left(\\tfrac23\\right)^3=\\dfrac{286\\cdot8}{1\\,594\\,323}=\\dfrac{2\\,288}{1\\,594\\,323}\\approx0{,}0014\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}00144\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Jämför sannolikheterna för möjliga antal rätt. Förväntat värde anger ett genomsnitt, men är i sig inte ett bevis för vilket antal som är mest sannolikt. Prövning av \\(P(k)\\) för \\(k=0,1,\\dots,13\\) ger störst sannolikhet för \\(k=4\\), cirka 0,23. Det stämmer med att förväntat antal är \\(13\\cdot\\tfrac13\\approx4{,}3\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> 4 rätt</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Binomialfördelning</p><div class=\"facit-matte\">\\[P(X=k)=\\binom nk p^k(1-p)^{n-k}\\]</div><p>Här är \\(n=13\\), \\(p=\\frac13\\) och \\(k=12\\).</p><div class=\"facit-matte\">\\[P(X=12)=\\binom{13}{12}\\left(\\frac13\\right)^{12}\\cdot\\frac23=\\frac{26}{1\\,594\\,323}\\approx1{,}63\\cdot10^{-5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{26}{1\\,594\\,323}\\approx1{,}63\\cdot10^{-5}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Binomialfördelning</p><div class=\"facit-matte\">\\[P(X=k)=\\binom nk p^k(1-p)^{n-k}\\]</div><p>Här är \\(n=13\\), \\(p=\\frac13\\) och \\(k=10\\).</p><div class=\"facit-matte\">\\[P(X=10)=\\binom{13}{10}\\left(\\frac13\\right)^{10}\\left(\\frac23\\right)^3=\\frac{286\\cdot8}{1\\,594\\,323}=\\frac{2288}{1\\,594\\,323}\\approx0{,}00144\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{2288}{1\\,594\\,323}\\approx0{,}00144\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja vid det förväntade antalet</p><div class=\"facit-matte\">\\[n\\cdot p=13\\cdot\\frac13\\approx4{,}3\\]</div></li><li><p class=\"facit-rubrik\">Jämför sannolikheterna runt 4,3</p><table><tbody><tr><th>Antal rätt</th><td>\\(2\\)</td><td>\\(3\\)</td><td>\\(4\\)</td><td>\\(5\\)</td><td>\\(6\\)</td></tr><tr><th>Sannolikhet</th><td>\\(0{,}100\\)</td><td>\\(0{,}184\\)</td><td>\\(0{,}230\\)</td><td>\\(0{,}207\\)</td><td>\\(0{,}138\\)</td></tr></tbody></table><p>Sannolikheten är störst för 4 rätt och minskar åt båda hållen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 rätt.</p></div></div></div>",
     "id": "1.728",
     "miniräknare": true,
     "geogebra": false,
@@ -36116,7 +36116,7 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att få exakt 12 rätt?",
         "t": "<p>På Stryktipset tippar man 13 matcher med 1, X eller 2. Antag att man tippar helt slumpmässigt, så att varje match blir rätt med sannolikheten \\(\\tfrac13\\).</p><p>Hur stor är sannolikheten att få exakt 12 rätt?</p>",
         "kgInstruktion": "Du kan svara med ett exakt uttryck, ett decimaltal eller procent. Avrundade svar ska ha minst två värdesiffror.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Välj vilken av de tretton matcherna som är fel. En match blir rätt med sannolikheten 1/3 och fel med sannolikheten 2/3.</p><div class=\"facit-matte\">\\[\\binom{13}{12}\\left(\\tfrac13\\right)^{12}\\tfrac23=\\dfrac{26}{1\\,594\\,323}\\approx1{,}6\\cdot10^{-5}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx1{,}63\\cdot10^{-5}\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Binomialfördelning</p><div class=\"facit-matte\">\\[P(X=k)=\\binom nk p^k(1-p)^{n-k}\\]</div><p>Här är \\(n=13\\), \\(p=\\frac13\\) och \\(k=12\\).</p><div class=\"facit-matte\">\\[P(X=12)=\\binom{13}{12}\\left(\\frac13\\right)^{12}\\cdot\\frac23=\\frac{26}{1\\,594\\,323}\\approx1{,}63\\cdot10^{-5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{26}{1\\,594\\,323}\\approx1{,}63\\cdot10^{-5}\\).</p></div>",
         "ledtrad": "<p>Använd binomialformeln med \\(p=\\tfrac13\\).</p>",
         "niva": "C",
         "poang": "1/1/0",
@@ -36127,24 +36127,24 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att få exakt 10 rätt?",
         "t": "<p>På Stryktipset tippar man 13 matcher med 1, X eller 2. Antag att man tippar helt slumpmässigt, så att varje match blir rätt med sannolikheten \\(\\tfrac13\\).</p><p>Hur stor är sannolikheten att få exakt 10 rätt?</p>",
         "kgInstruktion": "Du kan svara med ett exakt uttryck, ett decimaltal eller procent. Avrundade svar ska ha minst två värdesiffror.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Välj de tio rätta matchernas positioner. De tre övriga ska bli fel.</p><div class=\"facit-matte\">\\[\\binom{13}{10}\\left(\\tfrac13\\right)^{10}\\left(\\tfrac23\\right)^3=\\dfrac{286\\cdot8}{1\\,594\\,323}=\\dfrac{2\\,288}{1\\,594\\,323}\\approx0{,}0014\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}00144\\)</p></div>",
-        "ledtrad": "<p>Binomialfördelningen: \\(P(X=k)=\\binom nk p^k(1-p)^{n-k}\\). Här är \\(n=13\\) och \\(p=1/3\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Binomialfördelning</p><div class=\"facit-matte\">\\[P(X=k)=\\binom nk p^k(1-p)^{n-k}\\]</div><p>Här är \\(n=13\\), \\(p=\\frac13\\) och \\(k=10\\).</p><div class=\"facit-matte\">\\[P(X=10)=\\binom{13}{10}\\left(\\frac13\\right)^{10}\\left(\\frac23\\right)^3=\\frac{286\\cdot8}{1\\,594\\,323}=\\frac{2288}{1\\,594\\,323}\\approx0{,}00144\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{2288}{1\\,594\\,323}\\approx0{,}00144\\).</p></div>",
+        "ledtrad": "<p>Hur många matcher blir fel? På hur många sätt kan de väljas?</p>",
         "niva": "C",
         "poang": "1/1/0",
         "traningsniva": 3
       },
       {
         "etikett": "c",
-        "fraga": "Vilket antal rätt är mest sannolikt? Svara med ett helt antal.",
+        "fraga": "Vilket antal rätt är mest sannolikt?",
         "t": "<p>På Stryktipset tippar man 13 matcher med 1, X eller 2. Antag att man tippar helt slumpmässigt, så att varje match blir rätt med sannolikheten \\(\\tfrac13\\). Svara med ett helt antal.</p><p>Vilket antal rätt är mest sannolikt?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Jämför sannolikheterna för möjliga antal rätt. Förväntat värde anger ett genomsnitt, men är i sig inte ett bevis för vilket antal som är mest sannolikt. Prövning av \\(P(k)\\) för \\(k=0,1,\\dots,13\\) ger störst sannolikhet för \\(k=4\\), cirka 0,23. Det stämmer med att förväntat antal är \\(13\\cdot\\tfrac13\\approx4{,}3\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> 4 rätt</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja vid det förväntade antalet</p><div class=\"facit-matte\">\\[n\\cdot p=13\\cdot\\frac13\\approx4{,}3\\]</div></li><li><p class=\"facit-rubrik\">Jämför sannolikheterna runt 4,3</p><table><tbody><tr><th>Antal rätt</th><td>\\(2\\)</td><td>\\(3\\)</td><td>\\(4\\)</td><td>\\(5\\)</td><td>\\(6\\)</td></tr><tr><th>Sannolikhet</th><td>\\(0{,}100\\)</td><td>\\(0{,}184\\)</td><td>\\(0{,}230\\)</td><td>\\(0{,}207\\)</td><td>\\(0{,}138\\)</td></tr></tbody></table><p>Sannolikheten är störst för 4 rätt och minskar åt båda hållen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 rätt.</p></div>",
         "ledtrad": "<p>Jämför \\(P(k)\\) för några \\(k\\) runt \\(13\\cdot\\tfrac13\\).</p>",
         "niva": "A",
         "poang": "0/1/1",
         "traningsniva": 4
       }
     ],
-    "ledtrad": "<p>Antalet rätt är binomialfördelat med \\(n=13\\) och \\(p=\\tfrac13\\).</p>",
+    "ledtrad": "<p>Vilka värden har \\(n\\) och \\(p\\)? Hur många matcher blir fel i varje fråga?</p>",
     "traningsniva": 4
   },
   {
@@ -51753,8 +51753,8 @@ window.BANKMATF1 = [
     "typ": "upptäcka ändrad sannolikhet utan återläggning",
     "t": "<p>En påse innehåller två röda och två blå kulor. Du drar två kulor slumpmässigt utan att lägga tillbaka den första. Alice räknar sannolikheten för två röda som 1/2 · 1/2. Vad är den korrekta sannolikheten?</p>",
     "kgInstruktion": "Svara med bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2\"><p>Första kulan är röd med sannolikheten 2/4. Efter ett rött drag finns bara en röd kula bland tre kvarvarande. Sannolikheten ändras därför vid det andra draget.</p><div class=\"facit-matte\">\\[P=\\frac24\\cdot\\frac13=\\frac16\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 1/6 ≈ 0,167 ≈ 16,7 %.</p></div>",
-    "ledtrad": "<p>Hur många röda kulor finns kvar efter att den första röda kulan tagits bort?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beroende händelser: sannolikheten ändras efter varje dragning</p><p>Alice räknar som om den första kulan hade lagts tillbaka. Efter en röd kula är bara 1 av de 3 kulorna röd.</p><div class=\"facit-matte\">\\[P=\\frac24\\cdot\\frac13=\\frac{2}{12}=\\frac16\\approx0{,}167\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac16\\), cirka 16,7 %.</p></div>",
+    "ledtrad": "<p>Hur många röda kulor finns kvar efter att den första röda kulan har tagits bort?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "formaga": [

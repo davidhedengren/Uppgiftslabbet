@@ -21,6 +21,16 @@ FACIT = {
 NYA = {
 }
 TEXT = {
+    # Kombinatorik och sannolikhet
+    '1.619': [('Hur stor är sannolikheten att du får exakt 5 rätt?', 'Hur stor är sannolikheten att du får minst 5 rätt?')],
+    '1.686': [('En uppfödare har 10 kaniner, och exakt 3 av dem inte överlever det kommande året och de övriga 7 överlever. En familj köper 2 slumpvis valda kaniner.',
+               'En uppfödare har 10 kaninungar, 7 honor och 3 hanar. En familj köper 2 slumpvis valda ungar.'),
+              ('Hur stor är sannolikheten att båda familjens kaniner lever efter ett år?', 'Hur stor är sannolikheten att båda är honor?')],
+    '1.696': [(' ska vara större än 0,50? Svara med ett helt antal.', ' ska vara större än 0,50?')],
+    '1.708': [('samma dag ska vara minst 0,5? Svara med ett helt antal.', 'samma dag ska vara minst 0,5?'),
+              ('den 1 maj ska vara minst 0,5? Svara med ett helt antal.', 'den 1 maj ska vara minst 0,5?')],
+    '1.725': [(' ska vara större än 0,50? Svara med ett helt antal.', ' ska vara större än 0,50?')],
+    '1.728': [('mest sannolikt? Svara med ett helt antal.', 'mest sannolikt?')],
     # Venndiagram: samma uppgift fanns på två till fyra kort
     '1.319': [('<p>I en grupp med 70 personer tillhör 34 mängden \\(A\\), 32 mängden \\(B\\) och 6 båda.</p><p>Hur många tillhör varken \\(A\\) eller \\(B\\)?</p>',
                '<p>Av 70 gäster på en fest åt 34 tårta och 32 glass. 6 gäster åt båda delarna.</p><p>Hur många gäster åt varken tårta eller glass?</p>')],

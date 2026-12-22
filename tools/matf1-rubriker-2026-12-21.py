@@ -16,6 +16,7 @@ ma3.KURS, ma3.NYCKEL = 'matf1', 'matf1'
 
 # id: (gammalt, nytt) i andra fält än texterna
 VARDEN = {
+    '1.619': [('"rättSvar": 0.0011804560028076353,', '"rättSvar": 0.0012097517741043228,')],
     '1.330': [('"rättSvar": 25,', '"rättSvar": 8,')],
     '1.333': [('"rättSvar": 47,', '"rättSvar": 4,')],
     '1.365': [('"rättSvar": 56,', '"rättSvar": 51,')],
