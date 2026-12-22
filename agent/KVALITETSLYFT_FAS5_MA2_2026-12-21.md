@@ -2683,4 +2683,22 @@ Ledtrådarna i 2.444b, 2.445a och 2.511 har fått matematik. Uppgiftstexterna oc
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `jamfora_exponential_potens` 2.1183–2.1193.
+Nästa: `jamfora_exponential_potens` 2.1183–2.1193, se nedan.
+
+## `jamfora_exponential_potens`, tredje delen: 2.1183–2.1193
+
+Den här delen omfattar 9 korta kort (`tools/bygg-fas5-ma2-jamfora-exp-pot-c-2026-12-22.py`).
+
+Före ändringen upprepades rubriken ordagrant i texten under, flera rubriker saknade matematik och några facit hade ⇒.
+
+Nu gäller:
+- Kännetecknet står i rubriken med matematik, till exempel ”I \(2x^5\) står \(x\) i basen och exponenten 5 är fast”.
+- Flervalen förklarar varför de andra alternativen inte passar.
+- 2.1188 visar \(f(200)=4\cdot10^6\) och \(g(200)\approx1{,}9\cdot10^8\), som ledtråden pekar mot.
+- Ledtrådarna i 2.1184, 2.1187 och 2.1193 har fått matematik.
+
+Uppgiftstexterna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `jamfora_exponential_potens` 2.1619–2.1645.

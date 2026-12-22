@@ -1726,3 +1726,14 @@ test('jamfora_exponential_potens (2.444–2.803): numrerade steg utan ⇒ och \\
     assert.doesNotMatch(s, /\\Rightarrow|aligned|gathered|\\q?quad|[Aa]lltså|[Uu]ngefär|Avrunda|[x3]³|3ˣ/, x);
   }
 });
+
+test('jamfora_exponential_potens (2.1183–2.1193): kännetecknet i rubriken med matematik, inga upprepade rubriker', () => {
+  for (const x of ['2.1183', '2.1184', '2.1186', '2.1187', '2.1188', '2.1189', '2.1190', '2.1192', '2.1193']) {
+    const q = id(x);
+    assert.equal(q.omr, 'jamfora_exponential_potens', x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.match(q.ledtrad, /\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\q?quad|[Aa]lltså|[Uu]ngefär/, x);
+  }
+  assert.match(id('2.1188').s, /1\{,\}9\\cdot10\^8/);
+});
