@@ -3426,4 +3426,22 @@ Den här delen omfattar 11 uppgifter på nivå 3–5 (`tools/bygg-fas5-ma2-pytha
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och `granska-svg` ger 0 ERROR och inga varningar i de nya figurerna.
 
-Nästa: `pythagoras` 3.624–3.634.
+Nästa: `pythagoras` 3.624–3.634, se nedan.
+
+## `pythagoras`, sista delen: 3.624–3.634, 3.2000–3.2008 och 3.2148–3.2155
+
+Den här delen omfattar 28 uppgifter, främst på nivå 1–2 (`tools/bygg-fas5-ma2-pythagoras-d-2026-12-22.py` och `-e-`).
+
+- Pythagoras sats och roten står i rubrikerna med uppgiftens tal.
+- Omvändningen till Pythagoras sats prövas triangel för triangel (3.633, 3.634 och 3.2008).
+- Flervalens svarsrader är samma som det rätta alternativet.
+- I horisontuppgiften (3.2154) förenklas \((R+h)^2-R^2=2Rh+h^2\), så att räknaren inte behöver subtrahera två nästan lika stora tal.
+- ”ungefär” har ersatts med ”cirka”.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och `granska-svg` ger 0 ERROR.
+
+`pythagoras` är klart: 73 uppgifter, varav 66 omskrivna.
+
+Nästa: `likformighet`.

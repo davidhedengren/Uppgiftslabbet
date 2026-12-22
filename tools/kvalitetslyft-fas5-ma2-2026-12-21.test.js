@@ -2280,3 +2280,20 @@ test('pythagoras (3.455–3.503): problemlösning i steg, utvikta ytor som figur
   assert.doesNotMatch(id('3.462').spelDelar[0].s, /15 cm|54/);
   assert.match(id('3.465').s, /Svar:<\/strong> Nej, med räta hörn skulle diagonalen vara 100 cm\./);
 });
+
+test('pythagoras (3.624–3.634, 3.2000–3.2008, 3.2148–3.2155): sambandet i rubriken och flervalens svar motiveras', () => {
+  const ids = ['3.624', '3.625', '3.626', '3.627', '3.628', '3.629', '3.630', '3.631', '3.632', '3.633', '3.634',
+    '3.2000', '3.2001', '3.2002', '3.2003', '3.2004', '3.2005', '3.2006', '3.2007', '3.2008',
+    '3.2148', '3.2149', '3.2150', '3.2151', '3.2152', '3.2153', '3.2154', '3.2155'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\q?quad|aligned|gathered|[Aa]lltså|[Uu]ngefär/, x);
+    assert.doesNotMatch(q.s, /facit-rubrik">(Pythagoras sats|Dra roten ur|Arean|Skillnad|Tolka|Rimlighet)</, x);
+  }
+  assert.match(id('3.633').s, /Svar:<\/strong> Ja, eftersom/);
+  assert.match(id('3.634').s, /Svar:<\/strong> Nej, eftersom/);
+  assert.match(id('3.2154').s, /2Rh\+h\^2/);
+  assert.match(id('3.2007').s, /<svg/);
+});
