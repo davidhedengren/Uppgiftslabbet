@@ -21,6 +21,8 @@ Kvalitetslyftet fas 5, påbörjat 2026-12-22 (Claude Code). 1 471 av 1 928 facit
 | Svängningar (`svangningar`) | 71 | 2026-12-22 |
 | Vågrörelser (`vagrorelser`) | 33 | 2026-12-22 |
 | Stående vågor (`staende_vagor`) | 55 | 2026-12-22 |
+| Ljud och hörsel (`ljud_horsel`) | 44 | 2026-12-22 |
+| Ljudvågor (`ljudvagor`) | 49 | 2026-12-22 |
 
 ## Ronder
 
@@ -52,6 +54,13 @@ Kvalitetslyftet fas 5, påbörjat 2026-12-22 (Claude Code). 1 471 av 1 928 facit
 - Stående vågor löses med samma tanke överallt: varje buk är en halv våglängd.
 - Flera ledtrådar gällde stående vågor fast frågan handlade om reflektion eller brytning. De är omskrivna till frågor om rätt sak.
 
+### Rond 4, 2026-12-22
+
+- 59 ljudkort räknade med 340 m/s utan att frågan angav det. Den som räknade med 343 m/s kunde få fel. Värdet står nu i `kgInstruktion`.
+- Hörtröskeln står på samma sätt på 23 kort om ljudnivå.
+- Kunskapsgymmet visar inte hela kortets `kgInstruktion` på delkorten. Delkort som räknar med ett tabellvärde har därför fått en egen, även åtta kort i Fysik 1. `tools/fy-instruktion-delkort-2026-12-22.test.js` vaktar det.
+- Ljudnivån heter \(L\) överallt. Tidigare blandades \(L\) och \(\beta\).
+
 ## Kvar att göra
 
-- 1118 facit utan rubriker.
+- 1025 facit utan rubriker.

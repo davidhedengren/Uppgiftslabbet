@@ -29,6 +29,7 @@ TEXT = {
     '1.107': [('som går av vid spännkraften 5,0 N', 'som går av när snörkraften är 5,0 N'),
               ('Bestäm det största varvtalet om banan är horisontell. Bortse då från tyngdkraften.', 'Bestäm den högsta frekvensen om banan är vågrät. Bortse då från tyngdkraften.'),
               ('Bestäm det största varvtalet om banan är vertikal.', 'Bestäm den högsta frekvensen om banan är lodrät.')],
+    '2.80': [('ges av v≈331+0,60·T, där T är', r'ges av \(v=331+0{,}60T\), där \(T\) är')],
     # Samma fjädrar som i 2.174 a
     '2.184': [('fjäderkonstanterna 150 N/m och 250 N/m', 'fjäderkonstanterna 240 N/m och 360 N/m')],
     '2.505': [('Bestäm spännkraften i snöret i lägsta punkten.', 'Bestäm snörkraften i lägsta punkten.')],
