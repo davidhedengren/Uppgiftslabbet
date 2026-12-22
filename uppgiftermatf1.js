@@ -7244,6 +7244,7 @@ window.BANKMATF1 = [
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
+        "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
         "etikett": "a",
         "t": "<p>I ett lotteri väljer man 5 olika nummer av 25. Därefter dras 5 vinnarnummer.</p><div class=\"spel-en-del\">Bestäm sannolikheten att få alla 5 rätt.</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{25}{5}=53\\,130\\]</div><p>Alla rader är lika sannolika.</p></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><p>Exakt en rad har alla fem vinnarnumren.</p><div class=\"facit-matte\">\\[P(5\\text{ rätt})=\\frac{1}{53\\,130}\\approx0{,}0000188\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{53\\,130}\\), cirka 0,00188 %.</p></div>",
@@ -7252,6 +7253,7 @@ window.BANKMATF1 = [
         "traningsniva": 2
       },
       {
+        "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
         "etikett": "b",
         "t": "<p>I ett lotteri väljer man 5 olika nummer av 25. Därefter dras 5 vinnarnummer.</p><div class=\"spel-en-del\">Bestäm sannolikheten att få minst 3 rätt.</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{25}{5}=53\\,130\\]</div><p>Alla rader är lika sannolika.</p></li><li><p class=\"facit-rubrik\">Dela upp i fall efter antalet rätt</p><div class=\"facit-matte\">\\[\\text{3 rätt:}\\quad\\binom53\\binom{20}{2}=10\\cdot190=1900\\]</div><div class=\"facit-matte\">\\[\\text{4 rätt:}\\quad\\binom54\\binom{20}{1}=5\\cdot20=100\\]</div><div class=\"facit-matte\">\\[\\text{5 rätt:}\\quad\\binom55=1\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{1900+100+1}{53\\,130}=\\frac{2001}{53\\,130}=\\frac{29}{770}\\approx0{,}0377\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{29}{770}\\), cirka 3,77 %.</p></div>",
@@ -9966,7 +9968,7 @@ window.BANKMATF1 = [
     "omr": "talbaser",
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Beräkna \\(1011_2+110_2\\). Svara i bas två.</p>",
+    "t": "<p>Beräkna \\(1011_2+110_2\\) i bas två.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Positionssystemet: \\((d_2d_1d_0)_b=d_2\\cdot b^2+d_1\\cdot b+d_0\\)</p><div class=\"facit-matte\">\\[1011_2=8+2+1=11,\\qquad110_2=4+2=6\\]</div></li><li><p class=\"facit-rubrik\">Addera i bas tio</p><div class=\"facit-matte\">\\[11+6=17\\]</div></li><li><p class=\"facit-rubrik\">Dela upp talet i potenser av den nya basen, den största först</p><div class=\"facit-matte\">\\[17=16+1=10001_2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10001_2\\)</p></div>",
     "id": "2.166",
     "miniräknare": false,
@@ -12979,6 +12981,7 @@ window.BANKMATF1 = [
     "spelIntro": "<p>Det gäller att \\(e^x=\\displaystyle\\sum_{k=0}^{\\infty}\\frac{x^k}{k!}\\). Genom att ta med de första termerna får man en approximation \\(e^x\\approx\\displaystyle\\sum_{k=0}^{n}\\frac{x^k}{k!}\\).</p>",
     "spelDelar": [
       {
+        "kgInstruktion": "Avrunda till fyra decimaler.",
         "etikett": "a",
         "fraga": "Approximera \\(e^{1{,}3}\\) med \\(n=4\\).",
         "t": "<p>Det gäller att \\(e^x=\\displaystyle\\sum_{k=0}^{\\infty}\\frac{x^k}{k!}\\). Genom att ta med de första termerna får man en approximation \\(e^x\\approx\\displaystyle\\sum_{k=0}^{n}\\frac{x^k}{k!}\\).</p><p>Approximera \\(e^{1{,}3}\\) med \\(n=4\\).</p>",
@@ -12989,6 +12992,7 @@ window.BANKMATF1 = [
         "traningsniva": 2
       },
       {
+        "kgInstruktion": "Svara i procent. Avrunda till två värdesiffror.",
         "etikett": "b",
         "fraga": "Approximera \\(e^{1{,}3}\\) med \\(n=7\\) och bestäm det relativa felet jämfört med räknarens värde.",
         "t": "<p>Det gäller att \\(e^x=\\displaystyle\\sum_{k=0}^{\\infty}\\frac{x^k}{k!}\\). Genom att ta med de första termerna får man en approximation \\(e^x\\approx\\displaystyle\\sum_{k=0}^{n}\\frac{x^k}{k!}\\).</p><p>Approximera \\(e^{1{,}3}\\) med \\(n=7\\) och bestäm det relativa felet jämfört med räknarens värde.</p>",
@@ -18691,8 +18695,9 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "Herons metod för kvadratrot",
     "poang": "1/1/0",
-    "t": "<p>Babylonierna beräknade \\(\\sqrt a\\) med den rekursiva formeln \\[x_n=\\frac12\\left(x_{n-1}+\\frac{a}{x_{n-1}}\\right),\\] där \\(x_0\\) är en grov gissning.</p><p>Beräkna \\(x_3\\) för \\(a=5\\) och \\(x_0=2\\). Svara med sex decimaler.</p>",
+    "t": "<p>Babylonierna beräknade \\(\\sqrt a\\) med den rekursiva formeln \\[x_n=\\frac12\\left(x_{n-1}+\\frac{a}{x_{n-1}}\\right),\\] där \\(x_0\\) är en grov gissning.</p><p>Beräkna \\(x_3\\) för \\(a=5\\) och \\(x_0=2\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja med \\(x_0=2\\)</p><p>Första steget ger \\(x_1=(2+5/2)/2=9/4\\).</p></li><li><p class=\"facit-rubrik\">Använd föregående värde i varje steg</p><p>Andra steget ger \\(x_2=(9/4+20/9)/2=161/72\\). Med det exakta värdet blir \\(x_3=(161/72+360/161)/2=51841/23184\\).</p></li><li><p class=\"facit-rubrik\">Avrunda först på slutet</p><p>Kvoten är ungefär \\(2{,}236067978\\), vilket ger \\(2{,}236068\\) med sex decimaler.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x_3\\approx2{,}236068\\).</p></div>",
+    "kgInstruktion": "Svara med sex decimaler.",
     "id": "2.701",
     "miniräknare": true,
     "geogebra": false,
@@ -29448,8 +29453,9 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "jämföra numeriska lösningar och fel för olika steglängd",
     "poang": "0/3/0",
-    "t": "<p>För \\(y'=y,\\ y(0)=1\\) används Eulers metod till \\(x=1\\), dels med \\(h=0{,}2\\), dels med \\(h=0{,}1\\).</p><p>Beräkna båda approximationerna och jämför absolutfelen mot \\(e\\). Hur många gånger mindre blir felet när steglängden halveras? Svara med kvoten mellan felen.</p>",
+    "t": "<p>För \\(y'=y,\\ y(0)=1\\) används Eulers metod till \\(x=1\\), dels med \\(h=0{,}2\\), dels med \\(h=0{,}1\\).</p><p>Beräkna båda approximationerna och jämför absolutfelen mot \\(e\\). Hur många gånger mindre blir felet när steglängden halveras?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Eulers metod för \\(y'=y\\): \\(y_{n+1}=(1+h)\\,y_n\\)</p><p>Varje steg multiplicerar med \\(1+h\\). Till \\(x=1\\) behövs \\(1/h\\) steg, så \\(y(1)\\approx(1+h)^{1/h}\\).</p></li><li><p class=\"facit-rubrik\">Steglängd \\(h=0{,}2\\): fem steg</p><div class=\"facit-matte\">\\[y(1)\\approx1{,}2^5=2{,}488320\\]</div><div class=\"facit-matte\">\\[\\text{fel}=e-2{,}488320\\approx0{,}229962\\]</div></li><li><p class=\"facit-rubrik\">Steglängd \\(h=0{,}1\\): tio steg</p><div class=\"facit-matte\">\\[y(1)\\approx1{,}1^{10}\\approx2{,}593742\\]</div><div class=\"facit-matte\">\\[\\text{fel}=e-2{,}593742\\approx0{,}124540\\]</div></li><li><p class=\"facit-rubrik\">Hur många gånger mindre: kvoten mellan felen</p><div class=\"facit-matte\">\\[\\frac{0{,}229962}{0{,}124540}\\approx1{,}85\\]</div><p>Felet blir ungefär hälften så stort när steglängden halveras. Det stämmer med att felet i Eulers metod är ungefär proportionellt mot \\(h\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 1,85 gånger mindre.</p></div>",
+    "kgInstruktion": "Svara med kvoten mellan felen.",
     "id": "4.469",
     "miniräknare": true,
     "geogebra": true,
@@ -34231,9 +34237,10 @@ window.BANKMATF1 = [
         "traningsniva": 3
       },
       {
+        "kgInstruktion": "Svara med ett heltal.",
         "etikett": "c",
         "fraga": "Hur många givar måste man få för att sannolikheten att minst en gång få alla fyra ess ska vara större än 0,50?",
-        "t": "<p>I bridge får man 13 kort ur en vanlig kortlek med 52 kort. Antag att korten blandas inför varje giv och att givarna är oberoende. Svara med ett helt antal.</p><p>Hur många givar måste man få för att sannolikheten att minst en gång få alla fyra ess ska vara större än 0,50?</p>",
+        "t": "<p>I bridge får man 13 kort ur en vanlig kortlek med 52 kort. Antag att korten blandas inför varje giv och att givarna är oberoende.</p><p>Hur många givar måste man få för att sannolikheten att minst en gång få alla fyra ess ska vara större än 0,50?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fyra ess i en giv</p><div class=\"facit-matte\">\\[p=\\frac{\\binom{48}{9}}{\\binom{52}{13}}=\\frac{11}{4165}\\approx0{,}00264\\]</div></li><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><div class=\"facit-matte\">\\[P(\\text{minst en gång})=1-P(\\text{aldrig})=1-(1-p)^n\\]</div></li><li><p class=\"facit-rubrik\">Ställ upp olikheten</p><div class=\"facit-matte\">\\[1-(1-p)^n\\gt0{,}5\\]</div><div class=\"facit-matte\">\\[(1-p)^n\\lt0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Lös olikheten med logaritmer</p><p>\\(\\lg(1-p)\\) är negativt, så olikheten vänder vid divisionen.</p><div class=\"facit-matte\">\\[n\\gt\\frac{\\lg0{,}5}{\\lg(1-p)}\\approx262{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 263 givar.</p></div>",
         "ledtrad": "<p>Använd komplementet: sannolikheten att aldrig få fyra ess på \\(n\\) givar.</p>",
         "niva": "A",
@@ -34950,9 +34957,10 @@ window.BANKMATF1 = [
         "traningsniva": 3
       },
       {
+        "kgInstruktion": "Svara med ett heltal.",
         "etikett": "c",
         "fraga": "Hur många personer måste träffas för att sannolikheten att minst två fyller år samma dag ska vara minst 0,5?",
-        "t": "<p>Antag att året har 366 dagar som alla är lika sannolika som födelsedag. Antag att personernas födelsedagar är oberoende. Svara med ett helt antal.</p><p>Hur många personer måste träffas för att sannolikheten att minst två fyller år samma dag ska vara minst 0,5?</p>",
+        "t": "<p>Antag att året har 366 dagar som alla är lika sannolika som födelsedag. Antag att personernas födelsedagar är oberoende.</p><p>Hur många personer måste träffas för att sannolikheten att minst två fyller år samma dag ska vara minst 0,5?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><p>Motsatsen är att alla \\(n\\) personerna fyller år olika dagar.</p><div class=\"facit-matte\">\\[P(\\text{alla olika})=\\frac{366}{366}\\cdot\\frac{365}{366}\\cdot\\frac{364}{366}\\cdot\\ldots\\cdot\\frac{366-n+1}{366}\\]</div></li><li><p class=\"facit-rubrik\">Pröva olika \\(n\\)</p><p>Sannolikheten ska vara högst 0,5.</p><div class=\"facit-matte\">\\[n=22:\\quad P(\\text{alla olika})\\approx0{,}525\\]</div><div class=\"facit-matte\">\\[n=23:\\quad P(\\text{alla olika})\\approx0{,}494\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23 personer.</p></div>",
         "ledtrad": "<p>Ställ upp sannolikheten att alla har olika födelsedagar och pröva olika \\(n\\), till exempel i ett kalkylblad.</p>",
         "niva": "A",
@@ -34960,9 +34968,10 @@ window.BANKMATF1 = [
         "traningsniva": 4
       },
       {
+        "kgInstruktion": "Svara med ett heltal.",
         "etikett": "d",
         "fraga": "Hur många personer måste Jan träffa för att sannolikheten att minst en av dem fyller år den 1 maj ska vara minst 0,5?",
-        "t": "<p>Antag att året har 366 dagar som alla är lika sannolika som födelsedag. Antag att personernas födelsedagar är oberoende. Svara med ett helt antal.</p><p>Hur många personer måste Jan träffa för att sannolikheten att minst en av dem fyller år den 1 maj ska vara minst 0,5?</p>",
+        "t": "<p>Antag att året har 366 dagar som alla är lika sannolika som födelsedag. Antag att personernas födelsedagar är oberoende.</p><p>Hur många personer måste Jan träffa för att sannolikheten att minst en av dem fyller år den 1 maj ska vara minst 0,5?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><div class=\"facit-matte\">\\[P(\\text{minst en})=1-\\left(\\frac{365}{366}\\right)^n\\]</div></li><li><p class=\"facit-rubrik\">Ställ upp olikheten</p><div class=\"facit-matte\">\\[1-\\left(\\frac{365}{366}\\right)^n\\ge0{,}5\\]</div><div class=\"facit-matte\">\\[\\left(\\frac{365}{366}\\right)^n\\le0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Lös olikheten med logaritmer</p><p>\\(\\lg\\frac{365}{366}\\) är negativt, så olikheten vänder vid divisionen.</p><div class=\"facit-matte\">\\[n\\ge\\frac{\\lg0{,}5}{\\lg\\frac{365}{366}}\\approx253{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 254 personer.</p></div>",
         "ledtrad": "<p>Ställ upp en olikhet och lös den med logaritmer.</p>",
         "niva": "C",
@@ -35925,9 +35934,10 @@ window.BANKMATF1 = [
         "traningsniva": 3
       },
       {
+        "kgInstruktion": "Svara med ett heltal.",
         "etikett": "b",
         "fraga": "Hur många samtal måste hen minst ringa för att sannolikheten att sälja till minst en person ska vara större än 0,50?",
-        "t": "<p>En telefonförsäljare säljer till 2,0 % av dem hen ringer, oberoende av varandra. Hen ringer 100 samtal per skift. Svara med ett helt antal.</p><p>Hur många samtal måste hen minst ringa för att sannolikheten att sälja till minst en person ska vara större än 0,50?</p>",
+        "t": "<p>En telefonförsäljare säljer till 2,0 % av dem hen ringer, oberoende av varandra. Hen ringer 100 samtal per skift.</p><p>Hur många samtal måste hen minst ringa för att sannolikheten att sälja till minst en person ska vara större än 0,50?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd komplementhändelsen</p><div class=\"facit-matte\">\\[P(\\text{minst en})=1-0{,}98^n\\]</div></li><li><p class=\"facit-rubrik\">Ställ upp olikheten</p><div class=\"facit-matte\">\\[1-0{,}98^n\\gt0{,}5\\]</div><div class=\"facit-matte\">\\[0{,}98^n\\lt0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Lös olikheten med logaritmer</p><p>\\(\\lg0{,}98\\) är negativt, så olikheten vänder vid divisionen.</p><div class=\"facit-matte\">\\[n\\gt\\frac{\\lg0{,}5}{\\lg0{,}98}\\approx34{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35 samtal.</p></div>",
         "ledtrad": "<p>Ställ upp en olikhet för ”minst en” och lös med logaritmer.</p>",
         "niva": "C",
@@ -36163,9 +36173,10 @@ window.BANKMATF1 = [
         "traningsniva": 3
       },
       {
+        "kgInstruktion": "Svara med ett heltal.",
         "etikett": "c",
         "fraga": "Vilket antal rätt är mest sannolikt?",
-        "t": "<p>På Stryktipset tippar man 13 matcher med 1, X eller 2. Antag att man tippar helt slumpmässigt, så att varje match blir rätt med sannolikheten \\(\\tfrac13\\). Svara med ett helt antal.</p><p>Vilket antal rätt är mest sannolikt?</p>",
+        "t": "<p>På Stryktipset tippar man 13 matcher med 1, X eller 2. Antag att man tippar helt slumpmässigt, så att varje match blir rätt med sannolikheten \\(\\tfrac13\\).</p><p>Vilket antal rätt är mest sannolikt?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja vid det förväntade antalet</p><div class=\"facit-matte\">\\[n\\cdot p=13\\cdot\\frac13\\approx4{,}3\\]</div></li><li><p class=\"facit-rubrik\">Jämför sannolikheterna runt 4,3</p><table><tbody><tr><th>Antal rätt</th><td>\\(2\\)</td><td>\\(3\\)</td><td>\\(4\\)</td><td>\\(5\\)</td><td>\\(6\\)</td></tr><tr><th>Sannolikhet</th><td>\\(0{,}100\\)</td><td>\\(0{,}184\\)</td><td>\\(0{,}230\\)</td><td>\\(0{,}207\\)</td><td>\\(0{,}138\\)</td></tr></tbody></table><p>Sannolikheten är störst för 4 rätt och minskar åt båda hållen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 rätt.</p></div>",
         "ledtrad": "<p>Jämför \\(P(k)\\) för några \\(k\\) runt \\(13\\cdot\\tfrac13\\).</p>",
         "niva": "A",
@@ -58057,7 +58068,7 @@ window.BANKMATF1 = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "t": "<p>Mängden färgämne i en tank uppfyller \\(m\\prime=-0{,}2m\\), där tiden mäts i timmar. När en pump startas finns 60 g kvar. Pumpen fördubblar bortförselhastigheten vid varje given mängd. Hur lång tid tar det från pumpstart tills 15 g återstår? Svara i timmar med en decimal.</p>",
+  "t": "<p>Mängden färgämne i en tank uppfyller \\(m'=-0{,}2m\\), där tiden mäts i timmar. När en pump startas finns 60 g kvar. Pumpen fördubblar bortförselhastigheten vid varje given mängd. Hur lång tid tar det från pumpstart tills 15 g återstår?</p>",
   "ledtrad": "<p>Skriv en ny differentialekvation och använd den mängd som finns när pumpen startar.</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ändra proportionalitetskonstanten</p><p>Efter pumpstart gäller m′ = −0,4m. Med tiden t från pumpstart blir m(t) = \\(60e^{-0{,}4t}\\).</p></li><li><p class=\"facit-rubrik\">Lös exponentialekvationen</p><p>\\(60e^{-0{,}4t}\\) = 15 ger t = ln(4)/0,4 ≈ 3,47 timmar. Avrundat till en decimal är det 3,5 timmar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,5 h.</p></div>",
   "svarstyp": "numeriskt",
@@ -58231,6 +58242,7 @@ window.BANKMATF1 = [
   "tolerans": 0
 },
 {
+  "kgInstruktion": "Svara med en mängd.",
   "id": "1.820",
   "kap": 1,
   "omr": "mangdoperatorer",
@@ -58246,7 +58258,7 @@ window.BANKMATF1 = [
   "miniräknare": false,
   "geogebra": false,
   "självrättning": true,
-  "t": "<p>Grundmängden är heltalen från 1 till och med 12. Mängden \\(A\\) innehåller de jämna talen och \\(B\\) innehåller multiplarna av 3. Bestäm komplementet till \\(A\\cup B\\). Svara med en mängd.</p>",
+  "t": "<p>Grundmängden är heltalen från 1 till och med 12. Mängden \\(A\\) innehåller de jämna talen och \\(B\\) innehåller multiplarna av 3. Bestäm komplementet till \\(A\\cup B\\).</p>",
   "ledtrad": "<p>Börja med talen som ligger utanför A. Vilka av dem ligger också utanför B?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tolka komplementet</p><p>Ett tal utanför unionen ska varken vara jämnt eller delbart med 3.</p></li><li><p class=\"facit-rubrik\">Välj bland de udda talen</p><p>De udda talen är 1, 3, 5, 7, 9 och 11. När 3 och 9 tas bort återstår 1, 5, 7 och 11.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1,5,7,11\\}\\).</p></div>",
   "svarstyp": "uttryck",
@@ -58255,6 +58267,7 @@ window.BANKMATF1 = [
   "tolerans": null
 },
 {
+  "kgInstruktion": "Svara med en mängd.",
   "id": "1.821",
   "kap": 1,
   "omr": "mangdoperatorer",
@@ -58270,7 +58283,7 @@ window.BANKMATF1 = [
   "miniräknare": false,
   "geogebra": false,
   "självrättning": true,
-  "t": "<p>Om två mängder vet du att \\(A\\setminus B=\\{1,4\\}\\), \\(A\\cap B=\\{3\\}\\) och \\(A\\cup B=\\{1,2,3,4,5\\}\\). Bestäm \\(B\\). Svara med en mängd.</p>",
+  "t": "<p>Om två mängder vet du att \\(A\\setminus B=\\{1,4\\}\\), \\(A\\cap B=\\{3\\}\\) och \\(A\\cup B=\\{1,2,3,4,5\\}\\). Bestäm \\(B\\).</p>",
   "ledtrad": "<p>Vilka av unionens element kan du direkt utesluta ur B?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta bort elementen som bara finns i A</p><p>Ur unionen tar vi bort 1 och 4. De ligger i A men inte i B.</p></li><li><p class=\"facit-rubrik\">Kontrollera återstoden</p><p>Talen 2 och 5 finns bara i B. Talet 3 finns i båda mängderna och ska också ingå i B.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{2,3,5\\}\\).</p></div>",
   "svarstyp": "uttryck",

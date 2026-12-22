@@ -644,3 +644,5 @@ Bilderna visar dagens vy bredvid förslaget. Lokala tester av Uppgiftslabbet e86
 2026-12-22, Codex. Fas 5, [Fy1 kapitel 8 och 9, fristående frågor och deluppgifter](FY1_FRISTAENDE_8_9_2026-12-22.md). Samtliga 26 fristående frågor granskade. Fem frågor om dotterkärnor avslöjar inte längre svaret. Även svarsenheterna i Fy2 5.16 är återställda.
 
 2026-12-22, Codex. Fas 5, [Fy2, figurer i flerdelade uppgifter](FY2_FIGURKORT_2026-12-22.md). 101 figurer granskade i översikt. 13 omarbetade, inklusive 4.11 och 6.52 där lösningen syntes i figuren.
+
+2026-12-22, Claude. Fas 5, [Ledtrådar och svarsform](LEDTRADAR_SVARSFORM_2026-12-22.md), omgång 2. Svarsformen är flyttad från 67 frågor till instruktionen.

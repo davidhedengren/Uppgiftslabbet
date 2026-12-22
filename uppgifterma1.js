@@ -124,8 +124,8 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": false,
-    "t": "<p>Hur stor del av rektangeln är blå? Svara med ett bråk i enklaste form.</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 64\" width=\"360\" height=\"64\" role=\"img\" aria-label=\"En rektangel delad i sex lika stora delar, fyra blå och två vita\"><rect x=\"10\" y=\"8\" width=\"56\" height=\"48\" fill=\"#78abd8\" stroke=\"#253c50\"/><rect x=\"66\" y=\"8\" width=\"56\" height=\"48\" fill=\"#78abd8\" stroke=\"#253c50\"/><rect x=\"122\" y=\"8\" width=\"56\" height=\"48\" fill=\"#78abd8\" stroke=\"#253c50\"/><rect x=\"178\" y=\"8\" width=\"56\" height=\"48\" fill=\"#78abd8\" stroke=\"#253c50\"/><rect x=\"234\" y=\"8\" width=\"56\" height=\"48\" fill=\"white\" stroke=\"#253c50\"/><rect x=\"290\" y=\"8\" width=\"56\" height=\"48\" fill=\"white\" stroke=\"#253c50\"/></svg>",
-    "kgInstruktion": "Skriv täljaren och nämnaren i var sitt fält.",
+    "t": "<p>Hur stor del av rektangeln är blå?</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 64\" width=\"360\" height=\"64\" role=\"img\" aria-label=\"En rektangel delad i sex lika stora delar, fyra blå och två vita\"><rect x=\"10\" y=\"8\" width=\"56\" height=\"48\" fill=\"#78abd8\" stroke=\"#253c50\"/><rect x=\"66\" y=\"8\" width=\"56\" height=\"48\" fill=\"#78abd8\" stroke=\"#253c50\"/><rect x=\"122\" y=\"8\" width=\"56\" height=\"48\" fill=\"#78abd8\" stroke=\"#253c50\"/><rect x=\"178\" y=\"8\" width=\"56\" height=\"48\" fill=\"#78abd8\" stroke=\"#253c50\"/><rect x=\"234\" y=\"8\" width=\"56\" height=\"48\" fill=\"white\" stroke=\"#253c50\"/><rect x=\"290\" y=\"8\" width=\"56\" height=\"48\" fill=\"white\" stroke=\"#253c50\"/></svg>",
+    "kgInstruktion": "Bråket ska stå i enklaste form. Skriv täljaren och nämnaren i var sitt fält.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna de blå delarna och alla delar</p><p>Fyra av sex lika stora delar är blå.</p><div class=\"facit-matte\">\\[\\frac46\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 2: både 4 och 6 är jämna</p><div class=\"facit-matte\">\\[\\frac46=\\frac{4/2}{6/2}=\\frac23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac23\\)</p></div>",
     "ledtrad": "<p>Vad räknar täljaren och vad räknar nämnaren? Kan båda talen delas med samma heltal?</p>",
     "niva": "E",
@@ -25455,6 +25455,7 @@ window.BANKMA1 = [
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
+    "kgInstruktion": "Svara med ett bråk i enklaste form.",
     "id": "0.787",
     "kap": 0,
     "omr": "forhallanden",
@@ -25464,7 +25465,7 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En låda innehåller endast röda och vita kulor. Förhållandet mellan dem är 4:7. Hur stor del av alla kulor är röda? Svara som bråk i enklaste form.</p>",
+    "t": "<p>En låda innehåller endast röda och vita kulor. Förhållandet mellan dem är 4:7. Hur stor del av alla kulor är röda?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet 4:7 har 11 lika stora delar</p><div class=\"facit-matte\">\\[4+7=11\\]</div></li><li><p class=\"facit-rubrik\">De röda är 4 av de 11 delarna</p><div class=\"facit-matte\">\\[\\frac{4}{11}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac4{11}\\)</p></div>",
     "familj": "Dela i ett givet förhållande",
     "geogebra": false,
@@ -151084,6 +151085,7 @@ window.BANKMA1 = [
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
+    "kgInstruktion": "Svara med ett bråk.",
     "id": "0.951",
     "kap": 0,
     "omr": "brakform",
@@ -151094,7 +151096,7 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/1/0",
-    "t": "<p>Vilket tal ligger mitt emellan \\(\\frac13\\) och \\(\\frac12\\)? Svara i bråkform.</p>",
+    "t": "<p>Vilket tal ligger mitt emellan \\(\\frac13\\) och \\(\\frac12\\)?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken som tolftedelar</p><div class=\"facit-matte\">\\[\\frac13=\\frac4{12}\\]</div><div class=\"facit-matte\">\\[\\frac12=\\frac6{12}\\]</div></li><li><p class=\"facit-rubrik\">Mitt emellan 4 och 6 tolftedelar ligger 5 tolftedelar</p><div class=\"facit-matte\">\\[\\frac4{12}\\lt\\frac5{12}\\lt\\frac6{12}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera med medelvärdet</p><div class=\"facit-matte\">\\[\\frac{\\frac13+\\frac12}{2}=\\frac{\\frac56}{2}=\\frac5{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac5{12}\\)</p></div>",
     "familj": "Jämföra och ordna bråk",
     "geogebra": false,
@@ -151220,6 +151222,7 @@ window.BANKMA1 = [
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
+    "kgInstruktion": "Svara med ett bråk.",
     "id": "0.955",
     "kap": 0,
     "omr": "brakform",
@@ -151230,7 +151233,7 @@ window.BANKMA1 = [
     ],
     "niva": "A",
     "poang": "0/0/1",
-    "t": "<p>Hur mycket större är \\(\\frac{99}{100}\\) än \\(\\frac{98}{99}\\)? Svara i bråkform.</p>",
+    "t": "<p>Hur mycket större är \\(\\frac{99}{100}\\) än \\(\\frac{98}{99}\\)?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv båda bråken som 1 minus ett stambråk</p><div class=\"facit-matte\">\\[\\frac{99}{100}=1-\\frac1{100}\\]</div><div class=\"facit-matte\">\\[\\frac{98}{99}=1-\\frac1{99}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden är \\(\\frac1{99}-\\frac1{100}\\), med nämnaren 9 900</p><div class=\"facit-matte\">\\[\\frac1{99}-\\frac1{100}=\\frac{100-99}{9\\,900}=\\frac1{9\\,900}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac1{9\\,900}\\)</p></div>",
     "familj": "Jämföra och ordna bråk",
     "geogebra": false,
@@ -159316,6 +159319,7 @@ window.BANKMA1 = [
   "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
+  "kgInstruktion": "Svara med ett bråk i enklaste form.",
   "id": "0.1148",
   "kap": 0,
   "omr": "brakrakning",
@@ -159326,7 +159330,7 @@ window.BANKMA1 = [
   ],
   "niva": "C",
   "poang": "0/2/0",
-  "t": "<p>Första dagen målas \\(\\frac{2}{5}\\) av ett trapphus. Andra dagen målas \\(\\frac{1}{3}\\) av det som då är kvar. Hur stor del av trapphuset är fortfarande omålad? Svara med ett förkortat bråk.</p>",
+  "t": "<p>Första dagen målas \\(\\frac{2}{5}\\) av ett trapphus. Andra dagen målas \\(\\frac{1}{3}\\) av det som då är kvar. Hur stor del av trapphuset är fortfarande omålad?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvar efter första dagen</p><div class=\"facit-matte\">\\[1-\\frac25=\\frac35\\]</div></li><li><p class=\"facit-rubrik\">Andra dagen målas en del av det som var kvar</p><div class=\"facit-matte\">\\[\\frac13\\cdot\\frac35=\\frac15\\]</div></li><li><p class=\"facit-rubrik\">Det som fortfarande är omålat</p><div class=\"facit-matte\">\\[\\frac35-\\frac15=\\frac25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac25\\) av trapphuset.</p></div>",
   "familj": "Beräkningar med bråk",
   "formaga": [
@@ -159352,6 +159356,7 @@ window.BANKMA1 = [
   "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
+  "kgInstruktion": "Svara med ett bråk i enklaste form.",
   "id": "0.1149",
   "kap": 0,
   "omr": "brakrakning",
@@ -159362,7 +159367,7 @@ window.BANKMA1 = [
   ],
   "niva": "C",
   "poang": "0/2/0",
-  "t": "<p>Första dagen målas \\(\\frac{1}{4}\\) av ett hus. Andra dagen målas \\(\\frac{2}{3}\\) av det som då är kvar. Hur stor del av huset är fortfarande omålad? Svara med ett förkortat bråk.</p>",
+  "t": "<p>Första dagen målas \\(\\frac{1}{4}\\) av ett hus. Andra dagen målas \\(\\frac{2}{3}\\) av det som då är kvar. Hur stor del av huset är fortfarande omålad?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvar efter första dagen</p><div class=\"facit-matte\">\\[1-\\frac14=\\frac34\\]</div></li><li><p class=\"facit-rubrik\">Andra dagen målas en del av det som var kvar</p><div class=\"facit-matte\">\\[\\frac23\\cdot\\frac34=\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Det som fortfarande är omålat</p><div class=\"facit-matte\">\\[\\frac34-\\frac12=\\frac14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac14\\) av huset.</p></div>",
   "familj": "Beräkningar med bråk",
   "formaga": [
@@ -159388,6 +159393,7 @@ window.BANKMA1 = [
   "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
+  "kgInstruktion": "Svara med ett bråk i enklaste form.",
   "id": "0.1150",
   "kap": 0,
   "omr": "brakrakning",
@@ -159398,7 +159404,7 @@ window.BANKMA1 = [
   ],
   "niva": "C",
   "poang": "0/2/0",
-  "t": "<p>Första dagen målas \\(\\frac{3}{8}\\) av ett hus. Andra dagen målas \\(\\frac{1}{5}\\) av det som då är kvar. Hur stor del av huset är fortfarande omålad? Svara med ett förkortat bråk.</p>",
+  "t": "<p>Första dagen målas \\(\\frac{3}{8}\\) av ett hus. Andra dagen målas \\(\\frac{1}{5}\\) av det som då är kvar. Hur stor del av huset är fortfarande omålad?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvar efter första dagen</p><div class=\"facit-matte\">\\[1-\\frac38=\\frac58\\]</div></li><li><p class=\"facit-rubrik\">Andra dagen målas en del av det som var kvar</p><div class=\"facit-matte\">\\[\\frac15\\cdot\\frac58=\\frac18\\]</div></li><li><p class=\"facit-rubrik\">Det som fortfarande är omålat</p><div class=\"facit-matte\">\\[\\frac58-\\frac18=\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac12\\) av huset.</p></div>",
   "familj": "Beräkningar med bråk",
   "formaga": [
@@ -160659,6 +160665,7 @@ window.BANKMA1 = [
   "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
+  "kgInstruktion": "Svara med ett förenklat uttryck.",
   "id": "1.1165",
   "kap": 1,
   "omr": "forenkla_uttryck",
@@ -160669,7 +160676,7 @@ window.BANKMA1 = [
   ],
   "geogebra": false,
   "miniräknare": false,
-  "t": "<p>En rektangel har sidorna \\((x+5)\\) cm och \\(2x\\) cm. En kvadrat har sidan \\((x+2)\\) cm.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"230\" viewBox=\"0 0 460 230\" role=\"img\" aria-label=\"Till vänster en rektangel med sidorna x plus 5 och 2x. Till höger en kvadrat med sidan x plus 2.\"><rect x=\"1\" y=\"1\" width=\"458\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"55\" y=\"40\" width=\"200\" height=\"120\" fill=\"#d9ecf2\" stroke=\"#216d87\" stroke-width=\"2\"/><line x1=\"55\" y1=\"182\" x2=\"255\" y2=\"182\" stroke=\"#34495e\" stroke-width=\"1.5\"/><line x1=\"55\" y1=\"175\" x2=\"55\" y2=\"189\" stroke=\"#34495e\" stroke-width=\"1.5\"/><line x1=\"255\" y1=\"175\" x2=\"255\" y2=\"189\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text x=\"155.0\" y=\"206\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\">x + 5</text><line x1=\"275\" y1=\"40\" x2=\"275\" y2=\"160\" stroke=\"#34495e\" stroke-width=\"1.5\"/><line x1=\"268\" y1=\"40\" x2=\"282\" y2=\"40\" stroke=\"#34495e\" stroke-width=\"1.5\"/><line x1=\"268\" y1=\"160\" x2=\"282\" y2=\"160\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text x=\"287\" y=\"106.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"start\" fill=\"#172b3a\">2x</text><rect x=\"330\" y=\"80\" width=\"80\" height=\"80\" fill=\"#fbe3d6\" stroke=\"#c2410c\" stroke-width=\"2\"/><line x1=\"330\" y1=\"182\" x2=\"410\" y2=\"182\" stroke=\"#34495e\" stroke-width=\"1.5\"/><line x1=\"330\" y1=\"175\" x2=\"330\" y2=\"189\" stroke=\"#34495e\" stroke-width=\"1.5\"/><line x1=\"410\" y1=\"175\" x2=\"410\" y2=\"189\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text x=\"370.0\" y=\"206\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\">x + 2</text><text x=\"155\" y=\"28\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\">Rektangel</text><text x=\"370\" y=\"68\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\">Kvadrat</text></svg></div><p>Hur mycket längre är rektangelns omkrets än kvadratens omkrets? Svara med ett förenklat uttryck.</p>",
+  "t": "<p>En rektangel har sidorna \\((x+5)\\) cm och \\(2x\\) cm. En kvadrat har sidan \\((x+2)\\) cm.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"230\" viewBox=\"0 0 460 230\" role=\"img\" aria-label=\"Till vänster en rektangel med sidorna x plus 5 och 2x. Till höger en kvadrat med sidan x plus 2.\"><rect x=\"1\" y=\"1\" width=\"458\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"55\" y=\"40\" width=\"200\" height=\"120\" fill=\"#d9ecf2\" stroke=\"#216d87\" stroke-width=\"2\"/><line x1=\"55\" y1=\"182\" x2=\"255\" y2=\"182\" stroke=\"#34495e\" stroke-width=\"1.5\"/><line x1=\"55\" y1=\"175\" x2=\"55\" y2=\"189\" stroke=\"#34495e\" stroke-width=\"1.5\"/><line x1=\"255\" y1=\"175\" x2=\"255\" y2=\"189\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text x=\"155.0\" y=\"206\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\">x + 5</text><line x1=\"275\" y1=\"40\" x2=\"275\" y2=\"160\" stroke=\"#34495e\" stroke-width=\"1.5\"/><line x1=\"268\" y1=\"40\" x2=\"282\" y2=\"40\" stroke=\"#34495e\" stroke-width=\"1.5\"/><line x1=\"268\" y1=\"160\" x2=\"282\" y2=\"160\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text x=\"287\" y=\"106.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"start\" fill=\"#172b3a\">2x</text><rect x=\"330\" y=\"80\" width=\"80\" height=\"80\" fill=\"#fbe3d6\" stroke=\"#c2410c\" stroke-width=\"2\"/><line x1=\"330\" y1=\"182\" x2=\"410\" y2=\"182\" stroke=\"#34495e\" stroke-width=\"1.5\"/><line x1=\"330\" y1=\"175\" x2=\"330\" y2=\"189\" stroke=\"#34495e\" stroke-width=\"1.5\"/><line x1=\"410\" y1=\"175\" x2=\"410\" y2=\"189\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text x=\"370.0\" y=\"206\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\">x + 2</text><text x=\"155\" y=\"28\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\">Rektangel</text><text x=\"370\" y=\"68\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\">Kvadrat</text></svg></div><p>Hur mycket längre är rektangelns omkrets än kvadratens omkrets?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rektangelns omkrets</p><div class=\"facit-matte\">\\[2(x+5)+2\\cdot2x=6x+10\\]</div></li><li><p class=\"facit-rubrik\">Kvadratens omkrets</p><div class=\"facit-matte\">\\[4(x+2)=4x+8\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera hela kvadratomkretsen</p><div class=\"facit-matte\">\\[(6x+10)-(4x+8)\\]</div><div class=\"facit-matte\">\\[=6x+10-4x-8=2x+2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((2x+2)\\) cm</p></div>",
   "ledtrad": "<p>Skriv båda omkretsarna. Subtrahera sedan kvadratens omkrets. Använd en parentes runt den, eftersom hela omkretsen ska dras bort.</p>",
   "niva": "C",
@@ -170076,6 +170083,7 @@ window.BANKMA1 = [
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
+    "kgInstruktion": "Svara med ett bråk.",
     "id": "0.1200",
     "kap": 0,
     "omr": "brakform",
@@ -170086,7 +170094,7 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En paj är delad i 8 lika stora bitar. De färgade bitarna har ätits upp.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"200\" viewBox=\"0 0 220 200\" role=\"img\" aria-label=\"Cirkel delad i 8 lika stora sektorer, varav 5 är färgade.\"><title>Cirkel delad i 8 lika stora sektorer, varav 5 är färgade.</title><rect x=\"1\" y=\"1\" width=\"218\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"110.0,100.0 110.0,30.0 114.6,30.1 119.1,30.6 123.7,31.3 128.1,32.4 132.5,33.7 136.8,35.3 141.0,37.2 145.0,39.4 148.9,41.8 152.6,44.5 156.2,47.4 159.5,50.5\" fill=\"#f6c9b0\" stroke=\"#c2410c\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 159.5,50.5 162.6,53.8 165.5,57.4 168.2,61.1 170.6,65.0 172.8,69.0 174.7,73.2 176.3,77.5 177.6,81.9 178.7,86.3 179.4,90.9 179.9,95.4 180.0,100.0\" fill=\"#f6c9b0\" stroke=\"#c2410c\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 180.0,100.0 179.9,104.6 179.4,109.1 178.7,113.7 177.6,118.1 176.3,122.5 174.7,126.8 172.8,131.0 170.6,135.0 168.2,138.9 165.5,142.6 162.6,146.2 159.5,149.5\" fill=\"#f6c9b0\" stroke=\"#c2410c\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 159.5,149.5 156.2,152.6 152.6,155.5 148.9,158.2 145.0,160.6 141.0,162.8 136.8,164.7 132.5,166.3 128.1,167.6 123.7,168.7 119.1,169.4 114.6,169.9 110.0,170.0\" fill=\"#f6c9b0\" stroke=\"#c2410c\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 110.0,170.0 105.4,169.9 100.9,169.4 96.3,168.7 91.9,167.6 87.5,166.3 83.2,164.7 79.0,162.8 75.0,160.6 71.1,158.2 67.4,155.5 63.8,152.6 60.5,149.5\" fill=\"#f6c9b0\" stroke=\"#c2410c\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 60.5,149.5 57.4,146.2 54.5,142.6 51.8,138.9 49.4,135.0 47.2,131.0 45.3,126.8 43.7,122.5 42.4,118.1 41.3,113.7 40.6,109.1 40.1,104.6 40.0,100.0\" fill=\"#fff\" stroke=\"#c2410c\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 40.0,100.0 40.1,95.4 40.6,90.9 41.3,86.3 42.4,81.9 43.7,77.5 45.3,73.2 47.2,69.0 49.4,65.0 51.8,61.1 54.5,57.4 57.4,53.8 60.5,50.5\" fill=\"#fff\" stroke=\"#c2410c\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 60.5,50.5 63.8,47.4 67.4,44.5 71.1,41.8 75.0,39.4 79.0,37.2 83.2,35.3 87.5,33.7 91.9,32.4 96.3,31.3 100.9,30.6 105.4,30.1 110.0,30.0\" fill=\"#fff\" stroke=\"#c2410c\" stroke-width=\"2\" stroke-linejoin=\"round\"/></svg></span><p>Hur stor del av pajen har ätits upp? Svara med ett bråk.</p>",
+    "t": "<p>En paj är delad i 8 lika stora bitar. De färgade bitarna har ätits upp.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"200\" viewBox=\"0 0 220 200\" role=\"img\" aria-label=\"Cirkel delad i 8 lika stora sektorer, varav 5 är färgade.\"><title>Cirkel delad i 8 lika stora sektorer, varav 5 är färgade.</title><rect x=\"1\" y=\"1\" width=\"218\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"110.0,100.0 110.0,30.0 114.6,30.1 119.1,30.6 123.7,31.3 128.1,32.4 132.5,33.7 136.8,35.3 141.0,37.2 145.0,39.4 148.9,41.8 152.6,44.5 156.2,47.4 159.5,50.5\" fill=\"#f6c9b0\" stroke=\"#c2410c\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 159.5,50.5 162.6,53.8 165.5,57.4 168.2,61.1 170.6,65.0 172.8,69.0 174.7,73.2 176.3,77.5 177.6,81.9 178.7,86.3 179.4,90.9 179.9,95.4 180.0,100.0\" fill=\"#f6c9b0\" stroke=\"#c2410c\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 180.0,100.0 179.9,104.6 179.4,109.1 178.7,113.7 177.6,118.1 176.3,122.5 174.7,126.8 172.8,131.0 170.6,135.0 168.2,138.9 165.5,142.6 162.6,146.2 159.5,149.5\" fill=\"#f6c9b0\" stroke=\"#c2410c\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 159.5,149.5 156.2,152.6 152.6,155.5 148.9,158.2 145.0,160.6 141.0,162.8 136.8,164.7 132.5,166.3 128.1,167.6 123.7,168.7 119.1,169.4 114.6,169.9 110.0,170.0\" fill=\"#f6c9b0\" stroke=\"#c2410c\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 110.0,170.0 105.4,169.9 100.9,169.4 96.3,168.7 91.9,167.6 87.5,166.3 83.2,164.7 79.0,162.8 75.0,160.6 71.1,158.2 67.4,155.5 63.8,152.6 60.5,149.5\" fill=\"#f6c9b0\" stroke=\"#c2410c\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 60.5,149.5 57.4,146.2 54.5,142.6 51.8,138.9 49.4,135.0 47.2,131.0 45.3,126.8 43.7,122.5 42.4,118.1 41.3,113.7 40.6,109.1 40.1,104.6 40.0,100.0\" fill=\"#fff\" stroke=\"#c2410c\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 40.0,100.0 40.1,95.4 40.6,90.9 41.3,86.3 42.4,81.9 43.7,77.5 45.3,73.2 47.2,69.0 49.4,65.0 51.8,61.1 54.5,57.4 57.4,53.8 60.5,50.5\" fill=\"#fff\" stroke=\"#c2410c\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 60.5,50.5 63.8,47.4 67.4,44.5 71.1,41.8 75.0,39.4 79.0,37.2 83.2,35.3 87.5,33.7 91.9,32.4 96.3,31.3 100.9,30.6 105.4,30.1 110.0,30.0\" fill=\"#fff\" stroke=\"#c2410c\" stroke-width=\"2\" stroke-linejoin=\"round\"/></svg></span><p>Hur stor del av pajen har ätits upp?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna de färgade bitarna av alla bitar</p><p>5 av 8 lika stora bitar är färgade.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac58\\)</p></div>",
     "familj": "Bråk som del av en helhet",
     "formaga": [
@@ -170105,6 +170113,7 @@ window.BANKMA1 = [
     "tolerans": null
   },
   {
+    "kgInstruktion": "Svara med ett bråk i enklaste form.",
     "id": "0.1201",
     "kap": 0,
     "omr": "brakform",
@@ -170115,7 +170124,7 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Rektangeln är indelad i lika stora rutor.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"230\" height=\"196\" viewBox=\"0 0 230 196\" role=\"img\" aria-label=\"Rektangel med 4 gånger 5 rutor, varav 6 är färgade.\"><title>Rektangel med 4 gånger 5 rutor, varav 6 är färgade.</title><rect x=\"1\" y=\"1\" width=\"228\" height=\"194\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"30\" y=\"30\" width=\"34\" height=\"34\" fill=\"#cfe0f6\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"64\" y=\"30\" width=\"34\" height=\"34\" fill=\"#cfe0f6\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"98\" y=\"30\" width=\"34\" height=\"34\" fill=\"#cfe0f6\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"132\" y=\"30\" width=\"34\" height=\"34\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"166\" y=\"30\" width=\"34\" height=\"34\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"30\" y=\"64\" width=\"34\" height=\"34\" fill=\"#cfe0f6\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"64\" y=\"64\" width=\"34\" height=\"34\" fill=\"#cfe0f6\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"98\" y=\"64\" width=\"34\" height=\"34\" fill=\"#cfe0f6\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"132\" y=\"64\" width=\"34\" height=\"34\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"166\" y=\"64\" width=\"34\" height=\"34\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"30\" y=\"98\" width=\"34\" height=\"34\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"64\" y=\"98\" width=\"34\" height=\"34\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"98\" y=\"98\" width=\"34\" height=\"34\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"132\" y=\"98\" width=\"34\" height=\"34\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"166\" y=\"98\" width=\"34\" height=\"34\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"30\" y=\"132\" width=\"34\" height=\"34\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"64\" y=\"132\" width=\"34\" height=\"34\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"98\" y=\"132\" width=\"34\" height=\"34\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"132\" y=\"132\" width=\"34\" height=\"34\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"166\" y=\"132\" width=\"34\" height=\"34\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/></svg></span><p>Hur stor del av rektangeln är färgad? Svara med ett bråk i enklaste form.</p>",
+    "t": "<p>Rektangeln är indelad i lika stora rutor.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"230\" height=\"196\" viewBox=\"0 0 230 196\" role=\"img\" aria-label=\"Rektangel med 4 gånger 5 rutor, varav 6 är färgade.\"><title>Rektangel med 4 gånger 5 rutor, varav 6 är färgade.</title><rect x=\"1\" y=\"1\" width=\"228\" height=\"194\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"30\" y=\"30\" width=\"34\" height=\"34\" fill=\"#cfe0f6\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"64\" y=\"30\" width=\"34\" height=\"34\" fill=\"#cfe0f6\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"98\" y=\"30\" width=\"34\" height=\"34\" fill=\"#cfe0f6\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"132\" y=\"30\" width=\"34\" height=\"34\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"166\" y=\"30\" width=\"34\" height=\"34\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"30\" y=\"64\" width=\"34\" height=\"34\" fill=\"#cfe0f6\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"64\" y=\"64\" width=\"34\" height=\"34\" fill=\"#cfe0f6\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"98\" y=\"64\" width=\"34\" height=\"34\" fill=\"#cfe0f6\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"132\" y=\"64\" width=\"34\" height=\"34\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"166\" y=\"64\" width=\"34\" height=\"34\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"30\" y=\"98\" width=\"34\" height=\"34\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"64\" y=\"98\" width=\"34\" height=\"34\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"98\" y=\"98\" width=\"34\" height=\"34\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"132\" y=\"98\" width=\"34\" height=\"34\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"166\" y=\"98\" width=\"34\" height=\"34\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"30\" y=\"132\" width=\"34\" height=\"34\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"64\" y=\"132\" width=\"34\" height=\"34\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"98\" y=\"132\" width=\"34\" height=\"34\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"132\" y=\"132\" width=\"34\" height=\"34\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"166\" y=\"132\" width=\"34\" height=\"34\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/></svg></span><p>Hur stor del av rektangeln är färgad?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna de färgade rutorna av alla rutor</p><div class=\"facit-matte\">\\[\\frac{6}{20}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 2: både 6 och 20 är jämna</p><div class=\"facit-matte\">\\[\\frac{6}{20}=\\frac{3}{10}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac3{10}\\)</p></div>",
     "familj": "Bråk som del av en helhet",
     "formaga": [
@@ -170165,6 +170174,7 @@ window.BANKMA1 = [
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
+    "kgInstruktion": "Svara med ett bråk i enklaste form.",
     "id": "0.1203",
     "kap": 0,
     "omr": "brakform",
@@ -170175,7 +170185,7 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En pizza är delad i 12 lika stora bitar. Efter middagen finns de bitar kvar som visas i figuren.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"200\" viewBox=\"0 0 220 200\" role=\"img\" aria-label=\"Cirkel delad i 12 lika stora sektorer, varav 3 är färgade och finns kvar.\"><title>Cirkel delad i 12 lika stora sektorer, varav 3 är färgade och finns kvar.</title><rect x=\"1\" y=\"1\" width=\"218\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"110.0,100.0 110.0,30.0 113.1,30.1 116.1,30.3 119.1,30.6 122.2,31.1 125.2,31.7 128.1,32.4 131.0,33.2 133.9,34.2 136.8,35.3 139.6,36.6 142.3,37.9 145.0,39.4\" fill=\"#cde8d3\" stroke=\"#2f7d4a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 145.0,39.4 147.6,41.0 150.2,42.7 152.6,44.5 155.0,46.4 157.3,48.4 159.5,50.5 161.6,52.7 163.6,55.0 165.5,57.4 167.3,59.8 169.0,62.4 170.6,65.0\" fill=\"#cde8d3\" stroke=\"#2f7d4a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 170.6,65.0 172.1,67.7 173.4,70.4 174.7,73.2 175.8,76.1 176.8,79.0 177.6,81.9 178.3,84.8 178.9,87.8 179.4,90.9 179.7,93.9 179.9,96.9 180.0,100.0\" fill=\"#cde8d3\" stroke=\"#2f7d4a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 180.0,100.0 179.9,103.1 179.7,106.1 179.4,109.1 178.9,112.2 178.3,115.2 177.6,118.1 176.8,121.0 175.8,123.9 174.7,126.8 173.4,129.6 172.1,132.3 170.6,135.0\" fill=\"#fff\" stroke=\"#2f7d4a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 170.6,135.0 169.0,137.6 167.3,140.2 165.5,142.6 163.6,145.0 161.6,147.3 159.5,149.5 157.3,151.6 155.0,153.6 152.6,155.5 150.2,157.3 147.6,159.0 145.0,160.6\" fill=\"#fff\" stroke=\"#2f7d4a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 145.0,160.6 142.3,162.1 139.6,163.4 136.8,164.7 133.9,165.8 131.0,166.8 128.1,167.6 125.2,168.3 122.2,168.9 119.1,169.4 116.1,169.7 113.1,169.9 110.0,170.0\" fill=\"#fff\" stroke=\"#2f7d4a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 110.0,170.0 106.9,169.9 103.9,169.7 100.9,169.4 97.8,168.9 94.8,168.3 91.9,167.6 89.0,166.8 86.1,165.8 83.2,164.7 80.4,163.4 77.7,162.1 75.0,160.6\" fill=\"#fff\" stroke=\"#2f7d4a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 75.0,160.6 72.4,159.0 69.8,157.3 67.4,155.5 65.0,153.6 62.7,151.6 60.5,149.5 58.4,147.3 56.4,145.0 54.5,142.6 52.7,140.2 51.0,137.6 49.4,135.0\" fill=\"#fff\" stroke=\"#2f7d4a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 49.4,135.0 47.9,132.3 46.6,129.6 45.3,126.8 44.2,123.9 43.2,121.0 42.4,118.1 41.7,115.2 41.1,112.2 40.6,109.1 40.3,106.1 40.1,103.1 40.0,100.0\" fill=\"#fff\" stroke=\"#2f7d4a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 40.0,100.0 40.1,96.9 40.3,93.9 40.6,90.9 41.1,87.8 41.7,84.8 42.4,81.9 43.2,79.0 44.2,76.1 45.3,73.2 46.6,70.4 47.9,67.7 49.4,65.0\" fill=\"#fff\" stroke=\"#2f7d4a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 49.4,65.0 51.0,62.4 52.7,59.8 54.5,57.4 56.4,55.0 58.4,52.7 60.5,50.5 62.7,48.4 65.0,46.4 67.4,44.5 69.8,42.7 72.4,41.0 75.0,39.4\" fill=\"#fff\" stroke=\"#2f7d4a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 75.0,39.4 77.7,37.9 80.4,36.6 83.2,35.3 86.1,34.2 89.0,33.2 91.9,32.4 94.8,31.7 97.8,31.1 100.9,30.6 103.9,30.3 106.9,30.1 110.0,30.0\" fill=\"#fff\" stroke=\"#2f7d4a\" stroke-width=\"2\" stroke-linejoin=\"round\"/></svg></span><p>Hur stor del av pizzan har ätits? Svara med ett bråk i enklaste form.</p>",
+    "t": "<p>En pizza är delad i 12 lika stora bitar. Efter middagen finns de bitar kvar som visas i figuren.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"200\" viewBox=\"0 0 220 200\" role=\"img\" aria-label=\"Cirkel delad i 12 lika stora sektorer, varav 3 är färgade och finns kvar.\"><title>Cirkel delad i 12 lika stora sektorer, varav 3 är färgade och finns kvar.</title><rect x=\"1\" y=\"1\" width=\"218\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"110.0,100.0 110.0,30.0 113.1,30.1 116.1,30.3 119.1,30.6 122.2,31.1 125.2,31.7 128.1,32.4 131.0,33.2 133.9,34.2 136.8,35.3 139.6,36.6 142.3,37.9 145.0,39.4\" fill=\"#cde8d3\" stroke=\"#2f7d4a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 145.0,39.4 147.6,41.0 150.2,42.7 152.6,44.5 155.0,46.4 157.3,48.4 159.5,50.5 161.6,52.7 163.6,55.0 165.5,57.4 167.3,59.8 169.0,62.4 170.6,65.0\" fill=\"#cde8d3\" stroke=\"#2f7d4a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 170.6,65.0 172.1,67.7 173.4,70.4 174.7,73.2 175.8,76.1 176.8,79.0 177.6,81.9 178.3,84.8 178.9,87.8 179.4,90.9 179.7,93.9 179.9,96.9 180.0,100.0\" fill=\"#cde8d3\" stroke=\"#2f7d4a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 180.0,100.0 179.9,103.1 179.7,106.1 179.4,109.1 178.9,112.2 178.3,115.2 177.6,118.1 176.8,121.0 175.8,123.9 174.7,126.8 173.4,129.6 172.1,132.3 170.6,135.0\" fill=\"#fff\" stroke=\"#2f7d4a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 170.6,135.0 169.0,137.6 167.3,140.2 165.5,142.6 163.6,145.0 161.6,147.3 159.5,149.5 157.3,151.6 155.0,153.6 152.6,155.5 150.2,157.3 147.6,159.0 145.0,160.6\" fill=\"#fff\" stroke=\"#2f7d4a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 145.0,160.6 142.3,162.1 139.6,163.4 136.8,164.7 133.9,165.8 131.0,166.8 128.1,167.6 125.2,168.3 122.2,168.9 119.1,169.4 116.1,169.7 113.1,169.9 110.0,170.0\" fill=\"#fff\" stroke=\"#2f7d4a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 110.0,170.0 106.9,169.9 103.9,169.7 100.9,169.4 97.8,168.9 94.8,168.3 91.9,167.6 89.0,166.8 86.1,165.8 83.2,164.7 80.4,163.4 77.7,162.1 75.0,160.6\" fill=\"#fff\" stroke=\"#2f7d4a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 75.0,160.6 72.4,159.0 69.8,157.3 67.4,155.5 65.0,153.6 62.7,151.6 60.5,149.5 58.4,147.3 56.4,145.0 54.5,142.6 52.7,140.2 51.0,137.6 49.4,135.0\" fill=\"#fff\" stroke=\"#2f7d4a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 49.4,135.0 47.9,132.3 46.6,129.6 45.3,126.8 44.2,123.9 43.2,121.0 42.4,118.1 41.7,115.2 41.1,112.2 40.6,109.1 40.3,106.1 40.1,103.1 40.0,100.0\" fill=\"#fff\" stroke=\"#2f7d4a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 40.0,100.0 40.1,96.9 40.3,93.9 40.6,90.9 41.1,87.8 41.7,84.8 42.4,81.9 43.2,79.0 44.2,76.1 45.3,73.2 46.6,70.4 47.9,67.7 49.4,65.0\" fill=\"#fff\" stroke=\"#2f7d4a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 49.4,65.0 51.0,62.4 52.7,59.8 54.5,57.4 56.4,55.0 58.4,52.7 60.5,50.5 62.7,48.4 65.0,46.4 67.4,44.5 69.8,42.7 72.4,41.0 75.0,39.4\" fill=\"#fff\" stroke=\"#2f7d4a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 75.0,39.4 77.7,37.9 80.4,36.6 83.2,35.3 86.1,34.2 89.0,33.2 91.9,32.4 94.8,31.7 97.8,31.1 100.9,30.6 103.9,30.3 106.9,30.1 110.0,30.0\" fill=\"#fff\" stroke=\"#2f7d4a\" stroke-width=\"2\" stroke-linejoin=\"round\"/></svg></span><p>Hur stor del av pizzan har ätits?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna de uppätna bitarna av alla bitar</p><div class=\"facit-matte\">\\[\\frac{9}{12}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 3: både 9 och 12 finns i treans tabell</p><div class=\"facit-matte\">\\[\\frac{9}{12}=\\frac34\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac34\\)</p></div>",
     "familj": "Bråk som del av en helhet",
     "formaga": [
@@ -170409,6 +170419,7 @@ window.BANKMA1 = [
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
+    "kgInstruktion": "Svara med ett bråk.",
     "id": "0.1210",
     "kap": 0,
     "omr": "brakform",
@@ -170419,7 +170430,7 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/1/0",
-    "t": "<p>En chokladkaka har 18 rutor. Lina äter \\(\\frac13\\) av kakan. Omar äter sedan en tredjedel av det som finns kvar.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"264\" height=\"162\" viewBox=\"0 0 264 162\" role=\"img\" aria-label=\"Chokladkaka med 3 gånger 6 rutor.\"><title>Chokladkaka med 3 gånger 6 rutor.</title><rect x=\"1\" y=\"1\" width=\"262\" height=\"160\" rx=\"10\" fill=\"#e8d3bf\" stroke=\"#dce4ed\"/><rect x=\"30\" y=\"30\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"64\" y=\"30\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"98\" y=\"30\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"132\" y=\"30\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"166\" y=\"30\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"200\" y=\"30\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"30\" y=\"64\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"64\" y=\"64\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"98\" y=\"64\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"132\" y=\"64\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"166\" y=\"64\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"200\" y=\"64\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"30\" y=\"98\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"64\" y=\"98\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"98\" y=\"98\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"132\" y=\"98\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"166\" y=\"98\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"200\" y=\"98\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/></svg></span><p>Hur stor del av hela kakan finns kvar till sist? Svara med ett bråk.</p>",
+    "t": "<p>En chokladkaka har 18 rutor. Lina äter \\(\\frac13\\) av kakan. Omar äter sedan en tredjedel av det som finns kvar.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"264\" height=\"162\" viewBox=\"0 0 264 162\" role=\"img\" aria-label=\"Chokladkaka med 3 gånger 6 rutor.\"><title>Chokladkaka med 3 gånger 6 rutor.</title><rect x=\"1\" y=\"1\" width=\"262\" height=\"160\" rx=\"10\" fill=\"#e8d3bf\" stroke=\"#dce4ed\"/><rect x=\"30\" y=\"30\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"64\" y=\"30\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"98\" y=\"30\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"132\" y=\"30\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"166\" y=\"30\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"200\" y=\"30\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"30\" y=\"64\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"64\" y=\"64\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"98\" y=\"64\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"132\" y=\"64\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"166\" y=\"64\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"200\" y=\"64\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"30\" y=\"98\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"64\" y=\"98\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"98\" y=\"98\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"132\" y=\"98\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"166\" y=\"98\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"200\" y=\"98\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/></svg></span><p>Hur stor del av hela kakan finns kvar till sist?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lina äter \\(\\frac13\\) av 18 rutor</p><div class=\"facit-matte\">\\[\\frac{18}{3}=6\\]</div><p>Då finns 12 rutor kvar.</p></li><li><p class=\"facit-rubrik\">Omar äter en tredjedel av de 12 rutorna som är kvar</p><div class=\"facit-matte\">\\[\\frac{12}{3}=4\\]</div><p>Då finns 8 rutor kvar.</p></li><li><p class=\"facit-rubrik\">8 av 18 rutor är kvar. Förkorta med 2</p><div class=\"facit-matte\">\\[\\frac8{18}=\\frac49\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac49\\) av kakan.</p></div>",
     "familj": "Bråk som del av en helhet",
     "formaga": [
@@ -170469,6 +170480,7 @@ window.BANKMA1 = [
     "svarEnhet": "liter"
   },
   {
+    "kgInstruktion": "Svara med ett bråk.",
     "id": "0.1212",
     "kap": 0,
     "omr": "brakform",
@@ -170479,7 +170491,7 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Den stora triangeln är delad i lika stora trianglar.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"320\" height=\"220\" viewBox=\"0 0 320 220\" role=\"img\" aria-label=\"Stor triangel delad i fyra lika stora trianglar. Den mittersta, upp och ned vända triangeln är färgad.\"><title>Stor triangel delad i fyra lika stora trianglar. Den mittersta, upp och ned vända triangeln är färgad.</title><rect x=\"1\" y=\"1\" width=\"318\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"40,190 280,190 160,30\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><polygon points=\"100,110 220,110 160,190\" fill=\"#f6c9b0\" stroke=\"#c2410c\" stroke-width=\"2\"/><polygon points=\"40,190 100,110 160,190\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\"/><polygon points=\"160,190 220,110 280,190\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\"/></svg></span><p>Hur stor del av den stora triangeln är färgad? Svara med ett bråk.</p>",
+    "t": "<p>Den stora triangeln är delad i lika stora trianglar.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"320\" height=\"220\" viewBox=\"0 0 320 220\" role=\"img\" aria-label=\"Stor triangel delad i fyra lika stora trianglar. Den mittersta, upp och ned vända triangeln är färgad.\"><title>Stor triangel delad i fyra lika stora trianglar. Den mittersta, upp och ned vända triangeln är färgad.</title><rect x=\"1\" y=\"1\" width=\"318\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"40,190 280,190 160,30\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><polygon points=\"100,110 220,110 160,190\" fill=\"#f6c9b0\" stroke=\"#c2410c\" stroke-width=\"2\"/><polygon points=\"40,190 100,110 160,190\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\"/><polygon points=\"160,190 220,110 280,190\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\"/></svg></span><p>Hur stor del av den stora triangeln är färgad?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den stora triangeln består av 4 lika stora trianglar, och 1 är färgad</p><div class=\"facit-matte\">\\[\\frac14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac14\\)</p></div>",
     "familj": "Bråk som del av en helhet",
     "formaga": [
@@ -208768,6 +208780,7 @@ window.BANKMA1 = [
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
+    "kgInstruktion": "Svara med en formel.",
     "id": "2.678",
     "kap": 2,
     "omr": "bestamma_linjar_funktion",
@@ -208787,7 +208800,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Vilken linjär funktion beskriver värdena i tabellen? Svara med en formel.</p><table class=\"data\"><tbody><tr><th scope=\"row\">\\(x\\)</th><td>1</td><td>3</td><td>5</td></tr><tr><th scope=\"row\">\\(y\\)</th><td>5</td><td>11</td><td>17</td></tr></tbody></table>",
+    "t": "<p>Vilken linjär funktion beskriver värdena i tabellen?</p><table class=\"data\"><tbody><tr><th scope=\"row\">\\(x\\)</th><td>1</td><td>3</td><td>5</td></tr><tr><th scope=\"row\">\\(y\\)</th><td>5</td><td>11</td><td>17</td></tr></tbody></table>",
     "ledtrad": "<p>Tabellen börjar vid \\(x=1\\). Hur mycket ökar \\(y\\) för varje steg i \\(x\\)?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(y\\) ökar med 6 när \\(x\\) ökar med 2</p><div class=\"facit-matte\">\\[k=\\dfrac{11-5}{3-1}=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\((1,5)\\) i \\(y=3x+m\\)</p><div class=\"facit-matte\">\\[5=3\\cdot1+m\\]</div><div class=\"facit-matte\">\\[m=2\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\((5,17)\\)</p><div class=\"facit-matte\">\\[3\\cdot5+2=17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=3x+2\\)</p></div>",
     "svarstyp": "uttryck",

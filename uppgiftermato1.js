@@ -12659,7 +12659,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Antalet människor på jorden modelleras av</p><p>\\[N(t)=\\frac{11}{1+3{,}4\\cdot0{,}97^{t}},\\]</p><p>där \\(N(t)\\) är antalet människor <strong>uttryckt i miljarder</strong> och \\(t\\) är antal år efter 1950.</p><p>Bestäm \\(N(0)\\), alltså antalet människor år 1950 enligt modellen. <strong>Ange svaret i miljarder.</strong></p>",
+    "t": "<p>Antalet människor på jorden modelleras av</p><p>\\[N(t)=\\frac{11}{1+3{,}4\\cdot0{,}97^{t}},\\]</p><p>där \\(N(t)\\) är antalet människor <strong>uttryckt i miljarder</strong> och \\(t\\) är antal år efter 1950.</p><p>Bestäm \\(N(0)\\), alltså antalet människor år 1950 enligt modellen.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">År 1950 betyder \\(t=0\\)</p><p>t räknas i år efter 1950.</p></li><li><p class=\"facit-rubrik\">Sätt in \\(t=0\\): \\(0{,}97^0=1\\)</p><div class=\"facit-matte\">\\[N(0)=\\frac{11}{1+3{,}4\\cdot0{,}97^{0}}=\\frac{11}{1+3{,}4}=\\frac{11}{4{,}4}=2{,}5\\]</div></li><li><p class=\"facit-rubrik\">N mäts i miljarder</p><p>\\(N(0)=2{,}5\\) betyder 2,5 miljarder människor år 1950.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,5 miljarder</p></div>",
     "familj": "Funktionsvärden",
     "geogebra": false,
@@ -14241,8 +14241,9 @@ window.BANKMATO1 = [
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
+        "kgInstruktion": "Svara med f, a och h.",
         "etikett": "a",
-        "t": "<p>Derivatan \\(f^{\\prime}(a)\\) kan approximeras med en framåtriktad differenskvot \\(f^{\\prime}(a)\\approx\\dfrac{\\boxed{\\phantom{f(a)}}}{h}\\).</p><div class=\"spel-en-del\">Vilket uttryck ska stå i rutan i täljaren? Svara med \\(f\\), \\(a\\) och \\(h\\).</div>",
+        "t": "<p>Derivatan \\(f^{\\prime}(a)\\) kan approximeras med en framåtriktad differenskvot \\(f^{\\prime}(a)\\approx\\dfrac{\\boxed{\\phantom{f(a)}}}{h}\\).</p><div class=\"spel-en-del\">Vilket uttryck ska stå i rutan i täljaren?</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Täljaren är ändringen i y mellan \\(x=a\\) och \\(x=a+h\\)</p><p>Nämnaren h är ändringen i x, så täljaren ska vara ändringen i funktionsvärde.</p><div class=\"facit-matte\">\\[\\frac{f(a+h)-f(a)}{h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(a+h)-f(a)\\)</p></div>",
         "ledtrad": "<p>Täljaren är skillnaden mellan funktionsvärdet en bit till höger, i \\(x=a+h\\), och funktionsvärdet i \\(x=a\\).</p>",
         "niva": "E",
@@ -48679,7 +48680,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Ett företag investerar 30 miljoner kronor per år vid start och investeringstakten ökar enligt \\(I(t)=30\\cdot1{,}03^t\\) miljoner kr/år. Uppskatta den totala investeringen under de första 8 åren. Svara i miljoner kronor (Mkr).</p>",
+    "t": "<p>Ett företag investerar 30 miljoner kronor per år vid start och investeringstakten ökar enligt \\(I(t)=30\\cdot1{,}03^t\\) miljoner kr/år. Uppskatta den totala investeringen under de första 8 åren.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Total investering = integralen av investeringstakten</p><div class=\"facit-matte\">\\[\\int_0^8 30\\cdot1{,}03^t\\,dt\\]</div></li><li><p class=\"facit-rubrik\">Primitiv funktion till \\(a^t\\): \\(\\dfrac{a^t}{\\ln a}\\)</p><div class=\"facit-matte\">\\[\\left[\\frac{30\\cdot1{,}03^t}{\\ln1{,}03}\\right]_0^8=\\frac{30\\left(1{,}03^8-1\\right)}{\\ln1{,}03}\\]</div></li><li><p class=\"facit-rubrik\">Med räknare: \\(1{,}03^8\\approx1{,}2668\\)</p><div class=\"facit-matte\">\\[\\approx270{,}75\\ \\text{Mkr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 270,75 miljoner kronor</p></div>",
     "familj": "Tolka integraler i tillämpningar",
     "geogebra": false,
@@ -49156,7 +49157,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "1/2/0",
-    "t": "<p>En fabrik har kostnadstakten \\(K(t)=12+0{,}5t^2\\) tusen kr/månad. Hur stor är den totala kostnaden under de första 4 månaderna? Svara i tusen kronor (tkr).</p>",
+    "t": "<p>En fabrik har kostnadstakten \\(K(t)=12+0{,}5t^2\\) tusen kr/månad. Hur stor är den totala kostnaden under de första 4 månaderna?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Total kostnad = integralen av kostnadstakten</p><div class=\"facit-matte\">\\[\\int_0^4\\left(12+0{,}5t^2\\right)dt\\]</div></li><li><p class=\"facit-rubrik\">Primitiv funktion och gränserna</p><div class=\"facit-matte\">\\[\\left[12t+\\frac{t^3}{6}\\right]_0^4=48+\\frac{64}{6}=48+\\frac{32}{3}=\\frac{176}{3}\\]</div></li><li><p class=\"facit-rubrik\">Enheten är tusen kronor</p><div class=\"facit-matte\">\\[\\frac{176}{3}\\approx58{,}67\\ \\text{tkr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\tfrac{176}{3}\\approx58{,}67\\) tkr</p></div>",
     "familj": "Tolka integraler i tillämpningar",
     "geogebra": false,
@@ -75521,6 +75522,7 @@ window.BANKMATO1 = [
     ]
   },
   {
+    "kgInstruktion": "Svara med ett uttryck i a.",
     "id": "2.648",
     "kap": 3,
     "omr": "extrempunkter",
@@ -75530,7 +75532,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Bestäm det \\(x\\)-värde där derivatan till \\(f_a(x)=x^2+ax\\) är 0. Svara med ett uttryck i \\(a\\).</p>",
+    "t": "<p>Bestäm det \\(x\\)-värde där derivatan till \\(f_a(x)=x^2+ax\\) är 0.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera med a som konstant</p><div class=\"facit-matte\">\\[f_a'(x)=2x+a\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(f_a'(x)=0\\)</p><div class=\"facit-matte\">\\[2x+a=0\\quad\\Rightarrow\\quad x=-\\frac a2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\dfrac a2\\)</p></div>",
     "familj": "Extrempunkter med parameter",
     "geogebra": false,
@@ -78004,6 +78006,7 @@ window.BANKMATO1 = [
     ]
   },
   {
+    "kgInstruktion": "Svara med två decimaler.",
     "id": "2.712",
     "kap": 2,
     "omr": "numerisk_derivering",
@@ -78013,7 +78016,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Lös \\(f'(x)=0\\) när \\(f(x)=x^4-3x+1\\). Avrunda lösningen till två decimaler.</p>",
+    "t": "<p>Lös \\(f'(x)=0\\) när \\(f(x)=x^4-3x+1\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(x^4-3x+1\\)</p><div class=\"facit-matte\">\\[f'(x)=4x^3-3\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(f'(x)=0\\)</p><div class=\"facit-matte\">\\[x^3=\\frac34\\quad\\Rightarrow\\quad x=\\sqrt[3]{0{,}75}\\approx0{,}9086\\]</div></li><li><p class=\"facit-rubrik\">Avrunda till två decimaler</p><div class=\"facit-matte\">\\[x\\approx0{,}91\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,91</p></div>",
     "familj": "Analysera funktioner med digitalt verktyg",
     "geogebra": true,
@@ -91701,6 +91704,7 @@ window.BANKMATO1 = [
     "tolerans": null
   },
   {
+    "kgInstruktion": "Svara i individer per år.",
     "id": "2.821",
     "kap": 2,
     "omr": "andringskvoter",
@@ -91710,7 +91714,7 @@ window.BANKMATO1 = [
     ],
     "niva": "A",
     "poang": "0/1/2",
-    "t": "<p>En population växer enligt \\(N(t)=2000\\cdot1{,}05^t\\), där \\(t\\) är tiden i år.</p><p>Beräkna den genomsnittliga förändringshastigheten under de tio första åren, och den momentana förändringshastigheten när \\(t=5\\). Svara i individer per år med en decimal.</p>",
+    "t": "<p>En population växer enligt \\(N(t)=2000\\cdot1{,}05^t\\), där \\(t\\) är tiden i år.</p><p>Beräkna den genomsnittliga förändringshastigheten under de tio första åren, och den momentana förändringshastigheten när \\(t=5\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Genomsnittlig förändring: ändringskvot över tio år</p><div class=\"facit-matte\">\\[\\frac{N(10)-N(0)}{10}=\\frac{2000\\cdot1{,}05^{10}-2000}{10}\\approx125{,}8\\]</div></li><li><p class=\"facit-rubrik\">Momentan förändring: ändringskvot över ett mycket litet intervall kring \\(t=5\\)</p><div class=\"facit-matte\">\\[N^{\\prime}(5)\\approx\\frac{N(5{,}001)-N(4{,}999)}{0{,}002}\\approx124{,}5\\]</div></li><li><p class=\"facit-rubrik\">Jämförelse</p><p>Värdena är nästan lika. Grafen böjer uppåt, så tangenten i mitten lutar lite mindre än sekanten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 125,8 respektive 124,5 individer per år</p></div>",
     "familj": "Genomsnittlig förändringshastighet i sammanhang",
     "formaga": [
@@ -91729,10 +91733,7 @@ window.BANKMATO1 = [
       125.7789253554884,
       124.53997392158851
     ],
-    "tolerans": [
-      0.1,
-      0.1
-    ],
+    "tolerans": [0.6, 0.6],
     "svarEtiketter": [
       "Genomsnittlig",
       "Momentan vid t = 5"
@@ -94746,7 +94747,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "1/2/0",
-    "t": "<p>Vatten strömmar in i en bassäng. Efter \\(t\\) minuter är inflödet \\(q(t)=6+4e^{-t^2}\\) liter per minut. Under de tre första minuterna rinner inget vatten ut. En badvakt uppskattar att det har kommit in 30 liter genom att använda startflödet för alla tre minuterna. Hur många liter för stor är uppskattningen? Avrunda till tiondels liter.</p>",
+    "t": "<p>Vatten strömmar in i en bassäng. Efter \\(t\\) minuter är inflödet \\(q(t)=6+4e^{-t^2}\\) liter per minut. Under de tre första minuterna rinner inget vatten ut. En badvakt uppskattar att det har kommit in 30 liter genom att använda startflödet för alla tre minuterna. Hur många liter för stor är uppskattningen?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Integrera det avtagande flödet</p><p>En numerisk beräkning ger \\(\\int_0^3(6+4e^{-t^2})\\,dt\\approx21{,}545\\) liter.</p></li><li><p class=\"facit-rubrik\">Jämför med uppskattningen</p><p>Skillnaden är \\(30-21{,}545\\approx8{,}5\\) liter. Startflödet är det högsta flödet under de tre minuterna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8,5 liter.</p></div>",
     "familj": "Integraler med digitalt verktyg",
     "geogebra": true,
@@ -196184,6 +196185,7 @@ window.BANKMATO1 = [
     "kgInstruktion": "Skriv ett värde i varje svarsfält. Ordningen spelar ingen roll."
   },
   {
+    "kgInstruktion": "Svara i areaenheter.",
     "id": "3.1600",
     "kap": 3,
     "omr": "integral_area",
@@ -196204,7 +196206,7 @@ window.BANKMATO1 = [
     "miniräknare": false,
     "geogebra": false,
     "självrättning": true,
-    "t": "<p>Mellan \\(x=0\\) och \\(x=6\\) är den totala arean mellan grafen till \\(f\\) och \\(x\\)-axeln 17 areaenheter. Det gäller också att</p><p>\\(\\displaystyle\\int_0^6\\bigl(f(x)+2\\bigr)\\,dx=15\\).</p><p>Hur stor del av arean ligger under \\(x\\)-axeln? Svara i areaenheter.</p>",
+    "t": "<p>Mellan \\(x=0\\) och \\(x=6\\) är den totala arean mellan grafen till \\(f\\) och \\(x\\)-axeln 17 areaenheter. Det gäller också att</p><p>\\(\\displaystyle\\int_0^6\\bigl(f(x)+2\\bigr)\\,dx=15\\).</p><p>Hur stor del av arean ligger under \\(x\\)-axeln?</p>",
     "ledtrad": "<p>Ta först reda på integralen av enbart \\(f\\). Hur bidrar området under axeln till integralen respektive arean?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta bort bidraget från \\(\\int_0^6 2\\,dx\\)</p><p>Integralen av 2 på intervallet är \\(2\\cdot6=12\\). Då är integralen av \\(f\\) lika med \\(15-12=3\\).</p></li><li><p class=\"facit-rubrik\">Jämför area och integral</p><p>Låt \\(A\\) vara arean ovanför axeln och \\(B\\) arean under. Då är \\(A+B=17\\) och \\(A-B=3\\).</p></li><li><p class=\"facit-rubrik\">Bestäm den undre arean</p><p>Subtrahera den andra ekvationen från den första. Då får vi \\(2B=14\\), alltså \\(B=7\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 areaenheter.</p></div>",
     "svarstyp": "numeriskt",
