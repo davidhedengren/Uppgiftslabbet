@@ -2549,4 +2549,22 @@ Uppgiftstexterna, huvudledtrådarna och svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `exponentialfunktioner` 2.768 och 2.1550–2.1581.
+Nästa: `exponentialfunktioner` 2.768 och 2.1550–2.1581, se nedan.
+
+## `exponentialfunktioner`, sista delen: 2.768, 2.1108, 2.1117 och 2.1550–2.1581
+
+Den här delen omfattar 21 uppgifter (`tools/bygg-fas5-ma2-exponentialfunktioner-c-2026-12-22.py`).
+
+Vad som ändrades:
+- Allmänna rubriker som ”Tolka”, ”Kontroll”, ”Svar” och ”Pröva heltal” säger nu vad tolkningen eller prövningen gäller, till exempel ”Faktorn \(1{,}12\) betyder 112 % av förra årets pris” och ”Pröva \(n=9\) och \(n=10\)”.
+- aligned, ⇒ och \quad är ersatta av en räkning per rad.
+- A-uppgiften 2.768 (granarna) har steg per del. I c prövas först hela år, \(h(13)\approx2{,}61\) och \(h(14)\approx3{,}04\), och sedan löses ekvationen med lg.
+- 2.1108 och 2.1117 hade ”Ungefär” i svarsraden. Områdestestet hittade dem, eftersom inventeringen bara letade efter litet u.
+
+Uppgiftstexterna, ledtrådarna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Området är klart: 51 av 72 uppgifter är omskrivna. Ett områdestest kräver en rubrik med matematik i alla 72 och förbjuder ⇒, aligned, \quad, ”alltså” och ”ungefär”.
+
+Nästa: `exponentialgraf`.

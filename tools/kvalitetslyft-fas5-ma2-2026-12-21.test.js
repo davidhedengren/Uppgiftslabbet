@@ -1634,3 +1634,17 @@ test('exponentialfunktioner (2.459–2.1116): faktorer med tal i rubrikerna, pq-
   }
   assert.match(id('2.618').s, /pq-formeln med \\\(p=-1\\\) och \\\(q=-6\\\)/);
 });
+
+test('exponentialfunktioner (2.768, 2.1550–2.1581) och hela området: rubriker som säger vad tolkningen gäller', () => {
+  for (const x of ['2.768', '2.1550', '2.1551', '2.1552', '2.1556', '2.1559', '2.1560', '2.1565', '2.1567', '2.1569',
+    '2.1571', '2.1572', '2.1573', '2.1574', '2.1576', '2.1577', '2.1579', '2.1580', '2.1581'])
+    assert.doesNotMatch(id(x).s, />(Tolka|Kontroll|Svar|Pröva heltal|Kontroll med kronor)</, x);
+  assert.match(id('2.768').s, /Pröva hela år/);
+  const omr = bank.filter((q) => q.omr === 'exponentialfunktioner');
+  assert.equal(omr.length, 72);
+  for (const q of omr) {
+    const s = q.s + (q.spelDelar || []).map((d) => d.s || '').join('');
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, q.id);
+    assert.doesNotMatch(s, /\\Rightarrow|\\iff|aligned|\\q?quad|[Aa]lltså|[Uu]ngefär/, q.id);
+  }
+});
