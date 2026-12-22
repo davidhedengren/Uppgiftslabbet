@@ -2368,4 +2368,28 @@ Uppgiftstexterna och svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `potensregler` 2.1781–2.1805.
+Nästa: `potensregler` 2.1781–2.1805, se nedan.
+
+## `potensregler`, sista delen: 2.681 och 2.1781–2.1805
+
+Den här delen omfattar 9 uppgifter (`tools/bygg-fas5-ma2-potensregler-c-2026-12-22.py`).
+
+Vad som var fel:
+- Facit hade rubriker, men också aligned, \quad och ⇒.
+- Flera rader hade mer än en räkning.
+- 2.1803 hade rubriken ”Kontroll: …”.
+- 2.681 hade två lagar i samma steg och den sista kvarvarande allmänna ledtråden.
+
+Vad som ändrades:
+- Varje rad har nu en räkning.
+- Rubrikerna säger vad som jämförs.
+- 2.681 har fått en egen ledtråd.
+
+Uppgiftstexterna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Området är klart: 34 av 75 uppgifter är omskrivna. Ett områdestest låser rubrikerna, kravet på inga ⇒ och inga aligned, och att
+ledtråden ”Försök först skriva om …” inte kommer tillbaka.
+
+Nästa: `potensekvationer`.

@@ -1514,3 +1514,17 @@ test('potensregler (2.682–2.691): nivå 4–5 med tricket i rubriken och egna 
   for (const x of ['2.686', '2.691']) assert.match(id(x).s, /Dela det/, x);
   assert.match(id('2.689').s, /Multiplicera de två sambanden/);
 });
+
+test('potensregler (2.1781–2.1805) och hela området: en räkning per rad, inga ⇒ och aligned', () => {
+  for (const x of ['2.681', '2.1781', '2.1791', '2.1797', '2.1800', '2.1801', '2.1802', '2.1803', '2.1805']) {
+    assert.match(id(x).s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+  }
+  const omr = bank.filter((q) => q.omr === 'potensregler');
+  assert.equal(omr.length, 75);
+  for (const q of omr) {
+    const s = q.s + (q.spelDelar || []).map((d) => d.s || '').join('');
+    assert.match(q.s, /facit-rubrik/, q.id);
+    assert.doesNotMatch(s, /\\Rightarrow|\\iff|aligned|\\q?quad|[Aa]lltså|ungefär|Försök först skriva om/, q.id);
+    assert.doesNotMatch(q.ledtrad || '', /Försök först skriva om/, q.id);
+  }
+});
