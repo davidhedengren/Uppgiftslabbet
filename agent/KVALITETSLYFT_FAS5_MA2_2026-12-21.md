@@ -3610,4 +3610,19 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `bevis_likformighet` 3.686–3.2171.
+Nästa: `bevis_likformighet` 3.686–3.2171, se nedan.
+
+## `bevis_likformighet`, sista delen: 3.686–3.2173
+
+Den här delen omfattar 27 uppgifter (`tools/bygg-fas5-ma2-bevis-likformighet-d-2026-12-22.py`). Därmed är området klart: 72 av 76 uppgifter är omskrivna, och 2 var redan bra.
+
+- Nivå 1-uppgifterna 3.686–3.697 var lösa stycken med \quad-rader, och svaret var bara ”Ja.” eller ”Nej.” Nu är de steglistor, och svarsraden har det rätta alternativets text.
+- 3.2082–3.2173 hade rubriker utan matematik, till exempel ”Lös”, ”Längdskala” och ”Kommentar”, och ⇒-kedjor. Nu visar rubrikerna vinklarna, kvoterna eller sambandet, och varje räkning står på en egen rad.
+- 3.2083 och 3.2084 löser ut höjden och kateten ur likformigheten, utan att namnge någon sats.
+- I Noahs citat i 3.2088 och i en alternativkommentar har ”alltså” strukits.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `kordasatsen_biskarningssatsen`.

@@ -2465,3 +2465,19 @@ test('bevis_likformighet (3.438–3.487): A-bevisen som steglistor med slutsatse
   assert.doesNotMatch(id('3.445').t, /Alltså/);
   assert.equal(60 / 16, 3.75);
 });
+
+test('bevis_likformighet (3.686–3.2173): steglistor, svar som alternativtexten och inga ⇒-kedjor', () => {
+  const ids = ['3.686', '3.687', '3.688', '3.689', '3.690', '3.691', '3.692', '3.693', '3.695', '3.696', '3.697', '3.2082',
+    '3.2083', '3.2084', '3.2085', '3.2086', '3.2087', '3.2088', '3.2089', '3.2090', '3.2091', '3.2092', '3.2093', '3.2094',
+    '3.2095', '3.2171', '3.2173'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\q?quad|[Aa]lltså|facit-rubrik">(Lös|Längdskala|Motsvarande sidor|Kommentar)</, x);
+    const ratt = (q.alternativ || []).filter(a => a.ratt);
+    if (ratt.length === 1) assert.ok(q.s.includes(ratt[0].txt), x);
+  }
+  assert.doesNotMatch(JSON.stringify(id('3.2088')), /[Aa]lltså/);
+  assert.equal(12 * 25 / 4 - 12, 63);
+});
