@@ -1158,3 +1158,16 @@ test('rotekvationer (2.1850–2.1869) och hela området: ingen mallrubrik, align
   assert.equal(omr.length, 78);
   for (const q of omr) assert.doesNotMatch(q.s, /\\Rightarrow|\\iff|aligned|gathered|<strong>pq|ungefär/i, q.id);
 });
+
+test('funktionsskrivsatt_rep (2.20–2.209): steg med rubriker, inga ⇒-kedjor eller tomma delfacit', () => {
+  for (const x of ['2.20', '2.60', '2.98', '2.175', '2.176', '2.177', '2.178', '2.179', '2.180', '2.205', '2.206', '2.207', '2.208', '2.209']) {
+    const q = id(x);
+    assert.equal(q.omr, 'funktionsskrivsatt_rep', x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s + q.t + q.ledtrad, /\\Rightarrow|aligned|[Aa]lltså|[Dd]essutom/, x);
+    for (const d of q.spelDelar || []) assert.match(d.s, /facit-rubrik/, x + d.etikett);
+  }
+  assert.equal(id('2.206').spelDelar.length, 2);
+  assert.match(id('2.206').s, /facit-mark">c\)/);
+  assert.match(id('2.60').t, /f\(0\)\\gt0/);
+});

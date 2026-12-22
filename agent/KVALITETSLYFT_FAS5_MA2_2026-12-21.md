@@ -1709,4 +1709,28 @@ För beslut:
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `funktionsskrivsatt_rep`.
+Nästa: `funktionsskrivsatt_rep`, se nedan.
+
+## `funktionsskrivsatt_rep`, första delen: 2.20–2.209
+
+Den här delen omfattar 14 uppgifter (`tools/bygg-fas5-ma2-funktioner-a-2026-12-22.py`). Området har 82 uppgifter,
+och många av dem har delkort.
+
+Vad som var fel:
+- Flera facit var löpande stycken utan rubriker.
+- Andra var en enda rad med ⇒-kedjor.
+- Tre delkort hade bara en svarsrad.
+
+Vad som ändrades:
+- Facit har numrerade steg med rubriker för uppgiften och en räkning per rad.
+- Graferna är avlästa i figurerna (2.20: \(f(x)=x+1\) och \(g(x)=-x+5\); 2.176: brytpunkterna \((-4,2)\),
+  \((-2,0)\), \((1,3)\) och \((4,0)\)).
+- ”dessutom” i 2.60 och ”alltså” i ledtråden till 2.175 är borta.
+- 2.20 har egna ledtrådar i delkorten.
+- 2.206 har tre delar i huvudfacit men bara två delkort, eftersom c är en förklaring.
+
+Svaren är omräknade och oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `funktionsskrivsatt_rep` 2.210–2.399.
