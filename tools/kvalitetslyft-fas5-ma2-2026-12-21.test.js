@@ -3090,3 +3090,18 @@ test('VVS och fastighet (5.90–5.182): steglistor, pq-formeln och regression ut
   assert.match(id('5.101').s, /pq-formeln/);
   assert.doesNotMatch(id('5.95').s, /nivå 2a/);
 });
+
+test('hela Ma2 efter fas 5: inget ”alltså” i facit och kommentar till varje felval', () => {
+  const s = require('fs').readFileSync(require('path').join(__dirname, '..', 'uppgifterma2.js'), 'utf8');
+  const bank = JSON.parse(s.slice(s.indexOf('['), s.lastIndexOf(']') + 1)).filter(q => !q.historisk);
+  for (const q of bank) {
+    const facit = JSON.stringify([q.s, (q.spelDelar || []).map(d => d.s)]);
+    assert.doesNotMatch(facit, /[Aa]lltså/, q.id);
+    for (const k of [q, ...(q.spelDelar || [])]) {
+      for (const a of k.alternativ || []) {
+        if (!a.ratt) assert.ok((a.kommentar || '').trim(), `${q.id}: ${a.txt}`);
+      }
+    }
+  }
+  assert.match(id('5.188').alternativ.find(a => a.txt === 'Hälften.').kommentar, /21 minuter/);
+});

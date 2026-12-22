@@ -4225,4 +4225,26 @@ Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är of
 
 Därmed har alla programområden i kapitel 5 gått igenom fas 5.
 
-Nästa: kontrollera kvarvarande Ma2-områden med tomma rubriker.
+Nästa: kontrollera kvarvarande Ma2-områden med tomma rubriker, se nedan.
+
+## Hela Ma2: kontroll och sista städning (fas 4 och 5)
+
+Hela `uppgifterma2.js` är genomsökt. Alla facit har rubriker, och inga facit har tomma rubriker (”—”). `\Rightarrow` finns
+bara kvar i `sats_bevis`, där implikationspilen är det som tränas.
+
+Städningen (`tools/bygg-fas5-ma2-stadning-2026-12-22.py`) ändrar 28 uppgifter:
+
+- ”Alltså” i 26 facit är ersatt, valt för hand efter sammanhanget: ”det vill säga”, ”så”, ”därför” eller ingenting.
+- Felvalen i 5.185 och 5.188 har fått kommentarer med uträkning. Nu har varje felval i Ma2 en kommentar.
+- Ma2 hade 214 korta kommentarer. De är specifika (”Det är en tangent.”) och står kvar.
+
+`felrapporter-2026-12-08-1817.test.js` godtar nu ”det vill säga” i svarsraden till 2.569. Beslutet att facit svarar med
+uttrycket gäller fortfarande.
+
+Kontroller:
+
+- KG 0 fel.
+- Validatorn har två anmärkningar färre (167 → 165).
+- Ma2-sviten är oförändrad.
+
+Nästa: Ma2 är klar i fas 4 och 5. Öppna beslut: dubbletterna 2.38/2.251 och 2.475/2.722 i `rotekvationer`.

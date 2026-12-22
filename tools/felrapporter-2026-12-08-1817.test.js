@@ -20,7 +20,7 @@ test('Ma2 2.569: uttrycket godtas med och utan A= och cm², facit svarar med utt
   assert.strictEqual(q.svarFormat, 'uttryck');
   assert.strictEqual(q.svarEnhet, 'cm²');
   assert.match(q.t, /Teckna ett uttryck för rektangelns area\./);
-  assert.match(q.s, /Arean är \\\(x\(x\+3\)\\\) cm², alltså \\\(x\^2\+3x\\\) cm²/);
+  assert.match(q.s, /Arean är \\\(x\(x\+3\)\\\) cm², (?:alltså|det vill säga) \\\(x\^2\+3x\\\) cm²/);
   assert.doesNotMatch(q.s, /facit-svar[^]*A=/);
 });
 
