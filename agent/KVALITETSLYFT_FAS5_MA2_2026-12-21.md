@@ -3040,4 +3040,26 @@ Regressionerna är kontrollräknade och svaren oförändrade:
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och utdata från `ma2-geogebra-regression` är densamma som före ändringen.
 
-Nästa: `regressionsanalys_olika_modeller` 2.1934–2.1965.
+Nästa: `regressionsanalys_olika_modeller` 2.1934–2.1965, se nedan.
+
+## `regressionsanalys_olika_modeller`, femte delen: 2.1934–2.1965, och 2.769 b
+
+Den här delen omfattar 13 uppgifter (`tools/bygg-fas5-ma2-regression-modeller-e-2026-12-22.py`).
+
+Påfyllnaden hade redan stegfacit och rättas riktat:
+- aligned, ⇒ och quad är delade till en räkning per rad
+- i 2.1954 och 2.1961 står modellen och \(R^2\) på var sin rad
+- rubrikerna ”Kontroll”, ”Tolkning” och ”Rimlighet” säger nu vad som prövas
+- ledtrådarna har matematiken i matematikläge
+
+2.1965 är omskriven. Symmetrilinjen kom förut från \(x=-\frac{b}{2a}\), som kursen inte använder. Nu kommer den från normalformen \(x^2-4{,}4x-7{,}2=0\) som \(-\frac{p}{2}\), och landningen löses med pq-formeln.
+
+I förra omgången fick 2.769 b av misstag \(-\frac{b}{2a}\). Den är rättad i D-skriptet, som har byggts om från banken före D-leveransen. 2.769 b använder nu `Extrempunkt` i GeoGebra och kontrollerar med \(-\frac{p}{2}\) efter utbrytning.
+
+Alla svar är kontrollräknade och oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och utdata från `ma2-geogebra-regression` och `matematik-kommunikation` är densamma som före ändringen.
+
+Området är klart: alla 87 uppgifter har stegfacit utan aligned, ⇒, ⇔ och ”extrapolera”. Ett områdestest kontrollerar det.
+
+Nästa: nästa Ma2c-område med flest uppgifter som behöver arbete.

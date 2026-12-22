@@ -56,10 +56,12 @@ def u_2_769(g):
             p(r'Skriv trycken i kolumn A och livslängderna i kolumn B i GeoGebras kalkylblad. Markera dem, högerklicka och '
               r'välj <strong>Skapa</strong> och <strong>Lista med punkter</strong>. Skriv sedan '
               r'<code>RegPoly(lista1, 2)</code>.'), mt(r'y\approx-9{,}37x^2+4633x-443\,200'))]
-    b = [li(r'Största värdet på symmetrilinjen: \(x=-\frac{b}{2a}\)', mt(r'x=-\frac{4633}{2\cdot(-9{,}37)}'),
-            mt(r'x\approx247'),
-            p('Det stämmer med tabellen, där livslängden är störst vid 241 kPa. I GeoGebra ger <code>Extrempunkt</code> '
-              'samma tryck.'))]
+    b = [li(r'Största värdet i GeoGebra: <code>Extrempunkt</code>',
+            p(r'Om regressionskurvan heter \(f\) ger <code>Extrempunkt(f)</code> toppen vid \(x\approx247\). Det stämmer '
+              r'med tabellen, där livslängden är störst vid 241 kPa.')),
+         li(r'Kontroll med symmetrilinjen \(x=-\frac{p}{2}\)',
+            p(r'Bryt ut \(-9{,}37\).'), mt(r'y\approx-9{,}37\,(x^2-494{,}4x+47\,300)'), p(r'Då är \(p=-494{,}4\).'),
+            mt(r'x=-\frac{-494{,}4}{2}'), mt(r'x\approx247'))]
     ut = delf(g, (a, r'\(y\approx-9{,}37x^2+4633x-443\,200\).'), (b, 'Cirka 247 kPa.'))
     ut['ledtrad'] = p('Gör en andragradsregression i GeoGebra. Största värdet för en andragradsfunktion finns på '
                       'symmetrilinjen.')

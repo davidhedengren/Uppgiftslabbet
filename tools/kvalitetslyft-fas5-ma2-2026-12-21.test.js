@@ -1966,3 +1966,20 @@ test('regressionsanalys_olika_modeller (2.769–2.907): stegfacit, inget extrapo
   assert.equal(id('2.769').geogebra, true);
   assert.match(id('2.773').s, /geogebra-kalkylblad-perspektiv\.png/);
 });
+
+test('regressionsanalys_olika_modeller (2.1934–2.1965): en räkning per rad, ingen -b/(2a), området klart', () => {
+  for (const x of ['2.1934', '2.1935', '2.1940', '2.1950', '2.1951', '2.1954', '2.1955', '2.1957', '2.1958', '2.1960', '2.1961',
+    '2.1962', '2.1965']) {
+    const q = id(x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /aligned|\\q?quad|\\Rightarrow|facit-rubrik">(Kontroll|Tolkning|Rimlighet)</, x);
+  }
+  for (const x of ['2.769', '2.1965']) assert.doesNotMatch(id(x).s, /frac\{b\}\{2a\}|2a\)/, x);
+  assert.match(id('2.1965').s, /x\^2-4\{,\}4x-7\{,\}2=0/);
+  const omr = bank.filter((q) => q.omr === 'regressionsanalys_olika_modeller');
+  assert.equal(omr.length, 87);
+  for (const q of omr) {
+    assert.match(q.s, /facit-steglista/, q.id);
+    assert.doesNotMatch(q.s, /aligned|\\Rightarrow|\\Leftrightarrow|[Ee]xtrapol/, q.id);
+  }
+});
