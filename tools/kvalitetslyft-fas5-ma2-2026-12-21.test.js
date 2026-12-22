@@ -3124,3 +3124,11 @@ test('fas 4: korrelation och regression har egna ledtrådar', () => {
   for (const l of led) assert.doesNotMatch(l, /Tecknet på \\\(r\\\) ger riktningen|visa statistiken med Σx|Utgå från modellens lutning|Skilj mellan vad modellen säger/);
   for (const x of ['4.131', '4.136', '4.138']) for (const d of id(x).spelDelar) assert.match(d.ledtrad || '', /<p>.+<\/p>/, x);
 });
+
+test('fas 4: normalfördelning, areor och mittpunkter har egna ledtrådar', () => {
+  const ids = '5.44 4.19 4.37 4.69 4.2045 4.38 4.176 4.216 4.45 4.53 4.57 4.58 4.95 4.116 4.66 4.80 4.94 4.99 4.105 4.115 4.122 4.70 4.81 4.110 4.117 4.124 4.89 4.100 4.123 4.151 4.152 4.154 4.155 4.178 4.181 4.184 5.17 5.38 5.48 5.53 5.33 5.34 5.45 5.50 5.116 5.148 5.166'.split(' ');
+  const led = ids.map((x) => id(x).ledtrad);
+  assert.equal(new Set(led).size, ids.length);
+  for (const l of led) assert.doesNotMatch(l, /Markera först gränserna|Kontrollera om frågan gäl|I Sannolikhetskalkylatorn: välj Normal|formelbladets normalfördelningsfigur/);
+  for (const x of ['4.45', '4.57', '4.95', '4.116', '4.66', '4.117', '4.151', '5.17', '5.53']) for (const d of id(x).spelDelar) assert.match(d.ledtrad || '', /<p>.+<\/p>/, x);
+});

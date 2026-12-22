@@ -4281,4 +4281,15 @@ exempel tecknet, hur tätt punkterna ligger eller var r står i GeoGebra, utan a
 
 Kontroller: KG 0 fel, Ma2-sviten oförändrad, validatorn 163.
 
-Nästa: egna ledtrådar i normalfördelningen och geometrin (93 uppgifter kvar). Öppna beslut: dubbletterna 2.38/2.251 och 2.475/2.722 i `rotekvationer`.
+Nästa: egna ledtrådar i normalfördelningen och geometrin, se nedan.
+
+## Fas 4: egna ledtrådar, runda 2 (normalfördelning)
+
+Runda 2 omfattar 47 uppgifter i `normalfordelat_material`, `normalfordelning_digitala_verktyg` och programområdena, bland annat
+areauppgifterna och mittpunkterna i vård och omsorg. Den gamla ledtråden ”Markera först gränserna som antal standardavvikelser …”
+stod på sju uppgifter. Nu nämner varje ledtråd uppgiftens egna gränser och vilken area som söks (vänster, höger eller
+intervall), men inte svaret. 19 delkort i nio uppgifter ärvde huvudledtråden och har fått en egen ledtråd per del.
+
+Kontroller: KG 0 fel, Ma2-sviten oförändrad, validatorn 163.
+
+Nästa: egna ledtrådar i geometrin och ekvationssystemen (46 uppgifter kvar). Öppna beslut: dubbletterna 2.38/2.251 och 2.475/2.722 i `rotekvationer`.
