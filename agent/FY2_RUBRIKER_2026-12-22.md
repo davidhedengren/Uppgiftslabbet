@@ -44,6 +44,8 @@ Kvalitetslyftet fas 5, påbörjat 2026-12-22 (Claude Code). 1 471 av 1 928 facit
 | Atomstruktur (`atomstruktur`) | 32 | 2026-12-22 |
 | Stjärnors färg och ljusstyrka (`farg_ljusstyrka`) | 43 | 2026-12-22 |
 | Exoplaneter (`exoplaneter`) | 27 | 2026-12-22 |
+| Stjärnornas utveckling (`stjarnornas_utveckling`) | 27 | 2026-12-22 |
+| Kosmologi (`kosmologi`) | 28 | 2026-12-22 |
 
 ## Ronder
 
@@ -164,6 +166,13 @@ Kvalitetslyftet fas 5, påbörjat 2026-12-22 (Claude Code). 1 471 av 1 928 facit
 - 5.327 hade samma ljusminskning som 5.4 och har fått 0,81 % och 1,2 solradier.
 - Likhetskontrollen räknar nu även ut \(\lg\).
 
+### Rond 16, 2026-12-22
+
+- Allmänna ledtrådar om HR-diagram och rödförskjutning är ersatta med en fråga om just den uppgiften.
+- 5.335 hade samma tal som 5.11 och har fått 9 100 km/s. 5.316 var 5.58 baklänges och har fått 90 Mpc.
+- 5.376 räknade med solens temperatur 5 778 K. Nu används 5 772 K som i de andra uppgifterna.
+- Rubriken "Fysikalisk idé" är borta.
+
 ## Kvar att göra
 
-- 146 facit utan rubriker.
+- 85 facit utan rubriker.
