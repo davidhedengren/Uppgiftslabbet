@@ -1326,3 +1326,16 @@ test('andragradsfunktion_graf (2.244–2.313): avläsning i steg, inga mallmenin
   }
   assert.match(id('2.308').ledtrad, /\\\(y\\\)-axeln/);
 });
+
+test('andragradsfunktion_graf (2.506–2.759 och 6.03): steg med rubriker, pq i 2.759', () => {
+  for (const x of ['2.506', '2.507', '2.540', '2.568', '2.571', '2.694', '2.734', '2.740', '2.759', '6.03']) {
+    const q = id(x);
+    assert.equal(q.omr, 'andragradsfunktion_graf', x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s + q.ledtrad, /\\Leftrightarrow|\\Rightarrow|aligned|[Aa]lltså| x-axeln| x²/, x);
+    assert.doesNotMatch(q.s, /Läs först av/, x);
+  }
+  assert.match(id('2.759').s, /k=3\\pm2/);
+  assert.match(id('2.734').s, /x\^2-2x\+2m-12=0/);
+});

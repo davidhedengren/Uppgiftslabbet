@@ -2002,4 +2002,30 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `andragradsfunktion_graf` 2.506–2.759 och 6.03.
+Nästa: `andragradsfunktion_graf` 2.506–2.759 och 6.03, se nedan.
+
+## `andragradsfunktion_graf`, tredje delen: 2.506–2.759 och 6.03
+
+Den här delen omfattar 10 uppgifter (`tools/bygg-fas5-ma2-andragradsfunktion-graf-c-2026-12-22.py`).
+
+Vad som var fel:
+- Facit var stycken eller mallmeningar.
+- Det fanns \(\Leftrightarrow\) och ”alltså”.
+- ”x-axeln” och ”a = −2” stod som vanlig text.
+- 6.03 saknade steglista.
+
+Vad som ändrades:
+- Facit har nu steg med rubriker och en räkning per rad.
+- 2.759 löses med pq-formeln.
+- 2.740 förklarar varför symmetrilinjen kan bestämmas utan konstanten.
+- 2.506, 2.540 och 2.694 har ledtrådar i matematikläge.
+
+Graferna är kontrollerade:
+- 2.506 och 2.507 mot kurvornas koordinater.
+- 2.540, 2.571 och 2.694 i skärmbild.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `andragradsfunktion_graf` 2.1390–2.1421.
