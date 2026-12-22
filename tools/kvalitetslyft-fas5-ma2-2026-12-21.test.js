@@ -1754,3 +1754,16 @@ test('jamfora_exponential_potens (2.1619–2.1645) och hela området: lodräta t
     assert.doesNotMatch(s, /\\Rightarrow|\\Leftrightarrow|\\iff|aligned|gathered|\\q?quad|[Aa]lltså|[Uu]ngefär|[Dd]essutom/, q.id);
   }
 });
+
+test('logaritmbegreppet (2.13–2.500): rubriker för just det talet, ingen gemensam mallrubrik, en räkning per rad', () => {
+  const ids = ['2.13', '2.53', '2.181', '2.182', '2.183', '2.184', '2.185', '2.186', '2.213', '2.214', '2.215', '2.216', '2.262',
+    '2.498', '2.499', '2.500'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'logaritmbegreppet', x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    const s = q.s + q.ledtrad + (q.spelDelar || []).map((d) => d.s + d.ledtrad).join('');
+    assert.doesNotMatch(s, /\\Rightarrow|\\Leftrightarrow|\\iff|\\q?quad|[Aa]lltså|[Uu]ngefär|Tiologaritmen: \\\(\\lg a=b\\\) betyder/, x);
+    for (const d of q.spelDelar || []) assert.match(d.s, /facit-rubrik/, x);
+  }
+});

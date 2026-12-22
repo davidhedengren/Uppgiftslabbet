@@ -2720,4 +2720,25 @@ Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten �
 
 Området är klart: 51 av 73 uppgifter är omskrivna. Ett områdestest kräver en rubrik med matematik i alla 73 och förbjuder ⇒, ⇔, aligned, gathered, \quad, ”alltså”, ”ungefär” och ”dessutom”.
 
-Nästa: `logaritmbegreppet`.
+Nästa: `logaritmbegreppet`, se nedan.
+
+## `logaritmbegreppet`, första delen: 2.13–2.500
+
+Området har 74 uppgifter, och cirka 51 av dem behöver arbete. Den här delen omfattar 16 korta kort på nivå 1–2
+(`tools/bygg-fas5-ma2-logaritmbegreppet-a-2026-12-22.py`).
+
+Före ändringen hade nästan alla samma rubrik, ”Tiologaritmen: \(\lg a=b\) betyder \(10^b=a\)”, och en rad med
+⇒ eller ⇔ och \quad.
+
+Nu gäller:
+- Rubriken säger vad som görs med just det talet, till exempel ”Flytta decimaltecknet fyra steg: \(0{,}0001=10^{-4}\)”.
+- Varje räkning står på en egen rad.
+- Delkorten i 2.183 och 2.213 har fått eget facit och egen ledtråd.
+- 2.214 och 2.498 har fått numrerade steg.
+- Ledtråden i 2.53 har inte längre \iff.
+
+Uppgiftstexterna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `logaritmbegreppet` 2.534–2.764.
