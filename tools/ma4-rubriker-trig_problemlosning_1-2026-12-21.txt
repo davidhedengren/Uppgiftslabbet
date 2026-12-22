@@ -1,0 +1,152 @@
+## 1.24
+? Sätt \(y=\sin x\) och lös ut \(a\). Vilka värden kan \(y\) ha, och hur många vinklar ger varje värde?
+# Skriv om med \(\cos^2x=1-\sin^2x\) och sätt \(y=\sin x\)
+$ y+a=2(1-y^2)
+$ a=2-y-2y^2,\qquad-1\le y\le1
+# Undersök andragradsfunktionen \(h(y)=2-y-2y^2\)
+$ h\left(-\frac14\right)=2+\frac14-\frac18=\frac{17}{8}
+$ h(-1)=1\qquad h(1)=-1
+Det största värdet är \(\frac{17}{8}\) och det minsta är \(-1\).
+# Räkna vinklar för varje värde på \(y\)
+Varje \(y\) mellan \(-1\) och 1 ger två vinklar, men \(y=1\) och \(y=-1\) ger bara en vinkel var.
+Figuren visar \(y=2\cos^2x-\sin x\) och linjerna \(y=a\) för \(a=\frac{17}{8}\), \(a=1\) och \(a=-1\).
+[G 1.24]
+## 1.32
+? Skriv om \(\sin2x\) och faktorisera. Hur många nya lösningar kan den andra faktorn ge?
+# Dubbla vinkeln: \(\sin2x=2\sin x\cos x\)
+$ 2\sin x\cos x-a\sin x=0
+$ \sin x(2\cos x-a)=0
+# Första faktorn: \(\sin x=0\)
+$ x=0^\circ\quad\text{eller}\quad x=180^\circ
+# Andra faktorn: \(\cos x=\frac a2\)
+Den ger två nya lösningar när \(-1\lt\frac a2\lt1\), alltså när \(-2\lt a\lt2\). För \(a=2\) och \(a=-2\) blir lösningen \(0^\circ\) respektive \(180^\circ\), som redan är med.
+## 1.89
+? Lös ut \(\sin2x\). Vilka värden kan sinus ha? Hur många varv går vinkeln \(2x\)?
+# Lös ut \(\sin2x\)
+$ \sin2x=\frac1B,\qquad B\ne0
+När \(B=0\) är vänsterledet 0, så ekvationen saknar lösning.
+# Jämför \(\frac1B\) med sinuskurvans värden
+När \(x\) går från \(0^\circ\) till \(360^\circ\) går \(2x\) två varv.
+<table><tbody><tr><th>Värde på \(B\)</th><th>Per varv</th><th>Lösningar</th></tr><tr><td>\(|B|\lt1\)</td><td>0</td><td>0</td></tr><tr><td>\(|B|=1\)</td><td>1</td><td>2</td></tr><tr><td>\(|B|\gt1\)</td><td>2</td><td>4</td></tr></tbody></table>
+## 1.546
+? När rör den vågräta linjen \(y=a\) sinuskurvan i bara en punkt?
+# Jämför sinuskurvan med linjen \(y=a\)
+Linjen skär kurvan två gånger per varv när \(-1\lt a\lt1\). I största och minsta värdet nuddar den kurvan en gång.
+[G 1.546]
+## 1.94
+? Lös ut \(\sin3x\). Vilka värden kan sinus ha? Hur många varv går vinkeln \(3x\)?
+# Lös ut \(\sin3x\)
+$ \sin3x=\frac5B,\qquad B\ne0
+När \(B=0\) är vänsterledet 0, så ekvationen saknar lösning.
+# Jämför \(\frac5B\) med sinuskurvans värden
+När \(x\) går från \(0^\circ\) till \(360^\circ\) går \(3x\) tre varv.
+<table><tbody><tr><th>Värde på \(B\)</th><th>Per varv</th><th>Lösningar</th></tr><tr><td>\(|B|\lt5\)</td><td>0</td><td>0</td></tr><tr><td>\(|B|=5\)</td><td>1</td><td>3</td></tr><tr><td>\(|B|\gt5\)</td><td>2</td><td>6</td></tr></tbody></table>
+= 0 lösningar om \(|B|\lt5\), 3 om \(|B|=5\) och 6 om \(|B|\gt5\).
+## 1.208
+? Lös ut \(\sin x\). Vilka värden kan sinus ha?
+# Lös ut \(\sin x\)
+$ \sin x=\frac1a,\qquad a\ne0
+När \(a=0\) är vänsterledet 0, så ekvationen saknar lösning.
+# Jämför \(\frac1a\) med sinuskurvans värden
+<table><tbody><tr><th>Värde på \(a\)</th><th>Högerledet \(\frac1a\)</th><th>Lösningar</th></tr><tr><td>\(|a|\lt1\)</td><td>utanför \(-1\) till 1</td><td>0</td></tr><tr><td>\(|a|=1\)</td><td>\(-1\) eller 1</td><td>1</td></tr><tr><td>\(|a|\gt1\)</td><td>mellan \(-1\) och 1</td><td>2</td></tr></tbody></table>
+## 1.278
+? Mellan vilka värden varierar \(3\cos x\)? När nuddar linjen \(y=a\) kurvan bara en gång?
+# Cosinus varierar mellan \(-1\) och 1
+$ -3\le3\cos x\le3
+# Jämför kurvan \(y=3\cos x\) med linjen \(y=a\)
+Linjen skär kurvan två gånger när \(-3\lt a\lt3\).
+$ a=3:\quad\cos x=1\quad\Rightarrow\quad x=0^\circ
+$ a=-3:\quad\cos x=-1\quad\Rightarrow\quad x=180^\circ
+\(x=360^\circ\) ingår inte i intervallet.
+= \(a=-3\) eller \(a=3\).
+## 1.547
+? Tänk dig cosinuskurvan för ett varv och flytta en vågrät linje uppåt och nedåt.
+# Jämför cosinuskurvan med linjen \(y=k\)
+Linjen skär kurvan två gånger när den ligger mellan minsta värdet \(-1\) och största värdet 1. För \(k=1\) och \(k=-1\) finns bara en lösning, och utanför finns ingen.
+= \(-1\lt k\lt1\).
+## 1.401
+? Rita linjen \(y=a\) tillsammans med sinuskurvan för ett varv. När skär linjen kurvan två gånger?
+# Jämför sinuskurvan med linjen \(y=a\)
+Linjen skär kurvan två gånger när den ligger mellan minsta värdet \(-1\) och största värdet 1. För \(a=1\) och \(a=-1\) finns bara en lösning.
+= \(-1\lt a\lt1\).
+## 1.403
+? Lös ut \(\sin x\). Hur många gånger når sinuskurvan den höjden under ett varv?
+# Lös ut \(\sin x\)
+$ \sin x=\frac23
+# Räkna lösningar under ett varv
+\(\frac23\) ligger mellan \(-1\) och 1. Linjen \(y=\frac23\) skär därför sinuskurvan två gånger.
+= 2 lösningar.
+## 1.404
+? Dra roten ur båda leden. Hur många lösningar ger varje tecken?
+# Dra roten ur båda leden
+$ \sin x=0,5\quad\text{eller}\quad\sin x=-0,5
+# Räkna lösningar under ett varv
+Varje ekvation har två lösningar.
+[G 1.404]
+= 4 lösningar.
+## 1.548
+? Hur många varv går vinkeln \(2x\) när \(x\) går ett varv? Hur många gånger per varv måste linjen träffa kurvan?
+# Räkna varv för vinkeln \(2x\)
+När \(x\) går från \(0^\circ\) till \(360^\circ\) går \(2x\) två varv. Två lösningar totalt betyder en lösning per varv.
+# Sinus antar ett värde en gång per varv bara i största och minsta värdet
+$ a=1\quad\text{eller}\quad a=-1
+## 1.632
+? Mellan vilka värden varierar \(3\sin x+1\)?
+# Sinus varierar mellan \(-1\) och 1
+$ -1\le\sin x\le1
+$ -3\le3\sin x\le3
+$ -2\le3\sin x+1\le4
+Ekvationen har lösningar när \(k\) ligger i funktionens värdemängd.
+= Det minsta värdet är \(k=-2\) och det största är \(k=4\).
+## 1.633
+? Rita \(y=\sin(2x)\) i intervallet. Vilken vågrät linje skär grafen exakt tre gånger? Glöm inte ändpunkterna.
+# Räkna varv för vinkeln \(2x\)
+När \(x\) går från \(0^\circ\) till \(180^\circ\) går \(2x\) från \(0^\circ\) till \(360^\circ\). Det är ett helt varv med båda ändpunkterna.
+# Räkna lösningar för olika \(k\)
+<table><tbody><tr><th>Värde på \(k\)</th><th>Lösningar</th></tr><tr><td>\(k=1\) eller \(k=-1\)</td><td>1</td></tr><tr><td>\(0\lt|k|\lt1\)</td><td>2</td></tr><tr><td>\(k=0\)</td><td>3</td></tr></tbody></table>
+När \(k=0\) är lösningarna \(0^\circ\), \(90^\circ\) och \(180^\circ\).
+[G 1.633]
+= \(k=0\).
+## 1.687
+? Vilken faktor i formeln beror på vinkeln? När är den som störst?
+# Kastlängden är störst när \(\sin2\theta\) är störst
+$ \sin2\theta=1
+$ 2\theta=90^\circ
+$ \theta=45^\circ
+## 1.688
+? Kan du dela båda leden med \(\cos x\)? Vilken ekvation får du då?
+# Dela båda leden med \(\cos x\)
+\(\cos x\) är inte 0 i lösningarna, för då skulle även \(\sin x\) vara 0.
+$ \tan x=1
+# Tangens har perioden \(180^\circ\)
+$ x=45^\circ+n\cdot180^\circ
+$ x=45^\circ\quad\text{eller}\quad x=225^\circ
+## 1.689
+? Använd trigonometriska ettan. Vilket tecken har \(\cos v\) när \(v\) är spetsig?
+# Trigonometriska ettan: \(\sin^2v+\cos^2v=1\)
+$ \cos^2v=1-0,6^2=0,64
+# \(\cos v\) är positiv för en spetsig vinkel
+$ \cos v=\sqrt{0,64}=0,8
+## 1.690
+? Vilken formel finns för \(\sin2v\)? Bestäm först \(\cos v\).
+# Trigonometriska ettan: \(\sin^2v+\cos^2v=1\)
+$ \cos v=\sqrt{1-0,6^2}=0,8
+# Dubbla vinkeln: \(\sin2v=2\sin v\cos v\)
+$ \sin2v=2\cdot0,6\cdot0,8=0,96
+## 1.691
+? Räkna skärningspunkterna i figuren. Hur många finns det per period?
+# Lös ekvationen för ett varv
+$ \sin x=0,5
+$ x=30^\circ\quad\text{eller}\quad x=150^\circ
+# Intervallet innehåller två varv
+$ x=390^\circ\quad\text{eller}\quad x=510^\circ
+## 1.692
+? När passerar gondolen höjden 14 m? Ställ upp en ekvation och lös ut cosinus.
+# Bestäm när höjden är 14 m
+$ 10-8\cos(30^\circ\cdot t)=14
+$ \cos(30^\circ\cdot t)=-0,5
+$ 30^\circ\cdot t=120^\circ\quad\text{eller}\quad30^\circ\cdot t=240^\circ
+$ t=4\quad\text{eller}\quad t=8
+# Beräkna tiden mellan passagerna
+Mellan \(t=4\) och \(t=8\) är gondolen högre än 14 m.
+$ 8-4=4~s

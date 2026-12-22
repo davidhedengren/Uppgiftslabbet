@@ -10,8 +10,9 @@ test('Omgjorda bokstavsuppgifter är flervalskort utan hårdkodade alternativ',(
    assert.equal(t.svarstyp,'alternativ',id);assert.equal(t.rättSvar,null,id);
    assert.equal(t.alternativ.filter(a=>a.ratt).length,1,id);
    assert.doesNotMatch(ren(t.t),/\bSvara\s+[A-H]\s*,|\bB\s*[.:)]\s/,id);
+   const lt=h=>h.replace(/\s*(?:&lt;|\\lt(?![a-z]))\s*/g,'<'); // &lt; och \lt är samma tecken
    const ratt=t.alternativ.find(a=>a.ratt).txt;
-   assert.ok(t.s.includes('Svar:')&&t.s.includes(ratt),`${id}: facit ska nämna "${ratt}"`);
+   assert.ok(t.s.includes('Svar:')&&lt(t.s).includes(lt(ratt)),`${id}: facit ska nämna "${ratt}"`);
   }
  }
 });

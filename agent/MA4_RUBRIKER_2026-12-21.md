@@ -41,6 +41,10 @@ Arbetssättet är detsamma som i [Ma3c](MA3_RUBRIKER_2026-12-21.md).
 | Komplexa tal som vektorer (`komplexa_vektorer`) | 22 | 2026-12-22 |
 | Eulers formel (`eulers_formel`) | 22 | 2026-12-22 |
 | Grafiska metoder (`grafiska_metoder`) | 21 | 2026-12-22 |
+| Förskjutna kurvor (`forskjutna_kurvor`) | 21 | 2026-12-22 |
+| Trigonometrisk problemlösning 1 (`trig_problemlosning_1`) | 20 | 2026-12-22 |
+| Sinus- och cosinuskurvor (`sinus_cosinuskurvor`) | 19 | 2026-12-22 |
+| Tangenskurvan (`tan_kurvan`) | 19 | 2026-12-22 |
 | Multiplikation och division i polär form (`mult_div_polar`) | 35 | 2026-12-22 |
 
 ## Fel och ändringar
@@ -155,6 +159,13 @@ Arbetssättet är detsamma som i [Ma3c](MA3_RUBRIKER_2026-12-21.md).
 - Flera ledtrådar skrev ut svaret eller hela lösningen, till exempel 4.294, 4.314 och 4.34. De ställer nu frågor i stället.
 - 4.419–4.422 hade talen som vanlig text. De är nu satta som matematik.
 - Sex facit har fått en figur: 4.294, 4.507, 4.521, 3.193, 3.462 och 3.463.
+
+### Rond 13, 2026-12-22
+
+- Dubbletter med nya tal: 1.278 (samma som 1.546), 1.94 (som 1.89), 1.608 (som 1.588), 2.611 (samma ekvation som 2.608) och 2.578 (hade \(a=b=2\)).
+- 14 facit har fått en graf. Skissuppgifterna 1.628 och 1.629 hade ingen färdig skiss i facit förut.
+- 1.548 hade en ledtråd om ekvationssystem. Den handlar nu om uppgiften.
+- Facit med flera fall (1.89, 1.94, 1.208 och 1.633) visar nu fallen i en tabell.
 
 ## Kvar att göra
 

@@ -32,6 +32,6 @@ test('Ma4: perioder och argument utan gradintervall säger att svaret ska vara i
   assert.equal(hit(mato2,id).kgInstruktion,'Svara i grader.',id);
  for(const id of ['1.610','1.611','2.691'])
   assert.equal(hit(mato2,id).kgInstruktion,'Ange perioden i grader.',id);
- assert.equal(hit(mato2,'1.608').rättSvar,180);
+ assert.equal(hit(mato2,'1.608').rättSvar,360/5); // sin(5x) sedan 2026-12-22
  assert.doesNotMatch(hit(mato2,'1.608').t,/Svara/); // instruktionen visas bara i Kunskapsgymmet
 });
