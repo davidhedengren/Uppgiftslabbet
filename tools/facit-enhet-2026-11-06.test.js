@@ -43,6 +43,6 @@ test('Ma2 5.01: varje del har rubriker, svarsrad med enhet och inget senare svar
   for (const d of [t, a, b, c]) assert.equal((d.s.match(/<li>/g) || []).length, (d.s.match(/class="facit-rubrik"/g) || []).length);
   assert.match(svar(a.s), /10 Bas-paket/); assert.doesNotMatch(a.s, /y=8|y&=8/);
   assert.match(svar(b.s), /8 Plus-paket/); assert.doesNotMatch(b.s, /x=10|x&=10/);
-  assert.match(c.fraga, /10 Bas-paket och 8 Plus-paket/); assert.match(svar(c.s), /119 000 kr/);
+  assert.match(c.fraga, /10 Bas-paket och 8 Plus-paket/); assert.match(svar(c.s), /119\s000 kr/);
   assert.doesNotMatch(t.ledtrad, /vilken storhet som söks/);
 });

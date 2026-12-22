@@ -4088,4 +4088,19 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
 
-Kapitel 4 (statistik) i Ma2c är därmed klart i fas 5. Nästa: se lägestabellen i `KVALITETSLYFT_2026-12-16.md`.
+Kapitel 4 (statistik) i Ma2c är därmed klart i fas 5. Nästa: kapitel 5, de programspecifika områdena för Ma2a och Ma2b (188 uppgifter), se nedan.
+
+## Kapitel 5, `ekonomiprogrammet` (Ma2b), första delen: 5.01–5.20
+
+20 uppgifter (`tools/bygg-fas5-ma2-ekonomi-a-2026-12-22.py`).
+
+- Nästan alla facit hade tomma rubriker (”—”) och en mening per steg. De har fått steglistor med rubriker som säger vad som görs, formeln utskriven och en räkning per rad.
+- Uppgifter med a), b) och c) har delade facit.
+- Mallledtrådarna ”Identifiera startvärde och förändringsfaktor …” och ”Skilj på riktning, styrka och orsak …” är ersatta med ledtrådar för varje uppgift.
+- Svaren är kontrollräknade: regressionerna och r i 5.07 och 5.15, normalfördelningen i 5.03, 5.12 och 5.17 och skärningarna.
+- Svarsraderna ligger nu inom toleransen: 156 600 kr i 5.08 och 13 order i 5.17 c.
+- `facit-enhet-2026-11-06.test.js` godtar hårt mellanslag i ”119 000 kr”.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `ekonomiprogrammet` 5.21–5.177.

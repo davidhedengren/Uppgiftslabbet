@@ -2956,3 +2956,19 @@ test('tabeller och diagram (4.2061–4.2196): rubriker som säger vad som räkna
     }
   }
 });
+
+test('ekonomiprogrammet (5.01–5.20): steglistor med rubriker i stället för tomma rubriker och mallledtrådar', () => {
+  const ids = ['5.01', '5.02', '5.03', '5.04', '5.05', '5.06', '5.07', '5.08', '5.09', '5.10', '5.11', '5.12', '5.13',
+    '5.14', '5.15', '5.16', '5.17', '5.18', '5.19', '5.20'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, q.alternativ, (q.spelDelar || []).map(d => [d.s, d.ledtrad])]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|aligned|gathered|alltså|[Uu]ngefär|dessutom|\bCa\b/, x);
+    assert.doesNotMatch(q.s, /facit-rubrik">—</, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.ledtrad, /Identifiera startvärde och förändringsfaktor|Skilj på riktning, styrka och orsak/, x);
+  }
+  assert.match(id('5.08').s, /156\s600 kr/);
+  assert.match(id('5.15').s, /1\{,\}129\^x/);
+  assert.equal(id('5.14').alternativ.find(a => a.ratt).txt, 'Butik B');
+});
