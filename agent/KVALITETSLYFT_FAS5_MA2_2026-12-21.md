@@ -4292,4 +4292,18 @@ intervall), men inte svaret. 19 delkort i nio uppgifter ärvde huvudledtråden o
 
 Kontroller: KG 0 fel, Ma2-sviten oförändrad, validatorn 163.
 
-Nästa: egna ledtrådar i geometrin och ekvationssystemen (46 uppgifter kvar). Öppna beslut: dubbletterna 2.38/2.251 och 2.475/2.722 i `rotekvationer`.
+Nästa: egna ledtrådar i geometrin och ekvationssystemen, se nedan.
+
+## Fas 4: egna ledtrådar, runda 3 (geometri, ekvationssystem, koordinater)
+
+Runda 3 omfattar 44 uppgifter med delade ledtrådar: additionsmetoden, speciella ekvationssystem och tillämpningar, yttervinkelsatsen,
+avstånds- och mittpunktsformeln, randvinkelsatsen, kordasatsen, topptriangelsatsen, diagram och räta linjer genom två punkter.
+Ledtrådarna nämner uppgiftens egna tal och vad nästa steg är. Där modellen är det som tränas, till exempel i 3.02, 3.133, 3.155 och
+3.172, ger de inte den färdiga ekvationen.
+
+Nu delas ingen ledtråd i Ma2 av fler än två uppgifter. Ett test kontrollerar det. 52 par av uppgifter delar fortfarande
+ledtråd.
+
+Kontroller: KG 0 fel, Ma2-sviten oförändrad, validatorn 163.
+
+Nästa: paren med samma ledtråd (52). Öppna beslut: dubbletterna 2.38/2.251 och 2.475/2.722 i `rotekvationer`.

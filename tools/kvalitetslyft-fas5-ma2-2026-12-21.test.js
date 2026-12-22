@@ -3132,3 +3132,14 @@ test('fas 4: normalfördelning, areor och mittpunkter har egna ledtrådar', () =
   for (const l of led) assert.doesNotMatch(l, /Markera först gränserna|Kontrollera om frågan gäl|I Sannolikhetskalkylatorn: välj Normal|formelbladets normalfördelningsfigur/);
   for (const x of ['4.45', '4.57', '4.95', '4.116', '4.66', '4.117', '4.151', '5.17', '5.53']) for (const d of id(x).spelDelar) assert.match(d.ledtrad || '', /<p>.+<\/p>/, x);
 });
+
+test('fas 4: ingen ledtråd i Ma2 delas av fler än två uppgifter', () => {
+  const m = new Map();
+  for (const q of bank) {
+    if (q.historisk) continue;
+    const l = (q.ledtrad || '').replace(/<[^>]+>/g, '').trim();
+    m.set(l, (m.get(l) || []).concat(q.id));
+  }
+  const fler = [...m.values()].filter((v) => v.length > 2);
+  assert.deepEqual(fler, []);
+});
