@@ -1183,3 +1183,21 @@ test('funktionsskrivsatt_rep (2.210–2.393): formler i matematikläge och steg 
   }
   assert.match(id('2.383').s, /symmetrisk/);
 });
+
+test('funktionsskrivsatt_rep (2.394–2.407): rubriker, formler i matematikläge och ledtrådar i alla delkort', () => {
+  for (let n = 394; n <= 407; n++) {
+    const x = '2.' + n, q = id(x);
+    assert.equal(q.omr, 'funktionsskrivsatt_rep', x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s + q.t + q.ledtrad, /\\Rightarrow|aligned|[Aa]lltså|[Dd]essutom|vågrät|lodrät/, x);
+    assert.doesNotMatch(q.s + q.ledtrad, /[xy] = −?\d/, x);
+    for (const d of q.spelDelar || []) {
+      assert.match(d.s, /facit-rubrik/, x + d.etikett);
+      assert.ok(d.ledtrad && d.ledtrad.length >= 30, x + d.etikett + ': ledtråd');
+      assert.doesNotMatch(d.ledtrad, /[xy] = −?\d|vågrät|lodrät/, x + d.etikett);
+      assert.doesNotMatch(d.t || '', /[Dd]essutom/, x + d.etikett);
+    }
+  }
+  assert.equal(id('2.395').spelDelar.length, 2);
+  assert.match(id('2.395').s, /facit-mark">c\)/);
+});
