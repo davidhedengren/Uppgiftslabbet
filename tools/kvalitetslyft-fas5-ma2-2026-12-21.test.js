@@ -2989,3 +2989,19 @@ test('ekonomiprogrammet (5.21–5.177): steglistor, pq-formeln och grafisk lösn
   assert.match(id('5.62').spelDelar[3].s, /p\\le100/);
   assert.match(id('5.22').s, /50\\pm5/);
 });
+
+test('samhällsvetenskapsprogrammet (5.103–5.128): steglistor, inga förbjudna begrepp i ledtrådarna', () => {
+  const ids = ['5.103', '5.104', '5.105', '5.106', '5.107', '5.108', '5.109', '5.110', '5.111', '5.113', '5.115', '5.116',
+    '5.117', '5.118', '5.119', '5.120', '5.121', '5.122', '5.123', '5.124', '5.125', '5.126', '5.127', '5.128'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, q.alternativ, (q.spelDelar || []).map(d => [d.s, d.ledtrad])]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|aligned|gathered|alltså|[Uu]ngefär|dessutom|\bCa\b|extrapol|interpol/, x);
+    assert.doesNotMatch(q.s, /facit-rubrik">—</, x);
+    if (x !== '5.128') assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    if (q.alternativ) assert.ok(q.alternativ.filter(a => a.ratt).some(a => q.s.includes('<strong>Svar:</strong> ' + a.txt)), x);
+  }
+  assert.doesNotMatch(id('5.126').ledtrad, /2a/);
+  assert.doesNotMatch(id('5.122').t, /qquad/);
+  assert.match(id('5.117').s, /6\\pm\\sqrt6/);
+});

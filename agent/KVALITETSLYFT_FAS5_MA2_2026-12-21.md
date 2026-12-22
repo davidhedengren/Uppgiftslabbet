@@ -4120,4 +4120,20 @@ Svaren är kontrollräknade och oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
 
-Nästa: `samhallsvetenskapsprogrammet` (48).
+Nästa: `samhallsvetenskapsprogrammet` (42 kvar att granska), se nedan.
+
+## `samhallsvetenskapsprogrammet` (Ma2b), första delen: 5.103–5.128
+
+24 uppgifter (`tools/bygg-fas5-ma2-samhalle-a-2026-12-22.py`).
+
+- Facit med tomma rubriker har fått steglistor.
+- Ekvationssystemen löses med additionsmetoden och rubriker som visar villkoren.
+- Olikheten i 5.117 löses med pq-formeln, och regressionerna i 5.108 och 5.111 görs i GeoGebra.
+- Ledtråden i 5.105 hade ordet ”extrapolation” och den i 5.126 formeln −b/(2a). Båda är bytta.
+- Uppgiftstexten i 5.122 har inte längre \qquad.
+
+Svaren är kontrollräknade och oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `samhallsvetenskapsprogrammet` 5.129–5.188.
