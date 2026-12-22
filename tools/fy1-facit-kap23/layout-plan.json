@@ -382,8 +382,8 @@
   },
   {
     "id": "3.397",
-    "old": "s=6{,}0\\cdot1{,}30-\\frac{9{,}82\\cdot1{,}30^2}{2}\\approx-0{,}5\\ \\mathrm m",
-    "new": "\\begin{aligned}s&=6{,}0\\cdot1{,}30-\\frac{9{,}82\\cdot1{,}30^2}{2}\\\\&\\approx-0{,}5\\ \\mathrm m\\end{aligned}"
+    "old": "s=6{,}0\\cdot1{,}30-\\frac{9{,}82\\cdot1{,}30^2}{2}\\approx-0{,}50\\ \\mathrm m",
+    "new": "\\begin{aligned}s&=6{,}0\\cdot1{,}30-\\frac{9{,}82\\cdot1{,}30^2}{2}\\\\&\\approx-0{,}50\\ \\mathrm m\\end{aligned}"
   },
   {
     "id": "3.399",
