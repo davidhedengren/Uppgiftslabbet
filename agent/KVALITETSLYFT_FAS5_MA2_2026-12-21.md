@@ -1616,4 +1616,32 @@ skriven enligt mallen.
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och områdets test
 från 2026-12-09 går igenom.
 
-Nästa: `rotekvationer`.
+Nästa: `rotekvationer`, se nedan.
+
+## `rotekvationer`, första delen: 2.18–2.516
+
+Området har 78 uppgifter. Den här delen omfattar 19 av dem: 2.18, 2.29, 2.38, 2.59, 2.70, 2.78, 2.97, 2.111,
+2.118, 2.251, 2.268, 2.283, 2.472, 2.473, 2.474, 2.475, 2.476, 2.515 och 2.516. Byggskript:
+`tools/bygg-fas5-ma2-rotekvationer-a-2026-12-22.py`. Svaren är omräknade och oförändrade.
+
+Vad som var fel:
+- Tretton facit var löpande stycken med ⇒ och ”alltså”.
+- Prövningen stod som ”båda värdena uppfyller ursprungsekvationen” utan siffror.
+- 2.515 hoppade över räkningen.
+- 2.29 påstod den andra roten \(1-3a\) utan motivering.
+
+Vad som ändrades:
+- Villkor, kvadrering, lösning och prövning står i egna steg, och prövningen visas med siffror för varje rot.
+- Metoderna varierar: 2.97 och 2.473 bryter ut \(x\), 2.476 använder kvadratrotsmetoden och 2.29 rötternas
+  summa.
+- Ledtrådarna i 2.29, 2.118, 2.475, 2.515 och 2.516 är förtydligade.
+
+För beslut: 2.38 och 2.251 är exakt samma uppgift (\(\sqrt{x+5}=x-1\)). De fick olika facit, men en av dem bör
+få nya tal eller tas bort. Båda ingår i `ma2-pq-runda2-2026-11-04`.
+
+Kontroller:
+- KG 0 fel (21 kort).
+- De breda raderna i 2.515 är delade.
+- Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `rotekvationer` 2.604–6.13.

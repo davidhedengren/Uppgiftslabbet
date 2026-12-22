@@ -1104,3 +1104,17 @@ test('andragradsekvationer_tillampningar (2.1758–2.1773) och hela området: in
   assert.equal(omr.length, 75);
   for (const q of omr) assert.doesNotMatch(q.s, /\\Rightarrow|aligned|<strong>pq|ungefär/, q.id);
 });
+
+test('rotekvationer (2.18–2.516): villkor, kvadrering och prövning i egna steg', () => {
+  const ids = ['2.18', '2.29', '2.38', '2.59', '2.70', '2.78', '2.97', '2.111', '2.118', '2.251', '2.268', '2.283',
+    '2.472', '2.473', '2.474', '2.475', '2.476', '2.515', '2.516'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'rotekvationer', x);
+    assert.ok((q.s.match(/facit-rubrik/g) || []).length >= 3, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\quad|aligned|alltså|Beräkna båda rötterna|Efter förenkling/, x);
+  }
+  for (const x of ['2.29', '2.59', '2.111', '2.118', '2.475', '2.515', '2.516']) assert.match(id(x).ledtrad, /\\\(/, x);
+  assert.match(id('2.29').s, /Rötternas summa/);
+  assert.match(id('2.515').s, /PB=3x-13/);
+});
