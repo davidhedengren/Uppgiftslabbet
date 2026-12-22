@@ -36,7 +36,7 @@ fy1 3.25 1681a9eb12 | Diagram med t (s) från 0 till 14 på den vågräta axeln 
 fy1 3.26 86a1c00ae5 | Diagram med t (s) från 0 till 6 på den vågräta axeln och v (m/s) från 0 till 12 på den lodräta. Grafen är en rät linje från (0; 0) till (6; 12).
 fy1 3.27 af12fb2fe1 | Ballong som stiger med farten 5,0 m/s. En sandsäck har lossnat under ballongen, 80 m över marken.
 fy1 3.29 b0e381dce8 | Tåg på ett rakt spår mellan station A och station B. Avståndet är 2,4 km. Tåget accelererar, håller konstant fart 24 m/s och bromsar till sist.
-fy1 3.31 2b81edd176 | Diagram med t (s) från 0 till 16 på den vågräta axeln och v (m/s) från 0 till 8 på den lodräta. Graf A är en rät linje från (0; 4) till (16; 4). Graf B är en rät linje från (0; 0) till (16; 8).
+fy1 3.31 93c181bedf | Diagram med t (s) från 0 till 16 på den vågräta axeln och v (m/s) från 0 till 8 på den lodräta. Graf A är en rät linje från (0; 4) till (16; 4). Graf B är en rät linje från (0; 0) till (16; 8).
 fy1 3.242 2398dd3fff | Diagram med t (s) från 0 till 6 på den vågräta axeln och x (m) från 0 till 25 på den lodräta. Grafen är en rät linje från (0; 4) till (6; 25).
 fy1 3.32 63f530882c | Diagram med t (s) från 0 till 20 på den vågräta axeln och v (m/s) från 0 till 8 på den lodräta. Grafen består av raka delar mellan punkterna (0; 0), (6; 8), (16; 8) och (20; 0).
 fy1 3.33 0f154be23c | Diagram med t (s) från 0 till 20 på den vågräta axeln och v (m/s) från 0 till 4 på den lodräta. Grafen består av raka delar mellan punkterna (0; 0), (6; 3) och (20; 3).
