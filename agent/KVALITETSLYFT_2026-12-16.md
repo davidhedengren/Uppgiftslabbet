@@ -586,3 +586,5 @@ Bilderna visar dagens vy bredvid förslaget. Lokala tester av Uppgiftslabbet e86
 2026-12-22, Claude. Fas 5, [Matf1, rubriker och formler i facit](MATF1_RUBRIKER_2026-12-21.md), rond 12. 71 facit om förändringsmodeller. Därmed har alla facit i Matematik fortsättning rubriker. 20 kort har fått en ny eller tydligare fråga. 0 facit i Matf1 återstår.
 
 2026-12-22, Claude. Fas 5, [Fy2, rubriker och formler i facit](FY2_RUBRIKER_2026-12-22.md), rond 1. 117 facit om cirkelrörelse och kaströrelse. Två uppgifter har fått nya tal. 1354 facit i Fy2 återstår.
+
+2026-12-22, Claude. Fas 5, [Fy2, rubriker och formler i facit](FY2_RUBRIKER_2026-12-22.md), rond 2. 148 facit om fjädrar, pendlar och svängningar. Tolv uppgifter har fått nya tal. 1206 facit i Fy2 återstår.

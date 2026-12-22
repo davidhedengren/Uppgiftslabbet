@@ -1,0 +1,522 @@
+## 2.1
+? Vilken lag beskriver sambandet mellan fjäderkraft och förlängning? Vilken enhet ska förlängningen ha?
+# Hookes lag: \(F=kx\)
+Förlängningen är 6,0 cm = 0,060 m.
+$ F=180\cdot0,060=10,8~N
+= Fjäderkraften är cirka 11 N.
+## 2.3
+? Vikten hänger stilla. Vad vet du då om de två krafterna på den?
+# Vikten hänger stilla: \(kx=mg\)
+Förlängningen är 3,2 cm = 0,032 m.
+$ k=\frac{mg}{x}
+$ k=\frac{0,40\cdot9,82}{0,032}\approx123~N/m
+= Fjäderkonstanten är cirka 120 N/m.
+## 2.4
+? Lasten hänger stilla. Vad vet du då om de två krafterna på den?
+# Lasten hänger stilla: \(mg=kx\)
+Förlängningen är 7,5 cm = 0,075 m.
+$ m=\frac{kx}{g}
+$ m=\frac{95\cdot0,075}{9,82}\approx0,73~kg
+= Lastens massa är cirka 0,73 kg.
+## 2.5
+? Vilket samband ger energin i en fjäder när fjäderkonstanten och hoptryckningen är kända?
+# Energin i en fjäder: \(E=\dfrac{kx^2}{2}\)
+$ E=\frac{250\cdot0,12^2}{2}=1,8~J
+= Fjädern lagrar energin 1,8 J.
+## 2.6
+? Vilken storhet är linjens lutning när kraften står på y-axeln och förlängningen på x-axeln?
+# Fjäderkonstanten är linjens lutning: \(k=\dfrac{F}{x}\)
+Linje A är brantare än linje B. Samma förlängning kräver alltså en större kraft i fjäder A.
+= Fjäder A har störst fjäderkonstant.
+## 2.7
+? Åt vilket håll vill fjädern röra klossen när den är utdragen?
+# Fjäderkraften är riktad mot jämviktsläget
+Klossen är till höger om jämviktsläget. Fjädern drar den därför tillbaka åt vänster.
+= Fjäderkraften verkar åt vänster.
+## 2.8
+? Hur långt har fjädern förlängts av kraften? Vad är skillnaden mellan förlängning och längd?
+# Hookes lag: \(F=kx\), lös ut \(x\)
+$ x=\frac{F}{k}=\frac{2,0}{125}=0,016~m
+# Dra förlängningen från fjäderns längd
+Förlängningen är 1,6 cm.
+$ 18,4-1,6=16,8~cm
+= Fjäderns obelastade längd är 16,8 cm.
+## 2.9
+? Hur mycket förlängs varje fjäder jämfört med den andra? Vad bär de tillsammans?
+# Parallella fjädrar har samma förlängning
+Fjäderkrafterna bär tillsammans plattformens tyngd.
+$ k_1x+k_2x=mg
+$ x=\frac{mg}{k_1+k_2}
+$ x=\frac{6,0\cdot9,82}{120+180}\approx0,196~m
+= Plattformen sjunker cirka 0,20 m.
+## 2.10
+? Hur mycket ökar kraften och längden mellan de två mätningarna? Vad behöver du inte veta då?
+# Fjäderkonstanten ur två mätningar: \(k=\dfrac{\Delta F}{\Delta x}\)
+$ \Delta F=5,0-2,0=3,0~N
+$ \Delta x=25,0-21,0=4,0~cm
+Längdskillnaden är 0,040 m.
+$ k=\frac{3,0}{0,040}=75~N/m
+# Förlängningen vid 2,0 N: \(x=\dfrac{F}{k}\)
+$ x=\frac{2,0}{75}\approx0,027~m
+# Dra förlängningen från fjäderns längd
+$ 21,0-2,7=18,3~cm
+= Fjäderkonstanten är 75 N/m och den obelastade längden 18,3 cm.
+## 2.11
+? Vilken energi finns i fjädern från början? Vilken energi har klossen när den vänder?
+# Energin bevaras: \(\dfrac{kx^2}{2}=mgh\)
+Rampen är friktionsfri. I vändläget är klossens fart noll.
+$ h=\frac{kx^2}{2mg}
+$ h=\frac{400\cdot0,080^2}{2\cdot1,5\cdot9,82}\approx0,087~m
+= Klossen stiger cirka 8,7 cm. Rampens lutning påverkar inte höjden.
+## 2.12
+? Var på skalan är förlängningen noll? Hur stor kraft motsvarar en centimeter?
+# Kraften per centimeter
+Förlängningen är noll vid 4,0 cm. Kraften 6,0 N ger förlängningen \(10,0-4,0=6,0\) cm.
+$ \frac{6,0}{6,0}=1,0~N/cm
+# Förlängningen vid 7,5 cm
+$ 7,5-4,0=3,5~cm
+# Kraften är proportionell mot förlängningen
+$ 1,0\cdot3,5=3,5~N
+= Kraften är 3,5 N.
+## 2.13
+? Fjädrarna hänger i rad. Hur stor kraft verkar i varje fjäder?
+# Seriekopplade fjädrar har samma kraft
+Kraften i varje fjäder är lastens tyngd.
+$ F=3,0\cdot9,82\approx29,5~N
+# Förlängningen av varje fjäder: \(x=\dfrac{F}{k}\)
+$ x_1=\frac{29,46}{100}\approx0,295~m
+$ x_2=\frac{29,46}{200}\approx0,147~m
+# Lägg ihop förlängningarna
+$ x=0,295+0,147\approx0,44~m
+= Den totala förlängningen är cirka 0,44 m.
+## 2.14
+? Vad är lika för fjädrarna när de sitter parallellt, och vad är lika i serie? Vilka två krav ska varje koppling klara?
+# Lastens tyngd
+$ F=6,0\cdot9,82\approx58,9~N
+# Parallellt: samma förlängning i båda fjädrarna
+$ x=\frac{58,9}{180+300}\approx0,123~m
+Förlängningen 12,3 cm är mellan 10 cm och 15 cm.
+$ F_1=180\cdot0,123\approx22~N
+$ F_2=300\cdot0,123\approx37~N
+Båda krafterna är mindre än 40 N, så kopplingen klarar båda kraven.
+# I serie: samma kraft i båda fjädrarna
+Varje fjäder belastas med hela tyngden, 58,9 N. Det är mer än 40 N.
+= Fjädrarna ska kopplas parallellt.
+## 2.15
+? Vad händer med vagnens rörelseenergi? Vilket krav ger den minsta fjäderkonstanten, och vilket ger den största?
+# Rörelseenergin blir fjäderenergi: \(\dfrac{kx^2}{2}=\dfrac{mv^2}{2}\)
+$ kx^2=mv^2
+# Hoptryckningen är högst 0,30 m: minsta \(k\)
+$ k=\frac{mv^2}{x^2}
+$ k=\frac{500\cdot4,0^2}{0,30^2}\approx88 900~N/m
+En styvare fjäder trycks ihop mindre.
+# Kraften är högst 30 kN: största \(k\)
+Hookes lag ger \(x=\dfrac{F}{k}\). Sätt in i \(kx^2=mv^2\).
+$ \begin{aligned}&\frac{F^2}{k}=mv^2\\&k=\frac{F^2}{mv^2}\end{aligned}
+$ k=\frac{30 000^2}{500\cdot4,0^2}=112 500~N/m
+En styvare fjäder ger en större kraft.
+= Fjäderkonstanten ska vara mellan 89 kN/m och 112 kN/m.
+## 2.174
+? Vad är lika för fjädrarna när de sitter parallellt, och vad är lika när de sitter i serie?
+?a Hur mycket förlängs varje fjäder? Vad händer med krafterna?
+?b Hur stor kraft verkar i varje fjäder? Vad händer med förlängningarna?
+a)
+# Parallellkoppling: \(k=k_1+k_2\)
+Fjädrarna förlängs lika mycket och krafterna läggs ihop.
+$ k=150+250=400~N/m
+= Den totala fjäderkonstanten är 400 N/m.
+b)
+# Seriekoppling: \(\dfrac{1}{k}=\dfrac{1}{k_1}+\dfrac{1}{k_2}\)
+Kraften är lika stor i fjädrarna och förlängningarna läggs ihop.
+$ \frac{1}{k}=\frac{1}{150}+\frac{1}{250}=\frac{8}{750}
+$ k=\frac{750}{8}\approx94~N/m
+= Den totala fjäderkonstanten är cirka 94 N/m.
+## 2.180
+? Vilket samband ger energin i en fjäder? Vilken enhet ska förlängningen ha?
+# Energin i en fjäder: \(E=\dfrac{kx^2}{2}\)
+Förlängningen är 12 cm = 0,12 m.
+$ E=\frac{180\cdot0,12^2}{2}\approx1,3~J
+= Energin är cirka 1,3 J.
+## 2.181
+? Vilket samband ger energin i en fjäder? Vilken enhet ska förlängningen ha?
+# Energin i en fjäder: \(E=\dfrac{kx^2}{2}\)
+Förlängningen är 4,5 cm = 0,045 m.
+$ E=\frac{650\cdot0,045^2}{2}\approx0,66~J
+= Energin är cirka 0,66 J.
+## 2.182
+? I vilket samband finns energi, fjäderkonstant och förlängning? Hur löser du ut förlängningen?
+# Energin i en fjäder: \(E=\dfrac{kx^2}{2}\), lös ut \(x\)
+$ x=\sqrt{\frac{2E}{k}}
+$ x=\sqrt{\frac{2\cdot3,0}{420}}\approx0,12~m
+= Fjädern är utdragen cirka 12 cm.
+## 2.183
+? Fjädrarna sitter i rad. Vad är lika för dem, och vad läggs ihop?
+# Seriekoppling: \(\dfrac{1}{k}=\dfrac{1}{k_1}+\dfrac{1}{k_2}\)
+$ \frac{1}{k}=\frac{1}{120}+\frac{1}{180}=\frac{5}{360}
+$ k=\frac{360}{5}=72~N/m
+= Den totala fjäderkonstanten är 72 N/m.
+## 2.184
+? Fjädrarna sitter bredvid varandra. Vad är lika för dem, och vad läggs ihop?
+# Parallellkoppling: \(k=k_1+k_2\)
+Fjädrarna förlängs lika mycket och krafterna läggs ihop.
+$ k=240+360=600~N/m
+= Den totala fjäderkonstanten är 600 N/m.
+## 2.185
+? Hur stor kraft verkar i varje fjäder? Vad händer med förlängningarna?
+# Seriekopplade fjädrar har samma kraft
+$ F=1,5\cdot9,82=14,73~N
+# Förlängningen av varje fjäder: \(x=\dfrac{F}{k}\)
+$ x_1=\frac{14,73}{200}\approx0,0737~m
+$ x_2=\frac{14,73}{300}=0,0491~m
+# Lägg ihop förlängningarna
+$ x=0,0737+0,0491=0,1228~m
+= Den totala förlängningen är cirka 12 cm.
+## 2.437
+? Hur förändras kraften när hoptryckningen blir större? Vilken kvot är konstant?
+# Kraften är proportionell mot hoptryckningen: \(F=kx\)
+Kvoten \(\dfrac{F}{x}\) är lika stor i båda fallen.
+$ \frac{F}{5,08}=\frac{89,0}{1,91}
+$ F=\frac{89,0\cdot5,08}{1,91}\approx237~N
+= Det krävs kraften 237 N.
+## 2.438
+? Hur lång är fjädern när brädan snuddar golvet? Hur mycket har den då förlängts?
+# Fjäderns förlängning
+Fjädern får längden \(2,44-1,98=0,46\) m.
+$ x=0,46-0,30=0,16~m
+# Brädan hänger stilla: \(kx=mg\)
+$ k=\frac{mg}{x}
+$ k=\frac{11,0\cdot9,82}{0,16}\approx675~N/m
+= Fjäderkonstanten är cirka 680 N/m.
+## 2.440
+? Hur hör kraft och hoptryckning ihop för en fjäder? Vilken kraft ger Stina?
+?a Vilken kraft trycker ihop fjädern? Vilken enhet ska hoptryckningen ha?
+?b Vilken fjäderkonstant har vågen? Hur stor kraft motsvarar hoptryckningen 0,34 cm?
+a)
+# Hookes lag: \(F=kx\), lös ut \(k\)
+Hoptryckningen är 0,79 cm = 0,0079 m.
+$ k=\frac{670}{0,0079}\approx84 800~N/m
+= Fjäderkonstanten är cirka 85 000 N/m.
+b)
+# Fjäderkonstanten: \(k=\dfrac{F}{x}\)
+$ k=\frac{670}{0,0079}\approx84 800~N/m
+# Stinas tyngd är lika stor som fjäderkraften: \(mg=kx\)
+$ m=\frac{kx}{g}
+$ m=\frac{84 800\cdot0,0034}{9,82}\approx29~kg
+= Stina har massan 29 kg.
+## 2.442
+? Hur förändras förlängningen när tyngden blir större?
+# Förlängningen är proportionell mot massan
+Tre gånger så stor förlängning kräver tre gånger så stor massa.
+$ 3\cdot0,70=2,1~kg
+# Dra bort den första vikten
+$ 2,1-0,70=1,4~kg
+= Den andra vikten har massan 1,4 kg.
+## 2.443
+? Vad är lika för fjädrarna när de sitter i serie, och vad är lika när de sitter parallellt?
+?a Vikten hänger stilla. Vad vet du då om de två krafterna på den?
+?b Hur stor kraft verkar i varje fjäder när de sitter i serie?
+?c Hur stor är den totala förlängningen i serie? Vilken kraft orsakar den?
+?d Hur stor del av tyngden bär varje fjäder när de sitter parallellt?
+a)
+# Vikten hänger stilla: \(kx=mg\)
+Förlängningen är 5,00 cm = 0,0500 m.
+$ k=\frac{0,100\cdot9,82}{0,0500}\approx19,6~N/m
+= Fjäderkonstanten är 19,6 N/m.
+b)
+# Seriekopplade fjädrar har samma kraft
+Varje fjäder bär hela tyngden och förlängs därför 5,00 cm.
+$ 2\cdot5,00=10,0~cm
+= Den totala förlängningen är 0,100 m.
+c)
+# Den totala förlängningen i serie
+Varje fjäder bär hela tyngden och förlängs 5,00 cm. Den totala förlängningen är 10,0 cm = 0,100 m.
+# Total fjäderkonstant: \(k=\dfrac{mg}{x}\)
+$ k=\frac{0,100\cdot9,82}{0,100}=9,82~N/m
+= Den totala fjäderkonstanten är 9,82 N/m.
+d)
+# Parallella fjädrar delar på kraften
+Varje fjäder bär halva tyngden och förlängs därför hälften så mycket som när den bär hela.
+$ \frac{5,00}{2}=2,50~cm
+= Förlängningen är 0,0250 m.
+## 2.444
+? Hur mycket förlängs en halv fjäder om den bär hela vikten? Hur mycket bär varje bit när de är två?
+# En halv fjäder förlängs hälften så mycket
+Med samma kraft förlängs halva fjädern
+$ \frac{0,160}{2}=0,080~m
+# Varje bit bär halva vikten
+Bitarna sitter bredvid varandra. Halva kraften ger halva förlängningen.
+$ \frac{0,080}{2}=0,040~m
+= Varje bit förlängs 0,040 m.
+## 2.445
+? Vilken massa har klotet? Hur får du volymen ur massan, och radien ur volymen?
+# Klotet hänger stilla: \(mg=kx\)
+$ m=\frac{kx}{g}=\frac{47,5\cdot0,0500}{9,82}\approx0,2419~kg
+# Volymen: \(V=\dfrac{m}{\rho}\)
+Densiteten är 7,87 g/cm³ = 7 870 kg/m³.
+$ V=\frac{0,2419}{7 870}\approx3,07\cdot10^{-5}~m^3
+# Klotets volym: \(V=\dfrac{4\pi r^3}{3}\), lös ut \(r\)
+$ r=\sqrt[3]{\frac{3V}{4\pi}}
+$ r=\sqrt[3]{\frac{3\cdot3,07\cdot10^{-5}}{4\pi}}\approx0,0194~m
+= Klotets radie är 0,0194 m, alltså 1,94 cm.
+## 2.446
+? Hur hör belastning och hoptryckning ihop? Hur stor är bagagets massa jämfört med familjens?
+?a Vilken kraft trycker ihop fjädringen? Vilken enhet ska hoptryckningen ha?
+?b Hur stor är bagagets massa jämfört med familjens?
+a)
+# Bilen är i vila: \(kx=mg\)
+Hoptryckningen är 3,0 cm = 0,030 m.
+$ k=\frac{200\cdot9,82}{0,030}\approx65 500~N/m
+= Fjäderkonstanten är cirka 65 000 N/m.
+b)
+# Hoptryckningen är proportionell mot massan
+Bagaget har halva familjens massa och ger halva hoptryckningen.
+$ \frac{3,0}{2}=1,5~cm
+= Fjädringen trycks ihop 0,015 m till.
+## 2.447
+? Vad kan du bestämma med vikten och förlängningen? Hur hör energin ihop med förlängningen?
+# Vikten hänger stilla: \(kx=mg\)
+Förlängningen är \(13,40-12,0=1,40\) cm = 0,0140 m.
+$ k=\frac{3,15\cdot9,82}{0,0140}\approx2 210~N/m
+# Energin i en fjäder: \(E=\dfrac{kx^2}{2}\), lös ut \(x\)
+$ x=\sqrt{\frac{2E}{k}}
+$ x=\sqrt{\frac{2\cdot10,0}{2 210}}\approx0,0951~m
+= Fjädern är förlängd 0,0951 m, alltså 9,51 cm.
+## 2.448
+? Vad behöver du veta om fjädern för att bestämma energin? Spelar det roll om den dras ut eller trycks ihop?
+?a Vilken fjäderkonstant har fjädern?
+?b Vilken fjäderkonstant har fjädern? Spelar det roll om den dras ut eller trycks ihop?
+# Hookes lag: \(F=kx\), lös ut \(k\)
+$ k=\frac{800}{0,200}=4 000~N/m
+a)
+# Energin i en fjäder: \(E=\dfrac{kx^2}{2}\)
+$ E=\frac{4 000\cdot0,200^2}{2}=80,0~J
+= Energin är 80,0 J.
+b)
+# Energin i en fjäder: \(E=\dfrac{kx^2}{2}\)
+Hoptryckningen är 5,00 cm = 0,0500 m. Sambandet är detsamma när fjädern trycks ihop.
+$ E=\frac{4 000\cdot0,0500^2}{2}=5,00~J
+= Energin är 5,00 J.
+## 2.449
+? Vilken kraft verkar i senan när vikten hänger stilla? Vad vet du om kraften precis innan senan går av?
+?a Vikten hänger stilla. Vad vet du då om de två krafterna på den?
+?b Vilken fjäderkonstant har senan? Hur hör kraft och förlängning ihop?
+?c Hur mycket är senan förlängd precis innan den går av? Vilket samband ger energin?
+# Vikten hänger stilla: \(kx=mg\)
+Förlängningen är 1,23 cm = 0,0123 m.
+$ k=\frac{0,250\cdot9,82}{0,0123}\approx199,6~N/m
+a)
+= Senans fjäderkonstant är 200 N/m.
+b)
+# Hookes lag: \(F=kx\), lös ut \(x\)
+$ x=\frac{138}{199,6}\approx0,691~m
+= Senan förlängs 0,691 m innan den går av.
+c)
+# Förlängningen vid 138 N: \(x=\dfrac{F}{k}\)
+$ x=\frac{138}{199,6}\approx0,691~m
+# Energin i en fjäder: \(E=\dfrac{kx^2}{2}\)
+$ E=\frac{199,6\cdot0,691^2}{2}\approx47,7~J
+= Energin är 47,7 J.
+## 2.450
+? Vilken energi har stenen när den är som högst? Vad är lika i de två skotten?
+?a Vilken energi har stenen när den är som högst?
+?b Slangbellan dras ut lika mycket. Vad är då lika i de två skotten?
+a)
+# Fjäderenergin blir lägesenergi: \(E=mgh\)
+$ E=0,0200\cdot9,82\cdot22,0\approx4,32~J
+= Energin i slangbellan var 4,32 J.
+b)
+# Energin är lika stor i båda skotten
+Slangbellan dras ut lika mycket, så \(mgh\) är lika stor.
+$ \begin{aligned}&25,0\cdot h=20,0\cdot22,0\\&h=\frac{440}{25,0}=17,6\end{aligned}
+= Stenen når 17,6 m.
+## 2.451
+? Vilken kraft verkar på vikten när den släpps? Vad har fjäderns energi blivit i jämviktsläget?
+?a Vilket samband ger energin i en fjäder? Vilken enhet ska förlängningen ha?
+?b Hur stor är fjäderkraften när vikten släpps?
+?c Hur stor energi har fjädern från början? Vad har den blivit i jämviktsläget?
+a)
+# Energin i en fjäder: \(E=\dfrac{kx^2}{2}\)
+$ E=\frac{130\cdot0,13^2}{2}\approx1,1~J
+= Fjäderns energi är cirka 1,1 J.
+b)
+# Hookes lag: \(F=kx\)
+$ F=130\cdot0,13=16,9~N
+# Newtons andra lag: \(a=\dfrac{F}{m}\)
+Fjäderkraften är den enda vågräta kraften på vikten.
+$ a=\frac{16,9}{0,60}\approx28~m/s^2
+= Accelerationen är cirka 28 m/s².
+c)
+# Fjäderenergin blir rörelseenergi: \(\dfrac{kx^2}{2}=\dfrac{mv^2}{2}\)
+$ v=\sqrt{\frac{kx^2}{m}}
+$ v=\sqrt{\frac{130\cdot0,13^2}{0,60}}\approx1,9~m/s
+= Farten är cirka 1,9 m/s.
+## 2.452
+? Hur mycket energi lagras i fjädern? Hur stor del av den får pilen?
+# Energin i en fjäder: \(E=\dfrac{kx^2}{2}\)
+$ E=\frac{250\cdot0,060^2}{2}=0,45~J
+# Pilen får 80 % av energin
+$ 0,80\cdot0,45=0,36~J
+# Rörelseenergi: \(E=\dfrac{mv^2}{2}\), lös ut \(v\)
+$ v=\sqrt{\frac{2E}{m}}
+$ v=\sqrt{\frac{2\cdot0,36}{0,100}}\approx2,7~m/s
+= Pilen får farten 2,7 m/s.
+## 2.453
+? Hur beror energin på hur långt bågen spänns? Hur mycket av den får pilen?
+?a Hur hör kraft och sträcka ihop enligt Hookes lag?
+?b Vilken fjäderkonstant har bågen? Vilket samband ger energin?
+?c Hur mycket energi lagras i bågen? Hur stor del får pilen?
+a)
+# Hookes lag: \(F=kx\), lös ut \(k\)
+$ k=\frac{300}{0,60}=500~N/m
+= Fjäderkonstanten är 500 N/m.
+b)
+# Fjäderkonstanten: \(k=\dfrac{F}{x}\)
+$ k=\frac{300}{0,60}=500~N/m
+# Arbetet blir energi i bågen: \(W=\dfrac{kx^2}{2}\)
+$ W=\frac{500\cdot0,60^2}{2}=90~J
+= Det krävs arbetet 90 J.
+c)
+# Energin i bågen: \(E=\dfrac{kx^2}{2}\)
+Fjäderkonstanten är \(\dfrac{300}{0,60}=500\) N/m.
+$ E=\frac{500\cdot0,60^2}{2}=90~J
+# Pilen får 75 % av energin
+$ 0,75\cdot90=67,5~J
+# Rörelseenergi: \(E=\dfrac{mv^2}{2}\), lös ut \(v\)
+$ v=\sqrt{\frac{2\cdot67,5}{0,030}}\approx67~m/s
+= Pilen får farten 67 m/s.
+## 2.454
+? Hur stor är energin från början? Hur är den fördelad mellan fjädern och vikten i varje läge?
+?a Hur stor är energin från början? Hur mycket finns kvar i fjädern 0,080 m från jämviktsläget?
+?b Hur mycket energi finns i fjädern när vikten är i jämviktsläget?
+?c Vilken energi har vikten när farten är 2,50 m/s? Hur långt måste fjädern dras ut för att lagra den?
+a)
+# Energin bevaras: \(\dfrac{kA^2}{2}=\dfrac{kx^2}{2}+\dfrac{mv^2}{2}\)
+Fjädern är utdragen \(A=0,100\) m från början.
+$ v=\sqrt{\frac{k(A^2-x^2)}{m}}
+$ v=\sqrt{\frac{5,00(0,100^2-0,080^2)}{0,200}}=0,30~m/s
+= Farten är 0,30 m/s.
+b)
+# Energin bevaras: \(\dfrac{kA^2}{2}=\dfrac{mv^2}{2}\)
+I jämviktsläget är fjäderns energi noll.
+$ v=\sqrt{\frac{kA^2}{m}}
+$ v=\sqrt{\frac{5,00\cdot0,100^2}{0,200}}=0,50~m/s
+= Farten är 0,50 m/s.
+c)
+# Energin bevaras: \(\dfrac{kA^2}{2}=\dfrac{mv^2}{2}\), lös ut \(A\)
+$ A=\sqrt{\frac{mv^2}{k}}
+$ A=\sqrt{\frac{0,200\cdot2,50^2}{5,00}}=0,50~m
+= Vikten skulle ha dragits ut 0,50 m.
+## 2.455
+? När är hela energin rörelseenergi? När är fjäderkraften som störst?
+?a Vad har fjäderns energi blivit när farten är som störst?
+?b I vilket läge är fjäderkraften som störst? Hur mycket är fjädern hoptryckt då?
+a)
+# Hela energin blir rörelseenergi: \(E=\dfrac{mv^2}{2}\)
+Farten är störst när fjädern har sin naturliga längd.
+$ v=\sqrt{\frac{2E}{m}}
+$ v=\sqrt{\frac{2\cdot11,5}{2,5}}\approx3,0~m/s
+= Den största farten är cirka 3,0 m/s.
+b)
+# Fjäderns största hoptryckning: \(E=\dfrac{kx^2}{2}\)
+$ x=\sqrt{\frac{2E}{k}}
+$ x=\sqrt{\frac{2\cdot11,5}{2 500}}\approx0,0959~m
+# Newtons andra lag: \(a=\dfrac{kx}{m}\)
+Fjäderkraften är störst när vikten släpps.
+$ a=\frac{2 500\cdot0,0959}{2,5}\approx96~m/s^2
+= Den största accelerationen är cirka 96 m/s².
+## 2.456
+? Vilken energi har boken från början? Hur långt har den fallit när fjädern är som mest hoptryckt?
+?a I vilket samband finns energi, fjäderkonstant och hoptryckning?
+?b Hur långt har boken fallit när fjädern är som mest hoptryckt?
+a)
+# Energin i en fjäder: \(E=\dfrac{kx^2}{2}\), lös ut \(x\)
+$ x=\sqrt{\frac{2E}{k}}
+$ x=\sqrt{\frac{2\cdot3,20}{1 600}}\approx0,0632~m
+= Fjädern ska tryckas ihop 0,0632 m.
+b)
+# Lägesenergin blir fjäderenergi: \(mgh=\dfrac{kx^2}{2}\)
+Boken faller \(0,80+x\) meter innan den stannar.
+$ \begin{aligned}&1,20\cdot9,82(0,80+x)=\frac{1 600x^2}{2}\\&800x^2-11,784x-9,427=0\\&x^2-0,01473x-0,01178=0\\&x=0,00737\pm\sqrt{0,00737^2+0,01178}\end{aligned}
+Hoptryckningen är positiv, så \(x\approx0,116\) m.
+= Fjädern trycks ihop 0,12 m som mest.
+## 2.457
+? Vilken kraft trycker klossen mot väggen? Vilken kraft håller den uppe?
+# Normalkraften är lika stor som fjäderkraften: \(F_N=kx\)
+$ F_N=510\cdot0,039\approx19,9~N
+# Friktionskraften är lika stor som tyngdkraften: \(\mu F_N=mg\)
+$ \mu=\frac{mg}{F_N}
+$ \mu=\frac{1,60\cdot9,82}{19,9}\approx0,79
+= Friktionstalet är 0,79.
+## 2.458
+? Vilket samband ger energin i fjädern? Vad blir energin när kulan skjuts iväg?
+?a Vilket samband ger energin i fjädern? Vilken enhet ska hoptryckningen ha?
+?b Hur stor energi får kulan? Vilken enhet ska massan ha?
+a)
+# Energin i en fjäder: \(E=\dfrac{kx^2}{2}\)
+$ E=\frac{50,0\cdot0,150^2}{2}\approx0,563~J
+= Energin är 0,563 J.
+b)
+# Fjäderenergin blir rörelseenergi: \(\dfrac{kx^2}{2}=\dfrac{mv^2}{2}\)
+Kulans massa är 2,0 g = 0,0020 kg.
+$ v=\sqrt{\frac{kx^2}{m}}
+$ v=\sqrt{\frac{50,0\cdot0,150^2}{0,0020}}\approx24~m/s
+= Kulan får farten 24 m/s.
+## 2.459
+? Vilken kraft försöker flytta klossen? Hur stor kan friktionskraften högst bli?
+# I gränsfallet är krafterna lika stora: \(kx=\mu mg\)
+Fjäderkraften är då lika stor som den största friktionskraften.
+$ x=\frac{\mu mg}{k}
+$ x=\frac{0,74\cdot0,80\cdot9,82}{59}\approx0,099~m
+= Klossen kan dras ut högst 0,099 m, alltså 9,9 cm.
+## 2.460
+? Vilken acceleration har lådan? Vilken kraft ger den accelerationen?
+# Accelerationen: \(s=\dfrac{at^2}{2}\), lös ut \(a\)
+$ a=\frac{2s}{t^2}
+$ a=\frac{2\cdot4,00}{0,750^2}\approx14,2~m/s^2
+# Fjäderkraften ger accelerationen: \(kx=ma\)
+$ x=\frac{ma}{k}
+$ x=\frac{7,00\cdot14,22}{415}\approx0,240~m
+= Fjädern är förlängd 0,240 m.
+## 2.461
+? Vad bevaras när kulan fastnar i klossen? Vad bevaras när klossen sedan trycker ihop fjädern?
+?a Vad bevaras när kulan fastnar i klossen?
+?b Vilken fart har klossen direkt efter träffen? Vad blir rörelseenergin när klossen stannar?
+# Rörelsemängden bevaras: \(m_1v_1=(m_1+m_2)v\)
+$ v=\frac{0,00750\cdot495}{0,00750+1,76}\approx2,10~m/s
+a)
+= Farten är 2,10 m/s.
+b)
+# Rörelseenergin blir fjäderenergi: \(\dfrac{mv^2}{2}=\dfrac{kx^2}{2}\)
+Kulan och klossen har tillsammans massan 1,7675 kg.
+$ x=\sqrt{\frac{mv^2}{k}}
+$ x=\sqrt{\frac{1,7675\cdot2,10^2}{85,0}}\approx0,303~m
+= Fjädern trycks ihop 0,303 m som mest.
+## 2.462
+? Hur mycket energi finns i fjädern? Vad går den åt till medan klossen glider?
+# Energin i en fjäder: \(E=\dfrac{kx^2}{2}\)
+$ E=\frac{100\cdot0,20^2}{2}=2,0~J
+# Energin blir friktionsarbete: \(E=\mu mg\cdot s\)
+$ \mu=\frac{E}{mgs}
+$ \mu=\frac{2,0}{0,50\cdot9,82\cdot1,00}\approx0,41
+= Friktionstalet är 0,41.
+## 2.463
+? Vilken energi har hissen när den träffar fjädern? Vad har den energin blivit när hissen står stilla?
+# Energin bevaras medan fjädern trycks ihop
+Rörelseenergin och lägesenergin blir bromsarbete och fjäderenergi. Hissen rör sig sträckan \(x=2,00\) m.
+$ \frac{mv^2}{2}+mgx=F_\text{broms}\cdot x+\frac{kx^2}{2}
+# Beräkna energierna
+$ \frac{2 000\cdot4,00^2}{2}=16 000~J
+$ 2 000\cdot9,82\cdot2,00=39 280~J
+$ 17 000\cdot2,00=34 000~J
+# Lös ut fjäderkonstanten
+$ \begin{aligned}&16 000+39 280=34 000+\frac{k\cdot2,00^2}{2}\\&21 280=2,00k\\&k=10 640\end{aligned}
+= Fjäderkonstanten är cirka 11 000 N/m.
+## 2.464
+? Börja från slutet. Vilken fart hade blocket och kulan direkt efter träffen? Vad bevarades i själva träffen?
+# Rörelseenergin blir fjäderenergi: \(\dfrac{mv^2}{2}=\dfrac{kx^2}{2}\)
+Blocket och kulan har tillsammans massan 4,15587 kg.
+$ v=\sqrt{\frac{kx^2}{m}}
+$ v=\sqrt{\frac{162,7\cdot0,09460^2}{4,15587}}\approx0,5919~m/s
+# Rörelsemängden bevaras: \(m_\text{kula}v_0=mv\)
+$ v_0=\frac{4,15587\cdot0,5919}{0,007870}\approx312,6~m/s
+= Kulans fart var 312,6 m/s.

@@ -7,7 +7,9 @@ TEXT byter i frågan och alla delkort, FIGUR i facits gamla figurer och VARDEN i
 """
 import importlib.util
 import os
+import re
 import sys
+from math import cos, floor, log10, pi, sin, sqrt
 HÄR = os.path.dirname(os.path.abspath(__file__))
 spec = importlib.util.spec_from_file_location('ma3rubriker', os.path.join(HÄR, 'ma3-rubriker-2026-12-21.py'))
 ma3 = importlib.util.module_from_spec(spec)
@@ -27,6 +29,22 @@ TEXT = {
     '1.107': [('som går av vid spännkraften 5,0 N', 'som går av när snörkraften är 5,0 N'),
               ('Bestäm det största varvtalet om banan är horisontell. Bortse då från tyngdkraften.', 'Bestäm den högsta frekvensen om banan är vågrät. Bortse då från tyngdkraften.'),
               ('Bestäm det största varvtalet om banan är vertikal.', 'Bestäm den högsta frekvensen om banan är lodrät.')],
+    # Samma fjädrar som i 2.174 a
+    '2.184': [('fjäderkonstanterna 150 N/m och 250 N/m', 'fjäderkonstanterna 240 N/m och 360 N/m')],
+    '2.505': [('Bestäm spännkraften i snöret i lägsta punkten.', 'Bestäm snörkraften i lägsta punkten.')],
+    # 2.507–2.524 hade exakt samma tal som 2.303–2.318
+    '2.507': [('massan 50 g', 'massan 80 g'), (r'y=0{,}020\sin(10t)', r'y=0{,}035\sin(12t)'), (r't=0{,}40\) s', r't=0{,}30\) s')],
+    '2.508': [('massan 1,15 kg', 'massan 0,250 kg'), (r'y=0{,}650\sin(8{,}40t)', r'y=0{,}120\sin(9{,}50t)'), ('elongationen är 0,360 m', 'elongationen är 0,0700 m')],
+    '2.509': [('massan 0,50 kg', 'massan 0,20 kg'), (r'v=0{,}036\cos(4{,}71t)', r'v=0{,}45\cos(6{,}0t)')],
+    '2.510': [(r'y=0{,}074\sin(4{,}16t-2{,}42)', r'y=0{,}052\sin(3{,}20t-1{,}90)'), ('Vilken hastighet har vikten då?', 'Vilken hastighet har vikten när mätningen startar?')],
+    '2.306': [('Vilken hastighet har vikten då?', 'Vilken hastighet har vikten när mätningen startar?')],
+    '2.511': [('10 cm och 60 cm', '12 cm och 48 cm'), ('10 hela svängningar på 33 s', '15 hela svängningar på 24 s')],
+    '2.513': [('svänger med frekvensen 1,2 Hz och amplituden 30 cm', 'svänger i sidled med frekvensen 0,20 Hz och amplituden 15 cm')],
+    '2.519': [('perioden 0,900 s och amplituden 0,320 m', 'perioden 1,20 s och amplituden 0,240 m'), (r'y=0{,}160\)', r'y=0{,}120\)'), (r'y=0{,}320\)', r'y=0{,}240\)')],
+    '2.521': [('massan 240 g svänger med amplituden 4,5 cm och frekvensen 2,5 Hz', 'massan 350 g svänger med amplituden 6,0 cm och frekvensen 1,8 Hz')],
+    '2.522': [('massan 2,7 kg', 'massan 1,8 kg'), ('fjäderkonstanten 310 N/m', 'fjäderkonstanten 250 N/m'), ('När det är 0,020 m', 'När det är 0,030 m'), ('farten 0,55 m/s', 'farten 0,64 m/s')],
+    '2.523': [('massan 885 g', 'massan 640 g'), ('fjäderkonstanten 184 N/m', 'fjäderkonstanten 125 N/m'), ('farten 2,26 m/s', 'farten 1,45 m/s')],
+    '2.524': [('3 600 varv/min', '2 400 varv/min'), ('amplituden 5,00 cm', 'amplituden 4,00 cm')],
 }
 FIGUR = {
     '1.9': [('>N</text>', f'>{FN}</text>')],
@@ -36,9 +54,46 @@ FIGUR = {
 VARDEN = {
     # Månens tyngdacceleration är ett tabellvärde
     '1.69': [('"id": "1.69"', '"kgInstruktion": "Tyngdaccelerationen är 1,62 m/s² på månen och 9,82 m/s² på jorden.",\n    "id": "1.69"')],
+    '2.36': [('"id": "2.36"', '"kgInstruktion": "Tyngdaccelerationen på månen är 1,62 m/s².",\n    "id": "2.36"')],
+    '2.498': [('"id": "2.498"', '"kgInstruktion": "Tyngdaccelerationen på månen är 1,62 m/s².",\n    "id": "2.498"')],
+    '2.510': [('"id": "2.510"', '"kgInstruktion": "Ett negativt värde betyder under jämviktsläget.",\n    "id": "2.510"')],
+    '2.184': [('"rättSvar": 400', '"rättSvar": 600')],
     '1.13': [('"rättSvar": 1.910861718095857', '"rättSvar": 3.351873187285558')],
     '1.83': [('"rättSvar": 36.24877850747886', '"rättSvar": 24.61954656753544')],
 }
+
+
+# id: [antal värdesiffror, svar a, svar b …]
+NYA_SVAR = {
+    '2.507': [2, 2 * pi / 12, 11.52, 0.007056, 0.035 * sin(3.6), 0.42 * cos(3.6)],
+    '2.508': [3, 9.5 / (2 * pi), 0.16245, 0.16245 - 22.5625 * 0.07**2 / 2, 10.83],
+    '2.509': [2, 2 * pi / 6, 0.075, 2.7, 7.2],
+    '2.510': [2, 0.052 * sin(-1.9), 0.1664 * cos(-1.9), 1.9 / 3.2, (1.9 + pi / 2) / 3.2],
+    '2.511': [2, 1.6, 0.18, 0.18 * 2 * pi / 1.6],
+    '2.513': [2, 0.15 * 0.4 * pi, 0.15 * (0.4 * pi)**2],
+    '2.519': [3, 0.1, 0.2],
+    '2.521': [2, 0.35 * (3.6 * pi)**2, 0.35 * (3.6 * pi)**2 * 0.06**2 / 2],
+    '2.522': [2, sqrt(0.03**2 + 1.8 * 0.64**2 / 250), sqrt(0.64**2 + 250 * 0.03**2 / 1.8)],
+    '2.523': [3, 2 * pi * sqrt(0.64 / 125), 1.45 / sqrt(125 / 0.64), 1.45 * sqrt(125 / 0.64)],
+    '2.524': [3, 0.04 * 80 * pi, 0.04 * (80 * pi)**2],
+    '2.45': [2, 0.64 * 7200**2 / 1.5**2 / 1000],
+}
+
+
+def nya_svar(rå, uid):
+    # Byt rättSvar och tolerans i kortets JSON. Toleransen är 1,5 % eller en halv enhet i sista siffran.
+    n, *v = NYA_SVAR[uid]
+    tol = [max(0.015 * abs(x), 0.51 * 10 ** (floor(log10(abs(x))) - n + 1)) for x in v]
+    i = rå.index(f'"id": "{uid}"')
+    slut = rå.index('"id": "', i + 10) if '"id": "' in rå[i + 10:] else len(rå)
+    d = rå[i:slut]
+    for nyckel, tal in (('rättSvar', v), ('tolerans', tol)):
+        tal = [float(f'{x:.6g}') for x in tal]
+        ny = f'"{nyckel}": ' + (str(tal[0]) if len(tal) == 1 else '[\n      ' + ',\n      '.join(map(str, tal)) + '\n    ]')
+        m = re.search(rf'"{nyckel}": (\[[^\]]*\]|[-\d.e]+)', d)
+        assert m and m[1].count(',') == len(tal) - 1, (uid, nyckel)
+        d = d[:m.start()] + ny + d[m.end():]
+    return rå[:i] + d + rå[slut:]
 
 
 def byt_text(uid, t, byten, funna):
@@ -72,4 +127,14 @@ ma3.fy.bygg = lambda q, k: gammal_bygg(forbered(q), k)
 if __name__ == '__main__':
     ma3.main()
     ma3.fy.VARDEN = VARDEN
-    ma3.fy.varden(os.path.join(os.path.dirname(HÄR), 'uppgifter2.js'), '--skriv' in sys.argv)
+    fil, skriv = os.path.join(os.path.dirname(HÄR), 'uppgifter2.js'), '--skriv' in sys.argv
+    ma3.fy.varden(fil, skriv)
+    rå = före = open(fil, encoding='utf8', newline='').read()
+    crlf = '\r\n' in rå
+    rå = rå.replace('\r\n', '\n')
+    for uid in NYA_SVAR:
+        rå = nya_svar(rå, uid)
+    rå = rå.replace('\n', '\r\n') if crlf else rå
+    print('nya svar:', 'inga ändringar' if rå == före else 'ändrade')
+    if skriv and rå != före:
+        open(fil, 'w', encoding='utf8', newline='').write(rå)

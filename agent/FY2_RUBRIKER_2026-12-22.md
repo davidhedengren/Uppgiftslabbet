@@ -16,6 +16,9 @@ Kvalitetslyftet fas 5, påbörjat 2026-12-22 (Claude Code). 1 471 av 1 928 facit
 |---|---|---|
 | Cirkelrörelse (`cirkel`) | 51 | 2026-12-22 |
 | Kaströrelse (`kast`) | 66 | 2026-12-22 |
+| Fjädrar (`fjadrar`) | 47 | 2026-12-22 |
+| Pendlar (`pendlar`) | 30 | 2026-12-22 |
+| Svängningar (`svangningar`) | 71 | 2026-12-22 |
 
 ## Ronder
 
@@ -30,6 +33,16 @@ Kvalitetslyftet fas 5, påbörjat 2026-12-22 (Claude Code). 1 471 av 1 928 facit
 - Kort där alla delar hade ett gemensamt svar har nu ett svar per del (1.58–1.78).
 - Samma långa ledtråd stod på ett tjugotal kast. Varje kort och delkort har nu en egen fråga som ledtråd.
 
+### Rond 2, 2026-12-22
+
+- Elva kort om svängningar hade exakt samma tal som ett annat kort (2.507–2.524 mot 2.303–2.318). De har fått nya tal.
+- 2.513 lät ett höghus svänga upp och ned med 1,2 Hz. Nu svänger det i sidled med 0,20 Hz och 15 cm.
+- 2.184 hade samma fjädrar som 2.174 a och har fått nya.
+- 2.45 underkände 14 700 km, eftersom facitvärdet var avrundat till 15 000. Nu är värdet 14 746 km.
+- 2.306 b och 2.510 b frågade "Vilken hastighet har vikten då?". Nu går frågan att förstå utan del a.
+- 2.505 säger snörkraften. Månens tyngdacceleration står i `kgInstruktion` på 2.36 och 2.498.
+- Seriekopplade fjädrar löses med förlängningarna och största farten med energi eller \(A\omega\), i stället för färdiga specialformler.
+
 ## Kvar att göra
 
-- 1354 facit utan rubriker.
+- 1206 facit utan rubriker.

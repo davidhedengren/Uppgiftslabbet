@@ -71,7 +71,7 @@ test('de gamla namnen på spännkraften är borta', () => {
     assert.doesNotMatch(JSON.stringify(u).replace(/\\\\/g, '\\'), namn, id);
   }
   const u505 = fy2.find((x) => x.id === '2.505');
-  assert.match(u505.s, /F_s=m\\left\(g\+/);
+  assert.match(u505.s, /F_s=mg\+/);
 });
 
 test('rottecken och bråk med F_s har klamrar (Fy2 vågor)', () => {
