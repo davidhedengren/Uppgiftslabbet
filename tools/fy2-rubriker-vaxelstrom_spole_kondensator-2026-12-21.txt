@@ -1,0 +1,186 @@
+## 3.22
+? Hur beror spolens reaktans på frekvensen?
+# Spolens reaktans: \(X_L=2\pi fL\)
+$ X_L=2\pi\cdot50\cdot0,20\approx63~\Omega
+# Reaktansen är proportionell mot frekvensen
+Dubbelt så hög frekvens ger dubbelt så stor reaktans.
+= Reaktansen är 63 Ω. Den fördubblas om frekvensen fördubblas.
+## 3.23
+? Hur beror kondensatorns reaktans på frekvensen och kapacitansen? Vad ger den för ström?
+?a Hur beror kondensatorns reaktans på frekvensen och kapacitansen?
+?b Hur stor är reaktansen? Vilket samband finns mellan spänning, reaktans och ström?
+# Kondensatorns reaktans: \(X_C=\dfrac{1}{2\pi fC}\)
+$ X_C=\frac{1}{2\pi\cdot50\cdot47\cdot10^{-6}}\approx67,7~\Omega
+a)
+= Den kapacitiva reaktansen är 67,7 Ω.
+b)
+# Ohms lag med reaktansen: \(U=X_CI\), lös ut \(I\)
+$ I=\frac{230}{67,7}\approx3,40~A
+= Strömmens effektivvärde är 3,40 A.
+## 3.24
+? Vad gäller för de två reaktanserna vid resonans? Vad begränsar strömmen då?
+?a Vad gäller för de två reaktanserna vid resonans?
+?b Vilken del av kretsen begränsar strömmen vid resonans?
+?c Vad händer med de två reaktanserna vid resonans? Hur påverkar det kretsens impedans?
+a)
+# Resonansfrekvensen, där \(X_L=X_C\): \(f=\dfrac{1}{2\pi\sqrt{LC}}\)
+$ f=\frac{1}{2\pi\sqrt{0,18\cdot75\cdot10^{-6}}}\approx43,3~Hz
+= Resonansfrekvensen är 43,3 Hz.
+b)
+# Vid resonans tar reaktanserna ut varandra
+Bara resistansen begränsar strömmen.
+# Ohms lag: \(U=RI\), lös ut \(I\)
+$ I=\frac{120}{40}=3,0~A
+= Strömmen vid resonans är 3,0 A.
+c)
+# Vid resonans är impedansen så liten som möjligt
+Spolens och kondensatorns reaktanser är lika stora och tar ut varandra. Då är impedansen lika med resistansen. Vid alla andra frekvenser är impedansen större.
+= Strömmen är störst vid resonans eftersom impedansen då är minst.
+## 3.108
+? Hur beror kondensatorns reaktans på frekvensen och kapacitansen?
+# Kondensatorns reaktans: \(X_C=\dfrac{1}{2\pi fC}\)
+$ X_C=\frac{1}{2\pi\cdot50\cdot22\cdot10^{-6}}\approx145~\Omega
+= Den kapacitiva reaktansen är 145 Ω.
+## 3.109
+? Vad gäller för de två reaktanserna vid resonans?
+# Resonansfrekvensen, där \(X_L=X_C\): \(f=\dfrac{1}{2\pi\sqrt{LC}}\)
+$ f=\frac{1}{2\pi\sqrt{0,25\cdot40\cdot10^{-6}}}\approx50,3~Hz
+= Kretsens resonansfrekvens är 50,3 Hz.
+## 3.112
+? Hur beror spolens reaktans på frekvensen? Vad ger den för ström?
+?a Hur beror spolens reaktans på frekvensen? Vilket samband finns mellan spänning, reaktans och ström?
+?b Vad händer med reaktansen när frekvensen fördubblas?
+a)
+# Spolens reaktans: \(X_L=2\pi fL\)
+$ X_L=2\pi\cdot50\cdot0,15\approx47,1~\Omega
+# Ohms lag med reaktansen: \(U=X_LI\), lös ut \(I\)
+$ I=\frac{230}{47,1}\approx4,9~A
+= Reaktansen är 47 Ω och strömmen är 4,9 A.
+b)
+# Reaktansen är proportionell mot frekvensen: \(X_L=2\pi fL\)
+Dubbelt så hög frekvens ger dubbelt så stor reaktans.
+# Ohms lag med reaktansen: \(U=X_LI\)
+Spänningen är oförändrad. Dubbelt så stor reaktans ger då halva strömmen.
+= Strömmen halveras.
+## 3.140
+? Hur beror spolens reaktans på frekvensen och induktansen?
+# Spolens reaktans: \(X_L=2\pi fL\)
+$ X_L=2\pi\cdot50\cdot0,35\approx110~\Omega
+= Den induktiva reaktansen är 110 Ω.
+## 3.141
+? Hur beror spolens reaktans på frekvensen och induktansen?
+# Spolens reaktans: \(X_L=2\pi fL\)
+$ X_L=2\pi\cdot400\cdot0,01\approx25~\Omega
+= Den induktiva reaktansen är 25 Ω.
+## 3.142
+? Hur beror kondensatorns reaktans på frekvensen och kapacitansen?
+# Kondensatorns reaktans: \(X_C=\dfrac{1}{2\pi fC}\)
+$ X_C=\frac{1}{2\pi\cdot50\cdot100\cdot10^{-6}}\approx32~\Omega
+= Den kapacitiva reaktansen är 32 Ω.
+## 3.143
+? Hur beror kondensatorns reaktans på frekvensen och kapacitansen?
+# Kondensatorns reaktans: \(X_C=\dfrac{1}{2\pi fC}\)
+$ X_C=\frac{1}{2\pi\cdot1000\cdot4,7\cdot10^{-6}}\approx34~\Omega
+= Den kapacitiva reaktansen är 34 Ω.
+## 3.144
+? Vad gäller för de två reaktanserna vid resonans?
+# Resonansfrekvensen, där \(X_L=X_C\): \(f=\dfrac{1}{2\pi\sqrt{LC}}\)
+$ f=\frac{1}{2\pi\sqrt{0,12\cdot22\cdot10^{-6}}}\approx98~Hz
+= Resonansfrekvensen är 98 Hz.
+## 3.303
+? Vad gäller för de två reaktanserna vid resonans?
+# Resonansfrekvensen, där \(X_L=X_C\): \(f=\dfrac{1}{2\pi\sqrt{LC}}\)
+$ f=\frac{1}{2\pi\sqrt{0,20\cdot80\cdot10^{-6}}}\approx39,8~Hz
+= Resonansfrekvensen är 40 Hz.
+## 3.311
+? Vad gäller för de två reaktanserna vid resonans? Hur beror resonansfrekvensen på kapacitansen?
+# Resonansfrekvensen, där \(X_L=X_C\): \(f=\dfrac{1}{2\pi\sqrt{LC}}\), lös ut \(C\)
+$ C=\frac{1}{(2\pi f)^2L}
+$ C=\frac{1}{(2\pi\cdot100\cdot10^3)^2\cdot2,5\cdot10^{-3}}\approx1,01\cdot10^{-9}~F
+# Fyra gånger så stor kapacitans
+Resonansfrekvensen är omvänt proportionell mot \(\sqrt{C}\), och \(\sqrt4=2\). Frekvensen halveras.
+$ f=\frac{100}{2}=50~kHz
+= Kapacitansen 1,01 nF ger 100 kHz. När den fyrdubblas blir resonansfrekvensen 50 kHz.
+## 3.423
+? Är kondensatorns reaktans proportionell eller omvänt proportionell mot frekvensen?
+# Kondensatorns reaktans: \(X_C=\dfrac{1}{2\pi fC}\)
+Den är mycket stor vid låga frekvenser och minskar när frekvensen ökar.
+# Spolens reaktans: \(X_L=2\pi fL\)
+Den är proportionell mot frekvensen och ger den räta linjen A.
+= Kurva B hör till kondensatorn.
+## 3.424
+? Vad vet du om reaktanserna där kurvorna skär varandra?
+# Lika stora reaktanser: \(2\pi fL=\dfrac{1}{2\pi fC}\), lös ut \(f\)
+$ f=\frac{1}{2\pi\sqrt{LC}}
+$ f=\frac{1}{2\pi\sqrt{0,10\cdot10\cdot10^{-6}}}\approx159~Hz
+= Reaktanserna är lika stora vid 159 Hz.
+## 3.425
+? Vad händer med kondensatorns reaktans när frekvensen fördubblas?
+# Reaktansen är omvänt proportionell mot frekvensen: \(X_C=\dfrac{1}{2\pi fC}\)
+Dubbelt så hög frekvens ger halva reaktansen.
+# Ohms lag med reaktansen: \(U=X_CI\)
+Spänningen är oförändrad. Halva reaktansen ger då dubbelt så stor ström.
+= Strömmen fördubblas.
+## 3.426
+? Är kondensatorns reaktans stor eller liten vid höga frekvenser?
+# Kondensatorns reaktans: \(X_C=\dfrac{1}{2\pi fC}\)
+Reaktansen är stor vid låga frekvenser, så bastonerna dämpas. Vid höga frekvenser är den liten.
+= Främst de höga tonerna når högtalaren.
+## 3.427
+? Hur stor är spolens reaktans? Vad ger den för ström?
+# Spolens reaktans: \(X_L=2\pi fL\)
+$ X_L=2\pi\cdot50\cdot0,30\approx94,2~\Omega
+# Ohms lag med reaktansen: \(U=X_LI\), lös ut \(I\)
+$ I=\frac{12}{94,2}\approx0,127~A
+= Strömmens effektivvärde är 0,13 A.
+## 3.428
+? Hur stor är spolens reaktans enligt mätvärdena?
+# Ohms lag med reaktansen: \(U=X_LI\), lös ut \(X_L\)
+$ X_L=\frac{5,0}{20\cdot10^{-3}}=250~\Omega
+# Spolens reaktans: \(X_L=2\pi fL\), lös ut \(L\)
+$ L=\frac{250}{2\pi\cdot1000}\approx0,0398~H
+= Spolens induktans är 40 mH.
+## 3.544
+? Vilket samband finns mellan spänning, reaktans och ström?
+# Ohms lag med reaktansen: \(U=X_LI\), lös ut \(I\)
+$ I=\frac{12}{40}=0,30~A
+= Strömmens effektivvärde är 0,30 A.
+## 3.545
+? Är kondensatorns reaktans proportionell eller omvänt proportionell mot frekvensen?
+# Reaktansen är omvänt proportionell mot frekvensen: \(X_C=\dfrac{1}{2\pi fC}\)
+Dubbelt så hög frekvens ger halva reaktansen.
+$ X_C=\frac{200}{2}=100~\Omega
+= Reaktansen vid 100 Hz är 100 Ω.
+## 3.546
+? Hur beror spolens reaktans på frekvensen?
+# Reaktansen är proportionell mot frekvensen: \(X_L=2\pi fL\)
+Tre gånger så hög frekvens ger tre gånger så stor reaktans.
+$ X_L=3\cdot30=90~\Omega
+= Reaktansen vid 150 Hz är 90 Ω.
+## 3.547
+? Vilka storheter bestämmer spolens reaktans? Vilken av dem är okänd?
+# Spolens reaktans: \(X_L=2\pi fL\), lös ut \(L\)
+$ L=\frac{314}{2\pi\cdot50}\approx1,0~H
+= Spolens induktans är 1,0 H.
+## 3.548
+? Vilka storheter bestämmer kondensatorns reaktans? Vilken av dem är okänd?
+# Kondensatorns reaktans: \(X_C=\dfrac{1}{2\pi fC}\), lös ut \(C\)
+$ C=\frac{1}{2\pi fX_C}
+$ C=\frac{1}{2\pi\cdot1000\cdot100}\approx1,6\cdot10^{-6}~F
+= Kapacitansen ska vara 1,6 µF.
+## 3.549
+? Vad gäller för de två reaktanserna vid resonans? Vilken storhet är okänd?
+# Resonansfrekvensen, där \(X_L=X_C\): \(f=\dfrac{1}{2\pi\sqrt{LC}}\), lös ut \(C\)
+$ C=\frac{1}{(2\pi f)^2L}
+$ C=\frac{1}{(2\pi\cdot1000)^2\cdot50\cdot10^{-3}}\approx5,1\cdot10^{-7}~F
+= Det behövs kapacitansen 0,51 µF.
+## 3.550
+? Den ena reaktansen växer med frekvensen och den andra minskar. Var möts de?
+# Vid resonans är reaktanserna lika stora
+Då tar spolen och kondensatorn ut varandra i kretsen.
+= \(X_L=X_C\).
+## 3.551
+? Är spolens reaktans stor eller liten vid låga frekvenser?
+# Spolens reaktans: \(X_L=2\pi fL\)
+Reaktansen är liten vid låga frekvenser och stor vid höga. De höga tonerna dämpas.
+= Främst de låga tonerna, basen, når högtalaren.

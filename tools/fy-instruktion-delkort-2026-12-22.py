@@ -33,6 +33,7 @@ DELAR2 = {
     '2.339': ('ab', TRÖSKEL), '2.349': ('abc', TRÖSKEL), '2.350': ('abc', TRÖSKEL),
 }
 DELAR2['2.510'] = ('a', 'Ett negativt värde betyder under jämviktsläget.')
+DELAR2['3.406'] = ('b', r'Koppars resistivitet är \\(1{,}7\\cdot10^{-8}\\) Ωm.')
 VATTEN = 'Vattnets densitet är 998 kg/m³.'
 GULD = 'Guld har densiteten 19,3 g/cm³ och silver 10,5 g/cm³.'
 DELAR1 = {

@@ -1,0 +1,401 @@
+## 3.19
+? Hur hör periodtiden ihop med frekvensen? Hur många perioder hinner spänningen göra på en sekund?
+# Periodtiden: \(T=\dfrac{1}{f}\)
+$ T=\frac{1}{50}=0,020~s
+# Antalet perioder: \(n=ft\)
+$ n=50\cdot0,50=25
+= Periodtiden är 0,020 s. Spänningen hinner göra 25 hela perioder.
+## 3.20
+? Hur hör toppvärdet ihop med effektivvärdet? Vilket av värdena ger medeleffekten?
+?a Hur hör toppvärdet ihop med effektivvärdet?
+?b Hur stor ström driver effektivvärdet genom motståndet?
+a)
+# Toppvärdet är \(\sqrt2\) gånger effektivvärdet: \(\hat u=\sqrt2\,U\)
+$ \hat u=\sqrt2\cdot230\approx325~V
+= Toppvärdet är 325 V.
+b)
+# Ohms lag med effektivvärden: \(U=RI\), lös ut \(I\)
+$ I=\frac{230}{46}=5,0~A
+# Medeleffekten: \(P=UI\)
+$ P=230\cdot5,0=1150~W
+= Medeleffekten är cirka 1,2 kW.
+## 3.21
+? Vad betyder talen 170 och \(100\pi\) i uttrycket för spänningen?
+?a Vad betyder talet \(100\pi\) i uttrycket? Hur hör det ihop med frekvensen?
+?b Vad betyder talet 170 i uttrycket? Hur hör effektivvärdet ihop med det?
+?c Hur stort är spänningens effektivvärde? Vilket samband finns mellan spänning, resistans och ström?
+?d Hur stor är medeleffekten? Hur många sekunder är 3,0 minuter?
+a)
+# Jämför med \(u=\hat u\sin(\omega t)\) och \(\omega=2\pi f\)
+Talet framför \(t\) är \(\omega=100\pi\).
+$ f=\frac{100\pi}{2\pi}=50~Hz
+= Frekvensen är 50 Hz.
+b)
+# Effektivvärdet: \(U=\dfrac{\hat u}{\sqrt2}\)
+Toppvärdet är 170 V.
+$ U=\frac{170}{\sqrt2}\approx120~V
+= Spänningens effektivvärde är 120 V.
+c)
+# Effektivvärdet: \(U=\dfrac{\hat u}{\sqrt2}\)
+$ U=\frac{170}{\sqrt2}\approx120,2~V
+# Ohms lag med effektivvärden: \(U=RI\), lös ut \(I\)
+$ I=\frac{120,2}{34}\approx3,5~A
+= Strömmens effektivvärde är 3,5 A.
+d)
+# Effektivvärdet: \(U=\dfrac{\hat u}{\sqrt2}\)
+$ U=\frac{170}{\sqrt2}\approx120,2~V
+# Ohms lag med effektivvärden: \(U=RI\), lös ut \(I\)
+$ I=\frac{120,2}{34}\approx3,535~A
+# Energin: \(E=UIt\)
+Tiden är 3,0 min, alltså 180 s.
+$ E=120,2\cdot3,535\cdot180\approx76500~J
+= Energin är 76 500 J.
+## 3.31
+? Hur stor är flödesändringen när fältet vänder riktning? Hur lång tid tar ett halvt varv?
+# Flödesändringen under ett halvt varv: \(|\Delta\Phi|=2BA\)
+Flödet går från \(BA\) åt ena hållet till \(BA\) åt andra hållet.
+$ |\Delta\Phi|=2\cdot0,18\cdot3,2\cdot10^{-4}=1,152\cdot10^{-4}~Wb
+# Tiden för ett halvt varv
+$ \Delta t=\frac{0,50}{6,0}\approx0,0833~s
+# Faradays induktionslag: \(|e|=N\dfrac{|\Delta\Phi|}{\Delta t}\)
+$ |e|=350\cdot\frac{1,152\cdot10^{-4}}{0,0833}\approx0,48~V
+= Medelvärdet av spänningen är 0,48 V.
+## 3.32
+? Hur hör effekt, spänning och ström ihop? Hur mycket energi behöver vattnet?
+# Elektrisk effekt: \(P=UI\), lös ut \(I\)
+$ I=\frac{2000}{230}\approx8,70~A
+# Ohms lag: \(U=RI\), lös ut \(R\)
+$ R=\frac{230}{8,70}\approx26~\Omega
+# Energin som vattnet behöver: \(E=cm\Delta T\)
+Massan är 1,2 kg och temperaturen ska öka 80 °C.
+$ E=4180\cdot1,2\cdot80\approx4,01\cdot10^5~J
+# Effekten som går till vattnet
+$ 0,85\cdot2000=1700~W
+# Tiden: \(P=\dfrac{E}{t}\), lös ut \(t\)
+$ t=\frac{4,01\cdot10^5}{1700}\approx236~s
+= Strömmen är 8,7 A och resistansen 26 Ω. Uppvärmningen tar 236 s, alltså 3,9 minuter.
+## 3.77
+? Hur hör spänningarna ihop med antalet varv? Vad är lika stort på båda sidor om transformatorn är förlustfri?
+# Spänningarna förhåller sig som varvtalen: \(\dfrac{U_2}{U_1}=\dfrac{N_2}{N_1}\)
+$ U_2=230\cdot\frac{40}{800}=11,5~V
+# Förlustfri transformator, lika stor effekt: \(U_1I_1=U_2I_2\), lös ut \(I_1\)
+$ I_1=\frac{11,5\cdot3,0}{230}=0,15~A
+= Spänningen över sekundärlindningen är 11,5 V. Primärströmmen är 0,15 A.
+## 3.78
+? Hur stor är strömmen i ledningen vid varje spänning? Hur beror förlusten på strömmen?
+# Överföring vid 20 kV: \(P=UI\), lös ut \(I\)
+$ I=\frac{5,0\cdot10^6}{20\cdot10^3}=250~A
+# Förlusten i ledningen: \(P_{\text{förlust}}=RI^2\)
+$ P_{\text{förlust}}=4,0\cdot250^2=2,5\cdot10^5~W
+# Överföring vid 400 kV
+$ I=\frac{5,0\cdot10^6}{400\cdot10^3}=12,5~A
+$ P_{\text{förlust}}=4,0\cdot12,5^2=625~W
+# Jämför
+Spänningen är 20 gånger högre. Strömmen blir då 20 gånger mindre och förlusten \(20^2=400\) gånger mindre.
+= Förlusten är 0,25 MW vid 20 kV och 625 W vid 400 kV. Högre spänning ger mindre ström och därför mycket mindre förluster.
+## 3.79
+? Vad händer med flödet genom slingan under ett varv? När ändras det snabbast, och när ändras det inte alls?
+# Spänningen beror på hur snabbt flödet ändras
+Under ett halvt varv ökar flödet genom slingan, och under nästa halva minskar det. Ökning och minskning ger spänning åt olika håll.
+# Planet parallellt med fältet
+Flödet är noll men ändras som snabbast.
+# Planet vinkelrätt mot fältet
+Flödet är störst. Just då vänder det från att öka till att minska, så det ändras inte.
+= Flödet omväxlande ökar och minskar, så spänningen växlar tecken två gånger per varv. Den är störst när slingans plan är parallellt med fältet och noll när planet är vinkelrätt mot fältet.
+## 3.89
+? Hur stor är vinkelhastigheten? Vilka storheter bestämmer toppvärdet?
+# Vinkelhastigheten: \(\omega=2\pi f\)
+$ \omega=2\pi\cdot50\approx314~rad/s
+# Toppvärdet för en roterande spole: \(\hat u=NBA\omega\)
+$ \hat u=200\cdot0,25\cdot40\cdot10^{-4}\cdot314\approx62,8~V
+# Effektivvärdet: \(U=\dfrac{\hat u}{\sqrt2}\)
+$ U=\frac{62,8}{\sqrt2}\approx44~V
+= Toppvärdet är 63 V och effektivvärdet är 44 V.
+## 3.106
+? Hur hör effektivvärdet ihop med toppvärdet?
+# Effektivvärdet: \(U=\dfrac{\hat u}{\sqrt2}\)
+$ U=\frac{325}{\sqrt2}\approx230~V
+= Spänningens effektivvärde är 230 V.
+## 3.135
+? Hur hör effektivvärdet ihop med toppvärdet?
+# Effektivvärdet: \(U=\dfrac{\hat u}{\sqrt2}\)
+$ U=\frac{48}{\sqrt2}\approx34~V
+= Effektivvärdet är 34 V.
+## 3.136
+? Hur hör effektivvärdet ihop med toppvärdet?
+# Effektivvärdet: \(U=\dfrac{\hat u}{\sqrt2}\)
+$ U=\frac{170}{\sqrt2}\approx120~V
+= Effektivvärdet är 120 V.
+## 3.137
+? Vad betyder talet \(120\pi\) i uttrycket? Hur hör det ihop med frekvensen?
+# Jämför med \(u=\hat u\sin(\omega t)\) och \(\omega=2\pi f\)
+Talet framför \(t\) är \(\omega=120\pi\).
+$ f=\frac{120\pi}{2\pi}=60~Hz
+= Frekvensen är 60 Hz.
+## 3.138
+? Vad betyder talet \(200\pi\) i uttrycket? Hur hör det ihop med frekvensen?
+# Jämför med \(u=\hat u\sin(\omega t)\) och \(\omega=2\pi f\)
+Talet framför \(t\) är \(\omega=200\pi\).
+$ f=\frac{200\pi}{2\pi}=100~Hz
+= Frekvensen är 100 Hz.
+## 3.139
+? Hur stor ström driver effektivvärdet genom motståndet?
+# Ohms lag med effektivvärden: \(U=RI\), lös ut \(I\)
+$ I=\frac{230}{92}=2,5~A
+# Medeleffekten: \(P=UI\)
+$ P=230\cdot2,5=575~W
+= Medeleffekten är 575 W.
+## 3.107
+? Vad händer med flödet genom spolen under ett varv? När ändras det snabbast?
+# Spänningen beror på hur snabbt flödet ändras
+Under ett halvt varv ökar flödet genom spolen, och under nästa halva minskar det. Ökning och minskning ger spänning åt olika håll.
+# Spänningen är störst när flödet ändras snabbast
+Det är när spolens plan är parallellt med fältet. Då är flödet noll. När planet är vinkelrätt mot fältet är flödet störst, men just då ändras det inte.
+= Flödet omväxlande ökar och minskar, så spänningen byter riktning två gånger per varv. Den är störst när spolens plan är parallellt med fältet.
+## 3.306
+? Vilket av växelspänningens värden motsvarar likspänningen?
+# Effektivvärdet ger samma medeleffekt som en lika stor likspänning
+Växelspänningens effektivvärde är alltså 230 V.
+# Toppvärdet är \(\sqrt2\) gånger effektivvärdet: \(\hat u=\sqrt2\,U\)
+$ \hat u=\sqrt2\cdot230\approx325~V
+= Växelspänningens toppvärde är 325 V.
+## 3.307
+? Vilket samband finns mellan spänning, resistans och ström?
+# Ohms lag med effektivvärden: \(U=RI\), lös ut \(I\)
+$ I=\frac{230}{46}=5,0~A
+= Strömmens effektivvärde är 5,0 A.
+## GY25-FY2-TR-01
+? Hur hör spänningarna ihop med antalet varv?
+# Spänningarna förhåller sig som varvtalen: \(\dfrac{U_2}{U_1}=\dfrac{N_2}{N_1}\)
+$ U_2=230\cdot\frac{120}{1200}=23~V
+= Sekundärspänningen är 23 V.
+## GY25-FY2-TR-02
+? Vad är lika stort på båda sidor av en ideal transformator? Hur beror förlusten i en ledning på strömmen?
+# Ideal transformator, lika stor effekt: \(U_1I_1=U_2I_2\), lös ut \(I_2\)
+$ I_2=\frac{10\cdot10^3\cdot800}{400\cdot10^3}=20~A
+# Förlusten i en ledning: \(P_{\text{förlust}}=RI^2\)
+Samma effekt vid högre spänning ger mindre ström. Förlusten beror på strömmen i kvadrat och minskar därför kraftigt.
+= Strömmen på högspänningssidan är 20 A. Hög spänning ger liten ström och därför små förluster i ledningarna.
+## GY25-FY2-TR-03
+? Vilka storheter påverkar hur snabbt flödet genom spolen ändras?
+# Faradays induktionslag: \(|e|=N\dfrac{|\Delta\Phi|}{\Delta t}\)
+Spänningen beror på antalet varv och på hur snabbt flödet genom varje varv ändras.
+# Fler varv
+Samma flödesändring ger spänning i fler varv, och spänningarna adderas.
+# Snabbare rotation
+Flödesändringen är lika stor men sker på kortare tid.
+# Andra möjligheter
+Ett starkare magnetfält eller en större spolarea ger större flödesändring.
+= Toppvärdet ökar till exempel om spolen får fler varv eller roterar snabbare, eftersom båda ger större flödesändring per sekund genom hela spolen.
+## 3.400
+? Hur stor är vinkelhastigheten? Vilka storheter bestämmer toppvärdet?
+# Vinkelhastigheten: \(\omega=2\pi f\)
+Spolen roterar 1 500 varv på 60 s.
+$ \omega=2\pi\cdot\frac{1500}{60}\approx157~rad/s
+# Toppvärdet för en roterande spole: \(\hat u=NBA\omega\)
+$ \hat u=100\cdot20,0\cdot10^{-6}\cdot0,200^2\cdot157\approx0,0126~V
+= Toppvärdet är 0,0126 V.
+## 3.401
+? Hur stor är vinkelhastigheten? Vilka storheter bestämmer toppvärdet?
+# Vinkelhastigheten: \(\omega=2\pi f\)
+$ \omega=2\pi\cdot60\approx377~rad/s
+# Toppvärdet för en roterande spole: \(\hat u=NBA\omega\)
+$ \hat u=1000\cdot0,20\cdot0,10\cdot377=7540~V
+= Toppvärdet är 7 540 V.
+## 3.402
+? Hur stor är vinkelhastigheten? Hur beskriver man spänningen som funktion av tiden?
+?a Hur stor är vinkelhastigheten? Vilka storheter bestämmer toppvärdet?
+?b Hur många varv har spolen roterat efter 0,50 s?
+?c Hur beskriver man spänningen som funktion av tiden? Vilken vinkel ger 30 V?
+# Vinkelhastigheten: \(\omega=2\pi f\)
+Spolen roterar 120 varv på 60 s, alltså 2,0 varv per sekund.
+$ \omega=2\pi\cdot2,0\approx12,57~rad/s
+a)
+# Toppvärdet för en roterande spole: \(\hat u=NBA\omega\)
+$ \hat u=500\cdot0,60\cdot0,080\cdot0,20\cdot12,57\approx60~V
+= Toppvärdet är 60 V.
+b)
+# Antalet varv efter 0,50 s
+$ 2,0\cdot0,50=1,0
+Spolen har roterat ett helt varv och är tillbaka i samma läge som vid \(t=0\).
+= Spänningen är 0 V.
+c)
+# Toppvärdet för en roterande spole: \(\hat u=NBA\omega\)
+$ \hat u=500\cdot0,60\cdot0,080\cdot0,20\cdot12,57\approx60,3~V
+# Spänningen som funktion av tiden: \(u=\hat u\sin(\omega t)\)
+$ 60,3\sin(12,57t)=30
+$ \sin(12,57t)\approx0,4975
+$ 12,57t\approx0,5207
+$ t=\frac{0,5207}{12,57}\approx0,041~s
+= Spänningen når 30 V efter 0,041 s.
+## 3.403
+? Hur beror toppvärdet på varvtalet?
+# Toppvärdet är proportionellt mot varvtalet: \(\hat u=NBA\omega\)
+$ \hat u=12,7\cdot\frac{2500}{1100}\approx28,9~V
+= Toppvärdet blir 28,9 V.
+## 3.404
+? Hur stor är vinkelhastigheten? Vilka storheter bestämmer toppvärdet?
+?a Hur stor är vinkelhastigheten? Vilka storheter bestämmer toppvärdet?
+?b Hur stort är toppvärdet? Hur hör effektivvärdet ihop med det?
+?c Hur beror spänningen på hur snabbt spolen roterar?
+a)
+# Vinkelhastigheten: \(\omega=2\pi f\)
+$ \omega=2\pi\cdot120\approx754~rad/s
+# Toppvärdet för en roterande spole: \(\hat u=NBA\omega\)
+$ \hat u=550\cdot0,55\cdot\pi\cdot0,080^2\cdot754\approx4590~V
+= Toppvärdet är 4 590 V.
+b)
+# Vinkelhastigheten: \(\omega=2\pi f\)
+$ \omega=2\pi\cdot120\approx754~rad/s
+# Toppvärdet för en roterande spole: \(\hat u=NBA\omega\)
+$ \hat u=550\cdot0,55\cdot\pi\cdot0,080^2\cdot754\approx4590~V
+# Effektivvärdet: \(U=\dfrac{\hat u}{\sqrt2}\)
+$ U=\frac{4590}{\sqrt2}\approx3240~V
+= Effektivvärdet är 3 240 V.
+c)
+# Spänningen är proportionell mot antalet varv per sekund: \(\hat u=NBA\omega\)
+Dubbelt så hög spänning kräver dubbelt så snabb rotation.
+$ 2\cdot120=240
+= Spolen ska rotera 240 varv per sekund.
+## 3.405
+? Hur hör toppvärdet ihop med effektivvärdet? Vilka storheter bestämmer spänningens toppvärde?
+?a Hur hör toppvärdet ihop med effektivvärdet?
+?b Hur stort är spänningens toppvärde? Vilka storheter bestämmer det?
+a)
+# Toppvärdet är \(\sqrt2\) gånger effektivvärdet: \(\hat\imath=\sqrt2\,I\)
+$ \hat\imath=\sqrt2\cdot70,0\approx99,0~A
+= Strömmens toppvärde är 99,0 A.
+b)
+# Toppvärdet är \(\sqrt2\) gånger effektivvärdet: \(\hat u=\sqrt2\,U\)
+$ \hat u=\sqrt2\cdot150\approx212~V
+# Vinkelhastigheten: \(\omega=2\pi f\)
+$ \omega=2\pi\cdot85\approx534~rad/s
+# Toppvärdet för en roterande spole: \(\hat u=NBA\omega\), lös ut \(A\)
+$ A=\frac{212}{950\cdot0,030\cdot534}\approx0,0139~m^2
+= Spolens tvärsnittsarea är 139 cm².
+## 3.406
+? Vilket toppvärde måste spänningen ha? Hur mycket spänning går förlorad i spolens egen resistans?
+?a Vilket toppvärde måste spänningen ha? Vilka storheter bestämmer det?
+?b Hur stor ström går genom lampan och spolen? Hur stor resistans har spolens tråd?
+a)
+# Toppvärdet är \(\sqrt2\) gånger effektivvärdet: \(\hat u=\sqrt2\,U\)
+$ \hat u=\sqrt2\cdot12,0\approx16,97~V
+# Toppvärdet för en roterande spole: \(\hat u=NBA\omega\), lös ut \(\omega\)
+$ \omega=\frac{16,97}{85\cdot0,65\cdot0,060^2}\approx85,3~rad/s
+# Vinkelhastigheten: \(\omega=2\pi f\), lös ut \(f\)
+$ f=\frac{85,3}{2\pi}\approx13,6
+= Spolen ska rotera 14 varv per sekund.
+b)
+# Strömmen genom lampan: \(P=UI\), lös ut \(I\)
+$ I=\frac{25,0}{12,0}\approx2,083~A
+# Trådens längd och tvärsnittsarea
+$ l=85\cdot4\cdot0,060=20,4~m
+$ A=\pi\cdot(0,295\cdot10^{-3})^2\approx2,734\cdot10^{-7}~m^2
+# Spolens resistans: \(R=\dfrac{\rho l}{A}\)
+$ R=\frac{1,7\cdot10^{-8}\cdot20,4}{2,734\cdot10^{-7}}\approx1,268~\Omega
+# Den inducerade spänningen ska räcka till både spolen och lampan
+$ U=12,0+1,268\cdot2,083\approx14,64~V
+$ \hat u=\sqrt2\cdot14,64\approx20,70~V
+# Toppvärdet för en roterande spole: \(\hat u=NBA\omega\), lös ut \(\omega\)
+$ \omega=\frac{20,70}{85\cdot0,65\cdot0,060^2}\approx104~rad/s
+# Vinkelhastigheten: \(\omega=2\pi f\), lös ut \(f\)
+$ f=\frac{104}{2\pi}\approx16,6
+= Det krävs 17 varv per sekund.
+## 3.407
+? Hur stor är vinkelhastigheten när ett kvarts varv tar 0,335 s?
+?a Hur många radianer är 90°? Vilka storheter bestämmer toppvärdet?
+?b Hur stort är spänningens toppvärde? Hur hör effektivvärdet ihop med det?
+?c Hur stort är spänningens toppvärde? Vilket samband finns mellan spänning, resistans och ström?
+?d Hur stort är strömmens toppvärde? Hur hör effektivvärdet ihop med det?
+# Vinkelhastigheten: \(\omega=\dfrac{\Delta v}{\Delta t}\)
+Vinkeln 90° är \(\dfrac{\pi}{2}\) radianer.
+$ \omega=\frac{\pi/2}{0,335}\approx4,69~rad/s
+# Toppvärdet för en roterande spole: \(\hat u=NBA\omega\)
+$ \hat u=28\cdot1,25\cdot0,0280^2\cdot4,69\approx0,1287~V
+a)
+= Spänningens toppvärde är 0,13 V.
+b)
+# Effektivvärdet: \(U=\dfrac{\hat u}{\sqrt2}\)
+$ U=\frac{0,1287}{\sqrt2}\approx0,091~V
+= Spänningens effektivvärde är 0,091 V.
+c)
+# Ohms lag med toppvärden: \(\hat u=R\hat\imath\), lös ut \(\hat\imath\)
+$ \hat\imath=\frac{0,1287}{0,780}\approx0,165~A
+= Strömmens toppvärde är 0,165 A.
+d)
+# Ohms lag med toppvärden: \(\hat u=R\hat\imath\), lös ut \(\hat\imath\)
+$ \hat\imath=\frac{0,1287}{0,780}\approx0,165~A
+# Effektivvärdet: \(I=\dfrac{\hat\imath}{\sqrt2}\)
+$ I=\frac{0,165}{\sqrt2}\approx0,117~A
+= Strömmens effektivvärde är 0,117 A.
+## 3.408
+? Hur stort är spänningens toppvärde? Vilka storheter bestämmer det?
+# Toppvärdet är \(\sqrt2\) gånger effektivvärdet: \(\hat u=\sqrt2\,U\)
+$ \hat u=\sqrt2\cdot120\approx169,7~V
+# Vinkelhastigheten: \(\omega=2\pi f\)
+$ \omega=2\pi\cdot60,0\approx377~rad/s
+# Toppvärdet för en roterande spole: \(\hat u=NBA\omega\), lös ut \(B\)
+$ B=\frac{169,7}{500\cdot26\cdot10^{-4}\cdot377}\approx0,35~T
+= Flödestätheten är 0,35 T.
+## 3.409
+? Hur snabbt roterar dynamons spole? Hur snabbt roterar då framhjulet?
+# Toppvärdet för en roterande spole: \(\hat u=NBA\omega\), lös ut \(\omega\)
+$ \omega=\frac{6,0}{75\cdot0,10\cdot26\cdot10^{-4}}\approx307,7~rad/s
+# Framhjulet roterar 44 gånger långsammare
+$ \omega_{\text{hjul}}=\frac{307,7}{44}\approx6,99~rad/s
+# Farten: \(v=\omega r\)
+$ v=6,99\cdot0,33\approx2,3~m/s
+= Cyklisten cyklar med farten 2,3 m/s.
+## 3.410
+? Vilka storheter bestämmer toppvärdet? Hur hör kvadratens sida ihop med arean?
+# Toppvärdet för en roterande spole: \(\hat u=NBA\omega\), lös ut \(A\)
+$ A=\frac{75,0}{248\cdot0,170\cdot79,1}\approx0,02249~m^2
+# Kvadratens area: \(A=s^2\), lös ut \(s\)
+$ s=\sqrt{0,02249}\approx0,150~m
+= Kvadratens sida är 0,150 m.
+## 3.412
+? Hur stort är spänningens toppvärde? Hur stor är arean i kvadratmeter?
+# Toppvärdet är \(\sqrt2\) gånger effektivvärdet: \(\hat u=\sqrt2\,U\)
+$ \hat u=\sqrt2\cdot230\approx325~V
+# Vinkelhastigheten: \(\omega=2\pi f\)
+$ \omega=2\pi\cdot50,0\approx314~rad/s
+# Toppvärdet för en roterande spole: \(\hat u=NBA\omega\), lös ut \(N\)
+Arean 2,2 dm² är 0,022 m².
+$ N=\frac{325}{69\cdot10^{-6}\cdot0,022\cdot314}\approx6,8\cdot10^5
+= Spolen måste ha minst 6,8·10⁵ varv.
+## 3.413
+? Hur stort är spänningens toppvärde? Vilken area ger det toppvärdet?
+# Toppvärdet är \(\sqrt2\) gånger effektivvärdet: \(\hat u=\sqrt2\,U\)
+$ \hat u=\sqrt2\cdot230\approx325~V
+# Vinkelhastigheten: \(\omega=2\pi f\)
+$ \omega=2\pi\cdot50,0\approx314~rad/s
+# Toppvärdet för en roterande spole: \(\hat u=NBA\omega\), lös ut \(A\)
+$ A=\frac{325}{100\cdot0,50\cdot314}\approx0,0207~m^2
+# Cirkelns area: \(A=\pi r^2\), lös ut \(r\)
+$ r=\sqrt{\frac{0,0207}{\pi}}\approx0,081~m
+= Spolens radie är 0,081 m.
+## 3.414
+? Hur fort cyklar cyklisten efter 5,10 s? Hur snabbt roterar då dynamons spole?
+# Farten vid konstant acceleration: \(v=at\)
+$ v=0,0550\cdot5,10=0,2805~m/s
+# Framhjulets vinkelhastighet: \(v=\omega r\), lös ut \(\omega\)
+$ \omega_{\text{hjul}}=\frac{0,2805}{0,33}=0,85~rad/s
+# Dynamon roterar 38 gånger så snabbt
+$ \omega=38\cdot0,85=32,3~rad/s
+# Toppvärdet för en roterande spole: \(\hat u=NBA\omega\)
+$ \hat u=125\cdot0,0900\cdot38,6\cdot10^{-4}\cdot32,3\approx1,40~V
+= Spänningens toppvärde är 1,40 V.
+## 3.535
+? Vad är spänningens effektivvärde? Vilka delar av kretsen omvandlar elektrisk energi?
+# Effektivvärdet: \(U=\dfrac{\hat u}{\sqrt2}\)
+$ U_1=\frac{34}{\sqrt2}\approx24,04~V
+# Spänningarna förhåller sig som varvtalen: \(\dfrac{U_2}{U_1}=\dfrac{N_2}{N_1}\)
+$ U_2=24,04\cdot\frac{500}{100}=120,2~V
+# Ohms lag för kablarna och värmeelementet i serie: \(U=RI\), lös ut \(I\)
+$ I_2=\frac{120,2}{8,0+120}\approx0,939~A
+# Generatorns elektriska effekt: \(P=UI\)
+Den ideala transformatorn har inga förluster.
+$ P=120,2\cdot0,939\approx112,9~W
+# Verkningsgrad: \(\eta=\dfrac{P_{\text{ut}}}{P_{\text{in}}}\), lös ut \(P_{\text{in}}\)
+$ P_{\text{in}}=\frac{112,9}{0,80}\approx141~W
+= Den mekaniska effekten måste vara 140 W.

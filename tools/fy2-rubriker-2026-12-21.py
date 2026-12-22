@@ -48,6 +48,11 @@ TEXT = {
     '2.522': [('massan 2,7 kg', 'massan 1,8 kg'), ('fjäderkonstanten 310 N/m', 'fjäderkonstanten 250 N/m'), ('När det är 0,020 m', 'När det är 0,030 m'), ('farten 0,55 m/s', 'farten 0,64 m/s')],
     '2.523': [('massan 885 g', 'massan 640 g'), ('fjäderkonstanten 184 N/m', 'fjäderkonstanten 125 N/m'), ('farten 2,26 m/s', 'farten 1,45 m/s')],
     # 3.443 och 3.538 hade samma tal som 3.508 respektive samma kvot som 3.511.
+    '3.135': [('toppvärdet 325 V', 'toppvärdet 48 V')],
+    '3.140': [('induktansen 0,2 H', 'induktansen 0,35 H')],
+    '3.303': [('C=50', 'C=80')],
+    '3.406': [(r'<p>Koppars resistivitet är \(1{,}7\cdot10^{-8}\) Ωm.</p>', '')],
+    '3.535': [('kablarnas sammanlagda resistans', 'kablarnas totala resistans')],
     '3.443': [('jordmagnetfältet 50 µT', 'jordmagnetfältet 54 µT'), ('vektor B, 50 mikrotesla', 'vektor B, 54 mikrotesla'), ('B = 50 µT', 'B = 54 µT')],
     '3.438': [('En 0,50 m lång stav rör sig med farten 4,0 m/s', 'En 0,35 m lång stav rör sig med farten 6,0 m/s')],
     '3.533': [('utvecklas sammanlagt', 'utvecklas totalt')],
@@ -87,6 +92,9 @@ NYA_SVAR = {
     '3.438': [2, 0.60 * 0.35 * 3.0],
     # 3.91: rätt svar var avrundat till 2, så 2,05 underkändes.
     '3.91': [2, 0.012 * 9.82 * 0.25 / (0.80 * 0.15)**2],
+    '3.135': [3, 48 / sqrt(2)],
+    '3.140': [3, 2 * pi * 50 * 0.35],
+    '3.303': [3, 1 / (2 * pi * sqrt(0.20 * 80e-6))],
     '3.443': [3, 54 * cos(70 * pi / 180)],
     '3.538': [2, atan(44 / 16) * 180 / pi],
     '2.45': [2, 0.64 * 7200**2 / 1.5**2 / 1000],

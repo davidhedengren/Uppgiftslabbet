@@ -32,6 +32,8 @@ Kvalitetslyftet fas 5, påbörjat 2026-12-22 (Claude Code). 1 471 av 1 928 facit
 | Jordens magnetfält (`jordens_magnetfalt`) | 39 | 2026-12-22 |
 | Induktion (`induktion`) | 45 | 2026-12-22 |
 | Induktion i ledare (`induktion_ledare`) | 40 | 2026-12-22 |
+| Växelström (`vaxelstrom`) | 36 | 2026-12-22 |
+| Växelström, spole och kondensator (`vaxelstrom_spole_kondensator`) | 27 | 2026-12-22 |
 
 ## Ronder
 
@@ -107,6 +109,13 @@ Kvalitetslyftet fas 5, påbörjat 2026-12-22 (Claude Code). 1 471 av 1 928 facit
 - 3.438 var nästan samma uppgift som 3.421 och har fått ny längd och fart.
 - 3.76, 3.92–3.96 och 3.18 hade en ledtråd som bara räknade upp formler. De har fått egna frågor.
 
+### Rond 10, 2026-12-22
+
+- 3.406 visade kopparns resistivitet i den gemensamma inledningen, även i del a som inte behöver den. Den står nu bara i instruktionen till del b.
+- 3.135, 3.140 och 3.303 hade samma tal som 3.106, 3.22 och 3.109. De har fått nya tal.
+- 3.24, 3.79 och 3.20 hade ledtrådar som slutade mitt i en mening eller handlade om något annat. De är omskrivna.
+- 3.32 hade en ledtråd om sinusuttryck, trots att uppgiften handlar om en vattenkokare.
+
 ## Kvar att göra
 
-- 592 facit utan rubriker.
+- 529 facit utan rubriker.
