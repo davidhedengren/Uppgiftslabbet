@@ -3105,3 +3105,14 @@ test('hela Ma2 efter fas 5: inget ”alltså” i facit och kommentar till varje
   }
   assert.match(id('5.188').alternativ.find(a => a.txt === 'Hälften.').kommentar, /21 minuter/);
 });
+
+test('potensfunktioner: den sista mallserien har olika representationer', () => {
+  assert.match(id('2.1182').t, /<table>/);
+  assert.match(id('2.1732').t, /<svg/);
+  assert.doesNotMatch(id('2.1732').t, /#d7e0e7/i);
+  assert.match(id('2.1738').t, /f\(4\)=10/);
+  assert.match(id('2.1729').t, /går genom punkterna/);
+  for (const x of ['2.1182', '2.1732', '2.1738']) assert.doesNotMatch(id(x).t, /går genom punkterna/, x);
+  assert.deepEqual(id('2.1732').rättSvar, [2.5, 2]);
+  assert.match(id('2.1732').s, /Läs av punkterna/);
+});

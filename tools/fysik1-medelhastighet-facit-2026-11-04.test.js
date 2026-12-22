@@ -48,7 +48,7 @@ test('Oberoende kontroller av tidsstart, vägsträcka, relativ fart och modellgr
  assert.equal(200/(100/80+100/120),96);assert.match(q('3.97').s,/96/);
  assert.ok(Math.abs(90/(1.2+.8)+90/(1.2-.8)-270)<1e-10);
  assert.match(q('3.234').s,/270/);assert.match(q('3.234').s,/v-u/);
- assert.match(q('3.229').s,/v_1\\gt V\/2/);
+ assert.match(q('3.229').s,/v_1\\gt \\d?frac\{V\}\{2\}/);
  assert.equal((340+2)*.600/2,102.6);assert.match(q('3.238').s,/102\{,\}6/);
  assert.ok(Math.abs((500/42.38)*.030-.35394053798961775)<1e-12);
  assert.match(q('3.237').s,/0\{,\}354/);
