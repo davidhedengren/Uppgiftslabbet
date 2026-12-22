@@ -81328,8 +81328,8 @@ window.BANK = [
     "omr": "kopplingar",
     "niva": "E",
     "poang": "(3/0/0)",
-    "t": "<p>Ett kylskåp har effekten 120 W när kompressorn arbetar. Den arbetar 30 % av tiden. Elpriset är 2,5 kr/kWh.</p><ol type=\"a\"><li>Hur mycket elenergi används under ett år?</li><li>Vad kostar elen?</li><li>Förklara vad som händer med rummets temperatur om kylskåpsdörren lämnas öppen.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Kompressorn arbetar 30 % av året. Effekten under drift är 120 W = 0,120 kW.</p></li><li><p class=\"facit-rubrik\">Beräkna kompressorns arbetstid</p><div class=\"facit-matte\">\\[t=0{,}30\\cdot365\\cdot24=2628\\ \\mathrm h\\]</div></li><li><p class=\"facit-rubrik\">Energi: \\(E=Pt\\)</p><div class=\"facit-matte\">\\[E=0{,}120\\cdot2628=315{,}36\\ \\mathrm{kWh}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(315{,}36\\ \\mathrm{kWh}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elkostnad: \\(K=E\\cdot\\text{pris per kWh}\\)</p><p>Använd årsenergin från a).</p><div class=\"facit-matte\">\\[K=315{,}36\\cdot2{,}5=788{,}4\\ \\mathrm{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(788{,}4\\ \\mathrm{kr}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energibevarande i rummet</p><p>Kylskåpet flyttar värme från insidan till rummet. När dörren är öppen tas den värmen från samma rum som den lämnas till. Dessutom omvandlas den tillförda elenergin till värme.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kylskåpet tillför värme till rummet, så det kyler inte rummet med öppen dörr.</p></div></div></div>",
+    "t": "<p>Ett kylskåp har effekten 120 W när kompressorn arbetar. Den arbetar 30 % av tiden. Elpriset är 2,5 kr/kWh.</p><ol type=\"a\"><li>Hur mycket elenergi används under ett år?</li><li>Vad kostar elen?</li><li>Kylskåpsdörren lämnas öppen. Förklara vad som händer med temperaturen om ingen värme lämnar rummet.</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Kompressorn arbetar 30 % av året. Effekten under drift är 120 W = 0,120 kW.</p></li><li><p class=\"facit-rubrik\">Beräkna kompressorns arbetstid</p><div class=\"facit-matte\">\\[t=0{,}30\\cdot365\\cdot24=2628\\ \\mathrm h\\]</div></li><li><p class=\"facit-rubrik\">Energi: \\(E=Pt\\)</p><div class=\"facit-matte\">\\[E=0{,}120\\cdot2628=315{,}36\\ \\mathrm{kWh}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(315{,}36\\ \\mathrm{kWh}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elkostnad: \\(K=E\\cdot\\text{pris per kWh}\\)</p><p>Använd årsenergin från a).</p><div class=\"facit-matte\">\\[K=315{,}36\\cdot2{,}5=788{,}4\\ \\mathrm{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(788{,}4\\ \\mathrm{kr}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energibevarande i rummet</p><p>Kylskåpet flyttar värme från insidan till rummet. När dörren är öppen tas den värmen från samma rum som den lämnas till. Dessutom omvandlas den tillförda elenergin till värme.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Temperaturen i rummet stiger eftersom kylskåpet tillför energi.</p></div></div></div>",
     "familj": "Elektrisk effekt och energi",
     "formaga": [
       "procedur"
@@ -81359,7 +81359,7 @@ window.BANK = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "Hur mycket elenergi används under 365 dagar?",
+        "fraga": "Hur mycket elenergi använder kylskåpet under 365 dagar?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Kompressorn arbetar 30 % av året. Effekten under drift är 120 W = 0,120 kW.</p></li><li><p class=\"facit-rubrik\">Beräkna kompressorns arbetstid</p><div class=\"facit-matte\">\\[t=0{,}30\\cdot365\\cdot24=2628\\ \\mathrm h\\]</div></li><li><p class=\"facit-rubrik\">Energi: \\(E=Pt\\)</p><div class=\"facit-matte\">\\[E=0{,}120\\cdot2628=315{,}36\\ \\mathrm{kWh}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(315{,}36\\ \\mathrm{kWh}\\).</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 315.36,
@@ -81371,14 +81371,14 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Beräkna antalet arbetstimmar under året.</p>",
-        "t": "<p>Ett kylskåp har effekten 120 W när kompressorn arbetar. Den arbetar 30 % av tiden.</p><p>Hur mycket elenergi används under 365 dagar?</p>",
+        "ledtrad": "<p>Hur många timmar går det på ett år? Ta sedan 30 % av den tiden.</p>",
+        "t": "<p>Ett kylskåp drar 120 W när kompressorn går. Den går 30 % av tiden.</p><p>Hur mycket elenergi använder kylskåpet under 365 dagar?</p>",
         "arbetsinsats": 1
       },
       {
         "etikett": "b",
-        "fraga": "Ett kylskåp använder 315,4 kWh under ett år. Vad kostar elen?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elkostnad: \\(K=E\\cdot\\text{pris per kWh}\\)</p><p>Detta kort anger årsenergin 315,4 kWh.</p><div class=\"facit-matte\">\\[K=315{,}4\\cdot2{,}5=788{,}5\\ \\mathrm{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(788{,}5\\ \\mathrm{kr}\\).</p></div>",
+        "fraga": "Vad kostar elen till kylskåpet under ett år?",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elkostnad: \\(K=E\\cdot\\text{pris per kWh}\\)</p><p>För varje kWh betalar du 2,5 kr. På ett år använder kylskåpet 315,4 kWh.</p><div class=\"facit-matte\">\\[K=315{,}4\\cdot2{,}5=788{,}5\\ \\mathrm{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(788{,}5\\ \\mathrm{kr}\\).</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 788.5,
         "självrättning": true,
@@ -81389,14 +81389,14 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 1,
         "poang": "1/0/0",
-        "ledtrad": "<p>Multiplicera energin med priset per kWh.</p>",
-        "t": "<p>Ett kylskåp använder 315,4 kWh under ett år. Elpriset är 2,5 kr/kWh.</p><p>Vad kostar elen?</p>",
+        "ledtrad": "<p>Hur mycket kostar varje kWh? Multiplicera det priset med antalet kWh.</p>",
+        "t": "<p>Ett kylskåp använder 315,4 kWh per år. Elpriset är 2,5 kr/kWh.</p><p>Vad kostar elen till kylskåpet under ett år?</p>",
         "arbetsinsats": 1
       },
       {
         "etikett": "c",
-        "fraga": "Vad händer med rummets temperatur om ett kylskåp lämnas igång med dörren öppen?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energibevarande i rummet</p><p>Kylskåpet flyttar värme från insidan till rummet. När dörren är öppen tas den värmen från samma rum som den lämnas till. Dessutom omvandlas den tillförda elenergin till värme.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kylskåpet tillför värme till rummet, så det kyler inte rummet med öppen dörr.</p></div>",
+        "fraga": "Vad händer med temperaturen i rummet?",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energibevarande i rummet</p><p>Kylskåpet flyttar värme från insidan till rummet. När dörren är öppen tas den värmen från samma rum som den lämnas till. Dessutom omvandlas den tillförda elenergin till värme.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Temperaturen i rummet stiger eftersom kylskåpet tillför energi.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "Kylskåpet tillför värme till rummet.",
         "självrättning": true,
@@ -81424,8 +81424,8 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Vart tar värmen från kylskåpet och dess elenergi vägen?</p>",
-        "t": "<p>Ett kylskåp står igång i ett rum, och dörren har lämnats öppen. Anta att ingen värme går ut genom rummets väggar eller fönster.</p><p>Vad händer med rummets temperatur?</p>",
+        "ledtrad": "<p>Varifrån tar kylskåpet värme när dörren är öppen? Vart tar elenergin vägen?</p>",
+        "t": "<p>Ett kylskåp är igång i ett rum. Kylskåpsdörren har lämnats öppen. Anta att ingen värme går ut genom rummets väggar eller fönster.</p><p>Vad händer med temperaturen i rummet?</p>",
         "arbetsinsats": 1
       }
     ],
@@ -81762,7 +81762,7 @@ window.BANK = [
     "poang": "(4/0/0)",
     "t": "<p>En 25 m lång förlängningskabel har två kopparledare. Varje ledare har arean 1,5 mm². Strömmen är 10 A.</p><ol type=\"a\"><li>Bestäm kabelns resistans. Strömmen går fram genom den ena ledaren och tillbaka genom den andra.</li><li>Hur stort är spänningsfallet över kabeln?</li><li>Vilken effekt blir värme i kabeln?</li><li>Förklara varför en hoprullad kabel kan bli varmare än en utrullad.</li></ol>",
     "kgInstruktion": "Kopparns resistivitet är 1,72·10⁻⁸ Ωm.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Resistans och resistivitet: \\(R=\\dfrac{\\rho l}{A}\\)</p><p>Strömmen går genom båda ledarna, så längden är 2 · 25 = 50 m. Arean är \\(1{,}5\\cdot10^{-6}\\) m².</p><div class=\"facit-matte\">\\[R=\\frac{1{,}72\\cdot10^{-8}\\cdot50}{1{,}5\\cdot10^{-6}}\\approx0{,}573\\ \\mathrm{Ω}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}573\\) Ω.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\)</p><p>Kabelns resistans är 0,573 Ω.</p><div class=\"facit-matte\">\\[U=0{,}573\\cdot10=5{,}73\\ \\mathrm{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5{,}73\\) V.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Effekt i en resistans: \\(P=RI^2\\)</p><p>Kabelns resistans är 0,573 Ω.</p><div class=\"facit-matte\">\\[P=0{,}573\\cdot10^2=57{,}3\\ \\mathrm{W}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(57{,}3\\) W.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värmen kommer inte ut: \\(P=RI^2\\)</p><p>Lika mycket energi blir värme varje sekund i båda fallen. I en hoprullad kabel ligger varven tätt och värmer varandra, så värmen kommer inte ut lika lätt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Varven i en hoprullad kabel ligger tätt. Värmen stannar kvar mellan dem, och kabeln blir varmare.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Resistans och resistivitet: \\(R=\\dfrac{\\rho l}{A}\\)</p><p>Strömmen går genom båda ledarna, så längden är 2 · 25 = 50 m. Arean är \\(1{,}5\\cdot10^{-6}\\) m².</p><div class=\"facit-matte\">\\[R=\\frac{1{,}72\\cdot10^{-8}\\cdot50}{1{,}5\\cdot10^{-6}}\\approx0{,}573\\ \\mathrm{Ω}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}573\\) Ω.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\)</p><p>Kabelns resistans är 0,573 Ω.</p><div class=\"facit-matte\">\\[U=0{,}573\\cdot10=5{,}73\\ \\mathrm{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5{,}73\\) V.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Effekt i en resistans: \\(P=RI^2\\)</p><p>Kabelns resistans är 0,573 Ω.</p><div class=\"facit-matte\">\\[P=0{,}573\\cdot10^2=57{,}3\\ \\mathrm{W}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(57{,}3\\) W.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värmeeffekten i kabeln: \\(P=RI^2\\)</p><p>Vid samma ström och resistans utvecklas lika mycket värme varje sekund. När varven ligger tätt kommer mindre luft åt att kyla kabeln.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En hoprullad kabel avger värme långsammare och kan därför bli varmare.</p></div></div></div>",
     "familj": "Resistivitet och ledarresistans",
     "formaga": [
       "problemlösning",
@@ -81849,8 +81849,8 @@ window.BANK = [
       },
       {
         "etikett": "d",
-        "fraga": "Varför kan en hoprullad förlängningskabel bli varmare än en utrullad?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värmen kommer inte ut: \\(P=RI^2\\)</p><p>Lika mycket energi blir värme varje sekund i båda fallen. I en hoprullad kabel ligger varven tätt och värmer varandra, så värmen kommer inte ut lika lätt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Varven i en hoprullad kabel ligger tätt. Värmen stannar kvar mellan dem, och kabeln blir varmare.</p></div>",
+        "fraga": "Samma ström går genom en förlängningskabel när den är hoprullad och när den är utrullad. Varför kan kabeln bli varmare när den är hoprullad?",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värmeeffekten i kabeln: \\(P=RI^2\\)</p><p>Vid samma ström och resistans utvecklas lika mycket värme varje sekund. När varven ligger tätt kommer mindre luft åt att kyla kabeln.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En hoprullad kabel avger värme långsammare och kan därför bli varmare.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "Den hoprullade kabeln avger värmen sämre.",
         "självrättning": true,
@@ -81878,8 +81878,8 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 1,
         "poang": "1/0/0",
-        "ledtrad": "<p>Tänk på hur värmen kan lämna kabeln.</p>",
-        "t": "<p>Varför kan en hoprullad förlängningskabel bli varmare än en utrullad?</p>",
+        "ledtrad": "<p>Vilka delar av kabeln kommer i kontakt med luften när kabeln är hoprullad?</p>",
+        "t": "<p>Samma ström går genom en förlängningskabel när den är hoprullad och när den är utrullad. Varför kan kabeln bli varmare när den är hoprullad?</p>",
         "kgFristaende": true,
         "arbetsinsats": 1
       }
@@ -85103,8 +85103,8 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "Två fasta positiva laddningar har en punkt mellan sig där det resulterande fältet är noll. En liten, laddad testpartikel placeras där. Ändras nollpunktens läge om testladdningens storlek eller tecken ändras?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kraften på testladdningen: \\(F=qE\\)</p><p>Där fältet är noll blir kraften noll, vilken laddning testladdningen än har.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, läget är oförändrat.</p></div>",
+        "fraga": "Mellan två fasta positiva laddningar finns en punkt där deras elektriska fält tar ut varandra. Flyttar sig den punkten om en liten testladdning byter tecken eller storlek?",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kraften på testladdningen: \\(F=qE\\)</p><p>De fasta laddningarna bestämmer var deras fält tar ut varandra. Där är fältstyrkan noll, så kraften på testladdningen blir noll oavsett dess storlek och tecken.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, läget är oförändrat.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "Nej, läget är oförändrat.",
         "självrättning": true,
@@ -85132,8 +85132,8 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Vilken kraft får en testladdning där fältet är noll?</p>",
-        "t": "<p>Två fasta positiva laddningar har en punkt mellan sig där det resulterande fältet är noll. En liten, laddad testpartikel placeras där. Ändras nollpunktens läge om testladdningens storlek eller tecken ändras?</p>",
+        "ledtrad": "<p>Vilka laddningar skapar de två fält som tar ut varandra?</p>",
+        "t": "<p>Mellan två fasta positiva laddningar finns en punkt där deras elektriska fält tar ut varandra. Flyttar sig den punkten om en liten testladdning byter tecken eller storlek?</p>",
         "kgFristaende": true,
         "arbetsinsats": 1
       }
@@ -86348,7 +86348,7 @@ window.BANK = [
     "omr": "kopplingar",
     "niva": "E",
     "poang": "(4/0/0)",
-    "t": "<p>Figuren visar en krets där R₁ = 150 Ω är seriekopplad med de parallellkopplade resistorerna R₂ = 300 Ω och R₃ = 600 Ω. Kretsen är ansluten till 12 V.</p><span class=\"fig bred\"><svg height=\"282.5220917212744\" width=\"520\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"11.105541229248047 -1.8531980514526367 406.49445247650146 220.85319805145264\" role=\"img\" aria-label=\"Kopplingsschema med markerade komponenter och givna värden\"><line x1=\"80\" y1=\"45\" x2=\"162\" y2=\"45\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"218\" y1=\"45\" x2=\"300\" y2=\"45\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"300\" y1=\"45\" x2=\"300\" y2=\"160\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"300\" y1=\"100\" x2=\"322\" y2=\"100\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"378\" y1=\"100\" x2=\"400\" y2=\"100\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"300\" y1=\"160\" x2=\"322\" y2=\"160\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"378\" y1=\"160\" x2=\"400\" y2=\"160\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"400\" y1=\"100\" x2=\"400\" y2=\"205\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"400\" y1=\"205\" x2=\"80\" y2=\"205\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"80\" y1=\"205\" x2=\"80\" y2=\"45\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"65\" y1=\"120\" x2=\"95\" y2=\"120\" stroke=\"#2B2527\" stroke-width=\"2.6\" stroke-linecap=\"square\"></line><line x1=\"72\" y1=\"130\" x2=\"88\" y2=\"130\" stroke=\"#2B2527\" stroke-width=\"4.5\" stroke-linecap=\"square\"></line><text x=\"100\" y=\"115\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2B2527\">+</text><text x=\"58\" y=\"129\" text-anchor=\"end\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#B43123\">12 V</text><rect x=\"162\" y=\"35\" width=\"56\" height=\"20\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"></rect><text x=\"190\" y=\"27\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2B2527\">R₁ = 150 Ω</text><rect x=\"322\" y=\"90\" width=\"56\" height=\"20\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"></rect><text x=\"350\" y=\"82\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2B2527\">R₂ = 300 Ω</text><rect x=\"322\" y=\"150\" width=\"56\" height=\"20\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"></rect><text x=\"350\" y=\"186\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2B2527\">R₃ = 600 Ω</text><circle cx=\"300\" cy=\"100\" r=\"3.6\" fill=\"#2B2527\"></circle><circle cx=\"300\" cy=\"160\" r=\"3.6\" fill=\"#2B2527\"></circle><circle cx=\"400\" cy=\"100\" r=\"3.6\" fill=\"#2B2527\"></circle><circle cx=\"400\" cy=\"160\" r=\"3.6\" fill=\"#2B2527\"></circle></svg></span><ol type=\"a\"><li>Bestäm parallellgrenens ersättningsresistans.</li><li>Bestäm totalströmmen.</li><li>Bestäm spänningen över parallellgrenen.</li><li>Bestäm strömmen genom R₂.</li></ol>",
+    "t": "<p>Figuren visar en krets där R₁ = 150 Ω är seriekopplad med de parallellkopplade resistorerna R₂ = 300 Ω och R₃ = 600 Ω. Kretsen är ansluten till 12 V.</p><span class=\"fig bred\"><svg height=\"282.5220917212744\" width=\"520\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"11.105541229248047 -1.8531980514526367 406.49445247650146 220.85319805145264\" role=\"img\" aria-label=\"Kopplingsschema med markerade komponenter och givna värden\"><line x1=\"80\" y1=\"45\" x2=\"162\" y2=\"45\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"218\" y1=\"45\" x2=\"300\" y2=\"45\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"300\" y1=\"45\" x2=\"300\" y2=\"160\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"300\" y1=\"100\" x2=\"322\" y2=\"100\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"378\" y1=\"100\" x2=\"400\" y2=\"100\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"300\" y1=\"160\" x2=\"322\" y2=\"160\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"378\" y1=\"160\" x2=\"400\" y2=\"160\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"400\" y1=\"100\" x2=\"400\" y2=\"205\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"400\" y1=\"205\" x2=\"80\" y2=\"205\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"80\" y1=\"205\" x2=\"80\" y2=\"45\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"65\" y1=\"120\" x2=\"95\" y2=\"120\" stroke=\"#2B2527\" stroke-width=\"2.6\" stroke-linecap=\"square\"></line><line x1=\"72\" y1=\"130\" x2=\"88\" y2=\"130\" stroke=\"#2B2527\" stroke-width=\"4.5\" stroke-linecap=\"square\"></line><text x=\"100\" y=\"115\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2B2527\">+</text><text x=\"58\" y=\"129\" text-anchor=\"end\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#B43123\">12 V</text><rect x=\"162\" y=\"35\" width=\"56\" height=\"20\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"></rect><text x=\"190\" y=\"27\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2B2527\">R₁ = 150 Ω</text><rect x=\"322\" y=\"90\" width=\"56\" height=\"20\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"></rect><text x=\"350\" y=\"82\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2B2527\">R₂ = 300 Ω</text><rect x=\"322\" y=\"150\" width=\"56\" height=\"20\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"></rect><text x=\"350\" y=\"186\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2B2527\">R₃ = 600 Ω</text><circle cx=\"300\" cy=\"100\" r=\"3.6\" fill=\"#2B2527\"></circle><circle cx=\"300\" cy=\"160\" r=\"3.6\" fill=\"#2B2527\"></circle><circle cx=\"400\" cy=\"100\" r=\"3.6\" fill=\"#2B2527\"></circle><circle cx=\"400\" cy=\"160\" r=\"3.6\" fill=\"#2B2527\"></circle></svg></span><ol type=\"a\"><li>Bestäm ersättningsresistansen för R₂ och R₃ tillsammans.</li><li>Bestäm totalströmmen.</li><li>Bestäm spänningen över R₂.</li><li>Bestäm strömmen genom R₂.</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallellkoppling: \\(R_p=\\frac{R_aR_b}{R_a+R_b}\\)</p><p>De två resistorerna har samma spänning. Strömmen kan delas mellan dem, så ersättningsresistansen blir mindre än vardera resistansen.</p><div class=\"facit-matte\">\\[R_p=\\frac{300\\cdot600}{300+600}=200\\ \\Omega\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(200\\ \\Omega\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Seriekoppling: \\(R_{\\mathrm{tot}}=R_a+R_b\\)</p><p>Parallellkopplingens 200 Ω från a) ligger i serie med R₁.</p><div class=\"facit-matte\">\\[R_{\\mathrm{tot}}=150+200=350\\ \\Omega\\]</div></li><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\)</p><div class=\"facit-matte\">\\[I=\\frac{12}{350}\\approx0{,}03429\\ \\mathrm A\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}03429\\ \\mathrm A\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\)</p><p>Använd totalströmmen från b) med full precision. Den går in i hela parallellkopplingen.</p><div class=\"facit-matte\">\\[U_p=\\frac{12}{350}\\cdot200\\approx6{,}857\\ \\mathrm V\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}857\\ \\mathrm V\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\)</p><p>R₂ har parallellkopplingens spänning från c). Behåll full precision i beräkningen.</p><div class=\"facit-matte\">\\[I_2=\\frac{(12/350)\\cdot200}{300}\\approx0{,}02286\\ \\mathrm A\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}02286\\ \\mathrm A\\).</p></div></div></div>",
     "familj": "Blandade kopplingar",
     "formaga": [
@@ -86381,7 +86381,7 @@ window.BANK = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "Bestäm parallellgrenens ersättningsresistans.",
+        "fraga": "Bestäm ersättningsresistansen för R₂ och R₃ tillsammans.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallellkoppling: \\(R_p=\\frac{R_aR_b}{R_a+R_b}\\)</p><p>De två resistorerna har samma spänning. Strömmen kan delas mellan dem, så ersättningsresistansen blir mindre än vardera resistansen.</p><div class=\"facit-matte\">\\[R_p=\\frac{300\\cdot600}{300+600}=200\\ \\Omega\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(200\\ \\Omega\\).</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 200,
@@ -86394,7 +86394,7 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Hur kombineras två resistanser vid parallellkoppling?</p>",
-        "t": "<p>Figuren visar en krets där R₁ = 150 Ω är seriekopplad med de parallellkopplade resistorerna R₂ = 300 Ω och R₃ = 600 Ω. Kretsen är ansluten till 12 V.</p><span class=\"fig bred\"><svg height=\"282.5220917212744\" width=\"520\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"11.105541229248047 -1.8531980514526367 406.49445247650146 220.85319805145264\" role=\"img\" aria-label=\"Kopplingsschema med markerade komponenter och givna värden\"><line x1=\"80\" y1=\"45\" x2=\"162\" y2=\"45\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"218\" y1=\"45\" x2=\"300\" y2=\"45\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"300\" y1=\"45\" x2=\"300\" y2=\"160\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"300\" y1=\"100\" x2=\"322\" y2=\"100\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"378\" y1=\"100\" x2=\"400\" y2=\"100\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"300\" y1=\"160\" x2=\"322\" y2=\"160\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"378\" y1=\"160\" x2=\"400\" y2=\"160\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"400\" y1=\"100\" x2=\"400\" y2=\"205\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"400\" y1=\"205\" x2=\"80\" y2=\"205\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"80\" y1=\"205\" x2=\"80\" y2=\"45\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"65\" y1=\"120\" x2=\"95\" y2=\"120\" stroke=\"#2B2527\" stroke-width=\"2.6\" stroke-linecap=\"square\"></line><line x1=\"72\" y1=\"130\" x2=\"88\" y2=\"130\" stroke=\"#2B2527\" stroke-width=\"4.5\" stroke-linecap=\"square\"></line><text x=\"100\" y=\"115\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2B2527\">+</text><text x=\"58\" y=\"129\" text-anchor=\"end\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#B43123\">12 V</text><rect x=\"162\" y=\"35\" width=\"56\" height=\"20\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"></rect><text x=\"190\" y=\"27\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2B2527\">R₁ = 150 Ω</text><rect x=\"322\" y=\"90\" width=\"56\" height=\"20\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"></rect><text x=\"350\" y=\"82\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2B2527\">R₂ = 300 Ω</text><rect x=\"322\" y=\"150\" width=\"56\" height=\"20\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"></rect><text x=\"350\" y=\"186\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2B2527\">R₃ = 600 Ω</text><circle cx=\"300\" cy=\"100\" r=\"3.6\" fill=\"#2B2527\"></circle><circle cx=\"300\" cy=\"160\" r=\"3.6\" fill=\"#2B2527\"></circle><circle cx=\"400\" cy=\"100\" r=\"3.6\" fill=\"#2B2527\"></circle><circle cx=\"400\" cy=\"160\" r=\"3.6\" fill=\"#2B2527\"></circle></svg></span><p>Bestäm parallellgrenens ersättningsresistans.</p>",
+        "t": "<p>Figuren visar en krets där R₁ = 150 Ω är seriekopplad med de parallellkopplade resistorerna R₂ = 300 Ω och R₃ = 600 Ω. Kretsen är ansluten till 12 V.</p><span class=\"fig bred\"><svg height=\"282.5220917212744\" width=\"520\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"11.105541229248047 -1.8531980514526367 406.49445247650146 220.85319805145264\" role=\"img\" aria-label=\"Kopplingsschema med markerade komponenter och givna värden\"><line x1=\"80\" y1=\"45\" x2=\"162\" y2=\"45\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"218\" y1=\"45\" x2=\"300\" y2=\"45\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"300\" y1=\"45\" x2=\"300\" y2=\"160\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"300\" y1=\"100\" x2=\"322\" y2=\"100\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"378\" y1=\"100\" x2=\"400\" y2=\"100\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"300\" y1=\"160\" x2=\"322\" y2=\"160\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"378\" y1=\"160\" x2=\"400\" y2=\"160\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"400\" y1=\"100\" x2=\"400\" y2=\"205\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"400\" y1=\"205\" x2=\"80\" y2=\"205\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"80\" y1=\"205\" x2=\"80\" y2=\"45\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"65\" y1=\"120\" x2=\"95\" y2=\"120\" stroke=\"#2B2527\" stroke-width=\"2.6\" stroke-linecap=\"square\"></line><line x1=\"72\" y1=\"130\" x2=\"88\" y2=\"130\" stroke=\"#2B2527\" stroke-width=\"4.5\" stroke-linecap=\"square\"></line><text x=\"100\" y=\"115\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2B2527\">+</text><text x=\"58\" y=\"129\" text-anchor=\"end\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#B43123\">12 V</text><rect x=\"162\" y=\"35\" width=\"56\" height=\"20\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"></rect><text x=\"190\" y=\"27\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2B2527\">R₁ = 150 Ω</text><rect x=\"322\" y=\"90\" width=\"56\" height=\"20\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"></rect><text x=\"350\" y=\"82\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2B2527\">R₂ = 300 Ω</text><rect x=\"322\" y=\"150\" width=\"56\" height=\"20\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"></rect><text x=\"350\" y=\"186\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2B2527\">R₃ = 600 Ω</text><circle cx=\"300\" cy=\"100\" r=\"3.6\" fill=\"#2B2527\"></circle><circle cx=\"300\" cy=\"160\" r=\"3.6\" fill=\"#2B2527\"></circle><circle cx=\"400\" cy=\"100\" r=\"3.6\" fill=\"#2B2527\"></circle><circle cx=\"400\" cy=\"160\" r=\"3.6\" fill=\"#2B2527\"></circle></svg></span><p>Bestäm ersättningsresistansen för R₂ och R₃ tillsammans.</p>",
         "arbetsinsats": 1
       },
       {
@@ -86417,8 +86417,8 @@ window.BANK = [
       },
       {
         "etikett": "c",
-        "fraga": "En parallellgren har ersättningsresistansen 200 Ω och totalströmmen 0,03429 A. Bestäm spänningen över grenen.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\)</p><p>Använd strömmen och resistansen som anges i detta kort.</p><div class=\"facit-matte\">\\[U_p=0{,}03429\\cdot200=6{,}858\\ \\mathrm V\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}858\\ \\mathrm V\\).</p></div>",
+        "fraga": "R₂ och R₃ har tillsammans ersättningsresistansen 200 Ω. Totalströmmen är 0,03429 A. Hur stor är spänningen över R₂?",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\)</p><p>R₂ och R₃ är parallellkopplade och har samma spänning. Den får vi genom att multiplicera deras gemensamma ersättningsresistans med totalströmmen.</p><div class=\"facit-matte\">\\[U_p=0{,}03429\\cdot200=6{,}858\\ \\mathrm V\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}858\\ \\mathrm V\\).</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 6.8580000000000005,
         "självrättning": true,
@@ -86429,14 +86429,14 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 1,
         "poang": "1/0/0",
-        "ledtrad": "<p>Vilket samband kopplar ihop grenens spänning, totalström och ersättningsresistans?</p>",
-        "t": "<p>Figuren visar en krets där R₁ = 150 Ω är seriekopplad med de parallellkopplade resistorerna R₂ = 300 Ω och R₃ = 600 Ω. Kretsen är ansluten till 12 V.</p><span class=\"fig bred\"><svg height=\"282.5220917212744\" width=\"520\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"11.105541229248047 -1.8531980514526367 406.49445247650146 220.85319805145264\" role=\"img\" aria-label=\"Kopplingsschema med markerade komponenter och givna värden\"><line x1=\"80\" y1=\"45\" x2=\"162\" y2=\"45\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"218\" y1=\"45\" x2=\"300\" y2=\"45\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"300\" y1=\"45\" x2=\"300\" y2=\"160\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"300\" y1=\"100\" x2=\"322\" y2=\"100\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"378\" y1=\"100\" x2=\"400\" y2=\"100\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"300\" y1=\"160\" x2=\"322\" y2=\"160\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"378\" y1=\"160\" x2=\"400\" y2=\"160\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"400\" y1=\"100\" x2=\"400\" y2=\"205\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"400\" y1=\"205\" x2=\"80\" y2=\"205\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"80\" y1=\"205\" x2=\"80\" y2=\"45\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"65\" y1=\"120\" x2=\"95\" y2=\"120\" stroke=\"#2B2527\" stroke-width=\"2.6\" stroke-linecap=\"square\"></line><line x1=\"72\" y1=\"130\" x2=\"88\" y2=\"130\" stroke=\"#2B2527\" stroke-width=\"4.5\" stroke-linecap=\"square\"></line><text x=\"100\" y=\"115\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2B2527\">+</text><text x=\"58\" y=\"129\" text-anchor=\"end\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#B43123\">12 V</text><rect x=\"162\" y=\"35\" width=\"56\" height=\"20\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"></rect><text x=\"190\" y=\"27\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2B2527\">R₁ = 150 Ω</text><rect x=\"322\" y=\"90\" width=\"56\" height=\"20\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"></rect><text x=\"350\" y=\"82\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2B2527\">R₂ = 300 Ω</text><rect x=\"322\" y=\"150\" width=\"56\" height=\"20\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"></rect><text x=\"350\" y=\"186\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2B2527\">R₃ = 600 Ω</text><circle cx=\"300\" cy=\"100\" r=\"3.6\" fill=\"#2B2527\"></circle><circle cx=\"300\" cy=\"160\" r=\"3.6\" fill=\"#2B2527\"></circle><circle cx=\"400\" cy=\"100\" r=\"3.6\" fill=\"#2B2527\"></circle><circle cx=\"400\" cy=\"160\" r=\"3.6\" fill=\"#2B2527\"></circle></svg></span><p>En parallellgren har ersättningsresistansen 200 Ω och totalströmmen 0,03429 A. Bestäm spänningen över grenen.</p>",
+        "ledtrad": "<p>Tänk dig att du ersätter R₂ och R₃ med en enda resistor. Vilken ström går genom den?</p>",
+        "t": "<p>Figuren visar en krets där R₁ = 150 Ω är seriekopplad med de parallellkopplade resistorerna R₂ = 300 Ω och R₃ = 600 Ω. Kretsen är ansluten till 12 V.</p><span class=\"fig bred\"><svg height=\"282.5220917212744\" width=\"520\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"11.105541229248047 -1.8531980514526367 406.49445247650146 220.85319805145264\" role=\"img\" aria-label=\"Kopplingsschema med markerade komponenter och givna värden\"><line x1=\"80\" y1=\"45\" x2=\"162\" y2=\"45\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"218\" y1=\"45\" x2=\"300\" y2=\"45\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"300\" y1=\"45\" x2=\"300\" y2=\"160\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"300\" y1=\"100\" x2=\"322\" y2=\"100\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"378\" y1=\"100\" x2=\"400\" y2=\"100\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"300\" y1=\"160\" x2=\"322\" y2=\"160\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"378\" y1=\"160\" x2=\"400\" y2=\"160\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"400\" y1=\"100\" x2=\"400\" y2=\"205\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"400\" y1=\"205\" x2=\"80\" y2=\"205\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"80\" y1=\"205\" x2=\"80\" y2=\"45\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"65\" y1=\"120\" x2=\"95\" y2=\"120\" stroke=\"#2B2527\" stroke-width=\"2.6\" stroke-linecap=\"square\"></line><line x1=\"72\" y1=\"130\" x2=\"88\" y2=\"130\" stroke=\"#2B2527\" stroke-width=\"4.5\" stroke-linecap=\"square\"></line><text x=\"100\" y=\"115\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2B2527\">+</text><text x=\"58\" y=\"129\" text-anchor=\"end\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#B43123\">12 V</text><rect x=\"162\" y=\"35\" width=\"56\" height=\"20\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"></rect><text x=\"190\" y=\"27\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2B2527\">R₁ = 150 Ω</text><rect x=\"322\" y=\"90\" width=\"56\" height=\"20\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"></rect><text x=\"350\" y=\"82\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2B2527\">R₂ = 300 Ω</text><rect x=\"322\" y=\"150\" width=\"56\" height=\"20\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"></rect><text x=\"350\" y=\"186\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2B2527\">R₃ = 600 Ω</text><circle cx=\"300\" cy=\"100\" r=\"3.6\" fill=\"#2B2527\"></circle><circle cx=\"300\" cy=\"160\" r=\"3.6\" fill=\"#2B2527\"></circle><circle cx=\"400\" cy=\"100\" r=\"3.6\" fill=\"#2B2527\"></circle><circle cx=\"400\" cy=\"160\" r=\"3.6\" fill=\"#2B2527\"></circle></svg></span><p>R₂ och R₃ har tillsammans ersättningsresistansen 200 Ω. Totalströmmen är 0,03429 A. Hur stor är spänningen över R₂?</p>",
         "arbetsinsats": 1
       },
       {
         "etikett": "d",
         "fraga": "Spänningen över R₂ är 6,86 V. Bestäm strömmen genom R₂.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\)</p><p>Detta kort anger spänningen 6,86 V.</p><div class=\"facit-matte\">\\[I=\\frac{6{,}86}{300}\\approx0{,}02287\\ \\mathrm A\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}02287\\ \\mathrm A\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\)</p><p>Dela spänningen över R₂ med resistansen 300 Ω.</p><div class=\"facit-matte\">\\[I=\\frac{6{,}86}{300}\\approx0{,}02287\\ \\mathrm A\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}02287\\ \\mathrm A\\).</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 0.022866666666666667,
         "självrättning": true,
@@ -86447,7 +86447,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 1,
         "poang": "1/0/0",
-        "ledtrad": "<p>Vilken ström ger den angivna spänningen över resistorn?</p>",
+        "ledtrad": "<p>Vilken resistans ska du använda när du bara söker strömmen genom R₂?</p>",
         "t": "<p>Figuren visar en krets där R₁ = 150 Ω är seriekopplad med de parallellkopplade resistorerna R₂ = 300 Ω och R₃ = 600 Ω. Kretsen är ansluten till 12 V.</p><span class=\"fig bred\"><svg height=\"282.5220917212744\" width=\"520\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"11.105541229248047 -1.8531980514526367 406.49445247650146 220.85319805145264\" role=\"img\" aria-label=\"Kopplingsschema med markerade komponenter och givna värden\"><line x1=\"80\" y1=\"45\" x2=\"162\" y2=\"45\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"218\" y1=\"45\" x2=\"300\" y2=\"45\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"300\" y1=\"45\" x2=\"300\" y2=\"160\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"300\" y1=\"100\" x2=\"322\" y2=\"100\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"378\" y1=\"100\" x2=\"400\" y2=\"100\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"300\" y1=\"160\" x2=\"322\" y2=\"160\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"378\" y1=\"160\" x2=\"400\" y2=\"160\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"400\" y1=\"100\" x2=\"400\" y2=\"205\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"400\" y1=\"205\" x2=\"80\" y2=\"205\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"80\" y1=\"205\" x2=\"80\" y2=\"45\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"65\" y1=\"120\" x2=\"95\" y2=\"120\" stroke=\"#2B2527\" stroke-width=\"2.6\" stroke-linecap=\"square\"></line><line x1=\"72\" y1=\"130\" x2=\"88\" y2=\"130\" stroke=\"#2B2527\" stroke-width=\"4.5\" stroke-linecap=\"square\"></line><text x=\"100\" y=\"115\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2B2527\">+</text><text x=\"58\" y=\"129\" text-anchor=\"end\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#B43123\">12 V</text><rect x=\"162\" y=\"35\" width=\"56\" height=\"20\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"></rect><text x=\"190\" y=\"27\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2B2527\">R₁ = 150 Ω</text><rect x=\"322\" y=\"90\" width=\"56\" height=\"20\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"></rect><text x=\"350\" y=\"82\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2B2527\">R₂ = 300 Ω</text><rect x=\"322\" y=\"150\" width=\"56\" height=\"20\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"></rect><text x=\"350\" y=\"186\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2B2527\">R₃ = 600 Ω</text><circle cx=\"300\" cy=\"100\" r=\"3.6\" fill=\"#2B2527\"></circle><circle cx=\"300\" cy=\"160\" r=\"3.6\" fill=\"#2B2527\"></circle><circle cx=\"400\" cy=\"100\" r=\"3.6\" fill=\"#2B2527\"></circle><circle cx=\"400\" cy=\"160\" r=\"3.6\" fill=\"#2B2527\"></circle></svg></span><p>Spänningen över R₂ är 6,86 V. Bestäm strömmen genom R₂.</p>",
         "arbetsinsats": 1
       }
@@ -88167,7 +88167,7 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "Ut går 180 mA, en okänd ström och 120 mA. Bestäm den okända strömmen.",
+        "fraga": "Hur stor är strömmen I₂?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Knutpunktslagen: \\(I=I_1+I_2+I_3\\)</p><p>Dra de två kända utgående strömmarna från strömmen in. Alla värden är i mA.</p><div class=\"facit-matte\">\\[I_2=450-180-120=150\\ \\mathrm{mA}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(I_2=150\\ \\mathrm{mA}\\).</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 150,
@@ -88180,12 +88180,12 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Jämför strömmen in med summan av de tre strömmarna ut.</p>",
-        "t": "<p>Till en knutpunkt går 450 mA. Från den går tre strömmar: I₁ = 180 mA, I₂ och I₃ = 120 mA.</p><span class=\"fig bred\"><svg height=\"220.50436601115067\" width=\"520\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"46 33.5688362121582 394.9311218261719 167.46930122375488\" role=\"img\" aria-label=\"Kopplingsschema med markerade komponenter och givna värden\"><line x1=\"60\" y1=\"120\" x2=\"200\" y2=\"120\" stroke=\"#2B2527\" stroke-width=\"2.4\" stroke-linecap=\"square\"></line><circle cx=\"200\" cy=\"120\" r=\"3.6\" fill=\"#2B2527\"></circle><line x1=\"200\" y1=\"120\" x2=\"320\" y2=\"60\" stroke=\"#2B2527\" stroke-width=\"2.4\" stroke-linecap=\"square\"></line><line x1=\"200\" y1=\"120\" x2=\"320\" y2=\"120\" stroke=\"#2B2527\" stroke-width=\"2.4\" stroke-linecap=\"square\"></line><line x1=\"200\" y1=\"120\" x2=\"320\" y2=\"180\" stroke=\"#2B2527\" stroke-width=\"2.4\" stroke-linecap=\"square\"></line><line x1=\"90\" y1=\"106\" x2=\"132\" y2=\"106\" stroke=\"#2A5D9E\" stroke-width=\"2.2\" stroke-linecap=\"round\"></line><polygon points=\"140,106 130,101.4 130,110.6\" fill=\"#2A5D9E\"></polygon><text x=\"115\" y=\"86\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2A5D9E\">I = 450 mA</text><text x=\"340\" y=\"62\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2A5D9E\">I₁ = 180 mA</text><text x=\"340\" y=\"124\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2A5D9E\">I₂ = ?</text><text x=\"340\" y=\"184\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2A5D9E\">I₃ = 120 mA</text></svg></span><p>Ut går 180 mA, en okänd ström och 120 mA. Bestäm den okända strömmen.</p>",
+        "t": "<p>Till en knutpunkt går 450 mA. Från den går tre strömmar: I₁ = 180 mA, I₂ och I₃ = 120 mA.</p><span class=\"fig bred\"><svg height=\"220.50436601115067\" width=\"520\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"46 33.5688362121582 394.9311218261719 167.46930122375488\" role=\"img\" aria-label=\"Kopplingsschema med markerade komponenter och givna värden\"><line x1=\"60\" y1=\"120\" x2=\"200\" y2=\"120\" stroke=\"#2B2527\" stroke-width=\"2.4\" stroke-linecap=\"square\"></line><circle cx=\"200\" cy=\"120\" r=\"3.6\" fill=\"#2B2527\"></circle><line x1=\"200\" y1=\"120\" x2=\"320\" y2=\"60\" stroke=\"#2B2527\" stroke-width=\"2.4\" stroke-linecap=\"square\"></line><line x1=\"200\" y1=\"120\" x2=\"320\" y2=\"120\" stroke=\"#2B2527\" stroke-width=\"2.4\" stroke-linecap=\"square\"></line><line x1=\"200\" y1=\"120\" x2=\"320\" y2=\"180\" stroke=\"#2B2527\" stroke-width=\"2.4\" stroke-linecap=\"square\"></line><line x1=\"90\" y1=\"106\" x2=\"132\" y2=\"106\" stroke=\"#2A5D9E\" stroke-width=\"2.2\" stroke-linecap=\"round\"></line><polygon points=\"140,106 130,101.4 130,110.6\" fill=\"#2A5D9E\"></polygon><text x=\"115\" y=\"86\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2A5D9E\">I = 450 mA</text><text x=\"340\" y=\"62\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2A5D9E\">I₁ = 180 mA</text><text x=\"340\" y=\"124\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2A5D9E\">I₂ = ?</text><text x=\"340\" y=\"184\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2A5D9E\">I₃ = 120 mA</text></svg></span><p>Hur stor är strömmen I₂?</p>",
         "arbetsinsats": 1
       },
       {
         "etikett": "c",
-        "fraga": "Totalströmmen är 450 mA och en gren har 180 mA. Hur många procent av totalströmmen går i grenen?",
+        "fraga": "Hur många procent av totalströmmen går genom grenen med strömmen I₁?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andel: \\(\\frac{\\text{delen}}{\\text{helheten}}\\)</p><p>Grenströmmen jämförs med hela strömmen. 0,40 motsvarar 40 %.</p><div class=\"facit-matte\">\\[\\frac{I_1}{I}=\\frac{180}{450}=0{,}40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 %.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 40,
@@ -88198,12 +88198,12 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Jämför grenströmmen med totalströmmen.</p>",
-        "t": "<p>Till en knutpunkt går 450 mA. Från den går tre strömmar: I₁ = 180 mA, I₂ och I₃ = 120 mA.</p><span class=\"fig bred\"><svg height=\"220.50436601115067\" width=\"520\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"46 33.5688362121582 394.9311218261719 167.46930122375488\" role=\"img\" aria-label=\"Kopplingsschema med markerade komponenter och givna värden\"><line x1=\"60\" y1=\"120\" x2=\"200\" y2=\"120\" stroke=\"#2B2527\" stroke-width=\"2.4\" stroke-linecap=\"square\"></line><circle cx=\"200\" cy=\"120\" r=\"3.6\" fill=\"#2B2527\"></circle><line x1=\"200\" y1=\"120\" x2=\"320\" y2=\"60\" stroke=\"#2B2527\" stroke-width=\"2.4\" stroke-linecap=\"square\"></line><line x1=\"200\" y1=\"120\" x2=\"320\" y2=\"120\" stroke=\"#2B2527\" stroke-width=\"2.4\" stroke-linecap=\"square\"></line><line x1=\"200\" y1=\"120\" x2=\"320\" y2=\"180\" stroke=\"#2B2527\" stroke-width=\"2.4\" stroke-linecap=\"square\"></line><line x1=\"90\" y1=\"106\" x2=\"132\" y2=\"106\" stroke=\"#2A5D9E\" stroke-width=\"2.2\" stroke-linecap=\"round\"></line><polygon points=\"140,106 130,101.4 130,110.6\" fill=\"#2A5D9E\"></polygon><text x=\"115\" y=\"86\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2A5D9E\">I = 450 mA</text><text x=\"340\" y=\"62\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2A5D9E\">I₁ = 180 mA</text><text x=\"340\" y=\"124\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2A5D9E\">I₂ = ?</text><text x=\"340\" y=\"184\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2A5D9E\">I₃ = 120 mA</text></svg></span><p>Totalströmmen är 450 mA och en gren har 180 mA. Hur många procent av totalströmmen går i grenen?</p>",
+        "t": "<p>Till en knutpunkt går 450 mA. Från den går tre strömmar: I₁ = 180 mA, I₂ och I₃ = 120 mA.</p><span class=\"fig bred\"><svg height=\"220.50436601115067\" width=\"520\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"46 33.5688362121582 394.9311218261719 167.46930122375488\" role=\"img\" aria-label=\"Kopplingsschema med markerade komponenter och givna värden\"><line x1=\"60\" y1=\"120\" x2=\"200\" y2=\"120\" stroke=\"#2B2527\" stroke-width=\"2.4\" stroke-linecap=\"square\"></line><circle cx=\"200\" cy=\"120\" r=\"3.6\" fill=\"#2B2527\"></circle><line x1=\"200\" y1=\"120\" x2=\"320\" y2=\"60\" stroke=\"#2B2527\" stroke-width=\"2.4\" stroke-linecap=\"square\"></line><line x1=\"200\" y1=\"120\" x2=\"320\" y2=\"120\" stroke=\"#2B2527\" stroke-width=\"2.4\" stroke-linecap=\"square\"></line><line x1=\"200\" y1=\"120\" x2=\"320\" y2=\"180\" stroke=\"#2B2527\" stroke-width=\"2.4\" stroke-linecap=\"square\"></line><line x1=\"90\" y1=\"106\" x2=\"132\" y2=\"106\" stroke=\"#2A5D9E\" stroke-width=\"2.2\" stroke-linecap=\"round\"></line><polygon points=\"140,106 130,101.4 130,110.6\" fill=\"#2A5D9E\"></polygon><text x=\"115\" y=\"86\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2A5D9E\">I = 450 mA</text><text x=\"340\" y=\"62\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2A5D9E\">I₁ = 180 mA</text><text x=\"340\" y=\"124\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2A5D9E\">I₂ = ?</text><text x=\"340\" y=\"184\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2A5D9E\">I₃ = 120 mA</text></svg></span><p>Hur många procent av totalströmmen går genom grenen med strömmen I₁?</p>",
         "arbetsinsats": 1
       },
       {
         "etikett": "d",
-        "fraga": "Tre resistorer är parallellkopplade. En gren bryts, men spänningen över de andra är oförändrad. Vad händer med strömmarna i de kvarvarande grenarna?",
+        "fraga": "Tre resistorer är parallellkopplade. En gren bryts. Vad händer med strömmen i var och en av de två andra grenarna om spänningen är oförändrad?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(I=\\frac UR\\)</p><p>Varje kvarvarande resistor har samma spänning och resistans som tidigare. Därför ändras inte strömmen i den grenen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmarna i de kvarvarande grenarna är oförändrade.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "De är oförändrade.",
@@ -88232,8 +88232,8 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Vilka storheter bestämmer strömmen genom var och en av de kvarvarande resistorerna?</p>",
-        "t": "<p>Tre resistorer är parallellkopplade. En gren bryts, men spänningen över de andra är oförändrad. Vad händer med strömmarna i de kvarvarande grenarna?</p>",
+        "ledtrad": "<p>Använd Ohms lag för en gren i taget. Ändras spänningen eller resistansen i den grenen?</p>",
+        "t": "<p>Tre resistorer är parallellkopplade. En gren bryts. Vad händer med strömmen i var och en av de två andra grenarna om spänningen är oförändrad?</p>",
         "kgFristaende": true,
         "arbetsinsats": 1
       }
@@ -88938,7 +88938,7 @@ window.BANK = [
       },
       {
         "etikett": "c",
-        "fraga": "En negativt laddad kula placeras mellan en positiv och en negativ platta. Åt vilket håll är den elektriska kraften på en negativ kula riktad?",
+        "fraga": "En negativt laddad kula finns mellan en positiv och en negativ platta. Åt vilket håll verkar den elektriska kraften på kulan?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kraften på en negativ laddning går mot fältets riktning</p><p>Fältet går från plusplattan till minusplattan. Kraften på den negativa kulan går åt motsatt håll.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mot den positiva plattan.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "Mot den positiva plattan.",
@@ -88967,8 +88967,8 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 1,
         "poang": "1/0/0",
-        "ledtrad": "<p>Åt vilket håll går fältet? Hur påverkas en negativ laddning?</p>",
-        "t": "<p>En negativt laddad kula placeras mellan en positiv och en negativ platta. Åt vilket håll är den elektriska kraften på en negativ kula riktad?</p>",
+        "ledtrad": "<p>Vilken platta drar till sig en negativ laddning?</p>",
+        "t": "<p>En negativt laddad kula finns mellan en positiv och en negativ platta. Åt vilket håll verkar den elektriska kraften på kulan?</p>",
         "kgFristaende": true,
         "arbetsinsats": 1
       }
@@ -90109,7 +90109,7 @@ window.BANK = [
       },
       {
         "etikett": "c",
-        "fraga": "En droppe svävar stilla eftersom den elektriska kraften uppåt balanserar tyngdkraften. Vad händer med droppen direkt när fältet stängs av?",
+        "fraga": "En laddad droppe svävar stilla i ett elektriskt fält. Vad händer med droppen direkt när fältet stängs av?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tyngdkraften blir ensam kvar</p><p>När fältet stängs av försvinner den elektriska kraften uppåt. Tyngdkraften drar droppen nedåt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Droppen börjar falla.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "Den börjar falla.",
@@ -90138,8 +90138,8 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 1,
         "poang": "1/0/0",
-        "ledtrad": "<p>Vilken kraft finns kvar när det elektriska fältet stängs av?</p>",
-        "t": "<p>En droppe svävar stilla eftersom den elektriska kraften uppåt balanserar tyngdkraften. Vad händer med droppen direkt när fältet stängs av?</p>",
+        "ledtrad": "<p>Vilken kraft drar i droppen även när det elektriska fältet är avstängt?</p>",
+        "t": "<p>En laddad droppe svävar stilla i ett elektriskt fält. Vad händer med droppen direkt när fältet stängs av?</p>",
         "kgFristaende": true,
         "arbetsinsats": 1
       }
@@ -93190,7 +93190,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 1,
         "poang": "1/0/0",
-        "ledtrad": "<p>Hur beror värmeeffekten i en resistans på strömmen?</p>",
+        "ledtrad": "<p>Vad händer med strömmen vid en kortslutning? Tänk på att batteriet har en inre resistans.</p>",
         "t": "<p>Varför kan ett kortslutet batteri bli varmt?</p>",
         "kgFristaende": true,
         "arbetsinsats": 1
@@ -93376,8 +93376,8 @@ window.BANK = [
       },
       {
         "etikett": "c",
-        "fraga": "En LED-lampa kostar 45 kr och sparar 186 kr per år. Efter hur många månader har besparingen betalat lampan?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Återbetalningstid: \\(t=\\text{pris}/\\text{årlig besparing}\\)</p><p>Detta kort anger besparingen 186 kr per år.</p><div class=\"facit-matte\">\\[t=\\frac{45}{186}\\cdot12\\approx2{,}90\\ \\text{månader}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(2{,}90\\) månader.</p></div>",
+        "fraga": "Bytet sparar 186 kr per år. Efter hur många månader har du sparat lika mycket som LED-lampan kostade?",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Återbetalningstid: \\(t=\\text{pris}/\\text{årlig besparing}\\)</p><p>Dividera priset med besparingen per år. Multiplicera sedan med 12 för att få tiden i månader.</p><div class=\"facit-matte\">\\[t=\\frac{45}{186}\\cdot12\\approx2{,}90\\ \\text{månader}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(2{,}90\\) månader.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 2.903225806451613,
         "självrättning": true,
@@ -93389,7 +93389,7 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Hur stor del av ett års besparing behövs för att betala lampan?</p>",
-        "t": "<p>En glödlampa på 60 W byts mot en LED-lampa på 9,0 W som lyser lika starkt. Lampan används 4,0 timmar per dag under 365 dagar. Elpriset är 2,5 kr/kWh och LED-lampan kostar 45 kr.</p><p>En LED-lampa kostar 45 kr och sparar 186 kr per år. Efter hur många månader har besparingen betalat lampan?</p>",
+        "t": "<p>En glödlampa på 60 W byts mot en LED-lampa på 9,0 W som lyser lika starkt. Lampan används 4,0 timmar per dag under 365 dagar. Elpriset är 2,5 kr/kWh och LED-lampan kostar 45 kr.</p><p>Bytet sparar 186 kr per år. Efter hur många månader har du sparat lika mycket som LED-lampan kostade?</p>",
         "arbetsinsats": 1
       }
     ],
@@ -93523,7 +93523,7 @@ window.BANK = [
       },
       {
         "etikett": "c",
-        "fraga": "En resistor är kopplad direkt mellan batteriets poler. Hur förhåller sig spänningen över resistorn till batteriets polspänning?",
+        "fraga": "En resistor är kopplad direkt till ett batteri. Jämför spänningen över resistorn med batteriets polspänning.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma anslutningspunkter ger samma spänning</p><p>Resistorn är direkt ansluten mellan batteriets två poler. Både polspänningen och resistorns spänning är skillnaden i potential mellan dessa två punkter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spänningen över resistorn är lika stor som batteriets polspänning.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "De är lika stora.",
@@ -93552,8 +93552,8 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 1,
         "poang": "1/0/0",
-        "ledtrad": "<p>Komponenterna är anslutna mellan samma två punkter.</p>",
-        "t": "<p>En resistor är kopplad direkt mellan batteriets poler. Hur förhåller sig spänningen över resistorn till batteriets polspänning?</p>",
+        "ledtrad": "<p>Mellan vilka två punkter mäter du de båda spänningarna?</p>",
+        "t": "<p>En resistor är kopplad direkt till ett batteri. Jämför spänningen över resistorn med batteriets polspänning.</p>",
         "kgFristaende": true,
         "arbetsinsats": 1
       }
@@ -95092,7 +95092,7 @@ window.BANK = [
       },
       {
         "etikett": "d",
-        "fraga": "Droppens massa är \\(2{,}0\\cdot10^{-9}\\,\\mathrm{kg}\\). Kraftsumman är \\(3{,}20\\cdot10^{-5}\\,\\mathrm N\\) uppåt. Vilken acceleration får droppen?",
+        "fraga": "Den resulterande kraften är \\(3{,}20\\cdot10^{-5}\\,\\mathrm N\\) uppåt. Vilken acceleration får droppen?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag: \\(a=\\dfrac{F_\\text{res}}{m}\\)</p><p>Den resulterande kraften är \\(3{,}2\\cdot10^{-5}\\) N uppåt.</p><div class=\"facit-matte\">\\[a=\\frac{3{,}2\\cdot10^{-5}}{2{,}0\\cdot10^{-9}}=1{,}6\\cdot10^{4}\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> +1,6 · 10⁴ m/s², alltså uppåt.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 15990.180000000002,
@@ -95105,7 +95105,7 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Vilken lag kopplar ihop resulterande kraft, massa och acceleration?</p>",
-        "t": "<p>En droppe har massan \\(2{,}0\\cdot10^{-9}\\,\\mathrm{kg}\\) och laddningen +4,0 nC. Den befinner sig i ett elektriskt fält på 8000 V/m riktat uppåt.</p><p>Droppens massa är \\(2{,}0\\cdot10^{-9}\\,\\mathrm{kg}\\). Kraftsumman är \\(3{,}20\\cdot10^{-5}\\,\\mathrm N\\) uppåt. Vilken acceleration får droppen?</p>",
+        "t": "<p>En droppe har massan \\(2{,}0\\cdot10^{-9}\\,\\mathrm{kg}\\) och laddningen +4,0 nC. Den befinner sig i ett elektriskt fält på 8000 V/m riktat uppåt.</p><p>Den resulterande kraften är \\(3{,}20\\cdot10^{-5}\\,\\mathrm N\\) uppåt. Vilken acceleration får droppen?</p>",
         "kgInstruktion": "Uppåt räknas som positiv riktning.",
         "arbetsinsats": 1
       }
@@ -95311,7 +95311,7 @@ window.BANK = [
       },
       {
         "etikett": "d",
-        "fraga": "En positiv kula placeras mellan en positiv och en negativ platta. Åt vilket håll verkar den elektriska kraften på en positiv kula?",
+        "fraga": "En positivt laddad kula finns mellan en positiv och en negativ platta. Åt vilket håll verkar den elektriska kraften på kulan?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kraften på en positiv laddning går i fältets riktning</p><p>Fältet går från plusplattan till minusplattan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mot minusplattan.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "Mot den negativa plattan.",
@@ -95340,8 +95340,8 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 1,
         "poang": "1/0/0",
-        "ledtrad": "<p>Tänk på kraften på en positiv laddning mellan en plusplatta och en minusplatta.</p>",
-        "t": "<p>En positiv kula placeras mellan en positiv och en negativ platta. Åt vilket håll verkar den elektriska kraften på en positiv kula?</p>",
+        "ledtrad": "<p>Vilken platta stöter bort en positiv laddning?</p>",
+        "t": "<p>En positivt laddad kula finns mellan en positiv och en negativ platta. Åt vilket håll verkar den elektriska kraften på kulan?</p>",
         "kgFristaende": true,
         "arbetsinsats": 1
       }
@@ -98478,7 +98478,7 @@ window.BANK = [
       },
       {
         "etikett": "d",
-        "fraga": "En krets ansluts till 9,0 V och totalströmmen är 30 mA. Bestäm totalresistansen.",
+        "fraga": "Hur stor är kretsens totala resistans?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\)</p><p>Omvandla först 30 mA till 0,030 A. Använd hela kretsens spänning och ström.</p><div class=\"facit-matte\">\\[R_{\\mathrm{tot}}=\\frac{9{,}0}{0{,}030}=300\\ \\Omega\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(300\\ \\Omega\\).</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 300,
@@ -98491,7 +98491,7 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Använd hela kretsens spänning och ström.</p>",
-        "t": "<p>Två resistorer är seriekopplade till 9,0 V. R₁ = 120 Ω och strömmen är 30 mA.</p><span class=\"fig\"><svg height=\"291.2141173442191\" width=\"520\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"46.66431427001953 1.4812288284301758 397.33568572998047 222.51877117156982\" role=\"img\" aria-label=\"Kopplingsschema med markerade komponenter och givna värden\"><line x1=\"120\" y1=\"48\" x2=\"120\" y2=\"113\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"120\" y1=\"147\" x2=\"120\" y2=\"210\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"105\" y1=\"122\" x2=\"135\" y2=\"122\" stroke=\"#2B2527\" stroke-width=\"2.6\" stroke-linecap=\"square\"></line><line x1=\"114\" y1=\"138\" x2=\"126\" y2=\"138\" stroke=\"#2B2527\" stroke-width=\"4.5\" stroke-linecap=\"square\"></line><text x=\"98\" y=\"135\" text-anchor=\"end\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#B43123\">9,0 V</text><line x1=\"120\" y1=\"48\" x2=\"430\" y2=\"48\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"430\" y1=\"48\" x2=\"430\" y2=\"210\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"430\" y1=\"210\" x2=\"120\" y2=\"210\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><rect x=\"227\" y=\"38\" width=\"56\" height=\"20\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"></rect><text x=\"255\" y=\"30\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2B2527\">R₁ = 120 Ω</text><rect x=\"342\" y=\"38\" width=\"56\" height=\"20\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"></rect><text x=\"370\" y=\"30\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2B2527\">R₂ = ?</text><circle cx=\"175\" cy=\"48\" r=\"14\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"></circle><text x=\"175\" y=\"52\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#2B2527\">A</text></svg></span><p>En krets ansluts till 9,0 V och totalströmmen är 30 mA. Bestäm totalresistansen.</p>",
+        "t": "<p>Två resistorer är seriekopplade till 9,0 V. R₁ = 120 Ω och strömmen är 30 mA.</p><span class=\"fig\"><svg height=\"291.2141173442191\" width=\"520\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"46.66431427001953 1.4812288284301758 397.33568572998047 222.51877117156982\" role=\"img\" aria-label=\"Kopplingsschema med markerade komponenter och givna värden\"><line x1=\"120\" y1=\"48\" x2=\"120\" y2=\"113\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"120\" y1=\"147\" x2=\"120\" y2=\"210\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"105\" y1=\"122\" x2=\"135\" y2=\"122\" stroke=\"#2B2527\" stroke-width=\"2.6\" stroke-linecap=\"square\"></line><line x1=\"114\" y1=\"138\" x2=\"126\" y2=\"138\" stroke=\"#2B2527\" stroke-width=\"4.5\" stroke-linecap=\"square\"></line><text x=\"98\" y=\"135\" text-anchor=\"end\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#B43123\">9,0 V</text><line x1=\"120\" y1=\"48\" x2=\"430\" y2=\"48\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"430\" y1=\"48\" x2=\"430\" y2=\"210\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"430\" y1=\"210\" x2=\"120\" y2=\"210\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><rect x=\"227\" y=\"38\" width=\"56\" height=\"20\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"></rect><text x=\"255\" y=\"30\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2B2527\">R₁ = 120 Ω</text><rect x=\"342\" y=\"38\" width=\"56\" height=\"20\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"></rect><text x=\"370\" y=\"30\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2B2527\">R₂ = ?</text><circle cx=\"175\" cy=\"48\" r=\"14\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"></circle><text x=\"175\" y=\"52\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#2B2527\">A</text></svg></span><p>Hur stor är kretsens totala resistans?</p>",
         "arbetsinsats": 1
       }
     ],
@@ -99413,7 +99413,7 @@ window.BANK = [
     "omr": "parallellkoppling",
     "niva": "E",
     "poang": "(1/0/0)",
-    "t": "<p>Två resistorer på 220 Ω och 330 Ω parallellkopplas till ett batteri på 9,0 V.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"555\" height=\"285\" viewBox=\"0 0 555 285\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Kopplingsschema med givna komponentvärden\"><title>Kopplingsschema med givna komponentvärden</title><line x1=\"65\" y1=\"70\" x2=\"65\" y2=\"131\" stroke=\"#293747\" stroke-width=\"1.8\"/><line x1=\"65\" y1=\"154\" x2=\"65\" y2=\"225\" stroke=\"#293747\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"132\" x2=\"80\" y2=\"132\" stroke=\"#293747\" stroke-width=\"1.8\"/><line x1=\"56\" y1=\"153\" x2=\"74\" y2=\"153\" stroke=\"#293747\" stroke-width=\"1.8\"/><text x=\"39\" y=\"138\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"18.21\" fill=\"#293747\">+</text><text x=\"39\" y=\"163\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"18.21\" fill=\"#293747\">−</text><text x=\"48\" y=\"111\" text-anchor=\"end\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"18.21\" fill=\"#293747\">9,0 V</text><line x1=\"65\" y1=\"225\" x2=\"445\" y2=\"225\" stroke=\"#293747\" stroke-width=\"1.8\"/><line x1=\"65\" y1=\"70\" x2=\"445\" y2=\"70\" stroke=\"#293747\" stroke-width=\"1.8\"/><line x1=\"255\" y1=\"70\" x2=\"255\" y2=\"97\" stroke=\"#293747\" stroke-width=\"1.8\"/><line x1=\"255\" y1=\"97\" x2=\"255\" y2=\"110\" stroke=\"#293747\" stroke-width=\"1.8\"/><rect x=\"245\" y=\"110\" width=\"20\" height=\"52\" rx=\"0\" fill=\"white\" stroke=\"#293747\" stroke-width=\"2\"/><line x1=\"255\" y1=\"162\" x2=\"255\" y2=\"182\" stroke=\"#293747\" stroke-width=\"1.8\"/><text x=\"279\" y=\"142\" text-anchor=\"start\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" fill=\"#293747\">220 Ω</text><line x1=\"255\" y1=\"182\" x2=\"255\" y2=\"225\" stroke=\"#293747\" stroke-width=\"1.8\"/><circle cx=\"255\" cy=\"70\" r=\"2\" fill=\"#293747\" stroke=\"#293747\" stroke-width=\"2\"/><circle cx=\"255\" cy=\"225\" r=\"2\" fill=\"#293747\" stroke=\"#293747\" stroke-width=\"2\"/><line x1=\"380\" y1=\"70\" x2=\"380\" y2=\"97\" stroke=\"#293747\" stroke-width=\"1.8\"/><line x1=\"380\" y1=\"97\" x2=\"380\" y2=\"110\" stroke=\"#293747\" stroke-width=\"1.8\"/><rect x=\"370\" y=\"110\" width=\"20\" height=\"52\" rx=\"0\" fill=\"white\" stroke=\"#293747\" stroke-width=\"2\"/><line x1=\"380\" y1=\"162\" x2=\"380\" y2=\"182\" stroke=\"#293747\" stroke-width=\"1.8\"/><text x=\"404\" y=\"142\" text-anchor=\"start\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" fill=\"#293747\">330 Ω</text><line x1=\"380\" y1=\"182\" x2=\"380\" y2=\"225\" stroke=\"#293747\" stroke-width=\"1.8\"/><circle cx=\"380\" cy=\"70\" r=\"2\" fill=\"#293747\" stroke=\"#293747\" stroke-width=\"2\"/><circle cx=\"380\" cy=\"225\" r=\"2\" fill=\"#293747\" stroke=\"#293747\" stroke-width=\"2\"/></svg></span>\n<ol type=\"a\"><li>Bestäm ersättningsresistansen.</li><li>Hur stor blir den totala strömmen?</li>\n<li>Varför blir ersättningsresistansen mindre än den minsta enskilda resistorn?</li></ol>",
+    "t": "<p>Två resistorer på 220 Ω och 330 Ω parallellkopplas till ett batteri på 9,0 V.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"555\" height=\"285\" viewBox=\"0 0 555 285\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Kopplingsschema med givna komponentvärden\"><title>Kopplingsschema med givna komponentvärden</title><line x1=\"65\" y1=\"70\" x2=\"65\" y2=\"131\" stroke=\"#293747\" stroke-width=\"1.8\"/><line x1=\"65\" y1=\"154\" x2=\"65\" y2=\"225\" stroke=\"#293747\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"132\" x2=\"80\" y2=\"132\" stroke=\"#293747\" stroke-width=\"1.8\"/><line x1=\"56\" y1=\"153\" x2=\"74\" y2=\"153\" stroke=\"#293747\" stroke-width=\"1.8\"/><text x=\"39\" y=\"138\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"18.21\" fill=\"#293747\">+</text><text x=\"39\" y=\"163\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"18.21\" fill=\"#293747\">−</text><text x=\"48\" y=\"111\" text-anchor=\"end\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"18.21\" fill=\"#293747\">9,0 V</text><line x1=\"65\" y1=\"225\" x2=\"445\" y2=\"225\" stroke=\"#293747\" stroke-width=\"1.8\"/><line x1=\"65\" y1=\"70\" x2=\"445\" y2=\"70\" stroke=\"#293747\" stroke-width=\"1.8\"/><line x1=\"255\" y1=\"70\" x2=\"255\" y2=\"97\" stroke=\"#293747\" stroke-width=\"1.8\"/><line x1=\"255\" y1=\"97\" x2=\"255\" y2=\"110\" stroke=\"#293747\" stroke-width=\"1.8\"/><rect x=\"245\" y=\"110\" width=\"20\" height=\"52\" rx=\"0\" fill=\"white\" stroke=\"#293747\" stroke-width=\"2\"/><line x1=\"255\" y1=\"162\" x2=\"255\" y2=\"182\" stroke=\"#293747\" stroke-width=\"1.8\"/><text x=\"279\" y=\"142\" text-anchor=\"start\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" fill=\"#293747\">220 Ω</text><line x1=\"255\" y1=\"182\" x2=\"255\" y2=\"225\" stroke=\"#293747\" stroke-width=\"1.8\"/><circle cx=\"255\" cy=\"70\" r=\"2\" fill=\"#293747\" stroke=\"#293747\" stroke-width=\"2\"/><circle cx=\"255\" cy=\"225\" r=\"2\" fill=\"#293747\" stroke=\"#293747\" stroke-width=\"2\"/><line x1=\"380\" y1=\"70\" x2=\"380\" y2=\"97\" stroke=\"#293747\" stroke-width=\"1.8\"/><line x1=\"380\" y1=\"97\" x2=\"380\" y2=\"110\" stroke=\"#293747\" stroke-width=\"1.8\"/><rect x=\"370\" y=\"110\" width=\"20\" height=\"52\" rx=\"0\" fill=\"white\" stroke=\"#293747\" stroke-width=\"2\"/><line x1=\"380\" y1=\"162\" x2=\"380\" y2=\"182\" stroke=\"#293747\" stroke-width=\"1.8\"/><text x=\"404\" y=\"142\" text-anchor=\"start\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17\" fill=\"#293747\">330 Ω</text><line x1=\"380\" y1=\"182\" x2=\"380\" y2=\"225\" stroke=\"#293747\" stroke-width=\"1.8\"/><circle cx=\"380\" cy=\"70\" r=\"2\" fill=\"#293747\" stroke=\"#293747\" stroke-width=\"2\"/><circle cx=\"380\" cy=\"225\" r=\"2\" fill=\"#293747\" stroke=\"#293747\" stroke-width=\"2\"/></svg></span>\n<ol type=\"a\"><li>Bestäm ersättningsresistansen.</li><li>Hur stor blir den totala strömmen?</li>\n<li>Varför blir ersättningsresistansen mindre än den lägsta av de två resistanserna?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallellkoppling: \\(\\dfrac{1}{R}=\\dfrac{1}{R_1}+\\dfrac{1}{R_2}\\)</p><div class=\"facit-matte\">\\[\\frac{1}{R}=\\frac{1}{220}+\\frac{1}{330}=\\frac{5}{660}\\]</div></li><li><p class=\"facit-rubrik\">Vänd på bråket för att få \\(R\\)</p><div class=\"facit-matte\">\\[R=\\frac{660}{5}=132\\ \\mathrm{Ω}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(132\\) Ω.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(I=\\dfrac{U}{R}\\)</p><p>Ersättningsresistansen är 132 Ω.</p><div class=\"facit-matte\">\\[I=\\frac{9{,}0}{132}\\approx0{,}0682\\ \\mathrm{A}\\]</div><p>0,0682 A = 68,2 mA.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(68{,}2\\) mA.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Strömmen i huvudledningen: \\(I=I_1+I_2\\)</p><p>Strömmen har två vägar i stället för en. Den totala strömmen blir därför större än strömmen genom någon av resistorerna.</p></li><li><p class=\"facit-rubrik\">Ohms lag: \\(R=\\dfrac{U}{I}\\)</p><p>Större ström vid samma spänning betyder mindre resistans.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen får fler vägar och blir större vid samma spänning. Det betyder att resistansen är lägre.</p></div></div></div>",
     "familj": "Ersättningsresistans vid parallellkoppling",
     "formaga": [
@@ -99477,11 +99477,11 @@ window.BANK = [
       },
       {
         "etikett": "c",
-        "fraga": "Varför blir ersättningsresistansen mindre än den minsta enskilda resistorn?",
-        "t": "<p>Två resistorer är parallellkopplade.</p><p>Varför blir ersättningsresistansen mindre än den minsta enskilda resistorn?</p>",
+        "fraga": "Varför blir ersättningsresistansen mindre än den lägsta av de två resistanserna?",
+        "t": "<p>Två resistorer är parallellkopplade.</p><p>Varför blir ersättningsresistansen mindre än den lägsta av de två resistanserna?</p>",
         "kgFristaende": true,
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Strömmen i huvudledningen: \\(I=I_1+I_2\\)</p><p>Strömmen har två vägar i stället för en. Den totala strömmen blir därför större än strömmen genom någon av resistorerna.</p></li><li><p class=\"facit-rubrik\">Ohms lag: \\(R=\\dfrac{U}{I}\\)</p><p>Större ström vid samma spänning betyder mindre resistans.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen får fler vägar och blir större vid samma spänning. Det betyder att resistansen är lägre.</p></div>",
-        "ledtrad": "<p>Varje ny gren ger strömmen en väg till. Hur påverkar det den totala strömmen vid samma spänning?</p>",
+        "ledtrad": "<p>Jämför den totala strömmen med strömmen genom en enda gren vid samma spänning.</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -101705,7 +101705,7 @@ window.BANK = [
       },
       {
         "etikett": "c",
-        "fraga": "En kall lampa har resistansen 30 Ω. Uppskatta startströmmen med spänningen 230 V.",
+        "fraga": "Uppskatta strömmen precis när lampan tänds, innan den hinner bli varm.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(I=\\dfrac{U}{R}\\)</p><p>Precis när lampan tänds är den kall och har resistansen 30 Ω.</p><div class=\"facit-matte\">\\[I=\\frac{230}{30}\\approx7{,}7\\ \\mathrm{A}\\]</div></li><li><p class=\"facit-rubrik\">Varför strömmen minskar</p><p>När glödtråden blir varm ökar resistansen. Spänningen är densamma, så strömmen blir mindre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,7 A. När lampan blir varm ökar resistansen, och då minskar strömmen.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 7.666666666666667,
@@ -101718,7 +101718,7 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Vilken resistans har lampan precis när den tänds?</p>",
-        "t": "<p>En glödlampa har resistansen 30 Ω när den är kall. När den lyser vid 230 V är strömmen 0,26 A.</p><p>En kall lampa har resistansen 30 Ω. Uppskatta startströmmen med spänningen 230 V.</p>",
+        "t": "<p>En glödlampa har resistansen 30 Ω när den är kall. När den lyser vid 230 V är strömmen 0,26 A.</p><p>Uppskatta strömmen precis när lampan tänds, innan den hinner bli varm.</p>",
         "arbetsinsats": 1
       }
     ],
@@ -102440,7 +102440,7 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "En startmotor har resistansen 0,020 Ω. Strömmen är 394 A vid 20 °C och 252 A vid −20 °C. Bestäm spänningen över startmotorn i båda fallen.",
+        "fraga": "Strömmen är 394 A vid 20 °C och 252 A vid −20 °C. Hur stor är spänningen över startmotorn i de båda fallen?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\)</p><p>Kortet anger strömmarna 394 A och 252 A. Använd dessa värden.</p><div class=\"facit-matte\">\\[\\begin{aligned}U_{20}&=394\\cdot0{,}020=7{,}88\\ \\mathrm V\\\\U_{-20}&=252\\cdot0{,}020=5{,}04\\ \\mathrm V\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vid 20 °C: \\(7{,}88\\ \\mathrm V\\). Vid −20 °C: \\(5{,}04\\ \\mathrm V\\).</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": [
@@ -102462,7 +102462,7 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Använd Ohms lag \\(U=RI\\) och lös ut det som frågan söker.</p>",
-        "t": "<p>Ett bilbatteri har ems 12,6 V. Dess inre resistans är 0,012 Ω vid 20 °C och 0,030 Ω vid −20 °C. Startmotorns resistans är 0,020 Ω.</p><p>En startmotor har resistansen 0,020 Ω. Strömmen är 394 A vid 20 °C och 252 A vid −20 °C. Bestäm spänningen över startmotorn i båda fallen.</p>",
+        "t": "<p>Ett bilbatteri har ems 12,6 V. Dess inre resistans är 0,012 Ω vid 20 °C och 0,030 Ω vid −20 °C. Startmotorns resistans är 0,020 Ω.</p><p>Strömmen är 394 A vid 20 °C och 252 A vid −20 °C. Hur stor är spänningen över startmotorn i de båda fallen?</p>",
         "arbetsinsats": 1,
         "svarsstruktur": "ordnad",
         "svarEtiketter": [
@@ -102472,8 +102472,8 @@ window.BANK = [
       },
       {
         "etikett": "c",
-        "fraga": "Varför kan det bli svårare att starta en bil när batteriets inre resistans ökar i kyla?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ström i hela kretsen: \\(I=\\mathcal E/(R+r)\\)</p><p>När den inre resistansen ökar blir totalströmmen mindre om övriga värden är desamma.</p><div class=\"facit-matte\">\\[I=\\frac{\\mathcal E}{R+r}\\]</div></li><li><p class=\"facit-rubrik\">Effekt i en resistor: \\(P=I^2R\\)</p><p>Startmotorns resistans är oförändrad. Mindre ström ger mindre effekt i motorn. Därför kan starten bli svårare; utan en startgräns går det inte att säga säkert att bilen inte startar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Startmotorn får mindre ström och mindre effekt i kyla.</p></div>",
+        "fraga": "I kyla ökar bilbatteriets inre resistans. Varför kan det då bli svårare att starta bilen?",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ström i hela kretsen: \\(I=\\mathcal E/(R+r)\\)</p><p>När den inre resistansen ökar blir totalströmmen mindre om övriga värden är desamma.</p><div class=\"facit-matte\">\\[I=\\frac{\\mathcal E}{R+r}\\]</div></li><li><p class=\"facit-rubrik\">Effekt i en resistor: \\(P=I^2R\\)</p><p>Startmotorns resistans är oförändrad. Mindre ström ger mindre effekt i motorn. Då kan startmotorn få svårt att dra runt bilens motor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Startmotorn får mindre ström och mindre effekt i kyla.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "Startmotorn får mindre ström och mindre effekt.",
         "självrättning": true,
@@ -102501,8 +102501,8 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Batteriets polspänning är ems minus det inre spänningsfallet: \\(U=\\mathcal E-rI\\).</p>",
-        "t": "<p>Varför kan det bli svårare att starta en bil när batteriets inre resistans ökar i kyla?</p>",
+        "ledtrad": "<p>Batteriets inre resistans och startmotorn är seriekopplade. Hur påverkas strömmen genom motorn?</p>",
+        "t": "<p>I kyla ökar bilbatteriets inre resistans. Varför kan det då bli svårare att starta bilen?</p>",
         "kgFristaende": true,
         "arbetsinsats": 1
       }
@@ -102640,7 +102640,7 @@ window.BANK = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "Ett batteris polspänning är 1,45 V vid 0,30 A och 1,30 V vid 0,90 A. Bestäm den inre resistansen.",
+        "fraga": "Hur stor är batteriets inre resistans?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Polspänning: \\(U=\\mathcal E-rI\\)</p><p>Ems är oförändrad. Spänningens minskning är r gånger strömmens ökning.</p></li><li><p class=\"facit-rubrik\">Inre resistans: \\(r=(U_1-U_2)/(I_2-I_1)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}r&=\\frac{1{,}45-1{,}30}{0{,}90-0{,}30}\\\\&=\\frac{0{,}15}{0{,}60}\\\\&=0{,}25\\ \\Omega\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}25\\ \\Omega\\).</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 0.25,
@@ -102653,12 +102653,12 @@ window.BANK = [
         "traningsniva": 3,
         "poang": "0/1/0",
         "ledtrad": "<p>Jämför förändringen i polspänning med förändringen i ström.</p>",
-        "t": "<p>Ett batteris polspänning är 1,45 V vid 0,30 A och 1,30 V vid 0,90 A. Bestäm den inre resistansen.</p>",
+        "t": "<p>Ett batteri har polspänningen 1,45 V vid 0,30 A och 1,30 V vid 0,90 A.</p><p>Hur stor är batteriets inre resistans?</p>",
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
-        "fraga": "Ett batteri har inre resistansen 0,25 Ω. Polspänningen är 1,45 V när strömmen är 0,30 A. Bestäm ems.",
+        "fraga": "Batteriets inre resistans är 0,25 Ω. Använd mätningen vid 0,30 A. Hur stor är batteriets ems?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ems: \\(\\mathcal E=U+rI\\)</p><p>Lägg tillbaka det inre spänningsfallet till polspänningen.</p><div class=\"facit-matte\">\\[\\mathcal E=1{,}45+0{,}25\\cdot0{,}30=1{,}525\\ \\mathrm V\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}525\\ \\mathrm V\\).</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 1.525,
@@ -102671,7 +102671,7 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Batteriets polspänning är ems minus det inre spänningsfallet: \\(U=\\mathcal E-rI\\).</p>",
-        "t": "<p>Ett batteri har polspänningen 1,45 V vid 0,30 A och 1,30 V vid 0,90 A.</p><p>Ett batteri har inre resistansen 0,25 Ω. Polspänningen är 1,45 V när strömmen är 0,30 A. Bestäm ems.</p>",
+        "t": "<p>Ett batteri har polspänningen 1,45 V vid 0,30 A och 1,30 V vid 0,90 A.</p><p>Batteriets inre resistans är 0,25 Ω. Använd mätningen vid 0,30 A. Hur stor är batteriets ems?</p>",
         "arbetsinsats": 1
       },
       {
@@ -102864,7 +102864,7 @@ window.BANK = [
       },
       {
         "etikett": "c",
-        "fraga": "Varför kan varje lampa lysa svagare när fler lampor kopplas parallellt till batteriet?",
+        "fraga": "Flera lampor är parallellkopplade till ett batteri med inre resistans. Varför kan lamporna lysa svagare när ännu en lampa kopplas in parallellt?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ström i hela kretsen: \\(I=\\mathcal E/(R+r)\\)</p><p>Fler parallella lampor ger mindre ersättningsresistans och större totalström.</p><div class=\"facit-matte\">\\[I=\\frac{\\mathcal E}{R_{\\rm ers}+r}\\]</div></li><li><p class=\"facit-rubrik\">Polspänning: \\(U=\\mathcal E-rI\\)</p><p>Större totalström ger större spänningsfall inuti batteriet. Spänningen över varje lampa sjunker.</p></li><li><p class=\"facit-rubrik\">Lampans effekt: \\(P=U^2/R\\)</p><p>Varje lamps resistans är oförändrad. Lägre spänning ger därför lägre effekt i varje lampa.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Varje lampa får lägre spänning och effekt när fler lampor parallellkopplas.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "Större totalström ger större inre spänningsfall och lägre polspänning.",
@@ -102893,8 +102893,8 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 3,
         "poang": "1/0/0",
-        "ledtrad": "<p>Batteriets polspänning är ems minus det inre spänningsfallet: \\(U=\\mathcal E-rI\\).</p>",
-        "t": "<p>Varför kan varje lampa lysa svagare när fler lampor kopplas parallellt till batteriet?</p>",
+        "ledtrad": "<p>Hur påverkar en extra gren den totala strömmen och spänningsfallet inne i batteriet?</p>",
+        "t": "<p>Flera lampor är parallellkopplade till ett batteri med inre resistans. Varför kan lamporna lysa svagare när ännu en lampa kopplas in parallellt?</p>",
         "kgFristaende": true,
         "arbetsinsats": 1
       }
@@ -103405,7 +103405,7 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "Två parallella plattor kopplas till en spänningskälla. Hur ändras fältstyrkan när plattavståndet fördubblas men spänningen är oförändrad?",
+        "fraga": "Avståndet mellan två parallella plattor fördubblas. Spänningen mellan dem är oförändrad. Hur ändras fältstyrkan mellan plattorna?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Homogent fält mellan plattor: \\(E=\\dfrac{U}{d}\\)</p><p>Nämnaren blir dubbelt så stor, men täljaren är oförändrad. Då blir kvoten hälften så stor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fältstyrkan halveras.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "Fältstyrkan halveras.",
@@ -103434,8 +103434,8 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 1,
         "poang": "1/0/0",
-        "ledtrad": "<p>Spänningen är oförändrad. Vad händer med kvoten \\(\\dfrac{U}{d}\\) när avståndet fördubblas?</p>",
-        "t": "<p>Två parallella plattor kopplas till en spänningskälla. Hur ändras fältstyrkan när plattavståndet fördubblas men spänningen är oförändrad?</p>",
+        "ledtrad": "<p>Fältstyrkan anger spänningsskillnaden per meter. Nu fördelas samma spänning över dubbelt så lång sträcka.</p>",
+        "t": "<p>Avståndet mellan två parallella plattor fördubblas. Spänningen mellan dem är oförändrad. Hur ändras fältstyrkan mellan plattorna?</p>",
         "kgFristaende": true,
         "arbetsinsats": 1
       }
@@ -103812,7 +103812,7 @@ window.BANK = [
     "poang": "(3/0/0)",
     "t": "<p>En källare på 120 m³ har radonhalten 300 Bq/m³. Referensvärdet för bostäder i Sverige är 200 Bq/m³.</p><ol type=\"a\"><li>Hur många sönderfall sker i luften varje sekund i genomsnitt?</li><li>Med hur många procent behöver halten sänkas för att nå referensvärdet?</li><li>Varför räcker det inte att stänga källaren och vänta, om nytt radon kan komma in från marken?</li></ol>",
     "kgInstruktion": "Radon-222 har halveringstiden 3,8 dygn.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aktivitet: halten gånger volymen</p><p>Varje kubikmeter luft har aktiviteten 300 Bq, alltså 300 sönderfall per sekund.</p><div class=\"facit-matte\">\\[A=300\\cdot120=36\\,000\\ \\mathrm{Bq}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36 000 sönderfall per sekund.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minskningen</p><div class=\"facit-matte\">\\[300-200=100\\ \\mathrm{Bq/m^3}\\]</div></li><li><p class=\"facit-rubrik\">Förändring i procent: \\(\\frac{\\text{förändringen}}{\\text{det ursprungliga värdet}}\\)</p><div class=\"facit-matte\">\\[\\frac{100}{300}\\approx0{,}333\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Med 33,3 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillförsel och sönderfall</p><p>Radonet sönderfaller, men nytt radon tränger hela tiden in från marken. Halten sjunker först när tillförseln minskar eller när radonet förs bort, till exempel med ventilation eller radonsug.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nytt radon kommer in hela tiden. Därför måste tillförseln minska eller radonet ventileras bort.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aktivitet: halten gånger volymen</p><p>Varje kubikmeter luft har aktiviteten 300 Bq, alltså 300 sönderfall per sekund.</p><div class=\"facit-matte\">\\[A=300\\cdot120=36\\,000\\ \\mathrm{Bq}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36 000 sönderfall per sekund.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minskningen</p><div class=\"facit-matte\">\\[300-200=100\\ \\mathrm{Bq/m^3}\\]</div></li><li><p class=\"facit-rubrik\">Förändring i procent: \\(\\frac{\\text{förändringen}}{\\text{det ursprungliga värdet}}\\)</p><div class=\"facit-matte\">\\[\\frac{100}{300}\\approx0{,}333\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Med 33,3 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillförsel och sönderfall</p><p>Radon från marken kan tränga in genom sprickor i grunden. Om lika många radonatomer kommer in som sönderfaller varje sekund är halten konstant.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tillförseln från marken kan hålla radonhalten hög. Ventilation för bort radon ur källaren.</p></div></div></div>",
     "familj": "Aktivitet och antal kärnor",
     "formaga": [
       "procedur"
@@ -103879,8 +103879,8 @@ window.BANK = [
       },
       {
         "etikett": "c",
-        "fraga": "Radon sönderfaller, men nytt radon kan tränga in i en källare från marken. Varför räcker det inte att stänga källaren och vänta på att radonhalten ska bli låg?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillförsel och sönderfall</p><p>Radonet sönderfaller, men nytt radon tränger hela tiden in från marken. Halten sjunker först när tillförseln minskar eller när radonet förs bort, till exempel med ventilation eller radonsug.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nytt radon kommer in hela tiden. Därför måste tillförseln minska eller radonet ventileras bort.</p></div>",
+        "fraga": "Radon är radioaktivt. Varför kan radonhalten i en stängd källare vara hög även efter flera halveringstider?",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillförsel och sönderfall</p><p>Radon från marken kan tränga in genom sprickor i grunden. Om lika många radonatomer kommer in som sönderfaller varje sekund är halten konstant.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tillförseln från marken kan hålla radonhalten hög. Ventilation för bort radon ur källaren.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "Nytt radon kan fyllas på samtidigt som det gamla sönderfaller.",
         "självrättning": true,
@@ -103891,7 +103891,7 @@ window.BANK = [
           {
             "txt": "Nytt radon kan fyllas på samtidigt som det gamla sönderfaller.",
             "ratt": true,
-            "kommentar": "Radon sönderfaller hela tiden, men marken släpper in nytt radon lika länge. Halten blir därför inte låg av att man väntar, utan man måste minska inflödet eller ventilera bort radonet."
+            "kommentar": "Nytt radon kan tränga in från marken lika snabbt som radonet i källaren sönderfaller. Då sjunker inte halten."
           },
           {
             "txt": "Halveringstiden slutar gälla i ett stängt rum.",
@@ -103908,8 +103908,8 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Vad händer om nytt radon hela tiden kommer in?</p>",
-        "t": "<p>Radon sönderfaller, men nytt radon kan tränga in i en källare från marken. Varför räcker det inte att stänga källaren och vänta på att radonhalten ska bli låg?</p>",
+        "ledtrad": "<p>Tänk på vad som kan hända om det finns sprickor i källargolvet.</p>",
+        "t": "<p>Radon är radioaktivt. Varför kan radonhalten i en stängd källare vara hög även efter flera halveringstider?</p>",
         "kgFristaende": true,
         "miniräknare": true
       }
@@ -105263,7 +105263,7 @@ window.BANK = [
       },
       {
         "etikett": "c",
-        "fraga": "Ett gram uran-235 innehåller 2,56·10²¹ kärnor. Varje klyvning ger 3,204·10⁻¹¹ J. Hur mycket energi frigörs om alla kärnor klyvs?",
+        "fraga": "Varje klyvning ger 3,204·10⁻¹¹ J. Hur mycket energi frigörs om alla kärnor i ett gram klyvs?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela energin: \\(E=NE_1\\)</p><div class=\"facit-matte\">\\[E=2{,}56\\cdot10^{21}\\cdot3{,}204\\cdot10^{-11}\\approx8{,}2\\cdot10^{10}\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8{,}2\\cdot10^{10}\\) J.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 81920000000,
@@ -105276,7 +105276,7 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Hur mycket energi ger en klyvning? Hur många kärnor klyvs?</p>",
-        "t": "<p>Varje klyvning av uran-235 ger 200 MeV. Ett gram innehåller 2,56·10²¹ kärnor.</p><p>Ett gram uran-235 innehåller 2,56·10²¹ kärnor. Varje klyvning ger 3,204·10⁻¹¹ J. Hur mycket energi frigörs om alla kärnor klyvs?</p>",
+        "t": "<p>Varje klyvning av uran-235 ger 200 MeV. Ett gram innehåller 2,56·10²¹ kärnor.</p><p>Varje klyvning ger 3,204·10⁻¹¹ J. Hur mycket energi frigörs om alla kärnor i ett gram klyvs?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       }
@@ -105297,7 +105297,7 @@ window.BANK = [
     "omr": "karnreaktioner",
     "niva": "E",
     "poang": "(4/0/0)",
-    "t": "<p>Radium-226, atomnummer 88, alfasönderfaller till radon-222, atomnummer 86. Atommassorna är 226,025410 u, 222,017578 u och 4,002602 u för radium, radon och helium.</p><ol type=\"a\"><li>Skriv reaktionsformeln.</li><li>Hur stor är produkternas totala massa?</li><li>Bestäm massminskningen i u.</li><li>Bestäm frigjord energi i MeV.</li></ol>",
+    "t": "<p>Radium-226 har atomnummer 88 och alfasönderfaller.</p><p>Atommassorna är 226,025410 u för moderatomen, 222,017578 u för dotteratomen och 4,002602 u för helium-4.</p><ol type=\"a\"><li>Skriv reaktionsformeln.</li><li>Hur stor är produkternas totala massa?</li><li>Bestäm massminskningen i u.</li><li>Bestäm frigjord energi i MeV.</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=226-4=222\\]</div><div class=\"facit-matte\">\\[Z=88-2=86\\]</div><p>Atomnumret 86 är radon.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{226}_{88}\\mathrm{Ra}\\rightarrow{}^{222}_{86}\\mathrm{Rn}+{}^{4}_{2}\\mathrm{He}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produkternas massa: \\(m_{\\text{efter}}=m_{\\mathrm{Rn}}+m_{\\mathrm{He}}\\)</p><div class=\"facit-matte\">\\[m_{\\text{efter}}=222{,}017578+4{,}002602=226{,}020180\\ \\mathrm{u}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 226,020180 u.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[\\Delta m=226{,}025410-226{,}020180=0{,}005230\\ \\mathrm{u}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,005230 u.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}005230\\cdot931{,}5\\approx4{,}87\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,87 MeV.</p></div></div></div>",
     "familj": "Alfasönderfall",
     "formaga": [
@@ -105345,11 +105345,11 @@ window.BANK = [
     "familjNyckelTidigare": "karnreaktioner__mass_energi_ekvivalens",
     "ledtrad": "<p>Vilken partikel sänds ut vid alfasönderfall, och vad händer med massan?</p>",
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Radium-226, atomnummer 88, alfasönderfaller till radon-222, atomnummer 86. Atommassorna är 226,025410 u, 222,017578 u och 4,002602 u för radium, radon och helium.</p>",
+    "spelIntro": "<p>Radium-226 har atomnummer 88 och alfasönderfaller.</p>",
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "Radium-226 har atomnummer 88. Vilken kärna bildas vid alfasönderfallet?",
+        "fraga": "Vilken dotterkärna bildas?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=226-4=222\\]</div><div class=\"facit-matte\">\\[Z=88-2=86\\]</div><p>Atomnumret 86 är radon.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radon-222, atomnummer 86.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "Radon-222, atomnummer 86.",
@@ -105379,12 +105379,12 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Hur många protoner och neutroner har en alfapartikel?</p>",
-        "t": "<p>Radium-226, atomnummer 88, alfasönderfaller till radon-222, atomnummer 86. Atommassorna är 226,025410 u, 222,017578 u och 4,002602 u för radium, radon och helium.</p><p>Radium-226 har atomnummer 88. Vilken kärna bildas vid alfasönderfallet?</p>",
+        "t": "<p>Radium-226 har atomnummer 88 och alfasönderfaller.</p><p>Vilken dotterkärna bildas?</p>",
         "miniräknare": true
       },
       {
         "etikett": "b",
-        "fraga": "Radium-226 alfasönderfaller till radon-222 och helium-4. Atommassorna är 222,017578 u och 4,002602 u. Hur stor är produkternas totala massa?",
+        "fraga": "Dotteratomens massa är 222,017578 u och heliumatomen har massan 4,002602 u. Hur stor är deras sammanlagda massa?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produkternas massa: \\(m_{\\text{efter}}=m_{\\mathrm{Rn}}+m_{\\mathrm{He}}\\)</p><div class=\"facit-matte\">\\[m_{\\text{efter}}=222{,}017578+4{,}002602=226{,}020180\\ \\mathrm{u}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 226,020180 u.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 226.02017999999998,
@@ -105396,14 +105396,14 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 1,
         "poang": "1/0/0",
-        "ledtrad": "<p>Vilka atomer finns efter sönderfallet?</p>",
-        "t": "<p>Radium-226, atomnummer 88, alfasönderfaller till radon-222, atomnummer 86. Atommassorna är 226,025410 u, 222,017578 u och 4,002602 u för radium, radon och helium.</p><p>Radium-226 alfasönderfaller till radon-222 och helium-4. Atommassorna är 222,017578 u och 4,002602 u. Hur stor är produkternas totala massa?</p>",
+        "ledtrad": "<p>Vilka två massor ska du lägga ihop?</p>",
+        "t": "<p>Radium-226 har atomnummer 88 och alfasönderfaller.</p><p>Dotteratomens massa är 222,017578 u och heliumatomen har massan 4,002602 u. Hur stor är deras sammanlagda massa?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       },
       {
         "etikett": "c",
-        "fraga": "Vid ett radiumsönderfall är atommassan före 226,025410 u och den totala massan efter 226,020180 u. Bestäm massminskningen i u.",
+        "fraga": "Före sönderfallet är massan 226,025410 u och efteråt är den 226,020180 u. Hur stor är massminskningen i u?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[\\Delta m=226{,}025410-226{,}020180=0{,}005230\\ \\mathrm{u}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,005230 u.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 0.005230000000011614,
@@ -105416,13 +105416,13 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Jämför massan före med massan efter.</p>",
-        "t": "<p>Radium-226, atomnummer 88, alfasönderfaller till radon-222, atomnummer 86. Atommassorna är 226,025410 u, 222,017578 u och 4,002602 u för radium, radon och helium.</p><p>Vid ett radiumsönderfall är atommassan före 226,025410 u och den totala massan efter 226,020180 u. Bestäm massminskningen i u.</p>",
+        "t": "<p>Radium-226 har atomnummer 88 och alfasönderfaller.</p><p>Före sönderfallet är massan 226,025410 u och efteråt är den 226,020180 u. Hur stor är massminskningen i u?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       },
       {
         "etikett": "d",
-        "fraga": "Vid ett radiumsönderfall minskar massan med 0,005230 u. Bestäm frigjord energi i MeV.",
+        "fraga": "Massan minskar med 0,005230 u. Hur mycket energi frigörs i MeV?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}005230\\cdot931{,}5\\approx4{,}87\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,87 MeV.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 4.871745000010819,
@@ -105435,7 +105435,7 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Hur många MeV motsvarar 1 u?</p>",
-        "t": "<p>Radium-226, atomnummer 88, alfasönderfaller till radon-222, atomnummer 86. Atommassorna är 226,025410 u, 222,017578 u och 4,002602 u för radium, radon och helium.</p><p>Vid ett radiumsönderfall minskar massan med 0,005230 u. Bestäm frigjord energi i MeV.</p>",
+        "t": "<p>Radium-226 har atomnummer 88 och alfasönderfaller.</p><p>Massan minskar med 0,005230 u. Hur mycket energi frigörs i MeV?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       }
@@ -106228,7 +106228,7 @@ window.BANK = [
     "poang": "(3/0/0)",
     "t": "<p>Lungvävnad får 0,80 mGy gammastrålning och 0,15 mGy alfastrålning.</p><ol type=\"a\"><li>Bestäm den ekvivalenta dosen från varje strålslag i mSv.</li><li>Bestäm den totala ekvivalenta dosen i lungvävnaden.</li><li>Varför kan alfastrålning vara skadlig när ett alfastrålande ämne andas in?</li></ol>",
     "kgInstruktion": "Viktfaktorn är 1 för gammastrålning och 20 för alfastrålning.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvivalent dos: \\(H=w_R\\cdot D\\)</p><p>Viktfaktorn är 1 för gammastrålning och 20 för alfastrålning.</p><div class=\"facit-matte\">\\[H_\\gamma=1\\cdot0{,}80=0{,}80\\ \\mathrm{mSv}\\]</div><div class=\"facit-matte\">\\[H_\\alpha=20\\cdot0{,}15=3{,}0\\ \\mathrm{mSv}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,80 mSv från gammastrålningen och 3,0 mSv från alfastrålningen.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den totala dosen är summan: \\(H=H_\\gamma+H_\\alpha\\)</p><p>Gammastrålningen ger 0,80 mSv och alfastrålningen 20 · 0,15 = 3,0 mSv.</p><div class=\"facit-matte\">\\[H=0{,}80+3{,}0=3{,}8\\ \\mathrm{mSv}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,8 mSv.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfastrålning inne i kroppen</p><p>Utanför kroppen stoppas alfapartiklarna av det yttersta hudlagret. När ämnet har andats in finns inget sådant skydd. Alfapartiklarna lämnar all sin energi inom en mycket kort sträcka i lungvävnaden, och cellerna där skadas mycket.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alfapartiklarna når vävnaden direkt och avger sin energi på en kort sträcka.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvivalent dos: \\(H=w_R\\cdot D\\)</p><p>Viktfaktorn är 1 för gammastrålning och 20 för alfastrålning.</p><div class=\"facit-matte\">\\[H_\\gamma=1\\cdot0{,}80=0{,}80\\ \\mathrm{mSv}\\]</div><div class=\"facit-matte\">\\[H_\\alpha=20\\cdot0{,}15=3{,}0\\ \\mathrm{mSv}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,80 mSv från gammastrålningen och 3,0 mSv från alfastrålningen.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den totala dosen är summan: \\(H=H_\\gamma+H_\\alpha\\)</p><p>Gammastrålningen ger 0,80 mSv och alfastrålningen 20 · 0,15 = 3,0 mSv.</p><div class=\"facit-matte\">\\[H=0{,}80+3{,}0=3{,}8\\ \\mathrm{mSv}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,8 mSv.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfastrålning inne i kroppen</p><p>Utanför kroppen stoppas alfapartiklarna av det yttersta hudlagret. När ämnet har andats in finns inget sådant skydd. Alfapartiklarna avger mycket energi på en kort sträcka i lungvävnaden. Det kan skada celler nära ämnet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alfapartiklarna når vävnaden direkt och avger sin energi på en kort sträcka.</p></div></div></div>",
     "familj": "Ekvivalent dos (Sv)",
     "formaga": [
       "procedur"
@@ -106262,7 +106262,7 @@ window.BANK = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "Lungvävnad får 0,80 mGy från gamma och 0,15 mGy från alfa. Bestäm den ekvivalenta dosen från varje strålslag i mSv.",
+        "fraga": "Hur stor är den ekvivalenta dosen från varje strålslag i mSv?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvivalent dos: \\(H=w_R\\cdot D\\)</p><p>Viktfaktorn är 1 för gammastrålning och 20 för alfastrålning.</p><div class=\"facit-matte\">\\[H_\\gamma=1\\cdot0{,}80=0{,}80\\ \\mathrm{mSv}\\]</div><div class=\"facit-matte\">\\[H_\\alpha=20\\cdot0{,}15=3{,}0\\ \\mathrm{mSv}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,80 mSv från gammastrålningen och 3,0 mSv från alfastrålningen.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": [
@@ -106284,7 +106284,7 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Vad ska den absorberade dosen multipliceras med för att ge ekvivalent dos?</p>",
-        "t": "<p>Lungvävnad får 0,80 mGy från gamma och 0,15 mGy från alfa. Bestäm den ekvivalenta dosen från varje strålslag i mSv.</p>",
+        "t": "<p>Lungvävnad får 0,80 mGy gammastrålning och 0,15 mGy alfastrålning.</p><p>Hur stor är den ekvivalenta dosen från varje strålslag i mSv?</p>",
         "kgInstruktion": "Viktfaktorn är 1 för gammastrålning och 20 för alfastrålning.",
         "arbetsinsats": 1,
         "svarsstruktur": "ordnad",
@@ -106297,7 +106297,7 @@ window.BANK = [
       {
         "kgInstruktion": "Viktfaktorn är 1 för gammastrålning och 20 för alfastrålning.",
         "etikett": "b",
-        "fraga": "Samma lungvävnad får de ekvivalenta doserna 0,80 mSv från gamma och 3,0 mSv från alfa. Bestäm den totala ekvivalenta dosen i vävnaden.",
+        "fraga": "De ekvivalenta doserna är 0,80 mSv från gammastrålningen och 3,0 mSv från alfastrålningen. Hur stor är den totala ekvivalenta dosen i lungvävnaden?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den totala dosen är summan: \\(H=H_\\gamma+H_\\alpha\\)</p><p>Gammastrålningen ger 0,80 mSv och alfastrålningen 20 · 0,15 = 3,0 mSv.</p><div class=\"facit-matte\">\\[H=0{,}80+3{,}0=3{,}8\\ \\mathrm{mSv}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,8 mSv.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 3.8,
@@ -106310,14 +106310,14 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Räkna ut den ekvivalenta dosen från varje strålslag först.</p>",
-        "t": "<p>Lungvävnad får 0,80 mGy gammastrålning och 0,15 mGy alfastrålning.</p><p>Samma lungvävnad får de ekvivalenta doserna 0,80 mSv från gamma och 3,0 mSv från alfa. Bestäm den totala ekvivalenta dosen i vävnaden.</p>",
+        "t": "<p>Lungvävnad får 0,80 mGy gammastrålning och 0,15 mGy alfastrålning.</p><p>De ekvivalenta doserna är 0,80 mSv från gammastrålningen och 3,0 mSv från alfastrålningen. Hur stor är den totala ekvivalenta dosen i lungvävnaden?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       },
       {
         "etikett": "c",
-        "fraga": "Alfastrålning stoppas lätt utanför kroppen. Varför kan alfastrålande ämnen ändå vara skadliga när de andas in?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfastrålning inne i kroppen</p><p>Utanför kroppen stoppas alfapartiklarna av det yttersta hudlagret. När ämnet har andats in finns inget sådant skydd. Alfapartiklarna lämnar all sin energi inom en mycket kort sträcka i lungvävnaden, och cellerna där skadas mycket.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alfapartiklarna når vävnaden direkt och avger sin energi på en kort sträcka.</p></div>",
+        "fraga": "Hudens yttersta lager stoppar alfapartiklar. Varför kan det ändå vara farligt att andas in ett ämne som avger alfastrålning?",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfastrålning inne i kroppen</p><p>Utanför kroppen stoppas alfapartiklarna av det yttersta hudlagret. När ämnet har andats in finns inget sådant skydd. Alfapartiklarna avger mycket energi på en kort sträcka i lungvävnaden. Det kan skada celler nära ämnet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alfapartiklarna når vävnaden direkt och avger sin energi på en kort sträcka.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "Strålningen avger energi på en kort sträcka inne i lungvävnaden.",
         "självrättning": true,
@@ -106345,8 +106345,8 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Var finns ämnet efter inandningen? Hur långt når alfapartiklarna där?</p>",
-        "t": "<p>Alfastrålning stoppas lätt utanför kroppen. Varför kan alfastrålande ämnen ändå vara skadliga när de andas in?</p>",
+        "ledtrad": "<p>Var hamnar ämnet när du andas in det? Hur långt färdas alfapartiklarna i vävnaden?</p>",
+        "t": "<p>Hudens yttersta lager stoppar alfapartiklar. Varför kan det ändå vara farligt att andas in ett ämne som avger alfastrålning?</p>",
         "kgFristaende": true,
         "miniräknare": true
       }
@@ -107834,7 +107834,7 @@ window.BANK = [
     "niva": "C",
     "poang": "(2/0/0)",
     "t": "<p>Järn-55 sönderfaller genom elektroninfångning till mangan-55. De neutrala atommassorna är 54,938292 u och 54,938049 u.</p><ol type=\"a\"><li>Bestäm frigjord energi i MeV.</li><li>Förklara varför två elektronmassor inte behöver dras bort här, till skillnad från vid beta-plus.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[\\Delta m=54{,}938292-54{,}938049=0{,}000243\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}000243\\cdot931{,}5\\approx0{,}226\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,226 MeV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elektroninfångning: \\(\\mathrm p+\\mathrm e^-\\to\\mathrm n+\\nu\\)</p><p>Järnatomen har 26 elektroner, och en av dem fångas in av kärnan. Manganatomen har 25 elektroner. Elektronantalen stämmer alltså redan.</p></li><li><p class=\"facit-rubrik\">Jämför med beta-plus</p><p>Vid beta-plus skapas en positron, och dotteratomen har en elektron mindre än moderatomen. Därför måste två elektronmassor dras bort där.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den infångade elektronen ingår redan i atommassan för järn-55.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[\\Delta m=54{,}938292-54{,}938049=0{,}000243\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}000243\\cdot931{,}5\\approx0{,}226\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,226 MeV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elektroninfångning: \\(\\mathrm p+\\mathrm e^-\\to\\mathrm n+\\nu\\)</p><p>Järnatomen har 26 elektroner, och en av dem fångas in av kärnan. Manganatomen har 25 elektroner. De 25 elektroner som är kvar är precis så många som en neutral manganatom har.</p></li><li><p class=\"facit-rubrik\">Jämför med beta-plus</p><p>Vid beta-plus skapas en positron, och dotteratomen har en elektron mindre än moderatomen. Därför måste två elektronmassor dras bort där.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den infångade elektronen ingår redan i atommassan för järn-55.</p></div></div></div>",
     "familj": "Beta-plus-sönderfall, elektroninfångning och gamma",
     "formaga": [
       "procedur",
@@ -107890,8 +107890,8 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "Varför används neutrala atomers masskillnad direkt vid elektroninfångning?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elektroninfångning: \\(\\mathrm p+\\mathrm e^-\\to\\mathrm n+\\nu\\)</p><p>Järnatomen har 26 elektroner, och en av dem fångas in av kärnan. Manganatomen har 25 elektroner. Elektronantalen stämmer alltså redan.</p></li><li><p class=\"facit-rubrik\">Jämför med beta-plus</p><p>Vid beta-plus skapas en positron, och dotteratomen har en elektron mindre än moderatomen. Därför måste två elektronmassor dras bort där.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den infångade elektronen ingår redan i atommassan för järn-55.</p></div>",
+        "fraga": "En järn-55-atom omvandlas till mangan-55 genom elektroninfångning. Varför kan man beräkna den frigjorda energin direkt ur skillnaden mellan de neutrala atomernas massor?",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elektroninfångning: \\(\\mathrm p+\\mathrm e^-\\to\\mathrm n+\\nu\\)</p><p>Järnatomen har 26 elektroner, och en av dem fångas in av kärnan. Manganatomen har 25 elektroner. De 25 elektroner som är kvar är precis så många som en neutral manganatom har.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den infångade elektronen ingår redan i atommassan för järn-55.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "Den infångade elektronen ingår redan i moderatomens massa.",
         "självrättning": true,
@@ -107907,7 +107907,7 @@ window.BANK = [
           {
             "txt": "Elektroner har ingen massa.",
             "ratt": false,
-            "kommentar": "Elektroner har massa, ungefär 0,00055 u, vilket är mer än masskillnaden mellan atomerna här. Skälet är i stället att den infångade elektronen redan räknas i moderatomens massa."
+            "kommentar": "En elektron har massan 0,00055 u. Den infångade elektronen ingår redan i järnatomens massa."
           },
           {
             "txt": "En positron bildas och dess massa måste läggas till.",
@@ -107919,8 +107919,8 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Vilka elektroner ingår i de neutrala atomernas massor?</p>",
-        "t": "<p>Varför används neutrala atomers masskillnad direkt vid elektroninfångning?</p>",
+        "ledtrad": "<p>Varifrån kommer den elektron som kärnan fångar in?</p>",
+        "t": "<p>En järn-55-atom omvandlas till mangan-55 genom elektroninfångning. Varför kan man beräkna den frigjorda energin direkt ur skillnaden mellan de neutrala atomernas massor?</p>",
         "kgFristaende": true,
         "miniräknare": true
       }
@@ -111381,7 +111381,7 @@ window.BANK = [
       },
       {
         "etikett": "c",
-        "fraga": "Solen omvandlar 1,352·10¹⁷ kg till energi varje år under 4,6 miljarder år. Solens massa är 1,989·10³⁰ kg. Hur många procent av massan omvandlas?",
+        "fraga": "Varje år omvandlas 1,352·10¹⁷ kg till energi. Hur många procent av solens massa motsvarar det under hela perioden?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan under 4,6 miljarder år</p><div class=\"facit-matte\">\\[m=1{,}35\\cdot10^{17}\\cdot4{,}6\\cdot10^9\\approx6{,}22\\cdot10^{26}\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Andel: \\(\\frac{\\text{delen}}{\\text{det hela}}\\)</p><div class=\"facit-matte\">\\[\\frac{6{,}22\\cdot10^{26}}{1{,}989\\cdot10^{30}}\\approx3{,}13\\cdot10^{-4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0313 %.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 0.03122171945701357,
@@ -111394,7 +111394,7 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Hur mycket massa omvandlas under hela tiden?</p>",
-        "t": "<p>Solen strålar ut 3,85·10²⁶ W och har massan 1,989·10³⁰ kg. Ett år är 3,156·10⁷ s. Antag att solen har strålat med samma effekt i 4,6 miljarder år.</p><p>Solen omvandlar 1,352·10¹⁷ kg till energi varje år under 4,6 miljarder år. Solens massa är 1,989·10³⁰ kg. Hur många procent av massan omvandlas?</p>",
+        "t": "<p>Solen strålar ut 3,85·10²⁶ W och har massan 1,989·10³⁰ kg. Ett år är 3,156·10⁷ s. Antag att solen har strålat med samma effekt i 4,6 miljarder år.</p><p>Varje år omvandlas 1,352·10¹⁷ kg till energi. Hur många procent av solens massa motsvarar det under hela perioden?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       }
@@ -111761,8 +111761,8 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "En kärna är i vila innan den sönderfaller i två partiklar. Varför får den lättare partikeln större rörelseenergi?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelsemängden bevaras</p><p>Kärnan är i vila från början, så den totala rörelsemängden är noll. Produkterna får därför lika stora rörelsemängder åt motsatta håll.</p><div class=\"facit-matte\">\\[p_\\alpha=p_{\\mathrm{Pb}}=p\\]</div></li><li><p class=\"facit-rubrik\">Rörelseenergi uttryckt i rörelsemängd: \\(E_k=\\frac{p^2}{2m}\\)</p><div class=\"facit-matte\">\\[\\frac{E_\\alpha}{E_{\\mathrm{Pb}}}=\\frac{p^2/(2m_\\alpha)}{p^2/(2m_{\\mathrm{Pb}})}=\\frac{m_{\\mathrm{Pb}}}{m_\\alpha}\\]</div><p>Den lättare partikeln får alltså större rörelseenergi.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Produkterna har lika stora rörelsemängder och Eₖ = p²/(2m).</p></div>",
+        "fraga": "En polonium-210-kärna i vila sönderfaller i en blykärna och en alfapartikel. Varför får den lättare alfapartikeln större rörelseenergi än blykärnan?",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelsemängden bevaras</p><p>Kärnan är i vila från början, så den totala rörelsemängden är noll. Produkterna får därför lika stora rörelsemängder åt motsatta håll.</p><div class=\"facit-matte\">\\[p_\\alpha=p_{\\mathrm{Pb}}=p\\]</div></li><li><p class=\"facit-rubrik\">Rörelseenergi uttryckt i rörelsemängd: \\(E_k=\\frac{p^2}{2m}\\)</p><div class=\"facit-matte\">\\[\\frac{E_\\alpha}{E_{\\mathrm{Pb}}}=\\frac{p^2/(2m_\\alpha)}{p^2/(2m_{\\mathrm{Pb}})}=\\frac{m_{\\mathrm{Pb}}}{m_\\alpha}\\]</div><p>När rörelsemängderna är lika stora får partikeln med mindre massa större rörelseenergi.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Produkterna har lika stora rörelsemängder och Eₖ = p²/(2m).</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "Produkterna har lika stora rörelsemängder och Eₖ = p²/(2m).",
         "självrättning": true,
@@ -111790,8 +111790,8 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 3,
         "poang": "1/0/0",
-        "ledtrad": "<p>Hur stor är den totala rörelsemängden före sönderfallet? Skriv rörelseenergin med hjälp av \\(p\\) och \\(m\\).</p>",
-        "t": "<p>En kärna är i vila innan den sönderfaller i två partiklar. Varför får den lättare partikeln större rörelseenergi?</p>",
+        "ledtrad": "<p>Hur stora är de två rörelsemängderna jämfört med varandra? Skriv rörelseenergin med hjälp av massan och rörelsemängden.</p>",
+        "t": "<p>En polonium-210-kärna i vila sönderfaller i en blykärna och en alfapartikel. Varför får den lättare alfapartikeln större rörelseenergi än blykärnan?</p>",
         "kgFristaende": true,
         "miniräknare": true
       },
@@ -112393,7 +112393,7 @@ window.BANK = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "Ett fluor-18-parti har aktiviteten 20 GBq klockan 09:00 och halveringstiden 110 minuter. Vilken aktivitet återstår klockan 12:30?",
+        "fraga": "Vilken aktivitet återstår klockan 12:30? Svara i GBq.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringstider: \\(n=\\frac{t}{T_{1/2}}\\)</p><p>Från 09:00 till 12:30 går 210 minuter.</p><div class=\"facit-matte\">\\[n=\\frac{210}{110}\\approx1{,}909\\]</div></li><li><p class=\"facit-rubrik\">Aktivitet: \\(A=A_0\\cdot\\left(\\frac{1}{2}\\right)^n\\)</p><div class=\"facit-matte\">\\[A=20\\cdot\\left(\\frac{1}{2}\\right)^{1{,}909}\\approx5{,}33\\ \\mathrm{GBq}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,33 GBq.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 5.325205447199814,
@@ -112406,7 +112406,7 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Hur många minuter går från 09:00 till 12:30? Hur många halveringstider är det?</p>",
-        "t": "<p>Ett fluor-18-parti har aktiviteten 20 GBq klockan 09:00 och halveringstiden 110 minuter. Vilken aktivitet återstår klockan 12:30?</p>",
+        "t": "<p>Fluor-18 för PET-undersökningar har halveringstiden 110 minuter. Ett parti med aktiviteten 20 GBq framställs klockan 09:00.</p><p>Vilken aktivitet återstår klockan 12:30? Svara i GBq.</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       },
@@ -112447,8 +112447,8 @@ window.BANK = [
       },
       {
         "etikett": "c",
-        "fraga": "Anta att ett liknande PET-ämne i stället har halveringstiden 10 dygn. Vad blir skillnaden om samma startaktivitet ges och allt annat är lika?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fördel: aktiviteten räcker längre</p><p>Med tio dygns halveringstid minskar aktiviteten nästan inte alls under transporten.</p></li><li><p class=\"facit-rubrik\">Nackdel: patienten bestrålas längre</p><p>Ämnet fortsätter att sönderfalla i kroppen långt efter att undersökningen är klar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Transporten blir enklare, men aktiviteten finns kvar längre i patienten.</p></div>",
+        "fraga": "Ett annat ämne har halveringstiden 10 dygn. Vad innebär det för transporten till sjukhuset och för aktiviteten i patienten efter undersökningen? Anta samma startaktivitet och i övrigt samma förhållanden.",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fördel: aktiviteten räcker längre</p><p>Efter 110 minuter har aktiviteten hos fluor-18 halverats. För ämnet med tio dygns halveringstid återstår då nästan hela aktiviteten.</p></li><li><p class=\"facit-rubrik\">Nackdel: patienten bestrålas längre</p><p>Så länge ämnet finns kvar i kroppen minskar aktiviteten långsammare genom sönderfall.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Transporten blir enklare, men aktiviteten finns kvar längre i patienten.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "Transporten blir enklare, men aktiviteten finns kvar längre i patienten.",
         "självrättning": true,
@@ -112476,8 +112476,8 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Tänk både på transporten och på tiden efter undersökningen.</p>",
-        "t": "<p>Fluor-18 för PET-undersökningar har halveringstiden 110 minuter. Det framställs i en anläggning och transporteras sedan till sjukhuset.</p><p>Anta att ett liknande PET-ämne i stället har halveringstiden 10 dygn. Vad blir skillnaden om samma startaktivitet ges och allt annat är lika?</p>",
+        "ledtrad": "<p>Hur stor del av aktiviteten återstår efter 110 minuter för vart och ett av ämnena?</p>",
+        "t": "<p>Fluor-18 för PET-undersökningar har halveringstiden 110 minuter.</p><p>Ett annat ämne har halveringstiden 10 dygn. Vad innebär det för transporten till sjukhuset och för aktiviteten i patienten efter undersökningen? Anta samma startaktivitet och i övrigt samma förhållanden.</p>",
         "kgFristaende": true,
         "miniräknare": true
       }
@@ -113939,7 +113939,7 @@ window.BANK = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "Två deuteriumkärnor, vardera med 2 nukleoner och 1,11 MeV bindningsenergi per nukleon, bildar helium-4 med 7,07 MeV per nukleon. Hur mycket energi frigörs?",
+        "fraga": "Två deuteriumkärnor slås ihop till en helium-4-kärna. Hur mycket energi frigörs?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den totala bindningsenergin: \\(E_b=A\\cdot\\frac{E_b}{A}\\)</p><p>Två deuteriumkärnor har 4 nukleoner, precis som helium-4.</p><div class=\"facit-matte\">\\[4\\cdot1{,}11=4{,}44\\ \\mathrm{MeV}\\]</div><div class=\"facit-matte\">\\[4\\cdot7{,}07=28{,}28\\ \\mathrm{MeV}\\]</div></li><li><p class=\"facit-rubrik\">Den ökade bindningsenergin frigörs</p><div class=\"facit-matte\">\\[28{,}28-4{,}44=23{,}84\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23,84 MeV.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 23.84,
@@ -113952,13 +113952,13 @@ window.BANK = [
         "traningsniva": 3,
         "poang": "0/1/0",
         "ledtrad": "<p>Hur stor är den totala bindningsenergin för de fyra nukleonerna före och efter?</p>",
-        "t": "<p>En deuteriumkärna har 2 nukleoner och bindningsenergin 1,11 MeV per nukleon. Helium-4 har 7,07 MeV per nukleon. Uran-238 har 7,57 MeV per nukleon.</p><p>Två deuteriumkärnor, vardera med 2 nukleoner och 1,11 MeV bindningsenergi per nukleon, bildar helium-4 med 7,07 MeV per nukleon. Hur mycket energi frigörs?</p>",
+        "t": "<p>En deuteriumkärna har 2 nukleoner och bindningsenergin 1,11 MeV per nukleon. Helium-4 har 7,07 MeV per nukleon. Uran-238 har 7,57 MeV per nukleon.</p><p>Två deuteriumkärnor slås ihop till en helium-4-kärna. Hur mycket energi frigörs?</p>",
         "arbetsinsats": 2,
         "miniräknare": true
       },
       {
         "etikett": "b",
-        "fraga": "En uran-238-kärna har bindningsenergin 7,57 MeV per nukleon. Antag att kärnan klyvs och att produkterna har bindningsenergin 8,50 MeV per nukleon. Hur mycket energi frigörs?",
+        "fraga": "En uran-238-kärna klyvs. Produkterna har bindningsenergin 8,50 MeV per nukleon. Hur mycket energi frigörs?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökningen av \\(\\frac{E_b}{A}\\)</p><div class=\"facit-matte\">\\[8{,}50-7{,}57=0{,}93\\ \\mathrm{MeV}\\]</div></li><li><p class=\"facit-rubrik\">Den ökade bindningsenergin frigörs</p><p>Alla 238 nukleoner blir hårdare bundna.</p><div class=\"facit-matte\">\\[238\\cdot0{,}93\\approx221\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 221 MeV.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 221.33999999999992,
@@ -113971,7 +113971,7 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Hur mycket ökar bindningsenergin för varje nukleon?</p>",
-        "t": "<p>En deuteriumkärna har 2 nukleoner och bindningsenergin 1,11 MeV per nukleon. Helium-4 har 7,07 MeV per nukleon. Uran-238 har 7,57 MeV per nukleon.</p><p>En uran-238-kärna har bindningsenergin 7,57 MeV per nukleon. Antag att kärnan klyvs och att produkterna har bindningsenergin 8,50 MeV per nukleon. Hur mycket energi frigörs?</p>",
+        "t": "<p>En deuteriumkärna har 2 nukleoner och bindningsenergin 1,11 MeV per nukleon. Helium-4 har 7,07 MeV per nukleon. Uran-238 har 7,57 MeV per nukleon.</p><p>En uran-238-kärna klyvs. Produkterna har bindningsenergin 8,50 MeV per nukleon. Hur mycket energi frigörs?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       },
@@ -114327,7 +114327,7 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "Vad binder samman kärnans protoner och neutroner, samtidigt som protonerna stöter bort varandra elektriskt?",
+        "fraga": "Vilken kraft håller ihop protoner och neutroner i atomkärnan trots att protonerna stöter bort varandra?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två krafter i kärnan</p><p>Den starka kärnkraften verkar mellan alla nukleoner på mycket korta avstånd och håller ihop kärnan. Protonerna är positivt laddade och stöter bort varandra med den elektriska kraften.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den starka kärnkraften binder partiklarna. Den elektriska kraften stöter bort protonerna från varandra.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "Den starka kärnkraften.",
@@ -114356,8 +114356,8 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 1,
         "poang": "1/0/0",
-        "ledtrad": "<p>Vilken kraft verkar bara på mycket korta avstånd? Vilken laddning har protonerna?</p>",
-        "t": "<p>Vad binder samman kärnans protoner och neutroner, samtidigt som protonerna stöter bort varandra elektriskt?</p>",
+        "ledtrad": "<p>Vilken kraft är stark på de mycket korta avstånden i en atomkärna?</p>",
+        "t": "<p>Vilken kraft håller ihop protoner och neutroner i atomkärnan trots att protonerna stöter bort varandra?</p>",
         "kgFristaende": true,
         "miniräknare": true,
         "arbetsinsats": 1
@@ -114987,7 +114987,7 @@ window.BANK = [
       },
       {
         "etikett": "c",
-        "fraga": "Den neutrala moderatomens massa är något större än dotteratomens. När kan elektroninfångning frigöra energi men beta-plus vara omöjligt?",
+        "fraga": "En neutral moderatom har lite större massa än den neutrala dotteratomen. Hur liten måste masskillnaden vara för att elektroninfångning ska kunna frigöra energi medan beta-plus-sönderfall är omöjligt?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vad varje sönderfall kräver</p><p>Ett sönderfall kan bara ske om massan minskar. Vid elektroninfångning räcker det att moderatomen är tyngre än dotteratomen. Vid beta-plus måste den vara mer än två elektronmassor tyngre.</p><div class=\"facit-matte\">\\[2m_{\\mathrm e}=2\\cdot0{,}000549=0{,}001098\\ \\mathrm{u}\\]</div><p>Är masskillnaden mindre än 0,001098 u kan alltså bara elektroninfångning ske.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> När masskillnaden är större än noll men mindre än två elektronmassor.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "När masskillnaden är mindre än två elektronmassor.",
@@ -115016,8 +115016,8 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 3,
         "poang": "1/0/0",
-        "ledtrad": "<p>Vilket av sönderfallen kräver störst massminskning?</p>",
-        "t": "<p>Den neutrala moderatomens massa är något större än dotteratomens. När kan elektroninfångning frigöra energi men beta-plus vara omöjligt?</p>",
+        "ledtrad": "<p>Vilken partikel bildas vid beta-plus-sönderfall? Jämför också antalet elektroner i de neutrala atomerna.</p>",
+        "t": "<p>En neutral moderatom har lite större massa än den neutrala dotteratomen. Hur liten måste masskillnaden vara för att elektroninfångning ska kunna frigöra energi medan beta-plus-sönderfall är omöjligt?</p>",
         "kgFristaende": true,
         "miniräknare": true
       }
@@ -115334,7 +115334,7 @@ window.BANK = [
     "omr": "karnreaktioner",
     "niva": "E",
     "poang": "(2/0/0)",
-    "t": "<p>Polonium-210 alfasönderfaller. Atommassorna är 209,982874 u för polonium-210, 205,974465 u för bly-206 och 4,002603 u för helium-4.</p><ol type=\"a\"><li>Bestäm frigjord energi i MeV.</li><li>Skriv reaktionsformeln.</li></ol>",
+    "t": "<p>Polonium-210 har atomnummer 84 och alfasönderfaller.</p><p>Atommassorna är 209,982874 u för moderatomen, 205,974465 u för dotteratomen och 4,002603 u för helium-4.</p><ol type=\"a\"><li>Bestäm frigjord energi i MeV.</li><li>Skriv reaktionsformeln.</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[m_{\\text{efter}}=205{,}974465+4{,}002603=209{,}977068\\ \\mathrm{u}\\]</div><div class=\"facit-matte\">\\[\\Delta m=209{,}982874-209{,}977068=0{,}005806\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}005806\\cdot931{,}5\\approx5{,}41\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,41 MeV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=210-4=206\\]</div><div class=\"facit-matte\">\\[Z=84-2=82\\]</div><p>Atomnumret 82 är bly.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{210}_{84}\\mathrm{Po}\\rightarrow{}^{206}_{82}\\mathrm{Pb}+{}^{4}_{2}\\mathrm{He}\\).</p></div></div></div>",
     "familj": "Alfasönderfall",
     "formaga": [
@@ -115369,12 +115369,12 @@ window.BANK = [
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "spelIntro": "<p>Polonium-210 alfasönderfaller. Atommassorna är 209,982874 u för polonium-210, 205,974465 u för bly-206 och 4,002603 u för helium-4.</p>",
+    "spelIntro": "<p>Polonium-210 har atomnummer 84 och alfasönderfaller.</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "Bestäm frigjord energi i MeV.",
+        "fraga": "Atommassorna är 209,982874 u för moderatomen, 205,974465 u för dotteratomen och 4,002603 u för helium-4. Hur mycket energi frigörs i MeV?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[m_{\\text{efter}}=205{,}974465+4{,}002603=209{,}977068\\ \\mathrm{u}\\]</div><div class=\"facit-matte\">\\[\\Delta m=209{,}982874-209{,}977068=0{,}005806\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}005806\\cdot931{,}5\\approx5{,}41\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,41 MeV.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 5.408289000006391,
@@ -115387,13 +115387,13 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Hur mycket minskar massan? Hur många MeV motsvarar 1 u?</p>",
-        "t": "<p>Polonium-210 alfasönderfaller. Atommassorna är 209,982874 u för polonium-210, 205,974465 u för bly-206 och 4,002603 u för helium-4.</p><p>Bestäm frigjord energi i MeV.</p>",
+        "t": "<p>Polonium-210 har atomnummer 84 och alfasönderfaller.</p><p>Atommassorna är 209,982874 u för moderatomen, 205,974465 u för dotteratomen och 4,002603 u för helium-4. Hur mycket energi frigörs i MeV?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       },
       {
         "etikett": "b",
-        "fraga": "Polonium-210 har atomnummer 84 och alfasönderfaller. Vilken kärna bildas?",
+        "fraga": "Vilken dotterkärna bildas?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=210-4=206\\]</div><div class=\"facit-matte\">\\[Z=84-2=82\\]</div><p>Atomnumret 82 är bly.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bly-206.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "Bly-206.",
@@ -115423,7 +115423,7 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Hur många protoner och neutroner har en alfapartikel?</p>",
-        "t": "<p>Polonium-210 alfasönderfaller. Atommassorna är 209,982874 u för polonium-210, 205,974465 u för bly-206 och 4,002603 u för helium-4.</p><p>Polonium-210 har atomnummer 84 och alfasönderfaller. Vilken kärna bildas?</p>",
+        "t": "<p>Polonium-210 har atomnummer 84 och alfasönderfaller.</p><p>Vilken dotterkärna bildas?</p>",
         "miniräknare": true
       }
     ],
@@ -116109,7 +116109,7 @@ window.BANK = [
       },
       {
         "etikett": "c",
-        "fraga": "Aktiviteten är 200 Bq nu och halveringstiden är 7,5 timmar. Vilken aktivitet väntas 15 timmar från nu?",
+        "fraga": "Halveringstiden är 7,5 timmar. Hur stor är aktiviteten efter ytterligare 15 timmar?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lika lång tid ger lika många halveringar</p><p>På 15 timmar minskar aktiviteten till en fjärdedel, från 800 Bq till 200 Bq. Under de följande 15 timmarna minskar den till en fjärdedel igen.</p><div class=\"facit-matte\">\\[A=\\frac{200}{4}=50\\ \\mathrm{Bq}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 Bq.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 50,
@@ -116122,7 +116122,7 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Vad händer med aktiviteten under de första 15 timmarna? Samma sak händer en gång till.</p>",
-        "t": "<p>Aktiviteten minskar från 800 Bq till 200 Bq på 15 timmar.</p><p>Aktiviteten är 200 Bq nu och halveringstiden är 7,5 timmar. Vilken aktivitet väntas 15 timmar från nu?</p>",
+        "t": "<p>Aktiviteten minskar från 800 Bq till 200 Bq på 15 timmar.</p><p>Halveringstiden är 7,5 timmar. Hur stor är aktiviteten efter ytterligare 15 timmar?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       }
@@ -117511,7 +117511,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 1,
         "poang": "1/0/0",
-        "ledtrad": "<p>Vad påverkar hur mycket strålning kroppen tar emot?</p>",
+        "ledtrad": "<p>Tänk på hur länge du är nära källan, var du står och vad som finns mellan dig och källan.</p>",
         "t": "<p>Vilka åtgärder kan minska dosen från en yttre strålkälla?</p>",
         "kgFristaende": true,
         "miniräknare": true
@@ -117597,7 +117597,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(3/0/0)",
     "t": "<p>En tumör med massan 0,15 kg får dosen 2,0 Gy per behandling vid 30 behandlingar. Vävnadens specifika värmekapacitet är 4 180 J/(kg·K). Räkna med att absorberad energi blir värme.</p><ol type=\"a\"><li>Bestäm absorberad energi vid ett tillfälle.</li><li>Bestäm temperaturökningen vid ett tillfälle.</li><li>Varför innebär behandling av en tumör inte samma skada som om hela kroppen fick samma dos?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absorberad dos: \\(D=\\frac{E}{m}\\), lös ut \\(E\\)</p><div class=\"facit-matte\">\\[E=2{,}0\\cdot0{,}15=0{,}30\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,30 J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\), lös ut \\(\\Delta T\\)</p><div class=\"facit-matte\">\\[\\Delta T=\\frac{0{,}30}{4\\,180\\cdot0{,}15}\\approx4{,}8\\cdot10^{-4}\\ \\mathrm{K}\\]</div><p>Ökningen är alldeles för liten för att märkas. Strålningen verkar genom att skada cellernas DNA, inte genom att värma.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}8\\cdot10^{-4}\\) K.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Strålningen riktas mot tumören</p><p>Tumören får hög dos, medan resten av kroppen får låg dos eller ingen alls.</p></li><li><p class=\"facit-rubrik\">Pauser mellan behandlingarna</p><p>Friska celler hinner reparera en del av skadorna innan nästa behandling.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strålningen riktas mot tumören, så den friska vävnaden får en lägre dos och kan reparera en del av skadorna.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absorberad dos: \\(D=\\frac{E}{m}\\), lös ut \\(E\\)</p><div class=\"facit-matte\">\\[E=2{,}0\\cdot0{,}15=0{,}30\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,30 J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\), lös ut \\(\\Delta T\\)</p><div class=\"facit-matte\">\\[\\Delta T=\\frac{0{,}30}{4\\,180\\cdot0{,}15}\\approx4{,}8\\cdot10^{-4}\\ \\mathrm{K}\\]</div><p>Ökningen är alldeles för liten för att märkas. Strålningen verkar genom att skada cellernas DNA, inte genom att värma.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}8\\cdot10^{-4}\\) K.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Strålningen riktas mot tumören</p><p>Alla strålar träffar tumören. På vägen dit passerar de olika delar av den friska vävnaden. Därför får varje sådan del en lägre dos än tumören.</p></li><li><p class=\"facit-rubrik\">Pauser mellan behandlingarna</p><p>Friska celler hinner reparera en del av skadorna innan nästa behandling.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strålningen riktas mot tumören, så den friska vävnaden får en lägre dos och kan reparera en del av skadorna.</p></div></div></div>",
     "familj": "Strålning i medicin",
     "formaga": [
       "procedur"
@@ -117679,8 +117679,8 @@ window.BANK = [
       },
       {
         "etikett": "c",
-        "fraga": "En tumör bestrålas från olika håll under flera behandlingar. Varför kan frisk vävnad få mindre skada än tumören?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Strålningen riktas mot tumören</p><p>Tumören får hög dos, medan resten av kroppen får låg dos eller ingen alls.</p></li><li><p class=\"facit-rubrik\">Pauser mellan behandlingarna</p><p>Friska celler hinner reparera en del av skadorna innan nästa behandling.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strålningen koncentreras till tumören och frisk vävnad kan återhämta sig mellan behandlingarna.</p></div>",
+        "fraga": "En tumör bestrålas från flera håll vid flera behandlingstillfällen. Hur kan det minska skadorna på den friska vävnaden?",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Strålningen riktas mot tumören</p><p>Alla strålar träffar tumören. På vägen dit passerar de olika delar av den friska vävnaden. Därför får varje sådan del en lägre dos än tumören.</p></li><li><p class=\"facit-rubrik\">Pauser mellan behandlingarna</p><p>Friska celler hinner reparera en del av skadorna innan nästa behandling.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strålningen koncentreras till tumören och frisk vävnad kan återhämta sig mellan behandlingarna.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "Strålningen koncentreras till tumören och frisk vävnad kan återhämta sig mellan behandlingarna.",
         "självrättning": true,
@@ -117708,8 +117708,8 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Jämför var dosen koncentreras och vad pauserna gör möjligt.</p>",
-        "t": "<p>En tumör bestrålas från olika håll under flera behandlingar. Varför kan frisk vävnad få mindre skada än tumören?</p>",
+        "ledtrad": "<p>Var möts strålarna? Vad hinner friska celler göra mellan behandlingarna?</p>",
+        "t": "<p>En tumör bestrålas från flera håll vid flera behandlingstillfällen. Hur kan det minska skadorna på den friska vävnaden?</p>",
         "kgFristaende": true,
         "miniräknare": true
       }
@@ -121509,7 +121509,7 @@ window.BANK = [
     "poang": "(1/2/0)",
     "t": "<p>Av 1,00 g koppar görs en rund tråd med resistansen 1,00 Ω.</p><ol type=\"a\"><li>Hur lång blir tråden?</li><li>Vilken diameter får tråden?</li></ol>",
     "kgInstruktion": "Kopparns densitet är 8,96 g/cm³ och resistiviteten 1,7·10⁻⁸ Ωm.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Densitet: \\(\\rho=\\dfrac{m}{V}\\), lös ut volymen \\(V\\)</p><div class=\"facit-matte\">\\[V=\\frac{1{,}00}{8{,}96}\\approx0{,}1116\\ \\mathrm{cm^3}\\]</div><p>0,1116 cm³ = \\(1{,}116\\cdot10^{-7}\\) m³.</p></li><li><p class=\"facit-rubrik\">Trådens volym: \\(V=Al\\) ger \\(A=\\dfrac{V}{l}\\)</p></li><li><p class=\"facit-rubrik\">Resistans och resistivitet: \\(R=\\dfrac{\\rho l}{A}\\), sätt in \\(A=\\dfrac{V}{l}\\)</p><div class=\"facit-matte\">\\[R=\\frac{\\rho l^2}{V}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(l\\)</p><div class=\"facit-matte\">\\[l=\\sqrt{\\frac{RV}{\\rho}}=\\sqrt{\\frac{1{,}00\\cdot1{,}116\\cdot10^{-7}}{1{,}7\\cdot10^{-8}}}\\approx2{,}56\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}56\\) m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trådens volym: \\(V=Al\\), lös ut \\(A\\)</p><p>Volymen är \\(1{,}116\\cdot10^{-7}\\) m³ och längden 2,56 m enligt a).</p><div class=\"facit-matte\">\\[A=\\frac{1{,}1161\\cdot10^{-7}}{2{,}5623}\\approx4{,}356\\cdot10^{-8}\\ \\mathrm{m^2}\\]</div></li><li><p class=\"facit-rubrik\">Cirkelns area: \\(A=\\pi r^2\\), lös ut \\(r\\)</p><div class=\"facit-matte\">\\[r=\\sqrt{\\frac{4{,}356\\cdot10^{-8}}{\\pi}}\\approx1{,}177\\cdot10^{-4}\\ \\mathrm{m}\\]</div><p>Radien är 0,1177 mm. Diametern är dubbelt så stor.</p><div class=\"facit-matte\">\\[2\\cdot0{,}1177\\approx0{,}235\\ \\mathrm{mm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,235 mm.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Densitet: \\(\\rho=\\dfrac{m}{V}\\), lös ut volymen \\(V\\)</p><div class=\"facit-matte\">\\[V=\\frac{1{,}00}{8{,}96}\\approx0{,}1116\\ \\mathrm{cm^3}\\]</div><p>0,1116 cm³ = \\(1{,}116\\cdot10^{-7}\\) m³.</p></li><li><p class=\"facit-rubrik\">Trådens volym: \\(V=Al\\) ger \\(A=\\dfrac{V}{l}\\)</p></li><li><p class=\"facit-rubrik\">Resistans och resistivitet: \\(R=\\dfrac{\\rho l}{A}\\), sätt in \\(A=\\dfrac{V}{l}\\)</p><div class=\"facit-matte\">\\[R=\\frac{\\rho l^2}{V}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(l\\)</p><div class=\"facit-matte\">\\[l=\\sqrt{\\frac{RV}{\\rho}}=\\sqrt{\\frac{1{,}00\\cdot1{,}116\\cdot10^{-7}}{1{,}7\\cdot10^{-8}}}\\approx2{,}56\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}56\\) m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trådens volym: \\(V=Al\\), lös ut \\(A\\)</p><p>Använd volymen och längden från del a utan att avrunda i mellanleden.</p><div class=\"facit-matte\">\\[A=\\frac{1{,}1161\\cdot10^{-7}}{2{,}5623}\\approx4{,}356\\cdot10^{-8}\\ \\mathrm{m^2}\\]</div></li><li><p class=\"facit-rubrik\">Cirkelns area: \\(A=\\pi r^2\\), lös ut \\(r\\)</p><div class=\"facit-matte\">\\[r=\\sqrt{\\frac{4{,}356\\cdot10^{-8}}{\\pi}}\\approx1{,}177\\cdot10^{-4}\\ \\mathrm{m}\\]</div><p>Diametern är dubbelt så stor som radien.</p><div class=\"facit-matte\">\\[2r\\approx0{,}235\\ \\mathrm{mm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,235 mm.</p></div></div></div>",
     "id": "8.424",
     "miniräknare": true,
     "geogebra": false,
@@ -121566,8 +121566,8 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "En rund tråd har volymen 1,116·10⁻⁷ m³ och längden 2,56 m. Vilken diameter har tråden?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trådens volym: \\(V=Al\\), lös ut \\(A\\)</p><p>Volymen är \\(1{,}116\\cdot10^{-7}\\) m³ och längden 2,56 m enligt a).</p><div class=\"facit-matte\">\\[A=\\frac{1{,}1161\\cdot10^{-7}}{2{,}5623}\\approx4{,}356\\cdot10^{-8}\\ \\mathrm{m^2}\\]</div></li><li><p class=\"facit-rubrik\">Cirkelns area: \\(A=\\pi r^2\\), lös ut \\(r\\)</p><div class=\"facit-matte\">\\[r=\\sqrt{\\frac{4{,}356\\cdot10^{-8}}{\\pi}}\\approx1{,}177\\cdot10^{-4}\\ \\mathrm{m}\\]</div><p>Radien är 0,1177 mm. Diametern är dubbelt så stor.</p><div class=\"facit-matte\">\\[2\\cdot0{,}1177\\approx0{,}235\\ \\mathrm{mm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,235 mm.</p></div>",
+        "fraga": "Trådens volym är 1,116·10⁻⁷ m³ och längden är 2,56 m. Vilken diameter har tråden?",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trådens volym: \\(V=Al\\), lös ut \\(A\\)</p><p>Dela volymen med längden för att få trådens tvärsnittsarea.</p><div class=\"facit-matte\">\\[A=\\frac{1{,}116\\cdot10^{-7}}{2{,}56}\\approx4{,}359\\cdot10^{-8}\\ \\mathrm{m^2}\\]</div></li><li><p class=\"facit-rubrik\">Cirkelns area: \\(A=\\pi r^2\\), lös ut \\(r\\)</p><div class=\"facit-matte\">\\[r=\\sqrt{\\frac{4{,}359\\cdot10^{-8}}{\\pi}}\\approx1{,}178\\cdot10^{-4}\\ \\mathrm{m}\\]</div><p>Radien är 0,1178 mm. Diametern är dubbelt så stor.</p><div class=\"facit-matte\">\\[2\\cdot0{,}1178\\approx0{,}236\\ \\mathrm{mm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,236 mm.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 0.23559559928678317,
         "självrättning": true,
@@ -121579,7 +121579,7 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Bestäm arean med V=AL och använd sedan cirkelns area.</p>",
-        "t": "<p>Av 1,00 g koppar görs en rund tråd med resistansen 1,00 Ω.</p><p>En rund tråd har volymen 1,116·10⁻⁷ m³ och längden 2,56 m. Vilken diameter har tråden?</p>",
+        "t": "<p>Av 1,00 g koppar görs en rund tråd med resistansen 1,00 Ω.</p><p>Trådens volym är 1,116·10⁻⁷ m³ och längden är 2,56 m. Vilken diameter har tråden?</p>",
         "arbetsinsats": 1
       }
     ],
@@ -131885,7 +131885,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Strömmen är 4,74 A. Bestäm spänningen över resistorn.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\)</p><p>Använd strömmen 4,74 A som är given på kortet.</p><div class=\"facit-matte\">\\[U=4{,}74\\cdot0{,}32=1{,}5168\\ \\mathrm V\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}52\\ \\mathrm V\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\)</p><p>Strömmen genom den yttre resistorn är 4,74 A och resistansen är 0,32 Ω.</p><div class=\"facit-matte\">\\[U=4{,}74\\cdot0{,}32=1{,}5168\\ \\mathrm V\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}52\\ \\mathrm V\\).</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 1.5168000000000001,
         "självrättning": true,
@@ -131896,7 +131896,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 1,
         "poang": "1/0/0",
-        "ledtrad": "<p>Använd Ohms lag \\(U=RI\\) och lös ut det som frågan söker.</p>",
+        "ledtrad": "<p>Vilket samband finns mellan spänning, ström och resistans i den yttre resistorn?</p>",
         "t": "<p>Ett batteri har ems 2,0 V. En yttre resistor på 0,32 Ω utvecklar effekten 7,2 W.</p><p>Strömmen är 4,74 A. Bestäm spänningen över resistorn.</p>",
         "arbetsinsats": 1
       },
@@ -132234,7 +132234,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "En startmotor kopplas parallellt med lamporna och drar 35 A. Bestäm polspänningen.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ström i förgreningen: \\(I_{\\rm tot}=I_{\\rm lampor}+I_{\\rm motor}\\)</p><p>Lampornas ström beror på den nya polspänningen. Strömmen från a) kan därför inte återanvändas.</p><div class=\"facit-matte\">\\[I_{\\rm tot}=\\frac{U}{5{,}0}+35\\]</div></li><li><p class=\"facit-rubrik\">Polspänning: \\(U=\\mathcal E-rI\\)</p><div class=\"facit-matte\">\\[U=12{,}6-0{,}080\\left(\\frac U5+35\\right)\\]</div></li><li><p class=\"facit-rubrik\">Samla termer med U</p><div class=\"facit-matte\">\\[\\begin{aligned}U&=9{,}8-0{,}016U\\\\1{,}016U&=9{,}8\\\\U&\\approx9{,}65\\ \\mathrm V\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9{,}65\\ \\mathrm V\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ström i förgreningen: \\(I_{\\rm tot}=I_{\\rm lampor}+I_{\\rm motor}\\)</p><p>När startmotorn kopplas in ändras polspänningen. Strömmen genom lamporna är den nya polspänningen delad med lampornas ersättningsresistans.</p><div class=\"facit-matte\">\\[I_{\\rm tot}=\\frac{U}{5{,}0}+35\\]</div></li><li><p class=\"facit-rubrik\">Polspänning: \\(U=\\mathcal E-rI\\)</p><div class=\"facit-matte\">\\[U=12{,}6-0{,}080\\left(\\frac U5+35\\right)\\]</div></li><li><p class=\"facit-rubrik\">Samla termer med U</p><div class=\"facit-matte\">\\[\\begin{aligned}U&=9{,}8-0{,}016U\\\\1{,}016U&=9{,}8\\\\U&\\approx9{,}65\\ \\mathrm V\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9{,}65\\ \\mathrm V\\).</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 9.645669291338583,
         "självrättning": true,
@@ -140296,7 +140296,7 @@ window.BANK = [
     "omr": "karnreaktioner",
     "niva": "C",
     "poang": "(3/0/0)",
-    "t": "<p>Plutonium-238, atomnummer 94, alfasönderfaller till uran-234 och helium-4. Atommassorna är 238,049560 u, 234,040952 u och 4,002603 u i samma ordning.</p><ol type=\"a\"><li>Skriv reaktionsformeln.</li><li>Bestäm frigjord energi i MeV.</li><li>Hur många sönderfall ger samma energi som 9,0 kWh?</li></ol>",
+    "t": "<p>Plutonium-238 har atomnummer 94 och alfasönderfaller.</p><p>Atommassorna är 238,049560 u för moderatomen, 234,040952 u för dotteratomen och 4,002603 u för helium-4.</p><ol type=\"a\"><li>Skriv reaktionsformeln.</li><li>Bestäm frigjord energi i MeV.</li><li>Hur många sönderfall ger samma energi som 9,0 kWh?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=238-4=234\\]</div><div class=\"facit-matte\">\\[Z=94-2=92\\]</div><p>Atomnumret 92 är uran.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{238}_{94}\\mathrm{Pu}\\rightarrow{}^{234}_{92}\\mathrm{U}+{}^{4}_{2}\\mathrm{He}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[m_{\\text{efter}}=234{,}040952+4{,}002603=238{,}043555\\ \\mathrm{u}\\]</div><div class=\"facit-matte\">\\[\\Delta m=238{,}049560-238{,}043555=0{,}006005\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}006005\\cdot931{,}5\\approx5{,}59\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,59 MeV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda energierna i joule</p><p>En kilowattimme är \\(3{,}6\\cdot10^6\\) J och 1 MeV är \\(1{,}602\\cdot10^{-13}\\) J.</p><div class=\"facit-matte\">\\[E=9{,}0\\cdot3{,}6\\cdot10^6=3{,}24\\cdot10^7\\ \\mathrm{J}\\]</div><div class=\"facit-matte\">\\[E_1=5{,}59\\cdot1{,}602\\cdot10^{-13}\\approx8{,}96\\cdot10^{-13}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Antal sönderfall: \\(N=\\frac{E}{E_1}\\)</p><div class=\"facit-matte\">\\[N=\\frac{3{,}24\\cdot10^7}{8{,}96\\cdot10^{-13}}\\approx3{,}62\\cdot10^{19}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}62\\cdot10^{19}\\) sönderfall.</p></div></div></div>",
     "familj": "Alfasönderfall",
     "formaga": [
@@ -140324,11 +140324,11 @@ window.BANK = [
     "geogebra": false,
     "ledtrad": "<p>Hur mycket minskar massan vid ett sönderfall? Hur mycket energi blir det?</p>",
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Plutonium-238, atomnummer 94, alfasönderfaller till uran-234 och helium-4. Atommassorna är 238,049560 u, 234,040952 u och 4,002603 u i samma ordning.</p>",
+    "spelIntro": "<p>Plutonium-238 har atomnummer 94 och alfasönderfaller.</p>",
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "Vilken kärna bildas?",
+        "fraga": "Vilken dotterkärna bildas?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=238-4=234\\]</div><div class=\"facit-matte\">\\[Z=94-2=92\\]</div><p>Atomnumret 92 är uran.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Uran-234, atomnummer 92.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "Uran-234, atomnummer 92.",
@@ -140358,12 +140358,12 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Hur många protoner och neutroner har en alfapartikel?</p>",
-        "t": "<p>Plutonium-238, atomnummer 94, alfasönderfaller till uran-234 och helium-4. Atommassorna är 238,049560 u, 234,040952 u och 4,002603 u i samma ordning.</p><p>Vilken kärna bildas?</p>",
+        "t": "<p>Plutonium-238 har atomnummer 94 och alfasönderfaller.</p><p>Vilken dotterkärna bildas?</p>",
         "miniräknare": true
       },
       {
         "etikett": "b",
-        "fraga": "Bestäm frigjord energi i MeV.",
+        "fraga": "Atommassorna är 238,049560 u för moderatomen, 234,040952 u för dotteratomen och 4,002603 u för helium-4. Hur mycket energi frigörs i MeV?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[m_{\\text{efter}}=234{,}040952+4{,}002603=238{,}043555\\ \\mathrm{u}\\]</div><div class=\"facit-matte\">\\[\\Delta m=238{,}049560-238{,}043555=0{,}006005\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}006005\\cdot931{,}5\\approx5{,}59\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,59 MeV.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 5.593657500014928,
@@ -140376,13 +140376,13 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Hur mycket minskar massan? Hur många MeV motsvarar 1 u?</p>",
-        "t": "<p>Plutonium-238, atomnummer 94, alfasönderfaller till uran-234 och helium-4. Atommassorna är 238,049560 u, 234,040952 u och 4,002603 u i samma ordning.</p><p>Bestäm frigjord energi i MeV.</p>",
+        "t": "<p>Plutonium-238 har atomnummer 94 och alfasönderfaller.</p><p>Atommassorna är 238,049560 u för moderatomen, 234,040952 u för dotteratomen och 4,002603 u för helium-4. Hur mycket energi frigörs i MeV?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       },
       {
         "etikett": "c",
-        "fraga": "Ett plutoniumsönderfall frigör 5,59 MeV. Hur många sönderfall ger samma energi som 9,0 kWh?",
+        "fraga": "Varje sönderfall frigör 5,59 MeV. Hur många sönderfall ger samma energi som 9,0 kWh?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda energierna i joule</p><p>En kilowattimme är \\(3{,}6\\cdot10^6\\) J och 1 MeV är \\(1{,}602\\cdot10^{-13}\\) J.</p><div class=\"facit-matte\">\\[E=9{,}0\\cdot3{,}6\\cdot10^6=3{,}24\\cdot10^7\\ \\mathrm{J}\\]</div><div class=\"facit-matte\">\\[E_1=5{,}59\\cdot1{,}602\\cdot10^{-13}\\approx8{,}96\\cdot10^{-13}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Antal sönderfall: \\(N=\\frac{E}{E_1}\\)</p><div class=\"facit-matte\">\\[N=\\frac{3{,}24\\cdot10^7}{8{,}96\\cdot10^{-13}}\\approx3{,}62\\cdot10^{19}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}62\\cdot10^{19}\\) sönderfall.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 36180177282868687000,
@@ -140395,7 +140395,7 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Skriv båda energierna i joule innan du delar.</p>",
-        "t": "<p>Plutonium-238, atomnummer 94, alfasönderfaller till uran-234 och helium-4. Atommassorna är 238,049560 u, 234,040952 u och 4,002603 u i samma ordning.</p><p>Ett plutoniumsönderfall frigör 5,59 MeV. Hur många sönderfall ger samma energi som 9,0 kWh?</p>",
+        "t": "<p>Plutonium-238 har atomnummer 94 och alfasönderfaller.</p><p>Varje sönderfall frigör 5,59 MeV. Hur många sönderfall ger samma energi som 9,0 kWh?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       }
@@ -140427,8 +140427,8 @@ window.BANK = [
     "omr": "karnreaktioner",
     "niva": "C",
     "poang": "(3/2/0)",
-    "t": "<p>En stillastående plutonium-239-kärna alfasönderfaller till uran-235 och helium-4. Atommassorna är 239,052163 u, 235,043930 u och 4,002603 u i samma ordning. All frigjord energi blir produkternas rörelseenergi.</p><ol type=\"a\"><li>Skriv reaktionsformeln.</li><li>Bestäm frigjord energi i MeV.</li><li>Förklara varför produkterna rör sig åt motsatta håll.</li><li>Hur många procent av energin får alfapartikeln? Fragmentens massor är 4 u och 235 u.</li><li>Vilka farter får alfapartikeln och urankärnan? Fragmentens massor är 4 u och 235 u.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=239-4=235\\]</div><div class=\"facit-matte\">\\[Z=94-2=92\\]</div><p>Atomnumret 92 är uran.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{239}_{94}\\mathrm{Pu}\\rightarrow{}^{235}_{92}\\mathrm{U}+{}^{4}_{2}\\mathrm{He}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[m_{\\text{efter}}=235{,}043930+4{,}002603=239{,}046533\\ \\mathrm{u}\\]</div><div class=\"facit-matte\">\\[\\Delta m=239{,}052163-239{,}046533=0{,}005630\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}005630\\cdot931{,}5\\approx5{,}24\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,24 MeV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelsemängden bevaras: \\(0=m_1v_1+m_2v_2\\)</p><p>Kärnan är i vila från början, så den totala rörelsemängden är noll. Den måste vara noll också efter sönderfallet. Produkterna får därför lika stora rörelsemängder åt motsatta håll.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den sammanlagda rörelsemängden är noll både före och efter sönderfallet.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelseenergi uttryckt i rörelsemängd: \\(E_k=\\frac{p^2}{2m}\\)</p><p>Rörelsemängderna är lika stora, så energin är omvänt proportionell mot massan. Alfapartikeln får därför den andel som svarar mot urankärnans massa.</p><div class=\"facit-matte\">\\[\\frac{235}{235+4}\\approx0{,}983\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 98,3 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">e)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin i joule: \\(1\\ \\mathrm{MeV}=1{,}602\\cdot10^{-13}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E=5{,}24\\cdot1{,}602\\cdot10^{-13}\\approx8{,}39\\cdot10^{-13}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Fördela energin</p><p>Energin är omvänt proportionell mot massan.</p><div class=\"facit-matte\">\\[E_\\alpha=8{,}39\\cdot10^{-13}\\cdot\\frac{235}{239}\\approx8{,}25\\cdot10^{-13}\\ \\mathrm{J}\\]</div><div class=\"facit-matte\">\\[E_{\\mathrm U}=8{,}39\\cdot10^{-13}\\cdot\\frac{4}{239}\\approx1{,}404\\cdot10^{-14}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Massorna i kilogram: \\(1\\ \\mathrm u=1{,}6605\\cdot10^{-27}\\ \\mathrm{kg}\\)</p><div class=\"facit-matte\">\\[m_\\alpha=4\\cdot1{,}6605\\cdot10^{-27}=6{,}642\\cdot10^{-27}\\ \\mathrm{kg}\\]</div><div class=\"facit-matte\">\\[m_{\\mathrm U}=235\\cdot1{,}6605\\cdot10^{-27}\\approx3{,}902\\cdot10^{-25}\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E_k=\\frac{mv^2}{2}\\), lös ut \\(v=\\sqrt{\\frac{2E_k}{m}}\\)</p><div class=\"facit-matte\">\\[v_\\alpha=\\sqrt{\\frac{2\\cdot8{,}25\\cdot10^{-13}}{6{,}642\\cdot10^{-27}}}\\approx1{,}58\\cdot10^7\\ \\mathrm{m/s}\\]</div><div class=\"facit-matte\">\\[v_{\\mathrm U}=\\sqrt{\\frac{2\\cdot1{,}404\\cdot10^{-14}}{3{,}902\\cdot10^{-25}}}\\approx2{,}68\\cdot10^5\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alfapartikeln får farten \\(1{,}58\\cdot10^{7}\\) m/s och urankärnan \\(2{,}68\\cdot10^{5}\\) m/s.</p></div></div></div>",
+    "t": "<p>En plutonium-239-kärna med atomnummer 94 alfasönderfaller från vila.</p><p>Atommassorna är 239,052163 u för moderatomen, 235,043930 u för dotteratomen och 4,002603 u för helium-4. All frigjord energi blir rörelseenergi.</p><ol type=\"a\"><li>Skriv reaktionsformeln.</li><li>Bestäm frigjord energi i MeV.</li><li>Förklara varför produkterna rör sig åt motsatta håll.</li><li>Använd massorna 4 u för alfapartikeln och 235 u för dotterkärnan i del d och e. Hur många procent av rörelseenergin får alfapartikeln?</li><li>Vilken fart får alfapartikeln och vilken fart får dotterkärnan?</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=239-4=235\\]</div><div class=\"facit-matte\">\\[Z=94-2=92\\]</div><p>Atomnumret 92 är uran.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{239}_{94}\\mathrm{Pu}\\rightarrow{}^{235}_{92}\\mathrm{U}+{}^{4}_{2}\\mathrm{He}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[m_{\\text{efter}}=235{,}043930+4{,}002603=239{,}046533\\ \\mathrm{u}\\]</div><div class=\"facit-matte\">\\[\\Delta m=239{,}052163-239{,}046533=0{,}005630\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}005630\\cdot931{,}5\\approx5{,}24\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,24 MeV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelsemängden bevaras: \\(0=m_1v_1+m_2v_2\\)</p><p>Kärnan är i vila från början, så den totala rörelsemängden är noll. Den måste vara noll också efter sönderfallet. Urankärnan och alfapartikeln måste därför få lika stora rörelsemängder åt motsatta håll.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den sammanlagda rörelsemängden är noll både före och efter sönderfallet.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelseenergi uttryckt i rörelsemängd: \\(E_k=\\frac{p^2}{2m}\\)</p><p>Rörelsemängderna är lika stora, så energin är omvänt proportionell mot massan. Alfapartikeln får därför den andel som svarar mot urankärnans massa.</p><div class=\"facit-matte\">\\[\\frac{235}{235+4}\\approx0{,}983\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 98,3 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">e)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin i joule: \\(1\\ \\mathrm{MeV}=1{,}602\\cdot10^{-13}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E=5{,}24\\cdot1{,}602\\cdot10^{-13}\\approx8{,}39\\cdot10^{-13}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Fördela energin</p><p>Energin är omvänt proportionell mot massan.</p><div class=\"facit-matte\">\\[E_\\alpha=8{,}39\\cdot10^{-13}\\cdot\\frac{235}{239}\\approx8{,}25\\cdot10^{-13}\\ \\mathrm{J}\\]</div><div class=\"facit-matte\">\\[E_{\\mathrm U}=8{,}39\\cdot10^{-13}\\cdot\\frac{4}{239}\\approx1{,}404\\cdot10^{-14}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Massorna i kilogram: \\(1\\ \\mathrm u=1{,}6605\\cdot10^{-27}\\ \\mathrm{kg}\\)</p><div class=\"facit-matte\">\\[m_\\alpha=4\\cdot1{,}6605\\cdot10^{-27}=6{,}642\\cdot10^{-27}\\ \\mathrm{kg}\\]</div><div class=\"facit-matte\">\\[m_{\\mathrm U}=235\\cdot1{,}6605\\cdot10^{-27}\\approx3{,}902\\cdot10^{-25}\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E_k=\\frac{mv^2}{2}\\), lös ut \\(v=\\sqrt{\\frac{2E_k}{m}}\\)</p><div class=\"facit-matte\">\\[v_\\alpha=\\sqrt{\\frac{2\\cdot8{,}25\\cdot10^{-13}}{6{,}642\\cdot10^{-27}}}\\approx1{,}58\\cdot10^7\\ \\mathrm{m/s}\\]</div><div class=\"facit-matte\">\\[v_{\\mathrm U}=\\sqrt{\\frac{2\\cdot1{,}404\\cdot10^{-14}}{3{,}902\\cdot10^{-25}}}\\approx2{,}68\\cdot10^5\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alfapartikeln får farten \\(1{,}58\\cdot10^{7}\\) m/s och urankärnan \\(2{,}68\\cdot10^{5}\\) m/s.</p></div></div></div>",
     "familj": "Alfasönderfall",
     "formaga": [
       "procedur",
@@ -140467,11 +140467,11 @@ window.BANK = [
     "geogebra": false,
     "ledtrad": "<p>Hur mycket minskar massan? Hur stor är rörelsemängden före sönderfallet?</p>",
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En stillastående plutonium-239-kärna alfasönderfaller till uran-235 och helium-4. Atommassorna är 239,052163 u, 235,043930 u och 4,002603 u i samma ordning. All frigjord energi blir produkternas rörelseenergi.</p>",
+    "spelIntro": "<p>En plutonium-239-kärna med atomnummer 94 alfasönderfaller från vila.</p>",
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "Plutonium-239, atomnummer 94, alfasönderfaller. Vilken kärna bildas?",
+        "fraga": "Vilken dotterkärna bildas?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=239-4=235\\]</div><div class=\"facit-matte\">\\[Z=94-2=92\\]</div><p>Atomnumret 92 är uran.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Uran-235, atomnummer 92.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "Uran-235, atomnummer 92.",
@@ -140501,12 +140501,12 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Hur många protoner och neutroner har en alfapartikel?</p>",
-        "t": "<p>En stillastående plutonium-239-kärna alfasönderfaller till uran-235 och helium-4. Atommassorna är 239,052163 u, 235,043930 u och 4,002603 u i samma ordning. All frigjord energi blir produkternas rörelseenergi.</p><p>Plutonium-239, atomnummer 94, alfasönderfaller. Vilken kärna bildas?</p>",
+        "t": "<p>En plutonium-239-kärna med atomnummer 94 alfasönderfaller från vila.</p><p>Vilken dotterkärna bildas?</p>",
         "miniräknare": true
       },
       {
         "etikett": "b",
-        "fraga": "Bestäm frigjord energi i MeV.",
+        "fraga": "Atommassorna är 239,052163 u för moderatomen, 235,043930 u för dotteratomen och 4,002603 u för helium-4. Hur mycket energi frigörs i MeV?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[m_{\\text{efter}}=235{,}043930+4{,}002603=239{,}046533\\ \\mathrm{u}\\]</div><div class=\"facit-matte\">\\[\\Delta m=239{,}052163-239{,}046533=0{,}005630\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}005630\\cdot931{,}5\\approx5{,}24\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,24 MeV.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 5.244345000023188,
@@ -140519,14 +140519,14 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Hur mycket minskar massan? Hur många MeV motsvarar 1 u?</p>",
-        "t": "<p>En stillastående plutonium-239-kärna alfasönderfaller till uran-235 och helium-4. Atommassorna är 239,052163 u, 235,043930 u och 4,002603 u i samma ordning. All frigjord energi blir produkternas rörelseenergi.</p><p>Bestäm frigjord energi i MeV.</p>",
+        "t": "<p>En plutonium-239-kärna med atomnummer 94 alfasönderfaller från vila.</p><p>Atommassorna är 239,052163 u för moderatomen, 235,043930 u för dotteratomen och 4,002603 u för helium-4. Hur mycket energi frigörs i MeV?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       },
       {
         "etikett": "c",
-        "fraga": "En stillastående kärna sönderfaller i två partiklar. Varför rör de sig åt motsatta håll?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelsemängden bevaras: \\(0=m_1v_1+m_2v_2\\)</p><p>Kärnan är i vila från början, så den totala rörelsemängden är noll. Den måste vara noll också efter sönderfallet. Produkterna får därför lika stora rörelsemängder åt motsatta håll.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Deras sammanlagda rörelsemängd måste vara noll.</p></div>",
+        "fraga": "En plutonium-239-kärna i vila sönderfaller i en uran-235-kärna och en alfapartikel. Varför rör de sig åt motsatta håll?",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelsemängden bevaras: \\(0=m_1v_1+m_2v_2\\)</p><p>Kärnan är i vila från början, så den totala rörelsemängden är noll. Den måste vara noll också efter sönderfallet. Urankärnan och alfapartikeln måste därför få lika stora rörelsemängder åt motsatta håll.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Deras sammanlagda rörelsemängd måste vara noll.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "Deras sammanlagda rörelsemängd måste vara noll.",
         "självrättning": true,
@@ -140554,14 +140554,14 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Hur stor är den totala rörelsemängden före sönderfallet?</p>",
-        "t": "<p>En stillastående kärna sönderfaller i två partiklar. Varför rör de sig åt motsatta håll?</p>",
+        "ledtrad": "<p>Hur stor är den sammanlagda rörelsemängden före sönderfallet?</p>",
+        "t": "<p>En plutonium-239-kärna i vila sönderfaller i en uran-235-kärna och en alfapartikel. Varför rör de sig åt motsatta håll?</p>",
         "kgFristaende": true,
         "miniräknare": true
       },
       {
         "etikett": "d",
-        "fraga": "En alfapartikel med massan 4 u och en urankärna med massan 235 u får lika stora rörelsemängder. Hur många procent av deras totala rörelseenergi får alfapartikeln?",
+        "fraga": "Alfapartikeln och dotterkärnan har massorna 4 u och 235 u. Hur många procent av deras sammanlagda rörelseenergi får alfapartikeln?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelseenergi uttryckt i rörelsemängd: \\(E_k=\\frac{p^2}{2m}\\)</p><p>Rörelsemängderna är lika stora, så energin är omvänt proportionell mot massan. Alfapartikeln får därför den andel som svarar mot urankärnans massa.</p><div class=\"facit-matte\">\\[\\frac{235}{235+4}\\approx0{,}983\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 98,3 %.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 98.32635983263597,
@@ -140574,13 +140574,13 @@ window.BANK = [
         "traningsniva": 3,
         "poang": "0/1/0",
         "ledtrad": "<p>Rörelsemängderna är lika stora. Hur beror rörelseenergin då på massan?</p>",
-        "t": "<p>En stillastående plutonium-239-kärna alfasönderfaller till uran-235 och helium-4. Atommassorna är 239,052163 u, 235,043930 u och 4,002603 u i samma ordning. All frigjord energi blir produkternas rörelseenergi.</p><p>En alfapartikel med massan 4 u och en urankärna med massan 235 u får lika stora rörelsemängder. Hur många procent av deras totala rörelseenergi får alfapartikeln?</p>",
+        "t": "<p>En plutonium-239-kärna med atomnummer 94 alfasönderfaller från vila.</p><p>Alfapartikeln och dotterkärnan har massorna 4 u och 235 u. Hur många procent av deras sammanlagda rörelseenergi får alfapartikeln?</p>",
         "arbetsinsats": 2,
         "miniräknare": true
       },
       {
         "etikett": "e",
-        "fraga": "Totalt frigörs 5,24 MeV som rörelseenergi. Alfapartikeln och urankärnan har massorna 4 u och 235 u. Vilka farter får de?",
+        "fraga": "Alfapartikeln och dotterkärnan får tillsammans rörelseenergin 5,24 MeV. Deras massor är 4 u respektive 235 u. Vilken fart får var och en?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin i joule: \\(1\\ \\mathrm{MeV}=1{,}602\\cdot10^{-13}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E=5{,}24\\cdot1{,}602\\cdot10^{-13}\\approx8{,}39\\cdot10^{-13}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Fördela energin</p><p>Energin är omvänt proportionell mot massan.</p><div class=\"facit-matte\">\\[E_\\alpha=8{,}39\\cdot10^{-13}\\cdot\\frac{235}{239}\\approx8{,}25\\cdot10^{-13}\\ \\mathrm{J}\\]</div><div class=\"facit-matte\">\\[E_{\\mathrm U}=8{,}39\\cdot10^{-13}\\cdot\\frac{4}{239}\\approx1{,}404\\cdot10^{-14}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Massorna i kilogram: \\(1\\ \\mathrm u=1{,}6605\\cdot10^{-27}\\ \\mathrm{kg}\\)</p><div class=\"facit-matte\">\\[m_\\alpha=4\\cdot1{,}6605\\cdot10^{-27}=6{,}642\\cdot10^{-27}\\ \\mathrm{kg}\\]</div><div class=\"facit-matte\">\\[m_{\\mathrm U}=235\\cdot1{,}6605\\cdot10^{-27}\\approx3{,}902\\cdot10^{-25}\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E_k=\\frac{mv^2}{2}\\), lös ut \\(v=\\sqrt{\\frac{2E_k}{m}}\\)</p><div class=\"facit-matte\">\\[v_\\alpha=\\sqrt{\\frac{2\\cdot8{,}25\\cdot10^{-13}}{6{,}642\\cdot10^{-27}}}\\approx1{,}58\\cdot10^7\\ \\mathrm{m/s}\\]</div><div class=\"facit-matte\">\\[v_{\\mathrm U}=\\sqrt{\\frac{2\\cdot1{,}404\\cdot10^{-14}}{3{,}902\\cdot10^{-25}}}\\approx2{,}68\\cdot10^5\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alfapartikeln får farten \\(1{,}58\\cdot10^{7}\\) m/s och urankärnan \\(2{,}68\\cdot10^{5}\\) m/s.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": [
@@ -140602,7 +140602,7 @@ window.BANK = [
         "traningsniva": 4,
         "poang": "0/1/0",
         "ledtrad": "<p>Hur mycket energi får varje fragment? Massorna måste vara i kilogram.</p>",
-        "t": "<p>En stillastående plutonium-239-kärna alfasönderfaller till uran-235 och helium-4. Atommassorna är 239,052163 u, 235,043930 u och 4,002603 u i samma ordning. All frigjord energi blir produkternas rörelseenergi.</p><p>Totalt frigörs 5,24 MeV som rörelseenergi. Alfapartikeln och urankärnan har massorna 4 u och 235 u. Vilka farter får de?</p>",
+        "t": "<p>En plutonium-239-kärna med atomnummer 94 alfasönderfaller från vila.</p><p>Alfapartikeln och dotterkärnan får tillsammans rörelseenergin 5,24 MeV. Deras massor är 4 u respektive 235 u. Vilken fart får var och en?</p>",
         "kgInstruktion": "Svara först med alfapartikelns fart och sedan med urankärnans.",
         "arbetsinsats": 2,
         "svarsstruktur": "ordnad",
@@ -141696,7 +141696,7 @@ window.BANK = [
     "omr": "karnreaktioner",
     "niva": "C",
     "poang": "(3/1/0)",
-    "t": "<p>Schemat visar två alfagrenar i radium-226. Siffrorna vid pilarna är alfapartiklarnas rörelseenergier. Kärnan är från början i vila. Massorna är 4 u för alfa och 222 u för radon.</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 330\" width=\"600\" height=\"330\" role=\"img\" aria-label=\"Radium-226: två alfagrenar med alfaenergierna 4,785 och 4,602 MeV, den senare följs av gamma\"><rect width=\"600\" height=\"330\" fill=\"#fff\"/><defs><marker id=\"raarr\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"context-stroke\"/></marker></defs><path d=\"M90 55H450 M90 260H450 M250 225H450\" fill=\"none\" stroke=\"#243747\" stroke-width=\"3\"/><text x=\"90\" y=\"35\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"20\" fill=\"#172a3a\">²²⁶Ra</text><text x=\"90\" y=\"287\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#172a3a\">²²²Rn, grundtillstånd</text><text x=\"460\" y=\"225\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Exciterat</text><text x=\"460\" y=\"245\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">tillstånd</text><line x1=\"130\" y1=\"64\" x2=\"130\" y2=\"252\" stroke=\"#28618a\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"145\" y=\"130\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Alfa: 4,785 MeV</text><text x=\"145\" y=\"154\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">94,4 %</text><line x1=\"345\" y1=\"64\" x2=\"345\" y2=\"217\" stroke=\"#28618a\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"360\" y=\"130\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Alfa: 4,602 MeV</text><text x=\"360\" y=\"154\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">5,5 %</text><line x1=\"425\" y1=\"225\" x2=\"425\" y2=\"252\" stroke=\"#a72e36\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"439\" y=\"253\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#a72e36\">γ</text><text x=\"300\" y=\"318\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#172a3a\">Schemat är inte skalenligt.</text></svg></span><ol type=\"a\"><li>Skriv reaktionsformeln.</li><li>Bestäm den totala rörelseenergin i direktgrenen.</li><li>Bestäm gammaenergin.</li><li>På en minut sker 5 300 sönderfall. Ungefär hur många gammafotoner avges?</li></ol>",
+    "t": "<p>En radium-226-kärna med atomnummer 88 är i vila. Schemat visar två möjliga alfasönderfall. Energierna vid pilarna gäller alfapartikeln.</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 330\" width=\"600\" height=\"330\" role=\"img\" aria-label=\"Radium-226. Vid övergång direkt till grundtillståndet får alfapartikeln 4,785 MeV (94,4 %). Vid övergång till ett exciterat tillstånd får den 4,602 MeV (5,5 %). Då avges också en gammafoton.\"><rect width=\"600\" height=\"330\" fill=\"#fff\"/><defs><marker id=\"raarr\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"context-stroke\"/></marker></defs><path d=\"M90 55H450 M90 260H450 M250 225H450\" fill=\"none\" stroke=\"#243747\" stroke-width=\"3\"/><text x=\"90\" y=\"35\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"20\" fill=\"#172a3a\">²²⁶Ra</text><text x=\"90\" y=\"287\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#172a3a\">Grundtillstånd</text><text x=\"460\" y=\"225\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Exciterat</text><text x=\"460\" y=\"245\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">tillstånd</text><line x1=\"130\" y1=\"64\" x2=\"130\" y2=\"252\" stroke=\"#28618a\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"145\" y=\"130\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Alfa: 4,785 MeV</text><text x=\"145\" y=\"154\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">94,4 %</text><line x1=\"345\" y1=\"64\" x2=\"345\" y2=\"217\" stroke=\"#28618a\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"360\" y=\"130\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Alfa: 4,602 MeV</text><text x=\"360\" y=\"154\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">5,5 %</text><line x1=\"425\" y1=\"225\" x2=\"425\" y2=\"252\" stroke=\"#a72e36\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"439\" y=\"253\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#a72e36\">γ</text><text x=\"300\" y=\"318\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#172a3a\">Schemat är inte skalenligt.</text></svg></span><ol type=\"a\"><li>Skriv reaktionsformeln.</li><li>Använd massorna 4 u för alfapartikeln och 222 u för dotterkärnan i del b och c. Bestäm den totala rörelseenergin vid sönderfallet direkt till grundtillståndet.</li><li>Bestäm gammaenergin.</li><li>På en minut sker 5 300 sönderfall. Ungefär hur många gammafotoner avges?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=226-4=222\\]</div><div class=\"facit-matte\">\\[Z=88-2=86\\]</div><p>Atomnumret 86 är radon.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{226}_{88}\\mathrm{Ra}\\rightarrow{}^{222}_{86}\\mathrm{Rn}+{}^{4}_{2}\\mathrm{He}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelsemängderna är lika stora, så \\(\\frac{E_{\\mathrm{Rn}}}{E_\\alpha}=\\frac{m_\\alpha}{m_{\\mathrm{Rn}}}\\)</p><div class=\"facit-matte\">\\[E_{\\mathrm{Rn}}=4{,}785\\cdot\\frac{4}{222}\\approx0{,}086\\ \\mathrm{MeV}\\]</div></li><li><p class=\"facit-rubrik\">Den totala rörelseenergin</p><div class=\"facit-matte\">\\[E=4{,}785+0{,}086=4{,}871\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,87 MeV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden mellan alfapartiklarnas energier</p><div class=\"facit-matte\">\\[4{,}785-4{,}602=0{,}183\\ \\mathrm{MeV}\\]</div></li><li><p class=\"facit-rubrik\">Ta med radonkärnans rörelseenergi: \\(E_\\gamma=\\Delta E_\\alpha\\left(1+\\frac{m_\\alpha}{m_{\\mathrm{Rn}}}\\right)\\)</p><div class=\"facit-matte\">\\[E_\\gamma=0{,}183\\cdot\\left(1+\\frac{4}{222}\\right)\\approx0{,}186\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,186 MeV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet är andelen gånger alla sönderfall</p><p>Andelen är 5,5 % enligt schemat.</p><div class=\"facit-matte\">\\[0{,}055\\cdot5\\,300\\approx292\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 292 gammafotoner.</p></div></div></div>",
     "familj": "Alfasönderfall",
     "formaga": [
@@ -141727,11 +141727,11 @@ window.BANK = [
     "geogebra": false,
     "ledtrad": "<p>Kärnan är i vila från början. Vad gäller då för rörelsemängderna efter sönderfallet?</p>",
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Schemat visar två alfagrenar i radium-226. Siffrorna vid pilarna är alfapartiklarnas rörelseenergier. Kärnan är från början i vila. Massorna är 4 u för alfa och 222 u för radon.</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 330\" width=\"600\" height=\"330\" role=\"img\" aria-label=\"Radium-226: två alfagrenar med alfaenergierna 4,785 och 4,602 MeV, den senare följs av gamma\"><rect width=\"600\" height=\"330\" fill=\"#fff\"/><defs><marker id=\"raarr\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"context-stroke\"/></marker></defs><path d=\"M90 55H450 M90 260H450 M250 225H450\" fill=\"none\" stroke=\"#243747\" stroke-width=\"3\"/><text x=\"90\" y=\"35\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"20\" fill=\"#172a3a\">²²⁶Ra</text><text x=\"90\" y=\"287\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#172a3a\">²²²Rn, grundtillstånd</text><text x=\"460\" y=\"225\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Exciterat</text><text x=\"460\" y=\"245\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">tillstånd</text><line x1=\"130\" y1=\"64\" x2=\"130\" y2=\"252\" stroke=\"#28618a\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"145\" y=\"130\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Alfa: 4,785 MeV</text><text x=\"145\" y=\"154\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">94,4 %</text><line x1=\"345\" y1=\"64\" x2=\"345\" y2=\"217\" stroke=\"#28618a\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"360\" y=\"130\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Alfa: 4,602 MeV</text><text x=\"360\" y=\"154\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">5,5 %</text><line x1=\"425\" y1=\"225\" x2=\"425\" y2=\"252\" stroke=\"#a72e36\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"439\" y=\"253\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#a72e36\">γ</text><text x=\"300\" y=\"318\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#172a3a\">Schemat är inte skalenligt.</text></svg></span>",
+    "spelIntro": "<p>En radium-226-kärna med atomnummer 88 är i vila. Schemat visar två möjliga alfasönderfall. Energierna vid pilarna gäller alfapartikeln.</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 330\" width=\"600\" height=\"330\" role=\"img\" aria-label=\"Radium-226. Vid övergång direkt till grundtillståndet får alfapartikeln 4,785 MeV (94,4 %). Vid övergång till ett exciterat tillstånd får den 4,602 MeV (5,5 %). Då avges också en gammafoton.\"><rect width=\"600\" height=\"330\" fill=\"#fff\"/><defs><marker id=\"raarr\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"context-stroke\"/></marker></defs><path d=\"M90 55H450 M90 260H450 M250 225H450\" fill=\"none\" stroke=\"#243747\" stroke-width=\"3\"/><text x=\"90\" y=\"35\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"20\" fill=\"#172a3a\">²²⁶Ra</text><text x=\"90\" y=\"287\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#172a3a\">Grundtillstånd</text><text x=\"460\" y=\"225\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Exciterat</text><text x=\"460\" y=\"245\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">tillstånd</text><line x1=\"130\" y1=\"64\" x2=\"130\" y2=\"252\" stroke=\"#28618a\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"145\" y=\"130\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Alfa: 4,785 MeV</text><text x=\"145\" y=\"154\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">94,4 %</text><line x1=\"345\" y1=\"64\" x2=\"345\" y2=\"217\" stroke=\"#28618a\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"360\" y=\"130\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Alfa: 4,602 MeV</text><text x=\"360\" y=\"154\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">5,5 %</text><line x1=\"425\" y1=\"225\" x2=\"425\" y2=\"252\" stroke=\"#a72e36\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"439\" y=\"253\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#a72e36\">γ</text><text x=\"300\" y=\"318\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#172a3a\">Schemat är inte skalenligt.</text></svg></span>",
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "Radium-226, atomnummer 88, alfasönderfaller. Vilken kärna bildas?",
+        "fraga": "Vilken dotterkärna bildas?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=226-4=222\\]</div><div class=\"facit-matte\">\\[Z=88-2=86\\]</div><p>Atomnumret 86 är radon.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radon-222, atomnummer 86.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "Radon-222, atomnummer 86.",
@@ -141761,12 +141761,12 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Hur många protoner och neutroner har en alfapartikel?</p>",
-        "t": "<p>Schemat visar två alfagrenar i radium-226. Siffrorna vid pilarna är alfapartiklarnas rörelseenergier. Kärnan är från början i vila. Massorna är 4 u för alfa och 222 u för radon.</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 330\" width=\"600\" height=\"330\" role=\"img\" aria-label=\"Radium-226: två alfagrenar med alfaenergierna 4,785 och 4,602 MeV, den senare följs av gamma\"><rect width=\"600\" height=\"330\" fill=\"#fff\"/><defs><marker id=\"raarr\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"context-stroke\"/></marker></defs><path d=\"M90 55H450 M90 260H450 M250 225H450\" fill=\"none\" stroke=\"#243747\" stroke-width=\"3\"/><text x=\"90\" y=\"35\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"20\" fill=\"#172a3a\">²²⁶Ra</text><text x=\"90\" y=\"287\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#172a3a\">²²²Rn, grundtillstånd</text><text x=\"460\" y=\"225\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Exciterat</text><text x=\"460\" y=\"245\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">tillstånd</text><line x1=\"130\" y1=\"64\" x2=\"130\" y2=\"252\" stroke=\"#28618a\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"145\" y=\"130\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Alfa: 4,785 MeV</text><text x=\"145\" y=\"154\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">94,4 %</text><line x1=\"345\" y1=\"64\" x2=\"345\" y2=\"217\" stroke=\"#28618a\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"360\" y=\"130\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Alfa: 4,602 MeV</text><text x=\"360\" y=\"154\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">5,5 %</text><line x1=\"425\" y1=\"225\" x2=\"425\" y2=\"252\" stroke=\"#a72e36\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"439\" y=\"253\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#a72e36\">γ</text><text x=\"300\" y=\"318\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#172a3a\">Schemat är inte skalenligt.</text></svg></span><p>Radium-226, atomnummer 88, alfasönderfaller. Vilken kärna bildas?</p>",
+        "t": "<p>En radium-226-kärna med atomnummer 88 är i vila. Schemat visar två möjliga alfasönderfall. Energierna vid pilarna gäller alfapartikeln.</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 330\" width=\"600\" height=\"330\" role=\"img\" aria-label=\"Radium-226. Vid övergång direkt till grundtillståndet får alfapartikeln 4,785 MeV (94,4 %). Vid övergång till ett exciterat tillstånd får den 4,602 MeV (5,5 %). Då avges också en gammafoton.\"><rect width=\"600\" height=\"330\" fill=\"#fff\"/><defs><marker id=\"raarr\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"context-stroke\"/></marker></defs><path d=\"M90 55H450 M90 260H450 M250 225H450\" fill=\"none\" stroke=\"#243747\" stroke-width=\"3\"/><text x=\"90\" y=\"35\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"20\" fill=\"#172a3a\">²²⁶Ra</text><text x=\"90\" y=\"287\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#172a3a\">Grundtillstånd</text><text x=\"460\" y=\"225\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Exciterat</text><text x=\"460\" y=\"245\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">tillstånd</text><line x1=\"130\" y1=\"64\" x2=\"130\" y2=\"252\" stroke=\"#28618a\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"145\" y=\"130\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Alfa: 4,785 MeV</text><text x=\"145\" y=\"154\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">94,4 %</text><line x1=\"345\" y1=\"64\" x2=\"345\" y2=\"217\" stroke=\"#28618a\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"360\" y=\"130\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Alfa: 4,602 MeV</text><text x=\"360\" y=\"154\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">5,5 %</text><line x1=\"425\" y1=\"225\" x2=\"425\" y2=\"252\" stroke=\"#a72e36\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"439\" y=\"253\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#a72e36\">γ</text><text x=\"300\" y=\"318\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#172a3a\">Schemat är inte skalenligt.</text></svg></span><p>Vilken dotterkärna bildas?</p>",
         "miniräknare": true
       },
       {
         "etikett": "b",
-        "fraga": "En stillastående radium-226-kärna alfasönderfaller. Alfapartikeln får rörelseenergin 4,785 MeV. Radonkärnan och alfapartikeln har massorna 222 u och 4 u. Bestäm deras totala rörelseenergi.",
+        "fraga": "Hur stor blir den totala rörelseenergin vid sönderfallet direkt till grundtillståndet? Räkna med massorna 4 u för alfapartikeln och 222 u för dotterkärnan.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelsemängderna är lika stora, så \\(\\frac{E_{\\mathrm{Rn}}}{E_\\alpha}=\\frac{m_\\alpha}{m_{\\mathrm{Rn}}}\\)</p><div class=\"facit-matte\">\\[E_{\\mathrm{Rn}}=4{,}785\\cdot\\frac{4}{222}\\approx0{,}086\\ \\mathrm{MeV}\\]</div></li><li><p class=\"facit-rubrik\">Den totala rörelseenergin</p><div class=\"facit-matte\">\\[E=4{,}785+0{,}086=4{,}871\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,87 MeV.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 4.871216216216217,
@@ -141779,13 +141779,13 @@ window.BANK = [
         "traningsniva": 3,
         "poang": "0/1/0",
         "ledtrad": "<p>Radonkärnan får också rörelseenergi. Hur stor är den jämfört med alfapartikelns?</p>",
-        "t": "<p>Schemat visar två alfagrenar i radium-226. Siffrorna vid pilarna är alfapartiklarnas rörelseenergier. Kärnan är från början i vila. Massorna är 4 u för alfa och 222 u för radon.</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 330\" width=\"600\" height=\"330\" role=\"img\" aria-label=\"Radium-226: två alfagrenar med alfaenergierna 4,785 och 4,602 MeV, den senare följs av gamma\"><rect width=\"600\" height=\"330\" fill=\"#fff\"/><defs><marker id=\"raarr\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"context-stroke\"/></marker></defs><path d=\"M90 55H450 M90 260H450 M250 225H450\" fill=\"none\" stroke=\"#243747\" stroke-width=\"3\"/><text x=\"90\" y=\"35\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"20\" fill=\"#172a3a\">²²⁶Ra</text><text x=\"90\" y=\"287\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#172a3a\">²²²Rn, grundtillstånd</text><text x=\"460\" y=\"225\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Exciterat</text><text x=\"460\" y=\"245\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">tillstånd</text><line x1=\"130\" y1=\"64\" x2=\"130\" y2=\"252\" stroke=\"#28618a\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"145\" y=\"130\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Alfa: 4,785 MeV</text><text x=\"145\" y=\"154\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">94,4 %</text><line x1=\"345\" y1=\"64\" x2=\"345\" y2=\"217\" stroke=\"#28618a\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"360\" y=\"130\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Alfa: 4,602 MeV</text><text x=\"360\" y=\"154\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">5,5 %</text><line x1=\"425\" y1=\"225\" x2=\"425\" y2=\"252\" stroke=\"#a72e36\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"439\" y=\"253\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#a72e36\">γ</text><text x=\"300\" y=\"318\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#172a3a\">Schemat är inte skalenligt.</text></svg></span><p>En stillastående radium-226-kärna alfasönderfaller. Alfapartikeln får rörelseenergin 4,785 MeV. Radonkärnan och alfapartikeln har massorna 222 u och 4 u. Bestäm deras totala rörelseenergi.</p>",
+        "t": "<p>En radium-226-kärna med atomnummer 88 är i vila. Schemat visar två möjliga alfasönderfall. Energierna vid pilarna gäller alfapartikeln.</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 330\" width=\"600\" height=\"330\" role=\"img\" aria-label=\"Radium-226. Vid övergång direkt till grundtillståndet får alfapartikeln 4,785 MeV (94,4 %). Vid övergång till ett exciterat tillstånd får den 4,602 MeV (5,5 %). Då avges också en gammafoton.\"><rect width=\"600\" height=\"330\" fill=\"#fff\"/><defs><marker id=\"raarr\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"context-stroke\"/></marker></defs><path d=\"M90 55H450 M90 260H450 M250 225H450\" fill=\"none\" stroke=\"#243747\" stroke-width=\"3\"/><text x=\"90\" y=\"35\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"20\" fill=\"#172a3a\">²²⁶Ra</text><text x=\"90\" y=\"287\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#172a3a\">Grundtillstånd</text><text x=\"460\" y=\"225\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Exciterat</text><text x=\"460\" y=\"245\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">tillstånd</text><line x1=\"130\" y1=\"64\" x2=\"130\" y2=\"252\" stroke=\"#28618a\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"145\" y=\"130\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Alfa: 4,785 MeV</text><text x=\"145\" y=\"154\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">94,4 %</text><line x1=\"345\" y1=\"64\" x2=\"345\" y2=\"217\" stroke=\"#28618a\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"360\" y=\"130\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Alfa: 4,602 MeV</text><text x=\"360\" y=\"154\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">5,5 %</text><line x1=\"425\" y1=\"225\" x2=\"425\" y2=\"252\" stroke=\"#a72e36\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"439\" y=\"253\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#a72e36\">γ</text><text x=\"300\" y=\"318\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#172a3a\">Schemat är inte skalenligt.</text></svg></span><p>Hur stor blir den totala rörelseenergin vid sönderfallet direkt till grundtillståndet? Räkna med massorna 4 u för alfapartikeln och 222 u för dotterkärnan.</p>",
         "arbetsinsats": 2,
         "miniräknare": true
       },
       {
         "etikett": "c",
-        "fraga": "Två alfagrenar i radium-226 har alfaenergierna 4,785 MeV och 4,602 MeV. Den andra följs av gamma. Massorna är 222 u för radon och 4 u för alfa. Bestäm gammaenergin i MeV.",
+        "fraga": "Hur stor är gammafotonens energi i MeV? Ta med rekylen i båda fallen. Räkna med massorna 4 u för alfapartikeln och 222 u för dotterkärnan.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden mellan alfapartiklarnas energier</p><div class=\"facit-matte\">\\[4{,}785-4{,}602=0{,}183\\ \\mathrm{MeV}\\]</div></li><li><p class=\"facit-rubrik\">Ta med radonkärnans rörelseenergi: \\(E_\\gamma=\\Delta E_\\alpha\\left(1+\\frac{m_\\alpha}{m_{\\mathrm{Rn}}}\\right)\\)</p><div class=\"facit-matte\">\\[E_\\gamma=0{,}183\\cdot\\left(1+\\frac{4}{222}\\right)\\approx0{,}186\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,186 MeV.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 0.18629729729729713,
@@ -141798,13 +141798,13 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Hur mycket mindre är den totala rörelseenergin i den andra grenen?</p>",
-        "t": "<p>Schemat visar två alfagrenar i radium-226. Siffrorna vid pilarna är alfapartiklarnas rörelseenergier. Kärnan är från början i vila. Massorna är 4 u för alfa och 222 u för radon.</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 330\" width=\"600\" height=\"330\" role=\"img\" aria-label=\"Radium-226: två alfagrenar med alfaenergierna 4,785 och 4,602 MeV, den senare följs av gamma\"><rect width=\"600\" height=\"330\" fill=\"#fff\"/><defs><marker id=\"raarr\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"context-stroke\"/></marker></defs><path d=\"M90 55H450 M90 260H450 M250 225H450\" fill=\"none\" stroke=\"#243747\" stroke-width=\"3\"/><text x=\"90\" y=\"35\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"20\" fill=\"#172a3a\">²²⁶Ra</text><text x=\"90\" y=\"287\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#172a3a\">²²²Rn, grundtillstånd</text><text x=\"460\" y=\"225\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Exciterat</text><text x=\"460\" y=\"245\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">tillstånd</text><line x1=\"130\" y1=\"64\" x2=\"130\" y2=\"252\" stroke=\"#28618a\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"145\" y=\"130\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Alfa: 4,785 MeV</text><text x=\"145\" y=\"154\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">94,4 %</text><line x1=\"345\" y1=\"64\" x2=\"345\" y2=\"217\" stroke=\"#28618a\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"360\" y=\"130\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Alfa: 4,602 MeV</text><text x=\"360\" y=\"154\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">5,5 %</text><line x1=\"425\" y1=\"225\" x2=\"425\" y2=\"252\" stroke=\"#a72e36\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"439\" y=\"253\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#a72e36\">γ</text><text x=\"300\" y=\"318\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#172a3a\">Schemat är inte skalenligt.</text></svg></span><p>Två alfagrenar i radium-226 har alfaenergierna 4,785 MeV och 4,602 MeV. Den andra följs av gamma. Massorna är 222 u för radon och 4 u för alfa. Bestäm gammaenergin i MeV.</p>",
+        "t": "<p>En radium-226-kärna med atomnummer 88 är i vila. Schemat visar två möjliga alfasönderfall. Energierna vid pilarna gäller alfapartikeln.</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 330\" width=\"600\" height=\"330\" role=\"img\" aria-label=\"Radium-226. Vid övergång direkt till grundtillståndet får alfapartikeln 4,785 MeV (94,4 %). Vid övergång till ett exciterat tillstånd får den 4,602 MeV (5,5 %). Då avges också en gammafoton.\"><rect width=\"600\" height=\"330\" fill=\"#fff\"/><defs><marker id=\"raarr\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"context-stroke\"/></marker></defs><path d=\"M90 55H450 M90 260H450 M250 225H450\" fill=\"none\" stroke=\"#243747\" stroke-width=\"3\"/><text x=\"90\" y=\"35\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"20\" fill=\"#172a3a\">²²⁶Ra</text><text x=\"90\" y=\"287\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#172a3a\">Grundtillstånd</text><text x=\"460\" y=\"225\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Exciterat</text><text x=\"460\" y=\"245\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">tillstånd</text><line x1=\"130\" y1=\"64\" x2=\"130\" y2=\"252\" stroke=\"#28618a\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"145\" y=\"130\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Alfa: 4,785 MeV</text><text x=\"145\" y=\"154\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">94,4 %</text><line x1=\"345\" y1=\"64\" x2=\"345\" y2=\"217\" stroke=\"#28618a\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"360\" y=\"130\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Alfa: 4,602 MeV</text><text x=\"360\" y=\"154\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">5,5 %</text><line x1=\"425\" y1=\"225\" x2=\"425\" y2=\"252\" stroke=\"#a72e36\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"439\" y=\"253\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#a72e36\">γ</text><text x=\"300\" y=\"318\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#172a3a\">Schemat är inte skalenligt.</text></svg></span><p>Hur stor är gammafotonens energi i MeV? Ta med rekylen i båda fallen. Räkna med massorna 4 u för alfapartikeln och 222 u för dotterkärnan.</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       },
       {
         "etikett": "d",
-        "fraga": "Av radium-226-sönderfallen ger 5,5 % en gammafoton. På en minut sker 5 300 sönderfall. Ungefär hur många gammafotoner avges?",
+        "fraga": "På en minut sker 5 300 sönderfall. Ungefär hur många gammafotoner avges under den minuten?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet är andelen gånger alla sönderfall</p><p>Andelen är 5,5 % enligt schemat.</p><div class=\"facit-matte\">\\[0{,}055\\cdot5\\,300\\approx292\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 292 gammafotoner.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 291.5,
@@ -141817,7 +141817,7 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Hur stor andel av sönderfallen går genom grenen med gammastrålning?</p>",
-        "t": "<p>Schemat visar två alfagrenar i radium-226. Siffrorna vid pilarna är alfapartiklarnas rörelseenergier. Kärnan är från början i vila. Massorna är 4 u för alfa och 222 u för radon.</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 330\" width=\"600\" height=\"330\" role=\"img\" aria-label=\"Radium-226: två alfagrenar med alfaenergierna 4,785 och 4,602 MeV, den senare följs av gamma\"><rect width=\"600\" height=\"330\" fill=\"#fff\"/><defs><marker id=\"raarr\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"context-stroke\"/></marker></defs><path d=\"M90 55H450 M90 260H450 M250 225H450\" fill=\"none\" stroke=\"#243747\" stroke-width=\"3\"/><text x=\"90\" y=\"35\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"20\" fill=\"#172a3a\">²²⁶Ra</text><text x=\"90\" y=\"287\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#172a3a\">²²²Rn, grundtillstånd</text><text x=\"460\" y=\"225\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Exciterat</text><text x=\"460\" y=\"245\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">tillstånd</text><line x1=\"130\" y1=\"64\" x2=\"130\" y2=\"252\" stroke=\"#28618a\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"145\" y=\"130\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Alfa: 4,785 MeV</text><text x=\"145\" y=\"154\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">94,4 %</text><line x1=\"345\" y1=\"64\" x2=\"345\" y2=\"217\" stroke=\"#28618a\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"360\" y=\"130\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Alfa: 4,602 MeV</text><text x=\"360\" y=\"154\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">5,5 %</text><line x1=\"425\" y1=\"225\" x2=\"425\" y2=\"252\" stroke=\"#a72e36\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"439\" y=\"253\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#a72e36\">γ</text><text x=\"300\" y=\"318\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#172a3a\">Schemat är inte skalenligt.</text></svg></span><p>Av radium-226-sönderfallen ger 5,5 % en gammafoton. På en minut sker 5 300 sönderfall. Ungefär hur många gammafotoner avges?</p>",
+        "t": "<p>En radium-226-kärna med atomnummer 88 är i vila. Schemat visar två möjliga alfasönderfall. Energierna vid pilarna gäller alfapartikeln.</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 330\" width=\"600\" height=\"330\" role=\"img\" aria-label=\"Radium-226. Vid övergång direkt till grundtillståndet får alfapartikeln 4,785 MeV (94,4 %). Vid övergång till ett exciterat tillstånd får den 4,602 MeV (5,5 %). Då avges också en gammafoton.\"><rect width=\"600\" height=\"330\" fill=\"#fff\"/><defs><marker id=\"raarr\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"context-stroke\"/></marker></defs><path d=\"M90 55H450 M90 260H450 M250 225H450\" fill=\"none\" stroke=\"#243747\" stroke-width=\"3\"/><text x=\"90\" y=\"35\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"20\" fill=\"#172a3a\">²²⁶Ra</text><text x=\"90\" y=\"287\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#172a3a\">Grundtillstånd</text><text x=\"460\" y=\"225\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Exciterat</text><text x=\"460\" y=\"245\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">tillstånd</text><line x1=\"130\" y1=\"64\" x2=\"130\" y2=\"252\" stroke=\"#28618a\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"145\" y=\"130\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Alfa: 4,785 MeV</text><text x=\"145\" y=\"154\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">94,4 %</text><line x1=\"345\" y1=\"64\" x2=\"345\" y2=\"217\" stroke=\"#28618a\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"360\" y=\"130\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Alfa: 4,602 MeV</text><text x=\"360\" y=\"154\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">5,5 %</text><line x1=\"425\" y1=\"225\" x2=\"425\" y2=\"252\" stroke=\"#a72e36\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"439\" y=\"253\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#a72e36\">γ</text><text x=\"300\" y=\"318\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#172a3a\">Schemat är inte skalenligt.</text></svg></span><p>På en minut sker 5 300 sönderfall. Ungefär hur många gammafotoner avges under den minuten?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       }
@@ -160621,8 +160621,8 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "Varför dras två elektronmassor bort vid beta-plus när neutrala atommassor används?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två elektronmassor</p><p>Den ena: en positron skapas, och den har samma massa som en elektron.</p><p>Den andra: fluoratomen har 9 elektroner men syreatomen bara 8. En elektron blir alltså över.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En positron bildas, och dotteratomen har en elektron mindre än moderatomen.</p></div>",
+        "fraga": "Fluor-18 omvandlas till syre-18 genom beta-plus-sönderfall. Varför behöver man dra bort två elektronmassor från skillnaden mellan de neutrala atomernas massor när man beräknar den frigjorda energin?",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två elektronmassor</p><p>Positronen som bildas har samma massa som en elektron.</p><p>Dessutom ingår 9 elektroner i den neutrala fluoratomens massa och bara 8 i syreatomens. Skillnaden mellan atommassorna omfattar alltså en extra elektronmassa.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En positron bildas, och dotteratomen har en elektron mindre än moderatomen.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "En positron bildas och atomernas elektronantal skiljer sig med ett.",
         "självrättning": true,
@@ -160650,8 +160650,8 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Vilken partikel skapas? Hur många elektroner har de två atomerna?</p>",
-        "t": "<p>Varför dras två elektronmassor bort vid beta-plus när neutrala atommassor används?</p>",
+        "ledtrad": "<p>Vilken partikel bildas i kärnan? Hur många elektroner finns i en neutral fluoratom respektive syreatom?</p>",
+        "t": "<p>Fluor-18 omvandlas till syre-18 genom beta-plus-sönderfall. Varför behöver man dra bort två elektronmassor från skillnaden mellan de neutrala atomernas massor när man beräknar den frigjorda energin?</p>",
         "kgFristaende": true,
         "miniräknare": true
       }
@@ -161017,7 +161017,7 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "Fria beståndsdelar till en beryllium-7-atom har massan 7,0572947 u. Atomens massa är 7,0169287 u. Bestäm massdefekten i u.",
+        "fraga": "De fria beståndsdelarna har tillsammans massan 7,0572947 u. Hur stor är atomens massdefekt i u?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massdefekt: \\(\\Delta m=m_{\\text{fria}}-m_{\\text{atom}}\\)</p><p>De fria delarna har tillsammans massan 7,0572947 u.</p><div class=\"facit-matte\">\\[\\Delta m=7{,}0572947-7{,}0169287=0{,}0403660\\ \\mathrm{u}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0403660 u.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 0.04036599999999968,
@@ -161030,7 +161030,7 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Jämför de fria delarnas massa med atomens massa.</p>",
-        "t": "<p>Beryllium-7 har 4 protoner, 3 neutroner och atommassan 7,0169287 u.</p><p>Fria beståndsdelar till en beryllium-7-atom har massan 7,0572947 u. Atomens massa är 7,0169287 u. Bestäm massdefekten i u.</p>",
+        "t": "<p>Beryllium-7 har 4 protoner, 3 neutroner och atommassan 7,0169287 u.</p><p>De fria beståndsdelarna har tillsammans massan 7,0572947 u. Hur stor är atomens massdefekt i u?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       },
@@ -163852,7 +163852,7 @@ window.BANK = [
       },
       {
         "etikett": "d",
-        "fraga": "Ett kol-11-prov har startaktiviteten 1,085·10¹⁴ Bq och halveringstiden 20,39 minuter. Bestäm aktiviteten efter 8,0 timmar.",
+        "fraga": "Startaktiviteten är 1,085·10¹⁴ Bq. Hur stor är aktiviteten efter 8,0 timmar?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiden i minuter</p><div class=\"facit-matte\">\\[t=8{,}0\\cdot60=480\\ \\mathrm{min}\\]</div></li><li><p class=\"facit-rubrik\">Sönderfallslagen: \\(A=A_0\\cdot2^{-t/T_{1/2}}\\)</p><div class=\"facit-matte\">\\[A=1{,}085\\cdot10^{14}\\cdot2^{-480/20{,}39}\\approx8{,}89\\cdot10^6\\ \\mathrm{Bq}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8{,}89\\cdot10^6\\) Bq.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 8848939.860310774,
@@ -163865,7 +163865,7 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Räkna om tiden till minuter och jämför med halveringstiden.</p>",
-        "t": "<p>Ett rent kol-11-prov har massan 3,50 µg och halveringstiden 20,39 minuter. En atom har massan 11,011 u.</p><p>Ett kol-11-prov har startaktiviteten 1,085·10¹⁴ Bq och halveringstiden 20,39 minuter. Bestäm aktiviteten efter 8,0 timmar.</p>",
+        "t": "<p>Ett rent kol-11-prov har massan 3,50 µg och halveringstiden 20,39 minuter. En atom har massan 11,011 u.</p><p>Startaktiviteten är 1,085·10¹⁴ Bq. Hur stor är aktiviteten efter 8,0 timmar?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       }
@@ -166466,7 +166466,7 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "En person har massan 62 kg och absorberar strålningseffekten 6,13 µW under 1,4 timmar. Bestäm den ekvivalenta dosen.",
+        "fraga": "Personen absorberar strålning med effekten 6,13 µW. Hur stor blir den ekvivalenta dosen under hela tiden?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi: \\(E=Pt\\)</p><p>Tiden är 1,4 · 3 600 s = 5 040 s.</p><div class=\"facit-matte\">\\[E=6{,}13\\cdot10^{-6}\\cdot5\\,040\\approx0{,}0309\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Absorberad dos: \\(D=\\frac{E}{m}\\)</p><div class=\"facit-matte\">\\[D=\\frac{0{,}0309}{62}\\approx4{,}98\\cdot10^{-4}\\ \\mathrm{Gy}\\]</div></li><li><p class=\"facit-rubrik\">Ekvivalent dos: \\(H=w_R\\cdot D\\)</p><p>Viktfaktorn är 1, så den ekvivalenta dosen är \\(4{,}98\\cdot10^{-4}\\) Sv = 0,498 mSv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,498 mSv.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 0.0004958709677419354,
@@ -166479,7 +166479,7 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Hur mycket energi tar personen upp? Hur många kilogram fördelas den på?</p>",
-        "t": "<p>En källa har aktiviteten 45 MBq och avger i genomsnitt 850 keV per sönderfall. En person med massan 62 kg absorberar all denna strålningsenergi under 1,4 timmar. Viktfaktorn är 1.</p><p>En person har massan 62 kg och absorberar strålningseffekten 6,13 µW under 1,4 timmar. Bestäm den ekvivalenta dosen.</p>",
+        "t": "<p>En källa har aktiviteten 45 MBq och avger i genomsnitt 850 keV per sönderfall. En person med massan 62 kg absorberar all denna strålningsenergi under 1,4 timmar. Viktfaktorn är 1.</p><p>Personen absorberar strålning med effekten 6,13 µW. Hur stor blir den ekvivalenta dosen under hela tiden?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       }
@@ -188364,7 +188364,7 @@ window.BANK = [
       },
       {
         "etikett": "c",
-        "fraga": "Varje D–T-reaktion förbrukar en deuteriumatom på 2,0141018 u och en tritiumatom på 3,0160493 u. Hur många kg bränsle förbrukas vid 1,92·10²² reaktioner?",
+        "fraga": "Hur många kg deuterium och tritium förbrukas sammanlagt vid 1,92·10²² reaktioner?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan av ett atompar: \\(1\\ \\mathrm u=1{,}6605\\cdot10^{-27}\\ \\mathrm{kg}\\)</p><div class=\"facit-matte\">\\[m_{\\text{par}}=5{,}0301511\\cdot1{,}6605\\cdot10^{-27}\\approx8{,}353\\cdot10^{-27}\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Hela massan: \\(m=N\\cdot m_{\\text{par}}\\)</p><div class=\"facit-matte\">\\[m=1{,}916\\cdot10^{22}\\cdot8{,}353\\cdot10^{-27}\\approx1{,}60\\cdot10^{-4}\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}60\\cdot10^{-4}\\) kg.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 0.00016036926530976,
@@ -188377,7 +188377,7 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Hur stor massa har ett atompar i kilogram?</p>",
-        "t": "<p>Reaktionen är ²H + ³H → ⁴He + n. Atommassorna före är 2,0141018 u och 3,0160493 u. Atommassorna efter är 4,0026033 u och 1,0086649 u.</p><p>Varje D–T-reaktion förbrukar en deuteriumatom på 2,0141018 u och en tritiumatom på 3,0160493 u. Hur många kg bränsle förbrukas vid 1,92·10²² reaktioner?</p>",
+        "t": "<p>Reaktionen är ²H + ³H → ⁴He + n. Atommassorna före är 2,0141018 u och 3,0160493 u. Atommassorna efter är 4,0026033 u och 1,0086649 u.</p><p>Hur många kg deuterium och tritium förbrukas sammanlagt vid 1,92·10²² reaktioner?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       },
@@ -188817,7 +188817,7 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "Solens massa är 2,0·10³⁰ kg. Den omvandlar 1,4·10¹⁷ kg till energi på ett år. Hur stor andel är det?",
+        "fraga": "På ett år omvandlas 1,4·10¹⁷ kg till energi. Hur stor andel av solens massa är det?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andel: \\(\\frac{\\text{delen}}{\\text{det hela}}\\)</p><div class=\"facit-matte\">\\[\\frac{1{,}40\\cdot10^{17}}{2{,}0\\cdot10^{30}}=7{,}0\\cdot10^{-14}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}0\\cdot10^{-14}\\).</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 7e-14,
@@ -188830,7 +188830,7 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Jämför den omvandlade massan med hela solens massa.</p>",
-        "t": "<p>Solen strålar ut 4,0·10²⁶ W och har massan 2,0·10³⁰ kg. Ett år är 3,156·10⁷ s.</p><p>Solens massa är 2,0·10³⁰ kg. Den omvandlar 1,4·10¹⁷ kg till energi på ett år. Hur stor andel är det?</p>",
+        "t": "<p>Solen strålar ut 4,0·10²⁶ W och har massan 2,0·10³⁰ kg. Ett år är 3,156·10⁷ s.</p><p>På ett år omvandlas 1,4·10¹⁷ kg till energi. Hur stor andel av solens massa är det?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       }

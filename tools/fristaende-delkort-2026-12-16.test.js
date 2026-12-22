@@ -34,10 +34,10 @@ test('varje delkort har de data delen behöver och inga andra', () => {
   assert.doesNotMatch(cc, /\d/);
 });
 
-test('Uppgiftslabbets text, facit och rättning är oförändrade', () => {
+test('Lärarbladet har tre delar, samma värmevillkor som kort c och oförändrad rättning', () => {
   assert.equal(q.t, '<p>Ett kylskåp har effekten 120 W när kompressorn arbetar. Den arbetar 30 % av tiden. Elpriset är 2,5 kr/kWh.</p>'
-    + '<ol type="a"><li>Hur mycket elenergi används under ett år?</li><li>Vad kostar elen?</li><li>Förklara vad som händer med rummets '
-    + 'temperatur om kylskåpsdörren lämnas öppen.</li></ol>');
+    + '<ol type="a"><li>Hur mycket elenergi används under ett år?</li><li>Vad kostar elen?</li>'
+    + '<li>Kylskåpsdörren lämnas öppen. Förklara vad som händer med temperaturen om ingen värme lämnar rummet.</li></ol>');
   assert.deepEqual(q.rättSvar.slice(0, 1), [315.36]);
   assert.equal(del('a').rättSvar, 315.36);
   assert.equal(del('b').rättSvar, 788.5);
