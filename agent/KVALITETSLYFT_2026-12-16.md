@@ -621,3 +621,5 @@ Bilderna visar dagens vy bredvid förslaget. Lokala tester av Uppgiftslabbet e86
 2026-12-22, Claude. Fas 5, [Fy2, rubriker och formler i facit](FY2_RUBRIKER_2026-12-22.md), rond 12. 55 facit om gitter och värmestrålning. 376 facit i Fy2 återstår.
 
 2026-12-22, Claude. Fas 5, [Fy2, rubriker och formler i facit](FY2_RUBRIKER_2026-12-22.md), rond 13. 103 facit om brytning, totalreflektion och fotoner. 273 facit i Fy2 återstår.
+
+2026-12-22, Claude. Fas 5, [Fy2, rubriker och formler i facit](FY2_RUBRIKER_2026-12-22.md), rond 14. 57 facit om materievågor och väteatomen. 216 facit i Fy2 återstår.

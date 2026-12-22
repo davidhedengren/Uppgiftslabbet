@@ -31,11 +31,11 @@ test('4.18: två värdesiffror godtas, facit för b räknat om, ledtråden handl
  a.ok(Math.abs(h/(1.67e-27*1.96e7)-2.02e-14)<0.005e-14,'facitets egna avrundade tal ger 2,02');
  for(const x of [u.s,u.spelDelar[1].s,u.spelDelar[2].t,u.spelDelar[2].s])a.doesNotMatch(x,/2\{,\}03/);
  for(const l of [u.ledtrad,...u.spelDelar.map(p=>p.ledtrad)]){a.doesNotMatch(l,/qvB|F_E/);}
- a.match(u.spelDelar[1].ledtrad,/de Broglies samband/);
+ a.match(u.spelDelar[1].ledtrad,/våglängden ihop med farten/);
 });
 
 test('4.17 och 4.27: ingen ledtråd om fältkrafter i uppgifter utan fält',()=>{
  for(const id of ['4.17','4.18','4.27']){const u=q(id);for(const l of [u.ledtrad,...(u.spelDelar||[]).map(p=>p.ledtrad||'')])a.doesNotMatch(l,/Skriv kraften från varje fält/,id);}
  a.match(q('4.17').ledtrad,/Vilket arbete uträttar spänningen på elektronen\?/);
- a.match(q('4.27').ledtrad,/de Broglies samband ger den rörelsemängd som krävs\./);
+ a.match(q('4.27').ledtrad,/Vilken fart ska elektronerna ha för att få den våglängden/);
 });

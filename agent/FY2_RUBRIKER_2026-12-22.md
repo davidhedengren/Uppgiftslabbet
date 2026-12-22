@@ -40,6 +40,8 @@ Kvalitetslyftet fas 5, påbörjat 2026-12-22 (Claude Code). 1 471 av 1 928 facit
 | Temperaturstrålning (`temperaturstralning`) | 23 | 2026-12-22 |
 | Stråloptik (`straloptik`) | 60 | 2026-12-22 |
 | Ljus som partikelström (`ljus_partikelstrom`) | 43 | 2026-12-22 |
+| de Broglie-våglängd (`de_broglie`) | 25 | 2026-12-22 |
+| Atomstruktur (`atomstruktur`) | 32 | 2026-12-22 |
 
 ## Ronder
 
@@ -145,6 +147,13 @@ Kvalitetslyftet fas 5, påbörjat 2026-12-22 (Claude Code). 1 471 av 1 928 facit
 - Fotonkorten räknar i joule och gör om till elektronvolt i ett eget steg. Genvägen 1240 eV·nm är borttagen, för den står inte i formelsamlingen.
 - 4.488 har hela frågan i varje deluppgift.
 
+### Rond 14, 2026-12-22
+
+- de Broglie-korten räknar ut farten med \(eU=\frac{mv^2}{2}\) och sätter in den i \(\lambda=\frac{h}{mv}\). Genvägen \(\sqrt{2meU}\) är borta utom där två partiklar jämförs.
+- Atomkorten skriver ut varje nivås energi före skillnaden. "Fysikalisk idé" och "Kontroll och insikt" är borttagna.
+- 4.325 frågade efter samma nivå som 4.308 och gäller nu n = 5. GY25-FY2-FOTO-04 hade samma spänning som 4.42 och har fått 54 V.
+- 4.510 och 4.511 räknar fram Bohrradien, som frågan bara ger som formel.
+
 ## Kvar att göra
 
-- 273 facit utan rubriker.
+- 216 facit utan rubriker.
