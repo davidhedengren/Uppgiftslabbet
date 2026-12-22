@@ -2554,3 +2554,20 @@ test('avstånds- och mittpunktsformeln (3.05–3.358): formeln i rubriken och en
   assert.match(id('3.201').spelDelar[1].s, /MB=/);
   assert.doesNotMatch(id('3.128').ledtrad, /6 och 8/);
 });
+
+test('avstånds- och mittpunktsformeln (3.492–3.2040): formeln i rubriken och rättade alternativ i 3.2036', () => {
+  const ids = ['3.492', '3.493', '3.502', '3.508', '3.518', '3.681', '3.682', '3.684', '3.685', '6.15', '3.2035', '3.2036',
+    '3.2037', '3.2038', '3.2039', '3.2040'];
+  for (const x of ids) {
+    const s = id(x).s;
+    assert.match(s, /facit-steglista/, x);
+    assert.match(s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(s, /\\Rightarrow|\\Leftrightarrow|\\q?quad|aligned|[Aa]lltså|l\.e\./, x);
+  }
+  assert.match(id('3.493').s, /Pq-formeln/); assert.match(id('3.493').s, /Sätt in p och q/);
+  const alt = id('3.2036').alternativ;
+  assert.deepEqual(alt.filter(a => a.ratt).map(a => a.txt), ['Rätvinklig']);
+  assert.ok(alt.some(a => a.txt === 'Trubbvinklig') && !alt.some(a => a.txt === 'Alla sidor är olika långa'));
+  assert.ok(alt.every(a => !/√40|√32|Ingen kombination/.test(a.kommentar || '')));
+  for (const x of ['3.681', '3.682']) assert.ok(id(x).s.includes('<strong>Svar:</strong> ' + id(x).alternativ.find(a => a.ratt).txt), x);
+});

@@ -3686,4 +3686,18 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel (33 kort) och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `avstandsformeln_mittpunktsformeln` 3.492–3.2040.
+Nästa: `avstandsformeln_mittpunktsformeln` 3.492–3.2040, se nedan.
+
+## `avstandsformeln_mittpunktsformeln`, andra delen: 3.492–3.2040
+
+16 uppgifter (`tools/bygg-fas5-ma2-avstand-b-2026-12-22.py`).
+
+- Formeln står i en rubrik. Varje sida eller koordinat räknas i ett eget steg, och varje räkning står på en egen rad. Raderna med ⇔, \quad och aligned är uppdelade.
+- 3.493 har pq-formeln i egna steg. 3.518 svarar i längdenheter i stället för ”l.e.”.
+- **Fel i 3.2036:** alternativkommentarerna var kopierade från 3.508. Det rätta alternativet ”Rätvinklig” hade kommentaren ”Ingen kombination uppfyller Pythagoras sats”, och de andra talade om sidorna √40 och √32. Alternativet ”Alla sidor är olika långa” var också sant. Kommentarerna är omskrivna, och det alternativet har ersatts med ”Trubbvinklig”, så att bara ett alternativ är rätt.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `avstandsformeln_mittpunktsformeln` 3.2176–3.2241.
