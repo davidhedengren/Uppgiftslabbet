@@ -3475,4 +3475,21 @@ Svaren är oförändrade. Inga figurer har ändrats.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `likformighet` 3.409–3.517.
+Nästa: `likformighet` 3.409–3.517, se nedan.
+
+## `likformighet`, tredje delen: 3.409–3.517
+
+Den här delen omfattar 15 uppgifter (`tools/bygg-fas5-ma2-likformighet-c-2026-12-22.py`).
+
+- Löptexten med ”facit-metod” och ⇒-kedjor har blivit stegfacit där proportionen står i rubriken.
+- I 3.466–3.470 står det i rubriken vilka sidor som motsvarar varandra, till exempel ”Kortaste sidan \(9\) motsvarar \(6\), och \(x\) motsvarar \(8\)”.
+- 3.412 b löste \(y^2-9y+18=0\) genom faktorisering. Nu används pq-formeln.
+- 3.411 a löser \(\frac{h}{4{,}5}+\frac h8=1\) genom att multiplicera med 72. Formeln \(h=\frac{ab}{a+b}\) avslöjas därför inte före del b.
+- I A4-uppgiften (3.504) har den långa raden delats upp i tre steg.
+- ”Ungefär” har ersatts med ”cirka” i 3.512.
+
+Svaren är oförändrade. Inga figurer har ändrats.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `likformighet` 3.636–3.2170 och 6.08.

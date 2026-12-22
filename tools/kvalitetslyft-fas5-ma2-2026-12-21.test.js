@@ -2329,3 +2329,20 @@ test('likformighet (3.209–3.404): proportionen i rubriken och delfacit som st�
   assert.match(id('3.402').spelDelar[1].s, /x=2\{,\}0/);
   assert.match(id('3.404').spelDelar[1].s, /24\\cdot\\frac94/);
 });
+
+test('likformighet (3.409–3.517): stegfacit, pq-formeln i 3.412 och 3.411 a avslöjar inte formeln i b', () => {
+  const ids = ['3.409', '3.411', '3.412', '3.466', '3.467', '3.468', '3.469', '3.470', '3.475', '3.476', '3.477', '3.481',
+    '3.504', '3.512', '3.517'];
+  for (const x of ids) {
+    const q = id(x);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      assert.match(d.s, /facit-steglista/, x);
+      assert.match(d.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+      assert.doesNotMatch(d.s, /facit-metod|\\Rightarrow|\\q?quad|[Aa]lltså|[Uu]ngefär|facit-rubrik">Räkna x/, x);
+    }
+  }
+  assert.match(id('3.412').spelDelar[1].s, /Pq-formeln/);
+  assert.doesNotMatch(id('3.412').s, /\(y-3\)/);
+  assert.doesNotMatch(id('3.411').spelDelar[0].s, /\\frac\{8\\cdot 4/);
+  assert.match(id('3.411').spelDelar[0].s, /25h=72/);
+});
