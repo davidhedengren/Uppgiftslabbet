@@ -1420,3 +1420,14 @@ test('symmetrilinje_extrempunkt (2.504–2.1071): symmetrilinje och extrempunkt 
   }
   assert.match(id('2.1068').s, /Här är \\\(p=-4\\\) och \\\(q=-5\\\)/);
 });
+
+test('symmetrilinje_extrempunkt (2.1454–2.1485) och hela området', () => {
+  const omr = bank.filter((q) => q.omr === 'symmetrilinje_extrempunkt');
+  assert.equal(omr.length, 69);
+  for (const q of omr) {
+    assert.match(q.s, /facit-steglista/, q.id);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, q.id);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\Leftrightarrow|aligned|\\q?quad|[Aa]lltså|[Dd]essutom|>Kontroll<|>Svaret<|>Läs av</, q.id);
+  }
+  assert.match(id('2.1477').t, /Höjdaxeln har ingen skala/);
+});

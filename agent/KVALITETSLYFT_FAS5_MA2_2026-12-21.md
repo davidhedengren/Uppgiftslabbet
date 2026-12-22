@@ -2194,4 +2194,26 @@ Uppgiftstexterna är orörda. 2.1063, 2.1066, 2.1067 och 2.1072 hade redan steg 
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `symmetrilinje_extrempunkt` 2.1454–2.1485.
+Nästa: `symmetrilinje_extrempunkt` 2.1454–2.1485, se nedan.
+
+## `symmetrilinje_extrempunkt`, tredje delen: 2.1454–2.1485 (området klart)
+
+Den här delen omfattar 32 kort från påfyllnaden 2026-12-08. Tretton av dem ändrades (`tools/bygg-fas5-ma2-symmetrilinje-c-2026-12-22.py`).
+
+Vad som var fel:
+- Aligned-block och `\qquad`.
+- Rubrikerna ”Svaret” och ”Kontroll” utan innehåll.
+- Korta rubriker som ”Minsta värdet”.
+
+Vad som ändrades:
+- De tretton korten har nu en räkning per rad.
+- Rubrikerna har formeln utskriven där den används.
+- 2.1483 jämför intäkten med ett närliggande pris.
+
+Orörda: övriga 19 kort. Figuren i 2.1477 har fortfarande ingen skala på höjdaxeln.
+
+Hela området har 69 uppgifter. Alla har steglista och en rubrik med formel, och inget facit har ⇒, ⇔, aligned, `\quad`, ”alltså” eller tomma rubriker.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `andragradsfunktioner_tillampningar`.
