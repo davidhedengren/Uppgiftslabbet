@@ -704,3 +704,19 @@ test('faktorisering (1.44–6.02): regeln baklänges i rubriken, nollproduktmeto
   for (const x of ['1.52', '1.136', '1.256']) for (const d of id(x).spelDelar) assert.ok(d.ledtrad && /facit-rubrik/.test(d.s), x + d.etikett);
   for (const x of ['1.51', '1.53', '1.143', '1.311', '1.346']) assert.match(id(x).s, /Kontroll/, x);
 });
+
+test('faktorisering (1.1031–1.1131): faktorn motiveras, rubrik på varje steg, nollproduktmetoden en rad per faktor', () => {
+  const ids = [];
+  for (let n = 1031; n <= 1047; n++) ids.push('1.' + n);
+  for (let n = 1123; n <= 1131; n++) ids.push('1.' + n);
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'faktorisering', x);
+    const steg = q.s.split('<li>').length - 1;
+    assert.ok(steg >= 2, x);
+    assert.equal((q.s.match(/facit-rubrik/g) || []).length, steg, x);
+    assert.doesNotMatch(q.s, /\\quad|\\Rightarrow|facit-rubrik">(Bryt ut den största gemensamma faktorn|Nollproduktmetoden|Bryt ut n|Räkna ut de enkla faktorerna)</, x);
+    assert.doesNotMatch(q.ledtrad, /(^|[ >])x([ .?]|$)/, x + ': x i vanlig text');
+  }
+  for (const x of ['1.1040', '1.1042', '1.1046', '1.1127', '1.1128', '1.1130']) assert.match(id(x).s, /Kontroll/, x);
+});

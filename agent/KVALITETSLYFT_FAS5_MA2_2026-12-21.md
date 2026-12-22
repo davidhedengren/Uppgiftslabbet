@@ -973,4 +973,26 @@ Kontroller:
 - Validatorn gav inga nya fynd.
 - Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
 
-Nästa: `faktorisering` 1.1031–1.1131.
+Nästa: `faktorisering` 1.1031–1.1131, se nedan.
+
+## `faktorisering`, andra delen: 1.1031–1.1047 och 1.1123–1.1131
+
+Byggskript: `tools/bygg-fas5-ma2-faktorisering-b-2026-12-21.py`. Alla 26 uppgifter är omskrivna, och alla svar är
+omräknade och oförändrade.
+
+- Sju facit hade samma enda rubrik, ”Bryt ut den största gemensamma faktorn”, och en lång rad. Sex facit (1.1037,
+  1.1040, 1.1041, 1.1042, 1.1044, 1.1046) hade inga rubriker alls.
+- Nu säger rubriken vilken faktor som bryts ut och varför: talet som delar koefficienterna och den potens av \(x\)
+  som finns i alla termer. Konjugatregeln och kvadreringsreglerna står baklänges med vad \(a\) och \(b\) är.
+- Nollproduktmetoden ger en rad per faktor i stället för \quad-par, och ekvationerna har en kontroll.
+- Ledtrådar med x i vanlig text är skrivna som matematik.
+- facitgranskning-testet underkände rubriken ”Kontroll” i 1.1124. Den och de ensamma kontrollrubrikerna i 1.70 och
+  1.1037 säger nu vad som kontrolleras.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (26 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `faktorisering` 1.1433–1.1464.

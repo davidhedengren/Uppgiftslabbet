@@ -110,7 +110,7 @@ def u_1_70(g):
         [li(r'Första och sista termen är kvadrater: \(x^2\) och \(49=7^2\)',
             p(r'Mittentermen \(-14x=-2\cdot x\cdot7\) passar andra kvadreringsregeln.')),
          li(K2B + r' med \(a=x\) och \(b=7\)', mt(r'x^2-14x+49=(x-7)^2')),
-         li('Kontroll', mt(r'(x-7)^2=x^2-14x+49'))],
+         li(r'Kontroll med andra kvadreringsregeln', mt(r'(x-7)^2=x^2-14x+49'))],
         r'\((x-7)^2\)',
         r'Vilket tal har kvadraten 49? Stämmer mittentermen med \(2\cdot x\cdot\) det talet?')
 
