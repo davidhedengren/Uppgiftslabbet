@@ -1,0 +1,832 @@
+## 4.360
+? Hur stor är temperaturskillnaden mot omgivningen i starten? Hur ändras skillnaden med tiden?
+# Newtons avsvalningslag: skillnaden mot omgivningen avtar exponentiellt
+Omgivningen är 20 °C, så skillnaden i starten är \(80-20=60\).
+$ T(t)=20+60e^{-0,09t}
+# Lös ut exponentialuttrycket
+$ 45=20+60e^{-0,09t}
+$ e^{-0,09t}=\frac{25}{60}
+# Logaritmera båda leden
+$ t=\frac{\ln\frac{60}{25}}{0,09}\approx9,73
+= Efter cirka 9,7 min.
+## 4.92
+? Vilken funktion är sin egen derivata så när som på en konstant? Vad betyder andel här?
+# Ekvationen \(y'=ky\) har lösningen \(y=y(0)e^{kt}\)
+$ y=y(0)e^{-0,2t}
+# Dela med startmängden
+$ \frac{y(5)}{y(0)}=e^{-0,2\cdot5}=e^{-1}\approx0,368
+= Andelen 0,368, alltså cirka 36,8 %.
+## 4.93
+? Hur stor del av startmängden finns kvar efter en halveringstid?
+# Ekvationen \(y'=ky\) har lösningen \(y=y(0)e^{kt}\)
+$ N=N(0)e^{-0,035t}
+# Vid halvering är \(N=\frac{N(0)}{2}\)
+$ \frac12=e^{-0,035t}
+# Logaritmera båda leden
+$ t=\frac{\ln2}{0,035}\approx19,8
+= Halveringstiden är cirka 19,8 år.
+## 4.52
+? Vilken temperatur närmar sig kaffet? Hur stor är temperaturskillnaden i starten?
+a)
+# Newtons avsvalningslag: skillnaden mot omgivningen avtar exponentiellt
+Rummet är 20 °C, så skillnaden i starten är \(80-20=60\).
+$ T-20=60e^{-0,10t}
+= \(T(t)=20+60e^{-0,10t}\).
+b)
+# Sätt in temperaturen i lösningen
+Skillnaden mot rummet är 60 °C i starten, så \(T(t)=20+60e^{-0,10t}\).
+$ 50=20+60e^{-0,10t}
+$ e^{-0,10t}=\frac12
+# Logaritmera båda leden
+$ t=\frac{\ln2}{0,10}\approx6,93
+= Efter cirka 6,9 min.
+## 4.96
+? Vilket värde ska sättas in i modellen? Vad behöver stå ensamt innan du logaritmerar?
+# Sätt \(T=20\) och lös ut exponentialuttrycket
+$ 20=5+75e^{-0,15t}
+$ 15=75e^{-0,15t}
+$ e^{-0,15t}=0,2
+# Logaritmera båda leden
+$ t=\frac{-\ln0,2}{0,15}\approx10,7
+= Efter cirka 10,7 min.
+## 4.147
+? Vilken enkel ekvation uppfyller skillnaden \(T-20\)?
+# Inför skillnaden \(u=T-20\)
+Talet 20 är konstant, så \(u'=T'\).
+$ u'=-0,3u
+$ u=Ce^{-0,3t}
+$ T=20+Ce^{-0,3t}
+# Vid jämvikt är derivatan 0
+När \(T=20\) är högerledet 0. När \(t\) blir stort går \(Ce^{-0,3t}\) mot 0, så alla lösningar närmar sig 20.
+= \(T(t)=20+Ce^{-0,3t}\). Talet 20 är jämviktstemperaturen, alltså omgivningens temperatur.
+## 4.324
+? Vilken sorts funktion har en derivata som är proportionell mot funktionen själv?
+# Ekvationen \(y'=ky\) har lösningen \(y=y(0)e^{kt}\)
+$ P(t)=250e^{0,08t}
+# Sätt in \(t=10\)
+$ P(10)=250e^{0,8}\approx556
+= Cirka 556.
+## 4.325
+? Hur stor är temperaturskillnaden mot omgivningen i starten? Hur stor är den efter 4 minuter?
+# Newtons avsvalningslag: skillnaden mot omgivningen avtar exponentiellt
+Omgivningen är 20 °C, så skillnaden i starten är \(80-20=60\).
+$ T(t)=20+60e^{-0,25t}
+# Sätt in \(t=4\)
+$ T(4)=20+60e^{-1}\approx42,1
+= Cirka 42,1 °C.
+## 4.485
+? Vilken funktionstyp följer av att tillväxthastigheten är proportionell mot antalet? Vad bestämmer mätvärdet efter 8 timmar?
+a)
+# Ekvationen \(y'=ky\) har lösningen \(y=y(0)e^{kt}\)
+$ N(t)=200e^{kt}
+# Använd att \(N(8)=500\)
+$ 500=200e^{8k}
+$ e^{8k}=2,5
+$ k=\frac{\ln2,5}{8}\approx0,115
+= \(k=\frac{\ln2,5}{8}\approx0,115\) per timme.
+b)
+# Ekvationen \(y'=ky\) har lösningen \(y=y(0)e^{kt}\)
+Startvärdet är 200, så \(N(t)=200e^{kt}\).
+# Använd att \(N(8)=500\)
+$ e^{8k}=\frac{500}{200}=2,5
+$ k=\frac{\ln2,5}{8}
+= \(N(t)=200e^{\frac{\ln2,5}{8}t}\).
+c)
+# Antalet ändras med samma faktor under lika långa tider
+På 8 timmar multipliceras antalet med 2,5. Ett dygn är tre sådana perioder.
+$ N(24)=200\cdot2,5^3=3 125
+= Cirka 3 100 bakterier.
+## 4.486
+? Vad är \(N(t)\) efter en fördubblingstid, uttryckt i startvärdet?
+# Ekvationen \(y'=ky\) har lösningen \(y=y(0)e^{kt}\)
+$ N(t)=N(0)e^{kt}
+# Vid fördubbling är \(N=2N(0)\)
+$ 2N(0)=N(0)e^{kt}
+$ 2=e^{kt}
+# Logaritmera båda leden
+$ \ln2=kt
+= Fördubblingstiden är \(t=\frac{\ln2}{k}\).
+## 4.487
+? Vilken mängd alger skulle vara oförändrad trots skörden?
+a)
+# Ekvationen \(y'=ky\) har lösningen \(y=y(0)e^{kt}\)
+= \(A(t)=60e^{0,05t}\).
+b)
+# Ekvationen \(y'=ky\) har lösningen \(y=y(0)e^{kt}\)
+Startvärdet är 60, så \(A(t)=60e^{0,05t}\).
+$ A(5)=60e^{0,25}\approx77,0
+= Cirka 77 kg.
+c)
+# Vid jämvikt är derivatan 0
+$ 0,05A-5=0
+$ A=100
+# Skillnaden mot jämvikten växer exponentiellt
+$ A(t)=100+Ce^{0,05t}
+Startvärdet \(A(0)=60\) ger \(C=-40\).
+$ A(5)=100-40e^{0,25}\approx48,6
+= Cirka 48,6 kg.
+## 4.488
+? Hur hänger halveringstiden ihop med konstanten i exponenten? Vilken ålder ger mätintervallets ändpunkter?
+a)
+# Bestäm \(k\) med halveringstiden
+$ N(t)=6,50\cdot10^{10}\cdot e^{-kt}
+$ k=\frac{\ln2}{5 700}
+# Lös ut åldern
+$ \frac{3,90}{6,50}=e^{-kt}
+$ t=\frac{\ln\frac{6,50}{3,90}}{k}=\frac{5 700\cdot\ln\frac{6,50}{3,90}}{\ln2}\approx4 200
+= Cirka 4 200 år.
+b)
+# Bestäm mätvärdets ändpunkter
+$ 0,95\cdot3,90=3,705
+$ 1,05\cdot3,90=4,095
+Antalet ligger mellan \(3,705\cdot10^{10}\) och \(4,095\cdot10^{10}\).
+# Färre atomer betyder högre ålder
+$ t_{\min}=\frac{5 700\cdot\ln\frac{6,50}{4,095}}{\ln2}\approx3 800
+$ t_{\max}=\frac{5 700\cdot\ln\frac{6,50}{3,705}}{\ln2}\approx4 620
+# Jämför med 5 % av åldern
+Fem procent av 4 200 år är 210 år, men åldern kan avvika cirka 400 år. Åldern beror på logaritmen av antalet och är inte proportionell mot det.
+= Mellan cirka 3 800 och 4 600 år. Sambandet mellan antal och ålder är inte proportionellt, så \(\pm5\,\%\) i antalet ger inte \(\pm5\,\%\) i åldern.
+## 4.11
+? Vad är derivatan proportionell mot? Ska konstanten vara positiv eller negativ?
+a)
+# Förändringshastigheten är proportionell mot mängden
+Talet 0,012 % är 0,00012 i decimalform. Mängden minskar, så derivatan är negativ.
+= \(C'=-0,00012C\), där \(t\) är tiden i år.
+b)
+# Ekvationen \(y'=ky\) har lösningen \(y=y(0)e^{kt}\)
+$ C(t)=C(0)e^{-0,00012t}
+# Sätt mängden till 52 % av startmängden
+$ 0,52=e^{-0,00012t}
+# Logaritmera båda leden
+$ t=\frac{-\ln0,52}{0,00012}\approx5 450
+= Cirka 5 450 år.
+## 4.17
+? Hur stor är temperaturskillnaden mot rummet i starten och efter 6 minuter?
+# Newtons avsvalningslag: skillnaden mot omgivningen avtar exponentiellt
+I starten är skillnaden \(82-21=61\).
+$ T(t)=21+61e^{-kt}
+# Bestäm \(k\) med mätvärdet \(T(6)=67\)
+$ 46=61e^{-6k}
+$ k=\frac{\ln\frac{61}{46}}{6}\approx0,0470
+# Sätt in \(t=20\)
+$ T(20)=21+61e^{-0,0470\cdot20}\approx44,8
+= Cirka 44,8 °C.
+## 4.18
+? Hur många gram rinner in per dygn? Hur stor del av dammens vatten rinner ut per dygn?
+a)
+# Förändringen är inflödet minus utflödet
+Inflödet är \(2,0\cdot6,0=12\) gram per dygn.
+Halten i dammen är \(\frac{y}{200}\) g/m³. Utflödet är \(6,0\cdot\frac{y}{200}=0,03y\) gram per dygn.
+= \(y'=12-0,03y\) med \(y(0)=1\,000\).
+b)
+# Vid jämvikt är derivatan 0
+$ 12-0,03y=0
+$ y=400
+# Skillnaden mot jämvikten avtar exponentiellt
+$ y(t)=400+Ce^{-0,03t}
+Startvärdet \(y(0)=1\,000\) ger \(C=600\).
+$ y(15)=400+600e^{-0,45}\approx783
+= Cirka 783 g.
+## 4.24
+? Vilken hastighet gör att accelerationen är 0? Hur får du sträckan ur hastigheten?
+a)
+# Vid jämvikt är derivatan 0
+$ 9,82-0,40v=0
+$ v=\frac{9,82}{0,40}=24,55
+# Skillnaden mot gränshastigheten avtar exponentiellt
+$ v(t)=24,55+Ce^{-0,40t}
+Föremålet släpps, så \(v(0)=0\) och \(C=-24,55\).
+= \(v(t)=24,55\left(1-e^{-0,40t}\right)\) m/s.
+b)
+# Sträckan är integralen av hastigheten
+$ s=\int_0^{2,0}24,55\left(1-e^{-0,40t}\right)dt
+$ s=24,55\left[t+\frac{e^{-0,40t}}{0,40}\right]_0^{2,0}
+$ s=24,55\left(2,0+\frac{e^{-0,80}-1}{0,40}\right)\approx15,3
+= Cirka 15,3 m.
+## 4.40
+? Hur mycket av ämnet rinner in per minut? Vilken koncentration har det som rinner ut?
+a)
+# Förändringen är inflödet minus utflödet
+Inflödet är \(0,40\cdot3,0=1,2\) g/min.
+Volymen är hela tiden 120 L, så koncentrationen i tanken är \(\frac{S}{120}\) g/L. Utflödet är \(3,0\cdot\frac{S}{120}=0,025S\) g/min.
+= \(S'=1,2-0,025S\) med \(S(0)=20\).
+b)
+# Vid jämvikt är derivatan 0
+$ 1,2-0,025S=0
+$ S=48
+# Skillnaden mot jämvikten avtar exponentiellt
+$ S(t)=48+Ce^{-0,025t}
+Startvärdet \(S(0)=20\) ger \(C=-28\).
+$ S(30)=48-28e^{-0,75}\approx34,8
+= Cirka 34,8 g.
+## 4.59
+? Hur ändras volymen i tanken? Vilken koncentration har lösningen som rinner ut?
+# Volymen ändras med tiden
+Det rinner in 2,5 L/min och ut 5,0 L/min.
+$ V(t)=47,5-2,5t
+Tanken är tom efter 19 minuter.
+# Förändringen är inflödet minus utflödet
+Inflödet är \(2,5\cdot0,20=0,5\) kg/min. Koncentrationen i tanken är \(\frac SV\) kg/L.
+$ S'=0,5-5,0\cdot\frac{S}{47,5-2,5t}=0,5-\frac{2S}{19-t}
+# Sätt \(u=19-t\) och pröva \(S=au+Cu^2\)
+Eftersom \(u'=-1\) är \(S'=-a-2Cu\).
+$ -a-2Cu=0,5-2a-2Cu
+$ a=0,5
+$ S=0,5u+Cu^2
+# Bestäm konstanten med startvärdet
+När \(t=0\) är \(u=19\) och \(S=2,5\).
+$ 2,5=9,5+361C
+$ C=-\frac{7}{361}
+# Sök andragradsfunktionens största värde
+$ 0,5-\frac{14u}{361}=0
+$ u=\frac{361}{28}\approx12,89
+$ t=19-12,89=6,11
+$ S=0,5u-\frac{7u^2}{361}=\frac{361}{112}\approx3,22
+Koefficienten framför \(u^2\) är negativ, så värdet är störst.
+= Tanken innehåller som mest cirka 3,22 kg salt. Det sker efter cirka 6,1 min.
+## 4.86
+? Vad är temperaturskillnaden mot rummet? Ska derivatan vara positiv eller negativ när föremålet svalnar?
+# Newtons avsvalningslag: \(T'\) är proportionell mot skillnaden mot omgivningen
+Skillnaden mot rummet är \(T-20\).
+Föremålet är varmare än rummet, så temperaturen minskar. Derivatan ska därför vara negativ.
+$ T'=-k(T-20)
+# Startvärdet
+$ T(0)=90
+= \(T'=-k(T-20)\) med \(T(0)=90\), där \(k\gt0\).
+## 4.113
+? Vilken storhet beskriver hur snabbt populationen växer?
+# Proportionell mot \(P\) betyder en konstant gånger \(P\)
+Tillväxthastigheten är derivatan \(P'\). Populationen växer, så konstanten är positiv.
+= \(P'=kP\), där \(k\gt0\).
+## 4.114
+? Vilken term beskriver tillförseln och vilken beskriver nedbrytningen? Vad gäller för derivatan vid jämvikt?
+# Förändringen är tillförseln minus nedbrytningen
+Tillförseln är 20 mg/h. Nedbrytningen är \(0,08M\) mg/h.
+$ M'=20-0,08M
+# Vid jämvikt är derivatan 0
+$ 20-0,08M=0
+$ M=\frac{20}{0,08}=250
+= \(M'=20-0,08M\). Jämviktsmängden är 250 mg.
+## 4.115
+? Hur många kilogram salt rinner in per minut? Hur många rinner ut?
+# Förändringen är inflödet minus utflödet
+Inflödet är \(0,08\cdot4=0,32\) kg/min.
+Volymen är hela tiden 100 L, så koncentrationen i tanken är \(\frac{S}{100}\) kg/L. Utflödet är \(4\cdot\frac{S}{100}=0,04S\) kg/min.
+= \(S'=0,32-0,04S\) med \(S(0)=5\).
+## 4.116
+? Vad blir exponentialfaktorn när \(t=0\)? Vilket mätvärde bestämmer sedan \(k\)?
+# Bestäm \(C\) med startvärdet
+$ 70=22+C
+$ C=48
+# Bestäm \(k\) med mätvärdet \(T(10)=40\)
+$ 40=22+48e^{-10k}
+$ e^{-10k}=\frac{18}{48}=0,375
+$ k=\frac{-\ln0,375}{10}\approx0,0981
+= \(C=48\) och \(k\approx0,0981\).
+## 4.162
+? Hur många gram koldioxid strömmar in per minut? Hur stor del av rummets luft byts varje minut?
+# Förändringen är inflödet minus utflödet
+Inflödet är \(0,80\cdot10=8\) g/min.
+Volymen är hela tiden 200 m³, så halten i rummet är \(\frac{M}{200}\) g/m³. Utflödet är \(10\cdot\frac{M}{200}=0,05M\) g/min.
+= \(M'=8-0,05M\).
+## 4.164
+? Vad gäller för \(M'\) när mängden inte förändras?
+# Vid jämvikt är derivatan 0
+$ 12-0,15M=0
+$ M=\frac{12}{0,15}=80
+= Jämviktsmängden är 80 mg.
+## 4.165
+? Vad är \(P(10)\) uttryckt i startvärdet?
+# Ekvationen \(y'=ky\) har lösningen \(y=y(0)e^{kt}\)
+$ P(t)=P(0)e^{kt}
+# Efter 10 år är \(P=2P(0)\)
+$ 2=e^{10k}
+# Logaritmera båda leden
+$ k=\frac{\ln2}{10}\approx0,0693
+= \(k=\frac{\ln2}{10}\approx0,0693\) per år.
+## 4.166
+? Vilka värden på \(t\) och \(T\) ger mätningen?
+# Sätt in mätvärdet \(T(5)=50\)
+$ 50=20+50e^{-5k}
+$ e^{-5k}=\frac{30}{50}=0,6
+# Logaritmera båda leden
+$ k=\frac{-\ln0,6}{5}\approx0,102
+= \(k\approx0,102\) per minut.
+## 4.175
+? Vilken sorts funktion har en derivata som är proportionell mot funktionen själv?
+# Ekvationen \(y'=ky\) har lösningen \(y=y(0)e^{kt}\)
+$ P(t)=800e^{0,06t}
+# Sätt in \(t=8\)
+$ P(8)=800e^{0,48}\approx1 293
+= Cirka 1 293 bakterier.
+## 4.176
+? Vilken mängd närmar sig medicinen på lång sikt? Vad säger startvärdet om konstanten?
+a)
+# Vid jämvikt är derivatan 0
+$ 18-0,3M=0
+$ M=60
+# Skillnaden mot jämvikten avtar exponentiellt
+$ M(t)=60+Ce^{-0,3t}
+Startvärdet \(M(0)=0\) ger \(C=-60\).
+= \(M(t)=60\left(1-e^{-0,3t}\right)\).
+b)
+# Lös ut exponentialuttrycket
+$ 45=60\left(1-e^{-0,3t}\right)
+$ e^{-0,3t}=1-0,75=0,25
+# Logaritmera båda leden
+$ t=\frac{-\ln0,25}{0,3}\approx4,62
+= Efter cirka 4,6 timmar.
+## 4.304
+? Hur stor är temperaturskillnaden mot rummet? Ökar eller minskar temperaturen när föremålet är varmare än rummet?
+# Newtons avsvalningslag: \(T'\) är proportionell mot skillnaden mot omgivningen
+Skillnaden mot rummet är \(T-20\).
+# Derivatan ska vara negativ när föremålet svalnar
+När föremålet är varmare än rummet är \(T-20\) positiv. Då behövs ett minustecken för att temperaturen ska minska.
+= \(T'=-k(T-20)\) med \(k\gt0\).
+## 4.308
+? Vad är \(P(9)\) uttryckt i startvärdet?
+# Ekvationen \(y'=ky\) har lösningen \(y=y(0)e^{kt}\)
+$ P(t)=P(0)e^{kt}
+# Efter 9 år är \(P=3P(0)\)
+$ 3=e^{9k}
+# Logaritmera båda leden
+$ k=\frac{\ln3}{9}\approx0,122
+= \(k=\frac{\ln3}{9}\approx0,122\) per år.
+## 4.310
+? Hur stor är temperaturskillnaden mot rummet i starten och efter 15 minuter?
+# Newtons avsvalningslag: skillnaden mot omgivningen avtar exponentiellt
+Skillnaden är \(90-18=72\) i starten och \(42-18=24\) efter 15 minuter.
+$ 24=72e^{-15k}
+$ e^{-15k}=\frac13
+# Logaritmera båda leden
+$ -15k=-\ln3
+= \(k=\frac{\ln3}{15}\).
+## 4.491
+? Vad berättar de två mätningarna om hur snabbt koncentrationen minskar? Hur långt bakåt ska du räkna?
+# Ekvationen \(y'=ky\) har lösningen \(y=y(0)e^{kt}\)
+Låt \(t=0\) vara tiden för den första mätningen. Koncentrationen är då 4,8 mg/l.
+$ C(t)=4,8e^{-kt}
+# Bestäm \(k\) med den andra mätningen
+$ 2,9=4,8e^{-5,0k}
+$ k=\frac{\ln\frac{4,8}{2,9}}{5,0}\approx0,1008
+# Räkna 3,0 timmar bakåt
+$ C(-3,0)=4,8e^{3,0\cdot0,1008}\approx6,5
+= Cirka 6,5 mg/l.
+## 4.500
+? Vad betyder \(T'\)? Vilken temperatur ska du använda?
+# Sätt in temperaturen i högerledet
+$ T'=-0,10\cdot(50-20)=-3
+Derivatan är negativ, så föremålet svalnar.
+= \(T'=-3\).
+## 4.501
+? Är föremålet varmare eller kallare än rummet? Vad betyder det för derivatan?
+# Sätt in temperaturen i högerledet
+$ T'=0,20\cdot(22-10)=2,4
+Derivatan är positiv, så föremålet värms upp.
+= \(T'=2,4\).
+## 4.502
+? Vad gäller för temperaturens derivata vid jämvikt?
+# Vid jämvikt är derivatan 0
+$ -0,08(T-18)=0
+$ T=18
+= 18 °C.
+## 4.503
+? Vad blir exponentialfaktorn när \(t=0\)?
+# Bestäm konstanten med startvärdet
+$ 80=20+Ce^0
+$ C=80-20=60
+Konstanten är temperaturskillnaden mot rummet i starten.
+= \(C=60\).
+## 4.504
+? Vilken storhet är känd, tiden eller temperaturen?
+# Sätt in \(t=10\) i modellen
+$ T(10)=20+70e^{-0,05\cdot10}=20+70e^{-0,5}\approx62,5
+= Cirka 62,5 °C.
+## 4.505
+? Vilken storhet är känd, tiden eller temperaturen? Vad behöver stå ensamt innan du logaritmerar?
+# Lös ut exponentialuttrycket
+$ 40=22+150e^{-0,05t}
+$ 18=150e^{-0,05t}
+$ e^{-0,05t}=0,12
+# Logaritmera båda leden
+$ t=\frac{-\ln0,12}{0,05}\approx42,4
+= Efter cirka 42,4 min.
+## 4.506
+? Kan en positiv konstant gånger en exponentialfunktion bli negativ?
+# Newtons avsvalningslag: skillnaden mot omgivningen avtar exponentiellt
+$ T=20+Ce^{-kt}
+Föremålet är varmare än rummet i starten, så \(C\gt0\).
+# Exponentialfunktionen är alltid positiv
+Termen \(Ce^{-kt}\) är större än 0 vid varje tidpunkt. Därför är \(T\) hela tiden större än 20.
+= Nej. Temperaturen närmar sig 20 °C men blir aldrig lägre.
+## 4.507
+? Vad händer med temperaturskillnaden mot rummet när tiden går?
+# Skillnaden mot omgivningen går mot 0
+$ T=20+60e^{-kt}
+När \(t\to\infty\) går \(e^{-kt}\) mot 0. Då närmar sig \(T\) rummets temperatur.
+= 20 °C.
+## 4.508
+? Vilken funktion har den konstanta derivatan 9,82?
+# Hastigheten är integralen av accelerationen
+$ v=9,82t+C
+Startvärdet \(v(0)=0\) ger \(C=0\).
+$ v(1,0)=9,82\cdot1,0=9,82
+= 9,82 m/s.
+## 4.509
+? Hur beror hastigheten på tiden? Hur får du sträckan ur hastigheten?
+# Sträckan är integralen av hastigheten
+Stenen startar från vila, så \(v=9,82t\).
+$ s=\int_0^{1,0}9,82t\,dt=\left[4,91t^2\right]_0^{1,0}=4,91
+= 4,91 m.
+## 4.510
+? Vad är accelerationen när hastigheten inte längre ändras?
+# Vid gränshastigheten är accelerationen 0
+$ 9,82-0,50v=0
+$ v=\frac{9,82}{0,50}=19,64
+= Cirka 19,6 m/s.
+## 4.511
+? Vad är \(v'\) när hoppet har nått gränshastigheten?
+# Vid gränshastigheten är accelerationen 0
+$ 9,82-c\cdot40=0
+$ c=\frac{9,82}{40}\approx0,246
+= \(c\approx0,246\) per sekund.
+## 4.512
+? Vilka två krafter verkar på bollen? Vad behöver du dividera med för att få accelerationen?
+# Newtons andra lag: \(F_{\text{res}}=ma\)
+$ mg-0,10v=mv'
+# Dividera med massan
+$ v'=g-\frac{0,10}{0,40}v=9,82-0,25v
+= \(c=0,25\) per sekund.
+## 4.538
+? Vad är temperaturskillnaden mot rummet när kaffet är 70 °C? Hur avtar skillnaden med tiden?
+?a Vilka värden har \(T\) och \(T'\) i ögonblicket som beskrivs?
+?b Hur stor är temperaturskillnaden mot rummet i starten, och hur stor ska den bli?
+a)
+# Sätt in de kända värdena i differentialekvationen
+Temperaturen sjunker, så \(T'=-4,0\) när \(T=70\).
+$ -4,0=-k(70-20)
+$ k=\frac{4,0}{50}=0,08
+= \(k=0,08\) per minut.
+b)
+# Bestäm \(k\)
+$ 4,0=k\cdot(70-20)
+$ k=0,08
+# Newtons avsvalningslag: skillnaden mot omgivningen avtar exponentiellt
+I starten är skillnaden \(90-20=70\).
+$ T(t)=20+70e^{-0,08t}
+# Lös ut exponentialuttrycket
+$ 32=20+70e^{-0,08t}
+$ e^{-0,08t}=\frac{12}{70}
+# Logaritmera båda leden
+$ t=\frac{\ln\frac{70}{12}}{0,08}\approx22
+= Efter cirka 22 minuter.
+## 4.539
+? Hur stor är temperaturskillnaden mot omgivningen i starten och efter en minut?
+# Newtons avsvalningslag: skillnaden mot omgivningen avtar exponentiellt
+Skillnaden är \(100-10=90\) i starten och \(80-10=70\) efter 1,0 minut.
+$ 70=90e^{-k}
+$ k=\ln\frac{90}{70}\approx0,2513
+# Skillnaden ska bli \(45-10=35\)
+$ 35=90e^{-kt}
+$ t=\frac{\ln\frac{90}{35}}{0,2513}\approx3,8
+= Efter cirka 3,8 minuter.
+## 4.540
+? Med vilken faktor ändras temperaturskillnaden mot rummet på 2 minuter?
+?a Hur många tvåminutersperioder är 4 minuter?
+?b Hur stor är temperaturskillnaden mot rummet när termometern visar 23 °C?
+a)
+# Skillnaden mot omgivningen ändras med samma faktor under lika långa tider
+Skillnaden mot rummet är 78 °C i starten och 28 °C efter 2,0 minuter. Faktorn är \(\frac{28}{78}\).
+Fyra minuter är två sådana perioder.
+$ T=22+78\cdot\left(\frac{28}{78}\right)^2\approx32
+= Cirka 32 °C.
+b)
+# Newtons avsvalningslag: skillnaden mot omgivningen avtar exponentiellt
+Skillnaden mot rummet är 78 °C i starten och 28 °C efter 2,0 minuter.
+$ 28=78e^{-2,0k}
+$ k=\frac{\ln\frac{78}{28}}{2,0}\approx0,5123
+# Skillnaden ska bli \(23-22=1\)
+$ 1=78e^{-kt}
+$ t=\frac{\ln78}{0,5123}\approx8,5
+= Efter cirka 8,5 minuter.
+## 4.541
+? Hur stor är temperaturskillnaden mot frysrummet i starten? Hur många gånger ryms 30 sekunder i 2 minuter?
+# Skillnaden mot omgivningen ändras med samma faktor under lika långa tider
+Skillnaden mot frysrummet är \(22-(-12)=34\) i starten och \(4,0-(-12)=16\) efter 30 s. Faktorn är \(\frac{16}{34}\).
+Två minuter är fyra sådana perioder.
+$ T=-12+34\cdot\left(\frac{16}{34}\right)^4\approx-10,3
+= Cirka \(-10,3\) °C.
+## 4.542
+? Hur stor är temperaturskillnaden mot omgivningen vid de två klockslagen?
+?a Hur stor var temperaturskillnaden mot omgivningen när föremålet ställdes ut?
+?b Hur stor är temperaturskillnaden mot omgivningen när föremålet är 40 °C?
+a)
+# Newtons avsvalningslag: skillnaden mot omgivningen avtar exponentiellt
+Skillnaden är \(120-35=85\) klockan 12.15 och \(90-35=55\) klockan 12.20.
+$ 55=85e^{-5k}
+$ k=\frac{\ln\frac{85}{55}}{5}\approx0,08706
+# Skillnaden var \(150-35=115\) i starten
+$ 85=115e^{-kt}
+$ t=\frac{\ln\frac{115}{85}}{0,08706}\approx3,5
+= Cirka 3,5 minuter före klockan 12.15.
+b)
+# Newtons avsvalningslag: skillnaden mot omgivningen avtar exponentiellt
+Skillnaden är \(120-35=85\) klockan 12.15 och \(90-35=55\) klockan 12.20.
+$ 55=85e^{-5k}
+$ k=\frac{\ln\frac{85}{55}}{5}\approx0,08706
+# Skillnaden ska bli \(40-35=5\)
+$ 5=85e^{-kt}
+$ t=\frac{\ln\frac{85}{5}}{0,08706}\approx32,5
+= Cirka 32,5 minuter efter klockan 12.15.
+## 4.543
+? Hur stor är temperaturskillnaden mot luften vid de två mätningarna? Hur lång tid tar det för skillnaden att halveras?
+# Newtons avsvalningslag: skillnaden mot omgivningen avtar exponentiellt
+Skillnaden är \(13-(-15)=28\) efter 1,0 minut och \(-1,0-(-15)=14\) efter 5,0 minuter. Den halveras alltså på 4,0 minuter.
+$ e^{-4k}=\frac12
+$ k=\frac{\ln2}{4}\approx0,1733
+# Räkna en minut bakåt
+$ 28e^{1,0\cdot0,1733}\approx33,3
+$ T(0)=-15+33,3=18,3
+= Cirka 18,3 °C.
+## 4.544
+? Hur stor är kroppens temperaturskillnad mot rummet vid de två mätningarna och vid dödsfallet?
+# Newtons avsvalningslag: skillnaden mot omgivningen avtar exponentiellt
+Skillnaden mot rummet är \(29,1-21,0=8,1\) klockan 02.45 och \(26,4-21,0=5,4\) en timme senare.
+$ e^{-k}=\frac{5,4}{8,1}=\frac23
+$ k=\ln1,5\approx0,4055
+# Skillnaden var \(37,5-21,0=16,5\) vid dödsfallet
+$ 8,1=16,5e^{-kt}
+$ t=\frac{\ln\frac{16,5}{8,1}}{0,4055}\approx1,75
+Det är 1 timme och 45 minuter, så dödsfallet inträffade runt klockan 01.00.
+= Cirka 1,75 timmar före klockan 02.45.
+## 4.545
+? Med vilken faktor ändras temperaturskillnaden mot rummet varje minut? Hur kan du skriva faktorn på två sätt?
+# Skillnaden mot omgivningen ändras med samma faktor under lika långa tider
+Kalla rummets temperatur \(R\). Faktorn för en minut är densamma båda gångerna.
+$ \frac{67-R}{100-R}=\frac{44-R}{67-R}
+$ (67-R)^2=(100-R)(44-R)
+$ 4 489-134R+R^2=4 400-144R+R^2
+$ 10R=-89
+$ R=-8,9
+# Bedöm svaret
+Så kallt är det inte i ett vanligt rum. Mätvärdena passar alltså inte Newtons avsvalningslag särskilt bra.
+= \(-8,9\) °C.
+## 4.546
+? Kalla temperaturskillnaden i starten för \(D\). Hur stor är den efter 4 och efter 8 minuter?
+# Skillnaden mot omgivningen ändras med samma faktor under lika långa tider
+Skillnaden mot rummet är \(D\) i starten, \(D-5\) efter 4,0 minuter och \(D-7\) efter 8,0 minuter.
+$ \frac{D-5}{D}=\frac{D-7}{D-5}
+$ (D-5)^2=D(D-7)
+$ D^2-10D+25=D^2-7D
+$ D=\frac{25}{3}\approx8,3
+# Lägg till rummets temperatur
+$ 20+8,3=28,3
+= Cirka 28,3 °C.
+## 4.547
+? Hur stor är temperaturskillnaden mot ugnen i starten? Hur stor är den när pajen är 25 °C?
+# Newtons lag för uppvärmning: skillnaden mot omgivningen avtar exponentiellt
+I starten är skillnaden mot ugnen \(200-5,0=195\).
+$ 200-T=195e^{-0,01t}
+# Sätt in \(T=25\)
+$ 175=195e^{-0,01t}
+$ t=\frac{\ln\frac{195}{175}}{0,01}\approx10,8
+= Efter cirka 10,8 minuter.
+## 4.548
+? Hur stor är temperaturskillnaden mot rummet i starten? Blir den större eller mindre?
+# Newtons lag för uppvärmning: skillnaden mot omgivningen avtar exponentiellt
+I starten är skillnaden mot rummet \(22-4,0=18\).
+$ T(t)=22-18e^{-0,041t}
+# Sätt in \(t=8,0\)
+$ T(8,0)=22-18e^{-0,328}\approx9,0
+= Cirka 9,0 °C.
+## 4.549
+? Hur stor är temperaturskillnaden mot vattnet i starten och efter en sekund?
+?a Hur stor är temperaturskillnaden mot vattnet när metallbiten är 90 °C?
+?b Hur stor är temperaturskillnaden mot vattnet när metallbiten är 98 °C?
+a)
+# Newtons lag för uppvärmning: skillnaden mot omgivningen avtar exponentiellt
+Skillnaden mot vattnet är \(100-20=80\) i starten och \(100-22=78\) efter 1,0 s.
+$ 78=80e^{-k}
+$ k=\ln\frac{80}{78}\approx0,02532
+# Skillnaden ska bli \(100-90=10\)
+$ 10=80e^{-kt}
+$ t=\frac{\ln8}{0,02532}\approx82
+= Efter cirka 82 s.
+b)
+# Newtons lag för uppvärmning: skillnaden mot omgivningen avtar exponentiellt
+Skillnaden mot vattnet är \(100-20=80\) i starten och \(100-22=78\) efter 1,0 s.
+$ 78=80e^{-k}
+$ k=\ln\frac{80}{78}\approx0,02532
+# Skillnaden ska bli \(100-98=2\)
+$ 2=80e^{-kt}
+$ t=\frac{\ln40}{0,02532}\approx146
+= Efter cirka 146 s.
+## 4.550
+? Hur stor är temperaturskillnaden mot växthuset i starten och efter 4 minuter?
+?a Hur många perioder på 4 minuter är 6 minuter?
+?b Hur stor är temperaturskillnaden mot växthuset när termometern visar 30 °C?
+a)
+# Skillnaden mot omgivningen ändras med samma faktor under lika långa tider
+Skillnaden mot växthuset är \(38-7,0=31\) i starten och \(38-16=22\) efter 4,0 minuter. Faktorn är \(\frac{22}{31}\).
+Sex minuter är 1,5 sådana perioder.
+$ T=38-31\cdot\left(\frac{22}{31}\right)^{1,5}\approx19,5
+= Cirka 19,5 °C.
+b)
+# Newtons lag för uppvärmning: skillnaden mot omgivningen avtar exponentiellt
+Skillnaden mot växthuset är \(38-7,0=31\) i starten och \(38-16=22\) efter 4,0 minuter.
+$ 22=31e^{-4k}
+$ k=\frac{\ln\frac{31}{22}}{4}\approx0,08574
+# Skillnaden ska bli \(38-30=8\)
+$ 8=31e^{-kt}
+$ t=\frac{\ln\frac{31}{8}}{0,08574}\approx16
+= Efter cirka 16 minuter.
+## 4.551
+? Hur stor är temperaturskillnaden mot ugnen i starten och efter 30 minuter? Hur många sådana perioder är en timme?
+# Skillnaden mot omgivningen ändras med samma faktor under lika långa tider
+Skillnaden mot ugnen är \(200-20=180\) i starten och \(200-120=80\) efter 30 minuter. Faktorn är \(\frac{80}{180}=\frac49\).
+En timme är två sådana perioder.
+$ T=200-180\cdot\left(\frac49\right)^2\approx164
+= Cirka 164 °C.
+## 4.552
+? Med vilken faktor ändras temperaturskillnaden mot ugnen varje halvminut? Hur kan du skriva faktorn på två sätt?
+# Skillnaden mot omgivningen ändras med samma faktor under lika långa tider
+Kalla ugnens temperatur \(U\). Faktorn för en halv minut är densamma båda gångerna.
+$ \frac{U-43}{U-22}=\frac{U-63}{U-43}
+$ (U-43)^2=(U-22)(U-63)
+$ U^2-86U+1 849=U^2-85U+1 386
+$ U=463
+# Bedöm svaret
+En vanlig ugn blir inte så varm. Antingen är mätvärdena osäkra eller så följer termometern inte modellen.
+= 463 °C.
+## 4.553
+? Vad säger tiden inomhus om \(k\)? Vilken temperaturskillnad börjar du med utomhus?
+# Skillnaden mot omgivningen ändras med samma faktor under lika långa tider
+Inomhus går skillnaden mot rummet från \(21-(-10)=31\) till \(21-13=8\) på 3 minuter.
+$ e^{-3k}=\frac{8}{31}
+$ e^{-k}=\left(\frac{8}{31}\right)^{\frac13}\approx0,6367
+# Börja om med den nya omgivningen
+Utomhus är skillnaden \(13-(-15)=28\) klockan 12.03. Klockan 12.05 har det gått 2 minuter.
+$ T=-15+28\cdot0,6367^2\approx-3,7
+= Cirka \(-3,7\) °C.
+## 4.555
+? Vad är tillväxten proportionell mot utan uttag? Vilket antal skulle vara oförändrat med uttag?
+?a Vilken sorts funktion har en derivata som är proportionell mot funktionen själv?
+?b Vid vilket antal sniglar är tillväxten precis lika stor som uttaget?
+a)
+# Ekvationen \(y'=ky\) har lösningen \(y=y(0)e^{kt}\)
+$ M(t)=175e^{0,03t}
+# Sätt in \(t=5\)
+$ M(5)=175e^{0,15}\approx203
+= Cirka 203 sniglar.
+b)
+# Vid jämvikt är derivatan 0
+$ 0,03M-24=0
+$ M=\frac{24}{0,03}=800
+# Skillnaden mot jämvikten växer exponentiellt
+$ M(t)=800+Ce^{0,03t}
+Startvärdet \(M(0)=175\) ger \(C=-625\).
+$ M(5)=800-625e^{0,15}\approx74
+= Cirka 74 sniglar.
+## 4.561
+? Hur hänger halveringstiden ihop med konstanten i exponenten?
+?a Hur stor andel av kol-14-atomerna finns kvar i benet?
+?b Betyder hög ålder många eller få kol-14-atomer?
+a)
+# Ekvationen \(y'=ky\) har lösningen \(y=y(0)e^{kt}\)
+$ N(t)=6,50\cdot10^{10}\cdot e^{-kt}
+# Bestäm \(k\) med halveringstiden
+$ k=\frac{\ln2}{5 700}
+# Lös ut åldern
+$ e^{-kt}=\frac{1,80}{6,50}
+$ t=\frac{5 700\cdot\ln\frac{6,50}{1,80}}{\ln2}\approx10 600
+= Cirka 10 600 år.
+b)
+# Benet är äldst om antalet atomer är som lägst
+$ 0,90\cdot1,80=1,62
+Det lägsta möjliga antalet är \(1,62\cdot10^{10}\).
+# Ekvationen \(y'=ky\) har lösningen \(y=y(0)e^{kt}\)
+$ N(t)=6,50\cdot10^{10}\cdot e^{-kt}
+Halveringstiden ger \(k=\frac{\ln2}{5\,700}\).
+$ t=\frac{5 700\cdot\ln\frac{6,50}{1,62}}{\ln2}\approx11 400
+= Cirka 11 400 år.
+## 4.562
+? Hur stor andel finns kvar i varje deluppgift?
+?a Hur stor andel finns kvar efter en halveringstid?
+?b Hur stor andel finns kvar när 95 % har sönderfallit?
+a)
+# Ekvationen \(y'=ky\) har lösningen \(y=y(0)e^{kt}\)
+$ y=y(0)e^{-0,023t}
+# Vid halvering är \(y=\frac{y(0)}{2}\)
+$ \frac12=e^{-0,023t}
+$ t=\frac{\ln2}{0,023}\approx30
+= Cirka 30 år.
+b)
+# Ekvationen \(y'=ky\) har lösningen \(y=y(0)e^{kt}\)
+$ y=y(0)e^{-0,023t}
+# När 95 % har sönderfallit finns 5 % kvar
+$ 0,05=e^{-0,023t}
+$ t=\frac{-\ln0,05}{0,023}\approx130
+= Cirka 130 år.
+## 4.563
+? Vad berättar de två proven om hur snabbt halten minskar? Hur många timmar bakåt ska du räkna?
+# Ekvationen \(y'=ky\) har lösningen \(y=y(0)e^{kt}\)
+Låt \(t=0\) vara tiden för det första provet.
+$ y(t)=0,00372e^{-kt}
+# Bestäm \(k\) med det andra provet
+$ 0,00219=0,00372e^{-8,0k}
+$ k=\frac{\ln\frac{0,00372}{0,00219}}{8,0}\approx0,06623
+# Räkna 20 timmar bakåt
+$ y(-20)=0,00372e^{20\cdot0,06623}\approx0,0140
+= Cirka 0,0140 mg/ml.
+## 4.564
+? Med vilken faktor ändras trycket på fyra veckor? Hur många sådana perioder är 24 veckor?
+# Trycket ändras med samma faktor under lika långa tider
+På fyra veckor multipliceras trycket med \(\frac{2,7}{2,9}\).
+24 veckor är sex sådana perioder.
+$ p=2,9\cdot\left(\frac{2,7}{2,9}\right)^6\approx1,9
+= Cirka 1,9 bar.
+## 4.565
+? Hur skrivs promille i decimalform? Vad är antalet atomer efter en halveringstid?
+?a Vilken differentialekvation beskriver sönderfallet?
+?b Hur stor andel finns kvar efter en halveringstid?
+a)
+# Ekvationen \(y'=ky\) har lösningen \(y=y(0)e^{kt}\)
+Talet 0,121 ‰ är 0,000121 i decimalform, så \(y'=-0,000121y\).
+$ y=5,41\cdot10^{16}\cdot e^{-0,000121t}
+# Sätt in \(t=2\,000\)
+$ y(2 000)=5,41\cdot10^{16}\cdot e^{-0,242}\approx4,2\cdot10^{16}
+= Cirka \(4,2\cdot10^{16}\) atomer.
+b)
+# Ekvationen \(y'=ky\) har lösningen \(y=y(0)e^{kt}\)
+Talet 0,121 ‰ är 0,000121 i decimalform.
+$ y=y(0)e^{-0,000121t}
+# Vid halvering är \(y=\frac{y(0)}{2}\)
+$ \frac12=e^{-0,000121t}
+$ t=\frac{\ln2}{0,000121}\approx5 730
+= Cirka 5 730 år.
+## 4.566
+? Vilken hastighet gör att accelerationen är 0? Vad är hastigheten i starten?
+# Dividera med massan
+$ v'=9,82-\frac{0,030}{0,060}v=9,82-0,50v
+# Vid gränshastigheten är accelerationen 0
+$ v=\frac{9,82}{0,50}=19,64
+# Skillnaden mot gränshastigheten avtar exponentiellt
+$ v(t)=19,64+Ce^{-0,50t}
+Stenen släpps, så \(v(0)=0\) och \(C=-19,64\).
+$ v(1,0)=19,64\left(1-e^{-0,50}\right)\approx7,7
+= Cirka 7,7 m/s.
+## 4.567
+? Vilka krafter verkar på hopparen? Vilken gränshastighet gäller i varje fas?
+?a Vilken hastighet har hopparen i början av fallet, och vilken gränshastighet närmar hen sig?
+?b Vilken blir den nya gränshastigheten med utfälld fallskärm?
+a)
+# Newtons andra lag: \(F_{\text{res}}=ma\)
+$ 75\cdot9,82-15v=75v'
+$ v'=9,82-0,20v
+# Vid gränshastigheten är accelerationen 0
+$ v=\frac{9,82}{0,20}=49,1
+# Skillnaden mot gränshastigheten avtar exponentiellt
+Starthastigheten är 0.
+$ v(t)=49,1\left(1-e^{-0,20t}\right)
+$ v(15)=49,1\left(1-e^{-3,0}\right)\approx47
+= Cirka 47 m/s.
+b)
+# Newtons andra lag: \(F_{\text{res}}=ma\)
+$ 75\cdot9,82-120v=75v'
+$ v'=9,82-1,6v
+# Vid gränshastigheten är accelerationen 0
+$ v=\frac{9,82}{1,6}\approx6,14
+# Skillnaden mot gränshastigheten avtar exponentiellt
+Låt \(t\) vara tiden efter att fallskärmen fälldes ut. Skillnaden är då \(46,7-6,14=40,56\).
+$ v(t)=6,14+40,56e^{-1,6t}
+$ v(5,0)=6,14+40,56e^{-8,0}\approx6,15
+= Cirka 6,2 m/s.
+## 4.568
+? Åt vilket håll är tyngdkraften och luftmotståndet riktade när pilen är på väg upp?
+?a Vad är hastigheten i vändpunkten?
+?b Hur får du höjden ur hastigheten? Vilka tidpunkter är gränser?
+a)
+# Newtons andra lag: \(F_{\text{res}}=ma\)
+Båda krafterna är riktade nedåt när pilen är på väg upp.
+$ -0,060\cdot9,82-0,0024v=0,060v'
+$ v'=-9,82-0,040v
+# Lös differentialekvationen
+Högerledet är 0 när \(v=-\frac{9,82}{0,040}=-245,5\).
+$ v(t)=-245,5+Ce^{-0,040t}
+Starthastigheten 49 m/s ger \(C=294,5\).
+# I vändpunkten är hastigheten 0
+$ e^{-0,040t}=\frac{245,5}{294,5}
+$ t=\frac{\ln\frac{294,5}{245,5}}{0,040}\approx4,55
+= Efter cirka 4,55 s.
+b)
+# Newtons andra lag: \(F_{\text{res}}=ma\)
+$ -0,060\cdot9,82-0,0024v=0,060v'
+$ v'=-9,82-0,040v
+Starthastigheten är 49 m/s, vilket ger lösningen \(v(t)=-245,5+294,5e^{-0,040t}\).
+# I vändpunkten är hastigheten 0
+$ t=\frac{\ln\frac{294,5}{245,5}}{0,040}\approx4,55
+# Höjden är integralen av hastigheten
+$ h=\int_0^{4,55}\left(-245,5+294,5e^{-0,040t}\right)dt
+$ h=-245,5\cdot4,55+\frac{294,5}{0,040}\left(1-e^{-0,040\cdot4,55}\right)\approx108
+Utan luftmotstånd hade pilen nått cirka 122 m.
+= Cirka 108 m.

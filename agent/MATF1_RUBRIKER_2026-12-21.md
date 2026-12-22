@@ -36,6 +36,7 @@ Från början saknade 1 185 av 1 784 facit rubriker.
 | Homogena differentialekvationer av andra ordningen (`homogena_andra`) | 35 | 2026-12-22 |
 | Inhomogena differentialekvationer av andra ordningen (`inhomogena_andra`) | 33 | 2026-12-22 |
 | Riktningsfält och Eulers metod (`riktningsfalt_euler`) | 33 | 2026-12-22 |
+| Förändringsmodeller (`forandringsmodeller`) | 71 | 2026-12-22 |
 
 ### Rond 1, 2026-12-22
 
@@ -131,6 +132,17 @@ Från början saknade 1 185 av 1 784 facit rubriker.
 - Kunskapsgymmet godtar nu Ccos3x+Dsin3x utan mellanslag.
 - 4.130, 4.170 och 4.167 hade ledtrådar som hörde till andra uppgifter. Alla ledtrådar är nu frågor.
 
+### Rond 12, 2026-12-22
+
+- Alla avsvalningskort räknar på temperaturskillnaden mot omgivningen: exponentiell modell eller samma faktor under lika långa tider.
+- Blandningsproblem skrivs som inflöde minus utflöde. Jämvikten är steget där derivatan är 0.
+- Fallrörelser börjar i Newtons andra lag. Ordet är gränshastighet i alla kort.
+- Dubbletter har fått nya sammanhang: algskörd (4.487), träföremål (4.488), läkemedel (4.491), näringssalter i en damm (4.18), koldioxid i ett klassrum (4.162), lodjur (4.308), te (4.310), limpa (4.505) och fallskärm (4.511).
+- 4.59 löses med en ansats i stället för med integrerande faktor, som inte ingår i kursen.
+- 4.96 rättas som ett tal och 13 kort visar nu vilken enhet svaret ska ha.
+- Derivator i frågetexterna skrivs med kursivt d (4.555, 4.560 och 4.562).
+- Ledtrådarna visade ofta hela modellen. De är nu frågor.
+
 ## Kvar att göra
 
-- 71 facit utan rubriker.
+- 0 facit utan rubriker.

@@ -20,7 +20,60 @@ FACIT = {
 }
 NYA = {
 }
+# Delkort vars texter inte är kopior av uppgiftstexten: id: (inledning, {etikett: fråga})
+DELAR = {
+    '4.487': (r"<p>Mängden alger i en damm betecknas med \(A(t)\) kg, där \(t\) är tiden i dygn. Från början finns det 60 kg alger.</p>",
+              {'a': r"Utan skörd gäller \(A'=0{,}05A\). Bestäm \(A(t)\).",
+               'b': r"Utan skörd gäller \(A'=0{,}05A\). Hur många kilogram alger finns efter 5 dygn enligt modellen?",
+               'c': r"När 5 kg alger skördas per dygn från början blir modellen \(A'=0{,}05A-5\). Hur många kilogram alger finns efter 5 dygn?"}),
+}
+
 TEXT = {
+    # Förändringsmodeller: dubbletter, sammanhang och enheter
+    '4.360': [("<p>En temperatur följer Newtons avsvalningslag \\(T'=-0{,}09(T-20)\\) och \\(T(0)=80\\).</p><p>Efter hur lång tid når temperaturen 45 grader?</p>",
+               "<p>Temperaturen \\(T\\) °C hos en kopp te följer \\(T'=-0{,}09(T-20)\\), där \\(t\\) är tiden i minuter och \\(T(0)=80\\).</p><p>Efter hur lång tid är temperaturen 45 °C?</p>")],
+    '4.92': [("<p>En mängd följer \\(y'=-0{,}2y\\). Hur stor andel återstår efter 5 tidsenheter?</p>",
+               "<p>Mängden läkemedel i en patients blod följer \\(y'=-0{,}2y\\), där \\(t\\) är tiden i timmar.</p><p>Hur stor andel av läkemedlet finns kvar efter 5 timmar?</p>")],
+    '4.93': [("<p>En radioaktiv mängd följer \\(N'=-0{,}035N\\). Bestäm halveringstiden.</p>",
+               "<p>Mängden av ett radioaktivt ämne följer \\(N'=-0{,}035N\\), där \\(t\\) är tiden i år. Bestäm halveringstiden.</p>")],
+    '4.96': [('<p>En temperaturmodell är \\(T(t)=20+60e^{-0{,}15t}\\). När är temperaturen 35 °C?</p>',
+               '<p>En kastrull med soppa ställs ut på balkongen. Efter \\(t\\) minuter är soppans temperatur \\(T(t)=5+75e^{-0{,}15t}\\) °C.</p><p>Efter hur lång tid är temperaturen 20 °C?</p>')],
+    '4.488': [('<p>I 1,00 g kol i levande materia finns i genomsnitt \\(6{,}50\\cdot10^{10}\\) kol-14-atomer. Efter organismens död antas antalet avta proportionellt mot det antal som finns kvar. Halveringstiden är 5700 år.</p><p>I ett ben mäts \\(1{,}80\\cdot10^{10}\\) kol-14-atomer per gram kol.</p><ol type="a"><li>Bestäm benets ålder enligt modellen.</li><li>Mätvärdet har felmarginalen \\(\\pm10\\%\\). Bestäm ett intervall för benets möjliga ålder och förklara varför man inte kan ta \\(\\pm10\\%\\) av åldern i a).</li></ol>',
+               '<p>I 1,00 g kol i levande materia finns i genomsnitt \\(6{,}50\\cdot10^{10}\\) kol-14-atomer. När organismen har dött avtar antalet med en hastighet som är proportionell mot antalet atomer som finns kvar. Halveringstiden är 5\u202f700 år.</p><p>I ett träföremål mäts \\(3{,}90\\cdot10^{10}\\) kol-14-atomer per gram kol.</p><ol type="a"><li>Bestäm föremålets ålder enligt modellen.</li><li>Mätvärdet har felmarginalen \\(\\pm5\\,\\%\\). Bestäm ett intervall för föremålets möjliga ålder och förklara varför man inte kan ta \\(\\pm5\\,\\%\\) av åldern i a).</li></ol>')],
+    '4.18': [('<p>En tank innehåller 200 liter saltlösning med 1000 g salt. Lösning med salthalten 2,0 g/liter rinner in med 6,0 l/min, och väl blandad lösning rinner ut med samma flöde.</p><ol type="a"><li>Ställ upp en differentialekvation för saltmängden \\(y(t)\\) i gram.</li><li>Bestäm saltmängden efter 15 minuter.</li></ol>',
+               '<p>En damm innehåller 200 m³ vatten med 1\u202f000 g näringssalter. Vatten med halten 2,0 g/m³ rinner in med 6,0 m³ per dygn. Väl blandat vatten rinner ut med samma flöde.</p><ol type="a"><li>Ställ upp en differentialekvation för mängden näringssalter \\(y(t)\\) i gram.</li><li>Bestäm mängden näringssalter efter 15 dygn.</li></ol>')],
+    '4.116': [('<p>Ett föremål svalnar enligt \\(T(t)=20+Ce^{-kt}\\). Vid \\(t=0\\) är temperaturen 80 °C och efter 10 min är den 50 °C. Bestäm \\(C\\) och \\(k\\).</p>',
+               '<p>En gryta med soppa svalnar enligt \\(T(t)=22+Ce^{-kt}\\), där \\(T\\) är temperaturen i °C efter \\(t\\) minuter. När \\(t=0\\) är temperaturen 70 °C och efter 10 minuter är den 40 °C.</p><p>Bestäm \\(C\\) och \\(k\\).</p>')],
+    '4.162': [('<p>En tank innehåller 200 L vätska. Saltlösning med koncentrationen 0,05 kg/L rinner in med 4 L/min och lika mycket väl blandad vätska rinner ut.</p><p>Låt \\(M(t)\\) vara mängden salt i kg. Skriv differentialekvationen för \\(M\\).</p>',
+               '<p>Ett klassrum har volymen 200 m³. Utomhusluft med 0,80 g koldioxid per m³ strömmar in med 10 m³/min och lika mycket väl blandad luft strömmar ut.</p><p>Låt \\(M(t)\\) vara mängden koldioxid i rummet i gram. Skriv en differentialekvation för \\(M\\) när rummet är tomt på människor.</p>')],
+    '4.164': [("<p>En medicinmängd modelleras av</p><p>\\[M'=12-0{,}15M.\\]</p><p>Bestäm den jämviktsmängden medicin.</p>",
+               "<p>Mängden medicin \\(M\\) mg i kroppen modelleras av</p><p>\\[M'=12-0{,}15M.\\]</p><p>Bestäm jämviktsmängden.</p>")],
+    '4.176': [('<p>En medicinmängd \\(M(t)\\) i mg modelleras av</p><p>\\[M\'=18-0{,}3M,\\qquad M(0)=0.\\]</p><ol type="a"><li>Bestäm \\(M(t)\\).</li><li>När når mängden 45 mg?</li></ol>',
+               '<p>Mängden medicin \\(M(t)\\) mg i kroppen modelleras av</p><p>\\[M\'=18-0{,}3M,\\qquad M(0)=0,\\]</p><p>där \\(t\\) är tiden i timmar.</p><ol type="a"><li>Bestäm \\(M(t)\\).</li><li>När når mängden 45 mg?</li></ol>')],
+    '4.308': [("<p>En population modelleras av \\(P'=kP\\) och fördubblas på 6 år.</p><p>Bestäm konstanten \\(k\\).</p>",
+               "<p>Antalet lodjur i ett område följer \\(P'=kP\\) och tredubblas på 9 år.</p><p>Bestäm konstanten \\(k\\).</p>")],
+    '4.310': [("<p>En kropp svalnar enligt \\(T'=-k(T-20)\\). Temperaturen är 80 °C vid start och 50 °C efter 10 min.</p><p>Bestäm \\(k\\) exakt.</p>",
+               "<p>En kopp te svalnar enligt \\(T'=-k(T-18)\\). Temperaturen är 90 °C från början och 42 °C efter 15 minuter.</p><p>Bestäm \\(k\\) exakt.</p>")],
+    '4.491': [('<p>Efter en arbetsplatsolycka tas ett blodprov 20 timmar senare. Koncentrationen av ett ämne är då 0,00372 mg/ml. Efter ytterligare 8,0 timmar är koncentrationen 0,00219 mg/ml.</p><p>Antag att koncentrationens förändringshastighet är proportionell mot den aktuella koncentrationen. Bestäm enligt modellen koncentrationen vid olyckstillfället och avgör om den översteg 0,017 mg/ml.</p>',
+               '<p>En patient får en dos av ett läkemedel. Efter 3,0 timmar är koncentrationen i blodet 4,8 mg/l. Efter ytterligare 5,0 timmar är den 2,9 mg/l.</p><p>Antag att koncentrationen avtar med en hastighet som är proportionell mot koncentrationen. Vilken koncentration hade läkemedlet direkt efter dosen enligt modellen?</p>')],
+    '4.502': [("<p>I modellen \\(T'=-0{,}08(T-18)\\), vilken temperatur är jämviktstemperaturen?</p>",
+               "<p>Bestäm jämviktstemperaturen i modellen \\(T'=-0{,}08(T-18)\\).</p>")],
+    '4.505': [('<p>Ett föremål följer \\(T=20+60e^{-0{,}10t}\\). Efter hur lång tid är temperaturen 50 °C?</p>',
+               '<p>En limpa tas ut ur ugnen. Efter \\(t\\) minuter är dess temperatur \\(T=22+150e^{-0{,}05t}\\) °C.</p><p>Efter hur lång tid är temperaturen 40 °C?</p>')],
+    '4.507': [('<p>En termometer har temperaturen 80 °C i ett rum med 20 °C. Efter lång tid, vilket värde närmar sig temperaturen enligt Newtons avsvalningslag?</p>',
+               '<p>En termometer som visar 80 °C läggs i ett rum som är 20 °C. Vilket värde närmar sig temperaturen efter lång tid enligt Newtons avsvalningslag?</p>')],
+    '4.510': [("<p>En fallmodell är \\(v'=9{,}82-0{,}50v\\). Bestäm terminalhastigheten.</p>",
+               "<p>En fallmodell är \\(v'=9{,}82-0{,}50v\\), där hastigheten mäts i m/s. Bestäm gränshastigheten.</p>")],
+    '4.511': [("<p>En fallmodell är \\(v'=9{,}82-0{,}20v\\). Bestäm terminalhastigheten.</p>",
+               "<p>En fallskärmshoppare faller enligt modellen \\(v'=9{,}82-cv\\), där hastigheten mäts i m/s. Gränshastigheten är 40 m/s. Bestäm \\(c\\).</p>")],
+    '4.512': [("<p>En sten med massan 0,060 kg faller nedåt. Luftmotståndet modelleras som \\(0{,}030v\\) N uppåt. Vilken koefficient framför \\(v\\) får differentialekvationen \\(v'=9{,}82-cv\\)?</p>",
+               "<p>En boll med massan 0,40 kg faller nedåt. Luftmotståndet modelleras som \\(0{,}10v\\) N uppåt. Vilken koefficient \\(c\\) får differentialekvationen \\(v'=9{,}82-cv\\)?</p>")],
+    '4.487': [('<p>Antalet mördarsniglar \\(M(t)\\) i en trädgård modelleras först av</p><p>\\[M\'=0{,}03M,\\qquad M(0)=175.\\]</p><ol type="a"><li>Bestäm \\(M(t)\\).</li><li>Bestäm antalet sniglar efter 5 dygn.</li></ol><p>Anta i stället att ägaren tar bort 24 sniglar per dygn från början. Modellen blir då</p><p>\\[M\'=0{,}03M-24,\\qquad M(0)=175.\\]</p><ol type="a" start="3"><li>Bestäm antalet sniglar efter 5 dygn enligt den nya modellen.</li></ol>',
+               '<p>Mängden alger i en damm betecknas med \\(A(t)\\) kg, där \\(t\\) är tiden i dygn. Från början finns det 60 kg alger.</p><p>Utan skörd gäller</p><p>\\[A\'=0{,}05A.\\]</p><ol type="a"><li>Bestäm \\(A(t)\\).</li><li>Hur många kilogram alger finns efter 5 dygn?</li></ol><p>Anta i stället att 5 kg alger skördas per dygn från början. Modellen blir då</p><p>\\[A\'=0{,}05A-5.\\]</p><ol type="a" start="3"><li>Hur många kilogram alger finns efter 5 dygn enligt den nya modellen?</li></ol>')],
+    '4.11': [('Beräkna ungefär hur gammalt provet är.', 'Hur gammalt är provet?')],
+    '4.555': [('\\dfrac{\\mathrm{d}M}{\\mathrm{d}t}', '\\dfrac{dM}{dt}')],
+    '4.562': [('\\dfrac{\\mathrm{d}y}{\\mathrm{d}t}', '\\dfrac{dy}{dt}')],
+    '4.560': [('\\dfrac{\\mathrm{d}p}{\\mathrm{d}x}', '\\dfrac{dp}{dx}')],
     # Andra ordningen och Euler: dubbletter
     '4.05': [("<p>Differentialekvationen \\(y''+8y'-9y=0\\) har många lösningar. Bestäm en lösning som inte är identiskt noll.</p>",
                "<p>Vilken av funktionerna är en lösning till differentialekvationen \\(y''+8y'-9y=0\\)?</p>")],
@@ -334,6 +387,14 @@ def main():
         for a, b in byten:
             assert a in q['spelIntro'] or b in q['spelIntro'], uid
             q['spelIntro'] = q['spelIntro'].replace(a, b)
+        k.byt(q)
+    for uid, (intro, fragor) in DELAR.items():
+        q = k.kopia(uid)
+        q['spelIntro'] = intro
+        assert [d['etikett'] for d in q['spelDelar']] == list(fragor), uid
+        for d in q['spelDelar']:
+            d['fraga'] = fragor[d['etikett']]
+            d['t'] = intro + '<p>' + d['fraga'] + '</p>'
         k.byt(q)
     # Delkorten och deras inledning ska ha samma figur som uppgiften
     svg = re.compile(r'<svg.*?</svg>', re.S)
