@@ -3143,3 +3143,13 @@ test('fas 4: ingen ledtråd i Ma2 delas av fler än två uppgifter', () => {
   const fler = [...m.values()].filter((v) => v.length > 2);
   assert.deepEqual(fler, []);
 });
+
+test('fas 4: varje uppgift i Ma2 har en egen ledtråd (utom dubbletten 2.38/2.251)', () => {
+  const m = new Map();
+  for (const q of bank) {
+    if (q.historisk) continue;
+    const l = (q.ledtrad || '').replace(/<[^>]+>/g, '').trim();
+    m.set(l, (m.get(l) || []).concat(q.id));
+  }
+  assert.deepEqual([...m.values()].filter((v) => v.length > 1), [['2.38', '2.251']]);
+});

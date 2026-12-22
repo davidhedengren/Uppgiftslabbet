@@ -4306,4 +4306,16 @@ ledtråd.
 
 Kontroller: KG 0 fel, Ma2-sviten oförändrad, validatorn 163.
 
-Nästa: paren med samma ledtråd (52). Öppna beslut: dubbletterna 2.38/2.251 och 2.475/2.722 i `rotekvationer`.
+Nästa: paren med samma ledtråd, se nedan.
+
+## Fas 4: egna ledtrådar, runda 4 (par)
+
+I 51 par delade två uppgifter samma ledtråd. Den ena uppgiften i varje par har fått en egen ledtråd, och 3.129 har också fått en
+ny, eftersom ”Använd Pythagoras sats.” var för tunn. Det blir 52 ledtrådar. Nu har varje uppgift i Ma2 en egen ledtråd. Det enda
+undantaget är 2.38/2.251, som är samma uppgift och väntar på användarens beslut. Ett test kontrollerar detta.
+
+Sammanlagt i fas 4 (runda 1–4): 185 nya ledtrådar och 45 delkort med egen ledtråd.
+
+Kontroller: KG 0 fel, Ma2-sviten oförändrad, validatorn 163.
+
+Nästa: Ma2 är klar i fas 4 och 5. Öppna beslut: dubbletterna 2.38/2.251 och 2.475/2.722 i `rotekvationer`.
