@@ -2611,4 +2611,20 @@ Uppgiftstexterna och svaren är oförändrade. I 2.496 visar dumpskriptet texten
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `exponentialgraf` 2.1195–2.1228.
+Nästa: `exponentialgraf` 2.1195–2.1228, se nedan.
+
+## `exponentialgraf`, tredje delen: 2.1195–2.1228
+
+Den här delen omfattar 14 uppgifter (`tools/bygg-fas5-ma2-exponentialgraf-c-2026-12-22.py`).
+
+Vad som ändrades:
+- Rubriker utan matematik, ⇒, \quad och gathered-block med flera räkningar är ersatta av en räkning per rad.
+- Rubrikerna säger nu vad som prövas, till exempel ”Pröva \(x=12\): Elsa har fortfarande mer” och \(f(10)\lt10\,000\lt f(11)\).
+- 2.1228 har ”Cirka” i svaret.
+- Ledtrådarna i 2.1195, 2.1197 och 2.1227 har fått matematikläge, och i 2.1203 och 2.1224 är ”ungefär” borta.
+
+Uppgiftstexterna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `exponentialgraf` 2.1914–2.1932.

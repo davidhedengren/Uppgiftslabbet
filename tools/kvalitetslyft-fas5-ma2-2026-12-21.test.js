@@ -1680,3 +1680,13 @@ test('exponentialgraf (2.493–2.784): avläsning och samband i rubrikerna, lg i
   }
   assert.match(id('2.751').s, /Lös \\\(6\^x=12\\\) med lg/);
 });
+
+test('exponentialgraf (2.1195–2.1228): en räkning per rad i stället för gathered, rubriker som säger vad som prövas', () => {
+  for (const x of ['2.1195', '2.1197', '2.1201', '2.1202', '2.1203', '2.1204', '2.1205', '2.1206', '2.1223', '2.1224',
+    '2.1225', '2.1226', '2.1227', '2.1228']) {
+    const q = id(x);
+    assert.equal(q.omr, 'exponentialgraf', x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s + q.ledtrad, /\\Rightarrow|gathered|aligned|\\q?quad|[Aa]lltså|[Uu]ngefär|>Kontrollera ett värde till</, x);
+  }
+});
