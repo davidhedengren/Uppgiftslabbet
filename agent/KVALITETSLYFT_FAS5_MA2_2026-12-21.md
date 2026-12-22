@@ -1380,4 +1380,27 @@ Kontroller:
   `ma2-pq-runda3-2026-11-04`; där finns rubrikerna ”Pq-formeln”, ”Sätt in p och q” och ”Bryt ut den gemensamma
   faktorn” kvar.
 
-Nästa: `mer_om_andragradsekvationer` 2.1036–2.1048.
+Nästa: `mer_om_andragradsekvationer` 2.1036–2.1048, se nedan.
+
+## `mer_om_andragradsekvationer`, tredje delen: 2.1036–2.1048
+
+Byggskript: `tools/bygg-fas5-ma2-mer-andragrad-c-2026-12-22.py`. Alla 13 uppgifter är omskrivna, och svaren är
+omräknade och oförändrade.
+
+Vad som var fel:
+- Sju facit var formelrader utan rubriker.
+- Fyra facit hade ett eller två steg med ⇒.
+
+Vad som ändrades:
+- Varje steg har en rubrik som säger vad som görs.
+- Antalet lösningar avgörs av talet under rottecknet eller av skärningarna i figuren.
+- 2.1038 och 2.1039 får en algebraisk kontroll av det som läses av i grafen.
+- Ledtråden i 2.1039 skriver nu \(x\) i matematikläge.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (13 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel.
+
+Nästa: `mer_om_andragradsekvationer` 2.1518–2.1549.

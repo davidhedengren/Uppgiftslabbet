@@ -961,3 +961,16 @@ test('mer_om_andragradsekvationer (2.487–6.20): varje del har egna steg med ru
   }
   assert.match(id('2.630').spelDelar[0].s, /x\^2-\(6\+k\)x\+9=0/);
 });
+
+test('mer_om_andragradsekvationer (2.1036–2.1048): rubrik på varje steg, grafavläsning kontrolleras algebraiskt', () => {
+  for (let n = 1036; n <= 1048; n++) {
+    const x = '2.' + n, q = id(x);
+    assert.equal(q.omr, 'mer_om_andragradsekvationer', x);
+    const steg = q.s.split('<li>').length - 1;
+    assert.ok(steg >= 2, x);
+    assert.equal((q.s.match(/facit-rubrik/g) || []).length, steg, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\quad|aligned/, x);
+  }
+  assert.match(id('2.1038').s, /2\\pm\\sqrt5/);
+  assert.match(id('2.1039').s, /x\(x-4\)=0/);
+});
