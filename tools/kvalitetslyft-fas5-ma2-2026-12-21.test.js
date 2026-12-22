@@ -1818,3 +1818,17 @@ test('logaritmlagar (2.26–2.529): lagen namngiven i rubriken, pq-formeln i 2.2
   assert.doesNotMatch(id('2.67').s, />et är 2/);
   assert.doesNotMatch(id('2.468').t, /Endast svar/);
 });
+
+test('logaritmlagar (2.616–2.641): definitionsvillkor och lag i rubrikerna, pq-formeln för alla andragradsekvationer', () => {
+  for (const x of ['2.616', '2.617', '2.621', '2.626', '2.632', '2.633', '2.634', '2.635', '2.636', '2.637', '2.638', '2.639',
+    '2.640', '2.641']) {
+    const q = id(x);
+    assert.equal(q.omr, 'logaritmlagar', x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\iff|\\q?quad|[Aa]lltså|[Uu]ngefär|<strong>Idé/, x);
+  }
+  for (const x of ['2.634', '2.637', '2.638', '2.639', '2.640']) assert.match(id(x).s, /pq-formeln/, x);
+  assert.doesNotMatch(id('2.640').s, /\(x-4\)\(x\+3\)/);
+  for (const x of ['2.638', '2.639']) assert.doesNotMatch(id(x).t, /\\\[/, x);
+});

@@ -2818,4 +2818,25 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `logaritmlagar` 2.616–2.649.
+Nästa: `logaritmlagar` 2.616–2.649, se nedan.
+
+## `logaritmlagar`, andra delen: 2.616–2.641
+
+Den här delen omfattar 14 svåra uppgifter på nivå 3–5 (`tools/bygg-fas5-ma2-logaritmlagar-b-2026-12-22.py`).
+
+Före ändringen hade facit:
+- löptext utan rubriker och en ”Idé” i fetstil
+- ⇔ i långa rader och ”alltså”
+- tre olika sätt att lösa andragradsekvationer: faktorisering i 2.640, en kvadrat i 2.634 och kvadratkomplettering i 2.637
+
+Nu gäller:
+- Alla andragradsekvationer löses med pq-formeln.
+- Varje facit har numrerade steg. Rubriken namnger lagen eller villkoret, till exempel ”Definitionsvillkor: \(x\gt3\)” och ”Ett tal med \(n\) siffror: \(n-1\le\lg N\lt n\)”.
+- Uppgifterna med flera delar utan delkort (2.616, 2.617, 2.621, 2.626) har delade facit.
+- I 2.638 och 2.639 stod ekvationen i uppgiftstexten som en fristående formel som blev för bred på mobil. Den står nu i löptext.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `logaritmlagar` 2.642–2.698 och 6.06.
