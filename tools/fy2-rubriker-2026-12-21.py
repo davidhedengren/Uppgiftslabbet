@@ -9,7 +9,7 @@ import importlib.util
 import os
 import re
 import sys
-from math import atan, cos, floor, log10, pi, sin, sqrt
+from math import asin, atan, cos, floor, log10, pi, sin, sqrt
 HÄR = os.path.dirname(os.path.abspath(__file__))
 spec = importlib.util.spec_from_file_location('ma3rubriker', os.path.join(HÄR, 'ma3-rubriker-2026-12-21.py'))
 ma3 = importlib.util.module_from_spec(spec)
@@ -64,6 +64,23 @@ TEXT = {
     # Ordningen heter n i formelsamlingen och i de andra korten.
     '4.23': [('600 linjer per mm', '500 linjer per mm'), ('>m = 0<', '>n = 0<'), ('>m<', '>n<')],
     '4.320': [(r'ordningen \(m\)', r'ordningen \(n\)'), ('>m = 0<', '>n = 0<'), ('>m<', '>n<')],
+    # Brytningsindex för vatten och is står i kgInstruktion, inte i frågan.
+    **{i: [('<p>Vatten har brytningsindex 1,33.</p>', '')] for i in ('4.368', '4.389')},
+    '4.369': [('i vatten (brytningsindex 1,33)', 'i vatten'), ('på 3,34 ns', 'på 3,33 ns')],
+    '4.394': [('is (brytningsindex 1,309)', 'is'), ('på vattnet (1,333)', 'på vattnet')],
+    '4.410': [('vatten (brytningsindex 1,33)', 'vatten'), ('matolja (1,47)', 'matolja med brytningsindex 1,47')],
+    '4.441': [('i vatten (brytningsindex 1,33)', 'i vatten')],
+    '4.344': [('brytningsindex 1,5.', 'brytningsindex 1,7.'), ('= 1,5<', '= 1,7<')],
+    '4.347': [('brytningsindex 1,50', 'brytningsindex 1,70')],
+    # Rött och blått var omkastade: blått ljus bryts mest i både diamant och glas.
+    '4.415': [('rött ljus 2,444 i diamant och 1,531 i glas, och för blått ljus 2,410 i diamant och 1,520 i glas',
+               'rött ljus 2,410 i diamant och 1,520 i glas, och för blått ljus 2,444 i diamant och 1,531 i glas')],
+    '4.339': [('500 nm', '470 nm')],
+    '4.340': [(r'3{,}10\,', r'1{,}80\,')],
+    '4.75': [('3,1 eV', '2,6 eV')],
+    '4.360': [('Utträdesarbetet är 1,89 eV', 'Utträdesarbetet är 1,895 eV')],
+    '4.488': [('helt. Hur många fotoner krävs med</p>', 'helt.</p>'), ('<li>infrarött', '<li>Hur många fotoner krävs med infrarött'),
+              ('<li>blått', '<li>Hur många fotoner krävs med blått')],
     '3.443': [('jordmagnetfältet 50 µT', 'jordmagnetfältet 54 µT'), ('vektor B, 50 mikrotesla', 'vektor B, 54 mikrotesla'), ('B = 50 µT', 'B = 54 µT')],
     '3.438': [('En 0,50 m lång stav rör sig med farten 4,0 m/s', 'En 0,35 m lång stav rör sig med farten 6,0 m/s')],
     '3.533': [('utvecklas sammanlagt', 'utvecklas totalt')],
@@ -88,6 +105,7 @@ VARDEN = {
 
 
 # id: [antal värdesiffror, svar a, svar b …]
+HC = 6.626e-34 * 2.998e8 / 1.602e-19 * 1e9  # eV·nm
 NYA_SVAR = {
     '2.507': [2, 2 * pi / 12, 11.52, 0.007056, 0.035 * sin(3.6), 0.42 * cos(3.6)],
     '2.508': [3, 9.5 / (2 * pi), 0.16245, 0.16245 - 22.5625 * 0.07**2 / 2, 10.83],
@@ -110,6 +128,11 @@ NYA_SVAR = {
     '3.304': [3, 1e3 * 4e-7 * pi * 500 * 0.75 / 0.40],
     '4.61': [3, 2.0],
     '4.334': [3, 2.998e8 / 4.00e7],
+    '4.344': [3, asin(sin(30 * pi / 180) / 1.7) * 180 / pi],
+    '4.347': [3, asin(1 / 1.70) * 180 / pi],
+    '4.339': [3, HC / 470],
+    '4.340': [3, HC / 1.80],
+    '4.75': [3, HC / 2.6],
     '3.443': [3, 54 * cos(70 * pi / 180)],
     '3.538': [2, atan(44 / 16) * 180 / pi],
     '2.45': [2, 0.64 * 7200**2 / 1.5**2 / 1000],

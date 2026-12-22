@@ -1,0 +1,716 @@
+## 4.10
+? Var går normalen, och vilken vinkel har den infallande strålen mot den? Vilket samband ger brytningsvinkeln?
+# Brytningslagen: \(n_1\sin\alpha_1=n_2\sin\alpha_2\), lös ut \(\sin\alpha_2\)
+Luft har brytningsindex 1,00.
+$ \sin\alpha_2=\frac{1,00\cdot\sin30^\circ}{1,50}\approx0,3333
+$ \alpha_2\approx19,5^\circ
+= Brytningsvinkeln är 19,5°. Strålen bryts mot normalen.
+## 4.11
+? Vad händer med brytningsvinkeln när infallsvinkeln är precis gränsvinkeln?
+?a Hur stor är brytningsvinkeln när infallsvinkeln är precis gränsvinkeln?
+?b Hur stor är gränsvinkeln? Är infallsvinkeln större eller mindre?
+# Vid gränsvinkeln är brytningsvinkeln 90°: \(n_1\sin\alpha_g=n_2\sin90^\circ\)
+$ \sin\alpha_g=\frac{1,00}{1,52}\approx0,6579
+$ \alpha_g\approx41,1^\circ
+a)
+= Gränsvinkeln är 41,1°.
+b)
+# Jämför infallsvinkeln med gränsvinkeln
+Infallsvinkeln 50° är större än 41,1°. Då kan ljuset inte brytas ut i luften.
+= Allt ljus reflekteras tillbaka in i glaset. Det sker totalreflektion.
+## 4.12
+? Vilken infallsvinkel i luften har ljuset som kommer längs horisonten? Hur stor blir brytningsvinkeln i vattnet?
+# Brytningslagen: \(n_1\sin\alpha_1=n_2\sin\alpha_2\)
+Ljuset vid fläckens kant kommer längs horisonten och har infallsvinkeln 90° i luften.
+$ 1,00\cdot\sin90^\circ=1,33\cdot\sin\alpha_2
+$ \sin\alpha_2=\frac{1,00}{1,33}\approx0,7519
+$ \alpha_2\approx48,75^\circ
+# Fläckens bredd
+Fläcken når lika långt åt alla håll från lodlinjen.
+$ 2\cdot48,75^\circ=97,5^\circ
+# Utanför fläcken sker totalreflektion
+Där har ljuset från bottnen större infallsvinkel än 48,75° mot ytan. Allt ljus reflekteras ned till dykaren.
+= Fläcken är 97,5° bred. Utanför den totalreflekteras ljus från bottnen, så dykaren ser bottnens spegelbild.
+## 4.25
+? Hur stor är brytningsvinkeln när infallsvinkeln är precis gränsvinkeln?
+# Vid gränsvinkeln är brytningsvinkeln 90°: \(n_1\sin\alpha_g=n_2\sin90^\circ\)
+$ \sin\alpha_g=\frac{1,46}{1,48}\approx0,98649
+$ \alpha_g\approx80,6^\circ
+# Totalreflektion kräver lägre brytningsindex på andra sidan
+Då bryts ljuset från normalen, och brytningsvinkeln når 90° före infallsvinkeln. Om manteln hade högre brytningsindex skulle ljuset alltid brytas ut i den.
+= Infallsvinkeln måste vara minst 80,6°. Manteln måste ha lägre brytningsindex, för annars kan ljuset inte totalreflekteras.
+## 4.55
+? Vilket brytningsindex hör till varje vinkel? Vilket samband ger brytningsvinkeln?
+# Brytningslagen: \(n_1\sin\alpha_1=n_2\sin\alpha_2\), lös ut \(\sin\alpha_2\)
+$ \sin\alpha_2=\frac{1,33\cdot\sin25^\circ}{1,00}\approx0,5621
+$ \alpha_2\approx34^\circ
+= Brytningsvinkeln är 34°. Strålen bryts från normalen.
+## 4.301
+? Vilket brytningsindex hör till varje vinkel? Åt vilket håll bryts strålen?
+# Brytningslagen: \(n_1\sin\alpha_1=n_2\sin\alpha_2\), lös ut \(\sin\alpha_2\)
+$ \sin\alpha_2=\frac{1,00\cdot\sin40^\circ}{1,33}\approx0,4833
+$ \alpha_2\approx28,9^\circ
+= Brytningsvinkeln är 28,9°.
+## 4.302
+? Vilket brytningsindex hör till varje vinkel? Åt vilket håll bryts strålen?
+# Brytningslagen: \(n_1\sin\alpha_1=n_2\sin\alpha_2\), lös ut \(\sin\alpha_2\)
+$ \sin\alpha_2=\frac{1,33\cdot\sin30^\circ}{1,00}=0,665
+$ \alpha_2\approx41,7^\circ
+= Brytningsvinkeln är 41,7°.
+## 4.303
+? Hur stor är brytningsvinkeln när infallsvinkeln är precis gränsvinkeln?
+# Vid gränsvinkeln är brytningsvinkeln 90°: \(n_1\sin\alpha_g=n_2\sin90^\circ\)
+$ \sin\alpha_g=\frac{1,00}{1,50}\approx0,6667
+$ \alpha_g\approx41,8^\circ
+= Gränsvinkeln är 41,8°.
+## 4.304
+? Vilket brytningsindex har luft? Vilken storhet är okänd?
+# Brytningslagen: \(n_1\sin\alpha_1=n_2\sin\alpha_2\), lös ut \(n_2\)
+$ n_2=\frac{1,00\cdot\sin45^\circ}{\sin28^\circ}\approx1,51
+= Materialets brytningsindex är 1,51.
+## 4.306
+? Vilket brytningsindex hör till varje vinkel? Åt vilket håll bryts strålen?
+# Brytningslagen: \(n_1\sin\alpha_1=n_2\sin\alpha_2\), lös ut \(\sin\alpha_2\)
+$ \sin\alpha_2=\frac{1,50\cdot\sin35^\circ}{1,33}\approx0,6469
+$ \alpha_2\approx40,3^\circ
+= Brytningsvinkeln i vattnet är 40,3°.
+## 4.307
+? Hur stor är brytningsvinkeln vid gränsvinkeln? Vad händer om infallsvinkeln blir ännu större?
+# Vid gränsvinkeln är brytningsvinkeln 90°
+Om infallsvinkeln är ännu större kan strålen inte brytas ut i luften. Allt ljus reflekteras.
+= Totalreflektion sker.
+## 4.344
+? Vilket brytningsindex hör till varje vinkel? Åt vilket håll bryts strålen?
+# Brytningslagen: \(n_1\sin\alpha_1=n_2\sin\alpha_2\), lös ut \(\sin\alpha_2\)
+$ \sin\alpha_2=\frac{1,0\cdot\sin30^\circ}{1,7}\approx0,2941
+$ \alpha_2\approx17,1^\circ
+= Brytningsvinkeln är 17,1°.
+## 4.345
+? Vilket brytningsindex hör till varje vinkel? Åt vilket håll bryts strålen?
+# Brytningslagen: \(n_1\sin\alpha_1=n_2\sin\alpha_2\), lös ut \(\sin\alpha_2\)
+$ \sin\alpha_2=\frac{1,33\cdot\sin35^\circ}{1,0}\approx0,7629
+$ \alpha_2\approx49,7^\circ
+= Brytningsvinkeln är 49,7°.
+## 4.346
+? Vilket brytningsindex hör till varje vinkel? Åt vilket håll bryts strålen?
+# Brytningslagen: \(n_1\sin\alpha_1=n_2\sin\alpha_2\), lös ut \(\sin\alpha_2\)
+$ \sin\alpha_2=\frac{1,0\cdot\sin50^\circ}{1,33}\approx0,5760
+$ \alpha_2\approx35,2^\circ
+= Brytningsvinkeln är 35,2°.
+## 4.347
+? Hur stor är brytningsvinkeln när infallsvinkeln är precis gränsvinkeln?
+# Vid gränsvinkeln är brytningsvinkeln 90°: \(n_1\sin\alpha_g=n_2\sin90^\circ\)
+$ \sin\alpha_g=\frac{1,00}{1,70}\approx0,5882
+$ \alpha_g\approx36,0^\circ
+= Gränsvinkeln är 36,0°.
+## 4.348
+? Hur stor är brytningsvinkeln när infallsvinkeln är precis gränsvinkeln?
+# Vid gränsvinkeln är brytningsvinkeln 90°: \(n_1\sin\alpha_g=n_2\sin90^\circ\)
+$ \sin\alpha_g=\frac{1,00}{1,33}\approx0,7519
+$ \alpha_g\approx48,8^\circ
+= Gränsvinkeln är 48,8°.
+## GY25-FY2-TEK-02
+? Rita normalen där ljuset träffar kärnans kant i böjen. Vad händer med infallsvinkeln?
+# I en rak fiber sker totalreflektion
+Ljuset träffar gränsen mellan kärna och mantel med en infallsvinkel som är större än gränsvinkeln. Allt ljus stannar i kärnan.
+# I en skarp böj blir infallsvinkeln mindre
+Gränsytan svänger, och en del strålar träffar den med mindre infallsvinkel än gränsvinkeln. Då bryts en del av ljuset ut i manteln.
+# Två sätt att minska förlusten
+Med en större böjradie ändras infallsvinkeln mindre. Med större skillnad i brytningsindex mellan kärna och mantel blir gränsvinkeln mindre, så att fler strålar totalreflekteras.
+= I böjen blir infallsvinkeln för liten för totalreflektion, och ljus läcker ut. Det hjälper att böja fibern mindre skarpt eller välja en fiber med större skillnad i brytningsindex.
+## 4.368
+? Hur fort går ljuset i glaset? Hur fort går det i vatten?
+?a Vad säger brytningsindexet om ljusets fart i glaset?
+?b Hur lång tid har ljuset på sig? Hur fort går det i vatten?
+# Ljusets fart i glaset: \(n=\dfrac{c}{v}\), lös ut \(v\)
+$ v=\frac{3,00\cdot10^8}{1,47}\approx2,041\cdot10^8~m/s
+# Tiden genom glaset: \(s=vt\), lös ut \(t\)
+$ t=\frac{3,0\cdot10^{-3}}{2,041\cdot10^8}\approx1,47\cdot10^{-11}~s
+a)
+= Ljuset behöver 14,7 ps.
+b)
+# Ljusets fart i vatten: \(n=\dfrac{c}{v}\), lös ut \(v\)
+$ v=\frac{3,00\cdot10^8}{1,33}\approx2,256\cdot10^8~m/s
+# Sträckan i vatten: \(s=vt\)
+$ s=2,256\cdot10^8\cdot1,47\cdot10^{-11}\approx3,3\cdot10^{-3}~m
+= Ljuset skulle gå 3,3 mm.
+## 4.369
+? Vad säger brytningsindexet om hur långt ljuset hinner på en viss tid?
+?a Vilken fart har ljuset i vakuum?
+?b Hur många gånger långsammare går ljuset i vatten än i vakuum?
+?c Hur många gånger långsammare går ljuset i diamant än i vakuum?
+a)
+# Tiden: \(s=ct\), lös ut \(t\)
+$ t=\frac{1,00}{3,00\cdot10^8}\approx3,33\cdot10^{-9}~s
+= Tiden är 3,33 ns.
+b)
+# Ljusets fart i vatten: \(n=\dfrac{c}{v}\)
+Farten är 1,33 gånger mindre än i vakuum. Då blir även sträckan 1,33 gånger kortare.
+$ s=\frac{1,00}{1,33}\approx0,752~m
+= Ljuset hinner 0,752 m i vatten.
+c)
+# Ljusets fart i diamant: \(n=\dfrac{c}{v}\)
+Farten är 2,42 gånger mindre än i vakuum. Då blir även sträckan 2,42 gånger kortare.
+$ s=\frac{1,00}{2,42}\approx0,413~m
+= Ljuset hinner 0,413 m i diamant.
+## 4.370
+? Hur lång tid tar ljuset på sig genom varje skikt?
+# Tiden genom ett skikt: \(t=\dfrac{s}{v}=\dfrac{ns}{c}\)
+$ t_{\text{glas}}=\frac{1,50\cdot0,010}{3,00\cdot10^8}=5,00\cdot10^{-11}~s
+$ t_{\text{olja}}=\frac{1,46\cdot0,050}{3,00\cdot10^8}\approx2,433\cdot10^{-10}~s
+$ t_{\text{plast}}=\frac{1,59\cdot0,020}{3,00\cdot10^8}=1,06\cdot10^{-10}~s
+# Den totala tiden
+$ 5,00\cdot10^{-11}+2,433\cdot10^{-10}+1,06\cdot10^{-10}\approx3,99\cdot10^{-10}~s
+= Det tar 0,40 ns att passera skikten.
+## 4.371
+? Vilken av storheterna fart, frekvens och våglängd är densamma i materialet som i luften?
+?a Vilken storhet är densamma i materialet som i luften? Hur ändras då farten när våglängden blir kortare?
+?b Vilken fart och våglängd har ljuset i luften? Ändras frekvensen?
+?c Hur många gånger kortare är våglängden i materialet?
+a)
+# Frekvensen är densamma i båda materialen: \(v=f\lambda\)
+Farten är då proportionell mot våglängden.
+$ v=3,00\cdot10^8\cdot\frac{420}{670}\approx1,88\cdot10^8~m/s
+= Ljushastigheten i materialet är 1,88·10⁸ m/s.
+b)
+# Frekvensen är densamma som i luften: \(c=f\lambda\), lös ut \(f\)
+$ f=\frac{3,00\cdot10^8}{670\cdot10^{-9}}\approx4,48\cdot10^{14}~Hz
+= Frekvensen är 448 THz.
+c)
+# Våglängden i materialet: \(\lambda_{\text{material}}=\dfrac{\lambda}{n}\), lös ut \(n\)
+$ n=\frac{670}{420}\approx1,60
+= Materialets brytningsindex är 1,60.
+## 4.373
+? Hur fort går ljuset i vätskan? Hur påverkas våglängden?
+?a Hur fort går ljuset i vätskan?
+?b Hur många gånger kortare blir våglängden i vätskan?
+# Ljusets fart i vätskan: \(v=\dfrac{s}{t}\)
+$ v=\frac{0,400}{1,89\cdot10^{-9}}\approx2,116\cdot10^8~m/s
+# Brytningsindex: \(n=\dfrac{c}{v}\)
+$ n=\frac{3,00\cdot10^8}{2,116\cdot10^8}\approx1,418
+a)
+= Vätskans brytningsindex är 1,42.
+b)
+# Våglängden i vätskan: \(\lambda_{\text{vätska}}=\dfrac{\lambda}{n}\)
+$ \lambda_{\text{vätska}}=\frac{633}{1,418}\approx446~nm
+= Våglängden i vätskan är 446 nm.
+## 4.374
+? Vilken storhet ändras inte när ljuset går från glas till vatten?
+# Frekvensen är densamma, så \(n_1\lambda_1=n_2\lambda_2\), lös ut \(\lambda_2\)
+$ \lambda_2=\frac{1,50\cdot285}{1,33}\approx321~nm
+= Våglängden i vattnet är 321 nm.
+## 4.376
+? Hur lång tid tar det genom luften? Hur lång tid tar det då genom fibern?
+# Tiden genom luften: \(s=ct\), lös ut \(t\)
+$ t_{\text{luft}}=\frac{400,0\cdot10^3}{3,00\cdot10^8}\approx1,333\cdot10^{-3}~s
+# Tiden genom fibern är 0,77 ms längre
+$ t_{\text{fiber}}=1,333\cdot10^{-3}+0,77\cdot10^{-3}=2,103\cdot10^{-3}~s
+# Sträckan är densamma, så brytningsindex är kvoten mellan tiderna: \(n=\dfrac{c}{v}\)
+$ n=\frac{2,103\cdot10^{-3}}{1,333\cdot10^{-3}}\approx1,58
+= Fibern har brytningsindex 1,6.
+## 4.377
+? Hur lång tid tar varje färg genom fibern? Hur långt hinner ljuset under skillnaden i tid?
+# Tiden genom fibern: \(t=\dfrac{s}{v}=\dfrac{ns}{c}\)
+$ t_{\text{röd}}=\frac{1,515\cdot1000}{3,00\cdot10^8}=5,05\cdot10^{-6}~s
+$ t_{\text{violett}}=\frac{1,533\cdot1000}{3,00\cdot10^8}=5,11\cdot10^{-6}~s
+# Skillnaden i tid
+$ 5,11\cdot10^{-6}-5,05\cdot10^{-6}=6,0\cdot10^{-8}~s
+# Sträckan som det röda ljuset hinner under den tiden: \(v=\dfrac{c}{n}\)
+$ v=\frac{3,00\cdot10^8}{1,515}\approx1,98\cdot10^8~m/s
+$ s=1,98\cdot10^8\cdot6,0\cdot10^{-8}\approx12~m
+= Pulsen blir 12 m lång.
+## 4.378
+? Vad säger brytningsindexet om ljusets fart i materialet?
+?a Vad säger brytningsindexet om ljusets fart i materialet?
+?b Vad säger brytningsindexet om ljusets fart i materialet?
+?c Vad säger brytningsindexet om ljusets fart i materialet?
+a)
+# Brytningsindex: \(n=\dfrac{c}{v}\), lös ut \(v\)
+$ v=\frac{3,00\cdot10^8}{1,33}\approx2,26\cdot10^8~m/s
+= Ljusets hastighet i vatten är 2,26·10⁸ m/s.
+b)
+# Brytningsindex: \(n=\dfrac{c}{v}\), lös ut \(v\)
+$ v=\frac{3,00\cdot10^8}{2,42}\approx1,24\cdot10^8~m/s
+= Ljusets hastighet i diamant är 1,24·10⁸ m/s.
+c)
+# Brytningsindex: \(n=\dfrac{c}{v}\), lös ut \(v\)
+$ v=\frac{3,00\cdot10^8}{1,60}\approx1,88\cdot10^8~m/s
+= Ljusets hastighet i plexiglas är 1,88·10⁸ m/s.
+## 4.379
+? Vilket brytningsindex har vätskan? Vad säger det om ljusets fart?
+# Brytningslagen: \(n_1\sin\alpha_1=n_2\sin\alpha_2\), lös ut \(n_2\)
+$ n_2=\frac{1,33\cdot\sin37,0^\circ}{\sin25,0^\circ}\approx1,894
+# Brytningsindex: \(n=\dfrac{c}{v}\), lös ut \(v\)
+$ v=\frac{3,00\cdot10^8}{1,894}\approx1,58\cdot10^8~m/s
+= Ljusets hastighet i vätskan är 1,58·10⁸ m/s.
+## 4.380
+? Vilken av storheterna fart, våglängd och frekvens ändras inte när ljuset går in i vätskan?
+?a Vad säger brytningsindexet om ljusets fart i vätskan?
+?b Hur många gånger kortare blir våglängden i vätskan?
+?c Ändras frekvensen när ljuset går in i vätskan?
+?d Vilket brytningsindex har ljuset innan det träffar vätskan? Vilket samband ger brytningsvinkeln?
+a)
+# Brytningsindex: \(n=\dfrac{c}{v}\), lös ut \(v\)
+$ v=\frac{3,00\cdot10^8}{1,47}\approx2,04\cdot10^8~m/s
+= Ljushastigheten i vätskan är 2,04·10⁸ m/s.
+b)
+# Våglängden i vätskan: \(\lambda_{\text{vätska}}=\dfrac{\lambda}{n}\)
+$ \lambda_{\text{vätska}}=\frac{650}{1,47}\approx442~nm
+= Våglängden i vätskan är 442 nm.
+c)
+# Frekvensen är densamma som i vakuum: \(c=f\lambda\), lös ut \(f\)
+$ f=\frac{3,00\cdot10^8}{650\cdot10^{-9}}\approx4,62\cdot10^{14}~Hz
+= Frekvensen är 462 THz.
+d)
+# Brytningslagen: \(n_1\sin\alpha_1=n_2\sin\alpha_2\), lös ut \(\sin\alpha_2\)
+$ \sin\alpha_2=\frac{1,00\cdot\sin25,0^\circ}{1,47}\approx0,2875
+$ \alpha_2\approx16,7^\circ
+= Brytningsvinkeln är 16,7°.
+## 4.381
+? Vilken fart har ljuset i glaset och i luften? Vilket samband ger våglängden?
+?a Hur fort går ljuset i glaset? Vilket samband ger våglängden?
+?b Hur fort går ljuset i luften? Ändras frekvensen?
+?c Vilket brytningsindex hör till varje vinkel?
+a)
+# Ljusets fart i glaset: \(n=\dfrac{c}{v}\), lös ut \(v\)
+$ v=\frac{3,00\cdot10^8}{1,52}\approx1,974\cdot10^8~m/s
+# Vågsambandet: \(v=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{1,974\cdot10^8}{5,80\cdot10^{14}}\approx340\cdot10^{-9}~m
+= Våglängden i glaset är 340 nm.
+b)
+# Vågsambandet: \(c=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{3,00\cdot10^8}{5,80\cdot10^{14}}\approx517\cdot10^{-9}~m
+= Våglängden i luft är 517 nm.
+c)
+# Brytningslagen: \(n_1\sin\alpha_1=n_2\sin\alpha_2\), lös ut \(\sin\alpha_2\)
+$ \sin\alpha_2=\frac{1,52\cdot\sin30,0^\circ}{1,00}=0,760
+$ \alpha_2\approx49,5^\circ
+= Brytningsvinkeln är 49,5°.
+## 4.382
+? Hur hör brytningsindex ihop med ljusets hastighet? Vad händer med våglängden i luften?
+?a Hur hör brytningsindex ihop med ljusets hastighet?
+?b Hur många gånger längre blir våglängden i luften?
+?c Vilken av vinklarna är okänd? Vilket brytningsindex hör till den?
+# Brytningsindex: \(n=\dfrac{c}{v}\)
+$ n=\frac{3,00\cdot10^8}{1,94\cdot10^8}\approx1,546
+a)
+= Kristallens brytningsindex är 1,55.
+b)
+# Våglängden i kristallen är \(\dfrac{\lambda}{n}\), lös ut \(\lambda\)
+$ \lambda=1,546\cdot355\approx549~nm
+= Våglängden i luft är 549 nm.
+c)
+# Brytningslagen: \(n_1\sin\alpha_1=n_2\sin\alpha_2\), lös ut \(\sin\alpha_1\)
+$ \sin\alpha_1=\frac{1,00\cdot\sin50,0^\circ}{1,546}\approx0,4955
+$ \alpha_1\approx29,7^\circ
+= Infallsvinkeln i kristallen är 29,7°.
+## 4.383
+? Vilken linje mäts vinklarna från i reflektionslagen och brytningslagen?
+?a Hur stor är reflektionsvinkeln? Vilken linje mäts den från?
+?b Hur stor är brytningsvinkeln? Vilken linje mäts den från?
+a)
+# Reflektionsvinkeln är lika stor som infallsvinkeln
+Den är 47,5° mot normalen. Normalen är vinkelrät mot glasytan.
+$ 90^\circ-47,5^\circ=42,5^\circ
+= Vinkeln mellan glasytan och den reflekterade strålen är 42,5°.
+b)
+# Brytningslagen: \(n_1\sin\alpha_1=n_2\sin\alpha_2\), lös ut \(\sin\alpha_2\)
+$ \sin\alpha_2=\frac{1,00\cdot\sin47,5^\circ}{1,66}\approx0,4441
+$ \alpha_2\approx26,4^\circ
+# Vinkeln mot glasytan
+$ 90^\circ-26,4^\circ=63,6^\circ
+= Vinkeln mellan glasytan och den brutna strålen är 63,6°.
+## 4.384
+? Hur lång tid tar det genom luften? Hur lång tid tar det då genom glaset?
+# Tiden genom luften: \(s=ct\), lös ut \(t\)
+$ t_{\text{luft}}=\frac{2,50}{3,00\cdot10^8}\approx8,333\cdot10^{-9}~s
+# Tiden genom glaset är 6,25 ns längre
+$ t_{\text{glas}}=8,333\cdot10^{-9}+6,25\cdot10^{-9}=14,583\cdot10^{-9}~s
+# Sträckan är densamma, så brytningsindex är kvoten mellan tiderna: \(n=\dfrac{c}{v}\)
+$ n=\frac{14,583\cdot10^{-9}}{8,333\cdot10^{-9}}\approx1,75
+= Glaset har brytningsindex 1,75.
+## 4.385
+? Vilket brytningsindex har plasten? Vad säger det om ljusets fart?
+# Brytningslagen: \(n_1\sin\alpha_1=n_2\sin\alpha_2\), lös ut \(n_2\)
+$ n_2=\frac{1,00\cdot\sin62,7^\circ}{\sin48,1^\circ}\approx1,194
+# Brytningsindex: \(n=\dfrac{c}{v}\), lös ut \(v\)
+$ v=\frac{3,00\cdot10^8}{1,194}\approx2,51\cdot10^8~m/s
+= Ljusets hastighet i plasten är 2,51·10⁸ m/s.
+## 4.386
+? Rita strålen som går in vid kanten närmast solen. Hur stor är infallsvinkeln, och hur långt i sidled ska strålen hinna?
+# Infallsvinkeln mäts från normalen
+Normalen till vattenytan är lodrät.
+$ \alpha_1=90^\circ-28,0^\circ=62,0^\circ
+# Brytningslagen: \(n_1\sin\alpha_1=n_2\sin\alpha_2\), lös ut \(\sin\alpha_2\)
+$ \sin\alpha_2=\frac{1,00\cdot\sin62,0^\circ}{1,33}\approx0,6639
+$ \alpha_2\approx41,60^\circ
+# Strålen går från ena kanten till hörnet på andra sidan: \(\tan\alpha_2=\dfrac{2r}{h}\), lös ut \(h\)
+$ h=\frac{2\cdot1,50}{\tan41,60^\circ}\approx3,38~m
+= Tanken är 3,38 m djup.
+## 4.388
+? Hur stor är brytningsvinkeln i isen? Hur stor är den i vattnet?
+# Brytningslagen: \(n_1\sin\alpha_1=n_2\sin\alpha_2\) för isen
+$ \sin\alpha_2=\frac{1,00\cdot\sin60,0^\circ}{1,309}\approx0,66159
+$ \alpha_2\approx41,42^\circ
+# Brytningslagen för vattnet
+$ \sin\alpha_2=\frac{1,00\cdot\sin60,0^\circ}{1,33}\approx0,65115
+$ \alpha_2\approx40,63^\circ
+# Skillnaden mellan vinklarna
+$ 41,42^\circ-40,63^\circ=0,79^\circ
+= Brytningsvinkeln blir 0,79° mindre.
+## 4.389
+? Rita normalen genom A. Vilken vinkel har strålen mot den över och under ytan?
+?a Vilken vinkel har den obrutna strålen mot normalen?
+?b Vilken vinkel har den brutna strålen mot normalen?
+a)
+# Strålen, normalen och bottnen bildar en rätvinklig triangel: \(\tan\alpha=\dfrac{x}{h}\), lös ut \(x\)
+$ x=3,0\cdot\tan55^\circ\approx4,3~m
+= Strålen skulle träffa 4,3 m från B.
+b)
+# Brytningslagen: \(n_1\sin\alpha_1=n_2\sin\alpha_2\), lös ut \(\sin\alpha_2\)
+$ \sin\alpha_2=\frac{1,00\cdot\sin55^\circ}{1,33}\approx0,6159
+$ \alpha_2\approx38,02^\circ
+# Strålen, normalen och bottnen bildar en rätvinklig triangel: \(\tan\alpha_2=\dfrac{x}{h}\), lös ut \(x\)
+$ x=3,0\cdot\tan38,02^\circ\approx2,3~m
+= Strålen träffar 2,3 m från B.
+## 4.390
+? Vilken vinkel har strålen i glaset? Hur lång är dess väg genom skivan?
+?a Hur lång är strålens väg i glaset? Vilken vinkel bildar den med den infallande strålens förlängning?
+?b Hur lång är strålens väg i glaset? Hur fort går ljuset där?
+# Brytningslagen: \(n_1\sin\alpha_1=n_2\sin\alpha_2\), lös ut \(\sin\alpha_2\)
+$ \sin\alpha_2=\frac{1,00\cdot\sin30,0^\circ}{1,50}\approx0,3333
+$ \alpha_2\approx19,47^\circ
+# Strålens väg i glaset: \(\cos\alpha_2=\dfrac{2,00}{s}\), lös ut \(s\)
+$ s=\frac{2,00}{\cos19,47^\circ}\approx2,121~cm
+a)
+# Vinkeln mellan strålen i glaset och den infallande strålens förlängning
+$ 30,0^\circ-19,47^\circ=10,53^\circ
+# Förskjutningen är den motstående kateten i en rätvinklig triangel
+$ d=2,121\cdot\sin10,53^\circ\approx0,388~cm
+= Strålen förskjuts 0,388 cm.
+b)
+# Ljusets fart i glaset: \(n=\dfrac{c}{v}\), lös ut \(v\)
+$ v=\frac{3,00\cdot10^8}{1,50}=2,00\cdot10^8~m/s
+# Tiden: \(s=vt\), lös ut \(t\)
+$ t=\frac{2,121\cdot10^{-2}}{2,00\cdot10^8}\approx1,06\cdot10^{-10}~s
+= Det tar 106 ps.
+## 4.392
+? Hur stor är brytningsvinkeln vid gränsen för totalreflektion?
+# Vid gränsvinkeln är brytningsvinkeln 90°: \(n_1\sin\alpha_g=n_2\sin90^\circ\)
+Oljan har sitt största möjliga brytningsindex när 57,2° är precis gränsvinkeln.
+$ n_2=\frac{1,52\cdot\sin57,2^\circ}{\sin90^\circ}\approx1,28
+= Oljan kan ha brytningsindex högst 1,28.
+## 4.393
+? Rita strålen från bottnens kant och strålen från myntet. Vilken vinkel har de mot normalen vid glasets kant?
+# Strålens riktning i luften: \(\tan\alpha_1=\dfrac{8,0}{16,0}\)
+Siktlinjen går från glasets kant till bottnens bortre kant, 8,0 cm i sidled.
+$ \tan\alpha_1=\frac{8,0}{16,0}=0,50
+$ \alpha_1\approx26,57^\circ
+# Strålens riktning i vätskan: \(\tan\alpha_2=\dfrac{4,0}{16,0}\)
+Myntet ligger mitt på bottnen, 4,0 cm i sidled från kanten.
+$ \tan\alpha_2=\frac{4,0}{16,0}=0,25
+$ \alpha_2\approx14,04^\circ
+# Brytningslagen: \(n_1\sin\alpha_1=n_2\sin\alpha_2\), lös ut \(n_2\)
+$ n_2=\frac{1,00\cdot\sin26,57^\circ}{\sin14,04^\circ}\approx1,84
+= Vätskans brytningsindex är 1,8.
+## 4.394
+? Hur stor är brytningsvinkeln när infallsvinkeln är precis gränsvinkeln?
+?a Hur stor är brytningsvinkeln i isen när infallsvinkeln är precis gränsvinkeln?
+?b Hur stor är brytningsvinkeln i luften när infallsvinkeln är precis gränsvinkeln?
+a)
+# Vid gränsvinkeln är brytningsvinkeln 90°: \(n_1\sin\alpha_g=n_2\sin90^\circ\)
+$ \sin\alpha_g=\frac{1,309}{1,333}\approx0,98200
+$ \alpha_g\approx79,1^\circ
+= Den största infallsvinkeln är 79,1°.
+b)
+# Vid gränsvinkeln är brytningsvinkeln 90°: \(n_1\sin\alpha_g=n_2\sin90^\circ\)
+$ \sin\alpha_g=\frac{1,00}{1,333}\approx0,7502
+$ \alpha_g\approx48,6^\circ
+= Gränsvinkeln mot luften är 48,6°.
+## 4.395
+? Rita strålen inne i prismat. Hur stor är infallsvinkeln mot hypotenusan?
+# Infallsvinkeln mot hypotenusan
+Strålen går vinkelrätt in genom den kortaste kateten och fortsätter parallellt med den långa kateten. Den bildar därför vinkeln 30° med hypotenusan.
+$ 90^\circ-30^\circ=60^\circ
+# Vid gränsvinkeln är brytningsvinkeln 90°: \(n_1\sin\alpha_g=n_2\sin90^\circ\)
+Vätskan har sitt största möjliga brytningsindex när 60° är precis gränsvinkeln.
+$ n_2=\frac{1,62\cdot\sin60^\circ}{\sin90^\circ}\approx1,40
+= Vätskan kan ha brytningsindex högst 1,40.
+## 4.396
+? Hur stor är medelpunktsvinkeln som hör till cirkelbågen \(S\)? Vilken vinkel har strålen mot vattenytans normal?
+# Medelpunktsvinkeln i radianer: \(\alpha=\dfrac{S}{r}\)
+Strålen går längs en radie, och normalen till vattenytan är lodrät. Medelpunktsvinkeln är därför infallsvinkeln.
+$ \alpha=\frac{1,09}{1,10}\approx0,9909
+# Räkna om till grader
+$ 0,9909\cdot\frac{180}{\pi}\approx56,77
+# Vid gränsvinkeln är brytningsvinkeln 90°: \(n_1\sin\alpha_g=n_2\sin90^\circ\)
+$ n_2=\frac{1,33\cdot\sin56,77^\circ}{\sin90^\circ}\approx1,11
+= Gasens brytningsindex är 1,11.
+## 4.397
+? Hur hör reflektionsvinkeln ihop med infallsvinkeln? Vilket samband ger infallsvinkeln?
+# Brytningslagen: \(n_1\sin\alpha_1=n_2\sin\alpha_2\), lös ut \(\sin\alpha_1\)
+$ \sin\alpha_1=\frac{1,33\cdot\sin19,6^\circ}{1,52}\approx0,2935
+$ \alpha_1\approx17,1^\circ
+# Reflektionsvinkeln är lika stor som infallsvinkeln
+Den strålen stannar i glaset.
+= Reflektionsvinkeln är 17,1°.
+## 4.398
+? Vilket brytningsindex har sirapen? Vad säger det om ljusets fart?
+?a Vilket brytningsindex har luft? Vilken storhet är okänd?
+?b Vilken storhet är okänd i brytningslagen?
+?c Vilken storhet är okänd i brytningslagen?
+?d Ändras frekvensen när ljuset går ned i sirapen? Vilket samband ger den?
+?e Vad säger brytningsindexet om ljusets fart?
+a)
+# Brytningslagen: \(n_1\sin\alpha_1=n_2\sin\alpha_2\), lös ut \(n_2\)
+$ n_2=\frac{1,00\cdot\sin30,0^\circ}{\sin19,24^\circ}\approx1,517
+= Sirapens brytningsindex är 1,52.
+b)
+# Brytningslagen: \(n_1\sin\alpha_1=n_2\sin\alpha_2\), lös ut \(\sin\alpha_2\)
+$ \sin\alpha_2=\frac{1,00\cdot\sin42,0^\circ}{1,517}\approx0,4411
+$ \alpha_2\approx26,2^\circ
+= Brytningsvinkeln blir 26,2°.
+c)
+# Brytningslagen: \(n_1\sin\alpha_1=n_2\sin\alpha_2\), lös ut \(\sin\alpha_1\)
+$ \sin\alpha_1=\frac{1,517\cdot\sin9,80^\circ}{1,00}\approx0,2582
+$ \alpha_1\approx15,0^\circ
+= Infallsvinkeln är 15,0°.
+d)
+# Vågsambandet: \(c=f\lambda\), lös ut \(f\)
+$ f=\frac{3,00\cdot10^8}{632,8\cdot10^{-9}}\approx4,74\cdot10^{14}~Hz
+= Frekvensen är 474 THz.
+e)
+# Brytningsindex: \(n=\dfrac{c}{v}\), lös ut \(v\)
+$ v=\frac{3,00\cdot10^8}{1,517}\approx1,98\cdot10^8~m/s
+= Ljusets hastighet i sirapen är 1,98·10⁸ m/s.
+## 4.399
+? Hur kan sinus för vinklarna uttryckas med höjden \(h\)? Vilket samband finns mellan vinklarna?
+# Vinklarna mot normalen: \(\sin\alpha=\dfrac{\text{motstående katet}}{\text{hypotenusa}}\)
+Siktlinjen i luften går mot bottnens bortre kant, 4,0 cm i sidled. Strålen i vattnet kommer från mitten, 2,0 cm i sidled.
+$ \sin\alpha_1=\frac{4,0}{\sqrt{4,0^2+h^2}}
+$ \sin\alpha_2=\frac{2,0}{\sqrt{2,0^2+h^2}}
+# Brytningslagen: \(n_1\sin\alpha_1=n_2\sin\alpha_2\)
+$ \frac{4,0}{\sqrt{16+h^2}}=\frac{1,33\cdot2,0}{\sqrt{4,0+h^2}}
+# Kvadrera båda leden och lös ut \(h\)
+$ 16(4,0+h^2)=7,0756(16+h^2)
+$ 8,9244h^2=49,21
+$ h=\sqrt{\frac{49,21}{8,9244}}\approx2,35~cm
+= Skålen är 2,3 cm hög.
+## 4.400
+? Vilken vinkel har strålen i vattnet mot normalen? Åt vilket håll bryts den vid ytan?
+# Vinkeln i vattnet mäts från normalen
+$ \alpha_1=90^\circ-45,0^\circ=45,0^\circ
+# Brytningslagen: \(n_1\sin\alpha_1=n_2\sin\alpha_2\), lös ut \(\sin\alpha_2\)
+$ \sin\alpha_2=\frac{1,33\cdot\sin45,0^\circ}{1,00}\approx0,9405
+$ \alpha_2\approx70,1^\circ
+# Solens höjd över horisonten
+$ 90^\circ-70,1^\circ=19,9^\circ
+= Solen står 19,9° över horisonten.
+## 4.401
+? Rita två strålar från nycklarna. Varifrån ser de ut att komma när de har brutits vid ytan?
+# Brytningslagen: \(n_1\sin\alpha_1=n_2\sin\alpha_2\) för små vinklar
+För små vinklar är sinus och tangens nästan lika stora. Strålen når ytan sträckan \(x\) i sidled från nycklarna.
+$ 1,33\cdot\frac{x}{2,0}=1,00\cdot\frac{x}{h}
+# Lös ut det skenbara djupet \(h\)
+$ h=\frac{2,0}{1,33}\approx1,50~m
+= Nycklarna ser ut att ligga 1,50 m djupt.
+## 4.402
+? Hur stor är vinkeln i isen och i vattnet? Hur långt i sidled går strålen i varje skikt?
+# Brytningslagen: \(n_1\sin\alpha_1=n_2\sin\alpha_2\) från luft till is
+$ \sin\alpha=\frac{1,00\cdot\sin30^\circ}{1,309}\approx0,3820
+$ \alpha\approx22,46^\circ
+# Brytningslagen från is till vatten
+$ \sin\beta=\frac{1,309\cdot\sin22,46^\circ}{1,333}\approx0,3751
+$ \beta\approx22,03^\circ
+# Sträckan i sidled i varje skikt: \(\tan\alpha=\dfrac{x}{h}\)
+$ x_{\text{is}}=0,25\cdot\tan22,46^\circ\approx0,103~m
+$ x_{\text{vatten}}=1,10\cdot\tan22,03^\circ\approx0,445~m
+# Den totala sträckan i sidled
+$ 0,103+0,445=0,548~m
+= Avståndet i sidled är 0,55 m.
+## 4.404
+? Hur stor är brytningsvinkeln om infallsvinkeln är \(\alpha\)?
+# Brytningsvinkeln
+Vatten har större brytningsindex än luft, så strålen bryts mot normalen. Brytningsvinkeln är \(\alpha-10,0^\circ\).
+# Brytningslagen: \(n_1\sin\alpha_1=n_2\sin\alpha_2\)
+$ 1,00\cdot\sin\alpha=1,33\cdot\sin(\alpha-10,0^\circ)
+# Lös ekvationen grafiskt med räknaren
+$ \alpha\approx36,7^\circ
+= Infallsvinkeln är 36,7°.
+## 4.405
+? Rita normalerna vid båda ytorna. Hur hör vinklarna inne i prismat ihop?
+?a Vilket brytningsindex hör till varje vinkel?
+?b Rita normalerna vid båda ytorna. Vad är summan av vinklarna inne i prismat?
+?c Vilket brytningsindex har prismat, och vilket har luften utanför?
+?d Hur mycket ändrar strålen riktning vid varje yta?
+a)
+# Brytningslagen: \(n_1\sin\alpha_1=n_2\sin\alpha_2\), lös ut \(\sin\alpha_2\)
+$ \sin\alpha_2=\frac{1,00\cdot\sin30,0^\circ}{1,45}\approx0,3448
+$ \alpha_2\approx20,2^\circ
+= Brytningsvinkeln vid första ytan är 20,2°.
+b)
+# Vinklarna mot normalerna inne i prismat är tillsammans lika stora som toppvinkeln
+Brytningsvinkeln vid första ytan är 20,2°.
+$ 60^\circ-20,2^\circ=39,8^\circ
+= Infallsvinkeln vid andra ytan är 39,8°.
+c)
+# Brytningslagen vid andra ytan: \(n_1\sin\alpha_1=n_2\sin\alpha_2\), lös ut \(\sin\alpha_2\)
+Infallsvinkeln är 39,8°.
+$ \sin\alpha_2=\frac{1,45\cdot\sin39,8^\circ}{1,00}\approx0,9282
+$ \alpha_2\approx68,2^\circ
+= Brytningsvinkeln vid andra ytan är 68,2°.
+d)
+# Riktningsändringen vid första ytan
+$ 30,0^\circ-20,2^\circ=9,8^\circ
+# Riktningsändringen vid andra ytan
+$ 68,2^\circ-39,8^\circ=28,4^\circ
+# Strålen svänger åt samma håll vid båda ytorna
+$ 9,8^\circ+28,4^\circ=38,2^\circ
+= Deviationen är 38,2°.
+## 4.406
+? Hur stor är gränsvinkeln vid andra ytan? Vilken vinkel måste strålen då ha vid första ytan?
+# Vid gränsvinkeln är brytningsvinkeln 90°: \(n_1\sin\alpha_g=n_2\sin90^\circ\)
+$ \sin\alpha_g=\frac{1,00}{1,45}\approx0,6897
+$ \alpha_g\approx43,60^\circ
+# Vinklarna mot normalerna inne i prismat är tillsammans lika stora som toppvinkeln
+$ 60^\circ-43,60^\circ=16,40^\circ
+# Brytningslagen vid första ytan: \(n_1\sin\alpha_1=n_2\sin\alpha_2\), lös ut \(\sin\alpha_1\)
+$ \sin\alpha_1=\frac{1,45\cdot\sin16,40^\circ}{1,00}\approx0,4094
+$ \alpha_1\approx24,2^\circ
+= Infallsvinkeln mot första ytan är 24,2°.
+## 4.407
+? Vad säger gränsvinkeln om brytningsindexet? Vilken vinkel har strålen vid första ytan?
+?a Hur stor är brytningsvinkeln när infallsvinkeln är precis gränsvinkeln?
+?b Vilken vinkel har strålen mot normalen inne i prismat vid första ytan?
+# Vid gränsvinkeln är brytningsvinkeln 90°: \(n_1\sin\alpha_g=n_2\sin90^\circ\), lös ut \(n_1\)
+$ n_1=\frac{1,00}{\sin42,0^\circ}\approx1,494
+a)
+= Plasten har brytningsindex 1,49.
+b)
+# Vinklarna mot normalerna inne i prismat är tillsammans lika stora som toppvinkeln
+$ 60^\circ-42,0^\circ=18,0^\circ
+# Brytningslagen vid första ytan: \(n_1\sin\alpha_1=n_2\sin\alpha_2\), lös ut \(\sin\alpha_1\)
+$ \sin\alpha_1=\frac{1,494\cdot\sin18,0^\circ}{1,00}\approx0,4617
+$ \alpha_1\approx27,5^\circ
+= Infallsvinkeln vid första ytan är 27,5°.
+## 4.408
+? Hur går varje färg genom prismat? Hur hör vinklarna inne i prismat ihop?
+# Rött ljus vid första ytan: \(n_1\sin\alpha_1=n_2\sin\alpha_2\)
+$ \sin\alpha_2=\frac{1,00\cdot\sin78,0^\circ}{1,62}\approx0,60380
+$ \alpha_2\approx37,14^\circ
+# Rött ljus vid andra ytan
+Vinklarna mot normalerna inne i prismat är tillsammans 60°.
+$ 60^\circ-37,14^\circ=22,86^\circ
+$ \sin\alpha=\frac{1,62\cdot\sin22,86^\circ}{1,00}\approx0,6293
+$ \alpha\approx39,00^\circ
+# Violett ljus vid första ytan
+$ \sin\alpha_2=\frac{1,00\cdot\sin78,0^\circ}{1,65}\approx0,59282
+$ \alpha_2\approx36,36^\circ
+# Violett ljus vid andra ytan
+$ 60^\circ-36,36^\circ=23,64^\circ
+$ \sin\alpha=\frac{1,65\cdot\sin23,64^\circ}{1,00}\approx0,6616
+$ \alpha\approx41,42^\circ
+# Skillnaden mellan vinklarna
+$ 41,42^\circ-39,00^\circ=2,42^\circ
+= Vinkelskillnaden är 2,4°.
+## 4.409
+? Hur går varje färg genom prismat? Hur mycket ändrar strålen riktning vid varje yta?
+?a Vilka vinklar har den violetta strålen vid första och andra ytan?
+?b Vilka vinklar har den röda strålen vid första och andra ytan?
+a)
+# Brytningslagen vid första ytan: \(n_1\sin\alpha_1=n_2\sin\alpha_2\)
+$ \sin\alpha_2=\frac{1,00\cdot\sin50,0^\circ}{1,66}\approx0,4615
+$ \alpha_2\approx27,48^\circ
+# Brytningslagen vid andra ytan
+Vinklarna mot normalerna inne i prismat är tillsammans 60°.
+$ 60^\circ-27,48^\circ=32,52^\circ
+$ \sin\alpha=\frac{1,66\cdot\sin32,52^\circ}{1,00}\approx0,8924
+$ \alpha\approx63,17^\circ
+# Riktningsändringarna vid de två ytorna läggs ihop
+$ (50,0^\circ-27,48^\circ)+(63,17^\circ-32,52^\circ)=53,17^\circ
+= Deviationen för det violetta ljuset är 53,2°.
+b)
+# Brytningslagen vid första ytan: \(n_1\sin\alpha_1=n_2\sin\alpha_2\)
+$ \sin\alpha_2=\frac{1,00\cdot\sin50,0^\circ}{1,62}\approx0,4729
+$ \alpha_2\approx28,22^\circ
+# Brytningslagen vid andra ytan
+Vinklarna mot normalerna inne i prismat är tillsammans 60°.
+$ 60^\circ-28,22^\circ=31,78^\circ
+$ \sin\alpha=\frac{1,62\cdot\sin31,78^\circ}{1,00}\approx0,8532
+$ \alpha\approx58,56^\circ
+# Riktningsändringarna vid de två ytorna läggs ihop
+$ (50,0^\circ-28,22^\circ)+(58,56^\circ-31,78^\circ)=48,56^\circ
+= Deviationen för det röda ljuset är 48,6°.
+## 4.410
+? Oljeskiktets ytor är parallella. Hur hör vinklarna vid de två ytorna ihop?
+?a Vilket brytningsindex hör till varje vinkel?
+?b Hur stor är brytningsvinkeln när infallsvinkeln är precis gränsvinkeln?
+?c Vilken infallsvinkel har strålen mot vattnet?
+a)
+# Brytningslagen från luft till olja: \(n_1\sin\alpha_1=n_2\sin\alpha_2\), lös ut \(\sin\alpha_2\)
+$ \sin\alpha_2=\frac{1,00\cdot\sin71,4^\circ}{1,47}\approx0,6447
+$ \alpha_2\approx40,1^\circ
+= Brytningsvinkeln i oljan är 40,1°.
+b)
+# Vid gränsvinkeln är brytningsvinkeln 90°: \(n_1\sin\alpha_g=n_2\sin90^\circ\)
+$ \sin\alpha_g=\frac{1,33}{1,47}\approx0,9048
+$ \alpha_g\approx64,8^\circ
+= Gränsvinkeln är 64,8°.
+c)
+# Brytningslagen från olja till vatten: \(n_1\sin\alpha_1=n_2\sin\alpha_2\), lös ut \(\sin\alpha_2\)
+Oljans ytor är parallella. Infallsvinkeln mot vattnet är därför 40,1°.
+$ \sin\alpha_2=\frac{1,47\cdot\sin40,1^\circ}{1,33}\approx0,7119
+$ \alpha_2\approx45,4^\circ
+= Brytningsvinkeln i vattnet är 45,4°.
+## 4.412
+? Teckna brytningslagen vid båda ytorna. Hur hör vinklarna inne i glaset ihop?
+# Brytningslagen vid kortsidan: \(n_1\sin\alpha_1=n_2\sin\alpha_2\)
+Vätskan har brytningsindex \(n\).
+$ n\sin34,0^\circ=1,55\sin\alpha_2
+# Vid P är infallsvinkeln precis gränsvinkeln
+Långsidan är vinkelrät mot kortsidan, så infallsvinkeln i P är \(90^\circ-\alpha_2\).
+$ 1,55\sin(90^\circ-\alpha_2)=n\sin90^\circ
+$ 1,55\cos\alpha_2=n
+# Dela den första ekvationen med den andra
+$ \tan\alpha_2=\sin34,0^\circ
+$ \alpha_2\approx29,21^\circ
+# Vätskans brytningsindex
+$ n=1,55\cdot\cos29,21^\circ\approx1,35
+= Vätskan kan ha brytningsindex högst 1,35.
+## 4.413
+? Vad säger gränsvinkeln om vätskans brytningsindex? Hur fort går ljuset i vätskan?
+# Vid gränsvinkeln är brytningsvinkeln 90°: \(n_1\sin\alpha_g=n_2\sin90^\circ\), lös ut \(n_1\)
+$ n_1=\frac{1,63}{\sin48,1^\circ}\approx2,190
+# Ljusets fart i vätskan: \(n=\dfrac{c}{v}\), lös ut \(v\)
+$ v=\frac{3,00\cdot10^8}{2,190}\approx1,370\cdot10^8~m/s
+# Tiden: \(s=vt\), lös ut \(t\)
+$ t=\frac{4,60}{1,370\cdot10^8}\approx3,36\cdot10^{-8}~s
+= Ljuset behöver 33,6 ns.
+## 4.414
+? Vilket samband ger gränsvinkeln i varje fall? Vilken storhet är gemensam?
+# Vid gränsvinkeln är brytningsvinkeln 90°: \(n_1\sin\alpha_g=n_2\sin90^\circ\)
+$ n_B=n_A\sin36,5^\circ
+$ n_C=n_A\sin47,0^\circ
+# Dela ekvationerna med varandra
+$ \frac{n_B}{n_C}=\frac{\sin36,5^\circ}{\sin47,0^\circ}\approx0,813
+= Kvoten är 0,813.
+## 4.415
+? Hur stor är brytningsvinkeln för varje färg?
+# Brytningslagen för rött ljus: \(n_1\sin\alpha_1=n_2\sin\alpha_2\), lös ut \(\sin\alpha_2\)
+$ \sin\alpha_2=\frac{2,410\cdot\sin35,00^\circ}{1,520}\approx0,90942
+$ \alpha_2\approx65,42^\circ
+# Brytningslagen för blått ljus
+$ \sin\alpha_2=\frac{2,444\cdot\sin35,00^\circ}{1,531}\approx0,91562
+$ \alpha_2\approx66,29^\circ
+# Skillnaden mellan vinklarna
+$ 66,29^\circ-65,42^\circ=0,87^\circ
+= Vinkeln mellan det röda och det blå ljuset är 0,87°.
+## 4.416
+? Vad är lika för de två färgerna? Vad betyder det för \(n\sin\alpha\) i plasten?
+# Brytningslagen: \(n_1\sin\alpha_1=n_2\sin\alpha_2\)
+Infallsvinkeln är densamma. Då är produkten \(n_2\sin\alpha_2\) lika stor för båda färgerna. Violett ljus har brytningsindex \(n\).
+$ n\sin30,400^\circ=(n-0,0400)\sin31,200^\circ
+# Lös ut \(n\)
+$ n(\sin31,200^\circ-\sin30,400^\circ)=0,0400\sin31,200^\circ
+$ n=\frac{0,0400\cdot\sin31,200^\circ}{\sin31,200^\circ-\sin30,400^\circ}\approx1,73
+= Brytningsindex för violett ljus är 1,73.

@@ -1,0 +1,533 @@
+## 4.13
+? Hur hör en fotons energi ihop med våglängden? Hur räknar man om från joule till elektronvolt?
+# Fotonens energi: \(E=\dfrac{hc}{\lambda}\)
+$ E=\frac{6,626\cdot10^{-34}\cdot2,998\cdot10^8}{500\cdot10^{-9}}\approx3,97\cdot10^{-19}~J
+# Räkna om till elektronvolt: \(1~\text{eV}=1,602\cdot10^{-19}~\text{J}\)
+$ E=\frac{3,97\cdot10^{-19}}{1,602\cdot10^{-19}}\approx2,48~eV
+= Fotonens energi är 3,97·10⁻¹⁹ J, alltså 2,48 eV.
+## 4.14
+? Hur stor energi har en foton? Vart tar energin vägen när en elektron slås loss?
+?a Hur hör en fotons energi ihop med våglängden?
+?b Hur stor energi har en foton? Hur mycket av den går åt för att slå loss elektronen?
+# Fotonens energi: \(E=\dfrac{hc}{\lambda}\)
+$ E=\frac{6,626\cdot10^{-34}\cdot2,998\cdot10^8}{400\cdot10^{-9}}\approx4,966\cdot10^{-19}~J
+# Räkna om till elektronvolt: \(1~\text{eV}=1,602\cdot10^{-19}~\text{J}\)
+$ E=\frac{4,966\cdot10^{-19}}{1,602\cdot10^{-19}}\approx3,10~eV
+a)
+= Fotonenergin är 3,10 eV.
+b)
+# Fotonens energi blir utträdesarbete och rörelseenergi: \(hf=W+E_k\), lös ut \(E_k\)
+$ E_k=3,10-2,20=0,90~eV
+= Fotoelektronernas största kinetiska energi är 0,90 eV.
+## 4.15
+? Vad säger stoppotentialen om elektronernas energi? Vart tar resten av fotonens energi vägen?
+?a Hur stor energi har en foton? Vad säger stoppotentialen om elektronernas rörelseenergi?
+?b Hur stort är utträdesarbetet? Hur stor energi har en foton som precis räcker till?
+# Fotonens energi: \(E=\dfrac{hc}{\lambda}\)
+$ E=\frac{6,626\cdot10^{-34}\cdot2,998\cdot10^8}{365\cdot10^{-9}}\approx5,442\cdot10^{-19}~J
+# Räkna om till elektronvolt: \(1~\text{eV}=1,602\cdot10^{-19}~\text{J}\)
+$ E=\frac{5,442\cdot10^{-19}}{1,602\cdot10^{-19}}\approx3,40~eV
+# Stoppspänningen ger den största rörelseenergin: \(E_k=eU\)
+Stoppotentialen 1,35 V ger rörelseenergin 1,35 eV.
+# Fotonens energi blir utträdesarbete och rörelseenergi: \(hf=W+E_k\), lös ut \(W\)
+$ W=3,40-1,35=2,05~eV
+a)
+= Metallens utträdesarbete är 2,05 eV.
+b)
+# Vid gränsvåglängden räcker fotonens energi precis till utträdesarbetet: \(W=\dfrac{hc}{\lambda}\), lös ut \(\lambda\)
+$ \lambda=\frac{6,626\cdot10^{-34}\cdot2,998\cdot10^8}{2,05\cdot1,602\cdot10^{-19}}\approx605\cdot10^{-9}~m
+= Metallens gränsvåglängd är 605 nm.
+## 4.26
+? Hur stor energi har en foton? Hur mycket energi sänder lasern ut på en sekund?
+# Fotonens energi: \(E=\dfrac{hc}{\lambda}\)
+$ E=\frac{6,626\cdot10^{-34}\cdot2,998\cdot10^8}{650\cdot10^{-9}}\approx3,06\cdot10^{-19}~J
+# Lasern sänder ut 5,0 mJ per sekund: \(P=\dfrac{E}{t}\)
+$ \frac{5,0\cdot10^{-3}}{3,06\cdot10^{-19}}\approx1,6\cdot10^{16}
+= En foton har energin 3,06·10⁻¹⁹ J. Lasern sänder ut 1,6·10¹⁶ fotoner varje sekund.
+## 4.29
+? Hur hör en fotons rörelsemängd ihop med våglängden? Hur många fotoner träffar ytan varje sekund?
+# Fotonens rörelsemängd: \(p=\dfrac{h}{\lambda}\)
+$ p=\frac{6,626\cdot10^{-34}}{550\cdot10^{-9}}\approx1,205\cdot10^{-27}~kg\cdot m/s
+# Fotonens energi: \(E=\dfrac{hc}{\lambda}\)
+$ E=\frac{6,626\cdot10^{-34}\cdot2,998\cdot10^8}{550\cdot10^{-9}}\approx3,612\cdot10^{-19}~J
+# Antalet fotoner som träffar ytan varje sekund
+$ \frac{2,0}{3,612\cdot10^{-19}}\approx5,537\cdot10^{18}
+# Kraften är rörelsemängden som ytan tar emot varje sekund: \(F=\dfrac{\Delta p}{\Delta t}\)
+$ F=5,537\cdot10^{18}\cdot1,205\cdot10^{-27}\approx6,7\cdot10^{-9}~N
+= Fotonens rörelsemängd är 1,20·10⁻²⁷ kg·m/s. Ljuset trycker på ytan med kraften 6,7 nN.
+## 4.30
+? Hur stor energi har elektronen när den når anoden? Hur stor energi kan en foton få som mest?
+# Elektronens energi: \(E=eU\)
+$ E=1,602\cdot10^{-19}\cdot60\cdot10^3\approx9,612\cdot10^{-15}~J
+# Kortast våglängd när en enda foton får hela energin: \(E=\dfrac{hc}{\lambda}\), lös ut \(\lambda\)
+$ \lambda=\frac{6,626\cdot10^{-34}\cdot2,998\cdot10^8}{9,612\cdot10^{-15}}\approx2,07\cdot10^{-11}~m
+# En kortare våglängd kräver mer energi
+En sådan foton skulle ha större energi än elektronen har. Det strider mot energiprincipen.
+= Den kortaste våglängden är 2,07·10⁻¹¹ m. En foton kan inte få mer energi än elektronen har.
+## 4.51
+? Hur stor energi har en foton? Vart tar energin vägen när en elektron slås loss?
+?a Hur stor energi har en foton? Hur mycket av den blir rörelseenergi?
+?b Hur stort är utträdesarbetet? Hur stor energi har en foton som precis räcker till?
+?c Hur stor energi har en foton med den nya våglängden? Räcker den?
+# Fotonens energi: \(E=\dfrac{hc}{\lambda}\)
+$ E=\frac{6,626\cdot10^{-34}\cdot2,998\cdot10^8}{400\cdot10^{-9}}\approx4,966\cdot10^{-19}~J
+# Räkna om till elektronvolt: \(1~\text{eV}=1,602\cdot10^{-19}~\text{J}\)
+$ E=\frac{4,966\cdot10^{-19}}{1,602\cdot10^{-19}}\approx3,10~eV
+# Fotonens energi blir utträdesarbete och rörelseenergi: \(hf=W+E_k\), lös ut \(W\)
+$ W=3,10-0,80=2,30~eV
+a)
+= Utträdesarbetet är 2,30 eV.
+b)
+# Vid gränsvåglängden räcker fotonens energi precis till utträdesarbetet: \(W=\dfrac{hc}{\lambda}\), lös ut \(\lambda\)
+$ \lambda=\frac{6,626\cdot10^{-34}\cdot2,998\cdot10^8}{2,30\cdot1,602\cdot10^{-19}}\approx539\cdot10^{-9}~m
+= Gränsvåglängden är 539 nm.
+c)
+# Fotonens energi vid 600 nm: \(E=\dfrac{hc}{\lambda}\)
+$ E=\frac{6,626\cdot10^{-34}\cdot2,998\cdot10^8}{600\cdot10^{-9}\cdot1,602\cdot10^{-19}}\approx2,07~eV
+# Jämför med utträdesarbetet
+Energin 2,07 eV är mindre än 2,30 eV. Högre intensitet ger fler fotoner, men varje foton har fortfarande för liten energi.
+= Inga elektroner sänds ut, hur stark belysningen än är.
+## 4.60
+? Teckna sambandet mellan fotonens energi, utträdesarbetet och stoppotentialen för båda våglängderna. Vad är lika?
+?a Vad är lika i de två mätningarna? Hur kan du få bort den storheten?
+?b Hur stor energi har fotonerna i en av mätningarna? Hur mycket av den blir rörelseenergi?
+?c Hur många okända storheter finns det i sambandet?
+a)
+# Fotonens energi blir utträdesarbete och rörelseenergi: \(hf=W+E_k\) och \(E_k=eU\)
+Rörelseenergin är 1,20 eV vid 400 nm och 0,58 eV vid 500 nm.
+$ \frac{hc}{400\cdot10^{-9}}=W+1,20\cdot1,602\cdot10^{-19}
+$ \frac{hc}{500\cdot10^{-9}}=W+0,58\cdot1,602\cdot10^{-19}
+# Dra den andra ekvationen från den första
+Då försvinner \(W\).
+$ hc\left(\frac{1}{400\cdot10^{-9}}-\frac{1}{500\cdot10^{-9}}\right)=0,62\cdot1,602\cdot10^{-19}
+$ hc\cdot5,0\cdot10^5=9,932\cdot10^{-20}
+$ hc=\frac{9,932\cdot10^{-20}}{5,0\cdot10^5}\approx1,986\cdot10^{-25}~J\cdot m
+# Plancks konstant
+$ h=\frac{1,986\cdot10^{-25}}{2,998\cdot10^8}\approx6,63\cdot10^{-34}~J\cdot s
+= Produkten \(hc\) är 1,99·10⁻²⁵ J·m, och Plancks konstant är 6,63·10⁻³⁴ J·s.
+b)
+# Fotonens energi vid 400 nm: \(E=\dfrac{hc}{\lambda}\)
+$ E=\frac{1,986\cdot10^{-25}}{400\cdot10^{-9}\cdot1,602\cdot10^{-19}}\approx3,10~eV
+# Fotonens energi blir utträdesarbete och rörelseenergi: \(hf=W+E_k\), lös ut \(W\)
+$ W=3,10-1,20=1,90~eV
+= Utträdesarbetet är 1,90 eV.
+c)
+# Sambandet har två okända storheter: \(\dfrac{hc}{\lambda}=W+eU\)
+Både \(h\) och \(W\) är okända. En mätning ger bara en ekvation.
+= Två okända storheter kräver två ekvationer, och varje mätning ger en ekvation. Utträdesarbetet är detsamma i båda, eftersom metallen är densamma.
+## 4.72
+? Hur hör en fotons energi ihop med våglängden? Hur räknar man om från joule till elektronvolt?
+# Fotonens energi: \(E=\dfrac{hc}{\lambda}\)
+$ E=\frac{6,626\cdot10^{-34}\cdot2,998\cdot10^8}{450\cdot10^{-9}}\approx4,414\cdot10^{-19}~J
+# Räkna om till elektronvolt: \(1~\text{eV}=1,602\cdot10^{-19}~\text{J}\)
+$ E=\frac{4,414\cdot10^{-19}}{1,602\cdot10^{-19}}\approx2,76~eV
+= Fotonens energi är 2,76 eV.
+## 4.73
+? Hur hör en fotons energi ihop med våglängden? Hur räknar man om från joule till elektronvolt?
+# Fotonens energi: \(E=\dfrac{hc}{\lambda}\)
+$ E=\frac{6,626\cdot10^{-34}\cdot2,998\cdot10^8}{650\cdot10^{-9}}\approx3,056\cdot10^{-19}~J
+# Räkna om till elektronvolt: \(1~\text{eV}=1,602\cdot10^{-19}~\text{J}\)
+$ E=\frac{3,056\cdot10^{-19}}{1,602\cdot10^{-19}}\approx1,91~eV
+= Fotonens energi är 1,91 eV.
+## 4.74
+? Hur stor energi har en foton? Hur mycket av den går åt för att slå loss elektronen?
+# Fotonens energi: \(E=\dfrac{hc}{\lambda}\)
+$ E=\frac{6,626\cdot10^{-34}\cdot2,998\cdot10^8}{250\cdot10^{-9}}\approx7,946\cdot10^{-19}~J
+# Räkna om till elektronvolt: \(1~\text{eV}=1,602\cdot10^{-19}~\text{J}\)
+$ E=\frac{7,946\cdot10^{-19}}{1,602\cdot10^{-19}}\approx4,96~eV
+# Fotonens energi blir utträdesarbete och rörelseenergi: \(hf=W+E_k\), lös ut \(E_k\)
+$ E_k=4,96-4,50=0,46~eV
+= Den största kinetiska energin är 0,46 eV.
+## 4.75
+? Hur många joule är fotonens energi? Hur hör den ihop med våglängden?
+# Räkna om till joule: \(1~\text{eV}=1,602\cdot10^{-19}~\text{J}\)
+$ E=2,6\cdot1,602\cdot10^{-19}\approx4,165\cdot10^{-19}~J
+# Fotonens energi: \(E=\dfrac{hc}{\lambda}\), lös ut \(\lambda\)
+$ \lambda=\frac{6,626\cdot10^{-34}\cdot2,998\cdot10^8}{4,165\cdot10^{-19}}\approx477\cdot10^{-9}~m
+= Våglängden är 477 nm.
+## 4.323
+? Hur hör en fotons energi ihop med våglängden? Hur räknar man om från joule till elektronvolt?
+# Fotonens energi: \(E=\dfrac{hc}{\lambda}\)
+$ E=\frac{6,626\cdot10^{-34}\cdot2,998\cdot10^8}{620\cdot10^{-9}}\approx3,204\cdot10^{-19}~J
+# Räkna om till elektronvolt: \(1~\text{eV}=1,602\cdot10^{-19}~\text{J}\)
+$ E=\frac{3,204\cdot10^{-19}}{1,602\cdot10^{-19}}=2,00~eV
+= Fotonens energi är 2,00 eV.
+## 4.339
+? Hur hör en fotons energi ihop med våglängden? Hur räknar man om från joule till elektronvolt?
+# Fotonens energi: \(E=\dfrac{hc}{\lambda}\)
+$ E=\frac{6,626\cdot10^{-34}\cdot2,998\cdot10^8}{470\cdot10^{-9}}\approx4,227\cdot10^{-19}~J
+# Räkna om till elektronvolt: \(1~\text{eV}=1,602\cdot10^{-19}~\text{J}\)
+$ E=\frac{4,227\cdot10^{-19}}{1,602\cdot10^{-19}}\approx2,64~eV
+= Fotonens energi är 2,64 eV.
+## 4.340
+? Hur många joule är fotonens energi? Hur hör den ihop med våglängden?
+# Räkna om till joule: \(1~\text{eV}=1,602\cdot10^{-19}~\text{J}\)
+$ E=1,80\cdot1,602\cdot10^{-19}\approx2,884\cdot10^{-19}~J
+# Fotonens energi: \(E=\dfrac{hc}{\lambda}\), lös ut \(\lambda\)
+$ \lambda=\frac{6,626\cdot10^{-34}\cdot2,998\cdot10^8}{2,884\cdot10^{-19}}\approx689\cdot10^{-9}~m
+= Fotonens våglängd är 689 nm.
+## 4.341
+? Hur hör en fotons energi ihop med våglängden? Hur räknar man om från joule till elektronvolt?
+# Fotonens energi: \(E=\dfrac{hc}{\lambda}\)
+$ E=\frac{6,626\cdot10^{-34}\cdot2,998\cdot10^8}{850\cdot10^{-9}}\approx2,337\cdot10^{-19}~J
+# Räkna om till elektronvolt: \(1~\text{eV}=1,602\cdot10^{-19}~\text{J}\)
+$ E=\frac{2,337\cdot10^{-19}}{1,602\cdot10^{-19}}\approx1,46~eV
+= Fotonens energi är 1,46 eV.
+## 4.342
+? Hur stor energi har en foton? Hur mycket energi sänder lasern ut på en sekund?
+# Fotonens energi: \(E=\dfrac{hc}{\lambda}\)
+$ E=\frac{6,626\cdot10^{-34}\cdot2,998\cdot10^8}{650\cdot10^{-9}}\approx3,056\cdot10^{-19}~J
+# Lasern sänder ut 2,0 mJ per sekund: \(P=\dfrac{E}{t}\)
+$ \frac{2,0\cdot10^{-3}}{3,056\cdot10^{-19}}\approx6,54\cdot10^{15}
+= Lasern sänder ut 6,5·10¹⁵ fotoner per sekund.
+## 4.343
+? Hur stor energi har en foton? Hur mycket energi sänder lasern ut på en sekund?
+# Fotonens energi: \(E=\dfrac{hc}{\lambda}\)
+$ E=\frac{6,626\cdot10^{-34}\cdot2,998\cdot10^8}{405\cdot10^{-9}}\approx4,905\cdot10^{-19}~J
+# Lasern sänder ut 5,0 mJ per sekund: \(P=\dfrac{E}{t}\)
+$ \frac{5,0\cdot10^{-3}}{4,905\cdot10^{-19}}\approx1,02\cdot10^{16}
+= Lasern sänder ut 1,0·10¹⁶ fotoner per sekund.
+## GY25-FY2-FOTO-01
+? Vad händer med varje fotons energi när frekvensen ökar? Ändras utträdesarbetet?
+# Fotonens energi blir utträdesarbete och rörelseenergi: \(hf=W+E_k\)
+Högre frekvens ger större energi \(hf\) hos varje foton. Utträdesarbetet \(W\) är detsamma för samma metall, så mer energi blir kvar till rörelseenergi.
+= Elektronernas maximala rörelseenergi ökar.
+## GY25-FY2-FOTO-02
+? Hur mycket av fotonens energi blir kvar när elektronen har slagits loss?
+# Fotonens energi blir utträdesarbete och rörelseenergi: \(hf=W+E_k\), lös ut \(E_k\)
+$ E_k=3,5-2,2=1,3~eV
+# Stoppspänningen ger den största rörelseenergin: \(E_k=eU\), lös ut \(U\)
+Energin 1,3 eV motsvarar spänningen 1,3 V.
+= Den maximala rörelseenergin är 1,3 eV och stoppspänningen är 1,3 V.
+## GY25-FY2-FOTO-03
+? Vad ändras när intensiteten ökar, och vad ändras när frekvensen ökar?
+# Dubbelt så hög intensitet ger dubbelt så många fotoner
+Fler fotoner slår loss fler elektroner. Varje foton har fortfarande energin \(hf\), så varje elektron får lika mycket energi som förut. Stoppspänningen är därför oförändrad.
+# Dubbelt så hög frekvens ger varje foton dubbelt så stor energi: \(hf=W+E_k\)
+Utträdesarbetet är detsamma. Mer energi blir kvar till rörelseenergi, och då krävs högre spänning för att stoppa elektronerna.
+= Intensiteten bestämmer antalet fotoner och därmed antalet elektroner. Frekvensen bestämmer energin hos varje foton och därmed stoppspänningen.
+## GY25-FY2-EXP-03
+? Hur hör stoppspänningen ihop med frekvensen? Skriv sambandet på formen \(y=kx+m\).
+# Fotonens energi blir utträdesarbete och rörelseenergi: \(hf=W+E_k\) och \(E_k=eU_s\)
+$ hf=W+eU_s
+# Lös ut \(U_s\)
+$ U_s=\frac{h}{e}\cdot f-\frac{W}{e}
+Det är en rät linje med lutningen \(k=\dfrac{h}{e}\).
+# Plancks konstant ur lutningen
+$ h=e\cdot k
+= En rät linje ska anpassas till mätpunkterna. Plancks konstant är linjens lutning gånger elementarladdningen.
+## 4.355
+? Hur stor energi har en foton? Hur mycket av den blir rörelseenergi?
+# Fotonens energi: \(E=hf\)
+$ E=6,626\cdot10^{-34}\cdot3,00\cdot10^{15}\approx1,988\cdot10^{-18}~J
+# Räkna om till elektronvolt: \(1~\text{eV}=1,602\cdot10^{-19}~\text{J}\)
+$ E=\frac{1,988\cdot10^{-18}}{1,602\cdot10^{-19}}\approx12,4~eV
+# Fotonens energi blir utträdesarbete och rörelseenergi: \(hf=W+E_k\), lös ut \(W\)
+$ W=12,4-6,1=6,3~eV
+= Utträdesarbetet är 6,3 eV.
+## 4.356
+? Hur mycket rörelseenergi får elektronerna vid gränsvåglängden?
+# Vid gränsvåglängden räcker fotonens energi precis till utträdesarbetet: \(W=\dfrac{hc}{\lambda}\)
+$ W=\frac{6,626\cdot10^{-34}\cdot2,998\cdot10^8}{485\cdot10^{-9}}\approx4,096\cdot10^{-19}~J
+# Räkna om till elektronvolt: \(1~\text{eV}=1,602\cdot10^{-19}~\text{J}\)
+$ W=\frac{4,096\cdot10^{-19}}{1,602\cdot10^{-19}}\approx2,56~eV
+= Metallens utträdesarbete är 2,56 eV.
+## 4.357
+? Hur stor energi har fotonerna? Vad är lika för de två metallerna?
+# Fotonens energi blir utträdesarbete och rörelseenergi: \(hf=W+E_k\)
+$ hf=2,75+0,68=3,43~eV
+# Samma fotoner träffar den andra metallen, lös ut \(E_k\)
+$ E_k=3,43-2,17=1,26~eV
+= Elektronernas största rörelseenergi blir 1,26 eV.
+## 4.358
+? Hur stor energi har en foton? Hur stor rörelseenergi har de snabbaste elektronerna?
+?a Hur hör en fotons energi ihop med våglängden?
+?b Hur stor rörelseenergi har de snabbaste elektronerna?
+?c Hur stor energi har en foton som precis kan slå loss en elektron?
+a)
+# Fotonens energi: \(E=\dfrac{hc}{\lambda}\)
+$ E=\frac{6,626\cdot10^{-34}\cdot2,998\cdot10^8}{625\cdot10^{-9}}\approx3,178\cdot10^{-19}~J
+# Räkna om till elektronvolt: \(1~\text{eV}=1,602\cdot10^{-19}~\text{J}\)
+$ E=\frac{3,178\cdot10^{-19}}{1,602\cdot10^{-19}}\approx1,98~eV
+= Fotonens energi är 1,98 eV.
+b)
+# Elektronernas rörelseenergi: \(E_k=\dfrac{mv^2}{2}\)
+$ E_k=\frac{9,109\cdot10^{-31}\cdot(4,60\cdot10^5)^2}{2}\approx9,637\cdot10^{-20}~J
+# Räkna om till elektronvolt: \(1~\text{eV}=1,602\cdot10^{-19}~\text{J}\)
+$ E_k=\frac{9,637\cdot10^{-20}}{1,602\cdot10^{-19}}\approx0,602~eV
+# Fotonens energi blir utträdesarbete och rörelseenergi: \(hf=W+E_k\), lös ut \(W\)
+$ W=1,98-0,602\approx1,38~eV
+= Metallens utträdesarbete är 1,38 eV.
+c)
+# Vid gränsfrekvensen räcker fotonens energi precis till utträdesarbetet: \(W=hf\), lös ut \(f\)
+$ f=\frac{1,38\cdot1,602\cdot10^{-19}}{6,626\cdot10^{-34}}\approx3,34\cdot10^{14}~Hz
+= Gränsfrekvensen är 3,34·10¹⁴ Hz.
+## 4.359
+? Hur stor energi har en foton som precis kan slå loss en elektron?
+?a Hur stor energi har en foton som precis kan slå loss en elektron?
+?b Hur stor energi har en foton som precis kan slå loss en elektron? Vilken våglängd har den?
+?c Hur stor energi har en foton? Hur stor rörelseenergi ska motspänningen stoppa?
+a)
+# Vid gränsfrekvensen räcker fotonens energi precis till utträdesarbetet: \(W=hf\), lös ut \(f\)
+$ f=\frac{4,20\cdot1,602\cdot10^{-19}}{6,626\cdot10^{-34}}\approx1,02\cdot10^{15}~Hz
+= Gränsfrekvensen är 1,02·10¹⁵ Hz.
+b)
+# Vid gränsvåglängden räcker fotonens energi precis till utträdesarbetet: \(W=\dfrac{hc}{\lambda}\), lös ut \(\lambda\)
+$ \lambda=\frac{6,626\cdot10^{-34}\cdot2,998\cdot10^8}{4,20\cdot1,602\cdot10^{-19}}\approx2,95\cdot10^{-7}~m
+= Gränsvåglängden är 2,95·10⁻⁷ m.
+c)
+# Fotonens energi: \(E=\dfrac{hc}{\lambda}\)
+$ E=\frac{6,626\cdot10^{-34}\cdot2,998\cdot10^8}{180\cdot10^{-9}}\approx1,1036\cdot10^{-18}~J
+# Räkna om till elektronvolt: \(1~\text{eV}=1,602\cdot10^{-19}~\text{J}\)
+$ E=\frac{1,1036\cdot10^{-18}}{1,602\cdot10^{-19}}\approx6,89~eV
+# Fotonens energi blir utträdesarbete och rörelseenergi: \(hf=W+E_k\), lös ut \(E_k\)
+$ E_k=6,89-4,20=2,69~eV
+# Motspänningen ger den största rörelseenergin: \(E_k=eU\)
+Elektroner med energin 2,69 eV stoppas av 2,69 V.
+= Motspänningen är 2,69 V.
+## 4.360
+? Vad säger motspänningen om elektronernas energi? Vart tar resten av fotonens energi vägen?
+?a Hur stor energi har en foton av det gröna ljuset? Vad säger motspänningen om elektronernas energi?
+?b Hur stor energi har en foton av det gula ljuset? Hur mycket av den blir rörelseenergi?
+a)
+# Fotonens energi: \(E=\dfrac{hc}{\lambda}\)
+$ E=\frac{6,626\cdot10^{-34}\cdot2,998\cdot10^8}{546,1\cdot10^{-9}}\approx3,6376\cdot10^{-19}~J
+# Räkna om till elektronvolt: \(1~\text{eV}=1,602\cdot10^{-19}~\text{J}\)
+$ E=\frac{3,6376\cdot10^{-19}}{1,602\cdot10^{-19}}\approx2,271~eV
+# Motspänningen ger den största rörelseenergin: \(E_k=eU\)
+Motspänningen 0,376 V ger rörelseenergin 0,376 eV.
+# Fotonens energi blir utträdesarbete och rörelseenergi: \(hf=W+E_k\), lös ut \(W\)
+$ W=2,271-0,376\approx1,895~eV
+= Katodens utträdesarbete är 1,89 eV.
+b)
+# Fotonens energi: \(E=\dfrac{hc}{\lambda}\)
+$ E=\frac{6,626\cdot10^{-34}\cdot2,998\cdot10^8}{587,5\cdot10^{-9}}\approx3,3812\cdot10^{-19}~J
+# Räkna om till elektronvolt: \(1~\text{eV}=1,602\cdot10^{-19}~\text{J}\)
+$ E=\frac{3,3812\cdot10^{-19}}{1,602\cdot10^{-19}}\approx2,111~eV
+# Fotonens energi blir utträdesarbete och rörelseenergi: \(hf=W+E_k\), lös ut \(E_k\)
+Utträdesarbetet är 1,895 eV.
+$ E_k=2,111-1,895=0,216~eV
+# Motspänningen ger den största rörelseenergin: \(E_k=eU\)
+Elektroner med energin 0,216 eV stoppas av 0,216 V.
+= Motspänningen är 0,216 V.
+## 4.362
+? Hur stor energi har en foton? Vart tar energin vägen när en elektron slås loss?
+?a Hur hör en fotons energi ihop med våglängden?
+?b Hur mycket av fotonens energi går åt för att slå loss elektronen?
+?c Hur stor energi har en foton som precis kan slå loss en elektron?
+a)
+# Fotonens energi: \(E=\dfrac{hc}{\lambda}\)
+$ E=\frac{6,626\cdot10^{-34}\cdot2,998\cdot10^8}{0,300\cdot10^{-6}}\approx6,622\cdot10^{-19}~J
+# Räkna om till elektronvolt: \(1~\text{eV}=1,602\cdot10^{-19}~\text{J}\)
+$ E=\frac{6,622\cdot10^{-19}}{1,602\cdot10^{-19}}\approx4,13~eV
+= Fotonernas energi är 4,13 eV.
+b)
+# Fotonens energi blir utträdesarbete och rörelseenergi: \(hf=W+E_k\), lös ut \(E_k\)
+Fotonenergin är 4,13 eV.
+$ E_k=4,13-2,46=1,67~eV
+= Elektronernas största rörelseenergi är 1,67 eV.
+c)
+# Vid gränsfrekvensen räcker fotonens energi precis till utträdesarbetet: \(W=hf\), lös ut \(f\)
+$ f=\frac{2,46\cdot1,602\cdot10^{-19}}{6,626\cdot10^{-34}}\approx5,95\cdot10^{14}~Hz
+= Gränsfrekvensen är 5,95·10¹⁴ Hz.
+## 4.363
+? Hur stor energi har en foton som precis kan slå loss en elektron? Vad händer med överskottet hos de andra?
+?a Hur stor energi har en foton som precis kan slå loss en elektron?
+?b Hur mycket av fotonens energi blir rörelseenergi? Hur hör den ihop med farten?
+a)
+# Vid gränsfrekvensen räcker fotonens energi precis till utträdesarbetet: \(W=hf\), lös ut \(f\)
+$ f=\frac{4,31\cdot1,602\cdot10^{-19}}{6,626\cdot10^{-34}}\approx1,04\cdot10^{15}~Hz
+= Gränsfrekvensen är 1,04·10¹⁵ Hz.
+b)
+# Fotonens energi blir utträdesarbete och rörelseenergi: \(hf=W+E_k\), lös ut \(E_k\)
+$ E_k=5,50-4,31=1,19~eV
+# Räkna om till joule: \(1~\text{eV}=1,602\cdot10^{-19}~\text{J}\)
+$ E_k=1,19\cdot1,602\cdot10^{-19}\approx1,906\cdot10^{-19}~J
+# Rörelseenergi: \(E_k=\dfrac{mv^2}{2}\), lös ut \(v\)
+$ v=\sqrt{\frac{2\cdot1,906\cdot10^{-19}}{9,109\cdot10^{-31}}}\approx6,47\cdot10^5~m/s
+= Elektronernas största fart är 6,47·10⁵ m/s.
+## 4.364
+? Hur stor energi har en foton? I vilken metall räcker den för att slå loss en elektron?
+# Fotonens energi: \(E=\dfrac{hc}{\lambda}\)
+$ E=\frac{6,626\cdot10^{-34}\cdot2,998\cdot10^8}{400\cdot10^{-9}}\approx4,966\cdot10^{-19}~J
+# Räkna om till elektronvolt: \(1~\text{eV}=1,602\cdot10^{-19}~\text{J}\)
+$ E=\frac{4,966\cdot10^{-19}}{1,602\cdot10^{-19}}\approx3,10~eV
+Energin räcker bara i litium, där utträdesarbetet är 2,30 eV.
+# Fotonens energi blir utträdesarbete och rörelseenergi: \(hf=W+E_k\), lös ut \(E_k\)
+$ E_k=3,10-2,30=0,80~eV
+= Elektronernas största rörelseenergi är 0,80 eV.
+## 4.365
+? Hur stor energi har en foton i varje mätning? Vad säger bromsspänningen om elektronernas energi?
+# Fotonens energi vid 254 nm: \(E=\dfrac{hc}{\lambda}\)
+$ E=\frac{6,626\cdot10^{-34}\cdot2,998\cdot10^8}{254\cdot10^{-9}\cdot1,602\cdot10^{-19}}\approx4,882~eV
+# Fotonens energi blir utträdesarbete och rörelseenergi: \(hf=W+E_k\), lös ut \(W\)
+Bromsspänningen 3,00 V ger rörelseenergin 3,00 eV.
+$ W=4,882-3,00=1,882~eV
+# Samma beräkning vid 436 nm
+$ E=\frac{6,626\cdot10^{-34}\cdot2,998\cdot10^8}{436\cdot10^{-9}\cdot1,602\cdot10^{-19}}\approx2,844~eV
+$ W=2,844-0,900=1,944~eV
+# Medelvärdet av mätningarna
+$ \frac{1,882+1,944}{2}\approx1,91~eV
+= Utträdesarbetet är 1,91 eV.
+## 4.479
+? Hur många joule är fotonens energi? Hur hör den ihop med frekvensen och våglängden?
+?a Hur många joule är fotonens energi? Hur hör den ihop med frekvensen?
+?b Hur många joule är fotonens energi? Hur hör den ihop med våglängden?
+# Räkna om till joule: \(1~\text{eV}=1,602\cdot10^{-19}~\text{J}\)
+$ E=3,1\cdot1,602\cdot10^{-19}\approx4,966\cdot10^{-19}~J
+a)
+# Fotonens energi: \(E=hf\), lös ut \(f\)
+$ f=\frac{4,966\cdot10^{-19}}{6,626\cdot10^{-34}}\approx7,5\cdot10^{14}~Hz
+= Fotonens frekvens är 7,5·10¹⁴ Hz.
+b)
+# Fotonens energi: \(E=\dfrac{hc}{\lambda}\), lös ut \(\lambda\)
+$ \lambda=\frac{6,626\cdot10^{-34}\cdot2,998\cdot10^8}{4,966\cdot10^{-19}}\approx4,0\cdot10^{-7}~m
+= Fotonens våglängd är 4,0·10⁻⁷ m.
+## 4.481
+? Hur stor energi har en foton? Hur mycket energi sänder sändaren ut på en sekund?
+# Fotonens energi: \(E=hf\)
+$ E=6,626\cdot10^{-34}\cdot99,7\cdot10^6\approx6,606\cdot10^{-26}~J
+# Sändaren sänder ut 150 kJ per sekund: \(P=\dfrac{E}{t}\)
+$ \frac{150\cdot10^3}{6,606\cdot10^{-26}}\approx2,27\cdot10^{30}
+= Sändaren sänder ut 2,27·10³⁰ fotoner per sekund.
+## 4.482
+? Hur stor effekt kommer in genom pupillen? Hur stor energi har en foton?
+# Effekten genom pupillen: \(I=\dfrac{P}{A}\), lös ut \(P\)
+Pupillens radie är 4,25 mm.
+$ P=4,00\cdot10^{-11}\cdot\pi\cdot(4,25\cdot10^{-3})^2\approx2,270\cdot10^{-15}~W
+# Fotonens energi: \(E=\dfrac{hc}{\lambda}\)
+$ E=\frac{6,626\cdot10^{-34}\cdot2,998\cdot10^8}{500\cdot10^{-9}}\approx3,973\cdot10^{-19}~J
+# Antalet fotoner per sekund
+$ \frac{2,270\cdot10^{-15}}{3,973\cdot10^{-19}}\approx5710
+= Det kommer in 5 710 fotoner i ögat per sekund.
+## 4.483
+? Hur stor energi har en foton av varje sort? Hur mycket energi sänder lasern ut på en sekund?
+?a Hur hör en fotons energi ihop med våglängden?
+?b Hur hör en fotons energi ihop med våglängden?
+?c Hur stor energi har en foton från lasern? Hur mycket energi sänder den ut på en sekund?
+a)
+# Fotonens energi: \(E=\dfrac{hc}{\lambda}\)
+$ E=\frac{6,626\cdot10^{-34}\cdot2,998\cdot10^8}{2,0\cdot10^{-6}}\approx9,932\cdot10^{-20}~J
+# Räkna om till elektronvolt: \(1~\text{eV}=1,602\cdot10^{-19}~\text{J}\)
+$ E=\frac{9,932\cdot10^{-20}}{1,602\cdot10^{-19}}\approx0,62~eV
+= En foton från lasern har energin 0,62 eV.
+b)
+# Fotonens energi: \(E=\dfrac{hc}{\lambda}\)
+$ E=\frac{6,626\cdot10^{-34}\cdot2,998\cdot10^8}{7,0\cdot10^{-8}}\approx2,838\cdot10^{-18}~J
+# Räkna om till elektronvolt: \(1~\text{eV}=1,602\cdot10^{-19}~\text{J}\)
+$ E=\frac{2,838\cdot10^{-18}}{1,602\cdot10^{-19}}\approx18~eV
+= En foton från UV-lampan har energin 18 eV.
+c)
+# Fotonens energi: \(E=\dfrac{hc}{\lambda}\)
+$ E=\frac{6,626\cdot10^{-34}\cdot2,998\cdot10^8}{2,0\cdot10^{-6}}\approx9,932\cdot10^{-20}~J
+# Lasern sänder ut 200 J per sekund: \(P=\dfrac{E}{t}\)
+$ \frac{200}{9,932\cdot10^{-20}}\approx2,0\cdot10^{21}
+= Lasern sänder ut 2,0·10²¹ fotoner per sekund.
+## 4.484
+? Hur hör en fotons energi ihop med våglängden och frekvensen?
+?a Hur hör en fotons energi ihop med våglängden?
+?b Hur hör en fotons energi ihop med frekvensen?
+a)
+# Fotonens energi: \(E=\dfrac{hc}{\lambda}\), lös ut \(\lambda\)
+$ \lambda=\frac{6,626\cdot10^{-34}\cdot2,998\cdot10^8}{1,22\cdot10^{-18}}\approx1,63\cdot10^{-7}~m
+= Fotonens våglängd är 1,63·10⁻⁷ m.
+b)
+# Fotonens energi: \(E=hf\), lös ut \(f\)
+$ f=\frac{1,22\cdot10^{-18}}{6,626\cdot10^{-34}}\approx1,84\cdot10^{15}~Hz
+= Fotonens frekvens är 1,84·10¹⁵ Hz.
+## 4.486
+? Hur stor energi har fotonen? Vilken fart ger den energin åt bakterien?
+?a Hur hör en fotons energi ihop med våglängden?
+?b Hur många kilogram är 0,5 pg? Hur hör rörelseenergin ihop med farten?
+a)
+# Fotonens energi: \(E=\dfrac{hc}{\lambda}\)
+$ E=\frac{6,626\cdot10^{-34}\cdot2,998\cdot10^8}{505\cdot10^{-9}}\approx3,934\cdot10^{-19}~J
+# Räkna om till elektronvolt: \(1~\text{eV}=1,602\cdot10^{-19}~\text{J}\)
+$ E=\frac{3,934\cdot10^{-19}}{1,602\cdot10^{-19}}\approx2,46~eV
+= Fotonen har energin 2,46 eV.
+b)
+# Rörelseenergi: \(E_k=\dfrac{mv^2}{2}\), lös ut \(v\)
+Fotonens energi är 3,9·10⁻¹⁹ J. Bakteriens massa är 0,5·10⁻¹⁵ kg.
+$ v=\sqrt{\frac{2\cdot3,9\cdot10^{-19}}{0,5\cdot10^{-15}}}\approx0,040~m/s
+= Bakterien får farten 0,04 m/s.
+## 4.487
+? Hur hör energi ihop med effekt och tid? Hur stor energi har en foton?
+?a Hur hör energi ihop med effekt och tid?
+?b Hur stor energi har en foton? Hur många sådana ryms i pulsens energi?
+a)
+# Energin i en puls: \(P=\dfrac{E}{t}\), lös ut \(E\)
+$ E=0,600\cdot20,0\cdot10^{-3}=0,0120~J
+= En puls innehåller 0,0120 J.
+b)
+# Fotonens energi: \(E=\dfrac{hc}{\lambda}\)
+$ E=\frac{6,626\cdot10^{-34}\cdot2,998\cdot10^8}{652\cdot10^{-9}}\approx3,047\cdot10^{-19}~J
+# Antalet fotoner i en puls med energin 0,0120 J
+$ \frac{0,0120}{3,047\cdot10^{-19}}\approx3,94\cdot10^{16}
+= En puls innehåller 3,94·10¹⁶ fotoner.
+## 4.488
+? Hur mycket energi behöver glasplattan? Hur stor energi har en foton?
+?a Hur mycket energi behöver glasplattan? Hur stor energi har en foton?
+?b Hur mycket energi behöver glasplattan? Hur stor energi har en foton?
+# Energin som plattan behöver: \(E=cm\Delta T\)
+$ E=840\cdot0,50\cdot2,0=840~J
+a)
+# Energin hos en infraröd foton: \(E=\dfrac{hc}{\lambda}\)
+$ E=\frac{6,626\cdot10^{-34}\cdot2,998\cdot10^8}{6,0\cdot10^{-5}}\approx3,311\cdot10^{-21}~J
+# Antalet fotoner
+$ \frac{840}{3,311\cdot10^{-21}}\approx2,5\cdot10^{23}
+= Det krävs 2,5·10²³ infraröda fotoner.
+b)
+# Energin hos en blå foton: \(E=\dfrac{hc}{\lambda}\)
+$ E=\frac{6,626\cdot10^{-34}\cdot2,998\cdot10^8}{4,70\cdot10^{-7}}\approx4,227\cdot10^{-19}~J
+# Antalet fotoner
+$ \frac{840}{4,227\cdot10^{-19}}\approx2,0\cdot10^{21}
+= Det krävs 2,0·10²¹ blå fotoner.
+## 4.489
+? Hur hör en fotons rörelsemängd ihop med energin och våglängden?
+?a Hur hör en fotons energi ihop med rörelsemängden?
+?b Hur hör en fotons våglängd ihop med rörelsemängden?
+a)
+# Fotonens energi: \(E=\dfrac{hc}{\lambda}=pc\)
+$ E=8,24\cdot10^{-28}\cdot2,998\cdot10^8\approx2,470\cdot10^{-19}~J
+# Räkna om till elektronvolt: \(1~\text{eV}=1,602\cdot10^{-19}~\text{J}\)
+$ E=\frac{2,470\cdot10^{-19}}{1,602\cdot10^{-19}}\approx1,54~eV
+= Fotonens energi är 1,54 eV.
+b)
+# Fotonens rörelsemängd: \(p=\dfrac{h}{\lambda}\), lös ut \(\lambda\)
+$ \lambda=\frac{6,626\cdot10^{-34}}{8,24\cdot10^{-28}}\approx8,04\cdot10^{-7}~m
+= Fotonens våglängd är 8,04·10⁻⁷ m.
+## 4.493
+? Hur många elektroner per sekund är 0,42 µA? Hur stor energi har en foton?
+# Antalet elektroner per sekund: \(I=\dfrac{Q}{t}\)
+Varje elektron har laddningen \(1,602\cdot10^{-19}\) C.
+$ \frac{0,42\cdot10^{-6}}{1,602\cdot10^{-19}}\approx2,622\cdot10^{12}
+Lika många fotoner behövs varje sekund.
+# Fotonens energi: \(E=\dfrac{hc}{\lambda}\)
+$ E=\frac{6,626\cdot10^{-34}\cdot2,998\cdot10^8}{550\cdot10^{-9}}\approx3,612\cdot10^{-19}~J
+# Ljusets effekt är energin per sekund
+$ P=2,622\cdot10^{12}\cdot3,612\cdot10^{-19}\approx9,5\cdot10^{-7}~W
+= Ljuset måste ha effekten 9,5·10⁻⁷ W.
+## 4.494
+? Hur stor energi har en foton? Hur mycket energi sänder eldflugan ut?
+?a Hur hör en fotons energi ihop med våglängden?
+?b Hur många gånger ryms 0,30 eV i fotonens energi? Räcker det med en del av en reaktion?
+?c Hur mycket energi sänder eldflugan ut på 100 ms? Hur stor energi har en foton?
+a)
+# Fotonens energi: \(E=\dfrac{hc}{\lambda}\)
+$ E=\frac{6,626\cdot10^{-34}\cdot2,998\cdot10^8}{550\cdot10^{-9}}\approx3,612\cdot10^{-19}~J
+# Räkna om till elektronvolt: \(1~\text{eV}=1,602\cdot10^{-19}~\text{J}\)
+$ E=\frac{3,612\cdot10^{-19}}{1,602\cdot10^{-19}}\approx2,25~eV
+= En foton har energin 2,25 eV.
+b)
+# Antalet reaktioner som ger fotonens energi, 2,25 eV
+$ \frac{2,25}{0,30}=7,5
+Sju reaktioner räcker inte.
+= Det behövs minst 8 reaktioner.
+c)
+# Energin som sänds ut: \(P=\dfrac{E}{t}\), lös ut \(E\)
+$ E=1,2\cdot10^{-3}\cdot0,100=1,2\cdot10^{-4}~J
+# Fotonens energi: \(E=\dfrac{hc}{\lambda}\)
+$ E=\frac{6,626\cdot10^{-34}\cdot2,998\cdot10^8}{550\cdot10^{-9}}\approx3,612\cdot10^{-19}~J
+# Antalet fotoner
+$ \frac{1,2\cdot10^{-4}}{3,612\cdot10^{-19}}\approx3,32\cdot10^{14}
+= Eldflugan sänder ut 3,3·10¹⁴ fotoner.

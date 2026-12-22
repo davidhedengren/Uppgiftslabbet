@@ -38,6 +38,8 @@ Kvalitetslyftet fas 5, påbörjat 2026-12-22 (Claude Code). 1 471 av 1 928 facit
 | Elektromagnetiska vågor (`em_vagor`) | 28 | 2026-12-22 |
 | Vågrörelselära (`vagrorelselara`) | 32 | 2026-12-22 |
 | Temperaturstrålning (`temperaturstralning`) | 23 | 2026-12-22 |
+| Stråloptik (`straloptik`) | 60 | 2026-12-22 |
+| Ljus som partikelström (`ljus_partikelstrom`) | 43 | 2026-12-22 |
 
 ## Ronder
 
@@ -135,6 +137,14 @@ Kvalitetslyftet fas 5, påbörjat 2026-12-22 (Claude Code). 1 471 av 1 928 facit
 - Ledtrådarna i temperaturstrålning räknade upp båda lagarna oavsett uppgift. De frågar nu efter rätt samband.
 - Facit räknar om till kelvin i ett eget steg.
 
+### Rond 13, 2026-12-22
+
+- I 4.415 var brytningsindex för rött och blått ljus omkastade. Blått ljus har högst index i både diamant och glas. Svaret är detsamma.
+- Brytningsindex för vatten och is stod i frågan på 4.368, 4.369, 4.389, 4.394, 4.410 och 4.441. De står nu i kgInstruktion, även på delkorten.
+- 4.344 (1,7), 4.347 (1,70), 4.339 (470 nm), 4.340 (1,80 eV) och 4.75 (2,6 eV) var nästan lika andra kort och har fått egna tal.
+- Fotonkorten räknar i joule och gör om till elektronvolt i ett eget steg. Genvägen 1240 eV·nm är borttagen, för den står inte i formelsamlingen.
+- 4.488 har hela frågan i varje deluppgift.
+
 ## Kvar att göra
 
-- 376 facit utan rubriker.
+- 273 facit utan rubriker.

@@ -34,6 +34,9 @@ DELAR2 = {
 }
 DELAR2['2.510'] = ('a', 'Ett negativt värde betyder under jämviktsläget.')
 DELAR2['3.406'] = ('b', r'Koppars resistivitet är \\(1{,}7\\cdot10^{-8}\\) Ωm.')
+VATTENINDEX = 'Vattnets brytningsindex är 1,33.'
+DELAR2 |= {i: (d, VATTENINDEX) for i, d in (('4.368', 'b'), ('4.369', 'b'), ('4.389', 'b'), ('4.410', 'bc'), ('4.441', 'b'))}
+DELAR2['4.394'] = ('ab', 'Isens brytningsindex är 1,309. Vattnets brytningsindex är 1,333.')
 VATTEN = 'Vattnets densitet är 998 kg/m³.'
 GULD = 'Guld har densiteten 19,3 g/cm³ och silver 10,5 g/cm³.'
 DELAR1 = {
@@ -69,8 +72,16 @@ def kortgranser(rå, uid):
 
 def delgranser(rå, a, b, etikett):
     m = re.compile(rf'\n( +)"etikett": "{etikett}"').search(rå, a, b)
-    n = len(m[1])
-    return rå.rindex('\n' + ' ' * (n - 2) + '{', a, m.start()) + 1, re.compile(r'\n {%d}\}' % (n - 2)).search(rå, m.start(), b).end()
+    # Gå bakåt till den klammer vars objekt når förbi etiketten.
+    k = m.start() + 1
+    while True:
+        k = rå.rindex('{', a, k)
+        try:
+            slut = k + json.JSONDecoder().raw_decode(rå[k:b])[1]
+        except json.JSONDecodeError:
+            continue
+        if slut > m.start():
+            return k, slut
 
 
 def kor(fil, hela, delar, skriv):
