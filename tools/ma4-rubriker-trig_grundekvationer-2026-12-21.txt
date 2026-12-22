@@ -1,0 +1,16 @@
+## 1.699
+? Vilka två vinklar på ett varv har sinusvärdet \(\frac12\)? Hur får du med alla varv?
+# Exakt värde: \(\sin30^\circ=\frac12\)
+$ x=30^\circ
+# Sinus: \(v\) och \(180^\circ-v\)
+$ x=180^\circ-30^\circ=150^\circ
+# Lägg till hela varv
+$ x=30^\circ+n\cdot360^\circ\quad\text{eller}\quad x=150^\circ+n\cdot360^\circ
+## 1.700
+? Vilken vinkel har cosinusvärdet \(\frac{\sqrt3}{2}\)? I vilka kvadranter är cosinus negativ?
+# Exakt värde: \(\cos30^\circ=\frac{\sqrt3}{2}\)
+Cosinus är negativ i andra och tredje kvadranten.
+$ x=180^\circ-30^\circ=150^\circ
+# Cosinus: \(v\) och \(-v\)
+$ x=\pm150^\circ+n\cdot360^\circ
+= \(x=\pm150^\circ+n\cdot360^\circ\), där \(n\) är ett heltal.

@@ -1,0 +1,36 @@
+## 1.445
+? Hur ligger punkterna för \(v\) och \(180^\circ-v\) i förhållande till \(y\)-axeln?
+# Punkten för vinkeln \(v\) är \((\cos v, \sin v)\)
+Jämför den med punkten \((\cos(180^\circ-v), \sin(180^\circ-v))\).
+# Subtraktionsformeln för cosinus
+$ \cos(180^\circ-v)=\cos180^\circ\cos v+\sin180^\circ\sin v=-\cos v
+# Subtraktionsformeln för sinus
+$ \sin(180^\circ-v)=\sin180^\circ\cos v-\cos180^\circ\sin v=\sin v
+Punkterna är varandras spegelbilder i \(y\)-axeln.
+## 1.446
+? Vilken ekvation uppfyller alla punkter på enhetscirkeln? Tänk på en rätvinklig triangel med heltalssidor.
+# Punkter på enhetscirkeln uppfyller \(x^2+y^2=1\)
+Utgå från en rätvinklig triangel med sidorna 3, 4 och 5.
+$ 3^2+4^2=5^2
+# Dela alla termer med \(5^2\)
+$ \left(\frac35\right)^2+\left(\frac45\right)^2=1
+# Kontrollera
+$ \frac{9}{25}+\frac{16}{25}=\frac{25}{25}=1
+= Till exempel \(\left(\frac35, \frac45\right)\).
+## 1.447
+? Vad är \(|\sin v|\) och \(|\cos v|\) för avstånd på enhetscirkeln? När är de lika långa?
+# \(|\sin v|\) och \(|\cos v|\) är punktens avstånd till axlarna
+\(|\sin v|\) är avståndet till \(x\)-axeln och \(|\cos v|\) är avståndet till \(y\)-axeln.
+# Punkten ligger lika långt från båda axlarna på linjerna \(y=x\) och \(y=-x\)
+Linjerna skär enhetscirkeln i fyra punkter, en mitt i varje kvadrant.
+$ v=45^\circ+n\cdot90^\circ
+= \(v=45^\circ\), \(135^\circ\), \(225^\circ\) och \(315^\circ\).
+## 1.448
+? Bestäm först \(\cos v\). Vilka tecken har sinus och cosinus i första kvadranten?
+# Trigonometriska ettan: \(\sin^2v+\cos^2v=1\)
+$ \cos^2v=1-\left(\frac35\right)^2=\frac{16}{25}
+$ \cos v=\frac45
+Cosinus är positiv i första kvadranten.
+# Dubbla vinkeln: \(\sin2v=2\sin v\cos v\)
+$ \sin2v=2\cdot\frac35\cdot\frac45=\frac{24}{25}
+= \(\sin2v=\frac{24}{25}\). Tecknet är positivt eftersom både \(\sin v\) och \(\cos v\) är positiva i första kvadranten.

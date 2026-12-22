@@ -1,0 +1,9 @@
+## 1.04
+? Vilka koordinater har en punkt på enhetscirkeln? Vilka tecken har de i varje kvadrant?
+# Punkten för vinkeln \(v\) är \((\cos v, \sin v)\)
+$ A=(\cos30^\circ, \sin30^\circ)=\left(\frac{\sqrt3}{2}, \frac12\right)
+# Vinkeln \(120^\circ\) ligger i andra kvadranten
+$ B=(-\cos60^\circ, \sin60^\circ)=\left(-\frac12, \frac{\sqrt3}{2}\right)
+# Vinkeln \(225^\circ\) ligger i tredje kvadranten
+$ C=(-\cos45^\circ, -\sin45^\circ)=\left(-\frac{1}{\sqrt2}, -\frac{1}{\sqrt2}\right)
+= \(A=\left(\frac{\sqrt3}{2}, \frac12\right)\), \(B=\left(-\frac12, \frac{\sqrt3}{2}\right)\) och \(C=\left(-\frac{1}{\sqrt2}, -\frac{1}{\sqrt2}\right)\).

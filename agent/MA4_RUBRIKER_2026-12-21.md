@@ -45,6 +45,19 @@ Arbetssättet är detsamma som i [Ma3c](MA3_RUBRIKER_2026-12-21.md).
 | Trigonometrisk problemlösning 1 (`trig_problemlosning_1`) | 20 | 2026-12-22 |
 | Sinus- och cosinuskurvor (`sinus_cosinuskurvor`) | 19 | 2026-12-22 |
 | Tangenskurvan (`tan_kurvan`) | 19 | 2026-12-22 |
+| Sinusformad kurva (`sinusformad_kurva`) | 18 | 2026-12-22 |
+| Imaginära tal (`imaginara_tal`) | 17 | 2026-12-22 |
+| Radianbegreppet (`radianbegreppet`) | 16 | 2026-12-22 |
+| Kort om derivator (`kort_om_derivator`) | 15 | 2026-12-22 |
+| Dubbla vinkeln (`dubbla_vinkeln`) | 14 | 2026-12-22 |
+| Andragradsekvationer med komplexa lösningar (`andragradsekv_komplexa`) | 13 | 2026-12-22 |
+| Enhetscirkeln och formler (`enhetscirkeln_formler`) | 4 | 2026-12-22 |
+| Additionsformler (`additionsformler`) | 4 | 2026-12-22 |
+| Trigonometriska identiteter (`trig_identiteter`) | 3 | 2026-12-22 |
+| Trigonometriska ekvationer med formler (`trig_ekv_formler`) | 2 | 2026-12-22 |
+| Trigonometriska grundekvationer (`trig_grundekvationer`) | 2 | 2026-12-22 |
+| Enhetscirkeln och trianglar (`enhetscirkeln_trianglar`) | 1 | 2026-12-22 |
+| a sin x + b cos x (`asinx_bcosx`) | 1 | 2026-12-22 |
 | Multiplikation och division i polär form (`mult_div_polar`) | 35 | 2026-12-22 |
 
 ## Fel och ändringar
@@ -166,6 +179,17 @@ Arbetssättet är detsamma som i [Ma3c](MA3_RUBRIKER_2026-12-21.md).
 - 14 facit har fått en graf. Skissuppgifterna 1.628 och 1.629 hade ingen färdig skiss i facit förut.
 - 1.548 hade en ledtråd om ekvationssystem. Den handlar nu om uppgiften.
 - Facit med flera fall (1.89, 1.94, 1.208 och 1.633) visar nu fallen i en tabell.
+
+### Rond 14, 2026-12-22
+
+- Rättat fel: 1.516 frågade om intervallet \(-540^\circ\le x\le3180^\circ\), men facit (6 lösningar) gäller \(-540^\circ\le x\le540^\circ\).
+- Samma identitet stod på fyra kort (1.28, 1.42, 1.87 och 1.510). Tre av dem har en ny. 1.251 och 1.256 var också dubbletter.
+- Potenser av \(i\): sju kort hade nästan samma tal. 4.273 tränar nu negativa exponenter och 4.295 potenslagarna. Enstaka tal är bytta i 4.57, 4.134 och 4.185.
+- Radianer: 1.27, 1.114, 1.171, 1.450 och 1.459 har nya tal. I 1.114 och 1.171 var två deluppgifter varandras svar.
+- Andragradsekvationer: 4.143, 4.144 b och 4.511 har nya tal.
+- 7 facit har fått en graf.
+
+**Alla facit i Ma4 har nu rubriker.**
 
 ## Kvar att göra
 

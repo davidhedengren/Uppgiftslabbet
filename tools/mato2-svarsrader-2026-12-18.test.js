@@ -133,7 +133,7 @@ test('rättelser i facit', () => {
   assert.deepEqual(alla().filter(([, s]) => /\\'/.test(s)).map(([id]) => id), []);
   assert.match(Q['4.05'].s, /Rötterna är \\\(1-i\\\) och \\\(-2i\\\)\./);
   assert.doesNotMatch(Q['1.510'].s, /Nyckelidé/);
-  assert.match(Q['1.510'].s, /2\\sin\^2x/);
+  assert.match(Q['1.510'].s, /1\+\\sin2x/); // ny identitet 2026-12-22
   assert.doesNotMatch(Q['1.294'].s.replace(/<p class="facit-svar">[\s\S]*?<\/p>/g, ''), /<strong>/);
   assert.match(svar(Q['4.624'].s), /Integralen är positiv/);
 });

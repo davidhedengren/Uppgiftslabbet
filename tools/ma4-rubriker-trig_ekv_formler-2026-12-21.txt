@@ -1,0 +1,25 @@
+## 1.516
+? Hur många lösningar finns på ett varv? Hur många hela varv ryms i intervallet?
+# Räkna lösningar under ett varv
+\(0,4\) ligger mellan \(-1\) och 1. Linjen \(y=0,4\) skär därför sinuskurvan två gånger per varv.
+# Räkna varv i intervallet
+$ \frac{540^\circ-(-540^\circ)}{360^\circ}=3
+Intervallet är tre hela varv. I ändpunkterna är sinus 0, så de är inte lösningar.
+$ 3\cdot2=6
+[G 1.516]
+= 6 lösningar.
+## 1.517
+? Skriv \(\cos2x\) med \(\sin x\). Vilken sorts ekvation får du i \(\sin x\)?
+# Dubbla vinkeln: \(\cos2x=1-2\sin^2x\)
+$ \sin x=1-2\sin^2x
+$ 2\sin^2x+\sin x-1=0
+# Sätt \(t=\sin x\) och använd pq-formeln
+$ t^2+\frac t2-\frac12=0
+$ t=-\frac14\pm\sqrt{\frac{1}{16}+\frac12}=-\frac14\pm\frac34
+$ t_1=\frac12\qquad t_2=-1
+# Lös \(\sin x=\frac12\) i intervallet
+$ x=30^\circ\quad\text{eller}\quad x=150^\circ
+# Lös \(\sin x=-1\) i intervallet
+$ x=270^\circ
+[G 1.517]
+= \(x=30^\circ\), \(x=150^\circ\) och \(x=270^\circ\).

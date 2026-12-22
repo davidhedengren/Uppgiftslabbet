@@ -1,0 +1,31 @@
+## 1.217
+? Utveckla de två uttrycken var för sig. Vilka termer tar ut varandra?
+# Additions- och subtraktionsformeln för sinus
+$ \sin(x+y)=\sin x\cos y+\cos x\sin y
+$ \sin(x-y)=\sin x\cos y-\cos x\sin y
+# Addera uttrycken
+$ \sin(x+y)+\sin(x-y)=2\sin x\cos y
+## 1.218
+? Utveckla de två uttrycken var för sig. Vilka termer tar ut varandra?
+# Subtraktions- och additionsformeln för cosinus
+$ \cos(x-y)=\cos x\cos y+\sin x\sin y
+$ \cos(x+y)=\cos x\cos y-\sin x\sin y
+# Subtrahera uttrycken
+$ \cos(x-y)-\cos(x+y)=2\sin x\sin y
+## 1.256
+? Utveckla de två uttrycken var för sig. Tänk på tecknen när du subtraherar.
+# Additions- och subtraktionsformeln för sinus
+$ \sin(x+y)=\sin x\cos y+\cos x\sin y
+$ \sin(x-y)=\sin x\cos y-\cos x\sin y
+# Subtrahera uttrycken
+$ \sin(x+y)-\sin(x-y)=2\cos x\sin y
+# Dela med 2
+$ \frac{\sin(x+y)-\sin(x-y)}{2}=\cos x\sin y
+= Termerna \(\sin x\cos y\) tar ut varandra i täljaren, och kvar blir \(\frac{2\cos x\sin y}{2}=\cos x\sin y\).
+## 1.257
+? Utveckla de två uttrycken var för sig. Vilka termer tar ut varandra?
+# Additions- och subtraktionsformeln för cosinus
+$ \cos(x+y)=\cos x\cos y-\sin x\sin y
+$ \cos(x-y)=\cos x\cos y+\sin x\sin y
+# Addera uttrycken
+$ \cos(x+y)+\cos(x-y)=2\cos x\cos y

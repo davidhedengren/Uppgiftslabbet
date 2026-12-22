@@ -1,0 +1,25 @@
+## 1.50
+? Vad kan du förlänga vänsterledet med så att trigonometriska ettan går att använda i nämnaren? När är någon nämnare 0?
+# Förläng vänsterledet med \(1-\cos x\)
+$ \frac{\sin x}{1+\cos x}=\frac{\sin x(1-\cos x)}{(1+\cos x)(1-\cos x)}=\frac{\sin x(1-\cos x)}{1-\cos^2x}
+# Trigonometriska ettan: \(1-\cos^2x=\sin^2x\)
+$ \frac{\sin x(1-\cos x)}{\sin^2x}=\frac{1-\cos x}{\sin x}
+# Bestäm när någon nämnare är 0
+$ 1+\cos x=0\quad\text{när}\quad x=180^\circ+n\cdot360^\circ
+$ \sin x=0\quad\text{när}\quad x=n\cdot180^\circ
+= Vänsterledet kan skrivas om till \(\frac{1-\cos x}{\sin x}\) när båda leden är definierade. Identiteten gäller inte för alla reella \(x\), eftersom minst ett av leden saknar värde när \(x=n\cdot180^\circ\).
+## 1.123
+? Skriv \(\tan x\) med sinus och cosinus. Vilken faktor kan du bryta ut i täljaren?
+# Skriv om täljaren med \(\tan x=\frac{\sin x}{\cos x}\)
+$ \sin x+\tan x=\frac{\sin x\cos x+\sin x}{\cos x}=\frac{\sin x(\cos x+1)}{\cos x}
+# Dela med \(1+\cos x\) och förkorta
+$ \frac{\sin x(1+\cos x)}{\cos x(1+\cos x)}=\frac{\sin x}{\cos x}=\tan x
+Där vänsterledet är definierat är \(1+\cos x\ne0\), så förkortningen är tillåten.
+= Vänsterledet kan skrivas om till \(\frac{\sin x(1+\cos x)}{\cos x(1+\cos x)}=\tan x\), som är högerledet.
+## 1.536
+? När saknar \(\tan x\) värde? När är högerledets nämnare 0?
+# Skriv \(\tan x=\frac{\sin x}{\cos x}\)
+Både \(\tan x\) och \(\frac{1}{\cos^2x}\) har cosinus i nämnaren. Båda kräver därför att \(\cos x\ne0\).
+# Bestäm när \(\cos x=0\)
+$ x=90^\circ+n\cdot180^\circ
+= Båda leden är definierade för alla \(x\) utom \(x=90^\circ+n\cdot180^\circ\), där \(n\) är ett heltal, eftersom \(\cos x=0\) där.

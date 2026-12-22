@@ -1,0 +1,119 @@
+## 4.40
+? Använd pq-formeln. Hur skriver du roten ur ett negativt tal med hjälp av \(i\)?
+# Använd pq-formeln
+$ x=-1\pm\sqrt{1^2-10}=-1\pm\sqrt{-9}
+# Roten ur ett negativt tal: \(\sqrt{-k}=\sqrt k\,i\)
+$ x=-1\pm3i
+## 4.74
+? Använd pq-formeln. Hur skriver du roten ur ett negativt tal med hjälp av \(i\)?
+# Använd pq-formeln
+$ x=-3\pm\sqrt{3^2-13}=-3\pm\sqrt{-4}
+# Roten ur ett negativt tal: \(\sqrt{-k}=\sqrt k\,i\)
+$ x=-3\pm2i
+## 4.143
+? Använd pq-formeln. Hur skriver du roten ur ett negativt tal med hjälp av \(i\)?
+# Använd pq-formeln
+$ x=4\pm\sqrt{4^2-25}=4\pm\sqrt{-9}
+# Roten ur ett negativt tal: \(\sqrt{-k}=\sqrt k\,i\)
+$ x=4\pm3i
+= \(x=4\pm3i\).
+## 4.144
+? I vilken av ekvationerna saknas en \(z\)-term? Hur skriver du roten ur ett negativt tal med hjälp av \(i\)?
+a)
+# Lös ut \(z^2\)
+$ z^2=-16
+# Roten ur ett negativt tal: \(\sqrt{-k}=\sqrt k\,i\)
+$ z=\pm4i
+= \(z=\pm4i\).
+b)
+# Använd pq-formeln
+$ z=1\pm\sqrt{1^2-17}=1\pm\sqrt{-16}
+# Roten ur ett negativt tal: \(\sqrt{-k}=\sqrt k\,i\)
+$ z=1\pm4i
+= \(z=1\pm4i\).
+c)
+# Använd pq-formeln
+$ z=-2\pm\sqrt{2^2-8}=-2\pm\sqrt{-4}
+# Roten ur ett negativt tal: \(\sqrt{-k}=\sqrt k\,i\)
+$ z=-2\pm2i
+= \(z=-2\pm2i\).
+## 4.511
+? Använd pq-formeln. Hur skriver du roten ur ett negativt tal med hjälp av \(i\)?
+# Använd pq-formeln
+$ z=-5\pm\sqrt{5^2-29}=-5\pm\sqrt{-4}
+# Roten ur ett negativt tal: \(\sqrt{-k}=\sqrt k\,i\)
+$ z=-5\pm2i
+# Kontrollera: lösningarnas summa är \(-p\) och produkten är \(q\)
+$ (-5+2i)+(-5-2i)=-10
+$ (-5+2i)(-5-2i)=25+4=29
+= \(z=-5+2i\) eller \(z=-5-2i\).
+## 4.512
+? Utveckla \((a+bi)^2\) och jämför realdelar och imaginärdelar. Vad vet du om absolutbeloppen?
+# Utveckla \((a+bi)^2\)
+$ (a+bi)^2=a^2-b^2+2abi
+# Jämför realdelar och imaginärdelar med \(-8+6i\)
+$ a^2-b^2=-8
+$ 2ab=6
+# Absolutbeloppen är lika: \(|z|^2=|-8+6i|\)
+$ a^2+b^2=\sqrt{(-8)^2+6^2}=10
+# Addera ekvationerna för \(a^2-b^2\) och \(a^2+b^2\)
+$ 2a^2=2
+$ a=\pm1
+# Bestäm \(b\) ur \(2ab=6\)
+$ a=1:\quad b=3
+$ a=-1:\quad b=-3
+= \(z=1+3i\) eller \(z=-1-3i\).
+## 4.515
+? Pröva små heltal för den reella lösningen. Hur hänger lösningarnas produkt ihop med konstanttermen?
+# Pröva \(z=1\)
+$ 1^2-(3+i)\cdot1+(2+i)=1-3-i+2+i=0
+Den reella lösningen är \(z_1=1\).
+# Lösningarnas produkt är konstanttermen
+$ 1\cdot z_2=2+i
+$ z_2=2+i
+# Kontrollera med lösningarnas summa
+$ z_1+z_2=1+2+i=3+i
+Lösningarna är inte varandras konjugat, eftersom koefficienterna inte är reella.
+= \(z=1\) eller \(z=2+i\).
+## 4.557
+? Räkna ut talet under rottecknet i pq-formeln. Är det positivt, noll eller negativt?
+# Använd pq-formeln
+$ x=-2\pm\sqrt{2^2-7}=-2\pm\sqrt{-3}
+# Roten ur ett negativt tal: \(\sqrt{-k}=\sqrt k\,i\)
+$ x=-2\pm\sqrt3\,i
+Talet under rottecknet är negativt. Lösningarna har samma realdel och motsatta imaginärdelar.
+## 4.558
+? Läs av lösningarna. Hur hänger deras summa och produkt ihop med \(p\) och \(q\)?
+# Läs av figuren
+$ x_1=2+3i\qquad x_2=2-3i
+# Lösningarnas summa är \(-p\) och produkten är \(q\)
+$ -p=(2+3i)+(2-3i)=4
+$ p=-4
+$ q=(2+3i)(2-3i)=2^2+3^2=13
+## 4.559
+? Hur ligger lösningarna i förhållande till den reella axeln när koefficienterna är reella?
+# Reella koefficienter ger lösningar i konjugerade par
+Den andra lösningen är spegelbilden av \(1+2i\) i den reella axeln.
+$ \overline{1+2i}=1-2i
+## 4.560
+? Läs av lösningarna. Hur hänger deras summa och produkt ihop med koefficienterna?
+# Läs av figuren
+$ x_1=-1+2i\qquad x_2=-1-2i
+# Lösningarnas summa är \(-p\) och produkten är \(q\)
+$ -p=(-1+2i)+(-1-2i)=-2
+$ p=2
+$ q=(-1+2i)(-1-2i)=1+4=5
+## 4.561
+? När blir talet under rottecknet i pq-formeln negativt?
+# Använd pq-formeln
+$ x=-2\pm\sqrt{2^2-k}
+# Lösningarna är icke-reella när talet under rottecknet är negativt
+$ 4-k\lt0
+$ k\gt4
+Det minsta heltalet som är större än 4 är 5.
+## 4.562
+? Lös ekvationen först. Hur beräknar du avståndet från origo till en av lösningarna?
+# Använd pq-formeln
+$ z=2\pm\sqrt{2^2-13}=2\pm\sqrt{-9}=2\pm3i
+# Absolutbeloppet är \(|z|=\sqrt{a^2+b^2}\)
+$ |z|=\sqrt{2^2+3^2}=\sqrt{13}\approx3,61

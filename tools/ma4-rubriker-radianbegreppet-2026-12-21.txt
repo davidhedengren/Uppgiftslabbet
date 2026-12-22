@@ -1,0 +1,170 @@
+## 1.27
+? Vilket samband gäller mellan \(180^\circ\) och \(\pi\) radianer? Vilken enhet ska förkortas bort?
+a)
+# Från grader till radianer: multiplicera med \(\frac{\pi}{180^\circ}\)
+$ 40^\circ\cdot\frac{\pi}{180^\circ}=\frac{2\pi}{9}
+= \(\frac{2\pi}{9}\) rad.
+b)
+# Från grader till radianer: multiplicera med \(\frac{\pi}{180^\circ}\)
+$ 108^\circ\cdot\frac{\pi}{180^\circ}=\frac{3\pi}{5}
+= \(\frac{3\pi}{5}\) rad.
+c)
+# Från radianer till grader: multiplicera med \(\frac{180^\circ}{\pi}\)
+$ \frac{5\pi}{6}\cdot\frac{180^\circ}{\pi}=150^\circ
+= \(150^\circ\).
+d)
+# Från radianer till grader: multiplicera med \(\frac{180^\circ}{\pi}\)
+$ 1,4\cdot\frac{180^\circ}{\pi}\approx80,2^\circ
+= Cirka \(80,2^\circ\).
+## 1.449
+? Vilket samband gäller mellan \(180^\circ\) och \(\pi\) radianer?
+# Från grader till radianer: multiplicera med \(\frac{\pi}{180^\circ}\)
+$ 15^\circ\cdot\frac{\pi}{180^\circ}=\frac{\pi}{12}
+= \(\frac{\pi}{12}\) rad.
+## 1.450
+? Hur många grader motsvarar \(\pi\) radianer?
+# Från radianer till grader: multiplicera med \(\frac{180^\circ}{\pi}\)
+$ 2,3\cdot\frac{180^\circ}{\pi}\approx131,8^\circ
+= Cirka \(131,8^\circ\).
+## 1.57
+? Hur många radianer motsvarar ett helt varv?
+# Ett varv är \(2\pi\) radianer
+$ 7,5\cdot2\pi=15\pi
+## 1.114
+? Vilket samband gäller mellan \(180^\circ\) och \(\pi\) radianer? Vilken enhet ska förkortas bort?
+a)
+# Från grader till radianer: multiplicera med \(\frac{\pi}{180^\circ}\)
+$ 72^\circ\cdot\frac{\pi}{180^\circ}=\frac{2\pi}{5}
+= \(\frac{2\pi}{5}\) rad.
+b)
+# Från grader till radianer: multiplicera med \(\frac{\pi}{180^\circ}\)
+$ 260^\circ\cdot\frac{\pi}{180^\circ}=\frac{13\pi}{9}
+= \(\frac{13\pi}{9}\) rad.
+c)
+# Från radianer till grader: multiplicera med \(\frac{180^\circ}{\pi}\)
+$ \frac{7\pi}{12}\cdot\frac{180^\circ}{\pi}=105^\circ
+= \(105^\circ\).
+d)
+# Från radianer till grader: multiplicera med \(\frac{180^\circ}{\pi}\)
+$ \frac{4\pi}{9}\cdot\frac{180^\circ}{\pi}=80^\circ
+= \(80^\circ\).
+## 1.459
+? Hur många grader motsvarar \(\pi\) radianer?
+# Från radianer till grader: multiplicera med \(\frac{180^\circ}{\pi}\)
+$ \frac{7\pi}{15}\cdot\frac{180^\circ}{\pi}=84^\circ
+= \(84^\circ\).
+## 1.166
+? Vilket samband gäller mellan \(180^\circ\) och \(\pi\) radianer?
+a)
+# Från grader till radianer: multiplicera med \(\frac{\pi}{180^\circ}\)
+$ 30^\circ\cdot\frac{\pi}{180^\circ}=\frac{\pi}{6}
+= \(\frac{\pi}{6}\) rad.
+b)
+# Från grader till radianer: multiplicera med \(\frac{\pi}{180^\circ}\)
+$ 135^\circ\cdot\frac{\pi}{180^\circ}=\frac{3\pi}{4}
+= \(\frac{3\pi}{4}\) rad.
+c)
+# Från grader till radianer: multiplicera med \(\frac{\pi}{180^\circ}\)
+$ 225^\circ\cdot\frac{\pi}{180^\circ}=\frac{5\pi}{4}
+= \(\frac{5\pi}{4}\) rad.
+d)
+# Från grader till radianer: multiplicera med \(\frac{\pi}{180^\circ}\)
+$ 300^\circ\cdot\frac{\pi}{180^\circ}=\frac{5\pi}{3}
+= \(\frac{5\pi}{3}\) rad.
+## 1.460
+? Hur stor del av ett varv hinner visaren på 20 s?
+# Bestäm andelen av ett varv
+$ \frac{20}{60}=\frac13
+# Ett varv är \(2\pi\) radianer
+$ \frac13\cdot2\pi=\frac{2\pi}{3}
+## 1.171
+? Vilket samband gäller mellan \(180^\circ\) och \(\pi\) radianer? Vilken enhet ska förkortas bort?
+a)
+# Från radianer till grader: multiplicera med \(\frac{180^\circ}{\pi}\)
+$ \frac{4\pi}{5}\cdot\frac{180^\circ}{\pi}=144^\circ
+= \(144^\circ\).
+b)
+# Från radianer till grader: multiplicera med \(\frac{180^\circ}{\pi}\)
+$ \frac{5\pi}{3}\cdot\frac{180^\circ}{\pi}=300^\circ
+= \(300^\circ\).
+c)
+# Från grader till radianer: multiplicera med \(\frac{\pi}{180^\circ}\)
+$ 210^\circ\cdot\frac{\pi}{180^\circ}=\frac{7\pi}{6}
+= \(\frac{7\pi}{6}\) rad.
+d)
+# Från grader till radianer: multiplicera med \(\frac{\pi}{180^\circ}\)
+$ 330^\circ\cdot\frac{\pi}{180^\circ}=\frac{11\pi}{6}
+= \(\frac{11\pi}{6}\) rad.
+## 1.286
+? Vilket samband gäller mellan \(180^\circ\) och \(\pi\) radianer? Vilken enhet ska förkortas bort?
+a)
+# Från grader till radianer: multiplicera med \(\frac{\pi}{180^\circ}\)
+$ 240^\circ\cdot\frac{\pi}{180^\circ}=\frac{4\pi}{3}
+= \(\frac{4\pi}{3}\) rad.
+b)
+# Från grader till radianer: multiplicera med \(\frac{\pi}{180^\circ}\)
+$ 315^\circ\cdot\frac{\pi}{180^\circ}=\frac{7\pi}{4}
+= \(\frac{7\pi}{4}\) rad.
+c)
+# Från radianer till grader: multiplicera med \(\frac{180^\circ}{\pi}\)
+$ \frac{7\pi}{10}\cdot\frac{180^\circ}{\pi}=126^\circ
+= \(126^\circ\).
+d)
+# Från radianer till grader: multiplicera med \(\frac{180^\circ}{\pi}\)
+$ \frac{11\pi}{12}\cdot\frac{180^\circ}{\pi}=165^\circ
+= \(165^\circ\).
+## 1.599
+? Hur många grader motsvarar \(\pi\) radianer?
+# Från radianer till grader: multiplicera med \(\frac{180^\circ}{\pi}\)
+$ 1\cdot\frac{180^\circ}{\pi}\approx57,3^\circ
+= Cirka \(57^\circ\).
+## 2.559
+? Hur många radianer är ett varv? Vilken radie har cirkeln som Stockholm rör sig i?
+a)
+# Vinkelhastighet: \(\omega=\frac{2\pi}{T}\)
+$ \omega=\frac{2\pi}{24}\approx0,262
+b)
+# Radien i Stockholms cirkel kring jordaxeln
+$ r=6371\cdot\cos59,3^\circ\approx3252,7~km
+# Farten är båglängden per timme: \(v=\omega r\)
+$ v=\frac{2\pi}{24}\cdot3252,7\approx851,6~km/h
+## 2.560
+? Hur stor del av ett varv är 25 minuter?
+# Bestäm andelen av ett varv
+$ \frac{25}{60}=\frac{5}{12}
+# Ett varv är \(2\pi\) radianer
+$ \frac{5}{12}\cdot2\pi=\frac{5\pi}{6}\approx2,618
+= \(\frac{5\pi}{6}\approx2,618\) radianer.
+## 2.575
+? Hur långt rullar hjulet på en sekund? Med radianer är båglängden vinkeln gånger radien.
+# Skriv farten i m/s och bestäm radien
+$ v=\frac{18}{3,6}=5,0~m/s
+$ r=\frac{0,70}{2}=0,35~m
+# Vinkelhastighet: \(\omega=\frac vr\)
+$ \omega=\frac{5,0}{0,35}\approx14,286~rad/s
+# Ett varv är \(2\pi\) radianer och en minut är 60 s
+$ \frac{14,286\cdot60}{2\pi}\approx136,4
+= Cirka 14,3 rad/s och cirka 136 varv/min.
+## 2.576
+? Hur många grader motsvarar \(\pi\) radianer?
+# Från radianer till grader: multiplicera med \(\frac{180^\circ}{\pi}\)
+$ 2,5\cdot\frac{180^\circ}{\pi}\approx143,2^\circ
+= Cirka \(143,2^\circ\).
+## 2.588
+? Vilket samband gäller mellan \(180^\circ\) och \(\pi\) radianer? Vilken enhet ska förkortas bort?
+a)
+# Från grader till radianer: multiplicera med \(\frac{\pi}{180^\circ}\)
+$ 165^\circ\cdot\frac{\pi}{180^\circ}=\frac{11\pi}{12}
+= \(\frac{11\pi}{12}\) rad.
+b)
+# Från grader till radianer: multiplicera med \(\frac{\pi}{180^\circ}\)
+$ -110^\circ\cdot\frac{\pi}{180^\circ}=-\frac{11\pi}{18}
+= \(-\frac{11\pi}{18}\) rad.
+c)
+# Från radianer till grader: multiplicera med \(\frac{180^\circ}{\pi}\)
+$ \frac{5\pi}{12}\cdot\frac{180^\circ}{\pi}=75^\circ
+= \(75^\circ\).
+d)
+# Från radianer till grader: multiplicera med \(\frac{180^\circ}{\pi}\)
+$ -\frac{33\pi}{4}\cdot\frac{180^\circ}{\pi}=-1485^\circ
+= \(-1485^\circ\).

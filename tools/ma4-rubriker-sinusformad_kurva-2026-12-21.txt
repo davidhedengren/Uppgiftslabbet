@@ -1,0 +1,198 @@
+## 1.623
+? Läs av största och minsta värdet. Var ligger medellinjen? Går grafen uppåt eller nedåt vid \(x=0\)?
+# Medellinjen ligger mitt emellan största och minsta värdet
+$ c=\frac{4+(-2)}{2}=1
+# Amplituden är halva avståndet mellan största och minsta värdet
+$ \frac{4-(-2)}{2}=3
+# Bestäm tecknet på \(a\)
+Grafen går uppåt från medellinjen vid \(x=0\), precis som \(y=\sin x\). Därför är \(a\) positivt.
+= \(a=3\) och \(c=1\).
+## 1.624
+? Hur långt är det mellan två maximipunkter bredvid varandra?
+# Medellinjen är \(y=0\), så största värdet är amplituden
+$ a=2
+# Läs av perioden mellan två maximipunkter
+$ 180^\circ-0^\circ=180^\circ
+$ b=\frac{360^\circ}{180^\circ}=2
+= \(a=2\) och \(b=2\).
+## 1.625
+? Jämför med \(y=\sin x\). Går grafen uppåt eller nedåt när den lämnar medellinjen vid \(x=0\)?
+# Medellinjen ligger mitt emellan största och minsta värdet
+$ c=\frac{5+(-1)}{2}=2
+# Amplituden är halva avståndet mellan största och minsta värdet
+$ \frac{5-(-1)}{2}=3
+# Bestäm tecknet på \(a\)
+Grafen går nedåt från medellinjen vid \(x=0\). Den är alltså speglad jämfört med \(y=\sin x\), och \(a\) är negativt.
+# Kontrollera med \(x=90^\circ\)
+$ y=-3\cdot1+2=-1
+= \(a=-3\) och \(c=2\).
+## 1.626
+? Hur många hela perioder ryms mellan \(0^\circ\) och \(360^\circ\)?
+# Medellinjen ligger mitt emellan största och minsta värdet
+$ c=\frac{3+(-5)}{2}=-1
+# Amplituden är halva avståndet mellan största och minsta värdet
+$ a=\frac{3-(-5)}{2}=4
+# Läs av perioden mellan två maximipunkter
+$ 150^\circ-30^\circ=120^\circ
+$ b=\frac{360^\circ}{120^\circ}=3
+= \(a=4\), \(b=3\) och \(c=-1\).
+## 1.627
+? Perioden är längre än \(360^\circ\). Vad betyder det för storleken på \(b\)?
+# Medellinjen ligger mitt emellan största och minsta värdet
+$ c=\frac{3,5+0,5}{2}=2
+# Amplituden är halva avståndet mellan största och minsta värdet
+$ a=\frac{3,5-0,5}{2}=1,5
+# Läs av perioden mellan två maximipunkter
+$ 720^\circ-0^\circ=720^\circ
+$ b=\frac{360^\circ}{720^\circ}=0,5
+= \(a=1,5\), \(b=0,5\) och \(c=2\).
+## 1.665
+? Var ligger medellinjen i förhållande till största och minsta värdet? Hur långt är det från den till största värdet?
+# Amplituden är halva avståndet mellan största och minsta värdet
+$ \frac{7-1}{2}=3
+# Medellinjen ligger mitt emellan största och minsta värdet
+$ \frac{7+1}{2}=4
+= Amplituden är 3 och medellinjen är \(y=4\).
+## 1.666
+? Vilket tal ger amplituden? Ställ upp en ekvation för perioden.
+# Amplituden är talet framför sinus
+$ a=5
+# Sätt perioden \(\frac{360^\circ}{b}\) lika med \(120^\circ\)
+$ \frac{360^\circ}{b}=120^\circ
+$ b=\frac{360^\circ}{120^\circ}=3
+= \(a=5\) och \(b=3\).
+## 1.667
+? Hur stor del av en period är det från ett maximum till närmaste minimum?
+# Medellinjen ligger mitt emellan största och minsta värdet
+$ c=\frac{8+2}{2}=5
+# Amplituden är halva avståndet mellan största och minsta värdet
+$ a=\frac{8-2}{2}=3
+# Från maximum till närmaste minimum är det en halv period
+$ 2\cdot(90^\circ-30^\circ)=120^\circ
+$ b=\frac{360^\circ}{120^\circ}=3
+# Kontrollera maximipunkten
+$ 3\sin(3\cdot30^\circ)+5=3\cdot1+5=8
+= \(a=3\), \(b=3\) och \(c=5\).
+## 1.668
+? Cosinuskurvan har maximum vid \(x=0^\circ\). Hur stor del av en period är det till nästa minimum?
+# Medellinjen ligger mitt emellan största och minsta värdet
+$ c=\frac{6+(-2)}{2}=2
+# Amplituden är halva avståndet mellan största och minsta värdet
+$ a=\frac{6-(-2)}{2}=4
+# Från maximum till nästa minimum är det en halv period
+$ 2\cdot45^\circ=90^\circ
+$ b=\frac{360^\circ}{90^\circ}=4
+= \(a=4\), \(b=4\) och \(c=2\).
+## 2.563
+? Hur stor del av en period är det från högvatten till lågvatten? Vilken funktion börjar i ett maximum?
+# Från högvatten till lågvatten är det en halv period
+$ 10,25-4=6,25~h
+$ 2\cdot6,25=12,5~h
+# Jämviktslinjen ligger mitt emellan största och minsta värdet
+$ \frac{3,8+0,6}{2}=2,2
+# Amplituden är halva avståndet mellan största och minsta värdet
+$ \frac{3,8-0,6}{2}=1,6
+# Ställ upp en cosinusmodell med maximum för \(t=4\)
+$ h(t)=2,2+1,6\cos\left(\frac{2\pi}{12,5}(t-4)\right)
+# Sätt in \(t=14\)
+$ h(14)=2,2+1,6\cos(1,6\pi)\approx2,694
+[G 2.563]
+= Vattennivån är cirka 2,69 m.
+## 2.577
+? Vilken funktion börjar i ett maximum? Ställ upp en modell och sätt dagens längd lika med 12.
+# Jämviktslinjen ligger mitt emellan största och minsta värdet
+$ \frac{18,6+6,1}{2}=12,35
+# Amplituden är halva avståndet mellan största och minsta värdet
+$ \frac{18,6-6,1}{2}=6,25
+# Ställ upp en cosinusmodell med maximum för \(d=172\)
+$ L(d)=12,35+6,25\cos\left(\frac{2\pi}{365}(d-172)\right)
+# Sätt \(L(d)=12\)
+$ \cos\left(\frac{2\pi}{365}(d-172)\right)=\frac{12-12,35}{6,25}=-0,056
+$ \frac{2\pi}{365}(d-172)\approx\pm1,6268
+# Före dag 172 gäller minustecknet
+$ d\approx172-\frac{1,6268\cdot365}{2\pi}\approx77,5
+Dag 77 är dagen lite kortare än 12 timmar och dag 78 lite längre.
+[G 2.577]
+= Kring dag 78, alltså omkring den 19 mars.
+## 2.598
+? Var ligger medellinjen? Hur långt är det mellan två maximipunkter bredvid varandra?
+# Medellinjen ligger mitt emellan största och minsta värdet
+$ c=\frac{3+1}{2}=2
+# Läs av perioden mellan två maximipunkter
+$ 180^\circ-0^\circ=180^\circ
+$ b=\frac{360^\circ}{180^\circ}=2
+= \(b=2\) och \(c=2\).
+## 2.599
+? En vanlig cosinuskurva börjar i ett maximum. Hur börjar den här?
+# Medellinjen ligger mitt emellan största och minsta värdet
+$ c=\frac{3+(-1)}{2}=1
+# Amplituden är halva avståndet mellan största och minsta värdet
+$ \frac{3-(-1)}{2}=2
+# Bestäm tecknet på \(a\)
+Grafen börjar i ett minimum, men \(\cos x\) är störst när \(x=0^\circ\). Därför är \(a\) negativt.
+# Kontrollera med \(x=0^\circ\)
+$ y=-2\cdot1+1=-1
+= \(a=-2\) och \(c=1\).
+## 2.600
+? Hur stor del av en period är det från ett maximum till närmaste minimum?
+# Amplituden är halva avståndet mellan största och minsta värdet
+$ a=\frac{5-(-1)}{2}=3
+# Medellinjen ligger mitt emellan största och minsta värdet
+$ c=\frac{5+(-1)}{2}=2
+# Från maximum till närmaste minimum är det en halv period
+$ 2\cdot(45^\circ-15^\circ)=60^\circ
+$ b=\frac{360^\circ}{60^\circ}=6
+# Kontrollera maximipunkten
+$ 3\sin(6\cdot15^\circ)+2=3\cdot1+2=5
+= \(a=3\), \(b=6\) och \(c=2\).
+## 2.601
+? Vilken höjd svänger gondolen kring? Hur många grader vrids hjulet per minut?
+# Höjden svänger kring mittpunkten
+$ c=25
+# Amplituden är hjulets radie
+$ a=20
+# Ett varv tar 8 minuter
+$ b\cdot8=360
+$ b=45
+# Kontrollera lägsta och högsta punkten
+$ h(0)=25-20\cos0^\circ=5
+$ h(4)=25-20\cos180^\circ=45
+= \(a=20\), \(b=45\) och \(c=25\).
+## 2.602
+? Mellan vilka värden varierar sinus? Vad bestämmer talet framför \(x\)?
+# Sinus och cosinus varierar mellan \(-1\) och 1
+$ y_{\text{max}}=4\cdot1+1=5
+$ y_{\text{min}}=4\cdot(-1)+1=-3
+# Perioden för \(\sin kx\) och \(\cos kx\) är \(\frac{360^\circ}{k}\)
+$ \frac{360^\circ}{2}=180^\circ
+## 2.603
+? Bestäm medellinje, amplitud och period. När passerar temperaturen medellinjen på väg uppåt?
+# Medellinjen ligger mitt emellan största och minsta värdet
+$ \frac{24+12}{2}=18
+# Amplituden är halva avståndet mellan största och minsta värdet
+$ \frac{24-12}{2}=6
+# Ett varv tar 24 timmar
+$ \frac{360^\circ}{24}=15^\circ
+# Medellinjen passeras uppåt mitt emellan minimum och maximum
+$ \frac{3+15}{2}=9
+$ T(t)=18+6\sin(15^\circ\cdot(t-9))
+# Sätt in \(t=7\)
+$ T(7)=18+6\sin(-30^\circ)=18-3=15
+[G 2.603]
+= Temperaturen är 15 °C.
+## 2.604
+? Vad blir sinus när \(x=0\)? Vilket tal kan du då bestämma direkt?
+# Sätt in \(x=0\)
+$ a\sin0^\circ+c=3
+$ c=3
+# Största värdet är \(a+c\)
+$ a+3=7
+$ a=4
+# Sätt in punkten \((10^\circ, 5)\)
+$ 4\sin(10^\circ\cdot b)+3=5
+$ \sin(10^\circ\cdot b)=\frac12
+Det är första gången kurvan når värdet 5, så vinkeln är \(30^\circ\).
+$ 10^\circ\cdot b=30^\circ
+$ b=3
+[G 2.604]
+= \(a=4\), \(b=3\) och \(c=3\).
