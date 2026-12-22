@@ -2584,3 +2584,19 @@ test('avstånds- och mittpunktsformeln (3.2176–3.2241): en räkning per rad oc
   assert.equal((id('3.2176').s.match(/<svg/g) || []).length, 1);
   assert.equal((id('3.2177').s.match(/<svg/g) || []).length, 1);
 });
+
+test('koordinatgeometri, problemlösning (3.12–3.205): steglista, formler i rubrikerna och pq-formeln', () => {
+  const ids = ['3.12', '3.13', '3.15', '3.23', '3.25', '3.28', '3.39', '3.45', '3.53', '3.55', '3.58', '3.63', '3.66',
+    '3.74', '3.80', '3.82', '3.88', '3.112', '3.116', '3.126', '3.135', '3.188', '3.195', '3.202', '3.203', '3.205'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.doesNotMatch(q.s, /\\q?quad|aligned|\\Rightarrow|alltså/i, x);
+    assert.doesNotMatch(q.ledtrad, /Översätt den geometriska|längden 8/, x);
+    for (const a of q.alternativ || []) assert.doesNotMatch(a.kommentar || '', /alltså|²/, x);
+  }
+  for (const x of ['3.12', '3.53']) assert.match(id(x).s, /Pq-formeln/, x);
+  assert.match(id('3.53').s, /p=2\\\) och \\\(q=-40/);
+  assert.equal((id('3.112').s.match(/<svg/g) || []).length, 1);
+  assert.match(id('3.66').s, /Svar:<\/strong> Ja, vinkeln vid B är rät</);
+});

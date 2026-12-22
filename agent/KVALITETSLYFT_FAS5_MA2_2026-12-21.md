@@ -3714,4 +3714,24 @@ Svaren och figurerna i facit är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `koordinatgeometri_problemlosning`.
+Nästa: `koordinatgeometri_problemlosning`, se nedan.
+
+## `koordinatgeometri_problemlosning`, första delen: 3.12–3.205
+
+26 uppgifter (`tools/bygg-fas5-ma2-koordgeo-a-2026-12-22.py`).
+
+- Facit var stycken utan rubriker. Nu är det numrerade steg, och avståndsformeln, mittpunktsformeln, Pythagoras sats, triangelns area och cirkelns ekvation står utskrivna i rubrikerna.
+- \Rightarrow och \qquad är borta, och varje rad har en räkning.
+- 3.12 och 3.53 löses med pq-formeln. I 3.53 visar ett eget steg varför bara en av rötterna ger en punkt ovanför \(A\).
+- Bevisen (3.15, 3.28, 3.55) har steg för val av koordinater, beräkning och slutsats.
+- Ledtrådar som var allmänna (3.195, 3.205) eller gav basen och höjden (3.112) är omskrivna.
+- Kommentarerna till flervalsalternativen i 3.66, 3.135 och 3.203 står i matematikläge, och ”alltså” är borta.
+- Figuren i facit till 3.112 står kvar.
+
+Svaren och alternativen är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Tre tester som inte läser Ma2-banken fallerar på main efter ändringar i andra sessioner: `felrapporter-2026-10-23-1345` (Fy2, ordet magnitud), `ma1-dolda-modeller-2026-11-02` och `ma1-verktyg-2026-10-15`. De är inte åtgärdade här.
+
+Nästa: `koordinatgeometri_problemlosning` 3.268–3.2164.
