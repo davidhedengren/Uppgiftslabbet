@@ -1,8 +1,8 @@
-r"""Räknar efter likheterna i formelraderna i tools/fy1-rubriker-*-2026-12-21.txt, eller ma3-rubriker-* och ma4-rubriker-* med ma3 eller ma4 först.
+r"""Räknar efter likheterna i formelraderna i tools/fy1-rubriker-*-2026-12-21.txt, eller ma3-, ma4- och matf1-rubriker-* med ma3, ma4 eller matf1 först.
 
 Varje led som bara innehåller tal räknas ut och jämförs med ledet före. Avvikelser över 2,1 % skrivs ut.
 
-  python -X utf8 tools/fy1-rubriker-rakna-2026-12-21.py [ma3|ma4] [område …]
+  python -X utf8 tools/fy1-rubriker-rakna-2026-12-21.py [ma3|ma4|matf1] [område …]
 """
 import glob
 import math
@@ -41,7 +41,7 @@ def tal(t):
 
 def main():
     fel = antal = 0
-    kurs, omr = (sys.argv[1], sys.argv[2:]) if sys.argv[1:2] in (['ma3'], ['ma4']) else ('fy1', sys.argv[1:])
+    kurs, omr = (sys.argv[1], sys.argv[2:]) if sys.argv[1:2] in (['ma3'], ['ma4'], ['matf1']) else ('fy1', sys.argv[1:])
     for fil in [os.path.join(HÄR, f'{kurs}-rubriker-{o}-2026-12-21.txt') for o in omr] or sorted(
             glob.glob(os.path.join(HÄR, f'{kurs}-rubriker-*-2026-12-21.txt'))):
         uid = ''

@@ -1,0 +1,363 @@
+## 2.09
+? Hur kommer man från en term till nästa i varje följd? Läggs samma tal till, eller multipliceras termen med samma tal?
+a)
+# I en aritmetisk talföljd är differensen mellan termerna konstant
+$ \text{A:}\quad4-2=6-4=8-6=2
+$ \text{B:}\quad4-1=3,\quad9-4=5
+A har differensen 2. Differensen ändras i B, C och D.
+= A är aritmetisk.
+b)
+# I en geometrisk talföljd är kvoten mellan termerna konstant
+$ \text{C:}\quad\frac21=\frac42=\frac84=2
+$ \text{D:}\quad\frac{-9}{3}=\frac{27}{-9}=\frac{-81}{27}=-3
+$ \text{B:}\quad\frac41=4,\quad\frac94=2,25
+C har kvoten 2 och D har kvoten \(-3\). Kvoten ändras i A och B.
+= C och D är geometriska.
+## 2.96
+? Jämför två termer som följer på varandra. Är det skillnaden eller kvoten mellan dem som är konstant?
+# I en geometrisk talföljd är kvoten mellan termerna konstant
+$ \frac{15}{5}=\frac{45}{15}=\frac{135}{45}=3
+Differenserna är 10, 30 och 90. Talföljden är därför inte aritmetisk.
+= Geometrisk, med kvoten 3.
+## 2.439
+? Hur många steg är det från den första termen till den femtonde?
+# Aritmetisk talföljd: \(a_n=a_1+(n-1)d\)
+$ a_{15}=4+(15-1)\cdot3=4+42=46
+= 46.
+## 2.03
+? Dividera varje term med den föregående. Är kvoten densamma hela tiden?
+# I en geometrisk talföljd är kvoten mellan termerna konstant
+<table><tbody><tr><th>Talföljd</th><th>Kvoter</th></tr><tr><td>1</td><td>4, 4, 4</td></tr><tr><td>2</td><td>−1, −1, −1</td></tr><tr><td>3</td><td>\(\frac23\), \(\frac23\), \(\frac23\)</td></tr><tr><td>4</td><td>\(\frac12\), \(\frac12\), \(\frac14\)</td></tr></tbody></table>
+Kvoten ändras bara i talföljd 4.
+= 1, 2, 3.
+## 2.440
+? Hur många gånger multipliceras den första termen med kvoten för att ge den åttonde?
+# Geometrisk talföljd: \(a_n=a_1\cdot k^{n-1}\)
+$ a_8=3\cdot3^{8-1}=3\cdot2 187=6 561
+= 6 561.
+## 2.05
+? Hur kommer man från en term till nästa? Samma kvot används både i formeln för \(a_n\) och i summan.
+a)
+# Geometrisk talföljd: \(a_n=a_1\cdot k^{n-1}\)
+Varje term är 3 gånger så stor som den föregående, så \(a_1=1\) och \(k=3\).
+$ a_n=1\cdot3^{n-1}=3^{n-1}
+= \(a_n=3^{n-1}\).
+b)
+# Geometrisk summa: \(S_n=\frac{a_1(k^n-1)}{k-1}\)
+Här är \(a_1=1\), \(k=3\) och \(n=10\).
+$ S_{10}=\frac{1\cdot(3^{10}-1)}{3-1}=\frac{59 048}{2}=29 524
+= 29 524.
+## 2.07
+? Vad är skillnaden mellan de två första termerna? Vilka termer behöver du för att beräkna summan?
+a)
+# Aritmetisk talföljd: \(a_n=a_1+(n-1)d\)
+Differensen är \(d=11-4=7\).
+$ a_9=4+8\cdot7=60
+$ a_{10}=60+7=67
+= 60 och 67.
+b)
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+Den sista termen är \(a_{10}=4+9\cdot7=67\).
+$ S_{10}=\frac{10(4+67)}{2}=355
+= 355.
+## 2.10
+? Hur kommer man från en term till nästa? Hur många steg är det från \(a_1\) till \(a_n\)?
+a)
+# En rekursiv formel visar hur man går från en term till nästa
+Differensen är \(18-11=7\). Formeln behöver också den första termen.
+$ a_1=11,\quad a_{n+1}=a_n+7
+= \(a_1=11\) och \(a_{n+1}=a_n+7\).
+b)
+# Aritmetisk talföljd: \(a_n=a_1+(n-1)d\)
+$ a_n=11+(n-1)\cdot7=7n+4
+= \(a_n=7n+4\).
+c)
+# Beräkna den sista termen
+$ a_{100}=7\cdot100+4=704
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+$ S_{100}=\frac{100(11+704)}{2}=35 750
+= 35 750.
+## 2.11
+? Vilka värden har \(a_1\), \(k\) och \(n\) i formeln för en geometrisk summa?
+# Geometrisk summa: \(S_n=\frac{a_1(k^n-1)}{k-1}\)
+När \(k\lt1\) är det enklare att byta tecken i både täljaren och nämnaren.
+$ S_5=\frac{1-\left(\frac13\right)^5}{1-\frac13}=\frac{\frac{242}{243}}{\frac23}
+# Dividera bråken
+$ S_5=\frac{242}{243}\cdot\frac32=\frac{121}{81}
+= \(\frac{121}{81}\).
+## 2.68
+? Hur många steg är det från den första termen till den tjugonde?
+# Aritmetisk talföljd: \(a_n=a_1+(n-1)d\)
+$ a_{20}=5+(20-1)\cdot3=5+57=62
+= 62.
+## 2.69
+? Hur många termer finns det från 4 till 46 när differensen är 3?
+# Bestäm antalet termer med \(a_n=a_1+(n-1)d\)
+$ 46=4+(n-1)\cdot3
+$ n-1=\frac{42}{3}=14
+$ n=15
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+$ S_{15}=\frac{15(4+46)}{2}=375
+= 375.
+## 2.99
+? Bestäm differensen. Hur många steg är det från den första termen till den trettionde?
+# Aritmetisk talföljd: \(a_n=a_1+(n-1)d\)
+Differensen är \(d=17-12=5\).
+$ a_{30}=12+(30-1)\cdot5=12+145=157
+= \(a_{30}=157\).
+## 2.101
+? Uttryck den \(n\):te termen med hjälp av \(n\). Vilken sorts ekvation får du när du sätter in den i summaformeln?
+# Uttryck den sista termen med \(a_n=a_1+(n-1)d\)
+$ a_n=7+(n-1)\cdot4=4n+3
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+$ \frac{n(7+4n+3)}{2}=462
+$ n(2n+5)=462
+# Lös andragradsekvationen
+$ n^2+2,5n-231=0
+$ n=-1,25\pm\sqrt{1,25^2+231}=-1,25\pm15,25
+$ n_1=14\qquad n_2=-16,5
+Antalet termer är ett positivt heltal.
+= \(n=14\).
+## 2.124
+? Hur många steg är det från den första termen till den tionde? Gå lika många steg bakåt.
+# Aritmetisk talföljd: \(a_n=a_1+(n-1)d\)
+$ 47=a_1+(10-1)\cdot5
+$ a_1=47-45=2
+= \(a_1=2\).
+## 2.125
+ihop
+? Hur många steg är det från \(a_5\) till \(a_{12}\)?
+# Från \(a_5\) till \(a_{12}\) är det 7 steg
+$ 7d=46-18=28
+$ d=4
+= \(a_1=2\) och \(d=4\).
+a)
+# Gå 4 steg bakåt från \(a_5\)
+$ a_1=18-4\cdot4=2
+= \(a_1=2\).
+b)
+# Kontrollera med \(a_{12}=a_1+11d\)
+Fyra steg bakåt från \(a_5\) ger \(a_1=18-4\cdot4=2\).
+$ 2+11\cdot4=46
+= \(d=4\).
+## 2.140
+? Hur många steg är det från \(a_3\) till \(a_7\)? Hur många är det från \(a_7\) till \(a_{15}\)?
+# Från \(a_3\) till \(a_7\) är det 4 steg
+$ 4d=27-11=16
+$ d=4
+# Gå 8 steg framåt från \(a_7\)
+$ a_{15}=27+8\cdot4=59
+= \(a_{15}=59\).
+## 2.70
+? Hur många gånger multipliceras den första termen med kvoten för att ge den åttonde?
+# Geometrisk talföljd: \(a_n=a_1\cdot k^{n-1}\)
+$ a_8=3\cdot2^{8-1}=3\cdot128=384
+= 384.
+## 2.71
+? Vilken kvot har talföljden? Vilka värden har \(a_1\), \(k\) och \(n\)?
+# Geometrisk summa: \(S_n=\frac{a_1(k^n-1)}{k-1}\)
+Här är \(a_1=2\), \(k=\frac62=3\) och \(n=6\).
+$ S_6=\frac{2(3^6-1)}{3-1}=3^6-1=728
+= 728.
+## 2.102
+? Vad ska varje term multipliceras med för att ge nästa?
+# Geometrisk talföljd: \(a_n=a_1\cdot k^{n-1}\)
+Kvoten är \(k=\frac{80}{160}=0,5\).
+$ a_8=160\cdot0,5^{8-1}=1,25
+= \(a_8=1,25\).
+## 2.103
+? Varje term är dubbelt så stor som den föregående. Vilken sorts summa är det?
+# Geometrisk summa: \(S_n=\frac{a_1(k^n-1)}{k-1}\)
+Här är \(a_1=5\), \(k=2\) och \(n=5\).
+$ S_5=\frac{5(2^5-1)}{2-1}=5\cdot31=155
+= 155.
+## 2.126
+? Hur många gånger multipliceras \(a_1\) med kvoten för att ge \(a_4\)?
+# Geometrisk talföljd: \(a_n=a_1\cdot k^{n-1}\)
+$ 135=5\cdot k^3
+$ k^3=\frac{135}{5}=27
+# Dra kubikroten ur båda leden
+$ k=\sqrt[3]{27}=3
+= 3.
+## 2.127
+? Vad händer med termerna när \(n\) växer? Vad gäller då för summan?
+# När \(|k|\lt1\) går \(k^n\) mot 0
+$ S_n=\frac{a_1(1-k^n)}{1-k}\to\frac{a_1}{1-k}\quad\text{när}\quad n\to\infty
+# Sätt in \(a_1=12\) och \(k=0,25\)
+$ S=\frac{12}{1-0,25}=\frac{12}{0,75}=16
+= 16.
+## 2.139
+? Hur många gånger ska du dividera \(a_4\) med kvoten för att komma tillbaka till \(a_1\)?
+# Geometrisk talföljd: \(a_n=a_1\cdot k^{n-1}\)
+$ 54=a_1\cdot3^3
+$ a_1=\frac{54}{27}=2
+= \(a_1=2\).
+## 2.181
+? Hur många steg är det från \(a_1\) till \(a_{20}\)? Blir termerna större eller mindre?
+# Aritmetisk talföljd: \(a_n=a_1+(n-1)d\)
+$ a_{20}=50+(20-1)\cdot(-4)=50-76=-26
+= \(-26\).
+## 2.182
+? Vilken är den sista termen i summan?
+# Bestäm den sista termen med \(a_n=a_1+(n-1)d\)
+Differensen är \(d=8-5=3\).
+$ a_{30}=5+29\cdot3=92
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+$ S_{30}=\frac{30(5+92)}{2}=1 455
+= 1 455.
+## 2.183
+? Hur många gånger multipliceras \(a_1\) med kvoten för att ge \(a_6\)?
+# Geometrisk talföljd: \(a_n=a_1\cdot k^{n-1}\)
+$ a_6=2\cdot5^{6-1}=2\cdot3 125=6 250
+= 6 250.
+## 2.184
+? Hur många termer har summan? Skriv nämnarna som potenser av 2.
+# Räkna termerna
+$ \frac{1}{128}=\left(\frac12\right)^7
+Exponenterna går från 0 till 7. Summan har alltså 8 termer.
+# Geometrisk summa: \(S_n=\frac{a_1(k^n-1)}{k-1}\)
+När \(k\lt1\) är det enklare att byta tecken i både täljaren och nämnaren.
+$ S_8=\frac{1-\left(\frac12\right)^8}{1-\frac12}=2\left(1-\frac{1}{256}\right)=\frac{255}{128}
+= \(\frac{255}{128}\).
+## 2.185
+? Undersök först skillnaderna och sedan kvoterna mellan termer som följer på varandra.
+a)
+# I en geometrisk talföljd är kvoten mellan termerna konstant
+$ \frac{54}{162}=\frac{18}{54}=\frac{6}{18}=\frac13
+Differenserna är \(-108\), \(-36\) och \(-12\). Talföljden är därför inte aritmetisk.
+= Geometrisk.
+b)
+# Kvoten är en term dividerad med den föregående
+$ q=\frac{54}{162}=\frac13
+= \(q=\frac13\).
+## 2.188
+? Skriv ett uttryck för \(a_n\). Hur löser du en olikhet där \(n\) står i exponenten?
+# Geometrisk talföljd: \(a_n=a_1\cdot k^{n-1}\)
+$ a_n=5\cdot1,5^{n-1}
+# Ställ upp olikheten \(a_n\gt100\)
+$ 5\cdot1,5^{n-1}\gt100
+$ 1,5^{n-1}\gt20
+# Logaritmera båda leden
+$ n-1\gt\frac{\lg20}{\lg1,5}\approx7,39
+Det minsta heltalet är \(n-1=8\).
+# Kontrollera
+$ a_8=5\cdot1,5^7\approx85,4
+$ a_9=5\cdot1,5^8\approx128,1
+= \(n=9\).
+## 2.509
+? Kalla det första talet \(x\). Vad vet du om kvoterna mellan tre tal i en geometrisk talföljd?
+# Kalla det första talet \(x\)
+De ursprungliga talen är \(x\), \(x+4\) och \(x+8\).
+# Teckna de nya talen
+De nya talen är \(x+2\), \(x+7\) och \(x+13\).
+# I en geometrisk talföljd är kvoterna lika
+$ \frac{x+7}{x+2}=\frac{x+13}{x+7}
+$ (x+7)^2=(x+2)(x+13)
+# Lös ekvationen
+$ x^2+14x+49=x^2+15x+26
+$ x=23
+# Kontrollera de nya talen
+De nya talen är 25, 30 och 36.
+$ \frac{30}{25}=\frac{36}{30}=1,2
+= 23, 27 och 31.
+## 2.587
+? Hur många steg är det från \(a_3\) till \(a_{10}\)? Vilka termer behöver du för att beräkna summan?
+# Från \(a_3\) till \(a_{10}\) är det 7 steg
+$ 7d=39-11=28
+$ d=4
+# Bestäm den första och den sista termen
+$ a_1=11-2\cdot4=3
+$ a_{20}=3+19\cdot4=79
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+$ S_{20}=\frac{20(3+79)}{2}=820
+= 820.
+## 2.600
+? Omkretsen är summan av sidorna. Vilken sorts summa är det?
+a)
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+Omkretsen är summan av de nio sidorna.
+$ \frac{9(a_1+6,0)}{2}=45
+$ a_1+6,0=10
+$ a_1=4,0
+= 4,0 cm.
+b)
+# Bestäm den kortaste sidan med den aritmetiska summan
+$ \frac{9(a_1+6,0)}{2}=45
+$ a_1=4,0
+# Mellan den kortaste och den längsta sidan är det 8 steg
+$ 6,0=4,0+8d
+$ d=\frac{2,0}{8}=0,25
+= 0,25 cm.
+## 2.603
+? Uttryck både den längsta sidan och omkretsen med hjälp av den kortaste sidan.
+a)
+# Kalla den kortaste sidan \(a\)
+Den längsta sidan är \(2a\).
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+$ \frac{10(a+2a)}{2}=405
+$ 15a=405
+$ a=27
+= 27 cm.
+b)
+# Bestäm den kortaste och den längsta sidan
+Kalla den kortaste sidan \(a\). Den längsta är \(2a\).
+$ \frac{10(a+2a)}{2}=405
+$ a=27\qquad 2a=54
+# Mellan den kortaste och den längsta sidan är det 9 steg
+$ 54=27+9d
+$ d=3
+= 3 cm.
+## 2.613
+? Vad är summan av alla medelpunktsvinklar i en hel cirkel?
+# Vinklarna är tillsammans ett helt varv
+$ S_n=360^\circ
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+$ \frac{n(7,25+32,75)}{2}=360
+$ 20n=360
+$ n=18
+= \(n=18\).
+## 2.618
+? Hur många gånger multipliceras hastigheten med kvoten mellan den första och den femte växeln?
+# Geometrisk talföljd: \(a_n=a_1\cdot k^{n-1}\)
+$ 162=32\cdot k^4
+$ k^4=\frac{162}{32}=5,0625
+$ k=\sqrt[4]{5,0625}=1,5
+Kvoten är positiv eftersom hastigheterna är positiva.
+# Beräkna den tredje termen
+$ a_3=32\cdot1,5^2=72
+= 72 km/h.
+## 2.622
+? Hur många gånger multipliceras den minsta andelen med kvoten för att ge den största?
+# Kalla den minsta andelen \(a\)
+Andelarna är \(a\), \(ak\), \(ak^2\) och \(ak^3\).
+# Bestäm kvoten
+$ ak^3=8a
+$ k^3=8
+$ k=2
+# Andelarna är tillsammans 18 000 kr
+$ a+2a+4a+8a=18 000
+$ a=\frac{18 000}{15}=1 200
+= 1 200 kr.
+## 2.626
+? Hur många gånger multipliceras den minsta radien med kvoten för att ge den största i figuren?
+a)
+# Geometrisk talföljd: \(a_n=a_1\cdot k^{n-1}\)
+$ 48=3\cdot k^4
+$ k^4=16
+$ k=2
+Kvoten är positiv eftersom radierna är positiva.
+= \(k=2\).
+b)
+# Bestäm diametrarna
+$ 48=3\cdot k^4\quad\text{ger}\quad k=2
+Den minsta cirkeln har diametern 6 l.e. Diametrarna bildar också en geometrisk talföljd med kvoten 2.
+# Bredden är summan av de tio diametrarna: \(S_n=\frac{a_1(k^n-1)}{k-1}\)
+$ L=\frac{6(2^{10}-1)}{2-1}=6\cdot1 023=6 138
+= 6 138 l.e.
+c)
+# Bestäm areornas kvot
+$ 48=3\cdot k^4\quad\text{ger}\quad k=2
+När radien fördubblas blir arean \(2^2=4\) gånger så stor. Den minsta arean är \(\pi\cdot3^2=9\pi\) a.e.
+# Geometrisk summa: \(S_n=\frac{a_1(k^n-1)}{k-1}\)
+$ A=\frac{9\pi(4^{10}-1)}{4-1}=3\pi\cdot1 048 575=3 145 725\pi
+= \(3 145 725\pi\) a.e.

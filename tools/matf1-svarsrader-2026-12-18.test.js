@@ -68,8 +68,8 @@ test('svarsraderna svarar på frågan', () => {
 });
 
 test('innehållsfel rättade', () => {
-  assert.match(Q['2.102'].s, /q=0\{,\}5/);
-  assert.doesNotMatch(Q['2.127'].s, /\|k\||1-k/);
+  assert.match(Q['2.102'].s, /k=.*0\{,\}5/);
+  assert.doesNotMatch(Q['2.127'].s, /\bq\b/); // kvoten heter k på hela kortet, som på formelbladet
   assert.match(Q['4.39'].s, /\(0\{,\}25;\\ 0\{,\}75\)/);
   assert.match(Q['4.400'].s, /y=x\^2\+C_1x\+C_2/);
   assert.equal((Q['2.156'].s.match(/<div class="facit-del">/g) || []).length, 2);
