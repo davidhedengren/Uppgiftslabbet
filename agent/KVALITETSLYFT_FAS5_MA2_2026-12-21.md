@@ -1248,4 +1248,33 @@ Kontroller:
 
 Området `kvadratkomplettering` är klart: 72 uppgifter, alla omskrivna.
 
-Nästa: `losningsformel_andragrad`.
+Nästa: `losningsformel_andragrad`, se nedan.
+
+## `losningsformel_andragrad`, första delen: 2.02–2.766
+
+Byggskript: `tools/bygg-fas5-ma2-losningsformel-a-2026-12-22.py`. Området har 79 uppgifter. I den här delen är alla
+29 omskrivna, och svaren är omräknade och oförändrade. Svarsraderna följer `rättSvar`.
+
+Vad som var fel:
+- Tretton facit hade lösa stycken utan rubrik, ofta med pq-formeln insatt och förenklad på en enda rad.
+- Andra facit hade aligned-block, ⇒, \qquad och \Leftrightarrow.
+- Delkorten i 2.89, 2.121, 2.130 och 2.171 saknade ledtrådar, och några delfacit saknade steg.
+- Ledtråden i 2.43 hade trasig matematik.
+- Uppgiftstexten i 2.730 hade en rad som var för bred på mobil.
+
+Vad som ändrades:
+- Varje facit följer samma gång. Först avläses \(p\) och \(q\) under rubriken med pq-formeln. Sedan sätts de in
+  under rubriken ”Sätt in p och q: \(-\frac{p}{2}=\ldots\)”, en rad i taget, och de två fallen räknas var för sig.
+- Uppgifter med samma ekvation skiljs åt. 2.169 har en kontroll, och 2.89 c har ingen. 2.170 räknas i bråk och
+  2.744 i decimaltal.
+- 2.730 prövar varje gemensam lösning i ett eget steg.
+- 2.732 visar villkoret för dubbelrot.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (41 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det gäller också `ma2-pq-metod-2026-11-04`,
+  `ma2-pq-runda2-2026-11-04` och `ma2-pq-runda3-2026-11-04`.
+
+Nästa: `losningsformel_andragrad` 2.1012–2.1222.

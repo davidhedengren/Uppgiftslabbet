@@ -880,3 +880,23 @@ test('kvadratkomplettering (2.1582–2.1613): ingen allmän b-regel i rubriken, 
   }
   for (const x of ['2.1589', '2.1595', '2.1598', '2.1608']) assert.match(id(x).s, /facit-svar[\s\S]*eller/, x);
 });
+
+test('losningsformel_andragrad (2.02–2.766): pq-formeln i rubriken, insättning med uppgiftens −p/2, delkort med steg och ledtråd', () => {
+  const ids = ['2.02', '2.03', '2.09', '2.42', '2.43', '2.82', '2.89', '2.96', '2.99', '2.121', '2.130', '2.132', '2.136', '2.169',
+    '2.170', '2.171', '2.257', '2.270', '2.522', '2.523', '2.524', '2.730', '2.701', '2.731', '2.732', '2.744', '2.745', '2.746', '2.766'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'losningsformel_andragrad', x);
+    const steg = q.s.split('<li>').length - 1;
+    assert.ok(steg >= 3, x);
+    assert.equal((q.s.match(/facit-rubrik/g) || []).length, steg, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\Leftrightarrow|\\qquad|aligned|gathered/, x);
+    for (const d of q.spelDelar || []) {
+      assert.match(d.s, /Pq-formeln/, x + d.etikett);
+      assert.ok((d.ledtrad || '').length > 25, x + d.etikett);
+    }
+  }
+  assert.notEqual(id('2.169').s, id('2.89').spelDelar[2].s);
+  assert.notEqual(id('2.170').s, id('2.744').s);
+  assert.doesNotMatch(id('2.43').ledtrad, /\(p=4\)/);
+});
