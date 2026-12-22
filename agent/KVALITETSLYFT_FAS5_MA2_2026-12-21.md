@@ -1534,4 +1534,31 @@ Kontroller:
 - Validatorn gav inga nya fynd.
 - Hela Ma2-sviten går igenom med samma kända fel.
 
-Nästa: `andragradsekvationer_tillampningar` 2.289–6.19.
+Nästa: `andragradsekvationer_tillampningar` 2.289–6.19, se nedan.
+
+## `andragradsekvationer_tillampningar`, andra delen: 2.289–6.19
+
+Den här delen omfattar 16 uppgifter: 2.289, 2.290, 2.291, 2.292, 2.342, 2.488, 2.501, 2.502, 2.503, 2.570, 2.704,
+6.19 och delkortsuppgifterna 2.706, 2.709, 2.716 och 2.717. Byggskript:
+`tools/bygg-fas5-ma2-tillampningar-b-2026-12-22.py`.
+
+Vad som var fel:
+- Faciten var löpande stycken eller hade aligned-block, ⇒ och pq-formeln i fet stil.
+- Rubrikerna var allmänna, till exempel ”Beräkna båda rötterna”.
+- Svaren innehöll ”ungefär”, och ledtrådarna skrev x utan matematikläge.
+
+Vad som ändrades:
+- Varje modell har ett eget steg, och den förkastade roten prövas mot situationen.
+- 2.292 löses med kvadratkomplettering och 2.503 med sambandet mellan rötter och koefficienter. Då får uppgifterna
+  med samma ekvation olika facit.
+- 2.704 visar också hur rötterna läses av i GeoGebra.
+- 2.717 a anger två decimaler, som `kgInstruktion` kräver.
+- 2.569 var redan skriven enligt mallen och lämnades orörd.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (24 kort).
+- Den breda raden i 2.716 a är delad. Inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel.
+
+Nästa: `andragradsekvationer_tillampningar` 2.1073–2.1084.

@@ -1048,3 +1048,19 @@ test('andragradsekvationer_tillampningar (2.21–2.288): modell, pq och prövnin
   for (const x of ['2.21', '2.61']) assert.match(id(x).s, /Två fall/, x);
   assert.match(id('2.286').s, /x\+y=30/);
 });
+
+test('andragradsekvationer_tillampningar (2.289–6.19): egna steg, varierade metoder och delfacit utan ”ungefär”', () => {
+  const ids = ['2.289', '2.290', '2.291', '2.292', '2.342', '2.488', '2.501', '2.502', '2.503', '2.570', '2.704', '6.19',
+    '2.706', '2.709', '2.716', '2.717'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'andragradsekvationer_tillampningar', x);
+    assert.ok((q.s.match(/facit-rubrik/g) || []).length >= 3, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\quad|aligned|<strong>pq|ungefär|Beräkna båda rötterna/i, x);
+    assert.match(q.ledtrad, /\\\(/, x);
+    for (const d of q.spelDelar || []) assert.match(d.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+  }
+  assert.match(id('2.292').s, /Kvadratkomplettering/);
+  assert.match(id('2.503').s, /rötterna till/);
+  assert.match(id('2.717').spelDelar[0].s, /5,30 cm[^<]*2,99 cm/);
+});
