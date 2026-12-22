@@ -1281,3 +1281,11 @@ test('andragradsfunktioner (2.1159–2.1170): en räkning per rad, inga ⇒ elle
   }
   assert.match(id('2.1169').s, /c-9=2/);
 });
+
+test('andragradsfunktioner (2.1646–2.1661): en räkning per rad, inga mallrubriker', () => {
+  for (let n = 1646; n <= 1661; n++) {
+    const x = '2.' + n, q = id(x);
+    assert.equal(q.omr, 'andragradsfunktioner', x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\qquad|aligned|>Tolka<|>Lös båda<|>Faktorn 3</, x);
+  }
+});

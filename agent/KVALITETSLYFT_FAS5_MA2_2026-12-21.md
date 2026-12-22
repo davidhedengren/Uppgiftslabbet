@@ -1912,4 +1912,25 @@ Ledtrådarna och svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `andragradsfunktioner` 2.1646–2.1677.
+Nästa: `andragradsfunktioner` 2.1646–2.1677, se nedan.
+
+## `andragradsfunktioner`, fjärde delen: 2.1646–2.1661
+
+Den här delen omfattar 16 kort, varav 9 ändrades (`tools/bygg-fas5-ma2-andragradsfunktioner-d-2026-12-22.py`).
+Korten kommer från påfyllnaden 2026-12-09 och hade redan steg.
+
+Vad som var fel i de nio korten:
+- ⇒-rader.
+- Aligned-block med hela pq-räkningen.
+- Två räkningar på samma rad.
+- Mallrubriker som ”Tolka” och ”Lös båda”.
+
+Vad som ändrades: de nio korten har nu en räkning per rad och rubriker som säger vad som händer.
+
+Orörda: 2.1647–2.1650, 2.1654, 2.1655 och 2.1657.
+
+Ledtrådarna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `andragradsfunktioner` 2.1662–2.1677.
