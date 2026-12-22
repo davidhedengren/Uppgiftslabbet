@@ -3655,4 +3655,19 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel (35 kort) och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade. granska-svg ger ERROR=0, och den nya figuren har inga varningar.
 
-Nästa: `kordasatsen_biskarningssatsen` 3.612–3.2121.
+Nästa: `kordasatsen_biskarningssatsen` 3.612–3.2121, se nedan.
+
+## `kordasatsen_biskarningssatsen`, sista delen: 3.612–3.2121
+
+20 uppgifter (`tools/bygg-fas5-ma2-korda-c-2026-12-22.py`). Därmed är området klart: 76 uppgifter, varav 66 omskrivna.
+
+- Nivå 1-korten 3.612–3.621 hade facit med ett enda stycke och ⇒. 3.2023–3.2121 hade allmänna rubriker som ”Kordasatsen”, ”Lös” och ”Radien”. Nu står satsen i rubriken med uppgiftens egna beteckningar, och varje räkning står på en egen rad.
+- 3.2026 har pq-formeln i egna steg i stället för ett aligned-block.
+- Flervalens svarsrad är det rätta alternativets text (3.614, 3.619, 3.2116).
+- 3.2026, 3.2120 och 3.2121 har fått figur. `fig_kordor` kan nu markera medelpunkten (`medel`), vilket används i 3.2121. I 3.2026 är cirkeln ofylld och största bredden satt i px, som testet för 3.2000–3.2052 kräver. Det testets antal figurer har höjts från 29 till 30.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade. granska-svg ger ERROR=0, och de tre nya figurerna har inga varningar.
+
+Nästa: `avstandsformeln_mittpunktsformeln`.

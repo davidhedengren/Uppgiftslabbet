@@ -447,9 +447,10 @@ def fig_rekt_diag(b, h, tb, th, td, okand=None, label='Rektangel med en diagonal
 
 
 def fig_kordor(tPA, tPB, tPC, tPD, label='Två kordor AB och CD som skär varandra i P', vinklar=(12, 112),
-               forskj=(-22, 12), namn=True, farg=None, mitt=None):
+               forskj=(-22, 12), namn=True, farg=None, mitt=None, medel=None):
     """Två kordor AB och CD som skär varandra i P (schematisk, inte skalenlig). tPA … tPD är etiketterna på delarna.
-    farg kan ge en egen färg per del, till exempel {'PD': ORA} för den okända delen."""
+    farg kan ge en egen färg per del, till exempel {'PD': ORA} för den okända delen.
+    medel=True markerar medelpunkten O; en text (till exempel '8 cm') skrivs dessutom över sträckan PO."""
     O, r = (175, 132), 98
     P = (O[0] + forskj[0], O[1] + forskj[1])
     if mitt:  # P mitt på kordan AB eller CD: P ligger på normalen till kordan genom O
@@ -489,6 +490,10 @@ def fig_kordor(tPA, tPB, tPC, tPD, label='Två kordor AB och CD som skär varand
         bast = max(kand, key=lambda q: min(math.hypot(q[0] - m[0], q[1] - m[1]) for m in andra))
         b.append(tt(bast[0], bast[1] + 5, txt, 15, fill=farg.get(k, INK), bold=True, halo=True, italic=txt.isalpha() and len(txt) == 1))
     b += [prick(*X) for X in (A, B, C, D, P)]
+    if medel:
+        b += [prick(*O), tt(O[0] + 4, O[1] + 22, 'O', 15, halo=True)]
+        if isinstance(medel, str):
+            b.append(tt((P[0] + O[0]) / 2, (P[1] + O[1]) / 2 - 10, medel, 15, bold=True, halo=True))
     if namn:
         for X, s in ((A, 'A'), (B, 'B'), (C, 'C'), (D, 'D')):
             v = math.atan2(-(X[1] - O[1]), X[0] - O[0])

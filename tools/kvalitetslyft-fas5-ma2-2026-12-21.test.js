@@ -2519,3 +2519,21 @@ test('kordasatsen och bisektrissatsen (3.299–3.529): satsen i rubriken, pq i e
   assert.match(id('3.447').s, /Kommunikation \(1 C-poäng\)/);
   assert.match(id('3.454').spelDelar[0].s, /5 cm/);
 });
+
+test('kordasatsen och bisektrissatsen (3.612–3.2121): satsen i rubriken och figurer där de saknades', () => {
+  const ids = ['3.612', '3.613', '3.614', '3.617', '3.619', '3.620', '3.621', '3.2023', '3.2024', '3.2025', '3.2026', '3.2027',
+    '3.2028', '3.2115', '3.2116', '3.2117', '3.2118', '3.2119', '3.2120', '3.2121'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\q?quad|aligned|[Aa]lltså|<strong>(Lös|Radien|Kordasatsen|Bisektrissatsen|Satsen)<\/strong>/, x);
+    assert.match(q.t, /<svg/, x);
+  }
+  for (const x of ['3.614', '3.619', '3.2116']) {
+    const ratt = id(x).alternativ.find(a => a.ratt).txt;
+    assert.ok(id(x).s.includes('<strong>Svar:</strong> ' + ratt), x);
+  }
+  assert.match(id('3.2026').s, /Pq-formeln/); assert.match(id('3.2026').s, /Sätt in p och q/);
+  assert.ok(Math.abs(2 * Math.sqrt(13 ** 2 - 8 ** 2) - 2 * Math.sqrt(105)) < 1e-12);
+});
