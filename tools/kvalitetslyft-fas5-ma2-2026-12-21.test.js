@@ -838,3 +838,19 @@ test('nollproduktmetoden (2.1336–2.1357): inga aligned-block, en rad per fakto
   }
   assert.match(id('2.1356').s, /a=4/);
 });
+
+test('kvadratkomplettering (2.19–2.755): kvadreringsregeln för uppgiftens halva x-koefficient i rubriken, inga steg utan rubrik', () => {
+  const ids = ['2.19', '2.44', '2.71', '2.84', '2.88', '2.190', '2.193', '2.194', '2.195', '2.237', '2.271', '2.375', '2.376', '2.377',
+    '2.448', '2.449', '2.546', '2.584', '2.585', '2.718', '2.733', '2.755'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'kvadratkomplettering', x);
+    const steg = q.s.split('<li>').length - 1;
+    assert.ok(steg >= 2, x);
+    assert.equal((q.s.match(/facit-rubrik/g) || []).length, steg, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\qquad|aligned|frac b2\\right\)\^2\+c/, x);
+    for (const d of q.spelDelar || []) assert.match(d.s, /facit-rubrik/, x + d.del);
+  }
+  assert.notEqual(id('2.19').s, id('2.376').s);
+  assert.match(id('2.376').s, /13-9=4/);
+});

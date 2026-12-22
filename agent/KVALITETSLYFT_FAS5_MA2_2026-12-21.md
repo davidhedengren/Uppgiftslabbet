@@ -1174,4 +1174,31 @@ Kontroller:
 
 Området `nollproduktmetoden` är klart: 66 uppgifter, alla omskrivna.
 
-Nästa: `kvadratkomplettering`.
+Nästa: `kvadratkomplettering`, se nedan.
+
+## `kvadratkomplettering`, första delen: 2.19–2.755
+
+Byggskript: `tools/bygg-fas5-ma2-kvadratkomplettering-a-2026-12-22.py`. Området har 72 uppgifter. I den här delen är
+alla 22 omskrivna, och svaren är omräknade och oförändrade.
+
+Vad som var fel:
+- Hälften av facit hade steg utan rubrik.
+- 2.376 och 2.449 slutade mitt i en mening, utan uträkning.
+- 2.71, 2.88 och 2.195 hade inga steg alls.
+- Fyra uppgifter hade samma facit: den allmänna regeln och en enda lång rad.
+
+Vad som ändrades:
+- Varje facit börjar med kvadreringsregeln för uppgiftens halva \(x\)-koefficient, till exempel
+  ”\((x-3)^2=x^2-6x+9\)”. Konstanten justeras i ett eget steg.
+- Facit slutar med en kontroll eller med vad formen visar, till exempel minsta värde eller symmetrilinje.
+- 2.19 och 2.376 har samma uttryck. Den ena kontrollerar svaret genom att utveckla, den andra läser av minsta värdet.
+- Delkorten i 2.718 har nu steg med rubriker och egna ledtrådar.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (28 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det gäller också `ma2-kvadratkomplettering-2026-12-09`,
+  `ma2-pq-runda3-2026-11-04` och `ma2-omgang-2-2026-10-24`.
+
+Nästa: `kvadratkomplettering` 2.1000–2.1234.
