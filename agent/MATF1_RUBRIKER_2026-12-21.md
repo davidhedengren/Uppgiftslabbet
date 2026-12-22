@@ -21,6 +21,7 @@ Från början saknade 1 185 av 1 784 facit rubriker.
 | Binomialsatsen (`binomialsatsen`) | 71 | 2026-12-22 |
 | Mängder, grunder (`mangdlara_grund`) | 21 | 2026-12-22 |
 | Mängdoperatorer (`mangdoperatorer`) | 22 | 2026-12-22 |
+| Venndiagram (`venndiagram`) | 54 | 2026-12-22 |
 
 ### Rond 1, 2026-12-22
 
@@ -60,6 +61,14 @@ Från början saknade 1 185 av 1 784 facit rubriker.
 - Binomialfacit har alltid samma gång: allmän term, rätt exponent, koefficient. Fullständiga utvecklingar utgår från raden i Pascals triangel.
 - Två tester uppdaterade för de nya talen: energi-kombinatorik och felrapporter-2026-10-10.
 
+### Rond 6, 2026-12-22
+
+- Området hade samma sju uppgifter på två till fyra kort var, oftast med bara A, B och C. 17 kort har fått ett sammanhang eller en ny fråga: 1.205, 1.319, 1.320, 1.322, 1.330, 1.333, 1.334, 1.335, 1.347, 1.348, 1.350, 1.351, 1.360, 1.365, 1.368, 1.369 och 1.563.
+- Nya frågetyper: exakt en av tre (1.368), ingen av tre (1.350), snittet från differensen (1.330) och bara den ena (1.205).
+- 1.348 hade svaret 0 och 1.360 hade samma tal i frågan och svaret. Båda har nya tal.
+- 1.18 och 1.472 visar alla områden i en tabell, så att det syns varför gränserna blir som de blir.
+- Ledtrådarna till bevisen 1.340 och 1.346 gällde en annan sorts bevis. De är omskrivna.
+
 ## Kvar att göra
 
-- 699 facit utan rubriker.
+- 645 facit utan rubriker.

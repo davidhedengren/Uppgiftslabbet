@@ -64,7 +64,7 @@ window.BANKMATF1 = [
     "typ": "bestämma komplementet till union i en ändlig population",
     "poang": "2/0/0",
     "t": "<p>I en grupp med 43 personer tillhör 21 mängden \\(A\\), 20 mängden \\(B\\) och 6 båda.</p><p>Hur många tillhör varken \\(A\\) eller \\(B\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Börja med att räkna hur många som ligger i unionen.</p></li><li><p>\\[|A\\cup B|=21+20-6=35.\\]</p></li><li><p>De som ligger utanför båda mängderna är därför</p></li><li><p>\\[43-35=8.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 personer.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inklusion–exklusion: dra bort dem som räknas två gånger</p><div class=\"facit-matte\">\\[|A\\cup B|=21+20-6=35\\]</div></li><li><p class=\"facit-rubrik\">Resten tillhör ingen av mängderna</p><div class=\"facit-matte\">\\[43-35=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 personer.</p></div>",
     "id": "1.309",
     "miniräknare": false,
     "geogebra": false,
@@ -78,7 +78,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm först hur många som ligger i unionen. De som ligger i ingen av mängderna är resten av grundmängden.</p>",
+    "ledtrad": "<p>Hur många räknas två gånger om antalen i \\(A\\) och \\(B\\) adderas? Vilka blir sedan kvar?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "mangder_venn"
@@ -152,7 +152,7 @@ window.BANKMATF1 = [
     "typ": "bestämma differensen mellan två ändliga mängder",
     "poang": "2/0/0",
     "t": "<p>För två mängder gäller \\(|A|=24\\) och \\(|A\\cap B|=8\\).</p><p>Hur många element ligger i \\(A\\) men inte i \\(B\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Översätt mängdnotationen till tydliga medlemskapsvillkor eller regioner i ett Venn-diagram.</p></li><li><p>Håll isär union, snitt, differens och komplement innan du räknar eller bevisar.</p></li><li><p>De 8 elementen i snittet ingår i \\(A\\), men ska inte räknas med.</p></li><li><p>Därför</p></li><li><p>\\[|A\\setminus B|=24-8=16.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(16\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta bort snittet från \\(A\\)</p><div class=\"facit-matte\">\\[|A\\setminus B|=|A|-|A\\cap B|\\]</div><div class=\"facit-matte\">\\[|A\\setminus B|=24-8=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 element.</p></div>",
     "id": "1.310",
     "miniräknare": false,
     "geogebra": false,
@@ -166,7 +166,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Antalet i A men inte i B är \\(|A|-|A\\cap B|\\).</p>",
+    "ledtrad": "<p>Vilka element i \\(A\\) ska inte räknas med?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "mangder_venn"
@@ -242,7 +242,7 @@ window.BANKMATF1 = [
     "typ": "tolka antal i Venn-diagram",
     "poang": "3/0/0",
     "t": "<span class=\"fig smal\"><svg fill=\"#243447\" width=\"360\" height=\"234\" viewBox=\"0 0 430 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram med tre mängder A, B och C och antal i varje område\">\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2\"/>\n<circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"#2E7D52\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2\"/>\n<circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"#E3B52B\" fill-opacity=\".10\" stroke=\"#B48A18\" stroke-width=\"2\"/>\n<text x=\"130\" y=\"78\" font-size=\"17\">A</text><text x=\"286\" y=\"78\" font-size=\"17\">B</text><text x=\"210\" y=\"246\" font-size=\"17\">C</text>\n<text x=\"122\" y=\"116\" font-size=\"15\">10</text><text x=\"291\" y=\"116\" font-size=\"15\">1</text><text x=\"210\" y=\"222\" font-size=\"15\">9</text>\n<text x=\"210\" y=\"91\" font-size=\"15\">10</text><text x=\"168\" y=\"171\" font-size=\"15\">6</text><text x=\"258\" y=\"171\" font-size=\"15\">2</text>\n<text x=\"211\" y=\"143\" font-size=\"15\" font-weight=\"700\">2</text>\n</svg></span><p>I diagrammet är \\(A\\), \\(B\\) och \\(C\\) tre elevgrupper.</p><ol type=\"a\"><li>Bestäm \\(|A\\cap B|\\).</li><li>Bestäm \\(|A\\cup C|\\).</li><li>Beskriv med ord mängden \\(A\\setminus B\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><span class=\"fig smal\"><svg fill=\"#243447\" width=\"360\" height=\"234\" viewBox=\"0 0 430 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där A snitt B är markerat\">\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"matf1_1_05_s_1_Aclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"165\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_05_s_1_Bclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"265\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_05_s_1_Cclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"215\" cy=\"184\" r=\"72\"/></clipPath>\n</defs>\n<g clip-path=\"url(#matf1_1_05_s_1_Aclip)\"><circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"#E7B07A\"/></g>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2\"/>\n<circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2\"/>\n<circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"none\" stroke=\"#B48A18\" stroke-width=\"2\"/>\n<text x=\"130\" y=\"78\" font-size=\"17\">A</text>\n<text x=\"286\" y=\"78\" font-size=\"17\">B</text>\n<text x=\"210\" y=\"246\" font-size=\"17\">C</text>\n<text x=\"28\" y=\"35\" font-size=\"15\">U</text>\n</svg></span><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I \\(A\\cap B\\) ingår både området som ligger i bara \\(A\\) och \\(B\\) och mittenområdet som ligger i alla tre mängder.</p></li><li><div class=\"facit-berakning\"><p>Därför blir</p><div class=\"facit-matte\">\\[|A\\cap B|=10+2=12\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(|A\\cap B|=12\\).</p></div></div><span class=\"fig smal\"><svg fill=\"#243447\" width=\"360\" height=\"234\" viewBox=\"0 0 430 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där A union C är markerat\">\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"matf1_1_05_s_2_Aclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"165\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_05_s_2_Bclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"265\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_05_s_2_Cclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"215\" cy=\"184\" r=\"72\"/></clipPath>\n</defs>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"#E7B07A\"/><circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"#E7B07A\"/>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2\"/>\n<circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2\"/>\n<circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"none\" stroke=\"#B48A18\" stroke-width=\"2\"/>\n<text x=\"130\" y=\"78\" font-size=\"17\">A</text>\n<text x=\"286\" y=\"78\" font-size=\"17\">B</text>\n<text x=\"210\" y=\"246\" font-size=\"17\">C</text>\n<text x=\"28\" y=\"35\" font-size=\"15\">U</text>\n</svg></span><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Unionen \\(A\\cup C\\) består av alla områden som ligger i \\(A\\) eller i \\(C\\).</p></li><li><div class=\"facit-berakning\"><p>Då blir</p><div class=\"facit-matte\">\\[|A\\cup C|=10+10+6+2+2+9=39\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(|A\\cup C|=39\\).</p></div></div><span class=\"fig smal\"><svg fill=\"#243447\" width=\"360\" height=\"234\" viewBox=\"0 0 430 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där A utan B är markerat\">\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"#E7B07A\"/>\n<circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"white\"/>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2\"/>\n<circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2\"/>\n<circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"none\" stroke=\"#B48A18\" stroke-width=\"2\"/>\n<text x=\"130\" y=\"78\" font-size=\"17\">A</text>\n<text x=\"286\" y=\"78\" font-size=\"17\">B</text>\n<text x=\"210\" y=\"246\" font-size=\"17\">C</text>\n<text x=\"28\" y=\"35\" font-size=\"15\">U</text>\n</svg></span><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Det markerade området är den del av \\(A\\) som ligger utanför \\(B\\).</p></li><li><p>Med ord: <strong>de elever som tillhör \\(A\\) men inte \\(B\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De elever som tillhör \\(A\\) men inte \\(B\\).</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera områdena som ligger i både \\(A\\) och \\(B\\)</p><p><svg fill=\"#243447\" width=\"360\" height=\"234\" viewBox=\"0 0 430 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där A snitt B är markerat\">\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"matf1_1_05_s_1_Aclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"165\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_05_s_1_Bclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"265\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_05_s_1_Cclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"215\" cy=\"184\" r=\"72\"/></clipPath>\n</defs>\n<g clip-path=\"url(#matf1_1_05_s_1_Aclip)\"><circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"#E7B07A\"/></g>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2\"/>\n<circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2\"/>\n<circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"none\" stroke=\"#B48A18\" stroke-width=\"2\"/>\n<text x=\"130\" y=\"78\" font-size=\"17\">A</text>\n<text x=\"286\" y=\"78\" font-size=\"17\">B</text>\n<text x=\"210\" y=\"246\" font-size=\"17\">C</text>\n<text x=\"28\" y=\"35\" font-size=\"15\">U</text>\n</svg></p><p>Området i mitten ligger också i \\(C\\), men det hör till snittet.</p><div class=\"facit-matte\">\\[|A\\cap B|=10+2=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(|A\\cap B|=12\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera områdena som ligger i \\(A\\) eller \\(C\\)</p><p><svg fill=\"#243447\" width=\"360\" height=\"234\" viewBox=\"0 0 430 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där A snitt B är markerat\">\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"matf1_1_05_s_1_Aclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"165\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_05_s_1_Bclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"265\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_05_s_1_Cclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"215\" cy=\"184\" r=\"72\"/></clipPath>\n</defs>\n<g clip-path=\"url(#matf1_1_05_s_1_Aclip)\"><circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"#E7B07A\"/></g>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2\"/>\n<circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2\"/>\n<circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"none\" stroke=\"#B48A18\" stroke-width=\"2\"/>\n<text x=\"130\" y=\"78\" font-size=\"17\">A</text>\n<text x=\"286\" y=\"78\" font-size=\"17\">B</text>\n<text x=\"210\" y=\"246\" font-size=\"17\">C</text>\n<text x=\"28\" y=\"35\" font-size=\"15\">U</text>\n</svg></p><div class=\"facit-matte\">\\[|A\\cup C|=10+10+6+2+2+9=39\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(|A\\cup C|=39\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tolka differensen</p><p><svg fill=\"#243447\" width=\"360\" height=\"234\" viewBox=\"0 0 430 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där A snitt B är markerat\">\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"matf1_1_05_s_1_Aclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"165\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_05_s_1_Bclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"265\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_05_s_1_Cclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"215\" cy=\"184\" r=\"72\"/></clipPath>\n</defs>\n<g clip-path=\"url(#matf1_1_05_s_1_Aclip)\"><circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"#E7B07A\"/></g>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2\"/>\n<circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2\"/>\n<circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"none\" stroke=\"#B48A18\" stroke-width=\"2\"/>\n<text x=\"130\" y=\"78\" font-size=\"17\">A</text>\n<text x=\"286\" y=\"78\" font-size=\"17\">B</text>\n<text x=\"210\" y=\"246\" font-size=\"17\">C</text>\n<text x=\"28\" y=\"35\" font-size=\"15\">U</text>\n</svg></p><p>Området är den del av \\(A\\) som ligger utanför \\(B\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De elever som tillhör \\(A\\) men inte \\(B\\).</p></div></div></div>",
     "id": "1.05",
     "miniräknare": true,
     "geogebra": false,
@@ -254,7 +254,7 @@ window.BANKMATF1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Läs av antalen i de områden som ingår. \\(A\\setminus B\\) är den del av A som ligger utanför B.</p>",
+    "ledtrad": "<p>Vilka områden i diagrammet hör till varje mängd? Glöm inte området i mitten.</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "mangder_venn"
@@ -270,7 +270,7 @@ window.BANKMATF1 = [
     "typ": "inklusion–exklusion för tre mängder",
     "poang": "0/2/0",
     "t": "<p>Tre mängder \\(A,B,C\\) har \\(|A|=16\\), \\(|B|=22\\), \\(|C|=20\\). Dessutom gäller \\(|A\\cap B|=4\\), \\(|A\\cap C|=4\\), \\(|B\\cap C|=9\\) och \\(|A\\cap B\\cap C|=1\\).</p><p>Bestäm \\(|A\\cup B\\cup C|\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> I summan \\(|A|+|B|+|C|\\) räknas varje parsnitt en extra gång.</p></li><li><p>När de tre parsnitten subtraheras har elementen i trippelsnittet i stället tagits bort helt, så trippelsnittet måste adderas tillbaka en gång.</p></li><li><p>\\[|A\\cup B\\cup C|=|A|+|B|+|C|-|A\\cap B|-|A\\cap C|-|B\\cap C|+|A\\cap B\\cap C|\\]</p></li><li><p>\\[=16+22+20-4-4-9+1=42.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(42\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inklusion–exklusion för tre mängder</p><div class=\"facit-matte\">\\[|A\\cup B\\cup C|=|A|+|B|+|C|\\]</div><div class=\"facit-matte\">\\[-|A\\cap B|-|A\\cap C|-|B\\cap C|+|A\\cap B\\cap C|\\]</div><div class=\"facit-matte\">\\[|A\\cup B\\cup C|=16+22+20-4-4-9+1=42\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 42.</p></div>",
     "id": "1.312",
     "miniräknare": false,
     "geogebra": false,
@@ -285,7 +285,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>För tre mängder: \\(|A\\cup B\\cup C|=|A|+|B|+|C|-|A\\cap B|-|A\\cap C|-|B\\cap C|+|A\\cap B\\cap C|\\).</p>",
+    "ledtrad": "<p>Vilka element räknas flera gånger om de tre antalen adderas? Vad händer med dem som finns i alla tre?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "mangder_venn"
@@ -383,7 +383,7 @@ window.BANKMATF1 = [
     "typ": "markera mängder i Venn-diagram",
     "poang": "4/0/0",
     "t": "<span class=\"fig smal\"><svg fill=\"#243447\" width=\"360\" height=\"234\" viewBox=\"0 0 430 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram med tre mängder\">\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2\"/>\n<circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"#2E7D52\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2\"/>\n<circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"#E3B52B\" fill-opacity=\".10\" stroke=\"#B48A18\" stroke-width=\"2\"/>\n<text x=\"130\" y=\"78\" font-size=\"17\">A</text>\n<text x=\"286\" y=\"78\" font-size=\"17\">B</text>\n<text x=\"210\" y=\"246\" font-size=\"17\">C</text>\n<text x=\"28\" y=\"35\" font-size=\"15\">U</text>\n</svg></span><p>I Venn-diagrammet ska följande områden markeras.</p><ol type=\"a\"><li>\\(A\\cup B\\)</li><li>\\(A\\cap(B\\cup C)\\)</li><li>\\(A^c\\cup B\\)</li><li>\\((B\\cup C)\\setminus A\\)</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><span class=\"fig smal\"><svg fill=\"#243447\" width=\"360\" height=\"234\" viewBox=\"0 0 430 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där A union B är markerat\">\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"matf1_1_07_s_1_Aclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"165\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_07_s_1_Bclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"265\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_07_s_1_Cclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"215\" cy=\"184\" r=\"72\"/></clipPath>\n</defs>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"#E7B07A\"/><circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"#E7B07A\"/>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2\"/>\n<circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2\"/>\n<circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"none\" stroke=\"#B48A18\" stroke-width=\"2\"/>\n<text x=\"130\" y=\"78\" font-size=\"17\">A</text>\n<text x=\"286\" y=\"78\" font-size=\"17\">B</text>\n<text x=\"210\" y=\"246\" font-size=\"17\">C</text>\n<text x=\"28\" y=\"35\" font-size=\"15\">U</text>\n</svg></span><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(A\\cup B\\) är allt som ligger i \\(A\\) eller \\(B\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hela \\(A\\) och hela \\(B\\).</p></div></div><span class=\"fig smal\"><svg fill=\"#243447\" width=\"360\" height=\"234\" viewBox=\"0 0 430 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där A snitt (B union C) är markerat\">\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"matf1_1_07_s_2_Aclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"165\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_07_s_2_Bclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"265\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_07_s_2_Cclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"215\" cy=\"184\" r=\"72\"/></clipPath>\n</defs>\n<g clip-path=\"url(#matf1_1_07_s_2_Aclip)\"><circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"#E7B07A\"/></g><g clip-path=\"url(#matf1_1_07_s_2_Aclip)\"><circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"#E7B07A\"/></g>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2\"/>\n<circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2\"/>\n<circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"none\" stroke=\"#B48A18\" stroke-width=\"2\"/>\n<text x=\"130\" y=\"78\" font-size=\"17\">A</text>\n<text x=\"286\" y=\"78\" font-size=\"17\">B</text>\n<text x=\"210\" y=\"246\" font-size=\"17\">C</text>\n<text x=\"28\" y=\"35\" font-size=\"15\">U</text>\n</svg></span><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(A\\cap(B\\cup C)\\) är de delar av \\(A\\) som samtidigt ligger i \\(B\\) eller \\(C\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De delar av \\(A\\) som ligger i \\(B\\) eller \\(C\\).</p></div></div><span class=\"fig smal\"><svg fill=\"#243447\" width=\"360\" height=\"234\" viewBox=\"0 0 430 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där A-komplement union B är markerat\">\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"matf1_1_07_s_3_Aclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"165\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_07_s_3_Bclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"265\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_07_s_3_Cclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"215\" cy=\"184\" r=\"72\"/></clipPath>\n</defs>\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"#E7B07A\"/><circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"white\"/><circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"#E7B07A\"/>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2\"/>\n<circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2\"/>\n<circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"none\" stroke=\"#B48A18\" stroke-width=\"2\"/>\n<text x=\"130\" y=\"78\" font-size=\"17\">A</text>\n<text x=\"286\" y=\"78\" font-size=\"17\">B</text>\n<text x=\"210\" y=\"246\" font-size=\"17\">C</text>\n<text x=\"28\" y=\"35\" font-size=\"15\">U</text>\n</svg></span><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(A^c\\cup B\\) är allt utanför \\(A\\), tillsammans med hela \\(B\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Allt utanför \\(A\\) och hela \\(B\\).</p></div></div><span class=\"fig smal\"><svg fill=\"#243447\" width=\"360\" height=\"234\" viewBox=\"0 0 430 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där (B union C) utan A är markerat\">\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"matf1_1_07_s_4_Aclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"165\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_07_s_4_Bclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"265\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_07_s_4_Cclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"215\" cy=\"184\" r=\"72\"/></clipPath>\n</defs>\n<circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"#E7B07A\"/><circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"#E7B07A\"/><circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"white\"/>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2\"/>\n<circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2\"/>\n<circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"none\" stroke=\"#B48A18\" stroke-width=\"2\"/>\n<text x=\"130\" y=\"78\" font-size=\"17\">A</text>\n<text x=\"286\" y=\"78\" font-size=\"17\">B</text>\n<text x=\"210\" y=\"246\" font-size=\"17\">C</text>\n<text x=\"28\" y=\"35\" font-size=\"15\">U</text>\n</svg></span><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\((B\\cup C)\\setminus A\\) är de delar av \\(B\\) eller \\(C\\) som ligger utanför \\(A\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De delar av \\(B\\) och \\(C\\) som ligger utanför \\(A\\).</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Unionen: allt som ligger i minst en av mängderna</p><p><svg fill=\"#243447\" width=\"360\" height=\"234\" viewBox=\"0 0 430 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där A union B är markerat\">\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"matf1_1_07_s_1_Aclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"165\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_07_s_1_Bclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"265\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_07_s_1_Cclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"215\" cy=\"184\" r=\"72\"/></clipPath>\n</defs>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"#E7B07A\"/><circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"#E7B07A\"/>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2\"/>\n<circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2\"/>\n<circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"none\" stroke=\"#B48A18\" stroke-width=\"2\"/>\n<text x=\"130\" y=\"78\" font-size=\"17\">A</text>\n<text x=\"286\" y=\"78\" font-size=\"17\">B</text>\n<text x=\"210\" y=\"246\" font-size=\"17\">C</text>\n<text x=\"28\" y=\"35\" font-size=\"15\">U</text>\n</svg></p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hela \\(A\\) och hela \\(B\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja med parentesen och ta sedan snittet med \\(A\\)</p><p><svg fill=\"#243447\" width=\"360\" height=\"234\" viewBox=\"0 0 430 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där A union B är markerat\">\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"matf1_1_07_s_1_Aclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"165\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_07_s_1_Bclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"265\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_07_s_1_Cclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"215\" cy=\"184\" r=\"72\"/></clipPath>\n</defs>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"#E7B07A\"/><circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"#E7B07A\"/>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2\"/>\n<circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2\"/>\n<circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"none\" stroke=\"#B48A18\" stroke-width=\"2\"/>\n<text x=\"130\" y=\"78\" font-size=\"17\">A</text>\n<text x=\"286\" y=\"78\" font-size=\"17\">B</text>\n<text x=\"210\" y=\"246\" font-size=\"17\">C</text>\n<text x=\"28\" y=\"35\" font-size=\"15\">U</text>\n</svg></p><p>\\(B\\cup C\\) är hela \\(B\\) och hela \\(C\\). Bara den del som också ligger i \\(A\\) ska vara med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De delar av \\(A\\) som ligger i \\(B\\) eller \\(C\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja med komplementet och lägg sedan till \\(B\\)</p><p><svg fill=\"#243447\" width=\"360\" height=\"234\" viewBox=\"0 0 430 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där A union B är markerat\">\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"matf1_1_07_s_1_Aclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"165\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_07_s_1_Bclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"265\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_07_s_1_Cclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"215\" cy=\"184\" r=\"72\"/></clipPath>\n</defs>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"#E7B07A\"/><circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"#E7B07A\"/>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2\"/>\n<circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2\"/>\n<circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"none\" stroke=\"#B48A18\" stroke-width=\"2\"/>\n<text x=\"130\" y=\"78\" font-size=\"17\">A</text>\n<text x=\"286\" y=\"78\" font-size=\"17\">B</text>\n<text x=\"210\" y=\"246\" font-size=\"17\">C</text>\n<text x=\"28\" y=\"35\" font-size=\"15\">U</text>\n</svg></p><p>\\(A^c\\) är allt utanför \\(A\\). Tillsammans med \\(B\\) kommer även delen \\(A\\cap B\\) med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Allt utanför \\(A\\) och hela \\(B\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja med parentesen och ta sedan bort \\(A\\)</p><p><svg fill=\"#243447\" width=\"360\" height=\"234\" viewBox=\"0 0 430 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där A union B är markerat\">\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"matf1_1_07_s_1_Aclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"165\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_07_s_1_Bclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"265\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_07_s_1_Cclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"215\" cy=\"184\" r=\"72\"/></clipPath>\n</defs>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"#E7B07A\"/><circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"#E7B07A\"/>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2\"/>\n<circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2\"/>\n<circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"none\" stroke=\"#B48A18\" stroke-width=\"2\"/>\n<text x=\"130\" y=\"78\" font-size=\"17\">A</text>\n<text x=\"286\" y=\"78\" font-size=\"17\">B</text>\n<text x=\"210\" y=\"246\" font-size=\"17\">C</text>\n<text x=\"28\" y=\"35\" font-size=\"15\">U</text>\n</svg></p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De delar av \\(B\\) och \\(C\\) som ligger utanför \\(A\\).</p></div></div></div>",
     "id": "1.07",
     "miniräknare": true,
     "geogebra": false,
@@ -396,7 +396,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "spel": false,
-    "ledtrad": "<p>Gå igenom området del för del: ligger det i A, i B, i C, eller utanför? Använd snitt, union, differens och komplement.</p>",
+    "ledtrad": "<p>Gå igenom ett område i taget. Ligger det i \\(A\\), i \\(B\\), i \\(C\\) eller utanför?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "mangder_venn"
@@ -662,7 +662,7 @@ window.BANKMATF1 = [
     "typ": "bestämma antal element i union av två mängder",
     "poang": "2/0/0",
     "t": "<p>Två ändliga mängder har \\(|A|=31\\), \\(|B|=27\\) och \\(|A\\cap B|=4\\).</p><p>Bestäm \\(|A\\cup B|\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Idé:</strong> Element som ligger i båda mängderna har räknats två gånger i \\(|A|+|B|\\).</p></li><li><p>Därför subtraheras snittet en gång.</p></li><li><p>\\[|A\\cup B|=31+27-4=54.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(54\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inklusion–exklusion: dra bort dem som räknas två gånger</p><div class=\"facit-matte\">\\[|A\\cup B|=|A|+|B|-|A\\cap B|\\]</div><div class=\"facit-matte\">\\[|A\\cup B|=31+27-4=54\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 54.</p></div>",
     "id": "1.318",
     "miniräknare": false,
     "geogebra": false,
@@ -676,7 +676,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Addera antalen i A och B. Hur många har då räknats två gånger?</p>",
+    "ledtrad": "<p>Hur många räknas två gånger om antalen i \\(A\\) och \\(B\\) adderas?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "mangder_venn"
@@ -719,8 +719,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "bestämma komplementet till union i en ändlig population",
     "poang": "2/0/0",
-    "t": "<p>I en grupp med 70 personer tillhör 34 mängden \\(A\\), 32 mängden \\(B\\) och 6 båda.</p><p>Hur många tillhör varken \\(A\\) eller \\(B\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Börja med att räkna hur många som ligger i unionen.</p></li><li><p>\\[|A\\cup B|=34+32-6=60.\\]</p></li><li><p>De som ligger utanför båda mängderna är därför</p></li><li><p>\\[70-60=10.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 personer.</p></div>",
+    "t": "<p>Av 70 gäster på en fest åt 34 tårta och 32 glass. 6 gäster åt båda delarna.</p><p>Hur många gäster åt varken tårta eller glass?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inklusion–exklusion: dra bort dem som räknas två gånger</p><p>Antalet som åt minst en av sakerna är</p><div class=\"facit-matte\">\\[34+32-6=60\\]</div></li><li><p class=\"facit-rubrik\">Resten åt ingen av sakerna</p><div class=\"facit-matte\">\\[70-60=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 gäster.</p></div>",
     "id": "1.319",
     "miniräknare": false,
     "geogebra": false,
@@ -734,7 +734,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm först hur många som ligger i unionen. De som ligger i ingen av mängderna är resten av grundmängden.</p>",
+    "ledtrad": "<p>Hur många åt minst en av sakerna? Vilka blir sedan kvar?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "mangder_venn"
@@ -777,8 +777,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "bestämma differensen mellan två ändliga mängder",
     "poang": "2/0/0",
-    "t": "<p>För två mängder gäller \\(|A|=20\\) och \\(|A\\cap B|=8\\).</p><p>Hur många element ligger i \\(A\\) men inte i \\(B\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Översätt mängdnotationen till tydliga medlemskapsvillkor eller regioner i ett Venn-diagram.</p></li><li><p>Håll isär union, snitt, differens och komplement innan du räknar eller bevisar.</p></li><li><p>De 8 elementen i snittet ingår i \\(A\\), men ska inte räknas med.</p></li><li><p>Därför</p></li><li><p>\\[|A\\setminus B|=20-8=12.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(12\\).</p></div>",
+    "t": "<p>I en klass är \\(A\\) de elever som spelar ett instrument och \\(B\\) de elever som sjunger i kör. 20 elever spelar ett instrument, och 8 av dem sjunger också i kör.</p><p>Bestäm \\(|A\\setminus B|\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta bort snittet från \\(A\\)</p><p>\\(A\\setminus B\\) är eleverna som spelar ett instrument men inte sjunger i kör.</p><div class=\"facit-matte\">\\[|A\\setminus B|=|A|-|A\\cap B|=20-8=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 elever.</p></div>",
     "id": "1.320",
     "miniräknare": false,
     "geogebra": false,
@@ -792,7 +792,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Antalet i A men inte i B är \\(|A|-|A\\cap B|\\).</p>",
+    "ledtrad": "<p>Vad betyder \\(A\\setminus B\\) med ord? Vilka elever ska inte räknas med?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "mangder_venn"
@@ -836,7 +836,7 @@ window.BANKMATF1 = [
     "typ": "tolka sektorer i Venn-diagram",
     "poang": "1/1/0",
     "t": "<span class=\"fig smal\"><svg fill=\"#243447\" height=\"223\" width=\"360\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram med två mängder A och B\">\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<circle cx=\"170\" cy=\"130\" r=\"75\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"250\" cy=\"130\" r=\"75\" fill=\"#2E7D52\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"140\" y=\"90\" font-size=\"18\">A</text>\n<text x=\"275\" y=\"90\" font-size=\"18\">B</text>\n<text x=\"34\" y=\"40\" font-size=\"16\">U</text>\n</svg></span><p>Beskriv med mängdsymboler</p><ol type=\"a\"><li>den del av \\(A\\) som ligger utanför \\(B\\),</li><li>området utanför både \\(A\\) och \\(B\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Komplementet består av de element i grundmängden som inte ligger i den aktuella mängden.</p></li><li><p>Börja därför med att hålla reda på hela grundmängden och stryk sedan elementen som redan finns i mängden.</p></li></ol><span class=\"fig smal\"><svg fill=\"#243447\" width=\"360\" height=\"223\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där A men inte B är markerat\">\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"matf1_1_14_s_1_A2clip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"170\" cy=\"130\" r=\"75\"/></clipPath>\n<clipPath id=\"matf1_1_14_s_1_B2clip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"250\" cy=\"130\" r=\"75\"/></clipPath>\n</defs>\n<circle cx=\"170\" cy=\"130\" r=\"75\" fill=\"#E7B07A\"/><circle cx=\"250\" cy=\"130\" r=\"75\" fill=\"white\"/>\n<circle cx=\"170\" cy=\"130\" r=\"75\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"250\" cy=\"130\" r=\"75\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"140\" y=\"90\" font-size=\"18\">A</text>\n<text x=\"275\" y=\"90\" font-size=\"18\">B</text>\n<text x=\"34\" y=\"40\" font-size=\"16\">U</text>\n</svg></span><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Området är <strong>\\(A\\setminus B\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A\\setminus B\\).</p></div></div><span class=\"fig smal\"><svg fill=\"#243447\" width=\"360\" height=\"223\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där området utanför både A och B är markerat\">\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"matf1_1_14_s_2_A2clip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"170\" cy=\"130\" r=\"75\"/></clipPath>\n<clipPath id=\"matf1_1_14_s_2_B2clip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"250\" cy=\"130\" r=\"75\"/></clipPath>\n</defs>\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"#E7B07A\"/><circle cx=\"170\" cy=\"130\" r=\"75\" fill=\"white\"/><circle cx=\"250\" cy=\"130\" r=\"75\" fill=\"white\"/>\n<circle cx=\"170\" cy=\"130\" r=\"75\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"250\" cy=\"130\" r=\"75\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"140\" y=\"90\" font-size=\"18\">A</text>\n<text x=\"275\" y=\"90\" font-size=\"18\">B</text>\n<text x=\"34\" y=\"40\" font-size=\"16\">U</text>\n</svg></span><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Området är <strong>\\((A\\cup B)^c\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((A\\cup B)^c\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Differensen: den del av \\(A\\) som ligger utanför \\(B\\)</p><p><svg fill=\"#243447\" width=\"360\" height=\"223\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där A men inte B är markerat\">\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"matf1_1_14_s_1_A2clip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"170\" cy=\"130\" r=\"75\"/></clipPath>\n<clipPath id=\"matf1_1_14_s_1_B2clip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"250\" cy=\"130\" r=\"75\"/></clipPath>\n</defs>\n<circle cx=\"170\" cy=\"130\" r=\"75\" fill=\"#E7B07A\"/><circle cx=\"250\" cy=\"130\" r=\"75\" fill=\"white\"/>\n<circle cx=\"170\" cy=\"130\" r=\"75\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"250\" cy=\"130\" r=\"75\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"140\" y=\"90\" font-size=\"18\">A</text>\n<text x=\"275\" y=\"90\" font-size=\"18\">B</text>\n<text x=\"34\" y=\"40\" font-size=\"16\">U</text>\n</svg></p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A\\setminus B\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementet: allt som ligger utanför unionen</p><p><svg fill=\"#243447\" width=\"360\" height=\"223\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där A men inte B är markerat\">\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"matf1_1_14_s_1_A2clip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"170\" cy=\"130\" r=\"75\"/></clipPath>\n<clipPath id=\"matf1_1_14_s_1_B2clip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"250\" cy=\"130\" r=\"75\"/></clipPath>\n</defs>\n<circle cx=\"170\" cy=\"130\" r=\"75\" fill=\"#E7B07A\"/><circle cx=\"250\" cy=\"130\" r=\"75\" fill=\"white\"/>\n<circle cx=\"170\" cy=\"130\" r=\"75\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"250\" cy=\"130\" r=\"75\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"140\" y=\"90\" font-size=\"18\">A</text>\n<text x=\"275\" y=\"90\" font-size=\"18\">B</text>\n<text x=\"34\" y=\"40\" font-size=\"16\">U</text>\n</svg></p><p>\\(A\\cup B\\) är hela \\(A\\) och hela \\(B\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((A\\cup B)^c\\).</p></div></div></div>",
     "id": "1.14",
     "miniräknare": true,
     "geogebra": false,
@@ -848,7 +848,7 @@ window.BANKMATF1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Gå igenom området del för del: ligger det i A, i B, i C, eller utanför? Använd snitt, union, differens och komplement.</p>",
+    "ledtrad": "<p>Vilket område ska tas bort? Är det en differens eller ett komplement?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "mangder_venn"
@@ -864,7 +864,7 @@ window.BANKMATF1 = [
     "typ": "tolka markerat område i Venn-diagram",
     "poang": "0/2/0",
     "t": "<span class=\"fig smal\"><svg width=\"360\" height=\"234\" viewBox=\"0 0 430 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där delen i B och C men inte A är markerad\">\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"matf1_1_46_t_1_Aclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"165\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_46_t_1_Bclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"265\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_46_t_1_Cclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"215\" cy=\"184\" r=\"72\"/></clipPath>\n</defs>\n<g clip-path=\"url(#matf1_1_46_t_1_Bclip)\"><circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"#E7B07A\"/></g><g clip-path=\"url(#matf1_1_46_t_1_Aclip)\"><g clip-path=\"url(#matf1_1_46_t_1_Bclip)\"><circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"white\"/></g></g>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2\"/>\n<circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2\"/>\n<circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"none\" stroke=\"#B48A18\" stroke-width=\"2\"/>\n<text x=\"118\" y=\"56\" font-size=\"17\">A</text>\n<text x=\"302\" y=\"56\" font-size=\"17\">B</text>\n<text x=\"210\" y=\"260\" font-size=\"17\">C</text>\n<text x=\"28\" y=\"35\" font-size=\"15\">U</text>\n</svg></span><p>Det markerade området ska beskrivas med mängdsymboler.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Området ligger samtidigt i \\(B\\) och \\(C\\), men den del som också ligger i \\(A\\) är borttagen.</p></li><li><p>Därför är området</p></li><li><p><strong>\\((B\\cap C)\\setminus A\\)</strong>, vilket också kan skrivas \\(B\\cap C\\cap A^c\\).</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> \\((B\\cap C)\\setminus A\\), eller \\(B\\cap C\\cap A^c\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Området ligger i både \\(B\\) och \\(C\\)</p><div class=\"facit-matte\">\\[B\\cap C\\]</div></li><li><p class=\"facit-rubrik\">Ta bort den del som ligger i \\(A\\)</p><div class=\"facit-matte\">\\[(B\\cap C)\\setminus A\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((B\\cap C)\\setminus A\\).</p></div>",
     "id": "1.46",
     "miniräknare": true,
     "geogebra": false,
@@ -877,7 +877,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "spel": false,
-    "ledtrad": "<p>Gå igenom området del för del: ligger det i A, i B, i C, eller utanför? Använd snitt, union, differens och komplement.</p>",
+    "ledtrad": "<p>Vilka två mängder ligger området i? Vilken mängd ligger det utanför?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "mangder_venn"
@@ -892,8 +892,8 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "inklusion–exklusion för tre mängder",
     "poang": "0/2/0",
-    "t": "<p>Tre mängder \\(A,B,C\\) har \\(|A|=17\\), \\(|B|=24\\), \\(|C|=17\\). Dessutom gäller \\(|A\\cap B|=6\\), \\(|A\\cap C|=5\\), \\(|B\\cap C|=9\\) och \\(|A\\cap B\\cap C|=1\\).</p><p>Bestäm \\(|A\\cup B\\cup C|\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> I summan \\(|A|+|B|+|C|\\) räknas varje parsnitt en extra gång.</p></li><li><p>När de tre parsnitten subtraheras har elementen i trippelsnittet i stället tagits bort helt, så trippelsnittet måste adderas tillbaka en gång.</p></li><li><p>\\[|A\\cup B\\cup C|=|A|+|B|+|C|-|A\\cap B|-|A\\cap C|-|B\\cap C|+|A\\cap B\\cap C|\\]</p></li><li><p>\\[=17+24+17-6-5-9+1=39.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(39\\).</p></div>",
+    "t": "<p>I en friidrottsklubb tränar 17 personer höjdhopp, 24 löpning och 17 längdhopp. 6 tränar både höjdhopp och löpning, 5 både höjdhopp och längdhopp och 9 både löpning och längdhopp. 1 person tränar alla tre grenarna.</p><p>Hur många tränar minst en av grenarna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inklusion–exklusion för tre mängder</p><div class=\"facit-matte\">\\[17+24+17=58\\]</div><p>Dra bort dem som tränar två av grenarna.</p><div class=\"facit-matte\">\\[58-6-5-9=38\\]</div><p>Den som tränar alla tre grenarna har räknats tre gånger och dragits bort tre gånger. Lägg tillbaka den personen.</p><div class=\"facit-matte\">\\[38+1=39\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 39 personer.</p></div>",
     "id": "1.322",
     "miniräknare": false,
     "geogebra": false,
@@ -908,7 +908,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>För tre mängder: \\(|A\\cup B\\cup C|=|A|+|B|+|C|-|A\\cap B|-|A\\cap C|-|B\\cap C|+|A\\cap B\\cap C|\\).</p>",
+    "ledtrad": "<p>Vilka räknas flera gånger om de tre antalen adderas? Vad händer med den som tränar allt?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "mangder_venn"
@@ -925,7 +925,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "id": "1.115",
     "t": "<span class=\"fig smal\"><svg width=\"360\" height=\"223\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram med två mängder där antalen 14, 9, 11 och 6 är utsatta\">\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n\n<circle cx=\"170\" cy=\"138\" r=\"86\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"250\" cy=\"138\" r=\"86\" fill=\"#2E7D52\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"120\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"288\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text>\n<text x=\"34\" y=\"42\" font-size=\"16\">U</text>\n<text x=\"128\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">14</text><text x=\"210\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">9</text><text x=\"292\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">11</text><text x=\"355\" y=\"228\" font-size=\"16\" text-anchor=\"middle\">6</text></svg></span><p>Diagrammet visar hur 40 elever fördelar sig i mängderna \\(A\\) och \\(B\\).</p><ol type=\"a\"><li>Hur många tillhör \\(A\\cap B\\)?</li><li>Hur många tillhör \\(A\\cup B\\)?</li><li>Hur många tillhör ingen av mängderna?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><span class=\"fig smal\"><svg width=\"360\" height=\"223\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där A snitt B är markerat\">\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs><clipPath id=\"c115a\"><circle cx=\"170\" cy=\"138\" r=\"86\"/></clipPath></defs><g clip-path=\"url(#c115a)\"><circle cx=\"250\" cy=\"138\" r=\"86\" fill=\"#E7B07A\"/></g>\n<circle cx=\"170\" cy=\"138\" r=\"86\" fill=\"none\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"250\" cy=\"138\" r=\"86\" fill=\"none\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"120\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"288\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text>\n<text x=\"34\" y=\"42\" font-size=\"16\">U</text>\n<text x=\"128\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">14</text><text x=\"210\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">9</text><text x=\"292\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">11</text><text x=\"355\" y=\"228\" font-size=\"16\" text-anchor=\"middle\">6</text></svg></span><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>I snittet står talet 9, alltså</p><div class=\"facit-matte\">\\[|A\\cap B|=9\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 elever.</p></div></div><span class=\"fig smal\"><svg width=\"360\" height=\"223\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där A union B är markerat\">\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<circle cx=\"170\" cy=\"138\" r=\"86\" fill=\"#E7B07A\"/><circle cx=\"250\" cy=\"138\" r=\"86\" fill=\"#E7B07A\"/>\n<circle cx=\"170\" cy=\"138\" r=\"86\" fill=\"none\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"250\" cy=\"138\" r=\"86\" fill=\"none\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"120\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"288\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text>\n<text x=\"34\" y=\"42\" font-size=\"16\">U</text>\n<text x=\"128\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">14</text><text x=\"210\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">9</text><text x=\"292\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">11</text><text x=\"355\" y=\"228\" font-size=\"16\" text-anchor=\"middle\">6</text></svg></span><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Unionen innehåller \\(14+9+11=34\\) elever.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 34 elever.</p></div></div><span class=\"fig smal\"><svg width=\"360\" height=\"223\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där området utanför både A och B är markerat\">\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"#E7B07A\"/><circle cx=\"170\" cy=\"138\" r=\"86\" fill=\"white\"/><circle cx=\"250\" cy=\"138\" r=\"86\" fill=\"white\"/>\n<circle cx=\"170\" cy=\"138\" r=\"86\" fill=\"none\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"250\" cy=\"138\" r=\"86\" fill=\"none\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"120\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"288\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text>\n<text x=\"34\" y=\"42\" font-size=\"16\">U</text>\n<text x=\"128\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">14</text><text x=\"210\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">9</text><text x=\"292\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">11</text><text x=\"355\" y=\"228\" font-size=\"16\" text-anchor=\"middle\">6</text></svg></span><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Utanför båda mängderna ligger \\(40-34=6\\) elever.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 elever.</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av området där \\(A\\) och \\(B\\) överlappar</p><p><svg width=\"360\" height=\"223\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där A snitt B är markerat\">\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs><clipPath id=\"c115a\"><circle cx=\"170\" cy=\"138\" r=\"86\"/></clipPath></defs><g clip-path=\"url(#c115a)\"><circle cx=\"250\" cy=\"138\" r=\"86\" fill=\"#E7B07A\"/></g>\n<circle cx=\"170\" cy=\"138\" r=\"86\" fill=\"none\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"250\" cy=\"138\" r=\"86\" fill=\"none\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"120\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"288\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text>\n<text x=\"34\" y=\"42\" font-size=\"16\">U</text>\n<text x=\"128\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">14</text><text x=\"210\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">9</text><text x=\"292\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">11</text><text x=\"355\" y=\"228\" font-size=\"16\" text-anchor=\"middle\">6</text></svg></p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 elever.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera områdena i unionen</p><p><svg width=\"360\" height=\"223\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där A snitt B är markerat\">\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs><clipPath id=\"c115a\"><circle cx=\"170\" cy=\"138\" r=\"86\"/></clipPath></defs><g clip-path=\"url(#c115a)\"><circle cx=\"250\" cy=\"138\" r=\"86\" fill=\"#E7B07A\"/></g>\n<circle cx=\"170\" cy=\"138\" r=\"86\" fill=\"none\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"250\" cy=\"138\" r=\"86\" fill=\"none\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"120\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"288\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text>\n<text x=\"34\" y=\"42\" font-size=\"16\">U</text>\n<text x=\"128\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">14</text><text x=\"210\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">9</text><text x=\"292\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">11</text><text x=\"355\" y=\"228\" font-size=\"16\" text-anchor=\"middle\">6</text></svg></p><div class=\"facit-matte\">\\[14+9+11=34\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 34 elever.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av området utanför båda mängderna</p><p><svg width=\"360\" height=\"223\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där A snitt B är markerat\">\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs><clipPath id=\"c115a\"><circle cx=\"170\" cy=\"138\" r=\"86\"/></clipPath></defs><g clip-path=\"url(#c115a)\"><circle cx=\"250\" cy=\"138\" r=\"86\" fill=\"#E7B07A\"/></g>\n<circle cx=\"170\" cy=\"138\" r=\"86\" fill=\"none\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"250\" cy=\"138\" r=\"86\" fill=\"none\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"120\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"288\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text>\n<text x=\"34\" y=\"42\" font-size=\"16\">U</text>\n<text x=\"128\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">14</text><text x=\"210\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">9</text><text x=\"292\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">11</text><text x=\"355\" y=\"228\" font-size=\"16\" text-anchor=\"middle\">6</text></svg></p><p>Kontroll: de tre områdena i mängderna innehåller 34 elever, och \\(40-34=6\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 elever.</p></div></div></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Venndiagram och områden",
@@ -957,23 +957,23 @@ window.BANKMATF1 = [
       {
         "etikett": "a",
         "t": "<span class=\"fig smal\"><svg width=\"360\" height=\"223\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram med två mängder där antalen 14, 9, 11 och 6 är utsatta\">\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n\n<circle cx=\"170\" cy=\"138\" r=\"86\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"250\" cy=\"138\" r=\"86\" fill=\"#2E7D52\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"120\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"288\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text>\n<text x=\"34\" y=\"42\" font-size=\"16\">U</text>\n<text x=\"128\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">14</text><text x=\"210\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">9</text><text x=\"292\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">11</text><text x=\"355\" y=\"228\" font-size=\"16\" text-anchor=\"middle\">6</text></svg></span><p>Diagrammet visar hur 40 elever fördelar sig i mängderna \\(A\\) och \\(B\\).</p><div class=\"spel-en-del\">Hur många tillhör \\(A\\cap B\\)?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Snittet innehåller bara element som finns i båda mängderna, medan unionen innehåller alla element som finns i minst en av dem.</p></li><li><p>Läs därför varje område i diagrammet utifrån vilket eller vilka cirklar det ligger i.</p></li></ol><div class=\"spel-en-del\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>I snittet står talet 9, alltså</p><div class=\"facit-matte\">\\[|A\\cap B|=9\\].</div></div></li></ol></div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 9 elever.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av området där \\(A\\) och \\(B\\) överlappar</p><p><svg width=\"360\" height=\"223\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där A snitt B är markerat\">\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs><clipPath id=\"c115a\"><circle cx=\"170\" cy=\"138\" r=\"86\"/></clipPath></defs><g clip-path=\"url(#c115a)\"><circle cx=\"250\" cy=\"138\" r=\"86\" fill=\"#E7B07A\"/></g>\n<circle cx=\"170\" cy=\"138\" r=\"86\" fill=\"none\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"250\" cy=\"138\" r=\"86\" fill=\"none\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"120\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"288\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text>\n<text x=\"34\" y=\"42\" font-size=\"16\">U</text>\n<text x=\"128\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">14</text><text x=\"210\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">9</text><text x=\"292\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">11</text><text x=\"355\" y=\"228\" font-size=\"16\" text-anchor=\"middle\">6</text></svg></p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 elever.</p></div>",
         "niva": "E"
       },
       {
         "etikett": "b",
         "t": "<span class=\"fig smal\"><svg width=\"360\" height=\"223\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram med två mängder där antalen 14, 9, 11 och 6 är utsatta\">\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n\n<circle cx=\"170\" cy=\"138\" r=\"86\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"250\" cy=\"138\" r=\"86\" fill=\"#2E7D52\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"120\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"288\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text>\n<text x=\"34\" y=\"42\" font-size=\"16\">U</text>\n<text x=\"128\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">14</text><text x=\"210\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">9</text><text x=\"292\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">11</text><text x=\"355\" y=\"228\" font-size=\"16\" text-anchor=\"middle\">6</text></svg></span><p>Diagrammet visar hur 40 elever fördelar sig i mängderna \\(A\\) och \\(B\\).</p><div class=\"spel-en-del\">Hur många tillhör \\(A\\cup B\\)?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Snittet innehåller bara element som finns i båda mängderna, medan unionen innehåller alla element som finns i minst en av dem.</p></li><li><p>Läs därför varje område i diagrammet utifrån vilket eller vilka cirklar det ligger i.</p></li></ol><div class=\"spel-en-del\"><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Unionen innehåller \\(14+9+11=34\\) elever.</p></li></ol></div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 34 elever.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera områdena i unionen</p><p><svg width=\"360\" height=\"223\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där A snitt B är markerat\">\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs><clipPath id=\"c115a\"><circle cx=\"170\" cy=\"138\" r=\"86\"/></clipPath></defs><g clip-path=\"url(#c115a)\"><circle cx=\"250\" cy=\"138\" r=\"86\" fill=\"#E7B07A\"/></g>\n<circle cx=\"170\" cy=\"138\" r=\"86\" fill=\"none\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"250\" cy=\"138\" r=\"86\" fill=\"none\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"120\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"288\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text>\n<text x=\"34\" y=\"42\" font-size=\"16\">U</text>\n<text x=\"128\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">14</text><text x=\"210\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">9</text><text x=\"292\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">11</text><text x=\"355\" y=\"228\" font-size=\"16\" text-anchor=\"middle\">6</text></svg></p><div class=\"facit-matte\">\\[14+9+11=34\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 34 elever.</p></div>",
         "niva": "E"
       },
       {
         "etikett": "c",
         "t": "<span class=\"fig smal\"><svg width=\"360\" height=\"223\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram med två mängder där antalen 14, 9, 11 och 6 är utsatta\">\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n\n<circle cx=\"170\" cy=\"138\" r=\"86\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"250\" cy=\"138\" r=\"86\" fill=\"#2E7D52\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"120\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"288\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text>\n<text x=\"34\" y=\"42\" font-size=\"16\">U</text>\n<text x=\"128\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">14</text><text x=\"210\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">9</text><text x=\"292\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">11</text><text x=\"355\" y=\"228\" font-size=\"16\" text-anchor=\"middle\">6</text></svg></span><p>Diagrammet visar hur 40 elever fördelar sig i mängderna \\(A\\) och \\(B\\).</p><div class=\"spel-en-del\">Hur många tillhör ingen av mängderna?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Snittet innehåller bara element som finns i båda mängderna, medan unionen innehåller alla element som finns i minst en av dem.</p></li><li><p>Läs därför varje område i diagrammet utifrån vilket eller vilka cirklar det ligger i.</p></li></ol><div class=\"spel-en-del\"><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Utanför båda mängderna ligger \\(40-34=6\\) elever.</p></li></ol></div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 6 elever.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av området utanför båda mängderna</p><p><svg width=\"360\" height=\"223\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där A snitt B är markerat\">\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs><clipPath id=\"c115a\"><circle cx=\"170\" cy=\"138\" r=\"86\"/></clipPath></defs><g clip-path=\"url(#c115a)\"><circle cx=\"250\" cy=\"138\" r=\"86\" fill=\"#E7B07A\"/></g>\n<circle cx=\"170\" cy=\"138\" r=\"86\" fill=\"none\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"250\" cy=\"138\" r=\"86\" fill=\"none\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"120\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"288\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text>\n<text x=\"34\" y=\"42\" font-size=\"16\">U</text>\n<text x=\"128\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">14</text><text x=\"210\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">9</text><text x=\"292\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">11</text><text x=\"355\" y=\"228\" font-size=\"16\" text-anchor=\"middle\">6</text></svg></p><p>Kontroll: de tre områdena i mängderna innehåller 34 elever, och \\(40-34=6\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 elever.</p></div>",
         "niva": "E"
       }
     ],
-    "ledtrad": "<p>Läs av antalen i varje område och addera de områden som efterfrågas.</p>",
+    "ledtrad": "<p>Vilka områden i diagrammet hör till varje fråga?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "mangder_venn"
@@ -989,7 +989,7 @@ window.BANKMATF1 = [
     "typ": "tre mängder med inklusion-exklusion",
     "poang": "0/2/0",
     "t": "<span class=\"fig smal\"><svg width=\"360\" height=\"234\" viewBox=\"0 0 430 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram för engelska, spanska och tyska\">\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2\"/>\n<circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"#2E7D52\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2\"/>\n<circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"#E3B52B\" fill-opacity=\".10\" stroke=\"#B48A18\" stroke-width=\"2\"/>\n<text x=\"118\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">E</text>\n<text x=\"302\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">S</text>\n<text x=\"210\" y=\"260\" font-size=\"17\">T</text>\n<text x=\"28\" y=\"35\" font-size=\"15\">U</text>\n</svg></span><p>I en grupp på 80 personer talar 42 engelska, 31 spanska och 24 tyska. 15 talar engelska och spanska, 11 engelska och tyska, 8 spanska och tyska och 5 alla tre. Hur många talar minst ett av språken?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Att tala minst ett av språken betyder att man tillhör unionen \\(E\\cup S\\cup T\\).</p></li><li><p>Vi använder därför additionsprincipen för tre mängder:</p></li><li><p>\\[|E\\cup S\\cup T|=|E|+|S|+|T|-|E\\cap S|-|E\\cap T|-|S\\cap T|+|E\\cap S\\cap T|.\\]</p></li><li><p>Insättning ger</p></li><li><p>\\[42+31+24-15-11-8+5=68.\\]</p></li></ol><p class=\"facit-svar\"><strong>68 personer talar minst ett av språken.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inklusion–exklusion för tre mängder</p><div class=\"facit-matte\">\\[42+31+24=97\\]</div><p>Dra bort dem som talar två av språken.</p><div class=\"facit-matte\">\\[97-15-11-8=63\\]</div><p>De 5 som talar alla tre språken har räknats tre gånger och dragits bort tre gånger. Lägg tillbaka dem.</p><div class=\"facit-matte\">\\[63+5=68\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 68 personer.</p></div>",
     "id": "1.147",
     "miniräknare": false,
     "geogebra": false,
@@ -1004,7 +1004,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>För tre mängder: \\(|A\\cup B\\cup C|=|A|+|B|+|C|-|A\\cap B|-|A\\cap C|-|B\\cap C|+|A\\cap B\\cap C|\\). De som inte talar något språk är de som blir kvar av 80.</p>",
+    "ledtrad": "<p>Vilka räknas flera gånger om de tre antalen adderas? Vad händer med dem som talar alla tre språken?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "mangder_venn"
@@ -1021,7 +1021,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "id": "1.161",
     "t": "<span class=\"fig smal\"><svg fill=\"#243447\" width=\"360\" height=\"249\" viewBox=\"0 0 420 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram med två mängder där talen 1, 3, 5, 7, 9 och 11 är utplacerade\">\n<rect x=\"15\" y=\"15\" width=\"390\" height=\"255\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<circle cx=\"170\" cy=\"140\" r=\"88\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"258\" cy=\"140\" r=\"88\" fill=\"#2E7D52\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"139\" y=\"94\" font-size=\"18\">A</text>\n<text x=\"279\" y=\"94\" font-size=\"18\">B</text>\n<text x=\"32\" y=\"40\" font-size=\"16\">U</text>\n<text x=\"112\" y=\"134\" font-size=\"17\" text-anchor=\"middle\">1</text>\n<text x=\"126\" y=\"180\" font-size=\"17\" text-anchor=\"middle\">3</text>\n<text x=\"214\" y=\"126\" font-size=\"17\" text-anchor=\"middle\">5</text>\n<text x=\"214\" y=\"172\" font-size=\"17\" text-anchor=\"middle\">7</text>\n<text x=\"312\" y=\"134\" font-size=\"17\" text-anchor=\"middle\">9</text>\n<text x=\"366\" y=\"248\" font-size=\"17\" text-anchor=\"middle\">11</text>\n</svg></span><p>I diagrammet är elementen i grundmängden utplacerade i mängderna \\(A\\) och \\(B\\).</p><ol type=\"a\"><li>Skriv mängden \\(A\\cap B\\).</li><li>Skriv mängden \\(A\\setminus B\\).</li><li>Skriv mängden \\((A\\cup B)^c\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Komplementet består av de element i grundmängden som inte ligger i den aktuella mängden.</p></li><li><p>Börja därför med att hålla reda på hela grundmängden och stryk sedan elementen som redan finns i mängden.</p></li></ol><span class=\"fig smal\"><svg fill=\"#243447\" width=\"360\" height=\"223\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där A snitt B är markerat\">\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"matf1_1_161_s_1_A2clip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"170\" cy=\"130\" r=\"75\"/></clipPath>\n<clipPath id=\"matf1_1_161_s_1_B2clip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"250\" cy=\"130\" r=\"75\"/></clipPath>\n</defs>\n<g clip-path=\"url(#matf1_1_161_s_1_A2clip)\"><circle cx=\"250\" cy=\"130\" r=\"75\" fill=\"#E7B07A\"/></g>\n<circle cx=\"170\" cy=\"130\" r=\"75\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"250\" cy=\"130\" r=\"75\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"126\" y=\"70\" font-size=\"18\">A</text>\n<text x=\"284\" y=\"70\" font-size=\"18\">B</text>\n<text x=\"34\" y=\"40\" font-size=\"16\">U</text>\n</svg></span><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[A\\cap B=\\{5,7\\}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A\\cap B=\\{5,7\\}\\).</p></div></div><span class=\"fig smal\"><svg fill=\"#243447\" width=\"360\" height=\"223\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där A minus B är markerat\">\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"matf1_1_161_s_2_A2clip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"170\" cy=\"130\" r=\"75\"/></clipPath>\n<clipPath id=\"matf1_1_161_s_2_B2clip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"250\" cy=\"130\" r=\"75\"/></clipPath>\n</defs>\n<circle cx=\"170\" cy=\"130\" r=\"75\" fill=\"#E7B07A\"/><circle cx=\"250\" cy=\"130\" r=\"75\" fill=\"white\"/>\n<circle cx=\"170\" cy=\"130\" r=\"75\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"250\" cy=\"130\" r=\"75\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"126\" y=\"70\" font-size=\"18\">A</text>\n<text x=\"284\" y=\"70\" font-size=\"18\">B</text>\n<text x=\"34\" y=\"40\" font-size=\"16\">U</text>\n</svg></span><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[A\\setminus B=\\{1,3\\}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A\\setminus B=\\{1,3\\}\\).</p></div></div><span class=\"fig smal\"><svg fill=\"#243447\" width=\"360\" height=\"223\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där området utanför A union B är markerat\">\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"matf1_1_161_s_3_A2clip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"170\" cy=\"130\" r=\"75\"/></clipPath>\n<clipPath id=\"matf1_1_161_s_3_B2clip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"250\" cy=\"130\" r=\"75\"/></clipPath>\n</defs>\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"#E7B07A\"/><circle cx=\"170\" cy=\"130\" r=\"75\" fill=\"white\"/><circle cx=\"250\" cy=\"130\" r=\"75\" fill=\"white\"/>\n<circle cx=\"170\" cy=\"130\" r=\"75\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"250\" cy=\"130\" r=\"75\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"126\" y=\"70\" font-size=\"18\">A</text>\n<text x=\"284\" y=\"70\" font-size=\"18\">B</text>\n<text x=\"34\" y=\"40\" font-size=\"16\">U</text>\n</svg></span><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[(A\\cup B)^c=\\{11\\}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((A\\cup B)^c=\\{11\\}\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Snittet: talen där \\(A\\) och \\(B\\) överlappar</p><p><svg fill=\"#243447\" width=\"360\" height=\"223\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där A snitt B är markerat\">\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"matf1_1_161_s_1_A2clip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"170\" cy=\"130\" r=\"75\"/></clipPath>\n<clipPath id=\"matf1_1_161_s_1_B2clip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"250\" cy=\"130\" r=\"75\"/></clipPath>\n</defs>\n<g clip-path=\"url(#matf1_1_161_s_1_A2clip)\"><circle cx=\"250\" cy=\"130\" r=\"75\" fill=\"#E7B07A\"/></g>\n<circle cx=\"170\" cy=\"130\" r=\"75\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"250\" cy=\"130\" r=\"75\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"126\" y=\"70\" font-size=\"18\">A</text>\n<text x=\"284\" y=\"70\" font-size=\"18\">B</text>\n<text x=\"34\" y=\"40\" font-size=\"16\">U</text>\n</svg></p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{5, 7\\}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Differensen: talen i \\(A\\) som ligger utanför \\(B\\)</p><p><svg fill=\"#243447\" width=\"360\" height=\"223\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där A snitt B är markerat\">\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"matf1_1_161_s_1_A2clip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"170\" cy=\"130\" r=\"75\"/></clipPath>\n<clipPath id=\"matf1_1_161_s_1_B2clip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"250\" cy=\"130\" r=\"75\"/></clipPath>\n</defs>\n<g clip-path=\"url(#matf1_1_161_s_1_A2clip)\"><circle cx=\"250\" cy=\"130\" r=\"75\" fill=\"#E7B07A\"/></g>\n<circle cx=\"170\" cy=\"130\" r=\"75\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"250\" cy=\"130\" r=\"75\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"126\" y=\"70\" font-size=\"18\">A</text>\n<text x=\"284\" y=\"70\" font-size=\"18\">B</text>\n<text x=\"34\" y=\"40\" font-size=\"16\">U</text>\n</svg></p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1, 3\\}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementet: talen utanför unionen</p><p><svg fill=\"#243447\" width=\"360\" height=\"223\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där A snitt B är markerat\">\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"matf1_1_161_s_1_A2clip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"170\" cy=\"130\" r=\"75\"/></clipPath>\n<clipPath id=\"matf1_1_161_s_1_B2clip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"250\" cy=\"130\" r=\"75\"/></clipPath>\n</defs>\n<g clip-path=\"url(#matf1_1_161_s_1_A2clip)\"><circle cx=\"250\" cy=\"130\" r=\"75\" fill=\"#E7B07A\"/></g>\n<circle cx=\"170\" cy=\"130\" r=\"75\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"250\" cy=\"130\" r=\"75\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"126\" y=\"70\" font-size=\"18\">A</text>\n<text x=\"284\" y=\"70\" font-size=\"18\">B</text>\n<text x=\"34\" y=\"40\" font-size=\"16\">U</text>\n</svg></p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{11\\}\\).</p></div></div></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Venndiagram och områden",
@@ -1052,23 +1052,23 @@ window.BANKMATF1 = [
       {
         "etikett": "a",
         "t": "<span class=\"fig smal\"><svg fill=\"#243447\" width=\"360\" height=\"249\" viewBox=\"0 0 420 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram med två mängder där talen 1, 3, 5, 7, 9 och 11 är utplacerade\">\n<rect x=\"15\" y=\"15\" width=\"390\" height=\"255\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<circle cx=\"170\" cy=\"140\" r=\"88\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"258\" cy=\"140\" r=\"88\" fill=\"#2E7D52\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"139\" y=\"94\" font-size=\"18\">A</text>\n<text x=\"279\" y=\"94\" font-size=\"18\">B</text>\n<text x=\"32\" y=\"40\" font-size=\"16\">U</text>\n<text x=\"112\" y=\"134\" font-size=\"17\" text-anchor=\"middle\">1</text>\n<text x=\"126\" y=\"180\" font-size=\"17\" text-anchor=\"middle\">3</text>\n<text x=\"214\" y=\"126\" font-size=\"17\" text-anchor=\"middle\">5</text>\n<text x=\"214\" y=\"172\" font-size=\"17\" text-anchor=\"middle\">7</text>\n<text x=\"312\" y=\"134\" font-size=\"17\" text-anchor=\"middle\">9</text>\n<text x=\"366\" y=\"248\" font-size=\"17\" text-anchor=\"middle\">11</text>\n</svg></span><p>I diagrammet är elementen i grundmängden utplacerade i mängderna \\(A\\) och \\(B\\).</p><div class=\"spel-en-del\">Skriv mängden \\(A\\cap B\\).</div>",
-        "s": "<div class=\"facit-v2\"><p>Snittet innehåller talen som ligger i båda cirklarna.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{5,7\\}\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Snittet: talen där \\(A\\) och \\(B\\) överlappar</p><p><svg fill=\"#243447\" width=\"360\" height=\"223\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där A snitt B är markerat\">\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"matf1_1_161_s_1_A2clip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"170\" cy=\"130\" r=\"75\"/></clipPath>\n<clipPath id=\"matf1_1_161_s_1_B2clip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"250\" cy=\"130\" r=\"75\"/></clipPath>\n</defs>\n<g clip-path=\"url(#matf1_1_161_s_1_A2clip)\"><circle cx=\"250\" cy=\"130\" r=\"75\" fill=\"#E7B07A\"/></g>\n<circle cx=\"170\" cy=\"130\" r=\"75\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"250\" cy=\"130\" r=\"75\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"126\" y=\"70\" font-size=\"18\">A</text>\n<text x=\"284\" y=\"70\" font-size=\"18\">B</text>\n<text x=\"34\" y=\"40\" font-size=\"16\">U</text>\n</svg></p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{5, 7\\}\\).</p></div>",
         "niva": "E"
       },
       {
         "etikett": "b",
         "t": "<span class=\"fig smal\"><svg fill=\"#243447\" width=\"360\" height=\"249\" viewBox=\"0 0 420 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram med två mängder där talen 1, 3, 5, 7, 9 och 11 är utplacerade\">\n<rect x=\"15\" y=\"15\" width=\"390\" height=\"255\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<circle cx=\"170\" cy=\"140\" r=\"88\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"258\" cy=\"140\" r=\"88\" fill=\"#2E7D52\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"139\" y=\"94\" font-size=\"18\">A</text>\n<text x=\"279\" y=\"94\" font-size=\"18\">B</text>\n<text x=\"32\" y=\"40\" font-size=\"16\">U</text>\n<text x=\"112\" y=\"134\" font-size=\"17\" text-anchor=\"middle\">1</text>\n<text x=\"126\" y=\"180\" font-size=\"17\" text-anchor=\"middle\">3</text>\n<text x=\"214\" y=\"126\" font-size=\"17\" text-anchor=\"middle\">5</text>\n<text x=\"214\" y=\"172\" font-size=\"17\" text-anchor=\"middle\">7</text>\n<text x=\"312\" y=\"134\" font-size=\"17\" text-anchor=\"middle\">9</text>\n<text x=\"366\" y=\"248\" font-size=\"17\" text-anchor=\"middle\">11</text>\n</svg></span><p>I diagrammet är elementen i grundmängden utplacerade i mängderna \\(A\\) och \\(B\\).</p><div class=\"spel-en-del\">Skriv mängden \\(A\\setminus B\\).</div>",
-        "s": "<div class=\"facit-v2\"><p>Ta talen som ligger i A men utanför B.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1,3\\}\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Differensen: talen i \\(A\\) som ligger utanför \\(B\\)</p><p><svg fill=\"#243447\" width=\"360\" height=\"223\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där A snitt B är markerat\">\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"matf1_1_161_s_1_A2clip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"170\" cy=\"130\" r=\"75\"/></clipPath>\n<clipPath id=\"matf1_1_161_s_1_B2clip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"250\" cy=\"130\" r=\"75\"/></clipPath>\n</defs>\n<g clip-path=\"url(#matf1_1_161_s_1_A2clip)\"><circle cx=\"250\" cy=\"130\" r=\"75\" fill=\"#E7B07A\"/></g>\n<circle cx=\"170\" cy=\"130\" r=\"75\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"250\" cy=\"130\" r=\"75\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"126\" y=\"70\" font-size=\"18\">A</text>\n<text x=\"284\" y=\"70\" font-size=\"18\">B</text>\n<text x=\"34\" y=\"40\" font-size=\"16\">U</text>\n</svg></p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1, 3\\}\\).</p></div>",
         "niva": "E"
       },
       {
         "etikett": "c",
         "t": "<span class=\"fig smal\"><svg fill=\"#243447\" width=\"360\" height=\"249\" viewBox=\"0 0 420 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram med två mängder där talen 1, 3, 5, 7, 9 och 11 är utplacerade\">\n<rect x=\"15\" y=\"15\" width=\"390\" height=\"255\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<circle cx=\"170\" cy=\"140\" r=\"88\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"258\" cy=\"140\" r=\"88\" fill=\"#2E7D52\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"139\" y=\"94\" font-size=\"18\">A</text>\n<text x=\"279\" y=\"94\" font-size=\"18\">B</text>\n<text x=\"32\" y=\"40\" font-size=\"16\">U</text>\n<text x=\"112\" y=\"134\" font-size=\"17\" text-anchor=\"middle\">1</text>\n<text x=\"126\" y=\"180\" font-size=\"17\" text-anchor=\"middle\">3</text>\n<text x=\"214\" y=\"126\" font-size=\"17\" text-anchor=\"middle\">5</text>\n<text x=\"214\" y=\"172\" font-size=\"17\" text-anchor=\"middle\">7</text>\n<text x=\"312\" y=\"134\" font-size=\"17\" text-anchor=\"middle\">9</text>\n<text x=\"366\" y=\"248\" font-size=\"17\" text-anchor=\"middle\">11</text>\n</svg></span><p>I diagrammet är elementen i grundmängden utplacerade i mängderna \\(A\\) och \\(B\\).</p><div class=\"spel-en-del\">Skriv mängden \\((A\\cup B)^c\\).</div>",
-        "s": "<div class=\"facit-v2\"><p>Komplementet består av talen utanför båda cirklarna, men innanför grundmängdens ram.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{11\\}\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementet: talen utanför unionen</p><p><svg fill=\"#243447\" width=\"360\" height=\"223\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där A snitt B är markerat\">\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"matf1_1_161_s_1_A2clip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"170\" cy=\"130\" r=\"75\"/></clipPath>\n<clipPath id=\"matf1_1_161_s_1_B2clip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"250\" cy=\"130\" r=\"75\"/></clipPath>\n</defs>\n<g clip-path=\"url(#matf1_1_161_s_1_A2clip)\"><circle cx=\"250\" cy=\"130\" r=\"75\" fill=\"#E7B07A\"/></g>\n<circle cx=\"170\" cy=\"130\" r=\"75\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"250\" cy=\"130\" r=\"75\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"126\" y=\"70\" font-size=\"18\">A</text>\n<text x=\"284\" y=\"70\" font-size=\"18\">B</text>\n<text x=\"34\" y=\"40\" font-size=\"16\">U</text>\n</svg></p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{11\\}\\).</p></div>",
         "niva": "E"
       }
     ],
-    "ledtrad": "<p>Läs av vilka element som ligger i varje område.</p>",
+    "ledtrad": "<p>I vilket område står varje tal?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "mangder_venn"
@@ -1085,7 +1085,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "id": "1.162",
     "t": "<span class=\"fig smal\"><svg width=\"360\" height=\"223\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där området i B men inte i A är markerat\">\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"matf1_1_162_t_1_A2clip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"170\" cy=\"130\" r=\"75\"/></clipPath>\n<clipPath id=\"matf1_1_162_t_1_B2clip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"250\" cy=\"130\" r=\"75\"/></clipPath>\n</defs>\n<circle cx=\"250\" cy=\"130\" r=\"75\" fill=\"#E7B07A\"/><circle cx=\"170\" cy=\"130\" r=\"75\" fill=\"white\"/>\n<circle cx=\"170\" cy=\"130\" r=\"75\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"250\" cy=\"130\" r=\"75\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"126\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text>\n<text x=\"284\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text>\n<text x=\"34\" y=\"40\" font-size=\"16\">U</text>\n</svg></span><p>Beskriv det markerade området med mängdsymboler.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Det markerade området ligger i \\(B\\), men inte i \\(A\\).</p></li><li><p>Därför skrivs området som <strong>\\(B\\setminus A\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(B\\setminus A\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Differensen: den del av \\(B\\) som ligger utanför \\(A\\)</p><div class=\"facit-matte\">\\[B\\setminus A\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(B\\setminus A\\).</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Venndiagram och områden",
@@ -1096,7 +1096,7 @@ window.BANKMATF1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Gå igenom området del för del: ligger det i A, i B, i C, eller utanför? Använd snitt, union, differens och komplement.</p>",
+    "ledtrad": "<p>Vilken mängd ligger området i? Vilken mängd ligger det utanför?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "mangder_venn"
@@ -1113,7 +1113,7 @@ window.BANKMATF1 = [
     "poang": "0/2/0",
     "id": "1.163",
     "t": "<span class=\"fig smal\"><svg width=\"360\" height=\"234\" viewBox=\"0 0 430 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där den del av A och C som ligger utanför B är markerad\">\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"matf1_1_163_t_Aclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"165\" cy=\"118\" r=\"82\"/></clipPath>\n</defs>\n<g clip-path=\"url(#matf1_1_163_t_Aclip)\"><circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"#E7B07A\"/></g>\n<circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"white\"/>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2\"/>\n<circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2\"/>\n<circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"none\" stroke=\"#B48A18\" stroke-width=\"2\"/>\n<text x=\"118\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text>\n<text x=\"302\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text>\n<text x=\"210\" y=\"260\" font-size=\"17\">C</text>\n<text x=\"28\" y=\"35\" font-size=\"15\">U</text>\n</svg></span><p>Beskriv det markerade området med mängdsymboler på två likvärdiga sätt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Området ligger i både \\(A\\) och \\(C\\), men inte i \\(B\\).</p></li><li><p>Därför kan det skrivas som <strong>\\((A\\cap C)\\setminus B\\)</strong>.</p></li><li><p>En likvärdig skrivning är <strong>\\(A\\cap C\\cap B^c\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((A\\cap C)\\setminus B\\) eller \\(A\\cap C\\cap B^c\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Området ligger i både \\(A\\) och \\(C\\)</p><div class=\"facit-matte\">\\[A\\cap C\\]</div></li><li><p class=\"facit-rubrik\">Skriv att området ligger utanför \\(B\\)</p><div class=\"facit-matte\">\\[\\text{Med differens:}\\quad(A\\cap C)\\setminus B\\]</div><div class=\"facit-matte\">\\[\\text{Med komplement:}\\quad A\\cap C\\cap B^c\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((A\\cap C)\\setminus B\\) och \\(A\\cap C\\cap B^c\\).</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Venndiagram och områden",
@@ -1124,7 +1124,7 @@ window.BANKMATF1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Gå igenom området del för del: ligger det i A, i B, i C, eller utanför? Använd snitt, union, differens och komplement. Ett område kan ofta skrivas både med differens och med snitt och komplement.</p>",
+    "ledtrad": "<p>Vilka två mängder ligger området i? Hur kan ”utanför \\(B\\)” skrivas på två sätt?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "mangder_venn"
@@ -1343,14 +1343,14 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "bestämma differensen mellan två ändliga mängder",
     "poang": "2/0/0",
-    "t": "<p>För två mängder gäller \\(|A|=33\\) och \\(|A\\cap B|=8\\).</p><p>Hur många element ligger i \\(A\\) men inte i \\(B\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Översätt mängdnotationen till tydliga medlemskapsvillkor eller regioner i ett Venn-diagram.</p></li><li><p>Håll isär union, snitt, differens och komplement innan du räknar eller bevisar.</p></li><li><p>De 8 elementen i snittet ingår i \\(A\\), men ska inte räknas med.</p></li><li><p>Därför</p></li><li><p>\\[|A\\setminus B|=33-8=25.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(25\\).</p></div>",
+    "t": "<p>För två mängder gäller \\(|A|=33\\) och \\(|A\\setminus B|=25\\).</p><p>Bestäm \\(|A\\cap B|\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp \\(A\\) i två delar</p><p>Varje element i \\(A\\) ligger antingen utanför \\(B\\) eller i snittet.</p><div class=\"facit-matte\">\\[|A|=|A\\setminus B|+|A\\cap B|\\]</div></li><li><p class=\"facit-rubrik\">Sätt in och lös ut snittet</p><div class=\"facit-matte\">\\[33=25+|A\\cap B|\\]</div><div class=\"facit-matte\">\\[|A\\cap B|=33-25=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8.</p></div>",
     "id": "1.330",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Inklusion–exklusion och antal i mängder",
     "svarstyp": "numeriskt",
-    "rättSvar": 25,
+    "rättSvar": 8,
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
@@ -1358,7 +1358,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Antalet i A men inte i B är \\(|A|-|A\\cap B|\\).</p>",
+    "ledtrad": "<p>Vilka två delar består \\(A\\) av?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "mangder_venn"
@@ -1433,7 +1433,7 @@ window.BANKMATF1 = [
     "typ": "inklusion-exklusion med obekant snitt",
     "poang": "0/3/0",
     "t": "<span class=\"fig smal\"><svg width=\"360\" height=\"234\" viewBox=\"0 0 430 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram med tre mängder där mittenområdet är okänt och betecknas x\">\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"m167_A\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"165\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"m167_B\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"265\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"m167_C\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"215\" cy=\"184\" r=\"72\"/></clipPath>\n</defs>\n<text x=\"112\" y=\"105\" font-size=\"16\" text-anchor=\"middle\">19</text><text x=\"215\" y=\"98\" font-size=\"16\" text-anchor=\"middle\">12</text><text x=\"318\" y=\"105\" font-size=\"16\" text-anchor=\"middle\">14</text><text x=\"163\" y=\"168\" font-size=\"16\" text-anchor=\"middle\">8</text><text x=\"215\" y=\"132\" font-size=\"17\" text-anchor=\"middle\" fill=\"#B23A2E\" font-weight=\"700\">x</text><text x=\"268\" y=\"168\" font-size=\"16\" text-anchor=\"middle\">6</text><text x=\"215\" y=\"222\" font-size=\"16\" text-anchor=\"middle\">11</text>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2\"/>\n<circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2\"/>\n<circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"none\" stroke=\"#B48A18\" stroke-width=\"2\"/>\n<text x=\"118\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text>\n<text x=\"302\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text>\n<text x=\"210\" y=\"260\" font-size=\"17\">C</text>\n<text x=\"28\" y=\"35\" font-size=\"15\">U</text>\n</svg></span><p>I diagrammet är antalet i mittenområdet okänt och betecknas \\(x\\). Det är känt att \\(|A|=45\\).</p><ol type=\"a\"><li>Bestäm \\(x\\).</li><li>Hur många tillhör exakt en av mängderna?</li><li>Hur många tillhör minst två av mängderna?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Idé:</strong> Varje tal i diagrammet står för ett eget delområde.</p></li><li><p>Summan av de delområden som ligger inuti \\(A\\) måste bli \\(|A|\\).</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Mängden \\(A\\) består av fyra delområden: 19, 12, 8 och \\(x\\).</p></li><li><p>Alltså</p></li><li><p>\\[19+12+8+x=45\\Rightarrow x=\\mathbf{6}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=6\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Exakt en mängd svarar mot de tre yttre områdena:</p></li><li><p>\\[19+14+11=\\mathbf{44}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 44.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Minst två mängder är de tre parvisa överlappen tillsammans med mitten:</p></li><li><p>\\[12+8+6+6=\\mathbf{32}.\\]</p></li><li><p><strong>Kontroll:</strong> \\(44+32=76\\), och additionsprincipen ger samma sak: \\(45+38+31-18-14-12+6=76\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 32.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera områdena i \\(A\\)</p><div class=\"facit-matte\">\\[19+12+8+x=45\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><div class=\"facit-matte\">\\[39+x=45\\]</div><div class=\"facit-matte\">\\[x=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=6\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera områdena som ligger i bara en mängd</p><div class=\"facit-matte\">\\[19+14+11=44\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 44.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm antalet i mitten</p><p>Områdena i \\(A\\) har summan 45.</p><div class=\"facit-matte\">\\[x=45-19-12-8=6\\]</div></li><li><p class=\"facit-rubrik\">Addera områdena där minst två mängder överlappar</p><div class=\"facit-matte\">\\[12+8+6+6=32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 32.</p></div></div></div>",
     "id": "1.167",
     "miniräknare": true,
     "geogebra": false,
@@ -1461,7 +1461,7 @@ window.BANKMATF1 = [
       "b",
       "c"
     ],
-    "ledtrad": "<p>|A| är summan av alla områden inne i A. Sätt summan lika med 45 och lös ut x.</p>",
+    "ledtrad": "<p>Vilka områden ligger inne i \\(A\\)? Vad ska deras summa bli?</p>",
     "traningsniva": 3,
     "spelIntro": "<span class=\"fig smal\"><svg width=\"360\" height=\"234\" viewBox=\"0 0 430 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram med tre mängder där mittenområdet är okänt och betecknas x\">\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"m167_A\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"165\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"m167_B\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"265\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"m167_C\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"215\" cy=\"184\" r=\"72\"/></clipPath>\n</defs>\n<text x=\"112\" y=\"105\" font-size=\"16\" text-anchor=\"middle\">19</text><text x=\"215\" y=\"98\" font-size=\"16\" text-anchor=\"middle\">12</text><text x=\"318\" y=\"105\" font-size=\"16\" text-anchor=\"middle\">14</text><text x=\"163\" y=\"168\" font-size=\"16\" text-anchor=\"middle\">8</text><text x=\"215\" y=\"132\" font-size=\"17\" text-anchor=\"middle\" fill=\"#B23A2E\" font-weight=\"700\">x</text><text x=\"268\" y=\"168\" font-size=\"16\" text-anchor=\"middle\">6</text><text x=\"215\" y=\"222\" font-size=\"16\" text-anchor=\"middle\">11</text>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2\"/>\n<circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2\"/>\n<circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"none\" stroke=\"#B48A18\" stroke-width=\"2\"/>\n<text x=\"118\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text>\n<text x=\"302\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text>\n<text x=\"210\" y=\"260\" font-size=\"17\">C</text>\n<text x=\"28\" y=\"35\" font-size=\"15\">U</text>\n</svg></span><p>I diagrammet är antalet i mittenområdet okänt och betecknas \\(x\\). Det är känt att \\(|A|=45\\).</p>",
     "spelDelning": "deluppgifter",
@@ -1472,7 +1472,7 @@ window.BANKMATF1 = [
         "niva": "C",
         "traningsniva": 3,
         "poang": "0/1/0",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Idé:</strong> Alla delområden som ligger i \\(A\\) ska tillsammans ge \\(|A|=45\\).</p></li><li><p>\\[19+12+8+x=45\\Rightarrow x=6.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=6\\).</p></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera områdena i \\(A\\)</p><div class=\"facit-matte\">\\[19+12+8+x=45\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><div class=\"facit-matte\">\\[39+x=45\\]</div><div class=\"facit-matte\">\\[x=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=6\\).</p></div>"
       },
       {
         "etikett": "b",
@@ -1480,7 +1480,7 @@ window.BANKMATF1 = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Exakt en mängd är de tre områden som inte överlappar någon annan cirkel.</p></li><li><p>\\[19+14+11=44.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 44.</p></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera områdena som ligger i bara en mängd</p><div class=\"facit-matte\">\\[19+14+11=44\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 44.</p></div>"
       },
       {
         "etikett": "c",
@@ -1488,7 +1488,7 @@ window.BANKMATF1 = [
         "niva": "C",
         "traningsniva": 3,
         "poang": "0/1/0",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Minst två mängder består av de tre parvisa överlappen och mittenområdet.</p></li><li><p>Eftersom \\(x=6\\) blir antalet</p></li><li><p>\\[12+8+6+6=32.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 32.</p></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm antalet i mitten</p><p>Områdena i \\(A\\) har summan 45.</p><div class=\"facit-matte\">\\[x=45-19-12-8=6\\]</div></li><li><p class=\"facit-rubrik\">Addera områdena där minst två mängder överlappar</p><div class=\"facit-matte\">\\[12+8+6+6=32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 32.</p></div>"
       }
     ],
     "omrTidigare": [
@@ -1535,14 +1535,14 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "bestämma antal element i union av två mängder",
     "poang": "2/0/0",
-    "t": "<p>Två ändliga mängder har \\(|A|=25\\), \\(|B|=26\\) och \\(|A\\cap B|=4\\).</p><p>Bestäm \\(|A\\cup B|\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Idé:</strong> Element som ligger i båda mängderna har räknats två gånger i \\(|A|+|B|\\).</p></li><li><p>Därför subtraheras snittet en gång.</p></li><li><p>\\[|A\\cup B|=25+26-4=47.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(47\\).</p></div>",
+    "t": "<p>Två ändliga mängder har \\(|A|=25\\), \\(|B|=26\\) och \\(|A\\cup B|=47\\).</p><p>Bestäm \\(|A\\cap B|\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inklusion–exklusion: dra bort dem som räknas två gånger</p><div class=\"facit-matte\">\\[|A\\cup B|=|A|+|B|-|A\\cap B|\\]</div></li><li><p class=\"facit-rubrik\">Sätt in och lös ut snittet</p><div class=\"facit-matte\">\\[47=25+26-|A\\cap B|\\]</div><div class=\"facit-matte\">\\[|A\\cap B|=51-47=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div>",
     "id": "1.333",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Inklusion–exklusion och antal i mängder",
     "svarstyp": "numeriskt",
-    "rättSvar": 47,
+    "rättSvar": 4,
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
@@ -1550,7 +1550,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(|A\\cup B|=|A|+|B|-|A\\cap B|\\), eftersom snittet annars räknas två gånger.</p>",
+    "ledtrad": "<p>Hur hänger antalet i unionen ihop med antalet i snittet?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "mangder_venn"
@@ -1566,7 +1566,7 @@ window.BANKMATF1 = [
     "typ": "symmetrisk differens",
     "poang": "1/2/0",
     "t": "<p>Den symmetriska differensen mellan två mängder definieras som</p><p>\\[A\\,\\triangle\\,B=(A\\setminus B)\\cup(B\\setminus A).\\]</p><p>Låt \\(A=\\{1,2,3,4,5,6\\}\\) och \\(B=\\{4,5,6,7,8\\}\\).</p><ol type=\"a\"><li>Bestäm \\(A\\,\\triangle\\,B\\).</li><li>Markera \\(A\\,\\triangle\\,B\\) i ett Venn-diagram.</li><li>Visa att \\(A\\,\\triangle\\,B=(A\\cup B)\\setminus(A\\cap B)\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(A\\setminus B=\\{1,2,3\\}\\) och \\(B\\setminus A=\\{7,8\\}\\).</p></li><li><p>Unionen av dessa är</p></li><li><p>\\[A\\,\\triangle\\,B=\\{1,2,3,7,8\\}.\\]</p></li></ol><span class=\"fig smal\"><svg width=\"360\" height=\"234\" viewBox=\"0 0 430 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där den symmetriska differensen mellan A och B är markerad\">\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs><clipPath id=\"m170_A\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"175\" cy=\"140\" r=\"88\"/></clipPath></defs>\n<circle cx=\"175\" cy=\"140\" r=\"88\" fill=\"#E7B07A\"/><circle cx=\"258\" cy=\"140\" r=\"88\" fill=\"#E7B07A\"/>\n<g clip-path=\"url(#m170_A)\"><circle cx=\"258\" cy=\"140\" r=\"88\" fill=\"white\"/></g>\n<circle cx=\"175\" cy=\"140\" r=\"88\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"258\" cy=\"140\" r=\"88\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"124\" y=\"72\" font-size=\"18\">A</text><text x=\"298\" y=\"72\" font-size=\"18\">B</text>\n<text x=\"32\" y=\"40\" font-size=\"16\">U</text>\n</svg></span><p class=\"facit-svar\"><strong>Svar:</strong> \\(A\\,\\triangle\\,B=\\{1,2,3,7,8\\}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Området består av de två \"månskärorna\", alltså allt som ligger i exakt en av mängderna.</p></li><li><p>Snittet är inte med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Områdena som ligger i exakt en av cirklarna.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ett element ligger i \\(A\\,\\triangle\\,B\\) precis när det ligger i exakt en av mängderna.</p></li><li><p>Att ligga i exakt en av dem är detsamma som att ligga i minst en av dem, men inte i båda. \"Minst en\" är \\(A\\cup B\\) och \"i båda\" är \\(A\\cap B\\), så villkoret kan skrivas</p></li><li><p>\\[(A\\cup B)\\setminus(A\\cap B).\\]</p></li><li><p><strong>Kontroll med talen:</strong> \\(A\\cup B=\\{1,\\ldots,8\\}\\) och \\(A\\cap B=\\{4,5,6\\}\\), vilket ger \\(\\{1,2,3,7,8\\}\\) precis som i a).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Att ligga i exakt en av mängderna är att ligga i \\(A\\cup B\\) men inte i \\(A\\cap B\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm de två differenserna</p><div class=\"facit-matte\">\\[A\\setminus B=\\{1, 2, 3\\}\\]</div><div class=\"facit-matte\">\\[B\\setminus A=\\{7, 8\\}\\]</div></li><li><p class=\"facit-rubrik\">Unionen: element som finns i minst en av mängderna</p><div class=\"facit-matte\">\\[A\\,\\triangle\\,B=\\{1, 2, 3, 7, 8\\}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A\\,\\triangle\\,B=\\{1, 2, 3, 7, 8\\}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Markera delarna som ligger i exakt en av mängderna</p><p><svg width=\"360\" height=\"234\" viewBox=\"0 0 430 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där den symmetriska differensen mellan A och B är markerad\">\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs><clipPath id=\"m170_A\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"175\" cy=\"140\" r=\"88\"/></clipPath></defs>\n<circle cx=\"175\" cy=\"140\" r=\"88\" fill=\"#E7B07A\"/><circle cx=\"258\" cy=\"140\" r=\"88\" fill=\"#E7B07A\"/>\n<g clip-path=\"url(#m170_A)\"><circle cx=\"258\" cy=\"140\" r=\"88\" fill=\"white\"/></g>\n<circle cx=\"175\" cy=\"140\" r=\"88\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"258\" cy=\"140\" r=\"88\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"124\" y=\"72\" font-size=\"18\">A</text><text x=\"298\" y=\"72\" font-size=\"18\">B</text>\n<text x=\"32\" y=\"40\" font-size=\"16\">U</text>\n</svg></p><p>Snittet ska inte vara med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De delar av \\(A\\) och \\(B\\) som ligger utanför snittet.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tolka vänsterledet</p><p>Ett element i \\(A\\,\\triangle\\,B\\) ligger i \\(A\\) men inte i \\(B\\), eller i \\(B\\) men inte i \\(A\\). Det ligger alltså i exakt en av mängderna.</p></li><li><p class=\"facit-rubrik\">Tolka högerledet</p><p>Ett element i \\((A\\cup B)\\setminus(A\\cap B)\\) ligger i minst en av mängderna men inte i båda. Det ligger alltså i exakt en av mängderna.</p></li><li><p class=\"facit-rubrik\">Jämför villkoren</p><p>Villkoren är desamma, så leden består av samma element.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Båda leden består av de element som ligger i exakt en av mängderna. Därför är \\(A\\,\\triangle\\,B=(A\\cup B)\\setminus(A\\cap B)\\).</p></div></div></div>",
     "id": "1.170",
     "miniräknare": true,
     "geogebra": false,
@@ -1580,7 +1580,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "spel": false,
-    "ledtrad": "<p>Bestäm \\(A\\setminus B\\) och \\(B\\setminus A\\) och slå ihop dem.</p>",
+    "ledtrad": "<p>Vilka element ligger i exakt en av mängderna?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "mangder_venn"
@@ -1595,8 +1595,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "bestämma komplementet till union i en ändlig population",
     "poang": "2/0/0",
-    "t": "<p>I en grupp med 62 personer tillhör 28 mängden \\(A\\), 31 mängden \\(B\\) och 6 båda.</p><p>Hur många tillhör varken \\(A\\) eller \\(B\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Börja med att räkna hur många som ligger i unionen.</p></li><li><p>\\[|A\\cup B|=28+31-6=53.\\]</p></li><li><p>De som ligger utanför båda mängderna är därför</p></li><li><p>\\[62-53=9.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 personer.</p></div>",
+    "t": "<p>I ett bostadsområde finns 62 hushåll. 28 av dem har katt, 31 har hund och 6 har båda djuren.</p><p>Hur många hushåll har varken katt eller hund?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inklusion–exklusion: dra bort dem som räknas två gånger</p><p>Antalet hushåll som har minst ett av djuren är</p><div class=\"facit-matte\">\\[28+31-6=53\\]</div></li><li><p class=\"facit-rubrik\">Resten har ingen av djursorterna</p><div class=\"facit-matte\">\\[62-53=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 hushåll.</p></div>",
     "id": "1.334",
     "miniräknare": false,
     "geogebra": false,
@@ -1610,7 +1610,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm först hur många som ligger i unionen. De som ligger i ingen av mängderna är resten av grundmängden.</p>",
+    "ledtrad": "<p>Hur många hushåll har minst ett av djuren? Vilka blir sedan kvar?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "mangder_venn"
@@ -1625,8 +1625,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "använda inklusion–exklusion för två mängder",
     "poang": "2/0/0",
-    "t": "<p>Av 60 deltagare valde 30 aktivitet A och 25 aktivitet B. 5 valde båda.</p><p>Hur många valde minst en av aktiviteterna?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Idé:</strong> De som valde båda finns med i båda delantalen och ska därför subtraheras en gång.</p></li><li><p>\\[30+25-5=50.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 deltagare.</p></div>",
+    "t": "<p>På ett läger med 60 deltagare paddlade 30 kanot och 25 klättrade. 5 deltagare gjorde båda delarna.</p><p>Hur många deltagare gjorde minst en av aktiviteterna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inklusion–exklusion: dra bort dem som räknas två gånger</p><div class=\"facit-matte\">\\[30+25-5=50\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 deltagare.</p></div>",
     "id": "1.335",
     "miniräknare": false,
     "geogebra": false,
@@ -1640,7 +1640,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(|A\\cup B|=|A|+|B|-|A\\cap B|\\), eftersom snittet annars räknas två gånger.</p>",
+    "ledtrad": "<p>Hur många räknas två gånger om antalen adderas?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "additionsprincipen_mangder"
@@ -1656,7 +1656,7 @@ window.BANKMATF1 = [
     "typ": "bestämma okänt snitt med inklusion–exklusion",
     "poang": "0/2/0",
     "t": "<p>I en grupp på 84 personer tillhör 46 mängden \\(A\\) och 40 mängden \\(B\\). 11 personer tillhör ingen av mängderna.</p><p>Bestäm \\(|A\\cap B|\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Först är</p><div class=\"facit-matte\">\\[|A\\cup B|=84-11=73\\].</div></div></li><li><p>Sedan används</p></li><li><p>\\[|A\\cup B|=|A|+|B|-|A\\cap B|.\\]</p></li><li><p>Alltså \\[13=46+40-73.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(|A\\cap B|=13\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna antalet i unionen</p><div class=\"facit-matte\">\\[|A\\cup B|=84-11=73\\]</div></li><li><p class=\"facit-rubrik\">Inklusion–exklusion: dra bort dem som räknas två gånger</p><div class=\"facit-matte\">\\[|A\\cup B|=|A|+|B|-|A\\cap B|\\]</div></li><li><p class=\"facit-rubrik\">Sätt in och lös ut snittet</p><div class=\"facit-matte\">\\[73=46+40-|A\\cap B|\\]</div><div class=\"facit-matte\">\\[|A\\cap B|=86-73=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(|A\\cap B|=13\\).</p></div>",
     "id": "1.336",
     "miniräknare": false,
     "geogebra": false,
@@ -1670,7 +1670,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Dra bort dem som inte tillhör någon mängd från hela gruppen. Då har du \\(|A\\cup B|\\), och sedan ger formeln snittet.</p>",
+    "ledtrad": "<p>Hur många tillhör minst en av mängderna? Hur hänger det ihop med snittet?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "additionsprincipen_mangder"
@@ -1686,7 +1686,7 @@ window.BANKMATF1 = [
     "typ": "inklusion-exklusion för två mängder",
     "poang": "2/0/0",
     "t": "<span class=\"fig smal\"><svg height=\"223\" width=\"360\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram för två kursmängder\">\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<circle cx=\"170\" cy=\"130\" r=\"75\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"250\" cy=\"130\" r=\"75\" fill=\"#2E7D52\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"126\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text>\n<text x=\"284\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text>\n<text x=\"34\" y=\"40\" font-size=\"16\">U</text>\n</svg></span><p>På en skola läser 82 elever fysik, 67 elever programmering och 31 elever båda kurserna. Hur många elever läser minst en av kurserna?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><span class=\"fig smal\"><svg width=\"360\" height=\"223\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där unionen av de två mängderna är markerad\">\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"matf1_1_17_s_1_A2clip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"170\" cy=\"130\" r=\"75\"/></clipPath>\n<clipPath id=\"matf1_1_17_s_1_B2clip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"250\" cy=\"130\" r=\"75\"/></clipPath>\n</defs>\n<circle cx=\"170\" cy=\"130\" r=\"75\" fill=\"#E7B07A\"/><circle cx=\"250\" cy=\"130\" r=\"75\" fill=\"#E7B07A\"/>\n<circle cx=\"170\" cy=\"130\" r=\"75\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"250\" cy=\"130\" r=\"75\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"126\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text>\n<text x=\"284\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text>\n<text x=\"34\" y=\"40\" font-size=\"16\">U</text>\n</svg></span><ol class=\"facit-steglista\" role=\"list\"><li><p>Vi söker hur många som läser <em>minst en</em> av kurserna, alltså \\(|A\\cup B|\\).</p></li><li><p>Om vi bara adderar 82 och 67 räknas de 31 elever som läser båda kurserna två gånger.</p></li><li><p>Därför blir</p></li><li><p>\\[|A\\cup B|=|A|+|B|-|A\\cap B|=82+67-31=118.\\]</p></li></ol><p class=\"facit-svar\"><strong>118 elever läser minst en av kurserna.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inklusion–exklusion: dra bort dem som räknas två gånger</p><p><svg width=\"360\" height=\"223\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där unionen av de två mängderna är markerad\">\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"matf1_1_17_s_1_A2clip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"170\" cy=\"130\" r=\"75\"/></clipPath>\n<clipPath id=\"matf1_1_17_s_1_B2clip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"250\" cy=\"130\" r=\"75\"/></clipPath>\n</defs>\n<circle cx=\"170\" cy=\"130\" r=\"75\" fill=\"#E7B07A\"/><circle cx=\"250\" cy=\"130\" r=\"75\" fill=\"#E7B07A\"/>\n<circle cx=\"170\" cy=\"130\" r=\"75\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"250\" cy=\"130\" r=\"75\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"126\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text>\n<text x=\"284\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text>\n<text x=\"34\" y=\"40\" font-size=\"16\">U</text>\n</svg></p><div class=\"facit-matte\">\\[82+67-31=118\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 118 elever.</p></div>",
     "id": "1.17",
     "miniräknare": false,
     "geogebra": false,
@@ -1700,7 +1700,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(|A\\cup B|=|A|+|B|-|A\\cap B|\\), eftersom snittet annars räknas två gånger.</p>",
+    "ledtrad": "<p>Hur många elever räknas två gånger om 82 och 67 adderas?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "additionsprincipen_mangder"
@@ -1746,7 +1746,7 @@ window.BANKMATF1 = [
     "typ": "inklusion–exklusion för tre mängder",
     "poang": "0/2/0",
     "t": "<p>Tre grupper har storlekarna 57, 54 och 51. Parvisa snitt har storlekarna 21, 17 och 19, och 5 personer finns i alla tre.</p><p>Hur många finns i minst en grupp?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Lägg ihop gruppernas storlekar och dra bort de tre parvisa snitten. Den som ingår i alla tre grupperna har då räknats tre gånger och dragits bort tre gånger. Lägg därför tillbaka den gemensamma gruppen en gång.</p></li><li><p>\\[57+54+51-21-17-19+5=110.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 110.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inklusion–exklusion för tre mängder</p><div class=\"facit-matte\">\\[57+54+51=162\\]</div><p>Dra bort de tre parvisa snitten.</p><div class=\"facit-matte\">\\[162-21-17-19=105\\]</div><p>De 5 som finns i alla tre grupperna har räknats tre gånger och dragits bort tre gånger. Lägg tillbaka dem.</p><div class=\"facit-matte\">\\[105+5=110\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 110 personer.</p></div>",
     "id": "1.338",
     "miniräknare": false,
     "geogebra": false,
@@ -1760,7 +1760,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>För tre mängder: \\(|A\\cup B\\cup C|=|A|+|B|+|C|-|A\\cap B|-|A\\cap C|-|B\\cap C|+|A\\cap B\\cap C|\\).</p>",
+    "ledtrad": "<p>Vilka räknas flera gånger om de tre antalen adderas? Vad händer med dem som finns i alla tre?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "additionsprincipen_mangder"
@@ -1776,7 +1776,7 @@ window.BANKMATF1 = [
     "typ": "inklusion-exklusion med tre mängder och parameter",
     "poang": "0/0/3",
     "t": "<span class=\"fig smal\"><svg width=\"360\" height=\"234\" viewBox=\"0 0 430 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram med tre mängder\">\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2\"/>\n<circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"#2E7D52\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2\"/>\n<circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"#E3B52B\" fill-opacity=\".10\" stroke=\"#B48A18\" stroke-width=\"2\"/>\n<text x=\"118\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text>\n<text x=\"302\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text>\n<text x=\"210\" y=\"260\" font-size=\"17\">C</text>\n<text x=\"28\" y=\"35\" font-size=\"15\">U</text>\n</svg></span><p>I en grupp deltar \\(x\\) personer i alla tre aktiviteterna \\(A,B,C\\). Man vet att \\(|A|=38\\), \\(|B|=34\\), \\(|C|=29\\), \\(|A\\cap B|=16\\), \\(|A\\cap C|=12\\), \\(|B\\cap C|=11\\) och att 7 personer inte deltar i någon aktivitet. Totalt finns \\(y\\) personer i gruppen.</p><p>Bestäm ett samband mellan \\(x\\) och \\(y\\), och ange vilka heltalsvärden på \\(x\\) som är möjliga.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt mittenområdet, alltså \\(A\\cap B\\cap C\\), vara \\(x\\).</p></li><li><p>Antalet som tillhör minst en av mängderna blir då enligt additionsprincipen för tre mängder</p></li><li><p>\\[|A\\cup B\\cup C|=38+34+29-16-12-11+x=62+x.\\]</p></li><li><p>Om 7 personer ligger utanför alla mängder blir därför det totala antalet</p></li><li><p>\\[y=(62+x)+7=69+x.\\]</p></li><li><p>För att alla delområden i diagrammet ska vara möjliga måste varje område ha ett icke-negativt antal personer.</p></li><li><p>Ett av områdena är de som ligger i \\(B\\cap C\\) men inte i \\(A\\).</p></li><li><p>Det området har storleken \\(11-x\\), så</p></li><li><p>\\[11-x\\ge 0\\Rightarrow x\\le 11.\\]</p></li><li><p>Samtidigt måste förstås \\(x\\ge 0\\).</p></li><li><p>Alltså kan \\(x\\) anta heltalsvärdena</p></li></ol><p class=\"facit-svar\"><strong>\\[x\\in\\{0,1,2,\\ldots,11\\}.\\]</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inklusion–exklusion för tre mängder</p><div class=\"facit-matte\">\\[|A\\cup B\\cup C|=|A|+|B|+|C|\\]</div><div class=\"facit-matte\">\\[-|A\\cap B|-|A\\cap C|-|B\\cap C|+|A\\cap B\\cap C|\\]</div><div class=\"facit-matte\">\\[|A\\cup B\\cup C|=38+34+29-16-12-11+x=62+x\\]</div></li><li><p class=\"facit-rubrik\">Lägg till dem som inte deltar i någon aktivitet</p><div class=\"facit-matte\">\\[y=62+x+7=69+x\\]</div></li><li><p class=\"facit-rubrik\">Inget område får innehålla ett negativt antal</p><table><tbody><tr><th>Område</th><th>Antal</th></tr><tr><td>Bara \\(A\\)</td><td>\\(10+x\\)</td></tr><tr><td>Bara \\(B\\)</td><td>\\(7+x\\)</td></tr><tr><td>Bara \\(C\\)</td><td>\\(6+x\\)</td></tr><tr><td>Bara \\(A\\) och \\(B\\)</td><td>\\(16-x\\)</td></tr><tr><td>Bara \\(A\\) och \\(C\\)</td><td>\\(12-x\\)</td></tr><tr><td>Bara \\(B\\) och \\(C\\)</td><td>\\(11-x\\)</td></tr></tbody></table><p>Det minsta av de tre sista områdena ger det hårdaste villkoret.</p><div class=\"facit-matte\">\\[11-x\\ge0\\]</div><div class=\"facit-matte\">\\[x\\le11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=69+x\\), där \\(x\\) är ett heltal och \\(0\\le x\\le11\\).</p></div>",
     "id": "1.18",
     "miniräknare": false,
     "geogebra": false,
@@ -1790,7 +1790,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>För tre mängder: \\(|A\\cup B\\cup C|=|A|+|B|+|C|-|A\\cap B|-|A\\cap C|-|B\\cap C|+|A\\cap B\\cap C|\\). Unionen är hela gruppen minus de 7 som inte deltar. Lös ut x.</p>",
+    "ledtrad": "<p>Hur många tillhör minst en av mängderna, uttryckt i \\(x\\)? Kan ett område innehålla ett negativt antal?</p>",
     "traningsniva": 5,
     "omrTidigare": [
       "additionsprincipen_mangder"
@@ -1806,7 +1806,7 @@ window.BANKMATF1 = [
     "typ": "bestämma trippelsnitt ur inklusion–exklusion",
     "poang": "0/3/0",
     "t": "<p>För tre mängder gäller \\(|A|=58\\), \\(|B|=56\\), \\(|C|=44\\), \\(|A\\cap B|=22\\), \\(|A\\cap C|=14\\), \\(|B\\cap C|=20\\) och \\(|A\\cup B\\cup C|=108\\).</p><p>Bestäm \\(|A\\cap B\\cap C|\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sätt in allt i inklusion–exklusion:</p></li><li><p>\\[108=58+56+44-22-14-20+x.\\]</p></li><li><div class=\"facit-berakning\"><p>Det ger</p><div class=\"facit-matte\">\\[x=6\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inklusion–exklusion för tre mängder</p><div class=\"facit-matte\">\\[|A\\cup B\\cup C|=|A|+|B|+|C|\\]</div><div class=\"facit-matte\">\\[-|A\\cap B|-|A\\cap C|-|B\\cap C|+|A\\cap B\\cap C|\\]</div><p>Kalla antalet i alla tre mängderna för \\(x\\).</p><div class=\"facit-matte\">\\[108=58+56+44-22-14-20+x\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><div class=\"facit-matte\">\\[108=102+x\\]</div><div class=\"facit-matte\">\\[x=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(|A\\cap B\\cap C|=6\\).</p></div>",
     "id": "1.339",
     "miniräknare": false,
     "geogebra": false,
@@ -1820,7 +1820,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>För tre mängder: \\(|A\\cup B\\cup C|=|A|+|B|+|C|-|A\\cap B|-|A\\cap C|-|B\\cap C|+|A\\cap B\\cap C|\\). Lös ut trippelsnittet.</p>",
+    "ledtrad": "<p>Hur hänger unionen ihop med de tre antalen, snitten och det som finns i alla tre?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "additionsprincipen_mangder"
@@ -1836,7 +1836,7 @@ window.BANKMATF1 = [
     "typ": "bevisa inklusion–exklusion för två mängder",
     "poang": "0/2/0",
     "t": "<p>För ändliga mängder ska du visa att</p><p>\\[|A\\cup B|+|A\\cap B|=|A|+|B|.\\]</p><p>Ge ett resonemang som fungerar oberoende av hur mängderna överlappar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Idé:</strong> Dela upp elementen i tre disjunkta regioner: bara i \\(A\\), i båda, och bara i \\(B\\).</p></li><li><p>Om regionernas storlekar är \\(x,y,z\\) blir \\(|A|=x+y\\),</p></li><li><div class=\"facit-matte\">\\[|B|=y+z\\],</div></li><li><p>\\(|A\\cup B|=x+y+z\\) och \\(|A\\cap B|=y\\).</p></li><li><p>Båda leden blir därför \\(x+2y+z\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Med regionerna \\(x\\), \\(y\\) och \\(z\\) blir båda leden \\(x+2y+z\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp unionen i tre områden</p><p>Låt \\(x\\) vara antalet i bara \\(A\\), \\(y\\) antalet i båda och \\(z\\) antalet i bara \\(B\\).</p></li><li><p class=\"facit-rubrik\">Skriv vänsterledet med \\(x\\), \\(y\\) och \\(z\\)</p><div class=\"facit-matte\">\\[|A\\cup B|+|A\\cap B|=(x+y+z)+y=x+2y+z\\]</div></li><li><p class=\"facit-rubrik\">Skriv högerledet med \\(x\\), \\(y\\) och \\(z\\)</p><div class=\"facit-matte\">\\[|A|+|B|=(x+y)+(y+z)=x+2y+z\\]</div><p>Uppdelningen fungerar även när något av områdena är tomt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Båda leden är \\(x+2y+z\\). Därför är \\(|A\\cup B|+|A\\cap B|=|A|+|B|\\).</p></div>",
     "id": "1.340",
     "miniräknare": false,
     "geogebra": false,
@@ -1849,7 +1849,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Välj ett godtyckligt element \\(x\\). Översätt sedan medlemskap i union till ”eller”, medlemskap i snitt till ”och” och komplement till ”inte”. Visa att båda leden ger samma villkor.</p>",
+    "ledtrad": "<p>Vilka tre områden består \\(A\\cup B\\) av? Hur många gånger räknas varje område i de två leden?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "additionsprincipen_mangder"
@@ -1865,7 +1865,7 @@ window.BANKMATF1 = [
     "typ": "inklusion-exklusion för tre mängder",
     "poang": "0/3/0",
     "t": "<p>På en skola deltar 74 elever i programmering, 61 i fysik och 48 i kemi. Av dessa deltar 28 i både programmering och fysik, 19 i både programmering och kemi och 17 i både fysik och kemi. 9 elever deltar i alla tre.</p><p>Hur många elever deltar i minst en av aktiviteterna?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>För tre mängder används inklusion–exklusion:</p></li><li><p>\\[|P\\cup F\\cup K|=74+61+48-28-19-17+9.\\]</p></li><li><p>De parvisa snitten dras bort eftersom de annars räknats två gånger, men de 9 som ligger i alla tre har då dragits bort en gång för mycket och läggs därför tillbaka.</p></li><li><p><strong>\\(|P\\cup F\\cup K|=128\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 128 elever.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inklusion–exklusion för tre mängder</p><div class=\"facit-matte\">\\[74+61+48=183\\]</div><p>Dra bort dem som deltar i två av aktiviteterna.</p><div class=\"facit-matte\">\\[183-28-19-17=119\\]</div><p>De 9 som deltar i alla tre har räknats tre gånger och dragits bort tre gånger. Lägg tillbaka dem.</p><div class=\"facit-matte\">\\[119+9=128\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 128 elever.</p></div>",
     "id": "1.47",
     "miniräknare": false,
     "geogebra": false,
@@ -1880,7 +1880,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>För tre mängder: \\(|A\\cup B\\cup C|=|A|+|B|+|C|-|A\\cap B|-|A\\cap C|-|B\\cap C|+|A\\cap B\\cap C|\\).</p>",
+    "ledtrad": "<p>Vilka räknas flera gånger om de tre antalen adderas? Vad händer med dem som deltar i alla tre?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "additionsprincipen_mangder"
@@ -1896,7 +1896,7 @@ window.BANKMATF1 = [
     "typ": "exakt en av två aktiviteter",
     "poang": "0/2/0",
     "t": "<p>På en teknikdag deltar 68 elever i programmering, 54 i robotik och 29 i båda aktiviteterna.</p><p>Hur många elever deltar i <em>exakt en</em> av de två aktiviteterna?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Idé:</strong> De 29 som deltar i båda ska inte räknas med alls.</p></li><li><p>Ta därför bort dem från båda grupperna.</p></li><li><p>Endast programmering: \\(68-29=39\\).<br>Endast robotik: \\(54-29=25\\).</p></li><li><p>\\[39+25=\\mathbf{64}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 64 elever.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna dem som bara deltar i en aktivitet</p><div class=\"facit-matte\">\\[\\text{Bara programmering:}\\quad68-29=39\\]</div><div class=\"facit-matte\">\\[\\text{Bara robotik:}\\quad54-29=25\\]</div></li><li><p class=\"facit-rubrik\">Addera antalen</p><div class=\"facit-matte\">\\[39+25=64\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 64 elever.</p></div>",
     "id": "1.56",
     "miniräknare": false,
     "geogebra": false,
@@ -1911,7 +1911,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Exakt en av mängderna är unionen minus snittet. Rita gärna ett Venndiagram och fyll i snittet först.</p>",
+    "ledtrad": "<p>Vilka elever ska inte räknas med alls?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "additionsprincipen_mangder"
@@ -1927,7 +1927,7 @@ window.BANKMATF1 = [
     "typ": "exakt två av tre mängder",
     "poang": "0/3/0",
     "t": "<p>I en undersökning gäller \\(|A\\cap B|=24\\), \\(|A\\cap C|=19\\), \\(|B\\cap C|=17\\) och \\(|A\\cap B\\cap C|=8\\).</p><p>Hur många personer tillhör <em>exakt två</em> av mängderna?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Idé:</strong> Varje parsnitt innehåller även de 8 personer som ligger i alla tre mängderna.</p></li><li><p>De måste tas bort från varje parsnitt.</p></li><li><p>Exakt \\(A\\) och \\(B\\): \\(24-8=16\\).<br>Exakt \\(A\\) och \\(C\\): \\(19-8=11\\).<br>Exakt \\(B\\) och \\(C\\): \\(17-8=9\\).</p></li><li><p>\\[16+11+9=\\mathbf{36}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36 personer.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta bort dem som ligger i alla tre från varje snitt</p><div class=\"facit-matte\">\\[\\text{Bara }A\\text{ och }B\\text{:}\\quad24-8=16\\]</div><div class=\"facit-matte\">\\[\\text{Bara }A\\text{ och }C\\text{:}\\quad19-8=11\\]</div><div class=\"facit-matte\">\\[\\text{Bara }B\\text{ och }C\\text{:}\\quad17-8=9\\]</div></li><li><p class=\"facit-rubrik\">Addera antalen</p><div class=\"facit-matte\">\\[16+11+9=36\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36 personer.</p></div>",
     "id": "1.57",
     "miniräknare": false,
     "geogebra": false,
@@ -1942,7 +1942,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>De som ligger i exakt två mängder är de parvisa snitten minus de som ligger i alla tre, en gång för varje snitt.</p>",
+    "ledtrad": "<p>Vilka personer finns med i alla tre parvisa snitten? Ska de räknas?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "additionsprincipen_mangder"
@@ -1958,7 +1958,7 @@ window.BANKMATF1 = [
     "typ": "bevisa kardinalitetsidentitet med mängdargument",
     "poang": "0/2/0",
     "t": "<p>Visa för ändliga mängder att</p><p>\\[|A\\setminus B|=|A|-|A\\cap B|.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Dela \\(A\\) i de disjunkta delarna \\(A\\setminus B\\) och \\(A\\cap B\\).</p></li><li><p>Då \\(|A|=|A\\setminus B|+|A\\cap B|\\), vilket ger identiteten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A\\) delas i de disjunkta delarna \\(A\\setminus B\\) och \\(A\\cap B\\), så \\(|A|=|A\\setminus B|+|A\\cap B|\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp \\(A\\) i två delar</p><p>Varje element i \\(A\\) ligger antingen i \\(B\\) eller utanför \\(B\\), men aldrig både och.</p><div class=\"facit-matte\">\\[|A|=|A\\setminus B|+|A\\cap B|\\]</div></li><li><p class=\"facit-rubrik\">Lös ut antalet i differensen</p><div class=\"facit-matte\">\\[|A\\setminus B|=|A|-|A\\cap B|\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A\\) består av delarna \\(A\\setminus B\\) och \\(A\\cap B\\), som inte har några gemensamma element. Därför är \\(|A\\setminus B|=|A|-|A\\cap B|\\).</p></div>",
     "id": "1.346",
     "miniräknare": false,
     "geogebra": false,
@@ -1971,7 +1971,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Välj ett godtyckligt element \\(x\\). Översätt sedan medlemskap i union till ”eller”, medlemskap i snitt till ”och” och komplement till ”inte”. Visa att båda leden ger samma villkor.</p>",
+    "ledtrad": "<p>Vilka två delar består \\(A\\) av? Kan ett element ligga i båda delarna?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "additionsprincipen_mangder"
@@ -1986,8 +1986,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "använda inklusion–exklusion för två mängder",
     "poang": "2/0/0",
-    "t": "<p>62 deltagare får välja aktivitet A, aktivitet B, båda eller ingen. 36 väljer A, 31 väljer B och 8 väljer båda.</p><p>Hur många väljer minst en av aktiviteterna?</p>",
-    "s": "<div class=\"facit-v2\"><p>När antalen för A och B adderas räknas de 8 som väljer båda två gånger. Dra bort dem en gång.</p><p>\\(36+31-8=59\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> 59 deltagare.</p></div>",
+    "t": "<p>På en friluftsdag får 62 elever välja mellan skidor och skridskor. De får också göra båda delarna eller avstå. 36 elever åker skidor, 31 åker skridskor och 8 gör båda delarna.</p><p>Hur många elever gör minst en av aktiviteterna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inklusion–exklusion: dra bort dem som räknas två gånger</p><div class=\"facit-matte\">\\[36+31-8=59\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 59 elever.</p></div>",
     "id": "1.347",
     "miniräknare": false,
     "geogebra": false,
@@ -2001,7 +2001,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Hur många gånger räknas de som väljer båda när du adderar antalen för A och B?</p>",
+    "ledtrad": "<p>Hur många räknas två gånger om 36 och 31 adderas?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "additionsprincipen_mangder"
@@ -2018,7 +2018,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "id": "1.116",
     "t": "<p>På en skola spelar 18 elever fotboll, 15 spelar basket och 7 spelar både fotboll och basket.</p><p>Hur många elever spelar minst en av sporterna?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Om vi bara adderar 18 och 15 räknas de 7 elever som spelar båda sporterna två gånger.</p></li><li><p>Därför använder vi additionsprincipen:</p></li><li><p>\\[|F\\cup B|=|F|+|B|-|F\\cap B|=18+15-7=26.\\]</p></li><li><p><strong>26 elever</strong> spelar minst en av sporterna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 26 elever.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inklusion–exklusion: dra bort dem som räknas två gånger</p><div class=\"facit-matte\">\\[18+15-7=26\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 26 elever.</p></div>",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Inklusion–exklusion och antal i mängder",
@@ -2031,7 +2031,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Rita gärna upp de relevanta delarna som disjunkta områden och kontrollera att varje element räknas exakt en gång.</p>",
+    "ledtrad": "<p>Hur många elever räknas två gånger om 18 och 15 adderas?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "additionsprincipen_mangder"
@@ -2046,14 +2046,14 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "bestämma okänt snitt med inklusion–exklusion",
     "poang": "0/2/0",
-    "t": "<p>I en grupp på 102 personer tillhör 48 mängden \\(A\\) och 40 mängden \\(B\\). 14 personer tillhör ingen av mängderna.</p><p>Bestäm \\(|A\\cap B|\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Först är</p><div class=\"facit-matte\">\\[|A\\cup B|=102-14=88\\].</div></div></li><li><p>Sedan används</p></li><li><p>\\[|A\\cup B|=|A|+|B|-|A\\cap B|.\\]</p></li><li><p>Alltså \\[0=48+40-88.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(|A\\cap B|=0\\).</p></div>",
+    "t": "<p>Av 102 bilar på en parkering är 48 elbilar och 40 röda. 22 av bilarna är varken elbilar eller röda.</p><p>Hur många av bilarna är röda elbilar?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna bilarna som är elbilar eller röda</p><div class=\"facit-matte\">\\[102-22=80\\]</div></li><li><p class=\"facit-rubrik\">Inklusion–exklusion: dra bort dem som räknas två gånger</p><p>Kalla antalet röda elbilar för \\(x\\).</p><div class=\"facit-matte\">\\[80=48+40-x\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><div class=\"facit-matte\">\\[x=88-80=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 bilar.</p></div>",
     "id": "1.348",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Inklusion–exklusion och antal i mängder",
     "svarstyp": "numeriskt",
-    "rättSvar": 0,
+    "rättSvar": 8,
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
@@ -2061,7 +2061,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Dra bort dem som inte tillhör någon mängd från hela gruppen. Då har du \\(|A\\cup B|\\), och sedan ger formeln snittet.</p>",
+    "ledtrad": "<p>Hur många bilar är elbilar eller röda? Hur hänger det ihop med dem som är båda delarna?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "additionsprincipen_mangder"
@@ -2107,8 +2107,8 @@ window.BANKMATF1 = [
     "typ": "två mängder med angivna antal i diagram",
     "poang": "2/0/0",
     "id": "1.164",
-    "t": "<span class=\"fig smal\"><svg height=\"223\" width=\"360\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram med två mängder och antal i varje område\">\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<circle cx=\"170\" cy=\"130\" r=\"75\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"250\" cy=\"130\" r=\"75\" fill=\"#2E7D52\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"126\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"284\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"34\" y=\"40\" font-size=\"16\">U</text>\n<text x=\"123\" y=\"136\" font-size=\"18\">18</text><text x=\"206\" y=\"136\" font-size=\"18\">7</text><text x=\"292\" y=\"136\" font-size=\"18\">11</text><text x=\"340\" y=\"214\" font-size=\"18\">4</text>\n</svg></span><p>Diagrammet visar antalet elever i varje område. \\(A\\) och \\(B\\) är två grupper.</p><p>a) Hur många elever tillhör minst en av grupperna (\\(A\\cup B\\))?</p><p>b) Hur många elever tillhör exakt en av grupperna?</p>",
-    "s": "<div class=\"facit-v2\"><p><strong>a)</strong></p><div class=\"facit-v2\"><p>Unionen omfattar båda cirklarna, även området där de överlappar. Addera de tre antalen inuti cirklarna: \\(18+7+11=36\\). De 4 utanför tillhör ingen av grupperna.</p><p class=\"facit-svar\"><strong>Svar:</strong> 36 elever.</p></div><p><strong>b)</strong></p><div class=\"facit-v2\"><p>Exakt en grupp betyder områdena som inte överlappar: \\(18+11=29\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> 29 elever.</p></div></div>",
+    "t": "<span class=\"fig smal\"><svg height=\"223\" width=\"360\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram med två mängder och antal i varje område\">\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<circle cx=\"170\" cy=\"130\" r=\"75\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"250\" cy=\"130\" r=\"75\" fill=\"#2E7D52\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"126\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"284\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"34\" y=\"40\" font-size=\"16\">U</text>\n<text x=\"123\" y=\"136\" font-size=\"18\">18</text><text x=\"206\" y=\"136\" font-size=\"18\">7</text><text x=\"292\" y=\"136\" font-size=\"18\">11</text><text x=\"340\" y=\"214\" font-size=\"18\">4</text>\n</svg></span><p>Diagrammet visar antalet elever i varje område. \\(A\\) och \\(B\\) är två grupper.</p><ol type=\"a\"><li>Hur många elever tillhör minst en av grupperna (\\(A\\cup B\\))?</li><li>Hur många elever tillhör exakt en av grupperna?</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera områdena i unionen</p><div class=\"facit-matte\">\\[18+7+11=36\\]</div><p>De 4 utanför tillhör ingen av grupperna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36 elever.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera områdena som ligger i bara en grupp</p><div class=\"facit-matte\">\\[18+11=29\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 29 elever.</p></div></div></div>",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Inklusion–exklusion och antal i mängder",
@@ -2137,19 +2137,19 @@ window.BANKMATF1 = [
       {
         "etikett": "a",
         "t": "<span class=\"fig smal\"><svg height=\"223\" width=\"360\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram med två mängder och antal i varje område\">\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<circle cx=\"170\" cy=\"130\" r=\"75\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"250\" cy=\"130\" r=\"75\" fill=\"#2E7D52\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"126\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"284\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"34\" y=\"40\" font-size=\"16\">U</text>\n<text x=\"123\" y=\"136\" font-size=\"18\">18</text><text x=\"206\" y=\"136\" font-size=\"18\">7</text><text x=\"292\" y=\"136\" font-size=\"18\">11</text><text x=\"340\" y=\"214\" font-size=\"18\">4</text>\n</svg></span><p>Diagrammet visar antalet elever i varje område. \\(A\\) och \\(B\\) är två grupper.</p><p>Hur många elever tillhör minst en av grupperna (\\(A\\cup B\\))?</p>",
-        "s": "<div class=\"facit-v2\"><p>Unionen omfattar båda cirklarna, även området där de överlappar. Addera de tre antalen inuti cirklarna: \\(18+7+11=36\\). De 4 utanför tillhör ingen av grupperna.</p><p class=\"facit-svar\"><strong>Svar:</strong> 36 elever.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera områdena i unionen</p><div class=\"facit-matte\">\\[18+7+11=36\\]</div><p>De 4 utanför tillhör ingen av grupperna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36 elever.</p></div>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
         "t": "<span class=\"fig smal\"><svg height=\"223\" width=\"360\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram med två mängder och antal i varje område\">\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<circle cx=\"170\" cy=\"130\" r=\"75\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"250\" cy=\"130\" r=\"75\" fill=\"#2E7D52\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"126\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"284\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"34\" y=\"40\" font-size=\"16\">U</text>\n<text x=\"123\" y=\"136\" font-size=\"18\">18</text><text x=\"206\" y=\"136\" font-size=\"18\">7</text><text x=\"292\" y=\"136\" font-size=\"18\">11</text><text x=\"340\" y=\"214\" font-size=\"18\">4</text>\n</svg></span><p>Diagrammet visar antalet elever i varje område. \\(A\\) och \\(B\\) är två grupper.</p><p>Hur många elever tillhör exakt en av grupperna?</p>",
-        "s": "<div class=\"facit-v2\"><p>Exakt en grupp betyder områdena som inte överlappar: \\(18+11=29\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> 29 elever.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera områdena som ligger i bara en grupp</p><div class=\"facit-matte\">\\[18+11=29\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 29 elever.</p></div>",
         "niva": "E",
         "poang": "1/0/0"
       }
     ],
-    "ledtrad": "<p>Rita gärna upp de relevanta delarna som disjunkta områden och kontrollera att varje element räknas exakt en gång.</p>",
+    "ledtrad": "<p>Vilka områden i diagrammet hör till varje fråga?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "additionsprincipen_mangder"
@@ -2164,14 +2164,14 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "inklusion–exklusion för tre mängder",
     "poang": "0/2/0",
-    "t": "<p>Tre grupper har storlekarna 59, 54 och 47. Parvisa snitt har storlekarna 18, 17 och 19, och 5 personer finns i alla tre.</p><p>Hur många finns i minst en grupp?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Lägg ihop gruppernas storlekar och dra bort de tre parvisa snitten. Den som ingår i alla tre grupperna har då räknats tre gånger och dragits bort tre gånger. Lägg därför tillbaka den gemensamma gruppen en gång.</p></li><li><p>\\[59+54+47-18-17-19+5=111.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 111.</p></div>",
+    "t": "<p>En dag har en butik 140 kunder. 59 köper frukt, 54 bröd och 47 mjölk. 18 köper både frukt och bröd, 17 både frukt och mjölk och 19 både bröd och mjölk. 5 kunder köper alla tre varorna.</p><p>Hur många kunder köper ingen av varorna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inklusion–exklusion för tre mängder</p><div class=\"facit-matte\">\\[59+54+47=160\\]</div><p>Dra bort dem som köper två av varorna.</p><div class=\"facit-matte\">\\[160-18-17-19=106\\]</div><p>De 5 som köper alla tre har räknats tre gånger och dragits bort tre gånger. Lägg tillbaka dem.</p><div class=\"facit-matte\">\\[106+5=111\\]</div></li><li><p class=\"facit-rubrik\">Resten köper ingen av varorna</p><div class=\"facit-matte\">\\[140-111=29\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 29 kunder.</p></div>",
     "id": "1.350",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Inklusion–exklusion och antal i mängder",
     "svarstyp": "numeriskt",
-    "rättSvar": 111,
+    "rättSvar": 29,
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
@@ -2179,7 +2179,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>För tre mängder: \\(|A\\cup B\\cup C|=|A|+|B|+|C|-|A\\cap B|-|A\\cap C|-|B\\cap C|+|A\\cap B\\cap C|\\).</p>",
+    "ledtrad": "<p>Hur många kunder köper minst en av varorna? Vilka blir sedan kvar?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "additionsprincipen_mangder"
@@ -2194,14 +2194,14 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "bestämma trippelsnitt ur inklusion–exklusion",
     "poang": "0/3/0",
-    "t": "<p>För tre mängder gäller \\(|A|=60\\), \\(|B|=56\\), \\(|C|=50\\), \\(|A\\cap B|=19\\), \\(|A\\cap C|=14\\), \\(|B\\cap C|=20\\) och \\(|A\\cup B\\cup C|=119\\).</p><p>Bestäm \\(|A\\cap B\\cap C|\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sätt in allt i inklusion–exklusion:</p></li><li><p>\\[119=60+56+50-19-14-20+x.\\]</p></li><li><div class=\"facit-berakning\"><p>Det ger</p><div class=\"facit-matte\">\\[x=6\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6\\).</p></div>",
+    "t": "<p>På en filmfestival visas tre filmer. 60 personer ser film A, 56 film B och 50 film C. 19 ser både A och B, 14 både A och C och 20 både B och C. Totalt ser 121 personer minst en av filmerna.</p><p>Hur många ser alla tre filmerna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inklusion–exklusion för tre mängder</p><div class=\"facit-matte\">\\[|A\\cup B\\cup C|=|A|+|B|+|C|\\]</div><div class=\"facit-matte\">\\[-|A\\cap B|-|A\\cap C|-|B\\cap C|+|A\\cap B\\cap C|\\]</div><p>Kalla antalet som ser alla tre filmerna för \\(x\\).</p><div class=\"facit-matte\">\\[121=60+56+50-19-14-20+x\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><div class=\"facit-matte\">\\[121=113+x\\]</div><div class=\"facit-matte\">\\[x=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 personer.</p></div>",
     "id": "1.351",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Inklusion–exklusion och antal i mängder",
     "svarstyp": "numeriskt",
-    "rättSvar": 6,
+    "rättSvar": 8,
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
@@ -2209,7 +2209,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>För tre mängder: \\(|A\\cup B\\cup C|=|A|+|B|+|C|-|A\\cap B|-|A\\cap C|-|B\\cap C|+|A\\cap B\\cap C|\\). Lös ut trippelsnittet.</p>",
+    "ledtrad": "<p>Hur hänger det totala antalet ihop med antalen för varje film och för varje par av filmer?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "additionsprincipen_mangder"
@@ -2226,7 +2226,7 @@ window.BANKMATF1 = [
     "poang": "0/2/0",
     "id": "1.166",
     "t": "<span class=\"fig smal\"><svg width=\"360\" height=\"234\" viewBox=\"0 0 430 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram med tre mängder och angivna antal i varje del\">\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2\"/>\n<circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"#2E7D52\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2\"/>\n<circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"#E3B52B\" fill-opacity=\".10\" stroke=\"#B48A18\" stroke-width=\"2\"/>\n<text x=\"118\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"302\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"210\" y=\"260\" font-size=\"17\">C</text><text x=\"28\" y=\"35\" font-size=\"15\">U = 60</text>\n<text x=\"122\" y=\"116\" font-size=\"16\">12</text><text x=\"286\" y=\"116\" font-size=\"16\">8</text><text x=\"214\" y=\"222\" font-size=\"16\">10</text>\n<text x=\"209\" y=\"92\" font-size=\"16\">5</text><text x=\"168\" y=\"170\" font-size=\"16\">6</text><text x=\"255\" y=\"170\" font-size=\"16\">4</text>\n<text x=\"210\" y=\"142\" font-size=\"16\" font-weight=\"700\">3</text>\n</svg></span><p>Diagrammet visar hur 60 personer fördelar sig i mängderna \\(A\\), \\(B\\) och \\(C\\).</p><ol type=\"a\"><li>Hur många tillhör exakt två av mängderna?</li><li>Hur många tillhör ingen av mängderna?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><span class=\"fig smal\"><svg width=\"360\" height=\"234\" viewBox=\"0 0 430 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där de områden som tillhör exakt två mängder är markerade\">\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"matf1_1_166_s_1_Aclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"165\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_166_s_1_Bclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"265\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_166_s_1_Cclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"215\" cy=\"184\" r=\"72\"/></clipPath>\n</defs>\n<g clip-path=\"url(#matf1_1_166_s_1_Aclip)\"><circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"#E7B07A\"/></g><g clip-path=\"url(#matf1_1_166_s_1_Aclip)\"><circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"#E7B07A\"/></g><g clip-path=\"url(#matf1_1_166_s_1_Bclip)\"><circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"#E7B07A\"/></g><g clip-path=\"url(#matf1_1_166_s_1_Aclip)\"><g clip-path=\"url(#matf1_1_166_s_1_Bclip)\"><circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"white\"/></g></g>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2\"/>\n<circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2\"/>\n<circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"none\" stroke=\"#B48A18\" stroke-width=\"2\"/>\n<text x=\"118\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text>\n<text x=\"302\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text>\n<text x=\"210\" y=\"260\" font-size=\"17\">C</text>\n<text x=\"28\" y=\"35\" font-size=\"15\">U</text>\n</svg></span><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Exakt två mängder motsvarar de tre parvisa överlappen utan mittenområdet.</p></li><li><div class=\"facit-berakning\"><p>Antalet är</p><div class=\"facit-matte\">\\[5+6+4=15\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 personer.</p></div></div><span class=\"fig smal\"><svg width=\"360\" height=\"234\" viewBox=\"0 0 430 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där området utanför alla tre mängder är markerat\">\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"matf1_1_166_s_2_Aclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"165\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_166_s_2_Bclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"265\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_166_s_2_Cclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"215\" cy=\"184\" r=\"72\"/></clipPath>\n</defs>\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"#E7B07A\"/><circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"white\"/><circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"white\"/><circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"white\"/>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2\"/>\n<circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2\"/>\n<circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"none\" stroke=\"#B48A18\" stroke-width=\"2\"/>\n<text x=\"118\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text>\n<text x=\"302\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text>\n<text x=\"210\" y=\"260\" font-size=\"17\">C</text>\n<text x=\"28\" y=\"35\" font-size=\"15\">U</text>\n</svg></span><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Inne i minst en mängd finns \\(12+8+10+5+6+4+3=48\\) personer.</p></li><li><p>Utanför alla tre finns därför \\(60-48=12\\) personer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 personer.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera områdena där exakt två mängder överlappar</p><p><svg width=\"360\" height=\"234\" viewBox=\"0 0 430 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där de områden som tillhör exakt två mängder är markerade\">\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"matf1_1_166_s_1_Aclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"165\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_166_s_1_Bclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"265\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_166_s_1_Cclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"215\" cy=\"184\" r=\"72\"/></clipPath>\n</defs>\n<g clip-path=\"url(#matf1_1_166_s_1_Aclip)\"><circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"#E7B07A\"/></g><g clip-path=\"url(#matf1_1_166_s_1_Aclip)\"><circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"#E7B07A\"/></g><g clip-path=\"url(#matf1_1_166_s_1_Bclip)\"><circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"#E7B07A\"/></g><g clip-path=\"url(#matf1_1_166_s_1_Aclip)\"><g clip-path=\"url(#matf1_1_166_s_1_Bclip)\"><circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"white\"/></g></g>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2\"/>\n<circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2\"/>\n<circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"none\" stroke=\"#B48A18\" stroke-width=\"2\"/>\n<text x=\"118\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text>\n<text x=\"302\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text>\n<text x=\"210\" y=\"260\" font-size=\"17\">C</text>\n<text x=\"28\" y=\"35\" font-size=\"15\">U</text>\n</svg></p><p>Området i mitten ligger i alla tre och ska inte vara med.</p><div class=\"facit-matte\">\\[5+6+4=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 personer.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera alla områden i de tre mängderna</p><p><svg width=\"360\" height=\"234\" viewBox=\"0 0 430 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där de områden som tillhör exakt två mängder är markerade\">\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"matf1_1_166_s_1_Aclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"165\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_166_s_1_Bclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"265\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_166_s_1_Cclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"215\" cy=\"184\" r=\"72\"/></clipPath>\n</defs>\n<g clip-path=\"url(#matf1_1_166_s_1_Aclip)\"><circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"#E7B07A\"/></g><g clip-path=\"url(#matf1_1_166_s_1_Aclip)\"><circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"#E7B07A\"/></g><g clip-path=\"url(#matf1_1_166_s_1_Bclip)\"><circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"#E7B07A\"/></g><g clip-path=\"url(#matf1_1_166_s_1_Aclip)\"><g clip-path=\"url(#matf1_1_166_s_1_Bclip)\"><circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"white\"/></g></g>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2\"/>\n<circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2\"/>\n<circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"none\" stroke=\"#B48A18\" stroke-width=\"2\"/>\n<text x=\"118\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text>\n<text x=\"302\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text>\n<text x=\"210\" y=\"260\" font-size=\"17\">C</text>\n<text x=\"28\" y=\"35\" font-size=\"15\">U</text>\n</svg></p><div class=\"facit-matte\">\\[12+8+10+5+6+4+3=48\\]</div></li><li><p class=\"facit-rubrik\">Resten tillhör ingen av mängderna</p><div class=\"facit-matte\">\\[60-48=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 personer.</p></div></div></div>",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Inklusion–exklusion och antal i mängder",
@@ -2256,19 +2256,19 @@ window.BANKMATF1 = [
       {
         "etikett": "a",
         "t": "<span class=\"fig smal\"><svg width=\"360\" height=\"234\" viewBox=\"0 0 430 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram med tre mängder och angivna antal i varje del\">\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2\"/>\n<circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"#2E7D52\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2\"/>\n<circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"#E3B52B\" fill-opacity=\".10\" stroke=\"#B48A18\" stroke-width=\"2\"/>\n<text x=\"118\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"302\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"210\" y=\"260\" font-size=\"17\">C</text><text x=\"28\" y=\"35\" font-size=\"15\">U = 60</text>\n<text x=\"122\" y=\"116\" font-size=\"16\">12</text><text x=\"286\" y=\"116\" font-size=\"16\">8</text><text x=\"214\" y=\"222\" font-size=\"16\">10</text>\n<text x=\"209\" y=\"92\" font-size=\"16\">5</text><text x=\"168\" y=\"170\" font-size=\"16\">6</text><text x=\"255\" y=\"170\" font-size=\"16\">4</text>\n<text x=\"210\" y=\"142\" font-size=\"16\" font-weight=\"700\">3</text>\n</svg></span><p>Diagrammet visar hur 60 personer fördelar sig i mängderna \\(A\\), \\(B\\) och \\(C\\).</p><div class=\"spel-en-del\">Hur många tillhör exakt två av mängderna?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"spel-en-del\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Exakt två mängder motsvarar de tre parvisa överlappen utan mittenområdet.</p></li><li><div class=\"facit-berakning\"><p>Antalet är</p><div class=\"facit-matte\">\\[5+6+4=15\\].</div></div></li></ol></div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 15 personer.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera områdena där exakt två mängder överlappar</p><p><svg width=\"360\" height=\"234\" viewBox=\"0 0 430 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där de områden som tillhör exakt två mängder är markerade\">\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"matf1_1_166_s_1_Aclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"165\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_166_s_1_Bclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"265\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_166_s_1_Cclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"215\" cy=\"184\" r=\"72\"/></clipPath>\n</defs>\n<g clip-path=\"url(#matf1_1_166_s_1_Aclip)\"><circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"#E7B07A\"/></g><g clip-path=\"url(#matf1_1_166_s_1_Aclip)\"><circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"#E7B07A\"/></g><g clip-path=\"url(#matf1_1_166_s_1_Bclip)\"><circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"#E7B07A\"/></g><g clip-path=\"url(#matf1_1_166_s_1_Aclip)\"><g clip-path=\"url(#matf1_1_166_s_1_Bclip)\"><circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"white\"/></g></g>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2\"/>\n<circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2\"/>\n<circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"none\" stroke=\"#B48A18\" stroke-width=\"2\"/>\n<text x=\"118\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text>\n<text x=\"302\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text>\n<text x=\"210\" y=\"260\" font-size=\"17\">C</text>\n<text x=\"28\" y=\"35\" font-size=\"15\">U</text>\n</svg></p><p>Området i mitten ligger i alla tre och ska inte vara med.</p><div class=\"facit-matte\">\\[5+6+4=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 personer.</p></div>",
         "niva": "C",
         "poang": "0/1/0"
       },
       {
         "etikett": "b",
         "t": "<span class=\"fig smal\"><svg width=\"360\" height=\"234\" viewBox=\"0 0 430 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram med tre mängder och angivna antal i varje del\">\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2\"/>\n<circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"#2E7D52\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2\"/>\n<circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"#E3B52B\" fill-opacity=\".10\" stroke=\"#B48A18\" stroke-width=\"2\"/>\n<text x=\"118\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"302\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"210\" y=\"260\" font-size=\"17\">C</text><text x=\"28\" y=\"35\" font-size=\"15\">U = 60</text>\n<text x=\"122\" y=\"116\" font-size=\"16\">12</text><text x=\"286\" y=\"116\" font-size=\"16\">8</text><text x=\"214\" y=\"222\" font-size=\"16\">10</text>\n<text x=\"209\" y=\"92\" font-size=\"16\">5</text><text x=\"168\" y=\"170\" font-size=\"16\">6</text><text x=\"255\" y=\"170\" font-size=\"16\">4</text>\n<text x=\"210\" y=\"142\" font-size=\"16\" font-weight=\"700\">3</text>\n</svg></span><p>Diagrammet visar hur 60 personer fördelar sig i mängderna \\(A\\), \\(B\\) och \\(C\\).</p><div class=\"spel-en-del\">Hur många tillhör ingen av mängderna?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"spel-en-del\"><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Inne i minst en mängd finns \\(12+8+10+5+6+4+3=48\\) personer.</p></li><li><p>Utanför alla tre finns därför \\(60-48=12\\) personer.</p></li></ol></div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 12 personer.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera alla områden i de tre mängderna</p><p><svg width=\"360\" height=\"234\" viewBox=\"0 0 430 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där de områden som tillhör exakt två mängder är markerade\">\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"matf1_1_166_s_1_Aclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"165\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_166_s_1_Bclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"265\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_166_s_1_Cclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"215\" cy=\"184\" r=\"72\"/></clipPath>\n</defs>\n<g clip-path=\"url(#matf1_1_166_s_1_Aclip)\"><circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"#E7B07A\"/></g><g clip-path=\"url(#matf1_1_166_s_1_Aclip)\"><circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"#E7B07A\"/></g><g clip-path=\"url(#matf1_1_166_s_1_Bclip)\"><circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"#E7B07A\"/></g><g clip-path=\"url(#matf1_1_166_s_1_Aclip)\"><g clip-path=\"url(#matf1_1_166_s_1_Bclip)\"><circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"white\"/></g></g>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2\"/>\n<circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2\"/>\n<circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"none\" stroke=\"#B48A18\" stroke-width=\"2\"/>\n<text x=\"118\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text>\n<text x=\"302\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text>\n<text x=\"210\" y=\"260\" font-size=\"17\">C</text>\n<text x=\"28\" y=\"35\" font-size=\"15\">U</text>\n</svg></p><div class=\"facit-matte\">\\[12+8+10+5+6+4+3=48\\]</div></li><li><p class=\"facit-rubrik\">Resten tillhör ingen av mängderna</p><div class=\"facit-matte\">\\[60-48=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 personer.</p></div>",
         "niva": "C",
         "poang": "0/1/0"
       }
     ],
-    "ledtrad": "<p>Läs av antalen i diagrammet. Exakt två mängder är de tre områden där två cirklar överlappar utan den tredje.</p>",
+    "ledtrad": "<p>Vilka områden ligger i exakt två mängder? Vilka personer finns inte i något av områdena?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "additionsprincipen_mangder"
@@ -2377,7 +2377,7 @@ window.BANKMATF1 = [
     "typ": "inklusion-exklusion två mängder",
     "poang": "2/0/0",
     "t": "<p>I en årskurs spelar 45 elever ett instrument, 38 elever utövar en lagsport och 16 elever gör båda delarna.</p><p>Hur många elever gör minst en av aktiviteterna?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>De 16 eleverna i båda grupperna räknas två gånger om vi bara adderar.</p></li><li><p>Därför</p></li><li><p>\\[45+38-16=67.\\]</p></li></ol><p class=\"facit-svar\"><strong>67 elever gör minst en av aktiviteterna.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inklusion–exklusion: dra bort dem som räknas två gånger</p><div class=\"facit-matte\">\\[45+38-16=67\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 67 elever.</p></div>",
     "id": "1.174",
     "miniräknare": false,
     "geogebra": false,
@@ -2391,7 +2391,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(|A\\cup B|=|A|+|B|-|A\\cap B|\\), eftersom snittet annars räknas två gånger.</p>",
+    "ledtrad": "<p>Hur många elever räknas två gånger om 45 och 38 adderas?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "additionsprincipen_mangder"
@@ -2406,14 +2406,14 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "bestämma okänt snitt med inklusion–exklusion",
     "poang": "0/2/0",
-    "t": "<p>I en grupp på 90 personer tillhör 50 mängden \\(A\\) och 40 mängden \\(B\\). 17 personer tillhör ingen av mängderna.</p><p>Bestäm \\(|A\\cap B|\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Först är</p><div class=\"facit-matte\">\\[|A\\cup B|=90-17=73\\].</div></div></li><li><p>Sedan används</p></li><li><p>\\[|A\\cup B|=|A|+|B|-|A\\cap B|.\\]</p></li><li><p>Alltså \\[17=50+40-73.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(|A\\cap B|=17\\).</p></div>",
+    "t": "<p>I en undersökning med 90 personer dricker 54 kaffe och 40 te på morgonen. 17 personer dricker varken kaffe eller te.</p><p>Hur många dricker både kaffe och te?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna dem som dricker kaffe eller te</p><div class=\"facit-matte\">\\[90-17=73\\]</div></li><li><p class=\"facit-rubrik\">Inklusion–exklusion: dra bort dem som räknas två gånger</p><p>Kalla antalet som dricker båda för \\(x\\).</p><div class=\"facit-matte\">\\[73=54+40-x\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><div class=\"facit-matte\">\\[x=94-73=21\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21 personer.</p></div>",
     "id": "1.360",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Inklusion–exklusion och antal i mängder",
     "svarstyp": "numeriskt",
-    "rättSvar": 17,
+    "rättSvar": 21,
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
@@ -2421,7 +2421,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Dra bort dem som inte tillhör någon mängd från hela gruppen. Då har du \\(|A\\cup B|\\), och sedan ger formeln snittet.</p>",
+    "ledtrad": "<p>Hur många dricker minst en av dryckerna? Hur hänger det ihop med dem som dricker båda?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "additionsprincipen_mangder"
@@ -2437,7 +2437,7 @@ window.BANKMATF1 = [
     "typ": "exakt en av två mängder",
     "poang": "2/0/0",
     "t": "<p>På en mässa besöker 32 personer monter A, 27 personer monter B och 11 personer båda montrarna.</p><p>Hur många besöker exakt en av montrarna?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Endast A:</p><div class=\"facit-matte\">\\[32-11=21\\].</div></div></li><li><div class=\"facit-berakning\"><p>Endast B:</p><div class=\"facit-matte\">\\[27-11=16\\].</div></div></li><li><p>Exakt en monter:</p></li><li><p>\\[21+16=37.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: 37 personer.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna dem som bara besöker en monter</p><div class=\"facit-matte\">\\[\\text{Bara A:}\\quad32-11=21\\]</div><div class=\"facit-matte\">\\[\\text{Bara B:}\\quad27-11=16\\]</div></li><li><p class=\"facit-rubrik\">Addera antalen</p><div class=\"facit-matte\">\\[21+16=37\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 37 personer.</p></div>",
     "id": "1.175",
     "miniräknare": false,
     "geogebra": false,
@@ -2452,7 +2452,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Exakt en av mängderna är unionen minus snittet. Rita gärna ett Venndiagram och fyll i snittet först.</p>",
+    "ledtrad": "<p>Vilka personer ska inte räknas med alls?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "additionsprincipen_mangder"
@@ -2468,7 +2468,7 @@ window.BANKMATF1 = [
     "typ": "ingen av två mängder",
     "poang": "2/0/0",
     "t": "<p>I en grupp på 80 personer läser 41 en morgontidning, 30 en kvällstidning och 12 läser båda.</p><p>Hur många läser ingen av tidningarna?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Först bestämmer vi hur många som läser minst en tidning:</p></li><li><p>\\[41+30-12=59.\\]</p></li><li><p>Resten läser ingen:</p></li><li><p>\\[80-59=21.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: 21 personer.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inklusion–exklusion: dra bort dem som räknas två gånger</p><p>Antalet som läser minst en av tidningarna är</p><div class=\"facit-matte\">\\[41+30-12=59\\]</div></li><li><p class=\"facit-rubrik\">Resten läser ingen av tidningarna</p><div class=\"facit-matte\">\\[80-59=21\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21 personer.</p></div>",
     "id": "1.176",
     "miniräknare": false,
     "geogebra": false,
@@ -2483,7 +2483,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm först hur många som ligger i unionen. De som ligger i ingen av mängderna är resten av grundmängden.</p>",
+    "ledtrad": "<p>Hur många läser minst en av tidningarna? Vilka blir sedan kvar?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "additionsprincipen_mangder"
@@ -2498,14 +2498,14 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "använda inklusion–exklusion för två mängder",
     "poang": "2/0/0",
-    "t": "<p>Av 65 deltagare valde 30 aktivitet A och 31 aktivitet B. 5 valde båda.</p><p>Hur många valde minst en av aktiviteterna?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Idé:</strong> De som valde båda finns med i båda delantalen och ska därför subtraheras en gång.</p></li><li><p>\\[30+31-5=56.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 56 deltagare.</p></div>",
+    "t": "<p>Av 65 gäster på ett kafé köpte 30 kaffe och 31 en bulle. 5 gäster köpte båda delarna.</p><p>Hur många gäster köpte exakt en av sakerna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna dem som bara köpte en av sakerna</p><div class=\"facit-matte\">\\[\\text{Bara kaffe:}\\quad30-5=25\\]</div><div class=\"facit-matte\">\\[\\text{Bara bulle:}\\quad31-5=26\\]</div></li><li><p class=\"facit-rubrik\">Addera antalen</p><div class=\"facit-matte\">\\[25+26=51\\]</div><p>Antalet gäster på kaféet, 65, behövs inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 51 gäster.</p></div>",
     "id": "1.365",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Inklusion–exklusion och antal i mängder",
     "svarstyp": "numeriskt",
-    "rättSvar": 56,
+    "rättSvar": 51,
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
@@ -2513,7 +2513,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(|A\\cup B|=|A|+|B|-|A\\cap B|\\), eftersom snittet annars räknas två gånger.</p>",
+    "ledtrad": "<p>Vilka gäster ska inte räknas med alls?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "additionsprincipen_mangder"
@@ -2529,7 +2529,7 @@ window.BANKMATF1 = [
     "typ": "inklusion-exklusion tre intressen",
     "poang": "0/3/0",
     "t": "<p>På en skola följer 58 elever fotboll, 46 ishockey och 35 basket. 22 följer både fotboll och ishockey, 18 fotboll och basket, 14 ishockey och basket, och 7 följer alla tre.</p><p>Hur många följer minst en av sporterna?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Använd inklusion–exklusion:</p></li><li><p>\\[58+46+35-22-18-14+7=92.\\]</p></li><li><p>De parvisa snitten dras bort eftersom de annars räknas två gånger.</p></li><li><p>De 7 som ligger i alla tre har då dragits bort en gång för mycket och läggs tillbaka.</p></li></ol><p class=\"facit-svar\"><strong>92 elever följer minst en sport.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inklusion–exklusion för tre mängder</p><div class=\"facit-matte\">\\[58+46+35=139\\]</div><p>Dra bort dem som följer två av sporterna.</p><div class=\"facit-matte\">\\[139-22-18-14=85\\]</div><p>De 7 som följer alla tre har räknats tre gånger och dragits bort tre gånger. Lägg tillbaka dem.</p><div class=\"facit-matte\">\\[85+7=92\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 92 elever.</p></div>",
     "id": "1.177",
     "miniräknare": false,
     "geogebra": false,
@@ -2543,7 +2543,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>För tre mängder: \\(|A\\cup B\\cup C|=|A|+|B|+|C|-|A\\cap B|-|A\\cap C|-|B\\cap C|+|A\\cap B\\cap C|\\).</p>",
+    "ledtrad": "<p>Vilka räknas flera gånger om de tre antalen adderas? Vad händer med dem som följer alla tre sporterna?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "additionsprincipen_mangder"
@@ -2588,14 +2588,14 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "inklusion–exklusion för tre mängder",
     "poang": "0/2/0",
-    "t": "<p>Tre grupper har storlekarna 57, 54 och 51. Parvisa snitt har storlekarna 21, 15 och 19, och 5 personer finns i alla tre.</p><p>Hur många finns i minst en grupp?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Lägg ihop gruppernas storlekar och dra bort de tre parvisa snitten. Den som ingår i alla tre grupperna har då räknats tre gånger och dragits bort tre gånger. Lägg därför tillbaka den gemensamma gruppen en gång.</p></li><li><p>\\[57+54+51-21-15-19+5=112.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 112.</p></div>",
+    "t": "<p>På ett gym tränar 57 medlemmar styrka, 54 kondition och 51 yoga. 21 tränar både styrka och kondition, 15 både styrka och yoga och 19 både kondition och yoga. 5 medlemmar tränar alla tre.</p><p>Hur många medlemmar tränar exakt en av träningsformerna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta bort dem som också tränar något annat</p><p>De 5 som tränar allt räknas i båda snitten. Dra därför bort snitten och lägg tillbaka 5.</p><div class=\"facit-matte\">\\[\\text{Bara styrka:}\\quad57-21-15+5=26\\]</div><div class=\"facit-matte\">\\[\\text{Bara kondition:}\\quad54-21-19+5=19\\]</div><div class=\"facit-matte\">\\[\\text{Bara yoga:}\\quad51-15-19+5=22\\]</div></li><li><p class=\"facit-rubrik\">Addera antalen</p><div class=\"facit-matte\">\\[26+19+22=67\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 67 medlemmar.</p></div>",
     "id": "1.368",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Inklusion–exklusion och antal i mängder",
     "svarstyp": "numeriskt",
-    "rättSvar": 112,
+    "rättSvar": 67,
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
@@ -2603,7 +2603,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>För tre mängder: \\(|A\\cup B\\cup C|=|A|+|B|+|C|-|A\\cap B|-|A\\cap C|-|B\\cap C|+|A\\cap B\\cap C|\\).</p>",
+    "ledtrad": "<p>Rita ett Venndiagram och börja med området i mitten. Vilka områden ska sedan räknas?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "additionsprincipen_mangder"
@@ -2619,7 +2619,7 @@ window.BANKMATF1 = [
     "typ": "bestäm okänt snitt",
     "poang": "0/2/0",
     "t": "<p>På en arbetsplats använder 72 personer program A och 54 personer program B. Totalt 98 personer använder minst ett av programmen.</p><p>Hur många använder båda programmen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Additionsprincipen ger</p></li><li><p>\\[|A\\cup B|=|A|+|B|-|A\\cap B|.\\]</p></li><li><p>Sätt in värdena:</p></li><li><p>\\[98=72+54-|A\\cap B|.\\]</p></li><li><p>\\[|A\\cap B|=126-98=28.\\]</p></li></ol><p class=\"facit-svar\"><strong>28 personer använder båda programmen.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inklusion–exklusion: dra bort dem som räknas två gånger</p><p>Kalla antalet som använder båda programmen för \\(x\\).</p><div class=\"facit-matte\">\\[98=72+54-x\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><div class=\"facit-matte\">\\[x=126-98=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 28 personer.</p></div>",
     "id": "1.178",
     "miniräknare": false,
     "geogebra": false,
@@ -2634,7 +2634,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(|A\\cup B|=|A|+|B|-|A\\cap B|\\), eftersom snittet annars räknas två gånger. Lös ut snittet.</p>",
+    "ledtrad": "<p>Hur många räknas två gånger om 72 och 54 adderas?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "additionsprincipen_mangder"
@@ -2649,14 +2649,14 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "bestämma trippelsnitt ur inklusion–exklusion",
     "poang": "0/3/0",
-    "t": "<p>För tre mängder gäller \\(|A|=58\\), \\(|B|=56\\), \\(|C|=44\\), \\(|A\\cap B|=22\\), \\(|A\\cap C|=16\\), \\(|B\\cap C|=20\\) och \\(|A\\cup B\\cup C|=106\\).</p><p>Bestäm \\(|A\\cap B\\cap C|\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sätt in allt i inklusion–exklusion:</p></li><li><p>\\[106=58+56+44-22-16-20+x.\\]</p></li><li><div class=\"facit-berakning\"><p>Det ger</p><div class=\"facit-matte\">\\[x=6\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6\\).</p></div>",
+    "t": "<p>Ett företag har 120 anställda. 58 är utbildade i första hjälpen, 56 i brandskydd och 44 har truckkort. 22 har både första hjälpen och brandskydd, 16 både första hjälpen och truckkort och 20 både brandskydd och truckkort. 15 anställda har ingen av utbildningarna.</p><p>Hur många anställda har alla tre utbildningarna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna dem som har minst en av utbildningarna</p><div class=\"facit-matte\">\\[120-15=105\\]</div></li><li><p class=\"facit-rubrik\">Inklusion–exklusion för tre mängder</p><div class=\"facit-matte\">\\[|A\\cup B\\cup C|=|A|+|B|+|C|\\]</div><div class=\"facit-matte\">\\[-|A\\cap B|-|A\\cap C|-|B\\cap C|+|A\\cap B\\cap C|\\]</div><p>Kalla antalet som har alla tre utbildningarna för \\(x\\).</p><div class=\"facit-matte\">\\[105=58+56+44-22-16-20+x\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><div class=\"facit-matte\">\\[105=100+x\\]</div><div class=\"facit-matte\">\\[x=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 anställda.</p></div>",
     "id": "1.369",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Inklusion–exklusion och antal i mängder",
     "svarstyp": "numeriskt",
-    "rättSvar": 6,
+    "rättSvar": 5,
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
@@ -2664,7 +2664,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>För tre mängder: \\(|A\\cup B\\cup C|=|A|+|B|+|C|-|A\\cap B|-|A\\cap C|-|B\\cap C|+|A\\cap B\\cap C|\\). Lös ut trippelsnittet.</p>",
+    "ledtrad": "<p>Hur många har minst en av utbildningarna? Hur hänger det ihop med dem som har alla tre?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "additionsprincipen_mangder"
@@ -2679,14 +2679,14 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "inklusion-exklusion i kursval",
     "poang": "2/0/0",
-    "t": "<p>På en skola läser 52 elever franska, 44 elever tyska och 18 elever båda språken.</p><p>Hur många läser minst ett av språken?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>De 18 som läser båda räknas två gånger i summan \\(52+44\\).</p></li><li><p>Därför</p></li><li><p>\\[52+44-18=78.\\]</p></li></ol><p class=\"facit-svar\"><strong>78 elever läser minst ett av språken.</strong></p></div>",
+    "t": "<p>På en skola läser 78 elever franska, tyska eller båda språken. 44 av dem läser tyska.</p><p>Hur många läser franska men inte tyska?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta bort dem som läser tyska</p><p>De 78 eleverna läser franska, tyska eller båda. De som blir kvar läser bara franska.</p><div class=\"facit-matte\">\\[78-44=34\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 34 elever.</p></div>",
     "id": "1.205",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Inklusion–exklusion och antal i mängder",
     "svarstyp": "numeriskt",
-    "rättSvar": 78,
+    "rättSvar": 34,
     "tolerans": null,
     "självrättning": true,
     "formaga": [
@@ -2694,7 +2694,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(|A\\cup B|=|A|+|B|-|A\\cap B|\\), eftersom snittet annars räknas två gånger.</p>",
+    "ledtrad": "<p>Vilka tre grupper består de 78 eleverna av? Vilka av dem läser inte tyska?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "additionsprincipen_mangder"
@@ -2710,7 +2710,7 @@ window.BANKMATF1 = [
     "typ": "bestäm snitt från total och utanför",
     "poang": "0/2/0",
     "t": "<p>I en grupp på 150 personer använder 90 tjänst A och 70 tjänst B. 25 personer använder ingen av tjänsterna.</p><p>Hur många använder båda?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Antalet som använder minst en tjänst är</p></li><li><p>\\[150-25=125.\\]</p></li><li><p>Additionsprincipen ger</p></li><li><p>\\[125=90+70-|A\\cap B|.\\]</p></li><li><p>Alltså</p></li><li><p>\\[|A\\cap B|=160-125=35.\\]</p></li></ol><p class=\"facit-svar\"><strong>35 personer använder båda tjänsterna.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna dem som använder minst en av tjänsterna</p><div class=\"facit-matte\">\\[150-25=125\\]</div></li><li><p class=\"facit-rubrik\">Inklusion–exklusion: dra bort dem som räknas två gånger</p><p>Kalla antalet som använder båda för \\(x\\).</p><div class=\"facit-matte\">\\[125=90+70-x\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><div class=\"facit-matte\">\\[x=160-125=35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35 personer.</p></div>",
     "id": "1.206",
     "miniräknare": false,
     "geogebra": false,
@@ -2724,7 +2724,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Dra bort dem som inte tillhör någon mängd från hela gruppen. Då har du \\(|A\\cup B|\\), och sedan ger formeln snittet.</p>",
+    "ledtrad": "<p>Hur många använder minst en av tjänsterna? Hur hänger det ihop med dem som använder båda?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "additionsprincipen_mangder"
@@ -2740,7 +2740,7 @@ window.BANKMATF1 = [
     "typ": "exakt en och ingen från två mängder",
     "poang": "0/3/0",
     "t": "<p>På ett evenemang provar 64 personer aktivitet A och 51 personer aktivitet B. 23 provar båda. Totalt deltar 110 personer.</p><ol type=\"a\"><li>Hur många provar exakt en av aktiviteterna?</li><li>Hur många provar ingen av aktiviteterna?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Endast A:</p><div class=\"facit-matte\">\\[64-23=41\\].</div></div></li><li><div class=\"facit-berakning\"><p>Endast B:</p><div class=\"facit-matte\">\\[51-23=28\\].</div></div></li><li><p>Exakt en:</p></li><li><p>\\[41+28=69.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 69 personer.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Minst en aktivitet:</p></li><li><p>\\[64+51-23=92.\\]</p></li><li><p>Ingen aktivitet:</p></li><li><p>\\[110-92=18.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 personer.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna dem som bara provar en aktivitet</p><div class=\"facit-matte\">\\[\\text{Bara A:}\\quad64-23=41\\]</div><div class=\"facit-matte\">\\[\\text{Bara B:}\\quad51-23=28\\]</div></li><li><p class=\"facit-rubrik\">Addera antalen</p><div class=\"facit-matte\">\\[41+28=69\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 69 personer.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inklusion–exklusion: dra bort dem som räknas två gånger</p><p>Antalet som provar minst en aktivitet är</p><div class=\"facit-matte\">\\[64+51-23=92\\]</div></li><li><p class=\"facit-rubrik\">Resten provar ingen av aktiviteterna</p><div class=\"facit-matte\">\\[110-92=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 personer.</p></div></div></div>",
     "id": "1.207",
     "miniräknare": false,
     "geogebra": false,
@@ -2771,19 +2771,19 @@ window.BANKMATF1 = [
       {
         "etikett": "a",
         "t": "<p>På ett evenemang provar 64 personer aktivitet A och 51 personer aktivitet B. 23 provar båda. Totalt deltar 110 personer.</p><div class=\"spel-en-del\">Hur många provar exakt en av aktiviteterna?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Endast A:</p><div class=\"facit-matte\">\\[64-23=41\\].</div></div></li><li><div class=\"facit-berakning\"><p>Endast B:</p><div class=\"facit-matte\">\\[51-23=28\\].</div></div></li><li><p>Alltså</p></li><li><p>\\[41+28=69.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 69 personer.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna dem som bara provar en aktivitet</p><div class=\"facit-matte\">\\[\\text{Bara A:}\\quad64-23=41\\]</div><div class=\"facit-matte\">\\[\\text{Bara B:}\\quad51-23=28\\]</div></li><li><p class=\"facit-rubrik\">Addera antalen</p><div class=\"facit-matte\">\\[41+28=69\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 69 personer.</p></div>",
         "niva": "C",
         "traningsniva": 3
       },
       {
         "etikett": "b",
         "t": "<p>På ett evenemang provar 64 personer aktivitet A och 51 personer aktivitet B. 23 provar båda. Totalt deltar 110 personer.</p><div class=\"spel-en-del\">Hur många provar ingen av aktiviteterna?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Minst en aktivitet:</p></li><li><p>\\[64+51-23=92.\\]</p></li><li><p>Av 110 deltagare provar därför</p></li><li><p>\\[110-92=18\\]</p></li><li><p>ingen av aktiviteterna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 personer.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inklusion–exklusion: dra bort dem som räknas två gånger</p><p>Antalet som provar minst en aktivitet är</p><div class=\"facit-matte\">\\[64+51-23=92\\]</div></li><li><p class=\"facit-rubrik\">Resten provar ingen av aktiviteterna</p><div class=\"facit-matte\">\\[110-92=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 personer.</p></div>",
         "niva": "C",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Exakt en av mängderna är unionen minus snittet. Rita gärna ett Venndiagram och fyll i snittet först. De som inte provar någon är de som blir kvar av 110.</p>",
+    "ledtrad": "<p>Hur många deltagare räknas två gånger om antalen för A och B adderas?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "additionsprincipen_mangder"
@@ -2800,7 +2800,7 @@ window.BANKMATF1 = [
     "typ": "inklusion–exklusion med två parametrar och möjlighetsvillkor",
     "poang": "0/0/4",
     "t": "<p>På en restaurang serveras vegetariska rätter, kötträtter och fiskrätter. En kväll hade restaurangen 275 gäster. Av dessa åt 173 kött, 169 fisk och 155 vegetariskt. Vidare åt 92 både kött och fisk, 81 både kött och vegetariskt samt 107 både fisk och vegetariskt.</p><p>Låt \\(x\\) vara antalet gäster som åt av alla tre typerna och \\(y\\) antalet gäster som inte åt någon av dem.</p><p>Vilka heltalsvärden kan \\(x\\) och \\(y\\) anta? Bestäm också sambandet mellan \\(x\\) och \\(y\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Inklusion–exklusion ger först ett samband mellan \\(x\\) och \\(y\\).</p></li><li><p>Därefter måste varje enskilt område i Venn-diagrammet innehålla ett icke-negativt antal gäster.</p></li><li><p>Antalet som åt minst en typ är</p></li><li><p>\\[173+169+155-92-81-107+x=217+x.\\]</p></li><li><p>Eftersom det totalt finns 275 gäster blir</p></li><li><p>\\[y=275-(217+x)=58-x.\\]</p></li><li><p>Nu kontrolleras delområdena.</p></li><li><p>Endast fisk ger \\(169-92-107+x=x-30\\), och endast vegetariskt ger \\(155-81-107+x=x-33\\).</p></li><li><p>Därför måste \\(x\\ge 33\\).</p></li><li><p>De parvisa snitten utan trippelsnitt ger bland annat \\(81-x\\ge0\\), alltså \\(x\\le81\\), men villkoret \\(y=58-x\\ge0\\) är starkare och ger \\(x\\le58\\).</p></li><li><p>Alltså</p></li></ol><p><strong>\\[33\\le x\\le58,\\qquad y=58-x,\\]</strong></p><ol class=\"facit-steglista\" role=\"list\"><li><p>där \\(x\\) och \\(y\\) är heltal.</p></li><li><p>Möjliga par är därför \\((33,25),(34,24),\\ldots,(58,0)\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(33\\le x\\le58\\) och \\(y=58-x\\), där \\(x\\) och \\(y\\) är heltal.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inklusion–exklusion för tre mängder</p><div class=\"facit-matte\">\\[173+169+155-92-81-107+x=217+x\\]</div></li><li><p class=\"facit-rubrik\">Uttryck \\(y\\) i \\(x\\)</p><div class=\"facit-matte\">\\[y=275-(217+x)=58-x\\]</div></li><li><p class=\"facit-rubrik\">Inget område får innehålla ett negativt antal</p><table><tbody><tr><th>Område</th><th>Antal</th><th>Villkor</th></tr><tr><td>Bara kött</td><td>\\(x\\)</td><td>\\(x\\ge0\\)</td></tr><tr><td>Bara fisk</td><td>\\(x-30\\)</td><td>\\(x\\ge30\\)</td></tr><tr><td>Bara vegetariskt</td><td>\\(x-33\\)</td><td>\\(x\\ge33\\)</td></tr><tr><td>Bara kött och fisk</td><td>\\(92-x\\)</td><td>\\(x\\le92\\)</td></tr><tr><td>Bara kött och vegetariskt</td><td>\\(81-x\\)</td><td>\\(x\\le81\\)</td></tr><tr><td>Bara fisk och vegetariskt</td><td>\\(107-x\\)</td><td>\\(x\\le107\\)</td></tr><tr><td>Ingen av rätterna</td><td>\\(58-x\\)</td><td>\\(x\\le58\\)</td></tr></tbody></table></li><li><p class=\"facit-rubrik\">Alla villkor ska gälla samtidigt</p><div class=\"facit-matte\">\\[33\\le x\\le58\\]</div><p>När \\(x\\) går från 33 till 58 går \\(y\\) från 25 till 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=58-x\\), där \\(x\\) är ett heltal och \\(33\\le x\\le58\\). Då är \\(0\\le y\\le25\\).</p></div>",
     "id": "1.472",
     "miniräknare": false,
     "geogebra": false,
@@ -2814,7 +2814,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "spel": false,
-    "ledtrad": "<p>Börja med inklusion–exklusion för tre mängder och skriv \\(y\\) i termer av \\(x\\). Undersök sedan vilka värden på \\(x\\) som gör samtliga sju Venn-regioner och området utanför icke-negativa.</p>",
+    "ledtrad": "<p>Hur många åt minst en av rätterna, uttryckt i \\(x\\)? Vilka områden i Venndiagrammet kan annars bli negativa?</p>",
     "omrTidigare": [
       "additionsprincipen_mangder"
     ],
@@ -37744,14 +37744,14 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "mängdlära – grundträning",
     "poang": "1/0/0",
-    "t": "<p>Bestäm kardinaltalet \\(|A|\\) för \\(A=\\{2,4,6,8,10\\}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Kardinaltalet är antalet olika element i mängden.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Mängden innehåller fem olika element: 2, 4, 6, 8 och 10.</p></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Räkna elementen en gång var.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></div></div>",
+    "t": "<p>\\(A\\) är mängden av alla bokstäver som finns i ordet ANANAS.</p><p>Bestäm kardinaltalet \\(|A|\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv mängden på listform</p><p>Varje element skrivs bara en gång.</p><div class=\"facit-matte\">\\[A=\\{\\text{A, N, S}\\}\\]</div></li><li><p class=\"facit-rubrik\">Kardinaltalet är antalet element</p><div class=\"facit-matte\">\\[|A|=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div>",
     "id": "1.563",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Inklusion–exklusion och antal i mängder",
     "svarstyp": "numeriskt",
-    "rättSvar": 5,
+    "rättSvar": 3,
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
@@ -37760,7 +37760,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Kardinaltalet är antalet element i mängden.</p>",
+    "ledtrad": "<p>Räknas en bokstav som förekommer flera gånger mer än en gång i en mängd?</p>",
     "omrTidigare": [
       "mangder_venn"
     ],
@@ -38497,7 +38497,7 @@ window.BANKMATF1 = [
     "typ": "mängdlära – grundträning",
     "poang": "1/0/0",
     "t": "<p>Låt \\(A=\\{n\\in\\mathbb Z\\mid -1\\le n\\le 3\\}\\). Bestäm \\(|A|\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Räkna först upp heltalen som uppfyller villkoret.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[A=\\{-1,0,1,2,3\\}\\].</div></li><li><div class=\"facit-berakning\"><p>Därför är</p><div class=\"facit-matte\">\\[|A|=5\\].</div></div></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Båda ändpunkterna är med eftersom olikheterna är \\(\\le\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna upp heltalen</p><p>Båda gränserna ingår.</p><div class=\"facit-matte\">\\[A=\\{-1, 0, 1, 2, 3\\}\\]</div></li><li><p class=\"facit-rubrik\">Kardinaltalet är antalet element</p><div class=\"facit-matte\">\\[|A|=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
     "id": "1.573",
     "miniräknare": false,
     "geogebra": false,
@@ -38512,7 +38512,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Lista heltalen från −1 till 3 och räkna dem.</p>",
+    "ledtrad": "<p>Vilka heltal uppfyller villkoret? Hör gränserna till mängden?</p>",
     "omrTidigare": [
       "mangder_venn"
     ],
