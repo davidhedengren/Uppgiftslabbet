@@ -2875,4 +2875,26 @@ Området `logaritmlagar` är klart: 85 uppgifter, varav 56 omskrivna. Ett områd
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `exponentialekvationer`.
+Nästa: `exponentialekvationer`, se nedan.
+
+## `exponentialekvationer`, första delen: 2.14–2.279
+
+Området har 67 uppgifter. Bara 4 av dem var redan i ordning. Den första delen omfattar 15 uppgifter (`tools/bygg-fas5-ma2-exponentialekvationer-a-2026-12-22.py`).
+
+Före ändringen:
+- Facit var korta stycken med en NLös-rad, eller en ⇒-kedja under en allmän rubrik.
+- Ledtrådarna i 2.221 och 2.223 föreslog digitala verktyg, fast uppgifterna bara tillåter miniräknare.
+
+Efter ändringen:
+- Varje facit isolerar potensen och logaritmerar sedan. Rubriken visar \(\lg a^x=x\lg a\).
+- Där GeoGebra är tillåtet står NLös som ett sista steg.
+- Uppgifterna på nivå 1 skriver båda leden som potenser med samma bas.
+- 2.95 och 2.15 prövar heltalen eller tiderna på var sin sida om lösningen.
+- I 2.77 och 2.117 är ”Endast svar krävs” borttaget ur uppgiftstexten.
+- I 2.261 är ”Avrunda först nu …” borttaget ur delfacit.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Hela Ma2-sviten är oförändrad. Validatorn har en varning mindre (168 → 167).
+
+Nästa: `exponentialekvationer` 2.378–2.665.

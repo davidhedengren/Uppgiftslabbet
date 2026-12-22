@@ -1857,3 +1857,18 @@ test('logaritmlagar (2.1302–2.1325) och hela området: en räkning per rad, la
     assert.doesNotMatch(s, /\\Rightarrow|\\Leftrightarrow|\\iff|aligned|gathered|\\q?quad|[Aa]lltså|[Uu]ngefär|[Dd]essutom/, q.id);
   }
 });
+
+test('exponentialekvationer (2.14–2.279): potensen isoleras och logaritmeras, inga svarsinstruktioner i texten', () => {
+  for (const x of ['2.14', '2.15', '2.55', '2.56', '2.77', '2.95', '2.117', '2.196', '2.221', '2.222', '2.223', '2.229', '2.249',
+    '2.261', '2.279']) {
+    const q = id(x);
+    const s = q.s + (q.spelDelar || []).map((d) => d.s || '').join('');
+    assert.equal(q.omr, 'exponentialekvationer', x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(s, /\\Rightarrow|\\iff|\\q?quad|aligned|[Aa]lltså|[Uu]ngefär|Avrunda/, x);
+  }
+  for (const x of ['2.77', '2.117']) assert.doesNotMatch(id(x).t, /Endast svar/, x);
+  for (const x of ['2.221', '2.223']) assert.doesNotMatch(id(x).ledtrad, /digital/, x);
+  for (const x of ['2.56', '2.221', '2.223', '2.229']) assert.doesNotMatch(id(x).s, /GeoGebra/, x);
+});
