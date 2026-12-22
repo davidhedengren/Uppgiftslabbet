@@ -2254,3 +2254,15 @@ test('pythagoras (3.04–3.145): sambandet i rubriken, figurer med den sökta si
   assert.match(id('3.145').spelDelar[0].s, /h=6/);
   assert.doesNotMatch(id('3.145').spelDelar[0].s, /48/);
 });
+
+test('pythagoras (3.187–3.353): roten utskriven i rubriken och figurer där de saknades', () => {
+  const ids = ['3.187', '3.193', '3.199', '3.200', '3.240', '3.241', '3.242', '3.243', '3.302', '3.310', '3.333', '3.353'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\q?quad|aligned|facit-rubrik">(Dra roten ur|Lös ut x²|Pythagoras sats)</, x);
+  }
+  for (const x of ['3.193', '3.199', '3.241', '3.242', '3.243', '3.302']) assert.match(id(x).s, /<svg/, x);
+  assert.match(id('3.187').s, /Sätt in p och q/);
+});

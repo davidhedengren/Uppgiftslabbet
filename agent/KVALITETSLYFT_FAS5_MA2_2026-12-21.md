@@ -3397,4 +3397,19 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och `granska-svg` ger 0 ERROR.
 
-Nästa: `pythagoras` 3.187–3.353.
+Nästa: `pythagoras` 3.187–3.353, se nedan.
+
+## `pythagoras`, andra delen: 3.187–3.353
+
+Den här delen omfattar 12 uppgifter (`tools/bygg-fas5-ma2-pythagoras-b-2026-12-22.py`).
+
+- Pythagoras sats står i rubriken med uppgiftens tal. Rubriken ”Dra roten ur” har fått roten utskriven, till exempel ”Dra roten ur: \(x=\sqrt{5{,}76}\)”.
+- 3.193 och 3.243 (kvadratens diagonal) förenklar roten steg för steg.
+- Sex uppgifter utan figur får `fig_rattri` eller `fig_rekt_diag` i facit.
+- 3.187 behåller pq-formeln med stegen ”Pq-formeln” och ”Sätt in p och q”, utan aligned.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och `granska-svg` ger 0 ERROR och inga varningar i de nya figurerna.
+
+Nästa: `pythagoras` 3.455–3.503.
