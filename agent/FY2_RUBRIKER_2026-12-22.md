@@ -34,6 +34,8 @@ Kvalitetslyftet fas 5, påbörjat 2026-12-22 (Claude Code). 1 471 av 1 928 facit
 | Induktion i ledare (`induktion_ledare`) | 40 | 2026-12-22 |
 | Växelström (`vaxelstrom`) | 36 | 2026-12-22 |
 | Växelström, spole och kondensator (`vaxelstrom_spole_kondensator`) | 27 | 2026-12-22 |
+| Spolar (`spolar`) | 70 | 2026-12-22 |
+| Elektromagnetiska vågor (`em_vagor`) | 28 | 2026-12-22 |
 
 ## Ronder
 
@@ -116,6 +118,14 @@ Kvalitetslyftet fas 5, påbörjat 2026-12-22 (Claude Code). 1 471 av 1 928 facit
 - 3.24, 3.79 och 3.20 hade ledtrådar som slutade mitt i en mening eller handlade om något annat. De är omskrivna.
 - 3.32 hade en ledtråd om sinusuttryck, trots att uppgiften handlar om en vattenkokare.
 
+### Rond 11, 2026-12-22
+
+- 3.34, 3.301, 3.304, 4.61 och 4.334 hade samma tal som ett annat kort i området och har fått nya.
+- 3.387: mätvärdet 28 mT står nu i den gemensamma inledningen. Tidigare avslöjade delarna c och d svaret i b.
+- 3.209, 3.210, 3.213 och 3.214 bad om en motivering, men svaret är ett ord. Den meningen är borttagen.
+- Högerhandsregeln beskrivs likadant på alla 32 kort där man ser spolen eller slingan framifrån.
+- Hälften av ledtrådarna i spolområdet var samma långa text om höger hand, även på räknekorten. De frågar nu efter rätt samband.
+
 ## Kvar att göra
 
-- 529 facit utan rubriker.
+- 431 facit utan rubriker.

@@ -613,3 +613,5 @@ Bilderna visar dagens vy bredvid förslaget. Lokala tester av Uppgiftslabbet e86
 2026-12-22, Claude. Fas 5, [Fy2, rubriker och formler i facit](FY2_RUBRIKER_2026-12-22.md), rond 9. 85 facit om induktion. Ett kort rättade fel och ett har fått nya tal. 592 facit i Fy2 återstår.
 
 2026-12-22, Claude. Fas 5, [Fy2, rubriker och formler i facit](FY2_RUBRIKER_2026-12-22.md), rond 10. 63 facit om växelström. Tre kort har fått nya tal. 529 facit i Fy2 återstår.
+
+2026-12-22, Claude. Fas 5, [Fy2, rubriker och formler i facit](FY2_RUBRIKER_2026-12-22.md), rond 11. 98 facit om spolar och elektromagnetiska vågor. Fem kort har fått nya tal. 431 facit i Fy2 återstår.
