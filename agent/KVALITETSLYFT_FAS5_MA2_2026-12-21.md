@@ -2411,4 +2411,20 @@ Uppgiftstexterna och svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `potensekvationer` 2.601–2.1261.
+Nästa: `potensekvationer` 2.601–2.1261, se nedan.
+
+## `potensekvationer`, andra delen: 2.601–2.1158
+
+Den här delen omfattar 10 uppgifter (`tools/bygg-fas5-ma2-potensekvationer-b-2026-12-22.py`).
+
+Vad som ändrades:
+- Rubrikerna skriver nu ut roten vid udda och jämn exponent i stället för stycken, ⇒ och ⇔. Svarsraderna säger ”Cirka” i stället för ”Ungefär”.
+- 2.656 hade tre ”Svar:”-rader mitt i lösningen. Nu har den tre fallsteg: basen 1, exponenten 0 och basen −1.
+- 2.652 löses med \(u=x^{1/3}\) och pq-formeln i stället för faktorisering.
+- I 2.625 står volymsambandet nu i a). Den sammanlagda ytan står i b), som testet ma2-svarsrader kräver.
+
+Uppgiftstexterna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `potensekvationer` 2.1251–2.1837.

@@ -1539,3 +1539,14 @@ test('potensekvationer (2.197–2.382): metoden i rubriken och en räkning per r
   }
   assert.match(id('2.233').s, /Här är \\\(p=-a\\\) och \\\(q=4\\\)/);
 });
+
+test('potensekvationer (2.601–2.1158): roten vid udda och jämn exponent, fallen i 2.656 och pq i 2.652', () => {
+  for (const x of ['2.601', '2.625', '2.652', '2.656', '2.695', '2.700', '2.1155', '2.1156', '2.1157', '2.1158']) {
+    const q = id(x);
+    assert.equal(q.omr, 'potensekvationer', x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\iff|aligned|\\q?quad|[Aa]lltså|[Uu]ngefär|\(u-2\)\(u-3\)/, x);
+  }
+  assert.equal((id('2.656').s.match(/Svar:/g) || []).length, 1);
+  assert.match(id('2.652').s, /Här är \\\(p=-5\\\) och \\\(q=6\\\)/);
+});
