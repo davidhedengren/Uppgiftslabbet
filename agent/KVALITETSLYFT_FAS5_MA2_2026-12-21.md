@@ -2701,4 +2701,23 @@ Uppgiftstexterna och svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `jamfora_exponential_potens` 2.1619–2.1645.
+Nästa: `jamfora_exponential_potens` 2.1619–2.1645, se nedan.
+
+## `jamfora_exponential_potens`, sista delen: 2.1619–2.1645
+
+Den här delen omfattar 16 uppgifter från påfyllnaden 2026-12 (`tools/bygg-fas5-ma2-jamfora-exp-pot-d-2026-12-22.py`).
+
+Före ändringen hade de allmänna rubriker (”Slutsats”, ”Tolka”, ”Svar”, ”Läs av i figuren”, ”Differensen”), aligned-block, ⇒ och \quad.
+
+Nu gäller:
+- En räkning per rad.
+- Rubrikerna säger vad steget visar, till exempel ”Konto B har olika kvoter: inte exponentiell” och ”\(n=25\) uppfyller olikheten, \(n=26\) gör det inte”.
+- Tabellerna i facit för 2.1635, 2.1636, 2.1641 och 2.1645 var för breda på mobil, så att sista kolumnen klipptes. Det var ett fel från påfyllnaden. De står nu lodrätt med tre kolumner och samma värden, som är omräknade.
+
+Uppgiftstexterna, ledtrådarna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Området är klart: 51 av 73 uppgifter är omskrivna. Ett områdestest kräver en rubrik med matematik i alla 73 och förbjuder ⇒, ⇔, aligned, gathered, \quad, ”alltså”, ”ungefär” och ”dessutom”.
+
+Nästa: `logaritmbegreppet`.

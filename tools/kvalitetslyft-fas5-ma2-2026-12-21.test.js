@@ -1737,3 +1737,20 @@ test('jamfora_exponential_potens (2.1183–2.1193): kännetecknet i rubriken med
   }
   assert.match(id('2.1188').s, /1\{,\}9\\cdot10\^8/);
 });
+
+test('jamfora_exponential_potens (2.1619–2.1645) och hela området: lodräta tabeller, inga allmänna rubriker', () => {
+  for (const x of ['2.1619', '2.1623', '2.1630', '2.1632', '2.1633', '2.1634', '2.1635', '2.1636', '2.1637', '2.1638', '2.1639',
+    '2.1640', '2.1641', '2.1642', '2.1643', '2.1645'])
+    assert.doesNotMatch(id(x).s, />(Slutsats|Tolka|Svar|Differensen|Läs av i figuren|Kontroll[^<]*)</, x);
+  for (const x of ['2.1635', '2.1636', '2.1641', '2.1645']) {
+    const rad = id(x).s.match(/<thead><tr>[\s\S]*?<\/tr>/)[0];
+    assert.equal((rad.match(/<th /g) || []).length, 3, x);
+  }
+  const omr = bank.filter((q) => q.omr === 'jamfora_exponential_potens');
+  assert.equal(omr.length, 73);
+  for (const q of omr) {
+    const s = q.s + (q.spelDelar || []).map((d) => d.s || '').join('');
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, q.id);
+    assert.doesNotMatch(s, /\\Rightarrow|\\Leftrightarrow|\\iff|aligned|gathered|\\q?quad|[Aa]lltså|[Uu]ngefär|[Dd]essutom/, q.id);
+  }
+});
