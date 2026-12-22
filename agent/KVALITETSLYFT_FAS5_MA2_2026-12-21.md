@@ -3268,4 +3268,19 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `yttervinkelsatsen` 3.490–3.562.
+Nästa: `yttervinkelsatsen` 3.490–3.562, se nedan.
+
+## `yttervinkelsatsen`, fjärde delen: 3.490–3.562
+
+Den här delen omfattar 12 uppgifter (`tools/bygg-fas5-ma2-yttervinkelsatsen-d-2026-12-22.py`).
+
+- Stegfacit med satsen i rubriken, och 3.491 räknas en rad i taget.
+- 3.490 (stjärnan) får en facitfigur. Triangeln \(APQ\) är skuggad, vinkeln vid \(P\) och spetsarna \(B\) och \(D\) är orange och vinkeln vid \(Q\) och spetsarna \(C\) och \(E\) gröna. Då syns vilka trianglar yttervinkelsatsen används i.
+- 3.556 och 3.560 får en facitfigur med hjälplinjen från \(A\) genom \(D\) till \(E\). Där delas \(\angle BDC\) i \(u\) och \(w\), och de givna vinklarna \(\angle ABD\) och \(\angle ACD\) är markerade som i uppgiftens figur.
+- I 3.562 är yttervinkelsatsen huvudvägen, och vinkelsumman står som prövning.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och `granska-svg` ger 0 ERROR. De nya figurerna får samma heuristiska varningar som uppgiftens egna figurer (vinkelbågar i trånga hörn). De är granskade visuellt.
+
+Nästa: `yttervinkelsatsen` 3.2053–3.2165.

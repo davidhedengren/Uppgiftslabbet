@@ -2144,3 +2144,14 @@ test('yttervinkelsatsen (3.383–3.392): egna ledtrådar i stället för mallen,
   }
   assert.match(id('3.389').s, /angle B=90\^\\circ\\\): triangeln är rätvinklig/);
 });
+
+test('yttervinkelsatsen (3.490–3.562): stegfacit, figurer med hjälplinje och stjärnans trianglar', () => {
+  for (const x of ['3.490', '3.491', '3.499', '3.509', '3.555', '3.556', '3.557', '3.558', '3.559', '3.560', '3.561', '3.562']) {
+    const q = id(x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\q?quad|[Aa]lltså|Kontroll/, x);
+  }
+  for (const x of ['3.490', '3.556', '3.560']) assert.match(id(x).s, /<svg/, x);
+  assert.match(id('3.556').s, /hjälplinjen från \\\(A\\\) genom \\\(D\\\)/i);
+});
