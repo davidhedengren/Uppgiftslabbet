@@ -21,6 +21,23 @@ FACIT = {
 NYA = {
 }
 TEXT = {
+    # Binomialsatsen och mängdlära: samma uppgift på två kort
+    '1.547': [('Utveckla \\((2x-1)^3\\).', 'Utveckla \\((2x-5)^3\\).')],
+    '1.566': [('Hur många delmängder har mängden \\(\\{a,b,c,d\\}\\)? Räkna även med den tomma mängden och hela mängden.',
+               'Hur många delmängder till \\(\\{a,b,c,d\\}\\) har minst ett element?')],
+    '1.567': [('Hur många delmängder har mängden \\(\\{a,b,c,d,e\\}\\)? Räkna även med den tomma mängden och hela mängden.',
+               'En mängd har 64 delmängder, när den tomma mängden och hela mängden räknas med. Hur många element har mängden?')],
+    '1.569': [('\\(A=\\{1,3,5\\}\\) och \\(B=\\{2,3,4\\}\\)', '\\(A=\\{2,4,6\\}\\) och \\(B=\\{1,2,3,4\\}\\)')],
+    '1.571': [('\\(A=\\{2,4,6\\}\\)', '\\(A=\\{2,3,5\\}\\)')],
+    '1.574': [('\\(A=\\{2,4,6\\}\\)', '\\(A=\\{2,4,7\\}\\)')],
+    # Oklara gränser och svarsformer i frågan
+    '1.111': [('alla jämna heltal mellan 2 och 20 med mängdbyggare', 'alla jämna heltal från 2 till och med 20 med mängdbyggare')],
+    '1.15': [('Svara sant eller falskt.', 'Är påståendet sant eller falskt?'),
+             ('<p>a) Är talet \\(2\\) ett element i \\(A\\)?</p><p>b) Är mängden \\(\\{2\\}\\) ett element i \\(A\\)?</p>',
+              '<ol type="a"><li>Talet \\(2\\) är ett element i \\(A\\).</li><li>Mängden \\(\\{2\\}\\) är ett element i \\(A\\).</li></ol>'),
+             ('Är talet \\(2\\) ett element i \\(A\\)?', 'Talet \\(2\\) är ett element i \\(A\\).'),
+             ('Är mängden \\(\\{2\\}\\) ett element i \\(A\\)?', 'Mängden \\(\\{2\\}\\) är ett element i \\(A\\).')],
+    '1.790': [(' Svara med bokstäverna.', '')],
     # Permutationer och kombinationer: samma uppgift på två kort
     '1.74': [('Tio personer ska', 'Nio personer ska')],
     '1.196': [('Fem elever och tre lärare', 'Fyra elever och tre lärare')],

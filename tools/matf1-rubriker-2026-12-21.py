@@ -16,6 +16,13 @@ ma3.KURS, ma3.NYCKEL = 'matf1', 'matf1'
 
 # id: (gammalt, nytt) i andra fält än texterna
 VARDEN = {
+    '1.547': [('"rättSvar": "8*x^3 - 12*x^2 + 6*x - 1"', '"rättSvar": "8*x^3 - 60*x^2 + 150*x - 125"')],
+    '1.566': [('"rättSvar": 16,', '"rättSvar": 15,')],
+    '1.567': [('"rättSvar": 32,', '"rättSvar": 6,')],
+    '1.569': [('"rättSvar": "{1,2,3,4,5}"', '"rättSvar": "{1,2,3,4,6}"')],
+    '1.571': [('"rättSvar": "{1,3,5}"', '"rättSvar": "{1,4,6}"')],
+    '1.574': [('"rättSvar": "ja"', '"rättSvar": "nej"')],
+    '1.790': [('"id": "1.790"', '"kgInstruktion": "Svara med mängdernas bokstäver.",\n    "id": "1.790"')],
     '1.74': [('"rättSvar": 2903040', '"rättSvar": 282240')],
     '1.196': [('"rättSvar": 14400,', '"rättSvar": 1440,')],
     '1.590': [('"rättSvar": 24', '"rättSvar": 60')],

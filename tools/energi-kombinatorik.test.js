@@ -77,7 +77,7 @@ test('Förenklade binomialfacit ger samma värde som ursprungsuttrycken', () => 
   for (const [id, a, b, n] of [
     ['1.533', 1, 1, 2], ['1.534', 1, 2, 2], ['1.535', 1, 1, 3],
     ['1.538', 2, 1, 3], ['1.540', 3, -1, 3], ['1.543', 2, 1, 4],
-    ['1.545', 2, -1, 3], ['1.547', 2, -1, 3]
+    ['1.545', 2, -1, 3], ['1.547', 2, -5, 3]
   ]) {
     const expression = mat.get(id).rättSvar.replace(/\^/g, '**');
     assert.match(expression, /^[0-9x\s+*.-]+$/);

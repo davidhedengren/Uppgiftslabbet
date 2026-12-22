@@ -546,3 +546,5 @@ Bilderna visar dagens vy bredvid förslaget. Lokala tester av Uppgiftslabbet e86
 2026-12-22, Claude. Fas 5, [Matf1, rubriker och formler i facit](MATF1_RUBRIKER_2026-12-21.md), rond 3. 91 facit i multiplikationsprincipen och lådprincipen. 8 dubbletter har nya tal eller sammanhang och två svårlästa uppgifter är omskrivna. 940 facit i Matf1 återstår.
 
 2026-12-22, Claude. Fas 5, [Matf1, rubriker och formler i facit](MATF1_RUBRIKER_2026-12-21.md), rond 4. 127 facit i permutationer och kombinationer. 16 dubbletter har nya tal eller sammanhang. 813 facit i Matf1 återstår.
+
+2026-12-22, Claude. Fas 5, [Matf1, rubriker och formler i facit](MATF1_RUBRIKER_2026-12-21.md), rond 5. 114 facit i binomialsatsen och mängdläran. 6 dubbletter har nya tal eller en ny fråga. 699 facit i Matf1 återstår.

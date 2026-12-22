@@ -18,6 +18,9 @@ Från början saknade 1 185 av 1 784 facit rubriker.
 | Lådprincipen (`ladprincipen`) | 41 | 2026-12-22 |
 | Permutationer (`permutationer`) | 57 | 2026-12-22 |
 | Kombinationer (`kombinationer`) | 70 | 2026-12-22 |
+| Binomialsatsen (`binomialsatsen`) | 71 | 2026-12-22 |
+| Mängder, grunder (`mangdlara_grund`) | 21 | 2026-12-22 |
+| Mängdoperatorer (`mangdoperatorer`) | 22 | 2026-12-22 |
 
 ### Rond 1, 2026-12-22
 
@@ -49,6 +52,14 @@ Från början saknade 1 185 av 1 784 facit rubriker.
 - 1.91 och 1.217 har fallen i en tabell i stället för i en lång summa.
 - Svarens enhet stämmer med frågan. ”ord” och ”sätt” stod på kort som frågar efter koder och rader.
 
+### Rond 5, 2026-12-22
+
+- Dubbletter med nya tal eller ny fråga: 1.547 (samma som 1.545), 1.566 (delmängder med minst ett element), 1.567 (från 64 delmängder till antalet element), 1.569, 1.571 och 1.574, där svaret nu är nej.
+- 1.111 sa ”mellan 2 och 20” fast båda talen ska vara med. Nu står det ”från 2 till och med 20”.
+- 1.15 har påståenden i en vanlig a–b-lista. Svarsformen i 1.790 är flyttad till instruktionen.
+- Binomialfacit har alltid samma gång: allmän term, rätt exponent, koefficient. Fullständiga utvecklingar utgår från raden i Pascals triangel.
+- Två tester uppdaterade för de nya talen: energi-kombinatorik och felrapporter-2026-10-10.
+
 ## Kvar att göra
 
-- 813 facit utan rubriker.
+- 699 facit utan rubriker.

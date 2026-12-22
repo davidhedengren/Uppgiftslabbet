@@ -1,0 +1,244 @@
+## 1.04
+? Vad betyder \(\cap\) och vad betyder \(\cup\)?
+a)
+# Snittet: element som finns i båda mängderna
+Bara 1 saknas i \(B\).
+= \(\{3, 4, 5, 6, 8\}\).
+b)
+# Unionen: element som finns i minst en av mängderna
+Skriv varje element en gång.
+= \(\{1, 3, 4, 5, 6, 7, 8, 9\}\).
+## 1.06
+? Vad händer när en mängd förenas med den tomma mängden? Och när man tar snittet med den?
+a)
+# Unionen: element som finns i minst en av mängderna
+Alla element i \(B\) finns redan i \(A\).
+= \(\{1, 2, 3, 4, 5, 6, 7\}\).
+b)
+# Snittet: element som finns i båda mängderna
+\(C\) har inga element, så det finns inga gemensamma element.
+= \(\varnothing\).
+c)
+# Unionen: element som finns i minst en av mängderna
+\(C\) har inga element, så unionen är \(A\).
+= \(\{1, 2, 3, 4, 5, 6, 7\}\).
+d)
+# Börja med parentesen
+$ A\cup C=A
+# Snittet: element som finns i båda mängderna
+Alla element i \(B\) finns i \(A\).
+$ B\cap A=B
+= \(\{1, 3, 5, 7\}\).
+## 1.08
+? Vilka tal finns i grundmängden? Stryk sedan de tal som hör till mängden.
+a)
+# Snittet: element som finns i båda mängderna
+Bara 0 finns i både \(A\) och \(M\).
+= \(\{0\}\).
+b)
+# Komplementet: element i grundmängden som inte finns i mängden
+Stryk 0, 3, 7, 11 och 14 ur \(G\).
+= \(\{1, 2, 4, 5, 6, 8, 9, 10, 12, 13, 15, \ldots, 20\}\).
+c)
+# Komplementet: element i grundmängden som inte finns i mängden
+Stryk 0, 1, 5, 8, 13 och 20 ur \(G\).
+$ A^c=\{2, 3, 4, 6, 7, 9, 10, 11, 12, 14, \ldots, 19\}
+# Unionen: element som finns i minst en av mängderna
+Av elementen i \(M\) är det bara 0 som inte redan finns i \(A^c\).
+= \(\{0, 2, 3, 4, 6, 7, 9, 10, 11, 12, 14, \ldots, 19\}\).
+d)
+# Differensen: ta bort elementen som finns i den andra mängden
+Ta bort 0 ur \(M\), eftersom 0 finns i \(A\).
+= \(\{3, 7, 11, 14\}\).
+## 1.10
+? Vilka tal finns i minst en av mängderna? Vilka av dem finns i båda?
+# Unionen: element som finns i minst en av mängderna
+$ A\cup B=\{2, 3, 4, 5, 6, 7, 8, 10\}
+# Snittet: element som finns i båda mängderna
+$ A\cap B=\{2, 4, 6\}
+# Ta bort snittet från unionen
+$ C=\{3, 5, 7, 8, 10\}
+= \(C=\{3, 5, 7, 8, 10\}\).
+## 1.316
+? Vad betyder det med ord att \(x\) tillhör vänsterledet? Gäller samma villkor för högerledet?
+# Välj ett godtyckligt element \(x\) i vänsterledet
+$ x\in A\text{ och }x\notin B\cup C
+Att \(x\) inte ligger i \(B\cup C\) betyder att \(x\) varken ligger i \(B\) eller i \(C\).
+$ x\in A\text{ och }x\notin B\text{ och }x\notin C
+# Välj ett godtyckligt element \(x\) i högerledet
+Då ligger \(x\) i både \(A\setminus B\) och \(A\setminus C\).
+$ (x\in A\text{ och }x\notin B)\text{ och }(x\in A\text{ och }x\notin C)
+Villkoret \(x\in A\) behöver bara skrivas en gång.
+$ x\in A\text{ och }x\notin B\text{ och }x\notin C
+# Jämför villkoren
+Villkoren är desamma. Varje element i det ena ledet finns alltså i det andra.
+= Båda leden ger villkoret \(x\in A\), \(x\notin B\) och \(x\notin C\). Mängderna är därför lika.
+## 1.113
+? Vad betyder \(\cup\) och vad betyder \(\cap\)?
+a)
+# Unionen: element som finns i minst en av mängderna
+Talen 3 och 5 finns i båda, men skrivs en gång.
+= \(\{1, 3, 4, 5, 6, 7, 9\}\).
+b)
+# Snittet: element som finns i båda mängderna
+= \(\{3, 5\}\).
+## 1.114
+? Vilka element i \(U\) finns inte i \(A\)?
+a)
+# Differensen: ta bort elementen som finns i den andra mängden
+Ta bort 2, 4, 6 och 8 ur \(U\).
+= \(\{1, 3, 5, 7\}\).
+b)
+# Komplementet: element i grundmängden som inte finns i mängden
+Komplementet \(A^c\) är samma mängd som \(U\setminus A\). Ta bort 2, 4, 6 och 8 ur \(U\).
+= \(\{1, 3, 5, 7\}\).
+## 1.146
+? Vilka tal finns i minst en av mängderna? Vilka av dem finns i båda?
+# Unionen: element som finns i minst en av mängderna
+$ A\cup B=\{1, 2, 3, 4, 5, 6\}
+# Snittet: element som finns i båda mängderna
+$ A\cap B=\{3, 4\}
+# Ta bort snittet från unionen
+Kvar är elementen som finns i exakt en av mängderna.
+$ \{1, 2, 5, 6\}
+= \(\{1, 2, 5, 6\}\).
+## 1.331
+? Vad betyder det med ord att \(x\) tillhör vänsterledet? Och högerledet?
+# Tolka vänsterledet
+Antingen ligger \(x\) i \(A\) men inte i \(B\), eller i \(B\) men inte i \(A\).
+$ x\in A\text{ och }x\notin B\qquad\text{eller}\qquad x\in B\text{ och }x\notin A
+Elementet \(x\) ligger alltså i exakt en av mängderna.
+# Tolka högerledet
+Eftersom \(x\in A\cup B\) ligger \(x\) i minst en av mängderna. Eftersom \(x\notin A\cap B\) ligger \(x\) inte i båda.
+Elementet \(x\) ligger alltså i exakt en av mängderna.
+# Jämför villkoren
+Villkoren är desamma. Varje element i det ena ledet finns alltså i det andra.
+= Båda leden består av de element som ligger i exakt en av mängderna \(A\) och \(B\). Mängderna är därför lika.
+## 1.479
+? Vilka tal finns i minst en av mängderna?
+# Unionen: element som finns i minst en av mängderna
+Talet 3 finns i båda, men skrivs en gång.
+= \(\{1, 2, 3, 4, 5\}\).
+## 1.568
+? Vilka tal finns i båda mängderna?
+# Snittet: element som finns i båda mängderna
+2 och 4 finns i både \(A\) och \(B\). Talet 6 finns bara i \(B\).
+= \(\{2, 4\}\).
+## 1.569
+? Vilka tal finns i minst en av mängderna?
+# Unionen: element som finns i minst en av mängderna
+2 och 4 finns i båda, men skrivs en gång.
+= \(\{1, 2, 3, 4, 6\}\).
+## 1.570
+? Vilka element i \(A\) finns också i \(B\)?
+# Differensen: ta bort elementen som finns i den andra mängden
+Ta bort 2 och 5 ur \(A\). Talet 7 påverkar inte, eftersom det inte finns i \(A\).
+= \(\{1, 3, 4\}\).
+## 1.571
+? Vilka element i grundmängden finns inte i \(A\)?
+# Komplementet: element i grundmängden som inte finns i mängden
+Ta bort 2, 3 och 5 ur \(U\).
+= \(\{1, 4, 6\}\).
+## 1.615
+? Hur många element räknas två gånger när antalen adderas? Vilka element ska inte vara med?
+# Beräkna antalet element i snittet
+$ |A\cap B|=|A|+|B|-|A\cup B|
+$ |A\cap B|=30+25-45=10
+# Ta bort snittet från unionen
+Kvar är elementen som finns i exakt en av mängderna.
+$ 45-10=35
+= 35 element.
+## 1.785
+? Vad betyder \(\cup\), \(\cap\) och \(\setminus\)?
+a)
+# Unionen: element som finns i minst en av mängderna
+2 och 11 finns i båda, men skrivs en gång.
+= \(\{1, 2, 3, 5, 7, 11, 13, 18\}\).
+b)
+# Snittet: element som finns i båda mängderna
+= \(\{2, 11\}\).
+c)
+# Differensen: ta bort elementen som finns i den andra mängden
+Ta bort 2 och 11 ur \(A\).
+= \(\{3, 5, 7, 13\}\).
+## 1.786
+? Är \(B\setminus A\) samma sak som \(A\setminus B\)?
+a)
+# Snittet: element som finns i båda mängderna
+Bara 3 finns i båda.
+= \(\{3\}\).
+b)
+# Differensen: ta bort elementen som finns i den andra mängden
+Ta bort 3 ur \(B\).
+= \(\{0, 6\}\).
+## 1.787
+? Finns alla element i den ena mängden också i den andra?
+a)
+# Snittet: element som finns i båda mängderna
+Alla element i \(A\) finns i \(B\).
+= \(\{a, b, c, d, e\}\).
+b)
+# Differensen: ta bort elementen som finns i den andra mängden
+Alla element i \(A\) finns i \(B\), så inget är kvar.
+= \(\varnothing\).
+c)
+# Differensen: ta bort elementen som finns i den andra mängden
+Ta bort a, b, c, d och e ur \(B\).
+= \(\{f, g, h\}\).
+## 1.788
+? Vad betyder \(\cup\) och vad betyder \(\setminus\)?
+a)
+# Unionen: element som finns i minst en av mängderna
+4 och 6 finns i båda, men skrivs en gång.
+= \(\{1, 3, 4, 5, 6, 7, 8, 9\}\).
+b)
+# Differensen: ta bort elementen som finns i den andra mängden
+Bara 4 finns i både \(A\) och \(C\). Ta bort 4 ur \(A\).
+= \(\{1, 3, 6, 7, 9\}\).
+c)
+# Differensen: ta bort elementen som finns i den andra mängden
+Alla element i \(C\) finns i \(B\), så inget är kvar.
+= \(\varnothing\).
+## 1.789
+? Vilka element i grundmängden saknas i mängden?
+a)
+# Komplementet: element i grundmängden som inte finns i mängden
+Ta bort 1, 3, 4, 6, 7 och 9 ur \(G\).
+= \(\{0, 2, 5, 8, 10\}\).
+b)
+# Snittet: element som finns i båda mängderna
+Inget element kan både finnas i \(A\) och saknas i \(A\).
+= \(\varnothing\).
+c)
+# Komplementet: element i grundmängden som inte finns i mängden
+$ A^{\complement}=\{0, 2, 5, 8, 10\}
+# Snittet: element som finns i båda mängderna
+Av dem finns 5 och 8 i \(B\).
+= \(\{5, 8\}\).
+d)
+# Bestäm de två komplementen
+$ A^{\complement}=\{0, 2, 5, 8, 10\}
+$ B^{\complement}=\{0, 1, 2, 3, 7, 9, 10\}
+# Snittet: element som finns i båda mängderna
+= \(\{0, 2, 10\}\).
+## 1.790
+? Vilka element får \(X\) ha när både \(A\) och \(B\) ska innehålla alla dess element?
+# Snittet: element som finns i båda mängderna
+\(X\) är en delmängd av både \(A\) och \(B\). Alla element i \(X\) finns alltså i snittet.
+$ A\cap B=\{4, 5, 6\}
+# Pröva vilka mängder som är delmängder av snittet
+$ D=\{4, 5\}\qquad E=\{5, 6\}\qquad F=\{4, 6\}
+# Ta bort delmängderna av \(C\)
+4 och 6 finns i \(C\), så \(F\subset C\). Talet 5 finns inte i \(C\), så \(D\) och \(E\) är inte delmängder av \(C\).
+= \(D\) och \(E\).
+## 1.791
+? Vilket är det minsta positiva talet som är delbart med både 10 och 15?
+# Snittet: element som finns i båda mängderna
+Talen ska vara delbara med både 10 och 15.
+# Bestäm den minsta gemensamma multipeln
+$ 10=2\cdot5\qquad15=3\cdot5
+$ \text{MGM}(10, 15)=2\cdot3\cdot5=30
+# Beskriv snittet
+Alla multiplar av 30 ligger i snittet.
+$ A\cap B=\{30k\mid k\in\mathbb Z\}
+= \(A\cap B=\{30k\mid k\in\mathbb Z\}\). De fyra minsta positiva elementen är 30, 60, 90 och 120.
