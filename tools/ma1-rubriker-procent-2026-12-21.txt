@@ -1,0 +1,196 @@
+## 3.06
+? Kalla den ursprungliga längden \(l\) och bredden \(b\). Vilka förändringsfaktorer får sidorna? Vad händer då med produkten \(lb\)?
+# Arean från början
+Låt längden vara \(l\) och bredden \(b\).
+$ A_1=l\cdot b
+# Multiplicera sidorna med sina förändringsfaktorer
+Ökningen med 15 % ger faktorn 1,15 och minskningen med 20 % ger faktorn 0,80.
+$ A_2=1,15l\cdot0,80b=0,92lb
+# Jämför med arean från början
+Den nya arean är 92 % av den gamla.
+$ 92\ \%-100\ \%=-8\ \%
+= Arean minskar med 8 %.
+## 3.20
+? Vad avgör hur många varor Elias kan köpa? Hur förändras kvoten mellan pengarna och priset?
+# Antal varor är pengar dividerat med pris
+Pengarna får förändringsfaktorn 1,20 och priset faktorn 0,50. Antalet varor får därför faktorn
+$ \frac{1,20}{0,50}=2,40
+# Jämför med antalet från början
+Elias kan köpa 240 % av det tidigare antalet.
+$ 240\ \%-100\ \%=140\ \%
+= Elias kan köpa 140 % fler varor.
+## 3.21
+? Skriv båda areorna med \(a\) och \(b\). Hur stor del av parallellogrammets area är triangelns area?
+# Parallellogrammets area är basen gånger höjden
+$ A_1=a\cdot b=ab
+# Triangelns area är basen gånger höjden dividerat med 2
+$ A_2=\frac{0,4a\cdot b}{2}=0,2ab
+# Jämför med parallellogrammet
+$ \frac{A_2}{A_1}=\frac{0,2ab}{ab}=0,2
+Triangelns area är 20 % av parallellogrammets.
+$ 100\ \%-20\ \%=80\ \%
+= Triangelns area är 80 % mindre.
+## 3.34
+a)
+# Jämför ökningen med antalet från början
+Antalet ökade från 40 till 46.
+$ \frac{46-40}{40}=\frac{6}{40}=0,15=15\ \%
+= 15 %
+b)
+# Förändringsfaktorn för ett år
+$ \frac{46}{40}=1,15
+# Fem år ger faktorn fem gånger
+Börja med 46 frukter.
+$ 46\cdot1,15^5\approx92,52
+Antalet frukter är ett heltal, så 92,52 avrundas till 93.
+= 93 frukter
+## 3.57
+? Vilken mängd ändras inte när vatten avdunstar? Hur stor del av den nya volymen ska den vara?
+# Saltmängden är lika stor hela tiden
+$ 0,02\cdot120=2,4~liter
+# Volymen när saltet är 6 %
+Låt den nya volymen vara \(V\) liter.
+$ \begin{aligned}&0,06V=2,4\\&V=\frac{2,4}{0,06}=40\end{aligned}
+# Skillnaden är vattnet som avdunstat
+$ 120-40=80~liter
+= 80 liter vatten måste avdunsta.
+## 3.58
+? Vilka förändringsfaktorer hör till höjningen och sänkningen? Vad blir deras produkt?
+# Multiplicera förändringsfaktorerna
+$ 1,10\cdot0,90=0,99
+# Jämför med priset från början
+Slutpriset är 99 % av det ursprungliga priset.
+$ 99\ \%-100\ \%=-1\ \%
+Sänkningen räknas på det högre priset. Den är därför större i kronor än höjningen.
+= Nej, priset är 1 % lägre än från början.
+## 3.60
+? Vilket medlemsantal ska ökningen jämföras med? Vilket antal räknas minskningen i c) på?
+?a Hur många fler är 624 än 480?
+?b Hur många medlemmar tillkom? Vilket medlemsantal ska du jämföra med?
+?c Hur många procent av medlemmarna är kvar efter minskningen?
+a)
+# Skillnaden mellan antalen
+$ 624-480=144
+= 144 medlemmar
+b)
+# Jämför ökningen med antalet från början
+Antalet ökade med \(624-480=144\) medlemmar.
+$ \frac{144}{480}=0,30=30\ \%
+= 30 %
+c)
+# Förändringsfaktorn för en minskning
+$ 100\ \%-12,5\ \%=87,5\ \%=0,875
+# Multiplicera med antalet före minskningen
+$ 624\cdot0,875=546
+= 546 medlemmar
+## 3.67
+? Hur stor andel är killar från början? Vilken andel är målet? Hur ändras både antalet killar och antalet medlemmar om \(x\) killar börjar?
+# Andelen killar från början
+Föreningen har \(36+12=48\) medlemmar.
+$ \frac{12}{48}=0,25=25\ \%
+# Målet är 15 procentenheter högre
+$ 25\ \%+15\ \%=40\ \%
+# Ställ upp en ekvation
+Låt \(x\) vara antalet nya killar. Både antalet killar och antalet medlemmar ökar med \(x\).
+$ \begin{aligned}&\frac{12+x}{48+x}=0,40\\&12+x=0,40(48+x)\\&12+x=19,2+0,40x\\&0,60x=7,2\\&x=12\end{aligned}
+# Kontroll
+$ \frac{12+12}{48+12}=\frac{24}{60}=0,40
+= 12 killar måste börja.
+## 3.113
+? Vilket pris räknas den andra rabatten på? Vad blir förändringsfaktorn för varje rabatt?
+?a Hur många procent av priset är kvar efter varje rabatt?
+?b Hur många procent av det ordinarie priset är kvar efter båda rabatterna?
+?c Vilken förändringsfaktor hör till varje rabatt? Vilket pris ska faktorerna multipliceras med?
+a)
+# Förändringsfaktorn för varje rabatt
+Med 40 % rabatt är 60 % av priset kvar. Med 25 % rabatt är 75 % av reapriset kvar.
+$ 0,60\cdot0,75=0,45
+= 0,45
+b)
+# Andelen av priset som är kvar
+$ 0,60\cdot0,75=0,45=45\ \%
+# Resten är rabatt
+$ 100\ \%-45\ \%=55\ \%
+Den andra rabatten räknas på reapriset. Därför är den totala rabatten mindre än \(40\ \%+25\ \%=65\ \%\).
+= 55 %
+c)
+# Multiplicera ordinarie pris med den totala faktorn
+Den totala förändringsfaktorn är \(0,60\cdot0,75=0,45\).
+$ 1 200\cdot0,45=540~kr
+= 540 kr
+## 3.128
+? Vad är 100 % i uppgiften? Gäller båda procentsatserna samma mängd?
+?a Vad är 100 % i uppgiften? Hur skriver du 35 % i decimalform?
+?b Vad är 100 % i uppgiften? Hur skriver du 18 % i decimalform?
+a)
+# Delen är andelen gånger det hela
+$ 0,35\cdot2 400=840~kg
+= 840 kg
+b)
+# Delen är andelen gånger det hela
+$ 0,18\cdot2 400=432~kg
+= 432 kg
+c)
+# Andelar av samma mängd kan adderas
+Båda procentsatserna räknas på 2 400 kg.
+$ 35\ \%+18\ \%=53\ \%
+= 53 %
+## 3.190
+? Hur stor del av priset är kvar efter varje sänkning? Vilket pris räknas den andra sänkningen på?
+# Multiplicera förändringsfaktorerna
+Efter sänkningen med 20 % är 80 % av priset kvar. Efter nästa sänkning är 65 % av det nya priset kvar.
+$ 0,80\cdot0,65=0,52
+# Resten är rabatt
+$ 100\ \%-52\ \%=48\ \%
+# Bedöm påståendet
+Wilma har adderat \(20\ \%+35\ \%=55\ \%\). Den andra sänkningen räknas på ett lägre pris och är därför mindre i kronor än hon tror.
+= Den totala rabatten är 48 %. Wilma har fel.
+## 3.218
+? Låt sidorna få förändringsfaktorn \(q\). Vilken förändringsfaktor får då kvadratens area?
+# Arean får faktorn \(q^2\) när sidan får faktorn \(q\)
+Arean ska bli 69 % större, så dess faktor är 1,69.
+$ \begin{aligned}&q^2=1,69\\&q=\sqrt{1,69}=1,30\end{aligned}
+En förändringsfaktor är positiv, så den negativa roten används inte.
+# Tolka förändringsfaktorn
+Faktorn 1,30 betyder en ökning med 30 %.
+= Varje sida måste bli 30 % längre.
+## 3.238
+? Vad är det för skillnad mellan procent och procentenheter? Vilken av dem får du genom att subtrahera räntorna?
+# Procentenheter är skillnaden mellan två procentsatser
+$ 2,6-2,0=0,6
+= 0,6 procentenheter
+## 3.453
+? Hur många kronor höjs priset? Vilket pris ska höjningen jämföras med?
+# Jämför höjningen med priset från början
+Priset höjs med \(220-200=20\) kr.
+$ \frac{20}{200}=0,10=10\ \%
+= Priset har ökat med 10 %.
+## 3.454
+? Vilket mått är skillnaden mellan två procentsatser? Hur räknar du i stället ut en procentuell ökning?
+# Skillnaden mellan två procentsatser mäts i procentenheter
+$ 25-20=5
+Ökningen i procent är något annat. Den är \(\frac{5}{20}=25\ \%\).
+= Stödet ökade med 5 procentenheter.
+## 3.541
+# Kampanj 1: multiplicera förändringsfaktorerna
+$ 0,80\cdot0,75=0,60
+Priset är 60 % av det ordinarie priset.
+# Kampanj 2: en enda rabatt
+$ 100\ \%-45\ \%=55\ \%=0,55
+# Jämför med priset i kampanj 2
+$ \frac{0,60}{0,55}\approx1,091
+Priserna är 60 % och 55 % av ordinarie pris. Skillnaden är 5 procentenheter, men i procent räknas den på det lägre priset.
+= Varan blir cirka 9,1 % dyrare med kampanj 1.
+## 3.547
+# Skatten är lönen före skatt minus lönen efter skatt
+$ 34 750-25 466=9 284~kr
+# Jämför skatten med lönen före skatt
+$ \frac{9 284}{34 750}\approx0,267=26,7\ \%
+= 26,7 % av lönen går till skatt.
+## 3.550
+? Vilken del av priset räknas avdraget på?
+# Avdraget räknas på arbetskostnaden
+$ 0,30\cdot22 000=6 600~kr
+# Dra av beloppet från hela priset
+$ 84 000-6 600=77 400~kr
+= 77 400 kr

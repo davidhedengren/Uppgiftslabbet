@@ -41,7 +41,7 @@ def tal(t):
 
 def main():
     fel = antal = 0
-    kurs, omr = (sys.argv[1], sys.argv[2:]) if sys.argv[1:2] in (['ma3'], ['ma4'], ['matf1']) else ('fy1', sys.argv[1:])
+    kurs, omr = (sys.argv[1], sys.argv[2:]) if sys.argv[1:2] in (['ma1'], ['ma3'], ['ma4'], ['matf1']) else ('fy1', sys.argv[1:])
     for fil in [os.path.join(HÄR, f'{kurs}-rubriker-{o}-2026-12-21.txt') for o in omr] or sorted(
             glob.glob(os.path.join(HÄR, f'{kurs}-rubriker-*-2026-12-21.txt'))):
         uid = ''
