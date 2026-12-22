@@ -1230,3 +1230,19 @@ test('funktionsskrivsatt_rep (2.422–2.431): rubriker, formler i matematikläge
     }
   }
 });
+
+test('funktionsskrivsatt_rep (2.432–2.593) och hela området: egna rubriker, inga ⇒ eller formler som vanlig text', () => {
+  const ids = ['2.432', '2.433', '2.434', '2.435', '2.436', '2.437', '2.438', '2.439', '2.530', '2.550', '2.589', '2.590', '2.591', '2.592', '2.593'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /Sätt in x-värdet i funktionsuttrycket|Sätt funktionsuttrycket lika med/, x);
+    for (const d of q.spelDelar || []) assert.ok(d.ledtrad && d.ledtrad.length >= 30, x + d.etikett);
+  }
+  const omr = bank.filter((q) => q.omr === 'funktionsskrivsatt_rep');
+  assert.equal(omr.length, 82);
+  for (const q of omr) {
+    assert.match(q.s, /facit-rubrik/, q.id);
+    assert.doesNotMatch(q.s, /\\Rightarrow|aligned|vågrät|lodrät|[Aa]lltså|[xy] = −?\d/, q.id);
+  }
+});

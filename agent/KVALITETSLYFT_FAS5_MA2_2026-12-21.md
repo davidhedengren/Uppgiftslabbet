@@ -1819,4 +1819,25 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `funktionsskrivsatt_rep` 2.432–2.439 och 2.530–2.593.
+Nästa: `funktionsskrivsatt_rep` 2.432–2.439 och 2.530–2.593, se nedan.
+
+## `funktionsskrivsatt_rep`, sjätte delen: 2.432–2.439 och 2.530–2.593 (området klart)
+
+Den här delen omfattar 15 uppgifter (`tools/bygg-fas5-ma2-funktioner-f-2026-12-22.py`).
+
+Vad som var fel:
+- Rubrikerna var mallfraser som återkom i många kort.
+- Matematiken stod som vanlig text, med ”vågrät”, ”lodrät” och ⇒.
+- 2.436 saknade ledtrådar i delkorten.
+
+Vad som ändrades:
+- Facit har egna rubriker för uppgiften och formler i matematikläge.
+- Graferna i 2.434, 2.437 och 2.439 är avlästa i figurerna.
+- 2.550 och 2.592 är lika uppgifter och löses därför på olika sätt: baklänges och med en ekvation.
+
+Området har 82 uppgifter, alla omskrivna. Inga har ⇒, aligned, ”vågrät”, ”lodrät”, ”alltså” eller formler som vanlig
+text.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `andragradsfunktioner`.
