@@ -4073,4 +4073,19 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
 
-Nästa: `tabeller_diagram` 4.2061–4.2196.
+Nästa: `tabeller_diagram` 4.2061–4.2196, se nedan.
+
+## `tabeller_diagram`, andra delen: 4.2061–4.2196
+
+33 uppgifter (`tools/bygg-fas5-ma2-tabeller-b-2026-12-22.py`).
+
+- Rubriker som ”Läs av”, ”Subtrahera”, ”Andel”, ”Skillnad”, ”Jämför” och ”Kontroll” säger nu vad som räknas, till exempel ”Tomma platser: \(248-210\)” och ”Andelen 2024: \(\dfrac{425}{1\,200}\)”.
+- Rader med \qquad, ⇒ och aligned är uppdelade så att det blir en räkning per rad.
+- 4.2064 och 4.2071 har fått nya facit.
+- I flervalen 4.2185, 4.2186 och 4.2190 börjar svarsraden med det rätta alternativets text.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Kapitel 4 (statistik) i Ma2c är därmed klart i fas 5. Nästa: se lägestabellen i `KVALITETSLYFT_2026-12-16.md`.

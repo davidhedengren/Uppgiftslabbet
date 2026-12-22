@@ -2939,3 +2939,20 @@ test('tabeller och diagram (4.307–4.2011): rubriker som säger vad som läses 
   }
   assert.equal(id('4.320').rättSvar, 'Nej, B har cirka 79 % klara totalt, medan A har 70 %.');
 });
+
+test('tabeller och diagram (4.2061–4.2196): rubriker som säger vad som räknas, en räkning per rad', () => {
+  const ids = ['4.2061', '4.2062', '4.2063', '4.2064', '4.2065', '4.2066', '4.2067', '4.2068', '4.2069', '4.2070', '4.2071',
+    '4.2072', '4.2073', '4.2133', '4.2134', '4.2135', '4.2136', '4.2137', '4.2138', '4.2160', '4.2161', '4.2168', '4.2183',
+    '4.2185', '4.2186', '4.2187', '4.2188', '4.2189', '4.2190', '4.2191', '4.2193', '4.2195', '4.2196'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, q.alternativ]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|aligned|gathered|alltså|[Uu]ngefär|dessutom|\bCa\b/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /facit-rubrik">(Läs av|Subtrahera|Addera|Andel|Skillnad|Jämför|Kontroll|Lös|Antal)</, x);
+    if (q.alternativ) {
+      const ratt = q.alternativ.filter(a => a.ratt).map(a => a.txt);
+      assert.ok(ratt.some(t => q.s.includes('<strong>Svar:</strong> ' + t)), x);
+    }
+  }
+});
