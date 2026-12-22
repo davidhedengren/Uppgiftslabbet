@@ -3020,3 +3020,21 @@ test('samhällsvetenskapsprogrammet (5.129–5.188): steglistor med formel i rub
   assert.doesNotMatch(id('5.131').t, /qquad/);
   assert.match(id('5.174').s, /1\{,\}0137/);
 });
+
+test('vård och omsorg (5.31–5.52): steglistor, egna ledtrådar och eget huvudfacit', () => {
+  const ids = ['5.31', '5.32', '5.34', '5.35', '5.36', '5.37', '5.39', '5.40', '5.42', '5.43', '5.46', '5.47', '5.49',
+    '5.50', '5.51', '5.52'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, q.alternativ, q.spelDelar]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|aligned|gathered|alltså|[Uu]ngefär|dessutom|\bCa\b|extrapol/, x);
+    assert.doesNotMatch(q.s, /facit-rubrik">—</, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+  }
+  for (const x of ['5.31', '5.43']) {
+    const d = id(x).spelDelar;
+    assert.equal(new Set(d.map(k => k.ledtrad)).size, 3, x);
+  }
+  assert.match(id('5.43').s, /17\s520/);
+  assert.match(id('5.51').s, /x_T=10/);
+});

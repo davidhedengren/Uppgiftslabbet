@@ -4152,4 +4152,20 @@ Svaren är kontrollräknade och oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
 
-Nästa: `vard_omsorgsprogrammet` (49).
+Nästa: `vard_omsorgsprogrammet`, se nedan.
+
+## `vard_omsorgsprogrammet`, första delen: 5.31–5.52
+
+21 uppgifter (`tools/bygg-fas5-ma2-vard-a-2026-12-22.py`). Området har 42 uppgifter.
+
+- Facit med tomma rubriker har fått steglistor med formel i rubriken.
+- Exponentialekvationerna i 5.35, 5.39 och 5.42 löses grafiskt i GeoGebra som skärning med en vågrät linje.
+- I 5.50 hittas symmetrilinjen mitt mellan nollställena 2 och 13.
+- I 5.31 och 5.43 hade alla tre delkorten samma ledtråd. Nu har varje delkort en egen ledtråd.
+- 5.31 och 5.43 har tre delkort men två delar på papper och har därför fått ett eget huvudfacit.
+
+Svaren är kontrollräknade och oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `vard_omsorgsprogrammet` 5.53–5.180.
