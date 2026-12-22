@@ -25,6 +25,8 @@ Arbetssättet är detsamma som i [Ma3c](MA3_RUBRIKER_2026-12-21.md).
 | Polynomdivision (`polynomdivision`) | 42 | 2026-12-22 |
 | Mängder i det komplexa talplanet (`avlasa_rita`) | 41 | 2026-12-22 |
 | Polynomekvationer av högre grad (`polynomekv_hogre`) | 39 | 2026-12-22 |
+| Kurvor och asymptoter (`kurvor_asymptoter`) | 40 | 2026-12-22 |
+| Grafer och derivator (`grafer_derivator`) | 39 | 2026-12-22 |
 | Multiplikation och division i polär form (`mult_div_polar`) | 35 | 2026-12-22 |
 
 ## Fel och ändringar
@@ -93,6 +95,13 @@ Arbetssättet är detsamma som i [Ma3c](MA3_RUBRIKER_2026-12-21.md).
 - Dubbletter med nya tal, polynom: 4.44 c, 4.270, 4.281, 4.334, 4.404, 4.447 och 4.604.
 - Dubbletter med nya tal, polär form: 4.66 (vridning medurs), 4.200 a, 4.201 a, 4.253, 4.256, 4.296 b och 4.317. 4.254 och 4.258 har bråkstreck i stället för snedstreck.
 - Alla faktoriseringar och divisioner är prövade numeriskt för två komplexa värden (286 likheter).
+
+### Rond 7, 2026-12-22
+
+- 23 facit har fått en graf med streckade asymptoter och markerade extrempunkter (`grenar` i `tools/ma4-figurer-2026-12-21.py`). Skissuppgifterna hade tidigare ingen bild att jämföra med.
+- Frågor om var en funktion växer eller avtar har fått svarsformatet `intervall_monotoni` (2.02, 2.90 och 3.424 i Ma3c). \(x\le-2\) och \(x\lt-2\) godtas båda. Tidigare blev den ena formen fel.
+- 2.159 hade svarsraden mitt i lösningen. 2.51 och 2.160 hade svar som inte svarade på frågan.
+- Dubbletter med nya tal: 2.39, 2.96, 2.114 a och d, 2.199, 2.202, 2.203, 2.226, 2.465, 2.538, 2.650 och 2.651. Delfrågorna i 2.96 är ändrade tillsammans med uppgiften.
 
 ## Kvar att göra
 

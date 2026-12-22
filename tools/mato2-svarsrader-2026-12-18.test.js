@@ -61,7 +61,7 @@ test('svarsradernas innehåll', () => {
   assert.match(svar(Q['1.688'].s), /45\^\\circ.*225\^\\circ/);
   assert.match(svar(Q['1.24'].s), /17\}\{8\}/);
   assert.match(svar(Q['1.11'].s), /4 sekunder/);
-  assert.match(svar(Q['2.106'].s), /maximipunkt vid \\\(x=1/);
+  assert.match(svar(Q['2.106'].s), /maximipunkt där \\\(x=1/);
   assert.match(svar(Q['4.195'].s), /a=3\\\) och \\\(b=2/);
   assert.match(svar(Q['4.137'].s), /\\sqrt\{13\}/);
   assert.match(svar(Q['4.05'].s), /1-i.*z\^4-2z\^3/);
@@ -91,7 +91,7 @@ test('svar i räknarformat är omskrivna', () => {
 test('kapitel 3: svar per del och samlade svar', () => {
   assert.match(svar(Q['2.65'].s), /12x\^3\+2.*4e\^x/);
   assert.match(svar(Q['2.36'].spelDelar[1].s), /x=2/);
-  assert.match(svar(Q['2.64'].s), /a\).*b\).*c\)/);
+  assert.equal(rader(Q['2.64'].s).length, 3);
   assert.match(svar(Q['1.01'].s), /Amplituden är 5.*minsta (värdet )?är/);
   assert.match(svar(Q['2.267'].spelDelar[1].s), /8\{,\}472/);
   assert.equal(rader(Q['4.09'].s).length, 4);

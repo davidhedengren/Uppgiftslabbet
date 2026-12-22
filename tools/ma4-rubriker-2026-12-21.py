@@ -16,6 +16,13 @@ ma3.KURS, ma3.NYCKEL = 'ma4', 'mato2'
 
 # id: (gammalt, nytt) i andra fält än texterna
 VARDEN = {
+    # Var en funktion växer eller avtar: ändpunkterna får vara med eller inte
+    '2.02': [('"intervall",\n      "intervall"', '"intervall_monotoni",\n      "intervall_monotoni"')],
+    '2.90': [('"intervall",\n      "intervall"', '"intervall_monotoni",\n      "intervall_monotoni"')],
+    '2.651': [('"rättSvar": 3,', '"rättSvar": 9,')],
+    '2.538': [('"rättSvar": -1,', '"rättSvar": -3,')],
+    '2.650': [('"rättSvar": 2,', '"rättSvar": 5,')],
+    '2.203': [('"y=x+1"', '"y=x-1"')],
     '4.44': [('-2,\n        -1,\n        1,\n        2', '-3,\n        -1,\n        1,\n        3')],
     '4.604': [('-2,\n    -1,\n    1,\n    2', '-3,\n    -2,\n    2,\n    3')],
     '4.317': [('null,\n      4\n', 'null,\n      10\n')],

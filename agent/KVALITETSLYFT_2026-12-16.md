@@ -507,3 +507,5 @@ Bilderna visar dagens vy bredvid förslaget. Lokala tester av Uppgiftslabbet e86
 2026-12-22, Claude. Fas 5, [Ma4, rubriker och formler i facit](MA4_RUBRIKER_2026-12-21.md), rond 5. 83 facit i polynomdivision och mängder i det komplexa talplanet. 18 dubbletter med nya tal, 5 figurer som visade svaret borttagna ur uppgiften. 4.174 rättas nu med både kvot och rest, och 4.152 hade ett facit som inte stämde med figuren. 732 facit i Ma4 återstår.
 
 2026-12-22, Claude. Fas 5, [Ma4, rubriker och formler i facit](MA4_RUBRIKER_2026-12-21.md), rond 6. 74 facit i polynomekvationer av högre grad och multiplikation och division i polär form. 14 dubbletter med nya tal, 3 figurer som visade svaret flyttade till facit. 658 facit i Ma4 återstår.
+
+2026-12-22, Claude. Fas 5, [Ma4, rubriker och formler i facit](MA4_RUBRIKER_2026-12-21.md), rond 7. 79 facit i kurvor och asymptoter och grafer och derivator. 23 facit har fått en graf. 11 dubbletter har nya tal. Intervall där en funktion växer eller avtar rättas nu lika med och utan ändpunkter. 579 facit i Ma4 återstår.

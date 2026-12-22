@@ -229,6 +229,35 @@ def talplan(R, punkter=(), cirkel=None, ytter=None, polygon=False, steg=1, namn=
     return ram(336, 322, namn, *ut)
 
 
+def grenar(f, xr, yr, xsteg, ysteg, namn, lod=(), linjer=(), punkter=(), fran=None):
+    """Graf med streckade asymptoter. lod: x-värden, linjer: (k, m) eller (k, m, från, till). Kurvan klipps mot rutan
+    och delas vid varje lodrät asymptot. fran: vänstra gränsen för definitionsmängden."""
+    lo, hi = yr
+    kurvor = [([(a, lo), (a, hi)], BLÅ, '', (0, 0)) for a in lod]
+    for k, m, *g in linjer:
+        a, b = g or xr
+        if k:  # klipp linjen mot rutan
+            x1, x2 = sorted(((lo - m) / k, (hi - m) / k))
+            a, b = max(a, x1), min(b, x2)
+        kurvor.append(([(a, k * a + m), (b, k * b + m)], BLÅ, '', (0, 0)))
+    kanter = [xr[0] if fran is None else fran, *[a for a in lod if xr[0] < a < xr[1] and a != fran], xr[1]]
+    for a, b in zip(kanter, kanter[1:]):
+        bit, n = [], 1200
+        for i in range(1, n):
+            x = a + (b - a) * i / n
+            y = f(x)
+            if lo <= y <= hi:
+                bit.append((x, y))
+            elif bit:
+                kurvor.append((bit[::6] + bit[-1:], RÖD, '', (0, 0)))
+                bit = []
+        if bit:
+            kurvor.append((bit[::6] + bit[-1:], RÖD, '', (0, 0)))
+    svg = ma3.diagram(kurvor, xr, yr, xsteg, ysteg, namn, 'x', 'y', extra=punkter)
+    return svg.replace(f'stroke="{BLÅ}" stroke-width="2.5"', f'stroke="{BLÅ}" stroke-width="2" stroke-dasharray="6 5"').replace(
+        '<text ', '<text paint-order="stroke" stroke="#fff" stroke-width="3" ')  # vit kant där en linje korsar texten
+
+
 def rotter(R, n, v0, etiketter=None, **k):
     """n rötter på cirkeln med radien R, den första med argumentet v0 grader"""
     p = []
@@ -366,6 +395,30 @@ FACIT = {
     '4.177': uppstallning([1, 0, -7, 6], [1, -1]),
     '4.182': uppstallning([6, 1, -10, 4], [2, -1]),
     '4.266': uppstallning([1, 0, 2, 5], [1, -1]),
+    # Kurvor och asymptoter
+    '2.55': grenar(lambda x: x + 1 + 2 / (x - 1), (-6, 8), (-8, 12), 2, 4, 'Grafen till f med asymptoterna x = 1 och y = x + 1, en maximipunkt på vänster gren och en minimipunkt på höger gren.', [1], [(1, 1)], [(1 - 2 ** .5, 2 - 2 * 2 ** .5, 'max', -30, 18), (1 + 2 ** .5, 2 + 2 * 2 ** .5, 'min', 6, 18)]),
+    '2.167': grenar(lambda x: -3 / (x + 2) + 2 * x - 1, (-6, 6), (-12, 12), 2, 4, 'Kurvan och de streckade asymptoterna x = −2 och y = 2x − 1.', [-2], [(2, -1)]),
+    '2.168': grenar(lambda x: 4 / (x - 3) - x + 4, (-4, 8), (-8, 8), 2, 4, 'Kurvan och de streckade asymptoterna x = 3 och y = −x + 4.', [3], [(-1, 4)]),
+    '2.166': grenar(lambda x: 2 / (x - 1) + x + 2, (-6, 6), (-8, 12), 2, 4, 'Kurvan och de streckade asymptoterna x = 1 och y = x + 2.', [1], [(1, 2)]),
+    '2.170': grenar(lambda x: -2 / (x + 4) + x / 2 - 2, (-10, 6), (-8, 4), 2, 2, 'Kurvan och de streckade asymptoterna x = −4 och y = x/2 − 2.', [-4], [(.5, -2)]),
+    '2.169': grenar(lambda x: 5 / (2 * x + 1) + 3, (-6, 6), (-4, 10), 2, 2, 'Kurvan och de streckade asymptoterna x = −1/2 och y = 3.', [-.5], [(0, 3)]),
+    '2.464': grenar(lambda x: (2 * x + 1) / (x - 2), (-6, 10), (-6, 10), 2, 2, 'Grafen till f med asymptoterna x = 2 och y = 2. Den skär axlarna i −1/2.', [2], [(0, 2)], [(-.5, 0, '', 0, 0), (0, -.5, '', 0, 0)]),
+    '2.465': grenar(lambda x: x + 1 + 3 / (x - 2), (-6, 10), (-8, 16), 2, 4, 'Grafen till f med asymptoterna x = 2 och y = x + 1. Vänster gren ligger under den sneda asymptoten och höger gren över.', [2], [(1, 1)]),
+    '2.466': grenar(lambda x: log(x - 2), (0, 8), (-4, 3), 1, 1, 'Grafen till ln(x − 2) med asymptoten x = 2. Den går genom punkten (3, 0).', [2], [], [(3, 0, '(3, 0)', 6, 18)], fran=2),
+    '2.467': grenar(lambda x: exp(-x) + 1, (-2, 5), (0, 8), 1, 2, 'Den avtagande grafen till f går genom (0, 2) och närmar sig linjen y = 1.', [], [(0, 1)], [(0, 2, '(0, 2)', 8, -6)]),
+    '2.468': grenar(lambda x: 1 / (x * x - 4), (-5, 5), (-3, 3), 1, 1, 'Grafen till f har tre grenar och asymptoterna x = −2, x = 2 och y = 0.', [-2, 2], [(0, 0)]),
+    '2.469': grenar(lambda x: x + (x * x + 1) ** .5, (-4, 4), (-1, 8), 1, 1, 'Grafen till f närmar sig linjen y = 2x åt höger och x-axeln åt vänster.', [], [(2, 0, 0, 4), (0, 0, -4, 0)]),
+    '2.470': grenar(lambda x: x / (x * x + 1), (-5, 5), (-1, 1), 1, .5, 'Grafen till f med minimipunkt i (−1, −1/2) och maximipunkt i (1, 1/2). Den närmar sig x-axeln åt båda håll.', [], [(0, 0)], [(1, .5, 'max', -14, -10), (-1, -.5, 'min', -14, 20)]),
+    '2.159': grenar(lambda x: x + 1 / (x - 1), (-4, 6), (-6, 8), 1, 2, 'Grafen till f med asymptoterna x = 1 och y = x, maximipunkten (0, −1) och minimipunkten (2, 3).', [1], [(1, 0)], [(0, -1, '(0, −1)', -50, -6), (2, 3, '(2, 3)', 0, 20)]),
+    '2.203': grenar(lambda x: x - 1 + 4 / (x + 1), (-8, 6), (-12, 8), 2, 4, 'Grafen till f med asymptoterna x = −1 och y = x − 1, maximipunkten (−3, −6) och minimipunkten (1, 2).', [-1], [(1, -1)], [(-3, -6, '(−3, −6)', -24, 22), (1, 2, '(1, 2)', 2, -12)]),
+    '2.241': grenar(lambda x: x - 2 + 4 / (x - 2), (-4, 8), (-8, 8), 2, 4, 'Grafen till f med asymptoterna x = 2 och y = x − 2, maximipunkten (0, −4) och minimipunkten (4, 4).', [2], [(1, -2)], [(0, -4, '(0, −4)', -52, -6), (4, 4, '(4, 4)', 2, 20)]),
+    '2.471': grenar(lambda x: abs(x) / (x - 1), (-6, 8), (-6, 6), 2, 2, 'Grafen till f med asymptoterna x = 1, y = 1 åt höger och y = −1 åt vänster.', [1], [(0, 1, 0, 8), (0, -1, -6, 0)]),
+    '2.472': grenar(lambda x: log(x) / x, (0, 8), (-2, 1), 1, .5, 'Grafen till f stiger till maximipunkten (e, 1/e) och närmar sig sedan x-axeln. y-axeln är asymptot.', [0], [(0, 0)], [(exp(1), exp(-1), '(e, 1/e)', -10, -12)], fran=0),
+    '2.51': grenar(lambda x: 2 * x - 1 + 1 / (x - 2), (-2, 6), (-8, 12), 1, 4, 'Grafen till f med asymptoterna x = 2 och y = 2x − 1, en maximipunkt på vänster gren och en minimipunkt på höger gren.', [2], [(2, -1)], [(2 - .5 ** .5, 3 - 2 * 2 ** .5, 'max', -34, -6), (2 + .5 ** .5, 3 + 2 * 2 ** .5, 'min', 6, 18)]),
+    '2.68': grenar(lambda x: log(x) - x / 2, (0, 8), (-4, 1), 1, 1, 'Grafen till f ligger under x-axeln. Maximipunkten är (2, ln 2 − 1) och y-axeln är asymptot.', [0], [], [(2, log(2) - 1, '(2, ln 2 − 1)', -30, 22)], fran=0),
+    '2.99': grenar(lambda x: x + 4 / x, (0, 8), (0, 12), 1, 2, 'Grafen till f med minimipunkten (2, 4). Den närmar sig linjen y = x.', [0], [(1, 0)], [(2, 4, '(2, 4)', -8, -12)], fran=0),
+    '2.213': grenar(lambda x: log(x) - x, (0, 6), (-6, 1), 1, 1, 'Grafen till f med maximipunkten (1, −1). y-axeln är asymptot.', [0], [], [(1, -1, '(1, −1)', -8, -12)], fran=0),
+    '2.16': grenar(lambda x: x ** 3 - 3 * x, (-3, 3), (-4, 4), 1, 1, 'Grafen till f med maximipunkten (−1, 2) och minimipunkten (1, −2).', [], [], [(-1, 2, '(−1, 2)', -20, -12), (1, -2, '(1, −2)', -20, 22)]),
     # Trianglar före och efter multiplikation med ett komplext tal
     '4.31': talplan(5, former=[('månghörning', [(0, 0), (2, 0), (0, 2)], GRÅ), ('månghörning', [(-2, 0), (0, 2), (-4, 2)], BLÅ)], ytter=5, text=[(1.4, 1.4, 'före', GRÅ), (-2, 2.4, 'efter', BLÅ)],
                     namn='Triangeln med hörnen 0, 2 och 2i och den nya triangeln med hörnen −2, 2i och −4 + 2i'),
@@ -632,6 +685,23 @@ TEXT |= {
     '4.426': [(r'Beskriv området \(|z-1|≤2\) och avgör om punkten 2+2i tillhör', r'Beskriv området \(|z+2|\le3\) och avgör om punkten \(2i\) tillhör')],
     '4.427': [('|z|=5', '|z|=13'), (r'\operatorname{Re}z=3', r'\operatorname{Re}z=5')],
     '4.428': [('som har lika långt till 2 och 2i är', r'som ligger lika långt från \(4\) som från \(2i\) är')],
+    # Samma funktion på tre till fyra kort var: x³ + ax² + 3x, x³ − 3x, x + 4/x, (x² + 1)/(x − 1) och ln x − x/2
+    '2.39': [('x^3+ax^2+3x', 'x^3+ax^2+12x')],
+    '2.226': [('f(x)=x^3+ax^2+3x', 'f(x)=x^3+ax^2+x')],
+    '2.651': [('x^3+ax^2+3x', 'x^3+ax^2+27x')],
+    '2.202': [('x^3-3ax', 'x^3+3x^2+ax')],
+    '2.199': [(r'x+\frac{4}{x}', r'2x+\frac{18}{x}')],
+    '2.96': [('x^3-3x', 'x^3-12x')],
+    '2.538': [('x^3-3x', 'x^3-27x')],
+    '2.650': [(r'\ln x-\dfrac x2', r'\ln x-\dfrac x5')],
+    '2.203': [(r'\frac{x^2+1}{x-1}', r'\frac{x^2+3}{x+1}')],
+    '2.465': [(r'\frac{x^2+1}{x-1}', r'\frac{x^2-x+1}{x-2}')],
+    '2.114': [(r'\frac{3}{x-2}+1', r'\frac{4}{x+3}-2'), (r'\frac{x^2+1}{x-1}', r'\frac{x^2-3}{x+2}')],
+    '2.16': [('bestäm de punkterna där', 'bestäm punkterna där')],
+    '2.42': [('om de punkterna där', 'om punkterna där')],
+    '2.60': [('om de punkterna där', 'om punkterna där')],
+    '2.106': [('om de punkterna där', 'om punkterna där')],
+    '2.645': [('maximum 4 i origo', 'maximum 4 där x = 0')],
     # x⁴ − 5x² + 4 fanns på tre kort, x⁴ + 5x² + 4 och tre polynom med givna rötter på två kort var
     '4.44': [('x^4-5x^2+4=0', 'x^4-10x^2+9=0')],
     '4.270': [(r'nollställena \(2+i\) och \(-1\), där \(-1\) är', r'nollställena \(1+3i\) och \(2\), där \(2\) är')],
@@ -669,6 +739,7 @@ UTAN_FIGUR = ['4.10', '4.13', '4.18', '4.21', '4.100', '4.106', '4.109', '4.128'
 INTRO = {'1.44': r'<p>Ange den horisontella fasförskjutningen jämfört med grundfunktionen.</p>'}  # c) är en cosinusfunktion
 
 DELTEXT = {
+    '2.96': [(r"\(f'(x)=3x^2-3\)", r"\(f'(x)=3x^2-12\)"), (r"\(f'(x)=3(x-1)(x+1)\)", r"\(f'(x)=3(x-2)(x+2)\)"), (r'\(x=-1\) och \(x=1\)', r'\(x=-2\) och \(x=2\)')],
     '3.93': [(r'\(k=\frac34\), alltså \(f(x)=\frac34x(2-x)\) för \(0\le x\le2\)', r'\(k=\frac29\), alltså \(f(x)=\frac29x(3-x)\) för \(0\le x\le3\)')],
     '3.99': [(r'\(k=\frac12\), alltså \(f(x)=\frac12x\)', r'\(k=\frac{2}{25}\), alltså \(f(x)=\frac{2}{25}x\)'), ('P(X>1)', r'P(X\gt3)')],
     '3.102': [(r'\(k=\frac34\), alltså \(f(x)=\frac34x(2-x)\) för \(0\le x\le2\). Bestäm \(P(X>1,5)\)', r'\(k=\frac{4}{27}\), alltså \(f(x)=\frac{4}{27}x^2(3-x)\) för \(0\le x\le3\). Bestäm \(P(X\gt2)\)')],

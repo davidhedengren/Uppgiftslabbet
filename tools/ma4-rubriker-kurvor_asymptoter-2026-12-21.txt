@@ -1,0 +1,497 @@
+## 2.55
+? Dividera täljaren med nämnaren. Vad händer med resttermen när \(|x|\) blir stort? För extrempunkterna löser du \(f'(x)=0\).
+# Dividera täljaren med nämnaren
+$ \frac{x^2+1}{x-1}=x+1+\frac{2}{x-1}
+a)
+# Lodrät asymptot: nämnaren är 0 men inte täljaren
+$ x-1=0
+$ x=1
+# Sned asymptot: bråktermen går mot 0 när \(|x|\) är stort
+$ \frac{2}{x-1}\to0
+Grafen närmar sig linjen \(y=x+1\).
+b)
+# Derivera och sätt derivatan lika med 0
+$ f'(x)=1-\frac{2}{(x-1)^2}
+$ (x-1)^2=2
+$ x=1\pm\sqrt2
+# Undersök derivatans tecken
+Derivatan är positiv när \((x-1)^2\gt2\) och negativ när \((x-1)^2\lt2\). Den byter från plus till minus i \(1-\sqrt2\) och från minus till plus i \(1+\sqrt2\).
+# Bestäm \(y\)-koordinaterna
+$ f(1-\sqrt2)=2-\sqrt2-\frac{2}{\sqrt2}=2-2\sqrt2
+$ f(1+\sqrt2)=2+\sqrt2+\frac{2}{\sqrt2}=2+2\sqrt2
+[G 2.55]
+= Maximipunkten är \((1-\sqrt2;\ 2-2\sqrt2)\) och minimipunkten är \((1+\sqrt2;\ 2+2\sqrt2)\).
+## 2.167
+? För vilket \(x\) blir nämnaren 0? Vad händer med bråktermen när \(|x|\) blir stort?
+# Lodrät asymptot: nämnaren är 0 men inte täljaren
+$ x+2=0
+$ x=-2
+# Sned asymptot: bråktermen går mot 0 när \(|x|\) är stort
+$ -\frac{3}{x+2}\to0
+Grafen närmar sig linjen \(y=2x-1\).
+[G 2.167]
+## 2.464
+? Vilket \(x\) gör nämnaren 0? Dela täljare och nämnare med \(x\) för att se vad som händer när \(|x|\) blir stort.
+# Lodrät asymptot: nämnaren är 0 men inte täljaren
+$ x-2=0
+$ x=2
+# Vågrät asymptot: dela täljare och nämnare med \(x\)
+$ \frac{2x+1}{x-2}=\frac{2+\frac1x}{1-\frac2x}\to2
+# Skärning med \(x\)-axeln: täljaren är 0
+$ 2x+1=0
+$ x=-\frac12
+# Skärning med \(y\)-axeln: sätt \(x=0\)
+$ f(0)=\frac{1}{-2}=-\frac12
+[G 2.464]
+## 2.78
+? För vilket \(x\) blir nämnaren 0? Vad händer med bråktermen när \(|x|\) blir stort? Skriv först om uttrycket i b).
+a)
+# Lodrät asymptot: nämnaren är 0 men inte täljaren
+$ x-1=0
+$ x=1
+# Vågrät asymptot: bråktermen går mot 0 när \(|x|\) är stort
+$ \frac{3}{x-1}\to0
+Grafen närmar sig linjen \(y=2\).
+b)
+# Lodrät asymptot: nämnaren är 0 men inte täljaren
+$ x+2=0
+$ x=-2
+# Vågrät asymptot: dela täljare och nämnare med \(x\)
+$ \frac{2x+5}{x+2}=\frac{2+\frac5x}{1+\frac2x}\to2
+Grafen närmar sig linjen \(y=2\).
+c)
+# Lodrät asymptot: nämnaren är 0
+$ x=0
+# Sned asymptot: bråktermen går mot 0 när \(|x|\) är stort
+$ \frac4x\to0
+Grafen närmar sig linjen \(y=x-1\).
+## 2.168
+? För vilket \(x\) blir nämnaren 0? Vad händer med bråktermen när \(|x|\) blir stort?
+# Lodrät asymptot: nämnaren är 0 men inte täljaren
+$ x-3=0
+$ x=3
+# Sned asymptot: bråktermen går mot 0 när \(|x|\) är stort
+$ \frac{4}{x-3}\to0
+Grafen närmar sig linjen \(y=-x+4\).
+[G 2.168]
+## 2.465
+? Dividera täljaren med nämnaren. Vilket tecken har resttermen på var sida om den lodräta asymptoten?
+# Dividera täljaren med nämnaren
+$ \frac{x^2-x+1}{x-2}=x+1+\frac{3}{x-2}
+# Lodrät asymptot: nämnaren är 0 men inte täljaren
+$ x-2=0
+$ x=2
+# Sned asymptot: bråktermen går mot 0 när \(|x|\) är stort
+$ \frac{3}{x-2}\to0
+Grafen närmar sig linjen \(y=x+1\).
+# Bråktermens tecken visar på vilken sida grafen ligger
+För \(x\lt2\) är bråktermen negativ, så grafen ligger under linjen. För \(x\gt2\) är den positiv, så grafen ligger över.
+[G 2.465]
+= Asymptoterna är \(x=2\) och \(y=x+1\). Grafen ligger under den sneda asymptoten för \(x\lt2\) och över den för \(x\gt2\).
+## 2.466
+? När är \(\ln(x-2)\) definierat? Vad händer när \(x\) närmar sig 2? För vilket \(x\) är logaritmen 0?
+# Uttrycket i logaritmen måste vara positivt
+$ x-2\gt0
+$ x\gt2
+# Lodrät asymptot där logaritmens uttryck går mot 0
+När \(x\) närmar sig 2 från höger går \(\ln(x-2)\) mot \(-\infty\). Linjen \(x=2\) är därför asymptot.
+# Använd att \(\ln1=0\)
+$ f(3)=\ln(3-2)=\ln1=0
+[G 2.466]
+## 2.98
+? Faktorisera täljaren. Vad händer med faktorn \(x-1\)?
+# Faktorisera täljaren och förkorta
+$ \frac{2x^2+x-3}{x-1}=\frac{(x-1)(2x+3)}{x-1}
+$ f(x)=2x+3,\qquad x\ne1
+a)
+# En lodrät asymptot kräver att funktionsvärdena växer obegränsat
+Nära \(x=1\) går \(f(x)\) mot \(2\cdot1+3=5\). Grafen har ett hål i \((1, 5)\), men ingen asymptot.
+b)
+# Läs av linjen
+Utom i \(x=1\) sammanfaller grafen med linjen \(y=2x+3\).
+c)
+# Jämför täljarens och nämnarens nollställen
+Både täljaren och nämnaren är 0 för \(x=1\). Faktorn \(x-1\) kan därför förkortas bort.
+## 2.109
+? För vilka \(x\) blir nämnaren 0? Vad går funktionen mot när \(|x|\) blir stort?
+a)
+# Lodrät asymptot: nämnaren är 0 men inte täljaren
+$ x-2=0
+$ x=2
+# Vågrät asymptot: bråktermen går mot 0 när \(|x|\) är stort
+$ \frac{3}{x-2}\to0
+Grafen närmar sig linjen \(y=1\).
+b)
+# Lodrät asymptot: nämnaren är 0 men inte täljaren
+$ x-4=0
+$ x=4
+# Vågrät asymptot: dela täljare och nämnare med \(x\)
+$ \frac{2x+1}{x-4}=\frac{2+\frac1x}{1-\frac4x}\to2
+c)
+# Undersök om nämnaren kan bli 0
+Eftersom \(x^2+3\ge3\) blir nämnaren aldrig 0.
+# Vågrät asymptot: dela täljare och nämnare med \(x^2\)
+$ \frac{5x^2-1}{x^2+3}=\frac{5-\frac{1}{x^2}}{1+\frac{3}{x^2}}\to5
+d)
+# Lodrät asymptot: nämnaren är 0 men inte täljaren
+$ (x+1)(x-3)=0
+$ x_1=-1\qquad x_2=3
+# Vågrät asymptot: nämnaren växer men täljaren är 1
+$ \frac{1}{(x+1)(x-3)}\to0
+## 2.111
+? För vilket \(x\) blir nämnaren 0? Vad går funktionen mot när \(|x|\) blir stort?
+a)
+# Lodrät asymptot: nämnaren är 0 men inte täljaren
+$ x-3=0
+$ x=3
+# Vågrät asymptot: dela täljare och nämnare med \(x\)
+$ \frac{2x+1}{x-3}=\frac{2+\frac1x}{1-\frac3x}\to2
+b)
+# Lodrät asymptot: nämnaren är 0 men inte täljaren
+$ x+4=0
+$ x=-4
+# Vågrät asymptot: nämnaren växer men täljaren är 5
+$ \frac{5}{x+4}\to0
+## 2.166
+? För vilket \(x\) blir nämnaren 0? Vad händer med bråktermen när \(|x|\) blir stort?
+# Lodrät asymptot: nämnaren är 0 men inte täljaren
+$ x-1=0
+$ x=1
+# Sned asymptot: bråktermen går mot 0 när \(|x|\) är stort
+$ \frac{2}{x-1}\to0
+Grafen närmar sig linjen \(y=x+2\).
+[G 2.166]
+## 2.467
+? Vad går \(e^{-x}\) mot när \(x\) blir stort? Vad är \(f(0)\)?
+# Vågrät asymptot: \(e^{-x}\) går mot 0 när \(x\to\infty\)
+$ e^{-x}+1\to1
+Grafen närmar sig linjen \(y=1\).
+# Skärning med \(y\)-axeln: sätt \(x=0\)
+$ f(0)=e^0+1=2
+# Derivatans tecken visar att grafen avtar
+$ f'(x)=-e^{-x}\lt0
+[G 2.467]
+= Asymptoten är \(y=1\). Grafen går genom \((0, 2)\), är avtagande och ligger hela tiden ovanför asymptoten.
+## 2.114
+? För vilket \(x\) blir nämnaren 0? Vilken del av uttrycket går mot 0 när \(|x|\) blir stort? I d) behövs en division.
+a)
+# Lodrät asymptot: nämnaren är 0 men inte täljaren
+$ x+3=0
+$ x=-3
+# Vågrät asymptot: bråktermen går mot 0 när \(|x|\) är stort
+$ \frac{4}{x+3}\to0
+Grafen närmar sig linjen \(y=-2\).
+= \(x=-3\) och \(y=-2\).
+b)
+# Lodrät asymptot: nämnaren är 0 men inte täljaren
+$ x+4=0
+$ x=-4
+# Vågrät asymptot: dela täljare och nämnare med \(x\)
+$ \frac{2x+1}{x+4}=\frac{2+\frac1x}{1+\frac4x}\to2
+c)
+# Lodrät asymptot: nämnaren är 0
+$ x=0
+# Sned asymptot: bråktermen går mot 0 när \(|x|\) är stort
+$ \frac1x\to0
+Grafen närmar sig linjen \(y=2x-3\).
+d)
+# Dividera täljaren med nämnaren
+$ \frac{x^2-3}{x+2}=x-2+\frac{1}{x+2}
+# Lodrät asymptot: nämnaren är 0 men inte täljaren
+$ x+2=0
+$ x=-2
+# Sned asymptot: bråktermen går mot 0 när \(|x|\) är stort
+$ \frac{1}{x+2}\to0
+Grafen närmar sig linjen \(y=x-2\).
+= \(x=-2\) och \(y=x-2\).
+## 2.170
+? För vilket \(x\) blir nämnaren 0? Vad händer med bråktermen när \(|x|\) blir stort?
+# Lodrät asymptot: nämnaren är 0 men inte täljaren
+$ x+4=0
+$ x=-4
+# Sned asymptot: bråktermen går mot 0 när \(|x|\) är stort
+$ -\frac{2}{x+4}\to0
+Grafen närmar sig linjen \(y=\frac12x-2\).
+[G 2.170]
+## 2.468
+? Faktorisera nämnaren. Vilket tecken har nämnaren mellan och utanför nollställena?
+# Lodrät asymptot: nämnaren är 0 men inte täljaren
+$ x^2-4=(x-2)(x+2)=0
+$ x=\pm2
+# Vågrät asymptot: nämnaren växer men täljaren är 1
+$ \frac{1}{x^2-4}\to0
+# Funktionen har samma tecken som nämnaren
+För \(x\lt-2\) och \(x\gt2\) är \(x^2\gt4\), så nämnaren är positiv. Mellan \(-2\) och 2 är den negativ.
+[G 2.468]
+= Asymptoterna är \(x=-2\), \(x=2\) och \(y=0\). Grafen är positiv för \(x\lt-2\) och \(x\gt2\) och negativ för \(-2\lt x\lt2\).
+## 2.469
+? Rotuttrycket ligger nära \(|x|\) när \(|x|\) är stort. Vad är \(|x|\) för negativa \(x\)?
+# För stora \(|x|\) är \(\sqrt{x^2+1}\approx|x|\)
+För \(x\gt0\) är \(|x|=x\), och för \(x\lt0\) är \(|x|=-x\).
+# Åt höger närmar sig grafen linjen \(y=2x\)
+$ f(x)-2x=\sqrt{x^2+1}-x\to0
+# Åt vänster närmar sig grafen linjen \(y=0\)
+$ f(x)=x+\sqrt{x^2+1}\to0
+# Funktionen är alltid positiv
+Eftersom \(\sqrt{x^2+1}\gt|x|\) är \(f(x)\gt0\) för alla \(x\).
+[G 2.469]
+= Åt höger är \(y=2x\) asymptot, och åt vänster är \(y=0\) asymptot. Grafen ligger hela tiden över \(x\)-axeln.
+## 2.169
+? För vilket \(x\) blir nämnaren 0? Vad händer med bråktermen när \(|x|\) blir stort?
+# Lodrät asymptot: nämnaren är 0 men inte täljaren
+$ 2x+1=0
+$ x=-\frac12
+# Vågrät asymptot: bråktermen går mot 0 när \(|x|\) är stort
+$ \frac{5}{2x+1}\to0
+Grafen närmar sig linjen \(y=3\).
+[G 2.169]
+## 2.470
+? Kan nämnaren bli 0? Använd kvotregeln för att hitta extrempunkterna.
+# Undersök om nämnaren kan bli 0
+Eftersom \(x^2+1\ge1\) finns ingen lodrät asymptot.
+# Vågrät asymptot: dela täljare och nämnare med \(x^2\)
+$ \frac{x}{x^2+1}=\frac{\frac1x}{1+\frac{1}{x^2}}\to0
+# Kvotregeln: \(\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\)
+$ f'(x)=\frac{1\cdot(x^2+1)-x\cdot2x}{(x^2+1)^2}=\frac{1-x^2}{(x^2+1)^2}
+$ 1-x^2=0
+$ x=\pm1
+# Undersök derivatans tecken
+% f x: - -1 + 1 -
+# Bestäm \(y\)-koordinaterna
+$ f(-1)=-\frac12\qquad f(1)=\frac12
+[G 2.470]
+= Asymptoten är \(y=0\). Minimipunkten är \(\left(-1, -\frac12\right)\) och maximipunkten är \(\left(1, \frac12\right)\).
+## 2.156
+? Dividera täljaren med nämnaren. Kan resttermen bli 0?
+# Dividera täljaren med nämnaren
+$ \frac{x^2+2x+3}{x+1}=x+1+\frac{2}{x+1}
+a)
+# Lodrät asymptot: nämnaren är 0 men inte täljaren
+$ x+1=0
+$ x=-1
+# Sned asymptot: bråktermen går mot 0 när \(|x|\) är stort
+$ \frac{2}{x+1}\to0
+Grafen närmar sig linjen \(y=x+1\).
+= \(x=-1\) och \(y=x+1\).
+b)
+# Sätt funktionen lika med asymptoten
+$ x+1+\frac{2}{x+1}=x+1
+$ \frac{2}{x+1}=0
+Täljaren är 2, så bråket är aldrig 0. Ekvationen saknar lösning.
+= Nej. Grafen skär asymptoten bara om \(\frac{2}{x+1}=0\), och det saknar lösning.
+## 2.157
+? För vilket \(x\) blir nämnaren 0? Dela täljare och nämnare med \(x\) för att se vad som händer när \(|x|\) blir stort.
+# Lodrät asymptot: nämnaren är 0 men inte täljaren
+$ 4x+1=0
+$ x=-\frac14
+# Vågrät asymptot: dela täljare och nämnare med \(x\)
+$ \frac{2x+3}{4x+1}=\frac{2+\frac3x}{4+\frac1x}\to\frac24=\frac12
+## 2.159
+? För vilket \(x\) blir nämnaren 0? Vad händer med bråktermen när \(|x|\) blir stort? För extrempunkterna löser du \(f'(x)=0\).
+# Lodrät asymptot: nämnaren är 0 men inte täljaren
+$ x-1=0
+$ x=1
+# Sned asymptot: bråktermen går mot 0 när \(|x|\) är stort
+$ \frac{1}{x-1}\to0
+Grafen närmar sig linjen \(y=x\).
+# Derivera och sätt derivatan lika med 0
+$ f'(x)=1-\frac{1}{(x-1)^2}
+$ (x-1)^2=1
+$ x_1=0\qquad x_2=2
+# Undersök derivatans tecken
+Derivatan är positiv när \((x-1)^2\gt1\) och negativ när \((x-1)^2\lt1\). Den byter från plus till minus i \(x=0\) och från minus till plus i \(x=2\).
+# Bestäm \(y\)-koordinaterna
+$ f(0)=0+\frac{1}{-1}=-1
+$ f(2)=2+\frac11=3
+[G 2.159]
+= Asymptoterna är \(x=1\) och \(y=x\). Maximipunkten är \((0, -1)\) och minimipunkten är \((2, 3)\). Vänster gren ligger under linjen \(y=x\) och går mot \(-\infty\) nära \(x=1\). Höger gren ligger över linjen och går mot \(\infty\) nära \(x=1\).
+## 2.178
+? För vilket \(x\) blir nämnaren 0? Vad händer med bråktermen när \(|x|\) blir stort?
+a)
+# Lodrät asymptot: nämnaren är 0 men inte täljaren
+$ x+3=0
+$ x=-3
+b)
+# Sned asymptot: bråktermen går mot 0 när \(|x|\) är stort
+$ \frac{6}{x+3}\to0
+Grafen närmar sig linjen \(y=2x-1\).
+c)
+# Uttrycket är en linje plus en bråkterm
+Bråktermen växer obegränsat nära \(x=-3\) och går mot 0 när \(|x|\) är stort. Då är bara linjen \(2x-1\) kvar.
+## 2.200
+? För vilket \(x\) blir nämnaren 0? Dela täljare och nämnare med \(x\) för att se vad som händer när \(|x|\) blir stort.
+# Lodrät asymptot: nämnaren är 0 men inte täljaren
+$ x-4=0
+$ x=4
+# Vågrät asymptot: dela täljare och nämnare med \(x\)
+$ \frac{3x+2}{x-4}=\frac{3+\frac2x}{1-\frac4x}\to3
+## 2.203
+? Dividera täljaren med nämnaren. Vad händer med resttermen när \(|x|\) blir stort? För extrempunkterna löser du \(f'(x)=0\).
+# Dividera täljaren med nämnaren
+$ \frac{x^2+3}{x+1}=x-1+\frac{4}{x+1}
+a)
+# Sned asymptot: bråktermen går mot 0 när \(|x|\) är stort
+$ \frac{4}{x+1}\to0
+Grafen närmar sig linjen \(y=x-1\).
+= \(y=x-1\).
+b)
+# Derivera och sätt derivatan lika med 0
+$ f'(x)=1-\frac{4}{(x+1)^2}
+$ (x+1)^2=4
+$ x_1=-3\qquad x_2=1
+# Undersök derivatans tecken
+Derivatan är positiv när \((x+1)^2\gt4\) och negativ när \((x+1)^2\lt4\). Den byter från plus till minus i \(x=-3\) och från minus till plus i \(x=1\).
+# Bestäm \(y\)-koordinaterna
+$ f(-3)=\frac{9+3}{-2}=-6
+$ f(1)=\frac{1+3}{2}=2
+[G 2.203]
+= Maximipunkten är \((-3, -6)\) och minimipunkten är \((1, 2)\).
+## 2.220
+? För vilket \(x\) blir nämnaren 0? Vad händer med bråktermen när \(|x|\) blir stort?
+# Lodrät asymptot: nämnaren är 0 men inte täljaren
+$ x+3=0
+$ x=-3
+# Vågrät asymptot: bråktermen går mot 0 när \(|x|\) är stort
+$ \frac{5}{x+3}\to0
+Grafen närmar sig linjen \(y=2\).
+## 2.236
+? För vilket \(x\) blir nämnaren 0? Vad händer med bråktermen när \(|x|\) blir stort?
+a)
+# Lodrät asymptot: nämnaren är 0 men inte täljaren
+$ x+2=0
+$ x=-2
+b)
+# Sned asymptot: bråktermen går mot 0 när \(|x|\) är stort
+$ \frac{5}{x+2}\to0
+Grafen närmar sig linjen \(y=2x-3\).
+c)
+# Undersök bråktermen nära \(x=-2\) och för stora \(|x|\)
+Nära \(x=-2\) är nämnaren nästan 0, så bråket växer obegränsat. För stora \(|x|\) är nämnaren stor, så bråket går mot 0.
+## 2.241
+? Vilket tecken har bråktermen till höger och till vänster om \(x=2\)?
+# Bråktermens tecken visar på vilken sida grafen ligger
+För \(x\gt2\) är \(\frac{4}{x-2}\gt0\), så grafen ligger över linjen \(y=x-2\). För \(x\lt2\) är bråktermen negativ, så grafen ligger under linjen.
+# Nära \(x=2\) växer bråktermen obegränsat
+Höger gren går mot \(\infty\) och vänster gren går mot \(-\infty\).
+# Bestäm extrempunkterna med \(f'(x)=0\)
+$ f'(x)=1-\frac{4}{(x-2)^2}
+$ (x-2)^2=4
+$ x_1=0\qquad x_2=4
+$ f(0)=-4\qquad f(4)=4
+[G 2.241]
+= Grafen ligger över linjen \(y=x-2\) för \(x\gt2\) och under den för \(x\lt2\). Den har en maximipunkt i \((0, -4)\) och en minimipunkt i \((4, 4)\).
+## 2.471
+? Skriv \(|x|\) utan absolutbelopp för \(x\gt0\) och för \(x\lt0\).
+# Lodrät asymptot: nämnaren är 0 men inte täljaren
+$ x-1=0
+$ x=1
+# För \(x\gt0\) är \(|x|=x\)
+$ \frac{x}{x-1}=\frac{1}{1-\frac1x}\to1
+# För \(x\lt0\) är \(|x|=-x\)
+$ \frac{-x}{x-1}=\frac{-1}{1-\frac1x}\to-1
+[G 2.471]
+= Asymptoterna är \(x=1\), \(y=1\) åt höger och \(y=-1\) åt vänster. De är olika eftersom \(|x|=x\) för \(x\gt0\) men \(|x|=-x\) för \(x\lt0\).
+## 2.472
+? Vad händer med \(\ln x\) när \(x\) närmar sig 0? Använd kvotregeln för att hitta extrempunkten.
+# Lodrät asymptot: undersök \(x\) nära 0
+När \(x\) närmar sig 0 från höger går \(\ln x\) mot \(-\infty\). Då går också \(\frac{\ln x}{x}\) mot \(-\infty\).
+# Vågrät asymptot: \(x\) växer snabbare än \(\ln x\)
+$ \frac{\ln x}{x}\to0
+# Kvotregeln: \(\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\)
+$ f'(x)=\frac{\frac1x\cdot x-\ln x\cdot1}{x^2}=\frac{1-\ln x}{x^2}
+$ 1-\ln x=0
+$ x=e
+# Teckentabell för \(x\gt0\)
+% f x: + e -
+$ f(e)=\frac{\ln e}{e}=\frac1e
+[G 2.472]
+= Asymptoterna är \(x=0\) och \(y=0\). Maximipunkten är \(\left(e, \frac1e\right)\).
+## 2.254
+? Vad händer med bråktermen när \(|x|\) blir stort? Jämför det som är kvar med \(y=-2x+5\).
+# Sned asymptot: bråktermen går mot 0 när \(|x|\) är stort
+$ \frac{3}{x-4}\to0
+Grafen närmar sig linjen \(y=ax+b\).
+# Jämför \(y=ax+b\) med \(y=-2x+5\)
+$ a=-2\qquad b=5
+# Lodrät asymptot: nämnaren är 0 men inte täljaren
+$ x-4=0
+$ x=4
+## 2.261
+? För vilket \(x\) blir nämnaren 0? Vad händer med bråktermen när \(|x|\) blir stort?
+# Lodrät asymptot: nämnaren är 0 men inte täljaren
+$ x-5=0
+$ x=5
+# Sned asymptot: bråktermen går mot 0 när \(|x|\) är stort
+$ \frac{7}{x-5}\to0
+Grafen närmar sig linjen \(y=3x+2\).
+## 2.534
+# Vågrät asymptot: dela täljare och nämnare med \(x\)
+$ \frac{3x+1}{x-1}=\frac{3+\frac1x}{1-\frac1x}\to3
+= \(y=3\).
+## 3.523
+? För vilket \(x\) blir nämnaren 0? Vad händer med bråktermen när \(|x|\) blir stort? Kan bråktermen bli 0?
+a)
+# Lodrät asymptot: nämnaren är 0 men inte täljaren
+$ x-1=0
+$ x=1
+= \(x=1\).
+b)
+# Vågrät asymptot: bråktermen går mot 0 när \(|x|\) är stort
+$ \frac{4}{x-1}\to0
+Grafen närmar sig linjen \(y=1\).
+= \(y=1\).
+c)
+# Ett bråk är 0 bara om täljaren är 0
+Täljaren är 4, så \(\frac{4}{x-1}\) är aldrig 0.
+$ y=\frac{4}{x-1}+1\ne1
+= \(y\) kan aldrig anta värdet 1.
+## 3.524
+? För vilket \(x\) blir nämnaren 0? Vad händer med bråktermen när \(|x|\) blir stort?
+a)
+# Lodrät asymptot: nämnaren är 0 men inte täljaren
+$ x+1=0
+$ x=-1
+= \(x=-1\).
+b)
+# Vågrät asymptot: bråktermen går mot 0 när \(|x|\) är stort
+$ -\frac{3}{x+1}\to0
+Grafen närmar sig linjen \(y=-2\).
+= \(y=-2\).
+## 2.642
+? Vilka linjer närmar sig grafen utan att nå fram till dem?
+# Asymptoterna är linjer som grafen närmar sig
+Den streckade lodräta linjen går genom \(-2\) på \(x\)-axeln. Den streckade vågräta linjen går genom 1 på \(y\)-axeln.
+## 2.643
+? Vilka asymptoter har grafen? Vilket tecken måste bråktermen ha till höger om den lodräta asymptoten?
+# Asymptoterna ger funktionens form
+I figuren är asymptoterna \(x=1\) och \(y=2\).
+$ f(x)=2+\frac{c}{x-1}
+# Bestäm tecknet på \(c\)
+Till höger om \(x=1\) ligger grafen under linjen \(y=2\). Där är \(x-1\) positivt, så \(c\) måste vara negativt.
+# Kontrollera med en punkt på grafen
+Grafen skär \(y\)-axeln i 5.
+$ f(0)=2+\frac{c}{-1}=5
+$ c=-3
+## 2.644
+? Dela täljare och nämnare med \(x\). Vilka termer går mot 0?
+# Vågrät asymptot: dela täljare och nämnare med \(x\)
+$ \frac{6x-1}{2x+5}=\frac{6-\frac1x}{2+\frac5x}\to\frac62=3
+## 2.645
+? Kan nämnaren bli 0? Vad händer med funktionen när \(|x|\) blir stort?
+# Undersök om nämnaren kan bli 0
+Eftersom \(x^2+1\ge1\) finns ingen lodrät asymptot.
+# Vågrät asymptot: nämnaren växer men täljaren är 4
+$ \frac{4}{x^2+1}\to0
+Grafen närmar sig linjen \(y=0\).
+## 2.646
+? Faktorisera nämnaren och bestäm dess nollställen. Är täljaren också 0 där?
+# Lodrät asymptot: nämnaren är 0 men inte täljaren
+$ x^2+x-6=(x+3)(x-2)=0
+$ x_1=-3\qquad x_2=2
+Täljaren \(x+1\) är \(-2\) respektive 3, alltså inte 0.
+## 2.647
+? Dela täljare och nämnare med \(x\). Vad går \(f(x)\) mot?
+# Vågrät asymptot: dela täljare och nämnare med \(x\)
+$ \frac{ax+3}{x-4}=\frac{a+\frac3x}{1-\frac4x}\to a
+# Asymptoten ska vara \(y=5\)
+$ a=5
