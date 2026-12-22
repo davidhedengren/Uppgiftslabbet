@@ -3005,3 +3005,18 @@ test('samhällsvetenskapsprogrammet (5.103–5.128): steglistor, inga förbjudna
   assert.doesNotMatch(id('5.122').t, /qquad/);
   assert.match(id('5.117').s, /6\\pm\\sqrt6/);
 });
+
+test('samhällsvetenskapsprogrammet (5.129–5.188): steglistor med formel i rubriken', () => {
+  const ids = ['5.129', '5.130', '5.131', '5.132', '5.133', '5.134', '5.135', '5.136', '5.168', '5.169', '5.174', '5.178',
+    '5.183', '5.184', '5.185', '5.186', '5.187', '5.188'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, q.alternativ]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|aligned|gathered|alltså|[Uu]ngefär|dessutom|\bCa\b|extrapol|[Ee]levens/, x);
+    assert.doesNotMatch(q.s, /facit-rubrik">—</, x);
+    if (x !== '5.168') assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    if (q.alternativ) assert.ok(q.alternativ.filter(a => a.ratt).some(a => q.s.includes('<strong>Svar:</strong> ' + a.txt)), x);
+  }
+  assert.doesNotMatch(id('5.131').t, /qquad/);
+  assert.match(id('5.174').s, /1\{,\}0137/);
+});

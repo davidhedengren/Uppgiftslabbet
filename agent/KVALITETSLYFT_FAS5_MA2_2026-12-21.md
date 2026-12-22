@@ -4136,4 +4136,20 @@ Svaren är kontrollräknade och oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
 
-Nästa: `samhallsvetenskapsprogrammet` 5.129–5.188.
+Nästa: `samhallsvetenskapsprogrammet` 5.129–5.188, se nedan.
+
+## `samhallsvetenskapsprogrammet`, andra delen: 5.129–5.188 (området klart)
+
+18 uppgifter (`tools/bygg-fas5-ma2-samhalle-b-2026-12-22.py`).
+
+- Facit med tomma rubriker har fått steglistor.
+- Skärningarna i 5.131 löses grafiskt i GeoGebra.
+- 5.174 löses med logaritmer och kontrolleras grafiskt.
+- 5.183–5.188 hade rubriker utan formel. Nu visar en rubrik i varje uppgift räkningen.
+- Ledtråden i 5.136 talar om Sofia, inte om ”eleven”.
+
+Svaren är kontrollräknade och oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `vard_omsorgsprogrammet` (49).
