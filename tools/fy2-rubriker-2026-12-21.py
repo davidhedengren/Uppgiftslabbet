@@ -30,6 +30,8 @@ TEXT = {
               ('Bestäm det största varvtalet om banan är horisontell. Bortse då från tyngdkraften.', 'Bestäm den högsta frekvensen om banan är vågrät. Bortse då från tyngdkraften.'),
               ('Bestäm det största varvtalet om banan är vertikal.', 'Bestäm den högsta frekvensen om banan är lodrät.')],
     '2.80': [('ges av v≈331+0,60·T, där T är', r'ges av \(v=331+0{,}60T\), där \(T\) är')],
+    '2.149': [('När personen går 0,80 m åt sidan når hon den första maximilinjen.', 'När personen har gått 0,80 m åt sidan hörs det första maximumet.')],
+    '2.625': [('Det första ljudmaximumet hör hon i P', 'Det första ljudmaximumet hörs i P')],
     # Samma fjädrar som i 2.174 a
     '2.184': [('fjäderkonstanterna 150 N/m och 250 N/m', 'fjäderkonstanterna 240 N/m och 360 N/m')],
     '2.505': [('Bestäm spännkraften i snöret i lägsta punkten.', 'Bestäm snörkraften i lägsta punkten.')],

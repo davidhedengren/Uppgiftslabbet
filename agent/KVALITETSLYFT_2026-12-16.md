@@ -596,3 +596,5 @@ Bilderna visar dagens vy bredvid förslaget. Lokala tester av Uppgiftslabbet e86
 2026-12-22, Claude. Fas 5, [Fy2, rubriker och formler i facit](FY2_RUBRIKER_2026-12-22.md), rond 3. 88 facit om vågrörelser och stående vågor. Inga tal har ändrats. 1118 facit i Fy2 återstår.
 
 2026-12-22, Claude. Fas 5, [Fy2, rubriker och formler i facit](FY2_RUBRIKER_2026-12-22.md), rond 4. 93 facit om ljud. Inga svar har ändrats. 1025 facit i Fy2 återstår.
+
+2026-12-22, Claude. Fas 5, [Fy2, rubriker och formler i facit](FY2_RUBRIKER_2026-12-22.md), rond 5. 77 facit om interferens. Inga svar har ändrats. 948 facit i Fy2 återstår.

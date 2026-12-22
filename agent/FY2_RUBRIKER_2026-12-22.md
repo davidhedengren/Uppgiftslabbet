@@ -23,6 +23,7 @@ Kvalitetslyftet fas 5, påbörjat 2026-12-22 (Claude Code). 1 471 av 1 928 facit
 | Stående vågor (`staende_vagor`) | 55 | 2026-12-22 |
 | Ljud och hörsel (`ljud_horsel`) | 44 | 2026-12-22 |
 | Ljudvågor (`ljudvagor`) | 49 | 2026-12-22 |
+| Interferens (`interferens`) | 77 | 2026-12-22 |
 
 ## Ronder
 
@@ -61,6 +62,13 @@ Kvalitetslyftet fas 5, påbörjat 2026-12-22 (Claude Code). 1 471 av 1 928 facit
 - Kunskapsgymmet visar inte hela kortets `kgInstruktion` på delkorten. Delkort som räknar med ett tabellvärde har därför fått en egen, även åtta kort i Fysik 1. `tools/fy-instruktion-delkort-2026-12-22.test.js` vaktar det.
 - Ljudnivån heter \(L\) överallt. Tidigare blandades \(L\) och \(\beta\).
 
+### Rond 5, 2026-12-22
+
+- Alla facit följer samma gång: avstånden med Pythagoras sats, vägskillnaden och sedan jämförelsen med våglängden.
+- Motfas förklaras med att vågtopp möter vågdal, inte med fasvinklar i radianer (2.124 och 2.160).
+- 2.161 provar frekvenserna i en tabell i stället för att lösa ett heltalsvillkor.
+- Ledtrådarna avslöjar inte längre att vägskillnaden är en halv våglängd.
+
 ## Kvar att göra
 
-- 1025 facit utan rubriker.
+- 948 facit utan rubriker.
