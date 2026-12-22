@@ -16,6 +16,8 @@ Från början saknade 1 185 av 1 784 facit rubriker.
 | Rekursionsformler (`rekursionsformler`) | 30 | 2026-12-22 |
 | Multiplikations- och additionsprincipen (`mult_add_principen`) | 50 | 2026-12-22 |
 | Lådprincipen (`ladprincipen`) | 41 | 2026-12-22 |
+| Permutationer (`permutationer`) | 57 | 2026-12-22 |
+| Kombinationer (`kombinationer`) | 70 | 2026-12-22 |
 
 ### Rond 1, 2026-12-22
 
@@ -40,6 +42,13 @@ Från början saknade 1 185 av 1 784 facit rubriker.
 - Inledningen till 1.172 visade decimaltalet 1,2 i stället för talen 1, 2, …
 - Bevis med lådprincipen har alltid samma gång: lådor och föremål, hur många som ryms, slutsats.
 
+### Rond 4, 2026-12-22
+
+- 16 kort frågade samma sak som ett annat kort, till exempel pokerhanden på tre kort och hockeylaget på två. De har fått nya tal eller nya sammanhang: 1.74, 1.154, 1.196, 1.216, 1.467, 1.469, 1.590, 1.596, 1.597, 1.599, 1.600, 1.601, 1.629, 1.642 och 1.740 b och c.
+- Rubriken säger om ordningen spelar roll (permutationer) eller inte (kombinationer). Den återkommande textraden ”Eftersom bara vilka objekt som väljs är viktiga …” är borttagen.
+- 1.91 och 1.217 har fallen i en tabell i stället för i en lång summa.
+- Svarens enhet stämmer med frågan. ”ord” och ”sätt” stod på kort som frågar efter koder och rader.
+
 ## Kvar att göra
 
-- 940 facit utan rubriker.
+- 813 facit utan rubriker.

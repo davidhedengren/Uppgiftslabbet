@@ -21,6 +21,32 @@ FACIT = {
 NYA = {
 }
 TEXT = {
+    # Permutationer och kombinationer: samma uppgift på två kort
+    '1.74': [('Tio personer ska', 'Nio personer ska')],
+    '1.196': [('Fem elever och tre lärare', 'Fyra elever och tre lärare')],
+    '1.590': [('Hur många olika bokstavskoder kan bildas av bokstäverna L, A, R och S om exakt tre bokstäver ska användas utan upprepning?',
+               'Hur många olika bokstavskoder med tre bokstäver kan bildas av bokstäverna i ordet FYSIK? Varje bokstav får användas högst en gång.')],
+    '1.467': [('11 olika personer sitter runt ett runt bord. Rotationer räknas som samma placering.',
+               'Nio personer sätter sig runt ett runt bord. Två placeringar räknas som samma om den ena är en vridning av den andra.')],
+    '1.740': [('med 6 bokstäver kan bildas av bokstäverna i PAPPAN', 'med 8 bokstäver kan bildas av bokstäverna i KOKOSNÖT'),
+              ('kan bildas av bokstäverna i MATEMATIK', 'kan bildas av bokstäverna i PARALLELL')],
+    '1.154': [('Hur många femkortshänder kan väljas', 'Hur många olika händer med tre kort kan väljas')],
+    '1.642': [('En pokerhand består av 5 kort ur en vanlig kortlek med 52 kort.', 'I ett kortspel med 40 olika kort får varje spelare 4 kort.'),
+              ('Hur många olika pokerhänder finns det?', 'Hur många olika uppsättningar kort kan en spelare få?')],
+    '1.216': [('bland 7 personer från avdelning A och 6 personer från avdelning B', 'bland 8 personer från avdelning A och 5 personer från avdelning B')],
+    '1.469': [('En grupp på 5 personer ska väljas bland 17 personer. Fyra personer har en särskild kompetens.', 'Du ska ta med dig 4 av 12 böcker på semestern. Fem av böckerna är deckare.'),
+              ('Hur många grupper innehåller minst två av de fyra?', 'Hur många urval innehåller minst två deckare?')],
+    '1.596': [('På Lotto väljer man 7 nummer av 35 möjliga och ordningen spelar ingen roll. Hur många olika rader finns?',
+               'På Vikinglotto väljer man 6 nummer av 48 möjliga. Ordningen spelar ingen roll. Hur många olika rader finns det?')],
+    '1.597': [('I ett möte finns 4 deltagare från Norge, 5 från Sverige och 3 från Danmark. Hur många delegationer med tre personer kan bildas om exakt en från varje land ska vara med?',
+               'På en restaurang arbetar 6 kockar, 8 servitörer och 4 diskare. Till ett kvällspass behövs en av varje. På hur många sätt kan personalen till passet väljas?')],
+    '1.598': [('I ett möte finns', 'På ett möte finns')],
+    '1.599': [('I ett möte finns 4 deltagare från Norge, 5 från Sverige och 3 från Danmark. Hur många delegationer med tre personer kan bildas om exakt två ska vara från Sverige?',
+               'I en hylla står 6 olika matematikböcker och 4 olika fysikböcker. Du ska låna två matematikböcker och en fysikbok. På hur många sätt kan du välja böckerna?')],
+    '1.600': [('Ett hockeylag har 3 målvakter, 10 backar och 15 forwards.', 'Ett innebandylag har 2 målvakter, 8 backar och 9 forwards.')],
+    '1.601': [('I en tennisklubb finns 10 kvinnor och 10 män.', 'I en badmintonklubb finns 8 kvinnor och 6 män.')],
+    '1.629': [('En bartender har 10 olika smaksirap. Två av dem, mynta och chili, passar inte ihop.', 'En glassbar har 9 olika smaker. Två av dem, mynta och chili, passar inte ihop.'),
+              ('På hur många sätt kan hon välja 4 sirap om inte både mynta och chili får komma med?', 'På hur många sätt kan man välja 4 olika smaker om inte både mynta och chili får vara med?')],
     # Kombinatorik: samma uppgift på två kort
     '1.575': [('Hur många femsiffriga tal kan bildas med siffrorna 2, 4, 6, 8 och 9', 'Hur många fyrsiffriga tal kan bildas med siffrorna 3, 5, 7 och 8')],
     '1.577': [('Hur många udda tresiffriga tal kan bildas av siffrorna 1, 2, 4 och 6', 'Hur många jämna tresiffriga tal kan bildas av siffrorna 1, 2, 4 och 5')],

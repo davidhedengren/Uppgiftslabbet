@@ -1,0 +1,709 @@
+## 1.21
+? Blir det en ny grupp om samma spelare väljs i en annan ordning?
+# Kombinationer: ordningen spelar ingen roll
+$ \binom{23}{5}=\frac{23!}{5!\cdot18!}=33 649
+= 33 649 grupper.
+## 1.27
+? Blir det en ny hand om korten kommer i en annan ordning?
+# Kombinationer: ordningen spelar ingen roll
+En hand bestäms bara av vilka fem kort som ingår.
+$ \binom{52}{5}=\frac{52!}{5!\cdot47!}=2 598 960
+= 2 598 960 händer.
+## 1.28
+? Vad står talen \(n\) och \(k\) för? Spelar ordningen någon roll?
+# Förklara med ord
+\(\binom nk\) är antalet sätt att välja \(k\) objekt bland \(n\) olika objekt när ordningen inte spelar någon roll.
+# Utgå från antalet ordnade urval
+$ P(n,k)=\frac{n!}{(n-k)!}
+# Dividera med antalet ordningar av de valda
+Varje grupp med \(k\) objekt kan ordnas på \(k!\) sätt men ska bara räknas en gång.
+$ \binom nk=\frac{n!}{k!(n-k)!}
+= \(\binom nk\) är antalet sätt att välja \(k\) av \(n\) objekt när ordningen inte spelar roll: \(\binom nk=\frac{n!}{k!(n-k)!}\).
+## 1.465
+? Hur många av de fyra kan ingå i gruppen? Hur många väljs då bland de andra?
+# Dela upp i fall efter antalet med särskild kompetens
+De andra väljs bland de \(13-4=9\) personer som saknar kompetensen.
+$ \text{2 av de fyra:}\quad\binom42\binom93=6\cdot84=504
+$ \text{3 av de fyra:}\quad\binom43\binom92=4\cdot36=144
+$ \text{4 av de fyra:}\quad\binom44\binom91=1\cdot9=9
+# Additionsprincipen: addera antalen när bara ett av fallen väljs
+$ 504+144+9=657
+= 657 grupper.
+## 1.466
+? Lägg först det som måste finnas i varje låda. Hur många markörer är då kvar att fördela fritt?
+# Lägg ut de markörer som måste finnas
+$ 20-(2+3+1+2)=12
+# Visa fördelningen med stjärnor och streck
+De 12 markörerna är stjärnor. Tre streck skiljer de fyra lådorna åt. Då finns \(12+3=15\) platser i rad.
+# Välj platserna för strecken
+$ \binom{15}{3}=455
+= 455 sätt.
+## 1.41
+? Hur många kvinnor kan det vara i gruppen? Hur många män väljs då?
+# Dela upp i fall efter antalet kvinnor
+$ \text{3 kvinnor:}\quad\binom73\binom42=35\cdot6=210
+$ \text{4 kvinnor:}\quad\binom74\binom41=35\cdot4=140
+$ \text{5 kvinnor:}\quad\binom75\binom40=21\cdot1=21
+# Additionsprincipen: addera antalen när bara ett av fallen väljs
+$ 210+140+21=371
+= 371 grupper.
+## 1.42
+? Fyll en bil i taget. Hur många personer finns kvar att välja bland till nästa bil?
+# Välj personer till en bil i taget
+Den första bilen får 3 av 12 personer och den andra 4 av de 9 som är kvar. De 5 sista åker i den tredje bilen.
+$ \binom{12}{3}\binom94=220\cdot126=27 720
+= 27 720 sätt.
+## 1.43
+? Vilka par räknar högerledet? Dela upp samma par i två sorter.
+# Högerledet räknar alla par bland \(n+1\) personer
+Tänk på en grupp med \(n+1\) personer, där en heter P. Antalet par är \(\binom{n+1}{2}\).
+# Dela upp paren i två fall
+$ \text{Par utan P:}\quad\binom n2
+$ \text{Par med P:}\quad\binom n1
+I det första fallet väljs två av de \(n\) andra personerna. I det andra väljs en av dem till P.
+# Additionsprincipen: addera antalen när bara ett av fallen väljs
+Varje par hör till exakt ett av fallen.
+$ \binom n2+\binom n1=\binom{n+1}{2}
+= Båda leden räknar paren bland \(n+1\) personer. Vänsterledet delar upp dem i par utan P och par med P.
+## 1.48
+? Hur kan de fem platserna fördelas mellan programmen så att villkoret är uppfyllt?
+# Dela upp i fall efter antalet elever från varje program
+$ \text{2 från NA och 3 från TE:}\quad\binom72\binom63=21\cdot20=420
+$ \text{3 från NA och 2 från TE:}\quad\binom73\binom62=35\cdot15=525
+# Additionsprincipen: addera antalen när bara ett av fallen väljs
+$ 420+525=945
+= 945 sätt.
+## 1.79
+? Blir det ett nytt urval om samma sensorer väljs i en annan ordning?
+# Kombinationer: ordningen spelar ingen roll
+$ \binom{12}{4}=\frac{12!}{4!\cdot8!}=\frac{12\cdot11\cdot10\cdot9}{4\cdot3\cdot2\cdot1}=495
+= 495 urval.
+## 1.80
+? Blir det en ny pizza om samma toppings läggs på i en annan ordning?
+# Kombinationer: ordningen spelar ingen roll
+$ \binom93=\frac{9!}{3!\cdot6!}=\frac{9\cdot8\cdot7}{3\cdot2\cdot1}=84
+= 84 pizzor.
+## 1.81
+? Hur kan de sex platserna fördelas mellan grupperna så att villkoret är uppfyllt?
+# Dela upp i fall efter antalet elever från varje grupp
+$ \text{2 från A och 4 från B:}\quad\binom82\binom74=28\cdot35=980
+$ \text{3 från A och 3 från B:}\quad\binom83\binom73=56\cdot35=1 960
+$ \text{4 från A och 2 från B:}\quad\binom84\binom72=70\cdot21=1 470
+# Additionsprincipen: addera antalen när bara ett av fallen väljs
+$ 980+1 960+1 470=4 410
+= 4 410 kommittéer.
+## 1.82
+? Hur många målvakter och hur många utespelare ska väljas?
+# Välj målvakt och utespelare var för sig
+$ \text{Målvakt:}\quad\binom31=3
+$ \text{Utespelare:}\quad\binom{12}{4}=495
+# Multiplikationsprincipen: varje val kan kombineras med de andra
+$ 3\cdot495=1 485
+= 1 485 lag.
+## 1.83
+? Vilka prov uppfyller inte villkoret? Är de lättare att räkna?
+# Räkna alla urval
+$ \binom{14}{5}=2 002
+# Räkna proven som bara har ett område
+$ \text{Bara algebra:}\quad\binom85=56
+$ \text{Bara kombinatorik:}\quad\binom65=6
+# Dra bort dem som inte är tillåtna
+$ 2 002-56-6=1 940
+= 1 940 prov.
+## 1.84
+? Vilka team uppfyller inte villkoret? Är de lättare att räkna?
+# Räkna alla urval
+$ \binom{12}{5}=792
+# Räkna teamen utan A och B
+Alla fem väljs bland de 10 andra.
+$ \binom{10}{5}=252
+# Dra bort dem som inte är tillåtna
+$ 792-252=540
+= 540 team.
+## 1.85
+? Vilka urval är inte tillåtna? Hur många idéer väljs i dem utöver A och B?
+# Räkna alla urval
+$ \binom{10}{4}=210
+# Räkna urvalen med både A och B
+A och B är redan valda. Välj 2 av de 8 andra idéerna.
+$ \binom82=28
+# Dra bort dem som inte är tillåtna
+$ 210-28=182
+= 182 urval.
+## 1.86
+? Vilka prov uppfyller inte villkoret? Kan ett prov sakna två områden?
+# Räkna alla urval
+$ \binom{12}{6}=924
+# Räkna proven där ett område saknas
+$ \text{Utan analys:}\quad\binom86=28
+$ \text{Utan kombinatorik:}\quad\binom76=7
+$ \text{Utan talteori:}\quad\binom96=84
+Inget område har 6 uppgifter. Därför kan inget prov sakna två områden, och inget prov räknas två gånger.
+# Dra bort dem som inte är tillåtna
+$ 924-28-7-84=805
+= 805 prov.
+## 1.87
+? Är paret A och B ett annat par än B och A?
+# Kombinationer: ordningen spelar ingen roll
+$ \binom92=\frac{9\cdot8}{2\cdot1}=36
+= 36 par.
+## 1.88
+? Hur många nya deltagare ska ingå när två är erfarna?
+# Välj ur varje grupp för sig
+$ \text{Erfarna:}\quad\binom42=6
+$ \text{Nya:}\quad\binom83=56
+# Multiplikationsprincipen: varje val kan kombineras med de andra
+$ 6\cdot56=336
+= 336 grupper.
+## 1.89
+? Vilka antal vattenprover är tillåtna? Hur många jordprover väljs då?
+# Dela upp i fall efter antalet vattenprover
+$ \text{0 vattenprover:}\quad\binom75=21
+$ \text{1 vattenprov:}\quad\binom51\binom74=5\cdot35=175
+# Additionsprincipen: addera antalen när bara ett av fallen väljs
+$ 21+175=196
+= 196 urval.
+## 1.90
+? Hur många bilder av varje typ ska väljas?
+# Bestäm antalet av varje typ
+Sex bilder med lika många av varje typ ger 3 landskapsbilder och 3 porträtt.
+# Välj ur varje grupp för sig
+$ \text{Landskapsbilder:}\quad\binom{10}{3}=120
+$ \text{Porträtt:}\quad\binom83=56
+# Multiplikationsprincipen: varje val kan kombineras med de andra
+$ 120\cdot56=6 720
+= 6 720 urval.
+## 1.91
+? Hur många försvarare kan laget ha? Hur kan resten av platserna fördelas i varje fall?
+# Dela upp i fall efter antalet försvarare
+<table><tbody><tr><th>Försvarare</th><th>Mittfältare</th><th>Anfallare</th><th>Antal lag</th></tr><tr><td>2</td><td>1</td><td>3</td><td>\(\binom52\binom51\binom43=200\)</td></tr><tr><td>2</td><td>2</td><td>2</td><td>\(\binom52\binom52\binom42=600\)</td></tr><tr><td>2</td><td>3</td><td>1</td><td>\(\binom52\binom53\binom41=400\)</td></tr><tr><td>3</td><td>1</td><td>2</td><td>\(\binom53\binom51\binom42=300\)</td></tr><tr><td>3</td><td>2</td><td>1</td><td>\(\binom53\binom52\binom41=400\)</td></tr><tr><td>4</td><td>1</td><td>1</td><td>\(\binom54\binom51\binom41=100\)</td></tr></tbody></table>
+# Additionsprincipen: addera antalen när bara ett av fallen väljs
+$ 200+600+400+300+400+100=2 000
+= 2 000 lag.
+## 1.92
+? Vem av A och B är med? Bland hur många väljs sedan de andra?
+# Välj vem av A och B som ska ingå
+$ \binom21=2
+# Välj de andra
+De 4 andra platserna fylls bland de 10 personer som varken är A eller B.
+$ \binom{10}{4}=210
+# Multiplikationsprincipen: varje val kan kombineras med de andra
+$ 2\cdot210=420
+= 420 kommittéer.
+## 1.93
+? Hur många steg har en kortaste väg? Vad skiljer två olika vägar åt?
+# Räkna stegen i en kortaste väg
+Vägen har 5 steg åt höger och 3 steg upp, alltså 8 steg.
+# Välj vilka steg som går upp
+Då är vägen bestämd, eftersom resten går åt höger.
+$ \binom83=56
+= 56 vägar.
+## 1.94
+? De två bestämda uppgifterna är redan med. Hur många fler ska väljas, och bland hur många?
+# Ta med de uppgifter som måste ingå
+Då återstår \(5-2=3\) uppgifter att välja bland de \(8-2=6\) andra.
+# Kombinationer: ordningen spelar ingen roll
+$ \binom63=20
+= 20 prov.
+## 1.124
+? Blir det ett nytt elevråd om samma elever väljs i en annan ordning?
+# Kombinationer: ordningen spelar ingen roll
+$ \binom{11}{3}=\frac{11!}{3!\cdot8!}=165
+= 165 sätt.
+## 1.125
+? Hur kan fyra smaker skiljas åt om burkarna ritas som stjärnor i en rad? Om några burkar måste vara med, hur många är då kvar att välja fritt?
+a)
+# Visa fördelningen med stjärnor och streck
+De 12 burkarna är stjärnor. Tre streck skiljer de fyra smakerna åt. Då finns \(12+3=15\) platser i rad.
+# Välj platserna för strecken
+Två streck bredvid varandra betyder att en smak får noll burkar.
+$ \binom{15}{3}=455
+= 455 sätt.
+b)
+# Ta först en burk av varje smak
+$ 12-4=8
+# Visa fördelningen med stjärnor och streck
+De 8 andra burkarna är stjärnor. Tre streck skiljer smakerna åt. Då finns \(8+3=11\) platser i rad.
+# Välj platserna för strecken
+$ \binom{11}{3}=165
+= 165 sätt.
+## 1.142
+? Vilka antal ekonomer uppfyller inte villkoret? Är de fallen lättare att räkna?
+# Räkna alla urval
+$ \binom{11}{5}=462
+# Räkna kommittéerna med för få ekonomer
+$ \text{0 ekonomer:}\quad\binom65=6
+$ \text{1 ekonom:}\quad\binom51\binom64=5\cdot15=75
+# Dra bort dem som inte är tillåtna
+$ 462-6-75=381
+= 381 kommittéer.
+## 1.154
+? Blir det en ny hand om samma kort dras i en annan ordning?
+# Kombinationer: ordningen spelar ingen roll
+$ \binom{52}{3}=\frac{52\cdot51\cdot50}{3\cdot2\cdot1}=22 100
+= 22 100 händer.
+## 1.156
+? Vilka grupper är inte tillåtna? Hur många personer väljs i dem utöver A och B?
+# Räkna alla urval
+$ \binom{12}{5}=792
+# Räkna grupperna med både A och B
+A och B är redan valda. Välj 3 av de 10 andra personerna.
+$ \binom{10}{3}=120
+# Dra bort dem som inte är tillåtna
+$ 792-120=672
+= 672 grupper.
+## 1.469
+? Vilka urval har för få deckare? Är de lättare att räkna?
+# Räkna alla urval
+$ \binom{12}{4}=495
+# Räkna urvalen med för få deckare
+De andra böckerna är \(12-5=7\) stycken.
+$ \text{0 deckare:}\quad\binom74=35
+$ \text{1 deckare:}\quad\binom51\binom73=5\cdot35=175
+# Dra bort dem som inte är tillåtna
+$ 495-35-175=285
+= 285 urval.
+## 1.214
+? Vilka bakverk måste vara med? Hur många är sedan kvar att välja fritt?
+# Ta först de bakverk som måste ingå
+Ta ett kanelbakverk och ett chokladbakverk.
+$ 7-2=5
+# Visa fördelningen med stjärnor och streck
+De 5 andra bakverken är stjärnor. Tre streck skiljer de fyra sorterna åt. Då finns \(5+3=8\) platser i rad.
+# Välj platserna för strecken
+$ \binom83=56
+= 56 val.
+## 1.216
+? Hur kan de fem platserna fördelas mellan avdelningarna så att villkoret är uppfyllt?
+# Dela upp i fall efter antalet från varje avdelning
+$ \text{2 från A och 3 från B:}\quad\binom82\binom53=28\cdot10=280
+$ \text{3 från A och 2 från B:}\quad\binom83\binom52=56\cdot10=560
+# Additionsprincipen: addera antalen när bara ett av fallen väljs
+$ 280+560=840
+= 840 grupper.
+## 1.217
+? Hur många kombinatorikuppgifter kan provet ha? Hur kan resten av platserna fördelas i varje fall?
+# Dela upp i fall efter antalet uppgifter från varje område
+<table><tbody><tr><th>Algebra</th><th>Kombinatorik</th><th>Talteori</th><th>Antal prov</th></tr><tr><td>3</td><td>2</td><td>1</td><td>\(\binom53\binom42\binom31=180\)</td></tr><tr><td>2</td><td>2</td><td>2</td><td>\(\binom52\binom42\binom32=180\)</td></tr><tr><td>1</td><td>2</td><td>3</td><td>\(\binom51\binom42\binom33=30\)</td></tr><tr><td>2</td><td>3</td><td>1</td><td>\(\binom52\binom43\binom31=120\)</td></tr><tr><td>1</td><td>3</td><td>2</td><td>\(\binom51\binom43\binom32=60\)</td></tr><tr><td>0</td><td>3</td><td>3</td><td>\(\binom50\binom43\binom33=4\)</td></tr><tr><td>1</td><td>4</td><td>1</td><td>\(\binom51\binom44\binom31=15\)</td></tr><tr><td>0</td><td>4</td><td>2</td><td>\(\binom50\binom44\binom32=3\)</td></tr></tbody></table>
+# Additionsprincipen: addera antalen när bara ett av fallen väljs
+$ 180+180+30+120+60+4+15+3=592
+= 592 prov.
+## 1.228
+? Hur många steg har en kortaste väg? Vilka vägar ska räknas bort?
+# Räkna alla kortaste vägar
+Vägen har 5 steg åt höger och 4 steg upp. Välj vilka 4 av de 9 stegen som går upp.
+$ \binom94=126
+# Räkna vägarna som går genom P
+$ \text{Från A till P, 2 åt höger och 1 upp:}\quad\binom31=3
+$ \text{Från P till B, 3 åt höger och 3 upp:}\quad\binom63=20
+$ 3\cdot20=60
+# Dra bort dem som inte är tillåtna
+$ 126-60=66
+= 66 vägar.
+## 1.231
+? Hur många chefer kan styrelsen ha? Hur många väljs då bland de andra?
+# Dela upp i fall efter antalet chefer
+De andra väljs bland de \(9-3=6\) anställda som inte är chefer.
+$ \text{1 chef:}\quad\binom31\binom64=3\cdot15=45
+$ \text{2 chefer:}\quad\binom32\binom63=3\cdot20=60
+# Additionsprincipen: addera antalen när bara ett av fallen väljs
+$ 45+60=105
+= 105 styrelser.
+## 1.301
+? Hur kan tre lådor skiljas åt om kulorna ritas som stjärnor i en rad?
+# Visa fördelningen med stjärnor och streck
+De 8 kulorna är stjärnor. Två streck skiljer de tre lådorna åt. Raden nedan betyder 2, 3 och 3 kulor.
+$ \star\,\star\ |\ \star\,\star\,\star\ |\ \star\,\star\,\star
+# Välj platserna för strecken
+Det finns \(8+2=10\) platser i rad. Två streck bredvid varandra betyder att en låda är tom.
+$ \binom{10}{2}=45
+= 45 sätt.
+## 1.302
+? Vad måste varje barn få? Hur många bitar är sedan kvar att fördela fritt?
+# Ge först varje barn en bit
+$ 10-4=6
+# Visa fördelningen med stjärnor och streck
+De 6 andra bitarna är stjärnor. Tre streck skiljer de fyra barnen åt. Då finns \(6+3=9\) platser i rad.
+# Välj platserna för strecken
+$ \binom93=84
+= 84 sätt.
+## 1.129
+? Hur många steg har en kortaste väg? Vad skiljer två olika vägar åt?
+a)
+# Räkna stegen i en kortaste väg
+Vägen har 3 steg åt höger och 2 steg upp, alltså 5 steg.
+# Välj vilka steg som går upp
+$ \binom52=10
+= 10 vägar.
+b)
+# Dela upp vägen vid punkten
+$ \text{Till punkten, 2 åt höger och 1 upp:}\quad\binom31=3
+$ \text{Från punkten, 1 åt höger och 1 upp:}\quad\binom21=2
+# Multiplikationsprincipen: varje val kan kombineras med de andra
+$ 3\cdot2=6
+= 6 vägar.
+## 1.596
+? Blir det en ny rad om samma nummer väljs i en annan ordning?
+# Kombinationer: ordningen spelar ingen roll
+$ \binom{48}{6}=\frac{48!}{6!\cdot42!}=12 271 512
+= 12 271 512 rader.
+## 1.597
+? Hur många val finns ur varje grupp? Kan alla val kombineras med varandra?
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Välj en kock, en servitör och en diskare.
+$ 6\cdot8\cdot4=192
+= 192 sätt.
+## 1.598
+? Bland hur många personer väljs delegationen?
+# Kombinationer: ordningen spelar ingen roll
+Alla tre väljs bland de 5 deltagarna från Sverige.
+$ \binom53=10
+= 10 delegationer.
+## 1.599
+? Hur många böcker ska väljas ur varje ämne?
+# Välj ur varje ämne för sig
+$ \text{Matematikböcker:}\quad\binom62=15
+$ \text{Fysikböcker:}\quad\binom41=4
+# Multiplikationsprincipen: varje val kan kombineras med de andra
+$ 15\cdot4=60
+= 60 sätt.
+## 1.600
+? Välj målvakt, backar och forwards var för sig. Hur kombineras valen?
+# Välj ur varje grupp för sig
+$ \text{Målvakt:}\quad\binom21=2
+$ \text{Backar:}\quad\binom82=28
+$ \text{Forwards:}\quad\binom93=84
+# Multiplikationsprincipen: varje val kan kombineras med de andra
+$ 2\cdot28\cdot84=4 704
+= 4 704 sätt.
+## 1.601
+? På hur många sätt kan männens lag väljas? Hur många lag kan de möta?
+# Välj de två lagen var för sig
+$ \text{Män:}\quad\binom62=15
+$ \text{Kvinnor:}\quad\binom82=28
+# Multiplikationsprincipen: varje val kan kombineras med de andra
+$ 15\cdot28=420
+= 420 matcher.
+## 1.628
+? Välj sopranerna och altarna var för sig. Hur kombineras valen?
+# Välj ur varje stämma för sig
+$ \text{Sopraner:}\quad\binom72=21
+$ \text{Altar:}\quad\binom93=84
+# Multiplikationsprincipen: varje val kan kombineras med de andra
+$ 21\cdot84=1 764
+= 1 764 sätt.
+## 1.629
+? Vilka urval är inte tillåtna? Hur många smaker väljs i dem utöver mynta och chili?
+# Räkna alla urval
+$ \binom94=126
+# Räkna urvalen med både mynta och chili
+De två är redan valda. Välj 2 av de 7 andra smakerna.
+$ \binom72=21
+# Dra bort dem som inte är tillåtna
+$ 126-21=105
+= 105 sätt.
+## 1.630
+? Välj ur varje lista för sig. Hur kombineras valen?
+# Välj ur varje lista för sig
+$ \text{Styrka:}\quad\binom82=28
+$ \text{Rörlighet:}\quad\binom82=28
+$ \text{Kondition:}\quad\binom81=8
+# Multiplikationsprincipen: varje val kan kombineras med de andra
+$ 28\cdot28\cdot8=6 272
+= 6 272 pass.
+## 1.631
+? Välj först vilka övningar som ingår. På hur många sätt kan sedan fem övningar ordnas?
+# Välj övningarna ur varje lista för sig
+$ \binom82\binom82\binom81=28\cdot28\cdot8=6 272
+# Ordna de fem övningarna
+$ 5!=120
+# Multiplikationsprincipen: varje val kan kombineras med de andra
+$ 6 272\cdot120=752 640
+= 752 640 pass.
+## 1.642
+? Blir det en ny uppsättning om samma kort delas ut i en annan ordning?
+# Kombinationer: ordningen spelar ingen roll
+$ \binom{40}{4}=\frac{40\cdot39\cdot38\cdot37}{4\cdot3\cdot2\cdot1}=91 390
+= 91 390 uppsättningar.
+## 1.643
+? Spelar ordningen någon roll när klubborna väljs?
+a)
+# Kombinationer: ordningen spelar ingen roll
+$ \binom85=\frac{8!}{5!\cdot3!}=56
+= 56 sätt.
+b)
+# Ta med puttern
+Då återstår 4 klubbor att välja bland de 7 andra.
+# Kombinationer: ordningen spelar ingen roll
+$ \binom74=35
+= 35 sätt.
+## 1.644
+? Vilka länder kan deltagarna komma från i varje deluppgift?
+a)
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Välj en deltagare från varje land.
+$ 4\cdot5\cdot3=60
+= 60 sätt.
+b)
+# Välj två svenskar och en av de andra
+De andra är \(4+3=7\) deltagare.
+$ \binom52\cdot7=10\cdot7=70
+= 70 sätt.
+c)
+# Dela upp efter landet som får två deltagare
+Den tredje deltagaren väljs bland alla från de andra två länderna.
+$ \text{Två från Norge:}\quad\binom42\cdot8=6\cdot8=48
+$ \text{Två från Sverige:}\quad\binom52\cdot7=10\cdot7=70
+$ \text{Två från Danmark:}\quad\binom32\cdot9=3\cdot9=27
+# Additionsprincipen: addera antalen när bara ett av fallen väljs
+$ 48+70+27=145
+= 145 sätt.
+## 1.645
+? Välj målvakt, backar och forwards var för sig. Hur kombineras valen?
+# Välj ur varje grupp för sig
+$ \text{Målvakt:}\quad\binom31=3
+$ \text{Backar:}\quad\binom{10}{2}=45
+$ \text{Forwards:}\quad\binom{15}{3}=455
+# Multiplikationsprincipen: varje val kan kombineras med de andra
+$ 3\cdot45\cdot455=61 425
+= 61 425 sätt.
+## 1.646
+? Välj männen och kvinnorna var för sig. Hur kombineras valen?
+# Välj de två paren var för sig
+$ \text{Män:}\quad\binom{10}{2}=45
+$ \text{Kvinnor:}\quad\binom{10}{2}=45
+# Multiplikationsprincipen: varje val kan kombineras med de andra
+$ 45\cdot45=2 025
+= 2 025 sätt.
+## 1.647
+? Bland vilka elever väljs gruppen i varje deluppgift?
+a)
+# Kombinationer: ordningen spelar ingen roll
+Alla fyra väljs bland de 10 flickorna.
+$ \binom{10}{4}=210
+= 210 sätt.
+b)
+# Välj pojkar och flickor var för sig
+$ \text{Pojkar:}\quad\binom{22}{2}=231
+$ \text{Flickor:}\quad\binom{10}{2}=45
+# Multiplikationsprincipen: varje val kan kombineras med de andra
+$ 231\cdot45=10 395
+= 10 395 sätt.
+c)
+# Kombinationer: ordningen spelar ingen roll
+Alla fyra väljs bland de \(10+22=32\) eleverna.
+$ \binom{32}{4}=35 960
+= 35 960 sätt.
+## 1.648
+? Hur många punkter bestämmer en linje? Hur många bestämmer en triangel?
+a)
+# Varje par av punkter ger en linje
+Inga tre punkter ligger på samma linje, så alla linjer är olika.
+$ \binom82=28
+= 28 linjer.
+b)
+# Varje val av tre punkter ger en triangel
+Inga tre punkter ligger på samma linje, så de bildar alltid en triangel.
+$ \binom83=56
+= 56 trianglar.
+## 1.649
+? Fyll rummen i tur och ordning. Hur många finns kvar att välja bland varje gång?
+# Fyll ett rum i taget
+$ \text{Rummet för tre:}\quad\binom73=35
+$ \text{Rummet för två:}\quad\binom42=6
+$ \text{Rummet för en:}\quad\binom21=2
+Den sista studenten får sova i bilen.
+# Multiplikationsprincipen: varje val kan kombineras med de andra
+$ 35\cdot6\cdot2=420
+= 420 sätt.
+## 1.650
+? Välj chefen först. Hur många finns sedan kvar att välja bland till servrarna?
+# Fyll en uppgift i taget
+$ \text{Chef:}\quad\binom81=8
+$ \text{Servrar:}\quad\binom72=21
+De 5 som är kvar programmerar.
+# Multiplikationsprincipen: varje val kan kombineras med de andra
+$ 8\cdot21=168
+= 168 sätt.
+## 1.651
+? Vilka grupper har för få flickor? Är de lättare att räkna?
+# Räkna alla urval
+$ \binom{25}{6}=177 100
+# Räkna grupperna med för få flickor
+$ \text{0 flickor:}\quad\binom{16}{6}=8 008
+$ \text{1 flicka:}\quad\binom91\binom{16}{5}=9\cdot4 368=39 312
+# Dra bort dem som inte är tillåtna
+$ 177 100-8 008-39 312=129 780
+= 129 780 sätt.
+## 1.652
+? Vilka bokstäver är redan valda? Hur många återstår att välja, och bland hur många?
+a)
+# Kombinationer: ordningen spelar ingen roll
+$ \binom63=20
+= 20 sätt.
+b)
+# Ta med A
+Då återstår 2 bokstäver att välja bland de 5 andra.
+$ \binom52=10
+= 10 sätt.
+c)
+# Ta med A och B
+Då återstår 2 bokstäver att välja bland de 4 andra.
+$ \binom42=6
+= 6 sätt.
+d)
+# Räkna alla urval
+$ \binom64=15
+# Räkna urvalen utan både A och B
+Bara C, D, E och F återstår, så det finns ett sådant urval.
+# Dra bort dem som inte är tillåtna
+$ 15-1=14
+= 14 sätt.
+## 1.653
+? Hur många tjejer och hur många killar ska väljas i varje deluppgift?
+a)
+# Välj en tjej och två killar
+$ \binom41\binom92=4\cdot36=144
+= 144 sätt.
+b)
+# Välj en kille och två tjejer
+$ \binom91\binom42=9\cdot6=54
+= 54 sätt.
+c)
+# Räkna alla urval
+$ \binom{13}{3}=286
+# Räkna urvalen med bara killar
+$ \binom93=84
+# Dra bort dem som inte är tillåtna
+$ 286-84=202
+= 202 sätt.
+## 1.654
+? Är någon redan vald? Bland hur många väljs de andra?
+a)
+# Ta med Lisa
+Då återstår 2 personer att välja bland de 29 andra eleverna.
+$ \binom{29}{2}=406
+= 406 sätt.
+b)
+# Räkna bort Lisa
+Alla tre väljs bland de 29 andra eleverna.
+$ \binom{29}{3}=3 654
+= 3 654 sätt.
+c)
+# Välj killar och tjejer var för sig
+$ \binom{20}{2}\binom{10}{1}=190\cdot10=1 900
+= 1 900 sätt.
+d)
+# Ta med Lisa
+Då återstår 2 tjejer att välja bland de 9 andra.
+$ \binom92=36
+= 36 sätt.
+## 1.655
+? Vilka grupper uppfyller inte villkoret? Är de lättare att räkna?
+# Räkna alla urval
+$ \binom{26}{5}=65 780
+# Räkna grupperna som bara har lärare eller bara elever
+$ \text{Bara elever:}\quad\binom{14}{5}=2 002
+$ \text{Bara lärare:}\quad\binom{12}{5}=792
+# Dra bort dem som inte är tillåtna
+$ 65 780-2 002-792=62 986
+= 62 986 sätt.
+## 1.657
+? Om du väljer den ena gruppen, är då den andra bestämd? Kan du räkna samma indelning två gånger?
+a)
+# Kombinationer: ordningen spelar ingen roll
+Välj de fyra till den ena gruppen. De sex andra bildar den andra gruppen.
+$ \binom{10}{4}=210
+= 210 sätt.
+b)
+# Välj spelarna till det ena laget
+$ \binom{10}{5}=252
+# Dividera med 2
+Lagen har inga namn. Varje indelning räknas därför två gånger, en gång för vart och ett av de två lagen.
+$ \frac{252}{2}=126
+= 126 sätt.
+c)
+# Utgå från laget med den bästa spelaren
+Den näst bästa spelaren är i det andra laget. De 4 lagkamraterna väljs därför bland 8 spelare.
+$ \binom84=70
+De andra bildar det andra laget, så varje indelning räknas en gång.
+= 70 sätt.
+## 1.659
+? Är någon av Stina och Olle redan vald? Bland hur många väljs de andra?
+a)
+# Ta med Stina och Olle
+Då återstår 3 medlemmar att välja bland de 13 andra.
+$ \binom{13}{3}=286
+= 286 sätt.
+b)
+# Räkna bort Stina och Olle
+Alla fem väljs bland de 13 andra medlemmarna.
+$ \binom{13}{5}=1 287
+= 1 287 sätt.
+c)
+# Välj vem av Stina och Olle som ska vara med
+Det finns 2 val. Sedan återstår 4 medlemmar att välja bland de 13 andra.
+$ 2\cdot\binom{13}{4}=2\cdot715=1 430
+= 1 430 sätt.
+## 1.660
+? Hur många av numren på raden ska vara vinstnummer? Hur många ska inte vara det?
+a)
+# Kombinationer: ordningen spelar ingen roll
+$ \binom{35}{7}=6 724 520
+= 6 724 520 rader.
+b)
+# Välj vinstnummer och andra nummer var för sig
+Raden har 6 av de 7 vinstnumren och 1 av de \(35-7=28\) andra.
+$ \binom76\binom{28}{1}=7\cdot28=196
+= 196 rader.
+c)
+# Välj bara bland numren som inte är vinstnummer
+De är \(35-7=28\) stycken.
+$ \binom{28}{7}=1 184 040
+= 1 184 040 rader.
+## 1.661
+? Hur många val finns för varje match? Hur många av dem är fel?
+a)
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Varje match har 3 val.
+$ 3^{13}=1 594 323
+= 1 594 323 rader.
+b)
+# Välj matchen som är fel
+Det finns 13 matcher att välja på, och den valda matchen kan vara fel på 2 sätt.
+$ 13\cdot2=26
+= 26 rader.
+c)
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Varje match kan vara fel på 2 sätt.
+$ 2^{13}=8 192
+= 8 192 rader.
+d)
+# Välj matcherna som är rätt
+$ \binom{13}{9}=715
+# De andra matcherna är fel
+Var och en av de 4 andra matcherna kan vara fel på 2 sätt.
+$ 2^4=16
+# Multiplikationsprincipen: varje val kan kombineras med de andra
+$ 715\cdot16=11 440
+= 11 440 rader.
+## 1.792
+? Skulle samma tre elever bli en ny grupp om de valdes i en annan ordning?
+# Kombinationer: ordningen spelar ingen roll
+Samma grupp ska bara räknas en gång.
+$ \binom63=20
+= Uttrycket \(\binom63\).
+## 1.794
+? Är AB och BA olika par när eleverna inte har olika roller?
+# Varje par har räknats två gånger
+AB och BA är samma par, eftersom eleverna inte har olika roller.
+$ \frac{12}{2}=6
+Paren är AB, AC, AD, BC, BD och CD.
+= 6 par.
+## 1.799
+? Hur många platser återstår när Alva redan är vald?
+# Ta med Alva
+Då återstår 2 elever att välja bland de 4 andra.
+# Kombinationer: ordningen spelar ingen roll
+$ \binom42=6
+= 6 grupper.

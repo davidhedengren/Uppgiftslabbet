@@ -16,6 +16,21 @@ ma3.KURS, ma3.NYCKEL = 'matf1', 'matf1'
 
 # id: (gammalt, nytt) i andra fält än texterna
 VARDEN = {
+    '1.74': [('"rättSvar": 2903040', '"rättSvar": 282240')],
+    '1.196': [('"rättSvar": 14400,', '"rättSvar": 1440,')],
+    '1.590': [('"rättSvar": 24', '"rättSvar": 60')],
+    '1.467': [('"rättSvar": 2903040', '"rättSvar": 30240')],
+    '1.740': [('      60,\n      45360\n', '      10080,\n      7560\n')],
+    '1.154': [('"rättSvar": 2598960', '"rättSvar": 22100')],
+    '1.642': [('"rättSvar": 2598960', '"rättSvar": 91390')],
+    '1.216': [('"rättSvar": 945', '"rättSvar": 840')],
+    '1.469': [('"rättSvar": 2041', '"rättSvar": 285'), ('"traningsniva": 4', '"traningsniva": 3')],
+    '1.596': [('"rättSvar": 6724520', '"rättSvar": 12271512')],
+    '1.597': [('"rättSvar": 60', '"rättSvar": 192')],
+    '1.599': [('"rättSvar": 70', '"rättSvar": 60')],
+    '1.600': [('"rättSvar": 61425', '"rättSvar": 4704')],
+    '1.601': [('"rättSvar": 2025', '"rättSvar": 420')],
+    '1.629': [('"rättSvar": 182', '"rättSvar": 105')],
     '1.575': [('"rättSvar": 120', '"rättSvar": 24')],
     '1.577': [('"rättSvar": 6,', '"rättSvar": 12,')],
     '1.581': [('"rättSvar": "nej"', '"rättSvar": "ja"')],
