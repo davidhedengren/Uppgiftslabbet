@@ -1622,3 +1622,15 @@ test('exponentialfunktioner (2.11–2.458): startvärde och förändringsfaktor 
     }
   }
 });
+
+test('exponentialfunktioner (2.459–2.1116): faktorer med tal i rubrikerna, pq-formeln i 2.618', () => {
+  for (const x of ['2.459', '2.460', '2.461', '2.528', '2.549', '2.555', '2.556', '2.557', '2.599', '2.605', '2.618',
+    '2.1109', '2.1111', '2.1112', '2.1113', '2.1114', '2.1115', '2.1116']) {
+    const q = id(x);
+    assert.equal(q.omr, 'exponentialfunktioner', x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\iff|aligned|\\q?quad|[Aa]lltså|[Uu]ngefär|[Dd]essutom|Avrunda|Sätt in x-värdet/, x);
+    for (const d of q.spelDelar || []) { assert.match(d.s, /facit-rubrik/, x); assert.ok(d.ledtrad, x); }
+  }
+  assert.match(id('2.618').s, /pq-formeln med \\\(p=-1\\\) och \\\(q=-6\\\)/);
+});

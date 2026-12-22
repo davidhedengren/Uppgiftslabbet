@@ -2533,4 +2533,20 @@ Kontroller: KG 0 fel och inga för breda rader. Validatorn är oförändrad.
 
 `tools/kvalitetsrapport-2026-11-27b.test.js` faller nu på en figuretikett i Fy2 3.443 (`uppgifter2.js`). Den ändrades uppströms av en annan session, så felet beror inte på Ma2-banken. Testet ligger därför i listan över fel som fanns före ändringen.
 
-Nästa: `exponentialfunktioner` 2.459–2.1116.
+Nästa: `exponentialfunktioner` 2.459–2.1116, se nedan.
+
+## `exponentialfunktioner`, andra delen: 2.459–2.1116
+
+Den här delen omfattar 18 uppgifter (`tools/bygg-fas5-ma2-exponentialfunktioner-b-2026-12-22.py`).
+
+Vad som ändrades:
+- ⇒, \iff och \quad är borta, och så är ”Ungefär”, ”Dessutom” och ”Avrunda”.
+- Allmänna rubriker som ”Sätt in x-värdet i funktionsuttrycket” och ”Översätt förändringsfaktorn till procent” har bytts mot rubriker med talen.
+- 2.549 och 2.605 saknade rubriker. Delkorten i 2.549 saknade dessutom facit och ledtråd. Nu har de båda.
+- A-uppgiften 2.618 löser \(a^2-a-6=0\) med pq-formeln i stället för faktorisering och prövar svaret i villkoret.
+
+Uppgiftstexterna, huvudledtrådarna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `exponentialfunktioner` 2.768 och 2.1550–2.1581.
