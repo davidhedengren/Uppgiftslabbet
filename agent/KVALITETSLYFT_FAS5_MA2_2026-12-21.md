@@ -3819,4 +3819,20 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
 
-Nästa: `kvartiler_percentiler` (64).
+Nästa: `kvartiler_percentiler` (64), se nedan.
+
+## `kvartiler_percentiler`, första delen: 4.02–4.363
+
+34 uppgifter (`tools/bygg-fas5-ma2-kvartiler-a-2026-12-22.py`).
+
+- Q1, Q3 och P90 i rubrikerna står som \(Q_1\), \(Q_3\) och \(P_{90}\). Tolkningsuppgifterna har percentilens beteckning i rubriken, till exempel ”Den 80:e percentilen, \(P_{80}\), är en lönegräns”.
+- ”Ungefär” är ”cirka” i facit, ledtrådar och flervalsalternativ, och svarsraden följer alternativet. Frågor som ”Ungefär hur många …” står kvar.
+- 4.09 skriver ”Kevin” i stället för ”eleven”. 4.113 har olikheterna i matematikläge. 4.29 har rubriken ”Varför svaret är en uppskattning”.
+- En räkning per rad, och ”alltså” och ”dessutom” är borta.
+- `kor` gör tusentalsmellanslag i tabeller till hårda mellanslag. `ma2-statistik-referenser` godtar nu båda sorterna.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `kvartiler_percentiler` 4.512–4.2165.

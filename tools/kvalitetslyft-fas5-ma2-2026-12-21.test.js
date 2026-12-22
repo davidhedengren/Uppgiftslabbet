@@ -2670,3 +2670,19 @@ test('lägesmått (4.239–4.2022): en räkning per rad, formel i rubriken och i
   }
   assert.match(id('4.279').t, /\\\(12\\\) och \\\(x\\\)/);
 });
+
+test('kvartiler och percentiler (4.02–4.363): beteckningar i rubrikerna och cirka i facit och alternativ', () => {
+  const ids = ['4.02', '4.09', '4.22', '4.29', '4.33', '4.40', '4.48', '4.59', '4.63', '4.71', '4.78', '4.92', '4.98', '4.113',
+    '4.120', '4.163', '4.164', '4.171', '4.183', '4.193', '4.202', '4.207', '4.208', '4.233', '4.234', '4.281', '4.293',
+    '4.315', '4.352', '4.353', '4.354', '4.355', '4.358', '4.363'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, q.alternativ, (q.spelDelar || []).map(d => [d.s, d.ledtrad, d.alternativ])]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|alltså|[Uu]ngefär|dessutom/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /facit-rubrik">[^<]*\b[QP]\d/, x);
+  }
+  const ratt = id('4.78').alternativ.find(a => a.ratt).txt;
+  assert.match(ratt, /^Cirka/);
+  assert.ok(id('4.78').s.replace(/\u00a0/g, ' ').includes(ratt.replace(/\u00a0/g, ' ')));
+});
