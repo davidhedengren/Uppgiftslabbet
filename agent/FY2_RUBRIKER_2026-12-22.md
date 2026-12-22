@@ -42,6 +42,8 @@ Kvalitetslyftet fas 5, påbörjat 2026-12-22 (Claude Code). 1 471 av 1 928 facit
 | Ljus som partikelström (`ljus_partikelstrom`) | 43 | 2026-12-22 |
 | de Broglie-våglängd (`de_broglie`) | 25 | 2026-12-22 |
 | Atomstruktur (`atomstruktur`) | 32 | 2026-12-22 |
+| Stjärnors färg och ljusstyrka (`farg_ljusstyrka`) | 43 | 2026-12-22 |
+| Exoplaneter (`exoplaneter`) | 27 | 2026-12-22 |
 
 ## Ronder
 
@@ -154,6 +156,14 @@ Kvalitetslyftet fas 5, påbörjat 2026-12-22 (Claude Code). 1 471 av 1 928 facit
 - 4.325 frågade efter samma nivå som 4.308 och gäller nu n = 5. GY25-FY2-FOTO-04 hade samma spänning som 4.42 och har fått 54 V.
 - 4.510 och 4.511 räknar fram Bohrradien, som frågan bara ger som formel.
 
+### Rond 15, 2026-12-22
+
+- Facit räknar med solens absoluta magnitud +4,74, men frågorna gav den inte. Den står nu i kgInstruktion på 13 kort och på de delkort som använder den.
+- Skriptet för kgInstruktion la först texten på två grannkort, eftersom filen har olika indrag. Det letar nu upp rätt objekt. Inga tidigare kort var drabbade.
+- Exoplanetkorten hade samma allmänna ledtråd om "vad som observeras". De frågar nu hur stor del av stjärnskivan planeten täcker.
+- 5.327 hade samma ljusminskning som 5.4 och har fått 0,81 % och 1,2 solradier.
+- Likhetskontrollen räknar nu även ut \(\lg\).
+
 ## Kvar att göra
 
-- 216 facit utan rubriker.
+- 146 facit utan rubriker.

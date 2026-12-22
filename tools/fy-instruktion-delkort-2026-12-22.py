@@ -34,6 +34,10 @@ DELAR2 = {
 }
 DELAR2['2.510'] = ('a', 'Ett negativt värde betyder under jämviktsläget.')
 DELAR2['3.406'] = ('b', r'Koppars resistivitet är \\(1{,}7\\cdot10^{-8}\\) Ωm.')
+SOLMAG = 'Solens absoluta magnitud är +4,74.'
+HELA2 |= {i: SOLMAG for i in '5.32 5.33 5.34 5.39 5.360 5.361 5.362 5.365 5.366 5.367 5.368 5.455 5.457'.split()}
+DELAR2 |= {i: (d, SOLMAG) for i, d in (('5.32', 'b'), ('5.39', 'b'), ('5.360', 'b'), ('5.361', 'a'), ('5.362', 'b'), ('5.365', 'b'),
+                                      ('5.366', 'c'), ('5.368', 'c'))}
 VATTENINDEX = 'Vattnets brytningsindex är 1,33.'
 DELAR2 |= {i: (d, VATTENINDEX) for i, d in (('4.368', 'b'), ('4.369', 'b'), ('4.389', 'b'), ('4.410', 'bc'), ('4.441', 'b'))}
 DELAR2['4.394'] = ('ab', 'Isens brytningsindex är 1,309. Vattnets brytningsindex är 1,333.')
@@ -62,26 +66,29 @@ def satt(rå, start, slut, ankare, text):
     return rå[:start + i] + f'"kgInstruktion": "{text}",\n{indrag}' + rå[start + i:]
 
 
-def kortgranser(rå, uid):
-    """Kortets början och slut och indraget för dess fält (två eller fyra blanksteg)."""
-    m = re.search(rf'\n( +)"id": "{re.escape(uid)}"', rå)
-    n = len(m[1])
-    a = rå.rindex('\n' + ' ' * (n - 2) + '{', 0, m.start()) + 1
-    return a, re.compile(r'\n {%d}\}' % (n - 2)).search(rå, m.start()).end(), n
-
-
-def delgranser(rå, a, b, etikett):
-    m = re.compile(rf'\n( +)"etikett": "{etikett}"').search(rå, a, b)
-    # Gå bakåt till den klammer vars objekt når förbi etiketten.
-    k = m.start() + 1
+def objekt(rå, i, a, b):
+    """Det innersta objektet i rå[a:b] som når förbi i."""
+    k = i
     while True:
         k = rå.rindex('{', a, k)
         try:
             slut = k + json.JSONDecoder().raw_decode(rå[k:b])[1]
         except json.JSONDecodeError:
             continue
-        if slut > m.start():
+        if slut > i:
             return k, slut
+
+
+def kortgranser(rå, uid):
+    """Kortets början och slut och indraget för dess fält (två eller fyra blanksteg)."""
+    m = re.search(rf'\n( +)"id": "{re.escape(uid)}"', rå)
+    a, b = objekt(rå, m.start() + 1, 0, len(rå))
+    return a, b, len(m[1])
+
+
+def delgranser(rå, a, b, etikett):
+    m = re.compile(rf'\n( +)"etikett": "{etikett}"').search(rå, a, b)
+    return objekt(rå, m.start() + 1, a, b)
 
 
 def kor(fil, hela, delar, skriv):

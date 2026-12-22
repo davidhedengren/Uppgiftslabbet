@@ -32,10 +32,13 @@ def tal(t):
         t = re.sub(r'\\sqrt\{([^{}]*)\}', r'sqrt(\1)', t)
         t = re.sub(r'\^\{([^{}]*)\}', r'**(\1)', t)
         t = re.sub(r'\^(\d)', r'**\1', t)
+    t = re.sub(r'(?<=\d)\s*\\lg', r'*\\lg', t)
+    t = re.sub(r'\\lg\s*(?=\()', 'log10', t)
+    t = re.sub(r'\\lg\s*([\d.]+(?:\*\*(?:\d+|\([^()]*\)))?)', r'log10(\1)', t)
     if not re.fullmatch(r'(?:[\d.+*/() -]|sqrt|log|pi|sin|cos|tan|radians)+', t) or not re.search(r'\d', t):
         return None
     try:
-        return eval(t.strip(), {'sqrt': math.sqrt, 'log': math.log, 'pi': math.pi, 'sin': math.sin, 'cos': math.cos, 'tan': math.tan, 'radians': math.radians})
+        return eval(t.strip(), {'sqrt': math.sqrt, 'log': math.log, 'log10': math.log10, 'pi': math.pi, 'sin': math.sin, 'cos': math.cos, 'tan': math.tan, 'radians': math.radians})
     except (SyntaxError, TypeError, NameError, ZeroDivisionError):
         return None
 
