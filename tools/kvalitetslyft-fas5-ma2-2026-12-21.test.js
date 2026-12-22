@@ -2537,3 +2537,20 @@ test('kordasatsen och bisektrissatsen (3.612–3.2121): satsen i rubriken och fi
   assert.match(id('3.2026').s, /Pq-formeln/); assert.match(id('3.2026').s, /Sätt in p och q/);
   assert.ok(Math.abs(2 * Math.sqrt(13 ** 2 - 8 ** 2) - 2 * Math.sqrt(105)) < 1e-12);
 });
+
+test('avstånds- och mittpunktsformeln (3.05–3.358): formeln i rubriken och en räkning per rad', () => {
+  const ids = ['3.05', '3.06', '3.19', '3.24', '3.38', '3.50', '3.64', '3.75', '3.84', '3.85', '3.128', '3.134', '3.174', '3.175',
+    '3.183', '3.201', '3.263', '3.264', '3.265', '3.266', '3.296', '3.317', '3.326', '3.341', '3.342', '3.343', '3.358'];
+  for (const x of ids) {
+    const q = id(x);
+    for (const s of [q.s, ...(q.spelDelar || []).map(d => d.s)]) {
+      assert.match(s, /facit-steglista/, x);
+      assert.match(s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+      assert.doesNotMatch(s, /\\Rightarrow|\\q?quad|aligned|[Aa]lltså/, x);
+    }
+  }
+  for (const x of ['3.05', '3.38', '3.128', '3.264', '3.342']) assert.match(id(x).s, /Avståndsformeln: \\\(d=\\sqrt\{\(x_2-x_1\)\^2\+\(y_2-y_1\)\^2\}\\\)/, x);
+  for (const x of ['3.19', '3.50', '3.84', '3.134', '3.265', '3.263']) assert.match(id(x).s, /Mittpunktsformeln: /, x);
+  assert.match(id('3.201').spelDelar[1].s, /MB=/);
+  assert.doesNotMatch(id('3.128').ledtrad, /6 och 8/);
+});

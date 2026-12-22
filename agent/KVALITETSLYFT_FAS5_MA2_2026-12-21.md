@@ -3670,4 +3670,20 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade. granska-svg ger ERROR=0, och de tre nya figurerna har inga varningar.
 
-Nästa: `avstandsformeln_mittpunktsformeln`.
+Nästa: `avstandsformeln_mittpunktsformeln`, se nedan.
+
+## `avstandsformeln_mittpunktsformeln`, första delen: 3.05–3.358
+
+Området har 65 uppgifter som behöver arbete. Den här delen omfattar 27 av dem (`tools/bygg-fas5-ma2-avstand-a-2026-12-22.py`).
+
+- Facit var oftast stycken utan rubriker, med \((1+x_B)/2=4\Rightarrow x_B=7\) och \(\Delta x=6,\qquad\Delta y=8\) på samma rad.
+- Nu visar en rubrik formeln: ”Avståndsformeln: \(d=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\)” eller ”Mittpunktsformeln: …”. Förflyttningen i \(x\)- och \(y\)-led står på egna rader, och när mittpunktsformeln används baklänges får varje koordinat ett eget steg.
+- 3.201 b räknar \(AB=2\cdot MB\) med de givna \(M\) och \(B\), som `felrapporter-2026-10-14-1325` kräver.
+- I 3.06 och 3.183 är de långa kvadreringsraderna delade på \(PA^2\) och \(PB^2\).
+- Ledtråden i 3.128 gav siffrorna, och ledtrådarna i 3.174 och 3.183 var allmänna. Alla tre är omskrivna.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel (33 kort) och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `avstandsformeln_mittpunktsformeln` 3.492–3.2040.
