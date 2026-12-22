@@ -76,7 +76,7 @@ b)
 Antalet protoner \(N_p\) är lika stort som antalet elektroner \(N_e\). Skillnaden är noll, så laddningen är noll.
 
 ## 8.67
-?b Räkna den sammanlagda laddningen före och efter kontakten.
+?b Räkna den totala laddningen före och efter kontakten.
 ?c Vilka tecken har kulornas laddningar efter kontakten?
 a)
 # Lika metallkulor delar lika: \(Q=\dfrac{Q_1+Q_2}{2}\)
@@ -120,7 +120,7 @@ I plast kan elektronerna inte röra sig fritt genom hela föremålet. De kan bar
 ?a Laddningarna flyttas inne i klotet utan att staven rör det. Vad kallas det?
 a)
 # Influens
-Elektronerna i metallen flyttas av staven utan att den rör klotet. Klotets sammanlagda laddning är fortfarande noll.
+Elektronerna i metallen flyttas av staven utan att den rör klotet. Klotets totala laddning är fortfarande noll.
 b)
 # Laddningar med olika tecken dras mot varandra
 Elektronerna är negativa och kan röra sig fritt i metallen. De dras mot den positiva staven. Protonerna sitter fast i atomkärnorna.
@@ -269,13 +269,13 @@ $ Q_2=4,0-1,0=3,0~nC
 Kraften på A ska peka åt höger, mot B. Kraften på B ska peka åt vänster, mot A.
 
 ## 8.502
-# Den sammanlagda laddningen: \(Q=Q_1+Q_2+Q_3\)
+# Den totala laddningen: \(Q=Q_1+Q_2+Q_3\)
 $ Q=3+(-5)+2=0~nC
 Summan är noll, men varje droppe har fortfarande sin egen laddning.
 
 ## 8.503
 # Laddningar med samma tecken stöter bort varandra
-Elektronerna i metallen kan röra sig fritt. Den negativa staven stöter bort dem till den bortre sidan. Kulans sammanlagda laddning är fortfarande noll. Detta kallas influens.
+Elektronerna i metallen kan röra sig fritt. Den negativa staven stöter bort dem till den bortre sidan. Kulans totala laddning är fortfarande noll. Detta kallas influens.
 
 ## 8.504
 # Polarisering

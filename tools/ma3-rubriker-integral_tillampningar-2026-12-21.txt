@@ -104,7 +104,7 @@ $ 4+4+20=28
 # Varje rektangels höjd är värdet i slutet av dagen
 Produktionshastigheten är ökande. Därför är värdet i slutet av dagen det största under dagen.
 # Jämför rektanglarna med arean under grafen
-Varje rektangel når över grafen under hela dagen utom vid dagens slut. Rektanglarnas sammanlagda area är alltså större än arean under grafen.
+Varje rektangel når över grafen under hela dagen utom vid dagens slut. Rektanglarnas totala area är alltså större än arean under grafen.
 = Uppskattningen blir större än integralen. Eftersom \(p\) är ökande är värdet i slutet av varje dag det största under dagen.
 ## 3.196
 ? Integralen från 0 till \(D\) ger den bensin som går åt. Vad händer med den när \(D\) ökar?

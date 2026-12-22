@@ -654,3 +654,5 @@ Bilderna visar dagens vy bredvid förslaget. Lokala tester av Uppgiftslabbet e86
 2026-12-22, Codex. Fas 5, [Kraftpilar och fält i Fy2](FY2_KRAFTFALT_2026-12-22.md). 128 fristående figuruppgifter i fem områden granskade i översikt. 23 ändrade. Även 11 figurer i Fy1 har fått kortare etiketter.
 
 2026-12-22, Codex. Fas 5, [Fy2 – induktionsfigurer](FY2_INDUKTIONSFIGURER_2026-12-22.md). 36 ändrade frågefigurer, varav tio med kortare inledning.
+
+2026-12-22, Claude. Fas 5, [Ledtrådar och svarsform](LEDTRADAR_SVARSFORM_2026-12-22.md), omgång 3–5. ”Totalt” i stället för ”sammanlagt”, ”cirka” före tal i 876 facit, och 409 ledtrådar som skrev ut sambandet är nu frågor.

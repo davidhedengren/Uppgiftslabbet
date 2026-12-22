@@ -114,7 +114,7 @@ $ m=\frac{E}{l_s}=\frac{42,62}{334}\approx0,128~kg
 ? Isen värms först och smälter sedan. Hur mycket energi kräver varje steg?
 ?a Hur många grader ska isen värmas innan den börjar smälta?
 ?b Temperaturen ändras inte när isen smälter.
-?c Hur mycket energi behövs sammanlagt?
+?c Hur mycket energi behövs totalt?
 a)
 # Energi vid temperaturändring: \(E=cm\Delta T\)
 Isen värms 6,0 K till 0 °C.
@@ -125,7 +125,7 @@ b)
 $ E=334\cdot0,080\approx26,7~kJ
 = 26,7 kJ.
 c)
-# Sammanlagd energi
+# Total energi
 Uppvärmningen kräver 1,01 kJ och smältningen 26,72 kJ.
 $ E=1,01+26,72=27,73~kJ
 # Effekt: \(P=\dfrac{E}{t}\), lös ut \(t\)
@@ -1102,7 +1102,7 @@ $ 1,2-0,144=1,056~kg
 = 1,06 kg.
 
 ## 7.213
-? Bären går igenom två steg. Hur mycket energi behövs sammanlagt?
+? Bären går igenom två steg. Hur mycket energi behövs totalt?
 # Värm bären till 0 °C: \(E=cm\Delta T\)
 Massan är 0,750 kg.
 $ E_1=2,2\cdot0,750\cdot15=24,75~kJ
@@ -1111,7 +1111,7 @@ $ E_2=334\cdot0,750=250,5~kJ
 # Effekten till bären
 $ P=0,80\cdot400=320~W
 # Effekt: \(P=\dfrac{E}{t}\), lös ut \(t\)
-Den sammanlagda energin är 24,75 + 250,5 = 275,25 kJ.
+Den totala energin är 24,75 + 250,5 = 275,25 kJ.
 $ t=\frac{275 250}{320}\approx860~s
 = 860 s.
 

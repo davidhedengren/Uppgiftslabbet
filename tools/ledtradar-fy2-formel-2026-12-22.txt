@@ -1,0 +1,114 @@
+## 1.2
+? Åt vilket håll är accelerationen riktad? Hur beror den på farten och på kurvans radie?
+## 1.118
+? Vilken fart har landaren från början? Tiden är inte känd, så vilket samband passar?
+## 2.517
+?b Hur stor är vinkelhastigheten? Var i svängningen är accelerationen störst?
+## 2.99
+? Vad är det som fördubblas, ljudnivån eller intensiteten? Hur många decibel svarar det mot?
+## 2.103
+? Hur hör ljudnivån ihop med intensiteten? Över vilken yta har ljudet spridits på 6,0 m avstånd?
+## 2.105
+? Hur många decibel skiljer det mellan punkterna? Hur många gånger större är då intensiteten i den närmaste?
+## 3.2
+? Hur hör fältstyrkan ihop med spänningen och avståndet mellan plattorna? Vad är avståndet i meter?
+?a Hur många volt faller spänningen för varje meter mellan plattorna?
+?b Hur stor kraft får protonen av fältet? Vilken massa har den?
+## 4.2
+? Vilken fart har mikrovågor? Hur långt hinner pulsen innan den är tillbaka?
+?a Vilken fart har mikrovågor? Hur hör farten ihop med frekvensen och våglängden?
+?b Hur långt hinner pulsen på 80 μs? Hur stor del av den vägen är avståndet till objektet?
+## 4.3
+? Vilken fart har radiovågor? Hur hör den ihop med sträckan och tiden, och hur hör den ihop med frekvensen?
+## 5.2
+?,a Vad bestämmer en stjärnas luminositet? Vilken av storheterna skiljer stjärnorna åt?
+?b Avståndet är lika stort. Vad avgör då skillnaden i flöde?
+## 6.3
+? Vilken storhet är okänd i sambandet för gammafaktorn? Hur får du bort rottecknet?
+## 6.9
+? Vems klocka mäter 10 minuter? Hur lång tid går det för oss på jorden?
+## 6.30
+? Hur lång är livslängden mätt i laboratoriet? Hur hör den ihop med sträckan 32 m och farten?
+## 6.34
+? Hur många joule är 1,0 MeV? Hur hör viloenergin ihop med massan?
+## 6.42
+? Hur stor är gammafaktorn vid den farten? Vad har protonen för viloenergi?
+## 6.43
+? Vilka två delar består den totala energin av? Hur stor är gammafaktorn?
+## 6.45
+? Hur många gånger större än viloenergin är rörelseenergin? Vad säger det om gammafaktorn?
+## 6.48
+? Hur stor rörelseenergi får elektronen, i keV? Hur stor är den jämfört med viloenergin?
+## 6.50
+? Hur stor rörelseenergi får elektronen, i MeV? Hur stor är den totala energin jämfört med viloenergin?
+## 6.62
+? I vilket system är skeppet 100 m långt? Blir det längre eller kortare när det rör sig?
+## 6.63
+? I vilket system är skeppet 50 m långt? Hur stor är gammafaktorn vid den farten?
+## 6.64
+? Hur stor är gammafaktorn om längden krymper till 80 %? Vilken fart hör ihop med den?
+## 6.54
+? Hur många joule strålar solen ut varje sekund? Vilken massa svarar det mot?
+## 2.172
+? Hur stor yta har ljudet spridits över? Hur hör intensiteten ihop med ljudnivån?
+?a Hur stor yta har ett klot med radien 4,0 m? Hur stor effekt går genom varje kvadratmeter?
+?b Vilken intensitet svarar 70 dB mot? Hur stor yta måste effekten fördelas på då?
+## 6.59
+? Vem mäter egentiden? Går det längre eller kortare tid på jorden?
+## 6.60
+? Vem mäter egentiden? Hur stor är gammafaktorn vid den farten?
+## 6.61
+? Vad säger förhållandet mellan tiderna om gammafaktorn? Vilken fart hör ihop med den?
+## 3.348
+? Hur många volt faller spänningen för varje meter? Hur många meter behövs för 720 V?
+## 1.98
+? Hur stor är vinkelhastigheten när partikeln går 150 varv i sekunden?
+## 1.100
+? Hur stor är accelerationen i m/s²? Vilket samband innehåller vinkelhastigheten och radien?
+## 3.321
+?a Vilken kraft håller protonen i cirkelbanan? Hur stor måste den vara?
+## 5.52
+? Vad säger rödförskjutningen om farten? Hur hör farten ihop med avståndet?
+?a Vilken av storheterna får du direkt av rödförskjutningen? Vilken lag ger sedan avståndet?
+## 5.347
+? Hur definieras enheten parsec? Hur många ljusår är en parsec?
+## 2.394
+? Hur många våglängder får plats på strängen i grundtonen? Hur lång är våglängden?
+## 2.179
+? Var har den stående vågen bukar och noder i varje pipa? Hur stor del av våglängden får plats i grundtonen?
+?a Hur stor del av våglängden får plats i en öppen pipa i grundtonen? Hur lång är våglängden?
+?b Vad måste finnas vid den stängda änden, en buk eller en nod? Hur stor del av våglängden får då plats?
+## 6.66
+? Vilken viloenergi har elektronen? Hur många gånger större är den totala energin?
+## 6.65
+? Vad är 2,0 mg i kilogram? Hur hör massa och energi ihop?
+## 6.67
+? Vart tar den saknade massan vägen? Hur hör massa och energi ihop?
+## 5.332
+? Vad säger Hubbles lag om farten hos galaxer på olika avstånd?
+## 5.333
+? Hur mycket ökar farten för varje megaparsec?
+## 4.462
+? Vad gäller mellan tillförd och utstrålad effekt när temperaturen är konstant? Hur stor är mantelytan?
+## 4.463
+? Hur stor effekt strålar taket ut, och hur stor effekt tar det emot från luften? Vad är temperaturerna i kelvin?
+## 4.464
+? Hur stor effekt strålar kolen ut, och hur stor effekt tar de emot från rummet? Vad är temperaturerna i kelvin?
+## 4.465
+? Kylaren tar också emot strålning. Varifrån kommer den, och vilken temperatur hör till den?
+## 4.466
+? Vilken temperatur hör till utstrålningen och vilken hör till instrålningen? Vad är de i kelvin?
+## 4.469
+? Hur stor effekt strålar huden ut? Hur mycket strålar rummet tillbaka?
+## 4.411
+? Hur stor är brytningsvinkeln vid gränsvinkeln? Vad säger brytningslagen då?
+## 6.342
+? Hur mycket energi motsvarar ett enda kilogram?
+## 6.343
+? Hur stor är gammafaktorn vid den farten? Vilken massa har protonen?
+## 6.346
+? Vad betyder gammafaktorn för förhållandet mellan total energi och viloenergi?
+## 5.464
+? Vad betyder linjens lutning? I vilken punkt långt ut på linjen är det lätt att läsa av?
+## 6.370
+? Hur lång tid behövs enligt jorden för att färdas 4,2 ljusår? Vems klockor mäter egentiden?

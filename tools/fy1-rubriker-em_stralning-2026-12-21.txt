@@ -14,7 +14,7 @@ $ \lambda=\frac{c}{f}=\frac{3,00\cdot10^8}{1,00\cdot10^8}=3,0~m
 # Fotonens energi: \(E=hf\)
 Ultraviolett strålning har mycket högre frekvens än radiovågor. Varje UV-foton har därför mycket större energi.
 # En foton i taget
-En kemisk förändring startar när en enda foton har tillräckligt stor energi. Många radiofotoner ger stor sammanlagd energi, men var och en har för liten energi för att starta förändringen.
+En kemisk förändring startar när en enda foton har tillräckligt stor energi. Många radiofotoner ger stor total energi, men var och en har för liten energi för att starta förändringen.
 
 ## GY25-FY1-EM-04
 ? Fråga vad ”starkare” betyder, vilka frekvenser som jämförs och hur exponeringen har mätts.

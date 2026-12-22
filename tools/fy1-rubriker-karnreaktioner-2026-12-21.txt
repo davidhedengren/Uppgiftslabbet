@@ -450,7 +450,7 @@ $ E=0,005630\cdot931,5\approx5,24~MeV
 c)
 # Rörelsemängden bevaras: \(0=m_1v_1+m_2v_2\)
 Kärnan är i vila från början, så den totala rörelsemängden är noll. Den måste vara noll också efter sönderfallet. Produkterna får därför lika stora rörelsemängder åt motsatta håll.
-= Den sammanlagda rörelsemängden är noll både före och efter sönderfallet.
+= Den totala rörelsemängden är noll både före och efter sönderfallet.
 d)
 # Rörelseenergi uttryckt i rörelsemängd: \(E_k=\frac{p^2}{2m}\)
 Rörelsemängderna är lika stora, så energin är omvänt proportionell mot massan. Alfapartikeln får därför den andel som svarar mot urankärnans massa.

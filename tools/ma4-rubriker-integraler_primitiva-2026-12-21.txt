@@ -727,7 +727,7 @@ Ställ in räknaren på radianer.
 ## 4.623
 a)
 # Jämför areorna över och under \(x\)-axeln
-\(\sin(x^2)\) är positiv för \(0\lt x\lt\sqrt\pi\approx1,77\) och negativ för \(1,77\lt x\lt2,51\). Därefter är den positiv igen. De positiva areorna är sammanlagt störst.
+\(\sin(x^2)\) är positiv för \(0\lt x\lt\sqrt\pi\approx1,77\) och negativ för \(1,77\lt x\lt2,51\). Därefter är den positiv igen. De positiva areorna är totalt störst.
 = Integralen är positiv.
 b)
 # Beräkna integralen med ett digitalt verktyg

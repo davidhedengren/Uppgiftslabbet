@@ -91,7 +91,7 @@ I figuren är fältet riktat nedåt.
 # Kraftens riktning
 Den positiva laddningen A får en kraft i fältets riktning. Den negativa laddningen B får en kraft åt motsatt håll.
 # Accelerationen: \(a=\dfrac{F}{m}\)
-Protonen och elektronen har lika stor laddning, så krafterna är lika stora. Elektronens massa är ungefär 1 800 gånger mindre än protonens.
+Protonen och elektronen har lika stor laddning, så krafterna är lika stora. Elektronens massa är cirka 1 800 gånger mindre än protonens.
 = A accelereras nedåt och B uppåt. Elektronen B får störst acceleration.
 ## 3.83
 ? Åt vilket håll pekar fältet från varje laddning i punkten M? Hur långt är det till M?

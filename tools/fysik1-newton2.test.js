@@ -102,7 +102,7 @@ test('Avrundning och kraftmodell får inte motsägas av gamla korttexter eller l
  assert.doesNotMatch(q('4.206').s,/skivstång|Stången/);
  assert.match(q('4.206').spelDelar[2].t,/person|Person/);
  assert.doesNotMatch(q('4.700').ledtrad,/=295/);
- assert.match(q('4.711').ledtrad,/109\{,\}2/);
+ assert.match(q('4.711').ledtrad,/resulterande kraft/);
  assert.equal(q('4.725').svarEnhet,'m/s');assert.match(q('4.725').t,/350 N/);
  assert.doesNotMatch(q('4.718').spelDelar[2].fraga,/ange riktningen/);
 });

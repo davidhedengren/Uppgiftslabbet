@@ -13,20 +13,32 @@ test('ingen ledtråd är bara en formel', () => {
 
 test('de nya ledtrådarna ställer en fråga och har svenska decimaler', () => {
   let n = 0;
-  for (const k of Object.keys(FIL)) {
-    const fil = path.join(__dirname, `ledtradar-${k}-2026-12-22.txt`);
+  for (const namn of fs.readdirSync(__dirname).filter(f => /^ledtradar-.*-2026-12-22\.txt$/.test(f))) {
+    const k = namn.split('-')[1], fil = path.join(__dirname, namn);
     for (const del of fs.readFileSync(fil, 'utf8').replace(/\r/g, '').split('## ').slice(1)) {
       const [id, ...rader] = del.trim().split('\n'), q = bank[k].find(q => q.id === id.trim());
       assert.ok(q, id);
       for (const rad of rader.filter(Boolean)) {
-        const [, m, text] = rad.match(/^\?([a-h]?) (.+)$/);
-        const d = m ? q.spelDelar.find(d => d.etikett === m) : q;
+        const [, m, text] = rad.match(/^\?((?:,?[a-h])*) (.+)$/);
+        for (const del_ of m.split(',')) {
+        const d = del_ ? q.spelDelar.find(d => d.etikett === del_) : q;
         assert.match(text, /\?/, `${k} ${id}${m}`);
         assert.doesNotMatch(text, /\d\.\d/, `${k} ${id}${m}`);
         assert.ok(d.ledtrad, `${k} ${id}${m}`);
         n++;
+        }
       }
     }
   }
-  assert.equal(n, 453);
+  assert.ok(n >= 776, String(n));
+});
+
+test('ledtrådarna i fysiken skriver inte ut sambandet', () => {
+  // Avläsning vid en tid (t = 4 s) och enhetsbyten (1 mm² = 10⁻⁶ m²) är inga samband.
+  const kvar = [];
+  for (const q of [...bank.fy1, ...bank.fy2]) for (const d of [q, ...(q.spelDelar || [])]) {
+    const h = String(d.ledtrad || '').replace(/<[^>]+>/g, '').replace(/\d+ [\wµμ²³]+ = \d/g, '').replace(/t = \d+( s)?/g, '');
+    if (h.includes('=') && !h.includes('?')) kvar.push(`${q.id}${d.etikett || ''} ${h}`);
+  }
+  assert.deepEqual(kvar, []);
 });

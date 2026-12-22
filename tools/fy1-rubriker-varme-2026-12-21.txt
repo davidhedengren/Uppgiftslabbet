@@ -34,7 +34,7 @@ Fönstren:
 $ P_2=1,2\cdot18\cdot18=388,8~W
 = Cirka 428 W genom väggarna och 389 W genom fönstren.
 b)
-# Sammanlagd effekt
+# Total effekt
 $ P=427,5+388,8=816,3~W
 # Energi: \(E=Pt\)
 Tiden är 210 · 24 = 5 040 h och effekten 0,8163 kW.
@@ -961,7 +961,7 @@ Kastrullen:
 $ E_1=450\cdot0,350\cdot92=14 490~J
 Vattnet:
 $ E_2=4180\cdot6,5\cdot92=2 499 640~J
-# Sammanlagd energi
+# Total energi
 $ E=14 490+2 499 640=2 514 130~J
 # Kolets massa: energin delad med energin per kilogram
 $ m=\frac{2 514 130}{30 000 000}\approx0,084~kg
@@ -970,7 +970,7 @@ $ m=\frac{2 514 130}{30 000 000}\approx0,084~kg
 ## 7.148
 ? Både kastrullen och vattnet värms. Räkna ut energierna var för sig.
 ?a Räkna ut energin för kastrullen och för vattnet var för sig.
-?b Jämför vattnets energi med den sammanlagda energin.
+?b Jämför vattnets energi med den totala energin.
 a)
 # Energi vid temperaturändring: \(E=cm\Delta T\)
 Temperaturen ökar med 80 − 20 = 60 K.
@@ -978,12 +978,12 @@ Kastrullen:
 $ E_1=900\cdot0,50\cdot60=27 000~J
 Vattnet:
 $ E_2=4180\cdot0,25\cdot60=62 700~J
-# Sammanlagd energi
+# Total energi
 $ E=27 000+62 700=89 700~J
 = 89 700 J, alltså 89,7 kJ.
 b)
 # Vattnets andel: \(\dfrac{E_\text{vatten}}{E}\)
-Vattnet tar upp 62 700 J av sammanlagt 89 700 J.
+Vattnet tar upp 62 700 J av totalt 89 700 J.
 $ \frac{62 700}{89 700}\approx0,699
 = 69,9 %.
 
@@ -1060,7 +1060,7 @@ $ \Delta T=\frac{E}{cm}=\frac{45 000}{4180\cdot0,50}\approx21,5~K
 # Tillförd energi: \(E=Pt\)
 Tiden är 15 · 60 = 900 s.
 $ E=4,5\cdot900=4050~J
-# Sammanlagd värmekapacitet: \(C=c_1m_1+c_2m_2\)
+# Total värmekapacitet: \(C=c_1m_1+c_2m_2\)
 Massorna är 0,052 kg och 0,020 kg.
 $ C=900\cdot0,052+4180\cdot0,020=130,4~J/K
 # Temperaturökning: \(\Delta T=\dfrac{E}{C}\)
@@ -1100,7 +1100,7 @@ Vattenkokaren:
 $ E_1=900\cdot0,400\cdot85=30 600~J
 Vattnet:
 $ E_2=4180\cdot2,00\cdot85=710 600~J
-# Sammanlagd energi
+# Total energi
 $ E=30 600+710 600=741 200~J
 = 741 kJ, alltså 741 000 J.
 
@@ -1530,7 +1530,7 @@ Vattnet:
 $ E_2=4180\cdot0,185\cdot24,5\approx18 946~J
 Termometern:
 $ E_3=840\cdot0,017\cdot24,5\approx350~J
-# Sammanlagd energi
+# Total energi
 $ E=2315+18 946+350=21 611~J
 # Ämnet avger lika mycket: lös ut \(c\)
 Ämnets temperatur sjunker med 330 − 35 = 295 K.

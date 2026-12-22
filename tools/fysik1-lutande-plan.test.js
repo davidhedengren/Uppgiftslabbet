@@ -107,12 +107,12 @@ test('Startfart, avrundning och kraftbalans finns på det fristående kortet',()
  assert.match(q('4.616').spelDelar[1].t,/2,50 m/);assert.doesNotMatch(q('4.616').spelDelar[1].t,/21,0 m\/s/);
  assert.doesNotMatch(q('4.635').spelDelar[1].t,/andra backen/);assert.match(q('4.635').spelDelar[1].t,/19,0 m\/s/);
  assert.match(q('4.47').s,/0\{,\}590/);assert.match(q('4.124').spelDelar[0].s,/76\{,\}2/);
- assert.match(q('4.614').spelDelar[1].ledtrad,/v_0/);assert.doesNotMatch(q('4.490').ledtrad,/Vagnen/);
+ assert.match(q('4.614').spelDelar[1].ledtrad,/farten när åkaren vänder/);assert.doesNotMatch(q('4.490').ledtrad,/Vagnen/);
  assert.doesNotMatch(q('4.491').ledtrad,/deler/);assert.doesNotMatch(q('4.590').spelDelar[1].ledtrad,/μ|mu/);
 });
 test('Facits numeriska slutsvar stämmer med de självständiga beräkningarna',()=>{
  // Sedan 2026-11-04 följer facit agent/FACITMALL.md: talet läses ur svarsrutan.
- const svar=s=>{const m=/<strong>Svar:<\/strong>\s*(?:Ungefär\s*)?([−-]?\d+(?: \d{3})*(?:,\d+)?)/.exec(s);return m?Number(m[1].replace('−','-').replace(/ /g,'').replace(',','.')):NaN;};
+ const svar=s=>{const m=/<strong>Svar:<\/strong>\s*(?:(?:Ungefär|Cirka)\s*)?([−-]?\d+(?: \d{3})*(?:,\d+)?)/.exec(s);return m?Number(m[1].replace('−','-').replace(/ /g,'').replace(',','.')):NaN;};
  let checked=0;
  for(const[id,expected]of cases){const t=q(id),vs=Array.isArray(expected)?expected:[expected];
   vs.forEach((v,i)=>{const part=t.spelDelar?t.spelDelar[i]:t,cardId=t.spelDelar?id+String.fromCharCode(97+i):id;

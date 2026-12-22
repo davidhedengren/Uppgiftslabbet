@@ -71,7 +71,7 @@ $ F=8,99\cdot10^{9}\cdot\frac{7,0\cdot10^{-9}\cdot5,0\cdot10^{-9}}{0,060^2}\appr
 = 8,74 · 10⁻⁵ N.
 
 ## 8.32
-? Vad gäller för de två fälten i punkten där det sammanlagda fältet är noll?
+? Vad gäller för de två fälten i punkten där det resulterande fältet är noll?
 ?a Kalla avståndet till den vänstra laddningen x. Hur långt är det då till den högra? Sätt fältstyrkorna lika.
 ?b Vilken kraft får en testladdning där fältet är noll?
 a)
@@ -113,7 +113,7 @@ $ \alpha\approx61^\circ
 = 172 µN, 61° över riktningen åt höger.
 
 ## 8.34
-? Vad gäller för de två fälten i punkten där det sammanlagda fältet är noll?
+? Vad gäller för de två fälten i punkten där det resulterande fältet är noll?
 ?a Kalla avståndet till den vänstra laddningen x. Hur långt är det då till den högra? Sätt fältstyrkorna lika.
 a)
 # Fälten är lika starka i nollpunkten: \(k\dfrac{Q_1}{x^2}=k\dfrac{Q_2}{(12-x)^2}\)
@@ -305,8 +305,8 @@ Laddningarna har olika tecken, så de dras mot varandra.
 = 0,527 N.
 
 ## 8.119
-? Den sammanlagda laddningen ändras inte vid kontakten. Hur fördelas den på två likadana kulor?
-?a Den sammanlagda laddningen ändras inte vid kontakten. Hur fördelas den på två likadana kulor?
+? Den totala laddningen ändras inte vid kontakten. Hur fördelas den på två likadana kulor?
+?a Den totala laddningen ändras inte vid kontakten. Hur fördelas den på två likadana kulor?
 ?b Hur stor laddning har varje kula efter kontakten? Använd Coulombs lag.
 a)
 # Lika metallkulor delar lika: \(Q=\dfrac{Q_1+Q_2}{2}\)
@@ -382,7 +382,7 @@ $ F=\frac{4,21\cdot10^{-5}}{4}\approx1,05\cdot10^{-5}~N
 = 1,05 · 10⁻⁵ N.
 
 ## 8.314
-? Vad gäller för de två fälten i punkten där det sammanlagda fältet är noll? Kalla det sökta avståndet x.
+? Vad gäller för de två fälten i punkten där det resulterande fältet är noll? Kalla det sökta avståndet x.
 # Fälten är lika starka i nollpunkten: \(k\dfrac{Q_1}{x^2}=k\dfrac{Q_2}{(0,75-x)^2}\)
 Mellan två positiva laddningar pekar fälten åt motsatta håll. Avståndet till den vänstra laddningen är \(x\) m och till den högra \(0,75-x\) m. Konstanten \(k\) kan förkortas bort.
 $ \frac{4}{x^2}=\frac{1}{(0,75-x)^2}
@@ -422,7 +422,7 @@ $ \alpha\approx40^\circ
 $ Q=\frac{6,0+0}{2}=3,0~μC
 
 ## 8.161
-?b Den sammanlagda laddningen ändras inte vid kontakten. Hur fördelas den på två likadana kulor?
+?b Den totala laddningen ändras inte vid kontakten. Hur fördelas den på två likadana kulor?
 a)
 # Coulombs lag: \(F=k\dfrac{|q_1q_2|}{r^2}\)
 Laddningarna är \(8,0\cdot10^{-6}\) C och \(2,0\cdot10^{-6}\) C. Avståndet är 5,0 cm = 0,050 m.
@@ -477,7 +477,7 @@ Den negativa laddningen dras åt vänster av den vänstra kulan och åt höger a
 Den högra kulan ligger hälften så långt bort. Kraften från den är därför fyra gånger så stor.
 
 ## 8.320
-? Vad gäller för de två fälten i punkten där det sammanlagda fältet är noll? Kalla det sökta avståndet x.
+? Vad gäller för de två fälten i punkten där det resulterande fältet är noll? Kalla det sökta avståndet x.
 # Fälten är lika starka i nollpunkten: \(k\dfrac{Q_1}{x^2}=k\dfrac{Q_2}{(0,65-x)^2}\)
 Mellan två positiva laddningar pekar fälten åt motsatta håll. Avståndet till den vänstra laddningen är \(x\) m och till den högra \(0,65-x\) m. Konstanten \(k\) kan förkortas bort.
 $ \frac{9}{x^2}=\frac{4}{(0,65-x)^2}

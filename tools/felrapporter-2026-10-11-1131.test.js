@@ -15,5 +15,5 @@ test('Färjeuppgiften behåller fysiken med enklare språk',()=>{
 test('Influens har ett begripligt felalternativ om fastsittande elektroner',()=>{
  const q=get('8.503');assert.equal(q.alternativ.length,5);assert.equal(q.alternativ.filter(a=>a.ratt).length,1);
  const a=q.alternativ.find(a=>/sitter fast/.test(a.txt));assert.equal(a.ratt,false);assert.match(a.kommentar,/kan röra sig/);
- assert.match(q.s,/sammanlagda laddning är fortfarande noll/);
+ assert.match(q.s,/totala laddning är fortfarande noll/);
 });

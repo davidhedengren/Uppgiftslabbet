@@ -1,0 +1,44 @@
+## 1.29
+? Vad betyder binomialkoefficienten? Kan du förkorta innan du räknar, och finns det ett lättare sätt att skriva \(\binom{17}{13}\)?
+## 1.33
+? Att välja 18 av 20 är samma sak som att välja bort hur många?
+## 2.16
+? Hur kan summan delas upp i två enklare summor? Vad är summan av de \(n\) första positiva heltalen?
+## 2.189
+? Vilken sorts talföljd är det? Hur många termer finns det från \(k=2\) till \(k=6\)?
+## 2.601
+?a Hur många takpannor skiljer det mellan första och sista raden? Hur många steg om 4 är det?
+## 2.605
+?a Hur mycket har inkomsten ökat när den når 36 000 kr? Hur många ökningar är det?
+## 2.204
+? Vad händer med \(a_n\) och \(a_{n+1}\) när \(n\) är mycket stort? Vilket värde ska \(n\) ha i formeln?
+## 3.02
+? Vilken av faktorerna blir enklare när den deriveras? Vilken är lätt att integrera?
+## 1.485
+? Vilket element finns i båda mängderna? Hur många gånger ska det räknas?
+## 1.492
+? Vad blir 30 + 28? Varför blir det fler än 50?
+## 1.525
+? Spelar ordningen någon roll? Är det lättare att välja vilka tre frågor som ska bort?
+## 1.548
+? Hur stor är chansen för krona i varje kast? På hur många sätt kan alla fyra bli krona?
+## 1.549
+? Vilket av de fyra kasten kan bli klave? Hur stor sannolikhet har varje sådan ordning?
+## 1.550
+? På hur många sätt kan de två kronorna fördelas på fem kast? Hur stor sannolikhet har varje ordning?
+## 1.556
+? I vilket av de tre kasten kan ettan komma? Vad ska hända i de andra två?
+## 1.557
+? På hur många sätt kan de två ettorna fördelas på fyra kast? Vad ska hända i de andra kasten?
+## 1.703
+? Vad är motsatsen till minst en? Hur stor är sannolikheten att det inte händer i något av kasten?
+## 1.715
+?a Vilka antal överlevande räknas med i minst 7? Hur stor är chansen att en person överlever utan medicin?
+## 1.728
+?a Vilken av de 13 matcherna kan bli fel? Hur stor sannolikhet har varje sådan rad?
+## 1.757
+?a Vilka potenser av \(2\) och \(3x\) ingår i de tre första termerna? Hur många gånger förekommer var och en?
+## 4.525
+? Vilken form brukar en logistisk ekvation skrivas på? Vilka tal ser du då direkt?
+## 3.314
+? Vilket tal är nära 1 i varje uttryck? Vad är \(x\) och vad är \(k\)?

@@ -432,7 +432,7 @@ a)
 $ 20-8,0=12~cm
 b)
 # Andel under ytan: \(\dfrac{V_\text{under}}{V}=\dfrac{h_\text{under}}{h}\)
-12 cm av höjden är under ytan. Sidorna är vertikala, så andelen av volymen är lika stor som andelen av höjden.
+12 cm av höjden är under ytan. Sidorna är lodräta, så andelen av volymen är lika stor som andelen av höjden.
 $ \frac{12}{20}=0,60
 c)
 # Andel under ytan: \(\dfrac{V_\text{under}}{V}=\dfrac{h_\text{under}}{h}\)
@@ -714,7 +714,7 @@ b)
 # Andel ovanför ytan
 Under ytan ligger 600/1000 = 0,60 av klossen. Ovanför ligger då 0,40.
 # Höjden ovanför ytan: \(h=0,40\cdot12,0\)
-Sidorna är vertikala, så andelen av höjden är lika stor som andelen av volymen.
+Sidorna är lodräta, så andelen av höjden är lika stor som andelen av volymen.
 $ h=0,40\cdot12,0=4,8~cm
 
 ## 6.281
@@ -744,7 +744,7 @@ Vattnet bär redan båten. När lasten kommer till behöver bara lyftkraften fr�
 ?b Lyftkraften och tyngdkraften är lika stora när klossen flyter stilla. Jämför densiteterna.
 a)
 # Andel under ytan: \(\dfrac{V_\text{under}}{V}=\dfrac{h_\text{under}}{h}\)
-Sidorna är vertikala, så andelen av volymen är lika stor som andelen av höjden.
+Sidorna är lodräta, så andelen av volymen är lika stor som andelen av höjden.
 $ \frac{13,0}{20,0}=0,65
 = 65 %.
 b)
@@ -1274,7 +1274,7 @@ $ k=\frac{0,1257}{0,0100}\approx12,6~N/m
 ?d Hur stor del av klossens höjd är under ytan?
 a)
 # Andel under ytan: \(\dfrac{h_\text{under}}{h}=\dfrac{\rho}{\rho_\text{vatten}}\)
-Sidorna är vertikala, så andelen av höjden är lika stor som andelen av volymen.
+Sidorna är lodräta, så andelen av höjden är lika stor som andelen av volymen.
 $ \frac{700}{1000}=0,70
 $ h_\text{under}=0,70\cdot0,100=0,070~m
 = 0,070 m, alltså 7,0 cm.
@@ -1682,7 +1682,7 @@ $ m_\text{last}=1701-930=771~kg
 = 771 kg.
 d)
 # Svävar stilla: \((\rho_\text{luft}-\rho_\text{He})V=m_\text{övrigt}+m_\text{last}\)
-Den sammanlagda massan är 7700 + 196 = 7896 kg.
+Den totala massan är 7700 + 196 = 7896 kg.
 $ V=\frac{7896}{1,111}\approx7107~m^3
 # Klotets volym: \(V=\dfrac{4\pi r^3}{3}\), lös ut \(r\)
 $ r=\sqrt[3]{\frac{3\cdot7107}{4\pi}}\approx11,9~m
@@ -1793,7 +1793,7 @@ $ m_1=0,400+0,090\cdot0,5236\approx0,4471~kg
 Helium:
 $ m_2=0,400+0,179\cdot0,5236\approx0,4937~kg
 # Newtons andra lag för båda: \(2F_L-(m_1+m_2)g=(m_1+m_2)a\)
-Den sammanlagda massan är 0,4471 + 0,4937 = 0,9408 kg.
+Den totala massan är 0,4471 + 0,4937 = 0,9408 kg.
 $ a=\frac{2\cdot6,633}{0,9408}-9,82\approx4,28~m/s^2
 b)
 # Lyftkraft och massa för den övre ballongen

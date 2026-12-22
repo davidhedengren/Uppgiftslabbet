@@ -1,0 +1,526 @@
+## 5.148
+? Hur stor är accelerationen, och vilken kraft ger den? Vad är skillnaden mellan effekten i ett ögonblick och medeleffekten?
+## 8.207
+? Hur mycket av batteriets spänning går förlorad inne i batteriet? Hur mycket blir kvar till lampan?
+## 8.208
+? Den inre resistansen fungerar som en vanlig resistor. Vilken lag ger spänningen över den?
+## 8.188
+? Vilken lag knyter ihop spänning, ström och resistans? Vilken av dem söker du?
+## 8.8
+?,a Hur lång sträcka går strömmen genom kabeln, fram och tillbaka? Vad är arean i kvadratmeter?
+?b Du vet resistansen och strömmen. Vilken lag ger spänningen?
+?c Du vet strömmen och resistansen. Vilket samband för effekten använder just de två?
+## 8.214
+? Vilka två storheter känner du till? Vilket samband för effekten använder just dem?
+## 8.216
+? Hur stor spänning ligger över batteriets inre resistans? Vad blir kvar till motorn?
+## 8.16
+?a Vilken spänning ligger över varje resistor i en parallellkoppling? Vilken lag ger strömmen?
+?c Hur stor resistans skulle en enda resistor ha om den drog samma totala ström?
+## 8.17
+?b Blir ersättningsresistansen större eller mindre än 200 Ω? Vilket samband gäller för parallellkoppling?
+## 8.19
+?b Vilken spänning ligger över varje resistor i en parallellkoppling? Vilken lag ger strömmen?
+?d Du vet spänningen och strömmen genom batteriet. Vilken enda resistor skulle dra samma ström?
+## 8.20
+?a Vilken spänning och vilken ström har just den första resistorn? Vad är 30 mA i ampere?
+## 8.189
+? Resistansen och strömmen är kända. Hur stor spänning krävs för varje ampere?
+## 8.27
+?b Vad säger spänningen 9 V om energin hos varje coulomb?
+## 8.28
+?,a Hur stor är trådens radie? Vad är den i meter?
+?b Vilka tre storheter bestämmer en tråds resistans? Vilka av dem gör den större?
+?c Vilken spänning behövs för att driva 3,0 A genom tråden?
+## 8.190
+? Hur många volt behövs för varje ampere?
+## 8.36
+?,a Vad är strömmen i ampere? Vilken lag ger spänningen?
+## 8.37
+?,a Hur stor effekt ger laddaren? Hur länge gör den det?
+?b Vad är 4 000 mAh i Ah? Hur hör laddning och spänning ihop med energi?
+## 8.38
+? Vilken lag gäller i båda fallen? Vilken storhet saknas i vart och ett?
+?a Spänningen och resistansen är kända. Vilken lag ger strömmen?
+?b Hur många volt ska det gå på varje ampere?
+## 8.192
+? Vad betyder resistans? Hur stor spänning behövs för en ampere?
+## 8.40
+?a Strömmen måste gå genom båda resistorerna. Vad händer då med resistansen?
+?b Vilken spänning hör ihop med hela kretsens resistans? Vilken lag ger strömmen?
+?c Strömmen är lika stor i båda. Vilket samband för effekten använder ström och resistans?
+?d Spänningen och strömmen är kända. Vilket samband ger effekten?
+## 8.44
+?,a Den inre resistansen följer samma lag som en vanlig resistor. Vilken ström går genom den?
+?b Hur mycket spänning blir kvar av batteriets ems?
+?c Vilken spänning ligger över den yttre resistorn, och vilken ström går genom den?
+?d Hur stort är det inre spänningsfallet när strömmen är noll?
+## 8.219
+? Vilken spänning och vilken resistans hör till batteriets inre? Vilken lag ger strömmen?
+## 8.222
+? Vilken ström går genom den inre resistansen? Hur hör effekten ihop med ström och resistans?
+## 8.51
+?a Vilken spänning ligger över varje resistor i en parallellkoppling? Vilken lag ger strömmen?
+?c Strömmen har två lika vägar att välja på. Hur påverkar det resistansen?
+?d Nu finns tre lika vägar. Hur stor blir resistansen jämfört med en enda resistor?
+## 8.55
+?a Strömmen måste gå genom båda resistorerna. Vad händer då med resistansen?
+?b Vilken spänning och vilken resistans gäller för hela kretsen?
+?c Hur stor är strömmen genom varje resistor? Vilken lag ger spänningen över den?
+## 8.61
+?,a Vad är radien i meter? Hur stor blir trådens tvärsnittsarea?
+?b Resistansen och strömmen är kända. Vilken lag ger spänningen?
+## 8.62
+?a Strömmen måste gå genom alla tre resistorerna. Vad händer då med resistansen?
+?b Vilken spänning och vilken resistans gäller för hela kretsen?
+## 8.224
+? Den inre resistansen är känd, och strömmen också. Vilket samband för effekten passar?
+## 8.64
+?b Vilken spänning ligger över R? Vad är strömmen i ampere?
+## 8.66
+?,a Hur stort blir spänningsfallet inne i batteriet? Vilken spänning ligger då över den yttre resistorn?
+## 8.75
+?,a Vilken storhet saknas i Ohms lag?
+## 8.76
+?,a Hur många ohm är 100 kΩ? Vilken lag ger strömmen i vart och ett av fallen?
+## 8.80
+?b Vilka tre storheter bestämmer resistansen? Blir den större eller mindre av en större area?
+## 8.195
+? Hur påverkar arean resistansen? Är det lättare eller svårare för strömmen att ta sig fram i en tjock tråd?
+## 8.82
+?,a Hur ändras resistansen av dubbel längd? Hur ändras den av halva arean?
+?c Vad händer med resistansen när längden halveras? Vilken ändring av arean ger samma resultat?
+## 8.196
+? Vilka storheter i sambandet för en tråds resistans är kända? Hur löser du ut arean?
+## 8.84
+?,a Vad betyder märkningen 12 V, 24 W? Hur hör effekt, spänning och ström ihop?
+?b Hur lång sträcka går strömmen genom kabeln, fram och tillbaka? Vad är arean i kvadratmeter?
+## 8.88
+?b Vilken spänning ligger över varje resistor? Vilken lag ger strömmen?
+?c Vilket samband gäller för parallellkopplade resistorer? Vilken enda resistor skulle dra samma totala ström?
+## 8.91
+?b Vilken spänning ligger över varje resistor? Vilken lag ger strömmen?
+?d Du vet spänningen och den totala strömmen. Vilken enda resistor skulle dra samma ström?
+## 8.92
+?,a Hur stor elektrisk effekt drar motorn? Hur länge gör den det?
+## 8.226
+? Vilka två storheter hör till batteriets inre? Vilket samband för effekten använder just dem?
+## 8.228
+? Hur stort är spänningsfallet över den inre resistansen? Vad blir kvar av batteriets ems?
+## 8.95
+?,a Strömmen går genom både den yttre och den inre resistansen. Hur stora är de tillsammans?
+?b Vilken resistans och vilken ström hör till resistorn?
+## 8.109
+? Vad säger 1,5 V om energin för varje coulomb? Hur många coulomb är 6,5 kC?
+## 8.198
+? Vilka storheter i sambandet för en tråds resistans är kända? Hur löser du ut längden?
+## 8.111
+?,a Hur många volt behövs för varje ampere?
+## 8.112
+?,a Hur många joule bär varje coulomb i medeltal? Vad kallas den storheten?
+?b Hur stor laddning passerar varje sekund när strömmen är 220 mA?
+## 8.200
+? Vad är arean i kvadratmeter? Vilka andra storheter bestämmer trådens resistans?
+## 8.124
+?b Strömmen måste gå genom båda resistorerna. Vad händer då med resistansen?
+?c Vilken spänning och vilken resistans gäller för hela kretsen?
+## 8.125
+?a Strömmen måste gå genom båda resistorerna. Vad händer då med resistansen?
+?b Vilken spänning ligger över hela kopplingen, och hur stor är dess resistans?
+## 8.131
+?a Hur många resistorer måste strömmen passera? Vad händer då med resistansen?
+?b Vilken spänning och vilken resistans gäller för hela kretsen?
+?c Är strömmen olika stor i de tre resistorerna? Vad avgör då spänningen över var och en?
+## 8.132
+?a Strömmen måste gå genom båda resistorerna. Vad händer då med resistansen?
+?b Vilken spänning ligger över hela kretsen, och hur stor är dess resistans?
+?c Hur stor är strömmen genom varje resistor? Vilken lag ger spänningen över den?
+## 8.135
+?c Strömmen är lika stor i båda. Vilket samband för effekten använder ström och resistans?
+## 8.136
+?b Effekten och spänningen är kända för varje lampa. Vilket samband innehåller också strömmen?
+?d Vilken spänning och vilken ström har varje lampa? Vilken lag ger resistansen?
+## 8.138
+?a Strömmen måste gå genom båda resistorerna. Vad händer då med resistansen?
+?b Vilken spänning och vilken resistans gäller för hela kretsen?
+?c Vad är strömmen i ampere? Går det lika stor ström genom båda resistorerna?
+## 8.139
+?a Vilket samband gäller för parallellkopplade resistorer? Ska resultatet bli större eller mindre än 220 Ω?
+## 8.141
+?b Hur stor ström går genom R₁? Hur mycket av batteriets spänning blir kvar till parallelldelen?
+## 8.142
+?a Vilken spänning ligger över varje resistor i en parallellkoppling? Vilken lag ger strömmen?
+## 8.153
+? Hur stor blir den totala resistansen i serie? Hur stor ström går i varje gren när resistorerna är parallella?
+## 8.155
+?b Vilken spänning ligger över varje resistor? Vilken lag ger strömmen?
+## 8.156
+?b Vad säger spänningen 3,7 V om energin hos varje coulomb?
+## 8.157
+?,a Vilken spänning och vilken ström gäller när lampan lyser?
+## 8.201
+? Hur påverkas resistansen av att tråden är längre? Hur påverkas den av att arean är mindre?
+## 8.162
+?,a Vilka två resistanser går strömmen genom? Hur stora är de tillsammans vid varje temperatur?
+?b Vilken resistans har startmotorn, och vilken ström går genom den i varje fall?
+## 8.163
+?b Hur stort är spänningsfallet inne i batteriet vid 0,30 A? Är ems större eller mindre än polspänningen?
+?c Hur stort blir spänningsfallet inne i batteriet vid 1,5 A?
+## 8.164
+?,a Hur stor är hela kretsens resistans? Vilken ström går då genom lampan?
+?b Hur stor ström går genom batteriet i varje fall? Hur mycket spänning går förlorad inne i det?
+## 8.175
+? Hur stor ström skulle 30 V ge genom resistorn? Hur stor blir den vid 12 V?
+## 8.176
+? Vad säger Ohms lag om spänning och ström? Hur många volt går det på varje ampere?
+## 8.177
+? Vad är 2,5 mm² i kvadratmeter? Vilken resistivitet har koppar?
+## 8.178
+? Hur många gånger större blir resistansen av längden? Hur många gånger större blir den av arean?
+## 8.419
+? Vad händer med arean när längden fördubblas och volymen är densamma? Hur påverkar längden och arean resistansen var för sig?
+## 8.421
+? Vad är 4,9 cm² i kvadratmeter och 10,0 km i meter? Vilken resistivitet har aluminium?
+## 8.424
+?,a Hur stor volym har kopparn? Hur kan du skriva arean med hjälp av volymen och längden?
+?b Hur stor är arean när volymen och längden är kända? Vilken radie har en cirkel med den arean?
+## 8.427
+? Hur stor är trådens area? Vilken resistans har tråden, och vilken spänning driver då 3,0 A?
+## 8.428
+? Vilken resistans har tråden? Vilken lag ger sedan strömmen?
+## 8.473
+?b Hur stor laddning passerar på 0,50 s? Hur stor laddning har varje jon?
+## 8.398
+?,a Hur stor är kretsens hela resistans? Hur mycket spänning går förlorad inne i batteriet?
+?b Hur ändras strömmen när den yttre resistansen är tio gånger större? Vad händer då med spänningsfallet i batteriet?
+## 8.402
+?c Hur stor del av batteriets ems syns inte som polspänning? Vilken ström ger det spänningsfallet?
+## 8.403
+?b Hur stort är spänningsfallet inne i batteriet? Vilken lag ger resistansen?
+?c Vilken spänning ligger över den inre resistansen, och hur stor är strömmen?
+## 8.405
+?,a Hur stor resistans har hela kretsen? Hur mycket av den finns inne i batterierna?
+## 8.406
+?,a Hur stor är kretsens hela resistans? Hur mycket spänning går förlorad inne i batteriet?
+## 8.409
+?,a Vad är batteriets ems? Hur stor är strömmen när polspänningen har sjunkit till 7,6 V?
+## 8.445
+?,a Hur stor effekt har torktumlaren? Hur många sekunder används den?
+?b Hur stor effekt har datorn? Hur många joule använder den varje sekund?
+## 8.447
+? Hur stor del av den tillförda effekten blir elektrisk? Vilken ström ger den effekten vid 2,0 kV?
+## 8.448
+? Hur stor effekt har lampan? Hur många kilowattimmar blir det på 24 timmar?
+## 8.452
+?b Hur mycket energi krävs för att värma batteriet en grad?
+## 8.453
+? Hur många joule är 16 kWh? Hur mycket energi bär varje coulomb vid 340 V?
+## 5.557
+? Hur många kilowattimmar används i varje fall? Vad kostar en kilowattimme?
+## 5.562
+?a Vad är farten i m/s? Hur hör effekt, kraft och fart ihop?
+## 5.569
+? Hur stor drivkraft ger motorn vid den farten? Vilka krafter verkar längs vägen?
+## 5.583
+? Hur långt kommer vagnen under fartökningen? Hur hör effekten i ett ögonblick ihop med kraften och farten?
+## 8.393
+? Vilken storhet i sambandet är okänd? Vad är 1,5 mm² i kvadratmeter?
+## 8.624
+? Vilket samband gäller för parallellkopplade resistorer? Ska resultatet bli större eller mindre än 3,0 Ω?
+## 8.658
+? Hur stor är resistansen i varje läge? Vilken ström driver 36 V då?
+## 8.668
+? Vilken spänning och vilken ström läser du av i varje punkt? Vad är resistansen där?
+## 8.675
+? Hur stor ström drar varje lampa vid 230 V? Hur hör lampans resistans ihop med den strömmen?
+## 8.31
+?c Hur stor spänning och ström har varje batteri? Ska summan bli lika stor som resistorernas effekt?
+## 8.101
+?b Vad ska massan multipliceras med för att ge tyngdkraften?
+## 8.104
+?b Hur stor kraft drar jorden i varje kilogram?
+## 8.117
+?b Vilken spänning och ström har laddaren och batteriet? Vilket samband för effekten passar resistorn?
+## 8.143
+?b Vad består rörelseenergin av? Vilken massa har elektronen?
+## 8.146
+?b Vilken massa har elektronen? Hur löser du ut farten ur rörelseenergin?
+## 8.278
+? Hur stor laddning har protonen, räknat i elementarladdningar? Vad betyder enheten elektronvolt?
+## 8.283
+? Hur stor laddning har elektronen, räknat i elementarladdningar? Vad betyder enheten elektronvolt?
+## 8.515
+? Hur stor är potentialen i A och i B? Hur mycket energi krävs för varje coulomb?
+## 3.43
+?c Accelerationen är negativ. Hur långt skulle föremålet komma om farten var konstant? Blir förflyttningen större eller mindre än så?
+## 3.73
+?d Tiden är inte känd. Vilket samband innehåller bara fart, acceleration och sträcka?
+## 3.91
+?c Tiden är inte känd. Vilket samband klarar sig utan den, och vilket tecken har accelerationen?
+## 3.96
+?c Vilken enhet ska farten ha? Vad betyder det att snigeln hinner en viss sträcka varje sekund?
+## 4.5
+? Vad säger Newtons andra lag? Vilken av de tre storheterna saknas i varje del?
+## 4.45
+?a Påverkar planets lutning hur hårt jorden drar i lådan?
+## 4.51
+?a Hur stor kraft drar jorden i varje kilogram?
+## 4.127
+?b Vilka två storheter ger momentet tillsammans? Vilken av dem saknas?
+?c Momentet och kraften är kända. Hur långt ifrån axeln måste kraften verka?
+?d Kraften är densamma men verkar dubbelt så långt ut. Hur påverkar det momentet?
+## 4.201
+?b Hur mycket ökar farten varje sekund? Hur många sekunder går det?
+## 4.749
+? Hur stor massa har asteroiden, om du utgår från volymen och densiteten? Hur hör tyngdaccelerationen ihop med massan och radien?
+## 4.225
+?a Hur många meter är fjädern hoptryckt? Hur stor kraft krävs för varje meter?
+## 4.237
+?a Hur stor kraft drar jorden i varje kilogram?
+?b Hur hör den resulterande kraften ihop med massan och accelerationen?
+## 4.1278
+? Vilken kraft bromsar skidåkaren? Vad händer med massan när du bestämmer accelerationen?
+## 4.527
+?b Vilka krafter verkar på lådan längs golvet? Åt vilket håll verkar var och en?
+## 4.531
+? Vilken kraft bromsar pucken, och hur stor retardation ger den? Vilket samband klarar sig utan tiden?
+## 4.534
+?b Du vet accelerationen från a. Är tiden eller sträckan känd här?
+## 4.540
+? Hur stor är retardationen? Tiden är inte känd, så vilket samband passar?
+## 4.543
+?a Vilka två krafter verkar på klossen längs bordet? Vilken av dem är störst?
+## 4.675
+? Vad är massan i kilogram i varje fall? Hur hör kraft, massa och acceleration ihop?
+## 4.676
+? Vad är kraften i newton och massan i kilogram? Hur stor acceleration får varje kilogram?
+## 4.677
+? Vad är kraften i newton? Vilken massa får den accelerationen av den kraften?
+## 4.711
+? Hur stor resulterande kraft behöver lådan? Hur stor del av den står Kalle för?
+## 4.712
+? Hur stor och åt vilket håll är den resulterande kraften? Vilken kraft måste läggas till \(F_1\) för att få den?
+## 4.714
+?a Vilka tre krafter verkar på bollen? Vilka av dem är riktade nedåt?
+## 4.725
+? Hur stor acceleration får kulan? Tiden är inte känd, så vilket samband ger farten?
+## 5.53
+?c Hur stort arbete uträttar Clara? Hur lång sträcka fördelas det på?
+## 5.57
+?b Hur många joule är energin? Vilken energi får personen när hen lyfts?
+## 5.72
+?b Hur stor är lyftkraften när farten är konstant? Hur långt verkar den?
+## 5.81
+?c Vilken rörelsemängd och vilken massa har personen? Åt vilket håll glider hen?
+## 5.157
+?,a Vad är rörelsemängd? Vilken av storheterna saknas?
+## 5.160
+?a Vilken riktning är positiv? Hur hör rörelsemängden ihop med massan och hastigheten?
+## 6.222
+? Hur stor kraft verkar på varje kvadratmeter?
+## 6.229
+? Hur stor kraft tar varje kvadratmeter emot? Hur stor yta behövs då för 400 N?
+## 6.82
+? Blir trycket större eller mindre när gasen pressas ihop? Hur många gånger mindre blir volymen?
+## 9.161
+? Vad är skillnaden mellan absorberad och ekvivalent dos? Vilken viktfaktor har gammastrålning?
+## 9.162
+? Vilken viktfaktor har alfastrålning? Blir den absorberade dosen större eller mindre än den ekvivalenta?
+## 9.164
+? Vilken storhet tar hänsyn till hur skadlig strålningen är? Vad heter dess enhet?
+## 9.127
+? Vad betyder enheten becquerel?
+## 9.174
+? Vilken viktfaktor har gammastrålning? Vad säger det om de två doserna?
+## 9.176
+? Hur många gånger större är den ekvivalenta dosen än den absorberade?
+## 9.178
+? Vilken viktfaktor har gammastrålning? Hur räknar man ihop två doser till samma vävnad?
+## 9.180
+? Hur många gånger skadligare räknas alfastrålning än gammastrålning?
+## 6.141
+? Hur ändras trycket när volymen minskar och temperaturen är densamma? Vilken produkt är oförändrad?
+## 6.287
+? Både volymen och temperaturen ändras. Vilket samband gäller för en bestämd gasmängd i två lägen?
+## 5.369
+? Hur stor impuls får bilen? Hur hör impulsen ihop med ändringen i rörelsemängd?
+## 5.373
+?a Hur stor är friktionskraften på en vågrät väg? Vilken acceleration ger den?
+## 5.395
+?a Vilken energi har bollen innan den släpps? Vad har den blivit precis före golvet?
+## 5.397
+?a Vilken energi hade personen från början? Från vilken höjd räcker den till farten 24 m/s?
+## 5.399
+?a Vilken energi har vikten innan den släpps? Vad har den blivit när inbromsningen börjar?
+?c Hur stor är retardationen? Vilka två krafter verkar på vikten medan den bromsas?
+## 5.400
+?a Från vilken höjd måste vikten falla för att få farten 36 m/s?
+?c Hur stor är retardationen? Vad ska madrassens kraft klara, förutom att bromsa vikten?
+## 7.144
+?a Vad är massan i kilogram? Hur mycket energi krävs för att värma kvicksilvret en grad?
+## 7.221
+? Vad avger värme och vad tar upp värme i varje blandning? Vad gäller om inget går förlorat?
+## 3.192
+? Vad betyder acceleration? Vilken storhet saknas i varje del?
+?a Hur mycket ökar farten varje sekund? Hur många sekunder går det?
+?b Hur stor är fartändringen? Hur mycket ändras farten varje sekund?
+?c Hur mycket ändras farten, och på hur lång tid?
+?d Vad är farterna i m/s? Vilket tecken får accelerationen när farten minskar?
+?e Hur mycket minskar farten varje sekund? Hinner den bli noll?
+?f Hur mycket har farten minskat på 6,55 s? Vad var den då från början?
+## 6.171
+? Vad är temperaturerna i kelvin? Vad händer med volymen när temperaturen ökar och trycket är konstant?
+## 6.185
+? Vad är volymerna i kubikmeter? Vilket samband ger temperaturen när tryck, volym och substansmängd är kända?
+## 6.201
+? Vilket samband gäller mellan tryck, volym, substansmängd och temperatur? Vad är temperaturen i kelvin?
+## 2.315
+? Vilken fart söker du? Hur kan du skriva de båda tiderna med hjälp av den?
+## 2.316
+?d Hur mycket av den totala tiden rullar tåget?
+## 2.317
+?a Hur stor är båtens fart relativt land nedströms, och hur stor är den uppströms?
+## 2.318
+?a Hur fort rör sig personen relativt golvet åt vardera hållet?
+## 3.383
+?b Vad är känt och vad söks? Vilket samband innehåller både sträckan och tiden, och vilken lösning är rimlig?
+## 3.388
+?b Vad är accelerationen? Hur lång är halva sträckan, och vilket samband ger tiden dit?
+## 3.399
+?a Stenen är på 12 m höjd två gånger. Vilken av tiderna hör till vägen upp?
+?b Stenen är på 12 m höjd två gånger. Vilken av tiderna hör till vägen ned?
+## 3.400
+?b Vilket läge har marken om taket är noll och uppåt är positivt? Vilken lösning för tiden är rimlig?
+## 3.404
+?a Vilket läge har marken om startpunkten är noll och uppåt är positivt? Vilken lösning för tiden är rimlig?
+?c Vilket tecken har hastigheten vid marken? Hur mycket ändras hastigheten varje sekund?
+## 5.236
+? Vad är hoptryckningen i meter? Vilken energi får fjädern när den trycks ihop?
+## 5.491
+?b Vilken fart har hammaren när den når pålen? På hur lång sträcka stannar den?
+## 5.493
+? Hur mycket ändras rörelseenergin, och hur mycket ändras lägesenergin? Vart tar resten vägen?
+## 5.509
+? Hur stor är rörelseenergin före och efter? Vad har arbetet med ändringen att göra?
+## 5.510
+? Hur stor är rörelseenergin före och efter? Vad har arbetet med ändringen att göra?
+?a Hur mycket energi har bollen? På hur lång sträcka ska handsken ta upp den?
+## 5.511
+? Vilken energi får flygplanet? Vad har arbetet med ändringen att göra?
+## 5.514
+? Hur mycket rörelseenergi försvinner? Vilken kraft gör det, och på hur lång sträcka?
+?c Hur stort arbete uträttar friktionen? Spelar bilens massa någon roll?
+## 5.517
+? Vilka krafter uträttar arbete längs golvet? Hur ändras rörelseenergin av det?
+## 5.518
+? Vart tar rörelseenergin vägen på vägen upp? Vad blir annorlunda när det finns friktion?
+## 5.547
+? Vilka krafter uträttar arbete längs golvet? Hur många gånger större blir rörelseenergin när farten blir fyra gånger så stor?
+## 5.548
+? Hur stor drivkraft ger motorn vid den farten? Vart tar motorns energi vägen?
+## 9.252
+? Hur många sönderfall sker varje sekund?
+## 9.343
+? Vad säger sönderfallskonstanten om chansen att en kärna sönderfaller på en sekund? Hur många kärnor finns det?
+## 6.332
+? Hur ändras trycket när volymen minskar och temperaturen är densamma? Vilken produkt är oförändrad?
+## 6.333
+? Trycket ökar. Blir volymen större eller mindre? Vilken produkt är oförändrad?
+## 6.344
+? Vilket tryck hör till slutvolymen och vilket till startvolymen? Vilken produkt är oförändrad?
+## 3.296
+?,a,b Hur långt rör sig båten i den riktningen varje sekund?
+?c Vilken triangel bildar de två förflyttningarna?
+## 3.326
+?,a Rita hastigheten. Vilken sida i triangeln pekar norrut?
+?b Hur många sekunder är 10 minuter? Vilken del av hastigheten för båten norrut?
+## 4.468
+? Hur stor är tyngdkraften när holken hänger stilla? Hur många kilogram svarar den mot?
+## 4.474
+? Hur stor är tyngdkraften på vikten? Hur stor blir den för varje kilogram?
+## 4.588
+? Vad gäller mellan friktionskraften och tyngdkraftens del längs backen precis innan bilen börjar glida?
+## 4.609
+? Vad är känt: startfart, sträcka och tid? Hur långt skulle cyklisten komma med bara startfarten?
+## 4.614
+?b Vad är farten när åkaren vänder? Vilket samband ger sträckan utan tiden?
+## 4.618
+?a Hur stor del av tyngdkraften verkar längs backen? Vilken retardation ger den?
+## 4.620
+? Vilka krafter påverkar bilen längs backen? Hur stor blir retardationen, och vilket samband klarar sig utan tiden?
+## 4.623
+?c Vilken kraft ger accelerationen? Vad är skidåkarens massa?
+## 9.306
+? Hur fort rör sig vågen? Hur lång blir varje svängning när det sker 2,4 miljarder av dem på en sekund?
+## 5.499
+? Var ligger nollnivån? Vilken höjd har vandraren jämfört med den?
+## 5.520
+?,a Hur långt verkar kraften, och pekar den åt samma håll som rörelsen?
+## 5.523
+?,a Pekar kraften åt samma håll som rörelsen? Hur långt verkar den?
+?b Arbetet och kraften är kända. Hur många meter räcker arbetet till?
+?c Arbetet är fördelat på 1,8 m. Hur stor kraft blir det?
+## 5.524
+? Hur stor rörelseenergi har fordonet innan det bromsar? Hur stor är den efteråt?
+## 5.526
+? Åt vilket håll verkar kraften, och åt vilket håll rör sig lådan? Hur stor är kraften när farten är konstant?
+## 5.527
+? Hur mycket höjs tyngdpunkten? Var låg den från början?
+## 5.528
+? Hur stor kraft krävs när farten är konstant? Vad händer med arbetets tecken när rörelsen går åt motsatt håll?
+## 5.530
+? Vilka krafter verkar längs backen? Hur stor måste dragkraften vara när farten är konstant?
+## 5.531
+? Hur stor är friktionskraften? Hur stor del av tyngdkraften verkar längs rampen?
+## 5.534
+? Hur stor del av varje kraft verkar längs golvet? Hur påverkar snörets lutning normalkraften?
+## 5.617
+? Hur hör rörelseenergin ihop med massan och farten? Vilken av dem söker du?
+## 4.757
+? Kraften är lika stor på båda. Vilken vagn är svårast att få fart på?
+## 4.840
+? Hur stor är tyngdaccelerationen på månen? Vad ska den multipliceras med?
+## 4.841
+? Vilken stapel visar Mars? Hur hör tyngdkraften ihop med det värdet?
+## 4.853
+? Hur stor kraft behövs för att förlänga fjädern en meter?
+## 4.858
+? Vilken kraft visar vågen när påsen hänger stilla? Hur hör den ihop med massan?
+## 4.859
+? Hur många meter är 5,0 cm? Hur stor kraft motsvarar fjäderkonstanten för varje meter?
+## 4.867
+? Vilken kraft bromsar bilen? Vad säger Newtons andra lag om retardationen?
+## 4.869
+? Vilka två storheter avgör hur väl nyckeln vrider muttern?
+## 2.348
+? Hur långt är det enligt skylten? Hur stor del av 100 km är det?
+## 4.883
+? Hur stor är tyngdaccelerationen på månen? Vilken massa ger då kraften 81 N?
+## 3.642
+? Vilken sida i den rätvinkliga triangeln är 40 N, och vilken sida söker du?
+## 3.649
+? Vilka två sidor i triangeln är kända? Vilken trigonometrisk funktion använder just dem?
+## 3.685
+? Ligger den kända komposanten mot vinkeln eller intill den? Vilken trigonometrisk funktion passar?
+## 9.480
+? Hur hör en fotons energi ihop med frekvensen?
+## 9.497
+? Hur ändras atomnumret vid ett beta-minus-sönderfall? Vad består masstalet av?
+## 3.734
+? Vilket tecken har starthastigheten och vilket har accelerationen? Vänder roboten under tiden?
+## 4.888
+? På vilken av himlakropparna behövs det större massa för att få tyngden 300 N? Hur stora är tyngdaccelerationerna?
+## 9.705
+? Hur hör en fotons energi ihop med frekvensen? Vilken konstant behöver du?
+## 4.900
+? Hur stor är tyngdaccelerationen på månen jämfört med på jorden? Väger det upp skillnaden i massa?
+## 4.1145
+? Vilken kraft bromsar stenen? Behöver du veta massan för att få accelerationen?
+## 4.1082
+? Hur många newton krävs för att ge ett kilogram accelerationen 1,4 m/s²?
+## 4.1093
+? Vad säger Newtons andra lag om kraft, massa och acceleration?
+## 9.840
+? Vad kan massa omvandlas till?
+## 8.14
+?b Vad är strömmen i ampere? Hur många volt går det då på varje ampere?

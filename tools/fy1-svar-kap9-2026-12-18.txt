@@ -24,7 +24,7 @@
 9.22 | 1,66054·10^-27 kg och 931,5 MeV. | 4,98162·10^-29 kg och 27,95 MeV. | 6,64648·10^-27 kg och ungefär 3 728 MeV.
 9.23 | En positron och en neutrino. | En heliumkärna. | En elektron och en antineutrino. | En foton.
 9.24 | Masstalet är 94. | Atomnumret är 38. | Neutronerna kan klyva nya urankärnor, som i sin tur skickar ut nya neutroner.
-9.25 | Produkternas sammanlagda massa är mindre än massan före sönderfallet. Skillnaden blir energi. | Skillnaden mellan massan hos de fria protonerna och neutronerna och massan hos kärnan.
+9.25 | Produkternas totala massa är mindre än massan före sönderfallet. Skillnaden blir energi. | Skillnaden mellan massan hos de fria protonerna och neutronerna och massan hos kärnan.
 9.26 | 0,226 MeV. | Den infångade elektronen ingår redan i atommassan för järn-55.
 9.27 | 4,5 µg. | 2,25 µg.
 9.28 | $T_{\mathrm{eff}}\approx7{,}27$ dygn. | 5,73 %. | Två processer minskar mängden samtidigt, så den halveras snabbare än med bara en av dem.
@@ -139,7 +139,7 @@
 9.200 | 0,600 kg.
 9.109 | 4,08 MeV.
 9.110 | $[238,94,Pu]\rightarrow[234,92,U]+[4,2,He]$. | 5,59 MeV. | 3,62·10^19 sönderfall.
-9.111 | $[239,94,Pu]\rightarrow[235,92,U]+[4,2,He]$. | 5,24 MeV. | Den sammanlagda rörelsemängden är noll både före och efter sönderfallet. | 98,3 %. | Alfapartikeln får farten 1,58·10^7 m/s och urankärnan 2,68·10^5 m/s.
+9.111 | $[239,94,Pu]\rightarrow[235,92,U]+[4,2,He]$. | 5,24 MeV. | Den totala rörelsemängden är noll både före och efter sönderfallet. | 98,3 %. | Alfapartikeln får farten 1,58·10^7 m/s och urankärnan 2,68·10^5 m/s.
 9.112 | $[230,90,Th]$. | $[228,88,Ra]$.
 9.113 | $[211,85,At]\rightarrow[207,83,Bi]+[4,2,He]$. | $[215,87,Fr]\rightarrow[211,85,At]+[4,2,He]$.
 9.115 | 5,64 MeV.
@@ -266,7 +266,7 @@ KG-FY1-BP-04 | 0,633 MeV. | En positron bildas, och dotteratomen har en elektron
 9.420 | 1,40·10^17 kg. | 7,01·10^-14.
 9.297 | Gammastrålningen kan ta sig ut ur kroppen och registreras av en kamera.
 9.299 | Aktiviteten minskar snabbt efter undersökningen, så patienten bestrålas under kortare tid.
-9.301 | Tumören får en hög sammanlagd dos, medan den friska vävnaden runt omkring får en lägre dos.
+9.301 | Tumören får en hög total dos, medan den friska vävnaden runt omkring får en lägre dos.
 9.304 | 600 nm.
 9.305 | 94 MHz.
 9.310 | 2,48 eV.

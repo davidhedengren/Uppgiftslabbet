@@ -4,8 +4,10 @@ Texten står i tools/ledtradar-<kurs>-2026-12-22.txt:
 
   ## 3.369     kortet
   ? / ?a       ny ledtråd för hela kortet / för delkort a
+  ?,a          samma ledtråd för båda
 
-Bara ledtrådar utan ord får bytas, så att ingen handskriven ledtråd försvinner av misstag.
+Bara ledtrådar utan ord får bytas, så att ingen handskriven ledtråd försvinner av misstag. Filer som heter
+ledtradar-<kurs>-formel-… får också byta ledtrådar som skriver ut ett samband och inte frågar något.
 
   python -X utf8 tools/ledtradar-2026-12-22.py [--skriv]
 """
@@ -24,6 +26,10 @@ def bara_formel(h):
     return not re.search('[a-zåäö]{3,}', h, re.I)
 
 
+def ger_formeln(h):
+    return '=' in h and '?' not in h
+
+
 def tex(t):
     """0,45 blir 0{,}45 i formler."""
     return re.sub(r'\\\(.*?\\\)', lambda m: re.sub(r'(?<=\d),(?=\d)', '{,}', m[0]), t)
@@ -38,10 +44,11 @@ def las(fil):
             assert uid not in kort, uid
             kort[uid] = {}
         elif rad:
-            m = re.fullmatch(r'\?([a-h]?) (.+)', rad)
+            m = re.fullmatch(r'\?((?:,?[a-h])*) (.+)', rad)
             assert m, (uid, rad)
-            assert m[1] not in kort[uid], (uid, rad)
-            kort[uid][m[1]] = '<p>' + tex(m[2]) + '</p>'
+            for del_ in m[1].split(','):
+                assert del_ not in kort[uid], (uid, rad)
+                kort[uid][del_] = '<p>' + tex(m[2]) + '</p>'
     return kort
 
 
@@ -52,7 +59,7 @@ def main():
             q = k.kopia(uid)
             for m, ny in led.items():
                 d = next(d for d in q['spelDelar'] if d['etikett'] == m) if m else q
-                assert d['ledtrad'] == ny or bara_formel(d['ledtrad']), (uid, m, d['ledtrad'])
+                assert d['ledtrad'] == ny or bara_formel(d['ledtrad']) or '-formel-' in fil and ger_formeln(re.sub(r'<[^>]+>', '', d['ledtrad'])), (uid, m, d['ledtrad'])
                 n += d['ledtrad'] != ny
                 d['ledtrad'] = ny
             k.byt(q)

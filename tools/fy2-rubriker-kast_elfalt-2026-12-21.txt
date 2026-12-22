@@ -320,7 +320,7 @@ Den böjer uppåt i en parabel. Efter plattorna verkar ingen kraft, och då fort
 # Krafterna är lika stora: \(F=eE\)
 Partiklarna har lika stor laddning men olika tecken. Krafterna är därför motsatt riktade.
 # Elektronen får störst acceleration: \(a=\dfrac{F}{m}\)
-Elektronens massa är ungefär 1 800 gånger mindre än protonens.
+Elektronens massa är cirka 1 800 gånger mindre än protonens.
 = Elektronen böjs av mycket mer, och åt motsatt håll.
 ## 3.431
 ? Vilka storheter i \(y=\dfrac{at^2}{2}\) ändras?

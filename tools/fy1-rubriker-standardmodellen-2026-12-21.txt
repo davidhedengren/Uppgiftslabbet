@@ -125,7 +125,7 @@ $ 3\cdot\left(-\frac{2}{3}\right)=-2
 
 ## 9.525
 ? Hur stor massa har de tre kvarkarna tillsammans?
-# Kvarkarnas sammanlagda massa: \(2m_u+m_d\)
+# Kvarkarnas totala massa: \(2m_u+m_d\)
 $ 2\cdot2,2+4,7=9,1~MeV
 Enheten är MeV/c², precis som i uppgiften.
 # Andel: \(\frac{\text{delen}}{\text{det hela}}\)

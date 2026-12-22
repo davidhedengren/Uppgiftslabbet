@@ -30,3 +30,20 @@ annan session arbetar med den.
 - Ma1 0.66, 0.309, 7.105, 5.142 och 7.509 är kvar, eftersom formuleringen är själva uppgiften där.
 
 `tools/svarsform-i-instruktion-2026-12-22.py` gör ändringarna och `.test.js` hittar nya sådana texter.
+
+## Omgång 3 och 4: ordval
+
+- ”sammanlagt” och ”sammanlagda” heter ”totalt” och ”totala” i alla sex bankerna. Vektorsummor av krafter och fält heter
+  ”resulterande”. `typ`, `familj` och etiketter är orörda, eftersom de används för gruppering.
+- 876 facit skriver ”cirka” före tal i stället för ”ungefär”. I frågor står ”ungefär” kvar.
+- Facit i Fy1 skriver ”vågrät” och ”lodrät”. Matematiken skriver ”horisontell tangent” i både fråga och facit och är orörd.
+  I Fy2 är orden kvar, eftersom indexen i \(B_h\) och \(B_v\) kommer från dem.
+- ”spännkraft” är inte ändrat, eftersom beslutet om \(F_s\) (2026-12-21) använder det ordet.
+
+`tools/ordval-2026-12-22.test.js` vaktar orden.
+
+## Omgång 5: ledtrådar som skrev ut sambandet
+
+324 ledtrådar i Fy1, 63 i Fy2 och 22 i Matematik fortsättning gav hela formeln eller ett mellanresultat, till exempel ”Använd Ohms lag
+\(U=RI\) och lös ut det som frågan söker”. De är nu frågor om just den uppgiften. I Fy1 4.711 stod kraftsumman uträknad.
+Texten står i `tools/ledtradar-<bank>-formel-2026-12-22.txt`. Ma1, Ma3c och Ma4 återstår.

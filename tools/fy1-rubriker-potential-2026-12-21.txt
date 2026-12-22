@@ -34,7 +34,7 @@ b)
 # Omvandla till kilowattimmar: \(1\ \text{kWh}=3,6\cdot10^{6}\ \text{J}\)
 $ \frac{2,0\cdot10^{9}}{3,6\cdot10^{6}}\approx556
 # Effekt: \(E=Pt\)
-En apparat med effekten 1 kW använder 1 kWh på en timme. Den skulle kunna gå i 556 timmar, ungefär 23 dygn.
+En apparat med effekten 1 kW använder 1 kWh på en timme. Den skulle kunna gå i 556 timmar, cirka 23 dygn.
 = 556 kWh. Det räcker till exempel för att driva en apparat på 1 kW i 556 timmar.
 c)
 # Jämnt fält: \(U=Ed\), lös ut \(d\)
@@ -91,7 +91,7 @@ Tillsammans avger de 0,48 + 0,18 = 0,66 W.
 # Resistorernas effekt: \(P=RI^2\)
 $ 150\cdot0,040^2+150\cdot0,020^2+100\cdot0,060^2=0,66~W
 All effekt från batterierna blir värme i resistorerna.
-= 0,48 W och 0,18 W. Balansen stämmer: summan 0,66 W är lika med resistorernas sammanlagda effekt.
+= 0,48 W och 0,18 W. Balansen stämmer: summan 0,66 W är lika med resistorernas totala effekt.
 
 ## 8.260
 # Spänning: \(U=\dfrac{E}{q}\)

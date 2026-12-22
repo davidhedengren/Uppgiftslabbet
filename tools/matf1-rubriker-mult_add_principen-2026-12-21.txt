@@ -281,7 +281,7 @@ $ 26\cdot10\cdot10=2 600
 Märkningarna räcker alltså inte till 2 844 skåp.
 = 2 600 märkningar.
 ## 1.737
-? Hur många olika tecken finns det sammanlagt?
+? Hur många olika tecken finns det totalt?
 # Räkna antalet tecken
 $ 10+29=39
 a)

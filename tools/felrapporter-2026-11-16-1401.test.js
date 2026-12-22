@@ -13,7 +13,7 @@ test('Ma5 4.469 frågar efter kvoten mellan felen och facit följer mallen',()=>
  const f1=Math.E-1.2**5,f2=Math.E-1.1**10;
  assert.ok(Math.abs(f1-0.229962)<1e-6);assert.ok(Math.abs(f2-0.124540)<1e-6);
  assert.ok(Math.abs(u.rättSvar-f1/f2)<1e-9);assert.equal(u.tolerans,0.05);
- assert.match(u.s,/facit-steglista/);assert.match(u.s,/1\{,\}85/);assert.match(u.s,/Ungefär 1,85 gånger mindre/);
+ assert.match(u.s,/facit-steglista/);assert.match(u.s,/1\{,\}85/);assert.match(u.s,/Cirka 1,85 gånger mindre/);
  assert.match(u.ledtrad,/\(1\+h\)/);assert.doesNotMatch(u.ledtrad,/nettot/);
  for(const x of [u.t,u.s,u.ledtrad]){assert.ok(!x.includes("\\'"),'accent \\\' i LaTeX');assert.ok(!x.includes('\t'));}
 });

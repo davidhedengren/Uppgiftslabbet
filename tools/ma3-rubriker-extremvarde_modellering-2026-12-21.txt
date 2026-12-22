@@ -431,7 +431,7 @@ Från + till − ger ett maximum.
 $ V(16)=\frac{16^2\cdot8}{3}=\frac{2048}{3}\approx683
 = Den största volymen är \(\frac{2048}{3}\approx683\) cm³.
 ## 3.443
-? Glashöjden är konstant. Då räcker det att minimera glasets sammanlagda längd \(2x+y\).
+? Glashöjden är konstant. Då räcker det att minimera glasets totala längd \(2x+y\).
 # Areavillkoret: \(xy=24\)
 $ y=\frac{24}{x}
 # Glasarean är höjden gånger längden: \(0,7(2x+y)\)
@@ -465,7 +465,7 @@ $ V=\frac{\pi\cdot216\cdot6\sqrt3}{3}=432\sqrt3\,\pi\approx2351
 ## 3.516
 ? Det finns en skiljevägg mellan rutorna. Hur många stängselsträckor har längden \(x\)?
 # Stängselvillkoret: \(3x+y=96\)
-Djupet är \(x\) och den sammanlagda bredden \(y\). Två yttersidor och en skiljevägg har längden \(x\).
+Djupet är \(x\) och den totala bredden \(y\). Två yttersidor och en skiljevägg har längden \(x\).
 $ y=96-3x
 # Arean: \(A=xy\)
 $ A(x)=x(96-3x)=96x-3x^2
