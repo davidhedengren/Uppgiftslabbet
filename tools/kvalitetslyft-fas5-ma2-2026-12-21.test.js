@@ -1289,3 +1289,17 @@ test('andragradsfunktioner (2.1646–2.1661): en räkning per rad, inga mallrubr
     assert.doesNotMatch(q.s, /\\Rightarrow|\\qquad|aligned|>Tolka<|>Lös båda<|>Faktorn 3</, x);
   }
 });
+
+test('andragradsfunktioner (2.1662–2.1677) och hela området', () => {
+  for (let n = 1662; n <= 1677; n++) {
+    const q = id('2.' + n);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\qquad|aligned|>Kontroll<|>Svar<|>Utveckla<|jämn kvadrat/, q.id);
+  }
+  assert.match(id('2.1663').t, /<text x="296\.0" y="209\.5"[^>]*text-anchor="end"[^>]*>\(5, 0\)/);
+  const omr = bank.filter((q) => q.omr === 'andragradsfunktioner');
+  assert.equal(omr.length, 74);
+  for (const q of omr) {
+    assert.match(q.s, /facit-rubrik/, q.id);
+    assert.doesNotMatch(q.s, /\\Rightarrow|aligned|vågrät|lodrät|[Aa]lltså|[Dd]essutom/, q.id);
+  }
+});

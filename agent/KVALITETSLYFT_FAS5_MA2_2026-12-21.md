@@ -1933,4 +1933,28 @@ Ledtrådarna och svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `andragradsfunktioner` 2.1662–2.1677.
+Nästa: `andragradsfunktioner` 2.1662–2.1677, se nedan.
+
+## `andragradsfunktioner`, femte delen: 2.1662–2.1677 (området klart)
+
+Den här delen omfattar 16 kort, varav 14 ändrades (`tools/bygg-fas5-ma2-andragradsfunktioner-e-2026-12-22.py`).
+
+Vad som var fel:
+- ⇒-kedjor.
+- Aligned-block med pq-räkningen.
+- Mallrubriker som ”Kontroll”, ”Svar” och ”Utveckla”.
+
+Vad som ändrades:
+- Varje facit har en räkning per rad.
+- Varje kontroll säger i rubriken vad som kontrolleras.
+- I figuren till 2.1663 täckte etiketten \((5, 0)\) axelns \(x\). Etiketten står nu till vänster om punkten.
+
+Orörda: 2.1666 och 2.1667.
+
+Ledtrådarna och svaren är oförändrade.
+
+Hela området har 74 uppgifter. Alla har rubriker, och inget facit i området har ⇒, aligned, ”Alltså” eller ”Dessutom”.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn, SVG-testerna och hela Ma2-sviten är oförändrade.
+
+Nästa: `andragradsfunktion_graf`.
