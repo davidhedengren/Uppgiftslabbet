@@ -4143,3 +4143,5 @@ Fy2, spolar från sidan (2026-12-21). Rita lindningen som spole 1 i 3.97: främr
 2026-12-22. [Fy2 – induktionsfigurer](FY2_INDUKTIONSFIGURER_2026-12-22.md). Visa försöket utan att rita svaret (3.474). Placera magneten mellan bakre och främre halvvarv när den ligger i spolen (3.497). Vid konstant fält och växande slinga ska fältsymbolerna ligga kvar (3.197).
 
 2026-12-22. [Fy2 – jordens magnetfält och växelström](FY2_JORDFALT_VAXELSTROM_2026-12-22.md). Kontrollera nålens sida med högerhandsregeln även när frågan bara gäller beloppet (3.29 och 3.539). Ta bort bokstavsinstruktioner när svarsknapparna visar ord (3.230–3.240). Visa en last när det går sekundärström (3.77).
+
+2026-12-22. [Fy2 – vågrörelselära och stråloptik](FY2_OPTIK_2026-12-22.md). Mät infallsvinkeln från normalen (4.12). Rita pilar i ljusets riktning från föremålet till ögat (4.399 och 4.403). Visa bara infallet när eleven själv ska avgöra brytningens riktning (4.10 och 4.55).
