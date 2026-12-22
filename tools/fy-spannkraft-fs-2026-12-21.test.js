@@ -79,7 +79,7 @@ test('rottecken och bråk med F_s har klamrar (Fy2 vågor)', () => {
     const fel = bank.filter((u) => /\\sqrt F_s|\\d?frac F_s/.test(JSON.stringify(u).replace(/\\\\/g, '\\')));
     assert.equal(fel.map((u) => u.id).join(','), '', namn);
   }
-  assert.match(fy2.find((x) => x.id === '2.404').ledtrad, /\\sqrt\{\\dfrac\{F_s\}\{\\mu\}\}/);
+  assert.match(fy2.find((x) => x.id === '2.404').s, /\\sqrt\{\\dfrac\{F_s\}\{\\mu\}\}/);
 });
 
 test('komposanterna i 4.1112 och 4.1144 heter fortfarande F_y och F_x', () => {

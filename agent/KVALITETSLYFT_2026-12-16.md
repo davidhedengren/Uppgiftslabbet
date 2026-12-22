@@ -589,3 +589,5 @@ Bilderna visar dagens vy bredvid förslaget. Lokala tester av Uppgiftslabbet e86
 2026-12-22, Claude. Fas 5, [Fy2, rubriker och formler i facit](FY2_RUBRIKER_2026-12-22.md), rond 1. 117 facit om cirkelrörelse och kaströrelse. Två uppgifter har fått nya tal. 1354 facit i Fy2 återstår.
 
 2026-12-22, Claude. Fas 5, [Fy2, rubriker och formler i facit](FY2_RUBRIKER_2026-12-22.md), rond 2. 148 facit om fjädrar, pendlar och svängningar. Tolv uppgifter har fått nya tal. 1206 facit i Fy2 återstår.
+
+2026-12-22, Claude. Fas 5, [Fy2, rubriker och formler i facit](FY2_RUBRIKER_2026-12-22.md), rond 3. 88 facit om vågrörelser och stående vågor. Inga tal har ändrats. 1118 facit i Fy2 återstår.

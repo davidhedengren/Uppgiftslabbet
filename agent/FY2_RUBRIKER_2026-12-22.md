@@ -19,6 +19,8 @@ Kvalitetslyftet fas 5, påbörjat 2026-12-22 (Claude Code). 1 471 av 1 928 facit
 | Fjädrar (`fjadrar`) | 47 | 2026-12-22 |
 | Pendlar (`pendlar`) | 30 | 2026-12-22 |
 | Svängningar (`svangningar`) | 71 | 2026-12-22 |
+| Vågrörelser (`vagrorelser`) | 33 | 2026-12-22 |
+| Stående vågor (`staende_vagor`) | 55 | 2026-12-22 |
 
 ## Ronder
 
@@ -43,6 +45,13 @@ Kvalitetslyftet fas 5, påbörjat 2026-12-22 (Claude Code). 1 471 av 1 928 facit
 - 2.505 säger snörkraften. Månens tyngdacceleration står i `kgInstruktion` på 2.36 och 2.498.
 - Seriekopplade fjädrar löses med förlängningarna och största farten med energi eller \(A\omega\), i stället för färdiga specialformler.
 
+### Rond 3, 2026-12-22
+
+- 2.134 hade ett stycke om densitet som hörde till en annan uppgift. Det är borta.
+- 2.57 förklaras med vågmönstret en kort stund senare, i stället för med partiella derivator.
+- Stående vågor löses med samma tanke överallt: varje buk är en halv våglängd.
+- Flera ledtrådar gällde stående vågor fast frågan handlade om reflektion eller brytning. De är omskrivna till frågor om rätt sak.
+
 ## Kvar att göra
 
-- 1206 facit utan rubriker.
+- 1118 facit utan rubriker.
