@@ -1398,3 +1398,15 @@ test('fran_graf_till_formel (2.1444–2.1453) och hela området', () => {
     assert.doesNotMatch(q.s, /\\Rightarrow|\\Leftrightarrow|aligned|\\quad|[Aa]lltså|[Dd]essutom|>Kontroll<|>Svaret<|>Läs av</, q.id);
   }
 });
+
+test('symmetrilinje_extrempunkt (2.08–2.323): kvadratkomplettering och symmetri i steg', () => {
+  for (const x of ['2.08', '2.46', '2.85', '2.157', '2.238', '2.247', '2.314', '2.315', '2.316', '2.317', '2.318', '2.319', '2.320', '2.321', '2.322', '2.323']) {
+    const q = id(x);
+    assert.equal(q.omr, 'symmetrilinje_extrempunkt', x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|aligned|[Aa]lltså|lodrät/, x);
+    for (const d of q.spelDelar || []) assert.match(d.s, /facit-rubrik/, x);
+  }
+  assert.match(id('2.315').s, /Alternativ: kvadratkomplettera/);
+  assert.match(id('2.315').s, /<svg /);
+});

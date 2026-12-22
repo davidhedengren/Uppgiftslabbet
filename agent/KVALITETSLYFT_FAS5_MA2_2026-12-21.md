@@ -2153,4 +2153,26 @@ Hela området har 69 uppgifter. Alla har steglista och en rubrik med formel, och
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `symmetrilinje_extrempunkt`.
+Nästa: `symmetrilinje_extrempunkt`, se nedan.
+
+## `symmetrilinje_extrempunkt`, första delen: 2.08–2.323
+
+Den här delen omfattar 16 uppgifter (`tools/bygg-fas5-ma2-symmetrilinje-a-2026-12-22.py`). Området har 69 uppgifter.
+
+Vad som var fel:
+- Facit bestod av stycken utan rubriker eller med rubriker utan matematikläge.
+- Det fanns ⇒, aligned, ”Alltså” och ”lodräta linjen”.
+- ”Kvadratkomplettera:” var enda förklaringen.
+
+Vad som ändrades:
+- Facit visar nu kvadratkompletteringen rad för rad.
+- Facit visar var symmetrilinjen ligger och varför extrempunkten ligger där.
+
+Detta är kvar:
+- 2.315 har kvar rubriken med pq-formeln, figuren och alternativet.
+- Uppgiftstexterna i 2.157, 2.247 och 2.319 är orörda.
+- Flaggorna är oförändrade, och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `symmetrilinje_extrempunkt` 2.504–2.1072.
