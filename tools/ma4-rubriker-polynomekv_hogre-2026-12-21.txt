@@ -1,0 +1,448 @@
+## 4.05
+? Reella koefficienter innebär att varje icke-reell rot har sitt konjugat som rot. Multiplicera faktorerna parvis, konjugat för konjugat.
+a)
+# Reella koefficienter ger icke-reella rötter i konjugerade par
+Konjugatet till \(1+i\) är \(1-i\), och konjugatet till \(2i\) är \(-2i\).
+= Rötterna är \(1-i\) och \(-2i\). De måste finnas eftersom polynomet har reella koefficienter och då har icke-reella rötter i konjugerade par.
+b)
+# En rot \(r\) ger faktorn \(z-r\)
+$ p(z)=(z-(1+i))(z-(1-i))(z-2i)(z+2i)
+# Multiplicera de konjugerade faktorerna först
+$ (z-1-i)(z-1+i)=(z-1)^2+1=z^2-2z+2
+$ (z-2i)(z+2i)=z^2+4
+# Utveckla produkten
+$ (z^2-2z+2)(z^2+4)=z^4-2z^3+6z^2-8z+8
+## 4.11
+? Reella koefficienter innebär att varje icke-reell rot har sitt konjugat som rot. Vilken andragradsfaktor ger de två rötterna? Dividera sedan polynomet med den.
+# Reella koefficienter ger icke-reella rötter i konjugerade par
+Alltså är även \(2-3i\) en rot.
+# Multiplicera de konjugerade faktorerna först
+$ (z-2-3i)(z-2+3i)=(z-2)^2+9=z^2-4z+13
+# Dividera polynomet med andragradsfaktorn
+$ \frac{z^3-5z^2+17z-13}{z^2-4z+13}=z-1
+Den tredje roten är \(z=1\).
+= \(z=1\), \(z=2+3i\) och \(z=2-3i\).
+## 4.25
+? Sätt \(w=z^2\). Då får du en andragradsekvation i \(w\). När har den en dubbelrot?
+# Sätt \(w=z^2\)
+$ w^2+aw+1=0
+Talet \(w=0\) är aldrig en lösning. Varje lösning \(w\) ger därför två olika värden på \(z\). En dubbelrot i \(z\) kräver att \(w\) är en dubbelrot.
+# Använd pq-formeln
+$ w=-\frac a2\pm\sqrt{\frac{a^2}{4}-1}
+# Dubbelrot fås när uttrycket under rottecknet är 0
+$ \frac{a^2}{4}-1=0
+$ a=\pm2
+# Lös ekvationen för \(a=2\)
+$ z^4+2z^2+1=(z^2+1)^2=0
+$ z^2=-1
+$ z=\pm i
+# Lös ekvationen för \(a=-2\)
+$ z^4-2z^2+1=(z^2-1)^2=0
+$ z^2=1
+$ z=\pm1
+## 4.41
+? Reella koefficienter innebär att varje icke-reell rot har sitt konjugat som rot. Skriv polynomet i faktorform.
+# Reella koefficienter ger icke-reella rötter i konjugerade par
+Alltså är även \(1-2i\) en rot.
+# En rot \(r\) ger faktorn \(z-r\)
+$ p(z)=(z-(1+2i))(z-(1-2i))(z+3)
+# Multiplicera de konjugerade faktorerna först
+$ (z-1-2i)(z-1+2i)=(z-1)^2+4=z^2-2z+5
+# Utveckla produkten
+$ (z^2-2z+5)(z+3)=z^3+z^2-z+15
+## 4.44
+? Vilken faktor finns i alla termer? I c) kan du sätta \(u=x^2\), och i d) kan du gruppera termerna två och två.
+a)
+# Bryt ut \(x\) och använd konjugatregeln
+$ x(x^2-4)=0
+$ x(x-2)(x+2)=0
+# Nollproduktmetoden: en av faktorerna är 0
+b)
+# Bryt ut \(x\) och faktorisera andragradsuttrycket
+$ x(x^2+x-6)=0
+$ x(x+3)(x-2)=0
+# Nollproduktmetoden: en av faktorerna är 0
+c)
+# Sätt \(u=x^2\)
+$ u^2-10u+9=0
+$ (u-1)(u-9)=0
+$ u_1=1\qquad u_2=9
+# Gå tillbaka till \(x\)
+$ x^2=1\qquad x=\pm1
+$ x^2=9\qquad x=\pm3
+= \(x=\pm1\) eller \(x=\pm3\).
+d)
+# Gruppera termerna och bryt ut \(x-3\)
+$ x^2(x-3)-4(x-3)=0
+$ (x-3)(x^2-4)=0
+$ (x-3)(x-2)(x+2)=0
+# Nollproduktmetoden: en av faktorerna är 0
+## 4.46
+? Reella koefficienter innebär att varje icke-reell rot har sitt konjugat som rot. En dubbelrot ger två likadana faktorer.
+# Reella koefficienter ger icke-reella rötter i konjugerade par
+Alltså är även \(2-i\) en rot.
+# En rot \(r\) ger faktorn \(x-r\)
+Dubbelroten \(-1\) ger faktorn \((x+1)^2\).
+$ p(x)=(x-(2+i))(x-(2-i))(x+1)^2
+# Multiplicera de konjugerade faktorerna först
+$ (x-2-i)(x-2+i)=(x-2)^2+1=x^2-4x+5
+# Utveckla produkten
+$ (x^2-4x+5)(x^2+2x+1)=x^4-2x^3-2x^2+6x+5
+## 4.54
+? Sätt \(u=x^2\). Då får du en andragradsekvation i \(u\). Vilka tecken har rötterna?
+# Sätt \(u=x^2\)
+$ u^2+5u+4=0
+$ (u+1)(u+4)=0
+$ u_1=-1\qquad u_2=-4
+# Gå tillbaka till \(x\) och använd \(i^2=-1\)
+$ x^2=-1\qquad x=\pm i
+$ x^2=-4\qquad x=\pm2i
+## 4.330
+? Rita grafen med ett digitalt verktyg. Var skär den \(x\)-axeln?
+# Rita grafen i ett digitalt verktyg
+[G 4.330]
+Femtegradskurvan skär \(x\)-axeln i fem punkter.
+# Bestäm grafens nollställen med verktyget
+$ x_1\approx-1,866\qquad x_2=-1\qquad x_3=1
+$ x_4\approx1,211\qquad x_5\approx2,655
+## 4.59
+? Om \(x=2\) är en rot är \(x-2\) en faktor. Dividera polynomet med den faktorn.
+# Faktorsatsen: \(x=2\) är en rot, så \(x-2\) är en faktor
+$ \frac{x^3-4x^2+x+6}{x-2}=x^2-2x-3
+# Lös andragradsekvationen som är kvar
+$ x^2-2x-3=0
+$ x=1\pm\sqrt{1+3}
+$ x=1\pm2
+## 4.79
+? Om \(z=2\) är en rot är \(z-2\) en faktor. Dividera polynomet med den faktorn.
+# Faktorsatsen: \(z=2\) är en rot, så \(z-2\) är en faktor
+$ \frac{z^3-2z^2+5z-10}{z-2}=z^2+5
+# Lös andragradsekvationen som är kvar
+$ z^2+5=0
+$ z^2=-5
+$ z=\pm i\sqrt5
+## 4.98
+? Reella koefficienter innebär att även \(2-i\) är en rot. Kalla den tredje roten \(r\) och jämför koefficienterna i \((z^2+bz+c)(z-r)\) med polynomet.
+# Reella koefficienter ger icke-reella rötter i konjugerade par
+Alltså är även \(2-i\) en rot. Kalla den tredje roten \(r\).
+# Multiplicera de konjugerade faktorerna först
+$ (z-2-i)(z-2+i)=(z-2)^2+1=z^2-4z+5
+# Utveckla \((z^2-4z+5)(z-r)\) och jämför koefficienter
+$ z^3-(r+4)z^2+(4r+5)z-5r
+Konstanttermen ska vara \(-15\).
+$ -5r=-15
+$ r=3
+Koefficienten framför \(z^2\) ska vara \(-a\).
+$ a=r+4=7
+# Kontrollera med koefficienten framför \(z\)
+$ 4r+5=17
+$ a+10=17
+= \(a=7\). Rötterna är \(z=2+i\), \(z=2-i\) och \(z=3\).
+## 4.331
+? Bestäm nollställena med ett digitalt verktyg. I b) kan du dividera bort de tre reella faktorerna, så att en andragradsekvation blir kvar.
+a)
+# Rita grafen i ett digitalt verktyg
+[G 4.331]
+# Bestäm grafens nollställen med verktyget
+$ x_1\approx-1,968\qquad x_2\approx0,817\qquad x_3\approx1,890
+b)
+# De tre reella nollställena ger en tredjegradsfaktor
+Räkna med fler decimaler än de som visas.
+$ (x+1,968)(x-0,817)(x-1,890)\approx x^3-0,739x^2-3,783x+3,039
+# Dividera \(P(x)\) med tredjegradsfaktorn
+$ \frac{P(x)}{x^3-0,739x^2-3,783x+3,039}\approx x^2+0,739x+0,329
+# Lös andragradsekvationen som är kvar
+$ x^2+0,739x+0,329=0
+$ x=-0,369\pm\sqrt{0,136-0,329}
+$ x\approx-0,369\pm0,439i
+## 4.103
+? Reella koefficienter innebär att även \(1-2i\) är en rot. Kalla den fjärde roten \(r\) och använd \(p(0)=30\).
+# Reella koefficienter ger icke-reella rötter i konjugerade par
+Alltså är även \(1-2i\) en rot. Den fjärde roten \(r\) måste vara reell.
+# En rot \(r\) ger faktorn \(z-r\)
+$ p(z)=(z-(1+2i))(z-(1-2i))(z+2)(z-r)
+# Multiplicera de konjugerade faktorerna först
+$ (z-1-2i)(z-1+2i)=(z-1)^2+4=z^2-2z+5
+# Använd villkoret \(p(0)=30\)
+$ p(0)=5\cdot2\cdot(-r)=-10r
+$ -10r=30
+$ r=-3
+= Rötterna är \(1+2i\), \(1-2i\), \(-2\) och \(-3\). Polynomet är \(p(z)=(z^2-2z+5)(z+2)(z+3)\).
+## 4.120
+? Vad blir produkten av alla tre rötterna i \(z^3+az^2+bz+2\)? Reella koefficienter ger dig den andra roten.
+# Reella koefficienter ger icke-reella rötter i konjugerade par
+Alltså är även \(1-i\) en rot. Kalla den tredje roten \(r\).
+# Rötternas produkt är konstanttermen med ombytt tecken
+$ (1+i)(1-i)r=-2
+$ 2r=-2
+$ r=-1
+# Rötternas summa är \(-a\)
+$ (1+i)+(1-i)+(-1)=1
+$ a=-1
+# Summan av rötternas produkter två och två är \(b\)
+$ b=(1+i)(1-i)+(-1)(1+i)+(-1)(1-i)
+$ b=2-1-i-1+i=0
+## 4.126
+? Reella koefficienter innebär att varje icke-reell rot har sitt konjugat som rot. Skriv sedan polynomet i faktorform.
+a)
+# Reella koefficienter ger icke-reella rötter i konjugerade par
+Konjugatet till \(1+2i\) är \(1-2i\).
+b)
+# En rot \(r\) ger faktorn \(x-r\)
+$ (x-4)(x-(1+2i))(x-(1-2i))
+# Multiplicera de konjugerade faktorerna först
+$ (x-1-2i)(x-1+2i)=(x-1)^2+4=x^2-2x+5
+# Utveckla produkten
+$ (x-4)(x^2-2x+5)=x^3-6x^2+13x-20
+c)
+# Konstanttermen är polynomets värde för \(x=0\)
+Sätt in \(x=0\) i faktorformen.
+$ (0-4)(0-(1+2i))(0-(1-2i))
+$ -4\cdot(1+2i)(1-2i)=-4\cdot5=-20
+= Konstanttermen är \(-20\). Sätter man in \(x=0\) i faktorformen är bara konstanttermen kvar.
+## 4.128
+? Sätt \(w=z^2\). Då får du en andragradsekvation i \(w\). Skriv sedan \(w\) i polär form.
+# Sätt \(w=z^2\)
+$ w^2+4w+16=0
+$ w=-2\pm\sqrt{4-16}
+$ w=-2\pm2\sqrt3\,i
+# Skriv \(w\) i polär form
+$ |w|=\sqrt{4+12}=4
+$ w_1=4e^{i2\pi/3}\qquad w_2=4e^{-i2\pi/3}
+# Lös \(z^2=w\): halvera argumentet och ta roten ur absolutbeloppet
+Den andra roten i varje par har motsatt tecken.
+$ z^2=4e^{i2\pi/3}\qquad z=\pm2e^{i\pi/3}
+$ z^2=4e^{-i2\pi/3}\qquad z=\pm2e^{-i\pi/3}
+# Skriv rötterna på formen \(a+bi\)
+$ 2e^{i\pi/3}=2\left(\frac12+\frac{\sqrt3}{2}i\right)=1+\sqrt3\,i
+$ 2e^{-i\pi/3}=2\left(\frac12-\frac{\sqrt3}{2}i\right)=1-\sqrt3\,i
+[G 4.128]
+= \(z=1\pm\sqrt3\,i\) eller \(z=-1\pm\sqrt3\,i\).
+## 4.445
+? Lägg till och dra ifrån \(4x^2\). Då kan du använda först kvadreringsregeln och sedan konjugatregeln.
+# Skapa en kvadrat genom att lägga till och dra ifrån \(4x^2\)
+$ x^4+4x^2+4-4x^2=0
+$ (x^2+2)^2-(2x)^2=0
+# Konjugatregeln: \(A^2-B^2=(A-B)(A+B)\)
+$ (x^2-2x+2)(x^2+2x+2)=0
+# Lös de två andragradsekvationerna
+$ x^2-2x+2=0\qquad x=1\pm\sqrt{1-2}=1\pm i
+$ x^2+2x+2=0\qquad x=-1\pm\sqrt{1-2}=-1\pm i
+## 4.131
+? Reella koefficienter innebär att varje icke-reell rot har sitt konjugat som rot. Skriv polynomet i faktorform.
+a)
+# Reella koefficienter ger icke-reella rötter i konjugerade par
+Konjugatet till \(2+3i\) är \(2-3i\).
+b)
+# En rot \(r\) ger faktorn \(x-r\)
+$ (x-(2+3i))(x-(2-3i))
+# Multiplicera de konjugerade faktorerna först
+$ (x-2-3i)(x-2+3i)=(x-2)^2+9
+$ (x-2)^2+9=x^2-4x+13
+c)
+# Beräkna \((2+3i)^2\)
+$ (2+3i)^2=4+12i+9i^2=-5+12i
+# Sätt in i polynomet \(x^2-4x+13\)
+$ (-5+12i)-4(2+3i)+13
+$ -5+12i-8-12i+13=0
+## 4.332
+? Var är polynomet noll? Pröva \(x=-1\) och \(x=2\) och faktorisera. Undersök sedan tecknet i varje intervall.
+# Pröva heltal för att hitta nollställen
+$ P(-1)=1+2-7-8+12=0
+$ P(2)=16-16-28+16+12=0
+Enligt faktorsatsen är \((x+1)(x-2)=x^2-x-2\) en faktor.
+# Dividera med den kända faktorn
+$ \frac{x^4-2x^3-7x^2+8x+12}{x^2-x-2}=x^2-x-6
+$ x^2-x-6=(x+2)(x-3)
+Nollställena är \(-2\), \(-1\), 2 och 3.
+# Undersök tecknet i varje intervall
+[G 4.332]
+Grafen ligger under \(x\)-axeln mellan \(-2\) och \(-1\) och mellan 2 och 3.
+## 4.145
+? Vad händer när talet under rottecknet i pq-formeln är negativt? Hur ska ekvationen i c) skrivas om först?
+a)
+# Lös ut \(x^2\) och använd \(i^2=-1\)
+$ x^2=-16
+$ x=\pm\sqrt{16}\,i=\pm4i
+b)
+# Använd pq-formeln
+$ x=2\pm\sqrt{4-13}
+$ x=2\pm\sqrt{-9}=2\pm3i
+c)
+# Dividera båda leden med 2
+$ x^2+4x+5=0
+# Använd pq-formeln
+$ x=-2\pm\sqrt{4-5}
+$ x=-2\pm\sqrt{-1}=-2\pm i
+d)
+# Använd pq-formeln
+$ x=-3\pm\sqrt{9-25}
+$ x=-3\pm\sqrt{-16}=-3\pm4i
+## 4.436
+? Ett fjärdegradspolynom har fyra rötter, räknade med multiplicitet. Vad vet du om icke-reella rötter när koefficienterna är reella?
+# Reella koefficienter ger icke-reella rötter i konjugerade par
+Eftersom \(1+i\) är en rot är även \(1-i\) en rot.
+# En dubbelrot räknas två gånger
+Polynomet har fyra rötter. Den fjärde är 2, eftersom 2 är en dubbelrot.
+= De andra två rötterna är \(1-i\) och 2. Polynomets rötter är alltså \(1+i\), \(1-i\), 2 och 2.
+## 4.437
+? Reella koefficienter innebär att varje icke-reell rot har sitt konjugat som rot. Skriv polynomet i faktorform.
+# Reella koefficienter ger icke-reella rötter i konjugerade par
+Alltså är även \(1-i\) en rot.
+# En rot \(r\) ger faktorn \(x-r\)
+$ (x-2)(x-(1+i))(x-(1-i))
+# Multiplicera de konjugerade faktorerna först
+$ (x-1-i)(x-1+i)=(x-1)^2+1=x^2-2x+2
+# Utveckla produkten
+$ (x-2)(x^2-2x+2)=x^3-4x^2+6x-4
+## 4.334
+? Bestäm de tre reella nollställena med ett digitalt verktyg. Dividera sedan bort deras faktorer.
+# Bestäm de reella nollställena med ett digitalt verktyg
+$ x_1\approx-2,206\qquad x_2\approx1,118\qquad x_3\approx2,041
+# De tre nollställena ger en tredjegradsfaktor
+Räkna med fler decimaler än de som visas.
+$ (x+2,206)(x-1,118)(x-2,041)\approx x^3-0,952x^2-4,689x+5,034
+# Dividera \(P(x)\) med tredjegradsfaktorn
+$ \frac{P(x)}{x^3-0,952x^2-4,689x+5,034}\approx x^2+0,952x+0,596
+# Kontrollera att faktorn saknar reella nollställen
+$ \left(\frac{0,952}{2}\right)^2-0,596\approx-0,369
+Uttrycket under rottecknet i pq-formeln är negativt. Nollställena är alltså de två icke-reella rötterna.
+= \(x^2+0,952x+0,596\).
+## 4.269
+? Om \(x=2\) är en lösning är \(x-2\) en faktor. Dividera polynomet med den faktorn.
+# Faktorsatsen: \(x=2\) är en rot, så \(x-2\) är en faktor
+$ \frac{x^3-4x^2+13x-18}{x-2}=x^2-2x+9
+# Lös andragradsekvationen som är kvar
+$ x^2-2x+9=0
+$ x=1\pm\sqrt{1-9}
+$ x=1\pm\sqrt{-8}=1\pm2\sqrt2\,i
+## 4.270
+? Reella koefficienter innebär att varje icke-reellt nollställe har sitt konjugat som nollställe. Ett dubbelt nollställe ger två likadana faktorer.
+# Reella koefficienter ger icke-reella rötter i konjugerade par
+Alltså är även \(1-3i\) ett nollställe.
+# En rot \(r\) ger faktorn \(x-r\)
+Det dubbla nollstället 2 ger faktorn \((x-2)^2\).
+$ P(x)=(x-(1+3i))(x-(1-3i))(x-2)^2
+# Multiplicera de konjugerade faktorerna först
+$ (x-1-3i)(x-1+3i)=(x-1)^2+9=x^2-2x+10
+= \(P(x)=(x^2-2x+10)(x-2)^2\).
+## 4.281
+? Reella koefficienter innebär att varje icke-reellt nollställe har sitt konjugat som nollställe. Skriv polynomet i faktorform.
+# Reella koefficienter ger icke-reella rötter i konjugerade par
+Alltså är även \(2-i\) ett nollställe.
+# En rot \(r\) ger faktorn \(x-r\)
+$ P(x)=(x-(2+i))(x-(2-i))(x+1)
+# Multiplicera de konjugerade faktorerna först
+$ (x-2-i)(x-2+i)=(x-2)^2+1=x^2-4x+5
+# Utveckla produkten
+$ (x^2-4x+5)(x+1)=x^3-3x^2+x+5
+= \(P(x)=x^3-3x^2+x+5\).
+## 4.298
+? Sätt \(t=x^2\). Vilken andragradsekvation får du? Kan faktorerna delas upp ytterligare?
+# Sätt \(t=x^2\) och faktorisera
+$ t^2-5t+4=(t-1)(t-4)
+$ x^4-5x^2+4=(x^2-1)(x^2-4)
+# Konjugatregeln: \(x^2-a^2=(x-a)(x+a)\)
+$ P(x)=(x-1)(x+1)(x-2)(x+2)
+# Nollproduktmetoden: en av faktorerna är 0
+## 4.446
+? Hur många lösningar har en tredjegradsekvation? Skriv 8 i polär form.
+# Skriv 8 i polär form
+$ 8=8e^{i\cdot2\pi n}
+# Ta tredjeroten ur absolutbeloppet och dela argumentet med 3
+$ x=2e^{i2\pi n/3},\qquad n=0,\ 1,\ 2
+# Skriv rötterna på formen \(a+bi\)
+$ n=0:\quad x=2
+$ n=1:\quad x=2\left(-\frac12+\frac{\sqrt3}{2}i\right)=-1+\sqrt3\,i
+$ n=2:\quad x=2\left(-\frac12-\frac{\sqrt3}{2}i\right)=-1-\sqrt3\,i
+[G 4.446]
+= \(x=2\), \(x=-1+\sqrt3\,i\) eller \(x=-1-\sqrt3\,i\).
+## 4.305
+? Reella koefficienter innebär att varje icke-reellt nollställe har sitt konjugat som nollställe. Ett dubbelt nollställe ger två likadana faktorer.
+# Reella koefficienter ger icke-reella rötter i konjugerade par
+Alltså är även \(1-i\) ett nollställe.
+# En rot \(r\) ger faktorn \(x-r\)
+Det dubbla nollstället 3 ger faktorn \((x-3)^2\).
+$ P(x)=(x-(1+i))(x-(1-i))(x-3)^2
+# Multiplicera de konjugerade faktorerna först
+$ (x-1-i)(x-1+i)=(x-1)^2+1=x^2-2x+2
+# Utveckla produkten
+$ (x^2-2x+2)(x^2-6x+9)=x^4-8x^3+23x^2-30x+18
+## 4.404
+? Sätt \(t=x^2\). Då får du en andragradsekvation i \(t\). Vilka tecken har rötterna?
+# Sätt \(t=x^2\)
+$ t^2+8t-9=0
+$ (t-1)(t+9)=0
+$ t_1=1\qquad t_2=-9
+# Gå tillbaka till \(x\)
+$ x^2=1\qquad x=\pm1
+$ x^2=-9\qquad x=\pm3i
+Rötterna \(\pm1\) är reella och \(\pm3i\) är icke-reella.
+= Ekvationen har 2 icke-reella rötter.
+## 4.447
+? Reella koefficienter innebär att varje icke-reell rot har sitt konjugat som rot. Hur många rötter måste polynomet då ha?
+# Reella koefficienter ger icke-reella rötter i konjugerade par
+Därför är även \(1-i\) och \(-3i\) rötter. Polynomet har minst fyra rötter, så graden är minst 4.
+# En rot \(r\) ger faktorn \(x-r\)
+$ P(x)=(x-(1+i))(x-(1-i))(x-3i)(x+3i)
+# Multiplicera de konjugerade faktorerna först
+$ (x-1-i)(x-1+i)=(x-1)^2+1=x^2-2x+2
+$ (x-3i)(x+3i)=x^2+9
+# Utveckla produkten
+$ (x^2-2x+2)(x^2+9)=x^4-2x^3+11x^2-18x+18
+= Minsta möjliga grad är 4. Polynomet är \(P(x)=x^4-2x^3+11x^2-18x+18\).
+## 4.504
+# Reella koefficienter ger icke-reella rötter i konjugerade par
+Konjugatet till \(3+i\) är \(3-i\).
+= \(3-i\).
+## 4.600
+? Vad är \(y\)-värdet i en punkt på grafen där \(p(x)=0\)?
+# Lösningarna till \(p(x)=0\) är grafens nollställen
+Grafen skär \(x\)-axeln i \(-2\), 1 och 3.
+## 4.601
+? Gruppera termerna två och två, eller dividera med \(x-2\).
+# Gruppera termerna och bryt ut \(x-2\)
+$ x^2(x-2)+(x-2)=0
+$ (x-2)(x^2+1)=0
+# Lös andragradsekvationen som är kvar
+$ x^2+1=0
+$ x^2=-1
+$ x=\pm i
+Talen \(i\) och \(-i\) har imaginärdelarna 1 och \(-1\).
+= Imaginärdelarna är \(-1\) och 1.
+## 4.602
+? Ett tredjegradspolynom har tre rötter, räknade med multiplicitet. Hur många kan vara icke-reella om de kommer i par?
+# Reella koefficienter ger icke-reella rötter i konjugerade par
+Antalet icke-reella rötter är därför jämnt, alltså 0 eller 2.
+# Ett tredjegradspolynom har tre rötter
+Högst två av de tre är icke-reella. Då är minst en reell.
+= Polynomet har minst 1 reell rot.
+## 4.603
+? Vad säger algebrans fundamentalsats om antalet rötter? Vilket gradtal har polynomet?
+# Algebrans fundamentalsats: grad \(n\) ger \(n\) rötter
+Den högsta potensen är \(x^4\), så gradtalet är 4. Rötterna räknas med multiplicitet.
+= Ekvationen har 4 rötter.
+## 4.604
+? Sätt \(t=x^2\) och lös andragradsekvationen.
+# Sätt \(t=x^2\)
+$ t^2-13t+36=0
+$ (t-4)(t-9)=0
+$ t_1=4\qquad t_2=9
+# Gå tillbaka till \(x\)
+$ x^2=4\qquad x=\pm2
+$ x^2=9\qquad x=\pm3
+= \(x=\pm2\) eller \(x=\pm3\).
+## 4.605
+? Om \(x=1\) är en rot är \(x-1\) en faktor. Dividera \(p(x)\) med den faktorn.
+# Faktorsatsen: \(x=1\) är en rot, så \(x-1\) är en faktor
+$ \frac{x^3-7x+6}{x-1}=x^2+x-6
+# Lös andragradsekvationen som är kvar
+$ x^2+x-6=0
+$ (x+3)(x-2)=0
+## 4.607
+? Vad gäller i en punkt där grafen bara nuddar \(x\)-axeln? Hur räknas en sådan rot när det gäller olika rötter?
+# Nollproduktmetoden: en av faktorerna är 0
+Faktorerna ger \(x=-2\), \(x=1\) och \(x=3\).
+# En dubbelrot är ett enda \(x\)-värde
+Faktorn \((x-1)^2\) gör \(x=1\) till en dubbelrot. Där nuddar grafen \(x\)-axeln. När olika rötter räknas tas den med en gång.
+= Ekvationen har 3 olika reella rötter.

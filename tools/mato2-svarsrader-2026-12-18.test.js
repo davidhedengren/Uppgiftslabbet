@@ -131,7 +131,7 @@ test('kapitel 5: delar, uppräkningar och koefficienten 1', () => {
 
 test('rättelser i facit', () => {
   assert.deepEqual(alla().filter(([, s]) => /\\'/.test(s)).map(([id]) => id), []);
-  assert.match(Q['4.05'].s, /Därför måste även \\\(1-i\\\) och \\\(-2i\\\) vara rötter\./);
+  assert.match(Q['4.05'].s, /Rötterna är \\\(1-i\\\) och \\\(-2i\\\)\./);
   assert.doesNotMatch(Q['1.510'].s, /Nyckelidé/);
   assert.match(Q['1.510'].s, /2\\sin\^2x/);
   assert.doesNotMatch(Q['1.294'].s.replace(/<p class="facit-svar">[\s\S]*?<\/p>/g, ''), /<strong>/);

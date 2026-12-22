@@ -24,6 +24,8 @@ Arbetssättet är detsamma som i [Ma3c](MA3_RUBRIKER_2026-12-21.md).
 | Ekvationen zⁿ = w (`ekvationen_zn`) | 43 | 2026-12-22 |
 | Polynomdivision (`polynomdivision`) | 42 | 2026-12-22 |
 | Mängder i det komplexa talplanet (`avlasa_rita`) | 41 | 2026-12-22 |
+| Polynomekvationer av högre grad (`polynomekv_hogre`) | 39 | 2026-12-22 |
+| Multiplikation och division i polär form (`mult_div_polar`) | 35 | 2026-12-22 |
 
 ## Fel och ändringar
 
@@ -82,7 +84,16 @@ Arbetssättet är detsamma som i [Ma3c](MA3_RUBRIKER_2026-12-21.md).
 - Dubbletter med nya tal: 4.16, 4.84, 4.95, 4.142, 4.165, 4.174, 4.183, 4.265 och 4.293 (polynomdivision), 4.18, 4.271, 4.272, 4.289, 4.306, 4.423, 4.426, 4.427 och 4.428 (talplanet).
 - Alla divisioner, kvoter, rester och delprodukter är prövade numeriskt (246 kontroller).
 
+### Rond 6, 2026-12-22
+
+- 4.31, 4.38 och 4.128 visade svaret i uppgiftens figur. Den finns nu i facit. 4.31 och 4.38 har den ursprungliga triangeln i uppgiften.
+- Nya figurer i facit: trianglar före och efter vridning (4.31, 4.38, 4.66, 4.67), rötter i talplanet (4.128, 4.446) och polynomens grafer (4.330, 4.331, 4.332).
+- 4.331 och 4.334 gav de icke-reella rötterna utan att visa hur de fås. Nu divideras de reella faktorerna bort. 4.334 anger antalet decimaler i frågan.
+- 4.67 bad om hörnens koordinater, men svaret nämnde dem inte.
+- Dubbletter med nya tal, polynom: 4.44 c, 4.270, 4.281, 4.334, 4.404, 4.447 och 4.604.
+- Dubbletter med nya tal, polär form: 4.66 (vridning medurs), 4.200 a, 4.201 a, 4.253, 4.256, 4.296 b och 4.317. 4.254 och 4.258 har bråkstreck i stället för snedstreck.
+- Alla faktoriseringar och divisioner är prövade numeriskt för två komplexa värden (286 likheter).
+
 ## Kvar att göra
 
-- 4.31 och 4.38: figuren i uppgiften visar svaret. Den ska flyttas till facit när området görs.
 - 4.223–4.238 är 16 kort med samma fyra deluppgifter och olika tal.

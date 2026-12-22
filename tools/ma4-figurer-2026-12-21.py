@@ -207,6 +207,9 @@ def talplan(R, punkter=(), cirkel=None, ytter=None, polygon=False, steg=1, namn=
             x, y, r = d[:3]
             fyll = f'fill="{BLÅ}" fill-opacity="0.15"' if typ == 'skiva' else 'fill="none"'
             ut.append(f'<circle cx="{X(x)}" cy="{Y(y)}" r="{round(r / ytter * Q, 1)}" {fyll} stroke="{BLÅ}" stroke-width="2.5"' + (' stroke-dasharray="6 5"' if typ == 'skiva' and not d[3] else '') + '/>')
+        elif typ == 'månghörning':
+            hörn, farg = d
+            ut.append('<polygon points="' + ' '.join(f'{X(a)},{Y(b)}' for a, b in hörn) + f'" fill="{farg}" fill-opacity="0.12" stroke="{farg}" stroke-width="2"/>')
         elif typ == 'streck':
             (x1, y1), (x2, y2) = d
             ut.append(f'<line x1="{X(x1)}" y1="{Y(y1)}" x2="{X(x2)}" y2="{Y(y2)}" stroke="{GRÅ}" stroke-width="1.5" stroke-dasharray="5 4"/>')
@@ -363,6 +366,21 @@ FACIT = {
     '4.177': uppstallning([1, 0, -7, 6], [1, -1]),
     '4.182': uppstallning([6, 1, -10, 4], [2, -1]),
     '4.266': uppstallning([1, 0, 2, 5], [1, -1]),
+    # Trianglar före och efter multiplikation med ett komplext tal
+    '4.31': talplan(5, former=[('månghörning', [(0, 0), (2, 0), (0, 2)], GRÅ), ('månghörning', [(-2, 0), (0, 2), (-4, 2)], BLÅ)], ytter=5, text=[(1.4, 1.4, 'före', GRÅ), (-2, 2.4, 'efter', BLÅ)],
+                    namn='Triangeln med hörnen 0, 2 och 2i och den nya triangeln med hörnen −2, 2i och −4 + 2i'),
+    '4.38': talplan(5, former=[('månghörning', [(0, 0), (2, 0), (0, 2)], GRÅ), ('månghörning', [(2, -1), (4, 1), (0, 1)], BLÅ)], ytter=5, text=[(.9, 2.2, 'före', GRÅ), (4, 1.4, 'efter', BLÅ)],
+                    namn='Triangeln med hörnen 0, 2 och 2i och den nya triangeln med hörnen 2 − i, 4 + i och i'),
+    '4.66': talplan(5, former=[('månghörning', [(1, 0), (3, 0), (1, 2)], GRÅ), ('månghörning', [(1, -1), (3, -3), (3, 1)], BLÅ)], ytter=5, text=[(1.7, 2.2, 'före', GRÅ), (3.6, -2, 'efter', BLÅ)],
+                    namn='Triangeln med hörnen 1, 3 och 1 + 2i och den nya triangeln med hörnen 1 − i, 3 − 3i och 3 + i'),
+    '4.67': talplan(5, former=[('månghörning', [(1, 1), (3, 1), (2, 3)], GRÅ), ('månghörning', [(-1, 1), (-1, 3), (-3, 2)], BLÅ)], ytter=5, text=[(1, .55, 'A', GRÅ), (3.3, .8, 'B', GRÅ), (2, 3.3, 'C', GRÅ), (-1, .45, 'A′', BLÅ), (-1, 3.3, 'B′', BLÅ), (-3.4, 1.9, 'C′', BLÅ)],
+                    namn='Triangeln ABC och den vridna triangeln med hörnen −1 + i, −1 + 3i och −3 + 2i'),
+    # Polynomekvationer
+    '4.128': talplan(2, [(1, 3 ** .5, '1 + √3i', 'h'), (-1, 3 ** .5, '−1 + √3i', 'v'), (-1, -3 ** .5, '−1 − √3i', 'vn'), (1, -3 ** .5, '1 − √3i', 'hn')], True, ytter=3, namn='De fyra rötterna ligger på cirkeln med radien 2, symmetriskt kring båda axlarna.'),
+    '4.446': rotter(2, 3, 0, ['2', '−1 + √3i', '−1 − √3i'], ytter=3, namn='De tre rötterna ligger på cirkeln med radien 2 med 120° mellan sig.'),
+    '4.330': ma3.diagram([(ma3.punkter(lambda x: x ** 5 - 2 * x ** 4 - 5 * x ** 3 + 8 * x ** 2 + 4 * x - 6, -2.1, 2.85, 300), RÖD, 'y = P(x)', (-0.9, 5))], (-3, 3), (-12, 8), 1, 4, 'Grafen till P skär x-axeln i fem punkter.', 'x', 'y'),
+    '4.331': ma3.diagram([(ma3.punkter(lambda x: x ** 5 - 4 * x ** 3 + x + 1, -2.15, 2.15, 300), RÖD, 'y = P(x)', (0.9, 5))], (-3, 3), (-8, 8), 1, 2, 'Grafen till P skär x-axeln i tre punkter.', 'x', 'y'),
+    '4.332': ma3.diagram([(ma3.punkter(lambda x: x ** 4 - 2 * x ** 3 - 7 * x ** 2 + 8 * x + 12, -2.45, 3.45, 300), RÖD, 'y = P(x)', (1.9, 12))], (-3, 4), (-8, 16), 1, 4, 'Grafen till P ligger under x-axeln mellan −2 och −1 och mellan 2 och 3.', 'x', 'y'),
     # Mängder i det komplexa talplanet
     '4.06': talplan(5, [(1, -1, '1 − i', 'hn')], former=[('cirkel', 1, -1, 3)], ytter=5, namn='Cirkel med centrum i 1 − i och radien 3'),
     '4.10': talplan(6, [(2, 1, '2 + i', 'h'), (2 + 8 ** .5, 0, '', 'h'), (2 - 8 ** .5, 0, '', 'h')], former=[('cirkel', 2, 1, 3)], ytter=6, namn='Cirkel med centrum i 2 + i och radien 3. Den skär den reella axeln i två punkter.'),
@@ -385,6 +403,9 @@ FACIT = {
 }
 
 NYA = {
+    # 4.31 och 4.38 visade den nya triangeln
+    '4.31': talplan(5, former=[('månghörning', [(0, 0), (2, 0), (0, 2)], BLÅ)], ytter=5, namn='Triangel i det komplexa talplanet med hörnen 0, 2 och 2i'),
+    '4.38': talplan(5, former=[('månghörning', [(0, 0), (2, 0), (0, 2)], BLÅ)], ytter=5, namn='Triangel i det komplexa talplanet med hörnen 0, 2 och 2i'),
     # 4.06 visade svaret. 4.289 var samma cirkel som i 4.97. 4.124 och 4.302 saknade skala
     '4.06': talplan(5, ytter=5, namn='Tomt komplext talplan'),
     '4.289': talplan(5, [(-1, -2, '', 'h')], former=[('cirkel', -1, -2, 2)], ytter=5, namn='Cirkel i det komplexa talplanet. Medelpunkten −1 − 2i är markerad och cirkeln går genom 1 − 2i.'),
@@ -611,6 +632,25 @@ TEXT |= {
     '4.426': [(r'Beskriv området \(|z-1|≤2\) och avgör om punkten 2+2i tillhör', r'Beskriv området \(|z+2|\le3\) och avgör om punkten \(2i\) tillhör')],
     '4.427': [('|z|=5', '|z|=13'), (r'\operatorname{Re}z=3', r'\operatorname{Re}z=5')],
     '4.428': [('som har lika långt till 2 och 2i är', r'som ligger lika långt från \(4\) som från \(2i\) är')],
+    # x⁴ − 5x² + 4 fanns på tre kort, x⁴ + 5x² + 4 och tre polynom med givna rötter på två kort var
+    '4.44': [('x^4-5x^2+4=0', 'x^4-10x^2+9=0')],
+    '4.270': [(r'nollställena \(2+i\) och \(-1\), där \(-1\) är', r'nollställena \(1+3i\) och \(2\), där \(2\) är')],
+    '4.281': [(r'\(1+2i\) och \(-3\)', r'\(2+i\) och \(-1\)')],
+    '4.334': [('x^5-4x^3+x+1', 'x^5-5x^3+2x+3'), (r'har de två komplexa rötterna som nollställen.', r'har de två icke-reella rötterna som nollställen. Svara med tre decimaler.')],
+    '4.404': [('x^4+5x^2+4', 'x^4+8x^2-9')],
+    '4.447': [(r'\(1+i\) och \(2i\)', r'\(1+i\) och \(3i\)')],
+    '4.604': [('x^4-5x^2+4', 'x^4-13x^2+36')],
+    # Samma multiplikation med 1+i fanns på fyra kort och samma produkt eller kvot i polär form på tre till fyra kort
+    '4.66': [('w=(1+i)z', 'w=(1-i)z')],
+    '4.317': [('w=(1+i)z-2', 'w=(2+i)z-3')],
+    '4.67': [('beskriv den hur figuren', 'beskriv hur figuren')],
+    '4.200': [(r'2(\cos\frac\pi6+i\sin\frac\pi6)\cdot3(', r'2(\cos\frac\pi{12}+i\sin\frac\pi{12})\cdot3(')],
+    '4.201': [(r'\frac{8(\cos\frac{5\pi}6+i\sin\frac{5\pi}6)}{2(\cos\frac\pi3+i\sin\frac\pi3)}', r'\frac{8(\cos\frac{3\pi}4+i\sin\frac{3\pi}4)}{2(\cos\frac\pi4+i\sin\frac\pi4)}')],
+    '4.253': [(r'2(\cos\frac\pi6+i\sin\frac\pi6) \cdot 3(\cos\frac\pi4+i\sin\frac\pi4)', r'5\left(\cos\frac{\pi}{4}+i\sin\frac{\pi}{4}\right)\cdot3\left(\cos\frac{2\pi}{3}+i\sin\frac{2\pi}{3}\right)')],
+    '4.254': [(r'4(\cos\frac{2\pi}3+i\sin\frac{2\pi}3) / 2(\cos\frac\pi6+i\sin\frac\pi6)', r'\frac{4\left(\cos\frac{2\pi}{3}+i\sin\frac{2\pi}{3}\right)}{2\left(\cos\frac{\pi}{6}+i\sin\frac{\pi}{6}\right)}')],
+    '4.256': [(r'8e^{i5\pi/6} / 2e^{i\pi/3}', r'\frac{12e^{i3\pi/4}}{4e^{i\pi/12}}')],
+    '4.258': [(r'6e^{i7\pi/6} / 3e^{i\pi/6}', r'\frac{6e^{i7\pi/6}}{3e^{i\pi/6}}')],
+    '4.296': [(r'\frac{8(\cos\frac{5\pi}{6}+i\sin\frac{5\pi}{6})}{2(\cos\frac\pi3+i\sin\frac\pi3)}', r'\frac{9(\cos\pi+i\sin\pi)}{3(\cos\frac\pi4+i\sin\frac\pi4)}')],
     # Samma uppgift som 2.101
     '2.454': [(r'\(\sqrt{1+x^2}\) till \(1/(2\sqrt{1+x^2})\). Förklara exakt vilket', r'\((x^2+3)^5\) till \(5(x^2+3)^4\). Förklara vilket')],
     '2.417': [(r'f\prime(0)', "f'(0)")],
@@ -623,7 +663,7 @@ TEXT |= {
 
 
 # Ändringar som bara gäller delkortens frågor i Kunskapsgymmet, där ett tidigare resultat är givet
-UTAN_FIGUR = ['4.10', '4.13', '4.18', '4.21', '4.100', '4.106', '4.109']  # figuren visade svaret och finns nu i lösningen
+UTAN_FIGUR = ['4.10', '4.13', '4.18', '4.21', '4.100', '4.106', '4.109', '4.128']  # figuren visade svaret och finns nu i lösningen
 
 # Inledningar till delkorten som inte stämde med uppgiften
 INTRO = {'1.44': r'<p>Ange den horisontella fasförskjutningen jämfört med grundfunktionen.</p>'}  # c) är en cosinusfunktion
