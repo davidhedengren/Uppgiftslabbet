@@ -444,3 +444,57 @@ def fig_rekt_diag(b, h, tb, th, td, okand=None, label='Rektangel med en diagonal
          tt(P[1][0] + 9, my + 5, th, 15, 'start', f['h'], True, True),
          tt(mx - 12 * h / n, my - 12 * b / n + 4, td, 15, 'end', f['d'], True, True)]
     return svg(round(P[1][0] + 70), round(P[0][1] + 34), ''.join(d), label)
+
+
+def fig_kordor(tPA, tPB, tPC, tPD, label='Två kordor AB och CD som skär varandra i P', vinklar=(12, 112),
+               forskj=(-22, 12), namn=True, farg=None, mitt=None):
+    """Två kordor AB och CD som skär varandra i P (schematisk, inte skalenlig). tPA … tPD är etiketterna på delarna.
+    farg kan ge en egen färg per del, till exempel {'PD': ORA} för den okända delen."""
+    O, r = (175, 132), 98
+    P = (O[0] + forskj[0], O[1] + forskj[1])
+    if mitt:  # P mitt på kordan AB eller CD: P ligger på normalen till kordan genom O
+        a = math.radians(vinklar[0] if mitt == 'AB' else vinklar[1])
+        n = (math.sin(a), math.cos(a))
+        d = (P[0] - O[0]) * n[0] + (P[1] - O[1]) * n[1]
+        P = (O[0] + d * n[0], O[1] + d * n[1])
+    farg = farg or {}
+
+    def ander(a):
+        ux, uy = math.cos(math.radians(a)), -math.sin(math.radians(a))
+        dx, dy = P[0] - O[0], P[1] - O[1]
+        b = dx * ux + dy * uy
+        c = dx * dx + dy * dy - r * r
+        t1, t2 = -b - math.sqrt(b * b - c), -b + math.sqrt(b * b - c)
+        return (P[0] + t1 * ux, P[1] + t1 * uy), (P[0] + t2 * ux, P[1] + t2 * uy), (ux, uy)
+
+    A, B, uAB = ander(vinklar[0])
+    C, D, uCD = ander(vinklar[1])
+    # A och C ska ligga till vänster respektive nere, B och D motsatt
+    if A[0] > B[0]:
+        A, B = B, A
+    if C[1] < D[1]:
+        C, D = D, C
+    delar = {'PA': (A, tPA, uAB), 'PB': (B, tPB, uAB), 'PC': (C, tPC, uCD), 'PD': (D, tPD, uCD)}
+    mitt = {k: ((P[0] + X[0]) / 2, (P[1] + X[1]) / 2) for k, (X, _, _) in delar.items()}
+    b = [f'<circle cx="{O[0]}" cy="{O[1]}" r="{r}" fill="#f6f9fb" stroke="{INK}" stroke-width="1.6"/>',
+         linje(*A, *B, BLA, 2.6), linje(*C, *D, ORA, 2.6)]
+    for k, (X, txt, u) in delar.items():
+        if not txt:
+            continue
+        M = mitt[k]
+        n = (-u[1], u[0])
+        d = 4.4 * len(txt) * abs(n[0]) + 6 * abs(n[1]) + 5  # textrutan ska gå fri från kordan
+        kand = [(M[0] + s * d * n[0], M[1] + s * d * n[1]) for s in (1, -1)]
+        andra = [m for kk, m in mitt.items() if kk != k] + [P]
+        bast = max(kand, key=lambda q: min(math.hypot(q[0] - m[0], q[1] - m[1]) for m in andra))
+        b.append(tt(bast[0], bast[1] + 5, txt, 15, fill=farg.get(k, INK), bold=True, halo=True, italic=txt.isalpha() and len(txt) == 1))
+    b += [prick(*X) for X in (A, B, C, D, P)]
+    if namn:
+        for X, s in ((A, 'A'), (B, 'B'), (C, 'C'), (D, 'D')):
+            v = math.atan2(-(X[1] - O[1]), X[0] - O[0])
+            b.append(tt(O[0] + (r + 20) * math.cos(v), O[1] - (r + 20) * math.sin(v) + 6, s, 16))
+        vx = (A[0] - P[0]) / math.hypot(A[0] - P[0], A[1] - P[1]) + (C[0] - P[0]) / math.hypot(C[0] - P[0], C[1] - P[1])
+        vy = (A[1] - P[1]) / math.hypot(A[0] - P[0], A[1] - P[1]) + (C[1] - P[1]) / math.hypot(C[0] - P[0], C[1] - P[1])
+        lv = math.hypot(vx, vy)
+        b.append(tt(P[0] + 17 * vx / lv, P[1] + 17 * vy / lv + 5, 'P', 15, halo=True))
+    return svg(350, 266, ''.join(b), label)

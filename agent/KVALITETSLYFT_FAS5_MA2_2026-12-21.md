@@ -3625,4 +3625,18 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `kordasatsen_biskarningssatsen`.
+Nästa: `kordasatsen_biskarningssatsen`, se nedan.
+
+## `kordasatsen_biskarningssatsen`, första delen: 3.09–3.204
+
+Området har 76 uppgifter, och 66 av dem behöver arbete. Den här delen omfattar 22 uppgifter (`tools/bygg-fas5-ma2-korda-a-2026-12-22.py`).
+
+- Pq-lösningarna hade aligned-block och rubrikerna ”Utveckla och samla termer” och ”Beräkna båda rötterna”. Nu står ”Kordasatsen: produkterna av delarna är lika, \(a\cdot b=c\cdot d\)”, normalformen, ”Pq-formeln” och ”Sätt in p och q” i egna steg, och sist ett steg som väljer den positiva roten.
+- Tio uppgifter beskrev kordorna bara i ord: 3.30, 3.37, 3.44, 3.111, 3.119, 3.133, 3.168, 3.169, 3.178 och 3.179. De har fått en schematisk figur med två kordor (`fig_kordor` i `tools/fas5_geo_hjalp.py`). I 3.30, 3.111 och 3.169 ligger P exakt mitt på kordan.
+- Flera ledtrådar gav hela ekvationen, till exempel ”Kordasatsen ger 4·6=8x” i 3.89. Nu pekar de mot metoden.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade. granska-svg ger ERROR=0, och de tio nya figurerna har inga varningar.
+
+Nästa: `kordasatsen_biskarningssatsen` 3.299–3.529.

@@ -2481,3 +2481,21 @@ test('bevis_likformighet (3.686–3.2173): steglistor, svar som alternativtexten
   assert.doesNotMatch(JSON.stringify(id('3.2088')), /[Aa]lltså/);
   assert.equal(12 * 25 / 4 - 12, 63);
 });
+
+test('kordasatsen (3.09–3.204): satsen i rubriken, pq i egna steg och figurer där de saknades', () => {
+  const ids = ['3.09', '3.10', '3.20', '3.30', '3.37', '3.44', '3.49', '3.59', '3.70', '3.79', '3.89', '3.111', '3.119', '3.122',
+    '3.133', '3.166', '3.168', '3.169', '3.170', '3.178', '3.179', '3.204'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\q?quad|aligned|[Aa]lltså|Utveckla och samla termer|Beräkna båda rötterna/, x);
+    assert.match(q.t, /<svg/, x);
+  }
+  for (const x of ['3.09', '3.37', '3.49', '3.59', '3.119', '3.122', '3.133', '3.168', '3.179', '3.204']) {
+    assert.match(id(x).s, /Pq-formeln/, x); assert.match(id(x).s, /Sätt in p och q/, x);
+  }
+  assert.doesNotMatch(id('3.89').ledtrad, /8x/);
+  const x = -3 + 2 * Math.sqrt(13);
+  assert.ok(Math.abs((x + 1) * (x + 5) - 48) < 1e-9);
+});
