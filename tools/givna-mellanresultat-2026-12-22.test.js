@@ -42,3 +42,27 @@ test('svaren stämmer med talen i korten med nya sammanhang', () => {
   }
   a.notEqual(M1['0.795'].t.replace(/\D/g, ''), M1['0.827'].t.replace(/\D/g, ''));
 });
+
+test('delfrågans svar är samma som kortets svar', () => {
+  const fel = [];
+  for (const f of ['uppgifter', 'uppgifter2', 'uppgifterma1', 'uppgiftermatf1', 'uppgiftermato1', 'uppgiftermato2']) for (const u of las(`${f}.js`)) {
+    const D = u.spelDelar || [];
+    if (u.id === '3.132' && f === 'uppgiftermato1') continue; // egna data i delfrågorna, se agent/FELRAPPORTER_2026-11-02_1338.md
+    if (u.historisk || !Array.isArray(u.rättSvar) || u.rättSvar.length !== D.length) continue;
+    D.forEach((d, i) => {
+      const x = [].concat(d.rättSvar), y = [].concat(u.rättSvar[i]);
+      if (x.some((v, j) => typeof v === 'number' && typeof y[j] === 'number' && Math.abs(v - y[j]) > .03 * Math.abs(y[j]) + 1e-12)) fel.push(`${f} ${u.id}${d.etikett}: ${x} ≠ ${y}`);
+    });
+  }
+  a.deepEqual(fel, []);
+  a.match(las('uppgifter.js').find(u => u.id === '9.98').spelDelar[0].s, /Svar:<\/strong>\s46,0\s/);
+});
+
+test('facit talar inte om "kortet", och textindex och grundämnen står rakt', () => {
+  const fel = [];
+  for (const u of las('uppgifter.js').concat(F2)) {
+    const h = JSON.stringify([u.t, u.s, u.spelDelar]);
+    if (/[Kk]ortet anger|[Kk]ortets givna|_\{(tot|kond|kyl|öppen|täppt|Tokyo)\}|_\{\d+\}(U|Ba|Kr|He|Ni)(?![a-z])/.test(h) && !u.historisk) fel.push(u.id);
+  }
+  a.deepEqual(fel, []);
+});
