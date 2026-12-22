@@ -2209,3 +2209,18 @@ test('randvinkel_medelpunkt (3.293–3.382): vinklar och båge i rubrikerna, ekv
   for (const x of ['3.307', '3.332', '3.345']) assert.match(id(x).s, /<svg/, x);
   assert.match(id('3.374').s, /behövs inte/);
 });
+
+test('randvinkel_medelpunkt (3.414–3.425): stegfacit på nivå 3–5, delfacit och figurer i 3.419 och 3.423', () => {
+  for (let n = 414; n <= 425; n++) {
+    const x = `3.${n}`;
+    const q = id(x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\Longrightarrow|\\q?quad|[Aa]lltså|<p>Kontroll/, x);
+    for (const d of q.spelDelar || []) assert.match(d.s, /facit-steglista/, `${x}${d.etikett}`);
+  }
+  assert.match(id('3.419').spelDelar[1].s, /<svg/);
+  assert.doesNotMatch(id('3.419').spelDelar[0].s, /<svg/);
+  assert.match(id('3.423').s, /<svg/);
+  assert.doesNotMatch(id('3.422').spelDelar[0].s, /85\^\\circ/);
+});

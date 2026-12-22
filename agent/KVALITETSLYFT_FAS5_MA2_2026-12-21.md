@@ -3347,4 +3347,20 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och `granska-svg` ger 0 ERROR och inga varningar i de nya figurerna.
 
-Nästa: `randvinkel_medelpunkt` 3.414–3.516.
+Nästa: `randvinkel_medelpunkt` 3.414–3.516, se nedan.
+
+## `randvinkel_medelpunkt`, femte delen: 3.414–3.425
+
+Den här delen omfattar 12 uppgifter på nivå 3–5 (`tools/bygg-fas5-ma2-randvinkel-e-2026-12-22.py`). Facit var löpande text utan rubriker, med ⇒-kedjor, \quad, ”alltså” och kontrollrader.
+
+- Stegfacit med satsen i rubriken: randvinkelsatsen, Thales sats, yttervinkelsatsen och motstående vinklar i en inskriven fyrhörning.
+- Delkorten får egna delfacit. En senare del får räkna om en tidigare dels svar (3.418 b och 3.422 b), men en tidigare del avslöjar aldrig en senare.
+- 3.419 b (spelaren i \(R\) ser målet under en större vinkel) får en facitfigur. Där är \(AR\) förlängd till \(S\), och vinkeln vid \(S\) är \(28^\circ\) även i figuren, eftersom bågen \(AB\) är \(56^\circ\).
+- 3.423 (Thales sats bevisad med radierna) får en facitfigur med basvinklarna \(u\) och \(v\).
+- Ledtrådarna har beteckningarna i matematikläge.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och `granska-svg` ger 0 ERROR. Etikettvarningarna i de nya figurerna är granskade visuellt.
+
+Nästa: `randvinkel_medelpunkt` 3.500–3.2163.
