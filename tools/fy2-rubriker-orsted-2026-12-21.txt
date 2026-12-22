@@ -1,0 +1,333 @@
+## 3.9
+? Hur stort är fältet från den ena ledaren vid den andra? Vilken kraft ger det fältet?
+# Fältet kring en lång rak ledare: \(B=\dfrac{\mu_0I}{2\pi r}\)
+$ B_1=\frac{4\pi\cdot10^{-7}\cdot15}{2\pi\cdot0,080}=3,75\cdot10^{-5}~T
+# Kraften på den andra ledaren: \(F=BIl\)
+$ F=3,75\cdot10^{-5}\cdot24\cdot0,50=4,5\cdot10^{-4}~N
+# Kraftens riktning
+Parallella ledare med strömmar åt samma håll dras mot varandra.
+= Kraften är 4,5·10⁻⁴ N och ledarna dras mot varandra. Fältet från 15 A-ledaren är 3,8·10⁻⁵ T vid den andra ledaren.
+## 3.33
+? Hur beror fältet kring en rak ledare på avståndet? Vad händer när avståndet fördubblas?
+# Fältet kring en lång rak ledare: \(B=\dfrac{\mu_0I}{2\pi r}\)
+$ B=\frac{4\pi\cdot10^{-7}\cdot16}{2\pi\cdot0,020}=1,6\cdot10^{-4}~T
+# Dubbelt avstånd ger halva fältet
+$ \frac{1,6\cdot10^{-4}}{2}=8,0\cdot10^{-5}~T
+= Fältet är 1,6·10⁻⁴ T på 2,0 cm och 8,0·10⁻⁵ T på 4,0 cm.
+## 3.39
+? Hur långt är det från mittpunkten till varje ledare? Åt vilket håll pekar fältet från varje ledare där?
+# Fältet kring en lång rak ledare: \(B=\dfrac{\mu_0I}{2\pi r}\)
+Mittpunkten ligger 6,0 cm från båda ledarna.
+$ B_1=\frac{4\pi\cdot10^{-7}\cdot8,0}{2\pi\cdot0,060}\approx2,67\cdot10^{-5}~T
+# Högerhandsregeln ger fältens riktning
+Strömmarna går åt motsatta håll, och punkten ligger på var sin sida om ledarna. Därför pekar båda fälten åt samma håll mellan ledarna, och de adderas.
+$ B=2\cdot2,67\cdot10^{-5}\approx5,3\cdot10^{-5}~T
+= Magnetfältet mitt emellan ledarna är 5,3·10⁻⁵ T. Bidragen adderas eftersom de har samma riktning.
+## 3.43
+? Åt vilka håll pekar de två fälten mellan ledarna, och åt vilka håll utanför? Vad gäller för deras storlek i nollpunkten?
+# Fälten är lika stora i nollpunkten: \(B=\dfrac{\mu_0I}{2\pi r}\)
+Kalla avståndet från den svagare ledaren för \(x\) cm. Avståndet till den andra är då \(20-x\).
+$ \frac{6,0}{x}=\frac{10,0}{20-x}
+$ 6,0(20-x)=10,0x
+$ x=\frac{120}{16}=7,5~cm
+# Fältens riktningar
+Mellan ledarna är fälten motsatt riktade och kan ta ut varandra. Utanför ledarna pekar båda fälten åt samma håll, så där kan fältet inte bli noll.
+= Nollpunkten ligger 7,5 cm från den svagare ledaren. Utanför ledarna pekar båda fälten åt samma håll.
+## 3.64
+? Vilket fält befinner sig varje ledare i? Åt vilket håll verkar kraften i det fältet?
+# Högerhandsregeln ger fältet från den ena ledaren
+Den andra ledaren ligger i detta fält, som är vinkelrätt mot den.
+# Högerhandsregeln ger kraften på den andra ledaren
+Kraften är riktad mot den första ledaren. På samma sätt dras den första mot den andra.
+= Ledarna dras mot varandra.
+## 3.65
+? Vilket fält befinner sig varje ledare i? Åt vilket håll verkar kraften i det fältet?
+# Högerhandsregeln ger fältet från den ena ledaren
+Den andra ledaren ligger i detta fält, som är vinkelrätt mot den.
+# Högerhandsregeln ger kraften på den andra ledaren
+Kraften är riktad bort från den första ledaren. På samma sätt trycks den första bort från den andra.
+= Ledarna trycks isär.
+## 3.66
+? Rikta höger tumme mot dig. Åt vilket håll böjer sig fingrarna runt ledaren?
+# Högerhandsregeln
+Tummen pekar ut ur pappret längs strömmen. Fingrarna böjer sig då moturs runt ledaren.
+# Fältet är vinkelrätt mot sträckan till ledaren
+Till höger om ledaren går ett moturs fält uppåt, under den åt höger och till vänster nedåt.
+= Magnetfältet pekar uppåt i A, åt höger i B och nedåt i C.
+## 3.100
+? Åt vilket håll pekar fältet från varje ledare i A? Hur adderar man två vinkelräta fält?
+# Högerhandsregeln ger fältens riktning
+Båda strömmarna går ut ur pappret, så fälten går moturs. I A pekar fältet från den övre ledaren åt höger. Fältet från den högra ledaren pekar nedåt.
+# Fältet kring en lång rak ledare: \(B=\dfrac{\mu_0I}{2\pi r}\)
+$ B_1=\frac{4\pi\cdot10^{-7}\cdot2,0}{2\pi\cdot0,030}\approx1,33\cdot10^{-5}~T
+$ B_2=\frac{4\pi\cdot10^{-7}\cdot3,0}{2\pi\cdot0,045}\approx1,33\cdot10^{-5}~T
+# Fälten är vinkelräta: \(B=\sqrt{B_1^2+B_2^2}\)
+$ B=\sqrt{(1,33\cdot10^{-5})^2+(1,33\cdot10^{-5})^2}\approx1,9\cdot10^{-5}~T
+Fälten är lika stora, så riktningen är mitt emellan dem.
+= Magnetfältet är 1,9·10⁻⁵ T och pekar snett nedåt åt höger, 45° från vågrätt.
+## 3.101
+? Åt vilka håll pekar de två fälten mellan ledarna? Vilken av ledarna måste punkten ligga närmast?
+# Fältens riktningar
+Mellan ledarna pekar båda fälten åt samma håll, så där kan fältet inte bli noll. Utanför ledarna är de motsatt riktade.
+# Punkten ligger närmast den svagare strömmen
+Bara där kan fälten bli lika stora.
+# Fälten är lika stora i A: \(B=\dfrac{\mu_0I}{2\pi r}\)
+Avståndet till den högra ledaren är \(x\) cm och till den vänstra \(10+x\).
+$ \frac{6,0}{10+x}=\frac{1,5}{x}
+$ 6,0x=1,5(10+x)
+$ x=\frac{15}{4,5}\approx3,3~cm
+= Avståndet x är 3,3 cm. Mellan ledarna pekar fälten åt samma håll, så nollpunkten måste ligga utanför.
+## 3.145
+? Åt vilket håll ska höger tumme peka? Åt vilket håll böjer sig då fingrarna runt ledaren?
+# Högerhandsregeln
+Tummen pekar ut ur pappret längs strömmen. Fingrarna böjer sig då moturs runt ledaren.
+# Fältet i punkten P
+Ovanför ledaren går ett moturs fält åt vänster.
+= Magnetfältet i P pekar åt vänster.
+## 3.146
+? Åt vilket håll ska höger tumme peka? Åt vilket håll böjer sig då fingrarna runt ledaren?
+# Högerhandsregeln
+Tummen pekar in i pappret längs strömmen. Fingrarna böjer sig då medurs runt ledaren.
+# Fältet i punkten P
+Under ledaren går ett medurs fält åt vänster.
+= Magnetfältet i P pekar åt vänster.
+## 3.147
+? Åt vilket håll ska höger tumme peka? Åt vilket håll böjer sig då fingrarna runt ledaren?
+# Högerhandsregeln
+Tummen pekar ut ur pappret längs strömmen. Fingrarna böjer sig då moturs runt ledaren.
+# Fältet i punkten P
+Till vänster om ledaren går ett moturs fält nedåt.
+= Magnetfältet i P pekar nedåt.
+## 3.148
+? Åt vilket håll ska höger tumme peka? Åt vilket håll böjer sig då fingrarna runt ledaren?
+# Högerhandsregeln
+Tummen pekar in i pappret längs strömmen. Fingrarna böjer sig då medurs runt ledaren.
+# Fältet i punkten P
+Till höger om ledaren går ett medurs fält nedåt.
+= Magnetfältet i P pekar nedåt.
+## 3.149
+? Åt vilket håll ska höger tumme peka? Åt vilket håll böjer sig då fingrarna runt ledaren?
+# Högerhandsregeln
+Tummen pekar ut ur pappret längs strömmen. Fingrarna böjer sig då moturs runt ledaren.
+# Fältet i punkten P
+Under ledaren går ett moturs fält åt höger.
+= Magnetfältet i P pekar åt höger.
+## 3.150
+? Åt vilket håll ska höger tumme peka? Åt vilket håll böjer sig då fingrarna runt ledaren?
+# Högerhandsregeln
+Tummen pekar in i pappret längs strömmen. Fingrarna böjer sig då medurs runt ledaren.
+# Fältet i punkten P
+Till vänster om ledaren går ett medurs fält uppåt.
+= Magnetfältet i P pekar uppåt.
+## 3.151
+? Åt vilket håll ska höger tumme peka? Åt vilket håll böjer sig då fingrarna runt ledaren?
+# Högerhandsregeln
+Tummen pekar ut ur pappret längs strömmen. Fingrarna böjer sig då moturs runt ledaren.
+# Fältet i punkten P
+Till höger om ledaren går ett moturs fält uppåt.
+= Magnetfältet i P pekar uppåt.
+## 3.152
+? Åt vilket håll ska höger tumme peka? Åt vilket håll böjer sig då fingrarna runt ledaren?
+# Högerhandsregeln
+Tummen pekar in i pappret längs strömmen. Fingrarna böjer sig då medurs runt ledaren.
+# Fältet i punkten P
+Ovanför ledaren går ett medurs fält åt höger.
+= Magnetfältet i P pekar åt höger.
+## 3.153
+? Går strömmen mot dig eller bort från dig? Åt vilket håll går fältet då runt ledaren?
+# Högerhandsregeln
+Tummen pekar ut ur pappret längs strömmen. Fingrarna böjer sig då moturs runt ledaren.
+# Fältet i punkten P
+Ovanför ledaren går ett moturs fält åt vänster.
+= Magnetfältet i P pekar åt vänster.
+## 3.154
+? Går strömmen mot dig eller bort från dig? Åt vilket håll går fältet då runt ledaren?
+# Högerhandsregeln
+Tummen pekar in i pappret längs strömmen. Fingrarna böjer sig då medurs runt ledaren.
+# Fältet i punkten P
+Under ledaren går ett medurs fält åt vänster.
+= Magnetfältet i P pekar åt vänster.
+## 3.155
+? Går strömmen mot dig eller bort från dig? Åt vilket håll går fältet då runt ledaren?
+# Högerhandsregeln
+Tummen pekar ut ur pappret längs strömmen. Fingrarna böjer sig då moturs runt ledaren.
+# Fältet i punkten P
+Till vänster om ledaren går ett moturs fält nedåt.
+= Magnetfältet i P pekar nedåt.
+## 3.156
+? Går strömmen mot dig eller bort från dig? Åt vilket håll går fältet då runt ledaren?
+# Högerhandsregeln
+Tummen pekar in i pappret längs strömmen. Fingrarna böjer sig då medurs runt ledaren.
+# Fältet i punkten P
+Till höger om ledaren går ett medurs fält nedåt.
+= Magnetfältet i P pekar nedåt.
+## 3.157
+? Går strömmen mot dig eller bort från dig? Åt vilket håll går fältet då runt ledaren?
+# Högerhandsregeln
+Tummen pekar ut ur pappret längs strömmen. Fingrarna böjer sig då moturs runt ledaren.
+# Fältet i punkten P
+Under ledaren går ett moturs fält åt höger.
+= Magnetfältet i P pekar åt höger.
+## 3.158
+? Går strömmen mot dig eller bort från dig? Åt vilket håll går fältet då runt ledaren?
+# Högerhandsregeln
+Tummen pekar in i pappret längs strömmen. Fingrarna böjer sig då medurs runt ledaren.
+# Fältet i punkten P
+Till vänster om ledaren går ett medurs fält uppåt.
+= Magnetfältet i P pekar uppåt.
+## 3.159
+? Går strömmen mot dig eller bort från dig? Åt vilket håll går fältet då runt ledaren?
+# Högerhandsregeln
+Tummen pekar ut ur pappret längs strömmen. Fingrarna böjer sig då moturs runt ledaren.
+# Fältet i punkten P
+Till höger om ledaren går ett moturs fält uppåt.
+= Magnetfältet i P pekar uppåt.
+## 3.160
+? Går strömmen mot dig eller bort från dig? Åt vilket håll går fältet då runt ledaren?
+# Högerhandsregeln
+Tummen pekar in i pappret längs strömmen. Fingrarna böjer sig då medurs runt ledaren.
+# Fältet i punkten P
+Ovanför ledaren går ett medurs fält åt höger.
+= Magnetfältet i P pekar åt höger.
+## 3.309
+? Åt vilka håll pekar de två fälten mellan ledarna? Vad gäller för deras storlek i nollpunkten?
+# Fälten är motsatt riktade mellan ledarna
+Strömmarna går åt samma håll. Fältet är noll där de två fälten är lika stora.
+# Lika stora fält: \(B=\dfrac{\mu_0I}{2\pi r}\)
+Kalla avståndet från ledaren med 8,0 A för \(x\) cm. Avståndet till den andra är då \(10-x\).
+$ \frac{8,0}{x}=\frac{12}{10-x}
+$ 8,0(10-x)=12x
+$ x=\frac{80}{20}=4,0~cm
+= Fältet är noll 4,0 cm från ledaren med strömmen 8,0 A.
+## 3.367
+? Hur beror flödestätheten på strömmen och avståndet?
+# Fältet kring en lång rak ledare: \(B=\dfrac{\mu_0I}{2\pi r}\), lös ut \(I\)
+$ I=\frac{2\pi\cdot0,12\cdot50\cdot10^{-6}}{4\pi\cdot10^{-7}}=30~A
+= Strömmen måste vara 30 A.
+## 3.368
+? På vilket avstånd är fältet precis 1,7 mT?
+# Fältet kring en lång rak ledare: \(B=\dfrac{\mu_0I}{2\pi r}\), lös ut \(r\)
+$ r=\frac{4\pi\cdot10^{-7}\cdot20,0}{2\pi\cdot1,7\cdot10^{-3}}\approx2,4\cdot10^{-3}~m
+= Personen kan komma så nära som 0,0024 m.
+## 3.369
+? Hur beror flödestätheten på strömmen och avståndet?
+# Fältet kring en lång rak ledare: \(B=\dfrac{\mu_0I}{2\pi r}\), lös ut \(I\)
+$ I=\frac{2\pi\cdot0,040\cdot1,0\cdot10^{-15}}{4\pi\cdot10^{-7}}=2,0\cdot10^{-10}~A
+= Strömmen är 2,0·10⁻¹⁰ A.
+## 3.371
+? Hur stor laddning passerar en punkt varje sekund? Vad kallas den storheten?
+# Strömmen är laddningen som passerar per sekund
+Varje proton har laddningen \(e\).
+$ I=2,5\cdot10^9\cdot1,602\cdot10^{-19}\approx4,0\cdot10^{-10}~A
+# Fältet kring en lång rak ledare: \(B=\dfrac{\mu_0I}{2\pi r}\)
+$ B=\frac{4\pi\cdot10^{-7}\cdot4,0\cdot10^{-10}}{2\pi\cdot1,5}\approx5,3\cdot10^{-17}~T
+= Flödestätheten är 5,3·10⁻¹⁷ T.
+## 3.372
+? Hur stor ström går genom sladden?
+# Ohms lag: \(U=RI\), lös ut \(I\)
+$ I=\frac{9,0}{0,75}=12~A
+# Fältet kring en lång rak ledare: \(B=\dfrac{\mu_0I}{2\pi r}\)
+$ B=\frac{4\pi\cdot10^{-7}\cdot12}{2\pi\cdot0,020}=1,2\cdot10^{-4}~T
+= Flödestätheten är 0,00012 T.
+## 3.373
+? Hur stort är fältet från den ena ledaren vid den andra? Vilken kraft ger det fältet?
+?a Hur stort är fältet från den ena ledaren vid den andra? Vilken kraft per meter ger det fältet?
+?b Vilka storheter bestämmer kraften per meter mellan ledarna? Vilken av dem är okänd?
+?c Hur stor är kraften på varje meter av ledaren?
+a)
+# Kraften per meter mellan parallella ledare: \(\dfrac{F}{l}=\dfrac{\mu_0I_1I_2}{2\pi r}\)
+$ \frac{F}{l}=\frac{4\pi\cdot10^{-7}\cdot1,25\cdot3,50}{2\pi\cdot0,0250}=3,5\cdot10^{-5}~N/m
+= Kraften är 3,5·10⁻⁵ N per meter.
+b)
+# Kraften per meter mellan parallella ledare: \(\dfrac{F}{l}=\dfrac{\mu_0I_1I_2}{2\pi r}\), lös ut \(I_2\)
+$ I_2=\frac{2,0\cdot10^{-4}\cdot2\pi\cdot0,040}{4\pi\cdot10^{-7}\cdot5,0}=8,0~A
+= Strömmen i den andra ledaren är 8,0 A.
+c)
+# Kraften mellan parallella ledare: \(F=\dfrac{\mu_0I_1I_2l}{2\pi r}\)
+$ F=\frac{4\pi\cdot10^{-7}\cdot25\cdot25\cdot25}{2\pi\cdot0,040}\approx0,078~N
+= Kraften på en ledare är 0,078 N.
+## 3.374
+? Vilka två krafter verkar på den övre ledaren när den svävar?
+# Den övre ledaren svävar: \(F_{\text{upp}}=F_{\text{ned}}\)
+Den magnetiska kraften på varje meter måste vara 0,080 N uppåt. Ledarna stöter alltså bort varandra, så strömmarna går åt motsatta håll.
+# Kraften per meter mellan parallella ledare: \(\dfrac{F}{l}=\dfrac{\mu_0I_1I_2}{2\pi r}\), lös ut \(r\)
+$ r=\frac{4\pi\cdot10^{-7}\cdot30,0\cdot60,0}{2\pi\cdot0,080}=4,5\cdot10^{-3}~m
+= Ledaren svävar på avståndet 0,0045 m.
+## 3.375
+? Vilken ström skapar fältet, och vilken ström går genom ledaren som påverkas?
+?a Vilken ström skapar fältet? Hur långt är det till ledare 2?
+?b I vilket fält ligger ledare 2? Vilken ström går genom den?
+?c Vilken ström skapar fältet nu?
+?d I vilket fält ligger ledare 1? Vilken ström går genom den?
+a)
+# Fältet kring en lång rak ledare: \(B=\dfrac{\mu_0I}{2\pi r}\)
+$ B_1=\frac{4\pi\cdot10^{-7}\cdot5,00}{2\pi\cdot0,100}=1,0\cdot10^{-5}~T
+= Flödestätheten är 1,0·10⁻⁵ T.
+b)
+# Fältet från ledare 1: \(B=\dfrac{\mu_0I}{2\pi r}\)
+$ B_1=\frac{4\pi\cdot10^{-7}\cdot5,00}{2\pi\cdot0,100}=1,0\cdot10^{-5}~T
+# Kraften per meter på ledare 2: \(\dfrac{F}{l}=BI\)
+$ \frac{F}{l}=1,0\cdot10^{-5}\cdot8,00=8,0\cdot10^{-5}~N/m
+= Kraften är 8,0·10⁻⁵ N per meter.
+c)
+# Fältet kring en lång rak ledare: \(B=\dfrac{\mu_0I}{2\pi r}\)
+$ B_2=\frac{4\pi\cdot10^{-7}\cdot8,00}{2\pi\cdot0,100}=1,6\cdot10^{-5}~T
+= Flödestätheten är 1,6·10⁻⁵ T.
+d)
+# Fältet från ledare 2: \(B=\dfrac{\mu_0I}{2\pi r}\)
+$ B_2=\frac{4\pi\cdot10^{-7}\cdot8,00}{2\pi\cdot0,100}=1,6\cdot10^{-5}~T
+# Kraften per meter på ledare 1: \(\dfrac{F}{l}=BI\)
+$ \frac{F}{l}=1,6\cdot10^{-5}\cdot5,00=8,0\cdot10^{-5}~N/m
+Krafterna på ledarna är lika stora, enligt Newtons tredje lag.
+= Kraften är 8,0·10⁻⁵ N per meter.
+## 3.376
+? Åt vilket håll verkar den magnetiska kraften på ledaren som ligger på vågen?
+# Kraften mellan parallella ledare: \(F=\dfrac{\mu_0I_1I_2l}{2\pi r}\)
+Strömmarna går åt samma håll, så den nedre ledaren dras uppåt.
+$ F=\frac{4\pi\cdot10^{-7}\cdot12,0\cdot12,0\cdot1,00}{2\pi\cdot1,00\cdot10^{-3}}=0,0288~N
+# Kraften motsvarar en massa: \(F=mg\), lös ut \(m\)
+$ m=\frac{0,0288}{9,82}\approx2,93\cdot10^{-3}~kg
+# Vågen visar mindre än förut
+$ 4,00-2,93=1,07~g
+= Vågen visar 1,07 g.
+## 3.377
+? Vilka storheter bestämmer kraften mellan två parallella ledare?
+# Kraften mellan parallella ledare: \(F=\dfrac{\mu_0I_1I_2l}{2\pi r}\), lös ut \(r\)
+$ r=\frac{4\pi\cdot10^{-7}\cdot7,2\cdot5,0\cdot5,0}{2\pi\cdot66,0\cdot10^{-6}}\approx0,55~m
+= Avståndet mellan ledarna är 0,55 m.
+## 3.468
+? Hur beror flödestätheten på strömmen och avståndet? I vilken enhet ska avståndet vara?
+# Fältet kring en lång rak ledare: \(B=\dfrac{\mu_0I}{2\pi r}\)
+$ B=\frac{4\pi\cdot10^{-7}\cdot10}{2\pi\cdot0,050}=4,0\cdot10^{-5}~T
+= Flödestätheten i P är 4,0·10⁻⁵ T.
+## 3.469
+? Hur beror flödestätheten på strömmen och avståndet? I vilken enhet ska avståndet vara?
+# Fältet kring en lång rak ledare: \(B=\dfrac{\mu_0I}{2\pi r}\)
+$ B=\frac{4\pi\cdot10^{-7}\cdot3,0}{2\pi\cdot0,020}=3,0\cdot10^{-5}~T
+= Flödestätheten är 3,0·10⁻⁵ T.
+## 3.470
+? Hur beror flödestätheten på avståndet till ledaren?
+# Fältet är omvänt proportionellt mot avståndet: \(B=\dfrac{\mu_0I}{2\pi a}\)
+Avståndet står i nämnaren. Dubbelt avstånd ger därför halva flödestätheten.
+= Flödestätheten blir \(\dfrac{B}{2}\).
+## 3.471
+? Rikta höger tumme mot dig. Åt vilket håll böjer sig fingrarna?
+# Högerhandsregeln
+Tummen pekar ut ur pappret längs strömmen. Fingrarna böjer sig då moturs runt ledaren.
+= Fältlinjerna går moturs runt ledaren.
+## 3.472
+? Hur beror flödestätheten på strömmen och avståndet?
+# Fältet kring en lång rak ledare: \(B=\dfrac{\mu_0I}{2\pi r}\), lös ut \(I\)
+$ I=\frac{2\pi\cdot0,10\cdot2,0\cdot10^{-5}}{4\pi\cdot10^{-7}}=10~A
+= Strömmen i ledaren är 10 A.
+## 3.473
+? Hur beror flödestätheten på strömmen och avståndet?
+# Fältet kring en lång rak ledare: \(B=\dfrac{\mu_0I}{2\pi r}\)
+$ B=\frac{4\pi\cdot10^{-7}\cdot200}{2\pi\cdot10}=4,0\cdot10^{-6}~T
+Det är mindre än en tiondel av jordens magnetfält.
+= Flödestätheten är 4,0·10⁻⁶ T.
+## 3.474
+? Tänk på högerhandsregeln. Hur ligger fingrarna runt ledaren när tummen följer strömmen?
+# Högerhandsregeln
+Tummen följer strömmen och fingrarna sluter sig runt ledaren. Fältlinjerna går på samma sätt runt ledaren.
+= Fältlinjerna är cirklar med ledaren i mitten.

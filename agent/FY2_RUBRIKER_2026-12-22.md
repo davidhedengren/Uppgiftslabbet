@@ -26,6 +26,8 @@ Kvalitetslyftet fas 5, påbörjat 2026-12-22 (Claude Code). 1 471 av 1 928 facit
 | Interferens (`interferens`) | 77 | 2026-12-22 |
 | Elektriska fält (`elektriska_falt`) | 37 | 2026-12-22 |
 | Kast i elfält (`kast_elfalt`) | 33 | 2026-12-22 |
+| Magnetism (`magnetism`) | 39 | 2026-12-22 |
+| Örsted (`orsted`) | 43 | 2026-12-22 |
 
 ## Ronder
 
@@ -78,6 +80,13 @@ Kvalitetslyftet fas 5, påbörjat 2026-12-22 (Claude Code). 1 471 av 1 928 facit
 - Delkorten räknar fram de mellanresultat de behöver, så att de går att lösa var för sig.
 - Fyra äldre tester letade efter ledtrådar och klassnamn i det gamla facitformatet och är anpassade till det nya. Räknekontrollerna är oförändrade.
 
+### Rond 7, 2026-12-22
+
+- Riktningskorten beskriver var tummen, fingrarna och handflatan pekar i just den uppgiften. Riktningarna är kontrollräknade som vektorer mot de gamla svaren.
+- Kort om fältet i en punkt visar först åt vilket håll fältet går runt ledaren och sedan riktningen i punkten.
+- Sambandet \(B=\dfrac{\mu_0I}{2\pi r}\) skrivs likadant i alla facit.
+- De oavslutade ledtrådarna i 3.27 och 3.39 är ersatta.
+
 ## Kvar att göra
 
-- 878 facit utan rubriker.
+- 796 facit utan rubriker.
