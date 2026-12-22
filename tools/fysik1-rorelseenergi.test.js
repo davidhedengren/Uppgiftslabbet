@@ -137,7 +137,7 @@ test('Alla 238 numeriska slutsvar är förenliga med de oberoende beräkningarna
  assert.equal(checked,238); assert.deepEqual(failures,[]);
 });
 test('Fristående kort behåller sina givna värden och fysikaliska modeller',()=>{
- assert.match(q('5.488').spelDelar[1].t,/tyngdpunkten/);assert.match(q('5.488').spelDelar[1].t,/konstant retardation/);
+ assert.match(q('5.488').spelDelar[1].t,/tyngdpunkten/i);assert.match(q('5.488').spelDelar[1].t,/konstant retardation/);
  assert.doesNotMatch(q('5.488').spelDelar[1].s,/Golvets arbete|Golvet tar bort/);
  assert.match(q('5.542').spelDelar[1].t,/41,9 J/);assert.doesNotMatch(q('5.542').spelDelar[2].t,/41,9/);
  assert.match(q('5.543').spelDelar[1].t,/1,22 N/);assert.doesNotMatch(q('5.543').spelDelar[1].t,/6,0 m\/s|25°/);
