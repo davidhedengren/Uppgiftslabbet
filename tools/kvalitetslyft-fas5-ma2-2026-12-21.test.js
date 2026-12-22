@@ -1844,3 +1844,16 @@ test('logaritmlagar (2.642–2.698, 6.06): definitionsvillkor först, pq-formeln
   for (const x of ['2.643', '2.646']) assert.match(id(x).s, /pq-formeln/, x);
   for (const x of ['2.642', '2.643', '2.646', '2.647', '2.649']) assert.match(id(x).s, /facit-rubrik[^>]*>Definitionsvillkor/, x);
 });
+
+test('logaritmlagar (2.1302–2.1325) och hela området: en räkning per rad, lag eller likhet i rubriken', () => {
+  for (const x of ['2.1302', '2.1303', '2.1304', '2.1305', '2.1306', '2.1307', '2.1308', '2.1310', '2.1311', '2.1312', '2.1320',
+    '2.1321', '2.1322', '2.1323', '2.1325'])
+    assert.doesNotMatch(id(x).s, />Talen innanför (är|måste vara) lika</, x);
+  const omr = bank.filter((q) => q.omr === 'logaritmlagar');
+  assert.equal(omr.length, 85);
+  for (const q of omr) {
+    const s = q.s + (q.spelDelar || []).map((d) => d.s || '').join('');
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, q.id);
+    assert.doesNotMatch(s, /\\Rightarrow|\\Leftrightarrow|\\iff|aligned|gathered|\\q?quad|[Aa]lltså|[Uu]ngefär|[Dd]essutom/, q.id);
+  }
+});

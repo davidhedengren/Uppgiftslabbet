@@ -2855,4 +2855,24 @@ Uppgiftstexterna, ledtrådarna och svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `logaritmlagar` 2.1302–2.1325.
+Nästa: `logaritmlagar` 2.1302–2.1325, se nedan.
+
+## `logaritmlagar`, sista delen: 2.1302–2.1325
+
+Påfyllnaden från 2026-12-07 omfattar 15 uppgifter (`tools/bygg-fas5-ma2-logaritmlagar-d-2026-12-22.py`).
+
+Vad som ändrades:
+- Facit hade räkningar i aligned-block och \quad mellan pq-formelns rötter. Nu står en räkning per rad.
+- Rubrikerna ”Talen innanför är lika” saknade matematik. Nu har de likheten, till exempel ”\(\lg(4x)=\lg20\) ger \(4x=20\)”.
+- Ledtråden i 2.1308 har \(x^2\) och \(\lg x\) i matematikläge.
+
+Uppgiftstexterna och svaren är oförändrade.
+
+Området `logaritmlagar` är klart: 85 uppgifter, varav 56 omskrivna. Ett områdestest kontrollerar alla 85:
+- inga ⇒, ⇔, aligned eller quad
+- inga ”alltså”, ”ungefär” eller ”dessutom”
+- matematik i minst en rubrik
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `exponentialekvationer`.
