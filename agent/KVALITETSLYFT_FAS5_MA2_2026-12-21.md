@@ -3020,4 +3020,24 @@ Svaren är kontrollräknade och oförändrade, till exempel \(E(40)\approx2730\)
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `regressionsanalys_olika_modeller` 2.769–2.907 och 2.1934–2.1965.
+Nästa: `regressionsanalys_olika_modeller` 2.769–2.907 och 2.1934–2.1965, se nedan.
+
+## `regressionsanalys_olika_modeller`, fjärde delen: 2.769–2.907
+
+Den här delen omfattar 15 uppgifter (`tools/bygg-fas5-ma2-regression-modeller-d-2026-12-22.py`).
+
+Ändringar:
+- Facit har numrerade steg. Rubriken säger vad som avgör modellvalet, till exempel ”Kvoten är nästan densamma: cirka \(1{,}6\)” eller ”\(R^2\) nära \(1\)”.
+- 2.769 bad om kvadratisk regression ”på räknaren” (QuadReg). Nu görs regressionen i GeoGebra med `RegPoly` och lista med punkter, och uppgiften har `geogebra: true`.
+- 2.774 och 2.775 visar vägen till Tvåvariabels regressionsanalys.
+- I 2.777 är ”Det kallas att extrapolera” och ”Extrapolation …” borta (beslut 2026-10-22).
+- GeoGebraguiden med bilder i 2.773 är riktat rättad: värdena står på var sin rad, och rubriken heter ”\(k\) och \(m\) med en decimal”.
+
+Regressionerna är kontrollräknade och svaren oförändrade:
+- 2.769: \(-9{,}37x^2+4633x-443\,200\), toppen vid 247 kPa
+- 2.773: \(3{,}97x+52{,}01\)
+- 2.774 och 2.775: \(3{,}00\cdot1{,}40^x\) och \(y(8)\approx44{,}6\)
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och utdata från `ma2-geogebra-regression` är densamma som före ändringen.
+
+Nästa: `regressionsanalys_olika_modeller` 2.1934–2.1965.

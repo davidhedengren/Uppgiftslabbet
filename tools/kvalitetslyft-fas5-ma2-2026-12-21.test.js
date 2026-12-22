@@ -1952,3 +1952,17 @@ test('regressionsanalys_olika_modeller (2.454–2.711): stegfacit, delade facit,
   assert.doesNotMatch(id('2.711').ledtrad, /x = 0/);
   assert.match(id('2.480').t, /vid vilken tidpunkt/);
 });
+
+test('regressionsanalys_olika_modeller (2.769–2.907): stegfacit, inget extrapolera, GeoGebra i 2.769', () => {
+  for (const x of ['2.769', '2.770', '2.771', '2.772', '2.773', '2.774', '2.775', '2.776', '2.777', '2.900', '2.901', '2.902',
+    '2.904', '2.905', '2.907']) {
+    const q = id(x);
+    assert.equal(q.omr, 'regressionsanalys_olika_modeller', x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    const text = JSON.stringify([q.t, q.s, q.ledtrad, q.kgInstruktion, q.alternativ, q.spelDelar]);
+    assert.doesNotMatch(text, /[Ee]xtrapol|[Aa]lltså|[Uu]ngefär|[Dd]essutom|\\\\q?quad|QuadReg|på räknaren/, x);
+  }
+  assert.equal(id('2.769').geogebra, true);
+  assert.match(id('2.773').s, /geogebra-kalkylblad-perspektiv\.png/);
+});
