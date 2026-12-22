@@ -2627,4 +2627,20 @@ Uppgiftstexterna och svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `exponentialgraf` 2.1914–2.1932.
+Nästa: `exponentialgraf` 2.1914–2.1932, se nedan.
+
+## `exponentialgraf`, sista delen: 2.1914–2.1932
+
+Den här delen omfattar 10 uppgifter från påfyllnaden 2026-12-10 (`tools/bygg-fas5-ma2-exponentialgraf-d-2026-12-22.py`).
+
+Vad som ändrades:
+- aligned och \quad är ersatta av en räkning per rad.
+- Rubriker som ”Läs av”, ”Formeln”, ”Jämför” och ”Kontroll” säger nu vad som läses av eller prövas, till exempel ”Pröva \(x=16\) och \(x=17\) mot 10 000”.
+
+Uppgiftstexterna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Området är klart: 51 av 81 uppgifter är omskrivna. Ett områdestest kräver en rubrik med matematik i alla 81 och förbjuder ⇒, ⇔, aligned, gathered, \quad, ”alltså”, ”ungefär” och ”dessutom”.
+
+Nästa: `jamfora_exponential_potens`.

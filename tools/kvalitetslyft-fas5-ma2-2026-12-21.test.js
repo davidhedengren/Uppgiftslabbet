@@ -1690,3 +1690,15 @@ test('exponentialgraf (2.1195–2.1228): en räkning per rad i stället för gat
     assert.doesNotMatch(q.s + q.ledtrad, /\\Rightarrow|gathered|aligned|\\q?quad|[Aa]lltså|[Uu]ngefär|>Kontrollera ett värde till</, x);
   }
 });
+
+test('exponentialgraf (2.1914–2.1932) och hela området: avläsning och prövning i rubrikerna', () => {
+  for (const x of ['2.1914', '2.1917', '2.1924', '2.1925', '2.1926', '2.1927', '2.1928', '2.1929', '2.1930', '2.1932'])
+    assert.doesNotMatch(id(x).s, />(Läs av|Formeln|Jämför|Kontroll)</, x);
+  const omr = bank.filter((q) => q.omr === 'exponentialgraf');
+  assert.equal(omr.length, 81);
+  for (const q of omr) {
+    const s = q.s + (q.spelDelar || []).map((d) => d.s || '').join('');
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, q.id);
+    assert.doesNotMatch(s, /\\Rightarrow|\\Leftrightarrow|\\iff|aligned|gathered|\\q?quad|[Aa]lltså|[Uu]ngefär|[Dd]essutom/, q.id);
+  }
+});
