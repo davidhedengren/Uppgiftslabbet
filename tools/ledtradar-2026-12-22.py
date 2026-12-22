@@ -7,7 +7,8 @@ Texten står i tools/ledtradar-<kurs>-2026-12-22.txt:
   ?,a          samma ledtråd för båda
 
 Bara ledtrådar utan ord får bytas, så att ingen handskriven ledtråd försvinner av misstag. Filer som heter
-ledtradar-<kurs>-formel-… får också byta ledtrådar som skriver ut ett samband och inte frågar något.
+ledtradar-<kurs>-formel-… får också byta ledtrådar som inte frågar något. ledtradar-<kurs>-fel-… rättar ledtrådar
+som hörde till en annan uppgift eller hade kvar gamla tal, och får byta allt.
 
   python -X utf8 tools/ledtradar-2026-12-22.py [--skriv]
 """
@@ -27,8 +28,8 @@ def bara_formel(h):
     return not re.search('[a-zåäö]{3,}', h, re.I)
 
 
-def ger_formeln(h):
-    return '=' in h and '?' not in h
+def fragar_inget(h):
+    return '?' not in h
 
 
 def tex(t):
@@ -84,7 +85,7 @@ def main():
             q = k.kopia(uid)
             for m, ny in led.items():
                 d = next(d for d in q['spelDelar'] if d['etikett'] == m) if m else q
-                assert d['ledtrad'] == ny or bara_formel(d['ledtrad']) or '-formel-' in fil and ger_formeln(re.sub(r'<[^>]+>', '', d['ledtrad'])), (uid, m, d['ledtrad'])
+                assert d['ledtrad'] == ny or bara_formel(d['ledtrad']) or '-fel-' in fil or '-formel-' in fil and fragar_inget(re.sub(r'<[^>]+>', '', d['ledtrad'])), (uid, m, d['ledtrad'])
                 n += d['ledtrad'] != ny
                 d['ledtrad'] = ny
             k.byt(q)

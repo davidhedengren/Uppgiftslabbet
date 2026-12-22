@@ -1,0 +1,13 @@
+## 2.159
+? Hur många liter går det på en kubikmeter?
+## 3.158
+? Hur långt har bilen kommit när den når 24 m/s? Hur rör den sig efter det?
+?a Hur mycket ökar farten varje sekund?
+?b Tiden behövs inte här. Vilket samband klarar sig utan den?
+?c Hur långt har bilen kommit när accelerationen tar slut? Hur stor del av de 230 metrarna är kvar då?
+## 3.258
+? Hur långt kommer bussen på en sekund? Hur många sådana sträckor ryms i hela vägen?
+## 3.276
+? Hur långt kommer bilen på en sekund? Är reaktionstiden längre eller kortare än så?
+## 3.389
+?a Vad är partiklarnas sträckor tillsammans när de möts?

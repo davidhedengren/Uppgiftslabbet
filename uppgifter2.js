@@ -46180,7 +46180,7 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Läs HR-diagrammet med temperatur åt vänster–höger och luminositet uppåt. Placeringen visar om stjärnan ligger på huvudserien, är jätte eller vit dvärg och ger ledtråd om utvecklingsstadiet.</p>",
+    "ledtrad": "<p>Vad händer med kärnan när en mycket massiv stjärna inte längre får energi från fusion?</p>",
     "familjTidigare": [
       "Stjärnors utveckling och HR-diagram"
     ],
@@ -46206,7 +46206,7 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Läs HR-diagrammet med temperatur åt vänster–höger och luminositet uppåt. Placeringen visar om stjärnan ligger på huvudserien, är jätte eller vit dvärg och ger ledtråd om utvecklingsstadiet.</p>",
+    "ledtrad": "<p>Vilken färg har de hetaste stjärnorna, och på vilken sida av diagrammet står de?</p>",
     "omrTidigare": [
       "stjarnornas_utveckling"
     ],

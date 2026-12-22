@@ -37,7 +37,7 @@ test('intervallhalveringen borttagen (1.31, 1.91, 1.96)', () => {
 test('1.49: ny figur, ledtråd om sekanten och facit med formel', () => {
   const q = id('1.49');
   assert.match(q.t, /<svg/);
-  assert.match(q.ledtrad, /Sekantens lutning/);
+  assert.match(q.ledtrad, /från A till B/);
   assert.match(q.s, /facit-rubrik">Sekantens lutning: \\\(k=/);
   assert.match(q.s, /facit-svar/);
 });
