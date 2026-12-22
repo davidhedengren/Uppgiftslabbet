@@ -18,7 +18,7 @@ test('svarsraden visar enheten i de rättade uppgifterna', () => {
       '3.296': /6 längdenheter/, '3.317': /7 längdenheter/, '3.326': /5\\\) längdenheter/, '3.346': /70\^\\circ/, '5.09': /Bas-abonnemang/,
       '5.25': /250 produkter/, '5.90': /64 W/, '5.103': /äldre personer/, '5.142': /12 Premium-abonnemang/, '5.157': /14 korta och 10 långa besök/,
       '5.169': /120 personer/, '1.697': /9 cm och bredden 6 cm/, '1.699': /30 kr och en bulle 15 kr/ },
-    matf1: { '3.262': /cm\^2\/s/, '3.264': /cm\^3\/s/, '3.265': /cm\/s/, '3.266': /cm\^3\/s/ },
+    matf1: { '3.262': /cm²\/s/, '3.264': /cm³\/s/, '3.265': /cm\/min/, '3.266': /cm³\/s/ },
   };
   for (const [b, ids] of Object.entries(fall)) for (const [id, re] of Object.entries(ids)) assert.match(svar(q(b, id).s), re, `${b} ${id}`);
   assert.match(svar(q('ma2', '1.234').spelDelar[0].s), /105 kr/);

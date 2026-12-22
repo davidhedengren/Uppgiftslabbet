@@ -1,0 +1,295 @@
+## 3.04
+? Vad blir integralen från 1 till \(b\)? För vilka \(p\) har uttrycket ett gränsvärde när \(b\to\infty\)?
+# Beräkna integralen till en övre gräns \(b\), \(p\ne1\)
+$ \int_1^bx^{-p}\,dx=\left[\frac{x^{1-p}}{1-p}\right]_1^b=\frac{b^{1-p}-1}{1-p}
+# Låt \(b\to\infty\)
+Om \(p\gt1\) är exponenten \(1-p\) negativ. Då går \(b^{1-p}\) mot 0, och integralen konvergerar.
+Om \(p\lt1\) är exponenten positiv. Då växer \(b^{1-p}\) obegränsat, och integralen divergerar.
+# Undersök fallet \(p=1\)
+$ \int_1^b\frac1x\,dx=\ln b
+\(\ln b\) växer obegränsat, så integralen divergerar.
+= Integralen konvergerar för \(p\gt1\).
+## 3.05
+? Vilken övre gräns kan man räkna med i stället för \(\infty\)? Vad händer när den gränsen växer?
+# Beräkna integralen till en övre gräns \(b\)
+$ \int_0^be^{-3x}\,dx=\left[-\frac{e^{-3x}}{3}\right]_0^b=\frac13-\frac{e^{-3b}}{3}
+# Låt \(b\to\infty\)
+\(e^{-3b}\) går mot 0.
+$ \int_0^\infty e^{-3x}\,dx=\frac13
+= \(\frac13\).
+## 3.06
+? Vad blir integralen från \(t\) till 1? För vilka \(a\) har uttrycket ett gränsvärde när \(t\) går mot 0?
+# Beräkna integralen från en undre gräns \(t\), \(a\ne-1\)
+$ \int_t^1x^a\,dx=\left[\frac{x^{a+1}}{a+1}\right]_t^1=\frac{1-t^{a+1}}{a+1}
+# Låt \(t\to0^+\)
+Om \(a\gt-1\) är exponenten \(a+1\) positiv. Då går \(t^{a+1}\) mot 0, och integralen konvergerar.
+Om \(a\lt-1\) är exponenten negativ. Då växer \(t^{a+1}\) obegränsat, och integralen divergerar.
+# Undersök fallet \(a=-1\)
+$ \int_t^1\frac1x\,dx=-\ln t
+\(-\ln t\) växer obegränsat, så integralen divergerar.
+= Integralen konvergerar för \(a\gt-1\).
+## 3.16
+? Vilken integral ger arean? Vilken övre gräns kan man räkna med i stället för \(\infty\)?
+# Skriv arean som en integral
+$ A=\int_1^\infty\frac{1}{x^2}\,dx
+# Beräkna integralen till en övre gräns \(b\)
+$ \int_1^b\frac{1}{x^2}\,dx=\left[-\frac1x\right]_1^b=1-\frac1b
+# Låt \(b\to\infty\)
+\(\frac1b\) går mot 0. Arean är alltså ändlig, trots att området är oändligt långt.
+$ A=1
+= Arean är 1 areaenhet.
+## 3.17
+? För vilket \(x\) är integranden inte definierad? Vad blir integralen om man slutar strax innan?
+# Beräkna integralen till en övre gräns \(b\lt2\), \(p\ne1\)
+Integranden är inte definierad för \(x=2\).
+$ \int_0^b(2-x)^{-p}\,dx=\left[-\frac{(2-x)^{1-p}}{1-p}\right]_0^b=\frac{2^{1-p}-(2-b)^{1-p}}{1-p}
+# Låt \(b\to2^-\)
+\(2-b\) går mot 0.
+Om \(p\lt1\) är exponenten \(1-p\) positiv. Då går \((2-b)^{1-p}\) mot 0, och integralen konvergerar.
+Om \(p\gt1\) är exponenten negativ. Då växer \((2-b)^{1-p}\) obegränsat, och integralen divergerar.
+# Undersök fallet \(p=1\)
+$ \int_0^b\frac{1}{2-x}\,dx=\left[-\ln(2-x)\right]_0^b=\ln2-\ln(2-b)
+\(-\ln(2-b)\) växer obegränsat, så integralen divergerar.
+= Integralen konvergerar för \(0\lt p\lt1\).
+## 3.25
+? Vilken övre gräns kan man räkna med i stället för \(\infty\)? Vad händer när den gränsen växer?
+# Beräkna integralen till en övre gräns \(b\)
+$ \int_1^bx^{-3}\,dx=\left[-\frac{1}{2x^2}\right]_1^b=\frac12-\frac{1}{2b^2}
+# Låt \(b\to\infty\)
+\(\frac{1}{2b^2}\) går mot 0, så gränsvärdet är ändligt.
+$ \int_1^\infty\frac{1}{x^3}\,dx=\frac12
+= Integralen konvergerar och värdet är \(\frac12\).
+## 3.35
+? Vilken övre gräns kan man räkna med i stället för \(\infty\)? Vad händer när den gränsen växer?
+# Beräkna integralen till en övre gräns \(b\)
+$ \int_2^b\frac{1}{x^2}\,dx=\left[-\frac1x\right]_2^b=\frac12-\frac1b
+# Låt \(b\to\infty\)
+\(\frac1b\) går mot 0.
+$ \int_2^\infty\frac{1}{x^2}\,dx=\frac12
+= \(\frac12\).
+## 3.36
+? Vilken övre gräns kan man räkna med i stället för \(\infty\)? Vad händer när den gränsen växer?
+# Beräkna integralen till en övre gräns \(b\)
+$ \int_0^be^{-2x}\,dx=\left[-\frac{e^{-2x}}{2}\right]_0^b=\frac12-\frac{e^{-2b}}{2}
+# Låt \(b\to\infty\)
+\(e^{-2b}\) går mot 0.
+$ \int_0^\infty e^{-2x}\,dx=\frac12
+= \(\frac12\).
+## 3.37
+? Vad blir integralen från 1 till \(b\)? Finns det ett gränsvärde när \(b\) växer?
+# Beräkna integralen till en övre gräns \(b\)
+$ \int_1^b\frac1x\,dx=\left[\ln x\right]_1^b=\ln b
+# Låt \(b\to\infty\)
+\(\ln b\) växer obegränsat, så det finns inget gränsvärde.
+= Integralen divergerar.
+## 3.38
+? För vilket \(x\) är integranden inte definierad? Vad händer om man börjar strax efter?
+# Beräkna integralen från en undre gräns \(a\)
+Integranden är inte definierad för \(x=0\).
+$ \int_a^1x^{-1/2}\,dx=\left[2\sqrt x\right]_a^1=2-2\sqrt a
+# Låt \(a\to0^+\)
+\(2\sqrt a\) går mot 0, så gränsvärdet är ändligt.
+$ \int_0^1\frac{1}{\sqrt x}\,dx=2
+= Integralen konvergerar och värdet är 2.
+## 3.39
+? Vad blir integralen från 1 till \(b\)? Vilket tecken har exponenten i svaret?
+# Beräkna integralen till en övre gräns \(b\), \(p\ne1\)
+$ \int_1^bx^{-p}\,dx=\frac{b^{1-p}-1}{1-p}
+# Undersök de tre värdena när \(b\to\infty\)
+<table><tbody><tr><th>\(p\)</th><th>Uttryck som avgör</th><th>Integralen</th></tr><tr><td>\(0{,}8\)</td><td>\(b^{0{,}2}\) växer obegränsat</td><td>divergerar</td></tr><tr><td>\(1\)</td><td>\(\ln b\) växer obegränsat</td><td>divergerar</td></tr><tr><td>\(1{,}4\)</td><td>\(b^{-0{,}4}\) går mot 0</td><td>konvergerar</td></tr></tbody></table>
+= Bara för \(p=1,4\).
+## 3.59
+? Vilken övre gräns kan man räkna med i stället för \(\infty\)? Vad händer när den gränsen växer?
+# Beräkna integralen till en övre gräns \(b\)
+$ \int_3^bx^{-2}\,dx=\left[-\frac1x\right]_3^b=\frac13-\frac1b
+# Låt \(b\to\infty\)
+\(\frac1b\) går mot 0.
+$ \int_3^\infty x^{-2}\,dx=\frac13
+= \(\frac13\).
+## 3.60
+? Vad blir integralen från 0 till \(b\)? Finns det ett gränsvärde när \(b\) växer?
+# Beräkna integralen till en övre gräns \(b\)
+$ \int_0^be^x\,dx=\left[e^x\right]_0^b=e^b-1
+# Låt \(b\to\infty\)
+\(e^b\) växer obegränsat, så det finns inget gränsvärde.
+= Integralen divergerar.
+## 3.61
+? Är integranden definierad i hela intervallet? Hur kan intervallet delas upp?
+# Dela integralen vid \(x=0\)
+Integranden är inte definierad för \(x=0\). Integralen konvergerar bara om båda delarna gör det.
+$ \int_{-1}^0\frac{1}{x^2}\,dx+\int_0^1\frac{1}{x^2}\,dx
+# Undersök den högra delen
+$ \int_a^1\frac{1}{x^2}\,dx=\left[-\frac1x\right]_a^1=\frac1a-1
+När \(a\to0^+\) växer \(\frac1a\) obegränsat. Den högra delen divergerar, och då gör hela integralen det.
+= Integralen divergerar.
+## 3.87
+? Vad blir integralen från 1 till \(b\)? Finns det ett gränsvärde när \(b\) växer?
+# Beräkna integralen till en övre gräns \(b\)
+$ \int_1^bx^{-1/2}\,dx=\left[2\sqrt x\right]_1^b=2\sqrt b-2
+# Låt \(b\to\infty\)
+\(2\sqrt b\) växer obegränsat, så det finns inget gränsvärde.
+= Integralen divergerar.
+## 3.88
+? För vilket \(x\) är integranden inte definierad? Hur kan den skrivas som en potens?
+# Beräkna integralen från en undre gräns \(a\)
+Integranden är inte definierad för \(x=0\).
+$ \int_a^{27}x^{-1/3}\,dx=\left[\frac{3x^{2/3}}{2}\right]_a^{27}=\frac{27}{2}-\frac{3a^{2/3}}{2}
+# Låt \(a\to0^+\)
+\(a^{2/3}\) går mot 0, så gränsvärdet är ändligt.
+$ \int_0^{27}\frac{1}{\sqrt[3]{x}}\,dx=\frac{27}{2}=13,5
+= Integralen konvergerar och värdet är 13,5.
+## 3.89
+? För vilka exponenter \(p\) konvergerar \(\int_1^\infty\frac{1}{x^p}\,dx\)?
+# Jämför med integralen av \(\frac{1}{x^p}\)
+\(\int_1^\infty\frac{1}{x^p}\,dx\) konvergerar bara när \(p\gt1\). Här är \(p=a+2\).
+$ a+2\gt1
+$ a\gt-1
+= Integralen konvergerar för \(a\gt-1\).
+## 3.106
+? Vilken övre gräns kan man räkna med i stället för \(\infty\)? Vad händer när den gränsen växer?
+# Beräkna integralen till en övre gräns \(b\)
+$ \int_3^bx^{-3}\,dx=\left[-\frac{1}{2x^2}\right]_3^b=\frac{1}{18}-\frac{1}{2b^2}
+# Låt \(b\to\infty\)
+\(\frac{1}{2b^2}\) går mot 0.
+$ \int_3^\infty\frac{1}{x^3}\,dx=\frac{1}{18}
+= \(\frac{1}{18}\).
+## 3.107
+? Vilken övre gräns kan man räkna med i stället för \(\infty\)? Vad händer när den gränsen växer?
+# Beräkna integralen till en övre gräns \(b\)
+$ \int_0^b2e^{-2x}\,dx=\left[-e^{-2x}\right]_0^b=1-e^{-2b}
+# Låt \(b\to\infty\)
+\(e^{-2b}\) går mot 0.
+$ \int_0^\infty2e^{-2x}\,dx=1
+= 1.
+## 3.241
+? För vilka \(p\) konvergerar den första integralen? Och den andra?
+a)
+# Undersök den första integralen
+\(\int_0^1x^{-p}\,dx\) konvergerar när exponenten \(-p\) är större än \(-1\).
+$ p\lt1
+# Undersök den andra integralen
+\(\int_1^\infty x^{-(p+1)}\,dx\) konvergerar när \(p+1\gt1\).
+$ p\gt0
+= \(I(p)\) är definierad för \(0\lt p\lt1\).
+b)
+# Beräkna integralerna var för sig
+$ \int_0^1x^{-p}\,dx=\left[\frac{x^{1-p}}{1-p}\right]_0^1=\frac{1}{1-p}
+$ \int_1^\infty x^{-p-1}\,dx=\left[-\frac{x^{-p}}{p}\right]_1^\infty=\frac1p
+# Addera
+$ I(p)=\frac{1}{1-p}+\frac1p=\frac{p+1-p}{p(1-p)}=\frac{1}{p(1-p)}
+= \(I(p)=\frac{1}{p(1-p)}\).
+c)
+# Undersök när nämnaren är störst
+\(I(p)\) är som minst när nämnaren \(p(1-p)\) är som störst. Nämnaren är en andragradsfunktion med nollställena 0 och 1. Den är störst mitt emellan, för \(p=0,5\).
+$ I(0,5)=\frac{1}{0,5\cdot0,5}=4
+= Det minsta värdet är 4.
+## 3.13
+? Vad blir integralen från 1 till \(b\)? Räcker det att veta den primitiva funktionens värde i den undre gränsen?
+# Beräkna integralen till en övre gräns \(b\)
+$ \int_1^bx^{-1/2}\,dx=\left[2\sqrt x\right]_1^b=2\sqrt b-2
+# Låt \(b\to\infty\)
+\(2\sqrt b\) växer obegränsat, så det finns inget gränsvärde.
+# Förklara verktygets svar
+Ett värde på en primitiv funktion är inte integralens värde. Dessutom är integranden positiv, så integralen kan inte vara negativ.
+= Integralen divergerar, eftersom \(2\sqrt b-2\) växer obegränsat. Värdet \(-1\) är därför inte integralens värde.
+## 3.23
+? Är integranden definierad i hela intervallet? Kan integralen av en positiv funktion vara negativ?
+# Dela integralen vid \(x=1\)
+Integranden är inte definierad för \(x=1\).
+$ \int_0^1\frac{1}{(x-1)^2}\,dx+\int_1^2\frac{1}{(x-1)^2}\,dx
+# Undersök den första delen
+$ \int_0^b\frac{1}{(x-1)^2}\,dx=\left[-\frac{1}{x-1}\right]_0^b=\frac{1}{1-b}-1
+När \(b\to1^-\) växer \(\frac{1}{1-b}\) obegränsat. Den första delen divergerar, och då gör hela integralen det.
+# Förklara verktygets svar
+Verktyget har satt in gränserna 0 och 2 direkt i den primitiva funktionen, trots att integranden inte är definierad för \(x=1\). Integranden är dessutom positiv, så värdet kan inte vara negativt.
+= Integralen divergerar, eftersom integranden är obegränsad nära \(x=1\). Värdet \(-2\) är därför fel.
+## 3.269
+? Vilken övre gräns kan man räkna med i stället för \(\infty\)? Vad händer när den gränsen växer?
+# Beräkna integralen till en övre gräns \(b\)
+$ \int_0^be^{-x}\,dx=\left[-e^{-x}\right]_0^b=1-e^{-b}
+# Låt \(b\to\infty\)
+\(e^{-b}\) går mot 0.
+$ \int_0^\infty e^{-x}\,dx=1
+= 1.
+## 3.270
+? Vilken övre gräns kan man räkna med i stället för \(\infty\)? Vad händer när den gränsen växer?
+# Beräkna integralen till en övre gräns \(b\)
+$ \int_4^b\frac{8}{x^2}\,dx=\left[-\frac8x\right]_4^b=2-\frac8b
+# Låt \(b\to\infty\)
+\(\frac8b\) går mot 0.
+$ \int_4^\infty\frac{8}{x^2}\,dx=2
+= 2.
+## 3.271
+? Vilken övre gräns kan man räkna med i stället för \(\infty\)? Vad händer när den gränsen växer?
+# Beräkna integralen till en övre gräns \(b\)
+$ \int_2^bx^{-3}\,dx=\left[-\frac{1}{2x^2}\right]_2^b=\frac18-\frac{1}{2b^2}
+# Låt \(b\to\infty\)
+\(\frac{1}{2b^2}\) går mot 0.
+$ \int_2^\infty\frac{1}{x^3}\,dx=\frac18
+= \(\frac18\).
+## 3.272
+? Vad blir integralen från 2 till \(b\)? Finns det ett gränsvärde när \(b\) växer?
+# Beräkna integralen till en övre gräns \(b\)
+$ \int_2^b\frac5x\,dx=\left[5\ln x\right]_2^b=5\ln b-5\ln2
+# Låt \(b\to\infty\)
+\(5\ln b\) växer obegränsat, så det finns inget gränsvärde.
+= Integralen är divergent.
+## 3.273
+? Hur kan integranden skrivas som en potens? Finns det ett gränsvärde när den övre gränsen växer?
+# Beräkna integralen till en övre gräns \(b\)
+$ \int_1^bx^{-1/3}\,dx=\left[\frac{3x^{2/3}}{2}\right]_1^b=\frac{3b^{2/3}}{2}-\frac32
+# Låt \(b\to\infty\)
+\(b^{2/3}\) växer obegränsat, så det finns inget gränsvärde.
+= Integralen är divergent.
+## 3.274
+? För vilket \(x\) är integranden inte definierad? Vad händer om man börjar strax efter?
+# Beräkna integralen från en undre gräns \(a\)
+Integranden är inte definierad för \(x=0\).
+$ \int_a^9x^{-1/2}\,dx=\left[2\sqrt x\right]_a^9=6-2\sqrt a
+# Låt \(a\to0^+\)
+\(2\sqrt a\) går mot 0.
+$ \int_0^9\frac{1}{\sqrt x}\,dx=6
+= 6.
+## 3.275
+? Vad blir integralen från \(a\) till 1? Vad händer med varje term när \(a\) går mot 0?
+# Beräkna integralen från en undre gräns \(a\)
+\(\ln x\) är inte definierad för \(x=0\).
+$ \int_a^1\ln x\,dx=\left[x\ln x-x\right]_a^1=-1-a\ln a+a
+# Låt \(a\to0^+\)
+Enligt uppgiften går \(a\ln a\) mot 0. Även \(a\) går mot 0.
+$ \int_0^1\ln x\,dx=-1
+= \(-1\).
+## 3.276
+? För vilket \(x\) är integranden inte definierad? Finns det ett gränsvärde när den undre gränsen närmar sig det värdet?
+# Beräkna integralen från en undre gräns \(a\)
+Integranden är inte definierad för \(x=0\).
+$ \int_a^1x^{-2}\,dx=\left[-\frac1x\right]_a^1=\frac1a-1
+# Låt \(a\to0^+\)
+\(\frac1a\) växer obegränsat, så det finns inget gränsvärde.
+= Integralen är divergent.
+## 3.322
+? Vilken gräns kan man räkna med i stället för \(\infty\)? Vad händer när den gränsen växer?
+a)
+# Beräkna integralen till en övre gräns \(b\)
+$ \int_2^b\frac{1}{x^2}\,dx=\left[-\frac1x\right]_2^b=\frac12-\frac1b
+# Låt \(b\to\infty\)
+\(\frac1b\) går mot 0.
+= \(\frac12\).
+b)
+# Beräkna integralen till en övre gräns \(b\)
+$ \int_0^b4e^{-4x}\,dx=\left[-e^{-4x}\right]_0^b=1-e^{-4b}
+# Låt \(b\to\infty\)
+\(e^{-4b}\) går mot 0.
+= 1.
+c)
+# Beräkna integralen till en övre gräns \(b\)
+$ \int_1^bx^{-4}\,dx=\left[-\frac{1}{3x^3}\right]_1^b=\frac13-\frac{1}{3b^3}
+# Låt \(b\to\infty\)
+\(\frac{1}{3b^3}\) går mot 0.
+= \(\frac13\).
+d)
+# Beräkna integralen från en undre gräns \(a\)
+$ \int_a^0e^{2x}\,dx=\left[\frac{e^{2x}}{2}\right]_a^0=\frac12-\frac{e^{2a}}{2}
+# Låt \(a\to-\infty\)
+\(e^{2a}\) går mot 0.
+= \(\frac12\).

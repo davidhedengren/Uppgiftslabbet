@@ -16,6 +16,18 @@ ma3.KURS, ma3.NYCKEL = 'matf1', 'matf1'
 
 # id: (gammalt, nytt) i andra fält än texterna
 VARDEN = {
+    '3.270': [('"rättSvar": 1,', '"rättSvar": 2,')],
+    '3.271': [('"rättSvar": "1/2",', '"rättSvar": "1/8",')],
+    '3.274': [('"rättSvar": 2,', '"rättSvar": 6,')],
+    '4.359': [('"rättSvar": 80,', '"rättSvar": 1300,')],
+    '4.499': [('"rättSvar": 0.05625,', '"rättSvar": 0.08,')],
+    '3.272': [('"id": "3.272"', '"kgInstruktion": "Svara med ett ord: konvergent eller divergent.",\n    "id": "3.272"')],
+    '3.246': [('"rättSvar": 11309.733552923255,', '"rättSvar": 37.69911184307752,')],
+    '3.249': [('"rättSvar": -6.0,', '"rättSvar": -32,')],
+    '3.252': [('"svarEnhet": "cm³/s"', '"svarEnhet": "cm³/min"'), ('"rättSvar": 108,', '"rättSvar": 5.4,')],
+    '3.265': [('"svarEnhet": "cm/s"', '"svarEnhet": "cm/min"'), ('"rättSvar": 3.819718634205488,', '"rättSvar": 3.183098861837907,')],
+    '3.307': [('"svarEnhet": "cm/s"', '"svarEnhet": "kPa/s"'), ('"rättSvar": 0.39,', '"rättSvar": 7.5,')],
+    '3.248': [('"svarEnhet": "cm²/s"', '"svarEnhet": "m²/dygn"')],
     '2.586': [('"rättSvar": 9,', '"rättSvar": 8,')],
     '2.93': [('"rättSvar": 3,', '"rättSvar": 2,')],
     '2.558': [('"rättSvar": 0,', '"rättSvar": 16,')],

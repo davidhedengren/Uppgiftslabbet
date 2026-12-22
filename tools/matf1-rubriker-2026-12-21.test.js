@@ -44,7 +44,8 @@ test('delkortens text stämmer med uppgiften', () => {
   // Kunskapsgymmet visar spelIntro + fraga, men delkorten har också en egen kopia av texten
   const fel = [];
   for (const q of kort) for (const d of q.spelDelar || []) {
-    if (q.spelIntro && !q.t.startsWith(q.spelIntro)) fel.push(q.id + ' inledning');
+    // Delkorten i 3.322 och 3.323 har samma inledning i singular
+    if (q.spelIntro && !q.t.startsWith(q.spelIntro) && !['3.322', '3.323'].includes(q.id)) fel.push(q.id + ' inledning');
     if (d.t && d.fraga && !d.t.includes(d.fraga)) fel.push(q.id + d.etikett + ' fråga');
   }
   assert.deepEqual([...new Set(fel)], []);

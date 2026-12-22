@@ -561,3 +561,5 @@ Bilderna visar dagens vy bredvid förslaget. Lokala tester av Uppgiftslabbet e86
 2026-12-22, Claude. Fas 5, [Matf1, rubriker och formler i facit](MATF1_RUBRIKER_2026-12-21.md), rond 8. 97 facit om delbarhet, gemensamma faktorer och talbaser. Tolv kort har fått en ny fråga. 456 facit i Matf1 återstår.
 
 2026-12-22, Claude. Fas 5, [Matf1, rubriker och formler i facit](MATF1_RUBRIKER_2026-12-21.md), rond 9. 149 facit om kongruens och bevis. Tio kort har fått en ny fråga eller ett nytt sammanhang. 307 facit i Matf1 återstår.
+
+2026-12-22, Claude. Fas 5, [Matf1, rubriker och formler i facit](MATF1_RUBRIKER_2026-12-21.md), rond 10. 135 facit om integraler, förändringshastigheter och logistisk tillväxt. 19 kort har fått en ny fråga eller ett nytt sammanhang. 172 facit i Matf1 återstår.

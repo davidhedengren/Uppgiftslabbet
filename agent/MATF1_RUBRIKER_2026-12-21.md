@@ -30,6 +30,9 @@ Från början saknade 1 185 av 1 784 facit rubriker.
 | Induktionsbevis (`induktionsbevis`) | 25 | 2026-12-22 |
 | Indirekta bevis (`indirekta_bevis`) | 30 | 2026-12-22 |
 | Direkta bevis (`direkta_bevis`) | 23 | 2026-12-22 |
+| Generaliserade integraler (`generaliserade_integraler`) | 31 | 2026-12-22 |
+| Förändringshastigheter (`forandringshastigheter`) | 80 | 2026-12-22 |
+| Tillväxt med begränsning (`tillvaxt_begransning`) | 24 | 2026-12-22 |
 
 ### Rond 1, 2026-12-22
 
@@ -105,6 +108,16 @@ Från början saknade 1 185 av 1 784 facit rubriker.
 - 2.59 visar också varför \(\sqrt6\) är irrationellt.
 - Ledtråden till 2.77 gällde kontraposition, men uppgiften är ett motsägelsebevis. Den är omskriven.
 
+### Rond 10, 2026-12-22
+
+- Förändringshastigheter har samma gång överallt: skriv sambandet, derivera med avseende på tiden, sätt in värdena.
+- Derivatorna skrivs \(\frac{dA}{dt}\). Sekans är borttaget. Derivatan av \(\tan v\) skrivs \(\frac{1}{\cos^2v}\).
+- Tio dubbletter om förändringshastigheter har fått nya sammanhang, till exempel pizzadeg (3.246), isfläck (3.248), isbit (3.252), regntunna (3.265) och en gas under en kolv (3.307).
+- Generaliserade integraler räknas till en gräns \(b\) eller från en gräns \(a\), och sedan undersöks gränsvärdet. 3.88 och 3.270–3.274 har nya integraler.
+- Den logistiska lösningen skrivs på samma sätt i alla kort. 4.359 (abborrar), 4.496 (harar) och 4.499 (fågelkoloni) har fått sammanhang.
+- Ledtrådarna visade ofta hela den deriverade formeln. De är nu frågor.
+- `facit-enhet-2026-11-06` väntar sig nu cm² och cm³ i text i stället för i formel.
+
 ## Kvar att göra
 
-- 307 facit utan rubriker.
+- 172 facit utan rubriker.
