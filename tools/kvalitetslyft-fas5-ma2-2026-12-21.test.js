@@ -2266,3 +2266,17 @@ test('pythagoras (3.187–3.353): roten utskriven i rubriken och figurer där de
   for (const x of ['3.193', '3.199', '3.241', '3.242', '3.243', '3.302']) assert.match(id(x).s, /<svg/, x);
   assert.match(id('3.187').s, /Sätt in p och q/);
 });
+
+test('pythagoras (3.455–3.503): problemlösning i steg, utvikta ytor som figur och egna delfacit', () => {
+  const ids = ['3.455', '3.456', '3.457', '3.458', '3.459', '3.460', '3.461', '3.462', '3.463', '3.465', '3.503'];
+  for (const x of ids) {
+    const q = id(x);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      assert.match(d.s, /facit-steglista/, x);
+      assert.doesNotMatch(d.s, /\\Rightarrow|\\Longrightarrow|\\q?quad|aligned|[Aa]lltså|ungefär/, x);
+    }
+  }
+  for (const x of ['3.456', '3.503', '3.465']) assert.match(id(x).s, /<svg/, x);
+  assert.doesNotMatch(id('3.462').spelDelar[0].s, /15 cm|54/);
+  assert.match(id('3.465').s, /Svar:<\/strong> Nej, med räta hörn skulle diagonalen vara 100 cm\./);
+});

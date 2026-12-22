@@ -3412,4 +3412,18 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och `granska-svg` ger 0 ERROR och inga varningar i de nya figurerna.
 
-Nästa: `pythagoras` 3.455–3.503.
+Nästa: `pythagoras` 3.455–3.503, se nedan.
+
+## `pythagoras`, tredje delen: 3.455–3.503
+
+Den här delen omfattar 11 uppgifter på nivå 3–5 (`tools/bygg-fas5-ma2-pythagoras-c-2026-12-22.py`).
+
+- De långa ⇒-kedjorna har blivit stegfacit, och varje delkort har fått egna delfacit.
+- En senare del räknar själv om det den behöver: höjden i 3.459, \(x\) i 3.460 och \(a=4d\) i 3.462.
+- Myran (3.456) och spindeln (3.503) har fått en figur av de utvikta ytorna, med vägen som diagonal.
+- Ramen i 3.465 har fått en figur. Svarsraden i 3.465 stämmer nu med det rätta alternativet.
+- I 3.463 står ”cirka 2000 år” i stället för ”ungefär 2000 år”.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och `granska-svg` ger 0 ERROR och inga varningar i de nya figurerna.
+
+Nästa: `pythagoras` 3.624–3.634.
