@@ -1379,3 +1379,11 @@ test('fran_graf_till_formel (2.1049–2.1060): avläsning och regel i steg', () 
   }
   assert.match(id('2.1051').ledtrad, /x=r/);
 });
+
+test('fran_graf_till_formel (2.1422–2.1443): en räkning per rad och rubriker med innehåll', () => {
+  for (let n = 1422; n <= 1443; n++) {
+    const q = id('2.' + n);
+    assert.equal(q.omr, 'fran_graf_till_formel', q.id);
+    assert.doesNotMatch(q.s, /aligned|\\Rightarrow|>Kontroll<|>Läs av<|>Svaret</, q.id);
+  }
+});

@@ -2116,4 +2116,22 @@ Avläsningarna är kontrollerade i figurerna, och svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `fran_graf_till_formel` 2.1422–2.1453.
+Nästa: `fran_graf_till_formel` 2.1422–2.1453, se nedan.
+
+## `fran_graf_till_formel`, fjärde delen: 2.1422–2.1443
+
+Den här delen omfattar 22 kort från påfyllnaden 2026-12-08. Tretton av dem ändrades (`tools/bygg-fas5-ma2-fran-graf-till-formel-d-2026-12-22.py`).
+
+Vad som var fel:
+- Aligned-block med flera rader.
+- Rubrikerna ”Kontroll”, ”Läs av” och ”Svaret” utan innehåll.
+
+Vad som ändrades:
+- De tretton korten har nu en räkning per rad, och varje rubrik säger vad som görs i steget.
+- I 2.1442 utvecklas uttrycket med konjugatregeln.
+
+Orörda: övriga nio kort. Ledtrådarna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `fran_graf_till_formel` 2.1444–2.1453.
