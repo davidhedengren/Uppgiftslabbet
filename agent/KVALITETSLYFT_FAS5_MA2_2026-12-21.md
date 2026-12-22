@@ -3982,4 +3982,20 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
 
-Nästa: `linjar_regression` (63).
+Nästa: `linjar_regression` (63), se nedan.
+
+## `linjar_regression`, första delen: 4.15–4.182
+
+18 uppgifter (`tools/bygg-fas5-ma2-regression-a-2026-12-22.py`). Många facit var äldre, med steg utan rubriker och flera räkningar på samma rad, så de är omskrivna för hand.
+
+- Rubriken ”Välj Linjär och läs av …” visar nu GeoGebras modell, till exempel \(y=2{,}5x+4{,}7\), och ”x = 6” i en rubrik skrivs som matematik.
+- Ordet ”extrapolation” är borttaget ur 4.140 och 4.144, eftersom det inte används i kursen. Där står i stället ”långt utanför mätintervallet”.
+- 4.136: delfacit a) visar bara lutningen, så att svaret på b) inte avslöjas.
+- 4.145, 4.147 och 4.159 bedömer varje påstående i ett eget steg med en rubrik.
+- 4.137 visar ökningen med 1 på tre rader.
+
+Svaren är oförändrade. `ma2-geogebra-regression-2026-11-05` godtar nu också ”utanför mätintervallet” i 4.146 och går igenom.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn är oförändrad.
+
+Nästa: `linjar_regression` 4.198–4.2261.

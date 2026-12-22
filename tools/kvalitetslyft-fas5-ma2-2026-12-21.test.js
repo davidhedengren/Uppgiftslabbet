@@ -2830,3 +2830,17 @@ test('normalfördelning med digitala verktyg (4.529–4.2324): μ, σ och P(...)
   }
   assert.match(id('4.2322').s, /P\(50\\le X\\le60\)\\approx23\{,\}56/);
 });
+
+test('linjär regression (4.15–4.182): rubriker med modellen, en räkning per rad, inget ”extrapolation”', () => {
+  const ids = ['4.15', '4.24', '4.136', '4.137', '4.138', '4.139', '4.140', '4.141', '4.143', '4.144', '4.145', '4.146',
+    '4.147', '4.148', '4.158', '4.159', '4.160', '4.182'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, q.alternativ, (q.spelDelar || []).map(d => [d.s, d.ledtrad, d.alternativ])]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|aligned|gathered|alltså|[Uu]ngefär|dessutom|\bCa\b|[Ee]xtrapol/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /<li><p>/, x);
+  }
+  assert.match(id('4.138').s, /Välj Linjär och läs av modellen för tabellens värden: \\\(y=2\{,\}5x\+4\{,\}7\\\)/);
+  assert.doesNotMatch(id('4.136').spelDelar[0].s, /5\{,\}09/);
+});
