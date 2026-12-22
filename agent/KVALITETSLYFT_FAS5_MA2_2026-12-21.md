@@ -4042,4 +4042,20 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
 
-Nästa: `korrelation_koefficient` 4.376–4.383, de stora datamaterialen med figurer i facit.
+Nästa: `korrelation_koefficient` 4.376–4.383, se nedan.
+
+## `korrelation_koefficient`, tredje delen: 4.376–4.383
+
+8 uppgifter med 23 delkort (`tools/bygg-fas5-ma2-korrelation-c-2026-12-22.py`). Därmed är området klart med alla 55 uppgifter.
+
+- Facit var löpande text per del. Nu har varje del en steglista med rubriker, till exempel ”Klass A i GeoGebra: läs av \(r\)”, och det värde som GeoGebra visar på raden r. Alla värden är kontrollerade med Python.
+- Figurerna i facit är flyttade oförändrade in i rätt steg.
+- Delar med flerval i Kunskapsgymmet har en svarsrad som är det rätta alternativets text.
+- 4.381 prövar heltal i kalkylbladet i stället för en lista med glidare.
+- `ma2-geogebra-regression-2026-11-05` kontrollerar nu 4.383 b) i den nya formen.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `tabeller_diagram` (62).

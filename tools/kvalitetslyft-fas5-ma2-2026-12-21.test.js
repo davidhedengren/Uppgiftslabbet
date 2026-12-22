@@ -2900,3 +2900,22 @@ test('korrelationskoefficient (4.221–4.2290): rubriker om r, inga summatecken 
   assert.equal(id('4.289').geogebra, true);
   assert.match(id('4.292').s, /0\.1612/);
 });
+
+test('korrelationskoefficient (4.376–4.383): steglista per del, GeoGebras r och figurerna kvar', () => {
+  const ids = ['4.376', '4.377', '4.378', '4.379', '4.380', '4.381', '4.382', '4.383'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, (q.spelDelar || []).map(d => [d.s, d.ledtrad, d.alternativ])]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|aligned|gathered|alltså|[Uu]ngefär|dessutom|\bCa\b|\\\\sum|\\\\sqrt/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /<svg/, x);
+    for (const d of q.spelDelar || []) {
+      if (!d.alternativ) continue;
+      const ratt = d.alternativ.find(a => a.ratt).txt;
+      assert.ok(d.s.includes('<strong>Svar:</strong> ' + ratt), x + d.etikett);
+    }
+  }
+  assert.match(id('4.376').spelDelar[2].s, /−0\.2514/);
+  assert.match(id('4.379').spelDelar[1].s, /−0\.6411/);
+});

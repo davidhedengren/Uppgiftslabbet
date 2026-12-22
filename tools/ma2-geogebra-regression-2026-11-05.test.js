@@ -48,7 +48,7 @@ test('Ekvationerna och r i facit stämmer med en egen minsta kvadrat-beräkning 
 });
 
 test('Delarna som inte använder regressionen är orörda', () => {
-  assert.match(del('4.383', 'b').s, /16\{,\}0\/8=2\{,\}0/);
+  assert.match(del('4.383', 'b').s, /\\frac\{16\{,\}0\}\{8\}=2\{,\}0/); // b) i steglista sedan fas 5 (2026-12-22)
   assert.match(q('4.141').s, /En enstaka mätpunkt som avviker mycket/);
   assert.match(q('4.146').s, /utanför (?:data|mät)intervallet/); // c) omskriven i fas 5 (2026-12-22)
   assert.doesNotMatch(q('4.146').s, /<strong>GeoGebra:<\/strong> Lägg x- och y-värden/);
