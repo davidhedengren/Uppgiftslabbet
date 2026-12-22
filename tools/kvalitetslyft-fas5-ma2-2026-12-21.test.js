@@ -2686,3 +2686,17 @@ test('kvartiler och percentiler (4.02–4.363): beteckningar i rubrikerna och ci
   assert.match(ratt, /^Cirka/);
   assert.ok(id('4.78').s.replace(/\u00a0/g, ' ').includes(ratt.replace(/\u00a0/g, ' ')));
 });
+
+test('kvartiler och percentiler (4.512–4.2165): beteckningar i rubrikerna och cirka i facit', () => {
+  const ids = ['4.512', '4.513', '4.514', '4.515', '4.516', '4.517', '4.518', '4.519', '4.520', '4.521', '4.2023', '4.2024',
+    '4.2025', '4.2026', '4.2027', '4.2028', '4.2029', '4.2030', '4.2031', '4.2074', '4.2075', '4.2076', '4.2077', '4.2078',
+    '4.2079', '4.2156', '4.2157', '4.2158', '4.2159', '4.2165'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, q.alternativ]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|aligned|alltså|[Uu]ngefär|dessutom/, x);
+    if (x !== '4.521') assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /facit-rubrik">[^<]*\b[QP]\d/, x);
+  }
+  assert.match(id('4.2079').ledtrad, /\\\(x\\\)/);
+});

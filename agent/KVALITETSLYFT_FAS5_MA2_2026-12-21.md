@@ -3835,4 +3835,19 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
 
-Nästa: `kvartiler_percentiler` 4.512–4.2165.
+Nästa: `kvartiler_percentiler` 4.512–4.2165, se nedan.
+
+## `kvartiler_percentiler`, andra delen: 4.512–4.2165
+
+30 uppgifter (`tools/bygg-fas5-ma2-kvartiler-b-2026-12-22.py`). Därmed är området klart med alla 64 uppgifter.
+
+- Samma arbetssätt som i första delen. Rubrikerna har \(Q_1\), \(Q_3\), \(Q_3-Q_1\) och \(P_{90}\), och facit skriver ”cirka”.
+- En räkning per rad i 4.2024, 4.2156 och 4.2165. I 4.2156 står uträkningarna i matematikläge.
+- Allmänna rubriker som ”Bestäm gränsen” och ”Kontroll” har fått innehåll (4.2157, 4.2165).
+- 4.521 (största värdet läses vid morrhårets ände) har inget samband att visa i rubriken.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `ladagram` (74).
