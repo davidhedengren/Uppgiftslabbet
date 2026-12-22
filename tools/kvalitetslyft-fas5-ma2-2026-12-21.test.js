@@ -1913,3 +1913,15 @@ test('exponentialekvationer (2.699–2.715, 6.05, 2.1238–2.1249) och hela omr�
     assert.doesNotMatch(s, /\\Rightarrow|\\Leftrightarrow|\\iff|aligned|gathered|\\q?quad|[Aa]lltså|[Uu]ngefär|[Dd]essutom|facit-rubrik">(Kontroll|Svar|Slutsats)</, q.id);
   }
 });
+
+test('regressionsanalys_olika_modeller (2.17–2.119): stegfacit för resonemangen, inget ord extrapolation', () => {
+  for (const x of ['2.17', '2.28', '2.37', '2.39', '2.58', '2.69', '2.72', '2.79', '2.92', '2.100', '2.112', '2.119']) {
+    const q = id(x);
+    assert.equal(q.omr, 'regressionsanalys_olika_modeller', x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    const text = JSON.stringify([q.t, q.s, q.ledtrad, q.kgInstruktion, q.alternativ, q.spelDelar]);
+    assert.doesNotMatch(text, /[Ee]xtrapol|[Ii]nterpol|[Aa]lltså|[Uu]ngefär|[Dd]essutom|\\Rightarrow|\\q?quad/, x);
+  }
+  for (const x of ['2.39', '2.100']) assert.match(id(x).s, /max-width:380px/, x);
+});

@@ -2957,4 +2957,28 @@ Området `exponentialekvationer` är klart: 67 uppgifter, varav 63 omskrivna. Et
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `regressionsanalys_olika_modeller`.
+Nästa: `regressionsanalys_olika_modeller`, se nedan.
+
+## `regressionsanalys_olika_modeller`, första delen: 2.17–2.119
+
+Området har 87 uppgifter, varav 22 redan var i ordning. Den första delen omfattar 12 uppgifter, mest resonemang (`tools/bygg-fas5-ma2-regression-modeller-a-2026-12-22.py`).
+
+Före ändringen:
+- Facit var stycken utan rubriker, och svarsraden svarade ofta inte på frågan.
+- Ordet extrapolation stod i ledtrådarna till 2.17 och 2.119 och i facit till 2.72.
+
+Ändringar:
+- Varje rubrik är nu en tanke i resonemanget, och svarsraden svarar på frågan.
+- Ordet extrapolation är ersatt med ”långt utanför mätintervallet”.
+- 2.39 och 2.100 jämför modellerna i en lodrät tabell.
+- 2.92 har delat facit.
+- I 2.28 står ”nästan lika väl” i stället för ”ungefär lika väl”.
+
+Regressionerna är kontrollräknade:
+- 2.79: \(20{,}0\cdot1{,}20^t\)
+- 2.92: \(50\cdot1{,}5^x\)
+- 2.100: \(4{,}07x-1{,}49\) och \(2{,}71\cdot1{,}50^x\)
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `regressionsanalys_olika_modeller` 2.240–2.374.
