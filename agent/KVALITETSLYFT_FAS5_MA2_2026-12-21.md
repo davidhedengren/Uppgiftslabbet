@@ -3238,4 +3238,20 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och `granska-svg` ger 0 ERROR och inga varningar för de nya figurerna.
 
-Nästa: `yttervinkelsatsen` 3.181–3.392.
+Nästa: `yttervinkelsatsen` 3.181–3.392, se nedan.
+
+## `yttervinkelsatsen`, andra delen: 3.181–3.355
+
+Den här delen omfattar 17 uppgifter (`tools/bygg-fas5-ma2-yttervinkelsatsen-b-2026-12-22.py`).
+
+- Satsen står i rubriken med uppgiftens vinklar, till exempel ”Yttervinkelsatsen: \(x=\angle D+\angle E\)”.
+- gathered, aligned, ⇒ och \qquad är borta, och varje räkning står på en egen rad. ”Kontrollera” heter nu ”Pröva …”.
+- 3.182 löses som förut med pq-formeln. Raderna är delade, och roten \(x=-5\) förkastas med \(2\cdot(-5)+10=0\).
+- 3.276 visar varför satsen gäller: två summor som båda är \(180^\circ\).
+- Sju uppgifter utan figur får `fig_yttervinkel` i facit.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `yttervinkelsatsen` 3.383–3.562.

@@ -2120,3 +2120,17 @@ test('yttervinkelsatsen (3.02–3.173): satsen i rubriken, figur i facit och ytt
   assert.match(id('3.02').s, /3\\cdot23\^\\circ=69\^\\circ/);
   assert.match(id('3.68').s, /Sidovinklar: \\\(v=180\^\\circ-72\^\\circ\\\)/);
 });
+
+test('yttervinkelsatsen (3.181–3.355): satsen med uppgiftens vinklar i rubriken, en räkning per rad', () => {
+  const ids = ['3.181', '3.182', '3.197', '3.198', '3.270', '3.271', '3.272', '3.273', '3.274', '3.275', '3.276', '3.292', '3.306',
+    '3.322', '3.330', '3.346', '3.355'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /aligned|gathered|\\Rightarrow|\\q?quad|[Aa]lltså|facit-rubrik">Kontroll/, x);
+    for (const d of q.spelDelar || []) assert.doesNotMatch(d.s, /\\Rightarrow|\\q?quad/, `${x} ${d.etikett}`);
+  }
+  for (const x of ['3.270', '3.272', '3.273', '3.276', '3.292', '3.346', '3.355']) assert.match(id(x).s, /<svg/, x);
+  assert.match(id('3.182').s, /x_1=8\\text\{ eller \}x_2=-5/);
+});
