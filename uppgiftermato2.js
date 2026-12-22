@@ -28214,7 +28214,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "t": "<p>Derivera.</p><p>a) \\(f(x)=\\cos(5x-2)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(g(x)=(2x^2+1)^4\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(h(x)=x^3\\ln x\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[f'(x)=\\boxed{-5\\sin(5x-2)}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=-5\\sin(5x-2)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kedjeregeln:</p></li><li><p>\\[g'(x)=4(2x^2+1)^3\\cdot4x=\\boxed{16x(2x^2+1)^3}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(g'(x)=16x(2x^2+1)^3\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Produktregeln:</p></li><li><p>\\[h'(x)=3x^2\\ln x+x^3\\frac{1}{x}=\\boxed{x^2(3\\ln x+1)}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h'(x)=x^2(3\\ln x+1)\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(\\cos u\\right)'=-\\sin u\\cdot u'\\)</p><div class=\"facit-matte\">\\[f'(x)=-\\sin(5x-2)\\cdot5=-5\\sin(5x-2)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=-5\\sin(5x-2)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(u^n\\right)'=nu^{n-1}\\cdot u'\\)</p><div class=\"facit-matte\">\\[g'(x)=4(2x^2+1)^3\\cdot4x=16x(2x^2+1)^3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(g'(x)=16x(2x^2+1)^3\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[h'(x)=3x^2\\cdot\\ln x+x^3\\cdot\\frac1x\\]</div><div class=\"facit-matte\">\\[h'(x)=x^2(3\\ln x+1)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h'(x)=x^2(3\\ln x+1)\\).</p></div></div></div>",
     "familj": "Derivering med produktregeln",
     "formaga": [
       "procedur"
@@ -28251,7 +28251,7 @@ window.BANKMATO2 = [
       {
         "etikett": "a",
         "fraga": "<p>\\(f(x)=\\cos(5x-2)\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[f'(x)=\\boxed{-5\\sin(5x-2)}\\].</div></li></ol></div></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=-5\\sin(5x-2)\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(\\cos u\\right)'=-\\sin u\\cdot u'\\)</p><div class=\"facit-matte\">\\[f'(x)=-\\sin(5x-2)\\cdot5=-5\\sin(5x-2)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=-5\\sin(5x-2)\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -28260,7 +28260,7 @@ window.BANKMATO2 = [
       {
         "etikett": "b",
         "fraga": "<p>\\(g(x)=(2x^2+1)^4\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kedjeregeln:\n\\[g'(x)=4(2x^2+1)^3\\cdot4x=\\boxed{16x(2x^2+1)^3}.\\]</p></li></ol></div></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(g'(x)=16x(2x^2+1)^3\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(u^n\\right)'=nu^{n-1}\\cdot u'\\)</p><div class=\"facit-matte\">\\[g'(x)=4(2x^2+1)^3\\cdot4x=16x(2x^2+1)^3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(g'(x)=16x(2x^2+1)^3\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -28269,7 +28269,7 @@ window.BANKMATO2 = [
       {
         "etikett": "c",
         "fraga": "<p>\\(h(x)=x^3\\ln x\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Produktregeln:\n\\[h'(x)=3x^2\\ln x+x^3\\frac1x=\\boxed{x^2(3\\ln x+1)}.\\]</p></li></ol></div></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(h'(x)=x^2(3\\ln x+1)\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[h'(x)=3x^2\\cdot\\ln x+x^3\\cdot\\frac1x\\]</div><div class=\"facit-matte\">\\[h'(x)=x^2(3\\ln x+1)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h'(x)=x^2(3\\ln x+1)\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -28277,7 +28277,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "produktregeln__derivering_med_produktregeln",
-    "ledtrad": "<p>a) och b) kräver kedjeregeln och c) produktregeln.</p>",
+    "ledtrad": "<p>Vilka av funktionerna är sammansatta och vilken är en produkt?</p>",
     "spelIntro": "<p>Derivera.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -28297,7 +28297,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=x^2\\sin(3x)\\).</p><p>a) Bestäm \\(f'(x)\\).<br>b) Bestäm \\(f'(\\pi/3)\\) exakt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Produktregeln och kedjeregeln:</p></li><li><p>\\[f'(x)=2x\\sin(3x)+3x^2\\cos(3x).\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=2x\\sin 3x+3x^2\\cos 3x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\sin\\pi=0\\) och \\(\\cos\\pi=-1\\), så</p></li><li><p>\\[f'(\\pi/3)=\\boxed{-\\pi^2/3}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'\\left(\\frac\\pi3\\right)=-\\frac{\\pi^2}{3}\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[u=x^2\\qquad u'=2x\\]</div><div class=\"facit-matte\">\\[v=\\sin(3x)\\qquad v'=3\\cos(3x)\\]</div><div class=\"facit-matte\">\\[f'(x)=2x\\sin(3x)+3x^2\\cos(3x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=2x\\sin 3x+3x^2\\cos 3x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=\\frac\\pi3\\) i \\(f'(x)=2x\\sin(3x)+3x^2\\cos(3x)\\)</p><div class=\"facit-matte\">\\[f'\\left(\\frac\\pi3\\right)=\\frac{2\\pi}{3}\\cdot\\sin\\pi+3\\cdot\\frac{\\pi^2}{9}\\cdot\\cos\\pi\\]</div></li><li><p class=\"facit-rubrik\">Använd att \\(\\sin\\pi=0\\) och \\(\\cos\\pi=-1\\)</p><div class=\"facit-matte\">\\[f'\\left(\\frac\\pi3\\right)=-\\frac{\\pi^2}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'\\left(\\frac\\pi3\\right)=-\\frac{\\pi^2}{3}\\).</p></div></div></div>",
     "familj": "Derivering med produktregeln",
     "formaga": [
       "procedur"
@@ -28316,7 +28316,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "produktregeln__derivering_med_produktregeln",
-    "ledtrad": "<p>I a) behövs både produktregeln och kedjeregeln. I b) blir argumentet \\(3\\cdot\\pi/3=\\pi\\).</p>",
+    "ledtrad": "<p>Funktionen är en produkt där den ena faktorn är sammansatt. Vad blir \\(3x\\) när \\(x=\\frac\\pi3\\)?</p>",
     "svarFormat": [
       "uttryck",
       "uttryck"
@@ -28332,7 +28332,7 @@ window.BANKMATO2 = [
       {
         "etikett": "derivata",
         "fraga": "<p>Bestäm \\(f'(x)\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Produktregeln och kedjeregeln ger</p></li><li><p>\\[f'(x)=2x\\sin(3x)+3x^2\\cos(3x).\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=2x\\sin 3x+3x^2\\cos 3x\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[u=x^2\\qquad u'=2x\\]</div><div class=\"facit-matte\">\\[v=\\sin(3x)\\qquad v'=3\\cos(3x)\\]</div><div class=\"facit-matte\">\\[f'(x)=2x\\sin(3x)+3x^2\\cos(3x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=2x\\sin 3x+3x^2\\cos 3x\\).</p></div>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3,
@@ -28341,7 +28341,7 @@ window.BANKMATO2 = [
       {
         "etikett": "värde",
         "fraga": "<p>För denna del gäller \\(f'(x)=2x\\sin(3x)+3x^2\\cos(3x)\\). Bestäm \\(f'(\\pi/3)\\) exakt.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Sätt</p><div class=\"facit-matte\">\\[x=\\pi/3\\].</div></div></li><li><p>Då är \\(\\sin\\pi=0\\) och \\(\\cos\\pi=-1\\):</p></li><li><p>\\[f'(\\pi/3)=3(\\pi/3)^2(-1)=\\boxed{-\\pi^2/3}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'\\left(\\frac\\pi3\\right)=-\\frac{\\pi^2}{3}\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=\\frac\\pi3\\) i \\(f'(x)=2x\\sin(3x)+3x^2\\cos(3x)\\)</p><div class=\"facit-matte\">\\[f'\\left(\\frac\\pi3\\right)=\\frac{2\\pi}{3}\\cdot\\sin\\pi+3\\cdot\\frac{\\pi^2}{9}\\cdot\\cos\\pi\\]</div></li><li><p class=\"facit-rubrik\">Använd att \\(\\sin\\pi=0\\) och \\(\\cos\\pi=-1\\)</p><div class=\"facit-matte\">\\[f'\\left(\\frac\\pi3\\right)=-\\frac{\\pi^2}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'\\left(\\frac\\pi3\\right)=-\\frac{\\pi^2}{3}\\).</p></div>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3,
@@ -28398,8 +28398,8 @@ window.BANKMATO2 = [
     "poang": "3/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Derivera.</p><p>a) \\(f(x)=x\\cos x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(g(x)=x^3\\ln x\\)<br>för \\(x&gt;0\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(h(x)=(2x-1)e^{2x}\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Metod:</strong> Använd produktregeln</p><div class=\"facit-matte\">\\[(uv)'=u'v+uv'\\].</div></div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\boxed{\\cos x-x\\sin x}\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=\\cos x-x\\sin x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\boxed{3x^2\\ln x+x^2=x^2(3\\ln x+1)}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(g'(x)=x^2(3\\ln x+1)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\boxed{2e^{2x}+2(2x-1)e^{2x}=4xe^{2x}}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h'(x)=4xe^{2x}\\).</p></div></div></div>",
+    "t": "<p>Derivera.</p><p>a) \\(f(x)=x\\cos x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(g(x)=x^4\\ln x\\)<br>för \\(x&gt;0\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(h(x)=(2x-1)e^{2x}\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[f'(x)=1\\cdot\\cos x+x\\cdot(-\\sin x)\\]</div><div class=\"facit-matte\">\\[f'(x)=\\cos x-x\\sin x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=\\cos x-x\\sin x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[g'(x)=4x^3\\cdot\\ln x+x^4\\cdot\\frac1x\\]</div><div class=\"facit-matte\">\\[g'(x)=x^3(4\\ln x+1)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(g'(x)=x^3(4\\ln x+1)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[h'(x)=2\\cdot e^{2x}+(2x-1)\\cdot2e^{2x}\\]</div><div class=\"facit-matte\">\\[h'(x)=(2+4x-2)e^{2x}=4xe^{2x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h'(x)=4xe^{2x}\\).</p></div></div></div>",
     "familj": "Derivering med produktregeln",
     "formaga": [
       "procedur"
@@ -28407,7 +28407,7 @@ window.BANKMATO2 = [
     "svarstyp": "flera_delar",
     "rättSvar": [
       "\\cos x-x\\sin x",
-      "3x^2\\ln x+x^2=x^2(3\\ln x+1)",
+      "4x^3\\ln x+x^3=x^3(4\\ln x+1)",
       "2e^{2x}+2(2x-1)e^{2x}=4xe^{2x}"
     ],
     "tolerans": [
@@ -28436,7 +28436,7 @@ window.BANKMATO2 = [
       {
         "etikett": "a",
         "fraga": "<p>\\(f(x)=x\\cos x\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Metod: Använd produktregeln</p><div class=\"facit-matte\">\\[(uv)'=u'v+uv'\\].</div></div></li></ol><div class=\"spel-en-del\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\boxed{\\cos x-x\\sin x}\\)</p></li></ol></div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=\\cos x-x\\sin x\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[f'(x)=1\\cdot\\cos x+x\\cdot(-\\sin x)\\]</div><div class=\"facit-matte\">\\[f'(x)=\\cos x-x\\sin x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=\\cos x-x\\sin x\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -28444,8 +28444,8 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "b",
-        "fraga": "<p>\\(g(x)=x^3\\ln x\\)<br>för \\(x&gt;0\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Metod: Använd produktregeln</p><div class=\"facit-matte\">\\[(uv)'=u'v+uv'\\].</div></div></li></ol><div class=\"spel-en-del\"><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\boxed{3x^2\\ln x+x^2=x^2(3\\ln x+1)}\\]</div></li></ol></div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(g'(x)=x^2(3\\ln x+1)\\).</p></div>",
+        "fraga": "<p>\\(g(x)=x^4\\ln x\\)<br>för \\(x&gt;0\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[g'(x)=4x^3\\cdot\\ln x+x^4\\cdot\\frac1x\\]</div><div class=\"facit-matte\">\\[g'(x)=x^3(4\\ln x+1)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(g'(x)=x^3(4\\ln x+1)\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -28454,7 +28454,7 @@ window.BANKMATO2 = [
       {
         "etikett": "c",
         "fraga": "<p>\\(h(x)=(2x-1)e^{2x}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Metod: Använd produktregeln</p><div class=\"facit-matte\">\\[(uv)'=u'v+uv'\\].</div></div></li></ol><div class=\"spel-en-del\"><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\boxed{2e^{2x}+2(2x-1)e^{2x}=4xe^{2x}}\\]</div></li></ol></div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(h'(x)=4xe^{2x}\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[h'(x)=2\\cdot e^{2x}+(2x-1)\\cdot2e^{2x}\\]</div><div class=\"facit-matte\">\\[h'(x)=(2+4x-2)e^{2x}=4xe^{2x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h'(x)=4xe^{2x}\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -28462,7 +28462,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "produktregeln__derivering_med_produktregeln",
-    "ledtrad": "<p>Produktregeln: \\((uv)'=u'v+uv'\\). Välj u och v och derivera dem var för sig.</p>",
+    "ledtrad": "<p>Vilka är de två faktorerna i varje funktion? Derivera dem var för sig.</p>",
     "spelIntro": "<p>Derivera.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -28512,7 +28512,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "t": "<p>För två deriverbara funktioner gäller</p><p>\\[u(2)=3,\\quad u'(2)=4,\\quad v(2)=5,\\quad v'(2)=-1.\\]</p><p>a) Bestäm \\((uv)'(2)\\).<br>b) Bestäm \\((u/v)'(2)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Produktregeln ger \\[(uv)'(2)=u'(2)v(2)+u(2)v'(2)=4\\cdot5+3(-1)=\\boxed{17}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((uv)'(2)=17\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kvotregeln ger \\[(u/v)'(2)=\\frac{4\\cdot5-3(-1)}{5^2}=\\boxed{\\frac{23}{25}}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\left(\\frac uv\\right)'(2)=\\frac{23}{25}\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[(uv)'(2)=u'(2)\\cdot v(2)+u(2)\\cdot v'(2)\\]</div><div class=\"facit-matte\">\\[(uv)'(2)=4\\cdot5+3\\cdot(-1)=17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((uv)'(2)=17\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvotregeln: \\(\\left(\\frac uv\\right)'=\\frac{u'v-uv'}{v^2}\\)</p><div class=\"facit-matte\">\\[\\left(\\frac uv\\right)'(2)=\\frac{u'(2)\\cdot v(2)-u(2)\\cdot v'(2)}{(v(2))^2}\\]</div><div class=\"facit-matte\">\\[\\left(\\frac uv\\right)'(2)=\\frac{4\\cdot5-3\\cdot(-1)}{5^2}=\\frac{23}{25}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\left(\\frac uv\\right)'(2)=\\frac{23}{25}\\).</p></div></div></div>",
     "familj": "Derivering med produktregeln",
     "formaga": [
       "begrepp",
@@ -28536,7 +28536,7 @@ window.BANKMATO2 = [
       "uttryck"
     ],
     "familjNyckel": "produktregeln__derivering_med_produktregeln",
-    "ledtrad": "<p>Skriv först respektive deriveringsregel med \\(u\\) och \\(v\\), och sätt sedan in tabellvärdena.</p>",
+    "ledtrad": "<p>Skriv först upp deriveringsregeln med \\(u\\) och \\(v\\). Sätt sedan in de givna värdena.</p>",
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "a",
@@ -28548,7 +28548,7 @@ window.BANKMATO2 = [
       {
         "etikett": "a",
         "fraga": "<p>Bestäm \\((uv)'(2)\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Produktregeln ger</p></li><li><p>\\[(uv)'(2)=u'(2)v(2)+u(2)v'(2)=4\\cdot5+3(-1)=17.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[(uv)'(2)=u'(2)\\cdot v(2)+u(2)\\cdot v'(2)\\]</div><div class=\"facit-matte\">\\[(uv)'(2)=4\\cdot5+3\\cdot(-1)=17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((uv)'(2)=17\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -28557,7 +28557,7 @@ window.BANKMATO2 = [
       {
         "etikett": "b",
         "fraga": "<p>Bestäm \\((u/v)'(2)\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kvotregeln ger</p></li><li><p>\\[(u/v)'(2)=\\frac{u'(2)v(2)-u(2)v'(2)}{v(2)^2}=\\frac{4\\cdot5-3(-1)}{25}=\\frac{23}{25}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(23/25\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvotregeln: \\(\\left(\\frac uv\\right)'=\\frac{u'v-uv'}{v^2}\\)</p><div class=\"facit-matte\">\\[\\left(\\frac uv\\right)'(2)=\\frac{u'(2)\\cdot v(2)-u(2)\\cdot v'(2)}{(v(2))^2}\\]</div><div class=\"facit-matte\">\\[\\left(\\frac uv\\right)'(2)=\\frac{4\\cdot5-3\\cdot(-1)}{5^2}=\\frac{23}{25}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\left(\\frac uv\\right)'(2)=\\frac{23}{25}\\).</p></div>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3,
@@ -28582,7 +28582,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=(x-1)e^{-x}\\).</p><p>Bestäm det \\(x\\)-värde där grafen har en horisontell tangent.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Produktregeln ger</p></li><li><p>\\[f'(x)=e^{-x}-(x-1)e^{-x}=e^{-x}(2-x).\\]</p></li><li><p>Eftersom \\(e^{-x}&gt;0\\) fås \\(f'(x)=0\\) när \\(2-x=0\\).</p></li><li><div class=\"facit-berakning\"><p>Alltså</p><div class=\"facit-matte\">\\[\\boxed{x=2}\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[f'(x)=1\\cdot e^{-x}+(x-1)\\cdot(-e^{-x})\\]</div><div class=\"facit-matte\">\\[f'(x)=(2-x)e^{-x}\\]</div></li><li><p class=\"facit-rubrik\">En horisontell tangent har lutningen 0</p><p>Eftersom \\(e^{-x}\\gt0\\) är derivatan 0 bara när \\(2-x=0\\).</p><div class=\"facit-matte\">\\[x=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\).</p></div>",
     "familj": "Derivering med produktregeln",
     "formaga": [
       "procedur",
@@ -28594,7 +28594,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "produktregeln__derivering_med_produktregeln",
-    "ledtrad": "<p>Horisontell tangent betyder \\(f'(x)=0\\).</p>",
+    "ledtrad": "<p>Vilken lutning har en horisontell tangent? Bryt ut \\(e^{-x}\\) när du har deriverat.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -28612,19 +28612,19 @@ window.BANKMATO2 = [
     "poang": "0/2/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Bestäm tangentens ekvation till kurvan</p><p>\\[y=x^2e^{-x}\\]</p><p>i den punkt där \\(x=2\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Metod:</strong> Bestäm de två faktorerna och använd produktregeln</p><div class=\"facit-matte\">\\[(uv)' = u'v+uv'\\].</div></div></li><li><p>Förenkla därefter.</p></li><li><p>\\[f'(x)=2xe^{-x}-x^2e^{-x}=e^{-x}(2x-x^2).\\]</p></li><li><p>\\(f'(2)=0\\) och \\(f(2)=4e^{-2}\\).</p></li><li><p>Tangenten är därför horisontell:</p></li><li><p>\\[\\boxed{y=\\frac4{e^2}}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=\\frac{4}{e^2}\\).</p></div>",
+    "t": "<p>Bestäm tangentens ekvation till kurvan</p><p>\\[y=(x-2)e^x\\]</p><p>i den punkt där \\(x=1\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm tangentpunktens \\(y\\)-koordinat</p><div class=\"facit-matte\">\\[y(1)=(1-2)\\cdot e^1=-e\\]</div></li><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[y'=1\\cdot e^x+(x-2)\\cdot e^x=(x-1)e^x\\]</div></li><li><p class=\"facit-rubrik\">Bestäm lutningen för \\(x=1\\)</p><div class=\"facit-matte\">\\[y'(1)=(1-1)e^1=0\\]</div></li><li><p class=\"facit-rubrik\">En tangent med lutningen 0 är horisontell</p><div class=\"facit-matte\">\\[y=-e\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-e\\).</p></div>",
     "familj": "Derivering med produktregeln",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "ekvation",
-    "rättSvar": "y=(4)/(e^2)",
+    "rättSvar": "y=-e",
     "tolerans": null,
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "produktregeln__derivering_med_produktregeln",
-    "ledtrad": "<p>Produktregeln: \\((uv)'=u'v+uv'\\). Välj u och v och derivera dem var för sig. Tangenten är \\(y-y_1=k(x-x_1)\\).</p>",
+    "ledtrad": "<p>Tangenten bestäms av en punkt och en lutning. Vilken regel behövs för att derivera funktionen?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -28706,7 +28706,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "t": "<p>Derivera.</p><p>a) \\(f(x)=\\sin^3x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(g(x)=xe^{3x}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(h(x)=\\ln(x^2+4)\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Se \\(\\sin^3x\\) som \\((\\sin x)^3\\):</p></li><li><p>\\[f'(x)=\\boxed{3\\sin^2x\\cos x}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=3\\sin^2x\\cos x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Produktregeln:</p></li><li><p>\\[g'(x)=e^{3x}+3xe^{3x}=\\boxed{e^{3x}(1+3x)}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(g'(x)=e^{3x}(1+3x)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kedjeregeln:</p></li><li><p>\\[h'(x)=\\boxed{\\frac{2x}{x^2+4}}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h'(x)=\\frac{2x}{x^2+4}\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(u^n\\right)'=nu^{n-1}\\cdot u'\\)</p><div class=\"facit-matte\">\\[f(x)=(\\sin x)^3\\]</div><div class=\"facit-matte\">\\[f'(x)=3(\\sin x)^2\\cdot\\cos x=3\\sin^2x\\cos x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=3\\sin^2x\\cos x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[g'(x)=1\\cdot e^{3x}+x\\cdot3e^{3x}\\]</div><div class=\"facit-matte\">\\[g'(x)=e^{3x}(1+3x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(g'(x)=e^{3x}(1+3x)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(\\ln u\\right)'=\\frac{u'}{u}\\)</p><div class=\"facit-matte\">\\[h'(x)=\\frac{2x}{x^2+4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h'(x)=\\frac{2x}{x^2+4}\\).</p></div></div></div>",
     "familj": "Derivering med produktregeln",
     "formaga": [
       "procedur"
@@ -28743,7 +28743,7 @@ window.BANKMATO2 = [
       {
         "etikett": "a",
         "fraga": "<p>\\(f(x)=\\sin^3x\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Se \\(\\sin^3x\\) som \\((\\sin x)^3\\):\n\\[f'(x)=\\boxed{3\\sin^2x\\cos x}.\\]</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p>I svarsrutan kan detta skrivas som <strong>3*sin(x)^2*cos(x)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=3\\sin^2x\\cos x\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(u^n\\right)'=nu^{n-1}\\cdot u'\\)</p><div class=\"facit-matte\">\\[f(x)=(\\sin x)^3\\]</div><div class=\"facit-matte\">\\[f'(x)=3(\\sin x)^2\\cdot\\cos x=3\\sin^2x\\cos x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=3\\sin^2x\\cos x\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -28752,7 +28752,7 @@ window.BANKMATO2 = [
       {
         "etikett": "b",
         "fraga": "<p>\\(g(x)=xe^{3x}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Produktregeln:\n\\[g'(x)=e^{3x}+3xe^{3x}=\\boxed{e^{3x}(1+3x)}.\\]</p></li></ol></div></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(g'(x)=e^{3x}(1+3x)\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[g'(x)=1\\cdot e^{3x}+x\\cdot3e^{3x}\\]</div><div class=\"facit-matte\">\\[g'(x)=e^{3x}(1+3x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(g'(x)=e^{3x}(1+3x)\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -28761,7 +28761,7 @@ window.BANKMATO2 = [
       {
         "etikett": "c",
         "fraga": "<p>\\(h(x)=\\ln(x^2+4)\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kedjeregeln:\n\\[h'(x)=\\boxed{\\frac{2x}{x^2+4}}.\\]</p></li></ol></div></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(h'(x)=\\frac{2x}{x^2+4}\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(\\ln u\\right)'=\\frac{u'}{u}\\)</p><div class=\"facit-matte\">\\[h'(x)=\\frac{2x}{x^2+4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h'(x)=\\frac{2x}{x^2+4}\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -28769,7 +28769,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "produktregeln__derivering_med_produktregeln",
-    "ledtrad": "<p>a) är \\((\\sin x)^3\\) och kräver kedjeregeln. b) är en produkt. c) är \\(\\ln\\) av en inre funktion.</p>",
+    "ledtrad": "<p>Vilka av funktionerna är sammansatta och vilken är en produkt? Skriv \\(\\sin^3x\\) som \\((\\sin x)^3\\).</p>",
     "spelIntro": "<p>Derivera.</p><p><small>I svarsrutan kan du använda vanlig tangentbordsnotation, till exempel <strong>sin(x)</strong>, <strong>cos(x)</strong>, <strong>^</strong> för potens och <strong>*</strong> för multiplikation.</small></p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -28819,7 +28819,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "t": "<p>En funktion \\(f\\) har derivatan</p><p>\\[f'(x)=2x\\sin x+x^2\\cos x.\\]</p><p>Bestäm en möjlig funktion \\(f(x)\\) utan att integrera.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Uttrycket har formen från produktregeln:</p><div class=\"facit-matte\">\\[(x^2\\sin x)'=2x\\sin x+x^2\\cos x\\].</div></div></li><li><p>Alltså är en möjlig funktion</p></li><li><p>\\[\\boxed{f(x)=x^2\\sin x}.\\]</p></li><li><p>En godtycklig konstant kan läggas till om man vill beskriva alla funktioner med denna derivata.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Till exempel \\(f(x)=x^2\\sin x\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[u'v+uv'=2x\\cdot\\sin x+x^2\\cdot\\cos x\\]</div></li><li><p class=\"facit-rubrik\">Bestäm \\(u\\) och \\(v\\)</p><div class=\"facit-matte\">\\[u=x^2\\qquad u'=2x\\]</div><div class=\"facit-matte\">\\[v=\\sin x\\qquad v'=\\cos x\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att derivera</p><div class=\"facit-matte\">\\[(x^2\\sin x)'=2x\\sin x+x^2\\cos x\\]</div><p>En konstant kan läggas till, eftersom derivatan av en konstant är 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Till exempel \\(f(x)=x^2\\sin x\\).</p></div>",
     "familj": "Derivering med produktregeln",
     "formaga": [
       "begrepp",
@@ -28830,7 +28830,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "produktregeln__derivering_med_produktregeln",
-    "ledtrad": "<p>Jämför de två termerna med \\((uv)'=u'v+uv'\\).</p>",
+    "ledtrad": "<p>Jämför de två termerna med \\(u'v+uv'\\). Vilka funktioner kan \\(u\\) och \\(v\\) vara?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 3,
     "arbetsinsats": 1,
@@ -28850,7 +28850,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "t": "<p>Bestäm konstanten \\(a\\) så att funktionen</p><p>\\[f(x)=(ax+1)e^x\\]</p><p>uppfyller \\(f'(0)=5\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Produktregeln ger</p></li><li><p>\\[f'(x)=ae^x+(ax+1)e^x=e^x(ax+a+1).\\]</p></li><li><p>Vid \\(x=0\\): \\(f'(0)=a+1=5\\), alltså \\(\\boxed{a=4}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=4\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[f'(x)=a\\cdot e^x+(ax+1)\\cdot e^x\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><div class=\"facit-matte\">\\[f'(0)=a\\cdot e^0+1\\cdot e^0=a+1\\]</div></li><li><p class=\"facit-rubrik\">Villkoret \\(f'(0)=5\\) ger \\(a\\)</p><div class=\"facit-matte\">\\[a+1=5\\]</div><div class=\"facit-matte\">\\[a=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=4\\).</p></div>",
     "familj": "Derivering med produktregeln",
     "formaga": [
       "procedur"
@@ -28860,7 +28860,7 @@ window.BANKMATO2 = [
     "tolerans": 0,
     "självrättning": true,
     "familjNyckel": "produktregeln__derivering_med_produktregeln",
-    "ledtrad": "<p>Derivera först med produktregeln och sätt sedan \\(x=0\\).</p>",
+    "ledtrad": "<p>Derivera först med produktregeln. Vad blir \\(f'(0)\\) uttryckt i \\(a\\)?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -29273,7 +29273,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "t": "<p>Derivera.</p><p>a) \\(xe^{2x}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(x\\ln x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(e^x\\cos x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\((3x+2)\\sin(2x)\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Produktregeln: \\((uv)'=u'v+uv'\\).</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(e^{2x}+x\\cdot2e^{2x}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(e^{2x}(1+2x)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(1\\cdot\\ln x+x\\cdot\\frac1x\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\ln x+1\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(e^x\\cos x+e^x(-\\sin x)\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(e^x(\\cos x-\\sin x)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(3\\sin 2x+(3x+2)\\cdot2\\cos 2x\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3\\sin 2x+2(3x+2)\\cos 2x\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[1\\cdot e^{2x}+x\\cdot2e^{2x}=e^{2x}(1+2x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(e^{2x}(1+2x)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[1\\cdot\\ln x+x\\cdot\\frac1x=\\ln x+1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\ln x+1\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[e^x\\cdot\\cos x+e^x\\cdot(-\\sin x)=e^x(\\cos x-\\sin x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(e^x(\\cos x-\\sin x)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[3\\cdot\\sin(2x)+(3x+2)\\cdot2\\cos(2x)\\]</div><div class=\"facit-matte\">\\[=3\\sin(2x)+2(3x+2)\\cos(2x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3\\sin 2x+2(3x+2)\\cos 2x\\).</p></div></div></div>",
     "familj": "Derivering med produktregeln",
     "formaga": [
       "procedur"
@@ -29315,7 +29315,7 @@ window.BANKMATO2 = [
       {
         "etikett": "a",
         "fraga": "<p>\\(xe^{2x}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Metod:</strong> Använd produktregeln</p><div class=\"facit-matte\">\\[(uv)'=u'v+uv'\\].</div></div></li></ol><div class=\"spel-en-del\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>\\(e^{2x}(1+2x)\\)</strong>.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span></p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(e^{2x}(1+2x)\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[1\\cdot e^{2x}+x\\cdot2e^{2x}=e^{2x}(1+2x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(e^{2x}(1+2x)\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -29324,7 +29324,7 @@ window.BANKMATO2 = [
       {
         "etikett": "b",
         "fraga": "<p>\\(x\\ln x\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Metod:</strong> Använd produktregeln</p><div class=\"facit-matte\">\\[(uv)'=u'v+uv'\\].</div></div></li></ol><div class=\"spel-en-del\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>\\(\\ln x+1\\)</strong>.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span></p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\ln x+1\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[1\\cdot\\ln x+x\\cdot\\frac1x=\\ln x+1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\ln x+1\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -29333,7 +29333,7 @@ window.BANKMATO2 = [
       {
         "etikett": "c",
         "fraga": "<p>\\(e^x\\cos x\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Metod:</strong> Använd produktregeln</p><div class=\"facit-matte\">\\[(uv)'=u'v+uv'\\].</div></div></li></ol><div class=\"spel-en-del\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>\\(e^x(\\cos x-\\sin x)\\)</strong>.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span></p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(e^x(\\cos x-\\sin x)\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[e^x\\cdot\\cos x+e^x\\cdot(-\\sin x)=e^x(\\cos x-\\sin x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(e^x(\\cos x-\\sin x)\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -29342,7 +29342,7 @@ window.BANKMATO2 = [
       {
         "etikett": "d",
         "fraga": "<p>\\((3x+2)\\sin(2x)\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Metod:</strong> Använd produktregeln</p><div class=\"facit-matte\">\\[(uv)'=u'v+uv'\\].</div></div></li></ol><div class=\"spel-en-del\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>\\(3\\sin2x+2(3x+2)\\cos2x\\)</strong>.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(3\\sin 2x+2(3x+2)\\cos 2x\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[3\\cdot\\sin(2x)+(3x+2)\\cdot2\\cos(2x)\\]</div><div class=\"facit-matte\">\\[=3\\sin(2x)+2(3x+2)\\cos(2x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3\\sin 2x+2(3x+2)\\cos 2x\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -29350,7 +29350,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "produktregeln__derivering_med_produktregeln",
-    "ledtrad": "<p>Produktregeln: \\((uv)'=u'v+uv'\\). Välj u och v och derivera dem var för sig. Glöm inte den inre derivatan i a) och d).</p>",
+    "ledtrad": "<p>Vilka är de två faktorerna i varje funktion? I a) och d) är den ena faktorn dessutom sammansatt.</p>",
     "spelIntro": "<p>Derivera.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -29404,7 +29404,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=xe^{-x}\\).</p><p>a) Bestäm \\(f'(x)\\).<br>b) Visa genom ditt resultat att tangenten vid \\(x=1\\) är horisontell och bestäm tangentens ekvation.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Produktregeln ger</p></li><li><p>\\[f'(x)=e^{-x}-xe^{-x}=e^{-x}(1-x).\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=e^{-x}(1-x)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(f'(1)=0\\), alltså är tangenten horisontell.</p></li><li><p>Punkten är \\((1,e^{-1})\\), så</p></li><li><p>\\[\\boxed{y=1/e}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(1)=0\\), så tangenten är horisontell. Den har ekvationen \\(y=\\frac1e\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[f'(x)=1\\cdot e^{-x}+x\\cdot(-e^{-x})\\]</div><div class=\"facit-matte\">\\[f'(x)=e^{-x}(1-x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=e^{-x}(1-x)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen är \\(f'(1)\\), där \\(f'(x)=e^{-x}(1-x)\\)</p><div class=\"facit-matte\">\\[f'(1)=e^{-1}(1-1)=0\\]</div><p>Lutningen är 0, så tangenten är horisontell.</p></li><li><p class=\"facit-rubrik\">Bestäm tangentpunktens \\(y\\)-koordinat</p><div class=\"facit-matte\">\\[f(1)=1\\cdot e^{-1}=\\frac1e\\]</div></li><li><p class=\"facit-rubrik\">En horisontell linje har ekvationen \\(y=\\) konstant</p><div class=\"facit-matte\">\\[y=\\frac1e\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(1)=0\\), så tangenten är horisontell. Den har ekvationen \\(y=\\frac1e\\).</p></div></div></div>",
     "familj": "Derivering med produktregeln",
     "formaga": [
       "procedur",
@@ -29424,7 +29424,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "produktregeln__derivering_med_produktregeln",
-    "ledtrad": "<p>En horisontell tangent har lutning 0. Bestäm först derivatan.</p>",
+    "ledtrad": "<p>Vilken lutning har en horisontell tangent? Bestäm först derivatan.</p>",
     "spel": false,
     "svarFormat": [
       "uttryck",
@@ -29441,7 +29441,7 @@ window.BANKMATO2 = [
       {
         "etikett": "derivata",
         "fraga": "<p>Bestäm \\(f'(x)\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Produktregeln ger</p></li><li><p>\\[f'(x)=e^{-x}-xe^{-x}=e^{-x}(1-x).\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=e^{-x}(1-x)\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[f'(x)=1\\cdot e^{-x}+x\\cdot(-e^{-x})\\]</div><div class=\"facit-matte\">\\[f'(x)=e^{-x}(1-x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=e^{-x}(1-x)\\).</p></div>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3,
@@ -29450,7 +29450,7 @@ window.BANKMATO2 = [
       {
         "etikett": "tangent",
         "fraga": "<p>För denna del gäller \\(f'(x)=e^{-x}(1-x)\\). Visa att tangenten vid \\(x=1\\) är horisontell och bestäm tangentens ekvation.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(f'(1)=e^{-1}(1-1)=0\\), så tangenten är horisontell.</p></li><li><p>Punkten på kurvan är \\((1,e^{-1})\\).</p></li><li><p>Därför är tangentens ekvation</p></li><li><p>\\[\\boxed{y=1/e}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(1)=0\\), så tangenten är horisontell. Den har ekvationen \\(y=\\frac1e\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen är \\(f'(1)\\), där \\(f'(x)=e^{-x}(1-x)\\)</p><div class=\"facit-matte\">\\[f'(1)=e^{-1}(1-1)=0\\]</div><p>Lutningen är 0, så tangenten är horisontell.</p></li><li><p class=\"facit-rubrik\">Bestäm tangentpunktens \\(y\\)-koordinat</p><div class=\"facit-matte\">\\[f(1)=1\\cdot e^{-1}=\\frac1e\\]</div></li><li><p class=\"facit-rubrik\">En horisontell linje har ekvationen \\(y=\\) konstant</p><div class=\"facit-matte\">\\[y=\\frac1e\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(1)=0\\), så tangenten är horisontell. Den har ekvationen \\(y=\\frac1e\\).</p></div>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3,
@@ -29474,8 +29474,8 @@ window.BANKMATO2 = [
     "poang": "2/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Saga deriverar \\(f(x)=x^2e^x\\) och skriver</p><p>\\[f'(x)=2xe^x.\\]</p><p>a) Bestäm korrekt derivata.<br>b) Förklara kort vilket fel Saga har gjort.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Produktregeln ger</p></li><li><p>\\[f'(x)=2xe^x+x^2e^x=e^x(x^2+2x).\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=e^x(x^2+2x)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Eleven har bara deriverat den första faktorn.</p></li><li><p>I produktregeln måste båda termerna \\(u'v\\) och \\(uv'\\) finnas med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Saga har bara deriverat den första faktorn. Termen \\(x^2e^x\\), alltså \\(uv'\\), saknas.</p></div></div></div>",
+    "t": "<p>Saga deriverar \\(f(x)=x^3e^x\\) och skriver</p><p>\\[f'(x)=3x^2e^x.\\]</p><p>a) Bestäm korrekt derivata.<br>b) Förklara kort vilket fel Saga har gjort.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[u=x^3\\qquad u'=3x^2\\]</div><div class=\"facit-matte\">\\[v=e^x\\qquad v'=e^x\\]</div><div class=\"facit-matte\">\\[f'(x)=3x^2e^x+x^3e^x=e^x(x^3+3x^2)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=e^x(x^3+3x^2)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför Sagas svar med produktregeln</p><div class=\"facit-matte\">\\[f'(x)=u'v+uv'=3x^2e^x+x^3e^x\\]</div><p>Saga har termen \\(u'v=3x^2e^x\\), men inte termen \\(uv'=x^3e^x\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Saga har bara deriverat den första faktorn. Termen \\(x^3e^x\\), alltså \\(uv'\\), saknas.</p></div></div></div>",
     "familj": "Derivering med produktregeln",
     "formaga": [
       "procedur",
@@ -29483,7 +29483,7 @@ window.BANKMATO2 = [
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "e^x*(x^2+2*x)",
+      "e^x*(x^3+3*x^2)",
       null
     ],
     "tolerans": [
@@ -29499,7 +29499,7 @@ window.BANKMATO2 = [
       null
     ],
     "familjNyckel": "produktregeln__derivering_med_produktregeln",
-    "ledtrad": "<p>Skriv produktregeln med \\(u=x^2\\) och \\(v=e^x\\).</p>",
+    "ledtrad": "<p>Hur många termer ger produktregeln? Hur många har Saga?</p>",
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "derivata",
@@ -29510,12 +29510,12 @@ window.BANKMATO2 = [
       true
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Saga deriverar \\(f(x)=x^2e^x\\) och skriver</p><p>\\[f'(x)=2xe^x.\\]</p>",
+    "spelIntro": "<p>Saga deriverar \\(f(x)=x^3e^x\\) och skriver</p><p>\\[f'(x)=3x^2e^x.\\]</p>",
     "spelDelar": [
       {
         "etikett": "derivata",
-        "fraga": "<p>Bestäm den korrekta derivatan av \\(f(x)=x^2e^x\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Produktregeln ger</p></li><li><p>\\[f'(x)=2xe^x+x^2e^x=e^x(x^2+2x).\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=e^x(x^2+2x)\\).</p></div>",
+        "fraga": "<p>Bestäm den korrekta derivatan av \\(f(x)=x^3e^x\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[u=x^3\\qquad u'=3x^2\\]</div><div class=\"facit-matte\">\\[v=e^x\\qquad v'=e^x\\]</div><div class=\"facit-matte\">\\[f'(x)=3x^2e^x+x^3e^x=e^x(x^3+3x^2)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=e^x(x^3+3x^2)\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -29523,8 +29523,8 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "förklaring",
-        "fraga": "<p>Förklara kort vad som saknas i Sagas svar \\(f'(x)=2xe^x\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Eleven har bara tagit med termen \\(u'v\\).</p></li><li><p>I produktregeln måste även \\(uv'\\) finnas med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Saga har bara deriverat den första faktorn. Termen \\(x^2e^x\\), alltså \\(uv'\\), saknas.</p></div>",
+        "fraga": "<p>Förklara kort vad som saknas i Sagas svar \\(f'(x)=3x^2e^x\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför Sagas svar med produktregeln</p><div class=\"facit-matte\">\\[f'(x)=u'v+uv'=3x^2e^x+x^3e^x\\]</div><p>Saga har termen \\(u'v=3x^2e^x\\), men inte termen \\(uv'=x^3e^x\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Saga har bara deriverat den första faktorn. Termen \\(x^3e^x\\), alltså \\(uv'\\), saknas.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -30001,15 +30001,15 @@ window.BANKMATO2 = [
     "poang": "0/4/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Derivera och faktorisera svaret där det är lämpligt.</p><p>a) \\(x^2e^{-x}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(x(1+x)^5\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\sin x\\cos x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(x^2\\ln(x^2)\\)<br>för \\(x&gt;0\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Produktregeln: \\((uv)'=u'v+uv'\\). Bryt sedan ut gemensamma faktorer.</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(2xe^{-x}-x^2e^{-x}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(xe^{-x}(2-x)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\((1+x)^5+5x(1+x)^4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((1+x)^4(1+6x)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\cos x\\cos x+\\sin x(-\\sin x)\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\cos^2x-\\sin^2x=\\cos 2x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\ln(x^2)=2\\ln x\\), så funktionen är \\(2x^2\\ln x\\). Derivatan blir \\(4x\\ln x+2x^2\\cdot\\frac1x\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x(2\\ln x+1)\\).</p></div></div></div>",
+    "t": "<p>Derivera och faktorisera svaret där det är lämpligt.</p><p>a) \\(x^3e^{-x}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(x(1+x)^5\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\sin x\\cos x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(x^2\\ln(x^2)\\)<br>för \\(x&gt;0\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[3x^2\\cdot e^{-x}+x^3\\cdot(-e^{-x})\\]</div><div class=\"facit-matte\">\\[=x^2e^{-x}(3-x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2e^{-x}(3-x)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[1\\cdot(1+x)^5+x\\cdot5(1+x)^4\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\((1+x)^4\\)</p><div class=\"facit-matte\">\\[(1+x)^4(1+x+5x)=(1+x)^4(1+6x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((1+x)^4(1+6x)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[\\cos x\\cdot\\cos x+\\sin x\\cdot(-\\sin x)\\]</div></li><li><p class=\"facit-rubrik\">Cosinus för dubbla vinkeln: \\(\\cos2x=\\cos^2x-\\sin^2x\\)</p><div class=\"facit-matte\">\\[\\cos^2x-\\sin^2x=\\cos2x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\cos^2x-\\sin^2x=\\cos 2x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Logaritmlagen \\(\\ln(x^2)=2\\ln x\\) för \\(x\\gt0\\)</p><div class=\"facit-matte\">\\[x^2\\ln(x^2)=2x^2\\ln x\\]</div></li><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[4x\\cdot\\ln x+2x^2\\cdot\\frac1x=4x\\ln x+2x\\]</div><div class=\"facit-matte\">\\[=2x(2\\ln x+1)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x(2\\ln x+1)\\).</p></div></div></div>",
     "familj": "Derivering med produktregeln",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "xe^{-x}(2-x)",
+      "x^2e^{-x}(3-x)",
       "(1+x)^4(1+6x)",
       "\\cos2x",
       "2x(2\\ln x+1)"
@@ -30027,14 +30027,14 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "produktregeln__derivering_med_produktregeln",
-    "ledtrad": "<p>Produktregeln: \\((uv)'=u'v+uv'\\). Välj u och v och derivera dem var för sig. Bryt ut gemensamma faktorer efteråt.</p>",
+    "ledtrad": "<p>Vilka är de två faktorerna i varje funktion? Skriv om logaritmen i d) innan du deriverar.</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Derivera och faktorisera svaret där det är lämpligt.</p>",
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "<p>\\(x^2e^{-x}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Metod: Bestäm de två faktorerna och använd produktregeln</p><div class=\"facit-matte\">\\[(uv)' = u'v+uv'\\].</div></div></li><li><p>Förenkla därefter.</p></li></ol><div class=\"spel-en-del\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[xe^{-x}(2-x)\\].</div></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(xe^{-x}(2-x)\\).</p></div>",
+        "fraga": "<p>\\(x^3e^{-x}\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[3x^2\\cdot e^{-x}+x^3\\cdot(-e^{-x})\\]</div><div class=\"facit-matte\">\\[=x^2e^{-x}(3-x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2e^{-x}(3-x)\\).</p></div>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3,
@@ -30043,7 +30043,7 @@ window.BANKMATO2 = [
       {
         "etikett": "b",
         "fraga": "<p>\\(x(1+x)^5\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Metod: Bestäm de två faktorerna och använd produktregeln</p><div class=\"facit-matte\">\\[(uv)' = u'v+uv'\\].</div></div></li><li><p>Förenkla därefter.</p></li></ol><div class=\"spel-en-del\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[(1+x)^4(1+6x)\\].</div></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> \\((1+x)^4(1+6x)\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[1\\cdot(1+x)^5+x\\cdot5(1+x)^4\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\((1+x)^4\\)</p><div class=\"facit-matte\">\\[(1+x)^4(1+x+5x)=(1+x)^4(1+6x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((1+x)^4(1+6x)\\).</p></div>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3,
@@ -30052,7 +30052,7 @@ window.BANKMATO2 = [
       {
         "etikett": "c",
         "fraga": "<p>\\(\\sin x\\cos x\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Metod: Bestäm de två faktorerna och använd produktregeln</p><div class=\"facit-matte\">\\[(uv)' = u'v+uv'\\].</div></div></li><li><p>Förenkla därefter.</p></li></ol><div class=\"spel-en-del\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\cos^2x-\\sin^2x=\\cos2x\\].</div></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\cos^2x-\\sin^2x=\\cos 2x\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[\\cos x\\cdot\\cos x+\\sin x\\cdot(-\\sin x)\\]</div></li><li><p class=\"facit-rubrik\">Cosinus för dubbla vinkeln: \\(\\cos2x=\\cos^2x-\\sin^2x\\)</p><div class=\"facit-matte\">\\[\\cos^2x-\\sin^2x=\\cos2x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\cos^2x-\\sin^2x=\\cos 2x\\).</p></div>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 2,
@@ -30061,7 +30061,7 @@ window.BANKMATO2 = [
       {
         "etikett": "d",
         "fraga": "<p>\\(x^2\\ln(x^2)\\)<br>för \\(x&gt;0\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Metod: Bestäm de två faktorerna och använd produktregeln</p><div class=\"facit-matte\">\\[(uv)' = u'v+uv'\\].</div></div></li><li><p>Förenkla därefter.</p></li></ol><div class=\"spel-en-del\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Eftersom \\(\\ln(x^2)=2\\ln x\\): \\(4x\\ln x+2x=2x(2\\ln x+1)\\).</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x(2\\ln x+1)\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Logaritmlagen \\(\\ln(x^2)=2\\ln x\\) för \\(x\\gt0\\)</p><div class=\"facit-matte\">\\[x^2\\ln(x^2)=2x^2\\ln x\\]</div></li><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[4x\\cdot\\ln x+2x^2\\cdot\\frac1x=4x\\ln x+2x\\]</div><div class=\"facit-matte\">\\[=2x(2\\ln x+1)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x(2\\ln x+1)\\).</p></div>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3,
@@ -30293,7 +30293,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "t": "<p>Derivera.</p><p>a) \\(f(x)=\\sin4x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(g(x)=(3x-1)^7\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(h(x)=x^4e^x\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Kedjeregeln ger</p><div class=\"facit-matte\">\\[f'(x)=\\boxed{4\\cos4x}\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=4\\cos 4x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Yttre derivatan ger \\(7(3x-1)^6\\) och den inre derivatan är 3:</p></li><li><p>\\[g'(x)=\\boxed{21(3x-1)^6}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(g'(x)=21(3x-1)^6\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Produktregeln:</p></li><li><p>\\[h'(x)=4x^3e^x+x^4e^x=\\boxed{e^x(4x^3+x^4)}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h'(x)=e^x(4x^3+x^4)\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(\\sin u\\right)'=\\cos u\\cdot u'\\)</p><div class=\"facit-matte\">\\[f'(x)=\\cos4x\\cdot4=4\\cos4x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=4\\cos 4x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(u^n\\right)'=nu^{n-1}\\cdot u'\\)</p><div class=\"facit-matte\">\\[g'(x)=7(3x-1)^6\\cdot3=21(3x-1)^6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(g'(x)=21(3x-1)^6\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[h'(x)=4x^3\\cdot e^x+x^4\\cdot e^x\\]</div><div class=\"facit-matte\">\\[h'(x)=e^x(4x^3+x^4)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h'(x)=e^x(4x^3+x^4)\\).</p></div></div></div>",
     "familj": "Derivering med produktregeln",
     "formaga": [
       "procedur"
@@ -30330,7 +30330,7 @@ window.BANKMATO2 = [
       {
         "etikett": "a",
         "fraga": "<p>\\(f(x)=\\sin4x\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"spel-en-del\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Kedjeregeln ger</p><div class=\"facit-matte\">\\[f'(x)=\\boxed{4\\cos4x}\\].</div></div></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=4\\cos 4x\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(\\sin u\\right)'=\\cos u\\cdot u'\\)</p><div class=\"facit-matte\">\\[f'(x)=\\cos4x\\cdot4=4\\cos4x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=4\\cos 4x\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -30339,7 +30339,7 @@ window.BANKMATO2 = [
       {
         "etikett": "b",
         "fraga": "<p>\\(g(x)=(3x-1)^7\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"spel-en-del\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Yttre derivatan ger \\(7(3x-1)^6\\) och den inre derivatan är 3:</p></li></ol></div><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[g'(x)=\\boxed{21(3x-1)^6}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(g'(x)=21(3x-1)^6\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(u^n\\right)'=nu^{n-1}\\cdot u'\\)</p><div class=\"facit-matte\">\\[g'(x)=7(3x-1)^6\\cdot3=21(3x-1)^6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(g'(x)=21(3x-1)^6\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -30348,7 +30348,7 @@ window.BANKMATO2 = [
       {
         "etikett": "c",
         "fraga": "<p>\\(h(x)=x^4e^x\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"spel-en-del\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Produktregeln:</p></li></ol></div><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[h'(x)=4x^3e^x+x^4e^x=\\boxed{e^x(4x^3+x^4)}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h'(x)=e^x(4x^3+x^4)\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[h'(x)=4x^3\\cdot e^x+x^4\\cdot e^x\\]</div><div class=\"facit-matte\">\\[h'(x)=e^x(4x^3+x^4)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h'(x)=e^x(4x^3+x^4)\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -30356,7 +30356,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "produktregeln__derivering_med_produktregeln",
-    "ledtrad": "<p>a) och b) kräver kedjeregeln och c) produktregeln.</p>",
+    "ledtrad": "<p>Vilka av funktionerna är sammansatta och vilken är en produkt?</p>",
     "spelIntro": "<p>Derivera.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -30860,7 +30860,7 @@ window.BANKMATO2 = [
     "miniräknare": false,
     "geogebra": false,
     "t": "<p>Bestäm \\(f'(1)\\) om \\(f(x)=(x^2+2)(3x-1)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Båda faktorerna beror på x, så produktregeln behövs.</p></li><li><p>\\[f'(x)=2x(3x-1)+3(x^2+2).\\]</p></li><li><p>Vid \\(x=1\\) blir</p></li><li><p>\\[f'(1)=2\\cdot1\\cdot2+3\\cdot3=4+9=13.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\boxed{13}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[f'(x)=2x\\cdot(3x-1)+(x^2+2)\\cdot3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=1\\)</p><div class=\"facit-matte\">\\[f'(1)=2\\cdot2+3\\cdot3=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(1)=13\\).</p></div>",
     "familj": "Derivering med produktregeln",
     "formaga": [
       "procedur",
@@ -30871,7 +30871,7 @@ window.BANKMATO2 = [
     "rättSvar": 13,
     "tolerans": 0,
     "självrättning": true,
-    "ledtrad": "<p>Funktionen är en produkt. Derivera med produktregeln och sätt sedan in \\(x=1\\).</p>",
+    "ledtrad": "<p>Funktionen är en produkt. Derivera den innan du sätter in \\(x=1\\).</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 2,
     "arbetsinsats": 1,
@@ -30893,8 +30893,8 @@ window.BANKMATO2 = [
     "poang": "3/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Derivera.</p><p>a) \\(f(x)=x^2\\sin x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(g(x)=xe^x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(h(x)=(x^2+1)\\ln x\\)<br>för \\(x&gt;0\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Använd produktregeln</p><div class=\"facit-matte\">\\[(uv)'=u'v+uv'\\].</div></div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>\\(f'(x)=2x\\sin x+x^2\\cos x\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=2x\\sin x+x^2\\cos x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>\\(g'(x)=e^x+xe^x=e^x(1+x)\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(g'(x)=e^x(1+x)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>\\(h'(x)=2x\\ln x+\\frac{x^2+1}{x}\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h'(x)=2x\\ln x+\\frac{x^2+1}{x}\\).</p></div></div></div>",
+    "t": "<p>Derivera.</p><p>a) \\(f(x)=x^2\\sin x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(g(x)=x^5e^x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(h(x)=(x^2+1)\\ln x\\)<br>för \\(x&gt;0\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[f'(x)=2x\\cdot\\sin x+x^2\\cdot\\cos x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=2x\\sin x+x^2\\cos x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[g'(x)=5x^4\\cdot e^x+x^5\\cdot e^x\\]</div><div class=\"facit-matte\">\\[g'(x)=e^x(5x^4+x^5)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(g'(x)=e^x(5x^4+x^5)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[h'(x)=2x\\cdot\\ln x+(x^2+1)\\cdot\\frac1x\\]</div><div class=\"facit-matte\">\\[h'(x)=2x\\ln x+\\frac{x^2+1}{x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h'(x)=2x\\ln x+\\frac{x^2+1}{x}\\).</p></div></div></div>",
     "familj": "Derivering med produktregeln",
     "formaga": [
       "procedur"
@@ -30902,7 +30902,7 @@ window.BANKMATO2 = [
     "svarstyp": "flera_delar",
     "rättSvar": [
       "2x\\sin x+x^2\\cos x",
-      "e^x(1+x)",
+      "e^x(5x^4+x^5)",
       "2x\\ln x+\\frac{x^2+1}{x}"
     ],
     "tolerans": [
@@ -30931,7 +30931,7 @@ window.BANKMATO2 = [
       {
         "etikett": "a",
         "fraga": "<p>\\(f(x)=x^2\\sin x\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Använd produktregeln</p><div class=\"facit-matte\">\\[(uv)'=u'v+uv'\\].</div></div></li></ol><div class=\"spel-en-del\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[f'(x)=2x\\sin x+x^2\\cos x\\].</div></li></ol></div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=2x\\sin x+x^2\\cos x\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[f'(x)=2x\\cdot\\sin x+x^2\\cdot\\cos x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=2x\\sin x+x^2\\cos x\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -30939,8 +30939,8 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "b",
-        "fraga": "<p>\\(g(x)=xe^x\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Använd produktregeln</p><div class=\"facit-matte\">\\[(uv)'=u'v+uv'\\].</div></div></li></ol><div class=\"spel-en-del\"><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[g'(x)=e^x+xe^x=e^x(1+x)\\].</div></li></ol></div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(g'(x)=e^x(1+x)\\).</p></div>",
+        "fraga": "<p>\\(g(x)=x^5e^x\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[g'(x)=5x^4\\cdot e^x+x^5\\cdot e^x\\]</div><div class=\"facit-matte\">\\[g'(x)=e^x(5x^4+x^5)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(g'(x)=e^x(5x^4+x^5)\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -30949,7 +30949,7 @@ window.BANKMATO2 = [
       {
         "etikett": "c",
         "fraga": "<p>\\(h(x)=(x^2+1)\\ln x\\)<br>för \\(x&gt;0\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Använd produktregeln</p><div class=\"facit-matte\">\\[(uv)'=u'v+uv'\\].</div></div></li></ol><div class=\"spel-en-del\"><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[h'(x)=2x\\ln x+\\frac{x^2+1}{x}\\].</div></li></ol></div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(h'(x)=2x\\ln x+\\frac{x^2+1}{x}\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[h'(x)=2x\\cdot\\ln x+(x^2+1)\\cdot\\frac1x\\]</div><div class=\"facit-matte\">\\[h'(x)=2x\\ln x+\\frac{x^2+1}{x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h'(x)=2x\\ln x+\\frac{x^2+1}{x}\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -30957,7 +30957,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "produktregeln__derivering_med_produktregeln",
-    "ledtrad": "<p>Produktregeln: \\((uv)'=u'v+uv'\\). Välj u och v och derivera dem var för sig.</p>",
+    "ledtrad": "<p>Vilka är de två faktorerna i varje funktion? Derivera dem var för sig.</p>",
     "spelIntro": "<p>Derivera.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -30977,7 +30977,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "t": "<p>För \\(f(x)=(x+a)\\cos x\\) vill Nadia välja \\(a\\) så att \\(f'(0)=2\\).</p><p>Avgör om det är möjligt och motivera.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Produktregeln ger</p></li><li><p>\\[f'(x)=\\cos x-(x+a)\\sin x.\\]</p></li><li><p>Vid \\(x=0\\) blir \\(f'(0)=1-a\\cdot0=1\\), oavsett \\(a\\).</p></li><li><p>Därför går det <strong>inte</strong> att välja \\(a\\) så att \\(f'(0)=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej. \\(f'(0)=1\\) oavsett värdet på \\(a\\), så \\(f'(0)=2\\) är omöjligt.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[f'(x)=1\\cdot\\cos x+(x+a)\\cdot(-\\sin x)\\]</div><div class=\"facit-matte\">\\[f'(x)=\\cos x-(x+a)\\sin x\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><div class=\"facit-matte\">\\[f'(0)=\\cos0-a\\cdot\\sin0=1-0=1\\]</div><p>Eftersom \\(\\sin0=0\\) försvinner \\(a\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej. \\(f'(0)=1\\) oavsett värdet på \\(a\\), så \\(f'(0)=2\\) är omöjligt.</p></div>",
     "familj": "Derivering med produktregeln",
     "formaga": [
       "begrepp",
@@ -30988,7 +30988,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "produktregeln__derivering_med_produktregeln",
-    "ledtrad": "<p>Derivera först och sätt sedan \\(x=0\\). Se om \\(a\\) finns kvar.</p>",
+    "ledtrad": "<p>Derivera först och sätt sedan in \\(x=0\\). Hur påverkar \\(a\\) värdet?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -31198,7 +31198,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "t": "<p>Bestäm parametern a så att \\(f(x)=x^2(x-a)\\) har en stationär punkt vid x=4.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[f(x)=x^2(x-a)=x^3-ax^2\\Rightarrow f'(x)=3x^2-2ax.\\]</p></li><li><p>En stationär punkt vid \\(x=4\\) betyder \\(f'(4)=0\\):</p></li><li><p>\\[48-8a=0\\Rightarrow\\boxed{a=6}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=6\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(x^2\\) och derivera</p><div class=\"facit-matte\">\\[f(x)=x^3-ax^2\\]</div><div class=\"facit-matte\">\\[f'(x)=3x^2-2ax\\]</div></li><li><p class=\"facit-rubrik\">I en stationär punkt är derivatan 0</p><div class=\"facit-matte\">\\[f'(4)=48-8a=0\\]</div><div class=\"facit-matte\">\\[a=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=6\\).</p></div>",
     "familj": "Derivering med produktregeln",
     "formaga": [
       "procedur",
@@ -31209,7 +31209,7 @@ window.BANKMATO2 = [
     "rättSvar": 6,
     "tolerans": 0,
     "självrättning": true,
-    "ledtrad": "<p>Stationär punkt betyder att derivatan är 0 i den punkten.</p>",
+    "ledtrad": "<p>Vilket värde har derivatan i en stationär punkt?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -31232,7 +31232,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "t": "<p>Derivera och förenkla.</p><p>\\[f(x)=x^2e^{3x}.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Formler från formelbladet:</strong> Produktregeln och kedjeregeln.</p></li><li><p>\\[f'(x)=2xe^{3x}+x^2\\cdot3e^{3x}.\\]</p></li><li><p>Bryt ut \\(xe^{3x}\\):</p></li><li><p>\\[\\boxed{f'(x)=xe^{3x}(2+3x)}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=xe^{3x}(2+3x)\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[u=x^2\\qquad u'=2x\\]</div><div class=\"facit-matte\">\\[v=e^{3x}\\qquad v'=3e^{3x}\\]</div><div class=\"facit-matte\">\\[f'(x)=2x\\cdot e^{3x}+x^2\\cdot3e^{3x}\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(xe^{3x}\\)</p><div class=\"facit-matte\">\\[f'(x)=xe^{3x}(2+3x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=xe^{3x}(2+3x)\\).</p></div>",
     "familj": "Derivering med produktregeln",
     "formaga": [
       "procedur"
@@ -31243,7 +31243,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "produktregeln__derivering_med_produktregeln",
-    "ledtrad": "<p>Produktregeln: \\((uv)'=u'v+uv'\\). Välj u och v och derivera dem var för sig. Bryt ut \\(xe^{3x}\\) efteråt.</p>",
+    "ledtrad": "<p>Vilka är de två faktorerna, och vad är deras derivator? Vilken faktor är gemensam i de två termerna?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -31791,20 +31791,20 @@ window.BANKMATO2 = [
     "poang": "2/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Bestäm tangentens ekvation till \\(f(x)=xe^{2x}\\) vid \\(x=0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[f(0)=0.\\]</p></li><li><p>Produkt- och kedjeregel ger \\(f'(x)=e^{2x}+2xe^{2x}=e^{2x}(1+2x)\\), så \\(f'(0)=1\\).</p></li><li><p>Tangenten genom \\((0,0)\\) med lutning 1 är</p></li><li><p>\\[\\boxed{y=x}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=x\\).</p></div>",
+    "t": "<p>Bestäm tangentens ekvation till \\(f(x)=(x+1)e^{2x}\\) vid \\(x=0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm tangentpunktens \\(y\\)-koordinat</p><div class=\"facit-matte\">\\[f(0)=(0+1)e^0=1\\]</div></li><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[f'(x)=1\\cdot e^{2x}+(x+1)\\cdot2e^{2x}\\]</div><div class=\"facit-matte\">\\[f'(x)=(2x+3)e^{2x}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm lutningen för \\(x=0\\)</p><div class=\"facit-matte\">\\[f'(0)=3e^0=3\\]</div></li><li><p class=\"facit-rubrik\">Tangentens ekvation: \\(y-y_1=k(x-x_1)\\)</p><div class=\"facit-matte\">\\[y-1=3(x-0)\\]</div><div class=\"facit-matte\">\\[y=3x+1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=3x+1\\).</p></div>",
     "familj": "Derivering med produktregeln",
     "formaga": [
       "procedur",
       "begrepp"
     ],
     "svarstyp": "uttryck",
-    "rättSvar": "y=x",
+    "rättSvar": "y=3x+1",
     "tolerans": null,
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "produktregeln__derivering_med_produktregeln",
-    "ledtrad": "<p>En tangent bestäms av punkten på kurvan och derivatans värde där.</p>",
+    "ledtrad": "<p>En tangent bestäms av en punkt på kurvan och en lutning. Hur får du lutningen?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -31826,7 +31826,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "t": "<p>Wilma påstår att produktregeln är \\((uv)'=u'v'\\).</p><p>Visa med valet \\(u(x)=v(x)=x\\) att påståendet ger fel resultat, och skriv den korrekta produktregeln.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Om elevens regel vore riktig skulle</p></li><li><p>\\[(x\\cdot x)'=1\\cdot1=1.\\]</p></li><li><p>Men \\(x\\cdot x=x^2\\), och \\((x^2)'=2x\\), vilket inte är 1 i allmänhet.</p></li><li><p>Den korrekta produktregeln är</p></li><li><p>\\[\\boxed{(uv)'=u'v+uv'}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Med \\(u=v=x\\) ger påståendet \\((x\\cdot x)'=1\\), men \\((x^2)'=2x\\). Den korrekta regeln är \\((uv)'=u'v+uv'\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera med Wilmas regel</p><div class=\"facit-matte\">\\[u'v'=1\\cdot1=1\\]</div></li><li><p class=\"facit-rubrik\">Förenkla först och derivera sedan</p><div class=\"facit-matte\">\\[x\\cdot x=x^2\\]</div><div class=\"facit-matte\">\\[(x^2)'=2x\\]</div><p>Resultaten är olika, så Wilmas regel är fel.</p></li><li><p class=\"facit-rubrik\">Kontrollera den korrekta regeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[1\\cdot x+x\\cdot1=2x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Med \\(u=v=x\\) ger påståendet \\((x\\cdot x)'=1\\), men \\((x^2)'=2x\\). Den korrekta regeln är \\((uv)'=u'v+uv'\\).</p></div>",
     "familj": "Derivering med produktregeln",
     "formaga": [
       "begrepp",
@@ -31837,7 +31837,7 @@ window.BANKMATO2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": false,
-    "ledtrad": "<p>Jämför elevens regel med derivatan av \\(x^2\\).</p>",
+    "ledtrad": "<p>Derivera \\(x\\cdot x\\) på två sätt: med Wilmas regel och genom att först förenkla produkten.</p>",
     "spel": false,
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -31969,19 +31969,19 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=x^2\\sin x\\). Bestäm \\(f'(\\pi/2)\\) exakt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Produktregeln ger</p><div class=\"facit-matte\">\\[f'(x)=2x\\sin x+x^2\\cos x\\].</div></div></li><li><p>Vid \\(x=\\pi/2\\) är \\(\\sin(\\pi/2)=1\\) och \\(\\cos(\\pi/2)=0\\), därför</p></li><li><p>\\[f'(\\pi/2)=\\boxed{\\pi}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'\\left(\\frac\\pi2\\right)=\\pi\\).</p></div>",
+    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=x^2\\cos x\\). Bestäm \\(f'(\\pi)\\) exakt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[f'(x)=2x\\cdot\\cos x+x^2\\cdot(-\\sin x)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=\\pi\\), där \\(\\cos\\pi=-1\\) och \\(\\sin\\pi=0\\)</p><div class=\"facit-matte\">\\[f'(\\pi)=2\\pi\\cdot(-1)-\\pi^2\\cdot0=-2\\pi\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(\\pi)=-2\\pi\\).</p></div>",
     "familj": "Derivering med produktregeln",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "uttryck",
-    "rättSvar": "pi",
+    "rättSvar": "-2*pi",
     "tolerans": null,
     "självrättning": true,
     "svarFormat": "uttryck",
     "familjNyckel": "produktregeln__derivering_med_produktregeln",
-    "ledtrad": "<p>Derivera med produktregeln och använd de exakta trigonometriska värdena vid \\(\\pi/2\\).</p>",
+    "ledtrad": "<p>Derivera med produktregeln. Vilka exakta värden har sinus och cosinus för \\(x=\\pi\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -40891,7 +40891,7 @@ window.BANKMATO2 = [
     "geogebra": true,
     "t": "<p>En laser sitter på en skiva som roterar så att vinkeln ökar med \\(C\\) rad/s. Avståndet från skivans centrum till en rak vägg är \\(L\\) meter.</p>\n<p>Efter tiden \\(t\\) har laserstrålen vridits vinkeln \\(v=Ct\\). Ljuspunktens avstånd längs väggen från punkten rakt framför skivans centrum är \\(x\\).</p><span class=\"fig\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"470\" height=\"270\" viewBox=\"0 0 470 270\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Roterande laser på avståndet L från en rak vägg, med vinkeln v från normalen och avståndet x längs väggen\"><rect x=\"1\" y=\"1\" width=\"468\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"60\" y1=\"60\" x2=\"410\" y2=\"60\" stroke=\"#2B2527\" stroke-width=\"5\"/><text x=\"72\" y=\"48\" font-family=\"sans-serif\" font-size=\"15.42\" fill=\"#2B2527\">vägg</text><line x1=\"235\" y1=\"215\" x2=\"235\" y2=\"60\" stroke=\"#5C575E\" stroke-width=\"1.8\" stroke-dasharray=\"5 4\"/><line x1=\"235\" y1=\"215\" x2=\"365.1\" y2=\"60\" stroke=\"#B43123\" stroke-width=\"3\"/><circle cx=\"365.1\" cy=\"60\" r=\"5\" fill=\"#B43123\"/><circle cx=\"235\" cy=\"215\" r=\"22\" fill=\"#F4F8F9\" stroke=\"#2B2527\" stroke-width=\"2\"/><circle cx=\"235\" cy=\"215\" r=\"3.5\" fill=\"#2B2527\"/><text x=\"235\" y=\"255\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.14\" fill=\"#2B2527\">roterande skiva</text><path d=\"M235 167 A48 48 0 0 1 265.9 178.2\" fill=\"none\" stroke=\"#268FA3\" stroke-width=\"2\"/><text x=\"256.2\" y=\"160.7\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15.42\" fill=\"#268FA3\">v</text><line x1=\"205\" y1=\"64\" x2=\"205\" y2=\"215\" stroke=\"#268FA3\" stroke-width=\"1.4\"/><line x1=\"199\" y1=\"64\" x2=\"211\" y2=\"64\" stroke=\"#268FA3\" stroke-width=\"1.4\"/><line x1=\"199\" y1=\"215\" x2=\"211\" y2=\"215\" stroke=\"#268FA3\" stroke-width=\"1.4\"/><text x=\"196\" y=\"141.5\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15.42\" fill=\"#268FA3\">L</text><line x1=\"235\" y1=\"82\" x2=\"365.1\" y2=\"82\" stroke=\"#268FA3\" stroke-width=\"1.4\"/><line x1=\"235\" y1=\"76\" x2=\"235\" y2=\"88\" stroke=\"#268FA3\" stroke-width=\"1.4\"/><line x1=\"365.1\" y1=\"76\" x2=\"365.1\" y2=\"88\" stroke=\"#268FA3\" stroke-width=\"1.4\"/><text x=\"300\" y=\"101\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15.42\" fill=\"#268FA3\">x</text></svg></span><p>Bestäm ett uttryck för ljuspunktens hastighet \\(\\frac{dx}{dt}\\) i termer av \\(L\\), \\(C\\) och \\(t\\).</p>",
     "kgInstruktion": "Svara i m/s.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Av den rätvinkliga triangeln fås</p></li><li><p>\\[\\tan v=\\frac{x}{L}.\\]</p></li><li><p>Alltså</p></li><li><p>\\[x=L\\tan v.\\]</p></li><li><p>Eftersom \\(v=Ct\\) blir</p></li><li><p>\\[x=L\\tan(Ct).\\]</p></li><li><p>Derivera med kedjeregeln.</p></li><li><p>Eftersom \\((\\tan u)'=1/\\cos^2u\\) får vi</p></li><li><p>\\[\\frac{dx}{dt}=L\\cdot\\frac{1}{\\cos^2(Ct)}\\cdot C.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\boxed{\\frac{dx}{dt}=\\frac{LC}{\\cos^2(Ct)}}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangens för vinkeln ger sambandet mellan \\(x\\) och \\(L\\)</p><div class=\"facit-matte\">\\[\\tan v=\\frac xL\\]</div><div class=\"facit-matte\">\\[x=L\\tan v\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(v=Ct\\)</p><div class=\"facit-matte\">\\[x=L\\tan(Ct)\\]</div></li><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(\\tan u\\right)'=\\frac{1}{\\cos^2u}\\cdot u'\\)</p><div class=\"facit-matte\">\\[\\frac{dx}{dt}=L\\cdot\\frac{1}{\\cos^2(Ct)}\\cdot C=\\frac{LC}{\\cos^2(Ct)}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{dx}{dt}=\\frac{LC}{\\cos^2(Ct)}\\).</p></div>",
     "familj": "Samband mellan förändringshastigheter",
     "formaga": [
       "procedur",
@@ -40903,7 +40903,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "forandringshastigheter__samband_mellan_forandringshastigheter",
-    "ledtrad": "<p>Rita den rätvinkliga triangeln med lasern, väggen och avståndet L. Sträckan längs väggen är \\(L\\tan v\\). Derivera med avseende på tiden.</p>",
+    "ledtrad": "<p>Rita den rätvinkliga triangeln med lasern, väggen och avståndet \\(L\\). Hur beror \\(x\\) på vinkeln?</p>",
     "traningsniva": 5,
     "arbetsinsats": 3,
     "omrTidigare": [
@@ -41015,7 +41015,7 @@ window.BANKMATO2 = [
     "geogebra": true,
     "t": "<p>En cirkelformad häxring växer så att radien ökar med \\(0{,}20\\) m per år.</p>\n<p>Hur snabbt ökar ringens area när radien är \\(0{,}75\\) m?</p>",
     "kgInstruktion": "Svara i m²/år.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(A=\\pi r^2\\). Eftersom radien förändras med tiden ger kedjeregeln \\(\\dfrac{dA}{dt}=2\\pi r\\dfrac{dr}{dt}\\).</p></li><li><p>Sätt in \\(r=0{,}75\\) m och \\(dr/dt=0{,}20\\) m/år: \\[\\frac{dA}{dt}=2\\pi\\cdot0{,}75\\cdot0{,}20.\\]</p></li><li><p class=\"facit-svar\"><strong>Svar:</strong> Arean ökar med \\(0{,}30\\pi\\approx0{,}94\\) m²/år.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv arean som en funktion av radien</p><div class=\"facit-matte\">\\[A=\\pi r^2\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi r\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(r=0{,}75\\) och \\(\\frac{dr}{dt}=0{,}20\\)</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi\\cdot0{,}75\\cdot0{,}20=0{,}30\\pi\\approx0{,}94\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean ökar med \\(0{,}30\\pi\\approx0{,}94\\) m²/år.</p></div>",
     "familj": "Samband mellan förändringshastigheter",
     "formaga": [
       "procedur",
@@ -41026,7 +41026,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "forandringshastigheter__samband_mellan_forandringshastigheter",
-    "ledtrad": "<p>Arean är \\(A=\\pi r^2\\). Derivera med avseende på tiden: \\(\\frac{dA}{dt}=2\\pi r\\frac{dr}{dt}\\).</p>",
+    "ledtrad": "<p>Skriv arean som en funktion av radien. Radien beror på tiden, så vilken deriveringsregel behövs?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -41248,7 +41248,7 @@ window.BANKMATO2 = [
     "geogebra": true,
     "t": "<p>En kubs sidlängd ökar med \\(0{,}12\\) cm/s.</p>\n<p>Hur snabbt ökar kubens volym när sidlängden är \\(15\\) cm?</p>",
     "kgInstruktion": "Svara i cm³/s.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Volymen är</p></li><li><p>\\[\nV=a^3.\n\\]</p></li><li><p>Derivera med avseende på tiden:</p></li><li><p>\\[\n\\frac{dV}{dt}=3a^2\\frac{da}{dt}.\n\\]</p></li><li><p>Sätt in \\(a=15\\) och \\(\\frac{da}{dt}=0{,}12\\):</p></li><li><p>\\[\n\\frac{dV}{dt}\n=3\\cdot15^2\\cdot0{,}12\n=81.\n\\]</p></li></ol>\n\n\n\n\n\n<p class=\"facit-svar\"><strong>Svar:</strong> Volymen ökar med \\(81\\text{ cm}^3/\\text{s}\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv volymen som en funktion av sidlängden</p><div class=\"facit-matte\">\\[V=s^3\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=3s^2\\cdot\\frac{ds}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(s=15\\) och \\(\\frac{ds}{dt}=0{,}12\\)</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=3\\cdot15^2\\cdot0{,}12=81\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen ökar med 81 cm³/s.</p></div>",
     "familj": "Samband mellan förändringshastigheter",
     "formaga": [
       "procedur",
@@ -41259,7 +41259,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "forandringshastigheter__samband_mellan_forandringshastigheter",
-    "ledtrad": "<p>Volymen är \\(V=s^3\\). Derivera med avseende på tiden: \\(\\frac{dV}{dt}=3s^2\\frac{ds}{dt}\\).</p>",
+    "ledtrad": "<p>Skriv volymen som en funktion av sidlängden. Sidlängden beror på tiden, så vilken deriveringsregel behövs?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -41589,7 +41589,7 @@ window.BANKMATO2 = [
     "geogebra": true,
     "t": "<p>En klotformad ballong blåses upp. Vid ett visst ögonblick är radien 5,0 cm och ökar med 0,40 cm/s.</p><p>Med vilken hastighet ökar ballongens volym i detta ögonblick?</p>",
     "kgInstruktion": "Svara i cm³/s.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Klotets volym är \\(V=\\frac43\\pi r^3\\). Kedjeregeln ger \\(\\dfrac{dV}{dt}=4\\pi r^2\\dfrac{dr}{dt}\\).</p></li><li><p>Sätt in \\(r=5{,}0\\) cm och \\(dr/dt=0{,}40\\) cm/s: \\[\\frac{dV}{dt}=4\\pi\\cdot25\\cdot0{,}40=40\\pi.\\]</p></li><li><p class=\"facit-svar\"><strong>Svar:</strong> Volymen ökar med \\(40\\pi\\approx126\\) cm³/s.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klotets volym som en funktion av radien</p><div class=\"facit-matte\">\\[V=\\frac{4\\pi r^3}{3}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=4\\pi r^2\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(r=5{,}0\\) och \\(\\frac{dr}{dt}=0{,}40\\)</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=4\\pi\\cdot5{,}0^2\\cdot0{,}40=40\\pi\\approx126\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen ökar med \\(40\\pi\\approx126\\) cm³/s.</p></div>",
     "familj": "Samband mellan förändringshastigheter",
     "formaga": [
       "procedur",
@@ -41600,7 +41600,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "forandringshastigheter__samband_mellan_forandringshastigheter",
-    "ledtrad": "<p>Volymen är \\(V=\\frac{4\\pi r^3}{3}\\). Derivera med avseende på tiden: \\(\\frac{dV}{dt}=4\\pi r^2\\frac{dr}{dt}\\).</p>",
+    "ledtrad": "<p>Skriv volymen som en funktion av radien. Radien beror på tiden, så vilken deriveringsregel behövs?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -41784,7 +41784,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "t": "<p>En klotformad ballong blåses upp. Vid ett visst ögonblick är radien 10 cm och ökar då med 0,40 cm/s.</p>\n<span class=\"fig\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"360\" height=\"245\" viewBox=\"0 0 360 245\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Klotformad ballong med radie r markerad\">\n<rect x=\"1\" y=\"1\" width=\"358\" height=\"243\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<circle cx=\"170\" cy=\"120\" r=\"78\" fill=\"#F4F5F7\" stroke=\"#2B2527\" stroke-width=\"2\"/>\n<circle cx=\"170\" cy=\"120\" r=\"3.5\" fill=\"#2B2527\"/><line x1=\"170\" y1=\"120\" x2=\"241\" y2=\"88\" stroke=\"#B43123\" stroke-width=\"2.4\"/><path d=\"M241 88 l-11 1 l5 9 z\" fill=\"#B43123\"/><text x=\"198\" y=\"86\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#B43123\">r</text><text x=\"170\" y=\"221\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#50494B\">V = 4πr³/3</text>\n</svg></span>\n<p>a) Bestäm hur snabbt ballongens volym ökar vid detta ögonblick.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Tänk dig att en tom ballong fylls med den konstanta volymökningen från a). Hur lång tid tar det tills radien är 15 cm?</p>",
-    "s": "<div class=\"facit-v2\"><p><strong>a)</strong></p><div class=\"facit-v2\"><p>Klotets volym är \\(V=4\\pi r^3/3\\). Radien beror på tiden, så</p>\\[\\frac{dV}{dt}=4\\pi r^2\\frac{dr}{dt}.\\]<p>Vid radien 10 cm och ökningen 0,40 cm/s:</p>\\[\\frac{dV}{dt}=4\\pi\\cdot10^2\\cdot0{,}40.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(160\\pi\\) cm³/s, ungefär 503 cm³/s.</p></div><p><strong>b)</strong></p><div class=\"facit-v2\"><p>Först beräknar vi volymen vid radien 15 cm:</p>\\[V=\\frac{4\\pi\\cdot15^3}{3}=4500\\pi\\text{ cm}^3.\\]<p>Ballongen börjar tom och volymen ökar med \\(160\\pi\\) cm³ varje sekund. Tiden är därför</p>\\[t=\\frac{4500\\pi}{160\\pi}=28{,}125\\text{ s}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> ungefär 28,1 sekunder.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klotets volym som en funktion av radien</p><div class=\"facit-matte\">\\[V=\\frac{4\\pi r^3}{3}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=4\\pi r^2\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(r=10\\) och \\(\\frac{dr}{dt}=0{,}40\\)</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=4\\pi\\cdot10^2\\cdot0{,}40=160\\pi\\approx503\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen ökar med \\(160\\pi\\approx503\\) cm³/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna volymen när radien är 15 cm</p><div class=\"facit-matte\">\\[V=\\frac{4\\pi\\cdot15^3}{3}=4500\\pi\\]</div></li><li><p class=\"facit-rubrik\">Dividera volymen med volymökningen per sekund</p><p>Volymen ökar hela tiden med \\(160\\pi\\) cm³/s.</p><div class=\"facit-matte\">\\[t=\\frac{4500\\pi}{160\\pi}=28{,}125\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det tar cirka 28,1 s.</p></div></div></div>",
     "familj": "Samband mellan förändringshastigheter",
     "formaga": [
       "procedur",
@@ -41817,10 +41817,10 @@ window.BANKMATO2 = [
       "s"
     ],
     "familjNyckel": "forandringshastigheter__samband_mellan_forandringshastigheter",
-    "ledtrad": "<p>Volymen är \\(V=\\frac{4\\pi r^3}{3}\\). Derivera med avseende på tiden: \\(\\frac{dV}{dt}=4\\pi r^2\\frac{dr}{dt}\\).</p>",
+    "ledtrad": "<p>Skriv volymen som en funktion av radien. Hur hänger volymens och radiens förändringshastigheter ihop?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>En klotformad ballong blåses upp. Vid ett visst ögonblick är radien 10 cm och ökar då med 0,40 cm/s.</p><span class=\"fig\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"360\" height=\"245\" viewBox=\"0 0 360 245\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Klotformad ballong med radie r markerad\">\n<rect x=\"1\" y=\"1\" width=\"358\" height=\"243\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<circle cx=\"170\" cy=\"120\" r=\"78\" fill=\"#F4F5F7\" stroke=\"#2B2527\" stroke-width=\"2\"/>\n<circle cx=\"170\" cy=\"120\" r=\"3.5\" fill=\"#2B2527\"/><line x1=\"170\" y1=\"120\" x2=\"241\" y2=\"88\" stroke=\"#B43123\" stroke-width=\"2.4\"/><path d=\"M241 88 l-11 1 l5 9 z\" fill=\"#B43123\"/><text x=\"198\" y=\"86\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#B43123\">r</text><text x=\"170\" y=\"221\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#50494B\">V = 4πr³/3</text>\n</svg></span>",
-    "spelDelar": [{"etikett": "a", "fraga": "<p>Bestäm hur snabbt ballongens volym ökar vid detta ögonblick.</p>", "s": "<div class=\"facit-v2\"><p>Klotets volym är \\(V=4\\pi r^3/3\\). Radien beror på tiden, så</p>\\[\\frac{dV}{dt}=4\\pi r^2\\frac{dr}{dt}.\\]<p>Vid radien 10 cm och ökningen 0,40 cm/s:</p>\\[\\frac{dV}{dt}=4\\pi\\cdot10^2\\cdot0{,}40.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(160\\pi\\) cm³/s, ungefär 503 cm³/s.</p></div>", "niva": "C", "traningsniva": 3, "arbetsinsats": 1}, {"etikett": "b", "fraga": "<p>Antag att en tom klotformad ballong fylls med den konstanta volymökningen \\(160\\pi\\,\\text{cm}^3/\\text{s}\\). Hur lång tid tar det tills radien är 15 cm?</p>", "s": "<div class=\"facit-v2\"><p>Först beräknar vi volymen vid radien 15 cm:</p>\\[V=\\frac{4\\pi\\cdot15^3}{3}=4500\\pi\\text{ cm}^3.\\]<p>Ballongen börjar tom och volymen ökar med \\(160\\pi\\) cm³ varje sekund. Tiden är därför</p>\\[t=\\frac{4500\\pi}{160\\pi}=28{,}125\\text{ s}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> ungefär 28,1 sekunder.</p></div>", "niva": "E", "traningsniva": 2, "arbetsinsats": 1, "t": "<p>Antag att en tom klotformad ballong fylls med den konstanta volymökningen \\(160\\pi\\,\\text{cm}^3/\\text{s}\\). Hur lång tid tar det tills radien är 15 cm?</p><span class=\"fig\"><svg style=\"width:100%;max-width:360px\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"Klotformad ballong med radien 15 centimeter\"><rect width=\"360\" height=\"230\" fill=\"white\"/><circle cx=\"170\" cy=\"110\" r=\"85\" fill=\"none\" stroke=\"#164e63\" stroke-width=\"2\"/><circle cx=\"170\" cy=\"110\" r=\"3\" fill=\"#164e63\"/><path d=\"M170 110H255\" stroke=\"#164e63\" stroke-width=\"2\"/><text x=\"206\" y=\"96\" text-anchor=\"middle\" fill=\"#172033\" font-size=\"17\">15 cm</text></svg></span>", "poang": "1/0/0", "ledtrad": "<p>Beräkna först volymen vid radien 15 cm. Hur kopplas volym, tid och konstant volymökning ihop?</p>"}],
+    "spelDelar": [{"etikett": "a", "fraga": "<p>Bestäm hur snabbt ballongens volym ökar vid detta ögonblick.</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klotets volym som en funktion av radien</p><div class=\"facit-matte\">\\[V=\\frac{4\\pi r^3}{3}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=4\\pi r^2\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(r=10\\) och \\(\\frac{dr}{dt}=0{,}40\\)</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=4\\pi\\cdot10^2\\cdot0{,}40=160\\pi\\approx503\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen ökar med \\(160\\pi\\approx503\\) cm³/s.</p></div>", "niva": "C", "traningsniva": 3, "arbetsinsats": 1}, {"etikett": "b", "fraga": "<p>Antag att en tom klotformad ballong fylls med den konstanta volymökningen \\(160\\pi\\,\\text{cm}^3/\\text{s}\\). Hur lång tid tar det tills radien är 15 cm?</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna volymen när radien är 15 cm</p><div class=\"facit-matte\">\\[V=\\frac{4\\pi\\cdot15^3}{3}=4500\\pi\\]</div></li><li><p class=\"facit-rubrik\">Dividera volymen med volymökningen per sekund</p><p>Volymen ökar hela tiden med \\(160\\pi\\) cm³/s.</p><div class=\"facit-matte\">\\[t=\\frac{4500\\pi}{160\\pi}=28{,}125\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det tar cirka 28,1 s.</p></div>", "niva": "E", "traningsniva": 2, "arbetsinsats": 1, "t": "<p>Antag att en tom klotformad ballong fylls med den konstanta volymökningen \\(160\\pi\\,\\text{cm}^3/\\text{s}\\). Hur lång tid tar det tills radien är 15 cm?</p><span class=\"fig\"><svg style=\"width:100%;max-width:360px\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"Klotformad ballong med radien 15 centimeter\"><rect width=\"360\" height=\"230\" fill=\"white\"/><circle cx=\"170\" cy=\"110\" r=\"85\" fill=\"none\" stroke=\"#164e63\" stroke-width=\"2\"/><circle cx=\"170\" cy=\"110\" r=\"3\" fill=\"#164e63\"/><path d=\"M170 110H255\" stroke=\"#164e63\" stroke-width=\"2\"/><text x=\"206\" y=\"96\" text-anchor=\"middle\" fill=\"#172033\" font-size=\"17\">15 cm</text></svg></span>", "poang": "1/0/0", "ledtrad": "<p>Beräkna först volymen vid radien 15 cm. Hur kopplas volym, tid och konstant volymökning ihop?</p>"}],
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -41840,7 +41840,7 @@ window.BANKMATO2 = [
     "geogebra": false,
     "t": "<p>En cylinder har konstant höjd 5 cm. Radien ökar med 0,20 cm/s. Hur snabbt ökar volymen när radien är 3 cm?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 270\" width=\"420\" height=\"270\" role=\"img\" aria-label=\"Cylinder med höjden 5 cm och radien 3 cm\" style=\"color:#243447\" font-family=\"sans-serif\" font-size=\"15\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#d4dce4\"/><path d=\"M120 75 L120 190 A80 22 0 0 0 280 190 L280 75\" fill=\"#e8f3fa\" stroke=\"#246b91\" stroke-width=\"2\"/><ellipse cx=\"200\" cy=\"75\" rx=\"80\" ry=\"22\" fill=\"#f3f9fc\" stroke=\"#246b91\" stroke-width=\"2\"/><path d=\"M120 190 A80 22 0 0 1 280 190\" fill=\"none\" stroke=\"#246b91\" stroke-dasharray=\"5 4\"/><line x1=\"200\" y1=\"75\" x2=\"280\" y2=\"75\" stroke=\"#243447\" stroke-width=\"2\"/><line x1=\"305\" y1=\"75\" x2=\"305\" y2=\"190\" stroke=\"#243447\"/><path d=\"M300 75h10 M300 190h10\" stroke=\"#243447\"/><line x1=\"240\" y1=\"47\" x2=\"240\" y2=\"70\" stroke=\"#65758b\" stroke-width=\"1\"/><text x=\"240\" y=\"40\" text-anchor=\"middle\" fill=\"#243447\">3 cm</text><text x=\"320\" y=\"138\" text-anchor=\"start\" fill=\"#243447\">5 cm</text><text x=\"200\" y=\"240\" text-anchor=\"middle\" fill=\"#243447\">Radien ökar, höjden är konstant</text></svg></span>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2\"><p>Höjden är konstant, så volymen är \\(V=5\\pi r^2\\). Kedjeregeln ger</p>\\[\\frac{dV}{dt}=10\\pi r\\frac{dr}{dt}.\\]<p>Vid \\(r=3\\) cm och \\(dr/dt=0{,}20\\) cm/s blir ökningen</p>\\[\\frac{dV}{dt}=10\\pi\\cdot3\\cdot0{,}20=6\\pi.\\]<p class=\"facit-svar\"><strong>Svar:</strong> volymen ökar med ungefär 18,8 cm³/s.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv volymen som en funktion av radien</p><div class=\"facit-matte\">\\[V=\\pi r^2h=5\\pi r^2\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=10\\pi r\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(r=3\\) och \\(\\frac{dr}{dt}=0{,}20\\)</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=10\\pi\\cdot3\\cdot0{,}20=6\\pi\\approx18{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen ökar med cirka 18,8 cm³/s.</p></div>",
     "familj": "Samband mellan förändringshastigheter",
     "formaga": [
       "procedur",
@@ -41851,7 +41851,7 @@ window.BANKMATO2 = [
     "rättSvar": 18.84955592153876,
     "tolerans": 0.05,
     "självrättning": true,
-    "ledtrad": "<p>Volymen är \\(V=\\pi r^2h\\) med konstant h. Derivera med avseende på tiden.</p>",
+    "ledtrad": "<p>Höjden är konstant. Skriv volymen som en funktion av bara radien.</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -42131,7 +42131,7 @@ window.BANKMATO2 = [
     "geogebra": true,
     "t": "<p>En cirkelformad mossfläck växer utåt. Radien ökar med 18 cm per år.</p><span class=\"fig\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"390\" height=\"230\" viewBox=\"0 0 390 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Cirkel med radien r markerad\">\n<rect x=\"1\" y=\"1\" width=\"388\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<circle cx=\"180\" cy=\"116\" r=\"76\" fill=\"#EAF4E8\" stroke=\"#5C7D58\" stroke-width=\"2.2\"/>\n<circle cx=\"180\" cy=\"116\" r=\"3.5\" fill=\"#2B2527\"/>\n<line x1=\"180\" y1=\"116\" x2=\"250\" y2=\"86\" stroke=\"#268FA3\" stroke-width=\"2.2\"/>\n<path d=\"M250 86 l-10 1 5 8 z\" fill=\"#268FA3\"/>\n<text x=\"216\" y=\"92\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#268FA3\">r</text>\n<text x=\"180\" y=\"214\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#5C575E\">cirkelns storlek förändras med tiden</text>\n</svg></span><p>Bestäm hur snabbt mossfläckens area ökar när radien är 75 cm.</p>",
     "kgInstruktion": "Svara i cm²/år.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Derivera arean.</strong> Eftersom \\(A=\\pi r^2\\) och radien beror på tiden ger kedjeregeln \\[\\frac{dA}{dt}=2\\pi r\\frac{dr}{dt}.\\]</p></li><li><p><strong>Sätt in värdena i centimeter.</strong> Med \\(r=75\\) cm och \\(dr/dt=18\\) cm/år får vi \\[\\frac{dA}{dt}=2\\pi\\cdot75\\cdot18=2700\\pi.\\]</p></li><li><p class=\"facit-svar\"><strong>Svar:</strong> Arean ökar med \\(2700\\pi\\approx8500\\) cm²/år.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv arean som en funktion av radien</p><div class=\"facit-matte\">\\[A=\\pi r^2\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi r\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(r=75\\) och \\(\\frac{dr}{dt}=18\\)</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi\\cdot75\\cdot18=2700\\pi\\approx8500\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean ökar med \\(2700\\pi\\approx8500\\) cm²/år.</p></div>",
     "familj": "Samband mellan förändringshastigheter",
     "formaga": [
       "procedur",
@@ -42142,7 +42142,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "forandringshastigheter__samband_mellan_forandringshastigheter",
-    "ledtrad": "<p>Arean är \\(A=\\pi r^2\\). Derivera med avseende på tiden: \\(\\frac{dA}{dt}=2\\pi r\\frac{dr}{dt}\\).</p>",
+    "ledtrad": "<p>Skriv arean som en funktion av radien. Radien beror på tiden, så vilken deriveringsregel behövs?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -42162,7 +42162,7 @@ window.BANKMATO2 = [
     "geogebra": true,
     "t": "<p>En tunn oljefläck på vattenytan antas vara cirkelformad. Vid ett visst ögonblick är radien 8,0 m och fläckens area ökar med 40 m²/min.</p><span class=\"fig\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"390\" height=\"230\" viewBox=\"0 0 390 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Cirkel med radien r markerad\">\n<rect x=\"1\" y=\"1\" width=\"388\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<circle cx=\"180\" cy=\"116\" r=\"76\" fill=\"#EAF4E8\" stroke=\"#5C7D58\" stroke-width=\"2.2\"/>\n<circle cx=\"180\" cy=\"116\" r=\"3.5\" fill=\"#2B2527\"/>\n<line x1=\"180\" y1=\"116\" x2=\"250\" y2=\"86\" stroke=\"#268FA3\" stroke-width=\"2.2\"/>\n<path d=\"M250 86 l-10 1 5 8 z\" fill=\"#268FA3\"/>\n<text x=\"216\" y=\"92\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#268FA3\">r</text>\n<text x=\"180\" y=\"214\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#5C575E\">cirkelns storlek förändras med tiden</text>\n</svg></span><p>Bestäm hur snabbt radien ökar vid detta ögonblick.</p>",
     "kgInstruktion": "Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2\"><p>Arean är \\(A=\\pi r^2\\). Radien beror på tiden, så kedjeregeln ger</p>\\[\\frac{dA}{dt}=2\\pi r\\frac{dr}{dt}.\\]<p>Sätt in areans ökning 40 m²/min och radien 8,0 m:</p>\\[40=16\\pi\\frac{dr}{dt}.\\]\\[\\frac{dr}{dt}=\\frac{40}{16\\pi}\\approx0{,}80\\text{ m/min}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> radien ökar med 0,80 m/min.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv arean som en funktion av radien</p><div class=\"facit-matte\">\\[A=\\pi r^2\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi r\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(\\frac{dA}{dt}=40\\) och \\(r=8{,}0\\)</p><div class=\"facit-matte\">\\[40=16\\pi\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(\\frac{dr}{dt}\\)</p><div class=\"facit-matte\">\\[\\frac{dr}{dt}=\\frac{40}{16\\pi}\\approx0{,}80\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radien ökar med cirka 0,80 m/min.</p></div>",
     "familj": "Samband mellan förändringshastigheter",
     "formaga": [
       "procedur",
@@ -42174,7 +42174,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "forandringshastigheter__samband_mellan_forandringshastigheter",
-    "ledtrad": "<p>Arean är \\(A=\\pi r^2\\). Derivera med avseende på tiden: \\(\\frac{dA}{dt}=2\\pi r\\frac{dr}{dt}\\). Lös ut \\(dr/dt\\).</p>",
+    "ledtrad": "<p>Hur hänger areans och radiens förändringshastigheter ihop? Vilken av dem är given?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -42227,7 +42227,7 @@ window.BANKMATO2 = [
     "geogebra": true,
     "t": "<p>En klotformad ballong blåses upp. Radien ökar med 0,60 cm/s.</p><span class=\"fig\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"390\" height=\"240\" viewBox=\"0 0 390 240\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Klot med radien r markerad\">\n<rect x=\"1\" y=\"1\" width=\"388\" height=\"238\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<circle cx=\"182\" cy=\"118\" r=\"76\" fill=\"#E6F1F7\" stroke=\"#527C91\" stroke-width=\"2.2\"/>\n<ellipse cx=\"182\" cy=\"118\" rx=\"76\" ry=\"25\" fill=\"none\" stroke=\"#9DB7C4\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/>\n<line x1=\"182\" y1=\"118\" x2=\"242\" y2=\"74\" stroke=\"#268FA3\" stroke-width=\"2.2\"/>\n<path d=\"M242 74 l-10 2 6 8 z\" fill=\"#268FA3\"/>\n<text x=\"216\" y=\"88\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#268FA3\">r</text>\n</svg></span><p>Hur snabbt ökar ballongens volym när radien är 12 cm?</p>",
     "kgInstruktion": "Svara i cm³/s.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Volymen av ett klot är</p></li><li><p>\\[V=\\frac{4\\pi r^3}{3}.\\]</p></li><li><p>Eftersom \\(V\\) beror på \\(r\\), som i sin tur beror på tiden, använder vi <strong>kedjeregeln från formelbladet</strong>:</p></li><li><p>\\[\\frac{dV}{dt}=\\frac{dV}{dr}\\frac{dr}{dt}.\\]</p></li><li><p>\\[\\frac{dV}{dr}=4\\pi r^2.\\]</p></li><li><p>Vid \\(r=12\\) cm och \\(dr/dt=0{,}60\\) cm/s:</p></li><li><p>\\[\\frac{dV}{dt}=4\\pi\\cdot12^2\\cdot0{,}60=345{,}6\\pi\\approx1086.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen ökar med ungefär \\(\\boxed{1{,}09\\cdot10^3\\text{ cm}^3/\\text{s}}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klotets volym som en funktion av radien</p><div class=\"facit-matte\">\\[V=\\frac{4\\pi r^3}{3}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=4\\pi r^2\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(r=12\\) och \\(\\frac{dr}{dt}=0{,}60\\)</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=4\\pi\\cdot12^2\\cdot0{,}60=345{,}6\\pi\\approx1086\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen ökar med \\(345{,}6\\pi\\approx1086\\) cm³/s.</p></div>",
     "familj": "Samband mellan förändringshastigheter",
     "formaga": [
       "procedur",
@@ -42238,7 +42238,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "forandringshastigheter__samband_mellan_forandringshastigheter",
-    "ledtrad": "<p>Volymen är \\(V=\\frac{4\\pi r^3}{3}\\). Derivera med avseende på tiden: \\(\\frac{dV}{dt}=4\\pi r^2\\frac{dr}{dt}\\).</p>",
+    "ledtrad": "<p>Skriv volymen som en funktion av radien. Radien beror på tiden, så vilken deriveringsregel behövs?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -42258,7 +42258,7 @@ window.BANKMATO2 = [
     "geogebra": true,
     "t": "<p>En klotformad isbit smälter. När radien är 5,0 cm minskar isbitens yta med 20 cm²/min.</p><span class=\"fig\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"390\" height=\"240\" viewBox=\"0 0 390 240\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Klot med radien r markerad\">\n<rect x=\"1\" y=\"1\" width=\"388\" height=\"238\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<circle cx=\"182\" cy=\"118\" r=\"76\" fill=\"#E6F1F7\" stroke=\"#527C91\" stroke-width=\"2.2\"/>\n<ellipse cx=\"182\" cy=\"118\" rx=\"76\" ry=\"25\" fill=\"none\" stroke=\"#9DB7C4\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/>\n<line x1=\"182\" y1=\"118\" x2=\"242\" y2=\"74\" stroke=\"#268FA3\" stroke-width=\"2.2\"/>\n<path d=\"M242 74 l-10 2 6 8 z\" fill=\"#268FA3\"/>\n<text x=\"216\" y=\"88\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#268FA3\">r</text>\n</svg></span><p>Bestäm hur snabbt radien minskar vid detta ögonblick.</p>",
     "kgInstruktion": "Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2\"><p>Klotets yta är \\(A=4\\pi r^2\\). Derivering med avseende på tiden ger</p>\\[\\frac{dA}{dt}=8\\pi r\\frac{dr}{dt}.\\]<p>Ytan minskar, så \\(dA/dt=-20\\) cm²/min. Vid radien 5,0 cm får vi</p>\\[-20=40\\pi\\frac{dr}{dt}.\\]\\[\\frac{dr}{dt}=-\\frac{1}{2\\pi}\\approx-0{,}16\\text{ cm/min}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> radien minskar med 0,16 cm/min. Minustecknet i derivatan visar att radien minskar.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv klotets yta som en funktion av radien</p><div class=\"facit-matte\">\\[A=4\\pi r^2\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=8\\pi r\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Ytan minskar, så \\(\\frac{dA}{dt}=-20\\)</p><div class=\"facit-matte\">\\[-20=8\\pi\\cdot5{,}0\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(\\frac{dr}{dt}\\)</p><div class=\"facit-matte\">\\[\\frac{dr}{dt}=-\\frac{20}{40\\pi}\\approx-0{,}16\\]</div><p>Minustecknet visar att radien minskar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radien minskar med cirka 0,16 cm/min.</p></div>",
     "familj": "Samband mellan förändringshastigheter",
     "formaga": [
       "procedur",
@@ -42270,7 +42270,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "forandringshastigheter__samband_mellan_forandringshastigheter",
-    "ledtrad": "<p>Klotets yta är \\(A=4\\pi r^2\\). Derivera med avseende på tiden och lös ut \\(dr/dt\\).</p>",
+    "ledtrad": "<p>Skriv klotets yta som en funktion av radien. Vilket tecken har förändringshastigheten när ytan minskar?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -42291,7 +42291,7 @@ window.BANKMATO2 = [
     "geogebra": true,
     "t": "<p>En kubformad modell förstoras så att sidlängden ökar med 0,30 cm/s.</p><span class=\"fig\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"390\" height=\"245\" viewBox=\"0 0 390 245\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Kub med sidlängden s markerad\">\n<rect x=\"1\" y=\"1\" width=\"388\" height=\"243\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<polygon points=\"125,78 238,78 292,42 180,42\" fill=\"#F0F5F7\" stroke=\"#5C6570\" stroke-width=\"2\"/>\n<polygon points=\"238,78 292,42 292,154 238,190\" fill=\"#E2EDF1\" stroke=\"#5C6570\" stroke-width=\"2\"/>\n<rect x=\"125\" y=\"78\" width=\"113\" height=\"112\" fill=\"#EAF3F6\" stroke=\"#5C6570\" stroke-width=\"2\"/>\n<line x1=\"125\" y1=\"207\" x2=\"238\" y2=\"207\" stroke=\"#268FA3\" stroke-width=\"2\"/>\n<path d=\"M125 207 l9 -5 v10 z\" fill=\"#268FA3\"/><path d=\"M238 207 l-9 -5 v10 z\" fill=\"#268FA3\"/>\n<text x=\"182\" y=\"226\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#268FA3\">s</text>\n</svg></span><p>Bestäm hur snabbt kubens volym ökar när sidlängden är 8,0 cm.</p>",
     "kgInstruktion": "Svara i cm³/s.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt sidlängden vara \\(s\\).</p></li><li><p>Volymen är \\(V=s^3\\), alltså</p></li><li><p>\\[\\frac{dV}{ds}=3s^2.\\]</p></li><li><p><strong>Kedjeregeln från formelbladet</strong> ger</p></li><li><p>\\[\\frac{dV}{dt}=\\frac{dV}{ds}\\frac{ds}{dt}=3s^2\\frac{ds}{dt}.\\]</p></li><li><p>Vid \\(s=8,0\\) cm och \\(ds/dt=0{,}30\\) cm/s:</p></li><li><p>\\[\\frac{dV}{dt}=3\\cdot8^2\\cdot0{,}30=57{,}6.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen ökar med \\(\\boxed{57{,}6\\text{ cm}^3/\\text{s}}\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv volymen som en funktion av sidlängden</p><div class=\"facit-matte\">\\[V=s^3\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=3s^2\\cdot\\frac{ds}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(s=8{,}0\\) och \\(\\frac{ds}{dt}=0{,}30\\)</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=3\\cdot8{,}0^2\\cdot0{,}30=57{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen ökar med 57,6 cm³/s.</p></div>",
     "familj": "Samband mellan förändringshastigheter",
     "formaga": [
       "procedur",
@@ -42302,7 +42302,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "forandringshastigheter__samband_mellan_forandringshastigheter",
-    "ledtrad": "<p>Volymen är \\(V=s^3\\). Derivera med avseende på tiden: \\(\\frac{dV}{dt}=3s^2\\frac{ds}{dt}\\).</p>",
+    "ledtrad": "<p>Skriv volymen som en funktion av sidlängden. Sidlängden beror på tiden, så vilken deriveringsregel behövs?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -42353,7 +42353,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "t": "<p>En kvadratisk ljusbild på en vägg växer men behåller sin form. När sidlängden är 3,0 m ökar bildens area med 1,8 m²/s.</p><span class=\"fig\"><svg style=\"width:100%;max-width:360px\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"Kvadratisk ljusbild med sidlängden s lika med 3,0 meter\"><rect width=\"360\" height=\"230\" fill=\"white\"/><rect x=\"105\" y=\"25\" width=\"150\" height=\"150\" fill=\"#dbeafe\" stroke=\"#164e63\" stroke-width=\"2\"/><path d=\"M105 185v15M255 185v15M105 193H255\" fill=\"none\" stroke=\"#164e63\" stroke-width=\"2\"/><text x=\"180\" y=\"222\" text-anchor=\"middle\" fill=\"#172033\" font-size=\"17\">s = 3,0 m</text></svg></span><p>a) Bestäm \\(dA/ds\\) när \\(s=3,0\\) m.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm hur snabbt sidlängden ökar vid samma ögonblick.</p>",
-    "s": "<div class=\"facit-v2\"><p><strong>a)</strong></p><div class=\"facit-v2\"><p>En kvadrat med sidan \\(s\\) har arean \\(A=s^2\\). Derivera med avseende på sidan:</p>\\[\\frac{dA}{ds}=2s.\\]<p>Vid \\(s=3{,}0\\) m blir värdet \\(2\\cdot3{,}0=6{,}0\\) m. Enheten är m²/m = m.</p></div><p><strong>b)</strong></p><div class=\"facit-v2\"><p>Arean är \\(A=s^2\\), och sidan förändras med tiden. Kedjeregeln ger</p>\\[\\frac{dA}{dt}=2s\\frac{ds}{dt}.\\]<p>Sätt in \\(s=3{,}0\\) m och areans ökning 1,8 m²/s:</p>\\[1{,}8=6{,}0\\frac{ds}{dt}.\\]\\[\\frac{ds}{dt}=\\frac{1{,}8}{6{,}0}=0{,}30\\text{ m/s}.\\]<p>Sidlängden ökar alltså med 0,30 m varje sekund.</p></div><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(\\frac{dA}{ds}=6{,}0\\) m. b) Sidlängden ökar med 0,30 m/s.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera arean med avseende på sidlängden</p><div class=\"facit-matte\">\\[A=s^2\\]</div><div class=\"facit-matte\">\\[\\frac{dA}{ds}=2s\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(s=3{,}0\\)</p><div class=\"facit-matte\">\\[\\frac{dA}{ds}=2\\cdot3{,}0=6{,}0\\]</div><p>Enheten är m²/m, alltså m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{dA}{ds}=6{,}0\\) m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\frac{dA}{dt}=\\frac{dA}{ds}\\cdot\\frac{ds}{dt}\\)</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2s\\cdot\\frac{ds}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(\\frac{dA}{dt}=1{,}8\\) och \\(s=3{,}0\\)</p><div class=\"facit-matte\">\\[1{,}8=6{,}0\\cdot\\frac{ds}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{ds}{dt}=\\frac{1{,}8}{6{,}0}=0{,}30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sidlängden ökar med 0,30 m/s.</p></div></div></div>",
     "familj": "Samband mellan förändringshastigheter",
     "formaga": [
       "procedur",
@@ -42382,10 +42382,10 @@ window.BANKMATO2 = [
       "b"
     ],
     "familjNyckel": "forandringshastigheter__samband_mellan_forandringshastigheter",
-    "ledtrad": "<p>Arean är \\(A=s^2\\). Derivera med avseende på tiden. \\(\\frac{dA}{dt}=\\frac{dA}{ds}\\cdot\\frac{ds}{dt}\\).</p>",
+    "ledtrad": "<p>Skriv arean som en funktion av sidlängden. Hur hänger \\(\\frac{dA}{dt}\\), \\(\\frac{dA}{ds}\\) och \\(\\frac{ds}{dt}\\) ihop?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>En kvadratisk ljusbild på en vägg växer men behåller sin form. När sidlängden är 3,0 m ökar bildens area med 1,8 m²/s.</p><span class=\"fig\"><svg style=\"width:100%;max-width:360px\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"Kvadratisk ljusbild med sidlängden s lika med 3,0 meter\"><rect width=\"360\" height=\"230\" fill=\"white\"/><rect x=\"105\" y=\"25\" width=\"150\" height=\"150\" fill=\"#dbeafe\" stroke=\"#164e63\" stroke-width=\"2\"/><path d=\"M105 185v15M255 185v15M105 193H255\" fill=\"none\" stroke=\"#164e63\" stroke-width=\"2\"/><text x=\"180\" y=\"222\" text-anchor=\"middle\" fill=\"#172033\" font-size=\"17\">s = 3,0 m</text></svg></span>",
-    "spelDelar": [{"etikett": "a", "fraga": "<p>Bestäm \\(dA/ds\\) när \\(s=3,0\\) m.</p>", "s": "<div class=\"facit-v2\"><p>En kvadrat med sidan \\(s\\) har arean \\(A=s^2\\). Derivera med avseende på sidan:</p>\\[\\frac{dA}{ds}=2s.\\]<p>Vid \\(s=3{,}0\\) m blir värdet \\(2\\cdot3{,}0=6{,}0\\) m. Enheten är m²/m = m.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{dA}{ds}=6{,}0\\) m.</p></div>", "niva": "E", "traningsniva": 2, "arbetsinsats": 1, "poang": "1/0/0", "ledtrad": "<p>Skriv kvadratens area som en funktion av sidlängden och derivera med avseende på sidan.</p>"}, {"etikett": "b", "fraga": "<p>Bestäm hur snabbt sidlängden ökar.</p>", "s": "<div class=\"facit-v2\"><p>Arean är \\(A=s^2\\), och sidan förändras med tiden. Kedjeregeln ger</p>\\[\\frac{dA}{dt}=2s\\frac{ds}{dt}.\\]<p>Sätt in \\(s=3{,}0\\) m och areans ökning 1,8 m²/s:</p>\\[1{,}8=6{,}0\\frac{ds}{dt}.\\]\\[\\frac{ds}{dt}=\\frac{1{,}8}{6{,}0}=0{,}30\\text{ m/s}.\\]<p>Sidlängden ökar alltså med 0,30 m varje sekund.</p><p class=\"facit-svar\"><strong>Svar:</strong> Sidlängden ökar med 0,30 m/s.</p></div>", "niva": "C", "traningsniva": 3, "arbetsinsats": 1}],
+    "spelDelar": [{"etikett": "a", "fraga": "<p>Bestäm \\(dA/ds\\) när \\(s=3,0\\) m.</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera arean med avseende på sidlängden</p><div class=\"facit-matte\">\\[A=s^2\\]</div><div class=\"facit-matte\">\\[\\frac{dA}{ds}=2s\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(s=3{,}0\\)</p><div class=\"facit-matte\">\\[\\frac{dA}{ds}=2\\cdot3{,}0=6{,}0\\]</div><p>Enheten är m²/m, alltså m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{dA}{ds}=6{,}0\\) m.</p></div>", "niva": "E", "traningsniva": 2, "arbetsinsats": 1, "poang": "1/0/0", "ledtrad": "<p>Skriv kvadratens area som en funktion av sidlängden och derivera med avseende på sidan.</p>"}, {"etikett": "b", "fraga": "<p>Bestäm hur snabbt sidlängden ökar.</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\frac{dA}{dt}=\\frac{dA}{ds}\\cdot\\frac{ds}{dt}\\)</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2s\\cdot\\frac{ds}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(\\frac{dA}{dt}=1{,}8\\) och \\(s=3{,}0\\)</p><div class=\"facit-matte\">\\[1{,}8=6{,}0\\cdot\\frac{ds}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{ds}{dt}=\\frac{1{,}8}{6{,}0}=0{,}30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sidlängden ökar med 0,30 m/s.</p></div>", "niva": "C", "traningsniva": 3, "arbetsinsats": 1}],
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -42409,7 +42409,7 @@ window.BANKMATO2 = [
     "geogebra": true,
     "t": "<p>En cylindrisk bassäng har den konstanta höjden 1,5 m. Bassängens radie ökar med 4,0 cm/min när den vecklas ut.</p><span class=\"fig\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"390\" height=\"255\" viewBox=\"0 0 390 255\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Cylinder med radie r och fast höjd h\">\n<rect x=\"1\" y=\"1\" width=\"388\" height=\"253\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<ellipse cx=\"185\" cy=\"60\" rx=\"78\" ry=\"24\" fill=\"#E8F3F6\" stroke=\"#527C91\" stroke-width=\"2\"/>\n<path d=\"M107 60 L107 188 M263 60 L263 188\" stroke=\"#527C91\" stroke-width=\"2\"/>\n<ellipse cx=\"185\" cy=\"188\" rx=\"78\" ry=\"24\" fill=\"#E8F3F6\" stroke=\"#527C91\" stroke-width=\"2\"/>\n<line x1=\"185\" y1=\"60\" x2=\"250\" y2=\"60\" stroke=\"#268FA3\" stroke-width=\"2\"/>\n<path d=\"M250 60 l-9 -5 v10 z\" fill=\"#268FA3\"/>\n<text x=\"218\" y=\"50\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#268FA3\">r</text>\n<line x1=\"287\" y1=\"60\" x2=\"287\" y2=\"188\" stroke=\"#5C575E\" stroke-width=\"1.6\"/>\n<path d=\"M287 60 l-5 9 h10 z M287 188 l-5 -9 h10 z\" fill=\"#5C575E\"/>\n<text x=\"300\" y=\"129\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#5C575E\">h</text>\n</svg></span><p>Bestäm hur snabbt bassängens volym ökar när radien är 2,0 m.</p>",
     "kgInstruktion": "Svara i m³/min.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Eftersom höjden är konstant kan volymen skrivas som en funktion av radien:</p></li><li><p>\\[V=\\pi r^2h=1{,}5\\pi r^2.\\]</p></li><li><p>Då</p></li><li><p>\\[\\frac{dV}{dr}=3\\pi r.\\]</p></li><li><p>Omvandla först \\(4{,}0\\) cm/min till \\(0{,}040\\) m/min.</p></li><li><p><strong>Kedjeregeln från formelbladet</strong> ger</p></li><li><p>\\[\\frac{dV}{dt}=\\frac{dV}{dr}\\frac{dr}{dt}=3\\pi\\cdot2{,}0\\cdot0{,}040=0{,}24\\pi.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen ökar med ungefär \\(\\boxed{0{,}75\\text{ m}^3/\\text{min}}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv radiens ökning i meter per minut</p><div class=\"facit-matte\">\\[\\frac{dr}{dt}=0{,}040\\]</div></li><li><p class=\"facit-rubrik\">Skriv volymen som en funktion av radien</p><div class=\"facit-matte\">\\[V=\\pi r^2h=1{,}5\\pi r^2\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=3\\pi r\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(r=2{,}0\\) och \\(\\frac{dr}{dt}=0{,}040\\)</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=3\\pi\\cdot2{,}0\\cdot0{,}040=0{,}24\\pi\\approx0{,}75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen ökar med cirka 0,75 m³/min.</p></div>",
     "familj": "Samband mellan förändringshastigheter",
     "formaga": [
       "procedur",
@@ -42420,7 +42420,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "forandringshastigheter__samband_mellan_forandringshastigheter",
-    "ledtrad": "<p>Volymen är \\(V=\\pi r^2h\\) med konstant h. Derivera med avseende på tiden. Tänk på enheterna: radien ökar i cm/min men höjden är i m.</p>",
+    "ledtrad": "<p>Höjden är konstant, så volymen beror bara på radien. Vilka enheter har måtten?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -42440,7 +42440,7 @@ window.BANKMATO2 = [
   "geogebra": true,
   "t": "<p>En hög med sand behåller formen av en kon där höjden hela tiden är tre gånger basradien, alltså \\(h=3r\\).</p><span class=\"fig\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"390\" height=\"260\" viewBox=\"0 0 390 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Kon med höjden h och basradien r\">\n<rect x=\"1\" y=\"1\" width=\"388\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<path d=\"M185 35 L95 205 L275 205 Z\" fill=\"#F4EFE2\" stroke=\"#8B7655\" stroke-width=\"2\"/>\n<ellipse cx=\"185\" cy=\"205\" rx=\"90\" ry=\"20\" fill=\"#EFE4C7\" stroke=\"#8B7655\" stroke-width=\"2\"/>\n<line x1=\"185\" y1=\"35\" x2=\"185\" y2=\"205\" stroke=\"#5C575E\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/>\n\n<line x1=\"185\" y1=\"205\" x2=\"270\" y2=\"205\" stroke=\"#268FA3\" stroke-width=\"2\"/>\n<path d=\"M270 205 l-9 -5 v10 z\" fill=\"#268FA3\"/>\n<text x=\"226\" y=\"195\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#268FA3\">r</text>\n<text x=\"195\" y=\"123\" font-family=\"sans-serif\" font-size=\"14\" stroke=\"#fff\" stroke-width=\"3.6\" stroke-linejoin=\"round\" fill=\"#fff\">h = 3r</text><text x=\"195\" y=\"123\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#5C575E\">h = 3r</text></svg></span><p>Sand tillförs med 0,12 m³/min. Bestäm hur snabbt basradien ökar när \\(r=0{,}80\\) m.</p>",
   "kgInstruktion": "Avrunda till fyra decimaler.",
-  "s": "<div class=\"facit-v2\"><p>Eftersom \\(h=3r\\) är konens volym \\(V=\\pi r^2h/3=\\pi r^3\\). Derivera med avseende på tiden:</p><p>\\[\\frac{dV}{dt}=3\\pi r^2\\frac{dr}{dt}.\\]</p><p>Vid \\(r=0{,}80\\) m får vi \\[\\frac{dr}{dt}=\\frac{0{,}12}{3\\pi\\cdot0{,}80^2}\\approx0{,}0199\\text{ m/min}.\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> 0,0199 m/min, vilket motsvarar cirka 1,99 cm/min. Tiden mäts i minuter.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv konens volym med bara \\(r\\)</p><div class=\"facit-matte\">\\[V=\\frac{\\pi r^2h}{3}=\\frac{\\pi r^2\\cdot3r}{3}=\\pi r^3\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=3\\pi r^2\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(\\frac{dV}{dt}=0{,}12\\) och \\(r=0{,}80\\)</p><div class=\"facit-matte\">\\[0{,}12=3\\pi\\cdot0{,}80^2\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(\\frac{dr}{dt}\\)</p><div class=\"facit-matte\">\\[\\frac{dr}{dt}=\\frac{0{,}12}{3\\pi\\cdot0{,}80^2}\\approx0{,}0199\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Basradien ökar med cirka 0,0199 m/min, alltså knappt 2 cm/min.</p></div>",
   "familj": "Samband mellan förändringshastigheter",
   "formaga": [
     "procedur",
@@ -42452,7 +42452,7 @@ window.BANKMATO2 = [
   "självrättning": true,
   "svarFormat": "numeriskt",
   "familjNyckel": "forandringshastigheter__samband_mellan_forandringshastigheter",
-  "ledtrad": "<p>Skriv konens volym med bara r, eftersom \\(h=3r\\). Derivera med avseende på tiden och lös ut \\(dr/dt\\).</p>",
+  "ledtrad": "<p>Både radien och höjden ändras. Använd \\(h=3r\\) för att skriva volymen med bara \\(r\\).</p>",
   "traningsniva": 4,
   "arbetsinsats": 2,
   "omrTidigare": [
@@ -42473,7 +42473,7 @@ window.BANKMATO2 = [
   "geogebra": true,
   "t": "<p>Ett radarsystem söker av ett cirkelformat område. Sökningens radie ökar med 0,40 km/min.</p><span class=\"fig\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"390\" height=\"230\" viewBox=\"0 0 390 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Cirkel med radien r markerad\">\n<rect x=\"1\" y=\"1\" width=\"388\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<circle cx=\"180\" cy=\"116\" r=\"76\" fill=\"#EAF4E8\" stroke=\"#5C7D58\" stroke-width=\"2.2\"/>\n<circle cx=\"180\" cy=\"116\" r=\"3.5\" fill=\"#2B2527\"/>\n<line x1=\"180\" y1=\"116\" x2=\"250\" y2=\"86\" stroke=\"#268FA3\" stroke-width=\"2.2\"/>\n<path d=\"M250 86 l-10 1 5 8 z\" fill=\"#268FA3\"/>\n<text x=\"216\" y=\"92\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#268FA3\">r</text>\n<text x=\"180\" y=\"214\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#5C575E\">cirkelns storlek förändras med tiden</text>\n</svg></span><p>När radien är 6,0 km:</p><p>a) Bestäm \\(dA/dr\\),<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm hur snabbt det avsökta området ökar.</p>",
   "kgInstruktion": "Avrunda till en decimal: i km i a) och i km²/min i b).",
-  "s": "<div class=\"facit-v2\"><strong>a)</strong><div class=\"facit-v2\"><p>Cirkelns area är \\(A=\\pi r^2\\). Derivering med avseende på radien ger \\(dA/dr=2\\pi r\\).</p><p>Vid \\(r=6{,}0\\) km är \\(dA/dr=12\\pi\\approx37{,}7\\) km. Enheten är km²/km = km.</p></div><strong>b)</strong><div class=\"facit-v2\"><p>Använd \\(A=\\pi r^2\\) och kedjeregeln:</p><p>\\[\\frac{dA}{dt}=2\\pi r\\frac{dr}{dt}.\\]</p><p>Vid \\(r=6{,}0\\) km och \\(dr/dt=0{,}40\\) km/min blir ökningen \\(4{,}8\\pi\\approx15{,}1\\) km²/min.</p></div><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(\\frac{dA}{dr}=12\\pi\\approx37{,}7\\) km. b) Arean ökar med \\(4{,}8\\pi\\approx15{,}1\\) km²/min.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera arean med avseende på radien</p><div class=\"facit-matte\">\\[A=\\pi r^2\\]</div><div class=\"facit-matte\">\\[\\frac{dA}{dr}=2\\pi r\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(r=6{,}0\\)</p><div class=\"facit-matte\">\\[\\frac{dA}{dr}=2\\pi\\cdot6{,}0=12\\pi\\approx37{,}7\\]</div><p>Enheten är km²/km, alltså km.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{dA}{dr}=12\\pi\\approx37{,}7\\) km.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\frac{dA}{dt}=\\frac{dA}{dr}\\cdot\\frac{dr}{dt}\\)</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi r\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(r=6{,}0\\) och \\(\\frac{dr}{dt}=0{,}40\\)</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi\\cdot6{,}0\\cdot0{,}40=4{,}8\\pi\\approx15{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean ökar med \\(4{,}8\\pi\\approx15{,}1\\) km²/min.</p></div></div></div>",
   "familj": "Samband mellan förändringshastigheter",
   "formaga": [
     "procedur",
@@ -42502,14 +42502,14 @@ window.BANKMATO2 = [
     "numeriskt"
   ],
   "familjNyckel": "forandringshastigheter__samband_mellan_forandringshastigheter",
-  "ledtrad": "<p>Arean är \\(A=\\pi r^2\\). Derivera med avseende på tiden: \\(\\frac{dA}{dt}=2\\pi r\\frac{dr}{dt}\\).</p>",
+  "ledtrad": "<p>Skriv arean som en funktion av radien. Hur hänger \\(\\frac{dA}{dt}\\), \\(\\frac{dA}{dr}\\) och \\(\\frac{dr}{dt}\\) ihop?</p>",
   "spelDelning": "deluppgifter",
   "spelIntro": "<p>Ett radarsystem söker av ett cirkelformat område. Sökningens radie ökar med 0,40 km/min.</p><p>När radien är 6,0 km:</p><span class=\"fig\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"390\" height=\"230\" viewBox=\"0 0 390 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Cirkel med radien r markerad\">\n<rect x=\"1\" y=\"1\" width=\"388\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<circle cx=\"180\" cy=\"116\" r=\"76\" fill=\"#EAF4E8\" stroke=\"#5C7D58\" stroke-width=\"2.2\"/>\n<circle cx=\"180\" cy=\"116\" r=\"3.5\" fill=\"#2B2527\"/>\n<line x1=\"180\" y1=\"116\" x2=\"250\" y2=\"86\" stroke=\"#268FA3\" stroke-width=\"2.2\"/>\n<path d=\"M250 86 l-10 1 5 8 z\" fill=\"#268FA3\"/>\n<text x=\"216\" y=\"92\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#268FA3\">r</text>\n<text x=\"180\" y=\"214\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#5C575E\">cirkelns storlek förändras med tiden</text>\n</svg></span>",
   "spelDelar": [{
       "etikett": "a",
       "fraga": "<p>Bestäm \\(dA/dr\\) när radien är 6,0 km.</p>",
       "kgInstruktion": "Avrunda till en decimal.",
-      "s": "<div class=\"facit-v2\"><p>Cirkelns area är \\(A=\\pi r^2\\). Derivering med avseende på radien ger \\(dA/dr=2\\pi r\\).</p><p>Vid \\(r=6{,}0\\) km är \\(dA/dr=12\\pi\\approx37{,}7\\) km. Enheten är km²/km = km.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{dA}{dr}=12\\pi\\approx37{,}7\\) km.</p></div>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera arean med avseende på radien</p><div class=\"facit-matte\">\\[A=\\pi r^2\\]</div><div class=\"facit-matte\">\\[\\frac{dA}{dr}=2\\pi r\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(r=6{,}0\\)</p><div class=\"facit-matte\">\\[\\frac{dA}{dr}=2\\pi\\cdot6{,}0=12\\pi\\approx37{,}7\\]</div><p>Enheten är km²/km, alltså km.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{dA}{dr}=12\\pi\\approx37{,}7\\) km.</p></div>",
       "niva": "E",
       "poang": "1/0/0",
       "traningsniva": 2,
@@ -42519,7 +42519,7 @@ window.BANKMATO2 = [
       "etikett": "b",
       "fraga": "<p>Bestäm hur snabbt det avsökta områdets area ökar när radien är 6,0 km.</p>",
       "kgInstruktion": "Avrunda till en decimal.",
-      "s": "<div class=\"facit-v2\"><p>Använd \\(A=\\pi r^2\\) och kedjeregeln:</p><p>\\[\\frac{dA}{dt}=2\\pi r\\frac{dr}{dt}.\\]</p><p>Vid \\(r=6{,}0\\) km och \\(dr/dt=0{,}40\\) km/min blir ökningen \\(4{,}8\\pi\\approx15{,}1\\) km²/min.</p><p class=\"facit-svar\"><strong>Svar:</strong> Arean ökar med \\(4{,}8\\pi\\approx15{,}1\\) km²/min.</p></div>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\frac{dA}{dt}=\\frac{dA}{dr}\\cdot\\frac{dr}{dt}\\)</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi r\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(r=6{,}0\\) och \\(\\frac{dr}{dt}=0{,}40\\)</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi\\cdot6{,}0\\cdot0{,}40=4{,}8\\pi\\approx15{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean ökar med \\(4{,}8\\pi\\approx15{,}1\\) km²/min.</p></div>",
       "niva": "C",
       "traningsniva": 3,
       "arbetsinsats": 1
@@ -42545,8 +42545,8 @@ window.BANKMATO2 = [
     "poang": "0/3/0",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>När en sten träffar en stilla vattenyta sprids en cirkelformad våg utåt. Omkretsen av den yttersta vågfronten ökar med 5,0 m/s.</p><span class=\"fig\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"390\" height=\"235\" viewBox=\"0 0 390 235\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Cirkelformad våg med radien r\">\n<rect x=\"1\" y=\"1\" width=\"388\" height=\"233\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<circle cx=\"182\" cy=\"116\" r=\"76\" fill=\"#EEF7FA\" stroke=\"#527C91\" stroke-width=\"2.3\"/>\n<circle cx=\"182\" cy=\"116\" r=\"58\" fill=\"none\" stroke=\"#A7C6D3\" stroke-width=\"1.2\"/>\n<circle cx=\"182\" cy=\"116\" r=\"40\" fill=\"none\" stroke=\"#C8DDE5\" stroke-width=\"1.2\"/>\n<line x1=\"182\" y1=\"116\" x2=\"252\" y2=\"116\" stroke=\"#268FA3\" stroke-width=\"2.2\"/>\n<path d=\"M252 116 l-9 -5 v10 z\" fill=\"#268FA3\"/>\n<text x=\"216\" y=\"106\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#268FA3\">r</text>\n<text x=\"182\" y=\"218\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#5C575E\">den yttersta vågfronten är en cirkel</text>\n</svg></span><p>När vågfrontens radie är 4,0 m:</p><p>a) Bestäm hur snabbt radien ökar,<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm hur snabbt arean innanför vågfronten ökar.</p><p>Svara i m/s med två decimaler i a) och i m²/s i b).</p>",
-    "s": "<div class=\"facit-v2\"><p><strong>a)</strong></p><p>Omkretsen är \\(C=2\\pi r\\). Kedjeregeln ger</p>\\[\\frac{dC}{dt}=2\\pi\\frac{dr}{dt}.\\]<p>Omkretsen ökar med 5,0 m/s. Därför är</p>\\[\\frac{dr}{dt}=\\frac{5{,}0}{2\\pi}\\approx0{,}80\\text{ m/s}.\\]<p><strong>b)</strong></p><p>Vi behöver först radiens ökning. Eftersom \\(C=2\\pi r\\) och \\(dC/dt=5{,}0\\) m/s är \\(dr/dt=5/(2\\pi)\\) m/s.</p><p>Arean är \\(A=\\pi r^2\\). Kedjeregeln ger</p>\\[\\frac{dA}{dt}=2\\pi r\\frac{dr}{dt}.\\]<p>Vid radien 4,0 m blir ökningen</p>\\[\\frac{dA}{dt}=2\\pi\\cdot4\\cdot\\frac{5}{2\\pi}=20\\text{ m}^2\\!/\\text{s}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> a) Radien ökar med cirka 0,80 m/s. b) Arean ökar med 20 m²/s.</p></div>",
+    "t": "<p>När en sten träffar en stilla vattenyta sprids en cirkelformad våg utåt. Omkretsen av den yttersta vågfronten ökar med 5,0 m/s.</p><span class=\"fig\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"390\" height=\"235\" viewBox=\"0 0 390 235\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Cirkelformad våg med radien r\">\n<rect x=\"1\" y=\"1\" width=\"388\" height=\"233\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<circle cx=\"182\" cy=\"116\" r=\"76\" fill=\"#EEF7FA\" stroke=\"#527C91\" stroke-width=\"2.3\"/>\n<circle cx=\"182\" cy=\"116\" r=\"58\" fill=\"none\" stroke=\"#A7C6D3\" stroke-width=\"1.2\"/>\n<circle cx=\"182\" cy=\"116\" r=\"40\" fill=\"none\" stroke=\"#C8DDE5\" stroke-width=\"1.2\"/>\n<line x1=\"182\" y1=\"116\" x2=\"252\" y2=\"116\" stroke=\"#268FA3\" stroke-width=\"2.2\"/>\n<path d=\"M252 116 l-9 -5 v10 z\" fill=\"#268FA3\"/>\n<text x=\"216\" y=\"106\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#268FA3\">r</text>\n<text x=\"182\" y=\"218\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#5C575E\">den yttersta vågfronten är en cirkel</text>\n</svg></span><p>När vågfrontens radie är 4,0 m:</p><p>a) Bestäm hur snabbt radien ökar.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm hur snabbt arean innanför vågfronten ökar.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv omkretsen som en funktion av radien</p><div class=\"facit-matte\">\\[O=2\\pi r\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dO}{dt}=2\\pi\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(\\frac{dO}{dt}=5{,}0\\) och lös ut \\(\\frac{dr}{dt}\\)</p><div class=\"facit-matte\">\\[\\frac{dr}{dt}=\\frac{5{,}0}{2\\pi}\\approx0{,}80\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radien ökar med cirka 0,80 m/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omkretsen \\(O=2\\pi r\\) ger radiens förändringshastighet</p><div class=\"facit-matte\">\\[\\frac{dO}{dt}=2\\pi\\cdot\\frac{dr}{dt}=5{,}0\\]</div><div class=\"facit-matte\">\\[\\frac{dr}{dt}=\\frac{5{,}0}{2\\pi}\\]</div></li><li><p class=\"facit-rubrik\">Derivera arean med kedjeregeln</p><div class=\"facit-matte\">\\[A=\\pi r^2\\]</div><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi r\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(r=4{,}0\\) och \\(\\frac{dr}{dt}=\\frac{5{,}0}{2\\pi}\\)</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi\\cdot4{,}0\\cdot\\frac{5{,}0}{2\\pi}=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean ökar med 20 m²/s.</p></div></div></div>",
     "familj": "Samband mellan förändringshastigheter",
     "formaga": [
       "procedur",
@@ -42579,14 +42579,14 @@ window.BANKMATO2 = [
       "m²/s"
     ],
     "familjNyckel": "forandringshastigheter__samband_mellan_forandringshastigheter",
-    "ledtrad": "<p>Omkretsen är \\(O=2\\pi r\\), så \\(\\frac{dO}{dt}=2\\pi\\frac{dr}{dt}\\). Använd sedan \\(\\frac{dA}{dt}=2\\pi r\\frac{dr}{dt}\\).</p>",
+    "ledtrad": "<p>Hur beror omkretsen på radien? Hur beror arean på radien?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>När en sten träffar en stilla vattenyta sprids en cirkelformad våg utåt. Omkretsen av den yttersta vågfronten ökar med 5,0 m/s.</p><p>När vågfrontens radie är 4,0 m:</p><span class=\"fig\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"390\" height=\"235\" viewBox=\"0 0 390 235\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Cirkelformad våg med radien r\">\n<rect x=\"1\" y=\"1\" width=\"388\" height=\"233\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<circle cx=\"182\" cy=\"116\" r=\"76\" fill=\"#EEF7FA\" stroke=\"#527C91\" stroke-width=\"2.3\"/>\n<circle cx=\"182\" cy=\"116\" r=\"58\" fill=\"none\" stroke=\"#A7C6D3\" stroke-width=\"1.2\"/>\n<circle cx=\"182\" cy=\"116\" r=\"40\" fill=\"none\" stroke=\"#C8DDE5\" stroke-width=\"1.2\"/>\n<line x1=\"182\" y1=\"116\" x2=\"252\" y2=\"116\" stroke=\"#268FA3\" stroke-width=\"2.2\"/>\n<path d=\"M252 116 l-9 -5 v10 z\" fill=\"#268FA3\"/>\n<text x=\"216\" y=\"106\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#268FA3\">r</text>\n<text x=\"182\" y=\"218\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#5C575E\">den yttersta vågfronten är en cirkel</text>\n</svg></span>",
     "spelDelar": [{
         "etikett": "a",
         "fraga": "<p>Bestäm hur snabbt radien ökar.</p>",
         "kgInstruktion": "Avrunda till två decimaler.",
-        "s": "<div class=\"facit-v2\"><p>Omkretsen är \\(C=2\\pi r\\). Kedjeregeln ger</p>\\[\\frac{dC}{dt}=2\\pi\\frac{dr}{dt}.\\]<p>Omkretsen ökar med 5,0 m/s. Därför är</p>\\[\\frac{dr}{dt}=\\frac{5{,}0}{2\\pi}\\approx0{,}80\\text{ m/s}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> Radien ökar med cirka 0,80 m/s.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv omkretsen som en funktion av radien</p><div class=\"facit-matte\">\\[O=2\\pi r\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dO}{dt}=2\\pi\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(\\frac{dO}{dt}=5{,}0\\) och lös ut \\(\\frac{dr}{dt}\\)</p><div class=\"facit-matte\">\\[\\frac{dr}{dt}=\\frac{5{,}0}{2\\pi}\\approx0{,}80\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radien ökar med cirka 0,80 m/s.</p></div>",
         "niva": "C",
         "traningsniva": 3,
         "arbetsinsats": 1
@@ -42594,7 +42594,7 @@ window.BANKMATO2 = [
       {
         "etikett": "b",
         "fraga": "<p>Bestäm hur snabbt arean innanför vågfronten ökar när radien är 4,0 m.</p>",
-        "s": "<div class=\"facit-v2\"><p>Vi behöver först radiens ökning. Eftersom \\(C=2\\pi r\\) och \\(dC/dt=5{,}0\\) m/s är \\(dr/dt=5/(2\\pi)\\) m/s.</p><p>Arean är \\(A=\\pi r^2\\). Kedjeregeln ger</p>\\[\\frac{dA}{dt}=2\\pi r\\frac{dr}{dt}.\\]<p>Vid radien 4,0 m blir ökningen</p>\\[\\frac{dA}{dt}=2\\pi\\cdot4\\cdot\\frac{5}{2\\pi}=20\\text{ m}^2\\!/\\text{s}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> 20 m²/s.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omkretsen \\(O=2\\pi r\\) ger radiens förändringshastighet</p><div class=\"facit-matte\">\\[\\frac{dO}{dt}=2\\pi\\cdot\\frac{dr}{dt}=5{,}0\\]</div><div class=\"facit-matte\">\\[\\frac{dr}{dt}=\\frac{5{,}0}{2\\pi}\\]</div></li><li><p class=\"facit-rubrik\">Derivera arean med kedjeregeln</p><div class=\"facit-matte\">\\[A=\\pi r^2\\]</div><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi r\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(r=4{,}0\\) och \\(\\frac{dr}{dt}=\\frac{5{,}0}{2\\pi}\\)</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi\\cdot4{,}0\\cdot\\frac{5{,}0}{2\\pi}=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean ökar med 20 m²/s.</p></div>",
         "niva": "C",
         "traningsniva": 3,
         "arbetsinsats": 1
@@ -42714,7 +42714,7 @@ window.BANKMATO2 = [
   "geogebra": true,
   "t": "<p>Radien i en cirkelformad oljefläck ökar med 0,6 m/min. Bestäm hur snabbt arean ökar när radien är 5 m.</p><span class=\"fig\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"360\" height=\"230\" viewBox=\"0 0 360 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Cirkel med markerad radie\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><circle cx=\"175\" cy=\"115\" r=\"72\" fill=\"#F7FAFB\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"175\" y1=\"115\" x2=\"247\" y2=\"115\" stroke=\"#268FA3\" stroke-width=\"2\"/><text x=\"209\" y=\"105\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#268FA3\">r</text></svg></span>",
   "kgInstruktion": "Avrunda till en decimal.",
-  "s": "<div class=\"facit-v2\"><p>Arean är \\(A=\\pi r^2\\). Kedjeregeln ger \\[\\frac{dA}{dt}=2\\pi r\\frac{dr}{dt}.\\]</p><p>Sätt in \\(r=5\\) m och \\(dr/dt=0{,}6\\) m/min:</p><p>\\[\\frac{dA}{dt}=2\\pi\\cdot5\\cdot0{,}6=6\\pi.\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> Arean ökar med cirka 18,8 m²/min.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv arean som en funktion av radien</p><div class=\"facit-matte\">\\[A=\\pi r^2\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi r\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(r=5\\) och \\(\\frac{dr}{dt}=0{,}6\\)</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi\\cdot5\\cdot0{,}6=6\\pi\\approx18{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean ökar med cirka 18,8 m²/min.</p></div>",
   "familj": "Samband mellan förändringshastigheter",
   "formaga": [
     "procedur",
@@ -42725,7 +42725,7 @@ window.BANKMATO2 = [
   "tolerans": 0.05,
   "självrättning": true,
   "familjNyckel": "forandringshastigheter__samband_mellan_forandringshastigheter",
-  "ledtrad": "<p>Arean är \\(A=\\pi r^2\\). Derivera med avseende på tiden: \\(\\frac{dA}{dt}=2\\pi r\\frac{dr}{dt}\\).</p>",
+  "ledtrad": "<p>Skriv arean som en funktion av radien. Radien beror på tiden, så vilken deriveringsregel behövs?</p>",
   "traningsniva": 3,
   "arbetsinsats": 2,
   "omrTidigare": [
@@ -42747,7 +42747,7 @@ window.BANKMATO2 = [
   "geogebra": true,
   "t": "<p>Volymen av ett klot är \\(V=4\\pi r^3/3\\). Radien växer med 0,2 cm/s. Bestäm hur snabbt volymen ökar när \\(r=3\\) cm.</p><span class=\"fig\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"360\" height=\"230\" viewBox=\"0 0 360 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Klot med markerad radie\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><circle cx=\"175\" cy=\"115\" r=\"72\" fill=\"#F7FAFB\" stroke=\"#2B2527\" stroke-width=\"2\"/><ellipse cx=\"175\" cy=\"115\" rx=\"72\" ry=\"22\" fill=\"none\" stroke=\"#A7B1B7\" stroke-dasharray=\"5 4\"/><line x1=\"175\" y1=\"115\" x2=\"237\" y2=\"79\" stroke=\"#268FA3\" stroke-width=\"2\"/><text x=\"211\" y=\"91\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#268FA3\">r</text></svg></span>",
   "kgInstruktion": "Avrunda till en decimal.",
-  "s": "<div class=\"facit-v2\"><p>Derivera volymen med avseende på radien: \\(dV/dr=4\\pi r^2\\). Multiplicera med radiens förändringshastighet:</p><p>\\[\\frac{dV}{dt}=4\\pi r^2\\frac{dr}{dt}.\\]</p><p>Vid \\(r=3\\) cm blir det \\(4\\pi\\cdot3^2\\cdot0{,}2=7{,}2\\pi\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> Volymen ökar med cirka 22,6 cm³/s.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klotets volym som en funktion av radien</p><div class=\"facit-matte\">\\[V=\\frac{4\\pi r^3}{3}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=4\\pi r^2\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(r=3\\) och \\(\\frac{dr}{dt}=0{,}2\\)</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=4\\pi\\cdot3^2\\cdot0{,}2=7{,}2\\pi\\approx22{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen ökar med cirka 22,6 cm³/s.</p></div>",
   "familj": "Samband mellan förändringshastigheter",
   "formaga": [
     "procedur",
@@ -42758,7 +42758,7 @@ window.BANKMATO2 = [
   "tolerans": 0.05,
   "självrättning": true,
   "familjNyckel": "forandringshastigheter__samband_mellan_forandringshastigheter",
-  "ledtrad": "<p>Volymen är \\(V=\\frac{4\\pi r^3}{3}\\). Derivera med avseende på tiden: \\(\\frac{dV}{dt}=4\\pi r^2\\frac{dr}{dt}\\).</p>",
+  "ledtrad": "<p>Radien beror på tiden, så vilken deriveringsregel behövs när du deriverar volymen?</p>",
   "traningsniva": 3,
   "arbetsinsats": 2,
   "omrTidigare": [
@@ -42779,7 +42779,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "t": "<p>En cylinder har konstant höjd 10 cm men dess radie ökar. När radien är 4 cm ökar volymen med \\(80\\pi\\text{ cm}^3/\\text{s}\\). Bestäm hur snabbt radien ökar då.</p><span class=\"fig\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"360\" height=\"250\" viewBox=\"0 0 360 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Cylinder med radie r och höjd h\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><ellipse cx=\"175\" cy=\"65\" rx=\"70\" ry=\"22\" fill=\"#F7FAFB\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"105\" y1=\"65\" x2=\"105\" y2=\"190\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"245\" y1=\"65\" x2=\"245\" y2=\"190\" stroke=\"#2B2527\" stroke-width=\"2\"/><ellipse cx=\"175\" cy=\"190\" rx=\"70\" ry=\"22\" fill=\"#F7FAFB\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"175\" y1=\"65\" x2=\"245\" y2=\"65\" stroke=\"#268FA3\" stroke-width=\"2\"/><line x1=\"205\" y1=\"35\" x2=\"205\" y2=\"61\" stroke=\"#268FA3\" stroke-width=\"1\"/><text x=\"202\" y=\"30\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#268FA3\">r</text><line x1=\"270\" y1=\"65\" x2=\"270\" y2=\"190\" stroke=\"#268FA3\" stroke-width=\"2\"/><text x=\"278\" y=\"132\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#268FA3\">h</text></svg></span>",
-    "s": "<div class=\"facit-v2\"><p>Höjden är konstant, så volymen är \\(V=10\\pi r^2\\). Kedjeregeln ger</p>\\[\\frac{dV}{dt}=20\\pi r\\frac{dr}{dt}.\\]<p>Vid radien 4 cm är volymökningen \\(80\\pi\\) cm³/s:</p>\\[80\\pi=80\\pi\\frac{dr}{dt}.\\]<p>Dividera båda leden med \\(80\\pi\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> radien ökar med 1 cm/s.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv volymen som en funktion av radien</p><div class=\"facit-matte\">\\[V=\\pi r^2h=10\\pi r^2\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=20\\pi r\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(\\frac{dV}{dt}=80\\pi\\) och \\(r=4\\)</p><div class=\"facit-matte\">\\[80\\pi=80\\pi\\cdot\\frac{dr}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{dr}{dt}=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radien ökar med 1 cm/s.</p></div>",
     "familj": "Samband mellan förändringshastigheter",
     "formaga": [
       "procedur",
@@ -42791,7 +42791,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "forandringshastigheter__samband_mellan_forandringshastigheter",
-    "ledtrad": "<p>Volymen är \\(V=\\pi r^2h\\) med konstant h. Derivera med avseende på tiden. Lös ut \\(dr/dt\\).</p>",
+    "ledtrad": "<p>Höjden är konstant, så volymen beror bara på radien. Vilken förändringshastighet är given?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -42812,7 +42812,7 @@ window.BANKMATO2 = [
     "geogebra": true,
     "t": "<p>En kvadrat har sidan \\(s\\), som växer med 1,5 cm/s. Hur snabbt växer arean när sidan är 8 cm?</p>",
     "kgInstruktion": "Svara i cm²/s.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Skriv sambandet mellan storheterna innan du deriverar med avseende på tiden.</p></li><li><p>Sätt in de givna värdena först efter deriveringen.</p></li><li><p>\\(A=s^2\\), så \\(dA/ds=2s\\).</p></li><li><p>Kedjeregeln:</p></li><li><p>\\[dA/dt=2s\\,ds/dt=2\\cdot8\\cdot1{,}5=\\boxed{24\\text{ cm}^2/s}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean växer med 24 cm²/s.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv arean som en funktion av sidan</p><div class=\"facit-matte\">\\[A=s^2\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2s\\cdot\\frac{ds}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(s=8\\) och \\(\\frac{ds}{dt}=1{,}5\\)</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\cdot8\\cdot1{,}5=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean växer med 24 cm²/s.</p></div>",
     "familj": "Samband mellan förändringshastigheter",
     "formaga": [
       "procedur",
@@ -42823,7 +42823,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "forandringshastigheter__samband_mellan_forandringshastigheter",
-    "ledtrad": "<p>Arean är \\(A=s^2\\). Derivera med avseende på tiden.</p>",
+    "ledtrad": "<p>Skriv arean som en funktion av sidan. Sidan beror på tiden, så vilken deriveringsregel behövs?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -42842,7 +42842,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "t": "<p>En punkt P=(x,y) rör sig på kurvan \\(x^2+y^2=25\\) i första kvadranten. När x=3 ökar x med 0,5 enheter/s. Bestäm dy/dt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Nyckelidé:</strong> x och y förändras samtidigt men är bundna av</p><div class=\"facit-matte\">\\[x^2+y^2=25\\].</div></div></li><li><p>Derivera hela sambandet med avseende på tiden.</p></li><li><div class=\"facit-matte\">\\[2x\\,dx/dt+2y\\,dy/dt=0\\].</div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">När x=3 och vi är i första kvadranten är</p><div class=\"facit-matte\">\\[y=4\\]</div></div></li><li><div class=\"facit-matte\">\\[dy/dt=-(3/4)\\cdot0{,}5=-0{,}375\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\boxed{-0{,}375\\text{ enheter/s}}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm \\(y\\) när \\(x=3\\)</p><div class=\"facit-matte\">\\[3^2+y^2=25\\]</div><div class=\"facit-matte\">\\[y^2=16\\]</div><p>I första kvadranten är \\(y\\) positivt, så \\(y=4\\).</p></li><li><p class=\"facit-rubrik\">Derivera båda leden med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[2x\\cdot\\frac{dx}{dt}+2y\\cdot\\frac{dy}{dt}=0\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\), \\(y=4\\) och \\(\\frac{dx}{dt}=0{,}5\\)</p><div class=\"facit-matte\">\\[2\\cdot3\\cdot0{,}5+2\\cdot4\\cdot\\frac{dy}{dt}=0\\]</div><div class=\"facit-matte\">\\[\\frac{dy}{dt}=-\\frac38=-0{,}375\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{dy}{dt}=-0{,}375\\) enheter/s.</p></div>",
     "familj": "Samband mellan förändringshastigheter",
     "formaga": [
       "procedur",
@@ -42853,7 +42853,7 @@ window.BANKMATO2 = [
     "rättSvar": -0.375,
     "tolerans": 0.01,
     "självrättning": true,
-    "ledtrad": "<p>Derivera \\(x^2+y^2=25\\) med avseende på tiden: \\(2x\\frac{dx}{dt}+2y\\frac{dy}{dt}=0\\). Bestäm y när \\(x=3\\).</p>",
+    "ledtrad": "<p>Både \\(x\\) och \\(y\\) beror på tiden. Derivera hela sambandet med avseende på tiden. Vad är \\(y\\) när \\(x=3\\)?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 5,
     "arbetsinsats": 3,
@@ -42873,7 +42873,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": true,
     "t": "<p>En cirkels area ökar med \\(10\\pi\\text{ cm}^2/s\\) när radien är 5 cm. Hur snabbt ökar radien då?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Skriv sambandet mellan storheterna innan du deriverar med avseende på tiden.</p></li><li><p>Sätt in de givna värdena först efter deriveringen.</p></li><li><p>\\(A=\\pi r^2\\), så \\(dA/dt=2\\pi r\\,dr/dt\\).</p></li><li><p>\\[10\\pi=2\\pi\\cdot5\\,dr/dt\\Rightarrow\\boxed{dr/dt=1\\text{ cm/s}}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radien ökar med 1 cm/s.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv arean som en funktion av radien</p><div class=\"facit-matte\">\\[A=\\pi r^2\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi r\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(\\frac{dA}{dt}=10\\pi\\) och \\(r=5\\)</p><div class=\"facit-matte\">\\[10\\pi=10\\pi\\cdot\\frac{dr}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{dr}{dt}=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radien ökar med 1 cm/s.</p></div>",
     "familj": "Samband mellan förändringshastigheter",
     "formaga": [
       "procedur",
@@ -42885,7 +42885,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "forandringshastigheter__samband_mellan_forandringshastigheter",
-    "ledtrad": "<p>Arean är \\(A=\\pi r^2\\). Derivera med avseende på tiden: \\(\\frac{dA}{dt}=2\\pi r\\frac{dr}{dt}\\). Lös ut \\(dr/dt\\).</p>",
+    "ledtrad": "<p>Hur hänger areans och radiens förändringshastigheter ihop? Vilken av dem är given?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -42907,7 +42907,7 @@ window.BANKMATO2 = [
     "geogebra": true,
     "t": "<p>En cylinder har höjden \\(h=2r\\). Radien ökar med 0,5 cm/s. Bestäm hur snabbt cylinderns volym ökar när \\(r=3\\) cm.</p>",
     "kgInstruktion": "Svara i cm³/s.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Eftersom \\(h=2r\\) kan volymen först skrivas enbart med r:</p></li><li><p>\\[V=\\pi r^2h=2\\pi r^3.\\]</p></li><li><p>Då \\(dV/dr=6\\pi r^2\\), och</p></li><li><p>\\[dV/dt=6\\pi r^2dr/dt=6\\pi\\cdot9\\cdot0{,}5=\\boxed{27\\pi\\text{ cm}^3/s}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen ökar med \\(27\\pi\\approx84{,}8\\) cm³/s.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv cylinderns volym med bara \\(r\\)</p><div class=\"facit-matte\">\\[V=\\pi r^2h=\\pi r^2\\cdot2r=2\\pi r^3\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=6\\pi r^2\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(r=3\\) och \\(\\frac{dr}{dt}=0{,}5\\)</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=6\\pi\\cdot3^2\\cdot0{,}5=27\\pi\\approx84{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen ökar med \\(27\\pi\\approx84{,}8\\) cm³/s.</p></div>",
     "familj": "Samband mellan förändringshastigheter",
     "formaga": [
       "procedur",
@@ -42918,7 +42918,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "forandringshastigheter__samband_mellan_forandringshastigheter",
-    "ledtrad": "<p>Skriv volymen med bara r, eftersom \\(h=2r\\). Derivera med avseende på tiden.</p>",
+    "ledtrad": "<p>Både radien och höjden ändras. Använd \\(h=2r\\) för att skriva volymen med bara \\(r\\).</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -42969,7 +42969,7 @@ window.BANKMATO2 = [
     "geogebra": true,
     "t": "<p>En cirkelformad fläck på en vattenyta växer. Arean ökar med 0,50 m² per minut.</p><p>Bestäm hur snabbt radien ökar när radien är 2,0 m.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 270\" width=\"420\" height=\"270\" role=\"img\" aria-label=\"Cirkelformad fläck med markerad radie\" style=\"color:#243447\" font-family=\"sans-serif\" font-size=\"15\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#d4dce4\"/><circle cx=\"200\" cy=\"125\" r=\"80\" fill=\"#e8f3fa\" stroke=\"#246b91\" stroke-width=\"2\"/><circle cx=\"200\" cy=\"125\" r=\"3\" fill=\"#243447\"/><line x1=\"200\" y1=\"125\" x2=\"280\" y2=\"125\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"240\" y=\"112\" text-anchor=\"middle\" fill=\"#243447\">r = 2,0 m</text><text x=\"200\" y=\"232\" text-anchor=\"middle\" fill=\"#243447\">Sett ovanifrån</text></svg></span>",
     "kgInstruktion": "Avrunda till fyra decimaler.",
-    "s": "<div class=\"facit-v2\"><p>Arean är \\(A=\\pi r^2\\). Eftersom radien beror på tiden ger kedjeregeln</p>\\[\\frac{dA}{dt}=2\\pi r\\frac{dr}{dt}.\\]<p>Arean ökar med 0,50 m²/min och radien är 2,0 m:</p>\\[0{,}50=4\\pi\\frac{dr}{dt}.\\]\\[\\frac{dr}{dt}=\\frac{0{,}50}{4\\pi}\\approx0{,}0398\\text{ m/min}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> 0,0398 m/min.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv arean som en funktion av radien</p><div class=\"facit-matte\">\\[A=\\pi r^2\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi r\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(\\frac{dA}{dt}=0{,}50\\) och \\(r=2{,}0\\)</p><div class=\"facit-matte\">\\[0{,}50=4{,}0\\pi\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(\\frac{dr}{dt}\\)</p><div class=\"facit-matte\">\\[\\frac{dr}{dt}=\\frac{0{,}50}{4{,}0\\pi}\\approx0{,}0398\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radien ökar med cirka 0,0398 m/min.</p></div>",
     "familj": "Samband mellan förändringshastigheter",
     "formaga": [
       "procedur",
@@ -42981,7 +42981,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "forandringshastigheter__samband_mellan_forandringshastigheter",
-    "ledtrad": "<p>Arean är \\(A=\\pi r^2\\). Derivera med avseende på tiden: \\(\\frac{dA}{dt}=2\\pi r\\frac{dr}{dt}\\). Lös ut \\(dr/dt\\).</p>",
+    "ledtrad": "<p>Hur hänger areans och radiens förändringshastigheter ihop? Vilken av dem är given?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -43092,7 +43092,7 @@ window.BANKMATO2 = [
     "geogebra": true,
     "t": "<p>En konformad sandhög behåller hela tiden samma form: radien är hälften av höjden. Sand fylls på så att volymen ökar med 0,030 m³/min.</p><p>Bestäm hur snabbt högens höjd ökar när höjden är 1,5 m.</p>",
     "kgInstruktion": "Avrunda till fyra decimaler.",
-    "s": "<div class=\"facit-v2\"><p>Konens volym är \\(V=\\pi r^2h/3\\). Eftersom \\(r=h/2\\) kan vi skriva volymen med bara höjden:</p>\\[V(h)=\\frac{\\pi h^3}{12}.\\]<p>Derivatan med avseende på höjden är \\(dV/dh=\\pi h^2/4\\). Kedjeregeln ger</p>\\[\\frac{dV}{dt}=\\frac{\\pi h^2}{4}\\frac{dh}{dt}.\\]<p>Volymen ökar med 0,030 m³/min och höjden är 1,5 m:</p>\\[0{,}030=\\frac{\\pi\\cdot1{,}5^2}{4}\\frac{dh}{dt}.\\]\\[\\frac{dh}{dt}=\\frac{0{,}120}{2{,}25\\pi}\\approx0{,}0170\\text{ m/min}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> 0,0170 m/min, vilket motsvarar cirka 1,70 cm/min.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv konens volym med bara \\(h\\)</p><div class=\"facit-matte\">\\[r=\\frac h2\\]</div><div class=\"facit-matte\">\\[V=\\frac{\\pi r^2h}{3}=\\frac{\\pi h^3}{12}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=\\frac{\\pi h^2}{4}\\cdot\\frac{dh}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(\\frac{dV}{dt}=0{,}030\\) och \\(h=1{,}5\\)</p><div class=\"facit-matte\">\\[0{,}030=\\frac{\\pi\\cdot1{,}5^2}{4}\\cdot\\frac{dh}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(\\frac{dh}{dt}\\)</p><div class=\"facit-matte\">\\[\\frac{dh}{dt}=\\frac{4\\cdot0{,}030}{\\pi\\cdot1{,}5^2}\\approx0{,}0170\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Höjden ökar med cirka 0,0170 m/min, alltså 1,7 cm/min.</p></div>",
     "familj": "Samband mellan förändringshastigheter",
     "formaga": [
       "procedur",
@@ -43104,7 +43104,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "forandringshastigheter__samband_mellan_forandringshastigheter",
-    "ledtrad": "<p>Skriv konens volym med bara h, eftersom \\(r=h/2\\). Derivera med avseende på tiden och lös ut \\(dh/dt\\).</p>",
+    "ledtrad": "<p>Både radien och höjden ändras. Använd sambandet mellan dem för att skriva volymen med bara \\(h\\).</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -43209,7 +43209,7 @@ window.BANKMATO2 = [
     "geogebra": true,
     "t": "<p>Radien hos en sfärisk ballong ökar med 0,8 cm/s.</p><p>Hur snabbt ökar ballongens volym när radien är 10 cm?</p>",
     "kgInstruktion": "Svara i cm³/s.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Klotets volym är \\(V=\\frac43\\pi r^3\\). Kedjeregeln ger \\(\\dfrac{dV}{dt}=4\\pi r^2\\dfrac{dr}{dt}\\).</p></li><li><p>Sätt in \\(r=10\\) cm och \\(dr/dt=0{,}8\\) cm/s: \\[\\frac{dV}{dt}=4\\pi\\cdot100\\cdot0{,}8.\\]</p></li><li><p class=\"facit-svar\"><strong>Svar:</strong> Volymen ökar med \\(320\\pi\\) cm³/s.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klotets volym som en funktion av radien</p><div class=\"facit-matte\">\\[V=\\frac{4\\pi r^3}{3}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=4\\pi r^2\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(r=10\\) och \\(\\frac{dr}{dt}=0{,}8\\)</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=4\\pi\\cdot10^2\\cdot0{,}8=320\\pi\\approx1005\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen ökar med \\(320\\pi\\approx1005\\) cm³/s.</p></div>",
     "familj": "Samband mellan förändringshastigheter",
     "formaga": [
       "procedur",
@@ -43220,7 +43220,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "forandringshastigheter__samband_mellan_forandringshastigheter",
-    "ledtrad": "<p>Volymen är \\(V=\\frac{4\\pi r^3}{3}\\). Derivera med avseende på tiden: \\(\\frac{dV}{dt}=4\\pi r^2\\frac{dr}{dt}\\).</p>",
+    "ledtrad": "<p>Skriv volymen som en funktion av radien. Radien beror på tiden, så vilken deriveringsregel behövs?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -43240,7 +43240,7 @@ window.BANKMATO2 = [
     "geogebra": true,
     "t": "<p>Volymen hos en klotformad ballong ökar med 500 cm³/s.</p><p>Hur snabbt ökar radien när radien är 8,0 cm?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 270\" width=\"420\" height=\"270\" role=\"img\" aria-label=\"Klotformad ballong med radien 8,0 cm\" style=\"color:#243447\" font-family=\"sans-serif\" font-size=\"15\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#d4dce4\"/><circle cx=\"200\" cy=\"125\" r=\"80\" fill=\"#e8f3fa\" stroke=\"#246b91\" stroke-width=\"2\"/><ellipse cx=\"200\" cy=\"125\" rx=\"80\" ry=\"22\" fill=\"none\" stroke=\"#246b91\" stroke-dasharray=\"5 4\"/><circle cx=\"200\" cy=\"125\" r=\"3\" fill=\"#243447\"/><line x1=\"200\" y1=\"125\" x2=\"280\" y2=\"125\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"240\" y=\"92\" text-anchor=\"middle\" fill=\"#243447\">8,0 cm</text><text x=\"200\" y=\"235\" text-anchor=\"middle\" fill=\"#243447\">Ballongen växer</text></svg></span>",
     "kgInstruktion": "Avrunda till tre decimaler.",
-    "s": "<div class=\"facit-v2\"><p>Ballongens volym är \\(V=4\\pi r^3/3\\). Kedjeregeln ger</p>\\[\\frac{dV}{dt}=4\\pi r^2\\frac{dr}{dt}.\\]<p>Volymen ökar med 500 cm³/s och radien är 8,0 cm:</p>\\[500=256\\pi\\frac{dr}{dt}.\\]\\[\\frac{dr}{dt}=\\frac{500}{256\\pi}\\approx0{,}622\\text{ cm/s}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> radien ökar med 0,622 cm/s.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klotets volym som en funktion av radien</p><div class=\"facit-matte\">\\[V=\\frac{4\\pi r^3}{3}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=4\\pi r^2\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(\\frac{dV}{dt}=500\\) och \\(r=8{,}0\\)</p><div class=\"facit-matte\">\\[500=256\\pi\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(\\frac{dr}{dt}\\)</p><div class=\"facit-matte\">\\[\\frac{dr}{dt}=\\frac{500}{256\\pi}\\approx0{,}622\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radien ökar med cirka 0,622 cm/s.</p></div>",
     "familj": "Samband mellan förändringshastigheter",
     "formaga": [
       "procedur",
@@ -43252,7 +43252,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "forandringshastigheter__samband_mellan_forandringshastigheter",
-    "ledtrad": "<p>Volymen är \\(V=\\frac{4\\pi r^3}{3}\\). Derivera med avseende på tiden: \\(\\frac{dV}{dt}=4\\pi r^2\\frac{dr}{dt}\\). Lös ut \\(dr/dt\\).</p>",
+    "ledtrad": "<p>Hur hänger volymens och radiens förändringshastigheter ihop? Vilken av dem är given?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -43305,7 +43305,7 @@ window.BANKMATO2 = [
     "geogebra": true,
     "t": "<p>En kvadrat växer så att diagonalen \\(D\\) ökar med 4,0 cm/s.</p><span class=\"fig smal\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"360\" height=\"290\" viewBox=\"0 0 360 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Kvadrat med diagonal D\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"288\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"85\" y=\"45\" width=\"190\" height=\"190\" fill=\"#DCEFF2\" fill-opacity=\".55\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"85\" y1=\"235\" x2=\"275\" y2=\"45\" stroke=\"#B43123\" stroke-width=\"2\"/><text x=\"184\" y=\"126\" font-family=\"sans-serif\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"3.6\" stroke-linejoin=\"round\" fill=\"#fff\">D</text><text x=\"184\" y=\"126\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#B43123\">D</text><text x=\"178\" y=\"255\" font-family=\"sans-serif\" font-size=\"12\">s</text></svg></span><p>Bestäm hur snabbt kvadratens area ökar när diagonalen är 10 cm.</p>",
     "kgInstruktion": "Svara i cm²/s.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Om sidan är \\(s\\) ger Pythagoras sats \\(D^2=2s^2\\).</p></li><li><p>Eftersom \\(A=s^2\\) fås sambandet</p></li><li><p>\\[A=\\frac{D^2}{2}.\\]</p></li><li><p>Med kedjeregeln:</p></li><li><p>\\[\\frac{dA}{dt}=\\frac{dA}{dD}\\frac{dD}{dt}=D\\frac{dD}{dt}.\\]</p></li><li><p>Vid \\(D=10\\) och \\(dD/dt=4\\): <strong>\\(dA/dt=40\\text{ cm}^2/\\text{s}\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean ökar med 40 cm²/s.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats ger sambandet mellan sidan och diagonalen</p><div class=\"facit-matte\">\\[s^2+s^2=D^2\\]</div><div class=\"facit-matte\">\\[s^2=\\frac{D^2}{2}\\]</div></li><li><p class=\"facit-rubrik\">Skriv arean som en funktion av diagonalen</p><div class=\"facit-matte\">\\[A=s^2=\\frac{D^2}{2}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=D\\cdot\\frac{dD}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(D=10\\) och \\(\\frac{dD}{dt}=4{,}0\\)</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=10\\cdot4{,}0=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean ökar med 40 cm²/s.</p></div>",
     "familj": "Samband mellan förändringshastigheter",
     "formaga": [
       "procedur",
@@ -43316,7 +43316,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "forandringshastigheter__samband_mellan_forandringshastigheter",
-    "ledtrad": "<p>Kvadratens area är \\(A=D^2/2\\), uttryckt med diagonalen. Derivera med avseende på tiden.</p>",
+    "ledtrad": "<p>Hur kan du skriva kvadratens area med hjälp av diagonalen? Använd Pythagoras sats.</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -43400,7 +43400,7 @@ window.BANKMATO2 = [
     "geogebra": true,
     "t": "<p>En cylinder har konstant höjd 12 cm medan radien ökar med 0,20 cm/s.</p><span class=\"fig smal\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"360\" height=\"300\" viewBox=\"0 0 360 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Cylinder med radie r och höjd 12 cm\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><ellipse cx=\"180\" cy=\"70\" rx=\"95\" ry=\"28\" fill=\"#DCEFF2\" stroke=\"#2B2527\" stroke-width=\"2\"/><path d=\"M85 70 V230 M275 70 V230\" stroke=\"#2B2527\" stroke-width=\"2\"/><ellipse cx=\"180\" cy=\"230\" rx=\"95\" ry=\"28\" fill=\"#DCEFF2\" fill-opacity=\".65\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"180\" y1=\"230\" x2=\"275\" y2=\"230\" stroke=\"#B43123\" stroke-width=\"1.8\"/><text x=\"228\" y=\"222\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#B43123\">r</text><line x1=\"300\" y1=\"70\" x2=\"300\" y2=\"230\" stroke=\"#268FA3\" stroke-width=\"1.6\"/><text x=\"308\" y=\"154\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#268FA3\">12 cm</text></svg></span><p>Hur snabbt ökar cylinderns volym när radien är 5,0 cm?</p>",
     "kgInstruktion": "Svara i cm³/s.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Formelbladet:</strong></p><div class=\"facit-matte\">\\[V=\\pi r^2h\\].</div></div></li><li><p>Här är \\(h=12\\), så</p></li><li><p>\\[V(r)=12\\pi r^2,\\qquad \\frac{dV}{dr}=24\\pi r.\\]</p></li><li><p>Kedjeregeln ger</p></li><li><p>\\[\\frac{dV}{dt}=24\\pi r\\frac{dr}{dt}.\\]</p></li><li><p>Vid \\(r=5\\) och \\(dr/dt=0{,}20\\): <strong>\\(dV/dt=24\\pi\\text{ cm}^3/\\text{s}\\)</strong>.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> Volymen ökar med \\(24\\pi\\approx75{,}4\\) cm³/s.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv volymen som en funktion av radien</p><div class=\"facit-matte\">\\[V=\\pi r^2h=12\\pi r^2\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=24\\pi r\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(r=5{,}0\\) och \\(\\frac{dr}{dt}=0{,}20\\)</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=24\\pi\\cdot5{,}0\\cdot0{,}20=24\\pi\\approx75{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen ökar med \\(24\\pi\\approx75{,}4\\) cm³/s.</p></div>",
     "familj": "Samband mellan förändringshastigheter",
     "formaga": [
       "procedur",
@@ -43411,7 +43411,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckel": "forandringshastigheter__samband_mellan_forandringshastigheter",
-    "ledtrad": "<p>Volymen är \\(V=\\pi r^2h\\) med konstant h. Derivera med avseende på tiden.</p>",
+    "ledtrad": "<p>Höjden är konstant. Skriv volymen som en funktion av bara radien.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -43430,7 +43430,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": true,
     "t": "<p>Arean av en cirkel ökar med 12 cm²/s. Bestäm hur snabbt omkretsen ökar när radien är 3,0 cm.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Arean är \\(A=\\pi r^2\\) och omkretsen \\(O=2\\pi r\\).</p></li><li><p>Först bestäms \\(dr/dt\\):</p></li><li><p>\\[12=2\\pi r\\frac{dr}{dt}=6\\pi\\frac{dr}{dt}\\Rightarrow \\frac{dr}{dt}=\\frac{2}{\\pi}.\\]</p></li><li><p>Sedan</p></li><li><p>\\[\\frac{dO}{dt}=2\\pi\\frac{dr}{dt}=2\\pi\\cdot\\frac{2}{\\pi}=\\boxed{4\\text{ cm/s}}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Omkretsen ökar med 4 cm/s.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Areans ökning ger radiens ökning</p><div class=\"facit-matte\">\\[A=\\pi r^2\\]</div><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi r\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(\\frac{dA}{dt}=12\\) och \\(r=3{,}0\\)</p><div class=\"facit-matte\">\\[12=6\\pi\\cdot\\frac{dr}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{dr}{dt}=\\frac2\\pi\\]</div></li><li><p class=\"facit-rubrik\">Derivera omkretsen med avseende på tiden</p><div class=\"facit-matte\">\\[O=2\\pi r\\]</div><div class=\"facit-matte\">\\[\\frac{dO}{dt}=2\\pi\\cdot\\frac{dr}{dt}=2\\pi\\cdot\\frac2\\pi=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Omkretsen ökar med 4 cm/s.</p></div>",
     "familj": "Samband mellan förändringshastigheter",
     "formaga": [
       "procedur",
@@ -43442,7 +43442,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "forandringshastigheter__samband_mellan_forandringshastigheter",
-    "ledtrad": "<p>Använd \\(\\frac{dA}{dt}=2\\pi r\\frac{dr}{dt}\\) för att bestämma \\(dr/dt\\). Omkretsen ändras med \\(2\\pi\\frac{dr}{dt}\\).</p>",
+    "ledtrad": "<p>Både arean och omkretsen beror på radien. Vilken förändringshastighet kan du bestämma först?</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -95166,7 +95166,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "t": "<p>Derivera \\(f(x)=x(x^2+1)\\) med produktregeln. Kontrollera sedan genom att först multiplicera ihop parentesen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Produktregeln:</strong></p><div class=\"facit-matte\">\\[(uv)'=u'v+uv'\\].</div></div></li><li><div class=\"facit-berakning\"><p>Här är</p><div class=\"facit-matte\">\\[u=x\\],</div></div></li><li><div class=\"facit-matte\">\\[u'=1\\],</div></li><li><p>\\(v=x^2+1\\) och \\(v'=2x\\).</p></li><li><p>\\[f'(x)=1\\cdot(x^2+1)+x\\cdot2x=3x^2+1\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=3x^2+1\\)</p><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Kontroll:</strong> \\(f(x)=x^3+x\\) ger \\(f'(x)=3x^2+1\\).</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[u=x\\qquad u'=1\\]</div><div class=\"facit-matte\">\\[v=x^2+1\\qquad v'=2x\\]</div><div class=\"facit-matte\">\\[f'(x)=1\\cdot(x^2+1)+x\\cdot2x=3x^2+1\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att multiplicera först</p><div class=\"facit-matte\">\\[f(x)=x^3+x\\]</div><div class=\"facit-matte\">\\[f'(x)=3x^2+1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=3x^2+1\\).</p></div>",
     "familj": "Derivering med produktregeln",
     "formaga": [
       "procedur"
@@ -95178,7 +95178,7 @@ window.BANKMATO2 = [
     "svarFormat": "uttryck",
     "spel": true,
     "familjNyckel": "produktregeln__derivering_med_produktregeln",
-    "ledtrad": "<p>Bestäm de två faktorerna och deras derivator var för sig innan du sätter in i \\(u'v+uv'\\).</p>",
+    "ledtrad": "<p>Vilka är de två faktorerna, och vad är deras derivator?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -95197,7 +95197,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "t": "<p>Derivera \\(f(x)=(x+1)(x-3)\\) med produktregeln.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Produktregeln:</strong></p><div class=\"facit-matte\">\\[(uv)'=u'v+uv'\\].</div></div></li><li><div class=\"facit-berakning\"><p>Här är</p><div class=\"facit-matte\">\\[u=x+1\\],</div></div></li><li><div class=\"facit-matte\">\\[u'=1\\],</div></li><li><p>\\(v=x-3\\) och \\(v'=1\\).</p></li><li><p>\\[f'(x)=1\\cdot(x-3)+(x+1)\\cdot1=2x-2\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=2x-2\\)</p><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Kontroll:</strong> \\(f(x)=x^2-2x-3\\) ger \\(f'(x)=2x-2\\).</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[u=x+1\\qquad u'=1\\]</div><div class=\"facit-matte\">\\[v=x-3\\qquad v'=1\\]</div><div class=\"facit-matte\">\\[f'(x)=1\\cdot(x-3)+(x+1)\\cdot1=2x-2\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att multiplicera först</p><div class=\"facit-matte\">\\[f(x)=x^2-2x-3\\]</div><div class=\"facit-matte\">\\[f'(x)=2x-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=2x-2\\).</p></div>",
     "familj": "Derivering med produktregeln",
     "formaga": [
       "procedur"
@@ -95209,7 +95209,7 @@ window.BANKMATO2 = [
     "svarFormat": "uttryck",
     "spel": true,
     "familjNyckel": "produktregeln__derivering_med_produktregeln",
-    "ledtrad": "<p>Båda faktorerna har derivatan \\(1\\). Sätt in i \\(u'v+uv'\\).</p>",
+    "ledtrad": "<p>Vilka är de två faktorerna, och vad är deras derivator?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -95228,7 +95228,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "t": "<p>Derivera \\(f(x)=x\\,e^x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Produktregeln:</strong></p><div class=\"facit-matte\">\\[(uv)'=u'v+uv'\\].</div></div></li><li><div class=\"facit-berakning\"><p>Här är</p><div class=\"facit-matte\">\\[u=x\\],</div></div></li><li><div class=\"facit-matte\">\\[u'=1\\],</div></li><li><p>\\(v=e^x\\) och \\(v'=e^x\\).</p></li><li><p>\\[f'(x)=1\\cdot e^x+x\\cdot e^x=(x+1)e^x\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=e^x+xe^x=(x+1)e^x\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[u=x\\qquad u'=1\\]</div><div class=\"facit-matte\">\\[v=e^x\\qquad v'=e^x\\]</div><div class=\"facit-matte\">\\[f'(x)=1\\cdot e^x+x\\cdot e^x=(x+1)e^x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=(x+1)e^x\\).</p></div>",
     "familj": "Derivering med produktregeln",
     "formaga": [
       "procedur"
@@ -95259,7 +95259,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "t": "<p>Derivera \\(f(x)=x\\sin x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Produktregeln:</strong></p><div class=\"facit-matte\">\\[(uv)'=u'v+uv'\\].</div></div></li><li><div class=\"facit-berakning\"><p>Här är</p><div class=\"facit-matte\">\\[u=x\\],</div></div></li><li><div class=\"facit-matte\">\\[u'=1\\],</div></li><li><p>\\(v=\\sin x\\) och \\(v'=\\cos x\\).</p></li><li><p>\\[f'(x)=1\\cdot\\sin x+x\\cos x\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=\\sin x+x\\cos x\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[u=x\\qquad u'=1\\]</div><div class=\"facit-matte\">\\[v=\\sin x\\qquad v'=\\cos x\\]</div><div class=\"facit-matte\">\\[f'(x)=1\\cdot\\sin x+x\\cdot\\cos x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=\\sin x+x\\cos x\\).</p></div>",
     "familj": "Derivering med produktregeln",
     "formaga": [
       "procedur"
@@ -95271,7 +95271,7 @@ window.BANKMATO2 = [
     "svarFormat": "uttryck",
     "spel": true,
     "familjNyckel": "produktregeln__derivering_med_produktregeln",
-    "ledtrad": "<p>Faktorerna är \\(x\\) och \\(\\sin x\\). Derivera båda och använd \\(u'v+uv'\\).</p>",
+    "ledtrad": "<p>Faktorerna är \\(x\\) och \\(\\sin x\\). Vad är deras derivator?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -95290,7 +95290,7 @@ window.BANKMATO2 = [
     "miniräknare": false,
     "geogebra": false,
     "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=x\\,e^x\\). Bestäm \\(f'(0)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Produktregeln ger</p><div class=\"facit-matte\">\\[f'(x)=1\\cdot e^x+x\\cdot e^x=(x+1)e^x\\].</div></div></li><li><p>\\[f'(0)=(0+1)e^0=1\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(0)=1\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[f'(x)=1\\cdot e^x+x\\cdot e^x=(x+1)e^x\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><div class=\"facit-matte\">\\[f'(0)=(0+1)e^0=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(0)=1\\).</p></div>",
     "familj": "Derivering med produktregeln",
     "formaga": [
       "procedur"
@@ -95302,7 +95302,7 @@ window.BANKMATO2 = [
     "svarFormat": "numeriskt",
     "spel": true,
     "familjNyckel": "produktregeln__derivering_med_produktregeln",
-    "ledtrad": "<p>Derivera först med produktregeln och sätt sedan in \\(x=0\\). Kom ihåg att \\(e^0=1\\).</p>",
+    "ledtrad": "<p>Derivera först och sätt sedan in \\(x=0\\). Vad är \\(e^0\\)?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -95321,7 +95321,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "t": "<p>Vilken är derivatan av \\(f(x)=x^2e^x\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En produkt deriveras inte faktor för faktor.</p></li><li><p>Produktregeln ger</p></li><li><p>\\[f'(x)=2x\\cdot e^x+x^2\\cdot e^x.\\]</p></li><li><p>Alternativet \\(2xe^x\\) är det vanliga felet att bara multiplicera derivatorna av faktorerna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2xe^x+x^2e^x\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[u=x^2\\qquad u'=2x\\]</div><div class=\"facit-matte\">\\[v=e^x\\qquad v'=e^x\\]</div><div class=\"facit-matte\">\\[f'(x)=2x\\cdot e^x+x^2\\cdot e^x\\]</div><p>Det räcker alltså inte att derivera en av faktorerna. Båda termerna måste vara med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2xe^x+x^2e^x\\).</p></div>",
     "familj": "Derivering med produktregeln",
     "formaga": [
       "begrepp"
@@ -95332,7 +95332,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "spel": true,
     "familjNyckel": "produktregeln__derivering_med_produktregeln",
-    "ledtrad": "<p>Produktregeln har två termer: \\(u'v+uv'\\). Vilket alternativ har två sådana termer?</p>",
+    "ledtrad": "<p>Hur många termer ger produktregeln?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -95349,8 +95349,8 @@ window.BANKMATO2 = [
     ],
     "niva": "A",
     "poang": "0/1/2",
-    "t": "<p>För \\(f(x)=xe^{-x}\\): bestäm maximipunktens koordinater och \\(x\\)-koordinaten för inflexionspunkten.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Produktregeln:</p><div class=\"facit-matte\">\\[f'(x)=e^{-x}-xe^{-x}=(1-x)e^{-x}\\].</div></div></li><li><p>\\(f'(x)=0\\) ger \\(x=1\\).</p></li><li><div class=\"facit-berakning\"><p>Derivatan byter tecken från + till −, så det är ett maximum:</p><div class=\"facit-matte\">\\[f(1)=e^{-1}\\approx0{,}368\\].</div></div></li><li><div class=\"facit-matte\">\\[f''(x)=-e^{-x}-(1-x)e^{-x}=(x-2)e^{-x}\\].</div></li><li><p>Den byter tecken i \\(x=2\\), så där finns en inflexionspunkt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> maximum i \\(\\left(1,\\,\\frac1e\\right)\\) och inflexionspunkt där \\(x=2\\)</p></div>",
+    "t": "<p>För \\(f(x)=xe^{-x/2}\\): bestäm maximipunktens koordinater och \\(x\\)-koordinaten för inflexionspunkten.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[f'(x)=1\\cdot e^{-x/2}+x\\cdot\\left(-\\frac12e^{-x/2}\\right)\\]</div><div class=\"facit-matte\">\\[f'(x)=\\left(1-\\frac x2\\right)e^{-x/2}\\]</div></li><li><p class=\"facit-rubrik\">I maximipunkten är \\(f'(x)=0\\)</p><div class=\"facit-matte\">\\[1-\\frac x2=0\\]</div><div class=\"facit-matte\">\\[x=2\\]</div><div class=\"facit-matte\">\\[\\begin{array}{c|ccc}x &  & 2 & \\\\ \\hline f'(x) & + & 0 & -\\\\ f(x) & \\nearrow & \\text{max} & \\searrow\\end{array}\\]</div><div class=\"facit-matte\">\\[f(2)=2e^{-1}=\\frac2e\\approx0{,}736\\]</div></li><li><p class=\"facit-rubrik\">Derivera en gång till med produktregeln</p><div class=\"facit-matte\">\\[f''(x)=-\\frac12e^{-x/2}+\\left(1-\\frac x2\\right)\\cdot\\left(-\\frac12e^{-x/2}\\right)\\]</div><div class=\"facit-matte\">\\[f''(x)=\\left(\\frac x4-1\\right)e^{-x/2}\\]</div></li><li><p class=\"facit-rubrik\">I inflexionspunkten byter \\(f''(x)\\) tecken</p><div class=\"facit-matte\">\\[\\frac x4-1=0\\]</div><div class=\"facit-matte\">\\[x=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Maximipunkten är \\(\\left(2, \\frac2e\\right)\\), och inflexionspunkten har \\(x=4\\).</p></div>",
     "familj": "Derivering med produktregeln",
     "formaga": [
       "procedur",
@@ -95359,15 +95359,15 @@ window.BANKMATO2 = [
     "miniräknare": false,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Använd produktregeln två gånger. Bryt ut \\(e^{-x}\\) för att se tecknet.</p>",
+    "ledtrad": "<p>Vad gäller för \\(f'(x)\\) i en maximipunkt och för \\(f''(x)\\) i en inflexionspunkt?</p>",
     "spel": true,
     "traningsniva": 4,
     "arbetsinsats": 2,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      1,
-      0.36787944117144233,
-      2
+      2,
+      0.7357588823428847,
+      4
     ],
     "tolerans": [
       0.001,
@@ -95392,7 +95392,7 @@ window.BANKMATO2 = [
     "poang": "0/1/2",
     "t": "<p>Bestäm de lokala extrempunkterna till \\(f(x)=x^2e^{-x}\\).</p>",
     "kgInstruktion": "Ange minimipunktens x-koordinat, maximipunktens x-koordinat och maximivärdet. Avrunda till tre decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Produktregeln:</p><div class=\"facit-matte\">\\[f'(x)=2xe^{-x}-x^2e^{-x}=x(2-x)e^{-x}\\].</div></div></li><li><p>\\(f'(x)=0\\) ger \\(x=0\\) och \\(x=2\\).</p></li><li><p>Teckenstudium: negativ för \\(x&lt;0\\), positiv för \\(0&lt;x&lt;2\\), negativ för \\(x&gt;2\\).</p></li><li><p>Minimum i \\((0,\\,0)\\) och maximum i \\(\\left(2,\\,\\frac4{e^2}\\right)\\approx(2;\\ 0{,}541)\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> minimum där \\(x=0\\), maximum där \\(x=2\\) med värdet \\(\\frac4{e^2}\\approx0{,}541\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[f'(x)=2x\\cdot e^{-x}+x^2\\cdot(-e^{-x})\\]</div><div class=\"facit-matte\">\\[f'(x)=x(2-x)e^{-x}\\]</div></li><li><p class=\"facit-rubrik\">Sätt derivatan lika med 0</p><p>Eftersom \\(e^{-x}\\gt0\\) är derivatan 0 när \\(x(2-x)=0\\).</p><div class=\"facit-matte\">\\[x_1=0\\qquad x_2=2\\]</div></li><li><p class=\"facit-rubrik\">Undersök derivatans tecken</p><div class=\"facit-matte\">\\[\\begin{array}{c|ccccc}x &  & 0 &  & 2 & \\\\ \\hline f'(x) & - & 0 & + & 0 & -\\\\ f(x) & \\searrow & \\text{min} & \\nearrow & \\text{max} & \\searrow\\end{array}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm \\(y\\)-koordinaterna</p><div class=\"facit-matte\">\\[f(0)=0\\]</div><div class=\"facit-matte\">\\[f(2)=4e^{-2}\\approx0{,}541\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minimipunkten är \\((0, 0)\\) och maximipunkten är \\(\\left(2, \\frac{4}{e^2}\\right)\\), där \\(\\frac{4}{e^2}\\approx0{,}541\\).</p></div>",
     "familj": "Derivering med produktregeln",
     "formaga": [
       "procedur"
@@ -95400,7 +95400,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Bryt ut \\(xe^{-x}\\) ur derivatan. Vilket tecken har \\(e^{-x}\\)?</p>",
+    "ledtrad": "<p>Vilken faktor kan du bryta ut ur derivatan? Vilket tecken har \\(e^{-x}\\)?</p>",
     "spel": true,
     "traningsniva": 4,
     "arbetsinsats": 2,
@@ -95974,7 +95974,7 @@ window.BANKMATO2 = [
     "miniräknare": false,
     "geogebra": false,
     "t": "<p>Vattenvolymen i en tank är \\(V(t)=3t^2+2t\\) liter efter \\(t\\) minuter. Hur snabbt ökar volymen när \\(t=2\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Volymens ändringshastighet är derivatan:</p><div class=\"facit-matte\">\\[V'(t)=6t+2\\].</div></div></li><li><p>\\[V'(2)=6\\cdot2+2=14\\]</p></li><li><p>Volymen ökar med \\(14\\) liter per minut vid den tidpunkten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(14\\) liter per minut</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan visar hur snabbt volymen ökar</p><div class=\"facit-matte\">\\[V'(t)=6t+2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=2\\)</p><div class=\"facit-matte\">\\[V'(2)=6\\cdot2+2=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen ökar med 14 liter per minut.</p></div>",
     "familj": "Samband mellan förändringshastigheter",
     "formaga": [
       "procedur"
@@ -95987,7 +95987,7 @@ window.BANKMATO2 = [
     "svarEnhet": "l/min",
     "spel": true,
     "familjNyckel": "forandringshastigheter__samband_mellan_forandringshastigheter",
-    "ledtrad": "<p>Hur snabbt något ändras beskrivs av derivatan. Derivera och sätt in \\(t=2\\).</p>",
+    "ledtrad": "<p>Hur snabbt något ändras beskrivs av derivatan. Vilket värde på \\(t\\) ska du sätta in?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -96006,7 +96006,7 @@ window.BANKMATO2 = [
     "miniräknare": false,
     "geogebra": false,
     "t": "<p>Temperaturen i ett rum är \\(T(t)=20+4t-0{,}5t^2\\) °C, där \\(t\\) är tiden i timmar. Bestäm \\(T'(2)\\) och tolka svaret.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(T'(t)=4-t\\), så \\(T'(2)=4-2=2\\).</p></li><li><p><strong>Tolkning:</strong> Efter två timmar stiger temperaturen med \\(2\\) °C per timme.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(T'(2)=2\\) °C per timme</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera term för term</p><div class=\"facit-matte\">\\[T'(t)=4-t\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=2\\)</p><div class=\"facit-matte\">\\[T'(2)=4-2=2\\]</div></li><li><p class=\"facit-rubrik\">Tolka derivatans värde</p><p>Derivatan är positiv, så temperaturen stiger. Enheten är °C per timme.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(T'(2)=2\\). Efter 2 timmar stiger temperaturen med 2 °C per timme.</p></div>",
     "familj": "Samband mellan förändringshastigheter",
     "formaga": [
       "procedur",
@@ -96020,7 +96020,7 @@ window.BANKMATO2 = [
     "svarEnhet": "°C/h",
     "spel": true,
     "familjNyckel": "forandringshastigheter__samband_mellan_forandringshastigheter",
-    "ledtrad": "<p>Derivera term för term. Konstanten \\(20\\) har derivatan \\(0\\).</p>",
+    "ledtrad": "<p>Derivera term för term. Vad är derivatan av konstanten 20?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -96035,7 +96035,7 @@ window.BANKMATO2 = [
     "poang": "0/4/0",
     "t": "<p>Tor flyger drake med en 65 m lång lina som hålls sträckt och lika lång hela tiden. Draken är på höjden \\(h\\) m och linan bildar vinkeln \\(\\theta\\) rad mot marken, så att \\(h=65\\sin\\theta\\). Just nu är \\(h=40\\) m.</p><ol type=\"a\"><li>Vinkeln ökar med 0,20 rad/s. Hur snabbt stiger draken?</li><li>Draken sjunker med 2,0 m/s. Bestäm \\(\\dfrac{\\mathrm d\\theta}{\\mathrm dt}\\).</li></ol>",
     "kgInstruktion": "a) Avrunda till två värdesiffror. b) Avrunda till två värdesiffror.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\dfrac{\\mathrm dh}{\\mathrm dt}=65\\cos\\theta\\dfrac{\\mathrm d\\theta}{\\mathrm dt}\\].</div></li><li><div class=\"facit-matte\">\\[65\\cos\\theta=\\sqrt{65^2-40^2}\\approx51{,}2\\].</div></li><li><p>\\(\\dfrac{\\mathrm dh}{\\mathrm dt}\\approx51{,}2\\cdot0{,}20\\approx10\\) m/s.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 10 m/s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(-2{,}0=65\\cos\\theta\\dfrac{\\mathrm d\\theta}{\\mathrm dt}\\iff\\dfrac{\\mathrm d\\theta}{\\mathrm dt}=\\dfrac{-2{,}0}{51{,}2}\\approx-0{,}039\\) rad/s.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx-0{,}039\\) rad/s</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera \\(h=65\\sin\\theta\\) med avseende på tiden</p><div class=\"facit-matte\">\\[\\frac{dh}{dt}=65\\cos\\theta\\cdot\\frac{d\\theta}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Pythagoras sats ger den vågräta kateten</p><div class=\"facit-matte\">\\[65\\cos\\theta=\\sqrt{65^2-40^2}\\approx51{,}2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(\\frac{d\\theta}{dt}=0{,}20\\)</p><div class=\"facit-matte\">\\[\\frac{dh}{dt}\\approx51{,}2\\cdot0{,}20=10{,}24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Draken stiger med cirka 10 m/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera \\(h=65\\sin\\theta\\) med avseende på tiden</p><div class=\"facit-matte\">\\[\\frac{dh}{dt}=65\\cos\\theta\\cdot\\frac{d\\theta}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Pythagoras sats ger den vågräta kateten</p><div class=\"facit-matte\">\\[65\\cos\\theta=\\sqrt{65^2-40^2}\\approx51{,}2\\]</div></li><li><p class=\"facit-rubrik\">Draken sjunker, så \\(\\frac{dh}{dt}=-2{,}0\\)</p><div class=\"facit-matte\">\\[-2{,}0=51{,}2\\cdot\\frac{d\\theta}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{d\\theta}{dt}=-\\frac{2{,}0}{51{,}2}\\approx-0{,}039\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{d\\theta}{dt}\\approx-0{,}039\\) rad/s.</p></div></div></div>",
     "id": "3.525",
     "miniräknare": true,
     "geogebra": false,
@@ -96069,9 +96069,9 @@ window.BANKMATO2 = [
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Tor flyger drake med en 65 m lång lina som hålls sträckt och lika lång hela tiden. Draken är på höjden \\(h\\) m och linan bildar vinkeln \\(\\theta\\) rad mot marken, så att \\(h=65\\sin\\theta\\). Just nu är \\(h=40\\) m.</p>",
     "spelDelar": [{"etikett": "a", "fraga": "Vinkeln ökar med 0,20 rad/s. Hur snabbt stiger draken?", "t": "<p>Tor flyger drake med en 65 m lång lina som hålls sträckt och lika lång hela tiden. Draken är på höjden \\(h\\) m och linan bildar vinkeln \\(\\theta\\) rad mot marken, så att \\(h=65\\sin\\theta\\). Just nu är \\(h=40\\) m.</p><p>Vinkeln ökar med 0,20 rad/s. Hur snabbt stiger draken?</p>",
-"kgInstruktion": "Avrunda till två värdesiffror.", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\dfrac{\\mathrm dh}{\\mathrm dt}=65\\cos\\theta\\dfrac{\\mathrm d\\theta}{\\mathrm dt}\\].</div></li><li><div class=\"facit-matte\">\\[65\\cos\\theta=\\sqrt{65^2-40^2}\\approx51{,}2\\].</div></li><li><p>\\(\\dfrac{\\mathrm dh}{\\mathrm dt}\\approx51{,}2\\cdot0{,}20\\approx10\\) m/s.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 10 m/s</p></div>", "ledtrad": "<p>Derivera \\(h=65\\sin\\theta\\) med avseende på tiden. \\(65\\cos\\theta\\) är den vågräta sträckan.</p>", "niva": "C", "poang": "0/2/0", "traningsniva": 3, "arbetsinsats": 2}, {"etikett": "b", "fraga": "Draken sjunker med 2,0 m/s. Bestäm \\(\\dfrac{\\mathrm d\\theta}{\\mathrm dt}\\).", "t": "<p>Tor flyger drake med en 65 m lång lina som hålls sträckt och lika lång hela tiden. Draken är på höjden \\(h\\) m och linan bildar vinkeln \\(\\theta\\) rad mot marken, så att \\(h=65\\sin\\theta\\). Just nu är \\(h=40\\) m.</p><p>Draken sjunker med 2,0 m/s. Bestäm \\(\\dfrac{\\mathrm d\\theta}{\\mathrm dt}\\).</p>",
-"kgInstruktion": "Avrunda till två värdesiffror.", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(-2{,}0=65\\cos\\theta\\dfrac{\\mathrm d\\theta}{\\mathrm dt}\\iff\\dfrac{\\mathrm d\\theta}{\\mathrm dt}=\\dfrac{-2{,}0}{51{,}2}\\approx-0{,}039\\) rad/s.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx-0{,}039\\) rad/s</p></div>", "ledtrad": "<p>Använd samma samband som för höjden, men lös ut vinkelhastigheten.</p>", "niva": "C", "poang": "0/2/0", "traningsniva": 3, "arbetsinsats": 2}],
-    "ledtrad": "<p>Vinklar i radianer, och derivatan av \\(\\sin\\theta\\) är \\(\\cos\\theta\\).</p>",
+"kgInstruktion": "Avrunda till två värdesiffror.", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera \\(h=65\\sin\\theta\\) med avseende på tiden</p><div class=\"facit-matte\">\\[\\frac{dh}{dt}=65\\cos\\theta\\cdot\\frac{d\\theta}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Pythagoras sats ger den vågräta kateten</p><div class=\"facit-matte\">\\[65\\cos\\theta=\\sqrt{65^2-40^2}\\approx51{,}2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(\\frac{d\\theta}{dt}=0{,}20\\)</p><div class=\"facit-matte\">\\[\\frac{dh}{dt}\\approx51{,}2\\cdot0{,}20=10{,}24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Draken stiger med cirka 10 m/s.</p></div>", "ledtrad": "<p>Derivera \\(h=65\\sin\\theta\\) med avseende på tiden. \\(65\\cos\\theta\\) är den vågräta sträckan.</p>", "niva": "C", "poang": "0/2/0", "traningsniva": 3, "arbetsinsats": 2}, {"etikett": "b", "fraga": "Draken sjunker med 2,0 m/s. Bestäm \\(\\dfrac{\\mathrm d\\theta}{\\mathrm dt}\\).", "t": "<p>Tor flyger drake med en 65 m lång lina som hålls sträckt och lika lång hela tiden. Draken är på höjden \\(h\\) m och linan bildar vinkeln \\(\\theta\\) rad mot marken, så att \\(h=65\\sin\\theta\\). Just nu är \\(h=40\\) m.</p><p>Draken sjunker med 2,0 m/s. Bestäm \\(\\dfrac{\\mathrm d\\theta}{\\mathrm dt}\\).</p>",
+"kgInstruktion": "Avrunda till två värdesiffror.", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera \\(h=65\\sin\\theta\\) med avseende på tiden</p><div class=\"facit-matte\">\\[\\frac{dh}{dt}=65\\cos\\theta\\cdot\\frac{d\\theta}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Pythagoras sats ger den vågräta kateten</p><div class=\"facit-matte\">\\[65\\cos\\theta=\\sqrt{65^2-40^2}\\approx51{,}2\\]</div></li><li><p class=\"facit-rubrik\">Draken sjunker, så \\(\\frac{dh}{dt}=-2{,}0\\)</p><div class=\"facit-matte\">\\[-2{,}0=51{,}2\\cdot\\frac{d\\theta}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{d\\theta}{dt}=-\\frac{2{,}0}{51{,}2}\\approx-0{,}039\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{d\\theta}{dt}\\approx-0{,}039\\) rad/s.</p></div>", "ledtrad": "<p>Använd samma samband som för höjden, men lös ut vinkelhastigheten.</p>", "niva": "C", "poang": "0/2/0", "traningsniva": 3, "arbetsinsats": 2}],
+    "ledtrad": "<p>Vad är derivatan av \\(\\sin\\theta\\)? Pythagoras sats ger den vågräta kateten \\(65\\cos\\theta\\).</p>",
     "traningsniva": 3,
     "kurs": [
       "2c"
@@ -96087,7 +96087,7 @@ window.BANKMATO2 = [
     "poang": "0/1/2",
     "t": "<p>Ett teleskop står 5,0 km från en raket som skjuts rakt upp. När elevationsvinkeln är \\(39^\\circ\\) vrids teleskopet med \\(25^\\circ\\)/s. Bestäm raketens fart då.</p>",
     "kgInstruktion": "Avrunda till två värdesiffror.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Höjden är \\(y=5{,}0\\tan\\theta\\) km.</p></li><li><p>\\(\\dfrac{\\mathrm dy}{\\mathrm dt}=\\dfrac{5{,}0}{\\cos^2\\theta}\\dfrac{\\mathrm d\\theta}{\\mathrm dt}\\), där vinkelhastigheten ska vara i rad/s: \\(25^\\circ\\)/s \\(\\approx0{,}436\\) rad/s.</p></li><li><p>\\(\\dfrac{\\mathrm dy}{\\mathrm dt}=\\dfrac{5{,}0}{\\cos^239^\\circ}\\cdot0{,}436\\approx3{,}6\\) km/s.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 3,6 km/s</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangens för elevationsvinkeln ger höjden i km</p><div class=\"facit-matte\">\\[h=5{,}0\\tan\\theta\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dh}{dt}=\\frac{5{,}0}{\\cos^2\\theta}\\cdot\\frac{d\\theta}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Skriv vinkelhastigheten i radianer per sekund</p><div class=\"facit-matte\">\\[\\frac{d\\theta}{dt}=25\\cdot\\frac{\\pi}{180}\\approx0{,}436\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(\\theta=39^\\circ\\)</p><div class=\"facit-matte\">\\[\\frac{dh}{dt}\\approx\\frac{5{,}0}{\\cos^239^\\circ}\\cdot0{,}436\\approx3{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Raketens fart är cirka 3,6 km/s.</p></div>",
     "id": "3.526",
     "miniräknare": true,
     "geogebra": false,
@@ -96101,7 +96101,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Uttryck höjden med \\(\\tan\\theta\\). Glöm inte att räkna om vinkelhastigheten till radianer.</p>",
+    "ledtrad": "<p>Uttryck höjden med vinkeln \\(\\theta\\). I vilken enhet måste vinkelhastigheten vara när du deriverar \\(\\tan\\theta\\)?</p>",
     "traningsniva": 4,
     "svarEnhet": "km/s",
     "kurs": [
@@ -96118,7 +96118,7 @@ window.BANKMATO2 = [
     "poang": "0/1/2",
     "t": "<p>En fyr står 5,0 km från en rak strand. Ljuset roterar 12 varv per minut. Hur snabbt rör sig ljusfläcken längs stranden när den är 2,5 km från den punkt på stranden som ligger närmast fyren?</p>",
     "kgInstruktion": "Avrunda till två värdesiffror.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(x=5{,}0\\tan\\theta\\), så \\(\\dfrac{\\mathrm dx}{\\mathrm dt}=5{,}0(1+\\tan^2\\theta)\\dfrac{\\mathrm d\\theta}{\\mathrm dt}\\).</p></li><li><p>När \\(x=2{,}5\\) är \\(\\tan\\theta=0{,}5\\).</p></li><li><p>\\(\\dfrac{\\mathrm d\\theta}{\\mathrm dt}=12\\cdot2\\pi\\) rad/min \\(=0{,}4\\pi\\) rad/s.</p></li><li><p>\\(\\dfrac{\\mathrm dx}{\\mathrm dt}=5{,}0\\cdot1{,}25\\cdot0{,}4\\pi\\approx7{,}9\\) km/s.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 7,9 km/s</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangens ger avståndet längs stranden i km</p><div class=\"facit-matte\">\\[x=5{,}0\\tan\\theta\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden: \\(\\left(\\tan\\theta\\right)'=1+\\tan^2\\theta\\)</p><div class=\"facit-matte\">\\[\\frac{dx}{dt}=5{,}0(1+\\tan^2\\theta)\\cdot\\frac{d\\theta}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm \\(\\tan\\theta\\) när \\(x=2{,}5\\)</p><div class=\"facit-matte\">\\[\\tan\\theta=\\frac{2{,}5}{5{,}0}=0{,}50\\]</div></li><li><p class=\"facit-rubrik\">Skriv vinkelhastigheten i radianer per sekund</p><div class=\"facit-matte\">\\[\\frac{d\\theta}{dt}=\\frac{12\\cdot2\\pi}{60}=0{,}40\\pi\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dx}{dt}=5{,}0\\cdot(1+0{,}50^2)\\cdot0{,}40\\pi=2{,}5\\pi\\approx7{,}9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljusfläcken rör sig med farten cirka 7,9 km/s.</p></div>",
     "id": "3.527",
     "miniräknare": true,
     "geogebra": false,
@@ -96132,7 +96132,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Uttryck \\(x\\) med \\(\\tan\\theta\\) och använd att \\(\\dfrac{1}{\\cos^2\\theta}=1+\\tan^2\\theta\\).</p>",
+    "ledtrad": "<p>Uttryck avståndet \\(x\\) längs stranden med vinkeln \\(\\theta\\). Hur många radianer per sekund är 12 varv per minut?</p>",
     "traningsniva": 5,
     "svarEnhet": "km/s",
     "kurs": [
@@ -96149,7 +96149,7 @@ window.BANKMATO2 = [
     "poang": "0/2/0",
     "t": "<p>Gravitationskraften är \\(F=\\dfrac{Gm_1m_2}{r^2}\\), där \\(G=6{,}672\\cdot10^{-11}\\ \\text{Nm}^2/\\text{kg}^2\\). En astronaut (120 kg) och en asteroid (25 ton) är 500 m från varandra, och avståndet minskar med 5,0 m/s.</p><p>Hur snabbt ökar kraften?</p>",
     "kgInstruktion": "Svara i N/s. Avrunda till två värdesiffror.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\dfrac{\\mathrm dF}{\\mathrm dt}=-\\dfrac{2Gm_1m_2}{r^3}\\dfrac{\\mathrm dr}{\\mathrm dt}=-\\dfrac{2\\cdot6{,}672\\cdot10^{-11}\\cdot120\\cdot25\\,000}{500^3}\\cdot(-5{,}0)\\approx1{,}6\\cdot10^{-11}\\) N/s.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx1{,}6\\cdot10^{-11}\\) N/s</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv kraften som en potens av \\(r\\)</p><div class=\"facit-matte\">\\[F=Gm_1m_2\\cdot r^{-2}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dF}{dt}=-\\frac{2Gm_1m_2}{r^3}\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Avståndet minskar, så \\(\\frac{dr}{dt}=-5{,}0\\)</p><div class=\"facit-matte\">\\[\\frac{dF}{dt}=-\\frac{2\\cdot6{,}672\\cdot10^{-11}\\cdot120\\cdot25\\,000}{500^3}\\cdot(-5{,}0)\\]</div><div class=\"facit-matte\">\\[\\frac{dF}{dt}\\approx1{,}6\\cdot10^{-11}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kraften ökar med cirka \\(1{,}6\\cdot10^{-11}\\) N/s.</p></div>",
     "id": "3.528",
     "miniräknare": true,
     "geogebra": false,
@@ -96162,7 +96162,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Derivera \\(F\\) med avseende på \\(r\\) och använd kedjeregeln.</p>",
+    "ledtrad": "<p>Bara avståndet \\(r\\) ändras med tiden. Vilket tecken har \\(\\frac{dr}{dt}\\) när avståndet minskar?</p>",
     "traningsniva": 3,
     "svarEnhet": "N/s",
     "kurs": [
@@ -96179,7 +96179,7 @@ window.BANKMATO2 = [
     "poang": "0/1/2",
     "t": "<p>En glödtråd med arean \\(1{,}5\\cdot10^{-6}\\) m² strålar ut effekten 60 W enligt \\(P=\\sigma AT^4\\), där \\(\\sigma=5{,}67\\cdot10^{-8}\\ \\text{W/m}^2\\text{K}^4\\). Effekten ökas med 0,10 W/s.</p><p>Hur snabbt ökar temperaturen?</p>",
     "kgInstruktion": "Svara i K/s. Avrunda till två värdesiffror.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(T=\\left(\\dfrac{P}{\\sigma A}\\right)^{1/4}\\approx5\\,150\\) K.</p></li><li><p>\\(\\dfrac{\\mathrm dP}{\\mathrm dt}=4\\sigma AT^3\\dfrac{\\mathrm dT}{\\mathrm dt}\\), så \\(\\dfrac{\\mathrm dT}{\\mathrm dt}=\\dfrac{T}{4P}\\cdot\\dfrac{\\mathrm dP}{\\mathrm dt}\\approx\\dfrac{5\\,150}{240}\\cdot0{,}10\\approx2{,}1\\) K/s.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 2,1 K/s</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ut temperaturen ur \\(P=\\sigma AT^4\\)</p><div class=\"facit-matte\">\\[T=\\left(\\frac{60}{5{,}67\\cdot10^{-8}\\cdot1{,}5\\cdot10^{-6}}\\right)^{1/4}\\approx5154\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dP}{dt}=4\\sigma AT^3\\cdot\\frac{dT}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Förenkla med \\(\\sigma AT^4=P\\)</p><div class=\"facit-matte\">\\[4\\sigma AT^3=\\frac{4P}{T}\\]</div><div class=\"facit-matte\">\\[\\frac{dT}{dt}=\\frac{T}{4P}\\cdot\\frac{dP}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(\\frac{dP}{dt}=0{,}10\\)</p><div class=\"facit-matte\">\\[\\frac{dT}{dt}\\approx\\frac{5154}{4\\cdot60}\\cdot0{,}10\\approx2{,}147\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Temperaturen ökar med cirka 2,1 K/s.</p></div>",
     "id": "3.529",
     "miniräknare": true,
     "geogebra": false,
@@ -96193,7 +96193,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm först temperaturen. Derivera sedan sambandet med avseende på tiden.</p>",
+    "ledtrad": "<p>Bestäm först temperaturen vid 60 W. Effekten och temperaturen beror båda på tiden.</p>",
     "traningsniva": 4,
     "svarEnhet": "K/s",
     "kurs": [
@@ -96210,7 +96210,7 @@ window.BANKMATO2 = [
     "poang": "0/2/0",
     "t": "<p>Arean av en sfärisk ballong ökar med 15 cm²/s när radien är 7,0 cm. Hur snabbt ökar volymen då?</p>",
     "kgInstruktion": "Avrunda till två värdesiffror.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[A=4\\pi r^2\\Rightarrow\\dfrac{\\mathrm dA}{\\mathrm dt}=8\\pi r\\dfrac{\\mathrm dr}{\\mathrm dt}\\].</div></li><li><div class=\"facit-matte\">\\[V=\\tfrac43\\pi r^3\\Rightarrow\\dfrac{\\mathrm dV}{\\mathrm dt}=4\\pi r^2\\dfrac{\\mathrm dr}{\\mathrm dt}=\\dfrac r2\\dfrac{\\mathrm dA}{\\mathrm dt}\\].</div></li><li><p>\\(\\dfrac{\\mathrm dV}{\\mathrm dt}=3{,}5\\cdot15\\approx53\\) cm³/s.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 53 cm³/s</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Areans ökning ger radiens ökning</p><div class=\"facit-matte\">\\[A=4\\pi r^2\\]</div><div class=\"facit-matte\">\\[\\frac{dA}{dt}=8\\pi r\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(\\frac{dA}{dt}=15\\) och \\(r=7{,}0\\)</p><div class=\"facit-matte\">\\[15=56\\pi\\cdot\\frac{dr}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{dr}{dt}=\\frac{15}{56\\pi}\\]</div></li><li><p class=\"facit-rubrik\">Derivera volymen med avseende på tiden</p><div class=\"facit-matte\">\\[V=\\frac{4\\pi r^3}{3}\\]</div><div class=\"facit-matte\">\\[\\frac{dV}{dt}=4\\pi r^2\\cdot\\frac{dr}{dt}=4\\pi\\cdot7{,}0^2\\cdot\\frac{15}{56\\pi}=52{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen ökar med cirka 53 cm³/s.</p></div>",
     "id": "3.530",
     "miniräknare": true,
     "geogebra": false,
@@ -96224,7 +96224,7 @@ window.BANKMATO2 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skriv både areans och volymens förändring med \\(\\dfrac{\\mathrm dr}{\\mathrm dt}\\).</p>",
+    "ledtrad": "<p>Både arean och volymen beror på radien. Vilken förändringshastighet kan du bestämma först?</p>",
     "traningsniva": 3,
     "svarEnhet": "cm³/s",
     "kurs": [
@@ -105683,7 +105683,7 @@ window.BANKMATO2 = [
     "niva": "C",
     "poang": "0/3/0",
     "t": "<p>Undersök funktionen \\(f(x)=\\left(x + 3\\right) e^{- 0{,}2 x}\\) i intervallet \\(0\\le x\\le 12\\). Bestäm de punkter där funktionen har maximi- eller minimipunkt och ange också största och minsta värde i intervallet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[f^{\\prime}(x)=e^{-0{,}2x}\\bigl(0,4-0,2x\\bigr).\\]</p></li><li><p>Derivatan är noll vid \\(x=2\\), som ger en maximipunkt.</p></li><li><p>Jämför även med ändpunkterna.</p></li><li><p>Största värdet är ungefär \\(3{,}352\\) vid \\(x=2\\), och minsta värdet ungefär \\(1{,}361\\) vid \\(x=12\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Maximipunkt där \\(x=2\\). Största värdet är ungefär 3,352 och minsta värdet ungefär 1,361, där \\(x=12\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[f'(x)=1\\cdot e^{-0{,}2x}+(x+3)\\cdot(-0{,}2e^{-0{,}2x})\\]</div><div class=\"facit-matte\">\\[f'(x)=(0{,}4-0{,}2x)e^{-0{,}2x}\\]</div></li><li><p class=\"facit-rubrik\">Sätt derivatan lika med 0</p><p>Eftersom \\(e^{-0{,}2x}\\gt0\\) är derivatan 0 när \\(0{,}4-0{,}2x=0\\).</p><div class=\"facit-matte\">\\[x=2\\]</div><div class=\"facit-matte\">\\[\\begin{array}{c|ccc}x &  & 2 & \\\\ \\hline f'(x) & + & 0 & -\\\\ f(x) & \\nearrow & \\text{max} & \\searrow\\end{array}\\]</div></li><li><p class=\"facit-rubrik\">Jämför med värdena i intervallets ändpunkter</p><div class=\"facit-matte\">\\[f(0)=3\\]</div><div class=\"facit-matte\">\\[f(2)=5e^{-0{,}4}\\approx3{,}352\\]</div><div class=\"facit-matte\">\\[f(12)=15e^{-2{,}4}\\approx1{,}361\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Maximipunkten är cirka \\((2;\\ 3{,}352)\\). Största värdet är cirka 3,352, för \\(x=2\\), och minsta värdet är cirka 1,361, för \\(x=12\\).</p></div>",
     "familj": "Derivering med produktregeln",
     "geogebra": false,
     "miniräknare": true,
@@ -105696,7 +105696,7 @@ window.BANKMATO2 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Derivera med produktregeln och lös \\(f'(x)=0\\). Jämför sedan med värdena i intervallets ändpunkter.</p>",
+    "ledtrad": "<p>Var kan en funktion ha sitt största och minsta värde i ett slutet intervall?</p>",
     "traningsniva": 4,
     "arbetsinsats": 3,
     "spel": false,
@@ -105721,7 +105721,7 @@ window.BANKMATO2 = [
     "niva": "C",
     "poang": "0/3/0",
     "t": "<p>Undersök funktionen \\(f(x)=\\left(8 - x\\right) \\sqrt{x + 5}\\) i intervallet \\(-4\\le x\\le 7\\). Bestäm de punkter där funktionen har maximi- eller minimipunkt och ange också största och minsta värde i intervallet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[f^{\\prime}(x)=\\frac{-3x-2}{2\\sqrt{x+5}}.\\]</p></li><li><div class=\"facit-berakning\"><p>Den kritiska punkten är</p><div class=\"facit-matte\">\\[x=-2/3\\].</div></div></li><li><p>Jämför med ändpunkterna.</p></li><li><p>Största värdet är ungefär \\(18{,}041\\) vid \\(x=-2/3\\), och minsta värdet är ungefär \\(3{,}464\\) vid \\(x=7\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Maximipunkt där \\(x=-\\frac23\\). Största värdet är ungefär 18,041 och minsta värdet ungefär 3,464, där \\(x=7\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[f'(x)=-\\sqrt{x+5}+(8-x)\\cdot\\frac{1}{2\\sqrt{x+5}}\\]</div></li><li><p class=\"facit-rubrik\">Skriv derivatan som ett bråk</p><div class=\"facit-matte\">\\[f'(x)=\\frac{-2(x+5)+8-x}{2\\sqrt{x+5}}=\\frac{-3x-2}{2\\sqrt{x+5}}\\]</div></li><li><p class=\"facit-rubrik\">Derivatan är 0 när täljaren är 0</p><div class=\"facit-matte\">\\[-3x-2=0\\]</div><div class=\"facit-matte\">\\[x=-\\frac23\\]</div><div class=\"facit-matte\">\\[\\begin{array}{c|ccc}x &  & -\\frac23 & \\\\ \\hline f'(x) & + & 0 & -\\\\ f(x) & \\nearrow & \\text{max} & \\searrow\\end{array}\\]</div></li><li><p class=\"facit-rubrik\">Jämför med värdena i intervallets ändpunkter</p><div class=\"facit-matte\">\\[f(-4)=12\\cdot1=12\\]</div><div class=\"facit-matte\">\\[f\\left(-\\frac23\\right)=\\frac{26}{3}\\sqrt{\\frac{13}{3}}\\approx18{,}041\\]</div><div class=\"facit-matte\">\\[f(7)=1\\cdot\\sqrt{12}\\approx3{,}464\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Maximipunkten är cirka \\(\\left(-\\frac23;\\ 18{,}041\\right)\\). Största värdet är cirka 18,041, för \\(x=-\\frac23\\), och minsta värdet är cirka 3,464, för \\(x=7\\).</p></div>",
     "familj": "Derivering med produktregeln",
     "geogebra": false,
     "miniräknare": true,
@@ -105734,7 +105734,7 @@ window.BANKMATO2 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Derivera med produktregeln, där \\(\\sqrt{x+5}\\) deriveras med kedjeregeln. Lös \\(f'(x)=0\\) och jämför med ändpunkterna.</p>",
+    "ledtrad": "<p>Skriv derivatan som ett enda bråk. Var kan en funktion ha sitt största och minsta värde i ett slutet intervall?</p>",
     "traningsniva": 4,
     "arbetsinsats": 3,
     "spel": false,
@@ -105759,7 +105759,7 @@ window.BANKMATO2 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Halten av ett ämne i blodet modelleras av \\(C(t)=18t e^{-0{,}45t}\\) mg/l för \\(t\\ge0\\). Bestäm när halten är störst och det största värdet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Derivera med produktregeln:</p><p>\\[C'(t)=18e^{-0{,}45t}(1-0,45t).\\]</p></li><li><p>Exponentialfaktorn är positiv, så \\(C'(t)=0\\) när \\(1-0{,}45t=0\\), alltså \\(t\\approx2{,}22\\) h.</p></li><li><p>Derivatan går då från positiv till negativ.</p><p>\\[C(2,22)\\approx14{,}72\\text{ mg/l}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> halten är som störst efter ungefär \\(2{,}22\\) h och är då cirka \\(14{,}72\\) mg/l.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[C'(t)=18\\cdot e^{-0{,}45t}+18t\\cdot(-0{,}45e^{-0{,}45t})\\]</div><div class=\"facit-matte\">\\[C'(t)=18(1-0{,}45t)e^{-0{,}45t}\\]</div></li><li><p class=\"facit-rubrik\">Sätt derivatan lika med 0</p><p>Eftersom \\(e^{-0{,}45t}\\gt0\\) är derivatan 0 när \\(1-0{,}45t=0\\).</p><div class=\"facit-matte\">\\[t=\\frac{1}{0{,}45}\\approx2{,}22\\]</div><div class=\"facit-matte\">\\[\\begin{array}{c|ccc}t &  & 2{,}22 & \\\\ \\hline C'(t) & + & 0 & -\\\\ C(t) & \\nearrow & \\text{max} & \\searrow\\end{array}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna den största halten</p><div class=\"facit-matte\">\\[C\\left(\\frac{1}{0{,}45}\\right)=\\frac{18}{0{,}45}\\cdot e^{-1}\\approx14{,}7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Halten är störst efter cirka 2,2 h. Den är då cirka 14,7 mg/l.</p></div>",
     "familj": "Derivering med produktregeln",
     "geogebra": false,
     "miniräknare": true,
@@ -105770,7 +105770,7 @@ window.BANKMATO2 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Använd produktregeln och faktorisera ut exponentialfaktorn, som alltid är positiv.</p>",
+    "ledtrad": "<p>Vad är derivatan när halten är störst? Vilken faktor i derivatan är alltid positiv?</p>",
     "traningsniva": 4,
     "arbetsinsats": 3,
     "spel": false,
@@ -105795,7 +105795,7 @@ window.BANKMATO2 = [
     "niva": "C",
     "poang": "0/3/0",
     "t": "<p>En modell för trafikflödet är \\(F(v)=4{,}8v e^{-0{,}018v}\\), där \\(v\\) är medelhastigheten i km/h. Bestäm den hastighet som ger störst trafikflöde.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[F^{\\prime}(v)=4{,}8e^{-0{,}018v}(1-0,018v).\\]</p></li><li><div class=\"facit-berakning\"><p>Exponentialfaktorn är positiv, så derivatan är 0 när</p><div class=\"facit-matte\">\\[v=1/0{,}018\\approx55{,}6\\].</div></div></li><li><p>Derivatan byter från positiv till negativ, så detta ger maximum.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> ungefär \\(\\boxed{56\\text{ km/h}}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[F'(v)=4{,}8\\cdot e^{-0{,}018v}+4{,}8v\\cdot(-0{,}018e^{-0{,}018v})\\]</div><div class=\"facit-matte\">\\[F'(v)=4{,}8(1-0{,}018v)e^{-0{,}018v}\\]</div></li><li><p class=\"facit-rubrik\">Sätt derivatan lika med 0</p><p>Eftersom \\(e^{-0{,}018v}\\gt0\\) är derivatan 0 när \\(1-0{,}018v=0\\).</p><div class=\"facit-matte\">\\[v=\\frac{1}{0{,}018}\\approx55{,}6\\]</div><div class=\"facit-matte\">\\[\\begin{array}{c|ccc}v &  & 55{,}6 & \\\\ \\hline F'(v) & + & 0 & -\\\\ F(v) & \\nearrow & \\text{max} & \\searrow\\end{array}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Trafikflödet är störst när medelhastigheten är cirka 56 km/h.</p></div>",
     "familj": "Derivering med produktregeln",
     "geogebra": false,
     "miniräknare": true,
@@ -105806,7 +105806,7 @@ window.BANKMATO2 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Derivera med produktregeln och faktorisera ut \\(e^{-0{,}018v}\\).</p>",
+    "ledtrad": "<p>Vad är derivatan när trafikflödet är störst? Vilken faktor i derivatan är alltid positiv?</p>",
     "traningsniva": 4,
     "arbetsinsats": 3,
     "spel": false,
@@ -105831,7 +105831,7 @@ window.BANKMATO2 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En modell för en läkemedelseffekt är \\(E(t)=12t^2e^{-0{,}5t}\\) för \\(t\\ge0\\). Bestäm när effekten är som störst.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Med produktregeln:</p><p>\\[E'(t)=12e^{-0{,}5t}(2t-0,5t^2)=6te^{-0{,}5t}(4-t).\\]</p></li><li><p>För \\(t&gt;0\\) är derivatan positiv före \\(t=4\\) och negativ efter \\(t=4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> effekten är som störst vid \\(t=4\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[E'(t)=24t\\cdot e^{-0{,}5t}+12t^2\\cdot(-0{,}5e^{-0{,}5t})\\]</div><div class=\"facit-matte\">\\[E'(t)=6t(4-t)e^{-0{,}5t}\\]</div></li><li><p class=\"facit-rubrik\">Sätt derivatan lika med 0</p><div class=\"facit-matte\">\\[6t(4-t)=0\\]</div><div class=\"facit-matte\">\\[t_1=0\\qquad t_2=4\\]</div></li><li><p class=\"facit-rubrik\">Teckentabell för \\(t\\gt0\\)</p><div class=\"facit-matte\">\\[\\begin{array}{c|ccc}t &  & 4 & \\\\ \\hline E'(t) & + & 0 & -\\\\ E(t) & \\nearrow & \\text{max} & \\searrow\\end{array}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Effekten är störst för \\(t=4\\).</p></div>",
     "familj": "Derivering med produktregeln",
     "geogebra": false,
     "miniräknare": true,
@@ -105842,7 +105842,7 @@ window.BANKMATO2 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Derivera med produktregeln och faktorisera. Exponentialfaktorn är alltid positiv.</p>",
+    "ledtrad": "<p>Vad är derivatan när effekten är störst? Bryt ut så mycket som möjligt ur derivatan.</p>",
     "traningsniva": 4,
     "arbetsinsats": 3,
     "spel": true,
@@ -105868,7 +105868,7 @@ window.BANKMATO2 = [
     "niva": "A",
     "poang": "0/0/3",
     "t": "<p>En läkemedelshalt modelleras av \\(C(t)=20t^2e^{-0{,}6t}\\) för \\(t\\ge0\\). Bestäm när halten är som störst och hur länge halten är större än 15.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Först bestäms maximipunkten.</p></li><li><p>Derivering ger</p><p>\\[C'(t)=20e^{-0{,}6t}(2t-0,6t^2)=4te^{-0{,}6t}(10-3t).\\]</p></li><li><p>För \\(t&gt;0\\) fås maximum vid \\(t=10/3\\approx3{,}33\\), där \\(C(t)\\approx30{,}08\\).</p></li><li><p>För att bestämma hur länge halten är större än 15 löses \\(C(t)=15\\) numeriskt.</p></li><li><p>Lösningarna är ungefär \\(t=1{,}266\\) och \\(t=6{,}934\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> maximum efter cirka \\(3{,}33\\) tidsenheter; halten är större än 15 från ungefär \\(t=1{,}27\\) till \\(t=6{,}93\\), alltså i cirka \\(5{,}67\\) tidsenheter.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[C'(t)=40t\\cdot e^{-0{,}6t}+20t^2\\cdot(-0{,}6e^{-0{,}6t})\\]</div><div class=\"facit-matte\">\\[C'(t)=4t(10-3t)e^{-0{,}6t}\\]</div></li><li><p class=\"facit-rubrik\">Sätt derivatan lika med 0</p><div class=\"facit-matte\">\\[10-3t=0\\]</div><div class=\"facit-matte\">\\[t=\\frac{10}{3}\\approx3{,}33\\]</div></li><li><p class=\"facit-rubrik\">Teckentabell för \\(t\\gt0\\)</p><div class=\"facit-matte\">\\[\\begin{array}{c|ccc}t &  & 3{,}33 & \\\\ \\hline C'(t) & + & 0 & -\\\\ C(t) & \\nearrow & \\text{max} & \\searrow\\end{array}\\]</div><div class=\"facit-matte\">\\[C\\left(\\frac{10}{3}\\right)\\approx30{,}1\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(C(t)=15\\) med ett digitalt verktyg</p><div class=\"facit-matte\">\\[20t^2e^{-0{,}6t}=15\\]</div><div class=\"facit-matte\">\\[t_1\\approx1{,}27\\qquad t_2\\approx6{,}93\\]</div><p>Halten växer fram till maximum och avtar sedan, så den är större än 15 mellan \\(t_1\\) och \\(t_2\\).</p></li><li><p class=\"facit-rubrik\">Beräkna tidens längd</p><div class=\"facit-matte\">\\[6{,}934-1{,}266\\approx5{,}67\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Halten är störst för \\(t\\approx3{,}33\\). Den är större än 15 från \\(t\\approx1{,}27\\) till \\(t\\approx6{,}93\\), alltså i cirka 5,67 tidsenheter.</p></div>",
     "familj": "Derivering med produktregeln",
     "geogebra": false,
     "miniräknare": true,
@@ -105880,7 +105880,7 @@ window.BANKMATO2 = [
       "resonemang",
       "procedur"
     ],
-    "ledtrad": "<p>Derivera först för att hitta maximum. Lös sedan \\(C(t)=15\\) numeriskt och använd grafens form för att avgöra mellan vilka lösningar \\(C(t)&gt;15\\).</p>",
+    "ledtrad": "<p>När är derivatan 0? Vilken ekvation ger tidpunkterna då halten är precis 15?</p>",
     "traningsniva": 5,
     "arbetsinsats": 3,
     "spel": false,

@@ -685,6 +685,18 @@ TEXT |= {
     '4.426': [(r'Beskriv området \(|z-1|≤2\) och avgör om punkten 2+2i tillhör', r'Beskriv området \(|z+2|\le3\) och avgör om punkten \(2i\) tillhör')],
     '4.427': [('|z|=5', '|z|=13'), (r'\operatorname{Re}z=3', r'\operatorname{Re}z=5')],
     '4.428': [('som har lika långt till 2 och 2i är', r'som ligger lika långt från \(4\) som från \(2i\) är')],
+    # x²e⁻ˣ, xe⁻ˣ, xeˣ, x²eˣ, x³ ln x, xe²ˣ och x² sin x fanns på två till tre kort var
+    '2.15': [(r'x^3\ln x', r'x^4\ln x')],
+    '2.46': [(r'x^2e^{-x}', r'(x-2)e^x'), ('där \\(x=2\\)', 'där \\(x=1\\)')],
+    '2.73': [('f(x)=x^2e^x', 'f(x)=x^3e^x'), ("f'(x)=2xe^x", "f'(x)=3x^2e^x")],
+    '2.94': [(r'x^2e^{-x}', r'x^3e^{-x}')],
+    '2.140': [('g(x)=xe^x', 'g(x)=x^5e^x')],
+    '2.246': [('xe^{2x}', '(x+1)e^{2x}')],
+    '2.412': [(r'x^2\sin x', r'x^2\cos x'), (r"f'(\pi/2)", r"f'(\pi)")],
+    '2.570': [('xe^{-x}', 'xe^{-x/2}')],
+    # Svarsformen står i kgInstruktion
+    '2.188': [('ökar,<br><span aria-hidden="true" style="display:block;height:7px"></span>b) Bestäm hur snabbt arean innanför vågfronten ökar.</p><p>Svara i m/s med två decimaler i a) och i m²/s i b).</p>',
+               'ökar.<br><span aria-hidden="true" style="display:block;height:7px"></span>b) Bestäm hur snabbt arean innanför vågfronten ökar.</p>')],
     # Samma funktion på tre till fyra kort var: x³ + ax² + 3x, x³ − 3x, x + 4/x, (x² + 1)/(x − 1) och ln x − x/2
     '2.39': [('x^3+ax^2+3x', 'x^3+ax^2+12x')],
     '2.226': [('f(x)=x^3+ax^2+3x', 'f(x)=x^3+ax^2+x')],

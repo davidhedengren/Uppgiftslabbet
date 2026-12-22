@@ -155,8 +155,9 @@ def bygg(q, k):
 def varden(fil, skriv):
     ra = open(fil, encoding='utf-8', newline='').read()
     src, n = ra.replace('\r\n', '\n'), 0
-    for uid, byten in VARDEN.items():
-        a, b = objektspann(src)[uid]
+    spann = objektspann(src)
+    for uid, byten in sorted(VARDEN.items(), key=lambda x: -spann[x[0]][0]):  # bakifrån, så att platserna före gäller
+        a, b = spann[uid]
         obj = src[a:b]
         for gammal, ny in byten:
             if ny in obj:

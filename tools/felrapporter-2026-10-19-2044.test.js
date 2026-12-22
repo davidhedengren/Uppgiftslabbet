@@ -20,7 +20,7 @@ test('Avrundning utgår från räknat fullvärde med frågans noggrannhet',()=>{
    assert.ok(q(id).t.includes(precision+' decimal'));assert.equal(q(id).miniräknare,true);
  }
  assert.deepEqual(q('2.188').rättSvar,[5/(2*Math.PI),20]);assert.deepEqual(q('2.188').tolerans,[.005,0]);
- assert.match(q('2.188').spelDelar[1].s,/5\/\(2\\pi\)/); // B-facit härleder sin egen radiehastighet.
+ assert.match(q('2.188').spelDelar[1].s,/\\frac\{5\{,\}0\}\{2\\pi\}/); // B-facit härleder sin egen radiehastighet.
  assert.deepEqual(q('2.187').rättSvar,[12*Math.PI,4.8*Math.PI]);
  for(const p of q('2.187').spelDelar)assert.match(p.fraga,/en decimal/);
 });

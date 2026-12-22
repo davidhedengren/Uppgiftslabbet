@@ -1,0 +1,412 @@
+## 2.162
+? Vilka av funktionerna är sammansatta och vilken är en produkt?
+a)
+# Kedjeregeln: \(\left(\cos u\right)'=-\sin u\cdot u'\)
+$ f'(x)=-\sin(5x-2)\cdot5=-5\sin(5x-2)
+b)
+# Kedjeregeln: \(\left(u^n\right)'=nu^{n-1}\cdot u'\)
+$ g'(x)=4(2x^2+1)^3\cdot4x=16x(2x^2+1)^3
+c)
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ h'(x)=3x^2\cdot\ln x+x^3\cdot\frac1x
+$ h'(x)=x^2(3\ln x+1)
+## 2.06
+? Funktionen är en produkt där den ena faktorn är sammansatt. Vad blir \(3x\) när \(x=\frac\pi3\)?
+a)
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ u=x^2\qquad u'=2x
+$ v=\sin(3x)\qquad v'=3\cos(3x)
+$ f'(x)=2x\sin(3x)+3x^2\cos(3x)
+b)
+# Sätt in \(x=\frac\pi3\) i \(f'(x)=2x\sin(3x)+3x^2\cos(3x)\)
+$ f'\left(\frac\pi3\right)=\frac{2\pi}{3}\cdot\sin\pi+3\cdot\frac{\pi^2}{9}\cdot\cos\pi
+# Använd att \(\sin\pi=0\) och \(\cos\pi=-1\)
+$ f'\left(\frac\pi3\right)=-\frac{\pi^2}{3}
+## 2.15
+? Vilka är de två faktorerna i varje funktion? Derivera dem var för sig.
+a)
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ f'(x)=1\cdot\cos x+x\cdot(-\sin x)
+$ f'(x)=\cos x-x\sin x
+b)
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ g'(x)=4x^3\cdot\ln x+x^4\cdot\frac1x
+$ g'(x)=x^3(4\ln x+1)
+= \(g'(x)=x^3(4\ln x+1)\).
+c)
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ h'(x)=2\cdot e^{2x}+(2x-1)\cdot2e^{2x}
+$ h'(x)=(2+4x-2)e^{2x}=4xe^{2x}
+## 2.37
+? Skriv först upp deriveringsregeln med \(u\) och \(v\). Sätt sedan in de givna värdena.
+a)
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ (uv)'(2)=u'(2)\cdot v(2)+u(2)\cdot v'(2)
+$ (uv)'(2)=4\cdot5+3\cdot(-1)=17
+b)
+# Kvotregeln: \(\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\)
+$ \left(\frac uv\right)'(2)=\frac{u'(2)\cdot v(2)-u(2)\cdot v'(2)}{(v(2))^2}
+$ \left(\frac uv\right)'(2)=\frac{4\cdot5-3\cdot(-1)}{5^2}=\frac{23}{25}
+## 2.43
+? Vilken lutning har en horisontell tangent? Bryt ut \(e^{-x}\) när du har deriverat.
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ f'(x)=1\cdot e^{-x}+(x-1)\cdot(-e^{-x})
+$ f'(x)=(2-x)e^{-x}
+# En horisontell tangent har lutningen 0
+Eftersom \(e^{-x}\gt0\) är derivatan 0 bara när \(2-x=0\).
+$ x=2
+## 2.46
+? Tangenten bestäms av en punkt och en lutning. Vilken regel behövs för att derivera funktionen?
+# Bestäm tangentpunktens \(y\)-koordinat
+$ y(1)=(1-2)\cdot e^1=-e
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ y'=1\cdot e^x+(x-2)\cdot e^x=(x-1)e^x
+# Bestäm lutningen för \(x=1\)
+$ y'(1)=(1-1)e^1=0
+# En tangent med lutningen 0 är horisontell
+$ y=-e
+= \(y=-e\).
+## 2.164
+? Vilka av funktionerna är sammansatta och vilken är en produkt? Skriv \(\sin^3x\) som \((\sin x)^3\).
+a)
+# Kedjeregeln: \(\left(u^n\right)'=nu^{n-1}\cdot u'\)
+$ f(x)=(\sin x)^3
+$ f'(x)=3(\sin x)^2\cdot\cos x=3\sin^2x\cos x
+b)
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ g'(x)=1\cdot e^{3x}+x\cdot3e^{3x}
+$ g'(x)=e^{3x}(1+3x)
+c)
+# Kedjeregeln: \(\left(\ln u\right)'=\frac{u'}{u}\)
+$ h'(x)=\frac{2x}{x^2+4}
+## 2.53
+? Jämför de två termerna med \(u'v+uv'\). Vilka funktioner kan \(u\) och \(v\) vara?
+# Jämför med produktregeln: \((uv)'=u'v+uv'\)
+$ u'v+uv'=2x\cdot\sin x+x^2\cdot\cos x
+# Bestäm \(u\) och \(v\)
+$ u=x^2\qquad u'=2x
+$ v=\sin x\qquad v'=\cos x
+# Kontrollera genom att derivera
+$ (x^2\sin x)'=2x\sin x+x^2\cos x
+En konstant kan läggas till, eftersom derivatan av en konstant är 0.
+## 2.54
+? Derivera först med produktregeln. Vad blir \(f'(0)\) uttryckt i \(a\)?
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ f'(x)=a\cdot e^x+(ax+1)\cdot e^x
+# Sätt in \(x=0\)
+$ f'(0)=a\cdot e^0+1\cdot e^0=a+1
+# Villkoret \(f'(0)=5\) ger \(a\)
+$ a+1=5
+$ a=4
+## 2.67
+? Vilka är de två faktorerna i varje funktion? I a) och d) är den ena faktorn dessutom sammansatt.
+a)
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ 1\cdot e^{2x}+x\cdot2e^{2x}=e^{2x}(1+2x)
+b)
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ 1\cdot\ln x+x\cdot\frac1x=\ln x+1
+c)
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ e^x\cdot\cos x+e^x\cdot(-\sin x)=e^x(\cos x-\sin x)
+d)
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ 3\cdot\sin(2x)+(3x+2)\cdot2\cos(2x)
+$ =3\sin(2x)+2(3x+2)\cos(2x)
+## 2.69
+? Vilken lutning har en horisontell tangent? Bestäm först derivatan.
+a)
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ f'(x)=1\cdot e^{-x}+x\cdot(-e^{-x})
+$ f'(x)=e^{-x}(1-x)
+b)
+# Lutningen är \(f'(1)\), där \(f'(x)=e^{-x}(1-x)\)
+$ f'(1)=e^{-1}(1-1)=0
+Lutningen är 0, så tangenten är horisontell.
+# Bestäm tangentpunktens \(y\)-koordinat
+$ f(1)=1\cdot e^{-1}=\frac1e
+# En horisontell linje har ekvationen \(y=\) konstant
+$ y=\frac1e
+## 2.73
+? Hur många termer ger produktregeln? Hur många har Saga?
+a)
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ u=x^3\qquad u'=3x^2
+$ v=e^x\qquad v'=e^x
+$ f'(x)=3x^2e^x+x^3e^x=e^x(x^3+3x^2)
+= \(f'(x)=e^x(x^3+3x^2)\).
+b)
+# Jämför Sagas svar med produktregeln
+$ f'(x)=u'v+uv'=3x^2e^x+x^3e^x
+Saga har termen \(u'v=3x^2e^x\), men inte termen \(uv'=x^3e^x\).
+= Saga har bara deriverat den första faktorn. Termen \(x^3e^x\), alltså \(uv'\), saknas.
+## 2.94
+? Vilka är de två faktorerna i varje funktion? Skriv om logaritmen i d) innan du deriverar.
+a)
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ 3x^2\cdot e^{-x}+x^3\cdot(-e^{-x})
+$ =x^2e^{-x}(3-x)
+= \(x^2e^{-x}(3-x)\).
+b)
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ 1\cdot(1+x)^5+x\cdot5(1+x)^4
+# Bryt ut \((1+x)^4\)
+$ (1+x)^4(1+x+5x)=(1+x)^4(1+6x)
+c)
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ \cos x\cdot\cos x+\sin x\cdot(-\sin x)
+# Cosinus för dubbla vinkeln: \(\cos2x=\cos^2x-\sin^2x\)
+$ \cos^2x-\sin^2x=\cos2x
+d)
+# Logaritmlagen \(\ln(x^2)=2\ln x\) för \(x\gt0\)
+$ x^2\ln(x^2)=2x^2\ln x
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ 4x\cdot\ln x+2x^2\cdot\frac1x=4x\ln x+2x
+$ =2x(2\ln x+1)
+## 2.161
+? Vilka av funktionerna är sammansatta och vilken är en produkt?
+a)
+# Kedjeregeln: \(\left(\sin u\right)'=\cos u\cdot u'\)
+$ f'(x)=\cos4x\cdot4=4\cos4x
+b)
+# Kedjeregeln: \(\left(u^n\right)'=nu^{n-1}\cdot u'\)
+$ g'(x)=7(3x-1)^6\cdot3=21(3x-1)^6
+c)
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ h'(x)=4x^3\cdot e^x+x^4\cdot e^x
+$ h'(x)=e^x(4x^3+x^4)
+## 2.438
+? Funktionen är en produkt. Derivera den innan du sätter in \(x=1\).
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ f'(x)=2x\cdot(3x-1)+(x^2+2)\cdot3
+# Sätt in \(x=1\)
+$ f'(1)=2\cdot2+3\cdot3=13
+= \(f'(1)=13\).
+## 2.140
+? Vilka är de två faktorerna i varje funktion? Derivera dem var för sig.
+a)
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ f'(x)=2x\cdot\sin x+x^2\cdot\cos x
+b)
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ g'(x)=5x^4\cdot e^x+x^5\cdot e^x
+$ g'(x)=e^x(5x^4+x^5)
+= \(g'(x)=e^x(5x^4+x^5)\).
+c)
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ h'(x)=2x\cdot\ln x+(x^2+1)\cdot\frac1x
+$ h'(x)=2x\ln x+\frac{x^2+1}{x}
+## 2.141
+? Derivera först och sätt sedan in \(x=0\). Hur påverkar \(a\) värdet?
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ f'(x)=1\cdot\cos x+(x+a)\cdot(-\sin x)
+$ f'(x)=\cos x-(x+a)\sin x
+# Sätt in \(x=0\)
+$ f'(0)=\cos0-a\cdot\sin0=1-0=1
+Eftersom \(\sin0=0\) försvinner \(a\).
+## 2.439
+? Vilket värde har derivatan i en stationär punkt?
+# Multiplicera in \(x^2\) och derivera
+$ f(x)=x^3-ax^2
+$ f'(x)=3x^2-2ax
+# I en stationär punkt är derivatan 0
+$ f'(4)=48-8a=0
+$ a=6
+## 2.176
+? Vilka är de två faktorerna, och vad är deras derivator? Vilken faktor är gemensam i de två termerna?
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ u=x^2\qquad u'=2x
+$ v=e^{3x}\qquad v'=3e^{3x}
+$ f'(x)=2x\cdot e^{3x}+x^2\cdot3e^{3x}
+# Bryt ut \(xe^{3x}\)
+$ f'(x)=xe^{3x}(2+3x)
+## 2.246
+? En tangent bestäms av en punkt på kurvan och en lutning. Hur får du lutningen?
+# Bestäm tangentpunktens \(y\)-koordinat
+$ f(0)=(0+1)e^0=1
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ f'(x)=1\cdot e^{2x}+(x+1)\cdot2e^{2x}
+$ f'(x)=(2x+3)e^{2x}
+# Bestäm lutningen för \(x=0\)
+$ f'(0)=3e^0=3
+# Tangentens ekvation: \(y-y_1=k(x-x_1)\)
+$ y-1=3(x-0)
+$ y=3x+1
+= \(y=3x+1\).
+## 2.441
+? Derivera \(x\cdot x\) på två sätt: med Wilmas regel och genom att först förenkla produkten.
+# Derivera med Wilmas regel
+$ u'v'=1\cdot1=1
+# Förenkla först och derivera sedan
+$ x\cdot x=x^2
+$ (x^2)'=2x
+Resultaten är olika, så Wilmas regel är fel.
+# Kontrollera den korrekta regeln: \((uv)'=u'v+uv'\)
+$ 1\cdot x+x\cdot1=2x
+## 2.412
+? Derivera med produktregeln. Vilka exakta värden har sinus och cosinus för \(x=\pi\)?
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ f'(x)=2x\cdot\cos x+x^2\cdot(-\sin x)
+# Sätt in \(x=\pi\), där \(\cos\pi=-1\) och \(\sin\pi=0\)
+$ f'(\pi)=2\pi\cdot(-1)-\pi^2\cdot0=-2\pi
+= \(f'(\pi)=-2\pi\).
+## 2.543
+? Vilka är de två faktorerna, och vad är deras derivator?
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ u=x\qquad u'=1
+$ v=x^2+1\qquad v'=2x
+$ f'(x)=1\cdot(x^2+1)+x\cdot2x=3x^2+1
+# Kontrollera genom att multiplicera först
+$ f(x)=x^3+x
+$ f'(x)=3x^2+1
+= \(f'(x)=3x^2+1\).
+## 2.544
+? Vilka är de två faktorerna, och vad är deras derivator?
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ u=x+1\qquad u'=1
+$ v=x-3\qquad v'=1
+$ f'(x)=1\cdot(x-3)+(x+1)\cdot1=2x-2
+# Kontrollera genom att multiplicera först
+$ f(x)=x^2-2x-3
+$ f'(x)=2x-2
+= \(f'(x)=2x-2\).
+## 2.545
+? Faktorerna är \(x\) och \(e^x\). Vad är deras derivator?
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ u=x\qquad u'=1
+$ v=e^x\qquad v'=e^x
+$ f'(x)=1\cdot e^x+x\cdot e^x=(x+1)e^x
+= \(f'(x)=(x+1)e^x\).
+## 2.546
+? Faktorerna är \(x\) och \(\sin x\). Vad är deras derivator?
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ u=x\qquad u'=1
+$ v=\sin x\qquad v'=\cos x
+$ f'(x)=1\cdot\sin x+x\cdot\cos x
+= \(f'(x)=\sin x+x\cos x\).
+## 2.547
+? Derivera först och sätt sedan in \(x=0\). Vad är \(e^0\)?
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ f'(x)=1\cdot e^x+x\cdot e^x=(x+1)e^x
+# Sätt in \(x=0\)
+$ f'(0)=(0+1)e^0=1
+= \(f'(0)=1\).
+## 2.548
+? Hur många termer ger produktregeln?
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ u=x^2\qquad u'=2x
+$ v=e^x\qquad v'=e^x
+$ f'(x)=2x\cdot e^x+x^2\cdot e^x
+Det räcker alltså inte att derivera en av faktorerna. Båda termerna måste vara med.
+= \(2xe^x+x^2e^x\).
+## 2.570
+? Vad gäller för \(f'(x)\) i en maximipunkt och för \(f''(x)\) i en inflexionspunkt?
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ f'(x)=1\cdot e^{-x/2}+x\cdot\left(-\frac12e^{-x/2}\right)
+$ f'(x)=\left(1-\frac x2\right)e^{-x/2}
+# I maximipunkten är \(f'(x)=0\)
+$ 1-\frac x2=0
+$ x=2
+% f x: + 2 -
+$ f(2)=2e^{-1}=\frac2e\approx0,736
+# Derivera en gång till med produktregeln
+$ f''(x)=-\frac12e^{-x/2}+\left(1-\frac x2\right)\cdot\left(-\frac12e^{-x/2}\right)
+$ f''(x)=\left(\frac x4-1\right)e^{-x/2}
+# I inflexionspunkten byter \(f''(x)\) tecken
+$ \frac x4-1=0
+$ x=4
+= Maximipunkten är \(\left(2, \frac2e\right)\), och inflexionspunkten har \(x=4\).
+## 2.583
+? Vilken faktor kan du bryta ut ur derivatan? Vilket tecken har \(e^{-x}\)?
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ f'(x)=2x\cdot e^{-x}+x^2\cdot(-e^{-x})
+$ f'(x)=x(2-x)e^{-x}
+# Sätt derivatan lika med 0
+Eftersom \(e^{-x}\gt0\) är derivatan 0 när \(x(2-x)=0\).
+$ x_1=0\qquad x_2=2
+# Undersök derivatans tecken
+% f x: - 0 + 2 -
+# Bestäm \(y\)-koordinaterna
+$ f(0)=0
+$ f(2)=4e^{-2}\approx0,541
+= Minimipunkten är \((0, 0)\) och maximipunkten är \(\left(2, \frac{4}{e^2}\right)\), där \(\frac{4}{e^2}\approx0,541\).
+## 3.531
+? Var kan en funktion ha sitt största och minsta värde i ett slutet intervall?
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ f'(x)=1\cdot e^{-0,2x}+(x+3)\cdot(-0,2e^{-0,2x})
+$ f'(x)=(0,4-0,2x)e^{-0,2x}
+# Sätt derivatan lika med 0
+Eftersom \(e^{-0,2x}\gt0\) är derivatan 0 när \(0,4-0,2x=0\).
+$ x=2
+% f x: + 2 -
+# Jämför med värdena i intervallets ändpunkter
+$ f(0)=3
+$ f(2)=5e^{-0,4}\approx3,352
+$ f(12)=15e^{-2,4}\approx1,361
+= Maximipunkten är cirka \((2;\ 3,352)\). Största värdet är cirka 3,352, för \(x=2\), och minsta värdet är cirka 1,361, för \(x=12\).
+## 3.532
+? Skriv derivatan som ett enda bråk. Var kan en funktion ha sitt största och minsta värde i ett slutet intervall?
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ f'(x)=-\sqrt{x+5}+(8-x)\cdot\frac{1}{2\sqrt{x+5}}
+# Skriv derivatan som ett bråk
+$ f'(x)=\frac{-2(x+5)+8-x}{2\sqrt{x+5}}=\frac{-3x-2}{2\sqrt{x+5}}
+# Derivatan är 0 när täljaren är 0
+$ -3x-2=0
+$ x=-\frac23
+% f x: + -\frac23 -
+# Jämför med värdena i intervallets ändpunkter
+$ f(-4)=12\cdot1=12
+$ f\left(-\frac23\right)=\frac{26}{3}\sqrt{\frac{13}{3}}\approx18,041
+$ f(7)=1\cdot\sqrt{12}\approx3,464
+= Maximipunkten är cirka \(\left(-\frac23;\ 18,041\right)\). Största värdet är cirka 18,041, för \(x=-\frac23\), och minsta värdet är cirka 3,464, för \(x=7\).
+## 3.533
+? Vad är derivatan när halten är störst? Vilken faktor i derivatan är alltid positiv?
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ C'(t)=18\cdot e^{-0,45t}+18t\cdot(-0,45e^{-0,45t})
+$ C'(t)=18(1-0,45t)e^{-0,45t}
+# Sätt derivatan lika med 0
+Eftersom \(e^{-0,45t}\gt0\) är derivatan 0 när \(1-0,45t=0\).
+$ t=\frac{1}{0,45}\approx2,22
+% C t: + 2,22 -
+# Beräkna den största halten
+$ C\left(\frac{1}{0,45}\right)=\frac{18}{0,45}\cdot e^{-1}\approx14,7
+= Halten är störst efter cirka 2,2 h. Den är då cirka 14,7 mg/l.
+## 3.534
+? Vad är derivatan när trafikflödet är störst? Vilken faktor i derivatan är alltid positiv?
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ F'(v)=4,8\cdot e^{-0,018v}+4,8v\cdot(-0,018e^{-0,018v})
+$ F'(v)=4,8(1-0,018v)e^{-0,018v}
+# Sätt derivatan lika med 0
+Eftersom \(e^{-0,018v}\gt0\) är derivatan 0 när \(1-0,018v=0\).
+$ v=\frac{1}{0,018}\approx55,6
+% F v: + 55,6 -
+= Trafikflödet är störst när medelhastigheten är cirka 56 km/h.
+## 3.535
+? Vad är derivatan när effekten är störst? Bryt ut så mycket som möjligt ur derivatan.
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ E'(t)=24t\cdot e^{-0,5t}+12t^2\cdot(-0,5e^{-0,5t})
+$ E'(t)=6t(4-t)e^{-0,5t}
+# Sätt derivatan lika med 0
+$ 6t(4-t)=0
+$ t_1=0\qquad t_2=4
+# Teckentabell för \(t\gt0\)
+% E t: + 4 -
+= Effekten är störst för \(t=4\).
+## 3.536
+? När är derivatan 0? Vilken ekvation ger tidpunkterna då halten är precis 15?
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ C'(t)=40t\cdot e^{-0,6t}+20t^2\cdot(-0,6e^{-0,6t})
+$ C'(t)=4t(10-3t)e^{-0,6t}
+# Sätt derivatan lika med 0
+$ 10-3t=0
+$ t=\frac{10}{3}\approx3,33
+# Teckentabell för \(t\gt0\)
+% C t: + 3,33 -
+$ C\left(\frac{10}{3}\right)\approx30,1
+# Lös \(C(t)=15\) med ett digitalt verktyg
+$ 20t^2e^{-0,6t}=15
+$ t_1\approx1,27\qquad t_2\approx6,93
+Halten växer fram till maximum och avtar sedan, så den är större än 15 mellan \(t_1\) och \(t_2\).
+# Beräkna tidens längd
+$ 6,934-1,266\approx5,67
+= Halten är störst för \(t\approx3,33\). Den är större än 15 från \(t\approx1,27\) till \(t\approx6,93\), alltså i cirka 5,67 tidsenheter.

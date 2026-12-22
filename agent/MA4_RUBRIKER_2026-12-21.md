@@ -27,6 +27,8 @@ Arbetssättet är detsamma som i [Ma3c](MA3_RUBRIKER_2026-12-21.md).
 | Polynomekvationer av högre grad (`polynomekv_hogre`) | 39 | 2026-12-22 |
 | Kurvor och asymptoter (`kurvor_asymptoter`) | 40 | 2026-12-22 |
 | Grafer och derivator (`grafer_derivator`) | 39 | 2026-12-22 |
+| Produktregeln (`produktregeln`) | 36 | 2026-12-22 |
+| Förändringshastigheter (`forandringshastigheter`) | 38 | 2026-12-22 |
 | Multiplikation och division i polär form (`mult_div_polar`) | 35 | 2026-12-22 |
 
 ## Fel och ändringar
@@ -102,6 +104,14 @@ Arbetssättet är detsamma som i [Ma3c](MA3_RUBRIKER_2026-12-21.md).
 - Frågor om var en funktion växer eller avtar har fått svarsformatet `intervall_monotoni` (2.02, 2.90 och 3.424 i Ma3c). \(x\le-2\) och \(x\lt-2\) godtas båda. Tidigare blev den ena formen fel.
 - 2.159 hade svarsraden mitt i lösningen. 2.51 och 2.160 hade svar som inte svarade på frågan.
 - Dubbletter med nya tal: 2.39, 2.96, 2.114 a och d, 2.199, 2.202, 2.203, 2.226, 2.465, 2.538, 2.650 och 2.651. Delfrågorna i 2.96 är ändrade tillsammans med uppgiften.
+
+### Rond 8, 2026-12-22
+
+- 3.536 angav den största halten till 30,08. Den är 30,07.
+- Ledtrådarna om förändringshastigheter skrev ut hela den deriverade formeln. Nu frågar de vilken storhet som beror på vilken.
+- 2.188 hade svarsformen i uppgiftstexten. Den står nu bara i `kgInstruktion`.
+- Dubbletter med nya tal: 2.15 b, 2.46, 2.73, 2.94 a, 2.140 b, 2.246, 2.412 och 2.570.
+- `varden()` i `tools/fy1-rubriker-2026-12-21.py` läste om hela banken för varje kort. Den läser den nu en gång (138 s blev 2,5 s).
 
 ## Kvar att göra
 

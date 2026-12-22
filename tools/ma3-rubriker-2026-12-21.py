@@ -8,6 +8,7 @@ Texten står i tools/ma3-rubriker-<område>-2026-12-21.txt, med samma format som
 
   python -X utf8 tools/ma3-rubriker-2026-12-21.py [område …] [--skriv] [--visa id …]
 """
+import functools
 import glob
 import importlib.util
 import os
@@ -42,14 +43,19 @@ def teckentabell(rad):
 gammal_rad = fy.rad_html
 
 
+@functools.lru_cache
+def figurmodul(kurs):
+    s = importlib.util.spec_from_file_location(kurs + 'figurer', os.path.join(HÄR, f'{kurs}-figurer-2026-12-21.py'))
+    figurer = importlib.util.module_from_spec(s)
+    s.loader.exec_module(figurer)
+    return figurer
+
+
 def rad_html(rad, fig):
     if rad.startswith('% '):
         return teckentabell(rad[2:])
     if m := re.fullmatch(r'\[G (\S+)\]', rad):
-        s = importlib.util.spec_from_file_location(KURS + 'figurer', os.path.join(HÄR, f'{KURS}-figurer-2026-12-21.py'))
-        figurer = importlib.util.module_from_spec(s)
-        s.loader.exec_module(figurer)
-        return '<p><span class="fig">' + figurer.FACIT[m[1]] + '</span></p>'
+        return '<p><span class="fig">' + figurmodul(KURS).FACIT[m[1]] + '</span></p>'
     return gammal_rad(rad, fig)
 
 

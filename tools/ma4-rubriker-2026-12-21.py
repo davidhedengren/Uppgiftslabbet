@@ -16,6 +16,14 @@ ma3.KURS, ma3.NYCKEL = 'ma4', 'mato2'
 
 # id: (gammalt, nytt) i andra fält än texterna
 VARDEN = {
+    '2.15': [('"3x^2\\\\ln x+x^2=x^2(3\\\\ln x+1)"', '"4x^3\\\\ln x+x^3=x^3(4\\\\ln x+1)"')],
+    '2.46': [('"y=(4)/(e^2)"', '"y=-e"')],
+    '2.73': [('"e^x*(x^2+2*x)"', '"e^x*(x^3+3*x^2)"')],
+    '2.94': [('"xe^{-x}(2-x)"', '"x^2e^{-x}(3-x)"')],
+    '2.140': [('"e^x(1+x)"', '"e^x(5x^4+x^5)"')],
+    '2.246': [('"y=x"', '"y=3x+1"')],
+    '2.412': [('"pi"', '"-2*pi"')],
+    '2.570': [('1,\n      0.36787944117144233,\n      2\n', '2,\n      0.7357588823428847,\n      4\n')],
     # Var en funktion växer eller avtar: ändpunkterna får vara med eller inte
     '2.02': [('"intervall",\n      "intervall"', '"intervall_monotoni",\n      "intervall_monotoni"')],
     '2.90': [('"intervall",\n      "intervall"', '"intervall_monotoni",\n      "intervall_monotoni"')],
