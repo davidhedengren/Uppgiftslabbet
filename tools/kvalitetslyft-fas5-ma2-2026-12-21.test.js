@@ -2499,3 +2499,23 @@ test('kordasatsen (3.09–3.204): satsen i rubriken, pq i egna steg och figurer 
   const x = -3 + 2 * Math.sqrt(13);
   assert.ok(Math.abs((x + 1) * (x + 5) - 48) < 1e-9);
 });
+
+test('kordasatsen och bisektrissatsen (3.299–3.529): satsen i rubriken, pq i egna steg och bevis i steg', () => {
+  const ids = ['3.299', '3.315', '3.340', '3.447', '3.448', '3.449', '3.450', '3.451', '3.452', '3.453', '3.454', '3.510',
+    '3.514', '3.519', '3.520', '3.521', '3.522', '3.523', '3.524', '3.525', '3.526', '3.527', '3.528', '3.529'];
+  for (const x of ids) {
+    const q = id(x);
+    for (const s of [q.s, ...(q.spelDelar || []).map(d => d.s)]) {
+      assert.match(s, /facit-steglista/, x);
+      assert.match(s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+      assert.doesNotMatch(s, /\\Rightarrow|\\Longrightarrow|\\q?quad|aligned|[Aa]lltså|[Uu]ngefär|<ul>/, x);
+    }
+  }
+  for (const x of ['3.451', '3.453', '3.510', '3.527']) {
+    assert.match(id(x).s, /Pq-formeln/, x); assert.match(id(x).s, /Sätt in p och q/, x);
+  }
+  for (const x of ['3.514', '3.519', '3.520', '3.521', '3.526', '3.527', '3.529']) assert.match(id(x).s, /Bisektrissatsen: \\\(\\dfrac\{BD\}\{DC\}=\\dfrac\{AB\}\{AC\}\\\)/, x);
+  assert.match(id('3.299').t, /<svg/);
+  assert.match(id('3.447').s, /Kommunikation \(1 C-poäng\)/);
+  assert.match(id('3.454').spelDelar[0].s, /5 cm/);
+});

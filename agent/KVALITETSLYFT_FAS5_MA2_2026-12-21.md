@@ -3639,4 +3639,20 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade. granska-svg ger ERROR=0, och de tio nya figurerna har inga varningar.
 
-Nästa: `kordasatsen_biskarningssatsen` 3.299–3.529.
+Nästa: `kordasatsen_biskarningssatsen` 3.299–3.529, se nedan.
+
+## `kordasatsen_biskarningssatsen`, andra delen: 3.299–3.529
+
+24 uppgifter (`tools/bygg-fas5-ma2-korda-b-2026-12-22.py`).
+
+- Bevisen 3.447 och 3.448 var punktlistor med ⟹. Nu har de ett steg för varje vinkelpar, ett för likformigheten och ett för förhållandet. 3.447 behåller raden om kommunikationspoängen (C-nivå).
+- Tallriken 3.449, cirkeln 3.450 och bron 3.453 var löpande text. Nu får diametern genom kordans mittpunkt ett eget steg. 3.453 förklarar den andra roten i ett eget steg.
+- Pq-formeln står i egna steg i 3.451, 3.453, 3.510 och 3.527.
+- Bisektrissatsen (3.514–3.529) står i rubriken som \(\dfrac{BD}{DC}=\dfrac{AB}{AC}\), och varje räkning står på en egen rad. 3.525 jämför de två kvoterna.
+- 3.299 har fått en figur. ”Ungefär” har ersatts med ”Cirka”, och ledtrådarna har bokstäverna i matematikläge.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel (35 kort) och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade. granska-svg ger ERROR=0, och den nya figuren har inga varningar.
+
+Nästa: `kordasatsen_biskarningssatsen` 3.612–3.2121.
