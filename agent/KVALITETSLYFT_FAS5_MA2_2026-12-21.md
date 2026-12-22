@@ -2427,4 +2427,20 @@ Uppgiftstexterna och svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `potensekvationer` 2.1251–2.1837.
+Nästa: `potensekvationer` 2.1251–2.1837, se nedan.
+
+## `potensekvationer`, tredje delen: 2.1251–2.1261
+
+Den här delen omfattar 9 uppgifter (`tools/bygg-fas5-ma2-potensekvationer-c-2026-12-22.py`).
+
+Vad som ändrades:
+- Rubriken ”Kontroll” säger nu vad som prövas.
+- Aligned, ⇒ och \quad är borta, och varje rad har en räkning.
+- Fem ledtrådar har fått matematiken i matematikläge.
+- Figurerna i 2.1252 och 2.1253 står kvar.
+
+Uppgiftstexterna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade. `mangdtraning-omraden` passerar nu, eftersom en annan session har rättat Fy1-felen. Testet är därför struket ur listan över kända fel.
+
+Nästa: `potensekvationer` 2.1806–2.1837.

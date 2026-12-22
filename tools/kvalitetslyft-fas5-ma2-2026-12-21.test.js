@@ -1550,3 +1550,13 @@ test('potensekvationer (2.601–2.1158): roten vid udda och jämn exponent, fall
   assert.equal((id('2.656').s.match(/Svar:/g) || []).length, 1);
   assert.match(id('2.652').s, /Här är \\\(p=-5\\\) och \\\(q=6\\\)/);
 });
+
+test('potensekvationer (2.1251–2.1261): kontrollrubriker som säger vad som prövas, figurerna kvar', () => {
+  for (const x of ['2.1251', '2.1252', '2.1253', '2.1255', '2.1257', '2.1258', '2.1259', '2.1260', '2.1261']) {
+    const q = id(x);
+    assert.equal(q.omr, 'potensekvationer', x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|aligned|\\q?quad|>Kontroll</, x);
+  }
+  for (const x of ['2.1252', '2.1253']) assert.match(id(x).s, /<svg/, x);
+});
