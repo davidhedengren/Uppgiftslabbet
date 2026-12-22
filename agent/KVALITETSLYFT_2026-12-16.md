@@ -524,3 +524,5 @@ Bilderna visar dagens vy bredvid förslaget. Lokala tester av Uppgiftslabbet e86
 2026-12-22, Claude. Fas 5, [Ma4, rubriker och formler i facit](MA4_RUBRIKER_2026-12-21.md), rond 10. 78 facit i sneda asymptoter, kvotregeln och olika grafer. 13 facit har fått en graf, och 9 dubbletter har nya tal. 329 facit i Ma4 återstår.
 
 2026-12-22, Claude. Fas 5, [Ma4, rubriker och formler i facit](MA4_RUBRIKER_2026-12-21.md), rond 11. 75 facit i de Moivres formel, faktorsatsen och derivatan av sin x och cos x. 9 facit har fått en figur, och 20 dubbletter har nya tal. 254 facit i Ma4 återstår.
+
+2026-12-22, Claude. Fas 5, [Ma4, rubriker och formler i facit](MA4_RUBRIKER_2026-12-21.md), rond 12. 65 facit i komplexa tal som vektorer, Eulers formel och grafiska metoder. 6 facit har fått en figur, 2 dubbletter har nya tal och 2 felplacerade ledtrådar är bytta. 189 facit i Ma4 återstår.

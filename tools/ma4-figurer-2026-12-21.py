@@ -407,6 +407,13 @@ FACIT = {
     '4.177': uppstallning([1, 0, -7, 6], [1, -1]),
     '4.182': uppstallning([6, 1, -10, 4], [2, -1]),
     '4.266': uppstallning([1, 0, 2, 5], [1, -1]),
+    # Komplexa tal som vektorer och grafiska metoder
+    '4.294': talplan(5, [(4, 2, '4 + 2i', 'h')], former=[('månghörning', [(0, 0), (2, 0), (0, 2)], GRÅ), ('månghörning', [(2, 0), (4, 2), (0, 2)], BLÅ)], ytter=5, namn='Triangeln med hörnen 0, 2 och 2i i grått och dess bild med hörnen 2, 4 + 2i och 2i i blått.'),
+    '4.507': talplan(9, [(1, 1, 'z₁', 'h'), (4, 5, 'z₂', 'h'), (0, 8, 'z₃', 'h'), (-3, 4, 'z₄', 'v')], former=[('månghörning', [(1, 1), (4, 5), (0, 8), (-3, 4)], BLÅ)], ytter=9, steg=2, namn='Kvadraten med hörnen 1 + i, 4 + 5i, 8i och −3 + 4i.'),
+    '4.521': talplan(8, [(1, 2, 'z₁', 'hn'), (5, 3, 'z₂', 'hn'), (6, 7, 'z₃', 'h'), (2, 6, 'z₄', 'v'), (3.5, 4.5, '', 'h')], former=[('månghörning', [(1, 2), (5, 3), (6, 7), (2, 6)], BLÅ), ('streck', (1, 2), (6, 7)), ('streck', (5, 3), (2, 6))], ytter=8, steg=2, namn='Parallellogrammen med hörnen z₁, z₂, z₃ och z₄. Diagonalerna skär varandra i 3,5 + 4,5i.'),
+    '3.462': omrade(lambda x: abs(x - 2), lambda x: 0, 0, 4, (-1, 5), (0, 3), 1, 1, 'Grafen till y = |x − 2| från 0 till 4 med de två trianglarna mot x-axeln skuggade.', (0, 4)),
+    '3.463': omrade(lambda x: min(x + 1, 3), lambda x: 0, 0, 5, (0, 6), (0, 4), 1, 1, 'Grafen stiger från (0, 1) till (2, 3) och är sedan vågrät till (5, 3). Området ned till x-axeln är skuggat.', (0, 5)),
+    '3.193': omrade(lambda x: 2 * x + 8, lambda x: x * x, -2, 4, (-4, 5), (0, 20), 1, 4, 'Området mellan linjen y = 2x + 8 och parabeln y = x² är skuggat.'),
     # Rötter med de Moivres formel, och trigonometriska funktioner i ett intervall
     '4.215': rotter(2, 3, 30, ['z₁', 'z₂', 'z₃'], polygon=True, namn='Tre rötter på cirkeln med radien 2. Argumenten är 30, 150 och 270 grader. De bildar en liksidig triangel.'),
     '4.216': rotter(2, 4, 45, ['z₁', 'z₂', 'z₃', 'z₄'], polygon=True, namn='Fyra rötter på cirkeln med radien 2, en mitt i varje kvadrant. De bildar en kvadrat.'),
@@ -740,6 +747,15 @@ TEXT |= {
     '4.426': [(r'Beskriv området \(|z-1|≤2\) och avgör om punkten 2+2i tillhör', r'Beskriv området \(|z+2|\le3\) och avgör om punkten \(2i\) tillhör')],
     '4.427': [('|z|=5', '|z|=13'), (r'\operatorname{Re}z=3', r'\operatorname{Re}z=5')],
     '4.428': [('som har lika långt till 2 och 2i är', r'som ligger lika långt från \(4\) som från \(2i\) är')],
+    # Eulers formel och areor: samma tal på två kort
+    '4.140': [(r'e^{i\pi/3}', r'e^{i3\pi/4}')],
+    '4.514': [(r'<strong>a)</strong> \(e^{i\pi/3}+e^{-i\pi/3}\) &nbsp; <strong>b)</strong> ', r'a) \(e^{i\pi/3}+e^{-i\pi/3}\)<br><span aria-hidden="true" style="display:block;height:7px"></span>b) ')],
+    '3.193': [('y=x+2', 'y=2x+8')],
+    '3.177': [(r'\(10/3\)', r'\(\frac{10}{3}\)')],
+    '4.419': [('Punkten z=−3+2i ligger', r'Punkten \(z=-3+2i\) ligger')],
+    '4.420': [('när z=2−i speglas', r'när \(z=2-i\) speglas')],
+    '4.421': [('Multiplicera z=1+2i med i och', r'Multiplicera \(z=1+2i\) med \(i\) och')],
+    '4.422': [('mellan z1=1+i och z2=4+5i', r'mellan \(z_1=1+i\) och \(z_2=4+5i\)')],
     # De Moivre: (1 + i)⁸ stod på fyra kort, (1 + √3i)⁶ och (√3 + i)⁶ på tre
     '4.102': [('(1+i)^8', '(-1+i)^4')],
     '4.116': [(r'\sin(\pi/6)\right)]^3', r'\sin(\pi/6)\right)]^5')],

@@ -38,6 +38,9 @@ Arbetssättet är detsamma som i [Ma3c](MA3_RUBRIKER_2026-12-21.md).
 | De Moivres formel (`de_moivre`) | 26 | 2026-12-22 |
 | Faktorsatsen (`faktorsatsen`) | 25 | 2026-12-22 |
 | Derivatan av sin x och cos x (`derivatan_sin_cos`) | 24 | 2026-12-22 |
+| Komplexa tal som vektorer (`komplexa_vektorer`) | 22 | 2026-12-22 |
+| Eulers formel (`eulers_formel`) | 22 | 2026-12-22 |
+| Grafiska metoder (`grafiska_metoder`) | 21 | 2026-12-22 |
 | Multiplikation och division i polär form (`mult_div_polar`) | 35 | 2026-12-22 |
 
 ## Fel och ändringar
@@ -144,6 +147,14 @@ Arbetssättet är detsamma som i [Ma3c](MA3_RUBRIKER_2026-12-21.md).
 - Alla fyra svar i 4.101 var ja. Nu är två av dem nej.
 - 2.473 hade en ledtråd om en helt annan uppgift. 2.723–2.725 hade ledtrådar om det digitala verktyget i allmänhet.
 - 2.723–2.726 visar nu derivatans nollställen, alla funktionsvärden som jämförs och en graf.
+
+### Rond 12, 2026-12-22
+
+- 4.140 hade samma tal som 4.88 a, och 3.193 samma område som 4.649. Båda har nya tal.
+- 4.441 hade en ledtråd om exponentiella modeller och 3.463 en om räta linjens ekvation. Nu handlar de om uppgiften.
+- Flera ledtrådar skrev ut svaret eller hela lösningen, till exempel 4.294, 4.314 och 4.34. De ställer nu frågor i stället.
+- 4.419–4.422 hade talen som vanlig text. De är nu satta som matematik.
+- Sex facit har fått en figur: 4.294, 4.507, 4.521, 3.193, 3.462 och 3.463.
 
 ## Kvar att göra
 

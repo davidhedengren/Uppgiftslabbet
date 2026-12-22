@@ -1,0 +1,176 @@
+## 4.34
+? Skriv båda talen med Eulers formel. Vad är \(\cos(-v)\) och \(\sin(-v)\)?
+# Eulers formel: \(e^{iv}=\cos v+i\sin v\)
+$ e^{iv}=\cos v+i\sin v
+$ e^{-iv}=\cos(-v)+i\sin(-v)
+# Använd att \(\cos(-v)=\cos v\) och \(\sin(-v)=-\sin v\)
+$ e^{-iv}=\cos v-i\sin v
+Realdelarna är lika och imaginärdelarna har olika tecken. Talen är alltså varandras konjugat.
+## 4.56
+? Räkna ut cosinus och sinus för vinkeln i a) och b). I c) är absolutbeloppet positivt. Vad gör minustecknet med argumentet?
+a)
+# Eulers formel: \(e^{iv}=\cos v+i\sin v\)
+$ e^{i\pi}=\cos\pi+i\sin\pi=-1
+b)
+# Eulers formel: \(e^{iv}=\cos v+i\sin v\)
+$ 3e^{i\pi/3}=3\left(\cos\frac\pi3+i\sin\frac\pi3\right)=3\left(\frac12+\frac{\sqrt3}{2}i\right)
+$ 3e^{i\pi/3}=\frac32+\frac{3\sqrt3}{2}i
+c)
+# Skriv minustecknet som en vridning: \(-1=e^{i\pi}\)
+$ -2e^{-i\pi/4}=2e^{i\pi}\cdot e^{-i\pi/4}=2e^{i3\pi/4}
+## 4.60
+? Skriv \(e^{ix}\) och \(e^{-ix}\) med Eulers formel. Vad händer om du adderar dem, och om du subtraherar dem?
+# Eulers formel: \(e^{iv}=\cos v+i\sin v\)
+$ e^{ix}=\cos x+i\sin x
+$ e^{-ix}=\cos x-i\sin x
+# Addera uttrycken
+$ e^{ix}+e^{-ix}=2\cos x
+# Subtrahera uttrycken och lös ut \(\sin x\)
+$ e^{ix}-e^{-ix}=2i\sin x
+$ \sin x=\frac{e^{ix}-e^{-ix}}{2i}
+## 4.438
+? Vilken del av talet är \(\cos\theta\) och vilken är \(\sin\theta\)? I vilken kvadrant ligger talet?
+# Eulers formel: \(e^{iv}=\cos v+i\sin v\)
+$ \cos\theta=-\frac12\qquad\sin\theta\gt0
+# Bestäm kvadranten
+Talet ligger i andra kvadranten.
+$ \theta=\pi-\frac\pi3=\frac{2\pi}{3}
+## 4.88
+? Vilken vinkel har varje tal? Räkna ut cosinus och sinus för den.
+a)
+# Eulers formel: \(e^{iv}=\cos v+i\sin v\)
+$ e^{i\pi/3}=\cos\frac\pi3+i\sin\frac\pi3=\frac12+\frac{\sqrt3}{2}i
+b)
+# Eulers formel: \(e^{iv}=\cos v+i\sin v\)
+$ e^{i\pi}=\cos\pi+i\sin\pi=-1
+c)
+# Eulers formel: \(e^{iv}=\cos v+i\sin v\)
+$ 2e^{-i\pi/2}=2\left(\cos\left(-\frac\pi2\right)+i\sin\left(-\frac\pi2\right)\right)=2(0-i)=-2i
+## 4.105
+? I vilken kvadrant ligger talet? Vad händer med absolutbeloppet och argumentet när talet upphöjs till 3?
+a)
+# Absolutbeloppet är \(|z|=\sqrt{a^2+b^2}\)
+$ r=\sqrt{(-1)^2+(\sqrt3)^2}=2
+# Bestäm argumentet
+Talet ligger i andra kvadranten.
+$ \cos v=-\frac12\qquad\sin v=\frac{\sqrt3}{2}
+$ v=\frac{2\pi}{3}
+b)
+# Potensregeln: \(\left(re^{iv}\right)^n=r^ne^{inv}\)
+$ z^3=\left(2e^{i2\pi/3}\right)^3=2^3e^{i2\pi}
+# Ett helt varv: \(e^{i2\pi}=1\)
+$ z^3=8\cdot1=8
+## 4.127
+? Termerna är varandras konjugat. Vad händer med imaginärdelarna när du adderar dem?
+# Eulers formel: \(e^{iv}=\cos v+i\sin v\)
+$ e^{i5\pi/6}=\cos\frac{5\pi}{6}+i\sin\frac{5\pi}{6}
+$ e^{-i5\pi/6}=\cos\frac{5\pi}{6}-i\sin\frac{5\pi}{6}
+# Addera: imaginärdelarna tar ut varandra
+$ 2\cos\frac{5\pi}{6}=2\cdot\left(-\frac{\sqrt3}{2}\right)=-\sqrt3
+## 4.439
+? Skriv \(e^{i(\alpha+\beta)}\) på två sätt, både direkt och som en produkt. Vad måste gälla för realdelarna?
+# Skriv talet direkt med Eulers formel
+$ e^{i(\alpha+\beta)}=\cos(\alpha+\beta)+i\sin(\alpha+\beta)
+# Skriv talet som en produkt
+$ e^{i\alpha}\cdot e^{i\beta}=(\cos\alpha+i\sin\alpha)(\cos\beta+i\sin\beta)
+# Multiplicera ihop och använd att \(i^2=-1\)
+Realdelen är \(\cos\alpha\cos\beta-\sin\alpha\sin\beta\) och imaginärdelen är \(\sin\alpha\cos\beta+\cos\alpha\sin\beta\).
+# Två lika komplexa tal har samma realdel
+$ \cos(\alpha+\beta)=\cos\alpha\cos\beta-\sin\alpha\sin\beta
+## 4.138
+? Vad händer med exponenterna när du multiplicerar potenser med samma bas? Använd sedan Eulers formel.
+# Potenslagen: \(e^a\cdot e^b=e^{a+b}\)
+$ e^{i\pi/2}\cdot e^{-i\pi/6}=e^{i(\pi/2-\pi/6)}=e^{i\pi/3}
+# Eulers formel: \(e^{iv}=\cos v+i\sin v\)
+$ e^{i\pi/3}=\cos\frac\pi3+i\sin\frac\pi3=\frac12+\frac{\sqrt3}{2}i
+## 4.140
+? I vilken kvadrant ligger vinkeln \(\frac{3\pi}{4}\)? Vilka tecken får cosinus och sinus?
+# Eulers formel: \(e^{iv}=\cos v+i\sin v\)
+$ e^{i3\pi/4}=\cos\frac{3\pi}{4}+i\sin\frac{3\pi}{4}
+# Exakta värden för \(\frac{3\pi}{4}\)
+$ e^{i3\pi/4}=-\frac{1}{\sqrt2}+\frac{1}{\sqrt2}i
+= \(-\frac{1}{\sqrt2}+\frac{1}{\sqrt2}i\).
+## 4.440
+? Vad händer med exponenten när \(e^{i\pi/6}\) upphöjs till 9?
+# Potenslagen: \(\left(e^a\right)^n=e^{na}\)
+$ \left(e^{i\pi/6}\right)^9=e^{i9\pi/6}=e^{i3\pi/2}
+# Eulers formel: \(e^{iv}=\cos v+i\sin v\)
+$ e^{i3\pi/2}=\cos\frac{3\pi}{2}+i\sin\frac{3\pi}{2}=0-i=-i
+= \(-i\), alltså \(a=0\) och \(b=-1\).
+## 4.410
+? Vilken trigonometrisk funktion ger realdelen i Eulers formel?
+# Eulers formel: \(e^{iv}=\cos v+i\sin v\)
+$ \operatorname{Re}\left(e^{i5\pi/3}\right)=\cos\frac{5\pi}{3}
+# Vinkeln \(\frac{5\pi}{3}\) ligger i fjärde kvadranten
+$ \cos\frac{5\pi}{3}=\cos\frac\pi3=\frac12
+= Realdelen är \(\frac12\).
+## 4.441
+? Vilket argument har talet \(-1\)? Glöm inte att argumentet kan ökas med hela varv.
+# Talet \(-1\) har argumentet \(\pi+n\cdot2\pi\)
+$ 2\theta=\pi+n\cdot2\pi
+$ \theta=\frac\pi2+n\cdot\pi
+# Välj lösningarna i intervallet \(0\le\theta\lt2\pi\)
+$ n=0:\quad\theta=\frac\pi2
+$ n=1:\quad\theta=\frac{3\pi}{2}
+## 4.514
+? Skriv talen i a) med cosinus och sinus. Vad händer med exponenterna i b)?
+a)
+# Eulers formel: \(e^{iv}=\cos v+i\sin v\)
+$ e^{i\pi/3}+e^{-i\pi/3}=\left(\cos\frac\pi3+i\sin\frac\pi3\right)+\left(\cos\frac\pi3-i\sin\frac\pi3\right)
+# Imaginärdelarna tar ut varandra
+$ 2\cos\frac\pi3=2\cdot\frac12=1
+b)
+# Potenslagen: \(e^a\cdot e^b=e^{a+b}\)
+$ e^{i\pi/3}\cdot e^{i\pi/6}=e^{i(\pi/3+\pi/6)}=e^{i\pi/2}
+# Eulers formel: \(e^{iv}=\cos v+i\sin v\)
+$ e^{i\pi/2}=\cos\frac\pi2+i\sin\frac\pi2=i
+## 4.571
+? Hur långt från origo ligger \(P\)? Vad är vinkeln i radianer?
+# Gör om vinkeln till radianer
+$ 120^\circ=120\cdot\frac{\pi}{180}=\frac{2\pi}{3}
+# Tal på enhetscirkeln kan skrivas \(e^{iv}\)
+$ P=e^{i2\pi/3}
+# Eulers formel: \(e^{iv}=\cos v+i\sin v\)
+$ e^{i2\pi/3}=\cos\frac{2\pi}{3}+i\sin\frac{2\pi}{3}=-\frac12+\frac{\sqrt3}{2}i
+## 4.572
+? Vilka värden har cosinus och sinus för vinkeln \(\pi\)?
+# Eulers formel: \(e^{iv}=\cos v+i\sin v\)
+$ 4e^{i\pi}=4(\cos\pi+i\sin\pi)=4(-1+0i)=-4
+Talet ligger 4 enheter från origo på den negativa reella axeln.
+## 4.573
+? Hur långt från origo ligger alla tal av formen \(e^{iv}\)?
+# Talet \(e^{ib}\) har alltid absolutbeloppet 1
+$ \left|3e^{2i}\right|=3\cdot\left|e^{2i}\right|=3\cdot1=3
+Vinkeln 2 radianer bestämmer bara riktningen.
+## 4.574
+? Vad händer med absolutbeloppet och argumentet när talet upphöjs till 3?
+# Potensregeln: \(\left(re^{iv}\right)^n=r^ne^{inv}\)
+$ z^3=2^3e^{i3\pi/6}=8e^{i\pi/2}
+# Eulers formel: \(e^{iv}=\cos v+i\sin v\)
+$ 8e^{i\pi/2}=8\left(\cos\frac\pi2+i\sin\frac\pi2\right)=8i
+## 4.575
+? Konjugatet är spegelbilden i den reella axeln. Vad händer med absolutbeloppet och vinkeln?
+# Konjugatet har samma absolutbelopp men argumentet byter tecken
+$ \overline{5e^{i\pi/3}}=5e^{-i\pi/3}
+# Kontrollera på formen \(a+bi\)
+$ 5e^{i\pi/3}=\frac52+\frac{5\sqrt3}{2}i
+$ 5e^{-i\pi/3}=\frac52-\frac{5\sqrt3}{2}i
+## 4.576
+? Var på enhetscirkeln ligger talet \(i\)?
+# Eulers formel: \(e^{iv}=\cos v+i\sin v\)
+$ \cos v+i\sin v=i
+# Jämför realdelar och imaginärdelar
+$ \cos v=0\qquad\sin v=1
+$ v=\frac\pi2
+## 4.577
+? Vad händer med absolutbeloppen och argumenten när två tal multipliceras?
+# Multiplikation: multiplicera absolutbeloppen och addera argumenten
+$ zw=2e^{i\pi/3}\cdot e^{i\pi/2}=2e^{i(\pi/3+\pi/2)}=2e^{i5\pi/6}
+# Läs av figuren
+Absolutbeloppet är 2 och argumentet är \(\frac{5\pi}{6}=150^\circ\). Där ligger punkten A.
+## 4.578
+? Vad händer med exponenterna när du multiplicerar potenser med samma bas?
+# Potenslagen: \(e^a\cdot e^b=e^{a+b}\)
+$ e^{i\pi/4}\cdot e^{i3\pi/4}=e^{i(\pi/4+3\pi/4)}=e^{i\pi}
+# Eulers formel: \(e^{iv}=\cos v+i\sin v\)
+$ e^{i\pi}=\cos\pi+i\sin\pi=-1
