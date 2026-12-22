@@ -2758,4 +2758,20 @@ Uppgiftstexterna och svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `logaritmbegreppet` 2.1097–2.1107.
+Nästa: `logaritmbegreppet` 2.1097–2.1107, se nedan.
+
+## `logaritmbegreppet`, tredje delen: 2.1097–2.1107
+
+Den här delen omfattar 8 uppgifter från påfyllnaden 2026-11 (`tools/bygg-fas5-ma2-logaritmbegreppet-c-2026-12-22.py`).
+
+Vad som ändrades:
+- ⇒, ⇔ och \quad är borta, och varje räkning står på en egen rad.
+- Rubrikerna har formeln eller talet, till exempel ”Potenslagen \(10^a\cdot10^b=10^{a+b}\)” och ”\(\mathrm{pH}=3{,}2\) ger \(\lg[\mathrm H^+]=-3{,}2\)”.
+- 2.1097 har fått en rimlighetskontroll.
+- 2.1105 har ”Cirka” i svaret.
+
+Uppgiftstexterna, ledtrådarna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `logaritmbegreppet` 2.1681–2.1708.

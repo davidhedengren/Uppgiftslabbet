@@ -1780,3 +1780,12 @@ test('logaritmbegreppet (2.534–2.764): numrerade steg, pq-formeln i 2.739, ing
   assert.match(id('2.739').s, /pq-formeln/);
   assert.doesNotMatch(id('2.739').s, /\(u-2\)\(u-5\)/);
 });
+
+test('logaritmbegreppet (2.1097–2.1107): formeln eller talet i rubriken, en räkning per rad', () => {
+  for (const x of ['2.1097', '2.1098', '2.1101', '2.1103', '2.1104', '2.1105', '2.1106', '2.1107']) {
+    const q = id(x);
+    assert.equal(q.omr, 'logaritmbegreppet', x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\Leftrightarrow|\\q?quad|[Aa]lltså|[Uu]ngefär|[Aa]vrunda/, x);
+  }
+});
