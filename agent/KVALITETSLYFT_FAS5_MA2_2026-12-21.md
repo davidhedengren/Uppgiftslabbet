@@ -1598,4 +1598,22 @@ Vad som ändrades:
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och områdets eget
 test från 2026-12-09 går igenom.
 
-Nästa: `andragradsekvationer_tillampningar` 2.1758–2.1773.
+Nästa: `andragradsekvationer_tillampningar` 2.1758–2.1773, se nedan.
+
+## `andragradsekvationer_tillampningar`, femte delen: 2.1758–2.1773 (området klart)
+
+Den här delen omfattar 16 uppgifter (`tools/bygg-fas5-ma2-tillampningar-e-2026-12-22.py`).
+
+Vad som ändrades:
+- En räkning per rad, inga aligned eller ⇒ och rubriker som beskriver steget.
+- Den förkastade roten prövas i ett eget steg.
+- 2.1760 och 2.1767 faktoriseras.
+- 2.1763 löses med kvadratkomplettering och 2.1765 med summa och produkt av kateterna.
+
+Området har nu 75 uppgifter. Ingen har aligned, ⇒, pq-formeln i fet stil eller ”ungefär”. 2.569 var redan
+skriven enligt mallen.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och områdets test
+från 2026-12-09 går igenom.
+
+Nästa: `rotekvationer`.

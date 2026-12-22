@@ -1090,3 +1090,17 @@ test('andragradsekvationer_tillampningar (2.1742–2.1757): en räkning per rad 
   assert.match(id('2.1754').s, /Nollproduktmetoden/);
   assert.match(id('2.1756').s, /Kvadratkomplettering/);
 });
+
+test('andragradsekvationer_tillampningar (2.1758–2.1773) och hela området: inga aligned, ⇒ eller fet pq-formel', () => {
+  for (let n = 1758; n <= 1773; n++) {
+    const x = '2.' + n, q = id(x);
+    const steg = q.s.split('<li>').length - 1;
+    assert.equal((q.s.match(/facit-rubrik/g) || []).length, steg, x);
+    assert.doesNotMatch(q.s, /Ställ upp/, x);
+  }
+  assert.match(id('2.1763').s, /Kvadratkomplettering/);
+  assert.match(id('2.1765').s, /rötterna till/);
+  const omr = bank.filter((q) => q.omr === 'andragradsekvationer_tillampningar');
+  assert.equal(omr.length, 75);
+  for (const q of omr) assert.doesNotMatch(q.s, /\\Rightarrow|aligned|<strong>pq|ungefär/, q.id);
+});
