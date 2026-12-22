@@ -1481,4 +1481,30 @@ Kontroller:
 - Validatorn gav inga nya fynd.
 - Hela Ma2-sviten går igenom med samma kända fel.
 
-Nästa: `samband_roter_koefficienter` 2.1358–2.1389.
+Nästa: `samband_roter_koefficienter` 2.1358–2.1389, se nedan.
+
+## `samband_roter_koefficienter`, sista delen: 2.1358–2.1389 (området klart)
+
+Byggskript: `tools/bygg-fas5-ma2-samband-c-2026-12-22.py`. Alla 32 uppgifter är omskrivna, och svaren är omräknade
+och oförändrade.
+
+Vad som var fel:
+- 26 kort inledde med samma rubrik om både summa och produkt, också när bara det ena sambandet används.
+- 19 kort hade aligned-block med ⇒.
+- Flera kort slutade med allmänna rubriker: ”Kontroll”, ”Slutsats”, ”Sätt in”, ”Tolkning” eller ”Den nya
+  ekvationen”.
+
+Vad som ändrades:
+- Bara det samband som används står i rubriken, med talen från uppgiften.
+- Varje beräkning står på en egen rad.
+- Kontrollerna säger vad som prövas.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (32 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel.
+
+Området har 68 uppgifter, och alla är omskrivna i fas 5.
+
+Nästa: `andragradsekvationer_tillampningar`.

@@ -1017,3 +1017,18 @@ test('samband_roter_koefficienter (2.792–2.1035): steglistor med specifika rub
     assert.doesNotMatch(q.s, /\\Rightarrow|\\quad|Multiplicera varje term i den första parentesen|för \\\(x\^2\+px\+q=0\\\)<\/p>/, x);
   }
 });
+
+test('samband_roter_koefficienter (2.1358–2.1389): inga mallrubriker eller ⇒, området klart', () => {
+  const MALL = /facit-rubrik">(Rötternas summa och produkt: \\\(x_1\+x_2=-p\\\) och|Kontroll<\/p>|Slutsats|Sätt in<\/p>|Tolkning|Den nya ekvationen<)/;
+  for (let n = 1358; n <= 1389; n++) {
+    const x = '2.' + n, q = id(x);
+    const steg = q.s.split('<li>').length - 1;
+    assert.ok(steg >= 2, x);
+    assert.equal((q.s.match(/facit-rubrik/g) || []).length, steg, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\quad|aligned/, x);
+    assert.doesNotMatch(q.s, MALL, x);
+  }
+  const omr = bank.filter((q) => q.omr === 'samband_roter_koefficienter');
+  assert.equal(omr.length, 68);
+  for (const q of omr) assert.doesNotMatch(q.s, /\\Rightarrow|aligned/, q.id);
+});
