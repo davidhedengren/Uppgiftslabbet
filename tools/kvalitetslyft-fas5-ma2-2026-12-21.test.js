@@ -1609,3 +1609,16 @@ test('potensfunktioner (2.1715–2.1740) och hela området: en räkning per rad,
     assert.doesNotMatch(s, /\\Rightarrow|\\iff|aligned|\\q?quad|[Aa]lltså|ungefär/, q.id);
   }
 });
+
+test('exponentialfunktioner (2.11–2.458): startvärde och förändringsfaktor i rubrikerna, ledtråd i alla delkort', () => {
+  for (const x of ['2.11', '2.25', '2.36', '2.51', '2.66', '2.76', '2.91', '2.108', '2.116', '2.278', '2.457', '2.458']) {
+    const q = id(x);
+    assert.equal(q.omr, 'exponentialfunktioner', x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|aligned|\\q?quad|[Aa]lltså|ungefär/, x);
+    for (const d of q.spelDelar || []) {
+      assert.match(d.s, /facit-rubrik/, x);
+      assert.ok(d.ledtrad && d.ledtrad.length > 20, x + ' ' + d.etikett);
+    }
+  }
+});

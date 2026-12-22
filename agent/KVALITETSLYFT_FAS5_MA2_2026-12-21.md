@@ -2512,4 +2512,25 @@ Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten �
 
 Området är klart: 41 av 69 uppgifter är omskrivna. Ett områdestest kräver en rubrik med matematik i alla 69 och förbjuder ⇒, aligned, \quad och ”alltså”.
 
-Nästa: `exponentialfunktioner`.
+Nästa: `exponentialfunktioner`, se nedan.
+
+## `exponentialfunktioner`, första delen: 2.11–2.458
+
+Området har 72 uppgifter. Av dem behöver 49 arbete.
+
+Den här delen omfattar 12 uppgifter (`tools/bygg-fas5-ma2-exponentialfunktioner-a-2026-12-22.py`).
+
+Vad som ändrades:
+- De äldsta korten hade facit utan rubriker, ibland med en lös formel mitt i texten. De hade också ⇒ och ”ungefär”.
+- Nu står startvärdet och förändringsfaktorn i rubrikerna: \(f(0)=C\), en ökning med 18 % ger \(1{,}18\), och tre tidssteg mellan mätningarna ger \(a^3\).
+- 2.66 a hade bara en svarsrad och har nu fått ett facit.
+- Åtta delkort i 2.11, 2.36, 2.66 och 2.76 saknade ledtråd och har fått en egen.
+- 2.91 är uppdelad i a och b med beviset steg för steg.
+
+Uppgiftstexterna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn är oförändrad.
+
+`tools/kvalitetsrapport-2026-11-27b.test.js` faller nu på en figuretikett i Fy2 3.443 (`uppgifter2.js`). Den ändrades uppströms av en annan session, så felet beror inte på Ma2-banken. Testet ligger därför i listan över fel som fanns före ändringen.
+
+Nästa: `exponentialfunktioner` 2.459–2.1116.
