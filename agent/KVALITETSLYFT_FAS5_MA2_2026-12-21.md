@@ -2596,4 +2596,19 @@ Uppgiftstexterna och svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `exponentialgraf` 2.493–2.784.
+Nästa: `exponentialgraf` 2.493–2.784, se nedan.
+
+## `exponentialgraf`, andra delen: 2.493–2.784
+
+Den här delen omfattar 13 uppgifter (`tools/bygg-fas5-ma2-exponentialgraf-b-2026-12-22.py`).
+
+Vad som ändrades:
+- Allmänna rubriker utan matematik som ”Beräkna potensen vid x = 0” är borta, liksom stycken utan rubriker, ”alltså”, ”ungefär” och \Leftrightarrow.
+- Nu säger rubrikerna vad som läses av i grafen, till exempel fördubblingstiden 4 timmar, halveringstiden 3 timmar eller skärningen vid \(x\approx2{,}9\), eller vilket samband som används.
+- A-uppgiften 2.751 har ett steg för varje graf, ett steg för ekvationen \(6^x=12\) och ett för lösningen med lg.
+
+Uppgiftstexterna och svaren är oförändrade. I 2.496 visar dumpskriptet texten utan listtaggar, men uppgiften har en korrekt `<ol>` och lämnades orörd.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `exponentialgraf` 2.1195–2.1228.

@@ -1669,3 +1669,14 @@ test('exponentialgraf (2.12–2.366): rubriker som säger vad som läses av, led
   }
   assert.match(id('2.366').s, /<svg/);
 });
+
+test('exponentialgraf (2.493–2.784): avläsning och samband i rubrikerna, lg i 2.751 utan ⇔', () => {
+  for (const x of ['2.493', '2.494', '2.495', '2.496', '2.579', '2.751', '2.778', '2.779', '2.780', '2.781', '2.782',
+    '2.783', '2.784']) {
+    const q = id(x);
+    assert.equal(q.omr, 'exponentialgraf', x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\Leftrightarrow|aligned|\\q?quad|[Aa]lltså|[Uu]ngefär|Beräkna potensen vid x = 0/, x);
+  }
+  assert.match(id('2.751').s, /Lös \\\(6\^x=12\\\) med lg/);
+});
