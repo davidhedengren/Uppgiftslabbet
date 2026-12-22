@@ -1431,3 +1431,13 @@ test('symmetrilinje_extrempunkt (2.1454–2.1485) och hela området', () => {
   }
   assert.match(id('2.1477').t, /Höjdaxeln har ingen skala/);
 });
+
+test('andragradsfunktioner_tillampningar (2.24–2.253): sammanhang, symmetri och pq i steg', () => {
+  for (const x of ['2.24', '2.31', '2.35', '2.65', '2.80', '2.106', '2.120', '2.155', '2.156', '2.162', '2.166', '2.253']) {
+    const q = id(x);
+    assert.equal(q.omr, 'andragradsfunktioner_tillampningar', x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|aligned|\\q?quad|[Aa]lltså|2a\)|2\(-0/, x);
+  }
+  for (const x of ['2.106', '2.120', '2.156', '2.166']) assert.match(id(x).s, /Här är \\\(p=/, x);
+});

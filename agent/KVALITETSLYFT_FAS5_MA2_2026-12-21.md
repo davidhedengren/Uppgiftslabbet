@@ -2216,4 +2216,24 @@ Hela området har 69 uppgifter. Alla har steglista och en rubrik med formel, och
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `andragradsfunktioner_tillampningar`.
+Nästa: `andragradsfunktioner_tillampningar`, se nedan.
+
+## `andragradsfunktioner_tillampningar`, första delen: 2.24–2.253
+
+Området har 76 uppgifter, och 66 av dem behövde arbete. Den här delen omfattar 12 uppgifter (`tools/bygg-fas5-ma2-agf-tillampningar-a-2026-12-22.py`).
+
+Vad som var fel:
+- Facit bestod mest av stycken utan rubriker.
+- Det fanns aligned, `\qquad`, ⇒ och ”alltså”.
+- Formeln \(x=-\frac{b}{2a}\) användes, som kursen inte använder.
+
+Vad som ändrades:
+- Facit börjar nu i sammanhanget.
+- Symmetrilinjen visas med nollställena eller \(-\frac{p}{2}\) efter utbrytning.
+- Andragradsekvationerna löses med pq-formeln, med p och q utskrivna.
+
+Kraven i ma2-pq-runda2 står kvar: 2.24 och 2.65 har rubriken ”Pq-formeln” och p och q. Uppgiftstexterna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `andragradsfunktioner_tillampningar` 2.267–2.453.
