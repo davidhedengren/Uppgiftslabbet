@@ -2727,3 +2727,17 @@ test('lådagram (4.282–4.2147): beteckningar i rubrikerna, cirka och en räkni
     if (!utanFormel.includes(x)) assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
   }
 });
+
+test('standardavvikelse (4.04–4.241): s och x̄ i rubrikerna, ingen formel för s, cirka och en räkning per rad', () => {
+  const ids = ['4.04', '4.05', '4.14', '4.21', '4.28', '4.35', '4.36', '4.43', '4.49', '4.56', '4.65', '4.68', '4.75', '4.84', '4.86',
+    '4.90', '4.93', '4.97', '4.102', '4.109', '4.114', '4.121', '4.156', '4.157', '4.173', '4.174', '4.175', '4.195', '4.201',
+    '4.211', '4.212', '4.213', '4.235', '4.236', '4.241'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, q.alternativ, (q.spelDelar || []).map(d => [d.s, d.ledtrad, d.alternativ])]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|aligned|gathered|alltså|[Uu]ngefär|dessutom|\\\\sqrt/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+  }
+  assert.match(id('4.109').spelDelar[0].s, /2\\bar x\+7=47/);
+  assert.doesNotMatch(JSON.stringify(id('4.109')), /S_x|\\\\mu/);
+});

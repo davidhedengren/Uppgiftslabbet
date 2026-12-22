@@ -3879,4 +3879,19 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
 
-Nästa: `standardavvikelse` (92).
+Nästa: `standardavvikelse` (92), se nedan.
+
+## `standardavvikelse`, första delen: 4.04–4.241
+
+35 uppgifter (`tools/bygg-fas5-ma2-standardavvikelse-a-2026-12-22.py`).
+
+- Formeln för standardavvikelsen visas inte (Ma2-beslutet 2026-11-05). Rubrikerna använder i stället \(s\), \(\bar x\) och omvandlingsreglerna \(\bar y=a\bar x+b\) och \(s_y=\lvert a\rvert\cdot s_x\) (4.21, 4.43, 4.56, 4.68, 4.86, 4.93, 4.97, 4.109). I 4.195 står \(\bar x\pm2s\) och i 4.201 \(\frac{x-\bar x}{s}\).
+- I 4.97 står \(3\cdot3{,}87298\) i stället för \(3\cdot\sqrt{15}\), som pekade mot formeln.
+- I 4.109 står medelvärdet som \(\bar x\) i stället för \(\mu\) och standardavvikelsen som \(s_x\), eftersom det är ett datamaterial.
+- Nytt i det allmänna steget: ”Läs av raden s” och ”Läs av raden Medel” får \(s\) och \(\bar x\) i rubriken, `rader` delar vid ”:\quad” och ”, alltså” blir ”, det vill säga”.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `standardavvikelse` 4.283–4.2164.
