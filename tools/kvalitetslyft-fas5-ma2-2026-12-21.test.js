@@ -809,3 +809,20 @@ test('nollproduktmetoden (2.122–2.762): en rad per faktor, utbrytningen i eget
   assert.doesNotMatch(id('2.762').t, /Endast svar/);
   assert.match(id('2.729').t, /\\\[=\(x-1\)\(x-2\)\(5-x\)\.\\\]/);
 });
+
+test('nollproduktmetoden (2.1139–2.1148, 2.1235–2.1236, 2.1326–2.1335): inga aligned-block, en rad per faktor, figuren kvar i 2.1236', () => {
+  const ids = [];
+  for (let n = 1139; n <= 1148; n++) ids.push('2.' + n);
+  ids.push('2.1235', '2.1236');
+  for (let n = 1326; n <= 1335; n++) ids.push('2.' + n);
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'nollproduktmetoden', x);
+    const steg = q.s.split('<li>').length - 1;
+    assert.equal((q.s.match(/facit-rubrik/g) || []).length, steg, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\quad|aligned|facit-rubrik">(Kontroll|Nollproduktmetoden|Lös varje enkel ekvation|Tolka lösningarna)</, x);
+    assert.doesNotMatch(q.s, /facit-svar">.*\\\) och \\\(x=/, x);
+  }
+  assert.match(id('2.1236').s, /<svg/);
+  assert.match(id('2.1235').s, /pq-formeln/);
+});

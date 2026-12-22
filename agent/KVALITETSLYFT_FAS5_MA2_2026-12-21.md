@@ -1132,4 +1132,24 @@ Kontroller:
 - Validatorn gav inga nya fynd.
 - Hela Ma2-sviten går igenom med samma kända fel, också `ma2-nollprodukt-2026-12-08`.
 
-Nästa: `nollproduktmetoden` 2.1139–2.1335.
+Nästa: `nollproduktmetoden` 2.1139–2.1335, se nedan.
+
+## `nollproduktmetoden`, andra delen: 2.1139–2.1148, 2.1235–2.1236 och 2.1326–2.1335
+
+Byggskript: `tools/bygg-fas5-ma2-nollproduktmetoden-b-2026-12-22.py`. Alla 22 uppgifter är omskrivna, och svaren är
+omräknade och oförändrade.
+
+- Facit hade aligned-block med ⇒ och \quad-rader. Flera rubriker var allmänna: ”Nollproduktmetoden” utan regel,
+  ”Lös varje enkel ekvation”, ”Tolka lösningarna” och ett ensamt ”Kontroll”.
+- Nu ger nollproduktmetoden en rad per faktor. En mening förklarar varför \(x=0\) förkastas i 2.1145 och vad
+  \(t=0\) betyder i 2.1144 och 2.1332.
+- Svarsraderna säger ”eller” om lösningar. 2.1140 skrev tidigare \(\pm2\).
+- Figuren i facit till 2.1236 står kvar.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (22 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel, också `ma2-nollprodukt-2026-12-08` och `a-uppgifter-ma2c-2026-12-07`.
+
+Nästa: `nollproduktmetoden` 2.1336–2.1357.
