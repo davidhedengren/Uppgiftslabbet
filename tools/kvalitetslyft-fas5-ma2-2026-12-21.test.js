@@ -781,3 +781,16 @@ test('enkla_andragradsekvationer (2.1129–2.1138, 2.1486–2.1499): förkastad 
   }
   for (const x of ['2.1130', '2.1131', '2.1132', '2.1135', '2.1137', '2.1495']) assert.match(id(x).s, /positiv|negativ/, x);
 });
+
+test('enkla_andragradsekvationer (2.1500–2.1517): inga aligned-block, egna rubriker, kontroll i varje uppgift; området klart', () => {
+  for (let n = 1500; n <= 1517; n++) {
+    const x = '2.' + n, q = id(x);
+    assert.equal(q.omr, 'enkla_andragradsekvationer', x);
+    const steg = q.s.split('<li>').length - 1;
+    assert.equal((q.s.match(/facit-rubrik/g) || []).length, steg, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\quad|aligned|facit-rubrik">(Kontroll|Lös båda|Två värden|Alla lösningar|pq-formeln)</, x);
+    assert.doesNotMatch(q.s, /facit-svar">.*\\\) och \\\((x|k)=/, x);
+    if (!['2.1501', '2.1507', '2.1510'].includes(x)) assert.match(q.s, /Kontroll/, x);
+  }
+  assert.match(id('2.1516').s, /Pq-formeln: \\\(k=-\\frac\{p\}\{2\}/);
+});

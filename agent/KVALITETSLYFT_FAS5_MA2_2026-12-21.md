@@ -1088,4 +1088,26 @@ Kontroller:
 - Hela Ma2-sviten går igenom med samma kända fel, också de äldre testerna `ma2-enkla-andragrad-2026-12-08` och
   `ma2-omgang-6-2026-10-25`.
 
-Nästa: `enkla_andragradsekvationer` 2.1500–2.1517.
+Nästa: `enkla_andragradsekvationer` 2.1500–2.1517, se nedan.
+
+## `enkla_andragradsekvationer`, sista delen: 2.1500–2.1517
+
+Byggskript: `tools/bygg-fas5-ma2-enkla-andragradsekvationer-c-2026-12-22.py`. Alla 18 uppgifter är omskrivna, och
+svaren är omräknade och oförändrade.
+
+- Facit hade aligned-block, ⇒ och \quad. Det fanns allmänna rubriker som ”Lös båda”, ”Två värden”, ”Alla
+  lösningar” och ett ensamt ”Kontroll”. Nu står uträkningen en rad i taget under en rubrik för just uppgiften.
+- Uppgifter med en exakt lösning avslutas med en kontroll. 2.1501, 2.1507 och 2.1510 slutar i stället med ett
+  närmevärde.
+- I 2.1516 står pq-formeln i rubriken, med normalformen \(k^2-k-6=0\) först.
+- Svarsraderna säger ”eller” om två lösningar.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (18 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel, också `ma2-enkla-andragrad-2026-12-08` och `pq-formeln-2026-11-06`.
+
+Området `enkla_andragradsekvationer` är klart: 70 uppgifter, alla omskrivna.
+
+Nästa: `nollproduktmetoden`.
