@@ -995,4 +995,27 @@ Kontroller:
 - Validatorn gav inga nya fynd.
 - Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
 
-Nästa: `faktorisering` 1.1433–1.1464.
+Nästa: `faktorisering` 1.1433–1.1464, se nedan.
+
+## `faktorisering`, tredje delen: 1.1433–1.1464
+
+Byggskript: `tools/bygg-fas5-ma2-faktorisering-c-2026-12-21.py`. Alla 32 uppgifter är omskrivna, och alla svar är
+omräknade och oförändrade.
+
+- Påfyllnaden från 2026-12-10 hade redan regelrubriker. Men nollproduktmetoden stod som långa rader med \quad och
+  ⇒ i tio uppgifter. Nu ger den en rad per faktor.
+- Allmänna rubriker (”Räkna”, ”Lös varje ekvation”, ”Lös den andra ekvationen”, ”Tolkning”) säger nu vad som händer.
+- Ekvationerna avslutas med en kontroll.
+- Elva ledtrådar hade matematik i vanlig text. Den står nu som matematik.
+- I 1.1435, där variabeln heter \(a\), stod regeln \(ab+ac=a(b+c)\) med \(a=3a\). Nu står utbrytningen av
+  \(3a\) med ord.
+- Konjugatregeln skrivs \(a^2-b^2=(a-b)(a+b)\), och svarsraderna har faktorerna i samma ordning som rättSvar.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (32 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel, och det äldre testet `ma2-faktorisering-2026-12-10` går igenom.
+  Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `faktorisering` 1.1465–1.1496.

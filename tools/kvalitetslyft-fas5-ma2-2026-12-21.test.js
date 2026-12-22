@@ -720,3 +720,17 @@ test('faktorisering (1.1031–1.1131): faktorn motiveras, rubrik på varje steg,
   }
   for (const x of ['1.1040', '1.1042', '1.1046', '1.1127', '1.1128', '1.1130']) assert.match(id(x).s, /Kontroll/, x);
 });
+
+test('faktorisering (1.1433–1.1464): nollproduktmetoden utan ⇒ och \\quad, specifika rubriker, matematik i ledtrådarna', () => {
+  for (let n = 1433; n <= 1464; n++) {
+    const x = '1.' + n, q = id(x);
+    assert.equal(q.omr, 'faktorisering', x);
+    const steg = q.s.split('<li>').length - 1;
+    assert.equal((q.s.match(/facit-rubrik/g) || []).length, steg, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\quad|facit-rubrik">(Räkna|Lös varje ekvation|Lös den andra ekvationen|Tolkning)</, x);
+    assert.doesNotMatch(q.ledtrad, /Bryt ut x[ .]|x²|x − |\(x \+ 1\)|a² − b²/, x);
+  }
+  assert.doesNotMatch(id('1.1435').s, /ab\+ac/);
+  for (const x of ['1.1439', '1.1440', '1.1441', '1.1448', '1.1449', '1.1450', '1.1452', '1.1457', '1.1458', '1.1460', '1.1464'])
+    assert.match(id(x).s, /Kontroll/, x);
+});
