@@ -749,3 +749,20 @@ test('faktorisering (1.1465–1.1496): nollproduktmetoden utan ⇒ och \\quad, i
   for (const x of ['1.1471', '1.1472', '1.1473', '1.1480', '1.1481', '1.1482', '1.1489', '1.1490', '1.1492'])
     assert.match(id(x).s, /Kontroll/, x);
 });
+
+test('enkla_andragradsekvationer (2.01–6.01): metoden i rubriken, plus- och minusfallet på egna rader, delkort med ledtråd', () => {
+  const ids = ['2.01', '2.04', '2.10', '2.16', '2.41', '2.49', '2.50', '2.57', '2.81', '2.128', '2.129', '2.269', '2.481', '2.482',
+    '2.483', '2.484', '2.532', '2.551', '2.562', '2.563', '2.608', '2.727', '2.728', '2.741', '2.742', '2.743', '2.760', '6.01'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'enkla_andragradsekvationer', x);
+    const steg = q.s.split('<li>').length - 1;
+    assert.ok(steg >= 2, x);
+    assert.equal((q.s.match(/facit-rubrik/g) || []).length, steg, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\quad|<strong>\\\(x|facit-rubrik">(Lös ut x|Ta kvadratroten|Kontroll)</, x);
+    for (const d of q.spelDelar || []) { assert.ok(d.ledtrad, x + d.del); assert.match(d.s, /facit-rubrik/, x + d.del); }
+  }
+  assert.match(id('2.269').s, /\\sqrt\{9\}\\cdot\\sqrt\{2\}/);
+  assert.notEqual(id('2.128').s, id('2.562').s);
+  assert.notEqual(id('2.727').s, id('2.743').s);
+});

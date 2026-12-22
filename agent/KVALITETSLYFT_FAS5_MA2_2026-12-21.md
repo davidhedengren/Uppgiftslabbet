@@ -1043,4 +1043,27 @@ Kontroller:
 
 Området `faktorisering` är klart: 114 uppgifter, alla omskrivna. Därmed är alla områden i kapitel 1 klara.
 
-Nästa: kapitel 2, `enkla_andragradsekvationer`.
+Nästa: kapitel 2, `enkla_andragradsekvationer`, se nedan.
+
+## `enkla_andragradsekvationer`, första delen: 2.01–6.01
+
+Byggskript: `tools/bygg-fas5-ma2-enkla-andragradsekvationer-a-2026-12-22.py`. Området har 70 uppgifter. I den här
+delen är alla 28 omskrivna, och svaren är omräknade och oförändrade.
+
+- Delkorten i 2.04, 2.10, 2.16, 2.41 och 2.50 hade en enda rad utan rubrik, ofta med svaret i fetstil mitt i
+  texten (”\(x(x-9)=0\), alltså \(x=0\) eller \(x=9\)”). De hade heller ingen ledtråd. Nu har de steg med rubriker och
+  egna ledtrådar.
+- Elva uppgifter hade steg utan rubrik (bland annat 2.269, 2.484, 2.727, 2.743 och 2.760). Kvadratrotsmetoden
+  skrevs som ⇒-kedjor med \quad.
+- Nu står metoden i rubriken, till exempel ”Kvadratrotsmetoden med \(x+3\) som det kvadrerade uttrycket”.
+  Plusfallet och minusfallet står på egna rader, och uppgifterna avslutas med en kontroll.
+- Några uppgifter har samma ekvation (\(x^2=49\) i 2.128 och 2.562, \((x^2-5)^2=16\) i 2.727 och 2.743). Deras facit
+  förklarar och kontrollerar på olika sätt.
+- I 2.269 och 2.483 förenklas roten i ett eget steg.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (43 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd, och hela Ma2-sviten går igenom med samma kända fel.
+
+Nästa: `enkla_andragradsekvationer` 2.1129–2.1499.
