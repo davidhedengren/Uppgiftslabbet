@@ -3908,4 +3908,19 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Delkort med `spel: false` (till exempel 4.328 a, b och d) visas inte i Kunskapsgymmet och renderades därför inte. Validatorn och Ma2-sviten är oförändrade.
 
-Nästa: `standardavvikelse` 4.393–4.2164.
+Nästa: `standardavvikelse` 4.393–4.2164, se nedan.
+
+## `standardavvikelse`, tredje delen: 4.393–4.2164
+
+26 uppgifter (`tools/bygg-fas5-ma2-standardavvikelse-c-2026-12-22.py`). Därmed är området klart med alla 92 uppgifter.
+
+- Begreppsuppgifterna (4.394, 4.395, 4.460, 4.462, 4.464, 4.480, 4.2152–4.2155) har \(s\) och \(\bar x\) i rubriken.
+- I 4.2154 står räkningen som matematik: \(15{,}8-14{,}6=1{,}2\) och \(s=\frac{1{,}2}{2}=0{,}6\).
+- I 4.2164 står GeoGebras \(s\approx4{,}69\) i stället för \(\sqrt{22}\), som pekade mot formeln.
+- Den långa listan i 4.455 står på två rader.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `normalfordelat_material` (75).
