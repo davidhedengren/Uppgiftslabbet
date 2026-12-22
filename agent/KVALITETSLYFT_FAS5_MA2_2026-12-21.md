@@ -3062,4 +3062,27 @@ Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten �
 
 Området är klart: alla 87 uppgifter har stegfacit utan aligned, ⇒, ⇔ och ”extrapolera”. Ett områdestest kontrollerar det.
 
-Nästa: nästa Ma2c-område med flest uppgifter som behöver arbete.
+Nästa: kapitel 3, Geometri, se nedan.
+
+## `geometriska_begrepp_definitioner`, första delen: 3.01–3.224
+
+Kapitel 1 och 2 är klara. Kapitel 3, Geometri, börjar här, i strukturens ordning. Området har 81 uppgifter, och 61 av dem behöver arbete. Den här delen omfattar 24 uppgifter (`tools/bygg-fas5-ma2-geometriska-begrepp-a-2026-12-22.py`).
+
+Vad som var fel:
+- Facit var en eller två meningar utan rubriker, eller en rubrik som bara upprepade regeln.
+- Ingen definitionsuppgift hade en figur.
+- Flera ledtrådar gav svaret direkt (3.31, 3.93, 3.94, 3.210, 3.211, 3.214, 3.219), och 3.220–3.224 hade mallen ”Identifiera först vilken vinkelregel som gäller.”
+
+Vad som ändrades:
+- 16 uppgifter har en egen SVG-figur i facit som visar begreppet. Figurerna visar diagonal, bisektris, höjd, transversal, alternatvinklar, likbelägna vinklar, sidovinklar, vertikalvinklar, korda, radie och diameter, randvinkel och medelpunktsvinkel, sträcka och stråle, och likbent triangel. Rubriken använder figurens beteckningar, till exempel ”Alternatvinkeln \(v\) ligger på andra sidan transversalen”.
+- Figurerna står bara i facit, eftersom uppgifterna prövar om eleven känner begreppen.
+- I 3.189 och 3.190 förklarar huvudfacit begreppen. Delkorten, som frågar efter namnet, har egna facit och ledtrådar.
+
+Svaren är oförändrade.
+
+Kontroller:
+- KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+- `granska-svg` med Chromium ger 0 ERROR i Ma2. En etikett som låg utanför bilden i 3.224 är flyttad.
+- Varningen ANGLE_ARC_DIRECTION_MISMATCH på bisektrisfigurerna är en heuristik. Bågarna slutar på den streckade bisektrisen, och figuren är rätt.
+
+Nästa: `geometriska_begrepp_definitioner` 3.291–3.505 och 6.07.

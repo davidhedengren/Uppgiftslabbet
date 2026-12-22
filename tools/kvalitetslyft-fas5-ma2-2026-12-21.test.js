@@ -1983,3 +1983,20 @@ test('regressionsanalys_olika_modeller (2.1934–2.1965): en räkning per rad, i
     assert.doesNotMatch(q.s, /aligned|\\Rightarrow|\\Leftrightarrow|[Ee]xtrapol/, q.id);
   }
 });
+
+test('geometriska_begrepp_definitioner (3.01–3.224): stegfacit med figur, ledtrådar som inte ger svaret', () => {
+  const ids = ['3.01', '3.31', '3.93', '3.94', '3.96', '3.189', '3.190', '3.191', '3.192', '3.210', '3.211', '3.212', '3.213',
+    '3.214', '3.215', '3.216', '3.217', '3.218', '3.219', '3.220', '3.221', '3.222', '3.223', '3.224'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'geometriska_begrepp_definitioner', x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(JSON.stringify([q.t, q.s, q.ledtrad, q.spelDelar]), /[Aa]lltså|[Uu]ngefär|Rätt svar:|Identifiera först/, x);
+  }
+  for (const x of ['3.01', '3.31', '3.93', '3.94', '3.189', '3.190', '3.191', '3.210', '3.211', '3.215', '3.216', '3.217',
+    '3.218', '3.219', '3.221', '3.224']) assert.match(id(x).s, /<svg/, x);
+  assert.doesNotMatch(id('3.93').ledtrad, /motsvarande position/);
+  assert.doesNotMatch(id('3.210').ledtrad, /begränsad i båda ändar/);
+  assert.match(id('3.189').spelDelar[0].s, /Korda\./);
+});
