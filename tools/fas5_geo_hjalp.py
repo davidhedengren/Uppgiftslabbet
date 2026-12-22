@@ -316,3 +316,24 @@ def fig_trapets_diagonaler():
          tt(A[0] - 12, A[1] + 6, 'A', 15), tt(B[0] + 12, B[1] + 6, 'B', 15), tt(C[0] + 12, C[1] - 4, 'C', 15),
          tt(D[0] - 12, D[1] - 4, 'D', 15)]
     return svg(300, 180, ''.join(b), 'Likbent parallelltrapets ABCD med de lika långa diagonalerna AC och BD')
+
+
+def fig_yttervinkel(vA, vB, ytter, inre=None, label='Triangel ABC där sidan BC är förlängd förbi C'):
+    """Triangel ABC med BC förlängd förbi C. vA och vB står vid de motstående inre vinklarna, ytter vid yttervinkeln
+    och inre (om den finns) vid den inre vinkeln i C. Tom text ger ingen båge."""
+    A, B, C = (120, 40), (30, 155), (200, 155)
+    aB = math.degrees(math.atan2(B[1] - A[1], A[0] - B[0]))          # B mot A
+    aAB = math.degrees(math.atan2(A[1] - B[1], B[0] - A[0])) % 360   # A mot B
+    aAC = math.degrees(math.atan2(A[1] - C[1], C[0] - A[0])) % 360   # A mot C
+    aCA = math.degrees(math.atan2(C[1] - A[1], A[0] - C[0]))          # C mot A
+    b = [polygon([A, B, C], fill='#edf4f8'), linje(*C, 300, 155, INK, 2.2, dash='6 5')]
+    if vB:
+        b += [bage(*B, 26, 0, aB, BLA), btext(*B, 50 + 5 * max(0, len(vB) - 4), 0, aB, vB, BLA)]
+    if vA:
+        b += [bage(*A, 22, aAB, aAC, BLA), btext(*A, 44, aAB, aAC, vA, BLA)]
+    if ytter:
+        b += [bage(*C, 24, 0, aCA, ORA), btext(*C, 48, 0, aCA, ytter, ORA)]
+    if inre:
+        b += [bage(*C, 18, aCA, 180, GRA), btext(*C, 38, aCA, 180, inre, GRA)]
+    b += [tt(A[0], A[1] - 10, 'A', 15), tt(B[0] - 4, B[1] + 20, 'B', 15), tt(C[0], C[1] + 20, 'C', 15)]
+    return svg(320, 185, ''.join(b), label)

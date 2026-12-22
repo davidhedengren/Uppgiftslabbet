@@ -2107,3 +2107,16 @@ test('sats_bevis (3.2122–3.2168): rubriker med matematik, området klart', () 
     assert.doesNotMatch(q.s, /aligned|\\q?quad|\\Longrightarrow/, q.id);
   }
 });
+
+test('yttervinkelsatsen (3.02–3.173): satsen i rubriken, figur i facit och yttervinkeln i 3.02 uträknad', () => {
+  for (const x of ['3.02', '3.16', '3.32', '3.46', '3.68', '3.120', '3.127', '3.154', '3.155', '3.156', '3.172', '3.173']) {
+    const q = id(x);
+    assert.equal(q.omr, 'yttervinkelsatsen', x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\q?quad|[Aa]lltså/, x);
+  }
+  for (const x of ['3.02', '3.16', '3.32', '3.46', '3.68', '3.120', '3.155', '3.172', '3.173']) assert.match(id(x).s, /<svg/, x);
+  assert.match(id('3.02').s, /3\\cdot23\^\\circ=69\^\\circ/);
+  assert.match(id('3.68').s, /Sidovinklar: \\\(v=180\^\\circ-72\^\\circ\\\)/);
+});

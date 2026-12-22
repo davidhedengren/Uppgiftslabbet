@@ -3223,4 +3223,19 @@ Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten �
 
 Området är klart. Alla 79 uppgifter har stegfacit med matematik i någon rubrik och utan aligned, quad och \Longrightarrow, och ett områdestest kontrollerar det.
 
-Nästa: `yttervinkelsatsen`.
+Nästa: `yttervinkelsatsen`, se nedan.
+
+## `yttervinkelsatsen`, första delen: 3.02–3.173
+
+Området har 67 uppgifter som behöver arbete. Den här delen omfattar 12 (`tools/bygg-fas5-ma2-yttervinkelsatsen-a-2026-12-22.py`).
+
+- Satsen står i rubriken: ”Yttervinkelsatsen: yttervinkeln vid \(C\) är \(\angle A+\angle B\)”. Under den följer uppgiftens ekvation och en räkning per rad, utan ⇒-kedjor.
+- 3.02 räknar nu ut yttervinkeln \(3\cdot23^\circ=69^\circ\), som frågan gällde. Förut slutade facit vid \(x=23\).
+- Ny figur `fig_yttervinkel` i `tools/fas5_geo_hjalp.py`: triangeln med \(BC\) förlängd, de motstående inre vinklarna i blått, yttervinkeln i orange och vid behov den inre vinkeln \(v\) i grått. Den används i facit till de nio uppgifterna utan figur.
+- Den tredje vinkeln har rubriken ”Sidovinklar: \(v=180^\circ-72^\circ\)”.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och `granska-svg` ger 0 ERROR och inga varningar för de nya figurerna.
+
+Nästa: `yttervinkelsatsen` 3.181–3.392.
