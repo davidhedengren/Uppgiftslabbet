@@ -2766,3 +2766,17 @@ test('standardavvikelse (4.393–4.2164): s och x̄ i rubrikerna, ingen formel f
   }
   assert.match(id('4.2154').s, /s=\\dfrac\{1\{,\}2\}\{2\}=0\{,\}6/);
 });
+
+test('normalfördelat material (4.06–4.253): μ och σ i rubrikerna, cirka och rubriker i alla steg', () => {
+  const ids = ['4.06', '4.07', '4.08', '4.19', '4.20', '4.37', '4.38', '4.39', '4.44', '4.51', '4.66', '4.69', '4.72', '4.80', '4.94',
+    '4.99', '4.105', '4.106', '4.107', '4.115', '4.122', '4.155', '4.176', '4.177', '4.181', '4.184', '4.197', '4.215', '4.216',
+    '4.226', '4.231', '4.232', '4.248', '4.249', '4.250', '4.251', '4.252', '4.253'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, q.alternativ, (q.spelDelar || []).map(d => [d.s, d.ledtrad, d.alternativ])]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|aligned|gathered|alltså|[Uu]ngefär|dessutom|\bCa\b/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /<li><p>/, x);
+  }
+  assert.match(id('4.80').s, /sannolikhetskalkylator: \\\(\\mu=500\\\), \\\(\\sigma=12\\\)/);
+});

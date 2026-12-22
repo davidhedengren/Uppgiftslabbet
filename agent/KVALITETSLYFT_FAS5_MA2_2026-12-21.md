@@ -3923,4 +3923,19 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
 
-Nästa: `normalfordelat_material` (75).
+Nästa: `normalfordelat_material` (75), se nedan.
+
+## `normalfordelat_material`, första delen: 4.06–4.253
+
+38 uppgifter (`tools/bygg-fas5-ma2-normalfordelat-a-2026-12-22.py`).
+
+- Nytt allmänt steg (`kalk`): rubriken där GeoGebras sannolikhetskalkylator ställs in, eller där en jämförelsegräns läses av, får fördelningens \(\mu\) och \(\sigma\) ur steget, till exempel ”Ställ in GeoGebras sannolikhetskalkylator: \(\mu=500\), \(\sigma=12\)”.
+- Facit utan rubriker (4.226, 4.248, 4.249, 4.253) har fått rubriker som \(\mu+2\sigma\) och ”Smal kurva ger liten \(\sigma\)”.
+- 4.232: \(P(X\ge1)\) i rubriken. 4.250: ”Det blå området ligger under \(\mu-2\sigma\)”.
+- 4.248: ”Ca” blir ”Cirka” även i alternativen.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `normalfordelat_material` 4.254–4.2151.
