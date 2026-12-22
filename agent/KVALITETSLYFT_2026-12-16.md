@@ -682,3 +682,5 @@ Bilderna visar dagens vy bredvid förslaget. Lokala tester av Uppgiftslabbet e86
 2026-12-22, Claude. Fas 5, [Dubbletter och sammanhang](DUBBLETTER_2026-12-22.md), omgång 11. Sjutton Fy2-uppgifter till har fått ett sammanhang, figuren till 4.302 är vänd rätt, och skrivsättet är lika i Fy1, Fy2, Ma1, Matf1 och Ma4.
 
 2026-12-22, Codex. Fas 5, [Fy2 – vågrörelselära och stråloptik](FY2_OPTIK_2026-12-22.md). 27 uppgifter med figurer granskade, 12 ändrade.
+
+2026-12-22, Claude. Fas 5, [Dubbletter och sammanhang](DUBBLETTER_2026-12-22.md), omgång 12. Tolv uppgifter om komplexa tal i Ma4 har fått varierade delfrågor, tolv ekvationer i Ma3c och Ma4 frågar efter alla lösningar, och alla ledtrådar i Fy2 är nu frågor.

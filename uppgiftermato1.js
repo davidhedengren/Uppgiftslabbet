@@ -12359,26 +12359,39 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Uttrycket är \\[\\frac{2x-3}{x^2-9}.\\]</p><p>Bestäm de värden på \\(x\\) för vilka uttrycket inte är definierat. Vad blir summan av värdena?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln i nämnaren</p><div class=\"facit-matte\">\\[x^2-9=(x-3)(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Värdena där uttrycket inte är definierat, och deras summa</p><div class=\"facit-matte\">\\[x=3,\\ x=-3:\\qquad 3+(-3)=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0</p></div>",
+    "t": "<p>Uttrycket är \\[\\frac{2x-3}{x^2-9}.\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln i nämnaren</p><div class=\"facit-matte\">\\[x^2-9=(x-3)(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Uttrycket är inte definierat när nämnaren är 0</p><div class=\"facit-matte\">\\[x=-3\\quad\\text{och}\\quad x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\) och \\(x=3\\)</p></div>",
     "familj": "Definitionsmängd för rationella uttryck",
     "geogebra": false,
     "miniräknare": false,
-    "svarstyp": "numeriskt",
-    "rättSvar": 0,
-    "tolerans": 0.001,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -3,
+      3
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
     "självrättning": true,
     "formaga": [
       "procedur",
       "begrepp"
     ],
-    "svarFormat": "numeriskt",
-    "ledtrad": "<p>Faktorisera nämnaren. Vilka x-värden gör den noll?</p>",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "ledtrad": "<p>När är ett bråk inte definierat? Hur kan nämnaren faktoriseras?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Bestämma definitionsmängd för rationella uttryck"
+    ],
+    "svarEtiketter": [
+      "x",
+      "x"
     ]
   },
   {
@@ -12391,26 +12404,39 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Uttrycket är \\[\\frac{x^2+1}{x^2-5x+6}.\\]</p><p>Bestäm de värden på \\(x\\) för vilka uttrycket inte är definierat. Vad blir summan av värdena?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera nämnaren: summa \\(-5\\), produkt 6</p><div class=\"facit-matte\">\\[x^2-5x+6=(x-2)(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Värdena där uttrycket inte är definierat, och deras summa</p><div class=\"facit-matte\">\\[x=2,\\ x=3:\\qquad 2+3=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></div>",
+    "t": "<p>Uttrycket är \\[\\frac{x^2+1}{x^2-5x+6}.\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera nämnaren: summa \\(-5\\), produkt 6</p><div class=\"facit-matte\">\\[x^2-5x+6=(x-2)(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Uttrycket är inte definierat när nämnaren är 0</p><div class=\"facit-matte\">\\[x=2\\quad\\text{och}\\quad x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\) och \\(x=3\\)</p></div>",
     "familj": "Definitionsmängd för rationella uttryck",
     "geogebra": false,
     "miniräknare": false,
-    "svarstyp": "numeriskt",
-    "rättSvar": 5,
-    "tolerans": 0.001,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      2,
+      3
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
     "självrättning": true,
     "formaga": [
       "procedur",
       "begrepp"
     ],
-    "svarFormat": "numeriskt",
-    "ledtrad": "<p>Faktorisera nämnaren \\(x^2-5x+6\\) och sätt varje faktor lika med noll.</p>",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "ledtrad": "<p>Vilken del av bråket får inte bli noll? Vilka två tal har produkten 6 och summan \\(-5\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Bestämma definitionsmängd för rationella uttryck"
+    ],
+    "svarEtiketter": [
+      "x",
+      "x"
     ]
   },
   {
@@ -12423,26 +12449,39 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Uttrycket är \\[\\frac{x-7}{x^2+x-12}.\\]</p><p>Bestäm de värden på \\(x\\) för vilka uttrycket inte är definierat. Vad blir summan av värdena?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera nämnaren: summa 1, produkt \\(-12\\)</p><div class=\"facit-matte\">\\[x^2+x-12=(x+4)(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Värdena där uttrycket inte är definierat, och deras summa</p><div class=\"facit-matte\">\\[x=-4,\\ x=3:\\qquad -4+3=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1\\)</p></div>",
+    "t": "<p>Uttrycket är \\[\\frac{x-7}{x^2+x-12}.\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera nämnaren: summa 1, produkt \\(-12\\)</p><div class=\"facit-matte\">\\[x^2+x-12=(x+4)(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Uttrycket är inte definierat när nämnaren är 0</p><div class=\"facit-matte\">\\[x=-4\\quad\\text{och}\\quad x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-4\\) och \\(x=3\\)</p></div>",
     "familj": "Definitionsmängd för rationella uttryck",
     "geogebra": false,
     "miniräknare": false,
-    "svarstyp": "numeriskt",
-    "rättSvar": -1,
-    "tolerans": 0.001,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -4,
+      3
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
     "självrättning": true,
     "formaga": [
       "procedur",
       "begrepp"
     ],
-    "svarFormat": "numeriskt",
-    "ledtrad": "<p>Sök två tal med produkten \\(-12\\) och summan 1 för att faktorisera nämnaren.</p>",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "ledtrad": "<p>Vilka två tal har produkten \\(-12\\) och summan 1? Vad säger de om nämnaren?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Bestämma definitionsmängd för rationella uttryck"
+    ],
+    "svarEtiketter": [
+      "x",
+      "x"
     ]
   },
   {
@@ -12455,26 +12494,43 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Uttrycket är \\[\\frac{x+2}{x^3-x}.\\]</p><p>Bestäm de värden på \\(x\\) för vilka uttrycket inte är definierat. Vad blir summan av värdena?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut x och använd konjugatregeln</p><div class=\"facit-matte\">\\[x^3-x=x(x^2-1)=x(x-1)(x+1)\\]</div></li><li><p class=\"facit-rubrik\">Tre värden gör nämnaren noll</p><div class=\"facit-matte\">\\[x=0,\\quad x=1,\\quad x=-1\\]</div></li><li><p class=\"facit-rubrik\">Summan</p><div class=\"facit-matte\">\\[0+1+(-1)=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0</p></div>",
+    "t": "<p>Uttrycket är \\[\\frac{x+2}{x^3-x}.\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut \\(x\\) och använd konjugatregeln</p><div class=\"facit-matte\">\\[x^3-x=x(x^2-1)=x(x-1)(x+1)\\]</div></li><li><p class=\"facit-rubrik\">Uttrycket är inte definierat när nämnaren är 0</p><div class=\"facit-matte\">\\[x=-1,\\quad x=0,\\quad x=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1\\), \\(x=0\\) och \\(x=1\\)</p></div>",
     "familj": "Definitionsmängd för rationella uttryck",
     "geogebra": false,
     "miniräknare": false,
-    "svarstyp": "numeriskt",
-    "rättSvar": 0,
-    "tolerans": 0.001,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -1,
+      0,
+      1
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09
+    ],
     "självrättning": true,
     "formaga": [
       "procedur",
       "begrepp"
     ],
-    "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bryt först ut x ur nämnaren och faktorisera sedan vidare.</p>",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "ledtrad": "<p>Vilken faktor finns i båda termerna i nämnaren? Kan det som blir kvar faktoriseras vidare?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Bestämma definitionsmängd för rationella uttryck"
+    ],
+    "svarEtiketter": [
+      "x",
+      "x",
+      "x"
     ]
   },
   {
@@ -29757,31 +29813,43 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3-3x\\).</p><p>Lös ekvationen \\(f'(x)=0\\). Ange den största lösningen.</p>",
-    "kgInstruktion": "Om inget positivt nollställe finns, svara 0.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera och faktorisera med konjugatregeln</p><div class=\"facit-matte\">\\[f'(x)=3x^2-3=3(x-1)(x+1)\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: en produkt är 0 när någon faktor är 0</p><div class=\"facit-matte\">\\[x=-1\\quad\\text{och}\\quad x=1\\]</div><p>Det största positiva är 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></div>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3-3x\\).</p><p>Lös ekvationen \\(f'(x)=0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera och faktorisera med konjugatregeln</p><div class=\"facit-matte\">\\[f'(x)=3x^2-3=3(x-1)(x+1)\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: en produkt är 0 när någon faktor är 0</p><div class=\"facit-matte\">\\[x=-1\\quad\\text{och}\\quad x=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1\\) och \\(x=1\\)</p></div>",
     "familj": "Derivatans tecken",
     "geogebra": false,
     "miniräknare": false,
-    "svarstyp": "numeriskt",
-    "rättSvar": 1,
-    "tolerans": 0.001,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -1,
+      1
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
     "självrättning": true,
     "formaga": [
       "procedur",
       "begrepp"
     ],
-    "svarFormat": "numeriskt",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
     "familjTidigare": [
       "Analysera derivatans tecken och nollställen",
       "Derivatans tecken och nollställen"
     ],
-    "ledtrad": "<p>Bryt ut 3 ur \\(f'(x)\\) och använd konjugatregeln.</p>",
+    "ledtrad": "<p>Vad blir \\(f'(x)\\)? Hur många lösningar kan en andragradsekvation ha?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
     "omrTidigare": [
       "deriveringsregler"
+    ],
+    "svarEtiketter": [
+      "x",
+      "x"
     ]
   },
   {
@@ -29794,31 +29862,47 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^4-8x^2\\).</p><p>Lös ekvationen \\(f'(x)=0\\). Ange den största lösningen.</p>",
-    "kgInstruktion": "Om inget positivt nollställe finns, svara 0.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera och bryt ut 4x</p><div class=\"facit-matte\">\\[f'(x)=4x^3-16x=4x(x-2)(x+2)\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: en produkt är 0 när någon faktor är 0</p><div class=\"facit-matte\">\\[x=-2,\\quad x=0,\\quad x=2\\]</div><p>Det största positiva är 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2</p></div>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^4-8x^2\\).</p><p>Lös ekvationen \\(f'(x)=0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera och bryt ut \\(4x\\)</p><div class=\"facit-matte\">\\[f'(x)=4x^3-16x=4x(x^2-4)=4x(x-2)(x+2)\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: en produkt är 0 när någon faktor är 0</p><div class=\"facit-matte\">\\[x=-2,\\quad x=0,\\quad x=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\), \\(x=0\\) och \\(x=2\\)</p></div>",
     "familj": "Derivatans tecken",
     "geogebra": false,
     "miniräknare": false,
-    "svarstyp": "numeriskt",
-    "rättSvar": 2,
-    "tolerans": 0.001,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -2,
+      0,
+      2
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09
+    ],
     "självrättning": true,
     "formaga": [
       "procedur",
       "begrepp"
     ],
-    "svarFormat": "numeriskt",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
     "familjTidigare": [
       "Analysera derivatans tecken och nollställen",
       "Derivatans tecken och nollställen"
     ],
-    "ledtrad": "<p>Bryt ut \\(4x\\) ur \\(f'(x)\\) och faktorisera resten med konjugatregeln.</p>",
+    "ledtrad": "<p>Vad kan brytas ut ur \\(f'(x)\\)? Vad händer om du i stället delar båda leden med \\(x\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
     "omrTidigare": [
       "deriveringsregler"
+    ],
+    "svarEtiketter": [
+      "x",
+      "x",
+      "x"
     ]
   },
   {
@@ -29887,31 +29971,43 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^4-4x^3\\).</p><p>Lös ekvationen \\(f'(x)=0\\). Ange den största lösningen.</p>",
-    "kgInstruktion": "Om inget positivt nollställe finns, svara 0.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera \\(x^4-4x^3\\)</p><div class=\"facit-matte\">\\[f'(x)=4x^3-12x^2\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(4x^2\\)</p><div class=\"facit-matte\">\\[f'(x)=4x^2(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: en produkt är 0 när någon faktor är 0</p><div class=\"facit-matte\">\\[x=0\\quad\\text{och}\\quad x=3\\]</div><p>Det största positiva är 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></div>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^4-4x^3\\).</p><p>Lös ekvationen \\(f'(x)=0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera \\(x^4-4x^3\\)</p><div class=\"facit-matte\">\\[f'(x)=4x^3-12x^2\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(4x^2\\)</p><div class=\"facit-matte\">\\[f'(x)=4x^2(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: en produkt är 0 när någon faktor är 0</p><div class=\"facit-matte\">\\[x=0\\quad\\text{och}\\quad x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0\\) och \\(x=3\\)</p></div>",
     "familj": "Derivatans tecken",
     "geogebra": false,
     "miniräknare": false,
-    "svarstyp": "numeriskt",
-    "rättSvar": 3,
-    "tolerans": 0.001,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      0,
+      3
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
     "självrättning": true,
     "formaga": [
       "procedur",
       "begrepp"
     ],
-    "svarFormat": "numeriskt",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
     "familjTidigare": [
       "Analysera derivatans tecken och nollställen",
       "Derivatans tecken och nollställen"
     ],
-    "ledtrad": "<p>Bryt ut den största gemensamma faktorn \\(4x^2\\) ur \\(f'(x)\\).</p>",
+    "ledtrad": "<p>Vilken är den största faktor som finns i båda termerna i \\(f'(x)\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
     "omrTidigare": [
       "deriveringsregler"
+    ],
+    "svarEtiketter": [
+      "x",
+      "x"
     ]
   },
   {
@@ -71222,25 +71318,38 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Lös \\(|x+1|=4\\). Ange den största lösningen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x+1\\) är 4 eller \\(-4\\)</p><div class=\"facit-matte\">\\[x+1=4\\quad\\text{eller}\\quad x+1=-4\\]</div></li><li><p class=\"facit-rubrik\">Dra bort 1</p><div class=\"facit-matte\">\\[x=3\\quad\\text{eller}\\quad x=-5\\]</div></li><li><p class=\"facit-rubrik\">Välj den största lösningen</p><p>3 är större än \\(-5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></div>",
+    "t": "<p>Lös ekvationen \\(|x+1|=4\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x+1\\) är 4 eller \\(-4\\)</p><div class=\"facit-matte\">\\[x+1=4\\quad\\text{eller}\\quad x+1=-4\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 1 från båda leden</p><div class=\"facit-matte\">\\[x=3\\quad\\text{eller}\\quad x=-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-5\\) och \\(x=3\\)</p></div>",
     "familj": "Ekvationer med absolutbelopp",
     "geogebra": false,
     "miniräknare": false,
-    "svarstyp": "numeriskt",
-    "rättSvar": 3,
-    "tolerans": null,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -5,
+      3
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "Talet \\(x+1\\) kan vara antingen 4 eller -4.",
+    "ledtrad": "<p>Vilka två tal har absolutbeloppet 4?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "svarFormat": "numeriskt",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
     "familjTidigare": [
       "Lösa ekvationer med absolutbelopp"
+    ],
+    "svarEtiketter": [
+      "x",
+      "x"
     ]
   },
   {
@@ -71253,28 +71362,41 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Lös ekvationen \\((x-2)(x+2)=0\\). Ange den positiva lösningen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Någon faktor måste vara noll</p><div class=\"facit-matte\">\\[x-2=0\\quad\\text{eller}\\quad x+2=0\\]</div></li><li><p class=\"facit-rubrik\">Lösningarna är 2 och \\(-2\\)</p><p>Det positiva nollstället är 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2</p></div>",
+    "t": "<p>Lös ekvationen \\((x-2)(x+2)=0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollproduktmetoden: en produkt är 0 när någon faktor är 0</p><div class=\"facit-matte\">\\[x-2=0\\quad\\text{eller}\\quad x+2=0\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationerna</p><div class=\"facit-matte\">\\[x=2\\quad\\text{eller}\\quad x=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\) och \\(x=2\\)</p></div>",
     "familj": "Lösa polynomekvationer",
     "geogebra": false,
     "miniräknare": false,
-    "svarstyp": "numeriskt",
-    "rättSvar": 2,
-    "tolerans": null,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -2,
+      2
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Sätt varje faktor lika med noll.</p>",
+    "ledtrad": "<p>När blir en produkt av två faktorer noll?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "svarFormat": "numeriskt",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
     "omrTidigare": [
       "polynom"
     ],
     "familjTidigare": [
       "Faktorisera och lösa polynomekvationer"
+    ],
+    "svarEtiketter": [
+      "x",
+      "x"
     ]
   },
   {
@@ -73023,14 +73145,20 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Lös \\(|x+2|=3\\). Ange den minsta lösningen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x+2\\) är 3 eller \\(-3\\)</p><div class=\"facit-matte\">\\[x+2=3\\quad\\text{eller}\\quad x+2=-3\\]</div></li><li><p class=\"facit-rubrik\">Dra bort 2</p><div class=\"facit-matte\">\\[x=1\\quad\\text{eller}\\quad x=-5\\]</div></li><li><p class=\"facit-rubrik\">Välj den minsta lösningen</p><p>\\(-5\\) är mindre än 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-5\\)</p></div>",
+    "t": "<p>Lös ekvationen \\(|x+2|=3\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x+2\\) är 3 eller \\(-3\\)</p><div class=\"facit-matte\">\\[x+2=3\\quad\\text{eller}\\quad x+2=-3\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 2 från båda leden</p><div class=\"facit-matte\">\\[x=1\\quad\\text{eller}\\quad x=-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-5\\) och \\(x=1\\)</p></div>",
     "familj": "Ekvationer med absolutbelopp",
     "geogebra": false,
     "miniräknare": false,
-    "svarstyp": "numeriskt",
-    "rättSvar": -5,
-    "tolerans": null,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -5,
+      1
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -73039,9 +73167,16 @@ window.BANKMATO1 = [
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "svarFormat": "numeriskt",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
     "familjTidigare": [
       "Lösa ekvationer med absolutbelopp"
+    ],
+    "svarEtiketter": [
+      "x",
+      "x"
     ]
   },
   {
@@ -76872,28 +77007,41 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Lös ekvationen \\(f'(x)=0\\) för \\(f(x)=x^3-3x\\) och ange den positiva lösningen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(x^3-3x\\) i verktyget</p><div class=\"facit-matte\">\\[f'(x)=3x^2-3\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(f'(x)=0\\)</p><div class=\"facit-matte\">\\[x^2=1\\quad\\Rightarrow\\quad x=-1\\ \\text{eller}\\ x=1\\]</div><p>Det positiva värdet är 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></div>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3-3x^2-9x\\).</p><p>Lös ekvationen \\(f'(x)=0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm derivatan med verktyget</p><div class=\"facit-matte\">\\[f'(x)=3x^2-6x-9\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(f'(x)=0\\) med verktyget</p><div class=\"facit-matte\">\\[3x^2-6x-9=0\\quad\\Rightarrow\\quad x=-1\\ \\text{eller}\\ x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1\\) och \\(x=3\\)</p></div>",
     "familj": "Analysera funktioner med digitalt verktyg",
     "geogebra": true,
     "miniräknare": true,
-    "svarstyp": "numeriskt",
-    "rättSvar": 1,
-    "tolerans": null,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -1,
+      3
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Beräkna derivatan digitalt och lös sedan ekvationen \\(f'(x)=0\\).</p>",
+    "ledtrad": "<p>Hur får du fram derivatan i verktyget? Var skär derivatans graf \\(x\\)-axeln?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "svarFormat": "numeriskt",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
     "omrTidigare": [
       "derivering_digitalt"
     ],
     "familjTidigare": [
       "Lösa derivataekvation digitalt"
+    ],
+    "svarEtiketter": [
+      "x",
+      "x"
     ]
   },
   {

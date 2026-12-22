@@ -14659,28 +14659,41 @@ window.BANKMATO2 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Lös ekvationen \\(\\sin x=0\\) för \\(0^\\circ\\le x\\lt360^\\circ\\). Ange den största lösningen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinus (y-koordinaten) är noll på x-axeln</p><div class=\"facit-matte\">\\[x=0^\\circ,\\quad x=180^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Den största lösningen i intervallet</p><p>\\(360^\\circ\\) ingår inte, så den största är \\(180^\\circ\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(180^\\circ\\)</p></div>",
+    "t": "<p>Lös ekvationen \\(\\sin x=0\\) för \\(0^\\circ\\le x\\lt360^\\circ\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinus är \\(y\\)-koordinaten på enhetscirkeln, och den är 0 på \\(x\\)-axeln</p><div class=\"facit-matte\">\\[x=0^\\circ\\quad\\text{och}\\quad x=180^\\circ\\]</div><p>\\(360^\\circ\\) ingår inte i intervallet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0^\\circ\\) och \\(x=180^\\circ\\)</p></div>",
     "familj": "Grundläggande trigonometriska ekvationer",
     "geogebra": false,
     "miniräknare": false,
-    "svarstyp": "numeriskt",
-    "rättSvar": 180,
-    "tolerans": 1e-09,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      0,
+      180
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
     "självrättning": true,
     "formaga": [
       "procedur",
       "begrepp"
     ],
-    "svarFormat": "grader",
+    "svarFormat": [
+      "grader",
+      "grader"
+    ],
     "svarEnhet": "°",
-    "ledtrad": "<p>Var på enhetscirkeln är y-koordinaten 0?</p>",
+    "ledtrad": "<p>Var på enhetscirkeln är \\(y\\)-koordinaten 0?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjNyckel": "trig_grundekvationer__grundlaggande_trigonometriska_ekvationer",
     "omrTidigare": [
       "trig_ekvationer"
+    ],
+    "svarEtiketter": [
+      "x",
+      "x"
     ]
   },
   {
@@ -72067,18 +72080,18 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Låt \\(z_1=3+3i\\) och \\(z_2=-1+2i\\).</p><p>a) Bestäm \\(z_1+z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(z_1-z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm \\(\\overline{z_1}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(3+3i)+(-1+2i)=(3-1)+(3+2)i=2+5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2+5i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(3+3i)-(-1+2i)=(3+1)+(3-2)i=4+i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4+i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(3+3i)(-1+2i)=-3+6i-3i+6i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-3+3i-6=-9+3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-9+3i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{3+3i}=3-3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=3-3i\\).</p></div></div></div>",
+    "t": "<p>Låt \\(z_1=3+3i\\) och \\(z_2=-1+2i\\).</p><p>a) Bestäm \\(2z_1+z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(z_1-3z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1^2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm \\(\\overline{z_2}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 2 och addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[2(3+3i)+(-1+2i)=(6+6i)+(-1+2i)=5+8i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5+8i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 3 och subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(3+3i)-3(-1+2i)=(3+3i)-(-3+6i)=6-3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6-3i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\)</p><div class=\"facit-matte\">\\[(3+3i)^2=3^2+2\\cdot3\\cdot 3i+(3i)^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[9+18i-9=18i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(18i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=\\overline{-1+2i}=-1-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1-2i\\)</p></div></div></div>",
     "familj": "Räkna med komplexa tal",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "2+5*i",
-      "4+i",
-      "-9+3*i",
-      "3-3*i"
+      "5+8*i",
+      "6-3*i",
+      "0+18*i",
+      "-1-2*i"
     ],
     "tolerans": [
       null,
@@ -72108,36 +72121,40 @@ window.BANKMATO2 = [
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
-        "ledtrad": "<p>Vilka delar hör ihop när du adderar komplexa tal?</p>", "etikett": "a",
-        "fraga": "<p>Bestäm \\(z_1+z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(3+3i)+(-1+2i)=(3-1)+(3+2)i=2+5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2+5i\\).</p></div>",
+        "ledtrad": "<p>I vilken ordning räknar du? Vilka delar hör sedan ihop?</p>",
+        "etikett": "a",
+        "fraga": "<p>Bestäm \\(2z_1+z_2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 2 och addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[2(3+3i)+(-1+2i)=(6+6i)+(-1+2i)=5+8i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5+8i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vad händer med båda delarna när det andra talet dras ifrån?</p>", "etikett": "b",
-        "fraga": "<p>Bestäm \\(z_1-z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(3+3i)-(-1+2i)=(3+1)+(3-2)i=4+i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4+i\\).</p></div>",
+        "ledtrad": "<p>Vad blir det andra talet efter multiplikationen? Vad gör minustecknet med båda delarna?</p>",
+        "etikett": "b",
+        "fraga": "<p>Bestäm \\(z_1-3z_2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 3 och subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(3+3i)-3(-1+2i)=(3+3i)-(-3+6i)=6-3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6-3i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Hur många produkter blir det, och vad är \\(i^2\\)?</p>", "etikett": "c",
-        "fraga": "<p>Bestäm \\(z_1z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(3+3i)(-1+2i)=-3+6i-3i+6i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-3+3i-6=-9+3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-9+3i\\).</p></div>",
+        "ledtrad": "<p>Vilken regel gäller för kvadraten på en parentes? Vad är \\(i^2\\)?</p>",
+        "etikett": "c",
+        "fraga": "<p>Bestäm \\(z_1^2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\)</p><div class=\"facit-matte\">\\[(3+3i)^2=3^2+2\\cdot3\\cdot 3i+(3i)^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[9+18i-9=18i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(18i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vilken del av talet byter tecken i konjugatet?</p>", "etikett": "d",
-        "fraga": "<p>Bestäm \\(\\overline{z_1}\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{3+3i}=3-3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=3-3i\\).</p></div>",
+        "ledtrad": "<p>Vilken del av talet byter tecken i konjugatet?</p>",
+        "etikett": "d",
+        "fraga": "<p>Bestäm \\(\\overline{z_2}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=\\overline{-1+2i}=-1-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1-2i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -72145,7 +72162,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "konjugat_raknesatt__rakna_med_komplexa_tal",
-    "ledtrad": "<p>Vilka delar hör ihop när du adderar och subtraherar? Vad är \\(i^2\\)?</p>",
+    "ledtrad": "<p>Vad räknar du ut först: produkten eller summan? Vad är \\(i^2\\)?</p>",
     "spelIntro": "<p>Låt \\(z_1=3+3i\\) och \\(z_2=-1+2i\\).</p>",
     "traningsniva": 1,
     "arbetsinsats": 3,
@@ -72164,18 +72181,18 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Låt \\(z_1=5-2i\\) och \\(z_2=2+2i\\).</p><p>a) Bestäm \\(z_1+z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(z_1-z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm \\(\\overline{z_1}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(5-2i)+(2+2i)=(5+2)+(-2+2)i=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(5-2i)-(2+2i)=(5-2)+(-2-2)i=3-4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3-4i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(5-2i)(2+2i)=10+10i-4i-4i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[10+6i+4=14+6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(14+6i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{5-2i}=5+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=5+2i\\).</p></div></div></div>",
+    "t": "<p>Låt \\(z_1=5-2i\\) och \\(z_2=2+3i\\).</p><p>a) Bestäm \\(\\overline{z_1}+z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(z_1-\\overline{z_2}\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1\\overline{z_1}\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm \\(\\overline{z_1+z_2}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=5+2i\\]</div></li><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(5+2i)+(2+3i)=7+5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7+5i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=2-3i\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(5-2i)-(2-3i)=3+i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3+i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett tal gånger sitt konjugat: \\((a+bi)(a-bi)=a^2+b^2\\)</p><div class=\"facit-matte\">\\[(5-2i)(5+2i)=5^2+2^2=29\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(29\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera först realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[z_1+z_2=(5-2i)+(2+3i)=7+i\\]</div></li><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{7+i}=7-i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7-i\\)</p></div></div></div>",
     "familj": "Räkna med komplexa tal",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "7+0*i",
-      "3-4*i",
-      "14+6*i",
-      "5+2*i"
+      "7+5*i",
+      "3+1*i",
+      "29",
+      "7-1*i"
     ],
     "tolerans": [
       null,
@@ -72205,46 +72222,50 @@ window.BANKMATO2 = [
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
-        "ledtrad": "<p>Vad är summan av realdelarna? Vad är summan av imaginärdelarna?</p>", "etikett": "a",
-        "fraga": "<p>Bestäm \\(z_1+z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(5-2i)+(2+2i)=(5+2)+(-2+2)i=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div>",
+        "ledtrad": "<p>Vad blir konjugatet till \\(z_1\\)? Vilka delar hör sedan ihop?</p>",
+        "etikett": "a",
+        "fraga": "<p>Bestäm \\(\\overline{z_1}+z_2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=5+2i\\]</div></li><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(5+2i)+(2+3i)=7+5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7+5i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vilka tecken får det andra talets delar när parentesen tas bort?</p>", "etikett": "b",
-        "fraga": "<p>Bestäm \\(z_1-z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(5-2i)-(2+2i)=(5-2)+(-2-2)i=3-4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3-4i\\).</p></div>",
+        "ledtrad": "<p>Vad blir konjugatet till \\(z_2\\)? Vad gör minustecknet med båda delarna?</p>",
+        "etikett": "b",
+        "fraga": "<p>Bestäm \\(z_1-\\overline{z_2}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=2-3i\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(5-2i)-(2-3i)=3+i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3+i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vilka två av produkterna är reella? Vad är \\(i^2\\)?</p>", "etikett": "c",
-        "fraga": "<p>Bestäm \\(z_1z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(5-2i)(2+2i)=10+10i-4i-4i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[10+6i+4=14+6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(14+6i\\).</p></div>",
+        "ledtrad": "<p>Vad händer med termerna som innehåller \\(i\\) när ett tal multipliceras med sitt konjugat?</p>",
+        "etikett": "c",
+        "fraga": "<p>Bestäm \\(z_1\\overline{z_1}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett tal gånger sitt konjugat: \\((a+bi)(a-bi)=a^2+b^2\\)</p><div class=\"facit-matte\">\\[(5-2i)(5+2i)=5^2+2^2=29\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(29\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Var hamnar talet när det speglas i den reella axeln?</p>", "etikett": "d",
-        "fraga": "<p>Bestäm \\(\\overline{z_1}\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{5-2i}=5+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=5+2i\\).</p></div>",
+        "ledtrad": "<p>Vad ska räknas ut först, summan eller konjugatet?</p>",
+        "etikett": "d",
+        "fraga": "<p>Bestäm \\(\\overline{z_1+z_2}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera först realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[z_1+z_2=(5-2i)+(2+3i)=7+i\\]</div></li><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{7+i}=7-i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7-i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       }
     ],
     "familjNyckel": "konjugat_raknesatt__rakna_med_komplexa_tal",
-    "ledtrad": "<p>Vilka delar hör ihop när du adderar och subtraherar? Vad är \\(i^2\\)?</p>",
-    "spelIntro": "<p>Låt \\(z_1=5-2i\\) och \\(z_2=2+2i\\).</p>",
-    "traningsniva": 1,
+    "ledtrad": "<p>Vilken del byter tecken i ett konjugat? I vilken ordning räknar du?</p>",
+    "spelIntro": "<p>Låt \\(z_1=5-2i\\) och \\(z_2=2+3i\\).</p>",
+    "traningsniva": 2,
     "arbetsinsats": 3,
     "omrTidigare": [
       "komplex_aritmetik"
@@ -72293,18 +72314,18 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Låt \\(z_1=2-5i\\) och \\(z_2=-3+i\\).</p><p>a) Bestäm \\(z_1+z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(z_1-z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm \\(\\overline{z_1}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(2-5i)+(-3+i)=(2-3)+(-5+1)i=-1-4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1-4i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(2-5i)-(-3+i)=(2+3)+(-5-1)i=5-6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5-6i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(2-5i)(-3+i)=-6+2i+15i-5i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-6+17i+5=-1+17i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1+17i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{2-5i}=2+5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=2+5i\\).</p></div></div></div>",
+    "t": "<p>Låt \\(z_1=2-5i\\) och \\(z_2=-3+i\\).</p><p>a) Bestäm \\(z_2-z_1\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(iz_1\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1\\overline{z_2}\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm imaginärdelen av \\(z_1z_2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(-3+i)-(2-5i)=-5+6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-5+6i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(i\\) och använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[i(2-5i)=2i-5i^2=5+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5+2i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=-3-i\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(2-5i)(-3-i)=-6-2i+15i+5i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-6+13i-5=-11+13i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-11+13i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(2-5i)(-3+i)=-6+2i+15i-5i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-6+17i+5=-1+17i\\]</div></li><li><p class=\"facit-rubrik\">Imaginärdelen: talet framför \\(i\\)</p><div class=\"facit-matte\">\\[\\operatorname{Im}(z_1z_2)=17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(17\\)</p></div></div></div>",
     "familj": "Räkna med komplexa tal",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "-1-4*i",
-      "5-6*i",
-      "-1+17*i",
-      "2+5*i"
+      "-5+6*i",
+      "5+2*i",
+      "-11+13*i",
+      "17"
     ],
     "tolerans": [
       null,
@@ -72334,46 +72355,50 @@ window.BANKMATO2 = [
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
-        "ledtrad": "<p>Vilka delar hör ihop när du adderar komplexa tal?</p>", "etikett": "a",
-        "fraga": "<p>Bestäm \\(z_1+z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(2-5i)+(-3+i)=(2-3)+(-5+1)i=-1-4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1-4i\\).</p></div>",
+        "ledtrad": "<p>Vilket tal står först? Vad gör minustecknet med båda delarna i det andra?</p>",
+        "etikett": "a",
+        "fraga": "<p>Bestäm \\(z_2-z_1\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(-3+i)-(2-5i)=-5+6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-5+6i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vad händer med båda delarna när det andra talet dras ifrån?</p>", "etikett": "b",
-        "fraga": "<p>Bestäm \\(z_1-z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(2-5i)-(-3+i)=(2+3)+(-5-1)i=5-6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5-6i\\).</p></div>",
+        "ledtrad": "<p>Vad blir \\(i\\) gånger realdelen, och vad blir \\(i\\) gånger imaginärdelen?</p>",
+        "etikett": "b",
+        "fraga": "<p>Bestäm \\(iz_1\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(i\\) och använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[i(2-5i)=2i-5i^2=5+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5+2i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Hur många produkter blir det, och vad är \\(i^2\\)?</p>", "etikett": "c",
-        "fraga": "<p>Bestäm \\(z_1z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(2-5i)(-3+i)=-6+2i+15i-5i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-6+17i+5=-1+17i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1+17i\\).</p></div>",
+        "ledtrad": "<p>Vad blir konjugatet till \\(z_2\\)? Hur många produkter blir det när parenteserna multipliceras?</p>",
+        "etikett": "c",
+        "fraga": "<p>Bestäm \\(z_1\\overline{z_2}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=-3-i\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(2-5i)(-3-i)=-6-2i+15i+5i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-6+13i-5=-11+13i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-11+13i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vilken del av talet byter tecken i konjugatet?</p>", "etikett": "d",
-        "fraga": "<p>Bestäm \\(\\overline{z_1}\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{2-5i}=2+5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=2+5i\\).</p></div>",
+        "ledtrad": "<p>Vad blir produkten på formen \\(a+bi\\)? Vilket av talen \\(a\\) och \\(b\\) är imaginärdelen?</p>",
+        "etikett": "d",
+        "fraga": "<p>Bestäm imaginärdelen av \\(z_1z_2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(2-5i)(-3+i)=-6+2i+15i-5i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-6+17i+5=-1+17i\\]</div></li><li><p class=\"facit-rubrik\">Imaginärdelen: talet framför \\(i\\)</p><div class=\"facit-matte\">\\[\\operatorname{Im}(z_1z_2)=17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(17\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       }
     ],
     "familjNyckel": "konjugat_raknesatt__rakna_med_komplexa_tal",
-    "ledtrad": "<p>Vilka delar hör ihop när du adderar och subtraherar? Vad är \\(i^2\\)?</p>",
+    "ledtrad": "<p>Vad är \\(i^2\\)? Vilka termer hör ihop efter multiplikationen?</p>",
     "spelIntro": "<p>Låt \\(z_1=2-5i\\) och \\(z_2=-3+i\\).</p>",
-    "traningsniva": 1,
+    "traningsniva": 2,
     "arbetsinsats": 3,
     "omrTidigare": [
       "komplex_aritmetik"
@@ -72390,18 +72415,18 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Låt \\(z_1=6+i\\) och \\(z_2=1+3i\\).</p><p>a) Bestäm \\(z_1+z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(z_1-z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm \\(\\overline{z_1}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(6+i)+(1+3i)=(6+1)+(1+3)i=7+4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7+4i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(6+i)-(1+3i)=(6-1)+(1-3)i=5-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5-2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(6+i)(1+3i)=6+18i+i+3i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[6+19i-3=3+19i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3+19i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{6+i}=6-i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=6-i\\).</p></div></div></div>",
+    "t": "<p>Låt \\(z_1=6+i\\) och \\(z_2=1+3i\\).</p><p>a) Bestäm \\(2z_1+z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(z_1-3z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1^2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm \\(\\overline{z_2}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 2 och addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[2(6+i)+(1+3i)=(12+2i)+(1+3i)=13+5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(13+5i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 3 och subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(6+i)-3(1+3i)=(6+i)-(3+9i)=3-8i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3-8i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\)</p><div class=\"facit-matte\">\\[(6+i)^2=6^2+2\\cdot6\\cdot i+i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[36+12i-1=35+12i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(35+12i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=\\overline{1+3i}=1-3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1-3i\\)</p></div></div></div>",
     "familj": "Räkna med komplexa tal",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "7+4*i",
-      "5-2*i",
-      "3+19*i",
-      "6-i"
+      "13+5*i",
+      "3-8*i",
+      "35+12*i",
+      "1-3*i"
     ],
     "tolerans": [
       null,
@@ -72431,36 +72456,40 @@ window.BANKMATO2 = [
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
-        "ledtrad": "<p>Vad är summan av realdelarna? Vad är summan av imaginärdelarna?</p>", "etikett": "a",
-        "fraga": "<p>Bestäm \\(z_1+z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(6+i)+(1+3i)=(6+1)+(1+3)i=7+4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7+4i\\).</p></div>",
+        "ledtrad": "<p>I vilken ordning räknar du? Vilka delar hör sedan ihop?</p>",
+        "etikett": "a",
+        "fraga": "<p>Bestäm \\(2z_1+z_2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 2 och addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[2(6+i)+(1+3i)=(12+2i)+(1+3i)=13+5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(13+5i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vilka tecken får det andra talets delar när parentesen tas bort?</p>", "etikett": "b",
-        "fraga": "<p>Bestäm \\(z_1-z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(6+i)-(1+3i)=(6-1)+(1-3)i=5-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5-2i\\).</p></div>",
+        "ledtrad": "<p>Vad blir det andra talet efter multiplikationen? Vad gör minustecknet med båda delarna?</p>",
+        "etikett": "b",
+        "fraga": "<p>Bestäm \\(z_1-3z_2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 3 och subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(6+i)-3(1+3i)=(6+i)-(3+9i)=3-8i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3-8i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vilka två av produkterna är reella? Vad är \\(i^2\\)?</p>", "etikett": "c",
-        "fraga": "<p>Bestäm \\(z_1z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(6+i)(1+3i)=6+18i+i+3i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[6+19i-3=3+19i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3+19i\\).</p></div>",
+        "ledtrad": "<p>Vilken regel gäller för kvadraten på en parentes? Vad är \\(i^2\\)?</p>",
+        "etikett": "c",
+        "fraga": "<p>Bestäm \\(z_1^2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\)</p><div class=\"facit-matte\">\\[(6+i)^2=6^2+2\\cdot6\\cdot i+i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[36+12i-1=35+12i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(35+12i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Var hamnar talet när det speglas i den reella axeln?</p>", "etikett": "d",
-        "fraga": "<p>Bestäm \\(\\overline{z_1}\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{6+i}=6-i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=6-i\\).</p></div>",
+        "ledtrad": "<p>Vilken del av talet byter tecken i konjugatet?</p>",
+        "etikett": "d",
+        "fraga": "<p>Bestäm \\(\\overline{z_2}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=\\overline{1+3i}=1-3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1-3i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -72468,7 +72497,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "konjugat_raknesatt__rakna_med_komplexa_tal",
-    "ledtrad": "<p>Vilka delar hör ihop när du adderar och subtraherar? Vad är \\(i^2\\)?</p>",
+    "ledtrad": "<p>Vad räknar du ut först: produkten eller summan? Vad är \\(i^2\\)?</p>",
     "spelIntro": "<p>Låt \\(z_1=6+i\\) och \\(z_2=1+3i\\).</p>",
     "traningsniva": 1,
     "arbetsinsats": 3,
@@ -72487,18 +72516,18 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Låt \\(z_1=1-2i\\) och \\(z_2=3+4i\\).</p><p>a) Bestäm \\(z_1+z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(z_1-z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm \\(\\overline{z_1}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(1-2i)+(3+4i)=(1+3)+(-2+4)i=4+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4+2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(1-2i)-(3+4i)=(1-3)+(-2-4)i=-2-6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2-6i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(1-2i)(3+4i)=3+4i-6i-8i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[3-2i+8=11-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(11-2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{1-2i}=1+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=1+2i\\).</p></div></div></div>",
+    "t": "<p>Låt \\(z_1=1-2i\\) och \\(z_2=3+4i\\).</p><p>a) Bestäm \\(\\overline{z_1}+z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(z_1-\\overline{z_2}\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1\\overline{z_1}\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm \\(\\overline{z_1+z_2}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=1+2i\\]</div></li><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(1+2i)+(3+4i)=4+6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4+6i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=3-4i\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(1-2i)-(3-4i)=-2+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2+2i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett tal gånger sitt konjugat: \\((a+bi)(a-bi)=a^2+b^2\\)</p><div class=\"facit-matte\">\\[(1-2i)(1+2i)=1^2+2^2=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera först realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[z_1+z_2=(1-2i)+(3+4i)=4+2i\\]</div></li><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{4+2i}=4-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4-2i\\)</p></div></div></div>",
     "familj": "Räkna med komplexa tal",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "4+2*i",
-      "-2-6*i",
-      "11-2*i",
-      "1+2*i"
+      "4+6*i",
+      "-2+2*i",
+      "5",
+      "4-2*i"
     ],
     "tolerans": [
       null,
@@ -72528,46 +72557,50 @@ window.BANKMATO2 = [
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
-        "ledtrad": "<p>Vilka delar hör ihop när du adderar komplexa tal?</p>", "etikett": "a",
-        "fraga": "<p>Bestäm \\(z_1+z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(1-2i)+(3+4i)=(1+3)+(-2+4)i=4+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4+2i\\).</p></div>",
+        "ledtrad": "<p>Vad blir konjugatet till \\(z_1\\)? Vilka delar hör sedan ihop?</p>",
+        "etikett": "a",
+        "fraga": "<p>Bestäm \\(\\overline{z_1}+z_2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=1+2i\\]</div></li><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(1+2i)+(3+4i)=4+6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4+6i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vad händer med båda delarna när det andra talet dras ifrån?</p>", "etikett": "b",
-        "fraga": "<p>Bestäm \\(z_1-z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(1-2i)-(3+4i)=(1-3)+(-2-4)i=-2-6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2-6i\\).</p></div>",
+        "ledtrad": "<p>Vad blir konjugatet till \\(z_2\\)? Vad gör minustecknet med båda delarna?</p>",
+        "etikett": "b",
+        "fraga": "<p>Bestäm \\(z_1-\\overline{z_2}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=3-4i\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(1-2i)-(3-4i)=-2+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2+2i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Hur många produkter blir det, och vad är \\(i^2\\)?</p>", "etikett": "c",
-        "fraga": "<p>Bestäm \\(z_1z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(1-2i)(3+4i)=3+4i-6i-8i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[3-2i+8=11-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(11-2i\\).</p></div>",
+        "ledtrad": "<p>Vad händer med termerna som innehåller \\(i\\) när ett tal multipliceras med sitt konjugat?</p>",
+        "etikett": "c",
+        "fraga": "<p>Bestäm \\(z_1\\overline{z_1}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett tal gånger sitt konjugat: \\((a+bi)(a-bi)=a^2+b^2\\)</p><div class=\"facit-matte\">\\[(1-2i)(1+2i)=1^2+2^2=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vilken del av talet byter tecken i konjugatet?</p>", "etikett": "d",
-        "fraga": "<p>Bestäm \\(\\overline{z_1}\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{1-2i}=1+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=1+2i\\).</p></div>",
+        "ledtrad": "<p>Vad ska räknas ut först, summan eller konjugatet?</p>",
+        "etikett": "d",
+        "fraga": "<p>Bestäm \\(\\overline{z_1+z_2}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera först realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[z_1+z_2=(1-2i)+(3+4i)=4+2i\\]</div></li><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{4+2i}=4-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4-2i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       }
     ],
     "familjNyckel": "konjugat_raknesatt__rakna_med_komplexa_tal",
-    "ledtrad": "<p>Vilka delar hör ihop när du adderar och subtraherar? Vad är \\(i^2\\)?</p>",
+    "ledtrad": "<p>Vilken del byter tecken i ett konjugat? I vilken ordning räknar du?</p>",
     "spelIntro": "<p>Låt \\(z_1=1-2i\\) och \\(z_2=3+4i\\).</p>",
-    "traningsniva": 1,
+    "traningsniva": 2,
     "arbetsinsats": 3,
     "omrTidigare": [
       "komplex_aritmetik"
@@ -72584,18 +72617,18 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Låt \\(z_1=-4+i\\) och \\(z_2=2-3i\\).</p><p>a) Bestäm \\(z_1+z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(z_1-z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm \\(\\overline{z_1}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(-4+i)+(2-3i)=(-4+2)+(1-3)i=-2-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2-2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(-4+i)-(2-3i)=(-4-2)+(1+3)i=-6+4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-6+4i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(-4+i)(2-3i)=-8+12i+2i-3i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-8+14i+3=-5+14i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-5+14i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{-4+i}=-4-i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=-4-i\\).</p></div></div></div>",
+    "t": "<p>Låt \\(z_1=-4+i\\) och \\(z_2=2-3i\\).</p><p>a) Bestäm \\(z_2-z_1\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(iz_1\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1\\overline{z_2}\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm imaginärdelen av \\(z_1z_2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(2-3i)-(-4+i)=6-4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6-4i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(i\\) och använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[i(-4+i)=-4i+i^2=-1-4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1-4i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=2+3i\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(-4+i)(2+3i)=-8-12i+2i+3i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-8-10i-3=-11-10i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-11-10i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(-4+i)(2-3i)=-8+12i+2i-3i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-8+14i+3=-5+14i\\]</div></li><li><p class=\"facit-rubrik\">Imaginärdelen: talet framför \\(i\\)</p><div class=\"facit-matte\">\\[\\operatorname{Im}(z_1z_2)=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(14\\)</p></div></div></div>",
     "familj": "Räkna med komplexa tal",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "-2-2*i",
-      "-6+4*i",
-      "-5+14*i",
-      "-4-i"
+      "6-4*i",
+      "-1-4*i",
+      "-11-10*i",
+      "14"
     ],
     "tolerans": [
       null,
@@ -72625,46 +72658,50 @@ window.BANKMATO2 = [
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
-        "ledtrad": "<p>Vad är summan av realdelarna? Vad är summan av imaginärdelarna?</p>", "etikett": "a",
-        "fraga": "<p>Bestäm \\(z_1+z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(-4+i)+(2-3i)=(-4+2)+(1-3)i=-2-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2-2i\\).</p></div>",
+        "ledtrad": "<p>Vilket tal står först? Vad gör minustecknet med båda delarna i det andra?</p>",
+        "etikett": "a",
+        "fraga": "<p>Bestäm \\(z_2-z_1\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(2-3i)-(-4+i)=6-4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6-4i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vilka tecken får det andra talets delar när parentesen tas bort?</p>", "etikett": "b",
-        "fraga": "<p>Bestäm \\(z_1-z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(-4+i)-(2-3i)=(-4-2)+(1+3)i=-6+4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-6+4i\\).</p></div>",
+        "ledtrad": "<p>Vad blir \\(i\\) gånger realdelen, och vad blir \\(i\\) gånger imaginärdelen?</p>",
+        "etikett": "b",
+        "fraga": "<p>Bestäm \\(iz_1\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(i\\) och använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[i(-4+i)=-4i+i^2=-1-4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1-4i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vilka två av produkterna är reella? Vad är \\(i^2\\)?</p>", "etikett": "c",
-        "fraga": "<p>Bestäm \\(z_1z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(-4+i)(2-3i)=-8+12i+2i-3i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-8+14i+3=-5+14i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-5+14i\\).</p></div>",
+        "ledtrad": "<p>Vad blir konjugatet till \\(z_2\\)? Hur många produkter blir det när parenteserna multipliceras?</p>",
+        "etikett": "c",
+        "fraga": "<p>Bestäm \\(z_1\\overline{z_2}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=2+3i\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(-4+i)(2+3i)=-8-12i+2i+3i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-8-10i-3=-11-10i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-11-10i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Var hamnar talet när det speglas i den reella axeln?</p>", "etikett": "d",
-        "fraga": "<p>Bestäm \\(\\overline{z_1}\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{-4+i}=-4-i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=-4-i\\).</p></div>",
+        "ledtrad": "<p>Vad blir produkten på formen \\(a+bi\\)? Vilket av talen \\(a\\) och \\(b\\) är imaginärdelen?</p>",
+        "etikett": "d",
+        "fraga": "<p>Bestäm imaginärdelen av \\(z_1z_2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(-4+i)(2-3i)=-8+12i+2i-3i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-8+14i+3=-5+14i\\]</div></li><li><p class=\"facit-rubrik\">Imaginärdelen: talet framför \\(i\\)</p><div class=\"facit-matte\">\\[\\operatorname{Im}(z_1z_2)=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(14\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       }
     ],
     "familjNyckel": "konjugat_raknesatt__rakna_med_komplexa_tal",
-    "ledtrad": "<p>Vilka delar hör ihop när du adderar och subtraherar? Vad är \\(i^2\\)?</p>",
+    "ledtrad": "<p>Vad är \\(i^2\\)? Vilka termer hör ihop efter multiplikationen?</p>",
     "spelIntro": "<p>Låt \\(z_1=-4+i\\) och \\(z_2=2-3i\\).</p>",
-    "traningsniva": 1,
+    "traningsniva": 2,
     "arbetsinsats": 3,
     "omrTidigare": [
       "komplex_aritmetik"
@@ -72681,18 +72718,18 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Låt \\(z_1=5+3i\\) och \\(z_2=-2+i\\).</p><p>a) Bestäm \\(z_1+z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(z_1-z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm \\(\\overline{z_1}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(5+3i)+(-2+i)=(5-2)+(3+1)i=3+4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3+4i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(5+3i)-(-2+i)=(5+2)+(3-1)i=7+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7+2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(5+3i)(-2+i)=-10+5i-6i+3i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-10-i-3=-13-i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-13-i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{5+3i}=5-3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=5-3i\\).</p></div></div></div>",
+    "t": "<p>Låt \\(z_1=5+3i\\) och \\(z_2=-2+i\\).</p><p>a) Bestäm \\(2z_1+z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(z_1-3z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1^2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm \\(\\overline{z_2}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 2 och addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[2(5+3i)+(-2+i)=(10+6i)+(-2+i)=8+7i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8+7i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 3 och subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(5+3i)-3(-2+i)=(5+3i)-(-6+3i)=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(11\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\)</p><div class=\"facit-matte\">\\[(5+3i)^2=5^2+2\\cdot5\\cdot 3i+(3i)^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[25+30i-9=16+30i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(16+30i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=\\overline{-2+i}=-2-i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2-i\\)</p></div></div></div>",
     "familj": "Räkna med komplexa tal",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "3+4*i",
-      "7+2*i",
-      "-13-i",
-      "5-3*i"
+      "8+7*i",
+      "11",
+      "16+30*i",
+      "-2-1*i"
     ],
     "tolerans": [
       null,
@@ -72722,36 +72759,40 @@ window.BANKMATO2 = [
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
-        "ledtrad": "<p>Vilka delar hör ihop när du adderar komplexa tal?</p>", "etikett": "a",
-        "fraga": "<p>Bestäm \\(z_1+z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(5+3i)+(-2+i)=(5-2)+(3+1)i=3+4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3+4i\\).</p></div>",
+        "ledtrad": "<p>I vilken ordning räknar du? Vilka delar hör sedan ihop?</p>",
+        "etikett": "a",
+        "fraga": "<p>Bestäm \\(2z_1+z_2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 2 och addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[2(5+3i)+(-2+i)=(10+6i)+(-2+i)=8+7i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8+7i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vad händer med båda delarna när det andra talet dras ifrån?</p>", "etikett": "b",
-        "fraga": "<p>Bestäm \\(z_1-z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(5+3i)-(-2+i)=(5+2)+(3-1)i=7+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7+2i\\).</p></div>",
+        "ledtrad": "<p>Vad blir det andra talet efter multiplikationen? Vad gör minustecknet med båda delarna?</p>",
+        "etikett": "b",
+        "fraga": "<p>Bestäm \\(z_1-3z_2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 3 och subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(5+3i)-3(-2+i)=(5+3i)-(-6+3i)=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(11\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Hur många produkter blir det, och vad är \\(i^2\\)?</p>", "etikett": "c",
-        "fraga": "<p>Bestäm \\(z_1z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(5+3i)(-2+i)=-10+5i-6i+3i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-10-i-3=-13-i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-13-i\\).</p></div>",
+        "ledtrad": "<p>Vilken regel gäller för kvadraten på en parentes? Vad är \\(i^2\\)?</p>",
+        "etikett": "c",
+        "fraga": "<p>Bestäm \\(z_1^2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\)</p><div class=\"facit-matte\">\\[(5+3i)^2=5^2+2\\cdot5\\cdot 3i+(3i)^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[25+30i-9=16+30i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(16+30i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vilken del av talet byter tecken i konjugatet?</p>", "etikett": "d",
-        "fraga": "<p>Bestäm \\(\\overline{z_1}\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{5+3i}=5-3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=5-3i\\).</p></div>",
+        "ledtrad": "<p>Vilken del av talet byter tecken i konjugatet?</p>",
+        "etikett": "d",
+        "fraga": "<p>Bestäm \\(\\overline{z_2}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=\\overline{-2+i}=-2-i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2-i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -72759,7 +72800,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "konjugat_raknesatt__rakna_med_komplexa_tal",
-    "ledtrad": "<p>Vilka delar hör ihop när du adderar och subtraherar? Vad är \\(i^2\\)?</p>",
+    "ledtrad": "<p>Vad räknar du ut först: produkten eller summan? Vad är \\(i^2\\)?</p>",
     "spelIntro": "<p>Låt \\(z_1=5+3i\\) och \\(z_2=-2+i\\).</p>",
     "traningsniva": 1,
     "arbetsinsats": 3,
@@ -72778,18 +72819,18 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Låt \\(z_1=2+2i\\) och \\(z_2=4-i\\).</p><p>a) Bestäm \\(z_1+z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(z_1-z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm \\(\\overline{z_1}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(2+2i)+(4-i)=(2+4)+(2-1)i=6+i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6+i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(2+2i)-(4-i)=(2-4)+(2+1)i=-2+3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2+3i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(2+2i)(4-i)=8-2i+8i-2i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[8+6i+2=10+6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10+6i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{2+2i}=2-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=2-2i\\).</p></div></div></div>",
+    "t": "<p>Låt \\(z_1=2+2i\\) och \\(z_2=4-i\\).</p><p>a) Bestäm \\(\\overline{z_1}+z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(z_1-\\overline{z_2}\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1\\overline{z_1}\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm \\(\\overline{z_1+z_2}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=2-2i\\]</div></li><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(2-2i)+(4-i)=6-3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6-3i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=4+i\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(2+2i)-(4+i)=-2+i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2+i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett tal gånger sitt konjugat: \\((a+bi)(a-bi)=a^2+b^2\\)</p><div class=\"facit-matte\">\\[(2+2i)(2-2i)=2^2+2^2=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera först realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[z_1+z_2=(2+2i)+(4-i)=6+i\\]</div></li><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{6+i}=6-i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6-i\\)</p></div></div></div>",
     "familj": "Räkna med komplexa tal",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "6+i",
-      "-2+3*i",
-      "10+6*i",
-      "2-2*i"
+      "6-3*i",
+      "-2+1*i",
+      "8",
+      "6-1*i"
     ],
     "tolerans": [
       null,
@@ -72819,46 +72860,50 @@ window.BANKMATO2 = [
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
-        "ledtrad": "<p>Vad är summan av realdelarna? Vad är summan av imaginärdelarna?</p>", "etikett": "a",
-        "fraga": "<p>Bestäm \\(z_1+z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(2+2i)+(4-i)=(2+4)+(2-1)i=6+i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6+i\\).</p></div>",
+        "ledtrad": "<p>Vad blir konjugatet till \\(z_1\\)? Vilka delar hör sedan ihop?</p>",
+        "etikett": "a",
+        "fraga": "<p>Bestäm \\(\\overline{z_1}+z_2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=2-2i\\]</div></li><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(2-2i)+(4-i)=6-3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6-3i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vilka tecken får det andra talets delar när parentesen tas bort?</p>", "etikett": "b",
-        "fraga": "<p>Bestäm \\(z_1-z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(2+2i)-(4-i)=(2-4)+(2+1)i=-2+3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2+3i\\).</p></div>",
+        "ledtrad": "<p>Vad blir konjugatet till \\(z_2\\)? Vad gör minustecknet med båda delarna?</p>",
+        "etikett": "b",
+        "fraga": "<p>Bestäm \\(z_1-\\overline{z_2}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=4+i\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(2+2i)-(4+i)=-2+i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2+i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vilka två av produkterna är reella? Vad är \\(i^2\\)?</p>", "etikett": "c",
-        "fraga": "<p>Bestäm \\(z_1z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(2+2i)(4-i)=8-2i+8i-2i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[8+6i+2=10+6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10+6i\\).</p></div>",
+        "ledtrad": "<p>Vad händer med termerna som innehåller \\(i\\) när ett tal multipliceras med sitt konjugat?</p>",
+        "etikett": "c",
+        "fraga": "<p>Bestäm \\(z_1\\overline{z_1}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett tal gånger sitt konjugat: \\((a+bi)(a-bi)=a^2+b^2\\)</p><div class=\"facit-matte\">\\[(2+2i)(2-2i)=2^2+2^2=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Var hamnar talet när det speglas i den reella axeln?</p>", "etikett": "d",
-        "fraga": "<p>Bestäm \\(\\overline{z_1}\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{2+2i}=2-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=2-2i\\).</p></div>",
+        "ledtrad": "<p>Vad ska räknas ut först, summan eller konjugatet?</p>",
+        "etikett": "d",
+        "fraga": "<p>Bestäm \\(\\overline{z_1+z_2}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera först realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[z_1+z_2=(2+2i)+(4-i)=6+i\\]</div></li><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{6+i}=6-i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6-i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       }
     ],
     "familjNyckel": "konjugat_raknesatt__rakna_med_komplexa_tal",
-    "ledtrad": "<p>Vilka delar hör ihop när du adderar och subtraherar? Vad är \\(i^2\\)?</p>",
+    "ledtrad": "<p>Vilken del byter tecken i ett konjugat? I vilken ordning räknar du?</p>",
     "spelIntro": "<p>Låt \\(z_1=2+2i\\) och \\(z_2=4-i\\).</p>",
-    "traningsniva": 1,
+    "traningsniva": 2,
     "arbetsinsats": 3,
     "omrTidigare": [
       "komplex_aritmetik"
@@ -72875,18 +72920,18 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Låt \\(z_1=-1+5i\\) och \\(z_2=3+2i\\).</p><p>a) Bestäm \\(z_1+z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(z_1-z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm \\(\\overline{z_1}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(-1+5i)+(3+2i)=(-1+3)+(5+2)i=2+7i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2+7i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(-1+5i)-(3+2i)=(-1-3)+(5-2)i=-4+3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-4+3i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(-1+5i)(3+2i)=-3-2i+15i+10i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-3+13i-10=-13+13i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-13+13i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{-1+5i}=-1-5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=-1-5i\\).</p></div></div></div>",
+    "t": "<p>Låt \\(z_1=-1+5i\\) och \\(z_2=3+2i\\).</p><p>a) Bestäm \\(z_2-z_1\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(iz_1\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1\\overline{z_2}\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm imaginärdelen av \\(z_1z_2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(3+2i)-(-1+5i)=4-3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4-3i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(i\\) och använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[i(-1+5i)=-i+5i^2=-5-i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-5-i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=3-2i\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(-1+5i)(3-2i)=-3+2i+15i-10i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-3+17i+10=7+17i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7+17i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(-1+5i)(3+2i)=-3-2i+15i+10i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-3+13i-10=-13+13i\\]</div></li><li><p class=\"facit-rubrik\">Imaginärdelen: talet framför \\(i\\)</p><div class=\"facit-matte\">\\[\\operatorname{Im}(z_1z_2)=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(13\\)</p></div></div></div>",
     "familj": "Räkna med komplexa tal",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "2+7*i",
-      "-4+3*i",
-      "-13+13*i",
-      "-1-5*i"
+      "4-3*i",
+      "-5-1*i",
+      "7+17*i",
+      "13"
     ],
     "tolerans": [
       null,
@@ -72916,46 +72961,50 @@ window.BANKMATO2 = [
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
-        "ledtrad": "<p>Vilka delar hör ihop när du adderar komplexa tal?</p>", "etikett": "a",
-        "fraga": "<p>Bestäm \\(z_1+z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(-1+5i)+(3+2i)=(-1+3)+(5+2)i=2+7i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2+7i\\).</p></div>",
+        "ledtrad": "<p>Vilket tal står först? Vad gör minustecknet med båda delarna i det andra?</p>",
+        "etikett": "a",
+        "fraga": "<p>Bestäm \\(z_2-z_1\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(3+2i)-(-1+5i)=4-3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4-3i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vad händer med båda delarna när det andra talet dras ifrån?</p>", "etikett": "b",
-        "fraga": "<p>Bestäm \\(z_1-z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(-1+5i)-(3+2i)=(-1-3)+(5-2)i=-4+3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-4+3i\\).</p></div>",
+        "ledtrad": "<p>Vad blir \\(i\\) gånger realdelen, och vad blir \\(i\\) gånger imaginärdelen?</p>",
+        "etikett": "b",
+        "fraga": "<p>Bestäm \\(iz_1\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(i\\) och använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[i(-1+5i)=-i+5i^2=-5-i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-5-i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Hur många produkter blir det, och vad är \\(i^2\\)?</p>", "etikett": "c",
-        "fraga": "<p>Bestäm \\(z_1z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(-1+5i)(3+2i)=-3-2i+15i+10i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-3+13i-10=-13+13i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-13+13i\\).</p></div>",
+        "ledtrad": "<p>Vad blir konjugatet till \\(z_2\\)? Hur många produkter blir det när parenteserna multipliceras?</p>",
+        "etikett": "c",
+        "fraga": "<p>Bestäm \\(z_1\\overline{z_2}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=3-2i\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(-1+5i)(3-2i)=-3+2i+15i-10i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-3+17i+10=7+17i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7+17i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vilken del av talet byter tecken i konjugatet?</p>", "etikett": "d",
-        "fraga": "<p>Bestäm \\(\\overline{z_1}\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{-1+5i}=-1-5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=-1-5i\\).</p></div>",
+        "ledtrad": "<p>Vad blir produkten på formen \\(a+bi\\)? Vilket av talen \\(a\\) och \\(b\\) är imaginärdelen?</p>",
+        "etikett": "d",
+        "fraga": "<p>Bestäm imaginärdelen av \\(z_1z_2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(-1+5i)(3+2i)=-3-2i+15i+10i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-3+13i-10=-13+13i\\]</div></li><li><p class=\"facit-rubrik\">Imaginärdelen: talet framför \\(i\\)</p><div class=\"facit-matte\">\\[\\operatorname{Im}(z_1z_2)=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(13\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       }
     ],
     "familjNyckel": "konjugat_raknesatt__rakna_med_komplexa_tal",
-    "ledtrad": "<p>Vilka delar hör ihop när du adderar och subtraherar? Vad är \\(i^2\\)?</p>",
+    "ledtrad": "<p>Vad är \\(i^2\\)? Vilka termer hör ihop efter multiplikationen?</p>",
     "spelIntro": "<p>Låt \\(z_1=-1+5i\\) och \\(z_2=3+2i\\).</p>",
-    "traningsniva": 1,
+    "traningsniva": 2,
     "arbetsinsats": 3,
     "omrTidigare": [
       "komplex_aritmetik"
@@ -72972,18 +73021,18 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Låt \\(z_1=7-2i\\) och \\(z_2=1-4i\\).</p><p>a) Bestäm \\(z_1+z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(z_1-z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm \\(\\overline{z_1}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(7-2i)+(1-4i)=(7+1)+(-2-4)i=8-6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8-6i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(7-2i)-(1-4i)=(7-1)+(-2+4)i=6+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6+2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(7-2i)(1-4i)=7-28i-2i+8i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[7-30i-8=-1-30i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1-30i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{7-2i}=7+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=7+2i\\).</p></div></div></div>",
+    "t": "<p>Låt \\(z_1=7-2i\\) och \\(z_2=1-4i\\).</p><p>a) Bestäm \\(2z_1+z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(z_1-3z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1^2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm \\(\\overline{z_2}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 2 och addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[2(7-2i)+(1-4i)=(14-4i)+(1-4i)=15-8i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(15-8i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 3 och subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(7-2i)-3(1-4i)=(7-2i)-(3-12i)=4+10i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4+10i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andra kvadreringsregeln: \\((a-b)^2=a^2-2ab+b^2\\)</p><div class=\"facit-matte\">\\[(7-2i)^2=7^2-2\\cdot7\\cdot 2i+(2i)^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[49-28i-4=45-28i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(45-28i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=\\overline{1-4i}=1+4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1+4i\\)</p></div></div></div>",
     "familj": "Räkna med komplexa tal",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "8-6*i",
-      "6+2*i",
-      "-1-30*i",
-      "7+2*i"
+      "15-8*i",
+      "4+10*i",
+      "45-28*i",
+      "1+4*i"
     ],
     "tolerans": [
       null,
@@ -73013,36 +73062,40 @@ window.BANKMATO2 = [
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
-        "ledtrad": "<p>Vad är summan av realdelarna? Vad är summan av imaginärdelarna?</p>", "etikett": "a",
-        "fraga": "<p>Bestäm \\(z_1+z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(7-2i)+(1-4i)=(7+1)+(-2-4)i=8-6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8-6i\\).</p></div>",
+        "ledtrad": "<p>I vilken ordning räknar du? Vilka delar hör sedan ihop?</p>",
+        "etikett": "a",
+        "fraga": "<p>Bestäm \\(2z_1+z_2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 2 och addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[2(7-2i)+(1-4i)=(14-4i)+(1-4i)=15-8i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(15-8i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vilka tecken får det andra talets delar när parentesen tas bort?</p>", "etikett": "b",
-        "fraga": "<p>Bestäm \\(z_1-z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(7-2i)-(1-4i)=(7-1)+(-2+4)i=6+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6+2i\\).</p></div>",
+        "ledtrad": "<p>Vad blir det andra talet efter multiplikationen? Vad gör minustecknet med båda delarna?</p>",
+        "etikett": "b",
+        "fraga": "<p>Bestäm \\(z_1-3z_2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 3 och subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(7-2i)-3(1-4i)=(7-2i)-(3-12i)=4+10i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4+10i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vilka två av produkterna är reella? Vad är \\(i^2\\)?</p>", "etikett": "c",
-        "fraga": "<p>Bestäm \\(z_1z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(7-2i)(1-4i)=7-28i-2i+8i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[7-30i-8=-1-30i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1-30i\\).</p></div>",
+        "ledtrad": "<p>Vilken regel gäller för kvadraten på en parentes? Vad är \\(i^2\\)?</p>",
+        "etikett": "c",
+        "fraga": "<p>Bestäm \\(z_1^2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andra kvadreringsregeln: \\((a-b)^2=a^2-2ab+b^2\\)</p><div class=\"facit-matte\">\\[(7-2i)^2=7^2-2\\cdot7\\cdot 2i+(2i)^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[49-28i-4=45-28i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(45-28i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Var hamnar talet när det speglas i den reella axeln?</p>", "etikett": "d",
-        "fraga": "<p>Bestäm \\(\\overline{z_1}\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{7-2i}=7+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=7+2i\\).</p></div>",
+        "ledtrad": "<p>Vilken del av talet byter tecken i konjugatet?</p>",
+        "etikett": "d",
+        "fraga": "<p>Bestäm \\(\\overline{z_2}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=\\overline{1-4i}=1+4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1+4i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -73050,7 +73103,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "konjugat_raknesatt__rakna_med_komplexa_tal",
-    "ledtrad": "<p>Vilka delar hör ihop när du adderar och subtraherar? Vad är \\(i^2\\)?</p>",
+    "ledtrad": "<p>Vad räknar du ut först: produkten eller summan? Vad är \\(i^2\\)?</p>",
     "spelIntro": "<p>Låt \\(z_1=7-2i\\) och \\(z_2=1-4i\\).</p>",
     "traningsniva": 1,
     "arbetsinsats": 3,
@@ -73069,18 +73122,18 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Låt \\(z_1=3-6i\\) och \\(z_2=-2-i\\).</p><p>a) Bestäm \\(z_1+z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(z_1-z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm \\(\\overline{z_1}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(3-6i)+(-2-i)=(3-2)+(-6-1)i=1-7i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1-7i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(3-6i)-(-2-i)=(3+2)+(-6+1)i=5-5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5-5i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(3-6i)(-2-i)=-6-3i+12i+6i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-6+9i-6=-12+9i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-12+9i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{3-6i}=3+6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=3+6i\\).</p></div></div></div>",
+    "t": "<p>Låt \\(z_1=3-6i\\) och \\(z_2=-2-i\\).</p><p>a) Bestäm \\(\\overline{z_1}+z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(z_1-\\overline{z_2}\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1\\overline{z_1}\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm \\(\\overline{z_1+z_2}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=3+6i\\]</div></li><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(3+6i)+(-2-i)=1+5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1+5i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=-2+i\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(3-6i)-(-2+i)=5-7i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5-7i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett tal gånger sitt konjugat: \\((a+bi)(a-bi)=a^2+b^2\\)</p><div class=\"facit-matte\">\\[(3-6i)(3+6i)=3^2+6^2=45\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(45\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera först realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[z_1+z_2=(3-6i)+(-2-i)=1-7i\\]</div></li><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{1-7i}=1+7i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1+7i\\)</p></div></div></div>",
     "familj": "Räkna med komplexa tal",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "1-7*i",
-      "5-5*i",
-      "-12+9*i",
-      "3+6*i"
+      "1+5*i",
+      "5-7*i",
+      "45",
+      "1+7*i"
     ],
     "tolerans": [
       null,
@@ -73110,46 +73163,50 @@ window.BANKMATO2 = [
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
-        "ledtrad": "<p>Vilka delar hör ihop när du adderar komplexa tal?</p>", "etikett": "a",
-        "fraga": "<p>Bestäm \\(z_1+z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(3-6i)+(-2-i)=(3-2)+(-6-1)i=1-7i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1-7i\\).</p></div>",
+        "ledtrad": "<p>Vad blir konjugatet till \\(z_1\\)? Vilka delar hör sedan ihop?</p>",
+        "etikett": "a",
+        "fraga": "<p>Bestäm \\(\\overline{z_1}+z_2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=3+6i\\]</div></li><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(3+6i)+(-2-i)=1+5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1+5i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vad händer med båda delarna när det andra talet dras ifrån?</p>", "etikett": "b",
-        "fraga": "<p>Bestäm \\(z_1-z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(3-6i)-(-2-i)=(3+2)+(-6+1)i=5-5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5-5i\\).</p></div>",
+        "ledtrad": "<p>Vad blir konjugatet till \\(z_2\\)? Vad gör minustecknet med båda delarna?</p>",
+        "etikett": "b",
+        "fraga": "<p>Bestäm \\(z_1-\\overline{z_2}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=-2+i\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(3-6i)-(-2+i)=5-7i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5-7i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Hur många produkter blir det, och vad är \\(i^2\\)?</p>", "etikett": "c",
-        "fraga": "<p>Bestäm \\(z_1z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(3-6i)(-2-i)=-6-3i+12i+6i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-6+9i-6=-12+9i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-12+9i\\).</p></div>",
+        "ledtrad": "<p>Vad händer med termerna som innehåller \\(i\\) när ett tal multipliceras med sitt konjugat?</p>",
+        "etikett": "c",
+        "fraga": "<p>Bestäm \\(z_1\\overline{z_1}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett tal gånger sitt konjugat: \\((a+bi)(a-bi)=a^2+b^2\\)</p><div class=\"facit-matte\">\\[(3-6i)(3+6i)=3^2+6^2=45\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(45\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vilken del av talet byter tecken i konjugatet?</p>", "etikett": "d",
-        "fraga": "<p>Bestäm \\(\\overline{z_1}\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{3-6i}=3+6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=3+6i\\).</p></div>",
+        "ledtrad": "<p>Vad ska räknas ut först, summan eller konjugatet?</p>",
+        "etikett": "d",
+        "fraga": "<p>Bestäm \\(\\overline{z_1+z_2}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera först realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[z_1+z_2=(3-6i)+(-2-i)=1-7i\\]</div></li><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{1-7i}=1+7i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1+7i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       }
     ],
     "familjNyckel": "konjugat_raknesatt__rakna_med_komplexa_tal",
-    "ledtrad": "<p>Vilka delar hör ihop när du adderar och subtraherar? Vad är \\(i^2\\)?</p>",
+    "ledtrad": "<p>Vilken del byter tecken i ett konjugat? I vilken ordning räknar du?</p>",
     "spelIntro": "<p>Låt \\(z_1=3-6i\\) och \\(z_2=-2-i\\).</p>",
-    "traningsniva": 1,
+    "traningsniva": 2,
     "arbetsinsats": 3,
     "omrTidigare": [
       "komplex_aritmetik"
@@ -73166,18 +73223,18 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Låt \\(z_1=4+5i\\) och \\(z_2=2+3i\\).</p><p>a) Bestäm \\(z_1+z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(z_1-z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm \\(\\overline{z_1}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(4+5i)+(2+3i)=(4+2)+(5+3)i=6+8i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6+8i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(4+5i)-(2+3i)=(4-2)+(5-3)i=2+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2+2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(4+5i)(2+3i)=8+12i+10i+15i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[8+22i-15=-7+22i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-7+22i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{4+5i}=4-5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=4-5i\\).</p></div></div></div>",
+    "t": "<p>Låt \\(z_1=4+5i\\) och \\(z_2=2+3i\\).</p><p>a) Bestäm \\(z_2-z_1\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(iz_1\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_1\\overline{z_2}\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm imaginärdelen av \\(z_1z_2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(2+3i)-(4+5i)=-2-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2-2i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(i\\) och använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[i(4+5i)=4i+5i^2=-5+4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-5+4i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=2-3i\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(4+5i)(2-3i)=8-12i+10i-15i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[8-2i+15=23-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(23-2i\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(4+5i)(2+3i)=8+12i+10i+15i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[8+22i-15=-7+22i\\]</div></li><li><p class=\"facit-rubrik\">Imaginärdelen: talet framför \\(i\\)</p><div class=\"facit-matte\">\\[\\operatorname{Im}(z_1z_2)=22\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(22\\)</p></div></div></div>",
     "familj": "Räkna med komplexa tal",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "6+8*i",
-      "2+2*i",
-      "-7+22*i",
-      "4-5*i"
+      "-2-2*i",
+      "-5+4*i",
+      "23-2*i",
+      "22"
     ],
     "tolerans": [
       null,
@@ -73207,46 +73264,50 @@ window.BANKMATO2 = [
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
-        "ledtrad": "<p>Vad är summan av realdelarna? Vad är summan av imaginärdelarna?</p>", "etikett": "a",
-        "fraga": "<p>Bestäm \\(z_1+z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(4+5i)+(2+3i)=(4+2)+(5+3)i=6+8i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6+8i\\).</p></div>",
+        "ledtrad": "<p>Vilket tal står först? Vad gör minustecknet med båda delarna i det andra?</p>",
+        "etikett": "a",
+        "fraga": "<p>Bestäm \\(z_2-z_1\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(2+3i)-(4+5i)=-2-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2-2i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vilka tecken får det andra talets delar när parentesen tas bort?</p>", "etikett": "b",
-        "fraga": "<p>Bestäm \\(z_1-z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(4+5i)-(2+3i)=(4-2)+(5-3)i=2+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2+2i\\).</p></div>",
+        "ledtrad": "<p>Vad blir \\(i\\) gånger realdelen, och vad blir \\(i\\) gånger imaginärdelen?</p>",
+        "etikett": "b",
+        "fraga": "<p>Bestäm \\(iz_1\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(i\\) och använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[i(4+5i)=4i+5i^2=-5+4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-5+4i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vilka två av produkterna är reella? Vad är \\(i^2\\)?</p>", "etikett": "c",
-        "fraga": "<p>Bestäm \\(z_1z_2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(4+5i)(2+3i)=8+12i+10i+15i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[8+22i-15=-7+22i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-7+22i\\).</p></div>",
+        "ledtrad": "<p>Vad blir konjugatet till \\(z_2\\)? Hur många produkter blir det när parenteserna multipliceras?</p>",
+        "etikett": "c",
+        "fraga": "<p>Bestäm \\(z_1\\overline{z_2}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_2}=2-3i\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(4+5i)(2-3i)=8-12i+10i-15i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[8-2i+15=23-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(23-2i\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Var hamnar talet när det speglas i den reella axeln?</p>", "etikett": "d",
-        "fraga": "<p>Bestäm \\(\\overline{z_1}\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatet: byt tecken på imaginärdelen</p><div class=\"facit-matte\">\\[\\overline{z_1}=\\overline{4+5i}=4-5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overline{z_1}=4-5i\\).</p></div>",
+        "ledtrad": "<p>Vad blir produkten på formen \\(a+bi\\)? Vilket av talen \\(a\\) och \\(b\\) är imaginärdelen?</p>",
+        "etikett": "d",
+        "fraga": "<p>Bestäm imaginärdelen av \\(z_1z_2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(4+5i)(2+3i)=8+12i+10i+15i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[8+22i-15=-7+22i\\]</div></li><li><p class=\"facit-rubrik\">Imaginärdelen: talet framför \\(i\\)</p><div class=\"facit-matte\">\\[\\operatorname{Im}(z_1z_2)=22\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(22\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1,
+        "traningsniva": 2,
         "arbetsinsats": 1
       }
     ],
     "familjNyckel": "konjugat_raknesatt__rakna_med_komplexa_tal",
-    "ledtrad": "<p>Vilka delar hör ihop när du adderar och subtraherar? Vad är \\(i^2\\)?</p>",
+    "ledtrad": "<p>Vad är \\(i^2\\)? Vilka termer hör ihop efter multiplikationen?</p>",
     "spelIntro": "<p>Låt \\(z_1=4+5i\\) och \\(z_2=2+3i\\).</p>",
-    "traningsniva": 1,
+    "traningsniva": 2,
     "arbetsinsats": 3,
     "omrTidigare": [
       "komplex_aritmetik"

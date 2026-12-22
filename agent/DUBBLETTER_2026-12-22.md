@@ -33,3 +33,14 @@ vinkeletiketterna i 4.344–4.346 ligger inte längre på strålarna.
 - 44 formler i Ma4 hade intervallet på en egen rad och skrivs nu i samma mening (`tools/skiljetecken-2026-12-22.py`).
 
 Kontrollerat: alla tester som rör bankerna, figurgranskningen och rättningen i Kunskapsgymmet.
+
+## Omgång 12: varierade frågor och alla lösningar
+
+- Ma4 4.223–4.238 hade samma fyra delfrågor sexton gånger. Fyra är kvar som grundträning. Tolv har tre nya uppsättningar:
+  kombinationer, konjugat och multiplikation (`tools/ma4-komplexa-variation-2026-12-22.py`).
+- Tolv uppgifter i Ma3c och Ma4 frågade efter summan av lösningarna eller den största lösningen, för att svaret skulle bli ett
+  enda tal. De frågar nu efter alla lösningar, i ett svarsfält var (`tools/alla-losningar-2026-12-22.py`).
+- De sista 239 ledtrådarna i Fy2 som inte ställde någon fråga är omskrivna. Alla ledtrådar i Fy2 är nu frågor.
+
+Kontrollerat: `tools/variation-2026-12-22.test.js` räknar om alla svar, alla tester som rör bankerna och rättningen i
+Kunskapsgymmet.

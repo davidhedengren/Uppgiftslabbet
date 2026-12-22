@@ -85,6 +85,8 @@ def main():
             q = k.kopia(uid)
             for m, ny in led.items():
                 d = next(d for d in q['spelDelar'] if d['etikett'] == m) if m else q
+                if d['ledtrad'] != ny and '?' in d['ledtrad'] and '-fel-' not in fil:
+                    continue  # en senare omgång har gjort om kortet och skrivit en ny fråga
                 assert d['ledtrad'] == ny or bara_formel(d['ledtrad']) or '-fel-' in fil or '-formel-' in fil and fragar_inget(re.sub(r'<[^>]+>', '', d['ledtrad'])), (uid, m, d['ledtrad'])
                 n += d['ledtrad'] != ny
                 d['ledtrad'] = ny
