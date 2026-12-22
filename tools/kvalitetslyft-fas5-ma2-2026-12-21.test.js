@@ -1004,3 +1004,16 @@ test('samband_roter_koefficienter (2.22–2.756): rubriker med summa, produkt el
   assert.doesNotMatch(b, /19/);
   assert.match(id('2.154').s, /f\(m-h\)/);
 });
+
+test('samband_roter_koefficienter (2.792–2.1035): steglistor med specifika rubriker, inga mallrubriker', () => {
+  const ids = ['2.792', '2.793', '2.794', '2.795', '2.796', '2.797'];
+  for (let n = 1024; n <= 1035; n++) ids.push('2.' + n);
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'samband_roter_koefficienter', x);
+    const steg = q.s.split('<li>').length - 1;
+    assert.ok(steg >= 2, x);
+    assert.equal((q.s.match(/facit-rubrik/g) || []).length, steg, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\quad|Multiplicera varje term i den första parentesen|för \\\(x\^2\+px\+q=0\\\)<\/p>/, x);
+  }
+});

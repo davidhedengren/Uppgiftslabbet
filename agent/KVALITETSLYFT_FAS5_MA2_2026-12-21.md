@@ -1457,4 +1457,28 @@ Kontroller:
 - Validatorn gav inga nya fynd.
 - Hela Ma2-sviten går igenom med samma kända fel.
 
-Nästa: `samband_roter_koefficienter` 2.792–2.1035.
+Nästa: `samband_roter_koefficienter` 2.792–2.1035, se nedan.
+
+## `samband_roter_koefficienter`, andra delen: 2.792–2.1035
+
+Byggskript: `tools/bygg-fas5-ma2-samband-b-2026-12-22.py`. Alla 18 uppgifter är omskrivna, och svaren är
+omräknade och oförändrade.
+
+Vad som var fel:
+- Sex facit (2.792–2.797) var stycken utan steglista.
+- 2.1033 och 2.1035 hade formelrader utan rubriker.
+- Sex facit inledde med samma allmänna rubrik om både summa och produkt, också när bara den ena behövs.
+- Fyra facit hade rubriken ”Multiplicera varje term …” ordagrant.
+
+Vad som ändrades:
+- Rubrikerna är skrivna för varje uppgift, och bara det samband som används står i rubriken.
+- Teckenresonemangen i 2.795 och 2.1035 står steg för steg.
+- 2.1029 förklarar varför summan blir ett heltal fast rötterna inte är det.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (18 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel.
+
+Nästa: `samband_roter_koefficienter` 2.1358–2.1389.
