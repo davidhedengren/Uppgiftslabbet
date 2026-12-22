@@ -3593,4 +3593,21 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `bevis_likformighet` 3.438–3.487.
+Nästa: `bevis_likformighet` 3.438–3.487, se nedan.
+
+## `bevis_likformighet`, tredje delen: 3.438–3.487
+
+Den här delen omfattar 16 uppgifter (`tools/bygg-fas5-ma2-bevis-likformighet-c-2026-12-22.py`).
+
+- A-bevisen 3.438–3.446 (bisektrissatsen, parallellogrammen, skuggan, stolparna, medianerna, kvadraten, Novas slutsats och omvändningen till \(h^2=pq\)) var lösa stycken med ”Steg 1”, punktlistor och ⟹-kedjor. Nu är de steglistor, och svarsraden är slutsatsen.
+- I 3.438 och 3.443 stod tidigare halva beviset i svarsraden.
+- 3.438 behåller bedömningsraden ”Kommunikation (1 A-poäng)”, eftersom analysverktyget läser den.
+- I Novas citat i 3.445 står ”Därför är” i stället för ”Alltså är”.
+- Delkort b i 3.440 och 3.441 motiverar likformigheten kort på nytt.
+- 3.471–3.487 har fått rubriker med vinklarna eller kvoterna, och ⇒-kedjorna har delats upp.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `bevis_likformighet` 3.686–3.2171.

@@ -2447,3 +2447,21 @@ test('bevis_likformighet (3.253–3.410): steglistor, svar som alternativtexten 
   assert.match(id('3.410').spelDelar[2].s, /16\\text\{ cm\}\^2/);
   assert.equal((18 + 8) * 13 / 2, 169);
 });
+
+test('bevis_likformighet (3.438–3.487): A-bevisen som steglistor med slutsatsen som svar', () => {
+  const ids = ['3.438', '3.439', '3.440', '3.441', '3.442', '3.443', '3.444', '3.445', '3.446', '3.471', '3.472', '3.473',
+    '3.474', '3.480', '3.483', '3.487'];
+  for (const x of ids) {
+    const q = id(x);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      assert.match(d.s, /facit-steglista/, x);
+      assert.match(d.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+      assert.doesNotMatch(d.s, /facit-metod|\\Rightarrow|\\Longrightarrow|\\q?quad|[Aa]lltså|[Dd]essutom|<ul>|Steg \d/, x);
+    }
+  }
+  assert.match(id('3.438').s, /Kommunikation \(1 A-poäng\)/);
+  assert.doesNotMatch(id('3.446').s, /Kommunikation/);
+  assert.match(id('3.438').s, /facit-svar"><strong>Svar:<\/strong> \\\(\\dfrac\{BD\}\{DC\}=\\dfrac\{AB\}\{AC\}\\\)/);
+  assert.doesNotMatch(id('3.445').t, /Alltså/);
+  assert.equal(60 / 16, 3.75);
+});
