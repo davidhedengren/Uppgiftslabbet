@@ -29,6 +29,9 @@ Arbetssättet är detsamma som i [Ma3c](MA3_RUBRIKER_2026-12-21.md).
 | Grafer och derivator (`grafer_derivator`) | 39 | 2026-12-22 |
 | Produktregeln (`produktregeln`) | 36 | 2026-12-22 |
 | Förändringshastigheter (`forandringshastigheter`) | 38 | 2026-12-22 |
+| Cirkelsektorn (`cirkelsektorn`) | 32 | 2026-12-22 |
+| Areor mellan kurvor (`areor_mellan_kurvor`) | 36 | 2026-12-22 |
+| Integraler och areor (`integraler_areor`) | 30 | 2026-12-22 |
 | Multiplikation och division i polär form (`mult_div_polar`) | 35 | 2026-12-22 |
 
 ## Fel och ändringar
@@ -112,6 +115,14 @@ Arbetssättet är detsamma som i [Ma3c](MA3_RUBRIKER_2026-12-21.md).
 - 2.188 hade svarsformen i uppgiftstexten. Den står nu bara i `kgInstruktion`.
 - Dubbletter med nya tal: 2.15 b, 2.46, 2.73, 2.94 a, 2.140 b, 2.246, 2.412 och 2.570.
 - `varden()` i `tools/fy1-rubriker-2026-12-21.py` läste om hela banken för varje kort. Den läser den nu en gång (138 s blev 2,5 s).
+
+### Rond 9, 2026-12-22
+
+- 15 facit om areor har fått en graf med det skuggade området.
+- Dubbletter med nya tal: 1.124, 1.287, 1.306 b, 3.01, 3.20, 3.22 c, 3.56 c, 3.92, 3.178, 3.187, 3.198, 3.216, 3.232, 3.419, 3.466, 3.473, 3.475, 3.491 och 3.493.
+- Svarsformen (”med tre decimaler”) stod i uppgiftstexten på 35 kort. Den står nu bara i `kgInstruktion`. 4.628 saknade instruktion helt (`tools/ma4-svarsform-2026-12-22.py`).
+- Ledtrådarna i 1.40 och 1.64 hörde till fel metod. 1.118 säger nu ”från siffran 12 till siffran 4 på urtavlan”, eftersom ”klockan 12 till klockan 4” kunde läsas som en tid.
+- Olikheter och intervall som stod som vanlig text i 3.415, 3.416, 3.420, 3.421 och 3.422 är satta som matematik.
 
 ## Kvar att göra
 

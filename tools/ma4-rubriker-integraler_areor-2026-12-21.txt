@@ -1,0 +1,338 @@
+## 3.07
+? Ligger grafen över eller under \(x\)-axeln i intervallet? Vad är en primitiv funktion till \(\sin x\)?
+# Arean är integralen, eftersom \(\sin x\ge0\) i intervallet
+$ A=\int_0^\pi\sin x\,dx=\left[-\cos x\right]_0^\pi
+$ A=1-(-1)=2
+## 3.20
+? Var skär kurvorna varandra? Skriv arean uttryckt i \(k\).
+# Bestäm var graferna skär varandra
+$ x^2=kx
+$ x_1=0\qquad x_2=k
+Mellan skärningspunkterna ligger linjen överst.
+# Skriv arean uttryckt i \(k\)
+$ A=\int_0^k(kx-x^2)\,dx=\left[\frac{kx^2}{2}-\frac{x^3}{3}\right]_0^k=\frac{k^3}{6}
+# Arean ska vara 36
+$ \frac{k^3}{6}=36
+$ k^3=216
+$ k=6
+= \(k=6\).
+## 3.22
+? Var skär grafen \(x\)-axeln? Hur räknas ett område som ligger under axeln?
+a)
+# Bestäm var grafen skär \(x\)-axeln
+$ x-1=0
+$ x=1
+# Områden under \(x\)-axeln räknas som positiva areor
+$ A=\int_0^1(1-x)\,dx+\int_1^3(x-1)\,dx
+Områdena är trianglar med basen och höjden 1 respektive 2.
+$ A=\frac{1\cdot1}{2}+\frac{2\cdot2}{2}=\frac52
+= \(\frac52\) areaenheter.
+b)
+# Bestäm var grafen skär \(x\)-axeln
+$ 2x-4=0
+$ x=2
+# Områden under \(x\)-axeln räknas som positiva areor
+Områdena är två trianglar med basen 2 och höjden 4.
+$ A=\frac{2\cdot4}{2}+\frac{2\cdot4}{2}=8
+= 8 areaenheter.
+c)
+# Bestäm var grafen skär \(x\)-axeln
+$ \cos x=0
+$ x=\frac\pi2
+# Områden under \(x\)-axeln räknas som positiva areor
+$ A=\int_0^{\pi/2}\cos x\,dx-\int_{\pi/2}^{\pi}\cos x\,dx
+$ A=\left[\sin x\right]_0^{\pi/2}-\left[\sin x\right]_{\pi/2}^{\pi}=1-(-1)=2
+= 2 areaenheter.
+## 3.31
+? Var skär kurvan \(x\)-axeln? Ligger området över eller under axeln?
+# Nollställena i figuren ger integrationsgränserna
+$ \cos3x=0
+$ x_1=\frac\pi6\qquad x_2=\frac\pi2
+# Området ligger under \(x\)-axeln, så integralen får ombytt tecken
+$ A=-\int_{\pi/6}^{\pi/2}\cos3x\,dx=-\left[\frac{\sin3x}{3}\right]_{\pi/6}^{\pi/2}
+# Sätt in gränserna
+$ A=-\frac13\left(\sin\frac{3\pi}{2}-\sin\frac\pi2\right)=-\frac13(-1-1)=\frac23
+= Arean är \(\frac23\) areaenheter.
+## 3.33
+? I vilken del av intervallet ligger grafen under \(x\)-axeln? Hur påverkar det integralen?
+a)
+# Primitiv funktion till \(\sin x\): \(-\cos x\)
+$ \int_0^{2\pi}\sin x\,dx=\left[-\cos x\right]_0^{2\pi}
+$ =-1-(-1)=0
+= 0.
+b)
+# Områden under \(x\)-axeln räknas som positiva areor
+$ A=\int_0^\pi\sin x\,dx-\int_\pi^{2\pi}\sin x\,dx
+$ A=2-(-2)=4
+= 4 areaenheter.
+c)
+# Jämför hur området under \(x\)-axeln räknas
+Mellan \(\pi\) och \(2\pi\) är \(\sin x\) negativ. Den delen bidrar med \(-2\) till integralen men med 2 till arean.
+## 3.473
+? Var skär grafen \(x\)-axeln? Hur räknas området som ligger under axeln?
+# Bestäm var grafen skär \(x\)-axeln
+$ 3x^2-12=0
+$ x=\pm2
+Funktionen är negativ mellan \(-2\) och 2 och positiv utanför.
+# Området är symmetriskt, så räkna för \(x\ge0\) och dubbla
+$ A=2\left(\int_0^2(12-3x^2)\,dx+\int_2^3(3x^2-12)\,dx\right)
+$ \int_0^2(12-3x^2)\,dx=\left[12x-x^3\right]_0^2=16
+$ \int_2^3(3x^2-12)\,dx=\left[x^3-12x\right]_2^3=-9-(-16)=7
+# Addera och dubbla
+$ A=2(16+7)=46
+[G 3.473]
+= Arean är 46 areaenheter.
+## 3.43
+? Är funktionen positiv i hela intervallet? Vad är en primitiv funktion?
+a)
+# Arean är integralen, eftersom \(2x+2\gt0\) i intervallet
+$ A=\int_0^3(2x+2)\,dx=\left[x^2+2x\right]_0^3
+$ A=9+6=15
+b)
+# Arean är integralen, eftersom \(4-x^2\ge0\) i intervallet
+$ A=\int_0^2(4-x^2)\,dx=\left[4x-\frac{x^3}{3}\right]_0^2
+$ A=8-\frac83=\frac{16}{3}
+c)
+# Arean är integralen, eftersom \(e^x\gt0\)
+$ A=\int_0^1e^x\,dx=\left[e^x\right]_0^1=e-1
+## 3.50
+? Var skär linjen \(x\)-axeln? Vilka figurer bildas på var sida?
+# Bestäm var grafen skär \(x\)-axeln
+$ x-2=0
+$ x=2
+# Områden under \(x\)-axeln räknas som positiva areor
+$ A=\int_0^2(2-x)\,dx+\int_2^5(x-2)\,dx
+Områdena är trianglar med basen och höjden 2 respektive 3.
+$ A=\frac{2\cdot2}{2}+\frac{3\cdot3}{2}=\frac{13}{2}
+[G 3.50]
+## 3.62
+? Hur stor är hela arean? Hur stor ska arean från 0 till \(a\) vara?
+# Beräkna hela arean
+$ \int_0^2(4-x^2)\,dx=\left[4x-\frac{x^3}{3}\right]_0^2=\frac{16}{3}
+# Arean från 0 till \(a\) ska vara hälften
+$ 4a-\frac{a^3}{3}=\frac83
+# Lös ekvationen med ett digitalt verktyg
+Bara lösningen mellan 0 och 2 passar.
+$ a\approx0,695
+## 3.66
+? Var skär kurvorna varandra? Vilken av dem ligger överst på var sida om skärningen?
+# Bestäm var graferna skär varandra
+$ \sin x=\cos x
+$ x=\frac\pi4
+Till vänster om skärningen ligger \(y=\cos x\) överst, och till höger ligger \(y=\sin x\) överst.
+# De två delarna är lika stora av symmetriskäl
+$ A=2\int_0^{\pi/4}(\cos x-\sin x)\,dx=2\left[\sin x+\cos x\right]_0^{\pi/4}
+$ A=2\left(\sqrt2-1\right)=2\sqrt2-2
+= Arean är \(2\sqrt2-2\) areaenheter.
+## 3.73
+? Var skär kurvan \(x\)-axeln? Skriv arean uttryckt i \(a\).
+# Bestäm var grafen skär \(x\)-axeln
+$ a-x^2=0
+$ x=\pm\sqrt a
+# Skriv arean uttryckt i \(a\) med hjälp av symmetrin
+$ A=2\int_0^{\sqrt a}(a-x^2)\,dx=2\left[ax-\frac{x^3}{3}\right]_0^{\sqrt a}=\frac43a^{3/2}
+# Arean ska vara \(\frac{32}{3}\)
+$ \frac43a^{3/2}=\frac{32}{3}
+$ a^{3/2}=8
+$ a=8^{2/3}=4
+## 3.465
+? Båda gränserna innehåller \(a\). Vad får du när du sätter in dem i den primitiva funktionen?
+# Sätt in båda gränserna
+$ \int_a^{2a}x\,dx=\left[\frac{x^2}{2}\right]_a^{2a}=\frac{4a^2}{2}-\frac{a^2}{2}=\frac{3a^2}{2}
+# Integralen ska vara 6
+$ \frac{3a^2}{2}=6
+$ a^2=4
+Eftersom \(a\gt0\) är \(a=2\).
+## 3.91
+? Vid vilket \(x\) skär kurvorna varandra första gången? Vilken av dem ligger överst före skärningen?
+# Bestäm var graferna skär varandra
+$ \sin x=\cos x
+$ x=\frac\pi4
+# Integrera den övre funktionen minus den undre
+Mellan \(y\)-axeln och skärningen ligger \(y=\cos x\) överst.
+$ A=\int_0^{\pi/4}(\cos x-\sin x)\,dx=\left[\sin x+\cos x\right]_0^{\pi/4}
+$ A=\frac{\sqrt2}{2}+\frac{\sqrt2}{2}-1=\sqrt2-1
+= Arean är \(\sqrt2-1\) areaenheter.
+## 3.474
+? Var skär grafen \(x\)-axeln? Hur räknas området som ligger under axeln?
+# Bestäm var grafen skär \(x\)-axeln
+$ x(x-2)=0
+$ x_1=0\qquad x_2=2
+Funktionen är negativ mellan 0 och 2 och positiv mellan 2 och 3.
+# Områden under \(x\)-axeln räknas som positiva areor
+$ A=-\int_0^2(x^2-2x)\,dx+\int_2^3(x^2-2x)\,dx
+$ A=-\left[\frac{x^3}{3}-x^2\right]_0^2+\left[\frac{x^3}{3}-x^2\right]_2^3
+$ A=\frac43+\frac43=\frac83
+[G 3.474]
+## 3.98
+? Var skär parabeln linjen \(y=c\) i första kvadranten? Skriv arean uttryckt i \(c\).
+# Bestäm var graferna skär varandra
+$ x^2=c
+$ x=\sqrt c
+# Skriv arean uttryckt i \(c\)
+$ A=\int_0^{\sqrt c}(c-x^2)\,dx=\left[cx-\frac{x^3}{3}\right]_0^{\sqrt c}
+$ A=c\sqrt c-\frac{c\sqrt c}{3}=\frac23c^{3/2}
+# Arean ska vara 18
+$ \frac23c^{3/2}=18
+$ c^{3/2}=27
+$ c=27^{2/3}=9
+## 3.100
+? När är arean lika med integralen? Vad händer med integralen där grafen ligger under \(x\)-axeln?
+a)
+# Arean är integralen när \(f(x)\ge0\)
+$ A=\int_0^4f(x)\,dx
+b)
+# Arean är integralen när \(f(x)\ge0\)
+$ A=\int_0^4f(x)\,dx=11,5
+c)
+# Områden under \(x\)-axeln räknas som positiva areor
+Där \(f(x)\lt0\) ger integralen ett negativt bidrag. Dela därför upp intervallet vid nollställena och byt tecken på integralen över de delarna.
+= Man delar upp intervallet vid nollställena och räknar varje delarea som positiv.
+## 3.114
+? Var är integranden positiv? Vad händer med integralen när intervallet även täcker delar där integranden är negativ?
+a)
+# Bestäm var integranden är positiv
+$ 4-(x-2)^2=0
+$ x_1=0\qquad x_2=4
+Integranden är positiv mellan 0 och 4 och negativ utanför.
+# Integralen är störst när bara det positiva området är med
+$ a=0\qquad b=4
+$ b-a=4
+b)
+# Sätt intervallets mittpunkt till \(m\) och halva längden till \(h\)
+$ C=\int_{m-h}^{m+h}\left(4-(x-2)^2\right)dx=2h\left(4-(m-2)^2-\frac{h^2}{3}\right)
+# Integralen ska vara 0 och \(h\gt0\)
+$ h^2=3\left(4-(m-2)^2\right)
+# \(h\) är störst när \((m-2)^2=0\)
+$ m=2
+$ h=\sqrt{12}=2\sqrt3
+$ b-a=2h=4\sqrt3
+## 3.179
+? Var skär kurvorna varandra? Skriv arean uttryckt i \(a\).
+# Bestäm var graferna skär varandra
+$ ax=x^2
+$ x_1=0\qquad x_2=a
+Mellan skärningspunkterna ligger linjen överst.
+# Skriv arean uttryckt i \(a\)
+$ A=\int_0^a(ax-x^2)\,dx=\left[\frac{ax^2}{2}-\frac{x^3}{3}\right]_0^a=\frac{a^3}{6}
+# Arean ska vara \(\frac92\)
+$ \frac{a^3}{6}=\frac92
+$ a^3=27
+$ a=3
+## 3.466
+? Var skär graferna varandra? Skriv arean uttryckt i \(k\).
+# Bestäm var graferna skär varandra
+$ kx=x^2
+$ x_1=0\qquad x_2=k
+Mellan skärningspunkterna ligger linjen överst.
+# Skriv arean uttryckt i \(k\)
+$ A=\int_0^k(kx-x^2)\,dx=\left[\frac{kx^2}{2}-\frac{x^3}{3}\right]_0^k=\frac{k^3}{6}
+# Arean ska vara \(\frac43\)
+$ \frac{k^3}{6}=\frac43
+$ k^3=8
+$ k=2
+= \(k=2\).
+## 3.187
+? Ligger grafen över eller under \(x\)-axeln mellan linjerna? Vad är en primitiv funktion till \(\sin x\)?
+# Arean är integralen, eftersom \(\sin x\ge0\) i intervallet
+$ A=\int_{\pi/3}^\pi\sin x\,dx=\left[-\cos x\right]_{\pi/3}^\pi
+$ A=1-\left(-\frac12\right)=\frac32
+= Arean är \(\frac32\) areaenheter.
+## 3.198
+? Ligger grafen över eller under \(x\)-axeln mellan nollställena? Skriv arean uttryckt i \(a\).
+# Bestäm var grafen skär \(x\)-axeln
+$ x^2-a=0
+$ x=\pm\sqrt a
+Mellan nollställena är \(f(x)\le0\).
+# Skriv arean uttryckt i \(a\) med hjälp av symmetrin
+$ A=2\int_0^{\sqrt a}(a-x^2)\,dx=2\left[ax-\frac{x^3}{3}\right]_0^{\sqrt a}=\frac43a^{3/2}
+# Arean ska vara \(4\sqrt3\)
+$ \frac43a^{3/2}=4\sqrt3
+$ a^{3/2}=3\sqrt3=3^{3/2}
+$ a=3
+= \(a=3\).
+## 3.211
+? Var skär kurvan \(x\)-axeln? Skriv arean uttryckt i \(k\).
+# Bestäm var grafen skär \(x\)-axeln
+$ k-x^2=0
+$ x=\pm\sqrt k
+# Skriv arean uttryckt i \(k\) med hjälp av symmetrin
+$ A=2\int_0^{\sqrt k}(k-x^2)\,dx=2\left[kx-\frac{x^3}{3}\right]_0^{\sqrt k}=\frac43k^{3/2}
+# Arean ska vara 36
+$ \frac43k^{3/2}=36
+$ k^{3/2}=27
+$ k=27^{2/3}=9
+## 3.216
+? Var skär kurvan \(x\)-axeln? Skriv arean uttryckt i \(a\).
+# Bestäm var grafen skär \(x\)-axeln
+$ ax-x^2=x(a-x)=0
+$ x_1=0\qquad x_2=a
+# Skriv arean uttryckt i \(a\)
+$ A=\int_0^a(ax-x^2)\,dx=\left[\frac{ax^2}{2}-\frac{x^3}{3}\right]_0^a=\frac{a^3}{6}
+# Arean ska vara \(\frac{32}{3}\)
+$ \frac{a^3}{6}=\frac{32}{3}
+$ a^3=64
+$ a=4
+= \(a=4\).
+## 3.467
+? Hur stor är hela arean? Hur stor ska arean till vänster om linjen vara?
+# Beräkna hela arean
+$ \int_0^4x\,dx=\left[\frac{x^2}{2}\right]_0^4=8
+# Arean till vänster om \(x=c\) ska vara 4
+$ \int_0^cx\,dx=\frac{c^2}{2}=4
+$ c^2=8
+Eftersom \(c\gt0\) är \(c=2\sqrt2\).
+## 3.218
+? Var skär grafen \(x\)-axeln? Hur räknas området som ligger under axeln?
+# Bestäm var grafen skär \(x\)-axeln
+$ x^2-1=0
+$ x=\pm1
+Funktionen är negativ mellan \(-1\) och 1 och positiv utanför.
+# Området är symmetriskt, så räkna för \(x\ge0\) och dubbla
+$ \int_0^1(1-x^2)\,dx=\left[x-\frac{x^3}{3}\right]_0^1=\frac23
+$ \int_1^2(x^2-1)\,dx=\left[\frac{x^3}{3}-x\right]_1^2=\frac23-\left(-\frac23\right)=\frac43
+# Addera och dubbla
+$ A=2\left(\frac23+\frac43\right)=4
+## 3.227
+? Var skär kurvan \(x\)-axeln? Vad använder du de värdena till?
+# Bestäm var grafen skär \(x\)-axeln
+$ 3x-x^2=x(3-x)=0
+$ x_1=0\qquad x_2=3
+# Mellan nollställena ligger kurvan över \(x\)-axeln
+$ A=\int_0^3(3x-x^2)\,dx=\left[\frac{3x^2}{2}-\frac{x^3}{3}\right]_0^3
+$ A=\frac{27}{2}-9=\frac92
+## 3.475
+? Var skär grafen \(x\)-axeln? I vilken del av intervallet ligger den under axeln?
+# Bestäm var grafen skär \(x\)-axeln
+$ \cos x=0
+$ x_1=\frac\pi2\qquad x_2=\frac{3\pi}{2}
+Funktionen är negativ mellan \(\frac\pi2\) och \(\frac{3\pi}{2}\).
+# Områden under \(x\)-axeln räknas som positiva areor
+$ A=\int_0^{\pi/2}\cos x\,dx-\int_{\pi/2}^{3\pi/2}\cos x\,dx+\int_{3\pi/2}^{2\pi}\cos x\,dx
+$ A=1-(-2)+1=4
+= Arean är 4 areaenheter.
+## 3.468
+? Hur kan du skriva \(|x-a|\) utan absolutbelopp för \(x\lt a\) och för \(x\gt a\)?
+# Dela integralen vid \(x=a\)
+$ \int_0^a(a-x)\,dx+\int_a^1(x-a)\,dx=\frac{a^2}{2}+\frac{(1-a)^2}{2}
+# Integralen ska vara \(\frac{5}{16}\)
+$ \frac{a^2}{2}+\frac{(1-a)^2}{2}=\frac{5}{16}
+$ a^2-a+\frac{3}{16}=0
+# Använd pq-formeln
+$ a=\frac12\pm\sqrt{\frac14-\frac{3}{16}}=\frac12\pm\frac14
+## 3.491
+? Var skär kurvan \(x\)-axeln? Vad använder du de värdena till?
+# Bestäm var grafen skär \(x\)-axeln
+$ 9-x^2=0
+$ x=\pm3
+# Mellan nollställena ligger kurvan över \(x\)-axeln
+$ A=\int_{-3}^3(9-x^2)\,dx=\left[9x-\frac{x^3}{3}\right]_{-3}^3
+$ A=18-(-18)=36
+= Arean är 36 areaenheter.
+## 3.494
+? Vilket tecken får integralen när området ligger under \(x\)-axeln?
+# Beräkna integralen
+$ \int_0^2(x-2)\,dx=\left[\frac{x^2}{2}-2x\right]_0^2=2-4=-2
+# Området ligger under \(x\)-axeln, så arean är integralen med ombytt tecken
+$ A=-(-2)=2
+= Arean är 2 areaenheter.

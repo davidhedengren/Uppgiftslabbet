@@ -258,6 +258,18 @@ def grenar(f, xr, yr, xsteg, ysteg, namn, lod=(), linjer=(), punkter=(), fran=No
         '<text ', '<text paint-order="stroke" stroke="#fff" stroke-width="3" ')  # vit kant där en linje korsar texten
 
 
+def omrade(f, g, a, b, xr, yr, xsteg, ysteg, namn, till=None):
+    """Området mellan graferna till f och g från a till b, skuggat. till: x-intervallet där graferna ritas."""
+    u, v = till or xr
+    kurvor = []
+    for h, farg in ((f, RÖD), (g, BLÅ)):
+        bit = [(x, y) for x, y in ma3.punkter(h, u, v, 400) if yr[0] <= y <= yr[1]]
+        if h(0.3) != 0:  # x-axeln ritas redan av diagrammet
+            kurvor.append((bit, farg, '', (0, 0)))
+    yta = ma3.punkter(f, a, b, 200) + ma3.punkter(g, a, b, 200)[::-1]
+    return ma3.diagram(kurvor, xr, yr, xsteg, ysteg, namn, 'x', 'y', fyll=yta)
+
+
 def rotter(R, n, v0, etiketter=None, **k):
     """n rötter på cirkeln med radien R, den första med argumentet v0 grader"""
     p = []
@@ -395,6 +407,22 @@ FACIT = {
     '4.177': uppstallning([1, 0, -7, 6], [1, -1]),
     '4.182': uppstallning([6, 1, -10, 4], [2, -1]),
     '4.266': uppstallning([1, 0, 2, 5], [1, -1]),
+    # Areor mellan grafer
+    '3.01': omrade(lambda x: 3 ** .5 * cos(x), sin, 0, pi / 2, (0, 2), (0, 2), .5, .5, 'Kurvorna y = √3 cos x och y = sin x med områdena på var sida om skärningen vid x = π/3 skuggade.', (0, pi / 2)),
+    '3.240': omrade(lambda x: exp(-x), lambda x: x / 4, 0, 1.2022, (0, 3), (0, 1), .5, .2, 'Området mellan y-axeln, kurvan y = e⁻ˣ och linjen y = 0,25x är skuggat.'),
+    '3.163': omrade(lambda x: 4 - x * x, lambda x: x * x, -2 ** .5, 2 ** .5, (-3, 3), (-1, 5), 1, 1, 'Området mellan parablerna y = 4 − x² och y = x² är skuggat.'),
+    '3.242': omrade(lambda x: 2 * cos(x), lambda x: x - 1, 0, 1.3798, (0, 3), (-2, 3), .5, 1, 'Området mellan y-axeln, kurvan y = 2 cos x och linjen y = x − 1 är skuggat.'),
+    '3.206': omrade(lambda x: 2 * x, lambda x: x * x - 2 * x, 0, 4, (-1, 5), (-2, 10), 1, 2, 'Området mellan linjen y = 2x och parabeln y = x² − 2x är skuggat.'),
+    '3.243': omrade(sin, lambda x: .3207, 0, pi, (0, 3.5), (0, 1), .5, .2, 'De tre områdena mellan y = sin x och linjen y = k är skuggade.', (0, pi)),
+    '3.224': omrade(lambda x: 6 - x * x, lambda x: x + 2, (-1 - 17 ** .5) / 2, (17 ** .5 - 1) / 2, (-4, 4), (-2, 8), 1, 2, 'Området mellan parabeln y = 6 − x² och linjen y = x + 2 är skuggat.'),
+    '3.232': omrade(lambda x: 6 * x - x * x, lambda x: x * x, 0, 3, (-1, 6), (-2, 10), 1, 2, 'Området mellan parablerna y = 6x − x² och y = x² är skuggat.'),
+    '4.547': omrade(lambda x: 2 * x + 5, lambda x: x * x + 2, -1, 3, (-3, 4), (0, 14), 1, 2, 'Området mellan linjen g(x) = 2x + 5 och parabeln f(x) = x² + 2 är skuggat.'),
+    '4.548': omrade(lambda x: x ** 3 - 10 * x, lambda x: 6 * x, -4, 4, (-5, 5), (-30, 30), 1, 10, 'De två lika stora områdena mellan f(x) = x³ − 10x och g(x) = 6x är skuggade.'),
+    '4.550': omrade(lambda x: 1 - x * x, lambda x: x ** 3 - x, -1, 1, (-1.5, 1.5), (-1.5, 1.5), .5, .5, 'Området mellan y = 1 − x² och y = x(x² − 1) är skuggat.'),
+    '4.553': omrade(lambda x: x - x * x, lambda x: .2063 * x, 0, .7937, (0, 1), (0, .3), .2, .1, 'Området mellan kurvan y = x(1 − x) och linjen y = kx är skuggat.'),
+    '3.473': omrade(lambda x: 3 * x * x - 12, lambda x: 0, -3, 3, (-4, 4), (-15, 20), 1, 5, 'Grafen till f(x) = 3x² − 12 med de tre områdena mot x-axeln från −3 till 3 skuggade.'),
+    '3.50': omrade(lambda x: x - 2, lambda x: 0, 0, 5, (0, 6), (-3, 4), 1, 1, 'Linjen y = x − 2 med en triangel under och en triangel över x-axeln.'),
+    '3.474': omrade(lambda x: x * x - 2 * x, lambda x: 0, 0, 3, (-1, 4), (-2, 4), 1, 1, 'Grafen till f(x) = x(x − 2) med områdena mot x-axeln från 0 till 3 skuggade.'),
     # Kurvor och asymptoter
     '2.55': grenar(lambda x: x + 1 + 2 / (x - 1), (-6, 8), (-8, 12), 2, 4, 'Grafen till f med asymptoterna x = 1 och y = x + 1, en maximipunkt på vänster gren och en minimipunkt på höger gren.', [1], [(1, 1)], [(1 - 2 ** .5, 2 - 2 * 2 ** .5, 'max', -30, 18), (1 + 2 ** .5, 2 + 2 * 2 ** .5, 'min', 6, 18)]),
     '2.167': grenar(lambda x: -3 / (x + 2) + 2 * x - 1, (-6, 6), (-12, 12), 2, 4, 'Kurvan och de streckade asymptoterna x = −2 och y = 2x − 1.', [-2], [(2, -1)]),
@@ -685,6 +713,37 @@ TEXT |= {
     '4.426': [(r'Beskriv området \(|z-1|≤2\) och avgör om punkten 2+2i tillhör', r'Beskriv området \(|z+2|\le3\) och avgör om punkten \(2i\) tillhör')],
     '4.427': [('|z|=5', '|z|=13'), (r'\operatorname{Re}z=3', r'\operatorname{Re}z=5')],
     '4.428': [('som har lika långt till 2 och 2i är', r'som ligger lika långt från \(4\) som från \(2i\) är')],
+    # Areor: sin x på 0–π, x och x², x² och 4 − x², kx − x² med arean 9/2 med flera fanns på två till fyra kort var
+    '3.01': [(r'\(y=\cos x\)', r'\(y=\sqrt3\cos x\)')],
+    '3.56': [(r'\(y=4\) och \(y=x^2\)<br>för \(0\le x\le2\)', r'\(y=9\) och \(y=x^2\)<br>för \(0\le x\le3\)')],
+    '3.92': [('y=x^2', 'y=x^3')],
+    '3.493': [(r'\(y=x\)', r'\(y=5x\)')],
+    '3.232': [('y=4x-x^2', 'y=6x-x^2')],
+    '3.178': [('y=4-x^2', 'y=6-x^2')],
+    '3.419': [(r'y=\sin x', r'y=\cos x'), ('0≤x≤π', r'\(-\frac\pi2\le x\le\frac\pi2\)')],
+    '3.187': [(r'\(x=0\)', r'\(x=\frac\pi3\)')],
+    '3.22': [(r'y=\sin x', r'y=\cos x')],
+    '3.20': [('4{,}5', '36')],
+    '3.466': [(r'Bestäm k om områdets area är \(9/2\)', r'Bestäm \(k\) så att områdets area är \(\frac43\)')],
+    '3.216': [('är 9/2 areaenheter', r'är \(\frac{32}{3}\) areaenheter')],
+    '3.198': [(r'\(32/3\)', r'\(4\sqrt3\)')],
+    '3.73': [(r'\(32/3\)', r'\(\frac{32}{3}\)')],
+    '3.179': [(r'\(9/2\)', r'\(\frac92\)')],
+    '3.473': [('f(x)=x^2-1', 'f(x)=3x^2-12'), (r'-2\le x\le 2', r'-3\le x\le 3')],
+    '3.475': [(r'y=\sin x', r'y=\cos x')],
+    '3.491': [('y=4-x^2', 'y=9-x^2')],
+    # Matematik som stod som vanlig text
+    '3.415': [('0≤x≤6', r'\(0\le x\le6\)')],
+    '3.416': [('0≤x≤1', r'\(0\le x\le1\)')],
+    '3.420': [('−1≤x≤1', r'\(-1\le x\le1\)'), ('mellan graferna', 'mellan grafen till')],
+    '3.421': [('Bestäm a>0', r'Bestäm \(a\gt0\)'), ('till a är', r'till \(a\) är')],
+    '3.422': [(', k>0,', r', där \(k\gt0\),'), ('funktion av k.', r'funktion av \(k\).')],
+    # Cirkelsektorer
+    '1.118': [('från klockan 12 till klockan 4', 'från siffran 12 till siffran 4 på urtavlan')],
+    '1.124': [('radien 6 cm', 'radien 9 cm')],
+    '1.287': [('radien 9,0 cm', 'radien 8,0 cm'), ('båglängden 12,0 cm', 'båglängden 10,0 cm'),
+              ('>12,0 cm<', '>10,0 cm<'), ('>9,0 cm<', '>8,0 cm<')],
+    '1.306': [(r'\(r=12\), \(v=5\pi/6\)', r'\(r=9\), \(v=7\pi/6\)')],
     # x²e⁻ˣ, xe⁻ˣ, xeˣ, x²eˣ, x³ ln x, xe²ˣ och x² sin x fanns på två till tre kort var
     '2.15': [(r'x^3\ln x', r'x^4\ln x')],
     '2.46': [(r'x^2e^{-x}', r'(x-2)e^x'), ('där \\(x=2\\)', 'där \\(x=1\\)')],

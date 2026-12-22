@@ -1,0 +1,292 @@
+## 1.40
+? Hur hänger båglängd, radie och vinkel ihop när vinkeln mäts i radianer? Hur många grader är \(\pi\) radianer?
+a)
+# Båglängden är \(b=rv\) när vinkeln är i radianer
+$ v=\frac br=\frac{7,5}{5,0}=1,5
+b)
+# \(\pi\) radianer är \(180^\circ\)
+$ 1,5\cdot\frac{180^\circ}{\pi}\approx85,9^\circ
+## 1.64
+? Rita triangeln som radierna bildar med den raka sträckan. Vad händer om du delar den i två lika delar?
+a)
+# Båglängden är \(b=rv\) när vinkeln är i radianer
+$ v=\frac br=\frac{12}{9}=\frac43
+= Medelpunktsvinkeln är \(\frac43\) rad.
+b)
+# Bestäm medelpunktsvinkeln: \(b=rv\)
+$ v=\frac{12}{9}=\frac43
+# Dela den likbenta triangeln i två rätvinkliga
+Halva sträckan är motstående katet till halva vinkeln, och radien är hypotenusa.
+$ \sin\frac v2=\frac{x/2}{9}
+$ x=2\cdot9\cdot\sin\frac23\approx11,1
+= Sträckan är cirka 11,1 cm.
+## 1.453
+? Vilken formel ger arean av en cirkelsektor när vinkeln är i radianer? Lös ut vinkeln.
+# Sektorns area är \(A=\frac{r^2v}{2}\) när vinkeln är i radianer
+$ v=\frac{2A}{r^2}
+# Sätt in \(A=\frac{25\pi}{6}\) och \(r=5\)
+$ v=\frac{2\cdot25\pi}{6\cdot25}=\frac\pi3
+## 1.86
+? Vilka formler gäller för båglängden och sektorns area när vinkeln är i radianer?
+a)
+# Båglängden är \(b=rv\) när vinkeln är i radianer
+$ b=6\cdot1,2=7,2
+b)
+# Sektorns area är \(A=\frac{r^2v}{2}\) när vinkeln är i radianer
+$ A=\frac{6^2\cdot1,2}{2}=21,6
+## 1.455
+? Hur många radianer är ett varv? Hur många sekunder är en minut?
+# Skriv om till varv per sekund
+$ \frac{12}{60}=\frac15
+# Ett varv är \(2\pi\) radianer
+$ \omega=\frac15\cdot2\pi=\frac{2\pi}{5}
+## 1.456
+? Hur långt rör sig punkten längs cirkeln på en sekund?
+# Farten är båglängden per sekund: \(v=r\omega\)
+På en sekund vrids skivan 3,0 rad. Punkten rör sig då sträckan \(0,40\cdot3,0\) m.
+$ v=0,40\cdot3,0=1,2
+= Punktens fart är 1,2 m/s.
+## 1.118
+? Hur stor del av ett varv vrids visaren? Hur många radianer är ett varv?
+a)
+# Från 12 till 4 är \(\frac{4}{12}\) av ett varv
+$ \frac{4}{12}\cdot2\pi=\frac{2\pi}{3}
+= Visaren har vridits \(\frac{2\pi}{3}\) rad.
+b)
+# Bestäm vinkeln: \(\frac{4}{12}\) av ett varv
+$ v=\frac{4}{12}\cdot2\pi=\frac{2\pi}{3}
+# Båglängden är \(b=rv\) när vinkeln är i radianer
+$ b=6,0\cdot\frac{2\pi}{3}=4\pi\approx12,6
+= Spetsen har rört sig \(4\pi\approx12,6\) cm.
+c)
+# Bestäm vinkeln: \(\frac{4}{12}\) av ett varv
+$ v=\frac{4}{12}\cdot2\pi=\frac{2\pi}{3}
+# Sektorns area är \(A=\frac{r^2v}{2}\) när vinkeln är i radianer
+$ A=\frac{6,0^2}{2}\cdot\frac{2\pi}{3}=12\pi\approx37,7
+= Visaren sveper över \(12\pi\approx37,7\) cm².
+## 1.124
+? Vilka formler gäller för båglängden och sektorns area när vinkeln är i radianer?
+a)
+# Båglängden är \(b=rv\) när vinkeln är i radianer
+$ b=9\cdot\frac{2\pi}{3}=6\pi\approx18,8
+= \(6\pi\approx18,8\) cm.
+b)
+# Sektorns area är \(A=\frac{r^2v}{2}\) när vinkeln är i radianer
+$ A=\frac{9^2}{2}\cdot\frac{2\pi}{3}=27\pi\approx84,8
+= \(27\pi\approx84,8\) cm².
+c)
+# Båglängden är \(b=rv\) när vinkeln är i radianer
+$ v=\frac br=\frac{10}{4}=2,5
+## 1.167
+? Vilka formler gäller för båglängden och sektorns area när vinkeln är i radianer?
+a)
+# Båglängden är \(b=rv\) när vinkeln är i radianer
+$ b=12\cdot\frac{5\pi}{6}=10\pi\approx31,4
+b)
+# Sektorns area är \(A=\frac{r^2v}{2}\) när vinkeln är i radianer
+$ A=\frac{12^2}{2}\cdot\frac{5\pi}{6}=60\pi\approx188
+## 1.172
+? Vilka formler gäller för båglängden och sektorns area när vinkeln är i radianer?
+a)
+# Båglängden är \(b=rv\) när vinkeln är i radianer
+$ b=9,0\cdot1,4=12,6
+b)
+# Sektorns area är \(A=\frac{r^2v}{2}\) när vinkeln är i radianer
+$ A=\frac{9,0^2\cdot1,4}{2}=56,7
+## 1.173
+? Hur många radianer är ett varv? Hur hänger vinkeln och sträckan längs cirkeln ihop?
+a)
+# Ett varv är \(2\pi\) radianer
+$ 3,5\cdot2\pi=7\pi
+b)
+# Vinkeln på en sekund: ett varv är \(2\pi\) radianer
+$ v=3,5\cdot2\pi=7\pi
+# Båglängden är \(b=rv\) när vinkeln är i radianer
+$ b=0,32\cdot7\pi\approx7,04
+= Punkten rör sig cirka 7,04 m.
+## 1.464
+? Vilken formel ger båglängden när vinkeln är i radianer?
+# Båglängden är \(b=rv\) när vinkeln är i radianer
+$ b=4\cdot1,2=4,8
+= Båglängden är 4,8 cm.
+## 1.467
+? Vinkeln är densamma i båda cirklarna. Vad beror båglängden då på?
+# Båglängden är \(b=rv\) när vinkeln är i radianer
+$ b_1=6v\qquad b_2=9v
+# Jämför bågarna
+$ \frac{b_2}{b_1}=\frac{9v}{6v}=1,5
+= Bågen i den större cirkeln är 1,5 gånger så lång.
+## 1.468
+? Vilken formel ger sektorns area när vinkeln är i radianer? Lös ut radien.
+# Sektorns area är \(A=\frac{r^2v}{2}\) när vinkeln är i radianer
+$ 54=\frac{r^2\cdot1,2}{2}
+# Lös ut \(r\)
+$ r^2=\frac{2\cdot54}{1,2}=90
+$ r=\sqrt{90}=3\sqrt{10}
+= Radien är \(3\sqrt{10}\) cm.
+## 1.264
+? Vilken formel ger sektorns area när vinkeln är i radianer? Lös ut vinkeln.
+# Sektorns area är \(A=\frac{r^2v}{2}\) när vinkeln är i radianer
+$ 40\pi=\frac{10^2\cdot v}{2}
+# Lös ut \(v\)
+$ v=\frac{40\pi}{50}=\frac{4\pi}{5}
+## 1.470
+? Vilken formel ger sektorns area när vinkeln är i radianer?
+# Sektorns area är \(A=\frac{r^2v}{2}\) när vinkeln är i radianer
+$ A=\frac{6^2}{2}\cdot\frac\pi3=6\pi\approx18,8
+= Arean är \(6\pi\approx18,8\) cm².
+## 1.472
+? Hur stor del av ett varv vrids skivan på 0,90 s?
+# Skriv om till varv per sekund
+$ \frac{100/3}{60}=\frac59
+# Beräkna antalet varv på 0,90 s
+$ \frac59\cdot0,90=0,50
+# Ett varv är \(2\pi\) radianer
+$ 0,50\cdot2\pi=\pi
+= Skivan vrids \(\pi\) rad.
+## 1.473
+? Vilken formel ger sektorns area när vinkeln är i radianer? Lös ut radien.
+# Sektorns area är \(A=\frac{r^2v}{2}\) när vinkeln är i radianer
+$ 48=\frac{r^2\cdot1,5}{2}
+# Lös ut \(r\)
+$ r^2=\frac{2\cdot48}{1,5}=64
+$ r=8
+= Radien är 8 cm.
+## 1.287
+? Hur hänger båglängd, radie och vinkel ihop när vinkeln mäts i radianer? Hur beror arean på vinkeln?
+a)
+# Båglängden är \(b=rv\) när vinkeln är i radianer
+$ v=\frac br=\frac{10,0}{8,0}=\frac54
+= \(\frac54\) rad.
+b)
+# Bestäm vinkeln: \(b=rv\)
+$ v=\frac{10,0}{8,0}=1,25
+# Sektorns area är \(A=\frac{r^2v}{2}\) när vinkeln är i radianer
+$ A=\frac{8,0^2\cdot1,25}{2}=40
+= 40 cm².
+## 1.474
+? Hur långt rör sig punkten under ett varv?
+# Ett varv är cirkelns omkrets
+$ 2\pi\cdot2,5=5\pi
+# Farten är sträckan genom tiden
+$ v=\frac{5\pi}{12}\approx1,31
+= Punktens fart är cirka 1,31 m/s.
+## 1.306
+? Vilken formel ger båglängden när vinkeln är i radianer?
+a)
+# Båglängden är \(b=rv\) när vinkeln är i radianer
+$ b=5\cdot\frac\pi3=\frac{5\pi}{3}\approx5,24
+b)
+# Båglängden är \(b=rv\) när vinkeln är i radianer
+$ b=9\cdot\frac{7\pi}{6}=\frac{21\pi}{2}\approx33,0
+= \(b=\frac{21\pi}{2}\approx33,0\).
+c)
+# Båglängden är \(b=rv\) när vinkeln är i radianer
+$ b=2,5\cdot2=5
+d)
+# Båglängden är \(b=rv\) när vinkeln är i radianer
+$ b=8\cdot\frac{3\pi}{4}=6\pi\approx18,8
+## 1.475
+? Hur hänger farten, radien och vinkelhastigheten ihop?
+# Farten är radien gånger vinkelhastigheten: \(v=r\omega\)
+$ \omega=\frac vr=\frac{0,80}{0,20}=4,0
+= Vinkelhastigheten är 4,0 rad/s.
+## 1.307
+? Vilken formel ger sektorns area när vinkeln är i radianer? Lös ut vinkeln.
+# Sektorns area är \(A=\frac{r^2v}{2}\) när vinkeln är i radianer
+$ 30=\frac{6,0^2\cdot v}{2}
+# Lös ut \(v\)
+$ v=\frac{30}{18}=\frac53
+## 1.476
+? Hur stor vinkel vrids skivan under en period?
+# Under en period vrids skivan \(2\pi\) radianer
+$ T=\frac{2\pi}{\omega}=\frac{2\pi}{\pi/3}=6
+= Perioden är 6 s.
+## 1.319
+? Vilken formel ger båglängden när vinkeln är i radianer?
+a)
+# Båglängden är \(b=rv\) när vinkeln är i radianer
+$ b=10\cdot\frac\pi5=2\pi\approx6,28
+b)
+# Båglängden är \(b=rv\) när vinkeln är i radianer
+$ b=10\cdot\frac\pi2=5\pi\approx15,7
+c)
+# Båglängden är \(b=rv\) när vinkeln är i radianer
+$ b=10\cdot\frac{3\pi}{4}=\frac{15\pi}{2}\approx23,6
+d)
+# Båglängden är \(b=rv\) när vinkeln är i radianer
+$ b=10\cdot1,2=12
+## 1.477
+? Hur definieras en vinkel i radianer med båglängden och radien?
+# Vinkeln i radianer är båglängden delad med radien
+$ v=\frac br
+# Bågen är lika lång som radien, så \(b=r\)
+$ v=\frac rr=1
+= Medelpunktsvinkeln är 1 rad. En radian är just den vinkel där bågen är lika lång som radien.
+## 1.324
+? Vilken formel ger sektorns area när vinkeln är i radianer?
+a)
+# Sektorns area är \(A=\frac{r^2v}{2}\) när vinkeln är i radianer
+$ A=\frac{7^2}{2}\cdot\frac\pi6=\frac{49\pi}{12}\approx12,8
+b)
+# Sektorns area är \(A=\frac{r^2v}{2}\) när vinkeln är i radianer
+$ A=\frac{7^2}{2}\cdot\frac\pi2=\frac{49\pi}{4}\approx38,5
+c)
+# Sektorns area är \(A=\frac{r^2v}{2}\) när vinkeln är i radianer
+$ A=\frac{7^2}{2}\cdot\frac{2\pi}{3}=\frac{49\pi}{3}\approx51,3
+d)
+# Sektorns area är \(A=\frac{r^2v}{2}\) när vinkeln är i radianer
+$ A=\frac{7^2\cdot1,5}{2}=36,75
+## 1.478
+? Skriv upp formlerna för båglängden och arean. Vad händer när \(v\) byts mot \(2v\)?
+# Byt \(v\) mot \(2v\) i båglängden \(b=rv\)
+$ r\cdot2v=2rv=2b
+# Byt \(v\) mot \(2v\) i arean \(A=\frac{r^2v}{2}\)
+$ \frac{r^2\cdot2v}{2}=2\cdot\frac{r^2v}{2}=2A
+= Den större sektorn har dubbelt så lång båge och dubbelt så stor area. Både \(b=rv\) och \(A=\frac{r^2v}{2}\) är proportionella mot vinkeln när radien är densamma.
+## 1.325
+? Skriv upp formlerna för båglängden och arean. Vad får du om du ersätter \(rv\) med \(b\) i arean?
+a)
+# Skriv arean med båglängden: \(rv=b\)
+$ A=\frac{r^2v}{2}=\frac{r\cdot rv}{2}=\frac{br}{2}
+# Sätt in \(A=24\) och \(b=8,0\)
+$ 24=\frac{8,0\cdot r}{2}
+$ r=6,0
+= Radien är 6,0 cm.
+b)
+# Båglängden är \(b=rv\) när vinkeln är i radianer
+$ v=\frac br=\frac{8,0}{6,0}=\frac43
+= Medelpunktsvinkeln är \(\frac43\) rad.
+## 1.479
+? Vilken formel ger sektorns area när vinkeln är i radianer? Sätt den lika med \(r^2\).
+# Sektorns area är \(A=\frac{r^2v}{2}\) när vinkeln är i radianer
+$ \frac{r^2v}{2}=r^2
+# Dividera båda leden med \(r^2\)
+$ \frac v2=1
+$ v=2
+= Medelpunktsvinkeln är 2 rad.
+## 2.561
+? Hur kan du uttrycka vinkeln med radien? Skriv sedan arean som en funktion av bara radien.
+# Omkretsen ger vinkeln uttryckt i radien
+$ 2r+rv=20
+$ v=\frac{20-2r}{r}
+# Skriv arean som en funktion av radien
+$ A(r)=\frac{r^2v}{2}=\frac{r(20-2r)}{2}=10r-r^2
+# Derivera och sätt derivatan lika med 0
+$ A'(r)=10-2r=0
+$ r=5
+Eftersom \(A''(r)=-2\) är negativ är det ett maximum.
+# Beräkna vinkeln och arean
+$ v=\frac{20-10}{5}=2
+$ A(5)=50-25=25
+= Radien är 5 cm, vinkeln är 2 rad och den största arean är 25 cm².
+## 2.573
+? Vilken figur blir kvar om du tar bort triangeln från sektorn? Skriv segmentets area som en skillnad.
+# Segmentet är sektorn minus triangeln
+$ A=\frac{r^2\theta}{2}-\frac{r^2\sin\theta}{2}=50(\theta-\sin\theta)
+# Segmentets area är 10 cm²
+$ 50(\theta-\sin\theta)=10
+$ \theta-\sin\theta=0,2
+# Lös ekvationen med ett digitalt verktyg
+$ \theta\approx1,08
+= \(\theta\approx1,08\) rad.
