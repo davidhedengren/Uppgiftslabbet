@@ -3444,4 +3444,19 @@ Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten �
 
 `pythagoras` är klart: 73 uppgifter, varav 66 omskrivna.
 
-Nästa: `likformighet`.
+Nästa: `likformighet`, se nedan.
+
+## `likformighet`, första delen: 3.07–3.161
+
+Inventeringen visar att 64 av områdets 75 uppgifter behöver arbete. Den här delen omfattar 14 uppgifter (`tools/bygg-fas5-ma2-likformighet-a-2026-12-22.py`).
+
+- Proportionen eller skalan står i rubriken, till exempel ”Likformiga trianglar: \(\frac{h}{14}=\frac{1{,}8}{2{,}4}\)” och ”Areaskalan \(=(\text{längdskalan})^2\)”.
+- Skugguppgifterna 3.57, 3.86 och 3.160 har fått en figur med föremålet och personen. Personen ritas förstorad men med samma form, så att båda trianglarna syns tydligt.
+- 3.161 löses nu med likformigheten mellan de två små trianglarna, \(\frac h4=\frac9h\), i stället för höjdsatsen \(h^2=pq\), som inte ingår i kursen. Ledtråden har skrivits om.
+- 3.43 har fått egna delfacit och ledtrådar.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och `granska-svg` ger 0 ERROR och inga varningar i figurerna.
+
+Nästa: `likformighet` 3.209–3.412.

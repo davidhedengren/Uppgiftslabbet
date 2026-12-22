@@ -2297,3 +2297,19 @@ test('pythagoras (3.624–3.634, 3.2000–3.2008, 3.2148–3.2155): sambandet i 
   assert.match(id('3.2154').s, /2Rh\+h\^2/);
   assert.match(id('3.2007').s, /<svg/);
 });
+
+test('likformighet (3.07–3.161): proportionen i rubriken, skuggfigurer och 3.161 utan höjdsatsen', () => {
+  const ids = ['3.07', '3.14', '3.29', '3.35', '3.43', '3.48', '3.57', '3.73', '3.77', '3.86', '3.121', '3.130', '3.160',
+    '3.161'];
+  for (const x of ids) {
+    const q = id(x);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      assert.match(d.s, /facit-steglista/, x);
+      assert.match(d.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+      assert.doesNotMatch(d.s, /\\Rightarrow|\\q?quad|aligned|[Aa]lltså|ungefär/, x);
+    }
+  }
+  for (const x of ['3.57', '3.86', '3.160']) assert.match(id(x).s, /<svg[\s\S]*person/, x);
+  assert.doesNotMatch(id('3.161').s + id('3.161').ledtrad, /höjdsats|h\^2=pq/);
+  assert.match(id('3.161').s, /\\frac\{h\}\{4\}=\\frac\{9\}\{h\}/);
+});
