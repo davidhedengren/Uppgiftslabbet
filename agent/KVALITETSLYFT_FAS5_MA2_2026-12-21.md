@@ -2236,4 +2236,26 @@ Kraven i ma2-pq-runda2 står kvar: 2.24 och 2.65 har rubriken ”Pq-formeln” o
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `andragradsfunktioner_tillampningar` 2.267–2.453.
+Nästa: `andragradsfunktioner_tillampningar` 2.267–2.453, se nedan.
+
+## `andragradsfunktioner_tillampningar`, andra delen: 2.267–2.453
+
+Den här delen omfattar 13 uppgifter (`tools/bygg-fas5-ma2-agf-tillampningar-b-2026-12-22.py`).
+
+Vad som var fel:
+- Facit bestod av stycken utan rubriker, eller av steg med aligned och `\qquad`.
+- Det fanns ⇒, ”alltså” och ”ungefär”.
+- ”x²” stod som vanlig text.
+- 2.339 använde \(-\frac{b}{2a}\).
+
+Vad som ändrades:
+- Facit börjar nu i sammanhanget.
+- Symmetrilinjen visas med nollställena eller med kvadratkomplettering.
+- Ekvationerna löses med pq-formeln, med p och q utskrivna.
+- I 2.275 och 2.335 står den förenklade roten i facit, så att den stämmer med svarsraden.
+
+Kraven i ma2-pq-runda2 står kvar för 2.267, 2.338 och 2.452. Uppgiftstexterna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `andragradsfunktioner_tillampningar` 2.517–2.1096.
