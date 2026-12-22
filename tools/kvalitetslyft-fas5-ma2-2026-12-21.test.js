@@ -2571,3 +2571,16 @@ test('avstånds- och mittpunktsformeln (3.492–3.2040): formeln i rubriken och 
   assert.ok(alt.every(a => !/√40|√32|Ingen kombination/.test(a.kommentar || '')));
   for (const x of ['3.681', '3.682']) assert.ok(id(x).s.includes('<strong>Svar:</strong> ' + id(x).alternativ.find(a => a.ratt).txt), x);
 });
+
+test('avstånds- och mittpunktsformeln (3.2176–3.2241): en räkning per rad och inga allmänna rubriker', () => {
+  const ids = ['3.2176', '3.2177', '3.2210', '3.2215', '3.2219', '3.2221', '3.2222', '3.2223', '3.2224', '3.2229', '3.2230',
+    '3.2231', '3.2232', '3.2233', '3.2234', '3.2235', '3.2236', '3.2237', '3.2238', '3.2239', '3.2240', '3.2241'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.doesNotMatch(q.s, /\\q?quad|aligned|\\Rightarrow|<p class="facit-rubrik">(Kontroll|Utveckla|Två punkter|Kvadrera och lös)<\/p>/, x);
+    assert.doesNotMatch(q.s + q.ledtrad, /Bara y = |\(0, p\)|PA² = |MB = √/, x);
+  }
+  assert.equal((id('3.2176').s.match(/<svg/g) || []).length, 1);
+  assert.equal((id('3.2177').s.match(/<svg/g) || []).length, 1);
+});

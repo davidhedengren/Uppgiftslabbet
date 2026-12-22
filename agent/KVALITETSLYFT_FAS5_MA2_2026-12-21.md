@@ -3700,4 +3700,18 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `avstandsformeln_mittpunktsformeln` 3.2176–3.2241.
+Nästa: `avstandsformeln_mittpunktsformeln` 3.2176–3.2241, se nedan.
+
+## `avstandsformeln_mittpunktsformeln`, sista delen: 3.2176–3.2241
+
+22 uppgifter (`tools/bygg-fas5-ma2-avstand-c-2026-12-22.py`). Därmed är området klart: alla 65 uppgifter som behövde arbete är omskrivna.
+
+- Facit hade redan formeln i rubriken men flera räkningar på samma rad, med aligned, \qquad, \quad och ⇒. `dela_matte` delar varje sådant block i rader, och en rad som börjar med ”=” får vänsterledet från raden ovanför. Varje uppgift är kontrollerad för sig i mobilvyn.
+- Sex rader blev för breda när de delades upp: \(PA^2=PB^2\) med båda leden utskrivna. Nu står \(PA^2\) och \(PB^2\) på var sin rad, i 3.2176, 3.2177, 3.2234, 3.2238, 3.2239 och 3.2241.
+- Allmänna rubriker (”Kontroll”, ”Utveckla”, ”Två punkter”) har fått uppgiftens innehåll. Text och ledtrådar med koordinater utan matematikläge är rättade.
+
+Svaren och figurerna i facit är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `koordinatgeometri_problemlosning`.
