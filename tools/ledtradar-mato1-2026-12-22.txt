@@ -1,0 +1,2 @@
+## 2.254
+?b Vilket värde har \(e^x\) när \(x=0\)?

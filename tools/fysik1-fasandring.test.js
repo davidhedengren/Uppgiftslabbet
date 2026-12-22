@@ -1,4 +1,5 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
+const {svarsrader,avvikelse}=require('./svarstal.js');
 const c={window:{}};vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../uppgifter.js'),'utf8'),c);
 const q=id=>c.window.BANK.find(q=>q.id===id);
 const cases=[
@@ -113,12 +114,11 @@ function rounding(t,x){
  if(d===null){m=t.match(/(\d+|två|tre|fyra) värdesiffror/);if(!m)return null;const sf=words[m[1]]??Number(m[1]);d=sf-1-Math.floor(Math.log10(Math.abs(x)));}
  const scale=10**(-d);return Math.sign(x)*Math.floor(Math.abs(x)/scale+0.5+1e-10)*scale;
 }
+// 2026-12-21: värdet ska vara rätt avrundat till de siffror som visas (tools/svarstal.js). Antalet siffror styrs inte längre.
 test('Fasändring: skrivna slutsvar har den avrundning som frågan ber om',()=>{
  const failures=[];let fields=0;
- for(const[id,f]of cases){const t=q(id),raw=f(),xs=Array.isArray(raw)?raw:[raw];
- xs.forEach((v,i)=>{const part=t.spelDelar?t.spelDelar[i]:t,shown=written(part),want=rounding(part.fraga||part.t,v);
- const tol=Array.isArray(t.tolerans)?t.tolerans[i]:t.tolerans;
- if(want===null ? Math.abs(shown-v)>tol+1e-12 : Math.abs(shown-want)>1e-10*Math.max(Math.abs(want),1e-12))failures.push({id,part:i,shown,want});fields++;});}
+ for(const[id,f]of cases){const t=q(id),xs=[].concat(f());
+  xs.forEach((v,i)=>{fields++;const part=t.spelDelar?t.spelDelar[i]:t,fel=avvikelse(svarsrader(part.s).at(-1)||'',v,[].concat(t.svarEnhet)[i]);if(fel)failures.push(id+' '+i+': '+fel);});}
  assert.equal(fields,131);assert.deepEqual(failures,[]);
 });
 
@@ -145,13 +145,13 @@ test('7.118: stora mängder kall is kan frysa allt vatten och ge temperatur unde
  const m=20,mw=.5,available=mw*(4.18*30+334),threshold=available/(2.1*10);
  assert.ok(threshold>10.93&&threshold<10.94);
  const T=(available-m*2.1*10)/(2.1*(m+mw));assert.ok(T<0&&T>-10);
- assert.match(q('7.118').s,/sluttemperaturen kan bli lägre än 0 °C/);
+ assert.match(q('7.118').s,/temperaturen blir lägre än 0 °C/);
 });
 test('Fasändring: lärarbladets deluppgifter och energienheter är tydliga',()=>{
  const t=q('7.45').t;assert.match(t,/<strong>a\)<\/strong>[^<]*svalnar från 5,0 °C till 0 °C/);
  assert.match(t,/<strong>b\)<\/strong>[^<]*fryser vid 0 °C/);
  assert.match(t,/<strong>c\)<\/strong>[^<]*svalnar från 0 °C till −3,0 °C/);
  assert.match(q('7.223').t,/vatten vid 35 °C behövs för att precis smälta/);
- assert.match(q('7.212').s,/752400\\,\\mathrm\{J\}/);
- assert.doesNotMatch(q('7.212').s,/752400\\,\\mathrm\{kJ\}/);
+ assert.match(q('7.212').s,/752\\,400\\ \\mathrm\{J\}/);
+ assert.doesNotMatch(q('7.212').s,/752\\,400\\ \\mathrm\{kJ\}/);
 });

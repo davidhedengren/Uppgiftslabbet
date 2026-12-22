@@ -12,7 +12,7 @@ test('Ma4 tangenskurvan: svar stämmer med tan',()=>{
  const v=Math.atan(2)*180/Math.PI;
  assert.deepEqual(Array.from(q(m2,'2.608').rättSvar),[Math.round(v*10)/10,Math.round((v+180)*10)/10]);
  assert.equal(q(m2,'2.609').rättSvar,120);
- assert.equal(q(m2,'2.611').rättSvar,Math.round(v*10)/10);
+ assert.equal(q(m2,'2.611').rättSvar,Math.round(Math.atan(12/5)*1800/Math.PI)/10); // 12 m sedan 2026-12-22
  assert.deepEqual(Array.from(q(m2,'2.612').rättSvar),[2,Math.round(2/tan(30)*100)/100]);
  assert.equal(ratt(m2,'2.610').length,3);
  for(let i=605;i<=612;i++){const t=q(m2,'2.'+i);assert.equal(t.omr,'tan_kurvan');assert.ok(t.t.includes('<svg'),'2.'+i);assert.deepEqual(Array.from(t.kurs),['2c']);}

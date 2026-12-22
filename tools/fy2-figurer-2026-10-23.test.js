@@ -44,5 +44,5 @@ test('Vinkelben, båge och text hör till samma vinkel och komponenterna ger rä
  }
 });
 test('Alla ändrade kort har genomtänkta verktyg och sammanhängande facit',()=>{
- for(const id of ids){const q=get(id);assert.equal(q.miniräknare,true,id);assert.equal(q.geogebra,false,id);assert.equal(q.traningsniva,1,id);assert.equal(q.självrättning,true,id);assert.doesNotMatch(q.s,/facit-steglista|<ol/,id);assert.match(q.s,/facit-svar/,id);}
+ for(const id of ids){const q=get(id);assert.equal(q.miniräknare,true,id);assert.equal(q.geogebra,false,id);assert.equal(q.traningsniva,1,id);assert.equal(q.självrättning,true,id);assert.match(q.s,/facit-v2/,id);assert.match(q.s,/facit-svar/,id);}
 });

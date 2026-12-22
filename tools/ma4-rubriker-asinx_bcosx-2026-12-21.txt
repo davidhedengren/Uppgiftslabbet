@@ -1,0 +1,13 @@
+## 1.15
+? Vilken amplitud har uttrycket \(a\sin x-\cos x\)? Jämför den med högerledet.
+# Skriv vänsterledet som en enda sinusfunktion
+$ a\sin x-\cos x=A\sin(x+v)
+# Amplituden: \(A=\sqrt{a^2+b^2}\) med \(b=-1\)
+$ A=\sqrt{a^2+1}
+# Jämför amplituden med högerledet 2
+$ \sqrt{a^2+1}=2
+$ a^2=3
+$ a=\pm\sqrt3
+# Räkna lösningar under ett varv
+<table><tbody><tr><th>Värde på \(a\)</th><th>Amplitud</th><th>Lösningar</th></tr><tr><td>\(|a|\lt\sqrt3\)</td><td>mindre än 2</td><td>0</td></tr><tr><td>\(|a|=\sqrt3\)</td><td>2</td><td>1</td></tr><tr><td>\(|a|\gt\sqrt3\)</td><td>större än 2</td><td>2</td></tr></tbody></table>
+När amplituden är 2 når kurvan höjden 2 bara i sin maximipunkt.

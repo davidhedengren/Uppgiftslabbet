@@ -1,0 +1,190 @@
+## 4.1
+? Vilken fart har alla elektromagnetiska vågor i vakuum? Hur hör den ihop med frekvensen och våglängden?
+# Vågsambandet: \(c=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{3,00\cdot10^8}{100\cdot10^6}=3,00~m
+= Våglängden är 3,00 m. Frekvensområdet används för FM-radio.
+## 4.22
+? Hur stor del av en våglängd är det mellan två bukar i en stående våg?
+# Avståndet mellan två bukar är en halv våglängd: \(\dfrac{\lambda}{2}\)
+$ \lambda=2\cdot6,1=12,2~cm
+# Vågsambandet: \(c=f\lambda\)
+$ c=2,45\cdot10^9\cdot0,122\approx2,99\cdot10^8~m/s
+= Våglängden är 12,2 cm. Mätningen ger ljusfarten 2,99·10⁸ m/s.
+## 4.53
+? Hur hör ljusets fart, frekvens och våglängd ihop?
+# Vågsambandet: \(c=f\lambda\), lös ut \(f\)
+$ f=\frac{3,00\cdot10^8}{550\cdot10^{-9}}\approx5,45\cdot10^{14}~Hz
+= Ljusets frekvens är 545 THz.
+## 4.61
+? Vilken fart har alla elektromagnetiska vågor i vakuum? Hur hör den ihop med frekvensen och våglängden?
+# Vågsambandet: \(c=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{3,00\cdot10^8}{150\cdot10^6}=2,0~m
+= Våglängden är 2,0 m.
+## 4.62
+? Vilken fart har alla elektromagnetiska vågor i vakuum? Hur hör den ihop med frekvensen och våglängden?
+# Vågsambandet: \(c=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{3,00\cdot10^8}{2400\cdot10^6}=0,125~m
+= Våglängden är 0,125 m.
+## 4.63
+? Hur hör signalens fart, frekvens och våglängd ihop?
+# Vågsambandet: \(c=f\lambda\), lös ut \(f\)
+$ f=\frac{3,00\cdot10^8}{850\cdot10^{-9}}\approx3,53\cdot10^{14}~Hz
+= Frekvensen är 3,53·10¹⁴ Hz.
+## 4.314
+? Vilken fart har alla elektromagnetiska vågor i vakuum? Hur hör den ihop med frekvensen och våglängden?
+# Vågsambandet: \(c=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{3,00\cdot10^8}{3,0\cdot10^9}=0,10~m
+= Våglängden är 0,10 m.
+## 4.315
+? Vilken fart har alla elektromagnetiska vågor i vakuum? Hur hör den ihop med frekvensen och våglängden?
+# Vågsambandet: \(c=f\lambda\), lös ut \(f\)
+$ f=\frac{3,00\cdot10^8}{600\cdot10^{-9}}=5,00\cdot10^{14}~Hz
+= Frekvensen är 5,00·10¹⁴ Hz.
+## 4.316
+? Vilken sorts strålning har längst våglängd? Hur hör våglängd och frekvens ihop?
+# Vågsambandet: \(c=f\lambda\)
+Alla elektromagnetiska vågor har samma fart i vakuum. Lång våglängd betyder därför låg frekvens.
+# Från lång till kort våglängd
+Radiovågor har längst våglängd. Sedan följer mikrovågor, infrarött, synligt ljus och ultraviolett.
+= Från lägst till högst frekvens: radio – mikrovåg – infrarött – synligt – ultraviolett.
+## 4.334
+? Vilken fart har alla elektromagnetiska vågor i vakuum? Hur hör den ihop med frekvensen och våglängden?
+# Vågsambandet: \(c=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{3,00\cdot10^8}{4,00\cdot10^7}=7,50~m
+= Våglängden är 7,50 m.
+## 4.335
+? Vilken fart har alla elektromagnetiska vågor i vakuum? Hur hör den ihop med frekvensen och våglängden?
+# Vågsambandet: \(c=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{3,00\cdot10^8}{2,45\cdot10^9}\approx0,122~m
+= Våglängden är 0,122 m.
+## 4.336
+? Vilken fart har alla elektromagnetiska vågor i vakuum? Hur hör den ihop med frekvensen och våglängden?
+# Vågsambandet: \(c=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{3,00\cdot10^8}{5,00\cdot10^{14}}=6,00\cdot10^{-7}~m
+= Våglängden är 6,00·10⁻⁷ m.
+## 4.337
+? Vilken fart har alla elektromagnetiska vågor i vakuum? Hur hör den ihop med frekvensen och våglängden?
+# Vågsambandet: \(c=f\lambda\), lös ut \(f\)
+$ f=\frac{3,00\cdot10^8}{10\cdot10^{-9}}=3,0\cdot10^{16}~Hz
+= Frekvensen är 3,0·10¹⁶ Hz.
+## 4.338
+? Vilken fart har alla elektromagnetiska vågor i vakuum? Hur hör den ihop med frekvensen och våglängden?
+# Vågsambandet: \(c=f\lambda\), lös ut \(f\)
+$ f=\frac{3,00\cdot10^8}{0,15\cdot10^{-9}}=2,0\cdot10^{18}~Hz
+= Frekvensen är 2,0·10¹⁸ Hz.
+## GY25-FY2-TEK-01
+? Vilken sorts strålning har störst energi per foton? Hur mycket av den fångas upp i mjukvävnad och i ben?
+# Radiovågor har låg frekvens och liten fotonenergi
+De fångas knappt upp av luft och når därför långt. De kan inte jonisera atomer. Information skickas genom att vågens styrka eller frekvens varieras.
+# Röntgenstrålning har hög frekvens och stor fotonenergi
+Den går igenom mjukvävnad men fångas till stor del upp i ben. Skillnaden syns på bilden. Strålningen kan jonisera atomer, så dosen måste hållas låg.
+= Radiovågor når långt utan att skada och passar för kommunikation. Röntgenstrålning går igenom mjukvävnad men fångas upp i ben och passar för bilder av skelettet.
+## 4.354
+? Hur stor del av en våglängd är det mellan två bukar i en stående våg?
+# Avståndet mellan två bukar är en halv våglängd: \(\dfrac{\lambda}{2}\)
+$ \lambda=2\cdot6,0=12,0~cm
+# Vågsambandet: \(c=f\lambda\)
+$ c=2,45\cdot10^9\cdot0,120=2,94\cdot10^8~m/s
+= Mätningen ger ljusets hastighet 2,94·10⁸ m/s.
+## 4.447
+? Hur hör perioden ihop med frekvensen? Hur hör våglängden ihop med den?
+?a Hur hör perioden ihop med frekvensen?
+?b Vilken fart har radiovågor? Hur hör den ihop med frekvensen och våglängden?
+a)
+# Perioden: \(T=\dfrac{1}{f}\)
+$ T=\frac{1}{105,1\cdot10^6}\approx9,51\cdot10^{-9}~s
+= Radiovågornas period är 9,51·10⁻⁹ s.
+b)
+# Vågsambandet: \(c=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{3,00\cdot10^8}{105,1\cdot10^6}\approx2,85~m
+= Radiovågornas våglängd är 2,85 m.
+## 4.448
+? Vad kallas avståndet mellan två vågberg? Vilken fart har radiovågor?
+?a Vad kallas avståndet mellan två vågberg? Vilken fart har radiovågor?
+?b Vad kallas avståndet mellan två vågberg? Vilken fart har radiovågor?
+a)
+# Avståndet är våglängden: \(c=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{3,00\cdot10^8}{1230\cdot10^3}\approx244~m
+= Avståndet mellan två vågberg är 244 m.
+b)
+# Avståndet är våglängden: \(c=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{3,00\cdot10^8}{91,9\cdot10^6}\approx3,26~m
+= Avståndet mellan två vågberg är 3,26 m.
+## 4.498
+? Vilken area fördelas laserns effekt på?
+?a Hur stor är strålens radie i meter? Vilken area fördelas effekten på?
+?b Hur stor är strålens radie i meter vid månen? Vilken area fördelas effekten på?
+a)
+# Intensitet: \(I=\dfrac{P}{A}\) med cirkelns area \(A=\pi r^2\)
+Radien är 2,0 mm.
+$ I=\frac{10}{\pi\cdot(2,0\cdot10^{-3})^2}\approx8,0\cdot10^5~W/m^2
+= Intensiteten är 8,0·10⁵ W/m².
+b)
+# Intensitet: \(I=\dfrac{P}{A}\) med cirkelns area \(A=\pi r^2\)
+Radien är 42,5 km.
+$ I=\frac{10}{\pi\cdot(42,5\cdot10^3)^2}\approx1,8\cdot10^{-9}~W/m^2
+= Intensiteten är 1,8·10⁻⁹ W/m².
+## 4.499
+? Hur stor effekt träffar en kvadratmeter segel? Hur stor acceleration ger kraften?
+?a Hur stor effekt träffar en kvadratmeter segel?
+?b Hur stor kraft verkar på varje kvadratmeter? Vilken acceleration ger den?
+# Kraften vid reflektion: \(F=\dfrac{2P}{c}\)
+Effekten är 1,30 kW på en kvadratmeter.
+$ F=\frac{2\cdot1,30\cdot10^3}{3,00\cdot10^8}\approx8,67\cdot10^{-6}~N
+a)
+= Kraften är 8,67·10⁻⁶ N.
+b)
+# Kraftekvationen: \(F_{\text{res}}=ma\), lös ut \(a\)
+$ a=\frac{8,67\cdot10^{-6}}{0,100}=8,67\cdot10^{-5}~m/s^2
+# Farten vid konstant acceleration: \(v=at\)
+Tiden är 24 h, alltså \(24\cdot3600=86\,400\) s.
+$ v=8,67\cdot10^{-5}\cdot86400\approx7,49~m/s
+= Skeppets fart är 7,49 m/s.
+## 4.534
+? Hur långt hinner pulsen på 2,0 ms? Hur stor del av den sträckan är avståndet till planet?
+# Pulsens sträcka fram och tillbaka: \(s=ct\)
+$ s=3,00\cdot10^8\cdot2,0\cdot10^{-3}=6,0\cdot10^5~m
+# Avståndet är halva sträckan
+$ \frac{6,0\cdot10^5}{2}=3,0\cdot10^5~m
+= Flygplanet är 300 km bort.
+## 4.535
+? Mobiltelefoner sänder på några gigahertz. Var i spektrumet ligger den frekvensen?
+# Mobiltelefoner sänder på cirka 0,7–3,5 GHz
+Sådana vågor är några centimeter till några decimeter långa. Det är mikrovågor.
+= Mobiltelefoner använder mikrovågor.
+## 4.536
+? Vilken fart har radiosignalen?
+# Tiden för sträckan: \(s=ct\), lös ut \(t\)
+$ t=\frac{20200\cdot10^3}{3,00\cdot10^8}\approx0,067~s
+= Signalen tar 67 ms.
+## 4.537
+? Hur hör en fotons energi ihop med våglängden? Hur räknar man om från joule till elektronvolt?
+# Fotonens energi: \(E=\dfrac{hc}{\lambda}\)
+$ E=\frac{6,63\cdot10^{-34}\cdot3,00\cdot10^8}{0,10\cdot10^{-9}}\approx1,99\cdot10^{-15}~J
+# Räkna om till elektronvolt: \(1~\text{eV}=1,602\cdot10^{-19}~\text{J}\)
+$ E=\frac{1,99\cdot10^{-15}}{1,602\cdot10^{-19}}\approx1,24\cdot10^4~eV
+= En foton har energin 12 keV.
+## 4.538
+? Vad säger brytningsindexet om ljusets fart i glaset?
+# Brytningsindex: \(n=\dfrac{c}{v}\), lös ut \(v\)
+$ v=\frac{3,00\cdot10^8}{1,50}=2,0\cdot10^8~m/s
+= Ljusets fart i glaset är 2,0·10⁸ m/s.
+## 4.539
+? Vilken av storheterna fart, frekvens och våglängd ändras inte när ljuset går in i glaset?
+# Våglängden i glaset: \(\lambda_{\text{glas}}=\dfrac{\lambda}{n}\)
+Frekvensen är oförändrad. Farten blir 1,50 gånger mindre, och då blir även våglängden 1,50 gånger mindre.
+$ \lambda_{\text{glas}}=\frac{600}{1,50}=400~nm
+= Våglängden i glaset är 400 nm.
+## 4.540
+? Hur många gånger större är avståndet? Hur beror intensiteten på avståndet?
+# Intensiteten är omvänt proportionell mot kvadraten på avståndet: \(I=\dfrac{P}{4\pi r^2}\)
+Avståndet är tre gånger så stort.
+$ \left(\frac{6,0}{2,0}\right)^2=9
+= Intensiteten är 9 gånger mindre.
+## 4.541
+? Hur lång är signalens våglängd? Hur stor del av den ska antennen vara?
+# Vågsambandet: \(c=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{3,00\cdot10^8}{900\cdot10^6}\approx0,333~m
+# Antennen är en fjärdedel av våglängden: \(\dfrac{\lambda}{4}\)
+$ \frac{0,333}{4}\approx0,083~m
+= Antennen ska vara 8,3 cm lång.

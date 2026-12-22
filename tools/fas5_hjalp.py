@@ -237,8 +237,16 @@ def kor(fil, omr, ANDRINGAR, skriv):
         if kompakt:
             src = src[:a] + json.dumps(q, ensure_ascii=False, separators=(',', ':')) + src[b:]
         else:
-            indrag = src[src.rindex('\n', 0, a) + 1:a]
-            src = src[:a] + json.dumps(q, ensure_ascii=False, indent=2).replace('\n', '\n' + indrag) + src[b:]
+            rad = src[src.rfind('\n', 0, a) + 1:a]
+            indrag = rad[:len(rad) - len(rad.lstrip())]
+            if '\n' in src[a:b]:
+                # Flerradigt objekt, även när det börjar efter '},' på föregående objekts sista rad (som 1.33 i Ma2).
+                src = src[:a] + json.dumps(q, ensure_ascii=False, indent=2).replace('\n', '\n' + indrag) + src[b:]
+            elif rad.strip():
+                # Objektet står mitt på en rad med andra objekt (som 1.172 i Ma2): skriv det på en rad i samma stil.
+                src = src[:a] + json.dumps(q, ensure_ascii=False) + src[b:]
+            else:
+                src = src[:a] + json.dumps(q, ensure_ascii=False, indent=2).replace('\n', '\n' + indrag) + src[b:]
         antal += 1
     ut = json.loads(src[src.index('['):src.rindex(']') + 1])
     assert [q['id'] for q in ut] == [q['id'] for q in bank]

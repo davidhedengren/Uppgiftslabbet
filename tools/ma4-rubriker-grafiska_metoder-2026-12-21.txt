@@ -1,0 +1,223 @@
+## 3.04
+? Ligger grafen över \(x\)-axeln i hela intervallet? Du kan kontrollera a) och b) med areaformler.
+a)
+# Arean är integralen när grafen ligger över \(x\)-axeln
+$ A=\int_0^3(x+2)\,dx
+# Bestäm en primitiv funktion och sätt in gränserna
+$ A=\left[\frac{x^2}{2}+2x\right]_0^3=\frac92+6=\frac{21}{2}
+b)
+# Arean är integralen när grafen ligger över \(x\)-axeln
+$ A=\int_0^4(4-x)\,dx
+# Bestäm en primitiv funktion och sätt in gränserna
+$ A=\left[4x-\frac{x^2}{2}\right]_0^4=16-8=8
+c)
+# Arean är integralen när grafen ligger över \(x\)-axeln
+$ A=\int_0^2x^2\,dx
+# Bestäm en primitiv funktion och sätt in gränserna
+$ A=\left[\frac{x^3}{3}\right]_0^2=\frac83
+## 3.11
+? Undersök var grafen ligger över respektive under \(x\)-axeln. Hur påverkar det integralens värde?
+a)
+# Bestäm en primitiv funktion och sätt in gränserna
+$ \int_0^2(x+1)\,dx=\left[\frac{x^2}{2}+x\right]_0^2=2+2=4
+# Undersök funktionens tecken
+\(x+1\) är positivt i hela intervallet, så integralen är lika med arean.
+b)
+# Bestäm en primitiv funktion och sätt in gränserna
+$ \int_{-1}^1x\,dx=\left[\frac{x^2}{2}\right]_{-1}^1=\frac12-\frac12=0
+# Undersök funktionens tecken
+Grafen ligger under \(x\)-axeln för \(x\lt0\) och över den för \(x\gt0\). Varje triangel har arean \(\frac12\).
+$ A=\frac12+\frac12=1
+c)
+# Bestäm en primitiv funktion och sätt in gränserna
+$ \int_0^\pi\sin x\,dx=\left[-\cos x\right]_0^\pi=1+1=2
+# Undersök funktionens tecken
+\(\sin x\) är inte negativ någonstans i intervallet, så integralen är lika med arean.
+d)
+# Bestäm en primitiv funktion och sätt in gränserna
+$ \int_0^{2\pi}\sin x\,dx=\left[-\cos x\right]_0^{2\pi}=-1+1=0
+# Undersök funktionens tecken
+\(\sin x\) är positiv mellan 0 och \(\pi\) och negativ mellan \(\pi\) och \(2\pi\). Varje område har arean 2.
+$ A=2+2=4
+## 3.460
+? Var skär linjen \(x\)-axeln? Kontrollera sedan med formeln för en triangels area.
+# Bestäm var grafen skär \(x\)-axeln
+$ 4-2x=0
+$ x=2
+# Arean är integralen när grafen ligger över \(x\)-axeln
+$ A=\int_0^2(4-2x)\,dx
+# Bestäm en primitiv funktion och sätt in gränserna
+$ A=\left[4x-x^2\right]_0^2=8-4=4
+# Kontrollera med triangelns area
+$ A=\frac{2\cdot4}{2}=4
+## 3.18
+? Var skär graferna varandra? Vilken graf ligger överst mellan skärningspunkterna?
+# Bestäm var graferna skär varandra
+$ x^2=2x
+$ x(x-2)=0
+$ x_1=0\qquad x_2=2
+# Integrera den övre funktionen minus den undre
+$ A=\int_0^2(2x-x^2)\,dx
+# Bestäm en primitiv funktion och sätt in gränserna
+$ A=\left[x^2-\frac{x^3}{3}\right]_0^2=4-\frac83=\frac43
+= \(\frac43\) areaenheter.
+## 3.25
+? Dela upp området i trianglar. Vilket bidrag ger en triangel under \(x\)-axeln?
+# Triangeln över \(x\)-axeln, från \(-1\) till 2
+$ A_1=\frac{3\cdot2}{2}=3
+# Triangeln under \(x\)-axeln, från 2 till 3
+$ A_2=\frac{1\cdot2}{2}=1
+# Områden under \(x\)-axeln ger ett negativt bidrag
+$ \int_{-1}^3f(x)\,dx=A_1-A_2=3-1=2
+= \(\int_{-1}^{3}f(x)\,dx=2\).
+## 3.461
+? Kvadrera båda leden i \(y=\sqrt{9-x^2}\). Vilken kurva är det?
+# Känn igen cirkeln \(x^2+y^2=r^2\)
+$ y^2=9-x^2
+$ x^2+y^2=9
+Grafen är en del av cirkeln med radien 3. För \(0\le x\le3\) och \(y\ge0\) är det en fjärdedel av cirkeln.
+# Arean är en fjärdedel av cirkelns area \(\pi r^2\)
+$ A=\frac{\pi\cdot3^2}{4}=\frac{9\pi}{4}
+## 3.57
+? Var byter funktionen tecken? Området under \(x\)-axeln ska också räknas som en positiv area.
+# Dela vid \(x=\pi\), där grafen skär \(x\)-axeln
+Kurvan är symmetrisk, så de två områdena är lika stora.
+$ A=2\int_0^\pi\sin x\,dx
+# Bestäm en primitiv funktion och sätt in gränserna
+$ A=2\left[-\cos x\right]_0^\pi=2(1+1)=4
+= Den totala arean är 4 areaenheter.
+## 3.63
+? V-grafen består av två räta linjer. Var ska du dela intervallet?
+a)
+# Sätt funktionsuttrycken lika: \(|x-1|=1\)
+$ x-1=1\quad\text{eller}\quad x-1=-1
+$ x=2\quad\text{eller}\quad x=0
+b)
+# Dela vid spetsen \(x=1\), där uttrycket för \(|x-1|\) byts
+Till vänster är \(|x-1|=1-x\) och till höger är \(|x-1|=x-1\).
+# Integrera den övre funktionen minus den undre
+$ A=\int_0^1\left(1-(1-x)\right)dx+\int_1^2\left(1-(x-1)\right)dx
+$ A=\int_0^1x\,dx+\int_1^2(2-x)\,dx
+c)
+# Beräkna \(A=\int_0^1x\,dx+\int_1^2(2-x)\,dx\)
+$ A=\left[\frac{x^2}{2}\right]_0^1+\left[2x-\frac{x^2}{2}\right]_1^2
+$ A=\frac12+\left(2-\frac32\right)=1
+# Kontrollera med triangelns area
+$ A=\frac{2\cdot1}{2}=1
+= Arean är 1 areaenhet.
+## 3.462
+? Dela vid spetsen \(x=2\). Vilka figurer bildas mellan profilen och \(x\)-axeln?
+# Dela vid spetsen \(x=2\)
+Profilen och \(x\)-axeln bildar två lika stora rätvinkliga trianglar med basen 2 m och höjden 2 m.
+# Triangelns area: \(A=\frac{bh}{2}\)
+$ A=2\cdot\frac{2\cdot2}{2}=4
+[G 3.462]
+## 3.177
+? Uttryck arean med \(a\) och sätt den lika med den givna arean.
+# Integrera den övre funktionen minus den undre
+$ \int_{-1}^1(a-x^2)\,dx=\frac{10}{3}
+# Bestäm en primitiv funktion och sätt in gränserna
+$ \left[ax-\frac{x^3}{3}\right]_{-1}^1=2a-\frac23
+# Lös ekvationen
+$ 2a-\frac23=\frac{10}{3}
+$ 2a=4
+$ a=2
+## 3.463
+? Rita punkterna och dela området vid \(x=2\). Vilka geometriska figurer får du?
+# Från 0 till 2 är området en parallelltrapets: \(A=\frac{(a+b)h}{2}\)
+$ A_1=\frac{(1+3)\cdot2}{2}=4
+# Från 2 till 5 är området en rektangel
+$ A_2=3\cdot3=9
+# Addera areorna
+$ A=4+9=13
+[G 3.463]
+## 3.193
+? Var skär graferna varandra? Vilken graf ligger överst mellan skärningspunkterna?
+# Bestäm var graferna skär varandra
+$ x^2=2x+8
+$ x^2-2x-8=0
+$ x=1\pm\sqrt{1+8}=1\pm3
+$ x_1=-2\qquad x_2=4
+# Integrera den övre funktionen minus den undre
+$ A=\int_{-2}^4(2x+8-x^2)\,dx
+# Bestäm en primitiv funktion och sätt in gränserna
+$ A=\left[x^2+8x-\frac{x^3}{3}\right]_{-2}^4
+$ A=\left(16+32-\frac{64}{3}\right)-\left(4-16+\frac83\right)=\frac{80}{3}+\frac{28}{3}=36
+[G 3.193]
+= Arean är 36 areaenheter.
+## 3.464
+? En udda funktion är symmetrisk kring origo. Hur stor är arean på vänster sida jämfört med höger?
+# Grafen till en udda funktion är symmetrisk kring origo
+Området för \(-2\le x\le0\) är det högra området vridet ett halvt varv kring origo. Det är alltså lika stort.
+# Områden under \(x\)-axeln räknas som positiva areor
+$ A=3+3=6
+Integralen från \(-2\) till 2 är däremot 0.
+## 3.487
+? Vilken geometrisk figur är området? Du kan också integrera.
+# Arean är integralen när grafen ligger över \(x\)-axeln
+$ A=\int_0^4x\,dx
+# Bestäm en primitiv funktion och sätt in gränserna
+$ A=\left[\frac{x^2}{2}\right]_0^4=8
+# Kontrollera med triangelns area
+$ A=\frac{4\cdot4}{2}=8
+= Arean är 8 areaenheter.
+## 3.519
+? Kvadrera båda leden i \(y=\sqrt{4-x^2}\). Vilken kurva är det?
+# Känn igen cirkeln \(x^2+y^2=r^2\)
+$ y^2=4-x^2
+$ x^2+y^2=4
+Eftersom \(y\ge0\) är grafen den övre halvan av en cirkel med radien 2.
+# Integralen är halvcirkelns area
+$ \int_{-2}^2\sqrt{4-x^2}\,dx=\frac{\pi\cdot2^2}{2}=2\pi\approx6,283
+= \(2\pi\approx6,283\).
+## 3.522
+? Beräkna funktionsvärdena i delningspunkterna. De är höjder i trapetserna.
+# Dela intervallet i fyra delar
+$ h=\frac{2-0}{4}=0,5
+# Beräkna funktionsvärdena
+$ f(0)=1\qquad f(0,5)\approx0,7788\qquad f(1)\approx0,3679
+$ f(1,5)\approx0,1054\qquad f(2)\approx0,0183
+# Varje trapets har arean \(\frac{(a+b)h}{2}\)
+Höjderna inne i intervallet hör till två trapetser var och räknas därför dubbelt.
+$ \frac{0,5}{2}(1+2\cdot0,7788+2\cdot0,3679+2\cdot0,1054+0,0183)\approx0,88063
+= Integralen är cirka 0,881.
+## 4.579
+? Dela upp området i trianglar. Vilket bidrag ger triangeln under \(x\)-axeln?
+# Beräkna trianglarnas areor
+Trianglarna från 0 till 2 och från 2 till 4 har båda basen 2 och höjden 2.
+$ A=\frac{2\cdot2}{2}=2
+# Områden under \(x\)-axeln ger ett negativt bidrag
+$ \int_0^4(x-2)\,dx=-2+2=0
+## 4.580
+? Hur hög är varje rektangel? Läs av funktionsvärdet i dess vänstra kant.
+# Bestäm rektanglarnas höjder
+$ 0^2=0\qquad0,5^2=0,25\qquad1^2=1\qquad1,5^2=2,25
+# Addera rektanglarnas areor
+$ 0,5\cdot0+0,5\cdot0,25+0,5\cdot1+0,5\cdot2,25=1,75
+# Jämför med integralens värde
+$ \int_0^2x^2\,dx=\frac83\approx2,67
+Rektanglarna ligger under grafen, så uppskattningen är för liten.
+## 4.581
+? Vad motsvarar arean under en hastighet–tid-graf? Dela upp området i en triangel och en rektangel.
+# Sträckan är arean under grafen
+$ s=\int_0^8v(t)\,dt
+# Triangeln från 0 till 4 s
+$ s_1=\frac{4\cdot10}{2}=20~m
+# Rektangeln från 4 till 8 s
+$ s_2=4\cdot10=40~m
+# Addera sträckorna
+$ s=20+40=60~m
+## 4.582
+? Vilken graf ligger överst mellan skärningspunkterna? Skriv \(\sqrt x\) som en potens.
+# Integrera den övre funktionen minus den undre
+$ A=\int_0^4\left(\sqrt x-\frac x2\right)dx
+# Bestäm en primitiv funktion och sätt in gränserna
+$ A=\left[\frac23x^{3/2}-\frac{x^2}{4}\right]_0^4=\frac23\cdot8-4=\frac43
+## 4.583
+? Vilka areaformler behöver du? Tänk på tecknet för området under \(x\)-axeln.
+# Halvcirkelns area
+$ A_1=\frac{\pi\cdot2^2}{2}=2\pi
+# Triangelns area
+$ A_2=\frac{2\cdot1}{2}=1
+# Områden under \(x\)-axeln ger ett negativt bidrag
+$ \int_0^6f(x)\,dx=2\pi-1\approx5,28

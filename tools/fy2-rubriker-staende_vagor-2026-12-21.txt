@@ -1,0 +1,685 @@
+## 2.52
+? Hur många halva våglängder ryms på strängen? Hur många bukar har grundtonen?
+# Varje buk är en halv våglängd: \(L=3\cdot\dfrac{\lambda}{2}\)
+$ \lambda=\frac{2\cdot1,20}{3}=0,80~m
+# Vågens hastighet: \(v=f\lambda\)
+$ v=45\cdot0,80=36~m/s
+# Grundtonen har en buk: \(f_n=n\cdot f_1\)
+$ f_1=\frac{45}{3}=15~Hz
+= Våglängden är 0,80 m, våghastigheten 36 m/s och grundtonens frekvens 15 Hz.
+## 2.59
+? Hur många halva våglängder ryms på strängen? Vad är lika när antalet bukar ändras?
+# Varje buk är en halv våglängd: \(L=5\cdot\dfrac{\lambda}{2}\)
+$ \lambda=\frac{2\cdot1,50}{5}=0,60~m
+# Vågens hastighet: \(v=f\lambda\)
+$ v=60\cdot0,60=36~m/s
+# Våglängden med tre bukar: \(L=3\cdot\dfrac{\lambda}{2}\)
+$ \lambda=\frac{2\cdot1,50}{3}=1,00~m
+# Våghastigheten är densamma: \(f=\dfrac{v}{\lambda}\)
+$ f=\frac{36}{1,00}=36~Hz
+= Våghastigheten är 36 m/s. Med tre bukar är frekvensen 36 Hz.
+## 2.65
+? Var på strängen är utslaget störst, och var är det hela tiden noll?
+# Bukar är där utslaget är störst
+Figuren har fyra bukar.
+# Noder är där strängen är stilla
+Det finns en nod i varje ände och en mellan varje par av bukar.
+$ 2+3=5
+= Den stående vågen har fem noder och fyra bukar.
+## 2.67
+? Vilken hastighet har vågen i strängen? Hur många halva våglängder ryms på strängen?
+# Våghastigheten i en sträng: \(v=\sqrt{\dfrac{F_s}{\mu}}\)
+Massan per meter är 4,0 g/m = 0,0040 kg/m.
+$ v=\sqrt{\frac{36}{0,0040}}\approx94,9~m/s
+# Varje buk är en halv våglängd: \(L=3\cdot\dfrac{\lambda}{2}\)
+$ \lambda=\frac{2\cdot1,20}{3}=0,80~m
+# Vågens hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f=\frac{94,9}{0,80}\approx119~Hz
+= Frekvensen är cirka 120 Hz.
+## 2.70
+? Vilken storhet är densamma när resonansformen är oförändrad? Hur beror frekvensen på spänningen?
+# Våglängden är densamma, så frekvensen är proportionell mot våghastigheten
+$ \frac{v_2}{v_1}=\frac{150}{120}=1,25
+# Våghastigheten i en sträng: \(v=\sqrt{\dfrac{F_s}{\mu}}\)
+Kraften är proportionell mot \(v^2\).
+$ F_s=64\cdot1,25^2=100~N
+= Spänningen måste vara 100 N.
+## 2.123
+? Hur många halva våglängder ryms på strängen? Var finns noderna?
+# Noderna finns i ändarna och mellan bukarna
+Fyra bukar ger tre noder mellan bukarna och två i ändarna.
+$ 3+2=5
+# Varje buk är en halv våglängd: \(L=4\cdot\dfrac{\lambda}{2}\)
+$ \lambda=\frac{2\cdot1,60}{4}=0,80~m
+# Vågens hastighet: \(v=f\lambda\)
+$ v=20\cdot0,80=16~m/s
+= Det finns fem noder, våglängden är 0,80 m och hastigheten 16 m/s.
+## 2.125
+? Vilken storhet är densamma när svängningsmoden är oförändrad? Hur många bukar har första övertonen?
+# Första övertonen har två bukar: \(L=2\cdot\dfrac{\lambda}{2}\)
+Våglängden är alltså strängens längd, 0,90 m, i båda fallen.
+# Vågens hastighet: \(v=f\lambda\)
+$ v_1=40\cdot0,90=36~m/s
+$ v_2=55\cdot0,90=49,5~m/s
+# Våghastigheten i en sträng: \(v=\sqrt{\dfrac{F_s}{\mu}}\), lös ut \(\mu\)
+$ \mu=\frac{F_s}{v^2}
+$ \mu=\frac{36}{36^2}\approx0,0278~kg/m
+# Den nya kraften: \(F_s=\mu v^2\)
+$ F_s=0,0278\cdot49,5^2\approx68~N
+= Dragkraften ska vara 68 N. Strängens linjära massdensitet är 0,028 kg/m.
+## 2.131
+? Hur många halva våglängder ryms på strängen? Hur får du frekvensen ur våglängden?
+# Varje buk är en halv våglängd: \(L=3\cdot\dfrac{\lambda}{2}\)
+Figuren har tre bukar.
+$ \lambda=\frac{2\cdot0,65}{3}\approx0,433~m
+# Vågens hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f=\frac{156}{0,433}\approx360~Hz
+= Tonens frekvens är 360 Hz.
+## 2.132
+? Hur många halva våglängder ryms mellan vibratorn och trissan?
+# Varje buk är en halv våglängd: \(L=4\cdot\dfrac{\lambda}{2}\)
+Figuren har fyra bukar.
+$ \lambda=\frac{2\cdot1,20}{4}=0,60~m
+# Vågens hastighet: \(v=f\lambda\)
+$ v=80\cdot0,60=48~m/s
+= Våghastigheten är 48 m/s.
+## 2.134
+? Hur många halva våglängder ryms på strängen? Vilket samband innehåller våghastigheten och kraften?
+# Varje buk är en halv våglängd: \(L=2\cdot\dfrac{\lambda}{2}\)
+Figuren har två bukar, så våglängden är strängens längd, 0,86 m.
+# Vågens hastighet: \(v=f\lambda\)
+$ v=110\cdot0,86=94,6~m/s
+# Våghastigheten i en sträng: \(v=\sqrt{\dfrac{F_s}{\mu}}\), lös ut \(F_s\)
+$ F_s=\mu v^2
+$ F_s=6,0\cdot10^{-3}\cdot94,6^2\approx54~N
+= Spännkraften är cirka 54 N.
+## 2.136
+? Hur många bukar har grundtonen? Hur många fler finns i figuren?
+# Antalet bukar visar tonen
+Grundtonen har en buk. Figuren har två bukar, alltså första övertonen.
+# Noderna finns i ändarna och mellan bukarna
+Det är två noder i ändarna och en i mitten.
+# Varje buk är en halv våglängd: \(L=2\cdot\dfrac{\lambda}{2}\)
+$ \lambda=\frac{2\cdot1,00}{2}=1,00~m
+= Strängen svänger i första övertonen, med tre noder och våglängden 1,00 m.
+## 2.137
+? Hur många halva våglängder ryms på strängen? Hur många bukar har grundtonen?
+# Varje buk är en halv våglängd: \(L=4\cdot\dfrac{\lambda}{2}\)
+Figuren har fyra bukar.
+$ \lambda=\frac{2\cdot1,2}{4}=0,60~m
+# Vågens hastighet: \(v=f\lambda\)
+$ v=96\cdot0,60=57,6~m/s
+# Grundtonen har en buk: \(f_n=n\cdot f_1\)
+$ f_1=\frac{96}{4}=24~Hz
+= Våglängden är 0,60 m, våghastigheten 58 m/s och grundtonens frekvens 24 Hz.
+## 2.138
+? Hur många bukar har varje mönster? Hur mycket ökar frekvensen för varje ny buk?
+# Frekvensen är en multipel av grundtonen: \(f_n=n\cdot f_1\)
+Mönster A har tre bukar och mönster B fyra. Skillnaden är en grundton.
+$ f_1=4f_1-3f_1=25~Hz
+# Mönstrens frekvenser
+$ f_\text{A}=3\cdot25=75~Hz
+$ f_\text{B}=4\cdot25=100~Hz
+= Grundtonen är 25 Hz. Mönster A har frekvensen 75 Hz och mönster B 100 Hz.
+## 2.139
+? Hur lång är en våglängd, och hur många halva ryms på strängen? Hur många bukar har nästa resonans?
+# Vågens hastighet: \(v=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{80}{250}=0,32~m
+# Varje buk är en halv våglängd: \(L=5\cdot\dfrac{\lambda}{2}\)
+Figuren har fem bukar.
+$ L=\frac{5\cdot0,32}{2}=0,80~m
+# Nästa resonans har sex bukar: \(f_n=n\cdot f_1\)
+Grundtonens frekvens är \(\dfrac{250}{5}=50\) Hz.
+$ f_6=6\cdot50=300~Hz
+= Strängen är 0,80 m lång och nästa resonans ligger på 300 Hz.
+## 2.144
+? Hur många bukar har grundtonen? Hur många har då första övertonen?
+# Första övertonen har två bukar
+Strängens ändar är noder. Mellan de två bukarna finns en nod till.
+[F]
+# Varje buk är en halv våglängd: \(L=2\cdot\dfrac{\lambda}{2}\)
+$ \lambda=L
+= Mönstret har två bukar och tre noder. Våglängden är \(\lambda=L\).
+## 2.145
+? Hur många bukar har andra övertonen? Hur många halva våglängder ryms då på strängen?
+# Andra övertonen har tre bukar
+Strängens ändar är noder. Mellan bukarna finns två noder till.
+[F]
+# Varje buk är en halv våglängd: \(L=3\cdot\dfrac{\lambda}{2}\)
+$ \lambda=\frac{2L}{3}
+$ \lambda=\frac{2\cdot0,90}{3}=0,60~m
+# Vågens hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f=\frac{120}{0,60}=200~Hz
+= Våglängden är \(\lambda=\dfrac{2L}{3}\) och frekvensen 200 Hz.
+## 2.147
+? Hur stor del av en våglängd är avståndet mellan två noder? Hur många sådana avstånd ryms på strängen?
+# Avståndet mellan två noder är en buk
+$ \frac{1,00}{0,25}=4
+Fyra bukar är tredje övertonen.
+[F]
+# Varje buk är en halv våglängd
+$ \lambda=2\cdot0,25=0,50~m
+# Vågens hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f=\frac{100}{0,50}=200~Hz
+= Det är tredje övertonen, och frekvensen är 200 Hz.
+## 2.178
+? Hur stor del av en våglängd ryms på strängen i grundtonen? Vad ändras när gitarristen trycker ned strängen?
+?a Hur stor del av en våglängd ryms på strängen i grundtonen?
+?b Vilken storhet är densamma när gitarristen trycker ned strängen? Hur lång ska den svängande delen vara?
+?c Vilket samband finns mellan våghastigheten, kraften och massan per meter?
+# Grundtonen har en buk: \(L=\dfrac{\lambda}{2}\)
+$ \lambda=2\cdot0,650=1,300~m
+# Vågens hastighet: \(v=f\lambda\)
+$ v=330\cdot1,300=429~m/s
+a)
+= Våghastigheten är 429 m/s.
+b)
+# Våghastigheten är densamma: \(\lambda=\dfrac{v}{f}\)
+$ \lambda=\frac{429}{440}=0,975~m
+# Den svängande delen är en halv våglängd
+$ \frac{0,975}{2}=0,4875~m
+# Avståndet från sadeln
+$ 0,650-0,4875=0,1625~m
+= Fingret ska sättas 16 cm från sadeln.
+c)
+# Våghastigheten i en sträng: \(v=\sqrt{\dfrac{F_s}{\mu}}\), lös ut \(F_s\)
+Massan per meter är 0,40 g/m = 0,00040 kg/m.
+$ F_s=\mu v^2=0,00040\cdot429^2\approx74~N
+= Strängen är spänd med kraften 74 N.
+## 2.189
+? Hur många bukar har den fjärde harmoniska tonen? Hur lång är då en våglängd?
+# Fjärde harmoniska tonen har fyra bukar: \(L=4\cdot\dfrac{\lambda}{2}\)
+$ \lambda=\frac{2\cdot1,2}{4}=0,60~m
+# Vågens hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f=\frac{36}{0,60}=60~Hz
+= Frekvensen är 60 Hz.
+## 2.190
+? Hur många bukar har den tredje harmoniska tonen? Hur lång är då en våglängd?
+# Tredje harmoniska tonen har tre bukar: \(L=3\cdot\dfrac{\lambda}{2}\)
+$ \lambda=\frac{2\cdot0,8}{3}\approx0,533~m
+# Vågens hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f=\frac{24}{0,533}\approx45~Hz
+= Frekvensen är 45 Hz.
+## 2.191
+? Hur många bukar har den femte harmoniska tonen? Hur lång är då en våglängd?
+# Femte harmoniska tonen har fem bukar: \(L=5\cdot\dfrac{\lambda}{2}\)
+$ \lambda=\frac{2\cdot1,5}{5}=0,60~m
+# Vågens hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f=\frac{45}{0,60}=75~Hz
+= Frekvensen är 75 Hz.
+## 2.192
+? Hur många bukar har den fjärde harmoniska tonen? Hur lång är då en våglängd?
+# Fjärde harmoniska tonen har fyra bukar: \(L=4\cdot\dfrac{\lambda}{2}\)
+$ \lambda=\frac{2\cdot1,10}{4}=0,55~m
+# Vågens hastighet: \(v=f\lambda\)
+$ v=80\cdot0,55=44~m/s
+= Våghastigheten är 44 m/s.
+## 2.388
+? Hur många halva våglängder ryms på strängen? Vad är lika när frekvensen ändras?
+?a Hur många halva våglängder ryms på strängen?
+?b Vilken våglängd har vågen? Hur hör den ihop med hastigheten?
+?c Vilken våglängd ger fem bukar? Ändras våghastigheten?
+a)
+# Varje buk är en halv våglängd: \(L=4\cdot\dfrac{\lambda}{2}\)
+$ \lambda=\frac{2\cdot1,6}{4}=0,80~m
+= Våglängden är 0,80 m.
+b)
+# Varje buk är en halv våglängd: \(L=4\cdot\dfrac{\lambda}{2}\)
+$ \lambda=\frac{2\cdot1,6}{4}=0,80~m
+# Vågens hastighet: \(v=f\lambda\)
+$ v=120\cdot0,80=96~m/s
+= Vågens hastighet är 96 m/s.
+c)
+# Frekvensen är en multipel av grundtonen: \(f_n=n\cdot f_1\)
+Fyra bukar har frekvensen 120 Hz.
+$ f_1=\frac{120}{4}=30~Hz
+# Fem bukar
+$ f_5=5\cdot30=150~Hz
+= Den nya frekvensen är 150 Hz.
+## 2.389
+? Hur många halva våglängder ryms på snöret? Vad är lika när frekvensen ändras?
+?a Hur många halva våglängder ryms på snöret?
+?b Vilken frekvens har grundtonen? Hur många gånger ryms den i 80 Hz?
+a)
+# Varje buk är en halv våglängd: \(L=3\cdot\dfrac{\lambda}{2}\)
+$ \lambda=\frac{2\cdot2,4}{3}=1,6~m
+# Vågens hastighet: \(v=f\lambda\)
+$ v=60\cdot1,6=96~m/s
+= Våghastigheten är 96 m/s.
+b)
+# Frekvensen är en multipel av grundtonen: \(f_n=n\cdot f_1\)
+Tre bukar har frekvensen 60 Hz.
+$ f_1=\frac{60}{3}=20~Hz
+# Antalet bukar vid 80 Hz
+$ n=\frac{80}{20}=4
+= Den stående vågen får 4 bukar.
+## 2.390
+? Hur många halva våglängder ryms på fjädern? Vad är lika när antalet bukar ändras?
+?a Hur många halva våglängder ryms på fjädern?
+?b Vilken frekvens har grundtonen? Hur hör den ihop med fem bukar?
+a)
+# Varje buk är en halv våglängd: \(L=3\cdot\dfrac{\lambda}{2}\)
+$ \lambda=\frac{2\cdot6,0}{3}=4,0~m
+# Vågens hastighet: \(v=f\lambda\)
+$ v=30\cdot4,0=120~m/s
+= Vågen rör sig med 120 m/s.
+b)
+# Frekvensen är en multipel av grundtonen: \(f_n=n\cdot f_1\)
+Tre bukar har frekvensen 30 Hz.
+$ f_1=\frac{30}{3}=10~Hz
+# Fem bukar
+$ f_5=5\cdot10=50~Hz
+= Det behövs frekvensen 50 Hz.
+## 2.391
+? Hur många bukar har varje ton? Hur många halva våglängder ryms då på strängen?
+?a Hur många bukar har grundtonen?
+?b Hur många bukar har den första övertonen?
+?c Hur många bukar har den andra övertonen?
+a)
+# Grundtonen har en buk: \(L=\dfrac{\lambda}{2}\)
+$ \lambda=2\cdot0,75=1,50~m
+= Grundtonens våglängd är 1,5 m.
+b)
+# Första övertonen har två bukar: \(L=2\cdot\dfrac{\lambda}{2}\)
+Två halva våglängder är en hel. Våglängden är alltså lika lång som strängen.
+= Den första övertonens våglängd är 0,75 m.
+c)
+# Andra övertonen har tre bukar: \(L=3\cdot\dfrac{\lambda}{2}\)
+$ \lambda=\frac{2\cdot0,75}{3}=0,50~m
+= Den andra övertonens våglängd är 0,50 m.
+## 2.392
+? Hur stor del av en våglängd är avståndet mellan två noder? Hur många bukar har grundsvängningen?
+?a Hur många nodavstånd ryms på snöret?
+?b Hur stor del av en våglängd är avståndet mellan två noder?
+?c Hur många bukar har grundsvängningen? Hur hör frekvensen ihop med antalet bukar?
+a)
+# Varje buk är avståndet mellan två noder
+$ L=3\cdot1,23=3,69~m
+= Snöret är 3,69 m långt.
+b)
+# Avståndet mellan två noder är en halv våglängd
+$ \lambda=2\cdot1,23=2,46~m
+# Vågens hastighet: \(v=f\lambda\)
+$ v=2,50\cdot2,46=6,15~m/s
+= Vågornas hastighet är 6,15 m/s.
+c)
+# Grundsvängningen har en buk: \(f_n=n\cdot f_1\)
+Tre bukar har frekvensen 2,50 Hz.
+$ f_1=\frac{2,50}{3}\approx0,833~Hz
+= Grundsvängningens frekvens är 0,833 Hz.
+## 2.393
+? Hur många bukar har första övertonen? Hur hör övertonernas frekvenser ihop med grundtonen?
+?a Hur många bukar har första övertonen? Hur lång är våglängden då?
+?b Vilken frekvens har grundtonen? Hur många bukar har andra övertonen?
+a)
+# Första övertonen har två bukar: \(L=2\cdot\dfrac{\lambda}{2}\)
+Våglängden är alltså strängens längd, 0,605 m.
+# Vågens hastighet: \(v=f\lambda\)
+$ v=104\cdot0,605\approx62,9~m/s
+= Våghastigheten är 62,9 m/s.
+b)
+# Frekvensen är en multipel av grundtonen: \(f_n=n\cdot f_1\)
+Första övertonen har två bukar.
+$ f_1=\frac{104}{2}=52~Hz
+# Andra övertonen har tre bukar
+$ f_3=3\cdot52=156~Hz
+= Andra övertonens frekvens är 156 Hz.
+## 2.396
+? Vilken hastighet har vågen i strängen? Hur lång är den del som svänger efteråt?
+# Grundtonen har en buk: \(L=\dfrac{\lambda}{2}\)
+$ \lambda=2\cdot0,605=1,210~m
+# Vågens hastighet: \(v=f\lambda\)
+$ v=392\cdot1,210\approx474,3~m/s
+# Den kortare strängens våglängd
+Den svängande delen är \(605-125=480\) mm.
+$ \lambda=2\cdot0,480=0,960~m
+# Den nya frekvensen: \(f=\dfrac{v}{\lambda}\)
+$ f=\frac{474,3}{0,960}\approx494~Hz
+= Den nya grundtonen är 494 Hz.
+## 2.397
+? Hur många halva våglängder ryms på tråden? Hur hör frekvensen ihop med antalet bukar?
+?a Hur många halva våglängder ryms på tråden?
+?b Vilken frekvens har grundtonen? Hur hör den ihop med fyra bukar?
+a)
+# Varje buk är en halv våglängd: \(L=3\cdot\dfrac{\lambda}{2}\)
+$ \lambda=\frac{2\cdot1,80}{3}=1,20~m
+# Vågens hastighet: \(v=f\lambda\)
+$ v=16\cdot1,20=19,2~m/s
+= Vågens hastighet är cirka 19 m/s.
+b)
+# Frekvensen är en multipel av grundtonen: \(f_n=n\cdot f_1\)
+Tre bukar har frekvensen 16 Hz.
+$ f_1=\frac{16}{3}\approx5,33~Hz
+# Fyra bukar
+$ f_4=4\cdot5,33\approx21,3~Hz
+= Det behövs frekvensen 21 Hz.
+## 2.398
+? Hur många bukar har den stående våg som har lägst frekvens? Hur lång är våglängden då?
+# Lägst frekvens har grundtonen, med en buk: \(L=\dfrac{\lambda}{2}\)
+$ \lambda=2\cdot1,80=3,60~m
+# Vågens hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f=\frac{24}{3,60}\approx6,7~Hz
+= Den lägsta frekvensen är cirka 6,7 Hz.
+## 2.399
+? Hur lång sträcka går pulsen? Hur lång är grundtonens våglängd?
+# Pulsens hastighet: \(v=\dfrac{s}{t}\)
+Från mitten till änden och tillbaka är det \(2\cdot1,0=2,0\) m.
+$ v=\frac{2,0}{0,050}=40~m/s
+# Grundtonen har en buk: \(L=\dfrac{\lambda}{2}\)
+$ \lambda=2\cdot2,0=4,0~m
+# Vågens hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f=\frac{40}{4,0}=10~Hz
+= Trådens grundton är 10 Hz.
+## 2.400
+? Hur mycket ökar frekvensen när antalet bukar ökar med ett?
+# Frekvensen är en multipel av grundtonen: \(f_n=n\cdot f_1\)
+Två resonanser som följer på varandra skiljer sig därför med grundtonens frekvens.
+$ f_1=1 040-780=260~Hz
+= Grundtonens frekvens är 260 Hz.
+## 2.401
+? Hur många gånger högre är frekvensen vid det tredje bandet? Hur ändras då längden på den svängande delen?
+# Frekvensen höjs tre gånger
+$ 1,0595^3\approx1,1893
+# Frekvensen är omvänt proportionell mot längden: \(v=f\cdot2L\)
+Våghastigheten är densamma. Dela strängens längd med 1,1893.
+$ L=\frac{64,8}{1,1893}\approx54,5~cm
+# Avståndet från sadeln
+$ 64,8-54,5=10,3~cm
+= Det tredje bandet ligger 10,3 cm från sadeln.
+## 2.402
+? Hur lång sträcka går pulsen på 0,600 s? Vilket samband innehåller hastigheten och spännkraften?
+?a Hur lång sträcka går pulsen på 0,600 s?
+?b Vilken hastighet har pulsen? Hur stor är ledningens massa per meter?
+# Pulsens hastighet: \(v=\dfrac{s}{t}\)
+Fram och tillbaka är det 8,00 m.
+$ v=\frac{8,00}{0,600}\approx13,33~m/s
+a)
+= Pulsens hastighet är 13,3 m/s.
+b)
+# Massan per meter: \(\mu=\dfrac{m}{L}\)
+$ \mu=\frac{0,200}{4,00}=0,0500~kg/m
+# Våghastigheten: \(v=\sqrt{\dfrac{F_s}{\mu}}\), lös ut \(F_s\)
+$ F_s=\mu v^2=0,0500\cdot13,33^2\approx8,89~N
+= Spännkraften är 8,89 N.
+## 2.403
+? Hur lång sträcka går vågen? Hur stor är linans massa per meter?
+# Vågens hastighet: \(v=\dfrac{s}{t}\)
+Fram och tillbaka är det 40 m.
+$ v=\frac{40}{0,800}=50~m/s
+# Massan per meter: \(\mu=\dfrac{m}{L}\)
+$ \mu=\frac{0,350}{20}=0,0175~kg/m
+# Våghastigheten: \(v=\sqrt{\dfrac{F_s}{\mu}}\), lös ut \(F_s\)
+$ F_s=\mu v^2=0,0175\cdot50^2\approx44~N
+= Spännkraften är cirka 44 N.
+## 2.404
+? Vad bestämmer hastigheten i tråden? Hur lång sträcka är det fram och tillbaka?
+?a Vad bestämmer hastigheten i tråden? Hur stor är trådens massa per meter?
+?b Vilken hastighet har pulsen? Hur lång sträcka är det fram och tillbaka?
+# Massan per meter: \(\mu=\dfrac{m}{L}\)
+$ \mu=\frac{0,150}{6,30}\approx0,02381~kg/m
+# Våghastigheten: \(v=\sqrt{\dfrac{F_s}{\mu}}\)
+$ v=\sqrt{\frac{12,0}{0,02381}}\approx22,45~m/s
+a)
+= Pulsens hastighet är 22,4 m/s.
+b)
+# Tiden fram och tillbaka: \(t=\dfrac{s}{v}\)
+$ t=\frac{2\cdot6,30}{22,45}\approx0,561~s
+= Det tar 0,561 s.
+## 2.405
+? Hur lång sträcka går pulsen på 2,96 s? Vilket samband innehåller hastigheten och spännkraften?
+?a Hur lång sträcka går pulsen på 2,96 s?
+?b Vilken hastighet har pulsen? Hur stor är linans massa per meter?
+# Pulsens hastighet: \(v=\dfrac{s}{t}\)
+Tre gånger fram och tillbaka är \(3\cdot24,0=72,0\) m.
+$ v=\frac{72,0}{2,96}\approx24,32~m/s
+a)
+= Pulsens hastighet är 24,3 m/s.
+b)
+# Massan per meter: \(\mu=\dfrac{m}{L}\)
+$ \mu=\frac{0,375}{12,0}\approx0,03125~kg/m
+# Våghastigheten: \(v=\sqrt{\dfrac{F_s}{\mu}}\), lös ut \(F_s\)
+$ F_s=\mu v^2=0,03125\cdot24,32^2\approx18,5~N
+= Spännkraften är 18,5 N.
+## 2.406
+? Vilket samband finns mellan hastighet, spännkraft och massa per meter?
+?a Hur stor är linans massa per meter? Vilket samband innehåller spännkraften?
+?b Hur stor är linans massa per meter? Ändras den när spännkraften ändras?
+# Massan per meter: \(\mu=\dfrac{m}{L}\)
+$ \mu=\frac{0,060}{5,00}=0,012~kg/m
+a)
+# Våghastigheten: \(v=\sqrt{\dfrac{F_s}{\mu}}\), lös ut \(F_s\)
+$ F_s=\mu v^2=0,012\cdot50,0^2=30,0~N
+= Spännkraften är 30 N.
+b)
+# Våghastigheten: \(v=\sqrt{\dfrac{F_s}{\mu}}\)
+$ v=\sqrt{\frac{8,00}{0,012}}\approx25,8~m/s
+= Våghastigheten blir 26 m/s.
+## 2.407
+? Vilken kraft spänner tråden? Vad kan du räkna ut med pulsens tid?
+# Pulsens hastighet: \(v=\dfrac{s}{t}\)
+$ v=\frac{1,60}{0,0361}\approx44,32~m/s
+# Massan per meter: \(\mu=\dfrac{m}{L}\)
+$ \mu=\frac{0,00400}{1,60}=0,00250~kg/m
+# Våghastigheten: \(v=\sqrt{\dfrac{F_s}{\mu}}\), lös ut \(F_s\)
+$ F_s=\mu v^2=0,00250\cdot44,32^2\approx4,911~N
+# Spännkraften är lika stor som viktens tyngd: \(F_s=mg\)
+$ g=\frac{4,911}{3,00}\approx1,64~m/s^2
+= Tyngdaccelerationen på månen är 1,64 m/s².
+## 2.408
+? Vad kan du bestämma med pendelns period? Vilken kraft spänner tråden?
+# Pendelns period: \(T=2\pi\sqrt{\dfrac{l}{g}}\), lös ut \(l\)
+$ l=\frac{gT^2}{4\pi^2}=\frac{9,82\cdot2,00^2}{4\pi^2}\approx0,995~m
+# Massan per meter: \(\mu=\dfrac{m}{l}\)
+$ \mu=\frac{0,060}{0,995}\approx0,0603~kg/m
+# Kulan hänger i vila: \(F_s=mg\)
+$ F_s=5,00\cdot9,82=49,1~N
+# Våghastigheten: \(v=\sqrt{\dfrac{F_s}{\mu}}\)
+$ v=\sqrt{\frac{49,1}{0,0603}}\approx28,5~m/s
+= Vågens hastighet är 28,5 m/s.
+## 2.410
+? Vilken spännkraft ger varje hastighet? Vilken massa spänner snöret i varje fall?
+?a Vilken spännkraft ger hastigheten 20 m/s? Vad orsakar den?
+?b Vilken total massa ger hastigheten 45 m/s? Hur stor var massan från början?
+a)
+# Våghastigheten: \(v=\sqrt{\dfrac{F_s}{\mu}}\), lös ut \(F_s\)
+$ F_s=\mu v^2=5,6\cdot10^{-3}\cdot20^2=2,24~N
+# Spännkraften är lika stor som viktens tyngd: \(F_s=m_1g\)
+$ m_1=\frac{2,24}{9,82}\approx0,23~kg
+= Massan \(m_1\) är cirka 0,23 kg.
+b)
+# Spännkraften i de två fallen: \(F_s=\mu v^2\)
+$ 5,6\cdot10^{-3}\cdot20^2=2,24~N
+$ 5,6\cdot10^{-3}\cdot45^2=11,34~N
+# Skillnaden är tyngden av den extra vikten: \(\Delta F_s=m_2g\)
+$ m_2=\frac{11,34-2,24}{9,82}\approx0,93~kg
+= Massan \(m_2\) är cirka 0,93 kg.
+## 2.411
+? Vilka två storheter bestämmer hastigheten? Vilken av dem ändras i varje fall?
+?a Hur stor är snörets massa per meter?
+?b Hur står kraften i formeln för hastigheten?
+?c Hur stor är massan per meter när snöret är dubbelt så långt?
+a)
+# Massan per meter: \(\mu=\dfrac{m}{L}\)
+$ \mu=\frac{0,00120}{2,00}=0,000600~kg/m
+# Våghastigheten: \(v=\sqrt{\dfrac{F_s}{\mu}}\)
+$ v=\sqrt{\frac{5,0}{0,000600}}\approx91~m/s
+= Pulsens hastighet är cirka 91 m/s.
+b)
+# Massan per meter: \(\mu=\dfrac{m}{L}\)
+$ \mu=\frac{0,00120}{2,00}=0,000600~kg/m
+# Dubbla kraften: \(v=\sqrt{\dfrac{F_s}{\mu}}\)
+$ v=\sqrt{\frac{10,0}{0,000600}}\approx129~m/s
+= Hastigheten blir cirka 130 m/s.
+c)
+# Massan per meter halveras: \(\mu=\dfrac{m}{L}\)
+$ \mu=\frac{0,00120}{4,00}=0,000300~kg/m
+# Våghastigheten: \(v=\sqrt{\dfrac{F_s}{\mu}}\)
+$ v=\sqrt{\frac{5,0}{0,000300}}\approx129~m/s
+= Hastigheten blir cirka 130 m/s.
+## 2.412
+? Hur många halva våglängder ryms på tråden? Vilken kraft spänner den?
+# Varje buk är en halv våglängd: \(L=6\cdot\dfrac{\lambda}{2}\)
+$ \lambda=\frac{2\cdot2,00}{6}\approx0,6667~m
+# Vågens hastighet: \(v=f\lambda\)
+$ v=150\cdot0,6667\approx100~m/s
+# Spännkraften är lika stor som viktens tyngd: \(F_s=mg\)
+$ F_s=5,00\cdot9,82=49,1~N
+# Våghastigheten: \(v=\sqrt{\dfrac{F_s}{\mu}}\), lös ut \(\mu\)
+$ \mu=\frac{F_s}{v^2}=\frac{49,1}{100^2}=0,00491~kg/m
+= Trådens massa per längdenhet är 0,00491 kg/m, alltså 4,91 g/m.
+## 2.413
+? Vilken hastighet ger varje vikt? Hur många fler bukar får den stående vågen med den lättare vikten?
+?a Vilken hastighet ger varje vikt? Hur många fler bukar får den stående vågen med den lättare vikten?
+?b Hur många bukar har den stående vågen när hastigheten är som störst? Vilken frekvens har vibratorn?
+# Våghastigheten: \(v=\sqrt{\dfrac{F_s}{\mu}}=\sqrt{\dfrac{mg}{\mu}}\)
+$ v_1=\sqrt{\frac{25,0\cdot9,82}{0,00200}}\approx350,4~m/s
+$ v_2=\sqrt{\frac{16,0\cdot9,82}{0,00200}}\approx280,3~m/s
+# Antalet bukar: \(f=\dfrac{nv}{2L}\)
+Frekvensen är densamma. Den lättare vikten ger en buk till.
+$ \begin{aligned}&n\cdot350,4=(n+1)\cdot280,3\\&70,1n=280,3\\&n\approx4\end{aligned}
+# Vibratorns frekvens
+$ f=\frac{4\cdot350,4}{2\cdot2,00}\approx350~Hz
+a)
+= Vibratorns frekvens är 350 Hz.
+b)
+# Den största massan ger en enda buk
+Med fyra bukar är massan 25,0 kg. En buk har fyra gånger så lång våglängd och kräver fyra gånger så stor hastighet. Massan är proportionell mot \(v^2\).
+$ m=25,0\cdot4^2=400~kg
+= Den största massan är 400 kg.
+## 2.414
+? Vad bestämmer hastigheten i tråden? Hur många bukar har grundtonen och andra övertonen?
+?a Vilken hastighet har vågen i tråden? Hur många bukar har grundtonen?
+?b Hur många bukar har andra övertonen? Vilken hastighet krävs då?
+a)
+# Våghastigheten: \(v=\sqrt{\dfrac{F_s}{\mu}}\)
+Massan per meter är 1,2 g/m = 0,0012 kg/m.
+$ v=\sqrt{\frac{12}{0,0012}}=100~m/s
+# Grundtonen har en buk: \(L=\dfrac{\lambda}{2}\)
+$ \lambda=2\cdot1,5=3,0~m
+# Vågens hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f=\frac{100}{3,0}\approx33~Hz
+= Grundtonens frekvens är cirka 33 Hz.
+b)
+# Andra övertonen har tre bukar: \(L=3\cdot\dfrac{\lambda}{2}\)
+$ \lambda=\frac{2\cdot1,5}{3}=1,0~m
+# Vågens hastighet: \(v=f\lambda\)
+$ v=500\cdot1,0=500~m/s
+# Våghastigheten: \(v=\sqrt{\dfrac{F_s}{\mu}}\), lös ut \(F_s\)
+$ F_s=\mu v^2=0,0012\cdot500^2=300~N
+= Spännkraften ska vara 300 N.
+## 2.415
+? Vad kan du bestämma med två resonanser som följer på varandra? Vilken hastighet har vågen då?
+# Två resonanser som följer på varandra skiljer sig med grundtonen
+$ f_1=1 040-780=260~Hz
+# Grundtonen har en buk: \(L=\dfrac{\lambda}{2}\)
+$ \lambda=2\cdot1,6=3,2~m
+# Vågens hastighet: \(v=f\lambda\)
+$ v=260\cdot3,2=832~m/s
+# Våghastigheten: \(v=\sqrt{\dfrac{F_s}{\mu}}\), lös ut \(\mu\)
+$ \mu=\frac{F_s}{v^2}=\frac{1 200}{832^2}\approx0,001734~kg/m
+# Trådens massa: \(m=\mu L\)
+$ m=0,001734\cdot1,6\approx0,0028~kg
+= Tråden väger 0,0028 kg, alltså 2,8 g.
+## 2.416
+? Hur beror frekvensen på spännkraften när våglängden är densamma?
+?a Vilken förändringsfaktor har frekvensen? Hur beror spännkraften på frekvensen?
+?b Vilken förändringsfaktor har spännkraften? Hur beror frekvensen på spännkraften?
+a)
+# Spännkraften är proportionell mot \(f^2\)
+Våglängden är densamma, så \(f\) är proportionell mot \(v=\sqrt{\dfrac{F_s}{\mu}}\). Frekvensen ska multipliceras med 0,960.
+$ 0,960^2=0,9216
+# Sänkningen i procent
+$ 1-0,9216=0,0784
+= Spännkraften ska sänkas 7,8 %.
+b)
+# Frekvensen är proportionell mot \(\sqrt{F_s}\)
+Våglängden är densamma, så \(f\) är proportionell mot \(v=\sqrt{\dfrac{F_s}{\mu}}\). Spännkraften multipliceras med 1,15.
+$ \sqrt{1,15}\approx1,072
+= Frekvensen ökar 7,2 %.
+## 2.417
+? Vilken kraft spänner snöret? Hur lång är grundtonens våglängd?
+# Spännkraften är lika stor som viktens tyngd: \(F_s=mg\)
+$ F_s=4,00\cdot9,82=39,28~N
+# Massan per meter: \(\mu=\dfrac{m}{L}\)
+$ \mu=\frac{0,00800}{5,00}=0,00160~kg/m
+# Våghastigheten: \(v=\sqrt{\dfrac{F_s}{\mu}}\)
+$ v=\sqrt{\frac{39,28}{0,00160}}\approx156,7~m/s
+# Grundtonen har en buk, så våglängden är \(2L\)
+$ f=\frac{v}{\lambda}=\frac{156,7}{2\cdot5,00}\approx15,7~Hz
+= Grundtonens frekvens är 15,7 Hz.
+## 2.418
+? Vad bestämmer hastigheten i strängen? Hur många bukar har varje ton?
+?a Vad bestämmer hastigheten i strängen? Hur lång är grundtonens våglängd?
+?b Vilken frekvens har grundtonen? Hur många bukar har andra övertonen?
+# Våghastigheten: \(v=\sqrt{\dfrac{F_s}{\mu}}\)
+$ v=\sqrt{\frac{20,0}{9,00\cdot10^{-3}}}\approx47,14~m/s
+# Grundtonen har en buk, så våglängden är \(2L\)
+$ f_1=\frac{v}{\lambda}=\frac{47,14}{2\cdot0,300}\approx78,57~Hz
+a)
+= Grundtonens frekvens är 78,6 Hz.
+b)
+# Andra övertonen har tre bukar: \(f_3=3f_1\)
+$ f_3=3\cdot78,57\approx236~Hz
+= Andra övertonens frekvens är 236 Hz.
+## 2.419
+? Vilken hastighet ger grundtonen? Hur stor är strängens massa per meter?
+# Grundtonen har en buk: \(L=\dfrac{\lambda}{2}\)
+$ \lambda=2\cdot0,32=0,64~m
+# Vågens hastighet: \(v=f\lambda\)
+$ v=440\cdot0,64=281,6~m/s
+# Massan per meter: \(\mu=\dfrac{m}{L}\)
+$ \mu=\frac{0,00035}{0,32}\approx0,001094~kg/m
+# Våghastigheten: \(v=\sqrt{\dfrac{F_s}{\mu}}\), lös ut \(F_s\)
+$ F_s=\mu v^2=0,001094\cdot281,6^2\approx87~N
+= Spännkraften är cirka 87 N.
+## 2.420
+? Vilken storhet är densamma för vågen i strängen och ljudet i luften?
+?a Hur lång är grundtonens våglängd på strängen?
+?b Vilken hastighet har vågorna? Vilket samband innehåller spännkraften?
+?c Vilken storhet är densamma för vågen i strängen och ljudet i luften?
+a)
+# Grundtonen har en buk: \(L=\dfrac{\lambda}{2}\)
+$ \lambda=2\cdot1,50=3,00~m
+# Vågens hastighet: \(v=f\lambda\)
+$ v=450,0\cdot3,00=1 350~m/s
+= Vågornas hastighet är 1 350 m/s.
+b)
+# Vågens hastighet: \(v=f\lambda\)
+Grundtonens våglängd är \(2\cdot1,50=3,00\) m.
+$ v=450,0\cdot3,00=1 350~m/s
+# Våghastigheten: \(v=\sqrt{\dfrac{F_s}{\mu}}\), lös ut \(F_s\)
+Massan per meter är 25,0 mg/m = \(25,0\cdot10^{-6}\) kg/m.
+$ F_s=\mu v^2=25,0\cdot10^{-6}\cdot1 350^2\approx45,6~N
+= Spännkraften är 45,6 N.
+c)
+# Ljudet har samma frekvens som strängen: \(\lambda=\dfrac{v}{f}\)
+$ \lambda=\frac{340}{450,0}\approx0,756~m
+= Ljudets våglängd är 0,756 m.
+## 2.421
+? Vilken hastighet ger grundtonen? Vilket samband innehåller massan per längdenhet?
+# Grundtonen har en buk: \(L=\dfrac{\lambda}{2}\)
+$ \lambda=2\cdot0,65=1,30~m
+# Vågens hastighet: \(v=f\lambda\)
+$ v=329,63\cdot1,30\approx428,5~m/s
+# Våghastigheten: \(v=\sqrt{\dfrac{F_s}{\mu}}\), lös ut \(\mu\)
+$ \mu=\frac{F_s}{v^2}=\frac{82}{428,5^2}\approx0,00045~kg/m
+= Strängens massa per längdenhet är 0,00045 kg/m, alltså 0,45 g/m.
+## 2.422
+? Vilken hastighet ger grundtonen? Hur får du massan ur massan per meter?
+# Grundtonen har en buk: \(L=\dfrac{\lambda}{2}\)
+$ \lambda=2\cdot2,0=4,0~m
+# Vågens hastighet: \(v=f\lambda\)
+$ v=27,5\cdot4,0=110~m/s
+# Våghastigheten: \(v=\sqrt{\dfrac{F_s}{\mu}}\), lös ut \(\mu\)
+$ \mu=\frac{F_s}{v^2}=\frac{300,0}{110^2}\approx0,0248~kg/m
+# Strängens massa: \(m=\mu L\)
+$ m=0,0248\cdot2,0\approx0,050~kg
+= Strängens massa är cirka 0,050 kg.
+## 2.423
+? Vilken grundton har hela strängen? Hur ändras frekvensen när strängen blir kortare?
+# Andra övertonen har tre bukar: \(f_3=3f_1\)
+$ f_1=\frac{540}{3}=180~Hz
+# Frekvensen är omvänt proportionell mot längden: \(v=f\cdot2L\)
+Våghastigheten är densamma, och längden multipliceras med 0,70.
+$ f=\frac{180}{0,70}\approx257~Hz
+= Grundtonen blir cirka 260 Hz.

@@ -1,0 +1,736 @@
+## 3.02
+a)
+# Hela arean under täthetsfunktionen är 1
+$ k\int_0^2\left(2x-x^2\right)dx=k\left[x^2-\frac{x^3}{3}\right]_0^2=1
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ k\left(4-\frac83\right)=\frac{4k}{3}=1
+$ k=\frac34
+b)
+# Sannolikheten är arean under täthetsfunktionen
+$ P(X\lt1)=\int_0^1\frac34\left(2x-x^2\right)dx=\frac34\left[x^2-\frac{x^3}{3}\right]_0^1
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ P(X\lt1)=\frac34\left(1-\frac13\right)=\frac12
+## 3.05
+a)
+# Hela arean under täthetsfunktionen är 1
+$ a\int_0^1(1-x)^2\,dx=a\left[-\frac{(1-x)^3}{3}\right]_0^1=1
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ a\left(0+\frac13\right)=\frac a3=1
+$ a=3
+b)
+# Medianen delar arean i två lika delar
+Här är \(a=3\).
+$ \int_0^m3(1-x)^2\,dx=\left[-(1-x)^3\right]_0^m=1-(1-m)^3=\frac12
+# Lös ut \(m\)
+$ (1-m)^3=\frac12
+$ 1-m=\frac{1}{\sqrt[3]{2}}
+$ m=1-\frac{1}{\sqrt[3]{2}}\approx0,206
+= \(m=1-\frac{1}{\sqrt[3]{2}}\approx0,206\).
+## 3.13
+? Vad är arean under hela grafen? Vilken form har området till vänster om \(x=3\)?
+a)
+# Hela arean under täthetsfunktionen är 1
+Området är en triangel med basen 6 och höjden \(k\).
+$ \frac{6\cdot k}{2}=1
+$ k=\frac13
+b)
+# Bestäm höjden vid \(x=3\)
+Grafen sjunker rätlinjigt från \(\frac13\) vid \(x=0\) till 0 vid \(x=6\). Mitt emellan är höjden \(\frac16\).
+# Sannolikheten är arean av en parallelltrapets
+$ P(X\le3)=\frac{\frac13+\frac16}{2}\cdot3=\frac34
+c)
+# En sannolikhet är en area
+Arean är höjden gånger bredden. Höjden \(f(x)\) anger alltså bara sannolikheten per \(x\)-enhet.
+= En sannolikhet är en area under grafen. Höjden \(f(x)\) är bara sannolikhet per \(x\)-enhet.
+## 3.15
+# Sannolikheten är arean under täthetsfunktionen
+En primitiv funktion till \(\frac x8\) är \(\frac{x^2}{16}\).
+a)
+# Integrera från 0 till 2
+$ P(X\le2)=\left[\frac{x^2}{16}\right]_0^2=\frac{4}{16}-0=\frac14
+b)
+# Integrera från 1 till 3
+$ P(1\le X\le3)=\left[\frac{x^2}{16}\right]_1^3=\frac{9}{16}-\frac{1}{16}=\frac12
+c)
+# Integrera från 3 till 4
+$ P(X\gt3)=\left[\frac{x^2}{16}\right]_3^4=1-\frac{9}{16}=\frac{7}{16}
+d)
+# Ett enda värde är ett intervall med längden 0
+$ P(X=2)=\left[\frac{x^2}{16}\right]_2^2=0
+## 3.19
+# Sannolikheten är arean under täthetsfunktionen
+$ P(X\lt0,5)=\int_0^{0,5}2x\,dx=\left[x^2\right]_0^{0,5}
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ P(X\lt0,5)=0,5^2-0=0,25
+## 3.30
+a)
+# Hela arean under täthetsfunktionen är 1
+$ k\int_0^4\left(4x-x^2\right)dx=k\left[2x^2-\frac{x^3}{3}\right]_0^4=1
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ k\left(32-\frac{64}{3}\right)=\frac{32k}{3}=1
+$ k=\frac{3}{32}
+b)
+# Sannolikheten är arean under täthetsfunktionen
+$ P(X\le1)=\int_0^1\frac{3}{32}\left(4x-x^2\right)dx=\frac{3}{32}\left[2x^2-\frac{x^3}{3}\right]_0^1
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ P(X\le1)=\frac{3}{32}\left(2-\frac13\right)=\frac{5}{32}
+= \(P(X\le1)=\frac{5}{32}\).
+## 3.254
+a)
+# Hela arean under täthetsfunktionen är 1
+$ k\int_0^4e^{-0,5x}\,dx=k\left[-2e^{-0,5x}\right]_0^4=1
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ k\left(2-2e^{-2}\right)=1
+$ k=\frac{1}{2-2e^{-2}}\approx0,5783
+b)
+# Sannolikheten är arean under täthetsfunktionen
+$ P(X\gt2,5)=\int_{2,5}^40,5783e^{-0,5x}\,dx=0,5783\left[-2e^{-0,5x}\right]_{2,5}^4
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ P(X\gt2,5)=0,5783\left(2e^{-1,25}-2e^{-2}\right)\approx0,175
+## 3.32
+# Bestäm \(P(X\lt t)\) uttryckt i \(a\)
+$ P(X\lt t)=\int_0^tax^{a-1}\,dx=\left[x^a\right]_0^t=t^a
+a)
+# Använd villkoret \(P\left(X\lt\frac12\right)=\frac18\)
+$ \left(\frac12\right)^a=\frac18=\left(\frac12\right)^3
+$ a=3
+b)
+# Hela arean är 1, så räkna ut det som är kvar
+Här är \(a=3\).
+$ P\left(X\gt\frac34\right)=1-\left(\frac34\right)^3=1-\frac{27}{64}=\frac{37}{64}
+c)
+# Väntevärdet är \(E(X)=\int_0^1xf(x)\,dx\)
+Här är \(a=3\), alltså \(f(x)=3x^2\).
+$ E(X)=\int_0^1x\cdot3x^2\,dx=\int_0^13x^3\,dx=\left[\frac{3x^4}{4}\right]_0^1=\frac34
+## 3.39
+a)
+# Hela arean under täthetsfunktionen är 1
+$ k\int_0^2(1+x)\,dx=k\left[x+\frac{x^2}{2}\right]_0^2=1
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ k(2+2)=4k=1
+$ k=\frac14
+b)
+# Medianen delar arean i två lika delar
+$ \int_0^m\frac14(1+x)\,dx=\frac14\left(m+\frac{m^2}{2}\right)=\frac12
+# Skriv om och använd pq-formeln
+$ m^2+2m-4=0
+$ m=-1\pm\sqrt{1+4}=-1\pm\sqrt5
+Bara \(m=\sqrt5-1\approx1,236\) ligger mellan 0 och 2.
+## 3.41
+a)
+# Hela arean under täthetsfunktionen är 1
+$ k\int_0^2x\,dx=k\left[\frac{x^2}{2}\right]_0^2=2k=1
+$ k=\frac12
+b)
+# Sannolikheten är arean under täthetsfunktionen
+$ P(X\gt1,5)=\int_{1,5}^2\frac x2\,dx=\left[\frac{x^2}{4}\right]_{1,5}^2
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ P(X\gt1,5)=1-\frac{2,25}{4}=\frac{7}{16}\approx0,44
+[G 3.41]
+## 3.53
+# Hela arean under täthetsfunktionen är 1
+$ k\int_0^2x^3\,dx=k\left[\frac{x^4}{4}\right]_0^2=4k=1
+$ k=\frac14
+# Sannolikheten är arean under täthetsfunktionen
+$ P(X\le1)=\int_0^1\frac{x^3}{4}\,dx=\left[\frac{x^4}{16}\right]_0^1=\frac{1}{16}
+## 3.54
+# Kontrollera att funktionen inte är negativ
+\(x^2\) är aldrig negativ, så \(3x^2\ge0\).
+# Kontrollera att hela arean är 1
+$ \int_0^13x^2\,dx=\left[x^3\right]_0^1=1-0=1
+Båda villkoren är uppfyllda.
+## 3.77
+# Sannolikheten är arean under täthetsfunktionen
+$ P(0,5\le X\le1,5)=\int_{0,5}^{1,5}\frac{3}{16}\left(4-x^2\right)dx=\frac{3}{16}\left[4x-\frac{x^3}{3}\right]_{0,5}^{1,5}
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \frac{3}{16}\left(6-1,125-\left(2-\frac{0,125}{3}\right)\right)=\frac{35}{64}\approx0,55
+= \(P(0,5\le X\le1,5)=\frac{35}{64}\approx0,55\).
+## 3.255
+a)
+# Hela arean under täthetsfunktionen är 1
+$ k\int_0^2\left(1+x^2\right)dx=k\left[x+\frac{x^3}{3}\right]_0^2=1
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ k\left(2+\frac83\right)=\frac{14k}{3}=1
+$ k=\frac{3}{14}\approx0,214
+b)
+# Medianen delar arean i två lika delar
+$ \int_0^m\frac{3}{14}\left(1+x^2\right)dx=\frac{3}{14}\left(m+\frac{m^3}{3}\right)=0,5
+# Lös ekvationen med ett digitalt verktyg
+$ m\approx1,406
+## 3.93
+? Hela arean under täthetsfunktionen är 1. Vilken ekvation ger det för \(k\)? Sannolikheten är integralen från 1 till 2.
+a)
+# Hela arean under täthetsfunktionen är 1
+$ k\int_0^3\left(3x-x^2\right)dx=k\left[\frac{3x^2}{2}-\frac{x^3}{3}\right]_0^3=1
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ k\left(\frac{27}{2}-9\right)=\frac{9k}{2}=1
+$ k=\frac29
+= \(k=\frac29\).
+b)
+# Sannolikheten är arean under täthetsfunktionen
+$ P(1\le X\le2)=\int_1^2\frac29\left(3x-x^2\right)dx=\frac29\left[\frac{3x^2}{2}-\frac{x^3}{3}\right]_1^2
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \frac29\left(\left(6-\frac83\right)-\left(\frac32-\frac13\right)\right)=\frac29\cdot\frac{13}{6}=\frac{13}{27}
+= \(P(1\le X\le2)=\frac{13}{27}\).
+## 3.96
+a)
+# Hela arean under täthetsfunktionen är 1
+$ k\int_0^2x\,dx=k\left[\frac{x^2}{2}\right]_0^2=2k=1
+$ k=\frac12
+b)
+# Sannolikheten är arean under täthetsfunktionen
+$ P(X\le1)=\int_0^1\frac x2\,dx=\left[\frac{x^2}{4}\right]_0^1=\frac14
+c)
+# Sannolikheten är arean under täthetsfunktionen
+$ P(1\le X\le2)=\int_1^2\frac x2\,dx=\left[\frac{x^2}{4}\right]_1^2=1-\frac14=\frac34
+## 3.97
+a)
+# Utveckla täthetsfunktionen
+$ 4-(x-2)^2=4-\left(x^2-4x+4\right)=4x-x^2
+# Hela arean under täthetsfunktionen är 1
+$ k\int_0^4\left(4x-x^2\right)dx=k\left[2x^2-\frac{x^3}{3}\right]_0^4=\frac{32k}{3}=1
+$ k=\frac{3}{32}
+b)
+# Symmetrilinjen delar arean i två lika delar
+Grafen är symmetrisk kring \(x=2\), så halva arean ligger på varje sida.
+c)
+# Skriv om olikheten \(|X-2|\le1\)
+Den betyder att \(X\) ligger högst 1 från 2, alltså \(1\le X\le3\).
+# Sannolikheten är arean under täthetsfunktionen
+$ P(1\le X\le3)=\int_1^3\frac{3}{32}\left(4x-x^2\right)dx=\frac{3}{32}\left[2x^2-\frac{x^3}{3}\right]_1^3
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \frac{3}{32}\left((18-9)-\left(2-\frac13\right)\right)=\frac{3}{32}\cdot\frac{22}{3}=\frac{11}{16}
+## 3.99
+? Hela arean under täthetsfunktionen är 1. Vilken ekvation ger det för \(k\)? \(P(X\gt3)\) är integralen från 3 till 5.
+a)
+# Hela arean under täthetsfunktionen är 1
+$ k\int_0^5x\,dx=k\left[\frac{x^2}{2}\right]_0^5=\frac{25k}{2}=1
+$ k=\frac{2}{25}
+= \(k=\frac{2}{25}\).
+b)
+# Sannolikheten är arean under täthetsfunktionen
+$ P(X\gt3)=\int_3^5\frac{2x}{25}\,dx=\left[\frac{x^2}{25}\right]_3^5
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ P(X\gt3)=1-\frac{9}{25}=\frac{16}{25}=0,64
+= \(P(X\gt3)=0,64\).
+## 3.102
+? Hela arean under täthetsfunktionen är 1. Multiplicera in \(x^2\) i parentesen innan du integrerar.
+a)
+# Hela arean under täthetsfunktionen är 1
+$ k\int_0^3\left(3x^2-x^3\right)dx=k\left[x^3-\frac{x^4}{4}\right]_0^3=1
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ k\left(27-\frac{81}{4}\right)=\frac{27k}{4}=1
+$ k=\frac{4}{27}
+= \(k=\frac{4}{27}\).
+b)
+# Sannolikheten är arean under täthetsfunktionen
+$ P(X\gt2)=\int_2^3\frac{4}{27}\left(3x^2-x^3\right)dx=\frac{4}{27}\left[x^3-\frac{x^4}{4}\right]_2^3
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ P(X\gt2)=\frac{4}{27}\left(\frac{27}{4}-(8-4)\right)=\frac{4}{27}\cdot\frac{11}{4}=\frac{11}{27}
+= \(P(X\gt2)=\frac{11}{27}\approx0,41\).
+## 3.450
+# Hela arean under täthetsfunktionen är 1
+$ k\int_1^3(1+x)\,dx=k\left[x+\frac{x^2}{2}\right]_1^3=1
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ k\left(\left(3+\frac92\right)-\left(1+\frac12\right)\right)=6k=1
+$ k=\frac16
+## 3.103
+a)
+# Hela arean under täthetsfunktionen är 1
+Området är en triangel med basen 2 och höjden \(a\).
+$ \frac{2\cdot a}{2}=1
+$ a=1
+b)
+# Grafen är symmetrisk, så räkna halva och dubbla
+\(|X|\lt0,5\) betyder \(-0,5\lt X\lt0,5\).
+$ P(|X|\lt0,5)=2\int_0^{0,5}(1-x)\,dx=2\left[x-\frac{x^2}{2}\right]_0^{0,5}
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ P(|X|\lt0,5)=2(0,5-0,125)=0,75
+## 3.256
+# Arean till vänster om \(q\) ska vara 0,75
+$ \int_0^q\frac12\sin x\,dx=\left[-\frac12\cos x\right]_0^q=0,75
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \frac12-\frac12\cos q=0,75
+$ \cos q=-0,5
+# Lös ekvationen för \(0\le q\le\pi\)
+$ q=\frac{2\pi}{3}\approx2,094
+## 3.110
+# Medianen delar arean i två lika delar
+$ \int_0^m2x\,dx=\left[x^2\right]_0^m=m^2=\frac12
+$ m=\sqrt{\frac12}=\frac{\sqrt2}{2}
+Den negativa roten ligger utanför intervallet.
+## 3.118
+# Hela arean under täthetsfunktionen är 1
+Intervallet är 4 långt, så täthetsfunktionen har höjden \(\frac14\).
+# Sannolikheten är arean under täthetsfunktionen
+Området från 3 till 5 är en rektangel med bredden 2.
+$ P(3\le X\le5)=2\cdot\frac14=0,5
+## 3.119
+a)
+# Hela arean under täthetsfunktionen är 1
+$ k\int_0^2x^2\,dx=k\left[\frac{x^3}{3}\right]_0^2=\frac{8k}{3}=1
+$ k=\frac38
+b)
+# Sannolikheten är arean under täthetsfunktionen
+$ P(X\gt1)=\int_1^2\frac{3x^2}{8}\,dx=\left[\frac{x^3}{8}\right]_1^2=1-\frac18=\frac78
+c)
+# Arean från 0 till \(a\) ska vara \(\frac18\)
+$ \int_0^a\frac{3x^2}{8}\,dx=\left[\frac{x^3}{8}\right]_0^a=\frac{a^3}{8}=\frac18
+$ a^3=1
+$ a=1
+## 3.128
+a)
+# Kontrollera de två villkoren
+För \(0\le x\le1\) är \(2x\ge0\).
+$ \int_0^12x\,dx=\left[x^2\right]_0^1=1
+b)
+# Sannolikheten är arean under täthetsfunktionen
+$ P(0,2\le X\le0,6)=\left[x^2\right]_{0,2}^{0,6}=0,36-0,04=0,32
+c)
+# Sannolikheten är arean under täthetsfunktionen
+$ P(X\gt0,8)=\left[x^2\right]_{0,8}^1=1-0,64=0,36
+## 3.129
+? Bestäm \(P\left(X\lt\frac12\right)\) uttryckt i \(a\) och sätt den lika med \(\frac14\).
+a)
+# Bestäm \(P\left(X\lt\frac12\right)\) uttryckt i \(a\)
+$ \int_0^{1/2}ax^{a-1}\,dx=\left[x^a\right]_0^{1/2}=\left(\frac12\right)^a
+# Sätt sannolikheten lika med \(\frac14\)
+$ \left(\frac12\right)^a=\frac14=\left(\frac12\right)^2
+$ a=2
+= \(a=2\).
+b)
+# Sannolikheten är arean under täthetsfunktionen
+Här är \(a=2\), alltså \(f(x)=2x\).
+$ P\left(X\gt\frac34\right)=\int_{3/4}^12x\,dx=\left[x^2\right]_{3/4}^1=1-\frac{9}{16}=\frac{7}{16}
+= \(P\left(X\gt\frac34\right)=\frac{7}{16}\).
+## 3.453
+# Medianen delar arean i två lika delar
+$ \int_0^m2(1-x)\,dx=\left[2x-x^2\right]_0^m=2m-m^2=\frac12
+# Skriv om och använd pq-formeln
+$ m^2-2m+\frac12=0
+$ m=1\pm\sqrt{1-\frac12}
+Bara \(m=1-\sqrt{0,5}\approx0,293\) ligger mellan 0 och 1.
+= \(m\approx0,293\).
+## 3.130
+# Sannolikheten är arean under täthetsfunktionen
+$ P(T\le5)=\int_0^50,2e^{-0,2t}\,dt=\left[-e^{-0,2t}\right]_0^5
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ P(T\le5)=1-e^{-1}\approx0,632
+## 3.257
+a)
+# Använd normalfördelningen i ett digitalt verktyg
+Medelvärdet är 72 och standardavvikelsen 8. Undre gränsen är 65 och övre 80.
+$ P(65\lt X\lt80)\approx0,651
+[G 3.257]
+= Cirka 0,651.
+b)
+# Använd den inversa normalfördelningen i ett digitalt verktyg
+Arean till vänster om \(q\) ska vara 0,90. Medelvärdet är 72 och standardavvikelsen 8.
+$ q\approx82,25
+= Cirka 82,25.
+## 3.131
+? Sannolikheten är arean under täthetsfunktionen över intervallet. Vilken är en primitiv funktion till \(3x^2\)?
+# Sannolikheten är arean under täthetsfunktionen
+En primitiv funktion till \(3x^2\) är \(x^3\).
+a)
+# Integrera från 0 till 0,5
+$ P(X\lt0,5)=\left[x^3\right]_0^{0,5}=0,125-0=0,125
+= \(P(X\lt0,5)=0,125\).
+b)
+# Integrera från 0,8 till 1
+$ P(X\gt0,8)=\left[x^3\right]_{0,8}^1=1-0,512=0,488
+= \(P(X\gt0,8)=0,488\).
+c)
+# Integrera från 0,2 till 0,6
+$ P(0,2\lt X\lt0,6)=\left[x^3\right]_{0,2}^{0,6}=0,216-0,008=0,208
+= \(P(0,2\lt X\lt0,6)=0,208\).
+## 3.454
+? Hur många standardavvikelser från medelvärdet ligger gränserna? Använd normalfördelningskurvan på formelbladet.
+# Läs av andelarna i normalfördelningskurvan
+Mellan medelvärdet och en standardavvikelse ligger 34,1 %. Mellan en och två standardavvikelser ligger 13,6 %.
+# Addera de fyra delarna
+$ 13,6+34,1+34,1+13,6=95,4
+= Cirka 95 %.
+## 3.132
+a)
+# Sannolikheten är arean under täthetsfunktionen
+$ P(T\le5)=\int_0^50,25e^{-0,25t}\,dt=\left[-e^{-0,25t}\right]_0^5
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ P(T\le5)=1-e^{-1,25}\approx0,713
+= Cirka 0,71, alltså 71 %.
+b)
+# Hela arean är 1, så räkna ut det som är kvar
+$ P(T\gt6)=1-\int_0^60,25e^{-0,25t}\,dt=1-\left(1-e^{-1,5}\right)
+$ P(T\gt6)=e^{-1,5}\approx0,223
+= Cirka 0,22, alltså 22 %.
+## 3.133
+a)
+# Hela arean under täthetsfunktionen är 1
+$ k\int_0^4(4-x)\,dx=k\left[4x-\frac{x^2}{2}\right]_0^4=1
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ k(16-8)=8k=1
+$ k=\frac18
+b)
+# Sannolikheten är arean under täthetsfunktionen
+$ P(X\gt2)=\int_2^4\frac18(4-x)\,dx=\frac18\left[4x-\frac{x^2}{2}\right]_2^4
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ P(X\gt2)=\frac18(8-6)=\frac14
+c)
+# Sannolikheten är arean under täthetsfunktionen
+$ P(1\lt X\lt3)=\int_1^3\frac18(4-x)\,dx=\frac18\left[4x-\frac{x^2}{2}\right]_1^3
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ P(1\lt X\lt3)=\frac18(7,5-3,5)=\frac12
+## 3.134
+# Hela arean under täthetsfunktionen är 1
+a)
+# Integrera \(k\) från 0 till 4
+$ \int_0^4k\,dx=\left[kx\right]_0^4=4k=1
+$ k=\frac14
+b)
+# Integrera \(kx\) från 0 till 2
+$ \int_0^2kx\,dx=\left[\frac{kx^2}{2}\right]_0^2=2k=1
+$ k=\frac12
+c)
+# Integrera \(kx^2\) från 0 till 3
+$ \int_0^3kx^2\,dx=\left[\frac{kx^3}{3}\right]_0^3=9k=1
+$ k=\frac19
+## 3.158
+? Hela arean under täthetsfunktionen är 1. Vilken ekvation ger det för \(k\)? Sannolikheten är integralen från 1 till 3.
+a)
+# Hela arean under täthetsfunktionen är 1
+$ k\int_0^6x\,dx=k\left[\frac{x^2}{2}\right]_0^6=18k=1
+$ k=\frac{1}{18}
+= \(k=\frac{1}{18}\).
+b)
+# Sannolikheten är arean under täthetsfunktionen
+$ P(1\le X\le3)=\int_1^3\frac{x}{18}\,dx=\left[\frac{x^2}{36}\right]_1^3
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ P(1\le X\le3)=\frac{9}{36}-\frac{1}{36}=\frac29
+= \(P(1\le X\le3)=\frac29\).
+## 3.159
+# Läs av andelarna i normalfördelningskurvan
+Mellan \(\mu-\sigma\) och \(\mu\) ligger 34,1 %, och lika mycket ligger mellan \(\mu\) och \(\mu+\sigma\).
+$ 34,1+34,1=68,2
+= Cirka 68 %.
+## 3.456
+? Hela arean under täthetsfunktionen är 1. Vilken ekvation ger det för \(c\)?
+# Hela arean under täthetsfunktionen är 1
+$ c\int_{-1}^1\left(1-x^2\right)dx=c\left[x-\frac{x^3}{3}\right]_{-1}^1=1
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ c\left(\frac23+\frac23\right)=\frac{4c}{3}=1
+$ c=\frac34
+= \(c=\frac34\).
+## 3.258
+a)
+# Hela arean under täthetsfunktionen är 1
+$ k\int_{-2}^2e^{-x^2/2}\,dx=1
+# Beräkna integralen med ett digitalt verktyg
+$ \int_{-2}^2e^{-x^2/2}\,dx\approx2,3926
+$ k\approx\frac{1}{2,3926}\approx0,4180
+b)
+# Skriv om olikheten \(|X|\lt1\)
+Den betyder att \(-1\lt X\lt1\).
+# Beräkna integralen med ett digitalt verktyg
+$ P(|X|\lt1)=\int_{-1}^10,4180e^{-x^2/2}\,dx\approx0,715
+## 3.160
+# Uttryck gränserna i standardavvikelser
+$ 46=50-4=\mu-\sigma
+$ 58=50+2\cdot4=\mu+2\sigma
+# Läs av andelarna i normalfördelningskurvan
+$ 34,1+34,1+13,6=81,8
+[G 3.160]
+# Beräkna 81,8 % av antalet mätvärden
+$ 0,818\cdot1200\approx982
+= Cirka 982 mätvärden.
+## 3.161
+# Större standardavvikelse ger en bredare kurva
+Värdena är då mer spridda kring medelvärdet. Arean är alltid 1, så en bredare kurva är också lägre.
+Kurva B är bredast och lägst.
+## 3.162
+# Uttryck gränserna i standardavvikelser
+$ 65=70-5=\mu-\sigma
+$ 80=70+2\cdot5=\mu+2\sigma
+# Läs av andelarna i normalfördelningskurvan
+$ 34,1+34,1+13,6=81,8
+= Cirka 0,818, alltså 81,8 %.
+## 3.185
+# Hela arean under täthetsfunktionen är 1
+$ k\int_0^3x\,dx=k\left[\frac{x^2}{2}\right]_0^3=\frac{9k}{2}=1
+$ k=\frac29
+## 3.201
+# Hela arean under täthetsfunktionen är 1
+Området är en rektangel med bredden 4 och höjden \(k\).
+$ 4k=1
+$ k=\frac14
+# Sannolikheten är arean under täthetsfunktionen
+Från 5 till 6 är bredden 1.
+$ P(X\gt5)=1\cdot\frac14=\frac14
+## 3.223
+# Uttryck gränserna i standardavvikelser
+$ 42=50-2\cdot4=\mu-2\sigma
+$ 58=50+2\cdot4=\mu+2\sigma
+# Läs av andelarna i normalfördelningskurvan
+$ 13,6+34,1+34,1+13,6=95,4
+[G 3.223]
+= Cirka 95,4 %.
+## 3.406
+# Hela arean under täthetsfunktionen är 1
+$ k\int_0^4x\,dx=k\left[\frac{x^2}{2}\right]_0^4=8k=1
+$ k=\frac18=0,125
+= \(k=0,125\).
+## 3.459
+# Sannolikheten är en area, inte en höjd
+Arean är höjden gånger bredden. På ett smalt intervall kan höjden vara stor utan att arean blir stor.
+# Ge ett exempel
+Med höjden 2 på ett intervall med bredden 0,2 blir arean 0,4.
+$ 2\cdot0,2=0,4
+## 3.407
+# Hela arean under täthetsfunktionen är 1
+$ k\int_0^1(1-x)\,dx=k\left[x-\frac{x^2}{2}\right]_0^1=\frac k2=1
+$ k=2
+## 3.408
+# Hela arean under täthetsfunktionen är 1
+$ k\int_0^1\left(x-x^2\right)dx=k\left[\frac{x^2}{2}-\frac{x^3}{3}\right]_0^1=1
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ k\left(\frac12-\frac13\right)=\frac k6=1
+$ k=6
+## 3.508
+# Hela arean under täthetsfunktionen är 1
+$ k\int_1^2x^2\,dx=k\left[\frac{x^3}{3}\right]_1^2=1
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ k\left(\frac83-\frac13\right)=\frac{7k}{3}=1
+$ k=\frac37
+## 3.510
+# Läs av andelarna i normalfördelningskurvan
+Mellan \(\mu-\sigma\) och \(\mu\) ligger 34,1 %, och lika mycket ligger mellan \(\mu\) och \(\mu+\sigma\).
+$ 34,1+34,1=68,2
+= Cirka 68 %.
+## 4.528
+# Hela arean under täthetsfunktionen är 1
+a)
+# Integrera \(kx\) från 1 till 4
+$ \int_1^4kx\,dx=\left[\frac{kx^2}{2}\right]_1^4=8k-\frac k2=\frac{15k}{2}=1
+$ k=\frac{2}{15}
+= \(k=\frac{2}{15}\).
+b)
+# Integrera \(kx^2\) från \(-1\) till 1
+$ \int_{-1}^1kx^2\,dx=\left[\frac{kx^3}{3}\right]_{-1}^1=\frac k3+\frac k3=\frac{2k}{3}=1
+$ k=\frac32
+= \(k=\frac32\).
+c)
+# Integrera \(k\left(4-x^2\right)\) från \(-2\) till 2
+$ k\left[4x-\frac{x^3}{3}\right]_{-2}^2=k\left(\frac{16}{3}+\frac{16}{3}\right)=\frac{32k}{3}=1
+$ k=\frac{3}{32}
+= \(k=\frac{3}{32}\).
+d)
+# Integrera \(\frac kx\) från 1 till 3
+$ \int_1^3\frac kx\,dx=\left[k\ln x\right]_1^3=k\ln3-0=1
+$ k=\frac{1}{\ln3}
+= \(k=\frac{1}{\ln3}\approx0,910\).
+e)
+# Integrera \(ke^{-x/2}\) från 0 och uppåt
+$ \int_0^{\infty}ke^{-x/2}\,dx=\left[-2ke^{-x/2}\right]_0^{\infty}
+När \(x\) växer närmar sig \(e^{-x/2}\) värdet 0.
+$ 0+2k=1
+$ k=\frac12
+= \(k=\frac12\).
+## 4.529
+# Sannolikheten är arean under täthetsfunktionen
+En primitiv funktion till \(\frac{x}{50}\) är \(\frac{x^2}{100}\).
+a)
+# Integrera från 0 till 6
+$ P(0\lt x\lt6)=\left[\frac{x^2}{100}\right]_0^6=0,36-0=0,36
+= \(P(0\lt x\lt6)=0,36\).
+b)
+# Integrera från 4 till 6
+$ P(4\lt x\lt6)=\left[\frac{x^2}{100}\right]_4^6=0,36-0,16=0,20
+= \(P(4\lt x\lt6)=0,20\).
+c)
+# Integrera från 2 till 10
+$ P(x\ge2)=\left[\frac{x^2}{100}\right]_2^{10}=1-0,04=0,96
+= \(P(x\ge2)=0,96\).
+## 4.530
+# Sannolikheten är arean under täthetsfunktionen
+En primitiv funktion är \(\frac{3}{256}\left(16x-\frac{x^3}{3}\right)\).
+a)
+# Integrera från \(-4\) till \(-2\)
+$ P(x\lt-2)=\frac{3}{256}\left[16x-\frac{x^3}{3}\right]_{-4}^{-2}
+$ P(x\lt-2)=\frac{3}{256}\left(-\frac{88}{3}+\frac{128}{3}\right)=\frac{5}{32}
+= \(P(x\lt-2)=\frac{5}{32}\approx0,156\).
+b)
+# Integrera från \(-1\) till 1
+$ P(-1\lt x\lt1)=\frac{3}{256}\left[16x-\frac{x^3}{3}\right]_{-1}^1
+$ P(-1\lt x\lt1)=\frac{3}{256}\left(\frac{47}{3}+\frac{47}{3}\right)=\frac{47}{128}
+= \(P(-1\lt x\lt1)=\frac{47}{128}\approx0,367\).
+## 4.531
+# Skriv om med \(\sin^2x=\frac{1-\cos2x}{2}\)
+$ \int\sin^2x\,dx=\int\left(\frac12-\frac{\cos2x}{2}\right)dx=\frac x2-\frac{\sin2x}{4}+C
+a)
+# Hela arean under täthetsfunktionen är 1
+$ k\left[\frac x2-\frac{\sin2x}{4}\right]_0^{\pi}=\frac{k\pi}{2}=1
+$ k=\frac{2}{\pi}
+= \(k=\frac{2}{\pi}\).
+b)
+# Sannolikheten är arean under täthetsfunktionen
+Här är \(k=\frac{2}{\pi}\).
+$ \frac{2}{\pi}\left[\frac x2-\frac{\sin2x}{4}\right]_{\pi/4}^{\pi/3}=\frac{2}{\pi}\left(\frac{\pi}{6}-\frac{\sqrt3}{8}-\left(\frac{\pi}{8}-\frac14\right)\right)\approx0,105
+= \(P\left(\frac{\pi}{4}\lt x\lt\frac{\pi}{3}\right)\approx0,105\).
+## 4.533
+# Sannolikheten är arean under täthetsfunktionen
+$ P(4\le x\le5)=\int_4^5\frac{3x^2}{125}\,dx=\left[\frac{x^3}{125}\right]_4^5
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ P(4\le x\le5)=1-\frac{64}{125}=0,488
+= \(P(4\le x\le5)=0,488\).
+## 4.534
+a)
+# Sannolikheten är arean under täthetsfunktionen
+$ P(x\le3)=\int_0^3(0,41-0,08x)\,dx=\left[0,41x-0,04x^2\right]_0^3
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ P(x\le3)=1,23-0,36=0,87
+= Sannolikheten är 0,87.
+b)
+# Sannolikheten är arean under täthetsfunktionen
+Behovet är högst 4 miljoner liter.
+$ P(x\ge2)=\int_2^4(0,41-0,08x)\,dx=\left[0,41x-0,04x^2\right]_2^4
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ P(x\ge2)=1-0,66=0,34
+= Sannolikheten är 0,34.
+## 4.535
+# Sannolikheten är arean under täthetsfunktionen
+# Bestäm en primitiv funktion
+Den inre derivatan är \(\frac{\pi}{15}\).
+$ \int\frac{\pi}{30}\sin\left(\frac{\pi x}{15}\right)dx=-\frac12\cos\left(\frac{\pi x}{15}\right)+C
+a)
+# Integrera från 0 till 10
+$ P(0\le x\le10)=\left[-\frac12\cos\left(\frac{\pi x}{15}\right)\right]_0^{10}=\frac14+\frac12=0,75
+= \(P(0\le x\le10)=0,75\).
+b)
+# Integrera från 12 till 15
+$ P(12\le x\le15)=\left[-\frac12\cos\left(\frac{\pi x}{15}\right)\right]_{12}^{15}
+$ P(12\le x\le15)=\frac12+\frac12\cos\left(\frac{12\pi}{15}\right)\approx0,095
+= \(P(12\le x\le15)\approx0,095\).
+c)
+# Integrera från 0 till 1
+$ P(x\lt1)=\left[-\frac12\cos\left(\frac{\pi x}{15}\right)\right]_0^1=\frac12-\frac12\cos\left(\frac{\pi}{15}\right)\approx0,0109
+# Multiplicera med antalet dygn på ett år
+$ 365\cdot0,0109\approx4
+= Cirka 4 dygn.
+## 4.536
+# Sannolikheten är arean under täthetsfunktionen
+En primitiv funktion till \(\frac13e^{-t/3}\) är \(-e^{-t/3}\).
+a)
+# Integrera från 0 till 2
+$ P(t\lt2)=\left[-e^{-t/3}\right]_0^2=1-e^{-2/3}\approx0,49
+= Cirka 0,49.
+b)
+# Integrera från 2 till 4
+$ P(2\lt t\lt4)=\left[-e^{-t/3}\right]_2^4=e^{-2/3}-e^{-4/3}\approx0,25
+= Cirka 0,25.
+c)
+# Arean från 0 till \(a\) ska vara 0,25
+$ \left[-e^{-t/3}\right]_0^a=1-e^{-a/3}=0,25
+$ e^{-a/3}=0,75
+# Ta den naturliga logaritmen av båda leden
+$ a=-3\ln0,75\approx0,86
+= Cirka 0,86 minuter.
+## 4.537
+a)
+# Hela arean är 1, så räkna ut det som är kvar
+$ P(t\gt8)=1-\int_0^8\frac15e^{-t/5}\,dt=1-\left[-e^{-t/5}\right]_0^8
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ P(t\gt8)=1-\left(1-e^{-8/5}\right)=e^{-1,6}\approx0,20
+= Cirka 0,20.
+b)
+# Arean från 0 till \(a\) ska vara 0,50
+$ \left[-e^{-t/5}\right]_0^a=1-e^{-a/5}=0,50
+$ e^{-a/5}=0,50
+# Ta den naturliga logaritmen av båda leden
+$ a=-5\ln0,50\approx3,5
+Hälften av batterierna håller alltså kortare tid än 3,5 år, trots att medelvärdet är 5 år.
+= \(a\approx3,5\) år.
+## 4.538
+# Skriv sannolikheten som en area
+$ P(x\le15)=\int_0^{15}\frac1ae^{-x/a}\,dx=\left[-e^{-x/a}\right]_0^{15}=1-e^{-15/a}
+# Sannolikheten för mer än 15 m är 2 %
+$ P(x\gt15)=1-\left(1-e^{-15/a}\right)=e^{-15/a}=0,02
+# Ta den naturliga logaritmen av båda leden
+$ -\frac{15}{a}=\ln0,02
+$ a=-\frac{15}{\ln0,02}\approx3,83
+= Medelavståndet är cirka 3,83 m.
+## 4.540
+# Använd normalfördelningen i ett digitalt verktyg
+Medelvärdet är 22 och standardavvikelsen 5.
+a)
+# Mata in gränserna 22 och 27
+$ P(22\lt x\lt27)\approx0,34
+= Cirka 0,34.
+b)
+# Mata in gränserna 19 och 25
+$ P(19\lt x\lt25)\approx0,45
+= Cirka 0,45.
+c)
+# Mata in gränserna 18 och 26
+$ P(18\lt x\lt26)\approx0,58
+= Cirka 0,58.
+## 4.541
+a)
+# Uttryck gränserna i standardavvikelser
+$ 40=\mu-\sigma,\qquad60=\mu+\sigma
+# Läs av andelarna i normalfördelningskurvan
+$ 0,341+0,341\approx0,68
+= Cirka 0,68.
+b)
+# Halva arean ligger till höger om medelvärdet
+Mellan medelvärdet 50 och \(60=\mu+\sigma\) ligger 34,1 %.
+$ P(x\gt60)=0,5-0,341\approx0,16
+[G 4.541]
+= Cirka 0,16.
+## 4.542
+a)
+# Sannolikheten är arean under täthetsfunktionen
+$ P(t\le3)=\int_0^3\frac{1}{4,5}e^{-t/4,5}\,dt=\left[-e^{-t/4,5}\right]_0^3
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ P(t\le3)=1-e^{-3/4,5}\approx0,49
+= Cirka 0,49.
+b)
+# Uttryck gränsen i standardavvikelser
+$ 3=4,5-1,5=\mu-\sigma
+# Halva arean ligger till vänster om medelvärdet
+Mellan \(\mu-\sigma\) och \(\mu\) ligger 34,1 %.
+$ P(t\le3)=0,5-0,341\approx0,16
+= Cirka 0,16.
+c)
+# Använd den inversa normalfördelningen i ett digitalt verktyg
+Arean till vänster om \(a\) ska vara 0,10. Medelvärdet är 4,5 och standardavvikelsen 1,5.
+$ a\approx2,6
+= \(a\approx2,6\) år.
+## 4.543
+# Använd normalfördelningen i ett digitalt verktyg
+Medelvärdet är 266 och standardavvikelsen 16.
+a)
+# Mata in gränserna 240 och 280
+$ P(240\lt x\lt280)\approx0,76
+[G 4.543]
+= Cirka 0,76.
+b)
+# Mata in den undre gränsen 285
+$ P(x\gt285)\approx0,12
+= Cirka 0,12.
+## 4.544
+# Skriv om villkoret till en area till vänster
+Om 90 % lyser längre än \(X\) så lyser 10 % högst så länge.
+$ P(x\le X)=0,10
+[G 4.544]
+# Använd den inversa normalfördelningen i ett digitalt verktyg
+Medelvärdet är 800 och standardavvikelsen 39.
+$ X\approx750
+= Cirka 750 h.
+## 4.545
+# Fördela de 20 % som ligger utanför intervallet
+Intervallet är symmetriskt kring medelvärdet, så 10 % ligger under \(171-a\) och 10 % över \(171+a\).
+[G 4.545]
+# Använd den inversa normalfördelningen i ett digitalt verktyg
+Arean till vänster om \(171-a\) ska vara 0,10. Medelvärdet är 171 och standardavvikelsen 7.
+$ 171-a\approx162,03
+$ a\approx8,97
+= \(a\approx9,0\) cm.

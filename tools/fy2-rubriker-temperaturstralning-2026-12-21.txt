@@ -1,0 +1,265 @@
+## 4.7
+? Hur hör våglängden där strålningen är starkast ihop med temperaturen?
+# Wiens förskjutningslag: \(\lambda_{\text{max}}T=2,898\cdot10^{-3}\), lös ut \(\lambda_{\text{max}}\)
+$ \lambda_{\text{max}}=\frac{2,898\cdot10^{-3}}{3000}=966\cdot10^{-9}~m
+= Strålningen är starkast vid 970 nm. Det är infraröd strålning, utanför det synliga området.
+## 4.8
+? Hur många gånger högre är temperaturen hos B? Hur beror våglängden och effekten på temperaturen?
+# Wiens förskjutningslag: \(\lambda_{\text{max}}T=2,898\cdot10^{-3}\)
+Temperaturen hos B är dubbelt så hög. Våglängden är omvänt proportionell mot temperaturen och blir därför hälften så lång.
+# Stefan–Boltzmanns lag: \(P=\sigma AT^4\)
+Stjärnorna har lika stor yta. Effekten är då proportionell mot temperaturen upphöjd till fyra.
+$ 2^4=16
+= B har sitt maximum vid halva våglängden jämfört med A. B strålar ut 16 gånger större effekt.
+## 4.9
+? Vad gäller för den absorberade och den utstrålade effekten vid jämvikt?
+# Vid jämvikt strålar planeten ut lika mycket som den absorberar
+Planeten strålar alltså ut 240 W/m².
+# Stefan–Boltzmanns lag: \(M=\sigma T^4\), lös ut \(T\)
+$ T^4=\frac{240}{5,67\cdot10^{-8}}\approx4,233\cdot10^9
+$ T\approx255~K
+$ 255-273=-18\ ^\circ\mathrm{C}
+# En verklig planet är ingen perfekt svartkropp
+En atmosfär kan hålla kvar värmestrålning genom växthuseffekten och jämna ut temperaturen. Moln och is påverkar hur mycket av ljuset som reflekteras.
+= Jämviktstemperaturen är 255 K, alltså −18 °C. En verklig planet kan till exempel vara varmare på grund av växthuseffekten.
+## 4.24
+? Vid vilken våglängd strålar varje kropp starkast? I vilka delar av spektrumet ligger de?
+# Wiens förskjutningslag för solen: \(\lambda_{\text{max}}T=2,898\cdot10^{-3}\), lös ut \(\lambda_{\text{max}}\)
+$ \lambda_{\text{max}}=\frac{2,898\cdot10^{-3}}{5800}\approx5,00\cdot10^{-7}~m
+# Wiens förskjutningslag för människokroppen
+$ \lambda_{\text{max}}=\frac{2,898\cdot10^{-3}}{310}\approx9,35\cdot10^{-6}~m
+# Jämför med det synliga området
+Synligt ljus har våglängder mellan 400 nm och 700 nm. Kroppens strålning ligger långt utanför, i det infraröda området.
+= Solen strålar starkast vid 500 nm och kroppen vid 9,3 µm. Kroppen sänder nästan inget synligt ljus, så en värmekamera måste känna av infraröd strålning.
+## 4.54
+? Hur beror den utstrålade effekten per kvadratmeter på temperaturen?
+# Stefan–Boltzmanns lag: \(M=\sigma T^4\)
+$ M=5,67\cdot10^{-8}\cdot5800^4\approx6,42\cdot10^7~W/m^2
+= Varje kvadratmeter strålar ut 64 MW.
+## 4.59
+? Vad säger våglängden om temperaturen? Vad bestämmer hur mycket effekt en stjärna strålar ut?
+?a Hur hör våglängden där strålningen är starkast ihop med temperaturen?
+?b Hur hög är stjärnans temperatur? Hur beror luminositeten på radien och temperaturen?
+?c Hur stor är stjärnans totala effekt jämfört med solens? Strålar den bara vid en enda våglängd?
+# Wiens förskjutningslag: \(\lambda_{\text{max}}T=2,898\cdot10^{-3}\), lös ut \(T\)
+$ T=\frac{2,898\cdot10^{-3}}{290\cdot10^{-9}}\approx9990~K
+a)
+= Stjärnans yttemperatur är 9 990 K.
+b)
+# Luminositeten: \(L=4\pi R^2\sigma T^4\)
+Dela med solens luminositet. Då försvinner konstanterna.
+$ \frac{L}{L_{\text{sol}}}=2,4^2\cdot\left(\frac{9990}{5772}\right)^4\approx52
+= Stjärnans luminositet är 52 gånger solens.
+c)
+# Luminositeten: \(L=4\pi R^2\sigma T^4\)
+$ \frac{L}{L_{\text{sol}}}=2,4^2\cdot\left(\frac{9990}{5772}\right)^4\approx52
+# Stjärnan strålar vid många våglängder
+Maximum ligger i det ultravioletta området, men en stor del av strålningen är synligt ljus. Per kvadratmeter strålar en varmare stjärna mer än en svalare vid alla våglängder.
+= Nej. Stjärnan strålar ut mer synligt ljus än solen. Hur stark den ser ut från jorden beror också på avståndet.
+## 4.70
+? Hur beror den utstrålade effekten per kvadratmeter på temperaturen?
+# Stefan–Boltzmanns lag: \(M=\sigma T^4\)
+$ M=5,67\cdot10^{-8}\cdot3500^4\approx8,51\cdot10^6~W/m^2
+= Varje kvadratmeter strålar ut 8,51·10⁶ W.
+## 4.71
+? Vad är lika för stjärnorna? Hur beror effekten på temperaturen?
+# Stefan–Boltzmanns lag: \(P=\sigma AT^4\)
+Stjärnorna har lika stor yta. Effekten är då proportionell mot temperaturen upphöjd till fyra.
+$ \left(\frac{6000}{4000}\right)^4=1,5^4\approx5,06
+= Den varmare stjärnan strålar ut 5,06 gånger större effekt.
+## 4.322
+? Vad är lika för kropparna? Hur beror effekten på temperaturen?
+# Stefan–Boltzmanns lag: \(P=\sigma AT^4\)
+Kropparna har samma area. Effekten är då proportionell mot temperaturen upphöjd till fyra.
+$ 2^4=16
+= B strålar ut 16 gånger större effekt.
+## GY25-FY2-STR-01
+? Vad händer med jordens energi om lika mycket strålning går in som ut?
+# Jämvikt: lika mycket energi går ut som in
+Jordens medeltemperatur ändras inte. Då måste den utstrålade effekten vara lika stor som den absorberade.
+= Jorden måste stråla ut 240 W/m².
+## GY25-FY2-STR-02
+? Hur beror den utstrålade effekten på temperaturen? Hur mycket måste den öka?
+# Stefan–Boltzmanns lag: \(M=\sigma T^4\)
+Vid den nya jämvikten strålar planeten ut 4 % mer.
+$ \left(\frac{T_2}{T_1}\right)^4=1,04
+# Ta fjärde roten ur båda leden
+$ \frac{T_2}{T_1}=1,04^{1/4}\approx1,0099
+= Kvoten är 1,0099. Temperaturen ökar alltså med cirka 1 %.
+## GY25-FY2-STR-03
+? Vad händer med strålningen ut från jorden när växthuseffekten ökar? Vad händer sedan när temperaturen stiger?
+# Först blir det obalans
+När växthuseffekten ökar släpper atmosfären ut mindre värmestrålning till rymden. Den absorberade solstrålningen är nästan oförändrad. Då går det in mer energi än det går ut.
+# Temperaturen stiger
+Överskottet värmer jordytan, haven och atmosfären. En varmare yta strålar ut mer, enligt \(M=\sigma T^4\).
+# Ny jämvikt
+Uppvärmningen fortsätter tills lika mycket energi går ut som in.
+= Mindre strålning ut ger ett energiöverskott, och temperaturen stiger. Den slutar stiga när utstrålningen åter är lika stor som den absorberade solstrålningen.
+## 4.452
+? Hur beror den utstrålade effekten på temperaturen? Vilken enhet ska temperaturen ha?
+?a Hur många kelvin är temperaturerna? Hur beror effekten på dem?
+?b Hur mycket måste temperaturen i kelvin öka för att emittansen ska fördubblas?
+?c Hur mycket måste temperaturen i kelvin öka för att emittansen ska bli 1,10 gånger så stor?
+# Temperaturen i kelvin
+$ T_1=20+273=293~K
+a)
+# Stefan–Boltzmanns lag: \(P=\sigma AT^4\)
+Den nya temperaturen är 313 K. Effekten är proportionell mot \(T^4\).
+$ \left(\frac{313}{293}\right)^4\approx1,30
+= Den utstrålade effekten ökar med 30 %.
+b)
+# Stefan–Boltzmanns lag: \(M=\sigma T^4\)
+$ \left(\frac{T_2}{293}\right)^4=2
+$ T_2=293\cdot2^{1/4}\approx348~K
+$ 348-273=75\ ^\circ\mathrm{C}
+= Kroppen ska värmas till 75 °C.
+c)
+# Stefan–Boltzmanns lag: \(M=\sigma T^4\)
+$ \left(\frac{T_2}{293}\right)^4=1,10
+$ T_2=293\cdot1,10^{1/4}\approx300~K
+$ 300-273=27\ ^\circ\mathrm{C}
+= Kroppen ska värmas till 27 °C.
+## 4.457
+? Vad gäller för den absorberade och den utstrålade effekten per kvadratmeter?
+# Vägen strålar ut lika mycket som den tar emot
+Instrålningen är 800 W/m².
+# Stefan–Boltzmanns lag med emissionstalet: \(M=e\sigma T^4\), lös ut \(T\)
+$ T^4=\frac{800}{0,90\cdot5,67\cdot10^{-8}}\approx1,568\cdot10^{10}
+$ T\approx354~K
+$ 354-273=81\ ^\circ\mathrm{C}
+= Asfaltens temperatur är 81 °C.
+## 4.460
+? Vilka två effekter tar kulan emot? Vad gäller för dem vid jämvikt?
+# Klotets area: \(A=4\pi r^2\)
+$ A=4\pi\cdot0,025^2\approx7,854\cdot10^{-3}~m^2
+# Vid jämvikt är effekten ut lika stor som effekten in: \(\sigma AT^4=P+\sigma AT_0^4\)
+Kulan tar emot 100 W och dessutom strålning från omgivningen, som är 293 K.
+$ T^4=\frac{P}{\sigma A}+T_0^4
+$ T^4=\frac{100}{5,67\cdot10^{-8}\cdot7,854\cdot10^{-3}}+293^4\approx2,319\cdot10^{11}
+$ T\approx694~K
+$ 694-273=421\ ^\circ\mathrm{C}
+= Kulans yttemperatur är 421 °C.
+## 4.461
+? Vad är oförändrat hos glödtråden? Hur beror effekten på temperaturen?
+?a Vad är oförändrat hos glödtråden? Hur beror effekten på temperaturen?
+?b Hur hög är temperaturen när strålningen är starkast vid 2,0 µm? Hur beror effekten på temperaturen?
+a)
+# Stefan–Boltzmanns lag: \(P=\sigma AT^4\)
+Tråden är densamma, så effekten är proportionell mot \(T^4\).
+$ \left(\frac{T}{2700}\right)^4=\frac{40,0}{60,0}
+$ T=2700\cdot\left(\frac{40,0}{60,0}\right)^{1/4}\approx2440~K
+= Trådens temperatur är 2 440 K.
+b)
+# Wiens förskjutningslag: \(\lambda_{\text{max}}T=2,898\cdot10^{-3}\), lös ut \(T\)
+$ T=\frac{2,898\cdot10^{-3}}{2,0\cdot10^{-6}}=1449~K
+# Stefan–Boltzmanns lag: \(P=\sigma AT^4\)
+Tråden är densamma, så effekten är proportionell mot \(T^4\).
+$ P=60,0\cdot\left(\frac{1449}{2700}\right)^4\approx5,0~W
+= Lampan avger effekten 5,0 W.
+## 4.468
+? Hur beror den utstrålade effekten på temperaturen? Vilken enhet ska temperaturen ha?
+?a Hur många kelvin är temperaturerna? Hur beror effekten på dem?
+?b Hur många kelvin är temperaturerna? Hur beror effekten på dem?
+a)
+# Stefan–Boltzmanns lag: \(P=\sigma AT^4\)
+Temperaturen ska vara i kelvin. Effekten är proportionell mot \(T^4\).
+$ \left(\frac{273,15+34,0}{273,15+33,0}\right)^4\approx1,0131
+= Effekten ökar med 1,3 %.
+b)
+# Stefan–Boltzmanns lag: \(P=\sigma AT^4\)
+Temperaturen ska vara i kelvin. Effekten är proportionell mot \(T^4\).
+$ \left(\frac{273,15+34,0}{273,15+20,0}\right)^4\approx1,205
+= Effekten är 20,5 % större.
+## 4.470
+? Vilken yta fördelas solens effekt på vid jordens avstånd? Hur hör emittansen ihop med temperaturen?
+?a Vilken yta fördelas solens effekt på vid jordens avstånd?
+?b Hur stor är solens yta?
+?c Hur hör emittansen ihop med temperaturen?
+a)
+# Effekten fördelas på en sfär kring solen: \(P=I\cdot4\pi r^2\)
+$ P=1,35\cdot10^3\cdot4\pi\cdot(1,496\cdot10^{11})^2\approx3,80\cdot10^{26}~W
+= Solens totala utstrålade effekt är 3,8·10²⁶ W.
+b)
+# Emittansen är effekten per kvadratmeter: \(M=\dfrac{P}{4\pi R^2}\)
+$ M=\frac{3,80\cdot10^{26}}{4\pi\cdot(6,96\cdot10^8)^2}\approx6,24\cdot10^7~W/m^2
+= Solens emittans är 6,2·10⁷ W/m².
+c)
+# Stefan–Boltzmanns lag: \(M=\sigma T^4\), lös ut \(T\)
+$ T^4=\frac{6,24\cdot10^7}{5,67\cdot10^{-8}}\approx1,1005\cdot10^{15}
+$ T\approx5760~K
+= Solens yttemperatur är 5 760 K.
+## 4.471
+? Hur stor är sfärens yta? Hur beror effekten på temperaturen?
+?a Hur stor är sfärens yta? Hur beror effekten på temperaturen?
+?b Vilken temperatur bestämmer strålningen från omgivningen?
+?c Hur hör våglängden där strålningen är starkast ihop med temperaturen?
+a)
+# Klotets area: \(A=4\pi r^2\)
+$ A=4\pi\cdot0,100^2\approx0,12566~m^2
+# Stefan–Boltzmanns lag: \(P=\sigma AT^4\)
+$ P=5,67\cdot10^{-8}\cdot0,12566\cdot800^4\approx2920~W
+= Sfären strålar ut 2 920 W.
+b)
+# Klotets area: \(A=4\pi r^2\)
+$ A=4\pi\cdot0,100^2\approx0,12566~m^2
+# Stefan–Boltzmanns lag för omgivningens temperatur: \(P=\sigma AT^4\)
+$ T=273,15+23,0=296,15~K
+$ P=5,67\cdot10^{-8}\cdot0,12566\cdot296,15^4\approx54,8~W
+= Från omgivningen strålar det in 54,8 W.
+c)
+# Wiens förskjutningslag: \(\lambda_{\text{max}}T=2,898\cdot10^{-3}\), lös ut \(\lambda_{\text{max}}\)
+$ \lambda_{\text{max}}=\frac{2,898\cdot10^{-3}}{800}\approx3,62\cdot10^{-6}~m
+= Strålningen har sitt maximum vid 3,62·10⁻⁶ m.
+## 4.472
+? Hur stor är kubens yta? Hur många kelvin är temperaturen?
+?a Hur stor är kubens yta? Hur många kelvin är temperaturen?
+?b Hur hör våglängden där strålningen är starkast ihop med temperaturen?
+# Temperaturen i kelvin
+$ T=800+273=1073~K
+a)
+# Kubens area är sex kvadrater
+$ A=6\cdot0,20^2=0,24~m^2
+# Stefan–Boltzmanns lag: \(P=\sigma AT^4\)
+$ P=5,67\cdot10^{-8}\cdot0,24\cdot1073^4\approx1,8\cdot10^4~W
+= Kuben strålar ut 18 kW.
+b)
+# Wiens förskjutningslag: \(\lambda_{\text{max}}T=2,898\cdot10^{-3}\), lös ut \(\lambda_{\text{max}}\)
+$ \lambda_{\text{max}}=\frac{2,898\cdot10^{-3}}{1073}\approx2,7\cdot10^{-6}~m
+= Strålningen har sitt maximum vid 2,7·10⁻⁶ m.
+## 4.473
+? Hur påverkar emissionstalet strålningen? Hur hör våglängden ihop med temperaturen?
+?a Hur beror emittansen på temperaturen? Hur påverkar emissionstalet den?
+?b Hur hör våglängden där strålningen är starkast ihop med temperaturen?
+a)
+# Stefan–Boltzmanns lag med emissionstalet: \(M=e\sigma T^4\)
+$ M=0,85\cdot5,67\cdot10^{-8}\cdot2500^4\approx1,9\cdot10^6~W/m^2
+= Trådens emittans är 1,9·10⁶ W/m².
+b)
+# Wiens förskjutningslag: \(\lambda_{\text{max}}T=2,898\cdot10^{-3}\), lös ut \(\lambda_{\text{max}}\)
+$ \lambda_{\text{max}}=\frac{2,898\cdot10^{-3}}{2500}\approx1,16\cdot10^{-6}~m
+= Strålningen har sitt maximum vid 1,2·10⁻⁶ m.
+## 4.474
+? Hur hör våglängden där strålningen är starkast ihop med temperaturen?
+?a Hur hör våglängden där strålningen är starkast ihop med temperaturen?
+?b Hur skriver du 15 miljoner som en tiopotens?
+?c Hur hör våglängden där strålningen är starkast ihop med temperaturen?
+a)
+# Wiens förskjutningslag: \(\lambda_{\text{max}}T=2,898\cdot10^{-3}\), lös ut \(\lambda_{\text{max}}\)
+$ \lambda_{\text{max}}=\frac{2,898\cdot10^{-3}}{5800}\approx5,0\cdot10^{-7}~m
+= Intensiteten är störst vid 5,0·10⁻⁷ m.
+b)
+# Wiens förskjutningslag: \(\lambda_{\text{max}}T=2,898\cdot10^{-3}\), lös ut \(\lambda_{\text{max}}\)
+$ \lambda_{\text{max}}=\frac{2,898\cdot10^{-3}}{15\cdot10^6}\approx1,9\cdot10^{-10}~m
+= Intensiteten är störst vid 1,9·10⁻¹⁰ m.
+c)
+# Wiens förskjutningslag: \(\lambda_{\text{max}}T=2,898\cdot10^{-3}\), lös ut \(\lambda_{\text{max}}\)
+$ \lambda_{\text{max}}=\frac{2,898\cdot10^{-3}}{2,7}\approx1,07\cdot10^{-3}~m
+= Intensiteten är störst vid 1,1·10⁻³ m.
+## 4.477
+? Hur många gånger högre temperatur ger 16 gånger större emittans?
+# Stefan–Boltzmanns lag: \(M=\sigma T^4\)
+Eftersom \(2^4=16\) har den andra stjärnan dubbelt så hög temperatur.
+# Wiens förskjutningslag: \(\lambda_{\text{max}}T=2,898\cdot10^{-3}\)
+Dubbelt så hög temperatur ger halva våglängden.
+$ \lambda_{\text{max}}=\frac{28}{2}=14~\mu m
+= Den andra stjärnan har sitt maximum vid 1,4·10⁻⁵ m.

@@ -1,0 +1,282 @@
+## 2.29
+? Vad är \(u\), \(u'\), \(v\) och \(v'\)? Förenkla täljaren när du har satt in dem.
+# Kvotregeln: \(\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\)
+$ u=3x-1\qquad u'=3
+$ v=2x+5\qquad v'=2
+$ f'(x)=\frac{3(2x+5)-(3x-1)\cdot2}{(2x+5)^2}
+# Förenkla täljaren
+$ f'(x)=\frac{6x+15-6x+2}{(2x+5)^2}=\frac{17}{(2x+5)^2}
+## 2.50
+? En tangent bestäms av en punkt och en lutning. Vilken regel behövs för att derivera funktionen?
+# Bestäm tangentpunktens \(y\)-koordinat
+$ y(1)=\frac{1}{1^2+1}=\frac12
+# Kvotregeln: \(\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\)
+$ y'=\frac{1\cdot(x^2+1)-x\cdot2x}{(x^2+1)^2}=\frac{1-x^2}{(x^2+1)^2}
+# Bestäm lutningen för \(x=1\)
+$ y'(1)=\frac{1-1}{2^2}=0
+# En tangent med lutningen 0 är horisontell
+$ y=\frac12
+## 2.434
+? Dela varje term i täljaren med \(x\). Då kan du derivera term för term.
+# Skriv kvoten som två termer
+$ f(x)=\frac{x^3}{x}+\frac4x=x^2+4x^{-1}
+# Derivera: \(\left(x^n\right)'=nx^{n-1}\)
+$ f'(x)=2x-4x^{-2}=2x-\frac{4}{x^2}
+= \(f'(x)=2x-\frac{4}{x^2}\).
+## 2.57
+? Vad är \(u\), \(u'\), \(v\) och \(v'\) i varje uttryck? Vilken trigonometrisk formel förenklar täljaren i c)?
+a)
+# Kvotregeln: \(\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\)
+$ f'(x)=\frac{\frac1x\cdot x-\ln x\cdot1}{x^2}
+$ f'(x)=\frac{1-\ln x}{x^2}
+b)
+# Kvotregeln: \(\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\)
+$ g'(x)=\frac{2x\cdot e^x-x^2\cdot e^x}{(e^x)^2}
+# Bryt ut \(e^x\) och förkorta
+$ g'(x)=\frac{e^x(2x-x^2)}{e^{2x}}=e^{-x}(2x-x^2)
+c)
+# Kvotregeln: \(\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\)
+$ h'(x)=\frac{\cos x\cdot\cos x-\sin x\cdot(-\sin x)}{\cos^2x}
+# Trigonometriska ettan: \(\sin^2x+\cos^2x=1\)
+$ h'(x)=\frac{\cos^2x+\sin^2x}{\cos^2x}=\frac{1}{\cos^2x}
+## 2.80
+? Vad är \(u\), \(u'\), \(v\) och \(v'\) i varje uttryck?
+a)
+# Kvotregeln: \(\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\)
+$ f'(x)=\frac{2x(x+1)-(x^2+3)\cdot1}{(x+1)^2}
+$ f'(x)=\frac{x^2+2x-3}{(x+1)^2}
+= \(f'(x)=\frac{x^2+2x-3}{(x+1)^2}\).
+b)
+# Kvotregeln: \(\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\)
+$ g'(x)=\frac{\cos x\cdot x-\sin x\cdot1}{x^2}
+$ g'(x)=\frac{x\cos x-\sin x}{x^2}
+c)
+# Kvotregeln: \(\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\)
+$ h'(x)=\frac{1\cdot(x+2)-x\cdot1}{(x+2)^2}
+$ h'(x)=\frac{2}{(x+2)^2}
+d)
+# Kvotregeln: \(\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\)
+$ p'(x)=\frac{e^x(1+e^x)-e^x\cdot e^x}{(1+e^x)^2}
+$ p'(x)=\frac{e^x}{(1+e^x)^2}
+## 2.436
+? Vad är \(u\), \(u'\), \(v\) och \(v'\)? Vilken faktor kan du bryta ut i täljaren?
+# Kvotregeln: \(\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\)
+$ f'(x)=\frac{e^x\cdot x-e^x\cdot1}{x^2}
+# Bryt ut \(e^x\)
+$ f'(x)=\frac{e^x(x-1)}{x^2}
+## 2.89
+? Täljaren kan i sig kräva kedjeregeln eller produktregeln. Vilka faktorer kan du bryta ut efter deriveringen?
+a)
+# Kvotregeln: \(\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\)
+$ \frac{2(x+1)(x^2+1)-(x+1)^2\cdot2x}{(x^2+1)^2}
+# Bryt ut \(2(x+1)\) i täljaren
+$ \frac{2(x+1)(x^2+1-x^2-x)}{(x^2+1)^2}=\frac{2(x+1)(1-x)}{(x^2+1)^2}
+b)
+# Kvotregeln: \(\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\)
+$ \frac{2e^{2x}(x+1)-e^{2x}\cdot1}{(x+1)^2}
+# Bryt ut \(e^{2x}\)
+$ \frac{e^{2x}(2x+2-1)}{(x+1)^2}=\frac{e^{2x}(2x+1)}{(x+1)^2}
+c)
+# Kvotregeln: \(\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\)
+$ \frac{-\sin x(1+\sin x)-\cos x\cdot\cos x}{(1+\sin x)^2}
+# Trigonometriska ettan: \(\sin^2x+\cos^2x=1\)
+$ \frac{-\sin x-(\sin^2x+\cos^2x)}{(1+\sin x)^2}=\frac{-(1+\sin x)}{(1+\sin x)^2}=-\frac{1}{1+\sin x}
+= \(-\frac{1}{1+\sin x}\).
+d)
+# Derivera täljaren med produktregeln
+$ (x\ln x)'=1\cdot\ln x+x\cdot\frac1x=\ln x+1
+# Kvotregeln: \(\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\)
+$ \frac{(\ln x+1)(x+1)-x\ln x\cdot1}{(x+1)^2}
+$ \frac{x\ln x+\ln x+x+1-x\ln x}{(x+1)^2}=\frac{x+\ln x+1}{(x+1)^2}
+## 2.102
+? Vad är \(u\), \(u'\), \(v\) och \(v'\) i varje uttryck?
+a)
+# Kvotregeln: \(\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\)
+$ \frac{1\cdot(x-1)-(x+1)\cdot1}{(x-1)^2}=-\frac{2}{(x-1)^2}
+b)
+# Kvotregeln: \(\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\)
+$ \frac{-\sin x\cdot x-\cos x\cdot1}{x^2}=-\frac{x\sin x+\cos x}{x^2}
+= \(-\frac{x\sin x+\cos x}{x^2}\).
+c)
+# Kvotregeln: \(\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\)
+$ \frac{3x^2\cdot e^x-x^3\cdot e^x}{(e^x)^2}
+# Bryt ut \(e^x\) och förkorta
+$ \frac{e^x(3x^2-x^3)}{e^{2x}}=e^{-x}(3x^2-x^3)
+= \(e^{-x}(3x^2-x^3)\).
+d)
+# Kvotregeln: \(\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\)
+$ \frac{\frac1x\cdot x^2-\ln x\cdot2x}{(x^2)^2}
+# Bryt ut \(x\) och förkorta
+$ \frac{x(1-2\ln x)}{x^4}=\frac{1-2\ln x}{x^3}
+= \(\frac{1-2\ln x}{x^3}\).
+## 2.437
+? Vad är \(u\), \(u'\), \(v\) och \(v'\)? Var noga med tecknen i täljaren.
+# Kvotregeln: \(\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\)
+$ f'(x)=\frac{1\cdot(x+1)-(x-1)\cdot1}{(x+1)^2}
+$ f'(x)=\frac{x+1-x+1}{(x+1)^2}=\frac{2}{(x+1)^2}
+= \(f'(x)=\frac{2}{(x+1)^2}\).
+## 2.118
+? Skriv först upp kvotregeln med \(u\) och \(v\). Sätt sedan in de givna värdena.
+# Kvotregeln: \(\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\)
+# Sätt in värdena för \(x=1\)
+$ \frac{3\cdot4-2\cdot(-1)}{4^2}=\frac{14}{16}=\frac78
+## 2.135
+? Vad är \(u\), \(u'\), \(v\) och \(v'\)? En tangent bestäms av en punkt och en lutning.
+a)
+# Kvotregeln: \(\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\)
+$ f'(x)=\frac{\frac1x\cdot(x+1)-\ln x\cdot1}{(x+1)^2}
+$ f'(x)=\frac{\frac{x+1}{x}-\ln x}{(x+1)^2}
+b)
+# Bestäm tangentpunktens \(y\)-koordinat
+$ f(1)=\frac{\ln1}{1+1}=0
+# Bestäm lutningen \(f'(1)\) med \(f'(x)=\frac{\frac{x+1}{x}-\ln x}{(x+1)^2}\)
+$ f'(1)=\frac{2-0}{2^2}=\frac12
+# Tangentens ekvation: \(y-y_1=k(x-x_1)\)
+$ y-0=\frac12(x-1)
+## 2.152
+? Du kan använda kvotregeln, men det går fortare om du skriver funktionen som en potens.
+# Skriv om som en potens
+$ f(x)=(1+e^{-x})^{-1}
+# Kedjeregeln: \(\left(u^n\right)'=nu^{n-1}\cdot u'\)
+$ f'(x)=-(1+e^{-x})^{-2}\cdot(-e^{-x})
+$ f'(x)=\frac{e^{-x}}{(1+e^{-x})^2}
+## 2.154
+? Du kan förenkla funktionen före deriveringen eller använda kvotregeln. Jämför med vad som händer om du delar derivatorna med varandra.
+a)
+# Skriv kvoten som två termer
+$ f(x)=\frac{x^2}{x}+\frac1x=x+x^{-1}
+# Derivera: \(\left(x^n\right)'=nx^{n-1}\)
+$ f'(x)=1-x^{-2}=1-\frac{1}{x^2}
+b)
+# Jämför med att dela derivatorna
+$ \frac{(x^2+1)'}{(x)'}=\frac{2x}{1}=2x
+Det är inte samma sak som derivatan \(1-\frac{1}{x^2}\).
+# Kvotregeln: \(\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\)
+Både täljaren och nämnaren ändras när \(x\) ändras. Därför behövs båda termerna \(u'v\) och \(uv'\).
+## 2.177
+? Vad är \(u\), \(u'\), \(v\) och \(v'\)? Vilken trigonometrisk formel förenklar täljaren?
+# Kvotregeln: \(\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\)
+$ f'(x)=\frac{\cos x(1+\cos x)-\sin x\cdot(-\sin x)}{(1+\cos x)^2}
+# Trigonometriska ettan: \(\sin^2x+\cos^2x=1\)
+$ f'(x)=\frac{\cos x+\cos^2x+\sin^2x}{(1+\cos x)^2}=\frac{1+\cos x}{(1+\cos x)^2}
+$ f'(x)=\frac{1}{1+\cos x}
+## 2.440
+? Faktorisera täljaren. Vilket värde på \(x\) var otillåtet från början?
+a)
+# Faktorisera täljaren och förkorta
+$ f(x)=\frac{(x-1)(x+1)}{x-1}=x+1,\qquad x\ne1
+# Derivera
+$ f'(x)=1
+b)
+# Undersök nämnaren i den ursprungliga funktionen
+För \(x=1\) är nämnaren \(1-1=0\), och division med 0 är inte definierad. Uttrycket \(x+1\) är bara lika med \(f(x)\) när \(x\ne1\).
+## 2.217
+? Vad är \(u\), \(u'\), \(v\) och \(v'\)? Sätt parentes runt \(u\) när du multiplicerar med \(v'\).
+# Kvotregeln: \(\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\)
+$ f'(x)=\frac{2x(x+1)-(x^2+1)\cdot1}{(x+1)^2}
+$ f'(x)=\frac{x^2+2x-1}{(x+1)^2}
+## 2.229
+ihop
+? Vilken ekvation ger \(f(1)=4\)? Derivera sedan funktionen och använd det andra villkoret.
+= \(a=10\) och \(b=-2\).
+# Använd villkoret \(f(1)=4\)
+$ \frac{a+b}{2}=4
+$ a+b=8
+# Kvotregeln: \(\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\)
+$ f'(x)=\frac{a(x+1)-(ax+b)\cdot1}{(x+1)^2}=\frac{a-b}{(x+1)^2}
+# Använd villkoret \(f'(1)=3\)
+$ \frac{a-b}{4}=3
+$ a-b=12
+# Addera ekvationerna och lös ut \(a\) och \(b\)
+$ 2a=20
+$ a=10
+$ b=8-10=-2
+a)
+= \(a=10\).
+b)
+= \(b=-2\).
+## 2.239
+? Täljaren \(x^2e^x\) är själv en produkt. Vilken faktor kan du bryta ut i täljaren till sist?
+# Derivera täljaren med produktregeln
+$ (x^2e^x)'=2xe^x+x^2e^x
+# Kvotregeln: \(\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\)
+$ f'(x)=\frac{(2xe^x+x^2e^x)(x+1)-x^2e^x\cdot1}{(x+1)^2}
+# Bryt ut \(xe^x\) i täljaren
+$ (2+x)(x+1)-x=x^2+2x+2
+$ f'(x)=\frac{xe^x(x^2+2x+2)}{(x+1)^2}
+## 2.257
+? Vad är \(u\), \(u'\), \(v\) och \(v'\)? Vilket tecken har täljaren och nämnaren i derivatan?
+a)
+# Kvotregeln: \(\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\)
+$ f'(x)=\frac{2x(x^2+1)-x^2\cdot2x}{(x^2+1)^2}
+$ f'(x)=\frac{2x}{(x^2+1)^2}
+b)
+# Funktionen är växande där \(f'(x)\gt0\)
+$ f'(x)=\frac{2x}{(x^2+1)^2}
+För \(x\gt0\) är \(2x\) positivt. Nämnaren är en kvadrat och alltid positiv.
+## 2.413
+? Vad är \(u\), \(u'\), \(v\) och \(v'\)? Derivera innan du sätter in \(x=1\).
+# Kvotregeln: \(\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\)
+$ f'(x)=\frac{2x(x+1)-(x^2+5)\cdot1}{(x+1)^2}
+# Sätt in \(x=1\)
+$ f'(1)=\frac{2\cdot2-6}{2^2}=-\frac24=-\frac12
+= \(f'(1)=-\frac12\).
+## 2.549
+? Pröva med \(f(x)=\frac{x}{1}=x\), vars derivata är 1. Vilket alternativ ger rätt svar?
+# Kvotregeln: \(\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\)
+Ordningen i täljaren spelar roll. Termen med \(u'\) kommer först och följs av ett minustecken.
+# Pröva med \(u=x\) och \(v=1\)
+$ \frac{u'v-uv'}{v^2}=\frac{1\cdot1-x\cdot0}{1^2}=1
+Det stämmer med derivatan av \(f(x)=x\). Med täljaren \(uv'-u'v\) blir svaret i stället \(-1\).
+## 2.550
+? Täljaren är en konstant. Vad blir då \(u'\)?
+# Kvotregeln: \(\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\)
+$ u=1\qquad u'=0
+$ v=x+1\qquad v'=1
+$ f'(x)=\frac{0\cdot(x+1)-1\cdot1}{(x+1)^2}=-\frac{1}{(x+1)^2}
+## 2.551
+? Bestäm \(u\), \(u'\), \(v\) och \(v'\). Förenkla täljaren innan du sätter in \(x=0\).
+# Kvotregeln: \(\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\)
+$ u=x\qquad u'=1
+$ v=x+1\qquad v'=1
+$ f'(x)=\frac{1\cdot(x+1)-x\cdot1}{(x+1)^2}=\frac{1}{(x+1)^2}
+# Sätt in \(x=0\)
+$ f'(0)=\frac{1}{1^2}=1
+## 2.552
+? Sätt parentes runt \(x+1\) när du multiplicerar med \(v'\).
+# Kvotregeln: \(\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\)
+$ u=x+1\qquad u'=1
+$ v=x\qquad v'=1
+$ f'(x)=\frac{1\cdot x-(x+1)\cdot1}{x^2}=-\frac{1}{x^2}
+# Kontrollera genom att derivera term för term
+$ f(x)=1+x^{-1}
+$ f'(x)=-x^{-2}=-\frac{1}{x^2}
+## 2.569
+? Derivera och undersök derivatans tecken. Vad händer med \(f(x)\) när \(|x|\) blir stort?
+# Kvotregeln: \(\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\)
+$ f'(x)=\frac{1\cdot(x^2+4)-x\cdot2x}{(x^2+4)^2}=\frac{4-x^2}{(x^2+4)^2}
+# Bestäm derivatans nollställen
+$ 4-x^2=0
+$ x=\pm2
+# Undersök derivatans tecken
+% f x: - -2 + 2 -
+# Jämför maximivärdet med värdena långt ut
+$ f(2)=\frac{2}{2^2+4}=\frac14
+För \(x\lt-2\) är \(f(x)\) negativ, och \(f(x)\to0\) när \(|x|\) blir stort. Därför är \(\frac14\) det största värdet.
+[G 2.569]
+= Största värdet är \(\frac14\) och antas för \(x=2\).
+## 2.581
+? Faktorisera täljaren i derivatan och undersök tecknet i varje intervall. Var är funktionen inte definierad?
+# Kvotregeln: \(\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\)
+$ f'(x)=\frac{2x(x-2)-(x^2-3)\cdot1}{(x-2)^2}=\frac{x^2-4x+3}{(x-2)^2}
+# Faktorisera täljaren för att hitta nollställena
+$ f'(x)=\frac{(x-1)(x-3)}{(x-2)^2}=0
+$ x_1=1\qquad x_2=3
+# Undersök derivatans tecken
+Nämnaren är positiv för \(x\ne2\). Derivatan är positiv för \(x\lt1\), negativ mellan 1 och 3 (utom i \(x=2\), där funktionen inte är definierad) och positiv för \(x\gt3\).
+# Bestäm \(y\)-koordinaterna
+$ f(1)=\frac{1-3}{1-2}=2
+$ f(3)=\frac{9-3}{3-2}=6
+Maximivärdet är mindre än minimivärdet. Det går, eftersom punkterna ligger på var sin sida om asymptoten \(x=2\).
+[G 2.581]
+= Maximipunkten är \((1, 2)\) och minimipunkten är \((3, 6)\).

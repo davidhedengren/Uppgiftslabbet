@@ -1,0 +1,649 @@
+## 3.10
+a)
+# Volymen är arean under flödesgrafen
+Dela området i en triangel (0–2 min), en rektangel (2–6 min) och en parallelltrapets (6–10 min).
+$ \frac{2\cdot12}{2}=12
+$ 4\cdot12=48
+$ \frac{12+4}{2}\cdot4=32
+# Addera delarna
+$ 12+48+32=92
+= 92 liter.
+b)
+# Medelflödet är volymen delad med tiden
+$ \frac{92}{10}=9,2
+= 9,2 liter/min.
+## 3.17
+a)
+# Effekten är störst när \(P'(t)=0\)
+$ P(t)=25,2t-4,2t^2
+$ P'(t)=25,2-8,4t=0
+$ t=3
+Grafen är en parabel som är öppen nedåt, så det är ett maximum.
+b)
+# Energin är integralen av effekten
+$ E=\int_0^6\left(25,2t-4,2t^2\right)dt=\left[12,6t^2-1,4t^3\right]_0^6
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ E=12,6\cdot36-1,4\cdot216=453,6-302,4=151,2
+Effekt i kW och tid i h ger energin i kWh.
+## 3.26
+# Sträckan är integralen av hastigheten
+$ s=\int_0^6\left(4+0,5t^2\right)dt=\left[4t+\frac{t^3}{6}\right]_0^6
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ s=24+36-0=60
+## 3.27
+# Integrera accelerationen för att få hastigheten
+$ v(t)=\int(6t-12)\,dt=3t^2-12t+C
+# Använd \(v(0)=9\)
+$ C=9
+$ v(t)=3t^2-12t+9
+# Ta reda på när partikeln vänder: \(v(t)=0\)
+$ 3t^2-12t+9=3(t-1)(t-3)=0
+$ t=1\quad\text{eller}\quad t=3
+# Beräkna läget vid vändpunkterna
+$ s(t)=t^3-6t^2+9t
+$ s(0)=0,\qquad s(1)=4,\qquad s(3)=0,\qquad s(4)=4
+# Lägg ihop sträckorna mellan vändpunkterna
+$ 4+4+4=12
+## 3.35
+? Kalla intervallets mittpunkt \(m\) och halva längden \(h\). Vad ger villkoret att integralen är 0 för samband mellan \(m\) och \(h\)?
+# Bestäm en primitiv funktion
+$ F(x)=3x^2-\frac{x^3}{3}
+Villkoret är \(F(b)=F(a)\).
+# Skriv \(a=m-h\) och \(b=m+h\)
+Då är \(m\) intervallets mittpunkt och \(2h\) dess längd.
+$ F(m+h)-F(m-h)=12mh-2m^2h-\frac{2h^3}{3}
+# Sätt integralen lika med 0 och dela med \(2h\)
+$ 6m-m^2-\frac{h^2}{3}=0
+$ h^2=3(6m-m^2)
+# Gör \(6m-m^2\) så stort som möjligt
+$ 6m-m^2=9-(m-3)^2
+Det största värdet är 9, och det fås när \(m=3\).
+$ h^2=27\quad\Rightarrow\quad h=3\sqrt3
+# Längden är \(2h\)
+$ b-a=2\cdot3\sqrt3=6\sqrt3
+## 3.37
+# Beräkna integralen uttryckt i \(a\)
+$ F(a)=\left[4x-\frac{x^3}{3}\right]_a^{a+2}
+$ F(a)=8-\frac{(a+2)^3-a^3}{3}=8-\frac{6a^2+12a+8}{3}
+$ F(a)=\frac{16}{3}-2a^2-4a
+# Derivera och sätt \(F'(a)=0\)
+$ F'(a)=-4a-4=0\quad\Leftrightarrow\quad a=-1
+% F a: + -1 -
+# Beräkna det största värdet
+$ F(-1)=\frac{16}{3}-2+4=\frac{22}{3}
+= Integralen är störst när \(a=-1\). Det största värdet är \(\frac{22}{3}\).
+## 3.51
+a)
+# Vattenmängden är minst när \(q(t)\) byter från minus till plus
+$ 3t-6=0\quad\Leftrightarrow\quad t=2
+Före \(t=2\) är \(q(t)\) negativ, och efter är den positiv.
+= Efter 2 h.
+b)
+# Vattenmängden är startvärdet plus integralen av \(q(t)\)
+$ V(2)=120+\int_0^2(3t-6)\,dt=120+\left[1,5t^2-6t\right]_0^2
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ V(2)=120+6-12=114
+= 114 m³.
+c)
+# Startvärdet plus integralen över alla 8 timmar
+$ V(8)=120+\int_0^8(3t-6)\,dt=120+\left[1,5t^2-6t\right]_0^8
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ V(8)=120+96-48=168
+= 168 m³.
+## 3.244
+# Regnmängden är integralen av intensiteten
+$ R=\int_0^{10}\left(3,2\sin\left(\frac{\pi t}{10}\right)+0,4t\right)dt
+# Bestäm en primitiv funktion
+$ R=\left[-\frac{32}{\pi}\cos\left(\frac{\pi t}{10}\right)+0,2t^2\right]_0^{10}
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ R=\frac{32}{\pi}+20-\left(-\frac{32}{\pi}+0\right)=20+\frac{64}{\pi}\approx40,37
+= Det faller cirka 40,37 mm regn.
+## 3.469
+# Dosen är integralen av hastigheten i mg/min
+$ D=\int_0^8(6+0,5t)\,dt=\left[6t+0,25t^2\right]_0^8
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ D=48+16-0=64
+## 3.55
+a)
+# Förflyttningen är integralen av hastigheten
+$ \int_0^5\left(3t^2-12t+9\right)dt=\left[t^3-6t^2+9t\right]_0^5
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ 125-150+45-0=20
+b)
+# Ta reda på när partikeln vänder: \(v(t)=0\)
+$ 3t^2-12t+9=3(t-1)(t-3)=0
+$ t=1\quad\text{eller}\quad t=3
+# Beräkna läget med \(s(t)=t^3-6t^2+9t\)
+$ s(0)=0,\qquad s(1)=4,\qquad s(3)=0,\qquad s(5)=20
+# Lägg ihop sträckorna mellan vändpunkterna
+$ 4+4+20=28
+## 3.61
+# Volymen är integralen av flödet
+$ V=\int_0^8(20+3t)\,dt=\left[20t+1,5t^2\right]_0^8
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ V=160+96-0=256
+## 3.69
+# Energin är integralen av effekten
+$ E=\int_0^{12}600\sin\left(\frac{\pi t}{12}\right)dt
+# Primitiv funktion till \(\sin(kx)\): \(-\frac{\cos(kx)}{k}\)
+$ E=\left[-\frac{7200}{\pi}\cos\left(\frac{\pi t}{12}\right)\right]_0^{12}
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ E=\frac{7200}{\pi}+\frac{7200}{\pi}=\frac{14400}{\pi}\approx4584
+# Skriv om från Wh till kWh
+4 584 Wh är cirka 4,58 kWh.
+= Cirka 4,58 kWh.
+## 3.70
+# Förflyttningen är integralen av hastigheten
+$ s=\int_0^3\left(3t^2-6t+4\right)dt=\left[t^3-3t^2+4t\right]_0^3
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ s=27-27+12-0=12
+## 3.476
+? Effekt är energi per tid. Hur får du energin när effekten ändras hela tiden?
+# Energin är integralen av effekten
+$ E=\int_0^4(200+50t)\,dt=\left[200t+25t^2\right]_0^4
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ E=800+400-0=1200
+Effekt i W och tid i s ger energin i J.
+## 3.79
+? Kalla en primitiv funktion \(F(x)\). Då betyder \(C=0\) att \(F(a)=F(b)\). Var växer och var avtar \(F\)?
+# Bestäm en primitiv funktion
+$ (x-1)(5-x)=-x^2+6x-5
+$ F(x)=-\frac{x^3}{3}+3x^2-5x
+Villkoret \(C=0\) betyder att \(F(a)=F(b)\).
+# Se var \(F\) växer och avtar: \(F'(x)=(x-1)(5-x)\)
+% F x: - 1 + 5 -
+Två punkter med samma värde ligger på olika sidor om \(x=1\) eller \(x=5\). Avståndet är störst när en av dem ligger i intervallets ände, \(x=0\) eller \(x=6\).
+# Prova \(a=0\): \(F(b)=F(0)=0\)
+$ -\frac{b^3}{3}+3b^2-5b=0
+Dela med \(b\) och multiplicera med \(-3\).
+$ b^2-9b+15=0
+$ b=\frac92\pm\sqrt{\frac{81}{4}-15}=\frac{9\pm\sqrt{21}}{2}
+Bara \(b=\frac{9-\sqrt{21}}{2}\approx2,21\) ligger i intervallet.
+# Prova \(b=6\)
+Parabeln är symmetrisk kring \(x=3\), så det fallet ger samma längd.
+## 3.81
+? Bilda nettoflödet, alltså inflödet minus utflödet. Vad händer med volymen när nettoflödet byter tecken?
+# Nettoflödet är inflödet minus utflödet
+$ V'(t)=(12+2t)-4t=12-2t
+# Volymen är störst när \(V'(t)\) byter från plus till minus
+$ 12-2t=0\quad\Leftrightarrow\quad t=6
+% V t: + 6 -
+# Lägg startvolymen till integralen av nettoflödet
+$ V(6)=100+\int_0^6(12-2t)\,dt=100+\left[12t-t^2\right]_0^6
+$ V(6)=100+72-36=136
+## 3.83
+a)
+# Volymen är integralen av flödet
+$ \int_0^{10}(30-2t)\,dt=\left[30t-t^2\right]_0^{10}
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ 300-100-0=200
+b)
+# Lägg till startvolymen 200 liter
+Det rinner in \(\int_0^{10}(30-2t)\,dt=200\) liter.
+$ 200+200=400
+## 3.245
+# Energin är integralen av effekten
+$ E=\int_0^8\left(2,5+1,2\sin\left(\frac{\pi t}{6}\right)+0,08t^2\right)dt
+# Bestäm en primitiv funktion term för term
+$ E=\left[2,5t-\frac{7,2}{\pi}\cos\left(\frac{\pi t}{6}\right)+\frac{0,08t^3}{3}\right]_0^8
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ E=20+\frac{3,6}{\pi}+\frac{40,96}{3}-\left(-\frac{7,2}{\pi}\right)\approx37,1
+Effekt i kW och tid i h ger energin i kWh.
+= Cirka 37,1 kWh.
+## 3.84
+# Energin är integralen av effekten
+$ E=\int_0^{10}900\sin\left(\frac{\pi t}{10}\right)dt
+# Primitiv funktion till \(\sin(kx)\): \(-\frac{\cos(kx)}{k}\)
+$ E=\left[-\frac{9000}{\pi}\cos\left(\frac{\pi t}{10}\right)\right]_0^{10}
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ E=\frac{9000}{\pi}+\frac{9000}{\pi}=\frac{18000}{\pi}\approx5730
+# Skriv om från Wh till kWh
+5 730 Wh är cirka 5,73 kWh.
+= Cirka 5,73 kWh.
+## 3.87
+# Volymen är arean under flödesgrafen
+De första 4 minuterna är en rektangel och de nästa 4 en parallelltrapets.
+$ 4\cdot50=200
+$ \frac{50+20}{2}\cdot4=140
+# Addera delarna
+$ 200+140=340
+= 340 liter.
+## 3.89
+# Bestäm en primitiv funktion till hastigheten
+$ s(t)=\frac{t^3}{3}-3t^2+8t
+# Förflyttningen är \(s(5)-s(0)\)
+$ \frac{125}{3}-75+40-0=\frac{20}{3}
+# Ta reda på när punkten vänder: \(v(t)=0\)
+$ t^2-6t+8=(t-2)(t-4)=0
+$ t=2\quad\text{eller}\quad t=4
+[G 3.89]
+# Beräkna läget vid vändpunkterna
+$ s(2)=\frac{20}{3},\qquad s(4)=\frac{16}{3}
+# Lägg ihop sträckorna mellan vändpunkterna
+$ \frac{20}{3}+\frac43+\frac43=\frac{28}{3}
+= Förflyttningen är \(\frac{20}{3}\) m och den totala sträckan är \(\frac{28}{3}\approx9,33\) m.
+## 3.94
+a)
+# Förflyttningen är integralen av hastigheten
+$ \int_0^43t\,dt=\left[1,5t^2\right]_0^4=1,5\cdot16-0=24
+b)
+# Förflyttningen är integralen av hastigheten
+$ \int_0^3(8-2t)\,dt=\left[8t-t^2\right]_0^3=24-9-0=15
+c)
+# Konstant hastighet: sträckan är hastigheten gånger tiden
+$ 5\cdot(7-2)=25
+## 3.95
+# Volymen är arean under flödesgrafen
+Dela området i en rektangel (0–5 min), en parallelltrapets (5–15 min) och en rektangel (15–20 min).
+$ 5\cdot60=300
+$ \frac{60+20}{2}\cdot10=400
+$ 5\cdot20=100
+# Addera delarna
+$ 300+400+100=800
+= 800 liter.
+## 3.105
+# Volymen är arean under flödesgrafen
+Dela området i en parallelltrapets (0–4 min), en rektangel (4–8 min) och en triangel (8–12 min).
+$ \frac{10+30}{2}\cdot4=80
+$ 4\cdot30=120
+$ \frac{4\cdot30}{2}=60
+# Addera delarna
+$ 80+120+60=260
+= 260 liter.
+## 3.106
+# Nettoflödet är inflödet minus utflödet
+$ (30+5t)-12=18+5t
+# Volymen är startvolymen plus integralen av nettoflödet
+$ V(t)=50+18t+2,5t^2
+# Sätt \(V(t)=300\) och använd pq-formeln
+$ 2,5t^2+18t-250=0
+$ t^2+7,2t-100=0
+$ t=-3,6\pm\sqrt{3,6^2+100}
+$ t\approx7,03
+Den andra lösningen är negativ. Volymen ökar hela tiden, så 300 liter nås bara en gång.
+= Efter cirka 7,03 minuter.
+## 3.117
+# Massan är integralen av massan per meter
+$ m=\int_0^4(2+0,5x)\,dx=\left[2x+0,25x^2\right]_0^4
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ m=8+4-0=12
+## 3.470
+# Nettoflödet är inflödet minus utflödet
+$ (20+2t)-14=6+2t
+# Ökningen är integralen av nettoflödet
+$ \int_0^5(6+2t)\,dt=\left[6t+t^2\right]_0^5
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ 30+25-0=55
+= Vattenmängden ökar med 55 liter.
+## 3.246
+# Antalet fordon är integralen av trafikflödet
+$ N=\int_0^6\left(500+300e^{-0,2(t-3)^2}\right)dt
+# Beräkna integralen med ett digitalt verktyg
+$ N\approx4120
+= Cirka 4 120 fordon.
+## 3.120
+a)
+# Volymen ökar när \(q(t)\) är positiv och minskar när den är negativ
+$ t^2-6t+5=(t-1)(t-5)=0
+$ t=1\quad\text{eller}\quad t=5
+Grafen ligger under \(t\)-axeln mellan 1 och 5 och över den i resten av intervallet.
+= Volymen ökar för \(0\le t\le1\) och \(5\le t\le6\). Den minskar för \(1\le t\le5\).
+b)
+# Startvolymen plus integralen av \(q(t)\)
+$ V(t)=30+\frac{t^3}{3}-3t^2+5t
+# Volymen är minst vid \(t=5\) eller i en ändpunkt
+Vid \(t=5\) byter \(q(t)\) från minus till plus.
+$ V(0)=30
+$ V(5)=30+\frac{125}{3}-75+25=\frac{65}{3}\approx21,7
+$ V(6)=30+72-108+30=24
+= Den minsta volymen är \(\frac{65}{3}\approx21,7\) m³. Den nås efter 5 h.
+c)
+# Förändringen är integralen av \(q(t)\)
+$ \int_0^6\left(t^2-6t+5\right)dt=\left[\frac{t^3}{3}-3t^2+5t\right]_0^6
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ 72-108+30-0=-6
+## 3.121
+# Volymen är arean under flödesgrafen
+Dela området i en parallelltrapets (0–4 min), en rektangel (4–10 min) och en parallelltrapets (10–16 min).
+$ \frac{15+30}{2}\cdot4=90
+$ 6\cdot30=180
+$ \frac{30+15}{2}\cdot6=135
+# Addera delarna
+$ 90+180+135=405
+= 405 liter.
+## 3.123
+a)
+# Förflyttningen är integralen av hastigheten
+$ \int_0^3\left(6t^2-18t+12\right)dt=\left[2t^3-9t^2+12t\right]_0^3
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ 54-81+36-0=9
+= Förflyttningen är 9 längdenheter.
+b)
+# Ta reda på när partikeln vänder: \(v(t)=0\)
+$ 6t^2-18t+12=6(t-1)(t-2)=0
+$ t=1\quad\text{eller}\quad t=2
+# Beräkna läget med \(s(t)=2t^3-9t^2+12t\)
+$ s(0)=0,\qquad s(1)=5,\qquad s(2)=4,\qquad s(3)=9
+# Lägg ihop sträckorna mellan vändpunkterna
+$ 5+1+5=11
+= Den totala sträckan är 11 längdenheter.
+## 3.125
+# Energin är integralen av effekten
+$ E=\int_0^6600\sin\left(\frac{\pi t}{6}\right)dt
+# Primitiv funktion till \(\sin(kx)\): \(-\frac{\cos(kx)}{k}\)
+$ E=\left[-\frac{3600}{\pi}\cos\left(\frac{\pi t}{6}\right)\right]_0^6
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ E=\frac{3600}{\pi}+\frac{3600}{\pi}=\frac{7200}{\pi}\approx2292
+# Skriv om från Wh till kWh
+2 292 Wh är cirka 2,29 kWh.
+= Cirka 2,29 kWh.
+## 3.135
+# Medelvärdet är integralen delad med intervallets längd
+$ \frac{1}{12}\int_0^{12}\left(20+4\sin\left(\frac{\pi t}{12}\right)\right)dt
+# Primitiv funktion till \(\sin(kx)\): \(-\frac{\cos(kx)}{k}\)
+$ \frac{1}{12}\left[20t-\frac{48}{\pi}\cos\left(\frac{\pi t}{12}\right)\right]_0^{12}
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \frac{1}{12}\left(240+\frac{48}{\pi}-\left(-\frac{48}{\pi}\right)\right)=20+\frac{8}{\pi}\approx22,55
+= Medeltemperaturen är \(20+\frac{8}{\pi}\approx22,55\) °C.
+## 3.136
+a)
+# Den totala förändringen är integralen av förändringshastigheten
+$ \int_0^5\left(t^2-4t+3\right)dt=\left[\frac{t^3}{3}-2t^2+3t\right]_0^5
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \frac{125}{3}-50+15-0=\frac{20}{3}
+b)
+# Mängden är tillfälligt oförändrad när \(r(t)=0\)
+$ t^2-4t+3=(t-1)(t-3)=0
+$ t=1\quad\text{eller}\quad t=3
+c)
+# Startvärdet plus integralen av \(r(t)\)
+$ 20+\int_0^5\left(t^2-4t+3\right)dt=20+\frac{20}{3}=\frac{80}{3}
+## 3.426
+# Förflyttningen är integralen av hastigheten
+$ \int_0^4\left(3t^2-8t+2\right)dt=\left[t^3-4t^2+2t\right]_0^4
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ 64-64+8-0=8
+= 8 m.
+## 3.137
+# Energin är integralen av effekten
+$ E=\int_0^61200\sin\left(\frac{\pi t}{6}\right)dt
+# Primitiv funktion till \(\sin(kx)\): \(-\frac{\cos(kx)}{k}\)
+$ E=\left[-\frac{7200}{\pi}\cos\left(\frac{\pi t}{6}\right)\right]_0^6
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ E=\frac{7200}{\pi}+\frac{7200}{\pi}=\frac{14400}{\pi}\approx4584
+# Skriv om från Wh till kWh
+4 584 Wh är cirka 4,58 kWh.
+## 3.477
+? Effekt är energi per tid. Hur får du energin när effekten ändras hela tiden? Glöm inte inre derivatan i den primitiva funktionen.
+# Arbetet är integralen av effekten
+$ E=\int_0^{10}\left(250+30\sin\left(\frac{\pi t}{10}\right)\right)dt
+# Primitiv funktion till \(\sin(kx)\): \(-\frac{\cos(kx)}{k}\)
+$ E=\left[250t-\frac{300}{\pi}\cos\left(\frac{\pi t}{10}\right)\right]_0^{10}
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ E=2500+\frac{300}{\pi}-\left(-\frac{300}{\pi}\right)=2500+\frac{600}{\pi}\approx2691
+= Arbetet är cirka 2 691 J.
+## 3.138
+a)
+# Förflyttningen är integralen av hastigheten
+$ \int_1^4(4t-2)\,dt=\left[2t^2-2t\right]_1^4
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ (32-8)-(2-2)=24
+b)
+# Sätt in \(t=4\) i hastigheten
+$ v(4)=4\cdot4-2=14
+c)
+# Läget är startläget plus förflyttningen
+$ s(4)=s(1)+\int_1^4(4t-2)\,dt=5+24=29
+## 3.139
+a)
+# Förflyttningen är integralen av hastigheten
+$ \int_0^4\left(t^2-4t+3\right)dt=\left[\frac{t^3}{3}-2t^2+3t\right]_0^4
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ \frac{64}{3}-32+12-0=\frac43
+b)
+# Ta reda på när partikeln vänder: \(v(t)=0\)
+$ t^2-4t+3=(t-1)(t-3)=0
+$ t=1\quad\text{eller}\quad t=3
+# Beräkna läget med \(s(t)=\frac{t^3}{3}-2t^2+3t\)
+$ s(0)=0,\qquad s(1)=\frac43,\qquad s(3)=0,\qquad s(4)=\frac43
+# Lägg ihop sträckorna mellan vändpunkterna
+$ \frac43+\frac43+\frac43=4
+## 3.247
+a)
+# Mängden är integralen av hastigheten i mg/h
+$ M=\int_0^812te^{-0,6t}\,dt
+# Beräkna integralen med ett digitalt verktyg
+$ M\approx31,74
+= Cirka 31,74 mg.
+b)
+# Hälften av mängden är \(\frac{31,74}{2}=15,87\)
+$ \int_0^T12te^{-0,6t}\,dt=15,87
+# Lös ekvationen med ett digitalt verktyg
+$ T\approx2,67
+= Efter cirka 2,67 h.
+## 3.471
+# Totalkostnaden är den fasta kostnaden plus integralen av marginalkostnaden
+$ K(1000)=12000+\int_0^{1000}(40+0,02x)\,dx
+$ K(1000)=12000+\left[40x+0,01x^2\right]_0^{1000}
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ K(1000)=12000+40000+10000=62000
+## 3.140
+a)
+# Konstant flöde: volymen är flödet gånger tiden
+$ 20\cdot8=160
+b)
+# Volymen är integralen av flödet
+$ \int_0^5(10+2t)\,dt=\left[10t+t^2\right]_0^5=50+25-0=75
+c)
+# Volymen är integralen av flödet
+$ \int_0^{10}(30-t)\,dt=\left[30t-0,5t^2\right]_0^{10}=300-50-0=250
+## 3.182
+# Sträckan är integralen av hastigheten
+$ s=\int_0^6(3t+2)\,dt=\left[1,5t^2+2t\right]_0^6
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ s=54+12-0=66
+## 3.183
+# Startvolymen plus integralen av flödet
+$ V=80+\int_0^{10}(5+0,4t)\,dt=80+\left[5t+0,2t^2\right]_0^{10}
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ V=80+50+20=150
+## 3.184
+# Ta reda på när partikeln vänder: \(v(t)=0\)
+$ 3t^2-18t+15=3(t-1)(t-5)=0
+$ t=1\quad\text{eller}\quad t=5
+[G 3.184]
+# Beräkna läget med en primitiv funktion
+$ s(t)=t^3-9t^2+15t
+$ s(0)=0,\qquad s(1)=7
+$ s(5)=-25,\qquad s(6)=-18
+# Lägg ihop sträckorna mellan vändpunkterna
+$ 7+32+7=46
+= Den totala sträckan är 46 m.
+## 3.427
+# Volymen är integralen av flödet
+$ V=\int_0^{10}12e^{-0,2t}\,dt
+# Primitiv funktion till \(e^{kx}\): \(\frac{e^{kx}}{k}\)
+$ V=\left[-60e^{-0,2t}\right]_0^{10}
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ V=-60e^{-2}+60\approx51,9
+= Cirka 51,9 liter.
+## 3.189
+# Utflödet slutar när \(q(t)=0\)
+$ 12-2t=0\quad\Leftrightarrow\quad t=6
+# Volymen är integralen av flödet
+$ \int_0^6(12-2t)\,dt=\left[12t-t^2\right]_0^6
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ 72-36-0=36
+Tanken innehåller 50 liter från början, så vattnet räcker.
+## 3.195
+# Arbetet är integralen av kraften över sträckan
+$ W=\int_0^3(4x+2)\,dx=\left[2x^2+2x\right]_0^3
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ W=18+6-0=24
+## 3.196
+# Förflyttningen är integralen av hastigheten
+$ \int_0^5(3-t)\,dt=\left[3t-0,5t^2\right]_0^5=15-12,5-0=2,5
+# Ta reda på när rörelsen vänder: \(v(t)=0\)
+$ 3-t=0\quad\Leftrightarrow\quad t=3
+[G 3.196]
+# Beräkna sträckan före och efter vändpunkten
+$ \int_0^3(3-t)\,dt=9-4,5-0=4,5
+$ \int_3^5(3-t)\,dt=2,5-4,5=-2
+# Räkna båda sträckorna som positiva
+$ 4,5+2=6,5
+= Förflyttningen är 2,5 m och färdsträckan är 6,5 m.
+## 3.200
+# Startvärdet plus integralen av förändringshastigheten
+$ P(5)=5000+\int_0^5200e^{0,1t}\,dt
+# Primitiv funktion till \(e^{kx}\): \(\frac{e^{kx}}{k}\)
+$ P(5)=5000+\left[2000e^{0,1t}\right]_0^5
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ P(5)=5000+2000\left(e^{0,5}-1\right)\approx6297
+## 3.248
+# Nettovolymen är integralen av nettoflödet
+$ V(t)=t^2-10t+\frac{120}{\pi}\left(1-\cos\left(\frac{\pi t}{6}\right)\right)
+# Lös \(q(t)=0\) med ett digitalt verktyg
+$ t\approx0,823,\qquad t\approx6,237,\qquad t\approx10,815
+[G 3.248]
+Vid \(t\approx6,237\) byter nettoflödet från plus till minus. Där finns ett lokalt maximum.
+# Jämför med ändpunkterna
+$ V(0)=0
+$ V(6,237)\approx52,63
+$ V(12)=24
+= Den största nettovolymen är cirka 52,63 m³. Den nås efter cirka 6,24 h.
+## 3.472
+# Massan är integralen av massan per meter
+$ m=\int_0^3(2+0,4x)\,dx=\left[2x+0,2x^2\right]_0^3
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ m=6+1,8-0=7,8
+## 3.202
+# Den tillförda volymen efter \(T\) minuter är en integral
+$ V(T)=\int_0^T\left(6t-t^2\right)dt=\left[3t^2-\frac{t^3}{3}\right]_0^T=3T^2-\frac{T^3}{3}
+# Sätt \(V(T)=18\) och prova \(T=3\)
+$ V(3)=3\cdot3^2-\frac{3^3}{3}=27-9=18
+Flödet är positivt för \(0\lt t\lt6\), så volymen ökar hela tiden. Därför finns bara en lösning.
+## 3.209
+a)
+# Startvolymen plus integralen av flödet
+$ V=120+\int_0^{10}\left(18+6\sin\left(\frac{\pi t}{10}\right)\right)dt
+# Primitiv funktion till \(\sin(kx)\): \(-\frac{\cos(kx)}{k}\)
+$ V=120+\left[18t-\frac{60}{\pi}\cos\left(\frac{\pi t}{10}\right)\right]_0^{10}
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ V=120+180+\frac{60}{\pi}-\left(-\frac{60}{\pi}\right)=300+\frac{120}{\pi}\approx338,2
+= \(300+\frac{120}{\pi}\approx338,2\) liter.
+b)
+# Medelflödet är volymen delad med tiden
+20 minuter är en hel period för sinus. Då tar dess positiva och negativa bidrag ut varandra.
+$ \frac{1}{20}\int_0^{20}\left(18+6\sin\left(\frac{\pi t}{10}\right)\right)dt=\frac{18\cdot20}{20}=18
+= 18 liter/min.
+## 3.210
+# Energin är integralen av effekten
+$ E=\int_0^8\left(0,8t-0,05t^2\right)dt=\left[0,4t^2-\frac{0,05t^3}{3}\right]_0^8
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ E=25,6-\frac{25,6}{3}-0\approx17,1
+Effekt i kW och tid i h ger energin i kWh.
+= Cirka 17,1 kWh.
+## 3.214
+# Sträckan är integralen av hastigheten
+$ s=\int_0^{12}(4+0,5t)\,dt=\left[4t+0,25t^2\right]_0^{12}
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ s=48+36-0=84
+## 3.428
+# Ta reda på när bilen vänder: \(v(t)=0\)
+$ 6t-t^2=t(6-t)=0
+$ t=0\quad\text{eller}\quad t=6
+Efter \(t=6\) är hastigheten negativ, så bilen kör bakåt.
+[G 3.428]
+# Beräkna förflyttningen före och efter vändpunkten
+$ \int_0^6\left(6t-t^2\right)dt=\left[3t^2-\frac{t^3}{3}\right]_0^6=108-72-0=36
+$ \int_6^8\left(6t-t^2\right)dt=\left(192-\frac{512}{3}\right)-36=-\frac{44}{3}
+# Räkna båda sträckorna som positiva
+$ 36+\frac{44}{3}=\frac{152}{3}\approx50,7
+= Den totala sträckan är \(\frac{152}{3}\approx50,7\) m.
+## 3.221
+# Antalet detaljer är integralen av produktionshastigheten
+$ N=\int_0^{10}\left(120+15t-0,5t^2\right)dt=\left[120t+7,5t^2-\frac{t^3}{6}\right]_0^{10}
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ N=1200+750-\frac{1000}{6}-0\approx1783
+= Cirka 1 783 detaljer.
+## 3.225
+a)
+# Volymen är integralen av flödet
+$ V=\int_0^6\left(30+12\sin\left(\frac{\pi t}{6}\right)\right)dt
+# Primitiv funktion till \(\sin(kx)\): \(-\frac{\cos(kx)}{k}\)
+$ V=\left[30t-\frac{72}{\pi}\cos\left(\frac{\pi t}{6}\right)\right]_0^6
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ V=180+\frac{72}{\pi}-\left(-\frac{72}{\pi}\right)=180+\frac{144}{\pi}\approx225,8
+= Cirka 225,8 m³.
+b)
+# Medelflödet är volymen delad med tiden
+$ \frac{1}{6}\left(180+\frac{144}{\pi}\right)=30+\frac{24}{\pi}\approx37,6
+# Jämför med medellinjen 30
+De 6 minuterna är bara en halv period, och då är sinus positiv hela tiden. Därför blir medelflödet större än 30.
+= Påståendet stämmer inte. Medelflödet är cirka 37,6 m³/min.
+## 3.230
+# Hastighetsändringen är integralen av accelerationen
+$ \int_0^5(2-0,2t)\,dt=\left[2t-0,1t^2\right]_0^5=10-2,5-0=7,5
+# Lägg till starthastigheten 8 m/s
+$ 8+7,5=15,5
+## 3.231
+a)
+# Startvolymen plus integralen av nettotillflödet
+$ V=500+\int_0^8(20-3t)\,dt=500+\left[20t-1,5t^2\right]_0^8
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ V=500+160-96=564
+b)
+# Mängden ökar när \(q(t)\) är positiv
+$ 20-3t\gt0\quad\Leftrightarrow\quad t\lt\frac{20}{3}
+\(\frac{20}{3}\) h är 6 h 40 min.
+= Mängden ökar de första 6 h 40 min och minskar därefter.
+## 3.478
+? Effekt är energi per tid. Hur får du energin när effekten ändras hela tiden? Vilken är en primitiv funktion till \(e^{-0,5t}\)?
+# Energin är integralen av effekten
+$ E=\int_0^41000e^{-0,5t}\,dt
+# Primitiv funktion till \(e^{kx}\): \(\frac{e^{kx}}{k}\)
+$ E=\left[-2000e^{-0,5t}\right]_0^4
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ E=-2000e^{-2}+2000\approx1729
+= Cirka 1 729 J.
+## 3.502
+# Cyklisten står still när \(v(t)=0\)
+$ 10-2t=0\quad\Leftrightarrow\quad t=5
+# Sträckan är integralen av hastigheten
+$ s=\int_0^5(10-2t)\,dt=\left[10t-t^2\right]_0^5
+# Sätt in gränserna: \(F(b)-F(a)\)
+$ s=50-25-0=25
+= Bromssträckan är 25 m.
+## 4.629
+# Sträckan är integralen av hastigheten
+$ s=\int_0^4\left(4+2\sin\left(\frac{t^2}{4}\right)\right)dt
+Hastigheten är alltid minst 2 m/s, så farkosten vänder aldrig.
+# Beräkna integralen med ett digitalt verktyg
+$ s\approx19,22
+= Cirka 19,22 m.
+## 4.630
+? Vilken period har sinusdelen? Vad ger den för bidrag till integralen under hela perioder?
+# Förändringen är integralen av förändringshastigheten
+$ \int_0^{12}\left(40\sin\left(\frac{\pi t}{6}\right)+25\right)dt
+# Sinusdelen ger 0 under en hel period
+Perioden är 12 månader, så de positiva och negativa bidragen tar ut varandra.
+$ 25\cdot12=300
+= Populationen ökar med 300 individer.
+## 4.631
+# Energin är integralen av effekten
+$ E=\int_0^6\left(18+4\sin\left(\frac{\pi t}{3}\right)\right)dt
+# Sinusdelen ger 0 under en hel period
+Perioden är 6 h, så de positiva och negativa bidragen tar ut varandra.
+$ E=18\cdot6=108
+= 108 kWh.
+## 4.632
+# Nettoflödet är inflödet minus utflödet
+$ V'(t)=18+4\sin(0,6t)-15=3+4\sin(0,6t)
+# Lös \(V'(t)=0\) med ett digitalt verktyg för \(0\le t\le10\)
+$ t\approx6,65,\qquad t\approx9,06
+Vid \(t\approx6,65\) byter nettoflödet från plus till minus. Där finns ett lokalt maximum.
+# Startvolymen plus integralen av nettoflödet
+$ V(6,65)=120+\int_0^{6,65}(3+4\sin(0,6t))\,dt\approx151,0
+# Jämför med ändpunkterna
+$ V(0)=120,\qquad V(10)\approx150,3
+= Den största vattenmängden är cirka 151,0 liter.

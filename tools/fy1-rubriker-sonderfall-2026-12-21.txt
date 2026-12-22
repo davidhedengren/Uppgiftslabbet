@@ -1,0 +1,355 @@
+## 9.8
+? Vart tar massan vägen när den totala massan minskar?
+?a Vart tar massan vägen när den totala massan minskar?
+?b Hur många MeV motsvarar 1 u?
+?c Hur många joule är 1 MeV?
+a)
+# Massa och energi: \(E=\Delta m\,c^2\)
+Massan minskar, och skillnaden frigörs som energi. Den blir rörelseenergi hos partiklarna och ibland även strålning.
+b)
+# Massa och energi: \(E=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+$ E=0,002815\cdot931,5\approx2,62~MeV
+c)
+# Från MeV till joule: \(1\ \mathrm{MeV}=1,602\cdot10^{-13}\ \mathrm J\)
+$ E=2,622\cdot1,602\cdot10^{-13}\approx4,20\cdot10^{-13}~J
+= \(4,20\cdot10^{-13}\) J.
+
+## 9.26
+? Hur mycket minskar massan? Hur många MeV motsvarar 1 u?
+?a Hur mycket minskar massan? Hur många MeV motsvarar 1 u?
+?b Vilka elektroner ingår i de neutrala atomernas massor?
+a)
+# Massminskning: \(\Delta m=m_{\text{före}}-m_{\text{efter}}\)
+$ \Delta m=54,938292-54,938049=0,000243~u
+# Massa och energi: \(E=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+$ E=0,000243\cdot931,5\approx0,226~MeV
+b)
+# Elektroninfångning: \(\mathrm p+\mathrm e^-\to\mathrm n+\nu\)
+Järnatomen har 26 elektroner, och en av dem fångas in av kärnan. Manganatomen har 25 elektroner. Elektronantalen stämmer alltså redan.
+# Jämför med beta-plus
+Vid beta-plus skapas en positron, och dotteratomen har en elektron mindre än moderatomen. Därför måste två elektronmassor dras bort där.
+
+## 9.45
+? Hur många elektronmassor ska dras bort vid beta-plus när du räknar med atommassor?
+# Massminskning vid beta-plus: \(\Delta m=m_{\text{före}}-m_{\text{efter}}-2m_{\mathrm e}\)
+En positron skapas, och neonatomen har en elektron mindre än natriumatomen. Därför dras två elektronmassor bort.
+$ 21,994437-21,991385=0,003052~u
+$ \Delta m=0,003052-2\cdot0,000549=0,001954~u
+# Massa och energi: \(E=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+$ E=0,001954\cdot931,5\approx1,82~MeV
+
+## 9.47
+? Har kärnan för många protoner eller för många neutroner?
+?a Har kärnan för många protoner eller för många neutroner?
+?b Vilket sönderfall gör en neutron till en proton?
+?c Har kärnan för många protoner eller för många neutroner?
+?d Vilket sönderfall gör en proton till en neutron?
+a)
+# Beta-plus: en proton blir en neutron, så \(Z\) minskar med 1 och \(A\) är oförändrat
+Kärnan har fler protoner än neutroner.
+$ Z=6-1=5
+Atomnumret 5 är bor, och masstalet är fortfarande 11.
+b)
+# Beta-minus: en neutron blir en proton, så \(Z\) ökar med 1 och \(A\) är oförändrat
+Kärnan har två neutroner mer än protoner.
+$ Z=6+1=7
+Atomnumret 7 är kväve, och masstalet är fortfarande 14.
+c)
+# Beta-minus: en neutron blir en proton, så \(Z\) ökar med 1 och \(A\) är oförändrat
+Kärnan har två neutroner mer än protoner.
+$ Z=15+1=16
+Atomnumret 16 är svavel, och masstalet är fortfarande 32.
+d)
+# Beta-plus: en proton blir en neutron, så \(Z\) minskar med 1 och \(A\) är oförändrat
+Kärnan har fler protoner än neutroner.
+$ Z=8-1=7
+Atomnumret 7 är kväve, och masstalet är fortfarande 15.
+
+## 9.72
+? Hur mycket minskar massan? Hur många MeV motsvarar 1 u?
+?a Hur mycket minskar massan? Hur många MeV motsvarar 1 u?
+?b Jämför kalium-40 med argon-40. Vid vilket av sönderfallen ska två elektronmassor dras bort?
+?c Vilket av sönderfallen kräver störst massminskning?
+a)
+# Massminskning: \(\Delta m=m_{\text{före}}-m_{\text{efter}}\)
+$ \Delta m=39,963998-39,962591=0,001407~u
+# Massa och energi: \(E=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+$ E=0,001407\cdot931,5\approx1,31~MeV
+b)
+# Elektroninfångning: \(\Delta m=m_{\text{före}}-m_{\text{efter}}\)
+$ \Delta m=39,963998-39,962383=0,001615~u
+$ E=0,001615\cdot931,5\approx1,50~MeV
+# Beta-plus: \(\Delta m=m_{\text{före}}-m_{\text{efter}}-2m_{\mathrm e}\)
+$ \Delta m=0,001615-2\cdot0,000549=0,000517~u
+$ E=0,000517\cdot931,5\approx0,482~MeV
+c)
+# Vad varje sönderfall kräver
+Ett sönderfall kan bara ske om massan minskar. Vid elektroninfångning räcker det att moderatomen är tyngre än dotteratomen. Vid beta-plus måste den vara mer än två elektronmassor tyngre.
+$ 2m_{\mathrm e}=2\cdot0,000549=0,001098~u
+Är masskillnaden mindre än 0,001098 u kan alltså bara elektroninfångning ske.
+
+## 9.74
+? Vad händer med en proton som fångar in en elektron?
+?a Varifrån kommer elektronen, och vad blir protonen?
+?b Hur ändras antalet protoner? Hur ändras antalet nukleoner?
+a)
+# Elektroninfångning: \(\mathrm p+\mathrm e^-\to\mathrm n+\nu_{\mathrm e}\)
+Kärnan fångar in en elektron från ett av atomens inre skal. En proton och elektronen blir en neutron, och en neutrino sänds ut.
+b)
+# Masstalet är oförändrat och atomnumret minskar med 1
+$ Z=26-1=25
+Atomnumret 25 är mangan, och masstalet är fortfarande 55.
+
+## 9.77
+? Vilken laddning ska den nya nukleonen ha? Den totala laddningen ändras inte.
+?a Vilken nukleon kan bli en proton? Vad mer bildas?
+?b Vilken nukleon kan bli en neutron? Vad mer bildas?
+?c Vad räknar masstalet?
+?d Vilka partiklar består kärnan av?
+a)
+# Beta-minus-sönderfall: \(\mathrm n\to\mathrm p+\mathrm e^-+\bar\nu_{\mathrm e}\)
+En neutron blir en proton. En elektron och en antineutrino bildas och lämnar kärnan.
+b)
+# Beta-plus-sönderfall: \(\mathrm p\to\mathrm n+\mathrm e^++\nu_{\mathrm e}\)
+En proton blir en neutron. En positron och en neutrino bildas och lämnar kärnan.
+c)
+# Masstalet är antalet nukleoner: \(A=Z+N\)
+En nukleon byter sort, men antalet protoner och neutroner tillsammans är detsamma.
+d)
+# Elektronen bildas i sönderfallet
+Kärnan består av protoner och neutroner. Elektronen skapas när neutronen omvandlas, samtidigt som antineutrinon.
+
+## KG-FY1-BM-02
+? Vad händer med masstalet och atomnumret vid beta-minus-sönderfall?
+# Beta-minus: en neutron blir en proton, så \(Z\) ökar med 1 och \(A\) är oförändrat
+$ Z=27+1=28
+Atomnumret 28 är nickel, och masstalet är fortfarande 60. En elektron och en antineutrino sänds ut.
+
+## KG-FY1-BM-03
+? Vilken nukleon omvandlas, och vad blir den?
+# Beta-minus-sönderfall: \(\mathrm n\to\mathrm p+\mathrm e^-+\bar\nu_{\mathrm e}\)
+En neutron blir en proton. Då ökar antalet protoner med 1.
+# Masstalet är antalet nukleoner: \(A=Z+N\)
+Det finns en proton mer och en neutron mindre, så summan är densamma.
+
+## KG-FY1-BM-04
+? Hur ändras masstalet och atomnumret i varje steg?
+# Jämför atomnumren i varje steg
+Atomnumret ökar med 1 i båda stegen: 90 → 91 → 92. Masstalet är 234 hela tiden.
+# Beta-minus: en neutron blir en proton, så \(Z\) ökar med 1 och \(A\) är oförändrat
+$ {}^{234}_{90}\mathrm{Th}\to{}^{234}_{91}\mathrm{Pa}+{}^{0}_{-1}\mathrm e+\bar\nu_{\mathrm e}
+$ {}^{234}_{91}\mathrm{Pa}\to{}^{234}_{92}\mathrm U+{}^{0}_{-1}\mathrm e+\bar\nu_{\mathrm e}
+= Båda stegen är beta-minus-sönderfall, eftersom masstalet är oförändrat och atomnumret ökar med 1.
+
+## KG-FY1-BP-02
+? Vad händer med masstalet och atomnumret vid beta-plus-sönderfall?
+# Beta-plus: en proton blir en neutron, så \(Z\) minskar med 1 och \(A\) är oförändrat
+$ Z=6-1=5
+Atomnumret 5 är bor, och masstalet är fortfarande 11. En positron och en neutrino sänds ut.
+
+## KG-FY1-BP-03
+? Vilken nukleon omvandlas, och vad blir den?
+# Beta-plus-sönderfall: \(\mathrm p\to\mathrm n+\mathrm e^++\nu_{\mathrm e}\)
+En proton blir en neutron. Då minskar antalet protoner med 1.
+# Masstalet är antalet nukleoner: \(A=Z+N\)
+Det finns en neutron mer och en proton mindre, så summan är densamma.
+
+## KG-FY1-BP-04
+? Hur många elektronmassor ska dras bort vid beta-plus när du räknar med atommassor?
+?a Hur mycket minskar massan när två elektronmassor också dras bort?
+?b Vilken partikel skapas? Hur många elektroner har de två atomerna?
+a)
+# Massminskning vid beta-plus: \(\Delta m=m_{\text{före}}-m_{\text{efter}}-2m_{\mathrm e}\)
+$ 18,000938-17,999160=0,001778~u
+$ \Delta m=0,001778-2\cdot0,000549=0,000680~u
+# Massa och energi: \(E=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+$ E=0,000680\cdot931,5\approx0,633~MeV
+b)
+# Två elektronmassor
+Den ena: en positron skapas, och den har samma massa som en elektron.
+Den andra: fluoratomen har 9 elektroner men syreatomen bara 8. En elektron blir alltså över.
+
+## 9.248
+? Vilken partikel omvandlas vid beta-minus-sönderfall, och vad blir den?
+# Beta-minus: en neutron blir en proton, så \(Z\) ökar med 1 och \(A\) är oförändrat
+$ Z=6+1=7
+Dotterkärnan är kväve-14.
+
+## 9.249
+? Består gammastrålning av partiklar som finns i kärnan?
+# Gammastrålning är fotoner
+Kärnan gör sig av med energi. Ingen proton eller neutron lämnar kärnan eller omvandlas.
+
+## 9.314
+? Ökar eller minskar antalet protoner?
+# Beta-minus: en neutron blir en proton, så \(Z\) ökar med 1 och \(A\) är oförändrat
+$ Z=38+1=39
+
+## 9.317
+? Det är en mycket lätt partikel utan laddning.
+# Beta-minus-sönderfall: \(\mathrm n\to\mathrm p+\mathrm e^-+\bar\nu_{\mathrm e}\)
+En neutron blir en proton. Då bildas både en elektron och en antineutrino, och de delar på energin som frigörs.
+
+## 9.318
+? Var kommer elektronen ifrån? Den fanns inte i kärnan innan.
+# Beta-minus-sönderfall: \(\mathrm n\to\mathrm p+\mathrm e^-+\bar\nu_{\mathrm e}\)
+Elektronen fanns inte i kärnan från början. Den bildas när neutronen omvandlas.
+
+## 9.319
+? Ökar eller minskar antalet protoner när en positron sänds ut?
+# Beta-plus: en proton blir en neutron, så \(Z\) minskar med 1 och \(A\) är oförändrat
+$ Z=6-1=5
+
+## 9.493
+? Ökar eller minskar antalet protoner när en elektron skickas ut?
+# Beta-minus: en neutron blir en proton, så \(Z\) ökar med 1 och \(A\) är oförändrat
+$ Z=55+1=56
+
+## 9.494
+? En positron har positiv laddning. Vad händer med kärnans laddning?
+# Beta-plus: en proton blir en neutron, så \(Z\) minskar med 1 och \(A\) är oförändrat
+$ Z=7-1=6
+
+## 9.495
+? En proton blir en neutron. Hur ändras antalet protoner?
+# Elektroninfångning: \(\mathrm p+\mathrm e^-\to\mathrm n+\nu_{\mathrm e}\)
+En proton försvinner, så atomnumret minskar med 1.
+$ Z=19-1=18
+
+## 9.496
+? Ändras antalet nukleoner när en neutron blir en proton?
+# Beta-minus: en neutron blir en proton, så \(Z\) ökar med 1 och \(A\) är oförändrat
+Antalet nukleoner är 90 både före och efter.
+
+## 9.498
+? Plus i namnet syftar på partikelns laddning.
+# Beta-plus-sönderfall: \(\mathrm p\to\mathrm n+\mathrm e^++\nu_{\mathrm e}\)
+En proton blir en neutron. Samtidigt sänds en positron och en neutrino ut.
+
+## 9.499
+? Var kommer elektronen ifrån, och vad blir protonen?
+# Elektroninfångning: \(\mathrm p+\mathrm e^-\to\mathrm n+\nu_{\mathrm e}\)
+Kärnan fångar in en av atomens egna elektroner. En proton blir då en neutron, och en neutrino sänds ut.
+
+## 9.500
+? Vilken strålning består av fotoner från kärnan?
+# En exciterad kärna sänder ut en gammafoton
+Fotonen tar med sig överskottsenergin. Masstal och atomnummer ändras inte.
+
+## 9.501
+? Vilket sönderfall gör en neutron till en proton?
+# Beta-minus-sönderfall: \(\mathrm n\to\mathrm p+\mathrm e^-+\bar\nu_{\mathrm e}\)
+Kärnan får en neutron mindre och en proton mer. Då minskar överskottet av neutroner.
+
+## 9.502
+? Läs av hur N och Z ändras. Vilket sönderfall gör en neutron till en proton?
+# Avläs ändringen i diagrammet
+Pilen går från \(N=8,\ Z=6\) till \(N=7,\ Z=7\). Kärnan har fått en neutron mindre och en proton mer.
+# Beta-minus: en neutron blir en proton, så \(Z\) ökar med 1 och \(A\) är oförändrat
+Masstalet är 14 både före och efter.
+
+## 9.503
+? Hur många MeV motsvarar massan 1 u?
+# Massa och energi: \(E=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+$ E=0,00060\cdot931,5\approx0,56~MeV
+= 0,56 MeV.
+
+## 9.557
+? Hur många elektronmassor ska dras bort vid beta-plus när du räknar med atommassor?
+# Massminskning vid beta-plus: \(\Delta m=m_{\text{före}}-m_{\text{efter}}-2m_{\mathrm e}\)
+En positron skapas, och kolatomen har en elektron mindre än kväveatomen. Därför dras två elektronmassor bort.
+$ 13,005739-13,003355=0,002384~u
+$ \Delta m=0,002384-2\cdot0,000549=0,001286~u
+# Massa och energi: \(E=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+$ E=0,001286\cdot931,5\approx1,20~MeV
+
+## 9.558
+? Behöver du ta hänsyn till elektronerna vid beta-minus när du räknar med atommassor?
+# Massminskning: \(\Delta m=m_{\text{före}}-m_{\text{efter}}\)
+Kväveatomen har en elektron mer än kolatomen. Den motsvarar elektronen som skickas ut, så atommassorna kan jämföras direkt.
+$ \Delta m=14,003242-14,003074=0,000168~u
+# Massa och energi: \(E=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+$ E=0,000168\cdot931,5\approx0,156~MeV
+= 0,156 MeV.
+
+## 9.559
+? Hur många elektroner har de två atomerna? Vad skapas i kärnan?
+# Beta-plus-sönderfall: \(\mathrm p\to\mathrm n+\mathrm e^++\nu_{\mathrm e}\)
+Den första elektronmassan: en positron skapas, och den har samma massa som en elektron.
+Den andra elektronmassan: dotterkärnan har en proton mindre. Den neutrala dotteratomen har därför en elektron mindre, och en elektron blir över.
+Massan för båda måste tas från moderatomen.
+
+## 9.560
+? Den frigjorda energin delas mellan de två partiklarna.
+# Energins bevarande: \(E=E_{\mathrm e}+E_{\bar\nu}\)
+$ E_{\bar\nu}=1,31-0,52=0,79~MeV
+
+## 9.561
+? Ta ett sönderfall i taget.
+# Beta-minus: \(A\) är oförändrat och \(Z\) ökar med 1
+$ Z=83+1=84
+Masstalet är fortfarande 210. Kärnan är polonium-210.
+# Alfasönderfall: \(A\) minskar med 4 och \(Z\) minskar med 2
+$ A=210-4=206
+$ Z=84-2=82
+
+## 9.562
+? Hur mycket ökar atomnumret vid varje beta-minus-sönderfall?
+# Beta-minus: \(A\) är oförändrat och \(Z\) ökar med 1
+$ 84-82=2
+Atomnumret ska öka med 2, så det krävs två beta-minus-sönderfall.
+
+## 9.563
+? Behöver du ta hänsyn till elektronerna vid elektroninfångning när du räknar med atommassor?
+# Massminskning: \(\Delta m=m_{\text{före}}-m_{\text{efter}}\)
+Elektronen som fångas in är en av atomens egna. Atommassorna kan därför jämföras direkt.
+$ \Delta m=7,016929-7,016004=0,000925~u
+# Massa och energi: \(E=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+$ E=0,000925\cdot931,5\approx0,862~MeV
+= 0,862 MeV.
+
+## 9.582
+? Börja med masstalet. Vilket sönderfall ändrar det?
+# Alfasönderfall: \(A\) minskar med 4 och \(Z\) minskar med 2
+Bara alfasönderfallen ändrar masstalet.
+$ \frac{232-208}{4}=6
+Det sker sex alfasönderfall. De ger atomnumret
+$ 90-6\cdot2=78
+# Beta-minus: \(A\) är oförändrat och \(Z\) ökar med 1
+Atomnumret ska bli 82.
+$ 82-78=4
+Det sker fyra beta-minus-sönderfall.
+
+## 9.583
+? Hur hänger en fotons energi ihop med våglängden?
+# Från MeV till joule: \(1\ \mathrm{MeV}=1,602\cdot10^{-13}\ \mathrm J\)
+$ E=0,662\cdot1,602\cdot10^{-13}\approx1,061\cdot10^{-13}~J
+# Fotonens energi: \(E=\frac{hc}{\lambda}\), lös ut \(\lambda\)
+$ \lambda=\frac{6,626\cdot10^{-34}\cdot2,998\cdot10^8}{1,061\cdot10^{-13}}\approx1,87\cdot10^{-12}~m
+= Cirka 1,87 pm.
+
+## 9.584
+? Hur stor massminskning kräver beta-plus? Jämför med två elektronmassor.
+# Beta-plus kräver mer än två elektronmassor
+En positron skapas och en elektron blir över i atomen. Moderatomen måste därför vara mer än två elektronmassor tyngre.
+$ 2m_{\mathrm e}=2\cdot0,000549=0,001098~u
+Skillnaden är bara 0,00080 u, så beta-plus är omöjligt.
+# Elektroninfångning: \(\mathrm p+\mathrm e^-\to\mathrm n+\nu_{\mathrm e}\)
+Då räcker det att moderatomen är tyngre än dotteratomen, och det är den.
+
+## 9.585
+? Räkna ut massminskningen i u. Hur många MeV motsvarar 1 u?
+# Massminskning: \(\Delta m=m_{\text{före}}-m_{\text{efter}}\)
+Heliumatomen har en elektron mer än väteatomen. Den motsvarar elektronen som skickas ut, så atommassorna kan jämföras direkt.
+$ \Delta m=3,016049-3,016029=0,000020~u
+# Massa och energi: \(E=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+$ E=0,000020\cdot931,5\approx0,0186~MeV
+Det är 18,6 keV.
+= Cirka 19 keV.
+
+## 9.586
+? Har X för många neutroner eller för många protoner? Vilket sönderfall minskar överskottet?
+# Jämför med stabilitetsbandet
+X ligger ovanför bandet. Kärnan har alltså för många neutroner för sitt antal protoner.
+# Beta-minus: en neutron blir en proton, så \(Z\) ökar med 1 och \(A\) är oförändrat
+Då minskar \(N\) med 1 och \(Z\) ökar med 1. Kärnan flyttas nedåt och åt höger i diagrammet, in mot bandet.

@@ -1,0 +1,135 @@
+## 1.24
+# Gränsvärdet mot oändligheten: jämför \(x^2\)-termerna
+Dela täljaren och nämnaren med \(x^2\).
+$ \lim_{x\to\infty}\frac{a+\frac{b}{x}+\frac{1}{x^2}}{1-\frac{1}{x^2}}=a
+Gränsvärdet ska vara 2, så \(a=2\).
+# Täljaren måste vara noll för \(x=1\)
+Nämnaren är noll för \(x=1\). Om täljaren inte är noll där finns inget gränsvärde.
+$ 2\cdot1^2+b\cdot1+1=0\quad\Leftrightarrow\quad b=-3
+# Faktorisera och förkorta
+$ f(x)=\frac{2x^2-3x+1}{x^2-1}=\frac{(x-1)(2x-1)}{(x-1)(x+1)}=\frac{2x-1}{x+1},\quad x\ne1
+# Kontinuerlig för \(x=1\): \(f(1)=\lim_{x\to1}f(x)\)
+$ \lim_{x\to1}\frac{2x-1}{x+1}=\frac{2-1}{1+1}=\frac12
+= \(a=2\) och \(b=-3\). Funktionen blir kontinuerlig för \(x=1\) om \(f(1)=\frac12\).
+## 1.69
+a)
+# Gränsvärdet: följ grafen mot \(x=1\)
+Grafen närmar sig hålet i \((1, 3)\) från båda håll.
+= \(\lim_{x\to1}f(x)=3\).
+b)
+# Funktionsvärdet: den fyllda punkten
+Den fyllda punkten ligger i \((1, 1)\).
+c)
+# Kontinuerlig: \(\lim_{x\to a}f(x)=f(a)\)
+Gränsvärdet är 3, men funktionsvärdet är 1. De är inte lika.
+## 1.74
+a)
+# Gränsvärdet: följ grafen mot \(x=-1\)
+Grafen närmar sig hålet i \((-1, 2)\) från båda håll.
+= \(\lim_{x\to-1}f(x)=2\).
+b)
+# Funktionsvärdet: den fyllda punkten
+Den fyllda punkten ligger i \((-1, 4)\).
+c)
+# Kontinuerlig: \(\lim_{x\to a}f(x)=f(a)\)
+Gränsvärdet är 2, men funktionsvärdet är 4. De är inte lika.
+## 1.79
+a)
+# Konjugatregeln: \(x^2-a^2=(x-a)(x+a)\)
+$ f(x)=\frac{(x-a)(x+a)}{x-a}=x+a,\quad x\ne a
+b)
+# Sätt in \(x=a\) i det förkortade uttrycket
+$ \lim_{x\to a}(x+a)=a+a=2a
+= \(\lim_{x\to a}f(x)=2a\).
+c)
+# Kontinuerlig: \(f(a)=\lim_{x\to a}f(x)\)
+Funktionsvärdet ska vara lika med gränsvärdet, som är \(2a\).
+## 1.84
+? Pröva \(x\)-värden mycket nära 2 på båda sidor. Närmar sig funktionsvärdena ett tal?
+# Undersök funktionen nära \(x=2\)
+$ f(2,001)=\frac{1}{0,001}=1000
+$ f(1,999)=\frac{1}{-0,001}=-1000
+Ju närmare 2 vi kommer, desto längre från noll hamnar värdena. Från höger går de mot \(+\infty\) och från vänster mot \(-\infty\).
+# Kontinuerlig: \(f(2)=\lim_{x\to2}f(x)\)
+Gränsvärdet finns inte. Därför kan inget värde på \(f(2)\) uppfylla villkoret.
+## 1.118
+# Konjugatregeln: \(x^2-16=(x-4)(x+4)\)
+$ f(x)=\frac{(x-4)(x+4)}{x-4}=x+4,\quad x\ne4
+# Kontinuerlig: \(f(4)=\lim_{x\to4}f(x)\)
+$ \lim_{x\to4}(x+4)=4+4=8
+## 1.124
+# Funktionsvärdet \(f(a)\) måste finnas
+Grafen har en punkt för \(x=a\).
+# Gränsvärdet måste vara lika med funktionsvärdet
+$ \lim_{x\to a}f(x)=f(a)
+Då har grafen inget hål och inget hopp för \(x=a\).
+## 1.127
+# Gränsvärdet: hålet visar vart grafen är på väg
+Grafen närmar sig hålet \((1, 4)\) från båda håll, så gränsvärdet är 4.
+# Funktionsvärdet: den fyllda punkten
+Den fyllda punkten \((1, 2)\) visar att \(f(1)=2\).
+## 1.133
+# Den vänstra delen närmar sig \(2^2+1\)
+$ 2^2+1=5
+# Den högra delen har värdet \(f(2)=2a-1\)
+# Kontinuerlig: delarna möts i samma punkt
+$ 2a-1=5\quad\Leftrightarrow\quad a=3
+## 1.142
+# Använd \(f(0)=1\) i uttrycket \(ax+b\)
+$ a\cdot0+b=1\quad\Leftrightarrow\quad b=1
+# Kontinuerlig för \(x=1\): delarna möts i samma punkt
+$ a\cdot1+b=1^2+2
+$ a+1=3\quad\Leftrightarrow\quad a=2
+## 1.145
+? Sätt in \(x=2\) i täljaren. Vad säger resultatet om en faktor i täljaren?
+# Täljaren är noll för \(x=2\)
+$ 2^2+(a-2)\cdot2-2a=4+2a-4-2a=0
+Det gäller för alla \(a\), så \(x-2\) är en faktor i täljaren.
+# Faktorisera och förkorta
+$ f(x)=\frac{(x-2)(x+a)}{x-2}=x+a,\quad x\ne2
+# Kontinuerlig: \(f(2)=\lim_{x\to2}f(x)\)
+$ \lim_{x\to2}(x+a)=2+a
+## 1.151
+? Rita en sammanhängande graf från \((0, -2)\) till \((4, 5)\). Kan den undvika linjen \(y=1\)?
+# Funktionen är kontinuerlig
+Grafen är sammanhängande mellan \((0, -2)\) och \((4, 5)\).
+# Värdet 1 ligger mellan \(f(0)\) och \(f(4)\)
+$ -2\lt1\lt5
+Grafen börjar under linjen \(y=1\) och slutar ovanför den. Eftersom den inte kan hoppa måste den skära linjen någonstans. Där är \(f(x)=1\).
+## 1.160
+# Kontinuerlig: \(\lim_{x\to a}f(x)=f(a)\)
+Det räcker inte att båda värdena finns. De måste också vara lika.
+# Ett motexempel
+Låt \(f(x)=x\) för \(x\ne0\) och \(f(0)=1\).
+$ \lim_{x\to0}f(x)=0
+$ f(0)=1
+Båda värdena finns, men de är olika. Funktionen är inte kontinuerlig för \(x=0\).
+## 1.228
+? Sätt in \(x=2\) i båda uttrycken. Ger villkoret \(f(0)=0\) någon ny information?
+# Kontinuerlig för \(x=2\): delarna möts i samma punkt
+$ 2^2+a\cdot2=b\cdot2+4
+$ 4+2a=2b+4\quad\Leftrightarrow\quad a=b
+# Undersök villkoret \(f(0)=0\)
+$ f(0)=0^2+a\cdot0=0
+Det gäller för alla \(a\), så villkoret ger ingen ny information.
+= Nej. Alla par med \(a=b\) fungerar, så det finns oändligt många.
+## 1.259
+# Avläs gränsvärdet i grafen
+Grafen ser ut som en rät linje. När \(x\) närmar sig 3 från båda håll närmar sig \(y\) värdet 6.
+# Konjugatregeln: \(x^2-9=(x-3)(x+3)\)
+$ f(x)=\frac{(x-3)(x+3)}{x-3}=x+3,\quad x\ne3
+$ \lim_{x\to3}(x+3)=3+3=6
+= \(\lim_{x\to3}f(x)=6\), eftersom \(f(x)=x+3\) för \(x\ne3\).
+## 1.262
+# Nämnaren får inte vara noll
+$ x^2-4=0\quad\Leftrightarrow\quad x=\pm2
+Funktionen är inte definierad för \(x=-2\) och \(x=2\).
+# Undersök grafen nära \(x=-2\) och \(x=2\)
+Täljaren \(x+1\) är inte noll för något av värdena. Därför går funktionsvärdena mot \(\pm\infty\) där, och hålen går inte att fylla.
+## 1.263
+# Kontinuerlig för \(x=1\): delarna möts i samma punkt
+$ 1+1=a\cdot1+b
+$ a+b=2\quad\Leftrightarrow\quad b=2-a
+# Ge två exempel
+\(a=0\) ger \(b=2\), och \(a=3\) ger \(b=-1\).
+= Till exempel \(a=0\), \(b=2\) och \(a=3\), \(b=-1\). Sambandet är \(b=2-a\).

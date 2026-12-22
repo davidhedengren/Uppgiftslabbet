@@ -13,12 +13,9 @@ test('Fy1-facit: svaret står i en svarsruta, inte i ett löst fetstilt stycke',
  assert.ok(bank.filter(t=>/facit-svar/.test(t.s)).length>=1990);
 });
 
-test('Runda 1 och 2: styckeform, förklaring före formeln och kommentar före svaret',()=>{
- // 3.609, 4.826 och 4.830 följer sedan 2026-11-04 agent/FACITMALL.md med steglista.
- for(const id of ['9.431']){
-  assert.doesNotMatch(q(id).s,/facit-steglista/,id);
-  assert.match(q(id).s,/^<div class="facit-v2 facit-stegvis"><div class="facit-forklaring"><div class="facit-stycke"><p class="facit-metod">/,id);
- }
+test('Runda 1 och 2: steglista och kommentar före svaret',()=>{
+ // Alla kort följer agent/FACITMALL.md med steglista, 9.431 sedan 2026-12-21.
+ for(const id of ['3.609','4.826','4.830','9.431'])assert.match(q(id).s,/facit-steglista/,id);
  // 5.32 c: kommentaren om minustecknet står före svarsrutan, och värdet stämmer: 0,15·(−25) − 0,15·20.
  assert.ok(Math.abs(0.15*-25-0.15*20-(-6.75))<1e-12);
  assert.match(q('5.32').s,/<p>Minustecknet betyder att impulsen är riktad åt vänster\.<\/p><\/li><\/ol><p class="facit-svar"><strong>Svar:<\/strong> −6,75 Ns\.<\/p>/);

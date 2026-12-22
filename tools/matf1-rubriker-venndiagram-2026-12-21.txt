@@ -1,0 +1,531 @@
+## 1.309
+? Hur många räknas två gånger om antalen i \(A\) och \(B\) adderas? Vilka blir sedan kvar?
+# Inklusion–exklusion: dra bort dem som räknas två gånger
+$ |A\cup B|=21+20-6=35
+# Resten tillhör ingen av mängderna
+$ 43-35=8
+= 8 personer.
+## 1.310
+? Vilka element i \(A\) ska inte räknas med?
+# Ta bort snittet från \(A\)
+$ |A\setminus B|=|A|-|A\cap B|
+$ |A\setminus B|=24-8=16
+= 16 element.
+## 1.05
+? Vilka områden i diagrammet hör till varje mängd? Glöm inte området i mitten.
+a)
+# Addera områdena som ligger i både \(A\) och \(B\)
+[F]
+Området i mitten ligger också i \(C\), men det hör till snittet.
+$ |A\cap B|=10+2=12
+= \(|A\cap B|=12\).
+b)
+# Addera områdena som ligger i \(A\) eller \(C\)
+[F]
+$ |A\cup C|=10+10+6+2+2+9=39
+= \(|A\cup C|=39\).
+c)
+# Tolka differensen
+[F]
+Området är den del av \(A\) som ligger utanför \(B\).
+= De elever som tillhör \(A\) men inte \(B\).
+## 1.312
+? Vilka element räknas flera gånger om de tre antalen adderas? Vad händer med dem som finns i alla tre?
+# Inklusion–exklusion för tre mängder
+$ |A\cup B\cup C|=|A|+|B|+|C|
+$ -|A\cap B|-|A\cap C|-|B\cap C|+|A\cap B\cap C|
+$ |A\cup B\cup C|=16+22+20-4-4-9+1=42
+= 42.
+## 1.07
+? Gå igenom ett område i taget. Ligger det i \(A\), i \(B\), i \(C\) eller utanför?
+a)
+# Unionen: allt som ligger i minst en av mängderna
+[F]
+= Hela \(A\) och hela \(B\).
+b)
+# Börja med parentesen och ta sedan snittet med \(A\)
+[F]
+\(B\cup C\) är hela \(B\) och hela \(C\). Bara den del som också ligger i \(A\) ska vara med.
+= De delar av \(A\) som ligger i \(B\) eller \(C\).
+c)
+# Börja med komplementet och lägg sedan till \(B\)
+[F]
+\(A^c\) är allt utanför \(A\). Tillsammans med \(B\) kommer även delen \(A\cap B\) med.
+= Allt utanför \(A\) och hela \(B\).
+d)
+# Börja med parentesen och ta sedan bort \(A\)
+[F]
+= De delar av \(B\) och \(C\) som ligger utanför \(A\).
+## 1.318
+? Hur många räknas två gånger om antalen i \(A\) och \(B\) adderas?
+# Inklusion–exklusion: dra bort dem som räknas två gånger
+$ |A\cup B|=|A|+|B|-|A\cap B|
+$ |A\cup B|=31+27-4=54
+= 54.
+## 1.319
+? Hur många åt minst en av sakerna? Vilka blir sedan kvar?
+# Inklusion–exklusion: dra bort dem som räknas två gånger
+Antalet som åt minst en av sakerna är
+$ 34+32-6=60
+# Resten åt ingen av sakerna
+$ 70-60=10
+= 10 gäster.
+## 1.320
+? Vad betyder \(A\setminus B\) med ord? Vilka elever ska inte räknas med?
+# Ta bort snittet från \(A\)
+\(A\setminus B\) är eleverna som spelar ett instrument men inte sjunger i kör.
+$ |A\setminus B|=|A|-|A\cap B|=20-8=12
+= 12 elever.
+## 1.14
+? Vilket område ska tas bort? Är det en differens eller ett komplement?
+a)
+# Differensen: den del av \(A\) som ligger utanför \(B\)
+[F]
+= \(A\setminus B\).
+b)
+# Komplementet: allt som ligger utanför unionen
+[F]
+\(A\cup B\) är hela \(A\) och hela \(B\).
+= \((A\cup B)^c\).
+## 1.46
+? Vilka två mängder ligger området i? Vilken mängd ligger det utanför?
+# Området ligger i både \(B\) och \(C\)
+$ B\cap C
+# Ta bort den del som ligger i \(A\)
+$ (B\cap C)\setminus A
+= \((B\cap C)\setminus A\).
+## 1.322
+? Vilka räknas flera gånger om de tre antalen adderas? Vad händer med den som tränar allt?
+# Inklusion–exklusion för tre mängder
+$ 17+24+17=58
+Dra bort dem som tränar två av grenarna.
+$ 58-6-5-9=38
+Den som tränar alla tre grenarna har räknats tre gånger och dragits bort tre gånger. Lägg tillbaka den personen.
+$ 38+1=39
+= 39 personer.
+## 1.115
+? Vilka områden i diagrammet hör till varje fråga?
+a)
+# Läs av området där \(A\) och \(B\) överlappar
+[F]
+= 9 elever.
+b)
+# Addera områdena i unionen
+[F]
+$ 14+9+11=34
+= 34 elever.
+c)
+# Läs av området utanför båda mängderna
+[F]
+Kontroll: de tre områdena i mängderna innehåller 34 elever, och \(40-34=6\).
+= 6 elever.
+## 1.147
+? Vilka räknas flera gånger om de tre antalen adderas? Vad händer med dem som talar alla tre språken?
+# Inklusion–exklusion för tre mängder
+$ 42+31+24=97
+Dra bort dem som talar två av språken.
+$ 97-15-11-8=63
+De 5 som talar alla tre språken har räknats tre gånger och dragits bort tre gånger. Lägg tillbaka dem.
+$ 63+5=68
+= 68 personer.
+## 1.161
+? I vilket område står varje tal?
+a)
+# Snittet: talen där \(A\) och \(B\) överlappar
+[F]
+= \(\{5, 7\}\).
+b)
+# Differensen: talen i \(A\) som ligger utanför \(B\)
+[F]
+= \(\{1, 3\}\).
+c)
+# Komplementet: talen utanför unionen
+[F]
+= \(\{11\}\).
+## 1.162
+? Vilken mängd ligger området i? Vilken mängd ligger det utanför?
+# Differensen: den del av \(B\) som ligger utanför \(A\)
+$ B\setminus A
+= \(B\setminus A\).
+## 1.163
+? Vilka två mängder ligger området i? Hur kan ”utanför \(B\)” skrivas på två sätt?
+# Området ligger i både \(A\) och \(C\)
+$ A\cap C
+# Skriv att området ligger utanför \(B\)
+$ \text{Med differens:}\quad(A\cap C)\setminus B
+$ \text{Med komplement:}\quad A\cap C\cap B^c
+= \((A\cap C)\setminus B\) och \(A\cap C\cap B^c\).
+## 1.330
+? Vilka två delar består \(A\) av?
+# Dela upp \(A\) i två delar
+Varje element i \(A\) ligger antingen utanför \(B\) eller i snittet.
+$ |A|=|A\setminus B|+|A\cap B|
+# Sätt in och lös ut snittet
+$ 33=25+|A\cap B|
+$ |A\cap B|=33-25=8
+= 8.
+## 1.167
+? Vilka områden ligger inne i \(A\)? Vad ska deras summa bli?
+a)
+# Addera områdena i \(A\)
+$ 19+12+8+x=45
+# Lös ekvationen
+$ 39+x=45
+$ x=6
+= \(x=6\).
+b)
+# Addera områdena som ligger i bara en mängd
+$ 19+14+11=44
+= 44.
+c)
+# Bestäm antalet i mitten
+Områdena i \(A\) har summan 45.
+$ x=45-19-12-8=6
+# Addera områdena där minst två mängder överlappar
+$ 12+8+6+6=32
+= 32.
+## 1.333
+? Hur hänger antalet i unionen ihop med antalet i snittet?
+# Inklusion–exklusion: dra bort dem som räknas två gånger
+$ |A\cup B|=|A|+|B|-|A\cap B|
+# Sätt in och lös ut snittet
+$ 47=25+26-|A\cap B|
+$ |A\cap B|=51-47=4
+= 4.
+## 1.170
+? Vilka element ligger i exakt en av mängderna?
+a)
+# Bestäm de två differenserna
+$ A\setminus B=\{1, 2, 3\}
+$ B\setminus A=\{7, 8\}
+# Unionen: element som finns i minst en av mängderna
+$ A\,\triangle\,B=\{1, 2, 3, 7, 8\}
+= \(A\,\triangle\,B=\{1, 2, 3, 7, 8\}\).
+b)
+# Markera delarna som ligger i exakt en av mängderna
+[F]
+Snittet ska inte vara med.
+= De delar av \(A\) och \(B\) som ligger utanför snittet.
+c)
+# Tolka vänsterledet
+Ett element i \(A\,\triangle\,B\) ligger i \(A\) men inte i \(B\), eller i \(B\) men inte i \(A\). Det ligger alltså i exakt en av mängderna.
+# Tolka högerledet
+Ett element i \((A\cup B)\setminus(A\cap B)\) ligger i minst en av mängderna men inte i båda. Det ligger alltså i exakt en av mängderna.
+# Jämför villkoren
+Villkoren är desamma, så leden består av samma element.
+= Båda leden består av de element som ligger i exakt en av mängderna. Därför är \(A\,\triangle\,B=(A\cup B)\setminus(A\cap B)\).
+## 1.334
+? Hur många hushåll har minst ett av djuren? Vilka blir sedan kvar?
+# Inklusion–exklusion: dra bort dem som räknas två gånger
+Antalet hushåll som har minst ett av djuren är
+$ 28+31-6=53
+# Resten har ingen av djursorterna
+$ 62-53=9
+= 9 hushåll.
+## 1.335
+? Hur många räknas två gånger om antalen adderas?
+# Inklusion–exklusion: dra bort dem som räknas två gånger
+$ 30+25-5=50
+= 50 deltagare.
+## 1.336
+? Hur många tillhör minst en av mängderna? Hur hänger det ihop med snittet?
+# Beräkna antalet i unionen
+$ |A\cup B|=84-11=73
+# Inklusion–exklusion: dra bort dem som räknas två gånger
+$ |A\cup B|=|A|+|B|-|A\cap B|
+# Sätt in och lös ut snittet
+$ 73=46+40-|A\cap B|
+$ |A\cap B|=86-73=13
+= \(|A\cap B|=13\).
+## 1.17
+? Hur många elever räknas två gånger om 82 och 67 adderas?
+# Inklusion–exklusion: dra bort dem som räknas två gånger
+[F]
+$ 82+67-31=118
+= 118 elever.
+## 1.338
+? Vilka räknas flera gånger om de tre antalen adderas? Vad händer med dem som finns i alla tre?
+# Inklusion–exklusion för tre mängder
+$ 57+54+51=162
+Dra bort de tre parvisa snitten.
+$ 162-21-17-19=105
+De 5 som finns i alla tre grupperna har räknats tre gånger och dragits bort tre gånger. Lägg tillbaka dem.
+$ 105+5=110
+= 110 personer.
+## 1.18
+? Hur många tillhör minst en av mängderna, uttryckt i \(x\)? Kan ett område innehålla ett negativt antal?
+# Inklusion–exklusion för tre mängder
+$ |A\cup B\cup C|=|A|+|B|+|C|
+$ -|A\cap B|-|A\cap C|-|B\cap C|+|A\cap B\cap C|
+$ |A\cup B\cup C|=38+34+29-16-12-11+x=62+x
+# Lägg till dem som inte deltar i någon aktivitet
+$ y=62+x+7=69+x
+# Inget område får innehålla ett negativt antal
+<table><tbody><tr><th>Område</th><th>Antal</th></tr><tr><td>Bara \(A\)</td><td>\(10+x\)</td></tr><tr><td>Bara \(B\)</td><td>\(7+x\)</td></tr><tr><td>Bara \(C\)</td><td>\(6+x\)</td></tr><tr><td>Bara \(A\) och \(B\)</td><td>\(16-x\)</td></tr><tr><td>Bara \(A\) och \(C\)</td><td>\(12-x\)</td></tr><tr><td>Bara \(B\) och \(C\)</td><td>\(11-x\)</td></tr></tbody></table>
+Det minsta av de tre sista områdena ger det hårdaste villkoret.
+$ 11-x\ge0
+$ x\le11
+= \(y=69+x\), där \(x\) är ett heltal och \(0\le x\le11\).
+## 1.339
+? Hur hänger unionen ihop med de tre antalen, snitten och det som finns i alla tre?
+# Inklusion–exklusion för tre mängder
+$ |A\cup B\cup C|=|A|+|B|+|C|
+$ -|A\cap B|-|A\cap C|-|B\cap C|+|A\cap B\cap C|
+Kalla antalet i alla tre mängderna för \(x\).
+$ 108=58+56+44-22-14-20+x
+# Lös ekvationen
+$ 108=102+x
+$ x=6
+= \(|A\cap B\cap C|=6\).
+## 1.340
+? Vilka tre områden består \(A\cup B\) av? Hur många gånger räknas varje område i de två leden?
+# Dela upp unionen i tre områden
+Låt \(x\) vara antalet i bara \(A\), \(y\) antalet i båda och \(z\) antalet i bara \(B\).
+# Skriv vänsterledet med \(x\), \(y\) och \(z\)
+$ |A\cup B|+|A\cap B|=(x+y+z)+y=x+2y+z
+# Skriv högerledet med \(x\), \(y\) och \(z\)
+$ |A|+|B|=(x+y)+(y+z)=x+2y+z
+Uppdelningen fungerar även när något av områdena är tomt.
+= Båda leden är \(x+2y+z\). Därför är \(|A\cup B|+|A\cap B|=|A|+|B|\).
+## 1.47
+? Vilka räknas flera gånger om de tre antalen adderas? Vad händer med dem som deltar i alla tre?
+# Inklusion–exklusion för tre mängder
+$ 74+61+48=183
+Dra bort dem som deltar i två av aktiviteterna.
+$ 183-28-19-17=119
+De 9 som deltar i alla tre har räknats tre gånger och dragits bort tre gånger. Lägg tillbaka dem.
+$ 119+9=128
+= 128 elever.
+## 1.56
+? Vilka elever ska inte räknas med alls?
+# Räkna dem som bara deltar i en aktivitet
+$ \text{Bara programmering:}\quad68-29=39
+$ \text{Bara robotik:}\quad54-29=25
+# Addera antalen
+$ 39+25=64
+= 64 elever.
+## 1.57
+? Vilka personer finns med i alla tre parvisa snitten? Ska de räknas?
+# Ta bort dem som ligger i alla tre från varje snitt
+$ \text{Bara }A\text{ och }B\text{:}\quad24-8=16
+$ \text{Bara }A\text{ och }C\text{:}\quad19-8=11
+$ \text{Bara }B\text{ och }C\text{:}\quad17-8=9
+# Addera antalen
+$ 16+11+9=36
+= 36 personer.
+## 1.346
+? Vilka två delar består \(A\) av? Kan ett element ligga i båda delarna?
+# Dela upp \(A\) i två delar
+Varje element i \(A\) ligger antingen i \(B\) eller utanför \(B\), men aldrig både och.
+$ |A|=|A\setminus B|+|A\cap B|
+# Lös ut antalet i differensen
+$ |A\setminus B|=|A|-|A\cap B|
+= \(A\) består av delarna \(A\setminus B\) och \(A\cap B\), som inte har några gemensamma element. Därför är \(|A\setminus B|=|A|-|A\cap B|\).
+## 1.347
+? Hur många räknas två gånger om 36 och 31 adderas?
+# Inklusion–exklusion: dra bort dem som räknas två gånger
+$ 36+31-8=59
+= 59 elever.
+## 1.116
+? Hur många elever räknas två gånger om 18 och 15 adderas?
+# Inklusion–exklusion: dra bort dem som räknas två gånger
+$ 18+15-7=26
+= 26 elever.
+## 1.348
+? Hur många bilar är elbilar eller röda? Hur hänger det ihop med dem som är båda delarna?
+# Räkna bilarna som är elbilar eller röda
+$ 102-22=80
+# Inklusion–exklusion: dra bort dem som räknas två gånger
+Kalla antalet röda elbilar för \(x\).
+$ 80=48+40-x
+# Lös ekvationen
+$ x=88-80=8
+= 8 bilar.
+## 1.164
+? Vilka områden i diagrammet hör till varje fråga?
+a)
+# Addera områdena i unionen
+$ 18+7+11=36
+De 4 utanför tillhör ingen av grupperna.
+= 36 elever.
+b)
+# Addera områdena som ligger i bara en grupp
+$ 18+11=29
+= 29 elever.
+## 1.350
+? Hur många kunder köper minst en av varorna? Vilka blir sedan kvar?
+# Inklusion–exklusion för tre mängder
+$ 59+54+47=160
+Dra bort dem som köper två av varorna.
+$ 160-18-17-19=106
+De 5 som köper alla tre har räknats tre gånger och dragits bort tre gånger. Lägg tillbaka dem.
+$ 106+5=111
+# Resten köper ingen av varorna
+$ 140-111=29
+= 29 kunder.
+## 1.351
+? Hur hänger det totala antalet ihop med antalen för varje film och för varje par av filmer?
+# Inklusion–exklusion för tre mängder
+$ |A\cup B\cup C|=|A|+|B|+|C|
+$ -|A\cap B|-|A\cap C|-|B\cap C|+|A\cap B\cap C|
+Kalla antalet som ser alla tre filmerna för \(x\).
+$ 121=60+56+50-19-14-20+x
+# Lös ekvationen
+$ 121=113+x
+$ x=8
+= 8 personer.
+## 1.166
+? Vilka områden ligger i exakt två mängder? Vilka personer finns inte i något av områdena?
+a)
+# Addera områdena där exakt två mängder överlappar
+[F]
+Området i mitten ligger i alla tre och ska inte vara med.
+$ 5+6+4=15
+= 15 personer.
+b)
+# Addera alla områden i de tre mängderna
+[F]
+$ 12+8+10+5+6+4+3=48
+# Resten tillhör ingen av mängderna
+$ 60-48=12
+= 12 personer.
+## 1.174
+? Hur många elever räknas två gånger om 45 och 38 adderas?
+# Inklusion–exklusion: dra bort dem som räknas två gånger
+$ 45+38-16=67
+= 67 elever.
+## 1.360
+? Hur många dricker minst en av dryckerna? Hur hänger det ihop med dem som dricker båda?
+# Räkna dem som dricker kaffe eller te
+$ 90-17=73
+# Inklusion–exklusion: dra bort dem som räknas två gånger
+Kalla antalet som dricker båda för \(x\).
+$ 73=54+40-x
+# Lös ekvationen
+$ x=94-73=21
+= 21 personer.
+## 1.175
+? Vilka personer ska inte räknas med alls?
+# Räkna dem som bara besöker en monter
+$ \text{Bara A:}\quad32-11=21
+$ \text{Bara B:}\quad27-11=16
+# Addera antalen
+$ 21+16=37
+= 37 personer.
+## 1.176
+? Hur många läser minst en av tidningarna? Vilka blir sedan kvar?
+# Inklusion–exklusion: dra bort dem som räknas två gånger
+Antalet som läser minst en av tidningarna är
+$ 41+30-12=59
+# Resten läser ingen av tidningarna
+$ 80-59=21
+= 21 personer.
+## 1.365
+? Vilka gäster ska inte räknas med alls?
+# Räkna dem som bara köpte en av sakerna
+$ \text{Bara kaffe:}\quad30-5=25
+$ \text{Bara bulle:}\quad31-5=26
+# Addera antalen
+$ 25+26=51
+Antalet gäster på kaféet, 65, behövs inte.
+= 51 gäster.
+## 1.177
+? Vilka räknas flera gånger om de tre antalen adderas? Vad händer med dem som följer alla tre sporterna?
+# Inklusion–exklusion för tre mängder
+$ 58+46+35=139
+Dra bort dem som följer två av sporterna.
+$ 139-22-18-14=85
+De 7 som följer alla tre har räknats tre gånger och dragits bort tre gånger. Lägg tillbaka dem.
+$ 85+7=92
+= 92 elever.
+## 1.368
+? Rita ett Venndiagram och börja med området i mitten. Vilka områden ska sedan räknas?
+# Ta bort dem som också tränar något annat
+De 5 som tränar allt räknas i båda snitten. Dra därför bort snitten och lägg tillbaka 5.
+$ \text{Bara styrka:}\quad57-21-15+5=26
+$ \text{Bara kondition:}\quad54-21-19+5=19
+$ \text{Bara yoga:}\quad51-15-19+5=22
+# Addera antalen
+$ 26+19+22=67
+= 67 medlemmar.
+## 1.178
+? Hur många räknas två gånger om 72 och 54 adderas?
+# Inklusion–exklusion: dra bort dem som räknas två gånger
+Kalla antalet som använder båda programmen för \(x\).
+$ 98=72+54-x
+# Lös ekvationen
+$ x=126-98=28
+= 28 personer.
+## 1.369
+? Hur många har minst en av utbildningarna? Hur hänger det ihop med dem som har alla tre?
+# Räkna dem som har minst en av utbildningarna
+$ 120-15=105
+# Inklusion–exklusion för tre mängder
+$ |A\cup B\cup C|=|A|+|B|+|C|
+$ -|A\cap B|-|A\cap C|-|B\cap C|+|A\cap B\cap C|
+Kalla antalet som har alla tre utbildningarna för \(x\).
+$ 105=58+56+44-22-16-20+x
+# Lös ekvationen
+$ 105=100+x
+$ x=5
+= 5 anställda.
+## 1.205
+? Vilka tre grupper består de 78 eleverna av? Vilka av dem läser inte tyska?
+# Ta bort dem som läser tyska
+De 78 eleverna läser franska, tyska eller båda. De som blir kvar läser bara franska.
+$ 78-44=34
+= 34 elever.
+## 1.206
+? Hur många använder minst en av tjänsterna? Hur hänger det ihop med dem som använder båda?
+# Räkna dem som använder minst en av tjänsterna
+$ 150-25=125
+# Inklusion–exklusion: dra bort dem som räknas två gånger
+Kalla antalet som använder båda för \(x\).
+$ 125=90+70-x
+# Lös ekvationen
+$ x=160-125=35
+= 35 personer.
+## 1.207
+? Hur många deltagare räknas två gånger om antalen för A och B adderas?
+a)
+# Räkna dem som bara provar en aktivitet
+$ \text{Bara A:}\quad64-23=41
+$ \text{Bara B:}\quad51-23=28
+# Addera antalen
+$ 41+28=69
+= 69 personer.
+b)
+# Inklusion–exklusion: dra bort dem som räknas två gånger
+Antalet som provar minst en aktivitet är
+$ 64+51-23=92
+# Resten provar ingen av aktiviteterna
+$ 110-92=18
+= 18 personer.
+## 1.472
+? Hur många åt minst en av rätterna, uttryckt i \(x\)? Vilka områden i Venndiagrammet kan annars bli negativa?
+# Inklusion–exklusion för tre mängder
+$ 173+169+155-92-81-107+x=217+x
+# Uttryck \(y\) i \(x\)
+$ y=275-(217+x)=58-x
+# Inget område får innehålla ett negativt antal
+<table><tbody><tr><th>Område</th><th>Antal</th><th>Villkor</th></tr><tr><td>Bara kött</td><td>\(x\)</td><td>\(x\ge0\)</td></tr><tr><td>Bara fisk</td><td>\(x-30\)</td><td>\(x\ge30\)</td></tr><tr><td>Bara vegetariskt</td><td>\(x-33\)</td><td>\(x\ge33\)</td></tr><tr><td>Bara kött och fisk</td><td>\(92-x\)</td><td>\(x\le92\)</td></tr><tr><td>Bara kött och vegetariskt</td><td>\(81-x\)</td><td>\(x\le81\)</td></tr><tr><td>Bara fisk och vegetariskt</td><td>\(107-x\)</td><td>\(x\le107\)</td></tr><tr><td>Ingen av rätterna</td><td>\(58-x\)</td><td>\(x\le58\)</td></tr></tbody></table>
+# Alla villkor ska gälla samtidigt
+$ 33\le x\le58
+När \(x\) går från 33 till 58 går \(y\) från 25 till 0.
+= \(y=58-x\), där \(x\) är ett heltal och \(33\le x\le58\). Då är \(0\le y\le25\).
+## 1.563
+? Räknas en bokstav som förekommer flera gånger mer än en gång i en mängd?
+# Skriv mängden på listform
+Varje element skrivs bara en gång.
+$ A=\{\text{A, N, S}\}
+# Kardinaltalet är antalet element
+$ |A|=3
+= 3.
+## 1.573
+? Vilka heltal uppfyller villkoret? Hör gränserna till mängden?
+# Räkna upp heltalen
+Båda gränserna ingår.
+$ A=\{-1, 0, 1, 2, 3\}
+# Kardinaltalet är antalet element
+$ |A|=5
+= 5.

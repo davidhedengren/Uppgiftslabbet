@@ -1,0 +1,515 @@
+## 2.01
+? Grafen saknar extrempunkter om \(f_a'(x)\) aldrig byter tecken. Hur många olika nollställen får derivatan ha då?
+# Derivera
+$ f_a'(x)=3x^2+2ax+3
+# Utan extrempunkter får derivatan inte byta tecken
+Derivatans graf är en parabel. Den byter bara tecken om den har två olika nollställen.
+# Bestäm derivatans nollställen med pq-formeln
+$ x^2+\frac{2a}{3}x+1=0
+$ x=-\frac a3\pm\sqrt{\frac{a^2}{9}-1}
+# Högst ett nollställe: uttrycket under rottecknet är högst 0
+$ \frac{a^2}{9}-1\le0
+$ a^2\le9
+$ -3\le a\le3
+För \(a=\pm3\) är derivatan 0 i en enda punkt, men den byter inte tecken där.
+= \(-3\le a\le3\).
+## 2.02
+? Vilket tecken har derivatan där dess graf ligger över \(x\)-axeln? Vad betyder det för \(f\)?
+a)
+# Funktionen växer där \(f'(x)\gt0\) och avtar där \(f'(x)\lt0\)
+Grafen till \(f'\) ligger över \(x\)-axeln till vänster om \(-2\) och till höger om 1.
+= \(f\) är växande för \(x\le-2\) och för \(x\ge1\).
+b)
+# Funktionen växer där \(f'(x)\gt0\) och avtar där \(f'(x)\lt0\)
+Grafen till \(f'\) ligger under \(x\)-axeln mellan \(-2\) och 1.
+= \(f\) är avtagande för \(-2\le x\le1\).
+c)
+# Extrempunkter finns där derivatan byter tecken
+% f x: + -2 - 1 +
+## 2.16
+? Var är derivatan 0? Vilket tecken har den på var sida om nollställena?
+a)
+# Derivera och sätt derivatan lika med 0
+$ f'(x)=3x^2-3=0
+$ x^2=1
+$ x=\pm1
+# Undersök derivatans tecken
+% f x: + -1 - 1 +
+# Bestäm \(y\)-koordinaterna
+$ f(-1)=-1+3=2
+$ f(1)=1-3=-2
+= Maximipunkten är \((-1, 2)\) och minimipunkten är \((1, -2)\).
+b)
+# Läs av teckentabellen
+Funktionen växer där derivatan är positiv och avtar där den är negativ.
+= \(f\) är växande för \(x\le-1\) och \(x\ge1\) och avtagande för \(-1\le x\le1\).
+c)
+# Bestäm grafens nollställen
+$ x^3-3x=x(x^2-3)=0
+$ x_1=0\qquad x_{2,3}=\pm\sqrt3
+[G 2.16]
+= Grafen stiger till \((-1, 2)\), sjunker till \((1, -2)\) och stiger sedan. Den skär \(x\)-axeln i \(-\sqrt3\), 0 och \(\sqrt3\).
+## 2.21
+? Vad blir \(f_a'(x)\)? Hur många lösningar har \(x^2=a\) när \(a\) är positivt, noll och negativt?
+# Derivera och sätt derivatan lika med 0
+$ f_a'(x)=3x^2-3a=0
+$ x^2=a
+# För \(a\lt0\) saknar \(x^2=a\) reella lösningar
+Derivatan \(3(x^2-a)\) är positiv för alla \(x\).
+# För \(a=0\) finns en lösning, \(x=0\)
+Derivatan \(3x^2\) är positiv på båda sidor om 0 och byter inte tecken.
+# För \(a\gt0\) finns två lösningar, \(x=\pm\sqrt a\)
+% f_a x: + -\sqrt{a} - \sqrt{a} +
+= För \(a\lt0\) finns inga punkter där derivatan är 0. För \(a=0\) finns en, \(x=0\), men den är ingen extrempunkt. För \(a\gt0\) är \(x=-\sqrt a\) en maximipunkt och \(x=\sqrt a\) en minimipunkt.
+## 2.39
+? Grafen saknar extrempunkter om \(f_a'(x)\) aldrig byter tecken. Hur många olika nollställen får derivatan ha då?
+# Derivera
+$ f_a'(x)=3x^2+2ax+12
+# Utan extrempunkter får derivatan inte byta tecken
+Derivatans graf är en parabel. Den byter bara tecken om den har två olika nollställen.
+# Bestäm derivatans nollställen med pq-formeln
+$ x^2+\frac{2a}{3}x+4=0
+$ x=-\frac a3\pm\sqrt{\frac{a^2}{9}-4}
+# Högst ett nollställe: uttrycket under rottecknet är högst 0
+$ \frac{a^2}{9}-4\le0
+$ a^2\le36
+$ -6\le a\le6
+För \(a=\pm6\) är derivatan 0 i en enda punkt, men den byter inte tecken där.
+= \(-6\le a\le6\).
+## 2.41
+? Vilket tecken har derivatan mellan \(-2\) och 2? Vad betyder det för \(f\)?
+# Extrempunkter finns där derivatan byter tecken
+% f x: + -2 - 2 +
+# Funktionen avtar mellan \(-2\) och 2
+I hela intervallet är \(f'(x)\lt0\). Värdet \(f(2)\) är därför mindre än \(f(-2)=5\).
+= \(f\) har en maximipunkt där \(x=-2\) och en minimipunkt där \(x=2\). \(f(-2)\) är störst, eftersom \(f\) är avtagande mellan \(-2\) och 2.
+## 2.42
+? Var skär derivatans graf \(x\)-axeln? Vilket tecken har derivatan på var sida om skärningarna?
+a)
+# Funktionen växer där \(f'(x)\gt0\) och avtar där \(f'(x)\lt0\)
+Grafen till \(f'\) skär \(x\)-axeln i \(-1\) och 2. Den ligger under axeln mellan dem och över axeln utanför.
+= \(f\) är växande för \(x\le-1\) och \(x\ge2\) och avtagande för \(-1\le x\le2\).
+b)
+# Extrempunkter finns där derivatan byter tecken
+% f x: + -1 - 2 +
+= Maximipunkt där \(x=-1\) och minimipunkt där \(x=2\).
+## 2.51
+? För vilket \(x\) blir nämnaren 0? Vad händer med bråktermen när \(|x|\) blir stort? För extrempunkterna löser du \(f'(x)=0\).
+# Lodrät asymptot: nämnaren är 0 men inte täljaren
+$ x-2=0
+$ x=2
+# Sned asymptot: bråktermen går mot 0 när \(|x|\) är stort
+$ \frac{1}{x-2}\to0
+Grafen närmar sig linjen \(y=2x-1\).
+# Derivera och sätt derivatan lika med 0
+$ f'(x)=2-\frac{1}{(x-2)^2}
+$ (x-2)^2=\frac12
+$ x=2\pm\frac{1}{\sqrt2}
+$ x_1\approx1,29\qquad x_2\approx2,71
+# Undersök derivatans tecken
+Derivatan är positiv när \((x-2)^2\gt\frac12\) och negativ när \((x-2)^2\lt\frac12\). Den byter från plus till minus i \(x_1\) och från minus till plus i \(x_2\).
+# Bestäm \(y\)-koordinaterna
+$ f(x_1)=3-2\sqrt2\approx0,17
+$ f(x_2)=3+2\sqrt2\approx5,83
+[G 2.51]
+= Asymptoterna är \(x=2\) och \(y=2x-1\). Vänster gren har en maximipunkt i cirka \((1,29;\ 0,17)\) och höger gren har en minimipunkt i cirka \((2,71;\ 5,83)\).
+## 2.60
+? Vilket tecken har derivatan där dess graf ligger över \(x\)-axeln? I d) är tangentens lutning lika med derivatans värde.
+a)
+# Funktionen växer där \(f'(x)\gt0\) och avtar där \(f'(x)\lt0\)
+Grafen till \(f'\) ligger över \(x\)-axeln till vänster om \(-2\) och till höger om 1. Mellan \(-2\) och 1 ligger den under axeln.
+= \(f\) är växande för \(x\le-2\) och \(x\ge1\) och avtagande för \(-2\le x\le1\).
+b)
+# Extrempunkter finns där derivatan byter tecken
+% f x: + -2 - 1 +
+c)
+# Funktionen avtar mellan \(-2\) och 1
+I hela intervallet är \(f'(x)\lt0\). Värdet \(f(1)\) är därför mindre än \(f(-2)=3\).
+= \(f(1)\) är mindre än 3.
+d)
+# Tangentens lutning är derivatans värde
+$ f'(x)=2
+Linjen \(y=2\) skär grafen till \(f'\) i två punkter.
+## 2.62
+? Vilket tecken har derivatan där grafen till \(f\) stiger? Vad är derivatan i en maximi- eller minimipunkt?
+# Derivatan är grafens lutning
+Grafen stiger fram till \(x=-2\), sjunker mellan \(-2\) och 2 och stiger sedan igen.
+# I extrempunkterna är tangenten vågrät
+$ f'(-2)=0\qquad f'(2)=0
+= \(f'(x)\gt0\) för \(x\lt-2\) och \(x\gt2\). \(f'(x)\lt0\) för \(-2\lt x\lt2\). \(f'(x)=0\) för \(x=-2\) och \(x=2\).
+## 2.64
+? Derivera och skriv derivatan som ett enda bråk. För c) kan du undersöka det största värdet av \(a-a\ln a\).
+a)
+# Derivera och sätt derivatan lika med 0
+$ f_a'(x)=1-\frac ax=\frac{x-a}{x}
+$ x=a
+# Teckentabell för \(x\gt0\)
+% f_a x: - a +
+= Derivatan är 0 bara för \(x=a\). Den är negativ för \(x\lt a\) och positiv för \(x\gt a\), så det finns exakt en minimipunkt.
+b)
+# Sätt in \(x=a\)
+$ f_a(a)=a-a\ln a
+= Minimipunkten är \((a;\ a-a\ln a)\).
+c)
+# Se minimivärdet som en funktion av \(a\)
+$ q(a)=a-a\ln a
+# Produktregeln: derivera \(q(a)\)
+$ q'(a)=1-\left(\ln a+a\cdot\frac1a\right)=-\ln a
+$ \ln a=0
+$ a=1
+% q a: + 1 -
+# Jämför det största värdet med 2
+$ q(1)=1-1\cdot\ln1=1
+Minimivärdet är alltså högst 1 och kan inte vara 2.
+= Det finns inget sådant \(a\).
+## 2.68
+? Derivera och lös \(f'(x)=0\). Vilken term bestämmer när \(x\) är nära 0, och vilken när \(x\) är stort?
+a)
+# Derivera och sätt derivatan lika med 0
+$ f'(x)=\frac1x-\frac12=0
+$ x=2
+# Teckentabell för \(x\gt0\)
+% f x: + 2 -
+$ f(2)=\ln2-1\approx-0,31
+= Maximipunkten är \((2;\ \ln2-1)\).
+b)
+# Undersök \(\ln x\) nära 0
+När \(x\) närmar sig 0 från höger går \(\ln x\) mot \(-\infty\), medan \(\frac x2\) går mot 0.
+# För stora \(x\) växer \(\frac x2\) snabbare än \(\ln x\)
+$ \ln x-\frac x2\to-\infty
+= \(f(x)\to-\infty\) både när \(x\to0^+\) och när \(x\to\infty\).
+c)
+# Funktionens största värde är negativt
+$ f(x)\le\ln2-1\lt0
+Hela grafen ligger under \(x\)-axeln.
+[G 2.68]
+= Funktionens största värde är \(\ln2-1\approx-0,31\). Därför är \(f(x)\) aldrig 0.
+## 2.77
+? Var skär derivatans graf \(x\)-axeln? Vilket tecken har derivatan på var sida om skärningarna?
+a)
+# Funktionen växer där \(f'(x)\gt0\) och avtar där \(f'(x)\lt0\)
+Grafen till \(f'\) skär \(x\)-axeln i \(-1\) och 3. Den ligger under axeln mellan dem och över axeln utanför.
+= \(f\) är växande för \(x\le-1\) och \(x\ge3\) och avtagande för \(-1\le x\le3\).
+b)
+# Extrempunkter finns där derivatan byter tecken
+% f x: + -1 - 3 +
+= Maximipunkt där \(x=-1\) och minimipunkt där \(x=3\).
+## 2.90
+? För vilka \(x\) är derivatan 0? Vilket tecken har den på var sida om nollställena?
+a)
+# Bestäm derivatans nollställen
+$ (x-1)(x+3)=0
+$ x_1=-3\qquad x_2=1
+# Undersök derivatans tecken
+% f x: + -3 - 1 +
+= \(x\le-3\) och \(x\ge1\).
+b)
+# Bestäm derivatans nollställen
+$ (x-1)(x+3)=0
+$ x_1=-3\qquad x_2=1
+# Funktionen avtar där derivatan är negativ
+Mellan nollställena har faktorerna olika tecken, så \(f'(x)\lt0\).
+= \(-3\le x\le1\).
+c)
+# Extrempunkter finns där derivatan byter tecken
+$ (x-1)(x+3)=0
+$ x_1=-3\qquad x_2=1
+Derivatan byter tecken i båda nollställena.
+## 2.96
+? Derivera och lös \(f'(x)=0\). Vilket tecken har derivatan på var sida om nollställena?
+a)
+# Derivera
+$ f'(x)=3x^2-12
+= \(f'(x)=3x^2-12\).
+b)
+# Lös ekvationen \(f'(x)=0\)
+$ 3x^2-12=0
+$ x^2=4
+$ x=\pm2
+= \(x=-2\) och \(x=2\).
+c)
+# Derivatans nollställen är \(-2\) och 2
+% f x: + -2 - 2 +
+= \(f\) är växande för \(x\le-2\) och \(x\ge2\) och avtagande för \(-2\le x\le2\).
+d)
+# Sätt in \(x=-2\) och \(x=2\) i \(f(x)\)
+$ f(-2)=-8+24=16
+$ f(2)=8-24=-16
+= \((-2, 16)\) och \((2, -16)\).
+## 2.99
+? Derivera och lös \(f'(x)=0\). Vad händer med \(\frac4x\) när \(x\) är nära 0 och när \(x\) är stort?
+# Derivera och sätt derivatan lika med 0
+$ f'(x)=1-\frac{4}{x^2}=0
+$ x^2=4
+Eftersom \(x\gt0\) är \(x=2\).
+# Teckentabell för \(x\gt0\)
+% f x: - 2 +
+$ f(2)=2+\frac42=4
+# Undersök grafen nära 0 och för stora \(x\)
+Nära 0 växer \(\frac4x\) obegränsat. För stora \(x\) går \(\frac4x\) mot 0, så grafen närmar sig linjen \(y=x\).
+[G 2.99]
+= Det minsta värdet är 4, för \(x=2\). Grafen går mot \(\infty\) när \(x\to0^+\) och närmar sig linjen \(y=x\) för stora \(x\).
+## 2.106
+? Vilket tecken har derivatan där dess graf ligger över \(x\)-axeln? Vad betyder det för \(f\)?
+a)
+# Funktionen växer där \(f'(x)\gt0\) och avtar där \(f'(x)\lt0\)
+Grafen till \(f'\) ligger över \(x\)-axeln mellan \(-2\) och 1 och till höger om 4.
+= \(f\) är växande för \(-2\le x\le1\) och \(x\ge4\).
+b)
+# Funktionen växer där \(f'(x)\gt0\) och avtar där \(f'(x)\lt0\)
+Grafen till \(f'\) ligger under \(x\)-axeln till vänster om \(-2\) och mellan 1 och 4.
+= \(f\) är avtagande för \(x\le-2\) och \(1\le x\le4\).
+c)
+# Extrempunkter finns där derivatan byter tecken
+% f x: - -2 + 1 - 4 +
+= Minimipunkter där \(x=-2\) och \(x=4\) och en maximipunkt där \(x=1\).
+## 2.137
+? Lutar tangenten uppåt eller nedåt åt höger? Vad betyder det för funktionen?
+a)
+# Derivatan är tangentens lutning
+Tangenten lutar nedåt åt höger, så lutningen är negativ.
+b)
+# Negativ derivata betyder att funktionen avtar
+Nära \(P\) sjunker grafen när \(x\) ökar.
+c)
+# Derivatan är tangentens lutning
+$ f'(x_P)=-0,8
+## 2.158
+? Derivera två gånger. För vilka \(x\) är andraderivatan 0?
+a)
+# Derivera två gånger
+$ f'(x)=4x^3-8x
+$ f''(x)=12x^2-8
+= \(f''(x)=12x^2-8\).
+b)
+# Bestäm andraderivatans nollställen
+$ 12x^2-8=0
+$ x^2=\frac23
+$ x=\pm\sqrt{\frac23}\approx\pm0,816
+# Andraderivatans graf är en parabel med minimipunkt
+Därför är \(f''(x)\) negativ mellan nollställena och positiv utanför.
+= \(f''(x)\gt0\) för \(x\lt-\sqrt{\frac23}\) och \(x\gt\sqrt{\frac23}\). \(f''(x)\lt0\) för \(-\sqrt{\frac23}\lt x\lt\sqrt{\frac23}\).
+c)
+# Andraderivatan byter tecken i sina nollställen
+$ 12x^2-8=0
+$ x=\pm\sqrt{\frac23}
+= \(x=-\sqrt{\frac23}\) och \(x=\sqrt{\frac23}\).
+## 2.160
+? Använd produktregeln och bryt ut \(-e^{-x}\). Vilken kvadrat får du kvar?
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ f'(x)=2x\cdot e^{-x}+(x^2+1)\cdot(-e^{-x})
+# Bryt ut \(-e^{-x}\) och använd kvadreringsregeln
+$ f'(x)=-e^{-x}(x^2-2x+1)
+$ f'(x)=-e^{-x}(x-1)^2
+# Undersök derivatans tecken
+Eftersom \(e^{-x}\gt0\) och \((x-1)^2\ge0\) är \(f'(x)\le0\) för alla \(x\). Derivatan är 0 bara för \(x=1\) och byter inte tecken där.
+= Derivatan är negativ för alla \(x\) utom \(x=1\), där den är 0. Funktionen är därför avtagande för alla \(x\), och tangenten är horisontell för \(x=1\).
+## 2.199
+? Derivera och lös \(f'(x)=0\). Kom ihåg att \(x\gt0\).
+# Derivera och sätt derivatan lika med 0
+$ f'(x)=2-\frac{18}{x^2}=0
+$ x^2=9
+Eftersom \(x\gt0\) är \(x=3\).
+# Teckentabell för \(x\gt0\)
+% f x: - 3 +
+# Beräkna det minsta värdet
+$ f(3)=2\cdot3+\frac{18}{3}=12
+= Det minsta värdet är 12.
+## 2.201
+? Derivera och lös \(f'(x)=0\). Vilket tecken har derivatan på var sida om nollställena?
+# Derivera och sätt derivatan lika med 0
+$ f'(x)=3x^2-6x-9=0
+$ x^2-2x-3=0
+$ x=1\pm\sqrt{1+3}=1\pm2
+# Undersök derivatans tecken
+% f x: + -1 - 3 +
+# Bestäm \(y\)-koordinaterna
+$ f(-1)=-1-3+9+5=10
+$ f(3)=27-27-27+5=-22
+## 2.202
+? Derivera. Hur många nollställen har derivatan för olika värden på \(a\)?
+# Derivera
+$ f_a'(x)=3x^2+6x+a
+# Bestäm derivatans nollställen med pq-formeln
+$ x^2+2x+\frac a3=0
+$ x=-1\pm\sqrt{1-\frac a3}
+# För \(a\lt3\) är \(1-\frac a3\gt0\)
+Derivatan har två nollställen och byter tecken i båda.
+# För \(a=3\) är \(1-\frac a3=0\)
+$ f_a'(x)=3(x+1)^2
+Derivatan är 0 bara för \(x=-1\) och byter inte tecken där.
+# För \(a\gt3\) är \(1-\frac a3\lt0\)
+Derivatan saknar reella nollställen.
+= För \(a\lt3\) har grafen två extrempunkter. För \(a=3\) har den en punkt med horisontell tangent men ingen extrempunkt. För \(a\gt3\) har den inga punkter med horisontell tangent.
+## 2.213
+? Derivera och lös \(f'(x)=0\). Vad händer med \(\ln x\) när \(x\) närmar sig 0?
+# Derivera och sätt derivatan lika med 0
+$ f'(x)=\frac1x-1=0
+$ x=1
+# Teckentabell för \(x\gt0\)
+% f x: + 1 -
+# Beräkna det största värdet
+$ f(1)=\ln1-1=-1
+När \(x\) närmar sig 0 går \(\ln x\) mot \(-\infty\), så \(y\)-axeln är asymptot.
+[G 2.213]
+= Det största värdet är \(-1\), för \(x=1\). Funktionen är växande för \(0\lt x\le1\) och avtagande för \(x\ge1\).
+## 2.219
+? Derivera och lös \(f'(x)=0\). Vilket tecken har derivatan på var sida om nollställena?
+# Derivera och sätt derivatan lika med 0
+$ f'(x)=3x^2-12x+9=0
+$ x^2-4x+3=0
+$ x=2\pm\sqrt{4-3}=2\pm1
+# Undersök derivatans tecken
+% f x: + 1 - 3 +
+# Bestäm \(y\)-koordinaterna
+$ f(1)=1-6+9=4
+$ f(3)=27-54+27=0
+## 2.226
+? Grafen saknar extrempunkter om \(f'(x)\) aldrig byter tecken. Hur många olika nollställen får derivatan ha då?
+# Derivera
+$ f'(x)=3x^2+2ax+1
+# Utan extrempunkter får derivatan inte byta tecken
+Derivatans graf är en parabel. Den byter bara tecken om den har två olika nollställen.
+# Bestäm derivatans nollställen med pq-formeln
+$ x^2+\frac{2a}{3}x+\frac13=0
+$ x=-\frac a3\pm\sqrt{\frac{a^2}{9}-\frac13}
+# Högst ett nollställe: uttrycket under rottecknet är högst 0
+$ \frac{a^2}{9}-\frac13\le0
+$ a^2\le3
+$ -\sqrt3\le a\le\sqrt3
+= \(-\sqrt3\le a\le\sqrt3\).
+## 2.240
+? Var skär derivatans graf \(x\)-axeln? Vilket tecken har derivatan på var sida om skärningarna?
+a)
+# Funktionen växer där \(f'(x)\gt0\) och avtar där \(f'(x)\lt0\)
+Grafen till \(f'\) ligger över \(x\)-axeln till vänster om \(-1\) och till höger om 2.
+= \(x\le-1\) och \(x\ge2\).
+b)
+# Extrempunkter finns där derivatan byter tecken
+Grafen till \(f'\) skär \(x\)-axeln i \(-1\) och 2.
+c)
+# Extrempunkter finns där derivatan byter tecken
+% f x: + -1 - 2 +
+= Maximipunkt där \(x=-1\) och minimipunkt där \(x=2\).
+## 2.245
+? Derivera och lös \(f'(x)=0\). Du får \(x\) uttryckt i \(a\). Vad blir det minsta värdet då?
+# Derivera och sätt derivatan lika med 0
+$ f'(x)=1-\frac{a}{x^2}=0
+$ x^2=a
+Eftersom \(x\gt0\) är \(x=\sqrt a\).
+# Teckentabell för \(x\gt0\)
+% f x: - \sqrt{a} +
+# Uttryck det minsta värdet i \(a\)
+$ f(\sqrt a)=\sqrt a+\frac{a}{\sqrt a}=2\sqrt a
+# Det minsta värdet ska vara 10
+$ 2\sqrt a=10
+$ \sqrt a=5
+$ a=25
+## 2.253
+? För vilka \(x\) är derivatan 0? Vilket tecken har den på var sida om nollställena?
+a)
+# Bestäm derivatans nollställen
+$ (x-1)(x-4)=0
+$ x_1=1\qquad x_2=4
+# Undersök derivatans tecken
+% f x: + 1 - 4 +
+= \(x\le1\) och \(x\ge4\).
+b)
+# Extrempunkter finns där derivatan byter tecken
+$ (x-1)(x-4)=0
+$ x_1=1\qquad x_2=4
+= \(x=1\) och \(x=4\).
+c)
+# Extrempunkter finns där derivatan byter tecken
+% f x: + 1 - 4 +
+= Maximipunkt där \(x=1\) och minimipunkt där \(x=4\).
+## 2.537
+? Är funktionen växande eller avtagande före \(x=2\)? Och efter?
+# Extrempunkter finns där derivatan byter tecken
+% f x: + 2 -
+Funktionen växer fram till \(x=2\) och avtar sedan.
+= En maximipunkt.
+## 2.538
+? För vilka \(x\) är derivatan 0? I vilken av punkterna byter den från plus till minus?
+# Derivera och sätt derivatan lika med 0
+$ f'(x)=3x^2-27=0
+$ x^2=9
+$ x=\pm3
+# Undersök derivatans tecken
+% f x: + -3 - 3 +
+= \(x=-3\).
+## 2.648
+? Derivera och lös \(f'(x)=0\). Kom ihåg att \(x\gt0\).
+# Derivera och sätt derivatan lika med 0
+$ f'(x)=1-\frac{9}{x^2}=0
+$ x^2=9
+Eftersom \(x\gt0\) är \(x=3\).
+# Teckentabell för \(x\gt0\)
+% f x: - 3 +
+# Beräkna det minsta värdet
+$ f(3)=3+\frac93=6
+= Det minsta värdet är 6.
+## 2.649
+? Använd produktregeln och bryt ut \(e^{-x}\). När är en produkt 0?
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ f'(x)=2x\cdot e^{-x}+x^2\cdot(-e^{-x})
+$ f'(x)=x(2-x)e^{-x}
+# Sätt derivatan lika med 0
+Eftersom \(e^{-x}\gt0\) är \(f'(x)=0\) när \(x(2-x)=0\).
+$ x_1=0\qquad x_2=2
+# Undersök derivatans tecken
+% f x: - 0 + 2 -
+Derivatan byter tecken i båda nollställena.
+## 2.650
+? Derivatan av \(\ln x\) är \(\frac1x\). För vilket \(x\) är \(f'(x)=0\)?
+# Derivera och sätt derivatan lika med 0
+$ f'(x)=\frac1x-\frac15=0
+$ x=5
+# Teckentabell för \(x\gt0\)
+% f x: + 5 -
+= \(x=5\).
+## 2.651
+? Extrempunkter saknas om \(f'(x)\) aldrig byter tecken. Hur många olika nollställen får derivatan ha då?
+# Derivera
+$ f'(x)=3x^2+2ax+27
+# Utan extrempunkter får derivatan inte byta tecken
+Derivatans graf är en parabel. Den byter bara tecken om den har två olika nollställen.
+# Bestäm derivatans nollställen med pq-formeln
+$ x^2+\frac{2a}{3}x+9=0
+$ x=-\frac a3\pm\sqrt{\frac{a^2}{9}-9}
+# Högst ett nollställe: uttrycket under rottecknet är högst 0
+$ \frac{a^2}{9}-9\le0
+$ a^2\le81
+$ -9\le a\le9
+För \(a=9\) finns en terrasspunkt men ingen extrempunkt.
+= \(a=9\).
+## 2.652
+? I hur många punkter byter derivatan tecken?
+# Extrempunkter finns där derivatan byter tecken
+Grafen till \(f'\) skär \(x\)-axeln i \(-1\) och 3.
+% f x: - -1 + 3 -
+= \(f\) har 2 extrempunkter.
+## 2.653
+? I vilken punkt är derivatan 0 utan att byta tecken?
+# I en terrasspunkt är \(f'(x)=0\) utan att byta tecken
+Grafen till \(f'\) nuddar \(x\)-axeln i 1 och ligger över axeln på båda sidor. I \(-2\) byter derivatan tecken, så där har \(f\) en minimipunkt.
+## 2.654
+? Derivera två gånger. För vilket \(x\) byter andraderivatan tecken?
+# Derivera två gånger
+$ f'(x)=3x^2-12x
+$ f''(x)=6x-12
+# I en inflexionspunkt byter \(f''(x)\) tecken
+$ 6x-12=0
+$ x=2
+För \(x\lt2\) är \(f''(x)\lt0\), och för \(x\gt2\) är \(f''(x)\gt0\).
+## 2.655
+? Lutningen är \(f'(x)\). Hur hittar du det minsta värdet av \(f'(x)\)?
+# Lutningen är derivatans värde
+$ f'(x)=3x^2-6x
+# Sätt derivatan av lutningen lika med 0
+$ f''(x)=6x-6=0
+$ x=1
+Grafen till \(f'\) är en parabel med minimipunkt, så lutningen är minst för \(x=1\).
+# Beräkna lutningen för \(x=1\)
+$ f'(1)=3-6=-3
+= Lutningen är minst för \(x=1\). Den är då \(-3\).

@@ -1,0 +1,1313 @@
+## 1.35
+? Hur många rader med 5 nummer finns det? Vilka antal rätt räknas som ”minst 3 rätt”?
+# Räkna alla möjliga urval
+$ \binom{25}{5}=53 130
+Alla rader är lika sannolika.
+a)
+# Dela antalet gynnsamma urval med antalet möjliga
+Exakt en rad har alla fem vinnarnumren.
+$ P(5\text{ rätt})=\frac{1}{53 130}\approx0,0000188
+= \(\frac{1}{53 130}\), cirka 0,00188 %.
+b)
+# Dela upp i fall efter antalet rätt
+$ \text{3 rätt:}\quad\binom53\binom{20}{2}=10\cdot190=1900
+$ \text{4 rätt:}\quad\binom54\binom{20}{1}=5\cdot20=100
+$ \text{5 rätt:}\quad\binom55=1
+# Dela antalet gynnsamma urval med antalet möjliga
+$ P=\frac{1900+100+1}{53 130}=\frac{2001}{53 130}=\frac{29}{770}\approx0,0377
+= \(\frac{29}{770}\), cirka 3,77 %.
+## 1.45
+? Vilka grupper är möjliga när man vet att det finns minst 3 kvinnor? Hur många av dem har exakt 4 kvinnor?
+# Villkoret begränsar vilka urval som är möjliga
+Gruppen har 3, 4 eller 5 kvinnor.
+$ \text{3 kvinnor:}\quad\binom83\binom62=56\cdot15=840
+$ \text{4 kvinnor:}\quad\binom84\binom61=70\cdot6=420
+$ \text{5 kvinnor:}\quad\binom85=56
+$ 840+420+56=1316
+# Dela antalet gynnsamma urval med antalet möjliga
+$ P=\frac{420}{1316}=\frac{15}{47}\approx0,319
+= \(\frac{15}{47}\), cirka 31,9 %.
+## 1.433
+? Vilka par är möjliga när man vet att minst ett kort är märkt? Hur många av dem har två märkta kort?
+# Villkoret begränsar vilka urval som är möjliga
+Dra bort paren utan märkta kort från alla par.
+$ \binom{44}{2}-\binom{40}{2}=946-780=166
+# Räkna de gynnsamma urvalen
+$ \binom42=6
+# Dela antalet gynnsamma urval med antalet möjliga
+$ P=\frac{6}{166}=\frac{3}{83}\approx0,0361
+= \(\frac{3}{83}\), cirka 3,61 %.
+## 1.50
+? Hur kan de tre kulorna som inte är röda väljas? Vilka av de valen saknar grön kula?
+# Räkna alla möjliga urval
+$ \binom{18}{5}=8568
+# Välj två röda kulor
+$ \binom82=28
+# Välj de tre övriga så att minst en är grön
+Dra bort valen med bara blå kulor från alla val bland de 10 kulor som inte är röda.
+$ \binom{10}{3}-\binom63=120-20=100
+# Dela antalet gynnsamma urval med antalet möjliga
+$ P=\frac{28\cdot100}{8568}=\frac{2800}{8568}=\frac{50}{153}\approx0,327
+= \(\frac{50}{153}\), cirka 32,7 %.
+## 1.435
+? Vilka antal röda kulor räknas som ”minst 2”? Hur många urval finns det i varje fall?
+# Räkna alla möjliga urval
+$ \binom{12}{4}=495
+# Dela upp i fall efter antalet röda kulor
+$ \text{2 röda:}\quad\binom52\binom72=10\cdot21=210
+$ \text{3 röda:}\quad\binom53\binom71=10\cdot7=70
+$ \text{4 röda:}\quad\binom54=5
+# Dela antalet gynnsamma urval med antalet möjliga
+$ P=\frac{210+70+5}{495}=\frac{285}{495}=\frac{19}{33}\approx0,576
+= \(\frac{19}{33}\), cirka 57,6 %.
+## 1.102
+? Hur många grupper finns det totalt? Hur många platser är kvar när A och B redan är med?
+# Räkna alla möjliga urval
+$ \binom{10}{4}=210
+# Räkna de gynnsamma urvalen
+A och B är med. De två andra väljs bland 8 personer.
+$ \binom82=28
+# Dela antalet gynnsamma urval med antalet möjliga
+$ P=\frac{28}{210}=\frac{2}{15}\approx0,133
+= \(\frac{2}{15}\), cirka 13,3 %.
+## 1.103
+? Hur många defekta och hur många hela komponenter ska väljas?
+# Räkna alla möjliga urval
+$ \binom{12}{4}=495
+# Räkna de gynnsamma urvalen
+Välj 1 av 3 defekta och 3 av 9 hela.
+$ \binom31\binom93=3\cdot84=252
+# Dela antalet gynnsamma urval med antalet möjliga
+$ P=\frac{252}{495}=\frac{28}{55}\approx0,509
+= \(\frac{28}{55}\), cirka 50,9 %.
+## 1.104
+? Hur många ungdomar och hur många vuxna ska väljas?
+# Räkna alla möjliga urval
+$ \binom{14}{7}=3432
+# Räkna de gynnsamma urvalen
+Välj 2 av 5 ungdomar och 5 av 9 vuxna.
+$ \binom52\binom95=10\cdot126=1260
+# Dela antalet gynnsamma urval med antalet möjliga
+$ P=\frac{1260}{3432}=\frac{105}{286}\approx0,367
+= \(\frac{105}{286}\), cirka 36,7 %.
+## 1.105
+? Hur många hjärter och hur många andra kort finns det i leken? Hur många av varje ska väljas?
+# Räkna alla möjliga urval
+$ \binom{52}{5}=2 598 960
+# Räkna de gynnsamma urvalen
+Välj 2 av 13 hjärter och 3 av 39 övriga kort.
+$ \binom{13}{2}\binom{39}{3}=78\cdot9139=712 842
+# Dela antalet gynnsamma urval med antalet möjliga
+$ P=\frac{712 842}{2 598 960}\approx0,274
+= Cirka 27,4 %.
+## 1.106
+? Vilka grupper är möjliga när man vet att minst 2 kommer från B? Hur många av dem har exakt 3 från B?
+# Villkoret begränsar vilka urval som är möjliga
+Gruppen har 2, 3, 4 eller 5 personer från B.
+$ \text{2 från B:}\quad\binom62\binom73=15\cdot35=525
+$ \text{3 från B:}\quad\binom63\binom72=20\cdot21=420
+$ \text{4 från B:}\quad\binom64\binom71=15\cdot7=105
+$ \text{5 från B:}\quad\binom65=6
+$ 525+420+105+6=1056
+# Dela antalet gynnsamma urval med antalet möjliga
+$ P=\frac{420}{1056}=\frac{35}{88}\approx0,398
+= \(\frac{35}{88}\), cirka 39,8 %.
+## 1.107
+? Vad är motsatsen till ”minst en kombinatorikuppgift”?
+# Använd komplementhändelsen
+$ P(\text{minst en})=1-P(\text{ingen})
+# Räkna urvalen med bara algebrauppgifter
+$ \binom85=56
+$ \binom{14}{5}=2002
+# Beräkna sannolikheten
+$ P=1-\frac{56}{2002}=\frac{139}{143}\approx0,972
+= \(\frac{139}{143}\), cirka 97,2 %.
+## 1.108
+? Hur många ordningar finns det om A och B räknas som ett block? Hur kan de två stå inom blocket?
+# Räkna alla ordningar
+$ 8!
+# Behandla dem som hör ihop som ett block
+Blocket och de 6 andra kan ordnas på \(7!\) sätt. A och B kan stå på 2 sätt i blocket.
+$ 2\cdot7!
+# Dela antalet gynnsamma ordningar med antalet möjliga
+$ P=\frac{2\cdot7!}{8!}=\frac28=\frac14
+= \(\frac14\), alltså 25 %.
+## 1.109
+? Hur många av spelarens nummer ska vara rätt? Varifrån kommer de andra vinnarnumren?
+# Räkna alla möjliga urval
+$ \binom{30}{6}=593 775
+# Räkna de gynnsamma urvalen
+Fyra vinnarnummer finns bland spelarens 6. De två andra finns bland de 24 som spelaren inte har valt.
+$ \binom64\binom{24}{2}=15\cdot276=4140
+# Dela antalet gynnsamma urval med antalet möjliga
+$ P=\frac{4140}{593 775}=\frac{92}{13 195}\approx0,00697
+= \(\frac{92}{13 195}\), cirka 0,697 %.
+## 1.444
+? Vad är motsatsen till att båda färgerna förekommer?
+# Använd komplementhändelsen
+Motsatsen är att alla tre kulorna har samma färg.
+$ \text{3 röda:}\quad\binom{10}{3}=120
+$ \text{3 blå:}\quad\binom{12}{3}=220
+# Räkna alla möjliga urval
+$ \binom{22}{3}=1540
+# Beräkna sannolikheten
+$ P=1-\frac{120+220}{1540}=\frac{1200}{1540}=\frac{60}{77}\approx0,779
+= \(\frac{60}{77}\), cirka 77,9 %.
+## 1.110
+? Vilka antal premiumprodukter räknas som ”minst 2”? Hur många urval finns det i varje fall?
+# Räkna alla möjliga urval
+$ \binom{15}{5}=3003
+# Dela upp i fall efter antalet premiumprodukter
+$ \text{2 st:}\quad\binom42\binom{11}{3}=6\cdot165=990
+$ \text{3 st:}\quad\binom43\binom{11}{2}=4\cdot55=220
+$ \text{4 st:}\quad\binom44\binom{11}{1}=11
+# Dela antalet gynnsamma urval med antalet möjliga
+$ P=\frac{990+220+11}{3003}=\frac{1221}{3003}=\frac{37}{91}\approx0,407
+= \(\frac{37}{91}\), cirka 40,7 %.
+## 1.128
+? Hur många röda kulor och hur många kulor totalt finns kvar efter det första draget?
+# Beroende händelser: sannolikheten ändras efter varje dragning
+Först är 5 av 8 kulor röda. Efter en röd kula är 4 av 7 röda.
+# Multiplicera längs grenen
+$ P=\frac58\cdot\frac47=\frac{20}{56}=\frac{5}{14}\approx0,357
+= \(\frac{5}{14}\), cirka 35,7 %.
+## 1.448
+? Vilka antal räknas som ”minst tre”? Hur många av de valda saknar utbildningen i varje fall?
+# Räkna alla möjliga urval
+$ \binom{22}{6}=74 613
+# Dela upp i fall efter antalet med utbildningen
+$ \text{3 st:}\quad\binom53\binom{17}{3}=10\cdot680=6800
+$ \text{4 st:}\quad\binom54\binom{17}{2}=5\cdot136=680
+$ \text{5 st:}\quad\binom55\binom{17}{1}=17
+# Dela antalet gynnsamma urval med antalet möjliga
+$ P=\frac{6800+680+17}{74 613}=\frac{7497}{74 613}=\frac{21}{209}\approx0,100
+= \(\frac{21}{209}\), cirka 10,0 %.
+## 1.159
+? Hur många svarta och hur många vita kulor ska väljas?
+# Räkna alla möjliga urval
+$ \binom{10}{3}=120
+# Räkna de gynnsamma urvalen
+Välj 1 av 4 svarta och 2 av 6 vita.
+$ \binom41\binom62=4\cdot15=60
+# Dela antalet gynnsamma urval med antalet möjliga
+$ P=\frac{60}{120}=\frac12
+= \(\frac12\), alltså 50 %.
+## 1.160
+? Vad är motsatsen till ”minst ett ess”? Hur många kort i leken är inte ess?
+# Använd komplementhändelsen
+$ P(\text{minst ett ess})=1-P(\text{inget ess})
+# Räkna urvalen utan ess
+Det finns 48 kort som inte är ess.
+$ \binom{48}{4}=194 580
+$ \binom{52}{4}=270 725
+# Beräkna sannolikheten
+$ P=1-\frac{194 580}{270 725}\approx0,281
+= Cirka 28,1 %.
+## 1.197
+? Hur många av talen är jämna? På hur många sätt kan två av dem väljas?
+# Räkna alla möjliga urval
+$ \binom{10}{2}=45
+# Räkna de gynnsamma urvalen
+Fem av talen är jämna: 2, 4, 6, 8 och 10.
+$ \binom52=10
+# Dela antalet gynnsamma urval med antalet möjliga
+$ P=\frac{10}{45}=\frac29\approx0,222
+= \(\frac29\), cirka 22,2 %.
+## 1.198
+? På hur många sätt kan två elever väljas? Hur många av valen består av två flickor?
+# Räkna alla möjliga urval
+Klassen har 20 elever.
+$ \binom{20}{2}=190
+# Räkna de gynnsamma urvalen
+$ \binom82=28
+# Dela antalet gynnsamma urval med antalet möjliga
+$ P=\frac{28}{190}=\frac{14}{95}\approx0,147
+= \(\frac{14}{95}\), cirka 14,7 %.
+## 1.199
+? På hur många sätt kan tre kulor väljas? Hur många av valen består av tre röda?
+# Räkna alla möjliga urval
+$ \binom{10}{3}=120
+# Räkna de gynnsamma urvalen
+$ \binom63=20
+# Dela antalet gynnsamma urval med antalet möjliga
+$ P=\frac{20}{120}=\frac16\approx0,167
+= \(\frac16\), cirka 16,7 %.
+## 1.200
+? Har någon person större chans än de andra? Hur många av de 10 får plats?
+# Alla har lika stor chans
+Tre av de tio personerna får plats i gruppen.
+$ P=\frac{3}{10}=0,30
+= \(\frac{3}{10}\), alltså 30 %.
+## 1.201
+? Hur många blå komponenter ska väljas om exakt två är röda?
+# Räkna alla möjliga urval
+$ \binom{12}{4}=495
+# Räkna de gynnsamma urvalen
+Välj 2 av 5 röda och 2 av 7 blå.
+$ \binom52\binom72=10\cdot21=210
+# Dela antalet gynnsamma urval med antalet möjliga
+$ P=\frac{210}{495}=\frac{14}{33}\approx0,424
+= \(\frac{14}{33}\), cirka 42,4 %.
+## 1.202
+? Vad är motsatsen till ”minst en defekt”? Hur många produkter är hela?
+# Använd komplementhändelsen
+$ P(\text{minst en defekt})=1-P(\text{ingen defekt})
+# Räkna urvalen utan defekta produkter
+Det finns 18 hela produkter.
+$ \binom{18}{3}=816
+$ \binom{20}{3}=1140
+# Beräkna sannolikheten
+$ P=1-\frac{816}{1140}=\frac{324}{1140}=\frac{27}{95}\approx0,284
+= \(\frac{27}{95}\), cirka 28,4 %.
+## 1.203
+? Hur många män ska väljas om exakt en kvinna är med?
+# Räkna alla möjliga urval
+$ \binom{12}{4}=495
+# Räkna de gynnsamma urvalen
+Välj 1 av 7 kvinnor och 3 av 5 män.
+$ \binom71\binom53=7\cdot10=70
+# Dela antalet gynnsamma urval med antalet möjliga
+$ P=\frac{70}{495}=\frac{14}{99}\approx0,141
+= \(\frac{14}{99}\), cirka 14,1 %.
+## 1.204
+? Vilka antal signerade böcker räknas som ”minst två”? Hur många urval finns det i varje fall?
+# Räkna alla möjliga urval
+$ \binom{12}{4}=495
+# Dela upp i fall efter antalet signerade böcker
+$ \text{2 st:}\quad\binom42\binom82=6\cdot28=168
+$ \text{3 st:}\quad\binom43\binom81=4\cdot8=32
+$ \text{4 st:}\quad\binom44=1
+# Dela antalet gynnsamma urval med antalet möjliga
+$ P=\frac{168+32+1}{495}=\frac{201}{495}=\frac{67}{165}\approx0,406
+= \(\frac{67}{165}\), cirka 40,6 %.
+## 1.226
+? Vilket kort är både hjärter och kung? Vad ändras när det kortet är med?
+# Dela upp i fall efter om hjärter kung är med
+36 kort är varken hjärter eller kung.
+# Fall 1: hjärter kung är med
+Välj 1 hjärter till av de 12 andra och 3 av de 36 övriga korten.
+$ \binom{12}{1}\binom{36}{3}=12\cdot7140=85 680
+# Fall 2: hjärter kung är inte med
+Välj 1 av de 3 andra kungarna, 2 av de 12 andra hjärterna och 2 av de 36 övriga korten.
+$ \binom31\binom{12}{2}\binom{36}{2}=3\cdot66\cdot630=124 740
+# Additionsprincipen: addera antalen när bara ett av fallen väljs
+$ 85 680+124 740=210 420
+= 210 420 händer.
+## 1.227
+? Vilka händer ska inte räknas med? Vilka av dem har tagits bort två gånger?
+# Räkna alla möjliga urval
+$ \binom{52}{5}=2 598 960
+# Räkna händerna som saknar ess eller kung
+$ \text{Utan ess:}\quad\binom{48}{5}=1 712 304
+$ \text{Utan kung:}\quad\binom{48}{5}=1 712 304
+$ \text{Utan båda:}\quad\binom{44}{5}=1 086 008
+# Dra bort händerna och lägg tillbaka dem som dragits bort två gånger
+$ 2 598 960-2\cdot1 712 304+1 086 008=260 360
+# Dela antalet gynnsamma urval med antalet möjliga
+$ P=\frac{260 360}{2 598 960}\approx0,100
+= Cirka 10,0 %.
+## 1.473
+? Vilka två fall ger samma färg? Hur många par finns det totalt, uttryckt i \(n\)?
+# Räkna de gynnsamma urvalen
+Samma färg betyder två röda eller två blå.
+$ \binom n2+\binom62=\frac{n(n-1)}{2}+15
+# Räkna alla möjliga urval
+$ \binom{n+6}{2}=\frac{(n+6)(n+5)}{2}
+# Ställ upp ekvationen
+Hälften av alla par ska vara gynnsamma.
+$ \frac{n(n-1)}{2}+15=\frac12\cdot\frac{(n+6)(n+5)}{2}
+# Förenkla
+$ 2n(n-1)+60=(n+6)(n+5)
+$ 2n^2-2n+60=n^2+11n+30
+$ n^2-13n+30=0
+# Nollproduktmetoden
+$ (n-3)(n-10)=0
+$ n_1=3\qquad n_2=10
+# Kontrollera villkoret
+Eftersom \(n\gt6\) förkastas \(n=3\).
+= \(n=10\).
+## 1.558
+? Hur stor är sannolikheten att ett kast inte ger en etta? Påverkar kasten varandra?
+# Ett kast
+$ P(\text{inte etta})=\frac56
+# Oberoende händelser: multiplicera sannolikheterna
+$ P=\left(\frac56\right)^4=\frac{625}{1296}\approx0,482
+= \(\frac{625}{1296}\), cirka 48,2 %.
+## 1.619
+? Vilka antal rätt räknas som ”minst 5”? Hur många nummer ska vara fel i varje fall?
+# Räkna alla möjliga urval
+$ \binom{35}{7}=6 724 520
+# Dela upp i fall efter antalet rätt
+$ \text{5 rätt:}\quad\binom75\binom{28}{2}=21\cdot378=7938
+$ \text{6 rätt:}\quad\binom76\binom{28}{1}=7\cdot28=196
+$ \text{7 rätt:}\quad\binom77=1
+# Dela antalet gynnsamma urval med antalet möjliga
+$ P=\frac{7938+196+1}{6 724 520}=\frac{8135}{6 724 520}\approx1,21\cdot10^{-3}
+= Cirka \(1,21\cdot10^{-3}\).
+## 1.633
+? På hur många sätt kan fyra lappar väljas? Hur många av valen består av fyra röda?
+# Räkna alla möjliga urval
+Det finns 25 lappar.
+$ \binom{25}{4}=12 650
+# Räkna de gynnsamma urvalen
+$ \binom{10}{4}=210
+# Dela antalet gynnsamma urval med antalet möjliga
+$ P=\frac{210}{12 650}=\frac{21}{1265}\approx0,0166
+= \(\frac{21}{1265}\), cirka 1,66 %.
+## 1.634
+? Påverkar kasten varandra? Hur räknar man då sannolikheten att alla lyckas?
+# Oberoende händelser: multiplicera sannolikheterna
+$ P=0,8^5=0,32768\approx0,328
+= Cirka 32,8 %.
+## 1.635
+? Hur stor är sannolikheten för en bestämd ordning med tre träffar och två missar? Hur många sådana ordningar finns det?
+# Sannolikheten för en bestämd ordning
+$ 0,8^3\cdot0,2^2=0,512\cdot0,04=0,02048
+# Räkna ordningarna
+Välj vilka tre av de fem kasten som går i.
+$ \binom53=10
+# Beräkna sannolikheten
+$ P=10\cdot0,02048=0,2048
+= 0,2048, cirka 20,5 %.
+## 1.636
+? Hur många vinstlotter och hur många nitlotter ska väljas?
+# Räkna alla möjliga urval
+$ \binom{60}{4}=487 635
+# Räkna de gynnsamma urvalen
+Välj 1 av 6 vinstlotter och 3 av 54 nitlotter.
+$ \binom61\binom{54}{3}=6\cdot24 804=148 824
+# Dela antalet gynnsamma urval med antalet möjliga
+$ P=\frac{148 824}{487 635}\approx0,305
+= Cirka 30,5 %.
+## 1.640
+? Hur stor är sannolikheten för en bestämd ordning av färgerna? Hur många ordningar har tre av varje färg?
+# Sannolikheten för en bestämd ordning
+Varje färg har sannolikheten \(\frac14\) i varje drag.
+$ \left(\frac14\right)^{12}=\frac{1}{16 777 216}
+# Räkna ordningarna med tre av varje färg
+$ \frac{12!}{3!\cdot3!\cdot3!\cdot3!}=369 600
+# Beräkna sannolikheten
+$ P=\frac{369 600}{16 777 216}\approx0,0220
+= Cirka 2,20 %.
+## 1.673
+? Hur många av de 32 talen uppfyller villkoret?
+a)
+# Räkna de gynnsamma sektorerna
+Potenserna är 1, 2, 4, 8, 16 och 32, alltså 6 tal.
+$ P=\frac{6}{32}=\frac{3}{16}\approx0,188
+= \(\frac{3}{16}\), cirka 18,8 %.
+b)
+# Räkna de gynnsamma sektorerna
+Primtalen är 2, 3, 5, 7, 11, 13, 17, 19, 23, 29 och 31, alltså 11 tal.
+$ P=\frac{11}{32}\approx0,344
+= \(\frac{11}{32}\), cirka 34,4 %.
+c)
+# Räkna de gynnsamma sektorerna
+Talen är 6, 12, 18, 24 och 30, alltså 5 tal.
+$ \frac{5}{32}
+# Ta med färgen
+En tredjedel av varje sektor är röd.
+$ P=\frac{5}{32}\cdot\frac13=\frac{5}{96}\approx0,0521
+= \(\frac{5}{96}\), cirka 5,21 %.
+## 1.674
+? I vilket fall kan man vinna två gånger? Hur påverkar det sannolikheten?
+a)
+# Dela dina lotter med alla lotter
+$ P=\frac{2}{100}=\frac{1}{50}=0,02
+= \(\frac{1}{50}\), alltså 2 %.
+b)
+# Använd komplementhändelsen
+$ P(\text{minst en vinst})=1-P(\text{ingen vinst})
+# Oberoende händelser: multiplicera sannolikheterna
+$ P(\text{ingen vinst})=0,99\cdot0,99=0,9801
+# Beräkna sannolikheten
+$ P=1-0,9801=0,0199
+= 0,0199, alltså 1,99 %.
+## 1.675
+? Påverkar männen varandra? Vad är motsatsen till att minst en röker?
+a)
+# Oberoende händelser: multiplicera sannolikheterna
+$ P=0,68^3\approx0,314
+= Cirka 31,4 %.
+b)
+# En man som inte röker
+$ 1-0,68=0,32
+# Oberoende händelser: multiplicera sannolikheterna
+$ P=0,32^5\approx0,00336
+= Cirka 0,336 %.
+c)
+# Använd komplementhändelsen
+$ P(\text{minst en röker})=1-P(\text{ingen röker})
+# Beräkna sannolikheten
+En man röker inte med sannolikheten \(1-0,68=0,32\).
+$ P=1-0,32^5\approx0,997
+= Cirka 99,7 %.
+## 1.676
+? Hur många elever har A, och hur många har inte A? På hur många sätt kan tre elever väljas?
+# Räkna alla möjliga urval
+$ \binom{29}{3}=3654
+a)
+# Dela antalet gynnsamma urval med antalet möjliga
+Alla tre väljs bland de 5 som har A.
+$ P=\frac{\binom53}{3654}=\frac{10}{3654}=\frac{5}{1827}\approx0,00274
+= \(\frac{5}{1827}\), cirka 0,274 %.
+b)
+# Dela antalet gynnsamma urval med antalet möjliga
+Alla tre väljs bland de 24 som inte har A.
+$ P=\frac{\binom{24}{3}}{3654}=\frac{2024}{3654}=\frac{1012}{1827}\approx0,554
+= \(\frac{1012}{1827}\), cirka 55,4 %.
+c)
+# Använd komplementhändelsen
+$ P(\text{minst en har A})=1-P(\text{ingen har A})
+# Beräkna sannolikheten
+$ P=1-\frac{\binom{24}{3}}{3654}=1-\frac{2024}{3654}=\frac{1630}{3654}=\frac{815}{1827}\approx0,446
+= \(\frac{815}{1827}\), cirka 44,6 %.
+## 1.677
+? Hur stor är andelen gös? Vad är motsatsen till ”minst en gös”?
+# Bestäm andelen gös
+$ 100-5-37-42-13=3
+Andelen är 3 %, så en fisk är inte en gös med sannolikheten 0,97.
+# Använd komplementhändelsen
+$ P(\text{minst en gös})=1-P(\text{ingen gös})
+# Oberoende händelser: multiplicera sannolikheterna
+$ P=1-0,97^3\approx0,0873
+= Cirka 8,73 %.
+## 1.678
+? Hur många grupper finns det totalt? Hur många av dem består bara av kvinnor?
+# Räkna alla möjliga urval
+$ \binom73=35
+# Räkna de gynnsamma urvalen
+Alla tre väljs bland de 6 kvinnorna.
+$ \binom63=20
+# Dela antalet gynnsamma urval med antalet möjliga
+$ P=\frac{20}{35}=\frac47\approx0,571
+= \(\frac47\), cirka 57,1 %.
+## 1.679
+? Hur många lika sannolika utfall finns det när myntet kastas flera gånger?
+?b Vad är motsatsen till ”minst en krona”? Hur många utfall har den?
+a)
+# Räkna alla utfall
+$ 2^3=8
+# Räkna de gynnsamma utfallen
+Kronan kan komma i första, andra eller tredje kastet, alltså 3 utfall.
+$ P=\frac38=0,375
+= \(\frac38\), alltså 37,5 %.
+b)
+# Räkna alla utfall
+$ 2^4=16
+# Använd komplementhändelsen
+Bara ett utfall saknar krona: klave i alla fyra kasten.
+$ P=1-\frac{1}{16}=\frac{15}{16}\approx0,938
+= \(\frac{15}{16}\), cirka 93,8 %.
+c)
+# Räkna alla utfall
+$ 2^4=16
+# Räkna de gynnsamma utfallen
+Välj vilka två av de fyra kasten som ger krona.
+$ \binom42=6
+# Beräkna sannolikheten
+$ P=\frac{6}{16}=\frac38=0,375
+= \(\frac38\), alltså 37,5 %.
+## 1.680
+? Vad finns i påsen vid den andra dragningen? Rita gärna ett träddiagram.
+a)
+# Oberoende händelser: multiplicera sannolikheterna
+Påsen ser likadan ut vid båda dragningarna.
+$ P=\frac59\cdot\frac59=\frac{25}{81}\approx0,309
+= \(\frac{25}{81}\), cirka 30,9 %.
+b)
+# Beroende händelser: sannolikheten ändras efter varje dragning
+Efter en röd kula är 4 av de 8 kulorna röda.
+$ P=\frac59\cdot\frac48=\frac{20}{72}=\frac{5}{18}\approx0,278
+= \(\frac{5}{18}\), cirka 27,8 %.
+c)
+# Beroende händelser: sannolikheten ändras efter varje dragning
+Efter en röd kula är 4 av de 8 kulorna vita.
+$ P=\frac59\cdot\frac48=\frac{20}{72}=\frac{5}{18}\approx0,278
+= \(\frac{5}{18}\), cirka 27,8 %.
+## 1.681
+? Hur många bollar finns i påsen vid varje dragning? Vad är motsatsen till ”minst en vit”?
+?b Vad är motsatsen till att minst en boll är vit?
+a)
+# Oberoende händelser: multiplicera sannolikheterna
+$ P=\left(\frac{5}{13}\right)^3=\frac{125}{2197}\approx0,0569
+= \(\frac{125}{2197}\), cirka 5,69 %.
+b)
+# Använd komplementhändelsen
+$ P(\text{minst en vit})=1-P(\text{alla är blå})
+# Oberoende händelser: multiplicera sannolikheterna
+$ P(\text{alla är blå})=\left(\frac{8}{13}\right)^3=\frac{512}{2197}
+# Beräkna sannolikheten
+$ P=1-\frac{512}{2197}=\frac{1685}{2197}\approx0,767
+= \(\frac{1685}{2197}\), cirka 76,7 %.
+## 1.682
+? Vilka kombinationer av fyra mynt ger rätt summa? Hur många sätt finns det att välja mynten i varje kombination?
+# Räkna alla möjliga urval
+Fyra av 13 mynt väljs.
+$ \binom{13}{4}=715
+a)
+# Hitta kombinationerna
+Fyra mynt kan bara bli 4 kr om alla är 1-kronor.
+$ \binom54=5
+# Dela antalet gynnsamma urval med antalet möjliga
+$ P=\frac{5}{715}=\frac{1}{143}\approx0,00699
+= \(\frac{1}{143}\), cirka 0,699 %.
+b)
+# Hitta kombinationerna
+$ 1+1+1+5:\quad\binom53\binom41=10\cdot4=40
+$ 2+2+2+2:\quad\binom44=1
+# Dela antalet gynnsamma urval med antalet möjliga
+$ P=\frac{40+1}{715}=\frac{41}{715}\approx0,0573
+= \(\frac{41}{715}\), cirka 5,73 %.
+## 1.683
+? Vad är motsatsen till ”minst en kola”?
+# Använd komplementhändelsen
+$ P(\text{minst en kola})=1-P(\text{ingen kola})
+# Räkna urvalen utan kola
+Alla fyra bitarna är då sega råttor.
+$ \binom{20}{4}=4845
+$ \binom{35}{4}=52 360
+# Beräkna sannolikheten
+$ P=1-\frac{4845}{52 360}=\frac{47 515}{52 360}=\frac{559}{616}\approx0,907
+= \(\frac{559}{616}\), cirka 90,7 %.
+## 1.684
+? Vilka grenar i ett träddiagram leder till rätt färg?
+a)
+# Dela upp efter vilken skål som väljs
+Varje skål väljs med sannolikheten \(\frac13\).
+$ \text{Skål 1:}\quad\frac13\cdot\frac24=\frac16
+$ \text{Skål 2:}\quad\frac13\cdot\frac34=\frac14
+$ \text{Skål 3:}\quad\frac13\cdot0=0
+# Addera grenarna
+$ P=\frac16+\frac14=\frac{5}{12}\approx0,417
+= \(\frac{5}{12}\), cirka 41,7 %.
+b)
+# Första flytten: från skål 1 till skål 2
+Kulan är röd eller vit med sannolikheten \(\frac12\) vardera. Skål 2 har sedan 5 kulor, varav 4 eller 3 är röda.
+# Andra flytten: från skål 2 till skål 3
+$ P(\text{röd})=\frac12\cdot\frac45+\frac12\cdot\frac35=\frac{7}{10}
+$ P(\text{vit})=1-\frac{7}{10}=\frac{3}{10}
+# Dragningen ur skål 3
+Skål 3 har 3 vita kulor och den flyttade kulan. Är den röd är 3 av 4 kulor vita, annars är alla vita.
+$ P=\frac{7}{10}\cdot\frac34+\frac{3}{10}\cdot1=\frac{21}{40}+\frac{12}{40}=\frac{33}{40}=0,825
+= \(\frac{33}{40}\), alltså 82,5 %.
+## 1.685
+? Hur många datorer är hela? Hur många av varje sort ska väljas?
+# Räkna alla möjliga urval
+$ \binom{20}{5}=15 504
+a)
+# Dela antalet gynnsamma urval med antalet möjliga
+Alla fem väljs bland de 17 hela datorerna.
+$ P=\frac{\binom{17}{5}}{15 504}=\frac{6188}{15 504}=\frac{91}{228}\approx0,399
+= \(\frac{91}{228}\), cirka 39,9 %.
+b)
+# Räkna de gynnsamma urvalen
+Välj 2 av 3 felinstallerade och 3 av 17 hela.
+$ \binom32\binom{17}{3}=3\cdot680=2040
+# Dela antalet gynnsamma urval med antalet möjliga
+$ P=\frac{2040}{15 504}=\frac{5}{38}\approx0,132
+= \(\frac{5}{38}\), cirka 13,2 %.
+c)
+# Dela upp i fall efter antalet felinstallerade datorer
+$ \text{2 st:}\quad\binom32\binom{17}{3}=3\cdot680=2040
+$ \text{3 st:}\quad\binom33\binom{17}{2}=136
+# Dela antalet gynnsamma urval med antalet möjliga
+$ P=\frac{2040+136}{15 504}=\frac{2176}{15 504}=\frac{8}{57}\approx0,140
+= \(\frac{8}{57}\), cirka 14,0 %.
+## 1.686
+? På hur många sätt kan två kaninungar väljas? Hur många av valen består av två honor?
+# Räkna alla möjliga urval
+$ \binom{10}{2}=45
+# Räkna de gynnsamma urvalen
+$ \binom72=21
+# Dela antalet gynnsamma urval med antalet möjliga
+$ P=\frac{21}{45}=\frac{7}{15}\approx0,467
+= \(\frac{7}{15}\), cirka 46,7 %.
+## 1.687
+? Hur många ska väljas från varje land? På hur många sätt kan det göras?
+# Räkna alla möjliga urval
+Sex av 14 delegater väljs.
+$ \binom{14}{6}=3003
+a)
+# Räkna de gynnsamma urvalen
+Välj 2 av 7 svenskar, 3 av 5 norrmän och 1 av 2 danskar.
+$ \binom72\binom53\binom21=21\cdot10\cdot2=420
+# Dela antalet gynnsamma urval med antalet möjliga
+$ P=\frac{420}{3003}=\frac{20}{143}\approx0,140
+= \(\frac{20}{143}\), cirka 14,0 %.
+b)
+# Räkna de gynnsamma urvalen
+Välj 3 av 7 svenskar och 3 av 5 norrmän.
+$ \binom73\binom53=35\cdot10=350
+# Dela antalet gynnsamma urval med antalet möjliga
+$ P=\frac{350}{3003}=\frac{50}{429}\approx0,117
+= \(\frac{50}{429}\), cirka 11,7 %.
+## 1.688
+? Hur många ska väljas ur varje betygsgrupp? På hur många sätt kan det göras?
+# Räkna alla möjliga urval
+$ \binom{16}{8}=12 870
+# Räkna de gynnsamma urvalen
+Välj eleverna ur varje betygsgrupp för sig.
+$ \binom43\binom62\binom42\binom21=4\cdot15\cdot6\cdot2=720
+# Dela antalet gynnsamma urval med antalet möjliga
+$ P=\frac{720}{12 870}=\frac{8}{143}\approx0,0559
+= \(\frac{8}{143}\), cirka 5,59 %.
+## 1.689
+? Hur många kemiböcker ska väljas om exakt en bok är en matematikbok?
+# Räkna alla möjliga urval
+$ \binom93=84
+# Räkna de gynnsamma urvalen
+Välj 1 av 4 matematikböcker och 2 av 5 kemiböcker.
+$ \binom41\binom52=4\cdot10=40
+# Dela antalet gynnsamma urval med antalet möjliga
+$ P=\frac{40}{84}=\frac{10}{21}\approx0,476
+= \(\frac{10}{21}\), cirka 47,6 %.
+## 1.690
+? Vem av de två är med? Hur många platser är sedan kvar till de andra spelarna?
+# Räkna alla möjliga urval
+$ \binom84=70
+# Räkna de gynnsamma urvalen
+Välj vem av Eva och Lars som är med. Välj sedan 3 av de 6 andra.
+$ \binom21\binom63=2\cdot20=40
+# Dela antalet gynnsamma urval med antalet möjliga
+$ P=\frac{40}{70}=\frac47\approx0,571
+= \(\frac47\), cirka 57,1 %.
+## 1.691
+? Vad är motsatsen till att minst en mobil är av det första märket?
+# Använd komplementhändelsen
+Motsatsen är att alla fyra är av det andra märket.
+# Räkna urvalen med bara det andra märket
+$ \binom84=70
+$ \binom{14}{4}=1001
+# Beräkna sannolikheten
+$ P=1-\frac{70}{1001}=\frac{931}{1001}=\frac{133}{143}\approx0,930
+= \(\frac{133}{143}\), cirka 93,0 %.
+## 1.692
+? Hur många ordningar av de sju lapparna stavar RÖNTGEN? Tänk på de två N.
+# Räkna alla ordningar
+Räkna de två N-lapparna som olika.
+$ 7!=5040
+# Räkna de gynnsamma ordningarna
+De två N-lapparna kan byta plats, så 2 ordningar ger rätt ord.
+# Dela antalet gynnsamma ordningar med antalet möjliga
+$ P=\frac{2}{5040}=\frac{1}{2520}\approx0,000397
+= \(\frac{1}{2520}\), cirka 0,0397 %.
+## 1.693
+? Vilka klossar finns kvar efter varje dragning?
+a)
+# Bara den första klossen spelar roll
+Två av de fem klossarna är A.
+$ P=\frac25=0,4
+= \(\frac25\), alltså 40 %.
+b)
+# Beroende händelser: sannolikheten ändras efter varje dragning
+Efter ett A är 1 av de 4 klossarna A.
+$ P=\frac25\cdot\frac14=\frac{2}{20}=\frac{1}{10}
+= \(\frac{1}{10}\), alltså 10 %.
+c)
+# Beroende händelser: sannolikheten ändras efter varje dragning
+Efter varje M finns ett M färre och en kloss färre.
+$ P=\frac35\cdot\frac24\cdot\frac13=\frac{6}{60}=\frac{1}{10}
+= \(\frac{1}{10}\), alltså 10 %.
+## 1.694
+? Hur många kort uppfyller villkoret? Räknas något kort två gånger?
+a)
+# Dela antalet gynnsamma kort med alla kort
+Det finns 4 kungar.
+$ P=\frac{4}{52}=\frac{1}{13}\approx0,0769
+= \(\frac{1}{13}\), cirka 7,69 %.
+b)
+# Räkna de gynnsamma korten
+Det finns 8 fyror och femmor och 13 spader. Spader fyra och spader femma räknas två gånger, så dra bort 2.
+$ 8+13-2=19
+# Dela antalet gynnsamma kort med alla kort
+$ P=\frac{19}{52}\approx0,365
+= \(\frac{19}{52}\), cirka 36,5 %.
+c)
+# Räkna de gynnsamma korten
+Det finns 8 sjuor och åttor och 26 spader och hjärter. Fyra av sjuorna och åttorna är spader eller hjärter och räknas två gånger.
+$ 8+26-4=30
+# Dela antalet gynnsamma kort med alla kort
+$ P=\frac{30}{52}=\frac{15}{26}\approx0,577
+= \(\frac{15}{26}\), cirka 57,7 %.
+## 1.695
+? Hur många kort finns kvar efter det första draget? Vad är motsatsen till ”minst en spader”?
+?b Vad är motsatsen till ”minst en spader”? Hur många kort i leken är inte spader?
+a)
+# Beroende händelser: sannolikheten ändras efter varje dragning
+Efter en kung är 3 av de 51 korten kungar.
+$ P=\frac{4}{52}\cdot\frac{3}{51}=\frac{12}{2652}=\frac{1}{221}\approx0,00452
+= \(\frac{1}{221}\), cirka 0,452 %.
+b)
+# Använd komplementhändelsen
+$ P(\text{minst en spader})=1-P(\text{ingen spader})
+# Räkna urvalen utan spader
+Det finns 39 kort som inte är spader.
+$ \binom{39}{2}=741
+$ \binom{52}{2}=1326
+# Beräkna sannolikheten
+$ P=1-\frac{741}{1326}=\frac{585}{1326}=\frac{15}{34}\approx0,441
+= \(\frac{15}{34}\), cirka 44,1 %.
+## 1.696
+? Hur många ess och hur många andra kort ska finnas i handen? Vad är motsatsen till ”minst en gång”?
+a)
+# Dela antalet gynnsamma urval med antalet möjliga
+Välj 2 av 4 ess och 11 av de 48 andra korten.
+$ P=\frac{\binom42\binom{48}{11}}{\binom{52}{13}}\approx0,213
+= Cirka 21,3 %.
+b)
+# Dela antalet gynnsamma urval med antalet möjliga
+Alla 4 ess är med. De övriga 9 korten väljs bland 48.
+$ P=\frac{\binom44\binom{48}{9}}{\binom{52}{13}}\approx0,00264
+= Cirka 0,264 %.
+c)
+# Fyra ess i en giv
+$ p=\frac{\binom{48}{9}}{\binom{52}{13}}=\frac{11}{4165}\approx0,00264
+# Använd komplementhändelsen
+$ P(\text{minst en gång})=1-P(\text{aldrig})=1-(1-p)^n
+# Ställ upp olikheten
+$ 1-(1-p)^n\gt0,5
+$ (1-p)^n\lt0,5
+# Lös olikheten med logaritmer
+\(\lg(1-p)\) är negativt, så olikheten vänder vid divisionen.
+$ n\gt\frac{\lg0,5}{\lg(1-p)}\approx262,1
+= 263 givar.
+## 1.697
+? Vilka valörer ger ett par? Hur många kort av varje finns kvar?
+# Räkna de gynnsamma korten
+En tvåa, femma, åtta eller dam ger ett par. Det finns 3 kvar av varje.
+$ 4\cdot3=12
+# Dela antalet gynnsamma kort med antalet möjliga
+$ P=\frac{12}{48}=\frac14
+= \(\frac14\), alltså 25 %.
+## 1.698
+? Vilka kort finns kvar i leken? Hur många sätt finns det att få rätt par av nya kort?
+# Räkna alla möjliga urval
+$ \binom{47}{2}=1081
+a)
+# Räkna de gynnsamma urvalen
+Den sista kungen ska vara med. Det andra kortet är något av de 46 övriga.
+$ 1\cdot46=46
+# Dela antalet gynnsamma urval med antalet möjliga
+$ P=\frac{46}{1081}=\frac{2}{47}\approx0,0426
+= \(\frac{2}{47}\), cirka 4,26 %.
+b)
+# Räkna paren valör för valör
+De nya korten ska bilda ett par, men inte av kungar. En tia och en tvåa är borta, så av de valörerna finns 3 kort kvar. Av de 10 andra valörerna finns 4 kort kvar.
+$ 2\cdot\binom32+10\cdot\binom42=6+60=66
+# Dela antalet gynnsamma urval med antalet möjliga
+$ P=\frac{66}{1081}\approx0,0611
+= \(\frac{66}{1081}\), cirka 6,11 %.
+## 1.699
+? Vilka två kort behövs? Vilka av de valen ger färgstege och ska tas bort?
+# Räkna alla möjliga urval
+$ \binom{47}{2}=1081
+a)
+# Räkna alla stegar
+Korten 4, 5 och 7 behöver 3 och 6 eller 6 och 8. Det finns 4 kort av varje valör.
+$ 4\cdot4+4\cdot4=32
+# Ta bort färgstegarna
+Två av valen har bara hjärter.
+$ 32-2=30
+# Dela antalet gynnsamma urval med antalet möjliga
+$ P=\frac{30}{1081}\approx0,0278
+= \(\frac{30}{1081}\), cirka 2,78 %.
+b)
+# Räkna alla sätt att få färg
+Det finns 10 hjärter kvar, och två av dem behövs.
+$ \binom{10}{2}=45
+# Ta bort färgstegarna
+Hjärter 3 och 6 samt hjärter 6 och 8 ger färgstege.
+$ 45-2=43
+# Dela antalet gynnsamma urval med antalet möjliga
+$ P=\frac{43}{1081}\approx0,0398
+= \(\frac{43}{1081}\), cirka 3,98 %.
+## 1.700
+? Vilka av de 36 utfallen uppfyller villkoret? Är det lättare att räkna dem som inte gör det?
+a)
+# Räkna de gynnsamma utfallen
+Summan 6 fås av (1, 5), (2, 4), (3, 3), (4, 2) och (5, 1), alltså 5 utfall.
+$ P=\frac{5}{36}\approx0,139
+= \(\frac{5}{36}\), cirka 13,9 %.
+b)
+# Använd komplementhändelsen
+Ingen fyra ger \(5\cdot5=25\) utfall.
+$ 36-25=11
+# Beräkna sannolikheten
+$ P=\frac{11}{36}\approx0,306
+= \(\frac{11}{36}\), cirka 30,6 %.
+c)
+# Dela upp i fall efter vilket kast som ger femman
+Femman kommer i ett av kasten. Det andra kastet kan visa 5 olika tal.
+$ 5+5=10
+# Beräkna sannolikheten
+$ P=\frac{10}{36}=\frac{5}{18}\approx0,278
+= \(\frac{5}{18}\), cirka 27,8 %.
+d)
+# Använd komplementhändelsen
+Summan är högst 4 för (1, 1), (1, 2), (2, 1), (1, 3), (2, 2) och (3, 1), alltså 6 utfall.
+# Beräkna sannolikheten
+$ P=1-\frac{6}{36}=\frac56\approx0,833
+= \(\frac56\), cirka 83,3 %.
+## 1.701
+? Hur många utfall finns det totalt? Vilka par ger summan 8?
+a)
+# Räkna alla utfall
+$ 8\cdot8=64
+# Räkna de gynnsamma utfallen
+Den första tärningen kan visa 1 till 7. Den andra är sedan bestämd.
+$ P=\frac{7}{64}\approx0,109
+= \(\frac{7}{64}\), cirka 10,9 %.
+b)
+# Räkna alla utfall
+$ 6\cdot4=24
+# Räkna de gynnsamma utfallen
+Paren är (4, 4), (5, 3) och (6, 2).
+$ P=\frac{3}{24}=\frac18=0,125
+= \(\frac18\), alltså 12,5 %.
+c)
+# Räkna alla utfall
+$ 20\cdot12=240
+# Räkna de gynnsamma utfallen
+Paren är (1, 7), (2, 6), (3, 5), (4, 4), (5, 3), (6, 2) och (7, 1).
+$ P=\frac{7}{240}\approx0,0292
+= \(\frac{7}{240}\), cirka 2,92 %.
+## 1.702
+? Hur många av Jespers tal är mindre, och hur många är större, än summan \(s\)?
+# Räkna alla utfall
+$ 36\cdot12=432
+# Addera summorna för två tärningar
+Medelvärdet av de 36 summorna är 7. Tillsammans blir de
+$ 36\cdot7=252
+a)
+# Räkna utfallen där Nils vinner
+När Nils har summan \(s\) är \(s-1\) av Jespers tal mindre. Addera \(s-1\) för alla 36 utfall.
+$ 252-36\cdot1=216
+# Beräkna sannolikheten
+$ P=\frac{216}{432}=\frac12
+= \(\frac12\), alltså 50 %.
+b)
+# Räkna utfallen där Jesper vinner
+När Nils har summan \(s\) är \(12-s\) av Jespers tal större. Addera \(12-s\) för alla 36 utfall.
+$ 36\cdot12-252=180
+# Beräkna sannolikheten
+$ P=\frac{180}{432}=\frac{5}{12}\approx0,417
+= \(\frac{5}{12}\), cirka 41,7 %.
+## 1.704
+? På vilka rutor kan en följd av fyra lediga rutor börja?
+# Räkna alla möjliga urval
+$ \binom{12}{4}=495
+# Räkna de gynnsamma urvalen
+Den första av de fyra rutorna kan vara ruta 1 till 9, alltså 9 urval.
+# Dela antalet gynnsamma urval med antalet möjliga
+$ P=\frac{9}{495}=\frac{1}{55}\approx0,0182
+= \(\frac{1}{55}\), cirka 1,82 %.
+## 1.705
+? I hur många ordningar ligger den svarta och den blå bredvid varandra?
+# Använd komplementhändelsen
+Räkna ordningarna där svart och blå ligger bredvid varandra.
+# Behandla dem som hör ihop som ett block
+Blocket och de tre andra kan ordnas på \(4!\) sätt. Kulorna i blocket kan ligga på 2 sätt.
+$ 2\cdot4!=48
+# Beräkna sannolikheten
+Det finns \(5!=120\) ordningar.
+$ P=1-\frac{48}{120}=\frac35
+= \(\frac35\), alltså 60 %.
+## 1.706
+? Hur många val finns för varje skiva när ingen siffra får komma igen?
+# Räkna alla koder
+$ 10^5=100 000
+a)
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Antalet val minskar med ett för varje skiva.
+$ 10\cdot9\cdot8\cdot7\cdot6=30 240
+# Beräkna sannolikheten
+$ P=\frac{30 240}{100 000}\approx0,302
+= Cirka 30,2 %.
+b)
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Den första siffran får inte vara 0. För den andra är 0 tillåten, men inte den första siffran. Det ger 9 val i båda.
+$ 9\cdot9\cdot8\cdot7\cdot6=27 216
+# Beräkna sannolikheten
+$ P=\frac{27 216}{100 000}\approx0,272
+= Cirka 27,2 %.
+## 1.707
+? Vilka skor passar till en sko som redan är tagen? Vad är motsatsen till ”minst ett par”?
+a)
+# Utgå från den första skon
+Bara 1 av de 11 skor som är kvar passar till den första.
+$ P=\frac{1}{11}\approx0,0909
+= \(\frac{1}{11}\), cirka 9,09 %.
+b)
+# Använd komplementhändelsen
+Räkna urvalen utan något par. Välj 4 av de 6 paren och sedan en sko ur varje.
+$ \binom64\cdot2^4=15\cdot16=240
+# Räkna alla möjliga urval
+$ \binom{12}{4}=495
+# Beräkna sannolikheten
+$ P=1-\frac{240}{495}=\frac{255}{495}=\frac{17}{33}\approx0,515
+= \(\frac{17}{33}\), cirka 51,5 %.
+## 1.708
+? Ska personerna fylla år samma dag som varandra eller en bestämd dag? Vad är motsatsen i varje fråga?
+a)
+# Använd komplementhändelsen
+Motsatsen är att alla tre fyller år olika dagar. Den första kan ha vilken dag som helst.
+$ P(\text{alla olika})=\frac{365}{366}\cdot\frac{364}{366}\approx0,99182
+# Beräkna sannolikheten
+$ P\approx1-0,99182=0,00818
+= Cirka 0,818 %.
+b)
+# Använd komplementhändelsen
+Motsatsen är att ingen av de tre fyller år den 1 maj.
+$ P(\text{ingen})=\left(\frac{365}{366}\right)^3\approx0,99183
+# Beräkna sannolikheten
+$ P\approx1-0,99183=0,00817
+= Cirka 0,817 %.
+c)
+# Använd komplementhändelsen
+Motsatsen är att alla \(n\) personerna fyller år olika dagar.
+$ P(\text{alla olika})=\frac{366}{366}\cdot\frac{365}{366}\cdot\frac{364}{366}\cdot\ldots\cdot\frac{366-n+1}{366}
+# Pröva olika \(n\)
+Sannolikheten ska vara högst 0,5.
+$ n=22:\quad P(\text{alla olika})\approx0,525
+$ n=23:\quad P(\text{alla olika})\approx0,494
+= 23 personer.
+d)
+# Använd komplementhändelsen
+$ P(\text{minst en})=1-\left(\frac{365}{366}\right)^n
+# Ställ upp olikheten
+$ 1-\left(\frac{365}{366}\right)^n\ge0,5
+$ \left(\frac{365}{366}\right)^n\le0,5
+# Lös olikheten med logaritmer
+\(\lg\frac{365}{366}\) är negativt, så olikheten vänder vid divisionen.
+$ n\ge\frac{\lg0,5}{\lg\frac{365}{366}}\approx253,3
+= 254 personer.
+## 1.709
+? Hur många vinstnummer och hur många andra nummer ska finnas på raden?
+# Räkna alla möjliga urval
+$ \binom{35}{7}=6 724 520
+a)
+# Dela antalet gynnsamma urval med antalet möjliga
+Bara en rad har alla sju vinstnumren.
+$ P=\frac{1}{6 724 520}\approx1,49\cdot10^{-7}
+= \(\frac{1}{6 724 520}\approx1,49\cdot10^{-7}\).
+b)
+# Räkna de gynnsamma urvalen
+Välj 5 av 7 vinstnummer och 2 av de 28 andra.
+$ \binom75\binom{28}{2}=21\cdot378=7938
+# Dela antalet gynnsamma urval med antalet möjliga
+$ P=\frac{7938}{6 724 520}\approx0,00118
+= Cirka 0,118 %.
+c)
+# Räkna de gynnsamma urvalen
+Välj 4 av 7 vinstnummer och 3 av de 28 andra.
+$ \binom74\binom{28}{3}=35\cdot3276=114 660
+# Dela antalet gynnsamma urval med antalet möjliga
+$ P=\frac{114 660}{6 724 520}\approx0,0171
+= Cirka 1,71 %.
+## 1.710
+? Hur många nummer dras, och hur många dras inte? Vilka antal rätt ger vinst?
+a)
+# Alla nummer har lika stor chans
+20 av de 70 numren dras.
+$ P=\frac{20}{70}=\frac27\approx0,286
+= \(\frac27\), cirka 28,6 %.
+b)
+# Räkna alla möjliga urval
+Spelarens tre nummer är ett av alla möjliga urval.
+$ \binom{70}{3}=54 740
+# Dela upp i fall efter antalet rätt
+$ \text{2 rätt:}\quad\binom{20}{2}\binom{50}{1}=190\cdot50=9500
+$ \text{3 rätt:}\quad\binom{20}{3}=1140
+# Dela antalet gynnsamma urval med antalet möjliga
+$ P=\frac{9500+1140}{54 740}=\frac{10 640}{54 740}=\frac{76}{391}\approx0,194
+= \(\frac{76}{391}\), cirka 19,4 %.
+## 1.711
+? Vilka siffror måste stämma och vilken måste vara fel? Hur stor är chansen för varje siffra?
+# Bestäm sannolikheten för varje siffra
+En siffra är rätt med sannolikheten \(\frac{1}{10}\) och fel med sannolikheten \(\frac{9}{10}\).
+# Oberoende händelser: multiplicera sannolikheterna
+Två siffror ska vara rätt och den tredje fel. De tre sista spelar ingen roll.
+$ P=\frac{1}{10}\cdot\frac{1}{10}\cdot\frac{9}{10}=\frac{9}{1000}=0,009
+= \(\frac{9}{1000}\), alltså 0,9 %.
+## 1.712
+? Hur stor är sannolikheten för en bestämd ordning? Hur många ordningar finns det?
+?b Vilket av kasten är inte en etta? På hur många sätt kan det väljas?
+a)
+# Oberoende händelser: multiplicera sannolikheterna
+$ P=\left(\frac16\right)^4=\frac{1}{1296}\approx7,72\cdot10^{-4}
+= \(\frac{1}{1296}\), cirka 0,0772 %.
+b)
+# Binomialfördelning
+$ P(X=k)=\binom nk p^k(1-p)^{n-k}
+Här är \(n=4\), \(p=\frac16\) och \(k=3\).
+$ P(X=3)=\binom43\left(\frac16\right)^3\cdot\frac56=\frac{4\cdot5}{1296}=\frac{5}{324}\approx0,0154
+= \(\frac{5}{324}\), cirka 1,54 %.
+c)
+# Binomialfördelning
+$ P(X=k)=\binom nk p^k(1-p)^{n-k}
+Här är \(n=4\), \(p=\frac16\) och \(k=2\).
+$ P(X=2)=\binom42\left(\frac16\right)^2\left(\frac56\right)^2=\frac{6\cdot25}{1296}=\frac{25}{216}\approx0,116
+= \(\frac{25}{216}\), cirka 11,6 %.
+## 1.713
+? Vilka värden har \(n\), \(p\) och \(k\)? Vad blir sannolikheten att misslyckas?
+?a Vilka värden har \(n\), \(p\) och \(k\)? Hur många försök misslyckas?
+?b Vilka värden har \(n\), \(p\) och \(k\)? Hur många försök misslyckas?
+a)
+# Binomialfördelning
+$ P(X=k)=\binom nk p^k(1-p)^{n-k}
+$ P(X=3)=\binom93\cdot0,4^3\cdot0,6^6\approx0,251
+= Cirka 0,251.
+b)
+# Binomialfördelning
+$ P(X=k)=\binom nk p^k(1-p)^{n-k}
+$ P(X=6)=\binom{16}{6}\cdot0,3^6\cdot0,7^{10}\approx0,165
+= Cirka 0,165.
+c)
+# Använd komplementhändelsen
+$ P(X\ge2)=1-P(X=0)-P(X=1)
+# Binomialfördelning
+$ P(X=k)=\binom nk p^k(1-p)^{n-k}
+$ P(X=0)=0,75^{20}\approx0,0032
+$ P(X=1)=20\cdot0,25\cdot0,75^{19}\approx0,0211
+# Beräkna sannolikheten
+$ P(X\ge2)\approx1-0,0032-0,0211\approx0,976
+= Cirka 0,976.
+## 1.714
+? Vilka värden har \(n\) och \(p\)? Vilka antal sexor räknas i varje fråga?
+?a Hur stor är sannolikheten för en bestämd ordning med två sexor? Hur många sådana ordningar finns det?
+a)
+# Binomialfördelning
+$ P(X=k)=\binom nk p^k(1-p)^{n-k}
+Här är \(n=10\), \(p=\frac16\) och \(k=2\).
+$ P(X=2)=\binom{10}{2}\left(\frac16\right)^2\left(\frac56\right)^8\approx0,291
+= Cirka 29,1 %.
+b)
+# Dela upp i fall efter antalet sexor
+$ P(X=0)=\left(\frac56\right)^{10}\approx0,1615
+$ P(X=1)=10\cdot\frac16\cdot\left(\frac56\right)^9\approx0,3230
+# Addera sannolikheterna
+$ P(X\le1)\approx0,1615+0,3230\approx0,485
+= Cirka 48,5 %.
+c)
+# Använd komplementhändelsen
+$ P(X\ge2)=1-P(X=0)-P(X=1)
+# Beräkna de två sannolikheterna
+$ P(X=0)=\left(\frac56\right)^{10}\approx0,1615
+$ P(X=1)=10\cdot\frac16\cdot\left(\frac56\right)^9\approx0,3230
+# Beräkna sannolikheten
+$ P(X\ge2)\approx1-0,1615-0,3230\approx0,515
+= Cirka 51,5 %.
+## 1.715
+? Hur stor är sannolikheten att en person överlever utan medicin? Vilka antal räknas som ”minst 7”?
+# Sannolikheten att en person överlever
+$ p=1-0,8=0,2
+# Binomialfördelning
+$ P(X=k)=\binom nk p^k(1-p)^{n-k}
+$ P(X=7)=\binom{10}{7}\cdot0,2^7\cdot0,8^3\approx7,86\cdot10^{-4}
+$ P(X=8)=\binom{10}{8}\cdot0,2^8\cdot0,8^2\approx7,37\cdot10^{-5}
+$ P(X=9)=10\cdot0,2^9\cdot0,8\approx4,10\cdot10^{-6}
+$ P(X=10)=0,2^{10}\approx1,02\cdot10^{-7}
+# Addera sannolikheterna
+$ P(X\ge7)\approx8,64\cdot10^{-4}
+Resultatet är mycket osannolikt om medicinen inte hjälper. Det talar för att den fungerar.
+= \(P(X\ge7)\approx8,64\cdot10^{-4}\), cirka 0,0864 %.
+## 1.716
+? Hur stor är sannolikheten att två bestämda tärningar visar sexa och de andra inte gör det? Hur kan de två tärningarna väljas?
+# Binomialfördelning
+$ P(X=k)=\binom nk p^k(1-p)^{n-k}
+Här är \(n=6\), \(p=\frac16\) och \(k=2\).
+$ P(X=2)=\binom62\left(\frac16\right)^2\left(\frac56\right)^4=\frac{15\cdot625}{46 656}=\frac{3125}{15 552}\approx0,201
+= \(\frac{3125}{15 552}\), cirka 20,1 %.
+## 1.718
+? Hur stor är sannolikheten att ingen av fästingarna bär på borrelia?
+# Använd komplementhändelsen
+$ P(\text{minst en})=1-P(\text{ingen})
+# Oberoende händelser: multiplicera sannolikheterna
+En fästing är smittfri med sannolikheten 0,9.
+$ P(\text{ingen})=0,9^4=0,6561
+# Beräkna sannolikheten
+$ P=1-0,6561=0,3439
+= 0,3439, cirka 34,4 %.
+## 1.719
+? Vilka värden har \(n\) och \(p\)? Vad är motsatsen till ”minst 4”?
+?a Hur stor är sannolikheten att fyra bestämda personer har blodgrupp 0 och de andra inte har det? Hur kan de fyra väljas?
+a)
+# Binomialfördelning
+$ P(X=k)=\binom nk p^k(1-p)^{n-k}
+Här är \(n=10\), \(p=0,38\) och \(k=4\).
+$ P(X=4)=\binom{10}{4}\cdot0,38^4\cdot0,62^6\approx0,249
+= Cirka 24,9 %.
+b)
+# Använd komplementhändelsen
+Motsatsen till minst 4 är 0, 1, 2 eller 3.
+# Binomialfördelning
+$ P(X=k)=\binom nk p^k(1-p)^{n-k}
+$ P(X=0)=0,62^{10}\approx0,0084
+$ P(X=1)=10\cdot0,38\cdot0,62^9\approx0,0514
+$ P(X=2)=\binom{10}{2}\cdot0,38^2\cdot0,62^8\approx0,1419
+$ P(X=3)=\binom{10}{3}\cdot0,38^3\cdot0,62^7\approx0,2319
+# Beräkna sannolikheten
+$ P(X\ge4)\approx1-(0,0084+0,0514+0,1419+0,2319)\approx0,566
+= Cirka 56,6 %.
+## 1.720
+? Hur stor är sannolikheten för en flicka? Hur många ordningar har fem pojkar och fem flickor?
+?b Hur stor är sannolikheten för en bestämd ordning med fem pojkar och fem flickor? Hur många sådana ordningar finns det?
+a)
+# Sannolikheten för en flicka
+$ 1-0,52=0,48
+# Oberoende händelser: multiplicera sannolikheterna
+$ P=0,48^{10}\approx0,000649
+= \(6,49\cdot10^{-4}\), cirka 0,0649 %.
+b)
+# Binomialfördelning
+$ P(X=k)=\binom nk p^k(1-p)^{n-k}
+Här är \(n=10\), \(p=0,52\) och \(k=5\).
+$ P(X=5)=\binom{10}{5}\cdot0,52^5\cdot0,48^5\approx0,244
+= Cirka 24,4 %.
+## 1.721
+? Hur stor är sannolikheten att tre bestämda äpplen är ruttna och de andra är friska? Hur kan de tre väljas?
+# Binomialfördelning
+$ P(X=k)=\binom nk p^k(1-p)^{n-k}
+Här är \(n=10\), \(p=0,05\) och \(k=3\).
+$ P(X=3)=\binom{10}{3}\cdot0,05^3\cdot0,95^7\approx0,0105
+= Cirka 1,05 %.
+## 1.722
+? Vad är motsatsen till ”minst en trasig”?
+# Använd komplementhändelsen
+$ P(\text{minst en trasig})=1-P(\text{alla är hela})
+# Oberoende händelser: multiplicera sannolikheterna
+En säkring är hel med sannolikheten 0,98.
+$ P(\text{alla är hela})=0,98^{10}\approx0,817
+# Beräkna sannolikheten
+$ P\approx1-0,817=0,183
+= Cirka 18,3 %.
+## 1.723
+? Vad måste hända i det sista hugget? Hur många träffar ska finnas bland de tidigare huggen?
+a)
+# Oberoende händelser: multiplicera sannolikheterna
+$ P=0,15^4\approx5,06\cdot10^{-4}
+= \(5,06\cdot10^{-4}\), cirka 0,0506 %.
+b)
+# De nio första huggen: exakt tre träffar
+$ \binom93\cdot0,15^3\cdot0,85^6\approx0,1069
+# Det tionde hugget: träff
+$ P\approx0,1069\cdot0,15\approx0,0160
+= Cirka 1,60 %.
+## 1.724
+? Hur stor är sannolikheten att en person blir sjösjuk trots medlet? Vilka antal räknas i varje fråga?
+?c Vad är motsatsen till att minst 2 blir sjösjuka?
+a)
+# Oberoende händelser: multiplicera sannolikheterna
+En person slipper bli sjösjuk med sannolikheten 0,75.
+$ P=0,75^6\approx0,178
+= Cirka 17,8 %.
+b)
+# Binomialfördelning
+$ P(X=k)=\binom nk p^k(1-p)^{n-k}
+Här är \(n=6\), \(p=1-0,75=0,25\) och \(k=3\).
+$ P(X=3)=\binom63\cdot0,25^3\cdot0,75^3\approx0,132
+= Cirka 13,2 %.
+c)
+# Använd komplementhändelsen
+$ P(X\ge2)=1-P(X=0)-P(X=1)
+# Binomialfördelning
+$ P(X=k)=\binom nk p^k(1-p)^{n-k}
+Här är \(n=6\) och \(p=1-0,75=0,25\).
+$ P(X=0)=0,75^6\approx0,1780
+$ P(X=1)=6\cdot0,25\cdot0,75^5\approx0,3560
+# Beräkna sannolikheten
+$ P(X\ge2)\approx1-0,1780-0,3560=0,466
+= Cirka 46,6 %.
+## 1.725
+? Vad är motsatsen till ”minst 2” och till ”minst en”?
+a)
+# Använd komplementhändelsen
+$ P(X\ge2)=1-P(X=0)-P(X=1)
+# Binomialfördelning
+$ P(X=k)=\binom nk p^k(1-p)^{n-k}
+Här är \(n=100\) och \(p=0,02\).
+$ P(X=0)=0,98^{100}\approx0,1326
+$ P(X=1)=100\cdot0,02\cdot0,98^{99}\approx0,2707
+# Beräkna sannolikheten
+$ P(X\ge2)\approx1-0,1326-0,2707\approx0,597
+= Cirka 59,7 %.
+b)
+# Använd komplementhändelsen
+$ P(\text{minst en})=1-0,98^n
+# Ställ upp olikheten
+$ 1-0,98^n\gt0,5
+$ 0,98^n\lt0,5
+# Lös olikheten med logaritmer
+\(\lg0,98\) är negativt, så olikheten vänder vid divisionen.
+$ n\gt\frac{\lg0,5}{\lg0,98}\approx34,3
+= 35 samtal.
+## 1.726
+? Hur många missar ska det bli? På hur många sätt kan de fördelas på serien?
+?c Hur stor är sannolikheten att två bestämda skott missar och de andra träffar? Hur kan de två skotten väljas?
+a)
+# Oberoende händelser: multiplicera sannolikheterna
+$ P=0,95^{25}\approx0,277
+= Cirka 27,7 %.
+b)
+# Binomialfördelning
+$ P(X=k)=\binom nk p^k(1-p)^{n-k}
+Räkna missarna: \(n=25\), \(p=0,05\) och \(k=1\).
+$ P(X=1)=25\cdot0,05\cdot0,95^{24}\approx0,365
+= Cirka 36,5 %.
+c)
+# Binomialfördelning
+$ P(X=k)=\binom nk p^k(1-p)^{n-k}
+Räkna missarna: \(n=25\), \(p=0,05\) och \(k=2\).
+$ P(X=2)=\binom{25}{2}\cdot0,05^2\cdot0,95^{23}\approx0,231
+= Cirka 23,1 %.
+## 1.727
+? Vilken träffsannolikhet gäller i varje skjutställning? I vilken ställning kan en bom komma?
+a)
+# Oberoende händelser: multiplicera sannolikheterna
+$ P=0,83^{10}\approx0,155
+= Cirka 15,5 %.
+b)
+# Oberoende händelser: multiplicera sannolikheterna
+$ P=0,95^{10}\cdot0,83^{10}\approx0,0929
+= Cirka 9,29 %.
+c)
+# Dela upp i fall efter var bommen kommer
+Bommen kommer antingen stående eller liggande.
+# Fall 1: bommen kommer stående
+Ett av tio skott stående missar. Alla tio skott liggande träffar.
+$ 10\cdot0,17\cdot0,83^9\cdot0,95^{10}\approx0,1903
+# Fall 2: bommen kommer liggande
+Ett av tio skott liggande missar. Alla tio skott stående träffar.
+$ 10\cdot0,05\cdot0,95^9\cdot0,83^{10}\approx0,0489
+# Addera fallen
+$ P\approx0,1903+0,0489\approx0,239
+= Cirka 23,9 %.
+## 1.728
+? Vilka värden har \(n\) och \(p\)? Hur många matcher blir fel i varje fråga?
+?b Hur många matcher blir fel? På hur många sätt kan de väljas?
+a)
+# Binomialfördelning
+$ P(X=k)=\binom nk p^k(1-p)^{n-k}
+Här är \(n=13\), \(p=\frac13\) och \(k=12\).
+$ P(X=12)=\binom{13}{12}\left(\frac13\right)^{12}\cdot\frac23=\frac{26}{1 594 323}\approx1,63\cdot10^{-5}
+= \(\frac{26}{1 594 323}\approx1,63\cdot10^{-5}\).
+b)
+# Binomialfördelning
+$ P(X=k)=\binom nk p^k(1-p)^{n-k}
+Här är \(n=13\), \(p=\frac13\) och \(k=10\).
+$ P(X=10)=\binom{13}{10}\left(\frac13\right)^{10}\left(\frac23\right)^3=\frac{286\cdot8}{1 594 323}=\frac{2288}{1 594 323}\approx0,00144
+= \(\frac{2288}{1 594 323}\approx0,00144\).
+c)
+# Börja vid det förväntade antalet
+$ n\cdot p=13\cdot\frac13\approx4,3
+# Jämför sannolikheterna runt 4,3
+<table><tbody><tr><th>Antal rätt</th><td>\(2\)</td><td>\(3\)</td><td>\(4\)</td><td>\(5\)</td><td>\(6\)</td></tr><tr><th>Sannolikhet</th><td>\(0{,}100\)</td><td>\(0{,}184\)</td><td>\(0{,}230\)</td><td>\(0{,}207\)</td><td>\(0{,}138\)</td></tr></tbody></table>
+Sannolikheten är störst för 4 rätt och minskar åt båda hållen.
+= 4 rätt.
+## 1.801
+? Hur många röda kulor finns kvar efter att den första röda kulan har tagits bort?
+# Beroende händelser: sannolikheten ändras efter varje dragning
+Alice räknar som om den första kulan hade lagts tillbaka. Efter en röd kula är bara 1 av de 3 kulorna röd.
+$ P=\frac24\cdot\frac13=\frac{2}{12}=\frac16\approx0,167
+= \(\frac16\), cirka 16,7 %.

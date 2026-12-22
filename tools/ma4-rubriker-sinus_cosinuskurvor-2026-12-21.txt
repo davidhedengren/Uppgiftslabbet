@@ -1,0 +1,174 @@
+## 1.343
+? Ekvationen går inte att lösa för hand. Rita vänsterledet och linjen \(y=0,7\). Var skär de varandra i intervallet?
+# Rita vänsterledet och högerledet med ett digitalt verktyg
+$ y=2\sin x+\cos(2,3x)\qquad y=0,7
+# Läs av skärningspunkterna i intervallet
+Det finns en skärningspunkt.
+[G 1.343]
+## 1.35
+? Vad blir uttrycket när sinus- eller cosinusdelen är 1, och när den är \(-1\)?
+a)
+# Sinus och cosinus varierar mellan \(-1\) och 1
+$ 7+3\cdot1=10
+$ 7+3\cdot(-1)=4
+b)
+# Sinus och cosinus varierar mellan \(-1\) och 1
+$ 2-5\cdot(-1)=7
+$ 2-5\cdot1=-3
+c)
+# Sinus och cosinus varierar mellan \(-1\) och 1
+$ -4+2\cdot1=-2
+$ -4+2\cdot(-1)=-6
+d)
+# Sinus och cosinus varierar mellan \(-1\) och 1
+$ 6\cdot1-1=5
+$ 6\cdot(-1)-1=-7
+## 1.588
+? Hur påverkar talet 2 framför \(x\) perioden?
+# Perioden för \(\sin kx\) och \(\cos kx\) är \(\frac{360^\circ}{k}\)
+$ \frac{360^\circ}{2}=180^\circ
+= Perioden är \(180^\circ\).
+## 1.589
+? Bestäm största och minsta värdet. Var ligger medellinjen i förhållande till dem?
+# Bestäm största och minsta värdet
+$ 5+2=7\qquad5-2=3
+# Medellinjen ligger mitt emellan största och minsta värdet
+$ y=\frac{7+3}{2}=5
+= Medellinjen är \(y=5\).
+## 1.590
+? Vilket tal står framför \(x\) i uttrycket \(\frac x2\)?
+# Perioden för \(\sin kx\) och \(\cos kx\) är \(\frac{360^\circ}{k}\)
+$ \cos\frac x2=\cos\left(\frac12\cdot x\right)
+$ \frac{360^\circ}{1/2}=720^\circ
+= Perioden är \(720^\circ\).
+## 1.608
+? Hur mycket behöver \(x\) öka för att \(5x\) ska öka med ett helt varv?
+# Sinus upprepar sig när argumentet har ökat med \(360^\circ\)
+Argumentet \(5x\) ökar fem gånger så snabbt som \(x\).
+$ \frac{360^\circ}{5}=72^\circ
+= Perioden är \(72^\circ\).
+## 1.609
+? Cosinusdelen varierar lika mycket uppåt som nedåt kring noll. Vad gör konstanten med hela grafen?
+# Bestäm största och minsta värdet
+$ 4-3=1\qquad-4-3=-7
+# Medellinjen ligger mitt emellan största och minsta värdet
+$ y=\frac{1+(-7)}{2}=-3
+= Medellinjen är \(y=-3\).
+## 1.610
+? Ta en egenskap i taget: talet framför sinus, talet framför \(x\) och konstanten.
+# Amplituden är talet framför sinus
+$ A=5
+# Perioden för \(\sin kx\) och \(\cos kx\) är \(\frac{360^\circ}{k}\)
+$ \frac{360^\circ}{3}=120^\circ
+# Medellinjen ges av konstanten
+$ y=2
+= Amplituden är 5, perioden är \(120^\circ\) och medellinjen är \(y=2\).
+## 1.611
+? Amplitud: Tänk på den som ett avstånd från medellinjen. Kan den vara negativ? Period: Hur mycket behöver \(x\) öka för att \(0,5x\) ska öka med \(360^\circ\)? Medellinje: Vilken konstant har lagts till?
+# Amplituden är ett avstånd och därför positiv
+$ |-2|=2
+Minustecknet speglar grafen i medellinjen.
+# Perioden för \(\sin kx\) och \(\cos kx\) är \(\frac{360^\circ}{k}\)
+$ \frac{360^\circ}{0,5}=720^\circ
+# Medellinjen ges av konstanten
+$ y=1
+= Amplituden är 2, perioden är \(720^\circ\) och medellinjen är \(y=1\).
+## 1.612
+? Vilket av sinus extremvärden ger störst \(y\) när sinus multipliceras med \(-4\)?
+# Sinus och cosinus varierar mellan \(-1\) och 1
+$ \sin(2x)=-1:\quad y=3-4\cdot(-1)=7
+$ \sin(2x)=1:\quad y=3-4\cdot1=-1
+Det största värdet fås när sinus är som minst, eftersom faktorn \(-4\) är negativ.
+= Största värdet är 7 och minsta värdet är \(-1\).
+## 1.613
+? Vilket tal bestämmer största värdet? Ställ upp en ekvation för perioden.
+# Medellinjen är \(y=0\), så största värdet är amplituden
+$ a=6
+# Sätt perioden \(\frac{360^\circ}{b}\) lika med \(40^\circ\)
+$ \frac{360^\circ}{b}=40^\circ
+$ b=\frac{360^\circ}{40^\circ}=9
+= \(a=6\) och \(b=9\).
+## 1.614
+? Börja med medellinjen. Var ligger den i förhållande till största och minsta värdet?
+# Medellinjen ligger mitt emellan största och minsta värdet
+$ d=\frac{11+3}{2}=7
+# Amplituden är halva avståndet mellan största och minsta värdet
+$ A=\frac{11-3}{2}=4
+# Sätt perioden \(\frac{360^\circ}{k}\) lika med \(90^\circ\)
+$ \frac{360^\circ}{k}=90^\circ
+$ k=\frac{360^\circ}{90^\circ}=4
+= \(A=4\), \(k=4\) och \(d=7\).
+## 1.615
+? Hur många perioder ryms i intervallet? Hur många nollställen har sinus per period?
+# Sinus är 0 när argumentet är \(n\cdot180^\circ\)
+$ 3x=n\cdot180^\circ
+$ x=n\cdot60^\circ
+# Räkna nollställena i intervallet \(0^\circ\le x\lt360^\circ\)
+$ x=0^\circ,\ 60^\circ,\ 120^\circ,\ 180^\circ,\ 240^\circ,\ 300^\circ
+= 6 nollställen.
+## 1.616
+? Hur stor del av en period är det från ett maximum till närmast följande minimum?
+# Medellinjen ligger mitt emellan största och minsta värdet
+$ c=\frac{9+(-1)}{2}=4
+# Amplituden är halva avståndet mellan största och minsta värdet
+$ a=\frac{9-(-1)}{2}=5
+# Från maximum till nästa minimum är det en halv period
+$ 2\cdot(45^\circ-15^\circ)=60^\circ
+$ b=\frac{360^\circ}{60^\circ}=6
+[G 1.616]
+= \(a=5\), \(b=6\) och \(c=4\).
+## 1.617
+? Bestäm \(b\) ur perioden först. Vad blir cosinusvärdet när \(x=30^\circ\)?
+# Sätt perioden \(\frac{360^\circ}{b}\) lika med \(120^\circ\)
+$ \frac{360^\circ}{b}=120^\circ
+$ b=\frac{360^\circ}{120^\circ}=3
+# Sätt in \(f(30^\circ)=1\)
+$ a\cos90^\circ+c=1
+$ c=1
+# Sätt in \(f(0)=7\)
+$ a\cos0^\circ+1=7
+$ a=6
+[G 1.617]
+= \(a=6\), \(b=3\) och \(c=1\).
+## 1.618
+? För vilka \(x\) är \(\sin(kx)=0\)? Hur många av dem ligger mellan \(0^\circ\) och \(360^\circ\)?
+# Sinus är 0 när argumentet är \(n\cdot180^\circ\)
+$ kx=n\cdot180^\circ
+$ x=\frac{n\cdot180^\circ}{k}
+# Räkna nollställena mellan \(0^\circ\) och \(360^\circ\)
+$ 0^\circ\lt\frac{n\cdot180^\circ}{k}\lt360^\circ
+$ 0\lt n\lt2k
+Heltalen från 1 till \(2k-1\) ger ett nollställe var.
+# Sätt antalet lika med 11
+$ 2k-1=11
+$ k=6
+= \(k=6\).
+## 1.628
+? Börja med punkterna där \(\sin x\) är 0, 1 eller \(-1\). Vad händer med \(y\)-värdena när de fördubblas?
+# Multiplicera \(y\)-värdena för \(\sin x\) med 2
+<table><tbody><tr><th>\(x\)</th><td>\(0^\circ\)</td><td>\(90^\circ\)</td><td>\(180^\circ\)</td><td>\(270^\circ\)</td><td>\(360^\circ\)</td></tr><tr><th>\(\sin x\)</th><td>0</td><td>1</td><td>0</td><td>\(-1\)</td><td>0</td></tr><tr><th>\(2\sin x\)</th><td>0</td><td>2</td><td>0</td><td>\(-2\)</td><td>0</td></tr></tbody></table>
+# Markera punkterna och rita en mjuk kurva
+[G 1.628]
+## 1.629
+? Bestäm perioden först och dela den i fyra lika delar. Var ligger maximum, medellinje och minimum?
+# Perioden för \(\sin kx\) och \(\cos kx\) är \(\frac{360^\circ}{k}\)
+$ \frac{360^\circ}{2}=180^\circ
+Två hela perioder ryms i intervallet.
+# Medellinjen är \(y=-1\) och amplituden är 1
+$ -1+1=0\qquad-1-1=-2
+# Markera punkter med steget \(\frac{180^\circ}{4}=45^\circ\)
+<table><tbody><tr><th>\(x\)</th><td>\(0^\circ\)</td><td>\(45^\circ\)</td><td>\(90^\circ\)</td><td>\(135^\circ\)</td><td>\(180^\circ\)</td></tr><tr><th>\(y\)</th><td>0</td><td>\(-1\)</td><td>\(-2\)</td><td>\(-1\)</td><td>0</td></tr></tbody></table>
+[G 1.629]
+## 2.565
+? Sätt uttrycken lika och lös ut sinus. Hur många perioder ryms i intervallet?
+# Sätt funktionsuttrycken lika
+$ 3\sin2x=1,5
+$ \sin2x=0,5
+# Sinus: \(v\) och \(180^\circ-v\)
+$ 2x=30^\circ+n\cdot360^\circ\quad\text{eller}\quad2x=150^\circ+n\cdot360^\circ
+$ x=15^\circ+n\cdot180^\circ\quad\text{eller}\quad x=75^\circ+n\cdot180^\circ
+# Välj lösningarna i intervallet
+$ n=0:\quad x=15^\circ\quad\text{och}\quad x=75^\circ
+$ n=1:\quad x=195^\circ\quad\text{och}\quad x=255^\circ
+[G 2.565]
+= \(x=15^\circ\), \(75^\circ\), \(195^\circ\) och \(255^\circ\).

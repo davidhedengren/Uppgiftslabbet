@@ -1,0 +1,319 @@
+## 4.45
+? Vad ska \(p(1)\) vara om \(x-1\) är en faktor? Dividera sedan bort faktorn.
+a)
+# Faktorsatsen: \(x-a\) är en faktor när \(p(a)=0\)
+$ p(1)=1^3-2\cdot1^2-5\cdot1+6=0
+b)
+# Dividera \(p(x)\) med faktorn \(x-1\)
+$ p(x)=(x-1)(x^2-x-6)
+# Lös \(x^2-x-6=0\) med pq-formeln
+$ x=\frac12\pm\sqrt{\frac14+6}=\frac12\pm\frac52
+$ x_1=3\qquad x_2=-2
+# Varje nollställe \(r\) ger faktorn \(x-r\)
+$ p(x)=(x-1)(x-3)(x+2)
+## 4.58
+? Vad ska \(p(a)\) vara om \(x-a\) är en faktor?
+a)
+# Sätt in \(x=2\)
+$ p(2)=2^3-2^2-10\cdot2-8=8-4-20-8=-24
+= \(p(2)=-24\).
+b)
+# Faktorsatsen: \(x-a\) är en faktor när \(p(a)=0\)
+$ p(2)=8-4-20-8=-24\ne0
+= Nej, \(x-2\) är inte en faktor, eftersom \(p(2)=-24\).
+c)
+# Faktorn \(x+1=x-(-1)\) hör ihop med \(x=-1\)
+$ p(-1)=(-1)^3-(-1)^2-10\cdot(-1)-8=-1-1+10-8=0
+= \(p(-1)=0\), så \(x+1\) är en faktor.
+## 4.70
+? Vilket tal ska du sätta in i polynomet för varje faktor? Tänk på tecknet i b).
+a)
+# Faktorsatsen: \(x-a\) är en faktor när \(p(a)=0\)
+$ p(1)=1-4+3=0
+b)
+# Faktorn \(x+2=x-(-2)\) hör ihop med \(x=-2\)
+$ p(-2)=-8+8+2-2=0
+c)
+# Faktorsatsen: \(x-a\) är en faktor när \(p(a)=0\)
+$ p(2)=16-4-16+4=0
+d)
+# Faktorsatsen: \(x-a\) är en faktor när \(p(a)=0\)
+$ p(3)=81-45+4=40\ne0
+## 4.80
+? Vad ska \(p(2)\) vara om \(x-2\) är en faktor? Dividera sedan bort faktorn.
+a)
+# Faktorsatsen: \(x-a\) är en faktor när \(p(a)=0\)
+$ p(2)=8-16+2+6=0
+b)
+# Dividera \(p(x)\) med faktorn \(x-2\)
+$ p(x)=(x-2)(x^2-2x-3)
+# Lös \(x^2-2x-3=0\) med pq-formeln
+$ x=1\pm\sqrt{1+3}=1\pm2
+$ x_1=3\qquad x_2=-1
+# Varje nollställe \(r\) ger faktorn \(x-r\)
+$ p(x)=(x+1)(x-2)(x-3)
+c)
+# Nollproduktmetoden på \(p(x)=(x+1)(x-2)(x-3)\)
+$ x_1=-1\qquad x_2=2\qquad x_3=3
+## 4.89
+? Vilka tal ska du sätta in i a) och b)? I c) känner du redan till två av faktorerna.
+a)
+# Faktorsatsen: \(x-a\) är en faktor när \(p(a)=0\)
+$ p(1)=1-4-1+4=0
+b)
+# Faktorn \(x+1=x-(-1)\) hör ihop med \(x=-1\)
+$ p(-1)=-1-4+1+4=0
+c)
+# Bryt ut \(x^2\) ur de två första termerna
+$ x^3-4x^2-x+4=x^2(x-4)-(x-4)
+$ p(x)=(x^2-1)(x-4)
+# Konjugatregeln: \(a^2-b^2=(a+b)(a-b)\)
+$ p(x)=(x-1)(x+1)(x-4)
+## 4.435
+? Vad är \(p(2)\)? Vilken faktor hör ihop med roten?
+# Faktorsatsen: \(x-a\) är en faktor när \(p(a)=0\)
+$ p(2)=8+16-14-10=0
+Alltså är \(x=2\) en rot och \(x-2\) en faktor.
+# Dividera \(p(x)\) med faktorn \(x-2\)
+$ p(x)=(x-2)(x^2+6x+5)
+# Lös \(x^2+6x+5=0\) med pq-formeln
+$ x=-3\pm\sqrt{9-5}=-3\pm2
+$ x_1=-1\qquad x_2=-5
+# Varje nollställe \(r\) ger faktorn \(x-r\)
+$ p(x)=(x-2)(x+1)(x+5)
+= \(p(2)=0\), så \(x=2\) är en rot. \(p(x)=(x-2)(x+1)(x+5)\).
+## 4.90
+? Vilken ekvation får du om \(x-2\) är en faktor? Dividera sedan bort faktorn i b).
+a)
+# Faktorsatsen: \(x-a\) är en faktor när \(p(a)=0\)
+$ p(2)=8+4a-10-6=0
+$ 4a-8=0
+$ a=2
+b)
+# Dividera \(p(x)=x^3+2x^2-5x-6\) med faktorn \(x-2\)
+$ p(x)=(x-2)(x^2+4x+3)
+# Lös \(x^2+4x+3=0\) med pq-formeln
+$ x=-2\pm\sqrt{4-3}=-2\pm1
+$ x_1=-1\qquad x_2=-3
+# Varje nollställe \(r\) ger faktorn \(x-r\)
+$ p(x)=(x-2)(x+1)(x+3)
+## 4.93
+? Varje känd faktor ger en ekvation för \(a\) och \(b\). Vilka värden på \(z\) ska du sätta in?
+a)
+# Faktorsatsen med faktorn \(z-2\): \(p(2)=0\)
+$ 8+4a+2b+12=0
+$ 2a+b=-10
+# Faktorsatsen med faktorn \(z+1\): \(p(-1)=0\)
+$ -1+a-b+12=0
+$ a-b=-11
+# Addera ekvationerna och lös ut \(a\) och \(b\)
+$ 3a=-21
+$ a=-7
+$ b=-7+11=4
+= \(a=-7\) och \(b=4\).
+b)
+# Multiplicera de två kända faktorerna
+$ (z-2)(z+1)=z^2-z-2
+# Dividera \(p(z)=z^3-7z^2+4z+12\) med \(z^2-z-2\)
+$ p(z)=(z^2-z-2)(z-6)=(z-2)(z+1)(z-6)
+# Nollproduktmetoden: en av faktorerna är 0
+$ z_1=2\qquad z_2=-1\qquad z_3=6
+= \(z=2\), \(z=-1\) eller \(z=6\).
+## 4.101
+? Vilket tal ska du sätta in för varje faktor? Tänk på tecknet i b) och d).
+a)
+# Faktorsatsen: \(x-a\) är en faktor när \(p(a)=0\)
+$ p(2)=8-16+4+6=2\ne0
+= Nej, eftersom \(p(2)=2\).
+b)
+# Faktorn \(x+1=x-(-1)\) hör ihop med \(x=-1\)
+$ q(-1)=-1+3+1-3=0
+= Ja, eftersom \(q(-1)=0\).
+c)
+# Faktorsatsen: \(x-a\) är en faktor när \(p(a)=0\)
+$ r(2)=16-12-16+10=-2\ne0
+= Nej, eftersom \(r(2)=-2\).
+d)
+# Faktorn \(x+2=x-(-2)\) hör ihop med \(x=-2\)
+$ s(-2)=16-16=0
+= Ja, eftersom \(s(-2)=0\).
+## 4.108
+? Vilket tal ska du sätta in för varje faktor? Vad ska polynomets värde då bli?
+a)
+# Faktorsatsen: \(x-a\) är en faktor när \(p(a)=0\)
+$ p(2)=8+4a-10+2=0
+$ 4a=0
+$ a=0
+b)
+# Faktorn \(x+3=x-(-3)\) hör ihop med \(x=-3\)
+$ q(-3)=-54-9-3a+18=0
+$ -45-3a=0
+$ a=-15
+c)
+# Faktorsatsen: \(x-a\) är en faktor när \(p(a)=0\)
+$ r(1)=a+2-5+1=0
+$ a=2
+## 4.115
+? Finns det en gemensam faktor i a)? Gruppera termerna två och två i b). Vilken substitution passar i c)?
+a)
+# Bryt ut \(x\) och använd konjugatregeln
+$ x(x^2-4)=x(x-2)(x+2)=0
+# Nollproduktmetoden: en av faktorerna är 0
+$ x_1=0\qquad x_2=2\qquad x_3=-2
+b)
+# Gruppera termerna två och två
+$ x^2(x+1)-4(x+1)=(x+1)(x^2-4)
+$ (x+1)(x-2)(x+2)=0
+# Nollproduktmetoden: en av faktorerna är 0
+$ x_1=-1\qquad x_2=2\qquad x_3=-2
+c)
+# Sätt \(t=x^2\)
+$ t^2-5t+4=0
+$ (t-1)(t-4)=0
+$ t_1=1\qquad t_2=4
+# Gå tillbaka till \(x\)
+$ x^2=1\quad\Rightarrow\quad x=\pm1
+$ x^2=4\quad\Rightarrow\quad x=\pm2
+## 4.121
+? Vilken faktor hör ihop med roten \(x=1\)? Kvoten blir ett andragradspolynom. Vilka nollställen har det?
+a)
+# Bestäm kvoten term för term: \(p(x)=(x-1)(x^2+bx+c)\)
+Konstanttermen ger \(-c=8\), alltså \(c=-8\). \(x^2\)-termen ger \(b-1=-3\), alltså \(b=-2\).
+$ \frac{x^3-3x^2-6x+8}{x-1}=x^2-2x-8
+= \(x^2-2x-8\).
+b)
+# Dividera bort faktorn \(x-1\)
+$ p(x)=(x-1)(x^2-2x-8)
+# Lös \(x^2-2x-8=0\) med pq-formeln
+$ x=1\pm\sqrt{1+8}=1\pm3
+$ x_1=4\qquad x_2=-2
+# Varje nollställe \(r\) ger faktorn \(x-r\)
+$ p(x)=(x-1)(x-4)(x+2)
+= \(p(x)=(x-1)(x-4)(x+2)\).
+c)
+# Nollproduktmetoden på \(p(x)=(x-1)(x-4)(x+2)\)
+$ x_1=-2\qquad x_2=1\qquad x_3=4
+= \(x=-2\), \(x=1\) eller \(x=4\).
+## 4.129
+? Vad ska \(p(2)\) vara om \(x-2\) är en faktor? Gruppera termerna två och två i b).
+a)
+# Faktorsatsen: \(x-a\) är en faktor när \(p(a)=0\)
+$ p(2)=8-12-8+12=0
+b)
+# Gruppera termerna två och två
+$ x^3-3x^2-4x+12=x^2(x-3)-4(x-3)
+$ p(x)=(x-3)(x^2-4)
+# Konjugatregeln: \(a^2-b^2=(a+b)(a-b)\)
+$ p(x)=(x-3)(x-2)(x+2)
+c)
+# Nollproduktmetoden på \(p(x)=(x-3)(x-2)(x+2)\)
+$ x_1=-2\qquad x_2=2\qquad x_3=3
+## 4.267
+? Vilken faktor hör ihop med nollstället \(x=1\)? Dividera bort den.
+# Dividera \(P(x)\) med faktorn \(x-1\)
+$ P(x)=(x-1)(x^2-3x-10)
+# Lös \(x^2-3x-10=0\) med pq-formeln
+$ x=\frac32\pm\sqrt{\frac94+10}=\frac32\pm\frac72
+$ x_1=5\qquad x_2=-2
+# Varje nollställe \(r\) ger faktorn \(x-r\)
+$ P(x)=(x-1)(x-5)(x+2)
+= \(P(x)=(x-1)(x-5)(x+2)\).
+## 4.268
+? Vilken ekvation får du om \(x+1\) är en faktor? Gruppera sedan termerna två och två.
+# Faktorsatsen med faktorn \(x+1\): \(P(-1)=0\)
+$ -1+a+9-9=0
+$ a=1
+# Gruppera termerna två och två
+$ x^3+x^2-9x-9=x^2(x+1)-9(x+1)
+$ P(x)=(x+1)(x^2-9)
+# Konjugatregeln: \(a^2-b^2=(a+b)(a-b)\)
+$ P(x)=(x+1)(x-3)(x+3)
+= \(a=1\) och \(P(x)=(x+1)(x-3)(x+3)\).
+## 4.455
+? Vad är \(P(1)\)? Vilken faktor kan du sedan dividera bort?
+# Faktorsatsen: \(x-a\) är en faktor när \(p(a)=0\)
+$ P(1)=1+6+5-12=0
+Alltså är \(x=1\) ett nollställe och \(x-1\) en faktor.
+# Dividera \(P(x)\) med faktorn \(x-1\)
+$ P(x)=(x-1)(x^2+7x+12)
+# Lös \(x^2+7x+12=0\) med pq-formeln
+$ x=-\frac72\pm\sqrt{\frac{49}{4}-12}=-\frac72\pm\frac12
+$ x_1=-3\qquad x_2=-4
+# Varje nollställe \(r\) ger faktorn \(x-r\)
+$ P(x)=(x-1)(x+3)(x+4)
+= \(P(1)=0\), så \(x=1\) är ett nollställe. \(P(x)=(x-1)(x+3)(x+4)\).
+## 4.457
+? Vad ska \(P(2)\) vara om \(x-2\) är en faktor?
+# Faktorsatsen med faktorn \(x-2\): \(P(2)=0\)
+$ 8+4a-10+6=0
+$ 4a=-4
+$ a=-1
+## 4.461
+? Dividera polynomet med den kända faktorn. Vilka nollställen har andragradspolynomet som blir kvar?
+# Dividera \(P(x)\) med faktorn \(x-2\)
+$ P(x)=(x-2)(x^2-2x-15)
+# Lös \(x^2-2x-15=0\) med pq-formeln
+$ x=1\pm\sqrt{1+15}=1\pm4
+$ x_1=5\qquad x_2=-3
+= Det största av de två är \(x=5\).
+## 4.463
+? Vad ska \(P(3)\) vara om \(x-3\) är en faktor?
+# Faktorsatsen med faktorn \(x-3\): \(P(3)=0\)
+$ 9+3k-12=0
+$ 3k=3
+$ k=1
+## 4.513
+? Dividera \(p(x)\) med den faktor som hör ihop med nollstället. Vad blir uttrycket under rottecknet i andragradsekvationen?
+# Dividera \(p(x)\) med faktorn \(x-2\)
+$ p(x)=(x-2)(x^2-4x+5)
+# Lös \(x^2-4x+5=0\) med pq-formeln
+$ x=2\pm\sqrt{4-5}=2\pm\sqrt{-1}
+$ x=2\pm i
+De icke-reella nollställena är varandras konjugat, eftersom polynomets koefficienter är reella.
+= \(x=2\), \(x=2+i\) och \(x=2-i\).
+## 4.518
+? Varje känd faktor ger en ekvation för \(a\) och \(b\). Hur kan konstanttermen visa det tredje nollstället?
+# Faktorsatsen med faktorn \(x-1\): \(p(1)=0\)
+$ 1+a+b-6=0
+$ a+b=5
+# Faktorsatsen med faktorn \(x+2\): \(p(-2)=0\)
+$ -8+4a-2b-6=0
+$ 2a-b=7
+# Addera ekvationerna och lös ut \(a\) och \(b\)
+$ 3a=12
+$ a=4
+$ b=5-4=1
+# Jämför konstanttermerna i \((x-1)(x+2)(x-r)\) och \(p(x)\)
+$ (-1)\cdot2\cdot(-r)=-6
+$ r=-3
+= \(a=4\), \(b=1\) och det tredje nollstället är \(x=-3\).
+## 4.615
+? Du behöver inte utföra divisionen. Vilket värde på \(x\) gör nämnaren till 0?
+# Restsatsen: resten vid division med \(x-a\) är \(p(a)\)
+$ p(2)=2^3+2\cdot2-5=7
+Resten är inte 0, så \(x-2\) är ingen faktor i \(p(x)\).
+## 4.616
+? Vilket nollställe är markerat? Vilken faktor blir 0 för det \(x\)-värdet?
+# Läs av nollstället i figuren
+$ p(-1)=0
+# Faktorsatsen: \(x-a\) är en faktor när \(p(a)=0\)
+$ x-(-1)=x+1
+## 4.617
+? Sätt in kandidaterna en i taget. Vilken av dem ger värdet 0?
+# Pröva kandidaterna \(\pm1\) och \(\pm2\)
+$ p(1)=1-1-1-2=-3
+$ p(-1)=-1-1+1-2=-3
+$ p(2)=8-4-2-2=0
+$ p(-2)=-8-4+2-2=-12
+# Roten ger en faktor
+$ p(x)=(x-2)(x^2+x+1)
+Andragradsfaktorn saknar reella nollställen, så det finns inga fler reella rötter.
+## 4.620
+? Vad betyder det att grafen nuddar \(x\)-axeln i en punkt utan att skära den?
+# Grafen skär \(x\)-axeln i ett enkelt nollställe
+Nollstället \(x=-2\) ger faktorn \(x+2\).
+# Grafen nuddar \(x\)-axeln i ett dubbelt nollställe
+Nollstället \(x=1\) ger faktorn \((x-1)^2\).
+# Kontrollera med skärningen med \(y\)-axeln
+$ p(0)=(0-1)^2\cdot(0+2)=2
+Det stämmer med figuren.

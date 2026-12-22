@@ -27,7 +27,7 @@ $ A=\frac{F}{p}=\frac{600}{30 000}=0,020~m^2
 0,020 m² = 200 cm².
 
 ## 6.7
-? Hur stor är den sammanlagda arean av alla spetsar?
+? Hur stor är den totala arean av alla spetsar?
 a)
 # Tyngdkraft: \(F_g=mg\)
 $ F_g=70\cdot9,82=687,4~N
@@ -108,7 +108,7 @@ Trycket är 20 kPa = 20 000 Pa.
 $ F=pA=20 000\cdot0,035=700~N
 
 ## 6.24
-? Hur stor är den sammanlagda arean av de fyra benen? Hur stor är bordets tyngdkraft?
+? Hur stor är den totala arean av de fyra benen? Hur stor är bordets tyngdkraft?
 # Tyngdkraft: \(F_g=mg\)
 $ F_g=18\cdot9,82\approx176,8~N
 # Tryck: \(p=\dfrac{F}{A}\)
@@ -392,7 +392,7 @@ Den lilla skillnaden beror på avrundning.
 = 6,25 J vid båda kolvarna. Kraften blir större, men sträckan blir kortare.
 
 ## 6.237
-? Hur stor är den sammanlagda arean av båda skorna? Hur stor är personens tyngdkraft?
+? Hur stor är den totala arean av båda skorna? Hur stor är personens tyngdkraft?
 # Tyngdkraft: \(F_g=mg\)
 $ F_g=65\cdot9,82=638,3~N
 # Tryck: \(p=\dfrac{F}{A}\)
@@ -532,7 +532,7 @@ Båda areorna är i cm², så enheten kan förkortas bort.
 $ F_2=50\cdot\frac{24}{3,0}=400~N
 
 ## 6.94
-? Räkna ut trycket i båda fallen innan du jämför. Hur stor är bandens sammanlagda area?
+? Räkna ut trycket i båda fallen innan du jämför. Hur stor är bandens totala area?
 # Trycket från fordonet: \(p=\dfrac{mg}{A}\)
 De två banden har tillsammans arean 2 · 0,38 · 1,2 = 0,912 m².
 $ p_1=\frac{280\cdot9,82}{0,912}\approx3015~Pa
@@ -979,7 +979,7 @@ Med 11 klossar blir trycket för litet. Därför avrundas antalet uppåt.
 
 ## 6.430
 ? Trycket är kraften delad med arean. Hur stor area bär upp skidåkaren?
-?a Hur stor är den sammanlagda arean av båda skidorna?
+?a Hur stor är den totala arean av båda skidorna?
 ?b Hur stor är arean av en skida?
 ?c Vilken kraft trycker skidorna mot backen när den lutar?
 a)
@@ -1045,8 +1045,8 @@ $ p=\frac{181}{0,075}\approx2410~Pa
 = 2 410 Pa.
 
 ## 6.435
-? Hur stor är rummets sammanlagda area? Det har två av varje yta.
-# Rummets sammanlagda area
+? Hur stor är rummets totala area? Det har två av varje yta.
+# Rummets totala area
 Golvet är 5,50 · 4,25 = 23,375 m². Väggarna är 5,50 · 2,40 = 13,2 m² och 4,25 · 2,40 = 10,2 m². Det finns två av varje yta.
 $ A=2\cdot(23,375+13,2+10,2)=93,55~m^2
 # Tryck: \(p=\dfrac{F}{A}\), lös ut \(F\)

@@ -1,0 +1,20 @@
+## 1.411
+? Var på enhetscirkeln ligger \(-30^\circ\) jämfört med \(30^\circ\)?
+## 1.570
+? Hur hör tangens ihop med sinus och cosinus?
+## 4.529
+? Vilken area under grafen motsvarar sannolikheten? Mellan vilka gränser ligger den?
+## 3.512
+? Vilken form har ett tvärsnitt? Vilken radie har det?
+## 3.514
+? Vad blir radien i kvadrat för ett tvärsnitt?
+## 3.516
+? Vad blir radien i kvadrat för ett tvärsnitt?
+## 3.517
+? Vad blir radien i kvadrat för ett tvärsnitt?
+## 4.471
+? Hur långt från origo ligger talet i det komplexa talplanet?
+## 2.587
+?a Vilka är de två faktorerna? Vad blir derivatan av var och en?
+## 2.586
+?a Vad blir derivatan av täljaren och av nämnaren?

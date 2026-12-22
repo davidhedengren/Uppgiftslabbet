@@ -1,0 +1,84 @@
+## 2.13
+? Tänk dig tangenten i varje punkt. Lutar den uppåt, nedåt eller är den horisontell?
+# Punkt A: grafen stiger
+Tangenten lutar uppåt, så derivatan är positiv.
+# Punkt B: grafen har en topp
+Tangenten är horisontell, så derivatan är noll.
+# Punkt C: grafen sjunker
+Tangenten lutar nedåt, så derivatan är negativ.
+= A: positiv. B: noll. C: negativ.
+## 2.57
+# Punkt A: grafen stiger
+Tangenten lutar uppåt, så derivatan är positiv.
+# Punkt B: grafen har en topp
+Tangenten är horisontell, så derivatan är noll.
+# Punkt C: grafen sjunker
+Tangenten lutar nedåt, så derivatan är negativ.
+## 2.69
+? Vad är skillnaden mellan hastigheten under ett tidsintervall och hastigheten vid en viss tidpunkt?
+a)
+# Ändringskvoten är medelhastigheten
+Täljaren är sträckan mellan \(t=5\) och \(t=8\). Nämnaren är tiden, 3 sekunder.
+= Bilens medelhastighet (i m/s) mellan \(t=5\) s och \(t=8\) s.
+b)
+# Derivatan är hastigheten vid en viss tidpunkt
+\(s'(5)\) är det värde som medelhastigheten närmar sig när tidsintervallet från \(t=5\) blir allt kortare.
+= Bilens hastighet (i m/s) just vid \(t=5\) s.
+## 2.161
+? Vad visar tecknet på derivatan? Vilken enhet får temperatur delat med tid?
+a)
+# Derivatan visar hur snabbt temperaturen ändras
+\(T'(8)\) är negativ, så temperaturen sjunker.
+= Efter 8 minuter sjunker temperaturen med \(1,5\) °C per minut.
+b)
+# Enheten är temperaturens enhet delat med tidens
+Temperaturen mäts i °C och tiden i minuter.
+= °C/min.
+## 2.176
+? Tänk på en tredjegradsfunktion. Kan grafen plana ut i en punkt och sedan fortsätta uppåt?
+# Välj ett exempel: \(f(x)=x^3\)
+Större \(x\) ger alltid större \(x^3\), så funktionen är växande på båda sidor om \(x=0\).
+# Beräkna derivatan i \(x=0\)
+$ f'(x)=3x^2
+$ f'(0)=3\cdot0^2=0
+Grafen har en horisontell tangent i origo, men ingen extrempunkt där. Punkten kallas terrasspunkt.
+## 2.216
+? Vad säger grafen till \(f'\) om hur \(f\) ändras mellan \(x=-2\) och \(x=2\)?
+# \(f'(x)\gt0\): funktionen är växande
+Grafen till \(f'\) ligger över \(x\)-axeln mellan \(-2\) och 2. Därför växer \(f\) i hela intervallet.
+$ f(2)\gt f(-2)\quad\Leftrightarrow\quad f(2)-f(-2)\gt0
+Påstående B är alltså sant.
+# Undersök A och C: funktionens värden
+Derivatan visar bara hur \(f\) ändras, inte hur stora värdena är. Vi vet därför varken \(f(2)\) eller \(f(0)\).
+# Undersök D: maximum för \(x=0\)
+\(f'(0)\) är inte noll, så \(f\) har ingen extrempunkt där. Det är derivatan som är störst för \(x=0\).
+## 2.231
+? Vad visar tecknet på derivatan? Vilken enhet får volym delat med tid?
+a)
+# Derivatan visar hur snabbt volymen ändras
+\(V'(12)\) är negativ, så volymen minskar.
+= Efter 12 minuter minskar volymen med 3,5 liter per minut.
+b)
+# Enheten är volymens enhet delat med tidens
+Volymen mäts i liter och tiden i minuter.
+= Liter per minut.
+## 2.245
+? Vad visar tecknet på derivatan? Vilken enhet får temperatur delat med tid?
+a)
+# Derivatan visar hur snabbt temperaturen ändras
+\(T'(10)\) är negativ, så temperaturen sjunker.
+= Efter 10 minuter sjunker kaffets temperatur med \(1,8\) °C per minut.
+b)
+# Enheten är temperaturens enhet delat med tidens
+Temperaturen mäts i °C och tiden i minuter.
+= °C/min.
+## 2.387
+? Vad betyder talet 6 i situationen? Vad visar talet 120, och vilken enhet har det?
+# Derivatan visar hur snabbt populationen ändras
+\(t=6\) betyder att det har gått 6 år. Derivatan är positiv, så populationen ökar. Enheten är individer per år.
+= Efter 6 år ökar populationen med 120 individer per år.
+## 2.389
+# Derivatan är tangentens lutning
+Tangenten i den punkt där \(x=4\) har lutningen \(-3\).
+# Derivatans tecken visar om funktionen växer eller avtar
+Lutningen är negativ, så grafen sjunker när den passerar punkten.

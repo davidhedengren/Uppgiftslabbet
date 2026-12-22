@@ -23,7 +23,7 @@ test('Tidigare rättade 5,6 år bevaras; andraderivatans korrekta avrundning är
 test('Tangenter från (0, −4) hör till x², utan den gamla oavsiktliga förskjutningen',()=>{
  const task=q('2.317');assert.match(task.t,/f\(x\)=x\^2/);assert.doesNotMatch(task.s,/sqrt5|sqrt\s*5|a\^2\+1/);
  for(const a of [-2,2]){const slope=2*a,intercept=-a*a;close(slope*a+intercept,a*a);close(intercept,-4);}
- assert.ok(task.s.includes('(−2, 4)')&&task.s.includes('(2, 4)'));
+ assert.match(task.s,/facit-svar[\s\S]*\(-2,\s*4\)[\s\S]*\(2,\s*4\)/);
  for(const id of ['2.316','2.317','2.318','2.349']){assert.equal(q(id).geogebra,true,id);assert.equal(q(id).miniräknare,true,id);}
  assert.doesNotMatch(q('2.323').ledtrad,/tröskel|tidpunkt/);
 });

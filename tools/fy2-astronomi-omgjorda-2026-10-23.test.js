@@ -39,7 +39,7 @@ test('Omgjorda kort: facit räknas om',()=>{
   assert.ok(nara(v('5.29')[0],10**(32.74/5)/ARC,1e-5));
   const M53=-2.81*Math.log10(30)-1.43,d53=10**((24-M53+5)/5)/1e6;assert.ok(nara(v('5.53')[0],M53)&&nara(v('5.53')[1],d53)&&nara(v('5.53')[2],70*d53));
   assert.ok(nara(v('5.54')[0][0],1.8**2*(12000/5772)**4)&&nara(v('5.54')[1][1],2.898e-3/3200*1e9));
-  assert.ok(nara(v('5.16')[0],0.6/(2*Math.PI/180))&&nara(v('5.25')[0],10**(7.8/5)));
+  assert.ok(Math.abs(v('5.16')[0]-0.6/Math.tan(2*Math.PI/180))<1e-3&&nara(v('5.25')[0],10**(7.8/5)));
   assert.ok(nara(v('5.9'),1e4*3**-2.5));assert.equal(v('5.8'),0.25);assert.deepEqual(v('5.3'),[1,'lika']);
 });
 

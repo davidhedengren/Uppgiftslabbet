@@ -1,0 +1,317 @@
+## 2.466
+? Vilken term får du när du sätter in \(a_0\) i formeln?
+# Den rekursiva formeln ger nästa term ur den föregående
+$ a_1=2\cdot3+2=8
+$ a_2=2\cdot8+2=18
+$ a_3=2\cdot18+2=38
+$ a_4=2\cdot38+2=78
+$ a_5=2\cdot78+2=158
+= \(a_5=158\).
+## 2.08
+? Hur kommer man från en term till nästa? Vad behövs mer för att talföljden ska vara bestämd?
+# En rekursiv formel har ett startvärde och en regel för nästa term
+Varje term är dubbelt så stor som den föregående.
+$ a_1=2,\qquad a_{n+1}=2a_n
+= \(a_1=2\) och \(a_{n+1}=2a_n\).
+## 2.467
+? Vilken term får du när du sätter in \(a_0\) i formeln?
+# Den rekursiva formeln ger nästa term ur den föregående
+$ a_1=\frac34\cdot55+\frac{25}{4}=47,5
+$ a_2=\frac34\cdot47,5+\frac{25}{4}=41,875
+$ a_3=\frac34\cdot41,875+\frac{25}{4}\approx37,656
+$ a_4=\frac34\cdot37,656+\frac{25}{4}\approx34,492
+$ a_5=\frac34\cdot34,492+\frac{25}{4}\approx32,12
+= \(a_5\approx32,12\).
+## 2.14
+? Vad adderas till \(a_1\), till \(a_2\) och till \(a_3\)? Hur hänger det ihop med termens nummer?
+# Jämför differensen med termens nummer
+<table><tbody><tr><th>\(n\)</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><th>\(a_n\)</th><td>0</td><td>2</td><td>5</td><td>9</td><td>14</td></tr><tr><th>\(a_{n+1}-a_n\)</th><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td></tr></tbody></table>
+Differensen är \(n+1\).
+# En rekursiv formel har ett startvärde och en regel för nästa term
+$ a_1=0,\qquad a_{n+1}=a_n+n+1
+= \(a_1=0\) och \(a_{n+1}=a_n+n+1\).
+## 2.469
+? Vilka två termer behöver du för att beräkna \(a_2\)?
+# Varje ny term är summan av de två föregående
+$ a_2=5+4=9
+$ a_3=9+5=14
+$ a_4=14+9=23
+$ a_5=23+14=37
+$ a_6=37+23=60
+$ a_7=60+37=97
+$ a_8=97+60=157
+$ a_9=157+97=254
+$ a_{10}=254+157=411
+= \(a_{10}=411\).
+## 2.470
+? Vad gäller för \(P_n\) och \(P_{n+1}\) när talföljden har kommit fram till sitt gränsvärde?
+a)
+# Gränsvärdet ändras inte från ett steg till nästa
+Kalla gränsvärdet \(L\).
+$ L=0,75L+25
+$ 0,25L=25
+$ L=100
+= 100.
+b)
+# Teckna avvikelsen från 100
+Sätt \(Q_n=P_n-100\).
+$ Q_{n+1}=P_{n+1}-100=0,75P_n+25-100=0,75(P_n-100)=0,75Q_n
+# Avvikelsen är en geometrisk talföljd med kvoten 0,75
+$ Q_n=Q_0\cdot0,75^n
+# När \(n\) växer går \(0,75^n\) mot 0
+$ Q_n\to0\quad\text{och därför}\quad P_n\to100
+# Startvärdet finns bara i \(Q_0\)
+\(Q_0=P_0-100\) multipliceras med \(0,75^n\), som går mot 0. Gränsvärdet blir därför 100 för alla startvärden.
+= Avvikelsen från 100 är \(Q_0\cdot0,75^n\). Den går mot 0 för alla startvärden, så \(P_n\to100\).
+## 2.74
+? Vilken term får du när du sätter in \(a_1\) i formeln?
+# Den rekursiva formeln ger nästa term ur den föregående
+$ a_2=2+5=7
+$ a_3=7+5=12
+$ a_4=12+5=17
+= \(a_2=7\), \(a_3=12\) och \(a_4=17\).
+## 2.108
+? Vilken term får du när du sätter in \(a_1\) i formeln?
+# Den rekursiva formeln ger nästa term ur den föregående
+$ a_2=2\cdot5-1=9
+$ a_3=2\cdot9-1=17
+$ a_4=2\cdot17-1=33
+= \(a_2=9\), \(a_3=17\) och \(a_4=33\).
+## 2.109
+? Hur kommer man från en term till nästa? Vad behövs mer för att talföljden ska vara bestämd?
+# En rekursiv formel har ett startvärde och en regel för nästa term
+Varje term är 4 större än den föregående.
+$ a_1=11,\qquad a_{n+1}=a_n+4
+= \(a_1=11\) och \(a_{n+1}=a_n+4\).
+## 2.110
+? Vad händer med saldot under ett år? I vilken ordning händer det?
+a)
+# En rekursiv formel har ett startvärde och en regel för nästa term
+Räntan 3 % ger förändringsfaktorn 1,03. Därefter sätts 2 000 kr in.
+$ a_0=10 000,\qquad a_{n+1}=1,03a_n+2 000
+= \(a_0=10 000\) och \(a_{n+1}=1,03a_n+2 000\).
+b)
+# Den rekursiva formeln ger nästa term ur den föregående
+$ a_1=1,03\cdot10 000+2 000=12 300
+$ a_2=1,03\cdot12 300+2 000=14 669
+$ a_3=1,03\cdot14 669+2 000=17 109,07
+= \(a_3=17 109,07\) kr.
+## 2.130
+? Vilka två termer behöver du för att beräkna \(a_3\)?
+# Varje ny term är summan av de två föregående
+$ a_3=3+2=5
+$ a_4=5+3=8
+$ a_5=8+5=13
+= \(a_3=5\), \(a_4=8\) och \(a_5=13\).
+## 2.131
+? Hur kommer man från en term till nästa? Vilken sorts talföljd är det?
+a)
+# Geometrisk talföljd: \(a_n=a_1\cdot k^{n-1}\)
+Varje term är 3 gånger så stor som den föregående, så \(k=3\).
+$ a_n=4\cdot3^{n-1}
+= \(a_n=4\cdot3^{n-1}\).
+b)
+# Sätt in \(n=7\) i formeln
+$ a_7=4\cdot3^{7-1}=4\cdot729=2 916
+= \(a_7=2 916\).
+## 2.156
+? Vad ska du visa för \(n=1\)? Vad får du anta när du visar formeln för nästa tal?
+a)
+# Den rekursiva formeln ger nästa term ur den föregående
+$ a_2=3\cdot2+4=10
+$ a_3=3\cdot10+4=34
+$ a_4=3\cdot34+4=106
+= \(a_2=10\), \(a_3=34\) och \(a_4=106\).
+b)
+# Visa att formeln gäller för \(n=1\)
+$ 4\cdot3^{1-1}-2=4-2=2=a_1
+# Anta att formeln gäller för \(n=p\)
+$ a_p=4\cdot3^{p-1}-2
+# Visa att formeln då gäller för \(n=p+1\)
+$ a_{p+1}=3a_p+4=3\left(4\cdot3^{p-1}-2\right)+4
+$ a_{p+1}=4\cdot3^p-6+4=4\cdot3^p-2
+Det är formeln med \(n=p+1\).
+# Dra slutsatsen med induktionsprincipen
+Formeln gäller för \(n=1\). Om den gäller för ett tal gäller den också för nästa. Därför gäller den för alla \(n\ge1\).
+= Formeln gäller för \(n=1\), och om den gäller för \(n=p\) gäller den för \(n=p+1\). Enligt induktionsprincipen är \(a_n=4\cdot3^{n-1}-2\) för alla \(n\ge1\).
+## 2.173
+? Vilken term får du när du sätter in \(a_1\) i formeln?
+# Den rekursiva formeln ger nästa term ur den föregående
+$ a_2=11-4=7
+$ a_3=7-4=3
+$ a_4=3-4=-1
+$ a_5=-1-4=-5
+$ a_6=-5-4=-9
+= \(a_6=-9\).
+## 2.174
+? Vilken term får du när du sätter in \(a_1\) i formeln?
+# Den rekursiva formeln ger nästa term ur den föregående
+$ a_2=4\cdot4=16
+$ a_3=4\cdot16=64
+$ a_4=4\cdot64=256
+$ a_5=4\cdot256=1 024
+= 4, 16, 64, 256 och 1 024.
+## 2.175
+? Hur kommer man från en term till nästa? Vad behövs mer för att talföljden ska vara bestämd?
+# En rekursiv formel har ett startvärde och en regel för nästa term
+Varje term är 3 mindre än den föregående.
+$ a_1=12,\qquad a_{n+1}=a_n-3
+= \(a_1=12\) och \(a_{n+1}=a_n-3\).
+## 2.176
+? Hur kommer man från en term till nästa? Vad behövs mer för att talföljden ska vara bestämd?
+# En rekursiv formel har ett startvärde och en regel för nästa term
+Varje term är 3 gånger så stor som den föregående.
+$ a_1=2,\qquad a_{n+1}=3a_n
+= \(a_1=2\) och \(a_{n+1}=3a_n\).
+## 2.177
+? Vilka två termer behöver du för att beräkna \(a_3\)?
+# Varje ny term fås av de två föregående
+$ a_3=2\cdot2+1=5
+$ a_4=2\cdot5+2=12
+$ a_5=2\cdot12+5=29
+$ a_6=2\cdot29+12=70
+= \(a_6=70\).
+## 2.178
+? Vad händer med saldot under ett år? I vilken ordning händer det?
+a)
+# En rekursiv formel har ett startvärde och en regel för nästa term
+Räntan 4 % ger förändringsfaktorn 1,04. Därefter sätts 1 200 kr in.
+$ S_0=5 000,\qquad S_{n+1}=1,04S_n+1 200
+= \(S_0=5 000\) och \(S_{n+1}=1,04S_n+1 200\).
+b)
+# Den rekursiva formeln ger nästa term ur den föregående
+$ S_1=1,04\cdot5 000+1 200=6 400
+$ S_2=1,04\cdot6 400+1 200=7 856
+$ S_3=1,04\cdot7 856+1 200=9 370,24
+= \(S_3=9 370,24\) kr.
+## 2.201
+? Vilken term får du när du sätter in \(a_0\) i formeln?
+# Den rekursiva formeln ger nästa term ur den föregående
+$ a_1=0,9\cdot100=90
+$ a_2=0,9\cdot90=81
+$ a_3=0,9\cdot81=72,9
+= \(a_3=72,9\).
+## 2.202
+? Vilket värde har \(n\) när du beräknar \(a_2\)?
+# Sätt in den föregående termen och dess nummer
+$ a_2=2+2\cdot1=4
+$ a_3=4+2\cdot2=8
+$ a_4=8+2\cdot3=14
+$ a_5=14+2\cdot4=22
+= \(a_5=22\).
+## 2.641
+? Vilken sorts talföljd är det? Kan du komma fram till \(a_{1000}\) utan att räkna ut alla termer?
+# Aritmetisk talföljd: \(a_n=a_1+(n-1)d\)
+Varje term är 6 större än den föregående, så \(d=6\).
+$ a_{1000}=4+(1 000-1)\cdot6=5 998
+= \(a_{1000}=5 998\).
+## 2.642
+? Vilken sorts talföljd är det? Kan du komma fram till \(a_{873}\) utan att räkna ut alla termer?
+# Geometrisk talföljd: \(a_n=a_1\cdot k^{n-1}\)
+Varje term är 1,01 gånger så stor som den föregående, så \(k=1,01\).
+$ a_{873}=0,01\cdot1,01^{873-1}\approx58,6
+= \(a_{873}\approx58,6\).
+## 2.643
+? Hur stor andel av medlemmarna finns kvar efter ett år? Hur många tillkommer?
+# Skriv en rekursiv formel
+Varje år finns 80 % kvar och 5 000 tillkommer.
+$ a_1=50 000,\qquad a_{n+1}=0,80a_n+5 000
+a)
+# Den rekursiva formeln ger nästa term ur den föregående
+$ a_2=0,80\cdot50 000+5 000=45 000
+$ a_3=0,80\cdot45 000+5 000=41 000
+$ a_4=0,80\cdot41 000+5 000=37 800
+$ a_5=0,80\cdot37 800+5 000=35 240
+= 35 240 medlemmar.
+b)
+# Gränsvärdet ändras inte från ett steg till nästa
+Kalla gränsvärdet \(N\).
+$ N=0,80N+5 000
+$ 0,20N=5 000
+$ N=25 000
+= 25 000 medlemmar.
+## 2.644
+? Hur stor andel av kloret finns kvar efter en vecka? Hur mycket tillsätts?
+# Skriv en rekursiv formel
+Varje vecka finns 60 % kvar och 300 g tillsätts.
+$ a_1=900,\qquad a_{n+1}=0,60a_n+300
+a)
+# Den rekursiva formeln ger nästa term ur den föregående
+$ a_2=0,60\cdot900+300=840
+$ a_3=0,60\cdot840+300=804
+= 804 g.
+b)
+# Gränsvärdet ändras inte från ett steg till nästa
+Kalla gränsvärdet \(N\).
+$ N=0,60N+300
+$ 0,40N=300
+$ N=750
+= 750 g.
+## 2.645
+? Skriv en rekursiv formel. Vilket antal ändras inte från ett år till nästa?
+# Skriv en rekursiv formel
+Varje år finns 90 % av träden kvar och 800 planteras.
+$ a_1=9 000,\qquad a_{n+1}=0,90a_n+800
+# Gränsvärdet ändras inte från ett steg till nästa
+Kalla gränsvärdet \(N\).
+$ N=0,90N+800
+$ 0,10N=800
+$ N=8 000
+= 8 000 träd.
+## 2.646
+? Vad händer med skulden under ett år? I vilken ordning händer det?
+# Skriv en rekursiv formel
+Räntan 4,0 % ger förändringsfaktorn 1,04. Därefter betalar Harald 8 675 kr.
+$ a_0=150 000,\qquad a_{n+1}=1,04a_n-8 675
+# Den rekursiva formeln ger nästa term ur den föregående
+$ a_1=1,04\cdot150 000-8 675=147 325
+$ a_2=1,04\cdot147 325-8 675=144 543
+$ a_3=1,04\cdot144 543-8 675\approx141 650
+= Cirka 141 650 kr.
+## 2.647
+? Vad händer med skulden under en månad? I vilken ordning händer det?
+# Skriv en rekursiv formel
+Räntan 0,75 % ger förändringsfaktorn 1,0075. Därefter betalas 91,37 kr.
+$ a_0=2 000,\qquad a_{n+1}=1,0075a_n-91,37
+# Den rekursiva formeln ger nästa term ur den föregående
+$ a_1=1,0075\cdot2 000-91,37=1 923,63
+$ a_2=1,0075\cdot1 923,63-91,37\approx1 846,69
+= Cirka 1 846,69 kr.
+## 2.648
+? Hur stor är skulden under det år då räntan beräknas?
+a)
+# Bestäm skulden under år 3
+Då har Stina amorterat två gånger.
+$ 80 000-2\cdot8 000=64 000
+# Betalningen är amortering plus ränta
+$ 8 000+0,030\cdot64 000=9 920
+= 9 920 kr.
+b)
+# Bestäm skulden under år 10
+Bara den sista amorteringen på 8 000 kr återstår.
+# Betalningen är amortering plus ränta
+$ 8 000+0,030\cdot8 000=8 240
+= 8 240 kr.
+c)
+# Bestäm den första och den sista betalningen
+$ 8 000+0,030\cdot80 000=10 400
+$ 8 000+0,030\cdot8 000=8 240
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+$ S_{10}=\frac{10(10 400+8 240)}{2}=93 200
+= 93 200 kr.
+## 2.700
+? Vad får du när du sätter in startvärdet i formeln?
+a)
+# Den rekursiva formeln ger nästa term ur den föregående
+$ B_1=1,15\cdot3 000-200=3 250
+$ B_2=1,15\cdot3 250-200=3 537,50
+$ B_3=1,15\cdot3 537,50-200\approx3 868
+Skulden växer eftersom räntan är större än betalningen.
+= Cirka 3 868 kr.
+b)
+# Den rekursiva formeln ger nästa term ur den föregående
+$ p_1=1,03\cdot2 000+20=2 080
+$ p_2=1,03\cdot2 080+20=2 162,4
+$ p_3=1,03\cdot2 162,4+20\approx2 247,3
+$ p_4=1,03\cdot2 247,3+20\approx2 335
+= Cirka 2 335 öringar.

@@ -1,0 +1,808 @@
+## 2.116
+? Var är \(f'(x)\) noll? Undersök sedan derivatans tecken på båda sidor om varje nollställe.
+# Nollproduktmetoden: \(3(x+1)(x-2)=0\)
+En produkt är noll när någon faktor är noll. Det ger \(x=-1\) och \(x=2\).
+# Pröva ett värde i varje intervall
+$ f'(-2)=3\cdot(-1)\cdot(-4)=12\gt0
+$ f'(0)=3\cdot1\cdot(-2)=-6\lt0
+$ f'(3)=3\cdot4\cdot1=12\gt0
+# Teckentabell för \(f'(x)=3(x+1)(x-2)\)
+% + -1 - 2 +
+# Tolka teckenbytena
+Från + till − vid \(x=-1\): där vänder grafen från uppåt till nedåt, alltså en maximipunkt. Från − till + vid \(x=2\): där finns en minimipunkt.
+## 2.135
+? Minustecknet framför produkten påverkar alla tecken. Pröva ett tal i varje intervall.
+# Nollställen till \(f'(x)=-x(x-4)\)
+$ -x(x-4)=0\quad\Rightarrow\quad x=0\ \text{ eller }\ x=4
+# Pröva ett värde i varje intervall
+$ f'(-1)=-(-1)\cdot(-5)=-5\lt0
+$ f'(1)=-1\cdot(-3)=3\gt0
+$ f'(5)=-5\cdot1=-5\lt0
+# Teckentabellen visar var grafen vänder
+% - 0 + 4 -
+Grafen går nedåt, uppåt och nedåt igen. Dalen ligger vid \(x=0\) och toppen vid \(x=4\).
+## 2.140
+? Vilket tecken har \(x+1\) och \(x-3\) i de tre intervallen? Multiplicera tecknen.
+# Nollställen till \(f'(x)=(x+1)(x-3)\)
+Faktorerna är noll för \(x=-1\) och \(x=3\).
+# Tecknet är produkten av faktorernas tecken
+För \(x\lt-1\) är båda faktorerna negativa, så produkten är positiv.
+För \(-1\lt x\lt3\) är \(x+1\) positiv och \(x-3\) negativ, så produkten är negativ.
+För \(x\gt3\) är båda positiva.
+# Sammanfatta i en teckentabell
+% + -1 - 3 +
+## 2.145
+? Kan faktorn \((x-2)^2\) bli negativ? Vilken faktor bestämmer då derivatans tecken?
+# Nollställen till \(f'(x)=x(x-2)^2\)
+Derivatan är noll när \(x=0\) eller \(x-2=0\), alltså för \(x=0\) och \(x=2\).
+# En kvadrat är aldrig negativ: \((x-2)^2\ge0\)
+Därför har \(f'(x)\) samma tecken som faktorn \(x\), utom i \(x=2\) där derivatan är noll.
+# Teckentabell
+% - 0 + 2 +
+# Teckenbyte ger extrempunkt, inget teckenbyte ger terrasspunkt
+Vid \(x=0\) går derivatan från − till +, så där finns en minimipunkt. Vid \(x=2\) är derivatan positiv på båda sidor, så där finns en terrasspunkt.
+## 2.150
+? Tangenten är horisontell vid \(x=-2\) och \(x=2\). Är derivatan positiv eller negativ mellan dem?
+# Kontrollera nollställena till \(f'(x)=4-x^2\)
+$ 4-x^2=0\quad\Leftrightarrow\quad x^2=4\quad\Leftrightarrow\quad x=\pm2
+# Pröva ett värde i varje intervall
+$ f'(-3)=4-9=-5\lt0
+$ f'(0)=4\gt0
+$ f'(3)=4-9=-5\lt0
+# Teckentabell
+% - -2 + 2 -
+Vid \(x=-2\) byter derivatan från − till +, och vid \(x=2\) från + till −.
+## 2.151
+? Lös \(x^2-4x+3=0\) och undersök derivatans tecken mellan och utanför nollställena.
+# Lös \(f'(x)=0\) med pq-formeln
+$ x^2-4x+3=0\quad\Rightarrow\quad x=2\pm\sqrt{4-3}=2\pm1
+Nollställena är \(x=1\) och \(x=3\).
+# Pröva ett värde i varje intervall
+$ f'(0)=3\gt0
+$ f'(2)=4-8+3=-1\lt0
+$ f'(4)=16-16+3=3\gt0
+# Teckentabell
+% + 1 - 3 +
+Kontroll: grafen till \(f'\) är en parabel som öppnar uppåt. Den ligger under \(x\)-axeln mellan nollställena.
+## 2.155
+? Byter faktorn \(x^2\) tecken vid \(x=0\)? Jämför med faktorn \(x-3\).
+# Nollställen till \(f'(x)=x^2(x-3)\)
+Derivatan är noll när \(x^2=0\) eller \(x-3=0\), alltså för \(x=0\) och \(x=3\).
+# Faktorn \(x-3\) bestämmer tecknet
+Eftersom \(x^2\ge0\) är derivatan negativ när \(x\lt3\), utom i \(x=0\), och positiv när \(x\gt3\).
+# Teckentabell
+% - 0 - 3 +
+Vid \(x=0\) avtar funktionen på båda sidor, så punkten är en terrasspunkt. Vid \(x=3\) vänder grafen uppåt, så där finns en minimipunkt.
+## 2.206
+? Bryt ut \(4x\) ur derivatan. Du får tre nollställen.
+# Derivera term för term: \(D(x^n)=nx^{n-1}\)
+$ f'(x)=4x^3-8x
+# Bryt ut \(4x\) och lös \(f'(x)=0\)
+$ 4x(x^2-2)=0\quad\Rightarrow\quad x=0\ \text{ eller }\ x=\pm\sqrt2
+# Teckentabell
+Pröva till exempel \(f'(-2)=-16\), \(f'(-1)=4\), \(f'(1)=-4\) och \(f'(2)=16\).
+% - -\sqrt2 + 0 - \sqrt2 +
+# Beräkna \(y\)-koordinaterna med \(f(x)\)
+$ f(0)=0
+$ f(\pm\sqrt2)=(\sqrt2)^4-4\cdot(\sqrt2)^2=4-8=-4
+## 2.236
+? Vad händer med \(C\) när du deriverar? Ställ sedan upp skillnaden mellan funktionsvärdena.
+# Derivatan av en konstant är noll
+$ f_C'(x)=3x^2-3=3(x-1)(x+1)
+\(C\) finns inte kvar i derivatan.
+# Lös \(f_C'(x)=0\)
+Nollställena är \(x=-1\) och \(x=1\) för alla värden på \(C\).
+% f_C x: + -1 - 1 +
+Derivatan byter tecken i båda, så de är extrempunkter.
+# Beräkna funktionsvärdena
+$ f_C(-1)=-1+3+C=C+2
+$ f_C(1)=1-3+C=C-2
+# Det vertikala avståndet: \(f_C(-1)-f_C(1)\)
+$ (C+2)-(C-2)=4
+\(C\) tar ut sig. Grafen flyttas bara uppåt eller nedåt när \(C\) ändras.
+## 2.244
+? Derivera och jämför \(f_C'(x)\) för olika värden på \(C\).
+# Derivera: konstanten \(C\) försvinner
+$ f_C'(x)=4x^3-8x=4x(x^2-2)
+# Lös \(f_C'(x)=0\)
+$ x=0\ \text{ eller }\ x^2=2\quad\Rightarrow\quad x=0\ \text{ eller }\ x=\pm\sqrt2
+# Teckentabell
+% f_C x: - -\sqrt2 + 0 - \sqrt2 +
+# Konstanten flyttar bara grafen i höjdled
+Alla funktioner \(f_C\) har samma derivata. Därför får de samma nollställen och samma teckentabell. \(C\) påverkar bara punkternas \(y\)-koordinater.
+## 2.265
+? Hur stor är tangentens lutning i punkten? Växer eller avtar grafen före och efter punkten?
+# Horisontell tangent betyder \(f'(1)=0\)
+I en terrasspunkt är tangenten horisontell. Grafen till \(f'\) når alltså \(x\)-axeln vid \(x=1\).
+# Funktionen växer på båda sidor om punkten
+Lutningen är positiv både före och efter \(x=1\). Derivatan byter därför inte tecken.
+# Grafen till \(f'\) vänder på \(x\)-axeln
+Den kommer uppifrån, når axeln vid \(x=1\) och går uppåt igen. Den tangerar axeln men korsar den inte.
+## 2.269
+? Pröva ett tal strax under och ett tal strax över 0 i derivatan.
+# Nollställen till \(f'(x)=x^2(x-3)\)
+$ x^2=0\ \text{ eller }\ x-3=0\quad\Rightarrow\quad x=0\ \text{ eller }\ x=3
+# Vad händer vid \(x=0\)?
+$ f'(-1)=1\cdot(-4)=-4\lt0
+$ f'(1)=1\cdot(-2)=-2\lt0
+Faktorn \(x^2\) är positiv på båda sidor om 0. Därför är derivatan negativ både före och efter, och funktionen fortsätter att avta. Punkten är en terrasspunkt.
+# Vad händer vid \(x=3\)?
+$ f'(4)=16\cdot1=16\gt0
+Derivatan går från negativ till positiv. Där finns en minimipunkt.
+# Sammanfatta i en teckentabell
+% - 0 - 3 +
+## 2.271
+? En terrasspunkt har horisontell tangent. Kan \(f'(x)\) bli noll?
+# Derivera
+$ f'(x)=3x^2+0,04
+# En kvadrat är aldrig negativ: \(3x^2\ge0\)
+$ f'(x)\ge0,04\gt0
+Derivatans minsta värde är 0,04. Den blir aldrig noll.
+# En terrasspunkt kräver \(f'(x)=0\)
+Grafen har ingen horisontell tangent och därför ingen terrasspunkt. Vid \(x=0\) är lutningen bara 0,04. Det ser horisontellt ut på grafritaren.
+= Nej, Noah har inte rätt. Derivatan är minst 0,04 och blir aldrig noll, så grafen har ingen terrasspunkt.
+## 2.275
+? Pröva till exempel \(x=-1\), \(x=1\) och \(x=5\) i derivatan.
+# Pröva ett värde i varje intervall
+$ f'(-1)=-1\cdot(-5)=5\gt0
+$ f'(1)=1\cdot(-3)=-3\lt0
+$ f'(5)=5\cdot1=5\gt0
+# Teckentabell för \(f'(x)=x(x-4)\)
+% + 0 - 4 +
+# Teckenbytena avgör typen
+Vid \(x=0\) slutar funktionen att växa och börjar avta. Vid \(x=4\) är det tvärtom.
+## 2.276
+? Tangenten är horisontell där derivatan är noll. Vilken av faktorerna kan byta tecken?
+# Horisontell tangent: \(f'(x)=0\)
+$ (x-1)^2(x+2)=0\quad\Rightarrow\quad x=1\ \text{ eller }\ x=-2
+# Faktorn \(x+2\) bestämmer tecknet
+\((x-1)^2\) är aldrig negativ. Derivatan är därför negativ för \(x\lt-2\) och positiv för \(x\gt-2\), utom i \(x=1\) där den är noll.
+# Teckentabell
+% - -2 + 1 +
+Vid \(x=-2\) byter derivatan från − till +. Vid \(x=1\) sker inget teckenbyte.
+## 2.277
+? Tänk dig en graf som går nedåt fram till \(x=1\) och sedan uppåt. Måste den vara rund i botten?
+# Derivatans tecken visar hur grafen går
+\(f'(x)\lt0\) betyder att \(f\) avtar före \(x=1\). \(f'(x)\gt0\) betyder att \(f\) växer efter \(x=1\).
+# Grafen vänder vid \(x=1\)
+Om grafen hänger ihop i punkten har den ett lokalt minimum där.
+# Derivatan behöver inte finnas i punkten
+Ett exempel är \(f(x)=|x-1|\). Den har lutningen −1 före och 1 efter \(x=1\). I punkten har grafen en spets, så \(f'(1)\) är inte definierad.
+## 2.278
+? Hur går grafen före \(x=2\) och hur går den efter?
+# Funktionen växer på båda sidor
+\(f'(x)\gt0\) för \(x\lt2\) och för \(x\gt2\).
+# En extrempunkt kräver att derivatan byter tecken
+% + 2 +
+Vid \(x=2\) finns inget teckenbyte. Grafen planar ut och fortsätter sedan uppåt. Det är en terrasspunkt.
+= Nej. Derivatan byter inte tecken vid \(x=2\), så punkten är ingen extrempunkt utan en terrasspunkt.
+## 2.280
+? Vad blir \((x-2)^2\) för tal strax under och strax över 2?
+# Derivatan är noll vid \(x=2\)
+$ f'(2)=(2-2)^2=0
+Tangenten är alltså horisontell där.
+# En kvadrat är aldrig negativ: \((x-2)^2\ge0\)
+$ f'(1)=(-1)^2=1\gt0
+$ f'(3)=1^2=1\gt0
+Funktionen växer både före och efter \(x=2\).
+# Inget teckenbyte ger ingen extrempunkt
+% + 2 +
+## 2.281
+? Var är derivatan noll? Avgör sedan om den är positiv eller negativ i de tre intervallen.
+# Nollställen till \(f'(x)=(x+2)(x-4)\)
+Faktorerna är noll för \(x=-2\) och \(x=4\).
+# Pröva ett värde i varje intervall
+$ f'(-3)=-1\cdot(-7)=7\gt0
+$ f'(0)=2\cdot(-4)=-8\lt0
+$ f'(5)=7\cdot1=7\gt0
+# Teckentabell
+% + -2 - 4 +
+Funktionen växer, avtar mellan nollställena och växer sedan igen.
+## 2.283
+? Rita en enkel kurva med en dal vid \(x=-2\) och en topp vid \(x=3\). När går den uppåt?
+# Minimipunkt: grafen går nedåt och sedan uppåt
+Vid \(x=-2\) byter \(f'(x)\) från negativ till positiv.
+# Maximipunkt: grafen går uppåt och sedan nedåt
+Vid \(x=3\) byter \(f'(x)\) från positiv till negativ.
+# Teckentabell för \(f'(x)\)
+% - -2 + 3 -
+## 2.284
+? Undersök varje faktor för sig. Vad blir \(f_a'(x)\) om du sätter in \(a=-2\)?
+# Fall 1: \(a\ne-2\) ger två nollställen
+$ (x-a)^2(x+2)=0\quad\Rightarrow\quad x=a\ \text{ eller }\ x=-2
+# Kvadraten \((x-a)^2\) byter inte tecken
+Derivatan har samma tecken som \(x+2\). Vid \(x=a\) sker inget teckenbyte, så där finns en terrasspunkt. Vid \(x=-2\) byter derivatan från − till +, så där finns en minimipunkt.
+# Fall 2: \(a=-2\) ger ett enda nollställe
+$ f_{-2}'(x)=(x+2)^2(x+2)=(x+2)^3
+Uttrycket \((x+2)^3\) är negativt för \(x\lt-2\) och positivt för \(x\gt-2\).
+% f_{-2} x: - -2 +
+Terrasspunkten har försvunnit. Kvar finns bara minimipunkten vid \(x=-2\).
+= Om \(a\ne-2\) finns en terrasspunkt vid \(x=a\) och en minimipunkt vid \(x=-2\). Om \(a=-2\) finns bara en punkt med horisontell tangent, minimipunkten vid \(x=-2\).
+## 2.376
+? Glöm inte minustecknet framför. Pröva till exempel \(x=-4\), \(x=0\) och \(x=2\).
+# Horisontell tangent: \(f'(x)=0\)
+$ -(x-1)^2(x+3)=0\quad\Rightarrow\quad x=1\ \text{ eller }\ x=-3
+# Pröva ett värde i varje intervall
+$ f'(-4)=-(-5)^2\cdot(-1)=25\gt0
+$ f'(0)=-(-1)^2\cdot3=-3\lt0
+$ f'(2)=-1^2\cdot5=-5\lt0
+# Teckentabell
+% + -3 - 1 -
+Vid \(x=-3\) byter derivatan från + till −. Vid \(x=1\) är den negativ på båda sidor.
+## 2.377
+? Är derivatan positiv eller negativ strax före och strax efter 0? Gör samma sak vid 2.
+# Tangenten är horisontell där \(x(x-2)^2=0\)
+Det händer vid \(x=0\) och \(x=2\).
+# Vid \(x=0\)
+$ f'(-1)=-1\cdot(-3)^2=-9\lt0
+$ f'(1)=1\cdot(-1)^2=1\gt0
+Grafen går från nedåt till uppåt. Där finns en minimipunkt.
+# Vid \(x=2\)
+$ f'(3)=3\cdot1^2=3\gt0
+Derivatan är positiv på båda sidor. Grafen planar ut och fortsätter uppåt, så punkten är en terrasspunkt.
+## 2.381
+? Skriv om derivatan med konjugatregeln och läs av nollställena.
+# Konjugatregeln: \(4-x^2=(2+x)(2-x)\)
+Derivatan är noll för \(x=-2\) och \(x=2\).
+# Parabeln \(y=4-x^2\) öppnar nedåt
+Den ligger ovanför \(x\)-axeln mellan nollställena och under axeln utanför dem.
+# Teckentabell
+% - -2 + 2 -
+Från − till + ger en minimipunkt och från + till − en maximipunkt.
+## 2.382
+? Tangenten är horisontell där derivatan är noll. Vilken faktor kan bli negativ?
+# Lös \((x+1)^2(x-2)=0\)
+Nollställena är \(x=-1\) och \(x=2\).
+# Faktorn \(x-2\) bestämmer tecknet
+\((x+1)^2\) är positiv på båda sidor om \(x=-1\). Derivatan är därför negativ för \(x\lt2\), utom i \(x=-1\), och positiv för \(x\gt2\).
+# Teckentabell
+% - -1 - 2 +
+## 2.383
+? Vid vilka \(x\)-värden ändras grafens riktning?
+# Fyll i derivatans tecken
+Derivatan är positiv före 0, negativ mellan 0 och 2 och positiv efter 2.
+% + 0 - 2 +
+# Växande och sedan avtagande ger en maximipunkt
+Det händer vid \(x=0\).
+# Avtagande och sedan växande ger en minimipunkt
+Det händer vid \(x=2\).
+## 2.417
+? Bryt ut \(4x\) ur derivatan och använd konjugatregeln.
+a)
+# Derivera och bryt ut \(4x\)
+$ f'(x)=4x^3-16x=4x(x^2-4)
+# Konjugatregeln: \(x^2-4=(x-2)(x+2)\)
+$ 4x(x-2)(x+2)=0\quad\Rightarrow\quad x=0,\ x=2\ \text{ eller }\ x=-2
+= \(x=-2\), \(x=0\) och \(x=2\).
+b)
+# Pröva ett värde i varje intervall
+$ f'(-3)=-108+48=-60\lt0
+$ f'(-1)=-4+16=12\gt0
+$ f'(1)=4-16=-12\lt0
+$ f'(3)=108-48=60\gt0
+# Teckentabell för \(f'(x)=4x(x-2)(x+2)\)
+% - -2 + 0 - 2 +
+= Minimipunkter vid \(x=-2\) och \(x=2\) och en maximipunkt vid \(x=0\).
+## 2.419
+? Derivatan är en andragradsfunktion med två nollställen. Var ligger dess graf under \(x\)-axeln?
+# Nollställen till \(f'(x)=(x+2)(x-1)\)
+Derivatan är noll för \(x=-2\) och \(x=1\).
+# Parabeln öppnar uppåt eftersom \(x^2\)-termen är positiv
+Derivatan är negativ mellan nollställena och positiv utanför dem.
+# Teckentabell
+% + -2 - 1 +
+## 2.521
+? Vad är det minsta värde som \(f'(x)\) kan få?
+# Derivera
+$ f'(x)=3x^2+3
+# En kvadrat är aldrig negativ: \(3x^2\ge0\)
+$ f'(x)\ge3\gt0
+Derivatan är alltid minst 3 och blir aldrig noll.
+# En extrempunkt kräver att \(f'(x)=0\)
+Funktionen växer för alla \(x\) och har inga extrempunkter.
+= Nej, Jaana har inte rätt. \(f'(x)=3x^2+3\) är positiv för alla \(x\), så funktionen har inga extrempunkter.
+## 2.524
+? Parallella tangenter har samma lutning. Utveckla \(f(x)\) och jämför \(f'(a)\) med \(f'(3a)\).
+# Multiplicera ihop två faktorer
+$ (x-a)(x-3a)=x^2-4ax+3a^2
+# Multiplicera med \(x-2a\) och samla termerna
+$ (x-2a)(x^2-4ax+3a^2)=x^3-6ax^2+11a^2x-6a^3
+$ f(x)=ax^3-6a^2x^2+11a^3x-6a^4
+# Derivera med \(a\) som konstant
+$ f'(x)=3ax^2-12a^2x+11a^3
+# Jämför lutningarna i \(x=a\) och \(x=3a\)
+$ f'(a)=3a^3-12a^3+11a^3=2a^3
+$ f'(3a)=27a^3-36a^3+11a^3=2a^3
+Lutningarna är lika för alla \(a\gt0\). Tangenterna är alltså parallella.
+## 2.527
+? Vilken lutning har grafen vid \(x=0\)? Beräkna \(f'(0)\).
+# Derivera
+$ f'(x)=3x^2+0,3
+# En terrasspunkt kräver \(f'(x)=0\)
+$ 3x^2+0,3=0\quad\Leftrightarrow\quad x^2=-0,1
+Ekvationen saknar reella lösningar, eftersom en kvadrat inte kan vara negativ.
+# Därför ser grafen nästan horisontell ut
+$ f'(0)=0,3
+Lutningen är liten vid \(x=0\), men den är inte noll.
+= Nej, Peder har inte rätt. Derivatan är minst 0,3 och blir aldrig noll, så grafen har ingen terrasspunkt.
+## 2.533
+? Hur många gånger kan en graf som hela tiden går uppåt skära \(x\)-axeln? Tänk också på vad som händer långt till vänster och långt till höger.
+# Växande funktion: högst ett nollställe
+Eftersom \(f'(x)\gt0\) för alla \(x\) växer funktionen hela tiden. Grafen kan då inte komma tillbaka till \(x\)-axeln när den väl har passerat den.
+# Polynomet har udda grad
+Ett polynom av jämn grad vänder någonstans och kan inte växa för alla \(x\). Därför är graden udda, och koefficienten för den högsta potensen är positiv.
+# Grafen går från \(-\infty\) till \(\infty\)
+$ f(x)\to-\infty\ \text{ när }\ x\to-\infty
+$ f(x)\to\infty\ \text{ när }\ x\to\infty
+Grafen till ett polynom är sammanhängande. Den måste alltså passera \(x\)-axeln minst en gång.
+# Högst ett och minst ett nollställe
+Det finns alltså exakt ett.
+## 3.37
+? Vilken faktor kan inte bli negativ? Glöm inte minustecknet framför.
+# Nollställen till \(f'(x)=-(x+1)^2(x-3)\)
+Derivatan är noll för \(x=-1\) och \(x=3\).
+# Tecknet bestäms av \(-(x-3)\)
+\((x+1)^2\) är aldrig negativ. Uttrycket \(-(x-3)\) är positivt för \(x\lt3\) och negativt för \(x\gt3\).
+# Teckentabell
+% + -1 + 3 -
+Funktionen växer på båda sidor om \(x=-1\). Därför är den växande ända fram till \(x=3\).
+## 3.56
+# Derivera med \(a\) som konstant
+$ f'(x)=3x^2-3a=3(x^2-a)
+Derivatan är noll när \(x^2=a\).
+# Fall 1: \(a\gt0\)
+Ekvationen har två lösningar, \(x=\pm\sqrt a\).
+% + -\sqrt{a} - \sqrt{a} +
+Grafen har två extrempunkter.
+# Fall 2: \(a=0\)
+$ f'(x)=3x^2
+Derivatan är noll vid \(x=0\) men positiv på båda sidor. Punkten är en terrasspunkt, inte en extrempunkt.
+# Fall 3: \(a\lt0\)
+Ekvationen \(x^2=a\) saknar reella lösningar. Då finns inga extrempunkter.
+## 3.61
+? Pröva tal på båda sidor om varje nollställe. Vid vilket av dem behåller derivatan sitt tecken?
+# Nollställen till \(f'(x)=(x-1)^2(x+2)\)
+$ x-1=0\ \text{ eller }\ x+2=0\quad\Rightarrow\quad x=1\ \text{ eller }\ x=-2
+# Pröva ett värde i varje intervall
+$ f'(-3)=(-4)^2\cdot(-1)=-16\lt0
+$ f'(0)=(-1)^2\cdot2=2\gt0
+$ f'(2)=1^2\cdot4=4\gt0
+# Teckentabell
+% - -2 + 1 +
+Funktionen går från avtagande till växande vid \(x=-2\). Vid \(x=1\) växer den på båda sidor.
+## 3.69
+? Dela in tallinjen i intervallen \(x\lt0\), \(0\lt x\lt2\) och \(x\gt2\). Vilket tecken har derivatan i varje intervall?
+# Nollställen till \(f'(x)=x(x-2)^2\)
+Nollproduktmetoden ger \(x=0\) och \(x=2\).
+# Faktorernas tecken
+Faktorn \(x\) är negativ för \(x\lt0\) och positiv för \(x\gt0\). Faktorn \((x-2)^2\) är positiv i alla tre intervallen.
+# Teckentabell
+% - 0 + 2 +
+# Motivering
+Derivatan byter tecken vid \(x=0\), så punkten är en extrempunkt. Den byter inte tecken vid \(x=2\), så punkten är en terrasspunkt.
+## 3.85
+? Vad är det minsta värde som \(x^2+1\) kan få?
+# Derivatan är alltid positiv: \(x^2+1\ge1\)
+Eftersom \(x^2\ge0\) är derivatan minst 1. Funktionen växer därför för alla \(x\).
+# En extrempunkt kräver \(f'(x)=0\)
+$ x^2+1=0\quad\Leftrightarrow\quad x^2=-1
+Ekvationen saknar reella lösningar, så det finns inga extrempunkter.
+## 3.91
+? Pröva till exempel \(x=-4\), \(x=-1\) och \(x=1\) i derivatan.
+# Nollställen till \(f'(x)=-x(x+3)^2\)
+Derivatan är noll för \(x=0\) och \(x=-3\).
+# Pröva ett värde i varje intervall
+$ f'(-4)=4\cdot(-1)^2=4\gt0
+$ f'(-1)=1\cdot2^2=4\gt0
+$ f'(1)=-1\cdot4^2=-16\lt0
+# Teckentabell
+% + -3 + 0 -
+Vid \(x=-3\) växer funktionen på båda sidor. Vid \(x=0\) går den från växande till avtagande.
+## 3.117
+# Derivera
+$ f'(x)=3x^2-12x+9
+# Dela med 3 och lös \(f'(x)=0\) med pq-formeln
+$ x^2-4x+3=0\quad\Rightarrow\quad x=2\pm\sqrt{4-3}=2\pm1
+Nollställena är \(x=1\) och \(x=3\).
+# Teckentabell
+Pröva till exempel \(f'(0)=9\), \(f'(2)=-3\) och \(f'(4)=9\).
+% + 1 - 3 +
+# Beräkna \(y\)-koordinaterna med \(f(x)\)
+$ f(1)=1-6+9+1=5
+$ f(3)=27-54+27+1=1
+= Maximipunkt \((1, 5)\) och minimipunkt \((3, 1)\).
+## 3.206
+? Måste en graf vända där tangenten är horisontell? Tänk på \(f(x)=(x-4)^3\).
+# \(f'(4)=0\) betyder horisontell tangent
+Det säger inget om hur grafen går före och efter \(x=4\).
+# En extrempunkt kräver också ett teckenbyte
+Derivatan måste gå från + till − eller från − till +.
+# Motexempel: \(f(x)=(x-4)^3\)
+$ f'(x)=3(x-4)^2
+Derivatan är noll vid \(x=4\) men positiv på båda sidor. Där finns en terrasspunkt och ingen extrempunkt.
+## 3.207
+? Var är \((x-1)(x+3)\) positivt och var är det negativt?
+# Nollställen till \(f'(x)=(x-1)(x+3)\)
+Derivatan är noll för \(x=1\) och \(x=-3\).
+# Pröva ett värde i varje intervall
+$ f'(-4)=-5\cdot(-1)=5\gt0
+$ f'(0)=-1\cdot3=-3\lt0
+$ f'(2)=1\cdot5=5\gt0
+# Teckentabell
+% + -3 - 1 +
+Från + till − vid \(x=-3\) ger en maximipunkt. Från − till + vid \(x=1\) ger en minimipunkt.
+## 3.214
+? Jämför derivatans tecken för \(x=-1\), \(x=1\) och \(x=3\).
+# Nollställen till \(f'(x)=x^2(x-2)\)
+Derivatan är noll för \(x=0\) och \(x=2\).
+# Pröva ett värde i varje intervall
+$ f'(-1)=1\cdot(-3)=-3\lt0
+$ f'(1)=1\cdot(-1)=-1\lt0
+$ f'(3)=9\cdot1=9\gt0
+# Teckentabell
+% - 0 - 2 +
+Funktionen avtar på båda sidor om \(x=0\). Vid \(x=2\) vänder grafen uppåt.
+## 3.215
+? Vad är derivatan i en extrempunkt? Använd det för \(x=2\).
+# Derivera med \(a\) som konstant
+$ f'(x)=3x^2+2ax
+# I extrempunkten är \(f'(2)=0\)
+$ 3\cdot2^2+2a\cdot2=0
+$ 12+4a=0\quad\Leftrightarrow\quad a=-3
+# Lös \(f'(x)=0\) med \(a=-3\)
+$ 3x^2-6x=3x(x-2)=0\quad\Rightarrow\quad x=0\ \text{ eller }\ x=2
+% + 0 - 2 +
+# Beräkna \(y\)-koordinaterna med \(f(x)=x^3-3x^2\)
+$ f(0)=0
+$ f(2)=8-12=-4
+= \(a=-3\). Funktionen har maximipunkten \((0, 0)\) och minimipunkten \((2, -4)\).
+## 3.219
+# Derivera med \(a\) som konstant
+$ f_a'(x)=3x^2-3a^2
+# Lös \(f_a'(x)=0\)
+$ 3x^2=3a^2\quad\Leftrightarrow\quad x^2=a^2\quad\Leftrightarrow\quad x=\pm a
+# Teckentabell när \(a\gt0\)
+% f_a x: + -a - a +
+# Beräkna extremvärdena
+$ f_a(-a)=-a^3+3a^3=2a^3
+$ f_a(a)=a^3-3a^3=-2a^3
+# Skillnaden mellan extremvärdena
+$ 2a^3-(-2a^3)=4a^3
+= Extrempunkterna har \(x\)-koordinaterna \(-a\) och \(a\). Skillnaden mellan extremvärdena är \(2a^3-(-2a^3)=4a^3\).
+## 3.223
+? Skriv om \(x^2-1\) med konjugatregeln och undersök tecknet i de tre intervallen.
+# Konjugatregeln: \(x^2-1=(x-1)(x+1)\)
+Derivatan är noll för \(x=1\) och \(x=-1\).
+# Pröva ett värde i varje intervall
+$ f'(-2)=4-1=3\gt0
+$ f'(0)=0-1=-1\lt0
+$ f'(2)=4-1=3\gt0
+# Teckentabell
+% + -1 - 1 +
+## 3.225
+? Ligger grafen till \(f'\) över eller under \(x\)-axeln strax före och strax efter \(x=0\)?
+# Avläs derivatan: \(f'(0)=0\)
+Grafen till \(f\) har alltså horisontell tangent vid \(x=0\).
+# Derivatagrafen ligger ovanför \(x\)-axeln på båda sidor
+Då är \(f'(x)\gt0\) både före och efter, och funktionen \(f\) växer på båda sidor.
+% + 0 +
+# Inget teckenbyte ger en terrasspunkt
+Grafen planar ut vid \(x=0\) och fortsätter sedan uppåt.
+## 3.227
+? Vilket tecken har faktorn \(x\) respektive \((x-4)^2\) på båda sidor om varje nollställe?
+# En kvadrat är aldrig negativ: \((x-4)^2\ge0\)
+Derivatan har därför samma tecken som faktorn \(x\), utom i \(x=4\) där den är noll.
+# Teckentabell för \(f'(x)=x(x-4)^2\)
+% - 0 + 4 +
+# Tolka tabellen
+Vid \(x=0\) går grafen från nedåt till uppåt. Vid \(x=4\) går den uppåt på båda sidor.
+## 3.229
+? Vilken lutning har grafen till \(f\) i terrasspunkten, strax före den och strax efter den?
+# Terrasspunkten ger \(f'(0)=0\)
+Tangenten är horisontell, så grafen till \(f'\) når \(x\)-axeln i origo.
+# \(f\) växer på båda sidor
+Därför är \(f'(x)\) positiv strax före och strax efter \(x=0\).
+# Grafen till \(f'\) tangerar \(x\)-axeln
+Eftersom \(f\) är en tredjegradsfunktion är \(f'\) en andragradsfunktion. Dess graf är en parabel som öppnar uppåt och har sin minimipunkt i origo.
+# Nollstället är dubbelt
+En andragradsfunktion som bara når \(x\)-axeln i origo kan skrivas \(f'(x)=kx^2\). Faktorn \(x\) finns med två gånger.
+## 3.231
+a)
+# Derivera och lös \(f'(x)=0\)
+$ f'(x)=3x^2-3=3(x-1)(x+1)
+Nollställena är \(x=-1\) och \(x=1\).
+# Teckentabell
+% + -1 - 1 +
+# Beräkna \(y\)-koordinaterna med \(f(x)\)
+$ f(-1)=-1+3=2
+$ f(1)=1-3=-2
+= Maximipunkten är \((-1, 2)\) och minimipunkten är \((1, -2)\).
+b)
+# Tangeringspunkten
+$ f(0)=0
+# Lutningen är derivatans värde: \(k=f'(0)\)
+$ k=3\cdot0^2-3=-3
+# Sätt in i \(y=kx+m\)
+Tangenten går genom origo, så \(m=0\).
+$ y=-3x
+= \(y=-3x\).
+## 3.235
+# Derivera och bryt ut \(4x\)
+$ f_a'(x)=4x^3-4ax=4x(x^2-a)
+# Lös \(f_a'(x)=0\) när \(a\gt0\)
+$ x=0\ \text{ eller }\ x^2=a\quad\Rightarrow\quad x=0\ \text{ eller }\ x=\pm\sqrt a
+# Teckentabell
+% f_a x: - -\sqrt{a} + 0 - \sqrt{a} +
+# Beräkna funktionsvärdena
+$ f_a(0)=0
+$ f_a(\pm\sqrt a)=a^2-2a\cdot a=-a^2
+# Avståndet i \(x\)-led mellan minimipunkterna
+$ \sqrt a-(-\sqrt a)=2\sqrt a
+= Maximipunkt \((0, 0)\) och minimipunkter \((-\sqrt a, -a^2)\) och \((\sqrt a, -a^2)\). Avståndet i \(x\)-led mellan minimipunkterna är \(\sqrt a-(-\sqrt a)=2\sqrt a\).
+## 3.239
+? Byter derivatan tecken vid \(x=2\)? Pröva en tredjegradsfunktion som exempel.
+# Funktionen växer på båda sidor om \(x=2\)
+Eftersom \(f'(x)\gt0\) både före och efter \(x=2\) är funktionen växande för alla \(x\).
+# Horisontell tangent utan teckenbyte
+% + 2 +
+Punkten är en terrasspunkt.
+# Ett exempel: \(f(x)=(x-2)^3\)
+$ f'(x)=3(x-2)^2
+Derivatan är noll vid \(x=2\) och positiv för alla andra \(x\).
+= \(f\) är växande för alla \(x\). Punkten vid \(x=2\) är ingen extrempunkt utan en terrasspunkt. Ett exempel är \(f(x)=(x-2)^3\).
+## 3.249
+# Derivera: \(\dfrac{a^2}{x}=a^2x^{-1}\)
+$ f_a'(x)=a-\frac{a^2}{x^2}
+# Lös \(f_a'(x)=0\)
+$ a=\frac{a^2}{x^2}\quad\Leftrightarrow\quad x^2=a
+# Fall 1: \(a\gt0\) ger \(x=\pm\sqrt a\)
+Derivatan är positiv när \(x^2\gt a\) och negativ när \(x^2\lt a\). Vid \(x=-\sqrt a\) byter den från + till −, alltså en maximipunkt. Vid \(x=\sqrt a\) byter den från − till +, alltså en minimipunkt.
+# Beräkna funktionsvärdena
+$ f_a(\sqrt a)=a\sqrt a+\frac{a^2}{\sqrt a}=a\sqrt a+a\sqrt a=2a\sqrt a
+$ f_a(-\sqrt a)=-2a\sqrt a
+# Fall 2: \(a\lt0\)
+Ekvationen \(x^2=a\) saknar reella lösningar. Då finns inga extrempunkter.
+= Om \(a\gt0\) finns maximipunkten \((-\sqrt a, -2a\sqrt a)\) och minimipunkten \((\sqrt a, 2a\sqrt a)\). Om \(a\lt0\) finns inga extrempunkter.
+## 3.261
+? Lös \(f'(x)=0\). Undersök sedan om derivatan byter tecken vid varje nollställe.
+# Horisontell tangent: \(f'(x)=0\)
+$ x^2(x+2)=0\quad\Rightarrow\quad x=0\ \text{ eller }\ x=-2
+# Pröva ett värde i varje intervall
+$ f'(-3)=9\cdot(-1)=-9\lt0
+$ f'(-1)=1\cdot1=1\gt0
+$ f'(1)=1\cdot3=3\gt0
+# Teckentabell
+% - -2 + 0 +
+Vid \(x=-2\) byter derivatan tecken. Vid \(x=0\) är den positiv på båda sidor.
+## 3.265
+? Horisontell tangent finns där derivatagrafen når \(x\)-axeln. Korsar den axeln i båda punkterna?
+# Horisontell tangent: \(f'(x)=0\)
+Derivatagrafen når \(x\)-axeln vid \(x=-2\) och \(x=1\).
+# Vid \(x=-2\) korsar derivatagrafen axeln
+Derivatan går från negativ till positiv. Grafen till \(f\) har därför en minimipunkt.
+# Vid \(x=1\) finns faktorn \((x-1)^2\)
+Den är positiv på båda sidor om 1. Derivatagrafen tangerar axeln men korsar den inte. Funktionen \(f\) växer både före och efter, så punkten är en terrasspunkt.
+# Teckentabell
+% - -2 + 1 +
+## 3.279
+# En terrasspunkt kräver \(f'(x)=0\)
+Tangenten måste vara horisontell i punkten.
+# Derivera
+$ f'(x)=3x^2+0,04
+# Derivatan har minsta värdet 0,04
+$ 3x^2\ge0\quad\Rightarrow\quad f'(x)\ge0,04\gt0
+Derivatan blir aldrig noll. Grafen växer hela tiden, även om lutningen är mycket liten nära \(x=0\).
+= Nej, grafen har ingen terrasspunkt. Derivatan är minst 0,04 och blir aldrig noll.
+## 3.335
+? Vilken andragradsfunktion har derivatan \(2x-6\)? Använd \(f(1)=4\) för att bestämma konstanttermen.
+# Sök en funktion med derivatan \(2x-6\)
+Derivatan av \(x^2\) är \(2x\) och derivatan av \(6x\) är 6. En konstant \(C\) har derivatan 0.
+$ f(x)=x^2-6x+C
+# Bestäm \(C\) med \(f(1)=4\)
+$ 1-6+C=4\quad\Leftrightarrow\quad C=9
+Funktionen är alltså \(f(x)=x^2-6x+9\).
+# Lös \(f'(x)=0\)
+$ 2x-6=0\quad\Leftrightarrow\quad x=3
+% - 3 +
+# Beräkna \(y\)-koordinaten
+$ f(3)=9-18+9=0
+= Minimipunkten är \((3, 0)\).
+## 3.359
+? Derivera och lös \(f'(x)=0\). Pröva sedan ett tal i varje intervall för att få derivatans tecken.
+a)
+# Derivera
+$ f'(x)=3x^2-6x-9
+# Dela med 3 och använd pq-formeln
+$ x^2-2x-3=0\quad\Rightarrow\quad x=1\pm\sqrt{1+3}=1\pm2
+= \(x=-1\) och \(x=3\).
+b)
+# Pröva ett värde i varje intervall
+$ f'(-2)=12+12-9=15\gt0
+$ f'(0)=-9\lt0
+$ f'(4)=48-24-9=15\gt0
+# Fyll i tecknen för \(f'(x)\)
+% + -1 - 3 +
+= \(f'(x)\) är positiv för \(x\lt-1\), negativ för \(-1\lt x\lt3\) och positiv för \(x\gt3\).
+c)
+# Teckenbytena visar var punkterna finns
+Från + till − vid \(x=-1\) ger en maximipunkt. Från − till + vid \(x=3\) ger en minimipunkt.
+# Beräkna \(y\)-koordinaterna med \(f(x)\)
+$ f(-1)=-1-3+9+5=10
+$ f(3)=27-27-27+5=-22
+= Maximipunkt \((-1, 10)\) och minimipunkt \((3, -22)\).
+## 3.364
+# Derivera med \(a\) som konstant
+$ f_a'(x)=3x^2-3a
+# Lös \(f_a'(x)=0\)
+$ x^2=a\quad\Leftrightarrow\quad x=\pm\sqrt a
+# Teckentabell
+% f_a x: + -\sqrt{a} - \sqrt{a} +
+# Beräkna extremvärdena: \((\sqrt a)^3=a\sqrt a\)
+$ f_a(-\sqrt a)=-a\sqrt a+3a\sqrt a=2a\sqrt a
+$ f_a(\sqrt a)=a\sqrt a-3a\sqrt a=-2a\sqrt a
+# Skillnaden mellan maximi- och minimivärdet
+$ 2a\sqrt a-(-2a\sqrt a)=4a\sqrt a
+= Extrempunkterna har \(x\)-koordinaterna \(-\sqrt a\) och \(\sqrt a\). Skillnaden är \(2a\sqrt a-(-2a\sqrt a)=4a\sqrt a\).
+## 3.365
+? Bryt ut \(4x\) ur derivatan. Pröva sedan ett tal i varje intervall för att få derivatans tecken.
+a)
+# Derivera och bryt ut \(4x\)
+$ f'(x)=4x^3-16x=4x(x^2-4)
+# Nollproduktmetoden: \(4x=0\) eller \(x^2-4=0\)
+$ x=0\ \text{ eller }\ x=\pm2
+= \(x=-2\), \(x=0\) och \(x=2\).
+b)
+# Pröva ett värde i varje intervall
+$ f'(-3)=-12\cdot5=-60\lt0
+$ f'(-1)=-4\cdot(-3)=12\gt0
+$ f'(1)=4\cdot(-3)=-12\lt0
+$ f'(3)=12\cdot5=60\gt0
+# Fyll i tecknen för \(f'(x)\)
+% - -2 + 0 - 2 +
+= \(f'(x)\) är negativ för \(x\lt-2\), positiv för \(-2\lt x\lt0\), negativ för \(0\lt x\lt2\) och positiv för \(x\gt2\).
+c)
+# Teckenbytena visar var punkterna finns
+Från − till + vid \(x=\pm2\) ger minimipunkter. Från + till − vid \(x=0\) ger en maximipunkt.
+# Beräkna \(y\)-koordinaterna med \(f(x)\)
+$ f(\pm2)=16-32=-16
+$ f(0)=0
+= Maximipunkt \((0, 0)\) och minimipunkter \((-2, -16)\) och \((2, -16)\).
+## 3.368
+? Tangenten är horisontell vid tre \(x\)-värden. Vilket av dem kommer från en faktor i kvadrat?
+# Horisontell tangent: \(4x(x-1)^2(x+2)=0\)
+Någon faktor måste vara noll. Det ger \(x=0\), \(x=1\) och \(x=-2\).
+# Pröva ett värde i varje intervall
+$ f'(-3)=-12\cdot16\cdot(-1)=192\gt0
+$ f'(-1)=-4\cdot4\cdot1=-16\lt0
+$ f'(0,5)=2\cdot0,25\cdot2,5=1,25\gt0
+$ f'(2)=8\cdot1\cdot4=32\gt0
+# Teckentabell
+% + -2 - 0 + 1 +
+## 3.369
+? Bryt ut \(x\) ur derivatan och titta efter en kvadrat. Pröva sedan ett tal i varje intervall.
+a)
+# Derivera term för term
+$ f'(x)=x^3-4x^2+4x
+# Bryt ut \(x\) och använd kvadreringsregeln
+$ x(x^2-4x+4)=x(x-2)^2
+Derivatan är noll när \(x=0\) eller \(x-2=0\).
+= \(x=0\) och \(x=2\).
+b)
+# Pröva ett värde i varje intervall
+$ f'(-1)=-1\cdot(-3)^2=-9\lt0
+$ f'(1)=1\cdot(-1)^2=1\gt0
+$ f'(3)=3\cdot1^2=3\gt0
+# Fyll i tecknen för \(f'(x)\)
+% - 0 + 2 +
+= \(f'(x)\) är negativ för \(x\lt0\), positiv för \(0\lt x\lt2\) och positiv för \(x\gt2\).
+c)
+# Bara vid \(x=0\) byter derivatan tecken
+Från − till + ger en minimipunkt. Vid \(x=2\) är derivatan positiv på båda sidor, så där finns en terrasspunkt.
+# Beräkna \(y\)-koordinaten
+$ f(0)=0
+= Minimipunkt \((0, 0)\). Funktionen har ingen maximipunkt.
+## 3.370
+a)
+# Konjugatregeln: \(x^2-4=(x-2)(x+2)\)
+$ f'(x)=-4x(x-2)(x+2)
+Nollställena är \(x=-2\), \(x=0\) och \(x=2\).
+# Pröva ett värde i varje intervall
+$ f'(-3)=12\cdot5=60\gt0
+$ f'(-1)=4\cdot(-3)=-12\lt0
+$ f'(1)=-4\cdot(-3)=12\gt0
+$ f'(3)=-12\cdot5=-60\lt0
+b)
+# Teckentabell för \(f'(x)=-4x(x^2-4)\)
+% + -2 - 0 + 2 -
+Derivatan byter tecken i alla tre nollställena.
+## 3.512
+# Derivatan är noll där tangenten är horisontell: \(f'(x)=0\)
+Leta efter toppar och dalar i grafen till \(f\).
+# Avläs de tre punkterna
+Tangenten är horisontell vid \(x\approx-1,4\), \(x=0\) och \(x\approx1,4\).
+## 3.513
+? Har grafen till \(x^3\) någon punkt med horisontell tangent?
+# Derivera \(f(x)=x^3\)
+$ f'(x)=3x^2
+$ f'(0)=0
+Derivatan är noll vid \(x=0\).
+# Funktionen är ändå växande
+För alla andra \(x\) är \(3x^2\gt0\). Ett större \(x\) ger alltid ett större \(x^3\), även runt origo.
+# Slutsats
+En växande funktion kan ha derivatan noll i enstaka punkter. Här är punkten en terrasspunkt.
+= Nej. \(f(x)=x^3\) är växande för alla \(x\), men \(f'(0)=0\).
+## 3.514
+# Före \(x=0\) avtar funktionen
+Grafen går nedåt, så derivatan är negativ.
+# Efter \(x=0\) växer funktionen
+Grafen går uppåt, så derivatan är positiv.
+# Teckentabell för \(f'(x)\)
+% - 0 +
+I en terrasspunkt skulle derivatan ha samma tecken på båda sidor.
+## 3.643
+? Dela derivatan med 3 och lös \(f'(x)=0\). Undersök sedan tecknet i de tre intervallen.
+# Dela med 3 och lös \(f'(x)=0\) med pq-formeln
+$ x^2-4x+3=0\quad\Rightarrow\quad x=2\pm\sqrt{4-3}=2\pm1
+Nollställena är \(x=1\) och \(x=3\).
+# Pröva ett värde i varje intervall
+$ f'(0)=9\gt0
+$ f'(2)=12-24+9=-3\lt0
+$ f'(4)=48-48+9=9\gt0
+# Teckentabell
+% + 1 - 3 +
+## 3.755
+? Bryt ut \(3x\) ur derivatan. Undersök sedan tecknet på båda sidor om varje nollställe.
+# Derivera och bryt ut \(3x\)
+$ f'(x)=3x^2-6x=3x(x-2)
+Derivatan är noll för \(x=0\) och \(x=2\).
+# Pröva ett värde i varje intervall
+$ f'(-1)=3+6=9\gt0
+$ f'(1)=3-6=-3\lt0
+$ f'(3)=27-18=9\gt0
+# Teckentabell
+% + 0 - 2 +
+Derivatan byter tecken i båda nollställena. Därför finns ingen terrasspunkt.
+# Beräkna \(y\)-koordinaterna med \(f(x)\)
+$ f(0)=0
+$ f(2)=8-12=-4
+= Maximipunkt \((0, 0)\) och minimipunkt \((2, -4)\). Det finns ingen terrasspunkt.
+## 3.757
+? Lös \(3x^2=12\). Undersök sedan derivatans tecken på båda sidor om varje lösning.
+# Derivera
+$ f'(x)=3x^2-12
+# Lös \(f'(x)=0\)
+$ 3x^2=12\quad\Leftrightarrow\quad x^2=4\quad\Leftrightarrow\quad x=\pm2
+# Pröva ett värde i varje intervall
+$ f'(-3)=27-12=15\gt0
+$ f'(0)=-12\lt0
+$ f'(3)=27-12=15\gt0
+% + -2 - 2 +
+Derivatan byter tecken i båda nollställena. Därför finns ingen terrasspunkt.
+# Beräkna \(y\)-koordinaterna med \(f(x)\)
+$ f(-2)=-8+24=16
+$ f(2)=8-24=-16
+= Maximipunkt \((-2, 16)\) och minimipunkt \((2, -16)\). Det finns ingen terrasspunkt.
+## 3.739
+? Var är \(3x^2-6x\) noll? Pröva ett tal i varje intervall.
+# Derivera och bryt ut \(3x\)
+$ f'(x)=3x^2-6x=3x(x-2)
+# Nollproduktmetoden: \(3x=0\) eller \(x-2=0\)
+Derivatan är noll för \(x=0\) och \(x=2\).
+# Teckentabell
+Pröva till exempel \(f'(-1)=9\), \(f'(1)=-3\) och \(f'(3)=9\).
+% + 0 - 2 +
+# Beräkna \(y\)-koordinaterna med \(f(x)\)
+$ f(0)=7
+$ f(2)=8-12+7=3
+= Maximipunkt \((0, 7)\) och minimipunkt \((2, 3)\).
+## 3.772
+? Var ligger parabeln \(y=(x+2)(x-5)\) under \(x\)-axeln?
+# Nollställen till \(f'(x)=(x+2)(x-5)\)
+Derivatan är noll för \(x=-2\) och \(x=5\).
+# Funktionen avtar där \(f'(x)\lt0\)
+$ f'(0)=2\cdot(-5)=-10\lt0
+Derivatan är negativ mellan nollställena och positiv utanför dem.
+# Teckentabell
+% + -2 - 5 +
+Minimipunkten finns där derivatan går från − till +.
+= \(f\) är avtagande för \(-2\le x\le5\). Minimipunkten har \(x\)-koordinaten 5.

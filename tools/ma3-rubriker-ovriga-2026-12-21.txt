@@ -1,0 +1,509 @@
+## 1.01
+# Polynom: exponenterna är 0, 1, 2, …
+Variabeln får inte stå i en nämnare eller under ett rottecken.
+# Kontrollera varje uttryck
+A har exponenterna 4 och 1 och är ett polynom. D har exponenterna 3 och 2 och är också ett polynom.
+$ \text{B:}\quad\frac4x=4x^{-1}
+$ \text{C:}\quad\sqrt x=x^{1/2}
+Exponenterna \(-1\) och \(\frac12\) är inte tillåtna, så B och C är inte polynom.
+# Graden är den högsta exponenten
+A har graden 4 och konstanttermen 7. D har graden 3 och konstanttermen \(-6\).
+= A och D är polynom. A har graden 4 och konstanttermen 7. D har graden 3 och konstanttermen \(-6\).
+## 1.286
+# Polynom: exponenterna är 0, 1, 2, …
+A och C uppfyller det.
+$ \text{B:}\quad\frac1x=x^{-1}
+$ \text{D:}\quad x^{1/2}
+Exponenterna \(-1\) och \(\frac12\) är inte tillåtna, så B och D är inte polynom.
+# Graden är den högsta exponenten
+A har graden 5 och C har graden 4.
+## 1.04
+? Hur många gemensamma punkter har varje linje med kurvan i figuren?
+a)
+# En tangent berör kurvan i en punkt
+Linjen \(\ell\) berör kurvan i \(P\) och har samma riktning som kurvan där.
+= \(\ell\) är tangenten.
+b)
+# En sekant går genom två punkter på kurvan
+Linjen \(m\) går genom \(Q\) och \(R\).
+= \(m\) är sekanten.
+## 1.130
+? Hur många punkter på kurvan behövs för att bestämma varje linje? Vad visar linjernas lutning?
+# Sekant: två punkter på kurvan
+Lutningen är en ändringskvot. Den visar den genomsnittliga förändringen mellan punkterna.
+# Tangent: berör kurvan i en punkt
+Linjen har samma riktning som kurvan i punkten. Lutningen visar hur snabbt funktionen ändras just där.
+## 1.09
+? Vad blir täljaren och nämnaren om du sätter in \(x=3\)? Vilken regel passar för att faktorisera \(x^2-9\)?
+# Sätt in \(x=3\)
+$ \frac{3^2-9}{3-3}=\frac00
+Division med noll är inte definierad, så värdet går inte att räkna ut så.
+# Förkorta med konjugatregeln
+$ \frac{x^2-9}{x-3}=\frac{(x-3)(x+3)}{x-3}=x+3,\quad x\ne3
+# Bestäm gränsvärdet
+$ \lim_{x\to3}(x+3)=3+3=6
+= Gränsvärdet är 6. Nämnaren blir noll för \(x=3\), så det går inte att sätta in 3 direkt.
+## 1.139
+? Tänk på en funktion vars graf har ett hål för \(x=2\). Vad närmar sig funktionsvärdena där?
+# Välj en funktion med ett hål för \(x=2\)
+$ f(x)=\frac{x^2-4}{x-2}
+Nämnaren är noll för \(x=2\), så \(f(2)\) finns inte.
+# Förkorta med konjugatregeln
+$ f(x)=\frac{(x-2)(x+2)}{x-2}=x+2,\quad x\ne2
+# Bestäm gränsvärdet
+$ \lim_{x\to2}(x+2)=2+2=4
+Gränsvärdet beror på värdena nära \(x=2\), inte på värdet i \(x=2\).
+= Alva har fel. Till exempel saknar \(f(x)=\frac{x^2-4}{x-2}\) värde för \(x=2\), men \(\lim_{x\to2}f(x)=4\).
+## 1.148
+# Förkorta med konjugatregeln
+$ \frac{x^2-a^2}{x-a}=\frac{(x-a)(x+a)}{x-a}=x+a,\quad x\ne a
+# Bestäm gränsvärdet
+$ \lim_{x\to a}(x+a)=2a
+# Gränsvärdet ska vara 10
+$ 2a=10\quad\Leftrightarrow\quad a=5
+## 1.275
+? Följ grafen mot \(x=1\) från båda håll. Vilket \(y\)-värde närmar den sig?
+# Förkorta med konjugatregeln
+$ f(x)=\frac{(x-1)(x+1)}{x-1}=x+1,\quad x\ne1
+# Bestäm gränsvärdet
+$ \lim_{x\to1}(x+1)=1+1=2
+# Hålet påverkar inte gränsvärdet
+Gränsvärdet beror på funktionsvärdena nära \(x=1\). De närmar sig 2 från båda håll, även om det inte finns något värde för \(x=1\).
+## 1.422
+? Nämnaren närmar sig 0. Vad måste täljaren bli för \(x=2\) om gränsvärdet ska finnas?
+# Täljaren måste vara noll för \(x=2\)
+Annars finns inget gränsvärde, eftersom nämnaren är noll där. Täljaren har alltså faktorn \(x-2\).
+$ x^2+ax+b=(x-2)(x+c)
+# Förkorta och bestäm gränsvärdet
+$ \lim_{x\to2}\frac{(x-2)(x+c)}{x-2}=\lim_{x\to2}(x+c)=2+c
+# Gränsvärdet ska vara 5
+$ 2+c=5\quad\Leftrightarrow\quad c=3
+# Utveckla täljaren
+$ (x-2)(x+3)=x^2+x-6
+= \(a=1\) och \(b=-6\).
+## 1.155
+? Lägg till och dra bort en term så att du får en kvadrat minus en annan kvadrat.
+# Bilda en kvadrat: lägg till och dra bort \(4x^2\)
+$ x^4+4=x^4+4x^2+4-4x^2=(x^2+2)^2-(2x)^2
+# Konjugatregeln: \(a^2-b^2=(a-b)(a+b)\)
+$ x^4+4=(x^2+2-2x)(x^2+2+2x)
+# Kvadratkomplettera faktorerna
+$ x^2-2x+2=(x-1)^2+1
+$ x^2+2x+2=(x+1)^2+1
+En kvadrat är aldrig negativ, så båda faktorerna är minst 1. Produkten är därför alltid positiv.
+## 1.201
+? Vilken nämnare är noll för \(x=-1\)? Vilket värde kan ett bråk med konstant täljare aldrig få?
+# Definitionsmängden: nämnaren är noll bara för \(x=-1\)
+Faktorn \(x+1\) i nämnaren ger det.
+# Värdemängden: ett bråk med täljaren 1 är aldrig noll
+Bråket \(\frac{1}{x+1}\) kan få alla värden utom 0. Om vi lägger till 2 kan funktionen få alla värden utom 2.
+$ f(x)=\frac{1}{x+1}+2
+# Kontrollera att alla andra värden finns
+$ y=\frac{1}{x+1}+2\quad\Leftrightarrow\quad x=\frac{1}{y-2}-1
+För varje \(y\ne2\) finns alltså ett \(x\).
+= Till exempel \(f(x)=\frac{1}{x+1}+2\).
+## 1.257
+? Jämför graferna för till exempel \(a=0\), \(a=1\) och \(a=3\). När är nämnaren noll?
+# Jämför med \(y=\frac1x+2\)
+När \(x\) byts mot \(x-a\) flyttas grafen \(a\) steg åt höger. Om \(a\) är negativt flyttas den åt vänster.
+# Nämnaren får inte vara noll
+$ x-a=0\quad\Leftrightarrow\quad x=a
+= Grafen flyttas i sidled när \(a\) ändras. \(x=a\) ingår inte i definitionsmängden.
+## 1.204
+? Leta efter alla nämnare i uttrycket. Den stora nämnaren är själv ett uttryck som kan bli noll.
+# De små nämnarna får inte vara noll
+\(x\ne0\), \(x\ne-1\) och \(x\ne-2\).
+# Skriv den stora nämnaren som ett bråk
+$ \frac{x}{x+1}-\frac{1}{x+2}=\frac{x(x+2)-(x+1)}{(x+1)(x+2)}=\frac{x^2+x-1}{(x+1)(x+2)}
+# Den stora nämnaren får inte vara noll
+$ x^2+x-1=0\quad\Leftrightarrow\quad x=-\frac12\pm\sqrt{\frac14+1}=\frac{-1\pm\sqrt5}{2}
+# Alla nämnare är undersökta
+Uttrycket har tre små nämnare och en stor. Därför finns inga fler värden.
+= Uttrycket är inte definierat för \(x=0\), \(x=-1\), \(x=-2\) och \(x=\frac{-1\pm\sqrt5}{2}\).
+## 1.208
+? Vilket värde får varje funktion för \(x=3\)?
+# Förkorta med konjugatregeln
+$ f(x)=\frac{(x-3)(x+3)}{x-3}=x+3,\quad x\ne3
+# Jämför definitionsmängderna
+För \(x=3\) är nämnaren noll, så \(f(3)\) finns inte. Men \(g(3)=6\). Två funktioner är samma funktion bara om de också har samma definitionsmängd.
+= \(f\) är inte definierad för \(x=3\), men \(g(3)=6\). Grafen till \(f\) har ett hål i \((3, 6)\).
+## 1.420
+# Faktorisera täljaren och nämnaren
+$ x^2-4=(x-2)(x+2)
+$ x^2-x-2=(x-2)(x+1)
+# Nämnaren får inte vara noll
+\(x\ne2\) och \(x\ne-1\).
+# Förkorta med \(x-2\)
+$ \frac{(x-2)(x+2)}{(x-2)(x+1)}=\frac{x+2}{x+1}
+## 1.276
+? Pröva \(x\)-värden mycket nära 0 på båda sidor. Vilket tecken får \(\frac1x\)?
+# Från vänster är \(x\) negativt
+$ f(-0,01)=-100
+$ f(-0,001)=-1000
+# Från höger är \(x\) positivt
+$ f(0,01)=100
+$ f(0,001)=1000
+= Från vänster går \(f(x)\) mot \(-\infty\) och från höger mot \(\infty\).
+## 1.277
+# Ändringskvoten från 0 till \(h\)
+$ \frac{f(h)-f(0)}{h}=\frac{|h|}{h}
+# Fall 1: \(h\gt0\)
+$ \frac{|h|}{h}=\frac hh=1
+# Fall 2: \(h\lt0\)
+$ \frac{|h|}{h}=\frac{-h}{h}=-1
+# Tolka resultatet
+Lutningen är inte samma från båda håll. Därför finns ingen tangent i origo.
+## 3.51
+# Högergränsvärdet: \(x\gt0\)
+$ \frac{|x|}{x}=\frac xx=1
+# Vänstergränsvärdet: \(x\lt0\)
+$ \frac{|x|}{x}=\frac{-x}{x}=-1
+# Gränsvärdet finns bara om de är lika
+Här är \(1\ne-1\).
+## 2.672
+# Lutningen på varje sida om \(x=0\)
+$ x\lt0:\quad f(x)=-x\ \text{ har lutningen }-1
+$ x\gt0:\quad f(x)=x\ \text{ har lutningen }1
+# Derivatan finns bara om lutningarna är lika
+Här är \(-1\ne1\). Grafen har ett hörn för \(x=0\).
+= Nej. Lutningen är \(-1\) till vänster och 1 till höger, så \(f'(0)\) finns inte.
+## 2.16
+# Logaritmera båda leden
+För \(x\gt0\) är båda leden positiva.
+$ \ln\left(x^{\ln x}\right)=\ln\left(e^5\cdot x\right)
+# Logaritmlagarna: \(\ln a^b=b\ln a\) och \(\ln(ab)=\ln a+\ln b\)
+$ \ln x\cdot\ln x=5+\ln x
+# Sätt \(t=\ln x\) och lös med pq-formeln
+$ t^2-t-5=0
+$ t=\frac12\pm\sqrt{\frac14+5}=\frac{1\pm\sqrt{21}}{2}
+# Gå tillbaka till \(x=e^t\)
+$ x=e^{\frac{1\pm\sqrt{21}}{2}}
+= \(x=e^{\frac{1+\sqrt{21}}{2}}\approx16,3\) och \(x=e^{\frac{1-\sqrt{21}}{2}}\approx0,17\).
+## 2.144
+# Derivatan av \(a^t\) är \(a^t\cdot\ln a\)
+$ N'(t)=500\cdot2^t\cdot\ln2
+# Sätt in \(t=3\)
+$ N'(3)=500\cdot8\cdot\ln2\approx2773
+= \(N'(3)=4000\ln2\approx2773\) bakterier per timme.
+## 2.234
+a)
+# Derivatan av \(a^t\) är \(a^t\cdot\ln a\)
+$ N'(t)=800\cdot1,25^t\cdot\ln1,25
+# Sätt in \(t=4\)
+$ N'(4)=800\cdot1,25^4\cdot\ln1,25\approx436
+= Cirka 436.
+b)
+# Enheten är antalets enhet delat med tidens
+= Celler per timme.
+## 2.68
+? Förändringshastigheten är derivatan. Hur deriverar man \(e^{kt}\)?
+a)
+# Sätt in \(t=4\) i modellen
+$ M(4)=800e^{0,18\cdot4}\approx1644
+= Cirka 1644.
+b)
+# Derivatan av \(e^{kt}\) är \(k\cdot e^{kt}\)
+$ M'(t)=800\cdot0,18e^{0,18t}=144e^{0,18t}
+# Sätt in \(t=4\)
+$ M'(4)=144e^{0,72}\approx296
+# Tolka tecknet
+Derivatan är positiv, så mängden alger ökar.
+= Cirka 296 per timme. Tecknet är positivt, så mängden ökar.
+## 2.72
+? Förändringshastigheten är derivatan. Hur deriverar man \(e^{kt}\)?
+a)
+# Sätt in \(t=3\) i modellen
+$ M(3)=12e^{-0,22\cdot3}\approx6,2
+= Cirka 6,2.
+b)
+# Derivatan av \(e^{kt}\) är \(k\cdot e^{kt}\)
+$ M'(t)=12\cdot(-0,22)e^{-0,22t}=-2,64e^{-0,22t}
+# Sätt in \(t=3\)
+$ M'(3)=-2,64e^{-0,66}\approx-1,36
+# Tolka tecknet
+Derivatan är negativ, så mängden läkemedel minskar.
+= Cirka \(-1,36\) per timme. Tecknet är negativt, så mängden minskar.
+## 2.164
+? Hur snabbt mängden ökar är derivatan. Hur deriverar man \(3^t\)?
+# Derivatan av \(a^t\) är \(a^t\cdot\ln a\)
+$ M'(t)=1200\cdot3^t\cdot\ln3
+# Lös \(M'(t)=5000\)
+$ 3^t=\frac{5000}{1200\ln3}\approx3,793
+# Logaritmera båda leden
+$ t=\frac{\ln3,793}{\ln3}\approx1,21
+= Efter cirka 1,21 tidsenheter.
+## 2.257
+# Derivatan av \(e^{kx}\) är \(k\cdot e^{kx}\)
+$ f'(x)=Cke^{kx}=k\cdot f(x)
+# Villkoret \(f'(x)=f(x)\)
+$ k\cdot f(x)=f(x)
+\(f(x)\) är aldrig noll, eftersom \(C\ne0\) och \(e^{kx}\gt0\). Därför måste \(k=1\).
+= \(f(x)=Ce^x\), där \(C\) är vilket tal som helst utom 0.
+## 2.537
+? Vad händer med \(e^{-0,039t}\) när \(t\) blir stort? Jämför med rummets temperatur.
+# Undersök modellen när \(t\) blir stort
+\(e^{-0,039t}\) går mot 0.
+$ T(60)=95e^{-0,039\cdot60}\approx9
+Efter en timme ger modellen cirka 9 °C, och sedan närmar den sig 0 °C.
+# Jämför med verkligheten
+Kaffet kan inte bli kallare än rummet. Temperaturen bör närma sig 20 °C.
+= Den stämmer dåligt. Modellen närmar sig 0 °C, men kaffets temperatur närmar sig rummets 20 °C.
+## 2.73
+? Vad händer med sekanten när punkterna flyttas närmare varandra? Vad händer när en dator subtraherar två nästan lika tal?
+# Ett mindre \(h\) flyttar sekanten närmare tangenten
+Kvoten är lutningen för sekanten mellan \(x-h\) och \(x+h\). När punkterna närmar sig varandra närmar sig sekantens lutning tangentens lutning.
+# Ett mycket litet \(h\) ger avrundningsfel
+En räknare lagrar bara ett visst antal siffror. När \(f(x+h)\) och \(f(x-h)\) är nästan lika försvinner de flesta siffrorna i subtraktionen. Felet blir sedan stort när skillnaden delas med det mycket lilla talet \(2h\).
+## 2.136
+a)
+# Medelhastigheten är en ändringskvot: \(\frac{s(7)-s(4)}{7-4}\)
+$ s(7)=49+14=63
+$ s(4)=16+8=24
+$ \frac{63-24}{7-4}=13
+= 13 m/s.
+b)
+# Hastigheten är lägets derivata: \(s'(t)\)
+$ s'(t)=2t+2
+$ s'(4)=2\cdot4+2=10
+= 10 m/s.
+c)
+# Jämför intervall och tidpunkt
+Partikeln ökar farten. Därför är medelhastigheten under intervallet större än hastigheten i början av det.
+= 13 m/s är medelhastigheten från \(t=4\) till \(t=7\). 10 m/s är hastigheten just vid \(t=4\).
+## 2.166
+# En ändringskvot ger medelhastigheten
+Den beräknas som sträckan delad med tiden för ett helt intervall.
+# Derivatan ger hastigheten vid en tidpunkt
+När bilen bromsar ändras mätarens värde direkt. Den visar alltså hastigheten just då.
+## 2.201
+a)
+# Läs av punkterna i grafen
+\(P\) är \((1, -1)\) och \(Q\) är \((3, 3)\).
+# Lutningen: \(k=\frac{\Delta y}{\Delta x}\)
+$ k=\frac{3-(-1)}{3-1}=\frac42=2
+= \(k=2\).
+b)
+# Tolka sekantens lutning
+Mellan \(x=1\) och \(x=3\) ökar funktionsvärdet i genomsnitt med 2 när \(x\) ökar med 1.
+= Funktionens genomsnittliga förändringshastighet mellan \(x=1\) och \(x=3\).
+## 2.225
+# Symmetrisk ändringskvot: \(f'(a)\approx\frac{f(a+h)-f(a-h)}{2h}\)
+Här är \(a=2\) och \(h=0,1\).
+$ f'(2)\approx\frac{f(2,1)-f(1,9)}{2\cdot0,1}=\frac{4,41-3,61}{0,2}=4
+# Varför metoden är rimlig
+Kvoten är lutningen för en sekant genom två punkter mycket nära \(x=2\), en på varje sida. Den är därför nästan parallell med tangenten.
+= \(f'(2)\approx4\). Sekanten går genom två punkter nära \(x=2\), en på varje sida, och har nästan samma lutning som tangenten.
+## 2.190
+# Potensregeln: \(x^n\) har derivatan \(nx^{n-1}\)
+Exponenten ska minska med 1.
+$ -3-1=-4
+$ f'(x)=-3x^{-4}
+Hugo har fått exponenten \(-2\), alltså ökat den med 1.
+= Hugo har ökat exponenten med 1 i stället för att minska den. Rätt derivata är \(-3x^{-4}\).
+## 2.224
+# Derivatan av \(a^x\) är \(a^x\cdot\ln a\)
+$ f'(x)=a^x\cdot\ln a
+# Tangentens lutning: \(f'(0)=1,4\)
+$ a^0\cdot\ln a=1,4\quad\Leftrightarrow\quad\ln a=1,4
+$ a=e^{1,4}\approx4,06
+= \(a=e^{1,4}\approx4,06\).
+## 2.229
+# Derivatan av \(a^x\) är \(a^x\cdot\ln a\)
+Lutningen för \(x=0\) är alltså \(\ln a\).
+$ y=2^x:\quad\ln2\approx0,69
+$ y=e^x:\quad\ln e=1
+# Jämför graferna i punkten \((0, 1)\)
+Båda graferna går genom punkten. Den brantare av dem är \(y=e^x\).
+## 2.520
+# Derivatan av \(e^{kx}\) är \(k\cdot e^{kx}\)
+$ f'(x)=2e^{2x}
+# Förenkla kvoten
+$ \frac{f'(x)}{f(x)}=\frac{2e^{2x}}{e^{2x}}=2
+\(e^{2x}\) är aldrig noll, så det gäller för alla \(x\).
+= Ja, Tilde har rätt. Kvoten är 2 för alla \(x\).
+## 2.534
+# \(e^x\) är sin egen derivata
+$ f(x)=e^x\ \text{ ger }\ f'(x)=e^x
+# Multiplicera med en konstant \(C\)
+$ f(x)=Ce^x\ \text{ ger }\ f'(x)=Ce^x=f(x)
+\(C\) kan inte vara 0, eftersom \(f(x)\ne0\).
+## 3.87
+? Rita linjen. Vilka två trianglar bildas, och vilken av dem ligger under \(x\)-axeln?
+a)
+# En integral räknar arean under \(x\)-axeln som negativ
+Linjen skär \(x\)-axeln för \(x=2\). Det bildas två lika stora trianglar med basen 2 och höjden 2.
+$ \frac{2\cdot2}{2}=2
+$ \int_0^4(x-2)\,dx=-2+2=0
+= \(0\).
+b)
+# Geometrisk area: båda trianglarna räknas som positiva
+$ 2+2=4
+Svaren är olika eftersom den vänstra triangeln ligger under \(x\)-axeln. Den räknas som negativ i integralen men som positiv i arean.
+= 4 areaenheter.
+## 3.479
+? Var skär grafen \(x\)-axeln? Vilka delar räknas som negativa i integralen?
+# Beräkna integralen
+$ \int_{-3}^{3}(x^2-4)\,dx=\left[\frac{x^3}{3}-4x\right]_{-3}^{3}=-3-3=-6
+# Nollställen: \(x^2-4=0\)
+$ x=\pm2
+Grafen ligger under \(x\)-axeln mellan \(-2\) och 2 och över den i resten av intervallet.
+# Arean under \(x\)-axeln
+$ \int_{-2}^{2}(4-x^2)\,dx=\left[4x-\frac{x^3}{3}\right]_{-2}^{2}=\frac{16}{3}-\left(-\frac{16}{3}\right)=\frac{32}{3}
+# Arean över \(x\)-axeln
+$ \int_2^3(x^2-4)\,dx=\left[\frac{x^3}{3}-4x\right]_2^3=-3-\left(-\frac{16}{3}\right)=\frac73
+Den vänstra delen är lika stor, eftersom grafen är symmetrisk kring \(y\)-axeln.
+# Lägg ihop areorna
+$ A=\frac{32}{3}+2\cdot\frac73=\frac{46}{3}\approx15,3
+= Integralen är \(-6\). Arean är \(\frac{46}{3}\approx15,3\) areaenheter.
+## 3.761
+# Undersök symmetrin: \(f(-x)=f(x)\)
+$ f(-x)=-0,75(-x)^2+3=-0,75x^2+3=f(x)
+Grafen är symmetrisk kring \(y\)-axeln.
+# Tolka integralerna som areor
+Grafen ligger över \(x\)-axeln mellan \(-2\) och 2. Områdena till vänster och till höger om \(y\)-axeln är spegelbilder och har lika stora areor.
+## 3.759
+# Linjen är symmetrisk kring sitt nollställe
+Linjen ligger på olika sidor om \(x\)-axeln till vänster och till höger om \(x=3\).
+# Välj gränser lika långt från \(x=3\)
+Då bildas två lika stora trianglar, en över och en under \(x\)-axeln. Deras bidrag till integralen tar ut varandra.
+$ a=3-1=2
+$ b=3+1=4
+## 4.28
+# Välj \(a\) som bas och dra höjden \(h\) mot den
+$ T=\frac{ah}{2}
+# Uttryck höjden med sinus
+I den rätvinkliga triangeln med vinkeln \(C\) är \(b\) hypotenusa.
+$ \sin C=\frac hb\quad\Leftrightarrow\quad h=b\sin C
+# Sätt in höjden i areaformeln
+$ T=\frac{a\cdot b\sin C}{2}=\frac{ab\sin C}{2}
+## 4.129
+# Areasatsen: \(T=\frac{ab\sin C}{2}\)
+$ T=\frac{10\cdot14\cdot\sin C}{2}=70\sin C
+# Störst area när \(\sin C\) är störst
+\(\sin C\) är som störst 1, för \(C=90^\circ\).
+= Arean är störst när vinkeln är \(90^\circ\).
+## 4.133
+# Välj \(a\) som bas och dra höjden \(h\) mot den
+$ T=\frac{ah}{2}
+# Uttryck höjden med sinus
+I den rätvinkliga triangeln med vinkeln \(C\) är \(b\) hypotenusa.
+$ \sin C=\frac hb\quad\Leftrightarrow\quad h=b\sin C
+Om \(C\) är trubbig hamnar höjden utanför triangeln. Då är \(h=b\sin(180^\circ-C)\), som också är \(b\sin C\).
+# Sätt in höjden i areaformeln
+$ T=\frac{a\cdot b\sin C}{2}=\frac{ab\sin C}{2}
+= Höjden mot \(a\) är \(h=b\sin C\), så \(T=\frac{ah}{2}=\frac{ab\sin C}{2}\).
+## 4.139
+# Areasatsen: \(T=\frac{ab\sin C}{2}\)
+$ T=\frac{6\cdot10\cdot\sin C}{2}=30\sin C
+# \(\sin C\) är högst 1
+Arean kan därför vara högst 30 cm².
+= Nej. Den största möjliga arean är 30 cm².
+## 4.140
+# Höjden bildar en rätvinklig triangel utanför
+[G 4.140]
+Vinkeln i den triangeln är \(180^\circ-C\), och \(b\) är hypotenusa.
+$ \sin(180^\circ-C)=\frac hb\quad\Leftrightarrow\quad h=b\sin(180^\circ-C)
+# Enhetscirkeln: \(\sin(180^\circ-C)=\sin C\)
+$ h=b\sin C
+# Sätt in höjden i areaformeln
+$ T=\frac{ah}{2}=\frac{ab\sin C}{2}
+= Höjden är \(b\sin(180^\circ-C)=b\sin C\), så \(T=\frac{ab\sin C}{2}\) gäller även när \(C\) är trubbig.
+## 4.247
+# Areasatsen: \(T=\frac{ab\sin v}{2}\)
+$ T=\frac{5\cdot8\cdot\sin v}{2}=20\sin v
+# Pröva några vinklar
+$ v=10^\circ:\quad T=20\sin10^\circ\approx3,5
+$ v=90^\circ:\quad T=20\sin90^\circ=20
+$ v=170^\circ:\quad T=20\sin170^\circ\approx3,5
+# Störst area när \(\sin v\) är störst
+\(\sin v\) ökar upp till \(v=90^\circ\), där det är 1. Sedan minskar det.
+= Arean ökar fram till \(v=90^\circ\), där den är störst, 20 cm². Sedan minskar den.
+## 4.33
+# Areasatsen med varje vinkel
+$ T=\frac{bc\sin A}{2}=\frac{ac\sin B}{2}=\frac{ab\sin C}{2}
+# Multiplicera med 2 och dela med \(abc\)
+$ \frac{\sin A}{a}=\frac{\sin B}{b}=\frac{\sin C}{c}
+# Vänd på kvoterna
+Det går eftersom alla sidor och sinusvärden är positiva i en triangel.
+$ \frac{a}{\sin A}=\frac{b}{\sin B}=\frac{c}{\sin C}
+= De tre uttrycken för arean är lika. Delade med \(\frac{abc}{2}\) och vända ger de \(\frac{a}{\sin A}=\frac{b}{\sin B}=\frac{c}{\sin C}\).
+## 4.135
+# Areasatsen med varje vinkel
+$ T=\frac{bc\sin A}{2}=\frac{ac\sin B}{2}=\frac{ab\sin C}{2}
+# Multiplicera med 2 och dela med \(abc\)
+$ \frac{\sin A}{a}=\frac{\sin B}{b}=\frac{\sin C}{c}
+# Vänd på kvoterna
+Det går eftersom alla sidor och sinusvärden är positiva i en triangel.
+$ \frac{a}{\sin A}=\frac{b}{\sin B}=\frac{c}{\sin C}
+= De tre uttrycken för arean är lika. Delade med \(\frac{abc}{2}\) och vända ger de \(\frac{a}{\sin A}=\frac{b}{\sin B}=\frac{c}{\sin C}\).
+## 4.246
+? Bestäm den tredje vinkeln först. Vilken sida och vilken vinkel känner du till som ett par?
+# Triangelns vinkelsumma är \(180^\circ\)
+$ C=180^\circ-42^\circ-68^\circ=70^\circ
+# Sinussatsen: \(\frac{a}{\sin A}=\frac{b}{\sin B}\)
+$ b=\frac{7,5\cdot\sin68^\circ}{\sin42^\circ}\approx10,4
+$ c=\frac{7,5\cdot\sin70^\circ}{\sin42^\circ}\approx10,5
+Det stämmer med mätningen i det digitala verktyget.
+= \(b\approx10,4\) cm och \(c\approx10,5\) cm.
+## 4.76
+# Rita en likbent rätvinklig triangel med kateterna 1
+De två spetsiga vinklarna är lika stora, alltså \(45^\circ\).
+# Pythagoras sats ger hypotenusan
+$ c=\sqrt{1^2+1^2}=\sqrt2
+# Sinus och cosinus i triangeln
+$ \sin45^\circ=\frac{1}{\sqrt2}=\frac{\sqrt2}{2}
+$ \cos45^\circ=\frac{1}{\sqrt2}=\frac{\sqrt2}{2}
+## 4.250
+# Tangens: \(\tan v=\frac{\text{motstående katet}}{\text{närliggande katet}}\)
+Mastens höjd \(h\) är motstående katet och avståndet 35 m närliggande katet.
+$ \tan58^\circ=\frac{h}{35}
+$ h=35\cdot\tan58^\circ\approx56,0
+= Masten är cirka 56 m hög.
+## 4.168
+# Rita en triangel med vinklarna \(30^\circ\), \(60^\circ\) och \(90^\circ\)
+Kalla hypotenusan \(c\) och den kortaste kateten \(a\). Kateten \(a\) ligger mitt emot \(30^\circ\) och är närliggande till \(60^\circ\).
+# Bilda sinus och cosinus
+$ \sin30^\circ=\frac ac
+$ \cos60^\circ=\frac ac
+Båda kvoterna är samma, så värdena är lika.
+= Kateten mitt emot \(30^\circ\) är samma katet som ligger intill \(60^\circ\). Därför är \(\sin30^\circ=\cos60^\circ=\frac12\).
+## 4.186
+# Punkten för \(v\) är \((\cos v, \sin v)\)
+# Punkten för \(180^\circ-v\) är spegelbilden i \(y\)-axeln
+Då byter \(x\)-koordinaten tecken, medan \(y\)-koordinaten är oförändrad. Punkten är \((-\cos v, \sin v)\).
+# Jämför \(x\)-koordinaterna
+$ \cos(180^\circ-v)=-\cos v
+## 4.195
+# Använd att \(\sin^2v+\cos^2v=1\)
+$ \cos^2v=1-\left(\frac{12}{13}\right)^2=\frac{25}{169}
+$ \cos v=\pm\frac{5}{13}
+# Tecknet i andra kvadranten
+\(x\)-koordinaten är negativ där.
+$ \cos v=-\frac{5}{13}
+# Ett halvt varv till: båda koordinaterna byter tecken
+$ \cos(180^\circ+v)=-\cos v=\frac{5}{13}
+## 4.201
+# Enhetscirkeln: \(\cos v\) är \(x\) och \(\sin v\) är \(y\)
+Villkoret \(\sin v\le\cos v\) betyder \(y\le x\).
+# Lika stora värden på linjen \(y=x\)
+Linjen skär cirkeln för \(v=45^\circ\) och \(v=225^\circ\).
+# Välj rätt del av cirkeln
+Olikheten gäller på eller under linjen. Det är bågen från \(225^\circ\) via \(360^\circ\) till \(45^\circ\).
+= \(0^\circ\le v\le45^\circ\) eller \(225^\circ\le v\le360^\circ\).
+## 4.216
+# Tangens i enhetscirkeln: \(\tan v=\frac yx\)
+$ \tan40^\circ\approx\frac{0,64}{0,77}\approx0,83
+# Ett halvt varv till: båda koordinaterna byter tecken
+\(220^\circ=40^\circ+180^\circ\), så punkten ligger mitt emot punkten för \(40^\circ\).
+$ \tan220^\circ\approx\frac{-0,64}{-0,77}=\frac{0,64}{0,77}
+Minustecknen tar ut varandra, så kvoten blir densamma.
+= Båda koordinaterna byter tecken vid \(220^\circ\), så kvoten \(\frac yx\) blir densamma. \(\tan40^\circ\approx0,83\).
+## 4.242
+# \(\sin v\) är \(y\)-koordinaten i enhetscirkeln
+Lösningarna är skärningspunkterna mellan cirkeln och linjen \(y=a\).
+# Fall 1: \(a=1\) eller \(a=-1\)
+Linjen tangerar cirkeln. Det ger en lösning, \(v=90^\circ\) eller \(v=270^\circ\).
+# Fall 2: \(a=0\)
+Lösningarna är \(v=0^\circ\), \(v=180^\circ\) och \(v=360^\circ\), eftersom båda ändpunkterna ingår.
+# Fall 3: alla andra värden mellan \(-1\) och 1
+Linjen skär cirkeln i två punkter, så det finns två lösningar.

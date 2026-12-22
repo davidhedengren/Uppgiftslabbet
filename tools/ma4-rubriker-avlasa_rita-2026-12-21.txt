@@ -1,0 +1,424 @@
+## 4.06
+? \(|z-(1-i)|\) är ett avstånd. Mellan vilka punkter?
+# \(|z-z_0|\) är avståndet mellan punkterna \(z\) och \(z_0\)
+Punkterna ligger på avståndet 3 från \(1-i\), alltså från punkten \((1,-1)\).
+# Alla punkter på samma avstånd från en punkt bildar en cirkel
+$ (x-1)^2+(y+1)^2=9
+[G 4.06]
+## 4.10
+? \(|z-(2+i)|\) är ett avstånd. Mellan vilka punkter? På den reella axeln är \(z=x\).
+a)
+# \(|z-z_0|\) är avståndet mellan punkterna \(z\) och \(z_0\)
+Alla punkter ligger på avståndet 3 från \(2+i\).
+[G 4.10]
+= Punkterna bildar en cirkel med centrum i \((2,1)\) och radien 3.
+b)
+# På den reella axeln är imaginärdelen 0
+Cirkeln har ekvationen \((x-2)^2+(y-1)^2=9\). Sätt in \(y=0\).
+$ (x-2)^2+1=9
+$ (x-2)^2=8
+$ x=2\pm\sqrt8=2\pm2\sqrt2
+= \(z=2+2\sqrt2\) och \(z=2-2\sqrt2\).
+## 4.17
+# Sätt \(z=x+iy\) och använd avståndsformeln
+$ (x-2)^2+(y-1)^2=2^2\left((x+1)^2+y^2\right)
+# Utveckla och samla termerna
+$ x^2-4x+4+y^2-2y+1=4x^2+8x+4+4y^2
+$ 3x^2+12x+3y^2+2y=1
+$ x^2+4x+y^2+\frac{2y}{3}=\frac13
+# Kvadratkomplettera
+$ (x+2)^2-4+\left(y+\frac13\right)^2-\frac19=\frac13
+$ (x+2)^2+\left(y+\frac13\right)^2=\frac{40}{9}
+# Läs av medelpunkt och radie
+$ r=\sqrt{\frac{40}{9}}=\frac{2\sqrt{10}}{3}
+= Kurvan är en cirkel med medelpunkten \(\left(-2,-\frac13\right)\) och radien \(\frac{2\sqrt{10}}{3}\).
+## 4.18
+? \(|z-(1-2i)|\) är ett avstånd. Mellan vilka punkter? På den reella axeln är imaginärdelen 0.
+# \(|z-z_0|\) är avståndet mellan punkterna \(z\) och \(z_0\)
+Alla punkter ligger på avståndet 3 från \(1-2i\). De bildar en cirkel med centrum i \((1,-2)\) och radien 3.
+$ (x-1)^2+(y+2)^2=9
+[G 4.18]
+# På den reella axeln är \(y=0\)
+$ (x-1)^2+4=9
+$ (x-1)^2=5
+$ x=1\pm\sqrt5
+= En cirkel med centrum i \((1,-2)\) och radien 3. Den skär den reella axeln i \(1+\sqrt5\) och \(1-\sqrt5\).
+## 4.21
+# Sätt \(z=x+iy\) och använd avståndsformeln
+$ (x-2)^2+y^2=2^2\left((x+1)^2+y^2\right)
+# Utveckla och samla termerna
+$ x^2-4x+4+y^2=4x^2+8x+4+4y^2
+$ 3x^2+12x+3y^2=0
+$ x^2+4x+y^2=0
+# Kvadratkomplettera
+$ (x+2)^2-4+y^2=0
+$ (x+2)^2+y^2=4
+[G 4.21]
+= Lösningsmängden är en cirkel med ekvationen \((x+2)^2+y^2=4\). Centrum är \((-2,0)\) och radien är 2.
+## 4.315
+? Vilken figur ger det första villkoret? Uttryck \(y\) i \(x\) med det andra villkoret och sätt in.
+# Skriv villkoren med \(z=x+iy\)
+Det första villkoret är en cirkel med centrum i \((1,1)\) och radien 2. Det andra är en rät linje.
+$ (x-1)^2+(y-1)^2=4
+$ y=0,5x
+# Sätt in linjen i cirkelns ekvation
+$ (x-1)^2+(0,5x-1)^2=4
+$ 1,25x^2-3x-2=0
+$ x^2-2,4x-1,6=0
+# Använd pq-formeln
+$ x=1,2\pm\sqrt{1,44+1,6}
+$ x_1\approx2,944\qquad x_2\approx-0,544
+# Beräkna imaginärdelarna med \(y=0,5x\)
+$ y_1\approx1,472\qquad y_2\approx-0,272
+## 4.151
+a)
+# Konjugatet är spegelbilden i den reella axeln
+I figuren är \(z_1=-3+2i\).
+$ \overline{z_1}=-3-2i
+b)
+# Läs av \(z_2\) och räkna ut talet
+I figuren är \(z_2=2-2i\).
+$ z_2-2=-2i
+Talet ligger på den negativa imaginära axeln.
+c)
+# Skriv villkoret som en linje
+$ x=y-2
+$ y=x+2
+[G 4.151]
+## 4.152
+a)
+# Konjugatet är spegelbilden i den reella axeln
+I figuren är \(z_1=2+i\).
+$ \overline{z_1}=2-i
+= \(\overline{z_1}=2-i\).
+b)
+# Läs av \(z_2\) och räkna ut talet
+I figuren är \(z_2=-1+2i\).
+$ z_2+1=2i
+Talet ligger på den positiva imaginära axeln.
+= \(\frac{\pi}{2}\).
+c)
+# Skriv villkoret som en linje
+$ x-1=y
+$ y=x-1
+[G 4.152]
+= Alla punkter på linjen \(y=x-1\).
+## 4.155
+a)
+# Konjugatet är spegelbilden i den reella axeln
+I figuren är \(z_1=2+4i\).
+$ \overline{z_1}=2-4i
+b)
+# Läs av \(z_2\) och räkna ut talet
+I figuren är \(z_2=-3\).
+$ z_2+3+i=i
+Talet ligger på den positiva imaginära axeln.
+c)
+# \(|z-z_0|\) är avståndet mellan punkterna \(z\) och \(z_0\)
+Skriv \(|z+2i|\) som \(|z-(-2i)|\). Punkterna ligger på avståndet 3 från \(-2i\).
+[G 4.155]
+## 4.316
+? Vilken linje består av punkter som ligger lika långt från två givna punkter? Var skär den cirkeln \(|z|=3\)?
+# Sätt \(z=x+iy\) och använd avståndsformeln
+$ (x-2)^2+(y+1)^2=(x+1)^2+(y-2)^2
+$ -4x+4+2y+1=2x+1-4y+4
+$ y=x
+# Sätt in linjen i cirkelns ekvation \(x^2+y^2=9\)
+$ 2x^2=9
+$ x=\pm\sqrt{\frac92}=\pm\frac{3}{\sqrt2}=\pm\frac{3\sqrt2}{2}
+Eftersom \(y=x\) har imaginärdelen samma värde och samma tecken.
+= \(z=\frac{3\sqrt2}{2}+\frac{3\sqrt2}{2}i\) och \(z=-\frac{3\sqrt2}{2}-\frac{3\sqrt2}{2}i\).
+## 4.153
+a)
+# Konjugatet är spegelbilden i den reella axeln
+I figuren är \(z_1=-2-4i\).
+$ \overline{z_1}=-2+4i
+b)
+# Läs av \(z_2\) och räkna ut talet
+I figuren är \(z_2=3+3i\).
+$ z_2-3=3i
+Talet ligger på den positiva imaginära axeln.
+c)
+# Villkoret är en rät linje
+Linjen \(y=x+2\) har lutningen 1 och går genom \(2i\) och \(-2\).
+[G 4.153]
+## 4.78
+? Vilken figur ger det första villkoret? Uttryck \(y\) i \(x\) med det andra villkoret och sätt in.
+# Skriv villkoren med \(z=x+iy\)
+Det första villkoret är en cirkel med centrum i \((1,1)\) och radien \(\sqrt5\). Det andra är en rät linje.
+$ (x-1)^2+(y-1)^2=5
+$ y=2x
+# Sätt in linjen i cirkelns ekvation
+$ (x-1)^2+(2x-1)^2=5
+$ 5x^2-6x-3=0
+$ x^2-\frac{6x}{5}-\frac35=0
+# Använd pq-formeln
+$ x=\frac35\pm\sqrt{\frac{9}{25}+\frac{15}{25}}=\frac{3\pm2\sqrt6}{5}
+# Beräkna imaginärdelen med \(y=2x\)
+$ y=\frac{6\pm4\sqrt6}{5}
+= \(z_1=\frac{3+2\sqrt6}{5}+\frac{6+4\sqrt6}{5}i\) och \(z_2=\frac{3-2\sqrt6}{5}+\frac{6-4\sqrt6}{5}i\).
+## 4.92
+a)
+# \(|z-z_0|\) är avståndet mellan punkterna \(z\) och \(z_0\)
+Punkterna ligger lika långt från \((2,0)\) som från \((2,4)\).
+# Punkter lika långt från två punkter ligger på mittpunktsnormalen
+Det är linjen som går genom sträckans mittpunkt och är vinkelrät mot sträckan.
+b)
+# Sätt \(z=x+iy\) och använd avståndsformeln
+$ (x-2)^2+y^2=(x-2)^2+(y-4)^2
+$ y^2=y^2-8y+16
+$ 8y=16
+$ y=2
+c)
+# Jämför med sträckan mellan punkterna
+Sträckan mellan \((2,0)\) och \((2,4)\) är lodrät och har mittpunkten \((2,2)\).
+[G 4.92]
+Normalen genom mittpunkten är vågrät och har ekvationen \(y=2\).
+## 4.97
+? \(|z-(2-i)|\) är ett avstånd. Mellan vilka punkter? I c) har punkterna imaginärdelen \(-1\), precis som medelpunkten.
+a)
+# \(|z-z_0|\) är avståndet mellan punkterna \(z\) och \(z_0\)
+Alla punkter ligger på samma avstånd, 3, från \(2-i\).
+= Figuren är en cirkel.
+b)
+# Läs av medelpunkt och radie i villkoret \(|z-z_0|=r\)
+$ z_0=2-i,\qquad r=3
+= Medelpunkten är \((2,-1)\) och radien är 3.
+c)
+# Linjen \(\operatorname{Im}z=-1\) går vågrätt genom medelpunkten
+Gå en radie åt vänster och en radie åt höger från medelpunkten.
+$ 2-i-3=-1-i
+$ 2-i+3=5-i
+= Punkterna är \(-1-i\) och \(5-i\).
+## 4.100
+# Sätt \(z=x+iy\) och använd avståndsformeln
+$ (x-1)^2+y^2=2^2\left((x+1)^2+y^2\right)
+# Utveckla och samla termerna
+$ x^2-2x+1+y^2=4x^2+8x+4+4y^2
+$ 3x^2+10x+3y^2+3=0
+$ x^2+\frac{10x}{3}+y^2+1=0
+# Kvadratkomplettera
+$ \left(x+\frac53\right)^2-\frac{25}{9}+y^2+1=0
+$ \left(x+\frac53\right)^2+y^2=\frac{16}{9}
+[G 4.100]
+= Cirkeln har ekvationen \(\left(x+\frac53\right)^2+y^2=\frac{16}{9}\). Centrum är \(\left(-\frac53,0\right)\) och radien är \(\frac43\).
+## 4.423
+? Skriv \(|z+4|\) som \(|z-(-4)|\). Mellan vilka punkter är det ett avstånd?
+# \(|z-z_0|\) är avståndet mellan punkterna \(z\) och \(z_0\)
+Skriv \(|z+4|\) som \(|z-(-4)|\). Alla punkter ligger på avståndet 2 från \(-4\).
+= En cirkel med centrum i \((-4,0)\) och radien 2.
+## 4.124
+? Åt vilket håll från punkten 1 ligger \(z\) om \(\arg(z-1)=\frac{\pi}{4}\)? Skriv \(y\) uttryckt i \(x\).
+# Argumentet \(\frac{\pi}{4}\) ger en stråle med lutningen 1
+Strålen börjar i punkten 1 och går uppåt åt höger.
+$ y=x-1,\qquad x\gt1
+# Sätt in i \(|z|=\sqrt{10}\), alltså \(x^2+y^2=10\)
+$ x^2+(x-1)^2=10
+$ 2x^2-2x-9=0
+$ x^2-x-\frac92=0
+# Använd pq-formeln
+$ x=\frac12\pm\sqrt{\frac14+\frac{18}{4}}=\frac{1\pm\sqrt{19}}{2}
+Villkoret \(x\gt1\) ger plustecknet.
+$ y=\frac{1+\sqrt{19}}{2}-1=\frac{\sqrt{19}-1}{2}
+= \(z=\frac{1+\sqrt{19}}{2}+\frac{\sqrt{19}-1}{2}i\).
+## 4.154
+a)
+# Konjugatet är spegelbilden i den reella axeln
+I figuren är \(z_1=1-3i\).
+$ \overline{z_1}=1+3i
+b)
+# Läs av \(z_2\) och räkna ut talet
+I figuren är \(z_2=-4-4i\).
+$ z_2+4=-4i
+Talet ligger på den negativa imaginära axeln.
+c)
+# \(|z-z_0|\) är avståndet mellan punkterna \(z\) och \(z_0\)
+Punkterna ligger på avståndet 2 från 1.
+[G 4.154]
+## 4.424
+? Vad är imaginärdelen för ett reellt tal? Sätt in i cirkelns ekvation.
+# Sätt \(z=x+iy\) och använd avståndsformeln
+$ (x-1)^2+(y-1)^2=5
+# Reella tal har imaginärdelen 0
+$ (x-1)^2+1=5
+$ (x-1)^2=4
+$ x-1=\pm2
+= \(z=-1\) och \(z=3\).
+## 4.164
+# \(|z-z_0|\) är avståndet mellan punkterna \(z\) och \(z_0\)
+Punkterna ligger lika långt från 1 som från \(-3\).
+# Punkter lika långt från två punkter ligger på mittpunktsnormalen
+Sträckan mellan \(-3\) och 1 är vågrät. Normalen är därför lodrät och går genom mittpunkten.
+$ \frac{-3+1}{2}=-1
+[G 4.164]
+= Mängden är den lodräta linjen \(x=-1\).
+## 4.318
+? Vilken linje består av punkter som ligger lika långt från två givna punkter? Var skär den cirkeln \(|z|=4\)?
+# Sätt \(z=x+iy\) och använd avståndsformeln
+$ (x-2)^2+y^2=(x+1)^2+(y-1)^2
+$ -4x+4=2x+1-2y+1
+$ y=3x-1
+# Sätt in linjen i cirkelns ekvation \(x^2+y^2=16\)
+$ x^2+(3x-1)^2=16
+$ 10x^2-6x-15=0
+$ x^2-0,6x-1,5=0
+# Använd pq-formeln
+$ x=0,3\pm\sqrt{0,09+1,5}
+$ x_1\approx1,561\qquad x_2\approx-0,961
+# Beräkna imaginärdelarna med \(y=3x-1\)
+$ y_1\approx3,683\qquad y_2\approx-3,883
+## 4.220
+# \(|z-z_0|\) är avståndet mellan punkterna \(z\) och \(z_0\)
+Alla punkter ligger på avståndet 3 från 2. De bildar en cirkel.
+[G 4.220]
+## 4.221
+# Sätt \(z=x+iy\) och bestäm real- och imaginärdel
+$ \operatorname{Re}z=x
+$ z+2i=x+(y+2)i
+$ \operatorname{Im}(z+2i)=y+2
+# Sätt uttrycken lika
+$ x=y+2
+$ y=x-2
+= Mängden är den räta linjen \(y=x-2\).
+## 4.271
+? Skriv \(|z+3-2i|\) som \(|z-(-3+2i)|\). Mellan vilka punkter är det ett avstånd?
+# \(|z-z_0|\) är avståndet mellan punkterna \(z\) och \(z_0\)
+Skriv \(|z+3-2i|\) som \(|z-(-3+2i)|\). Alla punkter ligger på avståndet 4 från \(-3+2i\).
+= En cirkel med centrum i \((-3,2)\) och radien 4.
+## 4.426
+? \(|z+2|\) är avståndet från \(z\) till \(-2\). Hur långt är det mellan \(2i\) och \(-2\)?
+# \(|z-z_0|\) är avståndet mellan punkterna \(z\) och \(z_0\)
+Alla punkter ligger på högst avståndet 3 från \(-2\). Området är en cirkelskiva.
+# Beräkna avståndet mellan \(2i\) och \(-2\)
+$ |2i+2|=\sqrt{2^2+2^2}=\sqrt8\approx2,83
+Avståndet är mindre än 3.
+[G 4.426]
+= Området är en cirkelskiva med centrum i \(-2\) och radien 3, där randen ingår. Punkten \(2i\) tillhör området.
+## 4.272
+# Sätt \(z=x+iy\) och använd avståndsformeln
+$ (x-4)^2+y^2=2^2\left((x-1)^2+y^2\right)
+# Utveckla och samla termerna
+$ x^2-8x+16+y^2=4x^2-8x+4+4y^2
+$ 3x^2+3y^2=12
+$ x^2+y^2=4
+[G 4.272]
+= Mängden är en cirkel med centrum i origo och radien 2.
+## 4.282
+? Vad har alla tal med realdelen 2 gemensamt? Kan imaginärdelen variera?
+# Realdelen är koordinaten på den reella axeln
+Alla punkter har \(x=2\), men \(y\) kan ha vilket värde som helst.
+[G 4.282]
+## 4.283
+# \(|z-z_0|\) är avståndet mellan punkterna \(z\) och \(z_0\)
+Skriv \(|z+2-i|\) som \(|z-(-2+i)|\). Alla punkter ligger närmare \(-2+i\) än 3.
+# Tecknet \(\lt\) betyder att randen inte ingår
+[G 4.283]
+## 4.319
+? Skriv båda cirklarnas ekvationer med \(x\) och \(y\) och subtrahera dem. Då försvinner kvadraterna.
+# Skriv cirklarnas ekvationer med \(z=x+iy\)
+$ (x-2)^2+(y-1)^2=9
+$ (x+1)^2+(y+1)^2=4
+# Subtrahera ekvationerna
+$ -6x-4y+3=5
+$ y=-1,5x-0,5
+# Sätt in linjen i den andra cirkelns ekvation
+$ (x+1)^2+(0,5-1,5x)^2=4
+$ 13x^2+2x-11=0
+$ x^2+\frac{2x}{13}-\frac{11}{13}=0
+# Använd pq-formeln
+$ x=-\frac{1}{13}\pm\sqrt{\frac{1}{169}+\frac{143}{169}}=-\frac{1}{13}\pm\frac{12}{13}
+$ x_1=-1\qquad x_2=\frac{11}{13}\approx0,846
+# Beräkna imaginärdelarna med linjens ekvation
+$ y_1=1\qquad y_2=-\frac{23}{13}\approx-1,769
+## 4.289
+# Läs av medelpunkt och radie
+Medelpunkten är \(-1-2i\). Det är 2 enheter från medelpunkten till cirkeln.
+# En cirkel skrivs \(|z-z_0|=r\)
+$ |z-(-1-2i)|=2
+= \(|z-(-1-2i)|=2\), som också kan skrivas \(|z+1+2i|=2\).
+## 4.427
+? Vilken form har alla tal med realdelen 5? Sätt in i \(|z|=13\).
+# Alla tal med realdelen 5 kan skrivas \(z=5+yi\)
+$ |5+yi|=\sqrt{5^2+y^2}=13
+# Lös ekvationen
+$ 25+y^2=169
+$ y^2=144
+$ y=\pm12
+= \(z=5+12i\) och \(z=5-12i\).
+## 4.299
+# \(|z-z_0|\) är avståndet mellan punkterna \(z\) och \(z_0\)
+Punkterna ligger lika långt från 2 som från \(-2i\).
+# Sätt \(z=x+iy\) och använd avståndsformeln
+$ (x-2)^2+y^2=x^2+(y+2)^2
+$ -4x+4=4y+4
+$ y=-x
+[G 4.299]
+= Mängden är den räta linjen \(y=-x\).
+## 4.302
+? Vilken figur ger det första villkoret? Uttryck \(y\) i \(x\) med det andra villkoret och sätt in.
+# Skriv villkoren med \(z=x+iy\)
+Det första villkoret är en cirkel med centrum i \((1,0)\) och radien 2. Det andra är en rät linje.
+$ (x-1)^2+y^2=4
+$ y=x-1
+# Sätt in linjen i cirkelns ekvation
+$ 2(x-1)^2=4
+$ x-1=\pm\sqrt2
+$ x=1\pm\sqrt2
+# Beräkna imaginärdelen med \(y=x-1\)
+$ y=\pm\sqrt2
+= \(z=1+\sqrt2+\sqrt2\,i\) och \(z=1-\sqrt2-\sqrt2\,i\).
+## 4.306
+? \(|z-3i|\) är avståndet från \(z\) till \(3i\). Vilken punkt på cirkeln \(|z|=4\) ligger längst bort från \(3i\)?
+# \(|z-z_0|\) är avståndet mellan punkterna \(z\) och \(z_0\)
+\(|z-3i|\) är avståndet från \(z\) till \(3i\), och \(z\) ligger på cirkeln \(|z|=4\).
+# Den punkt som ligger längst bort finns på andra sidan origo
+Talet \(3i\) ligger på den positiva imaginära axeln. Välj därför \(z=-4i\).
+$ |-4i-3i|=|-7i|=7
+= Det största värdet är 7, och det fås för \(z=-4i\).
+## 4.428
+? Skriv villkoret med absolutbelopp. Sätt \(z=x+iy\) och kvadrera båda leden.
+# Sätt \(z=x+iy\) och använd avståndsformeln
+Villkoret är \(|z-4|=|z-2i|\).
+$ (x-4)^2+y^2=x^2+(y-2)^2
+# Utveckla och förenkla
+$ -8x+16=-4y+4
+$ 4y=8x-12
+$ y=2x-3
+Ekvationen har formen \(y=kx+m\), så mängden är en rät linje.
+= Linjen har ekvationen \(y=2x-3\).
+## 4.584
+? Läs av medelpunkt och radie. \(|z-a|\) är avståndet från \(z\) till \(a\).
+# Läs av medelpunkt och radie
+Medelpunkten är \(2+i\) och radien är 3.
+# En cirkel skrivs \(|z-z_0|=r\)
+$ |z-(2+i)|=3
+## 4.586
+? Hur långt är det från \(P\) till medelpunkten? Jämför med radien.
+# Beräkna avståndet från \(P\) till medelpunkten 1
+$ |2+2i-1|=|1+2i|=\sqrt{1^2+2^2}=\sqrt5\approx2,24
+Avståndet är större än radien 2, så \(P\) ligger utanför området.
+## 4.587
+# \(|z-z_0|\) är avståndet mellan punkterna \(z\) och \(z_0\)
+Punkterna ligger lika långt från 2 som från \(2i\). De ligger alltså på den streckade linjen i figuren.
+# Sätt \(z=x+iy\) och använd avståndsformeln
+$ (x-2)^2+y^2=x^2+(y-2)^2
+$ -4x+4=-4y+4
+$ y=x
+## 4.589
+? Skriv \(|z+3|\) som \(|z-(-3)|\). Vilken punkt på cirkeln ligger längst från \(-3\)?
+# \(|z-z_0|\) är avståndet mellan punkterna \(z\) och \(z_0\)
+Skriv \(|z+3|\) som \(|z-(-3)|\). Det är avståndet från \(z\) till \(-3\).
+# Den punkt som ligger längst bort finns på andra sidan origo
+Det är \(z=2\).
+$ |2-(-3)|=5
+## 4.590
+? Vilken form har alla tal med realdelen 3? Sätt in i \(|z|=5\).
+# Alla tal på linjen kan skrivas \(z=3+yi\)
+$ |3+yi|=\sqrt{3^2+y^2}=5
+# Lös ekvationen
+$ 9+y^2=25
+$ y^2=16
+$ y=\pm4
+## 4.591
+# Läs av vad punkterna har gemensamt
+Alla punkter på linjen har realdelen \(-2\). Imaginärdelen kan ha vilket värde som helst.

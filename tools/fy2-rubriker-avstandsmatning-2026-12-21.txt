@@ -1,0 +1,350 @@
+## 5.16
+? Hur stor är vinkeln i grader? Hur hör den ihop med diametern och avståndet?
+?a Hur hör vinkeln ihop med diametern och avståndet?
+?b Hur många grader är en bågminut?
+?c Hur många grader är en bågsekund?
+a)
+# Synvinkel: \(\tan\alpha=\dfrac{D}{d}\), lös ut \(d\)
+$ d=\frac{0,60}{\tan2,0^\circ}\approx17~m
+= Avståndet är 17 m.
+b)
+# En bågminut är \(\dfrac{1}{60}\) grad
+$ \alpha=\frac{2,0}{60}\approx0,0333^\circ
+# Synvinkel: \(\tan\alpha=\dfrac{D}{d}\), lös ut \(d\)
+$ d=\frac{0,60}{\tan0,0333^\circ}\approx1030~m
+= Avståndet är 1,03 km.
+c)
+# En bågsekund är \(\dfrac{1}{3600}\) grad
+$ \alpha=\frac{2,0}{3600}\approx5,556\cdot10^{-4}{}^\circ
+# Synvinkel: \(\tan\alpha=\dfrac{D}{d}\), lös ut \(d\)
+$ d=\frac{0,60}{\tan(5,556\cdot10^{-4}{}^\circ)}\approx61900~m
+= Avståndet är 61,9 km.
+## 5.17
+? Ser månen störst ut när den är nära eller långt bort? Vilken vinkel hör till det största avståndet?
+# Synvinkel: \(\tan\alpha=\dfrac{D}{d}\), lös ut \(d\)
+Minst synvinkel ger störst avstånd.
+$ d=\frac{3474}{\tan0,491^\circ}\approx4,05\cdot10^5~km
+Störst synvinkel ger minst avstånd.
+$ d=\frac{3474}{\tan0,568^\circ}\approx3,50\cdot10^5~km
+= Månens största avstånd är 4,05·10⁵ km och det minsta är 3,50·10⁵ km.
+## 5.18
+? Hur stor blir synvinkeln i radianer? Hur många bågsekunder är en grad?
+# Liten synvinkel i radianer: \(\alpha=\dfrac{D}{d}\)
+$ \alpha_{\text{Mars}}=\frac{6779}{62\cdot10^6}\approx1,093\cdot10^{-4}~\text{rad}
+$ \alpha_{\text{Venus}}=\frac{12104}{45\cdot10^6}\approx2,690\cdot10^{-4}~\text{rad}
+# Räkna om till bågsekunder: 1° är 3600″
+Mars synvinkel är
+$ 1,093\cdot10^{-4}\cdot\frac{180}{\pi}\cdot3600\approx22,5''
+Venus synvinkel är
+$ 2,690\cdot10^{-4}\cdot\frac{180}{\pi}\cdot3600\approx55,5''
+= Mars synvinkel är 22,5″ och Venus synvinkel är 55,5″. Venus ser störst ut.
+## 5.19
+? Hur många parsec är 62 kpc?
+?a Hur många meter är en parsec?
+?b Hur många ljusår är en parsec?
+a)
+# Räkna om till meter: \(1~\text{pc}=3,086\cdot10^{16}~\text{m}\)
+$ d=62000\cdot3,086\cdot10^{16}\approx1,91\cdot10^{21}~m
+= Avståndet är 1,91·10²¹ m.
+b)
+# Räkna om till ljusår: \(1~\text{pc}=3,26~\text{ljusår}\)
+$ d=62000\cdot3,26\approx2,02\cdot10^5~\text{ljusår}
+= Avståndet är cirka 202 000 ljusår.
+## 5.20
+? Hur hör avståndet ihop med parallaxen?
+?a Hur hör avståndet ihop med parallaxen?
+?b Hur stort är avståndet i parsec? Hur många meter är en parsec?
+a)
+# Avståndet ur parallaxen: \(d=\dfrac{1}{p}\)
+$ d=\frac{1}{0,393}\approx2,54~pc
+= Avståndet är 2,54 pc.
+b)
+# Räkna om till meter: \(1~\text{pc}=3,086\cdot10^{16}~\text{m}\)
+$ d=2,545\cdot3,086\cdot10^{16}\approx7,85\cdot10^{16}~m
+= Avståndet är 7,85·10¹⁶ m.
+## 5.21
+? Hur många ljusår är en parsec? Hur hör avståndet ihop med parallaxen?
+# Räkna om till parsec: \(1~\text{pc}=3,26~\text{ljusår}\)
+$ d=\frac{11,40}{3,26}\approx3,50~pc
+# Parallaxen ur avståndet: \(p=\dfrac{1}{d}\)
+$ p=\frac{1}{3,50}\approx0,286''
+= Avståndet är 3,50 pc och parallaxen 0,286″.
+## 5.22
+? Hur stor är osäkerheten jämfört med parallaxen? Vad betyder det för avståndet?
+# Avståndet ur parallaxen: \(d=\dfrac{1}{p}\)
+$ d=\frac{1}{0,76850}\approx1,3012~pc
+# Räkna om till ljusår: \(1~\text{pc}=3,262~\text{ljusår}\)
+Parallaxen är mätt mycket noggrant. Därför behövs fler siffror än 3,26.
+$ d=1,3012\cdot3,262\approx4,244~\text{ljusår}
+# Avståndet har samma relativa osäkerhet som parallaxen: \(\dfrac{\Delta d}{d}=\dfrac{\Delta p}{p}\)
+$ \Delta d=4,244\cdot\frac{0,00020}{0,76850}\approx0,0011~\text{ljusår}
+= Avståndet är (4,244 ± 0,001) ljusår.
+## 5.23
+? Hur långt bort är stjärnan i dag? Hur långt hinner den på 100 år?
+# Avståndet ur parallaxen: \(d=\dfrac{1}{p}\)
+$ d=\frac{1}{0,54831}\approx1,82379~pc
+# Sträckan på 100 år: \(s=vt\)
+$ s=110\cdot10^3\cdot100\cdot3,156\cdot10^7\approx3,472\cdot10^{14}~m
+$ \frac{3,472\cdot10^{14}}{3,086\cdot10^{16}}\approx0,01125~pc
+# Avståndet efter 100 år
+$ d=1,82379+0,01125=1,83504~pc
+# Parallaxen ur avståndet: \(p=\dfrac{1}{d}\)
+$ p=\frac{1}{1,83504}\approx0,54495''
+= Efter 100 år är parallaxen 0,54495″.
+## 5.53
+? Vad säger perioden om den absoluta magnituden? Vad behövs sedan för att få avståndet?
+?a Vilket värde ska sättas in för perioden?
+?b Hur hör avståndet ihop med de två magnituderna?
+?c Hur hör galaxens fart ihop med avståndet?
+a)
+# Cepheidens period ger den absoluta magnituden
+$ M=-2,81\cdot\lg30-1,43\approx-5,58
+= Den absoluta magnituden är −5,58.
+b)
+# Avstånd och magnitud: \(m-M=5\lg\dfrac{d}{10}\), lös ut \(d\)
+$ \lg\frac{d}{10}=\frac{24,0-(-5,58)}{5}=5,916
+$ d=10\cdot10^{5,916}\approx8,24\cdot10^6~pc
+= Avståndet är 8,2 Mpc.
+c)
+# Hubbles lag: \(v=H_0d\)
+$ v=70\cdot8,24\approx577~km/s
+= Galaxen rör sig bort från oss med farten 580 km/s.
+## 5.338
+? Hur hör synvinkeln ihop med bollens diameter och avståndet?
+?a Hur hör vinkeln ihop med diametern och avståndet?
+?b Hur många grader är en bågminut?
+?c Hur många grader är en bågsekund?
+a)
+# Synvinkel: \(\tan\alpha=\dfrac{D}{d}\), lös ut \(d\)
+$ d=\frac{0,22}{\tan1^\circ}\approx12,6~m
+= Bollen ska vara 13 m bort.
+b)
+# En bågminut är \(\dfrac{1}{60}\) grad
+$ \alpha=\frac{1}{60}\approx0,01667^\circ
+# Synvinkel: \(\tan\alpha=\dfrac{D}{d}\), lös ut \(d\)
+$ d=\frac{0,22}{\tan0,01667^\circ}\approx756~m
+= Bollen ska vara 760 m bort.
+c)
+# En bågsekund är \(\dfrac{1}{3600}\) grad
+$ \alpha=\frac{1}{3600}\approx2,778\cdot10^{-4}{}^\circ
+# Synvinkel: \(\tan\alpha=\dfrac{D}{d}\), lös ut \(d\)
+$ d=\frac{0,22}{\tan(2,778\cdot10^{-4}{}^\circ)}\approx45400~m
+= Bollen ska vara 45 km bort.
+## 5.339
+? Ser jorden störst ut när den är nära eller långt bort?
+?a Vilken av de två vinklarna hör till det största avståndet?
+?b Vilken av de två vinklarna hör till det minsta avståndet?
+a)
+# Synvinkel: \(\tan\alpha=\dfrac{D}{d}\), lös ut \(d\)
+Minst synvinkel ger störst avstånd.
+$ d=\frac{12742\cdot10^3}{\tan1,80^\circ}\approx4,05\cdot10^8~m
+= Det största avståndet är 4,05·10⁸ m.
+b)
+# Synvinkel: \(\tan\alpha=\dfrac{D}{d}\), lös ut \(d\)
+Störst synvinkel ger minst avstånd.
+$ d=\frac{12742\cdot10^3}{\tan2,05^\circ}\approx3,56\cdot10^8~m
+= Det minsta avståndet är 3,56·10⁸ m.
+## 5.340
+? Hur skriver du vinklarna i grader? Vilken av dem hör till det största avståndet?
+?a Vilken av vinklarna hör till det största avståndet? Hur stor är den i grader?
+?b Vilken av vinklarna hör till det minsta avståndet? Hur stor är den i grader?
+a)
+# Den minsta synvinkeln i grader
+$ \alpha=\frac{31}{60}+\frac{27}{3600}\approx0,5242^\circ
+# Synvinkel: \(\tan\alpha=\dfrac{D}{d}\), lös ut \(d\)
+$ d=\frac{1392700\cdot10^3}{\tan0,5242^\circ}\approx1,52\cdot10^{11}~m
+= Det största avståndet är 1,52·10¹¹ m.
+b)
+# Den största synvinkeln i grader
+$ \alpha=\frac{32}{60}+\frac{32}{3600}\approx0,5422^\circ
+# Synvinkel: \(\tan\alpha=\dfrac{D}{d}\), lös ut \(d\)
+$ d=\frac{1392700\cdot10^3}{\tan0,5422^\circ}\approx1,47\cdot10^{11}~m
+= Det minsta avståndet är 1,47·10¹¹ m.
+## 5.341
+? Hur stor blir vinkeln i radianer? Hur räknar du om den till grader?
+# Liten synvinkel i radianer: \(\alpha=\dfrac{D}{d}\)
+$ \alpha=\frac{6779}{55,76\cdot10^6}\approx1,216\cdot10^{-4}~\text{rad}
+# Räkna om till grader
+$ \alpha=1,216\cdot10^{-4}\cdot\frac{180}{\pi}\approx0,00697^\circ
+= Mars synvinkel är 0,0070°.
+## 5.342
+? Hur stor blir vinkeln i radianer? Hur många bågsekunder är en grad?
+# Liten synvinkel i radianer: \(\alpha=\dfrac{D}{d}\)
+$ \alpha=\frac{12104}{40\cdot10^6}\approx3,026\cdot10^{-4}~\text{rad}
+# Räkna om till bågsekunder: 1° är 3600″
+$ 3,026\cdot10^{-4}\cdot\frac{180}{\pi}\cdot3600\approx62''
+= Venus synvinkel är 62″.
+## 5.343
+? Hur stor är en parsec i de andra enheterna?
+?a Hur många meter är en parsec?
+?b Hur många ljusår är en parsec?
+a)
+# Räkna om till meter: \(1~\text{pc}=3,086\cdot10^{16}~\text{m}\)
+$ d=50000\cdot3,086\cdot10^{16}\approx1,54\cdot10^{21}~m
+= Avståndet är 1,5·10²¹ m.
+b)
+# Räkna om till ljusår: \(1~\text{pc}=3,26~\text{ljusår}\)
+$ d=50000\cdot3,26=163000~\text{ljusår}
+= Avståndet är 163 000 ljusår.
+## 5.344
+? Hur hör avståndet ihop med parallaxen?
+?a Hur hör avståndet ihop med parallaxen?
+?b Hur många meter är en parsec?
+a)
+# Avståndet ur parallaxen: \(d=\dfrac{1}{p}\)
+$ d=\frac{1}{0,176}\approx5,68~pc
+= Avståndet är 5,68 pc.
+b)
+# Räkna om till meter: \(1~\text{pc}=3,086\cdot10^{16}~\text{m}\)
+$ d=5,68\cdot3,086\cdot10^{16}\approx1,75\cdot10^{17}~m
+= Avståndet är 1,75·10¹⁷ m.
+## 5.345
+? Hur många ljusår är en parsec? Hur hör avståndet ihop med parallaxen?
+?a Hur många ljusår är en parsec?
+?b Hur hör parallaxen ihop med avståndet?
+a)
+# Räkna om till parsec: \(1~\text{pc}=3,26~\text{ljusår}\)
+$ d=\frac{10,5}{3,26}\approx3,22~pc
+= Avståndet är 3,22 pc.
+b)
+# Parallaxen ur avståndet: \(p=\dfrac{1}{d}\)
+$ p=\frac{1}{3,22}\approx0,311''
+= Parallaxen är 0,311″.
+## 5.389
+? Hur ändras vinkeln vid stjärnan när avståndet ökar?
+# Parallaxen är halva vinkeln mellan siktlinjerna
+Ju närmare stjärnan är, desto större blir vinkeln. A ligger närmast jorden.
+= Stjärna A har störst parallax.
+## 5.390
+? Hur ändras ljusstyrkan när avståndet blir dubbelt så stort?
+# Intensiteten avtar med kvadraten på avståndet: \(I\propto\dfrac{1}{d^2}\)
+En niondel så stor ljusstyrka betyder att \(d^2\) är 9 gånger så stort.
+$ \sqrt{9}=3
+= Den ligger 3 gånger längre bort.
+## 5.391
+? Hur långt är det till solen? Hur snabbt går ljuset?
+# Tid, sträcka och fart: \(t=\dfrac{s}{c}\)
+$ t=\frac{1,496\cdot10^{11}}{2,998\cdot10^8}\approx499~s
+$ \frac{499}{60}\approx8,3~min
+= Det tar 8,3 minuter för solljuset att nå jorden.
+## 5.392
+? Ordet kommer från parallax och sekund. Vilken vinkel handlar det om?
+# Avståndet ur parallaxen: \(d=\dfrac{1}{p}\)
+Parallaxen är vinkeln som 1 AU syns under från stjärnan. En stjärna på avståndet 1 pc har parallaxen 1″.
+= En parsec är avståndet där 1 AU syns under vinkeln 1 bågsekund.
+## 5.393
+? Hur hör avståndet ihop med parallaxen?
+# Avståndet ur parallaxen: \(d=\dfrac{1}{p}\)
+$ d=\frac{1}{20\cdot10^{-6}}=50000~pc
+= Stjärnan ligger 50 000 pc bort.
+## 5.394
+? Hur långt har signalen gått när ekot kommer tillbaka?
+# Signalen går fram och tillbaka: \(2d=ct\), lös ut \(d\)
+$ d=\frac{2,998\cdot10^8\cdot276}{2}\approx4,14\cdot10^{10}~m
+= Avståndet till Venus är 4,14·10¹⁰ m.
+## 5.433
+? Vid vilken av himlakropparna finns parallaxens vinkel?
+# Parallaxen är vinkeln vid stjärnan
+Den ligger mellan riktningarna till solen och till jorden och står mot sträckan 1 AU.
+= Stjärnans parallax är A.
+## 5.434
+? Hur hör avståndet ihop med parallaxen?
+# Avståndet ur parallaxen: \(d=\dfrac{1}{p}\)
+Halva parallaxen ger dubbla avståndet.
+= Stjärna Y ligger dubbelt så långt bort som X.
+## 5.435
+? Hur många ljusår är en parsec?
+# Räkna om till ljusår: \(1~\text{pc}=3,26~\text{ljusår}\)
+$ 2,4\cdot3,26\approx7,8~\text{ljusår}
+= Avståndet är 7,8 ljusår.
+## 5.436
+? Hur långt har jorden flyttat sig på ett halvår? Vilken sträcka hör till parallaxen?
+# Parallaxen är halva förskjutningen
+På ett halvår flyttar jorden sig 2 AU, men parallaxen hör till 1 AU.
+$ p=\frac{0,40}{2}=0,20''
+# Avståndet ur parallaxen: \(d=\dfrac{1}{p}\)
+$ d=\frac{1}{0,20}=5,0~pc
+= Stjärnan ligger 5,0 pc bort.
+## 5.437
+? Hur stor blir vinkeln när avståndet är enormt?
+# Längre avstånd ger mindre parallax: \(d=\dfrac{1}{p}\)
+På så stort avstånd blir vinkeln omätbart liten. Då används i stället cepheider, vars luminositet är känd.
+= Parallaxen blir för liten för att mätas.
+## 5.438
+? Hur långt går ljuset på ett år?
+# Ett ljusår är sträckan som ljuset går på ett år
+Ljuset behöver 8,6 år för 8,6 ljusår.
+= Ljuset lämnade Sirius för 8,6 år sedan.
+## 5.439
+? Ljuset sprids över en sfär. Hur växer sfärens area när radien ökar?
+# Intensiteten avtar med kvadraten på avståndet: \(I\propto\dfrac{1}{d^2}\)
+$ 3^2=9
+= Stjärnan ser 9 gånger svagare ut.
+## 5.440
+? I vilken rätvinklig triangel är kateten 1 AU och vinkeln 1″?
+# Vinkeln 1″ står mot kateten 1 AU: \(\tan p=\dfrac{1~\text{AU}}{d}\), lös ut \(d\)
+$ p=\frac{1}{3600}\approx2,778\cdot10^{-4}{}^\circ
+$ d=\frac{1}{\tan(2,778\cdot10^{-4}{}^\circ)}\approx206000~AU
+= Stjärnan ligger cirka 206 000 AU bort.
+## 5.460
+? Vad är lika för de två stjärnorna? Hur hör det ihop med luminositeten och avståndet?
+# Samma intensitet vid jorden: \(\dfrac{L_A}{4\pi d_A^2}=\dfrac{L_B}{4\pi d_B^2}\), lös ut \(d_A\)
+$ d_A=d_B\sqrt{\frac{L_A}{L_B}}
+$ d_A=10\cdot\sqrt{25}=50~pc
+= Stjärna A ligger 50 pc bort.
+## 5.461
+? Strålningen sprids över en sfär. Hur ändras intensiteten med avståndet?
+# Intensiteten avtar med kvadraten på avståndet: \(I\propto\dfrac{1}{d^2}\)
+Avståndet är 1,52 gånger så stort som jordens.
+$ I=\frac{1361}{1,52^2}\approx589~W/m^2
+= Intensiteten vid Mars är 590 W/m².
+## 5.462
+? Hur stor yta har strålningen spridit sig över? Hur många meter är 10,0 pc?
+# Avståndet i meter: \(1~\text{pc}=3,086\cdot10^{16}~\text{m}\)
+$ d=10,0\cdot3,086\cdot10^{16}=3,086\cdot10^{17}~m
+# Strålningen sprids över en sfär: \(I=\dfrac{L}{4\pi d^2}\), lös ut \(L\)
+$ L=4\pi\cdot(3,086\cdot10^{17})^2\cdot2,0\cdot10^{-9}\approx2,39\cdot10^{27}~W
+# Jämför med solens luminositet
+$ \frac{L}{L_\odot}=\frac{2,39\cdot10^{27}}{3,83\cdot10^{26}}\approx6,2
+= Stjärnans luminositet är 2,4·10²⁷ W, vilket är 6,2 gånger solens.
+## 5.463
+? Vilken metod kräver att föremålet är nära? Vilken fungerar bara på mycket stora avstånd?
+# Varje metod har sin räckvidd
+Radar används i solsystemet och parallax för stjärnor i Vintergatan. Cepheider syns i närliggande galaxer. Rödförskjutningen används för de mest avlägsna galaxerna.
+= Ordningen är radar, parallax, cepheider, rödförskjutning.
+## 5.479
+? Vilken är den största och vilken är den minsta möjliga parallaxen?
+# Avståndet ur parallaxen: \(d=\dfrac{1}{p}\)
+Störst parallax ger minst avstånd.
+$ d_{\text{min}}=\frac{1}{4,4\cdot10^{-3}}\approx227~pc
+Minst parallax ger störst avstånd.
+$ d_{\text{max}}=\frac{1}{3,6\cdot10^{-3}}\approx278~pc
+= Stjärnan ligger mellan 227 pc och 278 pc bort.
+## 5.480
+? Hur stor är vinkeln i grader? Hur hör den ihop med diametern och avståndet?
+# En bågminut är \(\dfrac{1}{60}\) grad
+$ \alpha=\frac{3,0}{60}=0,050^\circ
+# Synvinkel: \(\tan\alpha=\dfrac{D}{d}\), lös ut \(D\)
+$ D=25\cdot10^6\cdot\tan0,050^\circ\approx2,18\cdot10^4~pc
+= Galaxens diameter är 22 kpc.
+## 5.481
+? Hur stor diameter har solen? Hur långt är det från Mars till solen i meter?
+# Avståndet i meter
+$ d=1,52\cdot1,496\cdot10^{11}\approx2,274\cdot10^{11}~m
+# Liten synvinkel i radianer: \(\alpha=\dfrac{D}{d}\)
+$ \alpha=\frac{1,39\cdot10^9}{2,274\cdot10^{11}}\approx6,11\cdot10^{-3}~\text{rad}
+# Räkna om till grader
+$ \alpha=6,11\cdot10^{-3}\cdot\frac{180}{\pi}\approx0,350^\circ
+= Solens synvinkel från Mars är 0,35°.
+## 5.482
+? Hur hör avståndet ihop med parallaxen? Hur långt är det i meter?
+# Avståndet ur parallaxen: \(d=\dfrac{1}{p}\)
+$ d=\frac{1}{0,768}\approx1,302~pc
+# Räkna om till ljusår: \(1~\text{pc}=3,26~\text{ljusår}\)
+$ d=1,302\cdot3,26\approx4,24~\text{ljusår}
+# Räkna om till meter: \(1~\text{pc}=3,086\cdot10^{16}~\text{m}\)
+$ d=1,302\cdot3,086\cdot10^{16}\approx4,018\cdot10^{16}~m
+# Restiden: \(t=\dfrac{s}{v}\)
+$ t=\frac{4,018\cdot10^{16}}{17\cdot10^3}\approx2,364\cdot10^{12}~s
+$ \frac{2,364\cdot10^{12}}{3,156\cdot10^7}\approx74900~\text{år}
+= Proxima Centauri ligger 4,24 ljusår bort, och resan skulle ta cirka 75 000 år.

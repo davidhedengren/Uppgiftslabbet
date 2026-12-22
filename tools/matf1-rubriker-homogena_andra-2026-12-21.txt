@@ -1,0 +1,434 @@
+## 4.04
+? Vilken andragradsekvation i \(r\) får du om du sätter in \(y=e^{rx}\)?
+# Lös den karakteristiska ekvationen
+$ r^2-12r+32=0
+$ r=6\pm\sqrt{36-32}=6\pm2
+$ r_1=4
+$ r_2=8
+# Två olika reella rötter ger \(y=C_1e^{r_1x}+C_2e^{r_2x}\)
+= \(y=Ce^{4x}+De^{8x}\).
+## 4.05
+? Vilka värden på \(r\) gör att \(y=e^{rx}\) uppfyller ekvationen?
+# Funktionen \(e^{rx}\) är en lösning när \(r\) löser den karakteristiska ekvationen
+$ r^2+8r-9=0
+$ r=-4\pm\sqrt{16+9}=-4\pm5
+$ r_1=1
+$ r_2=-9
+# Jämför med alternativen
+Både \(e^x\) och \(e^{-9x}\) löser ekvationen. Av dem finns bara \(e^{-9x}\) bland alternativen.
+= \(y=e^{-9x}\).
+## 4.53
+? Hur många reella rötter har den karakteristiska ekvationen?
+# Lös den karakteristiska ekvationen
+$ r^2-5r+6=0
+$ r=2,5\pm\sqrt{6,25-6}=2,5\pm0,5
+$ r_1=2
+$ r_2=3
+# Två olika reella rötter ger \(y=C_1e^{r_1x}+C_2e^{r_2x}\)
+= \(y=Ce^{2x}+De^{3x}\).
+## 4.73
+? Vad blir den karakteristiska ekvationen? Var noga med tecknet på konstanttermen.
+# Lös den karakteristiska ekvationen
+$ r^2+r-6=0
+$ r=-0,5\pm\sqrt{0,25+6}=-0,5\pm2,5
+$ r_1=2
+$ r_2=-3
+# Två olika reella rötter ger \(y=C_1e^{r_1x}+C_2e^{r_2x}\)
+= \(y=C_1e^{2x}+C_2e^{-3x}\).
+## 4.74
+? Vilka två tal har produkten 6 och summan 5? Vilka tecken får rötterna?
+# Lös den karakteristiska ekvationen
+$ r^2+5r+6=0
+$ (r+2)(r+3)=0
+$ r_1=-2
+$ r_2=-3
+# Två olika reella rötter ger \(y=C_1e^{r_1x}+C_2e^{r_2x}\)
+= \(y=C_1e^{-2x}+C_2e^{-3x}\).
+## 4.97
+? Vilka rötter har den karakteristiska ekvationen, och vilken form får då lösningen?
+# Lös den karakteristiska ekvationen
+$ r^2+3r-4=0
+$ (r-1)(r+4)=0
+$ r_1=1
+$ r_2=-4
+# Två olika reella rötter ger \(y=C_1e^{r_1x}+C_2e^{r_2x}\)
+= \(y=C_1e^x+C_2e^{-4x}\).
+## 4.98
+? Hur många konstanter har den allmänna lösningen? Vilket villkor gäller derivatan?
+# Lös den karakteristiska ekvationen
+$ r^2-3r+2=0
+$ (r-1)(r-2)=0
+Rötterna är \(r_1=1\) och \(r_2=2\).
+$ y=C_1e^x+C_2e^{2x}
+$ y'=C_1e^x+2C_2e^{2x}
+# Bestäm konstanterna med villkoren
+$ y(0)=C_1+C_2=4
+$ y'(0)=C_1+2C_2=5
+Subtrahera den första ekvationen från den andra.
+$ C_2=1
+$ C_1=4-1=3
+= \(y=3e^x+e^{2x}\).
+## 4.10
+? Hur många olika rötter har den karakteristiska ekvationen?
+# Lös den karakteristiska ekvationen
+$ r^2+4r+4=0
+$ (r+2)^2=0
+$ r=-2
+# En dubbelrot \(r\) ger \(y=(C_1+C_2x)e^{rx}\)
+= \(y=(C_1+C_2x)e^{-2x}\).
+## 4.12
+? Vilken ordning har de två ekvationerna? Vilken lösningsmetod hör till varje ordning?
+a)
+# Ekvationen \(y'=ky\) har lösningarna \(y=Ce^{kx}\)
+$ y'=8y
+$ y=Ce^{8x}
+# Bestäm konstanten med startvärdet
+$ y(0)=C=10
+= \(y=10e^{8x}\).
+b)
+# Lös den karakteristiska ekvationen
+$ r^2+6r+25=0
+$ r=-3\pm\sqrt{9-25}=-3\pm4i
+# Rötterna \(a\pm bi\) ger \(y=e^{ax}(C_1\cos bx+C_2\sin bx)\)
+Här är \(a=-3\) och \(b=4\).
+= \(y=e^{-3x}(C_1\cos4x+C_2\sin4x)\).
+## 4.13
+? Vilken form har lösningen när rötterna är komplexa? Vad ska vänsterledet bli när du sätter in den?
+# Lös den karakteristiska ekvationen
+$ r^2+4r+13=0
+$ r=-2\pm\sqrt{4-13}=-2\pm3i
+# Rötterna \(a\pm bi\) ger \(y=e^{ax}(C_1\cos bx+C_2\sin bx)\)
+$ y=e^{-2x}(C_1\cos3x+C_2\sin3x)
+# Kontrollera genom insättning
+Kalla parentesen \(u\). Då är \(u''=-9u\), eftersom varje derivering ger en inre derivata 3 och två deriveringar byter tecken.
+$ y=e^{-2x}u
+$ y'=e^{-2x}(u'-2u)
+$ y''=e^{-2x}(u''-4u'+4u)
+$ y''+4y'+13y=e^{-2x}(u''-4u'+4u+4u'-8u+13u)
+$ y''+4y'+13y=e^{-2x}(u''+9u)=0
+= \(y=e^{-2x}(C_1\cos3x+C_2\sin3x)\).
+## 4.22
+? Den karakteristiska ekvationen har bara en rot. Vilken form får då lösningen?
+# Lös den karakteristiska ekvationen
+$ r^2-6r+9=0
+$ (r-3)^2=0
+$ r=3
+# En dubbelrot \(r\) ger \(y=(C_1+C_2x)e^{rx}\)
+$ y=(C_1+C_2x)e^{3x}
+$ y'=(C_2+3C_1+3C_2x)e^{3x}
+# Bestäm konstanterna med villkoren
+$ y(0)=C_1=2
+$ y'(0)=C_2+3C_1=1
+$ C_2=1-6=-5
+= \(y=(2-5x)e^{3x}\).
+## 4.43
+? Vad berättar faktorn \(x\) i parentesen om rötterna?
+a)
+# Lösningsformen \((C_1+C_2x)e^{rx}\) hör till en dubbelrot
+Exponenten \(-3x\) visar att dubbelroten är \(r=-3\).
+$ (r+3)^2=0
+= \(r^2+6r+9=0\).
+b)
+# Byt \(r^2\) mot \(y''\), \(r\) mot \(y'\) och 1 mot \(y\)
+$ r^2+6r+9=0
+$ y''+6y'+9y=0
+= \(y''+6y'+9y=0\).
+## 4.54
+? Kan du skriva den karakteristiska ekvationens vänsterled som en kvadrat?
+# Lös den karakteristiska ekvationen
+$ r^2-4r+4=0
+$ (r-2)^2=0
+$ r=2
+# En dubbelrot \(r\) ger \(y=(C_1+C_2x)e^{rx}\)
+= \(y=(C_1+C_2x)e^{2x}\).
+## 4.75
+? Vad händer under rottecknet när du löser den karakteristiska ekvationen?
+# Lös den karakteristiska ekvationen
+$ r^2+6r+9=0
+$ r=-3\pm\sqrt{9-9}=-3
+# En dubbelrot \(r\) ger \(y=(C_1+C_2x)e^{rx}\)
+= \(y=(C_1+C_2x)e^{-3x}\).
+## 4.99
+? Den karakteristiska ekvationen har en dubbelrot. Vilken?
+# Lös den karakteristiska ekvationen
+$ r^2+8r+16=0
+$ (r+4)^2=0
+$ r=-4
+# En dubbelrot \(r\) ger \(y=(C_1+C_2x)e^{rx}\)
+= \(y=(C_1+C_2x)e^{-4x}\).
+## 4.100
+? Vilken form har lösningen vid en dubbelrot? Vilken deriveringsregel behöver du för villkoret \(y'(0)=0\)?
+# Lös den karakteristiska ekvationen
+$ r^2-2r+1=0
+$ (r-1)^2=0
+$ r=1
+# En dubbelrot \(r\) ger \(y=(C_1+C_2x)e^{rx}\)
+$ y=(C_1+C_2x)e^x
+$ y'=(C_1+C_2+C_2x)e^x
+# Bestäm konstanterna med villkoren
+$ y(0)=C_1=1
+$ y'(0)=C_1+C_2=0
+$ C_2=-1
+= \(y=(1-x)e^x\).
+## 4.23
+? Vilka komplexa rötter har den karakteristiska ekvationen? Vad blir \(y'(0)\)?
+# Lös den karakteristiska ekvationen
+$ r^2+2r+10=0
+$ r=-1\pm\sqrt{1-10}=-1\pm3i
+# Rötterna \(a\pm bi\) ger \(y=e^{ax}(C_1\cos bx+C_2\sin bx)\)
+$ y=e^{-x}(C_1\cos3x+C_2\sin3x)
+# Derivera med produktregeln
+$ y'=-e^{-x}(C_1\cos3x+C_2\sin3x)+e^{-x}(-3C_1\sin3x+3C_2\cos3x)
+# Bestäm konstanterna med villkoren
+$ y(0)=C_1=3
+$ y'(0)=-C_1+3C_2=0
+$ C_2=\frac{C_1}{3}=1
+= \(y=e^{-x}(3\cos3x+\sin3x)\).
+## 4.55
+? Vilka tal har kvadraten \(-9\)?
+# Lös den karakteristiska ekvationen
+$ r^2+9=0
+$ r^2=-9
+$ r=\pm3i
+# Rötterna \(a\pm bi\) ger \(y=e^{ax}(C_1\cos bx+C_2\sin bx)\)
+Här är \(a=0\) och \(b=3\). Faktorn \(e^{0\cdot x}\) är 1.
+= \(y=C_1\cos3x+C_2\sin3x\).
+## 4.77
+? Vad blir realdelen och imaginärdelen av rötterna till den karakteristiska ekvationen?
+# Lös den karakteristiska ekvationen
+$ r^2+2r+5=0
+$ r=-1\pm\sqrt{1-5}=-1\pm2i
+# Rötterna \(a\pm bi\) ger \(y=e^{ax}(C_1\cos bx+C_2\sin bx)\)
+Här är \(a=-1\) och \(b=2\).
+= \(y=e^{-x}(C_1\cos2x+C_2\sin2x)\).
+## 4.101
+? Rötterna är rent imaginära. Vad blir då exponentialfaktorn i lösningen?
+# Lös den karakteristiska ekvationen
+$ r^2+16=0
+$ r=\pm4i
+# Rötterna \(a\pm bi\) ger \(y=e^{ax}(C_1\cos bx+C_2\sin bx)\)
+Här är \(a=0\) och \(b=4\), så exponentialfaktorn är 1.
+= \(y=C_1\cos4x+C_2\sin4x\).
+## 4.102
+? Vilken form har lösningen när rötterna är komplexa? Vilka två ekvationer ger villkoren?
+# Lös den karakteristiska ekvationen
+$ r^2+6r+13=0
+$ r=-3\pm\sqrt{9-13}=-3\pm2i
+# Rötterna \(a\pm bi\) ger \(y=e^{ax}(C_1\cos bx+C_2\sin bx)\)
+$ y=e^{-3x}(C_1\cos2x+C_2\sin2x)
+# Derivera med produktregeln
+$ y'=-3e^{-3x}(C_1\cos2x+C_2\sin2x)+e^{-3x}(-2C_1\sin2x+2C_2\cos2x)
+# Bestäm konstanterna med villkoren
+$ y(0)=C_1=2
+$ y'(0)=-3C_1+2C_2=0
+$ C_2=\frac{3C_1}{2}=3
+= \(y=e^{-3x}(2\cos2x+3\sin2x)\).
+## 4.81
+? Vilka funktioner löser den homogena ekvationen? Finns högerledet bland dem?
+# Lös den homogena ekvationen
+$ r^2+25=0
+$ r=\pm5i
+$ y_h=C_1\cos5x+C_2\sin5x
+# Multiplicera ansatsen med \(x\) när den ingår i \(y_h\)
+Ansatsen \(A\cos5x+B\sin5x\) är själv en lösning till den homogena ekvationen. Den ger 0 i vänsterledet och kan aldrig ge \(\sin5x\).
+Med en extra faktor \(x\) ingår ansatsen inte längre i den homogena lösningen.
+= \(y_p=x(A\cos5x+B\sin5x)\), eftersom \(\cos5x\) och \(\sin5x\) redan löser den homogena ekvationen.
+## 4.06
+? Vad är \(y\) respektive \(y'\) när \(x=0\), uttryckt i de två konstanterna?
+# Lös den karakteristiska ekvationen
+$ r^2+6r+8=0
+$ (r+2)(r+4)=0
+Rötterna är \(r_1=-2\) och \(r_2=-4\).
+$ y=C_1e^{-2x}+C_2e^{-4x}
+$ y'=-2C_1e^{-2x}-4C_2e^{-4x}
+# Bestäm konstanterna med villkoren
+$ C_1+C_2=1
+$ -2C_1-4C_2=0
+Den andra ekvationen ger \(C_1=-2C_2\). Sätt in det i den första.
+$ -2C_2+C_2=1
+$ C_2=-1
+$ C_1=2
+= \(y=2e^{-2x}-e^{-4x}\).
+## 4.07
+? Bestäm först den allmänna lösningen. Vilka två ekvationer ger villkoren?
+# Lös den karakteristiska ekvationen
+$ r^2-8r+12=0
+$ (r-2)(r-6)=0
+Rötterna är \(r_1=2\) och \(r_2=6\).
+$ y=C_1e^{2x}+C_2e^{6x}
+$ y'=2C_1e^{2x}+6C_2e^{6x}
+# Bestäm konstanterna med villkoren
+$ C_1+C_2=1
+$ 2C_1+6C_2=0
+Den andra ekvationen ger \(C_1=-3C_2\). Sätt in det i den första.
+$ -3C_2+C_2=1
+$ C_2=-\frac12
+$ C_1=\frac32
+= \(y=\frac32e^{2x}-\frac12e^{6x}\).
+## 4.56
+? Vilka två tal är rötter till den karakteristiska ekvationen? Vad säger \(y'(0)=0\) om konstanterna?
+# Lös den karakteristiska ekvationen
+$ r^2-1=0
+$ r=\pm1
+$ y=C_1e^x+C_2e^{-x}
+$ y'=C_1e^x-C_2e^{-x}
+# Bestäm konstanterna med villkoren
+$ y(0)=C_1+C_2=2
+$ y'(0)=C_1-C_2=0
+Den andra ekvationen visar att konstanterna är lika stora.
+$ C_1=C_2=1
+= \(y=e^x+e^{-x}\).
+## 4.82
+? Vad säger villkoret \(y'(0)=0\) om de två konstanterna?
+# Lös den karakteristiska ekvationen
+$ r^2-4=0
+$ r=\pm2
+$ y=C_1e^{2x}+C_2e^{-2x}
+$ y'=2C_1e^{2x}-2C_2e^{-2x}
+# Bestäm konstanterna med villkoren
+$ y(0)=C_1+C_2=3
+$ y'(0)=2C_1-2C_2=0
+Den andra ekvationen ger \(C_1=C_2\).
+$ C_1=C_2=1,5
+= \(y=1,5e^{2x}+1,5e^{-2x}\).
+## 4.83
+? Vad är \(\cos0\) och \(\sin0\)? Vilken konstant ger varje villkor?
+# Lös den karakteristiska ekvationen
+$ r^2+4=0
+$ r=\pm2i
+$ y=C_1\cos2x+C_2\sin2x
+$ y'=-2C_1\sin2x+2C_2\cos2x
+# Bestäm konstanterna med villkoren
+$ y(0)=C_1=2
+$ y'(0)=2C_2=-4
+$ C_2=-2
+= \(y=2\cos2x-2\sin2x\).
+## 4.121
+? Vilka värden får de två konstanterna av villkoren? Hur kan en summa av cosinus och sinus skrivas som en enda cosinusfunktion?
+a)
+# Lös den karakteristiska ekvationen
+$ r^2+9=0
+$ r=\pm3i
+$ y=C_1\cos3x+C_2\sin3x
+$ y'=-3C_1\sin3x+3C_2\cos3x
+# Bestäm konstanterna med villkoren
+$ y(0)=C_1=3
+$ y'(0)=3C_2=-12
+$ C_2=-4
+= \(y=3\cos3x-4\sin3x\).
+b)
+# Additionsformeln för cosinus: \(\cos(u+v)=\cos u\cos v-\sin u\sin v\)
+$ A\cos(3x+\varphi)=A\cos\varphi\cos3x-A\sin\varphi\sin3x
+# Jämför koefficienterna
+$ A\cos\varphi=3
+$ A\sin\varphi=4
+# Trigonometriska ettan ger amplituden
+Kvadrera båda ekvationerna och addera dem.
+$ A^2\left(\cos^2\varphi+\sin^2\varphi\right)=3^2+4^2
+$ A^2=25
+$ A=5
+Figuren visar samma sak: kurvan når precis 5 och \(-5\).
+# Kvoten mellan sinus och cosinus ger vinkeln
+Både \(\cos\varphi\) och \(\sin\varphi\) är positiva, så \(\varphi\) ligger i första kvadranten.
+$ \tan\varphi=\frac43
+$ \varphi\approx0,927
+= \(y\approx5\cos(3x+0,927)\). Amplituden är 5.
+## 4.127
+? Vilka två ekvationer får du när du sätter \(x=0\) i \(y\) och \(y'\)?
+# Lös den karakteristiska ekvationen
+$ r^2-5r+6=0
+$ (r-2)(r-3)=0
+Rötterna är \(r_1=2\) och \(r_2=3\).
+$ y=C_1e^{2x}+C_2e^{3x}
+$ y'=2C_1e^{2x}+3C_2e^{3x}
+# Bestäm konstanterna med villkoren
+$ C_1+C_2=2
+$ 2C_1+3C_2=1
+Subtrahera två gånger den första ekvationen från den andra.
+$ C_2=1-4=-3
+$ C_1=2-(-3)=5
+= \(y=5e^{2x}-3e^{3x}\).
+## 4.128
+? Vilken av termerna försvinner på grund av villkoret \(y(0)=0\)?
+# Lös den karakteristiska ekvationen
+$ r^2+25=0
+$ r=\pm5i
+$ y=C_1\cos5x+C_2\sin5x
+# Villkoret \(y(0)=0\)
+$ C_1\cos0+C_2\sin0=0
+$ C_1=0
+# Villkoret \(y'(0)=10\)
+$ y'=5C_2\cos5x
+$ 5C_2=10
+$ C_2=2
+= \(y=2\sin5x\).
+## 4.129
+? Vilka komplexa rötter har den karakteristiska ekvationen? Vilken deriveringsregel behövs?
+# Lös den karakteristiska ekvationen
+$ r^2+2r+5=0
+$ r=-1\pm\sqrt{1-5}=-1\pm2i
+# Rötterna \(a\pm bi\) ger \(y=e^{ax}(C_1\cos bx+C_2\sin bx)\)
+$ y=e^{-x}(C_1\cos2x+C_2\sin2x)
+# Derivera med produktregeln
+$ y'=-e^{-x}(C_1\cos2x+C_2\sin2x)+e^{-x}(-2C_1\sin2x+2C_2\cos2x)
+# Bestäm konstanterna med villkoren
+$ y(0)=C_1=1
+$ y'(0)=-C_1+2C_2=0
+$ C_2=\frac12
+= \(y=e^{-x}\left(\cos2x+\frac12\sin2x\right)\).
+## 4.130
+? Hur många olika rötter har den karakteristiska ekvationen? Vilken deriveringsregel behövs?
+# Lös den karakteristiska ekvationen
+$ r^2-4r+4=0
+$ (r-2)^2=0
+$ r=2
+# En dubbelrot \(r\) ger \(y=(C_1+C_2x)e^{rx}\)
+$ y=(C_1+C_2x)e^{2x}
+$ y'=(C_2+2C_1+2C_2x)e^{2x}
+# Bestäm konstanterna med villkoren
+$ y(0)=C_1=2
+$ y'(0)=C_2+2C_1=1
+$ C_2=1-4=-3
+= \(y=(2-3x)e^{2x}\).
+## 4.169
+? Vilken konstant bestäms av \(y(0)\) och vilken bestäms av \(y'(0)\)?
+# Lös den karakteristiska ekvationen
+$ r^2+49=0
+$ r=\pm7i
+$ y=C_1\cos7x+C_2\sin7x
+$ y'=-7C_1\sin7x+7C_2\cos7x
+# Bestäm konstanterna med villkoren
+$ y(0)=C_1=4
+$ y'(0)=7C_2=-7
+$ C_2=-1
+= \(y=4\cos7x-\sin7x\).
+## 4.170
+? Vilken form har lösningen vid en dubbelrot? Vad blir derivatan när \(x=0\)?
+# Lös den karakteristiska ekvationen
+$ r^2+4r+4=0
+$ (r+2)^2=0
+$ r=-2
+# En dubbelrot \(r\) ger \(y=(C_1+C_2x)e^{rx}\)
+$ y=(C_1+C_2x)e^{-2x}
+$ y'=(C_2-2C_1-2C_2x)e^{-2x}
+# Bestäm konstanterna med villkoren
+$ y(0)=C_1=1
+$ y'(0)=C_2-2C_1=0
+$ C_2=2
+= \(y=(1+2x)e^{-2x}\).
+## 4.519
+? Vilka värden får konstanterna? Kan du skriva lösningen som en enda sinusfunktion?
+# Lös den karakteristiska ekvationen
+$ r^2+4=0
+$ r=\pm2i
+$ y=C_1\cos2x+C_2\sin2x
+$ y'=-2C_1\sin2x+2C_2\cos2x
+# Bestäm konstanterna med villkoren
+$ y(0)=C_1=1
+$ y'(0)=2C_2=2
+$ C_2=1
+$ y=\cos2x+\sin2x
+# Skriv om till en enda sinusfunktion: \(a\sin u+b\cos u=\sqrt{a^2+b^2}\sin(u+v)\)
+$ \cos2x+\sin2x=\sqrt{1^2+1^2}\sin(2x+v)=\sqrt2\sin(2x+v)
+Sinus har som störst värdet 1. Amplituden är därför det största värdet.
+= \(y=\cos2x+\sin2x\). Det största värdet är \(\sqrt2\approx1,414\).

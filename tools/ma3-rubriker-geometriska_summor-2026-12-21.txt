@@ -1,0 +1,104 @@
+## 4.40
+? Skriv upp \(S_n\) och under den \(k\cdot S_n\). Vilka termer finns i båda raderna?
+# Skriv upp summan
+$ S_n=a+ak+ak^2+\cdots+ak^{n-1}
+# Multiplicera summan med \(k\)
+$ kS_n=ak+ak^2+\cdots+ak^{n-1}+ak^n
+# Subtrahera den första raden från den andra
+Alla termer utom två finns i båda raderna och försvinner.
+$ kS_n-S_n=ak^n-a
+$ S_n(k-1)=a(k^n-1)
+# Dela med \(k-1\)
+Det går eftersom \(k\ne1\).
+$ S_n=\frac{a(k^n-1)}{k-1}
+= \(kS_n-S_n=ak^n-a\) ger \(S_n=\frac{a(k^n-1)}{k-1}\) när \(k\ne1\).
+## 4.50
+a)
+# Varje term är 2,5 gånger den föregående
+Den första termen är 800 och kvoten är 2,5. Sex dagar ger sex termer, så den sista exponenten är 5.
+$ 800+800\cdot2,5+800\cdot2,5^2+800\cdot2,5^3+800\cdot2,5^4+800\cdot2,5^5
+= \(800+800\cdot2,5+800\cdot2,5^2+\dots+800\cdot2,5^5\).
+b)
+# Geometrisk summa: \(S_n=\frac{a(k^n-1)}{k-1}\)
+$ S_6=\frac{800(2,5^6-1)}{2,5-1}=129\,675
+= 129 675 visningar.
+c)
+# Granska antagandet om samma kvot varje dag
+Efter 20 dagar skulle modellen ge cirka 49 miljarder visningar. Så många tittare finns inte.
+= Antalet möjliga tittare är begränsat, så tillväxten kan inte fortsätta i samma takt.
+## 4.70
+# Geometrisk talföljd: kvoten är konstant
+Talföljden börjar 18, 20, 22, 24.
+$ \frac{20}{18}\approx1,11
+$ \frac{22}{20}=1,10
+Kvoterna är olika.
+# Aritmetisk talföljd: differensen är konstant
+$ 20-18=22-20=24-22=2
+## 4.85
+# Geometrisk summa: \(S_n=\frac{a(k^n-1)}{k-1}\)
+Här är \(a=40\), \(k=1,6\) och \(n=8\).
+$ S_8=\frac{40(1,6^8-1)}{1,6-1}\approx2797
+# Granska antagandet om samma kvot varje omgång
+Målgruppen är begränsad, och samma personer kan nås flera gånger. Kvoten borde därför minska med tiden.
+= Cirka 2800 delningar. Modellen tar inte hänsyn till att antalet möjliga mottagare är begränsat.
+## 4.90
+# Jämför termerna 5–8 med termerna 1–4
+Varje term har multiplicerats med \(k\) fyra gånger. Summan av termerna 5–8 är därför \(k^4\cdot S_4\).
+$ S_8=S_4+k^4S_4
+# Sätt in \(S_4=30\) och \(S_8=510\)
+$ 510=30+30k^4\quad\Leftrightarrow\quad k^4=16\quad\Leftrightarrow\quad k=\pm2
+# Bestäm \(a\) med \(S_4=30\)
+$ k=2:\quad a+2a+4a+8a=15a=30\quad\Leftrightarrow\quad a=2
+$ k=-2:\quad a-2a+4a-8a=-5a=30\quad\Leftrightarrow\quad a=-6
+= \(a=2\) och \(k=2\), eller \(a=-6\) och \(k=-2\).
+## 4.100
+# Modell A: geometrisk summa med \(k=1,1\)
+$ S_A=\frac{1000(1,1^8-1)}{1,1-1}\approx11\,436
+# Modell B: beloppen ökar med 150 kr varje år
+Det åttonde beloppet är \(1000+7\cdot150=2050\) kr. Lägg ihop beloppen parvis, det första med det sista och så vidare. Varje par har summan 3050 kr.
+$ S_B=4\cdot3050=12\,200
+# Jämför hur modellerna växer
+Modell A ökar med 10 % av ett allt större belopp, alltså exponentiellt. Modell B ökar med lika många kronor varje år, alltså linjärt. På lång sikt ger modell A mest.
+= Modell B ger mest under de första 8 åren, 12 200 kr mot cirka 11 436 kr. Modell A växer exponentiellt och modell B linjärt.
+## 4.188
+# Nämnaren \(k-1\) får inte vara noll
+När \(k=1\) är nämnaren noll, så formeln går inte att använda.
+# Alla termer är lika när \(k=1\)
+$ S_n=a+a\cdot1+a\cdot1^2+\cdots+a\cdot1^{n-1}
+Det är \(n\) termer, och alla är lika med \(a\).
+$ S_n=na
+= När \(k=1\) blir nämnaren noll, så formeln gäller inte. Alla termer är då lika med \(a\), och \(S_n=na\).
+## 4.194
+? Vad betyder uttrycket \(2000\cdot1,05^5\)? Hur många insättningar ska räknas med?
+# Tolka Tures uttryck
+Insättningen har ökat fem gånger när det sjätte året kommer. \(2000\cdot1,05^5\) är alltså bara insättningen år 6.
+# Geometrisk summa: \(S_n=\frac{a(k^n-1)}{k-1}\)
+$ S_6=\frac{2000(1,05^6-1)}{1,05-1}\approx13\,604
+= Ture har bara räknat ut den sjätte insättningen. Totalt sätts cirka 13 604 kr in.
+## 4.197
+? Dela upp de \(2n\) termerna i två lika stora grupper. Hur hänger den andra gruppen ihop med den första?
+# Dela upp summan i två delar
+$ S_{2n}=(a+ak+\cdots+ak^{n-1})+(ak^n+ak^{n+1}+\cdots+ak^{2n-1})
+# Bryt ut \(k^n\) ur den andra delen
+$ ak^n+ak^{n+1}+\cdots+ak^{2n-1}=k^n(a+ak+\cdots+ak^{n-1})=k^nS_n
+# Lägg ihop delarna
+$ S_{2n}=S_n+k^nS_n=S_n(1+k^n)
+= Den andra halvan av termerna har summan \(k^nS_n\), så \(S_{2n}=S_n+k^nS_n=S_n(1+k^n)\).
+## 4.200
+# Geometrisk summa: \(S_n=\frac{a(k^n-1)}{k-1}\)
+Här är \(a=100\) och \(k=1,2\).
+$ S_{20}=\frac{100(1,2^{20}-1)}{1,2-1}\approx18\,669
+# Jämför med en linjär modell
+En linjär modell har lika många nya användare varje vecka. Med 100 nya per vecka blir det \(20\cdot100=2000\) användare.
+# Jämför veckornas tillskott
+Under vecka 20 tillkommer \(100\cdot1,2^{19}\approx3195\) användare. Det är mer än 30 gånger så många som under vecka 1.
+= Påståendet är fel. Efter 20 veckor är det cirka 18 669 användare, och tillskottet blir större varje vecka. En linjär modell passar inte.
+## 4.233
+# Tolka Hugos uttryck
+\(2000\cdot1,03^5\) är värdet av en enda insättning efter fem år med ränta.
+# Skriv upp insättningarnas värde
+Den femte insättningen har inte hunnit få någon ränta. Den första har fått ränta i fyra år.
+$ 2000+2000\cdot1,03+2000\cdot1,03^2+2000\cdot1,03^3+2000\cdot1,03^4
+# Geometrisk summa: \(S_n=\frac{a(k^n-1)}{k-1}\)
+$ S_5=\frac{2000(1,03^5-1)}{1,03-1}\approx10\,618
+= Hugo har bara räknat med en insättning. Det korrekta värdet är cirka 10 618 kr.

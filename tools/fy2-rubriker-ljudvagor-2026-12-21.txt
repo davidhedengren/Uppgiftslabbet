@@ -1,0 +1,533 @@
+## 2.73
+? Hur ser grundtonens våg ut i ett öppet rör? Hur stor del av en våglängd ryms i röret?
+# Grundton i ett öppet rör: \(L=\dfrac{\lambda}{2}\)
+Det är buk i båda ändarna och en nod i mitten.
+$ \lambda=2\cdot0,68=1,36~m
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f=\frac{340}{1,36}=250~Hz
+= Grundtonens frekvens är 250 Hz.
+## 2.74
+? Hur ser grundtonens våg ut i ett halvöppet rör? Hur stor del av en våglängd ryms i röret?
+# Grundton i ett halvöppet rör: \(L=\dfrac{\lambda}{4}\)
+Det är nod i den slutna änden och buk i den öppna.
+$ \lambda=4\cdot0,40=1,60~m
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f=\frac{340}{1,60}\approx213~Hz
+= Grundtonens frekvens är cirka 213 Hz.
+## 2.75
+? Vilka multipler av grundtonen finns i en öppen pipa?
+# Ett öppet rör har alla multipler av grundtonen: \(f_n=n\cdot f_1\)
+Första övertonen är nästa ton efter grundtonen, alltså \(n=2\).
+$ f_2=2\cdot220=440~Hz
+= Första övertonen har frekvensen 440 Hz.
+## 2.76
+? Hur stor del av en våglängd skiljer det mellan två resonanser efter varandra?
+# Mellan två resonanser skiljer det en halv våglängd: \(L_2-L_1=\dfrac{\lambda}{2}\)
+$ \frac{\lambda}{2}=0,533-0,168=0,365~m
+$ \lambda=2\cdot0,365=0,730~m
+# Ljudets hastighet: \(v=f\lambda\)
+$ v=467\cdot0,730\approx341~m/s
+= Ljudhastigheten i försöket är 341 m/s.
+## 2.77
+? Hur många halva våglängder har grundtonen i ett öppet rör? Vilket nummer har då mönstret med fem?
+# Fem halva våglängder ryms i röret: \(L=5\cdot\dfrac{\lambda}{2}\)
+$ \lambda=\frac{2\cdot0,85}{5}=0,34~m
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f=\frac{340}{0,34}=1000~Hz
+# Grundtonen har en halv våglängd
+Första övertonen har två halva våglängder, andra övertonen tre och tredje övertonen fyra. Fem halva våglängder är alltså fjärde övertonen.
+= Frekvensen är 1 000 Hz och tonen är den fjärde övertonen.
+## 2.79
+? Vilka multipler av grundtonen finns i ett öppet rör, och vilka finns i ett halvöppet? Vilken sort passar till 255 Hz och 425 Hz?
+# Pröva ett öppet rör: \(f_n=n\cdot f_1\)
+Resonanserna är alla multipler av grundtonen, så skillnaden mellan dem är \(f_1\).
+$ f_1=425-255=170~Hz
+$ \frac{255}{170}=1,5
+Kvoten är inte ett heltal, så röret är inte öppet i båda ändar.
+# Pröva ett halvöppet rör: bara udda multipler av \(f_1\)
+Skillnaden mellan två resonanser är då \(2f_1\).
+$ f_1=\frac{425-255}{2}=85~Hz
+$ \frac{255}{85}=3
+$ \frac{425}{85}=5
+Det är två udda tal efter varandra, så röret är halvöppet.
+# Grundton i ett halvöppet rör: \(L=\dfrac{\lambda}{4}\)
+$ \lambda=\frac{340}{85}=4,0~m
+$ L=\frac{4,0}{4}=1,0~m
+= Röret är slutet i ena änden och 1,0 m långt.
+## 2.80
+? Vilken våglängd har grundtonen i ett öppet rör? Vilken hastighet hade ljudet då i försöket?
+# Grundton i ett öppet rör: \(L=\dfrac{\lambda}{2}\)
+$ \lambda=2\cdot0,650=1,30~m
+# Ljudets hastighet: \(v=f\lambda\)
+$ v=270\cdot1,30=351~m/s
+# Temperaturen: \(v=331+0,60T\)
+$ T=\frac{351-331}{0,60}\approx33\ ^\circ\mathrm{C}
+# Rimligheten
+Så varmt är det sällan i ett klassrum. Ett litet fel i längden eller frekvensen ändrar temperaturen med flera grader.
+= Mätningen motsvarar 33 °C. Det är möjligt men ovanligt varmt för ett klassrum, så ett mätfel är troligare.
+## 2.81
+? Hur många halva våglängder ryms i röret när det har tre noder?
+# Tre noder ger tre halva våglängder: \(L=3\cdot\dfrac{\lambda}{2}\)
+Det är en halv våglängd mellan två noder och en fjärdedels våglängd ut till varje öppen ände.
+$ \lambda=\frac{2\cdot0,75}{3}=0,50~m
+= Våglängden är 0,50 m.
+## 2.82
+? Vilka multipler av grundtonen finns i ett halvöppet rör? Vilken av dem kommer närmast efter grundtonen?
+# Ett halvöppet rör har bara udda multipler av grundtonen: \(f_1,\ 3f_1,\ 5f_1\)
+Nästa resonans efter grundtonen är \(3f_1\).
+$ f_1=\frac{425}{3}\approx142~Hz
+= Grundtonens frekvens är cirka 142 Hz.
+## 2.84
+? Hur många halva våglängder ryms i röret när det har fyra noder? Hur många har första övertonen?
+# Vågens hastighet: \(v=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{340}{680}=0,50~m
+# Fyra noder ger fyra halva våglängder: \(L=4\cdot\dfrac{\lambda}{2}\)
+$ L=4\cdot\frac{0,50}{2}=1,0~m
+# Ett öppet rör har alla multipler av grundtonen: \(f_n=n\cdot f_1\)
+Tonen med fyra noder är \(f_4\). Första övertonen är \(f_2\).
+$ f_1=\frac{680}{4}=170~Hz
+$ f_2=2\cdot170=340~Hz
+= Röret är 1,0 m långt och första övertonen har frekvensen 340 Hz.
+## 2.86
+? Är det nod eller buk vid en öppen ände? Hur många noder har grundtonen?
+# Vid en öppen ände är det en buk
+Luften kan röra sig fritt där. Grundtonen har så få noder som möjligt, alltså en.
+[F]
+= Grundtonen har bukar i båda ändarna och en nod i mitten.
+## 2.87
+? Hur stor del av en våglängd ryms i ett halvöppet rör när grundtonen ljuder?
+# Grundton i ett halvöppet rör: \(L=\dfrac{\lambda}{4}\)
+$ \lambda=4\cdot0,425=1,70~m
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f=\frac{340}{1,70}=200~Hz
+= Grundtonens frekvens är 200 Hz.
+## 2.88
+? Hur stor del av en våglängd är det mellan två noder intill varandra?
+# Mellan två noder är det en halv våglängd: \(d=\dfrac{\lambda}{2}\)
+$ \lambda=2\cdot0,34=0,68~m
+= Våglängden är 0,68 m.
+## 2.89
+? Vilka multipler av grundtonen finns i ett halvöppet rör?
+# Ett halvöppet rör har bara udda multipler av grundtonen: \(f_1,\ 3f_1,\ 5f_1\)
+Första övertonen är nästa ton efter grundtonen, alltså \(3f_1\).
+$ 3f_1=3\cdot180=540~Hz
+= Första övertonen har frekvensen 540 Hz.
+## 2.91
+? Ligger pulvret vid noder eller bukar? Hur stor del av en våglängd är det mellan två ansamlingar?
+# Pulvret samlas vid noderna, där luften är stilla
+Mellan två noder är det en halv våglängd.
+$ \lambda=2\cdot0,145=0,290~m
+# Ljudets hastighet: \(v=f\lambda\)
+$ v=1180\cdot0,290\approx342~m/s
+# Grundton i ett öppet rör: \(L=\dfrac{\lambda}{2}\)
+$ \lambda_1=2\cdot0,87=1,74~m
+$ f_1=\frac{342}{1,74}\approx197~Hz
+= Ljudhastigheten är 342 m/s och grundtonens frekvens cirka 197 Hz.
+## 2.92
+? Vilken våglängd har ljudet? Hur många halva våglängder ryms i röret vid nästa resonans?
+# Tre halva våglängder ryms i röret: \(L=3\cdot\dfrac{\lambda}{2}\)
+$ \lambda=\frac{2\cdot0,72}{3}=0,48~m
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f=\frac{340}{0,48}\approx708~Hz
+# Vid nästa resonans ryms fyra halva våglängder
+$ \lambda=\frac{2\cdot0,72}{4}=0,36~m
+$ f=\frac{340}{0,36}\approx944~Hz
+= Frekvensen är 708 Hz och nästa resonansfrekvens är 944 Hz.
+## 2.93
+? Hur stor del av en våglängd skiljer det mellan två resonanser efter varandra?
+# Mellan två resonanser skiljer det en halv våglängd: \(L_2-L_1=\dfrac{\lambda}{2}\)
+$ \frac{\lambda}{2}=0,555-0,185=0,370~m
+$ \lambda=2\cdot0,370=0,740~m
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f=\frac{340}{0,740}\approx459~Hz
+= Våglängden är 0,740 m och frekvensen 459 Hz.
+## 2.94
+? Hur stor del av en våglängd ryms i varje rör när grundtonen ljuder? Vilka multipler av grundtonen har rören?
+# Lika grundton ger lika våglängd: \(\lambda=2L_\text{öppet}\) och \(\lambda=4L_\text{halvöppet}\)
+$ \lambda=2\cdot0,75=1,50~m
+$ L_\text{halvöppet}=\frac{1,50}{4}=0,375~m
+# Grundtonen: \(v=f\lambda\), lös ut \(f\)
+$ f_1=\frac{340}{1,50}\approx226,7~Hz
+# Det öppna röret har alla multipler, det halvöppna bara de udda
+$ 2f_1=2\cdot226,7\approx453~Hz
+$ 3f_1=3\cdot226,7\approx680~Hz
+= Det halvöppna röret ska vara 0,375 m långt. Första övertonerna blir olika: 453 Hz i det öppna röret och 680 Hz i det halvöppna.
+## 2.126
+? Är det nod eller buk vid en öppen ände? Hur många noder har grundtonen?
+# Vid en öppen ände är det en buk
+Luften kan röra sig fritt där. Grundtonen har så få noder som möjligt, alltså en.
+[F]
+= Pipan har bukar i båda ändarna och en nod i mitten: B–N–B.
+## 2.127
+? Kan luften röra sig vid den stängda änden? Kan den röra sig vid den öppna?
+# Vid en stängd ände är det en nod och vid en öppen ände en buk
+Luften står stilla vid väggen men kan röra sig fritt vid öppningen. Grundtonen har inga fler noder.
+[F]
+= Pipan har en nod i den stängda änden och en buk i den öppna: N–B.
+## 2.128
+? Är det nod eller buk vid en öppen ände? Hur många noder har första övertonen?
+# Vid en öppen ände är det en buk
+Grundtonen har en nod. Första övertonen har en nod till, alltså två.
+[F]
+= Mönstret är B–N–B–N–B, med två noder och tre bukar.
+## 2.129
+? Är det nod eller buk vid den stängda änden? Hur många noder har första övertonen?
+# Vid en stängd ände är det en nod och vid en öppen ände en buk
+Grundtonen har en nod. Första övertonen har en nod till, alltså två.
+[F]
+= Mönstret är N–B–N–B, med två noder och två bukar.
+## 2.130
+? Vilka multipler av grundtonen finns i en halvöppen pipa? Hur många noder har den här tonen?
+# En halvöppen pipa har bara udda multipler av grundtonen: \(f_1,\ 3f_1,\ 5f_1\)
+Första övertonen är \(3f_1\) och andra övertonen är \(5f_1\).
+# Vid en stängd ände är det en nod och vid en öppen ände en buk
+Grundtonen har en nod. Varje överton har en nod till, så andra övertonen har tre.
+[F]
+= Tonen är andra övertonen. Mönstret är N–B–N–B–N–B.
+## 2.133
+? Hur många halva våglängder ryms i pipan i varje bild?
+?a Hur många halva våglängder ryms i pipan i den undre bilden? Hur många har grundtonen?
+?b Vilken våglängd har grundtonen? Hur stor del av den ryms i pipan?
+a)
+# En öppen pipa har alla multipler av grundtonen: \(f_n=n\cdot f_1\)
+Den undre bilden har tre halva våglängder, så \(n=3\).
+$ f_3=3\cdot340=1020~Hz
+= Tonen har frekvensen 1 020 Hz.
+b)
+# Vågens hastighet: \(v=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{340}{340}=1,0~m
+# Grundton i en öppen pipa: \(L=\dfrac{\lambda}{2}\)
+$ L=\frac{1,0}{2}=0,50~m
+= Pipan är 0,50 m lång.
+## 2.140
+? Hur många fjärdedels våglängder ryms i pipan? Hur många har grundtonen?
+# Tre fjärdedels våglängder ryms i pipan: \(L=3\cdot\dfrac{\lambda}{4}\)
+Grundtonen har en fjärdedels våglängd. Nästa möjliga mönster har tre, så figuren visar första övertonen.
+$ \lambda=\frac{4\cdot0,45}{3}=0,60~m
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f=\frac{340}{0,60}\approx567~Hz
+= Figuren visar första övertonen. Frekvensen är cirka 570 Hz.
+## 2.141
+? Hur många halva våglängder ryms i röret? Hur många har grundtonen?
+# Fyra halva våglängder ryms i röret: \(L=4\cdot\dfrac{\lambda}{2}\)
+Grundtonen har en halv våglängd, så figuren visar tredje övertonen.
+$ \lambda=\frac{2\cdot0,80}{4}=0,40~m
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f=\frac{340}{0,40}=850~Hz
+# Tredje övertonen har fyra gånger grundtonens frekvens
+$ f_1=\frac{850}{4}\approx213~Hz
+= Figuren visar tredje övertonen med frekvensen 850 Hz. Grundtonen har frekvensen 213 Hz.
+## 2.142
+? Hur många fjärdedels våglängder ryms i pipan? Hur många ryms vid nästa resonans?
+# Fem fjärdedels våglängder ryms i pipan: \(L=5\cdot\dfrac{\lambda}{4}\)
+$ \lambda=\frac{4\cdot0,55}{5}=0,44~m
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f=\frac{340}{0,44}\approx773~Hz
+# En halvöppen pipa har bara udda multipler av grundtonen
+Tonen är \(5f_1\) och nästa resonans är \(7f_1\).
+$ f_1=\frac{773}{5}=154,6~Hz
+$ 7f_1=7\cdot154,6\approx1080~Hz
+= Våglängden är 0,44 m och frekvensen 770 Hz. Nästa resonansfrekvens är 1 080 Hz.
+## 2.143
+? Hur stor del av en våglängd ryms i varje pipa när grundtonen ljuder? Vilka multipler av grundtonen har pipan?
+# Pipa A är öppen: \(L=\dfrac{\lambda}{2}\)
+$ \lambda=2\cdot0,50=1,00~m
+$ f_1=\frac{340}{1,00}=340~Hz
+# Pipa B är halvöppen: \(L=\dfrac{\lambda}{4}\)
+$ \lambda=4\cdot0,50=2,00~m
+$ f_1=\frac{340}{2,00}=170~Hz
+# Den öppna pipan har alla multipler, den halvöppna bara de udda
+A: 340 Hz, 680 Hz och 1 020 Hz.
+B: 170 Hz, 510 Hz och 850 Hz.
+= Grundtonen är 340 Hz i A och 170 Hz i B, så B låter mörkast. Klangen skiljer sig eftersom B saknar de jämna multiplerna.
+## 2.146
+? Är det nod eller buk vid en öppen ände? Hur många noder har andra övertonen?
+# Vid en öppen ände är det en buk
+Grundtonen har en nod och varje överton har en nod till. Andra övertonen har alltså tre noder. Mönstret är B–N–B–N–B–N–B.
+# Tre noder ger tre halva våglängder: \(L=3\cdot\dfrac{\lambda}{2}\)
+$ \lambda=\frac{2\cdot0,66}{3}=0,44~m
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f=\frac{340}{0,44}\approx773~Hz
+= Det finns tre noder inuti pipan. Frekvensen är cirka 770 Hz.
+## 2.193
+? Hur stor del av en våglängd ryms i ett halvöppet rör när grundtonen ljuder?
+# Grundton i ett halvöppet rör: \(L=\dfrac{\lambda}{4}\)
+$ \lambda=4\cdot0,85=3,40~m
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f=\frac{340}{3,40}=100~Hz
+= Grundtonens frekvens är 100 Hz.
+## 2.362
+? Är det nod eller buk vid en öppen ände, och vid en sluten? Hur stor del av en våglängd ryms i varje pipa?
+?a Är det nod eller buk vid en öppen ände? Hur stor del av en våglängd ryms i pipan?
+?b Är det nod eller buk vid den slutna änden? Hur stor del av en våglängd ryms i pipan?
+a)
+# Grundton i en öppen pipa: \(L=\dfrac{\lambda}{2}\)
+$ \lambda=2\cdot0,60=1,20~m
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f=\frac{340}{1,20}\approx283~Hz
+= Grundtonens frekvens är cirka 280 Hz.
+b)
+# Grundton i en halvöppen pipa: \(L=\dfrac{\lambda}{4}\)
+$ \lambda=4\cdot0,60=2,40~m
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f=\frac{340}{2,40}\approx142~Hz
+= Grundtonens frekvens är cirka 140 Hz.
+## 2.363
+? Är provröret ett öppet eller halvöppet rör? Hur stor del av en våglängd ryms i det?
+# Provröret är slutet i botten: \(L=\dfrac{\lambda}{4}\)
+$ \lambda=4\cdot0,15=0,60~m
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f=\frac{340}{0,60}\approx567~Hz
+= Grundtonen bör ha frekvensen 570 Hz.
+## 2.364
+? Hur stor del av en våglängd ryms i en öppen pipa? Hur ändras längden när frekvensen fördubblas?
+?a Hur stor del av en våglängd ryms i en öppen pipa när grundtonen ljuder?
+?b Vilken frekvens har tonen en oktav högre?
+?c Vilken frekvens har tonen en oktav lägre?
+a)
+# Vågens hastighet: \(v=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{340}{65,4}\approx5,20~m
+# Grundton i en öppen pipa: \(L=\dfrac{\lambda}{2}\)
+$ L=\frac{5,20}{2}=2,60~m
+= Pipan ska vara 2,60 m lång.
+b)
+# En oktav högre är dubbla frekvensen
+$ f=2\cdot65,4=130,8~Hz
+# Vågens hastighet: \(v=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{340}{130,8}\approx2,60~m
+# Grundton i en öppen pipa: \(L=\dfrac{\lambda}{2}\)
+$ L=\frac{2,60}{2}=1,30~m
+= Pipan ska vara 1,30 m lång.
+c)
+# En oktav lägre är halva frekvensen
+$ f=\frac{65,4}{2}=32,7~Hz
+# Vågens hastighet: \(v=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{340}{32,7}\approx10,4~m
+# Grundton i en öppen pipa: \(L=\dfrac{\lambda}{2}\)
+$ L=\frac{10,4}{2}=5,20~m
+= Pipan ska vara 5,20 m lång.
+## 2.365
+? Hur stor del av en våglängd ryms i pipan före och efter att öppningen täcks för?
+# En öppen pipa har \(\lambda=2L\) och en halvöppen pipa \(\lambda=4L\)
+Våglängden blir dubbelt så lång när ena öppningen täcks. Då halveras frekvensen, eftersom ljudhastigheten är densamma.
+$ f=\frac{330}{2}=165~Hz
+= Grundtonen får frekvensen 165 Hz.
+## 2.366
+? Är flaskan en öppen eller halvöppen pipa? Vilka multipler av grundtonen finns då?
+# Flaskan är sluten i botten och har bara udda multipler av grundtonen
+Första övertonen är \(3f_1\).
+$ 3f_1=3\cdot570=1710~Hz
+= Första övertonen har frekvensen 1 710 Hz.
+## 2.367
+? Ändras pipans längd när det blir kallare? Vilken storhet är då konstant?
+# Pipans längd bestämmer våglängden, som är densamma
+Enligt \(v=f\lambda\) är frekvensen då proportionell mot ljudhastigheten.
+# Ljudhastigheten vid 20 °C och 0 °C
+$ v_1=331+0,6\cdot20=343~m/s
+$ v_2=331~m/s
+# Grundtonen vid 0 °C: \(\dfrac{f_2}{f_1}=\dfrac{v_2}{v_1}\)
+$ f_2=130,8\cdot\frac{331}{343}\approx126~Hz
+= Grundtonen har frekvensen 126 Hz vid 0 °C.
+## 2.369
+? Vilken ton är den lägsta som röret kan ge? Hur stor del av våglängden ryms då?
+?a Vilken ton är den lägsta som röret kan ge? Hur stor del av våglängden ryms då?
+?b Vilka multipler av grundtonen finns i ett öppet rör?
+# Grundton i ett öppet rör: \(L=\dfrac{\lambda}{2}\)
+$ \lambda=2\cdot0,70=1,40~m
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f_1=\frac{340}{1,40}\approx243~Hz
+a)
+= Den lägsta frekvensen är cirka 240 Hz.
+b)
+# Ett öppet rör har alla multipler av grundtonen: \(f_n=n\cdot f_1\)
+$ f_2=2\cdot243=486~Hz
+= Den näst lägsta frekvensen är cirka 490 Hz.
+## 2.370
+? Vilken grundton har röret? Vilka multipler av den finns i ett halvöppet rör?
+?a Vilken grundton har röret? Vilka multipler av den ligger mellan 500 Hz och 1 500 Hz?
+?b Vilken grundton har röret? Vilka multipler av den ligger mellan 500 Hz och 1 500 Hz?
+# Grundton i ett halvöppet rör: \(L=\dfrac{\lambda}{4}\)
+$ \lambda=4\cdot0,34=1,36~m
+$ f_1=\frac{340}{1,36}=250~Hz
+# Ett halvöppet rör har bara udda multipler av grundtonen
+$ 3f_1=3\cdot250=750~Hz
+$ 5f_1=5\cdot250=1250~Hz
+$ 7f_1=7\cdot250=1750~Hz
+a)
+# Första resonansen i intervallet
+Grundtonen 250 Hz ligger under 500 Hz. Nästa är 750 Hz.
+= Den första resonansen hörs vid 750 Hz.
+b)
+# Sista resonansen i intervallet
+1 750 Hz ligger över 1 500 Hz. Den närmast före är 1 250 Hz.
+= Den sista resonansen hörs vid 1 250 Hz.
+## 2.371
+? Vilken grundton har röret? Vilka multipler av den finns i ett öppet rör?
+?a Vilken grundton har röret? Ligger den i intervallet?
+?b Vilka multipler av grundtonen finns i ett öppet rör? Vilken är den sista under 1 500 Hz?
+# Grundton i ett öppet rör: \(L=\dfrac{\lambda}{2}\)
+$ \lambda=2\cdot0,45=0,90~m
+$ f_1=\frac{340}{0,90}\approx378~Hz
+a)
+# Grundtonen ligger i intervallet
+378 Hz är mer än 200 Hz.
+= Den lägsta resonansen hörs vid cirka 380 Hz.
+b)
+# Ett öppet rör har alla multipler av grundtonen: \(f_n=n\cdot f_1\)
+$ f_3=3\cdot378\approx1130~Hz
+$ f_4=4\cdot378\approx1510~Hz
+Den fjärde ligger över 1 500 Hz.
+= Den högsta resonansen hörs vid cirka 1 130 Hz.
+## 2.374
+? Hur stor del av en våglängd skiljer det mellan två resonanser efter varandra?
+?a Hur stor del av en våglängd skiljer det mellan två resonanser efter varandra?
+?b Vilken våglängd har ljudet? Hur hör den ihop med hastigheten?
+# Mellan två resonanser skiljer det en halv våglängd: \(L_2-L_1=\dfrac{\lambda}{2}\)
+$ \frac{\lambda}{2}=31,25-9,75=21,5~cm
+$ \lambda=2\cdot21,5=43,0~cm
+a)
+= Våglängden är 0,430 m.
+b)
+# Ljudets hastighet: \(v=f\lambda\)
+$ v=800\cdot0,430=344~m/s
+= Ljudets hastighet är 344 m/s.
+## 2.376
+? Hur stor del av en våglängd ryms i pipan? Vad händer med våglängden när temperaturen sjunker?
+?a Hur stor del av en våglängd ryms i en halvöppen pipa när grundtonen ljuder?
+?b Ändras våglängden i pipan när temperaturen sjunker?
+a)
+# Vågens hastighet: \(v=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{340}{261,5}\approx1,300~m
+# Grundton i en halvöppen pipa: \(L=\dfrac{\lambda}{4}\)
+$ L=\frac{1,300}{4}=0,325~m
+= Pipan är 0,325 m lång.
+b)
+# Pipans längd bestämmer våglängden, som är densamma: \(\dfrac{f_1}{f_2}=\dfrac{v_1}{v_2}\)
+$ f_2=261,5\cdot\frac{331}{340}\approx255~Hz
+= Grundtonen får frekvensen 255 Hz.
+## 2.378
+? Hur stor är skillnaden mellan resonanserna? Är pipan öppen eller halvöppen?
+?a Hur stor är skillnaden mellan resonanserna? Vilken grundton passar till alla tre?
+?b Är pipan öppen eller halvöppen? Vilken grundton har den?
+# Pröva en öppen pipa: \(f_n=n\cdot f_1\)
+Skillnaden mellan två resonanser är då \(f_1\).
+$ f_1=390-234=156~Hz
+$ \frac{234}{156}=1,5
+Kvoten är inte ett heltal, så pipan är inte öppen.
+# Pröva en halvöppen pipa: bara udda multipler av \(f_1\)
+Skillnaden mellan två resonanser är då \(2f_1\).
+$ f_1=\frac{156}{2}=78~Hz
+$ \frac{234}{78}=3
+$ \frac{390}{78}=5
+$ \frac{546}{78}=7
+Kvoterna är udda tal efter varandra, så pipan är halvöppen.
+a)
+= Grundtonen har frekvensen 78 Hz.
+b)
+# Vågens hastighet: \(v=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{340}{78}\approx4,36~m
+# Grundton i en halvöppen pipa: \(L=\dfrac{\lambda}{4}\)
+$ L=\frac{4,36}{4}=1,09~m
+= Pipan är 1,09 m lång.
+## 2.379
+? Mellan vilka värden ligger ljudhastigheten? Hur många halva våglängder måste då rymmas i röret?
+# Ljudhastigheten vid 20 °C och 35 °C
+$ v=331+0,6\cdot20=343~m/s
+$ v=331+0,6\cdot35=352~m/s
+# Ett öppet rör rymmer \(n\) halva våglängder: \(L=n\cdot\dfrac{\lambda}{2}\)
+Med \(\lambda=\dfrac{v}{f}\) blir \(v=\dfrac{2Lf}{n}\).
+$ 2Lf=2\cdot2,0\cdot702=2808
+# Pröva heltal \(n\) tills hastigheten hamnar mellan 343 m/s och 352 m/s
+\(n=7\):
+$ v=\frac{2808}{7}\approx401~m/s
+\(n=8\):
+$ v=\frac{2808}{8}=351~m/s
+\(n=9\):
+$ v=\frac{2808}{9}=312~m/s
+Bara \(n=8\) passar.
+# Temperaturen: \(v=331+0,6T\)
+$ T=\frac{351-331}{0,6}\approx33\ ^\circ\mathrm{C}
+= Temperaturen är 33 °C.
+## 2.380
+? Hur många fjärdedels våglängder ryms i varje rör vid första övertonen?
+# Första övertonen i det öppna röret A: \(L=\lambda\)
+Två halva våglängder ryms i röret.
+$ f_A=\frac{v}{L}
+# Första övertonen i det halvöppna röret B: \(L=\dfrac{3\lambda}{4}\)
+$ \lambda=\frac{4L}{3}
+$ f_B=\frac{3v}{4L}
+# Kvoten mellan frekvenserna
+$ \frac{f_B}{f_A}=\frac{3}{4}
+= Kvoten är 0,75.
+## 2.383
+? Vilken ljudhastighet gäller vid varje temperatur? Hur stor del av en våglängd ryms i pipan?
+?a Vilken ljudhastighet gäller vid 20 °C? Hur stor del av en våglängd ryms i pipan?
+?b Ändras våglängden i pipan när luften värms?
+?c Hur lång måste pipan vara vid 32 °C? Hur lång var den från början?
+# Ljudhastigheten vid 20 °C: \(v=331+0,6T\)
+$ v=331+0,6\cdot20=343~m/s
+# Våglängden vid 440 Hz: \(v=f\lambda\)
+$ \lambda=\frac{343}{440}\approx0,7795~m
+# Grundton i en öppen pipa: \(L=\dfrac{\lambda}{2}\)
+$ L=\frac{0,7795}{2}\approx0,3898~m
+a)
+= Pipan är 0,390 m lång.
+b)
+# Ljudhastigheten vid 32 °C
+$ v=331+0,6\cdot32=350,2~m/s
+# Våglängden är densamma: \(f=\dfrac{v}{\lambda}\)
+$ f=\frac{350,2}{0,7795}\approx449~Hz
+= Grundtonen får frekvensen 449 Hz.
+c)
+# Ljudhastigheten vid 32 °C
+$ v=331+0,6\cdot32=350,2~m/s
+# Längden som ger 440 Hz: \(L=\dfrac{v}{2f}\)
+$ L=\frac{350,2}{2\cdot440}\approx0,3980~m
+# Förlängningen
+$ 0,3980-0,3898=0,0082~m
+= Pipan måste förlängas 8,2 mm.
+## 2.384
+? Hur mycket ändras längden mellan två resonanser? Hur stor del av en våglängd är det?
+# Mellan två resonanser skiljer det en halv våglängd: \(L_2-L_1=\dfrac{\lambda}{2}\)
+$ \frac{\lambda}{2}=56,7-42,5=14,2~cm
+$ \lambda=2\cdot14,2=28,4~cm
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f=\frac{340}{0,284}\approx1197~Hz
+= Stämgaffeln har frekvensen 1 200 Hz.
+## 2.385
+? Hur stor del av en våglängd ryms i en öppen pipa när grundtonen ljuder?
+?a Hur stor del av en våglängd ryms i en öppen pipa när grundtonen ljuder?
+?b Vilken våglängd har tonen 4 000 Hz? Hur stor del av den ryms i pipan?
+a)
+# Grundton i en öppen pipa: \(L=\dfrac{\lambda}{2}\)
+$ \lambda=2\cdot0,320=0,640~m
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f=\frac{340}{0,640}\approx531~Hz
+= Den lägsta tonen har frekvensen 531 Hz.
+b)
+# Vågens hastighet: \(v=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{340}{4000}=0,0850~m
+# Grundton i en öppen pipa: \(L=\dfrac{\lambda}{2}\)
+$ L=\frac{0,0850}{2}=0,0425~m
+= Den effektiva längden ska vara 0,0425 m.
+## 2.386
+? Vilken ton är den lägsta i ett öppet rör? Hur stor del av våglängden ryms då i tunneln?
+# Grundton i ett öppet rör: \(L=\dfrac{\lambda}{2}\)
+$ \lambda=2\cdot2000=4000~m
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f=\frac{340}{4000}=0,085~Hz
+= Den lägsta frekvensen är 0,085 Hz.
+## 2.387
+? Vilka multipler av grundtonen har en öppen pipa, och vilka har en halvöppen? Vilken sort passar till 550 Hz och 650 Hz?
+# Pröva en öppen pipa: \(f_n=n\cdot f_1\)
+Skillnaden mellan två toner är då \(f_1\).
+$ f_1=650-550=100~Hz
+$ \frac{550}{100}=5,5
+Kvoten är inte ett heltal, så pipan är inte öppen.
+# Pröva en halvöppen pipa: bara udda multipler av \(f_1\)
+Skillnaden mellan två toner är då \(2f_1\).
+$ f_1=\frac{100}{2}=50~Hz
+$ \frac{550}{50}=11
+$ \frac{650}{50}=13
+Kvoterna är udda tal efter varandra, så pipan är halvöppen.
+= Grundtonen har frekvensen 50 Hz.

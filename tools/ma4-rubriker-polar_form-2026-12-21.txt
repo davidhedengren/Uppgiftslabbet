@@ -1,0 +1,611 @@
+## 4.12
+# Använd den polära formen \(z=r(\cos v+i\sin v)\)
+Här är \(r=\sqrt{a^2+b^2}\) avståndet till origo och \(v\) vinkeln från den positiva reella axeln.
+a)
+# Bestäm absolutbelopp och argument
+$ r=\sqrt{2^2+2^2}=\sqrt{8}=2\sqrt2
+Punkten ligger i första kvadranten, och vinkeln till den reella axeln är \(\frac{\pi}{4}\).
+$ v=\frac{\pi}{4}
+= \(2\sqrt2\left(\cos\frac{\pi}{4}+i\sin\frac{\pi}{4}\right)\).
+b)
+# Bestäm absolutbelopp och argument
+Punkten ligger på den negativa imaginära axeln på avståndet 3 från origo.
+$ r=3,\qquad v=\frac{3\pi}{2}
+= \(3\left(\cos\frac{3\pi}{2}+i\sin\frac{3\pi}{2}\right)\).
+c)
+# Bestäm absolutbelopp och argument
+$ r=\sqrt{(-1)^2+(-\sqrt3)^2}=\sqrt{4}=2
+Punkten ligger i tredje kvadranten, och vinkeln till den reella axeln är \(\frac{\pi}{3}\).
+$ v=\pi+\frac{\pi}{3}=\frac{4\pi}{3}
+= \(2\left(\cos\frac{4\pi}{3}+i\sin\frac{4\pi}{3}\right)\).
+## 4.24
+# Använd den polära formen \(z=r(\cos v+i\sin v)\)
+Här är \(r=\sqrt{a^2+b^2}\) avståndet till origo och \(v\) vinkeln från den positiva reella axeln.
+a)
+# Bestäm absolutbelopp och argument
+$ r=\sqrt{1^2+1^2}=\sqrt{2}
+Punkten ligger i första kvadranten, och vinkeln till den reella axeln är \(\frac{\pi}{4}\).
+$ v=\frac{\pi}{4}
+= \(\sqrt2\left(\cos\frac{\pi}{4}+i\sin\frac{\pi}{4}\right)\).
+b)
+# Bestäm absolutbelopp och argument
+$ r=\sqrt{(-1)^2+1^2}=\sqrt{2}
+Punkten ligger i andra kvadranten, och vinkeln till den reella axeln är \(\frac{\pi}{4}\).
+$ v=\pi-\frac{\pi}{4}=\frac{3\pi}{4}
+= \(\sqrt2\left(\cos\frac{3\pi}{4}+i\sin\frac{3\pi}{4}\right)\).
+c)
+# Bestäm absolutbelopp och argument
+Punkten ligger på den negativa imaginära axeln på avståndet 2 från origo.
+$ r=2,\qquad v=\frac{3\pi}{2}
+= \(2\left(\cos\frac{3\pi}{2}+i\sin\frac{3\pi}{2}\right)\).
+## 4.48
+# Använd den polära formen \(z=r(\cos v+i\sin v)\)
+Här är \(r=\sqrt{a^2+b^2}\) avståndet till origo och \(v\) vinkeln från den positiva reella axeln.
+a)
+# Bestäm absolutbelopp och argument
+$ r=\sqrt{3^2+3^2}=\sqrt{18}=3\sqrt2
+Punkten ligger i första kvadranten, och vinkeln till den reella axeln är \(\frac{\pi}{4}\).
+$ v=\frac{\pi}{4}
+= \(3\sqrt2\left(\cos\frac{\pi}{4}+i\sin\frac{\pi}{4}\right)\).
+b)
+# Bestäm absolutbelopp och argument
+$ r=\sqrt{(-4)^2+4^2}=\sqrt{32}=4\sqrt2
+Punkten ligger i andra kvadranten, och vinkeln till den reella axeln är \(\frac{\pi}{4}\).
+$ v=\pi-\frac{\pi}{4}=\frac{3\pi}{4}
+= \(4\sqrt2\left(\cos\frac{3\pi}{4}+i\sin\frac{3\pi}{4}\right)\).
+c)
+# Bestäm absolutbelopp och argument
+$ r=\sqrt{(-2\sqrt3)^2+(-2)^2}=\sqrt{16}=4
+Punkten ligger i tredje kvadranten, och vinkeln till den reella axeln är \(\frac{\pi}{6}\).
+$ v=\pi+\frac{\pi}{6}=\frac{7\pi}{6}
+= \(4\left(\cos\frac{7\pi}{6}+i\sin\frac{7\pi}{6}\right)\).
+d)
+# Bestäm absolutbelopp och argument
+Punkten ligger på den positiva imaginära axeln på avståndet 5 från origo.
+$ r=5,\qquad v=\frac{\pi}{2}
+= \(5\left(\cos\frac{\pi}{2}+i\sin\frac{\pi}{2}\right)\).
+## 4.64
+# Använd den polära formen \(z=r(\cos v+i\sin v)\)
+Här är \(r=\sqrt{a^2+b^2}\) avståndet till origo och \(v\) vinkeln från den positiva reella axeln.
+a)
+# Bestäm absolutbelopp och argument
+$ r=\sqrt{(\sqrt3)^2+1^2}=\sqrt{4}=2
+Punkten ligger i första kvadranten, och vinkeln till den reella axeln är \(\frac{\pi}{6}\).
+$ v=\frac{\pi}{6}
+= \(2\left(\cos\frac{\pi}{6}+i\sin\frac{\pi}{6}\right)\).
+b)
+# Bestäm absolutbelopp och argument
+$ r=\sqrt{(-1)^2+(-1)^2}=\sqrt{2}
+Punkten ligger i tredje kvadranten, och vinkeln till den reella axeln är \(\frac{\pi}{4}\).
+$ v=\pi+\frac{\pi}{4}=\frac{5\pi}{4}
+= \(\sqrt2\left(\cos\frac{5\pi}{4}+i\sin\frac{5\pi}{4}\right)\).
+c)
+# Bestäm absolutbelopp och argument
+Punkten ligger på den positiva imaginära axeln på avståndet 3 från origo.
+$ r=3,\qquad v=\frac{\pi}{2}
+= \(3\left(\cos\frac{\pi}{2}+i\sin\frac{\pi}{2}\right)\).
+## 4.87
+# Använd den polära formen \(z=r(\cos v+i\sin v)\)
+Här är \(r=\sqrt{a^2+b^2}\) avståndet till origo och \(v\) vinkeln från den positiva reella axeln.
+a)
+# Bestäm absolutbelopp och argument
+$ r=\sqrt{1^2+(-1)^2}=\sqrt{2}
+Punkten ligger i fjärde kvadranten, och vinkeln till den reella axeln är \(\frac{\pi}{4}\).
+$ v=2\pi-\frac{\pi}{4}=\frac{7\pi}{4}
+= \(\sqrt2\left(\cos\frac{7\pi}{4}+i\sin\frac{7\pi}{4}\right)\).
+b)
+# Bestäm absolutbelopp och argument
+$ r=\sqrt{(-2)^2+(2\sqrt3)^2}=\sqrt{16}=4
+Punkten ligger i andra kvadranten, och vinkeln till den reella axeln är \(\frac{\pi}{3}\).
+$ v=\pi-\frac{\pi}{3}=\frac{2\pi}{3}
+= \(4\left(\cos\frac{2\pi}{3}+i\sin\frac{2\pi}{3}\right)\).
+c)
+# Bestäm absolutbelopp och argument
+$ r=\sqrt{(3\sqrt3)^2+(-3)^2}=\sqrt{36}=6
+Punkten ligger i fjärde kvadranten, och vinkeln till den reella axeln är \(\frac{\pi}{6}\).
+$ v=2\pi-\frac{\pi}{6}=\frac{11\pi}{6}
+= \(6\left(\cos\frac{11\pi}{6}+i\sin\frac{11\pi}{6}\right)\).
+d)
+# Bestäm absolutbelopp och argument
+Punkten ligger på den negativa reella axeln på avståndet 6 från origo.
+$ r=6,\qquad v=\pi
+= \(6(\cos\pi+i\sin\pi)\).
+## 4.114
+# Använd den polära formen \(z=r(\cos v+i\sin v)\)
+Här är \(r=\sqrt{a^2+b^2}\) avståndet till origo och \(v\) vinkeln från den positiva reella axeln.
+a)
+# Bestäm absolutbelopp och argument
+$ r=\sqrt{5^2+5^2}=\sqrt{50}=5\sqrt2
+Punkten ligger i första kvadranten, och vinkeln till den reella axeln är \(\frac{\pi}{4}\).
+$ v=\frac{\pi}{4}
+= \(5\sqrt2\left(\cos\frac{\pi}{4}+i\sin\frac{\pi}{4}\right)\).
+b)
+# Bestäm absolutbelopp och argument
+$ r=\sqrt{(-3\sqrt3)^2+3^2}=\sqrt{36}=6
+Punkten ligger i andra kvadranten, och vinkeln till den reella axeln är \(\frac{\pi}{6}\).
+$ v=\pi-\frac{\pi}{6}=\frac{5\pi}{6}
+= \(6\left(\cos\frac{5\pi}{6}+i\sin\frac{5\pi}{6}\right)\).
+c)
+# Bestäm absolutbelopp och argument
+Punkten ligger på den negativa imaginära axeln på avståndet 7 från origo.
+$ r=7,\qquad v=\frac{3\pi}{2}
+= \(7\left(\cos\frac{3\pi}{2}+i\sin\frac{3\pi}{2}\right)\).
+## 4.197
+# Använd den polära formen \(z=r(\cos v+i\sin v)\)
+Här är \(r=\sqrt{a^2+b^2}\) avståndet till origo och \(v\) vinkeln från den positiva reella axeln.
+a)
+# Bestäm absolutbelopp och argument
+$ r=\sqrt{4^2+4^2}=\sqrt{32}=4\sqrt2
+Punkten ligger i första kvadranten, och vinkeln till den reella axeln är \(\frac{\pi}{4}\).
+$ v=\frac{\pi}{4}
+= \(4\sqrt2\left(\cos\frac{\pi}{4}+i\sin\frac{\pi}{4}\right)\).
+b)
+# Bestäm absolutbelopp och argument
+$ r=\sqrt{(-5)^2+5^2}=\sqrt{50}=5\sqrt2
+Punkten ligger i andra kvadranten, och vinkeln till den reella axeln är \(\frac{\pi}{4}\).
+$ v=\pi-\frac{\pi}{4}=\frac{3\pi}{4}
+= \(5\sqrt2\left(\cos\frac{3\pi}{4}+i\sin\frac{3\pi}{4}\right)\).
+c)
+# Bestäm absolutbelopp och argument
+$ r=\sqrt{(-\sqrt3)^2+(-1)^2}=\sqrt{4}=2
+Punkten ligger i tredje kvadranten, och vinkeln till den reella axeln är \(\frac{\pi}{6}\).
+$ v=\pi+\frac{\pi}{6}=\frac{7\pi}{6}
+= \(2\left(\cos\frac{7\pi}{6}+i\sin\frac{7\pi}{6}\right)\).
+d)
+# Bestäm absolutbelopp och argument
+$ r=\sqrt{(\sqrt3)^2+(-1)^2}=\sqrt{4}=2
+Punkten ligger i fjärde kvadranten, och vinkeln till den reella axeln är \(\frac{\pi}{6}\).
+$ v=2\pi-\frac{\pi}{6}=\frac{11\pi}{6}
+= \(2\left(\cos\frac{11\pi}{6}+i\sin\frac{11\pi}{6}\right)\).
+## 4.198
+# Använd den polära formen \(z=r(\cos v+i\sin v)\)
+Här är \(r=\sqrt{a^2+b^2}\) avståndet till origo och \(v\) vinkeln från den positiva reella axeln.
+a)
+# Bestäm absolutbelopp och argument
+Punkten ligger på den positiva imaginära axeln på avståndet 2 från origo.
+$ r=2,\qquad v=\frac{\pi}{2}
+= \(2\left(\cos\frac{\pi}{2}+i\sin\frac{\pi}{2}\right)\).
+b)
+# Bestäm absolutbelopp och argument
+Punkten ligger på den negativa reella axeln på avståndet 3 från origo.
+$ r=3,\qquad v=\pi
+= \(3(\cos\pi+i\sin\pi)\).
+c)
+# Bestäm absolutbelopp och argument
+Punkten ligger på den negativa imaginära axeln på avståndet 4 från origo.
+$ r=4,\qquad v=\frac{3\pi}{2}
+= \(4\left(\cos\frac{3\pi}{2}+i\sin\frac{3\pi}{2}\right)\).
+d)
+# Bestäm absolutbelopp och argument
+Punkten ligger på den positiva reella axeln på avståndet 5 från origo.
+$ r=5,\qquad v=0
+= \(5(\cos0+i\sin0)\).
+## 4.288
+# Använd den polära formen \(z=r(\cos v+i\sin v)\)
+Här är \(r=\sqrt{a^2+b^2}\) avståndet till origo och \(v\) vinkeln från den positiva reella axeln.
+a)
+# Bestäm absolutbelopp och argument
+$ r=\sqrt{3^2+(-3)^2}=\sqrt{18}=3\sqrt2
+Punkten ligger i fjärde kvadranten, och vinkeln till den reella axeln är \(\frac{\pi}{4}\).
+$ v=2\pi-\frac{\pi}{4}=\frac{7\pi}{4}
+= \(3\sqrt2\left(\cos\frac{7\pi}{4}+i\sin\frac{7\pi}{4}\right)\).
+b)
+# Bestäm absolutbelopp och argument
+$ r=\sqrt{(-4\sqrt3)^2+4^2}=\sqrt{64}=8
+Punkten ligger i andra kvadranten, och vinkeln till den reella axeln är \(\frac{\pi}{6}\).
+$ v=\pi-\frac{\pi}{6}=\frac{5\pi}{6}
+= \(8\left(\cos\frac{5\pi}{6}+i\sin\frac{5\pi}{6}\right)\).
+c)
+# Bestäm absolutbelopp och argument
+$ r=\sqrt{(-2)^2+(-2)^2}=\sqrt{8}=2\sqrt2
+Punkten ligger i tredje kvadranten, och vinkeln till den reella axeln är \(\frac{\pi}{4}\).
+$ v=\pi+\frac{\pi}{4}=\frac{5\pi}{4}
+= \(2\sqrt2\left(\cos\frac{5\pi}{4}+i\sin\frac{5\pi}{4}\right)\).
+d)
+# Bestäm absolutbelopp och argument
+Punkten ligger på den negativa reella axeln på avståndet 5 från origo.
+$ r=5,\qquad v=\pi
+= \(5(\cos\pi+i\sin\pi)\).
+## 4.301
+# Använd den exponentiella formen \(z=re^{iv}\)
+Här är \(r=\sqrt{a^2+b^2}\) avståndet till origo och \(v\) vinkeln från den positiva reella axeln.
+a)
+# Bestäm absolutbelopp och argument
+$ r=\sqrt{1^2+(-1)^2}=\sqrt{2}
+Punkten ligger i fjärde kvadranten, och vinkeln till den reella axeln är \(\frac{\pi}{4}\).
+$ v=2\pi-\frac{\pi}{4}=\frac{7\pi}{4}
+= \(\sqrt2\,e^{i7\pi/4}\).
+b)
+# Bestäm absolutbelopp och argument
+Punkten ligger på den positiva imaginära axeln på avståndet 6 från origo.
+$ r=6,\qquad v=\frac{\pi}{2}
+= \(6\,e^{i\pi/2}\).
+c)
+# Bestäm absolutbelopp och argument
+$ r=\sqrt{(-3)^2+(-3\sqrt3)^2}=\sqrt{36}=6
+Punkten ligger i tredje kvadranten, och vinkeln till den reella axeln är \(\frac{\pi}{3}\).
+$ v=\pi+\frac{\pi}{3}=\frac{4\pi}{3}
+= \(6\,e^{i4\pi/3}\).
+d)
+# Bestäm absolutbelopp och argument
+Punkten ligger på den negativa reella axeln på avståndet 7 från origo.
+$ r=7,\qquad v=\pi
+= \(7\,e^{i\pi}\).
+## 4.69
+# Bestäm absolutbeloppet
+$ |z|=\sqrt{(-\sqrt3)^2+1^2}=\sqrt{4}=2
+# Bestäm argumentet
+Punkten ligger i andra kvadranten. Kalla vinkeln till den reella axeln \(\alpha\).
+$ \tan\alpha=\frac{1}{\sqrt3}=\frac{1}{\sqrt3}
+$ \alpha=\frac{\pi}{6}
+$ v=\pi-\frac{\pi}{6}=\frac{5\pi}{6}
+= \(z=2\left(\cos\frac{5\pi}{6}+i\sin\frac{5\pi}{6}\right)\).
+## 4.85
+# Bestäm absolutbeloppet
+$ |z|=\sqrt{2^2+(-2\sqrt3)^2}=\sqrt{16}=4
+# Bestäm argumentet
+Punkten ligger i fjärde kvadranten. Kalla vinkeln till den reella axeln \(\alpha\).
+$ \tan\alpha=\frac{2\sqrt3}{2}=\sqrt3
+$ \alpha=\frac{\pi}{3}
+$ v=2\pi-\frac{\pi}{3}=\frac{5\pi}{3}
+= \(z=4\left(\cos\frac{5\pi}{3}+i\sin\frac{5\pi}{3}\right)\).
+## 4.429
+# Bestäm absolutbeloppet
+$ |z|=\sqrt{(-1)^2+(\sqrt3)^2}=\sqrt{4}=2
+# Bestäm argumentet
+Punkten ligger i andra kvadranten. Kalla vinkeln till den reella axeln \(\alpha\).
+$ \tan\alpha=\frac{\sqrt3}{1}=\sqrt3
+$ \alpha=\frac{\pi}{3}
+$ v=\pi-\frac{\pi}{3}=\frac{2\pi}{3}
+= \(z=2\left(\cos\frac{2\pi}{3}+i\sin\frac{2\pi}{3}\right)\).
+## 4.162
+# Bestäm absolutbeloppet
+$ |z|=\sqrt{4^2+(-4)^2}=\sqrt{32}=4\sqrt2
+# Bestäm argumentet
+Punkten ligger i fjärde kvadranten. Kalla vinkeln till den reella axeln \(\alpha\).
+$ \tan\alpha=\frac{4}{4}=1
+$ \alpha=\frac{\pi}{4}
+$ v=2\pi-\frac{\pi}{4}=\frac{7\pi}{4}
+= \(z=4\sqrt2\left(\cos\frac{7\pi}{4}+i\sin\frac{7\pi}{4}\right)\).
+## 4.247
+# Bestäm absolutbeloppet
+$ |z|=\sqrt{1^2+1^2}=\sqrt{2}
+# Bestäm argumentet
+Punkten ligger i första kvadranten.
+$ \tan v=\frac{1}{1}=1
+$ v=\frac{\pi}{4}
+= \(z=\sqrt2\left(\cos\frac{\pi}{4}+i\sin\frac{\pi}{4}\right)\).
+## 4.248
+# Bestäm absolutbeloppet
+$ |z|=\sqrt{(-6)^2+6^2}=\sqrt{72}=6\sqrt2
+# Bestäm argumentet
+Punkten ligger i andra kvadranten. Kalla vinkeln till den reella axeln \(\alpha\).
+$ \tan\alpha=\frac{6}{6}=1
+$ \alpha=\frac{\pi}{4}
+$ v=\pi-\frac{\pi}{4}=\frac{3\pi}{4}
+= \(z=6\sqrt2\left(\cos\frac{3\pi}{4}+i\sin\frac{3\pi}{4}\right)\).
+## 4.249
+# Bestäm absolutbeloppet
+$ |z|=\sqrt{(-4)^2+(-4)^2}=\sqrt{32}=4\sqrt2
+# Bestäm argumentet
+Punkten ligger i tredje kvadranten. Kalla vinkeln till den reella axeln \(\alpha\).
+$ \tan\alpha=\frac{4}{4}=1
+$ \alpha=\frac{\pi}{4}
+$ v=\pi+\frac{\pi}{4}=\frac{5\pi}{4}
+= \(z=4\sqrt2\left(\cos\frac{5\pi}{4}+i\sin\frac{5\pi}{4}\right)\).
+## 4.252
+# Bestäm absolutbeloppet
+$ |z|=\sqrt{1^2+(\sqrt3)^2}=\sqrt{4}=2
+# Bestäm argumentet
+Punkten ligger i första kvadranten.
+$ \tan v=\frac{\sqrt3}{1}=\sqrt3
+$ v=\frac{\pi}{3}
+= \(z=2\left(\cos\frac{\pi}{3}+i\sin\frac{\pi}{3}\right)\).
+## 4.250
+# Bestäm absolutbelopp och argument
+Punkten ligger på den positiva imaginära axeln på avståndet 8 från origo.
+$ r=8,\qquad v=\frac{\pi}{2}
+= \(z=8\left(\cos\frac{\pi}{2}+i\sin\frac{\pi}{2}\right)\).
+## 4.251
+# Bestäm absolutbelopp och argument
+Punkten ligger på den positiva reella axeln på avståndet 3 från origo.
+$ r=3,\qquad v=0
+= \(z=3(\cos0+i\sin0)\).
+## 4.275
+# Bestäm absolutbelopp och argument
+Punkten ligger på den negativa imaginära axeln på avståndet 9 från origo.
+$ r=9,\qquad v=\frac{3\pi}{2}
+= \(z=9\left(\cos\frac{3\pi}{2}+i\sin\frac{3\pi}{2}\right)\).
+## 4.452
+# Bestäm absolutbeloppet
+$ |z|=\sqrt{(5\sqrt3)^2+(-5)^2}=\sqrt{100}=10
+# Bestäm argumentet
+Punkten ligger i fjärde kvadranten. Kalla vinkeln till den reella axeln \(\alpha\).
+$ \tan\alpha=\frac{5}{5\sqrt3}=\frac{1}{\sqrt3}
+$ \alpha=\frac{\pi}{6}
+$ v=2\pi-\frac{\pi}{6}=\frac{11\pi}{6}
+= Absolutbeloppet är 10 och argumentet är \(\frac{11\pi}{6}\).
+## 4.408
+# Absolutbeloppet är avståndet till origo
+$ |z|=\sqrt{(-3)^2+(3\sqrt3)^2}=\sqrt{36}=6
+= 6.
+## 4.409
+# Bestäm argumentet
+Punkten ligger i andra kvadranten. Kalla vinkeln till den reella axeln \(\alpha\).
+$ \tan\alpha=\frac{3\sqrt3}{3}=\sqrt3
+$ \alpha=\frac{\pi}{3}
+$ v=\pi-\frac{\pi}{3}=\frac{2\pi}{3}
+= \(v=\frac{2\pi}{3}\).
+## 4.53
+a)
+# Vid multiplikation multipliceras absolutbeloppen och argumenten adderas
+$ |z_1z_2|=3\cdot2=6
+$ 20^\circ+40^\circ=60^\circ
+b)
+# Vid division divideras absolutbeloppen och argumenten subtraheras
+$ \left|\frac{z_1}{z_2}\right|=\frac32
+$ 20^\circ-40^\circ=-20^\circ
+c)
+# Potensen \(z_2^2\) är en multiplikation
+$ |z_2^2|=2\cdot2=4
+$ 40^\circ+40^\circ=80^\circ
+d)
+# Vid division divideras absolutbeloppen och argumenten subtraheras
+Talet 1 har absolutbeloppet 1 och argumentet \(0^\circ\).
+$ \left|\frac{1}{z_1}\right|=\frac13
+$ 0^\circ-20^\circ=-20^\circ
+## 4.55
+a)
+# Räkna ut cosinus och sinus för vinkeln
+$ 4\left(\frac12+\frac{\sqrt3}{2}i\right)=2+2\sqrt3\,i
+b)
+# Räkna ut cosinus och sinus för vinkeln
+$ 6\left(-\frac{\sqrt3}{2}+\frac12i\right)=-3\sqrt3+3i
+c)
+# Räkna ut cosinus och sinus för vinkeln
+$ 3(0-1\cdot i)=-3i
+d)
+# Räkna ut cosinus och sinus för vinkeln
+$ 2\sqrt2\left(-\frac{\sqrt2}{2}-\frac{\sqrt2}{2}i\right)=-2-2i
+## 4.320
+? Multiplicera absolutbeloppen och addera argumenten. Räkna sedan ut cosinus och sinus för den nya vinkeln.
+# Vid multiplikation multipliceras absolutbeloppen och argumenten adderas
+$ 2,3\cdot1,7=3,91
+$ 1,1+2,4=3,5
+# Skriv produkten på formen \(a+bi\)
+Räknaren ska vara inställd på radianer.
+$ zw=3,91(\cos3,5+i\sin3,5)\approx-3,662-1,372i
+## 4.148
+? Skriv om med Eulers formel. Hur långt från origo ligger \(e^{ib}\)?
+# Talet \(e^{ib}\) har alltid absolutbeloppet 1
+Enligt Eulers formel är \(e^{ib}=\cos b+i\sin b\), och det talet ligger på enhetscirkeln.
+$ |z|=\left|e^{i5\pi/6}\right|=1
+## 4.146
+# Dela upp potensen med \(e^{a+b}=e^a\cdot e^b\)
+$ z=e^3\cdot e^{i\pi/4}
+# Talet \(e^{ib}\) har alltid absolutbeloppet 1
+$ |z|=e^3\cdot1=e^3
+## 4.150
+# Dela upp potensen med \(e^{a+b}=e^a\cdot e^b\)
+$ z=3e^{-2}\cdot e^{i\pi/5}
+# Talet \(e^{ib}\) har alltid absolutbeloppet 1
+$ |z|=3e^{-2}\cdot1=3e^{-2}
+## 4.147
+# Dela upp potensen med \(e^{a+b}=e^a\cdot e^b\)
+$ z=2e^{-1}\cdot e^{i2\pi/3}
+# Talet \(e^{ib}\) har alltid absolutbeloppet 1
+$ |z|=2e^{-1}\cdot1=\frac2e
+## 4.149
+# Dela upp potensen med \(e^{a+b}=e^a\cdot e^b\)
+$ z=4e^2\cdot e^{-i\pi}
+# Talet \(e^{ib}\) har alltid absolutbeloppet 1
+$ |z|=4e^2\cdot1=4e^2
+## 4.139
+a)
+# Använd Eulers formel \(e^{iv}=\cos v+i\sin v\)
+$ e^{i\pi}=\cos\pi+i\sin\pi=-1+0\cdot i
+b)
+# Använd Eulers formel \(e^{iv}=\cos v+i\sin v\)
+$ e^{i\pi/2}=\cos\frac{\pi}{2}+i\sin\frac{\pi}{2}=0+1\cdot i
+c)
+# Använd Eulers formel \(e^{iv}=\cos v+i\sin v\)
+$ 2\left(\cos\frac{3\pi}{4}+i\sin\frac{3\pi}{4}\right)=2\left(-\frac{\sqrt2}{2}+\frac{\sqrt2}{2}i\right)=-\sqrt2+\sqrt2\,i
+d)
+# Använd Eulers formel \(e^{iv}=\cos v+i\sin v\)
+$ 3\left(\cos\left(-\frac{\pi}{6}\right)+i\sin\left(-\frac{\pi}{6}\right)\right)=3\left(\frac{\sqrt3}{2}-\frac12i\right)=\frac{3\sqrt3}{2}-\frac32i
+## 4.203
+a)
+# Använd Eulers formel \(e^{iv}=\cos v+i\sin v\)
+$ 2\left(\cos\frac{\pi}{2}+i\sin\frac{\pi}{2}\right)=2(0+1\cdot i)=2i
+b)
+# Använd Eulers formel \(e^{iv}=\cos v+i\sin v\)
+$ 4(\cos\pi+i\sin\pi)=4(-1+0\cdot i)=-4
+c)
+# Använd Eulers formel \(e^{iv}=\cos v+i\sin v\)
+$ 3\left(\cos\frac{2\pi}{3}+i\sin\frac{2\pi}{3}\right)=3\left(-\frac12+\frac{\sqrt3}{2}i\right)=-\frac32+\frac{3\sqrt3}{2}i
+d)
+# Använd Eulers formel \(e^{iv}=\cos v+i\sin v\)
+$ 2\sqrt2\left(\cos\left(-\frac{\pi}{4}\right)+i\sin\left(-\frac{\pi}{4}\right)\right)=2\sqrt2\left(\frac{\sqrt2}{2}-\frac{\sqrt2}{2}i\right)=2-2i
+## 4.321
+? Absolutbeloppet av \(z^n\) är \(1,08^n\) och argumentet är \(0,52n\). Undersök realdelen för \(n=1\), 2, 3 och så vidare med ett digitalt verktyg.
+# Använd de Moivres formel
+$ z^n=1,08^n(\cos0,52n+i\sin0,52n)
+# Beräkna realdelen för \(n=1\), 2, 3 och så vidare
+Gör en tabell över \(1,08^n\cos0,52n\) i ett digitalt verktyg. För alla \(n\) till och med 16 är realdelen större än \(-2\).
+$ 1,08^{17}\cos(0,52\cdot17)\approx-3,09
+## 4.322
+? Absolutbeloppet av \(z^n\) är \(1,1^n\) och argumentet är \(0,7n\). Beräkna talen med ett digitalt verktyg och jämför avstånden till \(-2+i\).
+# Använd de Moivres formel
+$ z^n=1,1^n(\cos0,7n+i\sin0,7n)
+# Avståndet mellan två tal är \(|z^n-(-2+i)|\)
+Beräkna avståndet för \(n=1\) till 12 med ett digitalt verktyg.
+<table class="uppg-tabell"><tr><th>\(n\)</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td></tr><tr><th>Avstånd</th><td>2,86</td><td>2,21</td><td>1,34</td><td>0,80</td><td>1,64</td><td>2,78</td></tr><tr><th>\(n\)</th><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td></tr><tr><th>Avstånd</th><td>3,75</td><td>4,35</td><td>4,46</td><td>4,02</td><td>3,04</td><td>1,72</td></tr></table>
+# Välj det minsta avståndet
+Avståndet är minst för \(n=4\).
+$ z^4\approx-1,380+0,490i
+= \(z^4\approx-1,380+0,490i\) ligger närmast.
+## 4.199
+a)
+# Räkna ut cosinus och sinus för vinkeln
+$ 8\left(\frac{\sqrt3}{2}+\frac12i\right)=4\sqrt3+4i
+= \(4\sqrt3+4i\).
+b)
+# Räkna ut cosinus och sinus för vinkeln
+$ 6(-1+0\cdot i)=-6
+= \(-6\).
+c)
+# Räkna ut cosinus och sinus för vinkeln
+$ 2\sqrt2\left(\frac{\sqrt2}{2}-\frac{\sqrt2}{2}i\right)=2-2i
+= \(2-2i\).
+d)
+# Räkna ut cosinus och sinus för vinkeln
+$ 5(0+1\cdot i)=5i
+= \(5i\).
+## 4.202
+? Jämför med \(re^{iv}\). Vilket tal är \(r\) och vilket är \(v\)?
+# I \(re^{iv}\) är \(r\) absolutbeloppet och \(v\) ett argument
+a)
+# Läs av \(r\) och \(v\) i \(3e^{i\pi/6}\)
+$ r=3,\qquad v=\frac{\pi}{6}
+b)
+# Läs av \(r\) och \(v\) i \(5e^{-i\pi/2}\)
+$ r=5,\qquad v=-\frac{\pi}{2}
+c)
+# Läs av \(r\) och \(v\) i \(2e^{i4\pi/3}\)
+$ r=2,\qquad v=\frac{4\pi}{3}
+d)
+# Läs av \(r\) och \(v\) i \(7e^{i0,8}\)
+$ r=7,\qquad v=0,8
+## 4.204
+# Använd den exponentiella formen \(z=re^{iv}\)
+Här är \(r=\sqrt{a^2+b^2}\) avståndet till origo och \(v\) vinkeln från den positiva reella axeln.
+a)
+# Bestäm absolutbelopp och argument
+$ r=\sqrt{1^2+1^2}=\sqrt2
+Punkten ligger i första kvadranten, mitt emellan axlarna.
+$ v=\frac{\pi}{4}
+b)
+# Bestäm absolutbelopp och argument
+$ r=\sqrt{(-2)^2+2^2}=\sqrt8=2\sqrt2
+Punkten ligger i andra kvadranten, mitt emellan axlarna.
+$ v=\pi-\frac{\pi}{4}=\frac{3\pi}{4}
+c)
+# Bestäm absolutbelopp och argument
+Punkten ligger på den negativa imaginära axeln på avståndet 3 från origo.
+$ r=3,\qquad v=-\frac{\pi}{2}
+d)
+# Bestäm absolutbelopp och argument
+$ r=\sqrt{(\sqrt3)^2+(-1)^2}=\sqrt4=2
+Punkten ligger i fjärde kvadranten, och vinkeln till den reella axeln är \(\frac{\pi}{6}\).
+$ v=-\frac{\pi}{6}
+## 4.205
+a)
+# Skriv \(1+i\) i polär form
+Absolutbeloppet är \(\sqrt2\) och argumentet \(\frac{\pi}{4}\).
+# Multiplicera absolutbeloppen och addera argumenten
+$ r=\sqrt2\cdot2=2\sqrt2
+$ v=\frac{\pi}{4}+\frac{\pi}{3}=\frac{7\pi}{12}
+b)
+# Skriv \(-1+i\) i polär form
+Absolutbeloppet är \(\sqrt2\) och argumentet \(\frac{3\pi}{4}\).
+# Dividera absolutbeloppen och subtrahera argumenten
+$ r=\frac{\sqrt2}{\sqrt2}=1
+$ v=\frac{3\pi}{4}-\frac{\pi}{6}=\frac{7\pi}{12}
+## 4.206
+a)
+# Dra bort ett helt varv från argumentet
+$ \frac{7\pi}{4}-2\pi=-\frac{\pi}{4}
+b)
+# Dra bort ett helt varv från argumentet
+$ \frac{5\pi}{3}-2\pi=-\frac{\pi}{3}
+c)
+# Dra bort ett helt varv från argumentet
+$ \frac{9\pi}{4}-2\pi=\frac{\pi}{4}
+## 4.323
+? Hur beror \(|z^n|\) på \(n\)? Vilket är det minsta \(n\) som gör absolutbeloppet större än 10?
+# Absolutbeloppet av en potens är \(|z^n|=|z|^n\)
+$ |z^n|=1,35^n
+# Pröva olika värden på \(n\)
+$ 1,35^7\approx8,17
+$ 1,35^8\approx11,03
+Först när \(n=8\) är absolutbeloppet större än 10.
+## 4.207
+a)
+# Absolutbeloppet av en produkt är produkten av absolutbeloppen
+$ |3-4i|=\sqrt{3^2+(-4)^2}=5
+$ |1+i|=\sqrt{1^2+1^2}=\sqrt2
+$ |(3-4i)(1+i)|=5\cdot\sqrt2=5\sqrt2
+b)
+# Absolutbeloppet av en kvot är kvoten av absolutbeloppen
+$ |2+2i|=\sqrt{2^2+2^2}=\sqrt8
+$ |1-i|=\sqrt{1^2+(-1)^2}=\sqrt2
+$ \left|\frac{2+2i}{1-i}\right|=\frac{\sqrt8}{\sqrt2}=\sqrt4=2
+c)
+# Absolutbeloppet av en potens är \(|z^n|=|z|^n\)
+$ |1-\sqrt3\,i|=\sqrt{1^2+(-\sqrt3)^2}=2
+$ |(1-\sqrt3\,i)^3|=2^3=8
+## 4.208
+? Polär form är \(r(\cos v+i\sin v)\). Vilket tal är \(r\) och vilket är \(v\)?
+# Sätt in i den polära formen \(z=r(\cos v+i\sin v)\)
+a)
+# Absolutbeloppet är \(r\) och argumentet är \(v\)
+$ r=4,\qquad v=\frac{5\pi}{6}
+b)
+# Absolutbeloppet är \(r\) och argumentet är \(v\)
+$ r=3,\qquad v=-\frac{\pi}{3}
+c)
+# Absolutbeloppet är \(r\) och argumentet är \(v\)
+$ r=2\sqrt2,\qquad v=\frac{3\pi}{4}
+## 4.324
+? Absolutbeloppet av \(z^n\) är \(1,15^n\) och argumentet är \(0,55n\). Mellan vilka vinklar ligger tredje kvadranten?
+# Använd de Moivres formel
+$ z^n=1,15^n(\cos0,55n+i\sin0,55n)
+# Tredje kvadranten ligger mellan \(\pi\) och \(\frac{3\pi}{2}\)
+I decimalform är det mellan 3,14 och 4,71.
+$ 0,55\cdot5=2,75
+$ 0,55\cdot6=3,30
+Första talet i tredje kvadranten är alltså \(z^6\).
+# Kontrollera absolutbeloppet
+$ 1,15^6\approx2,31
+Det är större än 2, så båda villkoren är uppfyllda.
+## 4.284
+# Argumentet till \(z^3\) är \(3v\)
+Ett negativt reellt tal har argumentet \(\pi\) plus ett antal hela varv.
+$ 3v=\pi+2\pi k
+$ v=\frac{\pi}{3}+\frac{2\pi k}{3}
+# Välj lösningarna i intervallet \(0\le v\lt2\pi\)
+För \(k=0\), 1 och 2 blir vinklarna:
+$ v=\frac{\pi}{3},\qquad v=\pi,\qquad v=\frac{5\pi}{3}
+## 4.405
+# Bestäm vinkeln till den reella axeln
+$ \tan\alpha=\frac33=1
+$ \alpha=45^\circ
+# Punkten ligger i andra kvadranten
+$ 180^\circ-45^\circ=135^\circ
+## 4.406
+# Bestäm vinkeln till den reella axeln
+$ \tan\alpha=\frac{\sqrt3}{1}=\sqrt3
+$ \alpha=60^\circ
+# Punkten ligger i tredje kvadranten
+$ 180^\circ+60^\circ=240^\circ
+= \(240^\circ\).
+## 4.483
+# Argumentet är vinkeln från den positiva reella axeln
+Talet \(i\) ligger på den positiva imaginära axeln, ett kvarts varv från den positiva reella axeln.
+= \(90^\circ\).
+## 4.484
+# Argumentet är vinkeln från den positiva reella axeln
+Punkten \((1,1)\) ligger i första kvadranten, mitt emellan axlarna.
+$ \tan v=\frac11=1
+= \(45^\circ\).
+## 4.525
+# Bestäm absolutbeloppet
+$ |z|=\sqrt{(-2)^2+(2\sqrt3)^2}=\sqrt{16}=4
+# Bestäm argumentet
+Punkten ligger i andra kvadranten. Kalla vinkeln till den reella axeln \(\alpha\).
+$ \tan\alpha=\frac{2\sqrt3}{2}=\sqrt3
+$ \alpha=60^\circ
+$ v=180^\circ-60^\circ=120^\circ
+# Använd de Moivres formel
+$ z^3=4^3(\cos360^\circ+i\sin360^\circ)=64(1+0\cdot i)=64
+= Absolutbeloppet är 4, argumentet är \(120^\circ\) och \(z^3=64\).

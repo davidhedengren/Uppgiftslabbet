@@ -1,0 +1,521 @@
+## 9.159
+? Vad ska den absorberade dosen multipliceras med för att ge ekvivalent dos?
+# Ekvivalent dos: \(H=w_R\cdot D\)
+Gammastrålning har viktfaktorn 1.
+$ H=1\cdot2,5=2,5~mSv
+
+## 9.14
+? Vad händer med dosen per timme när avståndet blir tre gånger så stort?
+# Dosen avtar med avståndet i kvadrat: \(\dot H_2=\dot H_1\left(\frac{r_1}{r_2}\right)^2\)
+$ \dot H=480\cdot\left(\frac{1,0}{3,0}\right)^2\approx53,3~µSv/h
+# Dos: \(H=\dot H\cdot t\), lös ut \(t\)
+Dosen 1,0 mSv är 1 000 µSv.
+$ t=\frac{1 000}{53,3}\approx18,8~h
+= Cirka 18,8 timmar.
+
+## 9.163
+? Vad ska den absorberade dosen multipliceras med för att ge ekvivalent dos?
+# Ekvivalent dos: \(H=w_R\cdot D\)
+Den absorberade dosen \(D\) är lika stor för båda. Störst viktfaktor ger därför störst ekvivalent dos.
+
+## 9.15
+? Vad ska den absorberade dosen multipliceras med för att ge ekvivalent dos?
+?a Vad ska den absorberade dosen multipliceras med för att ge ekvivalent dos?
+?b Räkna ut den ekvivalenta dosen från varje strålslag först.
+?c Var finns ämnet efter inandningen? Hur långt når alfapartiklarna där?
+a)
+# Ekvivalent dos: \(H=w_R\cdot D\)
+Viktfaktorn är 1 för gammastrålning och 20 för alfastrålning.
+$ H_\gamma=1\cdot0,80=0,80~mSv
+$ H_\alpha=20\cdot0,15=3,0~mSv
+b)
+# Den totala dosen är summan: \(H=H_\gamma+H_\alpha\)
+Gammastrålningen ger 0,80 mSv och alfastrålningen 20 · 0,15 = 3,0 mSv.
+$ H=0,80+3,0=3,8~mSv
+c)
+# Alfastrålning inne i kroppen
+Utanför kroppen stoppas alfapartiklarna av det yttersta hudlagret. När ämnet har andats in finns inget sådant skydd. Alfapartiklarna lämnar all sin energi inom en mycket kort sträcka i lungvävnaden, och cellerna där skadas mycket.
+
+## 9.89
+? Vad ska den absorberade dosen multipliceras med för att ge ekvivalent dos?
+?a Räkna ut den ekvivalenta dosen från varje strålslag. Lägg sedan ihop dem.
+?b Vilket strålslag har störst viktfaktor?
+a)
+# Ekvivalent dos från varje strålslag: \(H=w_R\cdot D\)
+$ H_\gamma=1\cdot1,5=1,5~mSv
+$ H_n=10\cdot0,20=2,0~mSv
+$ H_\alpha=20\cdot0,050=1,0~mSv
+# Den totala dosen är summan
+$ H=1,5+2,0+1,0=4,5~mSv
+b)
+# Viktfaktorn är ekvivalent dos per absorberad dos: \(w_R=\frac{H}{D}\)
+Viktfaktorn är 1 för gamma, 10 för neutronerna och 20 för alfa.
+
+## 9.170
+? Vad ska den absorberade dosen multipliceras med för att ge ekvivalent dos?
+# Ekvivalent dos: \(H=w_R\cdot D\)
+Gammastrålning har viktfaktorn 1.
+$ H=1\cdot3,5=3,5~mSv
+
+## 9.90
+? Hur hänger ekvivalent dos, absorberad dos och viktfaktor ihop?
+?a Vilken viktfaktor har gammastrålning?
+?b Nu är den ekvivalenta dosen känd. Hur får du den absorberade?
+?c Vilken viktfaktor har alfastrålning?
+?d Jämför den ekvivalenta dosen med den absorberade.
+a)
+# Ekvivalent dos: \(H=w_R\cdot D\)
+Gammastrålning har viktfaktorn 1.
+$ H=1\cdot2,5=2,5~mSv
+b)
+# Ekvivalent dos: \(H=w_R\cdot D\), lös ut \(D\)
+Betastrålning har viktfaktorn 1.
+$ D=\frac{8,0}{1}=8,0~mGy
+c)
+# Ekvivalent dos: \(H=w_R\cdot D\)
+Alfastrålning har viktfaktorn 20.
+$ H=20\cdot0,30=6,0~mSv
+d)
+# Ekvivalent dos: \(H=w_R\cdot D\), lös ut \(w_R\)
+$ w_R=\frac{15}{1,5}=10
+
+## 9.91
+? Vad händer med dosen per timme när avståndet blir tre gånger så stort?
+?a Vad händer med dosen per timme när avståndet blir tre gånger så stort?
+?b Hur många gånger mindre ska dosen per timme bli? Hur många gånger längre blir då avståndet?
+?c Vad påverkar hur mycket strålning kroppen tar emot?
+a)
+# Dosen avtar med avståndet i kvadrat: \(\dot H_2=\dot H_1\left(\frac{r_1}{r_2}\right)^2\)
+$ \dot H=120\cdot\left(\frac{1,0}{3,0}\right)^2\approx13,3~µSv/h
+b)
+# Dosen avtar med avståndet i kvadrat, lös ut avståndet \(r\)
+$ 5,0=120\cdot\left(\frac{1,0}{r}\right)^2
+$ r^2=\frac{120}{5,0}=24
+$ r=\sqrt{24}\approx4,9~m
+c)
+# Tre sätt att skydda sig: tid, avstånd och skärm
+Med kortare tid hinner kroppen ta emot mindre strålning. Med större avstånd sprids strålningen ut över en större yta. En skärm av rätt material stoppar en del av strålningen.
+
+## 9.181
+? Vad ska den absorberade dosen multipliceras med för att ge ekvivalent dos?
+# Ekvivalent dos: \(H=w_R\cdot D\)
+$ H=10\cdot0,45=4,5~mSv
+
+## 9.94
+? Du vet dosen för ett år. Hur får du dosen för en annan tid?
+?a Hur stor blir dosen om samma dos kommer 40 år i rad?
+?b Skriv dosen i mikrosievert. Hur många dygn ska den fördelas på?
+?c Hur stor är bakgrundsdosen för ett dygn?
+a)
+# Total dos: \(H=\text{antal år}\cdot\text{årsdosen}\)
+$ H=40\cdot2,4=96~mSv
+b)
+# Dosen per dygn: \(\frac{\text{årsdosen}}{365}\)
+Årsdosen 2,4 mSv är 2 400 µSv.
+$ \frac{2 400}{365}\approx6,58~µSv
+c)
+# Antal dygn: \(\frac{\text{dosen}}{\text{dosen per dygn}}\)
+Bakgrundsdosen är 2 400/365 ≈ 6,58 µSv per dygn.
+$ \frac{30}{6,58}\approx4,56
+= Cirka 4,6 dygn.
+
+## 9.182
+? Den absorberade dosen är lika stor. Vad skiljer då de ekvivalenta doserna åt?
+# Ekvivalent dos: \(H=w_R\cdot D\)
+Viktfaktorn är 1 för gammastrålning och 20 för alfastrålning.
+$ H_\gamma=1\cdot2,4=2,4~mSv
+$ H_\alpha=20\cdot2,4=48~mSv
+# Jämför doserna
+$ \frac{48}{2,4}=20
+
+## 9.95
+? Vad ska den absorberade dosen multipliceras med för att ge ekvivalent dos?
+?a Vilken viktfaktor har gammastrålning?
+?b Vilken viktfaktor har alfastrålning?
+?c Energin per kilogram är lika stor. Hur lång sträcka fördelas den på i vävnaden?
+a)
+# Ekvivalent dos: \(H=w_R\cdot D\)
+Gammastrålning har viktfaktorn 1.
+$ H=1\cdot4,0=4,0~mSv
+b)
+# Ekvivalent dos: \(H=w_R\cdot D\)
+Alfastrålning har viktfaktorn 20.
+$ H=20\cdot4,0=80~mSv
+c)
+# Samma energi på olika lång sträcka
+Samma absorberade dos betyder samma energi per kilogram vävnad. En alfapartikel lämnar sin energi längs en mycket kort sträcka. De celler som träffas skadas då mer, och därför har alfastrålning en större viktfaktor.
+
+## 9.185
+? Hur stor är dosen per timme bakom skärmen?
+# Dosen per timme bakom skärmen
+Andelen 25 % är 0,25 i decimalform.
+$ \dot H=0,25\cdot90=22,5~µSv/h
+# Dos: \(H=\dot H\cdot t\)
+$ H=22,5\cdot0,75\approx16,9~µSv
+
+## 9.186
+? Räkna ut den ekvivalenta dosen från varje strålslag. Lägg sedan ihop dem.
+# Ekvivalent dos från varje strålslag: \(H=w_R\cdot D\)
+Viktfaktorn är 20 för alfastrålning och 1 för gammastrålning.
+$ H_\alpha=20\cdot1=20~mSv
+$ H_\gamma=1\cdot4=4~mSv
+# Den totala dosen är summan
+$ H=20+4=24~mSv
+
+## 9.96
+? Vad händer med dosen per timme när avståndet fördubblas?
+?a Vad händer med dosen per timme när avståndet fördubblas?
+?b Hur många gånger längre är avståndet nu?
+?c Hur många gånger mindre ska dosen per timme bli? Hur många gånger längre blir då avståndet?
+a)
+# Dosen avtar med avståndet i kvadrat: \(\dot H_2=\dot H_1\left(\frac{r_1}{r_2}\right)^2\)
+$ \dot H=200\cdot\left(\frac{1,0}{2,0}\right)^2=50~µSv/h
+b)
+# Dosen avtar med avståndet i kvadrat: \(\dot H_2=\dot H_1\left(\frac{r_1}{r_2}\right)^2\)
+$ \dot H=200\cdot\left(\frac{1,0}{4,0}\right)^2=12,5~µSv/h
+c)
+# Dosen avtar med avståndet i kvadrat, lös ut avståndet \(r\)
+$ 8,0=200\cdot\left(\frac{1,0}{r}\right)^2
+$ r^2=\frac{200}{8,0}=25
+$ r=\sqrt{25}=5,0~m
+
+## 9.188
+? Hur stor är dosen per timme bakom skärmen?
+# Dosen per timme bakom skärmen
+Andelen 40 % är 0,40 i decimalform.
+$ \dot H=0,40\cdot70=28~µSv/h
+# Dos: \(H=\dot H\cdot t\), lös ut \(t\)
+$ t=\frac{12,6}{28}=0,45~h
+Det är 0,45 · 60 = 27 minuter.
+
+## 9.189
+? Räkna ut den ekvivalenta dosen från varje strålslag. Lägg sedan ihop dem.
+# Ekvivalent dos från varje strålslag: \(H=w_R\cdot D\)
+Viktfaktorn är 20 för alfastrålning och 1 för gammastrålning.
+$ H_\alpha=20\cdot0,45=9,0~mSv
+$ H_\gamma=1\cdot2,6=2,6~mSv
+# Den totala dosen är summan
+$ H=9,0+2,6=11,6~mSv
+
+## 9.191
+? Hur stor är dosen per timme bakom skärmen?
+# Dosen per timme bakom skärmen
+Andelen 25 % är 0,25 i decimalform.
+$ \dot H=0,25\cdot110=27,5~µSv/h
+# Dos: \(H=\dot H\cdot t\)
+$ H=27,5\cdot1,25\approx34,4~µSv
+
+## 9.98
+? Skriv årsdosen i mikrosievert. Hur många dygn ska den fördelas på?
+?a Skriv årsdosen i mikrosievert. Hur många dygn ska den fördelas på?
+?b Hur stor är bakgrundsdosen för ett dygn?
+?c Hur stor är bakgrundsdosen för ett dygn?
+a)
+# Dosen per dygn: \(\frac{\text{årsdosen}}{365}\)
+Årsdosen 2,4 mSv är 2 400 µSv.
+$ \frac{2 400}{365}\approx6,58~µSv
+b)
+# Antal dygn: \(\frac{\text{dosen}}{\text{dosen per dygn}}\)
+Bakgrundsdosen är 2 400/365 ≈ 6,58 µSv per dygn.
+$ \frac{100}{6,58}\approx15,2
+= Cirka 15 dygn.
+c)
+# Antal dygn: \(\frac{\text{dosen}}{\text{dosen per dygn}}\)
+Bakgrundsdosen är 2 400/365 ≈ 6,58 µSv per dygn.
+$ \frac{50}{6,58}\approx7,6
+= Cirka 7,6 dygn. Det är lite jämfört med ett helt år.
+
+## 9.192
+? Ta en sak i taget: avståndet, skärmen och sedan tiden.
+# Dosen avtar med avståndet i kvadrat: \(\dot H_2=\dot H_1\left(\frac{r_1}{r_2}\right)^2\)
+$ \dot H=180\cdot\left(\frac{1,0}{2,5}\right)^2=28,8~µSv/h
+# Dosen per timme bakom skärmen
+Andelen 30 % är 0,30 i decimalform.
+$ \dot H=0,30\cdot28,8=8,64~µSv/h
+# Dos: \(H=\dot H\cdot t\)
+$ H=8,64\cdot1,5\approx13,0~µSv
+= Cirka 13 µSv.
+
+## 9.194
+? Jämför dosen under en timme med och utan skärm.
+# Andel: \(\frac{\text{dosen med skärm}}{\text{dosen utan skärm}}\)
+Bakom skärmen är dosen 25 µSv på en timme. Utan skärm är den 100 µSv.
+$ \frac{25}{100}=0,25
+
+## 9.364
+? Hur mycket energi behöver ett kilogram vatten? En gray är en joule per kilogram.
+# Energi per kilogram: \(\frac{E}{m}=c\Delta T\)
+Temperaturen ska öka med 90 − 12 = 78 °C.
+$ \frac{E}{m}=4 180\cdot78=326 040~J/kg
+# Tiden
+Dosen 1,0 Gy per sekund betyder att varje kilogram tar upp 1,0 J per sekund.
+$ t=\frac{326 040}{1,0}=326 040~s
+$ t=\frac{326 040}{3 600}\approx90,6~h
+
+## 9.366
+? Hur mycket energi tar tumören upp från alla protonerna tillsammans?
+# Absorberad energi: antalet protoner gånger energin per proton
+$ E_p=950\cdot10^3\cdot1,602\cdot10^{-19}\approx1,522\cdot10^{-13}~J
+$ E=1,16\cdot10^{12}\cdot1,522\cdot10^{-13}\approx0,1765~J
+# Absorberad dos: \(D=\frac{E}{m}\)
+Massan 3,82 g är 0,00382 kg.
+$ D=\frac{0,1765}{0,00382}\approx46,2~Gy
+# Ekvivalent dos: \(H=w_R\cdot D\)
+$ H=3,0\cdot46,2\approx139~Sv
+
+## 9.367
+? Räkna baklänges: från ekvivalent dos till energi, sönderfall, kärnor och massa.
+# Ekvivalent dos: \(H=w_R\cdot D\), lös ut \(D\)
+Alfastrålning har viktfaktorn 20.
+$ D=\frac{1,0\cdot10^{-3}}{20}=5,0\cdot10^{-5}~Gy
+# Absorberad energi: \(E=Dm\)
+$ E=5,0\cdot10^{-5}\cdot1=5,0\cdot10^{-5}~J
+# Antal sönderfall under året
+Varje sönderfall ger 5,59 MeV.
+$ E_1=5,59\cdot10^6\cdot1,602\cdot10^{-19}\approx8,955\cdot10^{-13}~J
+$ \frac{5,0\cdot10^{-5}}{8,955\cdot10^{-13}}\approx5,583\cdot10^7
+# Aktivitet: sönderfall per sekund
+$ A=\frac{5,583\cdot10^7}{3,156\cdot10^7}\approx1,769~Bq
+# Aktivitet: \(A=\lambda N\), lös ut \(N\)
+Halveringstiden är 3,8 · 24 · 3 600 s = 328 320 s.
+$ \lambda=\frac{\ln 2}{328 320}\approx2,111\cdot10^{-6}~s^-1
+$ N=\frac{1,769}{2,111\cdot10^{-6}}\approx838 000
+# Massan: antalet atomer gånger en atoms massa
+$ m=838 000\cdot222\cdot1,6605\cdot10^{-27}\approx3,09\cdot10^{-19}~kg
+
+## 9.370
+? Hur stor dos ger ett enda sönderfall? Hur många sönderfall behövs?
+# Dosen från ett sönderfall
+Aktiviteten 37 MBq ger 10 mGy på 60 sekunder.
+$ \frac{0,010}{60\cdot37\cdot10^6}\approx4,505\cdot10^{-12}~Gy
+# Antal sönderfall som behövs
+$ \Delta N=\frac{32}{4,505\cdot10^{-12}}\approx7,104\cdot10^{12}
+# Antal kärnor från början: \(A_0=\lambda N_0\)
+Halveringstiden är 14,3 · 24 · 3 600 s = 1 235 520 s.
+$ \lambda=\frac{\ln 2}{1 235 520}\approx5,610\cdot10^{-7}~s^-1
+$ N_0=\frac{59,2\cdot10^6}{5,610\cdot10^{-7}}\approx1,055\cdot10^{14}
+# Andelen kärnor kvar efter behandlingen
+$ 1-\frac{7,104\cdot10^{12}}{1,055\cdot10^{14}}\approx0,9327
+# Sönderfallslagen: \(\frac{N}{N_0}=2^{-t/T_{1/2}}\), lös ut \(t\)
+$ 0,9327=2^{-t/14,3}
+$ t=-14,3\cdot\frac{\ln 0,9327}{\ln 2}\approx1,44~dygn
+
+## 9.371
+? Hur får du den absorberade dosen ur den ekvivalenta?
+?a Hur får du den absorberade dosen ur den ekvivalenta?
+?b Hur mycket energi tar hela tumören upp? Hur mycket ger varje proton?
+a)
+# Ekvivalent dos: \(H=w_R\cdot D\), lös ut \(D\)
+Dosen 10 mSv är 0,010 Sv.
+$ D=\frac{0,010}{1}=0,010~Gy
+b)
+# Absorberad energi: \(E=Dm\)
+Viktfaktorn är 1, så den absorberade dosen är 0,010 Gy.
+$ E=0,010\cdot0,20=0,0020~J
+# Energin från en proton i joule
+$ E_p=1,2\cdot10^6\cdot1,602\cdot10^{-19}\approx1,922\cdot10^{-13}~J
+# Antal protoner: \(N=\frac{E}{E_p}\)
+$ N=\frac{0,0020}{1,922\cdot10^{-13}}\approx1,04\cdot10^{10}
+
+## 9.372
+? Hur många undersökningar gör personen på ett år?
+# Antal undersökningar under året
+$ 5\cdot50\cdot8=2 000
+# Dosen per undersökning: \(\frac{\text{total dos}}{\text{antal undersökningar}}\)
+Dosen 50 mSv är 50 000 µSv.
+$ \frac{50 000}{2 000}=25~µSv
+
+## 9.374
+? Hur hänger dos, dos per timme och tid ihop?
+?a Hur stor ekvivalent dos ger gammastrålningen varje timme?
+?b Hur många gånger mindre ska dosen per timme bli? Hur många gånger längre blir då avståndet?
+a)
+# Ekvivalent dos: \(H=w_R\cdot D\)
+Gammastrålning har viktfaktorn 1, så 1,25 mGy per timme ger 1,25 mSv per timme.
+# Dos: \(H=\dot H\cdot t\), lös ut \(t\)
+$ t=\frac{12}{1,25}=9,6~h
+b)
+# Dosen avtar med avståndet i kvadrat, lös ut avståndet \(r\)
+$ 0,150=1,25\cdot\left(\frac{1,0}{r}\right)^2
+$ r^2=\frac{1,25}{0,150}\approx8,333
+$ r=\sqrt{8,333}\approx2,89~m
+
+## 9.375
+? Hur får du antalet kärnor ur aktiviteten? Vilken massa har varje atom?
+?a Hur får du antalet kärnor ur aktiviteten? Vilken massa har varje atom?
+?b Hur många sönderfall sker under året? Hur mycket energi ger de tillsammans?
+a)
+# Sönderfallskonstanten: \(\lambda=\frac{\ln 2}{T_{1/2}}\)
+$ T_{1/2}=24 100\cdot3,156\cdot10^7\approx7,606\cdot10^{11}~s
+$ \lambda=\frac{\ln 2}{7,606\cdot10^{11}}\approx9,113\cdot10^{-13}~s^-1
+# Aktivitet: \(A=\lambda N\), lös ut \(N\)
+$ N=\frac{37 000}{9,113\cdot10^{-13}}\approx4,060\cdot10^{16}
+# Massan: antalet atomer gånger en atoms massa
+$ m=4,060\cdot10^{16}\cdot239,05\cdot1,6605\cdot10^{-27}\approx1,61\cdot10^{-8}~kg
+b)
+# Antal sönderfall: \(N=At\)
+$ N=37 000\cdot3,156\cdot10^7\approx1,168\cdot10^{12}
+# Absorberad energi: antalet sönderfall gånger energin per sönderfall
+$ E_1=5,23\cdot10^6\cdot1,602\cdot10^{-19}\approx8,378\cdot10^{-13}~J
+$ E=1,168\cdot10^{12}\cdot8,378\cdot10^{-13}\approx0,978~J
+# Absorberad dos: \(D=\frac{E}{m}\)
+$ D=\frac{0,978}{2,0}=0,489~Gy
+# Ekvivalent dos: \(H=w_R\cdot D\)
+Alfastrålning har viktfaktorn 20.
+$ H=20\cdot0,489=9,78~Sv
+
+## 9.376
+? Hur stor är den absorberade dosen? Hur mycket energi tar tumören upp?
+# Ekvivalent dos: \(H=w_R\cdot D\), lös ut \(D\)
+Kvävekärnor har viktfaktorn 20.
+$ D=\frac{2,00}{20}=0,100~Gy
+# Absorberad energi: \(E=Dm\)
+$ E=0,100\cdot0,200=0,0200~J
+# Energin från en kärna i joule
+$ E_1=168\cdot10^6\cdot1,602\cdot10^{-19}\approx2,691\cdot10^{-11}~J
+# Antal kärnor: \(N=\frac{E}{E_1}\)
+$ N=\frac{0,0200}{2,691\cdot10^{-11}}\approx7,43\cdot10^8
+
+## 9.377
+? Intensitet är effekt per area. Hur mycket energi träffar kroppsdelen?
+# Infallande energi: \(E=IAt\)
+Arean 7,5 dm² är 0,075 m² och tiden 250 ms är 0,250 s.
+$ E=1,50\cdot0,075\cdot0,250\approx0,02813~J
+# Absorberad energi
+Kroppsdelen tar upp 35 %.
+$ 0,35\cdot0,02813\approx0,009844~J
+# Absorberad dos: \(D=\frac{E}{m}\)
+$ D=\frac{0,009844}{20,0}\approx4,92\cdot10^{-4}~Gy
+# Ekvivalent dos: \(H=w_R\cdot D\)
+Röntgenstrålning har viktfaktorn 1. Den ekvivalenta dosen är alltså \(4,92\cdot10^{-4}\) Sv = 0,492 mSv.
+
+## 9.378
+? Hur får du antalet kärnor ur aktiviteten? Vilken massa har varje atom?
+?a Hur får du antalet kärnor ur aktiviteten? Vilken massa har varje atom?
+?b Hur många fotoner sänds ut under tiden? Hur många av dem tar tumören upp?
+a)
+# Sönderfallskonstanten: \(\lambda=\frac{\ln 2}{T_{1/2}}\)
+$ T_{1/2}=5,27\cdot3,156\cdot10^7\approx1,663\cdot10^8~s
+$ \lambda=\frac{\ln 2}{1,663\cdot10^8}\approx4,168\cdot10^{-9}~s^-1
+# Aktivitet: \(A=\lambda N\), lös ut \(N\)
+Aktiviteten 185 GBq är \(1,85\cdot10^{11}\) Bq.
+$ N=\frac{1,85\cdot10^{11}}{4,168\cdot10^{-9}}\approx4,439\cdot10^{19}
+# Massan: antalet atomer gånger en atoms massa
+$ m=4,439\cdot10^{19}\cdot59,93\cdot1,6605\cdot10^{-27}\approx4,42\cdot10^{-6}~kg
+b)
+# Antal fotoner som sänds ut: \(N=At\)
+$ N=185\cdot10^9\cdot32,0=5,92\cdot10^{12}
+# Antal fotoner som tumören tar upp
+Av fotonerna riktas 1,00 % mot tumören, och 20,0 % av dem absorberas.
+$ 0,0100\cdot0,200\cdot5,92\cdot10^{12}=1,184\cdot10^{10}
+# Absorberad energi
+$ E_1=1,25\cdot10^6\cdot1,602\cdot10^{-19}\approx2,003\cdot10^{-13}~J
+$ E=1,184\cdot10^{10}\cdot2,003\cdot10^{-13}\approx0,002372~J
+# Absorberad dos: \(D=\frac{E}{m}\)
+$ D=\frac{0,002372}{1,50}\approx0,00158~Gy
+# Ekvivalent dos: \(H=w_R\cdot D\)
+Gammastrålning har viktfaktorn 1, så den ekvivalenta dosen är 0,00158 Sv = 1,58 mSv.
+
+## 9.379
+? Hur många fotoner sänds ut under ett dygn? Hur många av dem tar kroppen upp?
+# Antal fotoner som sänds ut: \(N=At\)
+Ett dygn är 24 · 3 600 s = 86 400 s.
+$ N=1,85\cdot10^6\cdot86 400\approx1,598\cdot10^{11}
+# Antal fotoner som kroppen tar upp
+Kroppen tar upp 40 % av fotonerna.
+$ 0,40\cdot1,598\cdot10^{11}\approx6,394\cdot10^{10}
+# Absorberad energi
+$ E_1=0,550\cdot10^6\cdot1,602\cdot10^{-19}\approx8,811\cdot10^{-14}~J
+$ E=6,394\cdot10^{10}\cdot8,811\cdot10^{-14}\approx0,005634~J
+# Absorberad dos: \(D=\frac{E}{m}\)
+$ D=\frac{0,005634}{75}\approx7,51\cdot10^{-5}~Gy
+# Ekvivalent dos: \(H=w_R\cdot D\)
+Gammastrålning har viktfaktorn 1, så den ekvivalenta dosen är \(7,51\cdot10^{-5}\) Sv = 75,1 µSv.
+
+## 9.381
+? Hur får du den absorberade dosen ur den ekvivalenta?
+# Ekvivalent dos: \(H=w_R\cdot D\), lös ut \(D\)
+Dosen 0,24 mSv är \(2,4\cdot10^{-4}\) Sv.
+$ D=\frac{2,4\cdot10^{-4}}{10}=2,4\cdot10^{-5}~Gy
+# Absorberad dos: \(D=\frac{E}{m}\), lös ut \(m\)
+Energin 1,9 mJ är \(1,9\cdot10^{-3}\) J.
+$ m=\frac{1,9\cdot10^{-3}}{2,4\cdot10^{-5}}\approx79,2~kg
+
+## 9.382
+? Hur mycket energi ska tumören ta upp? Hur många sönderfall behövs för det?
+# Absorberad energi: \(E=Dm\)
+$ E=12\cdot2,0=24~J
+# Antal sönderfall: \(N=\frac{E}{E_1}\)
+$ E_1=0,40\cdot10^6\cdot1,602\cdot10^{-19}=6,408\cdot10^{-14}~J
+$ N=\frac{24}{6,408\cdot10^{-14}}\approx3,745\cdot10^{14}
+# Aktivitet: \(A=\frac{N}{t}\)
+$ A=\frac{3,745\cdot10^{14}}{850}\approx4,41\cdot10^{11}~Bq
+
+## 9.384
+? Räkna baklänges: från ekvivalent dos till energi, sönderfall, kärnor och massa.
+# Ekvivalent dos: \(H=w_R\cdot D\), lös ut \(D\)
+Alfastrålning har viktfaktorn 20.
+$ D=\frac{2,5\cdot10^{-3}}{20}=1,25\cdot10^{-4}~Gy
+# Absorberad energi: \(E=Dm\)
+$ E=1,25\cdot10^{-4}\cdot2=2,5\cdot10^{-4}~J
+# Antal sönderfall under året
+Varje sönderfall ger 4,8 MeV.
+$ E_1=4,8\cdot10^6\cdot1,602\cdot10^{-19}\approx7,690\cdot10^{-13}~J
+$ \frac{2,5\cdot10^{-4}}{7,690\cdot10^{-13}}\approx3,251\cdot10^8
+# Aktivitet: sönderfall per sekund
+$ A=\frac{3,251\cdot10^8}{3,156\cdot10^7}\approx10,30~Bq
+# Aktivitet: \(A=\lambda N\), lös ut \(N\)
+Halveringstiden är \(1 600\cdot3,156\cdot10^7\approx5,050\cdot10^{10}\) s.
+$ \lambda=\frac{\ln 2}{5,050\cdot10^{10}}\approx1,373\cdot10^{-11}~s^-1
+$ N=\frac{10,30}{1,373\cdot10^{-11}}\approx7,50\cdot10^{11}
+# Massan: antalet atomer gånger en atoms massa
+$ m=7,50\cdot10^{11}\cdot226\cdot1,6605\cdot10^{-27}\approx2,82\cdot10^{-13}~kg
+
+## 9.385
+? Hur får du den absorberade dosen ur den ekvivalenta?
+?a Hur får du den absorberade dosen ur den ekvivalenta?
+?b Vad betyder enheten gray?
+?c Hur mycket energi ger strålen varje sekund?
+a)
+# Ekvivalent dos: \(H=w_R\cdot D\), lös ut \(D\)
+$ D=\frac{240}{14}\approx17,1~Gy
+b)
+# Absorberad energi: \(E=Dm\)
+$ E=17,14\cdot0,015\approx0,257~J
+c)
+# Effekt: antalet protoner per sekund gånger energin per proton
+$ E_p=4,0\cdot10^6\cdot1,602\cdot10^{-19}=6,408\cdot10^{-13}~J
+$ P=1,8\cdot10^{10}\cdot6,408\cdot10^{-13}\approx0,01153~W
+# Energi: \(E=Pt\), lös ut \(t\)
+Tumören ska ta upp 0,257 J.
+$ t=\frac{0,257}{0,01153}\approx22,3~s
+
+## 9.386
+? Hur mycket energi avger källan varje sekund?
+?a Hur många sönderfall sker varje sekund? Hur mycket energi ger varje sönderfall?
+?b Hur mycket energi tar personen upp? Hur många kilogram fördelas den på?
+a)
+# Effekt: sönderfall per sekund gånger energin per sönderfall, \(P=AE_1\)
+$ E_1=850\cdot10^3\cdot1,602\cdot10^{-19}\approx1,362\cdot10^{-13}~J
+$ P=45\cdot10^6\cdot1,362\cdot10^{-13}\approx6,13\cdot10^{-6}~W
+b)
+# Energi: \(E=Pt\)
+Tiden är 1,4 · 3 600 s = 5 040 s.
+$ E=6,13\cdot10^{-6}\cdot5 040\approx0,0309~J
+# Absorberad dos: \(D=\frac{E}{m}\)
+$ D=\frac{0,0309}{62}\approx4,98\cdot10^{-4}~Gy
+# Ekvivalent dos: \(H=w_R\cdot D\)
+Viktfaktorn är 1, så den ekvivalenta dosen är \(4,98\cdot10^{-4}\) Sv = 0,498 mSv.
+= 0,498 mSv.
+
+## 9.387
+? Hur många sönderfall sker under ett år? Hur mycket energi ger de tillsammans?
+# Antal sönderfall: \(N=At\)
+$ N=4,9\cdot10^3\cdot3,156\cdot10^7\approx1,546\cdot10^{11}
+# Absorberad energi
+$ E_1=1,4\cdot10^6\cdot1,602\cdot10^{-19}\approx2,243\cdot10^{-13}~J
+$ E=1,546\cdot10^{11}\cdot2,243\cdot10^{-13}\approx0,03468~J
+# Absorberad dos: \(D=\frac{E}{m}\)
+$ D=\frac{0,03468}{70}\approx4,95\cdot10^{-4}~Gy
+# Ekvivalent dos: \(H=w_R\cdot D\)
+Beta- och gammastrålning har viktfaktorn 1, så den ekvivalenta dosen är \(4,95\cdot10^{-4}\) Sv = 0,495 mSv.

@@ -1,0 +1,591 @@
+## 1.20
+? Hur många spelare kan slå den första straffen? Hur många finns kvar till den andra?
+# Permutationer: ordningen spelar roll
+En ny ordning ger en ny lista. Den första straffen har 16 val, nästa 15 och så vidare.
+$ P(16,5)=16\cdot15\cdot14\cdot13\cdot12
+Uttrycket \(\binom{16}{5}\) räknar grupper utan ordning, \(16!\) ordnar alla 16 spelare och \(11!\) ordnar dem som inte är med.
+= \(P(16,5)=16\cdot15\cdot14\cdot13\cdot12\).
+## 1.26
+? På hur många sätt kan de tre kategorierna ordnas? På hur många sätt kan böckerna ordnas inom varje kategori?
+# Behandla dem som hör ihop som ett block
+Varje kategori är ett block. De tre blocken kan ordnas på \(3!\) sätt.
+# Ordna böckerna inom varje block
+$ 6!\cdot4!\cdot3!
+# Multiplikationsprincipen: varje val kan kombineras med de andra
+$ 3!\cdot6!\cdot4!\cdot3!=622 080
+= 622 080 ordningar.
+## 1.32
+? Blir det ett nytt resultat om två av de valda eleverna byter plats?
+a)
+# Permutationer: ordningen spelar roll
+I en kö har varje plats betydelse.
+$ P(33,9)=\frac{33!}{24!}=13 995 229 248 000
+En miniräknare visar oftast \(1{,}399522925\cdot10^{13}\). Ett rätt avrundat svar i grundpotensform godtas.
+= \(13 995 229 248 000\approx1,40\cdot10^{13}\).
+b)
+# Kombinationer: ordningen spelar ingen roll
+Samma nio elever bildar samma grupp, hur de än väljs.
+$ \binom{33}{9}=\frac{33!}{9!\cdot24!}=38 567 100
+= 38 567 100 grupper.
+## 1.40
+? Vilka bokstäver förekommer mer än en gång? Vad händer när två likadana bokstäver byter plats?
+# Räkna bokstäverna
+Ordet har 9 bokstäver. M, A och T förekommer två gånger var.
+# Dividera med antalet byten av likadana bokstäver
+$ \frac{9!}{2!\cdot2!\cdot2!}=45 360
+= 45 360 ordningar.
+## 1.69
+? Hur många kan ta guld? Hur många finns sedan kvar till silver och brons?
+# Permutationer: ordningen spelar roll
+Medaljerna är olika. Guldet har 8 val, silvret 7 och bronset 6.
+$ P(8,3)=8\cdot7\cdot6=336
+= 336 sätt.
+## 1.70
+? Hur många låtar kan spelas först? Hur många finns kvar till nästa plats?
+# Permutationer: alla objekt ska ordnas
+$ 7!=7\cdot6\cdot5\cdot4\cdot3\cdot2\cdot1=5 040
+= 5 040 sätt.
+## 1.71
+? Vad händer med en ordning om A och B byter plats? Hur stor del av alla ordningar har A före B?
+# Räkna alla ordningar
+$ 8!=40 320
+# A kommer före B i hälften av ordningarna
+Byt plats på A och B. Då bildar varje ordning med A före B ett par med en ordning där B kommer före A.
+$ \frac{40 320}{2}=20 160
+= 20 160 ordningar.
+## 1.72
+? Hur många saker ska ordnas om de två böckerna räknas som en? Kan de två byta plats med varandra?
+# Behandla dem som hör ihop som ett block
+Blocket och de 7 andra böckerna är 8 objekt. De kan ordnas på \(8!\) sätt.
+# Ordna böckerna i blocket
+De två böckerna kan stå i 2 ordningar.
+$ 2\cdot8!=80 640
+= 80 640 sätt.
+## 1.73
+? Vilka bokstäver förekommer mer än en gång? Vad händer när två likadana bokstäver byter plats?
+# Räkna bokstäverna
+Ordet har 9 bokstäver. T förekommer tre gånger, S två gånger och I två gånger.
+# Dividera med antalet byten av likadana bokstäver
+$ \frac{9!}{3!\cdot2!\cdot2!}=15 120
+= 15 120 ordningar.
+## 1.74
+? Är det lättare att räkna ordningarna där A och B står bredvid varandra?
+# Räkna alla ordningar
+$ 9!=362 880
+# Räkna ordningarna där A och B står bredvid varandra
+Behandla A och B som ett block. Blocket och de 7 andra är 8 objekt, och blocket kan vara AB eller BA.
+$ 2\cdot8!=80 640
+# Dra bort dem som inte är tillåtna
+$ 362 880-80 640=282 240
+= 282 240 ordningar.
+## 1.75
+? Vilka platser har ett villkor? Hur många personer är kvar till de andra platserna?
+# Börja med platserna som har ett villkor
+De två lärarna kan ställa sig ytterst på \(2!\) sätt.
+# Ordna de andra
+De fem andra personerna kan ordnas på \(5!\) sätt.
+# Multiplikationsprincipen: varje val kan kombineras med de andra
+$ 2!\cdot5!=2\cdot120=240
+= 240 sätt.
+## 1.76
+? Ställ upp de andra böckerna först. Var kan matematikböckerna då stå utan att hamna bredvid varandra?
+# Ordna de andra böckerna först
+De fem böckerna kan ordnas på \(5!\) sätt.
+[F]
+# Placera matematikböckerna i luckorna
+Det finns 6 luckor och högst en matematikbok får stå i varje. Välj 3 luckor och ordna sedan de tre böckerna i dem.
+$ \binom63\cdot3!=20\cdot6=120
+# Multiplikationsprincipen: varje val kan kombineras med de andra
+$ 5!\cdot120=120\cdot120=14 400
+= 14 400 sätt.
+## 1.77
+? Hur många saker ska ordnas om A och B räknas som en? Kan A och B byta plats?
+# Behandla dem som hör ihop som ett block
+A kommer direkt före B, så ordningen i blocket är bestämd. Blocket AB och de 4 andra presentationerna är 5 objekt.
+$ 5!=120
+= 120 sätt.
+## 1.78
+? Hur många siffror kan stå först? Vilka siffror är tillåtna på nästa plats?
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Den första siffran har 9 val. Sedan blir 0 tillåten, så den andra siffran har också 9 val. Därefter minskar antalet med 1 för varje plats.
+$ 9\cdot9\cdot8\cdot7\cdot6=27 216
+= 27 216 koder.
+## 1.121
+? Hur många bokstäver kan stå först? Hur många finns kvar till nästa plats?
+# Permutationer: alla objekt ska ordnas
+Ordet har 5 olika bokstäver.
+$ 5!=5\cdot4\cdot3\cdot2\cdot1=120
+= 120 bokstavsordningar.
+## 1.123
+? Är det lättare att räkna placeringarna där A och B står bredvid varandra?
+# Räkna alla ordningar
+$ 12!=479 001 600
+# Räkna ordningarna där A och B står bredvid varandra
+Behandla A och B som ett block. Blocket och de 10 andra ämnena är 11 objekt, och blocket kan vara AB eller BA.
+$ 2\cdot11!=79 833 600
+# Dra bort dem som inte är tillåtna
+$ 479 001 600-79 833 600=399 168 000
+= 399 168 000 sätt.
+## 1.136
+? Hur många personer kan stå först? Hur många finns kvar till nästa plats?
+# Permutationer: alla objekt ska ordnas
+Den första platsen har 6 val. Sedan finns 5 personer kvar till nästa plats, 4 till platsen efter och så vidare.
+$ 6\cdot5\cdot4\cdot3\cdot2\cdot1=6!=720
+= 720 sätt.
+## 1.137
+? Vilka bokstäver förekommer mer än en gång? Vad händer när två likadana bokstäver byter plats?
+# Räkna bokstäverna
+Ordet har 6 bokstäver. A förekommer tre gånger och N två gånger.
+# Dividera med antalet byten av likadana bokstäver
+$ \frac{6!}{3!\cdot2!}=60
+= 60 ordningar.
+## 1.138
+? Hur många ska ordnas om Alva och Bo räknas som en? Kan de två byta plats med varandra?
+# Behandla dem som hör ihop som ett block
+Blocket och de 6 andra eleverna är 7 objekt. De kan ordnas på \(7!\) sätt.
+# Ordna Alva och Bo i blocket
+De kan stå i 2 ordningar.
+$ 2\cdot7!=10 080
+= 10 080 sätt.
+## 1.153
+? Hur många saker ska ordnas om varje ämne som står tillsammans räknas som en? Vad kan ändras inne i blocken?
+# Behandla dem som hör ihop som ett block
+Fysikböckerna är ett block och historieböckerna ett annat. De två blocken och de 4 andra böckerna är 6 objekt, som kan ordnas på \(6!\) sätt.
+# Ordna böckerna inom varje block
+Fysikböckerna kan ordnas på \(3!\) sätt och historieböckerna på \(2!\) sätt.
+# Multiplikationsprincipen: varje val kan kombineras med de andra
+$ 6!\cdot3!\cdot2!=720\cdot6\cdot2=8 640
+= 8 640 sätt.
+## 1.467
+? Låt en person sitta still så att vridningar inte räknas. Hur kan du sedan räkna bort de otillåtna placeringarna?
+# Räkna alla placeringar runt bordet
+Låt en person sitta på en bestämd plats. Då kan de 8 andra ordnas på \(8!\) sätt.
+$ 8!=40 320
+# Räkna placeringarna där de två sitter bredvid varandra
+Behandla de två som ett block. Då finns 8 objekt runt bordet, och blocket har 2 ordningar.
+$ 2\cdot7!=10 080
+# Dra bort dem som inte är tillåtna
+$ 40 320-10 080=30 240
+= 30 240 placeringar.
+## 1.189
+? Blir det ett nytt resultat om de två byter roller?
+# Permutationer: ordningen spelar roll
+Rollerna är olika. Posten som ordförande har 14 val och posten som vice ordförande 13.
+$ P(14,2)=14\cdot13=182
+= 182 val.
+## 1.191
+? Blir det en ny laguppställning om två löpare byter sträcka?
+# Permutationer: ordningen spelar roll
+Sträckorna är olika. Antalet val minskar med 1 för varje sträcka.
+$ P(9,4)=9\cdot8\cdot7\cdot6=3 024
+= 3 024 laguppställningar.
+## 1.192
+? Hur kan du låsa placeringen så att vridningar inte räknas flera gånger?
+# Låt en person sitta på en bestämd plats
+Då räknas varje placering en gång, eftersom vridningarna försvinner.
+# Ordna de andra
+De 9 andra personerna kan sätta sig i vilken ordning som helst.
+$ 9!=362 880
+= 362 880 placeringar.
+## 1.194
+? Hur många saker ska ordnas om matematikböckerna räknas som en? Vad kan ändras inne i blocket?
+# Behandla dem som hör ihop som ett block
+Blocket och de 3 andra böckerna är 4 objekt. De kan ordnas på \(4!\) sätt.
+# Ordna böckerna i blocket
+De 4 matematikböckerna kan ordnas på \(4!\) sätt.
+# Multiplikationsprincipen: varje val kan kombineras med de andra
+$ 4!\cdot4!=24\cdot24=576
+= 576 ordningar.
+## 1.195
+? Är det lättare att räkna ordningarna där de två står bredvid varandra?
+# Räkna alla ordningar
+$ 7!=5 040
+# Räkna ordningarna där de två står bredvid varandra
+Behandla dem som ett block. Blocket och de 5 andra är 6 objekt, och blocket har 2 ordningar.
+$ 2\cdot6!=1 440
+# Dra bort dem som inte är tillåtna
+$ 5 040-1 440=3 600
+= 3 600 ordningar.
+## 1.196
+? Ställ upp eleverna först. Var kan lärarna då stå utan att hamna bredvid varandra?
+# Ordna eleverna först
+De fyra eleverna kan ordnas på \(4!\) sätt. Mellan och bredvid dem finns 5 luckor.
+$ \square\ \text{E}\ \square\ \text{E}\ \square\ \text{E}\ \square\ \text{E}\ \square
+# Placera lärarna i luckorna
+Högst en lärare får stå i varje lucka. Välj 3 luckor och ordna sedan de tre lärarna i dem.
+$ \binom53\cdot3!=10\cdot6=60
+# Multiplikationsprincipen: varje val kan kombineras med de andra
+$ 4!\cdot60=24\cdot60=1 440
+= 1 440 ordningar.
+## 1.218
+? Hur många saker ska ordnas om vokalerna räknas som en? Vilka bokstäver är likadana?
+# Behandla dem som hör ihop som ett block
+Vokalerna A, A, E och I är ett block. Då ska blocket och bokstäverna M, M, T, T och K ordnas, alltså 6 objekt. M och T förekommer två gånger var.
+$ \frac{6!}{2!\cdot2!}=180
+# Ordna vokalerna i blocket
+Blocket har 4 bokstäver, och A förekommer två gånger.
+$ \frac{4!}{2!}=12
+# Multiplikationsprincipen: varje val kan kombineras med de andra
+$ 180\cdot12=2 160
+= 2 160 bokstavsordningar.
+## 1.219
+? Hur många saker ska ordnas om varje ämne som står tillsammans räknas som en? Vad kan ändras inne i blocken?
+# Behandla dem som hör ihop som ett block
+Matematikböckerna är ett block och fysikböckerna ett annat. De två blocken och de 3 andra böckerna är 5 objekt, som kan ordnas på \(5!\) sätt.
+# Ordna böckerna inom varje block
+Matematikböckerna kan ordnas på \(3!\) sätt och fysikböckerna på \(2!\) sätt.
+# Multiplikationsprincipen: varje val kan kombineras med de andra
+$ 5!\cdot3!\cdot2!=120\cdot6\cdot2=1 440
+= 1 440 sätt.
+## 1.222
+? Var i koden kan de två bokstäverna stå? Hur många val finns sedan för varje tecken?
+# Välj platserna för bokstäverna
+Två av de sex platserna ska ha bokstäver.
+$ \binom62=15
+# Fyll platserna med olika tecken
+$ \text{Bokstäver:}\quad5\cdot4=20
+$ \text{Siffror:}\quad10\cdot9\cdot8\cdot7=5 040
+# Multiplikationsprincipen: varje val kan kombineras med de andra
+$ 15\cdot20\cdot5 040=1 512 000
+= 1 512 000 koder.
+## 1.223
+? Är det lättare att räkna bokstavsdelarna som saknar vokal?
+# Räkna bokstavsdelarna
+$ \text{Alla:}\quad26\cdot25\cdot24=15 600
+$ \text{Utan vokal:}\quad21\cdot20\cdot19=7 980
+# Dra bort dem som inte är tillåtna
+$ 15 600-7 980=7 620
+# Räkna sifferdelarna
+$ 10\cdot9\cdot8=720
+# Multiplikationsprincipen: varje val kan kombineras med de andra
+$ 7 620\cdot720=5 486 400
+= 5 486 400 koder.
+## 1.225
+? Är det lättare att räkna prispallarna där både A och B finns med?
+# Räkna alla prispallar
+$ 8\cdot7\cdot6=336
+# Räkna prispallarna där både A och B finns med
+Den tredje personen är en av de 6 andra. De tre kan sedan placeras på prispallen på \(3!\) sätt.
+$ 6\cdot3!=36
+# Dra bort dem som inte är tillåtna
+$ 336-36=300
+= 300 prispallar.
+## 1.588
+? Hur många löpare kan ta guld? Hur många finns sedan kvar till silver och brons?
+# Permutationer: ordningen spelar roll
+Medaljerna är olika. Guldet har 42 val, silvret 41 och bronset 40.
+$ P(42,3)=42\cdot41\cdot40=68 880
+= 68 880 sätt.
+## 1.589
+? Hur många bokstäver finns kvar när den första är vald?
+# Permutationer: ordningen spelar roll
+Den första platsen har 4 val och den andra 3.
+$ P(4,2)=4\cdot3=12
+= 12 koder.
+## 1.590
+? Hur många bokstäver finns kvar till varje ny plats?
+# Permutationer: ordningen spelar roll
+Ordet FYSIK har 5 olika bokstäver. Platserna har 5, 4 och 3 val.
+$ P(5,3)=5\cdot4\cdot3=60
+= 60 koder.
+## 1.592
+? Vilken bokstav förekommer mer än en gång? Vad händer när de likadana bokstäverna byter plats?
+# Räkna bokstäverna
+Ordet har 5 bokstäver, och N förekommer två gånger.
+# Dividera med antalet byten av likadana bokstäver
+$ \frac{5!}{2!}=60
+= 60 ordningar.
+## 1.593
+? Vilken bokstav förekommer mer än en gång? På hur många sätt kan de likadana bokstäverna byta plats?
+# Räkna bokstäverna
+Ordet har 5 bokstäver, och P förekommer tre gånger.
+# Dividera med antalet byten av likadana bokstäver
+$ \frac{5!}{3!}=20
+= 20 ordningar.
+## 1.595
+? Hur många gånger förekommer varje bokstav? På hur många sätt kan de likadana bokstäverna byta plats?
+# Räkna bokstäverna
+Ordet har 10 bokstäver. F och L förekommer två gånger var och P fyra gånger.
+# Dividera med antalet byten av likadana bokstäver
+$ \frac{10!}{2!\cdot2!\cdot4!}=37 800
+= 37 800 ordningar.
+## 1.620
+? Hur många kan komma först? Hur många finns kvar som kan komma som nummer två?
+# Permutationer: alla objekt ska ordnas
+$ 7!=7\cdot6\cdot5\cdot4\cdot3\cdot2\cdot1=5 040
+= 5 040 sätt.
+## 1.632
+? Hur många A finns på brickorna? Dela upp i fall efter hur många A som används.
+# Fall 1: högst ett A
+Alla fem bokstäver är olika. Välj och ordna dem bland de 7 bokstäverna M, A, G, N, O, L och I.
+$ P(7,5)=7\cdot6\cdot5\cdot4\cdot3=2 520
+# Fall 2: två A
+Välj först platser till de två A:na. Fyll sedan de tre andra platserna med tre av de 6 andra bokstäverna.
+$ \binom52\cdot P(6,3)=10\cdot6\cdot5\cdot4=1 200
+# Additionsprincipen: addera antalen när bara ett av fallen väljs
+$ 2 520+1 200=3 720
+= 3 720 bokstavsföljder.
+## 1.656
+? Hur många ordningar ser likadana ut när kulor med samma färg byter plats?
+a)
+# Välj platserna för de blå kulorna
+De röda kulorna får platserna som blir kvar.
+$ \binom62=15
+= 15 sätt.
+b)
+# Räkna alla ordningar
+Om alla 14 kulor vore olika skulle det finnas \(14!\) ordningar.
+# Dividera med antalet byten av likadana kulor
+$ \frac{14!}{5!\cdot2!\cdot7!}=72 072
+= 72 072 sätt.
+## 1.658
+? Hur många kan sätta sig på den första platsen, den andra platsen och så vidare?
+# Permutationer: ordningen spelar roll
+Platserna är olika. Antalet val minskar med 1 för varje plats.
+$ P(10,6)=10\cdot9\cdot8\cdot7\cdot6\cdot5=151 200
+= 151 200 sätt.
+## 1.663
+? Minskar antalet val när en bokstav har använts?
+a)
+# Permutationer: ordningen spelar roll
+Varje bokstav används högst en gång, så antalet val minskar med 1 för varje plats.
+$ P(8,3)=8\cdot7\cdot6=336
+= 336 koder.
+b)
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Bokstäverna får upprepas, så det finns 8 val på varje plats.
+$ 8\cdot8\cdot8=8^3=512
+= 512 koder.
+## 1.665
+? Hur många saker ska ordnas om Beata och Cissi räknas som en?
+a)
+# Behandla dem som hör ihop som ett block
+Blocket och de 4 andra är 5 objekt. De kan ordnas på \(5!\) sätt.
+# Ordna Beata och Cissi i blocket
+De kan sitta i 2 ordningar.
+$ 2\cdot5!=240
+= 240 sätt.
+b)
+# Räkna alla ordningar
+$ 6!=720
+# Räkna ordningarna där de sitter bredvid varandra
+Behandla Beata och Cissi som ett block med 2 ordningar.
+$ 2\cdot5!=240
+# Dra bort dem som inte är tillåtna
+$ 720-240=480
+= 480 sätt.
+## 1.666
+? Vilka stolar har ett villkor? Börja med dem.
+a)
+# Börja med stolen som har ett villkor
+En av de 4 männen sitter på den första stolen.
+# Ordna de andra
+De 7 andra personerna kan sätta sig på \(7!\) sätt.
+$ 4\cdot7!=20 160
+= 20 160 sätt.
+b)
+# Börja med stolarna som har ett villkor
+Den första stolen har 4 kvinnor att välja på. Den sista har 3 kvinnor kvar.
+# Ordna de andra
+De 6 andra personerna kan sätta sig på \(6!\) sätt.
+$ 4\cdot3\cdot6!=8 640
+= 8 640 sätt.
+## 1.667
+? Hur kan du låsa placeringen så att vridningar inte räknas flera gånger?
+a)
+# Låt en person sitta på en bestämd plats
+Då räknas varje placering en gång. De 4 andra kan ordnas på \(4!\) sätt.
+$ 4!=24
+= 24 sätt.
+b)
+# Behandla dem som hör ihop som ett block
+Abdi och Karl är ett block. Blocket och de 4 andra är 5 objekt runt bordet.
+# Låt ett av objekten sitta på en bestämd plats
+De 4 andra objekten kan ordnas på \(4!\) sätt. I blocket kan Abdi och Karl byta plats.
+$ 2\cdot4!=48
+= 48 sätt.
+## 1.668
+? Hur många löpare kan springa den första sträckan? Hur många finns kvar till nästa?
+a)
+# Permutationer: ordningen spelar roll
+Sträckorna är olika. Välj 4 av de 7 damerna.
+$ P(7,4)=7\cdot6\cdot5\cdot4=840
+= 840 lag.
+b)
+# Permutationer: ordningen spelar roll
+Välj 4 av de \(5+7=12\) löparna.
+$ P(12,4)=12\cdot11\cdot10\cdot9=11 880
+= 11 880 lag.
+c)
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Den första sträckan har 7 damer att välja på. De tre sista sträckorna har 5, 4 och 3 herrar att välja på.
+$ 7\cdot5\cdot4\cdot3=420
+= 420 lag.
+d)
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+De två första sträckorna har 7 och 6 damer att välja på. De två sista har 5 och 4 herrar.
+$ 7\cdot6\cdot5\cdot4=840
+= 840 lag.
+## 1.669
+? Vilka ska stå tillsammans? Vad är lättast att räkna: de tillåtna uppställningarna eller de otillåtna?
+a)
+# Behandla dem som hör ihop som ett block
+Mia och Per är ett block. Blocket och de 8 andra är 9 objekt, och blocket har 2 ordningar.
+$ 2\cdot9!=725 760
+= 725 760 sätt.
+b)
+# Räkna alla ordningar
+$ 10!=3 628 800
+# Räkna ordningarna där Mia och Per står bredvid varandra
+Behandla dem som ett block med 2 ordningar.
+$ 2\cdot9!=725 760
+# Dra bort dem som inte är tillåtna
+$ 3 628 800-725 760=2 903 040
+= 2 903 040 sätt.
+c)
+# Räkna ordningarna där Mia och Per står bredvid varandra
+Behandla dem som ett block med 2 ordningar.
+$ 2\cdot9!=725 760
+# Räkna de av dem där också Stina och Pelle står bredvid varandra
+Nu finns två block och 6 andra, alltså 8 objekt. Varje block har 2 ordningar.
+$ 2\cdot2\cdot8!=161 280
+# Dra bort dem som inte är tillåtna
+$ 725 760-161 280=564 480
+= 564 480 sätt.
+## 1.670
+? På hur många sätt kan numren ordnas inom varje tidning? I vilken ordning kan de tre grupperna stå?
+# Behandla dem som hör ihop som ett block
+Varje tidning är ett block. De tre blocken kan ordnas på \(3!\) sätt.
+# Ordna numren inom varje block
+$ 5!\cdot4!\cdot3!=120\cdot24\cdot6=17 280
+# Multiplikationsprincipen: varje val kan kombineras med de andra
+$ 3!\cdot17 280=6\cdot17 280=103 680
+= 103 680 sätt.
+## 1.671
+? Hur många ordningar har 14 olika glassar? Hur många av dem blir likadana när glassar av samma sort byter plats?
+# Räkna alla ordningar
+Om alla 14 glassar vore olika skulle det finnas \(14!\) ordningar.
+# Dividera med antalet byten av likadana glassar
+$ \frac{14!}{3!\cdot2!\cdot4!\cdot5!}=2 522 520
+= 2 522 520 ordningar.
+## 1.672
+? Skriv \(P(n,k)\) som en produkt av \(k\) faktorer. Vilka faktorer är gemensamma?
+a)
+# Skriv \(P(n,2)\) som en produkt
+$ n(n-1)=72
+$ n^2-n-72=0
+# Lös andragradsekvationen
+$ n=9\quad\text{eller}\quad n=-8
+Antalet \(n\) kan inte vara negativt.
+= \(n=9\).
+b)
+# Jämför faktorerna
+\(P(n,5)\) har en faktor mer än \(P(n,4)\), nämligen \(n-4\).
+$ (n-4)\cdot P(n,4)=7\cdot P(n,4)
+# Dividera båda leden med \(P(n,4)\)
+$ n-4=7
+$ n=11
+= \(n=11\).
+c)
+# Jämför faktorerna
+\(P(n,4)\) har två faktorer mer än \(P(n,2)\), nämligen \(n-2\) och \(n-3\).
+# Dividera båda leden med \(P(n,2)\)
+$ (n-2)(n-3)=42
+$ n^2-5n-36=0
+# Lös andragradsekvationen
+$ n=9\quad\text{eller}\quad n=-4
+Antalet \(n\) kan inte vara negativt.
+= \(n=9\).
+d)
+# Skriv båda leden som produkter
+$ 2n(n-1)+50=2n(2n-1)
+# Förenkla och lös ekvationen
+$ 2n^2-2n+50=4n^2-2n
+$ 50=2n^2
+$ n^2=25
+$ n=5\quad\text{eller}\quad n=-5
+Antalet \(n\) kan inte vara negativt.
+= \(n=5\).
+## 1.739
+? Vilka platser har ett villkor? Börja med dem.
+a)
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Bokstäverna får upprepas, så det finns 7 val på varje plats.
+$ 7^5=16 807
+= 16 807 koder.
+b)
+# Permutationer: ordningen spelar roll
+Varje bokstav används högst en gång, så antalet val minskar med 1 för varje plats.
+$ P(7,5)=7\cdot6\cdot5\cdot4\cdot3=2 520
+= 2 520 koder.
+c)
+# Börja med platsen som har ett villkor
+C står i mitten. Välj och ordna sedan 4 av de 6 andra bokstäverna.
+$ P(6,4)=6\cdot5\cdot4\cdot3=360
+= 360 koder.
+d)
+# Börja med platsen som har ett villkor
+Vokalen i mitten är A eller E. Välj och ordna sedan 4 av de 6 bokstäver som är kvar.
+$ 2\cdot P(6,4)=2\cdot6\cdot5\cdot4\cdot3=720
+= 720 koder.
+## 1.740
+? Vilka bokstäver förekommer mer än en gång? Vad händer när två likadana bokstäver byter plats?
+?b Hur många gånger förekommer varje bokstav?
+a)
+# Räkna bokstäverna
+Ordet har 4 bokstäver, och G förekommer två gånger.
+# Dividera med antalet byten av likadana bokstäver
+$ \frac{4!}{2!}=12
+= 12 koder.
+b)
+# Räkna bokstäverna
+Ordet har 8 bokstäver. K och O förekommer två gånger var.
+# Dividera med antalet byten av likadana bokstäver
+$ \frac{8!}{2!\cdot2!}=10 080
+= 10 080 koder.
+c)
+# Räkna bokstäverna
+Ordet har 9 bokstäver. A förekommer två gånger och L fyra gånger.
+# Dividera med antalet byten av likadana bokstäver
+$ \frac{9!}{2!\cdot4!}=7 560
+= 7 560 koder.
+## 1.742
+? Tänk på produkten som ett ord. Hur många bokstäver har det, och vilka är likadana?
+# Räkna faktorerna
+Produkten har \(2+3+4=9\) faktorer: \(a\) två gånger, \(b\) tre gånger och \(c\) fyra gånger.
+# Dividera med antalet byten av likadana faktorer
+$ \frac{9!}{2!\cdot3!\cdot4!}=1 260
+= 1 260 sätt.
+## 1.749
+? Vilka mönster är möjliga? På hur många sätt kan personerna sedan ordnas?
+a)
+# Behandla dem som hör ihop som ett block
+Kvinnorna är ett block och männen ett annat. De två blocken har 2 ordningar.
+# Ordna personerna inom varje block
+$ 4!\cdot4!=24\cdot24=576
+# Multiplikationsprincipen: varje val kan kombineras med de andra
+$ 2\cdot576=1 152
+= 1 152 sätt.
+b)
+# Välj vem som sitter först
+Raden börjar med en kvinna eller en man. Sedan är det bestämt vilka stolar som är kvinnornas och vilka som är männens.
+# Ordna kvinnorna och männen på sina stolar
+$ 4!\cdot4!=24\cdot24=576
+# Multiplikationsprincipen: varje val kan kombineras med de andra
+$ 2\cdot576=1 152
+= 1 152 sätt.
+## 1.750
+? Vilket ämne står först? På hur många sätt kan böckerna ordnas inom varje ämne?
+# Behandla dem som hör ihop som ett block
+Varje ämne är ett block. De två blocken har 2 ordningar.
+# Ordna böckerna inom varje block
+Kemiböckerna kan ordnas på \(8!\) sätt och matematikböckerna på \(5!\) sätt.
+# Multiplikationsprincipen: varje val kan kombineras med de andra
+$ 2\cdot8!\cdot5!=9 676 800
+= 9 676 800 sätt.
+## 1.793
+? Blir det samma resultat om ordföranden och kassören byter roller?
+# Permutationer: ordningen spelar roll
+Rollerna är olika. Den första rollen har 6 val, nästa 5 och den sista 4.
+$ 6\cdot5\cdot4=120
+= Uttrycket \(6\cdot5\cdot4\).

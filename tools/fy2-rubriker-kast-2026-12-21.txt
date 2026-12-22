@@ -1,0 +1,1173 @@
+## 1.16
+? Dela upp rörelsen i en lodrät och en vågrät del. I vilken riktning accelererar kulan?
+?a Vilken lodrät fart har kulan när den lämnar bordet? Hur beror fallhöjden på tiden?
+?b Hur länge är kulan i luften? Vilken fart har den vågrätt under tiden?
+a)
+# Lodrätt är rörelsen fritt fall: \(h=\dfrac{gt^2}{2}\)
+Den vågräta farten påverkar inte falltiden.
+$ t=\sqrt{\frac{2h}{g}}
+$ t=\sqrt{\frac{2\cdot1,6}{9,82}}\approx0,571~s
+= Fallet tar cirka 0,57 s.
+b)
+# Falltiden: \(h=\dfrac{gt^2}{2}\)
+$ t=\sqrt{\frac{2h}{g}}=\sqrt{\frac{2\cdot1,6}{9,82}}\approx0,571~s
+# Vågrätt är farten konstant: \(x=v_xt\)
+$ x=4,2\cdot0,571\approx2,4~m
+= Kulan träffar golvet cirka 2,4 m från bordskanten.
+## 1.17
+? Rita starthastigheten som hypotenusa i en rätvinklig triangel. Vilken katet ligger intill vinkeln?
+?a Rita starthastigheten som hypotenusa. Ligger den vågräta kateten intill vinkeln eller mitt emot?
+?b Rita starthastigheten som hypotenusa. Ligger den lodräta kateten intill vinkeln eller mitt emot?
+a)
+# Vågrät komposant: \(v_{0x}=v_0\cos\theta\)
+$ v_{0x}=21\cdot\cos37^\circ\approx16,8~m/s
+= Den vågräta komposanten är cirka 17 m/s.
+b)
+# Lodrät komposant: \(v_{0y}=v_0\sin\theta\)
+$ v_{0y}=21\cdot\sin37^\circ\approx12,6~m/s
+= Den lodräta komposanten är cirka 13 m/s.
+## 1.18
+? Vilken lodrät hastighet har bollen precis när den är som högst?
+# Lodrät hastighet: \(v_y=v_{0y}-gt\)
+I den högsta punkten är den lodräta hastigheten noll.
+$ 0=13-9,82t
+$ t=\frac{13}{9,82}\approx1,3~s
+= Bollen är som högst efter cirka 1,3 s.
+## 1.19
+? Vilken del av starthastigheten bestämmer hur högt bollen når? Vilken lodrät hastighet har den högst upp?
+?a Rita starthastigheten som hypotenusa. Vilken katet är lodrät?
+?b Hur stor är den lodräta starthastigheten? Vilken lodrät hastighet har bollen högst upp?
+a)
+# Lodrät komposant: \(v_{0y}=v_0\sin\theta\)
+$ v_{0y}=17\cdot\sin54^\circ\approx13,8~m/s
+= Den lodräta komposanten är cirka 14 m/s.
+b)
+# Lodrät komposant: \(v_{0y}=v_0\sin\theta\)
+$ v_{0y}=17\cdot\sin54^\circ\approx13,75~m/s
+# Högst upp är \(v_y=0\): \(v_y^2=v_{0y}^2-2gh\)
+$ h=\frac{v_{0y}^2}{2g}
+$ h=\frac{13,75^2}{2\cdot9,82}\approx9,6~m
+= Bollen når cirka 9,6 m över kastpunkten.
+## 1.20
+? Vilken lodrät hastighet har bollen från början och högst upp? Hur förhåller sig tiden upp till tiden ned?
+?a Vilken lodrät hastighet har bollen från början, och vilken har den högst upp?
+?b Hur lång tid tar det för bollen att nå högsta punkten? Hur lång tid tar vägen ned?
+# Lodrät komposant: \(v_{0y}=v_0\sin\theta\)
+$ v_{0y}=15\cdot\sin28^\circ\approx7,04~m/s
+# Högst upp är \(v_y=0\): \(v_y=v_{0y}-gt\)
+$ t=\frac{v_{0y}}{g}=\frac{7,04}{9,82}\approx0,717~s
+a)
+= Bollen är som högst efter cirka 0,72 s.
+b)
+# Vägen upp och vägen ned tar lika lång tid
+Bollen landar på samma höjd som den kastades från.
+$ 2\cdot0,717\approx1,43~s
+= Hela flygtiden är cirka 1,4 s.
+## 1.21
+? Hur länge är bollen i luften? Vilken fart har den vågrätt under den tiden?
+# Dela upp starthastigheten i komposanter
+$ v_{0x}=19\cdot\cos41^\circ\approx14,34~m/s
+$ v_{0y}=19\cdot\sin41^\circ\approx12,47~m/s
+# Flygtiden är dubbla stigtiden: \(t=\dfrac{2v_{0y}}{g}\)
+Bollen landar på samma höjd som den kastades från.
+$ t=\frac{2\cdot12,47}{9,82}\approx2,54~s
+# Vågrätt är farten konstant: \(x=v_{0x}t\)
+$ x=14,34\cdot2,54\approx36~m
+= Bollen når cirka 36 m.
+## 1.22
+? Dela upp starthastigheten. Vilken komposant är konstant, och vilken påverkas av tyngdaccelerationen?
+?a Hur stor är hastigheten vågrätt? Ändras den under kastet?
+?b Hur stor är den lodräta starthastigheten? Hur påverkar tyngdaccelerationen höjden?
+a)
+# Vågrätt är hastigheten konstant: \(x=v_0\cos\theta\cdot t\)
+$ x=22\cdot\cos36^\circ\cdot1,4\approx24,9~m
+= Bollen har kommit cirka 25 m.
+b)
+# Lodrätt läge: \(y=v_0\sin\theta\cdot t-\dfrac{gt^2}{2}\)
+$ y=22\cdot\sin36^\circ\cdot1,4-\frac{9,82\cdot1,4^2}{2}\approx8,5~m
+= Bollen är cirka 8,5 m över kastpunkten.
+## 1.23
+? Vilken komposant ändras under kastet? Hur sätter du ihop komposanterna till en fart och en riktning?
+?a Vilken komposant är konstant? Hur mycket ändras den andra varje sekund?
+?b Vilka komposanter har hastigheten efter 2,1 s? Vilken sats ger hypotenusan?
+?c Vad betyder det att den lodräta komposanten är negativ? Vilken vinkel bildar hastigheten med vågrätt?
+# Vågrät hastighet är konstant: \(v_x=v_0\cos\theta\)
+$ v_x=20\cdot\cos50^\circ\approx12,86~m/s
+# Lodrät hastighet: \(v_y=v_0\sin\theta-gt\)
+$ v_y=20\cdot\sin50^\circ-9,82\cdot2,1\approx-5,30~m/s
+a)
+# Tolka tecknet
+Uppåt är positiv riktning. Den lodräta komposanten är negativ, så bollen är på väg nedåt.
+= Den vågräta komposanten är 13 m/s och den lodräta är −5,3 m/s.
+b)
+# Pythagoras sats: \(v=\sqrt{v_x^2+v_y^2}\)
+$ v=\sqrt{12,86^2+5,30^2}\approx13,9~m/s
+= Farten är cirka 14 m/s.
+c)
+# Vinkeln mot vågrätt: \(\tan\alpha=\dfrac{|v_y|}{v_x}\)
+$ \tan\alpha=\frac{5,30}{12,86}\approx0,412
+$ \alpha\approx22^\circ
+Den lodräta komposanten är negativ, så hastigheten är riktad nedåt.
+= Bollen rör sig snett nedåt, 22° under vågrätt.
+## 1.24
+? Skriv vågrätt och lodrätt läge med utgångsfarten och tiden. Hur kan du få bort tiden?
+# Skriv läget i två riktningar
+$ \begin{aligned}&x=v_0\cos\theta\cdot t\\&y=2,0+v_0\sin\theta\cdot t-\frac{gt^2}{2}\end{aligned}
+# Få bort tiden: \(t=\dfrac{x}{v_0\cos\theta}\)
+$ y=2,0+x\tan\theta-\frac{gx^2}{2v_0^2\cos^2\theta}
+# Sätt in ringens läge
+$ \begin{aligned}&3,05=2,0+6,8\cdot\tan47^\circ-\frac{9,82\cdot6,8^2}{2v_0^2\cdot\cos^247^\circ}\\&3,05=9,292-\frac{488,1}{v_0^2}\\&v_0^2=\frac{488,1}{6,242}\approx78,2\\&v_0\approx8,84\end{aligned}
+# Kontrollera att bollen är på väg nedåt
+$ t=\frac{6,8}{8,84\cdot\cos47^\circ}\approx1,13~s
+$ v_y=8,84\cdot\sin47^\circ-9,82\cdot1,13\approx-4,6~m/s
+Den lodräta hastigheten är negativ, så bollen är på väg nedåt.
+= Utgångsfarten ska vara cirka 8,8 m/s.
+## 1.25
+? Vilken höjd har linan när den landar? Vad får du veta när du löser ekvationen för höjden?
+?a Vilken höjd har linan när den landar? Hur länge är den i luften?
+?b Hur länge är linan i luften? Vilka komposanter har hastigheten vid nedslaget?
+# Dela upp starthastigheten i komposanter
+$ v_{0x}=23\cdot\cos30^\circ\approx19,92~m/s
+$ v_{0y}=23\cdot\sin30^\circ=11,5~m/s
+# Vid nedslaget är höjden noll: \(0=28+v_{0y}t-\dfrac{gt^2}{2}\)
+$ \begin{aligned}&4,91t^2-11,5t-28=0\\&t^2-2,342t-5,703=0\\&t=1,171\pm\sqrt{1,171^2+5,703}\end{aligned}
+Tiden är positiv, så \(t\approx3,83\) s.
+a)
+# Vågrätt är farten konstant: \(x=v_{0x}t\)
+$ x=19,92\cdot3,83\approx76~m
+= Linan landar cirka 76 m från klippans fot.
+b)
+# Lodrät hastighet vid nedslaget: \(v_y=v_{0y}-gt\)
+$ v_y=11,5-9,82\cdot3,83\approx-26,1~m/s
+# Pythagoras sats: \(v=\sqrt{v_x^2+v_y^2}\)
+$ v=\sqrt{19,92^2+26,1^2}\approx33~m/s
+= Farten är cirka 33 m/s.
+## 1.26
+? Hur lång tid tar det för bollen att nå väggen? Vilken höjd och vilken lodrät hastighet har den då?
+# Tiden till väggen: \(x=v_0\cos\theta\cdot t\)
+$ t=\frac{26}{24\cdot\cos40^\circ}\approx1,414~s
+# Höjden vid väggen: \(y=v_0\sin\theta\cdot t-\dfrac{gt^2}{2}\)
+$ y=24\cdot\sin40^\circ\cdot1,414-\frac{9,82\cdot1,414^2}{2}\approx12,0~m
+# Lodrät hastighet vid väggen: \(v_y=v_0\sin\theta-gt\)
+$ v_y=24\cdot\sin40^\circ-9,82\cdot1,414\approx1,54~m/s
+Den lodräta hastigheten är positiv, så bollen är på väg uppåt.
+= Bollen träffar väggen på höjden 12 m och är på väg uppåt.
+## 1.27
+? Hur får du den vågräta hastigheten ur en mätpunkt? Vad behövs dessutom i lodrät riktning?
+# Vågrät hastighet: \(v_{0x}=\dfrac{x}{t}\)
+$ v_{0x}=\frac{8,0}{1,00}=8,0~m/s
+# Lodrät starthastighet: \(y=v_{0y}t-\dfrac{gt^2}{2}\)
+Använd punkten vid \(t=1,00\) s.
+$ \begin{aligned}&6,09=v_{0y}\cdot1,00-\frac{9,82\cdot1,00^2}{2}\\&v_{0y}=6,09+4,91=11,0\end{aligned}
+# Pythagoras sats: \(v_0=\sqrt{v_{0x}^2+v_{0y}^2}\)
+$ v_0=\sqrt{8,0^2+11,0^2}\approx13,6~m/s
+# Kastvinkeln: \(\tan\theta=\dfrac{v_{0y}}{v_{0x}}\)
+$ \tan\theta=\frac{11,0}{8,0}=1,375
+$ \theta\approx54^\circ
+# Kontrollera med den andra mätpunkten
+$ 11,0\cdot0,50-\frac{9,82\cdot0,50^2}{2}\approx4,27~m
+= Starthastigheten är cirka 14 m/s i vinkeln 54° över vågrätt.
+## 1.28
+? Skriv flygtiden och kastlängden med kastvinkeln. Hur kan två olika vinklar ge samma sinusvärde?
+# Flygtiden är dubbla stigtiden
+$ t=\frac{2v_0\sin\theta}{g}
+# Kastlängden: \(x=v_0\cos\theta\cdot t\)
+$ x=\frac{2v_0^2\sin\theta\cos\theta}{g}=\frac{v_0^2\sin2\theta}{g}
+# Lös ut \(\sin2\theta\)
+$ \sin2\theta=\frac{gx}{v_0^2}
+$ \sin2\theta=\frac{9,82\cdot30}{20^2}\approx0,7365
+# Sinus ger två vinklar
+$ \begin{aligned}&2\theta\approx47,4^\circ\\&2\theta\approx180^\circ-47,4^\circ=132,6^\circ\end{aligned}
+Dela med 2.
+= Vinklarna är cirka 24° och 66°.
+## 1.29
+? Hur långt hinner flaket köra medan bollen är i luften? Var måste bollen landa då?
+?a Var är kanterna när bollen kastas? Hur långt kör lastbilen på tiden \(T\)?
+?b Uttryck flygtiden och kastlängden med utgångsfarten. Var är flakets kanter när bollen landar?
+a)
+# Läget vid konstant fart: \(x=x_0+vT\)
+Den bakre kanten är 7,0 m bort från början och den främre \(7,0+2,8=9,8\) m bort.
+$ \begin{aligned}&x_\text{bak}=7,0+5,0T\\&x_\text{fram}=9,8+5,0T\end{aligned}
+= Den bakre kanten är \(7,0+5,0T\) meter bort och den främre \(9,8+5,0T\) meter bort.
+b)
+# Flygtid och kastlängd vid 45°
+Bollen landar på samma höjd. För 45° är \(\sin\theta=\cos\theta=\dfrac{1}{\sqrt2}\).
+$ T=\frac{2v_0\sin45^\circ}{g}=\frac{\sqrt2\,v_0}{g}
+$ x=v_0\cos45^\circ\cdot T=\frac{v_0^2}{g}
+# Bollen träffar den bakre kanten
+Vid landningen är den bakre kanten \(7,0+5,0T\) meter bort.
+$ \begin{aligned}&\frac{v_0^2}{g}=7,0+\frac{5,0\sqrt2\,v_0}{g}\\&v_0^2-7,07v_0-68,7=0\\&v_0=3,54+\sqrt{3,54^2+68,7}\approx12,5\end{aligned}
+# Bollen träffar den främre kanten
+Vid landningen är den främre kanten \(9,8+5,0T\) meter bort.
+$ \begin{aligned}&\frac{v_0^2}{g}=9,8+\frac{5,0\sqrt2\,v_0}{g}\\&v_0^2-7,07v_0-96,2=0\\&v_0=3,54+\sqrt{3,54^2+96,2}\approx14,0\end{aligned}
+= Utgångsfarten måste vara mellan 12,5 m/s och 14,0 m/s.
+## 1.30
+? Vilken höjd måste motorcykeln ha vid hindret? Vilken höjd har den där den landar?
+?a Hur högt måste motorcykeln vara när den är 10 m från rampen? Hur får du bort tiden?
+?b Vilken höjd har motorcykeln när den precis når landningszonen?
+?c Vilka farter krävs för hindret och för landningszonen? Räcker det att uppfylla ett av kraven?
+# Skriv höjden utan tiden: \(t=\dfrac{x}{v_0\cos\theta}\)
+$ y=0,90+x\tan27^\circ-\frac{gx^2}{2v_0^2\cos^227^\circ}
+a)
+# Vid hindret måste höjden vara minst 2,4 m
+$ \begin{aligned}&2,4=0,90+10\cdot\tan27^\circ-\frac{9,82\cdot10^2}{2v_0^2\cdot\cos^227^\circ}\\&2,4=5,995-\frac{618,5}{v_0^2}\\&v_0=\sqrt{\frac{618,5}{3,595}}\approx13,1\end{aligned}
+= Hindret kräver minst 13,1 m/s.
+b)
+# Vid landningszonens början är höjden noll
+$ \begin{aligned}&0=0,90+18\cdot\tan27^\circ-\frac{9,82\cdot18^2}{2v_0^2\cdot\cos^227^\circ}\\&0=10,07-\frac{2004}{v_0^2}\\&v_0=\sqrt{\frac{2004}{10,07}}\approx14,1\end{aligned}
+= Landningszonen kräver minst 14,1 m/s.
+c)
+# Fart för hindret: höjden är 2,4 m när \(x=10\) m
+$ v_0=\sqrt{\frac{618,5}{3,595}}\approx13,1~m/s
+# Fart för landningszonen: höjden är noll när \(x=18\) m
+$ v_0=\sqrt{\frac{2004}{10,07}}\approx14,1~m/s
+# Båda kraven ska vara uppfyllda
+Den högre farten klarar även hindret.
+$ 14,1\cdot3,6\approx51~km/h
+= Kravet på landningen avgör. Farten måste vara minst 14,1 m/s, alltså 51 km/h.
+## 1.37
+? Vilken lodrät fart har paketet när det släpps? Vilken vågrät fart har det hela vägen ned?
+?a Vilken lodrät fart har paketet när det släpps? Hur beror fallhöjden på tiden?
+?b Hur länge faller paketet? Hur långt rör det sig vågrätt under tiden?
+?c Vilken vågrät och vilken lodrät fart har paketet vid nedslaget?
+# Lodrätt är rörelsen fritt fall: \(h=\dfrac{gt^2}{2}\)
+$ t=\sqrt{\frac{2h}{g}}=\sqrt{\frac{2\cdot45}{9,82}}\approx3,03~s
+a)
+= Falltiden är cirka 3,0 s.
+b)
+# Vågrätt är farten konstant: \(v_x=\dfrac{x}{t}\)
+$ v_x=\frac{60}{3,03}\approx19,8~m/s
+= Drönarens fart är cirka 20 m/s.
+c)
+# Vågrät fart är drönarens fart: \(v_x=\dfrac{x}{t}\)
+$ v_x=\frac{60}{3,03}\approx19,8~m/s
+# Lodrät fart vid nedslaget: \(v_y=gt\)
+$ v_y=9,82\cdot3,03\approx29,7~m/s
+# Pythagoras sats: \(v=\sqrt{v_x^2+v_y^2}\)
+$ v=\sqrt{19,8^2+29,7^2}\approx35,7~m/s
+# Vinkeln mot vågrätt: \(\tan\alpha=\dfrac{v_y}{v_x}\)
+$ \tan\alpha=\frac{29,7}{19,8}=1,50
+$ \alpha\approx56^\circ
+= Farten är cirka 36 m/s, riktad 56° under vågrätt.
+## 1.38
+? Vilken komposant hör ihop med avståndet, och vilken hör ihop med tiden till högsta punkten?
+?a Hur långt rör sig bollen vågrätt på 2,40 s? När är den som högst?
+?b Bestäm först de två komposanterna. Hur får du storlek och vinkel ur dem?
+?c Hur stor är den lodräta starthastigheten? Vilken lodrät hastighet har bollen högst upp?
+# Vågrät komposant: \(v_{0x}=\dfrac{x}{t}\)
+$ v_{0x}=\frac{32,0}{2,40}\approx13,3~m/s
+# Lodrät komposant: \(v_{0y}=gt_\text{upp}\)
+Start och landning är på samma höjd, så tiden upp är halva flygtiden, 1,20 s.
+$ v_{0y}=9,82\cdot1,20\approx11,8~m/s
+a)
+= Den vågräta komposanten är 13,3 m/s och den lodräta 11,8 m/s.
+b)
+# Pythagoras sats: \(v_0=\sqrt{v_{0x}^2+v_{0y}^2}\)
+$ v_0=\sqrt{13,3^2+11,8^2}\approx17,8~m/s
+# Kastvinkeln: \(\tan\theta=\dfrac{v_{0y}}{v_{0x}}\)
+$ \tan\theta=\frac{11,784}{13,333}\approx0,8838
+$ \theta\approx41,5^\circ
+= Starthastigheten är 17,8 m/s i vinkeln 41,5° över vågrätt.
+c)
+# Högst upp är \(v_y=0\): \(h=\dfrac{v_{0y}^2}{2g}\)
+$ h=\frac{11,784^2}{2\cdot9,82}\approx7,07~m
+= Bollens största höjd är 7,07 m över kastpunkten.
+## 1.39
+? Skriv vågrätt och lodrätt läge med tiden. Hur kan du få bort tiden?
+?a Skriv vågrätt och lodrätt läge med tiden. Hur kan du få bort tiden?
+?b Vilken höjd har strålen när \(x=18,0\) m?
+?c Hur lång tid tar det för vattnet att nå väggen? Hur mycket ändras den lodräta hastigheten under tiden?
+a)
+# Skriv läget i två riktningar
+$ \begin{aligned}&x=16,0\cdot\cos32,0^\circ\cdot t\\&y=1,10+16,0\cdot\sin32,0^\circ\cdot t-4,91t^2\end{aligned}
+# Få bort tiden: \(t=\dfrac{x}{16,0\cdot\cos32,0^\circ}\)
+$ y=1,10+x\tan32,0^\circ-\frac{4,91x^2}{16,0^2\cdot\cos^232,0^\circ}
+Beräkna koefficienterna.
+$ y=1,10+0,6249x-0,02667x^2
+= Höjden är \(y=1,10+0,6249x-0,02667x^2\).
+b)
+# Tiden till väggen: \(x=v_0\cos\theta\cdot t\)
+$ t=\frac{18,0}{16,0\cdot\cos32,0^\circ}\approx1,327~s
+# Höjden vid väggen: \(y=y_0+v_0\sin\theta\cdot t-\dfrac{gt^2}{2}\)
+$ y=1,10+16,0\cdot\sin32,0^\circ\cdot1,327-4,91\cdot1,327^2\approx3,71~m
+Höjden är mellan 3,40 m och 4,00 m.
+= Ja, strålen går genom öppningen på höjden 3,71 m.
+c)
+# Tiden till väggen: \(x=v_0\cos\theta\cdot t\)
+$ t=\frac{18,0}{16,0\cdot\cos32,0^\circ}\approx1,327~s
+# Lodrät hastighet vid väggen: \(v_y=v_0\sin\theta-gt\)
+$ v_y=16,0\cdot\sin32,0^\circ-9,82\cdot1,327\approx-4,55~m/s
+= Vattnet är på väg nedåt. Den lodräta hastigheten är −4,55 m/s.
+## 1.40
+? Hur kan \(\dfrac{1}{\cos^2\theta}\) skrivas med \(\tan\theta\)? Vilket läge ska bollen passera?
+?a Hur kan \(\dfrac{1}{\cos^2\theta}\) skrivas med \(\tan\theta\)?
+?b Vilken andragradsekvation får du för \(u\)? Hur får du vinkeln ur \(u\)?
+?c Vilken vågrät fart har bollen vid varje kastvinkel? Vilket tecken har den lodräta hastigheten vid träffen?
+# Skriv höjden utan tiden: \(t=\dfrac{x}{v_0\cos\theta}\)
+$ y=x\tan\theta-\frac{gx^2}{2v_0^2\cos^2\theta}
+# Trigonometriska ettan: \(\dfrac{1}{\cos^2\theta}=1+\tan^2\theta\)
+Sätt \(u=\tan\theta\), \(x=24,0\) och \(y=8,0\).
+$ \begin{aligned}&8,0=24,0u-\frac{9,82\cdot24,0^2}{2\cdot20,0^2}(1+u^2)\\&8,0=24,0u-7,07(1+u^2)\\&7,07u^2-24,0u+15,07=0\end{aligned}
+a)
+= Ekvationen är \(7,07u^2-24,0u+15,07=0\).
+b)
+# pq-formeln
+$ \begin{aligned}&u^2-3,394u+2,131=0\\&u=1,697\pm\sqrt{1,697^2-2,131}\end{aligned}
+$ \begin{aligned}&u_1\approx0,832\\&u_2\approx2,563\end{aligned}
+# Vinklarna: \(\tan\theta=u\)
+= Kastvinklarna är 39,8° och 68,7°.
+c)
+# Lös ekvationen: \(u_1\approx0,832\) och \(u_2\approx2,563\)
+Eftersom \(\tan\theta=u\) är kastvinklarna 39,8° och 68,7°.
+# Flygtiden: \(t=\dfrac{x}{v_0\cos\theta}\)
+$ t_1=\frac{24,0}{20,0\cdot\cos39,8^\circ}\approx1,56~s
+$ t_2=\frac{24,0}{20,0\cdot\cos68,7^\circ}\approx3,30~s
+# Lodrät hastighet vid träffen: \(v_y=v_0\sin\theta-gt\)
+$ 20,0\cdot\sin39,8^\circ-9,82\cdot1,56\approx-2,5~m/s
+$ 20,0\cdot\sin68,7^\circ-9,82\cdot3,30\approx-13,8~m/s
+= Flygtiderna är 1,56 s och 3,30 s. Bollen är på väg nedåt i båda fallen.
+## 1.41
+? Vilken vågrät fart har paketet när det släpps? Hur långt hinner båten under fallet?
+?a Vilken lodrät fart har paketet när det släpps?
+?b Hur länge faller paketet? Hur mycket fortare än båten rör det sig vågrätt?
+?c Vilken vågrät och vilken lodrät fart har paketet precis före träffen?
+# Lodrätt är rörelsen fritt fall: \(h=\dfrac{gt^2}{2}\)
+$ t=\sqrt{\frac{2h}{g}}=\sqrt{\frac{2\cdot80,0}{9,82}}\approx4,04~s
+a)
+= Paketet faller i 4,04 s.
+b)
+# Paketets fart i förhållande till båten
+Paketet behåller helikopterns vågräta fart.
+$ 22,0-6,0=16,0~m/s
+# Sträckan som paketet tar in på båten
+$ 16,0\cdot4,04\approx64,6~m
+= Helikoptern ska vara 64,6 m bakom båten.
+c)
+# Lodrät fart: \(v_y=gt\)
+$ v_y=9,82\cdot4,04\approx39,7~m/s
+# Pythagoras sats: \(v=\sqrt{v_x^2+v_y^2}\)
+$ v=\sqrt{22,0^2+39,7^2}\approx45,3~m/s
+= Paketets fart är cirka 45,3 m/s.
+## 1.42
+? Vilka kastvinklar ger rätt kastlängd? Vilken höjd har bollen vid hindret för olika vinklar?
+?a Skriv kastlängden med kastvinkeln. Vilka vinklar ger 24,0 m och vilka ger 28,0 m?
+?b Vilken höjd har bollen när den är 12,0 m bort? Vilken ekvation får du för \(u=\tan\theta\)?
+?c Vilka vinklar klarar landningszonen? Vilka av dem klarar även hindret?
+a)
+# Kastlängden: \(x=\dfrac{v_0^2\sin2\theta}{g}\)
+Flygtiden är \(t=\dfrac{2v_0\sin\theta}{g}\), och \(x=v_0\cos\theta\cdot t\).
+# Vinklar för 24,0 m
+$ \sin2\theta=\frac{9,82\cdot24,0}{18,0^2}\approx0,7274
+Vinkeln är 23,3° eller 66,7°.
+# Vinklar för 28,0 m
+$ \sin2\theta=\frac{9,82\cdot28,0}{18,0^2}\approx0,8486
+Vinkeln är 29,0° eller 61,0°.
+= Vinkeln ska vara mellan 23,3° och 29,0° eller mellan 61,0° och 66,7°.
+b)
+# Skriv höjden utan tiden och sätt \(u=\tan\theta\)
+Med \(t=\dfrac{x}{v_0\cos\theta}\) och \(\dfrac{1}{\cos^2\theta}=1+u^2\) blir höjden
+$ y=xu-\frac{gx^2}{2v_0^2}(1+u^2)
+# Bollen når precis hindrets höjd
+$ \begin{aligned}&4,0=12,0u-\frac{9,82\cdot12,0^2}{2\cdot18,0^2}(1+u^2)\\&2,182u^2-12,0u+6,182=0\end{aligned}
+Rötterna är \(u_1\approx0,575\) och \(u_2\approx4,92\). Vinklarna är 29,9° och 78,5°. Mellan dem är bollen högre än hindret.
+= Bollen passerar över hindret när vinkeln är mellan 29,9° och 78,5°.
+c)
+# Vinklar som klarar landningszonen
+Med kastlängden \(x=\dfrac{v_0^2\sin2\theta}{g}\) blir vinkeln 23,3°–29,0° eller 61,0°–66,7°.
+# Vinklar som klarar hindret
+Höjden är minst 4,0 m vid hindret när vinkeln är 29,9°–78,5°.
+# Båda villkoren ska vara uppfyllda
+Vinklarna 23,3°–29,0° är för små för att klara hindret. Hela intervallet 61,0°–66,7° klarar det.
+= Kastvinkeln ska vara mellan 61,0° och 66,7°.
+## 1.58
+? Dela upp starthastigheten. Vilken lodrät hastighet har bollen högst upp?
+?a Rita starthastigheten som hypotenusa. Vilken katet är vågrät och vilken är lodrät?
+?b Hur stor är den lodräta starthastigheten? Vilken lodrät hastighet har bollen högst upp?
+?c Hur mycket stiger bollen? Vilken höjd startar den från?
+a)
+# Dela upp starthastigheten i komposanter
+$ v_{0x}=22\cdot\cos32^\circ\approx18,7~m/s
+$ v_{0y}=22\cdot\sin32^\circ\approx11,7~m/s
+= Den vågräta komposanten är 19 m/s och den lodräta 12 m/s.
+b)
+# Lodrät komposant: \(v_{0y}=v_0\sin\theta\)
+$ v_{0y}=22\cdot\sin32^\circ\approx11,7~m/s
+# Högst upp är \(v_y=0\): \(t=\dfrac{v_{0y}}{g}\)
+$ t=\frac{11,7}{9,82}\approx1,19~s
+= Bollen är som högst efter cirka 1,2 s.
+c)
+# Lodrät komposant: \(v_{0y}=v_0\sin\theta\)
+$ v_{0y}=22\cdot\sin32^\circ\approx11,66~m/s
+# Högst upp är \(v_y=0\): \(h=\dfrac{v_{0y}^2}{2g}\)
+$ h=\frac{11,66^2}{2\cdot9,82}\approx6,92~m
+# Lägg till starthöjden
+$ 0,20+6,92=7,12~m
+= Bollen kommer cirka 7,1 m över marken.
+## 1.59
+? Vilken lodrät starthastighet har bollen? Hur förhåller sig tiden upp till tiden ned?
+?a Vilken lodrät starthastighet har bollen? Hur förhåller sig tiden upp till tiden ned?
+?b Hur länge är bollen i luften? Vilken fart har den vågrätt?
+# Lodrät komposant: \(v_{0y}=v_0\sin\theta\)
+$ v_{0y}=25\cdot\sin38^\circ\approx15,39~m/s
+# Flygtiden är dubbla stigtiden: \(t=\dfrac{2v_{0y}}{g}\)
+$ t=\frac{2\cdot15,39}{9,82}\approx3,13~s
+a)
+= Flygtiden är cirka 3,1 s.
+b)
+# Vågrätt är farten konstant: \(x=v_0\cos\theta\cdot t\)
+$ x=25\cdot\cos38^\circ\cdot3,13\approx62~m
+= Utsparken når cirka 62 m.
+## 1.60
+? Vilken riktning avgör när bollen är framme? Hur mycket hinner den falla under tiden?
+?a Vilken fart har bollen vågrätt? Ändras den?
+?b Hur länge är bollen i luften fram till mållinjen? Hur mycket faller den då?
+a)
+# Vågrätt är farten konstant: \(t=\dfrac{x}{v_x}\)
+$ t=\frac{8,0}{20}=0,40~s
+= Bollen når mållinjen efter 0,40 s.
+b)
+# Tiden till mållinjen: \(t=\dfrac{x}{v_x}\)
+$ t=\frac{8,0}{20}=0,40~s
+# Lodrätt är rörelsen fritt fall: \(h=\dfrac{gt^2}{2}\)
+$ h=\frac{9,82\cdot0,40^2}{2}\approx0,79~m
+# Dra fallhöjden från starthöjden
+$ 1,0-0,79=0,21~m
+= Bollen passerar mållinjen på höjden 0,21 m.
+## 1.61
+? Dela upp starthastigheten. Vilken lodrät hastighet har vattnet i den högsta punkten?
+?a Hur stor är den lodräta starthastigheten? Vad är den när vattnet är som högst?
+?b Hur mycket stiger vattnet? Vilken höjd startar det från?
+?c Hur lång tid tar det till högsta punkten? Vilken fart har vattnet vågrätt?
+# Lodrät komposant: \(v_{0y}=v_0\sin\theta\)
+$ v_{0y}=9,0\cdot\sin55^\circ\approx7,37~m/s
+a)
+# Högst upp är \(v_y=0\): \(t=\dfrac{v_{0y}}{g}\)
+$ t=\frac{7,37}{9,82}\approx0,75~s
+= Vattnet når den högsta punkten efter cirka 0,75 s.
+b)
+# Högst upp är \(v_y=0\): \(h=\dfrac{v_{0y}^2}{2g}\)
+$ h=\frac{7,37^2}{2\cdot9,82}\approx2,77~m
+# Lägg till munstyckets höjd
+$ 1,0+2,77=3,77~m
+= Den största höjden är cirka 3,8 m över marken.
+c)
+# Tiden till högsta punkten: \(t=\dfrac{v_{0y}}{g}\)
+$ t=\frac{7,37}{9,82}\approx0,751~s
+# Vågrätt är farten konstant: \(x=v_0\cos\theta\cdot t\)
+$ x=9,0\cdot\cos55^\circ\cdot0,751\approx3,9~m
+= Den högsta punkten är cirka 3,9 m från munstycket.
+## 1.62
+? Vilken lodrät fart har skidåkaren när hen lämnar kanten? Vad är konstant under hoppet?
+?a Vilken lodrät fart har skidåkaren när hen lämnar kanten?
+?b Hur länge är skidåkaren i luften? Vilken fart har hen vågrätt?
+?c Vilken vågrät och vilken lodrät fart har skidåkaren precis före landningen?
+# Lodrätt är rörelsen fritt fall: \(h=\dfrac{gt^2}{2}\)
+$ t=\sqrt{\frac{2h}{g}}=\sqrt{\frac{2\cdot4,5}{9,82}}\approx0,957~s
+a)
+= Skidåkaren är i luften i cirka 0,96 s.
+b)
+# Vågrätt är farten konstant: \(x=v_xt\)
+$ x=14\cdot0,957\approx13,4~m
+= Skidåkaren kommer cirka 13 m.
+c)
+# Lodrät fart: \(v_y=gt\)
+$ v_y=9,82\cdot0,957\approx9,40~m/s
+# Pythagoras sats: \(v=\sqrt{v_x^2+v_y^2}\)
+$ v=\sqrt{14^2+9,40^2}\approx17~m/s
+= Farten är cirka 17 m/s.
+## 1.63
+? Dela upp starthastigheten. Vilken komposant bestämmer tiden i luften, och vilken bestämmer hur långt raketen når?
+?a Hur stor är den lodräta starthastigheten? Vad är den när raketen är som högst?
+?b Hur lång tid tar det för raketen att nå högsta punkten? Hur lång tid tar vägen ned?
+?c Hur länge är raketen i luften? Vilken fart har den vågrätt?
+# Lodrät komposant: \(v_{0y}=v_0\sin\theta\)
+$ v_{0y}=28\cdot\sin65^\circ\approx25,4~m/s
+# Högst upp är \(v_y=0\): \(t=\dfrac{v_{0y}}{g}\)
+$ t=\frac{25,4}{9,82}\approx2,58~s
+a)
+# Största höjden: \(h=\dfrac{v_{0y}^2}{2g}\)
+$ h=\frac{25,4^2}{2\cdot9,82}\approx33~m
+= Raketen är som högst efter cirka 2,6 s, på höjden 33 m.
+b)
+# Vägen upp och vägen ned tar lika lång tid
+$ 2\cdot2,58\approx5,2~s
+= Hela flygtiden är cirka 5,2 s.
+c)
+# Hela flygtiden är dubbla stigtiden
+$ 2\cdot2,58\approx5,17~s
+# Vågrätt är farten konstant: \(x=v_0\cos\theta\cdot t\)
+$ x=28\cdot\cos65^\circ\cdot5,17\approx61~m
+= Raketen landar cirka 61 m från uppskjutningsplatsen.
+## 1.64
+? Hur lång tid tar det för bollen att nå nätet? Hur mycket hinner den falla?
+?a Hur lång tid tar det för bollen att nå nätet? Hur mycket faller den under tiden?
+?b Vilken höjd har bollen vid nätet? Hur högt är nätet?
+?c Hur lång tid tar det för bollen att falla 0,30 m? Hur långt rör den sig vågrätt under tiden?
+a)
+# Tiden till nätet: \(t=\dfrac{x}{v_x}\)
+$ t=\frac{1,37}{12}\approx0,114~s
+# Lodrätt är rörelsen fritt fall: \(h=\dfrac{gt^2}{2}\)
+$ h=\frac{9,82\cdot0,114^2}{2}\approx0,064~m
+# Dra fallhöjden från starthöjden
+$ 0,30-0,064=0,236~m
+= Bollen är cirka 0,24 m över bordet.
+b)
+# Höjden vid nätet: \(y=0,30-\dfrac{gt^2}{2}\)
+Tiden till nätet är \(\dfrac{1,37}{12}\approx0,1142\) s.
+$ y=0,30-\frac{9,82\cdot0,1142^2}{2}\approx0,236~m
+# Dra bort nätets höjd
+$ 0,236-0,1525\approx0,084~m
+= Marginalen är cirka 8,4 cm.
+c)
+# Lodrätt är rörelsen fritt fall: \(h=\dfrac{gt^2}{2}\)
+$ t=\sqrt{\frac{2h}{g}}=\sqrt{\frac{2\cdot0,30}{9,82}}\approx0,247~s
+# Vågrätt är farten konstant: \(x=v_xt\)
+$ x=12\cdot0,247\approx3,0~m
+= Bollen träffar bordet cirka 3,0 m från roboten.
+## 1.65
+? Skriv vågrätt och lodrätt läge med utgångsfarten och tiden. Hur kan du få bort tiden?
+?a Skriv vågrätt och lodrätt läge med tiden. Hur kan du få bort tiden?
+?b Vilken utgångsfart behövs? Vilken fart har bollen då vågrätt?
+?c Hur lång tid tar det för bollen att nå nickpunkten? Vilket tecken har den lodräta hastigheten då?
+# Skriv höjden utan tiden: \(t=\dfrac{x}{v_0\cos\theta}\)
+$ y=0,20+x\tan40^\circ-\frac{gx^2}{2v_0^2\cos^240^\circ}
+# Sätt in nickpunktens läge
+$ \begin{aligned}&2,30=0,20+18\cdot\tan40^\circ-\frac{9,82\cdot18^2}{2v_0^2\cdot\cos^240^\circ}\\&2,30=15,30-\frac{2711}{v_0^2}\\&v_0=\sqrt{\frac{2711}{13,00}}\approx14,4\end{aligned}
+a)
+= Utgångsfarten ska vara cirka 14 m/s.
+b)
+# Flygtiden: \(t=\dfrac{x}{v_0\cos\theta}\)
+$ t=\frac{18}{14,44\cdot\cos40^\circ}\approx1,63~s
+= Flygtiden är cirka 1,6 s.
+c)
+# Flygtiden: \(t=\dfrac{x}{v_0\cos\theta}\)
+$ t=\frac{18}{14,44\cdot\cos40^\circ}\approx1,63~s
+# Lodrät hastighet: \(v_y=v_0\sin\theta-gt\)
+$ v_y=14,44\cdot\sin40^\circ-9,82\cdot1,63\approx-6,7~m/s
+= Den lodräta hastigheten är negativ, så bollen är på väg nedåt.
+## 1.66
+? Tiden och slutpunkten är kända. Vad kan du då bestämma i varje riktning?
+?a Hur långt rör sig bollen vågrätt på 0,48 s? Hur högt över starthöjden kommer den?
+?b Bestäm först komposanterna. Hur får du storlek och vinkel ur dem?
+?c När är bollen vid mållinjen? När är målvakten framme?
+a)
+# Vågrät komposant: \(v_{0x}=\dfrac{x}{t}\)
+$ v_{0x}=\frac{11,0}{0,48}\approx22,9~m/s
+# Lodrät komposant: \(y=y_0+v_{0y}t-\dfrac{gt^2}{2}\)
+$ \begin{aligned}&2,10=0,15+0,48v_{0y}-\frac{9,82\cdot0,48^2}{2}\\&v_{0y}=\frac{2,10-0,15+1,131}{0,48}\approx6,42\end{aligned}
+= Den vågräta komposanten är 23 m/s och den lodräta 6,4 m/s.
+b)
+# Vågrät komposant: \(v_{0x}=\dfrac{x}{t}\)
+$ v_{0x}=\frac{11,0}{0,48}\approx22,9~m/s
+# Lodrät komposant: \(y=y_0+v_{0y}t-\dfrac{gt^2}{2}\)
+$ \begin{aligned}&2,10=0,15+0,48v_{0y}-\frac{9,82\cdot0,48^2}{2}\\&v_{0y}=\frac{2,10-0,15+1,131}{0,48}\approx6,42\end{aligned}
+# Pythagoras sats: \(v_0=\sqrt{v_{0x}^2+v_{0y}^2}\)
+$ v_0=\sqrt{22,9^2+6,42^2}\approx23,8~m/s
+# Utgångsvinkeln: \(\tan\theta=\dfrac{v_{0y}}{v_{0x}}\)
+$ \tan\theta=\frac{6,42}{22,9}\approx0,280
+$ \theta\approx16^\circ
+= Utgångsfarten är 24 m/s i vinkeln 16° över marken.
+c)
+# Jämför tiderna
+Bollen når mållinjen efter 0,48 s. Målvakten behöver minst 0,62 s.
+$ 0,62-0,48=0,14~s
+= Nej, målvakten är framme minst 0,14 s för sent.
+## 1.67
+? När når bollen muren och när når den mållinjen? Vilken höjd har den vid varje tidpunkt?
+?a Hur lång tid tar det för bollen att nå muren?
+?b Hur lång tid tar det för bollen att nå mållinjen?
+?c Vilka två höjder måste stämma för att bollen ska gå i mål?
+# Dela upp starthastigheten i komposanter
+$ v_{0x}=22\cdot\cos18^\circ\approx20,92~m/s
+$ v_{0y}=22\cdot\sin18^\circ\approx6,80~m/s
+a)
+# Tiden till muren: \(t=\dfrac{x}{v_{0x}}\)
+$ t=\frac{9,15}{20,92}\approx0,437~s
+# Höjden vid muren: \(y=y_0+v_{0y}t-\dfrac{gt^2}{2}\)
+$ y=0,20+6,80\cdot0,437-\frac{9,82\cdot0,437^2}{2}\approx2,2~m
+= Bollen är cirka 2,2 m över marken.
+b)
+# Tiden till mållinjen: \(t=\dfrac{x}{v_{0x}}\)
+$ t=\frac{23}{20,92}\approx1,099~s
+# Höjden vid mållinjen: \(y=y_0+v_{0y}t-\dfrac{gt^2}{2}\)
+$ y=0,20+6,80\cdot1,099-\frac{9,82\cdot1,099^2}{2}\approx1,74~m
+= Bollen passerar mållinjen på höjden 1,7 m.
+c)
+# Höjden vid muren
+Bollen når muren efter \(\dfrac{9,15}{20,92}\approx0,437\) s.
+$ y=0,20+6,80\cdot0,437-\frac{9,82\cdot0,437^2}{2}\approx2,2~m
+Muren är 2,0 m hög, så bollen går över.
+# Höjden vid mållinjen
+Bollen når mållinjen efter \(\dfrac{23}{20,92}\approx1,099\) s.
+$ y=0,20+6,80\cdot1,099-\frac{9,82\cdot1,099^2}{2}\approx1,74~m
+Ribban sitter på 2,44 m, så bollen går under.
+= Ja, bollen går över muren och under ribban.
+## 1.68
+? Skriv vågrätt och lodrätt läge med tiden. Vad gäller för \(y\) när cyklisten landar på taket?
+?a Skriv vågrätt och lodrätt läge med tiden. Hur kan du få bort tiden?
+?b Vilken ekvation får du när kastbanan och taket har samma \(y\)?
+?c Hur länge är cyklisten i luften? Vilken lodrät fart har hen då?
+# Skriv läget i två riktningar
+$ \begin{aligned}&x=12t\\&y=-\frac{9,82t^2}{2}\end{aligned}
+# Få bort tiden: \(t=\dfrac{x}{12}\)
+$ y=-\frac{9,82}{2\cdot12^2}x^2\approx-0,0341x^2
+a)
+= Kastbanan är \(y=-0,0341x^2\).
+b)
+# Kastbanan skär taket
+$ \begin{aligned}&-0,0341x^2=-1,5-0,25x\\&x^2-7,33x-44,0=0\\&x=3,67\pm\sqrt{3,67^2+44,0}\end{aligned}
+Avståndet är positivt, så \(x\approx11,2\) m.
+= Cyklisten landar 11 m från avsatsen, räknat vågrätt.
+c)
+# Landningspunkten: kastbanan skär taket
+$ \begin{aligned}&-0,0341x^2=-1,5-0,25x\\&x\approx11,2\end{aligned}
+# Tiden i luften: \(t=\dfrac{x}{v_x}\)
+$ t=\frac{11,2}{12}\approx0,937~s
+# Lodrät fart: \(v_y=gt\)
+$ v_y=9,82\cdot0,937\approx9,20~m/s
+# Pythagoras sats: \(v=\sqrt{v_x^2+v_y^2}\)
+$ v=\sqrt{12^2+9,20^2}\approx15~m/s
+= Farten är cirka 15 m/s.
+## 1.69
+? Vad är lika för de två kasten, och vad skiljer? Hur beror tid, höjd och längd på tyngdaccelerationen?
+?a Vilka komposanter har starthastigheten? Vilken tyngdacceleration gäller på månen?
+?b Vilka komposanter har starthastigheten? Vilken tyngdacceleration gäller på jorden?
+?c Var i formlerna för tid, höjd och längd står \(g\)?
+# Dela upp starthastigheten i komposanter
+$ v_{0x}=8,0\cdot\cos45^\circ\approx5,66~m/s
+$ v_{0y}=8,0\cdot\sin45^\circ\approx5,66~m/s
+a)
+# Flygtiden är dubbla stigtiden: \(t=\dfrac{2v_{0y}}{g}\)
+$ t=\frac{2\cdot5,66}{1,62}\approx7,0~s
+# Största höjden: \(h=\dfrac{v_{0y}^2}{2g}\)
+$ h=\frac{5,66^2}{2\cdot1,62}\approx9,9~m
+# Kastlängden: \(x=v_{0x}t\)
+$ x=5,66\cdot6,98\approx40~m
+= Flygtiden är 7,0 s, största höjden 9,9 m och kastlängden 40 m.
+b)
+# Flygtiden är dubbla stigtiden: \(t=\dfrac{2v_{0y}}{g}\)
+$ t=\frac{2\cdot5,66}{9,82}\approx1,15~s
+# Största höjden: \(h=\dfrac{v_{0y}^2}{2g}\)
+$ h=\frac{5,66^2}{2\cdot9,82}\approx1,6~m
+# Kastlängden: \(x=v_{0x}t\)
+$ x=5,66\cdot1,15\approx6,5~m
+= Flygtiden är 1,2 s, största höjden 1,6 m och kastlängden 6,5 m.
+c)
+# Alla tre storheterna är omvänt proportionella mot \(g\)
+Flygtiden är \(\dfrac{2v_{0y}}{g}\), höjden \(\dfrac{v_{0y}^2}{2g}\) och kastlängden \(\dfrac{2v_{0x}v_{0y}}{g}\). Starthastigheten är densamma.
+$ \frac{9,82}{1,62}\approx6,1
+= Alla tre är cirka 6,1 gånger större, eftersom tyngdaccelerationen är 6,1 gånger mindre.
+## 1.70
+? Vilken komposant av bollens hastighet påverkas av att målvakten springer?
+?a Vilken komposant av bollens hastighet påverkas av att målvakten springer?
+?b Vilka komposanter har starthastigheten räknat från marken? Hur länge är bollen i luften?
+# Vågrät komposant: lägg till målvaktens fart
+$ v_{0x}=18\cdot\cos45^\circ+5,0\approx17,73~m/s
+# Lodrät komposant påverkas inte
+$ v_{0y}=18\cdot\sin45^\circ\approx12,73~m/s
+a)
+# Pythagoras sats: \(v_0=\sqrt{v_{0x}^2+v_{0y}^2}\)
+$ v_0=\sqrt{17,73^2+12,73^2}\approx21,8~m/s
+# Vinkeln mot marken: \(\tan\theta=\dfrac{v_{0y}}{v_{0x}}\)
+$ \tan\theta=\frac{12,73}{17,73}\approx0,718
+$ \theta\approx36^\circ
+= Starthastigheten är 22 m/s i vinkeln 36° över marken.
+b)
+# Flygtiden är dubbla stigtiden: \(t=\dfrac{2v_{0y}}{g}\)
+$ t=\frac{2\cdot12,73}{9,82}\approx2,59~s
+# Vågrätt är farten konstant: \(x=v_{0x}t\)
+$ x=17,73\cdot2,59\approx46~m
+= Flygtiden är 2,6 s och kastlängden 46 m.
+## 1.71
+? Vilka höjder är tillåtna vid muren och vid mållinjen? Vilka ekvationer ger gränsvinklarna?
+?a Hur kan \(\dfrac{1}{\cos^2\theta}\) skrivas med \(\tan\theta\)?
+?b Vilken höjd har bollen vid muren i gränsfallet?
+?c Vilka höjder är tillåtna vid mållinjen? Vilka av de vinklarna klarar även muren?
+# Skriv höjden utan tiden: \(t=\dfrac{x}{v_0\cos\theta}\)
+$ y=0,20+x\tan\theta-\frac{gx^2}{2v_0^2\cos^2\theta}
+# Trigonometriska ettan: \(\dfrac{1}{\cos^2\theta}=1+\tan^2\theta\)
+Sätt \(u=\tan\theta\).
+$ y=0,20+xu-\frac{9,82x^2}{2\cdot24^2}(1+u^2)
+a)
+= Höjden är \(y=0,20+xu-\dfrac{9,82x^2}{2\cdot24^2}(1+u^2)\).
+b)
+# Bollen når precis murens höjd
+Sätt in \(x=9,15\) och \(y=2,0\).
+$ \begin{aligned}&2,0=0,20+9,15u-0,7137(1+u^2)\\&0,7137u^2-9,15u+2,5137=0\end{aligned}
+Rötterna är \(u_1\approx0,281\) och \(u_2\approx12,5\). Vinklarna är 15,7° och 85,4°. Mellan dem är bollen högre än muren.
+= Bollen klarar muren när vinkeln är mellan 15,7° och 85,4°.
+c)
+# Gränser vid muren
+Sätt in \(x=9,15\) och \(y=2,0\). Muren klaras när vinkeln är mellan 15,69° och 85,44°.
+# Bollen når precis marken vid mållinjen
+Sätt in \(x=23\) och \(y=0\).
+$ 4,509u^2-23u+4,309=0
+Vinklarna är 11,02° och 78,48°. Mellan dem är bollen över marken.
+# Bollen når precis ribban
+Sätt in \(x=23\) och \(y=2,44\).
+$ 4,509u^2-23u+6,749=0
+Vinklarna är 17,36° och 78,20°. Mellan dem går bollen över ribban.
+# Alla villkor ska vara uppfyllda
+Bollen är mellan marken och ribban när vinkeln är 11,02°–17,36° eller 78,20°–78,48°. Muren kräver dessutom minst 15,69°.
+= Det blir mål när vinkeln är mellan 15,7° och 17,4° eller mellan 78,2° och 78,5°.
+## 1.72
+? Var är lagkamraten när bollen landar? Hur hör flygtiden ihop med utgångsfarten?
+?a Var är lagkamraten efter tiden \(t\)? Vilken höjd har bollen när den landar?
+?b Hur länge är bollen i luften? Hur långt rör den sig vågrätt under tiden?
+?c När passerar bollen försvararen? Vilken höjd har den då?
+# Bollen och lagkamraten ska vara på samma plats
+Efter tiden \(t\) är lagkamraten \(25+7,0t\) meter bort.
+$ v_0\cos20^\circ\cdot t=25+7,0t
+# Höjden är noll vid landningen
+$ 0=0,20+v_0\sin20^\circ\cdot t-\frac{gt^2}{2}
+Eftersom \(\sin20^\circ=\cos20^\circ\cdot\tan20^\circ\) är \(v_0\sin20^\circ\cdot t=(25+7,0t)\tan20^\circ\).
+$ \begin{aligned}&0=0,20+(25+7,0t)\tan20^\circ-4,91t^2\\&4,91t^2-2,548t-9,299=0\\&t^2-0,519t-1,894=0\\&t=0,259\pm\sqrt{0,259^2+1,894}\end{aligned}
+Tiden är positiv, så \(t\approx1,66\) s.
+a)
+= Flygtiden är cirka 1,7 s.
+b)
+# Utgångsfarten: \(v_0\cos20^\circ=\dfrac{25+7,0t}{t}\)
+$ v_0=\frac{25+7,0\cdot1,66}{1,66\cdot\cos20^\circ}\approx23,5~m/s
+= Utgångsfarten är cirka 23 m/s.
+c)
+# Utgångsfarten: \(v_0\cos20^\circ=\dfrac{25+7,0t}{t}\)
+$ v_0=\frac{25+7,0\cdot1,66}{1,66\cdot\cos20^\circ}\approx23,5~m/s
+# Tiden till försvararen: \(t=\dfrac{x}{v_0\cos\theta}\)
+$ t=\frac{18}{23,5\cdot\cos20^\circ}\approx0,815~s
+# Höjden vid försvararen: \(y=y_0+v_0\sin\theta\cdot t-\dfrac{gt^2}{2}\)
+$ y=0,20+23,5\cdot\sin20^\circ\cdot0,815-\frac{9,82\cdot0,815^2}{2}\approx3,5~m
+= Ja, bollen är 3,5 m över marken, cirka 0,9 m högre än försvararen når.
+## 1.73
+? Dela upp farten två gånger: först med höjdvinkeln och sedan med sidvinkeln. Vilken del bestämmer tiden till mållinjen?
+?a Rita farten som hypotenusa. Vilken katet ligger längs marken?
+?b Vilken fart har bollen i markplanet? Vilken del av den är riktad rakt mot mållinjen?
+?c När når bollen mållinjen? Hur högt och hur långt åt sidan är den då?
+# Farten i markplanet: \(v_\text{plan}=v_0\cos18^\circ\)
+$ v_\text{plan}=22\cdot\cos18^\circ\approx20,92~m/s
+a)
+= Farten i markplanet är cirka 21 m/s.
+b)
+# Dela upp farten med sidvinkeln
+$ v_\text{fram}=20,92\cdot\cos18^\circ\approx19,9~m/s
+$ v_\text{sida}=20,92\cdot\sin18^\circ\approx6,46~m/s
+# Tiden till mållinjen: \(t=\dfrac{x}{v_\text{fram}}\)
+$ t=\frac{11,0}{19,9}\approx0,553~s
+= Farten är 20 m/s mot mållinjen och 6,5 m/s i sidled. Bollen är framme efter 0,55 s.
+c)
+# Tiden till mållinjen
+$ v_\text{fram}=20,92\cdot\cos18^\circ\approx19,9~m/s
+$ t=\frac{11,0}{19,9}\approx0,553~s
+# Höjden vid mållinjen: \(y=v_0\sin18^\circ\cdot t-\dfrac{gt^2}{2}\)
+$ y=22\cdot\sin18^\circ\cdot0,553-\frac{9,82\cdot0,553^2}{2}\approx2,26~m
+Bollen går under ribban på 2,44 m.
+# Avståndet i sidled från målets mitt
+$ 20,92\cdot\sin18^\circ\cdot0,553\approx3,57~m
+Stolpen står \(\dfrac{7,3}{2}=3,65\) m från mitten, så bollen går innanför.
+= Ja, det blir mål. Bollen går in 0,08 m innanför stolpen.
+## 1.74
+? Vilken riktning avgör när bollen är framme? Vilken höjd har den då?
+?a Vilken fart har bollen vågrätt?
+?b Hur lång tid tar det för bollen att nå mållinjen? Vilken höjd har den då?
+# Tiden till mållinjen: \(t=\dfrac{x}{v_0\cos\theta}\)
+$ t=\frac{24}{32\cdot\cos11^\circ}\approx0,764~s
+a)
+= Bollen når mållinjen efter cirka 0,76 s.
+b)
+# Höjden vid mållinjen: \(y=y_0+v_0\sin\theta\cdot t-\dfrac{gt^2}{2}\)
+$ y=1,0+32\cdot\sin11^\circ\cdot0,764-\frac{9,82\cdot0,764^2}{2}\approx2,8~m
+= Bollen passerar mållinjen på höjden 2,8 m, alltså över ribban.
+## 1.75
+? Vilken höjd har bollen vid muren och vid mållinjen? När spelar sidled också roll?
+?a När passerar bollen muren och när når den mållinjen? Vilken höjd har den då?
+?b Hur mycket faller bollen på vägen till mållinjen?
+?c Vilken fart har bollen rakt mot mållinjen? Hur högt och hur långt åt sidan är den när den är framme?
+?d Vilka av de tre skotten går i mål?
+a)
+# Dela upp starthastigheten i komposanter
+$ v_{0x}=21\cdot\cos19^\circ\approx19,86~m/s
+$ v_{0y}=21\cdot\sin19^\circ\approx6,84~m/s
+# Höjden vid muren: \(y=y_0+v_{0y}t-\dfrac{gt^2}{2}\)
+$ t=\frac{9,15}{19,86}\approx0,461~s
+$ y=0,20+6,84\cdot0,461-\frac{9,82\cdot0,461^2}{2}\approx2,3~m
+# Höjden vid mållinjen
+$ t=\frac{20}{19,86}\approx1,007~s
+$ y=0,20+6,84\cdot1,007-\frac{9,82\cdot1,007^2}{2}\approx2,1~m
+= Ja, bollen går över muren (2,0 m) och under ribban (2,44 m).
+b)
+# Tiden till mållinjen: \(t=\dfrac{x}{v_x}\)
+$ t=\frac{8,0}{20}=0,40~s
+# Höjden vid mållinjen: \(y=y_0-\dfrac{gt^2}{2}\)
+$ y=1,0-\frac{9,82\cdot0,40^2}{2}\approx0,21~m
+= Ja, bollen är 0,21 m över marken vid mållinjen.
+c)
+# Farten rakt mot mållinjen
+$ 22\cdot\cos18^\circ\cdot\cos18^\circ\approx19,9~m/s
+# Tiden till mållinjen: \(t=\dfrac{x}{v}\)
+$ t=\frac{11,0}{19,9}\approx0,553~s
+# Höjden vid mållinjen: \(y=v_0\sin18^\circ\cdot t-\dfrac{gt^2}{2}\)
+$ y=22\cdot\sin18^\circ\cdot0,553-\frac{9,82\cdot0,553^2}{2}\approx2,26~m
+# Avståndet i sidled från målets mitt
+$ 11,0\cdot\tan18^\circ\approx3,57~m
+Stolpen står \(\dfrac{7,3}{2}=3,65\) m från mitten.
+= Ja, bollen går under ribban och 0,08 m innanför stolpen.
+d)
+# Räkna målen
+Frisparken passerar mållinjen på 2,1 m, kontringen på 0,21 m och straffen på 2,26 m, 3,57 m från mitten. Alla tre går i mål. United gör två mål och Liverpool ett.
+= Manchester United vinner med 2–1.
+## 1.76
+? Vilken vinkel bestämmer flygtiden? Vilken vinkel bestämmer hur långt åt sidan bollen hamnar?
+?a Hur stor är den lodräta starthastigheten?
+?b Vilken fart har bollen i markplanet? Vilken del av den är riktad längs mittlinjen?
+?c Vilken del av farten i markplanet är riktad i sidled? Hur brett är den klippta delen åt varje håll?
+# Flygtiden är dubbla stigtiden: \(t=\dfrac{2v_0\sin\theta}{g}\)
+$ t=\frac{2\cdot48\cdot\sin14^\circ}{9,82}\approx2,365~s
+a)
+= Flygtiden är cirka 2,4 s.
+b)
+# Farten i markplanet: \(v_\text{plan}=v_0\cos14^\circ\)
+$ v_\text{plan}=48\cdot\cos14^\circ\approx46,6~m/s
+# Sträckan längs mittlinjen
+$ 46,6\cdot\cos6,0^\circ\cdot2,365\approx110~m
+= Bollen kommer cirka 110 m längs mittlinjen.
+c)
+# Farten i markplanet: \(v_\text{plan}=v_0\cos14^\circ\)
+$ v_\text{plan}=48\cdot\cos14^\circ\approx46,6~m/s
+# Sträckan i sidled
+$ 46,6\cdot\sin6,0^\circ\cdot2,365\approx11,5~m
+Den klippta delen når 15 m från mittlinjen.
+= Bollen landar cirka 12 m från mittlinjen, alltså på den klippta delen.
+## 1.77
+? Rita två rätvinkliga trianglar: en sedd från sidan och en sedd uppifrån. Vilken sida har de gemensam?
+?a Rita farten som hypotenusa. Vilken katet är lodrät?
+?b Rita farten som hypotenusa. Vilken katet ligger längs marken?
+?c Vilken fart har bollen i markplanet? Vilken katet är riktad längs mittlinjen?
+a)
+# Lodrät komposant: \(v_{0y}=v_0\sin25^\circ\)
+$ v_{0y}=20\cdot\sin25^\circ\approx8,5~m/s
+= Den lodräta komposanten är cirka 8,5 m/s.
+b)
+# Farten i markplanet: \(v_\text{plan}=v_0\cos25^\circ\)
+$ v_\text{plan}=20\cdot\cos25^\circ\approx18~m/s
+= Farten i markplanet är cirka 18 m/s.
+c)
+# Farten i markplanet: \(v_\text{plan}=v_0\cos25^\circ\)
+$ v_\text{plan}=20\cdot\cos25^\circ\approx18,13~m/s
+# Dela upp farten med sidvinkeln
+$ v_\text{fram}=18,13\cdot\cos15^\circ\approx17,5~m/s
+$ v_\text{sida}=18,13\cdot\sin15^\circ\approx4,7~m/s
+= Farten är 18 m/s längs mittlinjen och 4,7 m/s i sidled.
+## 1.78
+? Vilken fart har bollen rakt mot mållinjen? Hur högt och hur långt åt sidan är den när den är framme?
+?a Vilken fart har bollen rakt mot mållinjen? Hur lång tid tar det dit?
+?b Var passerar bollen mållinjen? Ligger punkten inom ytan som målvakten täcker?
+# Tiden till mållinjen: \(t=\dfrac{x}{v_0\cos12^\circ\cos9^\circ}\)
+$ t=\frac{11,0}{24\cdot\cos12^\circ\cdot\cos9^\circ}\approx0,474~s
+# Höjden vid mållinjen: \(y=v_0\sin12^\circ\cdot t-\dfrac{gt^2}{2}\)
+$ y=24\cdot\sin12^\circ\cdot0,474-\frac{9,82\cdot0,474^2}{2}\approx1,26~m
+# Avståndet i sidled från målets mitt
+$ 11,0\cdot\tan9^\circ\approx1,74~m
+a)
+= Bollen passerar 1,3 m över marken och 1,7 m till höger om mitten.
+b)
+# Jämför med ytan som målvakten täcker
+I sidled täcker målvakten 0,60–2,90 m från mitten. Där ligger 1,74 m.
+I höjdled täcker målvakten 0,40–1,70 m över marken. Där ligger 1,26 m.
+= Det blir räddning.
+## 1.79
+? Hur långt åt sidan hamnar bollen, och beror det på höjdvinkeln? Vid vilka vinklar är bollen framme före 0,60 s?
+# Tiden till mållinjen: \(t=\dfrac{11,0}{26\cos\theta\cos10^\circ}\)
+Farten rakt mot mållinjen är \(26\cos\theta\cos10^\circ\).
+# Avståndet i sidled är lika för alla höjdvinklar
+$ 11,0\cdot\tan10^\circ\approx1,94~m
+Bollen går innanför stolpen men inom ytan som målvakten täcker i sidled. Höjden och tiden avgör därför.
+# Höjden vid mållinjen med \(u=\tan\theta\)
+Sträckan längs marken är \(\dfrac{11,0}{\cos10^\circ}\approx11,17\) m, och \(\dfrac{1}{\cos^2\theta}=1+u^2\).
+$ y=11,17u-\frac{9,82\cdot11,17^2}{2\cdot26^2}(1+u^2)
+$ y=11,17u-0,9062(1+u^2)
+# Lös ekvationen för gränshöjderna
+Varje höjd ger två vinklar, en flack och en brant.
+<table><tr><th>Höjd</th><th>Flack vinkel</th><th>Brant vinkel</th></tr><tr><td>0 m</td><td>4,669°</td><td>85,331°</td></tr><tr><td>0,45 m</td><td>6,992°</td><td>85,315°</td></tr><tr><td>1,75 m</td><td>13,635°</td><td>85,269°</td></tr><tr><td>2,44 m</td><td>17,079°</td><td>85,244°</td></tr></table>
+# Flacka skott: bollen är framme före målvakten
+Vid 17,079° är tiden till mållinjen
+$ t=\frac{11,0}{26\cdot\cos17,079^\circ\cdot\cos10^\circ}\approx0,45~s
+Målvakten täcker inget förrän efter 0,60 s. Alla flacka vinklar som ger rätt höjd ger därför mål: 4,67°–17,08°.
+# Branta skott: målvakten är på plats
+De branta skotten är i luften i mer än 5 s. Bollen måste då passera över eller under ytan som målvakten täcker.
+Över ytan är höjden 1,75–2,44 m, alltså vinkeln 85,244°–85,269°. Under ytan är höjden 0–0,45 m, alltså vinkeln 85,315°–85,331°.
+= Det blir mål när vinkeln är mellan 4,67° och 17,08°, mellan 85,244° och 85,269° eller mellan 85,315° och 85,331°.
+## 1.113
+? Vilken hastighet har bollen högst upp? Var är bollen i förhållande till startpunkten när den landar?
+?a Vilken hastighet har bollen i den högsta punkten?
+?b Hur högt stiger bollen över byggnadens kant?
+?c Var är marken i förhållande till startpunkten?
+?d Hur mycket ändras hastigheten varje sekund?
+a)
+# Högst upp är hastigheten noll: \(v=v_0-gt\)
+$ t=\frac{v_0}{g}=\frac{20,0}{9,82}\approx2,04~s
+= Bollen når sin högsta punkt efter 2,04 s.
+b)
+# Stighöjden: \(h=\dfrac{v_0^2}{2g}\)
+$ h=\frac{20,0^2}{2\cdot9,82}\approx20,4~m
+# Lägg till byggnadens höjd
+$ 50,0+20,4=70,4~m
+= Bollen kommer 70,4 m över marken.
+c)
+# Läget vid marken: \(y=v_0t-\dfrac{gt^2}{2}\)
+Marken är 50,0 m under startpunkten, så \(y=-50,0\).
+$ \begin{aligned}&-50,0=20,0t-4,91t^2\\&t^2-4,073t-10,18=0\\&t=2,037\pm\sqrt{2,037^2+10,18}\end{aligned}
+Tiden är positiv, så \(t\approx5,82\) s.
+= Bollen slår i marken efter 5,82 s.
+d)
+# Hastighet: \(v=v_0-gt\)
+$ v=20,0-9,82\cdot5,00=-29,1~m/s
+Minustecknet visar att bollen är på väg nedåt.
+= Hastigheten är −29,1 m/s.
+## 1.114
+? Vilken hastighet har bollen när den är som högst?
+?a Vilken hastighet har bollen när den är som högst?
+?b Vilket samband mellan fart och höjd innehåller inte tiden?
+a)
+# Högst upp är hastigheten noll: \(v=v_0-gt\)
+$ t=\frac{v_0}{g}=\frac{25,0}{9,82}\approx2,55~s
+= Stigtiden är 2,55 s.
+b)
+# Högst upp är hastigheten noll: \(v^2=v_0^2-2gh\)
+$ h=\frac{v_0^2}{2g}
+$ h=\frac{25,0^2}{2\cdot9,82}\approx31,8~m
+= Stighöjden är 31,8 m.
+## 1.115
+? Vilken riktning är enklast att välja som positiv? Vilken ekvation får du för tiden?
+# Fallsträckan: \(s=v_0t+\dfrac{gt^2}{2}\)
+Välj nedåt som positiv riktning.
+$ \begin{aligned}&30,0=8,0t+4,91t^2\\&t^2+1,629t-6,110=0\\&t=-0,815\pm\sqrt{0,815^2+6,110}\end{aligned}
+Tiden är positiv, så \(t\approx1,79\) s.
+= Bollen når marken efter cirka 1,8 s.
+## 1.116
+? Vilken hastighet har bollen högst upp? Hur mycket minskar farten varje sekund?
+?a Hur mycket minskar farten varje sekund på vägen upp?
+?b Vägen ned från högsta punkten tar lika lång tid som vägen upp. Hur långt faller bollen på den tiden?
+a)
+# Högst upp är hastigheten noll: \(v=v_0-gt\)
+$ v_0=gt=9,82\cdot1,8\approx18~m/s
+= Utgångsfarten var cirka 18 m/s.
+b)
+# Fritt fall från högsta punkten: \(h=\dfrac{gt^2}{2}\)
+Vägen ned tar lika lång tid som vägen upp.
+$ h=\frac{9,82\cdot1,8^2}{2}\approx16~m
+= Bollen kom cirka 16 m upp.
+## 1.117
+? Vilken hastighet har myntet högst upp? Vilken fart har det när det passerar handen på väg ned?
+?a Vilken hastighet har myntet högst upp?
+?b Vilken fart har myntet när det passerar handen på väg ned? Hur långt är det kvar till marken?
+a)
+# Högst upp är hastigheten noll: \(h=\dfrac{v_0^2}{2g}\)
+$ h=\frac{5,00^2}{2\cdot9,82}\approx1,27~m
+= Myntet kommer 1,27 m över handen.
+b)
+# Samma fart när myntet passerar handen på väg ned
+Farten är då 5,00 m/s nedåt.
+# Fart efter 1,1 m till: \(v^2=v_0^2+2gh\)
+$ v=\sqrt{5,00^2+2\cdot9,82\cdot1,1}\approx6,8~m/s
+= Myntets fart är cirka 6,8 m/s vid marken.
+## 1.119
+? Hur mycket ändras hastigheten varje sekund?
+?a Hur mycket har hastigheten minskat på 2,0 s?
+?b Vilken utgångsfart hade stenen? Hur mycket ändras hastigheten på 5,0 s?
+a)
+# Hastighet: \(v=v_0-gt\), lös ut \(v_0\)
+$ v_0=v+gt
+$ v_0=15+9,82\cdot2,0\approx34,6~m/s
+= Utgångsfarten var cirka 35 m/s.
+b)
+# Utgångsfarten: \(v_0=v+gt\)
+$ v_0=15+9,82\cdot2,0=34,64~m/s
+# Hastighet: \(v=v_0-gt\)
+$ v=34,64-9,82\cdot5,0\approx-14,5~m/s
+= Hastigheten är −14 m/s. Stenen är alltså på väg nedåt.
+## 1.120
+# Den första kulan kommer tillbaka till kanten
+Farten är då 30,0 m/s nedåt. Därifrån rör sig kulan precis som den andra. Skillnaden i tid är alltså tiden upp och tillbaka.
+# Tiden upp och tillbaka: \(t=\dfrac{2v_0}{g}\)
+$ t=\frac{2\cdot30,0}{9,82}\approx6,11~s
+= Den första kulan landar 6,11 s senare. Klippans höjd behövs inte.
+## 1.121
+? Vilket samband mellan fart och höjd innehåller inte tiden? Vad kan du först bestämma med det?
+# Utgångsfarten: \(v^2=v_0^2+2gh\)
+$ \begin{aligned}&v_0^2=27^2-2\cdot9,82\cdot15\\&v_0^2\approx434\end{aligned}
+# Stighöjden: \(h=\dfrac{v_0^2}{2g}\)
+$ h=\frac{434}{2\cdot9,82}\approx22~m
+= Kulan hade kommit cirka 22 m över klippan.
+## 1.122
+? Rörelsen har två faser. Vilken acceleration har raketen i varje fas?
+?a Vilken acceleration har raketen så länge motorn går?
+?b Hur högt är raketen när bränslet tar slut? Vilken fart har den då?
+?c Hur högt når raketen? Vilken acceleration har den på vägen ned?
+a)
+# Fart vid konstant acceleration: \(v=at\)
+$ v=24,9\cdot4,00=99,6~m/s
+= Farten är 99,6 m/s.
+b)
+# Höjden när bränslet tar slut: \(s=\dfrac{at^2}{2}\)
+$ s=\frac{24,9\cdot4,00^2}{2}=199,2~m
+# Höjden därefter: \(h=\dfrac{v^2}{2g}\)
+Farten är \(24,9\cdot4,00=99,6\) m/s när bränslet tar slut.
+$ h=\frac{99,6^2}{2\cdot9,82}\approx505,1~m
+# Lägg ihop sträckorna
+$ 199,2+505,1=704,3~m
+= Raketen når höjden 704 m.
+c)
+# Raketens största höjd
+När bränslet tar slut är höjden \(\dfrac{24,9\cdot4,00^2}{2}=199,2\) m och farten 99,6 m/s. Därefter stiger raketen \(\dfrac{99,6^2}{2\cdot9,82}\approx505,1\) m.
+$ 199,2+505,1=704,3~m
+# Fritt fall från högsta punkten: \(v=\sqrt{2gh}\)
+$ v=\sqrt{2\cdot9,82\cdot704,3}\approx118~m/s
+= Farten är 118 m/s.
+## 1.123
+# Läget vid marken: \(y=v_0t-\dfrac{gt^2}{2}\)
+Kompassen har ballongens hastighet, 2,50 m/s uppåt, när den tappas. Marken är 3,00 m under startpunkten, så \(y=-3,00\).
+$ \begin{aligned}&-3,00=2,50t-4,91t^2\\&t^2-0,5092t-0,6110=0\\&t=0,2546\pm\sqrt{0,2546^2+0,6110}\end{aligned}
+Tiden är positiv, så \(t\approx1,08\) s.
+= Kompassen når marken efter 1,08 s.
+## 1.125
+? Vilket samband mellan fart och höjd innehåller inte tiden? Vilken fart har bollen på höjden 4,00 m?
+# Farten på höjden 4,00 m: \(v^2=v_0^2-2gh\)
+Farten är där \(\dfrac{v_0}{2}\).
+$ \begin{aligned}&\frac{v_0^2}{4}=v_0^2-2g\cdot4,00\\&\frac{3v_0^2}{4}=8,00g\\&v_0^2=\frac{32,0g}{3}\end{aligned}
+# Stighöjden: \(h=\dfrac{v_0^2}{2g}\)
+$ h=\frac{32,0g}{3\cdot2g}=\frac{16,0}{3}\approx5,33~m
+= Bollen når 5,33 m över startpunkten.
+## 1.126
+? Tiden består av två delar. Vad gör stenen under den första delen, och vad gör ljudet under den andra?
+# Stenens fall: \(h=\dfrac{gt^2}{2}\)
+Låt stenens falltid vara \(t\) sekunder.
+$ h=4,91t^2
+# Ljudets väg upp: \(h=vt\)
+Ljudet har resten av tiden på sig.
+$ h=343(3,20-t)
+# Sträckorna är lika långa
+$ \begin{aligned}&4,91t^2=343(3,20-t)\\&t^2+69,86t-223,5=0\\&t=-34,93\pm\sqrt{34,93^2+223,5}\end{aligned}
+Tiden är positiv, så \(t\approx3,07\) s.
+# Brunnens djup
+$ h=4,91\cdot3,066^2\approx46,1~m
+= Brunnen är cirka 46 m djup.
+## 1.127
+? Hur länge faller den första stenen? Hur stor del av den tiden har den andra stenen på sig?
+# Den första stenens falltid: \(t=\sqrt{\dfrac{2h}{g}}\)
+$ \sqrt{\frac{2\cdot15,0}{9,82}}\approx1,748~s
+# Tiden för de första 3,20 m
+$ \sqrt{\frac{2\cdot3,20}{9,82}}\approx0,807~s
+# Den andra stenens tid i luften
+$ 1,748-0,807=0,941~s
+# Den andra stenens utgångsfart: \(s=v_0t+\dfrac{gt^2}{2}\)
+$ \begin{aligned}&15,0=0,941v_0+4,91\cdot0,941^2\\&v_0=\frac{15,0-4,348}{0,941}\approx11,3\end{aligned}
+= Den andra stenen måste kastas med farten 11,3 m/s.
+## 1.128
+? Dela upp fallet i två delar, före och under fönstret. Vilken fart har pannan vid fönstrets överkant?
+# Farten vid fönstrets överkant: \(s=v_0t+\dfrac{gt^2}{2}\)
+$ \begin{aligned}&1,6=0,20v_0+4,91\cdot0,20^2\\&v_0=\frac{1,6-0,1964}{0,20}\approx7,02\end{aligned}
+# Fallet från taket till fönstret: \(h=\dfrac{v^2}{2g}\)
+$ h=\frac{7,02^2}{2\cdot9,82}\approx2,5~m
+= Pannan lossnade cirka 2,5 m ovanför fönstrets överkant.
+## 1.129
+? Vilken lodrät fart har stenen från början? Vad är konstant under hela kastet?
+?a Vilken lodrät fart har stenen från början?
+?b Hur länge är stenen i luften? Vilken fart har den vågrätt?
+?c Vilken vågrät och vilken lodrät fart har stenen precis före nedslaget?
+?d Vilka komposanter har hastigheten vid nedslaget? Vilken är motstående katet till vinkeln?
+# Lodrätt är rörelsen fritt fall: \(h=\dfrac{gt^2}{2}\)
+$ t=\sqrt{\frac{2h}{g}}=\sqrt{\frac{2\cdot50}{9,82}}\approx3,19~s
+a)
+= Stenen landar efter cirka 3,2 s.
+b)
+# Vågrätt är farten konstant: \(x=v_xt\)
+$ x=18,0\cdot3,19\approx57~m
+= Stenen landar cirka 57 m från klippan.
+c)
+# Lodrät fart: \(v_y=gt\)
+$ v_y=9,82\cdot3,19\approx31,3~m/s
+# Pythagoras sats: \(v=\sqrt{v_x^2+v_y^2}\)
+$ v=\sqrt{18,0^2+31,3^2}\approx36~m/s
+= Farten är cirka 36 m/s.
+d)
+# Lodrät fart: \(v_y=gt\)
+$ v_y=9,82\cdot3,19\approx31,3~m/s
+# Vinkeln mot vågrätt: \(\tan\alpha=\dfrac{v_y}{v_x}\)
+$ \tan\alpha=\frac{31,3}{18,0}\approx1,74
+$ \alpha\approx60^\circ
+= Hastigheten är riktad cirka 60° nedåt från vågrätt.
+## 1.130
+? Hur lång tid tar det för bollen att nå slagmannen? Hur långt faller den på den tiden?
+# Gör om till m/s
+$ \frac{162}{3,6}=45,0~m/s
+# Vågrätt är farten konstant: \(t=\dfrac{x}{v_x}\)
+$ t=\frac{18,5}{45,0}\approx0,411~s
+# Lodrätt är rörelsen fritt fall: \(h=\dfrac{gt^2}{2}\)
+$ h=\frac{9,82\cdot0,411^2}{2}\approx0,83~m
+= Bollen har fallit 0,83 m.
+## 1.131
+? Hur länge är bollen i luften? Hur långt faller den på den tiden?
+# Vågrätt är farten konstant: \(t=\dfrac{x}{v_x}\)
+$ t=\frac{19,6}{28,0}=0,700~s
+# Lodrätt är rörelsen fritt fall: \(h=\dfrac{gt^2}{2}\)
+$ h=\frac{9,82\cdot0,700^2}{2}\approx2,41~m
+= Bollen träffades 2,41 m över marken.
+## 1.132
+# Lodrätt är rörelsen fritt fall: \(h=\dfrac{gt^2}{2}\)
+$ t=\sqrt{\frac{2h}{g}}=\sqrt{\frac{2\cdot2,0}{9,82}}\approx0,638~s
+# Vågrätt är farten konstant: \(x=v_xt\)
+$ x=5,3\cdot0,638\approx3,4~m
+= Det får vara högst 3,4 m mellan husen.
+## 1.133
+? Hur långt faller hopparen innan fallskärmen vecklas ut? Hur rör sig hopparen vågrätt under tiden?
+?a Hur långt faller hopparen innan fallskärmen vecklas ut?
+?b Hur länge pågår det fria fallet? Vilken fart har hopparen vågrätt?
+# Fallhöjden
+$ 910-150=760~m
+# Lodrätt är rörelsen fritt fall: \(h=\dfrac{gt^2}{2}\)
+$ t=\sqrt{\frac{2h}{g}}=\sqrt{\frac{2\cdot760}{9,82}}\approx12,4~s
+a)
+= Det fria fallet pågår i 12,4 s.
+b)
+# Vågrätt är farten konstant: \(x=v_xt\)
+$ x=4,00\cdot12,44\approx49,8~m
+= Hopparen är 49,8 m från klippan.
+## 1.134
+? Hur lång tid tar det att falla 35 m? Hur långt måste dykaren komma på den tiden?
+# Lodrätt är rörelsen fritt fall: \(h=\dfrac{gt^2}{2}\)
+$ t=\sqrt{\frac{2h}{g}}=\sqrt{\frac{2\cdot35}{9,82}}\approx2,67~s
+# Vågrätt är farten konstant: \(v_x=\dfrac{x}{t}\)
+$ v_x=\frac{5,0}{2,67}\approx1,9~m/s
+= Dykaren måste springa ut med minst 1,9 m/s.
+## 1.135
+? Vilken vågrät fart har lasten när den släpps? Hur länge faller den?
+# Lodrätt är rörelsen fritt fall: \(h=\dfrac{gt^2}{2}\)
+$ t=\sqrt{\frac{2h}{g}}=\sqrt{\frac{2\cdot235}{9,82}}\approx6,92~s
+# Gör om till m/s
+$ \frac{250}{3,6}\approx69,4~m/s
+# Vågrätt är farten konstant: \(x=v_xt\)
+Lasten behåller planets fart vågrätt.
+$ x=69,4\cdot6,92\approx480~m
+= Lasten måste släppas 480 m före klättrarna.
+## 1.136
+? Vilka sidor i den rätvinkliga triangeln känner du till? Vilken av dem kan du räkna ut med tiden?
+# Lodrätt är rörelsen fritt fall: \(h=\dfrac{gt^2}{2}\)
+$ h=\frac{9,82\cdot1,1^2}{2}\approx5,94~m
+# Pythagoras sats: avståndet 7,0 m är hypotenusan
+$ x=\sqrt{7,0^2-5,94^2}\approx3,70~m
+# Vågrätt är farten konstant: \(v_x=\dfrac{x}{t}\)
+$ v_x=\frac{3,70}{1,1}\approx3,4~m/s
+= Bilens fart var cirka 3,4 m/s.
+## 1.137
+? Hur mycket fortare än bilen rör sig lasten? Hur långt före helikoptern måste bilen vara när lasten släpps?
+# Lodrätt är rörelsen fritt fall: \(h=\dfrac{gt^2}{2}\)
+$ t=\sqrt{\frac{2h}{g}}=\sqrt{\frac{2\cdot78,0}{9,82}}\approx3,99~s
+# Lastens fart i förhållande till bilen
+Lasten behåller helikopterns fart vågrätt.
+$ \frac{208-156}{3,6}\approx14,4~m/s
+# Sträckan som lasten tar in på bilen
+$ 14,44\cdot3,986\approx57,6~m
+Bilen ska alltså vara 57,6 m framför helikoptern när lasten släpps.
+# Vinkeln under vågrätt: \(\tan\alpha=\dfrac{h}{x}\)
+$ \tan\alpha=\frac{78,0}{57,6}\approx1,354
+$ \alpha\approx53,6^\circ
+= Bilen ska synas 53,6° under horisontalplanet.

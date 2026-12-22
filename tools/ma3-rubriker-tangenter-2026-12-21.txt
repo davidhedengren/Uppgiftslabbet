@@ -1,0 +1,436 @@
+## 2.27
+? Tangentens lutning är derivatans värde. Lös \(f'(x)=2\).
+# Tangentens lutning är derivatan: \(f'(x)=2\)
+$ f'(x)=2x-4
+$ 2x-4=2\quad\Leftrightarrow\quad x=3
+# Beräkna \(y\)-koordinaten med \(f(x)\)
+$ f(3)=9-12+1=-2
+= I punkten \((3, -2)\).
+## 2.31
+? Lös \(f'(x)=6\). Ekvationen har två lösningar.
+# Tangentens lutning är derivatan: \(f'(x)=6\)
+$ f'(x)=3x^2-3
+$ 3x^2-3=6\quad\Leftrightarrow\quad x^2=3\quad\Leftrightarrow\quad x=\pm\sqrt3
+# Beräkna \(y\)-koordinaterna med \(f(x)\)
+$ f(\sqrt3)=(\sqrt3)^3-3\sqrt3=3\sqrt3-3\sqrt3=0
+$ f(-\sqrt3)=-3\sqrt3+3\sqrt3=0
+= I punkterna \((-\sqrt3, 0)\) och \((\sqrt3, 0)\).
+## 2.33
+? Parallella tangenter har samma lutning. Beräkna \(f_a'(0)\) och \(f_a'(2a)\).
+# Derivera med \(a\) som konstant
+$ f_a'(x)=3x^2-6ax+3a^2
+# Beräkna lutningarna
+$ f_a'(0)=3a^2
+$ f_a'(2a)=3\cdot4a^2-6a\cdot2a+3a^2=12a^2-12a^2+3a^2=3a^2
+# Parallella linjer har samma lutning: \(f_a'(0)=f_a'(2a)\)
+Tangenterna är alltså parallella för alla \(a\ne0\).
+## 2.35
+? Lös ekvationen \(f'(x)=5\) och beräkna sedan funktionsvärdet.
+# Tangentens lutning är derivatan: \(f'(x)=5\)
+$ f'(x)=4x+1
+$ 4x+1=5\quad\Leftrightarrow\quad x=1
+# Beräkna \(y\)-koordinaten med \(f(x)\)
+$ f(1)=2+1=3
+= I punkten \((1, 3)\).
+## 2.39
+a)
+# Lutningen: \(k=\dfrac{\Delta y}{\Delta x}\)
+När man går 1 steg åt höger längs tangenten går man 2 steg uppåt.
+$ k=\frac{2}{1}=2
+= Lutningen är 2.
+b)
+# Räta linjens ekvation: \(y=kx+m\)
+Tangenten skär \(y\)-axeln vid 1, så \(m=1\).
+= \(y=2x+1\).
+## 2.43
+a)
+# Lutningen: \(k=\dfrac{\Delta y}{\Delta x}\)
+När man går 1 steg åt höger längs tangenten går man 1 steg nedåt.
+$ k=\frac{-1}{1}=-1
+= Lutningen är \(-1\).
+b)
+# Räta linjens ekvation: \(y=kx+m\)
+Tangenten skär \(y\)-axeln vid 4, så \(m=4\).
+= \(y=-x+4\).
+## 2.51
+? Kalla tangeringspunktens \(x\)-koordinat för \(a\) och skriv tangentens ekvation. Vad betyder det att tangenten går genom \((0, -4)\)?
+# Kalla tangeringspunkten \((a, a^2)\)
+Derivatan är \(y'=2x\), så lutningen i punkten är \(k=2a\).
+# Enpunktsformen: \(y-y_1=k(x-x_1)\)
+$ y-a^2=2a(x-a)\quad\Leftrightarrow\quad y=2ax-a^2
+# Tangenten går genom \((0, -4)\)
+$ -4=2a\cdot0-a^2\quad\Leftrightarrow\quad a^2=4\quad\Leftrightarrow\quad a=\pm2
+# Sätt in \(a=2\) och \(a=-2\)
+$ y=4x-4
+$ y=-4x-4
+= \(y=4x-4\) och \(y=-4x-4\).
+## 2.146
+? Skriv tangentens ekvation med \(A\) och \(a\) kvar. Sätt sedan \(x=0\) och \(y=0\) var för sig.
+# Lutningen i \(x=a\)
+$ f'(x)=-\frac{A}{x^2}\quad\Rightarrow\quad f'(a)=-\frac{A}{a^2}
+# Tangenten genom \(\left(a, \frac Aa\right)\) med enpunktsformen
+$ y-\frac{A}{a}=-\frac{A}{a^2}(x-a)
+# Skärningen med \(x\)-axeln: \(y=0\)
+$ -\frac{A}{a}=-\frac{A}{a^2}(x-a)\quad\Leftrightarrow\quad a=x-a\quad\Leftrightarrow\quad x=2a
+# Skärningen med \(y\)-axeln: \(x=0\)
+$ y=\frac{A}{a}+\frac{A}{a^2}\cdot a=\frac{2A}{a}
+# Triangelns area: \(\dfrac{bh}{2}\)
+$ \frac{1}{2}\cdot2a\cdot\frac{2A}{a}=2A
+\(a\) förkortas bort, så arean är alltid \(2A\).
+## 2.153
+? Beräkna \(f'(a)\) och \(f'(-a)\) och jämför dem.
+# Derivera
+$ f'(x)=2x
+# Lutningarna är \(f'(a)\) och \(f'(-a)\)
+$ f'(a)=2a
+$ f'(-a)=-2a
+Talen \(2a\) och \(-2a\) ligger lika långt från noll men på var sin sida.
+## 2.156
+? \(f(3)=10\) ger en punkt på tangenten och \(f'(3)=-2\) ger lutningen.
+a)
+# Punkten är \((3, 10)\) och lutningen är \(k=-2\)
+$ y-10=-2(x-3)
+# Skriv på formen \(y=kx+m\)
+$ y=-2x+6+10=-2x+16
+= \(y=-2x+16\).
+b)
+# Negativ derivata betyder avtagande funktion: \(f'(3)=-2\lt0\)
+Grafen går nedåt genom punkten där \(x=3\).
+= \(f'(3)\lt0\), så \(f\) är avtagande nära \(x=3\).
+## 2.158
+? Vilken punkt på tangenten är given? Skriv tangentens ekvation med tangeringspunktens \(x\)-koordinat \(a\) som okänd.
+# Lutningen i \((a, a^2)\) är \(k=2a\)
+$ y-a^2=2a(x-a)\quad\Leftrightarrow\quad y=2ax-a^2
+# Sätt in punkten \((0, -4)\)
+$ -4=-a^2\quad\Leftrightarrow\quad a=\pm2
+# Beräkna \(y\)-koordinaterna med \(y=x^2\)
+$ (\pm2)^2=4
+## 2.163
+? Skriv tangentens ekvation med \(a\) kvar. Vilken punkt på \(x\)-axeln går tangenten genom?
+# Lutningen i \((a, a^3)\) är \(k=3a^2\)
+$ y-a^3=3a^2(x-a)
+# Tangenten går genom \((2, 0)\)
+$ 0-a^3=3a^2(2-a)
+# Dela båda leden med \(a^2\)
+Det går eftersom \(a\gt0\).
+$ -a=6-3a\quad\Leftrightarrow\quad 2a=6\quad\Leftrightarrow\quad a=3
+## 2.168
+? Vilken lutning ska tangenterna ha?
+# Parallella linjer har samma lutning: \(k=9\)
+$ y'=3x^2-3
+$ 3x^2-3=9\quad\Leftrightarrow\quad x^2=4\quad\Leftrightarrow\quad x=\pm2
+# Beräkna \(y\)-koordinaterna med \(y=x^3-3x\)
+$ 2^3-3\cdot2=2
+$ (-2)^3-3\cdot(-2)=-2
+## 2.173
+# Tangeringspunkten
+$ f(1)=1+a
+# Lutningen är \(k=f'(1)\)
+$ f'(x)=2x+a\quad\Rightarrow\quad f'(1)=2+a
+# Enpunktsformen: \(y-y_1=k(x-x_1)\)
+$ y-(1+a)=(2+a)(x-1)
+# Sätt in punkten \((3, 8)\)
+$ 8-1-a=2(2+a)
+$ 7-a=4+2a\quad\Leftrightarrow\quad 3a=3\quad\Leftrightarrow\quad a=1
+## 2.178
+? Bestäm var tangenten skär \(x\)-axeln. Då får du triangelns bas.
+# Tangenten i \((a, a^3)\) har lutningen \(k=3a^2\)
+$ y-a^3=3a^2(x-a)\quad\Leftrightarrow\quad y=3a^2x-2a^3
+# Skärningen med \(x\)-axeln: \(y=0\)
+$ 3a^2x=2a^3\quad\Leftrightarrow\quad x=\frac{2a}{3}
+# Triangelns bas och höjd
+Basen är \(a-\frac{2a}{3}=\frac a3\) och höjden är \(a^3\).
+# Triangelns area: \(\dfrac{bh}{2}\)
+$ \frac{1}{2}\cdot\frac{a}{3}\cdot a^3=\frac{a^4}{6}
+= Maja har fel. Arean är \(\frac{a^4}{6}\), alltså hälften så stor som hon säger.
+## 2.208
+# Parallella linjer har samma lutning: \(f'(x)=6\)
+$ 2x=6\quad\Leftrightarrow\quad x=3
+# Beräkna \(y\)-koordinaten
+$ f(3)=9-1=8
+# Enpunktsformen: \(y-y_1=k(x-x_1)\)
+$ y-8=6(x-3)\quad\Leftrightarrow\quad y=6x-10
+= Punkten är \((3, 8)\) och tangentens ekvation är \(y=6x-10\).
+## 2.211
+# Lutningen i \((a, a^n)\) är \(k=na^{n-1}\)
+$ y-a^n=na^{n-1}(x-a)
+# Skärningen med \(x\)-axeln: \(y=0\)
+$ -a^n=na^{n-1}(x-a)
+# Dela båda leden med \(na^{n-1}\)
+$ -\frac{a}{n}=x-a
+# Lös ut \(x\) och bryt ut \(a\)
+$ x=a-\frac{a}{n}=a\left(1-\frac1n\right)
+## 2.213
+? En horisontell linje har lutningen 0.
+# Horisontell tangent: \(f'(x)=0\)
+$ f'(x)=3x^2-3
+$ 3x^2=3\quad\Leftrightarrow\quad x^2=1\quad\Leftrightarrow\quad x=\pm1
+# Beräkna \(y\)-koordinaterna med \(f(x)\)
+$ f(-1)=-1+3=2
+$ f(1)=1-3=-2
+= \((-1, 2)\) och \((1, -2)\).
+## 2.228
+? Lutningen är känd. Lös \(y'=9\) och beräkna sedan \(y\)-koordinaterna.
+# Tangentens lutning är derivatan: \(y'=9\)
+$ 3x^2-3=9\quad\Leftrightarrow\quad x^2=4\quad\Leftrightarrow\quad x=\pm2
+# Beräkna \(y\)-koordinaterna med \(y=x^3-3x+2\)
+$ 2^3-3\cdot2+2=4
+$ (-2)^3-3\cdot(-2)+2=0
+= \((-2, 0)\) och \((2, 4)\).
+## 2.235
+# Derivera
+$ y'=3x^2-12x+9
+# Lös \(y'=9\)
+$ 3x^2-12x+9=9\quad\Leftrightarrow\quad 3x(x-4)=0
+Nollproduktmetoden ger \(x=0\) och \(x=4\).
+# Beräkna \(y\)-koordinaterna med \(y=x^3-6x^2+9x\)
+För \(x=0\) är \(y=0\).
+$ 4^3-6\cdot4^2+9\cdot4=64-96+36=4
+# Enpunktsformen med \(k=9\)
+$ y=9x
+$ y-4=9(x-4)\quad\Leftrightarrow\quad y=9x-32
+## 2.238
+# Tangenten i \((a, a^2)\) har lutningen \(k=2a\)
+$ y-a^2=2a(x-a)\quad\Leftrightarrow\quad y=2ax-a^2
+# Tangenten i \((-a, a^2)\) har lutningen \(k=-2a\)
+$ y-a^2=-2a(x+a)\quad\Leftrightarrow\quad y=-2ax-a^2
+# Skärningspunkten: sätt uttrycken lika
+$ 2ax-a^2=-2ax-a^2\quad\Leftrightarrow\quad 4ax=0\quad\Leftrightarrow\quad x=0
+# Beräkna \(y\)-koordinaten
+$ y=2a\cdot0-a^2=-a^2
+= \((0, -a^2)\).
+## 2.241
+? Skriv tangentens ekvation med \(a\) kvar. Var skär den \(x\)-axeln och var skär den \(y\)-axeln?
+# Lutningen i \(\left(a, \frac3a\right)\)
+$ y'=-\frac{3}{x^2}\quad\Rightarrow\quad k=-\frac{3}{a^2}
+# Enpunktsformen: \(y-y_1=k(x-x_1)\)
+$ y-\frac{3}{a}=-\frac{3}{a^2}(x-a)\quad\Leftrightarrow\quad y=-\frac{3x}{a^2}+\frac{6}{a}
+# Skärningarna med axlarna
+När \(x=0\) är \(y=\frac6a\). När \(y=0\) är \(x=2a\).
+# Lika långt från origo: \(2a=\dfrac{6}{a}\)
+$ 2a^2=6\quad\Leftrightarrow\quad a^2=3
+Eftersom \(a\gt0\) är \(a=\sqrt3\).
+## 2.262
+? Parallella tangenter har samma lutning. Vilket villkor får du om \(f'(1)=f'(3)\)?
+# Derivera
+$ f'(x)=2ax+b
+# Lutningarna i \(x=1\) och \(x=3\)
+$ f'(1)=2a+b
+$ f'(3)=6a+b
+# Parallella tangenter kräver \(f'(1)=f'(3)\)
+$ 2a+b=6a+b\quad\Leftrightarrow\quad 4a=0\quad\Leftrightarrow\quad a=0
+Men \(a\ne0\) i en andragradsfunktion. Tangenterna kan alltså inte vara parallella.
+## 2.263
+? Kalla tangeringspunktens \(x\)-koordinat för \(a\). Skriv tangentens ekvation och sätt in \((0, -3)\).
+# Kalla tangeringspunkten \((a, a^2+1)\)
+Derivatan är \(y'=2x\), så lutningen är \(k=2a\).
+# Enpunktsformen: \(y-y_1=k(x-x_1)\)
+$ y-(a^2+1)=2a(x-a)\quad\Leftrightarrow\quad y=2ax-a^2+1
+# Sätt in punkten \((0, -3)\)
+$ -3=-a^2+1\quad\Leftrightarrow\quad a^2=4\quad\Leftrightarrow\quad a=\pm2
+# Sätt in \(a=2\) och \(a=-2\)
+$ y=4x-3
+$ y=-4x-3
+## 2.264
+? Tangenterna ska ha lutningen \(-9\). Lös \(y'=-9\) och bestäm sedan tangenten i varje punkt.
+# Parallella linjer har samma lutning: \(y'=-9\)
+$ 3x^2-12x=-9\quad\Leftrightarrow\quad x^2-4x+3=0
+# Lös med pq-formeln
+$ x=2\pm\sqrt{4-3}=2\pm1
+Tangeringspunkterna har \(x\)-koordinaterna 1 och 3.
+# Beräkna \(y\)-koordinaterna med \(y=x^3-6x^2+4\)
+$ 1-6+4=-1
+$ 27-54+4=-23
+# Enpunktsformen med \(k=-9\)
+$ y+1=-9(x-1)\quad\Leftrightarrow\quad y=-9x+8
+$ y+23=-9(x-3)\quad\Leftrightarrow\quad y=-9x+4
+## 2.400
+# Linjen går genom punkten på grafen
+$ f(1)=1^2+1=2
+$ 2\cdot1=2
+Både grafen och linjen går genom \((1, 2)\).
+# Linjen har samma lutning som grafen: \(k=f'(1)\)
+$ f'(x)=2x\quad\Rightarrow\quad f'(1)=2
+Linjen \(y=2x\) har också lutningen 2. Alltså tangerar den grafen i punkten.
+## 2.401
+? Du behöver tangeringspunkten och lutningen \(f'(2)\).
+# Tangeringspunkten
+$ f(2)=8-6+2=4
+# Lutningen är \(k=f'(2)\)
+$ f'(x)=4x-3\quad\Rightarrow\quad f'(2)=5
+# Enpunktsformen: \(y-y_1=k(x-x_1)\)
+$ y-4=5(x-2)\quad\Leftrightarrow\quad y=5x-6
+## 2.402
+# Tangentens lutning är derivatan: \(f'(x)=-2\)
+$ 3x^2-2=-2\quad\Leftrightarrow\quad 3x^2=0\quad\Leftrightarrow\quad x=0
+# Beräkna \(y\)-koordinaten
+$ f(0)=0
+Kontroll: linjen \(y=-2x\) går också genom \((0, 0)\).
+## 2.403
+# Tangeringspunkten
+$ f(1)=1-3+2=0
+# Lutningen är \(k=f'(1)\)
+$ f'(x)=3x^2-6x\quad\Rightarrow\quad f'(1)=-3
+# Enpunktsformen: \(y-y_1=k(x-x_1)\)
+$ y-0=-3(x-1)\quad\Leftrightarrow\quad y=-3x+3
+# På \(y\)-axeln är \(x=0\)
+$ y=-3\cdot0+3=3
+## 2.404
+? Beräkna \(f(-1)\) och \(f'(-1)\). Var noga med tecknen.
+# Tangeringspunkten
+$ f(-1)=3-2-4=-3
+# Lutningen är \(k=f'(-1)\)
+$ f'(x)=6x+2\quad\Rightarrow\quad f'(-1)=-4
+# Enpunktsformen: \(y-y_1=k(x-x_1)\)
+$ y+3=-4(x+1)\quad\Leftrightarrow\quad y=-4x-7
+## 2.426
+? Vilken punkt på grafen har \(x\)-koordinaten 1? Vilken lutning har grafen där?
+# Tangeringspunkten
+$ f(1)=1+1=2
+# Lutningen är \(k=f'(1)\)
+$ f'(x)=3x^2+1\quad\Rightarrow\quad f'(1)=4
+# Enpunktsformen: \(y-y_1=k(x-x_1)\)
+$ y-2=4(x-1)\quad\Leftrightarrow\quad y=4x-2
+## 2.568
+? Bestäm tangentens ekvation. Vad är \(y\) i en punkt på \(x\)-axeln?
+# Tangeringspunkten
+$ g(3)=9+18=27
+# Lutningen är \(k=g'(3)\)
+$ g'(x)=2x+6\quad\Rightarrow\quad g'(3)=12
+# Enpunktsformen: \(y-y_1=k(x-x_1)\)
+$ y-27=12(x-3)\quad\Leftrightarrow\quad y=12x-9
+# På \(x\)-axeln är \(y=0\)
+$ 12x-9=0\quad\Leftrightarrow\quad x=\frac{9}{12}=0,75
+= \((0,75;\ 0)\).
+## 3.45
+# Lutningen i \((a, a^2)\) är \(k=2a\)
+$ y-a^2=2a(x-a)\quad\Leftrightarrow\quad y=2ax-a^2
+# På \(x\)-axeln är \(y=0\)
+$ 2ax=a^2
+# Dela båda leden med \(2a\)
+Det går eftersom \(a\ne0\).
+$ x=\frac{a}{2}
+## 3.99
+? Beräkna \(f(2)\) och \(f'(2)\). Sätt sedan in punkten och lutningen i enpunktsformen.
+# Tangeringspunkten
+$ f(2)=8-4=4
+# Lutningen är \(k=f'(2)\)
+$ f'(x)=3x^2-2\quad\Rightarrow\quad f'(2)=10
+# Enpunktsformen: \(y-y_1=k(x-x_1)\)
+$ y-4=10(x-2)\quad\Leftrightarrow\quad y=10x-16
+= \(y=10x-16\).
+## 3.205
+# Tangenten går genom punkten på grafen
+Punkten har \(x=4\). Sätt in det i tangentens ekvation.
+$ f(4)=3\cdot4-7=5
+# Derivatan är tangentens lutning: \(f'(4)=k\)
+I \(y=3x-7\) är \(k=3\).
+## 3.208
+# Horisontell tangent: \(f'(2)=0\)
+$ f'(x)=3x^2+a
+$ 12+a=0\quad\Leftrightarrow\quad a=-12
+# Beräkna \(y\)-koordinaten med \(f(x)=x^3-12x\)
+$ f(2)=8-24=-16
+En horisontell tangent genom \((2, -16)\) har ekvationen \(y=-16\).
+= \(a=-12\) och tangentens ekvation är \(y=-16\).
+## 3.209
+# Parallella linjer har samma lutning: \(y'=4\)
+$ 2x-2=4\quad\Leftrightarrow\quad x=3
+# Beräkna \(y\)-koordinaten med \(y=x^2-2x\)
+$ 9-6=3
+# Enpunktsformen: \(y-y_1=k(x-x_1)\)
+$ y-3=4(x-3)\quad\Leftrightarrow\quad y=4x-9
+= \(y=4x-9\).
+## 3.210
+# Tangeringspunkten
+$ g(6)=36+48=84
+# Lutningen är \(k=g'(6)\)
+$ g'(x)=2x+8\quad\Rightarrow\quad g'(6)=20
+# Enpunktsformen: \(y-y_1=k(x-x_1)\)
+$ y-84=20(x-6)\quad\Leftrightarrow\quad y=20x-36
+# På \(x\)-axeln är \(y=0\)
+$ 20x-36=0\quad\Leftrightarrow\quad x=\frac{36}{20}=1,8
+= \((1,8;\ 0)\).
+## 3.217
+# Lutningen i \(\left(a, \frac1a\right)\)
+$ y'=-\frac{1}{x^2}\quad\Rightarrow\quad k=-\frac{1}{a^2}
+# Enpunktsformen: \(y-y_1=k(x-x_1)\)
+$ y-\frac{1}{a}=-\frac{1}{a^2}(x-a)\quad\Leftrightarrow\quad y=-\frac{x}{a^2}+\frac{2}{a}
+# Skärningarna med axlarna
+När \(x=0\) är \(y=\frac2a\). När \(y=0\) är \(x=2a\).
+# Triangelns area: \(\dfrac{bh}{2}\)
+$ \frac{1}{2}\cdot2a\cdot\frac{2}{a}=2
+\(a\) förkortas bort, så arean är alltid 2 areaenheter.
+## 3.218
+# Lutningen i \((a, a^2)\) är \(k=2a\)
+$ y-a^2=2a(x-a)\quad\Leftrightarrow\quad y=2ax-a^2
+# På \(y\)-axeln är \(x=0\)
+$ y=2a\cdot0-a^2=-a^2
+# Samma skärningspunkt för \(a\) och \(-a\)
+$ -(-a)^2=-a^2
+Uträkningen gäller oavsett tecken på \(a\). Tangenterna i \((a, a^2)\) och \((-a, a^2)\) möts på \(y\)-axeln.
+## 3.726
+# Tangentens lutning är derivatan: \(f'(x)=9\)
+$ 3x^2-3=9\quad\Leftrightarrow\quad x^2=4\quad\Leftrightarrow\quad x=\pm2
+# Beräkna \(y\)-koordinaterna med \(f(x)\)
+$ f(2)=8-6=2
+$ f(-2)=-8+6=-2
+# Enpunktsformen med \(k=9\)
+$ y-2=9(x-2)\quad\Leftrightarrow\quad y=9x-16
+$ y+2=9(x+2)\quad\Leftrightarrow\quad y=9x+16
+## 2.553
+# En linjär funktion har samma lutning överallt: \(k=2,4\)
+Grafen är en rät linje genom \((3, 4)\).
+# Beräkna \(f(100)\)
+Från \(x=3\) till \(x=100\) är det 97 steg.
+$ f(100)=4+2,4\cdot97=236,8
+Lotta har räknat med 100 steg i stället för 97: \(4+2,4\cdot100=244\).
+= Nej, Lotta har fel. \(f(100)=236,8\).
+## 2.574
+? Skriv \(f(x)=x^2+bx\). Vilket värde ska \(b\) ha för att \(f'(3)\) ska bli 2?
+# Välj en enkel form: \(f(x)=x^2+bx\)
+$ f'(x)=2x+b
+# Villkoret \(f'(3)=2\)
+$ 6+b=2\quad\Leftrightarrow\quad b=-4
+Det finns fler lösningar. Du kan till exempel lägga till en konstant.
+## 3.768
+# Multiplicera ihop två faktorer
+$ (x-a)(x-5a)=x^2-6ax+5a^2
+# Multiplicera med \(x-3a\) och samla termerna
+$ f(x)=x^3-9ax^2+23a^2x-15a^3
+# Derivera med \(a\) som konstant
+$ f'(x)=3x^2-18ax+23a^2
+# Parallella tangenter: jämför \(f'(a)\) och \(f'(5a)\)
+$ f'(a)=3a^2-18a^2+23a^2=8a^2
+$ f'(5a)=75a^2-90a^2+23a^2=8a^2
+Lutningarna är lika, så tangenterna är parallella.
+## 3.771
+# Tangentens lutning är derivatan: \(f'(x)=7\)
+$ 4x-1=7\quad\Leftrightarrow\quad x=2
+# Beräkna \(y\)-koordinaten
+$ f(2)=8-2=6
+# Enpunktsformen: \(y-y_1=k(x-x_1)\)
+$ y-6=7(x-2)\quad\Leftrightarrow\quad y=7x-8
+= Tangeringspunkten är \((2, 6)\) och tangentens ekvation är \(y=7x-8\).
+## 3.774
+# Kalla tangeringspunkten \(\left(t, \frac at\right)\)
+Derivatan är \(y'=-\frac{a}{x^2}\), så lutningen är \(k=-\frac{a}{t^2}\).
+# Enpunktsformen: \(y-y_1=k(x-x_1)\)
+$ y-\frac{a}{t}=-\frac{a}{t^2}(x-t)\quad\Leftrightarrow\quad y=-\frac{ax}{t^2}+\frac{2a}{t}
+# Skärningarna med axlarna
+När \(x=0\) är \(y=\frac{2a}{t}\). När \(y=0\) är \(x=2t\).
+# Triangelns area: \(\dfrac{bh}{2}\)
+$ \frac{1}{2}\cdot2t\cdot\frac{2a}{t}=2a
+\(t\) förkortas bort. Arean är alltså densamma för alla tangeringspunkter.
+## 3.776
+# Lutningen i \((a, a^3)\) är \(k=3a^2\)
+$ y-a^3=3a^2(x-a)\quad\Leftrightarrow\quad y=3a^2x-2a^3
+# Skärningen med \(x\)-axeln: \(y=0\)
+$ 3a^2x=2a^3\quad\Leftrightarrow\quad x=\frac{2a}{3}
+# Triangelns area: \(\dfrac{bh}{2}\)
+Basen är \(a-\frac{2a}{3}=\frac a3\) och höjden är \(a^3\).
+$ \frac{1}{2}\cdot\frac{a}{3}\cdot a^3=\frac{a^4}{6}
+# Arean ska vara \(\dfrac83\)
+$ \frac{a^4}{6}=\frac{8}{3}\quad\Leftrightarrow\quad a^4=16
+Eftersom \(a\gt0\) är \(a=2\).
+= \(a=2\).

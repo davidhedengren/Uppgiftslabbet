@@ -1,0 +1,755 @@
+## 9.19
+? Hur stor är substansmängden? Hur många atomer finns i en mol?
+?a Hur stor är substansmängden? Hur många atomer finns i en mol?
+?b Hur många gånger större massa har spiken än ett gram järn?
+a)
+# Substansmängd: \(n=\frac{m}{M}\)
+$ n=\frac{1,0}{55,85}\approx0,01791~mol
+# Antal atomer: \(N=nN_A\)
+$ N=0,01791\cdot6,022\cdot10^{23}\approx1,08\cdot10^{22}
+b)
+# Antalet atomer är proportionellt mot massan
+Ett gram järn innehåller \(1,078\cdot10^{22}\) atomer.
+$ N=3,5\cdot1,078\cdot10^{22}\approx3,77\cdot10^{22}
+= \(3,77\cdot10^{22}\) atomer.
+
+## 9.20
+? Vilken massa har atomens delar när de är fria? Jämför med atomens massa.
+?a Vilken massa har två väteatomer och två neutroner tillsammans?
+?b Hur många MeV motsvarar 1 u? Hur många nukleoner har kärnan?
+a)
+# Massan av de fria delarna
+Räkna varje proton tillsammans med en elektron som en väteatom. Då stämmer antalet elektroner med heliumatomen.
+$ 2\cdot1,007825+2\cdot1,008665=4,032980~u
+# Massdefekt: \(\Delta m=m_{\text{fria}}-m_{\text{atom}}\)
+$ \Delta m=4,032980-4,002603=0,030377~u
+b)
+# Bindningsenergi: \(E_b=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+Massdefekten är 0,030377 u.
+$ E_b=0,030377\cdot931,5\approx28,30~MeV
+# Bindningsenergi per nukleon: \(\frac{E_b}{A}\)
+$ \frac{28,30}{4}\approx7,07~MeV
+
+## 9.21
+? Hur många elektroner har en neutral atom med 8 protoner?
+?a Hur många elektroner har en neutral atom med 8 protoner?
+?b Jämför antalet protoner med antalet elektroner.
+?c Var i atomen finns elektronerna?
+a)
+# En neutral atom har lika många elektroner som protoner
+Syreatomen har 8 elektroner och förlorar två.
+$ 8-2=6
+b)
+# Laddning: \(Q=ne\)
+Jonen har 8 protoner och 6 elektroner. Den har alltså två positiva elementarladdningar mer än negativa.
+$ Q=2\cdot1,602\cdot10^{-19}\approx3,2\cdot10^{-19}~C
+c)
+# Elektronerna finns utanför kärnan
+Kärnan påverkas inte när elektroner lämnar atomen. Atomen är fortfarande syre-16, men nu en positiv jon.
+
+## 9.206
+? Vad anger atomnumret?
+# En neutral atom har lika många elektroner som protoner
+Atomnumret 11 är antalet protoner. Atomen har därför 11 elektroner.
+
+## 9.207
+? Hur många elektroner hade atomen innan den förlorade en?
+# Neutral atom: antalet elektroner är \(Z\)
+Den neutrala natriumatomen har 11 elektroner. Jonen har en färre.
+$ 11-1=10
+
+## 9.22
+? Hur många kilogram är 1 u? Hur många MeV motsvarar 1 u?
+?a Hur många kilogram är 1 u? Hur många MeV motsvarar 1 u?
+?b Multiplicera massan i u med värdet för 1 u.
+?c Multiplicera massan i u med värdet för 1 u.
+a)
+# Atommassenheten: \(1\ \mathrm u=1,66054\cdot10^{-27}\ \mathrm{kg}\)
+$ m=1,000000\cdot1,66054\cdot10^{-27}=1,66054\cdot10^{-27}~kg
+# Massa och energi: 1 u motsvarar 931,5 MeV
+$ E=1,000000\cdot931,5=931,5~MeV
+b)
+# Atommassenheten: \(1\ \mathrm u=1,66054\cdot10^{-27}\ \mathrm{kg}\)
+$ m=0,030000\cdot1,66054\cdot10^{-27}=4,98162\cdot10^{-29}~kg
+# Massa och energi: 1 u motsvarar 931,5 MeV
+$ E=0,030000\cdot931,5\approx27,95~MeV
+c)
+# Atommassenheten: \(1\ \mathrm u=1,66054\cdot10^{-27}\ \mathrm{kg}\)
+$ m=4,002602\cdot1,66054\cdot10^{-27}\approx6,64648\cdot10^{-27}~kg
+# Massa och energi: 1 u motsvarar 931,5 MeV
+$ E=4,002602\cdot931,5\approx3 728~MeV
+= \(6,64648\cdot10^{-27}\) kg och cirka 3 728 MeV.
+
+## 9.31
+? Vilken massa har deuteriumatomens delar när de är fria?
+?a Vilken massa har en väteatom? Vilken massa har en neutron?
+?b Jämför de fria delarnas massa med atomens massa.
+?c Hur många MeV motsvarar 1 u?
+?d Hur många nukleoner har kärnan?
+a)
+# Massan av de fria delarna
+Väteatomens massa räknar med både protonen och elektronen.
+$ 1,007825+1,008665=2,016490~u
+b)
+# Massdefekt: \(\Delta m=m_{\text{fria}}-m_{\text{atom}}\)
+De fria delarna har tillsammans massan 1,007825 + 1,008665 = 2,016490 u.
+$ \Delta m=2,016490-2,014102=0,002388~u
+c)
+# Bindningsenergi: \(E_b=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+Massdefekten är 0,002388 u.
+$ E_b=0,002388\cdot931,5\approx2,224~MeV
+d)
+# Bindningsenergi per nukleon: \(\frac{E_b}{A}\)
+Kärnan har en proton och en neutron, alltså 2 nukleoner. Bindningsenergin är 2,224 MeV.
+$ \frac{2,224}{2}=1,112~MeV
+
+## 9.32
+? Hur många MeV motsvarar 1 u?
+?a Hur många MeV motsvarar 1 u?
+?b Hur många kilogram är 1 u?
+?c Hur många nukleoner ska dela på energin?
+a)
+# Bindningsenergi: \(E_b=\Delta m\cdot931,5\ \mathrm{MeV/u}\), lös ut \(\Delta m\)
+$ \Delta m=\frac{492}{931,5}\approx0,5282~u
+b)
+# Från u till kilogram: \(1\ \mathrm u=1,66054\cdot10^{-27}\ \mathrm{kg}\)
+Massdefekten är 0,52818 u.
+$ \Delta m=0,52818\cdot1,66054\cdot10^{-27}\approx8,77\cdot10^{-28}~kg
+c)
+# Bindningsenergi per nukleon: \(\frac{E_b}{A}\)
+$ \frac{492}{56}\approx8,79~MeV
+
+## 9.33
+? Vad skulle krävas för att dela kärnan i fria protoner och neutroner?
+?a Vad skulle krävas för att dela kärnan i fria protoner och neutroner?
+?b Blir nukleonerna hårdare eller lösare bundna när lätta kärnor slås ihop?
+?c Blir nukleonerna hårdare eller lösare bundna när en tung kärna klyvs?
+a)
+# Bindningsenergi per nukleon: \(\frac{E_b}{A}\)
+Bindningsenergin är den energi som krävs för att dela kärnan i fria protoner och neutroner. Ju högre värde per nukleon, desto hårdare sitter nukleonerna.
+b)
+# Lätta kärnor slås ihop
+Den nya kärnan ligger närmare järn och har högre bindningsenergi per nukleon. Antalet nukleoner är detsamma, så den totala bindningsenergin ökar. Skillnaden frigörs.
+c)
+# En tung kärna klyvs
+De två mindre kärnorna ligger närmare järn och har högre bindningsenergi per nukleon. Den totala bindningsenergin ökar, och skillnaden frigörs.
+
+## 9.34
+? Atomnumret är antalet protoner. Vad är masstalet?
+?a Vad anger atomnumret, och vad anger masstalet?
+?b Vad anger atomnumret, och vad anger masstalet?
+?c Vad anger atomnumret, och vad anger masstalet?
+?d Vad anger atomnumret, och vad anger masstalet?
+d a b c d
+a)
+# Antal neutroner: \(N=A-Z\)
+Atomnumret 6 ger 6 protoner. En neutral atom har lika många elektroner.
+$ N=14-6=8
+b)
+# Antal neutroner: \(N=A-Z\)
+Atomnumret 11 ger 11 protoner. En neutral atom har lika många elektroner.
+$ N=23-11=12
+c)
+# Antal neutroner: \(N=A-Z\)
+Atomnumret 27 ger 27 protoner. En neutral atom har lika många elektroner.
+$ N=60-27=33
+d)
+# Antal neutroner: \(N=A-Z\)
+Atomnumret 92 ger 92 protoner. En neutral atom har lika många elektroner.
+$ N=235-92=143
+e)
+# Nuklidbeteckning \({}^A_Z\mathrm X\)
+Det övre talet är masstalet och det undre är atomnumret. Neutronantalet får man genom att räkna ut \(A-Z\).
+
+## 9.35
+? Vilken massa har atomens delar när de är fria? Jämför med atomens massa.
+?a Räkna med två väteatomer och två neutroner. Hur många nukleoner är det?
+?b Uran har atomnumret 92. Hur många neutroner har kärnan?
+a)
+# Massdefekt: \(\Delta m=m_{\text{fria}}-m_{\text{atom}}\)
+Räkna varje proton tillsammans med en elektron som en väteatom.
+$ 2\cdot1,007825+2\cdot1,008665=4,032980~u
+$ \Delta m=4,032980-4,002602=0,030378~u
+# Bindningsenergi: \(E_b=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+$ E_b=0,030378\cdot931,5\approx28,30~MeV
+# Bindningsenergi per nukleon: \(\frac{E_b}{A}\)
+$ \frac{28,30}{4}\approx7,07~MeV
+b)
+# Massdefekt: \(\Delta m=m_{\text{fria}}-m_{\text{atom}}\)
+Uran-238 har 92 protoner och 238 − 92 = 146 neutroner.
+$ 92\cdot1,007825+146\cdot1,008665=239,984990~u
+$ \Delta m=239,984990-238,050788=1,934202~u
+# Bindningsenergi: \(E_b=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+$ E_b=1,934202\cdot931,5\approx1 801,7~MeV
+# Bindningsenergi per nukleon: \(\frac{E_b}{A}\)
+$ \frac{1 801,7}{238}\approx7,57~MeV
+# Jämför kärnorna
+Helium-4 har 7,07 MeV per nukleon. Uran-238 har alltså störst bindningsenergi per nukleon.
+=d 7,57 MeV per nukleon.
+
+## 9.218
+? Hur många nukleoner ska dela på energin?
+# Bindningsenergi per nukleon: \(\frac{E_b}{A}\)
+$ \frac{92,16}{12}=7,68~MeV
+
+## 9.36
+? Vad anger atomnumret, och vad anger masstalet?
+?a Alla är syre. Hur många protoner har då varje kärna?
+?b Jämför antalet protoner och antalet neutroner.
+?c Vilka partiklar i atomen bestämmer de kemiska egenskaperna?
+a)
+# Antal neutroner: \(N=A-Z\)
+Syre har atomnumret 8, så alla tre kärnorna har 8 protoner.
+$ 16-8=8
+$ 17-8=9
+$ 18-8=10
+b)
+# Isotoper har samma antal protoner men olika antal neutroner
+Alla tre har 8 protoner och är därför syre. Neutronantalen är 8, 9 och 10.
+c)
+# Elektronerna bestämmer de kemiska egenskaperna
+Atomerna är neutrala och har 8 protoner. Alla tre har därför 8 elektroner, ordnade på samma sätt.
+
+## 9.219
+? Energin gäller en nukleon. Hur många nukleoner har kärnan?
+# Bindningsenergi: \(E_b=A\cdot\frac{E_b}{A}\)
+$ E_b=16\cdot7,98\approx127,7~MeV
+
+## 9.220
+? Hur många nukleoner ska dela på energin?
+# Bindningsenergi per nukleon: \(\frac{E_b}{A}\)
+$ \frac{492,2}{56}\approx8,79~MeV
+
+## 9.40
+? Alla har en proton. Vad skiljer kärnorna åt?
+?a Alla har en proton. Vad skiljer kärnorna åt?
+?b Det övre talet är masstalet. Hur många av nukleonerna är neutroner?
+?c Vilka partiklar i atomen bestämmer de kemiska egenskaperna?
+a)
+# Isotoper har samma antal protoner men olika antal neutroner
+Alla tre har en proton och är därför väte, men masstalen är olika.
+b)
+# Antal neutroner: \(N=A-Z\)
+$ 1-1=0
+$ 2-1=1
+$ 3-1=2
+c)
+# Elektronerna bestämmer de kemiska egenskaperna
+Neutrala väteatomer har en proton och därför en elektron, oavsett antalet neutroner.
+
+## 9.221
+? Hur många nukleoner ska dela på energin?
+# Bindningsenergi per nukleon: \(\frac{E_b}{A}\)
+$ \frac{28,28}{4}=7,07~MeV
+
+## 9.59
+? Hur många kilogram är 1 u?
+?a Hur många kilogram är 1 u?
+?b Jämför talen när massan skrivs i kilogram och i u.
+a)
+# Atommassenheten: \(1\ \mathrm u=1,66054\cdot10^{-27}\ \mathrm{kg}\)
+$ m=12,000\cdot1,66054\cdot10^{-27}\approx1,993\cdot10^{-26}~kg
+b)
+# Enheten u är anpassad till atomer
+En atom har en mycket liten massa i kilogram. I enheten u blir massan nära masstalet, till exempel 1, 12 eller 56. En u är en tolftedel av massan hos en kol-12-atom.
+
+## 9.222
+? Hur många nukleoner ska dela på energin?
+# Bindningsenergi per nukleon: \(\frac{E_b}{A}\)
+$ \frac{104,7}{14}\approx7,48~MeV
+
+## 9.60
+? Atomnumret är antalet protoner. Vad är masstalet?
+?a Vad anger atomnumret?
+?b Masstalet är 90. Hur många av nukleonerna är neutroner?
+?c Atomen är neutral. Vad gäller då för antalet elektroner?
+a)
+# Atomnumret är antalet protoner
+Strontium har atomnumret 38.
+b)
+# Antal neutroner: \(N=A-Z\)
+$ N=90-38=52
+c)
+# En neutral atom har lika många elektroner som protoner
+Kärnan har 38 protoner, så atomen har 38 elektroner.
+
+## 9.225
+? Isotoper av samma grundämne har lika många protoner. Jämför masstalen.
+# Antal neutroner: \(N=A-Z\)
+Båda kärnorna har lika många protoner. Hela skillnaden i masstal är därför neutroner.
+$ 37-35=2
+= Klor-37 har 2 fler neutroner.
+
+## 9.61
+? Atomnumret är antalet protoner. Vad är masstalet?
+?a Hur många nukleoner har kärnan? Hur många av dem är protoner?
+?b Vilken massa har tre väteatomer och fyra neutroner tillsammans?
+?c Hur många MeV motsvarar 1 u? Hur många nukleoner har kärnan?
+a)
+# Antal neutroner: \(N=A-Z\)
+Kärnan har 3 protoner och 7 nukleoner.
+$ N=7-3=4
+b)
+# Massan av de fria delarna
+Räkna varje proton tillsammans med en elektron som en väteatom.
+$ 3\cdot1,007825+4\cdot1,008665=7,058135~u
+# Massdefekt: \(\Delta m=m_{\text{fria}}-m_{\text{atom}}\)
+$ \Delta m=7,058135-7,016003=0,042132~u
+c)
+# Bindningsenergi: \(E_b=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+Massdefekten är 0,042132 u.
+$ E_b=0,042132\cdot931,5\approx39,25~MeV
+# Bindningsenergi per nukleon: \(\frac{E_b}{A}\)
+$ \frac{39,25}{7}\approx5,61~MeV
+
+## 9.227
+? Räkna ut skillnaden mellan de två värdena.
+# Skillnaden i bindningsenergi per nukleon, \(\frac{E_b}{A}\)
+$ 8,55-7,07=1,48~MeV
+Nukleonerna sitter alltså hårdare i kalciumkärnan än i heliumkärnan.
+
+## 9.62
+? Atomnumret är antalet protoner. Vad är masstalet?
+?a Hur många nukleoner har kärnan? Hur många av dem är protoner?
+?b Vilken massa har 26 väteatomer och 30 neutroner tillsammans?
+?c Hur många MeV motsvarar 1 u? Hur många nukleoner har kärnan?
+a)
+# Antal neutroner: \(N=A-Z\)
+$ N=56-26=30
+b)
+# Massan av de fria delarna
+Räkna varje proton tillsammans med en elektron som en väteatom.
+$ 26\cdot1,007825+30\cdot1,008665=56,463400~u
+# Massdefekt: \(\Delta m=m_{\text{fria}}-m_{\text{atom}}\)
+$ \Delta m=56,463400-55,934936=0,528464~u
+c)
+# Bindningsenergi: \(E_b=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+Massdefekten är 0,528464 u.
+$ E_b=0,528464\cdot931,5\approx492,3~MeV
+# Bindningsenergi per nukleon: \(\frac{E_b}{A}\)
+$ \frac{492,3}{56}\approx8,79~MeV
+
+## 9.63
+? Atomnumret är antalet protoner. Vad är masstalet?
+?a Hur många nukleoner har kärnan? Hur många av dem är protoner?
+?b Hur många nukleoner har kärnan? Hur många av dem är protoner?
+?c Hur många nukleoner har kärnan? Hur många av dem är protoner?
+?d Hur många nukleoner har kärnan? Hur många av dem är protoner?
+d a b c d
+a)
+# Antal neutroner: \(N=A-Z\)
+$ N=14-6=8
+b)
+# Antal neutroner: \(N=A-Z\)
+$ N=40-19=21
+c)
+# Antal neutroner: \(N=A-Z\)
+$ N=131-53=78
+d)
+# Antal neutroner: \(N=A-Z\)
+$ N=137-55=82
+e)
+# Skillnaden mellan neutroner och protoner: \(N-Z\)
+Kol-14:
+$ 8-6=2
+Kalium-40:
+$ 21-19=2
+Jod-131:
+$ 78-53=25
+Cesium-137:
+$ 82-55=27
+
+## 9.231
+? Isotoper av samma grundämne har lika många protoner. Jämför masstalen.
+# Antal neutroner: \(N=A-Z\)
+Båda kärnorna har lika många protoner. Hela skillnaden i masstal är därför neutroner.
+$ 238-235=3
+
+## 9.64
+? Vad anger det övre talet, och vad anger det undre?
+?a Vad anger det övre talet, och vad anger det undre?
+?b Hur många av nukleonerna är neutroner?
+?c Hur många nukleoner har kärnan?
+a)
+# Nuklidbeteckning \({}^A_Z\mathrm X\): masstalet är \(A=Z+N\)
+Masstalet 207 är antalet protoner och neutroner tillsammans. Atomnumret 82 är antalet protoner.
+b)
+# Antal neutroner: \(N=A-Z\)
+$ N=207-82=125
+c)
+# Masstalet: \(A=Z+N\)
+$ A=82+126=208
+Atomnumret 82 är bly.
+
+## 9.232
+? Hur stor är hela kärnans bindningsenergi?
+# Bindningsenergi: \(E_b=A\cdot\frac{E_b}{A}\)
+$ E_b=16\cdot7,98=127,68~MeV
+# Bindningsenergi: \(E_b=\Delta m\cdot931,5\ \mathrm{MeV/u}\), lös ut \(\Delta m\)
+$ \Delta m=\frac{127,68}{931,5}\approx0,1371~u
+
+## 9.233
+? Vilken massa har en fri proton och en fri neutron tillsammans?
+# Massdefekt: \(\Delta m=m_{\text{fria}}-m_{\text{kärna}}\)
+Här är kärnans massa given, så räkna med protonens massa.
+$ 1,007276+1,008665=2,015941~u
+$ \Delta m=2,015941-2,013553=0,002388~u
+# Bindningsenergi: \(E_b=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+$ E_b=0,002388\cdot931,5\approx2,224~MeV
+
+## 9.65
+? Hur stor är den totala bindningsenergin före och efter?
+?a Hur stor är den totala bindningsenergin för de fyra nukleonerna före och efter?
+?b Hur mycket ökar bindningsenergin för varje nukleon?
+?c Vad händer med den totala bindningsenergin i de två processerna?
+a)
+# Den totala bindningsenergin: \(E_b=A\cdot\frac{E_b}{A}\)
+Två deuteriumkärnor har 4 nukleoner, precis som helium-4.
+$ 4\cdot1,11=4,44~MeV
+$ 4\cdot7,07=28,28~MeV
+# Den ökade bindningsenergin frigörs
+$ 28,28-4,44=23,84~MeV
+b)
+# Ökningen av \(\frac{E_b}{A}\)
+$ 8,50-7,57=0,93~MeV
+# Den ökade bindningsenergin frigörs
+Alla 238 nukleoner blir hårdare bundna.
+$ 238\cdot0,93\approx221~MeV
+c)
+# Den totala bindningsenergin ökar i båda processerna
+Bindningsenergin per nukleon är störst för medelstora kärnor nära järn. Dit kommer man både när lätta kärnor slås ihop och när en tung kärna klyvs.
+
+## 9.234
+? Hur mycket energi frigörs från en enda kärna? Hur många kärnor är en mol?
+# Energin från en kärna
+$ 56\cdot0,85=47,6~MeV
+$ 47,6\cdot1,602\cdot10^{-13}\approx7,626\cdot10^{-12}~J
+# Energin från en mol: \(E=N_A\cdot E_1\)
+$ E=6,022\cdot10^{23}\cdot7,626\cdot10^{-12}\approx4,59\cdot10^{12}~J
+
+## 9.66
+? Räkna ut radien i meter innan du räknar ut volymen.
+?a Räkna ut radien i meter innan du räknar ut volymen.
+?b Hur många kilogram är 1 u? Hur hänger densitet, massa och volym ihop?
+?c Dela kärnans densitet med järnets densitet.
+a)
+# Kärnans radie: \(r=1,2\cdot A^{1/3}\) fm
+$ r=1,2\cdot56^{1/3}\approx4,591~fm
+# Klotets volym: \(V=\frac{4\pi r^3}{3}\)
+Radien är \(4,591\cdot10^{-15}\) m.
+$ V=\frac{4\pi\cdot(4,591\cdot10^{-15})^3}{3}\approx4,05\cdot10^{-43}~m^3
+b)
+# Från u till kilogram: \(1\ \mathrm u=1,66054\cdot10^{-27}\ \mathrm{kg}\)
+$ m=55,935\cdot1,66054\cdot10^{-27}\approx9,29\cdot10^{-26}~kg
+# Densitet: \(\rho=\frac{m}{V}\)
+Radien \(1,2\cdot56^{1/3}\approx4,591\) fm ger volymen \(4,053\cdot10^{-43}\) m³.
+$ \rho=\frac{9,288\cdot10^{-26}}{4,053\cdot10^{-43}}\approx2,29\cdot10^{17}~kg/m^3
+c)
+# Jämför densiteterna
+Järnets densitet är 7 870 kg/m³.
+$ \frac{2,29\cdot10^{17}}{7 870}\approx2,91\cdot10^{13}
+# Var massan finns
+Kärnan är alltså mycket tätare än atomen som helhet. Det mesta av atomens volym innehåller bara elektroner, som har mycket liten massa.
+
+## 9.235
+? Är den bundna kärnan lättare eller tyngre än de fria partiklarna?
+# Bindningsenergi: \(E_b=A\cdot\frac{E_b}{A}\)
+$ E_b=12\cdot7,68=92,16~MeV
+# Massdefekten i u
+$ \Delta m=\frac{92,16}{931,5}\approx0,098937~u
+# Kärnans massa: \(m_{\text{kärna}}=m_{\text{fria}}-\Delta m\)
+$ 6\cdot1,007276+6\cdot1,008665=12,095646~u
+$ m=12,095646-0,098937=11,996709~u
+
+## 9.236
+? Vilken massa har partiklarna när de är fria? Jämför med kärnans massa.
+# Massdefekt: \(\Delta m=m_{\text{fria}}-m_{\text{kärna}}\)
+Här är kärnans massa given, så räkna med protonens massa.
+$ 2\cdot1,007276+2\cdot1,008665=4,031882~u
+$ \Delta m=4,031882-4,001506=0,030376~u
+# Bindningsenergi: \(E_b=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+$ E_b=0,030376\cdot931,5\approx28,30~MeV
+# Bindningsenergi per nukleon: \(\frac{E_b}{A}\)
+$ \frac{28,30}{4}\approx7,07~MeV
+
+## 9.67
+? Räkna ut skillnaden mellan antalet neutroner och antalet protoner.
+?a Räkna ut skillnaden mellan antalet neutroner och antalet protoner.
+?b Vilken kraft verkar bara på mycket korta avstånd? Vilken laddning har protonerna?
+?c Vilka krafter påverkar en neutron i kärnan?
+a)
+# Skillnaden: \(N-Z\)
+$ 126-82=44
+b)
+# Två krafter i kärnan
+Den starka kärnkraften verkar mellan alla nukleoner på mycket korta avstånd och håller ihop kärnan. Protonerna är positivt laddade och stöter bort varandra med den elektriska kraften.
+c)
+# Neutronen binder men stöter inte bort
+Neutronen är oladdad. Den dras till sina grannar av den starka kärnkraften men ökar inte den elektriska bortstötningen. I en tung kärna med många protoner behövs därför extra neutroner.
+
+## 9.237
+? Hur stor är hela bindningsenergin för varje kärna?
+# Bindningsenergi: \(E_b=A\cdot\frac{E_b}{A}\)
+Kärna X:
+$ 20\cdot7,9=158~MeV
+Kärna Y:
+$ 56\cdot8,7=487,2~MeV
+# Skillnaden
+$ 487,2-158=329,2~MeV
+
+## 9.238
+? Hur stor är massdefekten? Vad ska den jämföras med?
+# Massdefekt: \(\Delta m=m_{\text{fria}}-m_{\text{kärna}}\)
+$ \Delta m=4,031882-4,001506=0,030376~u
+# Andelen är delen genom det hela
+$ \frac{0,030376}{4,031882}\approx0,00753
+
+## 9.68
+? Vilken massa har atomens delar när de är fria? Jämför med atomens massa.
+# Massdefekt: \(\Delta m=m_{\text{fria}}-m_{\text{atom}}\)
+Räkna varje proton tillsammans med en elektron som en väteatom.
+$ 6\cdot1,007825+6\cdot1,008665=12,098940~u
+$ \Delta m=12,098940-12,0=0,098940~u
+# Bindningsenergi: \(E_b=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+$ E_b=0,098940\cdot931,5\approx92,16~MeV
+# Bindningsenergi per nukleon: \(\frac{E_b}{A}\)
+$ \frac{92,16}{12}=7,68~MeV
+
+## 9.239
+? Vilken massa har partiklarna när de är fria? Jämför med kärnans massa.
+# Massdefekt: \(\Delta m=m_{\text{fria}}-m_{\text{kärna}}\)
+Här är kärnans massa given, så räkna med protonens massa.
+$ 92\cdot1,007276+146\cdot1,008665=239,934482~u
+$ \Delta m=239,934482-238,000280=1,934202~u
+# Bindningsenergi: \(E_b=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+$ E_b=1,934202\cdot931,5\approx1 801,7~MeV
+# Bindningsenergi per nukleon: \(\frac{E_b}{A}\)
+Kärnan har 92 + 146 = 238 nukleoner.
+$ \frac{1 801,7}{238}\approx7,57~MeV
+
+## 9.240
+? Hur stor är hela kärnans bindningsenergi?
+# Bindningsenergi: \(E_b=A\cdot\frac{E_b}{A}\)
+$ E_b=235\cdot7,59=1 783,65~MeV
+# Bindningsenergi: \(E_b=\Delta m\cdot931,5\ \mathrm{MeV/u}\), lös ut \(\Delta m\)
+$ \Delta m=\frac{1 783,65}{931,5}\approx1,91~u
+
+## 9.245
+? Neutral betyder att den totala laddningen är noll. Vilka partiklar är laddade?
+# En neutral atom har lika många elektroner som protoner
+Protonerna är positiva och elektronerna negativa, med lika stor laddning. Den totala laddningen blir noll när antalen är lika.
+
+## 9.389
+? Lägg ihop massorna av de fria delarna.
+?a Lägg ihop massorna av de fria delarna.
+?b Jämför de fria delarnas massa med atomens massa.
+?c Hur många MeV motsvarar 1 u?
+a)
+# Massan av de fria delarna
+$ 4\cdot1,0078250+3\cdot1,0086649=7,0572947~u
+= 7,0573 u.
+b)
+# Massdefekt: \(\Delta m=m_{\text{fria}}-m_{\text{atom}}\)
+De fria delarna har tillsammans massan 7,0572947 u.
+$ \Delta m=7,0572947-7,0169287=0,0403660~u
+c)
+# Bindningsenergi: \(E_b=\Delta m\cdot931,49\ \mathrm{MeV/u}\)
+Massdefekten är 0,0403660 u.
+$ E_b=0,0403660\cdot931,49\approx37,6~MeV
+
+## 9.390
+? Vilken massa har atomens delar när de är fria? Jämför med atomens massa.
+# Massdefekt: \(\Delta m=m_{\text{fria}}-m_{\text{atom}}\)
+Räkna varje proton tillsammans med en elektron som en väteatom.
+$ 5\cdot1,0078250+7\cdot1,0086649=12,0997793~u
+$ \Delta m=12,0997793-12,0143527=0,0854266~u
+# Bindningsenergi: \(E_b=\Delta m\cdot931,49\ \mathrm{MeV/u}\)
+$ E_b=0,0854266\cdot931,49\approx79,6~MeV
+
+## 9.391
+? Vilken massa har atomens delar när de är fria? Jämför med atomens massa.
+?a Vilken massa har två väteatomer och en neutron tillsammans?
+?b Vilken massa har en väteatom och två neutroner tillsammans?
+a)
+# Massan av de fria delarna
+Räkna varje proton tillsammans med en elektron som en väteatom.
+$ 2\cdot1,0078250+1,0086649=3,0243149~u
+# Massdefekt: \(\Delta m=m_{\text{fria}}-m_{\text{atom}}\)
+$ \Delta m=3,0243149-3,0160293=0,0082856~u
+b)
+# Massan av de fria delarna
+Räkna varje proton tillsammans med en elektron som en väteatom.
+$ 1,0078250+2\cdot1,0086649=3,0251548~u
+# Massdefekt: \(\Delta m=m_{\text{fria}}-m_{\text{atom}}\)
+$ \Delta m=3,0251548-3,0160493=0,0091055~u
+
+## 9.392
+? Är den bundna atomen lättare eller tyngre än de fria delarna?
+# Massan av de fria delarna
+Räkna varje proton tillsammans med en elektron som en väteatom.
+$ 11\cdot1,0078250+10\cdot1,0086649=21,1727240~u
+# Atomens massa: \(m_{\text{atom}}=m_{\text{fria}}-\Delta m\)
+$ m=21,1727240-0,17507\approx20,9977~u
+
+## 9.393
+? Vilken massa har atomens delar när de är fria? Jämför med atomens massa.
+?a Vilken massa har åtta väteatomer och åtta neutroner tillsammans?
+?b Hur många MeV motsvarar 1 u?
+a)
+# Massan av de fria delarna
+Räkna varje proton tillsammans med en elektron som en väteatom.
+$ 8\cdot1,0078250+8\cdot1,0086649=16,1319192~u
+# Massdefekt: \(\Delta m=m_{\text{fria}}-m_{\text{atom}}\)
+$ \Delta m=16,1319192-15,9949146=0,1370046~u
+b)
+# Bindningsenergi: \(E_b=\Delta m\cdot931,49\ \mathrm{MeV/u}\)
+Massdefekten är 0,137005 u.
+$ E_b=0,137005\cdot931,49\approx127,6~MeV
+
+## 9.394
+? Vilken massa har atomens delar när de är fria? Jämför med atomens massa.
+?a Vilken massa har tre väteatomer och tre neutroner tillsammans?
+?b Hur många nukleoner ska dela på energin?
+a)
+# Massdefekt: \(\Delta m=m_{\text{fria}}-m_{\text{atom}}\)
+Räkna varje proton tillsammans med en elektron som en väteatom.
+$ 3\cdot1,0078250+3\cdot1,0086649=6,0494697~u
+$ \Delta m=6,0494697-6,0151229=0,0343468~u
+# Bindningsenergi: \(E_b=\Delta m\cdot931,49\ \mathrm{MeV/u}\)
+$ E_b=0,0343468\cdot931,49\approx31,99~MeV
+b)
+# Bindningsenergi per nukleon: \(\frac{E_b}{A}\)
+Bindningsenergin är cirka 32,0 MeV.
+$ \frac{32,0}{6}\approx5,33~MeV
+
+## 9.395
+? Vilken massa har atomens delar när de är fria? Jämför med atomens massa.
+?a Vilken massa har 82 väteatomer och 124 neutroner tillsammans?
+?b Hur många nukleoner ska dela på energin?
+a)
+# Massdefekt: \(\Delta m=m_{\text{fria}}-m_{\text{atom}}\)
+Räkna varje proton tillsammans med en elektron som en väteatom.
+$ 82\cdot1,0078250+124\cdot1,0086649=207,7160976~u
+$ \Delta m=207,7160976-205,9744653=1,7416323~u
+# Bindningsenergi: \(E_b=\Delta m\cdot931,49\ \mathrm{MeV/u}\)
+$ E_b=1,7416323\cdot931,49\approx1 622~MeV
+b)
+# Bindningsenergi per nukleon: \(\frac{E_b}{A}\)
+Bindningsenergin är 1 622,3 MeV.
+$ \frac{1 622,3}{206}\approx7,88~MeV
+= 7,88 MeV per nukleon.
+
+## 9.396
+? Vilken massa har atomens delar när de är fria? Jämför med atomens massa.
+# Massdefekt: \(\Delta m=m_{\text{fria}}-m_{\text{atom}}\)
+Räkna varje proton tillsammans med en elektron som en väteatom.
+$ 26\cdot1,0078250+30\cdot1,0086649=56,4633970~u
+$ \Delta m=56,4633970-55,9349363=0,5284607~u
+# Bindningsenergi: \(E_b=\Delta m\cdot931,49\ \mathrm{MeV/u}\)
+$ E_b=0,5284607\cdot931,49\approx492,3~MeV
+# Bindningsenergi per nukleon: \(\frac{E_b}{A}\)
+$ \frac{492,3}{56}\approx8,79~MeV
+
+## 9.397
+? Hur stor är massdefekten? Är atomen lättare eller tyngre än de fria delarna?
+# Massdefekten i u
+Bindningsenergin 1,118 GeV är 1 118 MeV.
+$ \Delta m=\frac{1 118}{931,49}\approx1,200228~u
+# Massan av de fria delarna
+Räkna varje proton tillsammans med en elektron som en väteatom.
+$ 54\cdot1,0078250+79\cdot1,0086649=134,1070771~u
+# Atomens massa: \(m_{\text{atom}}=m_{\text{fria}}-\Delta m\)
+$ m=134,1070771-1,200228\approx132,907~u
+
+## 9.398
+? Är delarna tillsammans lättare eller tyngre än kväve-14-atomen?
+?a Är kväve-13 och en neutron tillsammans lättare eller tyngre än kväve-14?
+?b Är kol-13 och en väteatom tillsammans lättare eller tyngre än kväve-14?
+a)
+# Massökningen: \(\Delta m=m_{\text{efter}}-m_{\text{före}}\)
+Delarna har större massa än kväve-14-atomen, så energi måste tillföras.
+$ 13,0057386+1,0086649=14,0144035~u
+$ \Delta m=14,0144035-14,0030740=0,0113295~u
+# Massa och energi: \(E=\Delta m\cdot931,49\ \mathrm{MeV/u}\)
+$ E=0,0113295\cdot931,49\approx10,55~MeV
+b)
+# Massökningen: \(\Delta m=m_{\text{efter}}-m_{\text{före}}\)
+Räkna protonen som en väteatom. Då är det 7 elektroner både före och efter.
+$ 13,0033548+1,0078250=14,0111798~u
+$ \Delta m=14,0111798-14,0030740=0,0081058~u
+# Massa och energi: \(E=\Delta m\cdot931,49\ \mathrm{MeV/u}\)
+$ E=0,0081058\cdot931,49\approx7,55~MeV
+
+## 9.399
+? Vilken massa har atomens delar när de är fria? Jämför med atomens massa.
+?a Vilken massa har åtta väteatomer och sju neutroner tillsammans?
+?b Vilken massa har sju väteatomer och åtta neutroner tillsammans?
+a)
+# Massdefekt: \(\Delta m=m_{\text{fria}}-m_{\text{atom}}\)
+Räkna varje proton tillsammans med en elektron som en väteatom.
+$ 8\cdot1,0078250+7\cdot1,0086649=15,1232543~u
+$ \Delta m=15,1232543-15,0030656=0,1201887~u
+# Bindningsenergi: \(E_b=\Delta m\cdot931,49\ \mathrm{MeV/u}\)
+$ E_b=0,1201887\cdot931,49\approx112,0~MeV
+b)
+# Massdefekt: \(\Delta m=m_{\text{fria}}-m_{\text{atom}}\)
+Räkna varje proton tillsammans med en elektron som en väteatom.
+$ 7\cdot1,0078250+8\cdot1,0086649=15,1240942~u
+$ \Delta m=15,1240942-15,0001089=0,1239853~u
+# Bindningsenergi: \(E_b=\Delta m\cdot931,49\ \mathrm{MeV/u}\)
+$ E_b=0,1239853\cdot931,49\approx115,5~MeV
+
+## 9.400
+? Är två litium-7-atomer tillsammans lättare eller tyngre än kol-14-atomen?
+# Massökningen: \(\Delta m=m_{\text{efter}}-m_{\text{före}}\)
+Två litiumatomer har 6 elektroner tillsammans, precis som kolatomen. De har större massa, så energi måste tillföras.
+$ \Delta m=2\cdot7,0160034-14,0032420=0,0287648~u
+# Massa och energi: \(E=\Delta m\cdot931,49\ \mathrm{MeV/u}\)
+$ E=0,0287648\cdot931,49\approx26,8~MeV
+
+## 9.570
+? Räkna med väteatomer i stället för protoner. Då stämmer antalet elektroner.
+# Massdefekt: \(\Delta m=m_{\text{fria}}-m_{\text{atom}}\)
+Räkna varje proton tillsammans med en elektron som en väteatom.
+$ 3\cdot1,007825+4\cdot1,008665=7,058135~u
+$ \Delta m=7,058135-7,016004=0,042131~u
+# Bindningsenergi: \(E_b=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+$ E_b=0,042131\cdot931,5\approx39,25~MeV
+# Bindningsenergi per nukleon: \(\frac{E_b}{A}\)
+$ \frac{39,25}{7}\approx5,61~MeV
+
+## 9.571
+? Vilken massa har atomens delar när de är fria? Jämför med atomens massa.
+# Massdefekt: \(\Delta m=m_{\text{fria}}-m_{\text{atom}}\)
+Räkna varje proton tillsammans med en elektron som en väteatom.
+$ 8\cdot1,007825+8\cdot1,008665=16,131920~u
+$ \Delta m=16,131920-15,994915=0,137005~u
+# Bindningsenergi: \(E_b=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+$ E_b=0,137005\cdot931,5\approx128~MeV
+
+## 9.572
+? Hur stor är hela bindningsenergin? Vilken massdefekt motsvarar den?
+# Bindningsenergi: \(E_b=A\cdot\frac{E_b}{A}\)
+$ E_b=20\cdot8,03=160,6~MeV
+# Massdefekten i u
+$ \Delta m=\frac{160,6}{931,5}\approx0,17241~u
+# Atomens massa: \(m_{\text{atom}}=m_{\text{fria}}-\Delta m\)
+$ 10\cdot1,007825+10\cdot1,008665=20,16490~u
+$ m=20,16490-0,17241=19,99249~u
+
+## 9.574
+? Är kol-12 och en neutron tillsammans lättare eller tyngre än kol-13?
+# Massökningen: \(\Delta m=m_{\text{efter}}-m_{\text{före}}\)
+Delarna har större massa än kol-13-atomen, så energi måste tillföras.
+$ \Delta m=12,000000+1,008665-13,003355=0,005310~u
+# Massa och energi: \(E=\Delta m\cdot931,5\ \mathrm{MeV/u}\)
+$ E=0,005310\cdot931,5\approx4,95~MeV
+= 4,95 MeV.
+
+## 9.575
+? Hur mycket ökar bindningsenergin per nukleon? Hur många nukleoner finns det?
+# Ökningen av \(\frac{E_b}{A}\)
+$ 8,40-7,59=0,81~MeV
+# Frigjord energi: \(E=A\cdot\Delta\!\left(\frac{E_b}{A}\right)\)
+Alla 235 nukleoner blir hårdare bundna.
+$ E=235\cdot0,81\approx190~MeV

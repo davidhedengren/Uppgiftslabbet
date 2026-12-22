@@ -1,0 +1,480 @@
+## 2.21
+# Horisontell tangent: \(f'(x)=0\)
+$ f'(x)=3x^2-12x+9
+# Dela med 3 och lös med pq-formeln
+$ x^2-4x+3=0\quad\Rightarrow\quad x=2\pm\sqrt{4-3}=2\pm1
+Tangenten är horisontell för \(x=1\) och \(x=3\).
+# Beräkna \(y\)-koordinaterna med \(f(x)\)
+$ f(1)=1-6+9+1=5
+$ f(3)=27-54+27+1=1
+# Kontrollera i ett digitalt verktyg
+Rita grafen till \(f\) och markera extrempunkterna. De ska ligga i \((1, 5)\) och \((3, 1)\).
+= \(x=1\) och \(x=3\). Punkterna är \((1, 5)\) och \((3, 1)\).
+## 2.311
+? Hastigheten är derivatan av läget. När är \(s'(t)=0\)?
+# Hastigheten är lägets derivata: \(v(t)=s'(t)\)
+$ v(t)=3t^2-12t+9
+# Lös \(v(t)=0\) med pq-formeln
+$ t^2-4t+3=0\quad\Rightarrow\quad t=2\pm\sqrt{4-3}=2\pm1
+Både \(t=1\) och \(t=3\) ligger i intervallet \(0\le t\le5\).
+= Efter 1 s och efter 3 s.
+## 2.312
+? Rita också linjen \(y=5\). Vad betyder dess skärningar med derivatagrafen?
+# Tangentens lutning är \(f'(x)\)
+$ f'(x)=3x^2-4
+# Rita \(y=f'(x)\) och \(y=5\)
+Avläs skärningspunkternas \(x\)-koordinater. De är \(x\approx-1,73\) och \(x\approx1,73\).
+# Kontrollera med ekvationen \(f'(x)=5\)
+$ 3x^2-4=5\quad\Leftrightarrow\quad x^2=3\quad\Leftrightarrow\quad x=\pm\sqrt3\approx\pm1,73
+= \(x\approx-1,73\) och \(x\approx1,73\) (exakt \(x=\pm\sqrt3\)).
+## 2.313
+? Lös \(f_a'(x)=0\). När har ekvationen \(x^2=a\) två, en eller ingen lösning?
+# Horisontell tangent: \(f_a'(x)=0\)
+$ 3x^2-3a=0\quad\Leftrightarrow\quad x^2=a
+# Antalet lösningar till \(x^2=a\)
+Om \(a\gt0\) finns två lösningar, \(x=\pm\sqrt a\). Om \(a=0\) finns en lösning, \(x=0\). Om \(a\lt0\) finns ingen reell lösning.
+# Kontrollera med en glidare för \(a\)
+Rita \(f_a\) i ett digitalt verktyg och dra i glidaren. Toppen och dalen närmar sig varandra när \(a\) minskar mot 0.
+## 2.315
+? Vilken lutning har linjen? Lös ekvationen \(f'(x)=3\).
+# Parallella linjer har samma lutning: \(f'(x)=3\)
+$ 3x^2-6x=3\quad\Leftrightarrow\quad x^2-2x-1=0
+# Lös med pq-formeln
+$ x=1\pm\sqrt{1+1}=1\pm\sqrt2
+Det ger \(x\approx-0,41\) och \(x\approx2,41\).
+# Beräkna \(y\)-koordinaterna
+Sätt \(x=1+h\) med \(h=\pm\sqrt2\). Då blir räkningen kortare.
+$ f(1+h)=(1+h)^3-3(1+h)^2+2=h^3-3h
+$ h=-\sqrt2:\quad -2\sqrt2+3\sqrt2=\sqrt2
+$ h=\sqrt2:\quad 2\sqrt2-3\sqrt2=-\sqrt2
+= \(\left(1-\sqrt2, \sqrt2\right)\) och \(\left(1+\sqrt2, -\sqrt2\right)\), ungefär \((-0,41;\ 1,41)\) och \((2,41;\ -1,41)\).
+## 2.316
+? Bestäm punkten och lutningen för varje tangent. Sätt sedan tangenternas uttryck lika.
+# Derivera
+$ f'(x)=2x+2
+# Tangenten i \(x=-2\) med \(y-y_1=k(x-x_1)\)
+$ f(-2)=4-4-3=-3
+$ f'(-2)=-4+2=-2
+$ y+3=-2(x+2)\quad\Leftrightarrow\quad y=-2x-7
+# Tangenten i \(x=2\)
+$ f(2)=4+4-3=5
+$ f'(2)=4+2=6
+$ y-5=6(x-2)\quad\Leftrightarrow\quad y=6x-7
+# Skärningspunkten: sätt uttrycken lika
+$ -2x-7=6x-7\quad\Leftrightarrow\quad 8x=0\quad\Leftrightarrow\quad x=0
+När \(x=0\) är \(y=-7\).
+= \(y=-2x-7\) och \(y=6x-7\). De skär varandra i \((0, -7)\).
+## 2.317
+? Kalla tangeringspunktens \(x\)-koordinat för \(a\) och skriv tangentens ekvation. Använd sedan att den går genom \((0, -4)\).
+# Kalla tangeringspunkten \((a, a^2)\)
+Derivatan är \(f'(x)=2x\), så lutningen är \(k=2a\).
+# Enpunktsformen: \(y-y_1=k(x-x_1)\)
+$ y-a^2=2a(x-a)\quad\Leftrightarrow\quad y=2ax-a^2
+# Tangenten går genom \((0, -4)\)
+$ -4=-a^2\quad\Leftrightarrow\quad a^2=4\quad\Leftrightarrow\quad a=\pm2
+Två värden på \(a\) ger två tangenter.
+# Kontrollera i grafen
+Rita \(y=4x-4\) och \(y=-4x-4\). Båda går genom \(P\) och tangerar parabeln.
+= Två tangenter går genom \(P\). Tangeringspunkterna är \((-2, 4)\) och \((2, 4)\).
+## 2.324
+? Jämför graferna. Var skär derivatagrafen \(x\)-axeln och vad händer då med \(f\)?
+# Lös \(f'(x)=0\)
+$ f'(x)=3x^2-3
+$ 3x^2=3\quad\Leftrightarrow\quad x=\pm1
+# Avläs derivatans tecken i grafen
+Derivatagrafen ligger under \(x\)-axeln mellan \(-1\) och 1 och ovanför den i övrigt.
+% + -1 - 1 +
+# Beräkna \(y\)-koordinaterna med \(f(x)\)
+$ f(-1)=-1+3=2
+$ f(1)=1-3=-2
+= Maximipunkt \((-1, 2)\) och minimipunkt \((1, -2)\). \(f\) är växande för \(x\le-1\) och \(x\ge1\) och avtagande för \(-1\le x\le1\).
+## 2.325
+? Derivatagrafen skär \(x\)-axeln tre gånger. Går den uppåt eller nedåt genom axeln varje gång?
+# Lös \(f'(x)=0\)
+$ f'(x)=4x^3-8x=4x(x^2-2)
+Derivatan är noll för \(x=0\) och \(x=\pm\sqrt2\).
+# Avläs derivatans tecken i grafen
+% - -\sqrt2 + 0 - \sqrt2 +
+# Beräkna \(y\)-koordinaterna med \(f(x)\)
+$ f(0)=1
+$ f(\pm\sqrt2)=4-8+1=-3
+= Maximipunkt \((0, 1)\) och minimipunkter \((-\sqrt2, -3)\) och \((\sqrt2, -3)\). \(f\) är växande för \(-\sqrt2\le x\le0\) och \(x\ge\sqrt2\) och avtagande för \(x\le-\sqrt2\) och \(0\le x\le\sqrt2\).
+## 2.326
+? Var ligger derivatagrafen ovanför \(x\)-axeln? Där växer \(f\).
+# Lös \(f'(x)=0\)
+$ f'(x)=-3x^2+12x-9
+$ x^2-4x+3=0\quad\Rightarrow\quad x=2\pm\sqrt{4-3}=2\pm1
+# Avläs derivatans tecken i grafen
+Grafen till \(f'\) är en parabel som öppnar nedåt. Den ligger ovanför \(x\)-axeln mellan 1 och 3.
+% - 1 + 3 -
+# Beräkna \(y\)-koordinaterna med \(f(x)\)
+$ f(1)=-1+6-9=-4
+$ f(3)=-27+54-27=0
+= Minimipunkt \((1, -4)\) och maximipunkt \((3, 0)\). \(f\) är avtagande för \(x\le1\) och \(x\ge3\) och växande för \(1\le x\le3\).
+## 2.327
+? Vid ett av nollställena tangerar derivatagrafen \(x\)-axeln utan att korsa den. Vad betyder det för \(f\)?
+# Lös \(f'(x)=0\)
+$ f'(x)=5x^4-15x^2=5x^2(x^2-3)
+Derivatan är noll för \(x=0\) och \(x=\pm\sqrt3\).
+# Avläs derivatans tecken i grafen
+Vid \(x=0\) tangerar derivatagrafen \(x\)-axeln underifrån. Där byter derivatan inte tecken.
+% + -\sqrt3 - 0 - \sqrt3 +
+# Beräkna \(y\)-koordinaterna: \((\sqrt3)^3=3\sqrt3\) och \((\sqrt3)^5=9\sqrt3\)
+$ f(\sqrt3)=9\sqrt3-15\sqrt3=-6\sqrt3
+$ f(-\sqrt3)=6\sqrt3
+$ f(0)=0
+= Maximipunkt \((-\sqrt3, 6\sqrt3)\) och minimipunkt \((\sqrt3, -6\sqrt3)\). I \((0, 0)\) finns en terrasspunkt. \(f\) är växande för \(x\le-\sqrt3\) och \(x\ge\sqrt3\) och avtagande för \(-\sqrt3\le x\le\sqrt3\).
+## 2.328
+# Derivera och bryt ut \(4x\)
+$ f_a'(x)=4x^3-4ax=4x(x^2-a)
+# Fall 1: \(a\le0\)
+Då är \(x^2-a\gt0\) för alla \(x\ne0\). Derivatan är noll bara vid \(x=0\) och går där från − till +. Grafen har en enda extrempunkt, en minimipunkt.
+# Fall 2: \(a\gt0\)
+Derivatan är noll för \(x=0\) och \(x=\pm\sqrt a\).
+% f_a x: - -\sqrt{a} + 0 - \sqrt{a} +
+Grafen har tre extrempunkter.
+= Antalet ökar från en till tre. När \(a\le0\) finns bara en minimipunkt. När \(a\gt0\) finns två minimipunkter och en maximipunkt mellan dem.
+## 2.329
+? Derivatan i \(x=2\) är lika med tangentens lutning där.
+# Tangentens lutning är derivatans värde: \(k=f'(2)\)
+$ f'(x)=3x^2-4
+$ f'(2)=12-4=8
+# Kontrollera med tangenten
+Rita grafen och tangenten i punkten där \(x=2\) med ett digitalt verktyg. Tangentens ekvation är \(y=8x-15\), alltså är lutningen 8.
+## 2.330
+? Hur ser grafen ut där \(x=-1\)? Ska lutningen vara positiv eller negativ?
+# Tangentens lutning är derivatans värde: \(k=f'(-1)\)
+$ f'(x)=8x^3-6x
+$ f'(-1)=-8+6=-2
+# Kontrollera med tangenten
+Rita grafen och tangenten i punkten där \(x=-1\) med ett digitalt verktyg. Tangentens ekvation är \(y=-2x+2\), alltså är lutningen \(-2\).
+## 2.331
+? Skriv \(\sqrt x\) och \(\frac2x\) som potenser om du vill derivera för hand.
+# Skriv som potenser: \(f(x)=x^{0,5}+2x^{-1}\)
+$ f'(x)=0,5x^{-0,5}-2x^{-2}=\frac{1}{2\sqrt x}-\frac{2}{x^2}
+# Tangentens lutning är derivatans värde: \(k=f'(4)\)
+$ f'(4)=\frac{1}{4}-\frac{2}{16}=0,125
+# Kontrollera med tangenten
+Rita grafen och tangenten i punkten där \(x=4\) med ett digitalt verktyg. Tangentens ekvation är \(y=0,125x+2\), alltså är lutningen 0,125.
+## 2.332
+? Låt det digitala verktyget beräkna \(f'(1)\).
+# Använd det digitala verktyget: \(f'(1)\)
+Skriv in \(f(x)=3^x\) och beräkna \(f'(1)\).
+$ f'(1)\approx3,296
+# Kontrollera med tangenten
+Rita tangenten i punkten där \(x=1\). Avläs koefficienten framför \(x\) i tangentens ekvation. Den är också cirka 3,30.
+## 2.333
+? Låt det digitala verktyget beräkna \(f'(3)\). Är grafen brantare eller flackare än linjen \(y=x\) där?
+# Använd det digitala verktyget: \(f'(3)\)
+Skriv in \(f(x)=1,5^x\) och beräkna \(f'(3)\).
+$ f'(3)\approx1,368
+# Kontrollera med tangenten
+Rita tangenten i punkten där \(x=3\). Avläs koefficienten framför \(x\) i tangentens ekvation. Den är också cirka 1,37.
+## 2.334
+? Vilken lutning har en horisontell tangent? Lös den ekvation som det ger.
+# Horisontell tangent: \(f'(x)=0\)
+$ f'(x)=3x^2-12x+9
+$ x^2-4x+3=0\quad\Rightarrow\quad x=2\pm\sqrt{4-3}=2\pm1
+# Beräkna \(y\)-koordinaterna med \(f(x)\)
+$ f(1)=1-6+9+2=6
+$ f(3)=27-54+27+2=2
+= \((1, 6)\) och \((3, 2)\).
+## 2.335
+? Bryt ut \(2x\) ur derivatan. Du får tre \(x\)-värden.
+# Horisontell tangent: \(f'(x)=0\)
+$ f'(x)=4x^3-10x=2x(2x^2-5)
+# Nollproduktmetoden: \(2x=0\) eller \(2x^2-5=0\)
+$ x=0\ \text{ eller }\ x=\pm\sqrt{2,5}\approx\pm1,58
+# Beräkna \(y\)-koordinaterna med \(f(x)\)
+$ f(0)=4
+$ f(\pm\sqrt{2,5})=2,5^2-5\cdot2,5+4=-2,25
+= \((0, 4)\), \((-\sqrt{2,5};\ -2,25)\) och \((\sqrt{2,5};\ -2,25)\).
+## 2.336
+? Lös \(y'=0\). Dela båda leden med \(-3\) innan du använder pq-formeln.
+# Horisontell tangent: \(y'=0\)
+$ y'=-3x^2+6x+9
+# Dela med \(-3\) och lös med pq-formeln
+$ x^2-2x-3=0\quad\Rightarrow\quad x=1\pm\sqrt{1+3}=1\pm2
+# Beräkna \(y\)-koordinaterna
+För \(x=-1\):
+$ y=1+3-9-2=-7
+För \(x=3\):
+$ y=-27+27+27-2=25
+= \((-1, -7)\) och \((3, 25)\).
+## 2.337
+? Bryt ut \(4x\) ur derivatan och använd nollproduktmetoden.
+# Horisontell tangent: \(f'(x)=0\)
+$ f'(x)=4x^3-16x=4x(x^2-4)
+# Nollproduktmetoden: \(4x=0\) eller \(x^2-4=0\)
+$ x=0\ \text{ eller }\ x=\pm2
+# Beräkna \(y\)-koordinaterna med \(f(x)\)
+$ f(0)=3
+$ f(\pm2)=16-32+3=-13
+= \((-2, -13)\), \((0, 3)\) och \((2, -13)\).
+## 2.338
+? \(x\)-axeln är horisontell. Vilken lutning ska tangenten ha?
+# \(x\)-axeln har lutningen 0, så \(f'(x)=0\)
+$ f'(x)=3x^2-12
+$ 3x^2=12\quad\Leftrightarrow\quad x^2=4\quad\Leftrightarrow\quad x=\pm2
+# Beräkna \(y\)-koordinaterna med \(f(x)\)
+$ f(-2)=-8+24+4=20
+$ f(2)=8-24+4=-12
+= \((-2, 20)\) och \((2, -12)\).
+## 2.339
+# Lös \(f'(x)=0\) med pq-formeln
+$ f'(x)=3x^2-6x-9
+$ x^2-2x-3=0\quad\Rightarrow\quad x=1\pm\sqrt{1+3}=1\pm2
+Både \(x=-1\) och \(x=3\) ligger i intervallet.
+# Beräkna funktionsvärdena i nollställena
+$ f(-1)=-1-3+9+4=9
+$ f(3)=27-27-27+4=-23
+# Beräkna funktionsvärdena i ändpunkterna
+$ f(-4)=-64-48+36+4=-72
+$ f(5)=125-75-45+4=9
+# Jämför de fyra värdena
+Det största är 9 och det minsta är \(-72\).
+= Största värdet är 9 och minsta värdet är \(-72\).
+## 2.340
+# Lös \(f'(x)=0\)
+$ f'(x)=4x^3-8x=4x(x^2-2)
+Derivatan är noll för \(x=0\) och \(x=\pm\sqrt2\). Alla tre ligger i intervallet.
+# Beräkna funktionsvärdena i nollställena
+$ f(0)=2
+$ f(\pm\sqrt2)=4-8+2=-2
+# Beräkna funktionsvärdena i ändpunkterna
+$ f(\pm3)=81-36+2=47
+# Jämför värdena
+Det största är 47 och det minsta är \(-2\).
+## 2.341
+# Lös \(f'(x)=0\) med pq-formeln
+$ f'(x)=-3x^2+12x-9
+$ x^2-4x+3=0\quad\Rightarrow\quad x=2\pm\sqrt{4-3}=2\pm1
+Både \(x=1\) och \(x=3\) ligger i intervallet.
+# Beräkna funktionsvärdena i nollställena
+$ f(1)=-1+6-9+5=1
+$ f(3)=-27+54-27+5=5
+# Beräkna funktionsvärdena i ändpunkterna
+$ f(0)=5
+$ f(5)=-125+150-45+5=-15
+# Jämför de fyra värdena
+Det största är 5 och det minsta är \(-15\).
+= Största värdet är 5 och minsta värdet är \(-15\).
+## 2.342
+# Lös \(f'(x)=0\)
+$ f'(x)=3x^2-6
+$ 3x^2=6\quad\Leftrightarrow\quad x=\pm\sqrt2
+Båda ligger i intervallet.
+# Beräkna funktionsvärdena i nollställena
+$ f(-\sqrt2)=-2\sqrt2+6\sqrt2+2=4\sqrt2+2\approx7,7
+$ f(\sqrt2)=2\sqrt2-6\sqrt2+2=2-4\sqrt2\approx-3,7
+# Beräkna funktionsvärdena i ändpunkterna
+$ f(-3)=-27+18+2=-7
+$ f(4)=64-24+2=42
+# Jämför de fyra värdena
+Det största är 42 och det minsta är \(-7\).
+## 2.343
+# Derivera och lös \(f'(x)=0\) digitalt
+$ f'(x)=x^3-4x+1
+Verktyget ger \(x\approx-2,115\), \(x\approx0,254\) och \(x\approx1,861\). Alla tre ligger i intervallet.
+# Beräkna funktionsvärdena i nollställena
+$ f(-2,115)\approx-6,06
+$ f(0,254)\approx0,13
+$ f(1,861)\approx-2,07
+# Beräkna funktionsvärdena i ändpunkterna
+$ f(-3)=20,25-18-3=-0,75
+$ f(3)=20,25-18+3=5,25
+# Jämför de fem värdena
+Det största är 5,25 och det minsta är cirka \(-6,06\).
+= Största värdet är 5,25 och minsta värdet är cirka \(-6,06\).
+## 2.347
+# Horisontell tangent: \(f_a'(x)=0\)
+$ 3x^2-3a=3(x^2-a)=0\quad\Leftrightarrow\quad x^2=a
+# Fall 1: \(a\gt0\)
+Ekvationen har lösningarna \(x=\pm\sqrt a\), och derivatan byter tecken i båda.
+% f_a x: + -\sqrt{a} - \sqrt{a} +
+Grafen har två extrempunkter.
+# Fall 2: \(a=0\)
+Derivatan är \(3x^2\). Den är noll vid \(x=0\) men positiv på båda sidor, så punkten är en terrasspunkt.
+# Fall 3: \(a\lt0\)
+Då är \(x^2-a\gt0\) för alla \(x\). Derivatan blir aldrig noll, så ingen tangent är horisontell.
+## 2.348
+# Derivatan av konstanten \(a\) är noll
+$ f_a'(x)=3x^2-3
+# Lös \(f_a'(x)=0\)
+$ x^2=1\quad\Leftrightarrow\quad x=\pm1
+Extrempunkterna har samma \(x\)-koordinater för alla \(a\).
+# Beräkna \(y\)-koordinaterna
+$ f_a(-1)=-1+3+a=a+2
+$ f_a(1)=1-3+a=a-2
+# Det vertikala avståndet: \(f_a(-1)-f_a(1)\)
+$ (a+2)-(a-2)=4
+\(a\) tar ut sig, så avståndet är 4 oavsett \(a\).
+## 2.349
+? Den ena tangenten är horisontell. Bestäm båda ekvationerna och sätt \(y\)-värdena lika.
+# Derivera
+$ f'(x)=3x^2-3
+# Tangenten i \(x=-1\)
+$ f(-1)=-1+3+1=3
+$ f'(-1)=3-3=0
+Lutningen är noll, så tangenten är \(y=3\).
+# Tangenten i \(x=2\) med \(y-y_1=k(x-x_1)\)
+$ f(2)=8-6+1=3
+$ f'(2)=12-3=9
+$ y-3=9(x-2)\quad\Leftrightarrow\quad y=9x-15
+# Skärningspunkten
+$ 9x-15=3\quad\Leftrightarrow\quad x=2
+= \(y=3\) och \(y=9x-15\). De skär varandra i \((2, 3)\).
+## 2.350
+? Vad händer med lutningen i en topp eller en dal? Jämför med var derivatagrafen skär \(x\)-axeln.
+# Lös \(f'(x)=0\)
+$ f'(x)=4x^3-8x=4x(x^2-2)
+Derivatan är noll för \(x=0\) och \(x=\pm\sqrt2\).
+# Jämför graferna
+Rakt ovanför eller under varje nollställe till \(f'\) har grafen till \(f\) en topp eller en dal, eftersom tangenten är horisontell där.
+# Teckenbytet visar om det är en topp eller en dal
+% - -\sqrt2 + 0 - \sqrt2 +
+= Vid derivatans nollställen \(x=-\sqrt2\), \(x=0\) och \(x=\sqrt2\) har grafen horisontell tangent. Derivatan byter tecken i alla tre. Därför finns minimipunkter vid \(x=\pm\sqrt2\) och en maximipunkt vid \(x=0\).
+## 2.352
+? Derivera och lös \(f'(x)=0\) med ett digitalt verktyg. Ekvationen har tre lösningar.
+# Horisontell tangent: \(f'(x)=0\)
+$ f'(x)=4x^3-14x+3
+# Lös ekvationen digitalt
+$ 4x^3-14x+3=0
+Verktyget ger \(x\approx-1,970\), \(x\approx0,217\) och \(x\approx1,753\). Alla tre ligger i intervallet.
+# Beräkna \(y\)-koordinaterna med \(f(x)\)
+$ f(-1,970)\approx-18,0
+$ f(0,217)\approx0,32
+$ f(1,753)\approx-6,81
+= Cirka \((-1,97;\ -18,0)\), \((0,22;\ 0,32)\) och \((1,75;\ -6,81)\).
+## 2.353
+? Största och minsta värdet finns där derivatan är noll eller i en ändpunkt. Jämför alla värden.
+# Derivera och lös \(f'(x)=0\) digitalt
+$ f'(x)=5x^4-15x^2+4
+Verktyget ger \(x\approx\pm0,544\) och \(x\approx\pm1,644\).
+# Beräkna funktionsvärdena i nollställena
+$ f(\pm0,544)\approx\pm1,42
+$ f(\pm1,644)\approx\mp3,63
+# Beräkna funktionsvärdena i ändpunkterna
+$ f(2,5)=97,65625-78,125+10\approx29,5
+$ f(-2,5)\approx-29,5
+# Jämför värdena
+Det största och det minsta värdet finns i ändpunkterna.
+= Största värdet är cirka 29,5 och minsta värdet är cirka \(-29,5\).
+## 2.354
+? Vilken lutning har linjen \(y=5x-1\)?
+# Parallella linjer har samma lutning: \(y'=5\)
+$ 3x^2-4=5\quad\Leftrightarrow\quad x^2=3\quad\Leftrightarrow\quad x=\pm\sqrt3
+# Beräkna \(y\)-koordinaterna: \((\sqrt3)^3=3\sqrt3\)
+För \(x=\sqrt3\):
+$ y=3\sqrt3-4\sqrt3+2=2-\sqrt3
+För \(x=-\sqrt3\):
+$ y=-3\sqrt3+4\sqrt3+2=2+\sqrt3
+= \((-\sqrt3, 2+\sqrt3)\) och \((\sqrt3, 2-\sqrt3)\).
+## 2.355
+? Vilken ekvation ska \(f'(x)\) uppfylla? Den leder till en tredjerot.
+# Tangentens lutning är derivatan: \(f'(x)=7\)
+$ 4x^3-3=7\quad\Leftrightarrow\quad x^3=2,5
+$ x=\sqrt[3]{2,5}\approx1,357
+# Beräkna \(y\)-koordinaten med \(f(x)\)
+$ f(1,357)\approx0,32
+= Cirka \((1,36;\ 0,32)\).
+## 2.357
+? Derivera \(4x^{-1}\) och lös \(f'(x)=0\). Tänk på att \(x\gt0\).
+# Derivera \(f(x)=x+4x^{-1}\)
+$ f'(x)=1-4x^{-2}=1-\frac{4}{x^2}
+# Lös \(f'(x)=0\)
+$ \frac{4}{x^2}=1\quad\Leftrightarrow\quad x^2=4
+Eftersom \(x\gt0\) är \(x=2\).
+# Undersök tecknet på båda sidor
+$ f'(1)=1-4=-3\lt0
+$ f'(4)=1-\frac{4}{16}=0,75\gt0
+Funktionen avtar före \(x=2\) och växer efter. Därför finns det minsta värdet där.
+# Beräkna det minsta värdet
+$ f(2)=2+\frac{4}{2}=4
+= Det minsta värdet är 4.
+## 2.359
+? Bryt ut \(2x\) ur derivatan. När har den andra faktorn nollställen?
+# Derivera och bryt ut \(2x\)
+$ f_a'(x)=4x^3-2ax=2x(2x^2-a)
+# Fall 1: \(a\le0\)
+Faktorn \(2x^2-a\) är positiv för alla \(x\ne0\). Derivatan byter tecken bara vid \(x=0\), från − till +. Där finns en minimipunkt.
+# Fall 2: \(a\gt0\)
+$ 2x^2-a=0\quad\Leftrightarrow\quad x=\pm\sqrt{\frac{a}{2}}
+Derivatan har tre nollställen och byter tecken i alla.
+% f_a x: - -\sqrt{a/2} + 0 - \sqrt{a/2} +
+# Kontrollera med en glidare för \(a\)
+När \(a\) passerar 0 delar sig dalen i två, och en topp växer fram mellan dem.
+= Antalet ökar från en till tre. När \(a\le0\) finns en minimipunkt. När \(a\gt0\) finns två minimipunkter och en maximipunkt.
+## 2.360
+? Jämför funktionsvärdena i derivatans nollställen med värdena vid \(x=-2\) och \(x=3\).
+# Lös \(f'(x)=0\)
+$ f'(x)=3x^2-4
+$ x^2=\frac{4}{3}\quad\Leftrightarrow\quad x=\pm\frac{2}{\sqrt3}\approx\pm1,155
+Båda ligger i intervallet.
+# Beräkna funktionsvärdena i nollställena
+$ f(-1,155)\approx5,08
+$ f(1,155)\approx-1,08
+# Beräkna funktionsvärdena i ändpunkterna
+$ f(-2)=-8+8+2=2
+$ f(3)=27-12+2=17
+# Jämför de fyra värdena
+Det största är 17 och det minsta är cirka \(-1,08\).
+= Största värdet är 17 och minsta värdet är cirka \(-1,08\) (exakt \(2-\frac{16}{3\sqrt3}\)).
+## 2.362
+? Bara ett av derivatans nollställen ligger i intervallet. Jämför funktionsvärdet där med ändpunkternas värden.
+# Lös \(f'(x)=0\)
+$ f'(x)=1-\frac{6}{x^2}
+$ x^2=6\quad\Leftrightarrow\quad x=\pm\sqrt6
+Bara \(x=\sqrt6\approx2,45\) ligger i intervallet.
+# Beräkna funktionsvärdet i nollstället
+$ f(\sqrt6)=\sqrt6+\frac{6}{\sqrt6}=2\sqrt6\approx4,90
+# Beräkna funktionsvärdena i ändpunkterna
+$ f(0,5)=0,5+12=12,5
+$ f(8)=8+0,75=8,75
+# Jämför de tre värdena
+Det största är 12,5 och det minsta är cirka 4,90.
+## 2.364
+? Vid vilka \(x\)-värden kan det största och det minsta värdet finnas? Glöm inte ändpunkterna.
+# Lös \(f'(x)=0\)
+$ f'(x)=4x^3-10x=2x(2x^2-5)
+Derivatan är noll för \(x=0\) och \(x=\pm\sqrt{2,5}\approx\pm1,58\). Alla ligger i intervallet.
+# Beräkna funktionsvärdena i nollställena
+$ f(0)=2
+$ f(\pm\sqrt{2,5})=6,25-12,5+2=-4,25
+# Beräkna funktionsvärdena i ändpunkterna
+$ f(\pm3)=81-45+2=38
+# Jämför värdena
+Det största är 38 och det minsta är \(-4,25\).
+= Största värdet är 38 och minsta värdet är \(-4,25\).
+## 2.369
+? Lös \(f'(x)=0\) och beräkna funktionsvärdena där. Jämför dem med \(f(-1)\) och \(f(5)\).
+# Derivera
+$ f'(x)=3x^2-8x+1
+# Dela med 3 och lös med pq-formeln
+$ x=\frac{4}{3}\pm\sqrt{\frac{16}{9}-\frac{1}{3}}=\frac{4}{3}\pm\sqrt{\frac{13}{9}}
+Det ger \(x\approx0,131\) och \(x\approx2,535\).
+# Teckentabell
+% + 0,13 - 2,54 +
+# Beräkna funktionsvärdena
+$ f(0,131)\approx5,06
+$ f(2,535)\approx-1,88
+$ f(-1)=-1-4-1+5=-1
+$ f(5)=125-100+5+5=35
+Det största värdet finns i ändpunkten \(x=5\) och det minsta i minimipunkten.
+= Maximipunkt cirka \((0,13;\ 5,06)\) och minimipunkt cirka \((2,54;\ -1,88)\). Största värdet är 35 och minsta värdet är cirka \(-1,88\).
+## 2.371
+? Skriv \(\frac9x\) som \(9x^{-1}\) och derivera. Jämför sedan med värdena i ändpunkterna.
+# Derivera \(f(x)=x+9x^{-1}\)
+$ f'(x)=1-\frac{9}{x^2}
+# Lös \(f'(x)=0\)
+$ x^2=9\quad\Leftrightarrow\quad x=\pm3
+Bara \(x=3\) ligger i intervallet.
+# Undersök tecknet på båda sidor
+$ f'(1)=1-9=-8\lt0
+$ f'(6)=1-\frac{9}{36}=0,75\gt0
+Från − till + ger en minimipunkt.
+# Beräkna funktionsvärdena
+$ f(3)=3+3=6
+$ f(0,5)=0,5+18=18,5
+$ f(12)=12+0,75=12,75
+= Minimipunkt \((3, 6)\). Största värdet är 18,5 och minsta värdet är 6.

@@ -1,0 +1,139 @@
+## 3.02
+# Lös \(f'(x)=0\)
+$ f'(x)=3x^2-6x
+$ 3x(x-2)=0\quad\Leftrightarrow\quad x=0\ \text{ eller }\ x=2
+Båda ligger i intervallet.
+# Beräkna funktionsvärdet i nollställena
+$ f(0)=2
+$ f(2)=8-12+2=-2
+# Beräkna funktionsvärdet i ändpunkterna
+$ f(-1)=-1-3+2=-2
+$ f(3)=27-27+2=2
+= Det största värdet är 2, för \(x=0\) och \(x=3\). Det minsta är \(-2\), för \(x=-1\) och \(x=2\).
+## 3.08
+# Lös \(f'(x)=0\)
+$ f'(x)=4x^3-8x
+$ 4x(x^2-2)=0\quad\Leftrightarrow\quad x=0\ \text{ eller }\ x=\pm\sqrt2
+Alla ligger i intervallet, eftersom \(\sqrt2\approx1,41\).
+# Beräkna funktionsvärdet i nollställena
+$ f(0)=0
+$ f(\pm\sqrt2)=4-8=-4
+# Beräkna funktionsvärdet i ändpunkterna
+$ f(-3)=81-36=45
+$ f(2)=16-16=0
+= Det största värdet är 45, för \(x=-3\). Det minsta är \(-4\), för \(x=\pm\sqrt2\).
+## 3.14
+? Var är derivatan noll? Jämför funktionsvärdet där med värdena i intervallets ändpunkter.
+# Lös \(f'(x)=0\)
+$ f'(x)=-2x+6
+$ -2x+6=0\quad\Leftrightarrow\quad x=3
+# Beräkna funktionsvärdet i nollstället
+$ f(3)=-9+18-5=4
+# Beräkna funktionsvärdet i ändpunkterna
+$ f(0)=-5
+$ f(5)=-25+30-5=0
+= Det största värdet är 4, för \(x=3\). Det minsta är \(-5\), för \(x=0\).
+## 3.121
+? Var är derivatan noll? Hur vet du att det är ett största värde?
+# Lös \(f'(x)=0\)
+$ f'(x)=-2x+6
+$ -2x+6=0\quad\Leftrightarrow\quad x=3
+# Max om \(f''(x)\lt0\)
+$ f''(x)=-2\lt0
+# Beräkna funktionsvärdet
+$ f(3)=-9+18+1=10
+= Det största värdet är 10, för \(x=3\).
+## 3.125
+? Var är derivatan noll? Hur vet du att det är ett minsta värde?
+# Lös \(f'(x)=0\)
+$ f'(x)=4x-8
+$ 4x-8=0\quad\Leftrightarrow\quad x=2
+# Min om \(f''(x)\gt0\)
+$ f''(x)=4\gt0
+# Beräkna funktionsvärdet
+$ f(2)=8-16+3=-5
+= Det minsta värdet är \(-5\), för \(x=2\).
+## 3.141
+? Bestäm derivatans nollställen. Vilka fler \(x\)-värden måste du jämföra?
+# Lös \(f'(x)=0\)
+$ f'(x)=3x^2-3
+$ 3x^2-3=0\quad\Leftrightarrow\quad x=\pm1
+# Beräkna funktionsvärdet i nollställena
+$ f(-1)=-1+3=2
+$ f(1)=1-3=-2
+# Beräkna funktionsvärdet i ändpunkterna
+$ f(-2)=-8+6=-2
+$ f(2)=8-6=2
+= Det största värdet är 2, för \(x=-1\) och \(x=2\). Det minsta är \(-2\), för \(x=-2\) och \(x=1\).
+## 3.197
+# Lös \(P'(t)=0\) med pq-formeln
+$ P'(t)=3t^2-18t+24
+$ t^2-6t+8=0\quad\Rightarrow\quad t=3\pm\sqrt{9-8}=3\pm1
+Både \(t=2\) och \(t=4\) ligger i intervallet.
+# Beräkna värdet i nollställena
+$ P(2)=8-36+48+5=25
+$ P(4)=64-144+96+5=21
+# Beräkna värdet i ändpunkterna
+$ P(0)=5
+$ P(6)=216-324+144+5=41
+# Varför ändpunkterna måste kontrolleras
+Intervallet tar slut där. Därför kan det största eller minsta värdet ligga i en ändpunkt även om derivatan inte är noll. Här gör båda det.
+= Det största värdet är 41, för \(t=6\). Det minsta är 5, för \(t=0\). Båda ligger i ändpunkterna, där derivatan inte är noll.
+## 3.367
+# Beräkna funktionsvärdet i extrempunkterna
+$ f(\pm2)=-\frac{16}{4}+2\cdot4+1=5
+$ f(0)=1
+# Bestäm typ med \(f''(x)\)
+$ f'(x)=-x^3+4x
+$ f''(x)=-3x^2+4
+$ f''(\pm2)=-8\lt0
+$ f''(0)=4\gt0
+Punkterna för \(x=\pm2\) är maximipunkter och punkten för \(x=0\) är en minimipunkt.
+# Undersök funktionen när \(|x|\) är stort
+Termen \(-\frac{x^4}{4}\) dominerar. Därför går \(f(x)\) mot \(-\infty\) åt båda hållen.
+= Maximipunkterna \((-2, 5)\) och \((2, 5)\) är globala. Minimipunkten \((0, 1)\) är bara lokal. Funktionen saknar minsta värde.
+## 3.403
+# Skillnaden mellan sträckorna: \(D(t)=s_1(t)-s_2(t)\)
+$ D(t)=t^3-9t^2+24t-8t=t^3-9t^2+16t
+Avståndet är \(|D(t)|\).
+# Lös \(D'(t)=0\)
+$ D'(t)=3t^2-18t+16
+$ t^2-6t+\frac{16}{3}=0\quad\Rightarrow\quad t=3\pm\sqrt{9-\frac{16}{3}}
+Det ger \(t\approx1,085\) och \(t\approx4,915\). Båda ligger i intervallet.
+# Jämför avstånden
+$ |D(0)|=0
+$ |D(1,085)|\approx8,04
+$ |D(4,915)|\approx20,04
+$ |D(6)|=|216-324+96|=12
+= Avståndet är störst efter cirka 4,91 h och är då cirka 20,04 km.
+## 3.410
+# Utveckla och derivera
+$ H(x)=x(144-24x+x^2)=x^3-24x^2+144x
+$ H'(x)=3x^2-48x+144
+# Lös \(H'(x)=0\) med pq-formeln
+$ x^2-16x+48=0\quad\Rightarrow\quad x=8\pm\sqrt{64-48}=8\pm4
+Bara \(x=4\) ligger i intervallet \(0\lt x\lt12\).
+# Teckentabell
+$ H'(1)=3-48+144=99\gt0
+$ H'(5)=75-240+144=-21\lt0
+% H x: + 4 -
+= \(x=4\) ger det största hållfasthetsmåttet.
+## 3.743
+# Lös \(A'(x)=0\)
+$ A'(x)=6-6x
+$ 6-6x=0\quad\Leftrightarrow\quad x=1
+# Beräkna den största arean
+$ A(1)=6-3=3
+\(A''(x)=-6\) är negativ, så arean är störst för \(x=1\).
+# Undersök intervallets gränser
+När \(x\) närmar sig 0 eller 2 närmar sig arean 0. Gränserna ingår inte, så arean blir aldrig 0.
+= \(0\lt A\le3\) (m²).
+## 3.767
+# Lös \(A'(x)=0\)
+$ A'(x)=8-4x
+$ 8-4x=0\quad\Leftrightarrow\quad x=2
+# Beräkna den största arean
+$ A(2)=16-8=8
+\(A''(x)=-4\) är negativ, så arean är störst för \(x=2\).
+# Undersök intervallets gränser
+När \(x\) närmar sig 0 eller 4 närmar sig arean 0. Gränserna ingår inte, så arean blir aldrig 0.

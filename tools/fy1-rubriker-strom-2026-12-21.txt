@@ -162,7 +162,7 @@ Strömmen är 95,2 % av den tidigare, alltså 4,8 % lägre.
 ## 8.464
 ?a Hur stor laddning passerar varje sekund? Hur många elektroner motsvarar det?
 ?b Skriv tiden i sekunder. Strömmen anger hur många coulomb som passerar varje sekund.
-?c Bestäm först den sammanlagda laddningen hos alla joner.
+?c Bestäm först den totala laddningen hos alla joner.
 a)
 # Laddning och antal elementarladdningar: \(Q=ne\), lös ut \(n\)
 Strömmen 1,60 A betyder att 1,60 C passerar varje sekund.

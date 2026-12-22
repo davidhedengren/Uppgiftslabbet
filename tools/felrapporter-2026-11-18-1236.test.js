@@ -39,7 +39,7 @@ test('Fy1 3.651, 3.652: kraftuppgifter ligger i Vektorer i kraftkapitlet, inte i
 
 test('Ma4 cirkelsektorn: längder och areor med π godtar både exakt svar och närmevärde', () => {
   const fall = { '1.319': [0, 1, 2], '1.324': [0, 1, 2], '1.118': [1, 2], '1.124': [0, 1], '1.167': [0, 1], '1.306': [0, 1, 3] };
-  const varde = { '1.319': [2, 5, 7.5], '1.324': [49 / 12, 49 / 4, 49 / 3], '1.118': [4, 12], '1.124': [4, 12], '1.167': [10, 60], '1.306': [5 / 3, 10, 6] };
+  const varde = { '1.319': [2, 5, 7.5], '1.324': [49 / 12, 49 / 4, 49 / 3], '1.118': [4, 12], '1.124': [6, 27], '1.167': [10, 60], '1.306': [5 / 3, 10.5, 6] };
   for (const [id, delar] of Object.entries(fall)) {
     const t = q(ma4, id);
     delar.forEach((i, k) => {

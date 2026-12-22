@@ -425,8 +425,8 @@ $ I_2=0,090-0,060=0,030~A
 $ R_2=\frac{9,0}{0,030}=300~Ω
 
 ## 8.616
-? Alla lampor har spänningen 12 V. Hur stor är deras sammanlagda effekt?
-# Den sammanlagda effekten: \(P=P_1+P_2+P_3\)
+? Alla lampor har spänningen 12 V. Hur stor är deras totala effekt?
+# Den totala effekten: \(P=P_1+P_2+P_3\)
 $ P=2,4+3,6+6,0=12,0~W
 # Effekt: \(P=UI\), lös ut \(I\)
 $ I=\frac{12,0}{12}=1,0~A

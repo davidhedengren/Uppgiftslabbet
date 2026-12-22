@@ -1,0 +1,434 @@
+## 4.4
+? Vad bestämmer avståndet mellan de ljusa banden? Hur beror det på avståndet mellan spalterna?
+# Avståndet mellan två ljusa band: \(\Delta y=\dfrac{\lambda L}{d}\)
+$ \Delta y=\frac{600\cdot10^{-9}\cdot2,0}{0,30\cdot10^{-3}}=4,0\cdot10^{-3}~m
+# Avståndet är omvänt proportionellt mot spaltavståndet
+Dubbelt så stort spaltavstånd ger halva avståndet mellan banden.
+$ \frac{4,0}{2}=2,0~mm
+= Avståndet mellan banden är 4,0 mm. Det minskar till 2,0 mm om spalterna flyttas dubbelt så långt isär.
+## 4.5
+? Hur långt är det mellan två linjer i gittret? Vilket samband ger vinkeln?
+?a Hur många linjer får plats på en millimeter?
+?b Hur stor är gitterkonstanten? Vilket samband ger vinkeln till ett maximum?
+# Gitterkonstanten är avståndet mellan två linjer
+$ d=\frac{10^{-3}}{600}\approx1,667\cdot10^{-6}~m
+a)
+= Gitterkonstanten är 1,67 µm.
+b)
+# Gitterekvationen: \(d\sin\theta=n\lambda\), lös ut \(\sin\theta\)
+$ \sin\theta=\frac{1\cdot532\cdot10^{-9}}{1,667\cdot10^{-6}}\approx0,3191
+$ \theta\approx18,6^\circ
+= Vinkeln till första ordningens maximum är 18,6°.
+## 4.6
+? Vad måste gälla för \(n\lambda\) om två våglängder ska hamna vid samma vinkel?
+# Samma vinkel ger samma produkt \(n\lambda\): \(d\sin\alpha=n\lambda\)
+$ 1\cdot\lambda_1=2\cdot\lambda_2
+En våglängd i andra ordningen hamnar alltså där en dubbelt så lång våglängd hamnar i första ordningen.
+# Den kortaste synliga våglängden i andra ordningen
+$ \lambda_1=2\cdot400=800~nm
+Det är längre än 700 nm, så den våglängden är inte synlig. Alla andra våglängder i andra ordningen motsvarar ännu längre våglängder.
+= Nej, spektrumen överlappar inte. Ingen synlig våglängd i andra ordningen ligger vid samma vinkel som en synlig våglängd i första ordningen.
+## 4.23
+? Hur stort kan \(\sin\theta\) vara som mest? Vad betyder det för ordningen?
+# Gitterkonstanten är avståndet mellan två linjer
+$ d=\frac{10^{-3}}{500}=2,00\cdot10^{-6}~m
+# Gitterekvationen: \(d\sin\theta=n\lambda\), där \(\sin\theta\) är högst 1
+$ n\leq\frac{2,00\cdot10^{-6}}{532\cdot10^{-9}}\approx3,8
+Ordningen är ett heltal, så den högsta är \(n=3\).
+# Vinkeln till tredje ordningen
+$ \sin\theta=\frac{3\cdot532\cdot10^{-9}}{2,00\cdot10^{-6}}=0,798
+$ \theta\approx52,9^\circ
+= Man kan se tre ordningar på var sida. Den yttersta ligger vid vinkeln 52,9°.
+## 4.56
+? Hur långt är det mellan två linjer i gittret? Hur beror vinkeln på det avståndet?
+?a Hur många linjer får plats på en millimeter?
+?b Vilket av gittren har störst avstånd mellan linjerna? Hur beror vinkeln på det avståndet?
+a)
+# Gitterkonstanten är avståndet mellan två linjer
+$ d=\frac{10^{-3}}{300}\approx3,33\cdot10^{-6}~m
+= Gitterkonstanten är 3,33 µm.
+b)
+# Gitterekvationen: \(d\sin\alpha=n\lambda\)
+Med 600 linjer per millimeter blir gitterkonstanten hälften så stor. Då måste \(\sin\alpha\) bli dubbelt så stort för varje ordning.
+= Ordningarna hamnar längre från varandra.
+## 4.67
+? Vad bestämmer avståndet mellan de ljusa banden?
+# Avståndet mellan två ljusa band: \(\Delta y=\dfrac{\lambda L}{d}\)
+$ \Delta y=\frac{550\cdot10^{-9}\cdot1,8}{0,25\cdot10^{-3}}=3,96\cdot10^{-3}~m
+= Avståndet mellan banden är 4,0 mm.
+## 4.320
+? Hur stort kan \(\sin\theta\) vara som mest? Vad betyder det för ordningen?
+# Gitterekvationen: \(d\sin\theta=n\lambda\), där \(\sin\theta\) är högst 1
+$ n\leq\frac{2,0\cdot10^{-6}}{600\cdot10^{-9}}\approx3,3
+Ordningen är ett heltal.
+= Den högsta möjliga ordningen är 3.
+## 4.417
+? Rita gittret, skärmen och vinkeln till ett maximum. Hur får du vinkeln ur avstånden?
+?a Hur långt är det från mitten till första ordningens maximum? Hur får du vinkeln ur avstånden?
+?b Hur stort kan \(\sin\alpha\) vara som mest? Vad betyder det för ordningen?
+?c Hur långt är det från mitten till första ordningens maximum? Hur får du vinkeln ur avstånden?
+?d Vilken vinkel har andra ordningens maximum? Hur långt från mitten hamnar det på skärmen?
+?e Vilket samband finns mellan vinkeln, ordningen och våglängden?
+?f Vilken är den högsta ordningen som syns? Hur långt från mitten hamnar den på skärmen?
+a)
+# Vinkeln till första ordningens maximum: \(\tan\alpha=\dfrac{y}{L}\)
+Avståndet från mitten är hälften av 156 cm.
+$ \tan\alpha=\frac{0,78}{2,0}=0,39
+$ \alpha\approx21,3^\circ
+# Gitterekvationen: \(d\sin\alpha=n\lambda\), lös ut \(d\)
+$ d=\frac{1\cdot660\cdot10^{-9}}{\sin21,3^\circ}\approx1,82\cdot10^{-6}~m
+= Gitterkonstanten är 1,82 µm.
+b)
+# Den högsta ordningen: \(\sin\alpha\) är högst 1 i \(d\sin\alpha=n\lambda\)
+$ n\leq\frac{1,82\cdot10^{-6}}{660\cdot10^{-9}}\approx2,8
+Den högsta ordningen är 2. Det finns två maximum på var sida och ett i mitten.
+$ 2\cdot2+1=5
+= Man kan se 5 maximum.
+c)
+# Vinkeln till första ordningens maximum: \(\tan\alpha=\dfrac{y}{L}\)
+Avståndet från mitten är hälften av 123 cm.
+$ \tan\alpha=\frac{0,615}{2,0}=0,3075
+$ \alpha\approx17,1^\circ
+# Gitterekvationen: \(d\sin\alpha=n\lambda\), lös ut \(\lambda\)
+$ \lambda=1,82\cdot10^{-6}\cdot\sin17,1^\circ\approx535\cdot10^{-9}~m
+= Laserns våglängd är 535 nm.
+d)
+# Gitterekvationen: \(d\sin\alpha=n\lambda\), lös ut \(\sin\alpha\)
+$ \sin\alpha=\frac{2\cdot535\cdot10^{-9}}{1,82\cdot10^{-6}}\approx0,5879
+$ \alpha\approx36,0^\circ
+# Avståndet från mitten: \(\tan\alpha=\dfrac{y}{L}\), lös ut \(y\)
+$ y=2,0\cdot\tan36,0^\circ\approx1,45~m
+# Avståndet mellan de båda maximumen
+$ 2\cdot1,45=2,9~m
+= Avståndet är 2,9 m.
+e)
+# Gitterekvationen: \(d\sin\alpha=n\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{1,82\cdot10^{-6}\cdot\sin42^\circ}{3}\approx406\cdot10^{-9}~m
+= Laserns våglängd är 406 nm.
+f)
+# Den högsta ordningen: \(\sin\alpha\) är högst 1 i \(d\sin\alpha=n\lambda\)
+$ n\leq\frac{1,82\cdot10^{-6}}{405\cdot10^{-9}}\approx4,5
+Den högsta ordningen är 4.
+# Gitterekvationen: \(d\sin\alpha=n\lambda\), lös ut \(\sin\alpha\)
+$ \sin\alpha=\frac{4\cdot405\cdot10^{-9}}{1,82\cdot10^{-6}}\approx0,8901
+$ \alpha\approx62,9^\circ
+# Avståndet från mitten: \(\tan\alpha=\dfrac{y}{L}\), lös ut \(y\)
+$ y=2,0\cdot\tan62,9^\circ\approx3,91~m
+# Avståndet mellan de yttersta maximumen
+$ 2\cdot3,91\approx7,8~m
+= Avståndet är 7,8 m.
+## 4.418
+? Hur hör avståndet på skärmen ihop med vinkeln? Vilket samband ger våglängden?
+# Små vinklar vid dubbelspalt: \(d\cdot\dfrac{y}{L}=n\lambda\)
+Första ordningen ger \(n=1\).
+$ \lambda=0,500\cdot10^{-3}\cdot\frac{3,40\cdot10^{-3}}{3,30}\approx5,15\cdot10^{-7}~m
+= Ljusets våglängd är 515 nm.
+## 4.419
+? Vilken ordning gäller avståndet på skärmen? Vilken storhet är okänd?
+# Små vinklar vid dubbelspalt: \(d\cdot\dfrac{y}{L}=n\lambda\), lös ut \(d\)
+Tionde ordningen ger \(n=10\).
+$ d=\frac{10\cdot589\cdot10^{-9}\cdot2,00}{7,26\cdot10^{-3}}\approx1,62\cdot10^{-3}~m
+= Spaltavståndet är 1,62 mm.
+## 4.420
+? Hur stor är gitterkonstanten? Hur får du vinkeln ur avstånden?
+# Gitterkonstanten är avståndet mellan två ritsor
+$ d=\frac{10^{-2}}{5310}\approx1,883\cdot10^{-6}~m
+# Vinkeln till första ordningens maximum: \(\tan\alpha=\dfrac{y}{L}\)
+$ \tan\alpha=\frac{0,488}{1,72}\approx0,2837
+$ \alpha\approx15,84^\circ
+# Gitterekvationen: \(d\sin\alpha=n\lambda\), lös ut \(\lambda\)
+$ \lambda=1,883\cdot10^{-6}\cdot\sin15,84^\circ\approx514\cdot10^{-9}~m
+= Våglängden är 514 nm.
+## 4.421
+? Hur stor är gitterkonstanten? Vilken vinkel får varje linje?
+# Gitterkonstanten är avståndet mellan två ritsor
+$ d=\frac{10^{-3}}{450}\approx2,222\cdot10^{-6}~m
+# Gitterekvationen för den röda linjen: \(d\sin\alpha=n\lambda\), lös ut \(\sin\alpha\)
+$ \sin\alpha=\frac{656\cdot10^{-9}}{2,222\cdot10^{-6}}\approx0,2952
+$ \alpha\approx17,17^\circ
+# Gitterekvationen för den blå linjen
+$ \sin\alpha=\frac{434\cdot10^{-9}}{2,222\cdot10^{-6}}\approx0,1953
+$ \alpha\approx11,26^\circ
+# Skillnaden mellan vinklarna
+$ 17,17^\circ-11,26^\circ=5,91^\circ
+= Vinkeln mellan linjerna är 5,91°.
+## 4.423
+? Vilket samband ger gitterkonstanten? Hur stort kan \(\sin\alpha\) vara som mest?
+?a Vilket samband ger gitterkonstanten? Hur många ritsor får då plats på en millimeter?
+?b Hur stor är gitterkonstanten? Hur stort kan \(\sin\alpha\) vara som mest?
+# Gitterekvationen: \(d\sin\alpha=n\lambda\), lös ut \(d\)
+$ d=\frac{3\cdot500\cdot10^{-9}}{\sin32,0^\circ}\approx2,831\cdot10^{-6}~m
+a)
+# Antalet ritsor på en millimeter
+$ \frac{10^{-3}}{2,831\cdot10^{-6}}\approx353
+= Gittret har 353 ritsor per mm.
+b)
+# Den högsta ordningen: \(\sin\alpha\) är högst 1
+$ n\leq\frac{2,831\cdot10^{-6}}{500\cdot10^{-9}}\approx5,7
+Den högsta ordningen är 5. Det finns fem maximum på var sida och ett i mitten.
+$ 2\cdot5+1=11
+= Man kan se 11 maximum.
+## 4.424
+? Hur stor är gitterkonstanten? Vilket samband ger våglängden?
+# Gitterkonstanten är gittrets bredd delad med antalet ritsor
+$ d=\frac{1,50\cdot10^{-2}}{2400}=6,25\cdot10^{-6}~m
+# Gitterekvationen: \(d\sin\alpha=n\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{6,25\cdot10^{-6}\cdot\sin18,0^\circ}{3}\approx644\cdot10^{-9}~m
+= Ljusets våglängd är 644 nm.
+## 4.425
+? Vilket samband ger gitterkonstanten? Hur många ritsor får då plats på en millimeter?
+# Gitterekvationen: \(d\sin\alpha=n\lambda\), lös ut \(d\)
+$ d=\frac{2\cdot495\cdot10^{-9}}{\sin9,34^\circ}\approx6,10\cdot10^{-6}~m
+# Antalet ritsor på en millimeter
+$ \frac{10^{-3}}{6,10\cdot10^{-6}}\approx164
+= Gittret har 164 ritsor per mm.
+## 4.426
+? Hur långt är det från mitten till första ordningens maximum? Hur får du vinkeln ur avstånden?
+# Vinkeln till första ordningens maximum: \(\tan\alpha=\dfrac{y}{L}\)
+Avståndet från mitten är hälften av 1,2 mm.
+$ \tan\alpha=\frac{0,60}{3,00}=0,20
+$ \alpha\approx11,3^\circ
+# Gitterekvationen: \(d\sin\alpha=n\lambda\), lös ut \(d\)
+$ d=\frac{1\cdot780\cdot10^{-9}}{\sin11,3^\circ}\approx3,98\cdot10^{-6}~m
+= Gitterkonstanten är 4,0 µm.
+## 4.427
+? Vilken är den högsta ordningen när man ser 15 maximum?
+?a Vilken är den högsta ordningen när man ser 15 maximum? Vad krävs för att den ska synas?
+?b Vilken ordning får inte synas? Vad betyder det för gitterkonstanten?
+# Den högsta ordningen
+Ett maximum ligger i mitten och de andra 14 ligger lika många på var sida. Den högsta ordningen är 7.
+a)
+# Sjunde ordningen ska synas: \(d\sin\alpha=7\lambda\), där \(\sin\alpha\) är högst 1
+$ d\geq7\cdot654=4578~nm
+= Det minsta möjliga värdet är 4,58 µm.
+b)
+# Åttonde ordningen ska inte synas: \(d\lt8\lambda\)
+$ 8\cdot654=5232~nm
+= Det största möjliga värdet är 5,23 µm.
+## 4.428
+? Vilka storheter är desamma för de två ljuskällorna?
+# Gitterekvationen: \(d\sin\alpha=n\lambda\)
+Gittret och ordningen är desamma. Då är våglängden proportionell mot \(\sin\alpha\).
+$ \lambda=420\cdot\frac{\sin41^\circ}{\sin26^\circ}\approx629~nm
+= Den okända våglängden är 629 nm.
+## 4.430
+? Vilka våglängder ger maximum vid 30,0°? Vad skiljer dem åt?
+?a Hur stor är produkten \(n\lambda\) vid 30,0°? Vilka ordningar ger en våglängd i intervallet?
+?b Hur stor är produkten \(n\lambda\) vid 30,0°? Vilka ordningar ger en våglängd i intervallet?
+# Gitterkonstanten är avståndet mellan två ritsor
+$ d=\frac{10^{-2}}{2604}\approx3,840\cdot10^{-6}~m
+# Gitterekvationen: \(n\lambda=d\sin\alpha\)
+$ n\lambda=3,840\cdot10^{-6}\cdot\sin30,0^\circ=1,920\cdot10^{-6}~m
+# Pröva olika ordningar
+Våglängden är 1 920 nm delat med ordningen. För \(n=2\) blir den 960 nm, som är för långt. För \(n=5\) blir den 384 nm, som är för kort. Bara \(n=3\) och \(n=4\) ger våglängder i intervallet.
+a)
+# Tredje ordningen ger den längre våglängden
+$ \lambda=\frac{1920}{3}=640~nm
+= Den längre våglängden är 640 nm.
+b)
+# Fjärde ordningen ger den kortare våglängden
+$ \lambda=\frac{1920}{4}=480~nm
+= Den kortare våglängden är 480 nm.
+## 4.432
+? Hur många mellanrum finns det mellan 11 maximum?
+# Avståndet mellan två maximum
+Mellan 11 maximum finns 10 mellanrum.
+$ \Delta y=\frac{52}{10}=5,2~mm
+# Avståndet mellan två ljusa band: \(\Delta y=\dfrac{\lambda L}{d}\), lös ut \(d\)
+$ d=\frac{633\cdot10^{-9}\cdot3,0}{5,2\cdot10^{-3}}\approx3,7\cdot10^{-4}~m
+= Spaltavståndet är 0,37 mm.
+## 4.433
+? Hur stort kan \(\sin\alpha\) vara som mest? Vad betyder det för ordningen?
+?a Hur stort kan \(\sin\alpha\) vara som mest? Vad betyder det för ordningen?
+?b Vilken vinkel har den högsta ordningen? Hur långt från mitten hamnar den på skärmen?
+# Den högsta ordningen: \(\sin\alpha\) är högst 1 i \(d\sin\alpha=n\lambda\)
+$ n\leq\frac{1,50}{0,600}=2,5
+Den högsta ordningen är 2.
+a)
+# Två maximum på var sida och ett i mitten
+$ 2\cdot2+1=5
+= Man kan se 5 maximum.
+b)
+# Gitterekvationen: \(d\sin\alpha=n\lambda\), lös ut \(\sin\alpha\)
+$ \sin\alpha=\frac{2\cdot0,600}{1,50}=0,800
+$ \alpha\approx53,13^\circ
+# Avståndet från mitten: \(\tan\alpha=\dfrac{y}{L}\), lös ut \(y\)
+$ y=3,00\cdot\tan53,13^\circ\approx4,00~m
+# Skärmen ska räcka lika långt åt båda hållen
+$ 2\cdot4,00=8,00~m
+= Skärmen måste vara 8,00 m bred.
+## 4.434
+? Hur stor är gitterkonstanten? Hur stort kan \(\sin\alpha\) vara som mest?
+# Gitterkonstanten är avståndet mellan två linjer
+$ d=\frac{10^{-3}}{650}\approx1,538\cdot10^{-6}~m
+# Den högsta ordningen: \(\sin\alpha\) är högst 1 i \(d\sin\alpha=n\lambda\)
+$ n\leq\frac{1,538\cdot10^{-6}}{490\cdot10^{-9}}\approx3,1
+Den högsta ordningen är 3. Det finns tre maximum på var sida och ett i mitten.
+$ 2\cdot3+1=7
+= Man kan se 7 maximum.
+## 4.436
+? Vad kan du ta reda på om gittret med hjälp av helium-neonlasern?
+# Gitterekvationen för helium-neonlasern: \(d\sin\alpha=n\lambda\), lös ut \(d\)
+$ d=\frac{2\cdot632,8}{\sin53,2^\circ}\approx1580,6~nm
+# Gitterekvationen för den andra ljuskällan, lös ut \(\lambda\)
+Första ordningen ger \(n=1\).
+$ \lambda=1580,6\cdot\sin20,6^\circ\approx556~nm
+= Den andra ljuskällans våglängd är 556 nm.
+## 4.438
+? Vilket samband ger gitterkonstanten? Hur många ritsor får då plats på en millimeter?
+# Gitterekvationen: \(d\sin\alpha=n\lambda\), lös ut \(d\)
+$ d=\frac{3\cdot620\cdot10^{-9}}{\sin15,0^\circ}\approx7,19\cdot10^{-6}~m
+# Antalet ritsor på en millimeter
+$ \frac{10^{-3}}{7,19\cdot10^{-6}}\approx139
+= Gittret har 139 ritsor per mm.
+## 4.439
+? Hur stor är gitterkonstanten? Vilket samband ger våglängden?
+?a Hur stor är gitterkonstanten? Vilket samband ger våglängden?
+?b Hur stor är gitterkonstanten? Vilket samband ger våglängden?
+?c Hur stor är gitterkonstanten? Vilket samband ger våglängden?
+?d Hur stor är gitterkonstanten? Vilket samband ger våglängden?
+# Gitterkonstanten är avståndet mellan två ritsor
+$ d=\frac{10^{-2}}{9800}\approx1,0204\cdot10^{-6}~m
+a)
+# Gitterekvationen: \(d\sin\alpha=n\lambda\), lös ut \(\lambda\)
+Första ordningen ger \(n=1\).
+$ \lambda=1020,4\cdot\sin28,8^\circ\approx492~nm
+= Våglängden är 492 nm.
+b)
+# Gitterekvationen: \(d\sin\alpha=n\lambda\), lös ut \(\lambda\)
+Första ordningen ger \(n=1\).
+$ \lambda=1020,4\cdot\sin36,7^\circ\approx610~nm
+= Våglängden är 610 nm.
+c)
+# Gitterekvationen: \(d\sin\alpha=n\lambda\), lös ut \(\lambda\)
+Första ordningen ger \(n=1\).
+$ \lambda=1020,4\cdot\sin38,6^\circ\approx637~nm
+= Våglängden är 637 nm.
+d)
+# Gitterekvationen: \(d\sin\alpha=n\lambda\), lös ut \(\lambda\)
+Första ordningen ger \(n=1\).
+$ \lambda=1020,4\cdot\sin41,2^\circ\approx672~nm
+= Våglängden är 672 nm.
+## 4.440
+? Vilket samband finns mellan vinkeln, ordningen och våglängden?
+?a Vilket samband finns mellan vinkeln, ordningen och våglängden?
+?b Hur stor är gitterkonstanten? Vilken storhet är okänd för tredje ordningen?
+# Gitterekvationen: \(d\sin\alpha=n\lambda\), lös ut \(d\)
+$ d=\frac{1\cdot589\cdot10^{-9}}{\sin14,5^\circ}\approx2,352\cdot10^{-6}~m
+a)
+= Gitterkonstanten är 2,35 µm.
+b)
+# Gitterekvationen för tredje ordningen, lös ut \(\sin\alpha\)
+$ \sin\alpha=\frac{3\cdot589\cdot10^{-9}}{2,352\cdot10^{-6}}\approx0,7513
+$ \alpha\approx48,7^\circ
+= Vinkeln till tredje ordningens maximum är 48,7°.
+## 4.441
+? Vilken vinkel har andra ordningens maximum? Vad händer med ljusets våglängd i vatten?
+?a Vilken vinkel har andra ordningens maximum? Hur långt från mitten hamnar det på skärmen?
+?b Hur lång är ljusets våglängd i vattnet?
+a)
+# Gitterekvationen: \(d\sin\alpha=n\lambda\), lös ut \(\sin\alpha\)
+$ \sin\alpha=\frac{2\cdot410\cdot10^{-9}}{1,2\cdot10^{-5}}\approx0,06833
+$ \alpha\approx3,918^\circ
+# Avståndet från mitten: \(\tan\alpha=\dfrac{y}{L}\), lös ut \(y\)
+$ y=15\cdot\tan3,918^\circ\approx1,03~cm
+= Avståndet är 1,03 cm.
+b)
+# Våglängden i vatten: \(\lambda_{\text{vatten}}=\dfrac{\lambda}{n}\)
+$ \lambda_{\text{vatten}}=\frac{410}{1,33}\approx308,3~nm
+# Gitterekvationen för andra ordningen: \(d\sin\alpha=2\lambda\)
+$ \sin\alpha=\frac{2\cdot308,3\cdot10^{-9}}{1,2\cdot10^{-5}}\approx0,05138
+$ \alpha\approx2,945^\circ
+# Avståndet från mitten: \(\tan\alpha=\dfrac{y}{L}\), lös ut \(y\)
+$ y=15\cdot\tan2,945^\circ\approx0,77~cm
+= Avståndet i vatten är 0,77 cm.
+## 4.442
+? Hur stor är gitterkonstanten? Vilken våglängd ligger längst in och vilken ligger längst ut i varje spektrum?
+?a Hur stor är gitterkonstanten? Vilket samband ger vinkeln?
+?b Hur stor är gitterkonstanten? Vilket samband ger vinkeln?
+?c Vilken våglängd ligger längst ut i spektrumet? Vilken ordning gäller det?
+?d Hur stort kan \(\sin\alpha\) vara som mest? Vilken våglängd ger det i fjärde ordningen?
+# Gitterkonstanten är avståndet mellan två ritsor
+$ d=\frac{10^{-3}}{400}=2,50\cdot10^{-6}~m
+a)
+# Gitterekvationen: \(d\sin\alpha=n\lambda\), lös ut \(\sin\alpha\)
+$ \sin\alpha=\frac{1\cdot410\cdot10^{-9}}{2,50\cdot10^{-6}}=0,164
+$ \alpha\approx9,44^\circ
+= Spektrumet börjar vid 9,44°.
+b)
+# Gitterekvationen: \(d\sin\alpha=n\lambda\), lös ut \(\sin\alpha\)
+$ \sin\alpha=\frac{1\cdot660\cdot10^{-9}}{2,50\cdot10^{-6}}=0,264
+$ \alpha\approx15,3^\circ
+= Spektrumet slutar vid 15,3°.
+c)
+# Gitterekvationen: \(d\sin\alpha=n\lambda\), lös ut \(\sin\alpha\)
+Den längsta våglängden, 660 nm, ligger längst ut.
+$ \sin\alpha=\frac{3\cdot660\cdot10^{-9}}{2,50\cdot10^{-6}}=0,792
+$ \alpha\approx52,4^\circ
+= Tredje ordningens spektrum slutar vid 52,4°.
+d)
+# Den längsta synliga våglängden har \(\sin\alpha=1\): \(d=4\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{2500}{4}=625~nm
+= Den längsta våglängden som syns är 625 nm.
+## 4.443
+? Vad är lika för de två maximumen, och vad skiljer dem åt?
+# Gitterekvationen: \(d\sin\alpha=n\lambda\)
+Vinkeln och våglängden är desamma.
+$ d_A\sin\alpha=1\cdot\lambda
+$ d_B\sin\alpha=2\cdot\lambda
+# Dela ekvationerna med varandra
+$ \frac{d_B}{d_A}=2
+= Kvoten är 2.
+## 4.444
+? Var på skärmen hamnar spektrumets båda ändar?
+# Gitterkonstanten är avståndet mellan två linjer
+$ d=\frac{10^{-3}}{780}\approx1,282\cdot10^{-6}~m
+# Vinklarna till spektrumets ändar: \(d\sin\alpha=n\lambda\)
+$ \sin\alpha_1=\frac{410\cdot10^{-9}}{1,282\cdot10^{-6}}\approx0,3198
+$ \alpha_1\approx18,65^\circ
+$ \sin\alpha_2=\frac{750\cdot10^{-9}}{1,282\cdot10^{-6}}\approx0,5850
+$ \alpha_2\approx35,80^\circ
+# Avstånden från mitten: \(\tan\alpha=\dfrac{y}{L}\), lös ut \(y\)
+$ y_1=3,40\cdot\tan18,65^\circ\approx1,148~m
+$ y_2=3,40\cdot\tan35,80^\circ\approx2,452~m
+# Spektrumets bredd
+$ 2,452-1,148\approx1,30~m
+= Första ordningens spektrum är 1,30 m brett.
+## 4.445
+? Hur stor är gitterkonstanten? Vilken vinkel får varje färg?
+# Gitterkonstanten är avståndet mellan två ritsor
+$ d=\frac{1}{6,5\cdot10^5}\approx1,538\cdot10^{-6}~m
+# Gitterekvationen för rött ljus: \(d\sin\alpha=n\lambda\), lös ut \(\sin\alpha\)
+$ \sin\alpha=\frac{2\cdot7,0\cdot10^{-7}}{1,538\cdot10^{-6}}\approx0,910
+$ \alpha\approx65,5^\circ
+# Gitterekvationen för blått ljus
+$ \sin\alpha=\frac{2\cdot4,5\cdot10^{-7}}{1,538\cdot10^{-6}}\approx0,585
+$ \alpha\approx35,8^\circ
+# Skillnaden mellan vinklarna
+$ 65,5^\circ-35,8^\circ=29,7^\circ
+= Vinkeln mellan rött och blått ljus är 29,7°.
+## 4.446
+? Vilket samband finns mellan vinkeln, ordningen och våglängden?
+?a Hur stor är gitterkonstanten? Vilket samband ger vinkeln?
+?b Vad måste gälla för \(n\lambda\) om två linjer hamnar vid samma vinkel?
+?c Hur stor är gitterkonstanten? Hur stort kan \(\sin\alpha\) vara som mest?
+a)
+# Gitterkonstanten är gittrets bredd delad med antalet ritsor
+$ d=\frac{2,54\cdot10^{-2}}{8000}=3,175\cdot10^{-6}~m
+# Gitterekvationen: \(d\sin\alpha=n\lambda\), lös ut \(\sin\alpha\)
+$ \sin\alpha=\frac{3\cdot546\cdot10^{-9}}{3,175\cdot10^{-6}}\approx0,5159
+$ \alpha\approx31,1^\circ
+= Vinkeln är 31,1°.
+b)
+# Samma vinkel ger samma produkt \(n\lambda\): \(d\sin\alpha=n\lambda\)
+$ 4\lambda=3\cdot578
+$ \lambda=\frac{1734}{4}=433,5~nm
+= Den blå linjens våglängd är 434 nm.
+c)
+# Gitterkonstanten är avståndet mellan två linjer
+$ d=\frac{10^{-2}}{5000}=2,00\cdot10^{-6}~m
+# Den högsta ordningen: \(\sin\alpha\) är högst 1 i \(d\sin\alpha=n\lambda\)
+$ n\leq\frac{2,00\cdot10^{-6}}{405\cdot10^{-9}}\approx4,9
+Den högsta ordningen är 4. Det finns fyra maximum på var sida och ett i mitten.
+$ 2\cdot4+1=9
+= Man kan få 9 maximum.

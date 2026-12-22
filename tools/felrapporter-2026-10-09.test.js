@@ -17,7 +17,7 @@ test('1.84 följer både den lodräta kraftbalansen och cirkelrörelsen',()=>{
   assert.ok(Math.abs(normal*Math.sin(theta)-mass*v*v/r)<1e-9);
  }
  assert.equal(Math.round(t.rättSvar*10)/10,36.2);assert.equal(t.tolerans,.06);
- assert.match(t.s,/F_N\\cos\\theta=mg/);assert.match(t.s,/F_N\\sin\\theta=\\frac\{mv\^2\}\{r\}/);assert.doesNotMatch(t.s,/facit-steglista/);
+ assert.match(t.s,/F_N\\cos\\theta=mg/);assert.match(t.s,/F_N\\sin\\theta=\\frac\{mv\^2\}\{r\}/);assert.match(t.s,/facit-rubrik/);
 });
 function lines(id){return [...q('BANKMA2',id).t.matchAll(/<line\b([^>]+)>/g)].map(m=>Object.fromEntries([...m[1].matchAll(/(x1|y1|x2|y2)="([^"]+)"/g)].map(x=>[x[1],+x[2]])));}
 function point(l,end=false){return end?[l.x2,l.y2]:[l.x1,l.y1];}

@@ -1,0 +1,166 @@
+## 2.351
+# Hastigheten är höjdens derivata: \(h'(t)\)
+$ h'(t)=20-10t
+# Lös \(h'(t)=0\)
+$ 20-10t=0\quad\Leftrightarrow\quad t=2
+% h t: + 2 -
+Bollen stiger så länge \(h'(t)\gt0\) och sjunker när \(h'(t)\lt0\).
+# Beräkna den största höjden
+$ h(2)=20\cdot2-5\cdot2^2=20
+= Bollen stiger de första 2 sekunderna och sjunker mellan \(t=2\) s och \(t=4\) s. Den största höjden är 20 m.
+## 3.111
+a)
+# Hastigheten är lägets derivata: \(v(t)=s'(t)\)
+$ v(t)=3t^2-12t+9
+b)
+# Riktningen byts där hastigheten byter tecken: \(v(t)=0\)
+$ t^2-4t+3=0\quad\Rightarrow\quad t=2\pm\sqrt{4-3}=2\pm1
+% s t: + 1 - 3 +
+Hastigheten byter tecken i båda nollställena.
+= Efter 1 sekund och efter 3 sekunder.
+c)
+# Läget ökar när \(v(t)\) är positiv
+Pröva ett värde i varje intervall.
+$ v(0)=9\gt0
+$ v(2)=12-24+9=-3\lt0
+$ v(4)=48-48+9=9\gt0
+= Läget ökar för \(0\le t\le1\) och \(t\ge3\) och minskar för \(1\le t\le3\).
+## 3.137
+# Lådans mått måste vara positiva
+Höjden är \(x\) och bottenkanten \(24-2x\).
+$ 24-2x\gt0\quad\Leftrightarrow\quad x\lt12
+Möjliga värden är \(0\lt x\lt12\).
+# Jämför derivatans nollställen med intervallet
+\(x=12\) ligger inte i intervallet. Då är bottenkanten 0 och volymen 0.
+$ V(4)=4\cdot(24-8)^2=4\cdot256=1024
+Volymen är noll i båda ändarna av intervallet och 1024 cm³ för \(x=4\). Därför ger \(x=4\) den största volymen.
+= \(x=4\) cm. När \(x=12\) är bottenkanten 0, så då blir det ingen låda.
+## 3.203
+# Derivera höjden
+$ h'(t)=20-9,8t
+# Sätt in \(t=3\)
+$ h'(3)=20-9,8\cdot3=-9,4
+# Tolka: \(h'(t)\) är hastigheten i m/s
+Minustecknet visar att höjden minskar.
+= \(h'(3)=-9,4\) m/s. Efter 3 s är bollen på väg nedåt med farten 9,4 m/s.
+## 3.266
+? Skriv skillnaden mellan sträckorna som en funktion. Jämför dess belopp i derivatans nollställe och i ändpunkterna.
+# Skillnaden mellan sträckorna: \(D(t)=G(t)-F(t)\)
+$ D(t)=t^3-6t^2+36t-28t=t^3-6t^2+8t
+Avståndet är \(|D(t)|\).
+# Lös \(D'(t)=0\)
+$ D'(t)=3t^2-12t+8
+$ t^2-4t+\frac83=0\quad\Rightarrow\quad t=2\pm\sqrt{4-\frac83}
+Det ger \(t\approx0,845\) och \(t\approx3,155\). Bara \(t\approx0,845\) ligger i intervallet.
+# Jämför avstånden
+$ |D(0)|=0
+$ |D(0,845)|\approx3,08
+$ |D(3)|=|27-54+24|=3
+= Avståndet är störst efter cirka 0,85 h och är då cirka 3,08 km.
+## 3.294
+? Skriv skillnaden mellan sträckorna som en funktion. Jämför dess belopp i derivatans nollställen och i ändpunkterna.
+# Skillnaden mellan sträckorna: \(D(t)=F(t)-G(t)\)
+$ D(t)=28t-(t^3-5t^2+34t)=-t^3+5t^2-6t
+Avståndet är \(|D(t)|\).
+# Lös \(D'(t)=0\)
+$ D'(t)=-3t^2+10t-6
+$ t^2-\frac{10}{3}t+2=0\quad\Rightarrow\quad t=\frac53\pm\sqrt{\frac{25}{9}-2}
+Det ger \(t\approx0,785\) och \(t\approx2,549\). Båda ligger i intervallet.
+# Jämför avstånden
+$ |D(0)|=0
+$ |D(0,785)|\approx|-2,11|=2,11
+$ |D(2,549)|\approx0,63
+$ |D(3)|=|-27+45-18|=0
+# Skriv tiden i minuter
+$ 0,785\cdot60\approx47
+= Avståndet är störst efter cirka 47 min (0,785 h) och är då cirka 2,11 km.
+## 3.526
+# Lös \(h'(x)=0\)
+$ h'(x)=0,12x^3-x=x(0,12x^2-1)
+$ x=0\ \text{ eller }\ x^2=\frac{1}{0,12}
+Derivatan är noll för \(x=0\) och \(x\approx\pm2,89\). Alla ligger i intervallet.
+# Beräkna höjden i nollställena
+$ h(0)=4
+$ h(\pm2,89)\approx1,92
+# Beräkna höjden i ändpunkterna
+$ h(\pm3)=0,03\cdot81-0,5\cdot9+4=1,93
+= Den största höjden är 4, när \(x=0\). Den minsta är cirka 1,92, när \(x\approx\pm2,89\).
+## 3.557
+# Derivera volymen
+$ V'(t)=12-2t
+# Sätt in \(t=3\)
+$ V'(3)=12-2\cdot3=6
+# Tolka: \(V'(t)\) har enheten liter per minut
+Derivatan är positiv, så vattenvolymen ökar.
+## 3.559
+# Derivera intäkten
+$ f'(x)=-4x+120
+# Sätt in \(x=20\)
+$ f'(20)=-4\cdot20+120=40
+# Tolka: \(f'(x)\) har enheten kronor per planta
+Derivatan är positiv, så intäkten ökar när fler plantor säljs.
+= \(f'(20)=40\). När 20 plantor säljs ökar intäkten med cirka 40 kr för varje ytterligare planta.
+## 3.560
+# Lös \(f'(t)=0\)
+$ f'(t)=-10t+30
+$ -10t+30=0\quad\Leftrightarrow\quad t=3
+# Beräkna höjden i nollstället
+$ f(3)=-5\cdot3^2+30\cdot3+2=47
+# Beräkna höjden i ändpunkterna
+$ f(0)=2
+$ f(6)=-5\cdot6^2+30\cdot6+2=2
+= Största värdet är 47 m, efter 3 s. Minsta värdet är 2 m, vid \(t=0\) s och \(t=6\) s.
+## 3.564
+? Lös \(f'(t)=0\). Jämför populationen där med värdena i början och i slutet av perioden.
+# Lös \(f'(t)=0\) med pq-formeln
+$ f'(t)=3t^2-24t+36
+$ t^2-8t+12=0\quad\Rightarrow\quad t=4\pm\sqrt{16-12}=4\pm2
+Både \(t=2\) och \(t=6\) ligger i intervallet.
+# Beräkna populationen i nollställena
+$ f(2)=8-48+72+500=532
+$ f(6)=216-432+216+500=500
+# Beräkna populationen i ändpunkterna
+$ f(0)=500
+$ f(10)=1000-1200+360+500=660
+= Det största värdet är 660 individer, efter 10 år. Det minsta är 500 individer, vid start och efter 6 år.
+## 3.565
+? När är \(P'(t)=0\)? Undersök tecknet på derivatan före och efter.
+# Lös \(P'(t)=0\)
+$ P'(t)=-8t+24
+$ -8t+24=0\quad\Leftrightarrow\quad t=3
+# Teckentabell
+% P t: + 3 -
+Effekten ökar när derivatan är positiv och minskar när den är negativ.
+= Effekten ökar de första 3 timmarna och minskar de sista 3 timmarna.
+## 3.578
+# Lös \(h'(x)=0\)
+$ h'(x)=-0,16x+0,0024x^3=x(0,0024x^2-0,16)
+$ x=0\ \text{ eller }\ x^2=\frac{0,16}{0,0024}
+Derivatan är noll för \(x=0\) och \(x\approx\pm8,165\). Alla ligger i intervallet.
+# Beräkna höjden i nollställena
+$ h(0)=14
+$ h(\pm8,165)\approx11,33
+# Beräkna höjden i ändpunkterna
+$ h(\pm10)=14-0,08\cdot100+0,0006\cdot10\,000=12
+= Den största höjden är 14 m, vid \(x=0\). Den minsta är cirka 11,33 m, vid \(x\approx\pm8,17\).
+## 3.744
+# Tangentens lutning är derivatan: \(k=f'(a)\)
+$ f'(x)=-\frac{1}{x^2}
+$ k=-\frac{1}{a^2}
+# Tangentens ekvation med \(y-y_1=k(x-x_1)\)
+$ y-\frac1a=-\frac{1}{a^2}(x-a)\quad\Leftrightarrow\quad y=-\frac{x}{a^2}+\frac2a
+# Skärningen med \(y\)-axeln: \(x=0\)
+$ y=\frac2a
+# Skärningen med \(x\)-axeln: \(y=0\)
+$ \frac{x}{a^2}=\frac2a\quad\Leftrightarrow\quad x=2a
+# Triangelns area: \(A=\frac{bh}{2}\)
+$ A=\frac{2a\cdot\frac2a}{2}=\frac42=2
+Arean innehåller inte \(a\). Den är alltså 2 areaenheter för alla \(a\gt0\).
+## 2.552
+? Beräkna vikten efter till exempel 21 dygn. Är den rimlig?
+# Pröva modellen efter 3 veckor: \(t=21\)
+$ V(21)=5\cdot21^3-135\cdot21+3500=46\,970
+Vikten skulle vara cirka 47 kg, vilket är orimligt.
+# Varför modellen inte fungerar
+Termen \(5t^3\) växer mycket snabbt när \(t\) blir stort. Modellen kan bara beskriva de första dygnen, när barnet först går ned lite i vikt och sedan upp igen.
+= Den stämmer dåligt. Efter 21 dygn ger modellen cirka 47 kg, så den gäller bara under de första dygnen.

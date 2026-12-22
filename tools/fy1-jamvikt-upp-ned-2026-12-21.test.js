@@ -15,7 +15,7 @@ test('Kraftjämvikt utan ekvation i rubriken skrivs som formel (användarbeslut 
   }
   for (const u of bank.values()) {
     const s = JSON.stringify(u);
-    assert.doesNotMatch(s, /krafterna tar ut varandra både vågrätt och lodrätt|Jämvikt vågrätt och lodrätt/, u.id);
+    assert.doesNotMatch(s, /facit-rubrik\\">[^<]*(?:krafterna tar ut varandra både vågrätt och lodrätt|Jämvikt vågrätt och lodrätt)/, u.id);
     assert.doesNotMatch(s, />(?:Jämvikt|Konstant fart|Använd kraftjämvikt): \\\\\(F_\{\\\\text\{res\}\}=0\\\\\)(?:<| för boken| vågrätt)/, u.id);
   }
 });

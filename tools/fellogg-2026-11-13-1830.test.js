@@ -32,7 +32,7 @@ test('Vektorkedjornas kalibrering och fysik bevaras vid radbrytning',()=>{
  for(const id of['4.933','4.938','4.939','4.940','4.947','4.948'])for(const p of q('BANK',id).spelDelar)assert.ok(p.s&&p.t,id);
 });
 test('Pulsmötet avser en markerad punkt och har en figur även för hela summan',()=>{
- const t=fy('2.69');assert.equal((t.t.match(/går 0,30 m\/s/g)||[]).length,2);assert.match(t.s,/0\{,\}60\+0\{,\}60=1\{,\}20/);assert.match(t.t,/där, och åt vilket håll/);assert.match(t.t,/Skissa också/);assert.match(t.s,/<svg/);assert.match(t.s,/punkt för punkt/);assert.match(t.s,/1,0 cm över/);assert.match(t.s,/ungefär 2 cm under/);
+ const t=fy('2.69');assert.equal((t.t.match(/går 0,30 m\/s/g)||[]).length,2);assert.match(t.s,/0\{,\}60\+0\{,\}60=1\{,\}20/);assert.match(t.t,/där, och åt vilket håll/);assert.match(t.t,/Skissa också/);assert.match(t.s,/<svg/);assert.match(t.s,/punkt för punkt/);assert.match(t.s,/1,0 cm över/);assert.match(t.s,/cirka 2 cm under/);
 });
 test('Samtliga berörda fysikuppgifter tillåter miniräknare; ingen behöver GeoGebra',()=>{
  for(const id of['4.403','4.456','4.454','2.104','2.99','2.101','2.103','2.105','2.172','2.135','2.179','2.69']){const t=fy(id);assert.equal(t.miniräknare,true,id);assert.equal(t.geogebra,false,id);for(const p of t.spelDelar||[])assert.notEqual(p.miniräknare,false,id);}

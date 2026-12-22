@@ -1,0 +1,279 @@
+## 4.14
+? Låt \(x\) och \(y\) vara antalet av A och B. Varje rad i tabellen ger ett villkor.
+# Villkoren: använd mängd \(\le\) tillgång
+Bageriet gör \(x\) stycken A och \(y\) stycken B.
+$ \text{mjöl:}\quad 2x+y\le40
+$ \text{arbetstid:}\quad x+2y\le50
+Dessutom är \(x\ge0\) och \(y\ge0\).
+# Målfunktionen är vinsten
+$ V=60x+80y
+# Skärningspunkten mellan linjerna
+Ur den första ekvationen får vi \(y=40-2x\). Sätt in i den andra.
+$ x+2(40-2x)=50\quad\Leftrightarrow\quad x=10
+$ y=40-2\cdot10=20
+# Jämför vinsten i hörnpunkterna
+$ V(0, 0)=0
+$ V(0, 25)=80\cdot25=2000
+$ V(10, 20)=60\cdot10+80\cdot20=2200
+$ V(20, 0)=60\cdot20=1200
+= 10 stycken A och 20 stycken B ger den största vinsten, 2200 kr.
+## 4.19
+? Bestäm områdets hörnpunkter och jämför intäkten i dem. Var skär begränsningslinjerna varandra?
+# Skärningspunkten mellan linjerna
+Ur \(3x+y=60\) får vi \(y=60-3x\). Sätt in i \(2x+4y=96\).
+$ 2x+4(60-3x)=96\quad\Leftrightarrow\quad x=14,4
+$ y=60-3\cdot14,4=16,8
+# Hörnpunkterna på axlarna
+På \(x\)-axeln är \(3x\le60\) det strängaste villkoret, så hörnet är \((20, 0)\). På \(y\)-axeln är \(4y\le96\) strängast, så hörnet är \((0, 24)\).
+# Jämför intäkten i hörnpunkterna
+$ I(0, 0)=0
+$ I(20, 0)=500\cdot20=10\,000
+$ I(0, 24)=700\cdot24=16\,800
+$ I(14,4;\ 16,8)=500\cdot14,4+700\cdot16,8=18\,960
+= Den största intäkten är 18 960 tusen kronor, när \(x=14,4\) ton och \(y=16,8\) ton.
+## 4.34
+# Skriv om målfunktionen med \(x+y\)
+$ Z=5x+5y=5(x+y)
+# På kanten är \(x+y=8\)
+$ Z=5\cdot8=40
+Alla punkter på kantsegmentet ger samma värde, och inget annat i området ger ett större värde.
+= Oändligt många. Varje punkt på kantsegmentet ger det största värdet, \(Z=40\).
+## 4.39
+? Vad betyder \(x=3,6\) i situationen? Vilka punkter kan man undersöka i stället?
+# Antal fordon är heltal
+Man kan inte använda 3,6 bussar eller 7,2 minibussar.
+# Lägg till villkoret att \(x\) och \(y\) är heltal
+Undersök heltalspunkter nära \((3,6;\ 7,2)\).
+# Kontrollera villkoren och jämför målfunktionen
+Ta bort de punkter som inte uppfyller alla villkor. Beräkna målfunktionen i de punkter som är kvar och välj den bästa.
+= Antalet bussar måste vara ett heltal. Undersök heltalspunkter i närheten som uppfyller alla villkor och jämför målfunktionens värden där.
+## 4.59
+? Skriv ett villkor för arbetstiden och ett för råvaran. Bestäm sedan hörnpunkterna och jämför vinsten.
+# Villkoren: använd mängd \(\le\) tillgång
+Köket gör \(x\) kg A och \(y\) kg B.
+$ \text{arbetstid:}\quad 2x+4y\le120
+$ \text{råvara:}\quad 4x+2y\le120
+Dessutom är \(x\ge0\) och \(y\ge0\).
+# Målfunktionen är vinsten
+$ V=18x+22y
+# Skärningspunkten mellan linjerna
+Ur \(4x+2y=120\) får vi \(y=60-2x\). Sätt in i \(2x+4y=120\).
+$ 2x+4(60-2x)=120\quad\Leftrightarrow\quad x=20
+$ y=60-2\cdot20=20
+# Jämför vinsten i hörnpunkterna
+$ V(0, 0)=0
+$ V(30, 0)=18\cdot30=540
+$ V(0, 30)=22\cdot30=660
+$ V(20, 20)=18\cdot20+22\cdot20=800
+= Den största vinsten är 800 kr, när köket gör 20 kg av varje blandning.
+## 4.84
+? När är nivålinjerna till \(Z\) parallella med en av områdets kanter?
+# Nivålinjernas lutning: \(y=\frac{Z}{6}-\frac{p}{6}x\)
+$ k=-\frac{p}{6}
+Flera punkter ger samma största värde när nivålinjen är parallell med en kant.
+# Kanten mellan \((0, 6)\) och \((4, 4)\)
+$ k=\frac{4-6}{4-0}=-\frac12
+$ -\frac{p}{6}=-\frac12\quad\Leftrightarrow\quad p=3
+# Kanten mellan \((4, 4)\) och \((8, 0)\)
+$ k=\frac{0-4}{8-4}=-1
+$ -\frac{p}{6}=-1\quad\Leftrightarrow\quad p=6
+# Kontrollera värdena i hörnpunkterna
+För \(p=3\) är \(Z\) lika med 36, 36 och 24 i de tre hörnen \((0, 6)\), \((4, 4)\) och \((8, 0)\). För \(p=6\) är \(Z\) lika med 36, 48 och 48.
+= \(p=3\) eller \(p=6\).
+## 4.89
+? Vad kan hända med kostnaden per vara när produktionen blir stor? Kan alla värden på \(x\) och \(y\) användas?
+# Situation 1: kostnaden eller vinsten per vara ändras
+Vid stor produktion kan företaget behöva betala övertid, eller få mängdrabatt på råvaran. Då är vinsten per vara inte konstant. Modellen blir bättre med olika linjära uttryck i olika intervall.
+# Situation 2: antalet måste vara ett heltal
+Modellen kan ge ett svar som 12,4 maskiner. Det går inte att genomföra. Modellen blir bättre om man lägger till villkoret att \(x\) och \(y\) är heltal.
+Andra svar kan också vara rätt, till exempel att företaget inte får sålt hur många varor som helst.
+= Till exempel att vinsten per vara ändras vid övertid eller mängdrabatt, och att antal måste vara heltal. Modellen kan förbättras med olika uttryck i olika intervall och med heltalsvillkor.
+## 4.94
+? Skriv \(5x+py=Z\) på formen \(y=kx+m\). Hur beror lutningen på \(p\)?
+# Nivålinjernas lutning beror på \(p\)
+$ 5x+py=Z\quad\Leftrightarrow\quad y=-\frac{5}{p}x+\frac{Z}{p}
+Lutningen är \(-\frac5p\). När \(p\) ändras vrids nivålinjerna.
+# Det största värdet finns där nivålinjen lämnar området
+När linjen har en annan lutning kan den sista punkten den rör vid vara ett annat hörn. Det händer när lutningen passerar lutningen hos en kant vid \((6, 4)\).
+# Gränsfallet
+När nivålinjen är parallell med kanten ger båda hörnen, och alla punkter mellan dem, samma största värde.
+= En ändring av \(p\) ändrar nivålinjernas lutning \(-\frac5p\). Då kan nivålinjen lämna området i ett annat hörn.
+## 4.99
+? Bestäm områdets fyra hörnpunkter och beräkna \(Z\) i dem. Åt vilket håll flyttas nivålinjen när \(Z\) ökar?
+# Skärningspunkten mellan linjerna
+Ur \(2x+y=10\) får vi \(y=10-2x\). Sätt in i \(x+2y=8\).
+$ x+2(10-2x)=8\quad\Leftrightarrow\quad x=4
+$ y=10-2\cdot4=2
+# Beräkna \(Z=4x+3y\) i hörnpunkterna
+$ Z(0, 0)=0
+$ Z(0, 4)=3\cdot4=12
+$ Z(4, 2)=4\cdot4+3\cdot2=22
+$ Z(5, 0)=4\cdot5=20
+# Kontrollera med nivålinjer
+Rita linjen \(4x+3y=c\) för något värde på \(c\). När \(c\) ökar flyttas linjen parallellt uppåt åt höger. Den sista punkten i området som linjen går genom är \((4, 2)\).
+= \(Z\) är störst i hörnet \((4, 2)\). Där är \(Z=22\).
+## 4.148
+? Beräkna båda målfunktionerna i alla fyra hörnpunkterna. Vilken lutning har nivålinjerna?
+# Beräkna \(Z_1=3x+4y\) i hörnpunkterna
+$ Z_1(0, 0)=0
+$ Z_1(0, 7)=4\cdot7=28
+$ Z_1(4, 5)=3\cdot4+4\cdot5=32
+$ Z_1(8, 0)=3\cdot8=24
+# Beräkna \(Z_2=5x+2y\) i hörnpunkterna
+$ Z_2(0, 0)=0
+$ Z_2(0, 7)=2\cdot7=14
+$ Z_2(4, 5)=5\cdot4+2\cdot5=30
+$ Z_2(8, 0)=5\cdot8=40
+# Koefficienterna bestämmer nivålinjernas lutning
+Lutningen är \(-\frac34\) för \(Z_1\) och \(-\frac52\) för \(Z_2\). Den brantare linjen lämnar området i ett annat hörn.
+= \(Z_1\) är störst i \((4, 5)\) och \(Z_2\) i \((8, 0)\). Koefficienterna bestämmer nivålinjernas lutning, och därmed i vilket hörn linjen lämnar området.
+## 4.163
+# Nivålinjer: alla punkter med samma \(Z\) ligger på en rät linje
+När \(Z\) ändras flyttas linjen parallellt.
+# Den sista kontakten med området är i ett hörn
+Flytta linjen åt det håll där \(Z\) ökar. Området har raka kanter. Den sista punkten linjen rör vid är därför ett hörn, eller en hel kant om linjen är parallell med den. Även en kant har hörn i ändarna.
+Därför räcker det att jämföra målfunktionens värden i hörnpunkterna.
+## 4.166
+? Skriv ett villkor för arbetstiden och ett för råvarorna. Bestäm sedan hörnpunkterna och jämför vinsten.
+# Villkoren: använd mängd \(\le\) tillgång
+Kaféet säljer \(x\) smörgåsar och \(y\) sallader.
+$ \text{arbetstid:}\quad 2x+4y\le80
+$ \text{råvaror:}\quad 3x+2y\le72
+Dessutom är \(x\ge0\) och \(y\ge0\).
+# Målfunktionen är vinsten
+$ V=35x+50y
+# Skärningspunkten mellan linjerna
+Ur \(2x+4y=80\) får vi \(x=40-2y\). Sätt in i \(3x+2y=72\).
+$ 3(40-2y)+2y=72\quad\Leftrightarrow\quad y=12
+$ x=40-2\cdot12=16
+# Jämför vinsten i hörnpunkterna
+$ V(0, 0)=0
+$ V(0, 20)=50\cdot20=1000
+$ V(16, 12)=35\cdot16+50\cdot12=1160
+$ V(24, 0)=35\cdot24=840
+= Den största vinsten är 1160 kr, när kaféet säljer 16 smörgåsar och 12 sallader.
+## 4.169
+? Raderna för arbete och material ger två villkor. Raden för nytta ger målfunktionen.
+# Villkoren: använd mängd \(\le\) tillgång
+$ \text{arbete:}\quad 3x+2y\le30
+$ \text{material:}\quad 2x+3y\le24
+Dessutom är \(x\ge0\) och \(y\ge0\).
+# Målfunktionen är nyttan
+$ N=5x+4y
+# Skärningspunkten mellan linjerna
+Multiplicera den första ekvationen med 3 och den andra med 2.
+$ 9x+6y=90
+$ 4x+6y=48
+Subtrahera den andra från den första.
+$ 5x=42\quad\Leftrightarrow\quad x=8,4
+$ y=\frac{30-3\cdot8,4}{2}=2,4
+# Jämför nyttan i hörnpunkterna
+$ N(0, 0)=0
+$ N(0, 8)=4\cdot8=32
+$ N(8,4;\ 2,4)=5\cdot8,4+4\cdot2,4=51,6
+$ N(10, 0)=5\cdot10=50
+= 8,4 enheter av A och 2,4 enheter av B ger störst nytta, 51,6 poäng.
+## 4.172
+? Var skär linjerna \(x+y=8\) och \(2x+y=12\) varandra? Vilket villkor är strängast på varje axel?
+# Skärningspunkten mellan linjerna
+Subtrahera \(x+y=8\) från \(2x+y=12\).
+$ x=12-8=4
+$ y=8-4=4
+# Hörnpunkterna på axlarna
+På \(x\)-axeln är \(2x\le12\) strängast, så hörnet är \((6, 0)\). På \(y\)-axeln är \(y\le8\) strängast, så hörnet är \((0, 8)\).
+# Beräkna \(Z=3x+5y\) i hörnpunkterna
+$ Z(0, 0)=0
+$ Z(6, 0)=3\cdot6=18
+$ Z(4, 4)=3\cdot4+5\cdot4=32
+$ Z(0, 8)=5\cdot8=40
+= Hörnpunkterna är \((0,\,0)\), \((6,\,0)\), \((4,\,4)\) och \((0,\,8)\). Det största värdet är \(Z=40\), i \((0,\,8)\).
+## 4.175
+? Uppfyller den avrundade punkten säkert alla villkor? Vilka andra punkter bör jämföras?
+# Välj heltalspunkter nära \((3,7;\ 6,4)\)
+Pröva till exempel \((3, 6)\), \((3, 7)\), \((4, 6)\) och \((4, 7)\).
+# Ta bort de punkter som inte är tillåtna
+Kontrollera alla villkor för varje punkt.
+# Jämför målfunktionens värden
+Den tillåtna punkt som har bäst värde är heltalslösningen. Ibland måste man även undersöka punkter lite längre bort.
+# Varför det inte räcker att avrunda
+Avrundning ger \((4, 6)\). Den punkten kan ligga utanför området, och även om den är tillåten kan en annan heltalspunkt vara bättre.
+= Jämför målfunktionens värde i tillåtna heltalspunkter nära \((3,7;\ 6,4)\). Avrundning kan ge en punkt som inte är tillåten eller missa den bästa.
+## 4.178
+? Bryt ut 3 ur målfunktionen. Vilket värde får den på kanten?
+# Skriv om målfunktionen med \(2x+y\)
+$ Z=6x+3y=3(2x+y)
+# På kanten är \(2x+y=10\)
+$ Z=3\cdot10=30
+Alla punkter på kantsegmentet ger samma värde. Nivålinjen är parallell med kanten.
+= Alla punkter på kantsegmentet ger samma största värde, \(Z=30\). Det finns alltså oändligt många lösningar.
+## 4.187
+# Målfunktionen tar hänsyn till vinsten per styck
+Den säger hur mycket varje vara bidrar med.
+# Villkoren tar hänsyn till resurserna
+En vara med hög vinst kan kräva mycket arbetstid eller råvara. Då räcker resurserna till få sådana varor.
+# Ett exempel
+Vara A ger 10 kr och tar 5 minuter. Vara B ger 6 kr och tar 2 minuter. A ger mest per styck, men B ger mest per minut.
+$ \text{A:}\quad\frac{10}{5}=2\ \text{kr/min}
+$ \text{B:}\quad\frac{6}{2}=3\ \text{kr/min}
+= Resurserna begränsar också. En vara med högre vinst kan kräva så mycket av en resurs att det lönar sig att göra fler av den andra.
+## 4.193
+? Kontrollera båda kraven: heltal och högst 7 anläggningar totalt.
+# Kontrollera kraven för \((2,4;\ 5,6)\)
+Varken 2,4 eller 5,6 är heltal.
+$ 2,4+5,6=8
+Summan är större än 7, så även det nya villkoret är brutet.
+# Lägg till de nya villkoren
+$ x+y\le7
+Dessutom måste \(x\) och \(y\) vara heltal.
+# Jämför målfunktionen i tillåtna heltalspunkter
+Bestäm det nya området och undersök heltalspunkterna nära dess bästa hörn. Kontrollera alla villkor för varje punkt.
+= Talen är inte heltal, och summan 8 är större än 7. Lägg till villkoret \(x+y\le7\) och jämför målfunktionen i tillåtna heltalspunkter.
+## 4.196
+? Vad händer med \(Z\) när både \(x\) och \(y\) kan bli hur stora som helst?
+# Båda koefficienterna i \(Z=3x+2y\) är positiva
+När \(x\) och \(y\) ökar så ökar också \(Z\).
+# Området har ingen övre gräns
+Det finns alltid tillåtna punkter med större \(x\) och \(y\). Därför går det alltid att få ett större värde på \(Z\).
+= Nej. \(Z=3x+2y\) kan bli hur stort som helst, så det finns inget största värde.
+## 4.219
+? Beräkna \(Z\) i alla hörn. Vad är \(x-y\) längs kanten mellan två hörn med samma värde?
+# Beräkna \(Z=x-y\) i hörnpunkterna
+$ Z(0;\ 0)=0
+$ Z(0;\ 4)=0-4=-4
+$ Z(2;\ 6)=2-6=-4
+$ Z(6;\ 0)=6-0=6
+Det minsta värdet är \(-4\). Det finns i två hörn.
+# Kanten mellan \((0;\ 4)\) och \((2;\ 6)\)
+$ k=\frac{6-4}{2-0}=1
+Kantens ekvation är \(y=x+4\).
+$ Z=x-(x+4)=-4
+Hela kanten ger samma värde.
+= Det minsta värdet är \(-4\). Nivålinjerna är parallella med kanten mellan \((0;\ 4)\) och \((2;\ 6)\), så varje punkt på den kanten är optimal.
+## 4.253
+? Rita linjerna \(2x+y=60\) och \(x+3y=72\). Vilka hörn har området under båda?
+# Rita området
+[G 4.253]
+# Skärningspunkten mellan linjerna
+Ur \(2x+y=60\) får vi \(y=60-2x\). Sätt in i \(x+3y=72\).
+$ x+3(60-2x)=72\quad\Leftrightarrow\quad x=21,6
+$ y=60-2\cdot21,6=16,8
+# Jämför vinsten i hörnpunkterna
+$ V(0, 0)=0
+$ V(0, 24)=30\cdot24=720
+$ V(30, 0)=25\cdot30=750
+$ V(21,6;\ 16,8)=25\cdot21,6+30\cdot16,8=1044
+= Den största vinsten är \(V=1044\), när \(x=21,6\) och \(y=16,8\).
+## 4.254
+? Rita linjerna \(x+y=40\) och \(3x+2y=90\). Vilka hörn har området under båda?
+# Rita området
+[G 4.254]
+# Skärningspunkten mellan linjerna
+Ur \(x+y=40\) får vi \(y=40-x\). Sätt in i \(3x+2y=90\).
+$ 3x+2(40-x)=90\quad\Leftrightarrow\quad x=10
+$ y=40-10=30
+# Jämför vinsten i hörnpunkterna
+$ V(0, 0)=0
+$ V(0, 40)=55\cdot40=2200
+$ V(10, 30)=70\cdot10+55\cdot30=2350
+$ V(30, 0)=70\cdot30=2100
+= Den största vinsten är \(V=2350\), när \(x=10\) och \(y=30\).

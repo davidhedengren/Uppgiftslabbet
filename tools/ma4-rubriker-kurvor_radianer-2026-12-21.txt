@@ -1,0 +1,1106 @@
+## 1.341
+# Rita \(y=\sin x\) och \(y=0,18x\)
+Graferna skär varandra i origo och en gång till.
+$ x=0
+$ x\approx2,645
+# Kontrollera att det inte finns fler skärningar
+\(\sin x\) är högst 1. Linjen når höjden 1 när \(x=\frac{1}{0,18}\approx5,56\). Mellan 2,645 och 5,56 ligger linjen över kurvan, och efter det är linjen högre än 1.
+## 1.342
+# Rita \(y=\cos(1,7x)\) och \(y=0,25x-0,4\)
+Rita graferna för \(0\le x\le6\) och läs av alla skärningspunkter.
+$ x_1\approx1,011
+$ x_2\approx2,979
+$ x_3\approx4,203
+# Kontrollera att det inte finns fler skärningar
+Linjen når höjden 1 när \(x=5,6\). Mellan 4,203 och 5,6 ligger linjen över kurvan, och efter det är linjen högre än 1.
+## 1.344
+# Rita \(y=\tan(0,8x)\) och \(y=0,3x\)
+Rita graferna för \(0\le x\le8\) och läs av skärningspunkterna.
+$ x=0
+$ x\approx5,175
+# Räkna inte asymptoterna som skärningar
+Tangens har asymptoter där \(0,8x=\frac\pi2+n\pi\). I intervallet är det \(x\approx1,963\) och \(x\approx5,890\). Vissa verktyg ritar en lodrät linje där, men den hör inte till grafen.
+## 1.01
+a)
+# Amplituden är beloppet av faktorn framför cosinus
+$ |-5|=5
+= Amplituden är 5.
+b)
+# Perioden för \(\sin(kx)\) och \(\cos(kx)\) är \(\frac{2\pi}{k}\)
+$ \frac{2\pi}{4}=\frac{\pi}{2}
+= Perioden är \(\frac\pi2\).
+c)
+# Medellinjen är den konstanta termen
+Grafen svänger kring linjen \(y=2\).
+= \(y=2\).
+d)
+# Medellinjen plus och minus amplituden
+$ 2+5=7
+$ 2-5=-3
+= Det största värdet är 7 och det minsta är \(-3\).
+## 1.162
+? a) Räkna i figuren hur många gånger kurvan har skurit \(x\)-axeln fram till \(P\). b) Faktorn 2 framför \(x\) halverar perioden.
+a)
+# Nollställen till \(\cos x\): \(x=\frac\pi2+n\pi\)
+De tre första är \(\frac\pi2\), \(\frac{3\pi}{2}\) och \(\frac{5\pi}{2}\). \(P\) är det tredje.
+= \(x=\frac{5\pi}{2}\).
+b)
+# Perioden för \(\sin(kx)\) och \(\cos(kx)\) är \(\frac{2\pi}{k}\)
+$ \frac{2\pi}{2}=\pi
+# Rita med halva perioden
+[G 1.162]
+Kurvan börjar i \((0, 1)\). Amplituden är fortfarande 1.
+= Skissen ska visa en cosinuskurva med perioden \(\pi\) och amplituden 1 som börjar i \((0, 1)\).
+## 1.163
+a)
+# Nollställen till \(\sin(2x)\): \(2x=n\pi\)
+$ x=n\cdot\frac\pi2
+\(P\) är det tredje nollstället efter origo.
+$ x=3\cdot\frac\pi2=\frac{3\pi}{2}
+= \(x=\frac{3\pi}{2}\).
+b)
+# Flytta \(y=\sin x\) åt höger med \(\frac\pi2\)
+[G 1.163]
+Kurvan börjar i \((0, -1)\) och passerar \(x\)-axeln uppåt för \(x=\frac\pi2\).
+= Skissen ska visa sinuskurvan förskjuten \(\frac\pi2\) åt höger. Perioden är \(2\pi\), amplituden 1 och startpunkten \((0, -1)\).
+## 1.161
+a)
+# Nollställen till \(\sin x\): \(x=n\pi\)
+\(P\) är det tredje nollstället efter origo.
+$ x=3\pi
+= \(x=3\pi\).
+b)
+# Perioden för \(\sin(kx)\) och \(\cos(kx)\) är \(\frac{2\pi}{k}\)
+$ \frac{2\pi}{\frac12}=4\pi
+# Rita med dubbla perioden
+[G 1.161]
+Nollställena ligger där \(x=2n\pi\). Amplituden är fortfarande 1.
+= Skissen ska visa en sinuskurva med perioden \(4\pi\) och amplituden 1, med nollställen där \(x=2n\pi\).
+## 1.164
+? a) Räkna i figuren hur många gånger kurvan har skurit \(x\)-axeln fram till \(P\). b) \(\cos\frac x4\) har dubbelt så lång period som \(\cos\frac x2\).
+a)
+# Nollställen till \(\cos\frac x2\): \(\frac x2=\frac\pi2+n\pi\)
+$ x=\pi+2n\pi
+De två första positiva är \(\pi\) och \(3\pi\). \(P\) är det andra.
+= \(x=3\pi\).
+b)
+# Perioden för \(\sin(kx)\) och \(\cos(kx)\) är \(\frac{2\pi}{k}\)
+$ \frac{2\pi}{\frac14}=8\pi
+# Rita med dubbla perioden
+[G 1.164]
+Kurvan börjar i \((0, 1)\) och har sitt första nollställe för \(x=2\pi\).
+= Skissen ska visa en cosinuskurva med perioden \(8\pi\) och amplituden 1 som börjar i \((0, 1)\).
+## 1.165
+a)
+# Nollställen till \(\sin(3x)\): \(3x=n\pi\)
+$ x=n\cdot\frac\pi3
+\(P\) är det andra nollstället efter origo.
+$ x=2\cdot\frac\pi3=\frac{2\pi}{3}
+= \(x=\frac{2\pi}{3}\).
+b)
+# Faktorn 2 dubblar amplituden
+Faktorn framför \(x\) är fortfarande 3, så perioden är oförändrad.
+[G 1.165]
+Nollställena ligger kvar och alla \(y\)-värden blir dubbelt så stora.
+= Skissen ska visa samma kurva som \(y=\sin(3x)\) men med amplituden 2. Perioden är \(\frac{2\pi}{3}\) och det största värdet är 2.
+## 1.10
+a)
+# Perioden för \(\tan(kx)\) är \(\frac{\pi}{k}\)
+Här är \(k=2\).
+= Perioden är \(\frac\pi2\).
+b)
+# Asymptoter där vinkeln är \(\frac\pi2+n\pi\)
+$ 2x=\frac\pi2+n\pi\quad\Leftrightarrow\quad x=\frac\pi4+n\cdot\frac\pi2
+\(n=-1\) och \(n=0\) ger de två närmast origo.
+= \(x=-\frac\pi4\) och \(x=\frac\pi4\).
+c)
+# Sätt in \(x=\frac\pi8\)
+$ f\left(\frac\pi8\right)=\tan\left(2\cdot\frac\pi8\right)=\tan\frac\pi4=1
+= \(f\left(\frac\pi8\right)=1\).
+## 1.30
+a)
+# Perioden för \(\tan(kx)\) är \(\frac{\pi}{k}\)
+Här är \(k=2\).
+= Perioden är \(\frac\pi2\).
+b)
+# Tangens är noll där vinkeln är \(n\pi\)
+$ 2x=n\pi\quad\Leftrightarrow\quad x=n\cdot\frac\pi2
+= Till exempel \(x=0\). Alla nollställen är \(x=n\cdot\frac\pi2\).
+c)
+# Asymptoter där vinkeln är \(\frac\pi2+n\pi\)
+$ 2x=\frac\pi2+n\pi\quad\Leftrightarrow\quad x=\frac\pi4+n\cdot\frac\pi2
+\(n=-1\) och \(n=0\) ger de två närmast origo.
+= \(x=-\frac\pi4\) och \(x=\frac\pi4\).
+d)
+# Udda funktion: \(f(-x)=-f(x)\)
+$ \tan(2\cdot(-x))=\tan(-2x)=-\tan(2x)
+= Funktionen är udda.
+## 1.522
+# Perioden för \(\tan(kx)\) är \(\frac{\pi}{k}\)
+Tangens upprepar sig när vinkeln ökar med \(\pi\). Vinkeln är \(2x\), så \(x\) behöver bara öka hälften så mycket.
+= Perioden är \(\frac\pi2\).
+## 1.56
+a)
+# Perioden för \(\tan(kx)\) är \(\frac{\pi}{k}\)
+Här är \(k=2\).
+= Perioden är \(\frac\pi2\).
+b)
+# Asymptoter där vinkeln är \(\frac\pi2+n\pi\)
+$ 2x=\frac\pi2+n\pi\quad\Leftrightarrow\quad x=\frac\pi4+n\cdot\frac\pi2
+\(n=-1\) och \(n=0\) ger de två närmast origo.
+= \(x=-\frac\pi4\) och \(x=\frac\pi4\).
+c)
+# Sätt in \(x=\frac\pi8\)
+$ f\left(\frac\pi8\right)=\tan\left(2\cdot\frac\pi8\right)=\tan\frac\pi4=1
+= \(f\left(\frac\pi8\right)=1\).
+## 1.73
+a)
+# Perioden för \(\tan(kx)\) är \(\frac{\pi}{k}\)
+Här är \(k=2\).
+= Perioden är \(\frac\pi2\).
+b)
+# Asymptoter där vinkeln är \(\frac\pi2+n\pi\)
+$ 2x=\frac\pi2+n\pi\quad\Leftrightarrow\quad x=\frac\pi4+n\cdot\frac\pi2
+\(n=-1\) och \(n=0\) ger de två närmast origo.
+= \(x=-\frac\pi4\) och \(x=\frac\pi4\).
+## 1.523
+# Asymptoter där vinkeln är \(\frac\pi2+n\pi\)
+$ x-\frac\pi4=\frac\pi2+n\pi\quad\Leftrightarrow\quad x=\frac{3\pi}{4}+n\pi
+# Välj det minsta positiva värdet
+\(n=-1\) ger \(-\frac\pi4\), som är negativt. \(n=0\) ger \(\frac{3\pi}{4}\).
+= \(x=\frac{3\pi}{4}\).
+## 1.110
+a)
+# \(\tan x=\frac{\sin x}{\cos x}\) saknar värde där \(\cos x=0\)
+$ x=\frac\pi2+n\pi
+\(n=-1\) och \(n=0\) ger de två närmast origo.
+= \(x=-\frac\pi2\) och \(x=\frac\pi2\).
+b)
+# Perioden är avståndet mellan två asymptoter
+$ \frac\pi2-\left(-\frac\pi2\right)=\pi
+= Perioden är \(\pi\).
+c)
+# \(\tan x=0\) där \(\sin x=0\)
+= \(x=n\pi\), där \(n\) är ett heltal.
+## 1.524
+# Perioden för \(\tan(kx)\) är \(\frac{\pi}{k}\)
+$ \frac{\pi}{\frac12}=2\pi
+= Perioden är \(2\pi\).
+## 1.111
+# Lös \(\tan v=\sqrt3\)
+$ v=\frac\pi3+n\pi
+# Sätt \(v=2x-\frac\pi4\) och lös ut \(x\)
+$ 2x-\frac\pi4=\frac\pi3+n\pi
+$ 2x=\frac{7\pi}{12}+n\pi
+$ x=\frac{7\pi}{24}+n\cdot\frac\pi2
+## 1.525
+# Asymptoter där vinkeln är \(\frac\pi2+n\pi\)
+$ 3x+\frac\pi6=\frac\pi2+n\pi
+$ 3x=\frac\pi3+n\pi
+$ x=\frac\pi9+n\cdot\frac\pi3
+# Välj asymptoterna på varsin sida om \(x=0\)
+$ n=0:\quad x=\frac\pi9
+$ n=-1:\quad x=\frac\pi9-\frac\pi3=-\frac{2\pi}{9}
+Mellan dem är funktionen definierad och sammanhängande.
+= \(-\frac{2\pi}{9}\lt x\lt\frac\pi9\).
+## 1.113
+a)
+# \(\tan x\) har perioden \(\pi\)
+Asymptoterna ligger där \(x=\frac\pi2+n\pi\).
+= Perioden är \(\pi\) och asymptoterna är \(x=\frac\pi2+n\pi\).
+b)
+# Perioden för \(\tan(kx)\) är \(\frac{\pi}{k}\)
+Här är \(k=2\), så perioden är \(\frac\pi2\).
+# Asymptoter där vinkeln är \(\frac\pi2+n\pi\)
+$ 2x=\frac\pi2+n\pi\quad\Leftrightarrow\quad x=\frac\pi4+n\cdot\frac\pi2
+= Perioden är \(\frac\pi2\) och asymptoterna är \(x=\frac\pi4+n\cdot\frac\pi2\).
+c)
+# Grafen till \(\tan x\) flyttas \(\frac\pi4\) åt höger
+Perioden är oförändrad.
+$ x-\frac\pi4=\frac\pi2+n\pi\quad\Leftrightarrow\quad x=\frac{3\pi}{4}+n\pi
+= Perioden är \(\pi\) och asymptoterna är \(x=\frac{3\pi}{4}+n\pi\).
+d)
+# Perioden för \(\tan(kx)\) är \(\frac{\pi}{k}\)
+Här är \(k=3\), så perioden är \(\frac\pi3\). Faktorn 2 och termen 1 påverkar varken perioden eller asymptoterna.
+# Asymptoter där vinkeln är \(\frac\pi2+n\pi\)
+$ 3x=\frac\pi2+n\pi\quad\Leftrightarrow\quad x=\frac\pi6+n\cdot\frac\pi3
+= Perioden är \(\frac\pi3\) och asymptoterna är \(x=\frac\pi6+n\cdot\frac\pi3\).
+## 1.154
+a)
+# Perioden för \(\tan(kx)\) är \(\frac{\pi}{k}\)
+Här är \(k=3\).
+= Perioden är \(\frac\pi3\).
+b)
+# Asymptoter där vinkeln är \(\frac\pi2+n\pi\)
+$ 3x=\frac\pi2+n\pi\quad\Leftrightarrow\quad x=\frac\pi6+n\cdot\frac\pi3
+\(n=-1\) och \(n=0\) ger de två närmast origo.
+= \(x=-\frac\pi6\) och \(x=\frac\pi6\).
+c)
+# Tangens är noll där vinkeln är \(n\pi\)
+$ 3x=n\pi\quad\Leftrightarrow\quad x=n\cdot\frac\pi3
+= \(x=n\cdot\frac\pi3\), där \(n\) är ett heltal.
+## 1.526
+# Perioden för \(\tan(kx)\) är \(\frac{\pi}{k}\)
+$ \frac{\pi}{b}=\frac\pi4\quad\Leftrightarrow\quad b=4
+## 1.155
+a)
+# Perioden för \(\tan(kx)\) är \(\frac{\pi}{k}\)
+Här är \(k=3\).
+= Perioden är \(\frac\pi3\).
+b)
+# Perioden för \(\tan(kx)\) är \(\frac{\pi}{k}\)
+$ \frac{\pi}{\frac12}=2\pi
+= Perioden är \(2\pi\).
+c)
+# Asymptoter där vinkeln är \(\frac\pi2+n\pi\)
+\(n=-1\) och \(n=0\) ger de två närmast origo.
+= \(x=-\frac\pi2\) och \(x=\frac\pi2\).
+d)
+# Asymptoter där vinkeln är \(\frac\pi2+n\pi\)
+$ 2x=\frac\pi2+n\pi\quad\Leftrightarrow\quad x=\frac\pi4+n\cdot\frac\pi2
+\(n=-1\) och \(n=0\) ger de två närmast origo.
+= \(x=-\frac\pi4\) och \(x=\frac\pi4\).
+## 1.527
+# Tangens saknar värde när vinkeln är \(\frac\pi2\)
+För \(t=1\) är vinkeln 0. När \(t\) ökar når vinkeln \(\frac\pi2\), och det är det första värdet där tangens inte är definierad.
+$ \frac\pi6(t-1)=\frac\pi2
+$ t-1=3\quad\Leftrightarrow\quad t=4
+## 1.651
+# Tangens upprepar sig efter ett halvt varv
+Ett halvt varv är \(180^\circ\), det vill säga \(\pi\) radianer.
+= Perioden är \(\pi\).
+## 1.652
+# \(\tan x=\frac{\sin x}{\cos x}\) saknar värde där \(\cos x=0\)
+I intervallet sker det bara för \(90^\circ\), som är \(\frac\pi2\) radianer.
+= \(x=\frac\pi2\).
+## 1.13
+# Amplituden är halva skillnaden mellan max och min
+$ A=\frac{5-1}{2}=2
+# Medellinjen ligger mitt emellan max och min
+$ B=\frac{5+1}{2}=3
+# Från max till nästa min är en halv period
+$ \frac{5\pi}{6}-\frac\pi3=\frac\pi2
+Hela perioden är \(\pi\).
+$ k=\frac{2\pi}{\pi}=2
+# Sinus har sitt max där vinkeln är \(\frac\pi2\)
+$ 2\cdot\frac\pi3+v=\frac\pi2\quad\Leftrightarrow\quad v=-\frac\pi6
+= \(A=2\), \(k=2\), \(v=-\frac\pi6\) och \(B=3\).
+## 1.14
+# Amplituden är halva skillnaden mellan max och min
+$ A=\frac{3-(-1)}{2}=2
+# Medellinjen ligger mitt emellan max och min
+$ B=\frac{3+(-1)}{2}=1
+# Perioden är avståndet mellan två minimipunkter
+Det är \(\pi\) i grafen.
+$ k=\frac{2\pi}{\pi}=2
+# Sinus har sitt min där vinkeln är \(-\frac\pi2\)
+Grafen har en minimipunkt för \(x=0\).
+$ 2\cdot0+v=-\frac\pi2\quad\Leftrightarrow\quad v=-\frac\pi2
+= \(A=2\), \(k=2\), \(v=-\frac\pi2\) och \(B=1\).
+## 1.17
+a)
+# Amplituden är beloppet av faktorn framför sinus
+= Amplituden är 2.
+b)
+# Perioden för \(\sin(kx)\) och \(\cos(kx)\) är \(\frac{2\pi}{k}\)
+Här är \(k=3\).
+= Perioden är \(\frac{2\pi}{3}\).
+c)
+# \(\sin(k(x-c))\) är förskjuten \(c\) åt höger
+Vinkeln är \(3\left(x-\frac\pi6\right)\), så \(c=\frac\pi6\).
+= \(\frac\pi6\) åt höger.
+d)
+# Medellinjen är den konstanta termen
+= \(y=1\).
+## 1.23
+a)
+# \(\sin(x-c)\) är förskjuten \(c\) åt höger
+= Grafen är förskjuten \(\frac\pi3\) åt höger.
+b)
+# En faktor framför sinus ändrar amplituden
+Varje \(y\)-värde blir dubbelt så stort.
+= Grafen är sträckt i höjdled med faktorn 2, så amplituden är 2.
+c)
+# En konstant term flyttar grafen i höjdled
+= Grafen är förskjuten 4 steg nedåt.
+## 1.157
+a)
+# Perioden för \(\sin(kx)\) och \(\cos(kx)\) är \(\frac{2\pi}{k}\)
+$ \frac{2\pi}{\frac12}=4\pi
+= Perioden är \(4\pi\).
+b)
+# Sinus är minst \(-1\)
+$ -1+4\cdot(-1)=-5
+= Det minsta värdet är \(-5\).
+## 1.159
+a)
+# Perioden för \(\sin(kx)\) och \(\cos(kx)\) är \(\frac{2\pi}{k}\)
+$ \frac{2\pi}{4}=\frac\pi2
+= Perioden är \(\frac\pi2\).
+b)
+# Sinus är minst \(-1\)
+$ 1+6\cdot(-1)=-5
+= Det minsta värdet är \(-5\).
+## 1.160
+a)
+# Perioden för \(\sin(kx)\) och \(\cos(kx)\) är \(\frac{2\pi}{k}\)
+$ \frac{2\pi}{\frac\pi4}=8
+= Perioden är 8.
+b)
+# Cosinus är minst \(-1\)
+$ -3+2\cdot(-1)=-5
+= Det minsta värdet är \(-5\).
+## 1.158
+a)
+# Perioden för \(\sin(kx)\) och \(\cos(kx)\) är \(\frac{2\pi}{k}\)
+Här är \(k=3\).
+= Perioden är \(\frac{2\pi}{3}\).
+b)
+# Minst värde när \(\cos(3x)\) är störst
+Det står minus framför cosinus, så det minsta värdet fås när \(\cos(3x)=1\).
+$ 5-2\cdot1=3
+= Det minsta värdet är 3.
+## 1.37
+# Amplituden är halva skillnaden mellan max och min
+$ \frac{3-(-1)}{2}=2
+# Medellinjen ligger mitt emellan max och min
+$ \frac{3+(-1)}{2}=1
+# Fasförskjutningen: där grafen passerar medellinjen uppåt
+\(\sin x\) passerar sin medellinje uppåt för \(x=0\). Den här grafen gör det för \(x=\frac\pi3\), så den är förskjuten \(\frac\pi3\) åt höger.
+= Amplituden är 2, medellinjen är \(y=1\) och en möjlig fasförskjutning är \(c=\frac\pi3\).
+## 1.44
+a)
+# \(\sin(x-c)\) är förskjuten \(c\) åt höger
+= \(\frac\pi3\), alltså \(\frac\pi3\) åt höger.
+b)
+# Skriv summan som en differens
+$ x+\frac\pi4=x-\left(-\frac\pi4\right)
+= \(-\frac\pi4\), alltså \(\frac\pi4\) åt vänster.
+c)
+# \(\cos(x-c)\) är förskjuten \(c\) åt höger
+Faktorn 2 framför cosinus påverkar inte förskjutningen.
+= \(\frac\pi6\), alltså \(\frac\pi6\) åt höger.
+d)
+# Bryt ut faktorn framför \(x\)
+$ 2x-\pi=2\left(x-\frac\pi2\right)
+= \(\frac\pi2\), alltså \(\frac\pi2\) åt höger.
+## 1.543
+# \(\sin(x-c)\) är förskjuten \(c\) åt höger
+\(\sin x\) är 0 för \(x=0\). \(\sin\left(x-\frac\pi3\right)\) är 0 först när \(x=\frac\pi3\). Alla punkter hamnar \(\frac\pi3\) längre åt höger.
+## 1.653
+# \(\sin(x-c)\) är förskjuten \(c\) åt höger
+\(\sin x\) är 0 för \(x=0\). \(\sin\left(x-\frac\pi3\right)\) är 0 först när \(x=\frac\pi3\).
+## 1.654
+# En förskjutning åt höger ger \(x-c\)
+Maximipunkten \((0, 1)\) flyttas till \(\left(\frac\pi4, 1\right)\). Där ska vinkeln vara 0.
+$ \cos\left(\frac\pi4-\frac\pi4\right)=\cos0=1
+# Jämför med de andra alternativen
+\(y=\cos x+\frac\pi4\) och \(y=\cos x-\frac\pi4\) flyttar grafen uppåt och nedåt.
+## 1.98
+a)
+# \(\sin(x-c)\) är förskjuten \(c\) åt höger
+= \(\frac\pi3\).
+b)
+# \(\cos(x-c)\) är förskjuten \(c\) åt höger
+Faktorn 2 och termen 1 påverkar inte förskjutningen i sidled.
+= \(\frac\pi4\).
+c)
+# \(\sin(k(x-c))\) är förskjuten \(c\) åt höger
+Faktorn 2 är redan utbruten.
+= \(\frac\pi6\).
+d)
+# Skriv summan som en differens
+$ x+\frac\pi8=x-\left(-\frac\pi8\right)
+= \(-\frac\pi8\), alltså \(\frac\pi8\) åt vänster.
+## 1.104
+a)
+# Bryt ut 3
+$ 3x-\pi=3\left(x-\frac\pi3\right)
+= \(y=2\sin\left(3\left(x-\frac\pi3\right)\right)\).
+b)
+# Bryt ut 2
+$ 2x+\frac\pi2=2\left(x+\frac\pi4\right)
+= \(y=4\cos\left(2\left(x+\frac\pi4\right)\right)-1\).
+c)
+# Bryt ut 5
+$ 5x-\frac\pi2=5\left(x-\frac{\pi}{10}\right)
+= \(y=\sin\left(5\left(x-\frac{\pi}{10}\right)\right)\).
+d)
+# Bryt ut 4
+$ 4x-\pi=4\left(x-\frac\pi4\right)
+= \(y=3\cos\left(4\left(x-\frac\pi4\right)\right)+2\).
+## 1.544
+# Bryt ut faktorn framför \(x\)
+$ 2x+\frac\pi2=2\left(x+\frac\pi4\right)
+# Skriv summan som en differens
+$ x+\frac\pi4=x-\left(-\frac\pi4\right)
+Ett negativt värde betyder förskjutning åt vänster.
+## 1.521
+# \(f(x-c)\) är förskjuten \(c\) åt höger
+\(g(x)=f\left(x-\frac\pi3\right)\). Punkten \((0, 0)\) på grafen till \(f\) hamnar i \(\left(\frac\pi3, 0\right)\) på grafen till \(g\). Alla andra punkter flyttas lika långt.
+= Grafen till \(g\) fås om grafen till \(f\) flyttas \(\frac\pi3\) åt höger.
+## 1.48
+# Additionsformeln för \(R\sin(x+v)\)
+$ R\sin(x+v)=R\cos v\cdot\sin x+R\sin v\cdot\cos x
+Jämför med \(5\sin x+12\cos x\).
+$ R\cos v=5
+$ R\sin v=12
+a)
+# Kvadrera och addera: \(R=\sqrt{a^2+b^2}\)
+$ R=\sqrt{5^2+12^2}=13
+= \(R=13\).
+b)
+# Dela ekvationerna: \(\tan v=\frac ba\)
+$ \tan v=\frac{12}{5}\quad\Rightarrow\quad v=\arctan\frac{12}{5}\approx1,176
+Både \(\cos v\) och \(\sin v\) är positiva, så \(v\) ligger i första kvadranten.
+= \(v=\arctan\frac{12}{5}\approx1,176\).
+c)
+# Sinus varierar mellan \(-1\) och 1
+\(13\sin(x+v)\) varierar mellan \(-13\) och 13.
+= Det största värdet är 13 och det minsta är \(-13\).
+## 1.96
+? Skriv uttrycket som \(R\sin(x-v)\) med additionsformeln och jämför koefficienterna framför \(\sin x\) och \(\cos x\).
+# Skriv som \(R\sin(x-v)\) med additionsformeln
+$ R\sin(x-v)=R\cos v\cdot\sin x-R\sin v\cdot\cos x
+Jämför med \(5\sin x-12\cos x\).
+$ R\cos v=5
+$ R\sin v=12
+# Bestäm \(R\) och \(v\)
+$ R=\sqrt{5^2+12^2}=13
+$ \tan v=\frac{12}{5}\quad\Rightarrow\quad v=\arctan\frac{12}{5}\approx1,176
+$ 5\sin x-12\cos x=13\sin(x-v)
+# Störst värde när \(\sin(x-v)=1\)
+$ x-v=\frac\pi2+2n\pi\quad\Leftrightarrow\quad x=v+\frac\pi2+2n\pi\approx2,747+2n\pi
+= Det största värdet är 13. Det antas för \(x=\arctan\frac{12}{5}+\frac\pi2+2n\pi\approx2,747+2n\pi\).
+## 1.549
+? Skriv uttrycket som \(R\sin(x-v)\). Utveckla med additionsformeln och jämför koefficienterna framför \(\sin x\) och \(\cos x\).
+# Skriv som \(R\sin(x-v)\) med additionsformeln
+$ R\sin(x-v)=R\cos v\cdot\sin x-R\sin v\cdot\cos x
+Jämför med \(\sqrt3\sin x-\cos x\).
+$ R\cos v=\sqrt3
+$ R\sin v=1
+# Bestäm \(R\) och \(v\)
+$ R=\sqrt{\left(\sqrt3\right)^2+1^2}=2
+$ \tan v=\frac{1}{\sqrt3}\quad\Rightarrow\quad v=\frac\pi6
+= \(2\sin\left(x-\frac\pi6\right)\).
+## 1.550
+# Skriv som \(R\sin(x-v)\) med additionsformeln
+$ R\cos v=1
+$ R\sin v=1
+$ R=\sqrt{1^2+1^2}=\sqrt2
+$ \tan v=1\quad\Rightarrow\quad v=\frac\pi4
+$ f(x)=\sqrt2\sin\left(x-\frac\pi4\right)
+a)
+# Sinus är störst 1
+$ \sqrt2\cdot1=\sqrt2
+= Det största värdet är \(\sqrt2\).
+b)
+# Sinus är 1 där vinkeln är \(\frac\pi2\)
+$ x-\frac\pi4=\frac\pi2\quad\Leftrightarrow\quad x=\frac{3\pi}{4}
+= \(x=\frac{3\pi}{4}\).
+## 1.551
+# Skriv som \(R\sin(x+v)\) med additionsformeln
+$ R\sin(x+v)=R\cos v\cdot\sin x+R\sin v\cdot\cos x
+Jämför med \(2\sin x+2\sqrt3\cos x\).
+$ R\cos v=2
+$ R\sin v=2\sqrt3
+# Bestäm \(R\) och \(v\)
+$ R=\sqrt{2^2+\left(2\sqrt3\right)^2}=\sqrt{16}=4
+$ \tan v=\frac{2\sqrt3}{2}=\sqrt3\quad\Rightarrow\quad v=\frac\pi3
+= \(y=4\sin\left(x+\frac\pi3\right)\).
+## 1.150
+# Additionsformeln för \(R\sin(x+v)\)
+$ R\sin(x+v)=R\cos v\cdot\sin x+R\sin v\cdot\cos x
+Jämför med \(\sqrt3\sin x+\cos x\).
+$ R\cos v=\sqrt3
+$ R\sin v=1
+a)
+# Bestäm \(R\) och \(v\)
+$ R=\sqrt{\left(\sqrt3\right)^2+1^2}=2
+$ \tan v=\frac{1}{\sqrt3}\quad\Rightarrow\quad v=\frac\pi6
+= \(E(x)=2\sin\left(x+\frac\pi6\right)\).
+b)
+# Sinus är störst 1
+$ 2\cdot1=2
+= Det största värdet är 2.
+c)
+# Lös \(2\sin\left(x+\frac\pi6\right)=1\)
+$ \sin\left(x+\frac\pi6\right)=\frac12
+# Två fall: \(\frac\pi6\) och \(\pi-\frac\pi6\)
+$ x+\frac\pi6=\frac\pi6+2n\pi\quad\Leftrightarrow\quad x=2n\pi
+$ x+\frac\pi6=\frac{5\pi}{6}+2n\pi\quad\Leftrightarrow\quad x=\frac{2\pi}{3}+2n\pi
+\(n=0\) ger lösningarna i intervallet.
+= \(x=0\) eller \(x=\frac{2\pi}{3}\).
+## 1.331
+# Rita \(y=2\sin(1,4x)+1\) och \(y=0,35x+0,5\)
+Rita graferna för \(0\le x\le8\) och läs av alla skärningspunkter.
+$ x_1\approx2,153
+$ x_2\approx4,965
+$ x_3\approx6,058
+# Kontrollera att det inte finns fler skärningar
+\(f(x)\) är högst 3. Linjen når höjden 3 när \(x\approx7,14\), och mellan 6,058 och 7,14 ligger linjen över kurvan.
+## 1.53
+a)
+# Amplituden och medellinjen ur max och min
+$ A=\frac{5-(-1)}{2}=3
+$ B=\frac{5+(-1)}{2}=2
+# Perioden är avståndet mellan två maximipunkter
+Det är \(4\pi\) i grafen.
+$ k=\frac{2\pi}{4\pi}=\frac12
+Grafen har ett maximum för \(x=0\), så \(A\) är positivt.
+= \(A=3\), \(k=\frac12\) och \(B=2\).
+b)
+# Lös \(3\cos\frac x2+2=0\)
+$ \cos\frac x2=-\frac23
+# Två fall: \(v\) och \(2\pi-v\)
+\(\arccos\left(-\frac23\right)\approx2,3005\). När \(0\le x\le4\pi\) ligger \(\frac x2\) mellan 0 och \(2\pi\).
+$ \frac x2\approx2,3005\quad\Leftrightarrow\quad x\approx4,601
+$ \frac x2\approx2\pi-2,3005\approx3,9827\quad\Leftrightarrow\quad x\approx7,965
+= \(x\approx4,601\) och \(x\approx7,965\).
+## 1.54
+# Amplituden är halva skillnaden mellan max och min
+$ A=\frac{5,5-1,5}{2}=2
+# Medellinjen ligger mitt emellan max och min
+$ B=\frac{5,5+1,5}{2}=3,5
+# Perioden 8,0 s ger \(k=\frac{2\pi}{T}\)
+$ k=\frac{2\pi}{8}=\frac\pi4
+Rörelsen passerar medellinjen uppåt för \(t=0\), så ingen förskjutning behövs.
+= \(A=2\), \(k=\frac\pi4\) och \(B=3,5\), alltså \(h(t)=2\sin\frac{\pi t}{4}+3,5\).
+## 1.518
+# Amplituden är beloppet av faktorn framför sinus
+Amplituden är 3. Termen \(-1\) påverkar den inte.
+# Perioden för \(\sin(kx)\) och \(\cos(kx)\) är \(\frac{2\pi}{k}\)
+$ \frac{2\pi}{2}=\pi
+= Amplituden är 3 och perioden är \(\pi\).
+## 1.519
+# Medellinjen är den konstanta termen
+Grafen svänger kring linjen \(y=2\).
+# Perioden för \(\sin(kx)\) och \(\cos(kx)\) är \(\frac{2\pi}{k}\)
+$ \frac{2\pi}{\frac\pi3}=6
+= Medellinjen är \(y=2\) och perioden är 6.
+## 1.59
+a)
+# Amplituden är halva skillnaden mellan max och min
+$ \frac{5-(-1)}{2}=3
+= Amplituden är 3.
+b)
+# Medellinjen ligger mitt emellan max och min
+$ \frac{5+(-1)}{2}=2
+= \(y=2\).
+c)
+# Perioden är avståndet mellan två maximipunkter
+De ligger vid \(x=2\) och \(x=6\).
+$ 6-2=4
+= Perioden är 4.
+## 1.72
+a)
+# Amplituden är beloppet av faktorn framför sinus
+= Amplituden är 3.
+b)
+# Perioden för \(\sin(kx)\) och \(\cos(kx)\) är \(\frac{2\pi}{k}\)
+$ \frac{2\pi}{2}=\pi
+= Perioden är \(\pi\).
+c)
+# Medellinjen är den konstanta termen
+= \(y=-4\).
+d)
+# Medellinjen plus och minus amplituden
+$ -4+3=-1
+$ -4-3=-7
+= Det största värdet är \(-1\) och det minsta är \(-7\).
+## 1.93
+a)
+# Amplituden är beloppet av faktorn framför sinus
+= Amplituden är 4.
+b)
+# Perioden för \(\sin(kx)\) och \(\cos(kx)\) är \(\frac{2\pi}{k}\)
+Här är \(k=3\).
+= Perioden är \(\frac{2\pi}{3}\).
+c)
+# Medellinjen plus och minus amplituden
+Medellinjen är \(y=-2\).
+$ -2+4=2
+$ -2-4=-6
+= Det största värdet är 2 och det minsta är \(-6\).
+## 1.74
+# Amplituden och medellinjen ur max och min
+$ A=\frac{7-(-1)}{2}=4
+$ B=\frac{7+(-1)}{2}=3
+# Var passerar grafen medellinjen uppåt?
+\(f(0)=3\) ligger på medellinjen, och grafen växer där. Det gör också \(4\sin x+3\) för \(x=0\). Därför fungerar \(v=0\).
+## 1.77
+# Amplituden och medellinjen ur max och min
+$ A=\frac{5-1}{2}=2
+$ B=\frac{5+1}{2}=3
+# Perioden är avståndet mellan två maximipunkter
+$ \frac{7\pi}{3}-\frac\pi3=2\pi
+$ k=\frac{2\pi}{2\pi}=1
+# Cosinus har sitt max där vinkeln är 0
+Maximipunkten för \(x=\frac\pi3\) ger \(c=\frac\pi3\).
+## 1.84
+# Läs av konstanterna i \(y=A\sin(kx)+B\) och \(y=A\cos(kx)+B\)
+Amplituden är \(|A|\), perioden \(\frac{2\pi}{k}\) och medellinjen \(y=B\).
+a)
+# \(A=6\), \(k=3\) och \(B=-2\)
+= Amplituden är 6, perioden \(\frac{2\pi}{3}\) och medellinjen \(y=-2\).
+b)
+# \(A=-2\), \(k=\frac14\) och \(B=5\)
+$ \frac{2\pi}{\frac14}=8\pi
+= Amplituden är 2, perioden \(8\pi\) och medellinjen \(y=5\).
+c)
+# \(A=\frac12\), \(k=5\) och \(B=0\)
+= Amplituden är \(\frac12\), perioden \(\frac{2\pi}{5}\) och medellinjen \(y=0\).
+d)
+# \(A=-4\), \(k=2\) och \(B=7\)
+$ \frac{2\pi}{2}=\pi
+= Amplituden är 4, perioden \(\pi\) och medellinjen \(y=7\).
+## 1.133
+# Läs av konstanterna i \(y=A\sin(kx)+B\) och \(y=A\cos(kx)+B\)
+Amplituden är \(|A|\), perioden \(\frac{2\pi}{k}\) och medellinjen \(y=B\).
+a)
+# \(A=4\), \(k=1\) och \(B=2\)
+= Amplituden är 4, perioden \(2\pi\) och medellinjen \(y=2\).
+b)
+# \(A=3\), \(k=2\) och \(B=-1\)
+$ \frac{2\pi}{2}=\pi
+= Amplituden är 3, perioden \(\pi\) och medellinjen \(y=-1\).
+c)
+# \(A=-5\), \(k=\frac12\) och \(B=0\)
+$ \frac{2\pi}{\frac12}=4\pi
+= Amplituden är 5, perioden \(4\pi\) och medellinjen \(y=0\).
+d)
+# \(A=2\), \(k=3\) och \(B=4\)
+= Amplituden är 2, perioden \(\frac{2\pi}{3}\) och medellinjen \(y=4\).
+## 1.332
+# Lös \(3\cos(0,8x-0,6)-1=1,5\) grafiskt
+Rita grafen till \(f\) och linjen \(y=1,5\) för \(0\le x\le10\). De skär varandra fyra gånger.
+$ x\approx0,018
+$ x\approx1,482
+$ x\approx7,872
+$ x\approx9,336
+# Läs av var grafen ligger över linjen
+Grafen ligger över linjen mellan den första och den andra skärningen och mellan den tredje och den fjärde.
+## 1.91
+a)
+# Sätt in \(A=3\) och \(B=4\)
+# Perioden för \(\sin(kx)\) och \(\cos(kx)\) är \(\frac{2\pi}{k}\)
+$ k=\frac{2\pi}{2\pi}=1
+= Till exempel \(y=3\sin x+4\).
+b)
+# Sätt in \(A=5\) och \(B=-1\)
+# Perioden för \(\sin(kx)\) och \(\cos(kx)\) är \(\frac{2\pi}{k}\)
+$ k=\frac{2\pi}{\pi}=2
+= Till exempel \(y=5\sin(2x)-1\).
+c)
+# Sätt in \(A=2\) och \(B=0\)
+# Perioden för \(\sin(kx)\) och \(\cos(kx)\) är \(\frac{2\pi}{k}\)
+$ k=\frac{2\pi}{4\pi}=\frac12
+= Till exempel \(y=2\sin\frac x2\).
+## 1.100
+# Amplituden är halva skillnaden mellan max och min
+$ A=\frac{5-1}{2}=2
+# Medellinjen ligger mitt emellan max och min
+$ B=\frac{5+1}{2}=3
+# Från medellinjen till max är en fjärdedels period
+Kurvan passerar medellinjen uppåt för \(x=0\) och har maximum för \(x=\frac\pi4\). Perioden är \(4\cdot\frac\pi4=\pi\).
+$ k=\frac{2\pi}{\pi}=2
+= \(A=2\), \(k=2\) och \(B=3\), alltså \(f(x)=2\sin(2x)+3\).
+## 1.105
+# Amplituden och medellinjen ur max och min
+$ A=\frac{7-(-1)}{2}=4
+$ B=\frac{7+(-1)}{2}=3
+# Perioden är avståndet mellan två maximipunkter
+$ \frac{7\pi}{6}-\frac\pi6=\pi
+$ k=\frac{2\pi}{\pi}=2
+# Cosinus har sitt max där vinkeln är 0
+Maximipunkten för \(x=\frac\pi6\) ger \(c=\frac\pi6\).
+= \(A=4\), \(k=2\), \(c=\frac\pi6\) och \(B=3\), alltså \(f(x)=4\cos\left(2\left(x-\frac\pi6\right)\right)+3\).
+## 1.333
+# Lös \(1,8\sin(1,3x+0,4)+0,7=2\) grafiskt
+Rita grafen till \(f\) och linjen \(y=2\). Läs av de två första skärningspunkterna till höger om \(y\)-axeln.
+$ x_1\approx0,313
+$ x_2\approx1,488
+## 1.136
+a)
+# Amplituden är beloppet av faktorn framför cosinus
+= Amplituden är 3.
+b)
+# Perioden för \(\sin(kx)\) och \(\cos(kx)\) är \(\frac{2\pi}{k}\)
+$ \frac{2\pi}{2}=\pi
+= Perioden är \(\pi\).
+c)
+# Medellinjen plus amplituden
+$ 1+3=4
+= Det största värdet är 4.
+d)
+# Medellinjen minus amplituden
+$ 1-3=-2
+= Det minsta värdet är \(-2\).
+## 1.137
+# Medellinjen ligger mitt emellan max och min
+$ B=\frac{3+(-1)}{2}=1
+# Amplituden är halva skillnaden mellan max och min
+$ |A|=\frac{3-(-1)}{2}=2
+Grafen har ett minimum för \(x=0\), där \(\cos0=1\). Därför är \(A\) negativt, \(A=-2\).
+# Perioden är avståndet mellan två minimipunkter
+Det är \(2\pi\) i grafen.
+$ k=\frac{2\pi}{2\pi}=1
+= \(A=-2\), \(k=1\) och \(B=1\), alltså \(f(x)=-2\cos x+1\).
+## 1.151
+a)
+# Läs av konstanterna i formeln
+Amplituden är 3 och medellinjen är \(y=2\).
+# Perioden för \(\sin(kx)\) och \(\cos(kx)\) är \(\frac{2\pi}{k}\)
+$ \frac{2\pi}{\frac12}=4\pi
+= Amplituden är 3, medellinjen är \(y=2\) och perioden är \(4\pi\).
+b)
+# Cosinus har sitt max där vinkeln är \(2n\pi\)
+$ \frac x2-\frac\pi3=2n\pi\quad\Leftrightarrow\quad x=\frac{2\pi}{3}+4n\pi
+\(n=0\) ger det minsta positiva värdet.
+= \(x=\frac{2\pi}{3}\).
+c)
+# Medellinjen plus och minus amplituden
+$ 2-3=-1
+$ 2+3=5
+= \(-1\le f(x)\le5\).
+## 1.152
+# Cosinus har sitt max där vinkeln är \(2n\pi\)
+Sätt in \(x=\frac\pi8\).
+$ 2\cdot\frac\pi8+c=2n\pi\quad\Leftrightarrow\quad c=-\frac\pi4+2n\pi
+# Välj det värde som ligger i intervallet
+\(n=0\) ger \(c=-\frac\pi4\).
+## 1.520
+# Sätt in amplituden 5 och medellinjen 2
+$ f(x)=5\sin(k(x-c))+2
+# Perioden \(4\pi\) ger \(k=\frac{2\pi}{T}\)
+$ k=\frac{2\pi}{4\pi}=\frac12
+# Medellinjen passeras uppåt där vinkeln är 0
+Det sker för \(x=\pi\), så \(c=\pi\).
+= Till exempel \(f(x)=5\sin\left(\frac12(x-\pi)\right)+2\).
+## 1.153
+# Sätt in amplituden 2 och medellinjen 1
+Perioden är \(2\pi\), så \(k=1\).
+$ f(x)=2\sin(x-c)+1
+# Medellinjen passeras uppåt där vinkeln är 0
+Det sker för \(x=\frac\pi3\), så \(c=\frac\pi3\).
+= Till exempel \(f(x)=2\sin\left(x-\frac\pi3\right)+1\).
+## 1.179
+# Bestäm amplitud, period och medellinje
+Amplituden är 1 och medellinjen är \(x\)-axeln.
+$ T=\frac{2\pi}{2}=\pi
+Två hela perioder ryms i intervallet.
+# Markera topparna och dalarna och rita kurvan
+[F]
+Max för \(\frac\pi4\) och \(\frac{5\pi}{4}\). Min för \(\frac{3\pi}{4}\) och \(\frac{7\pi}{4}\). Kurvan skär \(x\)-axeln för \(0\), \(\frac\pi2\), \(\pi\), \(\frac{3\pi}{2}\) och \(2\pi\).
+## 1.180
+# Bestäm amplitud, period och medellinje
+Amplituden är 1 och medellinjen är \(x\)-axeln.
+$ T=\frac{2\pi}{\frac12}=4\pi
+En hel period ryms i intervallet.
+# Markera topparna och dalarna och rita kurvan
+[F]
+Max för \(0\) och \(4\pi\), min för \(2\pi\). Kurvan skär \(x\)-axeln för \(\pi\) och \(3\pi\).
+## 1.181
+# Bestäm amplitud, period och medellinje
+Amplituden är 2, medellinjen är \(x\)-axeln och perioden är \(2\pi\).
+# Markera topparna och dalarna och rita kurvan
+[F]
+Max 2 för \(\frac\pi2\) och min \(-2\) för \(\frac{3\pi}{2}\). Kurvan skär \(x\)-axeln för \(0\), \(\pi\) och \(2\pi\).
+## 1.182
+# Bestäm amplitud, period och medellinje
+Amplituden är 2, medellinjen är \(y=1\) och perioden är \(2\pi\).
+# Markera topparna och dalarna och rita kurvan
+[F]
+Max \(1+2=3\) för \(0\) och \(2\pi\). Min \(1-2=-1\) för \(\pi\).
+## 1.183
+# Bestäm amplitud, period och medellinje
+Amplituden är 1, medellinjen är \(x\)-axeln och perioden är \(2\pi\).
+Kurvan är \(y=\sin x\) flyttad \(\frac\pi3\) åt höger.
+# Markera topparna och dalarna och rita kurvan
+[F]
+Max för \(\frac{5\pi}{6}\) och min för \(\frac{11\pi}{6}\). Kurvan skär \(x\)-axeln för \(\frac\pi3\) och \(\frac{4\pi}{3}\).
+## 1.184
+# Bestäm amplitud, period och medellinje
+Amplituden är 2 och medellinjen är \(x\)-axeln.
+$ T=\frac{2\pi}{2}=\pi
+Minustecknet speglar kurvan, så den börjar i ett minimum.
+# Markera topparna och dalarna och rita kurvan
+[F]
+Min \(-2\) för \(0\), \(\pi\) och \(2\pi\). Max 2 för \(\frac\pi2\) och \(\frac{3\pi}{2}\).
+## 1.185
+# Bestäm amplitud, period och medellinje
+Amplituden är 3 och medellinjen är \(y=-1\).
+$ T=\frac{2\pi}{\frac12}=4\pi
+En hel period ryms i intervallet.
+# Markera topparna och dalarna och rita kurvan
+[F]
+Max \(-1+3=2\) för \(\pi\) och min \(-1-3=-4\) för \(3\pi\). Kurvan skär medellinjen för \(0\), \(2\pi\) och \(4\pi\).
+## 1.186
+# Bestäm amplitud, period och medellinje
+Amplituden är 2, medellinjen är \(y=1\) och perioden är \(2\pi\).
+Kurvan är \(y=1+2\cos x\) flyttad \(\frac\pi4\) åt vänster.
+# Markera topparna och dalarna och rita kurvan
+[F]
+Min \(1-2=-1\) för \(\frac{3\pi}{4}\) och max \(1+2=3\) för \(\frac{7\pi}{4}\).
+## 1.187
+# Perioden för \(\sin(kx)\) och \(\cos(kx)\) är \(\frac{2\pi}{k}\)
+$ \frac{2\pi}{2}=\pi
+Den streckade kurvan har perioden \(2\pi\), så den nya kurvan svänger dubbelt så snabbt.
+# Halvera alla avstånd i \(x\)-led
+[F]
+Toppar, dalar och nollställen hamnar på halva avståndet från \(y\)-axeln. Amplituden är oförändrad.
+## 1.188
+# Perioden för \(\sin(kx)\) och \(\cos(kx)\) är \(\frac{2\pi}{k}\)
+$ \frac{2\pi}{\frac12}=4\pi
+Den streckade kurvan har perioden \(2\pi\), så den nya kurvan svänger hälften så snabbt.
+# Dubbla alla avstånd i \(x\)-led
+[F]
+Toppar, dalar och nollställen hamnar dubbelt så långt från \(y\)-axeln. Amplituden är oförändrad.
+## 1.221
+? Var börjar kurvan? Jämför med \(y=\cos x\) och tänk på vad minustecknet gör.
+# Bestäm amplitud, period och medellinje
+Amplituden är 2, medellinjen är \(x\)-axeln och perioden är \(2\pi\).
+Minustecknet speglar cosinuskurvan i \(x\)-axeln.
+# Markera topparna och dalarna och rita kurvan
+[G 1.221]
+Min \(-2\) för \(0\) och \(2\pi\). Max 2 för \(\pi\).
+## 1.222
+# Bestäm amplitud, period och medellinje
+Amplituden är 3, medellinjen är \(y=-1\) och perioden är \(2\pi\).
+# Markera topparna och dalarna och rita kurvan
+[G 1.222]
+Max \(-1+3=2\) för \(0\) och \(2\pi\). Min \(-1-3=-4\) för \(\pi\).
+## 1.223
+? Den ena tvåan ändrar amplituden och den andra perioden. Vilken gör vad?
+# Bestäm amplitud, period och medellinje
+Amplituden är 2 och medellinjen är \(x\)-axeln.
+$ T=\frac{2\pi}{2}=\pi
+# Markera topparna och dalarna och rita kurvan
+[G 1.223]
+Max 2 för \(\frac\pi4\) och min \(-2\) för \(\frac{3\pi}{4}\). Sedan upprepas kurvan.
+= Kurvan har perioden \(\pi\) och medellinjen \(y=0\). Det största värdet är 2 och det minsta är \(-2\).
+## 1.224
+? Perioden är \(\frac{2\pi}{k}\). Vad är \(k\) här, och var börjar en cosinuskurva?
+# Bestäm amplitud, period och medellinje
+Amplituden är 2, medellinjen är \(x\)-axeln och perioden är \(\frac{2\pi}{3}\).
+# Markera topparna och dalarna och rita kurvan
+[G 1.224]
+Max 2 för \(0\) och \(\frac{2\pi}{3}\). Min \(-2\) för \(\frac\pi3\). Sedan upprepas kurvan.
+## 1.225
+# Bestäm amplitud, period och medellinje
+Amplituden är 2, medellinjen är \(y=1\) och perioden är \(2\pi\).
+Minustecknet speglar sinuskurvan i medellinjen.
+# Markera topparna och dalarna och rita kurvan
+[G 1.225]
+Min \(1-2=-1\) för \(\frac\pi2\) och max \(1+2=3\) för \(\frac{3\pi}{2}\).
+## 1.226
+# Bestäm amplitud, period och medellinje
+Amplituden är 1 och medellinjen är \(y=2\).
+$ T=\frac{2\pi}{2}=\pi
+Minustecknet gör att kurvan börjar i ett minimum.
+# Markera topparna och dalarna och rita kurvan
+[G 1.226]
+Min \(2-1=1\) för \(0\) och \(\pi\). Max \(2+1=3\) för \(\frac\pi2\).
+## 1.227
+# Bestäm amplitud, period och medellinje
+Amplituden är 3, medellinjen är \(x\)-axeln och perioden är \(2\pi\).
+Kurvan är \(y=3\sin x\) flyttad \(\frac\pi2\) åt höger.
+# Markera topparna och dalarna och rita kurvan
+[G 1.227]
+Min \(-3\) för \(0\) och max 3 för \(\pi\). Kurvan skär \(x\)-axeln för \(\frac\pi2\) och \(\frac{3\pi}{2}\).
+## 1.228
+# Bestäm amplitud, period och medellinje
+Amplituden är 2, medellinjen är \(y=1\) och perioden är \(2\pi\).
+Kurvan är \(y=2\cos x+1\) flyttad \(\frac\pi3\) åt vänster.
+# Markera topparna och dalarna och rita kurvan
+[G 1.228]
+Min \(1-2=-1\) för \(\frac{2\pi}{3}\) och max \(1+2=3\) för \(\frac{5\pi}{3}\).
+## 1.229
+# Bestäm amplitud, period och medellinje
+Amplituden är 1 och medellinjen är \(x\)-axeln.
+$ T=\frac{2\pi}{\frac12}=4\pi
+# Markera topparna och dalarna och rita kurvan
+[G 1.229]
+Max 1 för \(\pi\) och min \(-1\) för \(3\pi\). Kurvan skär \(x\)-axeln för \(0\), \(2\pi\) och \(4\pi\).
+## 1.230
+? Bryt ut 2 ur \(2x-\pi\). Hur långt är kurvan flyttad i sidled?
+# Bestäm amplitud, period och medellinje
+Amplituden är 2 och medellinjen är \(y=1\).
+$ T=\frac{2\pi}{2}=\pi
+Vinkeln är \(2x-\pi=2\left(x-\frac\pi2\right)\), så kurvan är flyttad \(\frac\pi2\) åt höger.
+# Markera topparna och dalarna och rita kurvan
+[G 1.230]
+Min \(1-2=-1\) för \(0\) och \(\pi\). Max \(1+2=3\) för \(\frac\pi2\).
+## 1.231
+# Bestäm amplitud, period och medellinje
+Amplituden är 3 och medellinjen är \(y=2\).
+$ T=\frac{2\pi}{2}=\pi
+Minustecknet speglar sinuskurvan i medellinjen.
+# Markera topparna och dalarna och rita kurvan
+[G 1.231]
+Min \(2-3=-1\) för \(\frac\pi4\) och max \(2+3=5\) för \(\frac{3\pi}{4}\). Sedan upprepas kurvan.
+## 1.232
+? Rita medellinjen först. Hur långt över och under den når kurvan?
+# Bestäm amplitud, period och medellinje
+Amplituden är 4 och medellinjen är \(y=-2\).
+$ T=\frac{2\pi}{\frac12}=4\pi
+# Markera topparna och dalarna och rita kurvan
+[G 1.232]
+Max \(-2+4=2\) för \(0\) och \(4\pi\). Min \(-2-4=-6\) för \(2\pi\).
+## 1.276
+# Bestäm amplitud, period och medellinje
+Amplituden är 2 och medellinjen är \(y=-1\).
+$ T=\frac{2\pi}{2}=\pi
+Två hela perioder ryms i intervallet.
+# Markera topparna och dalarna och rita kurvan
+[G 1.276]
+Max \(-1+2=1\) för \(0\), \(\pi\) och \(2\pi\). Min \(-1-2=-3\) för \(\frac\pi2\) och \(\frac{3\pi}{2}\).
+## 1.296
+# Bestäm amplitud, period och medellinje
+Amplituden är 1 och medellinjen är \(x\)-axeln.
+$ T=\frac{2\pi}{2}=\pi
+Två hela perioder ryms i intervallet.
+# Markera topparna och dalarna och rita kurvan
+[G 1.296]
+Max för \(0\), \(\pi\) och \(2\pi\). Min för \(\frac\pi2\) och \(\frac{3\pi}{2}\). Kurvan skär \(x\)-axeln för \(\frac\pi4\), \(\frac{3\pi}{4}\), \(\frac{5\pi}{4}\) och \(\frac{7\pi}{4}\).
+= Kurvan har perioden \(\pi\) och amplituden 1. Den har max för \(x=0\), \(x=\pi\) och \(x=2\pi\) och min för \(x=\frac\pi2\) och \(x=\frac{3\pi}{2}\).
+## 1.295
+# Dubbla alla \(y\)-värden
+[G 1.295]
+Amplituden är 2. Perioden och nollställena är desamma som för \(y=\sin x\).
+= Kurvan går genom \((0, 0)\), \(\left(\frac\pi2, 2\right)\), \((\pi, 0)\), \(\left(\frac{3\pi}{2}, -2\right)\) och \((2\pi, 0)\).
+## 1.334
+# Rita \(f\) och \(g\) i ett digitalt verktyg
+Rita graferna för \(0\le x\le12\). De skär varandra i två punkter.
+$ x_1\approx0,216
+$ x_2\approx10,256
+# Läs av \(y\)-koordinaterna
+Den är cirka 1,483 i båda punkterna.
+= \((0,216;\ 1,483)\) och \((10,256;\ 1,483)\).
+## 1.545
+# Cosinus har sitt max där vinkeln är 0
+$ B(x-c)=0\quad\Leftrightarrow\quad x=c
+Maximum ligger för \(x=1\), så \(c=1\). Perioden och medellinjen behövs inte för att bestämma \(c\).
+## 1.335
+# Rita \(h\) i ett digitalt verktyg
+Vinklarna \(x\) och \(1,7x\) är olika, så uttrycket går inte att skriva som en enda sinusfunktion. Rita grafen för \(0\le x\le2\pi\).
+# Läs av den högsta punkten
+$ x\approx0,680
+$ h(0,680)\approx1,661
+= Det största värdet är cirka 1,661 och antas för \(x\approx0,680\).
+## 1.269
+# Medellinjen ligger mitt emellan max och min
+$ d=\frac{7+(-1)}{2}=3
+# Amplituden är halva skillnaden mellan max och min
+$ a=\frac{7-(-1)}{2}=4
+# Perioden \(\pi\) ger \(b=\frac{2\pi}{T}\)
+$ b=\frac{2\pi}{\pi}=2
+## 1.270
+# Skärningspunkter: \(f(x)=g(x)\)
+$ 2\sin x+1=2\cos x+1\quad\Leftrightarrow\quad\sin x=\cos x
+# Dela med \(\cos x\)
+\(\cos x=0\) ger ingen lösning, eftersom \(\sin x\) då är 1 eller \(-1\).
+$ \tan x=1\quad\Leftrightarrow\quad x=\frac\pi4+n\pi
+# Välj lösningarna i intervallet
+\(n=0\) och \(n=1\) ger \(x=\frac\pi4\) och \(x=\frac{5\pi}{4}\).
+## 1.275
+# Amplituden är faktorn framför sinus
+$ a=3
+# Perioden \(\frac\pi2\) ger \(b=\frac{2\pi}{T}\)
+$ b=\frac{2\pi}{\frac\pi2}=4
+= Till exempel \(y=3\sin(4x)\).
+## 1.291
+a)
+# Amplituden är beloppet av faktorn framför sinus
+= Amplituden är 3.
+b)
+# Perioden för \(\sin(kx)\) och \(\cos(kx)\) är \(\frac{2\pi}{k}\)
+$ \frac{2\pi}{2}=\pi
+= Perioden är \(\pi\).
+c)
+# Medellinjen är den konstanta termen
+= \(y=-1\).
+d)
+# Medellinjen plus och minus amplituden
+$ -1+3=2
+$ -1-3=-4
+= Det största värdet är 2 och det minsta är \(-4\).
+## 1.292
+# Medellinjen ligger mitt emellan max och min
+$ m=\frac{7+1}{2}=4
+# Amplituden är halva skillnaden mellan max och min
+$ |A|=\frac{7-1}{2}=3
+\(f(0)=A+m=7\) visar att \(A\) är positivt, så \(A=3\).
+# Perioden \(4\pi\) ger \(k=\frac{2\pi}{T}\)
+$ k=\frac{2\pi}{4\pi}=\frac12
+## 1.297
+a)
+# Amplituden är beloppet av faktorn framför cosinus
+$ |-2|=2
+= Amplituden är 2.
+b)
+# Perioden för \(\sin(kx)\) och \(\cos(kx)\) är \(\frac{2\pi}{k}\)
+Här är \(k=3\).
+= Perioden är \(\frac{2\pi}{3}\).
+c)
+# Medellinjen är den konstanta termen
+= \(y=4\).
+d)
+# Medellinjen plus och minus amplituden
+$ 4+2=6
+$ 4-2=2
+= Det största värdet är 6 och det minsta är 2.
+## 1.298
+# Kurvan växer genom medellinjen för \(x=0\)
+Då behövs ingen förskjutning.
+$ f(x)=4\sin(kx)+1
+# Perioden \(6\pi\) ger \(k=\frac{2\pi}{T}\)
+$ k=\frac{2\pi}{6\pi}=\frac13
+= \(f(x)=4\sin\frac x3+1\).
+## 1.309
+# Medellinjen ligger mitt emellan max och min
+$ a=\frac{11+3}{2}=7
+# Amplituden är halva skillnaden mellan max och min
+$ |b|=\frac{11-3}{2}=4
+# Perioden för \(\sin(kx)\) och \(\cos(kx)\) är \(\frac{2\pi}{k}\)
+$ \frac{2\pi}{\frac\pi6}=12
+## 1.322
+# Medellinjen ligger mitt emellan max och min
+$ a=\frac{3+(-1)}{2}=1
+# Amplituden är halva skillnaden mellan max och min
+$ b=\frac{3-(-1)}{2}=2
+Grafen börjar i ett maximum, så \(b\) är positivt.
+# Perioden är avståndet mellan två maximipunkter
+Det är \(\pi\) i grafen.
+$ k=\frac{2\pi}{\pi}=2
+= \(f(x)=1+2\cos(2x)\).
+## 1.648
+# Sinuskurvan upprepar sig efter ett helt varv
+Ett helt varv är \(360^\circ\), det vill säga \(2\pi\) radianer.
+= Perioden är \(2\pi\).
+## 1.649
+# Perioden för \(\sin(kx)\) och \(\cos(kx)\) är \(\frac{2\pi}{k}\)
+$ \frac{2\pi}{2}=\pi
+Faktorn 3 påverkar bara amplituden.
+= Perioden är \(\pi\).
+## 1.650
+# \(\cos x\) är \(x\)-koordinaten i enhetscirkeln
+Den är minst, \(-1\), efter ett halvt varv. Det är \(180^\circ\), det vill säga \(\pi\) radianer.
+= \(x=\pi\).
+## 1.656
+# \(\sin x\) är \(y\)-koordinaten i enhetscirkeln
+Den är 1 bara högst upp i cirkeln, för \(90^\circ\). Det är \(\frac\pi2\) radianer.
+= \(x=\frac\pi2\).
+## 2.720
+# Lös \(\cos v=\frac12\) med \(v=2x\)
+\(0\le x\lt\pi\) ger \(0\le v\lt2\pi\).
+$ v=\frac\pi3\ \text{ eller }\ v=2\pi-\frac\pi3=\frac{5\pi}{3}
+# Dela med 2
+$ x=\frac\pi6\ \text{ eller }\ x=\frac{5\pi}{6}
+= \(x=\frac\pi6\) och \(x=\frac{5\pi}{6}\).
+## 2.721
+# Sinus är 1 där vinkeln är \(\frac\pi2+2n\pi\)
+$ x-\frac\pi6=\frac\pi2+2n\pi\quad\Leftrightarrow\quad x=\frac{2\pi}{3}+2n\pi
+# Välj lösningen i intervallet
+\(n=0\) ger \(x=\frac{2\pi}{3}\).
+= \(x=\frac{2\pi}{3}\).

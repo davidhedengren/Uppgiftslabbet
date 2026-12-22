@@ -1,0 +1,367 @@
+## 4.19
+? I vilken punkt räknas lutningen i varje steg? Hur många steg behövs för att nå \(x=1\)?
+# Eulers metod: \(y_{n+1}=y_n+h\cdot f(x_n,\ y_n)\)
+Här är \(f(x,\ y)=x+y\) och \(h=0,5\). Det behövs två steg.
+# Steg 1 från \((0;\ 1)\)
+$ y_1=1+0,5\cdot(0+1)=1,5
+# Steg 2 från \((0,5;\ 1,5)\)
+$ y_2=1,5+0,5\cdot(0,5+1,5)=2,5
+= \(y(1)\approx2,5\).
+## 4.39
+? Vilken lutning har lösningskurvan i startpunkten? Var hamnar du efter första steget?
+# Eulers metod: \(y_{n+1}=y_n+h\cdot f(x_n,\ y_n)\)
+Här är \(f(x,\ y)=x-y\) och \(h=0,5\). Det behövs två steg.
+# Steg 1 från \((0;\ 3)\)
+$ y_1=3+0,5\cdot(0-3)=1,5
+# Steg 2 från \((0,5;\ 1,5)\)
+$ y_2=1,5+0,5\cdot(0,5-1,5)=1
+= \(y(1)\approx1\).
+## 4.58
+? Vilken lutning har lösningskurvan i startpunkten? Hur mycket ändras \(y\) om lutningen är densamma under hela steget?
+# Bestäm lutningen i startpunkten
+$ y'=x-y=0-1=-1
+# Eulers metod: \(y_{n+1}=y_n+h\cdot f(x_n,\ y_n)\)
+$ y(0,5)\approx1+0,5\cdot(-1)=0,5
+= \(y(0,5)\approx0,5\).
+## 4.85
+? Hur ändras lutningen från det första steget till det andra?
+# Eulers metod: \(y_{n+1}=y_n+h\cdot f(x_n,\ y_n)\)
+Här är \(f(x,\ y)=2-y\) och \(h=0,5\).
+# Steg 1 från \((0;\ 1)\)
+$ y_1=1+0,5\cdot(2-1)=1,5
+# Steg 2 från \((0,5;\ 1,5)\)
+$ y_2=1,5+0,5\cdot(2-1,5)=1,75
+= \(y(1)\approx1,75\).
+## 4.111
+? Med vilken faktor ändras antalet i varje steg?
+# Eulers metod: \(y_{n+1}=y_n+h\cdot f(x_n,\ y_n)\)
+Steglängden är 1 timme.
+$ N_{n+1}=N_n+1\cdot0,5N_n=1,5N_n
+Varje steg multiplicerar alltså antalet med 1,5.
+# Räkna ut tre steg
+$ N_1=1,5\cdot200=300
+$ N_2=1,5\cdot300=450
+$ N_3=1,5\cdot450=675
+= Cirka 675 bakterier.
+## 4.112
+? Hur stort är felet med den större steglängden? Hur ändras det när steglängden halveras?
+# Jämför felen
+$ 2,718-2=0,718
+$ 2,718-2,25=0,468
+Felet minskar när steglängden halveras.
+# Eulers metod följer en tangent under varje steg
+Lösningskurvan är krökt, men tangenten är rak. Med kortare steg hinner tangenten inte avvika lika mycket från kurvan.
+= Mindre steglängd ger ett bättre närmevärde, men kräver fler steg.
+## 4.20
+? Vad anger högerledet i en punkt? Vad är lutningen för ett vågrätt streck?
+# Sätt in punktens koordinater i högerledet
+$ (0,\ 0):\quad y'=0-0=0
+$ (2,\ 1):\quad y'=2-1=1
+$ (1,\ 3):\quad y'=1-3=-2
+# Horisontella streck har lutningen 0
+$ x-y=0
+$ y=x
+= Lutningarna är 0, 1 och \(-2\). Riktningsstrecken är horisontella längs linjen \(y=x\).
+## 4.37
+? Var är strecken horisontella? Vad är högerledet där?
+# Horisontella streck har lutningen 0
+I figuren är strecken horisontella längs linjen \(y=x\). Högerledet ska vara 0 där. Det stämmer för \(x-y\) och \(y-x\).
+# Undersök lutningen på ena sidan om linjen
+Under linjen, till exempel i \((2,\ 0)\), lutar strecken uppåt.
+$ x-y=2-0=2
+$ y-x=0-2=-2
+Lutningen är positiv bara för \(x-y\).
+= \(y'=x-y\).
+## 4.38
+? Vad vet du om \(x\) och \(y\) i en punkt som ligger på kurvan?
+# Punkten \((0,\ 1)\) ska uppfylla lösningens ekvation
+$ 1=0-1+Ce^0
+$ 1=-1+C
+$ C=2
+= \(y=x-1+2e^{-x}\).
+## 4.57
+? Vad anger högerledet i differentialekvationen?
+# Sätt in punktens koordinater i högerledet
+$ y'=x+y=1+2=3
+= Lutningen är 3.
+## 4.84
+? Är \(y'\) positiv eller negativ när \(y\) är större än 2? Och när \(y\) är mindre än 2?
+# Undersök om lutningen är positiv eller negativ
+Om \(y\gt2\) är \(2-y\lt0\). Lösningen minskar.
+Om \(y\lt2\) är \(2-y\gt0\). Lösningen ökar.
+# Vid jämvikt är lutningen 0
+$ 2-y=0
+$ y=2
+Lösningar på båda sidor rör sig mot \(y=2\), så jämvikten är stabil.
+= Lösningar med \(y(0)\gt2\) minskar och lösningar med \(y(0)\lt2\) ökar. Alla närmar sig den stabila jämvikten \(y=2\).
+## 4.109
+? Vilken lutning har en konstant lösning? Hur syns det i riktningsfältet?
+# En konstant lösning har derivatan 0
+I riktningsfältet syns en konstant lösning som vågräta streck längs hela linjen.
+$ y(3-y)=0
+# Nollproduktmetoden: en av faktorerna är 0
+$ y=0
+eller
+$ y=3
+= \(y=0\) och \(y=3\).
+## 4.110
+? Vilken lutning har lösningskurvan i startpunkten? Hur ändras lutningen närmare linjen?
+# Bestäm lutningen i startpunkten
+$ y'=0-3=-3
+Lutningen är negativ, så lösningen sjunker.
+# Nära linjen \(y=x\) går lutningen mot 0
+Ovanför linjen är \(x-y\lt0\) och kurvan sjunker. På linjen är lutningen 0. Under linjen är \(x-y\gt0\) och kurvan stiger.
+Kurvan planar alltså ut, passerar linjen vågrätt och börjar sedan stiga.
+= Lösningen sjunker först. Den planar ut när den närmar sig linjen \(y=x\), är vågrät på linjen och stiger därefter.
+## 4.122
+? Vilken faktor ändrar värdet i varje Eulersteg? Hur ligger en tangent till en konvex kurva jämfört med kurvan?
+a)
+# Eulers metod: \(y_{n+1}=y_n+h\cdot f(x_n,\ y_n)\)
+$ y_{n+1}=y_n+0,25\cdot(-2y_n)=0,5y_n
+Varje steg halverar värdet. Det behövs fyra steg för att nå \(x=1\).
+$ y_1=0,5
+$ y_2=0,25
+$ y_3=0,125
+$ y_4=0,0625
+= \(y(1)\approx0,0625\).
+b)
+# Ekvationen \(y'=ky\) har lösningarna \(y=Ce^{kx}\)
+Startvärdet \(y(0)=1\) ger \(C=1\).
+$ y=e^{-2x}
+$ y(1)=e^{-2}\approx0,1353
+# Absolut fel är skillnaden mellan exakt värde och närmevärde
+$ |0,0625-0,1353|\approx0,073
+= Lösningen är \(y=e^{-2x}\). Det absoluta felet är cirka 0,073.
+c)
+# En tangent till en konvex kurva ligger under kurvan
+Lösningen \(y=e^{-2x}\) har andraderivatan \(4e^{-2x}\gt0\) och är därför konvex.
+Det första steget följer kurvans tangent och hamnar för lågt. De följande stegen utgår från punkter som redan ligger för lågt, och de följer i sin tur tangenter till konvexa lösningskurvor.
+= Lösningskurvan är konvex, så tangenterna ligger under den. Varje Eulersteg hamnar därför för lågt.
+## 4.132
+? Vad är högerledets värde i startpunkten?
+# Bestäm lutningen i startpunkten
+$ f(0,\ 2)=1+0-2=-1
+# Eulers metod: \(y_{n+1}=y_n+h\cdot f(x_n,\ y_n)\)
+$ y(0,25)\approx2+0,25\cdot(-1)=1,75
+= \(y(0,25)\approx1,75\).
+## 4.133
+? Hur många steg behövs för att nå \(x=2\)? Vad händer med avståndet till 1 i varje steg?
+# Eulers metod: \(y_{n+1}=y_n+h\cdot f(x_n,\ y_n)\)
+Här är \(f(x,\ y)=1-y\) och \(h=0,5\). Det behövs fyra steg.
+[F]
+# Räkna ut fyra steg
+$ y_1=0+0,5\cdot(1-0)=0,5
+$ y_2=0,5+0,5\cdot(1-0,5)=0,75
+$ y_3=0,75+0,5\cdot(1-0,75)=0,875
+$ y_4=0,875+0,5\cdot(1-0,875)=0,9375
+= \(y(2)\approx0,9375\).
+## 4.134
+? Vad anger högerledet i en punkt?
+a)
+# Sätt in punktens koordinater i högerledet
+$ y'=2\cdot0-1=-1
+= Lutningen är \(-1\).
+b)
+# Sätt in punktens koordinater i högerledet
+$ y'=2\cdot1-0=2
+= Lutningen är 2.
+c)
+# Sätt in punktens koordinater i högerledet
+$ y'=2\cdot2-3=1
+= Lutningen är 1.
+## 4.135
+? Vad måste högerledet bli om \(y\) är konstant?
+# En konstant lösning har derivatan 0
+$ (y-1)(3-y)=0
+# Nollproduktmetoden: en av faktorerna är 0
+$ y=1
+eller
+$ y=3
+= \(y=1\) och \(y=3\).
+## 4.136
+? Med vilken faktor ändras värdet i varje steg? Hur många steg behövs?
+a)
+# Eulers metod: \(y_{n+1}=y_n+h\cdot f(x_n,\ y_n)\)
+$ y_{n+1}=y_n+0,5\cdot(-y_n)=0,5y_n
+Två steg behövs för att nå \(x=1\).
+$ y(1)\approx0,5^2=0,25
+= \(y(1)\approx0,25\).
+b)
+# Eulers metod: \(y_{n+1}=y_n+h\cdot f(x_n,\ y_n)\)
+$ y_{n+1}=y_n+0,25\cdot(-y_n)=0,75y_n
+Fyra steg behövs för att nå \(x=1\).
+$ y(1)\approx0,75^4\approx0,3164
+= \(y(1)\approx0,3164\).
+c)
+# Jämför närmevärdena med det exakta värdet
+Med \(h=0,5\) är närmevärdet 0,25 och med \(h=0,25\) är det 0,3164.
+$ 0,3679-0,25=0,1179
+$ 0,3679-0,3164=0,0515
+Felet är minst med den mindre steglängden.
+= \(h=0,25\) ger den bästa approximationen.
+## 4.137
+? Vad är högerledet på linjen? Vad blir det i punkten?
+a)
+# Horisontella segment har lutningen 0
+$ x-2y=0
+$ y=\frac x2
+= På linjen \(y=\frac x2\) är \(x-2y=0\), så lutningen är 0.
+b)
+# Sätt in punktens koordinater i högerledet
+$ y'=0-2\cdot1=-2
+= Lutningen är \(-2\), så lösningen sjunker.
+## 4.138
+? Var är högerledet 0? Är det positivt eller negativt på var sida om dessa värden?
+a)
+# En konstant lösning har derivatan 0
+$ y(2-y)=0
+# Nollproduktmetoden: en av faktorerna är 0
+$ y=0
+eller
+$ y=2
+= \(y=0\) och \(y=2\).
+b)
+# Mellan 0 och 2 är lutningen positiv
+Båda faktorerna i \(y(2-y)\) är positiva när \(0\lt y\lt2\). Lösningen ökar, men allt långsammare när \(y\) närmar sig 2.
+= Lösningen ökar och närmar sig 2 underifrån.
+c)
+# Över 2 är lutningen negativ
+När \(y\gt2\) är faktorn \(2-y\) negativ. Lösningen minskar, men allt långsammare när \(y\) närmar sig 2.
+= Lösningen minskar och närmar sig 2 ovanifrån.
+## 4.139
+? Vilket värde har \(C'\) i starten? Hur ändras det efter varje timme?
+# Eulers metod: \(y_{n+1}=y_n+h\cdot f(x_n,\ y_n)\)
+Steglängden är 1 timme.
+$ C_{n+1}=C_n+1\cdot(4-0,2C_n)
+# Räkna ut tre steg
+$ C_1=10+4-0,2\cdot10=12
+$ C_2=12+4-0,2\cdot12=13,6
+$ C_3=13,6+4-0,2\cdot13,6=14,88
+= \(C(3)\approx14,88\).
+## 4.172
+? Vad anger högerledet i en punkt?
+a)
+# Sätt in punktens koordinater i högerledet
+$ y'=2-0^2=2
+= Lutningen är 2.
+b)
+# Sätt in punktens koordinater i högerledet
+$ y'=1-1^2=0
+= Lutningen är 0.
+c)
+# Sätt in punktens koordinater i högerledet
+$ y'=3-2^2=-1
+= Lutningen är \(-1\).
+## 4.173
+? Vilka koordinater har punkten där det andra steget börjar?
+# Eulers metod: \(y_{n+1}=y_n+h\cdot f(x_n,\ y_n)\)
+Här är \(f(x,\ y)=2x+y\) och \(h=0,2\). Det behövs två steg.
+# Steg 1 från \((0;\ 1)\)
+$ y_1=1+0,2\cdot(2\cdot0+1)=1,2
+# Steg 2 från \((0,2;\ 1,2)\)
+$ y_2=1,2+0,2\cdot(2\cdot0,2+1,2)=1,52
+= \(y(0,4)\approx1,52\).
+## 4.174
+? Var är högerledet 0? Rör sig lösningarna mot eller bort från dessa värden?
+a)
+# En konstant lösning har derivatan 0
+$ (1-y)(y+2)=0
+# Nollproduktmetoden: en av faktorerna är 0
+$ y=1
+eller
+$ y=-2
+= \(y=-2\) och \(y=1\).
+b)
+# Undersök om lutningen är positiv eller negativ i varje område
+<table><tr><th>Område</th><th>\(y'\)</th><th>Lösningen</th></tr><tr><td>\(y\lt-2\)</td><td>negativ</td><td>minskar, bort från \(-2\)</td></tr><tr><td>\(-2\lt y\lt1\)</td><td>positiv</td><td>ökar, bort från \(-2\) och mot 1</td></tr><tr><td>\(y\gt1\)</td><td>negativ</td><td>minskar, mot 1</td></tr></table>
+# En stabil lösning drar till sig lösningarna på båda sidor
+Lösningarna rör sig mot 1 från båda sidor. De rör sig bort från \(-2\) på båda sidor.
+= \(y=1\) är stabil och \(y=-2\) är instabil.
+## 4.25
+? Vilka två krav ska en lösning till ett begynnelsevärdesproblem uppfylla?
+# Derivera den föreslagna lösningen
+$ y'=\frac12+\frac34\cdot2e^{2x}=\frac12+\frac32e^{2x}
+# Sätt in lösningen i högerledet
+$ 2y-x=x+\frac12+\frac32e^{2x}-x
+$ 2y-x=\frac12+\frac32e^{2x}
+Högerledet är lika med derivatan.
+# Kontrollera startvärdet
+$ y(0)=0+\frac14+\frac34=1
+= Både differentialekvationen och villkoret \(y(0)=1\) stämmer, så GeoGebras lösning är korrekt.
+## 4.26
+? Med vilken faktor ändras värdet i varje steg? Hur många steg behövs för de två steglängderna?
+a)
+# Eulers metod: \(y_{n+1}=y_n+h\cdot f(x_n,\ y_n)\)
+$ y_{n+1}=y_n+0,5\cdot0,8y_n=1,4y_n
+Det behövs två steg.
+$ y(1)\approx5\cdot1,4^2=9,8
+= \(y(1)\approx9,8\).
+b)
+# Eulers metod: \(y_{n+1}=y_n+h\cdot f(x_n,\ y_n)\)
+$ y_{n+1}=y_n+0,25\cdot0,8y_n=1,2y_n
+Det behövs fyra steg.
+$ y(1)\approx5\cdot1,2^4\approx10,37
+= \(y(1)\approx10,37\).
+c)
+# Bestäm det exakta värdet
+Ekvationen \(y'=0,8y\) med \(y(0)=5\) har lösningen \(y=5e^{0,8x}\).
+$ y(1)=5e^{0,8}\approx11,13
+# Jämför felen
+$ 11,13-9,8=1,33
+$ 11,13-10,37=0,76
+= Det exakta värdet är cirka 11,13. Felet minskar från cirka 1,33 till cirka 0,76 när steglängden halveras.
+## 4.45
+? Vilken ekvation löser \(e^x\) och \(e^{2x}\)? Vilken term behöver du då kontrollera?
+# Rötterna till den karakteristiska ekvationen ger de homogena lösningarna
+$ r^2-3r+2=0
+$ (r-1)(r-2)=0
+Rötterna är 1 och 2. Därför löser \(C_1e^x+C_2e^{2x}\) den homogena ekvationen och ger 0 i vänsterledet.
+# Derivera den tredje termen
+$ y_p=-xe^x
+$ y_p'=-(1+x)e^x
+$ y_p''=-(2+x)e^x
+# Sätt in i vänsterledet
+$ y_p''-3y_p'+2y_p=(-2-x+3+3x-2x)e^x
+$ y_p''-3y_p'+2y_p=e^x
+= Lösningen är korrekt. De två första termerna löser den homogena ekvationen, så de ger 0 i vänsterledet.
+## 4.60
+? Vad betyder villkoret för \(x\) och \(y\)?
+# Bestäm konstanten med villkoret \(y(1)=6\)
+$ 6=Ce^{4\cdot1}
+$ C=6e^{-4}
+# Sätt in konstanten i lösningen
+$ y=6e^{-4}\cdot e^{4x}=6e^{4x-4}
+= \(y=6e^{4x-4}\).
+## 4.87
+? Vad ska vänsterledet bli om lösningen är korrekt?
+# Derivera den föreslagna lösningen
+$ y'=-3\cdot(-2)e^{-2x}=6e^{-2x}
+# Sätt in i vänsterledet
+$ y'+2y=6e^{-2x}+2\left(5-3e^{-2x}\right)
+$ y'+2y=6e^{-2x}+10-6e^{-2x}=10
+= Vänsterledet blir 10, så lösningen är korrekt.
+## 4.118
+? Vilka två värden ska jämföras? Vad kan du ändra i Eulers metod?
+# Absolut fel är skillnaden mellan exakt värde och närmevärde
+$ |3,60-4,49|=0,89
+# Mindre steglängd ger mindre fel
+Steglängden 1 är stor jämfört med intervallet, som bara har längden 2. Lutningen hinner ändras mycket under varje steg.
+= Det absoluta felet är 0,89. Med mindre steglängd blir felet mindre.
+## 4.163
+? Vad händer med exponentialtermen när \(t\) blir mycket stort?
+# Undersök vad som händer efter lång tid
+När \(t\to\infty\) går \(Ce^{-0,12t}\) mot 0.
+$ T(t)\to18
+Temperaturen närmar sig alltså 18, oavsett vilket värde \(C\) har.
+= Talet 18 är omgivningens temperatur, som föremålet till slut får.
+## 4.167
+? Vilket värde ska det relativa felet jämföras med?
+a)
+# Absolut fel är skillnaden mellan exakt värde och närmevärde
+$ |7,82-8,00|=0,18
+= Det absoluta felet är 0,18.
+b)
+# Relativt fel är det absoluta felet delat med det exakta värdet
+Det absoluta felet är \(8,00-7,82=0,18\).
+$ \frac{0,18}{8,00}=0,0225
+= Det relativa felet är 2,25 %.

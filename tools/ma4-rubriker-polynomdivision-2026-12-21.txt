@@ -1,0 +1,849 @@
+## 4.16
+# Första termen i kvoten är \(\frac{x^3}{x}=x^2\)
+$ x^2(x-3)=x^3-3x^2
+$ \text{Kvar: }5x^2-11x-12
+# Nästa term i kvoten är \(\frac{5x^2}{x}=5x\)
+$ 5x(x-3)=5x^2-15x
+$ \text{Kvar: }4x-12
+# Nästa term i kvoten är \(\frac{4x}{x}=4\)
+$ 4(x-3)=4x-12
+$ \text{Kvar: }0
+# Så här ser hela uppställningen ut
+[G 4.16]
+= Kvoten är \(x^2+5x+4\) och resten är 0.
+## 4.30
+# Första termen i kvoten är \(\frac{2x^4}{x}=2x^3\)
+$ 2x^3(x-2)=2x^4-4x^3
+$ \text{Kvar: }x^3+5x-4
+# Nästa term i kvoten är \(\frac{x^3}{x}=x^2\)
+$ x^2(x-2)=x^3-2x^2
+$ \text{Kvar: }2x^2+5x-4
+# Nästa term i kvoten är \(\frac{2x^2}{x}=2x\)
+$ 2x(x-2)=2x^2-4x
+$ \text{Kvar: }9x-4
+# Nästa term i kvoten är \(\frac{9x}{x}=9\)
+$ 9(x-2)=9x-18
+$ \text{Kvar: }14
+Graden är nu lägre än i \(x-2\), så det som är kvar är resten.
+# Så här ser hela uppställningen ut
+[G 4.30]
+= Kvoten är \(2x^3+x^2+2x+9\) och resten är 14.
+## 4.84
+a)
+# Skriv ut de saknade termerna med koefficienten 0
+$ x^3+0x^2+0x-1
+# Första termen i kvoten är \(\frac{x^3}{x}=x^2\)
+$ x^2(x-1)=x^3-x^2
+$ \text{Kvar: }x^2-1
+# Nästa term i kvoten är \(\frac{x^2}{x}=x\)
+$ x(x-1)=x^2-x
+$ \text{Kvar: }x-1
+# Nästa term i kvoten är \(\frac{x}{x}=1\)
+$ 1\cdot(x-1)=x-1
+$ \text{Kvar: }0
+= \(x^2+x+1\).
+b)
+# Första termen i kvoten är \(\frac{3x^3}{x}=3x^2\)
+$ 3x^2(x+2)=3x^3+6x^2
+$ \text{Kvar: }-10x^2-17x+6
+# Nästa term i kvoten är \(\frac{-10x^2}{x}=-10x\)
+$ -10x(x+2)=-10x^2-20x
+$ \text{Kvar: }3x+6
+# Nästa term i kvoten är \(\frac{3x}{x}=3\)
+$ 3(x+2)=3x+6
+$ \text{Kvar: }0
+= \(3x^2-10x+3\).
+## 4.95
+a)
+# Skriv ut de saknade termerna med koefficienten 0
+$ x^3+0x^2+0x-8
+# Första termen i kvoten är \(\frac{x^3}{x}=x^2\)
+$ x^2(x-2)=x^3-2x^2
+$ \text{Kvar: }2x^2-8
+# Nästa term i kvoten är \(\frac{2x^2}{x}=2x\)
+$ 2x(x-2)=2x^2-4x
+$ \text{Kvar: }4x-8
+# Nästa term i kvoten är \(\frac{4x}{x}=4\)
+$ 4(x-2)=4x-8
+$ \text{Kvar: }0
+= \(x^2+2x+4\).
+b)
+# Första termen i kvoten är \(\frac{x^3}{x}=x^2\)
+$ x^2(x+1)=x^3+x^2
+$ \text{Kvar: }-x-1
+# Nästa term i kvoten är \(\frac{-x}{x}=-1\)
+$ -1\cdot(x+1)=-x-1
+$ \text{Kvar: }0
+= \(x^2-1\).
+c)
+# Första termen i kvoten är \(\frac{4x^3}{x}=4x^2\)
+$ 4x^2(x-2)=4x^3-8x^2
+$ \text{Kvar: }5x^2-13x+6
+# Nästa term i kvoten är \(\frac{5x^2}{x}=5x\)
+$ 5x(x-2)=5x^2-10x
+$ \text{Kvar: }-3x+6
+# Nästa term i kvoten är \(\frac{-3x}{x}=-3\)
+$ -3(x-2)=-3x+6
+$ \text{Kvar: }0
+= \(4x^2+5x-3\).
+d)
+# Skriv ut de saknade termerna med koefficienten 0
+$ x^4+0x^3+0x^2+0x-1
+# Första termen i kvoten är \(\frac{x^4}{x}=x^3\)
+$ x^3(x-1)=x^4-x^3
+$ \text{Kvar: }x^3-1
+# Nästa term i kvoten är \(\frac{x^3}{x}=x^2\)
+$ x^2(x-1)=x^3-x^2
+$ \text{Kvar: }x^2-1
+# Nästa term i kvoten är \(\frac{x^2}{x}=x\)
+$ x(x-1)=x^2-x
+$ \text{Kvar: }x-1
+# Nästa term i kvoten är \(\frac{x}{x}=1\)
+$ 1\cdot(x-1)=x-1
+$ \text{Kvar: }0
+= \(x^3+x^2+x+1\).
+## 4.118
+a)
+# Första termen i kvoten är \(\frac{x^3}{x}=x^2\)
+$ x^2(x-2)=x^3-2x^2
+$ \text{Kvar: }-2x^2+x+6
+# Nästa term i kvoten är \(\frac{-2x^2}{x}=-2x\)
+$ -2x(x-2)=-2x^2+4x
+$ \text{Kvar: }-3x+6
+# Nästa term i kvoten är \(\frac{-3x}{x}=-3\)
+$ -3(x-2)=-3x+6
+$ \text{Kvar: }0
+= Kvoten är \(x^2-2x-3\) och resten är 0.
+b)
+# Skriv ut den saknade termen med koefficienten 0
+$ 2x^3+3x^2+0x-5
+# Första termen i kvoten är \(\frac{2x^3}{x}=2x^2\)
+$ 2x^2(x+1)=2x^3+2x^2
+$ \text{Kvar: }x^2-5
+# Nästa term i kvoten är \(\frac{x^2}{x}=x\)
+$ x(x+1)=x^2+x
+$ \text{Kvar: }-x-5
+# Nästa term i kvoten är \(\frac{-x}{x}=-1\)
+$ -1\cdot(x+1)=-x-1
+$ \text{Kvar: }-4
+Graden är nu lägre än i \(x+1\), så det som är kvar är resten.
+= Kvoten är \(2x^2+x-1\) och resten är \(-4\).
+## 4.141
+# Första termen i kvoten är \(\frac{2x^4}{x^2}=2x^2\)
+$ 2x^2(x^2-3)=2x^4-6x^2
+$ \text{Kvar: }-3x^3-5x^2+12x+9
+# Nästa term i kvoten är \(\frac{-3x^3}{x^2}=-3x\)
+$ -3x(x^2-3)=-3x^3+9x
+$ \text{Kvar: }-5x^2+3x+9
+# Nästa term i kvoten är \(\frac{-5x^2}{x^2}=-5\)
+$ -5(x^2-3)=-5x^2+15
+$ \text{Kvar: }3x-6
+Graden är nu lägre än i \(x^2-3\), så det som är kvar är resten.
+# Så här ser hela uppställningen ut
+[G 4.141]
+= Kvoten är \(2x^2-3x-5\) och resten är \(3x-6\).
+## 4.142
+a)
+# Första termen i kvoten är \(\frac{x^2}{x}=x\)
+$ x(x+3)=x^2+3x
+$ \text{Kvar: }4x+12
+# Nästa term i kvoten är \(\frac{4x}{x}=4\)
+$ 4(x+3)=4x+12
+$ \text{Kvar: }0
+= \(x+4\).
+b)
+# Skriv ut den saknade termen med koefficienten 0
+$ x^2+0x-1
+# Första termen i kvoten är \(\frac{x^2}{x}=x\)
+$ x(x-1)=x^2-x
+$ \text{Kvar: }x-1
+# Nästa term i kvoten är \(\frac{x}{x}=1\)
+$ 1\cdot(x-1)=x-1
+$ \text{Kvar: }0
+= \(x+1\).
+c)
+# Första termen i kvoten är \(\frac{x^3}{x}=x^2\)
+$ x^2(x-2)=x^3-2x^2
+$ \text{Kvar: }6x^2-7x-10
+# Nästa term i kvoten är \(\frac{6x^2}{x}=6x\)
+$ 6x(x-2)=6x^2-12x
+$ \text{Kvar: }5x-10
+# Nästa term i kvoten är \(\frac{5x}{x}=5\)
+$ 5(x-2)=5x-10
+$ \text{Kvar: }0
+= \(x^2+6x+5\).
+d)
+# Första termen i kvoten är \(\frac{2x^3}{x}=2x^2\)
+$ 2x^2(x+1)=2x^3+2x^2
+$ \text{Kvar: }x^2-2x-3
+# Nästa term i kvoten är \(\frac{x^2}{x}=x\)
+$ x(x+1)=x^2+x
+$ \text{Kvar: }-3x-3
+# Nästa term i kvoten är \(\frac{-3x}{x}=-3\)
+$ -3(x+1)=-3x-3
+$ \text{Kvar: }0
+= \(2x^2+x-3\).
+## 4.165
+a)
+# Första termen i kvoten är \(\frac{x^2}{x}=x\)
+$ x(x+5)=x^2+5x
+$ \text{Kvar: }-2x-10
+# Nästa term i kvoten är \(\frac{-2x}{x}=-2\)
+$ -2(x+5)=-2x-10
+$ \text{Kvar: }0
+= \(x-2\).
+b)
+# Skriv ut de saknade termerna med koefficienten 0
+$ x^3+0x^2+0x-27
+# Första termen i kvoten är \(\frac{x^3}{x}=x^2\)
+$ x^2(x-3)=x^3-3x^2
+$ \text{Kvar: }3x^2-27
+# Nästa term i kvoten är \(\frac{3x^2}{x}=3x\)
+$ 3x(x-3)=3x^2-9x
+$ \text{Kvar: }9x-27
+# Nästa term i kvoten är \(\frac{9x}{x}=9\)
+$ 9(x-3)=9x-27
+$ \text{Kvar: }0
+= \(x^2+3x+9\).
+c)
+# Första termen i kvoten är \(\frac{2x^3}{x}=2x^2\)
+$ 2x^2(x+2)=2x^3+4x^2
+$ \text{Kvar: }-3x^2-8x-4
+# Nästa term i kvoten är \(\frac{-3x^2}{x}=-3x\)
+$ -3x(x+2)=-3x^2-6x
+$ \text{Kvar: }-2x-4
+# Nästa term i kvoten är \(\frac{-2x}{x}=-2\)
+$ -2(x+2)=-2x-4
+$ \text{Kvar: }0
+= \(2x^2-3x-2\).
+d)
+# Första termen i kvoten är \(\frac{3x^3}{x}=3x^2\)
+$ 3x^2(x-3)=3x^3-9x^2
+$ \text{Kvar: }-x^2+x+6
+# Nästa term i kvoten är \(\frac{-x^2}{x}=-x\)
+$ -x(x-3)=-x^2+3x
+$ \text{Kvar: }-2x+6
+# Nästa term i kvoten är \(\frac{-2x}{x}=-2\)
+$ -2(x-3)=-2x+6
+$ \text{Kvar: }0
+= \(3x^2-x-2\).
+## 4.167
+a)
+# Första termen i kvoten är \(\frac{x^2}{x}=x\)
+$ x(x+1)=x^2+x
+$ \text{Kvar: }x+5
+# Nästa term i kvoten är \(\frac{x}{x}=1\)
+$ 1\cdot(x+1)=x+1
+$ \text{Kvar: }4
+Graden är nu lägre än i \(x+1\), så det som är kvar är resten.
+= Kvoten är \(x+1\) och resten är 4.
+b)
+# Skriv ut den saknade termen med koefficienten 0
+$ 2x^3+0x^2-3x+1
+# Första termen i kvoten är \(\frac{2x^3}{x}=2x^2\)
+$ 2x^2(x-1)=2x^3-2x^2
+$ \text{Kvar: }2x^2-3x+1
+# Nästa term i kvoten är \(\frac{2x^2}{x}=2x\)
+$ 2x(x-1)=2x^2-2x
+$ \text{Kvar: }-x+1
+# Nästa term i kvoten är \(\frac{-x}{x}=-1\)
+$ -1\cdot(x-1)=-x+1
+$ \text{Kvar: }0
+= Kvoten är \(2x^2+2x-1\) och resten är 0.
+c)
+# Första termen i kvoten är \(\frac{x^3}{x}=x^2\)
+$ x^2(x+2)=x^3+2x^2
+$ \text{Kvar: }-x^2+x+1
+# Nästa term i kvoten är \(\frac{-x^2}{x}=-x\)
+$ -x(x+2)=-x^2-2x
+$ \text{Kvar: }3x+1
+# Nästa term i kvoten är \(\frac{3x}{x}=3\)
+$ 3(x+2)=3x+6
+$ \text{Kvar: }-5
+Graden är nu lägre än i \(x+2\), så det som är kvar är resten.
+= Kvoten är \(x^2-x+3\) och resten är \(-5\).
+d)
+# Första termen i kvoten är \(\frac{3x^2}{x}=3x\)
+$ 3x(x-2)=3x^2-6x
+$ \text{Kvar: }10x-2
+# Nästa term i kvoten är \(\frac{10x}{x}=10\)
+$ 10(x-2)=10x-20
+$ \text{Kvar: }18
+Graden är nu lägre än i \(x-2\), så det som är kvar är resten.
+= Kvoten är \(3x+10\) och resten är 18.
+## 4.171
+a)
+# Skriv ut de saknade termerna med koefficienten 0
+$ x^4+0x^3-5x^2+0x+4
+# Första termen i kvoten är \(\frac{x^4}{x^2}=x^2\)
+$ x^2(x^2-1)=x^4-x^2
+$ \text{Kvar: }-4x^2+4
+# Nästa term i kvoten är \(\frac{-4x^2}{x^2}=-4\)
+$ -4(x^2-1)=-4x^2+4
+$ \text{Kvar: }0
+= \(x^2-4\).
+b)
+# Skriv ut de saknade termerna med koefficienten 0
+$ x^4+0x^3+3x^2+0x+2
+# Första termen i kvoten är \(\frac{x^4}{x^2}=x^2\)
+$ x^2(x^2+1)=x^4+x^2
+$ \text{Kvar: }2x^2+2
+# Nästa term i kvoten är \(\frac{2x^2}{x^2}=2\)
+$ 2(x^2+1)=2x^2+2
+$ \text{Kvar: }0
+= \(x^2+2\).
+## 4.174
+a)
+# Skriv ut den saknade termen med koefficienten 0
+$ x^3+0x^2-13x+12
+# Första termen i kvoten är \(\frac{x^3}{x}=x^2\)
+$ x^2(x-3)=x^3-3x^2
+$ \text{Kvar: }3x^2-13x+12
+# Nästa term i kvoten är \(\frac{3x^2}{x}=3x\)
+$ 3x(x-3)=3x^2-9x
+$ \text{Kvar: }-4x+12
+# Nästa term i kvoten är \(\frac{-4x}{x}=-4\)
+$ -4(x-3)=-4x+12
+$ \text{Kvar: }0
+= Kvoten är \(x^2+3x-4\) och resten är 0.
+b)
+# Skriv ut den saknade termen med koefficienten 0
+$ 2x^3+0x^2+5x-3
+# Första termen i kvoten är \(\frac{2x^3}{x}=2x^2\)
+$ 2x^2(x+2)=2x^3+4x^2
+$ \text{Kvar: }-4x^2+5x-3
+# Nästa term i kvoten är \(\frac{-4x^2}{x}=-4x\)
+$ -4x(x+2)=-4x^2-8x
+$ \text{Kvar: }13x-3
+# Nästa term i kvoten är \(\frac{13x}{x}=13\)
+$ 13(x+2)=13x+26
+$ \text{Kvar: }-29
+Graden är nu lägre än i \(x+2\), så det som är kvar är resten.
+= Kvoten är \(2x^2-4x+13\) och resten är \(-29\).
+c)
+# Skriv ut de saknade termerna med koefficienten 0
+$ x^4+0x^3-5x^2+0x+4
+# Första termen i kvoten är \(\frac{x^4}{x}=x^3\)
+$ x^3(x-1)=x^4-x^3
+$ \text{Kvar: }x^3-5x^2+4
+# Nästa term i kvoten är \(\frac{x^3}{x}=x^2\)
+$ x^2(x-1)=x^3-x^2
+$ \text{Kvar: }-4x^2+4
+# Nästa term i kvoten är \(\frac{-4x^2}{x}=-4x\)
+$ -4x(x-1)=-4x^2+4x
+$ \text{Kvar: }-4x+4
+# Nästa term i kvoten är \(\frac{-4x}{x}=-4\)
+$ -4(x-1)=-4x+4
+$ \text{Kvar: }0
+= Kvoten är \(x^3+x^2-4x-4\) och resten är 0.
+## 4.181
+a)
+# Skriv ut de saknade termerna med koefficienten 0
+$ x^4+0x^3+5x^2+0x+6
+# Första termen i kvoten är \(\frac{x^4}{x^2}=x^2\)
+$ x^2(x^2+2)=x^4+2x^2
+$ \text{Kvar: }3x^2+6
+# Nästa term i kvoten är \(\frac{3x^2}{x^2}=3\)
+$ 3(x^2+2)=3x^2+6
+$ \text{Kvar: }0
+= \(x^2+3\).
+b)
+# Skriv ut de saknade termerna med koefficienten 0
+$ 2x^4+0x^3-5x^2+0x+3
+# Första termen i kvoten är \(\frac{2x^4}{x^2}=2x^2\)
+$ 2x^2(x^2-1)=2x^4-2x^2
+$ \text{Kvar: }-3x^2+3
+# Nästa term i kvoten är \(\frac{-3x^2}{x^2}=-3\)
+$ -3(x^2-1)=-3x^2+3
+$ \text{Kvar: }0
+= \(2x^2-3\).
+## 4.182
+# Första termen i kvoten är \(\frac{6x^3}{2x}=3x^2\)
+$ 3x^2(2x-1)=6x^3-3x^2
+$ \text{Kvar: }4x^2-10x+4
+# Nästa term i kvoten är \(\frac{4x^2}{2x}=2x\)
+$ 2x(2x-1)=4x^2-2x
+$ \text{Kvar: }-8x+4
+# Nästa term i kvoten är \(\frac{-8x}{2x}=-4\)
+$ -4(2x-1)=-8x+4
+$ \text{Kvar: }0
+# Så här ser hela uppställningen ut
+[G 4.182]
+= Kvoten är \(3x^2+2x-4\) och resten är 0.
+## 4.183
+# Första termen i kvoten är \(\frac{3x^4}{x^2}=3x^2\)
+$ 3x^2(x^2+1)=3x^4+3x^2
+$ \text{Kvar: }2x^3-8x^2+x-7
+# Nästa term i kvoten är \(\frac{2x^3}{x^2}=2x\)
+$ 2x(x^2+1)=2x^3+2x
+$ \text{Kvar: }-8x^2-x-7
+# Nästa term i kvoten är \(\frac{-8x^2}{x^2}=-8\)
+$ -8(x^2+1)=-8x^2-8
+$ \text{Kvar: }-x+1
+Graden är nu lägre än i \(x^2+1\), så det som är kvar är resten.
+= Kvoten är \(3x^2+2x-8\) och resten är \(-x+1\).
+## 4.265
+a)
+# Första termen i kvoten är \(\frac{x^3}{x}=x^2\)
+$ x^2(x+1)=x^3+x^2
+$ \text{Kvar: }2x^2+3x+1
+# Nästa term i kvoten är \(\frac{2x^2}{x}=2x\)
+$ 2x(x+1)=2x^2+2x
+$ \text{Kvar: }x+1
+# Nästa term i kvoten är \(\frac{x}{x}=1\)
+$ 1\cdot(x+1)=x+1
+$ \text{Kvar: }0
+= \(x^2+2x+1\).
+b)
+# Skriv ut de saknade termerna med koefficienten 0
+$ x^3+0x^2+0x+8
+# Första termen i kvoten är \(\frac{x^3}{x}=x^2\)
+$ x^2(x+2)=x^3+2x^2
+$ \text{Kvar: }-2x^2+8
+# Nästa term i kvoten är \(\frac{-2x^2}{x}=-2x\)
+$ -2x(x+2)=-2x^2-4x
+$ \text{Kvar: }4x+8
+# Nästa term i kvoten är \(\frac{4x}{x}=4\)
+$ 4(x+2)=4x+8
+$ \text{Kvar: }0
+= \(x^2-2x+4\).
+c)
+# Första termen i kvoten är \(\frac{2x^3}{x}=2x^2\)
+$ 2x^2(x-4)=2x^3-8x^2
+$ \text{Kvar: }x^2-5x+4
+# Nästa term i kvoten är \(\frac{x^2}{x}=x\)
+$ x(x-4)=x^2-4x
+$ \text{Kvar: }-x+4
+# Nästa term i kvoten är \(\frac{-x}{x}=-1\)
+$ -1\cdot(x-4)=-x+4
+$ \text{Kvar: }0
+= \(2x^2+x-1\).
+## 4.266
+# Skriv ut den saknade termen med koefficienten 0
+$ x^3+0x^2+2x+5
+# Första termen i kvoten är \(\frac{x^3}{x}=x^2\)
+$ x^2(x-1)=x^3-x^2
+$ \text{Kvar: }x^2+2x+5
+# Nästa term i kvoten är \(\frac{x^2}{x}=x\)
+$ x(x-1)=x^2-x
+$ \text{Kvar: }3x+5
+# Nästa term i kvoten är \(\frac{3x}{x}=3\)
+$ 3(x-1)=3x-3
+$ \text{Kvar: }8
+Graden är nu lägre än i \(x-1\), så det som är kvar är resten.
+# Så här ser hela uppställningen ut
+[G 4.266]
+= Kvoten är \(x^2+x+3\) och resten är 8.
+## 4.292
+a)
+# Första termen i kvoten är \(\frac{x^3}{x}=x^2\)
+$ x^2(x+2)=x^3+2x^2
+$ \text{Kvar: }-x-2
+# Nästa term i kvoten är \(\frac{-x}{x}=-1\)
+$ -1\cdot(x+2)=-x-2
+$ \text{Kvar: }0
+= Kvoten är \(x^2-1\) och resten är 0.
+b)
+# Första termen i kvoten är \(\frac{2x^3}{x}=2x^2\)
+$ 2x^2(x-2)=2x^3-4x^2
+$ \text{Kvar: }-x^2+4x-3
+# Nästa term i kvoten är \(\frac{-x^2}{x}=-x\)
+$ -x(x-2)=-x^2+2x
+$ \text{Kvar: }2x-3
+# Nästa term i kvoten är \(\frac{2x}{x}=2\)
+$ 2(x-2)=2x-4
+$ \text{Kvar: }1
+Graden är nu lägre än i \(x-2\), så det som är kvar är resten.
+= Kvoten är \(2x^2-x+2\) och resten är 1.
+c)
+# Skriv ut de saknade termerna med koefficienten 0
+$ x^4+0x^3+0x^2+0x-1
+# Första termen i kvoten är \(\frac{x^4}{x^2}=x^2\)
+$ x^2(x^2+1)=x^4+x^2
+$ \text{Kvar: }-x^2-1
+# Nästa term i kvoten är \(\frac{-x^2}{x^2}=-1\)
+$ -1\cdot(x^2+1)=-x^2-1
+$ \text{Kvar: }0
+= Kvoten är \(x^2-1\) och resten är 0.
+d)
+# Första termen i kvoten är \(\frac{3x^3}{x}=3x^2\)
+$ 3x^2(x+1)=3x^3+3x^2
+$ \text{Kvar: }-2x^2-7x+5
+# Nästa term i kvoten är \(\frac{-2x^2}{x}=-2x\)
+$ -2x(x+1)=-2x^2-2x
+$ \text{Kvar: }-5x+5
+# Nästa term i kvoten är \(\frac{-5x}{x}=-5\)
+$ -5(x+1)=-5x-5
+$ \text{Kvar: }10
+Graden är nu lägre än i \(x+1\), så det som är kvar är resten.
+= Kvoten är \(3x^2-2x-5\) och resten är 10.
+## 4.304
+a)
+# Skriv ut de saknade termerna med koefficienten 0
+$ x^4+0x^3+2x^2+0x-3
+# Första termen i kvoten är \(\frac{x^4}{x}=x^3\)
+$ x^3(x-1)=x^4-x^3
+$ \text{Kvar: }x^3+2x^2-3
+# Nästa term i kvoten är \(\frac{x^3}{x}=x^2\)
+$ x^2(x-1)=x^3-x^2
+$ \text{Kvar: }3x^2-3
+# Nästa term i kvoten är \(\frac{3x^2}{x}=3x\)
+$ 3x(x-1)=3x^2-3x
+$ \text{Kvar: }3x-3
+# Nästa term i kvoten är \(\frac{3x}{x}=3\)
+$ 3(x-1)=3x-3
+$ \text{Kvar: }0
+= Kvoten är \(x^3+x^2+3x+3\) och resten är 0.
+b)
+# Skriv ut de saknade termerna med koefficienten 0
+$ 2x^4-x^3+0x^2+0x+5
+# Första termen i kvoten är \(\frac{2x^4}{x}=2x^3\)
+$ 2x^3(x+2)=2x^4+4x^3
+$ \text{Kvar: }-5x^3+5
+# Nästa term i kvoten är \(\frac{-5x^3}{x}=-5x^2\)
+$ -5x^2(x+2)=-5x^3-10x^2
+$ \text{Kvar: }10x^2+5
+# Nästa term i kvoten är \(\frac{10x^2}{x}=10x\)
+$ 10x(x+2)=10x^2+20x
+$ \text{Kvar: }-20x+5
+# Nästa term i kvoten är \(\frac{-20x}{x}=-20\)
+$ -20(x+2)=-20x-40
+$ \text{Kvar: }45
+Graden är nu lägre än i \(x+2\), så det som är kvar är resten.
+= Kvoten är \(2x^3-5x^2+10x-20\) och resten är 45.
+## 4.177
+# Skriv ut den saknade termen med koefficienten 0
+$ x^3+0x^2-7x+6
+# Första termen i kvoten är \(\frac{x^3}{x}=x^2\)
+$ x^2(x-1)=x^3-x^2
+$ \text{Kvar: }x^2-7x+6
+# Nästa term i kvoten är \(\frac{x^2}{x}=x\)
+$ x(x-1)=x^2-x
+$ \text{Kvar: }-6x+6
+# Nästa term i kvoten är \(\frac{-6x}{x}=-6\)
+$ -6(x-1)=-6x+6
+$ \text{Kvar: }0
+# Så här ser hela uppställningen ut
+[G 4.177]
+= Kvoten är \(x^2+x-6\) och resten är 0. Skriv in termen \(0x^2\), så hamnar termer med samma grad under varandra.
+## 4.65
+# Ett nollställe \(x=a\) ger faktorn \(x-a\)
+Eftersom \(p(2)=0\) är \(x-2\) en faktor. Dividera därför med \(x-2\).
+# Första termen i kvoten är \(\frac{x^3}{x}=x^2\)
+$ x^2(x-2)=x^3-2x^2
+$ \text{Kvar: }-x^2-4x+12
+# Nästa term i kvoten är \(\frac{-x^2}{x}=-x\)
+$ -x(x-2)=-x^2+2x
+$ \text{Kvar: }-6x+12
+# Nästa term i kvoten är \(\frac{-6x}{x}=-6\)
+$ -6(x-2)=-6x+12
+$ \text{Kvar: }0
+# Faktorisera kvoten med hjälp av dess nollställen
+$ x^2-x-6=0
+$ x=\frac12\pm\sqrt{\frac14+6}=\frac12\pm\frac52
+$ x=3\quad\text{eller}\quad x=-2
+$ x^2-x-6=(x-3)(x+2)
+## 4.173
+# Ett nollställe \(x=a\) ger faktorn \(x-a\)
+Eftersom \(P(1)=0\) är \(x-1\) en faktor. Dividera därför med \(x-1\).
+# Första termen i kvoten är \(\frac{x^3}{x}=x^2\)
+$ x^2(x-1)=x^3-x^2
+$ \text{Kvar: }-x^2-5x+6
+# Nästa term i kvoten är \(\frac{-x^2}{x}=-x\)
+$ -x(x-1)=-x^2+x
+$ \text{Kvar: }-6x+6
+# Nästa term i kvoten är \(\frac{-6x}{x}=-6\)
+$ -6(x-1)=-6x+6
+$ \text{Kvar: }0
+# Faktorisera kvoten med hjälp av dess nollställen
+$ x^2-x-6=0
+$ x=\frac12\pm\sqrt{\frac14+6}=\frac12\pm\frac52
+$ x=3\quad\text{eller}\quad x=-2
+$ x^2-x-6=(x-3)(x+2)
+## 4.293
+# Ett nollställe \(x=a\) ger faktorn \(x-a\)
+Eftersom \(P(2)=0\) är \(x-2\) en faktor. Dividera därför med \(x-2\).
+# Första termen i kvoten är \(\frac{x^3}{x}=x^2\)
+$ x^2(x-2)=x^3-2x^2
+$ \text{Kvar: }-x^2-10x+24
+# Nästa term i kvoten är \(\frac{-x^2}{x}=-x\)
+$ -x(x-2)=-x^2+2x
+$ \text{Kvar: }-12x+24
+# Nästa term i kvoten är \(\frac{-12x}{x}=-12\)
+$ -12(x-2)=-12x+24
+$ \text{Kvar: }0
+# Sök kvotens nollställen med pq-formeln
+$ x^2-x-12=0
+$ x=\frac12\pm\sqrt{\frac14+12}=\frac12\pm\frac72
+$ x=4\quad\text{eller}\quad x=-3
+= \(x=-3\), \(x=2\) och \(x=4\).
+## 4.170
+a)
+# Faktorsatsen: \(x-2\) är en faktor när \(P(2)=0\)
+$ 2^3+a\cdot2^2-5\cdot2-6=0
+$ 4a-8=0
+$ a=2
+b)
+# Sätt in \(a=2\) i polynomet
+$ P(x)=x^3+2x^2-5x-6
+# Första termen i kvoten är \(\frac{x^3}{x}=x^2\)
+$ x^2(x-2)=x^3-2x^2
+$ \text{Kvar: }4x^2-5x-6
+# Nästa term i kvoten är \(\frac{4x^2}{x}=4x\)
+$ 4x(x-2)=4x^2-8x
+$ \text{Kvar: }3x-6
+# Nästa term i kvoten är \(\frac{3x}{x}=3\)
+$ 3(x-2)=3x-6
+$ \text{Kvar: }0
+## 4.176
+? När är \(x-2\) en faktor till \(P(x)\)? Vilken ekvation ger det för \(k\)?
+# Faktorsatsen: \(x-2\) är en faktor när \(P(2)=0\)
+$ 2\cdot2^3+k\cdot2^2-11\cdot2+6=0
+$ 4k=0
+$ k=0
+# Skriv ut den saknade termen med koefficienten 0
+$ 2x^3+0x^2-11x+6
+# Första termen i kvoten är \(\frac{2x^3}{x}=2x^2\)
+$ 2x^2(x-2)=2x^3-4x^2
+$ \text{Kvar: }4x^2-11x+6
+# Nästa term i kvoten är \(\frac{4x^2}{x}=4x\)
+$ 4x(x-2)=4x^2-8x
+$ \text{Kvar: }-3x+6
+# Nästa term i kvoten är \(\frac{-3x}{x}=-3\)
+$ -3(x-2)=-3x+6
+$ \text{Kvar: }0
+## 4.526
+# Faktorsatsen: \(x-3\) är en faktor när polynomet är 0 för \(x=3\)
+$ 3^3-4\cdot3^2+k\cdot3+6=0
+$ 3k-3=0
+$ k=1
+# Första termen i kvoten är \(\frac{x^3}{x}=x^2\)
+$ x^2(x-3)=x^3-3x^2
+$ \text{Kvar: }-x^2+x+6
+# Nästa term i kvoten är \(\frac{-x^2}{x}=-x\)
+$ -x(x-3)=-x^2+3x
+$ \text{Kvar: }-2x+6
+# Nästa term i kvoten är \(\frac{-2x}{x}=-2\)
+$ -2(x-3)=-2x+6
+$ \text{Kvar: }0
+= \(k=1\) och kvoten är \(x^2-x-2\).
+## 4.453
+# Första termen i kvoten är \(\frac{x^3}{x}=x^2\)
+$ x^2(x-4)=x^3-4x^2
+$ \text{Kvar: }-x+4
+# Nästa term i kvoten är \(\frac{-x}{x}=-1\)
+$ -1\cdot(x-4)=-x+4
+$ \text{Kvar: }0
+## 4.458
+# Första termen i kvoten är \(\frac{x^2}{x}=x\)
+$ x(x+2)=x^2+2x
+$ \text{Kvar: }3x+6
+# Nästa term i kvoten är \(\frac{3x}{x}=3\)
+$ 3(x+2)=3x+6
+$ \text{Kvar: }0
+## 4.168
+# Skriv polynomet som divisorn gånger kvoten plus resten
+Dividera först. Då får du \(P(x)=(x-a)Q(x)+r\).
+a)
+# Första termen i kvoten är \(\frac{x^3}{x}=x^2\)
+$ x^2(x-1)=x^3-x^2
+$ \text{Kvar: }5x^2+x-6
+# Nästa term i kvoten är \(\frac{5x^2}{x}=5x\)
+$ 5x(x-1)=5x^2-5x
+$ \text{Kvar: }6x-6
+# Nästa term i kvoten är \(\frac{6x}{x}=6\)
+$ 6(x-1)=6x-6
+$ \text{Kvar: }0
+= \(P(x)=(x-1)(x^2+5x+6)\).
+b)
+# Skriv ut den saknade termen med koefficienten 0
+$ x^3-2x^2+0x+5
+# Första termen i kvoten är \(\frac{x^3}{x}=x^2\)
+$ x^2(x+1)=x^3+x^2
+$ \text{Kvar: }-3x^2+5
+# Nästa term i kvoten är \(\frac{-3x^2}{x}=-3x\)
+$ -3x(x+1)=-3x^2-3x
+$ \text{Kvar: }3x+5
+# Nästa term i kvoten är \(\frac{3x}{x}=3\)
+$ 3(x+1)=3x+3
+$ \text{Kvar: }2
+Graden är nu lägre än i \(x+1\), så det som är kvar är resten.
+= \(P(x)=(x+1)(x^2-3x+3)+2\).
+c)
+# Första termen i kvoten är \(\frac{2x^2}{x}=2x\)
+$ 2x(x-2)=2x^2-4x
+$ \text{Kvar: }x+7
+# Nästa term i kvoten är \(\frac{x}{x}=1\)
+$ 1\cdot(x-2)=x-2
+$ \text{Kvar: }9
+Graden är nu lägre än i \(x-2\), så det som är kvar är resten.
+= \(P(x)=(x-2)(2x+1)+9\).
+## 4.169
+# \(x-a\) är en faktor om resten blir 0
+Dividera med ett uttryck i taget och se vad resten blir.
+# Dividera med \(x-2\)
+$ x^3-3x^2-4x+12=(x-2)(x^2-x-6)
+Resten är 0, så \(x-2\) är en faktor.
+# Dividera med \(x+1\)
+$ x^3-3x^2-4x+12=(x+1)(x^2-4x)+12
+Resten är 12, så \(x+1\) är inte en faktor.
+# Dividera med \(x-3\)
+$ x^3-3x^2-4x+12=(x-3)(x^2-4)
+Resten är 0, så \(x-3\) är en faktor.
+## 4.166
+# Första termen i kvoten är \(\frac{2x^3}{x}=2x^2\)
+Det är ruta A. Multiplicera tillbaka för att få ruta D.
+$ 2x^2(x+2)=2x^3+4x^2
+$ \text{Kvar: }-x^2-8x-12
+# Nästa term i kvoten är \(\frac{-x^2}{x}=-x\)
+Det är ruta B. Multiplicera tillbaka för att få ruta E.
+$ -x(x+2)=-x^2-2x
+$ \text{Kvar: }-6x-12
+# Nästa term i kvoten är \(\frac{-6x}{x}=-6\)
+Det är ruta C. Multiplicera tillbaka för att få ruta F.
+$ -6(x+2)=-6x-12
+$ \text{Kvar: }0
+[G 4.166]
+## 4.172
+# Nästa term i kvoten är \(\frac{4x^2}{x}=4x\)
+Efter den första subtraktionen är \(4x^2-5x\) kvar. I ruta A står alltså 4.
+$ 4x(x-2)=4x^2-8x
+$ \text{Kvar: }3x+1
+# Nästa term i kvoten är \(\frac{3x}{x}=3\)
+I ruta B står 3.
+$ 3(x-2)=3x-6
+$ \text{Kvar: }7
+Resten är 7, och det står i ruta C.
+[G 4.172]
+= I rutorna står A = 4, B = 3 och C = 7. Kvoten är \(x^2+4x+3\) och resten är 7.
+## 4.175
+? Hur får du tillbaka täljaren när du vet divisorn, kvoten och resten?
+# Polynomet är divisorn gånger kvoten plus resten
+$ P(x)=(x-2)(3x^2+x-4)+5
+# Multiplicera ihop parenteserna
+$ P(x)=3x^3+x^2-4x-6x^2-2x+8+5
+$ P(x)=3x^3-5x^2-6x+13
+## 4.178
+# Multiplicera tillbaka för att kontrollera svaret
+$ (x-2)(x^2+3x+1)+3=x^3+3x^2+x-2x^2-6x-2+3
+$ (x-2)(x^2+3x+1)+3=x^3+x^2-5x+1
+Det skulle ha blivit \(x^3+x^2-4x+1\), så svaret är fel.
+# Första termen i kvoten är \(\frac{x^3}{x}=x^2\)
+$ x^2(x-2)=x^3-2x^2
+$ \text{Kvar: }3x^2-4x+1
+# Nästa term i kvoten är \(\frac{3x^2}{x}=3x\)
+$ 3x(x-2)=3x^2-6x
+$ \text{Kvar: }2x+1
+# Nästa term i kvoten är \(\frac{2x}{x}=2\)
+$ 2(x-2)=2x-4
+$ \text{Kvar: }5
+Graden är nu lägre än i \(x-2\), så det som är kvar är resten.
+## 4.179
+a)
+# Multiplicera in \(x\) och sedan \(-2\)
+$ x(x^2+2x+4)=x^3+2x^2+4x
+$ -2(x^2+2x+4)=-2x^2-4x-8
+# Addera termerna
+Termerna med \(x^2\) och \(x\) tar ut varandra.
+$ (x-2)(x^2+2x+4)=x^3-8
+= Högerledet blir \(x^3-8\), så likheten stämmer.
+b)
+# Multiplicera in \(x\) och sedan 2
+$ x(x^2-x+3)=x^3-x^2+3x
+$ 2(x^2-x+3)=2x^2-2x+6
+# Addera termerna och subtrahera 5
+$ x^3+x^2+x+6-5=x^3+x^2+x+1
+= Högerledet blir \(x^3+x^2+x+1\), så likheten stämmer.
+## 4.180
+? Dividera med den faktor som den kända roten ger. Pröva sedan små heltal i den kvot du får.
+# En rot \(x=a\) ger faktorn \(x-a\)
+Dividera med \(x-2\).
+# Första termen i kvoten är \(\frac{x^4}{x}=x^3\)
+$ x^3(x-2)=x^4-2x^3
+$ \text{Kvar: }-7x^2+8x+12
+# Nästa term i kvoten är \(\frac{-7x^2}{x}=-7x\)
+$ -7x(x-2)=-7x^2+14x
+$ \text{Kvar: }-6x+12
+# Nästa term i kvoten är \(\frac{-6x}{x}=-6\)
+$ -6(x-2)=-6x+12
+$ \text{Kvar: }0
+# Pröva heltal i ekvationen \(x^3-7x-6=0\)
+$ 3^3-7\cdot3-6=0
+Alltså är \(x=3\) en rot. Dividera kvoten med \(x-3\).
+# Skriv ut den saknade termen med koefficienten 0
+$ x^3+0x^2-7x-6
+# Första termen i kvoten är \(\frac{x^3}{x}=x^2\)
+$ x^2(x-3)=x^3-3x^2
+$ \text{Kvar: }3x^2-7x-6
+# Nästa term i kvoten är \(\frac{3x^2}{x}=3x\)
+$ 3x(x-3)=3x^2-9x
+$ \text{Kvar: }2x-6
+# Nästa term i kvoten är \(\frac{2x}{x}=2\)
+$ 2(x-3)=2x-6
+$ \text{Kvar: }0
+# Lös \(x^2+3x+2=0\) med pq-formeln
+$ x=-\frac32\pm\sqrt{\frac94-2}=-\frac32\pm\frac12
+$ x=-1\quad\text{eller}\quad x=-2
+## 4.184
+# Polynomet är divisorn gånger kvoten när resten är 0
+$ P(x)=(x+1)(2x^2-5x+c)
+$ P(x)=2x^3-3x^2+(c-5)x+c
+# Jämför koefficienterna med \(2x^3+ax^2+bx+6\)
+$ a=-3
+$ c=6
+$ b=c-5=1
+## 4.286
+? Hur hänger resten ihop med värdet \(P(2)\)?
+# Restsatsen: resten vid division med \(x-a\) är \(P(a)\)
+$ P(2)=2\cdot2^4-3\cdot2^2+5\cdot2-7
+$ P(2)=32-12+10-7=23
+## 4.313
+? Vad ska \(P(-1)\) bli om \(x=-1\) är ett nollställe? Vilken faktor ger det?
+# Visa att \(x=-1\) är ett nollställe
+$ P(-1)=(-1)^3+(-1)^2-4\cdot(-1)-4=-1+1+4-4=0
+Alltså är \(x+1\) en faktor.
+# Första termen i kvoten är \(\frac{x^3}{x}=x^2\)
+$ x^2(x+1)=x^3+x^2
+$ \text{Kvar: }-4x-4
+# Nästa term i kvoten är \(\frac{-4x}{x}=-4\)
+$ -4(x+1)=-4x-4
+$ \text{Kvar: }0
+# Använd konjugatregeln på kvoten
+$ x^2-4=(x+2)(x-2)
+## 4.456
+? Skriv täljaren som \(x^3+0x^2+0x-8\) och dividera med \(x-2\).
+# Skriv ut de saknade termerna med koefficienten 0
+$ x^3+0x^2+0x-8
+# Första termen i kvoten är \(\frac{x^3}{x}=x^2\)
+$ x^2(x-2)=x^3-2x^2
+$ \text{Kvar: }2x^2-8
+# Nästa term i kvoten är \(\frac{2x^2}{x}=2x\)
+$ 2x(x-2)=2x^2-4x
+$ \text{Kvar: }4x-8
+# Nästa term i kvoten är \(\frac{4x}{x}=4\)
+$ 4(x-2)=4x-8
+$ \text{Kvar: }0
+# Kontrollera genom att multiplicera
+$ (x-2)(x^2+2x+4)=x^3+2x^2+4x-2x^2-4x-8=x^3-8
+## 4.459
+? Hur hänger resten vid division med \(x-a\) ihop med värdet \(P(a)\)?
+# Restsatsen: resten vid division med \(x-a\) är \(P(a)\)
+Här är \(a=7\) och resten 1.
+$ P(7)=1
+= 1.
+## 4.462
+? Hur hänger resten vid division med \(x-a\) ihop med värdet \(P(a)\)?
+# Restsatsen: resten vid division med \(x-a\) är \(P(a)\)
+Här är \(a=3\).
+$ P(3)=-4
+## 4.510
+# Restsatsen: resten vid division med \(x-c\) är \(p(c)\)
+$ p(1)=1+a+b=3
+$ p(-1)=-1-a+b=-1
+# Förenkla och lös ekvationssystemet
+$ a+b=2
+$ b-a=0
+Den andra ekvationen ger \(a=b\). Insatt i den första:
+$ 2a=2
+$ a=1
+= \(a=1\) och \(b=1\).

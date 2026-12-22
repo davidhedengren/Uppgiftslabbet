@@ -12,7 +12,7 @@ const n=(id,v)=>{const t=get(id);assert.ok(Math.abs(t.rättSvar-v)<=(t.tolerans|
 test('48 kort på nivå 1–2 med rätt träningsurval och facit',()=>{
   const per={},niv={1:0,2:0};
   for(const id of NYA){const t=get(id);per[t.omr]=(per[t.omr]||0)+1;niv[t.traningsniva]++;assert.equal(t.spel,!['3.545','3.548','3.549','3.550'].includes(id),id);assert.equal(t.poang,'(1/0/0)',id);assert.equal(t.niva,'E',id);
-    assert.match(t.s,/class="facit-metod"/,id);assert.match(t.s,/class="facit-svar"/,id);
+    assert.match(t.s,/class="facit-(metod|rubrik)"/,id);assert.match(t.s,/class="facit-svar"/,id);
     for(const m of (t.t+t.s+t.ledtrad).matchAll(/\\\(([\s\S]*?)\\\)|\\\[([\s\S]*?)\\\]/g))assert.doesNotMatch(m[1]??m[2],/[<>]/,id);
     if(t.svarstyp==='alternativ'){assert.equal(t.alternativ.filter(a=>a.ratt).length,1,id);assert.ok(!t.alternativ[0].ratt,id);for(const a of t.alternativ)if(!a.ratt)assert.ok(a.kommentar,id);}
     else assert.ok(/\(Svara[^)]*\)/.test(t.t)||[].concat(t.svarEnhet).some(Boolean)||t.svarVardesiffror!=null||!!(t.kgInstruktion)||Array.isArray(t.svarEtiketter)||['numeriskt','kort_text'].includes(t.svarstyp)/* språkomskrivningen 2026-11-18: svarsform i kgInstruktion, svarEtiketter eller underförstådd */,id);}

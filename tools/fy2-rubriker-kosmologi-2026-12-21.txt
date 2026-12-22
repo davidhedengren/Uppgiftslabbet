@@ -1,0 +1,199 @@
+## 5.10
+? Har våglängderna blivit längre eller kortare? Vad säger det om galaxens rörelse?
+# Rödförskjutning betyder längre våglängd
+Våglängden blir längre när ljuskällan rör sig bort från oss.
+= Galaxen rör sig bort från oss.
+## 5.11
+? Hur hör galaxens fart ihop med avståndet? Hur långt går ljuset på ett år?
+?a Hur hör galaxens fart ihop med avståndet?
+?b Hur många ljusår är avståndet? Hur långt går ljuset på ett år?
+# Hubbles lag: \(v=H_0d\), lös ut \(d\)
+$ d=\frac{8400}{70}=120~Mpc
+a)
+= Avståndet till galaxen är 120 Mpc.
+b)
+# Räkna om till ljusår: \(1~\text{pc}=3,26~\text{ljusår}\)
+$ d=120\cdot10^6\cdot3,26\approx3,91\cdot10^8~\text{ljusår}
+Ljuset går ett ljusår på ett år.
+= Ljuset skulle behöva cirka 391 miljoner år.
+## 5.12
+? Hur lång tid har det tagit för galaxerna att komma så långt bort med dagens fart?
+# Tiden med konstant fart: \(t=\dfrac{d}{v}\)
+Hubbles lag ger \(v=H_0d\), så avståndet förkortas bort.
+$ t=\frac{d}{H_0d}=\frac{1}{H_0}
+# Hubblekonstanten i enheten \(\text{s}^{-1}\): \(1~\text{Mpc}=3,086\cdot10^{19}~\text{km}\)
+$ H_0=\frac{70}{3,086\cdot10^{19}}\approx2,268\cdot10^{-18}~\text{s}^{-1}
+# Universums ålder
+$ t=\frac{1}{2,268\cdot10^{-18}}\approx4,41\cdot10^{17}~s
+$ \frac{4,41\cdot10^{17}}{3,156\cdot10^7}\approx1,4\cdot10^{10}
+= Universum är cirka 14 miljarder år gammalt enligt uppskattningen.
+## 5.13
+? Gravitationen från all materia bromsar expansionen. Vad kallas det som verkar åt andra hållet?
+# Materia bromsar expansionen
+Både vanlig och mörk materia drar ihop universum genom gravitation. Det som ökar expansionstakten måste vara något annat.
+= Effekten beskrivs med mörk energi.
+## 5.14
+? Vad driver på expansionen, och vad bromsar den? Vad krävs för att den ska vända?
+# Mörk energi driver på expansionen, gravitationen bromsar den
+Om den mörka energin är ungefär konstant fortsätter expansionen att gå allt snabbare. För att expansionen ska vända måste gravitationen ta över.
+= Med ungefär konstant mörk energi fortsätter accelerationen. En kontraktion kräver att dess effekt avtar.
+## 5.15
+? Vilket värde har skalfaktorn när avståndet har fördubblats?
+# Avståndet har fördubblats när skalfaktorn är 2
+$ e^{Ht}=2
+# Logaritmera och lös ut \(t\)
+$ t=\frac{\ln2}{H}=\frac{\ln2}{2,3\cdot10^{-18}}\approx3,01\cdot10^{17}~s
+# Räkna om till år
+$ \frac{3,01\cdot10^{17}}{3,156\cdot10^7}\approx9,5\cdot10^9
+= Det tar cirka 9,5 miljarder år.
+## 5.45
+? Hur hör galaxens fart ihop med avståndet?
+# Hubbles lag: \(v=H_0d\)
+$ v=70\cdot340=23800~km/s
+= Galaxen rör sig bort från oss med farten 23 800 km/s.
+## 5.51
+? Vad betyder crunch, och vad betyder freeze? Vad händer med avstånden i de två scenarierna?
+# Big Crunch: expansionen vänder
+Gravitationen bromsar expansionen helt, och universum faller ihop.
+# Big Freeze: expansionen fortsätter för alltid
+Avstånden ökar, stjärnorna slocknar och universum blir allt kallare.
+= Big Crunch är en framtida kollaps och Big Freeze en evig expansion. Tätheten och den mörka energin avgör.
+## 5.58
+? Hur hör galaxens fart ihop med avståndet? Vilken storhet är okänd?
+# Hubbles lag: \(v=H_0d\), lös ut \(d\)
+$ d=\frac{3500}{70}=50~Mpc
+= Avståndet till galaxen är 50 Mpc.
+## 5.59
+? Hur hör galaxens fart ihop med avståndet? Vilken storhet är okänd?
+# Hubbles lag: \(v=H_0d\), lös ut \(d\)
+$ d=\frac{14000}{70}=200~Mpc
+= Avståndet till galaxen är 200 Mpc.
+## 5.60
+? Hur hör galaxens fart ihop med avståndet?
+# Hubbles lag: \(v=H_0d\)
+$ v=70\cdot180=12600~km/s
+= Galaxen rör sig bort från oss med farten 12 600 km/s.
+## 5.301
+? Vad händer med avståndet till avlägsna galaxer om expansionen går allt snabbare?
+# Accelererande expansion ökar avstånden allt snabbare
+Till slut är andra galaxgrupper så långt borta att vi inte kan se dem.
+= Expansionen fortsätter och avlägsna galaxer blir allt mer isolerade.
+## 5.302
+? Ändras mängden materia? Vad händer med volymen?
+# Densitet: \(\rho=\dfrac{m}{V}\)
+Massan är densamma, men volymen ökar.
+= Materietätheten minskar.
+## 5.303
+? Vad betyder de engelska namnen? Vilket av dem passar på ett kallt universum?
+# Ett universum som blir kallare och glesare
+Stjärnorna slocknar och temperaturen närmar sig absoluta nollpunkten. Det engelska ordet freeze betyder frysa.
+= Scenariot kallas Big Freeze.
+## 5.304
+? Vad betyder crunch? Vad måste hända med avstånden mellan galaxerna?
+# Big Crunch är en kollaps
+Avstånden mellan galaxerna måste börja minska i stället för att öka.
+= Expansionen måste någon gång vända till kontraktion.
+## 5.305
+? Vilken roll har mörk energi i universums expansion i dag?
+# Mörk energi driver på expansionen
+Universums framtid beror på om den mörka energin är konstant, ökar eller minskar.
+= Dess egenskaper påverkar hur expansionen förändras med tiden.
+## 5.306
+? Vad kan hålla ihop två galaxgrupper? Gäller det här?
+# Bara gravitationellt bundna system behåller sin storlek
+Obundna galaxgrupper följer med i expansionen.
+= Avståndet mellan dem ökar.
+## 5.307
+? När kan energi omvandlas till arbete? Vad händer när allt har samma temperatur?
+# Energi kan bara utnyttjas när det finns skillnader
+Värme går från varmt till kallt. När allt har samma temperatur kan inget arbete längre uträttas.
+= Användbara energiskillnader försvinner gradvis.
+## 5.308
+? Vad bromsar expansionen, och vad driver på den?
+# Materia bromsar expansionen, mörk energi driver på den
+Utvecklingen beror på hur stora de två effekterna är.
+= Både materieinnehållet och den mörka energins egenskaper spelar roll.
+## 5.316
+? Hur hör galaxens fart ihop med avståndet?
+# Hubbles lag: \(v=H_0d\)
+$ v=70\cdot90=6300~km/s
+= Galaxen rör sig bort från oss med farten 6 300 km/s.
+## 5.317
+? Hur hör galaxens fart ihop med avståndet? Vilken storhet är okänd?
+# Hubbles lag: \(v=H_0d\), lös ut \(d\)
+$ d=\frac{7000}{70}=100~Mpc
+= Avståndet till galaxen är 100 Mpc.
+## 5.318
+? Hur stor del av ljusets hastighet är galaxens fart?
+# Rödförskjutning och fart: \(z=\dfrac{v}{c}\), lös ut \(v\)
+$ v=0,020\cdot3,00\cdot10^5=6000~km/s
+= Galaxen rör sig bort från oss med farten 6 000 km/s.
+## 5.319
+? Hur mycket längre har våglängden blivit? Jämför med den ursprungliga.
+# Rödförskjutning: \(z=\dfrac{\lambda-\lambda_0}{\lambda_0}\)
+$ z=\frac{510-500}{500}=0,020
+= Rödförskjutningen är 0,020.
+## 5.325
+? Vad händer med avståndet till avlägsna galaxer om expansionen går allt snabbare?
+# Accelererande expansion ökar avstånden allt snabbare
+Inget i modellen bromsar eller vänder expansionen.
+= Expansionen fortsätter och avlägsna galaxer blir allt mer separerade.
+## 5.326
+? Hur hör avståndet mellan galaxerna ihop med skalfaktorn?
+# Avståndet är proportionellt mot skalfaktorn
+$ \frac{1,5}{1,0}=1,5
+= Avståndet blir 1,5 gånger större.
+## 5.334
+? Hur hör galaxens fart ihop med avståndet?
+# Hubbles lag: \(v=H_0d\)
+$ v=70\cdot450=31500~km/s
+= Galaxen rör sig bort från oss med farten 31 500 km/s.
+## 5.335
+? Hur hör galaxens fart ihop med avståndet? Vilken storhet är okänd?
+# Hubbles lag: \(v=H_0d\), lös ut \(d\)
+$ d=\frac{9100}{70}=130~Mpc
+= Avståndet till galaxen är 130 Mpc.
+## 5.336
+? Hur hör galaxens fart ihop med avståndet? Vilken storhet är okänd?
+# Hubbles lag: \(v=H_0d\), lös ut \(d\)
+$ d=\frac{21000}{70}=300~Mpc
+= Avståndet till galaxen är 300 Mpc.
+## 5.465
+? Vilken fart har galaxen? Hur hör farten ihop med avståndet?
+# Rödförskjutning och fart: \(z=\dfrac{v}{c}\), lös ut \(v\)
+$ v=0,035\cdot3,00\cdot10^5=1,05\cdot10^4~km/s
+# Hubbles lag: \(v=H_0d\), lös ut \(d\)
+$ d=\frac{1,05\cdot10^4}{70}=150~Mpc
+= Avståndet till galaxen är 150 Mpc.
+## 5.466
+? Hur mycket längre har våglängden blivit? Vad säger det om galaxens fart?
+# Rödförskjutning: \(z=\dfrac{\lambda-\lambda_0}{\lambda_0}\)
+$ z=\frac{682,5-656,3}{656,3}\approx0,0399
+# Rödförskjutning och fart: \(z=\dfrac{v}{c}\), lös ut \(v\)
+$ v=0,0399\cdot3,00\cdot10^5\approx1,20\cdot10^4~km/s
+# Hubbles lag: \(v=H_0d\), lös ut \(d\)
+$ d=\frac{1,20\cdot10^4}{70}\approx171~Mpc
+= Rödförskjutningen är 0,040, farten 1,2·10⁴ km/s och avståndet 171 Mpc.
+## 5.467
+? Hur många gånger större har universum blivit? Vad har då hänt med våglängden?
+# Våglängden växer lika mycket som avstånden
+$ \frac{\lambda}{\lambda_0}=\frac{1}{0,80}=1,25
+# Den observerade våglängden
+$ \lambda=1,25\cdot500=625~nm
+# Rödförskjutning: \(z=\dfrac{\lambda-\lambda_0}{\lambda_0}\)
+$ z=\frac{625-500}{500}=0,25
+= Rödförskjutningen är 0,25 och våglängden 625 nm.
+## 5.468
+? Tänk på russin i en jäsande deg. Hur ser det ut från ett annat russin?
+# Alla avstånd växer med samma faktor
+Från vilken galax man än tittar rör sig de andra bort, och de mest avlägsna rör sig snabbast. Ingen plats är universums centrum.
+= Nej, alla observatörer ser att de andra galaxerna rör sig bort.
+## 5.469
+? Hur många ljusår är avståndet? Hur många megaparsec är det?
+# Avståndet i megaparsec: \(1~\text{pc}=3,26~\text{ljusår}\)
+Ljuset går ett ljusår på ett år, så avståndet är 1,5 miljarder ljusår.
+$ d=\frac{1,5\cdot10^9}{3,26}\approx4,60\cdot10^8~pc
+Det är 460 Mpc.
+# Hubbles lag: \(v=H_0d\)
+$ v=70\cdot460\approx3,2\cdot10^4~km/s
+= Avståndet är 460 Mpc, och galaxen rör sig bort från oss med farten 3,2·10⁴ km/s.

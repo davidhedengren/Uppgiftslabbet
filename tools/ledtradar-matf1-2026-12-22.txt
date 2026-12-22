@@ -1,0 +1,6 @@
+## 1.02
+? Vilka heltal ligger närmare 0 än 4? Glöm inte de negativa.
+## 3.318
+? Vilken av faktorerna blir enklare när den deriveras? Integrera den andra.
+## 1.518
+? Vilka tal ska multipliceras med varandra i en fakultet?

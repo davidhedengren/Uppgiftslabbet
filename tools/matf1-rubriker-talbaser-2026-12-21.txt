@@ -1,0 +1,347 @@
+## 2.34
+? Vilka potenser av 4 är mindre än 91? Hur många av varje behövs?
+# Dela upp talet i potenser av 4
+Potenserna är 64, 16, 4 och 1.
+$ 91=1\cdot64+1\cdot16+2\cdot4+3\cdot1
+# Läs av siffrorna
+Antalen är 1, 1, 2 och 3.
+= \(1123_4\).
+## 2.53
+? Vad är varje plats värd i bas fem?
+# Multiplicera varje siffra med platsens värde
+Platserna är värda \(5^3\), \(5^2\), \(5\) och \(1\).
+$ 3\cdot125+2\cdot25+4\cdot5+1\cdot1=375+50+20+1=446
+= 446.
+## 2.353
+? Vad är varje plats värd i bas sju? Vilken ekvation får man?
+# Skriv talet med platsvärden
+Platserna är värda 49, 7 och 1.
+$ 2\cdot49+x\cdot7+4=102+7x
+# Ställ upp ekvationen och lös den
+$ 102+7x=144
+$ 7x=42
+$ x=6
+6 är en tillåten siffra i bas sju.
+= \(x=6\).
+## 2.54
+? Vilka potenser av 3 är mindre än 242? Hur många av varje behövs?
+# Dela upp talet i potenser av 3
+Potenserna är 81, 27, 9, 3 och 1.
+$ 242=2\cdot81+2\cdot27+2\cdot9+2\cdot3+2\cdot1
+# Läs av siffrorna
+Alla fem antalen är 2.
+= \(22222_3\).
+## 2.354
+? Vilken är den största siffran i bas fem? Hur ser då det största fyrsiffriga talet ut?
+# Skriv det största talet
+Den största siffran i bas fem är 4. Det största fyrsiffriga talet är därför \(4444_5\).
+# Skriv talet med platsvärden
+$ 4444_5=4\cdot5^3+4\cdot5^2+4\cdot5+4
+# Byt ut 4 mot \(5-1\)
+$ (5-1)(5^3+5^2+5+1)=(5^4+5^3+5^2+5)-(5^3+5^2+5+1)=5^4-1
+= \(4444_5=5^4-1\).
+## 2.63
+? Vad är varje plats värd i bas två?
+# Multiplicera varje siffra med platsens värde
+Platserna är värda 32, 16, 8, 4, 2 och 1.
+$ 1\cdot32+0\cdot16+1\cdot8+1\cdot4+0\cdot2+1\cdot1=45
+= 45.
+## 2.83
+? Vad är varje plats värd i bas fyra?
+# Multiplicera varje siffra med platsens värde
+Platserna är värda 64, 16, 4 och 1.
+$ 2\cdot64+3\cdot16+1\cdot4+2\cdot1=128+48+4+2=182
+= 182.
+## 2.84
+? Vilken är den största tvåpotensen som ryms i 53? Vad är kvar?
+# Dela upp talet i potenser av 2
+$ 53=32+16+4+1
+# Läs av siffrorna
+Platserna 32, 16, 4 och 1 får siffran 1. Platserna 8 och 2 får siffran 0.
+= \(110101_2\).
+## 2.85
+? Vad är varje plats värd i bas åtta?
+# Multiplicera varje siffra med platsens värde
+Platserna är värda 64, 8 och 1.
+$ 7\cdot64+4\cdot8+5\cdot1=448+32+5=485
+= 485.
+## 2.86
+? Vid vilken summa blir det en minnessiffra i bas fem?
+# Addera kolumn för kolumn och växla vid 5
+$ \text{Ental:}\quad3+2=5=1\cdot5+0
+$ \text{Femtal:}\quad4+3+1=8=1\cdot5+3
+$ \text{Tjugofemtal:}\quad2+1+1=4
+Skriv 0, 3 och 4. Ettorna är minnessiffror.
+# Kontrollera i bas tio
+$ 73+42=115=4\cdot25+3\cdot5+0
+= \(430_5\).
+## 2.117
+? Vad är varje plats värd i bas fem? Vilken ekvation får man?
+# Skriv talet med platsvärden
+Platserna är värda 25, 5 och 1.
+$ 2\cdot25+a\cdot5+3=53+5a
+# Ställ upp ekvationen och lös den
+$ 53+5a=68
+$ 5a=15
+$ a=3
+3 är en tillåten siffra i bas fem.
+= \(a=3\).
+## 2.365
+? Vilka potenser av 8 är mindre än 125? Hur många av varje behövs?
+# Dela upp talet i potenser av 8
+Potenserna är 64, 8 och 1.
+$ 125=1\cdot64+7\cdot8+5\cdot1
+# Läs av siffrorna
+Antalen är 1, 7 och 5.
+= \(175_8\).
+## 2.138
+? Vad blir resten när talet delas med 5? Vad händer om kvoten delas igen?
+# Dela med 5 flera gånger och skriv upp resterna
+$ 94=18\cdot5+4
+$ 18=3\cdot5+3
+$ 3=0\cdot5+3
+# Läs resterna nerifrån och upp
+Resterna är 3, 3 och 4.
+= \(334_5\).
+## 2.151
+? Vid vilken summa blir det en minnessiffra i bas fem?
+# Addera kolumn för kolumn och växla vid 5
+$ \text{Ental:}\quad2+3=5=1\cdot5+0
+$ \text{Femtal:}\quad4+4+1=9=1\cdot5+4
+$ \text{Tjugofemtal:}\quad3+1+1=5=1\cdot5+0
+Skriv 0, 4 och 0. Den sista minnessiffran 1 hamnar längst fram, så summan är \(1040_5\).
+# Kontrollera i bas tio
+$ 342_5=3\cdot25+4\cdot5+2=97
+$ 143_5=1\cdot25+4\cdot5+3=48
+$ 1040_5=1\cdot125+4\cdot5=145
+Summan \(97+48=145\) stämmer.
+= \(1040_5\).
+## 2.152
+? Hur skrivs talet med platsvärden när basen är okänd? Vilka baser är möjliga?
+# Skriv talet med platsvärden
+$ 143_b=b^2+4b+3
+# Ställ upp ekvationen
+$ b^2+4b+3=120
+$ b^2+4b-117=0
+# pq-formeln
+$ b=-2\pm\sqrt{4+117}=-2\pm11
+$ b_1=9\qquad b_2=-13
+# Kontrollera basen
+Basen är positiv och större än den största siffran, som är 4. Därför förkastas \(-13\).
+= \(b=9\).
+## 2.165
+? Vad blir resten när talet delas med 5? Vad händer om kvoten delas igen?
+# Dela med 5 flera gånger och skriv upp resterna
+$ 243=48\cdot5+3
+$ 48=9\cdot5+3
+$ 9=1\cdot5+4
+$ 1=0\cdot5+1
+# Läs resterna nerifrån och upp
+Resterna är 1, 4, 3 och 3.
+= \(1433_5\).
+## 2.168
+? Vilken tvåpotens ligger närmast 127?
+# Dela upp talet i potenser av 2
+$ 127=64+32+16+8+4+2+1
+# Läs av siffrorna
+Alla sju platserna får siffran 1.
+= \(1111111_2\).
+## 2.170
+? Vid vilken summa blir det en minnessiffra i bas fem?
+# Addera kolumn för kolumn och växla vid 5
+$ \text{Ental:}\quad1+4=5=1\cdot5+0
+$ \text{Femtal:}\quad3+2+1=6=1\cdot5+1
+$ \text{Tjugofemtal:}\quad4+3+1=8=1\cdot5+3
+$ \text{Hundratjugofemtal:}\quad2+1+1=4
+Skriv 0, 1, 3 och 4. Ettorna är minnessiffror.
+# Kontrollera i bas tio
+$ 366+214=580
+$ 4310_5=4\cdot125+3\cdot25+1\cdot5=580
+= \(4310_5\).
+## 2.171
+? Vad är varje plats värd i bas sex? Vilken ekvation får man?
+# Skriv talet med platsvärden
+Platserna är värda 36, 6 och 1.
+$ 3\cdot36+a\cdot6+2=110+6a
+# Ställ upp ekvationen och lös den
+$ 110+6a=134
+$ 6a=24
+$ a=4
+4 är en tillåten siffra i bas sex.
+= \(a=4\).
+## 2.172
+? Hur skrivs talet med platsvärden när basen är okänd? Vilka baser är möjliga?
+# Skriv talet med platsvärden
+$ 132_b=b^2+3b+2
+# Ställ upp ekvationen
+$ b^2+3b+2=56
+$ b^2+3b-54=0
+# Faktorisera
+$ (b-6)(b+9)=0
+$ b_1=6\qquad b_2=-9
+# Kontrollera basen
+Basen är positiv och större än den största siffran, som är 3. Därför förkastas \(-9\).
+= \(b=6\).
+## 2.206
+? Hur mycket får man när man lånar från nästa kolumn i bas sex?
+# Subtrahera kolumn för kolumn och låna 6
+$ \text{Ental:}\quad2+6-4=4
+$ \text{Sextal:}\quad1-1+6-5=1
+$ \text{Trettiosextal:}\quad3-1-2=0
+$ \text{216-tal:}\quad4
+Ett lån ger 6 i kolumnen och minskar nästa kolumn med 1.
+# Kontrollera i bas tio
+$ 980-106=874
+$ 4014_6=4\cdot216+1\cdot6+4=874
+= \(4014_6\).
+## 2.579
+? Hur skrivs varje tal med platsvärden när basen är okänd?
+# Skriv talen med platsvärden
+$ 21_b=2b+1
+$ 3_b=3
+$ 103_b=b^2+3
+# Ställ upp ekvationen och lös den
+$ 3(2b+1)=b^2+3
+$ 6b+3=b^2+3
+$ b^2-6b=0
+$ b(b-6)=0
+$ b_1=0\qquad b_2=6
+# Kontrollera basen
+0 är ingen talbas. I bas sex är siffrorna 0–3 tillåtna.
+$ 21_6\cdot3_6=13\cdot3=39
+$ 103_6=36+3=39
+= \(b=6\).
+## 2.580
+? Vilken är den största potensen av 8 som ryms i 2026? Hur många gånger ryms den?
+# Dela upp talet i potenser av 8
+Potenserna är 512, 64, 8 och 1.
+$ 2026=3\cdot512+490
+$ 490=7\cdot64+42
+$ 42=5\cdot8+2
+# Läs av siffrorna
+Antalen är 3, 7, 5 och 2.
+= \(3752_8\).
+## 2.590
+? Hur många siffror har \(10^k\) i basen 10? Hur kan \(2^{100}\) skrivas med en potens av 8?
+# Basen 10: skriv talet som en potens av 10
+$ \lg2^{100}=100\cdot\lg2\approx30,1
+$ 10^{30}\lt2^{100}\lt10^{31}
+\(10^{30}\) är det minsta talet med 31 siffror, och \(10^{31}\) är det minsta med 32. Därför har \(2^{100}\) 31 siffror.
+# Basen 8: skriv talet med en potens av 8
+$ 2^{100}=2\cdot2^{99}=2\cdot(2^3)^{33}=2\cdot8^{33}
+I basen 8 skrivs talet som en tvåa följd av 33 nollor, alltså 34 siffror.
+= 31 siffror i basen 10 och 34 siffror i basen 8.
+## 2.689
+? Vad är varje plats värd i bas två?
+?a Vad är varje plats värd?
+?b Vad är varje plats värd? Vilka platser har en etta?
+a)
+# Addera platsvärdena för ettorna
+Platserna är värda 16, 8, 4, 2 och 1.
+$ 16+4+2+1=23
+= 23.
+b)
+# Addera platsvärdena för ettorna
+Platserna är värda 32, 16, 8, 4, 2 och 1.
+$ 32+16+2=50
+= 50.
+c)
+# Dela upp talet i potenser av 2
+$ 117=64+32+16+4+1
+# Läs av siffrorna
+Platserna 8 och 2 får siffran 0.
+= \(1110101_{\text{två}}\).
+## 2.690
+? Vad är varje plats värd i den givna basen?
+?a Vad är varje plats värd i bas åtta?
+?d Hur många 4096:or ryms i talet? Hur skrivs siffrorna 10–15 i bas sexton?
+a)
+# Multiplicera varje siffra med platsens värde
+Platserna är värda 512, 64, 8 och 1.
+$ 3\cdot512+2\cdot64+1\cdot8+7\cdot1=1679
+= 1 679.
+b)
+# Dela upp talet i potenser av 8
+$ 230=3\cdot64+4\cdot8+6\cdot1
+= \(346_{\text{åtta}}\).
+c)
+# Multiplicera varje siffra med platsens värde
+Platserna är värda 256, 16 och 1. A är 10 och B är 11.
+$ 2\cdot256+10\cdot16+11\cdot1=683
+= 683.
+d)
+# Dela upp talet i potenser av 16
+Platserna är värda 4 096, 256, 16 och 1.
+$ 44 252=10\cdot4096+12\cdot256+13\cdot16+12\cdot1
+# Byt ut siffrorna 10–15 mot bokstäver
+10 skrivs A, 12 skrivs C och 13 skrivs D.
+= \(\text{ACDC}_{\text{sexton}}\).
+## 2.692
+? Hur skrivs varje tal med platsvärden när basen är \(x\)? Vilka baser är möjliga?
+# Skriv talen med platsvärden
+$ 245_x=2x^2+4x+5
+$ 162_x=x^2+6x+2
+$ 427_x=4x^2+2x+7
+# Ställ upp ekvationen och lös den
+$ (2x^2+4x+5)+(x^2+6x+2)-(4x^2+2x+7)=0
+$ -x^2+8x=0
+$ x(8-x)=0
+$ x_1=0\qquad x_2=8
+# Kontrollera basen
+Basen måste vara större än den största siffran, som är 7. Därför förkastas 0.
+= \(x=8\).
+## 2.693
+? Vilket är det största talet med två siffror i bas \(b\)?
+# Det första talet med tre siffror
+I bas \(b\) är \(100_b=b^2\). Ett tal med högst två siffror är alltså mindre än \(b^2\).
+$ b^2\gt47
+# Pröva baser
+$ 6^2=36\lt47
+$ 7^2=49\gt47
+# Kontrollera
+$ 47=6\cdot7+5=65_7
+= \(b=7\).
+## 2.694
+? Vilken är den minsta bas där siffran 7 finns? Vilken ekvation får man i bas tio?
+# Skriv talen med platsvärden
+$ 4a+7=7b+4
+Siffran 7 finns bara i baser som är minst 8. Både \(a\) och \(b\) är alltså minst 8.
+# Skriv om ekvationen
+Subtrahera 11 från båda leden och faktorisera.
+$ 4a-4=7b-7
+$ 4(a-1)=7(b-1)
+4 och 7 har ingen gemensam faktor. Därför är \(b-1\) delbart med 4.
+# Hitta den minsta basen
+Eftersom \(b-1\) är minst 7 är det minsta möjliga värdet 8.
+$ b=9
+$ 4(a-1)=7\cdot8=56
+$ a=15
+# Kontrollera
+$ 4\cdot15+7=67
+$ 7\cdot9+4=67
+$ a+b=15+9=24
+= 24.
+## 2.695
+? Hur kan ett tvåsiffrigt tal skrivas med sina siffror?
+# Skriv talet med siffrorna \(A\) och \(B\)
+Talet är \(10A+B\), och siffersumman är \(A+B\).
+# Ställ upp ekvationen
+$ 10A+B=3(A+B)
+$ 7A=2B
+# Hitta siffrorna
+\(2B\) är högst 18 och ska vara delbart med 7. Det ger \(2B=14\).
+$ A=2\qquad B=7
+# Kontrollera
+$ 3\cdot(2+7)=27
+= 27.
+## 2.696
+? Hur kan ett tvåsiffrigt tal skrivas med sina siffror?
+# Skriv talet med siffrorna \(A\) och \(B\)
+Talet är \(10A+B\), och siffersumman är \(A+B\).
+# Ställ upp ekvationen
+$ 10A+B=4(A+B)
+$ 6A=3B
+$ B=2A
+# Hitta siffrorna
+\(B\) är högst 9, så \(A\) kan vara 1, 2, 3 eller 4.
+= 12, 24, 36 och 48.

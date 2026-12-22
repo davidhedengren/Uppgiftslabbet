@@ -31,6 +31,21 @@ rubrik som säger vad som görs, med formeln i rubriken. Facit skrivs om för ha
 | Tryck (`tryck`) | 97 | 2026-12-21 |
 | Vätsketryck (`vatsketryck`) | 104 | 2026-12-21 |
 | Arkimedes princip (`arkimedes`) | 128 | 2026-12-21 |
+| Värme (`varme`) | 126 | 2026-12-21 |
+| Fasändring (`fasandring`) | 100 | 2026-12-21 |
+| Gaslagarna (`gaslagen`) | 166 | 2026-12-21 |
+| Aktivitet och halveringstid (`aktivitet`) | 82 | 2026-12-21 |
+| Radioaktivt sönderfall (`sonderfall`) | 41 | 2026-12-21 |
+| Nuklider och bindningsenergi (`nuklider`) | 58 | 2026-12-21 |
+| Stråldoser (`straldoser`) | 39 | 2026-12-21 |
+| Kärnreaktioner (`karnreaktioner`) | 49 | 2026-12-21 |
+| Elektromagnetisk strålning (`em_stralning`) | 38 | 2026-12-21 |
+| De fyra krafterna (`fyra_krafterna`) | 25 | 2026-12-21 |
+| Fission (`fission`) | 34 | 2026-12-21 |
+| Fusion (`fusion`) | 34 | 2026-12-21 |
+| Medicinska metoder (`medicinska_metoder`) | 38 | 2026-12-21 |
+| Standardmodellen (`standardmodellen`) | 24 | 2026-12-21 |
+| Strålning och materia (`stralning_materia`) | 28 | 2026-12-21 |
 
 ## Rättningar på vägen
 
@@ -69,3 +84,21 @@ rubrik som säger vad som görs, med formeln i rubriken. Facit skrivs om för ha
 - 4.135, 4.141, 4.408 och 4.421 har fått jämviktsvillkoren i rubriken.
 - Åtta figurer visade index med understreck (”F_luft”). Nu är de nedsänkta: 4.56, 4.87, 4.414, 4.416, 4.418 och 4.422–4.424.
   Lyftkraften heter \(F_L\) även i 4.418 och 4.423.
+- Värme och fasändring: energi skrivs \(E=cm\Delta T\), \(E=l_s m\) och \(E=l_å m\) i alla nya facit. Ledtrådarna i 7.55 (”massvägt
+  medelvärde”) och 7.133 (avslöjade 66,8 kJ) är utbytta.
+- Gaslagarna: ledtrådarna i 6.513–6.548 var bara en formel och är nu frågor. Mellanled som aldrig räknades ut står med,
+  och svaren är avrundade. Förklaringar som stod efter svaret (6.38, 6.201, 6.203, 6.362) ligger i lösningen.
+- Frågetexter: 6.540 och 6.546 c frågar efter massan, inte vad något väger. 6.86 anger när däckets luft är 5,0 °C, 6.124 vart
+  luften leds och 7.159 b frågar efter tiden till kokpunkten.
+- Avrundningstesterna för värme, fasändring, gaslagarna och temperatur använder `tools/svarstal.js`.
+- Kapitel 9, del 1: 9.141, 9.347 och 9.356 nämner nu nukliden i frågan, så att eleven kan slå upp halveringstiden.
+- Delkort som gav ett avrundat värde från en tidigare del har nu en siffra till (9.5 c, 9.19 b, 9.345 d, 9.360 b och c, 9.386 b
+  och 9.395 b). Då leder delkortet till samma svar som huvudkortet.
+- Kontrollen av svarsraderna (`tools/svarstal-2026-12-21.test.js`) omfattar nu även kapitel 9.
+- Kapitel 9, del 2: nu har alla facit i Fy1 rubriker. Ledtråden ”Bevara summan av masstalen …” stod på 40 delar och är utbytt
+  mot en fråga om just den reaktionen.
+- Tio delkort räknar vidare med en siffra till, så att de ger samma svar som huvudkortet (9.9, 9.46, 9.69, 9.407, 9.408, 9.410,
+  9.411 och 9.418). 9.10 a frågar åter efter kärnan som bildas, eftersom alternativen är kärnor.
+- 9.101 svarar 0,1035 TJ. 9.42, 9.410 och liknande har alla mellanled uträknade.
+- Skriptet behåller svaret på delkort med alternativ, så att det är samma som det rätta alternativet. En rad som börjar med
+  `<table` skrivs ut som den står (9.51).

@@ -106,4 +106,2341 @@ Kontroller:
 - Validatorn gav inga nya fynd.
 - Hela Ma2-sviten går igenom med samma fyra kända fel. Det nya testblocket fallerar på den gamla versionen.
 
-Nästa: `linjara_representationer`, andra delen (1.1048–1.1060, 1.1132–1.1141 och 1.1235–1.1240).
+Nästa: `linjara_representationer`, andra delen (1.1048–1.1060, 1.1132–1.1141 och 1.1235–1.1240), se nedan.
+
+## `linjara_representationer`, andra delen: 1.1048–1.1060, 1.1132–1.1141 och 1.1235–1.1240
+
+Byggskript: `tools/bygg-fas5-ma2-linjara-representationer-b-2026-12-21.py`. 28 av 29 uppgifter är ändrade; 1.1133
+var redan bra. Svaren är desamma.
+
+- 1.1048–1.1059 hade facit utan rubriker. Nu har varje steg en rubrik, till exempel ”\(m\): \(y\)-värdet när
+  \(x=0\)” (1.1048) och ”Gå ett steg bakåt till \(x=0\)” (1.1058).
+- ⇒-kedjor, också inne i gathered-block (1.1235, 1.1236, 1.1237 och 1.1240), är delade i en rad per steg.
+- Rubriker med bokstäver som vanlig text (”m är f(0)=−4; sätt in x = 10”) är skrivna som matematik.
+- 1.1132 och 1.1235 har formeln för riktningskoefficienten i rubriken. 1.1139 och 1.1140 har fått en kontroll.
+- Ledtrådar med formler som vanlig text (”Vad är y när x = 0?”) är nu matematik.
+- Tabellen i 1.1237 är lodrät. I den vågräta bröts 2 040, 3 160 och 5 260 mitt i på mobilen, eftersom kolumnen
+  med rubrikerna tog nästan halva bredden.
+- 1.1140 behåller `\frac`, som `felrapporter-2026-12-07-1729.test.js` kräver.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (28 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma fyra kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `linjara_representationer`, tredje delen (1.1529–1.1560), se nedan.
+
+## `linjara_representationer`, tredje delen: 1.1529–1.1560
+
+Byggskript: `tools/bygg-fas5-ma2-linjara-representationer-c-2026-12-21.py`. 28 av 32 uppgifter är ändrade; 1.1531,
+1.1539, 1.1546 och 1.1547 var redan bra. Serien hade redan rubriker med formler, kontroller och flerval med
+kommentarer, så ändringarna är riktade:
+
+- ⇒-kedjor och rader med `\qquad` är delade i en rad per steg. 1.1559 fick mellanledet \(32=4a\).
+- Sju mallrubriker (”Formeln”, ”Lös ekvationen”, ”Sätt in värdena”, ”Läs av två punkter” med flera) och fem rubriker
+  som bara hette ”Kontroll” säger nu vad som görs eller kontrolleras, till exempel ”Kontroll: båda tunnorna har
+  12 liter efter 9 minuter” (1.1552).
+- 15 ledtrådar hade formler som vanlig text (”Sätt in t = 2 i formeln.”). De är nu matematik.
+- 1.1540 och 1.1554 använder namn i stället för ”hon” (Elsa och Sara).
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (28 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma fyra kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Området `linjara_representationer` (84 uppgifter, 79 ändrade) är klart.
+
+Nästa: `bestamma_linjara_funktioner`, tredje området i kortet Räta linjen, se nedan.
+
+## `bestamma_linjara_funktioner`, första delen: 1.11–1.707
+
+Byggskript: `tools/bygg-fas5-ma2-bestamma-linjara-funktioner-a-2026-12-21.py`. Alla 25 uppgifter är ändrade, och
+svaren är desamma.
+
+- De flesta facit saknade rubriker och hade ⇒-kedjor, divisioner med snedstreck (”k=(3-(-5))/(4-0)=8/4=2”) och
+  hakparenteser med punkt efter. Nu har varje steg en rubrik, ofta med formeln, till exempel
+  ”Riktningskoefficienten: \(k=\dfrac{y_2-y_1}{x_2-x_1}\)”.
+- 1.702–1.707 hade facit i löpande text och är nu steglistor.
+- Fyra uppgifter (1.16, 1.19, 1.72 och 1.87) hade samma ledtråd (”Skriv linjen som y=kx+m. Använd de givna villkoren
+  …”). De har nu egna ledtrådar, och delkorten i 1.138 har fått ledtrådar.
+- 1.11 löses med pq-formeln (\(p=-9\), \(q=18\)) i stället för en gissad faktorisering, med kontroll i \(P\).
+  Figuren med de två linjerna står kvar sist i facit.
+- 1.16 visar båda fallen \(k=2\) och \(k=-2\) som egna steg, och 1.82 kontrollerar att \(P\) ligger i första
+  kvadranten.
+- En rad i 1.704 var bredare än mobilskärmen och är delad.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (27 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Sedan Fy1-ändringarna på main (fa2ae85c och ecf751de) fallerar
+  också `kvalitetsrapport-2026-11-27.test.js` (4.647) och `mangdtraning-omraden-2026-12-04.test.js` (dubbla data i
+  4.1377–4.1460). Båda fallerar likadant med den gamla Ma2-banken och rör inte det här arbetet.
+- Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `bestamma_linjara_funktioner`, andra delen (1.1061–1.1075 och 1.1142–1.1152), se nedan.
+
+## `bestamma_linjara_funktioner`, andra delen: 1.1061–1.1075 och 1.1142–1.1152
+
+Byggskript: `tools/bygg-fas5-ma2-bestamma-linjara-funktioner-b-2026-12-21.py`. Alla 26 uppgifter är ändrade, och
+svaren är desamma.
+
+- 1.1063, 1.1067 och 1.1069–1.1075 saknade rubriker. Nu har varje steg en rubrik, och de som räknar ut \(k\) har
+  formeln: ”Riktningskoefficienten: \(k=\dfrac{y_2-y_1}{x_2-x_1}\)”.
+- ⇒-kedjor och ett gathered-block (1.1151) är delade i en rad per steg.
+- Rubriker med bokstäver som vanlig text (”Sätt in punkten (2, −3) för att få m”) säger nu vilken ekvation punkten
+  sätts in i: ”Sätt in punkten \((2,\ -3)\) i \(y=-1{,}5x+m\)”.
+- Ledtrådar med formler som vanlig text (”Startavgiften är m-värdet.”) är nu matematik. Ledtråden i 1.1062 var
+  formeln själv och är nu en fråga.
+- En rad i 1.1144 var bredare än mobilskärmen och är delad.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (26 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `bestamma_linjara_funktioner`, tredje delen (1.1497–1.1528), se nedan.
+
+## `bestamma_linjara_funktioner`, tredje delen: 1.1497–1.1528
+
+Byggskript: `tools/bygg-fas5-ma2-bestamma-linjara-funktioner-c-2026-12-21.py`. 29 av 32 uppgifter är ändrade;
+1.1508, 1.1515 och 1.1516 var redan bra. Serien hade redan rubriker med formler, kontroller och flerval med
+kommentarer, så ändringarna är riktade:
+
+- ⇒-kedjor och rader med `\qquad` är delade i en rad per steg. 1.1524 och 1.1528 fick mellanled (\(-18=12k\) och
+  \(3x=6\)).
+- Sju mallrubriker (”Tolkning”, ”Skriv funktionen”, ”Lös ut \(k\)”, ”Lös ut \(m\)”, ”Lös ut \(a\)”) och sex
+  rubriker som bara hette ”Kontroll” säger nu vad som görs eller kontrolleras, till exempel ”Kontroll: båda ljusen är
+  18 cm efter 4 timmar” (1.1525).
+- 22 ledtrådar hade formler som vanlig text (”Sätt in x = 4 och y = −3 i ekvationen.”). De är nu matematik.
+- En rad i 1.1527 var bredare än mobilskärmen och är delad.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (29 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Området `bestamma_linjara_funktioner` (83 uppgifter, 80 ändrade) är klart, och därmed hela kortet Räta linjen
+(`rata_linjens_ekvation`, `linjara_representationer` och `bestamma_linjara_funktioner`: 281 uppgifter, 271 ändrade).
+
+Nästa: `linjara_ekvationssystem` (84 uppgifter), första området med ekvationssystem, se nedan.
+
+## `linjara_ekvationssystem`, första delen: 1.25–1.351
+
+Byggskript: `tools/bygg-fas5-ma2-linjara-ekvationssystem-a-2026-12-21.py`. Alla 22 uppgifter är ändrade, och svaren
+är desamma.
+
+- Facit saknade rubriker och hade ⇒- och ⟺-kedjor, hakparenteser med punkt efter och tomma meningar. Nu har varje
+  steg en rubrik som säger metoden och vad som görs, till exempel ”Additionsmetoden: subtrahera den andra ekvationen
+  från den första” (1.282).
+- 1.281–1.284 hade bara ”Eliminera en variabel och lös sedan den återstående ekvationen. Lösningen blir …”. Nu visar
+  de hela lösningen med kontroll i den andra ekvationen.
+- Sex uppgifter hade två mallar till ledtrådar (”Försök få bort en av variablerna …” och ”Välj en metod som gör att
+  en obekant kan elimineras.”). De har nu egna ledtrådar. Ledtråden i 1.258 (”Låt (v+e=26).”) är omskriven.
+- 1.198 säger ”Ja, Maja har rätt.” i stället för ”eleven”.
+- 1.257 visar alla tre fallen (\(a=1\), \(a=-1\) och övriga \(a\)) som egna steg.
+- 1.306 och 1.351 har facit uppdelat i a), b) och c). En rad i 1.306 var bredare än mobilskärmen och är delad.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (22 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `linjara_ekvationssystem`, andra delen (1.696–1.950), se nedan.
+
+## `linjara_ekvationssystem`, andra delen: 1.696–1.701, 1.936–1.950 och 1.1191–1.1199
+
+Byggskript: `tools/bygg-fas5-ma2-linjara-ekvationssystem-b-2026-12-21.py`. Alla 30 uppgifter är ändrade, och svaren
+är desamma.
+
+- 1.696–1.701 och 1.942–1.949 hade facit i löpande text eller utan rubriker. Nu är de steglistor där systemet står
+  uppställt och metoden står i rubriken, till exempel ”Substitutionsmetoden: sätt in \(a=b+4\) i \(a+b=30\)”
+  (1.944).
+- 1.936–1.950 hade samma mallrubriker i många uppgifter (”Kontrollera genom att sätta in värdena i båda
+  ekvationerna”, ”Sätt in värdet i en av ekvationerna”, ”Ställ upp ett ekvationssystem med en obekant för varje
+  okänd storhet”). Nu säger rubrikerna vad som görs i just den uppgiften, till exempel ”Pröva \((2,\ 4)\) i båda
+  ekvationerna” (1.938).
+- 1.1191–1.1199 hade ⇒-kedjor och rubriker som ”Lös ut x och räkna ut y”. Rubrikerna i 1.700 och 1.1197 som bara
+  hette ”Kontroll” säger vad som kontrolleras.
+- 1.698 handlar om Lina i stället för ”en kemist” och ”hon”.
+- Ledtrådar med formler som vanlig text (”Skriv talet som 10a + b.”) är nu matematik.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (30 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `linjara_ekvationssystem`, sista delen (1.1561–1.1592), se nedan.
+
+## `linjara_ekvationssystem`, sista delen: 1.1561–1.1592
+
+Byggskript: `tools/bygg-fas5-ma2-linjara-ekvationssystem-d-2026-12-21.py`. 31 av 32 uppgifter är ändrade (1.1568 är
+redan bra), och svaren är desamma. Serien hade redan steglistor med metoden i rubriken, så ändringarna är riktade:
+
+- ⇒-kedjor och rader med \qquad är delade i en rad per steg. Där ett steg hoppades över finns nu mellanledet,
+  till exempel \(-5f=-55\) i 1.1581 och \(80p=280\) i 1.1590.
+- Mallrubriken ”Kontroll: sätt in \(x\) och \(y\) i båda ekvationerna” säger nu vilka värden som prövas och var.
+  Den stod i nio uppgifter, och i 1.1565 och 1.1573 prövades bara en ekvation. I 1.1575 prövas nu båda
+  ekvationerna. ”Slutsats”, ”Lösningen” och ensamma ”Kontroll” säger vad steget visar.
+- Ledtrådar där variabler och formler stod som vanlig text (”Sätt in x = −1 och y = 4”, ”y-termerna”) är matematik.
+- I 1.1581 och 1.1588 står namnen Lisa och Åsa i stället för ”hon” och ”han”.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (31 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda. Rubrikerna i 1.1570 kortades efter skärmbilden.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Området `linjara_ekvationssystem` är klart: 84 uppgifter, varav 83 ändrade.
+
+Nästa: `substitutionsmetoden`, se nedan.
+
+## `substitutionsmetoden`, första delen: 1.26–1.341
+
+Byggskript: `tools/bygg-fas5-ma2-substitutionsmetoden-a-2026-12-21.py`. Alla 27 uppgifter är ändrade, och svaren
+är desamma.
+
+- Facit skrevs förut efter en gemensam mall i löpande text: ”Den första ekvationen ger … Sätt in det uttrycket i
+  den andra ekvationen. Efter insättning och förenkling fås \(3y-9=0\).” Själva insättningen syntes inte. Nu är
+  varje facit en steglista:
+  - rubriken säger vilket uttryck som sätts in var, till exempel ”Substitutionsmetoden: sätt in \(x=y+4\) i
+    \(2x+y=17\)”;
+  - insättningen och varje förenkling står på egen rad;
+  - en kontroll i den andra ekvationen avslutar.
+- ⇒-kedjor, \Leftrightarrow-kedjor och \boxed är borta.
+- 1.153 säger ”Elias” i stället för ”eleven” och visar att felet är att \(-4\) flyttats utan teckenbyte.
+- 1.341 visar pq-formeln med \(p=-6\) och \(q=7-m\).
+- Ledtrådar med formler som vanlig text (”ett negativt x-värde”) är matematik.
+- Två äldre tester styr ordvalet: 1.328 säger ”ingen lösning” och 1.327 ”den vertikala linjen”.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (27 kort).
+- Alla kort visades på mobil och dator. Rubriker där formler bröts mitt i (1.60, 1.328) är omskrivna, och
+  kontrollrubrikerna heter ”Kontroll i \(2x+y=17\)”.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `substitutionsmetoden`, andra delen (1.900–1.917 och 1.1208–1.1214), se nedan.
+
+## `substitutionsmetoden`, andra delen: 1.900–1.917 och 1.1208–1.1214
+
+Byggskript: `tools/bygg-fas5-ma2-substitutionsmetoden-b-2026-12-21.py`. Alla 25 uppgifter är ändrade, och svaren
+är desamma.
+
+- 1.900–1.917 hade två mallrubriker i nästan alla facit:
+  - ”Substitutionsmetoden: sätt in uttrycket för den ena variabeln i den andra ekvationen”;
+  - ”Sätt in värdet i en av ekvationerna”.
+  Nu säger rubriken vilket uttryck som sätts in i vilken ekvation, till exempel ”Substitutionsmetoden: byt \(y\)
+  mot \(x+1\) i \(x+y=7\)”. ⇒-kedjorna är delade i en rad per steg.
+- 1.906, 1.910 och 1.916 förklarar parentesen, valet av variabel och kontrollen i egna steg.
+- 1.1208–1.1214: aligned-block och rubriker som ”x tar ut varandra” är utbytta. Kontrollerna i 1.1210 och 1.1212
+  står på formelrader.
+- Rubrikerna ”Pq-formeln: …” och ”Sätt in p och q” finns kvar i 1.1210 och 1.1212, eftersom
+  `tools/ma2-pq-metod-2026-11-04.test.js` kräver dem.
+- 1.904 säger ”Alva” och svarsalternativet i 1.1213 ”Lisa har räknat fel” i stället för ”hon”.
+- Ledtrådarna har formler som matematik.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (25 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `substitutionsmetoden`, sista delen (1.1593–1.1624), se nedan.
+
+## `substitutionsmetoden`, sista delen: 1.1593–1.1624
+
+Byggskript: `tools/bygg-fas5-ma2-substitutionsmetoden-c-2026-12-21.py`. Alla 32 uppgifter är ändrade, och svaren
+är desamma.
+
+- ⇒-kedjor och rader med \qquad är delade i en rad per steg, med de mellanled som saknades.
+- Mallrubriker är utbytta: ”Lös ekvationen”, ”Tolkning”, ”Kontroll”, ”Theos fel”, ”Med linjer” och ”Kontroll:
+  sätt in \(x\) och \(y\) i båda ekvationerna”. Rubriker som ”Sätt in \(x=6\)” säger nu också i vilken ekvation.
+- pq-stegen i 1.1615, 1.1623 och 1.1624 visar normalform, \(p\) och \(q\). I 1.1623 delas ekvationen först med 2.
+- 1.1597, 1.1609 och 1.1622 säger Omar, Theo och Mira i stället för ”han” och ”hon”.
+- Ledtrådarna har formler som matematik.
+- `tools/ma2-substitutionsmetoden-2026-12-10.test.js` förbjuder ”alltså” i den här serien, och det ordet används inte.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (32 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Området `substitutionsmetoden` är klart: alla 84 uppgifter är ändrade.
+
+Nästa: `additionsmetoden`, se nedan.
+
+## `additionsmetoden`, första delen: 1.27–1.352
+
+Byggskript: `tools/bygg-fas5-ma2-additionsmetoden-a-2026-12-21.py`. Alla 25 uppgifter är ändrade, och svaren är
+desamma.
+
+- Facit var förut löpande text med ⇒-kedjor och mallrader, till exempel ”Addera ekvationerna. y-termerna tar då ut
+  varandra: \((6)x=18\)” och ”Insättning ger \(y=-1\)”. Insättningen saknades ofta. Nu är facit steglistor:
+  - rubriken säger vilken ekvation som multipliceras eller adderas och vilka termer som tar ut varandra;
+  - insättningen står med;
+  - en kontroll i den andra ekvationen avslutar.
+- Särskilda uppgifter:
+  - 1.61 löser \(a^2-a-6=0\) med pq-formeln och förklarar varför \(a=1\) inte är ett problem.
+  - 1.145 jämför Ahmeds och Saras vägar i var sitt steg.
+  - 1.149 har ett facit per del a)–c).
+  - 1.173 och 1.237 använder \(v\) och \(b\) för antalet biljetter.
+  - I 1.173 och 1.237 är subtraktionen flyttad till rubriken, eftersom raden blev för bred på mobil.
+- Ledtrådarna har formler som matematik.
+- `tools/fas5_hjalp.py` kan nu skriva tillbaka ett objekt som står mitt på en rad med andra objekt (1.172).
+  Förut tolkades början av raden som indrag, och JSON blev trasig.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (25 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `additionsmetoden`, andra delen (1.918–1.935), se nedan.
+
+## `additionsmetoden`, andra delen: 1.918–1.935
+
+Byggskript: `tools/bygg-fas5-ma2-additionsmetoden-b-2026-12-21.py`. Alla 18 uppgifter är ändrade, och svaren är
+desamma.
+
+- Nästan alla facit hade samma två mallrubriker:
+  - ”Additionsmetoden: addera ekvationerna så att en variabel försvinner”;
+  - ”Sätt in värdet i en av ekvationerna”.
+  Nu säger rubriken vilka termer som tar ut varandra och i vilken ekvation värdet sätts in. ⇒-kedjorna är delade i
+  en rad per steg, och en kontroll avslutar.
+- 1.918, 1.921 och 1.922 var rader utan rubriker och har nu steglistor.
+- 1.923 och 1.930 visar både multiplikationen och vad som händer vid additionen.
+- 1.932 jämför med Ebbas rad i ett eget steg.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (18 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `additionsmetoden`, sista delen (1.1241–1.1272), se nedan.
+
+## `additionsmetoden`, sista delen: 1.1241–1.1272
+
+Byggskript: `tools/bygg-fas5-ma2-additionsmetoden-c-2026-12-21.py`. 21 av 32 uppgifter är ändrade, och svaren är
+desamma. Serien hade redan steglistor där rubriken säger vilka termer som tar ut varandra, ledtrådar med matematik
+och flerval med kommentarer. Ändringarna är riktade:
+
+- ⇒-kedjor och rader med \qquad är delade i en rad per steg. I 1.1269 är kontrollraden delad i två rader, eftersom
+  den blev för bred på mobil.
+- Mallrubrikerna ”Ny ekvation”, ”Kontroll”, ”Ställ upp ett ekvationssystem” och ”Lös ut \(a\)” säger vad steget
+  gör, till exempel ”En ekvation för antalet rum och en för antalet sängar” (1.1259).
+- 1.1268 säger ”Vera” i stället för ”hon”, både i uppgiften och i svaret.
+- Redan bra: 1.1245, 1.1248–1.1252, 1.1260, 1.1263, 1.1265, 1.1266 och 1.1271.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (21 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Området `additionsmetoden` är klart: 75 uppgifter, varav 64 ändrade.
+
+Nästa: `grafisk_losning_ekvationssystem`, se nedan.
+
+## `grafisk_losning_ekvationssystem`, första delen: 1.28–1.342
+
+Byggskript: `tools/bygg-fas5-ma2-grafisk-losning-a-2026-12-21.py`. Alla 20 uppgifter är omskrivna, och svaren är
+desamma. Linjerna i figurerna lästes ut ur SVG-koden och jämfördes med facit innan något skrevs.
+
+- Avläsningsuppgifterna hade ett kort stycke (”Läs av punktens x-värde och y-värde på axlarna”) eller samma
+  GeoGebra-stycke, också där GeoGebra inte är tillåtet. Nu säger rubriken var linjerna korsar varandra och hur
+  punkten läses av (rakt ner, rakt åt vänster, under \(x\)-axeln). En kontroll sätter in punkten i båda linjernas
+  ekvationer, avlästa i figuren.
+- 1.28, 1.107 och 1.227 har ett facit per del (a och b).
+- 1.129 sätter in punkten i båda systemen och visar varför bara B passar.
+- 1.118, 1.225, 1.229, 1.230 och 1.329 har en rad per steg i stället för ⇒-kedjor. 1.230 kontrollerar
+  gränsfallet \(a=0{,}25\) med punkten \((8,3)\).
+- 1.217 handlar nu om två mobilabonnemang (pris per gigabyte surf). Siffrorna är desamma.
+- I 1.342 står ”Ange \(g\) exakt eller med tre decimaler.” i `kgInstruktion`. Facit börjar med den grafiska
+  lösningen (linjen vrids kring \((0,-1)\)) och fortsätter algebraiskt.
+- Ledtrådar skriver \(x\) och \(y\) som matematik.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (20 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `grafisk_losning_ekvationssystem` 1.675–1.683 och 1.983–1.992, se nedan.
+
+## `grafisk_losning_ekvationssystem`, andra delen: 1.675–1.683 och 1.983–1.992
+
+Byggskript: `tools/bygg-fas5-ma2-grafisk-losning-b-2026-12-21.py`. Alla 19 uppgifter är omskrivna, och svaren är
+desamma. Linjerna i figurerna lästes ut ur SVG-koden och jämfördes med facit, också i 1.675 och 1.678 där axlarna
+har kronor, minuter och centimeter.
+
+- 1.675–1.683 hade ett eller två stycken. Nu är facit steglistor med avläsning och kontroll. 1.675 och 1.678
+  kontrollerar med startvärde och ändring per minut eller timme.
+- 1.983–1.990 hade mallrubrikerna ”Lösningen är skärningspunkten mellan linjerna” och ”Kontrollera genom att
+  sätta in värdena i båda ekvationerna” med båda insättningarna på en \quad-rad. Nu säger rubriken var punkten
+  ligger (till vänster om \(y\)-axeln, under \(x\)-axeln), och kontrollen har en rad per linje.
+- Uppgifterna med tre linjer (1.676, 1.989) säger vilka skärningspunkter som inte hör till systemet.
+- 1.992: det felaktiga alternativet ”Nej, den uppfyller ingen av dem” förklarar nu varför, i stället för
+  ”Räkna igen.”
+- Ledtrådar skriver \(x\), \(y\) och \(y=kx+m\) som matematik.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (19 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `grafisk_losning_ekvationssystem` 1.1174–1.1181 och 1.1229–1.1234, se nedan.
+
+## `grafisk_losning_ekvationssystem`, tredje delen: 1.1174–1.1181 och 1.1229–1.1234
+
+Byggskript: `tools/bygg-fas5-ma2-grafisk-losning-c-2026-12-21.py`. Alla 14 uppgifter är omskrivna, och svaren är
+desamma. Serien hade redan steglistor. Linjerna i figurerna är kontrollerade mot facit.
+
+- ⇒-kedjor, \quad- och \qquad-rader och en gathered-miljö (1.1230) har ersatts av en rad per beräkning.
+- Allmänna rubriker (”Läs av skärningspunkten i figuren”, ”Läs av var linjerna skär varandra”) säger nu vilken
+  punkt det gäller, till exempel ”Skärningspunkten ligger på rutlinjen \(x=3\), mitt mellan \(y=2\) och \(y=3\)”.
+- Tunna facit har byggts ut. 1.1176 visar att linjerna möts i \((2,5)\), så att ekvationen har lösningen \(x=2\).
+  1.1177 jämför lutningen hos alla tre linjerna.
+- 1.1175 läser av grafen och kontrollerar med en ekvation. 1.1181 visar hur hörnen på \(x\)-axeln räknas ut.
+- 1.1233 säger ”Ella har fel” i stället för ”Eleven har fel”.
+- \(x\), \(y\), \(t\) och \(y=kx+m\) står som matematik i rubriker och ledtrådar.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (14 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `grafisk_losning_ekvationssystem` 1.1625–1.1656, se nedan.
+
+## `grafisk_losning_ekvationssystem`, sista delen: 1.1625–1.1656
+
+Byggskript: `tools/bygg-fas5-ma2-grafisk-losning-d-2026-12-21.py`. Alla 32 uppgifter är omskrivna, och svaren och
+flervalen är desamma. Serien byggdes 2026-12-10 och hade redan steglistor. Linjerna i figurerna är kontrollerade
+mot facit.
+
+- Nio avläsningskort hade samma rubrik, ”Lösningen är skärningspunkten \((x,\ y)\), som ligger på båda linjerna”.
+  Nu säger rubriken var linjerna korsar varandra (till exempel ”i tredje kvadranten, i \((-2,-1)\)”), och en rad
+  säger hur punkten läses av.
+- Kontrollerna hade båda insättningarna på en rad med \qquad. Nu står en linje per rad.
+- ⇒-kedjor (1.1642, 1.1647, 1.1648, 1.1650–1.1656) har delats i en rad per steg.
+- Rubrikerna ”Kontroll” och ”Exakt värde” säger vad som kontrolleras. 1.1645 räknar ut det exakta värdet med
+  additionsmetoden.
+- pq-stegen i 1.1644, 1.1651, 1.1654 och 1.1655 anger \(p\) och \(q\).
+- Ledtrådar skriver \(x\), \(y\), \(k\) och \(m\) som matematik.
+- Det äldre testet `ma2-grafisk-losning-2026-12-10.test.js` går igenom. Det förbjuder bland annat ”vågrät” och
+  ”lodrät”, så linjerna \(y=-3\) och \(x=-1\) beskrivs som parallella med en axel.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (32 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Området `grafisk_losning_ekvationssystem` är klart: 85 uppgifter, alla omskrivna.
+
+Nästa: `speciella_ekvationssystem`, se nedan.
+
+## `speciella_ekvationssystem`, första delen: 1.31–1.343
+
+Byggskript: `tools/bygg-fas5-ma2-speciella-ekvationssystem-a-2026-12-21.py`. Alla 24 uppgifter är omskrivna, och
+svaren är desamma. Området har 47 uppgifter.
+
+- Facit var löpande text utan rubriker. 1.285–1.288 hade dessutom samma facit (”Skriv ekvationerna på jämförbar
+  form …”) oavsett system och svar. Nu säger rubriken vad som jämförs: vilken ekvation som delas eller
+  multipliceras, vilka \(k\) och \(m\) linjerna har och vad det betyder för antalet lösningar.
+- 1.31, 1.89, 1.115 och 1.141 har ett facit per del. 1.81 och 1.209 har fått ledtrådar i delkorten.
+- 1.36 och 1.89 förklarar med en gemensam punkt på \(y\)-axeln varför systemet aldrig saknar lösning.
+- 1.31 och 1.115 tar upp fallen där en koefficient blir 0 (systemet har då ändå en lösning).
+- 1.343 räknar med faktorn \(c\) mellan ekvationerna och förklarar varför \(a=-4\) utesluts.
+- 1.130: ”Endast svar krävs.” är borttaget ur uppgiften.
+- Ledtrådar skriver \(x\), \(y\), \(k\) och \(m\) som matematik.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (30 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `speciella_ekvationssystem` 1.690–1.1228, se nedan.
+
+## `speciella_ekvationssystem`, andra delen: 1.690–1.695, 1.1163–1.1173 och 1.1223–1.1228
+
+Byggskript: `tools/bygg-fas5-ma2-speciella-ekvationssystem-b-2026-12-21.py`. Alla 23 uppgifter är omskrivna, och
+svaren och flervalen är desamma. Linjerna i figurerna (1.690, 1.691, 1.695, 1.1167) är kontrollerade mot facit.
+
+- 1.690–1.695 hade löpande stycken. Nu är facit steglistor med rubriker.
+- I 1.1163–1.1228 upprepade stycket ofta rubriken ordagrant. Nu visar stycket något nytt: ett exempel, en
+  skärningspunkt eller en kontroll.
+- 1.692, 1.1170 och 1.1225 ställer upp kostnaderna eller beloppen och jämför dem.
+- 1.1169 förklarar att varje linje med \(k\ne1\) ger en lösning, eftersom alternativen bara finns i
+  Kunskapsgymmet.
+- 1.1227 säger ”Kim säger” i stället för ”Han säger”.
+- \(k\), \(m\), \(x\) och \(y\) står som matematik i rubriker och ledtrådar.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (23 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Området `speciella_ekvationssystem` är klart: 47 uppgifter, alla omskrivna.
+
+Nästa: `ekvationssystem_tre_obekanta`, se nedan.
+
+## `ekvationssystem_tre_obekanta`, första delen: 1.32–1.345
+
+Byggskript: `tools/bygg-fas5-ma2-tre-obekanta-a-2026-12-21.py`. Alla 28 uppgifter är omskrivna, och svaren är
+desamma. Samtliga lösningar är räknade om.
+
+- Facit var rader utan rubriker med ⇒-kedjor. Nu är facit steglistor där rubriken säger vilka ekvationer som
+  adderas eller subtraheras och vilken variabel som försvinner. Varje steg har en rad per beräkning och en
+  kontroll i en ekvation som inte användes sist.
+- 1.291 och 1.295 hade bara en metodbeskrivning (”Sätt sedan in för att få z”) utan räkning. Nu genomförs
+  elimineringen.
+- 1.268 adderar alla tre ekvationerna (\(x+y+z=9\)).
+- 1.77 använder att intäkterna \(60x\) och \(150z\) är lika och tillsammans blir \(300z\). Kontrollen räknar
+  hela intäkten.
+- Textuppgifterna (1.32, 1.165, 1.269, 1.292, 1.294, 1.321, 1.322, 1.345) börjar med vad variablerna står för.
+- Breda rader är uppdelade så att de får plats på mobil, till exempel produkterna i 1.165 och 1.269.
+- `tools/fas5_hjalp.py`: `kor` behåller nu radbrytningarna även när ett objekt börjar efter `},` på
+  föregående rad (1.33 står direkt efter den kompakta första raden i Ma2-banken).
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (28 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `ekvationssystem_tre_obekanta` 1.969–1.982 och 1.1182–1.1190, se nedan.
+
+## `ekvationssystem_tre_obekanta`, andra delen: 1.969–1.982 och 1.1182–1.1190
+
+Byggskript: `tools/bygg-fas5-ma2-tre-obekanta-b-2026-12-21.py`. Alla 23 uppgifter är omskrivna, och svaren är
+desamma.
+
+- Mallrubrikerna (”Lös ekvationerna en i taget, börja med den som bara har en obekant”, ”Sätt in värdet i en av
+  ekvationerna”, ”Substitutionsmetoden: …”) är ersatta av rubriker som säger vilken ekvation som används och vad den
+  ger. ⇒-kedjorna är uppdelade på en rad per beräkning.
+- 1.972 sa ”båda ekvationerna” om tre ekvationer. Nu kontrolleras de en i taget, och flervalets kommentar till ”Nej”
+  visar de tre insättningarna i stället för ”Räkna igen”.
+- 1.973 har rubriker för stegen och säger varför en ekvation som inte stämmer räcker.
+- 1.978 visar med ett exempel varför två ekvationer inte räcker för tre obekanta.
+- 1.980, 1.1186, 1.1188 och 1.1190 börjar med vad variablerna står för.
+- Ledtrådarna skriver variablerna som matematik (\(b=8\), \(x\)). Ledtråden i 1.980 talade om \(z\) och \(x\) som
+  inte finns i uppgiften och frågar nu om antalet äpplen och päron.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (23 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Området `ekvationssystem_tre_obekanta` är klart: 51 uppgifter, alla omskrivna.
+
+Nästa: `ekvationssystem_tillampningar`, se nedan.
+
+## `ekvationssystem_tillampningar`, första delen: 1.37–1.326
+
+Området har 88 uppgifter. Det delas i tre delar: 1.37–1.326 (29), 1.951–1.968, 6.04 och 1.1200–1.1207 (27) samt
+1.1657–1.1688 (32).
+
+Byggskript: `tools/bygg-fas5-ma2-ekvationssystem-tillampningar-a-2026-12-21.py`. Alla 29 uppgifter är omskrivna, och
+svaren är desamma. Samtliga lösningar är räknade om.
+
+- Facit var löpande text, rader utan rubriker eller ⇒-kedjor. Nu är facit steglistor: vad variablerna står för,
+  ekvationssystemet, elimineringen eller insättningen med en rad per beräkning och en kontroll mot uppgiftens data.
+- Biljett- och prisuppgifterna löses omväxlande med substitution och addition. 1.297 förenklar prisekvationen först,
+  och 1.301 resonerar utifrån ”om alla vore juice”.
+- 1.88 hade \(x\), \(y\) i ledtråden men \(s\), \(t\) i facit. Nu är det \(x\) och \(y\) i båda.
+- 1.64 ger två exempel på avgifter som passar villkoret \(a-b=-320\).
+- 1.313 a visade b-delens svar \((1;\,0{,}5)\) som exempel. Nu används \((1{,}8;\,0{,}4)\) och \((2{,}6;\,0{,}3)\).
+- 1.314 a förklarar att cyklisten står still vid 3 km efter 15 minuter medan vandraren är vid 4,5 km.
+- 1.313, 1.314 och 1.315: svarsordningen (”Ange först …”) är borttagen ur uppgiftstexten. Delkorten behåller den
+  och har svarsetiketter.
+- 1.38 och 1.271 har en ledtråd för varje del.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (38 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `ekvationssystem_tillampningar` 1.951–1.968, 6.04 och 1.1200–1.1207, se nedan.
+
+## `ekvationssystem_tillampningar`, andra delen: 1.951–1.968, 6.04 och 1.1200–1.1207
+
+Byggskript: `tools/bygg-fas5-ma2-ekvationssystem-tillampningar-b-2026-12-21.py`. Alla 27 uppgifter är omskrivna, och
+svaren och flervalen är desamma. Linjerna i figuren i 1.963 är kontrollerade (A: \(y=50+2x\), B: \(y=10+6x\)).
+
+- Facit var rader utan rubriker eller hade mallrubriker (”Ställ upp ett ekvationssystem med en obekant för varje
+  okänd storhet”, ”Sätt in värdet i en av ekvationerna”), ⇒-kedjor och `gathered`. Nu börjar facit med vad
+  variablerna står för. Rubrikerna säger vad som jämförs, till exempel ”Det andra köpet har ett dubbelrum mer”.
+- Flervalen 1.951, 1.958, 1.966 och 1.1202 förklarar varför varje ekvation i det rätta systemet stämmer.
+- 6.04 resonerar utifrån ”om alla vore tvåhjuliga” och visar sedan samma räkning med ekvationerna.
+- 1.1203 adderar och subtraherar köpen. 1.1206 visar de nya priserna i kontrollen.
+- 1.961 och 1.968 säger Malte och Sara i stället för han och hon.
+- Ledtrådarna skriver variablerna som matematik.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (27 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `ekvationssystem_tillampningar` 1.1657–1.1688, se nedan.
+
+## `ekvationssystem_tillampningar`, tredje delen: 1.1657–1.1688
+
+Byggskript: `tools/bygg-fas5-ma2-ekvationssystem-tillampningar-c-2026-12-21.py`. Alla 32 uppgifter är omskrivna, och
+svaren och flervalen är desamma. Linjerna i figurerna (1.1660, 1.1672, 1.1683) är kontrollerade mot facit.
+
+- Facit hade redan steglistor men med ⇒-kedjor, par av uträkningar på samma rad och mallrubriken ”Kontroll: sätt in
+  värdena i båda ekvationerna”, som ofta bara visade en ekvation. Nu har varje beräkning en egen rad, och kontrollen
+  säger vad som kontrolleras (intäkten, antalet ben, decemberräkningen …).
+- Ensamma rubriker som ”Kontroll”, ”Slutsats”, ”Rimlighet” och ”Lös ut \(y\)” är ersatta.
+- Ledtrådarna i 1.1673, 1.1682 och 1.1688 skriver variablerna som matematik.
+- 1.1675: ”Hon säljer … Hon ställer upp” blev ”Totalt säljer Emma … Ekvationssystemet för försäljningen har
+  lösningen”. 1.1678: ”Om 7 år är hon dubbelt så gammal som han” blev ”… är Saga dubbelt så gammal som Noah”.
+- Det äldre testet `ma2-ekvationssystem-tillampningar-2026-12-10.test.js` förbjuder bland annat ”alltså”; 1.1688
+  räknar därför ut tiden med en formel i stället.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (32 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Området `ekvationssystem_tillampningar` är klart: 88 uppgifter, alla omskrivna. Därmed är alla områden om
+ekvationssystem i kapitel 1 klara.
+
+Nästa: `multiplicera_parenteser`, se nedan.
+
+## `multiplicera_parenteser`, första delen: 1.01–1.337
+
+Området har 78 uppgifter och görs i tre delar: 1.01–1.337 (20), 1.1000–1.1100 (26) och 1.1305–1.1336 (32).
+Byggskript: `tools/bygg-fas5-ma2-multiplicera-parenteser-a-2026-12-21.py`. Alla 20 uppgifter är omskrivna, och alla
+svar är omräknade och oförändrade.
+
+- Mallrubriken ”Använd distributiva lagen” och ⇒-kedjorna är borta. Rubrikerna säger vilka termer som multipliceras
+  (”Multiplicera \(x\) och \(-7\) med båda termerna i \((x+3)\)”) och vilka termer som slås ihop.
+- Produktraderna är uppdelade som \((x-7)(x+3)\) och \(=x^2+3x-7x-21\) på två rader, så att de får plats på mobil.
+- ”Endast svar krävs.” är borttaget i 1.01, 1.83, 1.241 och 1.242. 1.01 och 1.241 fick samtidigt en annan
+  inledning (”Skriv … utan parenteser”, ”Multiplicera ut”), eftersom de annars blev mallkopior av 1.1000, 1.1305 och 1.41.
+- 1.330 är omformulerad till ”Produkten \((x+a)(x^2+bx+4)\) blir \(x^3+5x^2+10x+8\) när den multipliceras ut.
+  Bestäm konstanterna \(a\) och \(b\).” 1.331 visar de två exemplen på var sin rad i stället för ett \qquad-par.
+- Delkorten i 1.02, 1.134, 1.196 och 1.331 har egna delfacit. 1.02 har kvar en gemensam svarsrad i huvudfacit,
+  som `ma2-svarsrader-2026-12-18.test.js` kräver.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (26 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `multiplicera_parenteser` 1.1000–1.1100, se nedan.
+
+## `multiplicera_parenteser`, andra delen: 1.1000–1.1014 och 1.1090–1.1100
+
+Byggskript: `tools/bygg-fas5-ma2-multiplicera-parenteser-b-2026-12-21.py`. Alla 26 uppgifter är omskrivna, och alla
+svar är omräknade och oförändrade.
+
+- Mallrubrikerna ”Distributiva lagen: …”, ”Multiplicera varje term i den första parentesen med varje term i den
+  andra” och ”Samla termer av samma slag” är ersatta av rubriker som säger vilka termer som multipliceras och slås
+  ihop. 1.1001, 1.1009 och 1.1014 hade steg utan rubriker.
+- Uträkningar i gathered och aligned, ⇒ och \qquad-par är uppdelade på egna rader.
+- 1.1014 multiplicerar \(x^2+3x+2\) med \(x\) och med 3 var för sig.
+- 1.1096 hittar \(a\) och \(b\) som talparet med summan \(-2\) och produkten \(-15\). Pq-formeln står kvar som
+  alternativ, eftersom `ma2-pq-runda3-2026-11-04.test.js` kräver den.
+- 1.1093 behåller rubriken ”Kontrollera i ursprungsekvationen”, som `facitgranskning-2026-10-25.test.js` kräver.
+- 1.1100 har fått en figur av tavlan med ramen, och frågan lyder ”Skriv ramens area, utan tavlan, som ett förenklat
+  polynom.”
+- Ledtrådarna skriver variablerna som matematik. 1.1000 och 1.1013 hade samma ledtråd och har nu var sin.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (26 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `multiplicera_parenteser` 1.1305–1.1336, se nedan.
+
+## `multiplicera_parenteser`, tredje delen: 1.1305–1.1336
+
+Byggskript: `tools/bygg-fas5-ma2-multiplicera-parenteser-c-2026-12-21.py`. Alla 32 uppgifter är omskrivna, och alla
+svar är omräknade och oförändrade.
+
+- Alla 32 facit började med samma mallrubrik, ”Varje term gånger varje term: \((a+b)(c+d)=ac+ad+bc+bd\)”. Den
+  krockade med konstanterna \(a\) och \(b\) i 1.1323, 1.1327, 1.1330, 1.1332 och 1.1336. Nu säger rubriken vilka
+  termer som multipliceras med vilken parentes.
+- ”Identiska polynom har samma koefficienter …” följt av ett aligned-block med ⇒ är ersatt av en jämförelse i taget
+  (\(x^2\)-termerna, \(x\)-termerna, konstanttermen) och en kontroll.
+- Rader med flera likhetstecken är uppdelade, och ekvationerna (1.1322, 1.1334, 1.1335) har fått en kontroll.
+- I 1.1309 och 1.1333 står figuren före frågan. I 1.1332 och 1.1336 var likheten i frågan för bred på mobil; den står
+  nu i löptexten och radbryts.
+- Det äldre testet `ma2-multiplicera-parenteser-2026-12-09.test.js` kräver en rubrik med formel och ledtrådar på minst
+  25 tecken; det går igenom.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (32 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Området `multiplicera_parenteser` är klart: 78 uppgifter, alla omskrivna.
+
+Nästa: `konjugatregeln`, se nedan.
+
+## `konjugatregeln`, första delen: 1.07–1.674
+
+Området har 77 uppgifter och görs i tre delar: 1.07–1.674 (26), 1.1112–1.1222 (19) och 1.1273–1.1304 (32).
+Byggskript: `tools/bygg-fas5-ma2-konjugatregeln-a-2026-12-21.py`. Alla 26 uppgifter är omskrivna, och alla svar är
+omräknade och oförändrade.
+
+- Många steg saknade rubrik (”Konjugatregeln ger”, ”Alltså”, ”Därmed”), och 1.277 hade ingen uträkning före svaret.
+  Nu säger rubriken vad \(a\) och \(b\) är i konjugatregeln, eller vilka uttryck som är \(A\) och \(B\) när regeln
+  används baklänges. I 1.42, där variabeln heter \(a\), används \(A\) och \(B\) i regeln.
+- \qquad-par, \boxed, ⇒-kedjor och aligned är borta, och ”1,000,000” i 1.84 är rättat till \(1\,000\,000\).
+- Differenser av kvadrater (1.08, 1.22, 2.666) räknas med summan och skillnaden av \(A\) och \(B\) var för sig.
+  Produktkedjorna i 1.332 och 1.338 skriver \(P=(2-1)\cdot P\) i stället för hela produkten på en rad.
+- Ekvationerna har fått en kontroll, och 2.672 förklarar att \(x=-5\) inte gäller eftersom \(\sqrt{x}\) kräver
+  \(x\ge0\).
+- Ledtrådarna är skrivna för varje uppgift i stället för de gemensamma meningarna ”Leta efter två uttryck som bara
+  skiljer sig åt …” (sex uppgifter) och ”Leta efter en kvadreringsregel eller konjugatregeln …” (fem uppgifter).
+- ”Endast svar krävs.” är borttaget ur 1.84 och 1.674, och 1.22 skriver \(x\gt 3\).
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (26 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `konjugatregeln` 1.1112–1.1222, se nedan.
+
+## `konjugatregeln`, andra delen: 1.1112–1.1122 och 1.1215–1.1222
+
+Byggskript: `tools/bygg-fas5-ma2-konjugatregeln-b-2026-12-21.py`. Alla 19 uppgifter är omskrivna, och alla svar är
+omräknade och oförändrade.
+
+- Rubriker som ”Konjugatregeln med termerna …” och ”Förenkla vänster led med konjugatregeln” visade inte regeln. Nu
+  står regeln utskriven med vad \(a\) och \(b\) är. I 1.1220, där variablerna heter \(a\) och \(b\), och i 1.1122,
+  där regeln används på hela parenteser, heter termerna \(A\) och \(B\).
+- gathered-block, ⇒ och \quad-par är uppdelade, och svaret \(x=\pm5\) skrivs ”\(x=-5\) eller \(x=5\)”.
+- Ekvationerna (1.1116, 1.1120, 1.1122, 1.1222) har fått en kontroll, och 1.1114 och 1.1218 kontrollerar
+  faktoriseringen genom att multiplicera ihop faktorerna.
+- `facitgranskning-2026-10-25.test.js` stoppade den ensamma rubriken ”Kontroll” i 1.1120; den säger nu vad som
+  kontrolleras.
+- Ledtrådarna i 1.1119, 1.1122 och 1.1220 är tydligare.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (19 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `konjugatregeln` 1.1273–1.1304, se nedan.
+
+## `konjugatregeln`, tredje delen: 1.1273–1.1304
+
+Byggskript: `tools/bygg-fas5-ma2-konjugatregeln-c-2026-12-21.py`. Alla 32 uppgifter är omskrivna, och alla svar är
+omräknade och oförändrade.
+
+- Facit hade redan regeln i rubriken men också allmänna rubriker (”Förenkla parenteserna”, ”Räkna parenteserna
+  först”, ”Konjugatregeln igen”, ”Och en gång till”, ”Lös ut \(x\)”, ”Talen”). Nu säger varje rubrik vad som händer,
+  till exempel ”Summan är 100 och skillnaden 50” eller ”Samma regel med \(A=a^2\) och \(B=4\)”.
+- I 1.1274 och 1.1301 heter variabeln \(a\), så regeln skrivs med \(A\) och \(B\). Samma sak gäller när regeln
+  används baklänges på hela parenteser (1.1295, 1.1296, 1.1298).
+- aligned-block, ⇒, \qquad-par och långa rader med flera likhetstecken är uppdelade.
+- Faktoriseringarna och ekvationerna har fått en kontroll, till exempel \(x=1\) i 1.1287 och 1.1300.
+- Det äldre testet `ma2-konjugatregeln-2026-12-09.test.js` (rubrik med formel, ledtråd på minst 25 tecken, inga
+  förbjudna ord) går igenom.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (32 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Området `konjugatregeln` är klart: 77 uppgifter, alla omskrivna.
+
+Nästa: `kvadreringsreglerna`, se nedan.
+
+## `kvadreringsreglerna`, första delen: 1.23–1.350
+
+Området har 81 uppgifter och görs i tre delar: 1.23–1.350 (22), 1.1015–1.1111 (27) och 1.1337–1.1368 (32).
+Byggskript: `tools/bygg-fas5-ma2-kvadreringsreglerna-a-2026-12-21.py`. Alla 22 uppgifter är omskrivna, och alla svar
+är omräknade och oförändrade.
+
+- Många steg saknade rubrik (”Utveckla vänsterledet:”, ”Alltså”, ”Då är”), och uträkningar stod i löptext eller i
+  facit-berakning-block. Nu står kvadreringsregeln utskriven i rubriken med vad \(a\) och \(b\) är; i 1.69 och 1.85,
+  där variabeln heter \(a\), används \(A\) och \(B\).
+- De tre termerna (kvadraten, dubbla produkten och den sista kvadraten) räknas ut var för sig, och koefficienterna
+  jämförs en i taget med en kontroll.
+- 1.69 angav rötterna \(a=2\) och \(a=\frac{22}{3}\) utan metod. Nu löses ekvationen med pq-formeln
+  (Ma2-undantaget i FACITMALL) och båda rötterna prövas.
+- 1.48 förklarar Leos två fel och visar med \(x=5\) att hans uttryck inte stämmer.
+- Delkorten i 1.46 har fått egna ledtrådar och rubriker. 1.309 och 1.350 har delade facit med rubriker för varje del.
+- Ledtrådarna är skrivna för varje uppgift i stället för de gemensamma meningarna ”Jämför uttrycket med någon av
+  kvadreringsreglerna …” (sju uppgifter) och ”Leta efter en kvadreringsregel eller konjugatregeln …” (tre uppgifter).
+- ”Endast svar krävs.” är borttaget ur 1.222.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (24 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `kvadreringsreglerna` 1.1015–1.1111, se nedan.
+
+## `kvadreringsreglerna`, andra delen: 1.1015–1.1030 och 1.1101–1.1111
+
+Byggskript: `tools/bygg-fas5-ma2-kvadreringsreglerna-b-2026-12-21.py`. Alla 27 uppgifter är omskrivna, och alla svar
+är omräknade och oförändrade.
+
+- Facit hade ofta bara regeln och en lång rad med tre likhetstecken. Nu står regeln i rubriken med vad \(a\) och
+  \(b\) är (\(A\) och \(B\) i 1.1026 och 1.1102), och dubbla produkten och kvadraterna räknas ut i ett eget
+  steg.
+- Steg utan rubrik (1.1019, 1.1025, 1.1029) har fått rubriker. Gathered-blocket i 1.1111 och ⇒-kedjorna och
+  \qquad-paren i 1.1103, 1.1107, 1.1110 och 1.1111 är uppdelade i rader.
+- 1.1107, 1.1110 och 1.1111 avslutas med en kontroll.
+- Ledtrådarna som bara upprepade regeln (1.1015, 1.1016, 1.1017, 1.1023, 1.1027) säger nu vad \(a\) och \(b\)
+  är eller vad som ska göras.
+- 1.1028 behåller \((a-b)^2=a^2-2ab+b^2\), som en äldre felrapport kräver.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (27 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `kvadreringsreglerna` 1.1337–1.1368, se nedan.
+
+## `kvadreringsreglerna`, tredje delen: 1.1337–1.1368
+
+Byggskript: `tools/bygg-fas5-ma2-kvadreringsreglerna-c-2026-12-21.py`. Alla 32 uppgifter är omskrivna, och alla svar
+är omräknade och oförändrade.
+
+- Påfyllnaden från 2026-12-09 hade redan regeln i rubriken, men många andra rubriker var allmänna (”Beräkna
+  termerna”, ”Ordna termerna”, ”Lägg ihop”, ”Räkna”, ”Subtrahera”, ”Sätt in”, ”Lös ut \(x\)”). Nu säger varje
+  rubrik vad som händer i just den uppgiften.
+- Aligned-blocken och ⇒ är uppdelade i rader.
+- Ekvationerna och konstantbestämningarna (1.1353, 1.1359, 1.1361, 1.1363–1.1366) har fått en kontroll.
+- Det äldre testet `ma2-kvadreringsreglerna-2026-12-09` kräver regeln med små \(a\) och \(b\) i varje facit.
+  Där variabeln heter \(a\) (1.1348, 1.1359, 1.1365) anges termerna därför med ord, ”Här är termerna \(3a\) och
+  1”, och i 1.1360 och 1.1364 heter talen \(x\) och \(y\).
+- Ledtrådar med x², s² och x + y i vanlig text är skrivna som matematik.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (32 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel, och det äldre kvadreringstestet går igenom. Det nya testblocket
+  fallerar på den gamla versionen.
+
+Området `kvadreringsreglerna` är klart: 81 uppgifter, alla omskrivna.
+
+Nästa: `faktorisering`, se nedan.
+
+## `faktorisering`, första delen: 1.44–6.02
+
+Området har 114 uppgifter och görs i fyra delar: 1.44–6.02 (24), 1.1031–1.1131 (26), 1.1433–1.1464 (32) och
+1.1465–1.1496 (32). Byggskript: `tools/bygg-fas5-ma2-faktorisering-a-2026-12-21.py`. Alla 24 uppgifter är
+omskrivna, och alla svar är omräknade och oförändrade.
+
+- Sju uppgifter delade ledtråden ”Leta först efter en gemensam faktor. Kontrollera sedan …”, även när det inte
+  fanns någon gemensam faktor (1.44, 1.53, 1.86). Nu har varje uppgift en egen ledtråd.
+- Steg utan rubrik och svar i fetstil mitt i facit är borta. Konjugatregeln och kvadreringsreglerna står baklänges
+  i rubriken med vad \(a\) och \(b\) är.
+- Den gemensamma faktorn motiveras: vilket tal som delar koefficienterna och att alla termer har \(x\).
+- Nollproduktmetoden ger en rad per faktor i stället för ⇒-kedjor, och ekvationerna har en kontroll.
+- 6.02 har fått en steglista. 1.307 har rubriker i alla tre delar. Delkorten i 1.52, 1.136 och 1.256 har egna
+  ledtrådar och uträkningar.
+- ”Endast svar krävs.” är borttaget ur 1.280. Den har fått formuleringen ”Faktorisera uttrycket fullständigt.” så
+  att den inte blir en kopia av 1.310.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (30 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `faktorisering` 1.1031–1.1131, se nedan.
+
+## `faktorisering`, andra delen: 1.1031–1.1047 och 1.1123–1.1131
+
+Byggskript: `tools/bygg-fas5-ma2-faktorisering-b-2026-12-21.py`. Alla 26 uppgifter är omskrivna, och alla svar är
+omräknade och oförändrade.
+
+- Sju facit hade samma enda rubrik, ”Bryt ut den största gemensamma faktorn”, och en lång rad. Sex facit (1.1037,
+  1.1040, 1.1041, 1.1042, 1.1044, 1.1046) hade inga rubriker alls.
+- Nu säger rubriken vilken faktor som bryts ut och varför: talet som delar koefficienterna och den potens av \(x\)
+  som finns i alla termer. Konjugatregeln och kvadreringsreglerna står baklänges med vad \(a\) och \(b\) är.
+- Nollproduktmetoden ger en rad per faktor i stället för \quad-par, och ekvationerna har en kontroll.
+- Ledtrådar med x i vanlig text är skrivna som matematik.
+- facitgranskning-testet underkände rubriken ”Kontroll” i 1.1124. Den och de ensamma kontrollrubrikerna i 1.70 och
+  1.1037 säger nu vad som kontrolleras.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (26 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `faktorisering` 1.1433–1.1464, se nedan.
+
+## `faktorisering`, tredje delen: 1.1433–1.1464
+
+Byggskript: `tools/bygg-fas5-ma2-faktorisering-c-2026-12-21.py`. Alla 32 uppgifter är omskrivna, och alla svar är
+omräknade och oförändrade.
+
+- Påfyllnaden från 2026-12-10 hade redan regelrubriker. Men nollproduktmetoden stod som långa rader med \quad och
+  ⇒ i tio uppgifter. Nu ger den en rad per faktor.
+- Allmänna rubriker (”Räkna”, ”Lös varje ekvation”, ”Lös den andra ekvationen”, ”Tolkning”) säger nu vad som händer.
+- Ekvationerna avslutas med en kontroll.
+- Elva ledtrådar hade matematik i vanlig text. Den står nu som matematik.
+- I 1.1435, där variabeln heter \(a\), stod regeln \(ab+ac=a(b+c)\) med \(a=3a\). Nu står utbrytningen av
+  \(3a\) med ord.
+- Konjugatregeln skrivs \(a^2-b^2=(a-b)(a+b)\), och svarsraderna har faktorerna i samma ordning som rättSvar.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (32 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel, och det äldre testet `ma2-faktorisering-2026-12-10` går igenom.
+  Det nya testblocket fallerar på den gamla versionen.
+
+Nästa: `faktorisering` 1.1465–1.1496, se nedan.
+
+## `faktorisering`, fjärde delen: 1.1465–1.1496
+
+Byggskript: `tools/bygg-fas5-ma2-faktorisering-d-2026-12-21.py`. Alla 32 uppgifter är omskrivna, och alla svar är
+omräknade och oförändrade.
+
+- Precis som i tredje delen stod nollproduktmetoden som rader med \quad och ⇒. Nu ger den en rad per faktor.
+- Allmänna rubriker (”Räkna”, ”Lös varje ekvation”, ”Jämför koefficienterna”, ett ensamt ”Kontroll”) säger nu vad
+  som händer.
+- Ekvationerna avslutas med en kontroll, och femton ledtrådar skriver matematiken som matematik.
+- I 1.1467 och 1.1495 heter variablerna \(a\) och \(b\), så regeln \(ab+ac=a(b+c)\) krockade. I 1.1495 krockade
+  dessutom \(x^2+px+q\) med polynomet \(p(x)\). Båda förklaras nu med ord.
+- I 1.1494 skrivs pq-formeln nu med \(t\), som är variabeln där.
+- Svarsraderna har faktorerna i samma ordning som rättSvar.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (32 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel, och det äldre testet `ma2-faktorisering-2-2026-12-10` går igenom.
+  Det nya testblocket fallerar på den gamla versionen.
+
+Området `faktorisering` är klart: 114 uppgifter, alla omskrivna. Därmed är alla områden i kapitel 1 klara.
+
+Nästa: kapitel 2, `enkla_andragradsekvationer`, se nedan.
+
+## `enkla_andragradsekvationer`, första delen: 2.01–6.01
+
+Byggskript: `tools/bygg-fas5-ma2-enkla-andragradsekvationer-a-2026-12-22.py`. Området har 70 uppgifter. I den här
+delen är alla 28 omskrivna, och svaren är omräknade och oförändrade.
+
+- Delkorten i 2.04, 2.10, 2.16, 2.41 och 2.50 hade en enda rad utan rubrik, ofta med svaret i fetstil mitt i
+  texten (”\(x(x-9)=0\), alltså \(x=0\) eller \(x=9\)”). De hade heller ingen ledtråd. Nu har de steg med rubriker och
+  egna ledtrådar.
+- Elva uppgifter hade steg utan rubrik (bland annat 2.269, 2.484, 2.727, 2.743 och 2.760). Kvadratrotsmetoden
+  skrevs som ⇒-kedjor med \quad.
+- Nu står metoden i rubriken, till exempel ”Kvadratrotsmetoden med \(x+3\) som det kvadrerade uttrycket”.
+  Plusfallet och minusfallet står på egna rader, och uppgifterna avslutas med en kontroll.
+- Några uppgifter har samma ekvation (\(x^2=49\) i 2.128 och 2.562, \((x^2-5)^2=16\) i 2.727 och 2.743). Deras facit
+  förklarar och kontrollerar på olika sätt.
+- I 2.269 och 2.483 förenklas roten i ett eget steg.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (43 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd, och hela Ma2-sviten går igenom med samma kända fel.
+
+Nästa: `enkla_andragradsekvationer` 2.1129–2.1499, se nedan.
+
+## `enkla_andragradsekvationer`, andra delen: 2.1129–2.1138 och 2.1486–2.1499
+
+Byggskript: `tools/bygg-fas5-ma2-enkla-andragradsekvationer-b-2026-12-22.py`. Alla 24 uppgifter är omskrivna, och
+svaren är omräknade och oförändrade.
+
+- 2.1129–2.1138 hade ⇒-kedjor, \quad och gathered. Sidan, radien, tiden och förändringsfaktorn förkastade den
+  negativa roten inom parentes i en formelrad. Nu står det i ett eget steg eller en mening.
+- Rubrikerna namnger formeln, till exempel ”Cirkelns area: \(A=\pi r^2\), med den nya radien \(r+2\)” och
+  ”Pythagoras sats: \(a^2+b^2=c^2\) med två lika långa kateter”.
+- 2.1486–2.1499 (påfyllnaden 2026-12-08) hade ett ensamt ”Kontroll” som rubrik, aligned och ⇒. Nu har varje
+  uppgift en egen kontroll med en av lösningarna.
+- Svarsraderna säger nu ”eller” om två lösningar, inte ”och”.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (24 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel, också de äldre testerna `ma2-enkla-andragrad-2026-12-08` och
+  `ma2-omgang-6-2026-10-25`.
+
+Nästa: `enkla_andragradsekvationer` 2.1500–2.1517, se nedan.
+
+## `enkla_andragradsekvationer`, sista delen: 2.1500–2.1517
+
+Byggskript: `tools/bygg-fas5-ma2-enkla-andragradsekvationer-c-2026-12-22.py`. Alla 18 uppgifter är omskrivna, och
+svaren är omräknade och oförändrade.
+
+- Facit hade aligned-block, ⇒ och \quad. Det fanns allmänna rubriker som ”Lös båda”, ”Två värden”, ”Alla
+  lösningar” och ett ensamt ”Kontroll”. Nu står uträkningen en rad i taget under en rubrik för just uppgiften.
+- Uppgifter med en exakt lösning avslutas med en kontroll. 2.1501, 2.1507 och 2.1510 slutar i stället med ett
+  närmevärde.
+- I 2.1516 står pq-formeln i rubriken, med normalformen \(k^2-k-6=0\) först.
+- Svarsraderna säger ”eller” om två lösningar.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (18 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel, också `ma2-enkla-andragrad-2026-12-08` och `pq-formeln-2026-11-06`.
+
+Området `enkla_andragradsekvationer` är klart: 70 uppgifter, alla omskrivna.
+
+Nästa: `nollproduktmetoden`, se nedan.
+
+## `nollproduktmetoden`, första delen: 2.122–2.762
+
+Byggskript: `tools/bygg-fas5-ma2-nollproduktmetoden-a-2026-12-22.py`. Området har 66 uppgifter. I den här delen är
+alla 22 omskrivna, och svaren är omräknade och oförändrade.
+
+- Många facit var en enda rad utan rubrik med en ⇒-kedja. Delkorten i 2.123 och 2.256 visade bara den faktoriserade
+  ekvationen utan att lösa den, och inget delkort hade en ledtråd. Nu står nollproduktmetoden i en rubrik och ger en
+  rad per faktor, utbrytningen och konjugatregeln har egna steg, och delkorten har egna ledtrådar.
+- I 2.127, 2.729, 2.749 och 2.750 delar någon med \(x\) eller med en parentes. Där förklarar ett eget steg vilken
+  lösning som försvinner.
+- 2.761 förklarar fallen \(a\lt0\), \(a=0\) och \(a\gt0\) i ett steg i stället för i en punktlista.
+- ”Endast svar krävs.” är borttaget ur 2.762.
+- Ekvationen i 2.729 står på två rader så att den får plats på mobilen.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (38 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel, också `ma2-nollprodukt-2026-12-08`.
+
+Nästa: `nollproduktmetoden` 2.1139–2.1335, se nedan.
+
+## `nollproduktmetoden`, andra delen: 2.1139–2.1148, 2.1235–2.1236 och 2.1326–2.1335
+
+Byggskript: `tools/bygg-fas5-ma2-nollproduktmetoden-b-2026-12-22.py`. Alla 22 uppgifter är omskrivna, och svaren är
+omräknade och oförändrade.
+
+- Facit hade aligned-block med ⇒ och \quad-rader. Flera rubriker var allmänna: ”Nollproduktmetoden” utan regel,
+  ”Lös varje enkel ekvation”, ”Tolka lösningarna” och ett ensamt ”Kontroll”.
+- Nu ger nollproduktmetoden en rad per faktor. En mening förklarar varför \(x=0\) förkastas i 2.1145 och vad
+  \(t=0\) betyder i 2.1144 och 2.1332.
+- Svarsraderna säger ”eller” om lösningar. 2.1140 skrev tidigare \(\pm2\).
+- Figuren i facit till 2.1236 står kvar.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (22 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel, också `ma2-nollprodukt-2026-12-08` och `a-uppgifter-ma2c-2026-12-07`.
+
+Nästa: `nollproduktmetoden` 2.1336–2.1357, se nedan.
+
+## `nollproduktmetoden`, sista delen: 2.1336–2.1357
+
+Byggskript: `tools/bygg-fas5-ma2-nollproduktmetoden-c-2026-12-22.py`. Alla 22 uppgifter är omskrivna, och svaren är
+omräknade och oförändrade.
+
+- Påfyllnaden 2026-12-08 hade aligned-block med ⇒ i nästan varje facit. Den hade också samma rubrik överallt
+  (”Nollproduktmetoden: \(A\cdot B=0\) ger …”), följd av lösningarna i löptext.
+- Allmänna rubriker som ”Kontroll”, ”Slutsats” och ”Läs av nollställena” säger nu vad steget gör.
+- Nollproduktmetoden ger en rad per faktor, och varje beräkning står en rad i taget.
+- Svarsraderna säger ”eller”.
+- 2.1356 har fått ett exempel (\(a=4\)) på ett värde som ger tre lösningar.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (22 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel.
+
+Området `nollproduktmetoden` är klart: 66 uppgifter, alla omskrivna.
+
+Nästa: `kvadratkomplettering`, se nedan.
+
+## `kvadratkomplettering`, första delen: 2.19–2.755
+
+Byggskript: `tools/bygg-fas5-ma2-kvadratkomplettering-a-2026-12-22.py`. Området har 72 uppgifter. I den här delen är
+alla 22 omskrivna, och svaren är omräknade och oförändrade.
+
+Vad som var fel:
+- Hälften av facit hade steg utan rubrik.
+- 2.376 och 2.449 slutade mitt i en mening, utan uträkning.
+- 2.71, 2.88 och 2.195 hade inga steg alls.
+- Fyra uppgifter hade samma facit: den allmänna regeln och en enda lång rad.
+
+Vad som ändrades:
+- Varje facit börjar med kvadreringsregeln för uppgiftens halva \(x\)-koefficient, till exempel
+  ”\((x-3)^2=x^2-6x+9\)”. Konstanten justeras i ett eget steg.
+- Facit slutar med en kontroll eller med vad formen visar, till exempel minsta värde eller symmetrilinje.
+- 2.19 och 2.376 har samma uttryck. Den ena kontrollerar svaret genom att utveckla, den andra läser av minsta värdet.
+- Delkorten i 2.718 har nu steg med rubriker och egna ledtrådar.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (28 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det gäller också `ma2-kvadratkomplettering-2026-12-09`,
+  `ma2-pq-runda3-2026-11-04` och `ma2-omgang-2-2026-10-24`.
+
+Nästa: `kvadratkomplettering` 2.1000–2.1234, se nedan.
+
+## `kvadratkomplettering`, andra delen: 2.1000–2.1011 och 2.1229–2.1234
+
+Byggskript: `tools/bygg-fas5-ma2-kvadratkomplettering-b-2026-12-22.py`. Alla 18 uppgifter är omskrivna, och svaren
+är omräknade och oförändrade.
+
+- Sex facit bestod av den allmänna regeln \(x^2+bx+c=\left(x+\frac b2\right)^2-\ldots\) och en enda lång rad.
+- 2.1010 hade fyra formelrader utan rubrik.
+- 2.1002, 2.1007 och 2.1008 hade ⇒ och \qquad, och 2.1229–2.1234 hade gathered-block.
+- Nu visar rubriken kvadreringsregeln för uppgiftens egen halva \(x\)-koefficient. Konstanten justeras i ett eget
+  steg, och varje beräkning står på en egen rad.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (18 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel, också `ma2-niva3-tunna-2026-10-26` och `ma2-omgang-2-2026-10-24`.
+
+Nästa: `kvadratkomplettering` 2.1582–2.1613, se nedan.
+
+## `kvadratkomplettering`, sista delen: 2.1582–2.1613
+
+Byggskript: `tools/bygg-fas5-ma2-kvadratkomplettering-c-2026-12-22.py`. Alla 32 uppgifter är omskrivna, och svaren
+är omräknade och oförändrade.
+
+Vad som var fel:
+- Femton facit hade samma rubrik, den allmänna regeln \(x^2+bx=\left(x+\frac b2\right)^2-\ldots\). I 2.1600 heter
+  uppgiftens egen okända också \(b\).
+- Facit hade aligned-block, ⇒ och \quad.
+- Flera rubriker var allmänna: ”Jämför”, ”Kontroll”, ”Lös båda”, ”Minimipunkten” och ”Största arean”.
+- Svarsraderna för ekvationer skrev ”och” mellan lösningarna.
+
+Vad som ändrades:
+- Rubriken visar kvadreringsregeln för uppgiftens egen halva \(x\)-koefficient.
+- Varje beräkning står på en egen rad.
+- Sista steget säger vad formen visar.
+- Svarsraderna skriver ”eller” mellan lösningarna.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (32 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel, också `ma2-kvadratkomplettering-2026-12-09`.
+
+Området `kvadratkomplettering` är klart: 72 uppgifter, alla omskrivna.
+
+Nästa: `losningsformel_andragrad`, se nedan.
+
+## `losningsformel_andragrad`, första delen: 2.02–2.766
+
+Byggskript: `tools/bygg-fas5-ma2-losningsformel-a-2026-12-22.py`. Området har 79 uppgifter. I den här delen är alla
+29 omskrivna, och svaren är omräknade och oförändrade. Svarsraderna följer `rättSvar`.
+
+Vad som var fel:
+- Tretton facit hade lösa stycken utan rubrik, ofta med pq-formeln insatt och förenklad på en enda rad.
+- Andra facit hade aligned-block, ⇒, \qquad och \Leftrightarrow.
+- Delkorten i 2.89, 2.121, 2.130 och 2.171 saknade ledtrådar, och några delfacit saknade steg.
+- Ledtråden i 2.43 hade trasig matematik.
+- Uppgiftstexten i 2.730 hade en rad som var för bred på mobil.
+
+Vad som ändrades:
+- Varje facit följer samma gång. Först avläses \(p\) och \(q\) under rubriken med pq-formeln. Sedan sätts de in
+  under rubriken ”Sätt in p och q: \(-\frac{p}{2}=\ldots\)”, en rad i taget, och de två fallen räknas var för sig.
+- Uppgifter med samma ekvation skiljs åt. 2.169 har en kontroll, och 2.89 c har ingen. 2.170 räknas i bråk och
+  2.744 i decimaltal.
+- 2.730 prövar varje gemensam lösning i ett eget steg.
+- 2.732 visar villkoret för dubbelrot.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (41 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det gäller också `ma2-pq-metod-2026-11-04`,
+  `ma2-pq-runda2-2026-11-04` och `ma2-pq-runda3-2026-11-04`.
+
+Nästa: `losningsformel_andragrad` 2.1012–2.1222, se nedan.
+
+## `losningsformel_andragrad`, andra delen: 2.1012–2.1023 och 2.1217–2.1222
+
+Byggskript: `tools/bygg-fas5-ma2-losningsformel-b-2026-12-22.py`. Alla 18 uppgifter är omskrivna, och svaren är
+omräknade och oförändrade.
+
+Vad som var fel:
+- Sju facit var bara formelrader utan rubriker.
+- 2.1012, 2.1014 och 2.1017 hade bara ett steg eller använde ⇒.
+- 2.1217, 2.1220 och 2.1222 hade gathered-block.
+- Fem ledtrådar var samma rad, bara pq-formeln.
+- 2.1014 skrev x² utan matematikläge.
+- Uppgiftstexten i 2.1221 hade en rad som var för bred på mobil.
+
+Vad som ändrades:
+- Facit följer samma gång som i första delen.
+- Ledtrådarna är skrivna för varje uppgift.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (18 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel, också `ma2-omgang-2-2026-10-24` och `ma2-niva3-tunna-2026-10-26`.
+
+Nästa: `losningsformel_andragrad` 2.1870–2.1901, se nedan.
+
+## `losningsformel_andragrad`, sista delen: 2.1870–2.1901
+
+Byggskript: `tools/bygg-fas5-ma2-losningsformel-c-2026-12-22.py`. Alla 32 uppgifter är omskrivna, och svaren är
+omräknade och oförändrade.
+
+Vad som var fel:
+- Påfyllnaden 2026-12-09 hade långa rubriker där normalform, \(p\), \(q\) och hela pq-formeln stod i samma mening.
+- Båda lösningarna räknades ut i samma rad med ⇒.
+- Flera facit hade aligned-block och allmänna rubriker som ”Två lösningar” och ”Räkna klart”.
+- Tre ledtrådar skrev \(x\) och \(x^2\) utan matematikläge.
+
+Vad som ändrades:
+- \(p\) och \(q\) står i ett eget steg.
+- Pq-formeln står i rubriken för insättningen, och insättningen görs en rad i taget.
+- De två fallen räknas var för sig.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (32 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel, också `ma2-losningsformel-2026-12-09`.
+
+Området `losningsformel_andragrad` är klart: 79 uppgifter, alla omskrivna.
+
+Nästa: `mer_om_andragradsekvationer`, se nedan.
+
+## `mer_om_andragradsekvationer`, första delen: 2.30–2.486
+
+Byggskript: `tools/bygg-fas5-ma2-mer-andragrad-a-2026-12-22.py`. Området har 71 uppgifter. I den här delen är alla
+13 omskrivna, och svaren är omräknade och oförändrade.
+
+Vad som var fel:
+- Nio facit var lösa stycken utan rubriker.
+- Flera facit slutade innan värdet hade räknats ut. 2.103 visade två kvadrater men aldrig \(a\), och 2.159 kom
+  aldrig fram till \(a=12\).
+- 2.164 och 2.485 hade aligned-block med ⇒.
+- Fyra uppgifter om exakt en lösning hade nästan samma facit.
+
+Vad som ändrades:
+- Uppgifterna om exakt en lösning löses nu på tre sätt: med kvadreringsregeln (2.103), med rotuttrycket i
+  pq-formeln (2.131, 2.246 och 2.450) och med kvadratkomplettering (2.168 och 2.486).
+- 2.62 och 2.451 har samma faktorpar men kontrolleras på olika sätt.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (13 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det gäller också `ma2-mer-andragrad-2026-12-08`,
+  `ma2-pq-runda3-2026-11-04` och `ma2-felrapporter-2026-11-05-2156`.
+
+Nästa: `mer_om_andragradsekvationer` 2.487–6.20, se nedan.
+
+## `mer_om_andragradsekvationer`, andra delen: 2.487–6.20
+
+Byggskript: `tools/bygg-fas5-ma2-mer-andragrad-b-2026-12-22.py`. Alla 13 uppgifter är omskrivna, och svaren är
+omräknade och oförändrade.
+
+Vad som var fel:
+- Sju facit saknade rubriker eller bestod av en enda mening.
+- 2.630 räknade ut den gemensamma ekvationen före delarna, så delkorten saknade den.
+- Fem facit hade aligned-block och ⇒.
+- Delkorten i 2.630 saknade ledtrådar.
+
+Vad som ändrades:
+- Varje del har egna steg med rubriker.
+- 2.692 visar tre metoder: kvadratrotsmetoden, att bryta ut \(x\) och pq-formeln.
+- Delkorten i 2.630 har egna ledtrådar.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (18 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det gäller också `ma2-pq-metod-2026-11-04` och
+  `ma2-pq-runda3-2026-11-04`; där finns rubrikerna ”Pq-formeln”, ”Sätt in p och q” och ”Bryt ut den gemensamma
+  faktorn” kvar.
+
+Nästa: `mer_om_andragradsekvationer` 2.1036–2.1048, se nedan.
+
+## `mer_om_andragradsekvationer`, tredje delen: 2.1036–2.1048
+
+Byggskript: `tools/bygg-fas5-ma2-mer-andragrad-c-2026-12-22.py`. Alla 13 uppgifter är omskrivna, och svaren är
+omräknade och oförändrade.
+
+Vad som var fel:
+- Sju facit var formelrader utan rubriker.
+- Fyra facit hade ett eller två steg med ⇒.
+
+Vad som ändrades:
+- Varje steg har en rubrik som säger vad som görs.
+- Antalet lösningar avgörs av talet under rottecknet eller av skärningarna i figuren.
+- 2.1038 och 2.1039 får en algebraisk kontroll av det som läses av i grafen.
+- Ledtråden i 2.1039 skriver nu \(x\) i matematikläge.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (13 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel.
+
+Nästa: `mer_om_andragradsekvationer` 2.1518–2.1549, se nedan.
+
+## `mer_om_andragradsekvationer`, sista delen: 2.1518–2.1549 (området klart)
+
+Byggskript: `tools/bygg-fas5-ma2-mer-andragrad-d-2026-12-22.py`. Alla 32 uppgifter är omskrivna, och svaren är
+omräknade och oförändrade.
+
+Vad som var fel:
+- Korten från 2026-12-08 hade redan steglistor, men 24 hade aligned-block, ⇒ eller ⇔.
+- Flera rubriker var allmänna: ”Kontroll”, ”Lös båda”, ”Två tal”, ”Tolka”, ”Båda går”, ”Alla lösningar” och
+  ”Gränsfallen”.
+
+Vad som ändrades:
+- En beräkning per rad.
+- Rubriker som säger vad som görs i just den uppgiften.
+- Kontroller som visar vilken ekvation som prövas.
+- ”eller” mellan lösningarna i svarsraderna.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (32 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel.
+
+Området har 71 uppgifter, och alla är omskrivna i fas 5.
+
+Nästa: `samband_roter_koefficienter`, se nedan.
+
+## `samband_roter_koefficienter`, första delen: 2.22–2.756
+
+Området har 68 uppgifter. Den här delen omfattar 18 av dem: 2.22, 2.33, 2.63, 2.75, 2.104, 2.114, 2.135, 2.154,
+2.163, 2.272, 2.489, 2.490, 2.491, 2.492, 2.610, 2.719, 2.720 och 2.756. Byggskript:
+`tools/bygg-fas5-ma2-samband-a-2026-12-22.py`. Svaren är omräknade och oförändrade.
+
+Vad som var fel:
+- Tolv facit var löpande stycken utan rubriker, flera med ⇒ och fet text.
+- 2.154 slutade mitt i en mening.
+- Delfacit b i 2.756 kontrollerade svaret i a.
+
+Vad som ändrades:
+- Varje steg har en rubrik som säger vilket samband som används: faktorerna \((x-r)(x-s)\), rötternas summa
+  \(-p\) eller produkten \(q\).
+- Uppgifter med samma rötter löses på olika sätt:
+  - 2.114 med symmetri kring medelvärdet;
+  - 2.492 med summa och skillnad;
+  - 2.135 och 2.610 med faktorer respektive summa och produkt.
+- 2.154 visar \(f(m+h)=f(m-h)\) steg för steg.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (18 kort).
+- Alla kort visades på mobil och dator. Breda rader i 2.22, 2.154 och 2.610 delades.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel.
+
+Nästa: `samband_roter_koefficienter` 2.792–2.1035, se nedan.
+
+## `samband_roter_koefficienter`, andra delen: 2.792–2.1035
+
+Byggskript: `tools/bygg-fas5-ma2-samband-b-2026-12-22.py`. Alla 18 uppgifter är omskrivna, och svaren är
+omräknade och oförändrade.
+
+Vad som var fel:
+- Sex facit (2.792–2.797) var stycken utan steglista.
+- 2.1033 och 2.1035 hade formelrader utan rubriker.
+- Sex facit inledde med samma allmänna rubrik om både summa och produkt, också när bara den ena behövs.
+- Fyra facit hade rubriken ”Multiplicera varje term …” ordagrant.
+
+Vad som ändrades:
+- Rubrikerna är skrivna för varje uppgift, och bara det samband som används står i rubriken.
+- Teckenresonemangen i 2.795 och 2.1035 står steg för steg.
+- 2.1029 förklarar varför summan blir ett heltal fast rötterna inte är det.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (18 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel.
+
+Nästa: `samband_roter_koefficienter` 2.1358–2.1389, se nedan.
+
+## `samband_roter_koefficienter`, sista delen: 2.1358–2.1389 (området klart)
+
+Byggskript: `tools/bygg-fas5-ma2-samband-c-2026-12-22.py`. Alla 32 uppgifter är omskrivna, och svaren är omräknade
+och oförändrade.
+
+Vad som var fel:
+- 26 kort inledde med samma rubrik om både summa och produkt, också när bara det ena sambandet används.
+- 19 kort hade aligned-block med ⇒.
+- Flera kort slutade med allmänna rubriker: ”Kontroll”, ”Slutsats”, ”Sätt in”, ”Tolkning” eller ”Den nya
+  ekvationen”.
+
+Vad som ändrades:
+- Bara det samband som används står i rubriken, med talen från uppgiften.
+- Varje beräkning står på en egen rad.
+- Kontrollerna säger vad som prövas.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (32 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel.
+
+Området har 68 uppgifter, och alla är omskrivna i fas 5.
+
+Nästa: `andragradsekvationer_tillampningar`, se nedan.
+
+## `andragradsekvationer_tillampningar`, första delen: 2.21–2.288
+
+Området har 75 uppgifter. Den här delen omfattar 14 av dem: 2.21, 2.32, 2.34, 2.61, 2.73, 2.102, 2.113, 2.138, 2.152,
+2.284, 2.285, 2.286, 2.287 och 2.288. Byggskript: `tools/bygg-fas5-ma2-tillampningar-a-2026-12-22.py`. Svaren är
+omräknade och oförändrade.
+
+Vad som var fel:
+- Åtta facit var löpande stycken utan rubriker, med pq-formeln i fet stil och ⇒ i kedjor.
+- Sex facit hade aligned-block och rubriker som ”Beräkna båda rötterna”.
+- 2.21 och 2.61 visade aldrig den förkastade roten.
+
+Vad som ändrades:
+- Varje modell har ett eget steg med figurens mått i rubriken.
+- Den förkastade roten prövas mot situationen, och svaret kontrolleras mot villkoren.
+- 2.286 löses med summa och produkt av sidorna i stället för en bråkekvation.
+- Ledtrådarna i 2.21, 2.34, 2.287 och 2.288 skriver matematik i matematikläge.
+- Rubrikerna ”Pq-formeln” och ”Sätt in p och q”, som de äldre pq-testerna kräver, står kvar. I 2.32 står också
+  ”pq-formeln” (`pq-formeln-2026-11-06`).
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (14 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel.
+
+Nästa: `andragradsekvationer_tillampningar` 2.289–6.19, se nedan.
+
+## `andragradsekvationer_tillampningar`, andra delen: 2.289–6.19
+
+Den här delen omfattar 16 uppgifter: 2.289, 2.290, 2.291, 2.292, 2.342, 2.488, 2.501, 2.502, 2.503, 2.570, 2.704,
+6.19 och delkortsuppgifterna 2.706, 2.709, 2.716 och 2.717. Byggskript:
+`tools/bygg-fas5-ma2-tillampningar-b-2026-12-22.py`.
+
+Vad som var fel:
+- Faciten var löpande stycken eller hade aligned-block, ⇒ och pq-formeln i fet stil.
+- Rubrikerna var allmänna, till exempel ”Beräkna båda rötterna”.
+- Svaren innehöll ”ungefär”, och ledtrådarna skrev x utan matematikläge.
+
+Vad som ändrades:
+- Varje modell har ett eget steg, och den förkastade roten prövas mot situationen.
+- 2.292 löses med kvadratkomplettering och 2.503 med sambandet mellan rötter och koefficienter. Då får uppgifterna
+  med samma ekvation olika facit.
+- 2.704 visar också hur rötterna läses av i GeoGebra.
+- 2.717 a anger två decimaler, som `kgInstruktion` kräver.
+- 2.569 var redan skriven enligt mallen och lämnades orörd.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (24 kort).
+- Den breda raden i 2.716 a är delad. Inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel.
+
+Nästa: `andragradsekvationer_tillampningar` 2.1073–2.1084, se nedan.
+
+## `andragradsekvationer_tillampningar`, tredje delen: 2.1073–2.1084
+
+Den här delen omfattar 12 uppgifter (`tools/bygg-fas5-ma2-tillampningar-c-2026-12-22.py`).
+
+Vad som var fel:
+- Åtta facit var formelrader utan rubriker, och ”förkastas” stod inom parentes på samma rad som roten.
+- De övriga hade ⇒ och \quad.
+
+Vad som ändrades:
+- Modell, lösning och prövning av roten står nu i egna steg.
+- Metoderna varierar: kvadratrotsmetoden i fyra uppgifter, kvadratkomplettering (2.1074), nollproduktmetoden
+  (2.1080, 2.1083) och pq-formeln i fyra uppgifter.
+- Alla ledtrådar skriver matematik i matematikläge.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `andragradsekvationer_tillampningar` 2.1742–2.1773, se nedan.
+
+## `andragradsekvationer_tillampningar`, fjärde delen: 2.1742–2.1757
+
+Den här delen omfattar 16 uppgifter från påfyllnaden 2026-12-09 (`tools/bygg-fas5-ma2-tillampningar-d-2026-12-22.py`).
+
+Vad som var fel:
+- Uppgifterna hade redan rubriker, men räkningarna stod i aligned-block, med ⇒ och \quad.
+- Rubrikerna var allmänna, till exempel ”Ställ upp och skriv i normalform”.
+
+Vad som ändrades:
+- En räkning per rad.
+- Rubriker som beskriver steget.
+- Roten som inte passar prövas i ett eget steg.
+- 2.1754 faktoriseras och 2.1756 löses med kvadratkomplettering; ledtråden i 2.1754 är ändrad efter det nya facit.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och områdets eget
+test från 2026-12-09 går igenom.
+
+Nästa: `andragradsekvationer_tillampningar` 2.1758–2.1773, se nedan.
+
+## `andragradsekvationer_tillampningar`, femte delen: 2.1758–2.1773 (området klart)
+
+Den här delen omfattar 16 uppgifter (`tools/bygg-fas5-ma2-tillampningar-e-2026-12-22.py`).
+
+Vad som ändrades:
+- En räkning per rad, inga aligned eller ⇒ och rubriker som beskriver steget.
+- Den förkastade roten prövas i ett eget steg.
+- 2.1760 och 2.1767 faktoriseras.
+- 2.1763 löses med kvadratkomplettering och 2.1765 med summa och produkt av kateterna.
+
+Området har nu 75 uppgifter. Ingen har aligned, ⇒, pq-formeln i fet stil eller ”ungefär”. 2.569 var redan
+skriven enligt mallen.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och områdets test
+från 2026-12-09 går igenom.
+
+Nästa: `rotekvationer`, se nedan.
+
+## `rotekvationer`, första delen: 2.18–2.516
+
+Området har 78 uppgifter. Den här delen omfattar 19 av dem: 2.18, 2.29, 2.38, 2.59, 2.70, 2.78, 2.97, 2.111,
+2.118, 2.251, 2.268, 2.283, 2.472, 2.473, 2.474, 2.475, 2.476, 2.515 och 2.516. Byggskript:
+`tools/bygg-fas5-ma2-rotekvationer-a-2026-12-22.py`. Svaren är omräknade och oförändrade.
+
+Vad som var fel:
+- Tretton facit var löpande stycken med ⇒ och ”alltså”.
+- Prövningen stod som ”båda värdena uppfyller ursprungsekvationen” utan siffror.
+- 2.515 hoppade över räkningen.
+- 2.29 påstod den andra roten \(1-3a\) utan motivering.
+
+Vad som ändrades:
+- Villkor, kvadrering, lösning och prövning står i egna steg, och prövningen visas med siffror för varje rot.
+- Metoderna varierar: 2.97 och 2.473 bryter ut \(x\), 2.476 använder kvadratrotsmetoden och 2.29 rötternas
+  summa.
+- Ledtrådarna i 2.29, 2.118, 2.475, 2.515 och 2.516 är förtydligade.
+
+För beslut: 2.38 och 2.251 är exakt samma uppgift (\(\sqrt{x+5}=x-1\)). De fick olika facit, men en av dem bör
+få nya tal eller tas bort. Båda ingår i `ma2-pq-runda2-2026-11-04`.
+
+Kontroller:
+- KG 0 fel (21 kort).
+- De breda raderna i 2.515 är delade.
+- Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `rotekvationer` 2.604–6.13, se nedan.
+
+## `rotekvationer`, andra delen: 2.604–6.13 och 2.1119–2.1128
+
+Den här delen omfattar 17 uppgifter (`tools/bygg-fas5-ma2-rotekvationer-b-2026-12-22.py`).
+
+Vad som var fel:
+- 2.624, 2.722 och 2.767 hade löpande stycken med ⇔, ”alltså” och ”dvs.”.
+- 2.624 inleddes med ”Idé.” utanför stegen.
+- 2.1119–2.1128 hade ⇒, prövning i ord och ”Ungefär” i svaren.
+
+Vad som ändrades:
+- Att isolera roten, kvadrera, lösa och pröva står i egna steg, och varje rot prövas med siffror.
+- 2.722 och 2.1124 faktoriseras.
+- 2.1127 och 2.1128 svarar med ”cirka”.
+- 2.624 har breda rader delade för mobil.
+
+För beslut: 2.722 och 2.475 har samma ekvation (\(\sqrt{2x+3}=x\)). De har olika frågeform och olika facit.
+
+Kontroller: KG 0 fel (19 kort) och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `rotekvationer` 2.1207–2.1216 och 2.1838–2.1869, se nedan.
+
+## `rotekvationer`, tredje delen: 2.1207–2.1216 och 2.1838–2.1849
+
+Den här delen omfattar 22 enkla rotekvationer (`tools/bygg-fas5-ma2-rotekvationer-c-2026-12-22.py`).
+
+Vad som var fel:
+- 2.1207–2.1213 saknade prövning.
+- 2.1215 hade ⇒ och gathered.
+- 2.1838–2.1849 hade samma mallrubrik med ⇒ i nästan varje facit.
+
+Vad som ändrades:
+- Facit har egna steg för att isolera roten, kvadrera, lösa och pröva med siffror.
+- Rubrikerna är skrivna för varje uppgift.
+- 2.1215 löses med \(t=\sqrt{x}\), så att ingen falsk rot uppstår.
+- 2.1216 svarar med ”cirka”.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och områdets test
+från 2026-12-09 går igenom.
+
+Nästa: `rotekvationer` 2.1850–2.1869, se nedan.
+
+## `rotekvationer`, fjärde delen: 2.1850–2.1869 (området klart)
+
+Den här delen omfattar 20 uppgifter (`tools/bygg-fas5-ma2-rotekvationer-d-2026-12-22.py`).
+
+Vad som var fel:
+- Mallrubriken \(\sqrt{A}=B\Rightarrow A=B^2\) stod i nästan varje facit.
+- Räkningarna stod i aligned-block.
+- Prövningen saknades i tio av uppgifterna.
+
+Vad som ändrades:
+- Facit har egna steg för att isolera roten, kvadrera, lösa och pröva med siffror, med rubriker för varje uppgift.
+- 2.1866 löses med kvadratrotsmetoden, och 2.1865 och 2.1867 med variabelbyte.
+- ”pq-formeln” står kvar i 2.1860, 2.1867 och 2.1869.
+
+Området har 78 uppgifter, alla omskrivna. Ingen har ⇒, ⇔, aligned, gathered eller ”ungefär”.
+
+För beslut:
+- 2.38 och 2.251 är exakt samma uppgift.
+- 2.475 och 2.722 har samma ekvation.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `funktionsskrivsatt_rep`, se nedan.
+
+## `funktionsskrivsatt_rep`, första delen: 2.20–2.209
+
+Den här delen omfattar 14 uppgifter (`tools/bygg-fas5-ma2-funktioner-a-2026-12-22.py`). Området har 82 uppgifter,
+och många av dem har delkort.
+
+Vad som var fel:
+- Flera facit var löpande stycken utan rubriker.
+- Andra var en enda rad med ⇒-kedjor.
+- Tre delkort hade bara en svarsrad.
+
+Vad som ändrades:
+- Facit har numrerade steg med rubriker för uppgiften och en räkning per rad.
+- Graferna är avlästa i figurerna (2.20: \(f(x)=x+1\) och \(g(x)=-x+5\); 2.176: brytpunkterna \((-4,2)\),
+  \((-2,0)\), \((1,3)\) och \((4,0)\)).
+- ”dessutom” i 2.60 och ”alltså” i ledtråden till 2.175 är borta.
+- 2.20 har egna ledtrådar i delkorten.
+- 2.206 har tre delar i huvudfacit men bara två delkort, eftersom c är en förklaring.
+
+Svaren är omräknade och oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `funktionsskrivsatt_rep` 2.210–2.399, se nedan.
+
+## `funktionsskrivsatt_rep`, andra delen: 2.210–2.393
+
+Den här delen omfattar 15 uppgifter (`tools/bygg-fas5-ma2-funktioner-b-2026-12-22.py`).
+
+Vad som var fel:
+- 2.210–2.384 och 2.391 hade stycken eller ⇒-kedjor utan rubriker.
+- 2.385–2.393 hade rubriker, men matematiken stod som vanlig text, med ”vågräta”, ”alltså” och ⇒.
+
+Vad som ändrades:
+- Facit har steg med rubriker för uppgiften och formler i matematikläge.
+- Graferna är avlästa i figurerna: \(x^2-2\), \(|x|+1\), \(H\) med toppen \((3,5)\) och \((x-1)^2+1\).
+- 2.383 förklaras med symmetrin kring \(x=1\).
+- Texterna till 2.212 och 2.389 är språkligt omskrivna.
+- Ledtrådarna i 2.385 och 2.387 har formler i matematikläge och använder axlarnas namn.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `funktionsskrivsatt_rep` 2.394–2.439, se nedan.
+
+## `funktionsskrivsatt_rep`, tredje delen: 2.394–2.407
+
+Den här delen omfattar 14 uppgifter (`tools/bygg-fas5-ma2-funktioner-c-2026-12-22.py`).
+
+Vad som var fel:
+- Raderna innehöll ⇒.
+- Flera facit var stycken utan rubriker.
+- I andra stod matematiken som vanlig text.
+- Delkorten i 2.407 saknade ledtrådar.
+
+Vad som ändrades:
+- Facit har steg med rubriker för uppgiften och formler i matematikläge.
+- Alla delkort har ledtrådar utan ”vågrätt” och ”lodrätt”.
+- Graferna är avlästa i figurerna: \(4-x\), \(x+1\), \(|x|-1\), \(4-2x\) och \(|x-1|+1\).
+- ”Dessutom” är borta ur 2.397 och 2.407, också ur delkortet 2.407a.
+- 2.395 har tre delar i huvudfacit men två delkort, eftersom c är en förklaring.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `funktionsskrivsatt_rep` 2.408–2.439 och 2.530–2.593, se nedan.
+
+## `funktionsskrivsatt_rep`, fjärde delen: 2.408–2.421
+
+Den här delen omfattar 14 uppgifter (`tools/bygg-fas5-ma2-funktioner-d-2026-12-22.py`).
+
+Vad som var fel:
+- Fyra facit var stycken utan rubriker.
+- I 2.409 bröts en mening mitt i ”kl. 07.30”.
+- I övriga stod matematiken som vanlig text, med ”vågrät”, ”Alltså” och ⇒.
+- Flera delkortsledtrådar hade ”nivån y = 2” och liknande.
+
+Vad som ändrades:
+- Facit har steg med rubriker för uppgiften och formler i matematikläge.
+- Alla delkort har nya ledtrådar.
+- Graferna är avlästa i figurerna (2.411, 2.414, 2.415, 2.416, 2.420 och 2.421).
+- ”Dessutom” i 2.417 är borta, och 4/3 i 2.419 står som bråk.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `funktionsskrivsatt_rep` 2.422–2.439 och 2.530–2.593, se nedan.
+
+## `funktionsskrivsatt_rep`, femte delen: 2.422–2.431
+
+Den här delen omfattar 10 uppgifter (`tools/bygg-fas5-ma2-funktioner-e-2026-12-22.py`).
+
+Vad som var fel:
+- 2.423 var ett stycke utan rubriker.
+- I övriga stod matematiken som vanlig text, med ”vågräta”, ”lodräta” och ”Alltså”.
+- 2.426 hade ⇒.
+
+Vad som ändrades:
+- Facit har steg med rubriker för uppgiften och formler i matematikläge.
+- Delkorten har nya ledtrådar.
+- Graferna är avlästa i figurerna (2.423, 2.425, 2.427, 2.429, 2.430 och 2.431).
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `funktionsskrivsatt_rep` 2.432–2.439 och 2.530–2.593, se nedan.
+
+## `funktionsskrivsatt_rep`, sjätte delen: 2.432–2.439 och 2.530–2.593 (området klart)
+
+Den här delen omfattar 15 uppgifter (`tools/bygg-fas5-ma2-funktioner-f-2026-12-22.py`).
+
+Vad som var fel:
+- Rubrikerna var mallfraser som återkom i många kort.
+- Matematiken stod som vanlig text, med ”vågrät”, ”lodrät” och ⇒.
+- 2.436 saknade ledtrådar i delkorten.
+
+Vad som ändrades:
+- Facit har egna rubriker för uppgiften och formler i matematikläge.
+- Graferna i 2.434, 2.437 och 2.439 är avlästa i figurerna.
+- 2.550 och 2.592 är lika uppgifter och löses därför på olika sätt: baklänges och med en ekvation.
+
+Området har 82 uppgifter, alla omskrivna. Inga har ⇒, aligned, ”vågrät”, ”lodrät”, ”alltså” eller formler som vanlig
+text.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `andragradsfunktioner`, se nedan.
+
+## `andragradsfunktioner`, första delen: 2.05–2.296
+
+Den här delen omfattar 14 uppgifter (`tools/bygg-fas5-ma2-andragradsfunktioner-a-2026-12-22.py`). Området har
+74 uppgifter.
+
+Vad som var fel:
+- Facit var stycken utan rubriker, aligned-block med flera led i samma ruta, ⇒-kedjor och ”Alltså”.
+
+Vad som ändrades:
+- Facit har steg med rubriker för uppgiften och en räkning per rad.
+- 2.48 och 2.148 har nya ledtrådar i delkorten.
+- 2.74 och 2.147 har en kontroll av tecknet på \(a\).
+- 2.294 har en kontroll med \(a=9\).
+
+De äldre testernas krav står kvar:
+- pq-formeln med exakt \(p\) och \(q\) i 2.05 och 2.245.
+- Symmetrilinjen bestäms med \(x=-\frac{b}{2a}\) i 2.05b.
+- Ingen pq-formel i 2.40 och 2.147.
+- Ledtrådar i matematikläge.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `andragradsfunktioner` 2.297–2.724 och 6.16, se nedan.
+
+## `andragradsfunktioner`, andra delen: 2.297–2.724 och 6.16
+
+Den här delen omfattar 16 uppgifter (`tools/bygg-fas5-ma2-andragradsfunktioner-b-2026-12-22.py`).
+
+Vad som var fel:
+- Facit var stycken utan rubriker.
+- Hela pq-räkningar stod i ett aligned-block.
+- Rader hade ⇒ och `\quad`.
+- 2.628 hade ”Dessutom” och ”Alltså”.
+
+Vad som ändrades:
+- 2.627 löses nu med kvadratkomplettering. Konstanten som blir kvar är det minsta värdet, och det ger \(a^2+4a-32=0\).
+- 2.627 och 6.16 har nya ledtrådar.
+
+De äldre testernas krav står kvar:
+- pq-formeln med exakt \(p\) och \(q\) i 2.297, 2.302 och 2.303.
+- 2.297b säger inget om det andra nollstället.
+- 6.16 har ingen pq-formel.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `andragradsfunktioner` 2.1159–2.1677, se nedan.
+
+## `andragradsfunktioner`, tredje delen: 2.1159–2.1170
+
+Den här delen omfattar 12 uppgifter (`tools/bygg-fas5-ma2-andragradsfunktioner-c-2026-12-22.py`).
+
+Vad som var fel: korten hade rubriker, men också:
+- ⇒-rader;
+- flera led på samma rad;
+- semikolon i rubrikerna;
+- \(x\)-axeln, \(y\)-värdet och \(a\) som vanlig text.
+
+Vad som ändrades:
+- Varje facit har en räkning per rad och rubriker i matematikläge.
+- 2.1160 förklarar svaret med ett räknat exempel.
+- 2.1168 och 2.1169 har en kontroll.
+
+Ledtrådarna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `andragradsfunktioner` 2.1646–2.1677, se nedan.
+
+## `andragradsfunktioner`, fjärde delen: 2.1646–2.1661
+
+Den här delen omfattar 16 kort, varav 9 ändrades (`tools/bygg-fas5-ma2-andragradsfunktioner-d-2026-12-22.py`).
+Korten kommer från påfyllnaden 2026-12-09 och hade redan steg.
+
+Vad som var fel i de nio korten:
+- ⇒-rader.
+- Aligned-block med hela pq-räkningen.
+- Två räkningar på samma rad.
+- Mallrubriker som ”Tolka” och ”Lös båda”.
+
+Vad som ändrades: de nio korten har nu en räkning per rad och rubriker som säger vad som händer.
+
+Orörda: 2.1647–2.1650, 2.1654, 2.1655 och 2.1657.
+
+Ledtrådarna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `andragradsfunktioner` 2.1662–2.1677, se nedan.
+
+## `andragradsfunktioner`, femte delen: 2.1662–2.1677 (området klart)
+
+Den här delen omfattar 16 kort, varav 14 ändrades (`tools/bygg-fas5-ma2-andragradsfunktioner-e-2026-12-22.py`).
+
+Vad som var fel:
+- ⇒-kedjor.
+- Aligned-block med pq-räkningen.
+- Mallrubriker som ”Kontroll”, ”Svar” och ”Utveckla”.
+
+Vad som ändrades:
+- Varje facit har en räkning per rad.
+- Varje kontroll säger i rubriken vad som kontrolleras.
+- I figuren till 2.1663 täckte etiketten \((5, 0)\) axelns \(x\). Etiketten står nu till vänster om punkten.
+
+Orörda: 2.1666 och 2.1667.
+
+Ledtrådarna och svaren är oförändrade.
+
+Hela området har 74 uppgifter. Alla har rubriker, och inget facit i området har ⇒, aligned, ”Alltså” eller ”Dessutom”.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn, SVG-testerna och hela Ma2-sviten är oförändrade.
+
+Nästa: `andragradsfunktion_graf`, se nedan.
+
+## `andragradsfunktion_graf`, första delen: 2.06–2.239
+
+Den här delen omfattar 14 uppgifter (`tools/bygg-fas5-ma2-andragradsfunktion-graf-a-2026-12-22.py`). Området har
+69 uppgifter.
+
+Vad som var fel:
+- Facit var stycken utan rubriker.
+- ”x-axeln” stod som vanlig text.
+- Det fanns ⇒-kedjor och aligned-block.
+- Svaren var skrivna med semikolon.
+
+Vad som ändrades:
+- Facit har nu steg som säger vad man läser av i grafen.
+- Avläsningarna är kontrollerade mot kurvornas koordinater. I 2.83 ger axeln på pixel 155,2 och toppen på 217 \(f(4)=-4{,}5\).
+- 2.141b avslöjar inte längre formeln från c).
+- 2.139 förklarar var graferna ligger.
+
+Skissfigurerna i 2.45 och 2.143 står kvar, och inga prickar läggs till i avläsningsgraferna. Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `andragradsfunktion_graf` 2.244–2.313, se nedan.
+
+## `andragradsfunktion_graf`, andra delen: 2.244–2.313
+
+Den här delen omfattar 13 uppgifter (`tools/bygg-fas5-ma2-andragradsfunktion-graf-b-2026-12-22.py`).
+
+Vad som var fel:
+- Facit var stycken.
+- Varje del började med samma mallmening: ”Ett nollställe är ett \(x\)-värde där \(y=0\). Läs därför av …”.
+- ”x-axeln” stod som vanlig text.
+- Det fanns ⇒-rader och aligned-block.
+- Svaren var skrivna med semikolon.
+
+Vad som ändrades:
+- Facit har nu steg som säger vad man läser av eller räknar, och en räkning per rad.
+- Avläsningarna är kontrollerade mot kurvornas pixelkoordinater. I 2.313 ger toppen på 76,4, axeln på 189,1 och 28,2 pixlar per enhet \(y=4\). Verktyget `graf.cjs` gav här fel skala, så avläsningen gjordes för hand.
+- Ledtråden i 2.308 har matematikläge.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `andragradsfunktion_graf` 2.506–2.759 och 6.03, se nedan.
+
+## `andragradsfunktion_graf`, tredje delen: 2.506–2.759 och 6.03
+
+Den här delen omfattar 10 uppgifter (`tools/bygg-fas5-ma2-andragradsfunktion-graf-c-2026-12-22.py`).
+
+Vad som var fel:
+- Facit var stycken eller mallmeningar.
+- Det fanns \(\Leftrightarrow\) och ”alltså”.
+- ”x-axeln” och ”a = −2” stod som vanlig text.
+- 6.03 saknade steglista.
+
+Vad som ändrades:
+- Facit har nu steg med rubriker och en räkning per rad.
+- 2.759 löses med pq-formeln.
+- 2.740 förklarar varför symmetrilinjen kan bestämmas utan konstanten.
+- 2.506, 2.540 och 2.694 har ledtrådar i matematikläge.
+
+Graferna är kontrollerade:
+- 2.506 och 2.507 mot kurvornas koordinater.
+- 2.540, 2.571 och 2.694 i skärmbild.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `andragradsfunktion_graf` 2.1390–2.1421, se nedan.
+
+## `andragradsfunktion_graf`, fjärde delen: 2.1390–2.1421 (området klart)
+
+Den här delen omfattar 32 kort, varav 12 ändrades (`tools/bygg-fas5-ma2-andragradsfunktion-graf-d-2026-12-22.py`).
+Korten kommer från påfyllnaden 2026-12-08.
+
+Vad som var fel i de tolv korten:
+- Aligned-block med flera rader.
+- `\quad` och ⇒.
+- ”x-axeln” som vanlig text.
+- Tomma rubriker ”Kontroll”.
+
+Vad som ändrades:
+- De tolv korten har nu en räkning per rad.
+- Varje kontroll säger i rubriken vad som kontrolleras.
+
+Orörda: övriga 20 kort.
+
+Ledtrådarna och svaren är oförändrade.
+
+Hela området har 69 uppgifter. Alla har steglista och en rubrik med formel, och inget facit har ⇒, aligned, `\quad`, ”alltså” eller ”Dessutom”.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `fran_graf_till_formel`, se nedan.
+
+## `fran_graf_till_formel`, första delen: 2.07–2.325
+
+Den här delen omfattar 14 uppgifter (`tools/bygg-fas5-ma2-fran-graf-till-formel-a-2026-12-22.py`). Området har
+69 uppgifter.
+
+Vad som var fel:
+- Facit bestod av två eller tre stycken utan rubriker.
+- Det fanns ⇒ och ”Alltså”.
+- ”x²” stod som vanlig text.
+
+Vad som ändrades:
+- Facit har nu steg vars rubriker säger vilken form man väljer och varför.
+- Varje facit har en räkning per rad.
+- Kontroller finns där de tillför något, till exempel i 2.47, 2.87 och 2.325.
+
+Delkorten i 2.259 börjar fortfarande med ”Funktionen är”, och figuren har kvar sina prickar. Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `fran_graf_till_formel` 2.326–2.1060, se nedan.
+
+## `fran_graf_till_formel`, andra delen: 2.326–2.747
+
+Den här delen omfattar 11 uppgifter (`tools/bygg-fas5-ma2-fran-graf-till-formel-b-2026-12-22.py`).
+
+Vad som var fel:
+- Facit bestod av stycken utan rubriker, eller hade rubriker utan matematikläge.
+- Det fanns ⇒, ⇔, `\quad` och ”Alltså”.
+- ”x²” stod som vanlig text.
+- 2.333 visade sju decimaler.
+
+Vad som ändrades:
+- Facit har nu steg för vald form och insättning.
+- 2.747 säger ”maximipunkt” i stället för ”vertex”.
+- 2.326, 2.328 och 2.747 har fått nya ledtrådar.
+
+Graferna i 2.331 och 2.332 är kontrollerade mot kurvorna. Delkortens texter i 2.330 och 2.333 är orörda. Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `fran_graf_till_formel` 2.1049–2.1060, se nedan.
+
+## `fran_graf_till_formel`, tredje delen: 2.1049–2.1060
+
+Den här delen omfattar 12 avläsningskort på nivå 1–2. Elva av dem ändrades (`tools/bygg-fas5-ma2-fran-graf-till-formel-c-2026-12-22.py`).
+
+Vad som var fel:
+- Facit bestod av ett eller två stycken utan rubriker.
+- Det fanns ⇒ och `\quad`.
+- ”x-axeln” stod som vanlig text.
+
+Vad som ändrades:
+- Varje facit har nu två eller tre steg: vad som läses av i grafen och vilken regel som ger svaret.
+- Ledtråden i 2.1051 använder \(r\) för nollstället.
+
+Orörd: 2.1055, som redan hade steg.
+
+Avläsningarna är kontrollerade i figurerna, och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `fran_graf_till_formel` 2.1422–2.1453, se nedan.
+
+## `fran_graf_till_formel`, fjärde delen: 2.1422–2.1443
+
+Den här delen omfattar 22 kort från påfyllnaden 2026-12-08. Tretton av dem ändrades (`tools/bygg-fas5-ma2-fran-graf-till-formel-d-2026-12-22.py`).
+
+Vad som var fel:
+- Aligned-block med flera rader.
+- Rubrikerna ”Kontroll”, ”Läs av” och ”Svaret” utan innehåll.
+
+Vad som ändrades:
+- De tretton korten har nu en räkning per rad, och varje rubrik säger vad som görs i steget.
+- I 2.1442 utvecklas uttrycket med konjugatregeln.
+
+Orörda: övriga nio kort. Ledtrådarna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `fran_graf_till_formel` 2.1444–2.1453, se nedan.
+
+## `fran_graf_till_formel`, femte delen: 2.1444–2.1453 (området klart)
+
+Den här delen omfattar de tio svåraste korten från påfyllnaden, på nivå 3–5 (`tools/bygg-fas5-ma2-fran-graf-till-formel-e-2026-12-22.py`).
+
+Vad som var fel:
+- Alla hade aligned-block.
+- De flesta hade rubrikerna ”Svaret” eller ”Kontroll” utan innehåll.
+
+Vad som ändrades:
+- Korten har nu en räkning per rad, och varje rubrik säger vad som görs.
+- I 2.1452 och 2.1453 står p och q utskrivna före pq-formeln.
+- I 2.1049 (tredje delen) ersattes ett ”alltså” med ”därför”. Byggskriptet hoppar över kort som redan är markerade, så ändringen gjordes både i skriptet och direkt i banken.
+
+Hela området har 69 uppgifter. Alla har steglista och en rubrik med formel, och inget facit har ⇒, aligned, `\quad`, ”alltså”, ”Dessutom” eller tomma rubriker som ”Kontroll”, ”Svaret” och ”Läs av”.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `symmetrilinje_extrempunkt`, se nedan.
+
+## `symmetrilinje_extrempunkt`, första delen: 2.08–2.323
+
+Den här delen omfattar 16 uppgifter (`tools/bygg-fas5-ma2-symmetrilinje-a-2026-12-22.py`). Området har 69 uppgifter.
+
+Vad som var fel:
+- Facit bestod av stycken utan rubriker eller med rubriker utan matematikläge.
+- Det fanns ⇒, aligned, ”Alltså” och ”lodräta linjen”.
+- ”Kvadratkomplettera:” var enda förklaringen.
+
+Vad som ändrades:
+- Facit visar nu kvadratkompletteringen rad för rad.
+- Facit visar var symmetrilinjen ligger och varför extrempunkten ligger där.
+
+Detta är kvar:
+- 2.315 har kvar rubriken med pq-formeln, figuren och alternativet.
+- Uppgiftstexterna i 2.157, 2.247 och 2.319 är orörda.
+- Flaggorna är oförändrade, och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `symmetrilinje_extrempunkt` 2.504–2.1072, se nedan.
+
+## `symmetrilinje_extrempunkt`, andra delen: 2.504–2.1071
+
+Den här delen omfattar 17 uppgifter (`tools/bygg-fas5-ma2-symmetrilinje-b-2026-12-22.py`).
+
+Vad som var fel:
+- Facit bestod av stycken utan rubriker eller hade en enda rubrik utan matematikläge.
+- Det fanns ⇒, ⇔, `\quad` och ”alltså”.
+
+Vad som ändrades:
+- Facit har nu steg som säger varför symmetrilinjen eller extrempunkten ligger där den ligger.
+- 2.1068 bestämmer nollställena med pq-formeln, med p och q utskrivna.
+- I 2.1068 står \(-(2^2)\) i stället för \(-2^2\), så att uträkningen inte kan läsas fel.
+
+Uppgiftstexterna är orörda. 2.1063, 2.1066, 2.1067 och 2.1072 hade redan steg och är också orörda. Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `symmetrilinje_extrempunkt` 2.1454–2.1485, se nedan.
+
+## `symmetrilinje_extrempunkt`, tredje delen: 2.1454–2.1485 (området klart)
+
+Den här delen omfattar 32 kort från påfyllnaden 2026-12-08. Tretton av dem ändrades (`tools/bygg-fas5-ma2-symmetrilinje-c-2026-12-22.py`).
+
+Vad som var fel:
+- Aligned-block och `\qquad`.
+- Rubrikerna ”Svaret” och ”Kontroll” utan innehåll.
+- Korta rubriker som ”Minsta värdet”.
+
+Vad som ändrades:
+- De tretton korten har nu en räkning per rad.
+- Rubrikerna har formeln utskriven där den används.
+- 2.1483 jämför intäkten med ett närliggande pris.
+
+Orörda: övriga 19 kort. Figuren i 2.1477 har fortfarande ingen skala på höjdaxeln.
+
+Hela området har 69 uppgifter. Alla har steglista och en rubrik med formel, och inget facit har ⇒, ⇔, aligned, `\quad`, ”alltså” eller tomma rubriker.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `andragradsfunktioner_tillampningar`, se nedan.
+
+## `andragradsfunktioner_tillampningar`, första delen: 2.24–2.253
+
+Området har 76 uppgifter, och 66 av dem behövde arbete. Den här delen omfattar 12 uppgifter (`tools/bygg-fas5-ma2-agf-tillampningar-a-2026-12-22.py`).
+
+Vad som var fel:
+- Facit bestod mest av stycken utan rubriker.
+- Det fanns aligned, `\qquad`, ⇒ och ”alltså”.
+- Formeln \(x=-\frac{b}{2a}\) användes, som kursen inte använder.
+
+Vad som ändrades:
+- Facit börjar nu i sammanhanget.
+- Symmetrilinjen visas med nollställena eller \(-\frac{p}{2}\) efter utbrytning.
+- Andragradsekvationerna löses med pq-formeln, med p och q utskrivna.
+
+Kraven i ma2-pq-runda2 står kvar: 2.24 och 2.65 har rubriken ”Pq-formeln” och p och q. Uppgiftstexterna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `andragradsfunktioner_tillampningar` 2.267–2.453, se nedan.
+
+## `andragradsfunktioner_tillampningar`, andra delen: 2.267–2.453
+
+Den här delen omfattar 13 uppgifter (`tools/bygg-fas5-ma2-agf-tillampningar-b-2026-12-22.py`).
+
+Vad som var fel:
+- Facit bestod av stycken utan rubriker, eller av steg med aligned och `\qquad`.
+- Det fanns ⇒, ”alltså” och ”ungefär”.
+- ”x²” stod som vanlig text.
+- 2.339 använde \(-\frac{b}{2a}\).
+
+Vad som ändrades:
+- Facit börjar nu i sammanhanget.
+- Symmetrilinjen visas med nollställena eller med kvadratkomplettering.
+- Ekvationerna löses med pq-formeln, med p och q utskrivna.
+- I 2.275 och 2.335 står den förenklade roten i facit, så att den stämmer med svarsraden.
+
+Kraven i ma2-pq-runda2 står kvar för 2.267, 2.338 och 2.452. Uppgiftstexterna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `andragradsfunktioner_tillampningar` 2.517–2.1096, se nedan.
+
+## `andragradsfunktioner_tillampningar`, tredje delen: 2.517–2.1087
+
+Den här delen omfattar 12 uppgifter (`tools/bygg-fas5-ma2-agf-tillampningar-c-2026-12-22.py`).
+
+Vad som var fel:
+- Facit bestod av löptext utan rubriker.
+- Det fanns ⇒, ⇔, \iff och \quad.
+- Det fanns ”alltså” och ”Ungefär”.
+- 2.619 använde \(-\frac{b}{2a}\).
+- I 2.707, 2.708 och 2.710 stod olikheterna utanför matematikläge.
+
+Vad som ändrades:
+- A-uppgifterna 2.614, 2.615, 2.619 och 2.623 har fått steg per del: kvadratkomplettering, symmetrilinje och pq med p och q.
+- I 2.707 visar facit varför n = 4 är bäst: symmetrilinjen ligger vid n = 5, och platsgränsen ger n ≤ 4,375.
+- I 6.12, 2.1085 och 2.1087 har rubrikerna fått formeln eller punkten.
+
+Delkortens texter och ledtrådar är orörda. Uppgiftstexterna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `andragradsfunktioner_tillampningar` 2.1088–2.1290, se nedan.
+
+## `andragradsfunktioner_tillampningar`, fjärde delen: 2.1088–2.1274
+
+Den här delen omfattar 19 uppgifter på nivå 1–3 (`tools/bygg-fas5-ma2-agf-tillampningar-d-2026-12-22.py`).
+
+Vad som var fel:
+- Ekvationer stod utan rubriker, eller i korta stycken.
+- Det fanns aligned, \quad och ⇒.
+- Rubrikerna var allmänna: ”Kontroll”, ”Tolka” och ”Högsta höjden”.
+- Pq-stegen saknade p och q.
+
+Vad som ändrades:
+- Rubrikerna säger nu vad som händer i sammanhanget, och varje rad har en räkning.
+- Pq-stegen har p och q utskrivna.
+- Tolv ledtrådar har fått \(h(t)=0\), \(t\) och \(b\) i matematikläge.
+
+Uppgiftstexterna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `andragradsfunktioner_tillampningar` 2.1278–2.1290, se nedan.
+
+## `andragradsfunktioner_tillampningar`, sista delen: 2.1278–2.1290
+
+Den här delen omfattar 10 uppgifter (`tools/bygg-fas5-ma2-agf-tillampningar-e-2026-12-22.py`).
+
+Vad som var fel:
+- Det fanns aligned, \quad och ⇒.
+- Rubrikerna var allmänna: ”Nollställen”, ”Största arean” och ”Kontroll av vinsten”.
+- Pq-stegen saknade p och q.
+- Ledtrådarna hade matematik som vanlig text.
+
+Vad som ändrades:
+- Facit följer nu sammanhanget, med en räkning per rad.
+- Symmetrilinjen ligger mitt mellan två x med samma värde.
+- Pq-stegen har p och q utskrivna.
+
+Uppgiftstexterna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Området är därmed klart: alla 76 uppgifter har specifika rubriker utan aligned, ⇒, ⇔ och \(-\frac{b}{2a}\). Ett områdestest
+låser det.
+
+Nästa: `potensregler`, se nedan.
+
+## `potensregler`, första delen: 2.172–2.680
+
+Området har 75 uppgifter. Av dem har 33 facit utan rubriker, eller med ⇒, aligned eller \quad.
+
+Den här delen omfattar 15 uppgifter (`tools/bygg-fas5-ma2-potensregler-a-2026-12-22.py`).
+
+Vad som var fel:
+- Facit var korta stycken utan rubriker, ofta med flera regler på en rad.
+- I 2.174 stod ”Svar: et är”.
+- 2.192 hade en mallmening i stället för en lösning.
+- 2.674–2.680 hade samma allmänna ledtråd.
+- 2.679 räknade med exponenten 1/3.
+
+Vad som ändrades:
+- Rubrikerna skriver nu ut potenslagen som används, och varje steg har en lag.
+- I 2.679 är kubroten ersatt av frågan ”vad blir \(27x^{15}\) upphöjt till 3?” och en kontroll.
+- Ledtrådarna pekar nu på uppgiftens eget första steg.
+
+Uppgiftstexterna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `potensregler` 2.682–2.1805, se nedan.
+
+## `potensregler`, andra delen: 2.682–2.691
+
+Den här delen omfattar 10 uppgifter på nivå 4–5 (`tools/bygg-fas5-ma2-potensregler-b-2026-12-22.py`).
+
+Vad som var fel:
+- Facit var stycken med ”Alltså”, ”Därmed” och ⇒.
+- Flera facit slutade mitt i en mening (”och”, ”Därför”) före svarsraden.
+- Alla tio hade samma allmänna ledtråd.
+
+Vad som ändrades:
+- Rubrikerna skriver nu ut potenslagen och tricket: att dela eller multiplicera sambanden (2.686, 2.689, 2.691) eller att skriva \(x^9\) och \(x^6\) med \(x^3\) (2.684).
+- Ledtrådarna pekar på uppgiftens eget första steg.
+
+Uppgiftstexterna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `potensregler` 2.1781–2.1805, se nedan.
+
+## `potensregler`, sista delen: 2.681 och 2.1781–2.1805
+
+Den här delen omfattar 9 uppgifter (`tools/bygg-fas5-ma2-potensregler-c-2026-12-22.py`).
+
+Vad som var fel:
+- Facit hade rubriker, men också aligned, \quad och ⇒.
+- Flera rader hade mer än en räkning.
+- 2.1803 hade rubriken ”Kontroll: …”.
+- 2.681 hade två lagar i samma steg och den sista kvarvarande allmänna ledtråden.
+
+Vad som ändrades:
+- Varje rad har nu en räkning.
+- Rubrikerna säger vad som jämförs.
+- 2.681 har fått en egen ledtråd.
+
+Uppgiftstexterna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Området är klart: 34 av 75 uppgifter är omskrivna. Ett områdestest låser rubrikerna, kravet på inga ⇒ och inga aligned, och att
+ledtråden ”Försök först skriva om …” inte kommer tillbaka.
+
+Nästa: `potensekvationer`, se nedan.
+
+## `potensekvationer`, första delen: 2.197–2.382
+
+Området har 77 uppgifter. Av dem behöver 49 arbete: de har ⇒, \quad, aligned, saknar rubriker eller har allmänna rubriker.
+
+Den här delen omfattar 15 uppgifter (`tools/bygg-fas5-ma2-potensekvationer-a-2026-12-22.py`).
+
+Vad som ändrades:
+- Rubrikerna skriver nu ut metoden: kvadratrotsmetoden \(x^2=a\) ger \(x=\pm\sqrt a\), kubikroten vid udda exponent och nollproduktmetoden efter utbrytning.
+- Varje rad har en räkning.
+- 2.236 saknade sista räkningen. Den är nu med.
+- 2.233 byggde på rötternas summa och slutade med ”Svar: Alltså gäller …”. Nu löses den med pq-formeln i \(u=x^2\): roten ska vara positiv och \(a\gt0\).
+- Tre ledtrådar har fått \(x\) och \(x^4\) i matematikläge.
+
+Uppgiftstexterna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `potensekvationer` 2.601–2.1261, se nedan.
+
+## `potensekvationer`, andra delen: 2.601–2.1158
+
+Den här delen omfattar 10 uppgifter (`tools/bygg-fas5-ma2-potensekvationer-b-2026-12-22.py`).
+
+Vad som ändrades:
+- Rubrikerna skriver nu ut roten vid udda och jämn exponent i stället för stycken, ⇒ och ⇔. Svarsraderna säger ”Cirka” i stället för ”Ungefär”.
+- 2.656 hade tre ”Svar:”-rader mitt i lösningen. Nu har den tre fallsteg: basen 1, exponenten 0 och basen −1.
+- 2.652 löses med \(u=x^{1/3}\) och pq-formeln i stället för faktorisering.
+- I 2.625 står volymsambandet nu i a). Den sammanlagda ytan står i b), som testet ma2-svarsrader kräver.
+
+Uppgiftstexterna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `potensekvationer` 2.1251–2.1837, se nedan.
+
+## `potensekvationer`, tredje delen: 2.1251–2.1261
+
+Den här delen omfattar 9 uppgifter (`tools/bygg-fas5-ma2-potensekvationer-c-2026-12-22.py`).
+
+Vad som ändrades:
+- Rubriken ”Kontroll” säger nu vad som prövas.
+- Aligned, ⇒ och \quad är borta, och varje rad har en räkning.
+- Fem ledtrådar har fått matematiken i matematikläge.
+- Figurerna i 2.1252 och 2.1253 står kvar.
+
+Uppgiftstexterna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade. `mangdtraning-omraden` passerar nu, eftersom en annan session har rättat Fy1-felen. Testet är därför struket ur listan över kända fel.
+
+Nästa: `potensekvationer` 2.1806–2.1837.

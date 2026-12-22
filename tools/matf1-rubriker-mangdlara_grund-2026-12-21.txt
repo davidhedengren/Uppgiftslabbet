@@ -1,0 +1,237 @@
+## 1.01
+? Vilka tal får ingå? Vilket villkor ska de uppfylla?
+# Skriv mängden med mängdbyggare
+Före strecket står vilka tal som får ingå, och efter strecket står villkoret.
+$ \{x\in\mathbb R\mid x\lt100\}
+= \(\{x\in\mathbb R\mid x\lt100\}\).
+## 1.03
+? Skriv elementen inom klammerparenteser. Finns det heltal mellan 1 och 2?
+a)
+# Räkna upp elementen
+$ \{\text{måndag, tisdag, onsdag, torsdag, fredag, lördag, söndag}\}
+= {måndag, tisdag, onsdag, torsdag, fredag, lördag, söndag}.
+b)
+# Undersök om det finns några element
+Inget heltal är större än 1 och mindre än 2. Mängden är tom.
+$ \varnothing
+= \(\varnothing\).
+c)
+# Räkna upp elementen
+$ \{1, 2, 3\}
+= \(\{1, 2, 3\}\).
+## 1.11
+? Vad har talen gemensamt? Hur kan ett jämnt tal skrivas med ett heltal \(n\)?
+# Beskriv mängden med ord
+De positiva jämna heltalen som är mindre än 12.
+# Skriv mängden på listform
+$ \{2, 4, 6, 8, 10\}
+# Skriv mängden med mängdbyggare
+Jämna tal kan skrivas \(2n\), där \(n\) är ett heltal.
+$ \{2n\mid n\in\mathbb Z,\ 1\le n\le5\}
+= De positiva jämna heltalen som är mindre än 12, \(\{2, 4, 6, 8, 10\}\) och \(\{2n\mid n\in\mathbb Z,\ 1\le n\le5\}\).
+## 1.111
+? Hur kan ett jämnt tal skrivas med ett heltal \(n\)? Vilka värden på \(n\) ger det första och det sista talet?
+# Skriv de jämna talen som \(2n\)
+$ 2n=2\quad\text{ger}\quad n=1
+$ 2n=20\quad\text{ger}\quad n=10
+# Skriv mängden med mängdbyggare
+$ \{2n\mid n\in\mathbb Z,\ 1\le n\le10\}
+= \(\{2n\mid n\in\mathbb Z,\ 1\le n\le10\}\).
+## 1.112
+? Vilka av gränserna \(-3\) och 4 hör till mängden?
+# Undersök gränserna
+Talet \(-3\) ingår, eftersom \(-3\le n\). Talet 4 ingår inte, eftersom \(n\lt4\).
+# Räkna upp heltalen
+$ \{-3, -2, -1, 0, 1, 2, 3\}
+= \(\{-3, -2, -1, 0, 1, 2, 3\}\).
+## 1.13
+? Vilket område är gemensamt för \(B\) och \(C\)? Vilken del av det ska tas bort?
+# Snittet: element som finns i båda mängderna
+Elementen i både \(B\) och \(C\) är \(B\cap C\).
+# Ta bort delen som ligger i \(A\)
+[F]
+$ (B\cap C)\setminus A
+Samma mängd kan skrivas \(B\cap C\cap A^c\).
+= \((B\cap C)\setminus A\).
+## 1.165
+? Vilket område täcker \(A\) och \(B\) tillsammans? Vad ska tas bort från \(C\)?
+# Beskriv det som ska tas bort
+Elementen i minst en av \(A\) och \(B\) är \(A\cup B\).
+# Ta bort det från \(C\)
+[F]
+$ C\setminus(A\cup B)
+Samma mängd kan skrivas \(C\cap A^c\cap B^c\).
+= \(C\setminus(A\cup B)\).
+## 1.15
+? Läs de tre elementen mellan de yttre klamrarna. Är 2 och \(\{2\}\) samma sak?
+a)
+# Läs av elementen i \(A\)
+Elementen är talet 1, mängden \(\{2\}\) och talet 3. Talet 2 är inte ett av dem.
+= Falskt.
+b)
+# Läs av elementen i \(A\)
+Elementen är talet 1, mängden \(\{2\}\) och talet 3. En mängd kan alltså själv vara ett element i en annan mängd.
+= Sant.
+## 1.169
+? Vilka två val finns för varje element när du bygger en delmängd?
+a)
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Varje element är med eller inte med i delmängden. Det ger 2 val för vart och ett av de \(n\) elementen.
+$ 2\cdot2\cdot\ldots\cdot2=2^n
+Figuren visar de \(2^3=8\) delmängderna till \(\{a, b, c\}\).
+= Varje element kan vara med eller inte. Det ger \(2^n\) delmängder.
+b)
+# En mängd med \(n\) element har \(2^n\) delmängder
+$ 2^8=256
+= 256 delmängder.
+c)
+# Kombinationer: ordningen spelar ingen roll
+En delmängd bestäms av vilka tre element som är med.
+$ \binom83=56
+= 56 delmängder.
+d)
+# Räkna alla delmängder på ett sätt
+En mängd med \(n\) element har \(2^n\) delmängder.
+# Räkna dem på ett annat sätt
+Dela upp delmängderna efter antal element. Det finns \(\binom nk\) delmängder med exakt \(k\) element, och varje delmängd räknas en gång.
+$ \binom n0+\binom n1+\cdots+\binom nn
+# De två sätten ger samma antal
+$ \binom n0+\binom n1+\cdots+\binom nn=2^n
+= Båda leden räknar alla delmängder till en mängd med \(n\) element.
+## 1.483
+? Finns varje element i \(A\) också i \(B\)?
+# Delmängd: varje element i \(A\) ska finnas i \(B\)
+1 och 2 finns i \(B\).
+= Ja, alla element i \(A\) finns i \(B\).
+=d Ja.
+## 1.564
+? Hur många olika element har mängden?
+# Kardinaltalet är antalet element
+Elementen är \(-2\), \(-1\), 0, 1, 2 och 3.
+= 6.
+## 1.565
+? Vilka val finns för varje element när du bygger en delmängd?
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Varje element är med eller inte med i delmängden.
+$ 2\cdot2\cdot2=2^3=8
+= 8 delmängder.
+## 1.566
+? Hur många delmängder finns det i allt? Vilken av dem saknar element?
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Varje element är med eller inte med i delmängden.
+$ 2^4=16
+# Räkna bort den tomma mängden
+$ 16-1=15
+= 15 delmängder.
+## 1.567
+? Hur beror antalet delmängder på antalet element?
+# En mängd med \(n\) element har \(2^n\) delmängder
+$ 2^n=64
+# Skriv 64 som en potens av 2
+$ 2^n=2^6
+$ n=6
+= 6 element.
+## 1.572
+? Vad menas med kardinaltal?
+# Kardinaltalet är antalet element
+Den tomma mängden har inga element.
+= 0.
+## 1.574
+? Gå igenom elementen i \(A\) ett i taget. Finns alla i \(B\)?
+# Delmängd: varje element i \(A\) ska finnas i \(B\)
+2 och 4 finns i \(B\), men 7 finns inte i \(B\).
+= Nej, 7 finns i \(A\) men inte i \(B\).
+=d Nej.
+## 1.614
+? Vilka element är redan bestämda? Hur många val finns för vart och ett av de andra?
+# Ta reda på vilka element som är bestämda
+1 och 2 är med och 3 är inte med. De andra 7 elementen, 4, 5, …, 10, kan väljas fritt.
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Varje fritt element är med eller inte med.
+$ 2^7=128
+= 128 delmängder.
+## 1.781
+? Vilka tal får ingå? Vilka av dem uppfyller villkoret?
+a)
+# Räkna upp de naturliga talen mellan 4 och 8
+Gränserna 4 och 8 ingår inte.
+= \(\{5, 6, 7\}\).
+b)
+# Faktorisera ekvationen
+$ x^3-x=0
+$ x(x-1)(x+1)=0
+# Nollproduktmetoden
+$ x=0\quad\text{eller}\quad x=1\quad\text{eller}\quad x=-1
+Alla tre är heltal.
+= \(\{-1, 0, 1\}\).
+c)
+# Faktorisera ekvationen
+$ x(x^2+5x+6)=0
+$ x(x+2)(x+3)=0
+# Nollproduktmetoden
+$ x=0\quad\text{eller}\quad x=-2\quad\text{eller}\quad x=-3
+= \(\{-3, -2, 0\}\).
+d)
+# Tolka absolutbeloppet
+\(|x|\lt3\) betyder att avståndet från \(x\) till 0 är mindre än 3.
+$ -3\lt x\lt3
+= \(\{-2, -1, 0, 1, 2\}\).
+e)
+# Undersök om ekvationen har några lösningar
+$ x^2=-2
+En kvadrat är inte negativ för reella tal. Därför uppfyller inget heltal villkoret.
+= \(\varnothing\).
+## 1.782
+? Uttrycket före strecket visar hur elementen bildas. Vilka \(x\) är tillåtna?
+a)
+# Sätt in varje \(x\) i \(x^2\)
+$ 1^2=1\qquad2^2=4\qquad3^2=9
+= \(\{1, 4, 9\}\).
+b)
+# Räkna upp primtalen under 12
+Talet 1 är inte ett primtal.
+= \(\{2, 3, 5, 7, 11\}\).
+c)
+# Bestäm vilka \(x\) som är tillåtna
+\(|x|\lt4\) ger heltalen \(-3\), \(-2\), \(-1\), 0, 1, 2 och 3.
+# Multiplicera varje \(x\) med 5
+= \(\{-15, -10, -5, 0, 5, 10, 15\}\).
+## 1.783
+? Hur många olika element har mängden?
+a)
+# Räkna de udda talen
+Vartannat av talen från 1 till 100 är udda.
+$ \frac{100}2=50
+= 50.
+b)
+# Räkna upp elementen
+\(3^2=9\) är mindre än 10, men \(4^2=16\) är det inte.
+$ \{-3, -2, -1, 0, 1, 2, 3\}
+= 7.
+c)
+# Lös olikheten
+$ 5x\le20
+$ x\le4
+# Räkna upp de naturliga talen
+$ \{0, 1, 2, 3, 4\}
+= 5.
+d)
+# Beräkna \(ab+a\) för varje par
+<table><tbody><tr><th></th><th>\(b=-2\)</th><th>\(b=1\)</th><th>\(b=2\)</th></tr><tr><th>\(a=-1\)</th><td>\(1\)</td><td>\(-2\)</td><td>\(-3\)</td></tr><tr><th>\(a=0\)</th><td>\(0\)</td><td>\(0\)</td><td>\(0\)</td></tr><tr><th>\(a=1\)</th><td>\(-1\)</td><td>\(2\)</td><td>\(3\)</td></tr></tbody></table>
+# Räkna varje värde en gång
+$ \{-3, -2, -1, 0, 1, 2, 3\}
+= 7.
+## 1.784
+? Hur många element har mängden? Vilka val finns för varje element?
+a)
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Varje element är med eller inte med i delmängden.
+$ 2^5=32
+= 32.
+b)
+# Räkna upp elementen
+Primtalen mellan 30 och 40 är 31 och 37.
+# Multiplikationsprincipen: multiplicera antalet val i varje steg
+Varje element är med eller inte med i delmängden.
+$ 2^2=4
+= 4.

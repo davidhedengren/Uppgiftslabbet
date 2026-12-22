@@ -1,0 +1,65 @@
+## 4.62
+? Dra höjden från \(B\) mot sidan \(AC\). Uttryck höjden och de två delarna av \(AC\) med \(a\), \(b\) och \(C\).
+# Dra höjden från \(B\) mot \(AC\)
+Höjden delar triangeln i två rätvinkliga trianglar.
+# Uttryck höjden och delarna av \(AC\)
+I den rätvinkliga triangeln med hypotenusan \(a\) är höjden \(a\sin C\) och den andra kateten \(a\cos C\). Resten av sidan \(AC\) är \(b-a\cos C\).
+# Pythagoras sats i triangeln med hypotenusan \(c\)
+$ c^2=(b-a\cos C)^2+(a\sin C)^2
+# Utveckla med kvadreringsregeln
+$ c^2=b^2-2ab\cos C+a^2\cos^2C+a^2\sin^2C
+# Använd att \(\sin^2C+\cos^2C=1\)
+$ c^2=b^2-2ab\cos C+a^2(\cos^2C+\sin^2C)=a^2+b^2-2ab\cos C
+Om \(C\) är trubbig är \(\cos C\) negativt, och samma uträkning gäller.
+## 4.107
+a)
+# Cosinussatsen: \(c^2=a^2+b^2-2ab\cos C\)
+$ \cos90^\circ=0
+$ c^2=a^2+b^2-2ab\cdot0=a^2+b^2
+Det är Pythagoras sats, där \(c\) är hypotenusan.
+= \(\cos90^\circ=0\), så cosinussatsen blir \(c^2=a^2+b^2\).
+b)
+# Sätt in \(a=6\) och \(b=10\)
+$ c=\sqrt{6^2+10^2}=\sqrt{136}\approx11,7
+= Cirka 11,7 cm.
+## 4.127
+# Cosinussatsen för vinkeln mitt emot sidan 13
+$ 13^2=5^2+12^2-2\cdot5\cdot12\cdot\cos C
+$ 169=169-120\cos C
+# Lös ut \(\cos C\)
+$ \cos C=0\quad\Rightarrow\quad C=90^\circ
+Triangeln är alltså rätvinklig.
+## 4.137
+# Cosinussatsen: \(c^2=a^2+b^2-2ab\cos C\)
+Sidorna \(a\) och \(b\) är fasta, så bara \(\cos C\) ändras.
+# När \(C\) ökar minskar \(\cos C\)
+Då dras ett mindre tal bort från \(a^2+b^2\). Därför ökar \(c^2\), och sidan \(c\) blir längre.
+# När \(C\) närmar sig \(180^\circ\) närmar sig \(\cos C\) värdet \(-1\)
+$ c^2\to a^2+b^2+2ab=(a+b)^2
+Triangeln plattas ut till en sträcka med längden \(a+b\).
+= När \(C\) ökar minskar \(\cos C\), och då ökar \(c^2=a^2+b^2-2ab\cos C\). När \(C\) närmar sig \(180^\circ\) närmar sig \(c\) värdet \(a+b\).
+## 4.205
+# Cosinussatsen: \(\cos C=\frac{a^2+b^2-c^2}{2ab}\)
+Vinkeln mitt emot sidan 8,0 cm:
+$ \cos C=\frac{5,2^2+6,1^2-8,0^2}{2\cdot5,2\cdot6,1}\approx0,0039\quad\Rightarrow\quad C\approx89,8^\circ
+Vinkeln mitt emot sidan 5,2 cm:
+$ \cos A=\frac{6,1^2+8,0^2-5,2^2}{2\cdot6,1\cdot8,0}\approx0,7599\quad\Rightarrow\quad A\approx40,5^\circ
+# Triangelns vinkelsumma är \(180^\circ\)
+$ B=180^\circ-89,8^\circ-40,5^\circ=49,7^\circ
+= Vinklarna är cirka \(40,5^\circ\), \(49,7^\circ\) och \(89,8^\circ\).
+## 4.244
+# Mät vinklarna i ett digitalt verktyg
+De är cirka \(35,2^\circ\), \(52,0^\circ\) och \(92,8^\circ\).
+# Cosinussatsen för vinkeln mitt emot sidan 9,0 cm
+$ \cos C=\frac{5,2^2+7,1^2-9,0^2}{2\cdot5,2\cdot7,1}\approx-0,0481
+$ C\approx92,8^\circ
+Det stämmer med mätningen.
+= Vinklarna är cirka \(35,2^\circ\), \(52,0^\circ\) och \(92,8^\circ\).
+## 4.245
+# Mät den tredje sidan i ett digitalt verktyg
+Den är cirka 8,48 cm.
+# Cosinussatsen: \(c^2=a^2+b^2-2ab\cos C\)
+$ c^2=6,0^2+8,0^2-2\cdot6,0\cdot8,0\cdot\cos73^\circ\approx71,93
+$ c\approx\sqrt{71,93}\approx8,48
+Det stämmer med mätningen.
+= Den tredje sidan är cirka 8,48 cm.

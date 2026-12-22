@@ -1,0 +1,228 @@
+## 4.18
+? Vilken rörelseenergi får protonerna? Hur hör våglängden ihop med farten?
+?a Vilken rörelseenergi får protonerna av spänningen?
+?b Vilken fart får protonerna? Hur hör våglängden ihop med farten?
+?c Hur många gånger större är atomen än våglängden?
+a)
+# Den elektriska energin blir rörelseenergi: \(eU=\dfrac{mv^2}{2}\), lös ut \(v\)
+$ v=\sqrt{\frac{2\cdot1,602\cdot10^{-19}\cdot2,0\cdot10^6}{1,673\cdot10^{-27}}}\approx1,957\cdot10^7~m/s
+= Protonernas fart är 2,0·10⁷ m/s.
+b)
+# Den elektriska energin blir rörelseenergi: \(eU=\dfrac{mv^2}{2}\), lös ut \(v\)
+$ v=\sqrt{\frac{2\cdot1,602\cdot10^{-19}\cdot2,0\cdot10^6}{1,673\cdot10^{-27}}}\approx1,957\cdot10^7~m/s
+# de Broglie-våglängden: \(\lambda=\dfrac{h}{mv}\)
+$ \lambda=\frac{6,626\cdot10^{-34}}{1,673\cdot10^{-27}\cdot1,957\cdot10^7}\approx2,02\cdot10^{-14}~m
+= Protonernas de Broglie-våglängd är 2,0·10⁻¹⁴ m.
+c)
+# Kvoten mellan atomens storlek och våglängden
+$ \frac{0,10\cdot10^{-9}}{2,02\cdot10^{-14}}\approx5,0\cdot10^3
+= Våglängden är cirka 5 000 gånger mindre än en typisk atom.
+## 4.27
+? Vilken fart ska elektronerna ha för att få den våglängden? Hur får de den farten?
+# de Broglie-våglängden: \(\lambda=\dfrac{h}{mv}\), lös ut \(v\)
+$ v=\frac{6,626\cdot10^{-34}}{9,109\cdot10^{-31}\cdot0,10\cdot10^{-9}}\approx7,274\cdot10^6~m/s
+# Elektronernas rörelseenergi: \(E_k=\dfrac{mv^2}{2}\)
+$ E_k=\frac{9,109\cdot10^{-31}\cdot(7,274\cdot10^6)^2}{2}\approx2,410\cdot10^{-17}~J
+# Den elektriska energin blir rörelseenergi: \(eU=E_k\), lös ut \(U\)
+$ U=\frac{2,410\cdot10^{-17}}{1,602\cdot10^{-19}}\approx150~V
+# Mindre detaljer kräver kortare våglängd
+Synligt ljus har våglängder på 400–700 nm. Det är flera tusen gånger längre än elektronernas våglängd.
+= Accelerationsspänningen är 150 V. Elektronmikroskopet visar mindre detaljer, eftersom elektronernas våglängd är mycket kortare än ljusets.
+## 4.36
+? Hur beror våglängden på partikelns massa när farten är densamma?
+?a Hur beror våglängden på partikelns massa när farten är densamma?
+?b Vilken massa har elektronen? Hur hör våglängden ihop med massan och farten?
+a)
+# de Broglie-våglängden: \(\lambda=\dfrac{h}{mv}\)
+Farten är densamma. Då ger den minsta massan den längsta våglängden, och elektronen har minst massa.
+= Elektronen har längst de Broglie-våglängd.
+b)
+# de Broglie-våglängden: \(\lambda=\dfrac{h}{mv}\)
+$ \lambda=\frac{6,626\cdot10^{-34}}{9,109\cdot10^{-31}\cdot1,0\cdot10^6}\approx7,3\cdot10^{-10}~m
+= Elektronens våglängd är 0,73 nm.
+## 4.42
+? Vad är lika för de två partiklarna efter accelerationen? Hur beror farten på massan?
+?a Vad är lika för de två partiklarna efter accelerationen? Vilken av dem har minst rörelsemängd?
+?b Vilken fart får varje partikel?
+?c Vilken våglängd har varje partikel?
+a)
+# Båda får rörelseenergin \(eU\)
+Med samma rörelseenergi har den lättaste partikeln minst rörelsemängd, eftersom \(mv=\sqrt{2mE_k}\).
+# de Broglie-våglängden: \(\lambda=\dfrac{h}{mv}\)
+Minst rörelsemängd ger längst våglängd.
+= Elektronen får störst de Broglie-våglängd.
+b)
+# Den elektriska energin blir rörelseenergi: \(eU=\dfrac{mv^2}{2}\), lös ut \(v\)
+$ v_{\text{e}}=\sqrt{\frac{2\cdot1,602\cdot10^{-19}\cdot150}{9,109\cdot10^{-31}}}\approx7,264\cdot10^6~m/s
+$ v_{\text{p}}=\sqrt{\frac{2\cdot1,602\cdot10^{-19}\cdot150}{1,673\cdot10^{-27}}}\approx1,695\cdot10^5~m/s
+# de Broglie-våglängden: \(\lambda=\dfrac{h}{mv}\)
+$ \lambda_{\text{e}}=\frac{6,626\cdot10^{-34}}{9,109\cdot10^{-31}\cdot7,264\cdot10^6}\approx1,00\cdot10^{-10}~m
+$ \lambda_{\text{p}}=\frac{6,626\cdot10^{-34}}{1,673\cdot10^{-27}\cdot1,695\cdot10^5}\approx2,34\cdot10^{-12}~m
+= Elektronens våglängd är 1,00·10⁻¹⁰ m och protonens 2,34·10⁻¹² m.
+c)
+# Kvoten mellan våglängderna: \(\lambda=\dfrac{h}{mv}\) med \(mv=\sqrt{2mE_k}\)
+Partiklarna har samma rörelseenergi, så bara massorna skiljer sig åt.
+$ \frac{\lambda_{\text{e}}}{\lambda_{\text{p}}}=\sqrt{\frac{m_{\text{p}}}{m_{\text{e}}}}=\sqrt{\frac{1,673\cdot10^{-27}}{9,109\cdot10^{-31}}}\approx43
+= Elektronens våglängd är 43 gånger större.
+## GY25-FY2-FOTO-04
+? Vilken fart får elektronerna av spänningen? Hur hör våglängden ihop med farten?
+# Den elektriska energin blir rörelseenergi: \(eU=\dfrac{mv^2}{2}\), lös ut \(v\)
+$ v=\sqrt{\frac{2\cdot1,602\cdot10^{-19}\cdot54}{9,109\cdot10^{-31}}}\approx4,358\cdot10^6~m/s
+# de Broglie-våglängden: \(\lambda=\dfrac{h}{mv}\)
+$ \lambda=\frac{6,626\cdot10^{-34}}{9,109\cdot10^{-31}\cdot4,358\cdot10^6}\approx1,7\cdot10^{-10}~m
+= Elektronernas de Broglie-våglängd är 1,7·10⁻¹⁰ m. Det är ungefär avståndet mellan atomerna i en kristall.
+## 4.500
+? Hur hör våglängden ihop med massan och farten?
+?a Vilken massa har elektronen? Hur hör våglängden ihop med massan och farten?
+?b Vilken massa har protonen? Hur hör våglängden ihop med massan och farten?
+a)
+# de Broglie-våglängden: \(\lambda=\dfrac{h}{mv}\), lös ut \(v\)
+$ v=\frac{6,626\cdot10^{-34}}{9,109\cdot10^{-31}\cdot1,00\cdot10^{-9}}\approx7,27\cdot10^5~m/s
+= Elektronens fart är 7,27·10⁵ m/s.
+b)
+# de Broglie-våglängden: \(\lambda=\dfrac{h}{mv}\), lös ut \(v\)
+$ v=\frac{6,626\cdot10^{-34}}{1,673\cdot10^{-27}\cdot1,00\cdot10^{-9}}\approx396~m/s
+= Protonens fart är 396 m/s.
+## 4.502
+? Vilken fart får elektronerna av spänningen? Hur hör våglängden ihop med farten?
+?a Vilken fart får elektronerna av spänningen? Hur hör våglängden ihop med farten?
+?b Vilken fart får elektronerna av spänningen? Hur hör våglängden ihop med farten?
+?c Vilken fart får elektronerna av spänningen? Hur hör våglängden ihop med farten?
+a)
+# Den elektriska energin blir rörelseenergi: \(eU=\dfrac{mv^2}{2}\), lös ut \(v\)
+$ v=\sqrt{\frac{2\cdot1,602\cdot10^{-19}\cdot12}{9,109\cdot10^{-31}}}\approx2,054\cdot10^6~m/s
+# de Broglie-våglängden: \(\lambda=\dfrac{h}{mv}\)
+$ \lambda=\frac{6,626\cdot10^{-34}}{9,109\cdot10^{-31}\cdot2,054\cdot10^6}\approx3,5\cdot10^{-10}~m
+= Våglängden är 3,5·10⁻¹⁰ m.
+b)
+# Den elektriska energin blir rörelseenergi: \(eU=\dfrac{mv^2}{2}\), lös ut \(v\)
+$ v=\sqrt{\frac{2\cdot1,602\cdot10^{-19}\cdot30}{9,109\cdot10^{-31}}}\approx3,248\cdot10^6~m/s
+# de Broglie-våglängden: \(\lambda=\dfrac{h}{mv}\)
+$ \lambda=\frac{6,626\cdot10^{-34}}{9,109\cdot10^{-31}\cdot3,248\cdot10^6}\approx2,2\cdot10^{-10}~m
+= Våglängden är 2,2·10⁻¹⁰ m.
+c)
+# Den elektriska energin blir rörelseenergi: \(eU=\dfrac{mv^2}{2}\), lös ut \(v\)
+$ v=\sqrt{\frac{2\cdot1,602\cdot10^{-19}\cdot60}{9,109\cdot10^{-31}}}\approx4,594\cdot10^6~m/s
+# de Broglie-våglängden: \(\lambda=\dfrac{h}{mv}\)
+$ \lambda=\frac{6,626\cdot10^{-34}}{9,109\cdot10^{-31}\cdot4,594\cdot10^6}\approx1,6\cdot10^{-10}~m
+= Våglängden är 1,6·10⁻¹⁰ m.
+## 4.503
+? Vilken fart har partikeln? Hur hör rörelseenergin ihop med farten?
+?a Vilken fart har elektronen? Hur hör rörelseenergin ihop med farten?
+?b Vilken fart har neutronen? Hur hör rörelseenergin ihop med farten?
+a)
+# de Broglie-våglängden: \(\lambda=\dfrac{h}{mv}\), lös ut \(v\)
+$ v=\frac{6,626\cdot10^{-34}}{9,109\cdot10^{-31}\cdot0,30\cdot10^{-9}}\approx2,425\cdot10^6~m/s
+# Rörelseenergi: \(E_k=\dfrac{mv^2}{2}\)
+$ E_k=\frac{9,109\cdot10^{-31}\cdot(2,425\cdot10^6)^2}{2}\approx2,7\cdot10^{-18}~J
+= Elektronens rörelseenergi är 2,7·10⁻¹⁸ J.
+b)
+# de Broglie-våglängden: \(\lambda=\dfrac{h}{mv}\), lös ut \(v\)
+$ v=\frac{6,626\cdot10^{-34}}{1,675\cdot10^{-27}\cdot0,30\cdot10^{-9}}\approx1319~m/s
+# Rörelseenergi: \(E_k=\dfrac{mv^2}{2}\)
+$ E_k=\frac{1,675\cdot10^{-27}\cdot1319^2}{2}\approx1,46\cdot10^{-21}~J
+= Neutronens rörelseenergi är 1,5·10⁻²¹ J.
+## 4.504
+? Vilken fart ska elektronen ha för att få den våglängden? Hur får den den farten?
+# de Broglie-våglängden: \(\lambda=\dfrac{h}{mv}\), lös ut \(v\)
+$ v=\frac{6,626\cdot10^{-34}}{9,109\cdot10^{-31}\cdot0,050\cdot10^{-9}}\approx1,455\cdot10^7~m/s
+# Elektronens rörelseenergi: \(E_k=\dfrac{mv^2}{2}\)
+$ E_k=\frac{9,109\cdot10^{-31}\cdot(1,455\cdot10^7)^2}{2}\approx9,64\cdot10^{-17}~J
+# Den elektriska energin blir rörelseenergi: \(eU=E_k\), lös ut \(U\)
+$ U=\frac{9,64\cdot10^{-17}}{1,602\cdot10^{-19}}\approx602~V
+= Det krävs spänningen 602 V.
+## 4.505
+? Vilken fart har bilen i m/s? Hur hör våglängden ihop med massan och farten?
+# Bilens fart i m/s
+$ \frac{90}{3,6}=25~m/s
+# de Broglie-våglängden: \(\lambda=\dfrac{h}{mv}\)
+$ \lambda=\frac{6,626\cdot10^{-34}}{1200\cdot25}\approx2,2\cdot10^{-38}~m
+= Bilens de Broglie-våglängd är 2,2·10⁻³⁸ m.
+## 4.506
+? Vad är lika för två partiklar som har samma våglängd?
+# Samma våglängd ger samma rörelsemängd: \(\lambda=\dfrac{h}{mv}\)
+$ m_{\text{p}}v_{\text{p}}=m_{\text{e}}v_{\text{e}}
+# Lös ut kvoten mellan farterna
+$ \frac{v_{\text{p}}}{v_{\text{e}}}=\frac{m_{\text{e}}}{m_{\text{p}}}=\frac{9,109\cdot10^{-31}}{1,673\cdot10^{-27}}\approx0,000545
+= Kvoten är 0,00054.
+## 4.512
+? Vilken massa har neutronen? Hur hör våglängden ihop med massan och farten?
+# de Broglie-våglängden: \(\lambda=\dfrac{h}{mv}\)
+$ \lambda=\frac{6,626\cdot10^{-34}}{1,675\cdot10^{-27}\cdot2200}\approx1,8\cdot10^{-10}~m
+= Neutronens de Broglie-våglängd är 1,8·10⁻¹⁰ m.
+## 4.513
+? Bilda kvoten mellan våglängderna. Vilka storheter förkortas bort?
+# de Broglie-våglängden: \(\lambda=\dfrac{h}{mv}\)
+# Kvoten mellan våglängderna
+Farten och Plancks konstant är desamma och förkortas bort.
+$ \frac{\lambda_{\text{e}}}{\lambda_{\text{p}}}=\frac{m_{\text{p}}}{m_{\text{e}}}=\frac{1,6726\cdot10^{-27}}{9,109\cdot10^{-31}}\approx1836
+= Elektronens våglängd är 1 836 gånger längre.
+## 4.514
+? Vad händer med våglängden när farten blir dubbelt så stor?
+# de Broglie-våglängden: \(\lambda=\dfrac{h}{mv}\)
+Våglängden är omvänt proportionell mot farten. När farten fördubblas halveras våglängden. Grafen är en hyperbel.
+= Graf A visar hur våglängden beror av farten.
+## 4.515
+? Är våglängden proportionell eller omvänt proportionell mot farten?
+# de Broglie-våglängden: \(\lambda=\dfrac{h}{mv}\)
+Våglängden är omvänt proportionell mot farten.
+= Våglängden halveras.
+## 4.516
+? Vilket samband gäller för maximum bakom ett gitter?
+# Gitterekvationen: \(d\sin\theta=n\lambda\), lös ut \(\sin\theta\)
+$ \sin\theta=\frac{1\cdot0,10}{0,20}=0,50
+$ \theta=30^\circ
+= Vinkeln för första ordningens maximum är 30°.
+## 4.517
+? Hur stor är bollens våglängd? Jämför den med storleken på sakerna omkring bollen.
+# de Broglie-våglängden: \(\lambda=\dfrac{h}{mv}\)
+$ \lambda=\frac{6,626\cdot10^{-34}}{0,43\cdot20}\approx7,7\cdot10^{-35}~m
+# Vågegenskaper märks när öppningar är ungefär lika stora som våglängden
+Bollens våglängd är oerhört mycket mindre än allt som bollen kan passera.
+= Bollens våglängd är omkring 10⁻³⁴ m, alldeles för liten för att märkas.
+## 4.518
+? Vilken massa har protonen? Hur hör våglängden ihop med massan och farten?
+# de Broglie-våglängden: \(\lambda=\dfrac{h}{mv}\)
+$ \lambda=\frac{6,626\cdot10^{-34}}{1,673\cdot10^{-27}\cdot1,0\cdot10^5}\approx4,0\cdot10^{-12}~m
+= Protonens de Broglie-våglängd är 4,0·10⁻¹² m.
+## 4.519
+? Hur hör våglängden ihop med rörelsemängden?
+# de Broglie-våglängden: \(\lambda=\dfrac{h}{p}\)
+$ \lambda=\frac{6,626\cdot10^{-34}}{2,0\cdot10^{-24}}\approx3,3\cdot10^{-10}~m
+= Elektronens de Broglie-våglängd är 3,3·10⁻¹⁰ m.
+## 4.520
+? Är våglängden proportionell eller omvänt proportionell mot massan?
+# de Broglie-våglängden: \(\lambda=\dfrac{h}{mv}\)
+När farten är densamma är våglängden omvänt proportionell mot massan.
+= Den tyngre partikeln har halva våglängden.
+## 4.521
+? Vilken massa har neutronen? Hur hör våglängden ihop med massan och farten?
+# de Broglie-våglängden: \(\lambda=\dfrac{h}{mv}\), lös ut \(v\)
+$ v=\frac{6,626\cdot10^{-34}}{1,675\cdot10^{-27}\cdot0,20\cdot10^{-9}}\approx2,0\cdot10^3~m/s
+= Neutronen ska ha farten 2,0·10³ m/s.
+## 4.522
+? Vilken fart får elektronen av spänningen? Hur hör våglängden ihop med farten?
+# Den elektriska energin blir rörelseenergi: \(eU=\dfrac{mv^2}{2}\), lös ut \(v\)
+$ v=\sqrt{\frac{2\cdot1,602\cdot10^{-19}\cdot100}{9,109\cdot10^{-31}}}\approx5,931\cdot10^6~m/s
+# de Broglie-våglängden: \(\lambda=\dfrac{h}{mv}\)
+$ \lambda=\frac{6,626\cdot10^{-34}}{9,109\cdot10^{-31}\cdot5,931\cdot10^6}\approx1,23\cdot10^{-10}~m
+= Elektronens de Broglie-våglängd är 0,12 nm.
+## 4.523
+? Vilken våglängd ska elektronen ha? Hur hör den ihop med farten?
+# de Broglie-våglängden: \(\lambda=\dfrac{h}{mv}\), lös ut \(v\)
+$ v=\frac{6,626\cdot10^{-34}}{9,109\cdot10^{-31}\cdot530\cdot10^{-9}}\approx1,4\cdot10^3~m/s
+= Elektronen måste ha farten 1,4·10³ m/s.
+## 4.524
+? Vilken fart har elektronen? Hur hör rörelseenergin ihop med farten?
+# de Broglie-våglängden: \(\lambda=\dfrac{h}{mv}\), lös ut \(v\)
+$ v=\frac{6,626\cdot10^{-34}}{9,109\cdot10^{-31}\cdot0,20\cdot10^{-9}}\approx3,637\cdot10^6~m/s
+# Rörelseenergi: \(E_k=\dfrac{mv^2}{2}\)
+$ E_k=\frac{9,109\cdot10^{-31}\cdot(3,637\cdot10^6)^2}{2}\approx6,02\cdot10^{-18}~J
+# Räkna om till elektronvolt: \(1~\text{eV}=1,602\cdot10^{-19}~\text{J}\)
+$ E_k=\frac{6,02\cdot10^{-18}}{1,602\cdot10^{-19}}\approx38~eV
+= Elektronens rörelseenergi är 38 eV.
+## 4.525
+? Vad har ljus och elektroner gemensamt om båda ger ett sådant mönster?
+# Interferens uppstår bara med vågor
+Ringarna är ett interferensmönster, precis som mönstret bakom ett gitter.
+= Elektroner har vågegenskaper.

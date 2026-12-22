@@ -1,0 +1,636 @@
+## 1.21
+a)
+# Tangens är motstående katet genom närliggande katet
+$ \tan v=\frac x8
+$ x=8\tan v
+b)
+# Sätt in \(x=12\) i sambandet \(x=8\tan v\)
+$ 12=8\tan v
+$ v=\arctan1,5\approx0,9828
+# Vinkeln ökar med \(\frac{\pi}{12}\) rad/s: \(v=\frac{\pi}{12}t\)
+$ t=\frac{12v}{\pi}\approx\frac{12\cdot0,9828}{\pi}\approx3,75
+## 1.55
+# Medellinjen är medelvärdet av max och min, amplituden är halva skillnaden
+$ B=\frac{24+12}{2}=18
+$ A=\frac{24-12}{2}=6
+# Bestäm \(k\) ur perioden: \(k=\frac{2\pi}{T}\)
+$ k=\frac{2\pi}{24}=\frac{\pi}{12}
+Temperaturen är som högst vid \(t=0\). Det stämmer med cosinus utan förskjutning.
+## 1.128
+a)
+# Största värdet är medellinjen plus amplituden
+$ 3,2+1,1=4,3
+b)
+# Perioden för \(\sin(kt)\) och \(\cos(kt)\) är \(\frac{2\pi}{k}\)
+$ T=\frac{2\pi}{\pi/6}=12
+c)
+# Cosinus är störst när vinkeln är 0
+$ \frac{\pi}{6}(t-2)=0\quad\Leftrightarrow\quad t=2
+## 1.02
+a)
+# Sinus varierar mellan \(-1\) och 1
+$ h_{\text{max}}=22+18=40
+$ h_{\text{min}}=22-18=4
+b)
+# Sätt \(h(t)=31\) och lös ut sinus
+$ 22+18\sin\left(\frac{\pi}{20}t-\frac{\pi}{2}\right)=31
+$ \sin\left(\frac{\pi}{20}t-\frac{\pi}{2}\right)=\frac12
+# Första gången är vinkeln \(\frac{\pi}{6}\)
+$ \frac{\pi}{20}t-\frac{\pi}{2}=\frac{\pi}{6}
+$ \frac{\pi}{20}t=\frac{2\pi}{3}
+$ t=\frac{40}{3}\approx13,3
+## 1.480
+# Största värdet är medellinjen plus amplituden
+$ 12+4=16
+= Det största värdet är 16.
+## 1.11
+a)
+# Läs av i grafen
+Största höjden är 14 m, minsta höjden är 2 m och ett varv tar 12 s.
+# Medellinjen är medelvärdet av max och min, amplituden är halva skillnaden
+$ B=\frac{14+2}{2}=8
+$ A=\frac{14-2}{2}=6
+# Bestäm \(k\) ur perioden: \(k=\frac{2\pi}{T}\)
+$ k=\frac{2\pi}{12}=\frac{\pi}{6}
+Grafen börjar på medellinjen och stiger. Det stämmer med sinus utan förskjutning.
+b)
+# Sätt upp olikheten \(h(t)\gt11\) och lös ut sinus
+$ 8+6\sin\left(\frac{\pi t}{6}\right)\gt11
+$ \sin\left(\frac{\pi t}{6}\right)\gt\frac12
+# Sinus är större än \(\frac12\) mellan \(\frac{\pi}{6}\) och \(\frac{5\pi}{6}\)
+$ \frac{\pi}{6}\lt\frac{\pi t}{6}\lt\frac{5\pi}{6}
+$ 1\lt t\lt5
+$ 5-1=4
+## 1.481
+# Minsta värdet är medellinjen minus amplituden
+$ 3,2-1,1=2,1
+## 1.47
+a)
+# Medellinjen är medelvärdet av max och min, amplituden är halva skillnaden
+$ \frac{22+10}{2}=16
+$ \frac{22-10}{2}=6
+# Bestäm \(k\) ur perioden: \(k=\frac{2\pi}{T}\)
+$ k=\frac{2\pi}{24}=\frac{\pi}{12}
+# Medellinjen passeras uppåt när vinkeln i sinus är 0
+Det sker vid \(t=6\), så vinkeln är \(\frac{\pi}{12}(t-6)\).
+= Till exempel \(T(t)=16+6\sin\left(\frac{\pi}{12}(t-6)\right)\).
+b)
+# Sätt in \(t=9\) i modellen
+$ T(9)=16+6\sin\left(\frac{\pi}{12}\cdot3\right)=16+6\sin\frac{\pi}{4}
+$ T(9)=16+3\sqrt2\approx20,2
+# Jämför med mätvärdet
+Skillnaden är cirka 0,2 °C. Så liten skillnad kan bero på mätosäkerhet.
+= Modellen ger \(T(9)=16+3\sqrt2\approx20,2\) °C, så mätningen stämmer bra med modellen men inte exakt.
+## 1.60
+a)
+# Tangens är motstående katet genom närliggande katet
+$ \tan v=\frac{x}{12}
+$ x=12\tan v
+b)
+# Sätt in \(x=20\) och lös ut vinkeln
+$ \tan v=\frac{20}{12}=\frac53
+$ v=\arctan\frac53\approx59,0^\circ
+## 1.336
+a)
+# Sätt \(d(t)=3,4\) och lös ut sinus
+$ 2,8+1,1\sin\left(\frac{\pi}{6}(t-1,5)\right)=3,4
+$ \sin\left(\frac{\pi}{6}(t-1,5)\right)=\frac{6}{11}
+# Lös ekvationen: \(v_1=\arcsin\frac{6}{11}\) och \(v_2=\pi-v_1\)
+$ v_1\approx0,5769,\qquad v_2\approx2,5647
+$ t_1=1,5+\frac{6v_1}{\pi}\approx2,602
+$ t_2=1,5+\frac{6v_2}{\pi}\approx6,398
+# Lägg till perioden 12 h
+$ t_3\approx14,602,\qquad t_4\approx18,398
+[G 1.336]
+Grafen ligger över linjen mellan \(t_1\) och \(t_2\) och mellan \(t_3\) och \(t_4\).
+= \(2,602\lt t\lt6,398\) och \(14,602\lt t\lt18,398\).
+b)
+# Två lika långa intervall
+$ 2(6,398-2,602)=7,592\approx7,59
+= Cirka 7,59 h.
+## 1.483
+# Sinus är störst när vinkeln är \(\frac{\pi}{2}\)
+$ \frac{2\pi t}{6}=\frac{\pi}{2}
+$ t=\frac64=1,5
+## 1.76
+a)
+# Läs av i grafen
+Största värdet är 11 och minsta värdet är 3. Maximipunkterna ligger vid \(t=2\) och \(t=14\), så perioden är 12.
+# Medellinjen är medelvärdet av max och min, amplituden är halva skillnaden
+$ B=\frac{11+3}{2}=7
+$ A=\frac{11-3}{2}=4
+# Bestäm \(k\) ur perioden: \(k=\frac{2\pi}{T}\)
+$ k=\frac{2\pi}{12}=\frac{\pi}{6}
+# Cosinus är störst när vinkeln är 0
+Ett maximum ligger vid \(t=2\), så \(t_0=2\).
+b)
+# Sätt upp olikheten \(h(t)\ge9\) och lös ut cosinus
+$ 4\cos\left(\frac{\pi}{6}(t-2)\right)+7\ge9
+$ \cos\left(\frac{\pi}{6}(t-2)\right)\ge\frac12
+# Cosinus är minst \(\frac12\) mellan \(-\frac{\pi}{3}\) och \(\frac{\pi}{3}\)
+$ -\frac{\pi}{3}\le\frac{\pi}{6}(t-2)\le\frac{\pi}{3}
+$ -2\le t-2\le2
+$ 0\le t\le4
+Intervallet är 4 h långt.
+c)
+# Villkoret gäller 2 h före och 2 h efter varje maximum
+Runt \(t=2\) gäller det för \(0\le t\le4\), och runt \(t=14\) för \(12\le t\le16\).
+# Ta med den del som ligger i \(2\le t\le14\)
+$ 2\le t\le4\quad\text{och}\quad12\le t\le14
+## 1.88
+# Sätt upp olikheten \(h(t)\ge2,20\) och lös ut sinus
+$ 1,8+0,65\sin(0,9t-0,4)\ge2,20
+$ \sin(0,9t-0,4)\ge\frac{0,40}{0,65}=\frac{8}{13}
+# Bestäm vinklarna i ett varv
+$ v_1=\arcsin\frac{8}{13}\approx0,663
+$ v_2=\pi-v_1\approx2,479
+Olikheten gäller mellan \(v_1\) och \(v_2\).
+# Jämför med ett helt varv, \(2\pi\)
+$ \frac{v_2-v_1}{2\pi}\approx\frac{1,816}{2\pi}\approx0,289
+Andelen är mindre än 50 %. Det är rimligt, eftersom 2,20 m ligger över medellinjen 1,8 m.
+## 1.90
+a)
+# Medellinjen är lägsta punkten plus radien
+$ 3+\frac{32}{2}=3+16=19
+Amplituden är radien, 16 m.
+# Bestäm \(k\) ur perioden: \(k=\frac{2\pi}{T}\)
+$ k=\frac{2\pi}{40}=\frac{\pi}{20}
+# Välj sinus eller cosinus
+Gondolen är på medelhöjd och på väg uppåt vid \(t=0\). Det stämmer med sinus utan förskjutning.
+= \(h(t)=19+16\sin\frac{\pi t}{20}\).
+b)
+# Sätt \(h(t)=30\) och lös ut sinus
+$ 19+16\sin\frac{\pi t}{20}=30
+$ \sin\frac{\pi t}{20}=\frac{11}{16}
+# Första lösningen
+$ \frac{\pi t}{20}=\arcsin\frac{11}{16}\approx0,7581
+$ t\approx\frac{20\cdot0,7581}{\pi}\approx4,83
+= Efter cirka 4,83 s.
+## 1.486
+# Kedjeregeln: \((\sin kt)'=k\cos kt\)
+$ T'(t)=4\cdot\frac{\pi}{12}\cos\left(\frac{\pi t}{12}\right)=\frac{\pi}{3}\cos\left(\frac{\pi t}{12}\right)
+# Sätt in \(t=3\) och använd \(\cos\frac{\pi}{4}=\frac{\sqrt2}{2}\)
+$ T'(3)=\frac{\pi}{3}\cos\frac{\pi}{4}=\frac{\pi}{3}\cdot\frac{\sqrt2}{2}=\frac{\pi\sqrt2}{6}
+## 1.97
+a)
+# Tangens är motstående katet genom närliggande katet
+$ \tan v=\frac{x}{20}
+$ x=20\tan v
+b)
+# Sätt in \(v=35^\circ\)
+$ x=20\tan35^\circ\approx14,0
+c)
+# Sätt in \(x=30\) och lös ut vinkeln
+$ \tan v=\frac{30}{20}=1,5
+$ v=\arctan1,5\approx56,3^\circ
+## 1.487
+a)
+# Skillnaden är dubbla amplituden
+$ 2\cdot5=10
+b)
+# Kedjeregeln: \((\cos kt)'=-k\sin kt\)
+$ h'(t)=-5\cdot\frac{\pi}{6}\sin\left(\frac{\pi t}{6}\right)=-\frac{5\pi}{6}\sin\left(\frac{\pi t}{6}\right)
+# Sätt in \(t=3\) och använd \(\sin\frac{\pi}{2}=1\)
+$ h'(3)=-\frac{5\pi}{6}\sin\frac{\pi}{2}=-\frac{5\pi}{6}
+## 1.127
+? Sätt modellerna lika. Kan du utveckla \(\cos\left(\frac{\pi t}{6}-\frac{\pi}{6}\right)\) med en subtraktionsformel?
+# Sätt modellerna lika och låt \(u=\frac{\pi t}{6}\)
+$ 1,2\cos u=0,8\cos\left(u-\frac{\pi}{6}\right)
+$ 1,5\cos u=\cos\left(u-\frac{\pi}{6}\right)
+# Subtraktionsformeln: \(\cos(u-v)=\cos u\cos v+\sin u\sin v\)
+$ 1,5\cos u=\frac{\sqrt3}{2}\cos u+\frac12\sin u
+# Samla \(\cos u\) och dela med \(\cos u\)
+$ (3-\sqrt3)\cos u=\sin u
+$ \tan u=3-\sqrt3
+$ u=\arctan(3-\sqrt3)\approx0,903
+# Lös ut \(t\) ur \(u=\frac{\pi t}{6}\)
+$ t=\frac{6u}{\pi}\approx1,72
+= Modellerna ger samma nivå första gången efter cirka 1,72 h.
+## 1.488
+# Medellinjen är medelvärdet av max och min, amplituden är halva skillnaden
+$ \frac{43+3}{2}=23
+$ \frac{43-3}{2}=20
+# Bestäm \(k\) ur perioden: \(k=\frac{2\pi}{T}\)
+$ k=\frac{2\pi}{24}
+# Gondolen startar längst ned: använd \(-\cos\)
+\(-\cos\left(\frac{2\pi}{24}t\right)\) har sitt minsta värde vid \(t=0\).
+= En möjlig modell är \(f(t)=23-20\cos\left(\frac{2\pi}{24}t\right)\).
+## 1.337
+ihop
+= Mellan dag 124 och dag 218.
+# Sätt \(L(t)=16\) och lös ut sinus
+$ 12,4+5,2\sin\left(\frac{2\pi}{365}(t-80)\right)=16
+$ \sin\left(\frac{2\pi}{365}(t-80)\right)=\frac{3,6}{5,2}\approx0,6923
+[G 1.337]
+a)
+# Första lösningen: \(v_1=\arcsin0,6923\)
+$ v_1\approx0,7647
+$ t_1=80+\frac{365v_1}{2\pi}\approx124,4
+= Från dag 124.
+b)
+# Andra lösningen: \(v_2=\pi-v_1\)
+$ v_2\approx\pi-0,7647\approx2,3769
+$ t_2=80+\frac{365v_2}{2\pi}\approx218,1
+= Till dag 218.
+## 1.489
+# Medellinjen är medelvärdet av max och min, amplituden är halva skillnaden
+$ \frac{4,8+0,8}{2}=2,8
+$ \frac{4,8-0,8}{2}=2
+# Bestäm \(k\) ur perioden: \(k=\frac{2\pi}{T}\)
+$ k=\frac{2\pi}{12}
+# Nivån är lägst vid \(t=0\): använd \(-\cos\)
+\(-\cos\left(\frac{2\pi}{12}t\right)\) har sitt minsta värde vid \(t=0\).
+= En möjlig modell är \(f(t)=2,8-2\cos\left(\frac{2\pi}{12}t\right)\).
+## 1.129
+a)
+# Läs av i grafen
+Största höjden är 46 m och minsta höjden är 10 m.
+# Medellinjen är medelvärdet av max och min, amplituden är halva skillnaden
+$ B=\frac{46+10}{2}=28
+$ A=\frac{46-10}{2}=18
+# Från maximum till minimum är det en halv period
+$ \frac T2=10-4=6\quad\Leftrightarrow\quad T=12
+$ k=\frac{2\pi}{12}=\frac{\pi}{6}
+# Cosinus är störst när vinkeln är 0
+Maximum ligger vid \(t=4\), så \(t_0=4\).
+= \(h(t)=18\cos\left(\frac{\pi}{6}(t-4)\right)+28\).
+b)
+# Sätt upp olikheten \(h(t)\gt37\) och lös ut cosinus
+$ 18\cos\left(\frac{\pi}{6}(t-4)\right)+28\gt37
+$ \cos\left(\frac{\pi}{6}(t-4)\right)\gt\frac12
+# Cosinus är större än \(\frac12\) mellan \(-\frac{\pi}{3}\) och \(\frac{\pi}{3}\)
+$ -\frac{\pi}{3}\lt\frac{\pi}{6}(t-4)\lt\frac{\pi}{3}
+$ 2\lt t\lt6
+$ 6-2=4
+= 4 h.
+## 1.169
+a)
+# Största värdet är medellinjen plus amplituden
+$ 2,4+0,8=3,2
+# Minsta värdet är medellinjen minus amplituden
+$ 2,4-0,8=1,6
+b)
+# Djupet är 2,4 m när sinusdelen är 0
+$ \frac{\pi}{6}(t-1)=0\quad\Leftrightarrow\quad t=1
+c)
+# Perioden för \(\sin(kt)\) och \(\cos(kt)\) är \(\frac{2\pi}{k}\)
+$ T=\frac{2\pi}{\pi/6}=12
+= Perioden är 12 timmar. Vattendjupet varierar på samma sätt var 12:e timme.
+## 1.490
+? Bestäm medellinje och amplitud ur högsta och lägsta temperaturen. När är cosinus som störst?
+ihop
+a)
+# Medellinjen är medelvärdet av största och minsta värdet
+$ D=\frac{26+14}{2}=20
+= \(D=20\).
+b)
+# Amplituden är halva skillnaden
+$ A=\frac{26-14}{2}=6
+= \(A=6\).
+c)
+# Cosinus är störst när vinkeln är 0
+$ \frac{\pi}{12}(t-c)=0\quad\Leftrightarrow\quad t=c
+Temperaturen är som högst klockan 15.00, så \(c=15\).
+= \(c=15\).
+## 1.170
+ihop
+a)
+# Medellinjen är medelvärdet av största och minsta värdet
+$ m=\frac{20+12}{2}=16
+= \(m=16\).
+b)
+# Amplituden är halva skillnaden
+$ A=\frac{20-12}{2}=4
+= \(A=4\).
+c)
+# Cosinus är störst när vinkeln är 0
+$ \frac{\pi}{12}(t-c)=0\quad\Leftrightarrow\quad t=c
+Temperaturen är som högst klockan 15, så \(c=15\).
+= \(c=15\).
+## 1.174
+a)
+# Jämför med \(f(t)=D+A\sin(k(t-c))\): medellinjen är \(y=D\)
+$ D=7
+b)
+# Amplituden är faktorn framför sinus
+$ A=3
+c)
+# Perioden för \(\sin(kt)\) och \(\cos(kt)\) är \(\frac{2\pi}{k}\)
+$ T=\frac{2\pi}{\pi/4}=8
+## 1.492
+? När har cosinusmodellen sitt maximum? Hur stor del av en period är det från ett maximum till nästa minimum?
+# Cosinus är störst när vinkeln är 0
+$ \frac{2\pi}{365}(t-172)=0\quad\Leftrightarrow\quad t=172
+# Minimum kommer en halv period efter maximum
+$ t=172+\frac{365}{2}=354,5
+= Cirka dag 355.
+## 1.175
+# Medellinjen är medelvärdet av max och min, amplituden är halva skillnaden
+$ m=\frac{18+6}{2}=12
+$ A=\frac{18-6}{2}=6
+# Bestäm \(k\) ur perioden: \(k=\frac{2\pi}{T}\)
+$ k=\frac{2\pi}{10}=\frac{\pi}{5}
+# Medellinjen passeras uppåt när vinkeln i sinus är 0
+Det sker vid \(t=2\), så \(c=2\).
+## 1.493
+# Nivån är 3 m när sinusdelen är 0
+$ \sin\left(\frac{\pi}{6}(t-1)\right)=0
+# Efter vinkeln 0 är nästa nollställe \(\pi\)
+$ \frac{\pi}{6}(t-1)=\pi
+$ t-1=6
+$ t=7
+## 1.338
+# Sätt \(h(t)=20\) och lös ut cosinus
+$ 14+11\cos\left(\frac{\pi}{18}(t-5)\right)=20
+$ \cos\left(\frac{\pi}{18}(t-5)\right)=\frac{6}{11}
+# Första lösningen: \(v_1=\arccos\frac{6}{11}\)
+$ v_1\approx0,9939
+$ t_1=5+\frac{18v_1}{\pi}\approx10,69
+# Andra lösningen: \(v_2=2\pi-v_1\)
+$ v_2\approx2\pi-0,9939\approx5,2893
+$ t_2=5+\frac{18v_2}{\pi}\approx35,31
+## 1.494
+# Sinus är \(-1\) första gången när vinkeln är \(\frac{3\pi}{2}\)
+$ 100\pi t=\frac{3\pi}{2}
+$ t=\frac{3}{200}=0,015
+## 1.176
+# Sätt \(h(t)=25\) och lös ut cosinus
+$ 18-14\cos\left(\frac{\pi t}{20}\right)=25
+$ \cos\left(\frac{\pi t}{20}\right)=-\frac12
+# Cosinus är \(-\frac12\) vid \(\frac{2\pi}{3}\) och \(\frac{4\pi}{3}\)
+$ \frac{\pi t}{20}=\frac{2\pi}{3}\quad\Leftrightarrow\quad t=\frac{40}{3}\approx13,3
+$ \frac{\pi t}{20}=\frac{4\pi}{3}\quad\Leftrightarrow\quad t=\frac{80}{3}\approx26,7
+Båda tiderna ligger i första varvet, \(0\le t\le40\).
+## 1.495
+# Perioden för \(\sin(kt)\) och \(\cos(kt)\) är \(\frac{2\pi}{k}\)
+$ T=\frac{2\pi}{\pi/45}=90
+Tiden mellan två maximipunkter är en period.
+= 90 tidsenheter.
+## 1.177
+? Sätt \(f(t)=g(t)\) och förenkla. Hur kan du skriva om ekvationen så att den bara innehåller tangens?
+# Sätt modellerna lika och förenkla
+$ \sin\left(\frac{\pi t}{3}\right)=\cos\left(\frac{\pi t}{3}\right)
+# Dela med cosinus: \(\tan v=\frac{\sin v}{\cos v}\)
+$ \tan\left(\frac{\pi t}{3}\right)=1
+# Tangens har perioden \(\pi\)
+$ \frac{\pi t}{3}=\frac{\pi}{4}+n\pi
+$ t=0,75+3n
+För \(n=0\) blir \(t=0,75\).
+= \(t=0,75\). Tangens har perioden \(\pi\), och det motsvarar 3 tidsenheter. Därför visar sensorerna samma värde var 3:e tidsenhet.
+## 1.496
+# Sätt in \(t=0\)
+$ h(0)=18+12\sin\left(-\frac{\pi}{2}\right)
+# Använd \(\sin\left(-\frac{\pi}{2}\right)=-1\)
+$ h(0)=18-12=6
+= \(h(0)=6\).
+## 1.265
+a)
+# Cosinus varierar mellan \(-1\) och 1
+$ h_{\text{max}}=14+12=26
+$ h_{\text{min}}=14-12=2
+b)
+# Perioden för \(\sin(kt)\) och \(\cos(kt)\) är \(\frac{2\pi}{k}\)
+$ T=\frac{2\pi}{\pi/20}=40
+c)
+# Höjden är 14 m när cosinusdelen är 0
+$ \cos\left(\frac{\pi t}{20}\right)=0
+# Första gången är vinkeln \(\frac{\pi}{2}\)
+$ \frac{\pi t}{20}=\frac{\pi}{2}\quad\Leftrightarrow\quad t=10
+## 1.497
+# Kedjeregeln: \((\sin kt)'=k\cos kt\)
+$ T'(t)=7\cdot\frac{\pi}{12}\cos\left(\frac{\pi t}{12}\right)=\frac{7\pi}{12}\cos\left(\frac{\pi t}{12}\right)
+# Sätt in \(t=6\) och använd \(\cos\frac{\pi}{2}=0\)
+$ T'(6)=\frac{7\pi}{12}\cos\frac{\pi}{2}=0
+## 1.266
+# Medellinjen är medelvärdet av max och min, amplituden är halva skillnaden
+$ a=\frac{24+12}{2}=18
+$ b=\frac{24-12}{2}=6
+# Bestäm \(c\) ur perioden: \(c=\frac{2\pi}{T}\)
+$ c=\frac{2\pi}{24}=\frac{\pi}{12}
+# Medellinjen passeras uppåt när vinkeln i sinus är 0
+Det sker klockan 09.00, så \(d=9\).
+## 1.339
+# Rita båda modellerna för \(0\le t\le365\)
+[G 1.339]
+# Bestäm skärningspunkterna med ett digitalt verktyg
+$ t_1\approx199,24
+$ t_2\approx289,24
+## 1.498
+? Sätt modellerna lika och förenkla. För vilken vinkel är sinus och cosinus lika stora?
+# Sätt modellerna lika och förenkla
+$ \cos\left(\frac{\pi t}{4}\right)=\sin\left(\frac{\pi t}{4}\right)
+# Sinus och cosinus är lika första gången vid \(\frac{\pi}{4}\)
+$ \frac{\pi t}{4}=\frac{\pi}{4}\quad\Leftrightarrow\quad t=1
+## 1.279
+? Jämför med \(A\sin(kt+v)\). Vilken multipel av \(\pi\) ger den första positiva tiden då \(s(t)=0\)?
+# Amplituden är faktorn framför sinus
+$ A=4
+# Perioden för \(\sin(kt)\) och \(\cos(kt)\) är \(\frac{2\pi}{k}\)
+$ T=\frac{2\pi}{5}
+# Sinus är 0 när vinkeln är en multipel av \(\pi\)
+Vid \(t=0\) är vinkeln \(\frac{\pi}{6}\), så nästa nollställe fås när vinkeln är \(\pi\).
+$ 5t+\frac{\pi}{6}=\pi
+$ 5t=\frac{5\pi}{6}\quad\Leftrightarrow\quad t=\frac{\pi}{6}
+## 1.499
+# Trycket är större än 80 när sinus är positiv
+$ 80+20\sin\left(\frac{2\pi t}{5}\right)\gt80\quad\Leftrightarrow\quad\sin\left(\frac{2\pi t}{5}\right)\gt0
+Sinus är positiv under halva varje period.
+## 1.283
+# Sätt in \(t=0\) och använd \(\cos0=1\)
+$ a+b=11
+# Sätt in \(t=6\) och använd \(\cos\pi=-1\)
+$ a-b=3
+# Addera ekvationerna
+$ 2a=14\quad\Leftrightarrow\quad a=7
+$ b=11-7=4
+## 1.500
+# Kortare period ger tätare svängningar
+[G 1.500]
+Modellen med perioden 12 h gör tre svängningar på 36 h. Den andra gör två.
+# Lutningen genom medellinjen: derivatans största värde är \(A\cdot k\)
+$ A\cdot\frac{2\pi}{12}\gt A\cdot\frac{2\pi}{18}
+Amplituderna är lika, så kortast period ger störst lutning.
+= Grafen med perioden 12 h har tätare svängningar och är brantare genom medellinjen. Den modellen förändras snabbast där.
+## 1.294
+a)
+# Medellinjen är lägsta punkten plus radien
+$ 5+20=25
+Amplituden är radien, 20 m.
+# Bestäm \(k\) ur perioden: \(k=\frac{2\pi}{T}\)
+$ k=\frac{2\pi}{40}=\frac{\pi}{20}
+# Välj sinus eller cosinus
+Gondolen är på medelhöjd och på väg uppåt vid \(t=0\). Det stämmer med sinus utan förskjutning.
+b)
+# Sätt \(h(t)=35\) och lös ut sinus
+$ 25+20\sin\left(\frac{\pi t}{20}\right)=35
+$ \sin\left(\frac{\pi t}{20}\right)=\frac12
+# Första gången är vinkeln \(\frac{\pi}{6}\)
+$ \frac{\pi t}{20}=\frac{\pi}{6}
+$ t=\frac{10}{3}\approx3,33
+## 1.501
+? Kalla medellinjen \(D\) och amplituden \(A\). Vilka två samband med max och min kan du ställa upp?
+# Medellinjen \(D\) och amplituden \(A\) ger max och min
+$ D+A=17
+$ D-A=5
+# Addera ekvationerna
+$ 2D=22\quad\Leftrightarrow\quad D=11
+# Sätt in \(D=11\)
+$ A=17-11=6
+Ekvationssystemet har bara en lösning.
+= Medellinjen är \(y=11\) och amplituden är 6. Inga andra värden är möjliga, eftersom \(D+A=17\) och \(D-A=5\) bara har den lösningen.
+## 1.310
+a)
+# Cosinus är störst när vinkeln är 0
+$ \frac{\pi(t-14)}{12}=0\quad\Leftrightarrow\quad t=14
+b)
+# Minsta värdet är medellinjen minus amplituden
+$ 18-5=13
+c)
+# Sätt in \(t=8\) och använd \(\cos\left(-\frac{\pi}{2}\right)=0\)
+$ T(8)=18+5\cos\left(-\frac{\pi}{2}\right)=18
+## 1.502
+# Perioden för \(\sin(kt)\) och \(\cos(kt)\) är \(\frac{2\pi}{k}\)
+Här är \(k=\frac{\pi}{5}\), hela faktorn framför \(t\).
+$ T=\frac{2\pi}{\pi/5}=10
+= Perioden är 10. Hugo läser av nämnaren, men perioden är \(2\pi\) delat med hela faktorn framför \(t\), alltså \(\frac{\pi}{5}\).
+## 1.340
+? Kan du få maximum genom att addera amplituderna? Rita grafen och kontrollera även intervallets ändpunkter.
+# Rita \(y=H(t)\) för \(0\le t\le9\)
+[G 1.340]
+De två sinusuttrycken är inte störst samtidigt, så amplituderna kan inte bara adderas.
+# Bestäm maximipunkten med ett digitalt verktyg
+$ t\approx1,616
+$ H(t)\approx2,645
+I ändpunkterna är värdet mindre: \(H(0)=1,6\) och \(H(9)\approx1,62\).
+= Den största våghöjden är cirka 2,645, vid \(t\approx1,616\) s.
+## 1.503
+# Tolka värdena: medellinje, max, medellinje, min
+# Medellinjen är medelvärdet av max och min, amplituden är halva skillnaden
+$ \frac{8+(-4)}{2}=2
+$ \frac{8-(-4)}{2}=6
+# Bestäm \(k\) ur perioden: \(k=\frac{2\pi}{T}\)
+$ k=\frac{2\pi}{10}=\frac{\pi}{5}
+# Välj sinus eller cosinus
+Vid \(t=0\) ligger värdet på medellinjen och är på väg uppåt. Det stämmer med sinus utan förskjutning.
+= \(f(t)=2+6\sin\left(\frac{\pi t}{5}\right)\). Medellinjen är 2, amplituden är 6 och perioden är 10.
+## 1.311
+a)
+# Sätt in \(t=2\) och använd \(\tan\frac{\pi}{3}=\sqrt3\)
+$ d(2)=40\tan\frac{\pi}{3}=40\sqrt3\approx69,3
+b)
+# Derivera: \((\tan kt)'=\frac{k}{\cos^2kt}\)
+$ d'(t)=40\cdot\frac{\pi}{6}\cdot\frac{1}{\cos^2\left(\frac{\pi t}{6}\right)}
+# Sätt in \(t=2\) och använd \(\cos\frac{\pi}{3}=\frac12\)
+$ d'(2)=40\cdot\frac{\pi}{6}\cdot\frac{1}{\left(\frac12\right)^2}=\frac{80\pi}{3}\approx83,8
+## 1.504
+? Vilket är cosinus minsta värde, och vid vilken vinkel får cosinus det värdet första gången?
+# Cosinus är \(-1\) första gången när vinkeln är \(\pi\)
+$ \frac{\pi t}{6}=\pi
+$ t=6
+= Efter 6 h.
+## 1.314
+a)
+# Perioden för \(\sin(kt)\) och \(\cos(kt)\) är \(\frac{2\pi}{k}\)
+$ T=\frac{2\pi}{\pi/4}=8
+b)
+# Sinus varierar mellan \(-1\) och 1
+$ h_{\text{max}}=1,8+0,35=2,15
+$ h_{\text{min}}=1,8-0,35=1,45
+c)
+# Sinus är störst när vinkeln är \(\frac{\pi}{2}\)
+$ \frac{\pi t}{4}=\frac{\pi}{2}\quad\Leftrightarrow\quad t=2
+## 1.315
+# Medellinjen är medelvärdet av max och min, amplituden är halva skillnaden
+$ \frac{18+6}{2}=12
+$ \frac{18-6}{2}=6
+# Bestäm \(k\) ur perioden: \(k=\frac{2\pi}{T}\)
+$ k=\frac{2\pi}{365}
+# Cosinus är störst när vinkeln är 0
+Maximum inträffar dag 172, så vinkeln är \(\frac{2\pi}{365}(t-172)\).
+## 1.505
+? Vad måste gälla för sinusdelen när nivån ligger över medellinjen?
+# Nivån är över 3 m när sinus är positiv
+$ 3+1,5\sin\left(\frac{\pi t}{4}\right)\gt3\quad\Leftrightarrow\quad\sin\left(\frac{\pi t}{4}\right)\gt0
+Sinus är positiv under halva varje period.
+= Under halva perioden, alltså 50 %.
+## 1.328
+a)
+# Perioden för \(\sin(kt)\) och \(\cos(kt)\) är \(\frac{2\pi}{k}\)
+$ T=\frac{2\pi}{\pi/3}=6
+b)
+# Sätt in \(t=2\) och använd \(\cos\frac{2\pi}{3}=-\frac12\)
+$ h(2)=1,2+0,4\cdot\left(-\frac12\right)=1,0
+c)
+# Höjden är 1,2 m när cosinusdelen är 0
+$ \cos\left(\frac{\pi t}{3}\right)=0
+# Första gången är vinkeln \(\frac{\pi}{2}\)
+$ \frac{\pi t}{3}=\frac{\pi}{2}\quad\Leftrightarrow\quad t=1,5
+## 1.506
+# Perioden för \(\sin(kt)\) och \(\cos(kt)\) är \(\frac{2\pi}{k}\)
+$ T=\frac{2\pi}{\pi/4}=8
+# Sambandet \(\cos v=\sin\left(v+\frac{\pi}{2}\right)\)
+$ g(t)=7+2\sin\left(\frac{\pi t}{4}+\frac{\pi}{2}\right)=7+2\sin\left(\frac{\pi}{4}(t+2)\right)=f(t+2)
+Förskjutningen är en fjärdedels period, \(\frac84=2\).
+## 1.329
+# Medellinjen är medelvärdet av max och min, amplituden är halva skillnaden
+$ \frac{20+8}{2}=14
+$ \frac{20-8}{2}=6
+# Bestäm \(k\) ur perioden: \(k=\frac{2\pi}{T}\)
+$ k=\frac{2\pi}{24}=\frac{\pi}{12}
+# Cosinus är störst när vinkeln är 0
+Maximum inträffar klockan 16.00, så vinkeln är \(\frac{\pi}{12}(t-16)\).
+## 1.507
+# Bestäm \(k\) ur perioden: \(k=\frac{2\pi}{T}\)
+$ k=\frac{2\pi}{12}=\frac{\pi}{6}
+# Cosinus är störst när vinkeln är 0
+Maximum ligger vid \(t=1\), så vinkeln är \(\frac{\pi}{6}(t-1)\).
+# Kontrollera modellen vid \(t=1\)
+$ f(1)=10+4\cos0=14
+Det är medellinjen plus amplituden, alltså största värdet.
+= \(f(t)=10+4\cos\left(\frac{\pi}{6}(t-1)\right)\). Modellen passar eftersom cosinus är störst när vinkeln är 0, och det sker vid \(t=1\).
+## 1.602
+# Medellinjen är konstanten i uttrycket
+Sinustermen varierar mellan \(-11\) och 11. Temperaturen varierar därför lika mycket över som under 7 °C.
+= 7 °C.
+## 1.605
+? Hur mycket ska vinkeln \((12t)^\circ\) öka för att gondolen ska gå ett helt varv?
+# Ett varv är \(360^\circ\)
+$ 12t=360
+$ t=\frac{360}{12}=30
+= 30 min.
+## 2.134
+# Derivera: \((\sin x)'=\cos x\) och \((\cos x)'=-\sin x\)
+$ f'(x)=\cos x-\sin x
+# Sätt in \(x=\frac{\pi}{4}\)
+$ f'\left(\frac{\pi}{4}\right)=\frac{\sqrt2}{2}-\frac{\sqrt2}{2}=0
+## 2.79
+# Kedjeregeln: \((\sin kt)'=k\cos kt\)
+$ T'(t)=6\cdot0,4\cos(0,4t)=2,4\cos(0,4t)
+# Sätt in \(t=5\)
+$ T'(5)=2,4\cos2\approx-1,00
+# Tolka tecknet
+Derivatan är negativ, så temperaturen minskar.
+= \(T'(5)\approx-1,00\) °C/min. Temperaturen minskar med cirka 1,00 °C per minut.
+## 2.132
+# Kedjeregeln: \((\sin kt)'=k\cos kt\)
+$ P'(t)=80\cdot\frac{\pi}{6}\cos\left(\frac{\pi t}{6}\right)=\frac{40\pi}{3}\cos\left(\frac{\pi t}{6}\right)
+# Derivatan är störst när cosinus är 1
+$ \frac{40\pi}{3}\approx41,9
+# Cosinus är 1 när vinkeln är 0, \(2\pi\) och \(4\pi\)
+$ \frac{\pi t}{6}=0,\ 2\pi,\ 4\pi\quad\Leftrightarrow\quad t=0,\ 12,\ 24
+= Den största förändringshastigheten är \(\frac{40\pi}{3}\approx41,9\) W/h. Den inträffar vid \(t=0\), 12 och 24 timmar.
+## 1.655
+# Största värdet är medellinjen plus amplituden
+$ 4+1,5=5,5
+= Det största vattendjupet är 5,5 m.
+## 2.722
+# Sätt \(T(t)=22\) och lös ut sinus
+$ 18+7\sin\left(\frac{\pi t}{12}\right)=22
+$ \sin\left(\frac{\pi t}{12}\right)=\frac47
+# Lös ekvationen: \(v_1=\arcsin\frac47\) och \(v_2=\pi-v_1\)
+$ v_1\approx0,6082,\qquad v_2\approx2,5333
+$ t_1=\frac{12v_1}{\pi}\approx2,32
+$ t_2=\frac{12v_2}{\pi}\approx9,68
+# Se i grafen var temperaturen är högre än 22 °C
+[G 2.722]
+Temperaturkurvan ligger över linjen mellan \(t_1\) och \(t_2\).

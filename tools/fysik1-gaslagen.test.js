@@ -1,4 +1,5 @@
 const test=require('node:test');
+const {svarsrader,avvikelse}=require('./svarstal.js');
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const vm=require('node:vm');
@@ -180,14 +181,10 @@ test('Gaslagen: 273 och 273,15 ger var sitt korrekt beräknat svar',()=>{
   fields++;
  });}assert.equal(fields,239);
 });
+// 2026-12-21: värdet ska vara rätt avrundat till de siffror som visas (tools/svarstal.js). Antalet siffror styrs inte längre.
 test('Gaslagen: de skrivna slutsvaren följer den efterfrågade avrundningen',()=>{
  const failures=[];let fields=0;
- for(const[id,f]of cases){const t=q(id),raw=f(273.15),vs=Array.isArray(raw)?raw:[raw];
- vs.forEach((v,i)=>{const part=t.spelDelar?t.spelDelar[i]:t,plain=part.s.replace(/<[^>]*>/g,' ').replace(/&nbsp;/g,' ').replace(/\{,\}/g,',').replace(/\\cdot\s*10\^\{(-?\d+)\}/g,'e$1');
- const last=plain.split('Svar:').at(-1),m=last.match(/([−+-]?\d+(?:[ \u00a0]\d{3})*(?:[,.]\d+)?)(?:e([+-]?\d+))?/);
- let shown=m?Number(m[1].replace(/\s/g,'').replace('−','-').replace(',','.')):NaN;if(m&&m[2])shown*=10**Number(m[2]);
- const tol=Array.isArray(t.tolerans)?t.tolerans[i]:t.tolerans;
- if(!(Math.abs(shown-v)<=tol+1e-10*Math.max(1,Math.abs(v))))failures.push(id+' del '+i+': skrivet '+shown+', beräknat '+v+' ± '+tol);
- fields++;
- });}assert.equal(fields,239);assert.deepEqual(failures,[]);
+ for(const[id,f]of cases){const t=q(id),xs=[].concat(f(273.15));
+  xs.forEach((v,i)=>{fields++;const part=t.spelDelar?t.spelDelar[i]:t,fel=avvikelse(svarsrader(part.s).at(-1)||'',v,[].concat(t.svarEnhet)[i]);if(fel)failures.push(id+' '+i+': '+fel);});}
+ assert.equal(fields,239);assert.deepEqual(failures,[]);
 });

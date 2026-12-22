@@ -1,0 +1,381 @@
+## 2.61
+? Vilka primfaktorer har talen gemensamt?
+# Primtalsfaktorisera
+$ 84=2^2\cdot3\cdot7
+$ 126=2\cdot3^2\cdot7
+# SGD: gemensamma primfaktorer med minsta exponenten
+$ \text{SGD}(84, 126)=2\cdot3\cdot7=42
+= \(\text{SGD}(84, 126)=42\).
+## 2.80
+? Vilka primfaktorer har talen gemensamt? Hur många av varje?
+# Primtalsfaktorisera
+$ 168=2^3\cdot3\cdot7
+$ 252=2^2\cdot3^2\cdot7
+# SGD: gemensamma primfaktorer med minsta exponenten
+$ \text{SGD}(168, 252)=2^2\cdot3\cdot7=84
+= \(\text{SGD}(168, 252)=84\).
+## 2.82
+? Vad måste gälla för antalet paket om inget får bli över?
+# Primtalsfaktorisera
+Antalet paket ska dela båda antalen.
+$ 144=2^4\cdot3^2
+$ 216=2^3\cdot3^3
+# SGD: gemensamma primfaktorer med minsta exponenten
+$ \text{SGD}(144, 216)=2^3\cdot3^2=72
+# Fördela innehållet
+$ \frac{144}{72}=2\text{ vattenflaskor}
+$ \frac{216}{72}=3\text{ energibars}
+= 72 paket med 2 vattenflaskor och 3 energibars i varje.
+## 2.114
+? Vilken rest får man när det större talet delas med det mindre? Vilka tal ska sedan delas?
+# Euklides algoritm: fortsätt med divisorn och resten tills resten är 0
+$ 391=1\cdot299+92
+$ 299=3\cdot92+23
+$ 92=4\cdot23+0
+Den sista resten som inte är 0 är 23.
+= \(\text{SGD}(391, 299)=23\).
+## 2.158
+? Vilken rest får man när 588 delas med 420? Vilka tal ska sedan delas?
+# Euklides algoritm: fortsätt med divisorn och resten tills resten är 0
+$ 588=1\cdot420+168
+$ 420=2\cdot168+84
+$ 168=2\cdot84+0
+Den sista resten som inte är 0 är 84.
+= \(\text{SGD}(420, 588)=84\).
+## 2.159
+? Vilka primfaktorer måste ett tal ha för att vara delbart med både 36 och 84?
+# Primtalsfaktorisera
+$ 36=2^2\cdot3^2
+$ 84=2^2\cdot3\cdot7
+# MGM: alla primfaktorer med största exponenten
+$ \text{MGM}(36, 84)=2^2\cdot3^2\cdot7=252
+= 252.
+## 2.163
+? Vad måste gälla för bitarnas längd om inget får bli över?
+# Bitarnas längd ska dela båda längderna
+Vi söker alltså SGD för 378 och 630.
+# Euklides algoritm: fortsätt med divisorn och resten tills resten är 0
+$ 630=1\cdot378+252
+$ 378=1\cdot252+126
+$ 252=2\cdot126+0
+Den sista resten som inte är 0 är 126.
+= 126 cm.
+## 2.207
+? Vad blir resten när 945 delas med 630?
+# Euklides algoritm: fortsätt med divisorn och resten tills resten är 0
+$ 945=1\cdot630+315
+$ 630=2\cdot315+0
+Den sista resten som inte är 0 är 315.
+= \(\text{SGD}(945, 630)=315\).
+## 2.208
+? Vad måste gälla för antalet minuter när alla tre avgår samtidigt?
+# Primtalsfaktorisera
+Tiden ska vara delbar med alla tre intervallen.
+$ 18=2\cdot3^2
+$ 24=2^3\cdot3
+$ 30=2\cdot3\cdot5
+# MGM: alla primfaktorer med största exponenten
+$ \text{MGM}(18, 24, 30)=2^3\cdot3^2\cdot5=360
+# Omvandla till timmar
+$ \frac{360}{60}=6
+Sex timmar efter 06.00 är klockan 12.00.
+= Klockan 12.00.
+## 2.210
+? Vilka primfaktorer har talen gemensamt? Hur många av varje?
+# Primtalsfaktorisera
+$ 672=2^5\cdot3\cdot7
+$ 840=2^3\cdot3\cdot5\cdot7
+# SGD: gemensamma primfaktorer med minsta exponenten
+$ \text{SGD}(672, 840)=2^3\cdot3\cdot7=168
+= \(\text{SGD}(672, 840)=168\).
+## 2.211
+? Vilka primfaktorer måste ett tal ha för att vara delbart med både 45 och 72?
+# Primtalsfaktorisera
+$ 45=3^2\cdot5
+$ 72=2^3\cdot3^2
+# MGM: alla primfaktorer med största exponenten
+$ \text{MGM}(45, 72)=2^3\cdot3^2\cdot5=360
+= 360.
+## 2.212
+? Vilken rest får man när 714 delas med 546? Vilka tal ska sedan delas?
+# Euklides algoritm: fortsätt med divisorn och resten tills resten är 0
+$ 714=1\cdot546+168
+$ 546=3\cdot168+42
+$ 168=4\cdot42+0
+Den sista resten som inte är 0 är 42.
+= \(\text{SGD}(714, 546)=42\).
+## 2.215
+? Vad måste gälla för antalet minuter när alla tre går igång samtidigt?
+# Primtalsfaktorisera
+Tiden ska vara delbar med alla tre intervallen.
+$ 14=2\cdot7
+$ 18=2\cdot3^2
+$ 24=2^3\cdot3
+# MGM: alla primfaktorer med största exponenten
+$ \text{MGM}(14, 18, 24)=2^3\cdot3^2\cdot7=504
+= Efter 504 minuter, alltså 8 timmar och 24 minuter.
+## 2.218
+? Vad måste gälla för plattans sida? Hur många plattor får plats längs varje kant?
+# Plattans sida ska dela båda måtten
+Vi söker alltså SGD för 504 och 378.
+# Euklides algoritm: fortsätt med divisorn och resten tills resten är 0
+$ 504=1\cdot378+126
+$ 378=3\cdot126+0
+Den sista resten som inte är 0 är 126. Sidan är alltså 126 cm.
+# Räkna plattorna
+$ \frac{504}{126}=4\text{ på längden}
+$ \frac{378}{126}=3\text{ på bredden}
+$ 4\cdot3=12
+= Sidan är 126 cm, och det behövs 12 plattor.
+## 2.515
+? Vilka primfaktorer har talen gemensamt?
+# Primtalsfaktorisera
+$ 90=2\cdot3^2\cdot5
+$ 150=2\cdot3\cdot5^2
+# SGD: gemensamma primfaktorer med minsta exponenten
+$ \text{SGD}(90, 150)=2\cdot3\cdot5=30
+= 30.
+## 2.520
+? Vilket är det minsta tal som är delbart med både 6 och 8?
+# Talen är multipler av MGM
+$ 6=2\cdot3
+$ 8=2^3
+$ \text{MGM}(6, 8)=2^3\cdot3=24
+# Räkna multiplerna
+De multipler av 24 som är högst 100 är 24, 48, 72 och 96.
+= 4 tal.
+## 2.555
+? Har talen någon gemensam primfaktor?
+# Primtalsfaktorisera
+$ 45=3^2\cdot5
+$ 56=2^3\cdot7
+# Jämför faktorerna
+Talen har ingen gemensam primfaktor. Den enda gemensamma delaren är då 1.
+= 1.
+## 2.556
+? Vid vilka tider är var och en av cyklisterna tillbaka vid starten?
+# Primtalsfaktorisera
+Tiden ska vara delbar med båda varvtiderna.
+$ 15=3\cdot5
+$ 20=2^2\cdot5
+# MGM: alla primfaktorer med största exponenten
+$ \text{MGM}(15, 20)=2^2\cdot3\cdot5=60
+= Efter 60 minuter.
+## 2.585
+? Efter hur många kuggar har ett hjul snurrat ett helt antal varv?
+# Antalet kuggar ska vara delbart med både 48 och 84
+Lika många kuggar passerar på båda hjulen.
+# Primtalsfaktorisera
+$ 48=2^4\cdot3
+$ 84=2^2\cdot3\cdot7
+# MGM: alla primfaktorer med största exponenten
+$ \text{MGM}(48, 84)=2^4\cdot3\cdot7=336
+# Räkna om till varv för det mindre hjulet
+$ \frac{336}{48}=7
+Det större hjulet snurrar samtidigt \(\frac{336}{84}=4\) hela varv.
+= 7 varv.
+## 2.649
+? Vilka primfaktorer finns i båda talen?
+?a Vilka primfaktorer finns i båda talen?
+?b Hur många av varje primfaktor finns i båda talen?
+a)
+# Primtalsfaktorisera
+$ 18=2\cdot3^2
+$ 150=2\cdot3\cdot5^2
+# SGD: gemensamma primfaktorer med minsta exponenten
+$ 2\cdot3=6
+= 6.
+b)
+# Primtalsfaktorisera
+$ 56=2^3\cdot7
+$ 42=2\cdot3\cdot7
+# SGD: gemensamma primfaktorer med minsta exponenten
+$ 2\cdot7=14
+= 14.
+c)
+# Primtalsfaktorisera
+$ 238=2\cdot7\cdot17
+$ 510=2\cdot3\cdot5\cdot17
+# SGD: gemensamma primfaktorer med minsta exponenten
+$ 2\cdot17=34
+= 34.
+d)
+# Primtalsfaktorisera
+$ 1144=2^3\cdot11\cdot13
+$ 3146=2\cdot11^2\cdot13
+# SGD: gemensamma primfaktorer med minsta exponenten
+$ 2\cdot11\cdot13=286
+= 286.
+## 2.650
+? Vilka primfaktorer måste talet ha för att vara delbart med båda?
+?a Vilka primfaktorer krävs för att talet ska vara delbart med 18? Och med 150?
+?b Hur många tvåor och hur många treor krävs?
+a)
+# Primtalsfaktorisera
+$ 18=2\cdot3^2
+$ 150=2\cdot3\cdot5^2
+# MGM: alla primfaktorer med största exponenten
+$ 2\cdot3^2\cdot5^2=450
+= 450.
+b)
+# Primtalsfaktorisera
+$ 36=2^2\cdot3^2
+$ 27=3^3
+# MGM: alla primfaktorer med största exponenten
+$ 2^2\cdot3^3=108
+= 108.
+c)
+# Primtalsfaktorisera
+$ 81=3^4
+$ 245=5\cdot7^2
+# Utan gemensamma faktorer är MGM produkten av talen
+$ 81\cdot245=19 845
+= 19 845.
+## 2.651
+? Hur kan variablerna behandlas när uttrycken faktoriseras?
+?b Vilken är den högsta exponenten för varje faktor?
+?c Vilka faktorer finns säkert i båda uttrycken?
+a)
+# Faktorisera uttrycken
+$ 12x=2^2\cdot3\cdot x
+$ 18x=2\cdot3^2\cdot x
+# MGM: alla faktorer med största exponenten
+$ 2^2\cdot3^2\cdot x=36x
+= \(36x\).
+b)
+# Faktorisera uttrycken
+$ 4a^2=2^2\cdot a^2
+$ 6ab=2\cdot3\cdot a\cdot b
+# MGM: alla faktorer med största exponenten
+$ 2^2\cdot3\cdot a^2\cdot b=12a^2b
+= \(12a^2b\).
+c)
+# Faktorisera uttrycken
+$ 4a^2=2^2\cdot a^2
+$ 6ab=2\cdot3\cdot a\cdot b
+# SGD: gemensamma faktorer med minsta exponenten
+$ 2\cdot a=2a
+= \(2a\).
+## 2.652
+? Vilket samband finns mellan SGD, MGM och produkten av talen?
+# Samband mellan SGD och MGM
+$ \text{SGD}(a, b)\cdot\text{MGM}(a, b)=a\cdot b
+# Sätt in och lös ut MGM
+$ 4\cdot\text{MGM}=240
+$ \text{MGM}=60
+= 60.
+## 2.654
+? Vad måste gälla för antalet minuter när båda bussarna är vid hållplatsen?
+# Primtalsfaktorisera
+Tiden ska vara delbar med båda intervallen.
+$ 10=2\cdot5
+$ 18=2\cdot3^2
+# MGM: alla primfaktorer med största exponenten
+$ \text{MGM}(10, 18)=2\cdot3^2\cdot5=90
+= Efter 90 minuter, alltså klockan 13.30.
+## 2.657
+? Vilken är den största volym som går jämnt upp i alla tre?
+# Dunkens volym ska dela alla tre volymerna
+Antalet dunkar blir minst när dunkarna är så stora som möjligt.
+# Primtalsfaktorisera
+$ 403=13\cdot31
+$ 434=2\cdot7\cdot31
+$ 465=3\cdot5\cdot31
+# SGD: gemensamma primfaktorer med minsta exponenten
+$ \text{SGD}(403, 434, 465)=31
+# Räkna dunkarna
+$ \frac{403}{31}+\frac{434}{31}+\frac{465}{31}=13+14+15=42
+= 42 dunkar.
+## 2.658
+? Efter hur många sekunder ringer alla sex samtidigt igen?
+# Tiden ska vara delbar med alla sex intervallen
+$ 8=2^3
+$ 10=2\cdot5
+$ 12=2^2\cdot3
+Talen 2, 4 och 6 delar 8 eller 12 och ger inga fler faktorer.
+# MGM: alla primfaktorer med största exponenten
+$ \text{MGM}=2^3\cdot3\cdot5=120
+# Räkna gångerna på 30 minuter
+$ 30\cdot60=1800
+$ \frac{1800}{120}=15
+= 15 gånger.
+## 2.659
+? Vad måste gälla för antalet sekunder när alla tre slår om samtidigt?
+# Primtalsfaktorisera
+Tiden ska vara delbar med alla tre intervallen.
+$ 48=2^4\cdot3
+$ 72=2^3\cdot3^2
+$ 108=2^2\cdot3^3
+# MGM: alla primfaktorer med största exponenten
+$ \text{MGM}(48, 72, 108)=2^4\cdot3^3=432
+= 432 sekunder, alltså 7 minuter och 12 sekunder.
+## 2.660
+? Vilken är den minsta summa som är delbar med alla tre talen?
+# Primtalsfaktorisera
+$ 28=2^2\cdot7
+$ 36=2^2\cdot3^2
+$ 45=3^2\cdot5
+# MGM: alla primfaktorer med största exponenten
+$ \text{MGM}(28, 36, 45)=2^2\cdot3^2\cdot5\cdot7=1260
+# Dra bort 19 från summan
+$ 1260-19=1241
+= 1 241.
+## 2.661
+? Vad gäller för talet minus 5?
+# Primtalsfaktorisera
+Talet minus 5 är delbart med båda talen.
+167 är ett primtal.
+$ 95=5\cdot19
+# Utan gemensamma faktorer är MGM produkten av talen
+$ \text{MGM}(167, 95)=167\cdot95=15 865
+# Lägg tillbaka resten
+$ 15 865+5=15 870
+= 15 870.
+## 2.663
+? Vad måste gälla för ett tal som är delbart med 40, 48 och 60?
+# Primtalsfaktorisera
+$ 40=2^3\cdot5
+$ 48=2^4\cdot3
+$ 60=2^2\cdot3\cdot5
+# MGM: alla primfaktorer med största exponenten
+$ \text{MGM}(40, 48, 60)=2^4\cdot3\cdot5=240
+# Hitta den största multipeln under 10 000
+$ \frac{10 000}{240}\approx41,7
+$ 240\cdot41=9840
+= 9 840.
+## 2.664
+? Vad måste gälla för avståndet om det ska stå en stolpe i varje hörn?
+# Primtalsfaktorisera
+Avståndet ska dela alla tre sidorna.
+$ 210=2\cdot3\cdot5\cdot7
+$ 252=2^2\cdot3^2\cdot7
+$ 294=2\cdot3\cdot7^2
+# SGD: gemensamma primfaktorer med minsta exponenten
+$ \text{SGD}(210, 252, 294)=2\cdot3\cdot7=42
+= 42 m.
+## 2.665
+? Kalla det gemensamma värdet \(N\). Vad måste \(N\) vara delbart med?
+# Det gemensamma värdet ska vara delbart med 4, 6 och 11
+Kalla det gemensamma värdet \(N\). Summan blir minst när \(N\) är så litet som möjligt.
+$ N=\text{MGM}(4, 6, 11)=2^2\cdot3\cdot11=132
+# Beräkna talen
+$ a=\frac{132}{4}=33
+$ b=\frac{132}{6}=22
+$ c=\frac{132}{11}=12
+# Addera
+$ a+b+c=33+22+12=67
+= 67.
+## 2.666
+? Vilka värden kan SGD få? Hur många \(n\) ger varje värde?
+# Primtalsfaktorisera
+$ 2015=5\cdot13\cdot31
+SGD är alltid en delare till 2 015. Den kan alltså bara få åtta olika värden.
+# Räkna talen som ger varje värde
+Om SGD är \(d\) är \(n=d\cdot m\), där \(m\) är högst \(\frac{2015}{d}\) och saknar gemensam faktor med \(\frac{2015}{d}\).
+För \(d=1\) får \(n\) inte vara delbart med 5, 13 eller 31:
+$ 2015\cdot\frac45\cdot\frac{12}{13}\cdot\frac{30}{31}=4\cdot12\cdot30=1440
+De andra värdena räknas på samma sätt, med de primfaktorer som är kvar.
+<table><tbody><tr><th>SGD</th><th>Antal \(n\)</th><th>Bidrag till summan</th></tr><tr><td>\(1\)</td><td>\(4\cdot12\cdot30=1\,440\)</td><td>\(1\,440\)</td></tr><tr><td>\(5\)</td><td>\(12\cdot30=360\)</td><td>\(1\,800\)</td></tr><tr><td>\(13\)</td><td>\(4\cdot30=120\)</td><td>\(1\,560\)</td></tr><tr><td>\(31\)</td><td>\(4\cdot12=48\)</td><td>\(1\,488\)</td></tr><tr><td>\(65\)</td><td>\(30\)</td><td>\(1\,950\)</td></tr><tr><td>\(155\)</td><td>\(12\)</td><td>\(1\,860\)</td></tr><tr><td>\(403\)</td><td>\(4\)</td><td>\(1\,612\)</td></tr><tr><td>\(2\,015\)</td><td>\(1\)</td><td>\(2\,015\)</td></tr></tbody></table>
+# Addera bidragen
+$ 1440+1800+1560+1488+1950+1860+1612+2015=13 725
+= 13 725.

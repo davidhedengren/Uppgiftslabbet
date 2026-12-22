@@ -26,8 +26,8 @@ test('Räknar de sju omarbetade dubbletterna från uppgifternas villkor', () => 
 });
 
 test('Exakta och avrundade sannolikheter och gränsfallet för potensintegralen', () => {
-  assert.match(bank.get('1.198').s, /14\}\{95\}\\\) ≈/);
-  assert.match(bank.get('1.108').s, /0\{,\}25\\\) =/);
+  assert.match(bank.get('1.198').s, /14\}\{95\}\\\), cirka 14,7 %/);
+  assert.match(bank.get('1.108').s, /frac14\\\), alltså 25 %/);
   assert.match(bank.get('3.62').s, /p=1/);
   assert.match(bank.get('3.62').s, /-\\ln a/);
 });

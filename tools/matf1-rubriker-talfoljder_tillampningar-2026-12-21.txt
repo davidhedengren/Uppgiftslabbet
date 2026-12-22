@@ -1,0 +1,887 @@
+## 2.06
+? Hur många år har den första insättningen vuxit? Och den sista?
+# Varje insättning har vuxit olika länge
+Den sista insättningen har inte vuxit alls. Den första har vuxit i 19 år.
+$ 1 000+1 000\cdot1,052+\ldots+1 000\cdot1,052^{19}
+# Geometrisk summa: \(S_n=\frac{a_1(k^n-1)}{k-1}\)
+Här är \(a_1=1 000\), \(k=1,052\) och \(n=20\).
+$ S_{20}=\frac{1 000(1,052^{20}-1)}{1,052-1}\approx33 774
+= Cirka 33 774 kr.
+## 2.441
+? Hur många längder simmar han det sista passet? Vilken sorts summa är det totala antalet?
+# Bestäm det sista passet med \(a_n=a_1+(n-1)d\)
+$ a_{14}=12+13\cdot4=64
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+$ S_{14}=\frac{14(12+64)}{2}=532
+= 532 längder.
+## 2.442
+? Vilken förändringsfaktor hör till ökningen? Hur många gånger ökar antalet från år 1 till år 11?
+# Geometrisk talföljd: \(a_n=a_1\cdot k^{n-1}\)
+En ökning med 7 % ger \(k=1,07\).
+$ a_{11}=1 500\cdot1,07^{11-1}\approx2 951
+= Cirka 2 951 elbilar.
+## 2.443
+? Teckna den totala lönen efter \(n\) år i båda modellerna. Vilken faktor finns i båda uttrycken?
+# Teckna årslönen år \(n\)
+$ \text{A:}\quad20 000+1 300(n-1)
+$ \text{B:}\quad25 000+600(n-1)
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+$ S_A=\frac n2\left(40 000+1 300(n-1)\right)
+$ S_B=\frac n2\left(50 000+600(n-1)\right)
+# Lös olikheten \(S_A\ge S_B\)
+Dela båda leden med \(\frac n2\), som är positivt.
+$ 40 000+1 300(n-1)\ge50 000+600(n-1)
+$ 700(n-1)\ge10 000
+$ n-1\ge14,29
+Det minsta heltalet är \(n-1=15\).
+= 16 år.
+## 2.13
+? Hur många rader finns det? Använd den sista raden.
+# Bestäm antalet rader med \(a_n=a_1+(n-1)d\)
+$ 124=7+(n-1)\cdot3
+$ n-1=\frac{117}{3}=39
+$ n=40
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+$ S_{40}=\frac{40(7+124)}{2}=2 620
+= 2 620 platser.
+## 2.100
+? Hur många platser har den tolfte raden? Vilken sorts summa är det totala antalet?
+# Bestäm rad 12 med \(a_n=a_1+(n-1)d\)
+$ a_{12}=18+11\cdot2=40
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+$ S_{12}=\frac{12(18+40)}{2}=348
+= 348 platser.
+## 2.18
+? Hur mycket finns kvar av den första dosen efter elva timmar? Teckna mängden som en geometrisk summa.
+# Teckna mängden direkt efter den tolfte dosen
+Varje timme finns 78 % kvar. Kalla dosen \(x\) mg.
+$ x+x\cdot0,78+\ldots+x\cdot0,78^{11}
+# Geometrisk summa: \(S_n=\frac{a_1(k^n-1)}{k-1}\)
+Här är \(a_1=x\), \(k=0,78\) och \(n=12\). Byt tecken i täljaren och nämnaren eftersom \(k\lt1\).
+$ \frac{x(1-0,78^{12})}{1-0,78}=900
+# Lös ut dosen
+$ x=\frac{900\cdot0,22}{1-0,78^{12}}\approx208,6
+= Cirka 208,6 mg.
+## 2.104
+? Vilken förändringsfaktor hör till minskningen? Hur löser du en olikhet där \(n\) står i exponenten?
+# Teckna värdet efter \(n\) år
+En minskning med 18 % ger förändringsfaktorn 0,82.
+$ 240 000\cdot0,82^n\lt100 000
+$ 0,82^n\lt\frac{100 000}{240 000}
+# Logaritmera båda leden
+\(\lg0,82\) är negativt. Olikheten byter därför riktning vid divisionen.
+$ n\gt\frac{\lg\frac{100 000}{240 000}}{\lg0,82}\approx4,4
+Det minsta heltalet är \(n=5\).
+= Efter 5 år.
+## 2.186
+? Hur mycket sparar hon den tjugofemte dagen? Vilken sorts summa är det totala beloppet?
+# Bestäm dag 25 med \(a_n=a_1+(n-1)d\)
+$ a_{25}=18+24\cdot2=66
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+$ S_{25}=\frac{25(18+66)}{2}=1 050
+= 1 050 kr.
+## 2.187
+? Vilken sträcka passeras bara en gång? Hur många gånger passeras varje studshöjd?
+# Skriv sträckan som en summa
+Bollen faller 12 m. Sedan passeras varje studshöjd två gånger, en gång uppåt och en gång nedåt.
+$ 12+2(12\cdot0,7+12\cdot0,7^2+\ldots)
+# Oändlig geometrisk summa: \(S=\frac{a_1}{1-k}\) när \(|k|\lt1\)
+Studshöjderna har \(a_1=12\cdot0,7=8,4\) och \(k=0,7\).
+$ S=\frac{8,4}{1-0,7}=28
+# Beräkna hela sträckan
+$ 12+2\cdot28=68
+= 68 m.
+## 2.582
+? Hur många år har den första insättningen vuxit? Och den sista?
+# Varje insättning har vuxit olika länge
+Den sista insättningen har inte vuxit alls. Den första har vuxit i 9 år.
+$ 1 000+1 000\cdot1,04+\ldots+1 000\cdot1,04^9
+# Geometrisk summa: \(S_n=\frac{a_1(k^n-1)}{k-1}\)
+Här är \(a_1=1 000\), \(k=1,04\) och \(n=10\).
+$ S_{10}=\frac{1 000(1,04^{10}-1)}{1,04-1}\approx12 006
+= Cirka 12 006 kr.
+## 2.591
+? Följ en enskild dos. Hur mycket av den finns kvar efter ett dygn, två dygn och så vidare?
+# Teckna mängden direkt efter dos \(n\)
+Varje dygn finns 70 % kvar.
+$ 100+100\cdot0,7+\ldots+100\cdot0,7^{n-1}
+# Geometrisk summa: \(S_n=\frac{a_1(k^n-1)}{k-1}\)
+Byt tecken i täljaren och nämnaren eftersom \(k=0,7\) är mindre än 1.
+$ S_n=\frac{100(1-0,7^n)}{1-0,7}=\frac{100(1-0,7^n)}{0,3}
+# Sätt in \(n=7\)
+$ S_7=\frac{100(1-0,7^7)}{0,3}\approx305,9
+# När \(n\) växer går \(0,7^n\) mot 0
+$ S_n\to\frac{100}{0,3}\approx333,3
+= Direkt efter den sjunde dosen finns cirka 305,9 mg. I längden närmar sig mängden cirka 333,3 mg.
+## 2.592
+? Hur långt rullar kulan under den tolfte sekunden? Hela sträckan är summan av sträckorna.
+# Bestäm sträckan under sekund 12 med \(a_n=a_1+(n-1)d\)
+$ a_{12}=1,0+11\cdot3,0=34
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+$ S_{12}=\frac{12(1,0+34)}{2}=210
+Planet är 210 cm långt.
+= 2,1 m.
+## 2.593
+? Hur många steg är det mellan de två givna raderna?
+# Från rad 6 till rad 15 är det 9 steg
+$ 9d=50-23=27
+$ d=3
+a)
+# Gå 5 steg bakåt från rad 6
+$ a_1=23-5\cdot3=8
+= 8 platser.
+b)
+# Bestäm den första och den sista raden
+$ a_1=23-5\cdot3=8
+$ a_{20}=8+19\cdot3=65
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+$ S_{20}=\frac{20(8+65)}{2}=730
+= 730 platser.
+## 2.594
+? Hur mycket ökar insättningen från en månad till nästa? Vilken sorts talföljd är det?
+a)
+# Aritmetisk talföljd: \(a_n=a_1+(n-1)d\)
+$ a_{12}=300+11\cdot5=355
+= 355 kr.
+b)
+# Bestäm den sista insättningen
+$ a_{48}=300+47\cdot5=535
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+$ S_{48}=\frac{48(300+535)}{2}=20 040
+= 20 040 kr.
+c)
+# Beräkna summan av Fionas insättningar
+$ \frac{48(300+300+47\cdot5)}{2}=20 040
+# Teckna Peders sista insättning
+$ a+47\cdot15=a+705
+# Peder sätter in lika mycket som Fiona
+$ \frac{48(a+a+705)}{2}=20 040
+$ 2a+705=835
+$ a=65
+= 65 kr.
+## 2.595
+? Hur mycket ökar avgiften från ett år till nästa? Vilken sorts talföljd är det?
+a)
+# Aritmetisk talföljd: \(a_n=a_1+(n-1)d\)
+$ a_{10}=800+9\cdot100=1 700
+= 1 700 kr.
+b)
+# Bestäm avgiften år 20
+$ a_{20}=800+19\cdot100=2 700
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+$ S_{20}=\frac{20(800+2 700)}{2}=35 000
+= 35 000 kr.
+c)
+# Beräkna Andrews summa efter 40 år
+$ a_{40}=800+39\cdot100=4 700
+$ S_{40}=\frac{40(800+4 700)}{2}=110 000
+# Teckna Madeleines summa
+Hennes avgift år 40 är \(1 580+39d\) kr.
+$ \frac{40(1 580+1 580+39d)}{2}=20(3 160+39d)
+# Summorna är lika
+$ 20(3 160+39d)=110 000
+$ 39d=5 500-3 160=2 340
+$ d=60
+= \(d=60\).
+## 2.596
+? Vilken sorts talföljd bildar antalet sidor per vecka?
+a)
+# Aritmetisk talföljd: \(a_n=a_1+(n-1)d\)
+$ a_{10}=15+9\cdot2=33
+= 33 sidor.
+b)
+# Bestäm antalet sidor vecka 10
+$ a_{10}=15+9\cdot2=33
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+$ S_{10}=\frac{10(15+33)}{2}=240
+= 240 sidor.
+c)
+# Teckna antalet sidor vecka \(n\)
+$ a_n=15+(n-1)\cdot2=2n+13
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+$ S_n=\frac{n(15+2n+13)}{2}=n(n+14)
+# Lös ekvationen \(S_n=480\)
+$ n^2+14n-480=0
+$ n=-7\pm\sqrt{49+480}=-7\pm23
+$ n_1=16\qquad n_2=-30
+Antalet veckor är positivt.
+= \(n=16\).
+## 2.597
+? Du känner summan och den sista termen. Vilken term kan du då bestämma först?
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+$ \frac{16(a_1+15)}{2}=288
+$ a_1+15=36
+$ a_1=21
+# Från dag 1 till dag 16 är det 15 steg
+$ 15=21+15d
+$ d=-0,4
+# Aritmetisk talföljd: \(a_n=a_1+(n-1)d\)
+$ a_{11}=21+10\cdot(-0,4)=17
+= 17 km.
+## 2.598
+? Vilken sorts talföljd bildar beloppen?
+a)
+# Aritmetisk talföljd: \(a_n=a_1+(n-1)d\)
+$ a_{10}=50+9\cdot20=230
+= 230 kr.
+b)
+# Teckna beloppet på den \(n\):te födelsedagen
+$ a_n=50+(n-1)\cdot20=20n+30
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+$ S_n=\frac{n(50+20n+30)}{2}=10n^2+40n
+# Lös ekvationen \(S_n=7 800\)
+$ n^2+4n-780=0
+$ n=-2\pm\sqrt{4+780}=-2\pm28
+$ n_1=26\qquad n_2=-30
+Antalet födelsedagar är positivt.
+= \(n=26\).
+## 2.599
+? Vilken sorts talföljd bildar antalet nya medlemmar per månad?
+a)
+# Aritmetisk talföljd: \(a_n=a_1+(n-1)d\)
+$ a_{12}=26+11\cdot15=191
+= 191 nya medlemmar.
+b)
+# Bestäm antalet nya medlemmar månad 12
+$ a_{12}=26+11\cdot15=191
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+$ S_{12}=\frac{12(26+191)}{2}=1 302
+= 1 302 medlemmar.
+c)
+# Teckna antalet nya medlemmar månad 12
+$ a_{12}=26+11x
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+$ S_{12}=\frac{12(26+26+11x)}{2}=6(52+11x)
+# Lös ekvationen \(S_{12}=1 500\)
+$ 6(52+11x)=1 500
+$ 52+11x=250
+$ x=18
+= \(x=18\).
+## 2.601
+? Hur mycket ökar antalet takpannor per rad? Hur många steg är det till den nedersta raden?
+a)
+# Aritmetisk talföljd: \(a_n=a_1+(n-1)d\)
+$ 96=28+(n-1)\cdot4
+$ n-1=17
+$ n=18
+= 18 rader.
+b)
+# Bestäm antalet rader
+$ 96=28+(n-1)\cdot4
+$ n=18
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+$ S_{18}=\frac{18(28+96)}{2}=1 116
+= 1 116 takpannor.
+## 2.602
+? Vilken gång i ordningen får han pengar när han fyller 18 år?
+a)
+# Aritmetisk talföljd: \(a_n=a_1+(n-1)d\)
+Den första gången var på 13-årsdagen. 18-årsdagen är därför den sjätte gången.
+$ a_6=750+5\cdot150=1 500
+= 1 500 kr.
+b)
+# Bestäm det sista beloppet
+Från 13-årsdagen till 18-årsdagen är det sex belopp.
+$ a_6=750+5\cdot150=1 500
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+$ S_6=\frac{6(750+1 500)}{2}=6 750
+= 6 750 kr.
+c)
+# Teckna det \(n\):te beloppet
+$ a_n=750+(n-1)\cdot150=150n+600
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+$ S_n=\frac{n(750+150n+600)}{2}=75n^2+675n
+# Lös ekvationen \(S_n=30 000\)
+$ n^2+9n-400=0
+$ n=-4,5\pm\sqrt{4,5^2+400}=-4,5\pm20,5
+$ n_1=16\qquad n_2=-25
+Antalet belopp är positivt, så \(n=16\).
+# Bestäm åldern
+Den första gången var han 13 år. Den sextonde gången är 15 år senare.
+$ k=13+15=28
+= \(k=28\).
+## 2.604
+? Numrera åren. Hur många steg är det mellan de två år som du känner till?
+# Från år 2012 till år 2025 är det 13 steg
+$ 13d=240-760=-520
+$ d=-40
+a)
+# Gå 11 steg bakåt från år 2012
+$ a_1=760-11\cdot(-40)=1 200
+= 1 200 bostäder.
+b)
+# Bestäm antalet bostäder år 2001
+$ a_1=760-11\cdot(-40)=1 200
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+Perioden 2001–2025 är 25 år.
+$ S_{25}=\frac{25(1 200+240)}{2}=18 000
+= 18 000 bostäder.
+## 2.605
+? Dela upp Johannas inkomst i två perioder. Vilken sorts talföljd bildar Johans inkomster?
+a)
+# Aritmetisk talföljd: \(a_n=a_1+(n-1)d\)
+$ 36 000=18 000+(N-1)\cdot1 800
+$ N-1=10
+$ N=11
+= \(N=11\).
+b)
+# Bestäm hur många år inkomsten ökar
+$ 36 000=18 000+(N-1)\cdot1 800
+$ N=11
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+$ S_{11}=\frac{11(18 000+36 000)}{2}=297 000
+= 297 000 kr.
+c)
+# Bestäm Johans inkomst första året
+$ L+14\cdot1 000=36 000
+$ L=22 000
+# Inkomsterna år \(n\) är lika
+$ 18 000+1 800(n-1)=22 000+1 000(n-1)
+$ 800(n-1)=4 000
+$ n=6
+Johannas inkomst ökar fram till år 11, så uttrycket gäller år 6. Båda tjänar 27 000 kr det året.
+= År 6.
+d)
+# Dela upp Johannas inkomst i två perioder
+Inkomsten ökar de första 11 åren. Därefter är den 36 000 kr i 4 år.
+$ \frac{11(18 000+36 000)}{2}+4\cdot36 000=441 000
+# Beräkna Johans summa
+$ L=36 000-14\cdot1 000=22 000
+$ S_{15}=\frac{15(22 000+36 000)}{2}=435 000
+# Jämför summorna
+$ 441 000-435 000=6 000
+= Johanna har tjänat 6 000 kr mer.
+## 2.606
+? Hur många tändstickor tillkommer från en figur till nästa?
+a)
+# Aritmetisk talföljd: \(a_n=a_1+(n-1)d\)
+Varje nytt hus kräver 5 tändstickor.
+$ a_{10}=6+9\cdot5=51
+= 51 tändstickor.
+b)
+# Bestäm antalet tändstickor i figur 10
+$ a_{10}=6+9\cdot5=51
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+$ S_{10}=\frac{10(6+51)}{2}=285
+= 285 tändstickor.
+c)
+# Teckna antalet tändstickor i figur \(n\)
+$ a_n=6+(n-1)\cdot5=5n+1
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+$ S_n=\frac{n(6+5n+1)}{2}=\frac{n(5n+7)}{2}
+# Pröva heltal
+$ S_{21}=\frac{21(5\cdot21+7)}{2}=1 176
+$ S_{22}=\frac{22(5\cdot22+7)}{2}=1 287
+De 1 200 tändstickorna räcker till 21 figurer men inte till 22.
+= 21 figurer.
+## 2.607
+? Hur många varv har slangen?
+# Bestäm antalet varv med \(a_n=a_1+(n-1)d\)
+$ 144=60+(n-1)\cdot3,5
+$ n-1=\frac{84}{3,5}=24
+$ n=25
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+$ S_{25}=\frac{25(60+144)}{2}=2 550
+Slangen är 2 550 cm lång.
+= 25,5 m.
+## 2.608
+? Vilken summaformel innehåller den första och den sista dagslönen?
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+$ \frac{40(L+534)}{2}=16 680
+$ L+534=834
+$ L=300
+a)
+# Tolka resultatet
+\(L\) är lönen den första dagen.
+= \(L=300\).
+b)
+# Från dag 1 till dag 40 är det 39 steg
+$ 534=300+39d
+$ d=6
+# Aritmetisk talföljd: \(a_n=a_1+(n-1)d\)
+$ a_{20}=300+19\cdot6=414
+= 414 kr.
+## 2.609
+? Vilken differens har talföljden?
+a)
+# Bestäm den sista betalningen
+$ a_{12}=350+11\cdot(-10)=240
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+$ S_{12}=\frac{12(350+240)}{2}=3 540
+= 3 540 kr.
+b)
+# Teckna betalningen månad \(n\)
+$ a_n=350+(n-1)\cdot(-10)=360-10n
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+$ S_n=\frac{n(350+360-10n)}{2}=355n-5n^2
+# Lös ekvationen \(S_n=6 200\)
+$ n^2-71n+1 240=0
+$ n=35,5\pm\sqrt{35,5^2-1 240}=35,5\pm4,5
+$ n_1=31\qquad n_2=40
+# Välj den rimliga lösningen
+$ a_{31}=360-10\cdot31=50
+$ a_{40}=360-10\cdot40=-40
+En betalning kan inte vara negativ. Lånet är därför betalt efter 31 månader.
+= 31 månader.
+## 2.610
+? Hur många tiometerssträckor är 200 m? Vilken sorts talföljd bildar kostnaderna?
+a)
+# Bestäm kostnaden för den sista sträckan
+Hålet består av 20 sträckor.
+$ a_{20}=50 000+19\cdot12 000=278 000
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+$ S_{20}=\frac{20(50 000+278 000)}{2}=3 280 000
+= 3 280 000 kr.
+b)
+# Teckna kostnaden för \(n\) sträckor
+$ a_n=50 000+(n-1)\cdot12 000=12 000n+38 000
+$ S_n=\frac{n(50 000+12 000n+38 000)}{2}=6 000n^2+44 000n
+# Lös ekvationen \(S_n=150 000 000\)
+$ 6 000n^2+44 000n=150 000 000
+Ett digitalt verktyg ger den positiva lösningen \(n\approx154,5\).
+# Avrunda nedåt till hela sträckor
+Pengarna räcker till 154 sträckor.
+$ 154\cdot10=1 540
+= 1 540 m.
+## 2.611
+? Hur stor är vinsten på fråga \(n\)? Skriv summan av de \(n\) första vinsterna som ett uttryck i \(n\).
+# Teckna vinsten på fråga \(n\)
+$ a_n=500n
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+$ S_n=\frac{n(500+500n)}{2}=250n(n+1)
+# Lös ekvationen \(S_n=150 000\)
+$ n^2+n-600=0
+$ n=-0,5\pm\sqrt{0,25+600}=-0,5\pm24,5
+$ n_1=24\qquad n_2=-25
+Antalet frågor är positivt.
+= 24 frågor.
+## 2.612
+? Vilken differens har talföljden, uttryckt i \(x\)?
+a)
+# Teckna den tolfte betalningen
+$ a_{12}=1 500-11x
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+$ \frac{12(1 500+1 500-11x)}{2}=15 360
+$ 3 000-11x=2 560
+$ x=40
+= \(x=40\).
+b)
+# Bestäm \(x\) med det första årets betalningar
+$ \frac{12(1 500+1 500-11x)}{2}=15 360
+$ x=40
+# Teckna betalningen månad \(n\)
+$ a_n=1 500-40(n-1)=1 540-40n
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+$ S_n=\frac{n(1 500+1 540-40n)}{2}=1 520n-20n^2
+# Lös ekvationen \(S_n=26 000\)
+$ n^2-76n+1 300=0
+$ n=38\pm\sqrt{38^2-1 300}=38\pm12
+$ n_1=26\qquad n_2=50
+# Välj den rimliga lösningen
+$ a_{50}=1 540-40\cdot50=-460
+En betalning kan inte vara negativ. Lånet är därför återbetalt efter 26 månader.
+= 26 månader.
+## 2.614
+? Teckna lönen år 9 i båda modellerna. Vad händer med \(X\) när du jämför summorna?
+# Teckna lönen år 9
+$ \text{A:}\quad X+8\cdot2Y=X+16Y
+$ \text{B:}\quad X+20 000+8Y
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+$ \text{A:}\quad\frac{9(X+X+16Y)}{2}=9X+72Y
+$ \text{B:}\quad\frac{9(X+20 000+X+20 000+8Y)}{2}=9X+180 000+36Y
+# Modell A ger 36 000 kr mer
+$ 9X+72Y=9X+180 000+36Y+36 000
+$ 36Y=216 000
+$ Y=6 000
+a)
+# Tolka resultatet
+Lönen ökar med \(Y\) kr per år i modell B.
+= \(Y=6 000\).
+b)
+# Teckna lönen år 11 i modell A
+$ X+10\cdot2Y=360 000
+# Sätt in \(Y=6 000\)
+$ X+120 000=360 000
+$ X=240 000
+= \(X=240 000\).
+## 2.615
+? Hur mycket är betalt efter 30 månader? Ställ upp en ekvation för hela planen och en för de 30 första betalningarna.
+# Aritmetisk summa med \(a_n=a_1+(n-1)d\): \(S_n=\frac{n\left(2a_1+(n-1)d\right)}{2}\)
+# Alla 40 betalningar är 360 000 kr
+$ \frac{40(2a_1+39d)}{2}=360 000
+$ 2a_1+39d=18 000
+# Två tredjedelar är betalt efter 30 betalningar
+$ \frac{30(2a_1+29d)}{2}=240 000
+$ 2a_1+29d=16 000
+# Subtrahera ekvationerna
+$ 10d=2 000
+$ d=200
+# Sätt in \(d=200\)
+$ 2a_1=18 000-39\cdot200=10 200
+$ a_1=5 100
+= 5 100 kr.
+## 2.616
+? Vilken sorts talföljd bildar antalet nya kunder per vecka?
+a)
+# Bestäm antalet nya kunder vecka 12
+$ a_{12}=10+11\cdot2=32
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+$ S_{12}=\frac{12(10+32)}{2}=252
+# Lägg till kunderna från början
+$ 125+252=377
+= 377 kunder.
+b)
+# Teckna nettoökningen vecka \(n\)
+Den första veckan är nettoökningen \(10-3=7\) kunder.
+$ a_n=7+(n-1)\cdot2=2n+5
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+$ S_n=\frac{n(7+2n+5)}{2}=n^2+6n
+# Företaget behöver 475 kunder till
+$ n^2+6n=600-125
+$ n^2+6n-475=0
+$ n=-3\pm\sqrt{9+475}=-3\pm22
+$ n_1=19\qquad n_2=-25
+Antalet veckor är positivt.
+= 19 veckor.
+## 2.617
+? Vilken förändringsfaktor hör till ökningen? Vilken sorts talföljd bildar försäljningen?
+a)
+# Geometrisk talföljd: \(a_n=a_1\cdot k^{n-1}\)
+En ökning med 5,0 % ger \(k=1,05\).
+$ a_{30}=22 000\cdot1,05^{29}\approx90 555
+= Cirka 90 555 kr.
+b)
+# Geometrisk summa: \(S_n=\frac{a_1(k^n-1)}{k-1}\)
+En ökning med 5,0 % ger \(k=1,05\).
+$ S_{30}=\frac{22 000(1,05^{30}-1)}{1,05-1}\approx1 461 655
+= Cirka 1 461 655 kr.
+## 2.619
+? Vilken förändringsfaktor hör till ökningen? Vilken sorts talföljd bildar beloppen?
+a)
+# Geometrisk talföljd: \(a_n=a_1\cdot k^{n-1}\)
+En ökning med 20 % ger \(k=1,2\).
+$ a_{10}=100\cdot1,2^9\approx516
+= Cirka 516 kr.
+b)
+# Geometrisk talföljd: \(a_n=a_1\cdot k^{n-1}\)
+En ökning med 20 % ger \(k=1,2\).
+$ 100\cdot1,2^{n-1}\gt10 000
+$ 1,2^{n-1}\gt100
+# Logaritmera båda leden
+$ n-1\gt\frac{\lg100}{\lg1,2}\approx25,3
+Det minsta heltalet är \(n-1=26\).
+= När hon fyllde 27 år.
+## 2.620
+? Vilka förändringsfaktorer hör till de två modellerna?
+a)
+# Geometrisk talföljd: \(a_n=a_1\cdot k^{n-1}\)
+En minskning med 20 % ger \(k=0,80\).
+$ a_5=5 000\cdot0,80^4=2 048
+= 2 048 hörlurar.
+b)
+# Geometrisk summa: \(S_n=\frac{a_1(k^n-1)}{k-1}\)
+Byt tecken i täljaren och nämnaren eftersom \(k=0,80\) är mindre än 1.
+$ S_{24}=\frac{5 000(1-0,80^{24})}{1-0,80}\approx24 882
+= Cirka 24 882 hörlurar.
+c)
+# Geometrisk talföljd: \(a_n=a_1\cdot k^{n-1}\)
+En ökning med 5 % ger \(k=1,05\).
+$ a_{24}=1 000\cdot1,05^{23}\approx3 072
+= Cirka 3 072 hörlurar.
+d)
+# Ställ upp en olikhet för månad \(n\)
+$ 1 000\cdot1,05^{n-1}\gt5 000\cdot0,80^{n-1}
+# Samla potenserna
+$ \left(\frac{1,05}{0,80}\right)^{n-1}\gt5
+# Logaritmera båda leden
+$ n-1\gt\frac{\lg5}{\lg1,3125}\approx5,9
+Det minsta heltalet är \(n-1=6\).
+= Månad 7.
+## 2.621
+? Vilken sorts talföljd bildar vinsterna? Glöm inte att deltagaren bara får behålla en tiondel.
+a)
+# Beräkna summan av de fem vinsterna
+$ 100+200+400+800+1 600=3 100
+# Beräkna en tiondel
+$ \frac{3 100}{10}=310
+= 310 kr.
+b)
+# Geometrisk summa: \(S_n=\frac{a_1(k^n-1)}{k-1}\)
+Här är \(a_1=100\) och \(k=2\).
+$ S_n=\frac{100(2^n-1)}{2-1}=100(2^n-1)
+# En tiondel av summan är 20 971 510 kr
+$ 10(2^n-1)=20 971 510
+$ 2^n=2 097 152
+# Logaritmera båda leden
+$ n=\frac{\lg2 097 152}{\lg2}=21
+= 21 frågor.
+## 2.623
+? Vilken förändringsfaktor hör till ökningen? Vilken sorts talföljd bildar förbrukningen?
+a)
+# Geometrisk talföljd: \(a_n=a_1\cdot k^{n-1}\)
+En ökning med 2,0 % ger \(k=1,02\).
+$ a_{10}=5,0\cdot1,02^9\approx5,975
+= Cirka 5,975 ton.
+b)
+# Geometrisk summa: \(S_n=\frac{a_1(k^n-1)}{k-1}\)
+En ökning med 2,0 % ger \(k=1,02\).
+$ S_{10}=\frac{5,0(1,02^{10}-1)}{1,02-1}\approx54,749
+= Cirka 54,749 ton.
+c)
+# Geometrisk summa: \(S_n=\frac{a_1(k^n-1)}{k-1}\)
+En ökning med 2,0 % ger \(k=1,02\).
+$ \frac{5,0(1,02^n-1)}{0,02}\le360
+$ 1,02^n\le2,44
+# Logaritmera båda leden
+$ n\le\frac{\lg2,44}{\lg1,02}\approx45,04
+= 45 turer.
+## 2.624
+? Hur bestämmer du kvoten när du känner de två första termerna?
+# Kvoten är en term dividerad med den föregående
+$ k=\frac{195}{200}=0,975
+a)
+# Geometrisk talföljd: \(a_n=a_1\cdot k^{n-1}\)
+$ a_6=200\cdot0,975^5\approx176
+= Cirka 176 minuter.
+b)
+# Geometrisk summa: \(S_n=\frac{a_1(k^n-1)}{k-1}\)
+Byt tecken i täljaren och nämnaren eftersom \(k\lt1\).
+$ S_{12}=\frac{200(1-0,975^{12})}{1-0,975}\approx2 096
+= Cirka 2 096 minuter.
+c)
+# Ställ upp en olikhet
+2 timmar är 120 minuter.
+$ 200\cdot0,975^{n-1}\lt120
+$ 0,975^{n-1}\lt0,6
+# Logaritmera båda leden
+\(\lg0,975\) är negativt. Olikheten byter därför riktning vid divisionen.
+$ n-1\gt\frac{\lg0,6}{\lg0,975}\approx20,2
+Det minsta heltalet är \(n-1=21\).
+= Prov 22.
+## 2.625
+? Uttryck antalet deltagare i de tre grupperna med kvoten \(k\). Vad är de tillsammans?
+# Teckna grupperna med kvoten \(k\)
+Grupperna har \(2 000\), \(2 000k\) och \(2 000k^2\) deltagare.
+# Grupperna är tillsammans 33 500
+$ 2 000(1+k+k^2)=33 500
+$ k^2+k-15,75=0
+# Lös andragradsekvationen
+$ k=-0,5\pm\sqrt{0,25+15,75}=-0,5\pm4
+$ k_1=3,5\qquad k_2=-4,5
+Kvoten är positiv eftersom antalen är positiva.
+# Beräkna den största gruppen
+$ 2 000\cdot3,5^2=24 500
+= 24 500 deltagare.
+## 2.627
+? Hur stor andel av vätskan finns kvar efter en månad?
+a)
+# Teckna volymen efter 12 månader
+Varje månad finns 90 % kvar.
+$ 250\cdot0,9^{12}\approx70,6
+= Cirka 70,6 liter.
+b)
+# Vätskan i varje behållare har avdunstat olika länge
+Behållaren från månad 12 har avdunstat i 1 månad. Behållaren från månad 1 har avdunstat i 12 månader.
+$ 250\cdot0,9+250\cdot0,9^2+\ldots+250\cdot0,9^{12}
+# Geometrisk summa: \(S_n=\frac{a_1(k^n-1)}{k-1}\)
+Här är \(a_1=250\cdot0,9=225\), \(k=0,9\) och \(n=12\). Byt tecken i täljaren och nämnaren eftersom \(k\lt1\).
+$ S_{12}=\frac{225(1-0,9^{12})}{1-0,9}\approx1 615
+= Cirka 1 615 liter.
+## 2.628
+? Hur stor andel av ljuset släpps igenom av ett lager? Hur stor andel får passera alla lager?
+# Teckna andelen ljus som passerar \(n\) lager
+Varje lager släpper igenom 93 %. Tillsammans får lagren släppa igenom högst 5 %.
+$ 0,93^n\le0,05
+# Logaritmera båda leden
+\(\lg0,93\) är negativt. Olikheten byter därför riktning vid divisionen.
+$ n\ge\frac{\lg0,05}{\lg0,93}\approx41,3
+Det minsta heltalet är 42.
+= 42 lager.
+## 2.629
+? Hur många blommor och hur många nya grenar finns det de första åren? Skriv upp talen.
+a)
+# Geometrisk talföljd: \(a_n=a_1\cdot k^{n-1}\)
+Varje blomma ersätts av tre nya, så \(a_1=1\) och \(k=3\).
+$ a_n=1\cdot3^{n-1}=3^{n-1}
+= \(a_n=3^{n-1}\).
+b)
+# Varje år tillkommer lika många grenar som det finns blommor
+$ g_n=1+3+9+\ldots+3^{n-1}
+# Geometrisk summa: \(S_n=\frac{a_1(k^n-1)}{k-1}\)
+$ g_n=\frac{1\cdot(3^n-1)}{3-1}=\frac{3^n-1}{2}
+= \(g_n=\frac{3^n-1}{2}\).
+c)
+# Antalet grenar är en geometrisk summa
+$ \frac{3^n-1}{2}=1 093
+$ 3^n=2 187
+$ n=\frac{\lg2 187}{\lg3}=7
+# Antalet blommor är \(3^{n-1}\)
+$ 3^6=729
+= 729 blommor.
+d)
+# Bestäm det första året med fler än 750 blommor
+$ 3^6=729
+$ 3^7=2 187
+Antalet blommor är \(3^{n-1}\), så \(n-1=7\) och \(n=8\).
+# Antalet grenar är en geometrisk summa
+$ \frac{3^8-1}{3-1}=3 280
+= 3 280 grenar.
+## 2.630
+? Hur många månader har varje insättning hunnit växa?
+a)
+# Varje insättning har vuxit olika länge
+Den första insättningen har vuxit i 3 månader, den andra i 2 och den tredje i 1.
+$ 200\cdot1,005^3+200\cdot1,005^2+200\cdot1,005\approx606,02
+= Cirka 606,02 kr.
+b)
+# Varje insättning har vuxit olika länge
+Den sista insättningen har vuxit i 1 månad. Den första har vuxit i 60 månader.
+$ 200\cdot1,005+200\cdot1,005^2+\ldots+200\cdot1,005^{60}
+# Geometrisk summa: \(S_n=\frac{a_1(k^n-1)}{k-1}\)
+Här är \(a_1=200\cdot1,005=201\), \(k=1,005\) och \(n=60\).
+$ S_{60}=\frac{201(1,005^{60}-1)}{1,005-1}\approx14 024
+= Cirka 14 024 kr.
+## 2.631
+? Hur många år har varje insättning hunnit växa?
+a)
+# Varje insättning har vuxit olika länge
+Den sista insättningen har inte vuxit alls. Den första har vuxit i 2 år.
+$ 12 500+12 500\cdot1,06+12 500\cdot1,06^2=39 795
+= 39 795 kr.
+b)
+# Varje insättning har vuxit olika länge
+Den sista insättningen har inte vuxit alls. Den första har vuxit i 39 år.
+$ 12 500+12 500\cdot1,06+\ldots+12 500\cdot1,06^{39}
+# Geometrisk summa: \(S_n=\frac{a_1(k^n-1)}{k-1}\)
+Här är \(a_1=12 500\), \(k=1,06\) och \(n=40\).
+$ S_{40}=\frac{12 500(1,06^{40}-1)}{1,06-1}\approx1 934 525
+= Cirka 1 934 525 kr.
+## 2.632
+? Hur många timmar har den senaste odlingen minskat? Och den äldsta?
+# Varje odling har minskat olika länge
+Den senaste odlingen har minskat i 1 timme. Den äldsta har minskat i 30 timmar.
+$ 2 000\cdot0,96+2 000\cdot0,96^2+\ldots+2 000\cdot0,96^{30}
+# Geometrisk summa: \(S_n=\frac{a_1(k^n-1)}{k-1}\)
+Här är \(a_1=2 000\cdot0,96=1 920\), \(k=0,96\) och \(n=30\). Byt tecken i täljaren och nämnaren eftersom \(k\lt1\).
+$ S_{30}=\frac{1 920(1-0,96^{30})}{1-0,96}\approx33 895
+= Cirka 33 900 bakterier.
+## 2.633
+? Vilken förändringsfaktor hör till ökningen?
+a)
+# Geometrisk talföljd: \(a_n=a_1\cdot k^{n-1}\)
+En ökning med 5,5 % ger \(k=1,055\). Söndagen är dag 7.
+$ a_7=2,4\cdot1,055^6\approx3,3
+= Cirka 3,3 °C.
+b)
+# Summera med \(S_n=\frac{a_1(k^n-1)}{k-1}\)
+En ökning med 5,5 % ger \(k=1,055\).
+$ S_7=\frac{2,4(1,055^7-1)}{1,055-1}\approx19,84
+# Medelvärdet är summan dividerad med antalet
+$ \frac{19,84}{7}\approx2,8
+= Cirka 2,8 °C.
+## 2.634
+? Vilken förändringsfaktor hör till ökningen?
+a)
+# Geometrisk talföljd: \(a_n=a_1\cdot k^{n-1}\)
+En ökning med 2,3 % ger \(k=1,023\).
+$ a_5=375 000\cdot1,023^4\approx410 709
+= Cirka 410 709 kr.
+b)
+# Geometrisk summa: \(S_n=\frac{a_1(k^n-1)}{k-1}\)
+En ökning med 2,3 % ger \(k=1,023\).
+$ S_5=\frac{375 000(1,023^5-1)}{1,023-1}\approx1 963 257
+= Cirka 1 963 257 kr.
+## 2.635
+? Ett alternativ ger en aritmetisk talföljd och ett annat en geometrisk. Vilka?
+a)
+# Geometrisk summa: \(S_n=\frac{a_1(k^n-1)}{k-1}\)
+En ökning med 4,5 % ger \(k=1,045\).
+$ S_7=\frac{2 000 000(1,045^7-1)}{1,045-1}\approx16 038 000
+= Cirka 16 038 000 kr.
+b)
+# Bestäm lönen år 7 med \(a_n=a_1+(n-1)d\)
+$ a_7=2 000 000+6\cdot95 000=2 570 000
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+$ S_7=\frac{7(2 000 000+2 570 000)}{2}=15 995 000
+= 15 995 000 kr.
+c)
+# Beräkna summan för A
+$ 7\cdot2 100 000=14 700 000
+# Beräkna summan för B
+$ \frac{2 000 000(1,045^7-1)}{1,045-1}\approx16 038 000
+# Beräkna summan för C
+$ \frac{7(2 000 000+2 570 000)}{2}=15 995 000
+# Jämför det bästa med det sämsta
+B är bäst och A är sämst.
+$ 16 038 000-14 700 000=1 338 000
+= Cirka 1 338 000 kr mer.
+## 2.636
+? Vilken kvot har studshöjderna? Rita gärna en figur över rörelsen.
+a)
+# Varje studs multiplicerar höjden med \(\frac23\)
+$ 90\cdot\left(\frac23\right)^6\approx7,9
+= Cirka 7,9 cm.
+b)
+# Skriv sträckan som en summa
+Bollen faller 90 cm. Mellan den första och den sjätte studsen passeras fem studshöjder, var och en två gånger. Den första är \(90\cdot\frac23=60\) cm.
+$ 90+2\left(60+60\cdot\frac23+\ldots+60\cdot\left(\frac23\right)^4\right)
+# Geometrisk summa: \(S_n=\frac{a_1(k^n-1)}{k-1}\)
+Byt tecken i täljaren och nämnaren eftersom \(k=\frac23\) är mindre än 1.
+$ S_5=\frac{60\left(1-\left(\frac23\right)^5\right)}{1-\frac23}\approx156,3
+# Beräkna hela sträckan
+$ 90+2\cdot156,3\approx403
+= Cirka 403 cm.
+## 2.637
+? Vilken förändringsfaktor hör till en studs?
+# Kvoten är studshöjden dividerad med fallhöjden
+$ k=\frac{3,0}{4,0}=0,75
+# Beräkna höjden efter tio studsar
+Räkna i centimeter.
+$ 400\cdot0,75^{10}\approx22,5
+= Cirka 22,5 cm.
+## 2.638
+? Vilken kvot har studshöjderna? Hur många gånger passeras varje studshöjd?
+a)
+# Varje studs halverar höjden
+$ 20\cdot\left(\frac12\right)^5=0,625
+= 0,625 m.
+b)
+# Skriv sträckan som en summa
+Bollen faller 20 m. Sedan passeras varje studshöjd två gånger.
+$ 20+2(10+5+2,5+\ldots)
+# Oändlig geometrisk summa: \(S=\frac{a_1}{1-k}\) när \(|k|\lt1\)
+$ S=\frac{10}{1-\frac12}=20
+# Beräkna hela sträckan
+$ 20+2\cdot20=60
+= 60 m.
+## 2.639
+? Hur stor andel av fibrerna finns kvar på kvällen? Räkna ut mängden de två första kvällarna.
+# Teckna mängden de första kvällarna
+Varje kväll finns 40 % kvar av morgonens mängd.
+$ \text{Kväll 1:}\quad600\cdot0,4
+$ \text{Kväll 2:}\quad(600\cdot0,4+600)\cdot0,4=600\cdot0,4+600\cdot0,4^2
+# Mängden kväll \(n\) är en geometrisk summa
+Här är \(a_1=600\cdot0,4=240\) och \(k=0,4\).
+$ S_n=\frac{240(1-0,4^n)}{1-0,4}=400(1-0,4^n)
+a)
+# Kontrollera uttrycket med \(n=1\)
+$ 400(1-0,4)=240
+Det stämmer med mängden den första kvällen.
+= \(400(1-0,4^n)\) kg.
+b)
+# När \(n\) växer går \(0,4^n\) mot 0
+$ 400(1-0,4^n)\to400
+= 400 kg.
+## 2.640
+? Hur stor andel av innehållet hälls ut varje gång?
+a)
+# Bestäm förändringsfaktorn
+Varje gång hälls en femtedel av innehållet ut. Då finns 80 % av vattnet kvar.
+$ 5,0\cdot0,8^3=2,56
+= 2,56 liter.
+b)
+# Bestäm förändringsfaktorn
+Varje gång hälls en femtedel av innehållet ut. Då finns 80 % av vattnet kvar.
+# Multiplicera startmängden med faktorn \(n\) gånger
+$ 5,0\cdot0,8\cdot0,8\cdot\ldots\cdot0,8=5\cdot0,8^n
+= \(5\cdot0,8^n\) liter.

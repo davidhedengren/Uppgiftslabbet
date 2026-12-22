@@ -19,7 +19,7 @@ test('B-kortet för symmetrilinjen spärrar räknare oberoende av huvuduppgiften
  const q=bank('ma2').find(q=>q.id==='2.88');assert.equal(q.spelDelar[1].miniräknare,false);assert.equal(q.spelDelar[1].geogebra,false);assert.equal(q.rättSvar[1],2);assert.match(q.spelDelar[1].t,/2\(x-2\)\^2-5/);
 });
 test('Fem analoga energifrågor har rätt enhet och fullprecisionsmål',()=>{
- for(const [id,power,hours]of [['3.69',600,12],['3.84',600,12],['3.125',600,6],['3.137',1200,6]]){assert.ok(Math.abs(integral(t=>power*Math.sin(Math.PI*t/hours),0,hours)/1000-q(id).rättSvar)<1e-10);assert.equal(q(id).svarEnhet,'kWh');}
+ for(const [id,power,hours]of [['3.69',600,12],['3.84',900,10],['3.125',600,6],['3.137',1200,6]]){assert.ok(Math.abs(integral(t=>power*Math.sin(Math.PI*t/hours),0,hours)/1000-q(id).rättSvar)<1e-10);assert.equal(q(id).svarEnhet,'kWh');}
  assert.ok(Math.abs(integral(t=>.8*t-.05*t*t,0,8)-q('3.210').rättSvar)<1e-10);assert.equal(q('3.210').svarEnhet,'kWh');
  for(const id of ['3.69','3.84'])assert.equal(q(id).tolerans,.005);
 });

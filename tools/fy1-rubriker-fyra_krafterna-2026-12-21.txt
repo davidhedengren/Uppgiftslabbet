@@ -1,0 +1,165 @@
+## 9.271
+? Vilken kraft verkar bara på mycket korta avstånd men är mycket stark där?
+# Den starka kraften håller ihop kärnan
+Den starka kraften attraherar nukleoner som ligger nära varandra. På så korta avstånd är den starkare än den elektriska repulsionen mellan protonerna.
+
+## 9.272
+? Vilken laddning har elektronen? Vilken laddning har kärnan?
+# Olika laddningar attraherar varandra
+Elektronerna är negativa och kärnan är positiv. Den elektriska attraktionen håller kvar elektronerna i atomen.
+
+## 9.273
+? Vilken kraft kan få en kvark att byta typ?
+# Den svaga kraften kan omvandla kvarkar
+Vid beta-minus-sönderfall blir en nedkvark i neutronen en uppkvark. Då har neutronen blivit en proton.
+
+## 9.274
+? Trots att du känner den varje dag är den svagast mellan enskilda partiklar.
+# Jämför krafterna mellan två protoner
+Den elektriska kraften mellan två protoner är cirka 10³⁶ gånger större än gravitationskraften. De två kärnkrafterna är också mycket starkare än gravitationen.
+
+## 9.276
+? Partikeln har fått sitt namn från ordet lim.
+# Varje kraft har en förmedlande partikel
+Den starka kraften mellan kvarkar förmedlas av gluoner. De håller ihop kvarkarna i protoner och neutroner.
+
+## 9.277
+? Vilka krafter märks på avstånd som är mycket större än en atomkärna?
+# Räckvidden skiljer krafterna åt
+Gravitationen och den elektromagnetiska kraften blir svagare med avståndet men upphör aldrig helt. Den starka och den svaga kraften verkar bara på avstånd som är mindre än en atomkärna.
+
+## 9.278
+? Kan gravitationen vara repulsiv? Kan elektriska krafter ta ut varandra?
+# Gravitationen är alltid attraktiv
+Alla massor attraherar varandra. Krafterna från all materia i en stjärna eller en planet läggs därför ihop.
+# De elektriska krafterna tar ut varandra
+Stora kroppar har nästan lika mycket positiv som negativ laddning. Därför blir den elektriska kraften mellan dem mycket liten.
+
+## 9.280
+? Vilken kraft verkar på en partikel utan laddning i kärnan?
+# Den starka kraften verkar mellan alla nukleoner
+Neutronerna saknar laddning, men den starka kraften verkar på dem också. De ger alltså mer attraktion utan att öka den elektriska repulsionen.
+
+## 9.326
+? Skriv kvoten mellan formlerna. Vilken faktor förkortas bort?
+# Kvoten mellan krafterna: \(\frac{F_e}{F_g}=\frac{ke^2/r^2}{Gm_p^2/r^2}=\frac{ke^2}{Gm_p^2}\)
+Avståndet finns i båda formlerna och förkortas bort.
+# Täljaren
+$ ke^2=8,99\cdot10^9\cdot(1,602\cdot10^{-19})^2\approx2,307\cdot10^{-28}
+# Nämnaren
+$ Gm_p^2=6,67\cdot10^{-11}\cdot(1,673\cdot10^{-27})^2\approx1,867\cdot10^{-64}
+# Kvoten
+$ \frac{2,307\cdot10^{-28}}{1,867\cdot10^{-64}}\approx1,24\cdot10^{36}
+
+## 9.328
+? Sätt kraftformlerna lika och förkorta bort \(r^2\).
+# Krafterna är lika stora: \(\frac{kQ^2}{r^2}=\frac{GM_JM_M}{r^2}\)
+Avståndet förkortas bort. Det behöver man alltså inte veta.
+# Lös ut laddningen: \(Q=\sqrt{\frac{GM_JM_M}{k}}\)
+Gravitationskonstanten gånger de två massorna är cirka \(2,93\cdot10^{37}\).
+$ Q=\sqrt{\frac{2,93\cdot10^{37}}{8,99\cdot10^9}}\approx5,71\cdot10^{13}~C
+
+## 9.428
+? Vilken kraft verkar mellan alla föremål som har massa?
+# Gravitationen verkar mellan alla massor
+Gravitationen har obegränsad räckvidd, så den når från jorden till månen. Båda är nästan elektriskt neutrala, och därför är den elektriska kraften mellan dem försumbar.
+
+## 9.429
+? Vad händer mellan atomerna i dina fötter och i golvet när de kommer nära varandra?
+# Kontaktkrafter är elektromagnetiska
+När atomerna i fötterna kommer nära atomerna i golvet stöter deras elektroner bort varandra. Den repulsionen är normalkraften. Även friktionen är en elektromagnetisk kraft mellan atomer.
+
+## 9.430
+? Vilken kraft står bakom betasönderfall?
+# Den svaga kraften kan omvandla kvarkar
+När en proton blir en neutron ändras en uppkvark till en nedkvark. Det kan bara den svaga kraften åstadkomma, precis som vid betasönderfall.
+
+## 9.431
+? Ställ upp kvoten mellan krafterna. Vad händer med avståndet?
+# Kvoten mellan krafterna: \(\frac{F_e}{F_g}=\frac{ke^2/r^2}{Gm_em_p/r^2}=\frac{ke^2}{Gm_em_p}\)
+Avståndet förkortas bort, så kvoten är densamma på alla avstånd.
+# Täljaren
+$ ke^2=8,99\cdot10^9\cdot(1,602\cdot10^{-19})^2\approx2,307\cdot10^{-28}
+# Nämnaren
+$ Gm_em_p=6,674\cdot10^{-11}\cdot9,109\cdot10^{-31}\cdot1,673\cdot10^{-27}\approx1,017\cdot10^{-67}
+# Kvoten
+$ \frac{2,307\cdot10^{-28}}{1,017\cdot10^{-67}}\approx2,27\cdot10^{39}
+Gravitationen saknar alltså betydelse inne i atomen.
+= Cirka 2,3·10³⁹ gånger större.
+
+## 9.432
+? Vilken laddning har en proton? Hur många meter är 2,0 fm?
+# Coulombs lag: \(F=k\cdot\frac{Q_1Q_2}{r^2}\)
+Båda protonerna har elementarladdningen. Avståndet är \(2,0\cdot10^{-15}\) m.
+$ F=8,99\cdot10^9\cdot\frac{(1,602\cdot10^{-19})^2}{(2,0\cdot10^{-15})^2}\approx58~N
+Det är en mycket stor kraft på en så liten partikel. Kärnan hålls ändå ihop, eftersom den starka kraften är ännu starkare på det avståndet.
+= Cirka 58 N.
+
+## 9.433
+? Friktion är en kontaktkraft mellan två ytor. Vilken kraft verkar mellan atomerna i ytorna?
+# Kontaktkrafter är elektromagnetiska
+Där ytorna är i kontakt verkar elektriska krafter mellan atomerna i lådan och atomerna i golvet. De krafterna ger friktionen.
+
+## 9.434
+? Vilken av de fyra krafterna är svagast?
+# Gravitationen är den svagaste kraften
+Den är cirka 10⁻³⁸ gånger den starka kraften. Den lägsta stapeln, D, visar därför gravitationen. A är den starka kraften, B den elektromagnetiska och C den svaga.
+
+## 9.435
+? Sätt kraftformlerna lika. Hur många elektroner behövs för laddningen du får?
+# Krafterna är lika stora: \(\frac{kq^2}{r^2}=\frac{Gm^2}{r^2}\)
+Avståndet förkortas bort.
+# Lös ut laddningen: \(q=m\sqrt{\frac{G}{k}}\)
+$ q=1,0\cdot\sqrt{\frac{6,674\cdot10^{-11}}{8,99\cdot10^9}}\approx8,616\cdot10^{-11}~C
+# Antal elektroner: \(N=\frac{q}{e}\)
+$ N=\frac{8,616\cdot10^{-11}}{1,602\cdot10^{-19}}\approx5,4\cdot10^8
+Varje kula innehåller mer än 10²⁶ elektroner. En mycket liten obalans i laddningen räcker alltså för att den elektriska kraften ska bli lika stor som gravitationen.
+= Cirka 5,4·10⁸ elektroner.
+
+## 9.531
+? Vilka laddningar har protonen och elektronen?
+# Coulombs lag: \(F=k\cdot\frac{Q_1Q_2}{r^2}\)
+Båda partiklarna har elementarladdningen, men med motsatta tecken. Kraften är därför attraktiv.
+$ F=8,99\cdot10^9\cdot\frac{(1,602\cdot10^{-19})^2}{(5,3\cdot10^{-11})^2}\approx8,21\cdot10^{-8}~N
+Det är 82,1 nN, eftersom 1 nN är \(10^{-9}\) N.
+
+## 9.532
+? Sätt den elektriska kraften lika med tyngdkraften på en elektron.
+# Krafterna är lika stora: \(\frac{ke^2}{r^2}=mg\)
+# Lös ut avståndet: \(r=\sqrt{\frac{ke^2}{mg}}\)
+$ ke^2=8,99\cdot10^9\cdot(1,602\cdot10^{-19})^2\approx2,307\cdot10^{-28}
+$ mg=9,11\cdot10^{-31}\cdot9,82\approx8,946\cdot10^{-30}
+$ r=\sqrt{\frac{2,307\cdot10^{-28}}{8,946\cdot10^{-30}}}\approx5,1~m
+Två elektroner som är flera meter från varandra påverkar alltså varandra lika mycket som hela jorden drar i dem.
+
+## 9.533
+? Jämför räckvidden för den starka och den elektriska kraften.
+# Den starka kraften har kort räckvidd
+Den verkar bara mellan nukleoner som ligger nära varandra. En nukleon i en stor kärna attraheras därför inte av alla de andra.
+# Den elektriska kraften har lång räckvidd
+Varje proton stöts bort av alla andra protoner i kärnan. När kärnan blir större växer repulsionen snabbare än sammanhållningen.
+
+## 9.534
+? Magnetiska och elektriska krafter hör ihop.
+# Magnetism är en del av den elektromagnetiska kraften
+Jordens magnetfält vrider kompassnålen, som själv är en liten magnet.
+
+## 9.535
+? Hur ofta kan en partikel som bara känner svaga krafter krocka med något?
+# Två krafter som sällan påverkar neutrinon
+Den svaga kraften har extremt kort räckvidd, och gravitationen är mycket svag. Neutriner växelverkar därför nästan aldrig med materia.
+
+## 9.536
+? Vilken kraft stöter bort protonerna, och vilken kan hålla ihop dem?
+# Protonerna stöter bort varandra
+Båda är positivt laddade. Den elektriska repulsionen försöker hålla dem isär.
+# Den starka kraften håller ihop dem
+Kommer protonerna tillräckligt nära varandra blir den starka kraften större än repulsionen. Då kan de slås ihop.
+
+## 9.537
+? Hur många meter är 2,0 fm? Hur många joule är 1 MeV?
+# Elektrisk lägesenergi: \(E=\frac{ke^2}{r}\)
+$ E=\frac{8,99\cdot10^9\cdot(1,602\cdot10^{-19})^2}{2,0\cdot10^{-15}}\approx1,154\cdot10^{-13}~J
+# Från joule till megaelektronvolt: \(1\ \mathrm{MeV}=1,602\cdot10^{-13}\ \mathrm J\)
+$ E=\frac{1,154\cdot10^{-13}}{1,602\cdot10^{-13}}\approx0,72~MeV
+Så mycket energi behöver protonerna för att komma så nära varandra. Därför kräver fusion mycket hög temperatur.

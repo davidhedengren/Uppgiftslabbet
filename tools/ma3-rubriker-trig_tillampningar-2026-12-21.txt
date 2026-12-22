@@ -1,0 +1,129 @@
+## 4.83
+? Areasatsen kräver en vinkel mellan två kända sidor. Med vilken sats får du en vinkel när alla tre sidor är kända?
+# Cosinussatsen: \(\cos C=\frac{a^2+b^2-c^2}{2ab}\)
+Låt \(C\) vara vinkeln mellan sidorna 42 m och 55 m.
+$ \cos C=\frac{42^2+55^2-63^2}{2\cdot42\cdot55}\approx0,1775
+$ C\approx79,8^\circ
+# Areasatsen: \(T=\frac{ab\sin C}{2}\)
+$ T=\frac{42\cdot55\cdot\sin79,8^\circ}{2}\approx1137
+= Tomtens area är cirka 1140 m².
+## 4.93
+? Vilken sida ligger mitt emot den största vinkeln? Bestäm den tredje vinkeln och använd sinussatsen.
+# Triangelns vinkelsumma är \(180^\circ\)
+$ P=180^\circ-32^\circ-118^\circ=30^\circ
+# Sinussatsen: \(\frac{a}{\sin A}=\frac{b}{\sin B}\)
+$ \frac{AP}{\sin118^\circ}=\frac{120}{\sin30^\circ}\quad\Rightarrow\quad AP=\frac{120\cdot\sin118^\circ}{\sin30^\circ}\approx212
+$ \frac{BP}{\sin32^\circ}=\frac{120}{\sin30^\circ}\quad\Rightarrow\quad BP=\frac{120\cdot\sin32^\circ}{\sin30^\circ}\approx127
+# Jämför sidorna med deras motstående vinklar
+\(AP\) ligger mitt emot vinkeln \(118^\circ\) och \(BP\) mitt emot \(32^\circ\). Den största vinkeln har den längsta sidan mitt emot sig.
+= Nej. \(AP\approx212\) m och \(BP\approx127\) m. \(AP\) ligger mitt emot den största vinkeln och är längst.
+## 4.98
+# Areasatsen: \(T=\frac{ab\sin C}{2}\)
+$ T=\frac{10\cdot14\cdot\sin C}{2}=70\sin C
+# Störst area när \(\sin C\) är störst
+\(\sin C\) är som störst 1, för \(C=90^\circ\). Den vinkeln ligger i intervallet.
+$ T=70\cdot1=70
+# Minst area i en av intervallets ändpunkter
+$ 70\cdot\sin25^\circ\approx29,6
+$ 70\cdot\sin140^\circ\approx45,0
+= Arean ligger mellan cirka 29,6 cm² (vid \(25^\circ\)) och 70 cm² (vid \(90^\circ\)).
+## 4.120
+# Areasatsen: \(T=\frac{ab\sin C}{2}\)
+$ T=\frac{7\cdot10\cdot\sin C}{2}=35\sin C
+# Störst area när \(\sin C\) är störst
+\(\sin C\) är som störst 1, för \(C=90^\circ\). Den vinkeln ligger i intervallet.
+$ T=35\cdot1=35
+# Minst area i en av intervallets ändpunkter
+$ 35\cdot\sin30^\circ=17,5
+$ 35\cdot\sin120^\circ\approx30,3
+= Den minsta arean är 17,5 m² (vid \(30^\circ\)) och den största är 35 m² (vid \(90^\circ\)).
+## 4.124
+# Sinussatsen: \(\frac{a}{\sin A}=\frac{b}{\sin B}\)
+Man behöver en känd sida och den kända vinkeln mitt emot. Vinkeln mellan två kända sidor ligger mitt emot den okända sidan. Därför blir det alltid två okända i ekvationen.
+# Cosinussatsen: \(c^2=a^2+b^2-2ab\cos C\)
+Här är \(a\), \(b\) och \(C\) precis de tre kända värdena. Bara \(c\) är okänd.
+## 4.128
+# Cosinussatsen för vinkeln mitt emot den längsta sidan
+$ \cos C=\frac{8^2+10^2-14^2}{2\cdot8\cdot10}=\frac{-32}{160}=-0,2
+# Tecknet på cosinus visar vinkelns typ
+\(\cos C\) är negativt, så \(C\) är större än \(90^\circ\).
+$ C\approx101,5^\circ
+Den största vinkeln är trubbig. Det räcker för att avgöra typen.
+= Triangeln är trubbvinklig. Vinkeln mitt emot sidan 14 är cirka \(101,5^\circ\).
+## 4.132
+# Den inre vinkeln mäts från sidan \(BA\)
+Vinkeln \(120^\circ\) är mätt från förlängningen av \(AB\) förbi \(B\). Den ligger alltså utanför triangeln.
+# Sidovinklar har summan \(180^\circ\)
+$ 180^\circ-120^\circ=60^\circ
+= Omar har använt vinkeln utanför triangeln. Den inre vinkeln vid \(B\) är \(60^\circ\).
+## 4.134
+# Areasatsen för de båda trianglarna
+$ T_1=\frac{ab\sin C}{2}
+$ T_2=\frac{ab\sin(180^\circ-C)}{2}
+# Enhetscirkeln: \(\sin(180^\circ-C)=\sin C\)
+Punkterna för \(C\) och \(180^\circ-C\) är spegelbilder i \(y\)-axeln, så de har samma \(y\)-koordinat.
+$ T_2=\frac{ab\sin C}{2}=T_1
+= \(\sin(180^\circ-C)=\sin C\), så \(T=\frac{ab\sin C}{2}\) får samma värde för båda vinklarna.
+## 4.138
+# Cosinussatsen: \(b^2=a^2+c^2-2ac\cos B\)
+Taksidorna är 5 m och vinkeln mellan dem är \(120^\circ\).
+$ b^2=5^2+5^2-2\cdot5\cdot5\cdot\cos120^\circ=75
+$ b=\sqrt{75}\approx8,66
+# Beräkna bredden för \(118^\circ\) och \(122^\circ\)
+$ \sqrt{50-50\cos118^\circ}\approx8,57
+$ \sqrt{50-50\cos122^\circ}\approx8,75
+# Jämför med 8,66 m
+Bredden ändras med högst 0,09 m, alltså cirka 1 dm.
+= Taket är cirka 8,66 m brett. Med mätfelet ligger bredden mellan 8,57 m och 8,75 m, alltså högst cirka 9 cm fel.
+## 4.207
+# Areasatsen med vinkeln \(A\)
+$ A_{\triangle}=\frac{bc\sin A}{2}
+# Uttryck \(b\) och \(c\) med sinussatsen
+$ \frac{b}{\sin B}=\frac{a}{\sin A}\quad\Rightarrow\quad b=\frac{a\sin B}{\sin A}
+$ \frac{c}{\sin C}=\frac{a}{\sin A}\quad\Rightarrow\quad c=\frac{a\sin C}{\sin A}
+# Sätt in i areasatsen och förkorta med \(\sin A\)
+$ A_{\triangle}=\frac12\cdot\frac{a\sin B}{\sin A}\cdot\frac{a\sin C}{\sin A}\cdot\sin A=\frac{a^2}{2}\cdot\frac{\sin B\sin C}{\sin A}
+= Med \(b=\frac{a\sin B}{\sin A}\) och \(c=\frac{a\sin C}{\sin A}\) i areasatsen fås \(A_{\triangle}=\frac{a^2}{2}\cdot\frac{\sin B\sin C}{\sin A}\).
+## 4.208
+# Sinussatsen: \(\frac{\sin A}{a}=\frac{\sin B}{b}\)
+$ \frac{\sin A}{4,8}=\frac{\sin B}{3,4}
+# Enhetscirkeln: \(\sin(B+90^\circ)=\cos B\)
+\(A=B+90^\circ\), så \(\sin A=\cos B\).
+$ \frac{\cos B}{4,8}=\frac{\sin B}{3,4}
+# Använd \(\tan B=\frac{\sin B}{\cos B}\)
+$ \tan B=\frac{3,4}{4,8}\quad\Rightarrow\quad B\approx35,3^\circ
+# Beräkna de andra vinklarna
+$ A=35,3^\circ+90^\circ=125,3^\circ
+$ C=180^\circ-125,3^\circ-35,3^\circ=19,4^\circ
+= \(A\approx125,3^\circ\), \(B\approx35,3^\circ\) och \(C\approx19,4^\circ\).
+## 4.248
+# Triangelns vinkelsumma är \(180^\circ\)
+$ T=180^\circ-48^\circ-67^\circ=65^\circ
+# Sinussatsen: \(\frac{a}{\sin A}=\frac{b}{\sin B}\)
+$ \frac{AT}{\sin67^\circ}=\frac{120}{\sin65^\circ}\quad\Rightarrow\quad AT=\frac{120\cdot\sin67^\circ}{\sin65^\circ}\approx121,9
+# Sinus i den rätvinkliga triangeln med höjden \(h\)
+Avståndet till linjen är höjden från \(T\). \(AT\) är hypotenusa.
+$ \sin48^\circ=\frac{h}{AT}\quad\Rightarrow\quad h=121,9\cdot\sin48^\circ\approx90,6
+= Avståndet är cirka 90,6 m.
+## 4.251
+# Beräkna kvoterna för en triangel
+Till exempel ger sidorna 5, 6 och 7 vinklarna cirka \(44,4^\circ\), \(57,1^\circ\) och \(78,5^\circ\).
+$ \frac{5}{\sin44,4^\circ}\approx7,1
+$ \frac{6}{\sin57,1^\circ}\approx7,1
+$ \frac{7}{\sin78,5^\circ}\approx7,1
+# Flytta ett hörn och jämför igen
+Kvoterna får ett nytt värde, men de tre är fortfarande lika.
+# Formulera regeln: sinussatsen
+$ \frac{a}{\sin A}=\frac{b}{\sin B}=\frac{c}{\sin C}
+Undersökningen är inte ett bevis, men den ger stöd för regeln.
+= I varje triangel är de tre kvoterna lika stora: \(\frac{a}{\sin A}=\frac{b}{\sin B}=\frac{c}{\sin C}\).
+## 4.252
+# Cosinussatsen: \(c^2=a^2+b^2-2ab\cos C\)
+$ c^2=6^2+9^2-2\cdot6\cdot9\cdot\cos C=117-108\cos C
+# Pröva några vinklar
+$ C=20^\circ:\quad c=\sqrt{117-108\cos20^\circ}\approx3,9
+$ C=90^\circ:\quad c=\sqrt{117}\approx10,8
+$ C=160^\circ:\quad c=\sqrt{117-108\cos160^\circ}\approx14,8
+# Förklara med \(\cos C\)
+När \(C\) ökar från \(20^\circ\) till \(160^\circ\) minskar \(\cos C\) hela tiden. Då dras allt mindre bort från 117. När \(\cos C\) är negativt läggs det i stället till.
+= Sidan \(c\) ökar från cirka 3,9 till cirka 14,8. När \(C\) ökar minskar \(\cos C\), och då blir \(c^2=117-108\cos C\) större.

@@ -1,0 +1,94 @@
+## 1.26
+? Sätt \(t=x^2\). Vilka två värden på \(t\) löser ekvationen, och hur många \(x\) hör till varje \(t\)?
+# Faktorisera med \(t=x^2\)
+$ t^2-(a+1)t+a=(t-1)(t-a)
+$ (x^2-1)(x^2-a)=0
+# Nollproduktmetoden
+$ x^2=1\quad\Leftrightarrow\quad x=\pm1
+$ x^2=a
+Den första ekvationen ger alltid två lösningar.
+# Räkna de nya lösningarna till \(x^2=a\)
+Om \(a\lt0\) finns inga. Om \(a=0\) tillkommer \(x=0\). Om \(a\gt0\) tillkommer \(x=\pm\sqrt a\), utom när \(a=1\). Då är de samma som \(x=\pm1\).
+= Två lösningar för \(a\lt0\) och för \(a=1\). Tre lösningar för \(a=0\). Fyra lösningar för \(a\gt0\) när \(a\ne1\).
+## 1.122
+? När är en produkt av två faktorer lika med noll?
+# Nollproduktmetoden: minst en faktor är noll
+$ x+2=0\quad\Leftrightarrow\quad x=-2
+$ x-5=0\quad\Leftrightarrow\quad x=5
+## 1.158
+? Undersök termen med högst grad i varje uttryck. Kan den försvinna?
+# Summa och differens: undersök \(x^4\)-termen
+Bara \(q\) har en \(x^4\)-term. \(p\) har ingen sådan term, så den kan inte försvinna när polynomen adderas eller subtraheras. Både \(p+q\) och \(p-q\) har grad 4.
+# Produkt: multiplicera termerna med högst grad
+$ ax^3\cdot bx^4=abx^7
+Varken \(a\) eller \(b\) är noll, så \(ab\ne0\). Produkten \(pq\) har grad 7.
+= Alla tre påståendena är alltid sanna.
+## 1.218
+? Bilda skillnaden \(f(x)-g(x)\). Vilken sorts funktion blir det? Vad säger villkoret om den?
+# Bilda skillnaden \(f(x)-g(x)\)
+Termerna \(x^2\) försvinner. Kalla \(a-p=k\) och \(b-q=m\).
+$ f(x)-g(x)=kx+m
+# Använd villkoret för \(x=2\), \(x=5\) och \(x=20\)
+Summan av de tre skillnaderna är noll.
+$ (2k+m)+(5k+m)+(20k+m)=27k+3m=0
+$ m=-9k
+# Lös \(f(x)-g(x)=0\)
+$ kx-9k=0\quad\Leftrightarrow\quad k(x-9)=0
+Om \(k=0\) är också \(m=0\), och då är funktionerna identiska. Annars är \(x=9\) den enda lösningen.
+= \(x=9\).
+## 1.220
+? Sätt \(t=x^2\) och faktorisera. Hur många \(x\) hör till varje värde på \(t\)?
+# Faktorisera med \(t=x^2\)
+$ t^2-(a+5)t+5a=(t-5)(t-a)
+$ (x^2-5)(x^2-a)=0
+# Nollproduktmetoden
+$ x^2=5\quad\Leftrightarrow\quad x=\pm\sqrt5
+$ x^2=a
+Den första ekvationen ger alltid två lösningar. Den andra får därför inte ge några nya.
+# När ger \(x^2=a\) inga nya lösningar?
+Om \(a\lt0\) finns ingen reell lösning. Om \(a=5\) blir lösningarna samma, \(\pm\sqrt5\). För alla andra \(a\ge0\) tillkommer minst en ny lösning.
+= \(a\lt0\) eller \(a=5\).
+## 1.246
+? Rita \(y=x^3-3x+a\) för några värden på \(a\). Vad händer med antalet nollställen när grafen flyttas uppåt eller nedåt?
+# Rita \(y=x^3-3x\)
+Grafen har en maximipunkt i \((-1, 2)\) och en minimipunkt i \((1, -2)\).
+# Konstanten \(a\) flyttar grafen i höjdled
+Extrempunkterna hamnar i \((-1, 2+a)\) och \((1, -2+a)\).
+# Tre nollställen: \(x\)-axeln ligger mellan extrempunkterna
+$ 2+a\gt0\quad\Leftrightarrow\quad a\gt-2
+$ -2+a\lt0\quad\Leftrightarrow\quad a\lt2
+= \(-2\lt a\lt2\).
+## 1.247
+? Rita båda graferna i ett digitalt verktyg och markera skärningspunkterna. Hur många ska det vara? KG:Svara med två decimaler.
+# Rita graferna i ett digitalt verktyg
+Graferna skär varandra i tre punkter. Verktyget för skärning mellan två objekt ger koordinaterna.
+# Kontrollera med ekvationen \(f(x)=g(x)\)
+$ x^3-2x^2-3x+2=x-1\quad\Leftrightarrow\quad x^3-2x^2-4x+3=0
+För \(x=3\) blir vänsterledet \(27-18-12+3=0\), så \(x=3\) är en exakt lösning.
+= Cirka \((-1,62;\ -2,62)\), \((0,62;\ -0,38)\) och \((3, 2)\).
+## 1.248
+? Hur många nollställen har grafen när den precis rör vid \(x\)-axeln? Vad gäller då för rotuttrycket i pq-formeln?
+# Grafen tangerar \(x\)-axeln när det finns ett enda nollställe
+$ x^2+kx+9=0
+$ x=-\frac k2\pm\sqrt{\frac{k^2}{4}-9}
+# Rotuttrycket ska vara noll
+$ \frac{k^2}{4}-9=0\quad\Leftrightarrow\quad k^2=36\quad\Leftrightarrow\quad k=\pm6
+= \(k=-6\) och \(k=6\).
+## 1.438
+? Bryt ut \(x\). När har ekvationen \(x^2+a=0\) två olika reella lösningar?
+# Faktorisera
+$ f(x)=x(x^2+a)
+$ x=0\ \text{ eller }\ x^2=-a
+# Fall 1: \(a\lt0\)
+Då är \(-a\) positivt. Funktionen har tre olika nollställen, \(x=0\) och \(x=\pm\sqrt{-a}\).
+# Fall 2: \(a=0\)
+Då är \(f(x)=x^3\), som bara har nollstället \(x=0\).
+= Nej. För \(a=0\) finns bara ett nollställe. Påståendet är sant om villkoret ändras till \(a\lt0\).
+## 1.470
+? Bryt ut \(x\). Hur många lösningar har den ekvation som är kvar?
+# Faktorisera
+$ p(x)=x(x^2+a)
+$ x=0\ \text{ eller }\ x^2=-a
+# När har \(x^2=-a\) två olika lösningar?
+Högerledet ska vara positivt.
+$ -a\gt0\quad\Leftrightarrow\quad a\lt0

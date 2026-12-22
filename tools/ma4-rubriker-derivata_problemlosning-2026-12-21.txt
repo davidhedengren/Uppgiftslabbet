@@ -1,0 +1,630 @@
+## 2.11
+a)
+# Bestäm tangentpunktens \(y\)-koordinat
+$ y(1)=\ln1+1^2=1
+# Derivera och bestäm tangentens lutning
+$ y'=\frac1x+2x
+$ y'(1)=1+2=3
+# Tangentens ekvation: \(y-y_1=k(x-x_1)\)
+$ y-1=3(x-1)
+$ y=3x-2
+b)
+# Tangentens skärning med \(x\)-axeln: \(y=0\)
+$ 3x-2=0\quad\Leftrightarrow\quad x=\frac23
+# Tangentens skärning med \(y\)-axeln: \(x=0\)
+$ y=-2
+# Triangelns area: \(A=\frac{bh}{2}\)
+Triangeln har basen \(\frac23\) och höjden 2.
+$ A=\frac{\frac23\cdot2}{2}=\frac23
+= Arean är \(\frac23\) areaenheter.
+## 2.12
+# Skriv arean som en funktion av \(x\)
+Bredden är \(x\) och höjden är \(12-x^2\).
+$ A(x)=x(12-x^2)=12x-x^3,\qquad0\lt x\lt\sqrt{12}
+# Derivera och sätt derivatan lika med 0
+$ A'(x)=12-3x^2=0
+$ x^2=4\quad\Rightarrow\quad x=2
+# Teckentabell för \(x\gt0\)
+% A x: + 2 -
+# Beräkna höjden och arean
+$ 12-2^2=8
+$ A(2)=2\cdot8=16
+= Den största arean är 16 areaenheter. Sidorna är 2 och 8.
+## 2.20
+? Låt \(x\) vara avståndet längs väggen från punkten närmast A till P. Hur långa är de två kabeldelarna, och vad kostar de?
+# Pythagoras sats ger kabelns två delar
+Låt \(x\) vara avståndet längs väggen från punkten närmast A till P.
+$ AP=\sqrt{x^2+3^2},\qquad PB=\sqrt{(12-x)^2+5^2}
+# Skriv kostnaden som en funktion av \(x\)
+$ K(x)=\sqrt{x^2+9}+2\sqrt{(12-x)^2+25},\qquad0\le x\le12
+# Kedjeregeln: \(\left(\sqrt u\right)'=\frac{u'}{2\sqrt u}\)
+$ K'(x)=\frac{x}{\sqrt{x^2+9}}-\frac{2(12-x)}{\sqrt{(12-x)^2+25}}
+# Lös \(K'(x)=0\) med ett digitalt verktyg
+$ x\approx9,295
+% K x: - 9,295 +
+Kostnaden är minst där.
+= P ska ligga cirka 9,30 m från den punkt på väggen som är närmast A.
+## 2.22
+# Skriv arean som en funktion av \(x\)
+Det övre högra hörnet är \((x,\ 12-x^2)\). Bredden är \(2x\) och höjden är \(12-x^2\).
+$ A(x)=2x(12-x^2)=24x-2x^3,\qquad0\lt x\lt\sqrt{12}
+# Derivera och sätt derivatan lika med 0
+$ A'(x)=24-6x^2=0
+$ x^2=4\quad\Rightarrow\quad x=2
+# Teckentabell för \(x\gt0\)
+% A x: + 2 -
+# Beräkna den största arean
+$ A(2)=2\cdot2\cdot(12-2^2)=4\cdot8=32
+= Den största arean är 32 areaenheter.
+## 2.23
+# Derivera och beräkna lutningen i \(x=1\)
+$ f_a'(x)=2x+\frac ax
+$ f_a'(1)=2+a
+# Parallella linjer har samma lutning
+Linjen \(y=5x-7\) har lutningen 5.
+$ 2+a=5\quad\Leftrightarrow\quad a=3
+# Bestäm tangentpunktens \(y\)-koordinat
+$ f_3(1)=1^2+3\ln1=1
+# Tangentens ekvation: \(y-y_1=k(x-x_1)\)
+$ y-1=5(x-1)
+$ y=5x-4
+## 2.44
+# Avståndsformeln för \((0,3)\) och \((x,x^2)\)
+$ d=\sqrt{x^2+(x^2-3)^2}
+# Minimera avståndet i kvadrat
+Avståndet är minst när uttrycket under rottecknet är minst.
+$ D(x)=x^2+(x^2-3)^2=x^4-5x^2+9
+# Derivera och sätt derivatan lika med 0
+$ D'(x)=4x^3-10x=2x(2x^2-5)=0
+$ x=0\quad\text{eller}\quad x^2=\frac52
+# Jämför värdena
+$ D(0)=9
+$ x^2=\frac52:\quad D=\frac52+\left(\frac52-3\right)^2=\frac{11}{4}
+Det minsta värdet är \(\frac{11}{4}\).
+# Dra roten ur för att få avståndet
+$ d=\sqrt{\frac{11}{4}}=\frac{\sqrt{11}}{2}
+## 2.45
+a)
+# Cylinderns volym: \(V=\pi r^2h\)
+$ \pi r^2h=1000\quad\Leftrightarrow\quad h=\frac{1000}{\pi r^2}
+# Cylinderns area: två cirklar och en mantelyta
+$ S=2\pi r^2+2\pi rh
+$ S(r)=2\pi r^2+2\pi r\cdot\frac{1000}{\pi r^2}=2\pi r^2+\frac{2000}{r}
+= \(h=\frac{1000}{\pi r^2}\) insatt i \(S=2\pi r^2+2\pi rh\) ger \(S(r)=2\pi r^2+\frac{2000}{r}\).
+b)
+# Derivera och sätt derivatan lika med 0
+$ S'(r)=4\pi r-\frac{2000}{r^2}=0
+$ r^3=\frac{2000}{4\pi}=\frac{500}{\pi}
+$ r=\sqrt[3]{\frac{500}{\pi}}\approx5,42
+% S r: - 5,42 +
+# Beräkna höjden med det oavrundade värdet på \(r\)
+$ h=\frac{1000}{\pi r^2}\approx10,84
+= Radien är cirka 5,42 cm och höjden cirka 10,84 cm.
+## 2.58
+# Produktregeln och kedjeregeln
+$ P'(v)=1\cdot(20-v)^2+v\cdot2(20-v)\cdot(-1)
+# Bryt ut \(20-v\) och sätt \(P'(v)=0\)
+$ P'(v)=(20-v)(20-v-2v)=(20-v)(20-3v)=0
+$ v=20\quad\text{eller}\quad v=\frac{20}{3}
+# Jämför med ändpunkterna
+$ P(0)=P(20)=0
+$ P\left(\frac{20}{3}\right)=\frac{20}{3}\cdot\left(\frac{40}{3}\right)^2=\frac{32000}{27}\approx1185
+= Effekten är störst när \(v=\frac{20}{3}\approx6,67\). Den är då \(\frac{32000}{27}\approx1185\).
+## 2.269
+? Derivera och skriv om \(\cos(2v)\) så att ekvationen \(A'(v)=0\) bara innehåller \(\cos v\).
+# Formeln för dubbla vinkeln: \(\sin v\cos v=\frac12\sin(2v)\)
+$ A(v)=200\sin v+50\sin(2v)
+# Derivera och sätt \(A'(v)=0\)
+$ A'(v)=200\cos v+100\cos(2v)=0
+$ 2\cos v+\cos(2v)=0
+# Använd \(\cos(2v)=2\cos^2v-1\)
+$ 2\cos^2v+2\cos v-1=0
+# Lös ut \(\cos v\) med pq-formeln
+$ \cos^2v+\cos v-0,5=0
+$ \cos v=-0,5\pm\sqrt{0,25+0,5}=-0,5\pm\sqrt{0,75}
+För \(0\lt v\lt\frac{\pi}{2}\) är \(\cos v\) positiv.
+$ \cos v=-0,5+\sqrt{0,75}\approx0,3660
+$ v\approx1,196
+% A v: + 1,196 -
+# Beräkna den största arean
+$ A(1,196)\approx220
+= Vinkeln är cirka 1,196 rad och den största arean cirka 220 cm².
+## 2.66
+? Låt \(x\) vara avståndet från A till L. Hur långa är de två ledningsdelarna? Räkna med att en kilometer på land kostar 1 enhet.
+# Pythagoras sats ger sträckan under vattnet
+Låt \(x\) vara avståndet från \(A\) till \(L\).
+$ PL=\sqrt{x^2+4^2}=\sqrt{x^2+16}
+Sträckan på land är \(10-x\).
+# Skriv kostnaden som en funktion av \(x\)
+En kilometer på land kostar 1 enhet och en kilometer i vatten 3 enheter.
+$ K(x)=3\sqrt{x^2+16}+10-x,\qquad0\le x\le10
+# Derivera och sätt derivatan lika med 0
+$ K'(x)=\frac{3x}{\sqrt{x^2+16}}-1=0
+$ 3x=\sqrt{x^2+16}
+# Kvadrera båda leden
+$ 9x^2=x^2+16
+$ x^2=2\quad\Rightarrow\quad x=\sqrt2\approx1,41
+% K x: - \sqrt2 +
+Kostnaden är minst där.
+= \(L\) ska ligga \(\sqrt2\approx1,41\) km från \(A\).
+## 2.455
+# Skriv arean som en funktion av en sida
+Om ena sidan är \(x\) är den andra \(\frac{52-2x}{2}=26-x\).
+$ A(x)=x(26-x)=26x-x^2
+# Derivera och sätt derivatan lika med 0
+$ A'(x)=26-2x=0\quad\Leftrightarrow\quad x=13
+# Andraderivatan är negativ i en maximipunkt
+$ A''(x)=-2
+Arean är störst när \(x=13\). Den andra sidan är också \(26-13=13\).
+= Båda sidorna är 13 cm.
+## 2.76
+a)
+# Derivera term för term
+$ f'(x)=2x-4
+b)
+# Tangentens lutning är derivatans värde i \(x=3\)
+$ f'(3)=2\cdot3-4=2
+c)
+# Bestäm tangentpunktens \(y\)-koordinat
+$ f(3)=3^2-4\cdot3+1=-2
+# Bestäm lutningen med derivatan
+$ f'(3)=2\cdot3-4=2
+# Tangentens ekvation: \(y-y_1=k(x-x_1)\)
+$ y+2=2(x-3)
+$ y=2x-8
+## 2.83
+? Derivera och sätt derivatan lika med 0. Hur kan andraderivatans tecken visa vilken typ av punkt det är?
+a)
+# Derivera och sätt derivatan lika med 0
+$ f'(x)=2x-6=0\quad\Leftrightarrow\quad x=3
+$ f(3)=3^2-6\cdot3+5=-4
+# Positiv andraderivata ger en minimipunkt
+$ f''(x)=2
+b)
+# Derivera och sätt derivatan lika med 0
+$ g'(x)=3x^2-6x=3x(x-2)=0
+$ x=0\quad\text{eller}\quad x=2
+$ g(0)=0,\qquad g(2)=2^3-3\cdot2^2=-4
+# Andraderivatans tecken avgör typen
+$ g''(x)=6x-6
+$ g''(0)=-6
+$ g''(2)=6
+Den är negativ i \(x=0\) (maximipunkt) och positiv i \(x=2\) (minimipunkt).
+## 2.489
+# Derivera: \(\left(e^{kt}\right)'=ke^{kt}\)
+$ N'(t)=1000\cdot0,2e^{0,2t}=200e^{0,2t}
+# Sätt in \(t=5\)
+$ N'(5)=200e^{0,2\cdot5}=200e\approx544
+= Populationen växer med cirka 544 individer per tidsenhet.
+## 2.84
+# Skriv volymen som en funktion av \(x\)
+Höjden är \(x\) och bottens sidor är \(32-2x\) och \(22-2x\).
+$ V(x)=x(32-2x)(22-2x)=4x^3-108x^2+704x,\qquad0\lt x\lt11
+# Derivera och sätt derivatan lika med 0
+$ V'(x)=12x^2-216x+704=0
+# Lös ekvationen med pq-formeln
+$ x^2-18x+\frac{176}{3}=0
+$ x=9\pm\sqrt{81-\frac{176}{3}}
+$ x_1\approx4,27,\qquad x_2\approx13,73
+Bara \(x_1\) ligger mellan 0 och 11.
+# Teckentabell för \(0\lt x\lt11\)
+% V x: + 4,27 -
+= \(x\approx4,27\) cm.
+## 2.88
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ f'(x)=ae^{-bx}+ax\cdot(-be^{-bx})=ae^{-bx}(1-bx)
+# I maximipunkten är \(f'(4)=0\)
+\(ae^{-bx}\) är aldrig 0, så
+$ 1-4b=0\quad\Leftrightarrow\quad b=\frac14
+# Största värdet är 12: \(f(4)=12\)
+$ a\cdot4e^{-\frac14\cdot4}=12
+$ 4ae^{-1}=12
+$ a=3e
+= \(a=3e\) och \(b=\frac14\).
+## 2.97
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ M'(t)=80e^{-0,5t}+80t\cdot(-0,5)e^{-0,5t}=40e^{-0,5t}(2-t)
+# Sätt \(M'(t)=0\): \(40e^{-0,5t}\) är aldrig 0
+$ 2-t=0\quad\Leftrightarrow\quad t=2
+% M t: + 2 -
+# Beräkna den största mängden
+$ M(2)=80\cdot2\cdot e^{-0,5\cdot2}=\frac{160}{e}\approx58,9
+= Mängden är störst efter 2 h. Den är då \(\frac{160}{e}\approx58,9\).
+## 2.119
+a)
+# Uttryck sidan längs ån med \(x\)
+$ 180-2x
+# Rektangelns area: basen gånger höjden
+$ A(x)=x(180-2x)=180x-2x^2
+= \(A(x)=180x-2x^2\).
+b)
+# Derivera \(A(x)=180x-2x^2\) och sätt \(A'(x)=0\)
+$ A'(x)=180-4x=0\quad\Leftrightarrow\quad x=45
+% A x: + 45 -
+# Beräkna den andra sidan och arean
+$ 180-2\cdot45=90
+$ A(45)=45\cdot90=4050
+= Måtten är 45 m × 90 m. Arean är då 4 050 m².
+## 2.121
+# Skriv volymen som en funktion av \(x\)
+Höjden är \(x\) och bottens sidor är \(30-2x\) och \(20-2x\).
+$ V(x)=x(30-2x)(20-2x)=4x^3-100x^2+600x,\qquad0\lt x\lt10
+# Derivera och sätt derivatan lika med 0
+$ V'(x)=12x^2-200x+600=0
+# Lös ekvationen med pq-formeln
+$ x^2-\frac{50}{3}x+50=0
+$ x=\frac{25}{3}\pm\sqrt{\left(\frac{25}{3}\right)^2-50}
+$ x_1\approx3,92,\qquad x_2\approx12,74
+Bara \(x_1\) ligger mellan 0 och 10.
+# Teckentabell för \(0\lt x\lt10\)
+% V x: + 3,92 -
+= \(x\approx3,92\) cm.
+## 2.270
+# Uttryck höjden med volymen
+120 liter är \(120\,000\) cm³. Kalla höjden \(h\) cm.
+$ x^2h=120000\quad\Leftrightarrow\quad h=\frac{120000}{x^2}
+# Skriv glasytan som en funktion av \(x\)
+Ytan är en kvadratisk botten och fyra sidor.
+$ A(x)=x^2+4xh=x^2+\frac{480000}{x}
+# Derivera och sätt derivatan lika med 0
+$ A'(x)=2x-\frac{480000}{x^2}=0
+$ x^3=240000
+$ x=\sqrt[3]{240000}\approx62,1
+% A x: - 62,1 +
+# Beräkna höjden med det oavrundade värdet på \(x\)
+$ h=\frac{120000}{x^2}\approx31,1
+= Botten ska vara cirka 62,1 cm × 62,1 cm och höjden cirka 31,1 cm.
+## 2.124
+# Skriv affischens area som en funktion av \(x\)
+Den tryckta ytan har bredden \(x\) cm och höjden \(\frac{384}{x}\) cm. Med marginalerna blir affischens mått \(x+4\) och \(\frac{384}{x}+6\).
+$ A(x)=(x+4)\left(\frac{384}{x}+6\right)=408+6x+\frac{1536}{x}
+# Derivera och sätt derivatan lika med 0
+$ A'(x)=6-\frac{1536}{x^2}=0
+$ x^2=256\quad\Rightarrow\quad x=16
+# Teckentabell för \(x\gt0\)
+% A x: - 16 +
+# Beräkna måtten och arean
+$ \frac{384}{16}=24
+$ (16+4)(24+6)=20\cdot30=600
+## 2.129
+a)
+# Derivera och sätt derivatan lika med 0
+$ f'(x)=1-\frac{9}{x^2}=0
+$ x^2=9\quad\Rightarrow\quad x=3
+# Teckentabell för \(x\gt0\)
+% - 3 +
+$ f(3)=3+\frac93=6
+b)
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ g'(x)=2xe^{-x}+x^2\cdot(-e^{-x})=xe^{-x}(2-x)
+# Sätt \(g'(x)=0\) för \(x\gt0\)
+$ 2-x=0\quad\Leftrightarrow\quad x=2
+% g x: + 2 -
+$ g(2)=2^2e^{-2}=4e^{-2}
+## 2.130
+# Bestäm tangentpunktens \(y\)-koordinat
+$ y(1)=1\cdot e^{2\cdot1}=e^2
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ y'=1\cdot e^{2x}+x\cdot2e^{2x}=e^{2x}(1+2x)
+# Tangentens lutning är derivatans värde i \(x=1\)
+$ y'(1)=e^2(1+2)=3e^2
+# Tangentens ekvation: \(y-y_1=k(x-x_1)\)
+$ y-e^2=3e^2(x-1)
+$ y=3e^2x-2e^2
+## 2.131
+? Vilka mått får lådan när du har vikt upp kanterna? Skriv volymen som en funktion av \(x\) och derivera.
+# Skriv volymen som en funktion av \(x\)
+Höjden är \(x\) och bottens sidor är \(40-2x\) och \(25-2x\).
+$ V(x)=x(40-2x)(25-2x)=4x^3-130x^2+1000x,\qquad0\lt x\lt12,5
+# Derivera och sätt derivatan lika med 0
+$ V'(x)=12x^2-260x+1000=0
+# Lös ekvationen med pq-formeln
+$ x^2-\frac{65}{3}x+\frac{250}{3}=0
+$ x=\frac{65}{6}\pm\sqrt{\left(\frac{65}{6}\right)^2-\frac{250}{3}}=\frac{65}{6}\pm\frac{35}{6}
+$ x_1=5,\qquad x_2=\frac{50}{3}
+Bara \(x_1\) ligger mellan 0 och 12,5.
+# Teckentabell för \(0\lt x\lt12,5\)
+% V x: + 5 -
+Volymen växer fram till \(x=5\) och avtar sedan, så det är ett maximum.
+= \(x=5\) cm. Derivatan byter där tecken från plus till minus, så volymen är störst.
+## 2.138
+? Kalla det högra övre hörnets \(x\)-koordinat för \(x\). Hur bred och hur hög är rektangeln?
+# Skriv arean som en funktion av \(x\)
+Det övre högra hörnet är \((x,\ 9-x^2)\). Bredden är \(2x\) och höjden är \(9-x^2\).
+$ A(x)=2x(9-x^2)=18x-2x^3,\qquad0\lt x\lt3
+# Derivera och sätt derivatan lika med 0
+$ A'(x)=18-6x^2=0
+$ x^2=3\quad\Rightarrow\quad x=\sqrt3
+# Teckentabell för \(x\gt0\)
+% A x: + \sqrt3 -
+# Beräkna sidorna och arean
+$ 2x=2\sqrt3
+$ 9-x^2=9-3=6
+$ A=2\sqrt3\cdot6=12\sqrt3\approx20,8
+= Den största arean är \(12\sqrt3\approx20,8\) areaenheter. Sidorna är \(2\sqrt3\approx3,46\) och 6.
+## 2.139
+# Skriv arean som en funktion av en sida
+Om ena sidan är \(x\) är den andra \(\frac{60-2x}{2}=30-x\).
+$ A(x)=x(30-x)=30x-x^2
+# Derivera och sätt derivatan lika med 0
+$ A'(x)=30-2x=0\quad\Leftrightarrow\quad x=15
+% A x: + 15 -
+Den andra sidan är också \(30-15=15\).
+= Båda sidorna är 15 cm.
+## 2.173
+a)
+# Uttryck den andra sidan med omkretsen
+Kalla den andra sidan \(y\).
+$ 2x+2y=40\quad\Leftrightarrow\quad y=20-x
+# Rektangelns area: \(A=xy\)
+$ A(x)=x(20-x)
+b)
+# Derivera \(A(x)=20x-x^2\) och sätt \(A'(x)=0\)
+$ A'(x)=20-2x=0\quad\Leftrightarrow\quad x=10
+% A x: + 10 -
+# Beräkna den största arean
+$ A(10)=10\cdot(20-10)=100
+## 2.271
+? Tiden är sträckan delad med farten. Hur lång är sträckan i vattnet, uttryckt i \(x\)?
+# Pythagoras sats ger simsträckan
+$ \sqrt{(60-x)^2+40^2}
+# Skriv tiden som en funktion av \(x\): \(t=\frac sv\)
+$ T(x)=\frac{x}{4}+\frac{\sqrt{(60-x)^2+1600}}{2},\qquad0\le x\le60
+# Derivera och sätt derivatan lika med 0
+$ T'(x)=\frac14-\frac{60-x}{2\sqrt{(60-x)^2+1600}}=0
+$ 2(60-x)=\sqrt{(60-x)^2+1600}
+# Kvadrera båda leden
+$ 4(60-x)^2=(60-x)^2+1600
+$ (60-x)^2=\frac{1600}{3}
+$ 60-x\approx23,1
+$ x\approx36,9
+% T x: - 36,9 +
+Tiden är minst där.
+## 2.457
+? Vilka mått får lådan när du har vikt upp kanterna? Skriv volymen som en funktion av \(x\) och derivera.
+# Skriv volymen som en funktion av \(x\)
+Höjden är \(x\) och bottens sidor är \(24-2x\) och \(15-2x\).
+$ V(x)=x(24-2x)(15-2x)=4x^3-78x^2+360x,\qquad0\lt x\lt7,5
+# Derivera och sätt derivatan lika med 0
+$ V'(x)=12x^2-156x+360=0
+# Lös ekvationen med pq-formeln
+$ x^2-13x+30=0
+$ x=6,5\pm\sqrt{6,5^2-30}=6,5\pm3,5
+$ x_1=3,\qquad x_2=10
+Bara \(x_1\) ligger mellan 0 och 7,5.
+# Teckentabell för \(0\lt x\lt7,5\)
+% V x: + 3 -
+= \(x=3\) cm.
+## 2.204
+# Skriv arean som en funktion av \(x\)
+Sidorna vinkelrätt mot muren är \(x\). Då är sidan längs muren \(80-2x\).
+$ A(x)=x(80-2x)=80x-2x^2
+# Derivera och sätt derivatan lika med 0
+$ A'(x)=80-4x=0\quad\Leftrightarrow\quad x=20
+% A x: + 20 -
+# Beräkna den största arean
+$ A(20)=20\cdot(80-2\cdot20)=20\cdot40=800
+= Den största arean är 800 m².
+## 2.205
+? Vilka mått får lådan när du har vikt upp kanterna? Skriv volymen som en funktion av \(x\) och derivera.
+# Skriv volymen som en funktion av \(x\)
+Höjden är \(x\) och bottens sidor är \(16-2x\) och \(10-2x\).
+$ V(x)=x(16-2x)(10-2x)=4x^3-52x^2+160x,\qquad0\lt x\lt5
+# Derivera och sätt derivatan lika med 0
+$ V'(x)=12x^2-104x+160=0
+# Lös ekvationen med pq-formeln
+$ x^2-\frac{26}{3}x+\frac{40}{3}=0
+$ x=\frac{13}{3}\pm\sqrt{\left(\frac{13}{3}\right)^2-\frac{40}{3}}=\frac{13}{3}\pm\frac73
+$ x_1=2,\qquad x_2=\frac{20}{3}
+Bara \(x_1\) ligger mellan 0 och 5.
+# Teckentabell för \(0\lt x\lt5\)
+% V x: + 2 -
+= \(x=2\) cm.
+## 2.272
+# Derivera: \(\left(e^{kt}\right)'=ke^{kt}\)
+$ C'(t)=20\left(-0,15e^{-0,15t}+0,80e^{-0,80t}\right)
+# Sätt \(C'(t)=0\) och samla potenserna
+$ 0,80e^{-0,80t}=0,15e^{-0,15t}
+$ \frac{0,80}{0,15}=e^{0,65t}
+# Ta den naturliga logaritmen av båda leden
+$ 0,65t=\ln\frac{0,80}{0,15}
+$ t\approx2,575
+% C t: + 2,575 -
+# Beräkna den största koncentrationen
+$ C(2,575)\approx11,0
+= Koncentrationen är störst efter cirka 2,58 h. Den är då cirka 11,0 mg/L.
+## 2.224
+# Skriv omkretsen som en funktion av \(x\)
+Den andra sidan är \(\frac{100}{x}\).
+$ P(x)=2x+\frac{200}{x},\qquad x\gt0
+# Derivera och sätt derivatan lika med 0
+$ P'(x)=2-\frac{200}{x^2}=0
+$ x^2=100\quad\Rightarrow\quad x=10
+# Teckentabell för \(x\gt0\)
+% P x: - 10 +
+# Beräkna den minsta omkretsen
+$ P(10)=2\cdot10+\frac{200}{10}=40
+= Den minsta omkretsen är 40 cm.
+## 2.233
+# Ytterkanten är botten, två höjder och en halvcirkelbåge
+$ 2r+2h+\pi r=8
+$ h=4-r-\frac{\pi r}{2}
+# Skriv arean som en funktion av \(r\)
+Fönstret är en rektangel med basen \(2r\) och en halvcirkel.
+$ A(r)=2rh+\frac{\pi r^2}{2}
+$ A(r)=8r-2r^2-\pi r^2+\frac{\pi r^2}{2}=8r-2r^2-\frac{\pi r^2}{2}
+# Derivera och sätt derivatan lika med 0
+$ A'(r)=8-4r-\pi r=0
+$ r=\frac{8}{4+\pi}\approx1,12
+% A r: + 1,12 -
+# Beräkna höjden med det oavrundade värdet på \(r\)
+$ h=4-r-\frac{\pi r}{2}\approx1,12
+= Både \(r\) och \(h\) ska vara \(\frac{8}{4+\pi}\approx1,12\) m.
+## 2.234
+# Bestäm tangentpunktens \(y\)-koordinat
+$ y(1)=1^3-3\cdot1^2+2=0
+# Derivera och bestäm tangentens lutning
+$ y'=3x^2-6x
+$ y'(1)=3-6=-3
+# Tangentens ekvation: \(y-y_1=k(x-x_1)\)
+$ y-0=-3(x-1)
+$ y=-3x+3
+## 2.273
+# Skriv effekten som en produkt av två faktorer
+$ P(t)=(12t-t^2)e^{-0,08t}
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ P'(t)=(12-2t)e^{-0,08t}+(12t-t^2)\cdot(-0,08e^{-0,08t})
+$ P'(t)=e^{-0,08t}(0,08t^2-2,96t+12)
+# Sätt \(P'(t)=0\): \(e^{-0,08t}\) är aldrig 0
+$ 0,08t^2-2,96t+12=0
+$ t^2-37t+150=0
+$ t=18,5\pm\sqrt{18,5^2-150}
+$ t_1\approx4,635,\qquad t_2\approx32,4
+Bara \(t_1\) ligger mellan 0 och 12.
+# Jämför med ändpunkterna
+$ P(0)=P(12)=0
+$ P(4,635)\approx23,6
+= Effekten är störst cirka 4,63 h efter soluppgången. Den är då cirka 23,6 kW.
+## 2.242
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ C'(t)=12e^{-0,25t}+12t\cdot(-0,25)e^{-0,25t}=3e^{-0,25t}(4-t)
+# Sätt \(C'(t)=0\): \(3e^{-0,25t}\) är aldrig 0
+$ 4-t=0\quad\Leftrightarrow\quad t=4
+% C t: + 4 -
+= Koncentrationen är störst efter 4 timmar.
+## 2.459
+# Skriv omkretsen som en funktion av \(x\)
+Den andra sidan är \(\frac{48}{x}\).
+$ P(x)=2x+\frac{96}{x},\qquad x\gt0
+# Derivera och sätt derivatan lika med 0
+$ P'(x)=2-\frac{96}{x^2}=0
+$ x^2=48\quad\Rightarrow\quad x=\sqrt{48}=4\sqrt3
+# Teckentabell för \(x\gt0\)
+% P x: - 4\sqrt3 +
+Omkretsen avtar fram till \(x=4\sqrt3\) och växer sedan, så det är ett minimum.
+# Beräkna den minsta omkretsen
+$ P(4\sqrt3)=8\sqrt3+\frac{96}{4\sqrt3}=16\sqrt3\approx27,7
+= Den minsta omkretsen är \(16\sqrt3\approx27,7\) cm.
+## 2.251
+? Volymen är 330 cm³. Uttryck höjden i radien och sätt in den i burkens totala area.
+# Cylinderns volym: \(V=\pi r^2h\)
+0,33 liter är 330 cm³. Radien är \(r\) cm och höjden \(h\) cm.
+$ \pi r^2h=330\quad\Leftrightarrow\quad h=\frac{330}{\pi r^2}
+# Cylinderns area: två cirklar och en mantelyta
+$ A=2\pi r^2+2\pi rh
+$ A(r)=2\pi r^2+\frac{660}{r}
+# Derivera och sätt derivatan lika med 0
+$ A'(r)=4\pi r-\frac{660}{r^2}=0
+$ r^3=\frac{660}{4\pi}=\frac{165}{\pi}
+$ r=\sqrt[3]{\frac{165}{\pi}}\approx3,74
+% A r: - 3,74 +
+# Beräkna höjden med det oavrundade värdet på \(r\)
+$ h=\frac{330}{\pi r^2}\approx7,49
+= Radien är cirka 3,74 cm och höjden cirka 7,49 cm.
+## 2.252
+# Skriv volymen som en funktion av \(x\)
+Höjden är \(x\) och bottens sida är \(30-2x\).
+$ V(x)=x(30-2x)^2=4x^3-120x^2+900x,\qquad0\lt x\lt15
+# Derivera och sätt derivatan lika med 0
+$ V'(x)=12x^2-240x+900=0
+# Lös ekvationen med pq-formeln
+$ x^2-20x+75=0
+$ x=10\pm\sqrt{100-75}=10\pm5
+$ x_1=5,\qquad x_2=15
+Vid \(x=15\) är volymen 0.
+# Teckentabell för \(0\lt x\lt15\)
+% V x: + 5 -
+## 2.260
+? Kalla hörnets \(x\)-koordinat för \(x\). Vilken är då rektangelns höjd?
+# Skriv arean som en funktion av \(x\)
+Bredden är \(x\) och höjden är \(27-x^2\).
+$ A(x)=x(27-x^2)=27x-x^3,\qquad0\lt x\lt\sqrt{27}
+# Derivera och sätt derivatan lika med 0
+$ A'(x)=27-3x^2=0
+$ x^2=9\quad\Rightarrow\quad x=3
+# Teckentabell för \(x\gt0\)
+% A x: + 3 -
+# Beräkna den största arean
+$ A(3)=3\cdot(27-3^2)=3\cdot18=54
+= Den största arean är 54 areaenheter.
+## 2.498
+# Skriv arean som en funktion av \(x\)
+Det övre högra hörnet är \((x,\ 27-x^2)\). Bredden är \(2x\) och höjden är \(27-x^2\).
+$ A(x)=2x(27-x^2)=54x-2x^3,\qquad0\lt x\lt\sqrt{27}
+# Derivera och sätt derivatan lika med 0
+$ A'(x)=54-6x^2=0
+$ x^2=9\quad\Rightarrow\quad x=3
+# Teckentabell för \(x\gt0\)
+% A x: + 3 -
+# Beräkna den största arean
+$ A(3)=2\cdot3\cdot(27-3^2)=6\cdot18=108
+= Den största arean är 108 areaenheter.
+## 2.404
+# Bestäm tangentpunktens \(y\)-koordinat
+$ y(2)=2^2=4
+# Derivera och bestäm tangentens lutning
+$ y'=2x
+$ y'(2)=4
+# Tangentens ekvation: \(y-y_1=k(x-x_1)\)
+$ y-4=4(x-2)
+$ y=4x-4
+# Skärningen med \(y\)-axeln: \(x=0\)
+$ y=4\cdot0-4=-4
+= Tangenten skär \(y\)-axeln i \(y=-4\).
+## 2.490
+? \(T'(10)\) är temperaturens förändringshastighet vid \(t=10\). Vilken är derivatan av \(e^{-0,1t}\)?
+# Derivera: \(\left(e^{kt}\right)'=ke^{kt}\)
+$ T'(t)=60\cdot(-0,1)e^{-0,1t}=-6e^{-0,1t}
+# Sätt in \(t=10\)
+$ T'(10)=-6e^{-1}\approx-2,21
+Minustecknet visar att temperaturen sjunker.
+## 2.423
+# Derivera term för term
+$ s'(t)=3t^2-12t+9
+# Tangentens lutning är derivatans värde i \(t=1\)
+$ s'(1)=3-12+9=0
+## 2.424
+# Derivera: \((\ln x)'=\frac1x\)
+$ h'(x)=\frac1x+1
+# Tangentens lutning är derivatans värde i \(x=1\)
+$ h'(1)=1+1=2
+## 2.425
+# Derivera: \(\pi\) är en konstant
+$ A'(r)=2\pi r
+# Tangentens lutning är derivatans värde i \(r=3\)
+$ A'(3)=2\pi\cdot3=6\pi\approx18,85
+## 2.491
+? Bestäm tangentens ekvation vid \(t=2\). Vilket värde har tangenten vid \(t=2,5\)?
+# Bestäm tangeringspunkten
+$ s(2)=2^3-3\cdot2^2+5\cdot2=6
+# Derivera och bestäm tangentens lutning
+$ s'(t)=3t^2-6t+5
+$ s'(2)=12-12+5=5
+# Tangentens ekvation: \(y-y_1=k(t-t_1)\)
+$ y=6+5(t-2)
+# Nära \(t=2\) ligger kurvan nära tangenten
+$ s(2,5)\approx6+5\cdot0,5=8,5
+## 2.525
+# Derivera och sätt derivatan lika med 0
+$ f'(x)=2x-6=0\quad\Leftrightarrow\quad x=3
+# Positiv \(x^2\)-term ger en minimipunkt
+Grafen är en parabel som är öppen uppåt, så funktionen är minst i \(x=3\).
+= \(x=3\).
+## 2.529
+# Skriv arean som en funktion av en sida
+Om ena sidan är \(x\) är den andra \(\frac{36-2x}{2}=18-x\).
+$ A(x)=x(18-x)=18x-x^2
+# Derivera och sätt derivatan lika med 0
+$ A'(x)=18-2x=0\quad\Leftrightarrow\quad x=9
+% A x: + 9 -
+# Beräkna den största arean
+$ A(9)=9\cdot(18-9)=81
+= Arean kan som mest bli 81 cm².
+## 2.555
+# Multiplicera in \(x\) i parentesen
+$ A(x)=10x-x^2
+# Derivera och sätt \(A'(x)=0\)
+$ A'(x)=10-2x=0
+$ x=5
+Rektangeln är då en kvadrat med sidan 5 cm.
+= \(x=5\) cm.

@@ -1,0 +1,173 @@
+## 5.7
+? Kan en så lätt stjärna fusionera tunga ämnen? Vad blir kvar när de yttre lagren har stötts bort?
+# De yttre lagren stöts bort efter tiden som röd jätte
+En stjärna med solens massa blir inte tillräckligt varm i centrum för att fusionera tyngre ämnen än kol och syre. Kvar blir den lilla heta kärnan.
+= Slutprodukten är en vit dvärg.
+## 5.8
+? Hur beror livslängden på mängden bränsle och på hur snabbt det förbrukas?
+# Livslängden är bränslet delat med förbrukningen: \(t\propto\dfrac{M}{L}\)
+Massan bestämmer mängden bränsle, och luminositeten bestämmer hur snabbt det förbrukas.
+$ \frac{t}{t_\odot}=\frac{2}{8}=0,25
+= Stjärnan får 0,25 gånger solens livslängd.
+## 5.49
+? Hur beror livstiden bara på massan? Vad händer med en stjärna som har så stor massa?
+?a Hur beror livstiden bara på massan?
+?b Vilka grundämnen hinner bildas i kärnan hos en så tung stjärna?
+a)
+# Livslängden uttryckt i massan: \(t\propto\dfrac{M}{L}\propto\dfrac{M}{M^{3,5}}=M^{-2,5}\)
+$ t=10\cdot10^9\cdot15^{-2,5}\approx1,15\cdot10^7
+= Stjärnan ligger på huvudserien i cirka 11 miljoner år.
+b)
+# Tunga stjärnor fusionerar ända fram till järn
+Fusion av järn ger ingen energi. Därför kollapsar kärnan, och stjärnan exploderar.
+= Den slutar som supernova och lämnar en neutronstjärna eller ett svart hål.
+## 5.309
+? Är stjärnan tillräckligt tung för att explodera som supernova?
+# Stjärnor med solens massa stöter bort sina yttre lager
+Massan är för liten för en supernova. Kvar blir den lilla heta kärnan.
+= Slutprodukten är en vit dvärg.
+## 5.315
+? Vad händer med luminositeten när massan ökar? Vad betyder det för bränslet?
+# Livslängden är bränslet delat med förbrukningen: \(t\propto\dfrac{M}{L}\)
+Luminositeten ökar mycket mer än massan. En stjärna med dubbla massan förbrukar bränslet ungefär elva gånger snabbare.
+= De förbrukar bränslet mycket snabbare, eftersom luminositeten är mycket större.
+## 5.337
+? Hur beror livslängden bara på massan?
+# Livslängden uttryckt i massan: \(t\propto\dfrac{M}{L}\propto\dfrac{M}{M^{3,5}}=M^{-2,5}\)
+$ t=10\cdot10^9\cdot8^{-2,5}\approx5,5\cdot10^7
+= Stjärnan lever i cirka 55 miljoner år.
+## 5.369
+? Vilket grundämne finns det mest av i en ung stjärna?
+# Huvudserien är tiden då stjärnan fusionerar väte
+Fyra vätekärnor blir en heliumkärna. Heliumkärnan har mindre massa, och skillnaden blir energi.
+= Energin kommer från väte som fusioneras till helium i stjärnans kärna.
+## 5.370
+? En vit dvärg är het men har liten radie. Hur stor blir luminositeten?
+# Vita dvärgar är heta men ljussvaga
+Området ska alltså ligga till vänster och långt ned i diagrammet.
+= Vita dvärgar finns i område D.
+## 5.371
+? Vad ska sättas in i sambandet när stjärnan jämförs med solen?
+# Luminositeten jämfört med solens: \(\dfrac{L}{L_\odot}=\left(\dfrac{M}{M_\odot}\right)^{3,5}\)
+$ \frac{L}{L_\odot}=3,0^{3,5}\approx47
+= Stjärnan har cirka 47 gånger större luminositet än solen.
+## 5.372
+? Hur beror tiden på huvudserien bara på massan?
+# Livslängden uttryckt i massan: \(t\propto\dfrac{M}{L}\propto\dfrac{M}{M^{3,5}}=M^{-2,5}\)
+$ t=10\cdot0,50^{-2,5}\approx57
+= Den röda dvärgen ligger på huvudserien i cirka 57 miljarder år.
+## 5.373
+? Mellan vilka gränser ligger kärnans massa?
+# Jämför kärnans massa med gränserna
+Massan 2,0 solmassor är större än 1,4 men mindre än 3 solmassor. Kärnan är för tung för en vit dvärg men för lätt för ett svart hål.
+= Kärnan blir en neutronstjärna.
+## 5.374
+? Hur stor massa har stjärnan i kilogram? Vilken volym har ett klot?
+# Neutronstjärnans massa
+$ m=1,4\cdot1,989\cdot10^{30}\approx2,785\cdot10^{30}~kg
+# Klotets volym: \(V=\dfrac{4\pi r^3}{3}\)
+$ V=\frac{4\pi\cdot(12\cdot10^3)^3}{3}\approx7,238\cdot10^{12}~m^3
+# Densitet: \(\rho=\dfrac{m}{V}\)
+$ \rho=\frac{2,785\cdot10^{30}}{7,238\cdot10^{12}}\approx3,8\cdot10^{17}~kg/m^3
+= Neutronstjärnans medeldensitet är 3,8·10¹⁷ kg/m³.
+## 5.375
+? Hur stor massa har det svarta hålet i kilogram?
+# Det svarta hålets massa
+$ M=10\cdot1,989\cdot10^{30}=1,989\cdot10^{31}~kg
+# Händelsehorisontens radie: \(r_s=\dfrac{2GM}{c^2}\)
+$ r_s=\frac{2\cdot6,674\cdot10^{-11}\cdot1,989\cdot10^{31}}{(2,998\cdot10^8)^2}\approx3,0\cdot10^4~m
+= Radien är cirka 30 km.
+## 5.376
+? Hur hör luminositeten ihop med radien och temperaturen? Jämför med solen i dag.
+# Stefan–Boltzmanns lag jämfört med solen, lös ut radien: \(\dfrac{R}{R_\odot}=\sqrt{\dfrac{L}{L_\odot}}\cdot\left(\dfrac{T_\odot}{T}\right)^2\)
+$ \frac{R}{R_\odot}=\sqrt{2000}\cdot\left(\frac{5772}{3500}\right)^2\approx122
+= Solens radie blir cirka 120 gånger större än i dag.
+## 5.383
+? Hur hör våglängden vid maximum ihop med temperaturen?
+# Wiens förskjutningslag: \(\lambda_{\text{max}}T=2,898\cdot10^{-3}\), lös ut \(T\)
+$ T=\frac{2,898\cdot10^{-3}}{500\cdot10^{-9}}\approx5800~K
+= Stjärnans yttemperatur är 5 800 K.
+## 5.384
+? Var ligger kurvornas maximum? Hur hör våglängden där ihop med temperaturen?
+# Wiens förskjutningslag: \(\lambda_{\text{max}}T=2,898\cdot10^{-3}\)
+Högst temperatur ger kortast våglängd vid maximum. Kurva A har sitt maximum längst till vänster.
+= Stjärna A har högst yttemperatur.
+## 5.385
+? Vilken storhet ändras? Hur beror luminositeten på den?
+# Stefan–Boltzmanns lag: \(L=4\pi R^2\sigma T^4\)
+Radien är densamma, så luminositeten är proportionell mot \(T^4\).
+$ 2^4=16
+= Luminositeten är 16 gånger större.
+## 5.386
+? Blir stjärnans yta varmare eller svalare? Blir stjärnan ljusstarkare eller svagare?
+# En röd jätte är svalare och ljusstarkare
+Lägre temperatur ligger åt höger i diagrammet. Större luminositet ligger uppåt.
+= Stjärnan flyttas uppåt till höger, längs pil A.
+## 5.387
+? Vad händer efter huvudserien med en mycket tung stjärna? Vad blir kvar av kärnan?
+# Tunga stjärnor exploderar som supernovor
+Stjärnan bildas ur ett gasmoln och lever på huvudserien. Sedan sväller den till en röd superjätte och exploderar. Kärnan är så tung att den kollapsar till ett svart hål.
+= Ordningen är gasmoln → huvudserie → röd superjätte → supernova → svart hål.
+## 5.388
+? Hur hör luminositeten ihop med radien och temperaturen? Jämför med solen.
+# Stefan–Boltzmanns lag jämfört med solen, lös ut radien: \(\dfrac{R}{R_\odot}=\sqrt{\dfrac{L}{L_\odot}}\cdot\left(\dfrac{T_\odot}{T}\right)^2\)
+$ \frac{R}{R_\odot}=\sqrt{0,056}\cdot\left(\frac{5772}{25000}\right)^2\approx0,0126
+= Sirius B har radien 0,013 gånger solens radie.
+## 5.442
+? Hur hör våglängden vid maximum ihop med temperaturen?
+# Wiens förskjutningslag: \(\lambda_{\text{max}}T=2,898\cdot10^{-3}\), lös ut \(T\)
+$ T=\frac{2,898\cdot10^{-3}}{600\cdot10^{-9}}=4830~K
+= Stjärnans yttemperatur är 4 830 K.
+## 5.443
+? Åt vilket håll ökar temperaturen i diagrammet? Åt vilket håll ökar luminositeten?
+# Läs av axlarna
+Pilen går åt höger, mot lägre temperatur, och uppåt, mot större luminositet. Stjärnan blir en röd jätte.
+= Temperaturen sjunker och luminositeten ökar.
+## 5.444
+? Vad blir kvar av en stjärna med solens massa?
+# Solen slutar som en vit dvärg
+Först blir solen en röd jätte. När fusionen är slut återstår bara den lilla heta kärnan.
+= Solen hamnar bland de vita dvärgarna.
+## 5.445
+? Tunga stjärnor har mer bränsle. Hur snabbt förbrukar de det?
+# Livslängden är bränslet delat med förbrukningen: \(t\propto\dfrac{M}{L}\)
+De tyngsta stjärnorna är heta och har mycket stor luminositet. De förbrukar bränslet snabbast.
+= De heta och ljusstarka stjärnorna uppe till vänster har kortast livslängd.
+## 5.446
+? Hur hör luminositeten ihop med radien och temperaturen? Vad är lika för stjärnan och solen?
+# Stefan–Boltzmanns lag jämfört med solen, lös ut radien: \(\dfrac{R}{R_\odot}=\sqrt{\dfrac{L}{L_\odot}}\cdot\left(\dfrac{T_\odot}{T}\right)^2\)
+Temperaturen är halva solens och luminositeten är densamma.
+$ \frac{R}{R_\odot}=\sqrt{1}\cdot2^2=4
+= Stjärnan har 4 gånger större radie än solen.
+## 5.476
+? Vad säger våglängden vid maximum om temperaturen? Hur hör luminositeten ihop med radien?
+# Wiens förskjutningslag: \(\lambda_{\text{max}}T=2,898\cdot10^{-3}\), lös ut \(T\)
+$ T=\frac{2,898\cdot10^{-3}}{725\cdot10^{-9}}\approx3997~K
+# Stefan–Boltzmanns lag jämfört med solen, lös ut radien: \(\dfrac{R}{R_\odot}=\sqrt{\dfrac{L}{L_\odot}}\cdot\left(\dfrac{T_\odot}{T}\right)^2\)
+$ \frac{R}{R_\odot}=\sqrt{0,15}\cdot\left(\frac{5772}{3997}\right)^2\approx0,81
+= Stjärnans radie är 0,81 solradier.
+## 5.477
+? Hur mycket energi strålar solen ut varje sekund? Hur många sekunder är 10 miljarder år?
+a)
+# Energin som solen strålar ut på en sekund: \(E=Pt\)
+$ E=3,83\cdot10^{26}\cdot1=3,83\cdot10^{26}~J
+# Massan som omvandlas: \(E=mc^2\), lös ut \(m\)
+$ m=\frac{3,83\cdot10^{26}}{(2,998\cdot10^8)^2}\approx4,26\cdot10^9~kg
+= Varje sekund omvandlas 4,3·10⁹ kg.
+b)
+# Antalet sekunder på 10 miljarder år
+$ t=10\cdot10^9\cdot3,156\cdot10^7=3,156\cdot10^{17}~s
+# Massan som omvandlas under den tiden
+$ m=4,26\cdot10^9\cdot3,156\cdot10^{17}\approx1,344\cdot10^{27}~kg
+# Andelen av solens massa
+$ \frac{1,344\cdot10^{27}}{1,989\cdot10^{30}}\approx0,00068
+= Cirka 0,07 % av solens massa omvandlas.
+## 5.478
+? Hur hör luminositeten ihop med radien och temperaturen? Jämför med solen.
+# Stefan–Boltzmanns lag jämfört med solen, lös ut radien: \(\dfrac{R}{R_\odot}=\sqrt{\dfrac{L}{L_\odot}}\cdot\left(\dfrac{T_\odot}{T}\right)^2\)
+$ \frac{R}{R_\odot}=\sqrt{1,0\cdot10^5}\cdot\left(\frac{5772}{3600}\right)^2\approx813
+# Radien i meter
+$ R=813\cdot6,96\cdot10^8\approx5,66\cdot10^{11}~m
+# Räkna om till AU: \(1~\text{AU}=1,496\cdot10^{11}~\text{m}\)
+$ R=\frac{5,66\cdot10^{11}}{1,496\cdot10^{11}}\approx3,8~AU
+= Betelgeuses radie är cirka 810 solradier, vilket är 3,8 AU.

@@ -1,0 +1,157 @@
+## 1.634
+? Vilket \(x\)-värde ger argumentet \(0^\circ\)? Jämför med var \(y=\sin x\) startar.
+# Grafen till \(y=\sin(x-v)\) är förskjuten \(v\) åt höger
+$ x-40^\circ=0^\circ
+$ x=40^\circ
+Varje punkt på grafen hamnar \(40^\circ\) längre åt höger.
+= Den är förskjuten \(40^\circ\) åt höger.
+## 1.635
+? För vilket \(x\) blir argumentet \(x-30^\circ\) lika med \(90^\circ\)?
+# Sinus har maximum när argumentet är \(90^\circ\)
+$ x-30^\circ=90^\circ
+$ x=120^\circ
+Grafen är förskjuten \(30^\circ\) åt höger, och det är även maximipunkten.
+= \(x=120^\circ\).
+## 1.636
+? Var har \(y=\cos x\) sina maximipunkter? Vilket \(x\) gör argumentet till en sådan vinkel?
+# Cosinus har maximum när argumentet är \(n\cdot360^\circ\)
+$ x+60^\circ=n\cdot360^\circ
+$ x=-60^\circ+n\cdot360^\circ
+# Välj det minsta \(x\ge0^\circ\)
+$ n=0:\quad x=-60^\circ
+$ n=1:\quad x=300^\circ
+= \(x=300^\circ\).
+## 1.637
+? Vilket är det största värdet som sinus kan ha? För vilket argument antas det?
+# Sinus är som störst 1
+$ y=2\cdot1+1=3
+# Det sker när argumentet är \(90^\circ+n\cdot360^\circ\)
+$ x-45^\circ=90^\circ+n\cdot360^\circ
+$ x=135^\circ+n\cdot360^\circ
+Det minsta värdet med \(x\ge0^\circ\) får du för \(n=0\).
+= Största värdet är 3 och det antas när \(x=135^\circ\).
+## 1.638
+? Bryt ut talet framför \(x\) i argumentet. Vilket tal bestämmer perioden?
+a)
+# Bryt ut 2 så att förskjutningen syns
+$ \sin(2x-60^\circ)=\sin\left(2(x-30^\circ)\right)
+Grafen är förskjuten \(30^\circ\), inte \(60^\circ\).
+b)
+# Perioden för \(\sin kx\) och \(\cos kx\) är \(\frac{360^\circ}{k}\)
+$ \frac{360^\circ}{2}=180^\circ
+## 1.639
+? Leta upp punkten där grafen skär \(x\)-axeln på väg uppåt. Var ligger den punkten för \(y=\sin x\)?
+# Läs av var grafen skär \(x\)-axeln på väg uppåt
+För \(y=\sin x\) sker det när \(x=0^\circ\). Här sker det när \(x=60^\circ\), så grafen är förskjuten \(60^\circ\) åt höger.
+# Kontrollera med maximipunkten
+$ 90^\circ+60^\circ=150^\circ
+= \(v=60^\circ\).
+## 1.640
+? Jämför var \(\sin x\) och \(\cos x\) har sina maximipunkter.
+# Jämför maximipunkterna
+\(y=\cos x\) har maximum när \(x=0^\circ\) och \(y=\sin x\) när \(x=90^\circ\). Cosinuskurvan är sinuskurvan förskjuten \(90^\circ\) åt vänster.
+$ \cos x=\sin(x+90^\circ)
+# Kontrollera med två vinklar
+$ \sin(0^\circ+90^\circ)=1=\cos0^\circ
+$ \sin(90^\circ+90^\circ)=0=\cos90^\circ
+= \(v=90^\circ\).
+## 1.641
+? Bestäm först \(a\) och \(c\) ur största och minsta värdet. Var ligger maximum jämfört med \(y=\sin x\)?
+# Amplituden är halva avståndet mellan största och minsta värdet
+$ a=\frac{7-(-1)}{2}=4
+# Medellinjen ligger mitt emellan största och minsta värdet
+$ c=\frac{7+(-1)}{2}=3
+# Sinus har maximum när argumentet är \(90^\circ\)
+$ 100^\circ-v=90^\circ
+$ v=10^\circ
+[G 1.641]
+= \(a=4\), \(v=10^\circ\) och \(c=3\).
+## 1.642
+? Villkoret \(f(0)=1,5\) ger två möjliga vinklar. Vid vilken av dem är sinuskurvan på väg uppåt?
+# Sätt in punkten \((0;\ 1,5)\)
+$ 3\sin v=1,5
+$ \sin v=0,5
+$ v=30^\circ\quad\text{eller}\quad v=150^\circ
+# Välj vinkeln där sinus växer
+När \(x\) ökar från 0 ökar argumentet \(2x+v\) från \(v\). Sinus växer vid \(30^\circ\) men avtar vid \(150^\circ\).
+[G 1.642]
+= \(v=30^\circ\).
+## 1.657
+? För vilket \(x\) blir argumentet \(x+20^\circ\) lika med \(0^\circ\)?
+# Grafen till \(y=\sin(x+v)\) är förskjuten \(v\) åt vänster
+$ x+20^\circ=0^\circ
+$ x=-20^\circ
+Varje punkt på grafen hamnar \(20^\circ\) längre åt vänster.
+## 1.658
+? Var ska grafen skära \(x\)-axeln på väg uppåt efter förskjutningen? Vilket argument är \(0^\circ\) där?
+# Grafen till \(y=\sin(x-v)\) är förskjuten \(v\) åt höger
+Punkten i origo flyttas till \(x=45^\circ\). Där ska argumentet vara \(0^\circ\), och det gäller för \(x-45^\circ\).
+$ y=\sin(x-45^\circ)
+## 1.659
+? För vilket \(x\) blir argumentet \(x-70^\circ\) lika med \(0^\circ\)?
+# Cosinus har maximum när argumentet är \(0^\circ\)
+$ x-70^\circ=0^\circ
+$ x=70^\circ
+= \(x=70^\circ\).
+## 2.566
+? Mellan vilka värden varierar sinus? Vilket argument ger det största värdet?
+# Sinus varierar mellan \(-1\) och 1
+$ y_{\text{max}}=2\cdot1+1=3
+$ y_{\text{min}}=2\cdot(-1)+1=-1
+# Sinus är 1 när argumentet är \(90^\circ\)
+$ x-40^\circ=90^\circ
+$ x=130^\circ
+[G 2.566]
+= Största värdet är 3 och det antas när \(x=130^\circ\). Minsta värdet är \(-1\).
+## 2.613
+? Jämför var kurvorna har sina maximipunkter.
+# Läs av maximipunkterna
+Den streckade kurvan har maximum vid \(90^\circ\) och den heldragna vid \(135^\circ\).
+# Förskjutningen är skillnaden
+$ 135^\circ-90^\circ=45^\circ
+## 2.614
+? För vilket argument har sinus sitt maximum?
+# Sinus har maximum när argumentet är \(90^\circ\)
+$ 30^\circ+v=90^\circ
+$ v=60^\circ
+## 2.615
+? Bestäm jämviktslinjen. Var ligger maximum jämfört med \(y=\sin x\)?
+# Läs av största och minsta värdet
+Kurvan svänger mellan 0 och 2. Amplituden är 1 och jämviktslinjen är \(y=1\).
+# Jämför maximipunkten med \(y=\sin x\)
+$ 120^\circ-90^\circ=30^\circ
+Kurvan är förskjuten \(30^\circ\) åt höger.
+$ y=\sin(x-30^\circ)+1
+## 2.616
+? Var har \(y=\sin x\) sina nollställen? Vart hamnar de när kurvan förskjuts?
+# Sinus är 0 när argumentet är \(n\cdot180^\circ\)
+$ x-50^\circ=n\cdot180^\circ
+$ x=50^\circ+n\cdot180^\circ
+Nollställena i intervallet är \(50^\circ\) och \(230^\circ\).
+## 2.617
+? Läs av största och minsta värdet. Hur får du amplituden och jämviktslinjen ur dem?
+# Amplituden är halva avståndet mellan största och minsta värdet
+$ a=\frac{5-1}{2}=2
+# Jämviktslinjen ligger mitt emellan största och minsta värdet
+$ c=\frac{5+1}{2}=3
+# Sinus har maximum när argumentet är \(90^\circ\)
+$ 120^\circ-v=90^\circ
+$ v=30^\circ
+## 2.618
+? Var har den heldragna kurvan sitt maximum och sina nollställen? Vilken känd kurva har det?
+# Läs av den heldragna kurvan
+Den har maximum vid \(90^\circ\) och nollställen vid \(0^\circ\) och \(180^\circ\). Det stämmer med \(y=\sin x\).
+$ \cos(x-90^\circ)=\sin x
+## 2.619
+? För vilket argument är sinus som störst?
+# Sinus har maximum när argumentet är \(90^\circ\)
+$ 30^\circ\cdot(t-4)=90^\circ
+$ t-4=3
+$ t=7
+Den högsta temperaturen är \(10+12=22\) °C.
+## 2.620
+? Vilket värde har argumentet \(2x-v\) i den första maximipunkten?
+# Sinus har maximum när argumentet är \(90^\circ\)
+$ 2\cdot60^\circ-v=90^\circ
+$ v=30^\circ
+Grafen är förskjuten \(\frac{30^\circ}{2}=15^\circ\) åt höger jämfört med \(y=\sin2x\).

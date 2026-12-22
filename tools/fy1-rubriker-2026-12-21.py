@@ -6,9 +6,11 @@ Texten står i tools/fy1-rubriker-<område>-2026-12-21.txt, skriven för hand ko
   ? / ?a             ny ledtråd för hela kortet / för del a
   d a c              delkorten hör till del a och c (utan raden: alla delar i ordning)
   a)                 del a (kort utan delar saknar raden)
+  ihop               uppgiften har inga bokstäver men flera delkort. a), b) … är delkorten, och arbetsbladet
+                     får alla steg i följd med ett enda svar (= före a, annars det gamla)
   # rubrik           nytt steg enligt agent/FACITMALL.md
   $ formel           facit-matte. 0,45 blir 0{,}45, 30 000 blir 30\,000 och ~kg·m/s en enhet
-  text               stycke, [F] är facits gamla figur
+  text               stycke, [F] är facits gamla figur, <table… en färdig tabell
   = svar             nytt svar, utan raden behålls det gamla. =d gäller bara delkortet
 
   python -X utf8 tools/fy1-rubriker-2026-12-21.py [område …] [--skriv] [--visa id …]
@@ -38,7 +40,8 @@ def tex(t):
         return r'\ \mathrm{' + e + '}'
     t = t.replace('\u00b5', '\u03bc')  # KaTeX kan inte mikrotecknet, bara grekiskt my
     t = t.replace('~°C', r'\ ^\circ\mathrm C').replace('~J/(kg·K)', r'\ \mathrm{J/(kg\cdot K)}').replace('~kJ/(kg·K)', r'\ \mathrm{kJ/(kg\cdot K)}')
-    t = re.sub(r'~([A-Za-zΩμ°/·^0-9]+)', enhet, t)
+    t = re.sub(r'~(s|år)\^-1', r'\\ \\mathrm{\1^{-1}}', t)
+    t = re.sub(r'~([A-Za-zåäöΩμ°/·^0-9]+)', enhet, t)
     t = re.sub(r'(?<=\d),(?=\d)', '{,}', t)
     return re.sub(r'(?<=\d) (?=\d{3}(?!\d))', r'\\,', t)
 
@@ -61,6 +64,9 @@ def las(fil):
         k = kort[uid]
         if m := re.fullmatch(r'\?([a-h]?) (.+)', rad):
             k['led'][m.group(1)] = m.group(2)
+            continue
+        if rad == 'ihop':
+            k['ihop'] = True
             continue
         if re.fullmatch(r'd( [a-h])+', rad):
             k['delkort'] = rad[2:].split()
@@ -85,6 +91,8 @@ def las(fil):
 def rad_html(rad, figurer):
     if rad == '[F]':
         return '<p>' + figurer.pop(0) + '</p>'
+    if rad.startswith('<table'):
+        return rad
     if rad.startswith('$ '):
         return r'<div class="facit-matte">\[' + tex(rad[2:]) + r'\]</div>'
     return '<p>' + text(rad) + '</p>'
@@ -109,8 +117,13 @@ def bygg(q, k):
     anvand = sum(x == '[F]' for d in k['delar'].values() for _, inne in d['steg'] for x in inne)
     assert anvand == len(figurer), (q['id'], 'figurer', anvand, len(figurer))
     gamla = SVAR.findall(q['s'])
+    # Steg före a) gäller alla delar. De står en gång på arbetsbladet och först i varje delkort.
+    gemensam = k['delar'].pop('') if len(k['delar']) > 1 and '' in k['delar'] else {'steg': []}
+    ihop = k.get('ihop')
+    assert ihop or 'svar' not in gemensam and '[F]' not in repr(gemensam), (q['id'], 'gemensam del')
     # Kort med a) och b) men utan delkort kan ha haft ett enda svar för allt. Då måste varje del få ett nytt.
-    assert len(gamla) == len(k['delar']) or all('svar' in d for d in k['delar'].values()), (q['id'], 'delar', len(gamla), list(k['delar']))
+    assert not ihop or len(gamla) == 1 or 'svar' in gemensam, (q['id'], 'ihop utan svar')
+    assert (not ihop and len(gamla) == len(k['delar'])) or all('svar' in d for d in k['delar'].values()), (q['id'], 'delar', len(gamla), list(k['delar']))
     delar, delkort = [], k.get('delkort') or list(k['delar'])
     assert not q.get('spelDelar') or len(q['spelDelar']) == len(delkort), (q['id'], 'delkort', len(q['spelDelar']))
     for i, (m, d) in enumerate(k['delar'].items()):
@@ -120,9 +133,16 @@ def bygg(q, k):
         delar.append(inne if not m else '<div class="facit-del"><span class="facit-mark">' + m
                      + ')</span><div class="facit-arbete">' + inne + '</div></div>')
         if q.get('spelDelar') and m in delkort:
-            q['spelDelar'][delkort.index(m)]['s'] = ('<div class="facit-v2 facit-stegvis">' + lista(d, figurer)
-                                      + svarsrad(text(d.get('delsvar', svar))) + '</div>')
-    q['s'] = '<div class="facit-v2 facit-stegvis">' + ''.join(delar) + '</div>'
+            kort = q['spelDelar'][delkort.index(m)]
+            # Ett flervalskorts svar ska vara det rätta alternativet. Därför behålls det om inget nytt står i texten.
+            eget = SVAR.findall(kort['s']) if kort.get('alternativ') and 'delsvar' not in d else []
+            kort['s'] = ('<div class="facit-v2 facit-stegvis">' + lista({'steg': gemensam['steg'] + d['steg']}, figurer)
+                         + svarsrad(text(d.get('delsvar', eget[0] if len(eget) == 1 else svar))) + '</div>')
+    if ihop:
+        alla = {'steg': gemensam['steg'] + [x for d in k['delar'].values() for x in d['steg']]}
+        q['s'] = '<div class="facit-v2 facit-stegvis">' + lista(alla, figurer) + svarsrad(text(gemensam['svar'] if 'svar' in gemensam else gamla[0])) + '</div>'
+    else:
+        q['s'] = '<div class="facit-v2 facit-stegvis">' + (lista(gemensam, []) if gemensam['steg'] else '') + ''.join(delar) + '</div>'
     for m, t in k['led'].items():
         ny = '<p>' + text(t) + '</p>'
         if m:
@@ -135,8 +155,9 @@ def bygg(q, k):
 def varden(fil, skriv):
     ra = open(fil, encoding='utf-8', newline='').read()
     src, n = ra.replace('\r\n', '\n'), 0
-    for uid, byten in VARDEN.items():
-        a, b = objektspann(src)[uid]
+    spann = objektspann(src)
+    for uid, byten in sorted(VARDEN.items(), key=lambda x: -spann[x[0]][0]):  # bakifrån, så att platserna före gäller
+        a, b = spann[uid]
         obj = src[a:b]
         for gammal, ny in byten:
             if ny in obj:

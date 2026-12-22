@@ -1,0 +1,1060 @@
+## 2.16
+? Vilka två storheter bestämmer periodtiden för en vikt i en fjäder?
+# Periodtid i en fjäder: \(T=2\pi\sqrt{\dfrac{m}{k}}\)
+$ T=2\pi\sqrt{\frac{0,25}{100}}\approx0,31~s
+= Periodtiden är cirka 0,31 s.
+## 2.17
+? Hur många svängningar hinns med på en sekund?
+# Frekvens: \(f=\dfrac{1}{T}\)
+$ f=\frac{1}{0,80}=1,25~Hz
+= Frekvensen är 1,25 Hz.
+## 2.18
+? Mellan vilka två punkter på kurvan läser du av amplituden, och mellan vilka läser du av periodtiden?
+# Amplituden är det största avståndet från jämviktsläget
+Kurvans toppar ligger 6,0 cm från jämviktsläget.
+# Periodtiden är tiden mellan två toppar
+Avståndet mellan två toppar i diagrammet är 1,2 s.
+= Amplituden är 6,0 cm och periodtiden 1,2 s.
+## 2.19
+? Hur många radianer motsvarar en hel svängning?
+# Vinkelfrekvens: \(\omega=\dfrac{2\pi}{T}\)
+$ \omega=\frac{2\pi}{0,50}\approx12,6~rad/s
+= Vinkelfrekvensen är cirka 13 rad/s.
+## 2.20
+? I vilket läge är hastigheten störst? Hur hör den ihop med amplituden och periodtiden?
+# Vinkelfrekvens: \(\omega=\dfrac{2\pi}{T}\)
+$ \omega=\frac{2\pi}{0,64}\approx9,82~rad/s
+# Största hastigheten: \(v_\text{max}=A\omega\)
+Amplituden är 8,0 cm = 0,080 m.
+$ v_\text{max}=0,080\cdot9,82\approx0,79~m/s
+= Den största hastigheten är cirka 0,79 m/s.
+## 2.21
+? I vilket läge är accelerationen störst? Hur hör den ihop med amplituden och frekvensen?
+# Vinkelfrekvens: \(\omega=2\pi f\)
+$ \omega=2\pi\cdot2,0\approx12,6~rad/s
+# Största accelerationen: \(a_\text{max}=A\omega^2\)
+Amplituden är 5,0 cm = 0,050 m.
+$ a_\text{max}=0,050\cdot12,57^2\approx7,9~m/s^2
+= Den största accelerationen är cirka 7,9 m/s².
+## 2.22
+? I vilket läge är kroppen stilla ett ögonblick? I vilket läge är kraften på den noll?
+# Farten är störst i jämviktsläget
+I B är fjäderenergin minst. Där är rörelseenergin störst.
+# Accelerationen är proportionell mot elongationen: \(a=-\omega^2x\)
+Avståndet från jämviktsläget är störst i vändlägena. Där är farten noll.
+= Farten är störst i B. Accelerationens storlek är störst i A och C.
+## 2.23
+? Var i formeln för periodtiden står massan? Vad händer med roten när massan blir fyra gånger så stor?
+# Periodtid i en fjäder: \(T=2\pi\sqrt{\dfrac{m}{k}}\)
+Periodtiden är proportionell mot \(\sqrt{m}\).
+$ \frac{T_2}{T_1}=\sqrt{\frac{4m}{m}}=\sqrt{4}=2
+= Periodtiden blir dubbelt så lång.
+## 2.24
+? Vad kan du bestämma när vikten hänger stilla? Vilka storheter behövs för periodtiden?
+# Vikten hänger stilla: \(kx=mg\)
+Förlängningen är 7,5 cm = 0,075 m.
+$ k=\frac{0,45\cdot9,82}{0,075}\approx58,9~N/m
+# Periodtid i en fjäder: \(T=2\pi\sqrt{\dfrac{m}{k}}\)
+$ T=2\pi\sqrt{\frac{0,45}{58,9}}\approx0,55~s
+= Periodtiden är cirka 0,55 s.
+## 2.25
+? Hur stor är energin i vändläget? Hur är den fördelad när elongationen är 6,0 cm?
+# Energin bevaras: \(\dfrac{kA^2}{2}=\dfrac{kx^2}{2}+\dfrac{mv^2}{2}\)
+I vändläget är hela energin fjäderenergi.
+$ v=\sqrt{\frac{k(A^2-x^2)}{m}}
+$ v=\sqrt{\frac{150(0,10^2-0,060^2)}{0,60}}\approx1,3~m/s
+= Farten är cirka 1,3 m/s.
+## 2.26
+? Hur stor är kraften från fjädern i det ögonblicket? Åt vilket håll är den riktad?
+# Fjäderkraften: \(F=kx\)
+Avståndet från jämviktsläget är 3,5 cm = 0,035 m.
+$ F=80\cdot0,035=2,8~N
+# Newtons andra lag: \(a=\dfrac{F}{m}\)
+$ a=\frac{2,8}{0,40}=7,0~m/s^2
+Klossen är till höger om jämviktsläget. Fjäderkraften är därför riktad åt vänster.
+= Accelerationen är 7,0 m/s² åt vänster.
+## 2.27
+? Vilket samband finns mellan största hastigheten, amplituden och periodtiden?
+# Vinkelfrekvens: \(\omega=\dfrac{2\pi}{T}\)
+$ \omega=\frac{2\pi}{0,90}\approx6,98~rad/s
+# Största hastigheten: \(v_\text{max}=A\omega\), lös ut \(A\)
+$ A=\frac{v_\text{max}}{\omega}=\frac{0,85}{6,98}\approx0,12~m
+= Amplituden är cirka 0,12 m, alltså 12 cm.
+## 2.28
+? Vilken funktion beskriver en svängning som startar i ett vändläge? Vilken ekvation får du för tiden?
+# Svängningen startar i vändläget: \(x=A\cos\omega t\)
+Vinkelfrekvensen är \(\omega=\dfrac{2\pi}{0,80}\).
+# Lös ekvationen \(x=3,0\) cm
+$ \begin{aligned}&6,0\cos\omega t=3,0\\&\cos\omega t=0,50\\&\omega t=\frac{\pi}{3}\end{aligned}
+Den minsta positiva lösningen ger den första gången.
+# Lös ut tiden
+$ t=\frac{\pi}{3}\cdot\frac{0,80}{2\pi}=\frac{0,80}{6}\approx0,133~s
+= Oscillatorn passerar läget efter cirka 0,13 s.
+## 2.29
+? Vilken storhet får du ur massan och perioden? I vilket läge är kraften störst, och i vilket är hastigheten störst?
+# Periodtid i en fjäder: \(T=2\pi\sqrt{\dfrac{m}{k}}\), lös ut \(k\)
+$ k=\frac{4\pi^2m}{T^2}
+$ k=\frac{4\pi^2\cdot0,50}{0,70^2}\approx40,3~N/m
+# Kraften är störst i vändläget: \(F_\text{max}=kA\)
+$ A=\frac{6,0}{40,3}\approx0,149~m
+# Hastigheten är störst i jämviktsläget: \(v_\text{max}=A\omega\)
+$ v_\text{max}=0,149\cdot\frac{2\pi}{0,70}\approx1,34~m/s
+= Fjäderkonstanten är 40 N/m, amplituden 0,15 m och den största hastigheten 1,3 m/s.
+## 2.30
+? Hur stor är fjäderkraften i jämviktsläget? Hur mycket ändras den från jämviktsläget till ett vändläge?
+# I jämviktsläget är fjäderkraften lika stor som tyngdkraften
+Jämviktsläget ligger mitt emellan vändlägena. Kraften är där medelvärdet av 2,0 N och 14 N.
+$ mg=\frac{2,0+14}{2}=8,0~N
+$ m=\frac{8,0}{9,82}\approx0,815~kg
+# Periodtid i en fjäder: \(T=2\pi\sqrt{\dfrac{m}{k}}\), lös ut \(k\)
+$ k=\frac{4\pi^2m}{T^2}
+$ k=\frac{4\pi^2\cdot0,815}{0,60^2}\approx89,4~N/m
+# Från jämviktsläget till ett vändläge ändras kraften med \(kA\)
+$ kA=14-8,0=6,0~N
+$ A=\frac{6,0}{89,4}\approx0,067~m
+= Massan är 0,81 kg och amplituden 0,067 m.
+## 2.303
+? Vad betyder talen 0,020 och 10 i funktionen?
+?a Vilket tal i funktionen är \(\omega\)? Hur många radianer är en hel svängning?
+?b Vilket samband finns mellan \(\omega\), massan och fjäderkonstanten?
+?c I vilket läge är farten störst? Vilka två tal i funktionen bestämmer den?
+?d I vilket läge är hela energin rörelseenergi?
+?e Vilken vinkelenhet ska räknaren vara inställd på?
+a)
+# Vinkelfrekvens: \(\omega=\dfrac{2\pi}{T}\), lös ut \(T\)
+Jämför med \(y=A\sin\omega t\). Här är \(\omega=10\) rad/s.
+$ T=\frac{2\pi}{10}\approx0,63~s
+= Perioden är cirka 0,63 s.
+b)
+# Vinkelfrekvens i en fjäder: \(\omega=\sqrt{\dfrac{k}{m}}\), lös ut \(k\)
+Jämför med \(y=A\sin\omega t\). Här är \(\omega=10\) rad/s.
+$ k=m\omega^2=0,050\cdot10^2=5,0~N/m
+= Fjäderkonstanten är 5,0 N/m.
+c)
+# Största farten: \(v_\text{max}=A\omega\)
+Jämför med \(y=A\sin\omega t\). Här är \(A=0,020\) m och \(\omega=10\) rad/s.
+$ v_\text{max}=0,020\cdot10=0,20~m/s
+= Den största farten är 0,20 m/s.
+d)
+# Största farten: \(v_\text{max}=A\omega\)
+$ v_\text{max}=0,020\cdot10=0,20~m/s
+# I jämviktsläget är hela energin rörelseenergi: \(E=\dfrac{mv_\text{max}^2}{2}\)
+$ E=\frac{0,050\cdot0,20^2}{2}=0,0010~J
+= Den totala energin är 0,0010 J.
+e)
+# Sätt in tiden i funktionen
+Räknaren ska vara inställd på radianer.
+$ y(0,40)=0,020\sin(10\cdot0,40)=0,020\sin4,0\approx-0,015
+= Elongationen är −0,015 m.
+## 2.304
+? Vad betyder talen 0,650 och 8,40 i funktionen?
+?a Vilket tal i funktionen är \(\omega\)? Hur hör det ihop med frekvensen?
+?b Hur får du hastigheten ur en funktion för läget?
+?c I vilket läge är hela energin rörelseenergi? Hur stor är farten där?
+?d Hur mycket av energin finns i fjädern när elongationen är 0,360 m?
+?e Vilken elongation har vikten i det nedre vändläget? Hur hör accelerationen ihop med elongationen?
+a)
+# Vinkelfrekvens: \(\omega=2\pi f\), lös ut \(f\)
+Jämför med \(y=A\sin\omega t\). Här är \(\omega=8,40\) rad/s.
+$ f=\frac{8,40}{2\pi}\approx1,34~Hz
+= Frekvensen är 1,34 Hz.
+b)
+# Hastigheten är lägets derivata: \(v(t)=y'(t)\)
+$ v(t)=0,650\cdot8,40\cos(8,40t)=5,46\cos(8,40t)
+= Hastigheten är \(v(t)=5,46\cos(8,40t)\) m/s.
+c)
+# Största farten: \(v_\text{max}=A\omega\)
+$ v_\text{max}=0,650\cdot8,40=5,46~m/s
+# I jämviktsläget är hela energin rörelseenergi: \(E=\dfrac{mv_\text{max}^2}{2}\)
+$ E=\frac{1,15\cdot5,46^2}{2}\approx17,1~J
+= Den totala energin är 17,1 J.
+d)
+# Den totala energin: \(E=\dfrac{mv_\text{max}^2}{2}\)
+Den största farten är \(A\omega=0,650\cdot8,40=5,46\) m/s.
+$ E=\frac{1,15\cdot5,46^2}{2}\approx17,14~J
+# Fjäderkonstanten: \(k=m\omega^2\)
+$ k=1,15\cdot8,40^2\approx81,1~N/m
+# Rörelseenergin är resten av energin: \(E_k=E-\dfrac{ky^2}{2}\)
+$ E_k=17,14-\frac{81,1\cdot0,360^2}{2}\approx11,9~J
+= Rörelseenergin är 11,9 J.
+e)
+# Acceleration i en harmonisk svängning: \(a=-\omega^2y\)
+I det nedre vändläget är \(y=-0,650\) m.
+$ a=-8,40^2\cdot(-0,650)\approx45,9~m/s^2
+= Accelerationen är 45,9 m/s², riktad uppåt.
+## 2.305
+? Hur skrivs hastigheten i en harmonisk svängning? Vad betyder talen 0,036 och 4,71?
+?a Vilket tal i funktionen är \(\omega\)? Hur många radianer är en hel svängning?
+?b Vilket tal i funktionen är den största hastigheten? Hur hör den ihop med amplituden?
+?c Vilket samband finns mellan \(\omega\), massan och fjäderkonstanten?
+a)
+# Vinkelfrekvens: \(\omega=\dfrac{2\pi}{T}\), lös ut \(T\)
+Jämför med \(v=A\omega\cos\omega t\). Här är \(\omega=4,71\) rad/s.
+$ T=\frac{2\pi}{4,71}\approx1,33~s
+= Perioden är cirka 1,3 s.
+b)
+# Största hastigheten: \(v_\text{max}=A\omega\), lös ut \(A\)
+Jämför med \(v=A\omega\cos\omega t\). Här är \(v_\text{max}=0,036\) m/s och \(\omega=4,71\) rad/s.
+$ A=\frac{0,036}{4,71}\approx0,0076~m
+= Amplituden är cirka 0,0076 m, alltså 7,6 mm.
+c)
+# Vinkelfrekvens i en fjäder: \(\omega=\sqrt{\dfrac{k}{m}}\), lös ut \(k\)
+Jämför med \(v=A\omega\cos\omega t\). Här är \(\omega=4,71\) rad/s.
+$ k=m\omega^2=0,50\cdot4,71^2\approx11~N/m
+= Fjäderkonstanten är cirka 11 N/m.
+## 2.306
+? Vilken tid gäller när mätningen startar? Vilket värde har vinkeln i jämviktsläget och i det övre vändläget?
+?a Vilken tid gäller när mätningen startar? Vilken vinkelenhet ska räknaren vara inställd på?
+?b Hur får du hastigheten ur funktionen för läget?
+?c Vilken elongation har vikten i jämviktsläget? Vilken vinkel når funktionen då först?
+?d Vilket värde har sinus i det övre vändläget? Vilken vinkel når funktionen då först?
+a)
+# Sätt in \(t=0\)
+$ y(0)=0,074\sin(-2,42)\approx-0,049
+Elongationen är negativ.
+= Vikten är 0,049 m under jämviktsläget.
+b)
+# Hastigheten är lägets derivata: \(v(t)=y'(t)\)
+$ v(t)=0,074\cdot4,16\cos(4,16t-2,42)
+# Sätt in \(t=0\)
+$ v(0)=0,074\cdot4,16\cos(-2,42)\approx-0,23
+= Hastigheten är −0,23 m/s. Vikten är alltså på väg nedåt.
+c)
+# I jämviktsläget är \(y=0\)
+Vinkeln \(4,16t-2,42\) är \(-2,42\) från början och växer. Den når först nollstället 0.
+$ \begin{aligned}&4,16t-2,42=0\\&t=\frac{2,42}{4,16}\approx0,58\end{aligned}
+= Vikten når jämviktsläget efter 0,58 s.
+d)
+# I det övre vändläget är sinus 1
+Vinkeln \(4,16t-2,42\) är \(-2,42\) från början och växer. Den når först \(\dfrac{\pi}{2}\).
+$ \begin{aligned}&4,16t-2,42=\frac{\pi}{2}\\&t=\frac{2,42+1,571}{4,16}\approx0,96\end{aligned}
+= Vikten når det övre vändläget efter 0,96 s.
+## 2.307
+? Hur lång tid tar en svängning? Var är jämviktsläget?
+?a Hur lång tid tar en enda svängning?
+?b Hur långt är det mellan vändlägena? Var ligger jämviktsläget?
+?c Vilket samband finns mellan största farten, amplituden och perioden?
+a)
+# Perioden är tiden för en hel svängning
+$ T=\frac{33}{10}=3,3~s
+= Perioden är 3,3 s.
+b)
+# Amplituden är halva avståndet mellan vändlägena
+$ A=\frac{60-10}{2}=25~cm
+= Amplituden är 0,25 m.
+c)
+# Amplituden är halva avståndet mellan vändlägena
+$ A=\frac{60-10}{2}=25~cm
+# Vinkelfrekvens: \(\omega=\dfrac{2\pi}{T}\)
+Perioden är \(\dfrac{33}{10}=3,3\) s.
+$ \omega=\frac{2\pi}{3,3}\approx1,90~rad/s
+# Största farten: \(v_\text{max}=A\omega\)
+$ v_\text{max}=0,25\cdot1,90\approx0,48~m/s
+= Den största farten är cirka 0,48 m/s.
+## 2.309
+? Vilken vinkelfrekvens har svängningen? Var är farten störst, och var är accelerationen störst?
+?a Vilken vinkelfrekvens har svängningen? Vilken enhet ska amplituden ha?
+?b Vilken vinkelfrekvens har svängningen? Hur hör accelerationen ihop med avståndet från jämviktsläget?
+# Vinkelfrekvens: \(\omega=2\pi f\)
+$ \omega=2\pi\cdot1,2\approx7,54~rad/s
+a)
+# Största farten: \(v_\text{max}=A\omega\)
+$ v_\text{max}=0,30\cdot7,54\approx2,3~m/s
+= Den största farten är cirka 2,3 m/s.
+b)
+# Största accelerationen: \(a_\text{max}=A\omega^2\)
+$ a_\text{max}=0,30\cdot7,54^2\approx17~m/s^2
+= Den största accelerationen är cirka 17 m/s².
+## 2.310
+? Hur stor är den största accelerationen i m/s²? Hur hör den ihop med amplituden?
+# Största accelerationen: 2,0 % av \(g\)
+$ a_\text{max}=0,020\cdot9,82\approx0,196~m/s^2
+# Vinkelfrekvens: \(\omega=2\pi f\)
+$ \omega=2\pi\cdot0,17\approx1,07~rad/s
+# Största accelerationen: \(a_\text{max}=A\omega^2\), lös ut \(A\)
+$ A=\frac{0,196}{1,07^2}\approx0,17~m
+= Amplituden är cirka 0,17 m.
+## 2.311
+? Hur lång tid tar ett stygn? Hur stor är amplituden?
+# Frekvensen är antalet svängningar per sekund
+Varje stygn är en hel svängning.
+$ f=\frac{24}{9,0}\approx2,67~Hz
+# Amplituden är halva avståndet mellan vändlägena
+$ A=\frac{8,4}{2}=4,2~mm
+# Största farten: \(v_\text{max}=A\cdot2\pi f\)
+$ v_\text{max}=0,0042\cdot2\pi\cdot2,67\approx0,070~m/s
+= Nålens största fart är cirka 0,070 m/s.
+## 2.312
+? Hur stor är amplituden? Vilken vinkelfrekvens har svängningen?
+?a Hur stor är amplituden? Vilken vinkelfrekvens har svängningen?
+?b Hur stor är amplituden? Hur hör accelerationen ihop med avståndet från jämviktsläget?
+# Amplituden är halva avståndet mellan vändlägena
+$ A=\frac{2,24}{2}=1,12~mm
+# Vinkelfrekvens: \(\omega=2\pi f\)
+$ \omega=2\pi\cdot440,0\approx2 765~rad/s
+a)
+# Största farten: \(v_\text{max}=A\omega\)
+$ v_\text{max}=0,00112\cdot2 765\approx3,10~m/s
+= Den största farten är 3,10 m/s.
+b)
+# Största accelerationen: \(a_\text{max}=A\omega^2\)
+$ a_\text{max}=0,00112\cdot2 765^2\approx8 560~m/s^2
+= Den största accelerationen är 8 560 m/s².
+## 2.313
+? Vilket samband finns mellan frekvens, massa och fjäderkonstant? Vad har fjäderenergin blivit i jämviktsläget?
+?a Vilken vinkelfrekvens har svängningen? Hur hör den ihop med massan och fjäderkonstanten?
+?b I vilket läge är hela energin fjäderenergi? Vad har den blivit i jämviktsläget?
+# Vinkelfrekvens: \(\omega=2\pi f\)
+$ \omega=2\pi\cdot2,5\approx15,7~rad/s
+# Vinkelfrekvens i en fjäder: \(\omega=\sqrt{\dfrac{k}{m}}\), lös ut \(k\)
+$ k=m\omega^2=0,240\cdot15,7^2\approx59,2~N/m
+a)
+= Fjäderkonstanten är cirka 59 N/m.
+b)
+# Fjäderenergin i vändläget blir rörelseenergi: \(E_k=\dfrac{kA^2}{2}\)
+$ E_k=\frac{59,2\cdot0,045^2}{2}\approx0,060~J
+= Rörelseenergin är cirka 0,060 J.
+## 2.314
+? Vilka två sorters energi har föremålet i det kända läget? Vad är energin i vändläget och i jämviktsläget?
+?a Vilka två sorters energi har föremålet i det kända läget? Vilken har det i vändläget?
+?b Vilken sorts energi har föremålet i jämviktsläget? Hur stor är den totala energin?
+a)
+# Energin bevaras: \(\dfrac{kA^2}{2}=\dfrac{ky^2}{2}+\dfrac{mv^2}{2}\)
+$ A=\sqrt{y^2+\frac{mv^2}{k}}
+$ A=\sqrt{0,020^2+\frac{2,7\cdot0,55^2}{310}}\approx0,055~m
+= Amplituden är cirka 0,055 m.
+b)
+# Energin bevaras: \(\dfrac{mv_\text{max}^2}{2}=\dfrac{ky^2}{2}+\dfrac{mv^2}{2}\)
+I jämviktsläget är hela energin rörelseenergi.
+$ v_\text{max}=\sqrt{v^2+\frac{ky^2}{m}}
+$ v_\text{max}=\sqrt{0,55^2+\frac{310\cdot0,020^2}{2,7}}\approx0,59~m/s
+= Den största farten är cirka 0,59 m/s.
+## 2.315
+? Var i svängningen är farten 2,26 m/s? Hur hör den ihop med amplituden och accelerationen?
+?a Vilka två storheter bestämmer perioden för en kula i en fjäder?
+?b Var i svängningen är farten störst? Hur hör den ihop med amplituden?
+?c Vilket samband finns mellan största farten och största accelerationen?
+a)
+# Period i en fjäder: \(T=2\pi\sqrt{\dfrac{m}{k}}\)
+$ T=2\pi\sqrt{\frac{0,885}{184}}\approx0,436~s
+= Perioden är 0,436 s.
+b)
+# Vinkelfrekvens i en fjäder: \(\omega=\sqrt{\dfrac{k}{m}}\)
+$ \omega=\sqrt{\frac{184}{0,885}}\approx14,42~rad/s
+# Största farten: \(v_\text{max}=A\omega\), lös ut \(A\)
+Farten är störst i jämviktsläget, så \(v_\text{max}=2,26\) m/s.
+$ A=\frac{2,26}{14,42}\approx0,157~m
+= Amplituden är 0,157 m.
+c)
+# Vinkelfrekvens i en fjäder: \(\omega=\sqrt{\dfrac{k}{m}}\)
+$ \omega=\sqrt{\frac{184}{0,885}}\approx14,42~rad/s
+# Största accelerationen: \(a_\text{max}=A\omega^2=v_\text{max}\cdot\omega\)
+Farten är störst i jämviktsläget, så \(v_\text{max}=2,26\) m/s.
+$ a_\text{max}=2,26\cdot14,42\approx32,6~m/s^2
+= Den största accelerationen är 32,6 m/s².
+## 2.316
+? Hur många varv gör motorn på en sekund? Vilken vinkelfrekvens ger det?
+?a Hur många varv gör motorn på en sekund? Vilken vinkelfrekvens ger det?
+?b Hur många varv gör motorn på en sekund? Hur hör accelerationen ihop med avståndet från jämviktsläget?
+# Frekvensen är antalet varv per sekund
+$ f=\frac{3 600}{60}=60~Hz
+# Vinkelfrekvens: \(\omega=2\pi f\)
+$ \omega=2\pi\cdot60\approx377,0~rad/s
+a)
+# Största farten: \(v_\text{max}=A\omega\)
+$ v_\text{max}=0,0500\cdot377,0\approx18,8~m/s
+= Den största farten är 18,8 m/s.
+b)
+# Största accelerationen: \(a_\text{max}=A\omega^2\)
+$ a_\text{max}=0,0500\cdot377,0^2\approx7 110~m/s^2
+= Den största accelerationen är 7 110 m/s².
+## 2.317
+? Vilket samband finns mellan acceleration och elongation i en harmonisk svängning?
+# Acceleration i en harmonisk svängning: \(a=-\omega^2y\)
+$ \begin{aligned}&-5,30=-\omega^2\cdot0,280\\&\omega=\sqrt{\frac{5,30}{0,280}}\approx4,351\end{aligned}
+# Vinkelfrekvens: \(\omega=2\pi f\), lös ut \(f\)
+$ f=\frac{4,351}{2\pi}\approx0,692~Hz
+= Frekvensen är 0,692 Hz.
+## 2.318
+? Vilken funktion beskriver en svängning som startar i jämviktsläget? Vilken ekvation får du för tiden?
+# Svängningen startar i jämviktsläget: \(y=A\sin\omega t\)
+Vinkelfrekvensen är \(\omega=\dfrac{2\pi}{0,900}\).
+# Lös ekvationen \(y=0,160\)
+$ \begin{aligned}&0,320\sin\omega t=0,160\\&\sin\omega t=0,5\\&\omega t=\frac{\pi}{6}\end{aligned}
+# Lös ut tiden
+$ t=\frac{\pi}{6}\cdot\frac{0,900}{2\pi}=\frac{0,900}{12}=0,0750~s
+= Det tar 0,0750 s.
+## 2.466
+? Vilka två storheter bestämmer perioden för en vikt i en fjäder?
+?a Vilka två storheter bestämmer perioden för en vikt i en fjäder?
+?b Vilken period har svängningen? Hur många svängningar hinns med på en sekund?
+?c Hur många radianer motsvarar en hel svängning?
+# Period i en fjäder: \(T=2\pi\sqrt{\dfrac{m}{k}}\)
+$ T=2\pi\sqrt{\frac{0,450}{55,2}}\approx0,567~s
+a)
+= Perioden är 0,567 s.
+b)
+# Frekvens: \(f=\dfrac{1}{T}\)
+$ f=\frac{1}{0,567}\approx1,76~Hz
+= Frekvensen är 1,76 Hz.
+c)
+# Vinkelhastighet: \(\omega=\dfrac{2\pi}{T}\)
+$ \omega=\frac{2\pi}{0,567}\approx11,1~rad/s
+= Vinkelhastigheten är 11,1 rad/s.
+## 2.467
+? Hur stor del av en svängning är rörelsen från jämviktsläget till ett vändläge?
+# Period i en fjäder: \(T=2\pi\sqrt{\dfrac{m}{k}}\)
+$ T=2\pi\sqrt{\frac{1,45}{110}}\approx0,721~s
+# Från jämviktsläget till vändläget är det en fjärdedels period
+$ \frac{T}{4}=\frac{0,721}{4}\approx0,180~s
+= Det tar 0,18 s.
+## 2.471
+? Vilka uppgifter behövs för perioden? Hur stor del av en svängning är det från vändläget till jämviktsläget?
+# Vikten hänger stilla: \(kx=mg\)
+$ k=\frac{1,65\cdot9,82}{0,215}\approx75,4~N/m
+# Period i en fjäder: \(T=2\pi\sqrt{\dfrac{m}{k}}\)
+$ T=2\pi\sqrt{\frac{1,65}{75,4}}\approx0,929~s
+# Från vändläget till jämviktsläget är det en fjärdedels period
+Amplituden påverkar inte tiden.
+$ \frac{T}{4}=\frac{0,929}{4}\approx0,232~s
+= Det tar 0,232 s.
+## 2.472
+? Vilket samband finns mellan frekvens, massa och fjäderkonstant? Vad är lika för flötet och flaskan?
+?a Vilken vinkelfrekvens har flötet? Hur hör den ihop med massan och fjäderkonstanten?
+?b Vilken fjäderkonstant motsvarar vattnet? Vilken storhet är annorlunda för flaskan?
+# Vinkelfrekvens: \(\omega=2\pi f\)
+$ \omega=2\pi\cdot3,0\approx18,85~rad/s
+# Vinkelfrekvens i en fjäder: \(\omega=\sqrt{\dfrac{k}{m}}\), lös ut \(k\)
+$ k=m\omega^2=0,052\cdot18,85^2\approx18,5~N/m
+a)
+= Vattnet motsvarar fjäderkonstanten 18 N/m.
+b)
+# Flaskans vinkelfrekvens: \(\omega=\sqrt{\dfrac{k}{m}}\)
+Flaskan har liknande form, så fjäderkonstanten är densamma.
+$ \omega=\sqrt{\frac{18,5}{0,28}}\approx8,13~rad/s
+# Frekvens: \(f=\dfrac{\omega}{2\pi}\)
+$ f=\frac{8,13}{2\pi}\approx1,3~Hz
+= Flaskan bör ha frekvensen 1,3 Hz.
+## 2.473
+? Vilken vinkelfrekvens har svängningen? Hur hör den ihop med massan och fjäderkonstanten?
+# Vinkelfrekvens: \(\omega=2\pi f\)
+$ \omega=2\pi\cdot6,00\approx37,70~rad/s
+# Vinkelfrekvens i en fjäder: \(\omega=\sqrt{\dfrac{k}{m}}\), lös ut \(m\)
+$ m=\frac{k}{\omega^2}=\frac{120}{37,70^2}\approx0,0844~kg
+= Föremålets massa är 0,0844 kg, alltså 84,4 g.
+## 2.474
+? Vilket samband finns mellan frekvens, massa och fjäderkonstant? Vad är lika för spindeln och insekten?
+?a Vilken vinkelfrekvens har svängningen? Vilken enhet ska massan ha?
+?b Hur ändras frekvensen när massan blir en tredjedel så stor?
+a)
+# Vinkelfrekvens: \(\omega=2\pi f\)
+$ \omega=2\pi\cdot15\approx94,2~rad/s
+# Vinkelfrekvens i en fjäder: \(\omega=\sqrt{\dfrac{k}{m}}\), lös ut \(k\)
+Spindelns massa är 0,30 g = 0,00030 kg.
+$ k=m\omega^2=0,00030\cdot94,2^2\approx2,7~N/m
+= Nätets fjäderkonstant är cirka 2,7 N/m.
+b)
+# Frekvensen är proportionell mot \(\dfrac{1}{\sqrt{m}}\)
+Nätet är detsamma. Insektens massa är en tredjedel av spindelns.
+$ f=15\cdot\sqrt{\frac{0,30}{0,10}}\approx26~Hz
+= Nätet får frekvensen 26 Hz.
+## 2.475
+? Vilka storheter finns i formeln för perioden, och vilka saknas?
+?a Finns amplituden med i formeln för perioden?
+?b Var i formeln för perioden står massan? Vad händer med roten när massan fördubblas?
+?c Var i formeln för perioden står fjäderkonstanten? Vad händer med roten när den fördubblas?
+?d Finns tyngdaccelerationen med i formeln för perioden?
+a)
+# Period i en fjäder: \(T=2\pi\sqrt{\dfrac{m}{k}}\)
+Amplituden finns inte med i formeln.
+= Perioden är fortfarande 1,00 s.
+b)
+# Perioden är proportionell mot \(\sqrt{m}\)
+Dubbla massan ger faktorn \(\sqrt{2}\).
+$ T=1,00\cdot\sqrt{2}\approx1,41~s
+= Perioden blir 1,41 s.
+c)
+# Perioden är proportionell mot \(\dfrac{1}{\sqrt{k}}\)
+Dubbla fjäderkonstanten ger faktorn \(\dfrac{1}{\sqrt{2}}\).
+$ T=\frac{1,00}{\sqrt{2}}\approx0,707~s
+= Perioden blir 0,707 s.
+d)
+# Period i en fjäder: \(T=2\pi\sqrt{\dfrac{m}{k}}\)
+Tyngdaccelerationen finns inte med i formeln.
+= Perioden är fortfarande 1,00 s.
+## 2.476
+? Vad kan du bestämma när vikten hänger stilla? Hur stor del av en svängning är det mellan vändlägena?
+?a Vikten hänger stilla från början. Vad vet du då om de två krafterna på den?
+?b Hur stor del av en period är det mellan vändlägena? Påverkar amplituden tiden?
+# Vikten hänger stilla: \(kx=mg\)
+Förlängningen är 15 cm = 0,15 m.
+$ k=\frac{0,35\cdot9,82}{0,15}\approx22,9~N/m
+a)
+= Fjäderkonstanten är cirka 23 N/m.
+b)
+# Period i en fjäder: \(T=2\pi\sqrt{\dfrac{m}{k}}\)
+Amplituden påverkar inte perioden.
+$ T=2\pi\sqrt{\frac{0,35}{22,9}}\approx0,777~s
+# Mellan vändlägena är det en halv period
+$ \frac{T}{2}=\frac{0,777}{2}\approx0,39~s
+= Det tar cirka 0,39 s.
+## 2.477
+? Hur kan du skriva fjäderkonstanten med massan och perioden? Vad händer när du jämför de två kulorna?
+# Period i en fjäder: \(T=2\pi\sqrt{\dfrac{m}{k}}\), lös ut \(k\)
+$ k=\frac{4\pi^2m}{T^2}
+# Jämför de två fjädrarna
+Massan är tre gånger så stor, så \(k\) blir tre gånger så stor. Perioden är hälften så lång, så \(T^2\) blir en fjärdedel och \(k\) fyra gånger så stor.
+$ k=20\cdot3\cdot4=240~N/m
+= Den andra fjäderns fjäderkonstant är 240 N/m.
+## 2.478
+? Var ligger jämviktsläget mellan vändlägena? Vilka storheter bestämmer perioden?
+?a Var ligger jämviktsläget mellan vändlägena?
+?b Vilka två storheter bestämmer perioden? Vilken enhet ska fjäderkonstanten ha?
+a)
+# Amplituden är halva avståndet mellan vändlägena
+$ A=\frac{0,30}{2}=0,15~m
+= Amplituden är 0,15 m.
+b)
+# Period i en fjäder: \(T=2\pi\sqrt{\dfrac{m}{k}}\)
+Fjäderkonstanten är 4,1 kN/m = 4 100 N/m.
+$ T=2\pi\sqrt{\frac{75}{4 100}}\approx0,85~s
+= Perioden är cirka 0,85 s.
+## 2.480
+? Vad är lika i de två svängningarna? Hur kan du skriva det med massan och frekvensen?
+# Fjäderkonstanten är densamma: \(k=m(2\pi f)^2\)
+Produkten \(mf^2\) är alltså lika stor i båda svängningarna.
+$ \begin{aligned}&m\cdot0,83^2=(m+0,780)\cdot0,60^2\\&0,6889m=0,36m+0,2808\\&m=\frac{0,2808}{0,3289}\approx0,85\end{aligned}
+= Massan \(m\) är cirka 0,85 kg.
+## 2.481
+? Vad är lika i de tre svängningarna? Hur ändras frekvensen när massan ändras?
+?a Vilken vinkelfrekvens har svängningen? Hur hör den ihop med massan och fjäderkonstanten?
+?b Hur stor är massan efter ökningen? Hur beror frekvensen på massan?
+?c Hur stor är massan efter minskningen? Hur beror frekvensen på massan?
+a)
+# Vinkelfrekvens: \(\omega=2\pi f\)
+$ \omega=2\pi\cdot1,33\approx8,357~rad/s
+# Vinkelfrekvens i en fjäder: \(\omega=\sqrt{\dfrac{k}{m}}\), lös ut \(k\)
+$ k=m\omega^2=0,750\cdot8,357^2\approx52,4~N/m
+= Fjäderkonstanten är 52,4 N/m.
+b)
+# Frekvensen är proportionell mot \(\dfrac{1}{\sqrt{m}}\)
+Massan blir \(750+220=970\) g.
+$ f=1,33\cdot\sqrt{\frac{750}{970}}\approx1,17~Hz
+= Frekvensen blir 1,17 Hz.
+c)
+# Frekvensen är proportionell mot \(\dfrac{1}{\sqrt{m}}\)
+Massan blir \(750-220=530\) g.
+$ f=1,33\cdot\sqrt{\frac{750}{530}}\approx1,58~Hz
+= Frekvensen blir 1,58 Hz.
+## 2.483
+? Var ligger det nya jämviktsläget? Vilken fart har kulan just när den andra lossnar?
+?a Hur mycket mindre blir fjäderkraften i jämvikt när den lätta kulan är borta?
+?b Vilken massa svänger när den lätta kulan har lossnat?
+?c Hur mycket mindre blir fjäderkraften i jämvikt när den tunga kulan är borta?
+a)
+# Jämviktsläget flyttas uppåt: \(kx=mg\)
+Den lätta kulans tyngd försvinner. Den tunga kulan är stilla när limfogen släpper, så den startar i det nedre vändläget. Amplituden är sträckan som jämviktsläget flyttas.
+$ A=\frac{1,50\cdot9,82}{165}\approx0,0893~m
+= Amplituden är 0,0893 m.
+b)
+# Period i en fjäder: \(T=2\pi\sqrt{\dfrac{m}{k}}\)
+Den tunga kulan, 2,00 kg, är kvar.
+$ T=2\pi\sqrt{\frac{2,00}{165}}\approx0,692~s
+= Perioden är 0,692 s.
+c)
+# Jämviktsläget flyttas uppåt: \(kx=mg\)
+Den tunga kulans tyngd försvinner. Den lätta kulan är stilla när limfogen släpper, så den startar i det nedre vändläget. Amplituden är sträckan som jämviktsläget flyttas.
+$ A=\frac{2,00\cdot9,82}{165}\approx0,119~m
+= Amplituden är 0,119 m.
+## 2.484
+? Vilken kraft trycker ihop fjädringen när föraren sätter sig? Vilken massa svänger sedan?
+?a Vilken kraft trycker ihop fjädringen 5,0 mm?
+?b Vilken fjäderkonstant har bilen? Vilken massa svänger?
+# Förarens tyngd trycker ihop fjädringen: \(kx=mg\)
+Hoptryckningen är 5,0 mm = 0,0050 m.
+$ k=\frac{66,0\cdot9,82}{0,0050}\approx129 600~N/m
+a)
+= Fjäderkonstanten är cirka 130 000 N/m.
+b)
+# Period i en fjäder: \(T=2\pi\sqrt{\dfrac{m}{k}}\)
+Bilen och föraren har tillsammans massan \(1 700+66=1 766\) kg.
+$ T=2\pi\sqrt{\frac{1 766}{129 600}}\approx0,73~s
+= Perioden är cirka 0,73 s.
+## 2.485
+? Vad kan du bestämma när Diana sätter sig i båten? Vilken massa svänger när hon har klivit ur?
+# Dianas tyngd trycker ned båten: \(kx=mg\)
+Båten sjunker 8,0 cm = 0,080 m.
+$ k=\frac{92\cdot9,82}{0,080}\approx11 290~N/m
+# Period i en fjäder: \(T=2\pi\sqrt{\dfrac{m}{k}}\)
+Diana har klivit ur, så bara båten svänger.
+$ T=2\pi\sqrt{\frac{47}{11 290}}\approx0,41~s
+= Båtens period är cirka 0,41 s.
+## 2.486
+? Hur stor är den totala fjäderkonstanten i varje fall?
+?a Vilka två storheter bestämmer perioden?
+?b Vad händer med de två fjäderkrafterna när klossen flyttas åt sidan?
+?c Hur mycket förlängs två fjädrar i rad jämfört med en ensam?
+a)
+# Period i en fjäder: \(T=2\pi\sqrt{\dfrac{m}{k}}\)
+$ T=2\pi\sqrt{\frac{0,25}{16}}\approx0,79~s
+= Perioden är cirka 0,79 s.
+b)
+# Total fjäderkonstant: krafterna läggs ihop
+När klossen flyttas åt sidan för båda fjädrarna den tillbaka åt samma håll.
+$ k=16+16=32~N/m
+# Period i en fjäder: \(T=2\pi\sqrt{\dfrac{m}{k}}\)
+$ T=2\pi\sqrt{\frac{0,25}{32}}\approx0,56~s
+= Perioden är cirka 0,56 s.
+c)
+# Total fjäderkonstant: förlängningarna läggs ihop
+Två fjädrar i serie förlängs dubbelt så mycket av samma kraft. Fjäderkonstanten är därför hälften så stor.
+$ k=\frac{16}{2}=8,0~N/m
+# Period i en fjäder: \(T=2\pi\sqrt{\dfrac{m}{k}}\)
+$ T=2\pi\sqrt{\frac{0,25}{8,0}}\approx1,1~s
+= Perioden är cirka 1,1 s.
+## 2.507
+? Vad betyder talen 0,035 och 12 i funktionen?
+?a Vilket tal i funktionen är \(\omega\)? Hur många radianer är en hel svängning?
+?b Vilket samband finns mellan \(\omega\), massan och fjäderkonstanten?
+?c I vilket läge är hela energin fjäderenergi?
+?d Vilken vinkelenhet ska räknaren vara inställd på?
+?e Hur får du hastigheten ur funktionen för läget?
+a)
+# Vinkelfrekvens: \(\omega=\dfrac{2\pi}{T}\), lös ut \(T\)
+Jämför med \(y=A\sin\omega t\). Här är \(\omega=12\) rad/s.
+$ T=\frac{2\pi}{12}\approx0,52~s
+= Perioden är cirka 0,52 s.
+b)
+# Vinkelfrekvens i en fjäder: \(\omega=\sqrt{\dfrac{k}{m}}\), lös ut \(k\)
+Jämför med \(y=A\sin\omega t\). Här är \(\omega=12\) rad/s.
+$ k=m\omega^2=0,080\cdot12^2\approx11,5~N/m
+= Fjäderkonstanten är cirka 12 N/m.
+c)
+# Fjäderkonstanten: \(k=m\omega^2\)
+$ k=0,080\cdot12^2=11,52~N/m
+# I vändläget är hela energin fjäderenergi: \(E=\dfrac{kA^2}{2}\)
+Amplituden är 0,035 m.
+$ E=\frac{11,52\cdot0,035^2}{2}\approx0,0071~J
+= Kulans totala energi är cirka 0,0071 J.
+d)
+# Sätt in tiden i funktionen
+Räknaren ska vara inställd på radianer.
+$ y(0,30)=0,035\sin(12\cdot0,30)=0,035\sin3,6\approx-0,015
+= Elongationen är −0,015 m.
+e)
+# Hastigheten är lägets derivata: \(v(t)=y'(t)\)
+$ v(t)=0,035\cdot12\cos(12t)
+# Sätt in tiden
+Räknaren ska vara inställd på radianer.
+$ v(0,30)=0,42\cos3,6\approx-0,38
+= Hastigheten är −0,38 m/s.
+## 2.508
+? Vad betyder talen 0,120 och 9,50 i funktionen?
+?a Vilket tal i funktionen är \(\omega\)? Hur hör det ihop med frekvensen?
+?b I vilket läge är hela energin rörelseenergi? Hur stor är farten där?
+?c Hur mycket av energin finns i fjädern när elongationen är 0,0700 m?
+?d Hur långt från jämviktsläget är vikten? Hur hör accelerationen ihop med det avståndet?
+a)
+# Vinkelfrekvens: \(\omega=2\pi f\), lös ut \(f\)
+Jämför med \(y=A\sin\omega t\). Här är \(\omega=9,50\) rad/s.
+$ f=\frac{9,50}{2\pi}\approx1,51~Hz
+= Frekvensen är 1,51 Hz.
+b)
+# Största farten: \(v_\text{max}=A\omega\)
+$ v_\text{max}=0,120\cdot9,50=1,14~m/s
+# I jämviktsläget är hela energin rörelseenergi: \(E=\dfrac{mv_\text{max}^2}{2}\)
+$ E=\frac{0,250\cdot1,14^2}{2}\approx0,162~J
+= Viktens totala energi är 0,162 J.
+c)
+# Den totala energin: \(E=\dfrac{mv_\text{max}^2}{2}\)
+Den största farten är \(A\omega=0,120\cdot9,50=1,14\) m/s.
+$ E=\frac{0,250\cdot1,14^2}{2}\approx0,1625~J
+# Fjäderkonstanten: \(k=m\omega^2\)
+$ k=0,250\cdot9,50^2\approx22,56~N/m
+# Rörelseenergin är resten av energin: \(E_k=E-\dfrac{ky^2}{2}\)
+$ E_k=0,1625-\frac{22,56\cdot0,0700^2}{2}\approx0,107~J
+= Rörelseenergin är 0,107 J.
+d)
+# Största accelerationen: \(a_\text{max}=A\omega^2\)
+I vändläget är avståndet till jämviktsläget lika med amplituden.
+$ a_\text{max}=0,120\cdot9,50^2\approx10,8~m/s^2
+= Accelerationen är 10,8 m/s², riktad uppåt.
+## 2.509
+? Hur skrivs hastigheten i en harmonisk svängning? Vad betyder talen 0,45 och 6,0?
+?a Vilket tal i funktionen är \(\omega\)? Hur många radianer är en hel svängning?
+?b Vilket tal i funktionen är den största hastigheten? Hur hör den ihop med amplituden?
+?c Hur får du accelerationen ur funktionen för hastigheten?
+?d Vilket samband finns mellan \(\omega\), massan och fjäderkonstanten?
+a)
+# Vinkelfrekvens: \(\omega=\dfrac{2\pi}{T}\), lös ut \(T\)
+Jämför med \(v=A\omega\cos\omega t\). Här är \(\omega=6,0\) rad/s.
+$ T=\frac{2\pi}{6,0}\approx1,05~s
+= Perioden är cirka 1,0 s.
+b)
+# Största hastigheten: \(v_\text{max}=A\omega\), lös ut \(A\)
+Jämför med \(v=A\omega\cos\omega t\). Här är \(v_\text{max}=0,45\) m/s och \(\omega=6,0\) rad/s.
+$ A=\frac{0,45}{6,0}=0,075~m
+= Amplituden är 0,075 m.
+c)
+# Accelerationen är hastighetens derivata: \(a(t)=v'(t)\)
+$ a(t)=-0,45\cdot6,0\sin(6,0t)=-2,7\sin(6,0t)
+Sinus är som minst \(-1\).
+= Den största accelerationen är 2,7 m/s².
+d)
+# Vinkelfrekvens i en fjäder: \(\omega=\sqrt{\dfrac{k}{m}}\), lös ut \(k\)
+Jämför med \(v=A\omega\cos\omega t\). Här är \(\omega=6,0\) rad/s.
+$ k=m\omega^2=0,20\cdot6,0^2=7,2~N/m
+= Fjäderkonstanten är 7,2 N/m.
+## 2.510
+? Vilken tid gäller när mätningen startar? Vilket värde har vinkeln i jämviktsläget och i det övre vändläget?
+?a Vilken tid gäller när mätningen startar?
+?b Hur får du hastigheten ur funktionen för läget?
+?c Vilken elongation har vikten i jämviktsläget? Vilken vinkel når funktionen då först?
+?d Vilket värde har sinus i det övre vändläget? Vilken vinkel når funktionen då först?
+a)
+# Sätt in \(t=0\)
+$ y(0)=0,052\sin(-1,90)\approx-0,049
+= Elongationen är −0,049 m. Vikten är alltså under jämviktsläget.
+b)
+# Hastigheten är lägets derivata: \(v(t)=y'(t)\)
+$ v(t)=0,052\cdot3,20\cos(3,20t-1,90)
+# Sätt in \(t=0\)
+$ v(0)=0,052\cdot3,20\cos(-1,90)\approx-0,054
+= Hastigheten är −0,054 m/s. Vikten är alltså på väg nedåt.
+c)
+# I jämviktsläget är \(y=0\)
+Vinkeln \(3,20t-1,90\) är \(-1,90\) från början och växer. Den når först nollstället 0.
+$ \begin{aligned}&3,20t-1,90=0\\&t=\frac{1,90}{3,20}\approx0,59\end{aligned}
+= Vikten når jämviktsläget efter 0,59 s.
+d)
+# I det övre vändläget är sinus 1
+Vinkeln \(3,20t-1,90\) är \(-1,90\) från början och växer. Den når först \(\dfrac{\pi}{2}\).
+$ \begin{aligned}&3,20t-1,90=\frac{\pi}{2}\\&t=\frac{1,90+1,571}{3,20}\approx1,08\end{aligned}
+= Vikten når det övre vändläget efter 1,1 s.
+## 2.511
+? Hur lång tid tar en svängning? Var är jämviktsläget?
+?a Hur lång tid tar en enda svängning?
+?b Hur långt är det mellan vändlägena? Var ligger jämviktsläget?
+?c Vilket samband finns mellan största farten, amplituden och perioden?
+a)
+# Perioden är tiden för en hel svängning
+$ T=\frac{24}{15}=1,6~s
+= Perioden är 1,6 s.
+b)
+# Amplituden är halva avståndet mellan vändlägena
+$ A=\frac{48-12}{2}=18~cm
+= Amplituden är 0,18 m.
+c)
+# Amplituden är halva avståndet mellan vändlägena
+$ A=\frac{48-12}{2}=18~cm
+# Vinkelfrekvens: \(\omega=\dfrac{2\pi}{T}\)
+Perioden är \(\dfrac{24}{15}=1,6\) s.
+$ \omega=\frac{2\pi}{1,6}\approx3,93~rad/s
+# Största farten: \(v_\text{max}=A\omega\)
+$ v_\text{max}=0,18\cdot3,93\approx0,71~m/s
+= Viktens största fart är cirka 0,71 m/s.
+## 2.513
+? Vilken vinkelfrekvens har svängningen? Var är farten störst, och var är accelerationen störst?
+?a Vilken vinkelfrekvens har svängningen? Vilken enhet ska amplituden ha?
+?b Vilken vinkelfrekvens har svängningen? Hur hör accelerationen ihop med avståndet från jämviktsläget?
+# Vinkelfrekvens: \(\omega=2\pi f\)
+$ \omega=2\pi\cdot0,20\approx1,26~rad/s
+a)
+# Största farten: \(v_\text{max}=A\omega\)
+$ v_\text{max}=0,15\cdot1,26\approx0,19~m/s
+= Takets största fart är cirka 0,19 m/s.
+b)
+# Största accelerationen: \(a_\text{max}=A\omega^2\)
+$ a_\text{max}=0,15\cdot1,26^2\approx0,24~m/s^2
+= Takets största acceleration är cirka 0,24 m/s².
+## 2.514
+? Vilken vinkelfrekvens har svängningen? Hur hör största accelerationen ihop med amplituden?
+?a Vilken vinkelfrekvens har svängningen? Hur hör största accelerationen ihop med amplituden?
+?b Vilket samband finns mellan största farten och största accelerationen?
+# Vinkelfrekvens: \(\omega=2\pi f\)
+$ \omega=2\pi\cdot1,3\approx8,17~rad/s
+a)
+# Största accelerationen: \(a_\text{max}=A\omega^2\), lös ut \(A\)
+$ A=\frac{0,20}{8,17^2}\approx0,0030~m
+= Amplituden är cirka 0,0030 m, alltså 3,0 mm.
+b)
+# Största accelerationen: \(a_\text{max}=v_\text{max}\cdot\omega\), lös ut \(v_\text{max}\)
+$ v_\text{max}=\frac{0,20}{8,17}\approx0,024~m/s
+= Den största farten är cirka 0,024 m/s.
+## 2.518
+? Vilka storheter bestämmer hur snabbt vikten svänger? Hur stor del av en svängning är det till det övre vändläget?
+?a Vilka två storheter bestämmer vinkelhastigheten?
+?b Hur stor del av en period är det från jämviktsläget till det övre vändläget?
+# Vinkelhastighet i en fjäder: \(\omega=\sqrt{\dfrac{k}{m}}\)
+$ \omega=\sqrt{\frac{305}{0,235}}\approx36,0~rad/s
+a)
+= Vinkelhastigheten är 36,0 rad/s.
+b)
+# Perioden: \(T=\dfrac{2\pi}{\omega}\)
+$ T=\frac{2\pi}{36,0}\approx0,1745~s
+# Från jämviktsläget till vändläget är det en fjärdedels period
+$ \frac{T}{4}=\frac{0,1745}{4}\approx0,0436~s
+= Vikten når det övre vändläget efter 0,0436 s.
+## 2.519
+? Vilken funktion beskriver en svängning som startar i jämviktsläget? När når vikten vändläget?
+?a Vilken funktion beskriver svängningen? Vilken ekvation får du när \(y=0,120\) m?
+?b När passerar vikten 0,120 m, och när når den vändläget?
+# Svängningen startar i jämviktsläget: \(y=A\sin\omega t\)
+Vinkelfrekvensen är \(\omega=\dfrac{2\pi}{1,20}\). Lös ekvationen \(y=0,120\).
+$ \begin{aligned}&0,240\sin\omega t=0,120\\&\sin\omega t=0,5\\&\omega t=\frac{\pi}{6}\end{aligned}
+$ t=\frac{\pi}{6}\cdot\frac{1,20}{2\pi}=\frac{1,20}{12}=0,100~s
+a)
+= Det tar 0,100 s.
+b)
+# Vändläget nås efter en fjärdedels period
+Elongationen 0,240 m är amplituden.
+$ \frac{T}{4}=\frac{1,20}{4}=0,300~s
+# Skillnaden mellan tiderna
+$ 0,300-0,100=0,200~s
+= Det tar 0,200 s.
+## 2.521
+? Vilket samband finns mellan frekvens, massa och fjäderkonstant? Vad har fjäderenergin blivit i jämviktsläget?
+?a Vilken vinkelfrekvens har svängningen? Hur hör den ihop med massan och fjäderkonstanten?
+?b I vilket läge är hela energin fjäderenergi? Vad har den blivit i jämviktsläget?
+# Vinkelfrekvens: \(\omega=2\pi f\)
+$ \omega=2\pi\cdot1,8\approx11,31~rad/s
+# Vinkelfrekvens i en fjäder: \(\omega=\sqrt{\dfrac{k}{m}}\), lös ut \(k\)
+$ k=m\omega^2=0,350\cdot11,31^2\approx44,8~N/m
+a)
+= Fjäderkonstanten är cirka 45 N/m.
+b)
+# Fjäderenergin i vändläget blir rörelseenergi: \(E_k=\dfrac{kA^2}{2}\)
+$ E_k=\frac{44,8\cdot0,060^2}{2}\approx0,081~J
+= Rörelseenergin är cirka 0,081 J.
+## 2.522
+? Vilka två sorters energi har föremålet i det kända läget? Vad är energin i vändläget och i jämviktsläget?
+?a Vilka två sorters energi har föremålet i det kända läget? Vilken har det i vändläget?
+?b Vilken sorts energi har föremålet i jämviktsläget? Hur stor är den totala energin?
+a)
+# Energin bevaras: \(\dfrac{kA^2}{2}=\dfrac{ky^2}{2}+\dfrac{mv^2}{2}\)
+$ A=\sqrt{y^2+\frac{mv^2}{k}}
+$ A=\sqrt{0,030^2+\frac{1,8\cdot0,64^2}{250}}\approx0,062~m
+= Amplituden är cirka 0,062 m.
+b)
+# Energin bevaras: \(\dfrac{mv_\text{max}^2}{2}=\dfrac{ky^2}{2}+\dfrac{mv^2}{2}\)
+I jämviktsläget är hela energin rörelseenergi.
+$ v_\text{max}=\sqrt{v^2+\frac{ky^2}{m}}
+$ v_\text{max}=\sqrt{0,64^2+\frac{250\cdot0,030^2}{1,8}}\approx0,73~m/s
+= Den största farten är cirka 0,73 m/s.
+## 2.523
+? Var i svängningen är farten 1,45 m/s? Hur hör den ihop med amplituden och accelerationen?
+?a Vilka två storheter bestämmer perioden för en kula i en fjäder?
+?b Var i svängningen är farten störst? Hur hör den ihop med amplituden?
+?c Vilket samband finns mellan största farten och största accelerationen?
+a)
+# Period i en fjäder: \(T=2\pi\sqrt{\dfrac{m}{k}}\)
+$ T=2\pi\sqrt{\frac{0,640}{125}}\approx0,450~s
+= Perioden är 0,450 s.
+b)
+# Vinkelfrekvens i en fjäder: \(\omega=\sqrt{\dfrac{k}{m}}\)
+$ \omega=\sqrt{\frac{125}{0,640}}\approx13,98~rad/s
+# Största farten: \(v_\text{max}=A\omega\), lös ut \(A\)
+Farten är störst i jämviktsläget, så \(v_\text{max}=1,45\) m/s.
+$ A=\frac{1,45}{13,98}\approx0,104~m
+= Amplituden är 0,104 m.
+c)
+# Vinkelfrekvens i en fjäder: \(\omega=\sqrt{\dfrac{k}{m}}\)
+$ \omega=\sqrt{\frac{125}{0,640}}\approx13,98~rad/s
+# Största accelerationen: \(a_\text{max}=A\omega^2=v_\text{max}\cdot\omega\)
+Farten är störst i jämviktsläget, så \(v_\text{max}=1,45\) m/s.
+$ a_\text{max}=1,45\cdot13,98\approx20,3~m/s^2
+= Den största accelerationen är 20,3 m/s².
+## 2.524
+? Hur många varv gör motorn på en sekund? Vilken vinkelfrekvens ger det?
+?a Hur många varv gör motorn på en sekund? Vilken vinkelfrekvens ger det?
+?b Hur många varv gör motorn på en sekund? Hur hör accelerationen ihop med avståndet från jämviktsläget?
+# Frekvensen är antalet varv per sekund
+$ f=\frac{2 400}{60}=40~Hz
+# Vinkelfrekvens: \(\omega=2\pi f\)
+$ \omega=2\pi\cdot40\approx251,3~rad/s
+a)
+# Största farten: \(v_\text{max}=A\omega\)
+$ v_\text{max}=0,0400\cdot251,3\approx10,1~m/s
+= Kolvens största fart är 10,1 m/s.
+b)
+# Största accelerationen: \(a_\text{max}=A\omega^2\)
+$ a_\text{max}=0,0400\cdot251,3^2\approx2 530~m/s^2
+= Kolvens största acceleration är 2 530 m/s².
+## 2.525
+? Vilken vinkelfrekvens har svängningen? Hur hör största accelerationen ihop med amplitud, fart och kraft?
+?a Vilken vinkelfrekvens har svängningen? Hur hör största accelerationen ihop med amplituden?
+?b Vilket samband finns mellan största farten och största accelerationen?
+?c Vilken lag ger kraften när accelerationen är känd?
+a)
+# Vinkelfrekvens: \(\omega=2\pi f\)
+$ \omega=2\pi\cdot120\approx754,0~rad/s
+# Största accelerationen: \(a_\text{max}=A\omega^2\), lös ut \(A\)
+$ A=\frac{98,2}{754,0^2}\approx0,000173~m
+= Amplituden är 0,000173 m, alltså 0,173 mm.
+b)
+# Vinkelfrekvens: \(\omega=2\pi f\)
+$ \omega=2\pi\cdot120\approx754,0~rad/s
+# Största accelerationen: \(a_\text{max}=v_\text{max}\cdot\omega\), lös ut \(v_\text{max}\)
+$ v_\text{max}=\frac{98,2}{754,0}\approx0,130~m/s
+= Radions största fart är 0,130 m/s.
+c)
+# Newtons andra lag: \(F=ma\)
+$ F=5,24\cdot98,2\approx515~N
+= Den största kraften är 515 N.
+## 2.526
+? Vilken vinkelfrekvens får du ur farten och amplituden? Hur hör den ihop med massan?
+# Största farten: \(v_\text{max}=A\omega\), lös ut \(\omega\)
+$ \omega=\frac{40}{20,0}=2,0~rad/s
+# Vinkelfrekvens i en fjäder: \(\omega=\sqrt{\dfrac{k}{m}}\), lös ut \(m\)
+$ m=\frac{k}{\omega^2}=\frac{16}{2,0^2}=4,0~kg
+= Bananerna väger 4,0 kg.
+## 2.527
+? Vilken vinkelfrekvens får du ur accelerationen och amplituden? Hur många svängningar blir det på en minut?
+# Största accelerationen: \(a_\text{max}=A\omega^2\), lös ut \(\omega\)
+Amplituden är 5,0 cm = 0,050 m.
+$ \omega=\sqrt{\frac{12}{0,050}}\approx15,49~rad/s
+# Vinkelfrekvens: \(\omega=2\pi f\), lös ut \(f\)
+$ f=\frac{15,49}{2\pi}\approx2,465~Hz
+# Vingslag på en minut
+$ 60\cdot2,465\approx148
+= Fågeln gör cirka 150 vingslag per minut.
+## 2.528
+? Vilken fart har vikten i startläget och i det nedre vändläget? Var ligger jämviktsläget?
+?a Vilken fart har vikten i startläget? Var ligger jämviktsläget?
+?b Hur mycket är fjädern förlängd i jämviktsläget? Vad vet du om krafterna där?
+?c Vilken fjäderkonstant har fjädern? Hur hör den ihop med perioden?
+a)
+# Startläget är det övre vändläget
+Vikten är stilla när den släpps. Avståndet mellan vändlägena är 20 cm, och amplituden är hälften.
+$ A=\frac{20}{2}=10~cm
+= Amplituden är 0,10 m.
+b)
+# Jämviktsläget ligger mitt emellan vändlägena
+Fjädern är då förlängd \(\dfrac{20}{2}=10\) cm = 0,10 m.
+# I jämviktsläget är krafterna lika stora: \(kx=mg\)
+$ k=\frac{0,250\cdot9,82}{0,10}\approx24,6~N/m
+= Fjäderkonstanten är cirka 25 N/m.
+c)
+# I jämviktsläget är krafterna lika stora: \(kx=mg\)
+Jämviktsläget ligger mitt emellan vändlägena. Fjädern är då förlängd 0,10 m.
+$ k=\frac{0,250\cdot9,82}{0,10}\approx24,6~N/m
+# Period i en fjäder: \(T=2\pi\sqrt{\dfrac{m}{k}}\)
+$ T=2\pi\sqrt{\frac{0,250}{24,6}}\approx0,633~s
+# Frekvens: \(f=\dfrac{1}{T}\)
+$ f=\frac{1}{0,633}\approx1,6~Hz
+= Frekvensen är cirka 1,6 Hz.
+## 2.529
+? Hur många slag gör hjärtat på en sekund? Vilken vinkelfrekvens ger det?
+?a Hur många slag gör hjärtat på en sekund? Vilken enhet ska amplituden ha?
+?b Hur många slag gör hjärtat på en sekund? Hur hör accelerationen ihop med avståndet från jämviktsläget?
+# Frekvensen är antalet slag per sekund
+$ f=\frac{66}{60}=1,1~Hz
+# Vinkelfrekvens: \(\omega=2\pi f\)
+$ \omega=2\pi\cdot1,1\approx6,91~rad/s
+a)
+# Största farten: \(v_\text{max}=A\omega\)
+$ v_\text{max}=0,0030\cdot6,91\approx0,021~m/s
+= Den största farten är cirka 0,021 m/s.
+b)
+# Största accelerationen: \(a_\text{max}=A\omega^2\)
+$ a_\text{max}=0,0030\cdot6,91^2\approx0,143~m/s^2
+= Den största accelerationen är cirka 0,14 m/s².
+## 2.530
+? Vilken kvot får du ur energisambandet när klossen skjuts iväg? Var finns den kvoten i formeln för svängningen?
+# Fjäderenergin blir rörelseenergi: \(\dfrac{kx^2}{2}=\dfrac{mv^2}{2}\)
+$ \sqrt{\frac{k}{m}}=\frac{v}{x}
+# Vinkelfrekvens i en fjäder: \(\omega=\sqrt{\dfrac{k}{m}}\)
+$ \omega=\frac{1,50}{0,0620}\approx24,19~rad/s
+# Frekvens: \(f=\dfrac{\omega}{2\pi}\)
+$ f=\frac{24,19}{2\pi}\approx3,85~Hz
+= Frekvensen är 3,85 Hz.
+## 2.531
+? Vad är lika stort i de två lägena? Vilken ekvation får du?
+# Energin är lika stor i båda lägena: \(E=\dfrac{ky^2}{2}+\dfrac{mv^2}{2}\)
+Multiplicera ekvationen med 2.
+$ \begin{aligned}&k\cdot0,12^2+0,60\cdot5,70^2=k\cdot0,23^2+0,60\cdot4,80^2\\&0,0144k+19,494=0,0529k+13,824\\&5,67=0,0385k\\&k\approx147\end{aligned}
+= Fjäderkonstanten är cirka 150 N/m.
+## 2.532
+? Vilken vinkelfrekvens har svängningen? I vilket läge är kraften störst, och i vilket är farten störst?
+?a Vilken är membranets största acceleration? Vilken lag ger kraften?
+?b I vilket läge är hela energin rörelseenergi? Hur stor är farten där?
+# Vinkelfrekvens: \(\omega=2\pi f\)
+$ \omega=2\pi\cdot2 000\approx12 570~rad/s
+a)
+# Största accelerationen: \(a_\text{max}=A\omega^2\)
+Amplituden är 0,18 mm = 0,00018 m.
+$ a_\text{max}=0,00018\cdot12 570^2\approx28 440~m/s^2
+# Newtons andra lag: \(F=ma\)
+$ F=0,0500\cdot28 440\approx1 420~N
+= Den största kraften är cirka 1 400 N.
+b)
+# Största farten: \(v_\text{max}=A\omega\)
+Amplituden är 0,18 mm = 0,00018 m.
+$ v_\text{max}=0,00018\cdot12 570\approx2,26~m/s
+# I jämviktsläget är hela energin rörelseenergi: \(E=\dfrac{mv_\text{max}^2}{2}\)
+$ E=\frac{0,0500\cdot2,26^2}{2}\approx0,13~J
+= Den mekaniska energin är cirka 0,13 J.
+## 2.533
+? Vilka två sorters energi har leksaken i det kända läget? Vad är energin i vändläget och i jämviktsläget?
+?a Vilka två sorters energi har leksaken i det kända läget?
+?b Hur stor är den totala energin? Vilken sorts energi är den i vändläget?
+?c Hur stor är den totala energin? Vilken sorts energi är den i jämviktsläget?
+# Den totala energin: \(E=\dfrac{ky^2}{2}+\dfrac{mv^2}{2}\)
+$ E=\frac{300\cdot0,0120^2}{2}+\frac{0,150\cdot0,300^2}{2}=0,02835~J
+a)
+= Den totala energin är 0,0284 J.
+b)
+# I vändläget är hela energin fjäderenergi: \(E=\dfrac{kA^2}{2}\)
+$ A=\sqrt{\frac{2E}{k}}
+$ A=\sqrt{\frac{2\cdot0,02835}{300}}\approx0,0137~m
+= Amplituden är 0,0137 m.
+c)
+# I jämviktsläget är hela energin rörelseenergi: \(E=\dfrac{mv_\text{max}^2}{2}\)
+$ v_\text{max}=\sqrt{\frac{2E}{m}}
+$ v_\text{max}=\sqrt{\frac{2\cdot0,02835}{0,150}}\approx0,615~m/s
+= Den största farten är 0,615 m/s.
+## 2.534
+? Hur stor del av energin är rörelseenergi när farten är hälften av den största? Var finns resten?
+# Rörelseenergin är en fjärdedel av den totala energin
+Rörelseenergin är proportionell mot \(v^2\), och \((\dfrac{1}{2})^2=\dfrac{1}{4}\).
+# Resten är fjäderenergi: \(\dfrac{ky^2}{2}=\dfrac{3}{4}\cdot\dfrac{kA^2}{2}\)
+$ \begin{aligned}&y^2=\frac{3A^2}{4}\\&y=\frac{\sqrt{3}\cdot A}{2}\end{aligned}
+$ y=\frac{\sqrt{3}\cdot3,00}{2}\approx2,60~cm
+= Elongationen är 0,0260 m, alltså 2,60 cm.
+## 2.535
+? Vilken fjäderkonstant har fjädern? Vilka två sorters energi har vikten i det kända ögonblicket?
+?a Vilka två sorters energi har vikten i ögonblicket? Vilken har den i vändläget?
+?b Vilken fjäderkonstant har fjädern? Vilka två sorters energi har vikten i ögonblicket?
+# Fjäderkonstanten: \(k=m(2\pi f)^2\)
+Massan är 20 g = 0,020 kg.
+$ k=0,020\cdot(2\pi\cdot2,0)^2\approx3,158~N/m
+# Den totala energin: \(E=\dfrac{ky^2}{2}+\dfrac{mv^2}{2}\)
+$ E=\frac{3,158\cdot0,050^2}{2}+\frac{0,020\cdot0,30^2}{2}\approx0,00485~J
+a)
+# I vändläget är hela energin fjäderenergi: \(E=\dfrac{kA^2}{2}\)
+$ A=\sqrt{\frac{2E}{k}}
+$ A=\sqrt{\frac{2\cdot0,00485}{3,158}}\approx0,055~m
+= Amplituden är cirka 0,055 m.
+b)
+= Den totala energin är cirka 0,0048 J.
+## 2.537
+? Hur långt dras fjädern ut av kraften? Hur är energin fördelad 5,0 cm från jämviktsläget?
+?a Hur långt dras fjädern ut av kraften?
+?b Vilka två storheter bestämmer perioden?
+?c Hur stor är amplituden? Hur är energin fördelad 5,0 cm från jämviktsläget?
+a)
+# Hookes lag: \(F=kx\), lös ut \(x\)
+Vikten släpps från vila, så startläget är ett vändläge.
+$ A=\frac{9,8}{98}=0,10~m
+= Amplituden är 0,10 m.
+b)
+# Period i en fjäder: \(T=2\pi\sqrt{\dfrac{m}{k}}\)
+$ T=2\pi\sqrt{\frac{2,0}{98}}\approx0,90~s
+= Perioden är cirka 0,90 s.
+c)
+# Amplituden: \(A=\dfrac{F}{k}\)
+$ A=\frac{9,8}{98}=0,10~m
+# Energin bevaras: \(\dfrac{kA^2}{2}=\dfrac{ky^2}{2}+\dfrac{mv^2}{2}\)
+$ v=\sqrt{\frac{k(A^2-y^2)}{m}}
+$ v=\sqrt{\frac{98(0,10^2-0,050^2)}{2,0}}\approx0,61~m/s
+= Farten är cirka 0,61 m/s.

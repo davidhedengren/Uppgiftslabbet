@@ -1,0 +1,618 @@
+## 3.44
+? Skriv först höjden \(h\) med hjälp av radien \(r\). Vilka ytor består burken av när locket saknas?
+# Volymvillkoret: \(\pi r^2h=500\)
+$ h=\frac{500}{\pi r^2}
+# Arean är botten plus mantelyta: \(A=\pi r^2+2\pi rh\)
+$ A(r)=\pi r^2+2\pi r\cdot\frac{500}{\pi r^2}=\pi r^2+\frac{1000}{r}
+# Lös \(A'(r)=0\)
+$ A'(r)=2\pi r-\frac{1000}{r^2}
+$ 2\pi r^3=1000\quad\Leftrightarrow\quad r^3=\frac{500}{\pi}
+$ r=\sqrt[3]{\frac{500}{\pi}}\approx5,42
+# Avgör om det är ett minimum: \(A''(r)\gt0\)
+$ A''(r)=2\pi+\frac{2000}{r^3}
+Andraderivatan är positiv för alla \(r\gt0\), så arean är minst här.
+# Beräkna höjden
+$ h=\frac{500}{\pi\cdot5,42^2}\approx5,42
+= Radien och höjden ska båda vara cirka 5,42 cm.
+## 3.50
+? Minimera avståndets kvadrat. Då slipper du kvadratroten, och minimum finns för samma \(x\).
+# Avståndets kvadrat med Pythagoras sats
+Avståndet är minst när dess kvadrat är minst.
+$ D(x)=(x-0)^2+(x^2-3)^2=x^4-5x^2+9
+# Lös \(D'(x)=0\)
+$ D'(x)=4x^3-10x=2x(2x^2-5)
+Derivatan är noll för \(x=0\) och \(x=\pm\sqrt{2,5}\).
+# Teckentabell
+% D x: - -\sqrt{2,5} + 0 - \sqrt{2,5} +
+Avståndet är minst för \(x=\pm\sqrt{2,5}\). Kurvan är symmetrisk, så avståndet är lika stort i båda punkterna.
+# Beräkna \(y\)-koordinaten: \(y=x^2\)
+$ y=2,5
+= Punkterna \(\left(-\sqrt{\tfrac52},\,\tfrac52\right)\) och \(\left(\sqrt{\tfrac52},\,\tfrac52\right)\) ligger närmast.
+## 3.62
+? Avståndet är \(|s_1(t)-s_2(t)|\). Jämför värdet där derivatan av skillnaden är noll med värdena i ändpunkterna.
+# Skillnaden mellan positionerna: \(h(t)=s_1(t)-s_2(t)\)
+$ h(t)=30t-(t^3-6t^2+36t)=-t^3+6t^2-6t
+Avståndet är \(|h(t)|\).
+# Lös \(h'(t)=0\)
+$ h'(t)=-3t^2+12t-6
+$ t^2-4t+2=0\quad\Rightarrow\quad t=2\pm\sqrt{4-2}=2\pm\sqrt2
+Bara \(t=2-\sqrt2\approx0,59\) ligger i intervallet.
+# Jämför avstånden
+$ |h(0)|=0
+$ |h(0,59)|\approx|-1,66|=1,66
+$ |h(3)|=|-27+54-18|=9
+= Avståndet är störst efter 3 tidsenheter och är då 9 längdenheter.
+## 3.149
+? Skriv \(h\) med hjälp av \(r\) och \(V_0\). Använd sedan villkoret från \(A'(r)=0\) i uttrycket för \(h\).
+# Volymvillkoret: \(\pi r^2h=V_0\)
+$ h=\frac{V_0}{\pi r^2}
+# Arean är botten plus mantelyta: \(A=\pi r^2+2\pi rh\)
+$ A(r)=\pi r^2+\frac{2V_0}{r}
+# Lös \(A'(r)=0\)
+$ A'(r)=2\pi r-\frac{2V_0}{r^2}
+$ 2\pi r=\frac{2V_0}{r^2}\quad\Leftrightarrow\quad\pi r^3=V_0
+# Sätt in \(V_0=\pi r^3\) i uttrycket för höjden
+$ h=\frac{V_0}{\pi r^2}=\frac{\pi r^3}{\pi r^2}=r
+# Avgör om det är ett minimum: \(A''(r)\gt0\)
+$ A''(r)=2\pi+\frac{4V_0}{r^3}
+Andraderivatan är positiv för alla \(r\gt0\). Arean är alltså minst när \(h=r\).
+= Arean är minst när \(\pi r^3=V_0\), och då är \(h=\frac{V_0}{\pi r^2}=r\).
+## 3.169
+? Hörnet på linjen har koordinaterna \((x, y)\). Skriv \(y\) med hjälp av \(x\) och sedan arean \(A(x)\).
+# Hörnet ligger på linjen \(2x+y=12\)
+$ y=12-2x
+# Arean är basen gånger höjden: \(A=xy\)
+$ A(x)=x(12-2x)=12x-2x^2,\quad 0\lt x\lt6
+# Lös \(A'(x)=0\)
+$ A'(x)=12-4x
+$ 12-4x=0\quad\Leftrightarrow\quad x=3
+Eftersom \(A''(x)=-4\lt0\) är detta ett maximum.
+# Beräkna den största arean
+$ A(3)=3\cdot(12-6)=18
+## 3.173
+? Skriv höjden med hjälp av bottenkanten \(x\). Hur många sidor har lådan, och har den lock?
+# Volymvillkoret: \(x^2h=108\)
+Bottenkanten är \(x\) dm och höjden \(h\) dm.
+$ h=\frac{108}{x^2}
+# Arean är botten plus fyra sidor: \(A=x^2+4xh\)
+$ A(x)=x^2+4x\cdot\frac{108}{x^2}=x^2+\frac{432}{x}
+# Lös \(A'(x)=0\)
+$ A'(x)=2x-\frac{432}{x^2}
+$ 2x^3=432\quad\Leftrightarrow\quad x^3=216\quad\Leftrightarrow\quad x=6
+# Avgör om det är ett minimum: \(A''(x)\gt0\)
+$ A''(x)=2+\frac{864}{x^3}
+Andraderivatan är positiv för alla \(x\gt0\), så arean är minst här.
+# Beräkna höjden
+$ h=\frac{108}{6^2}=3
+= Bottenkanten ska vara 6 dm och höjden 3 dm.
+## 3.177
+? Låt ena sidan vara \(x\). Använd att arean är 100 cm² för att skriva den andra sidan med \(x\).
+# Areavillkoret: \(xy=100\)
+$ y=\frac{100}{x}
+# Omkretsen: \(P=2x+2y\)
+$ P(x)=2x+\frac{200}{x}
+# Lös \(P'(x)=0\)
+$ P'(x)=2-\frac{200}{x^2}
+$ x^2=100
+Eftersom \(x\gt0\) är \(x=10\).
+# Avgör om det är ett minimum: \(P''(x)\gt0\)
+$ P''(x)=\frac{400}{x^3}
+Andraderivatan är positiv för alla \(x\gt0\), så omkretsen är minst här.
+# Beräkna den andra sidan
+$ y=\frac{100}{10}=10
+= Båda sidorna ska vara 10 cm. Rektangeln är alltså en kvadrat.
+## 3.181
+? Det högra övre hörnet är \((x, 12-x^2)\). Hur bred är rektangeln när den är symmetrisk kring \(y\)-axeln?
+# Bredden är \(2x\) och höjden \(12-x^2\)
+Det högra övre hörnet har \(x\)-koordinaten \(x\gt0\).
+$ A(x)=2x(12-x^2)=24x-2x^3
+# Lös \(A'(x)=0\)
+$ A'(x)=24-6x^2
+$ x^2=4
+Eftersom \(x\gt0\) är \(x=2\).
+# Avgör om det är ett maximum: \(A''(x)\lt0\)
+$ A''(2)=-12\cdot2=-24
+# Beräkna måtten och arean
+Bredden är \(2\cdot2=4\) och höjden \(12-2^2=8\).
+$ A(2)=4\cdot8=32
+## 3.185
+? Kalla volymen \(V\) och skriv \(h\) med hjälp av \(r\). Burken har både lock och botten.
+# Volymvillkoret: \(\pi r^2h=V\)
+$ h=\frac{V}{\pi r^2}
+# Arean är två cirklar plus mantelyta: \(A=2\pi r^2+2\pi rh\)
+$ A(r)=2\pi r^2+\frac{2V}{r}
+# Lös \(A'(r)=0\)
+$ A'(r)=4\pi r-\frac{2V}{r^2}
+$ 4\pi r^3=2V\quad\Leftrightarrow\quad V=2\pi r^3
+# Sätt in \(V=2\pi r^3\) i uttrycket för höjden
+$ h=\frac{2\pi r^3}{\pi r^2}=2r
+# Avgör om det är ett minimum: \(A''(r)\gt0\)
+$ A''(r)=4\pi+\frac{4V}{r^3}
+Andraderivatan är positiv för alla \(r\gt0\), så arean är minst här.
+= Höjden är lika med diametern, \(h=2r\).
+## 3.189
+? Låt ena sidan vara \(x\). Vad blir den andra sidan när omkretsen är \(4a\)?
+# Omkretsvillkoret: \(2x+2y=4a\)
+$ y=2a-x
+# Arean: \(A=xy\)
+$ A(x)=x(2a-x)=2ax-x^2
+# Lös \(A'(x)=0\)
+$ A'(x)=2a-2x
+$ 2a-2x=0\quad\Leftrightarrow\quad x=a
+Eftersom \(A''(x)=-2\lt0\) är detta ett maximum för alla \(a\gt0\).
+# Beräkna den andra sidan och arean
+$ y=2a-a=a
+Båda sidorna är \(a\), så rektangeln är en kvadrat.
+$ A(a)=a\cdot a=a^2
+## 3.193
+? Låt \(x\) meter gå till kvadraten. Vad blir kvadratens sida och cirkelns radie?
+# Kvadratens area: sidan är \(\frac{x}{4}\)
+Låt \(x\) meter av tråden gå till kvadraten.
+$ \left(\frac{x}{4}\right)^2=\frac{x^2}{16}
+# Cirkelns area: omkretsen \(20-x=2\pi r\)
+$ r=\frac{20-x}{2\pi}
+$ \pi r^2=\frac{(20-x)^2}{4\pi}
+# Den totala arean
+$ A(x)=\frac{x^2}{16}+\frac{(20-x)^2}{4\pi}=\frac{x^2}{16}+\frac{400-40x+x^2}{4\pi}
+# Lös \(A'(x)=0\)
+$ A'(x)=\frac{x}{8}+\frac{2x-40}{4\pi}=\frac{x}{8}-\frac{20-x}{2\pi}
+$ \pi x=4(20-x)\quad\Leftrightarrow\quad x=\frac{80}{\pi+4}\approx11,2
+# Avgör om det är ett minimum: \(A''(x)\gt0\)
+$ A''(x)=\frac18+\frac{1}{2\pi}
+Andraderivatan är positiv, så arean är minst här. Till cirkeln blir det \(20-11,2=8,8\) m.
+= Cirka 11,2 m till kvadraten (exakt \(\frac{80}{\pi+4}\) m) och resten, cirka 8,8 m, till cirkeln.
+## 3.242
+? Lös ut \(y\) ur linjens ekvation och skriv arean som \(A(x)=xy\).
+# Hörnet ligger på linjen \(3x+2y=24\)
+$ y=12-1,5x
+# Arean är basen gånger höjden: \(A=xy\)
+$ A(x)=x(12-1,5x)=12x-1,5x^2
+# Lös \(A'(x)=0\)
+$ A'(x)=12-3x
+$ 12-3x=0\quad\Leftrightarrow\quad x=4
+Eftersom \(A''(x)=-3\lt0\) är detta ett maximum.
+# Beräkna den andra sidan och arean
+$ y=12-1,5\cdot4=6
+$ A(4)=4\cdot6=24
+= Sidlängderna är 4 och 6 längdenheter. Den största arean är 24 areaenheter.
+## 3.243
+? Derivatan har nollställena 1 och 3. Skriv den i faktorform och jämför koefficienterna.
+# Derivera
+$ f'(x)=3x^2+2ax+b
+# Faktorform: \(f'(x)=3(x-1)(x-3)\)
+Derivatan har nollställena 1 och 3, och koefficienten framför \(x^2\) är 3.
+$ 3(x-1)(x-3)=3x^2-12x+9
+# Jämför koefficienterna
+$ 2a=-12\quad\Leftrightarrow\quad a=-6
+$ b=9
+# Teckentabell
+% + 1 - 3 +
+## 3.250
+? Vilka värden på \(x\) ger positiva längder? Lös sedan \(A'(x)=0\).
+# Möjliga värden på \(x\): arean måste vara positiv
+$ A(x)=x(8-3x)\gt0
+Då måste \(x\gt0\) och \(8-3x\gt0\), alltså \(0\lt x\lt\frac83\).
+# Lös \(A'(x)=0\)
+$ A'(x)=8-6x
+$ 8-6x=0\quad\Leftrightarrow\quad x=\frac43
+Värdet ligger i intervallet. Eftersom \(A''(x)=-6\lt0\) är detta ett maximum.
+# Beräkna den största arean
+$ A\left(\frac43\right)=8\cdot\frac43-3\cdot\frac{16}{9}=\frac{16}{3}\approx5,33
+= Den största arean är \(\frac{16}{3}\approx5,33\) m². Möjliga värden är \(0\lt x\lt\frac83\) (meter).
+## 3.254
+? Skriv \(s\) och höjden med hjälp av basen \(b\). Maximera areans kvadrat, så slipper du kvadratroten.
+# Omkretsvillkoret: \(b+2s=30\)
+$ s=15-\frac{b}{2}
+# Höjden med Pythagoras sats: \(h^2=s^2-\left(\frac{b}{2}\right)^2\)
+$ h^2=\left(15-\frac{b}{2}\right)^2-\frac{b^2}{4}=225-15b
+# Areans kvadrat: \(A^2=\frac{b^2h^2}{4}\)
+Arean är störst när dess kvadrat är störst.
+$ F(b)=\frac{b^2(225-15b)}{4}=\frac{225b^2-15b^3}{4}
+# Lös \(F'(b)=0\)
+$ F'(b)=\frac{450b-45b^2}{4}=\frac{45b(10-b)}{4}
+Eftersom \(b\gt0\) är \(b=10\). Derivatan går där från + till −, så det är ett maximum.
+# Beräkna den största arean
+$ s=15-\frac{10}{2}=10
+Triangeln är alltså liksidig.
+$ h=\sqrt{225-150}=\sqrt{75}=5\sqrt3
+$ A=\frac{10\cdot5\sqrt3}{2}=25\sqrt3\approx43,3
+= Den största arean är \(25\sqrt3\approx43,3\) cm².
+## 3.274
+? Skriv höjden med hjälp av bottenkanten \(x\). Räkna sedan ut kostnaden för botten, lock och sidor var för sig.
+# Volymvillkoret: \(x^2h=250\)
+Bottenkanten är \(x\) cm och höjden \(h\) cm.
+$ h=\frac{250}{x^2}
+# Kostnaden för botten, lock och fyra sidor
+$ K=1,20x^2+0,40x^2+0,40\cdot4xh=1,60x^2+1,60xh
+$ K(x)=1,60x^2+\frac{400}{x}
+# Lös \(K'(x)=0\)
+$ K'(x)=3,20x-\frac{400}{x^2}
+$ 3,20x^3=400\quad\Leftrightarrow\quad x^3=125\quad\Leftrightarrow\quad x=5
+# Avgör om det är ett minimum: \(K''(x)\gt0\)
+$ K''(x)=3,20+\frac{800}{x^3}
+Andraderivatan är positiv för alla \(x\gt0\), så kostnaden är minst här.
+# Beräkna höjden och kostnaden
+$ h=\frac{250}{5^2}=10
+$ K(5)=1,60\cdot25+\frac{400}{5}=120
+= Bottenkanten ska vara 5 cm och höjden 10 cm. Den minsta kostnaden är 120 kr.
+## 3.298
+? Hur många stängselsträckor har längden \(x\) och hur många har längden \(y\)?
+# Stängselvillkoret: \(4x+2y=48\)
+Två yttersidor och två inre stängsel har längden \(x\). Två sidor har längden \(y\).
+$ y=24-2x
+# Arean: \(A=xy\)
+$ A(x)=x(24-2x)=24x-2x^2
+# Lös \(A'(x)=0\)
+$ A'(x)=24-4x
+$ 24-4x=0\quad\Leftrightarrow\quad x=6
+Eftersom \(A''(x)=-4\lt0\) är detta ett maximum.
+# Beräkna den andra sidan
+$ y=24-2\cdot6=12
+= Rektangeln ska vara 6 m × 12 m. De inre stängslen är 6 m långa.
+## 3.299
+? Låt den tryckta ytans bredd vara \(x\). Lägg till marginalerna på båda sidor av varje mått.
+# Tryckytan: \(x\cdot\text{höjden}=300\)
+Den tryckta ytans bredd är \(x\) cm. Då är höjden \(\frac{300}{x}\) cm.
+# Affischens area med marginaler
+Bredden ökar med \(2\cdot2=4\) cm och höjden med \(2\cdot4=8\) cm.
+$ A(x)=(x+4)\left(\frac{300}{x}+8\right)=332+8x+\frac{1200}{x}
+# Lös \(A'(x)=0\)
+$ A'(x)=8-\frac{1200}{x^2}
+$ x^2=150
+Eftersom \(x\gt0\) är \(x=\sqrt{150}=5\sqrt6\approx12,2\).
+# Avgör om det är ett minimum: \(A''(x)\gt0\)
+$ A''(x)=\frac{2400}{x^3}
+Andraderivatan är positiv för alla \(x\gt0\), så arean är minst här.
+# Beräkna den minsta arean
+$ A(5\sqrt6)=332+40\sqrt6+40\sqrt6=332+80\sqrt6\approx528
+## 3.300
+? Lådans höjd är \(x\). Hur mycket kortare blir varje bottenkant när två hörn klipps bort?
+# Volymen är bottenarean gånger höjden
+Bottenkanterna blir \(30-2x\) och \(20-2x\), och höjden blir \(x\).
+$ V(x)=x(30-2x)(20-2x)=4x^3-100x^2+600x
+Den kortare bottenkanten måste vara positiv, så \(0\lt x\lt10\).
+# Lös \(V'(x)=0\)
+$ V'(x)=12x^2-200x+600
+$ x^2-\frac{50}{3}x+50=0
+$ x=\frac{25}{3}\pm\sqrt{\frac{625}{9}-50}=\frac{25}{3}\pm\sqrt{\frac{175}{9}}
+Det ger \(x\approx3,92\) och \(x\approx12,7\). Bara \(x\approx3,92\) ligger i intervallet.
+# Avgör om det är ett maximum: \(V''(x)=24x-200\)
+$ V''(3,92)=24\cdot3,92-200\approx-106
+Andraderivatan är negativ, så volymen är störst här.
+# Beräkna den största volymen
+$ V(3,92)\approx1056
+= Den största volymen är cirka 1056 cm³, när \(x\approx3,92\) cm.
+## 3.301
+? Två halvcirklar bildar en hel cirkel. Skriv den raka längden med hjälp av radien \(r\).
+# Omkretsvillkoret: \(2L+2\pi r=100\)
+Halvcirklarnas radie är \(r\) och raksträckans längd är \(L\).
+$ L=50-\pi r
+# Rektangelns area: bredden är \(2r\)
+$ A(r)=2r(50-\pi r)=100r-2\pi r^2
+# Lös \(A'(r)=0\)
+$ A'(r)=100-4\pi r
+$ 100-4\pi r=0\quad\Leftrightarrow\quad r=\frac{25}{\pi}
+Eftersom \(A''(r)=-4\pi\lt0\) är detta ett maximum.
+# Beräkna måtten
+$ L=50-\pi\cdot\frac{25}{\pi}=25
+$ 2r=\frac{50}{\pi}\approx15,9
+= Den rektangulära delen ska vara 25 m lång och \(\frac{50}{\pi}\approx15,9\) m bred.
+## 3.302
+? Lös ut höjden ur volymvillkoret. Vilka ytor består cylindern av när locket saknas?
+# Volymvillkoret: \(\pi r^2h=500\pi\)
+$ h=\frac{500}{r^2}
+# Arean är botten plus mantelyta: \(A=\pi r^2+2\pi rh\)
+$ A(r)=\pi r^2+\frac{1000\pi}{r}
+# Lös \(A'(r)=0\)
+$ A'(r)=2\pi r-\frac{1000\pi}{r^2}
+$ 2r^3=1000\quad\Leftrightarrow\quad r^3=500
+$ r=\sqrt[3]{500}\approx7,94
+# Avgör om det är ett minimum: \(A''(r)\gt0\)
+$ A''(r)=2\pi+\frac{2000\pi}{r^3}
+Andraderivatan är positiv för alla \(r\gt0\), så arean är minst här.
+# Beräkna höjden: \(500=r^3\)
+$ h=\frac{500}{r^2}=\frac{r^3}{r^2}=r
+## 3.304
+? En punkt på kurvan är \((x, x^2+1)\). Minimera avståndets kvadrat, så slipper du kvadratroten.
+# Avståndets kvadrat med Pythagoras sats
+Avståndet är minst när dess kvadrat är minst.
+$ D(x)=x^2+(x^2+1-3)^2=x^4-3x^2+4
+# Lös \(D'(x)=0\)
+$ D'(x)=4x^3-6x=2x(2x^2-3)
+Derivatan är noll för \(x=0\) och \(x=\pm\sqrt{1,5}\).
+# Teckentabell
+% D x: - -\sqrt{1,5} + 0 - \sqrt{1,5} +
+Avståndet är minst för \(x=\pm\sqrt{1,5}\).
+# Beräkna \(y\)-koordinaten: \(y=x^2+1\)
+$ y=1,5+1=2,5
+= Punkterna \(\left(-\sqrt{\tfrac32},\,\tfrac52\right)\) och \(\left(\sqrt{\tfrac32},\,\tfrac52\right)\) ligger närmast.
+## 3.394
+? Låt \(x\) cm gå till kvadraten. Vad blir kvadratens sida och cirkelns radie?
+# Kvadratens area: sidan är \(\frac{x}{4}\)
+Låt \(x\) cm av tråden gå till kvadraten.
+$ \left(\frac{x}{4}\right)^2=\frac{x^2}{16}
+# Cirkelns area: omkretsen \(80-x=2\pi r\)
+$ r=\frac{80-x}{2\pi}
+$ \pi r^2=\frac{(80-x)^2}{4\pi}
+# Den totala arean
+$ A(x)=\frac{x^2}{16}+\frac{x^2-160x+6400}{4\pi}
+# Lös \(A'(x)=0\)
+$ A'(x)=\frac{x}{8}+\frac{2x-160}{4\pi}=\frac{x}{8}-\frac{80-x}{2\pi}
+$ \pi x=4(80-x)\quad\Leftrightarrow\quad x=\frac{320}{\pi+4}\approx44,8
+# Avgör om det är ett minimum: \(A''(x)\gt0\)
+$ A''(x)=\frac18+\frac{1}{2\pi}
+Andraderivatan är positiv, så arean är minst här. Till cirkeln blir det \(80-44,8=35,2\) cm.
+= Cirka 44,8 cm till kvadraten och 35,2 cm till cirkeln.
+## 3.396
+? Skriv den ena sidan med hjälp av den andra. Räkna sedan hur många stängselsträckor som har varje längd.
+# Areavillkoret: \(xy=400\)
+Kortsidan är \(x\) och långsidan \(y\).
+$ y=\frac{400}{x}
+# Stängslets längd: \(L=4x+2y\)
+Två yttersidor och två inre stängsel har längden \(x\). Två sidor har längden \(y\).
+$ L(x)=4x+\frac{800}{x}
+# Lös \(L'(x)=0\)
+$ L'(x)=4-\frac{800}{x^2}
+$ x^2=200
+Eftersom \(x\gt0\) är \(x=\sqrt{200}=10\sqrt2\approx14,1\).
+# Avgör om det är ett minimum: \(L''(x)\gt0\)
+$ L''(x)=\frac{1600}{x^3}
+Andraderivatan är positiv för alla \(x\gt0\), så längden är minst här.
+# Beräkna den andra sidan
+$ y=\frac{400}{10\sqrt2}=20\sqrt2\approx28,3
+= Rektangeln ska vara \(10\sqrt2\) m × \(20\sqrt2\) m, alltså cirka 14,1 m × 28,3 m.
+## 3.402
+? En punkt på parabeln är \((x, x^2)\). Minimera avståndets kvadrat, så slipper du kvadratroten.
+# Avståndets kvadrat med Pythagoras sats
+Avståndet är minst när dess kvadrat är minst.
+$ D(x)=x^2+(x^2-3)^2=x^4-5x^2+9
+# Lös \(D'(x)=0\)
+$ D'(x)=4x^3-10x=2x(2x^2-5)
+Derivatan är noll för \(x=0\) och \(x=\pm\sqrt{2,5}\).
+# Jämför värdena
+$ D(0)=9
+$ D(\pm\sqrt{2,5})=2,5^2-5\cdot2,5+9=2,75
+Avståndet är minst för \(x=\pm\sqrt{2,5}\). Då är \(y=x^2=2,5\).
+= \(\left(-\sqrt{\tfrac52},\,\tfrac52\right)\) och \(\left(\sqrt{\tfrac52},\,\tfrac52\right)\).
+## 3.404
+? Skriv höjden med hjälp av bottenkanten \(x\). Räkna sedan ut kostnaden för botten, lock och sidor var för sig.
+# Volymvillkoret: \(x^2h=1200\)
+Bottenkanten är \(x\) cm och höjden \(h\) cm.
+$ h=\frac{1200}{x^2}
+# Kostnaden för botten, lock och fyra sidor
+$ K=1,20x^2+0,40x^2+0,40\cdot4xh=1,60x^2+1,60xh
+$ K(x)=1,60x^2+\frac{1920}{x}
+# Lös \(K'(x)=0\)
+$ K'(x)=3,20x-\frac{1920}{x^2}
+$ 3,20x^3=1920\quad\Leftrightarrow\quad x^3=600
+$ x=\sqrt[3]{600}\approx8,43
+# Avgör om det är ett minimum: \(K''(x)\gt0\)
+$ K''(x)=3,20+\frac{3840}{x^3}
+Andraderivatan är positiv för alla \(x\gt0\), så kostnaden är minst här.
+# Beräkna höjden
+$ h=\frac{1200}{8,434^2}\approx16,87
+= Bottenkanten ska vara cirka 8,43 cm och höjden cirka 16,87 cm.
+## 3.407
+? Skriv höjden med hjälp av bottenkanten \(x\). Lådan har botten och fyra sidor men inget lock.
+# Volymvillkoret: \(x^2h=864\)
+Bottenkanten är \(x\) cm och höjden \(h\) cm.
+$ h=\frac{864}{x^2}
+# Arean är botten plus fyra sidor: \(A=x^2+4xh\)
+$ A(x)=x^2+\frac{3456}{x}
+# Lös \(A'(x)=0\)
+$ A'(x)=2x-\frac{3456}{x^2}
+$ 2x^3=3456\quad\Leftrightarrow\quad x^3=1728\quad\Leftrightarrow\quad x=12
+# Avgör om det är ett minimum: \(A''(x)\gt0\)
+$ A''(x)=2+\frac{6912}{x^3}
+Andraderivatan är positiv för alla \(x\gt0\), så arean är minst här.
+# Beräkna höjden
+$ h=\frac{864}{12^2}=6
+= Bottenkanten ska vara 12 cm och höjden 6 cm.
+## 3.442
+? Vad blir höjden när basytans sida är \(x\)? En pyramids volym är en tredjedel av basytan gånger höjden.
+a)
+? Vad blir höjden när basytans sida är \(x\)? En pyramids volym är en tredjedel av basytan gånger höjden.
+# Pyramidens volym: \(V=\frac{Bh}{3}\)
+Basytan är \(B=x^2\) och höjden \(h=24-x\).
+$ V(x)=\frac{x^2(24-x)}{3}
+Både sidan och höjden måste vara positiva, så \(0\lt x\lt24\).
+= \(V(x)=\frac{x^2(24-x)}{3}\), \(0\lt x\lt24\).
+b)
+? Utveckla parentesen i \(V(x)\) innan du deriverar.
+# Lös \(V'(x)=0\)
+$ V(x)=8x^2-\frac{x^3}{3}
+$ V'(x)=16x-x^2=x(16-x)
+Eftersom \(x\gt0\) är \(x=16\).
+# Undersök tecknet på båda sidor
+$ V'(10)=10\cdot6=60\gt0
+$ V'(20)=20\cdot(-4)=-80\lt0
+Från + till − ger ett maximum.
+# Beräkna den största volymen
+$ V(16)=\frac{16^2\cdot8}{3}=\frac{2048}{3}\approx683
+= Den största volymen är \(\frac{2048}{3}\approx683\) cm³.
+## 3.443
+? Glashöjden är konstant. Då räcker det att minimera glasets totala längd \(2x+y\).
+# Areavillkoret: \(xy=24\)
+$ y=\frac{24}{x}
+# Glasarean är höjden gånger längden: \(0,7(2x+y)\)
+$ G(x)=0,7\left(2x+\frac{24}{x}\right)=1,4x+\frac{16,8}{x}
+# Lös \(G'(x)=0\)
+$ G'(x)=1,4-\frac{16,8}{x^2}
+$ x^2=12
+Eftersom \(x\gt0\) är \(x=\sqrt{12}=2\sqrt3\approx3,46\).
+# Avgör om det är ett minimum: \(G''(x)\gt0\)
+$ G''(x)=\frac{33,6}{x^3}
+Andraderivatan är positiv för alla \(x\gt0\), så glasarean är minst här.
+# Beräkna \(y\)
+$ y=\frac{24}{2\sqrt3}=4\sqrt3\approx6,93
+## 3.446
+? Radien, höjden och mantellängden bildar en rätvinklig triangel. Skriv \(r^2\) med hjälp av \(h\).
+# Pythagoras sats: \(r^2+h^2=18^2\)
+$ r^2=324-h^2
+# Konens volym: \(V=\frac{\pi r^2h}{3}\)
+$ V(h)=\frac{\pi(324-h^2)h}{3}=108\pi h-\frac{\pi h^3}{3}
+# Lös \(V'(h)=0\)
+$ V'(h)=108\pi-\pi h^2
+$ h^2=108
+Eftersom \(h\gt0\) är \(h=\sqrt{108}=6\sqrt3\approx10,4\).
+# Avgör om det är ett maximum: \(V''(h)\lt0\)
+$ V''(h)=-2\pi h
+Andraderivatan är negativ för alla \(h\gt0\), så volymen är störst här.
+# Beräkna den största volymen
+$ r^2=324-108=216
+$ V=\frac{\pi\cdot216\cdot6\sqrt3}{3}=432\sqrt3\,\pi\approx2351
+= Den största volymen är \(432\sqrt3\,\pi\approx2351\) cm³.
+## 3.516
+? Det finns en skiljevägg mellan rutorna. Hur många stängselsträckor har längden \(x\)?
+# Stängselvillkoret: \(3x+y=96\)
+Djupet är \(x\) och den totala bredden \(y\). Två yttersidor och en skiljevägg har längden \(x\).
+$ y=96-3x
+# Arean: \(A=xy\)
+$ A(x)=x(96-3x)=96x-3x^2
+# Lös \(A'(x)=0\)
+$ A'(x)=96-6x
+$ 96-6x=0\quad\Leftrightarrow\quad x=16
+Eftersom \(A''(x)=-6\lt0\) är detta ett maximum.
+# Beräkna bredden
+$ y=96-3\cdot16=48
+= Djupet ska vara 16 m och bredden längs muren 48 m.
+## 3.517
+? Lös ut höjden ur volymvillkoret. Vilka ytor består cylindern av när locket saknas?
+# Volymvillkoret: \(\pi r^2h=1000\)
+$ h=\frac{1000}{\pi r^2}
+# Arean är botten plus mantelyta: \(A=\pi r^2+2\pi rh\)
+$ A(r)=\pi r^2+\frac{2000}{r}
+# Lös \(A'(r)=0\)
+$ A'(r)=2\pi r-\frac{2000}{r^2}
+$ 2\pi r^3=2000\quad\Leftrightarrow\quad r^3=\frac{1000}{\pi}
+$ r=\sqrt[3]{\frac{1000}{\pi}}\approx6,83
+# Avgör om det är ett minimum: \(A''(r)\gt0\)
+$ A''(r)=2\pi+\frac{4000}{r^3}
+Andraderivatan är positiv för alla \(r\gt0\), så arean är minst här.
+# Beräkna höjden
+$ h=\frac{1000}{\pi\cdot6,83^2}\approx6,83
+= Radien och höjden ska båda vara cirka 6,83 cm.
+## 3.524
+? Låt ett hörn vara \((x, y)\) och lös ut \(y^2\) ur ellipsens ekvation. Maximera areans kvadrat.
+# Arean är bredden gånger höjden: \(A=2x\cdot2y\)
+Hörnet i första kvadranten är \((x, y)\).
+$ A=4xy
+# Lös ut \(y^2\) ur ellipsens ekvation
+$ y^2=9\left(1-\frac{x^2}{16}\right)=9-\frac{9x^2}{16}
+# Areans kvadrat: \(A^2=16x^2y^2\)
+Arean är störst när dess kvadrat är störst.
+$ F(x)=16x^2\left(9-\frac{9x^2}{16}\right)=144x^2-9x^4
+# Lös \(F'(x)=0\)
+$ F'(x)=288x-36x^3=36x(8-x^2)
+Eftersom \(x\gt0\) är \(x=\sqrt8=2\sqrt2\). Derivatan går där från + till −, så det är ett maximum.
+# Beräkna måtten
+$ y^2=9-\frac{9\cdot8}{16}=4,5
+$ y=\sqrt{4,5}=\frac{3\sqrt2}{2}
+Bredden är \(2x=4\sqrt2\) och höjden \(2y=3\sqrt2\).
+= Bredden ska vara \(4\sqrt2\approx5,66\) och höjden \(3\sqrt2\approx4,24\) längdenheter.
+## 3.528
+? Låt halvcirkelns radie vara \(r\). Då är bredden \(2r\). Skriv höjden med hjälp av \(r\).
+# Omkretsvillkoret: \(2h+2r+\pi r=8\)
+Halvcirkelns radie är \(r\) och rektangelns höjd \(h\). Fönstrets bredd är \(2r\).
+$ h=4-r-\frac{\pi r}{2}
+# Arean är rektangel plus halvcirkel: \(A=2rh+\frac{\pi r^2}{2}\)
+$ A(r)=8r-2r^2-\pi r^2+\frac{\pi r^2}{2}=8r-\left(2+\frac{\pi}{2}\right)r^2
+# Lös \(A'(r)=0\)
+$ A'(r)=8-(4+\pi)r
+$ r=\frac{8}{4+\pi}\approx1,120
+Eftersom \(A''(r)=-(4+\pi)\lt0\) är detta ett maximum.
+# Beräkna bredden och höjden
+$ 2r=2\cdot1,120=2,24
+$ h=4-1,120-\frac{\pi\cdot1,120}{2}\approx1,12
+= Bredden ska vara cirka 2,24 m och rektangeldelens höjd cirka 1,12 m.
+## 3.558
+? Bredden är \(2x\). Höjden får du ur parabelns ekvation.
+# Bredden är \(2x\) och höjden \(9-x^2\)
+Det högra övre hörnet har \(x\)-koordinaten \(x\gt0\).
+$ A(x)=2x(9-x^2)=18x-2x^3
+# Lös \(A'(x)=0\)
+$ A'(x)=18-6x^2
+$ x^2=3
+Eftersom \(x\gt0\) är \(x=\sqrt3\).
+# Avgör om det är ett maximum: \(A''(x)\lt0\)
+$ A''(x)=-12x
+Andraderivatan är negativ för alla \(x\gt0\), så arean är störst här.
+# Beräkna den största arean
+$ A(\sqrt3)=2\sqrt3\cdot(9-3)=12\sqrt3\approx20,8
+= Den största arean är \(12\sqrt3\approx20,8\) areaenheter.
+## 3.567
+? Låt de två lika sidorna vara \(x\). Hur mycket stängsel finns kvar till den tredje sidan?
+# Stängselvillkoret: \(2x+y=90\)
+De två sidorna ut från muren är \(x\) meter. Sidan längs muren är \(y\) meter.
+$ y=90-2x
+# Arean: \(A=xy\)
+$ A(x)=x(90-2x)=90x-2x^2
+# Lös \(A'(x)=0\)
+$ A'(x)=90-4x
+$ 90-4x=0\quad\Leftrightarrow\quad x=22,5
+Eftersom \(A''(x)=-4\lt0\) är detta ett maximum.
+# Beräkna den största arean
+$ y=90-2\cdot22,5=45
+$ A=22,5\cdot45=1012,5
+= Den största arean är 1012,5 m².
+## 3.569
+? Skriv den andra sidan med hjälp av \(x\). Minimera diagonalens kvadrat, så slipper du kvadratroten.
+# Omkretsvillkoret: \(2x+2y=64\)
+$ y=32-x
+# Diagonalens kvadrat med Pythagoras sats: \(d^2=x^2+y^2\)
+Diagonalen är minst när dess kvadrat är minst.
+$ D(x)=x^2+(32-x)^2=2x^2-64x+1024
+# Lös \(D'(x)=0\)
+$ D'(x)=4x-64
+$ 4x-64=0\quad\Leftrightarrow\quad x=16
+Eftersom \(D''(x)=4\gt0\) är detta ett minimum.
+# Beräkna diagonalen
+$ y=32-16=16
+$ d=\sqrt{16^2+16^2}=16\sqrt2\approx22,6
+= Den minsta diagonalen är \(16\sqrt2\approx22,6\) cm.
+## 3.573
+? Låt tryckytans bredd vara \(x\). Lägg till marginalerna på båda sidor av varje mått.
+# Tryckytan: \(x\cdot\text{höjden}=600\)
+Tryckytans bredd är \(x\) cm. Då är höjden \(\frac{600}{x}\) cm.
+# Affischens area med marginaler
+Bredden ökar med \(2\cdot3=6\) cm och höjden med \(2\cdot5=10\) cm.
+$ A(x)=(x+6)\left(\frac{600}{x}+10\right)=660+10x+\frac{3600}{x}
+# Lös \(A'(x)=0\)
+$ A'(x)=10-\frac{3600}{x^2}
+$ x^2=360
+Eftersom \(x\gt0\) är \(x=\sqrt{360}=6\sqrt{10}\approx19,0\).
+# Avgör om det är ett minimum: \(A''(x)\gt0\)
+$ A''(x)=\frac{7200}{x^3}
+Andraderivatan är positiv för alla \(x\gt0\), så arean är minst här.
+# Beräkna den minsta arean
+$ A(6\sqrt{10})=660+60\sqrt{10}+60\sqrt{10}=660+120\sqrt{10}\approx1039,5
+= Den minsta arean är cirka 1039,5 cm² (exakt \(660+120\sqrt{10}\) cm²).
+## 3.574
+? Hur många stängselsträckor har samma längd som mellanväggen? Skriv den andra sidan med hjälp av \(x\).
+# Stängselvillkoret: \(3x+2y=150\)
+Mellanväggen och två yttersidor har längden \(x\). Två sidor har längden \(y\).
+$ y=75-1,5x
+# Arean: \(A=xy\)
+$ A(x)=x(75-1,5x)=75x-1,5x^2
+# Lös \(A'(x)=0\)
+$ A'(x)=75-3x
+$ 75-3x=0\quad\Leftrightarrow\quad x=25
+Eftersom \(A''(x)=-3\lt0\) är detta ett maximum.
+# Beräkna den största arean
+$ y=75-1,5\cdot25=37,5
+$ A=25\cdot37,5=937,5
+= Den största arean är 937,5 m².
+## 3.782
+? Tre fack bredvid varandra. Hur många stängselsträckor går ut från väggen?
+# Stängselvillkoret: \(4x+y=84\)
+Djupet är \(x\) och bredden längs väggen \(y\). Två yttersidor och två skiljeväggar har längden \(x\).
+$ y=84-4x
+# Arean: \(A=xy\)
+$ A(x)=x(84-4x)=84x-4x^2
+# Lös \(A'(x)=0\)
+$ A'(x)=84-8x
+$ 84-8x=0\quad\Leftrightarrow\quad x=10,5
+Eftersom \(A''(x)=-8\lt0\) är detta ett maximum.
+# Beräkna bredden
+$ y=84-4\cdot10,5=42
+= Djupet ska vara 10,5 m och bredden längs väggen 42 m.

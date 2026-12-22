@@ -1,0 +1,1584 @@
+## 7.1
+? Värmepumpen ger mer värme än den elenergi den använder. Varifrån kommer resten?
+a)
+# Värmefaktor: \(E_\text{el}=\frac{E_\text{värme}}{\text{värmefaktorn}}\)
+Pumpen ger 3,5 gånger så mycket värme som den använder el.
+$ E_\text{el}=\frac{15 000}{3,5}\approx4286~kWh
+= Cirka 4 290 kWh per år.
+b)
+# Sparad el
+Elvärme skulle använda 15 000 kWh.
+$ 15 000-4286=10 714~kWh
+# Sparad kostnad: elenergin gånger elpriset
+$ 10 714\cdot2,50\approx26 800~kr
+= Cirka 26 800 kr per år.
+c)
+# Energin bevaras
+Pumpen flyttar värme från luften, marken eller vattnet utanför huset. Huset får både den värmen och elenergin. Energi skapas alltså inte.
+
+## 7.64
+? Hur mycket ökar temperaturen?
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+Temperaturen ökar med 30 − 15 = 15 K.
+$ E=4180\cdot0,40\cdot15=25 080~J
+= 25,1 kJ.
+
+## 7.2
+? Hur stor är temperaturskillnaden mellan inne och ute?
+a)
+# Värmeeffekt: \(P=UA\Delta T\)
+Temperaturskillnaden är 20 − 2 = 18 K.
+Väggarna:
+$ P_1=0,25\cdot95\cdot18=427,5~W
+Fönstren:
+$ P_2=1,2\cdot18\cdot18=388,8~W
+= Cirka 428 W genom väggarna och 389 W genom fönstren.
+b)
+# Total effekt
+$ P=427,5+388,8=816,3~W
+# Energi: \(E=Pt\)
+Tiden är 210 · 24 = 5 040 h och effekten 0,8163 kW.
+$ E=0,8163\cdot5040\approx4114~kWh
+= Cirka 4 110 kWh.
+c)
+# Fönstrens andel
+Tiden är densamma för väggar och fönster, så det räcker att jämföra effekterna.
+$ \frac{388,8}{816,3}\approx0,476
+= 47,6 %.
+d)
+# Minskad effekt: \(\Delta P=\Delta U\cdot A\Delta T\)
+$ \Delta P=(1,2-0,9)\cdot18\cdot18=97,2~W
+# Sparad energi: \(E=Pt\)
+$ E=0,0972\cdot5040\approx489,9~kWh
+# Sparad kostnad: energin gånger elpriset
+$ 489,9\cdot2,50\approx1225~kr
+# Vad modellen saknar
+Temperaturen utomhus varierar i verkligheten. Modellen räknar inte heller med ventilation eller solvärme.
+= Cirka 1 225 kr. Modellen tar till exempel inte hänsyn till ventilation eller solvärme.
+
+## 7.3
+? Hur många sekunder är 8 minuter?
+a)
+# Tillförd energi: \(E=Pt\)
+Tiden är 8 · 60 = 480 s.
+$ E=400\cdot480=192 000~J
+= 192 kJ.
+b)
+# Energi vid temperaturändring: \(E=cm\Delta T\), lös ut \(\Delta T\)
+4,0 liter vatten har massan 4,0 kg.
+$ \Delta T=\frac{192 000}{4180\cdot4,0}\approx11,5~K
+# Sluttemperaturen
+$ T=12+11,5=23,5~°C
+= 23,5 °C.
+c)
+# Allt blir inte värme i vattnet
+Kärlet och värmaren blir också varma. När vattnet är varmare än rummet går dessutom värme till omgivningen. Vattnet får därför mindre än 192 kJ.
+
+## 7.65
+? Vilka tre värden behöver du för att räkna ut energin?
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+$ E=900\cdot0,50\cdot20=9000~J
+= 9,0 kJ.
+
+## 7.4
+? Vilka tre värden behöver du för att räkna ut energin?
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+$ E=460\cdot2,5\cdot60=69 000~J
+= 69 kJ.
+
+## 7.8
+? Hur stor massa har en liter luft, och hur stor massa har en liter vatten?
+a)
+# Massan av en liter: \(m=\rho V\)
+En liter är 0,001 m³. Luften har massan 1,0 · 0,001 = 0,001 kg och vattnet 1,0 kg.
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+Luft:
+$ E=1005\cdot0,001\cdot70\approx70~J
+Vatten:
+$ E=4180\cdot1,0\cdot70=292 600~J
+= Cirka 70 J från luften och 293 kJ från vattnet.
+b)
+# Jämför energierna
+$ \frac{292 600}{70}\approx4200
+En liter vatten avger drygt 4 000 gånger så mycket energi som en liter luft. Vattnet leder också värme till huden snabbare än luften. Därför ger vattnet svåra brännskador, medan man kan vistas en stund i luften.
+
+## 7.66
+? Vilka tre värden behöver du för att räkna ut energin?
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+$ E=450\cdot0,60\cdot25=6750~J
+= 6,75 kJ.
+
+## 7.9
+? Vilken temperatur visar kurvan i början och i slutet av varje tidsintervall?
+a)
+# Avläs vid 0 och 10 minuter: \(\Delta T=T_\text{före}-T_\text{efter}\)
+Temperaturen är cirka 85 °C och 64 °C.
+$ \Delta T=85-64=21~°C
+b)
+# Avläs vid 50 och 60 minuter: \(\Delta T=T_\text{före}-T_\text{efter}\)
+Temperaturen är cirka 29 °C och 26 °C.
+$ \Delta T=29-26=3~°C
+c)
+# Skillnaden mot rummet avgör
+Kaffet närmar sig rummets temperatur, 20 °C. När temperaturskillnaden minskar överförs mindre energi per sekund till rummet. Kaffet svalnar därför långsammare.
+
+## 7.10
+? Hur mycket energi behövs för att värma 1,0 m³ vatten en grad?
+a)
+# Värmekapacitet: \(C=cm\)
+Vattnets massa är 1 000 kg.
+$ C=4180\cdot1000=4 180 000~J/K
+# Luftpelarens massa: \(m=\rho Ah\)
+Basytan är 1,0 m² och höjden h, så massan är 1,29h kg.
+# Samma värmekapacitet: \(c_\text{luft}\cdot1,29h=4 180 000\)
+$ h=\frac{4 180 000}{1005\cdot1,29}\approx3224~m
+= Cirka 3,22 km.
+b)
+# Havet har stor värmekapacitet
+Havet värms långsamt på sommaren och svalnar långsamt på vintern. Det kan ta upp och avge mycket energi utan att temperaturen ändras så mycket. Därför varierar temperaturen mindre vid kusten.
+c)
+# Energi flyttas mellan platser
+Vindar och havsströmmar för med sig energi.
+# Vatten byter fas
+Avdunstning tar upp energi och kondensation avger energi. Jämförelsen räknar bara med temperaturändringar och missar båda delarna.
+
+## 7.67
+? Vilka tre värden behöver du för att räkna ut energin?
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+$ E=385\cdot0,70\cdot30=8085~J
+= 8,09 kJ.
+
+## 7.11
+? Plattorna har samma temperatur. Vad är det då som handen känner?
+# Värmeledning
+Järn leder värme bättre än trä. Handen avger därför energi snabbare till järnet och blir kall fortare.
+
+## 7.12
+? Hur stor effekt når solfångaren, och hur stor del går till vattnet?
+a)
+# Effekten till vattnet: 45 % av solljusets effekt
+$ P=0,45\cdot700\cdot4,0=1260~W
+= 1,26 kW.
+b)
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+150 liter vatten har massan 150 kg.
+$ E=4180\cdot150\cdot10=6 270 000~J
+# Effekt: \(P=\dfrac{E}{t}\), lös ut \(t\)
+$ t=\frac{6 270 000}{1260}\approx4976~s
+$ \frac{4976}{60}\approx83~min
+= Cirka 83 minuter.
+c)
+# Vad modellen saknar
+Moln kan minska solljusets effekt. Värme kan också lämna vattnet genom tanken och rören.
+
+## 7.68
+? Du vet energin, temperaturökningen och vattnets specifika värmekapacitet. Vad saknas?
+# Energi vid temperaturändring: \(E=cm\Delta T\), lös ut \(m\)
+$ m=\frac{E}{c\Delta T}=\frac{84 000}{4200\cdot20}=1,0~kg
+= 1,0 kg.
+
+## 7.13
+? Hur stor massa har vattnet som används under duschen?
+?a Hur stor massa har vattnet, och hur mycket ökar temperaturen?
+?b Vad kostar en kilowattimme?
+?c Hur många minuter kortare blir duschen varje dag?
+a)
+# Vattnets massa
+12 liter per minut i 8 minuter ger 12 · 8 = 96 liter, alltså 96 kg.
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+Temperaturen ökar med 40 − 10 = 30 K.
+$ E=4180\cdot96\cdot30=12 038 400~J
+# Från joule till kilowattimmar: \(1~kWh=3 600 000~J\)
+$ E=\frac{12 038 400}{3 600 000}=3,344~kWh
+= 3,34 kWh.
+b)
+# Kostnad: energin gånger elpriset
+Energin är 3,344 kWh.
+$ 3,344\cdot2,50=8,36~kr
+= 8,36 kr.
+c)
+# Sparad tid
+Duschen blir 8 − 5 = 3 minuter kortare varje dag.
+# Sparad kostnad
+Att värma vattnet kostar 8,36/8 = 1,045 kr per minut.
+$ 3\cdot1,045\cdot365\approx1144~kr
+= Cirka 1 140 kr.
+
+## 7.17
+? Solljuset fångas upp av en cirkelskiva men fördelas över hela klotets yta. Hur många gånger större är klotets yta?
+a)
+# Fördela effekten över klotytan: \(\dfrac{\pi R^2}{4\pi R^2}=\dfrac14\)
+$ \frac{1361}{4}\approx340~W/m^2
+= Cirka 340 W/m².
+b)
+# Absorberad andel: \(1-0,30=0,70\)
+$ 0,70\cdot340,25\approx238~W/m^2
+= Cirka 238 W/m².
+c)
+# Högre albedo ger mindre energi
+Om mer strålning reflekteras absorberar jorden mindre energi och blir kallare.
+# En återkoppling
+Kallare klimat ger mer snö och is. De reflekterar mer ljus, och jorden blir ännu kallare. Åt andra hållet gäller att smältande is ger lägre albedo, vilket förstärker en uppvärmning.
+
+## 7.69
+? Du vet energin, massan och aluminiumets specifika värmekapacitet. Vad saknas?
+# Energi vid temperaturändring: \(E=cm\Delta T\), lös ut \(\Delta T\)
+Energin är 24 kJ = 24 000 J.
+$ \Delta T=\frac{E}{cm}=\frac{24 000}{900\cdot0,80}\approx33,3~K
+= 33,3 K.
+
+## 7.18
+? Hur stor är temperaturskillnaden mellan inne och ute?
+?a Hur stor är temperaturskillnaden? Tänk på att det är minusgrader ute.
+?b Skriv effekten i kilowatt. Då får du energin i kilowattimmar.
+?c Hur mycket minskar U-värdet?
+a)
+# Värmeeffekt: \(P=UA\Delta T\)
+Temperaturskillnaden är 20 − (−2) = 22 K.
+$ P=1,2\cdot2,4\cdot22=63,36~W
+= 63,4 W.
+b)
+# Energi: \(E=Pt\)
+Effekten är 63,36 W = 0,06336 kW.
+$ E=0,06336\cdot2000\approx126,7~kWh
+= 127 kWh.
+c)
+# Minskad effekt: \(\Delta P=\Delta U\cdot A\Delta T\)
+U-värdet minskar med 1,2 − 0,8 = 0,4 W/(m²·K).
+$ \Delta P=0,4\cdot2,4\cdot22=21,12~W
+# Minskad energi: \(E=Pt\)
+$ E=0,02112\cdot2000\approx42,2~kWh
+= 42,2 kWh.
+
+## 7.19
+? Vad händer med temperaturskillnaden mot rummet när den kalla mjölken hälls i?
+a)
+# Värmebalans: \(E_\text{avgiven}=E_\text{upptagen}\)
+Kaffet avger energi och mjölken tar upp energi. Den specifika värmekapaciteten är densamma och förkortas bort.
+$ 200(90-T)=30(T-5)
+# Lös ut \(T\)
+$ 230T=18 150
+$ T=\frac{18 150}{230}\approx78,9~°C
+= 78,9 °C.
+b)
+# Mindre temperaturskillnad ger mindre värmeförlust
+Mjölken gör drycken svalare direkt. Skillnaden mot rummet blir då mindre under väntetiden, och drycken avger mindre energi per sekund.
+# Större massa svalnar långsammare
+Med mjölken i finns det också mer vätska som delar på värmeförlusten.
+c)
+# Vad modellen saknar
+Koppen tar upp värme, och avdunstning kyler drycken. Värmeförlusten kan också ändras när koppen innehåller mer vätska.
+
+## 7.70
+? Du vet energin, massan och temperaturökningen. Vad saknas?
+# Energi vid temperaturändring: \(E=cm\Delta T\), lös ut \(c\)
+Energin är 13,8 kJ = 13 800 J.
+$ c=\frac{E}{m\Delta T}=\frac{13 800}{0,50\cdot60}=460~J/(kg·K)
+= 460 J/(kg·K).
+
+## 7.20
+? Hur mycket energi behövs för att värma hela blandningen en grad?
+# Massa: \(m=\rho V\)
+Metanol: 0,79 · 0,25 = 0,1975 kg. Vatten: 1,0 · 0,75 = 0,75 kg.
+# Blandningens värmekapacitet: \(C=c_1m_1+c_2m_2\)
+$ C=2530\cdot0,1975+4180\cdot0,75\approx3635~J/K
+# Specifik värmekapacitet: \(c=\dfrac{C}{m}\)
+Blandningens massa är 0,1975 + 0,75 = 0,9475 kg.
+$ c=\frac{3635}{0,9475}\approx3840~J/(kg·K)
+= 3 840 J/(kg·K), alltså 3,84 kJ/(kg·K).
+
+## 7.71
+? Vattnet och kopparn tar upp samma energi. Vilket ämne kräver minst energi per grad?
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+Energin och massan är lika för båda ämnena.
+$ c_\text{koppar}m\Delta T_\text{koppar}=c_\text{vatten}m\Delta T_\text{vatten}
+# Förhållandet mellan temperaturökningarna
+Massan förkortas bort.
+$ \frac{\Delta T_\text{koppar}}{\Delta T_\text{vatten}}=\frac{4180}{385}\approx10,9
+= 10,9 gånger.
+
+## 7.27
+? Vad mer än temperaturen avgör hur mycket energi ett föremål avger?
+a)
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+Energin beror på ämnet, massan och temperaturändringen. Temperaturen räcker inte ensam.
+b)
+# Stor massa väger upp liten temperaturändring
+En stor tank med ljummet vatten kan avge mer energi än en kopp hett vatten när båda svalnar till rumstemperatur.
+c)
+# Temperatur
+Temperaturen beskriver hur varmt föremålet är.
+# Avgiven energi: \(E=cm\Delta T\)
+Energin beror också på massan, ämnet och hur mycket temperaturen sjunker.
+
+## 7.28
+? Räkna först ut hur mycket energi vattnet behöver.
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+Temperaturen ökar med 100 − 20 = 80 K.
+$ E=4180\cdot1,7\cdot80=568 480~J
+# Effekt: \(P=\dfrac{E}{t}\), lös ut \(t\)
+$ t=\frac{E}{P}=\frac{568 480}{1800}\approx316~s
+= 316 s.
+
+## 7.72
+? Det varma vattnet avger lika mycket energi som det kalla tar upp. Kalla sluttemperaturen T.
+# Värmebalans: \(E_\text{avgiven}=E_\text{upptagen}\)
+Båda är vatten, så den specifika värmekapaciteten förkortas bort.
+$ 0,25(80-T)=0,35(T-15)
+# Lös ut \(T\)
+$ 0,60T=25,25
+$ T=\frac{25,25}{0,60}\approx42,1~°C
+= 42,1 °C.
+
+## 7.30
+? Hur mycket energi tar vattnet upp varje sekund?
+?a Hur stor massa vatten ska värmas varje sekund?
+?b Effekten är energi per tid. Skriv effekten i kilowatt och tiden i timmar.
+a)
+# Energi på en sekund: \(E=cm\Delta T\)
+Varje sekund värms 0,80 kg vatten.
+$ E=4180\cdot0,80\cdot12=40 128~J
+# Effekt: \(P=\dfrac{E}{t}\)
+$ P=\frac{40 128}{1}=40 128~W
+= 40,1 kW.
+b)
+# Energi: \(E=Pt\)
+Effekten är 40,1 kW.
+$ E=40,1\cdot1=40,1~kWh
+= 40,1 kWh.
+
+## 7.31
+? Vilken av skalorna har det högsta talet för samma temperatur?
+?a Ska du lägga till eller dra bort 273,15?
+?b Ska du lägga till eller dra bort 273,15?
+a)
+# Från Celsius till kelvin: \(T=t+273,15\)
+$ 210+273,15\approx483~K
+= 483 K.
+b)
+# Från kelvin till Celsius: \(t=T-273,15\)
+$ 450-273,15\approx177~°C
+= 177 °C.
+
+## 7.73
+? Räkna först ut hur mycket energi vattnet tar upp.
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+Temperaturen ökar med 80 − 20 = 60 K.
+$ E=4180\cdot0,80\cdot60=200 640~J
+# Effekt: \(P=\dfrac{E}{t}\)
+$ P=\frac{200 640}{180}\approx1115~W
+= 1 115 W, alltså cirka 1,1 kW.
+
+## 7.33
+? Hur mycket ökar vattnets temperatur?
+?a Hur mycket ökar temperaturen?
+?b Du vet energin och effekten. Skriv effekten i watt.
+a)
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+Temperaturen ökar med 90 − 18 = 72 K.
+$ E=4180\cdot0,40\cdot72=120 384~J
+= 120 kJ.
+b)
+# Effekt: \(P=\dfrac{E}{t}\), lös ut \(t\)
+Energin är 120 384 J och effekten 2,0 kW = 2 000 W.
+$ t=\frac{120 384}{2000}\approx60,2~s
+= 60,2 s.
+
+## 7.34
+? Järnet avger lika mycket energi som vattnet tar upp. Kalla sluttemperaturen T.
+# Värmebalans: \(E_\text{avgiven}=E_\text{upptagen}\)
+Järnet avger energi och vattnet tar upp energi.
+$ 449\cdot0,250(95-T)=4180\cdot0,400(T-15)
+# Lös ut \(T\)
+$ 112,25(95-T)=1672(T-15)
+$ 1784,25T=35 743,75
+$ T=\frac{35 743,75}{1784,25}\approx20,0~°C
+= 20,0 °C.
+
+## 7.74
+? Hur mycket energi tar det kalla vattnet upp?
+# Det kalla vattnet tar upp: \(E=cm\Delta T\)
+Temperaturen ökar med 40 − 19 = 21 K.
+$ E=4180\cdot0,45\cdot21=39 501~J
+# Det varma vattnet avger lika mycket: lös ut \(\Delta T\)
+$ \Delta T=\frac{E}{cm}=\frac{39 501}{4180\cdot0,35}=27~K
+# Starttemperaturen
+$ T=40+27=67~°C
+= 67 °C.
+
+## 7.35
+? Räkna ut metallens specifika värmekapacitet. Vilket material ligger närmast?
+# Energi vid temperaturändring: \(E=cm\Delta T\), lös ut \(c\)
+Energin är 32,0 kJ = 32 000 J.
+$ c=\frac{E}{m\Delta T}=\frac{32 000}{0,600\cdot120}\approx444~J/(kg·K)
+# Jämför med tabellvärden
+Järn har den specifika värmekapaciteten 450 J/(kg·K), och det ligger närmast.
+
+## 7.36
+? Vad behöver du veta om luften innan du kan räkna ut energin?
+?a Hur hänger massan ihop med volymen och densiteten?
+?b Vilka tre värden behöver du för att räkna ut energin?
+?c Du vet energin och effekten. Räkna om sekunderna till minuter på slutet.
+a)
+# Densitet: \(m=\rho V\)
+$ m=1,2\cdot12=14,4~kg
+= 14,4 kg.
+b)
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+Luftens massa är 1,2 · 12 = 14,4 kg.
+$ E=1005\cdot14,4\cdot60=868 320~J
+= 868 kJ.
+c)
+# Effekt: \(P=\dfrac{E}{t}\), lös ut \(t\)
+Energin är 868 320 J och effekten 6 000 W.
+$ t=\frac{868 320}{6000}\approx144,7~s
+$ \frac{144,7}{60}\approx2,41~min
+= 2,41 min.
+
+## 7.75
+? Räkna först ut hur mycket energi vattnet tar upp. Hur stor del av elenergin är det?
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+$ E_\text{vatten}=4180\cdot1,10\cdot65=298 870~J
+# Verkningsgrad: \(\eta=\dfrac{E_\text{nyttig}}{E_\text{tillförd}}\), lös ut \(E_\text{tillförd}\)
+$ E_\text{el}=\frac{298 870}{0,84}\approx355 800~J
+# Energin till omgivningen
+$ 355 800-298 870\approx56 900~J
+= 56,9 kJ.
+
+## 7.37
+? Hur stor del av den tillförda effekten blir nyttig? Vad händer med resten?
+?a Den nyttiga effekten är 30 % av den tillförda.
+?b Vad händer med den effekt som inte blir nyttig?
+?c Hur mycket energi tar ett kilogram vatten upp när det värms 8,0 K?
+a)
+# Verkningsgrad: \(\eta=\dfrac{P_\text{nyttig}}{P_\text{tillförd}}\), lös ut \(P_\text{tillförd}\)
+$ P_\text{tillförd}=\frac{40}{0,30}\approx133~kW
+= 133 kW.
+b)
+# Resten blir värme: \(P_\text{värme}=P_\text{tillförd}-P_\text{nyttig}\)
+Den tillförda effekten är 40/0,30 ≈ 133,3 kW.
+$ P_\text{värme}=133,3-40=93,3~kW
+= 93,3 kW.
+c)
+# Energi på en sekund: \(E=cm\Delta T\), lös ut \(m\)
+60 kW betyder 60 000 J varje sekund.
+$ m=\frac{E}{c\Delta T}=\frac{60 000}{4180\cdot8,0}\approx1,79~kg
+= 1,79 kg varje sekund.
+
+## 7.38
+? Hur mycket sjunker kaffets temperatur?
+a)
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+Temperaturen sjunker med 85 − 62 = 23 K.
+$ E=4180\cdot0,50\cdot23=48 070~J
+= 48,1 kJ.
+b)
+# Vart energin tar vägen
+Energin går först till termosens insida och sedan ut till omgivningen.
+# Termosen bromsar värmeöverföringen
+Isolerade väggar minskar värmeledningen. Blanka ytor reflekterar värmestrålning. Ett tätt lock hindrar varm luft och ånga från att strömma ut.
+
+## 7.76
+? Hur mycket energi tar vattnet upp?
+# Vattnet tar upp: \(E=cm\Delta T\)
+Temperaturen ökar med 32,7 − 20 = 12,7 K.
+$ E=4180\cdot0,50\cdot12,7=26 543~J
+# Aluminiumet avger lika mycket: lös ut \(\Delta T\)
+$ \Delta T=\frac{E}{cm}=\frac{26 543}{900\cdot0,20}\approx147,5~K
+# Starttemperaturen
+$ T=32,7+147,5\approx180~°C
+= 180 °C.
+
+## 7.39
+? Vattnet får all sin energi från metallen. Hur mycket energi tar vattnet upp?
+a)
+# Vattnet tar upp: \(E=cm\Delta T\)
+Temperaturen ökar med 22,5 − 18,0 = 4,5 K.
+$ E=4180\cdot0,400\cdot4,5=7524~J
+= 7,52 kJ.
+b)
+# Metallen avger lika mycket: \(E=cm\Delta T\), lös ut \(c\)
+Metallens temperatur sjunker med 100 − 22,5 = 77,5 K.
+$ c=\frac{E}{m\Delta T}=\frac{7524}{0,250\cdot77,5}\approx388~J/(kg·K)
+= 388 J/(kg·K).
+c)
+# Jämför med tabellen
+Koppar har 385 J/(kg·K), vilket ligger närmast 388 J/(kg·K).
+d)
+# Metallen avger mer energi än vi räknade med
+Kärlet tar också upp energi från metallen. Den verkliga energin är alltså större än 7 524 J.
+# Vad händer med \(c=\dfrac{E}{m\Delta T}\)?
+Vi satte in en för liten energi i täljaren. Då blir det beräknade värdet för lågt.
+
+## 7.40
+? När slutar vattnet att svalna?
+?a När slutar vattnet att svalna?
+?b Hur mycket sjunker temperaturen?
+a)
+# Termisk jämvikt
+Vattnet svalnar tills det har samma temperatur som rummet.
+= 12 °C.
+b)
+# Energi vid temperaturändring: \(E=cm\Delta T\), lös ut \(m\)
+Temperaturen sjunker med 50 − 12 = 38 K och energin är 120 000 J.
+$ m=\frac{E}{c\Delta T}=\frac{120 000}{4180\cdot38}\approx0,755~kg
+= 0,755 kg.
+
+## 7.77
+? Hur stor effekt går till vattnet?
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+Temperaturen ökar med 80 − 18 = 62 K.
+$ E=4180\cdot1,2\cdot62=310 992~J
+# Effekten till vattnet
+$ P=0,82\cdot1500=1230~W
+# Effekt: \(P=\dfrac{E}{t}\), lös ut \(t\)
+$ t=\frac{310 992}{1230}\approx253~s
+= 253 s.
+
+## 7.41
+? Stålet avger energi när det svalnar. Vilka tre värden behöver du?
+?a Skriv den specifika värmekapaciteten i J/(kg·K).
+?b Hur många sekunder är 10 minuter?
+a)
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+Stålets specifika värmekapacitet är 0,46 kJ/(kg·K) = 460 J/(kg·K).
+$ E=460\cdot15\cdot35=241 500~J
+= 242 kJ.
+b)
+# Effekt: \(P=\dfrac{E}{t}\)
+Energin är 241 500 J och tiden 600 s.
+$ P=\frac{241 500}{600}\approx403~W
+= 403 W.
+
+## 7.78
+? Du vet energin, massan och vattnets specifika värmekapacitet. Vad saknas?
+# Energi vid temperaturändring: \(E=cm\Delta T\), lös ut \(\Delta T\)
+Energin är 100 kJ = 100 000 J.
+$ \Delta T=\frac{E}{cm}=\frac{100 000}{4180\cdot0,60}\approx39,9~K
+= 39,9 K.
+
+## 7.42
+? Samma energi används två gånger. Vilket samband gäller när stenen lyfts?
+?a Hur mycket ökar temperaturen?
+?b Energin blir lägesenergi hos stenen.
+a)
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+Temperaturen ökar med 75 − 15 = 60 K.
+$ E=4180\cdot4,0\cdot60=1 003 200~J
+= 1,00 MJ.
+b)
+# Lägesenergi: \(E=mgh\), lös ut \(h\)
+Energin är 1 003 200 J.
+$ h=\frac{E}{mg}=\frac{1 003 200}{1200\cdot9,82}\approx85,1~m
+= 85,1 m.
+
+## 7.43
+? Du vet energin, massan och vattnets specifika värmekapacitet. Vad saknas?
+# Energi vid temperaturändring: \(E=cm\Delta T\), lös ut \(\Delta T\)
+Energin är 69,3 kJ = 69 300 J.
+$ \Delta T=\frac{E}{cm}=\frac{69 300}{4180\cdot3,0}\approx5,53~K
+= 5,53 K.
+
+## 7.79
+? Vilken sluttemperatur får kopparbiten?
+# Vattnet tar upp: \(E=cm\Delta T\)
+Temperaturen ökar med 25 − 20 = 5 K.
+$ E=4180\cdot0,30\cdot5=6270~J
+# Kopparn avger lika mycket: lös ut \(m\)
+Kopparns temperatur sjunker med 100 − 25 = 75 K.
+$ m=\frac{E}{c\Delta T}=\frac{6270}{385\cdot75}\approx0,217~kg
+= 0,217 kg.
+
+## 7.44
+? En person avger 100 J varje sekund. Hur många sekunder går det på ett dygn?
+a)
+# Energi: \(E=Pt\)
+Ett dygn är 24 · 60 · 60 = 86 400 s.
+$ E=100\cdot86 400=8 640 000~J
+= 8,64 MJ.
+b)
+# Antalet personer: hela effekten delad med en persons effekt
+$ \frac{2000}{100}=20
+c)
+# Lagom temperatur ger inte bra luft
+Människor avger koldioxid och vattenånga. Luften måste bytas ut även när temperaturen är lagom.
+
+## 7.55
+? Hur mycket sjunker det varma vattnets temperatur?
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+Temperaturen sjunker med 80 − 44 = 36 K.
+$ E=4180\cdot0,20\cdot36=30 096~J
+
+## 7.80
+? Hur mycket energi tar kastrullen upp? Hur stor del av den tillförda energin är det?
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+$ E_\text{nyttig}=900\cdot0,60\cdot60=32 400~J
+# Verkningsgrad: \(\eta=\dfrac{E_\text{nyttig}}{E_\text{tillförd}}\), lös ut \(E_\text{tillförd}\)
+$ E_\text{tillförd}=\frac{32 400}{0,80}=40 500~J
+= 40,5 kJ.
+
+## 7.56
+? Aluminiumet avger lika mycket energi som vattnet tar upp. Kalla sluttemperaturen T.
+# Värmebalans: \(E_\text{avgiven}=E_\text{upptagen}\)
+Aluminiumet avger energi och vattnet tar upp energi.
+$ 900\cdot0,50(100-T)=4180\cdot1,0(T-20)
+# Lös ut \(T\)
+$ 450(100-T)=4180(T-20)
+$ 4630T=128 600
+$ T=\frac{128 600}{4630}\approx27,8~°C
+= 27,8 °C.
+
+## 7.57
+? Massorna är lika. Var mellan 10 °C och 90 °C hamnar sluttemperaturen?
+# Lika stora massor av samma ämne: \(T=\frac{T_1+T_2}{2}\)
+Det varma vattnet svalnar lika många grader som det kalla värms.
+$ T=\frac{90+10}{2}=50~°C
+= 50 °C.
+
+## 7.81
+? Du vet energin, temperaturökningen och vattnets specifika värmekapacitet. Vad saknas?
+# Energi vid temperaturändring: \(E=cm\Delta T\), lös ut \(m\)
+Energin är 90 kJ = 90 000 J.
+$ m=\frac{E}{c\Delta T}=\frac{90 000}{4180\cdot30}\approx0,718~kg
+= 0,718 kg.
+
+## 7.58
+? Hur många grader ska det kalla vattnet värmas, och hur många grader svalnar det varma?
+# Värmebalans: \(E_\text{avgiven}=E_\text{upptagen}\)
+Det varma vattnet svalnar 75 − 30 = 45 K. Det kalla vattnet värms 30 − 15 = 15 K. Den specifika värmekapaciteten förkortas bort.
+$ m\cdot45=0,40\cdot15
+# Lös ut \(m\)
+$ m=\frac{0,40\cdot15}{45}\approx0,133~kg
+= 0,133 kg.
+
+## 7.59
+? Räkna först ut hur mycket energi vattnet behöver.
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+$ E=4180\cdot1,5\cdot55=344 850~J
+# Effekt: \(P=\dfrac{E}{t}\), lös ut \(t\)
+$ t=\frac{344 850}{1476}\approx234~s
+= 234 s.
+
+## 7.82
+? Metallen avger lika mycket energi som vattnet tar upp. Kalla sluttemperaturen T.
+?a Kopparn avger lika mycket energi som vattnet tar upp.
+?b Aluminiumet avger lika mycket energi som vattnet tar upp.
+?c Räkna ut båda sluttemperaturerna först.
+a)
+# Värmebalans: \(E_\text{avgiven}=E_\text{upptagen}\)
+$ 385\cdot0,25(100-T)=4180\cdot0,40(T-20)
+# Lös ut \(T\)
+$ 96,25(100-T)=1672(T-20)
+$ 1768,25T=43 065
+$ T=\frac{43 065}{1768,25}\approx24,4~°C
+= 24,4 °C.
+b)
+# Värmebalans: \(E_\text{avgiven}=E_\text{upptagen}\)
+$ 900\cdot0,25(100-T)=4180\cdot0,40(T-20)
+# Lös ut \(T\)
+$ 225(100-T)=1672(T-20)
+$ 1897T=55 940
+$ T=\frac{55 940}{1897}\approx29,5~°C
+= 29,5 °C.
+c)
+# Skillnaden mellan sluttemperaturerna
+Kopparn ger 24,35 °C och aluminiumet 29,49 °C.
+$ 29,49-24,35\approx5,1~°C
+= 5,1 °C högre.
+
+## 7.60
+? Räkna först ut vilken effekt vattnet behöver.
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+$ E=4180\cdot2,2\cdot70=643 720~J
+# Effekten till vattnet: \(P=\dfrac{E}{t}\)
+$ P_\text{nyttig}=\frac{643 720}{390}\approx1651~W
+# Verkningsgrad: \(\eta=\dfrac{P_\text{nyttig}}{P_\text{tillförd}}\), lös ut \(P_\text{tillförd}\)
+$ P_\text{tillförd}=\frac{1651}{0,75}\approx2200~W
+= 2 200 W, alltså 2,2 kW.
+
+## 7.61
+? Hur stor del av elenergin går till vattnet?
+# Tillförd energi: \(E=Pt\)
+$ E=1200\cdot184=220 800~J
+# Energin till vattnet
+$ 0,68\cdot220 800=150 144~J
+# Energi vid temperaturändring: \(E=cm\Delta T\), lös ut \(m\)
+$ m=\frac{E}{c\Delta T}=\frac{150 144}{4180\cdot45}\approx0,798~kg
+= 0,798 kg.
+
+## 7.83
+? Hur stor del av den tillförda energin går till aluminiumet?
+?a Vilka tre värden behöver du för att räkna ut energin?
+?b Aluminiumets energi är 80 % av den tillförda.
+?c Hur stor del av den tillförda energin går till omgivningen?
+a)
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+$ E=900\cdot0,90\cdot60=48 600~J
+= 48,6 kJ.
+b)
+# Verkningsgrad: \(\eta=\dfrac{E_\text{nyttig}}{E_\text{tillförd}}\), lös ut \(E_\text{tillförd}\)
+Aluminiumet tar upp 48,6 kJ.
+$ E_\text{tillförd}=\frac{48,6}{0,80}=60,75~kJ
+= 60,8 kJ.
+c)
+# Energin till omgivningen: 20 % av den tillförda
+Den tillförda energin är 60,75 kJ.
+$ 0,20\cdot60,75=12,15~kJ
+= 12,2 kJ.
+
+## 7.62
+? Hur mycket energi tar vattnet upp, och hur mycket elenergi används?
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+$ E_\text{nyttig}=4180\cdot1,0\cdot60=250 800~J
+# Tillförd energi: \(E=Pt\)
+$ E_\text{tillförd}=1500\cdot210=315 000~J
+# Verkningsgrad: \(\eta=\dfrac{E_\text{nyttig}}{E_\text{tillförd}}\)
+$ \eta=\frac{250 800}{315 000}\approx0,796
+= 79,6 %.
+
+## 7.63
+? Jämför energin som vattnet tar upp med elenergin. Hur ändras temperaturökningen från minut till minut?
+a)
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+Temperaturen ökar med 56 − 20 = 36 K.
+$ E_\text{nyttig}=4180\cdot2,00\cdot36=300 960~J
+# Tillförd energi: \(E=Pt\)
+$ E_\text{tillförd}=2000\cdot180=360 000~J
+# Verkningsgrad: \(\eta=\dfrac{E_\text{nyttig}}{E_\text{tillförd}}\)
+$ \eta=\frac{300 960}{360 000}=0,836
+= 83,6 %.
+b)
+# Större temperaturskillnad ger större värmeförlust
+När vattnet blir varmare än rummet går värme till omgivningen. Ju varmare vattnet blir, desto mer värme förloras varje sekund. Då blir mindre av effekten kvar till vattnet.
+c)
+# Verkningsgraden för varje minut
+Varje minut tillförs 2000 · 60 = 120 000 J.
+Första minuten:
+$ \frac{4180\cdot2,00\cdot13}{120 000}\approx0,91
+Andra minuten:
+$ \frac{4180\cdot2,00\cdot12}{120 000}\approx0,84
+Tredje minuten:
+$ \frac{4180\cdot2,00\cdot11}{120 000}\approx0,77
+Verkningsgraden sjunker. Skillnaderna är bara någon grad, så mätosäkerheten kan också påverka.
+= Nej. Verkningsgraden sjunker från cirka 91 % till 77 % under försöket.
+d)
+# Mät avsvalningen
+Stäng av värmaren och mät hur snabbt vattnet svalnar vid olika temperaturer. Då ser man hur mycket värme som går från vattnet till rummet. Resten av förlusten kommer från värmaren och kärlet.
+
+## 7.84
+? Hur mycket energi behövs för varje grad?
+# Värmekapacitet: \(C=\dfrac{E}{\Delta T}\)
+Energin är 45 kJ = 45 000 J.
+$ C=\frac{45 000}{100}=450~J/K
+= 450 J/K.
+
+## 7.121
+? Hur många grader är det mellan starttemperaturen och sluttemperaturen?
+# Temperaturändring: \(\Delta T=T_\text{slut}-T_\text{start}\)
+$ \Delta T=43-18=25~K
+En ändring med 1 °C är lika stor som en ändring med 1 K.
+= 25 K, alltså 25 °C.
+
+## 7.122
+? Hur många grader är det mellan starttemperaturen och sluttemperaturen?
+# Temperaturminskning: \(T_\text{start}-T_\text{slut}\)
+$ 75-30=45~K
+En ändring med 1 °C är lika stor som en ändring med 1 K.
+= 45 K, alltså 45 °C.
+
+## 7.123
+? 500 W betyder 500 J varje sekund.
+# Tillförd energi: \(E=Pt\)
+$ E=500\cdot20=10 000~J
+= 10 000 J, alltså 10 kJ.
+
+## 7.124
+? Hur mycket energi överförs varje sekund?
+# Effekt: \(P=\dfrac{E}{t}\)
+Energin är 36 kJ = 36 000 J.
+$ P=\frac{36 000}{60}=600~W
+= 600 W.
+
+## 7.125
+? Vilket ämne behöver minst energi för att bli en grad varmare?
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+Energin och massan är lika. Aluminium har lägst specifik värmekapacitet och behöver minst energi per grad. Därför ökar aluminiumets temperatur mest.
+
+## 7.126
+? Vad kallas det när två föremål har kommit fram till samma temperatur?
+# Samma temperatur
+Metallen har avgett energi till vattnet tills temperaturerna är lika. Därefter överförs ingen värme mellan dem.
+
+## 7.127
+? Du vet energin, massan och temperaturökningen. Vad saknas?
+# Energi vid temperaturändring: \(E=cm\Delta T\), lös ut \(c\)
+Energin är 10 kJ = 10 000 J.
+$ c=\frac{E}{m\Delta T}=\frac{10 000}{0,50\cdot40}=500~J/(kg·K)
+= 500 J/(kg·K).
+
+## 7.128
+? Vilket sätt att överföra värme fungerar utan något ämne emellan?
+# Tre sätt att överföra värme
+Värmeledning och värmeströmning behöver ett ämne. Strålning går genom tomrum.
+
+## 7.137
+? Vilken av storheterna energi, massa och temperaturändring söks i varje del?
+?a Hur mycket ökar temperaturen?
+?b Du vet energin, massan och vattnets specifika värmekapacitet. Vad saknas?
+?c Hur stor massa har 18,0 liter vatten?
+a)
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+Temperaturen ökar med 95 − 15 = 80 K.
+$ E=4180\cdot34,0\cdot80\approx11 400 000~J
+= 1,14 · 10⁷ J, alltså 11,4 MJ.
+b)
+# Energi vid temperaturändring: \(E=cm\Delta T\), lös ut \(\Delta T\)
+Energin är 8,2 kJ = 8 200 J.
+$ \Delta T=\frac{E}{cm}=\frac{8200}{4180\cdot3,0}\approx0,65~K
+= 0,65 K.
+c)
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+18,0 liter vatten har massan 18,0 kg. Temperaturen ökar med 95 − 15 = 80 K.
+$ E=4180\cdot18,0\cdot80\approx6 020 000~J
+= 6,02 · 10⁶ J, alltså 6,02 MJ.
+
+## 7.138
+? Hur många grader ändras temperaturen när energin är 1200 J?
+?a Ökar eller minskar temperaturen när kopparn tar upp energi?
+?b Ökar eller minskar temperaturen när kopparn avger energi?
+a)
+# Energi vid temperaturändring: \(E=cm\Delta T\), lös ut \(\Delta T\)
+Massan är 50,0 g = 0,0500 kg.
+$ \Delta T=\frac{E}{cm}=\frac{1200}{385\cdot0,0500}\approx62,3~K
+# Temperaturen ökar
+$ T=25,0+62,3=87,3~°C
+= 87,3 °C.
+b)
+# Energi vid temperaturändring: \(E=cm\Delta T\), lös ut \(\Delta T\)
+Massan är 50,0 g = 0,0500 kg.
+$ \Delta T=\frac{E}{cm}=\frac{1200}{385\cdot0,0500}\approx62,3~K
+# Temperaturen minskar
+$ T=25,0-62,3=-37,3~°C
+= −37,3 °C.
+
+## 7.139
+? Du vet energin, massan och temperaturökningen. Vad saknas?
+?a Hur mycket ökar temperaturen?
+?b Skriv massan i kilogram och energin i joule.
+?c Skriv massan i kilogram.
+a)
+# Energi vid temperaturändring: \(E=cm\Delta T\), lös ut \(c\)
+Temperaturen ökar med 37,2 − 18,0 = 19,2 K och energin är 135 000 J.
+$ c=\frac{E}{m\Delta T}=\frac{135 000}{4,1\cdot19,2}\approx1715~J/(kg·K)
+= 1 715 J/(kg·K).
+b)
+# Energi vid temperaturändring: \(E=cm\Delta T\), lös ut \(c\)
+Massan är 0,525 kg och energin 1 230 J.
+$ c=\frac{E}{m\Delta T}=\frac{1230}{0,525\cdot10}\approx234~J/(kg·K)
+= 234 J/(kg·K).
+c)
+# Energi vid temperaturändring: \(E=cm\Delta T\), lös ut \(c\)
+Massan är 0,350 kg.
+$ c=\frac{E}{m\Delta T}=\frac{880}{0,350\cdot20,0}\approx126~J/(kg·K)
+= 126 J/(kg·K).
+
+## 7.140
+? Vilken av storheterna energi, massa och temperaturändring söks i varje del?
+?a Hur mycket sjunker temperaturen? Skriv massan i kilogram.
+?b Hur mycket ökar temperaturen? Skriv massan i kilogram.
+?c Du vet energin, temperaturökningen och zinkens specifika värmekapacitet. Vad saknas?
+a)
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+Temperaturen sjunker med 30 K och massan är 0,200 kg.
+$ E=2200\cdot0,200\cdot30=13 200~J
+= 13 200 J, alltså 13,2 kJ.
+b)
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+Temperaturen ökar med 357 − 20 = 337 K och massan är 0,020 kg.
+$ E=140\cdot0,020\cdot337\approx944~J
+= 944 J.
+c)
+# Energi vid temperaturändring: \(E=cm\Delta T\), lös ut \(m\)
+Energin är 5,2 kJ = 5 200 J.
+$ m=\frac{E}{c\Delta T}=\frac{5200}{390\cdot45}\approx0,30~kg
+= 0,30 kg.
+
+## 7.141
+? Skriv ett uttryck för energin som kopparn tar upp och ett för vattnet.
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+Energin och temperaturökningen är lika för båda.
+$ 385\cdot m\cdot\Delta T=4180\cdot M\cdot\Delta T
+# Lös ut \(\dfrac{M}{m}\)
+Temperaturökningen förkortas bort.
+$ \frac{M}{m}=\frac{385}{4180}\approx0,092
+= 0,092.
+
+## 7.142
+? Räkna först ut hur mycket energi vattnet avger.
+# Densitet: \(m=\rho V\)
+$ m=1000\cdot0,20=200~kg
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+Temperaturen sjunker med 35 − 22 = 13 K.
+$ E=4180\cdot200\cdot13=10 868 000~J
+# Effekt: \(P=\dfrac{E}{t}\)
+Tiden är 35 · 60 = 2 100 s.
+$ P=\frac{10 868 000}{2100}\approx5180~W
+= 5,18 kW, alltså 5 180 W.
+
+## 7.143
+? Hur mycket sjönk temperaturen? Var burken varmare eller kallare från början?
+# Energi vid temperaturändring: \(E=cm\Delta T\), lös ut \(\Delta T\)
+Massan är 6,2 g = 0,0062 kg och energin 0,15 kJ = 150 J.
+$ \Delta T=\frac{E}{cm}=\frac{150}{900\cdot0,0062}\approx26,9~K
+# Starttemperaturen
+Burken var varmare från början.
+$ T=-12+26,9=14,9~°C
+= 14,9 °C.
+
+## 7.145
+? Hur mycket energi avger värmaren på en timme?
+# Tillförd energi: \(E=Pt\)
+Effekten är 8 800 W och tiden 3 600 s.
+$ E=8800\cdot3600=31 680 000~J
+# Energi vid temperaturändring: \(E=cm\Delta T\), lös ut \(m\)
+Temperaturen ökar med 42 − 12 = 30 K.
+$ m=\frac{E}{c\Delta T}=\frac{31 680 000}{4180\cdot30}\approx253~kg
+= 253 kg.
+
+## 7.146
+? Vilken energi har vattnet högst upp, och vad blir den till?
+# Lägesenergin blir värme: \(mgh=cm\Delta T\)
+# Lös ut \(\Delta T\)
+Massan förkortas bort.
+$ \Delta T=\frac{gh}{c}=\frac{9,82\cdot95}{4180}\approx0,22~K
+= 0,22 K.
+
+## 7.147
+? Både kastrullen och vattnet ska värmas. Hur mycket energi behövs tillsammans?
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+Temperaturen ökar med 100 − 8 = 92 K.
+Kastrullen:
+$ E_1=450\cdot0,350\cdot92=14 490~J
+Vattnet:
+$ E_2=4180\cdot6,5\cdot92=2 499 640~J
+# Total energi
+$ E=14 490+2 499 640=2 514 130~J
+# Kolets massa: energin delad med energin per kilogram
+$ m=\frac{2 514 130}{30 000 000}\approx0,084~kg
+= 0,084 kg, alltså 84 g.
+
+## 7.148
+? Både kastrullen och vattnet värms. Räkna ut energierna var för sig.
+?a Räkna ut energin för kastrullen och för vattnet var för sig.
+?b Jämför vattnets energi med den totala energin.
+a)
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+Temperaturen ökar med 80 − 20 = 60 K.
+Kastrullen:
+$ E_1=900\cdot0,50\cdot60=27 000~J
+Vattnet:
+$ E_2=4180\cdot0,25\cdot60=62 700~J
+# Total energi
+$ E=27 000+62 700=89 700~J
+= 89 700 J, alltså 89,7 kJ.
+b)
+# Vattnets andel: \(\dfrac{E_\text{vatten}}{E}\)
+Vattnet tar upp 62 700 J av totalt 89 700 J.
+$ \frac{62 700}{89 700}\approx0,699
+= 69,9 %.
+
+## 7.149
+? Räkna först ut hur mycket energi kroppen avger.
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+Temperaturen sjunker med 37,2 − 35,6 = 1,6 K.
+$ E=3500\cdot65\cdot1,6=364 000~J
+# Effekt: \(P=\dfrac{E}{t}\), lös ut \(t\)
+$ t=\frac{364 000}{200}=1820~s
+$ \frac{1820}{60}\approx30,3~min
+= 30,3 min.
+
+## 7.150
+? Hur stor massa har 245 liter vatten?
+?a Hur stor massa har 245 liter vatten?
+?b Du vet energin och effekten. Räkna om sekunderna till minuter på slutet.
+a)
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+Massan är 245 kg. Temperaturen ökar med 45 − 10 = 35 K.
+$ E=4180\cdot245\cdot35\approx35 800 000~J
+= 3,58 · 10⁷ J, alltså 35,8 MJ.
+b)
+# Effekt: \(P=\dfrac{E}{t}\), lös ut \(t\)
+Energin är 35 843 500 J och effekten 9 500 W.
+$ t=\frac{35 843 500}{9500}\approx3773~s
+$ \frac{3773}{60}\approx62,9~min
+= 62,9 min.
+
+## 7.151
+? Hur stort arbete utförs mot friktionen? Hur stor del av det blir värme i kopparn?
+# Friktionskraft: \(F=\mu mg\)
+$ F=0,25\cdot2,4\cdot9,82=5,892~N
+# Arbete: \(W=Fs\)
+$ W=5,892\cdot29\approx170,9~J
+# Energin till kopparn: 30 % av arbetet
+$ E=0,30\cdot170,9\approx51,3~J
+# Energi vid temperaturändring: \(E=cm\Delta T\), lös ut \(\Delta T\)
+$ \Delta T=\frac{51,3}{385\cdot2,4}\approx0,0555~K
+= 0,055 K.
+
+## 7.152
+? Hur stor massa har vattnet som används under duschen?
+# Vattnets massa
+9,0 liter per minut i 6 minuter ger 9,0 · 6 = 54 liter, alltså 54 kg.
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+Temperaturen ökar med 38 − 8 = 30 K.
+$ E=4180\cdot54\cdot30=6 771 600~J
+# Från joule till kilowattimmar: \(1~kWh=3 600 000~J\)
+$ E=\frac{6 771 600}{3 600 000}=1,881~kWh
+# Kostnad: energin gånger elpriset
+$ 1,881\cdot1,50\approx2,82~kr
+= 2,82 kr.
+
+## 7.153
+? Hur mycket minskar rörelseenergin? Vad blir den till?
+# Rörelseenergin blir värme: \(\dfrac{mv_1^2}{2}-\dfrac{mv_2^2}{2}=cm\Delta T\)
+# Lös ut \(\Delta T\)
+Massan förkortas bort.
+$ \Delta T=\frac{v_1^2-v_2^2}{2c}=\frac{400^2-50^2}{2\cdot400}\approx197~K
+= 197 K.
+
+## 7.154
+? Hur mycket energi får vattnet på 3 minuter?
+# Tillförd energi: \(E=Pt\)
+Tiden är 3 · 60 = 180 s.
+$ E=250\cdot180=45 000~J
+# Energi vid temperaturändring: \(E=cm\Delta T\), lös ut \(\Delta T\)
+$ \Delta T=\frac{E}{cm}=\frac{45 000}{4180\cdot0,50}\approx21,5~K
+= 21,5 K.
+
+## 7.155
+? Både kärlet och vattnet värms. Hur mycket energi behövs för att värma dem en grad?
+# Tillförd energi: \(E=Pt\)
+Tiden är 15 · 60 = 900 s.
+$ E=4,5\cdot900=4050~J
+# Total värmekapacitet: \(C=c_1m_1+c_2m_2\)
+Massorna är 0,052 kg och 0,020 kg.
+$ C=900\cdot0,052+4180\cdot0,020=130,4~J/K
+# Temperaturökning: \(\Delta T=\dfrac{E}{C}\)
+$ \Delta T=\frac{4050}{130,4}\approx31,1~K
+= 31,1 K.
+
+## 7.156
+? Både muggen och vattnet värms. Hur mycket energi behövs tillsammans?
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+Temperaturen ökar med 100 − 15 = 85 K.
+Muggen:
+$ E_1=900\cdot0,35\cdot85=26 775~J
+Vattnet:
+$ E_2=4180\cdot0,25\cdot85=88 825~J
+# Effekt: \(P=\dfrac{E}{t}\)
+Tiden är 180 s. Effekten blir minst när all energi värmer muggen och vattnet.
+$ P=\frac{26 775+88 825}{180}\approx642~W
+= 642 W.
+
+## 7.157
+? Vart tar arbetet vägen? Spiken har både flyttats uppåt och blivit varm.
+# Arbete: \(W=Fs\)
+$ W=45\cdot0,12=5,4~J
+# Lägesenergi: \(E_p=mgh\)
+$ E_p=0,025\cdot9,82\cdot0,12\approx0,029~J
+# Resten blir som mest värme i spiken
+$ E=5,4-0,029\approx5,37~J
+# Energi vid temperaturändring: \(E=cm\Delta T\), lös ut \(\Delta T\)
+$ \Delta T=\frac{5,37}{450\cdot0,025}\approx0,48~K
+= 0,48 K.
+
+## 7.158
+? Både vattenkokaren och vattnet värms. Räkna ut energierna var för sig.
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+Temperaturen ökar med 100 − 15 = 85 K.
+Vattenkokaren:
+$ E_1=900\cdot0,400\cdot85=30 600~J
+Vattnet:
+$ E_2=4180\cdot2,00\cdot85=710 600~J
+# Total energi
+$ E=30 600+710 600=741 200~J
+= 741 kJ, alltså 741 000 J.
+
+## 7.159
+? Hur mycket energi får vattnet varje sekund?
+?a Hur mycket energi får vattnet på 2 minuter?
+?b Hur mycket energi behövs för att värma vattnet till 100 °C?
+a)
+# Tillförd energi: \(E=Pt\)
+Tiden är 2 · 60 = 120 s.
+$ E=1000\cdot120=120 000~J
+# Energi vid temperaturändring: \(E=cm\Delta T\), lös ut \(\Delta T\)
+$ \Delta T=\frac{E}{cm}=\frac{120 000}{4180\cdot0,700}\approx41,0~K
+# Sluttemperaturen
+$ T=8+41,0=49,0~°C
+= 49,0 °C.
+b)
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+Temperaturen ökar med 100 − 8 = 92 K.
+$ E=4180\cdot0,700\cdot92=269 192~J
+# Effekt: \(P=\dfrac{E}{t}\), lös ut \(t\)
+$ t=\frac{269 192}{1000}\approx269~s
+= 269 s.
+
+## 7.160
+? Jämför energin som soppan eller vattnet tar upp med elenergin.
+?a Hur stor effekt går till soppan?
+?b Hur mycket energi tar vattnet upp, och hur mycket elenergi används?
+a)
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+Temperaturen ökar med 75 − 15 = 60 K.
+$ E=4180\cdot0,250\cdot60=62 700~J
+# Effekten till soppan
+$ P=0,80\cdot375=300~W
+# Effekt: \(P=\dfrac{E}{t}\), lös ut \(t\)
+$ t=\frac{62 700}{300}=209~s
+= 209 s.
+b)
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+Temperaturen ökar med 85 − 12 = 73 K.
+$ E_\text{nyttig}=4180\cdot0,240\cdot73\approx73 234~J
+# Tillförd energi: \(E=Pt\)
+Tiden är 60 + 52 = 112 s.
+$ E_\text{tillförd}=800\cdot112=89 600~J
+# Verkningsgrad: \(\eta=\dfrac{E_\text{nyttig}}{E_\text{tillförd}}\)
+$ \eta=\frac{73 234}{89 600}\approx0,817
+= 81,7 %.
+
+## 7.161
+? Både vattenkokaren och vattnet värms. Hur mycket energi behövs tillsammans?
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+Temperaturen ökar med 100 − 11 = 89 K.
+Vattenkokaren:
+$ E_1=900\cdot0,280\cdot89=22 428~J
+Vattnet:
+$ E_2=4180\cdot0,750\cdot89=279 015~J
+# Effekt: \(P=\dfrac{E}{t}\), lös ut \(t\)
+$ t=\frac{22 428+279 015}{750}\approx402~s
+= 402 s.
+
+## 7.162
+? Vilken energi har kulan från början? Hur stor del av den blir värme i kulan?
+# 65 % av lägesenergin blir värme: \(0,65mgh=cm\Delta T\)
+# Lös ut \(\Delta T\)
+Massan förkortas bort.
+$ \Delta T=\frac{0,65gh}{c}=\frac{0,65\cdot9,82\cdot55}{130}\approx2,70~K
+= 2,70 K.
+
+## 7.163
+? Hur stor effekt når solfångaren, och hur stor del går till vattnet?
+# Effekten till vattnet: 75 % av solljusets effekt
+$ P=0,75\cdot550\cdot6,00=2475~W
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+Temperaturen ökar med 60 − 20 = 40 K.
+$ E=4180\cdot1000\cdot40=167 200 000~J
+# Effekt: \(P=\dfrac{E}{t}\), lös ut \(t\)
+$ t=\frac{167 200 000}{2475}\approx67 556~s
+$ \frac{67 556}{3600}\approx18,8~h
+= 18,8 h.
+
+## 7.164
+? Hur mycket minskar rörelseenergin? Spelar det någon roll åt vilket håll bollen rör sig?
+# Rörelseenergin blir värme: \(\dfrac{mv_1^2}{2}-\dfrac{mv_2^2}{2}=cm\Delta T\)
+Rörelseenergin beror på farten, inte på riktningen.
+# Lös ut \(\Delta T\)
+Massan förkortas bort.
+$ \Delta T=\frac{v_1^2-v_2^2}{2c}=\frac{22^2-18^2}{2\cdot1200}\approx0,067~K
+= 0,067 K.
+
+## 7.165
+? Hur mycket energi får spiken vid ett slag?
+# Rörelseenergi: \(E_k=\dfrac{mv^2}{2}\)
+$ E_k=\frac{1,20\cdot7,5^2}{2}=33,75~J
+# Energin till spiken: 30 % av rörelseenergin i åtta slag
+$ E=8\cdot0,30\cdot33,75=81~J
+# Energi vid temperaturändring: \(E=cm\Delta T\), lös ut \(\Delta T\)
+Spikens massa är 14 g = 0,014 kg.
+$ \Delta T=\frac{81}{450\cdot0,014}\approx12,9~K
+= 12,9 K.
+
+## 7.166
+? Det som är varmast avger lika mycket energi som det andra tar upp. Kalla sluttemperaturen T.
+?a Det varma vattnet avger lika mycket energi som det kalla tar upp.
+?b Hur stor massa har etanolen?
+a)
+# Värmebalans: \(E_\text{avgiven}=E_\text{upptagen}\)
+Båda är vatten, så den specifika värmekapaciteten förkortas bort.
+$ 2,0(62,5-T)=1,2(T-17,2)
+# Lös ut \(T\)
+$ 3,2T=145,64
+$ T=\frac{145,64}{3,2}\approx45,5~°C
+= 45,5 °C.
+b)
+# Etanolens massa: \(m=\rho V\)
+$ m=0,79\cdot0,80=0,632~kg
+# Värmebalans: \(E_\text{avgiven}=E_\text{upptagen}\)
+Vattnet avger energi och etanolen tar upp energi.
+$ 4180\cdot1,5(51-T)=2400\cdot0,632(T-15)
+# Lös ut \(T\)
+$ 6270(51-T)=1516,8(T-15)
+$ 7786,8T=342 522
+$ T=\frac{342 522}{7786,8}\approx44,0~°C
+= 44,0 °C.
+
+## 7.167
+? Metallen avger lika mycket energi som vattnet tar upp. Kalla sluttemperaturen T.
+?a Kopparn avger lika mycket energi som vattnet tar upp.
+?b Järnet avger lika mycket energi som vattnet tar upp.
+a)
+# Värmebalans: \(E_\text{avgiven}=E_\text{upptagen}\)
+$ 385\cdot0,030(300-T)=4180\cdot0,100(T-20)
+# Lös ut \(T\)
+$ 11,55(300-T)=418(T-20)
+$ 429,55T=11 825
+$ T=\frac{11 825}{429,55}\approx27,5~°C
+= 27,5 °C.
+b)
+# Värmebalans: \(E_\text{avgiven}=E_\text{upptagen}\)
+$ 450\cdot0,075(200-T)=4180\cdot0,200(T-12)
+# Lös ut \(T\)
+$ 33,75(200-T)=836(T-12)
+$ 869,75T=16 782
+$ T=\frac{16 782}{869,75}\approx19,3~°C
+= 19,3 °C.
+
+## 7.168
+? Hur mycket energi tar vattnet upp?
+# Vattnet tar upp: \(E=cm\Delta T\)
+Temperaturen ökar med 25,5 − 20,0 = 5,5 K.
+$ E=4180\cdot0,100\cdot5,5=2299~J
+# Kopparn avger lika mycket: lös ut \(m\)
+Kopparns temperatur sjunker med 300 − 25,5 = 274,5 K.
+$ m=\frac{E}{c\Delta T}=\frac{2299}{385\cdot274,5}\approx0,0218~kg
+= 0,022 kg, alltså 22 g.
+
+## 7.169
+? Hur mycket energi tar vattnet upp?
+# Vattnet tar upp: \(E=cm\Delta T\)
+Temperaturen ökar med 24,0 − 20,0 = 4,0 K.
+$ E=4180\cdot10,0\cdot4,0=167 200~J
+# Aluminiumet avger lika mycket: lös ut \(\Delta T\)
+$ \Delta T=\frac{E}{cm}=\frac{167 200}{900\cdot0,750}\approx247,7~K
+# Starttemperaturen
+$ T=24,0+247,7\approx272~°C
+= 272 °C.
+
+## 7.170
+? Hur mycket energi tar kvicksilvret upp?
+# Kvicksilvret tar upp: \(E=cm\Delta T\)
+Temperaturen ökar med 99 − 20 = 79 K.
+$ E=140\cdot4,08\cdot79\approx45 125~J
+# Metallen avger lika mycket: lös ut \(c\)
+Metallens temperatur sjunker med 300 − 99 = 201 K.
+$ c=\frac{E}{m\Delta T}=\frac{45 125}{0,500\cdot201}\approx449~J/(kg·K)
+= 449 J/(kg·K).
+
+## 7.171
+? Melonen avger lika mycket energi som läsken tar upp. Hur stor massa har all läsk?
+# Läskens massa
+$ m=12\cdot0,35=4,2~kg
+# Värmebalans: \(E_\text{avgiven}=E_\text{upptagen}\)
+$ 4180\cdot6,5(27-T)=3800\cdot4,2(T-5)
+# Lös ut \(T\)
+$ 27 170(27-T)=15 960(T-5)
+$ 43 130T=813 390
+$ T=\frac{813 390}{43 130}\approx18,9~°C
+= 18,9 °C.
+
+## 7.172
+? Hur många grader svalnar glaset, och hur många grader värms vätskan?
+# Värmebalans: \(E_\text{avgiven}=E_\text{upptagen}\)
+Glaset svalnar 83 − 53 = 30 K. Vätskan värms 53 − 43 = 10 K.
+$ 840\cdot m\cdot30=c\cdot m\cdot10
+# Lös ut \(c\)
+Massorna är lika och förkortas bort.
+$ c=\frac{840\cdot30}{10}=2520~J/(kg·K)
+= 2 520 J/(kg·K).
+
+## 7.173
+? Hur mycket energi tar vattnet upp?
+# Vattnet tar upp: \(E=cm\Delta T\)
+Temperaturen ökar med 32,0 − 20,0 = 12,0 K.
+$ E=4180\cdot1,00\cdot12,0=50 160~J
+# Blyet avger lika mycket: lös ut \(\Delta T\)
+$ \Delta T=\frac{E}{cm}=\frac{50 160}{130\cdot2,30}\approx167,8~K
+# Starttemperaturen
+$ T=32,0+167,8\approx200~°C
+= 200 °C.
+
+## 7.174
+? Hur stor massa har de tre kuberna tillsammans?
+# Granitens massa: \(m=\rho V\)
+En kub har volymen 2,0³ = 8,0 cm³.
+$ m=2,8\cdot3\cdot8,0=67,2~g
+# Värmebalans: \(E_\text{avgiven}=E_\text{upptagen}\)
+Vattnet avger energi och graniten tar upp energi. Granitens temperatur ökar med T − (−18) = T + 18.
+$ 4180\cdot0,20(22-T)=790\cdot0,0672(T+18)
+# Lös ut \(T\)
+$ 836(22-T)=53,088(T+18)
+$ 889,088T\approx17 436
+$ T=\frac{17 436}{889,088}\approx19,6~°C
+= 19,6 °C.
+
+## 7.175
+? Termometern var kallare än vattnet. Hur mycket energi tog den upp?
+# Termometern tar upp: \(E=cm\Delta T\)
+Temperaturen ökar med 41,8 − 23,6 = 18,2 K och massan är 0,0315 kg.
+$ E=840\cdot0,0315\cdot18,2\approx481,6~J
+# Vattnet avger lika mycket: lös ut \(\Delta T\)
+$ \Delta T=\frac{E}{cm}=\frac{481,6}{4180\cdot0,135}\approx0,85~K
+# Vattnets starttemperatur
+$ T=41,8+0,85\approx42,7~°C
+= 42,7 °C.
+
+## 7.176
+? Hur mycket energi tar vattnet upp?
+?a Hur mycket energi tar vattnet upp? Aluminiumet avger lika mycket.
+?b Hur mycket energi tar vattnet upp? Kopparn avger lika mycket.
+?c Hur mycket energi tar vattnet upp? Metallen avger lika mycket.
+a)
+# Vattnet tar upp: \(E=cm\Delta T\)
+Temperaturen ökar med 20,6 − 15,1 = 5,5 K.
+$ E=4180\cdot0,0670\cdot5,5\approx1540~J
+# Aluminiumet avger lika mycket: lös ut \(c\)
+Aluminiumets temperatur sjunker med 100,0 − 20,6 = 79,4 K.
+$ c=\frac{E}{m\Delta T}=\frac{1540}{0,0220\cdot79,4}\approx882~J/(kg·K)
+= 882 J/(kg·K).
+b)
+# Vattnet tar upp: \(E=cm\Delta T\)
+Temperaturen ökar med 18 − 15 = 3 K.
+$ E=4180\cdot0,200\cdot3=2508~J
+# Kopparn avger lika mycket: lös ut \(c\)
+Kopparns temperatur sjunker med 90 − 18 = 72 K.
+$ c=\frac{E}{m\Delta T}=\frac{2508}{0,100\cdot72}\approx348~J/(kg·K)
+= 348 J/(kg·K).
+c)
+# Vattnet tar upp: \(E=cm\Delta T\)
+Temperaturen ökar med 32,40 − 25,00 = 7,40 K.
+$ E=4180\cdot0,04630\cdot7,40\approx1432~J
+# Metallen avger lika mycket: lös ut \(c\)
+Metallens temperatur sjunker med 100,7 − 32,4 = 68,3 K.
+$ c=\frac{E}{m\Delta T}=\frac{1432}{0,054\cdot68,3}\approx388~J/(kg·K)
+= 388 J/(kg·K).
+
+## 7.177
+? Vilket av ämnena avger energi, och vilket tar upp energi?
+?a Aluminiumet avger lika mycket energi som vattnet tar upp.
+?b Vattnet är varmast. Vilket ämne tar då upp energi?
+?c Vattnet är varmast. Vilket ämne tar då upp energi?
+a)
+# Värmebalans: \(E_\text{avgiven}=E_\text{upptagen}\)
+Aluminiumet avger energi och vattnet tar upp energi.
+$ 900\cdot0,080(100-T)=4180\cdot0,200(T-21)
+# Lös ut \(T\)
+$ 72(100-T)=836(T-21)
+$ 908T=24 756
+$ T=\frac{24 756}{908}\approx27,3~°C
+= 27,3 °C.
+b)
+# Värmebalans: \(E_\text{avgiven}=E_\text{upptagen}\)
+Vattnet avger energi och kopparn tar upp energi. Kopparns temperatur ökar med T − (−18) = T + 18.
+$ 4180\cdot0,300(65-T)=385\cdot0,075(T+18)
+# Lös ut \(T\)
+$ 1254(65-T)=28,875(T+18)
+$ 1282,875T\approx80 990
+$ T=\frac{80 990}{1282,875}\approx63,1~°C
+= 63,1 °C.
+c)
+# Värmebalans: \(E_\text{avgiven}=E_\text{upptagen}\)
+Vattnet avger energi och järnet tar upp energi.
+$ 4180\cdot0,200(75-T)=450\cdot0,018(T-7,6)
+# Lös ut \(T\)
+$ 836(75-T)=8,1(T-7,6)
+$ 844,1T\approx62 762
+$ T=\frac{62 762}{844,1}\approx74,4~°C
+= 74,4 °C.
+
+## 7.178
+? Hur mycket energi behöver etanolen?
+# Etanolens massa: \(m=\rho V\)
+$ m=0,79\cdot0,30=0,237~kg
+# Etanolen tar upp: \(E=cm\Delta T\)
+Temperaturen ökar med 32 − 20 = 12 K.
+$ E=2400\cdot0,237\cdot12\approx6826~J
+# Vattnet avger lika mycket: lös ut \(m\)
+Vattnets temperatur sjunker med 55 − 32 = 23 K.
+$ m=\frac{E}{c\Delta T}=\frac{6826}{4180\cdot23}\approx0,071~kg
+= 0,071 kg, alltså 71 g.
+
+## 7.179
+? Det varma vattnet värmer både det kalla vattnet och kärlet.
+# Det varma vattnet avger: \(E=cm\Delta T\)
+Temperaturen sjunker med 35,5 − 26,8 = 8,7 K.
+$ E_1=4180\cdot0,100\cdot8,7=3636,6~J
+# Det kalla vattnet tar upp: \(E=cm\Delta T\)
+Temperaturen ökar med 26,8 − 21,5 = 5,3 K.
+$ E_2=4180\cdot0,150\cdot5,3=3323,1~J
+# Kärlet tar upp resten
+$ E_3=3636,6-3323,1=313,5~J
+# Energi vid temperaturändring: \(E=cm\Delta T\), lös ut \(c\)
+Kärlet värms också 5,3 K.
+$ c=\frac{313,5}{0,150\cdot5,3}\approx394~J/(kg·K)
+= 394 J/(kg·K).
+
+## 7.180
+? Kalla guldets starttemperatur T. Vilken temperatur hade silvret då?
+# Värmebalans: \(E_\text{avgiven}=E_\text{upptagen}\)
+Guldet hade temperaturen T och silvret T − 10. Guldet avger energi och silvret tar upp energi.
+$ 130\cdot0,020(T-191)=235\cdot0,100(191-(T-10))
+# Lös ut \(T\)
+$ 2,6(T-191)=23,5(201-T)
+$ 26,1T=5220,1
+$ T=\frac{5220,1}{26,1}\approx200~°C
+= 200 °C.
+
+## 7.181
+? Räkna på ett bad i taget. Vilken temperatur har järnet när det flyttas?
+# Värmebalans i vattnet: \(E_\text{avgiven}=E_\text{upptagen}\)
+Kalla den gemensamma temperaturen \(T_1\).
+$ 450\cdot0,300(100-T_1)=4180\cdot0,500(T_1-30)
+$ 2225T_1=76 200
+$ T_1=\frac{76 200}{2225}\approx34,25~°C
+# Värmebalans i etanolen: \(E_\text{avgiven}=E_\text{upptagen}\)
+Järnet har nu temperaturen 34,25 °C. Kalla sluttemperaturen \(T_2\).
+$ 450\cdot0,300(34,25-T_2)=2400\cdot0,200(T_2-30)
+# Lös ut \(T_2\)
+$ 135(34,25-T_2)=480(T_2-30)
+$ 615T_2\approx19 024
+$ T_2=\frac{19 024}{615}\approx30,9~°C
+= 30,9 °C.
+
+## 7.182
+? Hur mycket energi tar vattnet upp?
+# Vattnet tar upp: \(E=cm\Delta T\)
+Temperaturen ökar med 20,20 − 20,00 = 0,20 K.
+$ E=4180\cdot0,165\cdot0,20\approx137,9~J
+# Blyet avger lika mycket: lös ut \(c\)
+Blyets temperatur sjunker med 92,5 − 20,2 = 72,3 K.
+$ c=\frac{E}{m\Delta T}=\frac{137,9}{0,0142\cdot72,3}\approx134~J/(kg·K)
+= 134 J/(kg·K).
+
+## 7.183
+? Hur mycket energi avger kopparn?
+# Kopparn avger: \(E=cm\Delta T\)
+Temperaturen sjunker med 86,5 − 31,9 = 54,6 K.
+$ E=385\cdot0,0768\cdot54,6\approx1614~J
+# Terpentinen tar upp lika mycket: lös ut \(c\)
+Terpentinens temperatur ökar med 31,9 − 19,5 = 12,4 K.
+$ c=\frac{E}{m\Delta T}=\frac{1614}{0,0687\cdot12,4}\approx1895~J/(kg·K)
+= 1 895 J/(kg·K).
+
+## 7.184
+? Kaffet avger lika mycket energi som mjölken tar upp. Kalla sluttemperaturen T.
+# Värmebalans: \(E_\text{avgiven}=E_\text{upptagen}\)
+$ 4180\cdot0,150(70-T)=3800\cdot0,025(T-10)
+# Lös ut \(T\)
+$ 627(70-T)=95(T-10)
+$ 722T=44 840
+$ T=\frac{44 840}{722}\approx62,1~°C
+= 62,1 °C.
+
+## 7.185
+? Kopparn värmer både vattnet och kärlet. Hur mycket energi behöver de tillsammans för varje grad?
+# Vattnets och kärlets värmekapacitet: \(C=c_1m_1+c_2m_2\)
+$ C=4180\cdot0,825+900\cdot0,145=3579~J/K
+# Värmebalans: \(E_\text{avgiven}=E_\text{upptagen}\)
+$ 385\cdot0,265(245-T)=3579(T-12)
+# Lös ut \(T\)
+$ 102,025(245-T)=3579(T-12)
+$ 3681,025T\approx67 944
+$ T=\frac{67 944}{3681,025}\approx18,5~°C
+= 18,5 °C.
+
+## 7.186
+? Hur mycket energi tar vattnet upp?
+# Vattnet tar upp: \(E=cm\Delta T\)
+Temperaturen ökar med 25,0 − 20,0 = 5,0 K.
+$ E=4180\cdot1,25\cdot5,0=26 125~J
+# Järnet avger lika mycket: lös ut \(\Delta T\)
+$ \Delta T=\frac{E}{cm}=\frac{26 125}{450\cdot0,40}\approx145,1~K
+# Starttemperaturen
+$ T=25,0+145,1\approx170~°C
+= 170 °C.
+
+## 7.187
+? Järnet värmer både kärlet och glycerinet.
+# Järnet avger: \(E=cm\Delta T\)
+Temperaturen sjunker med 180 − 38 = 142 K.
+$ E_1=450\cdot0,290\cdot142=18 531~J
+# Kärlet tar upp: \(E=cm\Delta T\)
+Temperaturen ökar med 38 − 10 = 28 K.
+$ E_2=900\cdot0,095\cdot28=2394~J
+# Glycerinet tar upp resten
+$ E_3=18 531-2394=16 137~J
+# Energi vid temperaturändring: \(E=cm\Delta T\), lös ut \(c\)
+Glycerinet värms också 28 K.
+$ c=\frac{16 137}{0,250\cdot28}\approx2305~J/(kg·K)
+= 2 305 J/(kg·K).
+
+## 7.188
+? Vilka tre saker värms av det varma ämnet?
+# Kärlet, vattnet och termometern tar upp: \(E=cm\Delta T\)
+Temperaturen ökar med 35,0 − 10,5 = 24,5 K.
+Kärlet:
+$ E_1=900\cdot0,105\cdot24,5\approx2315~J
+Vattnet:
+$ E_2=4180\cdot0,185\cdot24,5\approx18 946~J
+Termometern:
+$ E_3=840\cdot0,017\cdot24,5\approx350~J
+# Total energi
+$ E=2315+18 946+350=21 611~J
+# Ämnet avger lika mycket: lös ut \(c\)
+Ämnets temperatur sjunker med 330 − 35 = 295 K.
+$ c=\frac{E}{m\Delta T}=\frac{21 611}{0,215\cdot295}\approx341~J/(kg·K)
+= 341 J/(kg·K).
+
+## 7.189
+? Vattnet är kallast. Vilka två ämnen avger energi till det?
+# Värmebalans: \(E_\text{avgiven}=E_\text{upptagen}\)
+Blyet och silvret avger energi och vattnet tar upp energi.
+$ 130\cdot0,125(85-T)+235\cdot0,320(34-T)=4180\cdot0,500(T-22)
+# Lös ut \(T\)
+$ 16,25(85-T)+75,2(34-T)=2090(T-22)
+$ 2181,45T\approx49 918
+$ T=\frac{49 918}{2181,45}\approx22,9~°C
+= 22,9 °C.
+
+## 7.225
+? Vilket material används i en stekpanna, och vilket används i handtaget?
+# Värmeledning
+Aluminium leder värme mycket bättre än plast. Energin når därför smöret snabbare genom stav A.
+
+## 7.226
+? Följer energin med vatten som flyttar sig, eller överförs den utan en sådan rörelse?
+# Vattnet flyttar energin
+Det varma vattnet stiger och tar energin med sig. Kallare vatten sjunker och tar dess plats. Vid värmeledning överförs energin utan att ämnet strömmar.
+
+## 7.227
+? Vilket sätt att överföra energi fungerar även utan luft eller annat material?
+# Tomrummet stoppar två av tre sätt
+Värmeledning och värmeströmning behöver ett ämne mellan ytorna. Strålning går genom tomrum.
+
+## 7.228
+? Hur stor är temperatursänkningen i varje behållare? Jämför sänkningarna.
+# Avläs temperatursänkningarna
+A svalnar från 70 °C till 40 °C, alltså 30 K. B svalnar från 70 °C till 55 °C, alltså 15 K.
+# Energi vid temperaturändring: \(E=cm\Delta T\)
+Ämnet och massan är lika, så energierna har samma förhållande som temperatursänkningarna.
+$ \frac{E_A}{E_B}=\frac{30}{15}=2
+= Dubbelt så mycket energi.
+
+## 7.229
+? Hur mycket av strålningen reflekteras? Vad händer med resten?
+# Absorberad energi: \(E_\text{absorberad}=E_\text{in}-E_\text{reflekterad}\)
+Ingen strålning passerar genom plattan.
+$ E_\text{absorberad}=1200-300=900~J
+
+## 7.230
+? Vilken storhet avgör åt vilket håll värme överförs mellan två föremål?
+# Temperaturskillnaden avgör
+Värme överförs från det varmare föremålet till det kallare. Bitarna har samma temperatur, så ingen värme överförs. Bitarna behöver inte ha lika stor inre energi. Den större biten har mer.

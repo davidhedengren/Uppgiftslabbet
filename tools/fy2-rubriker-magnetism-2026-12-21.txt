@@ -1,0 +1,262 @@
+## 3.7
+? Vilken vinkel bildar ledaren med fältet? Vilka tre storheter bestämmer då kraften?
+# Kraften på en ledare vinkelrätt mot fältet: \(F=BIl\)
+$ F=0,80\cdot4,0\cdot0,30=0,96~N
+# Högerhandsregeln
+När strömmen vänds pekar tummen åt motsatt håll. Då byter också kraften riktning. Storleken ändras inte, eftersom B, I och l är desamma.
+= Kraften är 0,96 N. Om strömmen vänds byter kraften riktning men är lika stor.
+## 3.27
+? Hur lång är tråden i ett varv? Vilken vinkel bildar tråden med fältet?
+# Trådens längd: \(l=N\pi d\)
+Varje varv är en cirkel med omkretsen \(\pi d\).
+$ l=24\cdot\pi\cdot0,025\approx1,885~m
+# Kraften på en ledare vinkelrätt mot fältet: \(F=BIl\)
+$ F=0,90\cdot1,5\cdot1,885\approx2,5~N
+Strömmen växlar riktning, och då växlar även kraften riktning. Därför rör sig spolen fram och tillbaka.
+= Trådens längd i fältet är 1,9 m och kraften på spolen är 2,5 N.
+## 3.36
+? Vilken vinkel bildar strömmen med fältet i A och i B? Vad är sinus för de vinklarna?
+# Kraften på en ledare i ett magnetfält: \(F=BIl\sin\alpha\)
+Vinkeln \(\alpha\) är vinkeln mellan strömmen och fältet.
+# A: strömmen är vinkelrät mot fältet
+$ F=0,25\cdot6,0\cdot0,40\cdot\sin90^\circ=0,60~N
+# B: strömmen är parallell med fältet
+$ F=0,25\cdot6,0\cdot0,40\cdot\sin0^\circ=0~N
+= Kraften är 0,60 N i fall A och noll i fall B.
+## 3.37
+? Vilken riktning ska tummen ha, och vilken riktning ska fingrarna ha? Vart är handflatan då vänd?
+# Högerhandsregeln
+Tummen pekar åt höger längs strömmen och fingrarna ut ur pappret längs fältet. Handflatan är då vänd nedåt.
+# Fältet vänds
+Fingrarna pekar i stället in i pappret, och handflatan vänds uppåt. Kraftens storlek ändras inte.
+= Kraften är riktad nedåt. Om fältet riktas in i pappret verkar kraften uppåt och är lika stor.
+## 3.40
+? Hur lång är den del av staven som strömmen går genom? Vilken acceleration ger kraften?
+# Kraften på en ledare vinkelrätt mot fältet: \(F=BIl\)
+Strömmen går bara genom den del av staven som ligger mellan skenorna.
+$ F=0,45\cdot30\cdot0,080=1,08~N
+# Kraftekvationen: \(F_{\text{res}}=ma\), lös ut \(a\)
+$ a=\frac{1,08}{0,025}\approx43~m/s^2
+= Kraften på staven är 1,1 N och accelerationen är 43 m/s².
+## 3.41
+? Hur beror kraften på vinkeln? För vilken vinkel är sinus som störst?
+# Kraften på en ledare i ett magnetfält: \(F=BIl\sin\alpha\)
+$ F=0,30\cdot12\cdot0,50\cdot\sin35^\circ\approx1,03~N
+# Kraften är störst när \(\sin\alpha=1\)
+Då är vinkeln 90°.
+$ F=0,30\cdot12\cdot0,50=1,8~N
+= Kraften är 1,0 N. Den blir störst, 1,8 N, när ledaren är vinkelrät mot fältet.
+## 3.44
+? Vilka av sidorna påverkas av en kraft? Hur långt är det mellan de två krafterna?
+# Sidorna längs fältet
+De korta sidorna är parallella med fältet och påverkas inte av någon kraft.
+# Sidorna vinkelrätt mot fältet: \(F=BIl\)
+De långa sidorna är 6,0 cm.
+$ F=0,20\cdot3,0\cdot0,060=0,036~N
+Strömmen går åt motsatta håll i de två sidorna. Krafterna är därför lika stora och motsatt riktade, så den resulterande kraften är noll.
+# Vridmomentet av två motsatt riktade krafter: \(M=Fb\)
+Avståndet mellan krafterna är 4,0 cm.
+$ M=0,036\cdot0,040=1,44\cdot10^{-3}~Nm
+= Den resulterande kraften är noll och vridmomentet är 1,4·10⁻³ Nm.
+## 3.57
+? Vilken riktning ska tummen ha, och vilken riktning ska fingrarna ha? Vart är handflatan då vänd?
+# Högerhandsregeln
+Tummen pekar åt höger längs strömmen och fingrarna in i pappret längs fältet. Handflatan är då vänd uppåt.
+= Kraften verkar uppåt.
+## 3.58
+? Vilken riktning ska tummen ha, och vilken riktning ska fingrarna ha? Vart är handflatan då vänd?
+# Högerhandsregeln
+Tummen pekar åt vänster längs strömmen och fingrarna in i pappret längs fältet. Handflatan är då vänd nedåt.
+= Kraften verkar nedåt.
+## 3.59
+? Vilken riktning ska tummen ha, och vilken riktning ska fingrarna ha? Vart är handflatan då vänd?
+# Högerhandsregeln
+Tummen pekar uppåt längs strömmen och fingrarna ut ur pappret längs fältet. Handflatan är då vänd åt höger.
+= Kraften verkar åt höger.
+## 3.60
+? Vilken riktning ska tummen ha, och vilken riktning ska fingrarna ha? Vart är handflatan då vänd?
+# Högerhandsregeln
+Tummen pekar in i pappret längs strömmen och fingrarna åt höger längs fältet. Handflatan är då vänd nedåt.
+= Kraften verkar nedåt.
+## 3.67
+? Vilka två riktningar är kända? Hur kan du hålla högerhanden så att båda stämmer?
+# Högerhandsregeln baklänges
+Fingrarna pekar in i pappret längs fältet. Handflatan är vänd uppåt, i kraftens riktning. Då pekar tummen åt höger.
+# Kontrollera den andra riktningen
+En ström åt vänster skulle ge en kraft nedåt, och det stämmer inte.
+= Strömmen går åt höger.
+## 3.69
+? Vilka sidor är parallella med fältet? Vilken riktning har krafterna på de två andra sidorna?
+# Sidorna längs fältet
+De övre och nedre sidorna är parallella med fältet och påverkas inte av någon kraft.
+# Högerhandsregeln för den högra sidan
+Där går strömmen nedåt. Tummen pekar nedåt och fingrarna åt höger längs fältet. Handflatan är då vänd ut ur pappret.
+# Högerhandsregeln för den vänstra sidan
+Där går strömmen uppåt, och kraften är riktad in i pappret.
+= Den högra sidan rör sig ut ur pappret och den vänstra in i pappret. Slingan vrids kring en lodrät axel.
+## 3.71
+? Åt vilket håll verkar kraften på staven? Vad händer med kraften när en av de två andra riktningarna vänds?
+# Högerhandsregeln
+Tummen pekar uppåt längs strömmen och fingrarna in i pappret längs fältet. Handflatan är då vänd åt vänster.
+# Vänd en av riktningarna
+Kraften byter riktning om man vänder strömmen. Den byter också riktning om man vänder magnetfältet.
+# Vänd båda samtidigt
+Då byter kraften riktning två gånger och verkar åt samma håll som från början.
+= Staven rör sig åt vänster. Den rör sig åt höger om man vänder antingen strömmen eller fältet. Om man vänder båda rör den sig fortfarande åt vänster.
+## 3.161
+? Följ strömpilen med höger tumme. Åt vilket håll ska de andra fingrarna peka när fältet går mot dig?
+# Högerhandsregeln
+Tummen pekar åt höger längs strömmen och fingrarna ut ur pappret längs fältet. Handflatan är då vänd nedåt.
+= Kraften verkar nedåt.
+## 3.162
+? Håll höger tumme längs staven i strömmens riktning. Vad betyder punkterna i figuren?
+# Högerhandsregeln
+Tummen pekar åt vänster längs strömmen och fingrarna ut ur pappret längs fältet. Handflatan är då vänd uppåt.
+= Kraften verkar uppåt.
+## 3.163
+? Kraften ska vara vinkelrät mot både ledaren och fältet. Vilka två riktningar återstår?
+# Högerhandsregeln
+Tummen pekar uppåt längs strömmen och fingrarna ut ur pappret längs fältet. Handflatan är då vänd åt höger.
+= Kraften verkar åt höger.
+## 3.164
+? Börja med höger tumme längs strömpilen. Vrid sedan handen så att fingrarna pekar mot dig.
+# Högerhandsregeln
+Tummen pekar nedåt längs strömmen och fingrarna ut ur pappret längs fältet. Handflatan är då vänd åt vänster.
+= Kraften verkar åt vänster.
+## 3.165
+? Tänk på kryssen som bakänden av pilar. Går magnetfältet mot dig eller bort från dig?
+# Högerhandsregeln
+Tummen pekar åt höger längs strömmen och fingrarna in i pappret längs fältet. Handflatan är då vänd uppåt.
+= Kraften verkar uppåt.
+## 3.166
+? Låt höger tumme följa strömmen uppåt. Hur måste du vrida handen för att fingrarna ska följa fältet?
+# Högerhandsregeln
+Tummen pekar uppåt längs strömmen och fingrarna in i pappret längs fältet. Handflatan är då vänd åt vänster.
+= Kraften verkar åt vänster.
+## 3.167
+? Vad visar punkten mitt i ledaren? Här ska tummen följa strömmen och de övriga fingrarna följa fältpilarna.
+# Högerhandsregeln
+Tummen pekar ut ur pappret längs strömmen och fingrarna åt höger längs fältet. Handflatan är då vänd uppåt.
+= Kraften verkar uppåt.
+## 3.168
+? Titta först på krysset i ledaren. Visar det en ström mot dig eller bort från dig?
+# Högerhandsregeln
+Tummen pekar in i pappret längs strömmen och fingrarna åt vänster längs fältet. Handflatan är då vänd uppåt.
+= Kraften verkar uppåt.
+## 3.169
+? Både strömmen och magnetfältet ligger i papperets plan. Vilka riktningar är vinkelräta mot båda?
+# Högerhandsregeln
+Tummen pekar åt höger längs strömmen och fingrarna uppåt längs fältet. Handflatan är då vänd ut ur pappret.
+= Kraften verkar ut ur pappret.
+## 3.170
+? Lägg höger tumme längs strömpilen och rikta fingrarna nedåt. Vart är handflatan vänd?
+# Högerhandsregeln
+Tummen pekar åt vänster längs strömmen och fingrarna nedåt längs fältet. Handflatan är då vänd ut ur pappret.
+= Kraften verkar ut ur pappret.
+## 3.171
+? Skilj på pilen mellan kontakterna och de vågräta pilarna. Vilken pil ska höger tumme följa?
+# Högerhandsregeln
+Tummen pekar nedåt längs strömmen och fingrarna åt höger längs fältet. Handflatan är då vänd ut ur pappret.
+= Kraften verkar ut ur pappret.
+## 3.172
+? Håll höger tumme uppåt längs strömmen. Låt fingrarna följa fältpilarna. Är handflatan vänd mot dig eller bort från dig?
+# Högerhandsregeln
+Tummen pekar uppåt längs strömmen och fingrarna åt vänster längs fältet. Handflatan är då vänd ut ur pappret.
+= Kraften verkar ut ur pappret.
+## 3.358
+? Vilken vinkel bildar ledaren med fältet? Hur beror kraften på den vinkeln?
+?a Vilken vinkel bildar ledaren med fältet?
+?b Hur beror kraften på vinkeln mellan ledaren och fältet?
+?c Vad blir sinus för vinkeln när ledaren är parallell med fältet?
+a)
+# Kraften per meter ledare: \(\dfrac{F}{l}=BI\sin\alpha\)
+Vinkeln är 90°, och \(\sin90^\circ=1\).
+$ \frac{F}{l}=0,90\cdot6,40\approx5,8~N/m
+= Kraften är 5,8 N per meter ledare.
+b)
+# Kraften per meter ledare: \(\dfrac{F}{l}=BI\sin\alpha\)
+$ \frac{F}{l}=0,90\cdot6,40\cdot\sin35,0^\circ\approx3,3~N/m
+= Kraften är 3,3 N per meter ledare.
+c)
+# Kraften per meter ledare: \(\dfrac{F}{l}=BI\sin\alpha\)
+Vinkeln är 0°, och \(\sin0^\circ=0\).
+= Kraften är 0 N per meter ledare.
+## 3.359
+? Hur är ledaren riktad när kraften är som störst?
+# Störst kraft när ledaren är vinkelrät mot fältet: \(F=BIl\), lös ut \(I\)
+$ I=\frac{0,625}{0,0800\cdot4,80}\approx1,63~A
+= Strömmen är 1,63 A.
+## 3.361
+? Hur beror kraften på vinkeln? Vid vilken vinkel är kraften störst?
+# Kraften på en ledare i ett magnetfält: \(F=BIl\sin\alpha\)
+Den största kraften är \(BIl\). Kraften är 45,0 % av den.
+$ \sin\alpha=0,450
+$ \alpha\approx26,7^\circ
+= Vinkeln är 26,7°.
+## 3.362
+? Hur lång ledare krävs i fältet för att kraften ska bli 5,0 N?
+# Kraften på en ledare vinkelrätt mot fältet: \(F=BIl\), lös ut \(l\)
+$ l=\frac{5,0}{1,5\cdot3,5}\approx0,952~m
+# Andelen av ledaren
+$ \frac{0,952}{1,4}=0,68
+= 68 % av ledaren är i fältet.
+## 3.363
+? Hur lång del av kabeln är som mest i fältet?
+# Kraften är störst när kabeln går längs polernas diameter
+Då är 55,5 cm av kabeln i fältet.
+# Kraften på en ledare vinkelrätt mot fältet: \(F=BIl\), lös ut \(B\)
+$ B=\frac{1,28}{6,45\cdot0,555}\approx0,358~T
+= Flödestätheten är 0,358 T.
+## 3.364
+? Vilka två krafter verkar på ledaren? Hur stor massa har en meter av den?
+# Massan av en meter ledare: \(m=\rho V\) och \(V=\pi r^2l\)
+$ m=2700\cdot\pi\cdot(0,50\cdot10^{-3})^2\cdot1\approx2,121\cdot10^{-3}~kg
+# Ledaren svävar: \(F_{\text{upp}}=F_{\text{ned}}\)
+$ BIl=mg
+$ I=\frac{2,121\cdot10^{-3}\cdot9,82}{50\cdot10^{-6}\cdot1}\approx417~A
+= Strömmen måste vara cirka 420 A.
+## 3.365
+? Hur stor ström går genom tråden? Vilka två krafter verkar på den när den svävar?
+# Trådens tvärsnittsarea: \(A=\pi r^2\)
+$ A=\pi\cdot(0,500\cdot10^{-3})^2\approx7,854\cdot10^{-7}~m^2
+# Trådens resistans: \(R=\dfrac{\rho l}{A}\)
+$ R=\frac{1,7\cdot10^{-8}\cdot2,00}{7,854\cdot10^{-7}}\approx0,0433~\Omega
+# Ohms lag: \(U=RI\), lös ut \(I\)
+$ I=\frac{1,5}{0,0433}\approx34,6~A
+# Trådens massa: \(m=\rho V\) och \(V=Al\)
+$ m=8960\cdot7,854\cdot10^{-7}\cdot2,00\approx0,01407~kg
+# Tråden svävar: \(F_{\text{upp}}=F_{\text{ned}}\)
+$ BIl=mg
+$ B=\frac{0,01407\cdot9,82}{34,6\cdot2,00}\approx0,0020~T
+= Flödestätheten är 0,0020 T.
+## 3.460
+? Vilken vinkel bildar ledaren med fältet? Vilka storheter bestämmer kraften?
+# Kraften på en ledare vinkelrätt mot fältet: \(F=BIl\)
+$ F=0,25\cdot4,0\cdot0,50=0,50~N
+= Kraften på ledaren är 0,50 N.
+## 3.461
+? Vilka storheter bestämmer kraften? I vilken enhet ska längden vara?
+# Kraften på en ledare vinkelrätt mot fältet: \(F=BIl\)
+$ F=0,080\cdot2,5\cdot0,20=0,040~N
+= Kraften på staven är 0,040 N.
+## 3.464
+? Vad betyder kryssen? Rikta höger tumme längs strömmen och de andra fingrarna längs magnetfältet.
+# Högerhandsregeln
+Tummen pekar åt höger längs strömmen och fingrarna in i pappret längs fältet. Handflatan är då vänd uppåt.
+= Kraften verkar uppåt.
+## 3.465
+? Vilken vinkel bildar strömmen med fältet?
+# Kraften på en ledare i ett magnetfält: \(F=BIl\sin\alpha\)
+Strömmen och fältet är parallella. Vinkeln är då 0°, och \(\sin0^\circ=0\).
+= Kraften är noll.
+## 3.466
+? Hur beror kraften på strömmen?
+# Kraften är proportionell mot strömmen: \(F=BIl\)
+Dubbelt så stor ström ger dubbelt så stor kraft.
+$ F=2\cdot0,30=0,60~N
+= Kraften blir 0,60 N.
+## 3.467
+? Tänk dig att du ser spetsen på en pil i varje punkt. Åt vilket håll ska fingrarna peka om tummen följer strömmen?
+# Högerhandsregeln
+Tummen pekar nedåt längs strömmen och fingrarna ut ur pappret längs fältet. Handflatan är då vänd åt vänster.
+= Kraften verkar åt vänster.

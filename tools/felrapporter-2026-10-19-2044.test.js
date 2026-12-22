@@ -20,7 +20,7 @@ test('Avrundning utgår från räknat fullvärde med frågans noggrannhet',()=>{
    assert.ok(q(id).t.includes(precision+' decimal'));assert.equal(q(id).miniräknare,true);
  }
  assert.deepEqual(q('2.188').rättSvar,[5/(2*Math.PI),20]);assert.deepEqual(q('2.188').tolerans,[.005,0]);
- assert.match(q('2.188').spelDelar[1].s,/5\/\(2\\pi\)/); // B-facit härleder sin egen radiehastighet.
+ assert.match(q('2.188').spelDelar[1].s,/\\frac\{5\{,\}0\}\{2\\pi\}/); // B-facit härleder sin egen radiehastighet.
  assert.deepEqual(q('2.187').rättSvar,[12*Math.PI,4.8*Math.PI]);
  for(const p of q('2.187').spelDelar)assert.match(p.fraga,/en decimal/);
 });
@@ -47,6 +47,9 @@ test('Granskningsspåret omfattar varje förändring och bevarar övriga bankobj
  // Facitgranskningen 2026-11-20 tog bort maskinskrivna mallrader ur facit (s, ledtrad) med tools/sprak/mallblock_bort.py.
   // Förmågegranskningen 2026-12-02 (agent/MATEMATIK_FORMAGOR_2026-12-02.md) ändrade bara formaga; den jämförs inte här.
  const SPRAK=['t','spelIntro','spelDelar','kgInstruktion','visaAlternativ','s','ledtrad','formaga'];const utanS=o=>Object.fromEntries(Object.entries(o).filter(([k])=>!SPRAK.includes(k)));
+ // 1.27 a och b fick nya tal 2026-12-22 (dubblett av 1.166); allt annat på kortet jämförs som förut.
+ assert.deepEqual(q('1.27').rättSvar.slice(0,2),['\\frac{2\\pi}9','\\frac{3\\pi}5']);
+ report.changes.find(x=>x.id==='1.27').after.rättSvar.splice(0,2,'\\frac{2\\pi}9','\\frac{3\\pi}5');
  for(const item of report.changes){const t=q(item.id);if(t.svarstyp==='alternativ'&&item.after.svarstyp!=='alternativ')assert.deepEqual(utanS(utan(t)),utanS(utan(item.after)),item.id);else assert.deepEqual(utanS(t),utanS(item.after),item.id);}
  for(const id of report.reviewed){const t=q(id);assert.ok(!t.geogebra||t.miniräknare,id);
   for(const p of t.spelDelar||[])assert.ok(!(p.geogebra??t.geogebra)||(p.miniräknare??t.miniräknare),id);

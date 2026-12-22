@@ -1,0 +1,505 @@
+## 2.71
+? Vilket samband finns mellan hastighet, frekvens och våglängd?
+# Vågens hastighet: \(v=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{340}{680}=0,50~m
+= Våglängden är 0,50 m.
+## 2.72
+? Hur lång sträcka har ljudet färdats när du hör ekot?
+# Ljudet går både till väggen och tillbaka
+$ s=2\cdot102=204~m
+# Tiden: \(t=\dfrac{s}{v}\)
+$ t=\frac{204}{340}=0,60~s
+= Ekot kommer tillbaka efter 0,60 s.
+## 2.83
+? Hur lång sträcka har ljudet färdats när ekot registreras?
+# Ljudet går både till väggen och tillbaka
+$ s=2\cdot51=102~m
+# Hastigheten: \(v=\dfrac{s}{t}\)
+$ v=\frac{102}{0,30}=340~m/s
+= Ljudhastigheten är 340 m/s.
+## 2.96
+? Vilken intensitet jämförs ljudet med när man anger ljudnivån?
+# Ljudnivån: \(L=10\lg\dfrac{I}{I_0}\)
+\(I_0=10^{-12}\) W/m² är hörtröskeln.
+$ L=10\lg\frac{1,0\cdot10^{-6}}{10^{-12}}=10\lg10^6=60~dB
+= Ljudnivån är 60 dB.
+## 2.97
+? Hur stor är skillnaden i ljudnivå? Vilken faktor motsvarar den?
+# Skillnaden i ljudnivå
+$ \Delta L=70-60=10~dB
+# Intensiteterna jämförs: \(\dfrac{I_2}{I_1}=10^{\Delta L/10}\)
+$ \frac{I_2}{I_1}=10^{10/10}=10
+= Intensiteten blir 10 gånger större.
+## 2.98
+? Över vilken yta har ljudeffekten spridits när ljudet har nått 4,0 m bort?
+# Effekten sprids över ett klot: \(I=\dfrac{P}{4\pi r^2}\)
+$ I=\frac{0,050}{4\pi\cdot4,0^2}\approx2,5\cdot10^{-4}~W/m^2
+= Ljudintensiteten är 2,5·10⁻⁴ W/m².
+## 2.100
+? Mellan vilka frekvenser kan en ung människa höra?
+# Människan hör ungefär mellan 20 Hz och 20 kHz
+15 kHz ligger inom området. 25 kHz ligger över gränsen och är ultraljud.
+= Ljudet med frekvensen 15 kHz ligger inom hörselområdet.
+## 2.102
+? Kan man ta medelvärdet av decibeltal? Vad behöver du räkna om ljudnivåerna till först?
+# Räkna om ljudnivåerna till intensitet: \(\dfrac{I}{I_0}=10^{L/10}\)
+$ 10^{90/10}=1,00\cdot10^9
+$ 10^{87/10}\approx5,01\cdot10^8
+# Medelintensiteten under de fyra timmarna
+De 87 decibelen varar tre gånger så länge och räknas därför tre gånger.
+$ \frac{1,00\cdot10^9\cdot1,0+5,01\cdot10^8\cdot3,0}{4,0}\approx6,26\cdot10^8
+# Tillbaka till ljudnivå: \(L=10\lg\dfrac{I}{I_0}\)
+$ L=10\lg(6,26\cdot10^8)\approx88~dB
+= Den konstanta ljudnivån är cirka 88 dB.
+## 2.106
+? Vilket samband finns mellan hastighet, frekvens och våglängd? Hur många hertz är 50 kHz?
+# Vågens hastighet: \(v=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{1500}{50\cdot10^3}=0,030~m
+= Våglängden är 3,0 cm.
+## 2.107
+? Hur lång sträcka har pulsen färdats när ekot kommer tillbaka?
+# Sträckan ned till botten och tillbaka: \(s=vt\)
+$ s=1500\cdot0,80=1200~m
+# Djupet är halva sträckan
+$ d=\frac{1200}{2}=600~m
+= Djupet är 600 m.
+## 2.108
+? Vilken är den högsta frekvens som en människa kan höra?
+# Människan hör ungefär mellan 20 Hz och 20 kHz
+24 kHz ligger över den övre gränsen.
+= Ljudet är ultraljud, eftersom frekvensen är högre än 20 kHz.
+## 2.109
+? Vilket samband finns mellan hastighet, frekvens och våglängd?
+# Vågens hastighet: \(v=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{340}{8,0}=42,5~m
+= Våglängden är cirka 43 m.
+## 2.110
+? Hur ändras våglängden när frekvensen höjs? Hur små detaljer kan en våg visa?
+# Våglängden minskar när frekvensen ökar: \(\lambda=\dfrac{v}{f}\)
+Ljudhastigheten i en viss vävnad är ungefär konstant.
+# Små detaljer kräver kort våglängd
+En våg böjer sig förbi föremål som är mycket mindre än våglängden och ger då inget tydligt eko.
+I praktiken måste man kompromissa. Ljud med hög frekvens dämpas mer i kroppen och når inte lika djupt.
+= Högre frekvens ger kortare våglängd, och då syns mindre detaljer i bilden.
+## 2.111
+? Hur lång sträcka har pulsen färdats under de 130 mikrosekunderna?
+# Sträckan in till gränsytan och tillbaka: \(s=vt\)
+$ s=1540\cdot130\cdot10^{-6}\approx0,200~m
+# Djupet är halva sträckan
+$ d=\frac{0,200}{2}=0,10~m
+= Gränsytan ligger 10 cm djupt.
+## 2.113
+? Vilken våglängd ger den lägsta frekvensen som duger?
+# Den längsta tillåtna våglängden ger den lägsta frekvensen
+$ \lambda=0,50\cdot10^{-3}~m
+# Vågens hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f=\frac{1540}{0,50\cdot10^{-3}}\approx3,1\cdot10^6~Hz
+= Frekvensen måste vara minst 3,1 MHz.
+## 2.194
+? Vilket samband finns mellan ljudnivå och intensitet? Hur blir du av med logaritmen?
+# Ljudnivån: \(L=10\lg\dfrac{I}{I_0}\), lös ut \(I=I_0\cdot10^{L/10}\)
+\(I_0=10^{-12}\) W/m² är hörtröskeln.
+$ I=10^{-12}\cdot10^{60/10}=10^{-6}~W/m^2
+= Intensiteten är 1,0·10⁻⁶ W/m².
+## 2.195
+? Vilket samband finns mellan ljudnivå och intensitet? Hur blir du av med logaritmen?
+# Ljudnivån: \(L=10\lg\dfrac{I}{I_0}\), lös ut \(I=I_0\cdot10^{L/10}\)
+\(I_0=10^{-12}\) W/m² är hörtröskeln.
+$ I=10^{-12}\cdot10^{85/10}\approx3,2\cdot10^{-4}~W/m^2
+= Intensiteten är 3,2·10⁻⁴ W/m².
+## 2.196
+? Vilken faktor motsvarar 10 dB? Vad händer när ljudnivån ökar med 10 dB två gånger?
+# Intensiteterna jämförs: \(\dfrac{I_2}{I_1}=10^{\Delta L/10}\)
+$ \frac{I_2}{I_1}=10^{20/10}=100
+= Intensiteten är 100 gånger större.
+## 2.197
+? Vilken faktor motsvarar 30 dB? Vilken faktor motsvarar 40 dB?
+# Intensiteterna jämförs: \(\dfrac{I_2}{I_1}=10^{\Delta L/10}\)
+$ \frac{I_2}{I_1}=10^{35/10}\approx3160
+= Intensiteten är cirka 3 200 gånger större.
+## 2.173
+? Hur många pulser ger ett varv? Hur många varv snurrar rotorn på en sekund?
+?a Hur många pulser ger ett varv? Hur många varv snurrar rotorn på en sekund?
+?b Vilken frekvens har pulserna? Hur hör den ihop med våglängden?
+?c Vilken är den lägsta frekvens som en människa kan höra?
+a)
+# Antalet varv per sekund
+$ \frac{12}{60}=0,20~Hz
+# Tre blad ger tre pulser per varv
+$ f=3\cdot0,20=0,60~Hz
+= Frekvensen är 0,60 Hz.
+b)
+# Pulsernas frekvens
+$ f=3\cdot\frac{12}{60}=0,60~Hz
+# Vågens hastighet: \(v=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{340}{0,60}\approx570~m
+= Våglängden är cirka 570 m.
+c)
+# Människan hör ungefär mellan 20 Hz och 20 kHz
+Pulserna kommer med frekvensen 0,60 Hz, långt under den lägsta hörbara frekvensen.
+# Tryckändringarna finns ändå
+De kan kännas i kroppen och få fönster att skallra.
+= Pulserna är infraljud. Örat uppfattar dem inte som en ton, men tryckändringarna kan kännas.
+## 2.301
+? Mellan vilka frekvenser kan en människa höra?
+# Människan hör ungefär mellan 20 Hz och 20 kHz
+15 Hz ligger under den nedre gränsen.
+= Infraljud.
+## 2.321
+? Över vilken yta har effekten spridits på avståndet 4,3 m? Vad är lika på alla avstånd?
+?a Över vilken yta har effekten spridits på avståndet 4,3 m?
+?b Vilken effekt har källan? Över vilken yta har den spridits på 3,1 m avstånd?
+?c Vilken effekt har källan? Hur många sekunder är en timme?
+# Effekten sprids över ett klot: \(I=\dfrac{P}{4\pi r^2}\), lös ut \(P\)
+$ P=0,026\cdot4\pi\cdot4,3^2\approx6,04~W
+a)
+= Ljudeffekten är 6,0 W.
+b)
+# Intensiteten på 3,1 m avstånd: \(I=\dfrac{P}{4\pi r^2}\)
+$ I=\frac{6,04}{4\pi\cdot3,1^2}\approx0,050~W/m^2
+= Intensiteten är 0,050 W/m².
+c)
+# Energin: \(E=Pt\)
+$ E=6,04\cdot3600\approx22 000~J
+= Ljudenergin är cirka 22 000 J.
+## 2.322
+? Vilken intensitet motsvarar 55 dB? Hur stor del av ljudet träffar trumhinnan?
+?a Vilket samband finns mellan ljudnivå och intensitet?
+?b Vilken intensitet har ljudet? Hur stor effekt träffar trumhinnan?
+?c Hur mycket energi tar trumhinnan emot på en sekund? Hur många sekunder går det på ett år?
+# Intensiteten: \(I=I_0\cdot10^{L/10}\)
+\(I_0=10^{-12}\) W/m² är hörtröskeln.
+$ I=10^{-12}\cdot10^{55/10}\approx3,16\cdot10^{-7}~W/m^2
+a)
+= Ljudintensiteten är 3,2·10⁻⁷ W/m².
+b)
+# Energin som träffar trumhinnan: \(E=IAt\)
+$ E=3,16\cdot10^{-7}\cdot5,0\cdot10^{-5}\cdot1,0\approx1,6\cdot10^{-11}~J
+= Varje sekund träffas trumhinnan av 1,6·10⁻¹¹ J.
+c)
+# Effekten mot trumhinnan: \(P=IA\)
+$ P=3,16\cdot10^{-7}\cdot5,0\cdot10^{-5}\approx1,58\cdot10^{-11}~W
+# Tiden: \(t=\dfrac{E}{P}\)
+$ t=\frac{1,0}{1,58\cdot10^{-11}}\approx6,33\cdot10^{10}~s
+# Sekunder till år
+$ \frac{6,33\cdot10^{10}}{365\cdot24\cdot3600}\approx2010
+= Det dröjer cirka 2 000 år.
+## 2.323
+? Vilken intensitet motsvarar 130 dB? Över vilken yta har ljudet spridits?
+?a Vilken intensitet motsvarar 130 dB? Över vilken yta har ljudet spridits på 2,5 m avstånd?
+?b Vilken intensitet motsvarar 94 dB? Hur många gånger svagare är det än vid 130 dB?
+# Intensiteten 2,5 m från scenen: \(I=I_0\cdot10^{L/10}\)
+\(I_0=10^{-12}\) W/m² är hörtröskeln.
+$ I=10^{-12}\cdot10^{130/10}=10~W/m^2
+# Effekten sprids över ett klot: \(I=\dfrac{P}{4\pi r^2}\), lös ut \(P\)
+$ P=10\cdot4\pi\cdot2,5^2\approx785~W
+a)
+= Ljudeffekten är cirka 790 W.
+b)
+# Intensiteten vid gränsvärdet 94 dB
+$ I=10^{-12}\cdot10^{94/10}\approx2,51\cdot10^{-3}~W/m^2
+# Lös ut avståndet: \(r=\sqrt{\dfrac{P}{4\pi I}}\)
+$ r=\sqrt{\frac{785}{4\pi\cdot2,51\cdot10^{-3}}}\approx158~m
+= Man måste vara mer än cirka 160 m från scenen.
+## 2.324
+? Hur ändras intensiteten när avståndet halveras? Vad är lika på båda avstånden?
+# Effekten är densamma på alla avstånd: \(I_1r_1^2=I_2r_2^2\)
+Intensiteten är \(I=\dfrac{P}{4\pi r^2}\), så \(I\cdot r^2\) är konstant.
+$ r_2^2=\frac{0,11\cdot7,5^2}{1,0}\approx6,19
+$ r_2=\sqrt{6,19}\approx2,5~m
+= Man kan gå fram till 2,5 m från föremålet.
+## 2.325
+? Vilken intensitet motsvarar 20 dB? Hur stor area har trumhinnan?
+?a Vilken intensitet motsvarar 20 dB? Hur stor area har trumhinnan?
+?b Hur mycket energi tar trumhinnan emot? Hur hör rörelseenergi och fart ihop?
+# Intensiteten: \(I=I_0\cdot10^{L/10}\)
+\(I_0=10^{-12}\) W/m² är hörtröskeln.
+$ I=10^{-12}\cdot10^{20/10}=10^{-10}~W/m^2
+# Trumhinnans area: \(A=\pi r^2\)
+$ A=\pi\cdot(4,2\cdot10^{-3})^2\approx5,54\cdot10^{-5}~m^2
+# Energin: \(E=IAt\)
+$ E=10^{-10}\cdot5,54\cdot10^{-5}\cdot1,0=5,54\cdot10^{-15}~J
+a)
+= Trumhinnan tar emot 5,5·10⁻¹⁵ J.
+b)
+# Rörelseenergi: \(E_k=\dfrac{mv^2}{2}\), lös ut \(v\)
+Myggans massa är 2,0 mg = 2,0·10⁻⁶ kg.
+$ v=\sqrt{\frac{2\cdot5,54\cdot10^{-15}}{2,0\cdot10^{-6}}}\approx7,4\cdot10^{-5}~m/s
+= Myggan flyger med farten 0,074 mm/s.
+## 2.326
+? Vilken intensitet motsvarar 110 dB? Hur stor area har trumhinnan?
+?a Vilken intensitet motsvarar 110 dB? Hur stor area har trumhinnan?
+?b Hur mycket energi tar trumhinnan emot? Hur hör rörelseenergi och fart ihop?
+# Intensiteten: \(I=I_0\cdot10^{L/10}\)
+\(I_0=10^{-12}\) W/m² är hörtröskeln.
+$ I=10^{-12}\cdot10^{110/10}=0,10~W/m^2
+# Trumhinnans area: \(A=\pi r^2\)
+$ A=\pi\cdot(4,2\cdot10^{-3})^2\approx5,54\cdot10^{-5}~m^2
+# Energin: \(E=IAt\)
+$ E=0,10\cdot5,54\cdot10^{-5}\cdot1,0=5,54\cdot10^{-6}~J
+a)
+= Trumhinnan tar emot 5,5·10⁻⁶ J.
+b)
+# Rörelseenergi: \(E_k=\dfrac{mv^2}{2}\), lös ut \(v\)
+Myggans massa är 2,0 mg = 2,0·10⁻⁶ kg.
+$ v=\sqrt{\frac{2\cdot5,54\cdot10^{-6}}{2,0\cdot10^{-6}}}\approx2,4~m/s
+= Myggan flyger med farten 2,4 m/s.
+## 2.327
+? Över vilken yta har ljudet spridits när det når observatören? Vad är intensiteten ett mått på?
+?a Över vilken yta har ljudet spridits när det når observatören?
+?b Vilket samband finns mellan intensitet och ljudnivå?
+a)
+# Effekten sprids över ett klot: \(I=\dfrac{P}{4\pi r^2}\), lös ut \(P\)
+$ P=7,00\cdot10^{-2}\cdot4\pi\cdot100^2\approx8796~W
+# Energin: \(E=Pt\)
+$ E=8796\cdot0,200\approx1760~J
+= Ljudenergin var 1 760 J.
+b)
+# Ljudnivån: \(L=10\lg\dfrac{I}{I_0}\)
+\(I_0=10^{-12}\) W/m² är hörtröskeln.
+$ L=10\lg\frac{7,00\cdot10^{-2}}{10^{-12}}\approx108~dB
+= Ljudnivån var 108 dB.
+## 2.328
+? Vilken intensitet motsvarar 80,0 dB? Hur många sekunder är tre minuter?
+# Intensiteten: \(I=I_0\cdot10^{L/10}\)
+\(I_0=10^{-12}\) W/m² är hörtröskeln.
+$ I=10^{-12}\cdot10^{80,0/10}=10^{-4}~W/m^2
+# Energin: \(E=IAt\)
+$ E=10^{-4}\cdot0,600\cdot10^{-4}\cdot180\approx1,1\cdot10^{-6}~J
+= Trumhinnan absorberar 1,1·10⁻⁶ J.
+## 2.329
+? Vilken intensitet motsvarar 71 dB? Över vilken yta har ljudet spridits?
+# Intensiteten: \(I=I_0\cdot10^{L/10}\)
+\(I_0=10^{-12}\) W/m² är hörtröskeln.
+$ I=10^{-12}\cdot10^{71/10}\approx1,26\cdot10^{-5}~W/m^2
+# Effekten sprids över ett klot: \(I=\dfrac{P}{4\pi r^2}\), lös ut \(P\)
+$ P=1,26\cdot10^{-5}\cdot4\pi\cdot25^2\approx0,099~W
+= Ljudeffekten är 0,099 W.
+## 2.330
+? Vilket samband finns mellan ljudnivå och intensitet? Hur beror intensiteten på avståndet?
+?a Vilket samband finns mellan ljudnivå och intensitet?
+?b Hur beror intensiteten på avståndet?
+a)
+# Intensiteten: \(I=I_0\cdot10^{L/10}\)
+\(I_0=10^{-12}\) W/m² är hörtröskeln.
+$ I=10^{-12}\cdot10^{53/10}\approx2,0\cdot10^{-7}~W/m^2
+= Ljudintensiteten i A är 2,0·10⁻⁷ W/m².
+b)
+# Effekten sprids över ett klot: \(I=\dfrac{P}{4\pi r^2}\)
+En fjärdedel av intensiteten betyder att \(r^2\) är fyra gånger så stort. Då är avståndet dubbelt så långt.
+$ r=2\cdot3,0=6,0~m
+= Man ska gå till 6,0 m från källan.
+## 2.331
+? Hur många gånger längre bort ligger Rodriguez? Hur mycket minskar intensiteten då?
+# Effekten är densamma på alla avstånd: \(\dfrac{I_2}{I_1}=\left(\dfrac{r_1}{r_2}\right)^2\)
+$ \frac{I_2}{I_1}=\left(\frac{161}{4500}\right)^2\approx1,28\cdot10^{-3}
+# Skillnaden i ljudnivå: \(\Delta L=10\lg\dfrac{I_2}{I_1}\)
+$ \Delta L=10\lg(1,28\cdot10^{-3})\approx-28,9~dB
+# Ljudnivån på Rodriguez
+$ L=180-28,9\approx151~dB
+= Ljudnivån borde ha varit cirka 151 dB.
+## 2.333
+? Vilken faktor motsvarar 30 dB? Vad händer med ljudnivån när intensiteten halveras?
+?a Vilken faktor motsvarar 30 dB? Hur stor del av intensiteten är kvar?
+?b Vilket samband finns mellan skillnaden i ljudnivå och kvoten mellan intensiteterna?
+a)
+# Intensiteterna jämförs: \(\dfrac{I_2}{I_1}=10^{\Delta L/10}\)
+$ \frac{I_2}{I_1}=10^{-30/10}=0,001
+En tusendel är kvar, alltså 0,1 %.
+$ 100-0,1=99,9~%
+= Intensiteten minskar med 99,9 %.
+b)
+# Skillnaden i ljudnivå: \(\Delta L=10\lg\dfrac{I_1}{I_2}\)
+Intensiteten före är dubbelt så stor som intensiteten efter.
+$ \Delta L=10\lg2\approx3,0~dB
+= Ljudnivån sjunker med 3,0 dB.
+## 2.334
+? Hur många gånger större blir intensiteten med fyra bebisar? Vad händer om den ökar lika många gånger igen?
+?a Hur många gånger större blir intensiteten med fyra bebisar?
+?b Hur många gånger större måste intensiteten bli för att ljudnivån ska öka lika mycket en gång till?
+a)
+# Fyra bebisar ger fyra gånger så stor intensitet: \(\Delta L=10\lg\dfrac{I_2}{I_1}\)
+$ \Delta L=10\lg4\approx6,0~dB
+= Ljudnivån blir 6,0 dB högre.
+b)
+# Lika stor ökning av ljudnivån är samma faktor i intensitet
+Från en till fyra bebisar blev intensiteten fyra gånger så stor. Den ska bli fyra gånger så stor en gång till.
+$ 4\cdot4=16
+= Det måste vara 16 bebisar som skriker.
+## 2.335
+? Kan man addera decibeltal? Vad behöver du räkna om ljudnivåerna till?
+?a Vilken ljudnivå ger den starkaste maskinen? Vilken intensitet motsvarar den?
+?b Kan man addera decibeltal? Vad behöver du räkna om ljudnivåerna till?
+?c Vilken är den totala intensiteten? Kan man addera decibeltal?
+a)
+# Den starkaste maskinen ger 93 dB: \(I=I_0\cdot10^{L/10}\)
+\(I_0=10^{-12}\) W/m² är hörtröskeln.
+$ I=10^{-12}\cdot10^{93/10}\approx2,0\cdot10^{-3}~W/m^2
+= Intensiteten är 2,0·10⁻³ W/m².
+b)
+# Räkna om varje ljudnivå: \(I=I_0\cdot10^{L/10}\)
+$ I_1=10^{-12}\cdot10^{85/10}\approx3,2\cdot10^{-4}~W/m^2
+$ I_2=10^{-12}\cdot10^{90/10}=1,0\cdot10^{-3}~W/m^2
+$ I_3=10^{-12}\cdot10^{93/10}\approx2,0\cdot10^{-3}~W/m^2
+# Intensiteterna kan adderas
+$ I=(0,32+1,0+2,0)\cdot10^{-3}\approx3,3\cdot10^{-3}~W/m^2
+= Den totala intensiteten är 3,3·10⁻³ W/m².
+c)
+# Räkna om till intensitet och addera: \(I=I_0\cdot10^{L/10}\)
+$ I=10^{-12}\cdot(10^{8,5}+10^{9,0}+10^{9,3})\approx3,31\cdot10^{-3}~W/m^2
+# Den totala ljudnivån: \(L=10\lg\dfrac{I}{I_0}\)
+$ L=10\lg\frac{3,31\cdot10^{-3}}{10^{-12}}\approx95~dB
+= Den totala ljudnivån är 95 dB.
+## 2.338
+? Vilken intensitet motsvarar 50 dB? Hur många gånger närmare tåget är personen?
+?a Vilken intensitet motsvarar 50 dB? Över vilken yta har ljudet spridits?
+?b Hur många gånger närmare tåget är personen? Hur många gånger större blir då intensiteten?
+a)
+# Intensiteten vid korsningen: \(I=I_0\cdot10^{L/10}\)
+\(I_0=10^{-12}\) W/m² är hörtröskeln.
+$ I=10^{-12}\cdot10^{50/10}=10^{-7}~W/m^2
+# Effekten sprids över ett klot: \(I=\dfrac{P}{4\pi r^2}\), lös ut \(P\)
+$ P=10^{-7}\cdot4\pi\cdot(10\cdot10^3)^2\approx126~W
+= Ljudeffekten är cirka 130 W.
+b)
+# Effekten är densamma på alla avstånd: \(\dfrac{I_2}{I_1}=\left(\dfrac{r_1}{r_2}\right)^2\)
+$ \frac{I_2}{I_1}=\left(\frac{10 000}{50}\right)^2=40 000
+# Skillnaden i ljudnivå: \(\Delta L=10\lg\dfrac{I_2}{I_1}\)
+$ \Delta L=10\lg40 000\approx46~dB
+$ L=50+46=96~dB
+= Ljudnivån är 96 dB.
+## 2.339
+? Kan man addera decibeltal? Vad behöver du räkna om ljudnivåerna till?
+?a Vilka intensiteter motsvarar 80,0 dB och 75,0 dB?
+?b Vilken är den totala intensiteten? Vilken ljudnivå motsvarar den?
+# Räkna om ljudnivåerna: \(I=I_0\cdot10^{L/10}\)
+\(I_0=10^{-12}\) W/m² är hörtröskeln.
+$ I_1=10^{-12}\cdot10^{80,0/10}=1,00\cdot10^{-4}~W/m^2
+$ I_2=10^{-12}\cdot10^{75,0/10}\approx0,316\cdot10^{-4}~W/m^2
+# Intensiteterna kan adderas
+$ I=(1,00+0,316)\cdot10^{-4}\approx1,32\cdot10^{-4}~W/m^2
+a)
+= Den totala intensiteten är 1,32·10⁻⁴ W/m².
+b)
+# Den totala ljudnivån: \(L=10\lg\dfrac{I}{I_0}\)
+$ L=10\lg\frac{1,32\cdot10^{-4}}{10^{-12}}\approx81,2~dB
+= Den totala ljudnivån är 81,2 dB.
+## 2.340
+? Vilket samband finns mellan skillnaden i ljudnivå och kvoten mellan intensiteterna?
+?a Vilken faktor motsvarar 10 dB? Blir faktorn för 5,0 dB större eller mindre?
+?b Vilket samband finns mellan skillnaden i ljudnivå och kvoten mellan intensiteterna?
+?c Vilken förändringsfaktor motsvarar 1,00 dB?
+a)
+# Intensiteterna jämförs: \(\dfrac{I_2}{I_1}=10^{\Delta L/10}\)
+$ \frac{I_2}{I_1}=10^{5,0/10}\approx3,2
+= Den starkare källan har 3,2 gånger större intensitet.
+b)
+# Skillnaden i ljudnivå: \(\Delta L=10\lg\dfrac{I_2}{I_1}\)
+$ \Delta L=10\lg100=20~dB
+= Skillnaden är 20 dB.
+c)
+# Förändringsfaktorn: \(\dfrac{I_2}{I_1}=10^{\Delta L/10}\)
+$ \frac{I_2}{I_1}=10^{1,00/10}\approx1,26
+= Intensiteten ökar med 26 %.
+## 2.342
+? Vilken faktor motsvarar 30,0 dB?
+# Intensiteterna jämförs: \(\dfrac{I_2}{I_1}=10^{\Delta L/10}\)
+$ \frac{I_2}{I_1}=10^{30,0/10}=1000
+# Den förstärkta intensiteten
+$ I_2=1000\cdot3,0\cdot10^{-11}=3,0\cdot10^{-8}~W/m^2
+= Hörapparaten ger intensiteten 3,0·10⁻⁸ W/m².
+## 2.344
+? Hur långt från explosionen är var och en? Hur beror intensiteten på avståndet?
+?a Hur långt från explosionen är Bo? Hur beror intensiteten på avståndet?
+?b Hur långt från explosionen är Cecilia? Hur beror intensiteten på avståndet?
+a)
+# Bos avstånd till explosionen med Pythagoras sats: \(r^2=a^2+b^2\)
+$ r^2=100^2+100^2=20 000~m^2
+# Effekten är densamma på alla avstånd: \(\dfrac{I_1}{I_2}=\dfrac{r_2^2}{r_1^2}\)
+$ \frac{I_1}{I_2}=\frac{20 000}{100^2}=2,0
+= Adam uppfattar 2,0 gånger större intensitet än Bo.
+b)
+# Cecilias avstånd till explosionen med Pythagoras sats: \(r^2=a^2+b^2\)
+$ r^2=100^2+200^2=50 000~m^2
+# Effekten är densamma på alla avstånd: \(\dfrac{I_1}{I_2}=\dfrac{r_2^2}{r_1^2}\)
+$ \frac{I_1}{I_2}=\frac{50 000}{100^2}=5,0
+= Adam uppfattar 5,0 gånger större intensitet än Cecilia.
+## 2.347
+? Hur stor del av bilarna finns kvar på kvällen? Hur stor del av intensiteten finns då kvar?
+# Intensiteten är proportionell mot antalet bilar
+$ \frac{I_2}{I_1}=\frac{5}{100}=0,05
+# Skillnaden i ljudnivå: \(\Delta L=10\lg\dfrac{I_2}{I_1}\)
+$ \Delta L=10\lg0,05\approx-13,0~dB
+$ L=80,0-13,0=67,0~dB
+= Ljudnivån på kvällen är 67,0 dB.
+## 2.348
+? Hur många gånger större är intensiteten hos den som hör 80 dB? Hur hör avstånden då ihop?
+?a Hur många gånger större är intensiteten hos den som hör 80 dB? Hur hör avstånden då ihop?
+?b Hur många gånger längre bort står den som hör 60 dB?
+# Intensiteterna jämförs: \(\dfrac{I_1}{I_2}=10^{\Delta L/10}\)
+$ \frac{I_1}{I_2}=10^{(80-60)/10}=100
+# Effekten är densamma på alla avstånd: \(\dfrac{I_1}{I_2}=\left(\dfrac{r_2}{r_1}\right)^2\)
+$ \frac{r_2}{r_1}=\sqrt{100}=10
+# Avstånden är tillsammans 36 m
+$ r_1+10r_1=36
+$ r_1=\frac{36}{11}\approx3,27~m
+a)
+= Den som hör 80 dB står 3,3 m från högtalaren.
+b)
+# Den andra står tio gånger så långt bort
+$ r_2=10\cdot3,27=32,7~m
+= Den som hör 60 dB står 33 m från högtalaren.
+## 2.349
+? Vilken intensitet ger en trumpet? Vad kan man addera, intensiteter eller ljudnivåer?
+?a Vilken intensitet ger en trumpet? Vad kan man addera, intensiteter eller ljudnivåer?
+?b Hur mycket minskar intensiteten från 1,00 m till 8,0 m?
+?c Vilken intensitet motsvarar 30 dB? Hur beror intensiteten på avståndet?
+# Intensiteten från en trumpet: \(I=I_0\cdot10^{L/10}\)
+\(I_0=10^{-12}\) W/m² är hörtröskeln.
+$ I=10^{-12}\cdot10^{115/10}\approx0,316~W/m^2
+# Fem trumpeter ger fem gånger så stor intensitet
+$ I=5\cdot0,316=1,58~W/m^2
+a)
+= Intensiteten är 1,58 W/m².
+b)
+# Effekten är densamma på alla avstånd: \(I_1r_1^2=I_2r_2^2\)
+$ I_2=\frac{1,58\cdot1,00^2}{8,0^2}\approx0,0247~W/m^2
+# Ljudnivån: \(L=10\lg\dfrac{I}{I_0}\)
+$ L=10\lg\frac{0,0247}{10^{-12}}\approx104~dB
+= Ljudnivån på första raden är 104 dB.
+c)
+# Intensiteten vid 30 dB
+$ I_2=10^{-12}\cdot10^{30/10}=10^{-9}~W/m^2
+# Effekten är densamma på alla avstånd: \(I_1r_1^2=I_2r_2^2\), lös ut \(r_2\)
+$ r_2=1,00\cdot\sqrt{\frac{1,58}{10^{-9}}}\approx39 800~m
+I verkligheten dämpas ljudet av luft och mark, så det hörs inte så långt.
+= Man ska vara cirka 40 km bort.
+## 2.350
+? Hur stor effekt går ut genom öppningarna? Över vilken yta sprids den sedan?
+?a Vilken intensitet motsvarar 101 dB? Hur stor effekt går ut genom öppningarna?
+?b Hur stor effekt går ut genom öppningarna? Över vilken yta har den spridits 1,00 km bort?
+?c Vilken ljudnivå skulle det vara utan dämpning? Hur mycket dämpas ljudet på 1,00 km?
+# Intensiteten i kyrkan: \(I=I_0\cdot10^{L/10}\)
+\(I_0=10^{-12}\) W/m² är hörtröskeln.
+$ I=10^{-12}\cdot10^{101/10}\approx0,0126~W/m^2
+# Effekten genom öppningarna: \(P=IA\)
+$ P=0,0126\cdot22,0\approx0,277~W
+a)
+# Energin: \(E=Pt\)
+Tiden är 20,0 min = 1 200 s.
+$ E=0,277\cdot1200\approx332~J
+= Ljudenergin är cirka 330 J.
+b)
+# Effekten sprids över ett klot: \(I=\dfrac{P}{4\pi r^2}\)
+$ I=\frac{0,277}{4\pi\cdot1000^2}\approx2,20\cdot10^{-8}~W/m^2
+# Ljudnivån: \(L=10\lg\dfrac{I}{I_0}\)
+$ L=10\lg\frac{2,20\cdot10^{-8}}{10^{-12}}\approx43,4~dB
+= Ljudnivån är 43,4 dB.
+c)
+# Intensiteten 1,00 km bort utan dämpning: \(I=\dfrac{P}{4\pi r^2}\)
+$ I=\frac{0,277}{4\pi\cdot1000^2}\approx2,20\cdot10^{-8}~W/m^2
+# Ljudnivån utan dämpning: \(L=10\lg\dfrac{I}{I_0}\)
+$ L=10\lg\frac{2,20\cdot10^{-8}}{10^{-12}}\approx43,4~dB
+# Luften dämpar ljudet med 11 dB på 1,00 km
+$ 43,4-11=32,4~dB
+= Ljudnivån är 32,4 dB.

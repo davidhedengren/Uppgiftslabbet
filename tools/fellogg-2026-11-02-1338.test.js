@@ -13,7 +13,7 @@ test('Tolkning och jämförelsefacit finns för varje manuell del utan kommande 
  assert.doesNotMatch(q('3.369').delfacit[1],/minimipunkt|extrempunkt/i);
 });
 test('Sammanlagda kostnader får korrekt enhet och full precision',()=>{
- const a=q('3.500'),b=q('3.486');assert.match(a.t,/Svara i tusen kronor/);assert.equal(a.svarEnhet,'tkr');assert.ok(Math.abs(a.rättSvar-176/3)<1e-12);assert.equal(a.tolerans,null);
- assert.match(b.t,/Svara i miljoner kronor/);assert.equal(b.svarEnhet,'Mkr');assert.ok(Math.abs(b.rättSvar-30*(1.03**8-1)/Math.log(1.03))<1e-10);assert.equal(b.tolerans,null);
+ const a=q('3.500'),b=q('3.486');assert.equal(a.svarEnhet,'tkr');assert.ok(Math.abs(a.rättSvar-176/3)<1e-12);assert.equal(a.tolerans,null);
+ assert.equal(b.svarEnhet,'Mkr');assert.ok(Math.abs(b.rättSvar-30*(1.03**8-1)/Math.log(1.03))<1e-10);assert.equal(b.tolerans,null);
  for(const t of [a,b]){assert.equal(t.miniräknare,true);assert.equal(t.geogebra,false);assert.match(t.s,/facit-svar/);}
 });

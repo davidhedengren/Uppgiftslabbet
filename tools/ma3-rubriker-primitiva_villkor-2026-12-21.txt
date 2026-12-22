@@ -1,0 +1,105 @@
+## 2.378
+? Bestäm först \(f(x)\) genom att ta fram en primitiv funktion till derivatan. Använd \(f(0)=4\) för att bestämma konstanten.
+# \(f\) är en primitiv funktion till \(f'\)
+$ f(x)=\frac{x^3}{3}-x+C
+# Bestäm \(C\) med \(f(0)=4\)
+$ C=4
+# Möjliga extrempunkter: \(f'(x)=0\)
+$ x^2-1=0\quad\Leftrightarrow\quad x=\pm1
+# Max om \(f''(x)\lt0\), min om \(f''(x)\gt0\)
+$ f''(x)=2x
+$ f''(-1)=-2\lt0
+$ f''(1)=2\gt0
+# Beräkna \(y\)-koordinaterna med \(f(x)\)
+$ f(-1)=-\frac13+1+4=\frac{14}{3}
+$ f(1)=\frac13-1+4=\frac{10}{3}
+= Maximipunkten är \(\left(-1, \frac{14}{3}\right)\) och minimipunkten är \(\left(1, \frac{10}{3}\right)\).
+## 3.25
+a)
+# Lös \(f'(x)=0\)
+$ x^2-4=0\quad\Leftrightarrow\quad x=\pm2
+# Teckentabell
+$ f'(-3)=5\gt0
+$ f'(0)=-4\lt0
+$ f'(3)=5\gt0
+% + -2 - 2 +
+= Växande för \(x\le-2\) och \(x\ge2\), avtagande för \(-2\le x\le2\).
+b)
+# Avläs teckentabellen
+Vid \(x=-2\) går tecknet från + till −. Vid \(x=2\) går det från − till +.
+= Maximipunkt för \(x=-2\) och minimipunkt för \(x=2\).
+c)
+# \(f\) är en primitiv funktion till \(f'\)
+$ f(x)=\frac{x^3}{3}-4x+C
+# Bestäm \(C\) med \(f(0)=3\)
+$ C=3
+# Beräkna \(y\)-koordinaterna med \(f(x)\)
+$ f(-2)=-\frac83+8+3=\frac{25}{3}
+$ f(2)=\frac83-8+3=-\frac73
+= \(\frac{25}{3}\) för maximipunkten och \(-\frac73\) för minimipunkten.
+## 3.67
+a)
+# Lös \(f'(x)=0\)
+$ 3(x-1)(x+2)=0\quad\Leftrightarrow\quad x=1\ \text{ eller }\ x=-2
+# Teckentabell
+$ f'(-3)=3\cdot(-4)\cdot(-1)=12\gt0
+$ f'(0)=3\cdot(-1)\cdot2=-6\lt0
+$ f'(2)=3\cdot1\cdot4=12\gt0
+% + -2 - 1 +
+= Maximipunkt för \(x=-2\) och minimipunkt för \(x=1\).
+b)
+# \(f\) är en primitiv funktion till \(f'\)
+$ f'(x)=3x^2+3x-6
+$ f(x)=x^3+\frac{3x^2}{2}-6x+C
+# Undersök funktionen när \(|x|\) är stort
+Termen \(x^3\) dominerar. Därför går \(f(x)\) mot \(\infty\) när \(x\) blir stort och mot \(-\infty\) när \(x\) blir mycket negativt.
+= Nej. Funktionen har varken något största eller något minsta värde på hela \(\mathbb R\).
+## 3.81
+# Bestäm alla primitiva funktioner
+$ F(x)=x^2-3x+C
+# Bestäm \(C\) med \(F(2)=5\)
+$ 2^2-3\cdot2+C=5\quad\Leftrightarrow\quad C=7
+## 3.88
+# Bestäm alla primitiva funktioner
+$ F(x)=x^3-2x+C
+# Bestäm \(C\) med \(F(1)=0\)
+$ 1^3-2\cdot1+C=0\quad\Leftrightarrow\quad C=1
+## 3.212
+? Bestäm en primitiv funktion till derivatan. Använd \(f(1)=5\) för att bestämma konstanten.
+# \(f\) är en primitiv funktion till \(f'\)
+$ f(x)=3x^2-12x+C
+# Bestäm \(C\) med \(f(1)=5\)
+$ 3-12+C=5\quad\Leftrightarrow\quad C=14
+$ f(x)=3x^2-12x+14
+# Lös \(f'(x)=0\)
+$ 6x-12=0\quad\Leftrightarrow\quad x=2
+\(f''(x)=6\) är positiv, så \(x=2\) ger ett minimum.
+# Beräkna det minsta värdet
+$ f(2)=12-24+14=2
+= \(f(x)=3x^2-12x+14\). Det minsta värdet är 2.
+## 3.220
+? Utveckla derivatan och bestäm en primitiv funktion. Vilka nollställen har derivatan?
+# Utveckla derivatan
+$ f'(x)=x^2-3ax-ax+3a^2=x^2-4ax+3a^2
+# \(f\) är en primitiv funktion till \(f'\)
+$ f(x)=\frac{x^3}{3}-2ax^2+3a^2x+C
+\(f(0)=0\) ger \(C=0\).
+# Max om \(f''(x)\lt0\), min om \(f''(x)\gt0\)
+Derivatan är noll för \(x=a\) och \(x=3a\).
+$ f''(x)=2x-4a
+$ f''(a)=-2a\lt0
+$ f''(3a)=2a\gt0
+# Beräkna maximi- och minimivärdet
+$ f(a)=\frac{a^3}{3}-2a^3+3a^3=\frac{4a^3}{3}
+$ f(3a)=9a^3-18a^3+9a^3=0
+# Beräkna skillnaden
+$ \frac{4a^3}{3}-0=\frac{4a^3}{3}
+= \(f(x)=\frac{x^3}{3}-2ax^2+3a^2x\). Maximipunkt för \(x=a\) och minimipunkt för \(x=3a\). Skillnaden mellan värdena är \(\frac{4a^3}{3}\).
+## 3.240
+# Bestäm alla primitiva funktioner
+$ F(x)=x^2-3x+C
+# Bestäm \(C\) med \(F(0)=1\)
+$ C=1
+# Kontrollera det andra villkoret
+$ F(2)=4-6+1=-1
+Villkoret \(F(2)=1\) är alltså inte uppfyllt. Konstanten är redan bestämd och går inte att ändra.

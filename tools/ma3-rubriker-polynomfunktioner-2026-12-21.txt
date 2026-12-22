@@ -1,0 +1,72 @@
+## 1.57
+? Jämför uttrycket med \(a(x-h)^2+k\). Vad visar \(h\), \(k\) och tecknet på \(a\)?
+# Extrempunkten i \(a(x-h)^2+k\) är \((h, k)\)
+\(h=1\) och \(k=-3\), så extrempunkten är \((1, -3)\). Symmetrilinjen går genom den.
+# Tecknet på \(a\) visar typen
+\(a=2\) är positivt, så parabeln öppnar uppåt och har en minimipunkt.
+= Symmetrilinjen är \(x=1\). Extrempunkten \((1, -3)\) är en minimipunkt.
+## 1.62
+? Jämför uttrycket med \(a(x-h)^2+k\). Vad visar \(h\), \(k\) och tecknet på \(a\)?
+# Extrempunkten i \(a(x-h)^2+k\) är \((h, k)\)
+\(h=2\) och \(k=4\), så extrempunkten är \((2, 4)\). Symmetrilinjen går genom den.
+# Tecknet på \(a\) visar typen
+\(a=-1\) är negativt, så parabeln öppnar nedåt och har en maximipunkt.
+= Symmetrilinjen är \(x=2\). Extrempunkten \((2, 4)\) är en maximipunkt.
+## 1.67
+? Jämför uttrycket med \(a(x-h)^2+k\). Skriv \(x+2\) som \(x-(\ldots)\). Vad blir \(h\)?
+# Extrempunkten i \(a(x-h)^2+k\) är \((h, k)\)
+$ 3(x+2)^2+1=3(x-(-2))^2+1
+\(h=-2\) och \(k=1\), så extrempunkten är \((-2, 1)\). Symmetrilinjen går genom den.
+# Tecknet på \(a\) visar typen
+\(a=3\) är positivt, så parabeln öppnar uppåt och har en minimipunkt.
+= Symmetrilinjen är \(x=-2\). Extrempunkten \((-2, 1)\) är en minimipunkt.
+## 1.171
+# Minsta värdet: parabelns minimipunkt
+Parabeln öppnar uppåt och har minimipunkten \((2, -1)\). \(x=2\) ligger i intervallet.
+# Största värdet: jämför ändpunkterna
+$ f(0)=(0-2)^2-1=3
+$ f(5)=(5-2)^2-1=8
+= Det minsta värdet är \(-1\) och det största är 8.
+## 1.195
+? Vad säger \(f(0)=f(4)\) om symmetrilinjen? Använd sedan formen \(a(x-h)^2+k\).
+# Symmetrilinjen ligger mitt emellan \(x=0\) och \(x=4\)
+$ x=\frac{0+4}{2}=2
+Det minsta värdet är \(-5\), så minimipunkten är \((2, -5)\).
+# Sätt in extrempunkten i \(a(x-h)^2+k\)
+$ f(x)=a(x-2)^2-5
+# Bestäm \(a\) med \(f(0)=3\)
+$ a(0-2)^2-5=3\quad\Leftrightarrow\quad 4a=8\quad\Leftrightarrow\quad a=2
+# Motivera att det bara finns en funktion
+Villkoren ger bara en möjlig symmetrilinje, en möjlig minimipunkt och ett möjligt värde på \(a\).
+= \(f(x)=2(x-2)^2-5\). Villkoren bestämmer symmetrilinjen, minimipunkten och \(a\) entydigt.
+## 1.197
+? Vad händer med funktionens tecken när grafen tangerar \(x\)-axeln? Vilken faktor ger ett sådant nollställe?
+# Tangering ger ett dubbelt nollställe
+När grafen tangerar \(x\)-axeln byter funktionen inte tecken. Det kräver faktorn \((x-1)^2\). En enda faktor \((x-1)\) skulle ge ett teckenbyte.
+$ f(x)=k(x+2)(x-1)^2
+# Bestäm \(k\) med \(f(2)=16\)
+$ k\cdot4\cdot1^2=16\quad\Leftrightarrow\quad k=4
+# Bestäm graden
+Faktorerna har tillsammans graden \(1+2=3\). Utan tangeringen skulle graden 2 ha räckt.
+= \(f(x)=4(x+2)(x-1)^2\). Tangeringen ger ett dubbelt nollställe, så graden måste vara minst 3.
+## 1.219
+# Nollställena ger faktorerna
+Koefficienten framför \(x^3\) är 1.
+$ p(x)=(x+2)(x-1)(x-a)
+# Bestäm \(a\) med \(p(0)=8\)
+$ 2\cdot(-1)\cdot(-a)=8\quad\Leftrightarrow\quad 2a=8\quad\Leftrightarrow\quad a=4
+= \(a=4\) och \(p(x)=(x+2)(x-1)(x-4)\).
+## 1.235
+? Ersätt \(f(x)\) med hela uttrycket inom parentes. När är en kvadrat som minst?
+# Sätt in \(f(x)\)
+$ g(x)=2\left((x-2)^2+1\right)-3=2(x-2)^2+2-3=2(x-2)^2-1
+# En kvadrat är minst 0
+\((x-2)^2=0\) när \(x=2\). Då är \(g(2)=-1\), det minsta värdet.
+= \(g(x)=2(x-2)^2-1=2x^2-8x+7\). Det minsta värdet är \(-1\).
+## 1.458
+# Börja med en funktion av fjärde graden
+\(x^4\) har värdet 1 för \(x=1\).
+# Lägg till en konstant så att \(f(1)=4\)
+$ 1^4+c=4\quad\Leftrightarrow\quad c=3
+$ f(x)=x^4+3
+Många andra svar är möjliga, till exempel \(4x^4\).

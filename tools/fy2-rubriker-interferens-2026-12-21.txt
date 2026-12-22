@@ -1,0 +1,910 @@
+## 2.78
+? Vilken våglängd har tonen? Hur stor är vägskillnaden vid det första minimumet?
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{340}{850}=0,40~m
+# Första minimum när högtalarna är i fas: \(\Delta s=\dfrac{\lambda}{2}\)
+$ \Delta s=\frac{0,40}{2}=0,20~m
+# Avståndet till den andra högtalaren
+$ r=3,20+0,20=3,40~m
+= Avståndet till den andra högtalaren är 3,40 m.
+## 2.85
+? Hur stor är vägskillnaden? Hur stor del av en våglängd är det vid det första minimumet?
+# Vägskillnaden: \(\Delta s=r_2-r_1\)
+$ \Delta s=4,60-4,10=0,50~m
+# Första minimum när högtalarna är i fas: \(\Delta s=\dfrac{\lambda}{2}\)
+$ \lambda=2\cdot0,50=1,00~m
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f=\frac{340}{1,00}=340~Hz
+= Tonens frekvens är 340 Hz.
+## 2.90
+? Hur stor är vägskillnaden? Hur många våglängder är det?
+# Vägskillnaden: \(\Delta s=r_2-r_1\)
+$ \Delta s=3,5-3,0=0,50~m
+# Jämför med våglängden
+$ \frac{\Delta s}{\lambda}=\frac{0,50}{0,50}=1
+Vägskillnaden är en hel våglängd. Vågorna kommer fram i fas, eftersom högtalarna sänder i fas.
+= Ljudet förstärks i P.
+## 2.95
+? Hur mycket ändras vägskillnaden från ett maximum till nästa? Hur många sådana steg är det från A till B?
+# Från ett maximum till nästa ökar vägskillnaden med en våglängd
+Från A till B är det två sådana steg.
+$ \lambda=\frac{0,80}{2}=0,40~m
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f=\frac{340}{0,40}=850~Hz
+= Våglängden är 0,40 m och frekvensen 850 Hz.
+## 2.116
+? Tänk dig att varje våg ger ett utslag på 1 cm uppåt. Hur stort blir det gemensamma utslaget?
+# Superpositionsprincipen: elongationerna läggs ihop
+Där två vågtoppar möts är båda elongationerna lika med amplituden \(A\).
+$ A+A=2A
+= Amplituden fördubblas.
+## 2.117
+? Hur många hela våglängder ryms i vägskillnaden? Blir det någon del av en våglängd över?
+# Jämför vägskillnaden med våglängden
+$ \frac{\Delta s}{\lambda}=\frac{0,80}{0,40}=2
+Vågorna startar i fas och vägskillnaden är ett helt antal våglängder. Då kommer de också fram i fas.
+= Interferensen är konstruktiv.
+## 2.118
+? Hur stor del av en våglängd är 0,25 m? Tänk på hur långt det är mellan en topp och nästa dal.
+# Jämför vägskillnaden med våglängden
+$ \frac{\Delta s}{\lambda}=\frac{0,25}{0,50}=0,5
+Vägskillnaden är en halv våglängd, så en vågtopp möter en vågdal.
+= Interferensen är destruktiv.
+## 2.121
+? Hur stor är vägskillnaden? Är den ett helt eller ett halvt antal våglängder?
+# Vägskillnaden: \(\Delta s=r_2-r_1\)
+$ \Delta s=6,00-5,10=0,90~m
+# Jämför med våglängden
+$ \frac{\Delta s}{\lambda}=\frac{0,90}{0,60}=1,5
+Källorna svänger i fas. Med en och en halv våglängds vägskillnad möter en vågtopp en vågdal.
+= P ligger i ett minimum.
+## 2.122
+? Hur mycket ändras vägskillnaden från ett maximum till nästa? Hur många sådana steg är det från A till B?
+# Från ett maximum till nästa ökar vägskillnaden med en våglängd
+Från A till B är det två sådana steg.
+$ \lambda=\frac{0,18}{2}=0,090~m
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f=\frac{340}{0,090}\approx3800~Hz
+= Våglängden är 0,090 m och frekvensen 3 800 Hz.
+## 2.124
+? Vad gäller för källor i motfas när vägskillnaden är ett halvt antal våglängder? Hur långt är det från ett maximum till ett minimum?
+# Vägskillnaden: \(\Delta s=r_2-r_1\)
+$ \Delta s=5,10-4,20=0,90~m
+# Jämför med våglängden
+$ \frac{\Delta s}{\lambda}=\frac{0,90}{0,60}=1,5
+Källorna svänger i motfas. Den extra halva våglängden vänder den ena vågen en gång till, så vågorna kommer fram i fas.
+# Från maximum till minimum ändras vägskillnaden med en halv våglängd
+$ \frac{\lambda}{2}=\frac{0,60}{2}=0,30~m
+= Interferensen i P är konstruktiv. Den längre vägen måste ändras minst 0,30 m.
+## 2.148
+? Hur långt är det från den högra högtalaren till A? Vilka vägskillnader ger tystnad?
+# Avståndet till den högra högtalaren med Pythagoras sats: \(c^2=a^2+b^2\)
+$ r_2=\sqrt{2,0^2+3,0^2}\approx3,606~m
+# Vägskillnaden: \(\Delta s=r_2-r_1\)
+$ \Delta s=3,606-2,0=1,606~m
+# Minimum när högtalarna är i fas: \(\Delta s=\left(n+\dfrac12\right)\lambda\)
+Längst våglängd får man när vägskillnaden är så få våglängder som möjligt.
+\(\Delta s=0,5\lambda\):
+$ \lambda=\frac{1,606}{0,5}\approx3,2~m
+\(\Delta s=1,5\lambda\):
+$ \lambda=\frac{1,606}{1,5}\approx1,07~m
+\(\Delta s=2,5\lambda\):
+$ \lambda=\frac{1,606}{2,5}\approx0,64~m
+= Vägskillnaden är 1,6 m. De tre längsta våglängderna är 3,2 m, 1,1 m och 0,64 m.
+## 2.149
+? Hur långt i sidled är det från personen till varje högtalare? Vilken vägskillnad ger det första maximumet när källorna är i motfas?
+# Avstånden i sidled till högtalarna
+Högtalarna står 7,0 m från centrallinjen, åt var sitt håll.
+$ 7,0-0,80=6,20~m
+$ 7,0+0,80=7,80~m
+# Avstånden till högtalarna med Pythagoras sats: \(c^2=a^2+b^2\)
+$ r_1=\sqrt{6,20^2+6,0^2}\approx8,628~m
+$ r_2=\sqrt{7,80^2+6,0^2}\approx9,841~m
+# Första maximum när högtalarna är i motfas: \(\Delta s=\dfrac{\lambda}{2}\)
+$ \Delta s=9,841-8,628=1,213~m
+$ \lambda=2\cdot1,213=2,426~m
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f=\frac{340}{2,426}\approx140~Hz
+= Högtalarna spelar med frekvensen 140 Hz.
+## 2.150
+? Hur långt i sidled är det från P till varje högtalare? Hur stor är vägskillnaden vid det första minimumet?
+# Avstånden i sidled till högtalarna
+Högtalarna står 1,2 m från mittpunkten, åt var sitt håll.
+$ 1,2-0,42=0,78~m
+$ 1,2+0,42=1,62~m
+# Avstånden till högtalarna med Pythagoras sats: \(c^2=a^2+b^2\)
+$ r_1=\sqrt{0,78^2+4,0^2}\approx4,075~m
+$ r_2=\sqrt{1,62^2+4,0^2}\approx4,316~m
+# Första minimum när högtalarna är i fas: \(\Delta s=\dfrac{\lambda}{2}\)
+$ \Delta s=4,316-4,075=0,241~m
+$ \lambda=2\cdot0,241=0,482~m
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f=\frac{340}{0,482}\approx710~Hz
+= Våglängden är 0,48 m och frekvensen 710 Hz.
+## 2.151
+? Jämför först avstånden till C. Vad ändras när sladdarna till den ena högtalaren byter plats?
+# C ligger lika långt från båda högtalarna
+$ \Delta s=0
+# Högtalarna i fas
+Ljuden kommer fram i fas och förstärker varandra. Man hör ett maximum.
+# Högtalarna i motfas
+När den ena sänder en vågtopp sänder den andra en vågdal. De kommer fram samtidigt och släcker ut varandra.
+= Vägskillnaden är 0. I fas hörs ett maximum, i motfas ett minimum.
+## 2.152
+? Hur stor är vägskillnaden? Hur många våglängder är det?
+# Vägskillnaden: \(\Delta s=r_2-r_1\)
+$ \Delta s=7,2-6,4=0,80~m
+# Jämför med våglängden
+$ \frac{\Delta s}{\lambda}=\frac{0,80}{0,80}=1
+Högtalarna spelar i fas och vägskillnaden är en hel våglängd.
+= I P hörs ett interferensmaximum.
+## 2.153
+? Hur stor är vägskillnaden? Hur stor del av en våglängd är det vid det första minimumet?
+?a Hur stor är vägskillnaden? Hur stor del av en våglängd är det vid det första minimumet?
+?b Vilken våglängd har vågorna? Hur hör den ihop med hastigheten?
+# Första minimum när källorna är i fas: \(\Delta s=\dfrac{\lambda}{2}\)
+$ \Delta s=2,55-2,10=0,45~m
+$ \lambda=2\cdot0,45=0,90~m
+a)
+= Våglängden är 0,90 m.
+b)
+# Vågens hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f=\frac{0,54}{0,90}=0,60~Hz
+= Frekvensen är 0,60 Hz.
+## 2.154
+? Vad möter en vågtopp från fläkten när ljuden har gått lika långt? Vad händer om det ena går en halv våglängd längre?
+?a Vad möter en vågtopp från fläkten när ljuden har gått lika långt?
+?b Hur stor del av en våglängd är 0,30 m? Vad möter en vågtopp från fläkten då?
+a)
+# Lika långa vägar: \(\Delta s=0\)
+Vågtoppen från fläkten kommer fram samtidigt som vågdalen från högtalaren. Ljuden släcker ut varandra.
+= Punkten ligger i ett minimum.
+b)
+# Jämför vägskillnaden med våglängden
+$ \frac{\Delta s}{\lambda}=\frac{0,30}{0,60}=0,5
+Motljudet kommer en halv våglängd senare. Då möter vågtopp vågtopp, och ljuden förstärker varandra.
+= Punkten ligger i ett maximum.
+## 2.155
+? Hur mycket ändras vägskillnaden från ett maximum till närmaste minimum?
+# Från maximum till minimum ändras vägskillnaden med en halv våglängd
+$ \frac{\lambda}{2}=8,5~cm
+$ \lambda=2\cdot8,5=17~cm
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f=\frac{340}{0,17}=2000~Hz
+= Våglängden är 0,17 m och frekvensen 2 000 Hz.
+## 2.156
+? Vilken våglängd har tonen? Hur många våglängder är vägskillnaden?
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{340}{680}=0,50~m
+# Vägskillnaden: \(\Delta s=r_2-r_1\)
+$ \Delta s=4,75-4,00=0,75~m
+# Jämför med våglängden
+$ \frac{\Delta s}{\lambda}=\frac{0,75}{0,50}=1,5
+Högtalarna spelar i fas. Med en och en halv våglängds vägskillnad möter en vågtopp en vågdal.
+= Ljudet är försvagat. P ligger i ett minimum.
+## 2.157
+? Hur långt är det från den högra högtalaren till P? Hur många våglängder är vägskillnaden?
+?a Vilken triangel bildar P och de två högtalarna? Vilken sida är hypotenusa?
+?b Hur stor är vägskillnaden? Vilken våglängd har tonen?
+# Avståndet till den högra högtalaren med Pythagoras sats: \(c^2=a^2+b^2\)
+$ r_2=\sqrt{4,0^2+3,0^2}=5,0~m
+# Vägskillnaden: \(\Delta s=r_2-r_1\)
+$ \Delta s=5,0-4,0=1,0~m
+a)
+= Avstånden är 4,0 m och 5,0 m. Vägskillnaden är 1,0 m.
+b)
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{340}{510}\approx0,667~m
+# Jämför vägskillnaden med våglängden
+$ \frac{\Delta s}{\lambda}=\frac{1,0}{0,667}\approx1,5
+Högtalarna spelar i fas. Med en och en halv våglängds vägskillnad möter en vågtopp en vågdal.
+= P ligger i ett minimum.
+## 2.158
+? Hur långt är det från den högra källan till P? Hur många våglängder är vägskillnaden vid maximum av ordning 2?
+# Avståndet till den högra källan med Pythagoras sats: \(c^2=a^2+b^2\)
+$ r_2=\sqrt{1,8^2+2,4^2}=3,0~m
+# Vägskillnaden: \(\Delta s=r_2-r_1\)
+$ \Delta s=3,0-1,8=1,2~m
+# Maximum när källorna är i fas: \(\Delta s=n\lambda\)
+$ \lambda=\frac{1,2}{2}=0,60~m
+# Vågens hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f=\frac{0,48}{0,60}=0,80~Hz
+= Våglängden är 0,60 m och frekvensen 0,80 Hz.
+## 2.159
+? Hur stor är vägskillnaden? Vilka våglängder ryms ett helt antal gånger i den?
+# Avståndet till den högra högtalaren med Pythagoras sats: \(c^2=a^2+b^2\)
+$ r_2=\sqrt{8,0^2+6,0^2}=10,0~m
+# Vägskillnaden: \(\Delta s=r_2-r_1\)
+$ \Delta s=10,0-8,0=2,0~m
+# Maximum när högtalarna är i fas: \(\Delta s=n\lambda\)
+Med \(\lambda=\dfrac{v}{f}\) blir \(f=\dfrac{nv}{\Delta s}\).
+$ f=\frac{n\cdot340}{2,0}=170n
+# Pröva heltal \(n\)
+\(n=1\) ger 170 Hz, som är för lågt. \(n=2\), 3, 4 och 5 ger 340 Hz, 510 Hz, 680 Hz och 850 Hz. \(n=6\) ger 1 020 Hz, som är för högt.
+= Frekvenserna är 340 Hz, 510 Hz, 680 Hz och 850 Hz.
+## 2.160
+? Hur stor är vägskillnaden på centrallinjen? Vad betyder det att ljudet är svagast just där?
+?a Hur stor är vägskillnaden på centrallinjen? Vad betyder det att ljudet är svagast just där?
+?b Hur stor är vägskillnaden till P? Vilka vägskillnader ger maximum när källorna är i motfas?
+?c Vilken våglängd har tonen? Hur många våglängder är 4,0 m?
+a)
+# På centrallinjen är vägskillnaden noll
+Hade sirenerna varit i fas skulle ljuden ha förstärkt varandra där. I stället är det ett minimum.
+= Sirenerna är i motfas.
+b)
+# Avståndet till den högra sirenen med Pythagoras sats: \(c^2=a^2+b^2\)
+$ r_2=\sqrt{8,0^2+6,0^2}=10,0~m
+# Vägskillnaden: \(\Delta s=r_2-r_1\)
+$ \Delta s=10,0-8,0=2,0~m
+# Maximum när sirenerna är i motfas: \(\Delta s=\left(n+\dfrac12\right)\lambda\)
+Den första maximumlinjen har \(\Delta s=0,5\lambda\) och den andra \(\Delta s=1,5\lambda\).
+$ \lambda=\frac{2,0}{1,5}\approx1,333~m
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f=\frac{340}{1,333}\approx255~Hz
+= Tonens frekvens är 255 Hz.
+c)
+# Våglängden från punkten P: \(\Delta s=1,5\lambda\)
+P ligger på den andra maximumlinjen. Med Pythagoras sats är avstånden dit 8,0 m och 10,0 m.
+$ \lambda=\frac{10,0-8,0}{1,5}\approx1,333~m
+# Jämför vägskillnaden 4,0 m med våglängden
+$ \frac{4,0}{1,333}\approx3,0
+Vägskillnaden är ett helt antal våglängder. Sirenerna är i motfas, så en vågtopp möter en vågdal.
+= Punkten är ett minimum.
+## 2.161
+? Hur stora är vägskillnaderna till P och Q? Vilka frekvenser ger maximum i Q, och vilka av dem ger minimum i P?
+# Vägskillnaderna: \(\Delta s=r_2-r_1\)
+$ \Delta s_P=3,75-2,25=1,50~m
+$ \Delta s_Q=3,25-1,25=2,00~m
+# Maximum i Q: \(\Delta s_Q=n\lambda\)
+Med \(\lambda=\dfrac{v}{f}\) blir \(f=\dfrac{nv}{\Delta s_Q}\).
+$ f=\frac{n\cdot340}{2,00}=170n
+I intervallet ligger 340 Hz, 510 Hz, 680 Hz, 850 Hz, 1 020 Hz och 1 190 Hz.
+# Minimum i P: \(\dfrac{\Delta s_P}{\lambda}\) ska vara ett halvt antal
+Med \(\lambda=\dfrac{v}{f}\) blir kvoten \(\dfrac{\Delta s_P\cdot f}{v}\).
+<table><tr><th>Frekvens (Hz)</th><td>340</td><td>510</td><td>680</td><td>850</td><td>1 020</td><td>1 190</td></tr><tr><th>\(\Delta s_P/\lambda\)</th><td>1,5</td><td>2,25</td><td>3</td><td>3,75</td><td>4,5</td><td>5,25</td></tr></table>
+Bara 340 Hz och 1 020 Hz ger ett halvt antal våglängder.
+= Frekvenserna är 340 Hz och 1 020 Hz.
+## 2.162
+? Hur långt i sidled är det från P till varje högtalare? Hur många våglängder är vägskillnaden?
+?a Hur långt i sidled är det från P till varje högtalare?
+?b Hur stor är vägskillnaden? Hur stor del av en våglängd är den?
+# Avstånden i sidled till högtalarna
+Högtalarna står 1,5 m från mittpunkten, åt var sitt håll.
+$ 1,5-0,50=1,0~m
+$ 1,5+0,50=2,0~m
+# Avstånden till högtalarna med Pythagoras sats: \(c^2=a^2+b^2\)
+$ r_1=\sqrt{4,0^2+1,0^2}\approx4,12~m
+$ r_2=\sqrt{4,0^2+2,0^2}\approx4,47~m
+a)
+= Avstånden är 4,12 m och 4,47 m.
+b)
+# Vägskillnaden: \(\Delta s=r_2-r_1\)
+$ \Delta s=4,47-4,12=0,35~m
+# Jämför med våglängden
+$ \frac{\Delta s}{\lambda}=\frac{0,35}{0,70}=0,5
+Högtalarna spelar i fas och vägskillnaden är en halv våglängd. Då möter en vågtopp en vågdal.
+= P ligger i ett minimum.
+## 2.163
+? Hur långt i sidled är det från P till varje högtalare? Hur många våglängder är vägskillnaden?
+# Avstånden i sidled till högtalarna
+Högtalarna står 2,0 m från M, åt var sitt håll.
+$ 2,0-1,0=1,0~m
+$ 2,0+1,0=3,0~m
+# Avstånden till högtalarna med Pythagoras sats: \(c^2=a^2+b^2\)
+$ r_1=\sqrt{3,0^2+1,0^2}\approx3,16~m
+$ r_2=\sqrt{3,0^2+3,0^2}\approx4,24~m
+# Vägskillnaden: \(\Delta s=r_2-r_1\)
+$ \Delta s=4,24-3,16=1,08~m
+# Jämför med våglängden
+$ \frac{\Delta s}{\lambda}=\frac{1,08}{1,08}=1
+Högtalarna spelar i fas och vägskillnaden är en hel våglängd.
+= Vägskillnaden är 1,08 m och ljudet förstärks i P.
+## 2.164
+? Hur långt i sidled är det från P till varje källa? Hur många våglängder är vägskillnaden?
+# Avstånden i sidled till källorna
+Källorna ligger 1,5 m från M, åt var sitt håll.
+$ 1,5-0,50=1,0~m
+$ 1,5+0,50=2,0~m
+# Avstånden till källorna med Pythagoras sats: \(c^2=a^2+b^2\)
+$ r_1=\sqrt{2,0^2+1,0^2}\approx2,24~m
+$ r_2=\sqrt{2,0^2+2,0^2}\approx2,83~m
+# Vägskillnaden: \(\Delta s=r_2-r_1\)
+$ \Delta s=2,83-2,24=0,59~m
+# Jämför med våglängden
+$ \frac{\Delta s}{\lambda}=\frac{0,59}{1,18}=0,5
+Källorna svänger i fas och vägskillnaden är en halv våglängd. Då möter en vågtopp en vågdal.
+= P ligger i ett minimum.
+## 2.165
+? Hur långt i sidled är det från P till varje högtalare? Hur många våglängder är vägskillnaden?
+# Avstånden i sidled till högtalarna
+Högtalarna står 1,0 m från M, åt var sitt håll.
+$ 1,0-0,75=0,25~m
+$ 1,0+0,75=1,75~m
+# Avstånden till högtalarna med Pythagoras sats: \(c^2=a^2+b^2\)
+$ r_1=\sqrt{3,0^2+0,25^2}\approx3,010~m
+$ r_2=\sqrt{3,0^2+1,75^2}\approx3,473~m
+# Vägskillnaden: \(\Delta s=r_2-r_1\)
+$ \Delta s=3,473-3,010=0,463~m
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{340}{735}\approx0,463~m
+Högtalarna spelar i fas och vägskillnaden är en hel våglängd.
+= Ljudet är starkt. P ligger i ett maximum.
+## 2.166
+? Hur långt i sidled är det från P till varje högtalare? Hur många våglängder är vägskillnaden?
+# Avstånden i sidled till högtalarna
+Högtalarna står 2,5 m från M, åt var sitt håll.
+$ 2,5-1,0=1,5~m
+$ 2,5+1,0=3,5~m
+# Avstånden till högtalarna med Pythagoras sats: \(c^2=a^2+b^2\)
+$ r_1=\sqrt{6,0^2+1,5^2}\approx6,185~m
+$ r_2=\sqrt{6,0^2+3,5^2}\approx6,946~m
+# Vägskillnaden: \(\Delta s=r_2-r_1\)
+$ \Delta s=6,946-6,185=0,761~m
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{340}{223}\approx1,525~m
+# Jämför vägskillnaden med våglängden
+$ \frac{\Delta s}{\lambda}=\frac{0,761}{1,525}\approx0,5
+Högtalarna spelar i fas och vägskillnaden är en halv våglängd. Då möter en vågtopp en vågdal.
+= P ligger i ett minimum.
+## 2.167
+? Hur långt i sidled är det från P till varje högtalare? Hur stor är vägskillnaden vid det första minimumet?
+# Avstånden i sidled till högtalarna
+Högtalarna står 1,2 m från M, åt var sitt håll.
+$ 1,2-0,80=0,40~m
+$ 1,2+0,80=2,00~m
+# Avstånden till högtalarna med Pythagoras sats: \(c^2=a^2+b^2\)
+$ r_1=\sqrt{5,0^2+0,40^2}\approx5,016~m
+$ r_2=\sqrt{5,0^2+2,00^2}\approx5,385~m
+# Första minimum när högtalarna är i fas: \(\Delta s=\dfrac{\lambda}{2}\)
+$ \Delta s=5,385-5,016=0,369~m
+$ \lambda=2\cdot0,369=0,738~m
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f=\frac{340}{0,738}\approx461~Hz
+= Våglängden är 0,74 m och frekvensen 460 Hz.
+## 2.168
+? Hur långt i sidled är det från P till varje siren? Hur stor är vägskillnaden vid det första maximumet utanför M?
+# Avstånden i sidled till sirenerna
+Sirenerna står 1,8 m från M, åt var sitt håll.
+$ 1,8-0,60=1,2~m
+$ 1,8+0,60=2,4~m
+# Avstånden till sirenerna med Pythagoras sats: \(c^2=a^2+b^2\)
+$ r_1=\sqrt{4,8^2+1,2^2}\approx4,948~m
+$ r_2=\sqrt{4,8^2+2,4^2}\approx5,367~m
+# Första maximum utanför M när sirenerna är i fas: \(\Delta s=\lambda\)
+$ \lambda=5,367-4,948=0,419~m
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f=\frac{340}{0,419}\approx811~Hz
+= Våglängden är 0,42 m och frekvensen 810 Hz.
+## 2.169
+? Hur långt i sidled är det från P till varje högtalare? Hur många våglängder är vägskillnaden?
+# Avstånden i sidled till högtalarna
+Högtalarna står 2,0 m från M, åt var sitt håll.
+$ 2,0-1,5=0,5~m
+$ 2,0+1,5=3,5~m
+# Avstånden till högtalarna med Pythagoras sats: \(c^2=a^2+b^2\)
+$ r_1=\sqrt{5,0^2+0,5^2}\approx5,025~m
+$ r_2=\sqrt{5,0^2+3,5^2}\approx6,103~m
+# Vägskillnaden: \(\Delta s=r_2-r_1\)
+$ \Delta s=6,103-5,025=1,078~m
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{340}{630}\approx0,540~m
+# Jämför vägskillnaden med våglängden
+$ \frac{\Delta s}{\lambda}=\frac{1,078}{0,540}\approx2,0
+Högtalarna spelar i fas och vägskillnaden är två hela våglängder.
+= P ligger i det andra maximumet utanför M.
+## 2.170
+? Hur stor är vägskillnaden vid det första minimumet? Hur kan du skriva avstånden till högtalarna med \(x\)?
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{340}{248}\approx1,371~m
+# Första minimum när högtalarna är i fas: \(\Delta s=\dfrac{\lambda}{2}\)
+$ \Delta s=\frac{1,371}{2}\approx0,6855~m
+# Avstånden till högtalarna med Pythagoras sats: \(c^2=a^2+b^2\)
+Högtalarna står 1,5 m från M. Avstånden i sidled från P är då \(1,5-x\) och \(1,5+x\).
+$ \sqrt{4,0^2+(1,5+x)^2}-\sqrt{4,0^2+(1,5-x)^2}=0,6855
+# Lös ekvationen grafiskt eller med ett digitalt verktyg
+$ x\approx1,0~m
+= Avståndet från M till P är 1,0 m.
+## 2.171
+? Hur långt i sidled är det från P till varje högtalare? Vilken vägskillnad har P, och vilken har Q?
+?a Hur långt i sidled är det från P till varje högtalare? Vilken vägskillnad har det första minimumet?
+?b Hur många gånger större är vägskillnaden i Q än i P? Hur kan du skriva avstånden till högtalarna med ett okänt avstånd?
+# Avstånden i sidled till högtalarna
+Högtalarna står 1,6 m från M, åt var sitt håll.
+$ 1,6-0,65=0,95~m
+$ 1,6+0,65=2,25~m
+# Avstånden till högtalarna med Pythagoras sats: \(c^2=a^2+b^2\)
+$ r_1=\sqrt{4,5^2+0,95^2}\approx4,599~m
+$ r_2=\sqrt{4,5^2+2,25^2}\approx5,031~m
+# Första minimum när högtalarna är i fas: \(\Delta s=\dfrac{\lambda}{2}\)
+$ \Delta s=5,031-4,599=0,432~m
+$ \lambda=2\cdot0,432=0,864~m
+a)
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f=\frac{340}{0,864}\approx394~Hz
+= Frekvensen är cirka 390 Hz.
+b)
+# I nästa maximum är vägskillnaden en hel våglängd: \(\Delta s=\lambda\)
+Kalla avståndet från M till Q för \(x\). Avstånden i sidled från Q är då \(1,6-x\) och \(1,6+x\).
+$ \sqrt{4,5^2+(1,6+x)^2}-\sqrt{4,5^2+(1,6-x)^2}=0,864
+# Lös ekvationen grafiskt eller med ett digitalt verktyg
+$ x\approx1,33~m
+= Avståndet från M till Q är 1,33 m.
+## 2.175
+? Hur stor är vägskillnaden? Är den ett helt eller ett halvt antal våglängder?
+# Vägskillnaden: \(\Delta s=r_2-r_1\)
+$ \Delta s=4,08-3,40=0,68~m
+# Jämför med våglängden
+$ \frac{\Delta s}{\lambda}=\frac{0,68}{0,34}=2
+Högtalarna sänder i fas och vägskillnaden är två hela våglängder. Vågorna kommer fram i fas.
+= Vägskillnaden är 0,68 m och det blir förstärkning i P.
+## 2.351
+? Vilket samband finns mellan hastighet, frekvens och våglängd? Hur många våglängder är vägskillnaden på en nodlinje?
+?a Vilket samband finns mellan hastighet, frekvens och våglängd?
+?b Hur många våglängder är vägskillnaden på den första nodlinjen? Hur mycket ökar den till nästa?
+# Vågens hastighet: \(v=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{18}{7,5}=2,4~cm
+a)
+= Våglängden är 2,4 cm.
+b)
+# Nodlinjer är minimum: \(\Delta s=\left(n+\dfrac12\right)\lambda\)
+Den första har \(\Delta s=0,5\lambda\), den andra \(1,5\lambda\) och den tredje \(2,5\lambda\).
+$ \Delta s=2,5\cdot2,4=6,0~cm
+= Vägskillnaden är 6,0 cm.
+## 2.352
+? Vilken våglängd har vågorna? Hur stor kan vägskillnaden som mest bli?
+?a Hur stor är vägskillnaden? Vilken våglängd har vågorna?
+?b Hur många våglängder är vägskillnaden på den andra nodlinjen?
+?c Hur stor kan vägskillnaden som mest bli mellan A och B?
+# Vågens hastighet: \(v=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{16,2}{9,0}=1,8~cm
+a)
+# Vägskillnaden jämförs med våglängden
+$ \Delta s=28,9-25,3=3,6~cm
+$ \frac{\Delta s}{\lambda}=\frac{3,6}{1,8}=2,0
+= Vägskillnaden är 2,0 våglängder.
+b)
+# Nodlinjer är minimum: \(\Delta s=\left(n+\dfrac12\right)\lambda\)
+Den första nodlinjen har \(\Delta s=0,5\lambda\) och den andra \(1,5\lambda\).
+$ \Delta s=1,5\cdot1,8=2,7~cm
+# Q ligger närmare B än A
+$ 24,0-2,7=21,3~cm
+= Q ligger 21,3 cm från B.
+c)
+# Vägskillnaden är högst lika stor som avståndet mellan källorna
+Den måste alltså vara mindre än 5,0 cm.
+# Pröva nodlinjerna: \(\Delta s=\left(n+\dfrac12\right)\lambda\)
+$ 0,5\cdot1,8=0,9~cm
+$ 1,5\cdot1,8=2,7~cm
+$ 2,5\cdot1,8=4,5~cm
+$ 3,5\cdot1,8=6,3~cm
+De tre första ryms. De finns på båda sidor om mittpunktsnormalen.
+$ 2\cdot3=6
+= Det finns 6 nodlinjer mellan A och B.
+## 2.353
+? Vilken våglängd har tonen? Hur stor kan vägskillnaden som mest bli mellan högtalarna?
+?a Hur långt står Pelle från den andra högtalaren? Vilken våglängd har tonen?
+?b Hur stor kan vägskillnaden som mest bli mellan högtalarna?
+?c Vilken är den största vägskillnaden som ger en nod? Hur kan du skriva avstånden till högtalarna med ett okänt avstånd?
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{345}{115}=3,0~m
+a)
+# Vägskillnaden: \(\Delta s=r_2-r_1\)
+$ r_2=8,0-2,5=5,5~m
+$ \Delta s=5,5-2,5=3,0~m
+# Jämför med våglängden
+$ \frac{\Delta s}{\lambda}=\frac{3,0}{3,0}=1,0
+= Vägskillnaden är 1,0 våglängd.
+b)
+# Vägskillnaden är högst lika stor som avståndet mellan högtalarna
+Den måste alltså vara mindre än 8,0 m.
+# Pröva nodlinjerna: \(\Delta s=\left(n+\dfrac12\right)\lambda\)
+$ 0,5\cdot3,0=1,5~m
+$ 1,5\cdot3,0=4,5~m
+$ 2,5\cdot3,0=7,5~m
+$ 3,5\cdot3,0=10,5~m
+De tre första ryms. De finns på båda sidor om mittpunkten.
+$ 2\cdot3=6
+= Det finns 6 nodlinjer mellan högtalarna.
+c)
+# Noden närmast högtalaren har den största möjliga vägskillnaden
+Den ska vara ett halvt antal våglängder men mindre än 8,0 m.
+$ 2,5\cdot3,0=7,5~m
+# Avståndet till den ena högtalaren är \(x\) och till den andra \(8,0-x\)
+$ (8,0-x)-x=7,5
+$ 2x=8,0-7,5
+$ x=\frac{0,5}{2}=0,25~m
+= Noden ligger 0,25 m från högtalaren.
+## 2.354
+? Hur mycket ändras vägskillnaden när högtalare 2 flyttas? Hur många våglängder är det mellan två maximum?
+# Från ett maximum till nästa ändras vägskillnaden med en våglängd
+Vägskillnaden ändras lika mycket som högtalaren flyttas.
+$ \lambda=1,00-0,75=0,25~m
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f=\frac{340}{0,25}=1360~Hz
+= Frekvensen är 1 360 Hz.
+## 2.355
+? Hur många våglängder är vägskillnaden vid 680 Hz? Vad händer med våglängden när frekvensen höjs?
+# Vägskillnaden: \(\Delta s=r_2-r_1\)
+$ \Delta s=6,0-5,0=1,0~m
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{340}{680}=0,50~m
+Vägskillnaden är alltså två våglängder.
+# Nästa minimum: \(\Delta s=2,5\lambda\)
+När frekvensen höjs blir våglängden kortare, så fler våglängder ryms i vägskillnaden.
+$ \lambda=\frac{1,0}{2,5}=0,40~m
+$ f=\frac{340}{0,40}=850~Hz
+= Tonen har frekvensen 850 Hz.
+## 2.356
+? Hur stor är vägskillnaden vid det första minimumet? Hur kan du skriva avstånden till högtalarna när mikrofonen har flyttats sträckan \(x\)?
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{340}{474}\approx0,7173~m
+# Första minimum när högtalarna är i fas: \(\Delta s=\dfrac{\lambda}{2}\)
+$ \Delta s=\frac{0,7173}{2}\approx0,3586~m
+# Avstånden till högtalarna med Pythagoras sats: \(c^2=a^2+b^2\)
+Högtalarna står 1,50 m från mittpunktsnormalen. När mikrofonen har flyttats sträckan \(x\) är avstånden i sidled \(1,50-x\) och \(1,50+x\).
+$ \sqrt{3,20^2+(1,50+x)^2}-\sqrt{3,20^2+(1,50-x)^2}=0,3586
+# Lös ekvationen grafiskt eller med ett digitalt verktyg
+$ x\approx0,425~m
+= Mikrofonen måste flyttas 0,425 m.
+## 2.357
+? Hur stor är vägskillnaden mycket långt bort, och hur stor är den framme vid H1?
+?a Hur stor är vägskillnaden mycket långt bort, och hur stor är den framme vid H1?
+?b Vilken vägskillnad har minimumet som är längst bort? Hur kan du skriva avståndet till H2?
+?c Vilken vägskillnad har minimumet som är närmast H1? Hur kan du skriva avståndet till H2?
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{336}{1000}=0,336~m
+a)
+# Vägskillnaden ökar från 0 till 0,800 m
+Mycket långt bort är avstånden till högtalarna nästan lika. Framme vid H1 är vägskillnaden lika stor som avståndet mellan högtalarna.
+# Minimum när högtalarna är i fas: \(\Delta s=\left(n+\dfrac12\right)\lambda\)
+$ 0,5\cdot0,336=0,168~m
+$ 1,5\cdot0,336=0,504~m
+$ 2,5\cdot0,336=0,840~m
+De två första är mindre än 0,800 m.
+= Två minimum registreras.
+b)
+# Längst bort är vägskillnaden minst: \(\Delta s=\dfrac{\lambda}{2}\)
+$ \Delta s=\frac{0,336}{2}=0,168~m
+# Avståndet till H2 med Pythagoras sats: \(c^2=a^2+b^2\)
+Kalla avståndet till H1 för \(s\). Avståndet till H2 är 0,168 m längre.
+$ (s+0,168)^2=s^2+0,800^2
+$ 0,336s+0,0282=0,640
+$ s=\frac{0,640-0,0282}{0,336}\approx1,82~m
+= Minimumet längst bort ligger 1,82 m från H1.
+c)
+# Närmast H1 är vägskillnaden störst: \(\Delta s=\dfrac{3\lambda}{2}\)
+Nästa minimum skulle ha \(\Delta s=2,5\cdot0,336=0,840\) m, som är mer än avståndet mellan högtalarna.
+$ \Delta s=1,5\cdot0,336=0,504~m
+# Avståndet till H2 med Pythagoras sats: \(c^2=a^2+b^2\)
+Kalla avståndet till H1 för \(s\). Avståndet till H2 är 0,504 m längre.
+$ (s+0,504)^2=s^2+0,800^2
+$ 1,008s+0,254=0,640
+$ s=\frac{0,640-0,254}{1,008}\approx0,383~m
+= Minimumet närmast H1 ligger 0,383 m från H1.
+## 2.358
+? Hur stor är vägskillnaden? Vilken våglängd ger den lägsta frekvensen?
+?a Hur stor är vägskillnaden? Vilken är den längsta våglängden som ger minimum?
+?b Hur många våglängder är vägskillnaden vid nästa minimum?
+# Vägskillnaden: \(\Delta s=r_2-r_1\)
+$ \Delta s=3,50-3,00=0,50~m
+a)
+# Lägsta frekvensen har längst våglängd: \(\Delta s=0,5\lambda\)
+$ \lambda=\frac{0,50}{0,5}=1,0~m
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f=\frac{340}{1,0}=340~Hz
+= Den lägsta frekvensen är 340 Hz.
+b)
+# Nästa minimum: \(\Delta s=1,5\lambda\)
+$ \lambda=\frac{0,50}{1,5}\approx0,3333~m
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f=\frac{340}{0,3333}\approx1020~Hz
+= Den näst lägsta frekvensen är 1 020 Hz.
+## 2.359
+? Hur många våglängder är vägskillnaden där du börjar? Ökar eller minskar den när du går bort?
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{340}{686}\approx0,4956~m
+# Vägskillnaden från början med Pythagoras sats: \(c^2=a^2+b^2\)
+$ \Delta s=\sqrt{2,50^2+3,00^2}-2,50\approx1,405~m
+$ \frac{\Delta s}{\lambda}=\frac{1,405}{0,4956}\approx2,8
+# Vägskillnaden minskar när du går bort
+Det första minimumet kommer därför när vägskillnaden är 2,5 våglängder.
+$ \Delta s=2,5\cdot0,4956=1,239~m
+# Avståndet \(x\) till den närmaste högtalaren med Pythagoras sats
+$ (x+1,239)^2=x^2+3,00^2
+$ 2,478x+1,535=9,00
+$ x=\frac{9,00-1,535}{2,478}\approx3,01~m
+# Sträckan du har gått
+$ 3,01-2,50=0,51~m
+= Du har gått 0,51 m.
+## 2.360
+? Dörrarna är två källor i fas. Hur stor är vägskillnaden i det första minimumet? Hur hör den ihop med vinkeln till B?
+# Dörrarna fungerar som en dubbelspalt: \(\Delta s=d\sin\alpha\)
+Vågorna från dörrarna är i fas, eftersom A hör ett maximum rakt fram.
+# Vinkeln till B: \(\tan\alpha=\dfrac{\text{motstående}}{\text{närliggande}}\)
+$ \tan\alpha=\frac{20}{150}
+$ \alpha\approx7,59^\circ
+# Första minimum: \(d\sin\alpha=\dfrac{\lambda}{2}\)
+$ d=\frac{1,50}{\sin7,59^\circ}\approx11,4~m
+= Avståndet mellan dörrarna är cirka 11 m.
+## 2.361
+? Vilken våglängd har tonen? Hur stor är vägskillnaden vid det första minimumet?
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{340}{80}=4,25~m
+# Första minimum när källorna är i fas: \(\Delta s=\dfrac{\lambda}{2}\)
+$ \Delta s=\frac{4,25}{2}\approx2,1~m
+# Högtalaren ska stå längre bort än maskinen
+$ 5,0+2,1=7,1~m
+= Högtalaren ska stå 7,1 m från arbetaren.
+## 2.538
+? Hur många hela våglängder ryms i vägskillnaden?
+# Maximum när högtalarna är i fas: \(\Delta s=n\lambda\), lös ut \(n\)
+$ n=\frac{1,5}{0,50}=3
+= P ligger i ett maximum med ordningstalet \(n=3\).
+## 2.539
+? Vad händer när en topp möter en topp, respektive en topp möter en dal?
+# I Q möts två vågtoppar
+Utslagen har samma riktning, så vågorna förstärker varandra.
+# I P möts en vågtopp och en vågdal
+Utslagen har motsatt riktning, så vågorna släcker ut varandra.
+= P ligger i ett minimum och Q i ett maximum.
+## 2.540
+? Vilka värden kan vägskillnaden anta mellan källorna?
+# Vägskillnaden är mindre än avståndet mellan källorna
+Mellan källorna är vägskillnaden alltså mindre än 2,0 m.
+# Maximum när källorna är i fas: \(\Delta s=n\lambda\)
+$ \frac{2,0}{0,50}=4
+Vägskillnaden måste vara mindre än fyra våglängder, så \(n\) är 0, 1, 2 eller 3.
+# Räkna linjerna på båda sidor
+\(n=0\) är mittlinjen. De tre andra finns på båda sidor om den.
+$ 1+2\cdot3=7
+= Det finns 7 maximilinjer mellan källorna.
+## 2.541
+? Vad krävs för destruktiv interferens?
+# Destruktiv interferens: vågtopp möter vågdal
+Motljudet måste ha samma frekvens som bruset, annars möts topp och dal bara ibland. Amplituden måste vara lika stor för att bruset ska försvinna helt.
+= Motljudet ska ha samma frekvens och amplitud som bruset men vara i motfas.
+## 2.542
+? Hur beror våglängden på frekvensen?
+# Våglängden halveras när frekvensen fördubblas: \(\lambda=\dfrac{v}{f}\)
+Från ett maximum till nästa ökar vägskillnaden med en våglängd. När våglängden är kortare behöver man inte gå lika långt till nästa maximum.
+= Maxima och minima ligger tätare.
+## 2.543
+? Vilken fas har vågorna när de kommer fram, om vägskillnaden är 0?
+# På mittlinjen är vägskillnaden noll
+Vågorna har gått lika långt. De var i motfas från början och är därför i motfas även när de kommer fram.
+= På mittlinjen hörs ett minimum.
+## 2.600
+? Rita den rätvinkliga triangeln H₁H₂P. Vilken sida är hypotenusan?
+# Hypotenusan med Pythagoras sats: \(c^2=a^2+b^2\)
+$ r_1=\sqrt{1,2^2+1,6^2}=2,0~m
+= Avståndet från H₁ till Elin är 2,0 m.
+## 2.603
+? Hur stor är vägskillnaden? Hur många gånger ryms våglängden i den?
+# Vägskillnaden: \(\Delta s=r_2-r_1\)
+$ \Delta s=375-350=25~m
+# Jämför med våglängden
+$ \frac{\Delta s}{\lambda}=\frac{25}{50}=0,5
+= Vägskillnaden är 0,5 våglängder.
+## 2.604
+? Är vägskillnaden ett helt eller ett halvt antal våglängder?
+# Vägskillnaden: \(\Delta s=r_2-r_1\)
+$ \Delta s=12,0-9,0=3,0~cm
+# Jämför med våglängden
+$ \frac{\Delta s}{\lambda}=\frac{3,0}{1,5}=2
+Källorna svänger i fas och vägskillnaden är två hela våglängder. Då möter vågtopp vågtopp.
+= P ligger i ett maximum.
+## 2.605
+? Hur många våglängder är vägskillnaden?
+# Vägskillnaden: \(\Delta s=r_2-r_1\)
+$ \Delta s=1207,5-1200=7,5~m
+# Jämför med våglängden
+$ \frac{\Delta s}{\lambda}=\frac{7,5}{3,0}=2,5
+Sändarna är i fas och vägskillnaden är ett halvt antal våglängder. Då möter vågtopp vågdal.
+= Bilen befinner sig i ett minimum.
+## 2.606
+? Hur stor är vägskillnaden? Vad möter en förtätning från H₁ i punkten P?
+# På mittpunktsnormalen är vägskillnaden noll
+Ljuden har gått lika långt. En förtätning från H₁ kommer fram samtidigt som en förtunning från H₂, så ljuden släcker ut varandra.
+= Teknikern hör ett minimum.
+## 2.607
+? På mittpunktsnormalen är vägskillnaden noll. Hur stor är den vid det första minimumet?
+# Första minimum när högtalarna är i fas: \(\Delta s=\dfrac{\lambda}{2}\)
+$ \Delta s=\frac{0,80}{2}=0,40~m
+= Vägen från H₁ är 0,40 m längre.
+## 2.609
+? Hur många våglängder är vägskillnaden på den första nodlinjen? Hur mycket ökar den till nästa?
+# Nodlinjer är minimum: \(\Delta s=\left(n+\dfrac12\right)\lambda\)
+Den första har \(\Delta s=0,5\lambda\), den andra \(1,5\lambda\) och den tredje \(2,5\lambda\).
+$ \Delta s=2,5\cdot4,0=10~cm
+= Vägskillnaden är 10 cm.
+## 2.610
+? Hur långt är det från H₁ till det första minimumet? Hur stor del av en våglängd är vägskillnaden där?
+# Avståndet till H₁ med Pythagoras sats: \(c^2=a^2+b^2\)
+$ r_1=\sqrt{2,0^2+1,5^2}=2,5~m
+# Första minimum när högtalarna är i fas: \(\Delta s=\dfrac{\lambda}{2}\)
+$ \Delta s=2,5-2,0=0,50~m
+$ \lambda=2\cdot0,50=1,0~m
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f=\frac{340}{1,0}=340~Hz
+= Ljudets frekvens är 340 Hz.
+## 2.611
+? Var ligger P i förhållande till K₁? Vilken triangel bildar K₁, K₂ och P?
+# Avståndet till K₁
+P ligger rakt ovanför K₁.
+$ r_1=8-0=8~cm
+# Avståndet till K₂ med Pythagoras sats: \(c^2=a^2+b^2\)
+$ r_2=\sqrt{6^2+8^2}=10~cm
+# Vägskillnaden: \(\Delta s=r_2-r_1\)
+$ \Delta s=10-8=2~cm
+= Vägskillnaden är 2 cm.
+## 2.612
+? Hur långt är det från B till bilen? Hur många våglängder är vägskillnaden?
+# Avståndet till B med Pythagoras sats: \(c^2=a^2+b^2\)
+$ r_B=\sqrt{60^2+45^2}=75~m
+# Vägskillnaden: \(\Delta s=r_B-r_A\)
+$ \Delta s=75-45=30~m
+# Jämför med våglängden
+$ \frac{\Delta s}{\lambda}=\frac{30}{12}=2,5
+Masterna sänder i fas och vägskillnaden är ett halvt antal våglängder. Då möter vågtopp vågdal.
+= Vägskillnaden är 30 m och bilen är i ett minimum.
+## 2.613
+? Hur långt är det från H₂ till P? Hur många våglängder är vägskillnaden?
+# Avståndet till H₂ med Pythagoras sats: \(c^2=a^2+b^2\)
+$ r_2=\sqrt{7,0^2+2,4^2}=7,4~m
+# Vägskillnaden: \(\Delta s=r_2-r_1\)
+$ \Delta s=7,4-7,0=0,40~m
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{340}{850}=0,40~m
+Högtalarna spelar i fas och vägskillnaden är en hel våglängd.
+= Vägskillnaden är 0,40 m och besökaren hör ett maximum.
+## 2.614
+? Hur mycket ska vägskillnaden ändras för att ett maximum ska bli ett minimum?
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{340}{850}=0,40~m
+# Från maximum till minimum ändras vägskillnaden med en halv våglängd
+Vägen från H₂ blir lika mycket längre som högtalaren flyttas.
+$ \frac{\lambda}{2}=\frac{0,40}{2}=0,20~m
+= H₂ måste flyttas minst 0,20 m.
+## 2.615
+? Hur långt är det från H₂ till mikrofonen? Hur stor del av en våglängd är vägskillnaden?
+# Avståndet till H₂ med Pythagoras sats: \(c^2=a^2+b^2\)
+$ r_2=\sqrt{1,2^2+0,50^2}=1,3~m
+# Första minimum när högtalarna är i fas: \(\Delta s=\dfrac{\lambda}{2}\)
+$ \Delta s=1,3-1,2=0,10~m
+$ \lambda=2\cdot0,10=0,20~m
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f=\frac{340}{0,20}=1700~Hz
+= Ljudets frekvens är 1 700 Hz.
+## 2.616
+? Hur långt är det från H₂ till mikrofonen? Hur många våglängder är vägskillnaden vid det andra minimumet?
+# Avståndet till H₂ med Pythagoras sats: \(c^2=a^2+b^2\)
+$ r_2=\sqrt{36,0^2+27,0^2}=45,0~cm
+# Andra minimum när högtalarna är i fas: \(\Delta s=1,5\lambda\)
+$ \Delta s=45,0-36,0=9,0~cm
+$ \lambda=\frac{9,0}{1,5}=6,0~cm
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f=\frac{340}{0,060}\approx5700~Hz
+= Ljudets frekvens är cirka 5 700 Hz.
+## 2.617
+? Hur stor är vägskillnaden vid A, och vad händer med den långt bort?
+# Vägskillnaden minskar från 50 m till 0
+Vid A är vägskillnaden lika stor som avståndet mellan masterna. Långt bort är avstånden till A och B nästan lika.
+# Maximum när masterna är i fas: \(\Delta s=n\lambda\)
+Vägskillnaderna 12 m, 24 m, 36 m och 48 m ligger mellan 0 och 50 m. Nästa är 60 m, som är för stor.
+= Bilen passerar 4 maximum.
+## 2.618
+? Hur stor är vägskillnaden i P? Vilka vägskillnader ger minimum på vägen dit?
+# Avståndet från P till H₁ med Pythagoras sats: \(c^2=a^2+b^2\)
+$ r_1=\sqrt{4,8^2+2,0^2}=5,2~m
+# Vägskillnaden i P: \(\Delta s=r_1-r_2\)
+$ \Delta s=5,2-4,8=0,40~m
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{340}{2800}\approx0,1214~m
+# Jämför med våglängden
+$ \frac{\Delta s}{\lambda}=\frac{0,40}{0,1214}\approx3,3
+På vägen ökar vägskillnaden från 0 till 3,3 våglängder. Minimum finns vid 0,5, 1,5 och 2,5 våglängder.
+= Oskar passerar 3 minimum.
+## 2.619
+? Hur långt är det från K₂ till P? Hur många våglängder är vägskillnaden på den andra nodlinjen?
+# Avståndet till K₂ med Pythagoras sats: \(c^2=a^2+b^2\)
+$ r_2=\sqrt{3,0^2+4,0^2}=5,0~cm
+# Den andra nodlinjen: \(\Delta s=1,5\lambda\)
+$ \Delta s=5,0-3,0=2,0~cm
+$ \lambda=\frac{2,0}{1,5}\approx1,333~cm
+# Vågens hastighet: \(v=f\lambda\)
+$ v=6,0\cdot1,333\approx8,0~cm/s
+= Vågornas hastighet är 8,0 cm/s.
+## 2.620
+? Hur många våglängder är vägskillnaden? Vad möter en vågtopp i P när högtalarna är i motfas?
+# Avståndet till H₁ med Pythagoras sats: \(c^2=a^2+b^2\)
+$ r_1=\sqrt{1,2^2+1,6^2}=2,0~m
+# Vägskillnaden: \(\Delta s=r_1-r_2\)
+$ \Delta s=2,0-1,2=0,80~m
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{340}{425}=0,80~m
+Vägskillnaden är en hel våglängd. Högtalarna är i motfas, så en vågtopp möter en vågdal.
+= Vägskillnaden är 0,80 m och personen hör ett minimum.
+## 2.621
+? I vilken ordning kommer maximum och minimum när vägskillnaden växer från 0?
+# Avståndet till H₁ med Pythagoras sats: \(c^2=a^2+b^2\)
+$ r_1=\sqrt{2,4^2+1,0^2}=2,6~m
+# Vägskillnaden: \(\Delta s=r_1-r_2\)
+$ \Delta s=2,6-2,4=0,20~m
+# Maximum efter två minimum: \(\Delta s=2\lambda\)
+Vägskillnaden växer från 0. Minimum kommer vid \(0,5\lambda\), maximum vid \(\lambda\), minimum vid \(1,5\lambda\) och maximum vid \(2\lambda\).
+$ \lambda=\frac{0,20}{2}=0,10~m
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(f\)
+$ f=\frac{340}{0,10}=3400~Hz
+= Ljudets frekvens är 3 400 Hz.
+## 2.622
+? Hur stor är vägskillnaden i P? Hur många våglängder är den?
+# Avståndet till H₁ med Pythagoras sats: \(c^2=a^2+b^2\)
+$ r_1=\sqrt{2,0^2+2,1^2}=2,9~m
+# Vägskillnaden: \(\Delta s=r_1-r_2\)
+$ \Delta s=2,9-2,0=0,90~m
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{340}{1700}=0,20~m
+# Jämför med våglängden
+$ \frac{\Delta s}{\lambda}=\frac{0,90}{0,20}=4,5
+Högtalarna spelar i fas. Minimum finns vid 0,5, 1,5, 2,5, 3,5 och 4,5 våglängder, så P är det femte.
+= Personen hör det femte minimumet.
+## 2.623
+? Hur många våglängder är vägskillnaden vid det tredje minimumet?
+# Vägskillnaden: \(\Delta s=r_2-r_1\)
+$ \Delta s=3,05-2,30=0,75~m
+# Tredje minimum när högtalarna är i fas: \(\Delta s=2,5\lambda\)
+$ \lambda=\frac{0,75}{2,5}=0,30~m
+= Våglängden är 0,30 m.
+## 2.624
+? Vilken vägskillnad har det maximum som ligger längst bort? Hur kan du skriva avståndet till B?
+# Längst bort är vägskillnaden minst: \(\Delta s=\lambda\)
+Vägskillnaden minskar mot 0 när bilen kör bort från A. Det sista maximumet har vägskillnaden 12 m.
+# Avståndet till B med Pythagoras sats: \(c^2=a^2+b^2\)
+Avståndet till A är \(s\). Avståndet till B är 12 m längre.
+$ (s+12)^2=s^2+60^2
+$ 24s+144=3600
+$ s=\frac{3600-144}{24}=144~m
+= Maximumet ligger 144 m från A.
+## 2.625
+? Vilken våglängd har ljudet? Hur många våglängder är vägskillnaden vid nästa maximum?
+# Avstånden i sidled från P till högtalarna
+Högtalarna står 0,80 m från mittpunktsnormalen, åt var sitt håll.
+$ 0,80-0,40=0,40~m
+$ 0,80+0,40=1,20~m
+# Första maximum: vägskillnaden är en våglängd, \(\Delta s=\lambda\)
+$ \lambda=\sqrt{3,0^2+1,20^2}-\sqrt{3,0^2+0,40^2}\approx0,2045~m
+# Nästa maximum: \(\Delta s=2\lambda\)
+$ \Delta s=2\cdot0,2045=0,409~m
+Kalla avståndet från mittpunktsnormalen för \(x\). Avstånden i sidled är då \(0,80-x\) och \(0,80+x\).
+$ \sqrt{3,0^2+(0,80+x)^2}-\sqrt{3,0^2+(0,80-x)^2}=0,409
+# Lös ekvationen grafiskt eller med ett digitalt verktyg
+$ x\approx0,82~m
+= Nästa ljudmaximum ligger 0,82 m från mittpunktsnormalen.
+## 2.626
+? Hur stor är vägskillnaden? Vilka våglängder gör den till ett halvt antal våglängder?
+# Avståndet till H₁ med Pythagoras sats: \(c^2=a^2+b^2\)
+$ r_1=\sqrt{1,5^2+2,0^2}=2,5~m
+# Vägskillnaden: \(\Delta s=r_1-r_2\)
+$ \Delta s=2,5-1,5=1,0~m
+# Minimum när högtalarna är i fas: \(\Delta s=\left(n+\dfrac12\right)\lambda\)
+Med \(\lambda=\dfrac{v}{f}\) blir \(f=\left(n+\dfrac12\right)\cdot\dfrac{v}{\Delta s}\), där \(\dfrac{v}{\Delta s}=340\) Hz.
+$ 0,5\cdot340=170~Hz
+$ 1,5\cdot340=510~Hz
+$ 2,5\cdot340=850~Hz
+$ 3,5\cdot340=1190~Hz
+$ 4,5\cdot340=1530~Hz
+Den första är för låg och den sista för hög.
+= Frekvenserna är 510 Hz, 850 Hz och 1 190 Hz.
+## 2.627
+? Hur ändras vägskillnaden när man går längre bort? Vilken vägskillnad har det minimum som ligger längst bort?
+# Ljudets hastighet: \(v=f\lambda\), lös ut \(\lambda\)
+$ \lambda=\frac{340}{850}=0,40~m
+# Längst bort är vägskillnaden minst: \(\Delta s=\dfrac{\lambda}{2}\)
+Vägskillnaden minskar mot 0 när man går bort från H₂. Det sista minimumet har den minsta vägskillnaden.
+$ \Delta s=\frac{0,40}{2}=0,20~m
+# Avståndet till H₁ med Pythagoras sats: \(c^2=a^2+b^2\)
+Avståndet till H₂ är \(L\). Avståndet till H₁ är 0,20 m längre.
+$ (L+0,20)^2=L^2+1,2^2
+$ 0,40L+0,04=1,44
+$ L=\frac{1,44-0,04}{0,40}=3,5~m
+= Minimumet ligger 3,5 m framför H₂.

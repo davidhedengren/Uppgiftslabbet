@@ -1,0 +1,919 @@
+## 4.08
+a)
+# Addera realdelar och imaginärdelar var för sig
+$ (5+3i)+(-2+7i)=(5-2)+(3+7)i=3+10i
+b)
+# Subtrahera realdelar och imaginärdelar var för sig
+$ (4-6i)-(1+2i)=(4-1)+(-6-2)i=3-8i
+c)
+# Multiplicera in \(-3\)
+$ -3(2-i)=-3\cdot2-3\cdot(-i)=-6+3i
+d)
+# Multiplicera in och ta bort parenteserna
+$ 2(1+4i)-(3-i)=2+8i-3+i
+# Addera realdelar och imaginärdelar var för sig
+$ (2-3)+(8+1)i=-1+9i
+## 4.14
+# Absolutbeloppet: \(|a+bi|=\sqrt{a^2+b^2}\)
+$ \sqrt{4^2+b^2}=5
+$ 16+b^2=25
+# Lös ut \(b\)
+$ b^2=9\quad\Leftrightarrow\quad b=\pm3
+## 4.15
+a)
+# Multiplicera ihop parenteserna
+$ (2+3i)(4-i)=8-2i+12i-3i^2
+# Använd \(i^2=-1\)
+$ 8+10i+3=11+10i
+b)
+# Utveckla med andra kvadreringsregeln
+$ (1-2i)^2=1^2-2\cdot 1\cdot 2i+(2i)^2
+# Använd \(i^2=-1\)
+$ 1-4i-4=-3-4i
+c)
+# Konjugatregeln: \((a+bi)(a-bi)=a^2+b^2\)
+$ (3+i)(3-i)=3^2+1^2=10
+d)
+# Multiplicera ihop parenteserna
+$ (2+i)(-1+4i)=-2+8i-i+4i^2
+# Använd \(i^2=-1\)
+$ -2+7i-4=-6+7i
+## 4.22
+a)
+# Förläng med nämnarens konjugat \(1+i\)
+$ \frac{3+i}{1-i}=\frac{(3+i)(1+i)}{(1-i)(1+i)}=\frac{3+3i+i+i^2}{1^2+1^2}
+# Använd \(i^2=-1\) och förenkla
+$ \frac{2+4i}{2}=1+2i
+b)
+# Förläng med nämnarens konjugat \(1-i\)
+$ \frac{5-5i}{1+i}=\frac{(5-5i)(1-i)}{(1+i)(1-i)}=\frac{5-5i-5i+5i^2}{1^2+1^2}
+# Använd \(i^2=-1\) och förenkla
+$ \frac{-10i}{2}=-5i
+c)
+# Förläng med nämnarens konjugat \(2+i\)
+$ \frac{4}{2-i}=\frac{4(2+i)}{(2-i)(2+i)}=\frac{8+4i}{2^2+1^2}
+# Förenkla
+$ \frac{8+4i}{5}=\frac{8}{5}+\frac{4}{5}i
+d)
+# Förläng med \(i\)
+$ \frac{2+6i}{3i}=\frac{(2+6i)\cdot i}{3i\cdot i}=\frac{2i+6i^2}{3i^2}
+# Använd \(i^2=-1\)
+$ \frac{-6+2i}{-3}=2-\frac{2}{3}i
+## 4.27
+a)
+# Addera realdelar och imaginärdelar var för sig
+$ (3-2i)+(5+7i)=(3+5)+(-2+7)i=8+5i
+b)
+# Multiplicera ihop parenteserna
+$ (4+i)(2-3i)=8-12i+2i-3i^2
+# Använd \(i^2=-1\)
+$ 8-10i+3=11-10i
+c)
+# Förläng med nämnarens konjugat \(1+i\)
+$ \frac{5+i}{1-i}=\frac{(5+i)(1+i)}{(1-i)(1+i)}=\frac{5+5i+i+i^2}{1^2+1^2}
+# Använd \(i^2=-1\) och förenkla
+$ \frac{4+6i}{2}=2+3i
+d)
+# Utveckla med kvadreringsregeln
+$ (2+3i)^2=2^2+2\cdot 2\cdot 3i+(3i)^2
+# Använd \(i^2=-1\)
+$ 4+12i-9=-5+12i
+## 4.28
+a)
+# Konjugatet: byt tecken på imaginärdelen
+$ \overline{z}=\overline{-3+4i}=-3-4i
+b)
+# Absolutbeloppet: \(|a+bi|=\sqrt{a^2+b^2}\)
+$ |z|=\sqrt{(-3)^2+4^2}=\sqrt{25}=5
+c)
+# Sambandet \(z\overline{z}=|z|^2=a^2+b^2\)
+$ z\overline{z}=(-3)^2+4^2=25
+## 4.35
+a)
+# Subtrahera \(3-2i\) från båda leden
+$ z=(7+5i)-(3-2i)=(7-3)+(5+2)i=4+7i
+b)
+# Dela båda leden med \(2\)
+$ z=\frac{6-8i}{2}=3-4i
+c)
+# Dela med \(1+i\) och förläng med konjugatet \(1-i\)
+$ z=\frac{4}{1+i}=\frac{4(1-i)}{(1+i)(1-i)}=\frac{4-4i}{1^2+1^2}
+# Förenkla
+$ z=\frac{4-4i}{2}=2-2i
+## 4.37
+# Förläng med nämnarens konjugat \(1-i\)
+$ \frac{3+5i}{1+i}=\frac{(3+5i)(1-i)}{(1+i)(1-i)}=\frac{3-3i+5i-5i^2}{1^2+1^2}
+# Använd \(i^2=-1\) och förenkla
+$ \frac{8+2i}{2}=4+i
+## 4.414
+# Subtrahera \(2-i\) från båda leden
+$ z=(5+3i)-(2-i)=(5-2)+(3+1)i=3+4i
+= \(z=3+4i\).
+## 4.47
+a)
+# Multiplicera ihop parenteserna
+$ (3+2i)(4-i)=12-3i+8i-2i^2
+# Använd \(i^2=-1\)
+$ 12+5i+2=14+5i
+b)
+# Utveckla med andra kvadreringsregeln
+$ (3-i)^2=3^2-2\cdot 3\cdot i+i^2
+# Använd \(i^2=-1\)
+$ 9-6i-1=8-6i
+c)
+# Konjugatregeln: \((a+bi)(a-bi)=a^2+b^2\)
+$ (4+i)(4-i)=4^2+1^2=17
+d)
+# Multiplicera in \(i\)
+$ i(5-4i)=5i-4i^2
+# Använd \(i^2=-1\)
+$ 5i+4=4+5i
+## 4.50
+a)
+# Konjugatet: byt tecken på imaginärdelen
+$ \overline{z}=\overline{5-12i}=5+12i
+b)
+# Absolutbeloppet: \(|a+bi|=\sqrt{a^2+b^2}\)
+$ |z|=\sqrt{5^2+(-12)^2}=\sqrt{169}=13
+c)
+# Sambandet \(z\overline{z}=|z|^2=a^2+b^2\)
+$ z\overline{z}=5^2+(-12)^2=169
+## 4.62
+# Förläng med nämnarens konjugat \(2+i\)
+$ \frac{a+i}{2-i}=\frac{(a+i)(2+i)}{(2-i)(2+i)}=\frac{(2a-1)+(a+2)i}{5}
+# Argumentet \(45^\circ\): realdelen är lika med imaginärdelen
+$ 2a-1=a+2\quad\Leftrightarrow\quad a=3
+# Kontrollera att båda delarna är positiva
+$ \frac{(2\cdot3-1)+(3+2)i}{5}=\frac{5+5i}{5}=1+i
+## 4.73
+a)
+# Konjugatet: byt tecken på imaginärdelen
+$ \overline{z}=\overline{-3+4i}=-3-4i
+b)
+# Absolutbeloppet: \(|a+bi|=\sqrt{a^2+b^2}\)
+$ |z|=\sqrt{(-3)^2+4^2}=\sqrt{25}=5
+c)
+# Sambandet \(z\overline{z}=|z|^2=a^2+b^2\)
+$ z\overline{z}=(-3)^2+4^2=25
+d)
+# Förläng med nämnarens konjugat \(-3-4i\)
+$ \frac1z=\frac{1}{-3+4i}=\frac{-3-4i}{(-3+4i)(-3-4i)}=\frac{-3-4i}{3^2+4^2}
+# Förenkla
+$ \frac1z=\frac{-3-4i}{25}=-\frac{3}{25}-\frac{4}{25}i
+## 4.77
+a)
+# Sambandet \(z\overline{z}=|z|^2=a^2+b^2\)
+$ z\overline{z}=2^2+(-3)^2=13
+b)
+# Absolutbeloppet: \(|a+bi|=\sqrt{a^2+b^2}\)
+$ |1-\sqrt3\,i|=\sqrt{1^2+\left(-\sqrt3\right)^2}=\sqrt4=2
+c)
+# Konjugatet: byt tecken på imaginärdelen
+$ \overline{4+7i}=4-7i
+d)
+# Kvadraten på absolutbeloppet är \(a^2+b^2\)
+$ |-6+8i|^2=(-6)^2+8^2=100
+## 4.83
+a)
+# Addera realdelar och imaginärdelar var för sig
+$ (3+2i)+(5-7i)=(3+5)+(2-7)i=8-5i
+b)
+# Multiplicera ihop parenteserna
+$ (4-i)(2+3i)=8+12i-2i-3i^2
+# Använd \(i^2=-1\)
+$ 8+10i+3=11+10i
+c)
+# Multiplicera in \(i\)
+$ i(6-2i)=6i-2i^2
+# Använd \(i^2=-1\)
+$ 6i+2=2+6i
+d)
+# Utveckla med kvadreringsregeln
+$ (1+i)^2=1^2+2\cdot 1\cdot i+i^2
+# Använd \(i^2=-1\)
+$ 1+2i-1=2i
+## 4.86
+# Sätt \(z=a+bi\): \(z+\overline z=2a\)
+$ 2a=6\quad\Leftrightarrow\quad a=3
+# Absolutbeloppet: \(|z|^2=a^2+b^2\)
+$ 3^2+b^2=5^2
+$ b^2=16\quad\Leftrightarrow\quad b=\pm4
+= \(z=3+4i\) eller \(z=3-4i\).
+## 4.416
+? Sätt \(z=a+bi\). Vad blir \(z-\overline z\)? Använd sedan \(a^2+b^2=25\).
+# Sätt \(z=a+bi\): \(z-\overline z=2bi\)
+$ 2bi=8i\quad\Leftrightarrow\quad b=4
+# Absolutbeloppet: \(|z|^2=a^2+b^2\)
+$ a^2+4^2=5^2
+$ a^2=9\quad\Leftrightarrow\quad a=\pm3
+= \(z=3+4i\) eller \(z=-3+4i\).
+## 4.96
+a)
+# Addera realdelar och imaginärdelar var för sig
+$ (3+5i)+(2-7i)=(3+2)+(5-7)i=5-2i
+b)
+# Subtrahera realdelar och imaginärdelar var för sig
+$ (4-3i)-(1+6i)=(4-1)+(-3-6)i=3-9i
+c)
+# Multiplicera in \(-2\)
+$ -2(3-i)+(5+4i)=-6+2i+5+4i
+# Addera realdelar och imaginärdelar var för sig
+$ (-6+5)+(2+4)i=-1+6i
+d)
+# Addera realdelar och imaginärdelar var för sig
+$ (1+i)+(1-i)=(1+1)+(1-1)i=2
+## 4.99
+a)
+# Subtrahera \(2-i\) från båda leden
+$ z=(5+3i)-(2-i)=(5-2)+(3+1)i=3+4i
+b)
+# Dela båda leden med \(2\)
+$ z=\frac{6-4i}{2}=3-2i
+c)
+# Dela med \(1+i\) och förläng med konjugatet \(1-i\)
+$ z=\frac{4}{1+i}=\frac{4(1-i)}{(1+i)(1-i)}=\frac{4-4i}{1^2+1^2}
+# Förenkla
+$ z=\frac{4-4i}{2}=2-2i
+d)
+# Multiplicera båda leden med \(2-i\)
+$ z=(2-i)(1+2i)=2+4i-i-2i^2
+# Använd \(i^2=-1\)
+$ z=2+3i+2=4+3i
+## 4.415
+# Absolutbeloppet av en kvot är kvoten av absolutbeloppen
+$ \left|\frac{3+4i}{1-i}\right|=\frac{|3+4i|}{|1-i|}
+# Absolutbeloppet: \(|a+bi|=\sqrt{a^2+b^2}\)
+$ \frac{\sqrt{3^2+4^2}}{\sqrt{1^2+(-1)^2}}=\frac{5}{\sqrt2}\approx3,54
+= \(\frac{5}{\sqrt2}\approx3,54\).
+## 4.119
+a)
+# Förläng med nämnarens konjugat \(1+i\)
+$ \frac{1+3i}{1-i}=\frac{(1+3i)(1+i)}{(1-i)(1+i)}=\frac{1+i+3i+3i^2}{1^2+1^2}
+# Använd \(i^2=-1\) och förenkla
+$ \frac{-2+4i}{2}=-1+2i
+b)
+# Förläng med nämnarens konjugat \(2-i\)
+$ \frac{5}{2+i}=\frac{5(2-i)}{(2+i)(2-i)}=\frac{10-5i}{2^2+1^2}
+# Förenkla
+$ \frac{10-5i}{5}=2-i
+c)
+# Förläng med nämnarens konjugat \(1-2i\)
+$ \frac{4-2i}{1+2i}=\frac{(4-2i)(1-2i)}{(1+2i)(1-2i)}=\frac{4-8i-2i+4i^2}{1^2+2^2}
+# Använd \(i^2=-1\) och förenkla
+$ \frac{-10i}{5}=-2i
+d)
+# Förläng med nämnarens konjugat \(1-i\)
+$ \frac{i}{1+i}=\frac{i(1-i)}{(1+i)(1-i)}=\frac{i-i^2}{1^2+1^2}
+# Använd \(i^2=-1\) och förenkla
+$ \frac{1+i}{2}=\frac{1}{2}+\frac{1}{2}i
+## 4.122
+a)
+# Addera realdelar och imaginärdelar var för sig
+$ (5-3i)+(2+7i)=(5+2)+(-3+7)i=7+4i
+b)
+# Multiplicera ihop parenteserna
+$ (4+2i)(1-3i)=4-12i+2i-6i^2
+# Använd \(i^2=-1\)
+$ 4-10i+6=10-10i
+c)
+# Utveckla med andra kvadreringsregeln
+$ (2-i)^2=2^2-2\cdot 2\cdot i+i^2
+# Använd \(i^2=-1\)
+$ 4-4i-1=3-4i
+d)
+# Förläng med \(i\)
+$ \frac{6+8i}{2i}=\frac{(6+8i)\cdot i}{2i\cdot i}=\frac{6i+8i^2}{2i^2}
+# Använd \(i^2=-1\)
+$ \frac{-8+6i}{-2}=4-3i
+## 4.123
+a)
+# Addera realdelar och imaginärdelar var för sig
+$ (3-2i)+(1+5i)=(3+1)+(-2+5)i=4+3i
+b)
+# Subtrahera realdelar och imaginärdelar var för sig
+$ (4+i)-(2-3i)=(4-2)+(1+3)i=2+4i
+c)
+# Multiplicera ihop parenteserna
+$ (2+i)(3-2i)=6-4i+3i-2i^2
+# Använd \(i^2=-1\)
+$ 6-i+2=8-i
+d)
+# Förläng med nämnarens konjugat \(1-i\)
+$ \frac{5+5i}{1+i}=\frac{(5+5i)(1-i)}{(1+i)(1-i)}=\frac{5-5i+5i-5i^2}{1^2+1^2}
+# Använd \(i^2=-1\) och förenkla
+$ \frac{10}{2}=5
+## 4.132
+a)
+# Konjugatet: byt tecken på imaginärdelen
+$ \overline{3+4i}=3-4i
+# Absolutbeloppet: \(|a+bi|=\sqrt{a^2+b^2}\)
+$ \sqrt{3^2+4^2}=\sqrt{25}=5
+b)
+# Konjugatet: byt tecken på imaginärdelen
+$ \overline{-5+12i}=-5-12i
+# Absolutbeloppet: \(|a+bi|=\sqrt{a^2+b^2}\)
+$ \sqrt{(-5)^2+12^2}=\sqrt{169}=13
+c)
+# Konjugatet: byt tecken på imaginärdelen
+$ \overline{8-15i}=8+15i
+# Absolutbeloppet: \(|a+bi|=\sqrt{a^2+b^2}\)
+$ \sqrt{8^2+(-15)^2}=\sqrt{289}=17
+d)
+# Konjugatet: byt tecken på imaginärdelen
+$ \overline{-7-24i}=-7+24i
+# Absolutbeloppet: \(|a+bi|=\sqrt{a^2+b^2}\)
+$ \sqrt{(-7)^2+(-24)^2}=\sqrt{625}=25
+## 4.136
+a)
+# Konjugatet: byt tecken på imaginärdelen
+$ \overline{z}=\overline{6+8i}=6-8i
+# Absolutbeloppet: \(|a+bi|=\sqrt{a^2+b^2}\)
+$ |z|=\sqrt{6^2+8^2}=\sqrt{100}=10
+b)
+# Konjugatet: byt tecken på imaginärdelen
+$ \overline{z}=\overline{-8+15i}=-8-15i
+# Absolutbeloppet: \(|a+bi|=\sqrt{a^2+b^2}\)
+$ |z|=\sqrt{(-8)^2+15^2}=\sqrt{289}=17
+c)
+# Konjugatet: byt tecken på imaginärdelen
+$ \overline{z}=\overline{12-5i}=12+5i
+# Absolutbeloppet: \(|a+bi|=\sqrt{a^2+b^2}\)
+$ |z|=\sqrt{12^2+(-5)^2}=\sqrt{169}=13
+d)
+# Konjugatet: byt tecken på imaginärdelen
+$ \overline{z}=\overline{-9-40i}=-9+40i
+# Absolutbeloppet: \(|a+bi|=\sqrt{a^2+b^2}\)
+$ |z|=\sqrt{(-9)^2+(-40)^2}=\sqrt{1681}=41
+## 4.137
+a)
+# Konjugatet: byt tecken på imaginärdelen
+$ \overline{z}=\overline{2-3i}=2+3i
+b)
+# Absolutbeloppet: \(|a+bi|=\sqrt{a^2+b^2}\)
+$ |z|=\sqrt{2^2+(-3)^2}=\sqrt{13}
+c)
+# \(\overline z\) är spegelbilden av \(z\) i den reella axeln
+En spegling i en axel genom origo ändrar inte avståndet till origo, och absolutbeloppet är just det avståndet.
+## 4.186
+a)
+# Addera realdelar och imaginärdelar var för sig
+$ (3+2i)+(5-7i)=(3+5)+(2-7)i=8-5i
+b)
+# Subtrahera realdelar och imaginärdelar var för sig
+$ (7-2i)-(3+6i)=(7-3)+(-2-6)i=4-8i
+c)
+# Addera realdelar och imaginärdelar var för sig
+$ (-2+5i)+(7+i)=(-2+7)+(5+1)i=5+6i
+d)
+# Subtrahera realdelar och imaginärdelar var för sig
+$ (6+i)-(9-4i)=(6-9)+(1+4)i=-3+5i
+## 4.187
+a)
+# Multiplicera ihop parenteserna
+$ (2+i)(3-2i)=6-4i+3i-2i^2
+# Använd \(i^2=-1\)
+$ 6-i+2=8-i
+b)
+# Multiplicera ihop parenteserna
+$ (1+3i)(2+i)=2+i+6i+3i^2
+# Använd \(i^2=-1\)
+$ 2+7i-3=-1+7i
+c)
+# Multiplicera ihop parenteserna
+$ (4-i)(1-2i)=4-8i-i+2i^2
+# Använd \(i^2=-1\)
+$ 4-9i-2=2-9i
+d)
+# Utveckla med andra kvadreringsregeln
+$ (2-3i)^2=2^2-2\cdot 2\cdot 3i+(3i)^2
+# Använd \(i^2=-1\)
+$ 4-12i-9=-5-12i
+## 4.188
+a)
+# Konjugatet: byt tecken på imaginärdelen
+$ \overline{z}=\overline{3+4i}=3-4i
+# Absolutbeloppet: \(|a+bi|=\sqrt{a^2+b^2}\)
+$ |z|=\sqrt{3^2+4^2}=\sqrt{25}=5
+b)
+# Konjugatet: byt tecken på imaginärdelen
+$ \overline{z}=\overline{-5+12i}=-5-12i
+# Absolutbeloppet: \(|a+bi|=\sqrt{a^2+b^2}\)
+$ |z|=\sqrt{(-5)^2+12^2}=\sqrt{169}=13
+c)
+# Konjugatet: byt tecken på imaginärdelen
+$ \overline{z}=\overline{1-i}=1+i
+# Absolutbeloppet: \(|a+bi|=\sqrt{a^2+b^2}\)
+$ |z|=\sqrt{1^2+(-1)^2}=\sqrt{2}
+d)
+# Konjugatet: byt tecken på imaginärdelen
+$ \overline{z}=\overline{-2-2i}=-2+2i
+# Absolutbeloppet: \(|a+bi|=\sqrt{a^2+b^2}\)
+$ |z|=\sqrt{(-2)^2+(-2)^2}=\sqrt{8}=2\sqrt2
+## 4.189
+a)
+# Förläng med nämnarens konjugat \(1+i\)
+$ \frac{3+i}{1-i}=\frac{(3+i)(1+i)}{(1-i)(1+i)}=\frac{3+3i+i+i^2}{1^2+1^2}
+# Använd \(i^2=-1\) och förenkla
+$ \frac{2+4i}{2}=1+2i
+b)
+# Förläng med nämnarens konjugat \(2-i\)
+$ \frac{5-3i}{2+i}=\frac{(5-3i)(2-i)}{(2+i)(2-i)}=\frac{10-5i-6i+3i^2}{2^2+1^2}
+# Använd \(i^2=-1\) och förenkla
+$ \frac{7-11i}{5}=\frac{7}{5}-\frac{11}{5}i
+c)
+# Förläng med nämnarens konjugat \(1-2i\)
+$ \frac{4+2i}{1+2i}=\frac{(4+2i)(1-2i)}{(1+2i)(1-2i)}=\frac{4-8i+2i-4i^2}{1^2+2^2}
+# Använd \(i^2=-1\) och förenkla
+$ \frac{8-6i}{5}=\frac{8}{5}-\frac{6}{5}i
+d)
+# Förläng med nämnarens konjugat \(2+i\)
+$ \frac{1-5i}{2-i}=\frac{(1-5i)(2+i)}{(2-i)(2+i)}=\frac{2+i-10i-5i^2}{2^2+1^2}
+# Använd \(i^2=-1\) och förenkla
+$ \frac{7-9i}{5}=\frac{7}{5}-\frac{9}{5}i
+## 4.191
+a)
+# Subtrahera \(3-2i\) från båda leden
+$ z=(7+i)-(3-2i)=(7-3)+(1+2)i=4+3i
+b)
+# Addera \(1+4i\) till båda leden
+$ z=(-2+i)+(1+4i)=(-2+1)+(1+4)i=-1+5i
+c)
+# Dela båda leden med \(2\)
+$ z=\frac{6-8i}{2}=3-4i
+d)
+# Dela båda leden med \(-3\)
+$ z=\frac{9+6i}{-3}=-3-2i
+## 4.192
+a)
+# Dela med \(1+i\) och förläng med konjugatet \(1-i\)
+$ z=\frac{4+2i}{1+i}=\frac{(4+2i)(1-i)}{(1+i)(1-i)}=\frac{4-4i+2i-2i^2}{1^2+1^2}
+# Använd \(i^2=-1\) och förenkla
+$ z=\frac{6-2i}{2}=3-i
+b)
+# Dela med \(2-i\) och förläng med konjugatet \(2+i\)
+$ z=\frac{5}{2-i}=\frac{5(2+i)}{(2-i)(2+i)}=\frac{10+5i}{2^2+1^2}
+# Förenkla
+$ z=\frac{10+5i}{5}=2+i
+c)
+# Dela med \(1-2i\) och förläng med konjugatet \(1+2i\)
+$ z=\frac{3+i}{1-2i}=\frac{(3+i)(1+2i)}{(1-2i)(1+2i)}=\frac{3+6i+i+2i^2}{1^2+2^2}
+# Använd \(i^2=-1\) och förenkla
+$ z=\frac{1+7i}{5}=\frac{1}{5}+\frac{7}{5}i
+d)
+# Dela med \(3+i\) och förläng med konjugatet \(3-i\)
+$ z=\frac{2-4i}{3+i}=\frac{(2-4i)(3-i)}{(3+i)(3-i)}=\frac{6-2i-12i+4i^2}{3^2+1^2}
+# Använd \(i^2=-1\) och förenkla
+$ z=\frac{2-14i}{10}=\frac{1}{5}-\frac{7}{5}i
+## 4.193
+a)
+# Utveckla med kvadreringsregeln
+$ (1+i)^2=1^2+2\cdot 1\cdot i+i^2
+# Använd \(i^2=-1\)
+$ 1+2i-1=2i
+b)
+# Använd \((1+i)^2=2i\)
+$ (1+i)^3=(1+i)^2\cdot(1+i)=2i(1+i)=2i+2i^2
+# Använd \(i^2=-1\)
+$ 2i-2=-2+2i
+c)
+# Beräkna först \((1-i)^2\)
+$ (1-i)^2=1-2i+i^2=-2i
+# Kvadrera en gång till
+$ (1-i)^4=(-2i)^2=4i^2=-4
+d)
+# Utveckla med kvadreringsregeln
+$ (\sqrt3+i)^2=3+2\sqrt3\,i+i^2
+# Använd \(i^2=-1\)
+$ 3+2\sqrt3\,i-1=2+2\sqrt3\,i
+## 4.194
+a)
+# Imaginärdelarna tar ut varandra
+$ z+\overline z=(3-4i)+(3+4i)=6
+b)
+# Realdelarna tar ut varandra
+$ z-\overline z=(3-4i)-(3+4i)=-8i
+c)
+# Sambandet \(z\overline{z}=|z|^2=a^2+b^2\)
+$ z\overline{z}=3^2+(-4)^2=25
+d)
+# Förläng med nämnarens konjugat \(3+4i\)
+$ \frac1z=\frac{1}{3-4i}=\frac{3+4i}{(3-4i)(3+4i)}=\frac{3+4i}{3^2+4^2}
+# Förenkla
+$ \frac1z=\frac{3+4i}{25}=\frac{3}{25}+\frac{4}{25}i
+## 4.195
+a)
+# Realdelarna är lika och imaginärdelarna är lika
+$ a=5
+$ b=-2
+b)
+# Realdelarna är lika och imaginärdelarna är lika
+$ 2a=8\quad\Leftrightarrow\quad a=4
+$ b-1=3\quad\Leftrightarrow\quad b=4
+c)
+# Samla realdel och imaginärdel i vänsterledet
+$ (a+2)+(b-1)i=7+4i
+# Realdelarna är lika och imaginärdelarna är lika
+$ a+2=7\quad\Leftrightarrow\quad a=5
+$ b-1=4\quad\Leftrightarrow\quad b=5
+d)
+# Multiplicera ihop parenteserna i vänsterledet
+$ (a+bi)(1+i)=(a-b)+(a+b)i
+# Realdelarna är lika och imaginärdelarna är lika
+$ a-b=1
+$ a+b=5
+Addera ekvationerna: \(2a=6\), så \(a=3\) och \(b=2\).
+## 4.196
+a)
+# I \(a+bi\) är \(a\) realdelen och \(b\) imaginärdelen
+Realdelen är 2 och imaginärdelen är \(-3\).
+# Absolutbeloppet: \(|a+bi|=\sqrt{a^2+b^2}\)
+$ |2-3i|=\sqrt{2^2+(-3)^2}=\sqrt{13}
+b)
+# I \(a+bi\) är \(a\) realdelen och \(b\) imaginärdelen
+Realdelen är \(-4\) och imaginärdelen är 1.
+# Absolutbeloppet: \(|a+bi|=\sqrt{a^2+b^2}\)
+$ |-4+i|=\sqrt{(-4)^2+1^2}=\sqrt{17}
+c)
+# Skriv talet som \(0+5i\)
+Realdelen är 0 och imaginärdelen är 5.
+# Absolutbeloppet: \(|a+bi|=\sqrt{a^2+b^2}\)
+$ |5i|=\sqrt{0^2+5^2}=5
+d)
+# Skriv talet som \(-6+0i\)
+Realdelen är \(-6\) och imaginärdelen är 0.
+# Absolutbeloppet: \(|a+bi|=\sqrt{a^2+b^2}\)
+$ |-6|=\sqrt{(-6)^2+0^2}=6
+## 4.223
+a)
+# Addera realdelar och imaginärdelar var för sig
+$ (2+3i)+(1-2i)=(2+1)+(3-2)i=3+i
+b)
+# Subtrahera realdelar och imaginärdelar var för sig
+$ (2+3i)-(1-2i)=(2-1)+(3+2)i=1+5i
+c)
+# Multiplicera ihop parenteserna
+$ (2+3i)(1-2i)=2-4i+3i-6i^2
+# Använd \(i^2=-1\)
+$ 2-i+6=8-i
+d)
+# Konjugatet: byt tecken på imaginärdelen
+$ \overline{z_1}=\overline{2+3i}=2-3i
+## 4.224
+a)
+# Addera realdelar och imaginärdelar var för sig
+$ (4-i)+(-2+3i)=(4-2)+(-1+3)i=2+2i
+b)
+# Subtrahera realdelar och imaginärdelar var för sig
+$ (4-i)-(-2+3i)=(4+2)+(-1-3)i=6-4i
+c)
+# Multiplicera ihop parenteserna
+$ (4-i)(-2+3i)=-8+12i+2i-3i^2
+# Använd \(i^2=-1\)
+$ -8+14i+3=-5+14i
+d)
+# Konjugatet: byt tecken på imaginärdelen
+$ \overline{z_1}=\overline{4-i}=4+i
+## 4.225
+a)
+# Addera realdelar och imaginärdelar var för sig
+$ (-3+2i)+(5+i)=(-3+5)+(2+1)i=2+3i
+b)
+# Subtrahera realdelar och imaginärdelar var för sig
+$ (-3+2i)-(5+i)=(-3-5)+(2-1)i=-8+i
+c)
+# Multiplicera ihop parenteserna
+$ (-3+2i)(5+i)=-15-3i+10i+2i^2
+# Använd \(i^2=-1\)
+$ -15+7i-2=-17+7i
+d)
+# Konjugatet: byt tecken på imaginärdelen
+$ \overline{z_1}=\overline{-3+2i}=-3-2i
+## 4.226
+a)
+# Addera realdelar och imaginärdelar var för sig
+$ (1+4i)+(2-i)=(1+2)+(4-1)i=3+3i
+b)
+# Subtrahera realdelar och imaginärdelar var för sig
+$ (1+4i)-(2-i)=(1-2)+(4+1)i=-1+5i
+c)
+# Multiplicera ihop parenteserna
+$ (1+4i)(2-i)=2-i+8i-4i^2
+# Använd \(i^2=-1\)
+$ 2+7i+4=6+7i
+d)
+# Konjugatet: byt tecken på imaginärdelen
+$ \overline{z_1}=\overline{1+4i}=1-4i
+## 4.227
+a)
+# Addera realdelar och imaginärdelar var för sig
+$ (3+3i)+(-1+2i)=(3-1)+(3+2)i=2+5i
+b)
+# Subtrahera realdelar och imaginärdelar var för sig
+$ (3+3i)-(-1+2i)=(3+1)+(3-2)i=4+i
+c)
+# Multiplicera ihop parenteserna
+$ (3+3i)(-1+2i)=-3+6i-3i+6i^2
+# Använd \(i^2=-1\)
+$ -3+3i-6=-9+3i
+d)
+# Konjugatet: byt tecken på imaginärdelen
+$ \overline{z_1}=\overline{3+3i}=3-3i
+## 4.228
+a)
+# Addera realdelar och imaginärdelar var för sig
+$ (5-2i)+(2+2i)=(5+2)+(-2+2)i=7
+b)
+# Subtrahera realdelar och imaginärdelar var för sig
+$ (5-2i)-(2+2i)=(5-2)+(-2-2)i=3-4i
+c)
+# Multiplicera ihop parenteserna
+$ (5-2i)(2+2i)=10+10i-4i-4i^2
+# Använd \(i^2=-1\)
+$ 10+6i+4=14+6i
+d)
+# Konjugatet: byt tecken på imaginärdelen
+$ \overline{z_1}=\overline{5-2i}=5+2i
+## 4.229
+a)
+# Addera realdelar och imaginärdelar var för sig
+$ (2-5i)+(-3+i)=(2-3)+(-5+1)i=-1-4i
+b)
+# Subtrahera realdelar och imaginärdelar var för sig
+$ (2-5i)-(-3+i)=(2+3)+(-5-1)i=5-6i
+c)
+# Multiplicera ihop parenteserna
+$ (2-5i)(-3+i)=-6+2i+15i-5i^2
+# Använd \(i^2=-1\)
+$ -6+17i+5=-1+17i
+d)
+# Konjugatet: byt tecken på imaginärdelen
+$ \overline{z_1}=\overline{2-5i}=2+5i
+## 4.230
+a)
+# Addera realdelar och imaginärdelar var för sig
+$ (6+i)+(1+3i)=(6+1)+(1+3)i=7+4i
+b)
+# Subtrahera realdelar och imaginärdelar var för sig
+$ (6+i)-(1+3i)=(6-1)+(1-3)i=5-2i
+c)
+# Multiplicera ihop parenteserna
+$ (6+i)(1+3i)=6+18i+i+3i^2
+# Använd \(i^2=-1\)
+$ 6+19i-3=3+19i
+d)
+# Konjugatet: byt tecken på imaginärdelen
+$ \overline{z_1}=\overline{6+i}=6-i
+## 4.231
+a)
+# Addera realdelar och imaginärdelar var för sig
+$ (1-2i)+(3+4i)=(1+3)+(-2+4)i=4+2i
+b)
+# Subtrahera realdelar och imaginärdelar var för sig
+$ (1-2i)-(3+4i)=(1-3)+(-2-4)i=-2-6i
+c)
+# Multiplicera ihop parenteserna
+$ (1-2i)(3+4i)=3+4i-6i-8i^2
+# Använd \(i^2=-1\)
+$ 3-2i+8=11-2i
+d)
+# Konjugatet: byt tecken på imaginärdelen
+$ \overline{z_1}=\overline{1-2i}=1+2i
+## 4.232
+a)
+# Addera realdelar och imaginärdelar var för sig
+$ (-4+i)+(2-3i)=(-4+2)+(1-3)i=-2-2i
+b)
+# Subtrahera realdelar och imaginärdelar var för sig
+$ (-4+i)-(2-3i)=(-4-2)+(1+3)i=-6+4i
+c)
+# Multiplicera ihop parenteserna
+$ (-4+i)(2-3i)=-8+12i+2i-3i^2
+# Använd \(i^2=-1\)
+$ -8+14i+3=-5+14i
+d)
+# Konjugatet: byt tecken på imaginärdelen
+$ \overline{z_1}=\overline{-4+i}=-4-i
+## 4.233
+a)
+# Addera realdelar och imaginärdelar var för sig
+$ (5+3i)+(-2+i)=(5-2)+(3+1)i=3+4i
+b)
+# Subtrahera realdelar och imaginärdelar var för sig
+$ (5+3i)-(-2+i)=(5+2)+(3-1)i=7+2i
+c)
+# Multiplicera ihop parenteserna
+$ (5+3i)(-2+i)=-10+5i-6i+3i^2
+# Använd \(i^2=-1\)
+$ -10-i-3=-13-i
+d)
+# Konjugatet: byt tecken på imaginärdelen
+$ \overline{z_1}=\overline{5+3i}=5-3i
+## 4.234
+a)
+# Addera realdelar och imaginärdelar var för sig
+$ (2+2i)+(4-i)=(2+4)+(2-1)i=6+i
+b)
+# Subtrahera realdelar och imaginärdelar var för sig
+$ (2+2i)-(4-i)=(2-4)+(2+1)i=-2+3i
+c)
+# Multiplicera ihop parenteserna
+$ (2+2i)(4-i)=8-2i+8i-2i^2
+# Använd \(i^2=-1\)
+$ 8+6i+2=10+6i
+d)
+# Konjugatet: byt tecken på imaginärdelen
+$ \overline{z_1}=\overline{2+2i}=2-2i
+## 4.235
+a)
+# Addera realdelar och imaginärdelar var för sig
+$ (-1+5i)+(3+2i)=(-1+3)+(5+2)i=2+7i
+b)
+# Subtrahera realdelar och imaginärdelar var för sig
+$ (-1+5i)-(3+2i)=(-1-3)+(5-2)i=-4+3i
+c)
+# Multiplicera ihop parenteserna
+$ (-1+5i)(3+2i)=-3-2i+15i+10i^2
+# Använd \(i^2=-1\)
+$ -3+13i-10=-13+13i
+d)
+# Konjugatet: byt tecken på imaginärdelen
+$ \overline{z_1}=\overline{-1+5i}=-1-5i
+## 4.236
+a)
+# Addera realdelar och imaginärdelar var för sig
+$ (7-2i)+(1-4i)=(7+1)+(-2-4)i=8-6i
+b)
+# Subtrahera realdelar och imaginärdelar var för sig
+$ (7-2i)-(1-4i)=(7-1)+(-2+4)i=6+2i
+c)
+# Multiplicera ihop parenteserna
+$ (7-2i)(1-4i)=7-28i-2i+8i^2
+# Använd \(i^2=-1\)
+$ 7-30i-8=-1-30i
+d)
+# Konjugatet: byt tecken på imaginärdelen
+$ \overline{z_1}=\overline{7-2i}=7+2i
+## 4.237
+a)
+# Addera realdelar och imaginärdelar var för sig
+$ (3-6i)+(-2-i)=(3-2)+(-6-1)i=1-7i
+b)
+# Subtrahera realdelar och imaginärdelar var för sig
+$ (3-6i)-(-2-i)=(3+2)+(-6+1)i=5-5i
+c)
+# Multiplicera ihop parenteserna
+$ (3-6i)(-2-i)=-6-3i+12i+6i^2
+# Använd \(i^2=-1\)
+$ -6+9i-6=-12+9i
+d)
+# Konjugatet: byt tecken på imaginärdelen
+$ \overline{z_1}=\overline{3-6i}=3+6i
+## 4.238
+a)
+# Addera realdelar och imaginärdelar var för sig
+$ (4+5i)+(2+3i)=(4+2)+(5+3)i=6+8i
+b)
+# Subtrahera realdelar och imaginärdelar var för sig
+$ (4+5i)-(2+3i)=(4-2)+(5-3)i=2+2i
+c)
+# Multiplicera ihop parenteserna
+$ (4+5i)(2+3i)=8+12i+10i+15i^2
+# Använd \(i^2=-1\)
+$ 8+22i-15=-7+22i
+d)
+# Konjugatet: byt tecken på imaginärdelen
+$ \overline{z_1}=\overline{4+5i}=4-5i
+## 4.417
+# Sätt \(z=a+bi\) och använd konjugatregeln
+Konjugatregeln och \(i^2=-1\)
+$ z\overline z=(a+bi)(a-bi)=a^2-(bi)^2=a^2+b^2
+# Jämför med absolutbeloppet i kvadrat
+$ |z|^2=\left(\sqrt{a^2+b^2}\right)^2=a^2+b^2
+Leden är lika för alla \(a\) och \(b\).
+## 4.239
+# Förläng med nämnarens konjugat \(1-i\)
+$ \frac{7+i}{1+i}=\frac{(7+i)(1-i)}{(1+i)(1-i)}=\frac{7-7i+i-i^2}{1^2+1^2}
+# Använd \(i^2=-1\) och förenkla
+$ \frac{8-6i}{2}=4-3i
+= \(4-3i\).
+## 4.240
+# Förläng med nämnarens konjugat \(2+i\)
+$ \frac{4+2i}{2-i}=\frac{(4+2i)(2+i)}{(2-i)(2+i)}=\frac{8+4i+4i+2i^2}{2^2+1^2}
+# Använd \(i^2=-1\) och förenkla
+$ \frac{6+8i}{5}=\frac{6}{5}+\frac{8}{5}i
+## 4.241
+# Förläng med nämnarens konjugat \(1+2i\)
+$ \frac{1+3i}{1-2i}=\frac{(1+3i)(1+2i)}{(1-2i)(1+2i)}=\frac{1+2i+3i+6i^2}{1^2+2^2}
+# Använd \(i^2=-1\) och förenkla
+$ \frac{-5+5i}{5}=-1+i
+## 4.242
+# Förläng med nämnarens konjugat \(2-i\)
+$ \frac{5-i}{2+i}=\frac{(5-i)(2-i)}{(2+i)(2-i)}=\frac{10-5i-2i+i^2}{2^2+1^2}
+# Använd \(i^2=-1\) och förenkla
+$ \frac{9-7i}{5}=\frac{9}{5}-\frac{7}{5}i
+## 4.243
+# Förläng med nämnarens konjugat \(1+i\)
+$ \frac{2+4i}{1-i}=\frac{(2+4i)(1+i)}{(1-i)(1+i)}=\frac{2+2i+4i+4i^2}{1^2+1^2}
+# Använd \(i^2=-1\) och förenkla
+$ \frac{-2+6i}{2}=-1+3i
+## 4.244
+# Förläng med nämnarens konjugat \(2-2i\)
+$ \frac{6+2i}{2+2i}=\frac{(6+2i)(2-2i)}{(2+2i)(2-2i)}=\frac{12-12i+4i-4i^2}{2^2+2^2}
+# Använd \(i^2=-1\) och förenkla
+$ \frac{16-8i}{8}=2-i
+## 4.245
+# Förläng med nämnarens konjugat \(1-2i\)
+$ \frac{3-3i}{1+2i}=\frac{(3-3i)(1-2i)}{(1+2i)(1-2i)}=\frac{3-6i-3i+6i^2}{1^2+2^2}
+# Använd \(i^2=-1\) och förenkla
+$ \frac{-3-9i}{5}=-\frac{3}{5}-\frac{9}{5}i
+## 4.246
+# Förläng med nämnarens konjugat \(3+i\)
+$ \frac{7+i}{3-i}=\frac{(7+i)(3+i)}{(3-i)(3+i)}=\frac{21+7i+3i+i^2}{3^2+1^2}
+# Använd \(i^2=-1\) och förenkla
+$ \frac{20+10i}{10}=2+i
+## 4.448
+? Dela båda leden med \(1-2i\). Vad ska du förlänga med för att nämnaren ska bli ett reellt tal?
+# Dela med \(1-2i\) och förläng med konjugatet \(1+2i\)
+$ z=\frac{4+i}{1-2i}=\frac{(4+i)(1+2i)}{(1-2i)(1+2i)}=\frac{4+8i+i+2i^2}{1^2+2^2}
+# Använd \(i^2=-1\) och förenkla
+$ z=\frac{2+9i}{5}=\frac{2}{5}+\frac{9}{5}i
+## 4.449
+? Förläng bråket så att nämnaren blir ett reellt tal. Vilket är nämnarens konjugat?
+# Förläng med nämnarens konjugat \(1-i\)
+$ \frac{4-2i}{1+i}=\frac{(4-2i)(1-i)}{(1+i)(1-i)}=\frac{4-4i-2i+2i^2}{1^2+1^2}
+# Använd \(i^2=-1\) och förenkla
+$ \frac{2-6i}{2}=1-3i
+## 4.418
+# Sätt \(z=a+bi\) och \(\overline z=a-bi\) och multiplicera ut
+$ (1+i)(a+bi)=(a-b)+(a+b)i
+$ (1-i)(a-bi)=(a-b)-(a+b)i
+# Addera: imaginärdelarna tar ut varandra
+$ 2(a-b)=8\quad\Leftrightarrow\quad a=b+4
+Det finns inget villkor på \(b\), så ekvationen har oändligt många lösningar.
+## 4.287
+a)
+# Addera realdelar och imaginärdelar var för sig
+$ (3-2i)+(5+4i)=(3+5)+(-2+4)i=8+2i
+b)
+# Multiplicera ihop parenteserna
+$ (2+i)(4-3i)=8-6i+4i-3i^2
+# Använd \(i^2=-1\)
+$ 8-2i+3=11-2i
+c)
+# Utveckla med kvadreringsregeln
+$ (1+2i)^2=1^2+2\cdot 1\cdot 2i+(2i)^2
+# Använd \(i^2=-1\)
+$ 1+4i-4=-3+4i
+d)
+# Förläng med nämnarens konjugat \(1+i\)
+$ \frac{5+i}{1-i}=\frac{(5+i)(1+i)}{(1-i)(1+i)}=\frac{5+5i+i+i^2}{1^2+1^2}
+# Använd \(i^2=-1\) och förenkla
+$ \frac{4+6i}{2}=2+3i
+## 4.300
+a)
+# Subtrahera realdelar och imaginärdelar var för sig
+$ (4+3i)-(1-5i)=(4-1)+(3+5)i=3+8i
+b)
+# Multiplicera ihop parenteserna
+$ (3-2i)(1+4i)=3+12i-2i-8i^2
+# Använd \(i^2=-1\)
+$ 3+10i+8=11+10i
+c)
+# Utveckla med andra kvadreringsregeln
+$ (2-i)^2=2^2-2\cdot 2\cdot i+i^2
+# Använd \(i^2=-1\)
+$ 4-4i-1=3-4i
+d)
+# Förläng med nämnarens konjugat \(1-i\)
+$ \frac{6+2i}{1+i}=\frac{(6+2i)(1-i)}{(1+i)(1-i)}=\frac{6-6i+2i-2i^2}{1^2+1^2}
+# Använd \(i^2=-1\) och förenkla
+$ \frac{8-4i}{2}=4-2i
+## 4.307
+? I c) är faktorerna varandras konjugat. Kan du bryta ut något ur täljaren i d)?
+a)
+# Addera realdelar och imaginärdelar var för sig
+$ (1+i)+(2-3i)=(1+2)+(1-3)i=3-2i
+b)
+# Subtrahera realdelar och imaginärdelar var för sig
+$ (4-i)-(2+5i)=(4-2)+(-1-5)i=2-6i
+c)
+# Konjugatregeln: \((a+bi)(a-bi)=a^2+b^2\)
+$ (1-i)(1+i)=1^2+1^2=2
+d)
+# Bryt ut 3 och förkorta med \(1+i\)
+$ \frac{3+3i}{1+i}=\frac{3(1+i)}{1+i}=3
+## 4.506
+# Sätt \(z=a+bi\) och \(\overline z=a-bi\)
+$ z+2\overline z=a+bi+2a-2bi=3a-bi
+# Realdelarna är lika och imaginärdelarna är lika
+$ 3a=6\quad\Leftrightarrow\quad a=2
+$ -b=-3\quad\Leftrightarrow\quad b=3
+# Kontrollera i ekvationen
+$ (2+3i)+2(2-3i)=6-3i
+= \(z=2+3i\).
+## 4.523
+# Förläng med nämnarens konjugat \(2+i\)
+$ \frac{a+3i}{2-i}=\frac{(a+3i)(2+i)}{(2-i)(2+i)}=\frac{(2a-3)+(a+6)i}{5}
+# Rent imaginärt: realdelen är 0
+$ 2a-3=0\quad\Leftrightarrow\quad a=1,5
+= \(a=1,5\).

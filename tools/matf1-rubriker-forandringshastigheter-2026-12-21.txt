@@ -1,0 +1,956 @@
+## 3.190
+? Vad blir derivatan av \(y^2\) med avseende på \(x\), när \(y\) beror på \(x\)?
+# Derivera båda leden med avseende på \(x\)
+\(y\) beror på \(x\). Kedjeregeln ger därför att derivatan av \(y^2\) är \(2y\cdot y'\).
+$ 2x+2y\cdot y'=0
+# Lös ut \(y'\)
+$ y'=-\frac xy
+# Sätt in punkten \((3,\ 4)\)
+$ y'=-\frac34=-0,75
+= Tangentens lutning är \(-0,75\).
+## 3.191
+? Hur beror arean på radien? Vilken regel behövs när radien i sin tur beror på tiden?
+# Skriv arean som en funktion av radien
+$ A=\pi r^2
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dA}{dt}=2\pi r\cdot\frac{dr}{dt}
+# Sätt in värdena
+$ \frac{dA}{dt}=2\pi\cdot4\cdot0,5=4\pi\approx12,6~cm^2/s
+= Arean ökar med \(4\pi\) cm²/s, alltså cirka 12,6 cm²/s.
+## 3.193
+? Hur stor är radien jämfört med djupet? Hur kan volymen skrivas med bara djupet \(h\)?
+# Likformighet ger radien
+$ \frac rh=\frac5{12}
+$ r=\frac{5h}{12}
+# Skriv volymen som en funktion av höjden
+$ V=\frac{\pi r^2h}{3}=\frac\pi3\cdot\left(\frac{5h}{12}\right)^2\cdot h=\frac{25\pi h^3}{432}
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dV}{dt}=\frac{25\pi h^2}{144}\cdot\frac{dh}{dt}
+# Sätt in värdena
+$ \frac{dV}{dt}=\frac{25\pi\cdot6^2}{144}\cdot0,6=3,75\pi\approx11,8~cm^3/s
+= Volymen ökar med cirka 11,8 cm³/s.
+## 3.09
+? Vilket samband gäller mellan de tre avstånden? Vilka av dem minskar just nu?
+# Inför beteckningar
+[F]
+\(x\) är bil B:s avstånd till korsningen, \(y\) är bil A:s avstånd till korsningen och \(s\) är avståndet mellan bilarna.
+# Pythagoras sats
+$ s^2=x^2+y^2
+$ s=\sqrt{0,4^2+0,3^2}=0,5~km
+# Derivera med avseende på tiden med kedjeregeln
+$ 2s\cdot\frac{ds}{dt}=2x\cdot\frac{dx}{dt}+2y\cdot\frac{dy}{dt}
+$ s\cdot\frac{ds}{dt}=x\cdot\frac{dx}{dt}+y\cdot\frac{dy}{dt}
+# Sätt in värdena
+Bil A närmar sig korsningen, så \(\frac{dy}{dt}=-90\) km/h.
+$ 0,5\cdot18=0,4\cdot\frac{dx}{dt}+0,3\cdot(-90)
+$ 0,4\cdot\frac{dx}{dt}=9+27=36
+$ \frac{dx}{dt}=90~km/h
+= Bil B kör med hastigheten 90 km/h.
+## 3.10
+? Var befinner sig ballongen och cyklisten efter 4,0 s? Vilket samband gäller mellan avstånden?
+# Bestäm avstånden efter 4,0 s
+[F]
+$ x=6,0\cdot4,0=24~m
+$ y=18+1,5\cdot4,0=24~m
+# Pythagoras sats
+$ s^2=x^2+y^2
+$ s=\sqrt{24^2+24^2}=24\sqrt2~m
+# Derivera med avseende på tiden med kedjeregeln
+$ 2s\cdot\frac{ds}{dt}=2x\cdot\frac{dx}{dt}+2y\cdot\frac{dy}{dt}
+$ s\cdot\frac{ds}{dt}=x\cdot\frac{dx}{dt}+y\cdot\frac{dy}{dt}
+# Sätt in värdena
+$ 24\sqrt2\cdot\frac{ds}{dt}=24\cdot6,0+24\cdot1,5=180
+$ \frac{ds}{dt}=\frac{180}{24\sqrt2}\approx5,3~m/s
+= Avståndet ökar med cirka 5,3 m/s.
+## 3.11
+? Hur stor är vattenytans radie jämfört med djupet? Vilken volymenhet passar ihop med meter?
+# Skriv flödet i kubikmeter
+50 liter är 0,050 m³.
+$ \frac{dV}{dt}=0,050~m^3/min
+# Likformighet ger radien
+[F]
+$ \frac rh=\frac{1,5}{3,0}=\frac12
+$ r=\frac h2
+# Skriv volymen som en funktion av höjden
+$ V=\frac{\pi r^2h}{3}=\frac\pi3\cdot\left(\frac h2\right)^2\cdot h=\frac{\pi h^3}{12}
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dV}{dt}=\frac{\pi h^2}{4}\cdot\frac{dh}{dt}
+# Sätt in värdena
+$ 0,050=\frac{\pi\cdot2,0^2}{4}\cdot\frac{dh}{dt}=\pi\cdot\frac{dh}{dt}
+$ \frac{dh}{dt}=\frac{0,050}{\pi}\approx0,016~m/min
+= Vattennivån stiger med cirka 1,6 cm/min.
+## 3.19
+? Vilket samband gäller mellan fotens avstånd och höjden på väggen? Vad händer med stegens längd?
+# Pythagoras sats
+[F]
+$ x^2+y^2=5,0^2=25
+$ y=\sqrt{25-3,0^2}=4,0~m
+# Derivera med avseende på tiden med kedjeregeln
+Stegens längd är konstant, så högerledets derivata är 0.
+$ 2x\cdot\frac{dx}{dt}+2y\cdot\frac{dy}{dt}=0
+# Sätt in värdena
+$ 2\cdot3,0\cdot0,80+2\cdot4,0\cdot\frac{dy}{dt}=0
+$ \frac{dy}{dt}=-\frac{4,8}{8,0}=-0,60~m/s
+Minustecknet visar att höjden minskar.
+= Stegens övre ände rör sig nedåt med 0,60 m/s.
+## 3.20
+? Hur beror arean på radien? Vilken regel behövs när radien i sin tur beror på tiden?
+# Skriv arean som en funktion av radien
+$ A=\pi r^2
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dA}{dt}=2\pi r\cdot\frac{dr}{dt}
+# Sätt in värdena
+$ \frac{dA}{dt}=2\pi\cdot6,0\cdot0,40=4,8\pi\approx15~cm^2/s
+= Arean ökar med \(4,8\pi\) cm²/s, alltså cirka 15 cm²/s.
+## 3.27
+? Hur beror arean på sidan? Vilken regel behövs när sidan i sin tur beror på tiden?
+# Skriv arean som en funktion av sidan
+$ A=s^2
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dA}{dt}=2s\cdot\frac{ds}{dt}
+# Sätt in värdena
+$ \frac{dA}{dt}=2\cdot5,0\cdot0,6=6,0~cm^2/s
+= Arean ökar med 6,0 cm²/s.
+## 3.44
+? Hur kan arean skrivas med diametern i stället för radien?
+# Skriv arean som en funktion av diametern
+$ A=\pi\left(\frac d2\right)^2=\frac{\pi d^2}{4}
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dA}{dt}=\frac{\pi d}{2}\cdot\frac{dd}{dt}
+# Sätt in värdena
+$ \frac{dA}{dt}=\frac{\pi\cdot16,0}{2}\cdot0,60=4,8\pi\approx15~cm^2/s
+= Arean ökar med \(4,8\pi\) cm²/s, alltså cirka 15 cm²/s.
+## 3.45
+? Hur beror volymen på radien? Vilken regel behövs när radien i sin tur beror på tiden?
+# Klotets volym som en funktion av radien
+$ V=\frac{4\pi r^3}{3}
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dV}{dt}=4\pi r^2\cdot\frac{dr}{dt}
+# Sätt in värdena
+$ \frac{dV}{dt}=4\pi\cdot5,0^2\cdot0,20=20\pi\approx63~cm^3/s
+= Volymen ökar med \(20\pi\) cm³/s, alltså cirka 63 cm³/s.
+## 3.46
+? Hur beror volymen på kantlängden? Vilken regel behövs när kantlängden i sin tur beror på tiden?
+# Skriv volymen som en funktion av kantlängden
+$ V=a^3
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dV}{dt}=3a^2\cdot\frac{da}{dt}
+# Sätt in värdena
+$ \frac{dV}{dt}=3\cdot6,0^2\cdot0,10=10,8~cm^3/s
+= Volymen ökar med 10,8 cm³/s.
+## 3.47
+? Vilken storhet är konstant? Hur högt upp på väggen når stegen just nu?
+# Pythagoras sats
+[F]
+$ x^2+y^2=10^2=100
+$ y=\sqrt{100-6,0^2}=8,0~m
+# Derivera med avseende på tiden med kedjeregeln
+Stegens längd är konstant, så högerledets derivata är 0.
+$ 2x\cdot\frac{dx}{dt}+2y\cdot\frac{dy}{dt}=0
+# Sätt in värdena
+$ 2\cdot6,0\cdot0,50+2\cdot8,0\cdot\frac{dy}{dt}=0
+$ \frac{dy}{dt}=-\frac{6,0}{16}=-0,375~m/s
+Minustecknet visar att höjden minskar.
+= Överänden rör sig nedåt med 0,375 m/s.
+## 3.48
+? Hur kan volymen skrivas med bara höjden \(h\)?
+# Skriv volymen som en funktion av höjden
+[F]
+$ r=\frac h3
+$ V=\frac{\pi r^2h}{3}=\frac\pi3\cdot\left(\frac h3\right)^2\cdot h=\frac{\pi h^3}{27}
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dV}{dt}=\frac{\pi h^2}{9}\cdot\frac{dh}{dt}
+# Sätt in värdena
+$ 2,0=\frac{\pi\cdot6^2}{9}\cdot\frac{dh}{dt}=4\pi\cdot\frac{dh}{dt}
+$ \frac{dh}{dt}=\frac{2,0}{4\pi}\approx0,16~dm/s
+= \(\frac{dh}{dt}\approx0,16\) dm/s.
+## 3.66
+? Både längden och bredden ändras. Vilken deriveringsregel behövs för en produkt?
+# Skriv arean med längden och bredden
+$ A=l\cdot b
+# Derivera med avseende på tiden med produktregeln
+$ \frac{dA}{dt}=\frac{dl}{dt}\cdot b+l\cdot\frac{db}{dt}
+# Sätt in värdena
+$ \frac{dA}{dt}=2\cdot5+8\cdot1=18~cm^2/s
+= Arean ökar med 18 cm²/s.
+## 3.67
+? Vilken av storheterna i volymformeln är konstant?
+# Skriv volymen som en funktion av höjden
+$ V=\pi r^2h=\pi\cdot3^2\cdot h=9\pi h
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dV}{dt}=9\pi\cdot\frac{dh}{dt}
+# Sätt in värdena
+$ \frac{dV}{dt}=9\pi\cdot0,4=3,6\pi\approx11,3~dm^3/min
+= Volymen ökar med \(3,6\pi\) dm³/min, alltså cirka 11,3 dm³/min.
+## 3.68
+? Vilka två trianglar i figuren är likformiga? Vilket samband ger de mellan personens avstånd och skuggans längd?
+# Likformiga trianglar
+[F]
+\(x\) är personens avstånd till lyktan och \(s\) är skuggans längd.
+$ \frac{x+s}{6,0}=\frac{s}{1,8}
+# Lös ut \(s\)
+$ 1,8(x+s)=6,0s
+$ 1,8x=4,2s
+$ s=\frac{1,8x}{4,2}=\frac{3x}{7}
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{ds}{dt}=\frac37\cdot\frac{dx}{dt}
+# Sätt in värdena
+$ \frac{ds}{dt}=\frac37\cdot1,5\approx0,64~m/s
+= Skuggan växer med cirka 0,64 m/s.
+## 3.69
+? Hur beror volymen på radien? Vilken förändringshastighet är känd och vilken söks?
+# Klotets volym som en funktion av radien
+$ V=\frac{4\pi r^3}{3}
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dV}{dt}=4\pi r^2\cdot\frac{dr}{dt}
+# Sätt in värdena
+$ 12=4\pi\cdot3^2\cdot\frac{dr}{dt}=36\pi\cdot\frac{dr}{dt}
+$ \frac{dr}{dt}=\frac{12}{36\pi}=\frac{1}{3\pi}\approx0,106~cm/s
+= Radien ökar med \(\frac{1}{3\pi}\) cm/s, alltså cirka 0,11 cm/s.
+## 3.79
+? Hur beror omkretsen på radien? Behöver man veta hur stor radien är?
+# Skriv omkretsen som en funktion av radien
+$ O=2\pi r
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dO}{dt}=2\pi\cdot\frac{dr}{dt}
+# Sätt in värdena
+Radien minskar, så \(\frac{dr}{dt}\) är negativ.
+$ \frac{dO}{dt}=2\pi\cdot(-0,12)=-0,24\pi\approx-0,75~m/s
+= Omkretsen minskar med \(0,24\pi\) m/s, alltså cirka 0,75 m/s.
+## 3.98
+? Hur snabbt ökar radien? Hur kan det användas för arean?
+# Bestäm hur snabbt radien ökar
+$ O=2\pi r
+$ \frac{dO}{dt}=2\pi\cdot\frac{dr}{dt}
+$ 0,80\pi=2\pi\cdot\frac{dr}{dt}
+$ \frac{dr}{dt}=0,40~cm/s
+# Bestäm hur snabbt arean ökar
+$ A=\pi r^2
+$ \frac{dA}{dt}=2\pi r\cdot\frac{dr}{dt}
+$ \frac{dA}{dt}=2\pi\cdot5,0\cdot0,40=4\pi\approx12,6~cm^2/s
+= Arean ökar med \(4\pi\) cm²/s, alltså cirka 12,6 cm²/s.
+## 3.100
+? Vilken sida i triangeln är konstant? Vilka två ändras?
+# Pythagoras sats
+[F]
+\(x\) är båtens avstånd till kajen och \(s\) är repets längd.
+$ s^2=x^2+3,0^2
+$ s=\sqrt{4,0^2+3,0^2}=5,0~m
+# Derivera med avseende på tiden med kedjeregeln
+$ 2s\cdot\frac{ds}{dt}=2x\cdot\frac{dx}{dt}
+$ s\cdot\frac{ds}{dt}=x\cdot\frac{dx}{dt}
+# Sätt in värdena
+Repet blir kortare, så \(\frac{ds}{dt}=-0,60\) m/s.
+$ 5,0\cdot(-0,60)=4,0\cdot\frac{dx}{dt}
+$ \frac{dx}{dt}=-\frac{3,0}{4,0}=-0,75~m/s
+= Båten närmar sig kajen med 0,75 m/s.
+## 3.101
+? Hur beror volymen på radien? Vilken förändringshastighet är känd och vilken söks?
+# Klotets volym som en funktion av radien
+$ V=\frac{4\pi r^3}{3}
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dV}{dt}=4\pi r^2\cdot\frac{dr}{dt}
+# Sätt in värdena
+$ 30=4\pi\cdot2,0^2\cdot\frac{dr}{dt}=16\pi\cdot\frac{dr}{dt}
+$ \frac{dr}{dt}=\frac{30}{16\pi}\approx0,60~cm/s
+= Radien ökar med cirka 0,60 cm/s.
+## 3.110
+? Hur kan kvadratens area skrivas med diagonalen \(d\)?
+# Skriv arean som en funktion av diagonalen
+Pythagoras sats ger sambandet mellan sidan \(s\) och diagonalen \(d\).
+$ d^2=s^2+s^2=2s^2
+$ A=s^2=\frac{d^2}{2}
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dA}{dt}=d\cdot\frac{dd}{dt}
+# Sätt in värdena
+$ \frac{dA}{dt}=10\cdot0,80=8,0~cm^2/s
+= Arean ökar med 8,0 cm²/s.
+## 3.111
+? Vilken av storheterna i volymformeln är konstant? Vilken förändringshastighet söks?
+# Skriv volymen som en funktion av höjden
+$ V=\pi r^2h=\pi\cdot2^2\cdot h=4\pi h
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dV}{dt}=4\pi\cdot\frac{dh}{dt}
+# Sätt in värdena
+$ 1,6=4\pi\cdot\frac{dh}{dt}
+$ \frac{dh}{dt}=\frac{1,6}{4\pi}\approx0,13~dm/min
+= Vätskenivån stiger med cirka 0,13 dm/min.
+## 3.112
+? Vilket samband gäller mellan de tre avstånden? Vilka ökar och vilka minskar?
+# Inför beteckningar
+[F]
+\(x\) är bussens avstånd till korsningen, \(y\) är lastbilens avstånd till korsningen och \(s\) är avståndet mellan dem.
+# Pythagoras sats
+$ s^2=x^2+y^2
+$ s=\sqrt{0,5^2+1,2^2}=1,3~km
+# Derivera med avseende på tiden med kedjeregeln
+$ 2s\cdot\frac{ds}{dt}=2x\cdot\frac{dx}{dt}+2y\cdot\frac{dy}{dt}
+$ s\cdot\frac{ds}{dt}=x\cdot\frac{dx}{dt}+y\cdot\frac{dy}{dt}
+# Sätt in värdena
+Bussen närmar sig korsningen, så \(\frac{dx}{dt}=-72\) km/h.
+$ 1,3\cdot84=0,5\cdot(-72)+1,2\cdot\frac{dy}{dt}
+$ 1,2\cdot\frac{dy}{dt}=109,2+36=145,2
+$ \frac{dy}{dt}=121~km/h
+= Lastbilen kör med hastigheten 121 km/h.
+## 3.113
+? Hur kan volymen skrivas med bara höjden \(h\)?
+# Skriv volymen som en funktion av höjden
+$ V=\frac{\pi r^2h}{3}=\frac\pi3\cdot(2h)^2\cdot h=\frac{4\pi h^3}{3}
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dV}{dt}=4\pi h^2\cdot\frac{dh}{dt}
+# Sätt in värdena
+$ 3,0=4\pi\cdot2,0^2\cdot\frac{dh}{dt}=16\pi\cdot\frac{dh}{dt}
+$ \frac{dh}{dt}=\frac{3,0}{16\pi}\approx0,060~dm/s
+= \(\frac{dh}{dt}\approx0,060\) dm/s.
+## 3.114
+? Vilken trigonometrisk funktion ger ett samband mellan vinkeln, höjden och avståndet 12 m?
+# Tangens ger sambandet mellan vinkeln och höjden
+[F]
+$ \tan v=\frac{y}{12}
+# Derivera med avseende på tiden med kedjeregeln
+Derivatan av \(\tan v\) är \(\frac{1}{\cos^2v}\), och kedjeregeln ger faktorn \(\frac{dv}{dt}\).
+$ \frac{1}{\cos^2v}\cdot\frac{dv}{dt}=\frac{1}{12}\cdot\frac{dy}{dt}
+# Bestäm \(\cos v\) när \(y=5,0\) m
+$ \sqrt{12^2+5,0^2}=13~m
+$ \cos v=\frac{12}{13}
+# Sätt in värdena
+$ \frac{dv}{dt}=\left(\frac{12}{13}\right)^2\cdot\frac{3,0}{12}=\frac{36}{169}\approx0,21~rad/s
+= Vinkeln ökar med cirka 0,21 rad/s.
+## 3.115
+? Vilken sida i triangeln är konstant? Vilka två ändras?
+# Pythagoras sats
+[F]
+\(x\) är det vågräta avståndet och \(s\) är avståndet till helikoptern.
+$ s^2=x^2+1,2^2
+$ s=\sqrt{1,6^2+1,2^2}=2,0~km
+# Derivera med avseende på tiden med kedjeregeln
+$ 2s\cdot\frac{ds}{dt}=2x\cdot\frac{dx}{dt}
+$ s\cdot\frac{ds}{dt}=x\cdot\frac{dx}{dt}
+# Sätt in värdena
+$ 2,0\cdot150=1,6\cdot\frac{dx}{dt}
+$ \frac{dx}{dt}=\frac{300}{1,6}=187,5~km/h
+= Helikopterns hastighet är 187,5 km/h, alltså cirka 190 km/h.
+## 3.117
+? Hur snabbt ökar radien? Hur kan det användas för omkretsen?
+# Bestäm hur snabbt radien ökar
+$ A=\pi r^2
+$ \frac{dA}{dt}=2\pi r\cdot\frac{dr}{dt}
+$ 6\pi=2\pi\cdot3,0\cdot\frac{dr}{dt}
+$ \frac{dr}{dt}=1,0~cm/s
+# Bestäm hur snabbt omkretsen ökar
+$ O=2\pi r
+$ \frac{dO}{dt}=2\pi\cdot\frac{dr}{dt}=2\pi\cdot1,0=2\pi\approx6,3~cm/s
+= Omkretsen ökar med \(2\pi\) cm/s, alltså cirka 6,3 cm/s.
+## 3.205
+? Hur stor är radien jämfört med djupet? Hur kan volymen skrivas med bara djupet \(h\)?
+# Likformighet ger radien
+$ \frac rh=\frac{6}{15}=0,4
+$ r=0,4h
+# Skriv volymen som en funktion av höjden
+$ V=\frac{\pi r^2h}{3}=\frac{\pi\cdot(0,4h)^2\cdot h}{3}=\frac{0,16\pi h^3}{3}
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dV}{dt}=0,16\pi h^2\cdot\frac{dh}{dt}
+# Sätt in värdena
+$ \frac{dV}{dt}=0,16\pi\cdot5^2\cdot0,4=1,6\pi~cm^3/s
+= \(\frac{dV}{dt}=1,6\pi\) cm³/s.
+## 3.242
+? Både längden och bredden ändras. Vilken av derivatorna är negativ?
+# Skriv arean med längden och bredden
+$ A=l\cdot b
+# Derivera med avseende på tiden med produktregeln
+$ \frac{dA}{dt}=\frac{dl}{dt}\cdot b+l\cdot\frac{db}{dt}
+# Sätt in värdena
+Längden minskar, så \(\frac{dl}{dt}=-0,06\) m/s.
+$ \frac{dA}{dt}=-0,06\cdot0,60+1,2\cdot0,08=0,06~m^2/s
+= Arean ökar med 0,06 m²/s.
+## 3.243
+? Vad är areans derivata när arean är konstant?
+# Bestäm höjden
+$ b\cdot h=100
+$ h=\frac{100}{16}=6,25~cm
+# Derivera med avseende på tiden med produktregeln
+Arean är konstant, så dess derivata är 0.
+$ \frac{db}{dt}\cdot h+b\cdot\frac{dh}{dt}=0
+# Sätt in värdena
+$ -1,0\cdot6,25+16\cdot\frac{dh}{dt}=0
+$ \frac{dh}{dt}=\frac{6,25}{16}\approx0,39~cm/s
+= Höjden måste öka med cirka 0,39 cm/s.
+## 3.244
+? Vilken trigonometrisk funktion ger ett samband mellan vinkeln, stegens längd och fotens avstånd till väggen?
+# Cosinus ger sambandet mellan vinkeln och avståndet \(x\)
+$ \cos v=\frac{x}{13}
+# Derivera med avseende på tiden med kedjeregeln
+$ -\sin v\cdot\frac{dv}{dt}=\frac{1}{13}\cdot\frac{dx}{dt}
+# Bestäm \(\sin v\) när \(x=12\) m
+$ \sqrt{13^2-12^2}=5~m
+$ \sin v=\frac{5}{13}
+# Sätt in värdena
+$ -\frac{5}{13}\cdot\frac{dv}{dt}=\frac{5,0}{13}
+$ \frac{dv}{dt}=-1,0~rad/s
+= \(\frac{dv}{dt}=-1,0\) rad/s. Vinkeln minskar.
+## 3.245
+? Vilken trigonometrisk funktion ger ett samband mellan vinkeln, sträckan längs banan och avståndet 5,0 m?
+# Tangens ger sambandet mellan vinkeln och sträckan
+\(x\) är löparens avstånd från punkten mitt för kameran, och \(v\) är vinkeln som kameran har vridits.
+$ \tan v=\frac{x}{5,0}
+# Derivera med avseende på tiden med kedjeregeln
+Derivatan av \(\tan v\) är \(\frac{1}{\cos^2v}\), och kedjeregeln ger faktorn \(\frac{dv}{dt}\).
+$ \frac{1}{\cos^2v}\cdot\frac{dv}{dt}=\frac{1}{5,0}\cdot\frac{dx}{dt}
+# Bestäm \(\cos^2v\) vid mållinjen, där \(x=10\) m
+Avståndet från kameran till löparen är \(\sqrt{10^2+5,0^2}=\sqrt{125}\) m.
+$ \cos^2v=\frac{5,0^2}{125}=0,20
+# Sätt in värdena
+$ \frac{dv}{dt}=0,20\cdot\frac{5,0}{5,0}=0,20~rad/s
+= Kamerans vinkelhastighet är 0,20 rad/s.
+## 3.246
+? Hur beror arean på radien? Vilken regel behövs när radien i sin tur beror på tiden?
+# Skriv arean som en funktion av radien
+$ A=\pi r^2
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dA}{dt}=2\pi r\cdot\frac{dr}{dt}
+# Sätt in värdena
+$ \frac{dA}{dt}=2\pi\cdot12\cdot0,50=12\pi\approx38~cm^2/s
+= Arean ökar med \(12\pi\) cm²/s, alltså cirka 38 cm²/s.
+## 3.247
+? Hur beror arean på radien? Vilken regel behövs när radien i sin tur beror på tiden?
+# Skriv arean som en funktion av radien
+$ A=\pi r^2
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dA}{dt}=2\pi r\cdot\frac{dr}{dt}
+# Sätt in värdena
+$ \frac{dA}{dt}=2\pi\cdot5\cdot2=20\pi\approx63~cm^2/s
+= Arean ökar med \(20\pi\) cm²/s, alltså cirka 63 cm²/s.
+## 3.248
+? Hur beror arean på radien? Vilket tecken har radiens derivata när isen smälter?
+# Skriv arean som en funktion av radien
+$ A=\pi r^2
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dA}{dt}=2\pi r\cdot\frac{dr}{dt}
+# Sätt in värdena
+Radien minskar, så \(\frac{dr}{dt}\) är negativ.
+$ \frac{dA}{dt}=2\pi\cdot10\cdot(-3,0)=-60\pi\approx-190~m^2/dygn
+= Arean minskar med \(60\pi\) m²/dygn, alltså cirka 190 m²/dygn.
+## 3.249
+? Hur beror arean på sidan? Vilket tecken har sidans derivata när sidan minskar?
+# Skriv arean som en funktion av sidan
+$ A=s^2
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dA}{dt}=2s\cdot\frac{ds}{dt}
+# Sätt in värdena
+Sidan minskar, så \(\frac{ds}{dt}\) är negativ.
+$ \frac{dA}{dt}=2\cdot20\cdot(-0,8)=-32~cm^2/s
+= \(-32\) cm²/s. Arean minskar.
+## 3.250
+? Hur beror arean på sidan? Vilken regel behövs när sidan i sin tur beror på tiden?
+# Skriv arean som en funktion av sidan
+$ A=s^2
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dA}{dt}=2s\cdot\frac{ds}{dt}
+# Sätt in värdena
+$ \frac{dA}{dt}=2\cdot8\cdot0,4=6,4~cm^2/s
+= 6,4 cm²/s.
+## 3.251
+? Hur beror arean på sidan? Vilket tecken har sidans derivata när sidan minskar?
+# Skriv arean som en funktion av sidan
+$ A=s^2
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dA}{dt}=2s\cdot\frac{ds}{dt}
+# Sätt in värdena
+Sidan minskar, så \(\frac{ds}{dt}\) är negativ.
+$ \frac{dA}{dt}=2\cdot12\cdot(-0,5)=-12~cm^2/s
+= \(-12\) cm²/s. Arean minskar.
+## 3.252
+? Hur beror volymen på sidan? Vilket tecken har sidans derivata när isen smälter?
+# Skriv volymen som en funktion av sidan
+$ V=s^3
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dV}{dt}=3s^2\cdot\frac{ds}{dt}
+# Sätt in värdena
+Sidan minskar, så \(\frac{ds}{dt}\) är negativ.
+$ \frac{dV}{dt}=3\cdot3,0^2\cdot(-0,20)=-5,4~cm^3/min
+= Volymen minskar med 5,4 cm³/min.
+## 3.253
+? Hur beror volymen på sidan? Vilken regel behövs när sidan i sin tur beror på tiden?
+# Skriv volymen som en funktion av sidan
+$ V=s^3
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dV}{dt}=3s^2\cdot\frac{ds}{dt}
+# Sätt in värdena
+$ \frac{dV}{dt}=3\cdot5^2\cdot1=75~cm^3/s
+= Volymen ökar med 75 cm³/s.
+## 3.254
+? Hur beror volymen på sidan? Vilken regel behövs när sidan i sin tur beror på tiden?
+# Skriv volymen som en funktion av sidan
+$ V=s^3
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dV}{dt}=3s^2\cdot\frac{ds}{dt}
+# Sätt in värdena
+$ \frac{dV}{dt}=3\cdot2^2\cdot0,5=6~cm^3/s
+= Volymen ökar med 6 cm³/s.
+## 3.255
+? Hur beror volymen på radien? Vilken regel behövs när radien i sin tur beror på tiden?
+# Klotets volym som en funktion av radien
+$ V=\frac{4\pi r^3}{3}
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dV}{dt}=4\pi r^2\cdot\frac{dr}{dt}
+# Sätt in värdena
+$ \frac{dV}{dt}=4\pi\cdot2^2\cdot1=16\pi\approx50~cm^3/s
+= Volymen ökar med \(16\pi\) cm³/s, alltså cirka 50 cm³/s.
+## 3.256
+? Hur beror volymen på radien? Vilken regel behövs när radien i sin tur beror på tiden?
+# Klotets volym som en funktion av radien
+$ V=\frac{4\pi r^3}{3}
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dV}{dt}=4\pi r^2\cdot\frac{dr}{dt}
+# Sätt in värdena
+$ \frac{dV}{dt}=4\pi\cdot3,0^2\cdot0,5=18\pi\approx57~cm^3/s
+= Volymen ökar med \(18\pi\) cm³/s, alltså cirka 57 cm³/s.
+## 3.257
+? Vilken av storheterna i volymformeln är konstant?
+# Skriv volymen som en funktion av höjden
+$ V=\pi r^2h=\pi\cdot2^2\cdot h=4\pi h
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dV}{dt}=4\pi\cdot\frac{dh}{dt}
+# Sätt in värdena
+$ \frac{dV}{dt}=4\pi\cdot3=12\pi\approx38~cm^3/s
+= Volymen ökar med \(12\pi\) cm³/s, alltså cirka 38 cm³/s.
+## 3.258
+? Vilken form har vätskan i sprutan? Vilken storhet är konstant?
+# Skriv volymen som en funktion av höjden
+$ V=\pi r^2h=\pi\cdot0,5^2\cdot h=0,25\pi h
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dV}{dt}=0,25\pi\cdot\frac{dh}{dt}
+# Sätt in värdena
+$ \frac{dV}{dt}=0,25\pi\cdot4=\pi\approx3,1~cm^3/s
+= Volymen ökar med \(\pi\) cm³/s, alltså cirka 3,1 cm³/s.
+## 3.259
+? Hur beror omkretsen på radien? Behöver man veta hur stor radien är?
+# Skriv omkretsen som en funktion av radien
+$ O=2\pi r
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dO}{dt}=2\pi\cdot\frac{dr}{dt}
+# Sätt in värdena
+$ \frac{dO}{dt}=2\pi\cdot2=4\pi\approx12,6~cm/s
+Radien 4 cm påverkar inte svaret.
+= \(4\pi\) cm/s, alltså cirka 12,6 cm/s.
+## 3.260
+? Hur beror omkretsen på radien? Vilket tecken har radiens derivata när radien minskar?
+# Skriv omkretsen som en funktion av radien
+$ O=2\pi r
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dO}{dt}=2\pi\cdot\frac{dr}{dt}
+# Sätt in värdena
+Radien minskar, så \(\frac{dr}{dt}\) är negativ.
+$ \frac{dO}{dt}=2\pi\cdot(-1,0)=-2\pi\approx-6,3~cm/s
+= \(-2\pi\) cm/s, alltså cirka \(-6,3\) cm/s. Omkretsen minskar.
+## 3.261
+? Hur beror arean på radien? Vilken regel behövs när radien i sin tur beror på tiden?
+# Skriv arean som en funktion av radien
+$ A=\pi r^2
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dA}{dt}=2\pi r\cdot\frac{dr}{dt}
+# Sätt in värdena
+$ \frac{dA}{dt}=2\pi\cdot60\cdot30=3 600\pi\approx11 300~cm^2/s
+= Arean ökar med \(3 600\pi\) cm²/s, alltså cirka 11 300 cm²/s.
+## 3.262
+? Vilken längdenhet passar ihop med cm²/s? Vilket tecken har sidans derivata?
+# Skriv hastigheten i cm/s
+6,0 mm är 0,60 cm. Sidan minskar, så derivatan är negativ.
+$ \frac{ds}{dt}=-0,60~cm/s
+# Skriv arean som en funktion av sidan
+$ A=s^2
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dA}{dt}=2s\cdot\frac{ds}{dt}
+# Sätt in värdena
+$ \frac{dA}{dt}=2\cdot5,0\cdot(-0,60)=-6,0~cm^2/s
+= \(-6,0\) cm²/s. Arean minskar.
+## 3.263
+? Hur beror volymen på sidan? Vilken regel behövs när sidan i sin tur beror på tiden?
+# Skriv volymen som en funktion av sidan
+$ V=s^3
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dV}{dt}=3s^2\cdot\frac{ds}{dt}
+# Sätt in värdena
+$ \frac{dV}{dt}=3\cdot3,0^2\cdot4,0=108~cm^3/s
+= Volymen ökar med 108 cm³/s.
+## 3.264
+? Hur beror volymen på radien? Vilken regel behövs när radien i sin tur beror på tiden?
+# Klotets volym som en funktion av radien
+$ V=\frac{4\pi r^3}{3}
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dV}{dt}=4\pi r^2\cdot\frac{dr}{dt}
+# Sätt in värdena
+$ \frac{dV}{dt}=4\pi\cdot24^2\cdot5,0=11 520\pi\approx36 000~cm^3/s
+= Volymen ökar med \(11 520\pi\) cm³/s, alltså cirka 36 000 cm³/s.
+## 3.265
+? Vilken av storheterna i volymformeln är konstant? Hur många kubikcentimeter är en liter?
+# Skriv flödet i kubikcentimeter
+9,0 liter är 9 000 cm³.
+$ \frac{dV}{dt}=9 000~cm^3/min
+# Skriv volymen som en funktion av höjden
+$ V=\pi r^2h=\pi\cdot30^2\cdot h=900\pi h
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dV}{dt}=900\pi\cdot\frac{dh}{dt}
+# Sätt in värdena
+$ 9000=900\pi\cdot\frac{dh}{dt}
+$ \frac{dh}{dt}=\frac{9 000}{900\pi}\approx3,2~cm/min
+= Vattenytan stiger med cirka 3,2 cm/min.
+## 3.266
+? Vilken av storheterna i volymformeln är konstant? Vilken längdenhet passar bäst?
+# Skriv hastigheten i cm/s
+70 mm är 7,0 cm.
+$ \frac{dr}{dt}=7,0~cm/s
+# Skriv volymen som en funktion av radien
+$ V=\pi r^2h=20\pi r^2
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dV}{dt}=40\pi r\cdot\frac{dr}{dt}
+# Sätt in värdena
+$ \frac{dV}{dt}=40\pi\cdot6,0\cdot7,0=1 680\pi\approx5 300~cm^3/s
+= Volymen ökar med \(1 680\pi\) cm³/s, alltså cirka 5 300 cm³/s.
+## 3.267
+? Vad händer med \(\frac{dr}{dt}\) när radien växer men \(\frac{dA}{dt}\) är konstant?
+# Skriv arean som en funktion av radien
+$ A=\pi r^2
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dA}{dt}=2\pi r\cdot\frac{dr}{dt}
+# Lös ut \(\frac{dr}{dt}\)
+$ \frac{dr}{dt}=\frac{1}{2\pi r}\cdot\frac{dA}{dt}
+\(\frac{dA}{dt}\) är konstant, men nämnaren blir större när radien växer. Då blir \(\frac{dr}{dt}\) mindre.
+= Nej, radien ökar allt långsammare.
+## 3.268
+? Vad händer med \(\frac{dr}{dt}\) när radien ändras men \(\frac{dV}{dt}\) är konstant?
+# Klotets volym som en funktion av radien
+$ V=\frac{4\pi r^3}{3}
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dV}{dt}=4\pi r^2\cdot\frac{dr}{dt}
+# Lös ut \(\frac{dr}{dt}\)
+$ \frac{dr}{dt}=\frac{1}{4\pi r^2}\cdot\frac{dV}{dt}
+\(\frac{dV}{dt}\) är konstant, men nämnaren blir mindre när radien minskar. Då ändras radien snabbare.
+= Nej, radien minskar allt snabbare.
+## 3.289
+? Hur beror arean på radien? Vilket tecken har areans derivata?
+# Skriv arean som en funktion av radien
+$ A=\pi r^2
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dA}{dt}=2\pi r\cdot\frac{dr}{dt}
+# Sätt in värdena
+Arean minskar, så \(\frac{dA}{dt}=-0,55\) m²/s.
+$ -0,55=2\pi\cdot7,5\cdot\frac{dr}{dt}
+$ \frac{dr}{dt}=-\frac{0,55}{15\pi}\approx-0,0117~m/s
+= \(\frac{dr}{dt}\approx-1,2\) cm/s.
+## 3.290
+? Hur stor är radien när arean är 25 cm²? Vilken längdenhet passar bäst?
+# Bestäm radien
+$ \pi r^2=25
+$ r=\sqrt{\frac{25}{\pi}}\approx2,82~cm
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dA}{dt}=2\pi r\cdot\frac{dr}{dt}
+# Sätt in värdena
+Radien ökar med 12 mm/h, alltså 1,2 cm/h.
+$ \frac{dA}{dt}\approx2\pi\cdot2,82\cdot1,2\approx21~cm^2/h
+= Arean ökar med cirka 21 cm²/h.
+## 3.291
+? Hur beror arean på sidan? Vilken längdenhet passar ihop med m²/min?
+# Skriv arean som en funktion av sidan
+$ A=s^2
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dA}{dt}=2s\cdot\frac{ds}{dt}
+# Sätt in värdena
+Sidan är 25 cm, alltså 0,25 m.
+$ 1,00=2\cdot0,25\cdot\frac{ds}{dt}
+$ \frac{ds}{dt}=\frac{1,00}{0,50}=2,0~m/min
+= Sidan ökar med 2,0 m/min.
+## 3.292
+? Hur lång är kubens sida? Hur beror den totala begränsningsarean på sidan?
+# Bestäm sidan
+$ x^3=125
+$ x=5,0~cm
+# Skriv begränsningsarean som en funktion av sidan
+Kuben har sex kvadratiska sidoytor.
+$ A=6x^2
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dA}{dt}=12x\cdot\frac{dx}{dt}
+# Sätt in värdena
+Arean minskar, så \(\frac{dA}{dt}=-9,0\) cm²/s.
+$ -9,0=12\cdot5,0\cdot\frac{dx}{dt}
+$ \frac{dx}{dt}=-\frac{9,0}{60}=-0,15~cm/s
+= \(\frac{dx}{dt}=-0,15\) cm/s.
+## 3.293
+? Hur snabbt ökar kubens sida? Hur beror begränsningsarean på sidan?
+# Bestäm sidan
+$ x^3=0,125
+$ x=0,50~m
+# Bestäm hur snabbt sidan ökar
+$ V=x^3
+$ \frac{dV}{dt}=3x^2\cdot\frac{dx}{dt}
+$ 0,25=3\cdot0,50^2\cdot\frac{dx}{dt}=0,75\cdot\frac{dx}{dt}
+$ \frac{dx}{dt}=\frac13~m/h
+# Bestäm hur snabbt begränsningsarean ökar
+$ A=6x^2
+$ \frac{dA}{dt}=12x\cdot\frac{dx}{dt}=12\cdot0,50\cdot\frac13=2,0~m^2/h
+= Begränsningsarean ökar med 2,0 m²/h.
+## 3.294
+? Vilken längdenhet passar ihop med liter? Hur stor är radien när volymen är 50 liter?
+# Bestäm radien
+En liter är 1 dm³.
+$ \frac{4\pi r^3}{3}=50
+$ r=\sqrt[3]{\frac{150}{4\pi}}\approx2,285~dm
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dV}{dt}=4\pi r^2\cdot\frac{dr}{dt}
+# Sätt in värdena
+Volymen minskar, så \(\frac{dV}{dt}=-0,75\) dm³/min.
+$ \frac{dr}{dt}\approx-\frac{0,75}{4\pi\cdot2,285^2}\approx-0,0114~dm/min
+= \(\frac{dr}{dt}\approx-1,1\) mm/min.
+## 3.295
+? Hur beror volymen på höjden? Behövs höjden 7,0 cm?
+# Skriv volymen som en funktion av höjden
+$ V=\pi r^2h=\pi\cdot0,50^2\cdot h=0,25\pi h
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dV}{dt}=0,25\pi\cdot\frac{dh}{dt}
+# Sätt in värdena
+$ 3,0=0,25\pi\cdot\frac{dh}{dt}
+$ \frac{dh}{dt}=\frac{3,0}{0,25\pi}\approx3,8~cm/s
+Höjden 7,0 cm påverkar inte svaret, eftersom glaset är lika brett överallt.
+= Vattenytan stiger med cirka 3,8 cm/s.
+## 3.296
+? Hur många gånger så stor som radien är höjden? Hur kan volymen skrivas med bara höjden \(h\)?
+# Likformighet ger radien
+Höjden är dubbelt så stor som diametern, alltså fyra gånger så stor som radien.
+$ r=\frac h4
+# Skriv volymen som en funktion av höjden
+$ V=\frac{\pi r^2h}{3}=\frac\pi3\cdot\left(\frac h4\right)^2\cdot h=\frac{\pi h^3}{48}
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dV}{dt}=\frac{\pi h^2}{16}\cdot\frac{dh}{dt}
+# Sätt in värdena
+$ 30=\frac{\pi\cdot5,0^2}{16}\cdot\frac{dh}{dt}
+$ \frac{dh}{dt}=\frac{30\cdot16}{25\pi}\approx6,1~cm/s
+= Vattenytan stiger med cirka 6,1 cm/s.
+## 3.297
+? Hur beror varje volym på sidan eller radien? Vad vet man om klotets volym?
+?a Hur beror kubens volym på sidan?
+?b Hur stor är klotets volym? Vilken radie ger den volymen?
+a)
+# Skriv volymen som en funktion av sidan
+$ V=s^3
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dV}{dt}=3s^2\cdot\frac{ds}{dt}
+# Sätt in värdena
+$ 4,0=3\cdot12^2\cdot\frac{ds}{dt}=432\cdot\frac{ds}{dt}
+$ \frac{ds}{dt}=\frac{4,0}{432}\approx0,0093~cm/s
+= Sidan ökar med cirka 0,093 mm/s, alltså 93 µm/s.
+b)
+# Bestäm klotets radie
+$ V=12^3=1 728~cm^3
+$ \frac{4\pi r^3}{3}=1 728
+$ r=\sqrt[3]{\frac{3\cdot1 728}{4\pi}}\approx7,44~cm
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dV}{dt}=4\pi r^2\cdot\frac{dr}{dt}
+# Sätt in värdena
+$ \frac{dr}{dt}\approx\frac{4,0}{4\pi\cdot7,44^2}\approx0,0057~cm/s
+= Radien ökar med cirka 0,057 mm/s, alltså 57 µm/s.
+## 3.298
+? Hur stor är radien vid de två tidpunkterna?
+?a Hur långt har vågen hunnit efter 2,0 s?
+?b Hur långt har vågen hunnit efter 4,0 s?
+a)
+# Bestäm radien
+$ r=1,0\cdot2,0=2,0~m
+# Derivera med avseende på tiden med kedjeregeln
+$ A=\pi r^2
+$ \frac{dA}{dt}=2\pi r\cdot\frac{dr}{dt}
+# Sätt in värdena
+$ \frac{dA}{dt}=2\pi\cdot2,0\cdot1,0=4\pi\approx12,6~m^2/s
+= Arean ökar med cirka 13 m²/s.
+b)
+# Bestäm radien
+$ r=1,0\cdot4,0=4,0~m
+# Derivera med avseende på tiden med kedjeregeln
+$ A=\pi r^2
+$ \frac{dA}{dt}=2\pi r\cdot\frac{dr}{dt}
+# Sätt in värdena
+$ \frac{dA}{dt}=2\pi\cdot4,0\cdot1,0=8\pi\approx25~m^2/s
+Arean ökar allt snabbare trots att vågens fart är konstant.
+= Arean ökar med cirka 25 m²/s.
+## 3.299
+? Hur beror volymen på radien? Vilket tecken har radiens derivata?
+# Klotets volym som en funktion av radien
+$ V=\frac{4\pi r^3}{3}
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dV}{dt}=4\pi r^2\cdot\frac{dr}{dt}
+# Sätt in värdena
+Radien minskar, så \(\frac{dr}{dt}=-0,70\) cm/vecka.
+$ \frac{dV}{dt}=4\pi\cdot15^2\cdot(-0,70)=-630\pi\approx-2 000~cm^3/vecka
+= \(\frac{dV}{dt}\approx-2 000\) cm³/vecka.
+## 3.300
+? Hur snabbt ökar radien? Hur beror klotets area på radien?
+# Bestäm hur snabbt radien ökar
+$ V=\frac{4\pi r^3}{3}
+$ \frac{dV}{dt}=4\pi r^2\cdot\frac{dr}{dt}
+$ 6\pi=4\pi\cdot2,0^2\cdot\frac{dr}{dt}=16\pi\cdot\frac{dr}{dt}
+$ \frac{dr}{dt}=\frac{6}{16}=\frac38~m/min
+# Bestäm hur snabbt arean ökar
+$ A=4\pi r^2
+$ \frac{dA}{dt}=8\pi r\cdot\frac{dr}{dt}=8\pi\cdot2,0\cdot\frac38=6\pi~m^2/min
+= Arean ökar med \(6\pi\) m²/min.
+## 3.301
+? Vilken geometrisk form har fläcken? Hur snabbt ökar radien när diametern ökar med 4,0 m/h?
+# Skriv volymen som en funktion av radien
+Fläcken är en mycket låg cylinder med höjden 0,060 m.
+$ V=0,060\pi r^2
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dV}{dt}=0,12\pi r\cdot\frac{dr}{dt}
+# Sätt in värdena
+Radien är hälften av diametern, alltså 150 m. Den ökar med 2,0 m/h.
+$ \frac{dV}{dt}=0,12\pi\cdot150\cdot2,0=36\pi\approx113~m^3/h
+= Oljan läcker ut med cirka 110 m³/h.
+## 3.302
+? Hur kan flödet bestämmas ur högens volym efter 1,0 minut? Hur kan volymen skrivas med bara höjden?
+# Skriv volymen som en funktion av höjden
+$ r=3h
+$ V=\frac{\pi r^2h}{3}=\frac{\pi\cdot(3h)^2\cdot h}{3}=3\pi h^3
+# Bestäm flödet
+Efter 1,0 minut är höjden 20 cm.
+$ V=3\pi\cdot20^3=24 000\pi~cm^3
+Flödet är konstant.
+$ \frac{dV}{dt}=24 000\pi~cm^3/min
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dV}{dt}=9\pi h^2\cdot\frac{dh}{dt}
+# Sätt in värdena
+$ 24 000\pi=9\pi\cdot20^2\cdot\frac{dh}{dt}=3 600\pi\cdot\frac{dh}{dt}
+$ \frac{dh}{dt}=\frac{24 000}{3 600}\approx6,7~cm/min
+= Höjden ökar med cirka 6,7 cm/min, alltså 1,1 mm/s.
+## 3.303
+? Hur bred är vattenytan jämfört med djupet \(h\)? Hur kan volymen skrivas med bara \(h\)?
+# Likformighet ger vattenytans bredd
+$ \frac bh=\frac{3,0}{4,0}
+$ b=0,75h
+# Skriv volymen som en funktion av djupet
+$ V=\frac{b\cdot h}{2}\cdot10,0=\frac{0,75h^2}{2}\cdot10,0=3,75h^2
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dV}{dt}=7,5h\cdot\frac{dh}{dt}
+# Sätt in värdena
+Volymen minskar, så \(\frac{dV}{dt}=-5,0\) m³/min.
+$ -5,0=7,5\cdot1,0\cdot\frac{dh}{dt}
+$ \frac{dh}{dt}=-\frac{5,0}{7,5}\approx-0,67~m/min
+= \(\frac{dh}{dt}\approx-0,67\) m/min. Vattennivån sjunker.
+## 3.304
+? Hur stor är vattenytans radie jämfört med djupet? Vilket tecken har volymens derivata?
+?a Hur kan volymen skrivas med bara höjden \(h\)?
+?b Hur beror vattenytans radie på höjden?
+a)
+# Likformighet ger radien
+$ \frac rh=\frac{3,0}{8,0}
+$ r=\frac{3h}{8}
+# Skriv volymen som en funktion av höjden
+$ V=\frac{\pi r^2h}{3}=\frac\pi3\cdot\left(\frac{3h}{8}\right)^2\cdot h=\frac{3\pi h^3}{64}
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dV}{dt}=\frac{9\pi h^2}{64}\cdot\frac{dh}{dt}
+# Sätt in värdena
+Volymen minskar, så \(\frac{dV}{dt}=-0,20\) m³/h.
+$ -0,20=\frac{9\pi\cdot5,0^2}{64}\cdot\frac{dh}{dt}
+$ \frac{dh}{dt}=-\frac{0,20\cdot64}{225\pi}\approx-0,018~m/h
+= \(\frac{dh}{dt}\approx-1,8\) cm/h.
+b)
+# Likformighet ger radien
+$ r=\frac{3h}{8}
+$ \frac{dr}{dt}=\frac38\cdot\frac{dh}{dt}
+# Bestäm hur snabbt höjden ändras
+$ V=\frac{\pi r^2h}{3}=\frac{3\pi h^3}{64}
+$ \frac{dV}{dt}=\frac{9\pi h^2}{64}\cdot\frac{dh}{dt}
+$ \frac{dh}{dt}=-\frac{0,20\cdot64}{9\pi\cdot5,0^2}\approx-0,0181~m/h
+# Beräkna radiens förändringshastighet
+$ \frac{dr}{dt}\approx\frac38\cdot(-0,0181)\approx-0,0068~m/h
+= \(\frac{dr}{dt}\approx-0,68\) cm/h.
+## 3.305
+? Vilken av storheterna i formeln är konstant? Vilken deriveringsregel behövs för en rot?
+# Skriv arean som en funktion av massan
+Längden är konstant, 165 cm.
+$ A=\frac{\sqrt{165m}}{60}=\frac{\sqrt{165}}{60}\cdot\sqrt m
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dA}{dt}=\frac{\sqrt{165}}{60}\cdot\frac{1}{2\sqrt m}\cdot\frac{dm}{dt}
+# Sätt in värdena
+Massan minskar, så \(\frac{dm}{dt}=-2,0\) kg/månad.
+$ \frac{dA}{dt}=\frac{\sqrt{165}}{60}\cdot\frac{1}{2\sqrt{70}}\cdot(-2,0)\approx-0,026
+= \(\frac{dA}{dt}\approx-0,026\) m²/månad.
+## 3.306
+? Vilket samband gäller mellan sidorna? Hur beror arean på kateterna?
+?a Vilket samband gäller mellan kateterna och hypotenusan?
+?b Vilken deriveringsregel behövs när båda kateterna ändras?
+a)
+# Pythagoras sats
+$ s^2=x^2+y^2
+$ s=\sqrt{12^2+16^2}=20~cm
+# Derivera med avseende på tiden med kedjeregeln
+$ 2s\cdot\frac{ds}{dt}=2x\cdot\frac{dx}{dt}+2y\cdot\frac{dy}{dt}
+$ s\cdot\frac{ds}{dt}=x\cdot\frac{dx}{dt}+y\cdot\frac{dy}{dt}
+# Sätt in värdena
+$ 20\cdot\frac{ds}{dt}=12\cdot3,0+16\cdot(-3,0)=-12
+$ \frac{ds}{dt}=-\frac{12}{20}=-0,60~cm/h
+= \(-0,60\) cm/h. Hypotenusan minskar.
+b)
+# Skriv arean med kateterna
+$ A=\frac{xy}{2}
+# Derivera med avseende på tiden med produktregeln
+$ \frac{dA}{dt}=\frac12\left(\frac{dx}{dt}\cdot y+x\cdot\frac{dy}{dt}\right)
+# Sätt in värdena
+$ \frac{dA}{dt}=\frac12\left(3,0\cdot16+12\cdot(-3,0)\right)=6,0~cm^2/h
+= 6,0 cm²/h. Arean ökar.
+## 3.307
+? Vad är derivatan av produkten \(pV\) när den är konstant?
+# Derivera med avseende på tiden med produktregeln
+Produkten \(pV\) är konstant, så dess derivata är 0.
+$ \frac{dp}{dt}\cdot V+p\cdot\frac{dV}{dt}=0
+# Sätt in värdena
+Volymen minskar, så \(\frac{dV}{dt}=-0,10\) dm³/s.
+$ \frac{dp}{dt}\cdot2,0+150\cdot(-0,10)=0
+$ \frac{dp}{dt}=\frac{15}{2,0}=7,5~kPa/s
+= Trycket ökar med 7,5 kPa/s.
+## 3.308
+? Hur kan områdets area skrivas med kvadratens sida och cirkelns radie?
+# Skriv arean som en differens
+\(s\) är kvadratens sida och \(r\) är cirkelns radie.
+$ A=s^2-\pi r^2
+# Derivera med avseende på tiden med kedjeregeln
+$ \frac{dA}{dt}=2s\cdot\frac{ds}{dt}-2\pi r\cdot\frac{dr}{dt}
+# Sätt in värdena
+$ \frac{dA}{dt}=2\cdot12\cdot2,0-2\pi\cdot3,0\cdot4,0=48-24\pi\approx-27~cm^2/min
+= Arean minskar med cirka 27 cm²/min.
+## 3.309
+? Vilken storhet är konstant? Hur högt upp på väggen når stegen just nu?
+# Pythagoras sats
+$ x^2+y^2=5,0^2=25
+$ y=\sqrt{25-3,0^2}=4,0~m
+# Derivera med avseende på tiden med kedjeregeln
+Stegens längd är konstant, så högerledets derivata är 0.
+$ 2x\cdot\frac{dx}{dt}+2y\cdot\frac{dy}{dt}=0
+# Sätt in värdena
+$ 2\cdot3,0\cdot10+2\cdot4,0\cdot\frac{dy}{dt}=0
+$ \frac{dy}{dt}=-\frac{60}{8,0}=-7,5~m/s
+= \(\frac{dy}{dt}=-7,5\) m/s. Stegens övre ände rör sig nedåt.
+## 3.310
+? Vilket samband ger de två hastigheterna? Vilken sida i triangeln kan man då bestämma?
+# Pythagoras sats
+\(x\) är fotens avstånd till väggen, \(y\) är höjden på väggen och \(L\) är stegens längd.
+$ x^2+y^2=L^2
+# Derivera med avseende på tiden med kedjeregeln
+Stegens längd är konstant, så högerledets derivata är 0.
+$ 2x\cdot\frac{dx}{dt}+2y\cdot\frac{dy}{dt}=0
+# Bestäm höjden på väggen
+Den övre änden glider nedåt, så \(\frac{dy}{dt}=-7,6\) m/s.
+$ 2\cdot1,8\cdot8,2+2y\cdot(-7,6)=0
+$ y=\frac{29,52}{15,2}\approx1,94~m
+# Beräkna stegens längd
+$ L\approx\sqrt{1,8^2+1,94^2}\approx2,6~m
+= Stegen är cirka 2,6 m lång.
+## 3.311
+? Hur långt har cyklisterna kommit efter \(t\) sekunder? Vilken sats gäller i en triangel med vinkeln 120°?
+# Skriv sträckorna som funktioner av tiden
+Efter \(t\) sekunder har cyklisterna kommit \(12t\) meter och \(16t\) meter.
+# Cosinussatsen
+$ s^2=(12t)^2+(16t)^2-2\cdot12t\cdot16t\cdot\cos120^\circ
+$ s^2=144t^2+256t^2+192t^2=592t^2
+$ s=\sqrt{592}\cdot t
+# Derivera med avseende på tiden
+$ \frac{ds}{dt}=\sqrt{592}\approx24~m/s
+Derivatan är konstant, så tiden 2,0 minuter påverkar inte svaret.
+= Avståndet ökar med cirka 24 m/s.

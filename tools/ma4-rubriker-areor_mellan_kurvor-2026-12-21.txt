@@ -1,0 +1,403 @@
+## 3.01
+? Var skär kurvorna varandra? Vilken kurva ligger överst på var sida om skärningen?
+# Bestäm var graferna skär varandra
+$ \sqrt3\cos x=\sin x
+$ \tan x=\sqrt3
+$ x=\frac\pi3
+Till vänster om skärningen ligger \(y=\sqrt3\cos x\) överst, och till höger ligger \(y=\sin x\) överst.
+# Beräkna arean till vänster om skärningen
+$ A_1=\int_0^{\pi/3}\left(\sqrt3\cos x-\sin x\right)dx=\left[\sqrt3\sin x+\cos x\right]_0^{\pi/3}
+$ A_1=\left(\frac32+\frac12\right)-1=1
+# Beräkna arean till höger om skärningen
+$ A_2=\int_{\pi/3}^{\pi/2}\left(\sin x-\sqrt3\cos x\right)dx=\left[-\cos x-\sqrt3\sin x\right]_{\pi/3}^{\pi/2}
+$ A_2=-\sqrt3-(-2)=2-\sqrt3
+# Addera areorna
+$ A_1+A_2=3-\sqrt3
+[G 3.01]
+= Arean är \(3-\sqrt3\) areaenheter.
+## 3.239
+? Vilken kurva ligger överst mellan skärningspunkterna? Skärningspunkterna och integralen bestäms med ett digitalt verktyg.
+# Bestäm skärningspunkterna med ett digitalt verktyg
+$ \sin x=0,2x+0,2
+$ x_1\approx0,253\qquad x_2\approx2,395
+# Integrera den övre funktionen minus den undre
+Mellan skärningspunkterna ligger sinuskurvan överst.
+$ A=\int_{0,253}^{2,395}\left(\sin x-(0,2x+0,2)\right)dx\approx0,707
+= Arean är cirka 0,707 areaenheter.
+## 3.415
+? Vilken figur bildar linjen tillsammans med axlarna?
+# Arean är integralen, eftersom \(6-x\ge0\) i intervallet
+$ A=\int_0^6(6-x)\,dx=\left[6x-\frac{x^2}{2}\right]_0^6
+$ A=36-18=18
+# Kontrollera med triangelns area
+$ \frac{6\cdot6}{2}=18
+= Arean är 18 areaenheter.
+## 3.56
+? Vilken kurva ligger överst i intervallet? Vad är skillnaden mellan funktionerna?
+a)
+# Integrera den övre funktionen minus den undre
+$ A=\int_0^2\left((2x+3)-x\right)dx=\int_0^2(x+3)\,dx
+$ A=\left[\frac{x^2}{2}+3x\right]_0^2=2+6=8
+b)
+# Integrera den övre funktionen minus den undre
+$ A=\int_{-1}^2\left((x^2+2)-(x^2-1)\right)dx=\int_{-1}^23\,dx
+$ A=\left[3x\right]_{-1}^2=6-(-3)=9
+c)
+# Integrera den övre funktionen minus den undre
+$ A=\int_0^3(9-x^2)\,dx=\left[9x-\frac{x^3}{3}\right]_0^3
+$ A=27-9=18
+= 18 areaenheter.
+## 3.416
+? Vilken kurva ligger överst mellan \(x=0\) och \(x=1\)?
+# Integrera den övre funktionen minus den undre
+För \(0\lt x\lt1\) är \(x\gt x^2\).
+$ A=\int_0^1(x-x^2)\,dx=\left[\frac{x^2}{2}-\frac{x^3}{3}\right]_0^1
+$ A=\frac12-\frac13=\frac16
+= Arean är \(\frac16\) areaenheter.
+## 3.240
+? Vilken kurva ligger överst mellan \(y\)-axeln och skärningspunkten? Skärningspunkten och integralen bestäms med ett digitalt verktyg.
+# Bestäm skärningspunkten med ett digitalt verktyg
+$ e^{-x}=0,25x
+$ x\approx1,202
+# Integrera den övre funktionen minus den undre
+Mellan \(y\)-axeln och skärningspunkten ligger \(y=e^{-x}\) överst.
+$ A=\int_0^{1,202}\left(e^{-x}-0,25x\right)dx\approx0,519
+[G 3.240]
+= Arean är cirka 0,519 areaenheter.
+## 3.64
+? Skärningspunkterna blir integrationsgränser. Vilken kurva ligger överst mellan dem?
+# Bestäm var graferna skär varandra
+$ 4-x^2=2-x
+$ x^2-x-2=0
+$ x=\frac12\pm\sqrt{\frac14+2}=\frac12\pm\frac32
+$ x_1=-1\qquad x_2=2
+# Integrera den övre funktionen minus den undre
+$ A=\int_{-1}^2\left((4-x^2)-(2-x)\right)dx=\int_{-1}^2(2+x-x^2)\,dx
+# Sätt in gränserna i den primitiva funktionen
+$ A=\left[2x+\frac{x^2}{2}-\frac{x^3}{3}\right]_{-1}^2=\frac{10}{3}-\left(-\frac76\right)=\frac92
+## 3.65
+? Vilken kurva ligger överst i intervallet? Vad är skillnaden mellan funktionerna?
+a)
+# Integrera den övre funktionen minus den undre
+$ A=\int_0^2(3x-x)\,dx=\int_0^22x\,dx
+$ A=\left[x^2\right]_0^2=4
+b)
+# Integrera den övre funktionen minus den undre
+$ A=\int_0^4\left((x+4)-2x\right)dx=\int_0^4(4-x)\,dx
+$ A=\left[4x-\frac{x^2}{2}\right]_0^4=16-8=8
+c)
+# Integrera den övre funktionen minus den undre
+$ A=\int_0^2(4-x^2)\,dx=\left[4x-\frac{x^3}{3}\right]_0^2
+$ A=8-\frac83=\frac{16}{3}
+## 3.417
+? Skärningspunkterna blir integrationsgränser. Vilken av parablerna ligger överst mellan dem?
+# Bestäm var graferna skär varandra
+$ 4-x^2=x^2+2
+$ x^2=1
+$ x=\pm1
+# Integrera den övre funktionen minus den undre
+$ A=\int_{-1}^1\left((4-x^2)-(x^2+2)\right)dx=\int_{-1}^1(2-2x^2)\,dx
+# Sätt in gränserna i den primitiva funktionen
+$ A=\left[2x-\frac{2x^3}{3}\right]_{-1}^1=\frac43-\left(-\frac43\right)=\frac83
+= Arean är \(\frac83\) areaenheter.
+## 3.71
+? Skärningspunkterna blir integrationsgränser. Vilken kurva ligger överst mellan dem?
+a)
+# Bestäm var graferna skär varandra
+$ x^2=2x
+$ x_1=0\qquad x_2=2
+Punkterna är \((0, 0)\) och \((2, 4)\).
+# Integrera den övre funktionen minus den undre
+$ A=\int_0^2(2x-x^2)\,dx=\left[x^2-\frac{x^3}{3}\right]_0^2
+$ A=4-\frac83=\frac43
+b)
+# Bestäm var graferna skär varandra
+$ x^2-1=3
+$ x=\pm2
+Punkterna är \((-2, 3)\) och \((2, 3)\).
+# Integrera den övre funktionen minus den undre
+$ A=\int_{-2}^2\left(3-(x^2-1)\right)dx=\left[4x-\frac{x^3}{3}\right]_{-2}^2
+$ A=\frac{16}{3}-\left(-\frac{16}{3}\right)=\frac{32}{3}
+c)
+# Bestäm var graferna skär varandra
+$ x^2=4x-x^2
+$ 2x^2-4x=2x(x-2)=0
+$ x_1=0\qquad x_2=2
+Punkterna är \((0, 0)\) och \((2, 4)\).
+# Integrera den övre funktionen minus den undre
+$ A=\int_0^2(4x-2x^2)\,dx=\left[2x^2-\frac{2x^3}{3}\right]_0^2
+$ A=8-\frac{16}{3}=\frac83
+## 3.241
+? Vilken kurva ligger överst mellan skärningspunkterna? Den ena skärningspunkten ser du direkt.
+# Bestäm skärningspunkterna med ett digitalt verktyg
+$ \ln(x+1)=0,4x
+$ x_1=0\qquad x_2\approx4,047
+# Integrera den övre funktionen minus den undre
+Mellan skärningspunkterna ligger logaritmkurvan överst.
+$ A=\int_0^{4,047}\left(\ln(x+1)-0,4x\right)dx\approx0,847
+= Arean är cirka 0,847 areaenheter.
+## 3.92
+? Vilken kurva ligger överst mellan \(x=0\) och \(x=1\)? Pröva med ett värde.
+# Integrera den övre funktionen minus den undre
+För \(0\lt x\lt1\) är \(x\gt x^3\).
+$ A=\int_0^1(x-x^3)\,dx=\left[\frac{x^2}{2}-\frac{x^4}{4}\right]_0^1
+$ A=\frac12-\frac14=\frac14
+= Arean är \(\frac14\) areaenheter.
+## 3.157
+? Vilken kurva ligger överst i intervallet? Vad är \(e^{\ln2}\)?
+# Integrera den övre funktionen minus den undre
+$ A=\int_0^{\ln2}(e^x-1)\,dx=\left[e^x-x\right]_0^{\ln2}
+# Använd att \(e^{\ln2}=2\) och \(e^0=1\)
+$ A=(2-\ln2)-(1-0)=1-\ln2
+= Arean är \(1-\ln2\) areaenheter.
+## 3.419
+? Ligger grafen över eller under \(x\)-axeln i intervallet? Vad är en primitiv funktion till \(\cos x\)?
+# Arean är integralen, eftersom \(\cos x\ge0\) i intervallet
+$ A=\int_{-\pi/2}^{\pi/2}\cos x\,dx=\left[\sin x\right]_{-\pi/2}^{\pi/2}
+$ A=1-(-1)=2
+= Arean är 2 areaenheter.
+## 3.163
+? Skärningspunkterna blir integrationsgränser. Kan du använda att området är symmetriskt?
+# Bestäm var graferna skär varandra
+$ x^2=4-x^2
+$ x^2=2
+$ x=\pm\sqrt2
+# Området är symmetriskt kring \(y\)-axeln
+$ A=2\int_0^{\sqrt2}\left((4-x^2)-x^2\right)dx=2\int_0^{\sqrt2}(4-2x^2)\,dx
+# Sätt in gränserna, där \((\sqrt2)^3=2\sqrt2\)
+$ A=2\left[4x-\frac{2x^3}{3}\right]_0^{\sqrt2}=2\left(4\sqrt2-\frac{4\sqrt2}{3}\right)=\frac{16\sqrt2}{3}
+[G 3.163]
+## 3.242
+? Vilken graf ligger överst mellan \(y\)-axeln och skärningspunkten? Skärningspunkten och integralen bestäms med ett digitalt verktyg.
+# Bestäm skärningspunkten med ett digitalt verktyg
+$ 2\cos x=x-1
+$ x\approx1,380
+# Integrera den övre funktionen minus den undre
+Mellan \(y\)-axeln och skärningspunkten ligger \(y=2\cos x\) överst.
+$ A=\int_0^{1,380}\left(2\cos x-(x-1)\right)dx\approx2,392
+[G 3.242]
+= Arean är cirka 2,392 areaenheter.
+## 3.178
+? Skärningspunkterna blir integrationsgränser. Vilken av parablerna ligger överst mellan dem?
+# Bestäm var graferna skär varandra
+$ 6-x^2=x^2
+$ x^2=3
+$ x=\pm\sqrt3
+# Området är symmetriskt kring \(y\)-axeln
+$ A=2\int_0^{\sqrt3}\left((6-x^2)-x^2\right)dx=2\int_0^{\sqrt3}(6-2x^2)\,dx
+# Sätt in gränserna, där \((\sqrt3)^3=3\sqrt3\)
+$ A=2\left[6x-\frac{2x^3}{3}\right]_0^{\sqrt3}=2\left(6\sqrt3-2\sqrt3\right)=8\sqrt3
+= Arean är \(8\sqrt3\) areaenheter.
+## 3.420
+? Var skär grafen \(x\)-axeln? I vilken del av intervallet är funktionen negativ?
+# Bestäm var grafen skär \(x\)-axeln
+$ x^3-x=x(x-1)(x+1)=0
+$ x_1=-1\qquad x_2=0\qquad x_3=1
+Funktionen är positiv mellan \(-1\) och 0 och negativ mellan 0 och 1.
+# De två områdena är lika stora, eftersom funktionen är udda
+$ A=2\int_0^1(x-x^3)\,dx=2\left[\frac{x^2}{2}-\frac{x^4}{4}\right]_0^1
+$ A=2\left(\frac12-\frac14\right)=\frac12
+= Arean är \(\frac12\) areaenhet.
+## 3.206
+? Skärningspunkterna blir integrationsgränser. Ligger linjen eller parabeln överst mellan dem?
+# Bestäm var graferna skär varandra
+$ x^2-2x=2x
+$ x(x-4)=0
+$ x_1=0\qquad x_2=4
+# Integrera den övre funktionen minus den undre
+$ A=\int_0^4\left(2x-(x^2-2x)\right)dx=\int_0^4(4x-x^2)\,dx
+# Sätt in gränserna i den primitiva funktionen
+$ A=\left[2x^2-\frac{x^3}{3}\right]_0^4=32-\frac{64}{3}=\frac{32}{3}
+[G 3.206]
+## 3.243
+? Hur ser området ut när linjen skär sinuskurvan två gånger? Skriv den totala arean som en funktion av \(k\).
+# Den totala arean består av tre delar
+Mellan skärningspunkterna ligger sinuskurvan överst. Utanför dem ligger linjen överst.
+$ A(k)=\int_0^\pi|\sin x-k|\,dx
+# Lös \(A(k)=1,20\) med ett digitalt verktyg
+$ k\approx0,321
+[G 3.243]
+## 3.421
+? Skriv arean som en integral med övre gränsen \(a\). Vilken ekvation får du?
+# Skriv arean uttryckt i \(a\)
+$ \int_0^ax\,dx=\left[\frac{x^2}{2}\right]_0^a=\frac{a^2}{2}
+# Arean ska vara 18
+$ \frac{a^2}{2}=18
+$ a^2=36
+Eftersom \(a\gt0\) är \(a=6\).
+= \(a=6\).
+## 3.212
+? Skärningspunkterna blir integrationsgränser. Vilken kurva ligger överst mellan dem?
+# Bestäm var graferna skär varandra
+$ 4x-x^2=x
+$ x(3-x)=0
+$ x_1=0\qquad x_2=3
+# Integrera den övre funktionen minus den undre
+$ A=\int_0^3\left((4x-x^2)-x\right)dx=\int_0^3(3x-x^2)\,dx
+# Sätt in gränserna i den primitiva funktionen
+$ A=\left[\frac{3x^2}{2}-\frac{x^3}{3}\right]_0^3=\frac{27}{2}-9=\frac92
+= Arean är \(\frac92\) areaenheter.
+## 3.224
+? Skärningspunkterna blir integrationsgränser. Skriv skillnaden mellan funktionerna i kvadratkompletterad form.
+# Bestäm var graferna skär varandra
+$ 6-x^2=x+2
+$ x^2+x-4=0
+$ x=-\frac12\pm\frac{\sqrt{17}}{2}
+# Kvadratkomplettera skillnaden mellan funktionerna
+$ (6-x^2)-(x+2)=4-x-x^2=\frac{17}{4}-\left(x+\frac12\right)^2
+Området är alltså symmetriskt kring linjen \(x=-\frac12\).
+# Sätt \(u=x+\frac12\) och använd symmetrin
+$ A=2\int_0^{\sqrt{17}/2}\left(\frac{17}{4}-u^2\right)du=2\left[\frac{17u}{4}-\frac{u^3}{3}\right]_0^{\sqrt{17}/2}
+$ A=2\left(\frac{17\sqrt{17}}{8}-\frac{17\sqrt{17}}{24}\right)=\frac{17\sqrt{17}}{6}
+[G 3.224]
+## 3.422
+? Var skär graferna varandra? Den ena integrationsgränsen beror på \(k\).
+# Bestäm var graferna skär varandra
+$ x^2=kx
+$ x(x-k)=0
+$ x_1=0\qquad x_2=k
+# Integrera den övre funktionen minus den undre
+Mellan skärningspunkterna ligger linjen överst.
+$ A=\int_0^k(kx-x^2)\,dx=\left[\frac{kx^2}{2}-\frac{x^3}{3}\right]_0^k
+$ A=\frac{k^3}{2}-\frac{k^3}{3}=\frac{k^3}{6}
+= \(A(k)=\frac{k^3}{6}\).
+## 3.232
+? Skärningspunkterna blir integrationsgränser. Vilken av parablerna ligger överst mellan dem?
+# Bestäm var graferna skär varandra
+$ x^2=6x-x^2
+$ 2x(x-3)=0
+$ x_1=0\qquad x_2=3
+# Integrera den övre funktionen minus den undre
+$ A=\int_0^3\left((6x-x^2)-x^2\right)dx=\int_0^3(6x-2x^2)\,dx
+# Sätt in gränserna i den primitiva funktionen
+$ A=\left[3x^2-\frac{2x^3}{3}\right]_0^3=27-18=9
+[G 3.232]
+= Arean är 9 areaenheter.
+## 3.493
+? Skärningspunkterna blir integrationsgränser. Vilken kurva ligger överst mellan dem?
+# Bestäm var graferna skär varandra
+$ 5x=x^2
+$ x(x-5)=0
+$ x_1=0\qquad x_2=5
+# Integrera den övre funktionen minus den undre
+$ A=\int_0^5(5x-x^2)\,dx=\left[\frac{5x^2}{2}-\frac{x^3}{3}\right]_0^5
+$ A=\frac{125}{2}-\frac{125}{3}=\frac{125}{6}
+= Arean är \(\frac{125}{6}\) areaenheter.
+## 3.521
+? Vilken kurva ligger överst i intervallet? Pröva med ett värde mellan skärningspunkterna.
+# Pröva \(x=\frac\pi2\) för att se vilken kurva som ligger överst
+$ \sin\frac\pi2=1\qquad\cos\frac\pi2=0
+Sinuskurvan ligger överst i hela intervallet.
+# Integrera den övre funktionen minus den undre
+$ A=\int_{\pi/4}^{5\pi/4}(\sin x-\cos x)\,dx=\left[-\cos x-\sin x\right]_{\pi/4}^{5\pi/4}
+# Sätt in gränserna
+$ A=\left(\frac{\sqrt2}{2}+\frac{\sqrt2}{2}\right)-\left(-\frac{\sqrt2}{2}-\frac{\sqrt2}{2}\right)=2\sqrt2
+= Arean är \(2\sqrt2\approx2,828\) areaenheter.
+## 4.546
+? Skär graferna varandra? Vilken av dem ligger överst i intervallet?
+# Undersök skillnaden mellan funktionerna
+$ (3x^2+12)-(4x+4)=3x^2-4x+8
+Ekvationen \(3x^2-4x+8=0\) saknar reella lösningar, så skillnaden är alltid positiv. Parabeln ligger överst.
+# Integrera den övre funktionen minus den undre
+$ A=\int_{-3}^3(3x^2-4x+8)\,dx=\left[x^3-2x^2+8x\right]_{-3}^3
+$ A=33-(-69)=102
+= Arean är 102 areaenheter.
+## 4.547
+? Skärningspunkterna blir integrationsgränser. Vilken graf ligger överst mellan dem?
+# Bestäm var graferna skär varandra
+$ x^2+2=2x+5
+$ x^2-2x-3=0
+$ x=1\pm\sqrt{1+3}=1\pm2
+$ x_1=-1\qquad x_2=3
+# Integrera den övre funktionen minus den undre
+$ A=\int_{-1}^3\left((2x+5)-(x^2+2)\right)dx=\left[x^2+3x-\frac{x^3}{3}\right]_{-1}^3
+$ A=9-\left(-\frac53\right)=\frac{32}{3}
+[G 4.547]
+= Arean är \(\frac{32}{3}\) areaenheter.
+## 4.548
+? Hur många skärningspunkter finns det? Byter graferna plats i någon av dem?
+# Bestäm var graferna skär varandra
+$ x^3-10x=6x
+$ x(x^2-16)=0
+$ x_1=-4\qquad x_2=0\qquad x_3=4
+Mellan \(-4\) och 0 ligger \(f\) överst, och mellan 0 och 4 ligger \(g\) överst.
+# De två områdena är lika stora, eftersom båda funktionerna är udda
+$ A=2\int_0^4\left(6x-(x^3-10x)\right)dx=2\int_0^4(16x-x^3)\,dx
+$ A=2\left[8x^2-\frac{x^4}{4}\right]_0^4=2(128-64)=128
+[G 4.548]
+= Arean är 128 areaenheter.
+## 4.549
+? Var skär graferna varandra? Vilken av dem ligger överst i intervallet?
+a)
+# Integrera den övre funktionen minus den undre
+Mellan \(\frac\pi4\) och \(\frac\pi2\) ligger \(y=\sin x\) överst.
+$ A=\int_{\pi/4}^{\pi/2}(\sin x-\cos x)\,dx=\left[-\cos x-\sin x\right]_{\pi/4}^{\pi/2}
+$ A=-1-\left(-\sqrt2\right)=\sqrt2-1
+= Arean är \(\sqrt2-1\) areaenheter.
+b)
+# Bestäm var graferna skär varandra
+$ \sin x=\cos x
+$ x=\frac\pi4
+Till vänster om skärningen ligger \(y=\cos x\) överst, och till höger ligger \(y=\sin x\) överst.
+# Beräkna arean på var sida om skärningen
+$ A_1=\int_0^{\pi/4}(\cos x-\sin x)\,dx=\left[\sin x+\cos x\right]_0^{\pi/4}=\sqrt2-1
+$ A_2=\int_{\pi/4}^{\pi}(\sin x-\cos x)\,dx=\left[-\cos x-\sin x\right]_{\pi/4}^{\pi}=1+\sqrt2
+# Addera areorna
+$ A_1+A_2=2\sqrt2
+= Arean är \(2\sqrt2\) areaenheter.
+## 4.550
+? Faktorisera skillnaden mellan funktionerna. Vilket tecken har den i intervallet?
+# Faktorisera skillnaden mellan funktionerna
+$ (1-x^2)-x(x^2-1)=(1-x^2)(1+x)
+För \(-1\le x\le1\) är båda faktorerna minst 0, så \(y=1-x^2\) ligger överst.
+# Integrera den övre funktionen minus den undre
+$ A=\int_{-1}^1(1-x^2)(1+x)\,dx=\int_{-1}^1(1+x-x^2-x^3)\,dx
+# Sätt in gränserna i den primitiva funktionen
+$ A=\left[x+\frac{x^2}{2}-\frac{x^3}{3}-\frac{x^4}{4}\right]_{-1}^1=\frac{11}{12}-\left(-\frac{5}{12}\right)=\frac43
+[G 4.550]
+= Arean är \(\frac43\) areaenheter.
+## 4.551
+? Vilken kurva ligger överst i intervallet? Vilken funktion har derivatan \(\frac{1}{\cos^2x}\)?
+# Integrera den övre funktionen minus den undre
+I intervallet är \(\cos^2x\ge\frac12\), så \(\frac{1}{\cos^2x}\le2\). Linjen ligger överst.
+$ A=\int_0^{\pi/4}\left(2-\frac{1}{\cos^2x}\right)dx
+# Primitiv funktion till \(\frac{1}{\cos^2x}\): \(\tan x\)
+$ A=\left[2x-\tan x\right]_0^{\pi/4}=\frac\pi2-1
+= Arean är \(\frac\pi2-1\) areaenheter.
+## 4.552
+? Var skär kurvorna varandra? Skriv arean uttryckt i \(c\).
+# Bestäm var graferna skär varandra
+$ c-x^2=x^2-c
+$ x^2=c
+$ x=\pm\sqrt c
+# Skriv arean uttryckt i \(c\) med hjälp av symmetrin
+$ A=2\int_0^{\sqrt c}(2c-2x^2)\,dx=4\left[cx-\frac{x^3}{3}\right]_0^{\sqrt c}
+$ A=4\left(c\sqrt c-\frac{c\sqrt c}{3}\right)=\frac83c^{3/2}
+# Arean ska vara 1
+$ \frac83c^{3/2}=1
+$ c=\left(\frac38\right)^{2/3}\approx0,520
+= \(c\approx0,520\).
+## 4.553
+? Hur stor är hela arean under kurvan? Var skär linjen kurvan?
+# Beräkna hela arean under kurvan
+$ \int_0^1(x-x^2)\,dx=\frac12-\frac13=\frac16
+# Bestäm var linjen skär kurvan
+$ x(1-x)=kx
+$ x_1=0\qquad x_2=1-k
+# Arean mellan kurvan och linjen ska vara hälften av hela arean
+$ \int_0^{1-k}\left((1-k)x-x^2\right)dx=\frac{(1-k)^3}{6}
+$ \frac{(1-k)^3}{6}=\frac{1}{12}
+$ (1-k)^3=\frac12
+$ k=1-\sqrt[3]{0,5}\approx0,206
+[G 4.553]
+= \(k\approx0,206\).
+## 4.628
+? Var skär graferna varandra i intervallet? Vilken av dem ligger överst i varje del?
+# Bestäm skärningarna i intervallet
+$ 1+\sin x=1,5
+$ \sin x=0,5
+$ x_1\approx0,524\qquad x_2\approx2,618\qquad x_3\approx6,807
+Sinuskurvan ligger överst mellan \(x_1\) och \(x_2\) och efter \(x_3\). Däremellan ligger linjen överst.
+# Beräkna summan av areorna med ett digitalt verktyg
+$ A=\int_0^7|\sin x-0,5|\,dx\approx4,655
+= Den totala arean är cirka 4,655 areaenheter.

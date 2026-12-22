@@ -72,7 +72,7 @@ test('Newtons tredje lag visar lika stora, motsatta krafter på olika föremål'
  assert.equal(fy.get('4.755').rättSvar,20);
  for(const id of ['4.754','4.755','4.756','4.757']){
   const q=fy.get(id);
-  if(id!=='4.757'){assert.match(q.t,/B på A/);assert.match(q.t,/A på B/);}
+  if(id!=='4.757'){assert.match(q.t,/B på A/);assert.match(q.t,/A på(?:verkar)? B/);}
   // Figuren omritad efter testet skrevs: två lika långa, motsatt riktade pilar på var sin vagn.
   const pilar=[...q.t.matchAll(/<line x1="(\d+)" y1="(\d+)" x2="(\d+)" y2="(\d+)" stroke="#(?:b13b19|176c91)"/g)].map(m=>m.slice(1,5).map(Number));
   assert.equal(pilar.length,2,id);const [p,r]=pilar;assert.equal(p[1],p[3]);assert.equal(r[1],r[3]);

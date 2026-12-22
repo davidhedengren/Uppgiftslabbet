@@ -1,0 +1,254 @@
+## 2.51
+? Vad händer om man antar att \(\sqrt2\) är ett bråk i förkortad form och kvadrerar?
+# Motsägelsebevis: anta motsatsen till det som ska visas
+Anta att \(\sqrt2\) är rationellt. Då kan talet skrivas i förkortad form:
+$ \sqrt2=\frac pq
+# Kvadrera
+$ 2=\frac{p^2}{q^2}
+$ p^2=2q^2
+\(p^2\) är jämnt. Då är även \(p\) jämnt.
+# Sätt \(p=2r\)
+$ (2r)^2=2q^2
+$ 4r^2=2q^2
+$ q^2=2r^2
+\(q^2\) är jämnt. Då är även \(q\) jämnt.
+# Motsägelsen
+Både \(p\) och \(q\) är delbara med 2, men bråket var förkortat. Antagandet är alltså falskt.
+= Antagandet att \(\sqrt2=\frac pq\) i förkortad form leder till att både \(p\) och \(q\) är jämna. Det är en motsägelse, så \(\sqrt2\) är irrationellt.
+## 2.52
+? Vad händer om man multiplicerar alla primtal och lägger till 1?
+# Motsägelsebevis: anta motsatsen till det som ska visas
+Anta att det bara finns ändligt många primtal: \(p_1, p_2, \ldots, p_n\).
+# Bilda ett nytt tal
+$ N=p_1\cdot p_2\cdot\ldots\cdot p_n+1
+Varje heltal större än 1 är delbart med något primtal. Det gäller även \(N\).
+# Motsägelsen
+När \(N\) divideras med något av primtalen i listan blir resten 1. Inget av dem delar alltså \(N\). Det måste finnas ett primtal som inte är med i listan.
+= \(N\) är delbart med ett primtal som inte finns i listan. Det är en motsägelse, så det finns oändligt många primtal.
+## 2.59
+? Vad händer om man antar att summan är ett rationellt tal \(r\) och kvadrerar?
+# Motsägelsebevis: anta motsatsen till det som ska visas
+Anta att \(\sqrt2+\sqrt3=r\), där \(r\) är rationellt.
+# Kvadrera
+$ r^2=2+2\sqrt2\cdot\sqrt3+3=5+2\sqrt6
+$ \sqrt6=\frac{r^2-5}{2}
+Högerledet är rationellt. Då måste \(\sqrt6\) vara rationellt.
+# Visa att \(\sqrt6\) är irrationellt
+Anta att \(\sqrt6=\frac ab\) i förkortad form.
+$ a^2=6b^2
+\(a^2\) är jämnt, så \(a=2c\) för något heltal \(c\).
+$ 4c^2=6b^2
+$ 2c^2=3b^2
+\(3b^2\) är jämnt, så även \(b\) är jämnt. Det går inte, eftersom bråket var förkortat.
+= Om \(\sqrt2+\sqrt3\) var rationellt skulle \(\sqrt6\) vara det också. Det är en motsägelse, så \(\sqrt2+\sqrt3\) är irrationellt.
+## 2.77
+? Vad händer om man antar att \(\sqrt{12}\) är ett bråk i förkortad form? Vilket primtal delar då täljaren?
+# Motsägelsebevis: anta motsatsen till det som ska visas
+Anta att \(\sqrt{12}\) är rationellt. Då kan talet skrivas i förkortad form:
+$ \sqrt{12}=\frac ab
+# Kvadrera
+$ a^2=12b^2
+\(a^2\) är delbart med 3. Då är även \(a\) delbart med 3.
+# Sätt \(a=3k\)
+$ 9k^2=12b^2
+$ 3k^2=4b^2
+\(4b^2\) är delbart med 3. Då är även \(b\) delbart med 3.
+# Motsägelsen
+Både \(a\) och \(b\) är delbara med 3, men bråket var förkortat. Antagandet är alltså falskt.
+= Antagandet att \(\sqrt{12}=\frac ab\) i förkortad form leder till att både \(a\) och \(b\) är delbara med 3. Det är en motsägelse, så \(\sqrt{12}\) är irrationellt.
+## 2.113
+? Vad är motsatsen till att \(n\) är udda? Vad blir då \(n^2\)?
+# Motsägelsebevis: anta motsatsen till det som ska visas
+Anta att \(n^2\) är udda men att \(n\) är jämnt.
+# Kvadrera
+$ n=2k
+$ n^2=4k^2=2\cdot2k^2
+\(2k^2\) är ett heltal, så \(n^2\) är jämnt.
+# Motsägelsen
+\(n^2\) kan inte vara både udda och jämnt. Antagandet är alltså falskt.
+= Om \(n\) är jämnt är \(n^2=2\cdot2k^2\) jämnt. Det är en motsägelse, så \(n\) är udda.
+## 2.134
+? Om det fanns ett minsta tal, hur kan man bilda ett som är ännu mindre?
+# Motsägelsebevis: anta motsatsen till det som ska visas
+Anta att \(r\) är det minsta positiva rationella talet.
+# Bilda ett mindre tal
+Talet \(\frac r2\) är också positivt och rationellt.
+$ \frac r2\lt r
+# Motsägelsen
+\(r\) var det minsta talet, men \(\frac r2\) är mindre. Antagandet är alltså falskt.
+= \(\frac r2\) är ett mindre positivt rationellt tal än \(r\). Det är en motsägelse, så det finns inget minsta.
+## 2.144
+? Vad är motsatsen till att \(n\) är jämnt? Vad blir då \(n^2\)?
+# Kontraposition: om slutsatsen är falsk, så är antagandet falskt
+Visa att om \(n\) är udda, så är \(n^2\) udda.
+# Kvadrera det udda talet
+$ n=2k+1
+$ n^2=(2k+1)^2=4k^2+4k+1=2(2k^2+2k)+1
+\(2k^2+2k\) är ett heltal, så \(n^2\) är udda.
+= Om \(n\) är udda är \(n^2=2(2k^2+2k)+1\) udda. Därför gäller också att om \(n^2\) är jämnt, så är \(n\) jämnt.
+## 2.145
+? Var börjar man i de två bevisen? Vad är det man visar?
+# Direkt bevis
+Man börjar med antagandet och går steg för steg fram till det som ska visas.
+# Indirekt bevis
+Man visar ett annat påstående, som gör att det ursprungliga måste vara sant.
+Kontraposition: för att visa att \(P\) ger \(Q\) visar man att om \(Q\) är falskt, så är \(P\) falskt.
+Motsägelsebevis: man antar motsatsen till det som ska visas och kommer fram till något omöjligt.
+= Ett direkt bevis går från antagandet till slutsatsen. Ett indirekt bevis går en annan väg, till exempel med kontraposition eller motsägelsebevis.
+## 2.148
+? Hur kan ett tal som inte är delbart med 3 skrivas? Vad blir kvadraten?
+# Kontraposition: om slutsatsen är falsk, så är antagandet falskt
+Visa att om \(n\) inte är delbart med 3, så är \(n^2\) inte delbart med 3.
+# Fall 1: \(n\) ger resten 1
+$ n\equiv1\pmod3
+$ n^2\equiv1^2=1\pmod3
+# Fall 2: \(n\) ger resten 2
+$ n\equiv2\pmod3
+$ n^2\equiv2^2=4\equiv1\pmod3
+I båda fallen ger \(n^2\) resten 1 och är alltså inte delbart med 3.
+= Om \(n\) inte är delbart med 3 ger \(n^2\) resten 1. Därför gäller också att om \(n^2\) är delbart med 3, så är \(n\) delbart med 3.
+## 2.149
+? Vad är motsatsen till att både \(a\) och \(b\) är udda? Vad blir då produkten?
+# Kontraposition: om slutsatsen är falsk, så är antagandet falskt
+Visa att om minst ett av talen är jämnt, så är produkten jämn.
+# Skriv det jämna talet med en variabel
+Anta att \(a\) är jämnt.
+$ a=2k
+$ ab=2kb
+\(kb\) är ett heltal, så produkten är jämn. Det blir likadant om \(b\) är jämnt.
+= Om \(a\) eller \(b\) är jämnt är \(ab\) jämnt. Därför gäller också att om \(ab\) är udda, så är både \(a\) och \(b\) udda.
+## 2.301
+? Vad är motsatsen till att ett tal är irrationellt?
+# Motsägelsebevis: anta motsatsen till det som ska visas
+Motsatsen till att \(\sqrt3\) är irrationellt är att \(\sqrt3\) är rationellt. Ett rationellt tal kan skrivas som ett förkortat bråk.
+= Anta att \(\sqrt3\) är rationellt och kan skrivas \(p/q\) i förkortad form.
+## 2.302
+? Vad är motsatsen till ”oändligt många”?
+# Motsägelsebevis: anta motsatsen till det som ska visas
+Motsatsen till att det finns oändligt många primtal är att de är ändligt många.
+= Att det bara finns ändligt många primtal.
+## 2.303
+? Kan både \(Q\) och \(\neg Q\) vara sanna?
+# Tolka motsägelsen
+\(Q\) och \(\neg Q\) kan inte vara sanna samtidigt. Ett antagande som leder till båda måste därför vara falskt.
+= Antagandet \(P\) kan inte vara sant.
+## 2.304
+? Vad är motsatsen till att inget sådant heltal finns?
+# Motsägelsebevis: anta motsatsen till det som ska visas
+Motsatsen till att inget heltal är både jämnt och udda är att det finns minst ett sådant heltal.
+= Anta att det finns ett heltal \(n\) som är både jämnt och udda.
+## 2.305
+? Är det lättare att börja med \(n\) än med \(n^2\)?
+# Kontraposition: om slutsatsen är falsk, så är antagandet falskt
+Det är svårt att gå från \(n^2\) till \(n\). Kontrapositionen börjar i stället med \(n\): om \(n\) är udda, så är \(n^2\) udda.
+$ n=2k+1
+$ n^2=2(2k^2+2k)+1
+= Indirekt bevis: visa att om \(n\) är udda så är \(n^2\) udda.
+## 2.312
+? Om det fanns ett största jämnt heltal, hur kan man bilda ett som är ännu större?
+# Motsägelsebevis: anta motsatsen till det som ska visas
+Anta att \(N\) är det största jämna heltalet.
+# Bilda ett större tal
+\(N=2k\) för något heltal \(k\).
+$ N+2=2k+2=2(k+1)
+\(N+2\) är också jämnt.
+# Motsägelsen
+\(N+2\) är större än \(N\), men \(N\) skulle vara störst. Antagandet är alltså falskt.
+= \(N+2\) är ett större jämnt heltal än \(N\). Det är en motsägelse, så det finns inget största jämnt heltal.
+## 2.314
+? Hur kan två udda tal skrivas? Vad blir deras summa?
+# Motsägelsebevis: anta motsatsen till det som ska visas
+Anta att det finns två udda heltal med en udda summa.
+# Addera talen
+$ (2m+1)+(2n+1)=2m+2n+2=2(m+n+1)
+\(m+n+1\) är ett heltal, så summan är jämn.
+# Motsägelsen
+Summan kan inte vara både udda och jämn. Antagandet är alltså falskt.
+= Summan \(2(m+n+1)\) är jämn. Det är en motsägelse, så två udda heltal kan inte ha en udda summa.
+## 2.316
+? Vad är motsatsen till att \(n\) är udda? Vad blir då \(n^2\)?
+# Kontraposition: om slutsatsen är falsk, så är antagandet falskt
+Visa att om \(n\) är jämnt, så är \(n^2\) jämnt.
+# Kvadrera det jämna talet
+$ n=2k
+$ n^2=4k^2=2\cdot2k^2
+\(2k^2\) är ett heltal, så \(n^2\) är jämnt.
+= Om \(n\) är jämnt är \(n^2=2\cdot2k^2\) jämnt. Därför gäller också att om \(n^2\) är udda, så är \(n\) udda.
+## 2.543
+? Vad är motsatsen till att det inte finns några sådana heltal?
+# Motsägelsebevis: anta motsatsen till det som ska visas
+Motsatsen till ”det finns inga” är ”det finns minst ett par”.
+= Anta att det faktiskt finns heltal \(a, b\) med egenskap P.
+## 2.547
+? Hur många fall behövs för att visa att något inte alltid gäller?
+# Ett motexempel räcker
+Ett påstående som gäller alla fall är falskt om det finns ett enda fall där det inte stämmer.
+= Ett motexempel.
+## 2.572
+? Vad är motsatsen till slutsatsen? Vad är motsatsen till antagandet?
+# Kontraposition: om slutsatsen är falsk, så är antagandet falskt
+Slutsatsen är att \(n^2\) är jämnt. Motsatsen är att \(n^2\) är udda.
+Antagandet är att \(n\) är jämnt. Motsatsen är att \(n\) är udda.
+= Om \(n^2\) är udda så är \(n\) udda.
+## 2.573
+? Vad är motsatsen till att det inte finns några sådana heltal?
+# Motsägelsebevis: anta motsatsen till det som ska visas
+Motsatsen till ”det finns inga” är ”det finns minst ett par”.
+= Att det finns heltal \(a, b\) som uppfyller P.
+## 2.577
+? Vilket påstående är logiskt likvärdigt med att \(P\) ger \(Q\)?
+# Kontraposition: om slutsatsen är falsk, så är antagandet falskt
+Visa att om \(Q\) är falskt, så är \(P\) falskt. Det påståendet är logiskt likvärdigt med \(P\Rightarrow Q\).
+= Visa \(\neg Q\Rightarrow\neg P\).
+## 2.578
+? Kan ett heltal vara både jämnt och udda?
+# Tolka resultatet
+Inget heltal är både jämnt och udda. Antagandet som ledde dit måste vara falskt.
+= Antagandet har lett till en motsägelse.
+## 2.714
+? Hur många undantag behövs för att ”alla” inte ska stämma?
+# Motsatsen till ”alla” är ”minst en som inte”
+Påståendet är falskt om minst ett primtal inte är udda, alltså är jämnt.
+# Avgör vilket påstående som är sant
+2 är ett jämnt primtal. Därför är negationen sann och det ursprungliga påståendet falskt.
+= Det finns ett primtal som är jämnt.
+## 2.715
+? Hur många strumpor kan man ta utan att få två av samma färg?
+# Räkna med högst en strumpa av varje färg
+Det finns två färger. Två strumpor kan ha olika färg.
+# Lägg till en strumpa
+Den tredje strumpan får samma färg som någon av de andra.
+$ 2+1=3
+= 3 strumpor.
+## 2.716
+? Hur många personer kan fylla år i olika månader?
+# Räkna med högst en person per månad
+Det finns 12 månader. Tolv personer kan fylla år i olika månader.
+# Lägg till en person
+Den trettonde personen måste dela månad med någon annan.
+$ 12+1=13
+= 13 personer.
+## 2.717
+? Vad är motsatsen till slutsatsen? Vad är motsatsen till förutsättningen?
+# Kontraposition: om slutsatsen är falsk, så är antagandet falskt
+Slutsatsen är \(x\ne2\). Motsatsen är \(x=2\).
+Förutsättningen är \(x^2\ne4\). Motsatsen är \(x^2=4\).
+= Om \(x=2\), så är \(x^2=4\).
+## 2.718
+? Vilken rest ger \(N\) vid division med 2, 3, 5, 7, 11 och 13? Vilka primtal är då möjliga?
+# Uteslut de första primtalen
+\(N\) ger resten 1 vid division med 2, 3, 5, 7, 11 och 13. Inget av dem delar \(N\).
+# Pröva de följande primtalen i ordning
+17, 19, 23, 29, 31, 37, 41, 43, 47 och 53 delar inte \(N\).
+$ 30 031=59\cdot509
+Euklides bevis kräver inte att \(N\) är ett primtal. Det räcker att \(N\) har en primfaktor som inte är med i listan.
+= 59.
+## 2.719
+? Vad blir \(p^2\) när \(p=2k\)?
+# Sätt in \(p=2k\)
+$ (2k)^2=2q^2
+$ 4k^2=2q^2
+# Dela med 2
+$ q^2=2k^2
+Då är även \(q\) jämnt. Det strider mot att bråket är förkortat.
+= \(q^2=2k^2\).

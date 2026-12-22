@@ -1,0 +1,190 @@
+## 5.4
+? Hur stor andel av stjärnskivans yta täcker planeten?
+# Ljusminskningen är andelen av stjärnskivan som täcks: \(\dfrac{\Delta L}{L}=\left(\dfrac{R_{\text{p}}}{R_{\text{s}}}\right)^2\), lös ut \(\dfrac{R_{\text{p}}}{R_{\text{s}}}\)
+$ \frac{R_{\text{p}}}{R_{\text{s}}}=\sqrt{0,010}=0,10
+= Planetens radie är 0,10 gånger stjärnans radie.
+## 5.5
+? Hur många år är omloppstiden? Vilket samband finns mellan omloppstid och avstånd?
+# Omloppstiden i år
+$ T=\frac{125}{365,25}\approx0,3422~\text{år}
+# Keplers tredje lag när stjärnan har solens massa: \(T^2=a^3\), lös ut \(a\)
+$ a=\left(0,3422^2\right)^{1/3}\approx0,49~AU
+= Planetens medelavstånd är 0,49 AU.
+## 5.6
+? Vad säger ljusminskningen om planetens radie? Vilka två storheter behövs för densiteten?
+# Ljusminskningen är andelen av stjärnskivan som täcks: \(\dfrac{\Delta L}{L}=\left(\dfrac{R_{\text{p}}}{R_{\text{s}}}\right)^2\), lös ut \(R_{\text{p}}\)
+$ R_{\text{p}}=\sqrt{0,0081}\cdot0,90\cdot6,96\cdot10^8\approx5,638\cdot10^7~m
+# Planetens volym: \(V=\dfrac{4\pi R^3}{3}\)
+$ V=\frac{4\pi\cdot(5,638\cdot10^7)^3}{3}\approx7,507\cdot10^{23}~m^3
+# Planetens massa
+Jupiters massa är \(1,90\cdot10^{27}\) kg.
+$ m=0,60\cdot1,90\cdot10^{27}=1,14\cdot10^{27}~kg
+# Densitet: \(\rho=\dfrac{m}{V}\)
+$ \rho=\frac{1,14\cdot10^{27}}{7,507\cdot10^{23}}\approx1,52\cdot10^3~kg/m^3
+= Planetens medeldensitet är 1,52·10³ kg/m³.
+## 5.44
+? Vad säger ljusminskningen om planetens radie? Vad är tiden mellan två minskningar?
+?a Hur stor andel av stjärnskivans yta täcker planeten?
+?b Vilken omloppstid har planeten? Vilket samband ger banradien?
+a)
+# Ljusminskningen är andelen av stjärnskivan som täcks: \(\dfrac{\Delta L}{L}=\left(\dfrac{R_{\text{p}}}{R_{\text{s}}}\right)^2\), lös ut \(R_{\text{p}}\)
+$ R_{\text{p}}=\sqrt{0,0121}\cdot1,10\cdot6,96\cdot10^8\approx8,42\cdot10^7~m
+# Radien i jordradier
+Jordens radie är \(6,371\cdot10^6\) m.
+$ \frac{8,42\cdot10^7}{6,371\cdot10^6}\approx13,2
+= Planetens radie är 13,2 jordradier.
+b)
+# Omloppstiden är tiden mellan två minskningar
+$ T=88\cdot86400\approx7,60\cdot10^6~s
+# Stjärnans massa
+$ M=1,05\cdot1,989\cdot10^{30}\approx2,088\cdot10^{30}~kg
+# Keplers tredje lag: \(T^2=\dfrac{4\pi^2r^3}{GM}\), lös ut \(r\)
+$ r^3=\frac{6,674\cdot10^{-11}\cdot2,088\cdot10^{30}\cdot(7,60\cdot10^6)^2}{4\pi^2}\approx2,04\cdot10^{32}
+$ r=\left(2,04\cdot10^{32}\right)^{1/3}\approx5,89\cdot10^{10}~m
+= Planetens banradie är 5,9·10¹⁰ m.
+## 5.50
+? Vilken storhet är okänd i sambandet?
+?a Vilken storhet är okänd i sambandet?
+?b Vilken massa har stjärnan? Vilken storhet är okänd nu?
+a)
+# Keplers tredje lag: \(a^3=MT^2\)
+$ a^3=1,2\cdot3,5^2=14,7
+$ a=14,7^{1/3}\approx2,45~AU
+= Planetens banradie är 2,45 AU.
+b)
+# Keplers tredje lag: \(a^3=MT^2\), lös ut \(T\)
+$ T=\sqrt{\frac{1,0^3}{1,2}}\approx0,913~\text{år}
+= Planetens omloppstid är 0,91 år.
+## 5.55
+? Hur stor andel av stjärnskivans yta täcker planeten?
+# Ljusminskningen är andelen av stjärnskivan som täcks: \(\dfrac{\Delta L}{L}=\left(\dfrac{R_{\text{p}}}{R_{\text{s}}}\right)^2\)
+$ \frac{\Delta L}{L}=0,1^2=0,01
+= Planeten blockerar 1 % av stjärnans ljus.
+## 5.56
+? Hur stor andel av stjärnskivans yta täcker planeten?
+# Ljusminskningen är andelen av stjärnskivan som täcks: \(\dfrac{\Delta L}{L}=\left(\dfrac{R_{\text{p}}}{R_{\text{s}}}\right)^2\)
+$ \frac{\Delta L}{L}=0,05^2=0,0025
+= Planeten blockerar 0,25 % av stjärnans ljus.
+## 5.57
+? Hur stor andel av stjärnskivans yta täcker planeten?
+# Ljusminskningen är andelen av stjärnskivan som täcks: \(\dfrac{\Delta L}{L}=\left(\dfrac{R_{\text{p}}}{R_{\text{s}}}\right)^2\), lös ut \(\dfrac{R_{\text{p}}}{R_{\text{s}}}\)
+$ \frac{R_{\text{p}}}{R_{\text{s}}}=\sqrt{0,0064}=0,08
+= Planetens radie är 0,08 gånger stjärnans radie.
+## 5.64
+? Hur många varv har planeten gått mellan två transiter?
+# Mellan två transiter går planeten ett varv
+Tiden mellan två transiter är därför omloppstiden.
+= Planetens omloppstid är 7,5 dygn.
+## 5.320
+? Hur stor andel av stjärnskivans yta täcker planeten?
+# Ljusminskningen är andelen av stjärnskivan som täcks: \(\dfrac{\Delta L}{L}=\left(\dfrac{R_{\text{p}}}{R_{\text{s}}}\right)^2\), lös ut \(\dfrac{R_{\text{p}}}{R_{\text{s}}}\)
+$ \frac{R_{\text{p}}}{R_{\text{s}}}=\sqrt{0,0025}=0,05
+= Planetens radie är 5 % av stjärnans radie.
+## 5.322
+? Vilket samband finns mellan omloppstid och avstånd när stjärnan har solens massa?
+# Keplers tredje lag när stjärnan har solens massa: \(T^2=a^3\), lös ut \(a\)
+$ a^3=8,0^2=64
+$ a=64^{1/3}=4,0~AU
+= Medelavståndet är 4,0 AU.
+## 5.327
+? Hur stor andel av stjärnskivans yta täcker planeten?
+# Ljusminskningen är andelen av stjärnskivan som täcks: \(\dfrac{\Delta L}{L}=\left(\dfrac{R_{\text{p}}}{R_{\text{s}}}\right)^2\), lös ut \(R_{\text{p}}\)
+$ R_{\text{p}}=\sqrt{0,0081}\cdot1,2=0,108
+= Planetens radie är 0,108 solradier.
+## 5.328
+? Hur stor andel av stjärnskivans yta täcker planeten?
+# Ljusminskningen är andelen av stjärnskivan som täcks: \(\dfrac{\Delta L}{L}=\left(\dfrac{R_{\text{p}}}{R_{\text{s}}}\right)^2\), lös ut \(R_{\text{p}}\)
+$ R_{\text{p}}=\sqrt{0,0036}\cdot0,9=0,054
+= Planetens radie är 0,054 solradier.
+## 5.329
+? Hur stor andel av stjärnskivans yta täcker planeten?
+# Ljusminskningen är andelen av stjärnskivan som täcks: \(\dfrac{\Delta L}{L}=\left(\dfrac{R_{\text{p}}}{R_{\text{s}}}\right)^2\), lös ut \(R_{\text{p}}\)
+$ R_{\text{p}}=\sqrt{0,0225}\cdot0,7=0,105
+= Planetens radie är 0,105 solradier.
+## 5.330
+? Hur stor andel av stjärnskivans yta täcker planeten?
+# Ljusminskningen är andelen av stjärnskivan som täcks: \(\dfrac{\Delta L}{L}=\left(\dfrac{R_{\text{p}}}{R_{\text{s}}}\right)^2\)
+$ \frac{\Delta L}{L}=0,08^2=0,0064
+= Ljusstyrkan minskar med 0,64 %.
+## 5.331
+? Hur stor andel av stjärnskivans yta täcker planeten?
+# Ljusminskningen är andelen av stjärnskivan som täcks: \(\dfrac{\Delta L}{L}=\left(\dfrac{R_{\text{p}}}{R_{\text{s}}}\right)^2\)
+$ \frac{\Delta L}{L}=0,12^2=0,0144
+= Ljusstyrkan minskar med 1,44 %.
+## 5.378
+? Hur många procent minskar ljusstyrkan? Vad säger det om planetens radie?
+# Läs av ljusminskningen
+$ 100-99,51=0,49~%
+# Ljusminskningen är andelen av stjärnskivan som täcks: \(\dfrac{\Delta L}{L}=\left(\dfrac{R_{\text{p}}}{R_{\text{s}}}\right)^2\), lös ut \(R_{\text{p}}\)
+$ R_{\text{p}}=\sqrt{0,0049}\cdot0,90\cdot6,96\cdot10^8\approx4,4\cdot10^7~m
+= Planetens radie är 4,4·10⁷ m.
+## 5.379
+? Hur lång tid är det mellan två toppar i kurvan?
+# Stjärnan och planeten har samma omloppstid
+De kretsar kring sin gemensamma tyngdpunkt. Kurvan har toppar vid 1, 5 och 9 dygn.
+$ T=5-1=4~\text{dygn}
+= Planetens omloppstid är 4 dygn.
+## 5.380
+? Vad kretsar planeten och stjärnan runt?
+# Stjärnan och planeten drar i varandra
+Därför rör sig även stjärnan i en liten bana. Under ena halvan av varvet rör den sig mot oss och under den andra bort från oss.
+= Planeten och stjärnan kretsar runt sin gemensamma tyngdpunkt.
+## 5.381
+? Från vilket håll måste vi se banan för att planeten ska passera framför stjärnan?
+# En transit kräver att planeten passerar mellan oss och stjärnan
+Det händer bara om vi ser banan från kanten. För de flesta system lutar banan för mycket.
+= Banan måste ligga nästan i vår siktlinje.
+## 5.382
+? I vilken enhet ger sambandet omloppstiden?
+# Keplers tredje lag: \(T^2=\dfrac{a^3}{M}\), lös ut \(T\)
+$ T=\sqrt{\frac{0,25^3}{0,50}}\approx0,1768~\text{år}
+# Räkna om till dygn
+$ T=0,1768\cdot365\approx65~\text{dygn}
+= Omloppstiden är 65 dygn.
+## 5.470
+? Hur stor andel av stjärnskivans yta täcker planeten?
+# Ljusminskningen är andelen av stjärnskivan som täcks: \(\dfrac{\Delta L}{L}=\left(\dfrac{R_{\text{p}}}{R_{\text{s}}}\right)^2\)
+$ \frac{\Delta L}{L}=0,13^2=0,0169
+= Ljusstyrkan minskar med 1,69 %.
+## 5.471
+? I vilken enhet ger sambandet omloppstiden?
+# Keplers tredje lag: \(T^2=\dfrac{a^3}{M}\), lös ut \(T\)
+$ T=\sqrt{\frac{0,50^3}{0,80}}\approx0,3953~\text{år}
+# Räkna om till dygn
+$ T=0,3953\cdot365\approx144~\text{dygn}
+= Omloppstiden är 144 dygn.
+## 5.472
+? Hur lång tid är det mellan två dippar? Hur stor andel av stjärnskivans yta täcker planeten?
+# Omloppstiden är tiden mellan två dippar
+$ T=16-4=12~\text{dygn}
+# Ljusminskningen är andelen av stjärnskivan som täcks: \(\dfrac{\Delta L}{L}=\left(\dfrac{R_{\text{p}}}{R_{\text{s}}}\right)^2\), lös ut \(R_{\text{p}}\)
+Ljusstyrkan minskar med 1,0 %.
+$ R_{\text{p}}=\sqrt{0,010}\cdot0,95\cdot6,96\cdot10^8\approx6,61\cdot10^7~m
+# Radien i jordradier
+Jordens radie är \(6,371\cdot10^6\) m.
+$ \frac{6,61\cdot10^7}{6,371\cdot10^6}\approx10,4
+= Omloppstiden är 12 dygn. Planetens radie är cirka 10 jordradier.
+## 5.473
+? Hur lång är omloppstiden i den enhet som sambandet kräver?
+# Omloppstiden i år
+$ T=\frac{12}{365}\approx0,0329~\text{år}
+# Keplers tredje lag: \(a^3=MT^2\)
+$ a^3=0,95\cdot0,0329^2\approx1,028\cdot10^{-3}
+$ a=\left(1,028\cdot10^{-3}\right)^{1/3}\approx0,101~AU
+= Planeten kretsar 0,10 AU från stjärnan.
+## 5.474
+? Hur lång tid tar en hel svängning i kurvan? Hur lång sträcka går planeten under den tiden?
+# Omloppstiden är tiden för en hel svängning
+Kurvan går upp, ned och tillbaka till noll mellan 0 och 4,2 dygn.
+$ T=4,2\cdot86400\approx3,629\cdot10^5~s
+# Farten i en cirkelbana: \(v=\dfrac{2\pi r}{T}\)
+En astronomisk enhet är \(1,496\cdot10^{11}\) m.
+$ v=\frac{2\pi\cdot0,050\cdot1,496\cdot10^{11}}{3,629\cdot10^5}\approx1,30\cdot10^5~m/s
+= Omloppstiden är 4,2 dygn och banfarten 130 km/s.
+## 5.475
+? Vilka två storheter behövs för densiteten? Vilken av dem ger transiten?
+# Densitet: \(\rho=\dfrac{m}{V}\)
+Transiten ger planetens radie och därmed volymen. Massan saknas.
+# Massan syns i stjärnans rörelse
+En tung planet får stjärnan att röra sig mer än en lätt planet gör.
+= Astronomen behöver mäta stjärnans radialhastighet, som ger planetens massa.

@@ -1,0 +1,697 @@
+## 1.22
+? Hur många av de fem parenteserna ska ge \(a\)? Vad ger resten?
+# Skriv den allmänna termen
+$ \binom5k a^{5-k}\cdot1^k
+# Bestäm \(k\) så att exponenten blir rätt
+Exponenten på \(a\) ska vara 4, så \(k=1\).
+# Beräkna koefficienten
+$ \binom51\cdot1^1=5
+= 5.
+## 1.400
+? Vilken koefficient har termen med \(x^2\), uttryckt i \(a\)?
+# Uttryck koefficienten i \(a\)
+Termen med \(x^2\) innehåller \((ax)^2\).
+$ \binom72a^2=21a^2
+# Sätt koefficienten lika med det givna värdet
+$ 21a^2=84
+$ a^2=4
+Det positiva värdet söks.
+$ a=2
+= \(a=2\).
+## 1.30
+? Vilka koefficienter har rad 4 i Pascals triangel? Vad händer med \(\frac12\) när det upphöjs?
+# Binomialsatsen: använd raden 1, 4, 6, 4, 1 i Pascals triangel
+$ (2x)^4+4(2x)^3\cdot\frac12y+6(2x)^2\left(\frac12y\right)^2+4\cdot2x\left(\frac12y\right)^3+\left(\frac12y\right)^4
+# Förenkla varje term
+$ 16x^4+4\cdot8x^3\cdot\frac12y+6\cdot4x^2\cdot\frac14y^2+4\cdot2x\cdot\frac18y^3+\frac1{16}y^4
+$ =16x^4+16x^3y+6x^2y^2+xy^3+\frac1{16}y^4
+= \(16x^4+16x^3y+6x^2y^2+xy^3+\frac{1}{16}y^4\).
+## 1.401
+? Hur många av parenteserna ska ge \(-x\)? Vilket tecken får termen då?
+# Skriv den allmänna termen
+$ \binom9k(-x)^k
+# Bestäm \(k\) så att exponenten blir rätt
+Exponenten på \(x\) ska vara 3, så \(k=3\).
+# Beräkna koefficienten
+$ \binom93\cdot(-1)^3=84\cdot(-1)=-84
+= −84.
+## 1.31
+? Vilka koefficienter har rad 4 i Pascals triangel? Vad blir \((3x)^4\)?
+# Binomialsatsen: använd raden 1, 4, 6, 4, 1 i Pascals triangel
+$ (3x)^4+4(3x)^3\cdot2+6(3x)^2\cdot2^2+4\cdot3x\cdot2^3+2^4
+# Förenkla varje term
+$ 81x^4+4\cdot27x^3\cdot2+6\cdot9x^2\cdot4+4\cdot3x\cdot8+16
+$ =81x^4+216x^3+216x^2+96x+16
+= \(81x^4+216x^3+216x^2+96x+16\).
+## 1.403
+? Vilka två ekvationer ger koefficienterna? Hur kan du få bort \(a\)?
+# Ställ upp två ekvationer
+$ \text{Koefficienten framför }x\text{:}\quad na=22
+$ \text{Koefficienten framför }x^2\text{:}\quad\frac{n(n-1)}2a^2=220
+# Uttryck \(a\) med \(n\) och sätt in
+$ a=\frac{22}n
+$ \frac{n(n-1)}2\cdot\frac{22^2}{n^2}=220
+# Förenkla och lös ekvationen
+$ \frac{242(n-1)}n=220
+$ 242n-242=220n
+$ 22n=242
+$ n=11
+# Beräkna \(a\)
+$ a=\frac{22}{11}=2
+= \(a=2\) och \(n=11\).
+## 1.44
+? Vilka koefficienter har termerna med \(x^2\) och \(x^3\), uttryckta i \(a\)?
+# Uttryck koefficienterna i \(a\)
+$ x^2\text{:}\quad\binom82a^2=28a^2
+$ x^3\text{:}\quad\binom83a^3=56a^3
+# Koefficienten framför \(x^3\) är fyra gånger så stor
+$ 56a^3=4\cdot28a^2
+# Dividera med \(56a^2\), eftersom \(a\ne0\)
+$ a=2
+= \(a=2\).
+## 1.49
+? Vilket \(k\) ger \(x^5\) i den allmänna termen? Vilket tecken får termen?
+# Skriv den allmänna termen
+$ \binom8k(2x)^{8-k}(-3)^k
+# Bestäm \(k\) så att exponenten blir rätt
+Exponenten på \(x\) ska vara 5.
+$ 8-k=5
+$ k=3
+# Beräkna koefficienten
+$ \binom83\cdot2^5\cdot(-3)^3=56\cdot32\cdot(-27)=-48 384
+= −48 384.
+## 1.95
+? Hur många av de fem parenteserna ska ge \(2x\)? Vad händer med tvåan?
+# Skriv den allmänna termen
+$ \binom5k(2x)^k
+# Bestäm \(k\) så att exponenten blir rätt
+Exponenten på \(x\) ska vara 3, så \(k=3\).
+# Beräkna koefficienten
+$ \binom53\cdot2^3=10\cdot8=80
+= 80.
+## 1.97
+? Hur många av de sju parenteserna ska ge \(-x\)? Vad ger de andra?
+# Skriv den allmänna termen
+$ \binom7k\cdot2^{7-k}(-x)^k
+# Bestäm \(k\) så att exponenten blir rätt
+Exponenten på \(x\) ska vara 4, så \(k=4\).
+# Beräkna koefficienten
+$ \binom74\cdot2^3\cdot(-1)^4=35\cdot8\cdot1=280
+= 280.
+## 1.98
+? Vilken koefficient har termen med \(x^2\), uttryckt i \(a\)? Hur många lösningar får ekvationen?
+# Uttryck koefficienten i \(a\)
+$ \binom62a^2=15a^2
+# Sätt koefficienten lika med det givna värdet
+$ 15a^2=60
+$ a^2=4
+$ a=\pm2
+= \(a=-2\) eller \(a=2\).
+## 1.100
+? Vilka värden på \(a\) och \(b\) gör att alla potenser i binomialsatsen blir 1?
+# Utgå från binomialsatsen
+$ (a+b)^n=\binom n0a^n+\binom n1a^{n-1}b+\cdots+\binom nnb^n
+# Sätt \(a=1\) och \(b=1\)
+Alla potenser av 1 är 1, så bara binomialkoefficienterna är kvar i högerledet.
+$ (1+1)^n=\binom n0+\binom n1+\cdots+\binom nn
+# Förenkla vänsterledet
+$ 2^n=\binom n0+\binom n1+\cdots+\binom nn
+= Med \(a=b=1\) i binomialsatsen blir vänsterledet \(2^n\) och högerledet \(\binom n0+\binom n1+\cdots+\binom nn\).
+## 1.101
+? Vilken binomialkoefficient står framför \(x^2\)? Hur skrivs den med \(n\)?
+# Uttryck koefficienten i \(n\)
+$ \binom n2=\frac{n(n-1)}2
+# Sätt koefficienten lika med det givna värdet
+$ \frac{n(n-1)}2=45
+$ n^2-n-90=0
+# Lös andragradsekvationen
+$ n=10\quad\text{eller}\quad n=-9
+Talet \(n\) är positivt.
+= \(n=10\).
+## 1.126
+? Vilket \(k\) ger \(x^3\) i den allmänna termen? Vad ger de andra parenteserna?
+# Skriv den allmänna termen
+$ \binom5kx^{5-k}\cdot2^k
+# Bestäm \(k\) så att exponenten blir rätt
+$ 5-k=3
+$ k=2
+# Beräkna koefficienten
+$ \binom52\cdot2^2=10\cdot4=40
+= 40.
+## 1.127
+? Vilken exponent har \(x\) i den konstanta termen? För vilket \(k\) får den allmänna termen den exponenten?
+# Skriv och förenkla den allmänna termen
+$ \binom6k(2x^2)^{6-k}\left(\frac1x\right)^k=\binom6k\cdot2^{6-k}x^{12-3k}
+# Den konstanta termen har exponenten 0
+$ 12-3k=0
+$ k=4
+# Beräkna termen
+$ \binom64\cdot2^2=15\cdot4=60
+= 60.
+## 1.143
+? Vilka koefficienter har rad 4 i Pascals triangel? Vilken potens av 3 hör till varje term?
+# Binomialsatsen: använd raden 1, 4, 6, 4, 1 i Pascals triangel
+$ x^4+4x^3\cdot3+6x^2\cdot3^2+4x\cdot3^3+3^4
+# Förenkla varje term
+$ x^4+12x^3+54x^2+108x+81
+= \(x^4+12x^3+54x^2+108x+81\).
+## 1.144
+? Vilket \(k\) ger \(x^4\) i den allmänna termen? Vilket tal i den markerade raden hör till det?
+# Skriv den allmänna termen
+$ \binom7k(2x)^{7-k}(-1)^k
+# Bestäm \(k\) så att exponenten blir rätt
+$ 7-k=4
+$ k=3
+# Beräkna termen
+$ \binom73(2x)^4(-1)^3=35\cdot16x^4\cdot(-1)=-560x^4
+= \(-560x^4\).
+## 1.157
+? Hur många av de sex parenteserna ska ge \(2x\)?
+# Skriv den allmänna termen
+$ \binom6k(2x)^k
+# Bestäm \(k\) så att exponenten blir rätt
+Exponenten på \(x\) ska vara 2, så \(k=2\).
+# Beräkna koefficienten
+$ \binom62\cdot2^2=15\cdot4=60
+= 60.
+## 1.158
+? Vilken koefficient har termen med \(x^2\), uttryckt i \(a\)?
+# Uttryck koefficienten i \(a\)
+$ \binom52a^2=10a^2
+# Sätt koefficienten lika med det givna värdet
+$ 10a^2=90
+$ a^2=9
+Talet \(a\) är positivt.
+$ a=3
+= \(a=3\).
+## 1.179
+? Vilka koefficienter har rad 4 i Pascals triangel? Vad blir \((2x)^4\)?
+# Binomialsatsen: använd raden 1, 4, 6, 4, 1 i Pascals triangel
+$ (2x)^4+4(2x)^3\cdot3+6(2x)^2\cdot3^2+4\cdot2x\cdot3^3+3^4
+# Förenkla varje term
+$ 16x^4+4\cdot8x^3\cdot3+6\cdot4x^2\cdot9+4\cdot2x\cdot27+81
+$ =16x^4+96x^3+216x^2+216x+81
+= \(16x^4+96x^3+216x^2+216x+81\).
+## 1.180
+? Vilket \(k\) ger \(x^3\) i den allmänna termen? Vilket tecken får termen?
+# Skriv den allmänna termen
+$ \binom6k(2x)^{6-k}(-1)^k
+# Bestäm \(k\) så att exponenten blir rätt
+$ 6-k=3
+$ k=3
+# Beräkna koefficienten
+$ \binom63\cdot2^3\cdot(-1)^3=20\cdot8\cdot(-1)=-160
+= −160.
+## 1.181
+? Hur många av de sex parenteserna ska ge \(-3x\)? Vilket tecken får termen?
+# Skriv den allmänna termen
+$ \binom6k(-3x)^k
+# Bestäm \(k\) så att exponenten blir rätt
+Exponenten på \(x\) ska vara 4, så \(k=4\).
+# Beräkna koefficienten
+$ \binom64\cdot(-3)^4=15\cdot81=1 215
+= 1 215.
+## 1.182
+? Vilka är de fyra första talen i rad 8 i Pascals triangel?
+# Beräkna de fyra första binomialkoefficienterna
+$ \binom80=1\qquad\binom81=8\qquad\binom82=28\qquad\binom83=56
+# Skriv termerna med stigande potens av \(x\)
+$ 1+8x+28x^2+56x^3
+= \(1+8x+28x^2+56x^3\).
+## 1.183
+? Hur många termer har utvecklingen? Vilket nummer har den i mitten?
+# Bestäm vilken term som är i mitten
+Utvecklingen har \(8+1=9\) termer. Den femte är i mitten. Eftersom den första termen har \(k=0\) har den femte \(k=4\).
+# Beräkna termen
+$ \binom84a^{8-4}b^4=70a^4b^4
+= \(70a^4b^4\).
+## 1.184
+? Vilken exponent får \(x\) i den allmänna termen? När är den 4?
+# Skriv och förenkla den allmänna termen
+$ \binom5k(x^2)^{5-k}\left(\frac2x\right)^k=\binom5k\cdot2^kx^{10-3k}
+# Bestäm \(k\) så att exponenten blir rätt
+$ 10-3k=4
+$ k=2
+# Beräkna koefficienten
+$ \binom52\cdot2^2=10\cdot4=40
+= 40.
+## 1.533
+? Vilka koefficienter har rad 2 i Pascals triangel? Vilken regel känner du igen?
+# Binomialsatsen: använd raden 1, 2, 1 i Pascals triangel
+$ x^2+2x\cdot1+1^2=x^2+2x+1
+Resultatet är detsamma som med första kvadreringsregeln.
+= \(x^2+2x+1\).
+## 1.534
+? Vilka koefficienter har rad 2 i Pascals triangel? Vad blir den mittersta termen?
+# Binomialsatsen: använd raden 1, 2, 1 i Pascals triangel
+$ x^2+2x\cdot2+2^2=x^2+4x+4
+Resultatet är detsamma som med första kvadreringsregeln.
+= \(x^2+4x+4\).
+## 1.535
+? Vilka koefficienter har rad 3 i Pascals triangel?
+# Binomialsatsen: använd raden 1, 3, 3, 1 i Pascals triangel
+$ x^3+3x^2\cdot1+3x\cdot1^2+1^3=x^3+3x^2+3x+1
+= \(x^3+3x^2+3x+1\).
+## 1.536
+? Hur många av de fem parenteserna ger talet 2?
+# Räkna hur många parenteser som ger 2
+Tre parenteser ger \(x\), så \(5-3=2\) parenteser ger 2.
+# Beräkna faktorn som saknas
+$ 2\cdot2=4
+Koefficienten är alltså \(10\cdot4=40\).
+= 4.
+## 1.537
+? När tar potenserna av \(x\) ut varandra?
+# Skriv och förenkla den allmänna termen
+$ \binom4kx^{4-k}\left(\frac1x\right)^k=\binom4kx^{4-2k}
+# Den konstanta termen har exponenten 0
+$ 4-2k=0
+$ k=2
+# Beräkna termen
+$ \binom42=6
+= 6.
+## 1.538
+? Vilka koefficienter har rad 3 i Pascals triangel? Vad blir \((2x)^3\)?
+# Binomialsatsen: använd raden 1, 3, 3, 1 i Pascals triangel
+$ (2x)^3+3(2x)^2\cdot1+3\cdot2x\cdot1^2+1^3
+# Förenkla varje term
+$ 8x^3+12x^2+6x+1
+= \(8x^3+12x^2+6x+1\).
+## 1.540
+? Vad blir \((3x)^3\)? Vilka termer får minustecken?
+# Binomialsatsen: använd raden 1, 3, 3, 1 i Pascals triangel
+$ (3x)^3+3(3x)^2(-1)+3\cdot3x(-1)^2+(-1)^3
+# Förenkla varje term
+Udda potenser av \(-1\) är negativa.
+$ 27x^3-27x^2+9x-1
+= \(27x^3-27x^2+9x-1\).
+## 1.541
+? Spelar det någon roll i vilken ordning eleverna väljs? Hur väljs \(a\) ur de åtta parenteserna?
+# Kombinationer: ordningen spelar ingen roll
+$ \binom83=56
+# Jämför med utvecklingen av \((a+b)^8\)
+För att få termen med \(a^3b^5\) väljs \(a\) ur 3 av de 8 parenteserna och \(b\) ur de andra. Det är samma sorts val som att välja 3 av 8 elever.
+= 56. Talet är också koefficienten framför \(a^3b^5\) i \((a+b)^8\).
+=d 56.
+## 1.542
+? Vilken potens av \(x\) hör till det första talet i raden?
+# Räkna från konstanttermen
+<table><tbody><tr><th>Term</th><td>\(x^0\)</td><td>\(x^1\)</td><td>\(x^2\)</td><td>\(x^3\)</td><td>\(x^4\)</td><td>\(x^5\)</td></tr><tr><th>Koefficient</th><td>1</td><td>5</td><td>10</td><td>10</td><td>5</td><td>1</td></tr></tbody></table>
+$ \binom52=10
+= 10.
+## 1.543
+? Vilka koefficienter har rad 4 i Pascals triangel? Vad blir \((2x)^4\)?
+# Binomialsatsen: använd raden 1, 4, 6, 4, 1 i Pascals triangel
+$ (2x)^4+4(2x)^3\cdot1+6(2x)^2\cdot1^2+4\cdot2x\cdot1^3+1^4
+# Förenkla varje term
+$ 16x^4+32x^3+24x^2+8x+1
+= \(16x^4+32x^3+24x^2+8x+1\).
+## 1.545
+? Vad blir \((2x)^3\)? Vilka termer får minustecken?
+# Binomialsatsen: använd raden 1, 3, 3, 1 i Pascals triangel
+$ (2x)^3+3(2x)^2(-1)+3\cdot2x(-1)^2+(-1)^3
+# Förenkla varje term
+Udda potenser av \(-1\) är negativa.
+$ 8x^3-12x^2+6x-1
+= \(8x^3-12x^2+6x-1\).
+## 1.546
+? Vilka tal i rad 6 i Pascals triangel hör till de jämna potenserna?
+# Välj koefficienterna för de jämna potenserna
+$ \binom60=1\qquad\binom62=15\qquad\binom64=15\qquad\binom66=1
+# Addera dem
+$ 1+15+15+1=32
+= 32.
+## 1.547
+? Vad blir \((2x)^3\) och \((-5)^2\)? Vilka termer får minustecken?
+# Binomialsatsen: använd raden 1, 3, 3, 1 i Pascals triangel
+$ (2x)^3+3(2x)^2(-5)+3\cdot2x(-5)^2+(-5)^3
+# Förenkla varje term
+$ 8x^3+3\cdot4x^2\cdot(-5)+3\cdot2x\cdot25-125
+$ =8x^3-60x^2+150x-125
+= \(8x^3-60x^2+150x-125\).
+## 1.602
+? Hur många av de fyra parenteserna ska ge \(x\)?
+# Välj ur vilka parenteser \(x\) ska tas
+Två av de fyra parenteserna ger \(x\). De andra ger 1.
+$ \binom42\cdot1^2=6
+= 6.
+## 1.603
+? Spelar det någon roll i vilken ordning parenteserna väljs?
+# Kombinationer: ordningen spelar ingen roll
+Välj 3 av de 5 parenteserna.
+$ \binom53=\frac{5\cdot4\cdot3}{3\cdot2\cdot1}=10
+= 10 sätt.
+## 1.604
+? Hur många av de fyra parenteserna ska ge \(2x\)? Vad händer med tvåan?
+# Skriv den allmänna termen
+$ \binom4k(2x)^{4-k}\cdot1^k
+# Bestäm \(k\) så att exponenten blir rätt
+Exponenten på \(x\) ska vara 2, så \(k=2\).
+# Beräkna koefficienten
+$ \binom42\cdot2^2=6\cdot4=24
+= 24.
+## 1.605
+? Hur många av parenteserna ska ge \(3x\)? Vad ger de andra?
+# Skriv den allmänna termen
+$ \binom3k(3x)^{3-k}(-2)^k
+# Bestäm \(k\) så att exponenten blir rätt
+Exponenten på \(x\) ska vara 1, så \(k=2\).
+# Beräkna koefficienten
+$ \binom32\cdot3\cdot(-2)^2=3\cdot3\cdot4=36
+= 36.
+## 1.606
+? Vad ger varje parentes när termen inte ska innehålla \(x\)?
+# Ta 5 ur varje parentes
+Den konstanta termen innehåller inget \(x\).
+$ 5^4=625
+= 625.
+## 1.607
+? Hur många av de fem parenteserna ska ge \(-1\)?
+# Skriv den allmänna termen
+$ \binom5kx^{5-k}(-1)^k
+# Bestäm \(k\) så att exponenten blir rätt
+Exponenten på \(x\) ska vara 4, så \(k=1\).
+# Beräkna koefficienten
+$ \binom51\cdot(-1)^1=-5
+= −5.
+## 1.608
+? Var i en rad i Pascals triangel står det största talet?
+# Skriv rad 6 i Pascals triangel
+$ 1\quad6\quad15\quad20\quad15\quad6\quad1
+# Det största talet står i mitten
+$ \binom63=20
+= 20.
+## 1.609
+? Vilka potenser av \(x\) finns med i utvecklingen?
+# Räkna potenserna av \(x\)
+Exponenterna går från 7 ner till 0, och varje exponent ger en term.
+$ 7+1=8
+= 8 termer.
+## 1.637
+? Den första termen har \(k=0\). Vilket \(k\) har den tredje? Vilket tecken får den?
+# Skriv den allmänna termen
+$ \binom6k(2x)^{6-k}(-y)^k
+# Den tredje termen har \(k=2\)
+$ \binom62(2x)^4(-y)^2=15\cdot16x^4\cdot y^2=240x^4y^2
+= \(240x^4y^2\).
+## 1.638
+? Vilka värden på \(k\) ger de tre första termerna? Vilken av dem är negativ?
+# Skriv den allmänna termen
+$ \binom5k(3x)^{5-k}(-2)^k
+# Beräkna termerna för \(k=0\), 1 och 2
+$ k=0\text{:}\quad(3x)^5=243x^5
+$ k=1\text{:}\quad5(3x)^4(-2)=5\cdot81x^4\cdot(-2)=-810x^4
+$ k=2\text{:}\quad10(3x)^3(-2)^2=10\cdot27x^3\cdot4=1 080x^3
+= \(243x^5-810x^4+1 080x^3\).
+## 1.639
+? Vilken exponent får \(x\) i den allmänna termen? När är den 0?
+# Skriv och förenkla den allmänna termen
+$ \binom9k(x^2)^{9-k}\left(-\frac3x\right)^k=\binom9k(-3)^kx^{18-3k}
+# Den konstanta termen har exponenten 0
+$ 18-3k=0
+$ k=6
+# Beräkna termen
+$ \binom96(-3)^6=84\cdot729=61 236
+= 61 236.
+## 1.752
+? Den första termen har \(k=0\). Vilket \(k\) har den 24:e?
+# Skriv den allmänna termen
+$ \binom{25}ka^{25-k}b^k
+# Den 24:e termen har \(k=23\)
+Den första termen har \(k=0\), så term nummer \(k+1\) har värdet \(k\).
+$ \binom{25}{23}a^2b^{23}=\binom{25}2a^2b^{23}=300a^2b^{23}
+= \(300a^2b^{23}\).
+## 1.753
+? Hur många av de tolv parenteserna ska ge \(y\)? Vad ger de andra?
+# Skriv den allmänna termen
+$ \binom{12}k\cdot2^{12-k}y^k
+# Bestäm \(k\) så att exponenten blir rätt
+Exponenten på \(y\) ska vara 3, så \(k=3\).
+# Beräkna koefficienten
+$ \binom{12}3\cdot2^9=220\cdot512=112 640
+= 112 640.
+## 1.754
+? Vilken exponent får \(b\) när \(b^2\) upphöjs till \(k\)?
+# Skriv och förenkla den allmänna termen
+$ \binom{12}ka^{12-k}(b^2)^k=\binom{12}ka^{12-k}b^{2k}
+# Bestäm \(k\) så att exponenten blir rätt
+$ 2k=8
+$ k=4
+# Beräkna termen
+$ \binom{12}4a^8b^8=495a^8b^8
+= \(495a^8b^8\).
+## 1.755
+? Vilken exponent får \(x\) i den allmänna termen? När är den 0?
+# Skriv och förenkla den allmänna termen
+$ \binom8k(8x)^{8-k}\left(\frac1{2x}\right)^k=\binom8k\cdot\frac{8^{8-k}}{2^k}x^{8-2k}
+# Den konstanta termen har exponenten 0
+$ 8-2k=0
+$ k=4
+# Beräkna termen
+$ \binom84\cdot\frac{8^4}{2^4}=70\cdot4^4=70\cdot256=17 920
+= 17 920.
+## 1.756
+? Vad blir \((x+h)^3\)? Vilken faktor har alla termer som är kvar i täljaren?
+# Binomialsatsen: använd raden 1, 3, 3, 1 i Pascals triangel
+$ (x+h)^3=x^3+3x^2h+3xh^2+h^3
+# Sätt in och förenkla täljaren
+$ \frac{x^3+3x^2h+3xh^2+h^3-x^3}h=\frac{3x^2h+3xh^2+h^3}h
+# Förkorta med \(h\)
+$ \frac{h(3x^2+3xh+h^2)}h=3x^2+3xh+h^2
+= \(3x^2+3xh+h^2\).
+## 1.757
+? Vilka värden på \(k\) ger de tre första termerna? Vilka termer kan tillsammans ge \(x^2\)?
+a)
+# Skriv den allmänna termen
+$ \binom6k\cdot2^{6-k}(3x)^k
+# Beräkna termerna för \(k=0\), 1 och 2
+$ k=0\text{:}\quad2^6=64
+$ k=1\text{:}\quad6\cdot2^5\cdot3x=576x
+$ k=2\text{:}\quad15\cdot2^4\cdot9x^2=2 160x^2
+= \(64+576x+2 160x^2\).
+b)
+# Skriv början av utvecklingen
+$ (3x+2)^6=64+576x+2 160x^2+\cdots
+# Samla termerna med \(x^2\) i produkten
+$ 1\cdot2 160x^2+ax\cdot576x=(2 160+576a)x^2
+# Koefficienten ska vara noll
+$ 2 160+576a=0
+$ a=-\frac{2 160}{576}=-\frac{15}4
+= \(a=-\frac{15}{4}\).
+## 1.758
+? Vilka är de tre första termerna i \((1-px)^6\)? Vilka produkter ger \(x^2\)?
+# Skriv början av utvecklingen
+$ (1-px)^6=1-6px+15p^2x^2-\cdots
+# Samla termerna med \(x^2\) i produkten
+$ 1\cdot15p^2x^2+(-x)\cdot(-6px)=(15p^2+6p)x^2
+# Koefficienten ska vara noll
+$ 15p^2+6p=0
+$ 3p(5p+2)=0
+$ p=0\quad\text{eller}\quad p=-\frac25
+Enligt uppgiften är \(p\ne0\).
+= \(p=-\frac25\).
+## 1.759
+? Vilka termer i de två faktorerna ger tillsammans \(x\)?
+# Skriv början av utvecklingen
+$ (2+5x)^6=2^6+6\cdot2^5\cdot5x+\cdots=64+960x+\cdots
+# Samla termerna med \(x\) i produkten
+$ 3\cdot960x+cx\cdot64=(2 880+64c)x
+# Sätt koefficienten lika med det givna värdet
+$ 2 880+64c=4 416
+$ 64c=1 536
+$ c=24
+= \(c=24\).
+## 1.760
+? Vilken koefficient har \(x^k\) i \((m+bx)^n\)? Vad kan du dividera med när \(b\ne0\)?
+a)
+# Uttryck koefficienterna i \(b\)
+$ x\text{:}\quad\binom51\cdot3^4\cdot b=405b
+$ x^2\text{:}\quad\binom52\cdot3^3\cdot b^2=270b^2
+# Koefficienten framför \(x^2\) är dubbelt så stor
+$ 270b^2=2\cdot405b
+Dividera med \(270b\).
+$ b=3
+= \(b=3\).
+b)
+# Uttryck koefficienterna i \(b\)
+$ x\text{:}\quad\binom71\cdot2^6\cdot b=448b
+$ x^2\text{:}\quad\binom72\cdot2^5\cdot b^2=672b^2
+# Koefficienten framför \(x^2\) är 6 gånger så stor
+$ 672b^2=6\cdot448b
+Dividera med \(672b\).
+$ b=4
+= \(b=4\).
+c)
+# Uttryck koefficienterna i \(b\)
+$ x\text{:}\quad\binom61b=6b
+$ x^2\text{:}\quad\binom62b^2=15b^2
+# Koefficienterna är lika
+$ 15b^2=6b
+Dividera med \(15b\).
+$ b=\frac6{15}=\frac25
+= \(b=\frac25\).
+d)
+# Uttryck koefficienterna i \(b\)
+$ x^2\text{:}\quad\binom{10}2b^2=45b^2
+$ x^3\text{:}\quad\binom{10}3b^3=120b^3
+# Koefficienten framför \(x^3\) är dubbelt så stor
+$ 120b^3=2\cdot45b^2
+Dividera med \(120b^2\).
+$ b=\frac{90}{120}=\frac34
+= \(b=\frac34\).
+## 1.761
+? Hur skrivs de två binomialkoefficienterna med fakulteter? Vilka faktorer kan förkortas?
+# Skriv koefficienterna med fakulteter
+$ p=\binom{40}4=\frac{40!}{4!\cdot36!}\qquad q=\binom{40}5=\frac{40!}{5!\cdot35!}
+# Dividera och förkorta
+$ \frac pq=\frac{40!}{4!\cdot36!}\cdot\frac{5!\cdot35!}{40!}=\frac{5!}{4!}\cdot\frac{35!}{36!}=\frac5{36}
+= \(\frac{5}{36}\).
+## 1.762
+? Vilka termer i de två faktorerna ger tillsammans \(x\)?
+# Skriv början av de två utvecklingarna
+$ (1+2x)^7=1+7\cdot2x+\cdots=1+14x+\cdots
+$ (3+2x)^4=3^4+4\cdot3^3\cdot2x+\cdots=81+216x+\cdots
+# Samla termerna med \(x\) i produkten
+$ 1\cdot216x+14x\cdot81=216x+1 134x=1 350x
+= 1 350.
+## 1.763
+? Vilka termer i de två faktorerna ger tillsammans \(x\)?
+# Skriv början av de två utvecklingarna
+$ (2+x)^4=2^4+4\cdot2^3\cdot x+\cdots=16+32x+\cdots
+$ (2-3x)^4=2^4+4\cdot2^3\cdot(-3x)+\cdots=16-96x+\cdots
+# Samla termerna med \(x\) i produkten
+$ 16\cdot(-96x)+32x\cdot16=-1 536x+512x=-1 024x
+= −1 024.
+## 1.764
+? Vilka par av termer ger \(x^2\)? Hur många sådana par finns det?
+# Skriv början av de två utvecklingarna
+$ (2-3x)^2=4-12x+9x^2
+$ (1+4x)^7=1+28x+336x^2+\cdots
+# Samla termerna med \(x^2\) i produkten
+$ 4\cdot336x^2-12x\cdot28x+9x^2\cdot1=1 344x^2-336x^2+9x^2=1 017x^2
+= 1 017.
+## 1.765
+? Vilka par av termer ger \(x^2\)? Hur många sådana par finns det?
+# Skriv början av de två utvecklingarna
+$ (1-2x)^6=1-12x+60x^2-\cdots
+$ (2+x)^7=128+448x+672x^2+\cdots
+# Samla termerna med \(x^2\) i produkten
+$ 1\cdot672x^2-12x\cdot448x+60x^2\cdot128=672x^2-5 376x^2+7 680x^2=2 976x^2
+= 2 976.
+## 1.766
+? Hur många termer av \((1-2x)^8\) behövs? Vilka produkter ger samma potens av \(x\)?
+# Skriv början av utvecklingen
+$ (1-2x)^8=1-16x+112x^2-448x^3+\cdots
+# Multiplicera med \(2+3x\)
+<table><tbody><tr><th>Potens</th><th>Från 2</th><th>Från \(3x\)</th><th>Koefficient</th></tr><tr><td>\(x^0\)</td><td>\(2\)</td><td></td><td>\(2\)</td></tr><tr><td>\(x^1\)</td><td>\(-32\)</td><td>\(3\)</td><td>\(-29\)</td></tr><tr><td>\(x^2\)</td><td>\(224\)</td><td>\(-48\)</td><td>\(176\)</td></tr><tr><td>\(x^3\)</td><td>\(-896\)</td><td>\(336\)</td><td>\(-560\)</td></tr></tbody></table>
+= \(2-29x+176x^2-560x^3\).
+## 1.767
+? Hur ser den allmänna termen ut? Vilket värde på exponenten behövs?
+a)
+# Uttryck termen med \(x^2\) i \(k\)
+$ \binom62k^4\left(-\frac x2\right)^2=15k^4\cdot\frac{x^2}4=\frac{15}4k^4x^2
+# Sätt koefficienten lika med det givna värdet
+$ \frac{15}4k^4=960
+$ k^4=256
+Talet \(k\) är positivt.
+$ k=4
+= \(k=4\).
+b)
+# Sätt in \(k=4\) i termen med \(x^3\)
+$ \binom63\cdot4^3\cdot\left(-\frac x2\right)^3=20\cdot64\cdot\left(-\frac18\right)x^3=-160x^3
+= −160.
+## 1.768
+? Vilka potenser av en kvadratrot blir heltal?
+a)
+# Binomialsatsen: använd raden 1, 5, 10, 10, 5, 1 i Pascals triangel
+$ 1+5\sqrt2+10(\sqrt2)^2+10(\sqrt2)^3+5(\sqrt2)^4+(\sqrt2)^5
+# Förenkla potenserna av \(\sqrt2\)
+$ 1+5\sqrt2+20+20\sqrt2+20+4\sqrt2=41+29\sqrt2
+= \(a=41\).
+b)
+# Binomialsatsen: använd raden 1, 5, 10, 10, 5, 1 i Pascals triangel
+$ 1+5\sqrt2+10(\sqrt2)^2+10(\sqrt2)^3+5(\sqrt2)^4+(\sqrt2)^5
+# Samla termerna med \(\sqrt2\)
+Bara udda potenser av \(\sqrt2\) ger termer med \(\sqrt2\).
+$ 5\sqrt2+20\sqrt2+4\sqrt2=29\sqrt2
+= \(b=29\).
+c)
+# Skriv \(y=\sqrt8\) och utveckla
+$ (3+y)^4=81+108y+54y^2+12y^3+y^4
+$ (3-y)^4=81-108y+54y^2-12y^3+y^4
+# Subtrahera
+Termerna med jämna potenser av \(y\) tar ut varandra.
+$ 216y+24y^3
+# Sätt in \(y=\sqrt8\)
+$ 216\sqrt8+24\cdot8\sqrt8=408\sqrt8=816\sqrt2
+= \(816\sqrt2\).
+## 1.769
+? Vilka koefficienter har rad 4 i Pascals triangel? Räkna term för term.
+# Binomialsatsen: använd raden 1, 4, 6, 4, 1 i Pascals triangel
+$ (1 000+5)^4=1 000^4+4\cdot1 000^3\cdot5+6\cdot1 000^2\cdot5^2+4\cdot1 000\cdot5^3+5^4
+# Beräkna varje term
+<table><tbody><tr><th>Term</th><th>Värde</th></tr><tr><td>\(1 000^4\)</td><td>1 000 000 000 000</td></tr><tr><td>\(4\cdot1 000^3\cdot5\)</td><td>20 000 000 000</td></tr><tr><td>\(6\cdot1 000^2\cdot25\)</td><td>150 000 000</td></tr><tr><td>\(4\cdot1 000\cdot125\)</td><td>500 000</td></tr><tr><td>\(5^4\)</td><td>625</td></tr></tbody></table>
+# Addera termerna
+$ 1 020 150 500 625
+= 1 020 150 500 625.
+## 1.770
+? Vilka termer tar ut varandra när de två utvecklingarna adderas?
+# Utveckla med binomialsatsen
+$ (3+x)^4=81+108x+54x^2+12x^3+x^4
+$ (3-x)^4=81-108x+54x^2-12x^3+x^4
+# Addera och sätt in i ekvationen
+Termerna med udda potenser tar ut varandra.
+$ 162+108x^2+2x^4=386
+$ x^4+54x^2-112=0
+# Sätt \(t=x^2\) och lös andragradsekvationen
+$ t^2+54t-112=0
+$ t=-27\pm\sqrt{27^2+112}=-27\pm29
+$ t=2\quad\text{eller}\quad t=-56
+# Lös ut \(x\)
+En kvadrat är inte negativ, så \(x^2=2\).
+$ x=\pm\sqrt2
+= \(x=\pm\sqrt2\).
+## 1.772
+? Vilka två ekvationer ger koefficienterna framför \(x\) och \(x^2\)?
+a)
+# Ställ upp två ekvationer
+$ na=8
+$ \frac{n(n-1)}2a^2=30
+# Uttryck \(a\) med \(n\) och sätt in
+$ a=\frac8n
+$ \frac{n(n-1)}2\cdot\frac{64}{n^2}=30
+# Förenkla och lös ekvationen
+$ \frac{32(n-1)}n=30
+$ 32n-32=30n
+$ n=16
+= \(n=16\).
+b)
+# Ställ upp två ekvationer och lös ut \(n\)
+$ na=8\qquad\frac{n(n-1)}2a^2=30
+Insättning av \(a=\frac8n\) i den andra ekvationen ger \(n=16\).
+# Beräkna \(a\)
+$ a=\frac8{16}=\frac12
+# Beräkna koefficienten
+$ \binom{16}3\left(\frac12\right)^3=\frac{560}8=70
+= 70.
+## 1.773
+? Hur skrivs de två koefficienterna med \(n\)? Vad kan förkortas när de sätts lika?
+# Sätt koefficienterna lika
+$ \binom n2\cdot2^{n-2}=\binom n3\cdot2^{n-3}
+# Dividera med \(\binom n2\cdot2^{n-3}\)
+$ 2=\frac{n-2}3
+$ n=8
+# Beräkna koefficienten
+$ \binom84\cdot2^4=70\cdot16=1 120
+= 1 120.
+## 1.774
+? Går det att faktorisera uttrycket i parentesen?
+# Faktorisera uttrycket i parentesen
+$ 2x^2+3x+1=(1+x)(1+2x)
+$ (2x^2+3x+1)^7=(1+x)^7(1+2x)^7
+# Skriv början av de två utvecklingarna
+$ (1+x)^7=1+7x+21x^2+\cdots
+$ (1+2x)^7=1+14x+84x^2+\cdots
+# Samla termerna med \(x^2\) i produkten
+$ 1\cdot84x^2+7x\cdot14x+21x^2\cdot1=84x^2+98x^2+21x^2=203x^2
+= 203.

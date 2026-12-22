@@ -1,0 +1,348 @@
+## 4.31
+? Sätt in hörnen ett i taget. Vilket absolutbelopp och vilket argument har \(1+i\)?
+a)
+# Sätt in hörnen i \(w=(1+i)z-2\)
+$ w_1=(1+i)\cdot0-2=-2
+$ w_2=(1+i)\cdot2-2=2i
+$ w_3=(1+i)\cdot2i-2=2i-2-2=-4+2i
+b)
+# Skriv \(1+i\) i polär form
+$ |1+i|=\sqrt{1^2+1^2}=\sqrt2
+$ \arg(1+i)=45^\circ
+# Absolutbeloppet ger förstoringen och argumentet ger vridningen
+[G 4.31]
+Förskjutningen \(-2\) flyttar sedan triangeln två steg åt vänster.
+= Alla längder förlängs med faktorn \(\sqrt2\) och figuren vrids \(45^\circ\) moturs kring origo. Triangelns vinklar ändras inte.
+## 4.38
+? Sätt in hörnen ett i taget. Vilket absolutbelopp och vilket argument har \(1+i\)? Hur ändras en area när alla längder ändras med samma faktor?
+a)
+# Sätt in hörnen i \(T(z)=(1+i)z+(2-i)\)
+$ T(0)=2-i
+$ T(2)=2+2i+2-i=4+i
+$ T(2i)=2i-2+2-i=i
+b)
+# Skriv \(1+i\) i polär form
+$ |1+i|=\sqrt{1^2+1^2}=\sqrt2
+$ \arg(1+i)=45^\circ
+# Absolutbeloppet ger förstoringen och argumentet ger vridningen
+Termen \(2-i\) flyttar sedan alla punkter 2 steg åt höger och 1 steg nedåt.
+[G 4.38]
+c)
+# Den ursprungliga triangeln är rätvinklig
+$ A=\frac{2\cdot2}{2}=2
+# Areaskalan är längdskalan i kvadrat
+$ 2\cdot\left(\sqrt2\right)^2=4
+## 4.66
+? Sätt in hörnen ett i taget. Vilket absolutbelopp och vilket argument har \(1-i\)?
+a)
+# Sätt in hörnen i \(w=(1-i)z\)
+$ w_1=(1-i)\cdot1=1-i
+$ w_2=(1-i)\cdot3=3-3i
+$ w_3=(1-i)(1+2i)=1+2i-i+2=3+i
+= \(w_1=1-i\), \(w_2=3-3i\) och \(w_3=3+i\).
+b)
+# Skriv \(1-i\) i polär form
+$ |1-i|=\sqrt{1^2+(-1)^2}=\sqrt2
+$ \arg(1-i)=-45^\circ
+# Absolutbeloppet ger förstoringen och argumentet ger vridningen
+Ett negativt argument ger en vridning medurs.
+[G 4.66]
+= Triangeln vrids \(45^\circ\) medurs kring origo och förstoras med faktorn \(\sqrt2\).
+## 4.442
+? Vilket argument har talet \(i\)?
+# Multiplikation med \(i\) vrider \(90^\circ\) moturs kring origo
+$ w=i(2+i)
+$ w=2i+i^2=-1+2i
+## 4.67
+? Multiplicera varje hörn med \(i\) och använd \(i^2=-1\). Vilket absolutbelopp och argument har \(i\)?
+# Multiplicera varje hörn med \(i\)
+$ A'=i(1+i)=i-1=-1+i
+$ B'=i(3+i)=3i-1=-1+3i
+$ C'=i(2+3i)=2i-3=-3+2i
+# Multiplikation med \(i\) vrider \(90^\circ\) moturs kring origo
+Absolutbeloppet av \(i\) är 1, så avståndet till origo ändras inte.
+[G 4.67]
+= De nya hörnen är \(A'=-1+i\), \(B'=-1+3i\) och \(C'=-3+2i\). Triangeln vrids \(90^\circ\) moturs kring origo utan att ändra storlek.
+## 4.317
+? Sätt in hörnen ett i taget. Vilket absolutbelopp har \(2+i\)? Hur ändras en area när alla längder ändras med samma faktor?
+a)
+# Sätt in hörnen i \(w=(2+i)z-3\)
+$ w_1=(2+i)\cdot0-3=-3
+$ w_2=(2+i)\cdot2-3=1+2i
+$ w_3=(2+i)(1+2i)-3=2+4i+i-2-3=-3+5i
+= \(w_1=-3\), \(w_2=1+2i\) och \(w_3=-3+5i\).
+b)
+# Beräkna den ursprungliga triangelns area
+Basen från 0 till 2 är 2 och höjden är 2.
+$ A=\frac{2\cdot2}{2}=2
+# Längdskalan är absolutbeloppet av \(2+i\)
+$ |2+i|=\sqrt{2^2+1^2}=\sqrt5
+# Areaskalan är längdskalan i kvadrat
+Förskjutningen \(-3\) ändrar inte arean.
+$ 2\cdot\left(\sqrt5\right)^2=10
+= 10 areaenheter.
+## 4.133
+? Vilken koordinat ger realdelen, och vilken ger imaginärdelen?
+a)
+# Talet \(z=a+bi\) motsvarar punkten \((a,b)\)
+$ \operatorname{Re}z=4\qquad\operatorname{Im}z=2
+b)
+# Talet \(z=a+bi\) motsvarar punkten \((a,b)\)
+$ \operatorname{Re}z=-3\qquad\operatorname{Im}z=5
+c)
+# Talet \(z=a+bi\) motsvarar punkten \((a,b)\)
+$ \operatorname{Re}z=-6\qquad\operatorname{Im}z=-1
+d)
+# Talet \(z=a+bi\) motsvarar punkten \((a,b)\)
+$ \operatorname{Re}z=7\qquad\operatorname{Im}z=0
+## 4.443
+? Vilket absolutbelopp och vilket argument har talet 2? Vad händer med dem vid multiplikationen?
+# Multiplikation: multiplicera absolutbeloppen och addera argumenten
+Talet 2 har absolutbeloppet 2 och argumentet 0.
+$ r=2\cdot2=4
+$ v=0-\frac{\pi}{3}=-\frac{\pi}{3}
+# Skriv om till formen \(a+bi\)
+$ 4\left(\cos\left(-\frac{\pi}{3}\right)+i\sin\left(-\frac{\pi}{3}\right)\right)
+$ 4\left(\frac12-\frac{\sqrt3}{2}i\right)=2-2\sqrt3\,i
+## 4.425
+? Vilket absolutbelopp och vilket argument har \(2i\)?
+# Skriv \(2i\) i polär form
+$ |2i|=2
+$ \arg(2i)=90^\circ
+# Absolutbeloppet ger förstoringen och argumentet ger vridningen
+## 4.222
+? Använd \(i^2=-1\). Vilket absolutbelopp och vilket argument har \(i\)?
+a)
+# Sätt in \(z=2-i\) i \(T(z)=iz\)
+$ T(2-i)=i(2-i)=2i-i^2
+$ T(2-i)=1+2i
+b)
+# Multiplikation med \(i\) vrider \(90^\circ\) moturs kring origo
+Absolutbeloppet av \(i\) är 1, så avståndet till origo ändras inte.
+## 4.413
+# Argumenten adderas vid multiplikation
+Talet \(i\) ligger på den positiva imaginära axeln.
+$ \arg i=\frac{\pi}{2}=90^\circ
+Argumentet ökar alltså med \(90^\circ\).
+= \(90^\circ\).
+## 4.444
+? Vilket räknesätt ger dig \(z\) ur \(w=(1+i)z\)?
+# Lös ut \(z\)
+$ z=\frac{-1+3i}{1+i}
+# Förläng med nämnarens konjugat
+$ z=\frac{(-1+3i)(1-i)}{(1+i)(1-i)}
+$ z=\frac{-1+i+3i+3}{2}
+$ z=\frac{2+4i}{2}=1+2i
+## 4.478
+# Konjugatet är spegelbilden i den reella axeln
+Realdelen är densamma och imaginärdelen byter tecken.
+= \(3-2i\).
+## 4.04
+a)
+# Multiplikation: multiplicera absolutbeloppen och addera argumenten
+$ r=2\cdot3=6
+$ v=30^\circ+(-45^\circ)=-15^\circ
+= \(z_1z_2=6\left(\cos(-15^\circ)+i\sin(-15^\circ)\right)\).
+b)
+# Division: dividera absolutbeloppen och subtrahera argumenten
+$ r=\frac23
+$ v=30^\circ-(-45^\circ)=75^\circ
+= \(\frac{z_1}{z_2}=\frac23\left(\cos75^\circ+i\sin75^\circ\right)\).
+## 4.09
+a)
+# Multiplikation: multiplicera absolutbeloppen och addera argumenten
+$ r=2\cdot3=6
+$ v=\frac{\pi}{6}+\frac{\pi}{4}=\frac{5\pi}{12}
+b)
+# Division: dividera absolutbeloppen och subtrahera argumenten
+$ r=\frac82=4
+$ v=\frac{5\pi}{6}-\frac{\pi}{3}=\frac{\pi}{2}
+c)
+# Multiplikation: multiplicera absolutbeloppen och addera argumenten
+$ r=5\cdot2=10
+$ v=\frac{7\pi}{6}+\frac{5\pi}{6}=2\pi
+Argumentet \(2\pi\) ger samma riktning som 0.
+d)
+# Division: dividera absolutbeloppen och subtrahera argumenten
+$ r=\frac63=2
+$ v=\frac{3\pi}{2}-\frac{\pi}{2}=\pi
+## 4.20
+# Multiplikation: multiplicera absolutbeloppen och addera argumenten
+$ r=2\cdot3=6
+$ v=\frac{\pi}{6}-\frac{\pi}{4}=-\frac{\pi}{12}
+# Division: dividera absolutbeloppen och subtrahera argumenten
+$ r=\frac23
+$ v=\frac{\pi}{6}-\left(-\frac{\pi}{4}\right)=\frac{5\pi}{12}
+## 4.51
+a)
+# Multiplikation: multiplicera absolutbeloppen och addera argumenten
+$ r=3\cdot2=6
+$ v=\frac{\pi}{6}+\frac{\pi}{3}=\frac{\pi}{2}
+# Skriv om till rektangulär form
+$ 6\left(\cos\frac{\pi}{2}+i\sin\frac{\pi}{2}\right)=6(0+i)=6i
+b)
+# Division: dividera absolutbeloppen och subtrahera argumenten
+$ r=\frac32
+$ v=\frac{\pi}{6}-\frac{\pi}{3}=-\frac{\pi}{6}
+Lägg till ett helt varv för att få ett positivt argument.
+$ -\frac{\pi}{6}+2\pi=\frac{11\pi}{6}
+## 4.61
+a)
+# Multiplikation: multiplicera absolutbeloppen och addera argumenten
+$ r=2\cdot4=8
+$ v=\frac{\pi}{3}+\frac{\pi}{4}=\frac{7\pi}{12}
+b)
+# Division: dividera absolutbeloppen och subtrahera argumenten
+$ r=\frac{10}{2}=5
+$ v=\frac{7\pi}{6}-\frac{\pi}{2}=\frac{2\pi}{3}
+c)
+# Multiplikation: multiplicera absolutbeloppen och addera argumenten
+$ r=5\cdot2=10
+$ v=\frac{7\pi}{4}+\frac{3\pi}{4}=\frac{5\pi}{2}
+Dra ifrån ett helt varv.
+$ \frac{5\pi}{2}-2\pi=\frac{\pi}{2}
+## 4.76
+# Multiplikation: multiplicera absolutbeloppen och addera argumenten
+$ r=3\cdot2=6
+$ v=20^\circ+70^\circ=90^\circ
+# Division: dividera absolutbeloppen och subtrahera argumenten
+$ r=\frac32
+$ v=20^\circ-70^\circ=-50^\circ
+= \(z_1z_2=6\left(\cos90^\circ+i\sin90^\circ\right)\) och \(\frac{z_1}{z_2}=\frac32\left(\cos(-50^\circ)+i\sin(-50^\circ)\right)\).
+## 4.117
+? Vad händer med absolutbeloppen och argumenten vid multiplikation och division? I c) är \(z_2^3=z_2\cdot z_2\cdot z_2\).
+a)
+# Multiplikation: multiplicera absolutbeloppen och addera argumenten
+$ r=4\cdot2=8
+$ v=\frac{\pi}{6}+\frac{\pi}{3}=\frac{\pi}{2}
+= \(z_1z_2=8e^{i\pi/2}\).
+b)
+# Division: dividera absolutbeloppen och subtrahera argumenten
+$ r=\frac42=2
+$ v=\frac{\pi}{6}-\frac{\pi}{3}=-\frac{\pi}{6}
+= \(\frac{z_1}{z_2}=2e^{-i\pi/6}\).
+c)
+# Använd de Moivres formel
+$ z_2^3=2^3e^{i\cdot3\cdot\pi/3}=8e^{i\pi}
+= \(z_2^3=8e^{i\pi}=-8\).
+## 4.430
+? Vad händer med absolutbeloppen vid multiplikation? Vad händer med exponenterna?
+# Multiplikation: multiplicera absolutbeloppen och addera argumenten
+$ r=2\cdot3=6
+$ v=\frac{\pi}{6}-\frac{\pi}{4}=-\frac{\pi}{12}
+= \(6e^{-i\pi/12}\).
+## 4.200
+a)
+# Multiplikation: multiplicera absolutbeloppen och addera argumenten
+$ r=2\cdot3=6
+$ v=\frac{\pi}{12}+\frac{\pi}{4}=\frac{\pi}{3}
+= \(6\left(\cos\frac{\pi}{3}+i\sin\frac{\pi}{3}\right)\).
+b)
+# Multiplikation: multiplicera absolutbeloppen och addera argumenten
+$ r=5\cdot2=10
+$ v=\frac{2\pi}{3}+\frac{\pi}{6}=\frac{5\pi}{6}
+= \(10\left(\cos\frac{5\pi}{6}+i\sin\frac{5\pi}{6}\right)\).
+c)
+# Multiplikation: multiplicera absolutbeloppen och addera argumenten
+$ r=4\cdot3=12
+$ v=\pi+\frac{\pi}{3}=\frac{4\pi}{3}
+= \(12\left(\cos\frac{4\pi}{3}+i\sin\frac{4\pi}{3}\right)\).
+## 4.201
+a)
+# Division: dividera absolutbeloppen och subtrahera argumenten
+$ r=\frac82=4
+$ v=\frac{3\pi}{4}-\frac{\pi}{4}=\frac{\pi}{2}
+b)
+# Division: dividera absolutbeloppen och subtrahera argumenten
+$ r=\frac{12}{3}=4
+$ v=\frac{7\pi}{4}-\frac{\pi}{4}=\frac{3\pi}{2}
+c)
+# Division: dividera absolutbeloppen och subtrahera argumenten
+$ r=\frac{10}{5}=2
+$ v=\frac{3\pi}{2}-\pi=\frac{\pi}{2}
+## 4.253
+? Vad händer med absolutbeloppen vid multiplikation? Vad händer med argumenten?
+# Multiplikation: multiplicera absolutbeloppen och addera argumenten
+$ r=5\cdot3=15
+$ v=\frac{\pi}{4}+\frac{2\pi}{3}=\frac{11\pi}{12}
+= \(15\left(\cos\frac{11\pi}{12}+i\sin\frac{11\pi}{12}\right)\).
+## 4.254
+? Vad händer med absolutbeloppen vid division? Vad händer med argumenten?
+# Division: dividera absolutbeloppen och subtrahera argumenten
+$ r=\frac42=2
+$ v=\frac{2\pi}{3}-\frac{\pi}{6}=\frac{\pi}{2}
+## 4.255
+? Vad händer med absolutbeloppen vid multiplikation? Vad händer med exponenterna?
+# Multiplikation: multiplicera absolutbeloppen och addera argumenten
+$ r=3\cdot2=6
+$ v=\frac{\pi}{4}+\frac{\pi}{3}=\frac{7\pi}{12}
+## 4.431
+? Åt vilka håll från origo pekar två tal vars argument skiljer sig med \(\pi\)?
+# Skillnaden \(\pi\) i argument är ett halvt varv
+Talen ligger åt rakt motsatta håll från origo.
+# Lika absolutbelopp ger samma avstånd till origo
+Punkterna är alltså varandras spegelbilder i origo.
+$ z\cdot(\cos\pi+i\sin\pi)=-z
+= Talen är motsatta tal. Om det ena är \(z\) är det andra \(-z\).
+## 4.256
+? Vad händer med absolutbeloppen vid division? Vad händer med exponenterna?
+# Division: dividera absolutbeloppen och subtrahera argumenten
+$ r=\frac{12}{4}=3
+$ v=\frac{3\pi}{4}-\frac{\pi}{12}=\frac{2\pi}{3}
+= \(3\left(\cos\frac{2\pi}{3}+i\sin\frac{2\pi}{3}\right)\).
+## 4.257
+? Vad händer med absolutbeloppen vid multiplikation? Vad händer med argumenten?
+# Multiplikation: multiplicera absolutbeloppen och addera argumenten
+$ r=5\cdot2=10
+$ v=\pi+\frac{\pi}{2}=\frac{3\pi}{2}
+## 4.258
+? Vad händer med absolutbeloppen vid division? Vad händer med exponenterna?
+# Division: dividera absolutbeloppen och subtrahera argumenten
+$ r=\frac63=2
+$ v=\frac{7\pi}{6}-\frac{\pi}{6}=\pi
+## 4.276
+? Vad händer med absolutbeloppen vid multiplikation? Vad händer med exponenterna?
+# Multiplikation: multiplicera absolutbeloppen och addera argumenten
+$ r=4\cdot3=12
+$ v=\frac{\pi}{3}-\frac{\pi}{6}=\frac{\pi}{6}
+## 4.296
+a)
+# Multiplikation: multiplicera absolutbeloppen och addera argumenten
+$ r=2\cdot3=6
+$ v=\frac{\pi}{3}+\frac{\pi}{6}=\frac{\pi}{2}
+= \(6\left(\cos\frac{\pi}{2}+i\sin\frac{\pi}{2}\right)\).
+b)
+# Division: dividera absolutbeloppen och subtrahera argumenten
+$ r=\frac93=3
+$ v=\pi-\frac{\pi}{4}=\frac{3\pi}{4}
+= \(3\left(\cos\frac{3\pi}{4}+i\sin\frac{3\pi}{4}\right)\).
+c)
+# Multiplikation: multiplicera absolutbeloppen och addera argumenten
+$ r=5\cdot2=10
+$ v=\frac{\pi}{4}+\frac{\pi}{2}=\frac{3\pi}{4}
+= \(10e^{i3\pi/4}\).
+d)
+# Division: dividera absolutbeloppen och subtrahera argumenten
+$ r=\frac93=3
+$ v=\frac{5\pi}{6}-\frac{\pi}{6}=\frac{2\pi}{3}
+= \(3e^{i2\pi/3}\).
+## 4.310
+? Vad händer med absolutbeloppen vid division? Vad händer med argumenten?
+# Division: dividera absolutbeloppen och subtrahera argumenten
+$ r=\frac63=2
+$ v=\frac{5\pi}{6}-\frac{\pi}{6}=\frac{2\pi}{3}
+## 4.508
+# Multiplikation: multiplicera absolutbeloppen och addera argumenten
+Avståndet till origo fördubblas, så \(|w|=2\). Vridningen är \(60^\circ\) moturs, så \(\arg w=60^\circ\).
+# Skriv om till formen \(a+bi\)
+$ w=2(\cos60^\circ+i\sin60^\circ)
+$ w=2\left(\frac12+\frac{\sqrt3}{2}i\right)=1+\sqrt3\,i
+= \(w=1+\sqrt3\,i\).
+## 4.524
+# Multiplikation: multiplicera absolutbeloppen och addera argumenten
+$ zw=8(\cos110^\circ+i\sin110^\circ)
+$ \operatorname{Re}(zw)=8\cos110^\circ\approx-2,736
+# Division: dividera absolutbeloppen och subtrahera argumenten
+$ \frac wz=2(\cos30^\circ+i\sin30^\circ)
+$ \frac wz=2\left(\frac{\sqrt3}{2}+\frac12i\right)=\sqrt3+i
+= \(\operatorname{Re}(zw)\approx-2,736\) och \(\frac wz=\sqrt3+i\).

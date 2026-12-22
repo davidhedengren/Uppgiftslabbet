@@ -1,0 +1,290 @@
+## 2.14
+? Var är derivatan 0, och vilket tecken har den på var sida? Vilken av termerna \(\ln x\) och \(\frac x2\) bestämmer nära 0 och för stora \(x\)?
+# Derivera och sätt derivatan lika med 0
+$ f'(x)=\frac1x-\frac12=0
+$ x=2
+# Undersök derivatans tecken
+Derivatan är positiv för \(0\lt x\lt2\) och negativ för \(x\gt2\), så \(x=2\) ger ett maximum.
+$ f(2)=\ln2-1\approx-0,307
+# Undersök vad som händer nära 0
+När \(x\to0^+\) går \(\ln x\) mot \(-\infty\) och \(\frac x2\) mot 0. Därför går \(f(x)\) mot \(-\infty\).
+# Undersök vad som händer för stora \(x\)
+Termen \(\frac x2\) växer snabbare än \(\ln x\). Därför går \(f(x)\) mot \(-\infty\) även när \(x\to\infty\).
+# Skissa grafen
+Grafen stiger till maximipunkten och sjunker sedan. Maximivärdet är negativt, så hela grafen ligger under \(x\)-axeln.
+[F]
+## 2.264
+? För vilket \(x\) blir nämnaren 0? Var är derivatan 0? Vilken ekvation ger nollställena i c)?
+a)
+# Lodrät asymptot: nämnaren är 0 men inte täljaren
+$ x+1=0
+$ x=-1
+# Sned asymptot: bråktermen går mot 0 när \(|x|\) är stort
+$ \frac{4}{x+1}\to0
+Grafen närmar sig linjen \(y=2x-1\).
+= \(x=-1\) och \(y=2x-1\).
+b)
+# Derivera och sätt derivatan lika med 0
+$ f'(x)=2-\frac{4}{(x+1)^2}=0
+$ (x+1)^2=2
+$ x=-1\pm\sqrt2
+# Undersök derivatans tecken
+Derivatan är positiv när \((x+1)^2\gt2\) och negativ när \((x+1)^2\lt2\). Den byter från plus till minus i \(-1-\sqrt2\) och från minus till plus i \(-1+\sqrt2\).
+# Bestäm \(y\)-koordinaterna
+$ f(-1-\sqrt2)=-3-2\sqrt2-\frac{4}{\sqrt2}=-3-4\sqrt2\approx-8,657
+$ f(-1+\sqrt2)=-3+2\sqrt2+\frac{4}{\sqrt2}=-3+4\sqrt2\approx2,657
+[F]
+= Maximipunkten är cirka \((-2,414;\ -8,657)\) och minimipunkten är cirka \((0,414;\ 2,657)\).
+c)
+# Sätt \(f(x)=0\) och multiplicera med \(x+1\)
+$ (2x-1)(x+1)+4=0
+$ 2x^2+x+3=0
+$ x^2+\frac x2+\frac32=0
+# Använd pq-formeln
+$ x=-\frac14\pm\sqrt{\frac{1}{16}-\frac32}
+Uttrycket under rottecknet är negativt, så ekvationen saknar reella lösningar.
+= Nej, grafen skär inte \(x\)-axeln.
+## 2.265
+? För vilket \(x\) blir nämnaren 0? Var byter derivatan tecken? I c) kan du rita grafen och linjen i ett digitalt verktyg.
+a)
+# Lodrät asymptot: nämnaren är 0
+$ x-1=0
+$ x=1
+När \(x\) närmar sig 1 från höger växer \(\frac{2}{x-1}\) snabbare än \(\ln(x-1)\) minskar. Därför går \(f(x)\) mot \(\infty\).
+= \(x=1\).
+b)
+# Derivera och sätt derivatan lika med 0
+$ f'(x)=\frac{1}{x-1}-\frac{2}{(x-1)^2}=\frac{x-3}{(x-1)^2}=0
+$ x=3
+# Undersök derivatans tecken
+Derivatan är negativ för \(1\lt x\lt3\) och positiv för \(x\gt3\), så \(x=3\) ger det minsta värdet.
+$ f(3)=\ln2+1\approx1,693
+= Minsta värdet är \(\ln2+1\approx1,693\).
+c)
+# Sätt \(f(x)=2\)
+$ \ln(x-1)+\frac{2}{x-1}=2
+# Bestäm skärningspunkterna med ett digitalt verktyg
+Rita \(y=f(x)\) och \(y=2\). Graferna skär varandra i \(x=2\) och \(x\approx5,922\).
+[F]
+# Kontrollera den exakta lösningen
+$ f(2)=\ln1+\frac21=2
+= \(x=2\) och \(x\approx5,922\).
+## 2.103
+? Vilket värde har \(\ln1\)? Vad händer nära \(x=0\), och vilket tecken har derivatan för \(x\gt0\)?
+# En punkt på grafen: \(\ln1=0\)
+Grafen går genom \((1, 0)\).
+# Lodrät asymptot: \(\ln x\to-\infty\) när \(x\to0^+\)
+Linjen \(x=0\) är asymptot.
+# Derivatans tecken visar att funktionen växer
+$ f'(x)=\frac1x\gt0\qquad\text{för }x\gt0
+[G 2.103]
+= Punkten \((1, 0)\), asymptoten \(x=0\) och att funktionen är växande.
+## 2.486
+? Vilket tecken har andraderivatan? Vad säger det om hur tangentens lutning förändras?
+# Derivera två gånger
+$ f'(x)=\frac1x=x^{-1}
+$ f''(x)=-x^{-2}=-\frac{1}{x^2}
+# Grafen är konkav nedåt där \(f''(x)\lt0\)
+Andraderivatan är negativ för alla \(x\gt0\). Tangentens lutning minskar alltså hela tiden.
+## 2.266
+? Var är derivatan 0? I b) kan du rita grafen och en vågrät linje i ett digitalt verktyg.
+a)
+# Derivera och sätt derivatan lika med 0
+$ f'(x)=-e^{-x}+0,5=0
+$ e^{-x}=\frac12
+$ x=\ln2\approx0,693
+# Undersök derivatans tecken
+Derivatan är negativ för \(x\lt\ln2\) och positiv för \(x\gt\ln2\), så punkten är en minimipunkt.
+# Bestäm \(y\)-koordinaten
+$ f(\ln2)=\frac12+\frac{\ln2}{2}\approx0,847
+= Cirka \((0,693;\ 0,847)\).
+b)
+# Sätt \(f(x)=1\)
+$ e^{-x}+0,5x=1
+# Bestäm skärningspunkterna med ett digitalt verktyg
+Rita \(y=f(x)\) och \(y=1\). Graferna skär varandra i \(x=0\) och \(x\approx1,594\).
+[F]
+# Kontrollera den exakta lösningen
+$ f(0)=e^0+0=1
+Funktionen avtar fram till minimipunkten och växer sedan, så det finns inga fler lösningar.
+= \(x=0\) och \(x\approx1,594\).
+## 2.267
+? Dividera täljaren med nämnaren. Då blir både asymptoterna och derivatan enklare att bestämma.
+# Dividera täljaren med nämnaren
+$ x^2+1=(x-2)(x+2)+5
+$ f(x)=x+2+\frac{5}{x-2}
+a)
+# Lodrät asymptot: nämnaren är 0 men inte täljaren
+$ x-2=0
+$ x=2
+# Sned asymptot: bråktermen går mot 0 när \(|x|\) är stort
+$ \frac{5}{x-2}\to0
+Grafen närmar sig linjen \(y=x+2\).
+= \(x=2\) och \(y=x+2\).
+b)
+# Derivera och sätt derivatan lika med 0
+$ f'(x)=1-\frac{5}{(x-2)^2}=0
+$ (x-2)^2=5
+$ x=2\pm\sqrt5
+# Undersök derivatans tecken
+Derivatan byter från plus till minus i \(2-\sqrt5\) och från minus till plus i \(2+\sqrt5\).
+# Bestäm \(y\)-koordinaterna
+$ f(2-\sqrt5)=4-\sqrt5-\frac{5}{\sqrt5}=4-2\sqrt5\approx-0,472
+$ f(2+\sqrt5)=4+\sqrt5+\frac{5}{\sqrt5}=4+2\sqrt5\approx8,472
+[F]
+= Maximipunkten är cirka \((-0,236;\ -0,472)\) och minimipunkten är cirka \((4,236;\ 8,472)\).
+## 2.268
+? Var är derivatan 0 på den högra grenen? I b) får du en polynomekvation om du multiplicerar med nämnaren.
+a)
+# Derivera och sätt derivatan lika med 0
+$ f'(x)=3-\frac{4}{(x-1)^3}=0
+$ (x-1)^3=\frac43
+$ x=1+\sqrt[3]{\frac43}\approx2,101
+# Undersök derivatans tecken
+För \(x\gt1\) är derivatan negativ före nollstället och positiv efter det. Punkten ger alltså grenens minsta värde.
+# Sätt in det oavrundade \(x\)-värdet i \(f(x)\)
+$ f(x)\approx9,953
+= Minsta värdet är cirka 9,953.
+b)
+# Sätt \(f(x)=10\) och multiplicera med \((x-1)^2\)
+$ (3x-8)(x-1)^2+2=0
+$ 3x^3-14x^2+19x-6=0
+# Pröva \(x=2\) och dela upp i faktorer
+$ 3\cdot2^3-14\cdot2^2+19\cdot2-6=0
+$ (x-2)(3x^2-8x+3)=0
+# Lös \(3x^2-8x+3=0\) med pq-formeln
+$ x^2-\frac83x+1=0
+$ x=\frac43\pm\sqrt{\frac{16}{9}-1}=\frac{4\pm\sqrt7}{3}
+[F]
+= \(x\approx0,451\), \(x=2\) och \(x\approx2,215\).
+## 2.407
+? Undersök vad som händer med \(\ln x\) när \(x\) närmar sig 0 från höger.
+# Lodrät asymptot: \(\ln x\to-\infty\) när \(x\to0^+\)
+Grafen närmar sig \(y\)-axeln, alltså linjen \(x=0\).
+## 2.487
+? Exponentialfaktorn kan aldrig bli 0. Vilken faktor i derivatan kan bli det?
+# Kedjeregeln: \(\left(e^u\right)'=e^u\cdot u'\)
+$ f'(x)=-2xe^{-x^2}
+# Bestäm derivatans nollställe
+Eftersom \(e^{-x^2}\gt0\) är derivatan 0 bara när \(-2x=0\).
+$ x=0
+# Undersök derivatans tecken
+% f x: + 0 -
+Funktionen växer ända fram till \(x=0\) och avtar sedan. Därför är punkten en global maximipunkt.
+[G 2.487]
+## 2.408
+? Skriv \(e^{-x}\) som ett bråk. Vad händer när \(x\) växer?
+# Skriv om med \(a^{-x}=\frac{1}{a^x}\)
+$ e^{-x}=\frac{1}{e^x}
+# Vågrät asymptot: nämnaren växer men täljaren är 1
+$ \frac{1}{e^x}\to0
+Grafen närmar sig linjen \(y=0\).
+## 2.420
+? Vilket värde har \(f(x)\) där grafen skär \(x\)-axeln?
+# Sätt \(f(x)=0\)
+$ e^x-3=0
+$ e^x=3
+# Ta den naturliga logaritmen av båda leden
+$ x=\ln3\approx1,10
+= \(x\)-koordinaten är \(\ln3\approx1,10\).
+## 2.421
+? Vilket värde har \(f(x)\) på \(x\)-axeln? Vilket tal har den naturliga logaritmen 0?
+# Sätt \(f(x)=0\)
+$ \ln(x-2)=0
+# Använd att \(\ln1=0\)
+$ x-2=1
+$ x=3
+## 2.422
+? För vilket \(x\) blir nämnaren 0?
+# Lodrät asymptot: nämnaren är 0 men inte täljaren
+$ x-4=0
+$ x=4
+## 2.488
+? Derivera med produktregeln. Var byter derivatan tecken?
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ f'(x)=1\cdot e^{-x}+x\cdot(-e^{-x})=(1-x)e^{-x}
+# Bestäm derivatans nollställe
+Eftersom \(e^{-x}\gt0\) är derivatan 0 bara när \(1-x=0\).
+$ x=1
+# Undersök derivatans tecken
+Derivatan är positiv för \(0\le x\lt1\) och negativ för \(x\gt1\). Därför är maximivärdet också det största värdet.
+$ f(1)=1\cdot e^{-1}=\frac1e
+[G 2.488]
+## 2.571
+? Derivera med produktregeln. Vad är \(x\) om \(\ln x=-1\)?
+# Produktregeln: \((uv)'=u'v+uv'\)
+$ f'(x)=1\cdot\ln x+x\cdot\frac1x=\ln x+1
+# Bestäm derivatans nollställe
+$ \ln x=-1
+$ x=e^{-1}=\frac1e
+# Undersök derivatans tecken
+Derivatan är negativ för \(0\lt x\lt\frac1e\) och positiv för \(x\gt\frac1e\), så punkten ger det minsta värdet.
+$ f\left(\frac1e\right)=\frac1e\cdot(-1)=-\frac1e\approx-0,368
+[G 2.571]
+= Minsta värdet är \(-\frac1e\) och antas för \(x=\frac1e\).
+## 2.582
+? Derivera med kvotregeln och bryt ut \(e^x\).
+# Kvotregeln: \(\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\)
+$ f'(x)=\frac{e^x\cdot x-e^x\cdot1}{x^2}=\frac{e^x(x-1)}{x^2}
+# Bestäm derivatans nollställe
+Eftersom \(e^x\gt0\) är derivatan 0 bara när \(x-1=0\).
+$ x=1
+# Undersök derivatans tecken
+Derivatan är negativ för \(0\lt x\lt1\) och positiv för \(x\gt1\), så punkten ger det minsta värdet.
+$ f(1)=\frac{e^1}{1}=e\approx2,718
+[G 2.582]
+= Minsta värdet är \(e\) och antas för \(x=1\).
+## 2.629
+? Är funktionen definierad för negativa \(x\)? Kan den bli negativ?
+# Läs av grafens egenskaper
+Grafen finns även för negativa \(x\), är aldrig negativ, rör \(x\)-axeln i origo och går mot 0 när \(x\) växer.
+# Uteslut funktioner som inte passar
+\(\frac{\ln x}{x}\) är inte definierad för negativa \(x\). \(xe^{-x}\) är negativ för \(x\lt0\). \(e^{-x^2}\) är 1 i origo, inte 0.
+# Kontrollera \(f(x)=x^2e^{-x}\)
+Båda faktorerna är positiva eller 0, \(f(0)=0\), och \(e^{-x}\) går mot 0 snabbare än \(x^2\) växer.
+## 2.630
+? Vad närmar sig temperaturen när \(t\) blir stort? Vad är \(T(0)\)?
+# Vågrät asymptot: \(e^{-0,1t}\) går mot 0 när \(t\to\infty\)
+Temperaturen närmar sig \(c\). Grafen närmar sig 20 °C, så \(c=20\). Det är rummets temperatur.
+# Sätt in \(t=0\)
+$ T(0)=c+a=80
+$ a=80-20=60
+## 2.631
+? Ordna funktionstyperna logaritm, potens och exponentialfunktion efter hur snabbt de växer.
+# Exponentialfunktioner växer till slut snabbast
+En exponentialfunktion med bas större än 1 går om varje potensfunktion, och potensfunktioner går om logaritmer.
+# Jämför \(2^x\) och \(x^{10}\)
+För \(x=10\) är \(x^{10}\) störst, men från \(x\approx58,8\) är \(2^x\) störst. Skillnaden växer sedan snabbt.
+## 2.632
+? Sätt in \(-x\) i stället för \(x\). Blir funktionen oförändrad?
+# Grafen är symmetrisk kring \(y\)-axeln om \(f(-x)=f(x)\)
+$ f(-x)=e^{-(-x)^2}=e^{-x^2}=f(x)
+## 2.633
+? Vad händer med \(e^{-x}\) när \(x\) blir mycket stort respektive mycket negativt?
+# Låt \(x\to\infty\)
+$ e^{-x}\to0
+$ f(x)\to\frac{10}{1+0}=10
+# Låt \(x\to-\infty\)
+Då växer \(e^{-x}\) obegränsat, så nämnaren blir mycket stor.
+$ f(x)\to0
+= Asymptoterna är \(y=0\) och \(y=10\).
+## 2.634
+? För vilket tal är den naturliga logaritmen lika med 0?
+# Använd att \(\ln1=0\) där grafen skär \(x\)-axeln
+$ a-x=1
+# Läs av skärningspunkten: \(x=2\)
+$ a-2=1
+$ a=3
+Det stämmer med figuren. Den lodräta asymptoten är \(x=3\), där \(a-x=0\).
+## 2.635
+? Om \(f(-x)=-f(x)\), vilken punkt på grafen hör då ihop med punkten \((a, b)\)?
+# Sätt in \(-x\) i funktionen
+$ f(-x)=\frac{-x}{(-x)^2+1}=-\frac{x}{x^2+1}=-f(x)
+# Grafen är symmetrisk kring origo
+Punkten \((1;\ 0,5)\) speglas i origo till \((-1;\ -0,5)\). Maximipunkten blir då en minimipunkt.
+## 2.636
+? Var på grafen ser du lösningarna till ekvationen?
+# Lösningarna är skärningspunkternas \(x\)-koordinater
+Kurvan \(y=e^x\) och linjen \(y=x+2\) skär varandra i \(x\approx-1,84\) och \(x\approx1,15\).
+# Kontrollera att det inte finns fler
+Långt till vänster är \(e^x\) nära 0 medan linjen går mot \(-\infty\). Till höger växer \(e^x\) snabbare än linjen.

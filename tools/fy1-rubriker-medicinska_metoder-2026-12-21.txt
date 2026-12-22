@@ -1,0 +1,323 @@
+## 9.3
+? Hur många halveringstider ryms i 24 dygn?
+?a Hur många gånger halveras aktiviteten på 24 dygn?
+?b Hur många gånger ryms halveringstiden i 24 dygn?
+?c Vad händer om ämnet sönderfaller mycket snabbt? Vad händer om det sönderfaller mycket långsamt?
+a)
+# Antal halveringstider: \(n=\frac{t}{T_{1/2}}\)
+$ n=\frac{24}{8,0}=3
+# Aktivitet: \(A=A_0\cdot\left(\frac{1}{2}\right)^n\)
+$ A=400\cdot\left(\frac{1}{2}\right)^3=50~MBq
+b)
+# Antal halveringstider: \(n=\frac{t}{T_{1/2}}\)
+$ n=\frac{24}{8,0}=3
+c)
+# Kärnorna sönderfaller och blir färre
+Inget nytt jod tillförs. När det finns färre radioaktiva kärnor kvar minskar aktiviteten.
+# Halveringstiden avgör hur snabbt det går
+Med några dygns halveringstid hinner ämnet samlas i organet och ge effekt där. Efter några veckor är aktiviteten låg, så patienten bestrålas inte i onödan.
+
+## 9.12
+? Hur stor rörelseenergi får en elektron som accelereras genom 60 kV?
+?a Vad betyder en elektronvolt?
+?b Hur beror våglängden på fotonens energi? Skriv energin i joule.
+?c Vart tar elektronens rörelseenergi vägen när den bromsas in?
+a)
+# Elektronens rörelseenergi: \(E_k=eU\)
+En elektron som accelereras genom 1 V får energin 1 eV. Genom 60 kV får den 60 keV. En foton kan som mest få hela den energin.
+b)
+# Elektronvolt: \(1\ \mathrm{eV}=1,602\cdot10^{-19}\ \mathrm J\)
+$ E=60\cdot10^3\cdot1,602\cdot10^{-19}\approx9,612\cdot10^{-15}~J
+# Fotonens energi: \(E=\frac{hc}{\lambda}\), lös ut \(\lambda\)
+Den största energin ger den kortaste våglängden.
+$ \lambda=\frac{hc}{E}=\frac{6,63\cdot10^{-34}\cdot3,00\cdot10^8}{9,612\cdot10^{-15}}\approx2,07\cdot10^{-11}~m
+c)
+# Energin bevaras
+När elektronen bromsas in kan den högst avge all sin rörelseenergi. En foton kan därför aldrig få mer energi än elektronen hade.
+
+## 9.28
+? Två processer minskar mängden samtidigt. Vad händer med halveringstiden?
+?a Lägg ihop de två inverterade halveringstiderna och invertera sedan summan.
+?b Hur många effektiva halveringstider är 30 dygn?
+?c Jämför två processer som pågår samtidigt med bara en av dem.
+a)
+# Sönderfallskonstanterna läggs ihop: \(\lambda_{\text{eff}}=\lambda_{\text{fys}}+\lambda_{\text{bio}}\)
+Båda processerna minskar mängden, och de påverkar inte varandra. För varje process gäller \(\lambda=\frac{\ln2}{T}\).
+$ \frac{\ln2}{T_{\text{eff}}}=\frac{\ln2}{T_{\text{fys}}}+\frac{\ln2}{T_{\text{bio}}}
+# Dela med \(\ln2\): \(\frac{1}{T_{\text{eff}}}=\frac{1}{T_{\text{fys}}}+\frac{1}{T_{\text{bio}}}\)
+$ \frac{1}{T_{\text{eff}}}=\frac{1}{8,0}+\frac{1}{80}=\frac{11}{80}
+$ T_{\text{eff}}=\frac{80}{11}\approx7,27~dygn
+b)
+# Andelen som är kvar: \(\left(\frac{1}{2}\right)^n\), där \(n=\frac{t}{T_{\text{eff}}}\)
+$ n=\frac{30}{7,27}\approx4,126
+$ \left(\frac{1}{2}\right)^{4,126}\approx0,0573
+c)
+# Två processer går snabbare än en
+Både sönderfallet och utsöndringen tar bort jod. Mängden minskar därför snabbare än den skulle göra med bara en av processerna, och halveringstiden blir kortare.
+
+## 9.56
+? Hur många minuter går från 09:00 till 12:30?
+?a Hur många minuter går från 09:00 till 12:30? Hur många halveringstider är det?
+?b Vad händer med aktiviteten under resan?
+?c Tänk både på transporten och på tiden efter undersökningen.
+a)
+# Antal halveringstider: \(n=\frac{t}{T_{1/2}}\)
+Från 09:00 till 12:30 går 210 minuter.
+$ n=\frac{210}{110}\approx1,909
+# Aktivitet: \(A=A_0\cdot\left(\frac{1}{2}\right)^n\)
+$ A=20\cdot\left(\frac{1}{2}\right)^{1,909}\approx5,33~GBq
+b)
+# Aktiviteten minskar under transporten
+Efter 110 minuter är bara hälften kvar, och efter 220 minuter bara en fjärdedel. Efter en lång resa finns det kanske inte nog kvar för undersökningen.
+c)
+# Fördel: aktiviteten räcker längre
+Med tio dygns halveringstid minskar aktiviteten nästan inte alls under transporten.
+# Nackdel: patienten bestrålas längre
+Ämnet fortsätter att sönderfalla i kroppen långt efter att undersökningen är klar.
+
+## 9.92
+? Vad betyder enheten gray?
+?a Hur mycket energi tar varje kilogram upp när dosen är 2,0 Gy?
+?b Hur mycket energi krävs för att värma ett kilogram vävnad 1 K?
+?c Jämför var dosen koncentreras och vad pauserna gör möjligt.
+a)
+# Absorberad dos: \(D=\frac{E}{m}\), lös ut \(E\)
+$ E=2,0\cdot0,15=0,30~J
+b)
+# Energi vid temperaturändring: \(E=cm\Delta T\), lös ut \(\Delta T\)
+$ \Delta T=\frac{0,30}{4 180\cdot0,15}\approx4,8\cdot10^{-4}~K
+Ökningen är alldeles för liten för att märkas. Strålningen verkar genom att skada cellernas DNA, inte genom att värma.
+c)
+# Strålningen riktas mot tumören
+Tumören får hög dos, medan resten av kroppen får låg dos eller ingen alls.
+# Pauser mellan behandlingarna
+Friska celler hinner reparera en del av skadorna innan nästa behandling.
+
+## 9.296
+? Hur många halveringstider ryms på ett dygn?
+# Antal halveringstider: \(n=\frac{t}{T_{1/2}}\)
+$ n=\frac{24}{6,0}=4
+# Aktivitet: \(A=A_0\cdot\left(\frac{1}{2}\right)^n\)
+$ A=800\cdot\left(\frac{1}{2}\right)^4=50~MBq
+= 50 MBq.
+
+## 9.297
+? Strålningen ska mätas utanför patienten.
+# Gammastrålning når ut ur kroppen
+Alfa- och betastrålning stoppas till stor del i vävnaden. Gammastrålningen går däremot igenom kroppen och kan registreras av en kamera. Då syns det var spårämnet finns.
+
+## 9.298
+? Hur många fotoner bildas?
+# Den totala energin: \(E=2E_{\text{foton}}\)
+$ E=2\cdot511=1 022~keV
+= 1 022 keV.
+
+## 9.299
+? Vad händer med aktiviteten efter några halveringstider?
+# Kort halveringstid ger snabb minskning
+När undersökningen är klar ska strålningen upphöra så snabbt som möjligt. Efter ett dygn är nästan allt borta om halveringstiden är några timmar.
+
+## 9.300
+? Hur många halveringstider tar transporten?
+# Antal halveringstider: \(n=\frac{t}{T_{1/2}}\)
+$ n=\frac{330}{110}=3
+# Andelen som är kvar: \(\left(\frac{1}{2}\right)^n\)
+$ \left(\frac{1}{2}\right)^3=0,125
+= 12,5 %.
+
+## 9.301
+? Var läggs doserna från de olika strålarna ihop?
+# Strålarna möts i tumören
+Där läggs dosen från alla strålar ihop. Den friska vävnaden på vägen träffas bara av en eller några få strålar och får mycket lägre dos.
+
+## 9.302
+? Hur många halveringstider är 20 dygn?
+# Antal halveringstider: \(n=\frac{t}{T_{1/2}}\)
+$ n=\frac{20}{8,0}=2,5
+# Aktivitet: \(A=A_0\cdot\left(\frac{1}{2}\right)^n\)
+$ A=500\cdot\left(\frac{1}{2}\right)^{2,5}\approx88~MBq
+= 88 MBq.
+
+## 9.303
+? Strålningen ska gå igenom mjukdelar men stoppas mer av skelettet.
+# Röntgenstrålning är elektromagnetisk strålning
+Den går lätt igenom muskler och fett. Skelettet absorberar mer av den och syns därför ljust på bilden.
+
+## 9.436
+? Var finns strålkällan i respektive bild?
+# Strålkällan finns inne i kroppen
+Ett spårämne sprids i kroppen och sänder ut strålning därifrån. En detektor utanför registrerar strålningen, som i bild B.
+# Jämför med bild A
+Där kommer strålningen från en källa utanför kroppen, som vid en röntgenundersökning.
+
+## 9.437
+? Vad ska minskningen jämföras med?
+# Minskningen
+$ 800-300=500
+# Andel: \(\frac{\text{delen}}{\text{det hela}}\)
+Jämför med antalet före.
+$ \frac{500}{800}=0,625
+
+## 9.438
+? Hur många av strålarna träffar tumören?
+# Doserna läggs ihop: \(D=n\cdot D_1\)
+Alla fyra strålarna går genom tumören.
+$ D=4\cdot0,8=3,2~Gy
+
+## 9.439
+? När är aktiviteten hälften av startvärdet?
+# Halva startaktiviteten: \(\frac{A_0}{2}\)
+$ \frac{160}{2}=80~MBq
+# Läs av i diagrammet
+Kurvan når 80 MBq efter 3 timmar. Det tar lika lång tid att gå från 80 MBq till 40 MBq.
+
+## 9.440
+? Hur stor del av startaktiviteten är kvar när partiet kommer fram?
+# Antal halveringstider: \(n=\frac{t}{T_{1/2}}\)
+$ n=\frac{220}{110}=2
+# Aktivitet: \(A=A_0\cdot\left(\frac{1}{2}\right)^n\), lös ut \(A_0\)
+En fjärdedel är kvar när partiet kommer fram.
+$ A_0=4\cdot180=720~MBq
+
+## 9.441
+? Bakgrunden bidrar även när spårämnet finns på plats.
+# Dra bort bakgrunden: \(N=N_{\text{total}}-N_{\text{bakgrund}}\)
+Båda mätningarna pågick lika länge.
+$ N=180-60=120
+= Cirka 120 pulser.
+
+## 9.442
+? Hur mycket energi får varje kilogram?
+# Absorberad dos: \(D=\frac{E}{m}\)
+$ D_A=\frac{0,002}{0,010}=0,20~Gy
+$ D_B=\frac{0,002}{0,020}=0,10~Gy
+Samma energi i halva massan ger dubbelt så stor dos.
+
+## 9.443
+? Hur många halveringstider är 2 h och 24 h för varje ämne?
+# Andelen som är kvar: \(\left(\frac{1}{2}\right)^n\), där \(n=\frac{t}{T_{1/2}}\)
+# Ämne A efter 2 h
+Sex halveringstider har gått. Det är mindre än 25 %, så A räcker inte.
+$ \left(\frac{1}{2}\right)^6\approx0,0156
+# Ämne B efter 2 h och 24 h
+Efter 2 h har en halveringstid gått, och 50 % är kvar. Efter 24 h har tolv halveringstider gått, och mindre än 1 % är kvar.
+$ \left(\frac{1}{2}\right)^{12}\approx0,000244
+# Ämne C efter 24 h
+Bara en tiondels halveringstid har gått. Det är mycket mer än 1 %, så C finns kvar för länge.
+$ \left(\frac{1}{2}\right)^{0,1}\approx0,933
+
+## 9.504
+? Hur många halveringstider är 12 h?
+# Antal halveringstider: \(n=\frac{t}{T_{1/2}}\)
+$ n=\frac{12}{6,0}=2
+# Aktivitet: \(A=A_0\cdot\left(\frac{1}{2}\right)^n\)
+$ A=800\cdot\left(\frac{1}{2}\right)^2=200~MBq
+
+## 9.505
+? Vilken vinkel har två motsatta riktningar?
+# Fotonerna rör sig åt motsatta håll
+Banorna ligger längs samma räta linje. Två detektorer mitt emot varandra registrerar fotonerna samtidigt. Då vet man att spårämnet finns någonstans på linjen mellan dem.
+
+## 9.506
+? Vad händer med strålningen när den går genom ben jämfört med muskler?
+# Skelettet absorberar mer röntgenstrålning
+Bakom skelettet når mindre strålning fram till detektorn. Där blir bilden ljus.
+
+## 9.507
+? CT är en sorts röntgenundersökning.
+# Röntgenbilder från många vinklar
+Röntgenröret roterar runt patienten. En dator räknar sedan fram snittbilder av kroppen ur alla mätningar.
+
+## 9.508
+? Hur stor dos får tumören av alla behandlingar tillsammans?
+# Doserna läggs ihop: \(D=n\cdot D_1\)
+$ D=30\cdot2,0=60~Gy
+
+## 9.509
+? Hur många gånger har aktiviteten halverats?
+# Antal halveringar
+Aktiviteten har gått från 640 MBq till 320 MBq och sedan till 160 MBq. Det är två halveringar.
+# Halveringstiden: \(T_{1/2}=\frac{t}{n}\)
+$ T_{1/2}=\frac{12}{2}=6~h
+
+## 9.510
+? Ämnet ska räcka under undersökningen men inte stråla länge efteråt.
+# Räcker under undersökningen
+Är halveringstiden några sekunder eller minuter hinner ämnet försvinna innan undersökningen är klar.
+# Försvinner snart efteråt
+Är halveringstiden många dygn bestrålas patienten i onödan. Med 6 timmar är nästan allt borta efter två dygn.
+
+## 9.511
+? Hur lång räckvidd har alfastrålning i vävnad?
+# Alfastrålning har mycket kort räckvidd
+Alfapartiklarna stoppas redan efter någon tiondels millimeter i vävnaden. De når aldrig kameran, men avger all sin energi inne i kroppen.
+
+## 9.512
+? Vad betyder enheten gray?
+# Absorberad dos: \(D=\frac{E}{m}\)
+$ D=\frac{0,30}{0,50}=0,60~Gy
+
+## 9.513
+? Hur många halveringar ger 25 %?
+# Antal halveringar
+En fjärdedel är kvar efter två halveringar.
+$ \left(\frac{1}{2}\right)^2=0,25
+# Tiden: \(t=n\cdot T_{1/2}\)
+$ t=2\cdot8,0=16~dygn
+
+## 9.550
+? Hur många timmar går från 06.00 till 15.00? Hur många halveringstider är det?
+# Antal halveringstider: \(n=\frac{t}{T_{1/2}}\)
+Från 06.00 till 15.00 går 9 timmar.
+$ n=\frac{9}{6,0}=1,5
+# Aktivitet: \(A=A_0\cdot\left(\frac{1}{2}\right)^n\)
+$ A=1 200\cdot\left(\frac{1}{2}\right)^{1,5}\approx424~MBq
+
+## 9.551
+? Lägg ihop de inverterade halveringstiderna och invertera sedan summan.
+# Effektiv halveringstid: \(\frac{1}{T_{\text{eff}}}=\frac{1}{T_{\text{fys}}}+\frac{1}{T_{\text{bio}}}\)
+$ \frac{1}{T_{\text{eff}}}=\frac{1}{6}+\frac{1}{24}=\frac{5}{24}
+$ T_{\text{eff}}=\frac{24}{5}=4,8~h
+
+## 9.552
+? Hur många minuter går från 08.00 till 11.40?
+# Antal halveringstider: \(n=\frac{t}{T_{1/2}}\)
+Från 08.00 till 11.40 går 220 minuter.
+$ n=\frac{220}{110}=2
+# Aktivitet: \(A=A_0\cdot\left(\frac{1}{2}\right)^n\)
+$ A=2,0\cdot\left(\frac{1}{2}\right)^2=0,50~GBq
+Det är 500 MBq.
+
+## 9.553
+? Hur mycket energi får varje kilogram vävnad?
+# Absorberad dos: \(D=\frac{E}{m}\)
+$ D=\frac{0,0070}{2,0}=0,0035~Gy
+# Ekvivalent dos: \(H=w\cdot D\)
+$ H=20\cdot0,0035=0,070~Sv
+Det är 70 mSv.
+
+## 9.554
+? Hur stor energi får en elektron? Hela energin kan bli en foton.
+# Elektronens rörelseenergi: \(E_k=eU\)
+$ E_k=1,602\cdot10^{-19}\cdot120\cdot10^3\approx1,922\cdot10^{-14}~J
+# Fotonens energi: \(E=\frac{hc}{\lambda}\), lös ut \(\lambda\)
+Den kortaste våglängden får den foton som tar över hela energin.
+$ \lambda=\frac{6,63\cdot10^{-34}\cdot3,00\cdot10^8}{1,922\cdot10^{-14}}\approx1,03\cdot10^{-11}~m
+Det är 10,3 pm, eftersom 1 pm är \(10^{-12}\) m.
+
+## 9.555
+? Hur stor energi har fotonen? Vilken spänning ger en elektron så stor energi?
+# Fotonens energi: \(E=\frac{hc}{\lambda}\)
+$ E=\frac{6,63\cdot10^{-34}\cdot3,00\cdot10^8}{0,050\cdot10^{-9}}=3,978\cdot10^{-15}~J
+# Elektronens rörelseenergi: \(E_k=eU\), lös ut \(U\)
+Elektronen måste ha minst lika stor energi som fotonen.
+$ U=\frac{3,978\cdot10^{-15}}{1,602\cdot10^{-19}}\approx24 800~V
+Det är 24,8 kV.
+
+## 9.556
+? Hur stor dos ska tumören få vid varje behandling?
+# Dosen vid varje behandling
+$ \frac{60}{30}=2,0~Gy
+# Tiden: \(t=\frac{\text{dos}}{\text{dos per minut}}\)
+$ t=\frac{2,0}{4,0}=0,50~min
+Det är 30 s.

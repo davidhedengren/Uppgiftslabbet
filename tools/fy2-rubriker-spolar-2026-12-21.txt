@@ -1,0 +1,478 @@
+## 3.185
+? Låt höger hands fingrar följa strömmen. Åt vilket håll pekar tummen?
+# Högerhandsregeln för en spole
+Fingrarna böjs moturs längs strömmen. Tummen pekar då mot dig, ut ur pappret.
+= Magnetfältet pekar ut ur pappret.
+## 3.186
+? Låt höger hands fingrar följa strömmen. Åt vilket håll pekar tummen?
+# Högerhandsregeln för en spole
+Fingrarna böjs medurs längs strömmen. Tummen pekar då bort från dig, in i pappret.
+= Magnetfältet pekar in i pappret.
+## 3.187
+? Låt höger hands fingrar följa strömmen. Åt vilket håll pekar tummen?
+# Högerhandsregeln för en spole
+Fingrarna böjs moturs längs strömmen. Tummen pekar då mot dig, ut ur pappret.
+= Magnetfältet pekar ut ur pappret.
+## 3.188
+? Låt höger hands fingrar följa strömmen. Åt vilket håll pekar tummen?
+# Högerhandsregeln för en spole
+Fingrarna böjs medurs längs strömmen. Tummen pekar då bort från dig, in i pappret.
+= Magnetfältet pekar in i pappret.
+## 3.189
+? Låt höger hands fingrar följa strömmen. Åt vilket håll pekar tummen?
+# Högerhandsregeln för en spole
+Fingrarna böjs moturs längs strömmen. Tummen pekar då mot dig, ut ur pappret.
+= Magnetfältet pekar ut ur pappret.
+## 3.190
+? Låt höger hands fingrar följa strömmen. Åt vilket håll pekar tummen?
+# Högerhandsregeln för en spole
+Fingrarna böjs medurs längs strömmen. Tummen pekar då bort från dig, in i pappret.
+= Magnetfältet pekar in i pappret.
+## 3.191
+? Låt höger hands fingrar följa strömmen. Åt vilket håll pekar tummen?
+# Högerhandsregeln för en spole
+Fingrarna böjs moturs längs strömmen. Tummen pekar då mot dig, ut ur pappret.
+= Magnetfältet pekar ut ur pappret.
+## 3.192
+? Låt höger hands fingrar följa strömmen. Åt vilket håll pekar tummen?
+# Högerhandsregeln för en spole
+Fingrarna böjs medurs längs strömmen. Tummen pekar då bort från dig, in i pappret.
+= Magnetfältet pekar in i pappret.
+## 3.209
+? Låt höger hands fingrar följa strömmen. Åt vilket håll pekar tummen? Vid vilken pol lämnar fältlinjerna spolen?
+# Högerhandsregeln för en spole
+Fingrarna böjs moturs längs strömmen. Tummen pekar då mot dig, ut ur pappret.
+Vid nordpolen går fältlinjerna ut ur spolen.
+= Den synliga änden är en nordpol.
+## 3.210
+? Låt höger hands fingrar följa strömmen. Åt vilket håll pekar tummen? Vid vilken pol lämnar fältlinjerna spolen?
+# Högerhandsregeln för en spole
+Fingrarna böjs medurs längs strömmen. Tummen pekar då bort från dig, in i pappret.
+Vid sydpolen går fältlinjerna in i spolen.
+= Den synliga änden är en sydpol.
+## 3.213
+? Låt höger hands fingrar följa strömmen. Åt vilket håll pekar tummen? Vid vilken pol lämnar fältlinjerna spolen?
+# Högerhandsregeln för en spole
+Fingrarna böjs moturs längs strömmen. Tummen pekar då mot dig, ut ur pappret.
+Vid nordpolen går fältlinjerna ut ur spolen.
+= Den synliga änden är en nordpol.
+## 3.214
+? Låt höger hands fingrar följa strömmen. Åt vilket håll pekar tummen? Vid vilken pol lämnar fältlinjerna spolen?
+# Högerhandsregeln för en spole
+Fingrarna böjs medurs längs strömmen. Tummen pekar då bort från dig, in i pappret.
+Vid sydpolen går fältlinjerna in i spolen.
+= Den synliga änden är en sydpol.
+## 3.217
+? Låt höger hands fingrar följa strömmen. Åt vilket håll pekar tummen? Vid vilken pol lämnar fältlinjerna spolen?
+# Högerhandsregeln för en spole
+Fingrarna böjs moturs längs strömmen. Tummen pekar då mot dig, ut ur pappret.
+Vid nordpolen går fältlinjerna ut ur spolen.
+= Den synliga änden är en nordpol.
+## 3.218
+? Låt höger hands fingrar följa strömmen. Åt vilket håll pekar tummen? Vid vilken pol lämnar fältlinjerna spolen?
+# Högerhandsregeln för en spole
+Fingrarna böjs medurs längs strömmen. Tummen pekar då bort från dig, in i pappret.
+Vid sydpolen går fältlinjerna in i spolen.
+= Den synliga änden är en sydpol.
+## 3.211
+? Låt höger hands fingrar följa strömmen. Åt vilket håll pekar tummen?
+# Högerhandsregeln för en spole
+Fingrarna böjs moturs längs strömmen. Tummen pekar då mot dig, ut ur bildplanet.
+= Magnetfältet går ut ur bildplanet.
+## 3.212
+? Låt höger hands fingrar följa strömmen. Åt vilket håll pekar tummen?
+# Högerhandsregeln för en spole
+Fingrarna böjs medurs längs strömmen. Tummen pekar då bort från dig, in i bildplanet.
+= Magnetfältet går in i bildplanet.
+## 3.215
+? Låt höger hands fingrar följa strömmen. Åt vilket håll pekar tummen?
+# Högerhandsregeln för en spole
+Fingrarna böjs moturs längs strömmen. Tummen pekar då mot dig, ut ur pappret.
+= Fältlinjerna går ut ur den synliga änden.
+## 3.216
+? Låt höger hands fingrar följa strömmen. Åt vilket håll pekar tummen?
+# Högerhandsregeln för en spole
+Fingrarna böjs medurs längs strömmen. Tummen pekar då bort från dig, in i pappret.
+= Fältlinjerna går in i den synliga änden.
+## 3.219
+? Åt vilket håll går strömmen när den har vänts? Låt höger hands fingrar följa strömmen. Åt vilket håll pekar tummen?
+# Strömmen vänds
+Den går då medurs sedd från dig.
+# Högerhandsregeln för en slinga
+Fingrarna böjs medurs längs strömmen. Tummen pekar då bort från dig, in i pappret.
+Vid sydpolen går fältlinjerna in i slingan.
+= Sidan mot dig blir en sydpol.
+## 3.220
+? Åt vilket håll går strömmen när den har vänts? Låt höger hands fingrar följa strömmen. Åt vilket håll pekar tummen?
+# Strömmen vänds
+Den går då moturs sedd från dig.
+# Högerhandsregeln för en slinga
+Fingrarna böjs moturs längs strömmen. Tummen pekar då mot dig, ut ur pappret.
+Vid nordpolen går fältlinjerna ut ur slingan.
+= Sidan mot dig blir en nordpol.
+## 3.221
+? Åt vilket håll ska fältet peka vid den synliga änden? Hur böjs då höger hands fingrar?
+# Vid nordpolen går fältlinjerna ut ur spolen
+Där ska fältet alltså peka mot dig.
+# Högerhandsregeln för en spole
+Tummen pekar ut mot dig längs fältet. Fingrarna böjs då moturs.
+= Strömmen måste gå moturs.
+## 3.222
+? Åt vilket håll ska fältet peka vid den synliga änden? Hur böjs då höger hands fingrar?
+# Vid sydpolen går fältlinjerna in i spolen
+Där ska fältet alltså peka bort från dig.
+# Högerhandsregeln för en spole
+Tummen pekar bort från dig, in i pappret, längs fältet. Fingrarna böjs då medurs.
+= Strömmen måste gå medurs.
+## 3.223
+? Åt vilket håll ska fältet peka vid den synliga änden? Hur böjs då höger hands fingrar?
+# Vid nordpolen går fältlinjerna ut ur slingan
+Där ska fältet alltså peka mot dig.
+# Högerhandsregeln för en slinga
+Tummen pekar ut mot dig längs fältet. Fingrarna böjs då moturs.
+= Strömmen måste gå moturs.
+## 3.224
+? Åt vilket håll ska fältet peka vid den synliga änden? Hur böjs då höger hands fingrar?
+# Vid sydpolen går fältlinjerna in i slingan
+Där ska fältet alltså peka bort från dig.
+# Högerhandsregeln för en slinga
+Tummen pekar bort från dig, in i pappret, längs fältet. Fingrarna böjs då medurs.
+= Strömmen måste gå medurs.
+## 3.225
+? Rikta höger tumme längs fältet. Åt vilket håll böjs fingrarna?
+# Högerhandsregeln för en spole
+Tummen pekar ut mot dig längs fältet. Fingrarna böjs då moturs.
+= Strömmen går moturs.
+## 3.226
+? Rikta höger tumme längs fältet. Åt vilket håll böjs fingrarna?
+# Högerhandsregeln för en spole
+Tummen pekar bort från dig, in i pappret, längs fältet. Fingrarna böjs då medurs.
+= Strömmen går medurs.
+## 3.227
+? Rikta höger tumme längs fältet. Åt vilket håll böjs fingrarna?
+# Högerhandsregeln för en slinga
+Tummen pekar ut mot dig längs fältet. Fingrarna böjs då moturs.
+= Strömmen går moturs.
+## 3.228
+? Rikta höger tumme längs fältet. Åt vilket håll böjs fingrarna?
+# Högerhandsregeln för en slinga
+Tummen pekar bort från dig, in i pappret, längs fältet. Fingrarna böjs då medurs.
+= Strömmen går medurs.
+## 3.34
+? Vilka storheter bestämmer fältet i en lång spole? Hur beror fältet på strömmen?
+# Fältet i en lång spole: \(B=\dfrac{\mu_0NI}{l}\)
+$ B=\frac{4\pi\cdot10^{-7}\cdot400\cdot2,0}{0,32}\approx3,1\cdot10^{-3}~T
+# Fältet är proportionellt mot strömmen
+Dubbelt så stor ström ger dubbelt så starkt fält.
+$ 2\cdot3,14=6,28~mT
+= Fältet är 3,1 mT. Det fördubblas till 6,3 mT om strömmen fördubblas.
+## 3.42
+? Vilken ström ger det minsta antalet varv? Hur lång tråd går åt till ett varv?
+# Fältet i en lång spole: \(B=\dfrac{\mu_0NI}{l}\), lös ut \(N\)
+Den största tillåtna strömmen ger det minsta antalet varv.
+$ N=\frac{15\cdot10^{-3}\cdot0,080}{4\pi\cdot10^{-7}\cdot2,5}\approx382
+# Trådens längd är antalet varv gånger omkretsen
+$ 382\cdot\pi\cdot0,030\approx36~m
+= Det behövs 382 varv och cirka 36 m koppartråd.
+## 3.63
+? Åt vilket håll går strömmen på spolens framsida? Åt vilket håll pekar tummen när höger hands fingrar följer strömmen?
+# Högerhandsregeln för en spole
+På framsidan går strömmen nedåt i figuren. Fingrarna följer strömmen, och tummen pekar då åt höger, mot spolens nordpol.
+= Spolens högra ände blir nordpol.
+## 3.99
+? Åt vilket håll pekar tummen när höger hands fingrar följer strömmen? Hur går fältlinjerna utanför spolen?
+# Högerhandsregeln för en spole
+På framsidan går strömmen nedåt i figuren. Fältet inuti spolen pekar då åt höger, och den högra änden är nordpol.
+# Fältlinjerna går från nordpol till sydpol utanför spolen
+På spolens axel, i A och C, pekar fältet åt höger. Ovanför spolen, i B, är linjerna på väg tillbaka och pekar åt vänster.
+# Fältet i en lång spole: \(B=\dfrac{\mu_0NI}{l}\)
+$ B=\frac{4\pi\cdot10^{-7}\cdot450\cdot2,0}{0,30}\approx3,8\cdot10^{-3}~T
+= Fältet pekar åt höger i A och C och åt vänster i B. Inuti spolen är det 3,8 mT.
+## 3.102
+? Åt vilket håll pekar tummen när höger hands fingrar följer strömmen? Vad händer med strömmen i de två andra fallen?
+# Högerhandsregeln för en spole
+På framsidan går strömmen nedåt i figuren. Tummen pekar då åt höger, mot nordpolen.
+# Batteriet vänds
+Strömmen går åt motsatt håll, och då vänds fältet.
+# Dubbelt så hög spänning
+Strömmen blir dubbelt så stor men går åt samma håll. Fältet är proportionellt mot strömmen.
+= Den högra änden blir nordpol. Om batteriet vänds byter polerna plats. Med dubbelt så hög spänning blir fältet dubbelt så starkt, men polerna är desamma.
+## 3.127
+? Vilka storheter bestämmer fältet i en lång spole?
+# Fältet i en lång spole: \(B=\dfrac{\mu_0NI}{l}\)
+$ B=\frac{4\pi\cdot10^{-7}\cdot800\cdot1,2}{0,4}\approx3,0\cdot10^{-3}~T
+= Magnetfältet inuti spolen är 3,0 mT.
+## 3.128
+? Vilka storheter bestämmer fältet i en lång spole?
+# Fältet i en lång spole: \(B=\dfrac{\mu_0NI}{l}\)
+$ B=\frac{4\pi\cdot10^{-7}\cdot1200\cdot0,8}{0,6}\approx2,0\cdot10^{-3}~T
+= Magnetfältet inuti spolen är 2,0 mT.
+## 3.129
+? Vilka storheter bestämmer fältet i en lång spole? Vilken av dem är okänd?
+# Fältet i en lång spole: \(B=\dfrac{\mu_0NI}{l}\), lös ut \(N\)
+$ N=\frac{6,0\cdot10^{-3}\cdot0,30}{4\pi\cdot10^{-7}\cdot1,5}\approx955
+= Det behövs cirka 955 varv.
+## 3.301
+? Vilka storheter bestämmer fältet i en lång spole?
+# Fältet i en lång spole: \(B=\dfrac{\mu_0NI}{l}\)
+$ B=\frac{4\pi\cdot10^{-7}\cdot600\cdot2,5}{0,30}\approx6,3\cdot10^{-3}~T
+= Magnetfältet inuti spolen är 6,3 mT.
+## 3.302
+? Hur beror fältet på antalet varv och på strömmen?
+# Fältet i en lång spole: \(B=\dfrac{\mu_0NI}{l}\)
+Fältet är proportionellt mot produkten \(NI\). Dubbelt så många varv och halva strömmen ger samma produkt.
+$ 2\cdot\frac{1}{2}=1
+= Magnetfältet är oförändrat.
+## 3.304
+? Vilka storheter bestämmer fältet i en lång spole?
+# Fältet i en lång spole: \(B=\dfrac{\mu_0NI}{l}\)
+$ B=\frac{4\pi\cdot10^{-7}\cdot500\cdot0,75}{0,40}\approx1,2\cdot10^{-3}~T
+= Magnetfältet inne i spolen är 1,2 mT.
+## 3.305
+? Vilka storheter bestämmer fältet i en lång spole? Vilken av dem är okänd?
+# Fältet i en lång spole: \(B=\dfrac{\mu_0NI}{l}\), lös ut \(N\)
+$ N=\frac{2,5\cdot10^{-3}\cdot0,50}{4\pi\cdot10^{-7}\cdot1,0}\approx995
+= Spolen har cirka 1 000 varv.
+## 3.310
+? Hur ligger spolens fält mot jordens fält? Åt vilket håll ställer kompassnålen in sig när det finns två fält?
+# Kompassnålen följer det totala fältet
+Jordens fält pekar mot norr. Spolens fält är vinkelrätt mot det. Vinkeln mellan norr och det totala fältet är 60°.
+$ \tan60^\circ=\frac{B_{\text{spole}}}{15}
+$ B_{\text{spole}}=15\cdot\tan60^\circ\approx25,98~\mu T
+# Fältet i en lång spole: \(B=\dfrac{\mu_0NI}{l}\), lös ut \(I\)
+Antalet varv per meter är \(\dfrac{N}{l}=2000\).
+$ I=\frac{25,98\cdot10^{-6}}{4\pi\cdot10^{-7}\cdot2000}\approx0,0103~A
+= Strömmen är 10,3 mA.
+## 3.378
+? Vilka storheter bestämmer fältet i en lång spole?
+# Fältet i en lång spole: \(B=\dfrac{\mu_0NI}{l}\)
+$ B=\frac{4\pi\cdot10^{-7}\cdot17\cdot1,2}{0,015}\approx1,7\cdot10^{-3}~T
+= Flödestätheten är 1,7·10⁻³ T.
+## 3.379
+? Vilken storhet i formeln är okänd? Hur stor är radien i meter?
+# Fältet i mitten av en platt spole: \(B=\dfrac{\mu_0NI}{2r}\), lös ut \(I\)
+$ I=\frac{2\cdot0,18\cdot150\cdot10^{-6}}{4\pi\cdot10^{-7}\cdot10}\approx4,3~A
+= Det krävs strömmen 4,3 A.
+## 3.380
+? Vilka storheter bestämmer fältet i en lång spole? Vilken av dem är okänd?
+# Fältet i en lång spole: \(B=\dfrac{\mu_0NI}{l}\), lös ut \(I\)
+$ I=\frac{1,00\cdot10^{-4}\cdot0,400}{4\pi\cdot10^{-7}\cdot1000}\approx0,0318~A
+= Strömmen är 0,0318 A.
+## 3.382
+? Hur stor är strömmen? Hur påverkar järnspiken fältet i spolen?
+# Ohms lag: \(U=RI\), lös ut \(I\)
+$ I=\frac{1,5}{50\cdot10^{-3}}=30~A
+# Fältet i en lång spole med järnkärna: \(B=\mu_r\cdot\dfrac{\mu_0NI}{l}\)
+$ B=\frac{15\cdot4\pi\cdot10^{-7}\cdot14\cdot30}{0,050}\approx0,16~T
+= Flödestätheten i elektromagneten är 0,16 T.
+## 3.383
+? Vilken storhet i formeln är okänd? Hur stor är radien i meter?
+# Fältet i mitten av en platt spole: \(B=\dfrac{\mu_0NI}{2r}\), lös ut \(I\)
+$ I=\frac{2\cdot0,100\cdot5,0\cdot10^{-5}}{4\pi\cdot10^{-7}\cdot5,0}\approx1,6~A
+= Det krävs strömmen 1,6 A.
+## 3.384
+? Vilka storheter bestämmer fältet i en lång spole? Vilken av dem är okänd?
+# Fältet i en lång spole: \(B=\dfrac{\mu_0NI}{l}\), lös ut \(l\)
+$ l=\frac{4\pi\cdot10^{-7}\cdot20\cdot10,0}{2,5\cdot10^{-3}}\approx0,10~m
+= Spolen är cirka 10 cm lång.
+## 3.385
+? Vad måste gälla för spolarnas fält om de ska ta ut varandra? Vilka storheter är lika för båda spolarna?
+# Fälten ska vara lika stora och motsatt riktade
+Spolarna har samma radie. Då måste produkten \(NI\) vara lika stor för båda.
+$ 5I=1\cdot8,0
+$ I=\frac{8,0}{5}=1,6~A
+= Strömmen ska vara 1,6 A och gå åt motsatt håll mot strömmen i den andra spolen.
+## 3.386
+? Vilken radie har spolen? Vilken storhet i formeln är okänd?
+# Fältet i mitten av en platt spole: \(B=\dfrac{\mu_0NI}{2r}\), lös ut \(I\)
+Spolens radie är jordradien.
+$ I=\frac{2\cdot6,37\cdot10^6\cdot50\cdot10^{-6}}{4\pi\cdot10^{-7}\cdot10}\approx5,1\cdot10^7~A
+= Det krävs strömmen 5,1·10⁷ A.
+## 3.387
+? Hur beror fältet på antalet varv och spolens längd? Hur påverkar järnspiken fältet?
+?a Vilka storheter bestämmer fältet i en lång spole utan järnkärna?
+?b Hur stort är fältet utan spik? Hur många gånger starkare är det med spik?
+?c Hur ändras fältet när samma antal varv fördelas på en längre sträcka?
+?d Hur många varv får plats längs hela spiken? Hur många varv per meter blir det jämfört med från början?
+a)
+# Fältet i en lång spole: \(B=\dfrac{\mu_0NI}{l}\)
+$ B=\frac{4\pi\cdot10^{-7}\cdot30\cdot2,8}{0,030}\approx3,5\cdot10^{-3}~T
+= Flödestätheten är 3,5·10⁻³ T.
+b)
+# Fältet utan spik: \(B=\dfrac{\mu_0NI}{l}\)
+$ B=\frac{4\pi\cdot10^{-7}\cdot30\cdot2,8}{0,030}\approx3,52\cdot10^{-3}~T
+# Den relativa permeabiliteten anger hur många gånger starkare fältet blir
+$ \mu_r=\frac{28\cdot10^{-3}}{3,52\cdot10^{-3}}\approx8,0
+= Spikens relativa permeabilitet är 8,0.
+c)
+# Fältet är omvänt proportionellt mot spolens längd: \(B=\mu_r\cdot\dfrac{\mu_0NI}{l}\)
+Antalet varv, strömmen och spiken är desamma. Längden ökar från 30 mm till 75 mm.
+$ B=28\cdot\frac{30}{75}\approx11~mT
+= Flödestätheten blir 0,011 T.
+d)
+# Antalet varv per meter är detsamma som från början
+Tråden är 1,0 mm tjock, så 75 varv får plats på 75 mm. I början låg 30 varv på 30 mm.
+# Fältet i en lång spole med järnkärna: \(B=\mu_r\cdot\dfrac{\mu_0NI}{l}\)
+Kvoten \(\dfrac{N}{l}\), strömmen och spiken är desamma. Fältet är då lika starkt som i den första mätningen med spik, 28 mT.
+= Flödestätheten blir 0,028 T.
+## 3.388
+? Vilken formel gäller för en lång spole, och vilken gäller för en platt?
+?a Vilka storheter bestämmer fältet i en lång spole?
+?b Hur starkt är fältet i solenoiden? Vilken formel gäller för en platt spole?
+# Fältet i en lång spole: \(B=\dfrac{\mu_0NI}{l}\)
+Solenoiden har ingen järnkärna, så \(\mu_r=1\).
+$ B=\frac{4\pi\cdot10^{-7}\cdot550\cdot1,50}{0,250}\approx4,147\cdot10^{-3}~T
+a)
+= Flödestätheten är 4,15·10⁻³ T.
+b)
+# Fältet i mitten av en platt spole: \(B=\dfrac{\mu_0NI}{2r}\), lös ut \(I\)
+Radien är 15,0 cm.
+$ I=\frac{2\cdot0,150\cdot4,147\cdot10^{-3}}{4\pi\cdot10^{-7}\cdot10}\approx99,0~A
+= Strömmen 99,0 A ger samma flödestäthet.
+## 3.389
+? Vilka storheter bestämmer fältet i en lång spole? Vilken av dem är okänd?
+# Fältet i en lång spole: \(B=\dfrac{\mu_0NI}{l}\), lös ut \(N\)
+$ N=\frac{9,0\cdot0,50}{4\pi\cdot10^{-7}\cdot75}\approx48000
+= Solenoiden har cirka 48 000 varv.
+## 3.390
+? Vilka storheter bestämmer fältet i en lång spole? Hur påverkar järnkärnan fältet?
+# Fältet i en lång spole med järnkärna: \(B=\mu_r\cdot\dfrac{\mu_0NI}{l}\)
+$ B=\frac{3000\cdot4\pi\cdot10^{-7}\cdot190\cdot0,350}{0,500}\approx0,501~T
+= Flödestätheten är 0,501 T.
+## 3.391
+? Hur starkt vore fältet utan järnkärna? Hur många gånger starkare är det med kärnan?
+# Fältet utan järnkärna: \(B=\dfrac{\mu_0NI}{l}\)
+$ B=\frac{4\pi\cdot10^{-7}\cdot780\cdot48}{0,38}\approx0,1238~T
+# Den relativa permeabiliteten anger hur många gånger starkare fältet blir
+$ \mu_r=\frac{2,2}{0,1238}\approx17,8
+= Järnkärnans relativa permeabilitet är 18.
+## 3.392
+? Vilka storheter bestämmer fältet i en lång spole? Vilken av de givna storheterna behövs inte?
+# Fältet i en lång spole: \(B=\dfrac{\mu_0NI}{l}\), lös ut \(I\)
+Spolens diameter påverkar inte fältet.
+$ I=\frac{4,65\cdot10^{-3}\cdot0,300}{4\pi\cdot10^{-7}\cdot935}\approx1,19~A
+= Strömmen är 1,19 A.
+## 3.393
+? Vilka storheter bestämmer fältet i en lång spole? Vilken av dem är okänd?
+# Fältet i en lång spole: \(B=\dfrac{\mu_0NI}{l}\), lös ut \(l\)
+$ l=\frac{4\pi\cdot10^{-7}\cdot460\cdot2,0}{9,6\cdot10^{-3}}\approx0,12~m
+= Solenoiden är 0,12 m lång.
+## 3.394
+? Hur stort ska slingans fält vara, och åt vilket håll ska det peka?
+# Slingans fält ska vara lika stort som jordens och motsatt riktat
+Jordens fält pekar rakt nedåt, så slingans fält ska peka uppåt.
+# Fältet i mitten av en platt spole: \(B=\dfrac{\mu_0NI}{2r}\), lös ut \(I\)
+Radien är 10,0 cm och slingan har ett varv.
+$ I=\frac{2\cdot0,100\cdot6,0\cdot10^{-5}}{4\pi\cdot10^{-7}\cdot1}\approx9,5~A
+= Det krävs strömmen 9,5 A.
+## 3.395
+? Hur stor ström går genom spolen? Vilka storheter bestämmer fältet?
+# Ohms lag: \(U=RI\), lös ut \(I\)
+$ I=\frac{7,0}{1,5}\approx4,667~A
+# Fältet i en lång spole: \(B=\dfrac{\mu_0NI}{l}\), lös ut \(N\)
+$ N=\frac{0,030\cdot0,42}{4\pi\cdot10^{-7}\cdot4,667}\approx2150
+= Spolen har cirka 2 150 varv.
+## 3.396
+? Åt vilket håll pekar de två slingornas fält i mitten?
+?a Hur starkt är fältet från varje slinga? Åt vilka håll pekar fälten?
+?b Vad måste gälla för slingornas fält om de ska ta ut varandra?
+a)
+# Fältet i mitten av varje slinga: \(B=\dfrac{\mu_0NI}{2r}\)
+$ B_1=\frac{4\pi\cdot10^{-7}\cdot5,00}{2\cdot0,120}\approx26,18\cdot10^{-6}~T
+$ B_2=\frac{4\pi\cdot10^{-7}\cdot3,00}{2\cdot0,090}\approx20,94\cdot10^{-6}~T
+# Strömmarna går åt olika håll, så fälten är motsatt riktade
+$ B=26,18\cdot10^{-6}-20,94\cdot10^{-6}\approx5,2\cdot10^{-6}~T
+= Den totala flödestätheten är 5,2·10⁻⁶ T.
+b)
+# Fälten ska vara lika stora: \(\dfrac{\mu_0I_1}{2r_1}=\dfrac{\mu_0I_2}{2r_2}\), lös ut \(r_2\)
+$ r_2=r_1\cdot\frac{I_2}{I_1}
+$ r_2=0,120\cdot\frac{3,00}{5,00}=0,0720~m
+= Den inre slingans radie ska vara 0,0720 m.
+## 3.397
+? Hur många varv behövs? Hur mycket plats får varje varv?
+?a Vilka storheter bestämmer fältet i en lång spole? Vilken av dem är okänd?
+?b Hur många varv har spolen? Hur lång tråd går åt till ett varv?
+?c Hur många varv ska få plats bredvid varandra på spolens längd?
+# Fältet i en lång spole: \(B=\dfrac{\mu_0NI}{l}\), lös ut \(N\)
+$ N=\frac{25\cdot10^{-3}\cdot1,0}{4\pi\cdot10^{-7}\cdot30}\approx663
+a)
+= Spolen ska ha cirka 660 varv.
+b)
+# Trådens längd är antalet varv gånger omkretsen
+$ 663\cdot\pi\cdot0,10\approx208~m
+= Tråden är cirka 210 m lång.
+c)
+# Varven ska få plats bredvid varandra på 1,0 m
+$ \frac{1,0}{663}\approx1,5\cdot10^{-3}~m
+= Tråden får vara högst 1,5 mm tjock.
+## 3.398
+? Hur stor resistans har fjäderns tråd? Hur stor ström går då genom fjädern?
+# Trådens längd och tvärsnittsarea
+$ l_{\text{tråd}}=30\cdot2\pi\cdot0,040\approx7,540~m
+$ A=\pi\cdot(2,5\cdot10^{-3})^2\approx1,963\cdot10^{-5}~m^2
+# Trådens resistans: \(R=\dfrac{\rho l}{A}\)
+$ R=\frac{1,7\cdot10^{-8}\cdot7,540}{1,963\cdot10^{-5}}\approx6,53\cdot10^{-3}~\Omega
+# Ohms lag med batteriets inre resistans: \(\mathcal{E}=(R_i+R)I\), lös ut \(I\)
+$ I=\frac{12}{20\cdot10^{-3}+6,53\cdot10^{-3}}\approx452,3~A
+# Fjäderns längd
+Varje varv tar lika stor plats som trådens diameter.
+$ l=30\cdot5,0\cdot10^{-3}=0,15~m
+# Fältet i en lång spole: \(B=\dfrac{\mu_0NI}{l}\)
+$ B=\frac{4\pi\cdot10^{-7}\cdot30\cdot452,3}{0,15}\approx0,114~T
+= Flödestätheten blir 0,11 T.
+## 3.399
+? Hur många varv får plats på spolen? Hur stor ström krävs, och hur stor resistans har tråden?
+# Antalet varv som får plats på spolens längd
+$ N=\frac{0,750}{1,00\cdot10^{-3}}=750
+# Fältet i en lång spole: \(B=\dfrac{\mu_0NI}{l}\), lös ut \(I\)
+$ I=\frac{8,00\cdot10^{-3}\cdot0,750}{4\pi\cdot10^{-7}\cdot750}\approx6,366~A
+# Trådens längd och tvärsnittsarea
+$ l_{\text{tråd}}=750\cdot\pi\cdot0,100\approx235,6~m
+$ A=\pi\cdot(0,500\cdot10^{-3})^2\approx7,854\cdot10^{-7}~m^2
+# Trådens resistans: \(R=\dfrac{\rho l}{A}\)
+$ R=\frac{1,7\cdot10^{-8}\cdot235,6}{7,854\cdot10^{-7}}\approx5,100~\Omega
+# Elektrisk effekt: \(P=RI^2\)
+$ P=5,100\cdot6,366^2\approx207~W
+= Det krävs effekten 207 W.
+## 3.476
+? Vilka storheter bestämmer fältet i en lång spole? Hur lång är spolen i meter?
+# Fältet i en lång spole: \(B=\dfrac{\mu_0NI}{l}\)
+$ B=\frac{4\pi\cdot10^{-7}\cdot500\cdot2,0}{0,25}\approx5,0\cdot10^{-3}~T
+= Flödestätheten är 5,0·10⁻³ T.
+## 3.477
+? Vilka storheter bestämmer fältet i en lång spole?
+# Fältet i en lång spole: \(B=\dfrac{\mu_0NI}{l}\)
+$ B=\frac{4\pi\cdot10^{-7}\cdot1200\cdot0,50}{0,40}\approx1,9\cdot10^{-3}~T
+= Flödestätheten är 1,9·10⁻³ T.
+## 3.478
+? Hur beror fältet på antalet varv?
+# Fältet är proportionellt mot antalet varv: \(B=\dfrac{\mu_0NI}{l}\)
+Längden och strömmen är oförändrade. Dubbelt så många varv ger dubbelt så stor flödestäthet.
+= Flödestätheten fördubblas.
+## 3.479
+? Varför har elektromagneter ofta en järnkärna?
+# Järnet blir magnetiskt
+Järnets eget fält pekar åt samma håll som spolens och förstärker det. Så fungerar en elektromagnet.
+= Magnetfältet blir mycket starkare.
+## 3.480
+? Vilka storheter bestämmer fältet i en lång spole? Vilken av dem är okänd?
+# Fältet i en lång spole: \(B=\dfrac{\mu_0NI}{l}\), lös ut \(I\)
+$ I=\frac{4,0\cdot10^{-3}\cdot0,30}{4\pi\cdot10^{-7}\cdot800}\approx1,2~A
+= Det behövs strömmen 1,2 A.
+## 3.481
+? Vad motsvarar antalet varv per meter i formeln för fältet i en lång spole?
+# Fältet i en lång spole: \(B=\dfrac{\mu_0NI}{l}\)
+Antalet varv per meter är \(\dfrac{N}{l}=3000\).
+$ B=4\pi\cdot10^{-7}\cdot3000\cdot1,5\approx5,7\cdot10^{-3}~T
+= Flödestätheten är 5,7·10⁻³ T.
+## 3.482
+? Hur går fältlinjerna genom spolen, långt från ändarna?
+# Fältlinjerna är raka, parallella och lika täta
+De följer spolens axel. Lika täta linjer betyder att fältet är lika starkt överallt.
+= Fältet är homogent och parallellt med spolens axel.
+## 3.483
+? Låt höger hands fingrar följa strömmen. Åt vilket håll pekar tummen?
+# Högerhandsregeln för en spole
+Fingrarna böjs moturs längs strömmen. Tummen pekar då mot dig, ut ur pappret.
+Vid nordpolen går fältlinjerna ut ur spolen.
+= Änden mot dig är en nordpol.

@@ -1,0 +1,113 @@
+## 4.27
+# Areasatsen: \(T=\frac{ab\sin C}{2}\)
+$ T_1=\frac{13\cdot7\cdot\sin28^\circ}{2}
+$ T_2=\frac{13\cdot7\cdot\sin152^\circ}{2}
+# Enhetscirkeln: \(\sin(180^\circ-v)=\sin v\)
+$ \sin152^\circ=\sin(180^\circ-28^\circ)=\sin28^\circ
+Uttrycken för \(T_1\) och \(T_2\) har alltså samma värde.
+## 4.38
+# Sinussatsen ger \(\sin T\)
+\(BT=100\) m ligger mitt emot vinkeln vid \(A\), och \(AB=160\) m mitt emot vinkeln vid \(T\).
+$ \frac{\sin T}{160}=\frac{\sin35^\circ}{100}\quad\Rightarrow\quad \sin T\approx0,918
+# Två möjliga vinklar: \(v\) och \(180^\circ-v\)
+$ T_1\approx66,6^\circ
+$ T_2\approx180^\circ-66,6^\circ=113,4^\circ
+Båda är mindre än \(180^\circ-35^\circ=145^\circ\), så båda är möjliga.
+# Beräkna vinkeln vid \(B\) i varje fall
+$ B_1\approx180^\circ-35^\circ-66,6^\circ=78,4^\circ
+$ B_2\approx180^\circ-35^\circ-113,4^\circ=31,6^\circ
+# Beräkna \(AT\) med sinussatsen
+$ AT_1=\frac{100\cdot\sin78,4^\circ}{\sin35^\circ}\approx171
+$ AT_2=\frac{100\cdot\sin31,6^\circ}{\sin35^\circ}\approx91
+= Trädet kan stå på två platser. \(AT\) är cirka 171 m eller cirka 91 m.
+## 4.47
+# Sinussatsen ger \(\sin B\)
+$ \frac{\sin B}{14}=\frac{\sin35^\circ}{10}\quad\Rightarrow\quad \sin B\approx0,803
+# Två möjliga vinklar: \(v\) och \(180^\circ-v\)
+$ B_1\approx53,4^\circ
+$ B_2\approx180^\circ-53,4^\circ=126,6^\circ
+# Kontrollera vinkelsumman
+$ 35^\circ+53,4^\circ=88,4^\circ\lt180^\circ
+$ 35^\circ+126,6^\circ=161,6^\circ\lt180^\circ
+Båda vinklarna är möjliga.
+= Två trianglar är möjliga, med \(B\approx53,4^\circ\) eller \(B\approx126,6^\circ\).
+## 4.112
+# Sinussatsen ger en ekvation av typen \(\sin B=k\)
+Om \(0\lt k\lt1\) har den två lösningar mellan \(0^\circ\) och \(180^\circ\), eftersom \(\sin B=\sin(180^\circ-B)\).
+# Kontrollera vinkelsumman
+Den kända vinkeln och \(B\) måste tillsammans vara mindre än \(180^\circ\). Om det gäller för båda lösningarna finns två trianglar.
+## 4.122
+# Höjden är det kortaste avståndet till baslinjen
+Låt \(C\) vara hörnet mellan sidorna \(a\) och \(b\). Hörnet \(B\) ska ligga på baslinjen, alltså på vinkelns andra ben. Sinus i en rätvinklig triangel ger höjden från \(C\).
+$ \sin A=\frac hb\quad\Rightarrow\quad h=b\sin A
+# Fall 1: \(a\lt h\)
+Sidan \(a\) är kortare än det kortaste avståndet och når inte fram. Ingen triangel finns.
+# Fall 2: \(a=h\)
+Sidan \(a\) når baslinjen i precis en punkt, vinkelrätt under \(C\). Det ger en rätvinklig triangel.
+# Fall 3: \(h\lt a\lt b\)
+Sidan \(a\) når baslinjen på båda sidor om höjden. Båda punkterna ligger på vinkelns ben, eftersom \(a\) är kortare än \(b\). Det ger två trianglar.
+# Fall 4: \(a\ge b\)
+Den ena punkten hamnar i \(A\) eller på fel sida om \(A\). Bara en triangel finns kvar.
+## 4.130
+a)
+# Areasatsen: \(T=\frac{ab\sin C}{2}\)
+För en vinkel i en triangel gäller \(0^\circ\lt C\lt180^\circ\). Då är \(0\lt\sin C\le1\).
+# Multiplicera olikheten med \(\frac{ab}{2}\)
+$ 0\lt\frac{ab\sin C}{2}\le\frac{ab}{2}
+$ 0\lt T\le\frac{ab}{2}
+= \(0\lt\sin C\le1\) ger \(0\lt\frac{ab\sin C}{2}\le\frac{ab}{2}\), alltså \(0\lt T\le\frac{ab}{2}\).
+b)
+# Lös ut \(\sin C\) ur areasatsen
+$ \sin C=\frac{2T}{ab}
+# Fall 1: \(0\lt T\lt\frac{ab}{2}\)
+Då är \(0\lt\sin C\lt1\). Ekvationen har två lösningar i triangeln, \(C\) och \(180^\circ-C\).
+# Fall 2: \(T=\frac{ab}{2}\)
+Då är \(\sin C=1\), och den enda lösningen är \(C=90^\circ\).
+= Om \(T\lt\frac{ab}{2}\) är \(\sin C\lt1\) och lösningarna är \(C\) och \(180^\circ-C\). Om \(T=\frac{ab}{2}\) är \(\sin C=1\), och då är bara \(C=90^\circ\) möjligt.
+## 4.131
+# Höjden mot baslinjen: \(h=b\sin A\)
+$ h=12\cdot\sin30^\circ=6
+# Jämför \(a\) med \(h\) och \(b\)
+$ 6\lt8\lt12
+Sidan \(a=8\) är längre än höjden men kortare än \(b\). Därför når den baslinjen på två ställen.
+= Ja, två olika trianglar är möjliga.
+## 4.206
+# Sinussatsen ger \(\sin C\)
+\(BC=3,2\) cm ligger mitt emot \(A\), och \(AB=4,4\) cm mitt emot \(C\).
+$ \frac{\sin C}{4,4}=\frac{\sin37^\circ}{3,2}\quad\Rightarrow\quad \sin C\approx0,8275
+# Två möjliga vinklar: \(v\) och \(180^\circ-v\)
+$ C_1\approx55,8^\circ
+$ C_2\approx180^\circ-55,8^\circ=124,2^\circ
+# Beräkna vinkeln \(B\) i varje fall
+$ B_1\approx180^\circ-37^\circ-55,8^\circ=87,2^\circ
+$ B_2\approx180^\circ-37^\circ-124,2^\circ=18,8^\circ
+# Beräkna \(AC\) med sinussatsen
+$ AC_1=\frac{3,2\cdot\sin87,2^\circ}{\sin37^\circ}\approx5,3
+$ AC_2=\frac{3,2\cdot\sin18,8^\circ}{\sin37^\circ}\approx1,7
+# Jämför omkretsarna med 10,0 cm
+$ 4,4+3,2+5,3=12,9
+$ 4,4+3,2+1,7=9,3
+= Två trianglar är möjliga, med omkretsarna cirka 12,9 cm och 9,3 cm. Tråden räcker bara till den med \(C\approx124,2^\circ\).
+## 4.243
+# Sinussatsen ger \(\sin B\)
+$ \frac{\sin B}{9,0}=\frac{\sin35^\circ}{7,0}\quad\Rightarrow\quad \sin B\approx0,7375
+# Två möjliga vinklar: \(v\) och \(180^\circ-v\)
+$ B_1\approx47,5^\circ
+$ B_2\approx180^\circ-47,5^\circ=132,5^\circ
+# Beräkna \(C\) med vinkelsumman
+$ C_1\approx180^\circ-35^\circ-47,5^\circ=97,5^\circ
+$ C_2\approx180^\circ-35^\circ-132,5^\circ=12,5^\circ
+Båda är positiva, så båda trianglarna finns.
+= Två trianglar är möjliga. Den ena har \(B\approx47,5^\circ\) och \(C\approx97,5^\circ\), den andra \(B\approx132,5^\circ\) och \(C\approx12,5^\circ\).
+## 4.401
+? Sinussatsen ger ett sinusvärde. Vilka två vinklar har det värdet, och får båda plats i triangeln?
+# Sinussatsen ger \(\sin B\)
+$ \frac{\sin B}{10,0}=\frac{\sin35^\circ}{8,0}\quad\Rightarrow\quad \sin B\approx0,717
+# Två möjliga vinklar: \(v\) och \(180^\circ-v\)
+$ B_1\approx45,8^\circ
+$ B_2\approx180^\circ-45,8^\circ=134,2^\circ
+# Kontrollera vinkelsumman
+$ 35^\circ+45,8^\circ=80,8^\circ\lt180^\circ
+$ 35^\circ+134,2^\circ=169,2^\circ\lt180^\circ
+Båda vinklarna är möjliga.
+= Två trianglar är möjliga, med \(B\approx45,8^\circ\) eller \(B\approx134,2^\circ\).

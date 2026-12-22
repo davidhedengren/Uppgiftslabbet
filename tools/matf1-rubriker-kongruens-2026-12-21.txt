@@ -1,0 +1,729 @@
+## 2.387
+? Vilka rester ger \(2^1\), \(2^2\), \(2^3\) och så vidare vid division med 7? När börjar de om?
+# Hitta mönstret i potensernas rester
+$ 2^1\equiv2\pmod7
+$ 2^2\equiv4\pmod7
+$ 2^3=8\equiv1\pmod7
+# Dela upp exponenten med hjälp av \(2^3\)
+$ 20=6\cdot3+2
+$ 2^{20}=(2^3)^6\cdot2^2\equiv1^6\cdot4=4\pmod7
+= Resten är 4.
+## 2.19
+? Hur många femmor ryms i 29? Vad blir kvar?
+# Bestäm resten
+$ 29=5\cdot5+4
+$ 29\equiv4\pmod5
+= \(n=4\).
+## 2.20
+? Vilken rest ger varje faktor vid division med 4?
+# Byt talen mot deras rester
+$ 21=5\cdot4+1\qquad102=25\cdot4+2
+# Multiplicera resterna
+$ 21\cdot102\equiv1\cdot2=2\pmod4
+= 2.
+## 2.388
+? Vad blir \(3x\) kongruent med? Vilket tal kan man multiplicera med för att bara få \(x\) kvar?
+# Subtrahera 2 från båda leden
+$ 3x\equiv2\pmod7
+# Hitta inversen till 3
+$ 3\cdot5=15\equiv1\pmod7
+# Multiplicera båda leden med 5
+$ x\equiv2\cdot5=10\equiv3\pmod7
+# Kontrollera
+$ 3\cdot3+2=11\equiv4\pmod7
+= \(x=3\).
+## 2.21
+? Vad händer med resten om man lägger till 9?
+# Lägg till multipler av 9
+Resten vid division med 9 ändras inte om man lägger till eller drar bort 9.
+$ 7+9=16
+$ 7+2\cdot9=25
+# Kontrollera att skillnaden är delbar med 9
+$ 16-7=9
+$ 25-7=18=2\cdot9
+= Till exempel 16 och 25, eftersom \(16-7\) och \(25-7\) är delbara med 9.
+## 2.22
+? Vilken rest ger varje faktor vid division med 16?
+# Byt talen mot deras rester
+$ 18=1\cdot16+2\qquad33=2\cdot16+1
+# Multiplicera resterna
+$ 18\cdot33\equiv2\cdot1=2\pmod{16}
+= 2.
+## 2.23
+? Vilken rest ger ett udda tal vid division med 2?
+# Bestäm resten
+$ 21=10\cdot2+1
+$ 21\equiv1\pmod2
+= 1.
+## 2.389
+? Efter hur många timmar visar klockan samma tid igen?
+# Klockan upprepas var tolfte timme: räkna modulo 12
+$ 100 014=8334\cdot12+6
+$ 100 014\equiv6\pmod{12}
+# Flytta visaren 6 timmar
+$ 6+6=12
+= Klockan visar 12.00.
+## 2.24
+? Hur många hela veckor ryms i 209 dagar? Hur många dagar blir över?
+# Veckodagarna upprepas var sjunde dag: räkna modulo 7
+$ 209=29\cdot7+6
+$ 209\equiv6\pmod7
+# Räkna 6 dagar framåt från tisdag
+Sex dagar framåt är samma veckodag som en dag bakåt.
+= Måndag.
+## 2.25
+? Vad har de två talen gemensamt när de divideras?
+a)
+# Jämför resterna
+$ 38=7\cdot5+3\qquad3=0\cdot5+3
+Skillnaden \(38-3=35\) är delbar med 5.
+= 38 och 3 ger samma rest vid division med 5.
+b)
+# Jämför resterna
+$ 17=5\cdot3+2\qquad23=7\cdot3+2
+Skillnaden \(23-17=6\) är delbar med 3.
+= 17 och 23 ger samma rest vid division med 3.
+## 2.390
+? Vilka rester kan \(n\) ha modulo 2 och modulo 3? Vad blir produkten i varje fall?
+# Dela upp 6 i primfaktorer
+$ 6=2\cdot3
+Det räcker att visa att produkten är kongruent med 0 både modulo 2 och modulo 3.
+# Undersök produkten modulo 2
+$ n\equiv0\pmod2:\quad n(n-1)(n+1)\equiv0
+$ n\equiv1\pmod2:\quad n-1\equiv0
+# Undersök produkten modulo 3
+$ n\equiv0\pmod3:\quad n(n-1)(n+1)\equiv0
+$ n\equiv1\pmod3:\quad n-1\equiv0
+$ n\equiv2\pmod3:\quad n+1\equiv3\equiv0
+I varje fall är en av faktorerna kongruent med 0. Då är hela produkten det.
+= Produkten är kongruent med 0 modulo 2 och modulo 3. Därför är den delbar med \(2\cdot3=6\).
+## 2.64
+? Hur många sjuor ryms i 58? Vad blir kvar?
+# Bestäm resten
+$ 58=8\cdot7+2
+# Skriv kongruensen
+58 och 2 ger samma rest vid division med 7.
+= Resten är 2, och \(58\equiv2\pmod7\).
+## 2.87
+? Hur många sexor ryms i 83? Vad blir kvar?
+# Bestäm resten
+$ 83=13\cdot6+5
+$ 83\equiv5\pmod6
+= \(n=5\).
+## 2.88
+? Vad ska gälla för skillnaden mellan två tal som är kongruenta modulo 8?
+# Undersök skillnaden
+$ 41-17=24=3\cdot8
+Skillnaden är delbar med 8, så talen ger samma rest vid division med 8.
+= Ja, \(41\equiv17\pmod8\), eftersom \(41-17=24\) är delbart med 8.
+## 2.89
+? Vad händer med resten om man drar bort 7?
+# Dra bort en multipel av 7
+$ 4-7=-3
+Skillnaden mellan 4 och \(-3\) är 7, så talen är kongruenta modulo 7.
+= Till exempel \(-3\).
+## 2.118
+? Vad händer med resten om man lägger till eller drar bort 6?
+# Lägg till och dra bort multipler av 6
+$ 2-6=-4
+$ 2+6=8
+Talet 2 är också kongruent med sig självt.
+= Till exempel \(-4\), 2 och 8.
+## 2.26
+? Efter hur många timmar pekar timvisaren på samma siffra igen?
+# Klockan upprepas var tolfte timme: räkna modulo 12
+$ 110=9\cdot12+2
+$ 110\equiv2\pmod{12}
+# Flytta visaren 2 timmar
+$ 9+2=11
+= Timvisaren pekar på 11.
+## 2.27
+? Vilken rest ger varje tal vid division med 5?
+# Byt talen mot deras rester
+$ 23\equiv3\qquad39\equiv4\qquad12\equiv2\pmod5
+# Räkna med resterna
+$ 23+39\cdot12\equiv3+4\cdot2=11\equiv1\pmod5
+= 1.
+## 2.29
+? Vilken rest ger varje tal? Finns det en potens som är kongruent med 1 eller \(-1\)?
+a)
+# Byt talen mot deras rester
+$ 21\equiv1\qquad15\equiv0\qquad38\equiv3\pmod5
+$ 21+15+38\equiv1+0+3=4\pmod5
+= 4.
+b)
+# Byt talen mot deras rester
+$ 13\equiv3\qquad11\equiv1\pmod5
+$ 13\cdot11\equiv3\cdot1=3\pmod5
+= 3.
+c)
+# Byt basen mot \(-1\)
+$ 2\equiv-1\pmod3
+$ 2^{30}\equiv(-1)^{30}=1\pmod3
+= 1.
+d)
+# Hitta en potens som är kongruent med 1
+$ 2^4=16\equiv1\pmod5
+# Dela upp exponenten med hjälp av \(2^4\)
+$ 30=7\cdot4+2
+$ 2^{30}=(2^4)^7\cdot2^2\equiv1^7\cdot4=4\pmod5
+= 4.
+## 2.30
+? Vilka slutsiffror får \(7^1\), \(7^2\), \(7^3\) och så vidare? När börjar de om?
+# Slutsiffran är resten modulo 10
+$ 7^1=7
+$ 7^2=49\equiv9\pmod{10}
+$ 7^3\equiv9\cdot7=63\equiv3\pmod{10}
+$ 7^4\equiv3\cdot7=21\equiv1\pmod{10}
+Slutsiffrorna 7, 9, 3 och 1 upprepas.
+# Dela upp exponenten med hjälp av \(7^4\)
+$ 2026=506\cdot4+2
+$ 7^{2026}=(7^4)^{506}\cdot7^2\equiv1\cdot9=9\pmod{10}
+= Slutsiffran är 9.
+## 2.31
+? Vilken rest ger antalet dagar vid division med 7? Räkna med en term i taget.
+# Veckodagarna upprepas var sjunde dag: räkna modulo 7
+# Den första termen
+$ 3^3=27\equiv-1\pmod7
+$ 3^6\equiv(-1)^2=1\pmod7
+$ 3^{20}=(3^6)^3\cdot3^2\equiv1\cdot9\equiv2\pmod7
+# Den andra termen
+$ 10\equiv3\pmod7
+$ 5\cdot10^4\equiv5\cdot3^4=5\cdot81\equiv5\cdot4=20\equiv6\pmod7
+# Addera resterna
+$ 2+6=8\equiv1\pmod7
+En dag efter fredag är lördag.
+= Lördag.
+## 2.58
+? Vilken rest ger 10 vid division med 7? Vilken potens av den resten är kongruent med 1?
+# Veckodagarna upprepas var sjunde dag: räkna modulo 7
+# Byt basen mot dess rest
+$ 10\equiv3\pmod7
+$ 10^{100}\equiv3^{100}\pmod7
+# Hitta en potens som är kongruent med 1
+$ 3^3=27\equiv-1\pmod7
+$ 3^6\equiv(-1)^2=1\pmod7
+# Dela upp exponenten med hjälp av \(3^6\)
+$ 100=16\cdot6+4
+$ 3^{100}=(3^6)^{16}\cdot3^4\equiv1\cdot81\equiv4\pmod7
+Fyra dagar efter måndag är fredag.
+= Fredag.
+## 2.66
+? Vad vet du om talet före och talet efter antalet deltagare? Vilken slutsiffra har antalet?
+# Översätt villkoren till delbarhet
+Kalla antalet deltagare \(N\). Tio personer deltar inte, så \(N\) ligger mellan 490 och 790.
+$ N-1\text{ är delbart med 8}
+$ N+1\text{ är delbart med }\text{MGM}(3, 6, 9)=18
+$ N\text{ är delbart med 5}
+# Bestäm slutsiffran
+\(N\) är delbart med 5 och \(N-1\) är jämnt. Därför slutar \(N\) på 5, och \(N+1\) slutar på 6.
+# Pröva multipler av 18 som slutar på 6
+Mellan 491 och 791 finns 576, 666 och 756.
+<table><tbody><tr><th>\(N+1\)</th><th>\(N\)</th><th>\(N-1\)</th><th>Rest vid division med 8</th></tr><tr><td>\(576\)</td><td>\(575\)</td><td>\(574\)</td><td>\(6\)</td></tr><tr><td>\(666\)</td><td>\(665\)</td><td>\(664\)</td><td>\(0\)</td></tr><tr><td>\(756\)</td><td>\(755\)</td><td>\(754\)</td><td>\(2\)</td></tr></tbody></table>
+Bara \(N=665\) uppfyller alla villkor.
+# Lägg till dem som inte deltar
+$ 665+10=675
+= 675 anställda.
+## 2.95
+? Vilken rest ger \(5^8\) vid division med 7?
+# Veckodagarna upprepas var sjunde dag: räkna modulo 7
+# Beräkna potensens rest stegvis
+$ 5^2=25\equiv4\pmod7
+$ 5^4\equiv4^2=16\equiv2\pmod7
+$ 5^8\equiv2^2=4\pmod7
+# Räkna 4 dagar framåt från måndag
+Fyra dagar efter måndag är fredag.
+= Fredag.
+## 2.121
+? Vilken slutsiffra får \(6^2\)? Och \(6^3\)?
+# Slutsiffran är resten modulo 10
+$ 6^2=36\equiv6\pmod{10}
+$ 6^3\equiv6\cdot6=36\equiv6\pmod{10}
+Slutsiffran är alltid 6.
+= Slutsiffran är 6.
+## 2.122
+? Vilka tal uppfyller det första villkoret? Vilket av dem uppfyller också det andra?
+# Räkna upp talen som ger resten 2 vid division med 5
+$ 2, 7, 12, 17, \ldots
+# Pröva resten vid division med 3
+$ 2=0\cdot3+2
+$ 7=2\cdot3+1
+Talet 7 är det första som ger resten 1.
+= \(n=7\).
+## 2.32
+? Hur kan ett tal som ger resten 2 vid division med 5 skrivas? Vad kräver det andra villkoret?
+# Uttryck \(x\) med det första villkoret
+$ x=5k+2
+# Sätt in i det andra villkoret
+$ 5k+2\equiv4\pmod7
+$ 5k\equiv2\pmod7
+# Multiplicera med inversen till 5
+$ 5\cdot3=15\equiv1\pmod7
+$ k\equiv2\cdot3=6\pmod7
+# Beräkna det minsta talet
+$ x=5\cdot6+2=32
+# Kontrollera
+$ 32=6\cdot5+2
+$ 32=4\cdot7+4
+= \(x=32\).
+## 2.57
+? Vilken potens av 3 är kongruent med 1 modulo 7? Vilken potens av 5 är det?
+# Hitta potenser som är kongruenta med 1
+$ 3^3=27\equiv-1\pmod7
+$ 3^6\equiv(-1)^2=1\pmod7
+$ 5^3=125\equiv-1\pmod7
+$ 5^6\equiv(-1)^2=1\pmod7
+# Dela upp exponenten
+$ 2026=337\cdot6+4
+$ 3^{2026}\equiv3^4=81\equiv4\pmod7
+$ 5^{2026}\equiv5^4=625\equiv2\pmod7
+# Addera resterna
+$ 4+2=6
+= Resten är 6.
+## 2.65
+? Vilken rest ger varje faktor vid division med 5?
+# Byt talen mot deras rester
+$ 17\equiv2\qquad23\equiv3\pmod5
+# Multiplicera resterna
+$ 17\cdot23\equiv2\cdot3=6\equiv1\pmod5
+= 1.
+## 2.90
+? Vilken rest ger varje term vid division med 9?
+# Byt talen mot deras rester
+$ 37\equiv1\qquad58\equiv4\pmod9
+# Addera resterna
+$ 37+58\equiv1+4=5\pmod9
+= 5.
+## 2.91
+? Vilket negativt tal är 2 kongruent med modulo 3?
+# Byt basen mot \(-1\)
+$ 2\equiv-1\pmod3
+# Beräkna potensen
+$ 2^{10}\equiv(-1)^{10}=1\pmod3
+= 1.
+## 2.92
+? Vilken rest ger varje faktor vid division med 7?
+# Byt talen mot deras rester
+$ 46\equiv4\qquad29\equiv1\pmod7
+# Multiplicera resterna
+$ 46\cdot29\equiv4\cdot1=4\pmod7
+= 4 äpplen.
+## 2.93
+? Vilka slutsiffror får \(8^1\), \(8^2\), \(8^3\) och så vidare? När börjar de om?
+# Slutsiffran är resten modulo 10
+$ 8^1=8
+$ 8^2=64\equiv4\pmod{10}
+$ 8^3\equiv4\cdot8=32\equiv2\pmod{10}
+$ 8^4\equiv2\cdot8=16\equiv6\pmod{10}
+$ 8^5\equiv6\cdot8=48\equiv8\pmod{10}
+Slutsiffrorna 8, 4, 2 och 6 upprepas.
+# Dela exponenten med 4
+$ 2027=506\cdot4+3
+Slutsiffran är alltså densamma som för \(8^3\).
+= Resten är 2.
+## 2.119
+? Vad blir differensen? Vilken multipel av 5 kan man lägga till för att få ett tal mellan 0 och 4?
+# Byt talen mot deras rester
+$ 18\equiv3\qquad47\equiv2\pmod5
+# Subtrahera resterna
+$ 18-47\equiv3-2=1\pmod5
+= 1.
+## 2.120
+? Vad är 4 kongruent med modulo 5? Vad är \(3^2\) kongruent med?
+# Hitta potenser som är kongruenta med \(-1\)
+$ 3^2=9\equiv-1\pmod5
+$ 4\equiv-1\pmod5
+# Beräkna de två potenserna
+$ 3^{50}=(3^2)^{25}\equiv(-1)^{25}=-1\pmod5
+$ 4^{50}\equiv(-1)^{50}=1\pmod5
+# Addera resterna
+$ -1+1=0
+= Resten är 0.
+## 2.137
+? Vilken multipel av 7 ska man lägga till för att få ett tal mellan 0 och 6?
+# Lägg till en multipel av 7
+$ -23+4\cdot7=-23+28=5
+$ -23\equiv5\pmod7
+= 5.
+## 2.196
+? Vilken rest ger varje term vid division med 9?
+# Byt talen mot deras rester
+$ 58\equiv4\qquad79\equiv7\pmod9
+# Addera resterna
+$ 58+79\equiv4+7=11\equiv2\pmod9
+= 2 elever.
+## 2.197
+? Vilken rest ger 17 vid division med 5?
+# Byt talen mot deras rester
+$ 17\equiv2\pmod5
+# Kvadrera resten
+$ 17^2\equiv2^2=4\pmod5
+= Resten är 4.
+## 2.199
+? Vilket tal ska 4 multipliceras med för att ge resten 1 vid division med 7?
+# Hitta inversen till 4
+$ 4\cdot2=8\equiv1\pmod7
+# Multiplicera båda leden med 2
+$ x\equiv3\cdot2=6\pmod7
+# Kontrollera
+$ 4\cdot6=24\equiv3\pmod7
+= \(x\equiv6\pmod7\), alltså \(x=6+7k\), där \(k\) är ett heltal.
+## 2.200
+? Vad ska talet divideras med för att resten ska bli de två sista siffrorna?
+# De två sista siffrorna är resten modulo 100
+$ 3^{10}=59 049\equiv49\pmod{100}
+# Kvadrera resten
+$ 3^{20}=(3^{10})^2\equiv49^2=2401\equiv1\pmod{100}
+Resten 1 skrivs 01 med två siffror.
+= 01.
+## 2.318
+? Vilken rest ger 7 vid division med 5?
+# Byt talen mot deras rester
+$ 7\equiv2\pmod5
+# Beräkna potensen
+$ 7^3\equiv2^3=8\equiv3\pmod5
+= Resten är 3.
+## 2.319
+? Vilken multipel av 8 ligger närmast 23?
+# Byt basen mot \(-1\)
+$ 23=3\cdot8-1
+$ 23\equiv-1\pmod8
+# Beräkna potensen
+$ 23^7\equiv(-1)^7=-1\equiv7\pmod8
+= Resten är 7.
+## 2.320
+? Vilken rest ger 2026 vid division med 11?
+# Byt talen mot deras rester
+$ 2026=184\cdot11+2
+$ 2026\equiv2\pmod{11}
+# Kvadrera resten
+$ 2026^2\equiv2^2=4\pmod{11}
+= Resten är 4.
+## 2.535
+? Hur många hela veckor ryms i 1 000 dagar? Hur många dagar blir över?
+# Veckodagarna upprepas var sjunde dag: räkna modulo 7
+$ 1000=142\cdot7+6
+$ 1000\equiv6\pmod7
+# Räkna 6 dagar framåt från tisdag
+Sex dagar framåt är samma veckodag som en dag bakåt.
+= Måndag.
+## 2.536
+? Hur många hela veckor ryms i 100 dagar? Åt vilket håll ska man räkna?
+# Veckodagarna upprepas var sjunde dag: räkna modulo 7
+$ 100=14\cdot7+2
+$ 100\equiv2\pmod7
+# Räkna 2 dagar bakåt från fredag
+= Onsdag.
+## 2.538
+? Hur många hela veckor ryms i 365 dagar? Hur många dagar blir över?
+# Veckodagarna upprepas var sjunde dag: räkna modulo 7
+$ 365=52\cdot7+1
+$ 365\equiv1\pmod7
+# Räkna 1 dag framåt från onsdag
+= Torsdag.
+## 2.557
+? Kan talet delas upp i två delar som är lätta att dividera med 13?
+# Dela upp talet
+$ 26 039=26 000+39
+# Undersök delarna
+$ 26 000=2000\cdot13
+$ 39=3\cdot13
+Båda delarna är delbara med 13.
+= Resten är 0.
+## 2.558
+? Kan talet delas upp så att en del är lätt att dividera med 17?
+# Dela upp talet
+$ 1750=1700+50
+# Undersök delarna
+$ 1700=100\cdot17
+$ 50=2\cdot17+16
+= Resten är 16.
+## 2.559
+? Vilka rester ger \(2^1\), \(2^2\), \(2^3\) och så vidare vid division med 6? När börjar de om?
+# Hitta mönstret i potensernas rester
+$ 2^1\equiv2\pmod6
+$ 2^2\equiv4\pmod6
+$ 2^3=8\equiv2\pmod6
+Resterna växlar mellan 2 och 4. Jämna exponenter ger 4.
+# Använd mönstret
+Exponenten 10 är jämn.
+= Resten är 4.
+## 2.560
+? Vilken potens av 3 är kongruent med 1 modulo 7?
+# Hitta en potens som är kongruent med 1
+$ 3^3=27\equiv-1\pmod7
+$ 3^6\equiv(-1)^2=1\pmod7
+# Dela upp exponenten med hjälp av \(3^6\)
+$ 20=3\cdot6+2
+$ 3^{20}=(3^6)^3\cdot3^2\equiv1\cdot9\equiv2\pmod7
+= Resten är 2.
+## 2.561
+? Vilka slutsiffror får \(7^1\), \(7^2\), \(7^3\) och så vidare? När börjar de om?
+# Slutsiffran är resten modulo 10
+Slutsiffrorna för 7, 49, 343 och 2 401 är 7, 9, 3 och 1. Sedan börjar de om.
+# Dela exponenten med 4
+$ 23=5\cdot4+3
+Slutsiffran är densamma som för \(7^3\).
+= Slutsiffran är 3.
+## 2.562
+? Vilka slutsiffror får \(3^1\), \(3^2\), \(3^3\) och så vidare? När börjar de om?
+# Slutsiffran är resten modulo 10
+Slutsiffrorna för 3, 9, 27 och 81 är 3, 9, 7 och 1. Sedan börjar de om.
+# Dela exponenten med 4
+$ 14=3\cdot4+2
+Slutsiffran är densamma som för \(3^2\).
+= Slutsiffran är 9.
+## 2.563
+? Vilka rester ger \(a\) och \(b\)? Vad händer när talen adderas?
+# Addera resterna
+$ a+b\equiv2+3=5\pmod7
+= Resten är 5.
+## 2.564
+? Vilka rester ger \(a\) och \(b\)? Vad händer när talen multipliceras?
+# Multiplicera resterna
+$ ab\equiv2\cdot3=6\pmod7
+= Resten är 6.
+## 2.565
+? Vilken rest ger \(a\)? Vad händer när talet kvadreras?
+# Kvadrera resten
+$ a^2\equiv5^2=25\pmod7
+# Bestäm resten
+$ 25=3\cdot7+4
+= Resten är 4.
+## 2.566
+? Vad vet du om talet \(n-1\)?
+# Talet \(n-1\) är delbart med 3, 5 och 7
+$ \text{MGM}(3, 5, 7)=3\cdot5\cdot7=105
+# Beräkna det minsta talet
+\(n\) är större än 7, så \(n-1=0\) är inte möjligt.
+$ n-1=105
+$ n=106
+= \(n=106\).
+## 2.567
+? Vilken rest ger 10 vid division med 7? Vad blir den resten i kvadrat?
+# Byt talen mot deras rester
+$ 10\equiv3\pmod7
+# Beräkna potensen stegvis
+$ 10^2\equiv3^2=9\equiv2\pmod7
+$ 10^6=(10^2)^3\equiv2^3=8\equiv1\pmod7
+= Resten är 1.
+## 2.568
+? Vilken rest ger 10 vid division med 9?
+# Byt talen mot deras rester
+$ 10\equiv1\pmod9
+# Räkna med resten
+$ 10^4+3\equiv1^4+3=4\pmod9
+= Resten är 4.
+## 2.586
+? Vilken slutsiffra får varje potens? När börjar slutsiffrorna om?
+# Hitta potenser som är kongruenta med 1 modulo 10
+$ 3^4=81\equiv1\pmod{10}
+$ 7^4=2401\equiv1\pmod{10}
+# Dela upp exponenten
+$ 2026=506\cdot4+2
+$ 3^{2026}=(3^4)^{506}\cdot3^2\equiv1\cdot9=9\pmod{10}
+$ 7^{2026}=(7^4)^{506}\cdot7^2\equiv1\cdot49\equiv9\pmod{10}
+# Addera slutsiffrorna
+$ 9+9=18\equiv8\pmod{10}
+= Den sista siffran är 8.
+## 2.674
+? Vad blir resten vid divisionen?
+a)
+# Bestäm resten
+$ 18=2\cdot7+4
+= 4.
+b)
+# Bestäm resten
+$ 147=8\cdot17+11
+= 11.
+c)
+# Använd siffersumman
+Ett tal och dess siffersumma ger samma rest vid division med 3.
+$ 3+4+0+1=8
+$ 8=2\cdot3+2
+= 2.
+## 2.676
+? Vilka tal under 120 uppfyller ett av villkoren? Vilket av dem uppfyller också det andra?
+# Räkna upp talen som ger resten 14 vid division med 15
+14, 29, 44, 59, 74, 89, 104 och 119.
+# Pröva resten vid division med 8
+\(a\) ska ge resten 5 och måste därför vara udda.
+$ 29=3\cdot8+5
+$ 59=7\cdot8+3
+$ 89=11\cdot8+1
+$ 119=14\cdot8+7
+= \(a=29\).
+## 2.677
+? Vad måste \(k\) dela för att de två talen ska vara kongruenta?
+a)
+# Skillnaden ska vara delbar med \(k\)
+$ 13-4=9
+# Räkna upp delarna
+Delarna till 9 är 1, 3 och 9. Av dem ligger 3 och 9 mellan 3 och 10.
+= \(k=3\) och \(k=9\).
+b)
+# Skillnaden ska vara delbar med \(k\)
+$ 38-18=20
+# Räkna upp delarna
+Delarna till 20 är 1, 2, 4, 5, 10 och 20. Av dem ligger 4, 5 och 10 mellan 3 och 10.
+= \(k=4\), \(k=5\) och \(k=10\).
+## 2.678
+? Vilka tal är kongruenta med det givna? Vilket av dem ligger i intervallet?
+a)
+# Dra bort multipler av 23
+$ 43-23=20
+$ 20-23=-3
+Talet \(-3\) ligger i intervallet.
+= \(a=-3\).
+b)
+# Lägg till multipler av 21
+$ -11+5\cdot21=94
+Talet 94 ligger i intervallet.
+= \(a=94\).
+c)
+# Dra bort en multipel av 31
+$ 24-31=-7
+Talet \(-7\) ligger i intervallet.
+= \(a=-7\).
+## 2.679
+? Efter hur lång tid visar klockan samma tid igen? Hur är det med veckodagarna?
+a)
+# Klockan upprepas var tolfte timme: räkna modulo 12
+$ 80=6\cdot12+8
+# Flytta visaren 8 timmar
+$ 11+8=19\equiv7\pmod{12}
+= 7.00.
+b)
+# Klockan upprepas var 24:e timme: räkna modulo 24
+$ 45=1\cdot24+21
+# Räkna 21 timmar framåt
+$ 12+21=33\equiv9\pmod{24}
+= 09.00.
+c)
+# Veckodagarna upprepas var sjunde dag: räkna modulo 7
+$ 1000=142\cdot7+6
+Sex dagar efter tisdag är måndag.
+= Måndag.
+## 2.680
+? Vad måste gälla för \(a-2\)? Vilket är det minsta möjliga värdet på det talet?
+# Talet minus 2 är delbart med 3, 5 och 7
+Kalla talet \(a\). Då är \(a-2\) en multipel av \(3\cdot5\cdot7=105\).
+$ a=2+105k
+# Hitta det minsta positiva talet
+\(k=0\) ger \(a=2\).
+# Kontrollera
+Talet 2 är mindre än 3, 5 och 7. Kvoten blir därför 0 och resten 2 i alla tre divisionerna.
+= 2.
+## 2.681
+? Vad måste gälla för antalet minus 1?
+# Antalet minus 1 är delbart med 3, 12 och 18
+$ 12=2^2\cdot3
+$ 18=2\cdot3^2
+$ \text{MGM}(3, 12, 18)=2^2\cdot3^2=36
+# Lägg till myntet som blir över
+$ 36+1=37
+= 37 mynt.
+## 2.683
+? Vad blir uttrycket när \(a\) och \(b\) byts mot sina rester?
+a)
+# Byt talen mot deras rester
+$ 2a+3b\equiv2\cdot4+3\cdot9=35\pmod{13}
+# Bestäm resten
+$ 35=2\cdot13+9
+= \(c=9\).
+b)
+# Byt talen mot deras rester
+$ a^2+b^2\equiv4^2+9^2=97\pmod{13}
+# Bestäm resten
+$ 97=7\cdot13+6
+= \(c=6\).
+c)
+# Byt talen mot deras rester
+$ a^3\equiv4^3=64\equiv12\pmod{13}
+$ b^3\equiv9^3=729\equiv1\pmod{13}
+# Subtrahera
+$ a^3-b^3\equiv12-1=11\pmod{13}
+= \(c=11\).
+## 2.684
+? Vilken potens är kongruent med 1 eller med \(-1\)?
+a)
+# Byt basen mot \(-1\)
+$ 2\equiv-1\pmod3
+$ 2^{101}\equiv(-1)^{101}=-1\equiv2\pmod3
+= 2.
+b)
+# Hitta en potens som är kongruent med 1
+$ 2^3=8\equiv1\pmod7
+# Dela upp exponenten
+$ 101=33\cdot3+2
+$ 2^{101}=(2^3)^{33}\cdot2^2\equiv1\cdot4=4\pmod7
+= 4.
+c)
+# Hitta en potens som är kongruent med 1
+$ 3^3=27\equiv-1\pmod7
+$ 3^6\equiv(-1)^2=1\pmod7
+# Dela upp exponenten
+$ 456=76\cdot6
+$ 3^{456}=(3^6)^{76}\equiv1^{76}=1\pmod7
+= 1.
+d)
+# Slutsiffran är resten modulo 10
+$ 7^2=49\equiv-1\pmod{10}
+$ 7^4\equiv(-1)^2=1\pmod{10}
+# Dela upp exponenten
+$ 104=26\cdot4
+$ 7^{104}=(7^4)^{26}\equiv1^{26}=1\pmod{10}
+= 1.
+## 2.686
+? Vad blir \(5x\) kongruent med? Får man dela båda leden med 5?
+# Addera 10 till båda leden
+$ 5x\equiv40\pmod7
+# Dela med 5
+5 och 7 har ingen gemensam faktor. Därför får båda leden delas med 5.
+$ x\equiv8\equiv1\pmod7
+# Kontrollera
+$ 5\cdot1-10=-5
+$ 30-(-5)=35=5\cdot7
+= \(x=1\).
+## 2.687
+? Vad blir uttrycket när \(m\) och \(n\) byts mot sina rester?
+a)
+# Byt talen mot deras rester
+$ 5m+2n\equiv5\cdot3+2\cdot6=27\pmod8
+# Bestäm resten
+$ 27=3\cdot8+3
+= Resten är 3.
+b)
+# Byt talen mot deras rester
+$ 3mn\equiv3\cdot3\cdot6=54\pmod8
+# Bestäm resten
+$ 54=6\cdot8+6
+= Resten är 6.
+c)
+# Byt talen mot deras rester
+$ 3m-2n\equiv3\cdot3-2\cdot6=-3\pmod8
+# Lägg till 8 så att resten blir positiv
+$ -3+8=5
+= Resten är 5.
+## 2.688
+? Vad gäller alltid för resten jämfört med divisorn?
+a)
+# Hitta multipeln av 11 närmast under \(-39\)
+$ -4\cdot11=-44
+# Beräkna resten
+$ r=-39-(-44)=5
+= \(r=5\).
+b)
+# Lös ekvationen
+$ 11a=102-3=99
+$ a=9
+Villkoret \(3\lt a\) är uppfyllt.
+= \(a=9\).
+c)
+# Ställ upp ekvationen
+$ 452=18a+20
+# Lös ekvationen
+$ 18a=432
+$ a=24
+Resten 20 är mindre än 24, så villkoret är uppfyllt.
+= \(a=24\).

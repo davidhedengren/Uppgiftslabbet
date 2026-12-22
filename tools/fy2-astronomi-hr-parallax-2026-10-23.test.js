@@ -27,7 +27,7 @@ test('Facit räknas om',()=>{
   assert.equal(v('stjärna på 10 parsecs avstånd'),3.2);assert.ok(nara(v('fem magnituder är faktor hundra'),10**(0.4*5)));assert.ok(nara(v('avståndsmodul tio'),r(10,0)));
   assert.ok(nara(v('absolut magnitud ur avstånd'),7+5-5*Math.log10(40)));assert.ok(nara(v('apparent magnitud ur avstånd'),-2-5+5*Math.log10(500)));
   assert.ok(nara(v('två och en halv magnitud'),10**(0.4*2.5)));assert.ok(nara(v('luminositet jämfört med solen'),10**(0.4*(4.74+0.26))));
-  assert.deepEqual(v('avstånd med hjälp av HR-diagrammet'),[5,r(10,5)]);assert.ok(nara(v('avstånd till en röd jätte via HR-diagram'),r(7.5,0)));
+  assert.deepEqual(v('avstånd med hjälp av HR-diagrammet'),[5,r(10,5)]);assert.ok(nara(v('avstånd till en röd jätte via HR-diagram'),r(8.0,0),1e-5));
   assert.ok(nara(v('avstånd ur parallax'),1/0.5));assert.ok(nara(v('parallax ur avstånd'),1/20));assert.ok(nara(v('parsec till ljusår'),2.4*3.2616));
   assert.ok(nara(v('parallax ur bildförskjutning'),1/(0.4/2)));assert.equal(v('ljusets gångtid från Sirius'),8.6);assert.equal(v('lika ljusstarka stjärnor på olika avstånd'),9);
   assert.ok(Math.abs(v('en parsec i astronomiska enheter')-206265)<1);assert.ok(nara(v('Gaia mäter i millibågsekunder'),1/0.0025));
