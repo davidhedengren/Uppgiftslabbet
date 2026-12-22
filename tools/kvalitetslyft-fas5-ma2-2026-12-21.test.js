@@ -1064,3 +1064,17 @@ test('andragradsekvationer_tillampningar (2.289–6.19): egna steg, varierade me
   assert.match(id('2.503').s, /rötterna till/);
   assert.match(id('2.717').spelDelar[0].s, /5,30 cm[^<]*2,99 cm/);
 });
+
+test('andragradsekvationer_tillampningar (2.1073–2.1084): rubriker, varierade metoder och ledtrådar i matematikläge', () => {
+  for (let n = 1073; n <= 1084; n++) {
+    const x = '2.' + n, q = id(x);
+    assert.equal(q.omr, 'andragradsekvationer_tillampningar', x);
+    const steg = q.s.split('<li>').length - 1;
+    assert.ok(steg >= 2, x);
+    assert.equal((q.s.match(/facit-rubrik/g) || []).length, steg, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\quad|förkastas/, x);
+    assert.match(q.ledtrad, /\\\(/, x);
+  }
+  assert.match(id('2.1074').s, /Kvadratkomplettering/);
+  for (const x of ['2.1080', '2.1083']) assert.match(id(x).s, /Nollproduktmetoden/, x);
+});

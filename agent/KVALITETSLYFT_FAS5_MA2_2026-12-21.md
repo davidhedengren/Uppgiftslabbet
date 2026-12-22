@@ -1561,4 +1561,22 @@ Kontroller:
 - Validatorn gav inga nya fynd.
 - Hela Ma2-sviten går igenom med samma kända fel.
 
-Nästa: `andragradsekvationer_tillampningar` 2.1073–2.1084.
+Nästa: `andragradsekvationer_tillampningar` 2.1073–2.1084, se nedan.
+
+## `andragradsekvationer_tillampningar`, tredje delen: 2.1073–2.1084
+
+Den här delen omfattar 12 uppgifter (`tools/bygg-fas5-ma2-tillampningar-c-2026-12-22.py`).
+
+Vad som var fel:
+- Åtta facit var formelrader utan rubriker, och ”förkastas” stod inom parentes på samma rad som roten.
+- De övriga hade ⇒ och \quad.
+
+Vad som ändrades:
+- Modell, lösning och prövning av roten står nu i egna steg.
+- Metoderna varierar: kvadratrotsmetoden i fyra uppgifter, kvadratkomplettering (2.1074), nollproduktmetoden
+  (2.1080, 2.1083) och pq-formeln i fyra uppgifter.
+- Alla ledtrådar skriver matematik i matematikläge.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `andragradsekvationer_tillampningar` 2.1742–2.1773.
