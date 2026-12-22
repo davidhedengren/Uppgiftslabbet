@@ -2919,3 +2919,23 @@ test('korrelationskoefficient (4.376–4.383): steglista per del, GeoGebras r oc
   assert.match(id('4.376').spelDelar[2].s, /−0\.2514/);
   assert.match(id('4.379').spelDelar[1].s, /−0\.6411/);
 });
+
+test('tabeller och diagram (4.307–4.2011): rubriker som säger vad som läses av eller räknas', () => {
+  const ids = ['4.307', '4.308', '4.309', '4.312', '4.314', '4.318', '4.320', '4.500', '4.501', '4.502', '4.503', '4.505',
+    '4.506', '4.507', '4.508', '4.509', '4.510', '4.2000', '4.2001', '4.2002', '4.2003', '4.2004', '4.2005', '4.2006',
+    '4.2007', '4.2008', '4.2009', '4.2010', '4.2011'];
+  const ord = ['4.307', '4.308', '4.309', '4.500', '4.502', '4.503', '4.505', '4.510', '4.2007'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, q.alternativ, (q.spelDelar || []).map(d => [d.s, d.ledtrad, d.alternativ])]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|aligned|gathered|alltså|[Uu]ngefär|dessutom|\bCa\b/, x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.doesNotMatch(q.s, /facit-rubrik">(Läs av i (diagrammet|tabellen)|Addera|Andel|Skillnad)</, x);
+    if (!ord.includes(x)) assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    if (q.alternativ) {
+      const ratt = q.alternativ.filter(a => a.ratt).map(a => a.txt);
+      assert.ok(ratt.some(t => q.s.includes('<strong>Svar:</strong> ' + t)), x);
+    }
+  }
+  assert.equal(id('4.320').rättSvar, 'Nej, B har cirka 79 % klara totalt, medan A har 70 %.');
+});

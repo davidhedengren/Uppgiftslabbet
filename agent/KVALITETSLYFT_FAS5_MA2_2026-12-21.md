@@ -4058,4 +4058,19 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
 
-Nästa: `tabeller_diagram` (62).
+Nästa: `tabeller_diagram` (62), se nedan.
+
+## `tabeller_diagram`, första delen: 4.307–4.2011
+
+29 uppgifter (`tools/bygg-fas5-ma2-tabeller-a-2026-12-22.py`).
+
+- Mallrubriker som ”Läs av i diagrammet”, ”Addera” och ”Andel” säger nu vad som läses av eller räknas, till exempel ”Vecka 37 minus vecka 39: \(50-20\)” och ”Stapeln för banan”.
+- Rena avläsningar utan räkning har rubriker i ord: 4.307, 4.308, 4.309, 4.500, 4.502, 4.503, 4.505, 4.510 och 4.2007.
+- 4.308, 4.312, 4.314, 4.318 och 4.320 saknade steglista och har fått nya facit.
+- I 4.320 står ”cirka 79 %” i det rätta alternativet och i `rättSvar`.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `tabeller_diagram` 4.2061–4.2196.
