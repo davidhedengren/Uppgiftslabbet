@@ -3865,4 +3865,18 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
 
-Nästa: `ladagram` 4.282–4.2147.
+Nästa: `ladagram` 4.282–4.2147, se nedan.
+
+## `ladagram`, andra delen: 4.282–4.2147
+
+37 uppgifter (`tools/bygg-fas5-ma2-ladagram-b-2026-12-22.py`). Därmed är området klart med alla 74 uppgifter.
+
+- Samma arbetssätt som i första delen. `rader` delar nu också \Rightarrow utan mellanslag (4.360).
+- Breda rader i 4.282 (summorna står i tre rader) och 4.296 (den sorterade listan står på två rader) är uppdelade.
+- 4.297, 4.2032, 4.2085, 4.2144 och 4.2147 är rena tolkningar eller avläsningar och har ingen formel i rubriken.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `standardavvikelse` (92).
