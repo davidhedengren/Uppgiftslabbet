@@ -3057,3 +3057,19 @@ test('vård och omsorg (5.53–5.180): steglistor, grafisk lösning och eget huv
   assert.match(id('5.179').s, /221\{,\}7/);
   assert.match(id('5.160').alternativ.find(a => a.ratt).txt, /^Cirka 90 %/);
 });
+
+test('VVS och fastighet (5.69–5.89): steglistor, sammanhängande facit och inga extrapolationer', () => {
+  const ids = ['5.69', '5.72', '5.73', '5.75', '5.76', '5.77', '5.78', '5.79', '5.80', '5.81', '5.82', '5.83', '5.84',
+    '5.85', '5.86', '5.87', '5.88', '5.89'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, q.alternativ, q.spelDelar]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|aligned|gathered|alltså|[Uu]ngefär|dessutom|\bCa\b|[Ee]xtrapol/, x);
+    assert.doesNotMatch(q.s, /facit-rubrik">—</, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.t, /qquad/, x);
+    if (!/<p>a\)/.test(q.t)) assert.doesNotMatch(q.s, /facit-mark/, x);
+  }
+  assert.match(id('5.82').s, /pq-formeln/);
+  assert.match(id('5.79').s, /7\{,\}04/);
+});
