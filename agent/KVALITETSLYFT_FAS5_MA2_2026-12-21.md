@@ -3459,4 +3459,20 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och `granska-svg` ger 0 ERROR och inga varningar i figurerna.
 
-Nästa: `likformighet` 3.209–3.412.
+Nästa: `likformighet` 3.209–3.412, se nedan.
+
+## `likformighet`, andra delen: 3.209–3.404
+
+Den här delen omfattar 13 uppgifter (`tools/bygg-fas5-ma2-likformighet-b-2026-12-22.py`).
+
+- Facit 3.398–3.404 bestod bara av ”facit-metod”-stycken, med räkningar i löptext. Nu är de stegfacit där proportionen står i rubriken, till exempel ”Likformiga trianglar: \(\frac{x}{x+8}=\frac{9}{15}\)”, och varje räkning står på en egen rad.
+- Varför trianglarna är likformiga står i facit: gemensam vinkel och rät vinkel, eller parallella sidor.
+- Senare delar räknar själva om det de behöver: \(DB\) i 3.402 b och arean i 3.404 b.
+- 3.398 b räknar omkretsen direkt med längdskalan.
+- 3.399 och 3.400 har bara ett delkort. Där har ”a)” tagits bort ur ledtrådarna, och bokstäverna står i matematikläge.
+
+Svaren är oförändrade. Inga figurer har ändrats.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `likformighet` 3.409–3.517.

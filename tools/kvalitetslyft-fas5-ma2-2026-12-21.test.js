@@ -2313,3 +2313,19 @@ test('likformighet (3.07–3.161): proportionen i rubriken, skuggfigurer och 3.1
   assert.doesNotMatch(id('3.161').s + id('3.161').ledtrad, /höjdsats|h\^2=pq/);
   assert.match(id('3.161').s, /\\frac\{h\}\{4\}=\\frac\{9\}\{h\}/);
 });
+
+test('likformighet (3.209–3.404): proportionen i rubriken och delfacit som står på egna ben', () => {
+  const ids = ['3.209', '3.246', '3.247', '3.297', '3.311', '3.335', '3.398', '3.399', '3.400', '3.401', '3.402', '3.403',
+    '3.404'];
+  for (const x of ids) {
+    const q = id(x);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      assert.match(d.s, /facit-steglista/, x);
+      assert.match(d.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+      assert.doesNotMatch(d.s, /facit-metod|\\Rightarrow|\\q?quad|[Aa]lltså/, x);
+    }
+  }
+  for (const x of ['3.399', '3.400']) assert.doesNotMatch(id(x).ledtrad, /^<p>a\)/, x);
+  assert.match(id('3.402').spelDelar[1].s, /x=2\{,\}0/);
+  assert.match(id('3.404').spelDelar[1].s, /24\\cdot\\frac94/);
+});
