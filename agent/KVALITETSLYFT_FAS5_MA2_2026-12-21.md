@@ -1277,4 +1277,29 @@ Kontroller:
 - Hela Ma2-sviten går igenom med samma kända fel. Det gäller också `ma2-pq-metod-2026-11-04`,
   `ma2-pq-runda2-2026-11-04` och `ma2-pq-runda3-2026-11-04`.
 
-Nästa: `losningsformel_andragrad` 2.1012–2.1222.
+Nästa: `losningsformel_andragrad` 2.1012–2.1222, se nedan.
+
+## `losningsformel_andragrad`, andra delen: 2.1012–2.1023 och 2.1217–2.1222
+
+Byggskript: `tools/bygg-fas5-ma2-losningsformel-b-2026-12-22.py`. Alla 18 uppgifter är omskrivna, och svaren är
+omräknade och oförändrade.
+
+Vad som var fel:
+- Sju facit var bara formelrader utan rubriker.
+- 2.1012, 2.1014 och 2.1017 hade bara ett steg eller använde ⇒.
+- 2.1217, 2.1220 och 2.1222 hade gathered-block.
+- Fem ledtrådar var samma rad, bara pq-formeln.
+- 2.1014 skrev x² utan matematikläge.
+- Uppgiftstexten i 2.1221 hade en rad som var för bred på mobil.
+
+Vad som ändrades:
+- Facit följer samma gång som i första delen.
+- Ledtrådarna är skrivna för varje uppgift.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (18 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel, också `ma2-omgang-2-2026-10-24` och `ma2-niva3-tunna-2026-10-26`.
+
+Nästa: `losningsformel_andragrad` 2.1870–2.1901.

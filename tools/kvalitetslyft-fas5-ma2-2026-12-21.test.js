@@ -900,3 +900,19 @@ test('losningsformel_andragrad (2.02–2.766): pq-formeln i rubriken, insättnin
   assert.notEqual(id('2.170').s, id('2.744').s);
   assert.doesNotMatch(id('2.43').ledtrad, /\(p=4\)/);
 });
+
+test('losningsformel_andragrad (2.1012–2.1023, 2.1217–2.1222): rubrik på varje steg, egna ledtrådar i stället för bara formeln', () => {
+  const ids = [];
+  for (let n = 1012; n <= 1023; n++) ids.push('2.' + n);
+  for (let n = 1217; n <= 1222; n++) ids.push('2.' + n);
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'losningsformel_andragrad', x);
+    const steg = q.s.split('<li>').length - 1;
+    assert.ok(steg >= 2, x);
+    assert.equal((q.s.match(/facit-rubrik/g) || []).length, steg, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\quad|aligned|gathered/, x);
+    assert.doesNotMatch(q.ledtrad, /^<p>\\\(x=-\\dfrac p2\\pm/, x);
+  }
+  assert.doesNotMatch(id('2.1221').t, /\\quad/);
+});
