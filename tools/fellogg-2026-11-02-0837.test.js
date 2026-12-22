@@ -3,7 +3,7 @@ const c={window:{}};vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../u
 test('Endast den verkliga nollaxeln är mörk och x-beteckningar följer den',()=>{
  for(const [id,y] of [['3.1201','200.667'],['3.1202','76.0'],['3.1203','89.6'],['3.1204','161.0'],['3.1205','200.667']]){
   const t=q(id).t;assert.doesNotMatch(t,/M60 280L443 280/);assert.ok(t.includes(`M60 ${y}L443 ${y}`),id);assert.match(t,/<text x="449"[^>]*>x<\/text>/,id);
-  const labels=[...t.matchAll(/<text x="[\d.]+" y="([\d.]+)" font-family="Arial,sans-serif" font-size="16" text-anchor="middle" fill="#243447">[-\d]+<\/text>/g)];assert.equal(labels.length,5,id);assert.ok(labels.every(m=>Math.abs(+m[1]-Number(y)-21)<.002),id);
+  const labels=[...t.matchAll(/<text x="[\d.]+" y="([\d.]+)" font-family="Arial,sans-serif" font-size="16" text-anchor="middle" fill="#243447">[-−\d]+<\/text>/g)];assert.equal(labels.length,5,id);assert.ok(labels.every(m=>Math.abs(+m[1]-Number(y)-21)<.002),id);
  }assert.match(q('3.1206').t,/M60 280L443 280/);
 });
 test('Avrundningsbara längder använder exakta beräkningsvärden och måttenhet',()=>{
