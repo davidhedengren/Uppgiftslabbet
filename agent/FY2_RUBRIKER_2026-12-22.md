@@ -36,6 +36,8 @@ Kvalitetslyftet fas 5, påbörjat 2026-12-22 (Claude Code). 1 471 av 1 928 facit
 | Växelström, spole och kondensator (`vaxelstrom_spole_kondensator`) | 27 | 2026-12-22 |
 | Spolar (`spolar`) | 70 | 2026-12-22 |
 | Elektromagnetiska vågor (`em_vagor`) | 28 | 2026-12-22 |
+| Vågrörelselära (`vagrorelselara`) | 32 | 2026-12-22 |
+| Temperaturstrålning (`temperaturstralning`) | 23 | 2026-12-22 |
 
 ## Ronder
 
@@ -126,6 +128,13 @@ Kvalitetslyftet fas 5, påbörjat 2026-12-22 (Claude Code). 1 471 av 1 928 facit
 - Högerhandsregeln beskrivs likadant på alla 32 kort där man ser spolen eller slingan framifrån.
 - Hälften av ledtrådarna i spolområdet var samma långa text om höger hand, även på räknekorten. De frågar nu efter rätt samband.
 
+### Rond 12, 2026-12-22
+
+- Gitterekvationen skrivs \(d\sin\alpha=n\lambda\) som i formelsamlingen. I 4.23 och 4.320 hette ordningen m i figur och text och n i de andra korten. Nu heter den n överallt.
+- 4.23 hade samma gitter och laser som 4.5 och har fått 500 linjer per mm.
+- Ledtrådarna i temperaturstrålning räknade upp båda lagarna oavsett uppgift. De frågar nu efter rätt samband.
+- Facit räknar om till kelvin i ett eget steg.
+
 ## Kvar att göra
 
-- 431 facit utan rubriker.
+- 376 facit utan rubriker.

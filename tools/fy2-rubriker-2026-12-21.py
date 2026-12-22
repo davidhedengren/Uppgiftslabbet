@@ -61,6 +61,9 @@ TEXT = {
     **{i: [(' Motivera ditt svar.', '')] for i in ('3.209', '3.210', '3.213', '3.214')},
     '4.61': [('100 MHz', '150 MHz')],
     '4.334': [(r'1{,}00\cdot10^{8}', r'4{,}00\cdot10^{7}')],
+    # Ordningen heter n i formelsamlingen och i de andra korten.
+    '4.23': [('600 linjer per mm', '500 linjer per mm'), ('>m = 0<', '>n = 0<'), ('>m<', '>n<')],
+    '4.320': [(r'ordningen \(m\)', r'ordningen \(n\)'), ('>m = 0<', '>n = 0<'), ('>m<', '>n<')],
     '3.443': [('jordmagnetfältet 50 µT', 'jordmagnetfältet 54 µT'), ('vektor B, 50 mikrotesla', 'vektor B, 54 mikrotesla'), ('B = 50 µT', 'B = 54 µT')],
     '3.438': [('En 0,50 m lång stav rör sig med farten 4,0 m/s', 'En 0,35 m lång stav rör sig med farten 6,0 m/s')],
     '3.533': [('utvecklas sammanlagt', 'utvecklas totalt')],
