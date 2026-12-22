@@ -2643,4 +2643,22 @@ Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten �
 
 Området är klart: 51 av 81 uppgifter är omskrivna. Ett områdestest kräver en rubrik med matematik i alla 81 och förbjuder ⇒, ⇔, aligned, gathered, \quad, ”alltså”, ”ungefär” och ”dessutom”.
 
-Nästa: `jamfora_exponential_potens`.
+Nästa: `jamfora_exponential_potens`, se nedan.
+
+## `jamfora_exponential_potens`, första delen: 2.27–2.380
+
+Området har 73 uppgifter, och cirka 51 av dem behöver arbete. Den här delen omfattar 12 av de äldsta korten
+(`tools/bygg-fas5-ma2-jamfora-exp-pot-a-2026-12-22.py`).
+
+Vad som ändrades:
+- De hade facit utan rubriker, lösa formler som ”\[t=5\]:” mitt i en mening, ”alltså”, ”ungefär” och ”eleven” om Ali.
+- Nu säger rubrikerna vilket värde som prövas, till exempel ”Pröva \(x=13\)” och ”För stora \(x\) vinner \(2^x\)”.
+- 2.203 och 2.204 visar de prövade heltalen med värden (\(A(27)=10\,935\), \(B(27)\approx11\,921\); \(f(14)=784\), \(g(14)\approx876\)).
+- Delkorten i 2.68, 2.202 och 2.232 har fått eget facit med rubrik och egen ledtråd.
+- I 2.201 stod funktionerna i uppgiftstexten på en rad med \qquad, som blev för bred på mobil. Nu står de i löptext.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `jamfora_exponential_potens` 2.444–2.803.

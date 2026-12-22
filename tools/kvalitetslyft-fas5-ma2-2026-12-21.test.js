@@ -1702,3 +1702,15 @@ test('exponentialgraf (2.1914–2.1932) och hela området: avläsning och prövn
     assert.doesNotMatch(s, /\\Rightarrow|\\Leftrightarrow|\\iff|aligned|gathered|\\q?quad|[Aa]lltså|[Uu]ngefär|[Dd]essutom/, q.id);
   }
 });
+
+test('jamfora_exponential_potens (2.27–2.380): rubriker som säger vad som prövas, delkort med eget facit', () => {
+  for (const x of ['2.27', '2.68', '2.110', '2.199', '2.200', '2.201', '2.202', '2.203', '2.204', '2.230', '2.232', '2.380']) {
+    const q = id(x);
+    assert.equal(q.omr, 'jamfora_exponential_potens', x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    const s = q.s + q.ledtrad + (q.spelDelar || []).map((d) => d.s + d.ledtrad).join('');
+    assert.doesNotMatch(s, /\\Rightarrow|aligned|gathered|\\q?quad|[Aa]lltså|[Uu]ngefär|eleven/, x);
+    for (const d of q.spelDelar || []) assert.match(d.s, /facit-rubrik/, x);
+  }
+  assert.doesNotMatch(id('2.201').t, /\\qquad/);
+});
