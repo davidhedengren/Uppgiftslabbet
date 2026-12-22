@@ -1714,3 +1714,15 @@ test('jamfora_exponential_potens (2.27–2.380): rubriker som säger vad som pr�
   }
   assert.doesNotMatch(id('2.201').t, /\\qquad/);
 });
+
+test('jamfora_exponential_potens (2.444–2.803): numrerade steg utan ⇒ och \\quad, rubriker som säger vad som prövas', () => {
+  for (const x of ['2.444', '2.445', '2.446', '2.447', '2.456', '2.511', '2.512', '2.757', '2.798', '2.799', '2.800', '2.801',
+    '2.802', '2.803']) {
+    const q = id(x);
+    assert.equal(q.omr, 'jamfora_exponential_potens', x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    const s = q.s + q.ledtrad + (q.spelDelar || []).map((d) => d.s + d.ledtrad).join('');
+    assert.doesNotMatch(s, /\\Rightarrow|aligned|gathered|\\q?quad|[Aa]lltså|[Uu]ngefär|Avrunda|[x3]³|3ˣ/, x);
+  }
+});

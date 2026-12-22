@@ -2661,4 +2661,26 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `jamfora_exponential_potens` 2.444–2.803.
+Nästa: `jamfora_exponential_potens` 2.444–2.803, se nedan.
+
+## `jamfora_exponential_potens`, andra delen: 2.444–2.803
+
+Den här delen omfattar 14 uppgifter (`tools/bygg-fas5-ma2-jamfora-exp-pot-b-2026-12-22.py`).
+
+Före ändringen hade facit:
+- ⇒ och \quad
+- x³ och 3ˣ som vanlig text
+- ”Avrunda” i rubriker
+- ”alltså” och ”därför” i svarsraderna
+- korta stycken utan rubriker i 2.798–2.803
+
+Nu har varje uppgift numrerade steg, och rubrikerna säger vad som prövas eller visas:
+- 2.511 visar \(P(27)\), \(E(27)\), \(P(28)\) och \(E(28)\) med uträkning.
+- 2.512 räknar faktorn \((101/100)^4\approx1{,}04\), som ledtråden pekar mot.
+- 2.801 godtar i svaret varje funktion \(Cx^2\).
+
+Ledtrådarna i 2.444b, 2.445a och 2.511 har fått matematik. Uppgiftstexterna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `jamfora_exponential_potens` 2.1183–2.1193.
