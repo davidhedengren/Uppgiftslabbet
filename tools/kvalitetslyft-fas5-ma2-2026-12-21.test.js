@@ -1171,3 +1171,15 @@ test('funktionsskrivsatt_rep (2.20–2.209): steg med rubriker, inga ⇒-kedjor 
   assert.match(id('2.206').s, /facit-mark">c\)/);
   assert.match(id('2.60').t, /f\(0\)\\gt0/);
 });
+
+test('funktionsskrivsatt_rep (2.210–2.393): formler i matematikläge och steg med rubriker', () => {
+  for (const x of ['2.210', '2.211', '2.212', '2.255', '2.383', '2.384', '2.385', '2.386', '2.387', '2.388', '2.389', '2.390', '2.391', '2.392', '2.393']) {
+    const q = id(x);
+    assert.equal(q.omr, 'funktionsskrivsatt_rep', x);
+    assert.ok((q.s.match(/facit-rubrik/g) || []).length >= 2, x);
+    assert.doesNotMatch(q.s + q.t + q.ledtrad, /\\Rightarrow|aligned|[Aa]lltså|[Dd]essutom|vågrät|lodrät|extra information/, x);
+    assert.doesNotMatch(q.s, /[xy] = −?\d/, x);
+    for (const d of q.spelDelar || []) assert.match(d.s, /facit-rubrik/, x + d.etikett);
+  }
+  assert.match(id('2.383').s, /symmetrisk/);
+});

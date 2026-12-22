@@ -1733,4 +1733,25 @@ Svaren är omräknade och oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `funktionsskrivsatt_rep` 2.210–2.399.
+Nästa: `funktionsskrivsatt_rep` 2.210–2.399, se nedan.
+
+## `funktionsskrivsatt_rep`, andra delen: 2.210–2.393
+
+Den här delen omfattar 15 uppgifter (`tools/bygg-fas5-ma2-funktioner-b-2026-12-22.py`).
+
+Vad som var fel:
+- 2.210–2.384 och 2.391 hade stycken eller ⇒-kedjor utan rubriker.
+- 2.385–2.393 hade rubriker, men matematiken stod som vanlig text, med ”vågräta”, ”alltså” och ⇒.
+
+Vad som ändrades:
+- Facit har steg med rubriker för uppgiften och formler i matematikläge.
+- Graferna är avlästa i figurerna: \(x^2-2\), \(|x|+1\), \(H\) med toppen \((3,5)\) och \((x-1)^2+1\).
+- 2.383 förklaras med symmetrin kring \(x=1\).
+- Texterna till 2.212 och 2.389 är språkligt omskrivna.
+- Ledtrådarna i 2.385 och 2.387 har formler i matematikläge och använder axlarnas namn.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `funktionsskrivsatt_rep` 2.394–2.439.
