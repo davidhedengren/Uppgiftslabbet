@@ -686,3 +686,5 @@ Bilderna visar dagens vy bredvid förslaget. Lokala tester av Uppgiftslabbet e86
 2026-12-22, Codex. Fas 5, [Fy2 – vågrörelselära och stråloptik](FY2_OPTIK_2026-12-22.md). 27 uppgifter med figurer granskade, 12 ändrade.
 
 2026-12-22, Claude. Fas 5, [Dubbletter och sammanhang](DUBBLETTER_2026-12-22.md), omgång 12. Tolv uppgifter om komplexa tal i Ma4 har fått varierade delfrågor, tolv ekvationer i Ma3c och Ma4 frågar efter alla lösningar, och alla ledtrådar i Fy2 är nu frågor.
+
+- 2026-12-22, omgång 13: De 641 ledtrådar i Matf1 som bara gav en formel eller en uppmaning är omskrivna till frågor (`tools/ledtradar-matf1-fragor-formel-2026-12-22.txt`). Nu ställer alla ledtrådar i Matf1 och Fy2 en fråga, och `variation-2026-12-22.test.js` vaktar det. I Fy1 3.153 lästes `<T<` i en formel som en HTML-tagg så att resten av olikheten försvann; rättat, och ett nytt test söker efter samma fel i alla sex bankerna.

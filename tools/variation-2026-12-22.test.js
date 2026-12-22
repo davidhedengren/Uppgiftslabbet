@@ -75,9 +75,16 @@ test('lösningarna stämmer', () => {
   a.deepEqual(Q('uppgiftermato2.js')['1.582'].rättSvar, [0, 180]);
 });
 
-test('alla ledtrådar i Fy2 ställer en fråga', () => {
+test('alla ledtrådar i Fy2 och Matf1 ställer en fråga', () => {
   const fel = [];
-  for (const u of las('uppgifter2.js')) if (!u.historisk) for (const [e, h] of [['', u.ledtrad], ...(u.spelDelar || []).map(d => [d.etikett, d.ledtrad])])
+  for (const u of [...las('uppgifter2.js'), ...las('uppgiftermatf1.js')]) if (!u.historisk) for (const [e, h] of [['', u.ledtrad], ...(u.spelDelar || []).map(d => [d.etikett, d.ledtrad])])
     if (ren(h).trim() && !h.includes('?')) fel.push(u.id + e);
+  a.deepEqual(fel, []);
+});
+
+test('inget mindre än-tecken i en formel läses som en HTML-tagg', () => {
+  const fel = [];
+  for (const f of ['uppgifter.js', 'uppgifter2.js', 'uppgifterma1.js', 'uppgiftermatf1.js', 'uppgiftermato1.js', 'uppgiftermato2.js'])
+    for (const u of las(f)) for (const m of JSON.stringify(u).matchAll(/\\\\\(.*?\\\\\)|\\\\\[.*?\\\\\]/g)) if (/<[a-zA-Z]/.test(m[0]) && !/<(br|b|i|em|sub|sup|span|svg|p|div)\b/.test(m[0])) fel.push(`${f} ${u.id}: ${m[0].slice(0, 60)}`);
   a.deepEqual(fel, []);
 });

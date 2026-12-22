@@ -1,0 +1,1159 @@
+## 1.145
+? Vilken sorts tal ska mängden innehålla? Hur skriver du villkoret efter strecket?
+## 1.337
+? Hur många element ligger bara i A, och hur många ligger bara i B?
+## 1.349
+? Hur många av elementen i A ligger också i B? Hur många blir då kvar som bara ligger i en av mängderna?
+## 1.367
+? Vilka fält i ett Venndiagram hör till exakt en av mängderna? Vilket fält ska inte räknas med?
+## 1.148
+? Hur många val finns det för varje fält? Påverkar färgen på ett fält valen för nästa?
+## 1.122
+? På hur många sätt kan sex olika bokstäver ordnas? Hur många ord börjar på en bokstav som kommer före K?
+## 1.125
+?a Hur kan du rita en fördelning av 12 burkar på fyra smaker? Hur många skiljestreck behövs?
+## 1.188
+? På hur många sätt kan den första platsen fyllas? Hur många fotografier finns kvar till nästa plats?
+## 1.211
+? Hur många lösningar finns det om du bortser från villkoret \(x\le5\)? Hur många av dem bryter mot villkoret?
+## 1.215
+? Hur många poäng finns kvar när varje delområde har fått sina 2? Vilka fördelningar ger det första delområdet för mycket?
+## 1.220
+? På hur många sätt kan fyra stolar väljas så att inga ligger bredvid varandra? På hur många sätt kan eleverna sedan sätta sig på dem?
+## 1.221
+? Hur många luckor finns det mellan och runt om de fem nollorna? Hur många ettor får plats i varje lucka?
+## 1.224
+? På hur många sätt kan de två A:na placeras utan att stå bredvid varandra? Vilka bokstäver får stå på de andra platserna?
+## 1.402
+? Vad blir kvar av termen med \(x^4\) när du har deriverat fyra gånger och satt in \(x=0\)?
+## 1.34
+? Vilka binomialkoefficienter hör till exponenten 5? Vad händer med koefficienterna 2 och \(-1\) i varje term?
+## 1.36
+? Hur ser den allmänna termen ut? Vilket värde på \(k\) ger rätt exponent på \(x\)?
+## 2.28
+? Vad säger kongruensen om skillnaden \(37-2\)? Vilka tal kan då vara \(n\)?
+## 2.33
+? Hur kan \(11^{2n}\) skrivas som en potens med exponenten \(n\)? Vilken rest får den basen vid division med 120?
+## 2.346
+? Om ett tal delar både \(a\) och \(b\), vad kan du då säga om \(a+b\)? Gäller det åt andra hållet också?
+## 2.350
+? Vilka potenser av 2 är högst 20? Hur kan 20 skrivas som en summa av sådana?
+## 2.351
+? Vad är varje plats värd i bas 4?
+## 2.355
+? Vilka potenser av 3 är högst 55? Hur många av varje behövs?
+## 2.356
+? Vad är varje siffra värd i bas 5?
+## 2.357
+? Vad är platserna värda i bas 8? Vad blir varje tal i bas tio?
+## 2.116
+? Vad är de tre platserna värda i bas 5?
+## 2.366
+? Vilka tvåpotenser hör till de platser där det står en etta?
+## 2.166
+? Vad händer när en kolumn får summan två? Kan du kontrollera svaret i bas tio?
+## 2.169
+? Vilket värde har siffran C? Vad är de två platserna värda i bas 16?
+## 2.380
+? Vilket värde har siffran A, och hur många sextontal är det?
+## 2.381
+? Vilken är den största tvåpotensen som får plats i 37? Vad blir över?
+## 2.205
+? Vilken är den största tvåpotensen som får plats i 45? Hur fortsätter du med resten?
+## 2.689
+?c Vilken är den största tvåpotensen som får plats i 117? Vad gör du med det som blir över?
+## 2.690
+?c Vilka värden har siffrorna A och B? Vad är de tre platserna värda i bas sexton?
+## 2.691
+? Vad är \(120_{\text{fem}}\) i bas tio? Hur skriver du \(43_x\) med hjälp av \(x\)?
+## 2.02
+? Vilka värden ska \(k\) ha? Vad blir termen för vart och ett av dem?
+## 2.04
+? Hur många termer är det? Vad är kvoten mellan två termer i följd?
+## 2.55
+? Hur skiljer sig varje term från ett kvadrattal? Vilket kvadrattal hör till term nummer \(n\)?
+## 2.105
+? Vilket är det första värdet på \(k\)? Hur många termer blir det?
+## 2.589
+? Vad blir de fem första termerna? Hur långt ifrån en potens av 2 ligger de?
+## 2.697
+?a Vilka fem termer ingår i summan?
+?c Vilken faktor finns i alla termerna? Vad blir kvar att summera?
+?e Vad är \(0!\)? Hur många termer ingår i summan?
+## 2.699
+?a Vilka värden ska \(k\) ha? Hur stor blir var och en av termerna?
+?b Vilka termer tillkommer jämfört med \(n=4\)? Vad delar du felet med för att få det relativa felet?
+## 2.17
+? Hur mycket är kvar av den första dosen när den åttonde tas? Vilken sorts summa bildar resterna av alla doser?
+## 2.185
+? Är skillnaden mellan termerna lika stor hela tiden? Är kvoten det?
+## 2.593
+?b Hur många platser har första och sista raden? Hur beräknar du summan av en aritmetisk talföljd?
+## 2.594
+?b Hur stor är den sista insättningen? Vilken sorts talföljd bildar insättningarna?
+?c Vilken sorts talföljd bildar Peders insättningar? Vilken summa ska de komma upp i?
+## 2.595
+?b Vilken avgift betalar Andrew år 20? Vilken sorts talföljd bildar avgifterna?
+?c Hur mycket har Andrew betalat efter 40 år? Hur ser Madeleines summa ut med \(d\)?
+## 2.596
+?b Hur många sidor skrivs den tionde veckan? Hur beräknar du summan av en aritmetisk talföljd?
+?c Hur ser summan ut efter \(n\) veckor? Vilken sorts ekvation får du?
+## 2.598
+?b Hur ser summan ut efter \(n\) födelsedagar? Vilken av ekvationens lösningar är rimlig?
+## 2.599
+?b Hur många nya medlemmar kommer den tolfte månaden? Hur hör antalet medlemmar ihop med alla månaderna?
+?c Hur ser summan efter 12 månader ut när \(x\) är okänt?
+## 2.601
+?b Hur många rader har taket? Hur många takpannor har den nedersta raden?
+## 2.604
+?b Hur många år omfattar perioden? Hur många bostäder byggdes det första och det sista året?
+## 2.605
+?c Vilket värde har \(L\)? Hur ser inkomsterna år \(n\) ut för de två?
+?d Vilket år slutar Johannas inkomst att öka? Vad tjänar hon åren efter det?
+## 2.606
+?b Hur många tändstickor går åt till figur 10? Hur beräknar du summan av en aritmetisk talföljd?
+?c Hur många tändstickor kräver de \(k\) första figurerna tillsammans? Vilken olikhet ska gälla?
+## 2.608
+?a Vilket villkor har du för summan av alla 40 lönerna? Hur hör den ihop med den första och den sista lönen?
+?b Vilka värden har \(L\) och \(d\)? Hur många löneökningar har det blivit den tjugonde dagen?
+## 2.609
+?a Hur stor är den sista betalningen? Vilken sorts talföljd bildar betalningarna?
+## 2.610
+?b Vad kostar \(n\) borrade sträckor tillsammans? Åt vilket håll ska du avrunda?
+## 2.612
+?b Vad är summan av de \(n\) första betalningarna? Vilken av ekvationens lösningar är rimlig?
+## 2.616
+?a Hur många nya kunder kommer under de tolv veckorna? Hade företaget några kunder från början?
+## 2.617
+?b Vilken sorts talföljd bildar försäljningen? Vilken är kvoten?
+## 2.619
+?b Hur ser beloppet ut på den \(n\):te födelsedagen? Hur löser du ut en exponent?
+## 2.620
+?b Vilken kvot hör till en minskning med 20 %? Hur många termer ska summeras?
+?d Hur många av varje modell tillverkas månad \(n\)? Hur får du potenserna på samma sida?
+## 2.621
+?a Vilka fem vinster ska läggas ihop? Hur stor del av summan får han behålla?
+?b Hur stora var vinsterna tillsammans? Vilken sorts talföljd bildar de?
+## 2.623
+?b Vilken kvot har talföljden? Hur många termer ska summeras?
+?c Hur mycket kol går åt till \(n\) turer? Åt vilket håll ska du avrunda?
+## 2.624
+?a Vilken är kvoten mellan de två första tiderna? Hur många gånger ska den användas fram till det sjätte provet?
+?b Vilken sorts talföljd bildar tiderna? Hur många termer ska summeras?
+?c Hur många minuter är 2 timmar? Vad händer med olikheten när du delar med ett negativt tal?
+## 2.629
+?c Vilket år har trädet 1 093 grenar? Vilken talföljd beskriver blommorna?
+## 2.630
+?b Hur många månader har den första insättningen fått ränta? Och den sista?
+## 2.633
+?b Hur räknar du ut ett medelvärde? Vad är summan av de sju temperaturerna?
+## 2.634
+?b Vilken kvot hör till löneökningen? Hur många löner ska summeras?
+## 2.635
+?a Ökar lönen i B med lika många kronor eller lika många procent varje år? Vilken sorts talföljd blir det?
+?b Ökar lönen i C med lika många kronor eller lika många procent varje år? Vilken sorts talföljd blir det?
+?c Hur mycket ger vart och ett av de tre alternativen totalt?
+## 2.636
+?a Hur stor del av höjden blir kvar vid varje studs? Hur många gånger har höjden minskat efter den sjätte?
+## 2.638
+?b Hur många gånger rör sig bollen längs varje höjd? Vad blir summan av oändligt många allt kortare höjder?
+## 2.639
+?a Hur mycket finns det kvällen dag 1 och kvällen dag 2? Vilket mönster ser du?
+## 2.600
+?a Hur hör omkretsen ihop med den kortaste och den längsta sidan?
+?b Hur lång är den kortaste sidan? Hur många steg är det till den längsta?
+## 2.603
+? Hur kan du skriva den längsta sidan och omkretsen med hjälp av den kortaste?
+?a Hur ser omkretsen ut om du kallar den kortaste sidan \(a\)?
+?b Hur långa är den kortaste och den längsta sidan? Hur många steg är det mellan dem?
+## 2.626
+?b Vad händer med diametrarna när radierna bildar en geometrisk talföljd? Hur hör bredden ihop med diametrarna?
+## 2.15
+? Vad får du i b om du sätter in formeln för \(a_n\) i högerledet? Vad ska det bli?
+## 2.179
+? Vilken av de två formlerna ger \(T_{10}\) utan att du räknar fram alla termer?
+## 2.203
+? Vilken olikhet ska lösas? Ska \(n\) avrundas uppåt eller nedåt?
+## 2.643
+?b Vad gäller för \(a_{n+1}\) och \(a_n\) när antalet knappt ändras längre?
+## 2.644
+?b Vilken mängd är lika stor vecka efter vecka? Vad säger det om \(a_{n+1}\) och \(a_n\)?
+## 2.648
+?c Hur stor är den första och den sista betalningen? Hur beräknar du summan av en aritmetisk talföljd?
+## 2.700
+?a Vad är skulden efter en månad? Vad använder du för att räkna ut nästa?
+?b Hur många öringar finns efter en månad? Hur många gånger ska formeln användas?
+## 2.701
+? Vad blir \(x_1\) när \(x_0=2\)? Vilket tal närmar sig följden?
+## 3.01
+? Vilken faktor blir enklare när den deriveras? Hur många gånger behöver du integrera partiellt?
+## 3.14
+? Vilken av faktorerna \(x\) och \(\cos x\) blir enklare när den deriveras?
+## 3.30
+? Vilken av faktorerna försvinner vid derivering? Vad händer med tvåan i exponenten när du integrerar?
+## 3.31
+? Vilken faktor ska deriveras? Vilket tecken får en primitiv funktion till \(\sin x\)?
+## 3.132
+? Vad är kvar av \(x^2\) efter en derivering? Behövs en omgång till?
+## 3.133
+? Hur många gånger måste \(x^2\) deriveras för att försvinna? Vad är en primitiv funktion till \(\sin2x\)?
+## 3.33
+? Vilken faktor blir enklare när den deriveras? Vad blir den primitiva funktionen i de två gränserna?
+## 3.34
+? Hur många gånger behöver \(x^2\) deriveras? Vad händer med \(e^x\) under tiden?
+## 3.135
+? Känner du till en primitiv funktion till \(\ln x\)? Vilken faktor är det då bäst att derivera?
+## 3.55
+? Vilken faktor ska deriveras? Var kommer tvåan i argumentet in när du integrerar?
+## 3.56
+? Vad är en primitiv funktion till \(e^{-x}\)? Vilket tecken får den?
+## 3.57
+? Vilken av faktorerna blir enklare när den deriveras? Vad är \(\ln e\) och \(\ln1\)?
+## 3.58
+? Hur många omgångar krävs för att \(x^2\) ska försvinna? Vilket tecken får varje integral?
+## 3.76
+? Vilken primitiv funktion får du med partiell integration? Vilka värden har sinus och cosinus i 0 och \(\pi\)?
+## 3.81
+? Vad händer efter två partiella integrationer? Känner du igen integralen som dyker upp?
+## 3.82
+? Vilken faktor kan du sätta framför \((\ln x)^2\) utan att ändra uttrycket? Vad ska deriveras?
+## 3.90
+? Vilken faktor ska deriveras? Hur många gånger integrerar du \(e^{3x}\)?
+## 3.145
+? Vilken faktor blir enklare när den deriveras? Vilken regel behövs när du kontrollerar svaret?
+## 3.91
+? Vad är en primitiv funktion till \(\sin3x\)? Hur påverkar den faktorn båda termerna?
+## 3.95
+? Vad är kvar att integrera efter den första omgången? Vilken faktor deriverar du då?
+## 3.96
+? Vad är derivatan av \(\ln(2x)\)? Vad blir kvar under det nya integraltecknet?
+## 3.97
+? Hur kan en faktor 1 hjälpa dig här? Vilken integral är kvar efter den första omgången?
+## 3.318
+?b Vilken faktor ska deriveras? Vilket tecken får en primitiv funktion till \(\sin x\)?
+?c Vilken faktor blir enklare när den deriveras? Vad är en primitiv funktion till \(\cos3t\)?
+?d Vad är en primitiv funktion till \(e^{-2x}\)? Vilka tecken och faktorer ska med?
+## 3.319
+? Vilken av faktorerna blir enklare när den deriveras? Vilken kan du integrera?
+?a Vilken av faktorerna \(x\) och \(\ln x\) har du en känd primitiv funktion till?
+?b Hur många gånger behöver \(x^2\) deriveras? Vilket tecken får varje ny integral?
+?c Hur kan bråket skrivas som en produkt? Vilken av faktorerna ska deriveras?
+?d Vad händer efter två partiella integrationer? Känner du igen integralen som dyker upp?
+## 3.320
+? Vilken primitiv funktion får du med partiell integration? Hur använder du villkoret för att bestämma konstanten?
+?a Vilken faktor blir enklare när den deriveras? Vad säger \(F(0)=2\) om konstanten?
+?b Vad är en primitiv funktion till \(e^{-x}\)? Vad säger \(F(0)=3\) om konstanten?
+## 3.321
+? Vilken faktor blir enklare när den deriveras? Vad ska du göra med gränserna i de båda delarna?
+?a Vad är en primitiv funktion till \(\sin2x\)? Vilka värden får sinus och cosinus i gränserna?
+?b Vilken av faktorerna ska deriveras? Vad är \(\ln1\)?
+## 3.155
+? Vad får du om den övre gränsen är ett tal \(b\)? Vad händer när \(b\) växer?
+## 3.156
+? Vad är en primitiv funktion till \(e^{-2x}\)? Vad händer med \(e^{-2b}\) när \(b\) blir stort?
+## 3.157
+? Vilken exponent får den primitiva funktionen? Vad händer med den potensen när \(x\) växer?
+## 3.158
+? Vilken substitution förenklar både nämnaren och faktorn \(x\,dx\)? Vad händer när den övre gränsen växer?
+## 3.159
+? Vad blir integralen från \(a\) till ett tal \(b\), och vad händer när \(b\) växer? Vad blir \(I(2a)\)?
+## 3.172
+? Vad är derivatan av \(x^2+2\)? Hur kan den hjälpa dig att byta variabel?
+## 3.62
+? Vid vilken av gränserna är integranden problematisk? För vilka exponenter närmar sig den primitiva funktionen ett ändligt värde där?
+## 3.108
+? Vid vilken gräns är \(\ln x\) inte definierad? Vad händer med \(x\ln x\) när \(x\) närmar sig den?
+## 3.08
+? Vilken ekvation har tangenten i \(x=1\)? Ligger kurvan över eller under tangenten?
+## 3.18
+? Vilket exakt värde utgår du från? Är ändringen i \(x\) positiv eller negativ?
+## 3.26
+? Vilken lutning har tangenten i \(x=16\)? Hur mycket stiger den när \(x\) ökar med 0,3?
+## 3.192
+? Vad är \(\sqrt{49}\), och vilken lutning har kurvan där? Hur stor är ändringen i \(x\)?
+## 3.42
+? Hur kan kubikroten skrivas som en potens? Vilket värde har derivatan i \(x=27\)?
+## 3.63
+? Vilket värde och vilken lutning har \(\sin x\) i \(x=0\)?
+## 3.65
+? Vad är \(\ln1\), och vilken lutning har kurvan där? Vilken linje ger det?
+## 3.196
+? Vilken lutning har \(\sqrt x\) i \(x=49\)? Hur mycket ändras tangentens höjd när \(x\) ökar med 0,2?
+## 3.99
+? Vilket jämnt kvadrattal ligger nära 25,4? Vad är derivatan av \(\sqrt x\) där?
+## 3.118
+? Hur stor är ändringen från 4 till 4,1? Hur mycket ändras tangentens höjd på den sträckan?
+## 3.119
+? Hur stor är ändringen från 1 till 1,03? Vad betyder lutningen 1?
+## 3.28
+? Vilken form har området? Hur höga är sidorna vid \(x=1\) och \(x=3\)?
+## 3.206
+? Vad är en primitiv funktion till \(x^2\)? Vad blir den i de två gränserna?
+## 3.208
+? Vad är integralen över intervallet? Hur långt är intervallet?
+## 3.209
+? Var skär grafen till \(y=xe^x\) linjen \(y=8\)?
+## 3.210
+? Vad blir \(A(t)\) när du beräknar integralen? Kan funktionen anta samma värde för två olika positiva \(t\)?
+## 3.49
+? Var skär grafen \(x\)-axeln? Kan symmetrin göra beräkningen enklare?
+## 3.212
+? Vilken lutning har en horisontell tangent? Vad säger det om derivatan?
+## 3.50
+? Vad är integralen från 0 till 3? Vad ska den delas med för att ge ett medelvärde?
+## 3.51
+? Var skär graferna varandra? Vilken av dem ligger överst mellan skärningspunkterna?
+## 3.71
+? Vad blir integralen av \(x^3\) över ett intervall som är symmetriskt kring 0?
+## 3.219
+? Hur hör medelvärdet ihop med integralen? Hur långt är intervallet?
+## 3.80
+? Var ligger grafen under \(x\)-axeln? Vad händer med integralens tecken där?
+## 3.224
+? Vad blir integralen när \(t\) är kvar som gräns? Vilken av ekvationens lösningar duger?
+## 3.29
+? Var är derivatan noll? Vilket tecken har den på var sida om de punkterna?
+## 3.227
+? Var skär grafen till vänsterledet linjen \(y=6\)? Vilka \(x\) är tillåtna i logaritmen?
+## 3.74
+? Vad blir vänsterledet när du sätter in närmevärdet? Vad händer med tecknet strax före och strax efter?
+## 3.75
+? Vilken enhet får derivatan av en temperatur med avseende på tiden? Vad betyder minustecknet?
+## 3.83
+? Hur lång är basen när högra hörnet ligger vid \(x\)? Hur kan du visa att den stationära punkten är ett maximum?
+## 3.287
+? Vilken ekvation får du när lutningen ska vara lika med funktionsvärdet? Finns det en heltalsrot?
+## 3.84
+? Var skär graferna varandra? Vilken av dem ligger överst däremellan?
+?a För vilka \(x\) har de två funktionerna samma värde?
+?b Vilken av graferna ligger överst mellan skärningspunkterna? Vilken funktion ska då integreras?
+## 3.102
+? Hur ändras värdet av en linjär funktion mellan ändpunkterna? Vad säger det om medelvärdet?
+## 3.104
+? Var skär kurvorna varandra, uttryckt i \(k\)? Vad blir arean då?
+## 3.285
+? Vad blir integralen uttryckt i \(a\)? Vad ska den delas med?
+## 3.288
+? Var skär kurvorna varandra? Hur skriver du \(\sqrt x\) som en potens?
+## 4.327
+? Vad blir \(y'\)? Vad blir högerledet \(2y\) när du sätter in funktionen?
+## 4.36
+? Vad blir \(y''\)? Vad blir det när du subtraherar hela uttrycket för \(y\)?
+## 4.328
+? Vad säger \(y'\) om en kurva? Beror högerledet på \(y\)?
+## 4.329
+? Vad gäller för \(P'\) när populationen inte ändras? När blir en produkt noll?
+## 4.89
+? Vad blir \(y'\)? Vad blir \(3y\) när båda termerna i \(y\) räknas med?
+## 4.15
+? Vilken är den högsta derivatan i ekvationen? Finns det en term som varken innehåller \(y\) eller någon av dess derivator?
+## 4.46
+? Vad är det okända i var och en av ekvationerna, ett tal eller en funktion? Ingår någon derivata?
+## 4.66
+? Vilken av faktorerna kan byta tecken när \(P\) är positivt? Var sker det?
+## 4.90
+? Vilket tecken har var och en av faktorerna för de två värdena på \(y\)?
+## 4.91
+? För vilka \(y\) är derivatan noll? Närmar sig eller lämnar lösningarna de värdena strax intill?
+## 4.123
+? För vilka \(P\) ändras populationen inte? Vilket tecken har \(P'\) mellan de värdena?
+## 4.344
+? När är \(P'\) noll? Vilket tecken har var och en av faktorerna mellan jämviktsnivåerna?
+## 4.159
+? Vilket tecken får \(T'\) när du sätter in temperaturen? Vad betyder det för temperaturen?
+## 4.161
+? Vilken deriveringsregel krävs för \(xe^x\)? Vilken faktor kan du bryta ut efter insättningen?
+## 4.351
+? Vad betyder \(y'\) för en lösningskurva? Behöver du lösa ekvationen?
+## 4.321
+? Vad är \(y\) när \(x=0\)? Vad säger differentialekvationen om \(y'\) där?
+## 4.319
+? Vad är derivatan när tangenten är horisontell? Vilken av lösningarna efterfrågas?
+## 4.518
+? När är \(y'\) noll? För vilket \(y\) är högerledet som störst?
+## 4.50
+? Vilken sorts funktion har en derivata som är proportionell mot funktionen? Vad blir den när \(x=0\)?
+## 4.68
+? Vilket tal i ekvationen hamnar i exponenten? Vad bestämmer startvärdet?
+## 4.69
+? Vad säger \(y(0)=12\) om faktorn framför? Vilken ekvation ger det andra värdet?
+## 4.120
+? Vad blir ekvationen när du sätter in \(x=1\) och \(y=10\)?
+## 4.09
+? Vilken är lösningen till den homogena ekvationen? Vilken sorts funktion kan ge termen \(-x\)?
+## 4.21
+? Vilken sorts partikulärlösning passar till högerledet \(e^{3x}\)? Hur får du fram dess koefficient?
+## 4.51
+? Vilken konstant funktion löser ekvationen? Vad mer ingår i den allmänna lösningen?
+## 4.71
+? Vilken konstant funktion löser ekvationen? Vad säger startvärdet om den andra delen?
+## 4.72
+? Vad blir \(y'\)? Hur kan du skriva \(Ce^{-5x}\) med hjälp av \(y\)?
+## 4.94
+? För vilket \(y\) är \(y'=0\)? Vad händer med avvikelsen från det värdet?
+## 4.95
+? Vilken är den konstanta lösningen? Hur långt ifrån den börjar lösningen?
+## 4.142
+? Vad blir \(y\) om funktionen är konstant? Vilken homogen lösning ska läggas till?
+## 4.144
+? Vad blir \(y'\)? Vad blir högerledet när hela funktionen sätts in?
+## 4.145
+? Vilken sorts partikulärlösning passar till ett linjärt högerled? Vad ska gälla för \(x\)-termerna och för konstanterna?
+## 4.01
+? Vilka rötter har den karakteristiska ekvationen? Vilka två ekvationer ger begynnelsevillkoren?
+## 4.02
+? Hur ser den allmänna lösningen ut? Vad säger \(y(0)=0\) om de två konstanterna?
+## 4.522
+? Vad blir \(y(0)\)? Vilken deriveringsregel behövs för \(y'(0)\)?
+## 4.396
+? Vilken funktion är lika med sin egen derivata? Vad bestämmer startvärdet?
+## 4.397
+? Vad är jämviktsvärdet? Hur stor är avvikelsen från det när \(x=0\)?
+## 4.399
+? Vad blir \(y(0)\) i formeln? Vilken konstant är sedan kvar att bestämma?
+## 4.107
+? Vilken konstant funktion löser ekvationen? Hur långt ifrån den börjar kurvan?
+## 4.125
+? Vilken sorts funktion löser \(y'=ky\)? Var hamnar startvärdet?
+## 4.515
+? Hur ser andelen som finns kvar ut som funktion av tiden? Vad säger halveringstiden om \(k\)?
+## 4.516
+? Vilken funktion passar till startvärdet 50? Växer eller avtar den?
+## 4.520
+? Vad säger fördubblingstiden om \(k\)? Vilken ekvation ger 1 000 gånger så många?
+## 4.554
+? Hur skriver du att tillväxthastigheten är proportionell mot \(N\)? Vad bestämmer startantalet?
+?b Vad är \(t\) i modellen? Vilken enhet har det?
+## 4.556
+? När är \(t=0\)? Vilken av temperaturerna ger \(k\)?
+## 4.558
+? Vilken funktion beskriver antalet lodjur? Vilken storhet är okänd i den andra delen?
+?a Hur ser funktionen ut med startantalet 14 och det givna \(k\)?
+?b Hur många gånger fler lodjur finns efter sju år? Hur löser du ut en exponent?
+## 4.559
+? Hur många år gick det mellan inventeringarna? Hur många gånger fler par blev det?
+## 4.560
+? Vilken funktion löser ekvationen? Behöver du veta trycket vid havsytan?
+## 4.126
+? Vilken konstant funktion löser ekvationen? Vad säger startvärdet om exponentialdelen?
+## 4.168
+? För vilket \(y\) är \(y'=0\)? Är startvärdet större eller mindre än så?
+## 4.517
+? Hur varmare än rummet är kaffet från början och efter 5 minuter? Hur stor är skillnaden vid 40 °C?
+## 4.466
+? Vilket värde har \(t\) efter nio år? Vad blir nämnaren?
+## 4.478
+? Vad beskriver bärförmågan \(K\)? Kan den vara en funktion av tiden?
+## 4.479
+? Hur bör luftmotståndet växa när farten blir hög? Vilken potens av \(v\) kan passa bättre?
+## 4.483
+? Vad händer med volymen när inflödet är större än utflödet? Vilken term i modellen påverkas?
+## 1.475
+? Vilket är det minsta och vilket är det största talet i mängden?
+## 1.476
+? Vilka element har mängden? Finns 6 med bland dem?
+## 1.477
+? Vad krävs för att ett tal ska tillhöra en mängd? Gäller det för 5?
+## 1.478
+? Vilka element finns i båda mängderna?
+## 1.480
+? Vilka element i A finns också i B? Vilka blir kvar?
+## 1.481
+? Vilken sorts tal är \(n\)? Vilken av gränserna ingår?
+## 1.482
+? Är \(-2\) med i mängden? Är 2 med?
+## 1.484
+? Hur många element räknas upp mellan klamrarna?
+## 1.489
+? Hur många tal är delbara med 4, och hur många med 6? Vilka tal räknas då två gånger?
+## 1.490
+? Hur många elever spelar minst en av sporterna? Vilka räknas två gånger om du bara adderar?
+## 1.491
+? Hur många gånger räknas de som tränar två aktiviteter? Vad händer med dem som tränar alla tre?
+## 1.493
+? Hur många tal får minst en markering? Vilka tal är delbara med både 4 och 6?
+## 1.494
+? Hur många skärmar kan varje dator kombineras med?
+## 1.495
+? Hur många drycker kan du välja till varje huvudrätt?
+## 1.496
+? Hur många utfall har den röda tärningen? Hur många har den vita för vart och ett av dem?
+## 1.497
+? Hur många utfall ger två av tärningarna? Vad händer när den tredje läggs till?
+## 1.498
+? Hur många val görs, och hur många alternativ finns i varje? Påverkar ett val nästa?
+## 1.499
+? Hur många vägar finns från A till C? Hur många fortsättningar har var och en av dem?
+## 1.500
+? Hur många utfall har ett kast? Vad händer med antalet följder för varje nytt kast?
+## 1.501
+? På hur många sätt kan en fråga besvaras? Vad händer med antalet mönster för varje ny fråga?
+## 1.502
+? Hur många bokstäver finns att välja på, och hur många siffror?
+## 1.503
+? Hur många sorters strössel kan du välja till varje smak?
+## 1.509
+? Hur många kan stå först i kön? Hur många finns sedan kvar till nästa plats?
+## 1.510
+? Hur många val finns för den första platsen, och hur många för den andra?
+## 1.511
+? Vad händer med antalet val för varje plats som fylls? Hur skrivs en sådan produkt kortare?
+## 1.512
+? Hur många löpare kan få guld? Hur många kan sedan få silver?
+## 1.513
+? Hur många bokstäver finns att välja på till den första platsen? Till den andra?
+## 1.514
+? Får samma bokstav användas igen? Hur många val finns då på var och en av de tre platserna?
+## 1.515
+? Är alla bokstäverna olika? På hur många sätt kan den första platsen fyllas?
+## 1.516
+? Vilken bokstav förekommer två gånger? Vad händer med ordet om de två byter plats?
+## 1.517
+? Hur många P har ordet? På hur många sätt kan de byta plats utan att ordet ändras?
+## 1.519
+? Vilka faktorer ingår i \(7!\)? Vilka av dem finns också i \(5!\)?
+## 1.520
+? Hur kan \(8!\) skrivas med hjälp av \(6!\)?
+## 1.521
+? Spelar det någon roll i vilken ordning lärarna väljs?
+## 1.522
+? Blir det ett nytt urval om du tar samma böcker i en annan ordning?
+## 1.523
+? Blir det en ny pizza om tillbehören läggs på i en annan ordning?
+## 1.524
+? Har de tre i arbetslaget olika roller? Vad betyder det för ordningen?
+## 1.526
+? Vad är \(n\) och vad är \(k\) i binomialkoefficienten? Finns det lika många sätt att välja bort 3 klubbor?
+## 1.527
+? Hur många ordnade urval finns det? Hur många av dem ger samma grupp?
+## 1.528
+? Hur många par får du om ordningen räknas? Hur många gånger räknas varje par då?
+## 1.529
+? Hur många punkter bestämmer en linje? Blir det en ny linje om punkterna väljs i omvänd ordning?
+## 1.530
+? Hur många punkter behövs till en triangel? Spelar ordningen på hörnen någon roll?
+## 1.531
+? Hur många kan väljas först, och hur många sedan? Hur många gånger räknas varje par?
+## 1.532
+? Vilken binomialkoefficient beskriver valet? Vad skulle ändras om ordningen spelade roll?
+## 1.551
+? Vilken är motsatsen till minst en krona? Hur sannolik är den?
+## 1.553
+? Hur många utfall har två tärningar? Vilka av dem ger summan 8?
+## 1.554
+? På hur många sätt kan två kulor väljas? På hur många av dem är båda röda?
+## 1.555
+? Vad måste alla tre kasten visa för att det inte ska bli någon krona?
+## 1.559
+? Vilka två antal krona ingår i högst en? På hur många platser kan en ensam krona hamna?
+## 1.560
+? Hur många från A ska väljas, och hur många från övriga? Hur många urval finns totalt?
+## 1.561
+? På hur många sätt kan båda väljas ur grupp A? Hur många urval finns det totalt?
+## 1.562
+? Hur många av de tre ska komma från de andra? På hur många sätt kan varje del väljas?
+## 1.673
+?a Vilka potenser av 2 är högst 32?
+?b Vilka tal upp till 32 är primtal? Räknas 1 dit?
+?c Vilka av talen är delbara med 6? Hur stor del av en sådan sektor är röd?
+## 1.674
+?b Hur stor är sannolikheten att inte vinna i något av lotterierna?
+## 1.675
+?a Påverkar den ena mannens vanor de andras? Hur räknar du då ut sannolikheten för alla tre?
+## 1.676
+?a På hur många sätt kan tre väljas bland dem som har A? Hur många sätt finns det totalt?
+?c Vad är motsatsen till minst en? Hur sannolik är den?
+## 1.679
+?a På vilka platser kan den enda kronan hamna? Hur sannolikt är vart och ett av de utfallen?
+## 1.680
+?a Hur ser påsen ut vid den andra dragningen när kulan har lagts tillbaka?
+?c Hur många kulor finns kvar vid den andra dragningen? Hur många av dem är vita?
+## 1.681
+?a Påverkar dragningarna varandra? Hur räknar du då ut sannolikheten för alla tre?
+## 1.682
+?b Vilka kombinationer av fyra mynt är värda 8 kr? På hur många sätt kan var och en av dem väljas?
+## 1.684
+?a Vilka skålar kan du välja, och hur sannolik är röd i var och en av dem?
+## 1.685
+?a Bland vilka datorer måste alla fem väljas? Hur många urval finns det totalt?
+?b Hur många felaktiga och hur många fungerande datorer ska väljas?
+?c Vilka antal ingår i minst två? Hur många felinstallerade datorer finns det?
+## 1.687
+?a På hur många sätt kan personerna väljas ur varje land? Hur många grupper finns det totalt?
+?b Hur många danskar ingår? På hur många sätt kan svenskarna och norrmännen väljas?
+## 1.693
+?a Vilka klossar spelar roll för den första bokstaven?
+?c Hur många M finns kvar när det första har dragits?
+## 1.694
+?b Hur många kort är spader? Vilka av fyrorna och femmorna är redan räknade då?
+?c Hur många kort är spader eller hjärter? Vilka sjuor och åttor tillkommer?
+## 1.695
+?a Hur många kungar finns kvar när den första har dragits?
+## 1.696
+?a Hur många av de tretton korten ska inte vara ess? På hur många sätt kan varje del väljas?
+?c Hur sannolikt är det att aldrig få fyra ess på \(n\) givar? Vad ska gälla för den sannolikheten?
+## 1.698
+?a Hur många kungar finns kvar i leken? Hur många kort får du byta?
+?b Vilka kort har redan lagts bort? Hur många par kan bildas av varje valör?
+## 1.700
+?a Vilka utfall ger summan 6? Hur många utfall finns det totalt?
+?b I hur många utfall visar ingen av tärningarna 4?
+?d Vilka utfall ger summan 4 eller mindre?
+## 1.701
+?a På hur många sätt kan summan bli 8? Hur många utfall finns det totalt?
+## 1.703
+?a Vad är motsatsen till minst en sexa? Hur sannolik är den på fyra kast?
+?b Hur sannolik är en dubbelsexa i ett kast? Vad är motsatsen till minst en?
+## 1.708
+?a Hur sannolikt är det att alla tre fyller år på olika dagar?
+?b Hur sannolikt är det att ingen av de tre fyller år just den 1 maj?
+?c Hur ser sannolikheten för olika födelsedagar ut för \(n\) personer? Hur kan du pröva dig fram?
+?d Hur sannolikt är det att ingen av \(n\) personer fyller år den 1 maj? Hur löser du ut en exponent?
+## 1.709
+?b Hur många av de sju ska vara vinstnummer, och hur många ska inte vara det?
+?c Hur många av de övriga numren ingår i raden? På hur många sätt kan varje del väljas?
+## 1.712
+?a Hur sannolik är en etta i ett kast? Påverkar kasten varandra?
+## 1.714
+?b Vilka två antal sexor ingår i högst en?
+?c Vad är motsatsen till minst två? Har du redan räknat ut den sannolikheten?
+## 1.717
+? Påverkar pilarna varandra? Vilka antal träffar ingår i varje fråga?
+?a Hur många gånger ska samma sannolikhet användas?
+?c Vilka antal träffar ingår i minst 5?
+## 1.719
+?b Vilka antal ingår i minst 4? Är det färre fall i motsatsen?
+## 1.720
+?a Hur stor är sannolikheten att ett barn är en flicka?
+## 1.724
+?a Hur stor är sannolikheten att en person inte blir sjösjuk? Hur många ska slippa?
+?b Vilket \(n\), \(k\) och \(p\) passar här?
+## 1.725
+?a Vilka antal ingår i motsatsen till minst 2?
+?b Hur sannolikt är det att inte sälja till någon på \(n\) samtal? Vilken olikhet ska gälla?
+## 1.726
+?a Hur stor är sannolikheten för en träff? Hur många träffar i rad krävs?
+## 1.727
+?a Vilken träffsannolikhet gäller i stående skytte? Hur många skott är det?
+?b Hur hör sannolikheterna för de två serierna ihop?
+?c I vilken av serierna kan bommen komma? På hur många platser i var och en?
+## 1.728
+?c Hur många rätt väntar du dig i genomsnitt? Vilka antal ligger närmast?
+## 2.511
+? Vad blir siffersumman? Vad säger den om delbarheten med 3?
+## 2.512
+? Vad händer när siffrorna tas omväxlande med plus och minus?
+## 2.513
+? Vilka två primtal måste talet vara delbart med? Hur kontrollerar du vart och ett?
+## 2.518
+? Vad blir \(9-2+8-4\)? Vad ska gälla för det talet?
+## 2.521
+? Vilket tal bildar de två sista siffrorna? Ingår det i fyrans tabell?
+## 2.524
+? Hur lång tid går det mellan två gemensamma blinkningar? Räknas den första med?
+## 2.525
+? Vilken är den största multipeln av 7 som inte är större än 38?
+## 2.526
+? Hur många hela gånger går 7 i 59? Vad blir över?
+## 2.527
+? Vilken multipel av 9 ligger närmast under 83?
+## 2.528
+? Hur många hela gånger går 11 i 125? Mellan vilka värden måste resten ligga?
+## 2.529
+? Vilket tal kan du räkna med i stället för \(a\)? Är summan mindre än 7?
+## 2.530
+? Vad blir summan av resterna? Vad gör du om den är större än 6?
+## 2.531
+? Vad blir dubbla resten? Får en rest vara så stor som 6?
+## 2.532
+? Vad blir resten i kvadrat? Hur många nior ryms i det talet?
+## 2.533
+? Vilka tal kan du räkna med i stället för \(a\) och \(b\)? Vad betyder det om summan blir 5?
+## 2.534
+? Vad blir produkten av resterna? Vilken rest ger den vid division med 5?
+## 2.537
+? Hur många hela veckor ryms i 30 dagar? Hur många dagar blir över?
+## 2.548
+? Hur många olika entalssiffror finns det? Vad är föremålen och vad är lådorna?
+## 1.785
+?a Vilka tal finns i minst en av mängderna?
+?b Vilka tal finns i båda mängderna?
+?c Vilka tal i \(A\) finns inte i \(B\)?
+## 1.786
+?b Vilken mängd utgår du från? Vilka av dess tal ska bort?
+## 1.787
+?c Vilka tal i \(B\) finns också i \(A\)? Vilka blir kvar?
+## 1.788
+?a Vilka tal finns i minst en av mängderna? Hur många gånger skrivs ett tal som finns i båda?
+## 1.789
+?c Vilka tal ligger utanför \(A\)? Vilka av dem finns i \(B\)?
+?d Vilka tal ligger varken i \(A\) eller i \(B\)?
+## 1.781
+?b Hur kan vänsterledet faktoriseras? Vilka av lösningarna är heltal?
+?c Vilken faktor finns i alla termerna? Vad blir kvar att lösa?
+## 1.782
+?b Vilka tal under 12 har exakt två delare? Är 1 ett primtal?
+?c Vilka heltal uppfyller \(|x|\lt4\)? Vad blir \(5x\) för vart och ett av dem?
+## 1.783
+?c Vilket är det största \(x\) som är tillåtet? Är 0 ett naturligt tal?
+?d Hur många kombinationer av \(a\) och \(b\) finns det? Ger några av dem samma värde?
+## 1.576
+? Hur många siffror finns att välja på till varje position? Ändras det när en siffra har använts?
+## 1.578
+? Hur många val finns för den första bokstaven? Hur många för den andra?
+## 1.582
+? På hur många sätt kan en fråga besvaras? Hur många gånger görs det valet?
+## 1.585
+? Hur många val finns för var och en av de tre positionerna?
+## 1.730
+? Hur många olika par av frukt och dryck finns det? Hur många smörgåsar kan läggas till varje par?
+## 1.731
+? Hur många vägar finns på varje delsträcka? Hur hör valen ihop?
+## 1.738
+?a Hur många tecken har en skylt? Hur många val finns för vart och ett av dem?
+?b Hur många positioner är bokstäver, och hur många är siffror?
+## 1.743
+?a Är mynten lika eller olika? Hur många kan ligga först?
+?b Hur många sidor kan varje mynt visa? Vad gör det med antalet ordningar?
+## 1.744
+?a Hur många linjer kan du välja på varje delsträcka?
+?b Hur många delsträckor har hela resan? Får samma linje användas på tillbakavägen?
+## 1.746
+?b Blir det ett nytt resultat om de två killarna byter poster?
+## 1.587
+? Hur många kan stå först? Hur många kan stå på nästa plats?
+## 1.591
+? Är alla bokstäverna olika? Hur många val finns för varje position?
+## 1.594
+? Vilka bokstäver förekommer mer än en gång? Vad händer med ordet om två lika bokstäver byter plats?
+## 1.656
+?a Hur många av de sex platserna ska vara blå? Behöver du sedan välja platser till de röda?
+?b Hur många kulor är det? Vilka byten av plats ger samma rad?
+## 1.664
+? Vilka personer har ett villkor? Hur många platser finns kvar till de andra när de har satt sig?
+## 1.665
+?a Hur många föremål ska ordnas om Beata och Cissi räknas som ett? På hur många sätt kan de sitta inbördes?
+?b Hur många ordningar finns totalt? I hur många av dem sitter de bredvid varandra?
+## 1.666
+?a Hur många kan sitta på den första stolen? Hur många är sedan kvar till de andra?
+?b På hur många sätt kan den första och den sista stolen fyllas? Hur många är sedan kvar?
+## 1.667
+?b Vad räknas som samma placering runt ett bord? Vad händer om Abdi och Karl räknas som en person?
+## 1.668
+?a Blir det ett nytt lag om två damer byter sträcka?
+?c Hur många kan springa var och en av de fyra sträckorna?
+?d På hur många sätt kan de två första sträckorna fyllas? Och de två sista?
+## 1.669
+?a Hur många föremål ska ordnas om Mia och Per räknas som ett? Kan de byta plats med varandra?
+?b Hur många uppställningar finns totalt? I hur många av dem står Mia och Per bredvid varandra?
+?c I hur många uppställningar står Mia och Per bredvid varandra? I hur många av dem gör även Stina och Pelle det?
+## 1.672
+?a Hur skrivs \(P(n,2)\) som en produkt? Vilka två heltal i följd har produkten 72?
+?c Vilka faktorer är gemensamma för \(P(n,4)\) och \(P(n,2)\)?
+?d Hur skrivs \(P(n,2)\) och \(P(2n,2)\) som produkter? Vilken ekvation blir kvar?
+## 1.739
+?c Vilken position är redan bestämd? Vilka bokstäver finns kvar till de andra?
+## 1.618
+? Hur många bollar finns kvar när varje låda har fått 2? Hur många skiljeväggar behövs?
+## 1.643
+?a Spelar det någon roll i vilken ordning klubborna väljs?
+## 1.644
+?a Hur många val finns i varje land? Hur hör valen ihop?
+?c Från vilket land kan paret komma? Hur många val finns för den tredje i varje fall?
+## 1.647
+?a Hur många flickor finns att välja bland? Hur många ska väljas?
+?b På hur många sätt kan pojkarna väljas? Och flickorna?
+## 1.652
+?a Blir det ett nytt urval om samma bokstäver tas i en annan ordning?
+?c Hur många bokstäver återstår att välja när A och B är med? Hur många finns att välja bland?
+?d Vad är motsatsen till minst en av A och B?
+## 1.653
+?a Hur många killar ska väljas när exakt en är tjej?
+?b Hur många tjejer ska väljas när exakt en är kille?
+## 1.654
+?a Hur många platser är kvar när Lisa är med? Hur många finns att välja bland?
+?c På hur många sätt kan killarna väljas? Och tjejen?
+## 1.659
+?a Hur många platser är kvar när Stina och Olle är med?
+## 1.660
+?a Är det en ny lottorad om samma nummer står i en annan ordning?
+## 1.760
+?a Vilka koefficienter får \(x\) och \(x^2\), uttryckta i \(b\)? Vilken av dem ska vara störst?
+?b Hur ser termerna med \(x\) och \(x^2\) ut? Vilken ekvation ger villkoret?
+?c Vilka koefficienter får \(x\) och \(x^2\), uttryckta i \(b\)? Kan \(b\) vara noll?
+?d Vilka binomialkoefficienter hör till \(x^2\) och \(x^3\)? Vad kan förkortas bort i ekvationen?
+## 1.767
+?a Hur ser termen med \(x^2\) ut när \(k\) är okänt?
+?b Vilken binomialkoefficient hör till \(x^3\)? Vilket tecken får termen?
+## 1.768
+?a Vilka potenser av \(\sqrt2\) blir heltal?
+?b Vilka potenser av \(\sqrt2\) har kvar ett rottecken?
+## 1.772
+?a Vilka två ekvationer ger koefficienterna för \(x\) och \(x^2\)? Hur blir du av med den ena obekanta?
+?b Vilket värde har \(a\)? Vilken binomialkoefficient hör till \(x^3\)?
+## 1.775
+? Vilken potens av \(a\) är konstanttermen? Vilka ekvationer ger koefficienterna för \(x\) och \(x^2\)?
+## 2.550
+? Vad blir siffersumman om varannan siffra räknas med minus? Vad ska gälla för den?
+## 2.553
+? Är talet som de två sista siffrorna bildar delbart med 4?
+## 2.668
+?a Vilka primtal får du om du delar 124 så långt det går?
+## 2.669
+? Vilka primtalsfaktorer har 2002? Hur många är de?
+## 2.649
+?c Vilka primtalsfaktorer har 238? Vilka av dem delar också 510?
+?d Vilka primtal delar båda talen? Kan Euklides algoritm hjälpa dig?
+## 2.651
+?a Vilken är den minsta gemensamma multipeln av 12 och 18? Hur många faktorer \(x\) behövs?
+## 2.653
+? Vilka dagar handlar den ena? Vilken är den första av dem då även Stina handlar?
+## 2.655
+? Hur många centimeter är plankorna? Vilken är den största längd som går jämnt upp i båda?
+## 2.656
+? Vilka antal kan man ha ätit om man alltid äter 14 åt gången? Vilket är det första som också går jämnt upp med 12?
+## 2.662
+? Ska bitarna vara långa eller korta för att bli få? Vilken längd går jämnt upp i alla snörena?
+## 2.674
+?c Vad blir siffersumman? Vilken rest ger den vid division med 3?
+## 2.675
+? Hur långt är det mellan två tal som är kongruenta modulo 36?
+## 2.677
+?a Vad är skillnaden mellan 13 och 4? Vilka tal delar den?
+## 2.678
+?a Hur många gånger ska du dra bort 23 för att hamna i intervallet?
+?b Hur många gånger ska du lägga till 21 för att hamna i intervallet?
+## 2.679
+?a Hur många hela varv går timvisaren på 80 timmar? Hur många timmar blir över?
+?b Hur många hela dygn ryms i 45 timmar? Vad blir över?
+?c Hur många hela veckor ryms i 1 000 dagar? Hur många dagar blir över?
+## 2.682
+? Vilka små tal kan du räkna med i stället för \(a\) och \(b\)?
+?a Vad blir summan av resterna?
+?b Vad blir produkten av resterna? Är den mindre än 7?
+?c Vad blir uttrycket när \(a\) och \(b\) byts mot sina rester?
+?d Vilken potens av 2 ger resten 1 vid division med 7?
+## 2.683
+?a Vilka rester ska sättas in? Hur många tretton ryms i resultatet?
+?b Vad blir kvadraten på varje rest?
+?c Vilken rest ger var och en av kuberna? Vad gör du om skillnaden blir negativ?
+## 2.684
+?a Vilket tal nära noll är kongruent med 2 modulo 3?
+?c Vilken potens av 3 ger resten 1 vid division med 7?
+?d Vilken modul svarar mot den sista siffran? Vilka slutsiffror får de första potenserna av 7?
+## 2.687
+?a Vad blir uttrycket när \(m\) och \(n\) byts mot sina rester?
+?b Vad blir produkten när du räknar med resterna? Hur många åttor ryms i den?
+?c Vad blir uttrycket med resterna insatta? Hur gör du om en negativ rest till en positiv?
+## 2.688
+?a Vilken är den närmaste multipeln av 11 som är mindre än \(-39\)?
+?b Vad blir \(11a\)? Är \(a\) då större än resten?
+?c Hur hör talet, kvoten, \(a\) och resten ihop?
+## 1.776
+?b Vilka tröjor kan du få upp i värsta fall innan du har två vita?
+## 1.778
+?b Hur många valörer finns det? Hur många kort kan du ha utan att få tre i samma valör?
+## 3.322
+?a Vad är en primitiv funktion till \(\frac1{x^2}\)? Vad händer med den när \(x\) växer?
+?c Hur skrivs integranden som en potens? Vad händer när den övre gränsen växer?
+## 3.323
+? Vad är en primitiv funktion till \(e^{-kx}\)? Vad händer med den när \(x\) växer?
+?a Vad är en primitiv funktion till \(me^{-mx}\)? Vad blir den i de två gränserna?
+?b Vilken faktor får du av den inre derivatan \(-k\)? Vad händer när \(x\) växer?
+## 3.277
+? Hur stor är ändringen i \(x\)? Hur mycket stiger tangenten på den sträckan?
+## 3.279
+? Vad är \(\sqrt[3]8\)? Vilken derivata har kubikroten där?
+## 3.280
+? Vad blir \(y\) på tangentlinjen när \(x=0,97\)?
+## 3.281
+? Vilket \(x\) ger \(e^{-0,04}\)? Vad blir \(y\) på tangentlinjen där?
+## 3.282
+? Vad är derivatan av \(\frac1x\)? Vilket värde har den i \(x=1\)?
+## 3.283
+? Vad är lutningen hos en tangent? Vilken derivata har \(\sqrt x\)?
+## 3.284
+? Vilken punkt på kurvan går tangenten genom? Vad säger det om \(c\)?
+## 3.286
+? Vilket värde och vilken lutning har \(\sqrt x\) i \(x=4\)? Vad händer med \(h^2\) när avståndet till 4 minskar?
+## 3.312
+? Vilket värde och vilken lutning har funktionen i den angivna punkten?
+?a Vad är \(f(3)\) och \(f'(3)\)? Vilken linje ger de?
+?b Vilken punkt går tangenten genom? Vilken lutning har den?
+?c Vad är derivatan av \(e^{2x}\)? Vad är värdet och lutningen i 0?
+?d Vad är derivatan av \(\tan x\)? Vad är \(\cos\frac\pi4\)?
+## 3.313
+? I vilken punkt i närheten är funktionen lätt att räkna ut exakt?
+?a Vilket heltal ligger nära 2,1? Vilket värde och vilken lutning har funktionen där?
+## 3.314
+?a Vad är ändringen \(x\) om basen skrivs som \(1+x\)? Vilken exponent är \(k\)?
+?b Är ändringen från 1 positiv eller negativ? Hur stor är den?
+?d Vilken exponent motsvarar kubikroten? Hur stor är ändringen från 1?
+## 3.315
+? Vilken tangent har vänsterledet i \(x=1\)? Vilken enklare ekvation får du då?
+## 3.316
+? Vad säger derivatan om temperaturen klockan 6? Hur långt efter klockan 6 är den andra tidpunkten?
+?a Vad är den inre derivatan? Räknar du argumentet i grader eller radianer?
+?b Hur stor del av en timme är 15 minuter? Hur mycket hinner temperaturen öka?
+## 3.317
+? Vilken temperatur och vilken derivata har modellen vid \(x=0\)? Vad ger tangenten vid den andra tidpunkten?
+?a Hur varmt är kaffet vid \(x=0\)? Hur snabbt ändras temperaturen just då?
+?b Vad ger modellen och vad ger tangenten? Vad ska skillnaden delas med?
+## 4.525
+?a Hur kan \(0,005y\) skrivas som ett bråk med \(y\) i täljaren?
+?b För vilket \(y\) är tillväxten störst? Hur hör det ihop med bärförmågan?
+?c Vilken ekvation får du när \(y'=50\)? Hur många lösningar kan den ha?
+## 4.513
+? Vilka av förslagen ger \(v(0)=0\)? Vad blir \(v'\) för dem?
+## 1.800
+? Är AB och BA samma kod? Vilken bokstav står först i var och en av dem?
+## 3.325
+? Ska lutningen vara positiv eller negativ? Hur lång tid har gått sedan mätningen?
+## 3.326
+? Hur beror arean på sidan? Vad ska areaökningen jämföras med?
+## 3.327
+? Hur mycket ska funktionsvärdet ändras? Hur stor ändring i \(x\) krävs med den lutningen?
+## 3.328
+? Vilken lutning har tangenten i \(x=2\)? Ligger 1,95 till vänster eller höger om 2?
+## 3.329
+? Vad är \(f(0)\) och \(f'(0)\)? Hur ser en linje med den lutningen ut?
+## 3.331
+? Vad är \(f'(x)\)? Vad får du när du deriverar en gång till?
+## 3.333
+? Vad ska derivatan vara lika med? Hur många lösningar har den ekvationen?
+## 3.334
+? Var är derivatan noll? Hur avgör du vilken av punkterna som är ett maximum?
+## 4.569
+? Vad blir \(y'\)? Vad blir kvar när du adderar \(3y\)?
+## 4.570
+? Vad blir \(y'\) uttryckt i \(y\)? Vilken faktor ska det vara enligt ekvationen?
+## 4.571
+? Vad blir \(y'\)? Spelar \(C\) någon roll?
+## 4.572
+? Vad blir \(y'\)? Vilka termer försvinner när hela \(y\) subtraheras?
+## 4.573
+? Vad är \(y\) när \(x=0\)? Vad blir högerledet då?
+## 4.574
+? Vad blir \(y'\) och \(y''\)? Vad måste gälla för termerna med \(C\) och termerna med \(D\)?
+## 4.575
+? Vad får du när \(\cos(kx)\) deriveras två gånger? Vilken faktor ska stå framför \(\cos(kx)\)?
+## 4.579
+? Vilken derivata har en konstant funktion? Var är strecken i figuren vågräta?
+## 4.580
+? Vad säger \(y'\) om lösningskurvan? Vilka värden har \(x\) och \(y\) i punkten?
+## 4.583
+? Vad blir vänsterledet när du sätter in \(y'\)? Vilket \(a\) gör leden lika?
+## 4.586
+? Vilken lutning har tangenten? Vad är \(y'\) och \(y\) i startpunkten?
+## 4.587
+? Vad blir \(xy'\) för var och en av funktionerna? Är det lika med \(2y\) för alla \(x\)?
+## 4.588
+? Vad blir \(y''\) för varje förslag? Vilket tecken och vilken faktor ska den ha?
+## 4.590
+? Vad blir \(y'\) och \(y''\)? Vilken ekvation för \(k\) blir kvar när du har förkortat?
+## 4.592
+? Vad blir \(y_p'\)? Vad ska gälla för \(x\)-termerna och för konstanterna?
+## 4.593
+? Vad blir \(y_p'\)? Hur många \(Ae^{2x}\) får du i vänsterledet?
+## 4.595
+? I vilken punkt börjar kurvan? Vilken nivå närmar den sig?
+## 4.596
+? Vilken konstant funktion löser ekvationen? Vad säger startvärdet om exponentialdelen?
+## 4.597
+? Vilken derivata har lösningen i origo? Vad är \(y'\) när \(y=4\)?
+## 4.600
+? Vad blir \(y_p''\)? Hur många \(Ae^x\) får du i vänsterledet?
+## 4.602
+? Vad blir andraderivatan av \(3\sin x\)? Hur många \(\sin x\) blir det i vänsterledet?
+## 3.340
+? Vilken är den yttre och vilken är den inre funktionen?
+## 3.341
+? Vilken deriveringsregel passar en produkt? Vad blir \(e^x\) när du deriverar?
+## 3.342
+? Vilken term kommer först i kvotregelns täljare? Vad blir nämnaren när \(x=0\)?
+## 3.343
+? Vilka inre derivator finns det? Vilket tecken får derivatan av cosinus?
+## 3.344
+? Vad är \(f(2)\) och vad är \(f'(2)\) enligt figuren? Vilken deriveringsregel behövs för en kvadrat?
+## 3.346
+? Vilken regel gäller för en produkt, och vilken för en kvot? Vilket av värdena är negativt?
+## 2.707
+? Vilket \(n\) ska du sätta in i formeln? Kan du kontrollera svaret med den rekursiva regeln?
+## 3.348
+? Hur hör sträckan ihop med hastigheten när hastigheten ändras? Vilka blir gränserna?
+## 3.350
+? Hur beräknar du medelvärdet av en funktion? Vad händer med den inre derivatan när du integrerar?
+## 3.351
+? Hur många trapetser behövs? Vilka två höjder har var och en av dem?
+## 4.607
+? Hur skrivs tillväxthastigheten med ett tecken? Vad är 2 % som decimaltal?
+## 4.611
+? Vilken funktion löser ekvationen? Vad ska mängden efter två timmar jämföras med?
+## 4.612
+? Vad blir ekvationen om \(y'\) står ensamt? Vad är då \(k\)?
+## 4.614
+? Vilken sorts funktion löser ekvationen? Vad säger villkoret vid \(x=2\) om konstanten?
+## 4.615
+? Hur stor är kvoten mellan mängden och startmängden vid halvering? Hur löser du ut en exponent?
+## 4.616
+? Vilken konstant ger punkten där \(x=0\)? Vad blir då \(e^k\)?
+## 4.618
+? Vilka två delar består den allmänna lösningen av?
+## 4.619
+? Vad blir \(y'+y\) för vart och ett av alternativen?
+## 4.620
+? Vad är \(y\) i punkten? Vad säger ekvationen om \(y'\) där?
+## 4.621
+? Vad behöver du göra med \(-5y\) för att alla \(y\)-termer ska stå till vänster?
+## 4.623
+? För vilket \(y\) är \(y'=0\)? Hur långt därifrån börjar lösningen?
+## 4.624
+? Vad blir \(y_p'+y_p\)? Vad ska gälla för \(x\)-termerna och för konstanterna?
+## 4.625
+? Vad blir \(y_p'\)? Hur många \(Ae^{-2x}\) får du i vänsterledet?
+## 4.627
+? Vilken derivata har lösningen när den har stannat på 10?
+## 4.628
+? Vilken konstant funktion löser ekvationen? Vad blir exponentialdelens konstant när \(y(0)=0\)?
+## 4.629
+? Vilken ekvation för \(r\) får du när \(y=e^{rx}\) sätts in?
+## 4.630
+? Vad byts \(y''\), \(y'\) och \(y\) mot? Vilka tecken får termerna?
+## 4.631
+? Vilken lösning ger var och en av rötterna? Hur sätter du ihop dem?
+## 4.632
+? Hur många konstanter ska den allmänna lösningen ha? Vad skiljer de två lösningarna åt vid en dubbelrot?
+## 4.633
+? Vilka funktioner hör till icke-reella rötter? Vad betyder talet 2 i dem?
+## 4.634
+? Vad blir \(y''\)? Vilken ekvation för \(r\) blir kvar när du har förkortat?
+## 4.638
+? Vilka funktioner ingår i den allmänna lösningen? Vad säger \(y(0)=0\) om den ena konstanten?
+## 4.639
+? Vilka två villkor ger texten om origo och lutningen? Vilka rötter har den karakteristiska ekvationen?
+## 4.643
+? Vilka två delar ska den allmänna lösningen innehålla?
+## 4.647
+? Vad blir \(y_p'\) och \(y_p''\)? Vad ska gälla för \(x\)-termerna och för konstanterna?
+## 4.648
+? Vilka tecken får \(y_p'\) och \(y_p''\)? Hur många \(Ae^{-x}\) blir det i vänsterledet?
+## 4.650
+? Vilken konstant lösning har ekvationen? Vad är \(y''\) för den?
+## 4.651
+? Vilken konstant funktion löser ekvationen? Vilka två ekvationer ger villkoren?
+## 4.652
+? Vad blir andraderivatan av \(A\sin x\)? Hur många \(\sin x\) blir det i vänsterledet?
+## 4.653
+? Vad blir \(y_p''\)? Vilka termer ska få koefficienten noll?
+## 4.656
+? Vad är \(y'\) i modellen? Hur stor del av bärförmågan är 50?
+## 4.658
+? Vad kan du bryta ut ur båda termerna? Hur ser parentesen ut då?
+## 4.660
+? Vad visar den lodräta axeln? Var på kurvan är den som störst?
+## 4.662
+? Vad blir exponentialfaktorn när \(t=0\)? Vad ska nämnaren då bli?
+## 1.802
+? På hur många sätt kan man välja vilka som inte ska vara med?
+## 1.803
+? Hur många föremål ska ordnas om A och B räknas som ett? På hur många sätt kan A och B stå inbördes?
+## 1.805
+? Hur kan \((n+1)!\) skrivas med hjälp av \(n!\)?
+## 1.806
+? Hur kan \((n+2)!\) och \((n+1)!\) skrivas med hjälp av \(n!\)?
+## 2.720
+? Vilken är den största multipeln av 6 som inte är större än 47?
+## 2.721
+? Vilka tal i intervallet ger resten 4 vid division med 7? Vilket av dem slutar på 2 eller 7?
+## 2.724
+? Vilken rest ger 14 vid division med 9? Vilken potens av den ger resten 1?
+## 2.725
+? Hur upprepar sig slutsiffrorna i potenserna av 3 och av 7? Var i mönstret hamnar exponenterna?
+## 3.353
+? Vilken av faktorerna blir enklare när den deriveras?
+## 3.354
+? Vilken av faktorerna har du en känd primitiv funktion till? Vilken ska då deriveras?
+## 3.355
+? Vad är kvar av \(x^2\) efter den första omgången? Vilken faktor ger varje integrering av cosinus eller sinus?
+## 3.356
+? Vad händer med integralen efter två omgångar? Kan du lösa ut den ur en ekvation?
+## 3.357
+? Ligger kurvan över eller under \(x\)-axeln mellan gränserna? Vilken faktor ska deriveras?
+## 4.667
+? Vilket tecken ska \(y'\) ha när kurvan är avtagande? När har de två faktorerna olika tecken?
+## 1.809
+? Hur många porträtt ska väljas, och hur många av de andra bilderna?
+## 1.811
+? Hur många urval finns det utan villkoret? I hur många av dem är båda låtarna med?
+## 1.812
+? Hur många par kan väljas totalt? Hur många av dem består av två bodar bredvid varandra?
+## 1.813
+? Hur många prover ger 15 olika par? Vilket prov är inte räknat då?
+## 1.814
+? Hur många långfilmer kan ingå? Hur många kortfilmer väljs i varje fall?
+## 4.671
+? Vilka är jämviktslägena? Vilket tecken har \(y'\) där populationen börjar?
+## 4.672
+? Åt vilket håll lutar strecken strax över och strax under linjen?
+## 2.730
+? Vilket bidrag ger talet 17? Kan något av de andra bidragen vara negativt?
+## 2.731
+? Vilka tal \(b\) uppfyller \(a+b>10\)? Är slutsatsen då sann eller falsk?
+## 2.733
+? Vilken gemensam nämnare passar? Vad blir formeln för \(H(n)\) när \(n=k+1\)?
+## 2.735
+? Vilken är den sista termen när \(n=3\)? Hur många termer är det?
+## 2.737
+? Vad blir \(T_2\)? Hur får du nästa tal ur det förra?
+## 4.673
+? Hur lång tid är det till klockan 10.10 från var och en av mätningarna? Vad händer med ljusstyrkan på lika långa tider?
+## 4.674
+? Hur beror tangentens lutning på mängden vid mätningen? Behöver du veta hur stor mängden är?
+## 4.675
+? Vad är kvoten mellan \(g\) och \(f\) när \(x=1\)? Ändras den kvoten?
+## 4.676
+? Hur stor är minskningen per minut i procent under vart och ett av intervallen? Är intervallen lika långa?
+## 4.677
+? Vilken konstant gäller när pumpen är på? Vilken mängd börjar du räkna från?
+## 1.815
+? Vilka av de tre elementen kan vara lika? Vilka \(a\) ger varje fall?
+## 1.817
+? Vilka villkor ska siffrorna uppfylla? Får den första siffran vara noll?
+## 1.818
+? Vad betyder \(|x-2|\) på tallinjen? Ingår ändpunkterna?
+## 1.822
+? Tillhör talet 1 mängden \(B\)? Vilka heltal i \(A\) blir kvar?
+## 3.366
+? Vilken av faktorerna blir enklare när den deriveras? Vilket tecken får en primitiv funktion till \(e^{-t}\)?
+## 3.369
+? Hur kan \(\ln x\) skrivas som en produkt? Vilken faktor ska deriveras?
+## 3.370
+? Vad blir \(F'(x)\)? Vad ska gälla för \(x\)-termen och för konstanten?
+## 4.678
+? Vad ska gälla för \(y\) och \(x\) när lutningen är 0? Vilken punkt uppfyller det?
+## 4.679
+? Vad är \(T\) just då? Vad betyder tecknet på svaret?
+## 4.681
+? Hur många steg behövs? Vilken volym ska användas när du räknar ut lutningen i det andra steget?
+## 3.372
+? Vilken deriveringsregel behövs för \(x\ln x\)? Vad är \(\ln e\)?
+## 3.373
+? Hur skrivs \(\sqrt x\) som en potens? Vilken lutning ger derivatan i \(x=4\)?
+## 3.376
+? Vilken regel gäller för en produkt? Vilken inre derivata har \(e^{2x}\)?
+## 3.377
+? Vad är \(g(1)\)? I vilken punkt ska derivatan av \(f\) läsas av?
+## 3.379
+? Vad gäller för \(N(t)\) och \(L(t)\) när antalen är lika? Var syns det i graferna?
+## 3.380
+? Vad beskriver hur snabbt något växer? Var i kurvan ska du läsa av det?
+## 4.687
+? Vad blir \(y'\)? Kan du se \(y\) i uttrycket?
+## 4.689
+? Vad blir \(x''\)? Hur många gånger \(x\) är det?
+## 4.692
+? Vilka värden har \(x\) och \(y\) i punkten \(P\)?
+## 4.693
+? Vad blir \(c'(t)\)? Vilken term i högerledet saknar exponentialfaktor?
+## 4.695
+? Vilken lutning har tangenten? Vad blir \(y'\) i punkten enligt var och en av ekvationerna?
