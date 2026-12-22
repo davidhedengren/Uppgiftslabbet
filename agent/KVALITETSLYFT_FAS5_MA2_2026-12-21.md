@@ -2461,4 +2461,22 @@ Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten �
 
 Området är klart: 49 av 77 uppgifter är omskrivna. Ett områdestest kräver en rubrik med matematik i alla 77 och förbjuder ⇒, aligned och ”Kontroll”.
 
-Nästa: `potensfunktioner`.
+Nästa: `potensfunktioner`, se nedan.
+
+## `potensfunktioner`, första delen: 2.243–2.358
+
+Området har 69 uppgifter. Av dem behöver 41 arbete.
+
+Den här delen omfattar 12 uppgifter (`tools/bygg-fas5-ma2-potensfunktioner-a-2026-12-22.py`).
+
+Vad som ändrades:
+- Facit bestod av stycken eller av steg med ⇒ och \quad. Nu skriver rubrikerna ut sambandet som används: \(x=1\) ger \(a\) direkt, kvoten mellan två punkter tar bort \(a\), och om \(x\) multipliceras med \(k\) multipliceras \(y\) med \(k^n\).
+- Svarsraden i 2.357 anger nu båda procentsatserna.
+- 2.358 säger nu ”Alices påstående”, inte ”Elevens”.
+- Sex ledtrådar har fått \(x\) och \(y\) i matematikläge.
+
+Uppgiftstexterna och svaren är oförändrade. 2.346 och 2.353 har samma punkter men olika formuleringar. Ingen av dem är borttagen.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `potensfunktioner` 2.462–2.1182.

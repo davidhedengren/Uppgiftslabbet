@@ -1573,3 +1573,15 @@ test('potensekvationer (2.1806–2.1837) och hela området: en räkning per rad 
     assert.doesNotMatch(s, /\\Rightarrow|\\iff|aligned|\\q?quad|[Aa]lltså|ungefär|>Kontroll</, q.id);
   }
 });
+
+test('potensfunktioner (2.243–2.358): x = 1 ger a, kvoten tar bort a och k^n i rubrikerna', () => {
+  for (const x of ['2.243', '2.277', '2.346', '2.347', '2.351', '2.352', '2.353', '2.354', '2.355', '2.356', '2.357', '2.358']) {
+    const q = id(x);
+    assert.equal(q.omr, 'potensfunktioner', x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|aligned|\\q?quad|[Aa]lltså|Elevens/, x);
+    for (const d of q.spelDelar || []) assert.match(d.s, /facit-rubrik/, x);
+  }
+  assert.match(id('2.357').s, /125 %.*237,5 %/s);
+  assert.match(id('2.358').s, /Alices påstående är fel/);
+});
