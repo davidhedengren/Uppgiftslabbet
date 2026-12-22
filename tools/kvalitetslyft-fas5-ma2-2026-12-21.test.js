@@ -1246,3 +1246,15 @@ test('funktionsskrivsatt_rep (2.432–2.593) och hela området: egna rubriker, i
     assert.doesNotMatch(q.s, /\\Rightarrow|aligned|vågrät|lodrät|[Aa]lltså|[xy] = −?\d/, q.id);
   }
 });
+
+test('andragradsfunktioner (2.05–2.296): steg med rubriker, inga aligned-block eller ⇒', () => {
+  for (const x of ['2.05', '2.40', '2.48', '2.74', '2.115', '2.137', '2.147', '2.148', '2.161', '2.165', '2.245', '2.294', '2.295', '2.296']) {
+    const q = id(x);
+    assert.equal(q.omr, 'andragradsfunktioner', x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s + q.ledtrad, /\\Rightarrow|aligned|[Aa]lltså|&gt;/, x);
+    for (const d of q.spelDelar || []) assert.match(d.s, /facit-rubrik/, x + d.etikett);
+  }
+  assert.match(id('2.05').spelDelar[1].s, /frac\{b\}\{2a\}/);
+  assert.match(id('2.294').s, /a\\gt4/);
+});

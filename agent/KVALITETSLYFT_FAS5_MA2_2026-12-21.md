@@ -1840,4 +1840,30 @@ text.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `andragradsfunktioner`.
+Nästa: `andragradsfunktioner`, se nedan.
+
+## `andragradsfunktioner`, första delen: 2.05–2.296
+
+Den här delen omfattar 14 uppgifter (`tools/bygg-fas5-ma2-andragradsfunktioner-a-2026-12-22.py`). Området har
+74 uppgifter.
+
+Vad som var fel:
+- Facit var stycken utan rubriker, aligned-block med flera led i samma ruta, ⇒-kedjor och ”Alltså”.
+
+Vad som ändrades:
+- Facit har steg med rubriker för uppgiften och en räkning per rad.
+- 2.48 och 2.148 har nya ledtrådar i delkorten.
+- 2.74 och 2.147 har en kontroll av tecknet på \(a\).
+- 2.294 har en kontroll med \(a=9\).
+
+De äldre testernas krav står kvar:
+- pq-formeln med exakt \(p\) och \(q\) i 2.05 och 2.245.
+- Symmetrilinjen bestäms med \(x=-\frac{b}{2a}\) i 2.05b.
+- Ingen pq-formel i 2.40 och 2.147.
+- Ledtrådar i matematikläge.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `andragradsfunktioner` 2.297–2.724 och 6.16.
