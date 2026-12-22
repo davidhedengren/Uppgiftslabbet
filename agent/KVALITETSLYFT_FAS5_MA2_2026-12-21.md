@@ -2053,4 +2053,25 @@ Hela området har 69 uppgifter. Alla har steglista och en rubrik med formel, och
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `fran_graf_till_formel`.
+Nästa: `fran_graf_till_formel`, se nedan.
+
+## `fran_graf_till_formel`, första delen: 2.07–2.325
+
+Den här delen omfattar 14 uppgifter (`tools/bygg-fas5-ma2-fran-graf-till-formel-a-2026-12-22.py`). Området har
+69 uppgifter.
+
+Vad som var fel:
+- Facit bestod av två eller tre stycken utan rubriker.
+- Det fanns ⇒ och ”Alltså”.
+- ”x²” stod som vanlig text.
+
+Vad som ändrades:
+- Facit har nu steg vars rubriker säger vilken form man väljer och varför.
+- Varje facit har en räkning per rad.
+- Kontroller finns där de tillför något, till exempel i 2.47, 2.87 och 2.325.
+
+Delkorten i 2.259 börjar fortfarande med ”Funktionen är”, och figuren har kvar sina prickar. Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `fran_graf_till_formel` 2.326–2.1060.

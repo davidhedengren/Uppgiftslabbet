@@ -1349,3 +1349,13 @@ test('andragradsfunktion_graf (2.1390–2.1421) och hela området', () => {
     assert.doesNotMatch(q.s, /\\Rightarrow|\\Leftrightarrow|aligned|\\quad|[Aa]lltså|[Dd]essutom|>Kontroll</, q.id);
   }
 });
+
+test('fran_graf_till_formel (2.07–2.325): vald form och insättning i steg', () => {
+  for (const x of ['2.07', '2.23', '2.47', '2.64', '2.87', '2.105', '2.149', '2.150', '2.158', '2.167', '2.259', '2.274', '2.324', '2.325']) {
+    const q = id(x);
+    assert.equal(q.omr, 'fran_graf_till_formel', x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s + q.ledtrad, /\\Rightarrow|aligned|[Aa]lltså| x²| y-axeln/, x);
+  }
+  assert.match(id('2.259').t, /<circle/);
+});
