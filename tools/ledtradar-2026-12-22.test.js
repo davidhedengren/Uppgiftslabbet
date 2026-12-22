@@ -23,7 +23,7 @@ test('de nya ledtrådarna ställer en fråga och har svenska decimaler', () => {
         for (const del_ of m.split(',')) {
         const d = del_ ? q.spelDelar.find(d => d.etikett === del_) : q;
         assert.match(text, /\?/, `${k} ${id}${m}`);
-        assert.doesNotMatch(text, /\d\.\d/, `${k} ${id}${m}`);
+        assert.doesNotMatch(text.replace(/klockan \d\d\.\d\d/g, ""), /\d\.\d/, `${k} ${id}${m}`);
         assert.ok(d.ledtrad, `${k} ${id}${m}`);
         n++;
         }

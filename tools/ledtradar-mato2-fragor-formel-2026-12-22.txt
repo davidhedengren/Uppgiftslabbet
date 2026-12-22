@@ -1,0 +1,1994 @@
+## 1.05
+? I vilken kvadrant ligger varje vinkel? Vilken vinkel i första kvadranten har samma värde, bortsett från tecknet?
+## 1.429
+? Vilken vinkel i första kvadranten har samma höjd på enhetscirkeln?
+## 1.08
+? Hur långt från x-axeln ligger varje vinkel? Vilket tecken får värdet i den kvadranten?
+## 1.12
+? I vilken kvadrant ligger varje vinkel? Vilken vinkel i första kvadranten har samma värde, bortsett från tecknet?
+## 1.430
+? Hur långt förbi \(180^\circ\) är vinkeln? Vilket tecken har x-koordinaten där?
+## 1.18
+? Vilken koordinat byter tecken vid varje spegling? Hur ändras vinkeln?
+## 1.431
+? Hur långt är det från \(315^\circ\) till ett helt varv? Är y-koordinaten positiv eller negativ där?
+## 1.26
+? Vad betyder x- och y-koordinaten för en punkt på enhetscirkeln? Vilken vinkel i första kvadranten kan du jämföra med?
+## 1.432
+? Hur hör tangens ihop med sinus och cosinus? Har de samma tecken i andra kvadranten?
+## 1.62
+? Vilken vinkel i första kvadranten är en spegelbild av varje vinkel? Vilket tecken får värdet?
+## 1.66
+? Vilken koordinat ger cosinus och vilken ger sinus? Vilka tecken har de i varje kvadrant?
+## 1.433
+? Vilken vinkel får du om punkten speglas i x-axeln? Ändras x-koordinaten då?
+## 1.95
+? Åt vilket håll går en negativ vinkel? I vilken kvadrant hamnar du?
+## 1.112
+? Vilka av vinklarna har \(45^\circ\) till närmaste del av x-axeln, och vilka har \(60^\circ\)? Vilket tecken får värdet?
+## 1.434
+? Hur många grader förbi \(180^\circ\) är vinkeln? Är y-koordinaten positiv eller negativ där?
+## 1.435
+? Vilken vinkel ligger på andra sidan origo? Hur skiljer sig koordinaterna åt?
+## 1.126
+? Vilken vinkel i första kvadranten hör till var och en av a–c? Var på enhetscirkeln ligger punkterna i d?
+## 1.436
+? Vilka värden har \(\sin120^\circ\) och \(\cos120^\circ\)? Vad blir kvoten?
+## 1.138
+? I vilken kvadrant ligger vinkeln? Vilka tecken har x- och y-koordinaten där?
+## 1.139
+? Hur ändras punkten på enhetscirkeln när vinkeln byts mot den nya? Hur långt är det tills funktionen upprepar sig?
+## 1.168
+? Vilken av funktionerna ger x-koordinaten? Vilka tecken har koordinaterna i varje kvadrant?
+## 1.281
+? Hur långt förbi \(180^\circ\) är vinkeln? Vilka tecken har koordinaterna i den kvadranten?
+## 1.285
+? Hur stor är vinkeln till närmaste del av x-axeln? Vilket tecken ska värdet ha?
+## 1.308
+? I vilken kvadrant ligger vinkeln? Vilka tecken har x- och y-koordinaten där?
+## 1.313
+? I vilken kvadrant ligger varje vinkel? Vilken vinkel i första kvadranten har samma värde, bortsett från tecknet?
+## 1.323
+? Hur långt från x-axeln ligger varje vinkel? Vilket tecken får värdet i den kvadranten?
+## 1.410
+? Vilken trigonometrisk funktion ger x-koordinaten? Hur långt förbi \(180^\circ\) är vinkeln?
+## 1.553
+? Var ligger vinklarna 1,2 och −1,2 i förhållande till varandra på enhetscirkeln? Vilken koordinat har de gemensam?
+## 1.413
+? Hur många hela varv ryms i \(750^\circ\)? Vilken vinkel blir kvar?
+## 1.558
+? Vilken rätvinklig triangel har kateterna 3 och 4? Vilket tecken har x-koordinaten i fjärde kvadranten?
+## 1.417
+? Vilken trigonometrisk funktion ger x-koordinaten? Är den positiv eller negativ i andra kvadranten?
+## 1.418
+? Vilken trigonometrisk funktion ger y-koordinaten? I vilken kvadrant ligger punkten?
+## 1.554
+? Hur ofta upprepar sig tangens? Vilken vinkel under \(180^\circ\) har samma värde?
+## 1.419
+? Vilken trigonometrisk funktion ger x-koordinaten? Hur långt är det från \(300^\circ\) till ett helt varv?
+## 1.559
+? I vilken kvadrant är båda koordinaterna negativa? Vilken vinkel i första kvadranten har cosinusvärdet \(\frac{\sqrt3}{2}\)?
+## 1.560
+? Vilken koordinat på enhetscirkeln är cosinus? Vilka sidor har en halv liksidig triangel?
+## 1.563
+? Vid vilka vinklar börjar de olika kvadranterna?
+## 1.671
+? Vilket värde har varje term för sig? Vilka av dem är negativa?
+## 1.672
+? Hur många likadana trianglar blir det om du drar linjer från origo till hörnen? Hur stor är vinkeln vid origo i var och en?
+## 1.537
+? Vilka två vinklar med kända exakta värden har summan \(75^\circ\)?
+## 1.538
+? Vilka två vinklar med kända exakta värden har differensen \(15^\circ\)?
+## 1.63
+? Vad händer om du kvadrerar båda leden? Vilka termer kan då förenklas?
+## 1.80
+? Hur ser en rätvinklig triangel ut där tangens för en vinkel är 2? Vad blir sinus och cosinus i den?
+## 1.115
+? Vilken formel har samma form som vänsterledet? Hur många varv ska den dubbla vinkeln gå?
+## 1.135
+? Var kan du använda trigonometriska ettan? Vad kan sedan förkortas?
+## 1.141
+? Vilket samband finns mellan sinus och cosinus för samma vinkel? Vilket tecken har sinus i andra kvadranten?
+## 1.212
+? Vad blir uttrycket med subtraktionsformeln för cosinus? Vilken term försvinner?
+## 1.214
+? Hur kan \(\cos2x\) skrivas med bara sinus, och hur med bara cosinus? Vilken form gör att ettan försvinner?
+## 1.220
+? Vilken form av \(\cos2x\) passar i täljaren, och vilken passar i nämnaren?
+## 1.249
+? Vilket värde och vilket tecken har \(\cos x\)? Behöver du det för att få \(\cos2x\)?
+## 1.253
+? Vad blir kvadraten när du utvecklar den? Vilka två termer blir tillsammans 1?
+## 1.254
+? Hur kan \(\sin2x\) skrivas med vinkeln \(x\)? Vad kan sedan förkortas?
+## 1.256
+? Vad blir vart och ett av uttrycken med additionsformeln? Vilka termer tar ut varandra?
+## 1.258
+? Vilka två vinklar med kända tangensvärden har differensen \(15^\circ\)?
+## 1.539
+? I vilken kvadrant ligger vinkeln? Vilka två kända vinklar har summan \(105^\circ\)?
+## 1.302
+? Vad kan du bryta ut i a och b? Vilken känd formel ser du i d?
+## 1.303
+? Vad blir uttrycket med additionsformeln? Vilka värden har sinus och cosinus för \(90^\circ\)?
+## 1.305
+? Vad får du om du kvadrerar båda leden? Var i resultatet finns \(\sin2x\)?
+## 1.317
+? Vilken gemensam nämnare har bråken? Vad blir täljaren då?
+## 1.321
+? Kan uttrycket skrivas som en skillnad mellan två kvadrater? Vad blir den ena faktorn?
+## 1.569
+? Vilket samband finns mellan \(\sin^2x\) och \(\cos^2x\)?
+## 1.574
+? Hur kan sinus för dubbla vinkeln skrivas med sinus och cosinus för vinkeln själv?
+## 1.03
+? Hur kan \(\frac1{\cos^2x}\) skrivas med \(\tan x\)? Vilken sorts ekvation får du då?
+## 1.06
+? Vilken form av \(\cos2x\) gör att ekvationen bara innehåller en trigonometrisk funktion?
+## 1.09
+? Vilken vinkel ger värdet i första hand? Vilken annan vinkel på varvet har samma värde?
+## 1.16
+? Vilka vinklar på ett varv löser ekvationen? Hur långt är det tills lösningarna upprepar sig?
+## 1.22
+? Vilka värden kan hela uttrycket i parentesen ha? Hur många varv går det när \(x\) går ett varv?
+## 1.52
+? Hur kan \(\sin2x\) skrivas med vinkeln \(x\)? Vad kan du sedan bryta ut?
+## 1.65
+? Var på enhetscirkeln har punkten rätt höjd, rätt x-koordinat eller rätt lutning? Hur många sådana punkter finns det på ett varv?
+## 1.68
+? När är en produkt noll? Vilka två tecken är möjliga när du drar roten ur?
+## 1.71
+? Vilka kvadranter är möjliga med det tecknet? Vilken vinkel ligger i var och en av dem?
+## 1.341
+? Hur ser båda ledens grafer ut i samma koordinatsystem? Hur stort kan \(x\) vara innan linjen når över 1?
+## 1.78
+? Vad ska hela uttrycket i parentesen vara lika med? När lägger du till perioden, före eller efter att \(x\) löses ut?
+## 1.528
+? Vilka två vinklar på ett varv har sinusvärdet \(\frac12\)? Vilket intervall ligger \(2x+30^\circ\) i?
+## 1.79
+? Vad kan du byta \(\cos^2x\) mot så att bara sinus finns kvar?
+## 1.513
+? Vad blir \(\sin x\)? Var på enhetscirkeln finns den höjden?
+## 1.92
+? Vad blir ekvationen i d när cosinus står ensam? Vilka två vinklar på varvet hör till varje värde?
+## 1.99
+? Vad får du om du delar båda leden med \(\cos x\)? Kan \(\cos x\) vara noll här?
+## 1.101
+? Vad ska stå ensamt i b innan du söker vinkeln? När är produkten i c noll?
+## 1.108
+? Vad blir högerledet när den trigonometriska funktionen står ensam? Vilka vinklar på varvet har det värdet?
+## 1.132
+? I vilka kvadranter har funktionen det tecknet? Vilken vinkel får du i var och en av dem?
+## 1.342
+? Var skär graferna till de två leden varandra? Hur många skärningar finns i hela intervallet?
+## 1.189
+? Vilka två vinklar på ett varv har den höjden på enhetscirkeln? Hur får du med alla andra varv?
+## 1.190
+? I vilka kvadranter är cosinus negativ? Hur får du med lösningarna på alla andra varv?
+## 1.555
+? Vilka två punkter på enhetscirkeln har den höjden? Hur ofta upprepas lösningarna?
+## 1.514
+? Var på enhetscirkeln är cosinus noll? Hur många varv går \(2x\) när \(x\) går ett varv?
+## 1.194
+? Vad blir \(\cos x\) när det står ensamt? Vilka två punkter på enhetscirkeln har den x-koordinaten?
+## 1.529
+? Hur lång är signalens period? Hur många nollställen har cosinus på en period?
+## 1.203
+? Vad händer om du samlar allt i ett led och skriver om \(\sin2x\)? Vilken faktor är gemensam?
+## 1.204
+? Får du dela med \(\sin x\) utan att tappa lösningar? Vad kan du göra i stället?
+## 1.206
+? Vad får du om du kvadrerar båda leden? Hur ser du vilka av lösningarna som är falska?
+## 1.515
+? Vilken form av \(\cos2x\) gör att ekvationen bara innehåller en trigonometrisk funktion?
+## 1.233
+? Vilka två vinklar på ett varv har det sinusvärdet? Ligger båda i det givna intervallet?
+## 1.530
+? Vilka vinklar har tangensvärdet 1? Vilket är det minsta värde som parentesen kan ha när \(t\ge0\)?
+## 1.238
+? Vad blir \(\sin x\) när det står ensamt? Vilka två punkter på enhetscirkeln har den höjden?
+## 1.239
+? Vad blir \(\cos^2x\)? Vilka två tecken kan \(\cos x\) då ha?
+## 1.240
+? Vad kan du byta \(\cos^2x\) mot så att bara sinus finns kvar?
+## 1.245
+? Vad blir ekvationen om du delar båda leden med \(\cos x\)? Hur ofta upprepas tangensvärdena?
+## 1.246
+? Vilken formel har samma form som vänsterledet? Hur många varv ska den dubbla vinkeln gå innan du delar?
+## 1.272
+? Vad blir \(\cos x\) när det står ensamt? I vilka kvadranter är det värdet möjligt?
+## 1.345
+? Vad är det två grafer har gemensamt i en tangeringspunkt? Vilka två ekvationer får du då?
+## 1.547
+? Hur ser cosinuskurvan ut under ett varv? Hur många gånger skär en vågrät linje den på olika höjd?
+## 1.289
+? Vilken av ekvationerna ska skrivas om först? Vilka två vinklar på varvet hör till varje värde?
+## 1.290
+? Kan du sätta faktorerna lika med noll när produkten är 1? Vad får du om du multiplicerar in och samlar allt?
+## 1.299
+? Vad blir ekvationerna när den trigonometriska funktionen står ensam? Hur många tecken får du i d?
+## 1.316
+? I vilka kvadranter ligger lösningarna till varje ekvation? Vilken ekvation ska skrivas om först?
+## 1.320
+? Vilka värden kan \(x+30^\circ\) ha? Vad blir \(x\) då, och ligger det i intervallet?
+## 1.677
+? Vad kan du byta \(\cos^2x\) mot? Vilken sorts ekvation får du i \(\sin x\)?
+## 1.407
+? Vilka två vinklar på ett varv har sinusvärdet \(\frac12\)? Hur kommer övriga varv med?
+## 1.556
+? Vilken vinkel på varvet har cosinusvärdet −1? Vad händer med perioden när du delar med 2?
+## 1.531
+? Vilket intervall ligger \(4x\) i? Hur många varv blir det?
+## 1.532
+? Vilka vinklar ger sinusvärdet \(\frac12\)? Vilken vinkel har strålen när \(t=0\)?
+## 1.557
+? Hur kan \(\sin2x\) skrivas med vinkeln \(x\)? Vad är gemensamt när allt står i ett led?
+## 1.579
+? Vad blir \(\sin x\) när det står ensamt? Vilken vinkel mellan \(0^\circ\) och \(90^\circ\) har det värdet?
+## 1.580
+? Vilken spetsig vinkel har sinusvärdet 0,5? Vilken annan vinkel ligger på samma höjd på enhetscirkeln?
+## 1.581
+? Vilken spetsig vinkel har cosinusvärdet 0,5? Vilken vinkel får du om punkten speglas i x-axeln?
+## 1.01
+? Vilken konstant bestämmer hur högt grafen svänger? Vilken bestämmer hur lång en svängning är?
+## 1.162
+? Hur många gånger har kurvan skurit \(x\)-axeln fram till \(P\)? Vad gör tvåan i b med periodens längd?
+## 1.13
+? Var ligger mitten mellan det största och det minsta värdet? Hur stor del av en period är det från ett maximum till nästa minimum?
+## 1.14
+? Vilka är det största och det minsta värdet? Hur långt är det mellan två toppar? Var passerar grafen medellinjen på väg uppåt?
+## 1.17
+? Vad betyder var och en av konstanterna i formeln? Vad måste du göra i parentesen innan förskjutningen kan läsas av?
+## 1.23
+? Vilka av talen påverkar \(x\), och vilka påverkar funktionsvärdet?
+## 1.522
+? Hur lång är perioden för \(\tan x\)? Hur mycket fortare går vinkeln \(2x\) ett varv?
+## 1.157
+? Hur långt måste \(x\) gå för att \(\frac x2\) ska gå ett helt varv? Vilket är det minsta värde sinus kan ha?
+## 1.37
+? Var ligger mitten mellan topp och dal? Var passerar grafen den linjen på väg uppåt?
+## 1.44
+? Vad får du om du bryter ut talet framför \(x\) i parentesen? För vilket \(x\) är parentesen noll?
+## 1.543
+? För vilket \(x\) är parentesen noll? Var ligger då grafens startpunkt?
+## 1.48
+? Vad blir \(R\sin(x+v)\) när du utvecklar det? Vilka två villkor får du för \(R\) och \(v\)?
+## 1.331
+? Går ekvationen \(f(x)=g(x)\) att lösa för hand? Var skär graferna varandra i intervallet?
+## 1.518
+? Vilket tal bestämmer hur högt grafen svänger? Hur långt måste \(x\) gå för att \(2x\) ska gå ett helt varv?
+## 1.56
+? Hur lång är perioden för \(\tan x\)? För vilka vinklar är cosinus noll?
+## 1.59
+? Vilka är det största och det minsta värdet? Hur långt är det mellan två toppar?
+## 1.72
+? Vilken konstant bestämmer hur högt grafen svänger? Vilken bestämmer hur lång en svängning är?
+## 1.77
+? Hur långt är det mellan två toppar? Vad ska parentesen vara lika med vid en topp på en cosinuskurva?
+## 1.84
+? Kan en amplitud vara negativ? Hur långt måste \(x\) gå för att uttrycket i parentesen ska gå ett helt varv?
+## 1.332
+? Hur ser du i en graf var \(f(x)\) är större än 1,5? Vilken linje kan du rita?
+## 1.164
+? Hur många gånger har kurvan skurit \(x\)-axeln fram till \(P\)? Går \(\frac x4\) långsammare eller snabbare än \(\frac x2\)?
+## 1.93
+? Vilket tal bestämmer amplituden och vilket bestämmer perioden? Vad händer med grafen när 2 dras bort?
+## 1.96
+? Hur kan uttrycket skrivas som en enda sinusfunktion? För vilken vinkel är sinus som störst?
+## 1.549
+? Vad blir \(R\sin(x-v)\) när du utvecklar det? Vad ska koefficienterna framför \(\sin x\) och \(\cos x\) vara?
+## 1.98
+? Vilket värde på \(x\) gör parentesen till noll? Är det till höger eller till vänster om origo?
+## 1.100
+? Vilka är det största och det minsta värdet? Hur många perioder ryms på \(2\pi\)?
+## 1.105
+? Hur lång är perioden enligt topparna? Var ligger mitten mellan 7 och −1?
+## 1.524
+? Hur lång är perioden för \(\tan x\)? Hur långt måste \(x\) gå för att \(\frac x2\) ska gå lika långt?
+## 1.111
+? Vilken vinkel har tangensvärdet \(\sqrt3\)? Hur ofta upprepas det, och vad händer när du delar med 2?
+## 1.525
+? För vilka vinklar är tangens inte definierad? Vilka två av asymptoterna ligger närmast \(x=0\)?
+## 1.113
+? För vilka vinklar är \(\tan\) inte definierad? Vad ska då uttrycket i parentesen vara?
+## 1.116
+? Vilka konstanter kan läsas av ur största och minsta värdet? Var passerar grafen medellinjen uppåt?
+## 1.119
+? Mellan vilka värden kan \(5\sin x-12\cos x\) variera? Vad händer när 7 läggs till?
+## 1.128
+? Vilket värde har cosinus när vattnet står som högst? Vad ska parentesen då vara?
+## 1.333
+? Var skär grafen linjen \(y=2\)? Vilka av skärningarna ligger till höger om origo?
+## 1.550
+? Hur kan uttrycket skrivas som en enda sinusfunktion? För vilken vinkel är den som störst?
+?a Hur kan skillnaden skrivas som en enda sinusfunktion? Vad blir amplituden?
+## 1.133
+? Vilket tal i varje formel ändrar höjden på svängningen, vilket ändrar längden och vilket flyttar grafen i höjdled?
+## 1.136
+? Vilka värden kan cosinus variera mellan? Vad blir \(f(x)\) för vart och ett av dem?
+## 1.148
+? Hur hör amplituden ihop med koefficienterna framför \(\sin x\) och \(\cos x\)? Vilken ekvation får du för \(a\)?
+## 1.149
+? Vad blir \(R\sin(x-v)\) när du utvecklar det? Vilket tecken får cosinustermen?
+## 1.150
+? Vad blir \(R\sin(x+v)\) när du utvecklar det? Hur stort kan sinus som mest vara?
+## 1.544
+? Vad får du om du bryter ut 2 i parentesen? För vilket \(x\) är parentesen noll?
+## 1.152
+? För vilka vinklar är cosinus som störst? Vad blir parentesen när \(x=\frac\pi8\)?
+## 1.153
+? Vilket värde ska parentesen ha där en sinuskurva passerar medellinjen uppåt? Vilka tal ger amplituden och medellinjen?
+## 1.526
+? Hur lång är perioden för \(\tan x\)? Vad ska den delas med för att bli \(\frac\pi4\)?
+## 1.155
+? Hur långt måste \(x\) gå för att vinkeln ska öka med \(\pi\)? För vilka vinklar är tangens inte definierad?
+## 1.527
+? För vilken vinkel är tangens inte definierad? Vilket \(t\) ger den vinkeln?
+## 1.179
+? Hur lång blir en period när \(x\) multipliceras med 2? Var på den ligger topp, dal och nollställen?
+## 1.180
+? Hur långt måste \(x\) gå för att \(\frac x2\) ska gå ett helt varv? Var börjar en cosinuskurva?
+## 1.181
+? Vad händer med varje y-värde när sinus multipliceras med 2? Ändras perioden?
+## 1.334
+? Går ekvationen \(f(x)=g(x)\) att lösa för hand? Hur många gånger skär graferna varandra i intervallet?
+## 1.183
+? För vilket \(x\) är parentesen noll? Åt vilket håll har sinuskurvan då flyttats?
+## 1.184
+? Var börjar kurvan när det står ett minustecken framför? Hur många perioder ryms på \(2\pi\)?
+## 1.185
+? Var ligger medellinjen? Hur högt svänger kurvan, och hur lång är en period?
+## 1.187
+? Hur många hela perioder av \(\sin(2x)\) ryms där den streckade kurvan har en? Ändras höjden?
+## 1.188
+? Är \(\cos\frac x2\) snabbare eller långsammare än den streckade kurvan? Var hamnar det första nollstället?
+## 1.222
+? Vilket tal ger amplituden? Vad händer med hela kurvan när 1 dras bort?
+## 1.226
+? Börjar kurvan i en topp eller i en dal? Hur lång är perioden, och var ligger medellinjen?
+## 1.227
+? Åt vilket håll flyttas kurvan? Vilka blir det största och det minsta värdet?
+## 1.229
+? Hur långt måste \(x\) gå för att \(\frac x2\) ska gå ett helt varv? Räcker koordinatsystemet till det?
+## 1.335
+? Kan uttrycket skrivas som en enda sinusfunktion när vinklarna är olika? Var ligger grafens högsta punkt?
+## 1.551
+? Vad blir \(R\sin(x+v)\) när du utvecklar det? Vad ska koefficienterna framför \(\sin x\) och \(\cos x\) vara?
+## 1.269
+? Hur stor är halva skillnaden mellan största och minsta värdet? Var ligger mitten mellan dem?
+## 1.275
+? Vilken av konstanterna är amplituden? Hur många perioder ryms på \(2\pi\)?
+## 1.276
+? Vilka är det största och det minsta värdet när cosinus går mellan −1 och 1? Hur många perioder ryms på \(2\pi\)?
+## 1.291
+? Vilken konstant hör till var och en av egenskaperna? Hur långt från medellinjen ligger toppen?
+## 1.295
+? Vad händer med y-värdet i varje punkt på den inritade kurvan? Vad händer där värdet är noll?
+## 1.296
+? Var börjar en cosinuskurva? Hur många gånger hinner den svänga på \(2\pi\) när vinkeln är \(2x\)?
+## 1.297
+? Kan amplituden vara negativ? Vilket värde har cosinus när \(f(x)\) är som störst?
+## 1.46
+? Hur många radianer är ett helt varv? Hur stor del av varvet är det?
+## 1.451
+? Hur många radianer är \(180^\circ\)? Hur stor del av det är \(150^\circ\)?
+## 1.457
+? Hur många grader är \(\pi\) radianer? Vad är tre fjärdedelar av det?
+## 1.458
+? Hur många radianer är \(180^\circ\)? Hur kan \(\frac{75}{180}\) förkortas?
+## 1.461
+? Hur många radianer är ett helt varv? Hur många sådana ryms i \(5\pi\)?
+## 1.592
+? Hur stor del av ett varv är \(180^\circ\)? Hur många radianer är hela varvet?
+## 1.597
+? Hur många grader motsvarar \(\pi\) radianer?
+## 1.598
+? Hur stor del av hela cirkeln är sektorn när vinkeln är 1 radian?
+## 2.588
+?a Hur stor del av \(180^\circ\) är vinkeln? Går bråket att förkorta?
+?b Hur stor del av \(180^\circ\) är \(110^\circ\)? Vad händer med tecknet?
+?c Hur många grader är \(\pi\) radianer? Vad är en tolftedel av det?
+?d Hur många grader är \(\frac\pi4\) radianer? Vad händer med tecknet?
+## 1.480
+? Vilket är det största värde sinus kan ha? Vad blir \(f(t)\) då?
+## 1.481
+? Vilket är det minsta värde sinus kan ha? Vad blir \(f(t)\) då?
+## 1.482
+? Hur stort måste \(t\) vara för att vinkeln ska ha ökat med \(2\pi\)?
+## 1.76
+? Hur högt når sensorn som mest och som minst? Vad ska cosinus vara när höjden är 9?
+## 1.484
+? Vilket värde svänger grafen kring? Hur långt därifrån når den som mest?
+## 1.88
+? När är höjden precis 2,20 m? Hur lång tid är bojen över den höjden innan den passerar den igen?
+## 1.485
+? Mellan vilka värden varierar sinus? Vad blir \(f(t)\) för vart och ett av dem?
+## 1.90
+? Hur högt över marken ligger hjulets mitt? Var i svängningen befinner sig gondolen när tiden startar?
+## 1.487
+? Hur långt är det från medellinjen till toppen och till dalen? Vad behöver du göra med modellen för att få \(h'\)?
+## 1.337
+? Vilken linje visar 16 timmars dagsljus i grafen? Var ligger kurvan över den?
+## 1.129
+? Vilka är den största och den minsta höjden, och när inträffar de? När är höjden precis 37 m?
+## 1.169
+? Mellan vilka värden varierar sinus i modellen? När är den delen noll första gången?
+## 1.174
+? Vilket tal svänger funktionen kring, och hur långt når den därifrån? Hur stort är \(t\) när vinkeln har ökat med \(2\pi\)?
+## 1.493
+? Vad måste sinusdelen vara när nivån är 3 m? Vilken är nästa vinkel efter 0 där sinus har det värdet?
+## 1.338
+? Vad blir cosinusdelen när höjden är 20 m? Hur många gånger per varv passerar stolen den höjden?
+## 1.176
+? Vilken ekvation får du när höjden är 25 m? Ligger alla lösningar i det första varvet?
+## 1.495
+? Hur mycket ska \(t\) öka för att vinkeln ska öka med \(2\pi\)?
+## 1.265
+? Vilka värden har cosinus i den högsta och i den lägsta punkten? Hur mycket ska vinkeln öka under ett varv?
+## 1.294
+? Hur högt över marken ligger hjulets mitt? Vilken av sinus och cosinus börjar i mitten på väg uppåt?
+## 1.310
+? Vilket värde har cosinus när det är som varmast och som kallast? Vad ska parentesen då vara?
+## 1.502
+? Hur stort är \(t\) när vinkeln \(\frac{\pi t}5\) har gått ett helt varv?
+## 1.311
+? Vad betyder "hur snabbt" matematiskt? Vilken inre funktion finns i modellen?
+## 1.314
+? Hur mycket ska \(t\) öka för att vinkeln ska öka med \(2\pi\)? Vilken vinkel ger den högsta punkten?
+## 1.607
+? Hur många grader ska vinkeln \(30t\) öka mellan två toppar?
+## 2.05
+? Vilket är det yttersta räknesättet i varje funktion?
+## 2.163
+? Vilken regel gäller för ett bråk med \(x\) i både täljare och nämnare? Vilken täljare har en inre funktion?
+## 2.432
+? Vilka är de två faktorerna? Blir det enklare om du multiplicerar in först?
+## 2.37
+? Hur ser reglerna för en produkt och för en kvot ut med \(u\) och \(v\)? Vilka värden behövs i dem?
+## 2.434
+? Vad blir funktionen om du delar varje term med \(x\)?
+## 2.165
+? Vilka är täljaren och nämnaren i varje funktion, och vad blir deras derivator? I a: vad blir \(\sin^2x+\cos^2x\)?
+## 2.492
+? Vad händer med exponenten när en potens deriveras? Gäller det också när den är negativ eller ett bråk?
+## 2.108
+? Vilka är täljaren och nämnaren i varje funktion? Vilken faktor kan brytas ut och förkortas efter deriveringen?
+## 2.117
+? Vad säger \(f(0)=2\) om den ena konstanten? Vad blir \(f'(0)\) när du har deriverat produkten?
+## 2.118
+? Hur ser kvotregeln ut? Vilken term kommer först i täljaren, och vad ska den delas med?
+## 2.438
+? Vilken regel gäller för en produkt? Ska du sätta in \(x=1\) före eller efter deriveringen?
+## 2.152
+? Hur kan bråket skrivas som en potens med negativ exponent? Vilken är då den inre funktionen?
+## 2.153
+? Är funktionen ytterst en produkt, en kvot eller en funktion inuti en annan?
+## 2.154
+? Vad får du om du förenklar bråket innan du deriverar? Stämmer det med derivatornas kvot?
+## 2.214
+? Vad blir \(f'(x)\)? Vad händer om du deriverar en gång till?
+## 2.493
+? Vad blir \(f'(x)\)? Vilket tecken får ett negativt tal upphöjt till 3?
+## 2.216
+? Vilka är de två faktorerna? Vilken gemensam faktor kan du bryta ut efteråt?
+## 2.441
+? Vad blir \(x\cdot x\) innan du deriverar, och vad är derivatan av det? Vad ger Wilmas regel?
+## 2.411
+? Vilka är de två faktorerna? Vad blir derivatan innan du sätter in \(x=1\)?
+## 2.499
+? Vad händer med exponenten när en potens deriveras?
+## 2.502
+? Hur kan bråket skrivas som en potens av \(x\)?
+## 2.503
+? Vilken exponent motsvarar kvadratroten?
+## 2.504
+? Vad blir uttrycket om du multiplicerar in? Kan du derivera term för term då?
+## 2.506
+? Vad blir \(f'(x)\)? Ska du sätta in 2 före eller efter deriveringen?
+## 2.568
+? Hur ser \(f'(2)\) ut när \(n\) är okänt? Vilket heltal ger 80?
+## 2.09
+? Vad blir uttrycket när \(g(x)\) sätts in i \(f\)? Vilka värden får stå under rottecknet?
+## 2.24
+? Vad är den inre funktionen i varje uttryck? Vad blir dess derivata?
+## 2.442
+? Vad är den inre funktionen? Vilken faktor ger dess derivata?
+## 2.30
+? Vad står inne i varje funktion? Vad blir den inre derivatan?
+## 2.31
+? Vad är \(f(1)\) och \(f'(1)\) enligt figuren? Hur deriveras en logaritm med en inre funktion?
+## 2.32
+? Vad är \(f(1)\), och vilken lutning har tangenten? Vilken är den yttre funktionen i \(h\)?
+## 2.35
+? Vad är den inre funktionen? Vad blir derivatan när \(x=1\)?
+## 2.443
+? Vilken exponent motsvarar kvadratroten? Vad är den inre derivatan?
+## 2.279
+? Var skär grafen till \(h\) linjen \(y=0{,}6\)? Vilken inre derivata behövs i b?
+## 2.40
+? Vilka är den yttre och den inre funktionen i varje uttryck?
+## 2.47
+? Vad blir \(f\) när \(x\) byts mot \(g(x)\)? Vilken sorts ekvation får du?
+## 2.444
+? Vad blir \(e^u\) när det deriveras? Vad är derivatan av exponenten?
+## 2.61
+? Vilken funktion är den inre i a, och vilken är det i b? Vilka \(x\) ger något under rottecknet som inte är negativt?
+## 2.63
+? Vad blir \(f(g(x))\) och \(g(f(x))\) var för sig? Är de lika för alla \(x\)?
+## 2.85
+? Vad är exponentens derivata i varje uttryck? Var hamnar den?
+## 2.91
+? Vad blir uttrycket under rottecknet när \(g(x)\) sätts in? När är det minst noll?
+## 2.92
+? Vilken derivata har den yttre funktionen, och vilket tecken får den? Vad är den inre derivatan?
+## 2.93
+? Vilken funktion är ytterst: en potens eller en exponentialfunktion? Vad är den inre derivatan?
+## 2.446
+? Vad blir derivatan av en logaritm? Vilken faktor ger \(5x-2\)?
+## 2.101
+? Vilken är den inre funktionen under rottecknet? Finns dess derivata med i Leos svar?
+## 2.112
+? I vilket \(x\)-värde ska \(f'\) beräknas? Vad är \(g(1)\)?
+## 2.126
+? Vad är den yttre och vad är den inre funktionen i \(g\)? Vilka värden från figuren behövs?
+## 2.133
+? Vad är den inre derivatan i varje uttryck? Vilken exponent har kvadratroten?
+## 2.447
+? Vad är den inre funktionen? Vad blir den när den deriveras?
+## 2.143
+? Vad blir \(h'(x)\) med \(a\) kvar? Vilken ekvation ger villkoret när \(x=1\)?
+## 2.144
+? Vad står inne i sinus? Vad blir det när du deriverar det?
+## 2.281
+? Vad måste stå under rottecknet för att roten ska bli 2,2? Hur kan du hitta alla lösningar i intervallet med en graf?
+## 2.448
+? Vilket tecken får derivatan av cosinus? Vad är den inre derivatan?
+## 2.449
+? Vad blir en exponentialfunktion när den deriveras? Vad är exponentens derivata?
+## 2.174
+? Vad är den yttre funktionen i varje uttryck? Vilken faktor kommer från den inre?
+## 2.175
+? Vilken y-koordinat har punkten? Vilken lutning har kurvan där?
+## 2.193
+? Vad är det som står under rottecknet? Vad blir derivatan av \((f(x))^2\)?
+## 2.194
+? Vad blir derivatan av uttrycket inuti i vart och ett av fallen?
+## 2.450
+? Vad är den inre funktionen, och vad blir dess derivata? Var i svaret hamnar den?
+## 2.282
+? Vad blir uttrycket i parentesen när logaritmen är 0,8? Vad gäller för \(h(-x)\) och \(h(x)\)?
+## 2.195
+? Vad blir derivatan innan du sätter in \(x\)? Vilken inre derivata har varje funktion?
+## 2.451
+? Vad är den inre funktionen? Vad blir den och dess derivata när \(x=1\)?
+## 2.198
+? Hur många funktioner ligger inuti varandra? Vad blir derivatan av var och en?
+## 2.209
+? Vad blir \(f\) när \(x\) byts mot \(\sin x\)? Vilken är då den inre funktionen?
+## 2.210
+? Vad står i exponenten? Vad blir det när du deriverar det?
+## 2.452
+? Hur många funktioner ligger inuti varandra? Vilken är ytterst och vilken är innerst?
+## 2.218
+? Hur deriveras en logaritm? Vad är den inre derivatan?
+## 2.225
+? Vad är \(g(2)\)? Vilket av värdena för \(f'\) behöver du då?
+## 2.453
+? Vad blir \(f'(x)\) med \(a\) kvar? Vad blir parentesen när \(x=0\)?
+## 2.228
+? Vilka tre funktioner ligger inuti varandra? Vad blir derivatan av var och en?
+## 2.247
+? Hur ser kedjeregeln ut med \(f\) och \(g\)? Vad saknas i \(f'(g(x))\)?
+## 2.508
+? Vad är den inre funktionens derivata? Kan du kontrollera genom att utveckla kvadraten?
+## 2.509
+? Vad är exponentens derivata? Vad händer med själva exponentialfunktionen?
+## 2.510
+? Vilken exponent har en kvadratrot? Vad är den inre derivatan?
+## 2.511
+? Vad blir derivatan av den yttre potensen? Vad är derivatan av parentesen?
+## 2.512
+? Vilken derivata har \(5-x\)? Vad blir parentesen när \(x=4\)?
+## 2.513
+? Vad är \(g(1)\)? Vad gör \(f\) med det värdet?
+## 2.514
+? Vad är \(f(2)\)? Vad gör \(g\) med det värdet?
+## 2.03
+? Vilka tal är en logaritm definierad för? Vad ska då gälla för uttrycket i parentesen?
+## 2.13
+? Kan a och b skrivas om med logaritmlagarna innan du deriverar? Vad är den inre derivatan i c och d?
+## 2.27
+? Vad är derivatan av exponenten i varje uttryck? Vad händer med konstanten i d?
+## 2.28
+? Vilka tal är en logaritm definierad för? Vad händer med logaritmen när uttrycket i parentesen närmar sig noll?
+## 2.34
+? När är \(5-2x\) större än noll? Vilket tecken har den inre derivatan?
+## 2.478
+? Vad är \(f'(x)\) när logaritmen har en inre funktion? Vad blir den när \(x=2\)?
+## 2.56
+? Vad är den inre derivatan i varje uttryck? Vilken derivata har tangens?
+## 2.70
+? Hur deriveras en logaritm med en inre funktion? Vilken extra faktor får du när basen inte är \(e\)?
+## 2.75
+? Vilket är det yttersta räknesättet i var och en av funktionerna?
+## 2.113
+? Vad är den inre funktionen i varje logaritm? Vad är \(\ln(3x)\) om du skriver om det med en logaritmlag?
+## 2.479
+? Vilken regel gäller för en produkt? Vad är derivatan i en stationär punkt?
+## 2.120
+? Vad måste gälla för uttrycket i logaritmen? Vad blir olikheten i c när \(x\) är negativt?
+## 2.134
+? Hur hör tangentens lutning ihop med derivatan? Vilka värden har sinus och cosinus för \(\frac\pi4\)?
+## 2.494
+? Vilken y-koordinat har skärningspunkten? Vad blir derivatan där?
+## 2.429
+? Vad är den inre funktionen? Hur deriveras en logaritm?
+## 2.147
+? För vilka \(x\) är uttrycket i logaritmen positivt? Vänds olikhetstecknet i c?
+## 2.481
+? Vilken y-koordinat har punkten? Vad är derivatan där?
+## 2.215
+? Vad är den inre derivatan i varje uttryck? Vilket tecken får derivatan av cosinus?
+## 2.235
+? Vad händer med en konstant framför funktionen när du deriverar? Vilken extra faktor får \(5^x\)?
+## 2.255
+? Vilken faktor ger den inre funktionen i varje uttryck? Vad är derivatan av \(\frac x3\)?
+## 2.482
+? Vad är exponentens derivata? Vilka värden har sinus och cosinus för \(\frac\pi6\)?
+## 2.495
+? Ligger origo på kurvan? Vilken lutning har kurvan där?
+## 2.401
+? Vad är derivatan av exponenten?
+## 2.402
+? Vad står inne i sinus? Vad blir det när du deriverar det?
+## 2.403
+? Vad är derivatan av exponenten? Vad händer med tecknet?
+## 2.419
+? Vad blir \(f'(x)\)? Räknar räknaren i radianer när du sätter in värdet?
+## 2.515
+? Hur ändras lutningen hos \(\ln x\) när \(x\) växer? Vilken enkel funktion beskriver det?
+## 2.517
+? Lutar cosinuskurvan uppåt eller nedåt strax till höger om \(x=0\)?
+## 2.518
+? Vad är exponentens derivata? Vad händer med trean framför?
+## 2.520
+? Vilken extra faktor får derivatan när basen inte är \(e\)?
+## 2.521
+? Vad blir derivatan av sinus? Vad är den inre derivatan?
+## 2.12
+? Vilka mått har rektangeln när hörnet ligger vid \(x\)? Vad gäller för derivatan när arean är som störst?
+## 2.22
+? Hur bred är rektangeln när det högra hörnet ligger vid \(x\)? Hur hög är den?
+## 2.44
+? Hur kan avståndet i kvadrat skrivas med bara \(x\)? Varför räcker det att minimera kvadraten?
+## 2.58
+? Vad är \(P'(v)\) när effekten är som störst? Behöver du jämföra med ändpunkterna?
+## 2.269
+? Vilken ekvation får du när \(A'(v)=0\)? Hur kan den skrivas med bara \(\cos v\)?
+## 2.455
+? Hur lång är den andra sidan när den ena är \(x\)? Vilken sorts funktion blir arean?
+## 2.489
+? Vad betyder momentan tillväxthastighet? Vad ska du göra med \(N(t)\) innan du sätter in tiden?
+## 2.119
+? Hur mycket stängsel är kvar till sidan längs ån när de två andra är \(x\)? Vad gäller för derivatan när arean är som störst?
+## 2.270
+? Hur många kubikcentimeter är 120 liter? Hur kan höjden skrivas med \(x\)?
+## 2.124
+? Hur hög är den tryckta ytan när bredden är \(x\)? Hur mycket ska läggas till för marginalerna?
+## 2.456
+? Vilken storhet är konstant? Hur beror volymen då på radien, och hur beror radien på tiden?
+## 2.139
+? Hur kan den ena sidan skrivas med hjälp av den andra? Var har en andragradsfunktion sitt största värde?
+## 2.184
+?a Hur beror kvadratens area på sidan? Vad blir det när du deriverar?
+## 2.204
+? Hur mycket stängsel blir kvar till sidan längs muren? För vilket mått är arean som störst?
+## 2.224
+? Hur lång är den andra sidan när den ena är \(x\) cm? Hur ser omkretsen ut som funktion av \(x\)?
+## 2.237
+? Vilken av radien och höjden kan du byta ut med hjälp av sambandet i texten? Vad är givet om volymen?
+## 2.244
+? Hur hög är skylten när bredden är \(x\)? Vilka kanter kostar dubbelt så mycket?
+## 2.459
+? Hur kan den ena sidan skrivas med hjälp av den andra? Hur visar du att derivatans nollställe ger ett minimum?
+## 2.251
+? Hur många kubikcentimeter är 0,33 liter? Hur kan höjden skrivas med radien?
+## 2.258
+? Vilken storhet ändras inte? Hur ser volymen ut som funktion av radien?
+## 2.498
+? Hur bred och hur hög är rektangeln när det högra hörnet ligger vid \(x\)?
+## 2.406
+? Vad är derivatan av \(\ln x\)? Hur hör den ihop med lutningen?
+## 2.423
+? Vad blir \(s'(t)\)? Vad ska du sätta in i den?
+## 2.424
+? Vad blir derivatan av varje term? Vad blir de när \(x=1\)?
+## 2.425
+? Vilken bokstav är variabeln, och vilken är en konstant? Vad blir \(A'(r)\)?
+## 2.523
+? Hur hör hastigheten ihop med sträckan? Vad blir \(s'(t)\)?
+## 2.524
+? Vad blir derivatan av \(x^2\)? Vilket \(x\) ska du sätta in?
+## 2.525
+? Vilken lutning har grafen i sin lägsta punkt?
+## 2.526
+? Vad beskriver hur snabbt nivån ändras? Vad blir \(h'(t)\)?
+## 2.527
+? Vad blir \(K'(x)\)? Vad händer med den fasta kostnaden när du deriverar?
+## 2.528
+? För vilket \(x\) är derivatan noll? Vad är funktionsvärdet där?
+## 2.530
+? Vilken hastighet har bollen i den högsta punkten? Hur hör den ihop med \(h(t)\)?
+## 2.264
+?a För vilket \(x\) är funktionen inte definierad? Vad blir kvar för stora \(|x|\) när du har delat täljaren med nämnaren?
+?b Var är derivatan noll? Vilket teckenbyte hör till ett maximum, och vilket till ett minimum?
+## 2.64
+? Var är derivatan noll, uttryckt i \(a\)? Vad blir funktionsvärdet där, och hur stort kan det som mest bli?
+## 2.265
+?a Var slutar funktionen att vara definierad? Vad händer med funktionsvärdet när \(x\) närmar sig den gränsen?
+?b Var är derivatan noll? Vilket tecken har den på var sida om punkten?
+?c Hur många gånger skär grafen den vågräta linjen? Kan ekvationen lösas för hand?
+## 2.266
+?a Var är derivatan noll? Hur ser du att punkten är en minimipunkt?
+?b Vilken linje kan du rita tillsammans med grafen? Hur många skärningar ser du?
+## 2.155
+? För vilket \(x\) är nämnaren noll? Vad blir kvoten och resten när du delar täljaren med nämnaren?
+## 2.267
+? Vad blir funktionen när du har delat täljaren med nämnaren? Hur hjälper den formen dig i båda uppgifterna?
+?a Vilket \(x\) är inte tillåtet? Vad blir kvoten när täljaren delas med nämnaren?
+?b Vilka \(x\) ger derivatan noll? Vilket tecken har derivatan mellan dem och utanför dem?
+## 2.268
+?a Var till höger om \(x=1\) är derivatan noll? Byter den tecken från minus till plus där?
+?b Var skär grafen linjen \(y=10\)? Finns det skärningar på båda sidor om \(x=1\)?
+## 2.463
+? Vad blir kvoten när täljaren delas med \(x-2\)? Har \(b\) någon betydelse för den sneda asymptoten?
+## 2.471
+? Vad är \(|x|\) när \(x\) är positivt, och vad är det när \(x\) är negativt? Vad närmar sig kvoten i varje fall?
+## 2.407
+? Vad händer med \(\ln x\) när \(x\) är ett mycket litet positivt tal?
+## 2.582
+? Vilken regel gäller för ett bråk? Vad kan du bryta ut ur täljaren, och vad måste då vara noll?
+## 2.534
+? Vad händer med \(\frac1x\) när \(x\) blir mycket stort? Vilka termer betyder då mest?
+## 3.03
+? Hur kan bråket i b och roten i c skrivas som potenser? Vad händer med exponenten när du går baklänges från en derivata?
+## 3.06
+? Vilka funktioner har integranderna som derivata? Vilken faktor behöver du ta hänsyn till i d?
+## 3.12
+? Vilken funktion ger varje uttryck när den deriveras? Vilken term går inte att lösa med potensregeln?
+## 3.16
+? Hur ser alla primitiva funktioner ut? Vilket värde på konstanten ger rätt funktionsvärde?
+## 3.23
+? Vad är en primitiv funktion i varje fall? Vilken exponent motsvarar roten i d?
+## 3.141
+? Vad är \(\sin^2x+\cos^2x\) för alla \(x\)? Vad blir då kvar att integrera?
+## 3.24
+? Vilken funktion ger uttrycket när den deriveras? Vad händer med den inre derivatan i c och d?
+## 3.234
+? Finns det en primitiv funktion som går att skriva upp? Hur får du annars fram ett värde?
+## 3.148
+? Vilken deriveringsregel ger ett uttryck av den formen? Vad är då en primitiv funktion?
+## 3.142
+? Hur kan de två första termerna förenklas? Vad är en primitiv funktion till \(\cos x\)?
+## 3.36
+? Vad får du om du deriverar \(\sin(kx)\) och \(\cos(kx)\)? Vilken faktor måste du kompensera för?
+## 3.38
+? Hur kan du kontrollera din primitiva funktion? Vilken faktor kommer från den inre derivatan i b och c?
+## 3.44
+? Vilka enkla figurer består området av? Vilka av dem ligger under \(x\)-axeln?
+## 3.150
+? Vilken produkt har integranden som derivata? Vad är den i gränserna 0 och 1?
+## 3.144
+? Vilken funktion har derivatan \(1+\tan^2x\)?
+## 3.146
+? Känner du igen produktregeln? Vad är \(g(x)h(x)\) i de två gränserna?
+## 3.235
+? Vad händer om du försöker hitta en primitiv funktion? Vilket hjälpmedel kan ge ett närmevärde?
+## 3.45
+? Vilka funktioner har den givna derivatan? Hur använder du funktionsvärdet?
+## 3.47
+? Vad är en primitiv funktion till varje integrand? I vilken ordning sätts gränserna in?
+## 3.60
+? Vilken inre derivata har varje funktion? Vill du använda den i d eller utveckla kvadraten först?
+## 3.67
+? Vad blir integralen med \(k\) kvar? Vilken ekvation ger villkoret?
+## 3.68
+? Hur skrivs roten som en potens? Vilket tecken får en primitiv funktion till sinus?
+## 3.75
+? Vilken funktion har derivatan \(\sin x\), och vilken har derivatan \(\cos x\)? Var blir tecknet minus?
+## 3.143
+? Hur kan \(\sin x\cos x\) skrivas med dubbla vinkeln? Vad är en primitiv funktion till det?
+## 3.149
+? Vad blir produkten \(g(x)h(x)\)? Behöver du alls räkna ut \(g'\) och \(h'\)?
+## 3.147
+? Vilken funktion får integranden som derivata? Vad är \(e^{\ln2}\)?
+## 3.236
+? Kan integralen beräknas exakt för hand? Hur får du annars fram ett närmevärde?
+## 3.411
+? Vilka funktioner har derivatorna \(\sin x\) och \(\cos x\)? Vad blir värdena i de två gränserna?
+## 3.82
+? Vilken funktion ger varje uttryck när den deriveras? Vad har derivatan \(\frac1x\)?
+## 3.85
+? Vad händer med arean på var sida om \(y\)-axeln i b? Vilken exponent motsvarar \(\frac1{\sqrt x}\)?
+## 3.86
+? Vilken funktion har derivatan \(\frac1x\)? Vad är \(\ln(e^2)\)?
+## 3.88
+? Vad får du om du deriverar \(e^{2x}\) och \(\sin3x\)? Vad måste du då kompensera för?
+## 3.90
+? Hur hög är en rektangel som har samma area och samma bredd som området under grafen?
+## 3.112
+? Vad är en primitiv funktion till varje term? Vad blir det med en negativ gräns i c?
+## 3.115
+? Vilken funktion har du deriverat om resultatet är \(\cos x\), \(e^x\) eller \(\frac1x\)?
+## 3.165
+? Vad händer med exponenten när du deriverar? Hur går du baklänges?
+## 3.237
+? Finns det en primitiv funktion som du kan skriva upp? Hur kan räknaren hjälpa dig?
+## 3.412
+? Vad blir integralen med \(a\) kvar? Vad ska den vara lika med?
+## 3.167
+? Vad händer med en konstant framför funktionen? Vilken funktion har derivatan \(\frac1x\)?
+## 3.168
+? Vad är den inre funktionen i varje uttryck? Vad blir den inre derivatan, och hur kompenserar du för den?
+## 3.169
+? Vilken exponent får varje term efter ett steg baklänges? Vad har derivatan 7?
+## 3.172
+? Vilken inre derivata har varje uttryck? Vad får du om du deriverar ditt svar?
+## 3.173
+? Hur skrivs \(\frac2{x^2}\) som en potens? Vilken exponent får \(x^{-\frac12}\) efter ett steg baklänges?
+## 3.174
+? Vilken inre derivata har varje uttryck? I vilka av dem blir tecknet minus?
+## 3.175
+? Vilken funktion ger varje term när den deriveras? Vad har en konstant derivata?
+## 3.176
+? Vad är den inre derivatan i varje uttryck? Var hamnar den i den primitiva funktionen?
+## 3.188
+? Hur ser integralens värde ut när \(a\) är okänt? Vilken ekvation får du?
+## 3.190
+? Vilken funktion har integranden som derivata? Vad är cosinus för \(0\) och för \(\pi\)?
+## 3.192
+? Vad blir integralen när den övre gränsen är \(a\)? Vilken av ekvationens lösningar passar villkoret?
+## 3.205
+? Vad är en primitiv funktion till varje integrand? Vilken inre derivata har \(e^{2x}\)?
+## 3.213
+? Vilken exponent får \(x^{-\frac12}\) efter ett steg baklänges? Vilken funktion har derivatan \(\sin x\)?
+## 3.222
+? Vad är en primitiv funktion när \(a\) är en konstant? Vilken ekvation ger värdet 12?
+## 3.226
+? Vilka av integranderna är potenser av \(x\)? Vad har derivatan \(\frac1x\), och vad har derivatan \(\sin x\)?
+## 3.233
+? Vad blir integralen när den övre gränsen är \(a\)? Vilken ekvation får du då?
+## 3.480
+? Vilken funktion får du \(6x\) av när du deriverar?
+## 3.481
+? Vilken funktion har derivatan \(3x^2\)? Vad är den i de två gränserna?
+## 3.482
+? Vilken figur bildar området under linjen \(y=2\)?
+## 3.483
+? Vad är en primitiv funktion till varje term? Vad är den i de två gränserna?
+## 3.484
+? Vilken funktion har derivatan \(\sin x\)? Vad är den för \(0\) och för \(\pi\)?
+## 3.485
+? Vilken funktion har derivatan \(\frac1x\)? Vad är den för \(1\) och för \(e\)?
+## 3.486
+? Hur ser alla primitiva funktioner ut? Vad ska konstanten vara när \(x=0\)?
+## 3.520
+? Vad blir integralen när den övre gränsen är \(a\)? Vilken ekvation får du för \(\cos a\)?
+## 3.414
+? Vilken figur bildar området? Kan du kontrollera arean med en integral?
+## 3.63
+?b Var byter grafen riktning? Vilken linje gäller på var sida om den punkten?
+?c Vad blir arean av varje del? Kan du kontrollera med triangelns area?
+## 3.177
+? Vad är höjden mellan linjen och parabeln för ett visst \(x\)? Vad blir arean uttryckt i \(a\)?
+## 3.191
+? Vilken integral ger arean? Ligger kurvan över \(x\)-axeln i hela intervallet?
+## 3.224
+? Var skär kurvorna varandra? Vilken av dem ligger överst mellan skärningarna?
+## 3.404
+? Vilken figur bildar området? Vad blir dess area uttryckt i \(a\)?
+## 3.405
+? Vilken figur bildar området? Hur hög är den vid \(x=3\), uttryckt i \(k\)?
+## 3.488
+? Vilken figur bildar området? Hur bred är den?
+## 3.489
+? Hur hög är linjen vid de två gränserna? Vilken figur bildar området?
+## 3.522
+? Hur bred är varje trapets? Vilka två höjder har var och en av dem?
+## 3.490
+? Vilken integral ger arean? Vad är en primitiv funktion till \(x^2\)?
+## 3.492
+? Vilken funktion har derivatan \(e^x\)? Vad är den i de två gränserna?
+## 4.549
+?b Var skär graferna varandra i intervallet? Vilken av dem ligger överst i varje del?
+## 3.08
+? Vad får du när du summerar effekt gånger tid? Vilken enhet blir det av kW och h?
+## 3.10
+? Vad betyder arean under en flödesgraf? Vilket jämnt flöde hade gett samma volym?
+## 3.26
+? Vad betyder arean under en hastighetsgraf? Vilken integral ger den?
+## 3.51
+? Vilket tecken har \(q(t)\) när vattnet minskar? Vad händer med vattenmängden när det byter tecken?
+## 3.423
+? Vad betyder arean under en hastighetsgraf? Vilka gränser gäller här?
+## 3.244
+? Vad får du om du summerar intensitet gånger tid? Vilken inre derivata har sinusdelen?
+## 3.469
+? Hur mycket läkemedel ges under en mycket kort stund? Hur lägger du ihop alla sådana bidrag?
+## 3.55
+? När byter hastigheten tecken? Hur skiljer sig förflyttningen från den totala sträckan?
+## 3.61
+? Vad betyder arean under flödesgrafen? Vilken integral ger den?
+## 3.69
+? Vad får du när du summerar effekt gånger tid? Hur många Wh är en kWh?
+## 3.70
+? Vad betyder integralen av hastigheten? Vad är en primitiv funktion till \(v(t)\)?
+## 3.76
+? Hur mycket energi blir det under en mycket kort stund? Vilka gränser får integralen?
+## 3.83
+? Hur mycket vatten rinner in under de tio minuterna? Vad fanns redan i tanken?
+## 3.424
+? Hur stor volym passerar under en mycket kort stund? Vad är en primitiv funktion till \(3t^2\)?
+## 3.245
+? Vilken integral ger energin? Vilken inre derivata har den trigonometriska delen?
+## 3.84
+? Vilken integral ger energin? Vilken enhet får du innan du räknar om till kWh?
+## 3.87
+? Vilken figur bildar området de första fyra minuterna, och vilken bildar det sedan?
+## 3.89
+? När är hastigheten noll? Hur räknas den del där hastigheten är negativ?
+## 3.94
+? Vilken area bildar varje v-t-graf? Är hastigheten positiv i hela intervallet?
+## 3.95
+? Vad betyder arean under grafen? Vilka enkla figurer kan den delas i?
+## 3.105
+? Vilken storhet får du av flöde gånger tid? Vilka figurer ser du under grafen?
+## 3.106
+? Hur snabbt ändras volymen när vatten både rinner in och ut? Hur mycket ska den öka från början?
+## 3.425
+? Vilken integral ger energin? Vilken enhet blir det av kW och h?
+## 3.117
+? Hur mycket väger en mycket kort bit av stången? Hur lägger du ihop alla bitar?
+## 3.470
+? Hur stort är nettoflödet vid tiden \(t\)? Vad betyder integralen av det?
+## 3.246
+? Hur många fordon passerar under en mycket kort stund? Kan integralen beräknas exakt för hand?
+## 3.120
+? Vilket tecken har \(q\) när vattnet ökar? Vad händer med vattenvolymen när \(q\) är noll?
+## 3.121
+? Vad betyder arean under grafen? Var kan du dela den i rektanglar, trianglar eller parallelltrapetser?
+## 3.123
+? Vid vilka tider är hastigheten noll? Vilken del av rörelsen går bakåt?
+## 3.125
+? Vilken integral ger energin? Vad ska du göra för att gå från Wh till kWh?
+## 3.135
+? Vad är integralen av temperaturen över de 12 timmarna? Vad ska den delas med?
+## 3.426
+? Vad betyder integralen av hastigheten? Vad händer med de delar där hastigheten är negativ?
+## 3.137
+? Vilken integral ger energin? Vilken inre derivata har sinusfunktionen?
+## 3.139
+? Var i figuren skär grafen tidsaxeln? Hur räknas delen under axeln i a och i b?
+## 3.247
+? Vad betyder integralen av tillförseln? Vilken ekvation får du när den övre gränsen är okänd?
+## 3.471
+? Vad ger integralen av marginalkostnaden? Vilken kostnad finns redan vid \(x=0\)?
+## 3.140
+? Vilken figur bildar området under varje flödesgraf? Vad betyder dess area?
+## 3.182
+? Vad betyder arean under hastighetsgrafen? Vilken figur är det?
+## 3.183
+? Hur mycket vatten rinner in under tio minuter? Vad fanns i tanken från början?
+## 3.427
+? Vilken integral ger volymen? Vad får du om du deriverar \(e^{-0,2t}\)?
+## 3.195
+? Hur stort arbete görs på en mycket kort sträcka? Hur lägger du ihop alla sådana bidrag?
+## 3.196
+? När vänder rörelsen? Vilken figur bildar grafen före och efter den tidpunkten?
+## 3.200
+? Vad ger integralen av \(P'(t)\)? Vad fanns redan när \(t=0\)?
+## 3.248
+? Hur länge är nettoflödet positivt? Vad händer med volymen efter den tidpunkten?
+## 3.472
+? Hur mycket väger en mycket kort bit av stången? Vilka gränser får integralen?
+## 3.202
+? Hur stor volym har runnit in efter \(T\) minuter? Vilken ekvation får du för \(T\)?
+## 3.209
+? Vad fanns från början, och hur mycket har runnit in? Vad ska den totala volymen delas med i b?
+## 3.210
+? Vilken integral ger energin? Vad är en primitiv funktion till varje term i \(P(t)\)?
+## 3.214
+? Vilken figur bildar området under hastighetsgrafen? Vad betyder dess area?
+## 3.221
+? Hur många detaljer hinner maskinen göra under en mycket kort stund? Vad ger summan av alla dem?
+## 3.225
+? Hur räknar du ut ett medelvärde av ett flöde? Går modellen genom hela perioder under 6 minuter?
+## 3.230
+? Vad betyder integralen av accelerationen? Vilken hastighet har bilen från början?
+## 3.231
+? Hur mycket har vattenmängden ändrats? Vad säger tecknet på \(q(t)\)?
+## 3.401
+? Vad får du när du summerar effekt gånger tid? Vilken enhet blir det av W och s?
+## 3.402
+? Vilken integral ger energin? Vad får du om du deriverar \(e^{-0,2t}\)?
+## 3.403
+? Vilken figur bildar området under effektgrafen? Vad betyder dess area?
+## 3.495
+? Vilken figur bildar området under hastighetsgrafen? Hur bred och hur hög är den?
+## 3.496
+? Vilken figur bildar området under hastighetsgrafen? Hur hög är den efter 5 sekunder?
+## 3.497
+? Vilken figur bildar området under flödesgrafen? Vad betyder dess area?
+## 3.498
+? Vilka gränser får integralen? Vad är en primitiv funktion till \(2t+3\)?
+## 3.499
+? Vilken figur bildar området under effektgrafen? Hur hög är den efter 4 timmar?
+## 3.500
+? Vad betyder integralen av tillväxthastigheten? Vilka gränser gäller?
+## 3.501
+? Vad blir integralen över intervallet? Hur långt är intervallet?
+## 3.502
+? När står cyklisten still? Vad betyder arean under hastighetsgrafen fram till dess?
+## 3.02
+? Hur stor ska hela arean under grafen vara? Vilka gränser gäller i b?
+## 3.444
+? Vilken figur bildar området under grafen? Vilken area ska den ha?
+## 3.15
+? Mellan vilka gränser ska du integrera i varje fall? Hur stor area har en enda punkt?
+## 3.19
+? Vilken figur bildar området under grafen till vänster om 0,5? Vad är dess area?
+## 3.445
+? Mellan vilka gränser ska du integrera? Vad är en primitiv funktion till \(2x\)?
+## 3.30
+? Vilken ekvation ger villkoret att hela arean är 1? Vilka gränser gäller i b?
+## 3.254
+? Hur stor ska hela arean vara? Vad får du om du deriverar \(e^{-0,5x}\)?
+## 3.32
+? Vad blir sannolikheten uttryckt i \(a\)? Hur kan du använda komplementet i b?
+## 3.446
+? Hur stor del av hela intervallet är mellan 3 och 5?
+## 3.39
+? Hur stor ska hela arean vara? Hur stor area ligger till vänster om medianen?
+## 3.41
+? Vilken figur bildar området under grafen? Vilken area ska den ha?
+## 3.53
+? Vilken ekvation får du när hela arean ska vara 1? Vilka gränser gäller för sannolikheten?
+## 3.447
+? Hur stor är hela arean? Vad blir kvar till höger om 4?
+## 3.77
+? Vilka gränser gäller för sannolikheten? Vad är en primitiv funktion till \(4-x^2\)?
+## 3.448
+? Hur förhåller sig arean till vänster om 0 till arean till höger? Vad är de tillsammans?
+## 3.255
+? Hur stor ska hela arean vara? Vilken ekvation får du när den övre gränsen är \(m\)?
+## 3.96
+? Vilken figur bildar området under grafen? Hur hör svaren i b och c ihop?
+## 3.449
+? Var ligger symmetrilinjen i en normalfördelningskurva?
+## 3.102
+? Vad blir uttrycket när du multiplicerar in \(x^2\)? Hur stor ska hela arean vara?
+## 3.450
+? Vilka gränser har intervallet? Vad ska integralen mellan dem vara lika med?
+## 3.103
+? Vilken area har en triangel med basen 2 och höjden \(a\)? Mellan vilka \(x\)-värden ligger området i b?
+## 3.451
+? Vad blir integralen från 0 till 3 med \(k\) kvar? Vad ska den vara lika med?
+## 3.110
+? Hur stor area ligger till vänster om medianen? Vilken ekvation får du?
+## 3.118
+? Hur långt är hela intervallet? Hur stor del av det ligger mellan 3 och 5?
+## 3.452
+? Hur stor är arean till vänster om 1? Hur stor är hela arean?
+## 3.128
+? Vilka två krav ställs på en täthetsfunktion? Vilka gränser gäller i b och i c?
+## 3.129
+? Vad blir \(P\left(X\lt \frac12\right)\) uttryckt i \(a\)? Vilken ekvation får du då?
+## 3.453
+? Hur stor area ligger till vänster om medianen? Vilken av ekvationens lösningar ligger i intervallet?
+## 3.130
+? Vilka gränser gäller för högst 5 minuter? Vad får du om du deriverar \(e^{-0,2t}\)?
+## 3.132
+? Vilka gränser gäller i a? Hur kan du använda komplementet i b?
+## 3.133
+? Vilken figur bildar området under grafen? Vilka gränser gäller i b och c?
+## 3.134
+? Vilken figur bildar området i a och i b? Vad ska varje area vara lika med?
+## 3.159
+? Hur många standardavvikelser från medelvärdet når området åt varje håll?
+## 3.258
+? Hur stor ska hela arean vara? Kan integralen beräknas för hand, och vad betyder \(|X|\lt 1\)?
+## 3.161
+? Vilken av kurvorna är mest utspridd? Vad händer med höjden när arean ska vara 1?
+## 3.457
+? Vad blir \(P\left(X\lt \frac12\right)\) uttryckt i \(a\)? Hur skrivs \(\frac14\) som en potens av \(\frac12\)?
+## 3.185
+? Vilken figur bildar området under linjen? Hur hög är den vid \(x=3\)?
+## 3.201
+? Hur bred är rektangeln under grafen? Hur stor del av den ligger till höger om 5?
+## 3.458
+? Hur långt från symmetrilinjen ligger 1 och 5? Vad säger det om de två areorna?
+## 3.406
+? Hur hög är triangeln under linjen vid \(x=4\)? Vilken area ska den ha?
+## 3.407
+? Vilken figur bildar området mellan grafen och \(x\)-axeln? Vilken area ska den ha?
+## 3.408
+? Vad blir uttrycket när du multiplicerar in \(x\)? Vad ska integralen från 0 till 1 vara?
+## 3.503
+? Vilken figur bildar området från 0 till 3? Hur hög är den?
+## 3.504
+? Hur bred är rektangeln mellan 2 och 6? Hur hög är den?
+## 3.506
+? Hur hög är triangeln vid \(x=0,5\)? Vad är dess area?
+## 3.507
+? Hur bred är rektangeln under grafen? Vilken area ska den ha?
+## 3.508
+? Vilka gränser får integralen? Vad ska den vara lika med?
+## 3.509
+? Var i intervallet ligger jämviktspunkten när alla värden är lika sannolika?
+## 3.510
+? Vilken tumregel gäller för en, två och tre standardavvikelser?
+## 4.528
+? Hur stor är den totala sannolikheten? Vad blir varje integral när \(k\) bryts ut?
+?a Vad blir integralen från 1 till 4 med \(k\) kvar? Vad ska den vara lika med?
+?b Är funktionen symmetrisk kring \(y\)-axeln? Vad ska hela arean vara?
+?c Vad blir integralen om du bryter ut \(k\)? Vad ska produkten vara lika med?
+?d Vilken funktion har derivatan \(\frac1x\)? Vad är \(\ln1\)?
+## 4.529
+?a Vilka gränser gäller? Vilken area under grafen motsvarar sannolikheten?
+?b Vilka gränser gäller? Vilken primitiv funktion använder du?
+?c Hur stor är sannolikheten för det motsatta? Vad är summan av de två?
+## 4.530
+? Vilka gränser gäller i varje del? Kan du ha nytta av att grafen är symmetrisk?
+?a Var börjar funktionen? Vilka gränser får integralen då?
+## 4.531
+? Vilken area ska hela området ha? Hur kan \(\sin^2x\) skrivas om så att det går att integrera?
+?a Hur kan \(\sin^2x\) skrivas med \(\cos2x\)? Vad ska hela arean vara?
+?b Vilka gränser gäller? Vad är sinus för de dubbla vinklarna?
+## 4.532
+? Hur bred är rektangeln från 18 till 30 minuter? Hur hög är den?
+## 4.533
+? Vilken funktion har derivatan \(3x^2\)? Vilka gränser gäller?
+## 4.534
+? Vilka gränser motsvarar "högst 3", och vilka motsvarar "minst 2"?
+?a Vilka värden på \(x\) är högst 3? Vilka gränser får integralen?
+?b Vilka värden på \(x\) är minst 2? Är det enklare att räkna ut sannolikheten för de andra?
+## 4.535
+? Vilka gränser gäller i varje fråga? Hur går du från en sannolikhet till ett antal dygn?
+?a Vad får du om du deriverar \(\cos\frac{\pi x}{15}\)? Vad måste du kompensera för?
+?b Vilka gränser gäller? Kan du använda samma primitiva funktion som för de första 10 millimetrarna?
+?c Hur stor är sannolikheten för mindre än 1 mm ett visst dygn? Hur många dygn har ett år?
+## 4.536
+?a Vilka gränser gäller? Vad får du om du deriverar \(e^{-\frac t3}\)?
+?b Vilka gränser gäller? Vilken av exponentialtermerna är störst?
+## 4.537
+?a Hur stor är sannolikheten att det håller högst 8 år? Vad är då resten?
+?b Vad blir sannolikheten uttryckt i \(a\)? Hur löser du ut en exponent?
+## 4.538
+? Vad blir sannolikheten för mer än 15 m uttryckt i \(a\)? Hur löser du ut en exponent?
+## 4.540
+? Finns det en primitiv funktion som går att skriva upp? Vilka värden behöver räknaren?
+?b Vilka är den undre och den övre gränsen? Vilket medelvärde och vilken standardavvikelse gäller?
+?c Vilka är gränserna? Ligger intervallet lika långt åt båda håll från medelvärdet?
+## 4.541
+? Hur många standardavvikelser från medelvärdet är 40 och 60? Hur stor del ligger utanför?
+?b Hur stor andel ligger utanför 40 till 60? Hur fördelas den på de två sidorna?
+## 4.542
+? Vilken fördelning gäller i varje fråga? Vilka gränser motsvarar högst 3 år?
+?c Är sannolikheten eller gränsen given? Vilken funktion på räknaren går från sannolikhet till gräns?
+## 4.543
+? Vilka gränser gäller i varje fråga? Vilket medelvärde och vilken standardavvikelse använder du?
+?a Vilka är den undre och den övre gränsen? Vilka fler värden behöver räknaren?
+?b Hur stor är sannolikheten för högst 285 dagar? Vad är då resten?
+## 4.544
+? Hur stor andel lyser högst \(X\) timmar? Vilken funktion på räknaren går från sannolikhet till gräns?
+## 3.21
+? Hur ser ett tvärsnitt ut när området snurrar? Vilken radie är störst, och vilken är minst?
+## 3.28
+? Vilken form har ett tvärsnitt vinkelrätt mot \(x\)-axeln? Hur stor är radien vid \(x\)?
+## 3.42
+? Hur stor är tvärsnittets radie på avståndet \(x\) från klotets mitt? Mellan vilka \(x\)-värden ligger biten?
+## 3.429
+? Vilken radie har tvärsnittet vid \(x\)? Vilken känd kropp bildas?
+## 3.46
+? Hur ser ett tvärsnitt av vasens material ut? Vilken funktion ger den yttre radien, och vilken ger den inre?
+## 3.430
+? Vad är radien vid \(x\)? Vad blir den i kvadrat?
+## 3.249
+? Vad blir \(e^{-x^2}\) i kvadrat? Kan integralen beräknas för hand?
+## 3.431
+? Vilken radie har kroppen vid \(x=3\)? Kan du kontrollera med volymen av en kon?
+## 3.59
+? Vilken form har ett tvärsnitt av materialet? Hur får du dess area ur de två radierna?
+## 3.432
+? Hur stor är radien vid \(x\)? Vilken area har då tvärsnittet?
+## 3.107
+? Vad är radien när området snurrar kring \(y\)-axeln? Vilken kurva ligger längst från den axeln?
+## 3.433
+? Hur stor är tvärsnittets area vid \(x\)? Mellan vilka gränser ska den integreras?
+## 3.250
+? Vilken radie har tvärsnittet vid \(x\)? Hur får du ett värde på integralen när den inte går att räkna för hand?
+## 3.116
+? Hur stor är radien vid \(x\) i varje fall? Vilken välkänd kropp bildas i c?
+## 3.436
+? Vad blir radien i kvadrat när du utvecklar den? Hur många termer ska integreras?
+## 3.124
+? Vilken linje ligger längst från \(x\)-axeln? Hur stor area har ringen mellan de två cirklarna?
+## 3.437
+? Hur ser tvärsnittet ut? Ändras det längs \(x\)-axeln?
+## 3.127
+? Hur långt från \(y\)-axeln ligger cirkelns inre och yttre kant på höjden \(y\)? Vilken känd area ger integralen?
+## 3.156
+? Vad är radien i kvadrat i varje fall? Vilken av dem blir enklast att integrera?
+## 3.438
+? Vad blir radien i kvadrat? Hur kan \(\sin^2x\) skrivas så att det går att integrera?
+## 3.252
+? Vilken radie har tvärsnittet vid \(x\)? Vilket hjälpmedel kan beräkna integralen?
+## 3.439
+? Vad blir volymen med \(k\) kvar? Vilken av ekvationens lösningar är tillåten?
+## 3.181
+? Vilken kurva ger den yttre radien? Vad blir skillnaden mellan radierna i kvadrat?
+## 3.203
+? Vilken form har kroppen? Vad blir \((2-x)^2\) när du utvecklar det?
+## 3.253
+? Var skär kurvorna varandra? Vilken av dem ger den yttre radien?
+## 3.442
+? Vad blir \(a\sqrt x\) i kvadrat? Vilken ekvation får du för \(a\)?
+## 3.228
+? Vad blir radien i kvadrat när du utvecklar den? Vilka är gränserna?
+## 3.513
+? Vilken radie har tvärsnittet vid \(x\)? Vad blir den i kvadrat?
+## 3.515
+? Vad blir \(\frac1x\) i kvadrat? Vilken funktion har det som derivata?
+## 3.518
+? Vad händer med linjen när den snurrar runt \(x\)-axeln? Ändras avståndet till axeln?
+## 4.02
+? Hur ofta upprepar sig potenserna av \(i\)? Vilken rest får exponenten?
+## 4.07
+? Vad är \(i^2\)? Vilka faktorer i b och d är varandras konjugat?
+## 4.08
+? Vilka termer är reella, och vilka är imaginära? Vad händer med tecknen när en parentes dras bort?
+## 4.22
+? Vad kan du förlänga varje bråk med för att nämnaren ska bli reell?
+## 4.28
+? Vilken del byter tecken i konjugatet? Hur långt från origo ligger talet?
+## 4.35
+? Hur får du \(z\) ensamt i varje ekvation? Vad förlänger du med i c?
+## 4.37
+? Vilket tal gör nämnaren reell när du förlänger med det?
+## 4.414
+? Vad ska du göra i båda leden för att få \(z\) ensamt?
+## 4.50
+? Vad händer med imaginärdelen i konjugatet? Hur hör produkten i c ihop med absolutbeloppet i b?
+## 4.62
+? Hur hör realdelen och imaginärdelen ihop när argumentet är \(45^\circ\)? Hur får du fram dem ur bråket?
+## 4.73
+? Hur långt från origo ligger talet? Vad kan du förlänga \(\frac1z\) med?
+## 4.96
+? Vilka termer hör ihop? Vad händer med tecknen när du multiplicerar in −2 i c?
+## 4.99
+? Vilken räkneoperation gör \(z\) ensamt i varje ekvation? Var behövs konjugatet?
+## 4.415
+? Hur stora är täljarens och nämnarens absolutbelopp? Hur hör de ihop med kvotens?
+## 4.119
+? Vilket konjugat hör till varje nämnare? Vad blir nämnaren efter förlängningen?
+## 4.132
+? Vilken del byter tecken i konjugatet? Vilka kateter har den rätvinkliga triangeln från origo till talet?
+## 4.136
+? Vad händer med imaginärdelens tecken? Påverkar tecknen avståndet till origo?
+## 4.137
+? Var ligger konjugatet i förhållande till den reella axeln? Ändras avståndet till origo då?
+## 4.186
+? Vilka delar kan läggas ihop? Vad händer med tecknen i b och d när parentesen tas bort?
+## 4.188
+? Vilken del av talet byter tecken? Hur långt från origo ligger talet i talplanet?
+## 4.189
+? Vad ska varje bråk förlängas med? Vad blir \(i^2\) när du multiplicerar ihop täljaren?
+## 4.191
+? Vad behöver du göra i båda leden för att få \(z\) ensamt?
+## 4.192
+? Vad ska du dela med? Hur blir du av med \(i\) i nämnaren?
+## 4.193
+? Vad blir kvadraten \((1+i)^2\)? Hur kan du använda den i de högre potenserna?
+## 4.194
+? Vad är \(\overline z\)? Vilka delar tar ut varandra i a, och vilka i b?
+## 4.195
+? Vad måste gälla för realdelarna och imaginärdelarna när två komplexa tal är lika?
+## 4.196
+? Vilken del står utan \(i\)? Hur långt från origo ligger talet?
+## 4.239
+? Vad ska du förlänga med för att nämnaren ska bli reell? Vad blir \(7+i\) gånger det talet?
+## 4.240
+? Vilket är nämnarens konjugat? Vad blir nämnaren gånger det?
+## 4.241
+? Vilket tal är konjugat till \(1-2i\)? Vad blir \(i^2\) i täljaren?
+## 4.242
+? Vad blir nämnaren när du förlänger med dess konjugat? Vad blir täljaren?
+## 4.243
+? Hur blir du av med \(i\) i nämnaren? Kan du förkorta efteråt?
+## 4.244
+? Kan bråket förkortas innan du förlänger? Vilket är sedan nämnarens konjugat?
+## 4.245
+? Vad är konjugatet till \(1+2i\)? Vilka delar får täljaren när du har multiplicerat ihop den?
+## 4.246
+? Vilket tal gör \(3-i\) reellt när du multiplicerar med det?
+## 4.274
+? Vad är avståndet från origo till talet? Vilken del byter tecken i konjugatet?
+## 4.295
+? Kan uttrycket skrivas som en enda potens av \(i\)? Vilken rest får exponenten vid division med 4?
+## 4.465
+? Vilka termer är reella, och vilka är imaginära?
+## 4.466
+? Hur är talet \(i\) definierat?
+## 4.467
+? Vilka termer ska trean multipliceras med?
+## 4.470
+? Vilken del av talet står utan \(i\)?
+## 4.472
+? Vilken del av talet byter tecken i konjugatet?
+## 4.523
+? Vad blir kvoten på formen \(x+yi\)? Vilken del ska vara noll?
+## 4.29
+? Vad blir realdelarna tillsammans, och vad blir imaginärdelarna tillsammans? Hur långt från origo ligger summan?
+## 4.151
+? Vilka tal ligger i \(z_1\) och \(z_2\)? Åt vilket håll från origo ligger punkten i b, och vad motsvarar \(x\) och \(y\) i c?
+## 4.152
+? Vilka tal ligger i \(z_1\) och \(z_2\)? Åt vilket håll från origo ligger punkten i b, och vad motsvarar \(x\) och \(y\) i c?
+## 4.155
+? Vilka tal ligger i \(z_1\) och \(z_2\)? Vad betyder absolutbeloppet av en skillnad i talplanet?
+## 4.153
+? Vilka tal ligger i \(z_1\) och \(z_2\)? Åt vilket håll från origo ligger punkten i b, och vad motsvarar \(x\) och \(y\) i c?
+## 4.422
+? Vad får du om du tar skillnaden mellan talen? Vad betyder absolutbeloppet av den?
+## 4.154
+? Vilka tal ligger i \(z_1\) och \(z_2\)? Vad betyder absolutbeloppet av en skillnad i talplanet?
+## 4.219
+? Vilken koordinat motsvarar realdelen, och vilken motsvarar imaginärdelen?
+## 4.283
+? Vad betyder absolutbeloppet av en skillnad i talplanet? Vilken punkt mäts avståndet från?
+## 4.319
+? Hur ser cirklarnas ekvationer ut med \(x\) och \(y\)? Vad händer med kvadraterna om du subtraherar den ena från den andra?
+## 4.308
+? Vilken del av talet står utan \(i\)? Vilken del byter tecken i konjugatet?
+## 4.473
+? Vilken koordinat ger realdelen, och vilken ger imaginärdelen?
+## 4.475
+? Vilka kateter har den rätvinkliga triangeln från origo till talet?
+## 4.477
+? Hur långt är det mellan punkterna i sidled, och hur långt är det i höjdled?
+## 4.480
+? Vad är medelvärdet av realdelarna? Vad är medelvärdet av imaginärdelarna?
+## 4.522
+? Vad blir \(z_1-z_2\)? Hur långt från origo ligger den skillnaden?
+## 4.04
+? Vad händer med beloppen och med argumenten när talen multipliceras? Vad händer när de divideras?
+## 4.09
+? Vilka argument ska läggas ihop, och vilka ska dras ifrån varandra? Vad gör du med beloppen?
+## 4.12
+? Hur långt från origo ligger varje tal? I vilken riktning från origo ligger det?
+## 4.20
+? Vad händer med ett negativt argument när du multiplicerar, och vad händer när du dividerar?
+## 4.24
+? I vilken kvadrant eller på vilken axel ligger varje tal? Hur långt är det till origo?
+## 4.39
+? Vilka värden har cosinus och sinus för varje vinkel? Vad ska de multipliceras med?
+## 4.48
+? Hur stor är vinkeln från den positiva reella axeln till varje tal? Hur långt är det till origo?
+## 4.51
+? Vad gör du med belopp och argument i en produkt och i en kvot? Vilka värden har cosinus och sinus för den nya vinkeln?
+## 4.53
+? Hur kan en kvadrat skrivas som en produkt? Vilket belopp och vilket argument har talet 1?
+## 4.55
+? Vilket tecken har cosinus och sinus i vinkelns kvadrant? Vad blir de gånger beloppet?
+## 4.320
+? Vad blir produktens belopp och argument? Räknar räknaren i radianer?
+## 4.61
+? Vad händer med argumenten i en produkt och i en kvot? Behöver du dra bort ett helt varv?
+## 4.64
+? Var i talplanet ligger varje tal? Vilken rätvinklig triangel ger vinkeln?
+## 4.69
+? Vilka kateter har triangeln från origo till talet? Hur långt är det från \(180^\circ\) till talets riktning?
+## 4.76
+? Vad gör du med vinklarna i en produkt och i en kvot? Vad gör du med beloppen?
+## 4.85
+? Åt vilket håll från origo ligger talet? Hur stor är vinkeln till den reella axeln?
+## 4.429
+? I vilken kvadrant ligger talet? Vad är avståndet till origo?
+## 4.87
+? Vilka tal ligger på en axel, och vilka ligger i en kvadrant? Hur stor är vinkeln till den reella axeln?
+## 4.107
+? Vad händer med belopp och argument när ett tal upphöjs till 5? Vad kan du förlänga \(\frac1z\) med?
+## 4.114
+? Hur långt är varje tal från origo? Vilken vinkel bildar det med den positiva reella axeln?
+## 4.322
+? Vad är beloppet och argumentet för \(z^n\)? Hur mäter du avståndet till punkten \(-2+i\)?
+## 4.162
+? Vilken del av talet är negativ, och var ligger det då? Hur stora är triangelns kateter?
+## 4.197
+? I vilken kvadrant ligger varje tal? Vilka av trianglarna har lika långa kateter?
+## 4.198
+? På vilken axel ligger varje tal? Åt vilket håll pekar det från origo?
+## 4.199
+? Åt vilket håll pekar varje vinkel? Vilka värden har cosinus och sinus där?
+## 4.200
+? Vad blir produkten av beloppen? Vad händer med de två vinklarna?
+## 4.201
+? Vad blir kvoten av beloppen? Vilken vinkel ska dras från vilken?
+## 4.204
+? Vilket belopp och vilket argument har varje tal? Var hamnar de i den exponentiella formen?
+## 4.205
+? Hur ser \(1+i\) och \(-1+i\) ut i polär form? Vad gör du sedan med belopp och argument?
+## 4.206
+? Hur många radianer är ett helt varv? Hur många varv behöver du lägga till eller dra bort?
+## 4.207
+? Vilket belopp har varje faktor för sig? Hur hör de ihop med beloppet av hela uttrycket?
+## 4.247
+? Hur långa är triangelns kateter? Vilken vinkel får den när de är lika långa?
+## 4.248
+? I vilken kvadrant ligger talet? Hur långt är det från halva varvet till talets riktning?
+## 4.249
+? Vilka tecken har de två delarna? Hur långt förbi ett halvt varv pekar talet?
+## 4.252
+? Vilken vinkel har en triangel med kateterna 1 och \(\sqrt3\)? Hur lång är hypotenusan?
+## 4.284
+? Vilket argument har \(z^3\), uttryckt i \(v\)? Åt vilket håll pekar ett negativt reellt tal?
+## 4.288
+? Var i talplanet ligger varje tal? Hur stor är vinkeln till närmaste del av den reella axeln?
+## 4.296
+? Vad gör du med belopp och argument i a och b? Vilken potenslag ger samma sak i c och d?
+## 4.301
+? Hur långt från origo ligger varje tal? Vilket argument mellan 0 och \(2\pi\) har det?
+## 4.309
+? Åt vilket håll pekar varje vinkel? Vilken av delarna blir noll?
+## 4.408
+? Vilka kateter har triangeln från origo till talet? Vad är \((3\sqrt3)^2\)?
+## 4.452
+? I vilken kvadrant ligger talet? Vilken vinkel har triangeln med kateterna \(5\sqrt3\) och 5?
+## 4.482
+? Vad betyder vinkeln i den polära formen?
+## 4.525
+? I vilken kvadrant ligger talet? Vad händer med argumentet när talet upphöjs till 3?
+## 4.156
+? Hur stor vinkel är det mellan två rötter som ligger bredvid varandra? Vilka av rötterna ligger på den reella axeln?
+## 4.75
+? Vilka två tal har rätt kvadrat i a och i b? Hur många rötter ska ekvationen i c ha?
+## 4.158
+? Hur långt från origo ligger rötterna? Hur stor vinkel är det mellan två av dem?
+## 4.111
+? Hur många rötter har varje ekvation? Hur ligger de i förhållande till varandra i talplanet?
+## 4.160
+? Hur många rötter finns det, och hur stor vinkel är det mellan dem? Vilken av dem är reell?
+## 4.277
+? Vad händer med beloppet när talet upphöjs till 3? Vad händer med exponenten?
+## 4.489
+? Hur kan \(i^3\) delas upp i faktorer där en är \(i^2\)?
+## 4.490
+? Vad är \(i^2\)? Hur kan \(i^4\) skrivas med hjälp av det?
+## 4.492
+? Vilket belopp har \(z\)? Vad händer med det i produkten \(z\cdot z\)?
+## 4.05
+? Vilket tal är också rot när en rot är icke-reell och koefficienterna är reella? Vilka faktorer är lämpliga att multiplicera först?
+## 4.16
+? Vad ska \(x\) multipliceras med för att ge \(x^3\)? Vad blir kvar när du har subtraherat?
+## 4.30
+? Vad ska \(x\) multipliceras med för att ge \(2x^4\)? Vad gör du med termen som saknas?
+## 4.41
+? Vilken är den tredje roten? Hur ser polynomet ut i faktorform?
+## 4.46
+? Vilken rot hör ihop med \(2+i\)? Hur många faktorer ger en dubbelrot?
+## 4.49
+? Vad ska \(x\) multipliceras med för att ge \(x^3\)? Vad blir kvar när du har subtraherat?
+## 4.65
+? Vilken faktor ger roten \(x=2\)? Vilken grad har kvoten, och hur hittar du dess nollställen?
+## 4.84
+? Vilka termer saknas i a? Vad ska \(x\) multipliceras med för att ge polynomets första term?
+## 4.95
+? I vilka av polynomen saknas termer? Vilken är kvotens första term i varje uppgift?
+## 4.98
+? Vilken andra rot måste finnas? Vad blir produkten av alla tre rötterna?
+## 4.331
+? Hur kan du hitta de reella nollställena med en graf? Vad blir kvar när deras faktorer har dividerats bort?
+## 4.118
+? Vilken term saknas i b? När är divisionen klar?
+## 4.126
+? Vilken är den tredje roten? Hur hör konstanttermen ihop med rötterna?
+## 4.445
+? Vad kan du lägga till och dra ifrån för att få en jämn kvadrat? Vilken regel passar för skillnaden mellan två kvadrater?
+## 4.131
+? Vilket tal är också rot när koefficienterna är reella? Vad blir produkten av de två faktorerna?
+## 4.141
+? Vad ska \(x^2\) multipliceras med för att ge \(2x^4\)? Vilken grad kan resten som högst ha?
+## 4.142
+? Vilken är kvotens första term i varje division? Går någon av täljarna att faktorisera?
+## 4.165
+? Vilka termer saknas i b? Vilken är kvotens första term i varje division?
+## 4.166
+? Vilket steg i divisionen hör varje ruta till? Vad får du när du multiplicerar tillbaka?
+## 4.167
+? Vilken är kvotens första term? Hur ser du att det som är kvar är resten?
+## 4.169
+? Vad blir resten om du dividerar med en faktor till polynomet?
+## 4.171
+? Vad ska \(x^2\) multipliceras med för att ge \(x^4\)? Vilka termer saknas?
+## 4.172
+? Vad får du när du multiplicerar tillbaka? Vad blir kvar när du har subtraherat?
+## 4.173
+? Vilken faktor hör till nollstället \(x=1\)? Hur hittar du kvotens nollställen?
+## 4.174
+? Vilka potenser av \(x\) saknas i varje täljare? Vad händer med tecknen när du subtraherar?
+## 4.333
+? Vad får du om allt samlas i ett led? Var syns lösningarna i grafen?
+## 4.177
+? Vilken koefficient har \(x^2\) när termen inte är utskriven? Vad ska \(x\) multipliceras med först?
+## 4.179
+? Vilka termer ska varje term i den första parentesen multipliceras med? Vilka av produkterna kan läggas ihop?
+?a Hur många produkter får du när parenteserna multipliceras? Vilka av dem tar ut varandra?
+?b Vilka produkter får du när parenteserna multipliceras? Vad händer med konstanten när 5 dras bort?
+## 4.180
+? Vilken faktor ger roten \(x=2\)? Vilket heltal ger kvoten värdet noll?
+## 4.181
+? Vad ska \(x^2\) multipliceras med för att ge täljarens första term? Vilka potenser av \(x\) saknas?
+## 4.183
+? Vad ska \(x^2\) multipliceras med för att ge \(3x^4\)? När ska du sluta dividera?
+## 4.184
+? Vad blir \((x+1)(2x^2-5x+c)\) när du multiplicerar ihop det? Vad måste gälla för koefficienterna?
+## 4.265
+? Vilka termer saknas i b? Vad blir kvar efter den första subtraktionen?
+## 4.437
+? Vilken är den tredje roten? Vilka två faktorer är det lämpligt att multiplicera först?
+## 4.266
+? Vilken term saknas i täljaren? Vad blir kvar när \(x\) inte längre går i resten?
+## 4.334
+? Vilka reella nollställen ser du om du ritar grafen? Vad blir kvar när du dividerar bort deras faktorer?
+## 4.270
+? Vilket nollställe hör ihop med \(1+3i\)? Hur många faktorer ger ett dubbelt nollställe?
+## 4.279
+? Vilken av täljarna är en skillnad mellan två kvadrater? Vilka termer saknas i b?
+## 4.280
+? Vilken faktor hör till nollstället? Vilken grad har kvoten, och hur faktoriserar du den?
+## 4.281
+? Vilket nollställe måste också finnas när koefficienterna är reella? Hur ser faktorformen ut?
+## 4.292
+? Vilken är kvotens första term i varje division? Vilka termer saknas i c?
+## 4.293
+? Vilken faktor kan du dividera med? Vilken sorts ekvation ger de andra nollställena?
+## 4.304
+? Vilka potenser av \(x\) saknas i täljarna? Vad ska \(x\) multipliceras med för att ge den första termen?
+## 4.305
+? Vilket nollställe hör ihop med \(1+i\)? Hur syns ett dubbelt nollställe i faktorformen?
+## 4.312
+? Vad ska \(x\) multipliceras med för att ge täljarens första term? Vad blir resten?
+## 4.402
+? Vad blir talet under rottecknet i pq-formeln? Vilken del av lösningen är gemensam för båda rötterna?
+## 4.453
+? Vad är gemensamt i de två första termerna, och i de två sista? Kan \(x-4\) brytas ut?
+## 4.454
+? Hur kan du få resten utan att utföra hela divisionen? Vilket värde på \(x\) gör \(x-2\) till noll?
+## 4.456
+? Vilka termer saknas i täljaren? Vad ska \(x\) multipliceras med för att ge \(x^3\)?
+## 4.458
+? Vilka två tal har summan 5 och produkten 6? Vad kan sedan förkortas?
+## 4.464
+? Vad får du när \(x=-2\) sätts in i polynomet? Vad ska det vara lika med?
+## 4.497
+? Vad blir varje term när \(x=1\)?
+## 4.498
+? Vad är produkten av rötterna? Vad är deras summa?
+## 4.501
+? Hur kan täljaren faktoriseras?
+## 4.502
+? Vilka termer saknas i täljaren? Vad får du om du multiplicerar \(x-2\) med din kvot?
+## 4.503
+? Vilket värde på \(x\) gör \(x-1\) till noll? Vad är polynomets värde där?
+## 4.510
+? Vilka värden har polynomet i \(x=1\) och \(x=-1\)? Vilka två ekvationer ger det?
+## 4.526
+? Vad ska polynomets värde vara i \(x=3\)? Vilken ekvation får du för \(k\)?
+## 1.610
+? Vilken konstant bestämmer höjden på svängningen, och vilken bestämmer var mitten ligger? Hur långt måste \(x\) gå för att \(3x\) ska gå ett helt varv?
+## 1.663
+? Hur lång är perioden för \(\tan x\) i grader? Vad händer med den när \(x\) multipliceras med \(b\)?
+## 1.669
+? Vilka kateter har den rätvinkliga triangel där amplituden är hypotenusa?
+## 1.682
+? Vilken lösning ger räknaren, och vilken annan vinkel på varvet har samma värde? Vilka av dem hamnar i intervallet om du lägger till hela varv?
+?a Vilka två vinklar på varvet har det sinusvärdet? Hur många varv ska du lägga till?
+?b Vilka två vinklar på varvet har det cosinusvärdet? Vilka av lösningarna ligger mellan \(180^\circ\) och \(540^\circ\)?
+## 1.683
+? Räknar räknaren i radianer? Vilket varv motsvarar intervallet?
+?a Vilken vinkel ger räknaren? Hur hamnar du i det andra varvet?
+?b Ligger högerledet mellan −1 och 1? Vilken vinkel ger räknaren, och hur kommer du till det andra varvet?
+## 1.684
+? Vad ska hela uttrycket i parentesen vara? Hur får du fram \(x\) i varje fall?
+?a Vilka värden kan \(2x\) ha på två varv? Vad blir \(x\) då?
+?b Vilka två vinklar på varvet har sinusvärdet 0,25? Vad ska du göra för att få \(x\)?
+## 1.640
+? För vilka vinklar har \(\sin x\) och \(\cos x\) sina toppar? Hur långt är det mellan dem?
+## 1.675
+? Vilket tecken har sinus i den kvadranten? Vilka värden behöver du i formlerna för dubbla vinkeln?
+## 1.645
+? Vilket av de givna talen hör till varje faktor i formeln?
+## 1.646
+? Vilka exakta värden har sinus och cosinus för \(30^\circ\) och \(60^\circ\)?
+## 1.673
+? Hur ser rätvinkliga trianglar ut där tangens är \(\frac12\) och \(\frac13\)? Vad blir sinus eller cosinus för summan?
+## 2.540
+? Vad blir derivatan av varje term? Vilket tecken får derivatan av cosinus?
+## 2.542
+? Vad är den inre derivatan? Vilket tecken får derivatan av cosinus?
+## 2.585
+? Vad är den inre funktionen i varje term? Vad blir dess derivata?
+?a Vad är exponentens derivata? Vad händer med konstanten 1?
+?b Vilken inre derivata har varje term? Vilket tecken får derivatan av cosinus?
+?d Vad är den inre derivatan i logaritmen? Vad blir derivatan av \(-x\)?
+## 2.587
+?b Vilka är de två faktorerna? Vad kan förkortas i den ena termen?
+?c Vilka är de två faktorerna, och vad blir deras derivator? Vilket tecken får cosinus?
+?d Vad blir de två termerna i produktregeln? Vilken formel för dubbla vinkeln liknar resultatet?
+## 2.551
+? Vad är derivatan av täljaren och av nämnaren? Vad blir kvar i täljaren när du förenklar?
+## 2.552
+? Vilken term i täljaren får ett minustecken? Vad är derivatan av \(1+\frac1x\)?
+## 2.586
+?b Vad är derivatan av täljaren och av nämnaren? Vilka termer kan läggas ihop i den nya täljaren?
+?c Vad är derivatan av täljaren och av nämnaren? Vad händer med tecknen när parentesen dras bort?
+## 2.555
+? Vad blir arean när du multiplicerar in \(x\)? Vad är derivatan av det?
+## 3.525
+?b Vilket samband finns mellan höjden och vinkeln? Vilken av förändringshastigheterna är känd nu?
+## 3.529
+? Vilken temperatur har tråden när effekten är 60 W? Hur hör effektens och temperaturens förändringshastigheter ihop?
+## 2.593
+? Hur kan vänsterledet skrivas som en enda sinusfunktion? Vilka vinklar ger rätt värde?
+## 2.611
+? Vilken ekvation får du när höjden är 12 m? Hur får du vinkeln ur ett tangensvärde?
+## 2.613
+? Var ligger en topp på varje kurva? Hur långt är det mellan topparna i sidled?
+## 4.555
+? Vad blir talet under rottecknet i pq-formeln? Hur skriver du roten ur ett negativt tal?
+## 1.686
+? Vad är \(2\theta\)? Vilka värden ska sättas in i formeln?
+## 2.626
+? Vad måste gälla för täljarens grad jämfört med nämnarens?
+## 2.627
+? Vad blir varje term i \(K(x)\) när den delas med \(x\)? Vilken av dem försvinner för stora \(x\)?
+## 2.631
+? Vilken av funktionerna fördubblas gång på gång? Vilken växer långsammast?
+## 4.566
+? Vad blir summan av talen? Hur långt från origo ligger den?
+## 4.570
+? Var hamnar båten om du lägger ihop förflyttningarna? Hur långt är det därifrån till origo?
+## 2.639
+? Vilka tal står framför \(\sin x\) och \(\cos x\) i summan? Hur ger de amplituden?
+## 4.584
+? Var ligger cirkelns medelpunkt, och hur stor är radien? Hur skrivs avståndet mellan \(z\) och ett tal?
+## 4.588
+? Vilken realdel och vilken imaginärdel har varje punkt? Vilken punkt uppfyller båda villkoren?
+## 4.593
+? Hur långt från origo ligger punkterna? Vad blir \(z^4\) för en av dem?
+## 4.598
+? Åt vilket håll pekar \(8i\)? Hur hör argumentet för \(z^3\) ihop med argumentet för \(z\)?
+## 4.599
+? Hur många lösningar ser du? Hur långt från origo ligger de?
+## 4.601
+? Vad är gemensamt i de två första termerna, och i de två sista? Vilken faktor ger de andra rötterna?
+## 4.606
+? Vilka tre faktorer har polynomet? Vad blir produkten av dem när \(x=0\)?
+## 4.611
+? Vilket belopp har \(1+2i\)? Vad händer med beloppet när talet upphöjs till 5?
+## 6.01
+? Vad är den inre funktionen? Vad är dess derivata?
+## 6.03
+? Vilka kateter har den rätvinkliga triangeln från origo till talet?
+## 6.04
+? Vilka är de två faktorerna? Vad blir derivatan av var och en?
+## 6.05
+? Vad är derivatan av täljaren och av nämnaren? Vilken term kommer först i täljaren?
+## 6.06
+? Vad är den inre funktionens derivata? Vilket tecken har den?
+## 6.09
+? Hur stor är radien i ett tvärsnitt vid \(x\)? Vad blir den i kvadrat?
+## 6.10
+? Vilken figur bildar området under grafen? Hur stor ska dess area vara?
+## 6.11
+? Vilket tal gör nämnaren reell när du förlänger med det?
+## 6.12
+? Vad blir kvoten när du delar med \(x-2\)? Går den att faktorisera?
+## 6.14
+? Vad blir vinkeln när \(t=1\)? Räknar räknaren i radianer?
+## 6.15
+? Var är derivatan noll? Vilket tecken har den före och efter?
+## 6.16
+? Vad blir \(f'(x)\)? Vilken inre derivata får du när du deriverar en gång till?
+## 6.17
+? Hur kan roten ur ett negativt tal skrivas med \(i\)? Hur kan \(\sqrt{12}\) förenklas?
+## 6.18
+? Vad blir integralen av varje term? Vilken ekvation får du för \(a\)?
+## 6.19
+? Vad får du när du deriverar \(x\sin x\)? Hur kan du använda det i integralen?
+## 6.20
+? Hur hör amplituden ihop med talen framför \(\sin x\) och \(\cos x\)? Vilken ekvation får du för \(b\)?
+## 1.694
+? Vad händer med punkten på enhetscirkeln när ett halvt varv läggs till? Kan båda termerna skrivas med sinus?
+## 1.696
+? Vad kan \(1-\cos^2x\) och \(1-\sin^2x\) bytas mot? Hur delar du med ett bråk?
+## 1.697
+? Vilken gemensam nämnare har bråken? Vad blir den när du multiplicerar ihop parenteserna?
+## 1.698
+? Vad är \(\cos v\) i triangeln? Vad händer med cosinus efter ett halvt varv till?
+## 2.656
+? Var ligger kurvans mitt? Hur långt är det därifrån upp till en topp?
+## 2.658
+? Vilka är kurvans högsta och lägsta y-värden? Vad ligger mitt emellan dem?
+## 2.662
+? Var ligger kurvans lägsta punkt? Vilket x-värde hör till den?
+## 2.663
+? Var skär kurvan linjen på väg ned? Skär den linjen igen på väg upp?
+## 2.664
+? Mellan vilka värden kan \(\cos x\) variera? Vad blir \(y\) för vart och ett av dem?
+## 2.665
+? Var skär kurvan \(x\)-axeln första gången efter origo?
+## 2.668
+? Hur högt når varje kurva? Hur stor är skillnaden?
+## 2.673
+? Vilken vinkel ska du sätta in i sinus när \(x=120^\circ\)? Vad säger tabellen om den?
+## 2.677
+? Åt vilket håll flyttar talet i parentesen grafen? Vad gör talet utanför med höjden?
+## 2.681
+? Vilket y-värde har en topp, och vilket har en dal?
+## 2.683
+? Vad ligger mitt emellan 4 och 12? Vad säger det om \(c\)?
+## 2.684
+? Vilka x-värden har de två topparna? Hur långt är det mellan dem?
+## 2.685
+? När är gondolen tillbaka på samma höjd och på väg åt samma håll?
+## 2.686
+? Vilket djup visar en topp, och vilket visar en dal?
+## 2.692
+? Vilka temperaturer har de markerade punkterna? Hur stor är halva skillnaden mellan dem?
+## 2.695
+? Vilket y-värde har kurvan när \(x=45^\circ\)?
+## 2.697
+? Vilken del av kurvan ligger i intervallet? Var skär den linjen?
+## 2.703
+? Vad är \(\tan8^\circ\)? Hur skriver du ett decimaltal i procent?
+## 2.708
+? Vad är \(R\) i en rätvinklig triangel med kateterna \(a\) och \(b\)?
+## 2.711
+? Vilken hypotenusa har en triangel med två lika långa kateter? Kan roten förenklas?
+## 2.712
+? Vilken rätvinklig triangel kan du rita med talen 9 och 12?
+## 2.714
+? Vad är amplituden? Mellan vilka värden varierar funktionen då?
+## 2.718
+? Vad blir uttrycket med additionsformeln? Vilka exakta värden har \(\sin30^\circ\) och \(\cos30^\circ\)?
+## 1.703
+? Vad kan du bryta ut när allt står i ett led? Ingår båda ändpunkterna i intervallet?
+## 2.721
+? För vilken vinkel är sinus lika med 1? Vad är då \(x\)?
+## 4.622
+? Finns det en enkel primitiv funktion? Hur skriver du integranden i det digitala verktyget?
+## 4.623
+? Var i intervallet ligger grafen över \(x\)-axeln? Vilken av areorna ser störst ut?
+## 4.625
+? Hur skriver du integranden i det digitala verktyget? Vilka är gränserna?
+## 4.626
+? För vilket \(x\) byter \(\cos(x^2)\) tecken? Vilken av areorna ser störst ut?
+## 4.627
+? Vad ingår i exponenten? Vilka är gränserna?
+## 4.629
+? Kan hastigheten bli negativ? Vilken integral ger då sträckan?
+## 4.631
+? Vilken integral ger energin? Vad blir sinustermens bidrag under en hel period?
+## 4.632
+? När är inflödet lika stort som utflödet? Vad händer med vattenmängden före och efter den tidpunkten?
+## 2.733
+? Vad blir \(f\) när \(x\) byts mot \(g(x)\)? Vad blir \(g\) när \(x\) byts mot \(f(x)\)?
+## 2.734
+? Vilka tal ger funktionsvärdet 0? Vilka \(x\) ger de talen som första svar?
+## 2.735
+? Vad blir de två sammansatta funktionerna? Kan de någonsin vara lika?
+## 2.736
+? Hur ser en linjär funktion ut med okända koefficienter? Vad blir \(f(f(x))\) då?
+## 2.737
+? Vad ska \(x\) vara i vänsterledet för att \(f\) ska få in ett visst tal \(t\)?
+## 1.706
+? Vad måste \(\frac k2\) ligga mellan? Hur många lösningar ger topparna, dalarna och nollställena på ett varv?
+## 1.707
+? Hur kan summan skrivas som en enda sinusfunktion? Vad blir amplituden?
+## 4.633
+? Hur ligger de två rötterna i förhållande till den reella axeln?
+## 4.634
+? Vad är summan av rötterna? Hur får du mittpunkten ur den?
+## 4.635
+? Var hamnar punkterna efter flytten? Vilka två faktorer ger de?
+## 2.738
+? Var sitter stoppen? Åt vilket håll kan knappen vridas utan att passera något av dem?
+## 2.739
+? Hur många radianer vrids hjulet på en sekund? Hur många steg på \(\frac\pi{12}\) ryms i det?
+## 2.740
+? Hur beror en båglängd på radien och vinkeln? Vad blir skillnaden mellan bågarna?
+## 2.741
+? Vilken vinkel har ljuskäglan redan? Hur mycket ökar den varje sekund?
+## 2.742
+? Hur lång sträcka av remmen passerar den stora skivan? Hur långt rör sig då kanten på den lilla?
+## 1.708
+? Hur kan \(\cos2v\) skrivas så att bara sinus ingår?
+## 1.710
+? Hur beräknar du arean av en triangel med två kända sidor och vinkeln mellan dem? Hur många vinklar har samma sinusvärde?
+## 1.716
+? Hur många gånger skär en vågrät linje grafen på olika höjd? Vad händer i intervallets ändpunkter?
+## 3.540
+? Hur många °F stiger temperaturen när den stiger 1 °C?
+## 3.542
+? Hur långt från stolpen är skuggans spets, uttryckt i \(x\)? Hur snabbt ändras \(x\)?
+## 3.544
+? Hur ser arean ut som funktion av diametern? Hur hör förändringshastigheterna ihop?
+## 4.640
+? Får resten ha samma grad som divisorn? Hur många gånger till går \(x^2+1\) i den?
+## 4.641
+? Vilka värden har \(P(4)\) och \(Q(4)\)? Vad blir hela uttrycket då?
+## 1.718
+? Vad blir ekvationen när du har delat med 2? Vilken formel passar sedan?
+## 1.720
+? Hur kan \(\cos^2x\) skrivas med sinus? Vad blir uttrycket när du har förenklat?
+## 1.722
+? När är en produkt noll? Vilka två enklare ekvationer får du?
+## 4.643
+? Vilken exponent ger potensen \(i\) värdet −1? Hur hör exponenten ihop med \(n\)?
+## 4.647
+? Hur skrivs \(\sqrt{-4}\) och \(\sqrt{-9}\) med \(i\)? Vad är \(i^2\)?
+## 4.648
+? Vad blir \(z_1\)? Vilka två räkneoperationer ska göras i varje steg, och i vilken ordning?
+## 4.654
+? Var skär graferna varandra? Vilken exponent motsvarar kvadratroten?
+## 4.658
+? Vad blir kvoten när du förlänger med nämnarens konjugat? Vilken del ska vara noll?
+## 4.672
+? Vad är skillnaden mellan talen? Är dess belopp större eller mindre än räckvidden?
+## 4.678
+? Vad blir talet under rottecknet i pq-formeln för varje ekvation?
+## 4.679
+? Vilka två faktorer kan \(-49\) delas upp i? Vad är roten ur var och en?
+## 4.680
+? Vad blir \((2-i)^2\)? Vad blir hela vänsterledet?
+## 4.683
+? Vad är \(9-13\)? Stämmer nästa steg?
+## 4.684
+? Vad blir ekvationens lösningar? Vilken av delarna läses på den vågräta axeln?
+## 3.547
+? Mellan vilka \(x\)-värden ligger området? Vad är en primitiv funktion till \(x^2+1\)?
+## 3.551
+? Vilken integral ger arean? Vad blir den när den övre gränsen är \(a\)?
+## 2.746
+? Vad blir varje term när den delas med \(x\)? Vilken av dem försvinner för stora \(|x|\)?
+## 2.748
+? Vilken term saknas i täljaren? Vad blir kvoten när du dividerar?
+## 2.749
+? Vad blir \((2x+1)(x+1)\)? Vad saknas för att det ska bli täljaren?
+## 2.750
+? Hur lång är den andra sidan när den ena är \(x\)? Vad händer med den när \(x\) blir mycket stort?
+## 2.754
+? Vad blir derivatan av varje alternativ? Vilket tecken får derivatan av \(\cos x\)?
+## 2.755
+? Vad blir \(h'(t)\), och vilken inre derivata ingår? Vad är \(t\) vid midnatt?
+## 2.756
+? Vad är derivatan av \(\sin x\)? Vad är den i \(x=\pi\)?
+## 2.758
+? Vad blir \(f'(x)\)? Vilka vinklar i intervallet har rätt sinusvärde?
+## 2.759
+? Vad blir \(h'(t)\)? Räknar räknaren i radianer?
+## 4.688
+? Vilken av delarna ska stå framför \(i\)?
+## 4.690
+? Vad blir varje tal när \(i^2\) byts mot −1?
+## 4.692
+? Vad måste gälla för realdelarna när talen är lika? Vad gäller för imaginärdelarna?
+## 4.694
+? Vad är \((-3)^3\)? Vad är \(i^3\)?
+## 4.696
+? Hur skrivs \(i^{-1}\) som ett bråk? Vad kan du förlänga med?
+## 4.698
+? Vad händer med beloppen och med exponenterna i en kvot? Åt vilket håll pekar resultatet?
+## 4.699
+? Var ligger spetsen före vridningen? Vilka värden har cosinus och sinus för vinkeln?
+## 4.702
+? Åt vilket håll från origo pekar varje term?
+## 4.704
+? Vilken vinkel har visaren när \(t=20\)? Vilka värden har cosinus och sinus där?
+## 2.760
+? Vilken deriveringsregel passar? Vad kan du bryta ut, och vad måste då vara noll?
+## 2.764
+? Vad är \(e^{0}\)? Vad säger den punkten om \(a\)?
+## 2.768
+? Hur skrivs \(\frac{250}v\) som en potens? Vad är derivatan när kostnaden är som lägst?
+## 2.770
+? Hur stor är amplituden? Hur många amplituder är det mellan den högsta och den lägsta punkten?
+## 2.772
+? Vad blir uttrycket med additionsformeln? Vilka värden har sinus och cosinus för vinkeln?
+## 2.775
+? Vilka tal ger amplituden? Hur långt måste \(x\) gå för att \(2x\) ska gå ett helt varv?
+## 1.732
+? Hur kan \(\tan x\) skrivas med sinus och cosinus?
+## 2.789
+? Var är derivatan noll? Vilka funktionsvärden finns i intervallets ändpunkter?
+## 4.716
+? Vad händer med beloppet när talet upphöjs till 4? Vad händer med argumentet?
+## 4.720
+? Vilket belopp och vilket argument har \(z\) i figuren? Vad blir de för \(z^4\)?
+## 1.737
+? Vad blir vänsterledet och högerledet för varje värde på \(x\)?
+## 2.790
+? Vad blir \(f'(x)\)? Vilket \(x\) har punkten P?
+## 2.791
+? Vad beskriver hur snabbt temperaturen stiger? Vad blir \(T'(t)\)?
+## 2.794
+? Hur hör hastigheten ihop med läget? Vilken inre derivata har sinusfunktionen?
+## 2.795
+? Vilken lutning har kurvan i \(x=4\)? Vilket \(m\) gör att linjen går genom punkten?
+## 2.796
+? Vad blir bråket om du delar varje term i täljaren med \(x\)?
+## 2.797
+? Vad blir derivatan av \(x^3\)? Vilken ekvation får du när lutningen är 12?
+## 4.727
+? Vad ska båtens och strömmens förflyttningar bli tillsammans?
+## 4.728
+? Vad är avståndet från origo till \(3+4i\)? Vad är det för de andra talen?
+## 4.729
+? Vilka tal pekar pilarna på? Vad blir skillnaden mellan realdelarna, och mellan imaginärdelarna?
+## 4.731
+? Vad blir \(iz\)? Var hamnar du om du går längs den ena pilen och sedan längs den andra?
+## 4.732
+? Vad blir summan av realdelarna, och av imaginärdelarna? Har du med startpunkten?
+## 1.746
+? Vad är \(\sin(x+y)\) när \(x=y=90^\circ\)? Vilka alternativ ger samma värde?
+## 1.747
+? Vad är sinus och cosinus för varje vinkel i trianglarna? Vilken formel behöver du?
+## 1.751
+? Vilken additionsformel har samma form som uttrycket?
+## 1.753
+? Vad är \(\cos180^\circ\)? Vad ger Hugos formel om \(x\) och \(y\) är \(90^\circ\) var?
+## 1.754
+? Vilken additionsformel har samma form som vänsterledet? För vilken vinkel är sinus 1?
+## 2.800
+? Vad är derivatan i \(x=2\)? Vilket \(m\) gör att linjen går genom punkten?
+## 2.805
+? Vad blir intäkten när du multiplicerar in \(p\)? Vad är derivatan när den är som störst?
+## 2.806
+? Hur skrivs \(\frac{2450}v\) som en potens? Vad gäller för derivatan när kostnaden är som lägst?
+## 2.808
+? Vilken area har altanen när den ena sidan är \(x\)? Vad gäller för derivatan när den är som störst?
+## 1.761
+? För vilka vinklar är \(\sin x\) noll? Vad händer om man delar med noll?
+## 1.765
+? Vilken formel för dubbla vinkeln känner du igen? Hur många varv ska den vinkeln gå?
+## 3.556
+? Hur beror den täckta arean på höjden? Hur snabbt ändras höjden?
+## 3.559
+? Hur beror perioden på linans längd? Hur hör förändringshastigheterna ihop?
+## 3.562
+? Vad är derivatan av \(h\) med avseende på \(v\)? Hur snabbt ändras \(v\)?
+## 3.563
+? Vad är derivatan av \(E\) med avseende på \(v\)? Hur snabbt ändras farten?
+## 2.811
+? Vad är derivatan av \(\frac1x\)? Vad ger Saras formel?
+## 2.814
+? Vad är derivatan av täljaren och av nämnaren? Vad säger tecknet på \(C'(1)\) om koncentrationen?
+## 2.816
+? Vilken gemensam faktor har termerna i täljaren? Vad måste sedan vara noll?
+## 2.817
+? Vad är derivatan i \(x=3\)? Vilket \(m\) gör att linjen går genom punkten?
+## 2.818
+? Vad beskriver hur snabbt beståndet växer? Vad är derivatan av täljaren och av nämnaren?
+## 2.819
+? Vad blir derivatan? Kan den bli negativ för något \(x\) i intervallet?
+## 2.821
+? Hur kan tangens skrivas med sinus och cosinus? Vad är cosinus för \(90^\circ\)?
+## 2.849
+? Var skär kurvorna varandra i figuren? Stämmer det när du sätter in vinklarna?
+## 1.775
+? Hur skrivs 0,75 som ett bråk? Hur lång är hypotenusan i den rätvinkliga triangeln?
+## 4.742
+? Var skär linjen parabeln, uttryckt i \(a\)? Vad blir arean mellan dem?
+## 4.749
+? Vad betyder arean under en accelerationsgraf? Vilken fart har bilen från början?

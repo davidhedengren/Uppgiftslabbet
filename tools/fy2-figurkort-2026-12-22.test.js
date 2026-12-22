@@ -31,6 +31,6 @@ test('Hastigheten i högsta punkten är vågrät och magnetfältets symboler st�
   for(const id of ['3.11','4.32','4.43']){
     const s=fig(bank.get(id))[0];
     assert.match(s,/x1="90" y1="(100|148)" x2="251.0" y2="\1.0"/);
-    assert.match(s,/in i papperet/);
+    assert.match(s,/in i pappret/);
   }
 });

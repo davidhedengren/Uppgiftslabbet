@@ -46,4 +46,24 @@ annan session arbetar med den.
 
 324 ledtrådar i Fy1, 63 i Fy2 och 22 i Matematik fortsättning gav hela formeln eller ett mellanresultat, till exempel ”Använd Ohms lag
 \(U=RI\) och lös ut det som frågan söker”. De är nu frågor om just den uppgiften. I Fy1 4.711 stod kraftsumman uträknad.
-Texten står i `tools/ledtradar-<bank>-formel-2026-12-22.txt`. Ma1, Ma3c och Ma4 återstår.
+Texten står i `tools/ledtradar-<bank>-formel-2026-12-22.txt`.
+
+## Omgång 6: Ma1
+
+252 ledtrådar på 237 kort skrev ut formeln eller första räknesteget, till exempel ”Använd \(y=kx+m\) och sätt in punkten”. De är nu
+frågor. Uppgifter i samma område har egna ledtrådar, även när de är lika varandra.
+
+## Omgång 7: Ma4
+
+436 ledtrådar på 347 kort. 88 delkort visade kortets gemensamma ledtråd och har fått en egen, främst i räkning med komplexa tal.
+
+## Omgång 8: Ma3c
+
+412 ledtrådar på 372 kort. De som började med ”Viktigt steg” eller ”Tänk så här” och sedan gav lösningen är nu frågor om just den
+uppgiften.
+
+## Omgång 9: ledtrådar med fel tal eller fel innehåll
+
+16 ledtrådar hade kvar gamla tal eller hörde till en annan uppgift. I Fy1 gällde det 2.159, 3.158, 3.258, 3.276 och 3.389 a. I Fy2 5.310
+handlade ledtråden om HR-diagrammet fast frågan gäller en supernova, och 5.311 är ändrad på samma sätt. I Ma3c talade 2.285, 2.290,
+2.291, 2.295, 2.299 och 2.300 om en punkt som inte finns i uppgiften.

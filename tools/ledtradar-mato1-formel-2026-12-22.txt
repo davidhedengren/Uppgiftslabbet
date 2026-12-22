@@ -1,0 +1,763 @@
+## 1.02
+?a Vad ska stå i stället för \(x\)? Vad ska stå runt ett negativt tal som upphöjs?
+?b Vilket värde har funktionen i var och en av punkterna?
+## 1.05
+? Vilka två tal har absolutbeloppet 5?
+## 1.07
+? Vilken faktor hör till varje nollställe? Hur hjälper punkten på y-axeln dig att hitta faktorn framför?
+## 1.12
+? Vad ska stå i stället för \(x\)? Vilken räkneoperation görs först?
+## 1.13
+? Vilka tal får \(x\) inte vara? Vad kan du multiplicera alla termer med så att nämnarna försvinner?
+## 1.21
+? Vilken sorts uttryck är det om du ser \(x^2\) som variabeln? Går faktorerna att dela upp en gång till?
+## 1.24
+? Vilka termer avgör uttryckets värde när \(x\) är mycket stort? Vad måste täljaren vara där hålet ska fyllas?
+## 1.25
+? Vilka tal ligger 7 steg från 2 på tallinjen?
+## 1.40
+? Vilket tal mäts avståndet från? Vilka tal ligger högst 4 steg från det?
+## 1.47
+? Vilken faktor hör till varje nollställe? Vad säger skärningen med y-axeln om faktorn framför?
+## 1.49
+? Hur mycket ändras \(y\) från A till B, och hur mycket ändras \(x\)? Vad blir ändringen per steg?
+## 1.77
+? Hur många gånger förekommer faktorn till ett dubbelt nollställe? Hur bestämmer du faktorn framför?
+## 1.80
+?,a,b,c Hur många tal ligger på avståndet \(a\) från 2? Vad händer om \(a\) är noll eller negativt?
+## 1.82
+? Vad ska stå i stället för \(x\)? Var ligger symmetrilinjen i förhållande till nollställena?
+## 1.83
+? Vad blir ekvationen när \(x\) är 5? Vilken bokstav är då okänd?
+## 1.89
+? Vad måste de två delarna ha för värde i skarven? Vilken lutning har parabeln där?
+## 1.92
+? Vad ska stå i stället för \(x\)? Vilka två \(x\)-värden ger samma funktionsvärde?
+## 1.93
+?c Får \(x\) vara 3 i det ursprungliga uttrycket? Vilket av uttrycken är lättast att räkna med?
+## 1.98
+?c Får \(x\) vara 5 i det ursprungliga uttrycket? Vilket av uttrycken är lättast att räkna med?
+## 1.129
+? Vad kan du multiplicera båda leden med? Vilket tal får \(x\) inte vara?
+## 1.134
+? Vilket värde har polynomet i ett nollställe?
+## 1.136
+? Vad blir täljaren när \(x=2\)? Vilken faktor måste den då innehålla?
+## 1.138
+? Vad ska uttrycket vara lika med när \(x\) byts mot \(a\)? Hur blir du av med nämnaren?
+## 1.140
+? Vilken faktor hör till varje nollställe? Vad blir produkten av faktorerna när \(x=0\)?
+## 1.142
+? Vilken av delarna gäller för \(x=0\)? Vilket värde ska de två delarna ha i skarven?
+## 1.152
+? Vilket värde har polynomet i varje nollställe? Hur många ekvationer ger det?
+## 1.165
+? Vad ska stå i stället för \(x\)? Vilken räkneoperation görs först?
+?a Vad är ett negativt tal upphöjt till 3?
+?b Vilka termer försvinner när \(x\) är noll?
+?c Ska potensen eller multiplikationen räknas ut först?
+## 1.166
+? Vilka tal ligger 5 steg från noll på tallinjen?
+## 1.167
+?a Vilka termer försvinner när \(x\) är noll?
+?b Vad är \(2^2\), och vad ska dras ifrån?
+?c Vad blir de tre termerna var för sig?
+## 1.169
+?a Vad är ett negativt tal upphöjt till 3? Vad gör minustecknet framför?
+?b Vad blir de två termerna var för sig?
+?c Hör minustecknet till potensen eller till basen?
+## 1.172
+? Mellan vilka två tal måste \(2x+1\) ligga?
+## 1.173
+? När blir en produkt noll? Vilket tecken får \(x^2\)-termen när parenteserna multipliceras ihop?
+## 1.177
+? Vilket av värdena räknar du ut med formeln, och vilket läser du av i tabellen?
+## 1.207
+? Vilken sorts ekvation blir det när nämnaren är borta? Vad händer om en av rötterna är ett otillåtet tal?
+## 1.215
+? Vilken sorts uttryck är det om du ser \(x^2\) som variabeln? Går faktorerna att dela upp en gång till?
+## 1.216
+? Om det som står inne i parentesen kallas \(a\), vad är då \(x\)?
+## 1.217
+? Vilken faktor hör till varje nollställe? Hur ger det tredje villkoret faktorn framför?
+## 1.219
+? Vilken faktor hör till varje nollställe? Vad blir produkten av faktorerna när \(x=0\)?
+## 1.234
+? Hur många villkor ger texten? Vad försvinner om du drar den ena ekvationen från den andra?
+## 1.241
+? Vilket tal mäts avståndet från? Vilka tal ligger högst 3 steg från det?
+## 1.242
+? Vilka två fall ger absolutbeloppet? Uppfyller båda lösningarna den ursprungliga ekvationen?
+## 1.243
+? Hur många tal ligger på avståndet \(a\) från 1? När är det bara ett?
+## 1.249
+? Var skär graferna varandra? Vilka skärningspunkter har ett positivt \(x\)?
+## 1.254
+? Hur kan du rita de båda leden som två grafer? När är nämnaren noll?
+## 1.255
+? Vilka två grafer ska du rita, och vad visar skärningen? Var saknar uttrycket värde?
+## 1.258
+? Vad gäller för de två funktionsvärdena i en skärningspunkt? Hur blir du av med nämnaren?
+## 1.567
+? Hur mycket ändras \(y\) mellan punkterna, och hur mycket ändras \(x\)? Lutar sekanten uppåt eller nedåt?
+## 1.265
+? Vilka två värden kan \(2x+1\) ha? Hur syns det när du ritar vänsterledet och högerledet?
+## 1.269
+? Vad gäller för modellerna där graferna skär varandra? Vilken lösning ligger i det tillåtna intervallet?
+## 1.278
+? Vilket värde har den vänstra delen i skarven? Vad måste den högra delen närma sig?
+## 1.279
+? I vilken av skarvarna finns det bara en okänd konstant?
+## 1.580
+? Vilken sorts uttryck är det om du ser \(x^2\) som variabeln? När är en produkt noll?
+## 1.284
+? Vad ska stå i stället för \(x\)? Varför behövs en parentes runt ett negativt tal?
+?a Vilket tecken får ett negativt tal upphöjt till 3, och vilket får det upphöjt till 2?
+## 1.285
+? Vilket värde har polynomet i ett nollställe?
+## 1.411
+? Hur många tal ligger på avståndet \(a\) från 3? När är det bara ett?
+## 1.412
+? Vilka två värden kan \(x^2-1\) ha? Hur många \(x\) ger vart och ett av dem?
+## 1.413
+? Kan ett avstånd vara negativt?
+## 1.414
+? Vad kan du multiplicera båda leden med? Vilket tal får \(x\) inte vara?
+## 1.423
+? Vilken sorts ekvation blir det när nämnaren är borta? Vad händer om en av rötterna är ett otillåtet tal?
+## 2.06
+? Vilken y-koordinat har punkten? Vad säger derivatan om lutningen där?
+## 2.08
+? Vilken del av exponenten kan höra till basen i stället?
+## 2.11
+? Vilken punkt på grafen går tangenten genom? Hur brant är grafen där?
+## 2.14
+?a Vad händer med exponenten när du deriverar en potens? Vad blir det av konstanten?
+?b Vad är derivatan av en term som bara innehåller \(x\)?
+?c Vad är derivatan av en konstant? Vilket tecken får den andra termen?
+## 2.15
+? Vilken y-koordinat har grafen vid \(x=0\)? Vilken term i derivatan blir kvar där?
+## 2.19
+? Hur högt ligger grafen vid \(x=2\)? Hur brant är den där?
+## 2.20
+? Vilka koordinater har tangentpunkten? Vilken lutning ger derivatan där?
+## 2.21
+? Vilken lutning har en horisontell tangent? Hur får du sedan punkternas y-koordinater?
+## 2.22
+? Hur skrivs rötter och bråk som potenser av \(x\)?
+## 2.23
+? Vilken punkt på grafen går tangenten genom? Stiger eller faller grafen där?
+## 2.27
+? Vad har tangentens lutning med derivatan att göra? Hur får du punktens y-koordinat?
+## 2.31
+? Vad har tangentens lutning med derivatan att göra? Hur många tal har samma kvadrat?
+## 2.35
+? För vilket \(x\) är derivatan så stor? Hur får du punktens y-koordinat?
+## 2.39
+? Genom vilka rutkryss går tangenten? Hur mycket ändras \(y\) för varje steg i x-led?
+## 2.42
+? Vilken sorts ekvation får du när derivatan är noll? Går den att förenkla först?
+## 2.47
+? Vad har två parallella linjer gemensamt? I vilken punkt har grafen den lutningen?
+## 2.50
+? Vad händer med konstanten \(a\) när du deriverar? Vilken ekvation ger villkoret?
+## 2.54
+? Vilka två ekvationer ger villkoren? Vad blir kvar om du dividerar den ena med den andra?
+## 2.56
+?b Vad händer med exponentens koefficient när du deriverar? Vilket tecken får svaret?
+## 2.58
+? Hur skrivs de två termerna som potenser? Hur många ekvationer ger villkoren?
+## 2.63
+? Hur högt ligger grafen vid \(x=1\)? Hur brant är den där?
+## 2.804
+? Vilka termer blir kvar när du har dragit bort \(f(1)\)? Vad går sedan att förkorta?
+## 2.807
+? Vad händer om du sätter \(h=0\) direkt? Vilket uttryck kan du förlänga med för att få bort roten i täljaren?
+## 2.82
+?a Vad händer med exponenten när du deriverar en potens? Vad blir det av konstanten?
+?b Hur ser funktionen ut när du har multiplicerat in \(x\)?
+## 2.83
+? Vilken punkt på parabeln går tangenten genom? Hur brant är parabeln där?
+## 2.86
+? Hur många fler besökare blir det? På hur lång tid?
+## 2.88
+? Vilken punkt på grafen går tangenten genom? Stiger eller faller grafen där?
+## 2.89
+? Vilken faktor får du när basen inte är \(e\)? Vad händer med tvåan framför?
+## 2.92
+?a Vad händer med exponenten när du deriverar en potens? Vad blir det av konstanten?
+?b Hur ser funktionen ut när du har multiplicerat in \(x\)?
+## 2.93
+? Hur högt ligger grafen vid \(x=1\)? Hur brant är den där?
+## 2.97
+?a Hur ser funktionen ut när du har multiplicerat in \(x\)?
+?b Vad är derivatan av varje term för sig?
+## 2.98
+? Hur ser funktionen ut när du har multiplicerat in \(x\)? Vad blir värdet när ett negativt tal sätts in?
+## 2.102
+?a Hur ser funktionen ut när du har multiplicerat in \(x\)?
+?b Vad är derivatan av varje term för sig?
+## 2.103
+? Hur ser funktionen ut när du har multiplicerat in \(x\)? Vilken punkt går tangenten genom?
+## 2.108
+? Hur ser funktionen ut när du har multiplicerat in \(x^2\)? Vad blir derivatan i punkten?
+## 2.117
+? Hur skrivs roten som en potens? Vad händer med exponenterna när du multiplicerar in den?
+## 2.118
+? Vilken faktor får derivatan när basen är 2? Vilken punkt går tangenten genom?
+## 2.123
+? Vad är 4 upphöjt till \(\frac32\)? Hur brant är grafen där?
+## 2.126
+? Vad har två parallella linjer gemensamt? Vilket villkor ger det på derivatan?
+## 2.128
+? Hur skrivs funktionen som en potens? Vilket tecken får lutningen?
+## 2.143
+? Vad har tangentens lutning med derivatan att göra?
+## 2.146
+? Hur ser tangentens ekvation ut med \(A\) och \(a\) kvar? Vilken koordinat är noll på varje axel?
+## 2.148
+? Hur högt ligger grafen vid \(x=1\)? Vad blir derivatan där?
+## 2.151
+? Var är derivatan noll? Vilket tecken har den före, mellan och efter de punkterna?
+## 2.156
+? Vilket av villkoren ger en punkt på tangenten, och vilket ger lutningen?
+## 2.157
+? Hur skrivs roten som en potens? Vad händer med exponenten när du deriverar?
+## 2.167
+? Hur skrivs funktionen som en potens? Vilket tecken får derivatan?
+## 2.169
+? Vilken lutning har varje graf där \(x=0\)? Är \(\ln2\) större eller mindre än 1?
+## 2.172
+? Hur skrivs den andra termen som en potens? Vilket tecken får den när du deriverar?
+## 2.181
+? Vad händer med konstanten \(a\) när du deriverar? Vilken ekvation ger villkoret?
+## 2.182
+? Vad har lutningen med derivatan att göra? Går ekvationen att förenkla innan du löser den?
+## 2.185
+? Var är derivatan noll? Vilket tecken har den mellan och utanför de punkterna?
+## 2.186
+? Vilken lutning har en horisontell tangent?
+## 2.187
+? Vad händer med konstanten \(a\) när du deriverar? Vad ska derivatan vara vid \(x=1\)?
+## 2.201
+? Hur mycket ändras \(y\) från P till Q, och hur mycket ändras \(x\)? Vad blir ändringen per steg?
+## 2.202
+?,a,b,c Hur skrivs termerna som potenser? Vad händer med exponenten när du deriverar?
+## 2.204
+?a Vilket tal ska \(e\) upphöjas till för att ge 7?
+## 2.208
+? Vad har två parallella linjer gemensamt? I vilken punkt har grafen den lutningen?
+## 2.211
+? Hur ser tangentens ekvation ut med \(a\) och \(n\) kvar? Vilken koordinat är noll på x-axeln?
+## 2.212
+? Hur skrivs de två termerna som potenser? Hur blir du av med negativa exponenter i svaret?
+## 2.223
+? Vilken faktor hör till varje nollställe? Vilka två ekvationer ger punkten och lutningen?
+## 2.228
+? Vad har tangentens lutning med derivatan att göra? Hur får du punkternas y-koordinater?
+## 2.233
+? Vilken lutning har tangenten i P? Var skär den axlarna?
+## 2.235
+? I vilka punkter är grafen så brant? Vad behöver du mer än lutningen till varje tangent?
+## 2.239
+? Hur hör derivatan av en exponentialfunktion ihop med funktionen själv? Vad blir kvoten mellan dem?
+## 2.251
+? Hur skrivs roten som en potens? Vad är derivatan av \(\frac{x}{2}\)?
+## 2.252
+? Hur skrivs den andra termen som en potens? Vilket tecken får den efter två deriveringar?
+## 2.258
+? Hur många gånger fler bakterier är det efter sex timmar? Vad är ökningen per timme i matematiska termer?
+## 2.259
+? Vad har tangentens lutning med derivatan att göra? Vilken sorts ekvation blir det?
+## 2.264
+? Vad har två parallella linjer gemensamt? Hur många punkter på kurvan har den lutningen?
+## 2.274
+? Vilken lutning har grafen där derivatan är noll? Vilket tecken har derivatan där funktionen avtar?
+## 2.302
+? Hur skrivs rötter och bråk som potenser av \(x\)? Vad händer med exponenten när du deriverar?
+## 2.303
+? Vilken konstant står framför potensen i varje term? Hur skrivs ett bråk med \(x\) i nämnaren som en potens?
+## 2.307
+? Vad händer med konstanten \(a\) när du deriverar? Vilken ekvation ger villkoret?
+## 2.309
+?b Vilken y-koordinat har punkten? Vad behöver du mer än lutningen?
+## 2.328
+? Vilken faktor kan du bryta ut ur derivatan? När har den andra faktorn nollställen?
+## 2.329
+? Hur syns derivatans värde i figuren?
+## 2.336
+? Vilken lutning har en horisontell tangent? Går ekvationen att förenkla innan du löser den?
+## 2.347
+? När har derivatan två nollställen, ett eller inget? Byter den tecken där?
+## 2.352
+? Vilken lutning har en horisontell tangent? Hur hittar du alla lösningar med ett digitalt verktyg?
+## 2.357
+? Vad är derivatan där funktionen är som minst? Vilka lösningar är tillåtna?
+## 2.363
+? Vad är derivatan i en extrempunkt? Vilka fler punkter i ett slutet intervall kan ge det största värdet?
+## 2.369
+? Vad är derivatan i en extrempunkt? Vilka värden har funktionen i intervallets ändpunkter?
+## 2.402
+? Vad har grafen och linjen gemensamt i tangeringspunkten? Vad säger det om derivatan?
+## 2.412
+? Vilket tal ska \(e\) upphöjas till för att ge 7? Vad händer sedan med exponenten \(x\)?
+## 2.422
+? Vilken lutning har en horisontell tangent? Hur många reella tal ger 1 när de upphöjs till 4?
+## 2.423
+? Vilken lutning har en horisontell tangent? Vilken faktor kan du bryta ut?
+## 2.424
+? Vad har tangentens lutning med derivatan att göra?
+## 2.526
+? Vad blir derivatan uttryckt i \(e^{2x}\)? Vad vet du om \(e^{2x}\) i punkten?
+## 1.15
+? Hur långt från noll ligger talet på tallinjen? Vad ska räknas ut innan du tar absolutbeloppet?
+## 1.20
+? Vilka tal ligger 5 steg från 3 på tallinjen?
+## 1.30
+? Vilka tal ligger 1 steg från 4 på tallinjen?
+## 1.73
+? Vad betyder det för resan att \(v\) är noll, eller att \(v\) är mycket stort?
+## 1.78
+? Vad betyder det för överföringen att \(v\) är noll, eller att \(v\) är mycket stort?
+## 1.128
+? Vad kan du bryta ut ur de två första termerna? Vad kan du bryta ut ur de två sista?
+## 1.186
+? När har en ekvation med ett absolutbelopp två lösningar, en eller ingen?
+## 1.194
+? Hur långt från \(a\) ligger 1, och hur långt från \(a\) ligger 7?
+## 1.240
+? Vilka tal ligger mindre än 4 steg från 2 på tallinjen? Ska gränserna vara med?
+## 1.288
+? Vilka värden på \(x\) är förbjudna från början? Vilken faktor finns både i täljare och nämnare?
+## 1.444
+? Vad händer med exponenterna när du dividerar potenser med samma bas? När är nämnaren noll?
+## 1.528
+? Vilka termer tar ut varandra när du multiplicerar ihop parenteserna?
+## 1.534
+? Vilka tal ligger 3 steg från \(-2\) på tallinjen?
+## 1.587
+? Hur ser ett allmänt andragradspolynom ut? Hur många ekvationer ger de tre värdena?
+## 1.828
+? Hur mycket har temperaturen ändrats mellan de två klockslagen? Hur många timmar tog det?
+## 1.972
+? Vilket värde har nämnaren där uttrycket inte är definierat? Vilken ekvation ger det för \(c\)?
+## 1.973
+? Vad ska \(M(x)\) vara lika med? Hur blir du av med nämnaren?
+## 1.1018
+? Ska potenserna eller multiplikationerna räknas ut först? Hur skriver du ett negativt tal som ska upphöjas?
+## 1.1021
+? Ska potenserna eller multiplikationerna räknas ut först? Vilket tecken får ett negativt tal upphöjt till 3?
+## 1.1056
+?,a Vilken ekvation ger nollställena? Vad är \(p\) och vad är \(q\)?
+## 1.1057
+?,a Vad är funktionsvärdet i ett nollställe? Kan du använda pq-formeln direkt?
+## 1.1058
+?,a Vilken ekvation ger nollställena? Vad ska du göra med minustecknet framför \(x^2\) innan du använder pq-formeln?
+## 1.1059
+?,a Vilken ekvation ger nollställena? Vad behöver du dividera med innan du använder pq-formeln?
+## 1.1060
+?,a Vad är funktionsvärdet i ett nollställe? Hur får du bort minustecknet framför \(x^2\)?
+## 1.1061
+?,a Vilken ekvation ger nollställena? Vilken faktor finns i båda termerna?
+## 1.1062
+?,a Vilken ekvation ger nollställena? Vad behöver du dividera med innan du använder pq-formeln?
+## 1.1063
+?,a Vad är funktionsvärdet i ett nollställe? Vad är \(p\) och vad är \(q\) i ekvationen?
+## 1.1064
+?,a Vilken faktor blir noll när \(x\) är \(-2\)? Vilken blir noll när \(x\) är 3?
+?b Vilka faktorer ger nollställena? Vad blir deras produkt när \(x\) är noll?
+## 1.1065
+?,a Vilken faktor hör till varje nollställe? Behövs det något tal framför dem här?
+## 1.1066
+?,a När är en produkt noll? Vilka två faktorer ger just de här nollställena?
+## 1.1067
+?,a Vilken faktor blir noll när \(x\) är \(-3\)? Vilken blir noll när \(x\) är \(-1\)?
+?b Vilka faktorer ger nollställena? Vad blir deras produkt när \(x\) är noll?
+## 1.1068
+?,a Vilken faktor hör till varje nollställe? Vilket tecken står i parentesen?
+## 1.1069
+?,a När är en produkt noll? Vilka två faktorer ger just de här nollställena?
+## 1.1123
+? Hur ser sekantens lutning ut om steget i x-led är \(s\)? Vad skiljer de två sekanterna åt?
+## 1.1174
+? Vilka koordinater har P uttryckta i \(x\)? För vilka \(x\) är arean noll, och var ligger maximum i förhållande till dem?
+## 1.1192
+? Vad gäller för de två funktionsvärdena i en skärningspunkt? Vilken faktor kan du bryta ut när allt står i samma led?
+## 1.1303
+? Hur skrivs tiden med hjälp av sträcka och fart? Hur många timmar är 1 timme och 40 minuter?
+## 1.1407
+? Vad ska stå i stället för \(x\)? Gäller minustecknet även för kvadraten?
+## 1.1486
+? Vad ska medelkostnaden vara lika med? Hur blir du av med nämnaren?
+## 1.1647
+? Vilken av konstanterna i den räta linjens ekvation är redan känd? Vad ger punkten?
+## 2.25
+?a Vilka två funktionsvärden jämförs? Vilket \(x\) hör till punkten en bit till höger?
+## 2.142
+? Vad ska göras först, derivera eller sätta in? Vad blir ett negativt tal upphöjt till 4?
+## 2.177
+? Vad händer med konstanten när du deriverar? Vilket tecken får ett negativt tal i kvadrat?
+## 2.255
+? Vilken faktor får derivatan när basen är 4? I vilken punkt på y-axeln tangerar linjen?
+## 2.261
+? Hur högt ligger grafen vid \(x=2\)? Hur brant är den där?
+## 2.287
+? Vad händer med exponenten och koefficienten i varje term? Vad är derivatan av \(3x\)?
+## 2.288
+? Vad händer med exponenten och koefficienten i varje term? Vad blir det av konstanten?
+## 2.296
+? Hur skrivs den andra termen som en potens? Vilket tecken får den när du deriverar?
+## 2.91
+? Hur mycket har temperaturen ändrats? Hur lång tid tog det?
+## 2.540
+? Vad händer med exponentens tecken när potensen flyttas upp från nämnaren?
+## 2.541
+? Vilken faktor finns i båda termerna i täljaren? Hur liknar det som blir kvar nämnaren?
+## 2.543
+? Vad ska \(f(x)\) vara? Vad behöver du göra innan du kan logaritmera?
+## 2.555
+? Hur ser ekvationen ut när \(y\) står ensamt? Vilket tal visar lutningen?
+## 2.651
+? Hur skrivs funktionen som en potens? Vilken koordinat är noll på y-axeln?
+## 2.656
+? När är en produkt noll? Hur många tal har kvadraten \(a\) när \(a\) är positivt?
+## 2.704
+? Vilken faktor får derivatan när basen är 2? Vad är ett tal upphöjt till 0?
+## 2.720
+? Vad händer med exponentens koefficient när du deriverar? Vad blir \(e\)-potensen när \(t\) är noll?
+## 2.740
+? Vad har tangentens lutning med derivatan att göra? Hur skrivs roten som en potens?
+## 2.746
+? Vad händer med koefficienten 7 i exponenten när du deriverar? Vad blir \(e\)-potensen när \(x\) är noll?
+## 2.747
+? Vilka två tal ska multipliceras framför \(e\)-potensen när du har deriverat?
+## 2.751
+? Vad är derivatan av \(e^x\)? Vad händer med sexan framför?
+## 2.765
+? Vilken punkt på kurvan går tangenten genom? Vilket tecken har lutningen där?
+## 2.772
+? Vad är derivatan av \(e^x\)? Vad blir \(e\)-potensen när \(x\) är noll?
+## 2.773
+? Hur brant är kurvan i punkten? Vad ger punktens koordinater när lutningen är känd?
+## 2.797
+? Hur mycket sjunker temperaturen under de första fyra minuterna, och hur mycket under de nästa fyra? Vilket tecken har derivatan när temperaturen sjunker?
+?a Hur mycket sjunker temperaturen under de första fyra minuterna, och hur mycket under de nästa fyra? Vad säger kvoten mellan dem?
+## 2.816
+? Hur kan \(e^{2x}\) skrivas med hjälp av \(e^x\)? Vilken sorts ekvation blir det då?
+## 2.1114
+? Vilken betydelse har de två talen i den räta linjens ekvation?
+## 2.1143
+? Hur långt har hästen galopperat mellan de två tidpunkterna? Hur lång tid tog det?
+## 2.1319
+? Hur hör lutningen ihop med funktionsvärdet? Vilket funktionsvärde har grafen på y-axeln?
+## 2.1532
+? Vilken ekvation säger att A är dubbelt så stort som B? Hur får du \(e\)-potenserna på samma sida?
+## 2.1551
+? Hur skrivs roten som en potens? Vilken ekvation får du när derivatan är noll?
+## 2.1552
+? Vad är derivatan av \(\frac1x\)? Vad ska den vara lika med?
+## 2.1560
+? Vad har tangentens lutning med derivatan att göra? Vad behöver du mer än \(x\)?
+## 2.1625
+? Vilket funktionsvärde har P, och vad säger sambandet då om lutningen?
+## 2.1679
+? Vilket tal är det som står framför \(x\) i exponenten? Kan funktionen skrivas på ett enklare sätt?
+## 2.1686
+? Vad är 4 upphöjt till en halv? Hur brant är kurvan i punkten?
+## 2.1720
+? Vilken exponent får \(x\) när du multiplicerar det med sin kvadratrot? Hur skrivs en rot i nämnaren?
+## 2.1791
+? Vilken kvot ger den genomsnittliga förändringen under de första \(n\) åren? Vilka värden på \(n\) kan du pröva?
+## 2.1817
+? Hur stort steg i x-led är det från punkten till y-axeln? Hur mycket ändras \(y\) då?
+## 2.1840
+? Hur stort steg i x-led är det från punkten till y-axeln? Hur mycket ändras \(y\) då?
+## 2.1859
+? Vad blir derivatan? Hur många tal har samma kvadrat?
+## 2.1904
+? Vilken y-koordinat har punkten? Vilket tecken har lutningen där?
+## 3.07
+? Vad ska derivatan vara lika med i ett nollställe? Vad säger derivatans tecken om grafen?
+## 3.15
+? Vilken faktor är gemensam för täljare och nämnare? Vad händer när den är bortförkortad?
+## 3.23
+? Vilken funktion är sin egen derivata? Vad är \(e\) upphöjt till 0?
+## 3.28
+? Vilka funktioner har \(2x+3\) som derivata? Vad måste konstanten vara för att summan ska bli noll?
+## 3.34
+? Vad ska du dela med när exponenten är \(2x\)? Hur ger villkoret konstanten?
+## 3.70
+? Vilken lutning har linjen \(y=3\)? Vad säger det om \(f(x)\) i tangeringspunkten?
+## 3.71
+? Var skär grafen x-axeln? Hur kan symmetrin göra integralen enklare?
+## 3.73
+? Vilken ekvation ger nollställena? Vilket tecken har derivatan i varje intervall?
+## 3.81
+? Vilka funktioner har \(2x-3\) som derivata? Vad måste konstanten vara för att villkoret ska stämma?
+## 3.83
+? Vad blir \(e\) upphöjt till den naturliga logaritmen av 2? Vad ger den undre gränsen?
+## 3.103
+? Vilken ekvation ger nollställena? Går derivatan från plus till minus eller tvärtom vid var och en av dem?
+## 3.109
+? Var är derivatan noll? I hur många intervall delar de punkterna tallinjen?
+## 3.135
+? Hur skrivs roten som en potens? Vad händer med exponenten när du går baklänges från derivatan?
+## 3.152
+? Vad får du när du integrerar en förändringshastighet? Vad ska det läggas till?
+## 3.174
+? Hur skrivs roten som en potens? Hur bestämmer villkoret konstanten?
+## 3.175
+? Vilken exponent har \(x\) när roten står i nämnaren? Vad blir exponenten i den primitiva funktionen?
+## 3.205
+? Vad har grafen och tangenten gemensamt i tangeringspunkten? Vilket tal i ekvationen är lutningen?
+## 3.211
+? Vad har grafens lutning med derivatan att göra?
+## 3.216
+? Vilken punkt går tangenten genom? Vilken lutning har den?
+## 3.230
+? Hur kan höjden skrivas med hjälp av radien? Vad är derivatan där volymen är som störst?
+## 3.242
+? Hur kan \(y\) skrivas med hjälp av \(x\)? Vad blir då arean?
+## 3.247
+? Vilken geometrisk form har området? Vilken ekvation har linjen i figuren?
+## 3.249
+? När har ekvationen \(f_a^{\prime}(x)=0\) lösningar? Spelar det någon roll om \(a\) är positivt eller negativt?
+## 3.259
+? Vilken funktion har \(F^{\prime}\) som derivata? Vad gör du med dess värden i gränserna?
+## 3.262
+? Hur lång är höjden om sidstycket lutar 60°? Hur mycket bredare är rännan upptill än nedtill?
+## 3.271
+? Hur stor är bottenarean uttryckt i \(x\)? Vilka värden på \(x\) är möjliga?
+## 3.273
+? Vad säger volymen om sambandet mellan \(r\) och \(h\)? Hur kan arean då skrivas med bara \(r\)?
+## 3.277
+? Hur många sidor behöver stängsel? Hur lång blir sidan längs väggen när de andra två är \(x\)?
+## 3.287
+? Vad är sambandet mellan \(f\) och \(F\)? Vilka av tabellens värden hör till gränserna?
+## 3.293
+? Vilken ekvation ger tidpunkten då flödet är noll? Vad får du när du integrerar flödet fram till dess?
+## 3.344
+? Hur lång är den andra kateten om den ena är \(x\)? Vad blir då arean?
+## 3.358
+? Hur skrivs roten som en potens? Vad ska du dela med när exponenten har ökat?
+## 3.389
+? Hur lång och hur bred blir bottnen när hörnen är bortklippta? Hur stort kan \(x\) som mest vara?
+## 3.393
+? Hur kan höjden skrivas med hjälp av radien? Vilken formel har konens volym?
+## 3.395
+? Hur lång är den andra sidan när arean är känd? Hur många sidor har omkretsen?
+## 3.406
+? Hur lång är den andra sidan när omkretsen är känd? Varför räcker det att undersöka diagonalens kvadrat?
+## 3.409
+? Hur får du vinsten ur intäkten och kostnaden?
+## 3.411
+? Hur beror intäkten på priset och på antalet sålda biljetter?
+## 3.417
+? Vad är sambandet mellan \(f\) och \(F\)? Vilket av de två värdena ska dras från det andra?
+## 3.418
+? Vilka funktioner har \(f\) som derivata? Vad säger punkten om konstanten?
+## 3.423
+? Vilka funktioner har \(f\) som derivata? Vad blir kvar av uttrycket när \(x\) är noll?
+## 3.438
+? Hur kan det andra talet skrivas när produkten är känd? Vad ska vara så litet som möjligt?
+## 3.440
+? Vilket uttryck ger avståndet mellan graferna? Vilka fler punkter än derivatans nollställen kan ge det största värdet?
+## 3.451
+? Hur långt är det från halvcirkelns mittpunkt till rektangelns övre hörn? Vad säger det om sambandet mellan \(x\) och \(y\)?
+## 3.455
+? Vad säger hypotenusan om kateterna? Kan du undersöka areans kvadrat i stället för arean?
+## 3.464
+? Vilken geometrisk figur begränsas av grafen och x-axeln? Vilken radie har den?
+## 3.466
+?,a Ligger grafen till \(1{,}2^x\) över eller under linjen \(y=1\) när \(x\) är positivt? Vad säger det om arean?
+## 3.489
+? Hur ser hastigheten ut som funktion av tiden? När är den noll?
+## 3.515
+? Hur beror intäkten på priset och på antalet sålda biljetter?
+## 3.523
+? Hur skrivs avståndet mellan två punkter? Varför räcker det att minimera dess kvadrat?
+## 3.551
+? Vad ska du få när du deriverar en primitiv funktion?
+## 3.555
+? Vilken av konstanterna ger derivatan? Vad behöver du för att bestämma den andra?
+## 3.622
+? Hur skrivs roten som en potens? Hur många primitiva funktioner finns det?
+## 3.629
+? Vad är derivatan av \(2^x\)? Vad behöver du då dividera med för att gå åt andra hållet?
+## 3.703
+? Vad beskriver integralen av en derivata? Vad händer med \(f(a)\) på vägen till \(b\)?
+## 3.726
+? Vad har tangentens lutning med derivatan att göra? Vad behöver du mer för att skriva varje tangents ekvation?
+## 3.757
+? Var är derivatan noll? Vilket tecken har den på var sida om de punkterna?
+## 3.773
+? Vad är sambandet mellan \(f\) och \(F\)? Vilket av de två värdena ska dras från det andra?
+## 3.788
+? Vad beskriver integralen av en derivata? Mellan vilka \(x\)-värden behöver du integrera?
+## 3.799
+? Vad blir täljaren när \(x\) är 2? Vilken faktor måste den då innehålla?
+## 3.832
+? Vilka funktioner har \(2x\) som derivata? Vad blir kvar av uttrycket när \(x\) är noll?
+## 3.851
+? Vilken y-koordinat har tangeringspunkten? Vad blir \(m\) när lutningen är känd?
+## 3.855
+? Vilken punkt på kurvan går tangenten genom? Hur mycket ändras \(y\) på vägen till y-axeln?
+## 3.856
+? Hur brant är kurvan i punkten? Vad ger punktens koordinater när lutningen är känd?
+## 3.859
+? Vilken y-koordinat har tangeringspunkten? Vilket tecken har lutningen där?
+## 3.860
+? Hur brant är kurvan i punkten? Hur får du sedan \(m\) ur punktens koordinater?
+## 3.861
+? Vad är sambandet mellan \(f\) och \(F\)? Vad blir kvar av uttrycket när \(x\) är noll?
+## 3.869
+? Vad är derivatan i punkten? Hur mycket ändras \(y\) på vägen från punkten till y-axeln?
+## 3.870
+? Vilken punkt på kurvan går tangenten genom? Vad blir \(m\) när lutningen är känd?
+## 3.935
+? För vilket \(x\) är arean som störst? Vilken form har rektangeln då?
+## 3.945
+? Vilken funktion har derivatan \(9x^2\)? Vad blir kvar av den när \(x\) är noll?
+## 3.1010
+? Vilken funktion har derivatan \(4x^3\)? Vad måste konstanten vara för att villkoret ska stämma?
+## 3.1012
+? Vilka funktioner har \(f\) som derivata? Vad säger villkoret om konstanten?
+## 3.1013
+? Vad är sambandet mellan \(f\) och \(F\)? Vad behöver du veta innan du kan räkna ut \(F(2)\)?
+## 3.1034
+? Vilken y-koordinat har tangeringspunkten? Hur får du \(m\) när lutningen är känd?
+## 3.1035
+? Vilken lutning har kurvan på y-axeln? Hur ser en linje med den lutningen ut?
+## 3.1050
+? Hur mycket energi förbrukar värmaren på en timme?
+## 3.1062
+? Vad betyder det att effekten är 2 kW? Hur mycket energi blir det på en timme?
+## 3.1066
+? Var på kurvan ligger tangeringspunkten? Behöver du räkna ut lutningen för att svara?
+## 3.1067
+? Vilken lutning har kurvan där \(x=0\)? Vad blir då tangentens ekvation?
+## 3.1074
+? Vilka funktioner har \(2x\) som derivata? Hur bestämmer du konstanten innan du räknar ut \(F(2)\)?
+## 3.1199
+? Vilka funktioner har \(2x\) som derivata? Vad blir integralen om konstanten får stå kvar?
+## 3.1285
+? Vilken punkt slutar kurvan i? Vad måste gälla för linjen om den ska gå genom samma punkt?
+## 3.1364
+? Vilka två tal har kvadraten 9? Vilket tecken har derivatan mellan dem?
+## 3.1368
+? Vilken ekvation får du när derivatan är noll? Hur löser du ut \(x\) ur exponenten?
+## 3.1369
+? Vilken ekvation får du när derivatan är noll? Mellan vilka heltal ligger lösningen?
+## 3.1449
+? Hur högt ligger kurvan vid \(x=4\), och hur brant är den där? Vilken koordinat är noll på y-axeln?
+## 4.17
+? Vad känner du till förutom vinkeln? Vilken sats ger arean direkt ur det?
+## 4.28
+? Vilken rätvinklig triangel bildas när du ritar höjden? Hur kan höjden skrivas med sinus?
+## 4.75
+? Hur högt når bollen efter den första studsen? Vad multipliceras höjden med varje gång?
+## 4.86
+? Vilken ekvation har enhetscirkeln? Vilket tecken har x-koordinaten i andra kvadranten?
+## 4.91
+? Hur hänger sinus och cosinus för samma vinkel ihop? Vad händer med cosinus när punkten speglas i y-axeln?
+## 4.96
+? Vilka två samband gäller för koordinaterna? Vilken av lösningarna ligger i rätt kvadrant?
+## 4.98
+? Hur beror arean på vinkeln? För vilken vinkel är sinus som störst?
+## 4.107
+? Vad är cosinus för en rät vinkel? Vilken term försvinner då?
+## 4.119
+? Vad måste sinus för vinkeln vara? Hur många vinklar i en triangel kan ha det sinusvärdet?
+## 4.120
+? Hur beror arean på vinkeln? Var i intervallet är sinus som störst, och var är det som minst?
+## 4.121
+? Hur lång är höjden mot den okända sidan? Hur ligger \(a\) i förhållande till höjden och till \(b\)?
+## 4.131
+? Hur lång är höjden mot den okända sidan? Räcker \(a\) ner till sidan, och hur många gånger?
+## 4.141
+? Vilken vinkel i första kvadranten är spegelbilden i y-axeln? Vilka tecken har koordinaterna?
+## 4.144
+? Hur långt förbi ett halvt varv ligger punkten? Vilka tecken har koordinaterna där?
+## 4.147
+? Hur långt är det kvar till ett helt varv? Vilka tecken har koordinaterna där?
+## 4.171
+? Hur hänger sinus och cosinus för samma vinkel ihop? Vilket tecken har cosinus i andra kvadranten?
+## 4.174
+? Hur hänger sinus och cosinus för samma vinkel ihop? Vilket tecken har sinus i fjärde kvadranten?
+## 4.180
+? Vilken ekvation har enhetscirkeln? Vilket tecken har \(x\) i tredje kvadranten?
+## 4.185
+? Hur många gånger multipliceras den första termen med kvoten på vägen till den fjärde?
+## 4.192
+? Vilka två samband gäller för koordinaterna? Vilket tecken har \(x\) i andra kvadranten?
+## 4.198
+? Hur stor kan summan av koordinaterna bli? Vad närmar den sig när punkten går mot en av axlarna?
+## 4.203
+? Vilket tecken har sinus i tredje kvadranten? Hur får du tangens ur sinus och cosinus?
+## 4.207
+? Vilka två sidor behöver du ersätta i areasatsen? Vilken sats uttrycker dem med hjälp av \(a\)?
+## 4.208
+? Vad blir sinusvärdet när en vinkel ökar med 90°? Hur kan sinussatsen då skrivas med bara \(B\)?
+## 4.209
+?b Hur ligger punkten för \(220^\circ\) i förhållande till punkten för \(40^\circ\)?
+## 4.210
+?b Hur ligger punkten för \(230^\circ\) i förhållande till punkten för \(50^\circ\)?
+## 4.211
+?b Hur ligger punkten för \(215^\circ\) i förhållande till punkten för \(35^\circ\)?
+## 4.213
+? Hur får du tangens ur sinus och cosinus? Vad händer med de båda värdena efter ett halvt varv?
+?a Hur får du tangens ur sinus och cosinus?
+## 4.223
+? Vilken formel ger summan av en geometrisk följd? Vilket av talen ska upphöjas till antalet termer?
+## 4.224
+? Vilken formel ger summan av en geometrisk följd? Skulle du kunna kontrollera svaret genom att räkna ut termerna?
+## 4.241
+? Vilken koordinat är sinus och vilken är cosinus? Var på enhetscirkeln är de lika stora?
+## 4.242
+? Hur många gånger skär en horisontell linje sinuskurvan? Vilka höjder är specialfall?
+## 4.252
+? Vilken term i cosinussatsen ändras när vinkeln växer? Blir den större eller mindre?
+## 4.256
+? Hur måste nivålinjerna ligga om de ska ge samma värde längs hela kanten? Vilken lutning har kanten?
+## 4.274
+? Vilka två sidor och vilken vinkel känner du till? Vilken sats ger arean direkt ur dem?
+## 4.277
+? Vilken vinkel i första kvadranten är spegelbilden i y-axeln? Vilket tecken får cosinus?
+## 4.280
+? Vilken vinkel i första kvadranten har en punkt på samma höjd?
+## 4.282
+? Hur långt förbi ett halvt varv ligger punkten? Ligger den över eller under x-axeln?
+## 4.283
+? Hur långt är det kvar till ett helt varv? På vilken sida om y-axeln ligger punkten?
+## 4.292
+? Vilka två sidor ligger intill den markerade vinkeln? Hur får du arean ur dem?
+## 4.293
+? Ligger den kända vinkeln mellan de två kända sidorna? Vilken sats kan du då använda?
+## 4.309
+? Vilken sats passar när du känner till två sidor och vinkeln mellan dem? Vad är cosinus för 60°?
+## 4.420
+? Ligger vinkeln mellan de två kända sidorna? Vilken sats ger arean?
+## 4.423
+? Hur ligger punkten för \(230^\circ\) i förhållande till punkten för \(50^\circ\)? Vilka tecken får koordinaterna?
+## 4.427
+? Hur hänger sinus och cosinus för samma vinkel ihop? Vad händer med cosinus när punkten speglas i y-axeln?
+## 4.436
+? Vad är sinus för en rät vinkel? Kan du kontrollera svaret på ett annat sätt?
+## 4.446
+? Vad är cosinus för en rät vinkel? Vilken term försvinner då?
+## 4.447
+? Vad blir kvar av cosinussatsen när vinkeln är rät? Vilken känd sats liknar det?
+## 4.451
+? Vilken sats ger arean ur två sidor och vinkeln mellan dem? Vad är sinus för 30°?
+## 4.479
+? Hur hänger sinus och cosinus för samma vinkel ihop? Hur ligger de andra vinklarnas punkter i förhållande till punkten för \(v\)?
+## 4.496
+? Vilken annan punkt på enhetscirkelns övre halva ligger på samma höjd?
+## 4.506
+? Vilken av storheterna i areasatsen är okänd? Vilka två sidor ligger intill vinkeln C?
+## 4.618
+? Hur lång är höjden mot den okända sidan i varje fall? När kan \(a\) nå ner på två ställen?
+## 4.632
+? Hur långt är det från C till linjen genom A och B? Är BC längre eller kortare än det?
+## 4.887
+? Vad säger tangensvärdet om sambandet mellan sinus och cosinus? Vilka tecken har de i tredje kvadranten?

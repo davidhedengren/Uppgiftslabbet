@@ -2443,4 +2443,542 @@ Uppgiftstexterna och svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade. `mangdtraning-omraden` passerar nu, eftersom en annan session har rättat Fy1-felen. Testet är därför struket ur listan över kända fel.
 
-Nästa: `potensekvationer` 2.1806–2.1837.
+Nästa: `potensekvationer` 2.1806–2.1837, se nedan.
+
+## `potensekvationer`, sista delen: 2.1806–2.1837
+
+Den här delen omfattar 15 uppgifter från påfyllnaden 2026-12-09 (`tools/bygg-fas5-ma2-potensekvationer-d-2026-12-22.py`).
+
+Vad som ändrades:
+- Lösningarna stod på en rad med \quad. Nu står de på var sin rad med ”eller” emellan.
+- Aligned och ⇒ är ersatta av en räkning per rad.
+- Rubriken ”Jämn exponent” anger nu vilken bas det gäller, till exempel \((x+1)^2=36\) ger \(x+1=\pm\sqrt{36}\).
+- Pq-stegen i 2.1836 och 2.1837 har p och q utskrivna. ”pq-formeln” står kvar med liten bokstav, som testet `ma2-potensekvationer` kräver.
+
+Uppgiftstexterna, ledtrådarna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Området är klart: 49 av 77 uppgifter är omskrivna. Ett områdestest kräver en rubrik med matematik i alla 77 och förbjuder ⇒, aligned och ”Kontroll”.
+
+Nästa: `potensfunktioner`, se nedan.
+
+## `potensfunktioner`, första delen: 2.243–2.358
+
+Området har 69 uppgifter. Av dem behöver 41 arbete.
+
+Den här delen omfattar 12 uppgifter (`tools/bygg-fas5-ma2-potensfunktioner-a-2026-12-22.py`).
+
+Vad som ändrades:
+- Facit bestod av stycken eller av steg med ⇒ och \quad. Nu skriver rubrikerna ut sambandet som används: \(x=1\) ger \(a\) direkt, kvoten mellan två punkter tar bort \(a\), och om \(x\) multipliceras med \(k\) multipliceras \(y\) med \(k^n\).
+- Svarsraden i 2.357 anger nu båda procentsatserna.
+- 2.358 säger nu ”Alices påstående”, inte ”Elevens”.
+- Sex ledtrådar har fått \(x\) och \(y\) i matematikläge.
+
+Uppgiftstexterna och svaren är oförändrade. 2.346 och 2.353 har samma punkter men olika formuleringar. Ingen av dem är borttagen.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `potensfunktioner` 2.462–2.1182, se nedan.
+
+## `potensfunktioner`, andra delen: 2.462–2.1182
+
+Den här delen omfattar 15 uppgifter (`tools/bygg-fas5-ma2-potensfunktioner-b-2026-12-22.py`).
+
+Vad som ändrades:
+- ⇒, \quad och ”alltså” är borta. Allmänna rubriker som ”Sätt in x-värdet i funktionsuttrycket” har bytts mot rubriker med uttrycket, till exempel ”Sätt in \(x=3\) i \(f(x)=2x^3\)”.
+- A-uppgifterna 2.737 (vilopuls) och 2.758 (Kleibers lag) hade hela lösningen i en lång rad. Nu har de delsteg. 2.737 anger att massan omvandlas till gram och varför exponenten \(-4\) används i b.
+- Ledtrådarna har fått \(x\), \(y\), \(a\), \(C\) och \(s\) i matematikläge, även i delkorten. Ledtrådar som testet `ma2-potensfunktioner` (2026-12-09) har godkänt står kvar.
+
+Uppgiftstexterna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `potensfunktioner` 2.1715–2.1740, se nedan.
+
+## `potensfunktioner`, sista delen: 2.1715–2.1740
+
+Den här delen omfattar 14 uppgifter från påfyllnaden 2026-12-09 (`tools/bygg-fas5-ma2-potensfunktioner-c-2026-12-22.py`).
+
+Vad som ändrades:
+- aligned, ⇒ och \quad är ersatta av en räkning per rad.
+- Rubrikerna ”Kontroll”, ”Slutsats”, ”Beräkna” och ”Några värden” säger nu vad som prövas, till exempel ”Pröva \((9,\ 15)\) i \(y=5x^{0{,}5}\)”.
+- 2.1734 och 2.1736 förklarar varför båda leden upphöjs till det inverterade talet.
+- 2.1727 visar varför svaret ligger mellan 3 och 4.
+
+Uppgiftstexterna, ledtrådarna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Området är klart: 41 av 69 uppgifter är omskrivna. Ett områdestest kräver en rubrik med matematik i alla 69 och förbjuder ⇒, aligned, \quad och ”alltså”.
+
+Nästa: `exponentialfunktioner`, se nedan.
+
+## `exponentialfunktioner`, första delen: 2.11–2.458
+
+Området har 72 uppgifter. Av dem behöver 49 arbete.
+
+Den här delen omfattar 12 uppgifter (`tools/bygg-fas5-ma2-exponentialfunktioner-a-2026-12-22.py`).
+
+Vad som ändrades:
+- De äldsta korten hade facit utan rubriker, ibland med en lös formel mitt i texten. De hade också ⇒ och ”ungefär”.
+- Nu står startvärdet och förändringsfaktorn i rubrikerna: \(f(0)=C\), en ökning med 18 % ger \(1{,}18\), och tre tidssteg mellan mätningarna ger \(a^3\).
+- 2.66 a hade bara en svarsrad och har nu fått ett facit.
+- Åtta delkort i 2.11, 2.36, 2.66 och 2.76 saknade ledtråd och har fått en egen.
+- 2.91 är uppdelad i a och b med beviset steg för steg.
+
+Uppgiftstexterna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn är oförändrad.
+
+`tools/kvalitetsrapport-2026-11-27b.test.js` faller nu på en figuretikett i Fy2 3.443 (`uppgifter2.js`). Den ändrades uppströms av en annan session, så felet beror inte på Ma2-banken. Testet ligger därför i listan över fel som fanns före ändringen.
+
+Nästa: `exponentialfunktioner` 2.459–2.1116, se nedan.
+
+## `exponentialfunktioner`, andra delen: 2.459–2.1116
+
+Den här delen omfattar 18 uppgifter (`tools/bygg-fas5-ma2-exponentialfunktioner-b-2026-12-22.py`).
+
+Vad som ändrades:
+- ⇒, \iff och \quad är borta, och så är ”Ungefär”, ”Dessutom” och ”Avrunda”.
+- Allmänna rubriker som ”Sätt in x-värdet i funktionsuttrycket” och ”Översätt förändringsfaktorn till procent” har bytts mot rubriker med talen.
+- 2.549 och 2.605 saknade rubriker. Delkorten i 2.549 saknade dessutom facit och ledtråd. Nu har de båda.
+- A-uppgiften 2.618 löser \(a^2-a-6=0\) med pq-formeln i stället för faktorisering och prövar svaret i villkoret.
+
+Uppgiftstexterna, huvudledtrådarna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `exponentialfunktioner` 2.768 och 2.1550–2.1581, se nedan.
+
+## `exponentialfunktioner`, sista delen: 2.768, 2.1108, 2.1117 och 2.1550–2.1581
+
+Den här delen omfattar 21 uppgifter (`tools/bygg-fas5-ma2-exponentialfunktioner-c-2026-12-22.py`).
+
+Vad som ändrades:
+- Allmänna rubriker som ”Tolka”, ”Kontroll”, ”Svar” och ”Pröva heltal” säger nu vad tolkningen eller prövningen gäller, till exempel ”Faktorn \(1{,}12\) betyder 112 % av förra årets pris” och ”Pröva \(n=9\) och \(n=10\)”.
+- aligned, ⇒ och \quad är ersatta av en räkning per rad.
+- A-uppgiften 2.768 (granarna) har steg per del. I c prövas först hela år, \(h(13)\approx2{,}61\) och \(h(14)\approx3{,}04\), och sedan löses ekvationen med lg.
+- 2.1108 och 2.1117 hade ”Ungefär” i svarsraden. Områdestestet hittade dem, eftersom inventeringen bara letade efter litet u.
+
+Uppgiftstexterna, ledtrådarna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Området är klart: 51 av 72 uppgifter är omskrivna. Ett områdestest kräver en rubrik med matematik i alla 72 och förbjuder ⇒, aligned, \quad, ”alltså” och ”ungefär”.
+
+Nästa: `exponentialgraf`, se nedan.
+
+## Fyra ord i områden som redan är klara
+
+Inventeringsskriptet letade bara efter ”ungefär” och ”dessutom” med liten bokstav. När det skärptes hittades fyra förekomster i facit som redan var genomgångna:
+- 2.1132 och 2.1137 hade ”ungefär” i svarsraden.
+- 2.1152 hade ”Ungefär” i svarsraden.
+- 1.345 hade ”Dessutom” i prövningen.
+
+Orden är bytta mot ”cirka” och ”Siffrorna stämmer också” (`tools/fas5-ma2-cirka-2026-12-22.py`). Inget annat är ändrat. Ett test kontrollerar de fyra uppgifterna.
+
+Nästa: `exponentialgraf`, se nedan.
+
+## `exponentialgraf`, första delen: 2.12–2.366
+
+Området har 81 uppgifter. Av dem behöver cirka 51 arbete.
+
+Den här delen omfattar 14 uppgifter (`tools/bygg-fas5-ma2-exponentialgraf-a-2026-12-22.py`).
+
+Vad som ändrades:
+- Grafkorten hade facit utan rubriker och lösa formler som ”\[y=1\].” mitt i texten. De hade också ”Elevens modell” om Saga och ”Dessutom” och ”Alltså”.
+- Nu säger rubrikerna vad som läses av i grafen, till exempel \(y\)-värdet där \(x=0\) eller om grafen stiger, och vilket samband som används, till exempel \(a\gt1\) ger en växande graf.
+- Sju delkort i 2.12, 2.248 och 2.365 saknade ledtråd och har fått en egen.
+- Figuren i facit i 2.366 står kvar.
+
+Uppgiftstexterna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `exponentialgraf` 2.493–2.784, se nedan.
+
+## `exponentialgraf`, andra delen: 2.493–2.784
+
+Den här delen omfattar 13 uppgifter (`tools/bygg-fas5-ma2-exponentialgraf-b-2026-12-22.py`).
+
+Vad som ändrades:
+- Allmänna rubriker utan matematik som ”Beräkna potensen vid x = 0” är borta, liksom stycken utan rubriker, ”alltså”, ”ungefär” och \Leftrightarrow.
+- Nu säger rubrikerna vad som läses av i grafen, till exempel fördubblingstiden 4 timmar, halveringstiden 3 timmar eller skärningen vid \(x\approx2{,}9\), eller vilket samband som används.
+- A-uppgiften 2.751 har ett steg för varje graf, ett steg för ekvationen \(6^x=12\) och ett för lösningen med lg.
+
+Uppgiftstexterna och svaren är oförändrade. I 2.496 visar dumpskriptet texten utan listtaggar, men uppgiften har en korrekt `<ol>` och lämnades orörd.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `exponentialgraf` 2.1195–2.1228, se nedan.
+
+## `exponentialgraf`, tredje delen: 2.1195–2.1228
+
+Den här delen omfattar 14 uppgifter (`tools/bygg-fas5-ma2-exponentialgraf-c-2026-12-22.py`).
+
+Vad som ändrades:
+- Rubriker utan matematik, ⇒, \quad och gathered-block med flera räkningar är ersatta av en räkning per rad.
+- Rubrikerna säger nu vad som prövas, till exempel ”Pröva \(x=12\): Elsa har fortfarande mer” och \(f(10)\lt10\,000\lt f(11)\).
+- 2.1228 har ”Cirka” i svaret.
+- Ledtrådarna i 2.1195, 2.1197 och 2.1227 har fått matematikläge, och i 2.1203 och 2.1224 är ”ungefär” borta.
+
+Uppgiftstexterna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `exponentialgraf` 2.1914–2.1932, se nedan.
+
+## `exponentialgraf`, sista delen: 2.1914–2.1932
+
+Den här delen omfattar 10 uppgifter från påfyllnaden 2026-12-10 (`tools/bygg-fas5-ma2-exponentialgraf-d-2026-12-22.py`).
+
+Vad som ändrades:
+- aligned och \quad är ersatta av en räkning per rad.
+- Rubriker som ”Läs av”, ”Formeln”, ”Jämför” och ”Kontroll” säger nu vad som läses av eller prövas, till exempel ”Pröva \(x=16\) och \(x=17\) mot 10 000”.
+
+Uppgiftstexterna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Området är klart: 51 av 81 uppgifter är omskrivna. Ett områdestest kräver en rubrik med matematik i alla 81 och förbjuder ⇒, ⇔, aligned, gathered, \quad, ”alltså”, ”ungefär” och ”dessutom”.
+
+Nästa: `jamfora_exponential_potens`, se nedan.
+
+## `jamfora_exponential_potens`, första delen: 2.27–2.380
+
+Området har 73 uppgifter, och cirka 51 av dem behöver arbete. Den här delen omfattar 12 av de äldsta korten
+(`tools/bygg-fas5-ma2-jamfora-exp-pot-a-2026-12-22.py`).
+
+Vad som ändrades:
+- De hade facit utan rubriker, lösa formler som ”\[t=5\]:” mitt i en mening, ”alltså”, ”ungefär” och ”eleven” om Ali.
+- Nu säger rubrikerna vilket värde som prövas, till exempel ”Pröva \(x=13\)” och ”För stora \(x\) vinner \(2^x\)”.
+- 2.203 och 2.204 visar de prövade heltalen med värden (\(A(27)=10\,935\), \(B(27)\approx11\,921\); \(f(14)=784\), \(g(14)\approx876\)).
+- Delkorten i 2.68, 2.202 och 2.232 har fått eget facit med rubrik och egen ledtråd.
+- I 2.201 stod funktionerna i uppgiftstexten på en rad med \qquad, som blev för bred på mobil. Nu står de i löptext.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `jamfora_exponential_potens` 2.444–2.803, se nedan.
+
+## `jamfora_exponential_potens`, andra delen: 2.444–2.803
+
+Den här delen omfattar 14 uppgifter (`tools/bygg-fas5-ma2-jamfora-exp-pot-b-2026-12-22.py`).
+
+Före ändringen hade facit:
+- ⇒ och \quad
+- x³ och 3ˣ som vanlig text
+- ”Avrunda” i rubriker
+- ”alltså” och ”därför” i svarsraderna
+- korta stycken utan rubriker i 2.798–2.803
+
+Nu har varje uppgift numrerade steg, och rubrikerna säger vad som prövas eller visas:
+- 2.511 visar \(P(27)\), \(E(27)\), \(P(28)\) och \(E(28)\) med uträkning.
+- 2.512 räknar faktorn \((101/100)^4\approx1{,}04\), som ledtråden pekar mot.
+- 2.801 godtar i svaret varje funktion \(Cx^2\).
+
+Ledtrådarna i 2.444b, 2.445a och 2.511 har fått matematik. Uppgiftstexterna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `jamfora_exponential_potens` 2.1183–2.1193, se nedan.
+
+## `jamfora_exponential_potens`, tredje delen: 2.1183–2.1193
+
+Den här delen omfattar 9 korta kort (`tools/bygg-fas5-ma2-jamfora-exp-pot-c-2026-12-22.py`).
+
+Före ändringen upprepades rubriken ordagrant i texten under, flera rubriker saknade matematik och några facit hade ⇒.
+
+Nu gäller:
+- Kännetecknet står i rubriken med matematik, till exempel ”I \(2x^5\) står \(x\) i basen och exponenten 5 är fast”.
+- Flervalen förklarar varför de andra alternativen inte passar.
+- 2.1188 visar \(f(200)=4\cdot10^6\) och \(g(200)\approx1{,}9\cdot10^8\), som ledtråden pekar mot.
+- Ledtrådarna i 2.1184, 2.1187 och 2.1193 har fått matematik.
+
+Uppgiftstexterna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `jamfora_exponential_potens` 2.1619–2.1645, se nedan.
+
+## `jamfora_exponential_potens`, sista delen: 2.1619–2.1645
+
+Den här delen omfattar 16 uppgifter från påfyllnaden 2026-12 (`tools/bygg-fas5-ma2-jamfora-exp-pot-d-2026-12-22.py`).
+
+Före ändringen hade de allmänna rubriker (”Slutsats”, ”Tolka”, ”Svar”, ”Läs av i figuren”, ”Differensen”), aligned-block, ⇒ och \quad.
+
+Nu gäller:
+- En räkning per rad.
+- Rubrikerna säger vad steget visar, till exempel ”Konto B har olika kvoter: inte exponentiell” och ”\(n=25\) uppfyller olikheten, \(n=26\) gör det inte”.
+- Tabellerna i facit för 2.1635, 2.1636, 2.1641 och 2.1645 var för breda på mobil, så att sista kolumnen klipptes. Det var ett fel från påfyllnaden. De står nu lodrätt med tre kolumner och samma värden, som är omräknade.
+
+Uppgiftstexterna, ledtrådarna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Området är klart: 51 av 73 uppgifter är omskrivna. Ett områdestest kräver en rubrik med matematik i alla 73 och förbjuder ⇒, ⇔, aligned, gathered, \quad, ”alltså”, ”ungefär” och ”dessutom”.
+
+Nästa: `logaritmbegreppet`, se nedan.
+
+## `logaritmbegreppet`, första delen: 2.13–2.500
+
+Området har 74 uppgifter, och cirka 51 av dem behöver arbete. Den här delen omfattar 16 korta kort på nivå 1–2
+(`tools/bygg-fas5-ma2-logaritmbegreppet-a-2026-12-22.py`).
+
+Före ändringen hade nästan alla samma rubrik, ”Tiologaritmen: \(\lg a=b\) betyder \(10^b=a\)”, och en rad med
+⇒ eller ⇔ och \quad.
+
+Nu gäller:
+- Rubriken säger vad som görs med just det talet, till exempel ”Flytta decimaltecknet fyra steg: \(0{,}0001=10^{-4}\)”.
+- Varje räkning står på en egen rad.
+- Delkorten i 2.183 och 2.213 har fått eget facit och egen ledtråd.
+- 2.214 och 2.498 har fått numrerade steg.
+- Ledtråden i 2.53 har inte längre \iff.
+
+Uppgiftstexterna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `logaritmbegreppet` 2.534–2.764, se nedan.
+
+## `logaritmbegreppet`, andra delen: 2.534–2.764
+
+Den här delen omfattar 11 uppgifter (`tools/bygg-fas5-ma2-logaritmbegreppet-b-2026-12-22.py`).
+
+Vad som ändrades:
+- De fyra korta korten 2.534–2.603 har fått rubriker för just det talet i stället för mallrubriken.
+- De längre uppgifterna (2.714–2.764) hade löptext utan rubriker och ”Ungefär” i svaret. Nu har de numrerade steg, till exempel ”Intensiteterna adderas: \(I=1100I_0\)” och ”\(\lg2^{50}=50\lg2\)”.
+- 2.739 löste andragradsekvationen i \(u\) genom faktorisering. Nu används pq-formeln: \(u=3{,}5\pm1{,}5\).
+- 2.738 och 2.754 har delade facit (a och b).
+- Delkorten i 2.714 har fått rubriker.
+
+Uppgiftstexterna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `logaritmbegreppet` 2.1097–2.1107, se nedan.
+
+## `logaritmbegreppet`, tredje delen: 2.1097–2.1107
+
+Den här delen omfattar 8 uppgifter från påfyllnaden 2026-11 (`tools/bygg-fas5-ma2-logaritmbegreppet-c-2026-12-22.py`).
+
+Vad som ändrades:
+- ⇒, ⇔ och \quad är borta, och varje räkning står på en egen rad.
+- Rubrikerna har formeln eller talet, till exempel ”Potenslagen \(10^a\cdot10^b=10^{a+b}\)” och ”\(\mathrm{pH}=3{,}2\) ger \(\lg[\mathrm H^+]=-3{,}2\)”.
+- 2.1097 har fått en rimlighetskontroll.
+- 2.1105 har ”Cirka” i svaret.
+
+Uppgiftstexterna, ledtrådarna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `logaritmbegreppet` 2.1681–2.1708, se nedan.
+
+## `logaritmbegreppet`, sista delen: 2.1681–2.1708
+
+Den här delen omfattar 16 uppgifter från påfyllnaden 2026-12-09 (`tools/bygg-fas5-ma2-logaritmbegreppet-d-2026-12-22.py`).
+
+Före ändringen:
+- Rubriken ”Definitionen: \(\lg a=x\) betyder att \(10^x=a\)” upprepades i nästan varje facit.
+- Raderna hade ⇔ eller ⇒ och \quad, och några facit hade aligned-block.
+- Flera rubriker var allmänna (”Tolka”, ”Kvoten”, ”Rimlighet”, ”Beräkna med räknaren”).
+
+Nu gäller:
+- Rubriken säger vad som görs med just det talet, till exempel ”\(\lg x=5\): 10 upphöjt till 5 ger \(x\)” och ”31 maskiner räcker inte, 32 gör det”.
+- Varje räkning står på en egen rad.
+- 2.1708 har ”eller” mellan lösningarna.
+
+Uppgiftstexterna, ledtrådarna och svaren är oförändrade, och testet från 2026-12-09 gäller fortfarande.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Området är klart: 51 av 74 uppgifter är omskrivna. Ett områdestest kräver en rubrik med matematik i alla 74 och förbjuder ⇒, ⇔, \iff, aligned, gathered, \quad, ”alltså”, ”ungefär” och ”dessutom”.
+
+Nästa: `logaritmlagar`, se nedan.
+
+## `logaritmlagar`, första delen: 2.26–2.529
+
+Området har 85 uppgifter. Cirka 56 av dem behöver arbete. Den här delen omfattar 16 av de äldsta korten (`tools/bygg-fas5-ma2-logaritmlagar-a-2026-12-22.py`).
+
+Fel och brister som rättades:
+- Facit saknade rubriker och hade lösa formler mitt i meningar.
+- 2.54 och 2.467 skrev lagen två gånger med olika bokstäver.
+- 2.67 hade svarsraden ”et är 2.”.
+- 2.281 och 2.529 slutade före sista steget.
+- 2.218 löste andragradsekvationen genom faktorisering. Den använder nu pq-formeln.
+
+Vad som ändrades:
+- Rubriken namnger nu lagen, till exempel ”Produktlagen \(\lg a+\lg b=\lg(ab)\)”.
+- Ledtrådarna i 2.54, 2.467, 2.469 och 2.470 har matematiken i matematikläge.
+- I 2.468 är ”Endast svar krävs.” borttaget ur uppgiftstexten, enligt ”Rena uppgifter”.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `logaritmlagar` 2.616–2.649, se nedan.
+
+## `logaritmlagar`, andra delen: 2.616–2.641
+
+Den här delen omfattar 14 svåra uppgifter på nivå 3–5 (`tools/bygg-fas5-ma2-logaritmlagar-b-2026-12-22.py`).
+
+Före ändringen hade facit:
+- löptext utan rubriker och en ”Idé” i fetstil
+- ⇔ i långa rader och ”alltså”
+- tre olika sätt att lösa andragradsekvationer: faktorisering i 2.640, en kvadrat i 2.634 och kvadratkomplettering i 2.637
+
+Nu gäller:
+- Alla andragradsekvationer löses med pq-formeln.
+- Varje facit har numrerade steg. Rubriken namnger lagen eller villkoret, till exempel ”Definitionsvillkor: \(x\gt3\)” och ”Ett tal med \(n\) siffror: \(n-1\le\lg N\lt n\)”.
+- Uppgifterna med flera delar utan delkort (2.616, 2.617, 2.621, 2.626) har delade facit.
+- I 2.638 och 2.639 stod ekvationen i uppgiftstexten som en fristående formel som blev för bred på mobil. Den står nu i löptext.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `logaritmlagar` 2.642–2.698 och 6.06, se nedan.
+
+## `logaritmlagar`, tredje delen: 2.642–2.698 och 6.06
+
+Den här delen omfattar 11 uppgifter (`tools/bygg-fas5-ma2-logaritmlagar-c-2026-12-22.py`).
+
+Vad som ändrades:
+- Ekvationerna på nivå 3 (2.642–2.649) hade löptext med ”Därför”, ”Alltså” och ⇔ mellan korta rader. Nu har de numrerade steg, med definitionsvillkoret först och lagen i rubriken, till exempel ”Skriv 1 som \(\lg10\)”.
+- 2.643 och 2.646 löste andragradsekvationen genom faktorisering. Nu används pq-formeln.
+- 2.693 har delat facit.
+- 2.698 och 6.06 har fått rubriker med matematik.
+
+Uppgiftstexterna, ledtrådarna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `logaritmlagar` 2.1302–2.1325, se nedan.
+
+## `logaritmlagar`, sista delen: 2.1302–2.1325
+
+Påfyllnaden från 2026-12-07 omfattar 15 uppgifter (`tools/bygg-fas5-ma2-logaritmlagar-d-2026-12-22.py`).
+
+Vad som ändrades:
+- Facit hade räkningar i aligned-block och \quad mellan pq-formelns rötter. Nu står en räkning per rad.
+- Rubrikerna ”Talen innanför är lika” saknade matematik. Nu har de likheten, till exempel ”\(\lg(4x)=\lg20\) ger \(4x=20\)”.
+- Ledtråden i 2.1308 har \(x^2\) och \(\lg x\) i matematikläge.
+
+Uppgiftstexterna och svaren är oförändrade.
+
+Området `logaritmlagar` är klart: 85 uppgifter, varav 56 omskrivna. Ett områdestest kontrollerar alla 85:
+- inga ⇒, ⇔, aligned eller quad
+- inga ”alltså”, ”ungefär” eller ”dessutom”
+- matematik i minst en rubrik
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `exponentialekvationer`, se nedan.
+
+## `exponentialekvationer`, första delen: 2.14–2.279
+
+Området har 67 uppgifter. Bara 4 av dem var redan i ordning. Den första delen omfattar 15 uppgifter (`tools/bygg-fas5-ma2-exponentialekvationer-a-2026-12-22.py`).
+
+Före ändringen:
+- Facit var korta stycken med en NLös-rad, eller en ⇒-kedja under en allmän rubrik.
+- Ledtrådarna i 2.221 och 2.223 föreslog digitala verktyg, fast uppgifterna bara tillåter miniräknare.
+
+Efter ändringen:
+- Varje facit isolerar potensen och logaritmerar sedan. Rubriken visar \(\lg a^x=x\lg a\).
+- Där GeoGebra är tillåtet står NLös som ett sista steg.
+- Uppgifterna på nivå 1 skriver båda leden som potenser med samma bas.
+- 2.95 och 2.15 prövar heltalen eller tiderna på var sin sida om lösningen.
+- I 2.77 och 2.117 är ”Endast svar krävs” borttaget ur uppgiftstexten.
+- I 2.261 är ”Avrunda först nu …” borttaget ur delfacit.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Hela Ma2-sviten är oförändrad. Validatorn har en varning mindre (168 → 167).
+
+Nästa: `exponentialekvationer` 2.378–2.665, se nedan.
+
+## `exponentialekvationer`, andra delen: 2.378–2.622
+
+Den här delen omfattar 16 uppgifter (`tools/bygg-fas5-ma2-exponentialekvationer-b-2026-12-22.py`). Mönstret är detsamma som i första delen.
+
+Ändringar:
+- Uppgifterna på nivå 1–2 med heltalssvar skriver båda leden med samma bas, utan ⇒-kedja.
+- Ekvationerna med potenser i båda leden (2.440, 2.508, 2.510 och 2.622 b) samlar potenserna till en kvot \(\left(\frac{a}{b}\right)^x\). Rubriken säger det.
+- 2.510 prövar hela år på var sin sida om skärningen.
+- Kaffeuppgiften 2.622 har ett delat facit utan ”Idé” och ⇔. De två modellerna står på var sin rad i uppgiftstexten, eftersom raden med \qquad blev för bred på mobil.
+- Ledtrådarna i 2.379 och 2.441 talade om ”digitalt verktyg” och avrundning. Nu säger de vad man gör först.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `exponentialekvationer` 2.650–2.715, se nedan.
+
+## `exponentialekvationer`, tredje delen: 2.650–2.665
+
+Den här delen omfattar 14 svåra uppgifter på nivå 3–5 (`tools/bygg-fas5-ma2-exponentialekvationer-c-2026-12-22.py`).
+
+Före ändringen var facit löptext med ”Alltså”, ”ungefär” och ⇒. De fyra ekvationerna som blir andragradsekvationer i \(u=2^x\) eller \(u=3^x\) (2.650, 2.654, 2.655 och 2.657) löstes genom faktorisering.
+
+Nu gäller:
+- Andragradsekvationerna löses med pq-formeln. I 2.655 delas ekvationen först med 3, så att den står i normalform.
+- Den negativa roten förkastas med motiveringen att en potens alltid är positiv.
+- Rubrikerna säger vad som görs, till exempel ”Sätt \(u=3^x\), där \(u\gt0\)” och ”Kvoten tar bort \(C\)”.
+
+Uppgiftstexterna, ledtrådarna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `exponentialekvationer` 2.699–2.715, 6.05 och 2.1238–2.1249, se nedan.
+
+## `exponentialekvationer`, sista delen: 2.699–2.715, 6.05 och 2.1238–2.1249
+
+Den här delen omfattar 18 uppgifter (`tools/bygg-fas5-ma2-exponentialekvationer-d-2026-12-22.py`).
+
+2.699–2.715 och 6.05 är omskrivna:
+- 2.713 b löser \(u^2+4u-48=0\) med pq-formeln.
+- 2.712 visar att olikhetstecknet vänds när man delar med \(\lg0{,}81\), och ”Eleven” är borttaget.
+- 2.705 visar hur \(0{,}72^t\) bryts ut ur summan av doserna.
+- 2.702, 2.712 och 2.715 prövar heltalen på var sin sida om lösningen, eller visar att svaret är rimligt.
+
+Påfyllnaden 2.1238–2.1249 har redan goda facit med figurer och är bara rättad riktat:
+- aligned-, ⇒- och quad-rader är delade till en räkning per rad
+- ”Kontroll” heter nu ”Pröva …” med värdet
+
+Uppgiftstexterna och svaren är oförändrade.
+
+Området `exponentialekvationer` är klart: 67 uppgifter, varav 63 omskrivna. Ett områdestest kontrollerar alla 67 uppgifter:
+- inga ⇒, ⇔, aligned eller quad
+- inga ”alltså”, ”ungefär” eller ”dessutom”
+- inga allmänna rubriker
+- matematik i minst en rubrik
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `regressionsanalys_olika_modeller`, se nedan.
+
+## `regressionsanalys_olika_modeller`, första delen: 2.17–2.119
+
+Området har 87 uppgifter, varav 22 redan var i ordning. Den första delen omfattar 12 uppgifter, mest resonemang (`tools/bygg-fas5-ma2-regression-modeller-a-2026-12-22.py`).
+
+Före ändringen:
+- Facit var stycken utan rubriker, och svarsraden svarade ofta inte på frågan.
+- Ordet extrapolation stod i ledtrådarna till 2.17 och 2.119 och i facit till 2.72.
+
+Ändringar:
+- Varje rubrik är nu en tanke i resonemanget, och svarsraden svarar på frågan.
+- Ordet extrapolation är ersatt med ”långt utanför mätintervallet”.
+- 2.39 och 2.100 jämför modellerna i en lodrät tabell.
+- 2.92 har delat facit.
+- I 2.28 står ”nästan lika väl” i stället för ”ungefär lika väl”.
+
+Regressionerna är kontrollräknade:
+- 2.79: \(20{,}0\cdot1{,}20^t\)
+- 2.92: \(50\cdot1{,}5^x\)
+- 2.100: \(4{,}07x-1{,}49\) och \(2{,}71\cdot1{,}50^x\)
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `regressionsanalys_olika_modeller` 2.240–2.374.

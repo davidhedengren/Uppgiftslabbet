@@ -41,7 +41,7 @@ const facit = {
   "3.570": "Lodrätt uppåt",
   "3.572": "59 mN åt väster",
   "3.573": "0,10 mN uppåt",
-  "3.574": "Kraften på PQ går ut ur papperet och kraften på RS in i papperet. Nettokraften är noll.",
+  "3.574": "Kraften på PQ går ut ur pappret och kraften på RS in i pappret. Nettokraften är noll.",
   "3.579": "6,0 mN uppåt",
   "3.580": "Den ökar med 2,0 g",
   "3.581": "140°",

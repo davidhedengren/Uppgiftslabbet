@@ -1,0 +1,12 @@
+## 2.285
+? Vad händer med exponenten och koefficienten i varje term? Vad är derivatan av \(-3x\)?
+## 2.290
+? Vad är derivatan av varje term för sig? Vad blir det av konstanten?
+## 2.291
+? Vad händer med exponenten och koefficienten i varje term? Vad är derivatan av \(-x\)?
+## 2.295
+? Hur skrivs den andra termen som en potens? Vilket tecken får dess derivata?
+## 2.299
+? Hur skrivs bråket som en potens? Blir exponenten större eller mindre när du deriverar?
+## 2.300
+? Hur skrivs bråket som en potens? Vad händer med en negativ exponent när du deriverar?

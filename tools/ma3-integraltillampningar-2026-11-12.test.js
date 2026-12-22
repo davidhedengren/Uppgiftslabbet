@@ -20,6 +20,6 @@ test('3.24: enheten ml ligger i svarEnhet, inte i uttrycket',()=>{
 
 test('Graf utan siffror på hastighetsaxeln: värdena står i frågan',()=>{
  assert.match(q('3.248').t,/högsta hastigheten är 6 m\/s/);
- assert.match(q('3.260').t,/2 vid start, 5 vid \\\(t=3\\\) och 2 vid \\\(t=6\\\)/);
+ assert.match(q('3.260').t,/2 m\/s vid start, 5 m\/s efter 3 sekunder och 2 m\/s efter 6 sekunder/);
  assert.equal(2*6/2+3*6+2*6/2,30);assert.equal(2*(2+5)/2*3/6,3.5);
 });
