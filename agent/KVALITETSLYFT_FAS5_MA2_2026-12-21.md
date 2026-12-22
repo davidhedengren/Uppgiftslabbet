@@ -4203,4 +4203,26 @@ Här står `id` inte först i uppgiftsobjekten. `span` i `fas5_hjalp.py` letar n
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
 
-Nästa: `vvs_fastighetsprogrammet` 5.90–5.182.
+Nästa: `vvs_fastighetsprogrammet` 5.90–5.182, se nedan.
+
+## `vvs_fastighetsprogrammet`, andra delen: 5.90–5.182 (området klart)
+
+21 uppgifter (`tools/bygg-fas5-ma2-vvs-b-2026-12-22.py`).
+
+- Andragradsekvationerna i 5.91, 5.101 och 5.164 löses med pq-formeln.
+- Maxvärden hittas med symmetrilinjen.
+- Exponentialekvationerna i 5.95 och 5.182 löses grafiskt i GeoGebra.
+- 5.181:
+  - Regressionen görs med RegLin i GeoGebra.
+  - Handkontrollen med summor är borttagen, eftersom summaformeln inte hör till Ma2.
+  - Ordet extrapolation är borttaget.
+- 5.162 saknade lösning och har fått en.
+- I 5.95 är det interna ”På nivå 2a …” borttaget.
+
+Svaren är kontrollräknade och oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Därmed har alla programområden i kapitel 5 gått igenom fas 5.
+
+Nästa: kontrollera kvarvarande Ma2-områden med tomma rubriker.

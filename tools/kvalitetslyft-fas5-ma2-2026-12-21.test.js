@@ -3073,3 +3073,20 @@ test('VVS och fastighet (5.69–5.89): steglistor, sammanhängande facit och ing
   assert.match(id('5.82').s, /pq-formeln/);
   assert.match(id('5.79').s, /7\{,\}04/);
 });
+
+test('VVS och fastighet (5.90–5.182): steglistor, pq-formeln och regression utan summor', () => {
+  const ids = ['5.90', '5.91', '5.92', '5.95', '5.96', '5.97', '5.98', '5.99', '5.100', '5.101', '5.102', '5.161', '5.162',
+    '5.164', '5.181', '5.182'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, q.alternativ, q.spelDelar]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|\\\\sum|\\\\boxed|aligned|gathered|alltså|[Uu]ngefär|[Dd]essutom|\bCa\b|[Ee]xtrapol/, x);
+    assert.doesNotMatch(q.s, /facit-rubrik">—</, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.t, /qquad/, x);
+    if (!/<p>(?:<strong>)?a\)/.test(q.t)) assert.doesNotMatch(q.s, /facit-mark/, x);
+  }
+  assert.match(id('5.181').s, /RegLin/);
+  assert.match(id('5.101').s, /pq-formeln/);
+  assert.doesNotMatch(id('5.95').s, /nivå 2a/);
+});
