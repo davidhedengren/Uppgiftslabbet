@@ -1803,3 +1803,18 @@ test('logaritmbegreppet (2.1681–2.1708) och hela området: ingen upprepad defi
     assert.doesNotMatch(s, /\\Rightarrow|\\Leftrightarrow|\\iff|aligned|gathered|\\q?quad|[Aa]lltså|[Uu]ngefär|[Dd]essutom/, q.id);
   }
 });
+
+test('logaritmlagar (2.26–2.529): lagen namngiven i rubriken, pq-formeln i 2.218, hela svarsrader', () => {
+  for (const x of ['2.26', '2.54', '2.67', '2.109', '2.217', '2.218', '2.220', '2.241', '2.250', '2.263', '2.281', '2.467', '2.468',
+    '2.469', '2.470', '2.529']) {
+    const q = id(x);
+    assert.equal(q.omr, 'logaritmlagar', x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s + q.ledtrad, /\\Rightarrow|\\q?quad|[Aa]lltså|[Uu]ngefär|lg a − lg b|lg\(\(x−1\)/, x);
+  }
+  assert.match(id('2.218').s, /pq-formeln/);
+  assert.doesNotMatch(id('2.218').s, /\(x-10\)\(x\+4\)/);
+  assert.doesNotMatch(id('2.67').s, />et är 2/);
+  assert.doesNotMatch(id('2.468').t, /Endast svar/);
+});

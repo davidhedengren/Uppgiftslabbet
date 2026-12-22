@@ -2796,4 +2796,26 @@ Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten �
 
 Området är klart: 51 av 74 uppgifter är omskrivna. Ett områdestest kräver en rubrik med matematik i alla 74 och förbjuder ⇒, ⇔, \iff, aligned, gathered, \quad, ”alltså”, ”ungefär” och ”dessutom”.
 
-Nästa: `logaritmlagar`.
+Nästa: `logaritmlagar`, se nedan.
+
+## `logaritmlagar`, första delen: 2.26–2.529
+
+Området har 85 uppgifter. Cirka 56 av dem behöver arbete. Den här delen omfattar 16 av de äldsta korten (`tools/bygg-fas5-ma2-logaritmlagar-a-2026-12-22.py`).
+
+Fel och brister som rättades:
+- Facit saknade rubriker och hade lösa formler mitt i meningar.
+- 2.54 och 2.467 skrev lagen två gånger med olika bokstäver.
+- 2.67 hade svarsraden ”et är 2.”.
+- 2.281 och 2.529 slutade före sista steget.
+- 2.218 löste andragradsekvationen genom faktorisering. Den använder nu pq-formeln.
+
+Vad som ändrades:
+- Rubriken namnger nu lagen, till exempel ”Produktlagen \(\lg a+\lg b=\lg(ab)\)”.
+- Ledtrådarna i 2.54, 2.467, 2.469 och 2.470 har matematiken i matematikläge.
+- I 2.468 är ”Endast svar krävs.” borttaget ur uppgiftstexten, enligt ”Rena uppgifter”.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `logaritmlagar` 2.616–2.649.
