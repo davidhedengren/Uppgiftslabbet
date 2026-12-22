@@ -1078,3 +1078,15 @@ test('andragradsekvationer_tillampningar (2.1073–2.1084): rubriker, varierade 
   assert.match(id('2.1074').s, /Kvadratkomplettering/);
   for (const x of ['2.1080', '2.1083']) assert.match(id(x).s, /Nollproduktmetoden/, x);
 });
+
+test('andragradsekvationer_tillampningar (2.1742–2.1757): en räkning per rad och varierade metoder', () => {
+  for (let n = 1742; n <= 1757; n++) {
+    const x = '2.' + n, q = id(x);
+    assert.equal(q.omr, 'andragradsekvationer_tillampningar', x);
+    const steg = q.s.split('<li>').length - 1;
+    assert.equal((q.s.match(/facit-rubrik/g) || []).length, steg, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\quad|aligned|Ställ upp/, x);
+  }
+  assert.match(id('2.1754').s, /Nollproduktmetoden/);
+  assert.match(id('2.1756').s, /Kvadratkomplettering/);
+});

@@ -1579,4 +1579,23 @@ Vad som ändrades:
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `andragradsekvationer_tillampningar` 2.1742–2.1773.
+Nästa: `andragradsekvationer_tillampningar` 2.1742–2.1773, se nedan.
+
+## `andragradsekvationer_tillampningar`, fjärde delen: 2.1742–2.1757
+
+Den här delen omfattar 16 uppgifter från påfyllnaden 2026-12-09 (`tools/bygg-fas5-ma2-tillampningar-d-2026-12-22.py`).
+
+Vad som var fel:
+- Uppgifterna hade redan rubriker, men räkningarna stod i aligned-block, med ⇒ och \quad.
+- Rubrikerna var allmänna, till exempel ”Ställ upp och skriv i normalform”.
+
+Vad som ändrades:
+- En räkning per rad.
+- Rubriker som beskriver steget.
+- Roten som inte passar prövas i ett eget steg.
+- 2.1754 faktoriseras och 2.1756 löses med kvadratkomplettering; ledtråden i 2.1754 är ändrad efter det nya facit.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och områdets eget
+test från 2026-12-09 går igenom.
+
+Nästa: `andragradsekvationer_tillampningar` 2.1758–2.1773.
