@@ -3526,4 +3526,21 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `topptriangel_transversal` 3.259–3.513.
+Nästa: `topptriangel_transversal` 3.259–3.513, se nedan.
+
+## `topptriangel_transversal`, andra delen: 3.259–3.513
+
+Den här delen omfattar 22 uppgifter (`tools/bygg-fas5-ma2-topptriangel-b-2026-12-22.py`).
+
+- Facit 3.393–3.408 bestod av ”facit-metod”-stycken med räkningar i löptext. Nu är de stegfacit, och satsen står utskriven i rubriken.
+- 3.482–3.498 hade ⇒- och ⇔-kedjor. Varje räkning står nu på en egen rad.
+- 3.489 löser \(x^2-4x-20=0\) med pq-formeln i egna steg.
+- Senare delar räknar själva om det de behöver: längdskalan i 3.396 b, \(x\) i 3.408 b och lampans höjd i 3.498 b.
+- Ledtrådarna har sträckor i matematikläge, och ”a)” har tagits bort på ensamma delkort (3.393–3.397).
+- I 3.407 skriver Felix ”…, så \(DE=6\) cm” i stället för ”alltså är”. Figurens beskrivning säger nu ”Felix” i stället för ”En elev”.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `topptriangel_transversal` 3.600–3.2175.

@@ -2376,3 +2376,21 @@ test('topptriangel_transversal (3.08–3.186): satsen utskriven i rubriken och l
   assert.match(id('3.98').s, /Topptriangelsatsen: \\\(\\frac\{DE\}\{BC\}=\\frac\{AD\}\{AB\}\\\)/);
   assert.match(id('3.186').s, /Transversalsatsen: \\\(\\frac\{AD\}\{DB\}=\\frac\{AE\}\{EC\}\\\)/);
 });
+
+test('topptriangel_transversal (3.259–3.513): satsen i rubriken, pq i 3.489 och delfacit som står på egna ben', () => {
+  const ids = ['3.259', '3.260', '3.261', '3.262', '3.298', '3.313', '3.323', '3.359', '3.393', '3.394', '3.395', '3.396',
+    '3.397', '3.405', '3.407', '3.408', '3.482', '3.488', '3.489', '3.497', '3.498', '3.513'];
+  for (const x of ids) {
+    const q = id(x);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      assert.match(d.s, /facit-steglista/, x);
+      assert.match(d.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+      assert.doesNotMatch(d.s, /facit-metod|\\Rightarrow|\\Leftrightarrow|\\q?quad|[Aa]lltså/, x);
+      assert.doesNotMatch(d.ledtrad || '', /^<p>a\)|(^|[ >])(AB|AC|CA|CF|CD|EB|BC|AD|AE)([=/ .,?]|$)/, x);
+    }
+  }
+  assert.match(id('3.489').s, /Pq-formeln/);
+  assert.match(id('3.408').spelDelar[1].s, /x=4/);
+  assert.match(id('3.498').s, /H=4\{,\}8/);
+  assert.doesNotMatch(id('3.407').t, /alltså/);
+});
