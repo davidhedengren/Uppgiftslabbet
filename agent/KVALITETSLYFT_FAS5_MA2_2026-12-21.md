@@ -3560,4 +3560,22 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `bevis_likformighet`.
+Nästa: `bevis_likformighet`, se nedan.
+
+## `bevis_likformighet`, första delen: 3.22–3.206
+
+Området har 76 uppgifter, och 74 av dem behöver arbete. Den här delen omfattar 16 uppgifter (`tools/bygg-fas5-ma2-bevis-likformighet-a-2026-12-22.py`).
+
+- De flesta bevisen var lösa stycken. Nu är de steglistor där rubriken säger vad som visas, till exempel ”Gemensam vinkel: \(\angle A\)” eller ”Två par lika vinklar: \(\triangle ADE\sim\triangle ABC\)”.
+- Nio uppgifter hade samma mallfras som ledtråd (”Utgå från lika vinklar eller proportionella motsvarande sidor …”). Nu har varje uppgift en egen ledtråd.
+- 3.109 har fått en figur av parallelltrapetsen med diagonalerna. 3.146 har fått en figur med de två trianglarna.
+- 3.149 visar \(h^2=pq\) genom att först motivera \(\angle DCB=\angle A\). Satsen namnges inte, eftersom höjdsatsen inte ingår i kursen.
+- 3.152 hade ett gathered-block. Nu står ett led per rad.
+- 3.177 b visade ”0{,}4cdot15”. Felet är rättat.
+- ”Alltså” och ”Dessutom” har strukits ur svarsraderna.
+
+Svaren är oförändrade i sak.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade. granska-svg ger ERROR=0, och de nya figurerna har inga varningar.
+
+Nästa: `bevis_likformighet` 3.253–3.487.

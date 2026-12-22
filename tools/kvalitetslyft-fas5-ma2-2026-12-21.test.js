@@ -2412,3 +2412,21 @@ test('topptriangel_transversal (3.600–3.2175): satsen i rubriken, en räkning 
   assert.match(id('3.2174').s, /<svg/);
   assert.doesNotMatch(id('3.611').s, /alltså/);
 });
+
+test('bevis_likformighet (3.22–3.206): bevis som steglista, egna ledtrådar och figurer i 3.109 och 3.146', () => {
+  const ids = ['3.22', '3.26', '3.52', '3.60', '3.81', '3.109', '3.146', '3.147', '3.148', '3.149', '3.150', '3.151',
+    '3.152', '3.153', '3.177', '3.206'];
+  for (const x of ids) {
+    const q = id(x);
+    for (const d of [q, ...(q.spelDelar || [])]) {
+      assert.match(d.s, /facit-steglista/, x);
+      assert.match(d.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+      assert.doesNotMatch(d.s, /\\Rightarrow|\\q?quad|gathered|[Aa]lltså|[Dd]essutom|cdot15(?<!\\cdot15)/, x);
+    }
+    assert.doesNotMatch(q.ledtrad, /Utgå från lika vinklar eller proportionella/, x);
+  }
+  assert.match(id('3.109').t, /<svg/); assert.match(id('3.146').t, /<svg/);
+  assert.match(id('3.177').spelDelar[1].s, /0\{,\}4\\cdot15/);
+  assert.match(id('3.149').s, /\\frac hp=\\frac qh/);
+  assert.equal(16 / 10, 1.6);
+});
