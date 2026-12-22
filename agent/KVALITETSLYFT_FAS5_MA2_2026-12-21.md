@@ -4266,4 +4266,19 @@ Ma2 har nu 0 mallserier. Validatorn har 163 anmärkningar (tidigare 165). Kortse
 
 Kontroller: KG 0 fel och inga för breda rader. Ma2-sviten är oförändrad.
 
-Nästa: Ma2 är klar. Öppna beslut: dubbletterna 2.38/2.251 och 2.475/2.722 i `rotekvationer`.
+Nästa: egna ledtrådar (fas 4), se nedan.
+
+## Fas 4: egna ledtrådar, runda 1 (korrelation och regression)
+
+Efter fas 5 användes 32 ledtrådar på fler än två uppgifter i Ma2, sammanlagt 135 uppgifter. Ett exempel är ”Tecknet på r ger
+riktningen …”, som stod på 14 uppgifter. Regeln är att ledtråden ska vara specifik för uppgiften. Skriptet
+`tools/bygg-fas4-ma2-ledtradar-2026-12-22.py` har en rad per uppgift med en handskriven ledtråd. Det kontrollerar att den
+gamla ledtråden finns kvar innan den byts, och att bara ledtrådar ändras.
+
+Runda 1 gäller `korrelation_koefficient` och `linjar_regression` samt 2.903 och 2.1943: 42 ledtrådar. Delkorten i 4.131,
+4.136 och 4.138 ärvde huvudledtråden och har fått egna ledtrådar, en per del. Ledtrådarna pekar på nästa tanke, till
+exempel tecknet, hur tätt punkterna ligger eller var r står i GeoGebra, utan att ge svaret.
+
+Kontroller: KG 0 fel, Ma2-sviten oförändrad, validatorn 163.
+
+Nästa: egna ledtrådar i normalfördelningen och geometrin (93 uppgifter kvar). Öppna beslut: dubbletterna 2.38/2.251 och 2.475/2.722 i `rotekvationer`.

@@ -3116,3 +3116,11 @@ test('potensfunktioner: den sista mallserien har olika representationer', () => 
   assert.deepEqual(id('2.1732').rättSvar, [2.5, 2]);
   assert.match(id('2.1732').s, /Läs av punkterna/);
 });
+
+test('fas 4: korrelation och regression har egna ledtrådar', () => {
+  const ids = '4.126 4.131 4.132 4.133 4.130 4.134 4.135 4.161 4.162 4.167 4.168 4.169 4.170 4.179 4.180 4.185 4.186 4.187 4.188 4.189 4.190 4.2272 4.2276 4.2277 4.2282 4.136 4.138 4.141 4.145 4.147 4.159 4.146 4.158 4.160 4.182 4.222 4.229 2.903 4.2057 4.2113 2.1943 4.2244'.split(' ');
+  const led = ids.map((x) => id(x).ledtrad);
+  assert.equal(new Set(led).size, ids.length);
+  for (const l of led) assert.doesNotMatch(l, /Tecknet på \\\(r\\\) ger riktningen|visa statistiken med Σx|Utgå från modellens lutning|Skilj mellan vad modellen säger/);
+  for (const x of ['4.131', '4.136', '4.138']) for (const d of id(x).spelDelar) assert.match(d.ledtrad || '', /<p>.+<\/p>/, x);
+});
