@@ -2095,4 +2095,25 @@ Graferna i 2.331 och 2.332 är kontrollerade mot kurvorna. Delkortens texter i 2
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `fran_graf_till_formel` 2.1049–2.1060.
+Nästa: `fran_graf_till_formel` 2.1049–2.1060, se nedan.
+
+## `fran_graf_till_formel`, tredje delen: 2.1049–2.1060
+
+Den här delen omfattar 12 avläsningskort på nivå 1–2. Elva av dem ändrades (`tools/bygg-fas5-ma2-fran-graf-till-formel-c-2026-12-22.py`).
+
+Vad som var fel:
+- Facit bestod av ett eller två stycken utan rubriker.
+- Det fanns ⇒ och `\quad`.
+- ”x-axeln” stod som vanlig text.
+
+Vad som ändrades:
+- Varje facit har nu två eller tre steg: vad som läses av i grafen och vilken regel som ger svaret.
+- Ledtråden i 2.1051 använder \(r\) för nollstället.
+
+Orörd: 2.1055, som redan hade steg.
+
+Avläsningarna är kontrollerade i figurerna, och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `fran_graf_till_formel` 2.1422–2.1453.
