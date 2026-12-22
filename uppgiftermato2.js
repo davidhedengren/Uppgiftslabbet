@@ -89742,7 +89742,7 @@ window.BANKMATO2 = [
     "poang": "0/1/3",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>Polynomet</p><p>\\[P(x)=x^5-5x^3+2x+3\\]</p><p>har tre reella nollställen och två icke-reella komplexa rötter.</p><p>Bestäm en andragradsfaktor med reella koefficienter som har de två icke-reella rötterna som nollställen</p>",
+    "t": "<p>Polynomet</p><p>\\[P(x)=x^5-5x^3+2x+3\\]</p><p>har tre reella nollställen och två icke-reella komplexa rötter.</p><p>Bestäm en andragradsfaktor med reella koefficienter som har de två icke-reella rötterna som nollställen.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm de reella nollställena med ett digitalt verktyg</p><div class=\"facit-matte\">\\[x_1\\approx-2{,}206\\qquad x_2\\approx1{,}118\\qquad x_3\\approx2{,}041\\]</div></li><li><p class=\"facit-rubrik\">De tre nollställena ger en tredjegradsfaktor</p><p>Räkna med fler decimaler än de som visas.</p><div class=\"facit-matte\">\\[(x+2{,}206)(x-1{,}118)(x-2{,}041)\\approx x^3-0{,}952x^2-4{,}689x+5{,}034\\]</div></li><li><p class=\"facit-rubrik\">Dividera \\(P(x)\\) med tredjegradsfaktorn</p><div class=\"facit-matte\">\\[\\frac{P(x)}{x^3-0{,}952x^2-4{,}689x+5{,}034}\\approx x^2+0{,}952x+0{,}596\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att faktorn saknar reella nollställen</p><div class=\"facit-matte\">\\[\\left(\\frac{0{,}952}{2}\\right)^2-0{,}596\\approx-0{,}369\\]</div><p>Uttrycket under rottecknet i pq-formeln är negativt. Nollställena är alltså de två icke-reella rötterna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+0{,}952x+0{,}596\\).</p></div>",
     "familj": "Polynomekvationer och komplexa rötter",
     "formaga": [
