@@ -4027,4 +4027,19 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
 
-Nästa: `korrelation_koefficient` 4.221–4.2290.
+Nästa: `korrelation_koefficient` 4.221–4.2290, se nedan.
+
+## `korrelation_koefficient`, andra delen: 4.221–4.300 och 4.2052–4.2290
+
+21 uppgifter (`tools/bygg-fas5-ma2-korrelation-b-2026-12-22.py`). Facit med en enda rubrik i ord har fått steg med rubriker om vad \(r\) visar. I flervalen börjar svarsraden med det rätta alternativets text.
+
+- 4.289: summatecknet är borta. Facit prövar först \(a\) i GeoGebra och visar sedan villkoret för en vågrät regressionslinje. Uppgiften får `geogebra: true`.
+- 4.292: handkontrollen med formeln för \(r\) är ersatt med GeoGebra, som visar 0.1612. Ma2 använder inte formeln.
+- 4.300: \(r\) bestäms i GeoGebra i stället för med räknarens LinReg. Ledtrådarna är ändrade, och uppgiften får `geogebra: true`.
+- 4.221: det rätta alternativet heter ”Sambanden är lika starka men har motsatt riktning”, eftersom \(|r|\) är lika.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `korrelation_koefficient` 4.376–4.383, de stora datamaterialen med figurer i facit.

@@ -2881,3 +2881,22 @@ test('korrelationskoefficient (4.126–4.190): rubriker om r, flervalens svar b�
   }
   assert.ok(id('4.128').alternativ.some(a => a.ratt && a.txt === 'Sambanden är lika starka men har motsatt riktning'));
 });
+
+test('korrelationskoefficient (4.221–4.2290): rubriker om r, inga summatecken eller formel för r', () => {
+  const ids = ['4.221', '4.238', '4.289', '4.292', '4.300', '4.2052', '4.2053', '4.2054', '4.2055', '4.2106', '4.2107',
+    '4.2108', '4.2109', '4.2110', '4.2111', '4.2128', '4.2129', '4.2130', '4.2131', '4.2132', '4.2290'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, q.alternativ, (q.spelDelar || []).map(d => [d.s, d.ledtrad, d.alternativ])]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|aligned|gathered|alltså|[Uu]ngefär|dessutom|\bCa\b|\\\\sum|\\\\sqrt|LinReg/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /<li><p>/, x);
+    if (q.alternativ) {
+      const ratt = q.alternativ.filter(a => a.ratt).map(a => a.txt);
+      assert.ok(ratt.some(t => q.s.includes('<strong>Svar:</strong> ' + t)), x);
+    }
+  }
+  assert.equal(id('4.300').geogebra, true);
+  assert.equal(id('4.289').geogebra, true);
+  assert.match(id('4.292').s, /0\.1612/);
+});
