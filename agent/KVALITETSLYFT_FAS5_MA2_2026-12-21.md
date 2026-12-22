@@ -2494,4 +2494,22 @@ Uppgiftstexterna och svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `potensfunktioner` 2.1715–2.1740.
+Nästa: `potensfunktioner` 2.1715–2.1740, se nedan.
+
+## `potensfunktioner`, sista delen: 2.1715–2.1740
+
+Den här delen omfattar 14 uppgifter från påfyllnaden 2026-12-09 (`tools/bygg-fas5-ma2-potensfunktioner-c-2026-12-22.py`).
+
+Vad som ändrades:
+- aligned, ⇒ och \quad är ersatta av en räkning per rad.
+- Rubrikerna ”Kontroll”, ”Slutsats”, ”Beräkna” och ”Några värden” säger nu vad som prövas, till exempel ”Pröva \((9,\ 15)\) i \(y=5x^{0{,}5}\)”.
+- 2.1734 och 2.1736 förklarar varför båda leden upphöjs till det inverterade talet.
+- 2.1727 visar varför svaret ligger mellan 3 och 4.
+
+Uppgiftstexterna, ledtrådarna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Området är klart: 41 av 69 uppgifter är omskrivna. Ett områdestest kräver en rubrik med matematik i alla 69 och förbjuder ⇒, aligned, \quad och ”alltså”.
+
+Nästa: `exponentialfunktioner`.

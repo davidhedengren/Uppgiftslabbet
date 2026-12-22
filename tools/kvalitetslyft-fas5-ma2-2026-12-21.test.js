@@ -1597,3 +1597,15 @@ test('potensfunktioner (2.462–2.1182): rubriker med sambandet och delsteg i A-
   }
   for (const x of ['2.737', '2.758']) assert.equal((id(x).s.match(/facit-svar/g) || []).length, 2, x);
 });
+
+test('potensfunktioner (2.1715–2.1740) och hela området: en räkning per rad, rubriker som säger vad som prövas', () => {
+  for (const x of ['2.1715', '2.1716', '2.1723', '2.1724', '2.1727', '2.1728', '2.1729', '2.1730', '2.1732', '2.1734',
+    '2.1736', '2.1737', '2.1738', '2.1740']) assert.doesNotMatch(id(x).s, />(Kontroll|Slutsats|Beräkna|Några värden)</, x);
+  const omr = bank.filter((q) => q.omr === 'potensfunktioner');
+  assert.equal(omr.length, 69);
+  for (const q of omr) {
+    const s = q.s + (q.spelDelar || []).map((d) => d.s || '').join('');
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, q.id);
+    assert.doesNotMatch(s, /\\Rightarrow|\\iff|aligned|\\q?quad|[Aa]lltså|ungefär/, q.id);
+  }
+});
