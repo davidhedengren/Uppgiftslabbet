@@ -1789,3 +1789,17 @@ test('logaritmbegreppet (2.1097–2.1107): formeln eller talet i rubriken, en r�
     assert.doesNotMatch(q.s, /\\Rightarrow|\\Leftrightarrow|\\q?quad|[Aa]lltså|[Uu]ngefär|[Aa]vrunda/, x);
   }
 });
+
+test('logaritmbegreppet (2.1681–2.1708) och hela området: ingen upprepad definitionsrubrik, en räkning per rad', () => {
+  for (const x of ['2.1681', '2.1682', '2.1683', '2.1685', '2.1689', '2.1690', '2.1692', '2.1693', '2.1695', '2.1697', '2.1698',
+    '2.1703', '2.1704', '2.1705', '2.1707', '2.1708'])
+    assert.doesNotMatch(id(x).s, /Definitionen: \\\(\\lg a=x\\\)|>(Tolka|Kvoten|Rimlighet|Beräkna med räknaren)</, x);
+  assert.match(id('2.1708').s, /x=0\\\) eller \\\(x=1/);
+  const omr = bank.filter((q) => q.omr === 'logaritmbegreppet');
+  assert.equal(omr.length, 74);
+  for (const q of omr) {
+    const s = q.s + (q.spelDelar || []).map((d) => d.s || '').join('');
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, q.id);
+    assert.doesNotMatch(s, /\\Rightarrow|\\Leftrightarrow|\\iff|aligned|gathered|\\q?quad|[Aa]lltså|[Uu]ngefär|[Dd]essutom/, q.id);
+  }
+});

@@ -2774,4 +2774,26 @@ Uppgiftstexterna, ledtrådarna och svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `logaritmbegreppet` 2.1681–2.1708.
+Nästa: `logaritmbegreppet` 2.1681–2.1708, se nedan.
+
+## `logaritmbegreppet`, sista delen: 2.1681–2.1708
+
+Den här delen omfattar 16 uppgifter från påfyllnaden 2026-12-09 (`tools/bygg-fas5-ma2-logaritmbegreppet-d-2026-12-22.py`).
+
+Före ändringen:
+- Rubriken ”Definitionen: \(\lg a=x\) betyder att \(10^x=a\)” upprepades i nästan varje facit.
+- Raderna hade ⇔ eller ⇒ och \quad, och några facit hade aligned-block.
+- Flera rubriker var allmänna (”Tolka”, ”Kvoten”, ”Rimlighet”, ”Beräkna med räknaren”).
+
+Nu gäller:
+- Rubriken säger vad som görs med just det talet, till exempel ”\(\lg x=5\): 10 upphöjt till 5 ger \(x\)” och ”31 maskiner räcker inte, 32 gör det”.
+- Varje räkning står på en egen rad.
+- 2.1708 har ”eller” mellan lösningarna.
+
+Uppgiftstexterna, ledtrådarna och svaren är oförändrade, och testet från 2026-12-09 gäller fortfarande.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Området är klart: 51 av 74 uppgifter är omskrivna. Ett områdestest kräver en rubrik med matematik i alla 74 och förbjuder ⇒, ⇔, \iff, aligned, gathered, \quad, ”alltså”, ”ungefär” och ”dessutom”.
+
+Nästa: `logaritmlagar`.
