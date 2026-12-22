@@ -3189,4 +3189,20 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `sats_bevis` 3.426–3.506.
+Nästa: `sats_bevis` 3.426–3.506, se nedan.
+
+## `sats_bevis`, fjärde delen: 3.426–3.506
+
+Den här delen omfattar 13 uppgifter med bevis och motexempel (`tools/bygg-fas5-ma2-sats-bevis-d-2026-12-22.py`).
+
+- Stegfacit med satsen i rubriken, till exempel ”Yttervinkelsatsen: yttervinkeln \(=\angle A+\angle B\)” och ”Steg 1: alternatvinklar vid \(l\parallel AB\) ger \(\angle1=\angle A\)”.
+- Kedjorna med \Longrightarrow och \quad står nu en räkning per rad.
+- 3.433 använder summan \(S\) i stället för långa rader med \text.
+- 3.429 pekar ut antagandet och slutsatsen hos Iris i stället för ”eleven”.
+- Delkorten i 3.427, 3.432, 3.434 och 3.506 har egna delfacit.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade. `felrapporter-2026-10-23-1345` faller på Fy2-banken, som inte är ändrad.
+
+Nästa: `sats_bevis` 3.2122–3.2168, som har stegfacit men rubriker utan matematik.

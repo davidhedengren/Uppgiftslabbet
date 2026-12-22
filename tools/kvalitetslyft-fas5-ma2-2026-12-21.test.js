@@ -2073,3 +2073,19 @@ test('sats_bevis (3.248–3.356): riktning eller motexempel i rubriken, inga rä
   assert.match(id('3.281').s, /x\(x-4\)=0/);
   assert.match(id('3.348').s, /Motexempel: \\\(n=3\\\)/);
 });
+
+test('sats_bevis (3.426–3.506): stegfacit, delfacit per del och området klart', () => {
+  for (const x of ['3.426', '3.427', '3.428', '3.429', '3.430', '3.431', '3.432', '3.433', '3.434', '3.435', '3.436', '3.437',
+    '3.506']) {
+    const q = id(x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Longrightarrow|\\q?quad|\\text\{summan|[Aa]lltså|Kontroll:/, x);
+    for (const d of q.spelDelar || []) assert.match(d.s, /facit-steglista/, `${x} ${d.etikett}`);
+  }
+  assert.doesNotMatch(id('3.429').s, /[Ee]leven/);
+  assert.doesNotMatch(id('3.432').spelDelar[0].s, /70\^\\circ/);
+  const omr = bank.filter((q) => q.omr === 'sats_bevis');
+  assert.equal(omr.length, 79);
+  for (const q of omr) assert.match(q.s, /facit-steglista/, q.id);
+});
