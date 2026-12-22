@@ -2972,3 +2972,20 @@ test('ekonomiprogrammet (5.01–5.20): steglistor med rubriker i stället för t
   assert.match(id('5.15').s, /1\{,\}129\^x/);
   assert.equal(id('5.14').alternativ.find(a => a.ratt).txt, 'Butik B');
 });
+
+test('ekonomiprogrammet (5.21–5.177): steglistor, pq-formeln och grafisk lösning i GeoGebra', () => {
+  const ids = ['5.21', '5.22', '5.23', '5.24', '5.25', '5.26', '5.27', '5.28', '5.29', '5.30', '5.61', '5.62', '5.63',
+    '5.67', '5.138', '5.139', '5.140', '5.142', '5.150', '5.151', '5.152', '5.173', '5.177'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, (q.spelDelar || []).map(d => [d.s, d.ledtrad])]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|aligned|gathered|alltså|[Uu]ngefär|dessutom|\bCa\b/, x);
+    assert.doesNotMatch(q.s, /facit-rubrik">—</, x);
+    if (x !== '5.27') assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.ledtrad, /Identifiera startvärde och förändringsfaktor|Skilj på riktning, styrka och orsak|Identifiera \\\(\\mu/, x);
+  }
+  for (const x of ['5.23', '5.26', '5.61']) assert.doesNotMatch(id(x).t, /qquad/, x);
+  assert.match(id('5.23').s, /c\)<\/span>/);
+  assert.match(id('5.62').spelDelar[3].s, /p\\le100/);
+  assert.match(id('5.22').s, /50\\pm5/);
+});

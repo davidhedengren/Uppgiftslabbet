@@ -4103,4 +4103,21 @@ Kapitel 4 (statistik) i Ma2c är därmed klart i fas 5. Nästa: kapitel 5, de pr
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
 
-Nästa: `ekonomiprogrammet` 5.21–5.177.
+Nästa: `ekonomiprogrammet` 5.21–5.177, se nedan.
+
+## `ekonomiprogrammet`, andra delen: 5.21–5.177 (området klart)
+
+23 uppgifter (`tools/bygg-fas5-ma2-ekonomi-b-2026-12-22.py`).
+
+- Facit med tomma rubriker har fått steglistor.
+- Maximipunkter bestäms med nollställenas symmetri, och olikheterna i 5.22 och 5.63 löses med pq-formeln.
+- I 5.62 bestäms a med att maximipunkten ligger mitt emellan nollställena p = 40 och p = a/20. Den gamla jämförelsen V(69) = V(71) är borttagen.
+- Skärningar mellan linjära och exponentiella modeller (5.23, 5.26) löses grafiskt i GeoGebra.
+- 5.23 och 5.26 har två delkort men tre delar på papper, och 5.62 har fyra delkort men tre delar. De har fått eget huvudfacit.
+- Uppgiftstexterna i 5.23, 5.26 och 5.61 har inte längre \qquad.
+
+Svaren är kontrollräknade och oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `samhallsvetenskapsprogrammet` (48).
