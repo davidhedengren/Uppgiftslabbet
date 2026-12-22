@@ -3954,4 +3954,18 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
 
-Nästa: `normalfordelning_digitala_verktyg` (72).
+Nästa: `normalfordelning_digitala_verktyg` (72), se nedan.
+
+## `normalfordelning_digitala_verktyg`, första delen: 4.13–4.528
+
+36 uppgifter (`tools/bygg-fas5-ma2-normaldigital-a-2026-12-22.py`).
+
+- Kalkylatorrubrikerna har \(\mu\) och \(\sigma\) som i normalfördelat material. 4.87 har \(P(X\le47{,}0)\) och \(P(X\ge53{,}0)\) i rubriken.
+- 4.288 och 4.295 saknade rubriker och räknade med z-värden ur standardnormalfördelningen, som inte hör till Ma2. De är omskrivna med GeoGebras sannolikhetskalkylator och en jämförelsefördelning med \(\mu=0\) och \(\sigma=1\). Båda har nu `geogebra: true`, och ledtråden i 4.295 talar inte längre om ”inversen”.
+- 4.528 har fått rubriker. Den breda raden i 4.287 är uppdelad.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `normalfordelning_digitala_verktyg` 4.529–4.2324.

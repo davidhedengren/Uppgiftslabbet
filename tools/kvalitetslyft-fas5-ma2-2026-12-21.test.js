@@ -2796,3 +2796,23 @@ test('normalfördelat material (4.254–4.2151): μ och σ i rubrikerna, rubrike
   assert.match(id('6.10').s, /facit-steglista/);
   assert.match(id('4.285').s, /80\\,920/);
 });
+
+test('normalfördelning med digitala verktyg (4.13–4.528): μ och σ i rubrikerna, GeoGebra i stället för z-värden', () => {
+  const ids = ['4.13', '4.26', '4.27', '4.45', '4.53', '4.57', '4.58', '4.70', '4.81', '4.87', '4.89', '4.95', '4.100', '4.104',
+    '4.110', '4.116', '4.117', '4.123', '4.124', '4.151', '4.152', '4.153', '4.178', '4.217', '4.218', '4.237', '4.287', '4.288',
+    '4.295', '4.522', '4.523', '4.524', '4.525', '4.526', '4.527', '4.528'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, q.alternativ, (q.spelDelar || []).map(d => [d.s, d.ledtrad, d.alternativ])]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|aligned|gathered|alltså|[Uu]ngefär|dessutom|\bCa\b/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /<li><p>/, x);
+  }
+  for (const x of ['4.288', '4.295']) {
+    const q = id(x);
+    assert.equal(q.geogebra, true, x);
+    assert.doesNotMatch(q.s + q.ledtrad, /\bz\b|standardnormal|inversen/, x);
+  }
+  assert.deepEqual(id('4.288').rättSvar, [2.41, 0.194]);
+  assert.deepEqual(id('4.295').rättSvar, [7.8, 25]);
+});
