@@ -4184,4 +4184,23 @@ Svaren är kontrollräknade och oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
 
-Nästa: `vvs_fastighetsprogrammet` (43).
+Nästa: `vvs_fastighetsprogrammet`, se nedan.
+
+## `vvs_fastighetsprogrammet`, första delen: 5.69–5.89
+
+21 uppgifter (`tools/bygg-fas5-ma2-vvs-a-2026-12-22.py`). Området har 42 uppgifter.
+
+- Uppgifter med flera svarsfält men utan a)/b) i texten har fått ett sammanhängande facit.
+- Exponentialekvationerna löses grafiskt i GeoGebra.
+- 5.82 löses med pq-formeln.
+- 5.79 kvadratkompletteras.
+- `\qquad` i uppgiftstexten till 5.76, 5.78 och 5.83 är ersatt med två formelrader.
+- Ordet ”extrapolationer” är borttaget ur 5.83, både i facit och i ledtråden.
+
+Svaren är kontrollräknade och oförändrade.
+
+Här står `id` inte först i uppgiftsobjekten. `span` i `fas5_hjalp.py` letar nu bakåt tills objektet med rätt id hittas.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `vvs_fastighetsprogrammet` 5.90–5.182.

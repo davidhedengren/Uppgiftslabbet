@@ -172,8 +172,18 @@ def span(src, uid, med_form=False):
     if kompakt:
         nyckel = f'"id":"{uid}"'
     assert src.count(nyckel) == 1, uid
-    start = src.rindex('{', 0, src.index(nyckel))
-    _, slut = json.JSONDecoder().raw_decode(src, start)
+    pos = src.index(nyckel)
+    start = src.rindex('{', 0, pos)
+    dec = json.JSONDecoder()
+    while True:
+        # Id:t står inte alltid först i objektet: gå bakåt tills objektet som innehåller nyckeln har rätt id.
+        try:
+            obj, slut = dec.raw_decode(src, start)
+            if isinstance(obj, dict) and obj.get('id') == uid and slut > pos:
+                break
+        except json.JSONDecodeError:
+            pass
+        start = src.rindex('{', 0, start)
     return (start, slut, kompakt) if med_form else (start, slut)
 
 
