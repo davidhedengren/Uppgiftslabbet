@@ -2914,4 +2914,21 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `exponentialekvationer` 2.650–2.715.
+Nästa: `exponentialekvationer` 2.650–2.715, se nedan.
+
+## `exponentialekvationer`, tredje delen: 2.650–2.665
+
+Den här delen omfattar 14 svåra uppgifter på nivå 3–5 (`tools/bygg-fas5-ma2-exponentialekvationer-c-2026-12-22.py`).
+
+Före ändringen var facit löptext med ”Alltså”, ”ungefär” och ⇒. De fyra ekvationerna som blir andragradsekvationer i \(u=2^x\) eller \(u=3^x\) (2.650, 2.654, 2.655 och 2.657) löstes genom faktorisering.
+
+Nu gäller:
+- Andragradsekvationerna löses med pq-formeln. I 2.655 delas ekvationen först med 3, så att den står i normalform.
+- Den negativa roten förkastas med motiveringen att en potens alltid är positiv.
+- Rubrikerna säger vad som görs, till exempel ”Sätt \(u=3^x\), där \(u\gt0\)” och ”Kvoten tar bort \(C\)”.
+
+Uppgiftstexterna, ledtrådarna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `exponentialekvationer` 2.699–2.715, 6.05 och 2.1238–2.1249.

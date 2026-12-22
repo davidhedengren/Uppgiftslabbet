@@ -1886,3 +1886,16 @@ test('exponentialekvationer (2.378–2.622): potenser i båda leden samlas till 
   assert.doesNotMatch(id('2.622').t, /\\qquad/);
   for (const x of ['2.379', '2.441']) assert.doesNotMatch(id(x).ledtrad, /digital|[Aa]vrunda|NLös/, x);
 });
+
+test('exponentialekvationer (2.650–2.665): pq-formeln för andragradsekvationerna i u, ingen faktorisering', () => {
+  for (const x of ['2.650', '2.651', '2.653', '2.654', '2.655', '2.657', '2.658', '2.659', '2.660', '2.661', '2.662', '2.663',
+    '2.664', '2.665']) {
+    const q = id(x);
+    assert.equal(q.omr, 'exponentialekvationer', x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\iff|\\q?quad|aligned|[Aa]lltså|[Uu]ngefär|[Ff]aktorisera/, x);
+  }
+  for (const x of ['2.650', '2.653', '2.654', '2.655', '2.657']) assert.match(id(x).s, /pq-formeln/, x);
+  for (const x of ['2.650', '2.654', '2.655', '2.657']) assert.doesNotMatch(id(x).s, /\(u[-+]\d+\)\(u[-+]\d+\)|\(\du-1\)/, x);
+});
