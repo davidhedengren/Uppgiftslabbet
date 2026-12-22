@@ -6864,16 +6864,16 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=- x^{3} + 4 x\\).</p><p>a) Bestäm \\(f(-2)\\).<br>b) Bestäm \\(f(1)\\).<br>c) Bestäm \\(f(2)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt x mot \\(-2\\) med parentes</p><div class=\"facit-matte\">\\[f(-2)=-(-2)^3+4\\cdot(-2)\\]</div></li><li><p class=\"facit-rubrik\">\\((-2)^3=-8\\), och minus framför gör det till \\(+8\\)</p><div class=\"facit-matte\">\\[=8-8=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt x mot 1</p><div class=\"facit-matte\">\\[f(1)=-1^3+4\\cdot1\\]</div></li><li><p class=\"facit-rubrik\">Potensen beräknas före minustecknet framför</p><div class=\"facit-matte\">\\[=-1+4=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt x mot 2</p><div class=\"facit-matte\">\\[f(2)=-2^3+4\\cdot2\\]</div></li><li><p class=\"facit-rubrik\">\\(-2^3\\) betyder \\(-(2\\cdot2\\cdot2)\\)</p><div class=\"facit-matte\">\\[=-8+8=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0</p></div></div>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=- x^{3} + 4 x\\).</p><p>a) Bestäm \\(f(-2)\\).<br>b) Bestäm \\(f(3)\\).<br>c) Bestäm \\(f(-3)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt x mot \\(-2\\) med parentes</p><div class=\"facit-matte\">\\[f(-2)=-(-2)^3+4\\cdot(-2)\\]</div></li><li><p class=\"facit-rubrik\">\\((-2)^3=-8\\), och minus framför gör det till \\(+8\\)</p><div class=\"facit-matte\">\\[=8-8=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt x mot 3</p><div class=\"facit-matte\">\\[f(3)=-3^3+4\\cdot3\\]</div></li><li><p class=\"facit-rubrik\">Potensen beräknas före minustecknet framför</p><div class=\"facit-matte\">\\[=-27+12=-15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-15\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt x mot \\(-3\\) med parentes</p><div class=\"facit-matte\">\\[f(-3)=-(-3)^3+4\\cdot(-3)\\]</div></li><li><p class=\"facit-rubrik\">\\((-3)^3=-27\\), och minus framför gör det till \\(+27\\)</p><div class=\"facit-matte\">\\[=27-12=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15</p></div></div>",
     "familj": "Funktionsvärden",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "flera_delar",
     "rättSvar": [
       0,
-      3,
-      0
+      -15,
+      15
     ],
     "tolerans": null,
     "självrättning": true,
@@ -6905,8 +6905,8 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "b",
-        "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=- x^{3} + 4 x\\).</p><div class=\"spel-en-del\">Bestäm \\(f(1)\\).</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt x mot 1</p><div class=\"facit-matte\">\\[f(1)=-1^3+4\\cdot1\\]</div></li><li><p class=\"facit-rubrik\">Potensen beräknas före minustecknet framför</p><div class=\"facit-matte\">\\[=-1+4=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></div>",
+        "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=- x^{3} + 4 x\\).</p><div class=\"spel-en-del\">Bestäm \\(f(3)\\).</div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt x mot 3</p><div class=\"facit-matte\">\\[f(3)=-3^3+4\\cdot3\\]</div></li><li><p class=\"facit-rubrik\">Potensen beräknas före minustecknet framför</p><div class=\"facit-matte\">\\[=-27+12=-15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-15\\)</p></div>",
         "ledtrad": "<p>Vad blir de två termerna var för sig?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -6914,15 +6914,15 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "c",
-        "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=- x^{3} + 4 x\\).</p><div class=\"spel-en-del\">Bestäm \\(f(2)\\).</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt x mot 2</p><div class=\"facit-matte\">\\[f(2)=-2^3+4\\cdot2\\]</div></li><li><p class=\"facit-rubrik\">\\(-2^3\\) betyder \\(-(2\\cdot2\\cdot2)\\)</p><div class=\"facit-matte\">\\[=-8+8=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0</p></div>",
-        "ledtrad": "<p>Hör minustecknet till potensen eller till basen?</p>",
+        "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=- x^{3} + 4 x\\).</p><div class=\"spel-en-del\">Bestäm \\(f(-3)\\).</div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt x mot \\(-3\\) med parentes</p><div class=\"facit-matte\">\\[f(-3)=-(-3)^3+4\\cdot(-3)\\]</div></li><li><p class=\"facit-rubrik\">\\((-3)^3=-27\\), och minus framför gör det till \\(+27\\)</p><div class=\"facit-matte\">\\[=27-12=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15</p></div>",
+        "ledtrad": "<p>Vad är \\((-3)^3\\)? Vad gör minustecknet framför?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
       }
     ],
-    "ledtrad": "<p>Vad blir \\(x^3\\) och \\(4x\\) för varje \\(x\\)-värde? Vad är \\((-2)^3\\)?</p>",
+    "ledtrad": "<p>Vad blir \\(x^3\\) och \\(4x\\) för varje \\(x\\)-värde? Vad är \\((-2)^3\\) och \\((-3)^3\\)?</p>",
     "traningsniva": 1,
     "arbetsinsats": 3,
     "spel": true,
@@ -25153,8 +25153,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>Derivera funktionerna.</p><p>a) \\(f(x)=\\frac{x^{4}}{2} + 7\\)</p><p>b) \\(f(x)=x + \\frac{5}{x}\\)</p><p>c) \\(f(x)=x^{\\frac{3}{2}}\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\tfrac{x^4}2=\\tfrac12x^4\\)</p><div class=\"facit-matte\">\\[f'(x)=\\tfrac12\\cdot4x^3=2x^3\\]</div><p>Konstanten 7 ger 0.</p><p>Bråket är koefficienten \\(\\tfrac12\\). Gånger exponenten 4 blir det 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x^3\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\tfrac5x=5x^{-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=1+5\\cdot(-1)x^{-2}=1-\\frac5{x^2}\\]</div><p>Linjära termen x ger 1, och \\(\\tfrac5x=5x^{-1}\\) ger \\(-5x^{-2}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1-\\dfrac{5}{x^2}\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exponenten \\(\\tfrac32\\) blir faktor, ny exponent \\(\\tfrac12\\)</p><div class=\"facit-matte\">\\[f'(x)=\\tfrac32x^{1/2}=\\frac{3\\sqrt x}{2}\\]</div><p>Exponenten \\(\\tfrac32\\) flyttas fram och minskas till \\(\\tfrac12\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{3\\sqrt{x}}{2}\\)</p></div></div>",
+    "t": "<p>Derivera funktionerna.</p><p>a) \\(f(x)=\\frac{x^{4}}{2} + 7\\)</p><p>b) \\(f(x)=x + \\frac{5}{x}\\)</p><p>c) \\(f(x)=x^{\\frac{5}{2}}\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\tfrac{x^4}2=\\tfrac12x^4\\)</p><div class=\"facit-matte\">\\[f'(x)=\\tfrac12\\cdot4x^3=2x^3\\]</div><p>Konstanten 7 ger 0.</p><p>Bråket är koefficienten \\(\\tfrac12\\). Gånger exponenten 4 blir det 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x^3\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\tfrac5x=5x^{-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=1+5\\cdot(-1)x^{-2}=1-\\frac5{x^2}\\]</div><p>Linjära termen x ger 1, och \\(\\tfrac5x=5x^{-1}\\) ger \\(-5x^{-2}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1-\\dfrac{5}{x^2}\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exponenten \\(\\tfrac52\\) blir faktor, ny exponent \\(\\tfrac32\\)</p><div class=\"facit-matte\">\\[f'(x)=\\tfrac52x^{3/2}=\\frac{5x\\sqrt x}{2}\\]</div><p>Exponenten \\(\\tfrac52\\) flyttas fram och minskas till \\(\\tfrac32\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5x\\sqrt{x}}{2}\\)</p></div></div>",
     "familj": "Rötter och bråkexponenter",
     "geogebra": false,
     "miniräknare": true,
@@ -25162,7 +25162,7 @@ window.BANKMATO1 = [
     "rättSvar": [
       "2x^(3)",
       "1-(5)/(x^(2))",
-      "(3sqrt(x))/(2)"
+      "(5x^(3/2))/(2)"
     ],
     "tolerans": null,
     "självrättning": true,
@@ -25200,9 +25200,9 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "c",
-        "t": "<p>Derivera funktionen.</p><div class=\"spel-en-del\">\\(f(x)=x^{\\frac{3}{2}}\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exponenten \\(\\tfrac32\\) blir faktor, ny exponent \\(\\tfrac12\\)</p><div class=\"facit-matte\">\\[f'(x)=\\tfrac32x^{1/2}=\\frac{3\\sqrt x}{2}\\]</div><p>Exponenten \\(\\tfrac32\\) flyttas fram och minskas till \\(\\tfrac12\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{3\\sqrt{x}}{2}\\)</p></div>",
-        "ledtrad": "<p>Vad händer med exponenten \\(\\frac32\\) när du använder potensregeln?</p>",
+        "t": "<p>Derivera funktionen.</p><div class=\"spel-en-del\">\\(f(x)=x^{\\frac{5}{2}}\\)</div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exponenten \\(\\tfrac52\\) blir faktor, ny exponent \\(\\tfrac32\\)</p><div class=\"facit-matte\">\\[f'(x)=\\tfrac52x^{3/2}=\\frac{5x\\sqrt x}{2}\\]</div><p>Exponenten \\(\\tfrac52\\) flyttas fram och minskas till \\(\\tfrac32\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5x\\sqrt{x}}{2}\\)</p></div>",
+        "ledtrad": "<p>Vad händer med exponenten \\(\\frac52\\) när du använder potensregeln?</p>",
         "niva": "E",
         "poang": "1/0/0"
       }
@@ -129122,12 +129122,12 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>a) Förenkla \\(\\dfrac{x^2-49}{x+2}\\cdot\\dfrac{x+2}{x-7}\\)</p><p>b) Förenkla \\(\\dfrac{x^2-4}{x+3}\\div\\dfrac{x-2}{x+3}\\)</p><p>c) Skriv som ett enda bråk: \\(\\dfrac{2}{x-5}+\\dfrac{1}{x-1}\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera täljare med täljare och nämnare med nämnare</p><div class=\"facit-matte\">\\[\\dfrac{(x^2-49)(x+2)}{(x+2)(x-7)}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\(x^2-49=(x+7)(x-7)\\)</p><div class=\"facit-matte\">\\[\\dfrac{(x+7)(x-7)(x+2)}{(x+2)(x-7)}\\]</div></li><li><p class=\"facit-rubrik\">Stryk de gemensamma faktorerna \\((x+2)\\) och \\((x-7)\\)</p><div class=\"facit-matte\">\\[x+7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+7\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division med ett bråk är multiplikation med det inverterade bråket</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{x^2-4}{x+3}\\div\\dfrac{x-2}{x+3}\\\\&=\\dfrac{x^2-4}{x+3}\\cdot\\dfrac{x+3}{x-2}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln och förkortning</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{(x+2)(x-2)(x+3)}{(x+3)(x-2)}\\\\&=x+2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+2\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gemensam nämnare: produkten av de två nämnarna</p><p>Förläng varje bråk med den faktor som saknas, så att båda får nämnaren \\((x-5)(x-1)\\).</p><div class=\"facit-matte\">\\[\\dfrac{2(x-1)}{(x-5)(x-1)}+\\dfrac{(x-5)}{(x-5)(x-1)}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna och förenkla</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{2x-2+x-5}{(x-5)(x-1)}\\\\&=\\dfrac{3x-7}{(x-5)(x-1)}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att bråket inte kan förkortas</p><p>Täljaren \\(3x-7\\) har inte någon faktor gemensam med nämnaren.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{3x-7}{(x-5)(x-1)}\\)</p></div></div></div></div>",
+    "t": "<p>a) Förenkla \\(\\dfrac{x^2-49}{x+2}\\cdot\\dfrac{x+2}{x-7}\\)</p><p>b) Förenkla \\(\\dfrac{x^2-36}{x+4}\\div\\dfrac{x-6}{x+4}\\)</p><p>c) Skriv som ett enda bråk: \\(\\dfrac{2}{x-5}+\\dfrac{1}{x-1}\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera täljare med täljare och nämnare med nämnare</p><div class=\"facit-matte\">\\[\\dfrac{(x^2-49)(x+2)}{(x+2)(x-7)}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\(x^2-49=(x+7)(x-7)\\)</p><div class=\"facit-matte\">\\[\\dfrac{(x+7)(x-7)(x+2)}{(x+2)(x-7)}\\]</div></li><li><p class=\"facit-rubrik\">Stryk de gemensamma faktorerna \\((x+2)\\) och \\((x-7)\\)</p><div class=\"facit-matte\">\\[x+7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+7\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division med ett bråk är multiplikation med det inverterade bråket</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{x^2-36}{x+4}\\div\\dfrac{x-6}{x+4}\\\\&=\\dfrac{x^2-36}{x+4}\\cdot\\dfrac{x+4}{x-6}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln och förkortning</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{(x+6)(x-6)(x+4)}{(x+4)(x-6)}\\\\&=x+6\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+6\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gemensam nämnare: produkten av de två nämnarna</p><p>Förläng varje bråk med den faktor som saknas, så att båda får nämnaren \\((x-5)(x-1)\\).</p><div class=\"facit-matte\">\\[\\dfrac{2(x-1)}{(x-5)(x-1)}+\\dfrac{(x-5)}{(x-5)(x-1)}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna och förenkla</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{2x-2+x-5}{(x-5)(x-1)}\\\\&=\\dfrac{3x-7}{(x-5)(x-1)}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att bråket inte kan förkortas</p><p>Täljaren \\(3x-7\\) har inte någon faktor gemensam med nämnaren.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{3x-7}{(x-5)(x-1)}\\)</p></div></div></div></div>",
     "ledtrad": "<p>Vilka faktorer har täljaren? Hur skriver du en division som en multiplikation, och vilken gemensam nämnare kan två bråk få?</p>",
     "rättSvar": [
       "x+7",
-      "x+2",
+      "x+6",
       "(3x-7)/((x-5)(x-1))"
     ],
     "svarFormat": [
@@ -129162,9 +129162,9 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "b",
-        "fraga": "Förenkla \\(\\dfrac{x^2-4}{x+3}\\div\\dfrac{x-2}{x+3}\\)",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division med ett bråk är multiplikation med det inverterade bråket</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{x^2-4}{x+3}\\div\\dfrac{x-2}{x+3}\\\\&=\\dfrac{x^2-4}{x+3}\\cdot\\dfrac{x+3}{x-2}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln och förkortning</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{(x+2)(x-2)(x+3)}{(x+3)(x-2)}\\\\&=x+2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+2\\)</p></div>",
-        "ledtrad": "<p>Vad blir bråket efter divisionstecknet när du inverterar det? Hur faktoriserar du \\(x^2-4\\)?</p>",
+        "fraga": "Förenkla \\(\\dfrac{x^2-36}{x+4}\\div\\dfrac{x-6}{x+4}\\)",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division med ett bråk är multiplikation med det inverterade bråket</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{x^2-36}{x+4}\\div\\dfrac{x-6}{x+4}\\\\&=\\dfrac{x^2-36}{x+4}\\cdot\\dfrac{x+4}{x-6}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln och förkortning</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{(x+6)(x-6)(x+4)}{(x+4)(x-6)}\\\\&=x+6\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+6\\)</p></div>",
+        "ledtrad": "<p>Vad blir bråket efter divisionstecknet när du inverterar det? Hur faktoriserar du \\(x^2-36\\)?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,

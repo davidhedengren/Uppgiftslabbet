@@ -105871,8 +105871,8 @@ window.BANK = [
     "omr": "stralning_materia",
     "niva": "C",
     "poang": "(2/1/0)",
-    "t": "<p>Gammastrålningen halveras för varje 1,2 cm bly den passerar. Detta kallas halveringstjocklek.</p><ol type=\"a\"><li>Hur många procent passerar ett 2,4 cm tjockt blyskikt?</li><li>Hur många procent passerar ett 6 cm tjockt blyskikt?</li><li>Hur tjockt blyskikt behövs för att bara 1,0 % ska passera?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringstjocklekar: \\(n=\\frac{d}{d_{1/2}}\\)</p><div class=\"facit-matte\">\\[n=\\frac{2{,}4}{1{,}2}=2\\]</div></li><li><p class=\"facit-rubrik\">Andelen som passerar: \\(\\left(\\frac{1}{2}\\right)^n\\)</p><div class=\"facit-matte\">\\[\\left(\\frac{1}{2}\\right)^2=0{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringstjocklekar: \\(n=\\frac{d}{d_{1/2}}\\)</p><div class=\"facit-matte\">\\[n=\\frac{6}{1{,}2}=5\\]</div></li><li><p class=\"facit-rubrik\">Andelen som passerar: \\(\\left(\\frac{1}{2}\\right)^n\\)</p><div class=\"facit-matte\">\\[\\left(\\frac{1}{2}\\right)^5=0{,}03125\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,125 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen som passerar: \\(0{,}010=\\left(\\frac{1}{2}\\right)^n\\)</p><p>Logaritmera båda leden för att lösa ut n.</p><div class=\"facit-matte\">\\[n=\\frac{\\ln0{,}010}{\\ln0{,}5}\\approx6{,}64\\]</div></li><li><p class=\"facit-rubrik\">Tjockleken: \\(d=n\\cdot d_{1/2}\\)</p><div class=\"facit-matte\">\\[d=6{,}64\\cdot1{,}2\\approx8{,}0\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 8,0 cm.</p></div></div></div>",
+    "t": "<p>Gammastrålningen halveras för varje 1,2 cm bly den passerar. Detta kallas halveringstjocklek.</p><ol type=\"a\"><li>Hur många procent passerar ett 2,4 cm tjockt blyskikt?</li><li>Hur många procent passerar ett 4,8 cm tjockt blyskikt?</li><li>Hur tjockt blyskikt behövs för att bara 1,0 % ska passera?</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringstjocklekar: \\(n=\\frac{d}{d_{1/2}}\\)</p><div class=\"facit-matte\">\\[n=\\frac{2{,}4}{1{,}2}=2\\]</div></li><li><p class=\"facit-rubrik\">Andelen som passerar: \\(\\left(\\frac{1}{2}\\right)^n\\)</p><div class=\"facit-matte\">\\[\\left(\\frac{1}{2}\\right)^2=0{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringstjocklekar: \\(n=\\frac{d}{d_{1/2}}\\)</p><div class=\"facit-matte\">\\[n=\\frac{4{,}8}{1{,}2}=4\\]</div></li><li><p class=\"facit-rubrik\">Andelen som passerar: \\(\\left(\\frac{1}{2}\\right)^n\\)</p><div class=\"facit-matte\">\\[\\left(\\frac{1}{2}\\right)^4=0{,}0625\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,25 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen som passerar: \\(0{,}010=\\left(\\frac{1}{2}\\right)^n\\)</p><p>Logaritmera båda leden för att lösa ut n.</p><div class=\"facit-matte\">\\[n=\\frac{\\ln0{,}010}{\\ln0{,}5}\\approx6{,}64\\]</div></li><li><p class=\"facit-rubrik\">Tjockleken: \\(d=n\\cdot d_{1/2}\\)</p><div class=\"facit-matte\">\\[d=6{,}64\\cdot1{,}2\\approx8{,}0\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 8,0 cm.</p></div></div></div>",
     "familj": "Skärmning och halveringstjocklek",
     "formaga": [
       "procedur",
@@ -105882,7 +105882,7 @@ window.BANK = [
     "svarstyp": "flera_delar",
     "rättSvar": [
       25.0,
-      3.125,
+      6.25,
       7.972627427729669
     ],
     "tolerans": [
@@ -105936,10 +105936,10 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "Hur många procent passerar ett 6 cm tjockt blyskikt?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringstjocklekar: \\(n=\\frac{d}{d_{1/2}}\\)</p><div class=\"facit-matte\">\\[n=\\frac{6}{1{,}2}=5\\]</div></li><li><p class=\"facit-rubrik\">Andelen som passerar: \\(\\left(\\frac{1}{2}\\right)^n\\)</p><div class=\"facit-matte\">\\[\\left(\\frac{1}{2}\\right)^5=0{,}03125\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,125 %.</p></div>",
+        "fraga": "Hur många procent passerar ett 4,8 cm tjockt blyskikt?",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringstjocklekar: \\(n=\\frac{d}{d_{1/2}}\\)</p><div class=\"facit-matte\">\\[n=\\frac{4{,}8}{1{,}2}=4\\]</div></li><li><p class=\"facit-rubrik\">Andelen som passerar: \\(\\left(\\frac{1}{2}\\right)^n\\)</p><div class=\"facit-matte\">\\[\\left(\\frac{1}{2}\\right)^4=0{,}0625\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,25 %.</p></div>",
         "svarstyp": "numeriskt",
-        "rättSvar": 3.125,
+        "rättSvar": 6.25,
         "självrättning": true,
         "svarFormat": "numeriskt",
         "svarEnhet": "%",
@@ -105948,8 +105948,8 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Hur många gånger ryms 1,2 cm i 6 cm?</p>",
-        "t": "<p>Gammastrålningen halveras för varje 1,2 cm bly den passerar. Detta kallas halveringstjocklek.</p><p>Hur många procent passerar ett 6 cm tjockt blyskikt?</p>",
+        "ledtrad": "<p>Hur många gånger ryms 1,2 cm i 4,8 cm?</p>",
+        "t": "<p>Gammastrålningen halveras för varje 1,2 cm bly den passerar. Detta kallas halveringstjocklek.</p><p>Hur många procent passerar ett 4,8 cm tjockt blyskikt?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       },

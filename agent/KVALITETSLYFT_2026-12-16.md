@@ -757,3 +757,5 @@ Bilderna visar dagens vy bredvid förslaget. Lokala tester av Uppgiftslabbet e86
 - 2026-12-22, omgång 21: Fy1 9.98 a (omskriven i omgång 19) rättades mot dygnsdosen i stället för veckodosen; felet hann inte nå Kunskapsgymmet. Ma4 3.190 b var samma integral som 3.75 a och är bytt. ”Kortet anger …” är borta ur 15 Fy1-facit, textindex och grundämnen står rakt i formlerna i 13 kort, tre integraler har mellanrum före dx och fem Fy1-kort är omformulerade. Skript: `tools/delfragor-svar-…`, `fy1-kortet-anger-…`, `formeltypografi-2026-12-22.py`. `tools/givna-mellanresultat-2026-12-22.test.js` jämför nu varje delfrågas svar med kortets i alla sex bankerna.
 
 2026-12-22, Codex. Fas 5, [Fy2 – elektromagnetiska vågor och temperaturstrålning](FY2_STRALNING_2026-12-22.md). 19 ändrade uppgifter och synkning av 23 tidigare Fy2-ändringar.
+
+- 2026-12-22, omgång 22: 30 dubbletter som doldes av olika TeX-skrivsätt (\frac23 mot \frac{2}{3}, \left( mot ( osv.) har fått egna tal: 1 i Fy1, 14 i Ma1, 3 kort (4 delar) i Ma3c och 12 i Ma4. Nytt test jämför alla kort och delkort i sex banker utan hänsyn till TeX-skrivsätt.
