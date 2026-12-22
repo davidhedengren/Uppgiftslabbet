@@ -59,7 +59,7 @@ test('Nya uppgifter om att känna igen normalfördelat material',()=>{
   const erf=x=>{const s=Math.sign(x);x=Math.abs(x);const t=1/(1+.3275911*x);return s*(1-((((1.061405429*t-1.453152027)*t+1.421413741)*t-.284496736)*t+.254829592)*t*Math.exp(-x*x));};
   const neg=50*(1+erf((0-mu)/(sig*Math.SQRT2)));
   const ratt=t9.alternativ.find(a=>a.ratt).txt;
-  assert.match(ratt,new RegExp(`ungefär ${Math.round(neg)} % negativa`));
+  assert.match(ratt,new RegExp(`(?:ungefär|cirka) ${Math.round(neg)} % negativa`)); // ”cirka” sedan fas 5 (2026-12-22)
 });
 
 test('4.480: Natalies IQ 140 påverkar kvartilavståndet minst',()=>{

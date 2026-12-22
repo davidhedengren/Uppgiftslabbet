@@ -3938,4 +3938,250 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
 
-Nästa: `normalfordelat_material` 4.254–4.2151.
+Nästa: `normalfordelat_material` 4.254–4.2151, se nedan.
+
+## `normalfordelat_material`, andra delen: 4.254–4.2151
+
+37 uppgifter (`tools/bygg-fas5-ma2-normalfordelat-b-2026-12-22.py`). Därmed är området klart med alla 75 uppgifter.
+
+- Kalkylatorrubrikerna har \(\mu\) och \(\sigma\) som i första delen. 4.286 har \(P(X\le197)\) i rubrikerna, 4.2047 har \(P(-1\le X\le3)\) och 4.2050 har \(\frac{x-\mu}{\sigma}\).
+- Facit utan rubriker (4.475–4.479) har fått rubriker. 6.10 saknade steglista och har skrivits om med två steg.
+- Breda rader i 4.285 och 4.286 är uppdelade.
+- 4.475, 4.476 och 4.2048 handlar om att känna igen klockformen och har ingen formel i rubriken.
+- Två äldre tester är anpassade: ”cirka” i 4.479 och hårda tusentalsmellanslag i 4.2045.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `normalfordelning_digitala_verktyg` (72), se nedan.
+
+## `normalfordelning_digitala_verktyg`, första delen: 4.13–4.528
+
+36 uppgifter (`tools/bygg-fas5-ma2-normaldigital-a-2026-12-22.py`).
+
+- Kalkylatorrubrikerna har \(\mu\) och \(\sigma\) som i normalfördelat material. 4.87 har \(P(X\le47{,}0)\) och \(P(X\ge53{,}0)\) i rubriken.
+- 4.288 och 4.295 saknade rubriker och räknade med z-värden ur standardnormalfördelningen, som inte hör till Ma2. De är omskrivna med GeoGebras sannolikhetskalkylator och en jämförelsefördelning med \(\mu=0\) och \(\sigma=1\). Båda har nu `geogebra: true`, och ledtråden i 4.295 talar inte längre om ”inversen”.
+- 4.528 har fått rubriker. Den breda raden i 4.287 är uppdelad.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `normalfordelning_digitala_verktyg` 4.529–4.2324, se nedan.
+
+## `normalfordelning_digitala_verktyg`, andra delen: 4.529–4.2324
+
+36 uppgifter (`tools/bygg-fas5-ma2-normaldigital-b-2026-12-22.py`). Därmed är området klart med alla 72 uppgifter.
+
+- Kalkylatorrubrikerna har \(\mu\) och \(\sigma\). 4.2127 har \(2\cdot P(X\ge1{,}5)\) i rubriken, och 4.529 har fått en rubrik.
+- I 4.2322 står andelarna på var sin rad med \(P(40\le X\le50)\) och \(P(50\le X\le60)\). Breda rader i 4.2092 och 4.2228 är uppdelade.
+- 4.2220–4.2229 kallar antalet standardavvikelser från medelvärdet för \(z\). Det definieras med GeoGebras jämförelsefördelning och förklaras i facit, så det står kvar. 4.2199 (95 %-regeln) och 4.2201 (symmetri) behöver inget verktyg och har fortfarande `geogebra: false`.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `linjar_regression` (63), se nedan.
+
+## `linjar_regression`, första delen: 4.15–4.182
+
+18 uppgifter (`tools/bygg-fas5-ma2-regression-a-2026-12-22.py`). Många facit var äldre, med steg utan rubriker och flera räkningar på samma rad, så de är omskrivna för hand.
+
+- Rubriken ”Välj Linjär och läs av …” visar nu GeoGebras modell, till exempel \(y=2{,}5x+4{,}7\), och ”x = 6” i en rubrik skrivs som matematik.
+- Ordet ”extrapolation” är borttaget ur 4.140 och 4.144, eftersom det inte används i kursen. Där står i stället ”långt utanför mätintervallet”.
+- 4.136: delfacit a) visar bara lutningen, så att svaret på b) inte avslöjas.
+- 4.145, 4.147 och 4.159 bedömer varje påstående i ett eget steg med en rubrik.
+- 4.137 visar ökningen med 1 på tre rader.
+
+Svaren är oförändrade. `ma2-geogebra-regression-2026-11-05` godtar nu också ”utanför mätintervallet” i 4.146 och går igenom.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn är oförändrad.
+
+Nästa: `linjar_regression` 4.198–4.2261, se nedan.
+
+## `linjar_regression`, andra delen: 4.198–4.2261
+
+45 uppgifter (`tools/bygg-fas5-ma2-regression-b-2026-12-22.py`). Därmed är området klart med alla 63 uppgifter.
+
+- Mallrubriker som ”Lös”, ”Tolka” och ”Regression” har bytts mot rubriker med modellen eller ekvationen. Rader med ⇒, \qquad och aligned står nu en räkning per rad.
+- Facit utan steg har fått steg: 4.290 (regressionslinjen går genom medelpunkten), 4.291, 4.396–4.401 och 6.17. 4.401 visar var \(r\) läses av i GeoGebra.
+- I flervalen är svarsraden det rätta alternativets text. I 4.396 heter alternativen ”Diagram A”, ”Diagram B” och ”Diagram C”.
+- Uppgiftstexterna i 4.2100, 4.2119, 4.2246 och 4.2253 visar de två modellerna på var sin rad, eftersom de blev för breda i mobilen. Breda facitrader i 4.2112, 4.2119 och 4.2162 b) är uppdelade.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `korrelation_koefficient` (55), se nedan.
+
+## `korrelation_koefficient`, första delen: 4.126–4.190
+
+26 uppgifter (`tools/bygg-fas5-ma2-korrelation-a-2026-12-22.py`). Facit saknade rubriker.
+
+- Varje steg har nu en rubrik om vad \(r\) visar, till exempel ”\(r=-0{,}92\) ligger nära \(-1\)” eller ”Punkterna faller: \(r\) är negativ”. Orsak och samband står i ett eget steg.
+- I flervalen börjar svarsraden med det rätta alternativets text. I 4.128 heter det rätta alternativet ”Sambanden är lika starka men har motsatt riktning”, eftersom \(|r|\) är exakt lika i båda.
+- 4.168 och 4.179 har fått delat facit a) och b).
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `korrelation_koefficient` 4.221–4.2290, se nedan.
+
+## `korrelation_koefficient`, andra delen: 4.221–4.300 och 4.2052–4.2290
+
+21 uppgifter (`tools/bygg-fas5-ma2-korrelation-b-2026-12-22.py`). Facit med en enda rubrik i ord har fått steg med rubriker om vad \(r\) visar. I flervalen börjar svarsraden med det rätta alternativets text.
+
+- 4.289: summatecknet är borta. Facit prövar först \(a\) i GeoGebra och visar sedan villkoret för en vågrät regressionslinje. Uppgiften får `geogebra: true`.
+- 4.292: handkontrollen med formeln för \(r\) är ersatt med GeoGebra, som visar 0.1612. Ma2 använder inte formeln.
+- 4.300: \(r\) bestäms i GeoGebra i stället för med räknarens LinReg. Ledtrådarna är ändrade, och uppgiften får `geogebra: true`.
+- 4.221: det rätta alternativet heter ”Sambanden är lika starka men har motsatt riktning”, eftersom \(|r|\) är lika.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `korrelation_koefficient` 4.376–4.383, se nedan.
+
+## `korrelation_koefficient`, tredje delen: 4.376–4.383
+
+8 uppgifter med 23 delkort (`tools/bygg-fas5-ma2-korrelation-c-2026-12-22.py`). Därmed är området klart med alla 55 uppgifter.
+
+- Facit var löpande text per del. Nu har varje del en steglista med rubriker, till exempel ”Klass A i GeoGebra: läs av \(r\)”, och det värde som GeoGebra visar på raden r. Alla värden är kontrollerade med Python.
+- Figurerna i facit är flyttade oförändrade in i rätt steg.
+- Delar med flerval i Kunskapsgymmet har en svarsrad som är det rätta alternativets text.
+- 4.381 prövar heltal i kalkylbladet i stället för en lista med glidare.
+- `ma2-geogebra-regression-2026-11-05` kontrollerar nu 4.383 b) i den nya formen.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `tabeller_diagram` (62), se nedan.
+
+## `tabeller_diagram`, första delen: 4.307–4.2011
+
+29 uppgifter (`tools/bygg-fas5-ma2-tabeller-a-2026-12-22.py`).
+
+- Mallrubriker som ”Läs av i diagrammet”, ”Addera” och ”Andel” säger nu vad som läses av eller räknas, till exempel ”Vecka 37 minus vecka 39: \(50-20\)” och ”Stapeln för banan”.
+- Rena avläsningar utan räkning har rubriker i ord: 4.307, 4.308, 4.309, 4.500, 4.502, 4.503, 4.505, 4.510 och 4.2007.
+- 4.308, 4.312, 4.314, 4.318 och 4.320 saknade steglista och har fått nya facit.
+- I 4.320 står ”cirka 79 %” i det rätta alternativet och i `rättSvar`.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `tabeller_diagram` 4.2061–4.2196, se nedan.
+
+## `tabeller_diagram`, andra delen: 4.2061–4.2196
+
+33 uppgifter (`tools/bygg-fas5-ma2-tabeller-b-2026-12-22.py`).
+
+- Rubriker som ”Läs av”, ”Subtrahera”, ”Andel”, ”Skillnad”, ”Jämför” och ”Kontroll” säger nu vad som räknas, till exempel ”Tomma platser: \(248-210\)” och ”Andelen 2024: \(\dfrac{425}{1\,200}\)”.
+- Rader med \qquad, ⇒ och aligned är uppdelade så att det blir en räkning per rad.
+- 4.2064 och 4.2071 har fått nya facit.
+- I flervalen 4.2185, 4.2186 och 4.2190 börjar svarsraden med det rätta alternativets text.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Kapitel 4 (statistik) i Ma2c är därmed klart i fas 5. Nästa: kapitel 5, de programspecifika områdena för Ma2a och Ma2b (188 uppgifter), se nedan.
+
+## Kapitel 5, `ekonomiprogrammet` (Ma2b), första delen: 5.01–5.20
+
+20 uppgifter (`tools/bygg-fas5-ma2-ekonomi-a-2026-12-22.py`).
+
+- Nästan alla facit hade tomma rubriker (”—”) och en mening per steg. De har fått steglistor med rubriker som säger vad som görs, formeln utskriven och en räkning per rad.
+- Uppgifter med a), b) och c) har delade facit.
+- Mallledtrådarna ”Identifiera startvärde och förändringsfaktor …” och ”Skilj på riktning, styrka och orsak …” är ersatta med ledtrådar för varje uppgift.
+- Svaren är kontrollräknade: regressionerna och r i 5.07 och 5.15, normalfördelningen i 5.03, 5.12 och 5.17 och skärningarna.
+- Svarsraderna ligger nu inom toleransen: 156 600 kr i 5.08 och 13 order i 5.17 c.
+- `facit-enhet-2026-11-06.test.js` godtar hårt mellanslag i ”119 000 kr”.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `ekonomiprogrammet` 5.21–5.177, se nedan.
+
+## `ekonomiprogrammet`, andra delen: 5.21–5.177 (området klart)
+
+23 uppgifter (`tools/bygg-fas5-ma2-ekonomi-b-2026-12-22.py`).
+
+- Facit med tomma rubriker har fått steglistor.
+- Maximipunkter bestäms med nollställenas symmetri, och olikheterna i 5.22 och 5.63 löses med pq-formeln.
+- I 5.62 bestäms a med att maximipunkten ligger mitt emellan nollställena p = 40 och p = a/20. Den gamla jämförelsen V(69) = V(71) är borttagen.
+- Skärningar mellan linjära och exponentiella modeller (5.23, 5.26) löses grafiskt i GeoGebra.
+- 5.23 och 5.26 har två delkort men tre delar på papper, och 5.62 har fyra delkort men tre delar. De har fått eget huvudfacit.
+- Uppgiftstexterna i 5.23, 5.26 och 5.61 har inte längre \qquad.
+
+Svaren är kontrollräknade och oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `samhallsvetenskapsprogrammet` (42 kvar att granska), se nedan.
+
+## `samhallsvetenskapsprogrammet` (Ma2b), första delen: 5.103–5.128
+
+24 uppgifter (`tools/bygg-fas5-ma2-samhalle-a-2026-12-22.py`).
+
+- Facit med tomma rubriker har fått steglistor.
+- Ekvationssystemen löses med additionsmetoden och rubriker som visar villkoren.
+- Olikheten i 5.117 löses med pq-formeln, och regressionerna i 5.108 och 5.111 görs i GeoGebra.
+- Ledtråden i 5.105 hade ordet ”extrapolation” och den i 5.126 formeln −b/(2a). Båda är bytta.
+- Uppgiftstexten i 5.122 har inte längre \qquad.
+
+Svaren är kontrollräknade och oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `samhallsvetenskapsprogrammet` 5.129–5.188, se nedan.
+
+## `samhallsvetenskapsprogrammet`, andra delen: 5.129–5.188 (området klart)
+
+18 uppgifter (`tools/bygg-fas5-ma2-samhalle-b-2026-12-22.py`).
+
+- Facit med tomma rubriker har fått steglistor.
+- Skärningarna i 5.131 löses grafiskt i GeoGebra.
+- 5.174 löses med logaritmer och kontrolleras grafiskt.
+- 5.183–5.188 hade rubriker utan formel. Nu visar en rubrik i varje uppgift räkningen.
+- Ledtråden i 5.136 talar om Sofia, inte om ”eleven”.
+
+Svaren är kontrollräknade och oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `vard_omsorgsprogrammet`, se nedan.
+
+## `vard_omsorgsprogrammet`, första delen: 5.31–5.52
+
+21 uppgifter (`tools/bygg-fas5-ma2-vard-a-2026-12-22.py`). Området har 42 uppgifter.
+
+- Facit med tomma rubriker har fått steglistor med formel i rubriken.
+- Exponentialekvationerna i 5.35, 5.39 och 5.42 löses grafiskt i GeoGebra som skärning med en vågrät linje.
+- I 5.50 hittas symmetrilinjen mitt mellan nollställena 2 och 13.
+- I 5.31 och 5.43 hade alla tre delkorten samma ledtråd. Nu har varje delkort en egen ledtråd.
+- 5.31 och 5.43 har tre delkort men två delar på papper och har därför fått ett eget huvudfacit.
+
+Svaren är kontrollräknade och oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `vard_omsorgsprogrammet` 5.53–5.180, se nedan.
+
+## `vard_omsorgsprogrammet`, andra delen: 5.53–5.180 (området klart)
+
+21 uppgifter (`tools/bygg-fas5-ma2-vard-b-2026-12-22.py`).
+
+- 5.56 löses med pq-formeln, och maxvärdet hittas med symmetrilinjen.
+- 5.54, 5.59 och 5.175 b löses grafiskt i GeoGebra.
+- 5.56, 5.57 och 5.60 har eget huvudfacit, och varje delkort har en egen ledtråd.
+- 5.160 har alternativet ”Cirka 90 % …” i stället för ”Ungefär 90 % …”.
+- 5.179 räknas dos för dos. Ett avrundningsfel i mellanledet är rättat till 221,7 mg.
+
+Svaren är kontrollräknade och oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `vvs_fastighetsprogrammet` (43).

@@ -2780,3 +2780,280 @@ test('normalfördelat material (4.06–4.253): μ och σ i rubrikerna, cirka och
   }
   assert.match(id('4.80').s, /sannolikhetskalkylator: \\\(\\mu=500\\\), \\\(\\sigma=12\\\)/);
 });
+
+test('normalfördelat material (4.254–4.2151): μ och σ i rubrikerna, rubriker i alla steg', () => {
+  const ids = ['4.254', '4.255', '4.256', '4.257', '4.258', '4.259', '4.260', '4.261', '4.262', '4.263', '4.264', '4.285', '4.286',
+    '4.298', '4.301', '4.304', '4.306', '4.475', '4.476', '4.477', '4.478', '4.479', '6.10', '4.2042', '4.2043', '4.2044', '4.2045',
+    '4.2046', '4.2047', '4.2048', '4.2049', '4.2050', '4.2051', '4.2148', '4.2149', '4.2150', '4.2151'];
+  const utanFormel = ['4.475', '4.476', '4.2048'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, q.alternativ, (q.spelDelar || []).map(d => [d.s, d.ledtrad, d.alternativ])]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|aligned|gathered|alltså|[Uu]ngefär|dessutom|\bCa\b/, x);
+    if (!utanFormel.includes(x)) assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /<li><p>/, x);
+  }
+  assert.match(id('6.10').s, /facit-steglista/);
+  assert.match(id('4.285').s, /80\\,920/);
+});
+
+test('normalfördelning med digitala verktyg (4.13–4.528): μ och σ i rubrikerna, GeoGebra i stället för z-värden', () => {
+  const ids = ['4.13', '4.26', '4.27', '4.45', '4.53', '4.57', '4.58', '4.70', '4.81', '4.87', '4.89', '4.95', '4.100', '4.104',
+    '4.110', '4.116', '4.117', '4.123', '4.124', '4.151', '4.152', '4.153', '4.178', '4.217', '4.218', '4.237', '4.287', '4.288',
+    '4.295', '4.522', '4.523', '4.524', '4.525', '4.526', '4.527', '4.528'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, q.alternativ, (q.spelDelar || []).map(d => [d.s, d.ledtrad, d.alternativ])]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|aligned|gathered|alltså|[Uu]ngefär|dessutom|\bCa\b/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /<li><p>/, x);
+  }
+  for (const x of ['4.288', '4.295']) {
+    const q = id(x);
+    assert.equal(q.geogebra, true, x);
+    assert.doesNotMatch(q.s + q.ledtrad, /\bz\b|standardnormal|inversen/, x);
+  }
+  assert.deepEqual(id('4.288').rättSvar, [2.41, 0.194]);
+  assert.deepEqual(id('4.295').rättSvar, [7.8, 25]);
+});
+
+test('normalfördelning med digitala verktyg (4.529–4.2324): μ, σ och P(...) i rubrikerna, en räkning per rad', () => {
+  const ids = ['4.529', '4.530', '4.2086', '4.2087', '4.2088', '4.2089', '4.2090', '4.2091', '4.2092', '4.2093', '4.2094', '4.2095',
+    '4.2120', '4.2121', '4.2122', '4.2123', '4.2124', '4.2125', '4.2126', '4.2127', '4.2199', '4.2201', '4.2206', '4.2213', '4.2214',
+    '4.2220', '4.2221', '4.2224', '4.2225', '4.2227', '4.2228', '4.2229', '4.2312', '4.2322', '4.2323', '4.2324'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, q.alternativ, (q.spelDelar || []).map(d => [d.s, d.ledtrad, d.alternativ])]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|aligned|gathered|alltså|[Uu]ngefär|dessutom|\bCa\b/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /<li><p>/, x);
+  }
+  assert.match(id('4.2322').s, /P\(50\\le X\\le60\)\\approx23\{,\}56/);
+});
+
+test('linjär regression (4.15–4.182): rubriker med modellen, en räkning per rad, inget ”extrapolation”', () => {
+  const ids = ['4.15', '4.24', '4.136', '4.137', '4.138', '4.139', '4.140', '4.141', '4.143', '4.144', '4.145', '4.146',
+    '4.147', '4.148', '4.158', '4.159', '4.160', '4.182'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, q.alternativ, (q.spelDelar || []).map(d => [d.s, d.ledtrad, d.alternativ])]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|aligned|gathered|alltså|[Uu]ngefär|dessutom|\bCa\b|[Ee]xtrapol/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /<li><p>/, x);
+  }
+  assert.match(id('4.138').s, /Välj Linjär och läs av modellen för tabellens värden: \\\(y=2\{,\}5x\+4\{,\}7\\\)/);
+  assert.doesNotMatch(id('4.136').spelDelar[0].s, /5\{,\}09/);
+});
+
+test('linjär regression (4.198–4.2261): rubriker med modellen, flervalens svar är alternativets text', () => {
+  const ids = ['4.198', '4.230', '4.290', '4.291', '4.396', '4.397', '4.398', '4.399', '4.400', '4.401', '6.17', '4.2056',
+    '4.2057', '4.2058', '4.2059', '4.2060', '4.2096', '4.2097', '4.2098', '4.2099', '4.2100', '4.2101', '4.2102', '4.2103',
+    '4.2104', '4.2105', '4.2112', '4.2113', '4.2114', '4.2115', '4.2116', '4.2117', '4.2118', '4.2119', '4.2162', '4.2245',
+    '4.2246', '4.2248', '4.2250', '4.2252', '4.2253', '4.2255', '4.2256', '4.2260', '4.2261'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, q.alternativ, (q.spelDelar || []).map(d => [d.s, d.ledtrad, d.alternativ])]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|aligned|gathered|alltså|[Uu]ngefär|dessutom|\bCa\b|[Ee]xtrapol/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /<li><p>/, x);
+    if (q.alternativ) {
+      const ratt = q.alternativ.filter(a => a.ratt).map(a => a.txt);
+      assert.ok(ratt.some(t => q.s.includes('<strong>Svar:</strong> ' + t)), x);
+    }
+  }
+  assert.deepEqual(id('4.396').alternativ.map(a => a.txt), ['Diagram A', 'Diagram B', 'Diagram C']);
+  assert.doesNotMatch(id('4.2100').t, /qquad/);
+});
+
+test('korrelationskoefficient (4.126–4.190): rubriker om r, flervalens svar börjar med alternativets text', () => {
+  const ids = ['4.126', '4.127', '4.128', '4.129', '4.130', '4.131', '4.132', '4.133', '4.134', '4.135', '4.149', '4.150',
+    '4.161', '4.162', '4.167', '4.168', '4.169', '4.170', '4.179', '4.180', '4.185', '4.186', '4.187', '4.188', '4.189', '4.190'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, q.alternativ, (q.spelDelar || []).map(d => [d.s, d.ledtrad, d.alternativ])]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|aligned|gathered|alltså|[Uu]ngefär|dessutom|\bCa\b/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /<li><p>/, x);
+    if (q.alternativ) {
+      const ratt = q.alternativ.filter(a => a.ratt).map(a => a.txt);
+      assert.ok(ratt.some(t => q.s.includes('<strong>Svar:</strong> ' + t)), x);
+    }
+  }
+  assert.ok(id('4.128').alternativ.some(a => a.ratt && a.txt === 'Sambanden är lika starka men har motsatt riktning'));
+});
+
+test('korrelationskoefficient (4.221–4.2290): rubriker om r, inga summatecken eller formel för r', () => {
+  const ids = ['4.221', '4.238', '4.289', '4.292', '4.300', '4.2052', '4.2053', '4.2054', '4.2055', '4.2106', '4.2107',
+    '4.2108', '4.2109', '4.2110', '4.2111', '4.2128', '4.2129', '4.2130', '4.2131', '4.2132', '4.2290'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, q.alternativ, (q.spelDelar || []).map(d => [d.s, d.ledtrad, d.alternativ])]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|aligned|gathered|alltså|[Uu]ngefär|dessutom|\bCa\b|\\\\sum|\\\\sqrt|LinReg/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /<li><p>/, x);
+    if (q.alternativ) {
+      const ratt = q.alternativ.filter(a => a.ratt).map(a => a.txt);
+      assert.ok(ratt.some(t => q.s.includes('<strong>Svar:</strong> ' + t)), x);
+    }
+  }
+  assert.equal(id('4.300').geogebra, true);
+  assert.equal(id('4.289').geogebra, true);
+  assert.match(id('4.292').s, /0\.1612/);
+});
+
+test('korrelationskoefficient (4.376–4.383): steglista per del, GeoGebras r och figurerna kvar', () => {
+  const ids = ['4.376', '4.377', '4.378', '4.379', '4.380', '4.381', '4.382', '4.383'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, (q.spelDelar || []).map(d => [d.s, d.ledtrad, d.alternativ])]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|aligned|gathered|alltså|[Uu]ngefär|dessutom|\bCa\b|\\\\sum|\\\\sqrt/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /<svg/, x);
+    for (const d of q.spelDelar || []) {
+      if (!d.alternativ) continue;
+      const ratt = d.alternativ.find(a => a.ratt).txt;
+      assert.ok(d.s.includes('<strong>Svar:</strong> ' + ratt), x + d.etikett);
+    }
+  }
+  assert.match(id('4.376').spelDelar[2].s, /−0\.2514/);
+  assert.match(id('4.379').spelDelar[1].s, /−0\.6411/);
+});
+
+test('tabeller och diagram (4.307–4.2011): rubriker som säger vad som läses av eller räknas', () => {
+  const ids = ['4.307', '4.308', '4.309', '4.312', '4.314', '4.318', '4.320', '4.500', '4.501', '4.502', '4.503', '4.505',
+    '4.506', '4.507', '4.508', '4.509', '4.510', '4.2000', '4.2001', '4.2002', '4.2003', '4.2004', '4.2005', '4.2006',
+    '4.2007', '4.2008', '4.2009', '4.2010', '4.2011'];
+  const ord = ['4.307', '4.308', '4.309', '4.500', '4.502', '4.503', '4.505', '4.510', '4.2007'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, q.alternativ, (q.spelDelar || []).map(d => [d.s, d.ledtrad, d.alternativ])]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|aligned|gathered|alltså|[Uu]ngefär|dessutom|\bCa\b/, x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.doesNotMatch(q.s, /facit-rubrik">(Läs av i (diagrammet|tabellen)|Addera|Andel|Skillnad)</, x);
+    if (!ord.includes(x)) assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    if (q.alternativ) {
+      const ratt = q.alternativ.filter(a => a.ratt).map(a => a.txt);
+      assert.ok(ratt.some(t => q.s.includes('<strong>Svar:</strong> ' + t)), x);
+    }
+  }
+  assert.equal(id('4.320').rättSvar, 'Nej, B har cirka 79 % klara totalt, medan A har 70 %.');
+});
+
+test('tabeller och diagram (4.2061–4.2196): rubriker som säger vad som räknas, en räkning per rad', () => {
+  const ids = ['4.2061', '4.2062', '4.2063', '4.2064', '4.2065', '4.2066', '4.2067', '4.2068', '4.2069', '4.2070', '4.2071',
+    '4.2072', '4.2073', '4.2133', '4.2134', '4.2135', '4.2136', '4.2137', '4.2138', '4.2160', '4.2161', '4.2168', '4.2183',
+    '4.2185', '4.2186', '4.2187', '4.2188', '4.2189', '4.2190', '4.2191', '4.2193', '4.2195', '4.2196'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, q.alternativ]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|aligned|gathered|alltså|[Uu]ngefär|dessutom|\bCa\b/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /facit-rubrik">(Läs av|Subtrahera|Addera|Andel|Skillnad|Jämför|Kontroll|Lös|Antal)</, x);
+    if (q.alternativ) {
+      const ratt = q.alternativ.filter(a => a.ratt).map(a => a.txt);
+      assert.ok(ratt.some(t => q.s.includes('<strong>Svar:</strong> ' + t)), x);
+    }
+  }
+});
+
+test('ekonomiprogrammet (5.01–5.20): steglistor med rubriker i stället för tomma rubriker och mallledtrådar', () => {
+  const ids = ['5.01', '5.02', '5.03', '5.04', '5.05', '5.06', '5.07', '5.08', '5.09', '5.10', '5.11', '5.12', '5.13',
+    '5.14', '5.15', '5.16', '5.17', '5.18', '5.19', '5.20'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, q.alternativ, (q.spelDelar || []).map(d => [d.s, d.ledtrad])]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|aligned|gathered|alltså|[Uu]ngefär|dessutom|\bCa\b/, x);
+    assert.doesNotMatch(q.s, /facit-rubrik">—</, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.ledtrad, /Identifiera startvärde och förändringsfaktor|Skilj på riktning, styrka och orsak/, x);
+  }
+  assert.match(id('5.08').s, /156\s600 kr/);
+  assert.match(id('5.15').s, /1\{,\}129\^x/);
+  assert.equal(id('5.14').alternativ.find(a => a.ratt).txt, 'Butik B');
+});
+
+test('ekonomiprogrammet (5.21–5.177): steglistor, pq-formeln och grafisk lösning i GeoGebra', () => {
+  const ids = ['5.21', '5.22', '5.23', '5.24', '5.25', '5.26', '5.27', '5.28', '5.29', '5.30', '5.61', '5.62', '5.63',
+    '5.67', '5.138', '5.139', '5.140', '5.142', '5.150', '5.151', '5.152', '5.173', '5.177'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, (q.spelDelar || []).map(d => [d.s, d.ledtrad])]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|aligned|gathered|alltså|[Uu]ngefär|dessutom|\bCa\b/, x);
+    assert.doesNotMatch(q.s, /facit-rubrik">—</, x);
+    if (x !== '5.27') assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.ledtrad, /Identifiera startvärde och förändringsfaktor|Skilj på riktning, styrka och orsak|Identifiera \\\(\\mu/, x);
+  }
+  for (const x of ['5.23', '5.26', '5.61']) assert.doesNotMatch(id(x).t, /qquad/, x);
+  assert.match(id('5.23').s, /c\)<\/span>/);
+  assert.match(id('5.62').spelDelar[3].s, /p\\le100/);
+  assert.match(id('5.22').s, /50\\pm5/);
+});
+
+test('samhällsvetenskapsprogrammet (5.103–5.128): steglistor, inga förbjudna begrepp i ledtrådarna', () => {
+  const ids = ['5.103', '5.104', '5.105', '5.106', '5.107', '5.108', '5.109', '5.110', '5.111', '5.113', '5.115', '5.116',
+    '5.117', '5.118', '5.119', '5.120', '5.121', '5.122', '5.123', '5.124', '5.125', '5.126', '5.127', '5.128'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, q.alternativ, (q.spelDelar || []).map(d => [d.s, d.ledtrad])]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|aligned|gathered|alltså|[Uu]ngefär|dessutom|\bCa\b|extrapol|interpol/, x);
+    assert.doesNotMatch(q.s, /facit-rubrik">—</, x);
+    if (x !== '5.128') assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    if (q.alternativ) assert.ok(q.alternativ.filter(a => a.ratt).some(a => q.s.includes('<strong>Svar:</strong> ' + a.txt)), x);
+  }
+  assert.doesNotMatch(id('5.126').ledtrad, /2a/);
+  assert.doesNotMatch(id('5.122').t, /qquad/);
+  assert.match(id('5.117').s, /6\\pm\\sqrt6/);
+});
+
+test('samhällsvetenskapsprogrammet (5.129–5.188): steglistor med formel i rubriken', () => {
+  const ids = ['5.129', '5.130', '5.131', '5.132', '5.133', '5.134', '5.135', '5.136', '5.168', '5.169', '5.174', '5.178',
+    '5.183', '5.184', '5.185', '5.186', '5.187', '5.188'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, q.alternativ]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|aligned|gathered|alltså|[Uu]ngefär|dessutom|\bCa\b|extrapol|[Ee]levens/, x);
+    assert.doesNotMatch(q.s, /facit-rubrik">—</, x);
+    if (x !== '5.168') assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    if (q.alternativ) assert.ok(q.alternativ.filter(a => a.ratt).some(a => q.s.includes('<strong>Svar:</strong> ' + a.txt)), x);
+  }
+  assert.doesNotMatch(id('5.131').t, /qquad/);
+  assert.match(id('5.174').s, /1\{,\}0137/);
+});
+
+test('vård och omsorg (5.31–5.52): steglistor, egna ledtrådar och eget huvudfacit', () => {
+  const ids = ['5.31', '5.32', '5.34', '5.35', '5.36', '5.37', '5.39', '5.40', '5.42', '5.43', '5.46', '5.47', '5.49',
+    '5.50', '5.51', '5.52'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, q.alternativ, q.spelDelar]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|aligned|gathered|alltså|[Uu]ngefär|dessutom|\bCa\b|extrapol/, x);
+    assert.doesNotMatch(q.s, /facit-rubrik">—</, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+  }
+  for (const x of ['5.31', '5.43']) {
+    const d = id(x).spelDelar;
+    assert.equal(new Set(d.map(k => k.ledtrad)).size, 3, x);
+  }
+  assert.match(id('5.43').s, /17\s520/);
+  assert.match(id('5.51').s, /x_T=10/);
+});
+
+test('vård och omsorg (5.53–5.180): steglistor, grafisk lösning och eget huvudfacit', () => {
+  const ids = ['5.54', '5.55', '5.56', '5.57', '5.58', '5.59', '5.60', '5.64', '5.68', '5.146', '5.147', '5.157', '5.158',
+    '5.175', '5.179'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, q.alternativ, q.spelDelar]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|aligned|gathered|alltså|[Uu]ngefär|dessutom|\bCa\b|extrapol/, x);
+    assert.doesNotMatch(q.s, /facit-rubrik">—</, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+  }
+  for (const x of ['5.56', '5.57', '5.60']) {
+    const d = id(x).spelDelar;
+    assert.equal(new Set(d.map(k => k.ledtrad)).size, 3, x);
+  }
+  assert.match(id('5.56').s, /pq-formeln/);
+  assert.match(id('5.179').s, /221\{,\}7/);
+  assert.match(id('5.160').alternativ.find(a => a.ratt).txt, /^Cirka 90 %/);
+});

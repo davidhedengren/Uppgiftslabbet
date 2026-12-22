@@ -36,7 +36,7 @@ fy1 3.25 1681a9eb12 | Diagram med t (s) från 0 till 14 på den vågräta axeln 
 fy1 3.26 86a1c00ae5 | Diagram med t (s) från 0 till 6 på den vågräta axeln och v (m/s) från 0 till 12 på den lodräta. Grafen är en rät linje från (0; 0) till (6; 12).
 fy1 3.27 af12fb2fe1 | Ballong som stiger med farten 5,0 m/s. En sandsäck har lossnat under ballongen, 80 m över marken.
 fy1 3.29 b0e381dce8 | Tåg på ett rakt spår mellan station A och station B. Avståndet är 2,4 km. Tåget accelererar, håller konstant fart 24 m/s och bromsar till sist.
-fy1 3.31 2b81edd176 | Diagram med t (s) från 0 till 16 på den vågräta axeln och v (m/s) från 0 till 8 på den lodräta. Graf A är en rät linje från (0; 4) till (16; 4). Graf B är en rät linje från (0; 0) till (16; 8).
+fy1 3.31 93c181bedf | Diagram med t (s) från 0 till 16 på den vågräta axeln och v (m/s) från 0 till 8 på den lodräta. Graf A är en rät linje från (0; 4) till (16; 4). Graf B är en rät linje från (0; 0) till (16; 8).
 fy1 3.242 2398dd3fff | Diagram med t (s) från 0 till 6 på den vågräta axeln och x (m) från 0 till 25 på den lodräta. Grafen är en rät linje från (0; 4) till (6; 25).
 fy1 3.32 63f530882c | Diagram med t (s) från 0 till 20 på den vågräta axeln och v (m/s) från 0 till 8 på den lodräta. Grafen består av raka delar mellan punkterna (0; 0), (6; 8), (16; 8) och (20; 0).
 fy1 3.33 0f154be23c | Diagram med t (s) från 0 till 20 på den vågräta axeln och v (m/s) från 0 till 4 på den lodräta. Grafen består av raka delar mellan punkterna (0; 0), (6; 3) och (20; 3).
@@ -74,7 +74,7 @@ fy1 3.78 6dda918433 | Diagram med t (s) från 0 till 12 på den vågräta axeln 
 fy1 3.80 5795934e30 | Vagn i början av en rak sträcka som är 24 m.
 fy1 3.84 b4734f0ec4 | Diagram med t (s) från 0 till 8 på den vågräta axeln och v (m/s) från 0 till 20 på den lodräta. Grafen är en rät linje från (0; 20) till (8; 0).
 fy1 3.87 6c676dea81 | Hus med en balkong 4,0 m över marken. Bollen kastas uppåt från balkongen med begynnelsefarten v₀.
-fy1 3.91 f6b19a07a6 | Tåg på ett rakt spår. En pil åt höger visar begynnelsefarten 30 m/s och en pil åt vänster visar bromsningen 0,50 m/s².
+fy1 3.91 f6b19a07a6 | Tåg på ett rakt spår med loket längst fram till höger. En pil åt höger visar begynnelsefarten 30 m/s och en pil åt vänster visar bromsningen 0,50 m/s².
 fy1 3.106 b743b33f6f | Diagram med t (s) från 0 till 28 på den vågräta axeln och v (m/s) från −8 till 8 på den lodräta. Grafen består av raka delar mellan punkterna (0; 0), (4; 8), (10; 8), (14; 0), (18; −6), (24; −6) och (28; 0).
 fy1 3.247 635a78019a | Diagram med t (s) från 0 till 9 på den vågräta axeln och v (m/s) från 0 till 7 på den lodräta. Grafen består av raka delar mellan punkterna (0; 5), (4; 5) och (9; 7).
 fy1 3.107 f300e8bb02 | Diagram med t (s) från 0 till 26 på den vågräta axeln och v (m/s) från −9 till 9 på den lodräta. Grafen består av raka delar mellan punkterna (0; 0), (4; 6), (10; 6), (14; 0), (18; −9), (22; −9) och (26; 0).
@@ -213,7 +213,7 @@ fy1 4.225 00066af58b | Vagn på 250 kg som rör sig åt höger och trycker ihop 
 fy1 4.226 1556b24917 | Kloss på 4,0 kg på ett plan som lutar 30°.
 fy1 4.228 63c779db5e | Fjäderboll som faller. Luftmotståndet pekar uppåt och tyngdkraften Fg pekar nedåt.
 fy1 4.228 39860c308d | Graf över farten v i m/s mot tiden t i s. Farten börjar på 0, ökar snabbt i början och sedan allt långsammare. Den närmar sig den streckade linjen vid 6,8 m/s och är nästan där efter 2 s.
-fy1 4.230 f06946426d | Pråm på 4000 kg. Linkrafterna F₁ och F₂ pekar framåt åt var sin sida och bildar vardera 30° med färdriktningen.
+fy1 4.230 f06946426d | En pråm på 4000 kg sedd ovanifrån. Två linor drar i fören med 800 N var och bildar 30° med färdriktningen, åt var sin sida.
 fy1 4.231 f80d4f220f | Rymdfarkost med nosen åt höger. Från motorn pekar en kraft på 2,4 kN åt vänster, på gaserna.
 fy1 4.232 44244f54d6 | Person sedd uppifrån med armarna rakt ut åt sidorna. I varje hand drar en kabel med 200 N snett bakåt och utåt, 40° från riktningen rakt bakåt.
 fy1 4.233 2ea49cb1e7 | Vagn på marken. Kraften 180 N pekar snett uppåt åt höger, 35° över marken.

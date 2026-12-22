@@ -1,0 +1,899 @@
+# fy2 3.586
+R Kapacitiv reaktans: \(X_C=\dfrac{1}{2\pi fC}\)
+P Reaktansen och frekvensen är omvänt proportionella. Reaktansen ska bli en fjärdedel så stor, från 120 Ω till 30 Ω. Då måste frekvensen bli fyra gånger så hög.
+M f=4\cdot50=200\ \mathrm{Hz}
+S Frekvensen är 200 Hz.
+# fy2 3.587
+R Reaktanserna beror olika på frekvensen: \(X_L=2\pi fL\) och \(X_C=\dfrac{1}{2\pi fC}\)
+P Spolens reaktans ökar när frekvensen ökar. Kondensatorns reaktans minskar.
+R Läs av tabellen
+P När frekvensen fördubblas ökar reaktansen hos P från 18 Ω till 36 Ω. Reaktansen hos Q halveras, från 72 Ω till 36 Ω.
+S Komponent P är spolen.
+# fy2 3.588
+R Spolens reaktans: \(X_L=\dfrac{U}{I}\)
+M X_L=\frac{6,0}{0,15}=40\ \Omega
+R Induktiv reaktans: \(X_L=2\pi fL\), lös ut \(L\)
+M L=\frac{X_L}{2\pi f}=\frac{40}{2\pi\cdot100}\approx0,0637\ \mathrm H
+S Induktansen är 64 mH.
+# fy2 3.589
+R Kondensatorns reaktans: \(X_C=\dfrac{U}{I}\)
+M X_C=\frac{8,0}{0,40}=20\ \Omega
+R Kapacitiv reaktans: \(X_C=\dfrac{1}{2\pi fC}\), lös ut \(f\)
+M f=\frac{1}{2\pi CX_C}=\frac{1}{2\pi\cdot25\cdot10^{-6}\cdot20}\approx318\ \mathrm{Hz}
+S Frekvensen är 318 Hz.
+# fy2 3.590
+R Svängningsfrekvensen i en LC-krets: \(f_0=\dfrac{1}{2\pi\sqrt{LC}}\)
+P När kapacitansen blir nio gånger så stor blir \(\sqrt{LC}\) tre gånger så stor. Frekvensen blir då en tredjedel så hög.
+M f=\frac{900}{3}=300\ \mathrm{Hz}
+S Den nya svängningsfrekvensen är 300 Hz.
+# fy2 3.591
+R Resonansfrekvens: \(f_0=\dfrac{1}{2\pi\sqrt{LC}}\)
+P Frekvensen är oförändrad om produkten \(LC\) är lika stor som förut.
+R Dubbel induktans kräver halv kapacitans
+M C=\frac{12}{2}=6\ \text{μF}
+S Den nya kondensatorn ska ha kapacitansen 6 μF.
+# fy2 3.592
+R Impedans i en seriekrets: \(Z=\sqrt{R^2+(X_L-X_C)^2}\)
+P Impedansen är minst när reaktanserna är lika stora. Då är strömmen störst.
+R Läs av tabellen
+P Vid 200 Hz har både spolen och kondensatorn reaktansen 40 Ω.
+S Strömmen är störst vid 200 Hz.
+# fy2 3.593
+R Impedans i en seriekrets: \(Z=\sqrt{R^2+(X_L-X_C)^2}\)
+M Z=\sqrt{12^2+(21-16)^2}=13\ \Omega
+R Strömmens effektivvärde: \(I=\dfrac{U}{Z}\)
+M I=\frac{26}{13}=2,0\ \mathrm A
+S Strömmens effektivvärde är 2,0 A.
+# fy2 3.594
+R Reaktansernas frekvensberoende
+P Spolens reaktans är proportionell mot frekvensen och kondensatorns är omvänt proportionell. Om frekvensen blir \(k\) gånger så hög blir reaktanserna \(15k\) och \(\dfrac{60}{k}\), mätt i ohm.
+R Sätt reaktanserna lika
+M 15k=\frac{60}{k}
+M k^2=4
+P Frekvensen är positiv, så \(k=2\).
+M f=2\cdot100=200\ \mathrm{Hz}
+S Reaktanserna är lika stora vid 200 Hz.
+# fy2 3.595
+R Ideal transformator: spänningen per varv är lika stor på båda sidor
+M \frac{24}{600}=0,040\ \text{V per varv}
+R Antalet varv som ger 6,0 V
+M N_2=\frac{6,0}{0,040}=150
+S Uttaget efter 150 varv ska användas.
+# fy2 3.596
+R Strömmen vid varje spänning: \(I=\dfrac{P}{U}\)
+M I_1=\frac{12\,000}{300}=40\ \mathrm A
+M I_2=\frac{12\,000}{600}=20\ \mathrm A
+R Värmeförlusten i ledningen: \(P_{\text{förlust}}=RI^2\)
+M 0,80\cdot40^2=1\,280\ \mathrm W
+M 0,80\cdot20^2=320\ \mathrm W
+R Skillnaden mellan förlusterna
+M 1\,280-320=960\ \mathrm W
+S Värmeförlusten minskar med 960 W.
+# fy2 3.597
+R Effekten på varje sida: \(P=UI\)
+M P_1=120\cdot0,50=60\ \mathrm W
+M P_2=18\cdot3,0=54\ \mathrm W
+R Verkningsgrad: \(\eta=\dfrac{P_2}{P_1}\)
+M \eta=\frac{54}{60}=0,90
+S Verkningsgraden är 90 %.
+# fy2 3.598
+R Vid resonans är strömmen störst
+P Spolens och kondensatorns reaktanser tar ut varandra, så impedansen är som minst.
+R Läs av tabellen
+P Den största strömmen är 82 mA, och den mäts vid 500 Hz.
+S Resonansfrekvensen är cirka 500 Hz.
+# fy2 3.599
+R Från en positiv topp till nästa negativa är det en halv period
+M \frac T2=0,90-0,40=0,50\ \mathrm{ms}
+M T=1,0\ \mathrm{ms}
+R Frekvens: \(f=\dfrac1T\)
+M f=\frac{1}{1,0\cdot10^{-3}}=1,0\cdot10^3\ \mathrm{Hz}
+S Kretsen svänger med frekvensen 1,0 kHz.
+# fy2 3.600
+R Resonansfrekvens: \(f_0=\dfrac{1}{2\pi\sqrt{LC}}\)
+P Den största kapacitansen ger den lägsta frekvensen, alltså 0,80 MHz.
+R Den högsta frekvensen
+P När kapacitansen minskar från 160 pF till 40 pF blir den en fjärdedel så stor. Då blir \(\sqrt{LC}\) hälften så stor och frekvensen dubbelt så hög.
+M f=2\cdot0,80=1,60\ \mathrm{MHz}
+P Av stationerna är det bara den på 1,20 MHz som ligger mellan 0,80 MHz och 1,60 MHz.
+S Mottagaren kan ställas in på stationen på 1,20 MHz.
+# fy2 3.601
+R Spolens del av energin
+P Kondensatorn har 36 % av energin, så spolen har 64 %. När strömmen är som störst har spolen all energi.
+R Energin i en spole: \(E=\dfrac{LI^2}{2}\)
+P Energin är proportionell mot strömmen i kvadrat.
+M \left(\frac{I}{I_{\text{max}}}\right)^2=0,64
+M \frac{I}{I_{\text{max}}}=\sqrt{0,64}=0,80
+S Strömmens belopp är 80 % av toppvärdet.
+# fy2 3.602
+R Vid resonans är reaktanserna lika stora: \(X_L=X_C\)
+M X_L=50\ \Omega
+R Induktiv reaktans: \(X_L=2\pi fL\), lös ut \(L\)
+M L=\frac{X_L}{2\pi f}=\frac{50}{2\pi\cdot400}\approx0,020\ \mathrm H
+S Spolens induktans är 20 mH.
+# fy2 4.542
+R de Broglie-våglängden: \(\lambda=\dfrac hp\)
+P Rörelsemängden är omvänt proportionell mot våglängden.
+M \frac{p_1}{p_2}=\frac{\lambda_2}{\lambda_1}=\frac{0,18}{0,12}=1,5
+R Rörelseenergin uttryckt i rörelsemängden: \(E_k=\dfrac{p^2}{2m}\)
+P Neutronerna har samma massa i båda försöken.
+M \frac{E_1}{E_2}=1,5^2=2,25
+S Rörelseenergin är cirka 2,3 gånger så stor i det första försöket.
+# fy2 4.543
+R de Broglie-våglängden: \(\lambda=\dfrac{h}{mv}\)
+P Partiklarnas massa är densamma, så produkten \(\lambda v\) är konstant.
+M v=\frac{600\cdot0,15}{0,20}=450\ \mathrm{m/s}
+P En lägre fart ger en längre våglängd. Farten får alltså vara högst 450 m/s.
+R Hur mycket farten måste sänkas
+M 600-450=150\ \mathrm{m/s}
+S Farten måste sänkas med minst 150 m/s.
+# fy2 4.544
+R Ringens radie är proportionell mot våglängden
+P Radien ska halveras, från 18 mm till 9 mm. Då måste också våglängden halveras.
+R de Broglie-våglängden: \(\lambda=\dfrac hp\)
+P Halva våglängden kräver dubbelt så stor rörelsemängd.
+R Accelerationsspänningen ger rörelseenergin: \(eU=\dfrac{p^2}{2m}\)
+P När rörelsemängden fördubblas blir rörelseenergin fyra gånger så stor. Det kräver fyra gånger så hög spänning.
+S Accelerationsspänningen ska fyrdubblas.
+# fy2 5.487
+R Hubbles lag: \(v=H_0d\)
+M v=70\cdot40=2\,800\ \mathrm{km/s}
+P Så snabbt skulle galaxen röra sig bort från oss om bara expansionen påverkade den.
+R Skillnaden mot den uppmätta hastigheten
+M 2\,500-2\,800=-300\ \mathrm{km/s}
+P Minustecknet betyder att galaxens egen rörelse är riktad mot oss.
+S −300 km/s, alltså 300 km/s mot oss.
+# fy2 5.488
+R Kosmologisk rödförskjutning: alla våglängder sträcks ut med samma faktor
+M \frac{420}{400}=1,05
+R Den andra linjens våglängd
+M \lambda=1,05\cdot600=630\ \mathrm{nm}
+S Den andra linjen ska ligga vid 630 nm.
+# fy2 5.489
+R Hur mycket avståndet ökar i modell A
+P Först ökar det med 8 Mpc och sedan med 6 Mpc.
+R Hur mycket avståndet ökar i modell B
+P Först ökar det med 6 Mpc och sedan med 8 Mpc.
+R Tidsintervallen är lika långa
+P En mindre ökning på samma tid betyder lägre medelhastighet. En större ökning betyder högre.
+S Medelhastigheten minskar i modell A och ökar i modell B.
+# fy2 4.545
+R Tiden för varje puls: \(t=\dfrac sv\)
+M t_{\text{fiber}}=\frac{12}{2,0\cdot10^8}=6,0\cdot10^{-8}\ \mathrm s=60\ \mathrm{ns}
+M t_{\text{vakuum}}=\frac{12}{3,00\cdot10^8}=4,0\cdot10^{-8}\ \mathrm s=40\ \mathrm{ns}
+R Skillnaden i tid
+M 60-40=20\ \mathrm{ns}
+S Pulsen i fibern kommer fram cirka 20 ns senare.
+# fy2 4.546
+R Från frekvens till våglängd: \(\lambda=\dfrac cf\)
+M \lambda_1=\frac{3,00\cdot10^8}{500\cdot10^{12}}=6,00\cdot10^{-7}\ \mathrm m=600\ \mathrm{nm}
+M \lambda_2=\frac{3,00\cdot10^8}{600\cdot10^{12}}=5,00\cdot10^{-7}\ \mathrm m=500\ \mathrm{nm}
+R Jämför med filtret
+P Filtret släpper igenom våglängder mellan 550 nm och 650 nm. Där ligger 600 nm men inte 500 nm.
+S Bara ljuset med frekvensen 500 THz kommer igenom.
+# fy2 4.547
+R Signalens längd är antalet svängningar gånger våglängden
+M s=240\cdot1,25=300\ \mathrm m
+R Tiden det tar för hela signalen att passera: \(t=\dfrac sc\)
+M t=\frac{300}{3,00\cdot10^8}=1,00\cdot10^{-6}\ \mathrm s
+S Det tar cirka 1,00 μs.
+# fy2 4.548
+R Fotonens energi: \(E=\dfrac{hc}{\lambda}\)
+P Energin är omvänt proportionell mot våglängden.
+M \frac{E_{675}}{E_{450}}=\frac{450}{675}=\frac23
+R Lasrarna sänder ut lika mycket energi på samma tid
+P Fotonerna i den andra strålen har två tredjedelar så mycket energi var. Därför behövs \(\dfrac32\) gånger så många.
+M 8,0\cdot\frac32=12
+S Den andra lasern sänder ut 12 miljarder fotoner.
+# ma1 0.1388
+R Massan för en meter kabel
+M \frac{360}{4}=90\ \text{g per meter}
+R Sex meter kabel väger sex gånger så mycket
+M 6\cdot90=540\ \text{g}
+S 540 g
+# ma1 0.1389
+R Kraften delad med förlängningen är konstant
+M \frac62=\frac{15}{5}=\frac{24}{8}=3
+S Kraften ökar med 3 N för varje centimeter.
+# ma1 0.1390
+R Blandningen har fem lika stora delar
+P Två delar är blå och tre är vita, så \(\dfrac25\) av blandningen är blå.
+R Två femtedelar av 15 dl
+M \frac25\cdot15=6\ \text{dl}
+S 6 dl blå färg
+# ma1 0.1391
+R Räkna ut priset per kilogram för varje bolag
+P Al: \(\dfrac{40}{2}=20\) och \(\dfrac{90}{5}=18\)
+P Bok: \(\dfrac{34}{2}=17\) och \(\dfrac{85}{5}=17\)
+P Ek: \(\dfrac{30}{2}=15\) och \(\dfrac{80}{5}=16\)
+R Proportionellt betyder samma kilopris för båda paketen
+P Det gäller bara för Bok.
+S Bok
+# ma1 0.1392
+R Sätt in massan i formeln
+M 450=18A
+R Dela båda leden med 18
+M A=\frac{450}{18}=25
+S 25 m²
+# ma1 0.1393
+R Förstoringen är den nya bredden delad med den gamla
+M \frac{15}{12}=1,25
+R Höjden förstoras lika mycket
+M 8\cdot1,25=10\ \text{cm}
+S 10 cm
+# ma1 0.1394
+R Så många gånger större är det nya mätvärdet
+M \frac{75}{50}=1,5
+R Den verkliga halten ökar lika många gånger
+M 40\cdot1,5=60
+S 60
+# ma1 0.1395
+R Antalet kartonger per minut för varje linje
+M \frac{45}{9}=5
+M \frac{42}{6}=7
+R Tillsammans fyller de 12 kartonger per minut
+M \frac{96}{12}=8\ \text{minuter}
+S 8 minuter
+# ma1 0.1396
+R Så långt går bandet mellan mätningarna
+M 57-27=30\ \text{m}
+M 20-8=12\ \text{s}
+R Farten är sträckan delad med tiden
+M \frac{30}{12}=2,5\ \text{m/s}
+R Sträckan på 30 sekunder
+M 2,5\cdot30=75\ \text{m}
+S 75 m
+# ma1 0.1397
+R Antalet byte per sekund
+M 48\cdot2=96
+R Antalet sekunder som får plats
+M \frac{4\,800}{96}=50
+S 50 sekunder
+# ma1 0.1398
+R Räkna ut volymen delad med massan för varje provbit
+P A: \(\dfrac24=0,5\)
+P B: \(\dfrac48=0,5\)
+P C: \(\dfrac{8}{12}\approx0,67\)
+P D: \(\dfrac{8}{16}=0,5\)
+R Kvoten är lika stor om sambandet är proportionellt
+P Bara C har en annan kvot.
+S Provbit C
+# ma1 3.682
+R Antalet medlemmar efter det första året
+M 50\cdot1,20=60
+R Ökningen jämförs med antalet vid årets början
+M \frac{18}{60}=0,30
+S 30 %
+# ma1 3.683
+R Arean är bredden gånger höjden
+P Kalla höjdens förändringsfaktor \(h\). Bredden har förändringsfaktorn 1,20 och arean 1,08.
+M 1,20\cdot h=1,08
+R Dela båda leden med 1,20
+M h=\frac{1,08}{1,20}=0,90
+S Förändringsfaktorn är 0,90.
+# ma1 3.684
+R Kalla vattenmängden i varje tank \(V\)
+P Tillsammans innehåller tankarna \(2V\) från början.
+R Vattenmängden efter en vecka
+M 1,30V+0,90V=2,20V
+R Dela den nya mängden med den gamla
+M \frac{2,20V}{2V}=1,10
+S Förändringsfaktorn är 1,10.
+# ma1 3.685
+R Tiden är sträckan delad med farten
+P Sträckan är lika lång. När farten blir 1,25 gånger så hög ska tiden därför delas med 1,25.
+M \frac{1}{1,25}=0,80
+R Tiden är 80 % av den gamla
+M 100\ \%-80\ \%=20\ \%
+S 20 %
+# matf1 1.29
+D a
+R Kombinationer: \(\binom nk=\dfrac{n!}{k!\,(n-k)!}\)
+P Förkorta med \(7!\). Kvar i täljaren blir fyra faktorer.
+M \binom{11}{4}=\frac{11\cdot10\cdot9\cdot8}{4!}=330
+S 330
+D b
+R Kombinationer: \(\binom nk=\dfrac{n!}{k!\,(n-k)!}\)
+P Förkorta med \(15!\). Kvar i täljaren blir fem faktorer.
+M \binom{20}{5}=\frac{20\cdot19\cdot18\cdot17\cdot16}{5!}=15\,504
+S 15 504
+D c
+R Symmetri: \(\binom nk=\binom{n}{n-k}\)
+P Att välja 13 av 17 är samma sak som att välja vilka 4 som lämnas kvar.
+M \binom{17}{13}=\binom{17}{4}=\frac{17\cdot16\cdot15\cdot14}{4!}=2\,380
+S 2 380
+# matf1 1.33
+D a
+R Symmetri: \(\binom nk=\binom{n}{n-k}\)
+P Att välja 8 av 9 är samma sak som att välja den enda som lämnas kvar.
+M \binom98=\binom91=9
+S 9
+D b
+R Symmetri: \(\binom nk=\binom{n}{n-k}\)
+P Att välja 18 av 20 är samma sak som att välja vilka 2 som lämnas kvar.
+M \binom{20}{18}=\binom{20}{2}=\frac{20\cdot19}{2!}=190
+S 190
+D c
+R Symmetri: \(\binom nk=\binom{n}{n-k}\)
+P Att välja 102 av 105 är samma sak som att välja vilka 3 som lämnas kvar.
+M \binom{105}{102}=\binom{105}{3}=\frac{105\cdot104\cdot103}{3!}=187\,460
+S 187 460
+# matf1 1.122
+D a
+R Ordna \(n\) olika bokstäver: \(n!\)
+P Alla sex bokstäver är olika och används en gång var.
+M 6!=720
+S 720 ord
+D b
+R Räkna orden som kommer före KNOTAF
+P I bokstavsordning är bokstäverna A, F, K, N, O, T. Gå igenom KNOTAF en bokstav i taget och räkna orden som har en tidigare bokstav på den platsen.
+P Första bokstaven A eller F, i stället för K: \(2\cdot5!=240\) ord.
+P Först K, sedan A eller F i stället för N: \(2\cdot4!=48\) ord.
+P Först KN, sedan A eller F i stället för O: \(2\cdot3!=12\) ord.
+P Först KNO, sedan A eller F i stället för T: \(2\cdot2!=4\) ord.
+P Efter KNOT kommer AF före FA, så där finns inga fler ord att räkna.
+M 240+48+12+4=304
+R KNOTAF kommer direkt efter dessa ord
+M 304+1=305
+S KNOTAF är ord nummer 305.
+# matf1 1.220
+R Välj stolarna först
+P Fyra stolar används och sex är tomma. Ställ de sex tomma stolarna på rad. Då finns det sju luckor: före, mellan och efter dem. Sätt högst en använd stol i varje lucka, så hamnar inga två bredvid varandra.
+M \binom74=35
+R Placera de fyra eleverna på stolarna
+M 4!=24
+R Multiplikationsprincipen
+M 35\cdot24=840
+S 840 sätt
+# matf1 1.221
+R Lägg de fem nollorna på rad
+P Då finns det sex luckor: före, mellan och efter nollorna. Sätt högst en etta i varje lucka, så hamnar inga två ettor bredvid varandra.
+R Välj tre av de sex luckorna
+M \binom63=20
+S 20 koder
+# matf1 1.224
+R Välj de fyra bokstäver som inte är A
+P Varje sådan bokstav är B, C eller D.
+M 3^4=81
+R Sätt in de två A:na
+P De fyra bokstäverna ger fem luckor: före, mellan och efter dem. Välj två olika luckor, så hamnar A:na inte bredvid varandra.
+M \binom52=10
+R Multiplikationsprincipen
+M 10\cdot81=810
+S 810 koder
+# matf1 1.34
+D a
+R Bryt ut \(x\) ur parentesen
+M (2x+x^2)^5=x^5(2+x)^5
+R Binomialsatsen med koefficienterna 1, 5, 10, 10, 5, 1
+M (2+x)^5=32+80x+80x^2+40x^3+10x^4+x^5
+R Multiplicera varje term med \(x^5\)
+S \(32x^5+80x^6+80x^7+40x^8+10x^9+x^{10}\)
+D b
+R Binomialsatsen med koefficienterna 1, 5, 10, 10, 5, 1
+P Den andra termen är \(-y\). En udda potens av \(-y\) ger minustecken.
+M (2x-y)^5=(2x)^5-5(2x)^4y+10(2x)^3y^2-10(2x)^2y^3+5(2x)y^4-y^5
+S \(32x^5-80x^4y+80x^3y^2-40x^2y^3+10xy^4-y^5\)
+# matf1 1.489
+R Räkna talen som är delbara med 4 och med 6
+M \frac{120}{4}=30
+M \frac{120}{6}=20
+R Tal som är delbara med både 4 och 6 är delbara med 12
+P De har räknats två gånger och ska dras bort en gång.
+M \frac{120}{12}=10
+R Principen om inklusion och exklusion
+M 30+20-10=40
+S 40 tal
+# matf1 1.494
+R Multiplikationsprincipen
+P Varje dator kan kombineras med alla 5 skärmar.
+M 6\cdot5=30
+S 30 paket
+# matf1 1.495
+R Multiplikationsprincipen
+P Varje huvudrätt kan kombineras med alla 3 drycker.
+M 4\cdot3=12
+S 12 kombinationer
+# matf1 1.496
+R Multiplikationsprincipen
+P Färgerna skiljer tärningarna åt. Varje resultat på den röda kan kombineras med 6 resultat på den vita.
+M 6\cdot6=36
+S 36 utfall
+# matf1 1.497
+R Multiplikationsprincipen
+P Färgerna skiljer tärningarna åt, och varje tärning kan visa 6 olika resultat.
+M 6\cdot6\cdot6=216
+S 216 utfall
+# matf1 1.498
+R Multiplikationsprincipen
+P Du gör tre val: en frukt, en dryck och en smörgås.
+M 5\cdot8\cdot12=480
+S 480 mellanmål
+# matf1 1.499
+R Multiplikationsprincipen
+P Du väljer en väg på varje delsträcka, och alla val kan kombineras.
+M 4\cdot5\cdot6=120
+S 120 vägar
+# matf1 1.500
+R Multiplikationsprincipen
+P Varje kast har två möjliga resultat, och ordningen i följden spelar roll.
+M 2^5=32
+S 32 följder
+# matf1 1.501
+R Multiplikationsprincipen
+P Varje fråga kan besvaras på två sätt, oberoende av de andra.
+M 2^{10}=1\,024
+S 1 024 svarsmönster
+# matf1 1.502
+R Multiplikationsprincipen
+P Varje bokstav kan följas av alla 10 siffror.
+M 4\cdot10=40
+S 40 koder
+# matf1 1.503
+R Multiplikationsprincipen
+P Varje smak kan kombineras med alla 4 sorters strössel.
+M 3\cdot4=12
+S 12 val
+# matf1 1.509
+R Permutationer: \(n\) olika personer kan ordnas på \(n!\) sätt
+P Den första platsen kan fyllas på 5 sätt, nästa på 4 sätt och så vidare.
+M 5!=5\cdot4\cdot3\cdot2\cdot1=120
+S 120 ordningar
+# matf1 1.510
+R Permutationer: \(n\) olika personer kan ordnas på \(n!\) sätt
+P Den första platsen kan fyllas på 6 sätt, nästa på 5 sätt och så vidare.
+M 6!=6\cdot5\cdot4\cdot3\cdot2\cdot1=720
+S 720 ordningar
+# matf1 1.511
+R Permutationer: \(n\) olika personer kan ordnas på \(n!\) sätt
+P Den första platsen kan fyllas på 7 sätt, nästa på 6 sätt och så vidare.
+M 7!=7\cdot6\cdot5\cdot4\cdot3\cdot2\cdot1=5\,040
+S 5 040 ordningar
+# matf1 1.512
+R Permutationer: medaljerna är olika, så ordningen spelar roll
+P Guldet kan gå till 8 löpare, silvret till de 7 som är kvar och bronset till de 6 sista.
+M 8\cdot7\cdot6=336
+S 336 sätt
+# matf1 1.513
+R Permutationer: ordningen spelar roll
+P Den första bokstaven kan väljas på 4 sätt. Den får inte upprepas, så den andra kan väljas på 3 sätt.
+M 4\cdot3=12
+S 12 koder
+# matf1 1.514
+R Permutationer: ordningen spelar roll
+P Ingen bokstav får upprepas. Det finns 4 val för den första platsen, 3 för den andra och 2 för den tredje.
+M 4\cdot3\cdot2=24
+S 24 koder
+# matf1 1.515
+R Permutationer: \(n\) olika bokstäver kan ordnas på \(n!\) sätt
+P De fem bokstäverna i GÅSEN är olika.
+M 5!=5\cdot4\cdot3\cdot2\cdot1=120
+S 120 bokstavsordningar
+# matf1 1.516
+R Permutationer när två bokstäver är lika
+P Fem olika bokstäver hade gett \(5!\) ordningar. När de två N:en byter plats blir ordet detsamma, så varje ord har räknats \(2!\) gånger.
+M \frac{5!}{2!}=\frac{120}{2}=60
+S 60 bokstavsordningar
+# matf1 1.517
+R Permutationer när tre bokstäver är lika
+P Fem olika bokstäver hade gett \(5!\) ordningar. När de tre P:na byter plats med varandra blir ordet detsamma, så varje ord har räknats \(3!\) gånger.
+M \frac{5!}{3!}=\frac{120}{6}=20
+S 20 bokstavsordningar
+# matf1 1.518
+R Fakultet: \(n!=n\cdot(n-1)\cdot\ldots\cdot2\cdot1\)
+M 6!=6\cdot5\cdot4\cdot3\cdot2\cdot1=720
+S 720
+# matf1 1.519
+R Skriv \(7!\) som \(7\cdot6\cdot5!\)
+M \frac{7!}{5!}=\frac{7\cdot6\cdot5!}{5!}
+R Förkorta med \(5!\)
+M 7\cdot6=42
+S 42
+# matf1 1.520
+R Skriv \(8!\) som \(8\cdot7\cdot6!\)
+M \frac{8!}{6!}=\frac{8\cdot7\cdot6!}{6!}
+R Förkorta med \(6!\)
+M 8\cdot7=56
+S 56
+# matf1 1.521
+R Kombinationer: \(\binom nk=\dfrac{n!}{k!\,(n-k)!}\)
+P Ordningen i gruppen spelar ingen roll.
+M \binom{15}{3}=\frac{15\cdot14\cdot13}{3!}=455
+S 455 planeringsgrupper
+# matf1 1.522
+R Kombinationer: \(\binom nk=\dfrac{n!}{k!\,(n-k)!}\)
+P Det spelar ingen roll i vilken ordning böckerna tas.
+M \binom63=\frac{6\cdot5\cdot4}{3!}=20
+S 20 urval
+# matf1 1.523
+R Kombinationer: \(\binom nk=\dfrac{n!}{k!\,(n-k)!}\)
+P Pizzan blir densamma i vilken ordning tillbehören än väljs.
+M \binom{12}{3}=\frac{12\cdot11\cdot10}{3!}=220
+S 220 pizzor
+# matf1 1.524
+R Kombinationer: \(\binom nk=\dfrac{n!}{k!\,(n-k)!}\)
+P Ordningen i arbetslaget spelar ingen roll.
+M \binom83=\frac{8\cdot7\cdot6}{3!}=56
+S 56 sätt
+# matf1 1.525
+R Symmetri: \(\binom nk=\binom{n}{n-k}\)
+P Att välja 7 av 10 frågor är samma sak som att välja vilka 3 som inte ska vara med.
+M \binom{10}{7}=\binom{10}{3}=\frac{10\cdot9\cdot8}{3!}=120
+S 120 sätt
+# matf1 1.526
+R Symmetri: \(\binom nk=\binom{n}{n-k}\)
+P Att välja 5 av 8 klubbor är samma sak som att välja vilka 3 som inte ska vara med.
+M \binom85=\binom83=\frac{8\cdot7\cdot6}{3!}=56
+S 56 sätt
+# matf1 1.527
+R Kombinationer: \(\binom nk=\dfrac{n!}{k!\,(n-k)!}\)
+P Ordningen spelar ingen roll. Förkorta med \(6!\).
+M \binom{10}{4}=\frac{10\cdot9\cdot8\cdot7}{4!}=210
+S 210 sätt
+# matf1 1.528
+R Kombinationer: \(\binom nk=\dfrac{n!}{k!\,(n-k)!}\)
+P Ordningen spelar ingen roll. Förkorta med \(7!\).
+M \binom92=\frac{9\cdot8}{2!}=36
+S 36 sätt
+# matf1 1.531
+R Kombinationer: \(\binom nk=\dfrac{n!}{k!\,(n-k)!}\)
+P Ordningen spelar ingen roll. Förkorta med \(5!\).
+M \binom72=\frac{7\cdot6}{2!}=21
+S 21 sätt
+# matf1 1.532
+R Kombinationer: \(\binom nk=\dfrac{n!}{k!\,(n-k)!}\)
+P Ordningen spelar ingen roll. Förkorta med \(6!\).
+M \binom{11}{5}=\frac{11\cdot10\cdot9\cdot8\cdot7}{5!}=462
+S 462 sätt
+# matf1 1.539
+R Sätt in \(x=1\)
+P Varje potens av \(x\) blir 1, så polynomets värde är summan av koefficienterna.
+M (1+1)^6=2^6=64
+S Summan är 64.
+# matf1 1.548
+R Räkna alla kastföljder
+P Varje kast har två lika sannolika resultat.
+M 2^4=16
+R Bara en följd har krona i alla fyra kasten
+M P=\frac{1}{16}
+S \(\frac{1}{16}\)
+# matf1 1.549
+R Räkna alla kastföljder
+P Varje kast har två lika sannolika resultat.
+M 2^4=16
+R Välj vilka 3 av de 4 kasten som ger krona
+M \binom43=4
+R Sannolikhet: gynnsamma utfall delat med möjliga
+M P=\frac{4}{16}=\frac14
+S \(\frac14\)
+# matf1 1.550
+R Räkna alla kastföljder
+P Varje kast har två lika sannolika resultat.
+M 2^5=32
+R Välj vilka 2 av de 5 kasten som ger krona
+M \binom52=10
+R Sannolikhet: gynnsamma utfall delat med möjliga
+M P=\frac{10}{32}=\frac{5}{16}
+S \(\frac{5}{16}\)
+# matf1 1.551
+R Komplementhändelsen till minst en krona är bara klave
+M P(\text{bara klave})=\left(\frac12\right)^4=\frac{1}{16}
+R Dra bort från 1
+M P=1-\frac{1}{16}=\frac{15}{16}
+S \(\frac{15}{16}\)
+# matf1 1.552
+R Räkna alla kastföljder
+P Varje kast har två lika sannolika resultat.
+M 2^5=32
+R Välj vilka 3 av de 5 kasten som ger krona
+M \binom53=10
+R Sannolikhet: gynnsamma utfall delat med möjliga
+M P=\frac{10}{32}=\frac{5}{16}
+S \(\frac{5}{16}\)
+# matf1 1.553
+R Räkna alla utfall för två tärningar
+M 6\cdot6=36
+R Räkna utfallen som ger summan 8
+P De är (2, 6), (3, 5), (4, 4), (5, 3) och (6, 2), alltså 5 utfall.
+R Sannolikhet: gynnsamma utfall delat med möjliga
+M P=\frac{5}{36}
+S \(\frac{5}{36}\)
+# matf1 1.554
+R Räkna alla sätt att välja 2 av 10 kulor
+M \binom{10}{2}=45
+R Räkna sätten att välja 2 av de 4 röda
+M \binom42=6
+R Sannolikhet: gynnsamma utfall delat med möjliga
+M P=\frac{6}{45}=\frac{2}{15}
+S \(\frac{2}{15}\)
+# matf1 1.555
+R Komplementhändelsen till minst en krona är bara klave
+M P(\text{bara klave})=\left(\frac12\right)^3=\frac18
+R Dra bort från 1
+M P=1-\frac18=\frac78
+S \(\frac78\)
+# matf1 1.556
+R Binomialfördelning: \(P(X=k)=\binom nkp^k(1-p)^{n-k}\)
+P Här är \(n=3\), \(k=1\) och \(p=\dfrac16\). Ettan kan komma i vilket som helst av de tre kasten.
+M P=\binom31\cdot\frac16\cdot\left(\frac56\right)^2=\frac{75}{216}=\frac{25}{72}
+S \(\frac{25}{72}\)
+# matf1 1.557
+R Binomialfördelning: \(P(X=k)=\binom nkp^k(1-p)^{n-k}\)
+P Här är \(n=4\), \(k=2\) och \(p=\dfrac16\). De två ettorna kan placeras bland kasten på \(\binom42=6\) sätt.
+M P=\binom42\left(\frac16\right)^2\left(\frac56\right)^2=\frac{150}{1296}=\frac{25}{216}
+S \(\frac{25}{216}\)
+# matf1 1.560
+R Räkna alla sätt att välja 2 av 8 personer
+M \binom82=28
+R Välj 1 av de 3 i grupp A och 1 av de 5 andra
+M \binom31\cdot\binom51=15
+R Sannolikhet: gynnsamma utfall delat med möjliga
+M P=\frac{15}{28}
+S \(\frac{15}{28}\)
+# matf1 1.561
+R Sannolikheten att det första batteriet är urladdat
+M \frac{4}{10}
+R Då är 3 av de 9 batterier som är kvar urladdade
+M \frac{3}{9}
+R Multiplicera längs grenen
+M P=\frac{4}{10}\cdot\frac{3}{9}=\frac{12}{90}=\frac{2}{15}
+S \(\frac{2}{15}\)
+# matf1 1.562
+R Räkna alla sätt att välja 3 av 9 elever
+M \binom93=84
+R Välj 1 av de 3 i årskurs 1 och 2 av de 6 andra
+M \binom31\cdot\binom62=3\cdot15=45
+R Sannolikhet: gynnsamma utfall delat med möjliga
+M P=\frac{45}{84}=\frac{15}{28}
+S \(\frac{15}{28}\)
+# matf1 1.703
+D a
+R Komplementhändelsen till minst en sexa är ingen sexa
+P I varje kast är sannolikheten \(\dfrac56\) att det inte blir en sexa.
+M P=1-\left(\frac56\right)^4=\frac{671}{1296}\approx0,518
+S Cirka \(51,8\,\%\)
+D b
+R Komplementhändelsen till minst en dubbelsexa är ingen dubbelsexa
+P I varje kast är sannolikheten \(\dfrac{1}{36}\) för en dubbelsexa och \(\dfrac{35}{36}\) för något annat.
+M P=1-\left(\frac{35}{36}\right)^{24}\approx0,491
+S Cirka \(49,1\,\%\)
+# fy1 6.235
+R Gör om arean till kvadratmeter: \(1\ \mathrm{cm^2}=10^{-4}\ \mathrm{m^2}\)
+M A=220\cdot10^{-4}=0,0220\ \mathrm{m^2}
+R Kraften mot golvet är lika stor som tyngdkraften: \(F=mg\)
+M F=80\cdot9,82=785,6\ \mathrm N
+R Tryck: \(p=\dfrac FA\)
+M p=\frac{785,6}{0,0220}\approx35\,700\ \mathrm{Pa}
+S Cirka 35,7 kPa.
+# ma1 8.01
+R 12 % sänkning ger förändringsfaktorn 0,88
+M 1-0,12=0,88
+R Nytt värde: gammalt värde gånger förändringsfaktorn
+M 275\cdot0,88=242
+S 242 kr
+# ma1 8.06
+R 4 % minskning ger förändringsfaktorn 0,96
+M 1-0,04=0,96
+R Samma minskning tre timmar i rad
+M 850\cdot0,96^3\approx752
+S Cirka 752 Wh
+# ma1 8.07
+R Reapriset är 80 % av priset före rean
+P Kalla priset före rean \(x\) kr.
+M 0,80x=720
+R Dela båda leden med 0,80
+M x=\frac{720}{0,80}=900
+S 900 kr
+# ma1 8.12
+R Tangens: motstående katet delat med närliggande katet
+P Höjdskillnaden \(h\) står mitt emot vinkeln 25°. Den horisontella längden 8,0 m ligger intill.
+M \tan25^\circ=\frac{h}{8,0}
+R Multiplicera båda leden med 8,0
+M h=8,0\cdot\tan25^\circ\approx3,73
+S Cirka 3,73 m
+# ma1 8.16
+R Förändringsfaktorerna för de två ändringarna
+P En sänkning med 10 % ger faktorn 0,90. En höjning med 20 % ger faktorn 1,20.
+R Multiplicera förändringsfaktorerna
+M 0,90\cdot1,20=1,08
+P Slutpriset är 108 % av det ursprungliga priset.
+S 8 % högre
+# matf1 1.211
+R Räkna alla lösningar utan villkoret \(x\le5\)
+P Se de 15 enheterna som stjärnor. Två streck skiljer \(x\), \(y\) och \(z\) åt. Då finns \(15+2=17\) platser i rad, och två av dem är streck.
+M \binom{17}{2}=136
+R Räkna lösningarna som inte är tillåtna
+P I dem är \(x\ge6\). Ge först \(x\) 6 enheter. Då finns 9 enheter kvar att fördela fritt på \(9+2=11\) platser.
+M \binom{11}{2}=55
+R Dra bort dem som inte är tillåtna
+M 136-55=81
+S 81 lösningar
+# matf1 1.215
+R Dela först ut de poäng som måste finnas
+P Varje delområde får 2 poäng.
+M 14-4\cdot2=6
+R Fördela de 6 andra poängen med stjärnor och streck
+P Tre streck skiljer de fyra delområdena åt. Då finns \(6+3=9\) platser i rad.
+M \binom93=84
+R Räkna fördelningarna där det första delområdet får för mycket
+P Det får högst 5 poäng, alltså högst 3 utöver de 2 första. För mycket betyder minst 4 till. Dela ut dem först, så finns 2 poäng kvar på \(2+3=5\) platser.
+M \binom53=10
+R Dra bort dem som inte är tillåtna
+M 84-10=74
+S 74 sätt
+# matf1 1.402
+R Bara \(x^4\)-termen påverkar \(f^{(4)}(0)\)
+P Termer med lägre grad försvinner när man deriverar fyra gånger. Termer med högre grad blir 0 när \(x=0\).
+R Binomialsatsen ger koefficienten för \(x^4\)
+M \binom{11}{4}\cdot2^7\cdot2^4=675\,840
+R Derivera \(x^4\) fyra gånger
+P Det ger faktorn \(4\cdot3\cdot2\cdot1=4!\).
+M f^{(4)}(0)=4!\cdot675\,840=16\,220\,160
+S 16 220 160
+# matf1 1.529
+R Kombinationer: \(\binom nk=\dfrac{n!}{k!\,(n-k)!}\)
+P Två punkter bestämmer en linje. Ordningen spelar ingen roll, eftersom linjen genom A och B är samma som linjen genom B och A.
+M \binom{12}{2}=\frac{12\cdot11}{2!}=66
+S 66 linjer
+# matf1 1.618
+R Lägg först 2 bollar i varje låda
+M 12-4\cdot2=4
+R Visa fördelningen av de andra bollarna med stjärnor och streck
+P De 4 bollarna är stjärnor. Tre streck skiljer de fyra lådorna åt. Då finns \(4+3=7\) platser i rad.
+R Välj platserna för strecken
+M \binom73=35
+S 35 sätt
+# matf1 1.771
+R De jämna potenserna av \(x\) tar ut varandra i \(f(x)-f(-x)\)
+P De udda potenserna fördubblas.
+M f(x)-f(-x)=20x+160x^3+64x^5
+R Samla alla termer i vänsterledet och faktorisera
+M 64x^5+160x^3-44x=0
+M 4x(4x^2-1)(4x^2+11)=0
+R Nollproduktmetoden: minst en faktor är noll
+P Faktorn \(4x^2+11\) är alltid positiv. Alltså är \(x=0\) eller \(4x^2=1\).
+S \(x=-\frac12\), \(x=0\) eller \(x=\frac12\)
+# matf1 1.775
+R Binomialsatsen ger de tre första termerna
+M a^n=512
+M na^{n-1}b=576
+M \frac{n(n-1)}{2}a^{n-2}b^2=288
+R Dela de två sista ekvationerna med den första
+P Sätt \(r=\dfrac ba\).
+M nr=\frac{576}{512}=\frac98
+M \frac{n(n-1)}{2}r^2=\frac{288}{512}=\frac{9}{16}
+R Dela den andra ekvationen med den första i kvadrat, så försvinner \(r\)
+M \frac{n-1}{2n}=\frac{9/16}{(9/8)^2}=\frac49
+M 9(n-1)=8n
+M n=9
+R Bestäm \(a\) och \(b\)
+M a^9=512=2^9\ \Rightarrow\ a=2
+M r=\frac{9}{8\cdot9}=\frac18
+M b=ar=2\cdot\frac18=\frac14
+S \(b=\frac14\). Dessutom är \(a=2\) och \(n=9\).
+# mato1 4.249
+R Vinkeln i triangeln där fartyget svänger
+P Fartyget svänger 40° från den första riktningen. Vinkeln mellan de två sträckorna är resten av ett halvt varv.
+M 180^\circ-40^\circ=140^\circ
+R Cosinussatsen: \(c^2=a^2+b^2-2ab\cos C\)
+M d^2=18^2+25^2-2\cdot18\cdot25\cdot\cos140^\circ
+M d\approx40,5
+S Cirka 40,5 km
+# mato2 6.01
+R Kedjeregeln: derivatan av \(\sin u\) är \(u^{\prime}\cos u\)
+P Här är \(u=3x\) och \(u^{\prime}=3\).
+M f'(x)=3\cos(3x)
+S \(f^{\prime}(x)=3\cos(3x)\)
+# mato2 6.02
+R Perioden för \(\cos(kx)\): \(T=\dfrac{2\pi}{k}\)
+M T=\frac{2\pi}{2}=\pi
+S \(\pi\) radianer
+# mato2 6.03
+R Absolutbelopp: \(|a+bi|=\sqrt{a^2+b^2}\)
+P Det är avståndet från talet till origo.
+M |z|=\sqrt{(-3)^2+4^2}=\sqrt{25}=5
+S 5
+# mato2 6.04
+R Produktregeln: \((uv)^{\prime}=u^{\prime}v+uv^{\prime}\)
+M f'(x)=2x\cdot e^x+(x^2+1)\cdot e^x
+R Bryt ut \(e^x\)
+M f'(x)=e^x(x^2+2x+1)
+S \(f^{\prime}(x)=e^x(x^2+2x+1)\)
+# mato2 6.05
+R Kvotregeln: \(\left(\dfrac uv\right)^{\prime}=\dfrac{u^{\prime}v-uv^{\prime}}{v^2}\)
+M f'(x)=\frac{1\cdot(x+2)-x\cdot1}{(x+2)^2}
+R Förenkla täljaren
+M f'(x)=\frac{2}{(x+2)^2}
+S \(f^{\prime}(x)=\dfrac{2}{(x+2)^2}\)
+# mato2 6.06
+R Derivatan av \(\ln u\) är \(\dfrac{u^{\prime}}{u}\)
+P Här är \(u=7-2x\) och \(u^{\prime}=-2\).
+M f'(x)=\frac{-2}{7-2x}
+S \(f^{\prime}(x)=-\dfrac{2}{7-2x}\)
+# mato2 6.07
+R Den första vinkeln finns bland de exakta värdena
+M \sin\frac{\pi}{6}=\frac12
+R Sinus har samma värde för \(x\) och \(\pi-x\)
+M x=\pi-\frac{\pi}{6}=\frac{5\pi}{6}
+P Båda vinklarna ligger i intervallet.
+S \(x=\dfrac{\pi}{6}\) eller \(x=\dfrac{5\pi}{6}\)
+# mato2 6.08
+R Primitiv funktion till \(\cos(kx)\): \(\dfrac{\sin(kx)}{k}\)
+M \int_0^{\pi/4}\cos(2x)\,dx=\left[\frac{\sin(2x)}{2}\right]_0^{\pi/4}
+R Sätt in gränserna
+M \frac{\sin\frac{\pi}{2}}{2}-\frac{\sin0}{2}=\frac12
+S \(\frac12\)
+# mato2 6.09
+R Rotationsvolym kring \(x\)-axeln: \(V=\pi\displaystyle\int_a^by^2\,dx\)
+M V=\pi\int_0^3(\sqrt{2x})^2\,dx=\pi\int_0^32x\,dx
+R Beräkna integralen
+M V=\pi\left[x^2\right]_0^3=9\pi
+S \(9\pi\) volymenheter
+# mato2 6.10
+R Arean under en täthetsfunktion är 1
+M \int_0^4kx\,dx=1
+R Beräkna integralen
+M \left[\frac{kx^2}{2}\right]_0^4=8k
+R Lös \(8k=1\)
+M k=\frac18
+S \(k=\frac18\)
+# mato2 6.11
+R Förläng med nämnarens konjugat \(1+2i\)
+M \frac{(5+i)(1+2i)}{(1-2i)(1+2i)}
+R Utveckla och använd att \(i^2=-1\)
+M \frac{5+10i+i+2i^2}{1+4}=\frac{3+11i}{5}
+S \(\frac35+\frac{11}{5}i\)
+# mato2 6.12
+R Faktorsatsen: nollstället \(x=2\) ger faktorn \(x-2\)
+P Polynomdivision ger den andra faktorn.
+M x^3-3x^2+4=(x-2)(x^2-x-2)
+R Faktorisera andragradspolynomet
+P Nollställena till \(x^2-x-2\) är \(x=2\) och \(x=-1\).
+M x^2-x-2=(x-2)(x+1)
+S \(p(x)=(x-2)^2(x+1)\)
+# mato2 6.13
+R Sök \(x\)-värdet där nämnaren är noll
+M x-3=0
+M x=3
+R Kontrollera täljaren
+P När \(x=3\) är täljaren \(2\cdot3+1=7\). Den är inte noll, så grafen har en lodrät asymptot där.
+S \(x=3\)
+# mato2 6.14
+R Sätt in \(t=1\)
+P Vinkeln är i radianer.
+M h(1)=5+3\cos\frac{\pi}{3}
+R Använd det exakta värdet \(\cos\dfrac{\pi}{3}=\dfrac12\)
+M h(1)=5+3\cdot\frac12=6,5
+S 6,5 m
+# mato2 6.15
+R Produktregeln: \((uv)^{\prime}=u^{\prime}v+uv^{\prime}\)
+M f'(x)=e^{-x}-xe^{-x}=e^{-x}(1-x)
+R Lös \(f^{\prime}(x)=0\)
+P Faktorn \(e^{-x}\) är alltid positiv, så \(1-x=0\).
+M x=1
+R Kontrollera att det är det största värdet
+P Derivatan är positiv före \(x=1\) och negativ efter. Funktionen växer alltså fram till \(x=1\) och avtar sedan.
+S \(x=1\)
+# mato2 6.16
+R Kedjeregeln: derivatan av \(u^n\) är \(nu^{n-1}\cdot u^{\prime}\)
+M f'(x)=3(2x+1)^2\cdot2=6(2x+1)^2
+R Derivera en gång till
+M f''(x)=12(2x+1)\cdot2=24(2x+1)
+R Sätt in \(x=1\)
+M f''(1)=24\cdot3=72
+S 72
+# mato2 6.17
+R Använd att \(i^2=-1\)
+M z^2=12i^2
+R Dra roten ur båda leden
+M z=\pm\sqrt{12}\,i=\pm2\sqrt3\,i
+S \(z=2\sqrt3\,i\) eller \(z=-2\sqrt3\,i\)
+# mato2 6.18
+R Integrera med \(a\) som konstant
+M \left[a\sin x-\cos x\right]_0^{\pi/2}
+R Sätt in gränserna
+M a-(-1)=a+1
+R Integralen ska vara 2
+M a+1=2
+M a=1
+S \(a=1\)

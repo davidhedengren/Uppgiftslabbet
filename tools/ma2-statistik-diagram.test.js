@@ -49,7 +49,7 @@ test('Lådagram och prickdiagram ger median, kvartilavstånd och rätt mittenvä
 });
 test('Saknad frekvens och olika gruppvikter löses självständigt',()=>{
  const x=get(319).rättSvar;assert.equal(x,7);close((11+x)/(8+x),1.2);assert.deepEqual(cells(319),['0','3','1','?','2','4','3','1']);
- const groupedA=[9/10,12/20],groupedB=[32/40,1/2],a=(9+12)/(10+20),b=(32+1)/(40+2);assert.ok(groupedA.every((p,i)=>p>groupedB[i]));assert.ok(b>a);close(a,.7);close(b,33/42);assert.match(get(320).alternativ.find(a=>a.ratt).txt,/B har ungefär 79/);
+ const groupedA=[9/10,12/20],groupedB=[32/40,1/2],a=(9+12)/(10+20),b=(32+1)/(40+2);assert.ok(groupedA.every((p,i)=>p>groupedB[i]));assert.ok(b>a);close(a,.7);close(b,33/42);assert.match(get(320).alternativ.find(a=>a.ratt).txt,/B har (?:ungefär|cirka) 79/);
 });
 test('Grupperade heltalsdata ger möjliga medelvärdesgränser, inte ett exakt medelvärde',()=>{
  const lows=expanded([0,5,10],[3,4,3]),highs=expanded([4,9,14],[3,4,3]);assert.deepEqual(plain(get(321).rättSvar),[mean(lows),mean(highs)]);assert.notEqual(mean(lows),mean(highs));assert.equal(get(321).svarsstruktur,'ordnad');assert.deepEqual(plain(get(321).svarEtiketter),['Minsta medelvärde','Största medelvärde']);assert.match(get(321).t,/hela minuter/);

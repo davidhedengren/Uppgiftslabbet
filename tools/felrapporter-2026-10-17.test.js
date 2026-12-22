@@ -41,6 +41,7 @@ test('Trianglarnas ritade vinklar stämmer och vinkeltexterna ligger inne i tria
   for(const [vertex,label]of Object.entries(g.angles)){
    const i='ABC'.indexOf(vertex),v=p[i],u=p[(i+1)%3].map((x,j)=>x-v[j]),w=p[(i+2)%3].map((x,j)=>x-v[j]);const angle=Math.acos((u[0]*w[0]+u[1]*w[1])/Math.hypot(...u)/Math.hypot(...w))*180/Math.PI;
    if(label.endsWith('°'))close(angle,Number(label.slice(0,-1)),.003);
+   if(id==='4.419'&&vertex==='C'){assert.ok(!s.includes(label),'texten ger de två andra vinklarna');continue;}// omg 41
    if(label==='90°'){assert.match(s,/<polyline/);continue;}
    const matching=[...s.matchAll(/<text x="([^"]+)" y="([^"]+)"[^>]*>([^<]+)<\/text>/g)].filter(x=>x[3]===label);assert.ok(matching.length,id+label);
    const inside=matching.some(m=>{const t=[Number(m[1]),Number(m[2])];const signs=p.map((a,j)=>{const b=p[(j+1)%3];return (b[0]-a[0])*(t[1]-a[1])-(b[1]-a[1])*(t[0]-a[0]);});return Math.min(...signs)>=-.01||Math.max(...signs)<=.01;});assert.ok(inside,id+label);

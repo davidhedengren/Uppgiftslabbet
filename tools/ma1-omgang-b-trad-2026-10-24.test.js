@@ -15,7 +15,9 @@ test('Träddiagrammen är stående med raka grenar (inga kurvor) och behåller s
       // roten ligger överst: rotens y är minst av alla noder
       const rot=+v.match(/<circle cx="[\d.]+" cy="([\d.]+)" r="6"/)[1];const ys=[...v.matchAll(/<line x1="[\d.]+" y1="([\d.]+)" x2="[\d.]+" y2="([\d.]+)"/g)].map(m=>[+m[1],+m[2]]);
       assert.ok(ys.every(([a,b])=>b>a&&a>=rot),id+' grenarna går nedåt');}}
-  const t16=svgar(get('5.16'))[0];for(const p of ['4/7','3/7','3/6','4/6','2/6','0,286','0,143'])assert.ok(t16.includes('>'+p+'<'),'5.16 '+p);
+  const t16=svgar(get('5.16'))[0];for(const p of ['4/7','3/7','3/6','4/6','2/6'])assert.ok(t16.includes('>'+p+'<'),'5.16 '+p);
+  // produkterna är svaret och visas inte i frågan (2026-12-22)
+  for(const p of ['0,286','0,143'])assert.ok(!t16.includes('>'+p+'<'),'5.16 visar '+p);
   assert.ok(svgar(get('5.124'))[0].includes('>2/4<')&&svgar(get('5.124'))[0].includes('>1/4<'));
   const t123=svgar(get('5.123'))[0];assert.equal((t123.match(/>\?</g)||[]).length,2,'5.123 har två luckor');
 });
