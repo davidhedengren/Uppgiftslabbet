@@ -2931,4 +2931,30 @@ Uppgiftstexterna, ledtrådarna och svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `exponentialekvationer` 2.699–2.715, 6.05 och 2.1238–2.1249.
+Nästa: `exponentialekvationer` 2.699–2.715, 6.05 och 2.1238–2.1249, se nedan.
+
+## `exponentialekvationer`, sista delen: 2.699–2.715, 6.05 och 2.1238–2.1249
+
+Den här delen omfattar 18 uppgifter (`tools/bygg-fas5-ma2-exponentialekvationer-d-2026-12-22.py`).
+
+2.699–2.715 och 6.05 är omskrivna:
+- 2.713 b löser \(u^2+4u-48=0\) med pq-formeln.
+- 2.712 visar att olikhetstecknet vänds när man delar med \(\lg0{,}81\), och ”Eleven” är borttaget.
+- 2.705 visar hur \(0{,}72^t\) bryts ut ur summan av doserna.
+- 2.702, 2.712 och 2.715 prövar heltalen på var sin sida om lösningen, eller visar att svaret är rimligt.
+
+Påfyllnaden 2.1238–2.1249 har redan goda facit med figurer och är bara rättad riktat:
+- aligned-, ⇒- och quad-rader är delade till en räkning per rad
+- ”Kontroll” heter nu ”Pröva …” med värdet
+
+Uppgiftstexterna och svaren är oförändrade.
+
+Området `exponentialekvationer` är klart: 67 uppgifter, varav 63 omskrivna. Ett områdestest kontrollerar alla 67 uppgifter:
+- inga ⇒, ⇔, aligned eller quad
+- inga ”alltså”, ”ungefär” eller ”dessutom”
+- inga allmänna rubriker
+- matematik i minst en rubrik
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `regressionsanalys_olika_modeller`.

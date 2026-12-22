@@ -1899,3 +1899,17 @@ test('exponentialekvationer (2.650–2.665): pq-formeln för andragradsekvatione
   for (const x of ['2.650', '2.653', '2.654', '2.655', '2.657']) assert.match(id(x).s, /pq-formeln/, x);
   for (const x of ['2.650', '2.654', '2.655', '2.657']) assert.doesNotMatch(id(x).s, /\(u[-+]\d+\)\(u[-+]\d+\)|\(\du-1\)/, x);
 });
+
+test('exponentialekvationer (2.699–2.715, 6.05, 2.1238–2.1249) och hela området: en räkning per rad och specifika rubriker', () => {
+  assert.match(id('2.713').s, /pq-formeln/);
+  assert.doesNotMatch(id('2.712').s, /[Ee]leven/);
+  assert.match(id('2.712').s, /olikhetstecknet vänds/);
+  for (const x of ['2.1238', '2.1239', '2.1242', '2.1243', '2.1248', '2.1249']) assert.match(id(x).s, /facit-rubrik">Pröva/, x);
+  const omr = bank.filter((q) => q.omr === 'exponentialekvationer');
+  assert.equal(omr.length, 67);
+  for (const q of omr) {
+    const s = q.s + (q.spelDelar || []).map((d) => d.s || '').join('');
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, q.id);
+    assert.doesNotMatch(s, /\\Rightarrow|\\Leftrightarrow|\\iff|aligned|gathered|\\q?quad|[Aa]lltså|[Uu]ngefär|[Dd]essutom|facit-rubrik">(Kontroll|Svar|Slutsats)</, q.id);
+  }
+});
