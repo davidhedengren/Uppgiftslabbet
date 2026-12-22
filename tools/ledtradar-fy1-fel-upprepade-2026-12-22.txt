@@ -405,7 +405,7 @@
 ?,a Är kraften lika stor på båda partiklarna? Vilken lag ger den?
 
 ## 8.40
-?a Laddningarna måste passera båda resistorerna. Blir det totala motståndet större eller mindre än 330 Ω?
+?a Laddningarna måste passera båda resistorerna. Blir den totala resistansen större eller mindre än 330 Ω?
 
 ## 8.124
 ?b Hur stort motstånd möter strömmen på hela vägen genom kretsen?
@@ -428,4 +428,4 @@
 ?b Vilken resistans har de tre resistorerna tillsammans? Vad är batteriets spänning?
 
 ## 8.131
-?b Hur stort är motståndet i hela kretsen? Vilken lag ger sedan strömmen?
+?b Hur stor är resistansen i hela kretsen? Vilken lag ger sedan strömmen?

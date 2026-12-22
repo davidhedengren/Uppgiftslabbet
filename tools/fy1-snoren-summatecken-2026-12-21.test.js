@@ -71,5 +71,5 @@ test('jämvikt och moment skrivs utan summatecken', () => {
   assert.match(q('4.6').s, /Momentjämvikt: \\\(M_\{\\text\{moturs\}\}=M_\{\\text\{medurs\}\}\\\) kring stödet/);
   assert.match(q('4.1').s, /Lodrät jämvikt: \\\(F_\{\\text\{upp\}\}=F_\{\\text\{ned\}\}\\\) för laptopen/);
   assert.match(q('4.2').s, /F_\{\\text\{res\}\}=F_1\+F_2\+\\ldots/);
-  assert.match(q('4.594').s, /krafterna längs planet tar ut varandra/);
+  assert.match(q('4.594').s, /krafterna längs backen tar ut varandra/);
 });
