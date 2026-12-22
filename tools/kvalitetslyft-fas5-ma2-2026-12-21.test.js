@@ -1767,3 +1767,16 @@ test('logaritmbegreppet (2.13–2.500): rubriker för just det talet, ingen geme
     for (const d of q.spelDelar || []) assert.match(d.s, /facit-rubrik/, x);
   }
 });
+
+test('logaritmbegreppet (2.534–2.764): numrerade steg, pq-formeln i 2.739, inga mallrubriker', () => {
+  for (const x of ['2.534', '2.535', '2.559', '2.603', '2.714', '2.738', '2.739', '2.752', '2.753', '2.754', '2.764']) {
+    const q = id(x);
+    assert.equal(q.omr, 'logaritmbegreppet', x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    const s = q.s + (q.spelDelar || []).map((d) => d.s).join('');
+    assert.doesNotMatch(s, /\\Rightarrow|\\Leftrightarrow|\\q?quad|[Aa]lltså|[Uu]ngefär|Tiologaritmen: \\\(\\lg a=b\\\) betyder/, x);
+  }
+  assert.match(id('2.739').s, /pq-formeln/);
+  assert.doesNotMatch(id('2.739').s, /\(u-2\)\(u-5\)/);
+});

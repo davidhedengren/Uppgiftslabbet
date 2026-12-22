@@ -2741,4 +2741,21 @@ Uppgiftstexterna och svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `logaritmbegreppet` 2.534–2.764.
+Nästa: `logaritmbegreppet` 2.534–2.764, se nedan.
+
+## `logaritmbegreppet`, andra delen: 2.534–2.764
+
+Den här delen omfattar 11 uppgifter (`tools/bygg-fas5-ma2-logaritmbegreppet-b-2026-12-22.py`).
+
+Vad som ändrades:
+- De fyra korta korten 2.534–2.603 har fått rubriker för just det talet i stället för mallrubriken.
+- De längre uppgifterna (2.714–2.764) hade löptext utan rubriker och ”Ungefär” i svaret. Nu har de numrerade steg, till exempel ”Intensiteterna adderas: \(I=1100I_0\)” och ”\(\lg2^{50}=50\lg2\)”.
+- 2.739 löste andragradsekvationen i \(u\) genom faktorisering. Nu används pq-formeln: \(u=3{,}5\pm1{,}5\).
+- 2.738 och 2.754 har delade facit (a och b).
+- Delkorten i 2.714 har fått rubriker.
+
+Uppgiftstexterna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `logaritmbegreppet` 2.1097–2.1107.
