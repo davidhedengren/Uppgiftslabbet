@@ -916,3 +916,15 @@ test('losningsformel_andragrad (2.1012–2.1023, 2.1217–2.1222): rubrik på va
   }
   assert.doesNotMatch(id('2.1221').t, /\\quad/);
 });
+
+test('losningsformel_andragrad (2.1870–2.1901): p och q i eget steg, de två fallen var för sig, inga ⇒ eller aligned', () => {
+  for (let n = 1870; n <= 1901; n++) {
+    const x = '2.' + n, q = id(x);
+    assert.equal(q.omr, 'losningsformel_andragrad', x);
+    const steg = q.s.split('<li>').length - 1;
+    assert.ok(steg >= 2, x);
+    assert.equal((q.s.match(/facit-rubrik/g) || []).length, steg, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\qquad|aligned|facit-rubrik">(Två lösningar|Räkna klart)</, x);
+    assert.doesNotMatch(q.ledtrad, /med x\.|in x |framför x²/, x);
+  }
+});

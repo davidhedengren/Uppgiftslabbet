@@ -1302,4 +1302,30 @@ Kontroller:
 - Validatorn gav inga nya fynd.
 - Hela Ma2-sviten går igenom med samma kända fel, också `ma2-omgang-2-2026-10-24` och `ma2-niva3-tunna-2026-10-26`.
 
-Nästa: `losningsformel_andragrad` 2.1870–2.1901.
+Nästa: `losningsformel_andragrad` 2.1870–2.1901, se nedan.
+
+## `losningsformel_andragrad`, sista delen: 2.1870–2.1901
+
+Byggskript: `tools/bygg-fas5-ma2-losningsformel-c-2026-12-22.py`. Alla 32 uppgifter är omskrivna, och svaren är
+omräknade och oförändrade.
+
+Vad som var fel:
+- Påfyllnaden 2026-12-09 hade långa rubriker där normalform, \(p\), \(q\) och hela pq-formeln stod i samma mening.
+- Båda lösningarna räknades ut i samma rad med ⇒.
+- Flera facit hade aligned-block och allmänna rubriker som ”Två lösningar” och ”Räkna klart”.
+- Tre ledtrådar skrev \(x\) och \(x^2\) utan matematikläge.
+
+Vad som ändrades:
+- \(p\) och \(q\) står i ett eget steg.
+- Pq-formeln står i rubriken för insättningen, och insättningen görs en rad i taget.
+- De två fallen räknas var för sig.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (32 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel, också `ma2-losningsformel-2026-12-09`.
+
+Området `losningsformel_andragrad` är klart: 79 uppgifter, alla omskrivna.
+
+Nästa: `mer_om_andragradsekvationer`.
