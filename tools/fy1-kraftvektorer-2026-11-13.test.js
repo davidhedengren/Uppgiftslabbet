@@ -111,7 +111,7 @@ test('Rutnätsuppgifter: komposanter, storlek, vinkel och riktning stämmer med 
     assert.equal(d.length, 4);
     // samma inledning och figur på alla delkort
     for (const del of d) assert.ok(del.t.startsWith(t.spelIntro), `${t.id} ${del.etikett}`);
-    if (/Bestäm x-komposanten/.test(d[0].fraga)) {
+    if (/Bestäm \\\(x\\\)-komposanten/.test(d[0].fraga)) {
       assert.equal(t.rättSvar[0], fx, t.id);
       assert.equal(t.rättSvar[1], fy, t.id);
       // a-facit visar inte y-komposanterna (FY1_VEKTORER_DELFACIT_2026-11-02)

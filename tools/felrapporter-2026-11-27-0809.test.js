@@ -32,7 +32,7 @@ test('Fy1: inga 5–7 värdesiffror utom där data eller omvandling kräver det'
 
 test('Fy1 3.283: frågan säger vad komposanten är och vilken riktning som är positiv', () => {
   const q = hitta(fy1, '3.283');
-  assert.match(q.spelDelar[0].fraga, /hur långt personen förflyttar sig i x-led/);
+  assert.match(q.spelDelar[0].fraga, /hur långt personen förflyttar sig i \\\(x\\\)-led/);
   assert.match(q.spelDelar[1].fraga, /uppåt räknas positivt och nedåt negativt/);
   for (const d of q.spelDelar) assert.ok(d.t.startsWith(q.spelIntro), d.etikett);
   assert.deepEqual(q.rättSvar, [5, -2]);

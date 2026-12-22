@@ -796,3 +796,7 @@ Bilderna visar dagens vy bredvid förslaget. Lokala tester av Uppgiftslabbet e86
 2026-12-22, Codex. Fas 5, [Fy2 – kosmologi](FY2_KOSMOLOGI_2026-12-22.md). 40 huvuduppgifter och 43 spelkort granskade. Nästa område är relativitetsteori.
 
 2026-12-22, Codex. Fas 5, [Fy2 – tidsdilatation och längdkontraktion](FY2_TID_LANGD_2026-12-22.md). 84 huvuduppgifter och 89 spelkort granskade. Nästa område är relativistisk energi.
+
+- 2026-12-22, omgång 29: formler i löpande text. "x = 3", "f(x)", "v₀ = 7" och liknande stod som vanlig text i cirka 3 100 kort, ofta bredvid samma storhet satt som formel. De är nu formler i frågor, delfrågor, ledtrådar och facit i alla sex bankerna. Enheter, kod, tabeller, figurer, GeoGebra-kommandon, tangentbordstips och fysikens svarsrader är orörda, och en kontroll visar att texten i övrigt är densamma. Ångbildningsvärmet skrivs med rakt index å. Skript: formler-i-text och formler-i-text-fysik (2026-12-22).
+
+- 2026-12-22, omgång 30: delkorten står för sig. Trettio delkort sade "från a)" i facit eller ledtråd, men i Kunskapsgymmet syns bara en del i taget. Nu står räkningen eller värdet i delen. Åtta delfrågor hade tappat en förutsättning och gick inte att lösa ensamma eller var otydliga (Fy1 5.138 d, 5.480 a och b, 6.74 a, 6.76 e, 6.508 b, 7.144 b, Ma4 2.267 a). Fjorton lagrade svar i Fy1 kapitel 9 byggde på äldre, grövre tal än de som står i delkortet och är omräknade. Kontroll av Fy1-faciten: alla tal i räkningarna finns i frågan eller i ett tidigare steg. Skript: delar-star-for-sig-2026-12-22.
