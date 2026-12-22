@@ -70,7 +70,7 @@ test('talet e finns inte i gransvarde och kontinuitet, och modellerna har kvar s
   for (const q of B.filter((w) => w.omr === 'gransvarde' || w.omr === 'kontinuitet')) {
     assert.doesNotMatch(JSON.stringify([q.t, q.s, q.ledtrad, q.alternativ, q.spelDelar]), e, q.id);
   }
-  const bas = { '1.431': [0.6, 5000], '1.435': [0.97, 11], '1.520': [0.5, 100], '1.521': [0.7, 80], '1.1501': [0.95, 21], '1.1506': [0.82, 55],
+  const bas = { '1.431': [0.6, 5000], '1.435': [0.85, 800], '1.520': [0.5, 100], '1.521': [0.7, 80], '1.1501': [0.95, 21], '1.1506': [0.82, 55],
     '1.1525': [0.65, 3000], '1.1565': [0.85, -18], '1.1584': [0.75, 39], '1.1665': [0.9, 220] };
   for (const [id, [a, svar]] of Object.entries(bas)) {
     const q = Q(id);
