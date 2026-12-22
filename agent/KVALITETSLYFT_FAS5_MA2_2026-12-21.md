@@ -3802,4 +3802,21 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
 
-Nästa: `lagesmatt` 4.239–4.2022.
+Nästa: `lagesmatt` 4.239–4.2022, se nedan.
+
+## `lagesmatt`, andra delen: 4.239–4.2022
+
+36 uppgifter (`tools/bygg-fas5-ma2-lagesmatt-b-2026-12-22.py`). Därmed är området klart med alla 71 uppgifter.
+
+- Samma arbetssätt som i första delen: en räkning per rad, en rubrik med sambandet och \(\bar x\) och \(s\) i GeoGebrastegen.
+- 4.310, 4.317 och 4.2015 använder GeoGebra bara för median eller typvärde. De har inget samband att visa i rubriken.
+- I 4.279 står talen i löptext i stället för en formelrad med \quad.
+- 4.244 och 6.18 skriver ”cirka” och ”så” i flervalskommentarerna.
+- I 4.2018 står \(\bar x\) och medianen på var sin rad, och i 4.375 står kontrollsummorna på var sin rad.
+- Breda rader i 4.239 b) och 4.280 är uppdelade.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `kvartiler_percentiler` (64).

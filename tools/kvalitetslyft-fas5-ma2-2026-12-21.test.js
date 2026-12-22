@@ -2656,3 +2656,17 @@ test('lägesmått (4.01–4.206): en räkning per rad, formel i en rubrik och Ge
   assert.match(id('4.11').s, /Läs av medelvärdet \\\(\\bar x\\\)/);
   assert.match(id('4.54').ledtrad, /\\\(a\+b\\\)/);
 });
+
+test('lägesmått (4.239–4.2022): en räkning per rad, formel i rubriken och inga ord som ungefär och alltså', () => {
+  const ids = ['4.239', '4.240', '4.242', '4.243', '4.244', '4.279', '4.280', '4.310', '4.311', '4.317', '4.319', '4.321',
+    '4.322', '4.323', '4.324', '4.325', '4.326', '4.327', '4.367', '4.368', '4.369', '4.370', '4.373', '4.375', '6.18',
+    '4.2012', '4.2013', '4.2014', '4.2015', '4.2016', '4.2017', '4.2018', '4.2019', '4.2020', '4.2021', '4.2022'];
+  const utanFormel = ['4.310', '4.317', '4.2015'];
+  for (const x of ids) {
+    const q = id(x);
+    const allt = JSON.stringify([q.t, q.s, q.alternativ, q.spelDelar]);
+    assert.doesNotMatch(allt, /\\\\q?quad|aligned|gathered|\\\\Rightarrow|alltså|ungefär/, x);
+    if (!utanFormel.includes(x)) assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+  }
+  assert.match(id('4.279').t, /\\\(12\\\) och \\\(x\\\)/);
+});
