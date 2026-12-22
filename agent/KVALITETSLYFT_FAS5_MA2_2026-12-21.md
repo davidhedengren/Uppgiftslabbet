@@ -1220,4 +1220,32 @@ Kontroller:
 - Validatorn gav inga nya fynd.
 - Hela Ma2-sviten går igenom med samma kända fel, också `ma2-niva3-tunna-2026-10-26` och `ma2-omgang-2-2026-10-24`.
 
-Nästa: `kvadratkomplettering` 2.1582–2.1613.
+Nästa: `kvadratkomplettering` 2.1582–2.1613, se nedan.
+
+## `kvadratkomplettering`, sista delen: 2.1582–2.1613
+
+Byggskript: `tools/bygg-fas5-ma2-kvadratkomplettering-c-2026-12-22.py`. Alla 32 uppgifter är omskrivna, och svaren
+är omräknade och oförändrade.
+
+Vad som var fel:
+- Femton facit hade samma rubrik, den allmänna regeln \(x^2+bx=\left(x+\frac b2\right)^2-\ldots\). I 2.1600 heter
+  uppgiftens egen okända också \(b\).
+- Facit hade aligned-block, ⇒ och \quad.
+- Flera rubriker var allmänna: ”Jämför”, ”Kontroll”, ”Lös båda”, ”Minimipunkten” och ”Största arean”.
+- Svarsraderna för ekvationer skrev ”och” mellan lösningarna.
+
+Vad som ändrades:
+- Rubriken visar kvadreringsregeln för uppgiftens egen halva \(x\)-koefficient.
+- Varje beräkning står på en egen rad.
+- Sista steget säger vad formen visar.
+- Svarsraderna skriver ”eller” mellan lösningarna.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (32 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel, också `ma2-kvadratkomplettering-2026-12-09`.
+
+Området `kvadratkomplettering` är klart: 72 uppgifter, alla omskrivna.
+
+Nästa: `losningsformel_andragrad`.

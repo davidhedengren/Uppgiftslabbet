@@ -868,3 +868,15 @@ test('kvadratkomplettering (2.1000–2.1011, 2.1229–2.1234): uppgiftens egen k
     assert.doesNotMatch(q.s, /\\Rightarrow|\\qquad|\\quad|gathered|frac b2\\right\)\^2/, x);
   }
 });
+
+test('kvadratkomplettering (2.1582–2.1613): ingen allmän b-regel i rubriken, inga allmänna rubriker, eller mellan lösningar', () => {
+  for (let n = 1582; n <= 1613; n++) {
+    const x = '2.' + n, q = id(x);
+    assert.equal(q.omr, 'kvadratkomplettering', x);
+    const steg = q.s.split('<li>').length - 1;
+    assert.ok(steg >= 2, x);
+    assert.equal((q.s.match(/facit-rubrik/g) || []).length, steg, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\quad|aligned|frac b2\\right\)\^2|facit-rubrik">(Jämför|Kontroll|Lös båda|Minimipunkten|Största arean|Minsta värdet)</, x);
+  }
+  for (const x of ['2.1589', '2.1595', '2.1598', '2.1608']) assert.match(id(x).s, /facit-svar[\s\S]*eller/, x);
+});
