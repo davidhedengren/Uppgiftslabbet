@@ -3850,4 +3850,19 @@ Svaren är oförändrade.
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
 
-Nästa: `ladagram` (74).
+Nästa: `ladagram` (74), se nedan.
+
+## `ladagram`, första delen: 4.03–4.278
+
+37 uppgifter (`tools/bygg-fas5-ma2-ladagram-a-2026-12-22.py`), med samma arbetssätt som i `kvartiler_percentiler`.
+
+- Rubrikerna visar vad som läses av eller räknas ut, till exempel ”Lådan går från \(Q_1=10\) till \(Q_3=20\) minuter”, ”Kvartilavståndet \(Q_3-Q_1\) …” och ”Variationsbredden: \(\text{största}-\text{minsta}\)”.
+- Facit, ledtrådar och alternativ skriver ”cirka”, och ”alltså” är borta ur två flervalskommentarer (4.52, 4.269).
+- I 4.274 står \(Q_1\) och \(Q_3\) i matematikläge, och den breda raden ”16 − 3 = 13 i stället för 13 − 3 = 10” är uppdelad.
+- 4.194 och 4.209 läser bara av medianstrecket och har ingen formel i rubriken.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och Ma2-sviten är oförändrade.
+
+Nästa: `ladagram` 4.282–4.2147.

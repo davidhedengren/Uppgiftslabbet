@@ -2700,3 +2700,17 @@ test('kvartiler och percentiler (4.512–4.2165): beteckningar i rubrikerna och 
   }
   assert.match(id('4.2079').ledtrad, /\\\(x\\\)/);
 });
+
+test('lådagram (4.03–4.278): beteckningar i rubrikerna, cirka och en räkning per rad', () => {
+  const ids = ['4.03', '4.12', '4.18', '4.34', '4.42', '4.52', '4.64', '4.67', '4.79', '4.82', '4.88', '4.103', '4.108', '4.118',
+    '4.125', '4.165', '4.166', '4.172', '4.194', '4.209', '4.210', '4.246', '4.247', '4.265', '4.266', '4.267', '4.268',
+    '4.269', '4.270', '4.271', '4.272', '4.273', '4.274', '4.275', '4.276', '4.277', '4.278'];
+  for (const x of ids) {
+    const q = id(x);
+    const facit = JSON.stringify([q.s, q.ledtrad, q.alternativ, (q.spelDelar || []).map(d => [d.s, d.ledtrad, d.alternativ])]);
+    assert.doesNotMatch(facit, /\\\\q?quad|\\\\Rightarrow|aligned|alltså|[Uu]ngefär|dessutom/, x);
+    if (!['4.194', '4.209'].includes(x)) assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /facit-rubrik">[^<]*\bQ[13]\b/, x);
+  }
+  assert.doesNotMatch(id('4.274').s, /<p>Q1/);
+});
