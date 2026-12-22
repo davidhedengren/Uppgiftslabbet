@@ -12,6 +12,8 @@ Från början saknade 1 185 av 1 784 facit rubriker.
 | --- | --- | --- |
 | Aritmetiska och geometriska talföljder (`aritm_geom_talfoljder`) | 37 | 2026-12-22 |
 | Tillämpningar av talföljder (`talfoljder_tillampningar`) | 55 | 2026-12-22 |
+| Inledning till talföljder (`inledning_talfoljder`) | 32 | 2026-12-22 |
+| Rekursionsformler (`rekursionsformler`) | 30 | 2026-12-22 |
 
 ### Rond 1, 2026-12-22
 
@@ -22,6 +24,13 @@ Från början saknade 1 185 av 1 784 facit rubriker.
 - 2.442 frågade om ”en storhet”. Nu är det elbilar. I 2.617 ökade en månadslön med 5 % varje månad till 90 555 kr. Nu är det försäljningen i en webbutik.
 - 2.03 hade en svarsinstruktion som hörde till en annan uppgift.
 
+### Rond 2, 2026-12-22
+
+- 2.421, 2.430 och 2.438 var samma räkning som andra kort. Nu tränar de en summa som inte börjar på 1, en geometrisk summa och att bestämma en plats i en talföljd.
+- Ledtråden till 2.697 b visade decimaltalet 1,2 i stället för värdena 1, 2, …
+- 2.699 hade avrundningen i uppgiftstexten. Den står nu i instruktionen, tillsammans med att svaret ska vara i procent.
+- Rekursioner räknas nu ut steg för steg med insatta tal. Förut stod ofta bara värdena.
+
 ## Kvar att göra
 
-- 1 093 facit utan rubriker.
+- 1 031 facit utan rubriker.

@@ -1,0 +1,311 @@
+## 2.405
+? Sätt in \(k=1\), \(k=2\) och så vidare. Vilken sorts talföljd bildar termerna?
+# Skriv ut termerna i summan
+$ 2+4+6+8+10+12
+Termerna bildar en aritmetisk talföljd med 6 termer.
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+$ S_6=\frac{6(2+12)}{2}=42
+= 42.
+## 2.407
+? Kan \(\frac{1}{k(k+1)}\) skrivas som en differens av två enkla bråk? Skriv sedan ut de första termerna.
+# Partialbråk: \(\frac{1}{k(k+1)}=\frac1k-\frac{1}{k+1}\)
+Kontrollera med gemensam nämnare.
+$ \frac1k-\frac{1}{k+1}=\frac{k+1-k}{k(k+1)}=\frac{1}{k(k+1)}
+# Skriv ut termerna i summan
+$ \left(1-\frac12\right)+\left(\frac12-\frac13\right)+\ldots+\left(\frac18-\frac19\right)
+# Termerna mellan den första och den sista tar ut varandra
+$ 1-\frac19=\frac89
+= \(\frac89\).
+## 2.408
+? Hur mycket ökar termerna i varje steg? Hur många steg är det till den femtonde termen?
+# Aritmetisk talföljd: \(a_n=a_1+(n-1)d\)
+Differensen är \(d=11-6=5\).
+$ a_{15}=6+(15-1)\cdot5=76
+= 76.
+## 2.55
+? Jämför termerna med kvadrattalen 1, 4, 9, 16 och 25.
+a)
+# Jämför termerna med kvadrattalen
+<table><tbody><tr><th>\(n\)</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><th>\(n^2\)</th><td>1</td><td>4</td><td>9</td><td>16</td><td>25</td></tr><tr><th>\(a_n\)</th><td>2</td><td>5</td><td>10</td><td>17</td><td>26</td></tr></tbody></table>
+Varje term är 1 större än kvadrattalet.
+= \(a_n=n^2+1\).
+b)
+# Sätt in \(n=20\) i formeln
+$ a_{20}=20^2+1=401
+= \(a_{20}=401\).
+## 2.67
+? Vad är skillnaden mellan två termer som följer på varandra?
+a)
+# Bestäm differensen
+$ 11-7=15-11=19-15=4
+# Addera 4 i varje steg
+$ 19+4=23,\qquad 23+4=27,\qquad 27+4=31
+= 23, 27 och 31.
+b)
+# I en aritmetisk talföljd är differensen mellan termerna konstant
+$ 11-7=15-11=19-15=4
+= En aritmetisk talföljd.
+## 2.97
+? Kan varje term skrivas som ett tal multiplicerat med sig självt?
+# Skriv termerna som kvadrater
+$ 1=1^2,\quad4=2^2,\quad9=3^2,\quad16=4^2,\quad25=5^2
+Mönstret är \(a_n=n^2\).
+# Beräkna de tre nästa termerna
+$ 6^2=36,\qquad7^2=49,\qquad8^2=64
+= 36, 49 och 64. Termerna är kvadraterna \(n^2\).
+## 2.415
+? Vilken är den första termen och vilken är den sista? Hur många termer är det?
+# Bestäm den första och den sista termen
+$ k=1:\quad2+4\cdot0=2
+$ k=9:\quad2+4\cdot8=34
+Termerna ökar med 4 i varje steg. Det är en aritmetisk talföljd med 9 termer.
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+$ S_9=\frac{9(2+34)}{2}=162
+= 162.
+## 2.98
+? Jämför termerna med kvadrattalen. Hur mycket större är varje term än \(n^2\)?
+# Jämför termerna med kvadrattalen
+<table><tbody><tr><th>\(n\)</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><th>\(a_n\)</th><td>3</td><td>8</td><td>15</td><td>24</td><td>35</td></tr><tr><th>\(n^2\)</th><td>1</td><td>4</td><td>9</td><td>16</td><td>25</td></tr><tr><th>Skillnad</th><td>2</td><td>4</td><td>6</td><td>8</td><td>10</td></tr></tbody></table>
+# Skillnaden är \(2n\)
+$ a_n=n^2+2n
+= \(a_n=n^2+2n\).
+## 2.416
+? Du kan addera kvadraterna en i taget. Finns det också en formel för summan?
+# Summan av kvadrater: \(\sum_{k=1}^{n}k^2=\frac{n(n+1)(2n+1)}{6}\)
+$ \sum_{k=1}^{10}k^2=\frac{10\cdot11\cdot21}{6}=385
+= 385.
+## 2.123
+? Vad är skillnaden mellan två termer som följer på varandra?
+# Aritmetisk talföljd: \(a_n=a_1+(n-1)d\)
+Den första termen är 4 och differensen är 3.
+$ a_n=4+(n-1)\cdot3=3n+1
+# Kontrollera med \(n=4\)
+$ 3\cdot4+1=13
+= \(a_n=3n+1\).
+## 2.72
+? Vilka värden ska \(k\) ha? Sätt in dem ett i taget.
+# Sätt in \(k=1\) till och med \(k=5\)
+$ (2\cdot1+1)+(2\cdot2+1)+(2\cdot3+1)+(2\cdot4+1)+(2\cdot5+1)
+# Addera termerna
+$ 3+5+7+9+11=35
+= \(3+5+7+9+11=35\).
+## 2.73
+? Vad har alla termer gemensamt? Skriv term nummer \(k\) med hjälp av \(k\).
+# Teckna term nummer \(k\)
+$ 4=4\cdot1,\quad8=4\cdot2,\quad\ldots,\quad20=4\cdot5
+Term nummer \(k\) är \(4k\).
+# Ange det första och det sista värdet på \(k\)
+$ \sum_{k=1}^{5}4k
+= \(\sum_{k=1}^{5}4k\).
+## 2.421
+? Hur kan du använda summan från \(k=1\)? Vilka termer ska då räknas bort?
+# Summan av kvadrater: \(\sum_{k=1}^{n}k^2=\frac{n(n+1)(2n+1)}{6}\)
+$ \sum_{k=1}^{9}k^2=\frac{9\cdot10\cdot19}{6}=285
+# Räkna bort termerna för \(k=1\), \(k=2\) och \(k=3\)
+$ 1^2+2^2+3^2=14
+$ 285-14=271
+= 271.
+## 2.423
+? Vad är skillnaden mellan de två termerna? Hur många steg är det till den sextonde termen?
+# Aritmetisk talföljd: \(a_n=a_1+(n-1)d\)
+Differensen är \(d=10-6=4\).
+$ a_{16}=6+(16-1)\cdot4=66
+= 66.
+## 2.106
+? Hur mycket ökar termerna i varje steg? Skriv term nummer \(k\) med hjälp av \(k\).
+# Teckna term nummer \(k\) med \(a_n=a_1+(n-1)d\)
+Den första termen är 2 och differensen är 3.
+$ a_k=2+(k-1)\cdot3=3k-1
+# Ange det första och det sista värdet på \(k\)
+Summan har 5 termer.
+$ \sum_{k=1}^{5}(3k-1)
+= \(\sum_{k=1}^{5}(3k-1)\).
+## 2.107
+? Vilken är den första termen och vilken är den sista? Vilken sorts talföljd bildar termerna?
+# Bestäm den första och den sista termen
+$ k=1:\quad4\cdot1-3=1
+$ k=20:\quad4\cdot20-3=77
+Termerna ökar med 4 i varje steg. Det är en aritmetisk talföljd med 20 termer.
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+$ S_{20}=\frac{20(1+77)}{2}=780
+= 780.
+## 2.128
+? Vilket är det första och vilket är det sista värdet på \(k\)?
+# Skriv ut termerna i summan
+Summan går från \(k=3\) till och med \(k=7\).
+$ 3+4+5+6+7=25
+= 25.
+## 2.129
+? Hur många termer har summan när \(k\) börjar på 0? Vad multipliceras varje term med?
+# Bestäm den första termen, kvoten och antalet termer
+Den första termen är \(5\cdot0,8^0=5\) och kvoten är 0,8. Från \(k=0\) till \(k=8\) är det 9 termer.
+# Geometrisk summa: \(S_n=\frac{a_1(k^n-1)}{k-1}\)
+Byt tecken i täljaren och nämnaren eftersom kvoten är mindre än 1.
+$ S_9=\frac{5(1-0,8^9)}{1-0,8}\approx21,64
+= Cirka 21,64.
+## 2.153
+? Kan \(\frac{1}{k(k+1)}\) skrivas som en differens av två enkla bråk? Skriv sedan ut de första termerna.
+a)
+# Partialbråk: \(\frac{1}{k(k+1)}=\frac1k-\frac{1}{k+1}\)
+Kontrollera med gemensam nämnare.
+$ \frac1k-\frac{1}{k+1}=\frac{k+1-k}{k(k+1)}=\frac{1}{k(k+1)}
+# Skriv ut termerna i summan
+$ S_n=\left(1-\frac12\right)+\left(\frac12-\frac13\right)+\ldots+\left(\frac1n-\frac{1}{n+1}\right)
+# Termerna mellan den första och den sista tar ut varandra
+$ S_n=1-\frac{1}{n+1}=\frac{n+1-1}{n+1}=\frac{n}{n+1}
+= \(S_n=1-\frac{1}{n+1}=\frac{n}{n+1}\).
+b)
+# Sätt in \(n=99\) i formeln
+$ S_{99}=\frac{99}{99+1}=\frac{99}{100}
+= \(S_{99}=\frac{99}{100}\).
+## 2.154
+? Vilken är den första termen och vilken är den sista? Hur många termer är det från \(k=3\) till \(k=12\)?
+# Bestäm den första och den sista termen
+$ k=3:\quad2\cdot3-1=5
+$ k=12:\quad2\cdot12-1=23
+Termerna ökar med 2 i varje steg. Det är en aritmetisk talföljd.
+# Räkna termerna
+$ 12-3+1=10
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+$ S_{10}=\frac{10(5+23)}{2}=140
+= 140.
+## 2.430
+? Skriv ut de första termerna. Vilken sorts talföljd bildar de?
+# Skriv ut termerna i summan
+$ 3+6+12+\ldots+3\cdot2^5
+Termerna bildar en geometrisk talföljd med \(a_1=3\), kvoten 2 och 6 termer.
+# Geometrisk summa: \(S_n=\frac{a_1(k^n-1)}{k-1}\)
+$ S_6=\frac{3(2^6-1)}{2-1}=3\cdot63=189
+= 189.
+## 2.190
+? Hur mycket ökar termerna i varje steg? Hur många termer finns det?
+# Teckna term nummer \(k\) med \(a_n=a_1+(n-1)d\)
+Den första termen är 4 och differensen är 3.
+$ a_k=4+(k-1)\cdot3=3k+1
+# Bestäm antalet termer
+$ 3k+1=31
+$ k=10
+# Ange det första och det sista värdet på \(k\)
+$ \sum_{k=1}^{10}(3k+1)
+= \(\sum_{k=1}^{10}(3k+1)\).
+## 2.191
+? Vad betyder \(n\) i formeln? Vilka värden ska du sätta in?
+# Sätt in termens nummer i formeln
+$ a_1=3\cdot1^2-1=2
+$ a_2=3\cdot2^2-1=11
+$ a_3=3\cdot3^2-1=26
+$ a_4=3\cdot4^2-1=47
+= \(a_1=2\), \(a_2=11\), \(a_3=26\) och \(a_4=47\).
+## 2.192
+? Uttryck den första och den sista termen med \(a\). Vilken sorts talföljd bildar termerna?
+# Bestäm den första och den sista termen
+$ k=1:\quad a+1
+$ k=10:\quad10a+1
+Termerna ökar med \(a\) i varje steg. Det är en aritmetisk talföljd med 10 termer.
+# Aritmetisk summa: \(S_n=\frac{n(a_1+a_n)}{2}\)
+$ \frac{10(a+1+10a+1)}{2}=230
+$ 5(11a+2)=230
+# Lös ekvationen
+$ 11a+2=46
+$ a=4
+= \(a=4\).
+## 2.193
+? Hur kan summan delas upp i två enklare summor? Vad är summan av \(n\) ettor?
+# Dela upp summan
+$ \sum_{k=1}^{n}(2k-1)=2\sum_{k=1}^{n}k-\sum_{k=1}^{n}1
+# Summan av de \(n\) första heltalen: \(\sum_{k=1}^{n}k=\frac{n(n+1)}{2}\)
+Den andra summan består av \(n\) ettor.
+$ 2\cdot\frac{n(n+1)}{2}-n
+# Förenkla
+$ n(n+1)-n=n^2+n-n=n^2
+= \(\sum_{k=1}^{n}(2k-1)=n(n+1)-n=n^2\).
+## 2.194
+? Para ihop det första talet med det sista, det andra med det näst sista och så vidare. Vad blir varje par?
+# Summan av de \(n\) första heltalen: \(\sum_{k=1}^{n}k=\frac{n(n+1)}{2}\)
+$ \sum_{k=1}^{20}k=\frac{20\cdot21}{2}=210
+= 210.
+## 2.438
+? Teckna talet på plats \(n\). Vilken ekvation får du?
+# Aritmetisk talföljd: \(a_n=a_1+(n-1)d\)
+$ a_n=6+(n-1)\cdot3
+# Lös ekvationen \(a_n=54\)
+$ 6+(n-1)\cdot3=54
+$ n-1=\frac{48}{3}=16
+$ n=17
+= Plats 17.
+## 2.581
+? Kan \(\frac{1}{n(n+1)}\) skrivas som en differens av två enkla bråk? Vad händer när termerna summeras?
+# Partialbråk: \(\frac{1}{n(n+1)}=\frac1n-\frac{1}{n+1}\)
+$ \frac1n-\frac{1}{n+1}=\frac{n+1-n}{n(n+1)}=\frac{1}{n(n+1)}
+# Skriv ut termerna i summan
+$ \left(1-\frac12\right)+\left(\frac12-\frac13\right)+\ldots+\left(\frac1N-\frac{1}{N+1}\right)
+# Termerna mellan den första och den sista tar ut varandra
+$ \sum_{n=1}^{N}\frac{1}{n(n+1)}=1-\frac{1}{N+1}
+# Lös olikheten
+$ 1-\frac{1}{N+1}\ge0,95
+$ \frac{1}{N+1}\le0,05
+$ N+1\ge20
+$ N\ge19
+= \(N=19\).
+## 2.589
+? Räkna ut de första termerna och jämför dem med potenser av 2.
+# Räkna ut de första termerna
+$ 2,\quad3,\quad5,\quad9,\quad17,\quad33,\quad\ldots
+# Jämför med potenserna 1, 2, 4, 8, 16 och 32
+Varje term är 1 större än en potens av 2.
+$ a_n=2^{n-1}+1
+# Kontrollera att formeln uppfyller villkoren
+$ a_1=2^0+1=2
+$ 2a_n-1=2(2^{n-1}+1)-1=2^n+1=a_{n+1}
+# Sätt in \(n=10\)
+$ a_{10}=2^9+1=513
+= \(a_{10}=513\) och \(a_n=2^{n-1}+1\).
+## 2.697
+? Vilka värden ska variabeln under summatecknet ha? Skriv ut termerna.
+?b Vilka värden ska \(k\) ha? Sätt in dem ett i taget.
+a)
+# Skriv ut termerna i summan
+$ 1^2+2^2+3^2+4^2+5^2=55
+= 55.
+b)
+# Skriv ut termerna i summan
+$ 5+7+9+11+13+15=60
+= 60.
+c)
+# Bryt ut konstanten \(-3\)
+$ -3(1+2+3+4+5+6+7)=-3\cdot28=-84
+= \(-84\).
+d)
+# Varje term är 12
+Summan har 4 termer.
+$ 4\cdot12=48
+= 48.
+e)
+# Fakultet: \(k!=k(k-1)\cdot\ldots\cdot1\) och \(0!=1\)
+$ \frac{1}{0!}+\frac{1}{1!}+\frac{1}{2!}+\frac{1}{3!}+\frac{1}{4!}
+# Addera bråken
+$ 1+1+\frac12+\frac16+\frac{1}{24}=\frac{65}{24}
+= \(\frac{65}{24}\).
+## 2.698
+? Beräkna intäkterna ett år i taget. Vilka värden har \(n\)?
+# Beräkna intäkterna för varje år
+<table><tbody><tr><th>År</th><th>\(n\)</th><th>Intäkter (miljoner kronor)</th></tr><tr><td>2005</td><td>0</td><td>22,9</td></tr><tr><td>2006</td><td>1</td><td>29,187</td></tr><tr><td>2007</td><td>2</td><td>40,788</td></tr><tr><td>2008</td><td>3</td><td>57,703</td></tr><tr><td>2009</td><td>4</td><td>79,932</td></tr></tbody></table>
+# Addera intäkterna
+$ 22,9+29,187+40,788+57,703+79,932=230,51
+= Cirka 230,5 miljoner kronor.
+## 2.699
+? Vilka värden ska \(k\) ha? Vad ska du sätta in i stället för \(x\)?
+a)
+# Sätt in \(x=1,3\) och \(k=0\) till och med \(k=4\)
+$ 1+1,3+\frac{1,3^2}{2!}+\frac{1,3^3}{3!}+\frac{1,3^4}{4!}
+Fakulteterna är \(2!=2\), \(3!=6\) och \(4!=24\).
+$ 1+1,3+\frac{1,3^2}{2}+\frac{1,3^3}{6}+\frac{1,3^4}{24}\approx3,6302
+= \(e^{1,3}\approx3,6302\).
+b)
+# Sätt in \(x=1,3\) och \(k=0\) till och med \(k=7\)
+$ \sum_{k=0}^{7}\frac{1,3^k}{k!}\approx3,669061
+# Relativt fel: \(\frac{\text{absolut fel}}{\text{exakt värde}}\)
+Räknaren ger \(e^{1,3}\approx3,669297\).
+$ \frac{3,669297-3,669061}{3,669297}\approx0,000064
+I procent är det 0,0064 %.
+= Cirka 0,0064 %.

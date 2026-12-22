@@ -21,6 +21,11 @@ FACIT = {
 NYA = {
 }
 TEXT = {
+    # Inledning till talföljder: samma räkning på flera kort
+    '2.421': [(r'\sum_{k=1}^{9}k^2', r'\sum_{k=4}^{9}k^2')],
+    '2.430': [(r'\sum_{k=1}^{10}(2+3(k-1))', r'\sum_{k=1}^{6}3\cdot2^{k-1}')],
+    '2.438': [('Vilket tal står på plats 17?', 'På vilken plats står talet 54?')],
+    '2.699': [(' Avrunda till fyra decimaler.', ''), (' Avrunda till två värdesiffror.', '')],
     # Talföljder: samma talföljd på två kort
     '2.181': [('a_1=7', 'a_1=50'), ('d=4', 'd=-4')],
     '2.183': [('a_1=3', 'a_1=2'), ('kvoten \\(q=2\\)', 'kvoten \\(k=5\\)'), ('a_8', 'a_6')],

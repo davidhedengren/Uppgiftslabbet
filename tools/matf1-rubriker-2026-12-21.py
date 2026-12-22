@@ -16,6 +16,10 @@ ma3.KURS, ma3.NYCKEL = 'matf1', 'matf1'
 
 # id: (gammalt, nytt) i andra fält än texterna
 VARDEN = {
+    '2.421': [('"rättSvar": 285', '"rättSvar": 271')],
+    '2.430': [('"rättSvar": 155', '"rättSvar": 189'), ('"typ": "beräkna aritmetisk summa skriven med sigma"', '"typ": "beräkna geometrisk summa skriven med sigma"')],
+    '2.438': [('"rättSvar": 54', '"rättSvar": 17')],
+    '2.699': [('"id": "2.699"', '"kgInstruktion": "a) Avrunda till fyra decimaler. b) Svara i procent. Avrunda till två värdesiffror.",\n    "id": "2.699"')],
     '2.181': [('"rättSvar": 83', '"rättSvar": -26')],
     '2.183': [('"rättSvar": 384', '"rättSvar": 6250')],
     '2.185': [('"1/2"', '"1/3"')],

@@ -11695,7 +11695,7 @@ window.BANKMATF1 = [
     "typ": "beräkna aritmetisk summa skriven med sigma",
     "poang": "2/0/0",
     "t": "<p>Beräkna \\(\\sum_{k=1}^{6}(2+2(k-1))\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Sätt in</p><div class=\"facit-matte\">\\[k=1,\\ldots,6\\].</div></div></li><li><p>Termerna är \\(2,4,6,8,10,12\\).</p></li><li><p>Det är en aritmetisk summa:</p></li><li><p>\\[S=\\frac{6(2+12)}2=42.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 42.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv ut termerna i summan</p><div class=\"facit-matte\">\\[2+4+6+8+10+12\\]</div><p>Termerna bildar en aritmetisk talföljd med 6 termer.</p></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_6=\\frac{6(2+12)}{2}=42\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 42.</p></div>",
     "id": "2.405",
     "miniräknare": false,
     "geogebra": false,
@@ -11708,7 +11708,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Summan av en aritmetisk talföljd är antalet termer gånger medelvärdet av första och sista termen.</p>",
+    "ledtrad": "<p>Sätt in \\(k=1\\), \\(k=2\\) och så vidare. Vilken sorts talföljd bildar termerna?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "talfoljder_sigma"
@@ -11747,7 +11747,7 @@ window.BANKMATF1 = [
     "typ": "teleskoperande summa",
     "poang": "0/2/0",
     "t": "<p>Beräkna exakt</p><p>\\[\\sum_{k=1}^{8}\\frac1{k(k+1)}.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Nyckelidé:</strong> Börja med partialbråksuppdelningen</p><div class=\"facit-matte\">\\[\\frac1{k(k+1)}=\\frac1k-\\frac1{k+1}\\].</div></div></li><li><p>Sätt in detta term för term:</p></li><li><p>\\[(1-\\tfrac12)+(\\tfrac12-\\tfrac13)+(\\tfrac13-\\tfrac14)+\\cdots+(\\tfrac1{8}-\\tfrac1{9}).\\]</p></li><li><p>Alla mellanliggande termer tar ut varandra.</p></li><li><p>Kvar blir</p></li><li><p>\\[1-\\frac1{9}=\\frac{8}{9}.\\]</p></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Kontroll:</strong> Varje term i ursprungssumman är positiv och summan är mindre än 1; svaret har båda egenskaperna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{8}{9}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Partialbråk: \\(\\frac{1}{k(k+1)}=\\frac1k-\\frac{1}{k+1}\\)</p><p>Kontrollera med gemensam nämnare.</p><div class=\"facit-matte\">\\[\\frac1k-\\frac{1}{k+1}=\\frac{k+1-k}{k(k+1)}=\\frac{1}{k(k+1)}\\]</div></li><li><p class=\"facit-rubrik\">Skriv ut termerna i summan</p><div class=\"facit-matte\">\\[\\left(1-\\frac12\\right)+\\left(\\frac12-\\frac13\\right)+\\ldots+\\left(\\frac18-\\frac19\\right)\\]</div></li><li><p class=\"facit-rubrik\">Termerna mellan den första och den sista tar ut varandra</p><div class=\"facit-matte\">\\[1-\\frac19=\\frac89\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac89\\).</p></div>",
     "id": "2.407",
     "miniräknare": false,
     "geogebra": false,
@@ -11760,7 +11760,7 @@ window.BANKMATF1 = [
       "procedur",
       "resonemang"
     ],
-    "ledtrad": "<p>Försök skriva \\(1/[k(k+1)]\\) som \\(1/k-1/(k+1)\\). Skriv sedan ut några termer och se vad som försvinner.</p>",
+    "ledtrad": "<p>Kan \\(\\frac{1}{k(k+1)}\\) skrivas som en differens av två enkla bråk? Skriv sedan ut de första termerna.</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "talfoljder_sigma"
@@ -11773,7 +11773,7 @@ window.BANKMATF1 = [
     "typ": "bestämma term i talföljd från mönster",
     "poang": "2/0/0",
     "t": "<p>En aritmetisk talföljd börjar med 6, 11, 16 och 21. Vilken är den femtonde termen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Följden är aritmetisk med första term 6 och differens 5.</p></li><li><p>\\[a_n=6+5(n-1).\\]</p></li><li><p>\\[a_{15}=6+5\\cdot14=76.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 76.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aritmetisk talföljd: \\(a_n=a_1+(n-1)d\\)</p><p>Differensen är \\(d=11-6=5\\).</p><div class=\"facit-matte\">\\[a_{15}=6+(15-1)\\cdot5=76\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 76.</p></div>",
     "id": "2.408",
     "miniräknare": false,
     "geogebra": false,
@@ -11787,7 +11787,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skillnaden mellan termerna är konstant. Använd \\(a_n=a_1+(n-1)d\\).</p>",
+    "ledtrad": "<p>Hur mycket ökar termerna i varje steg? Hur många steg är det till den femtonde termen?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "talfoljder_sigma"
@@ -11852,7 +11852,7 @@ window.BANKMATF1 = [
     "typ": "hitta explicit formel ur differensmönster",
     "poang": "0/2/0",
     "t": "<p>Talföljden ges av ett andragradspolynom i \\(n\\). De första termerna är \\(2,5,10,17,26,\\ldots\\), med \\(a_1=2\\).</p><ol type=\"a\"><li>Bestäm en explicit formel för \\(a_n\\).</li><li>Bestäm \\(a_{20}\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Differenserna är \\(3,5,7,9,\\ldots\\), alltså de udda talen från 3 och framåt.</p></li><li><p>Det stämmer med följden \\(n^2+1\\):</p></li><li><p>\\[1^2+1=2,\\quad 2^2+1=5,\\quad 3^2+1=10.\\]</p></li><li><p>Alltså <strong>\\(a_n=n^2+1\\)</strong> och <strong>\\(a_{20}=401\\)</strong>.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(a_n=n^2+1\\). b) \\(a_{20}=401\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför termerna med kvadrattalen</p><table><tbody><tr><th>\\(n\\)</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><th>\\(n^2\\)</th><td>1</td><td>4</td><td>9</td><td>16</td><td>25</td></tr><tr><th>\\(a_n\\)</th><td>2</td><td>5</td><td>10</td><td>17</td><td>26</td></tr></tbody></table><p>Varje term är 1 större än kvadrattalet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_n=n^2+1\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(n=20\\) i formeln</p><div class=\"facit-matte\">\\[a_{20}=20^2+1=401\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_{20}=401\\).</p></div></div></div>",
     "id": "2.55",
     "miniräknare": true,
     "geogebra": false,
@@ -11875,7 +11875,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Jämför termerna med kvadrattalen 1, 4, 9, 16, 25.</p>",
+    "ledtrad": "<p>Jämför termerna med kvadrattalen 1, 4, 9, 16 och 25.</p>",
     "traningsniva": 3,
     "svarFormat": [
       "uttryck",
@@ -11891,7 +11891,7 @@ window.BANKMATF1 = [
       {
         "etikett": "a",
         "t": "<p>Talföljden ges av ett andragradspolynom i \\(n\\). De första termerna är \\(2,5,10,17,26,\\ldots\\), med \\(a_1=2\\).</p><p>Bestäm en explicit formel för \\(a_n\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Differenserna är 3, 5, 7, 9, ... vilket passar \\(n^2+1\\).</p></li><li><div class=\"facit-berakning\"><p>Kontroll:</p><div class=\"facit-matte\">\\[1^2+1=2\\],</div></div></li><li><div class=\"facit-matte\">\\[2^2+1=5\\],</div></li><li><div class=\"facit-matte\">\\[3^2+1=10\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_n=n^2+1\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför termerna med kvadrattalen</p><table><tbody><tr><th>\\(n\\)</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><th>\\(n^2\\)</th><td>1</td><td>4</td><td>9</td><td>16</td><td>25</td></tr><tr><th>\\(a_n\\)</th><td>2</td><td>5</td><td>10</td><td>17</td><td>26</td></tr></tbody></table><p>Varje term är 1 större än kvadrattalet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_n=n^2+1\\).</p></div>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3,
@@ -11900,7 +11900,7 @@ window.BANKMATF1 = [
       {
         "etikett": "b",
         "t": "<p>Talföljden ges av ett andragradspolynom i \\(n\\). De första termerna är \\(2,5,10,17,26,\\ldots\\), med \\(a_1=2\\).</p><p>Talföljden har den explicita formeln \\(a_n=n^2+1\\). Bestäm \\(a_{20}\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[a_{20}=20^2+1=401.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 401.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(n=20\\) i formeln</p><div class=\"facit-matte\">\\[a_{20}=20^2+1=401\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_{20}=401\\).</p></div>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 2,
@@ -11920,7 +11920,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "id": "2.67",
     "t": "<p>Talföljden börjar \\(7,11,15,19,\\ldots\\).</p><ol type=\"a\"><li>Skriv de tre nästa termerna.</li><li>Ange vilken typ av talföljd det är.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En explicit formel ger termen direkt från indexet.</p></li><li><p>Sätt in de efterfrågade indexvärdena ett i taget och behåll skillnaden mellan termnumret \\(n\\) och själva termvärdet \\(a_n\\).</p></li><li><p>Varje gång ökar talföljden med 4.</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>De tre nästa termerna är \\(23,27,31\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23, 27 och 31.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Eftersom differensen är konstant är det en <strong>aritmetisk talföljd</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En aritmetisk talföljd.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm differensen</p><div class=\"facit-matte\">\\[11-7=15-11=19-15=4\\]</div></li><li><p class=\"facit-rubrik\">Addera 4 i varje steg</p><div class=\"facit-matte\">\\[19+4=23,\\qquad 23+4=27,\\qquad 27+4=31\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23, 27 och 31.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I en aritmetisk talföljd är differensen mellan termerna konstant</p><div class=\"facit-matte\">\\[11-7=15-11=19-15=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En aritmetisk talföljd.</p></div></div></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Talföljder och sigmanotation",
@@ -11949,7 +11949,7 @@ window.BANKMATF1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Skillnaden mellan termerna är densamma hela tiden.</p>",
+    "ledtrad": "<p>Vad är skillnaden mellan två termer som följer på varandra?</p>",
     "traningsniva": 1,
     "svarFormat": [
       [
@@ -11969,7 +11969,7 @@ window.BANKMATF1 = [
       {
         "etikett": "a",
         "t": "<p>Talföljden börjar \\(7,11,15,19,\\ldots\\).</p><div class=\"spel-en-del\">Skriv de tre nästa termerna.</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Differensen är 4.</p></li><li><p>Fortsätt därför med 4 i taget: <strong>23, 27, 31</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23, 27 och 31.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm differensen</p><div class=\"facit-matte\">\\[11-7=15-11=19-15=4\\]</div></li><li><p class=\"facit-rubrik\">Addera 4 i varje steg</p><div class=\"facit-matte\">\\[19+4=23,\\qquad 23+4=27,\\qquad 27+4=31\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23, 27 och 31.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -11979,7 +11979,7 @@ window.BANKMATF1 = [
       {
         "etikett": "b",
         "t": "<p>Talföljden börjar \\(7,11,15,19,\\ldots\\).</p><div class=\"spel-en-del\">Ange vilken typ av talföljd det är.</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Differensen mellan två efterföljande termer är alltid 4.</p></li><li><p>Följden är därför <strong>aritmetisk</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En aritmetisk talföljd.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I en aritmetisk talföljd är differensen mellan termerna konstant</p><div class=\"facit-matte\">\\[11-7=15-11=19-15=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En aritmetisk talföljd.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -12021,7 +12021,7 @@ window.BANKMATF1 = [
     "typ": "bestäm följande termer från mönster",
     "poang": "2/0/0",
     "t": "<p>Talföljden är \\(1,4,9,16,25,\\ldots\\). Skriv de tre nästa termerna och beskriv mönstret.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En explicit formel ger termen direkt från indexet.</p></li><li><p>Sätt in de efterfrågade indexvärdena ett i taget och behåll skillnaden mellan termnumret \\(n\\) och själva termvärdet \\(a_n\\).</p></li><li><p>Termerna är kvadraterna \\(1^2,2^2,3^2,\\ldots\\).</p></li><li><p>Nästa termer är</p></li><li><p><strong>\\(36,49,64\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36, 49 och 64. Termerna är kvadraterna \\(n^2\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv termerna som kvadrater</p><div class=\"facit-matte\">\\[1=1^2,\\quad4=2^2,\\quad9=3^2,\\quad16=4^2,\\quad25=5^2\\]</div><p>Mönstret är \\(a_n=n^2\\).</p></li><li><p class=\"facit-rubrik\">Beräkna de tre nästa termerna</p><div class=\"facit-matte\">\\[6^2=36,\\qquad7^2=49,\\qquad8^2=64\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36, 49 och 64. Termerna är kvadraterna \\(n^2\\).</p></div>",
     "id": "2.97",
     "miniräknare": true,
     "geogebra": false,
@@ -12035,7 +12035,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Jämför termerna med \\(1^2,2^2,3^2,\\ldots\\).</p>",
+    "ledtrad": "<p>Kan varje term skrivas som ett tal multiplicerat med sig självt?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "talfoljder_sigma"
@@ -12048,7 +12048,7 @@ window.BANKMATF1 = [
     "typ": "beräkna aritmetisk summa skriven med sigma",
     "poang": "2/0/0",
     "t": "<p>Beräkna \\(\\sum_{k=1}^{9}(2+4(k-1))\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Termerna bildar en aritmetisk följd med</p><div class=\"facit-matte\">\\[a_1=2\\],</div></div></li><li><p>\\(d=4\\) och \\(n=9\\).</p></li><li><div class=\"facit-berakning\"><p>Sista termen är</p><div class=\"facit-matte\">\\[a_9=2+8\\cdot4=34\\].</div></div></li><li><p>Därför</p></li><li><p>\\[S_9=\\frac{9(2+34)}2=162.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 162.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm den första och den sista termen</p><div class=\"facit-matte\">\\[k=1:\\quad2+4\\cdot0=2\\]</div><div class=\"facit-matte\">\\[k=9:\\quad2+4\\cdot8=34\\]</div><p>Termerna ökar med 4 i varje steg. Det är en aritmetisk talföljd med 9 termer.</p></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_9=\\frac{9(2+34)}{2}=162\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 162.</p></div>",
     "id": "2.415",
     "miniräknare": false,
     "geogebra": false,
@@ -12061,7 +12061,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Summan av en aritmetisk talföljd är antalet termer gånger medelvärdet av första och sista termen.</p>",
+    "ledtrad": "<p>Vilken är den första termen och vilken är den sista? Hur många termer är det?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "talfoljder_sigma"
@@ -12074,7 +12074,7 @@ window.BANKMATF1 = [
     "typ": "explicit formel från andradifferenser",
     "poang": "0/2/0",
     "t": "<p>Talföljden är \\(3,8,15,24,35,\\ldots\\). Bestäm en explicit formel för \\(a_n\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Differenserna är \\(5,7,9,11,\\ldots\\), alltså udda tal som ökar med 2.</p></li><li><p>Det tyder på en kvadratisk formel.</p></li><li><p>Testa \\(n^2+2n\\):</p></li><li><p>\\[1^2+2=3,\\quad2^2+4=8,\\quad3^2+6=15.\\]</p></li><li><p>Alltså <strong>\\(a_n=n^2+2n\\)</strong>.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_n=n^2+2n\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför termerna med kvadrattalen</p><table><tbody><tr><th>\\(n\\)</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><th>\\(a_n\\)</th><td>3</td><td>8</td><td>15</td><td>24</td><td>35</td></tr><tr><th>\\(n^2\\)</th><td>1</td><td>4</td><td>9</td><td>16</td><td>25</td></tr><tr><th>Skillnad</th><td>2</td><td>4</td><td>6</td><td>8</td><td>10</td></tr></tbody></table></li><li><p class=\"facit-rubrik\">Skillnaden är \\(2n\\)</p><div class=\"facit-matte\">\\[a_n=n^2+2n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_n=n^2+2n\\).</p></div>",
     "id": "2.98",
     "miniräknare": true,
     "geogebra": false,
@@ -12102,7 +12102,7 @@ window.BANKMATF1 = [
     "typ": "använda summaformel för kvadrater",
     "poang": "0/2/0",
     "t": "<p>Beräkna \\(\\sum_{k=1}^{10}k^2\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Använd kvadratsumman</p></li><li><p>\\[\\sum_{k=1}^{n}k^2=\\frac{n(n+1)(2n+1)}6.\\]</p></li><li><div class=\"facit-berakning\"><p>För</p><div class=\"facit-matte\">\\[n=10\\]:</div></div></li><li><p>\\[\\frac{10\\cdot11\\cdot21}{6}=385.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 385.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summan av kvadrater: \\(\\sum_{k=1}^{n}k^2=\\frac{n(n+1)(2n+1)}{6}\\)</p><div class=\"facit-matte\">\\[\\sum_{k=1}^{10}k^2=\\frac{10\\cdot11\\cdot21}{6}=385\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 385.</p></div>",
     "id": "2.416",
     "miniräknare": false,
     "geogebra": false,
@@ -12116,7 +12116,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Använd formeln \\(\\sum_{k=1}^nk^2=\\frac{n(n+1)(2n+1)}{6}\\).</p>",
+    "ledtrad": "<p>Du kan addera kvadraterna en i taget. Finns det också en formel för summan?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "talfoljder_sigma"
@@ -12129,7 +12129,7 @@ window.BANKMATF1 = [
     "typ": "explicit formel enkel",
     "poang": "2/0/0",
     "t": "<p>Bestäm en explicit formel för talföljden \\(4,7,10,13,\\ldots\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En explicit formel ger termen direkt från indexet.</p></li><li><p>Sätt in de efterfrågade indexvärdena ett i taget och behåll skillnaden mellan termnumret \\(n\\) och själva termvärdet \\(a_n\\).</p></li><li><div class=\"facit-berakning\"><p>Det är en aritmetisk följd med</p><div class=\"facit-matte\">\\[a_1=4\\],</div></div></li><li><div class=\"facit-matte\">\\[d=3\\]:</div></li><li><p>\\[a_n=4+3(n-1)=3n+1.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_n=3n+1\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aritmetisk talföljd: \\(a_n=a_1+(n-1)d\\)</p><p>Den första termen är 4 och differensen är 3.</p><div class=\"facit-matte\">\\[a_n=4+(n-1)\\cdot3=3n+1\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera med \\(n=4\\)</p><div class=\"facit-matte\">\\[3\\cdot4+1=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_n=3n+1\\).</p></div>",
     "id": "2.123",
     "miniräknare": true,
     "geogebra": false,
@@ -12143,7 +12143,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Skillnaden mellan termerna är konstant. Använd \\(a_n=a_1+(n-1)d\\).</p>",
+    "ledtrad": "<p>Vad är skillnaden mellan två termer som följer på varandra?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "talfoljder_sigma"
@@ -12185,7 +12185,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "id": "2.72",
     "t": "<p>Skriv ut termerna i summan och beräkna värdet:</p><p>\\[\\sum_{k=1}^{5}(2k+1).\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Vi sätter in</p><div class=\"facit-matte\">\\[k=1,2,3,4,5\\]:</div></div></li><li><p>\\[(2\\cdot1+1)+(2\\cdot2+1)+(2\\cdot3+1)+(2\\cdot4+1)+(2\\cdot5+1)\\]</p></li><li><p>\\[=3+5+7+9+11=35.\\]</p></li></ol><p class=\"facit-svar\"><strong>Summan är 35.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(k=1\\) till och med \\(k=5\\)</p><div class=\"facit-matte\">\\[(2\\cdot1+1)+(2\\cdot2+1)+(2\\cdot3+1)+(2\\cdot4+1)+(2\\cdot5+1)\\]</div></li><li><p class=\"facit-rubrik\">Addera termerna</p><div class=\"facit-matte\">\\[3+5+7+9+11=35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3+5+7+9+11=35\\).</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Talföljder och sigmanotation",
@@ -12197,7 +12197,7 @@ window.BANKMATF1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Sätt in k = 1, 2, 3, … i uttrycket och addera termerna.</p>",
+    "ledtrad": "<p>Vilka värden ska \\(k\\) ha? Sätt in dem ett i taget.</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "talfoljder_sigma"
@@ -12211,7 +12211,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "id": "2.73",
     "t": "<p>Skriv summan \\(4+8+12+16+20\\) med sigma-notation.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Termerna är multiplar av 4: \\(4\\cdot1{,}4\\cdot2,\\ldots,4\\cdot5\\).</p></li><li><p>Därför kan summan skrivas</p></li><li><p><strong>\\(\\displaystyle \\sum_{k=1}^{5}4k\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\sum_{k=1}^{5}4k\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna term nummer \\(k\\)</p><div class=\"facit-matte\">\\[4=4\\cdot1,\\quad8=4\\cdot2,\\quad\\ldots,\\quad20=4\\cdot5\\]</div><p>Term nummer \\(k\\) är \\(4k\\).</p></li><li><p class=\"facit-rubrik\">Ange det första och det sista värdet på \\(k\\)</p><div class=\"facit-matte\">\\[\\sum_{k=1}^{5}4k\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sum_{k=1}^{5}4k\\).</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Talföljder och sigmanotation",
@@ -12223,7 +12223,7 @@ window.BANKMATF1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Hitta ett uttryck för term nummer k och skriv summan som \\(\\sum\\) med rätt start- och slutindex.</p>",
+    "ledtrad": "<p>Vad har alla termer gemensamt? Skriv term nummer \\(k\\) med hjälp av \\(k\\).</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "talfoljder_sigma"
@@ -12235,14 +12235,14 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "använda summaformel för kvadrater",
     "poang": "0/2/0",
-    "t": "<p>Beräkna \\(\\sum_{k=1}^{9}k^2\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Använd</p><div class=\"facit-matte\">\\[\\displaystyle\\sum_{k=1}^{n}k^2=\\frac{n(n+1)(2n+1)}6\\].</div></div></li><li><p>\\[\\sum_{k=1}^{9}k^2=\\frac{9\\cdot10\\cdot19}{6}=285.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 285.</p></div>",
+    "t": "<p>Beräkna \\(\\sum_{k=4}^{9}k^2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summan av kvadrater: \\(\\sum_{k=1}^{n}k^2=\\frac{n(n+1)(2n+1)}{6}\\)</p><div class=\"facit-matte\">\\[\\sum_{k=1}^{9}k^2=\\frac{9\\cdot10\\cdot19}{6}=285\\]</div></li><li><p class=\"facit-rubrik\">Räkna bort termerna för \\(k=1\\), \\(k=2\\) och \\(k=3\\)</p><div class=\"facit-matte\">\\[1^2+2^2+3^2=14\\]</div><div class=\"facit-matte\">\\[285-14=271\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 271.</p></div>",
     "id": "2.421",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Talföljder och sigmanotation",
     "svarstyp": "numeriskt",
-    "rättSvar": 285,
+    "rättSvar": 271,
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
@@ -12250,7 +12250,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Använd formeln \\(\\sum_{k=1}^nk^2=\\frac{n(n+1)(2n+1)}{6}\\).</p>",
+    "ledtrad": "<p>Hur kan du använda summan från \\(k=1\\)? Vilka termer ska då räknas bort?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "talfoljder_sigma"
@@ -12289,7 +12289,7 @@ window.BANKMATF1 = [
     "typ": "bestämma term i talföljd från mönster",
     "poang": "2/0/0",
     "t": "<p>Den första termen i en aritmetisk talföljd är 6. Den andra är 10. Beräkna den sextonde termen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Följden är aritmetisk med differensen 4.</p></li><li><p>\\[a_n=6+4(n-1),\\qquad a_{16}=6+4\\cdot15=66.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 66.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aritmetisk talföljd: \\(a_n=a_1+(n-1)d\\)</p><p>Differensen är \\(d=10-6=4\\).</p><div class=\"facit-matte\">\\[a_{16}=6+(16-1)\\cdot4=66\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 66.</p></div>",
     "id": "2.423",
     "miniräknare": false,
     "geogebra": false,
@@ -12303,7 +12303,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skillnaden mellan termerna är konstant. Använd \\(a_n=a_1+(n-1)d\\).</p>",
+    "ledtrad": "<p>Vad är skillnaden mellan de två termerna? Hur många steg är det till den sextonde termen?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "talfoljder_sigma"
@@ -12316,7 +12316,7 @@ window.BANKMATF1 = [
     "typ": "skriva med sigma",
     "poang": "2/0/0",
     "t": "<p>Skriv summan \\(2+5+8+11+14\\) med sigma-notation.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Term nummer \\(k\\) kan skrivas \\(3k-1\\) för \\(k=1,\\ldots,5\\).</p></li><li><p>Alltså</p></li><li><p><strong>\\(\\displaystyle\\sum_{k=1}^{5}(3k-1)\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\sum_{k=1}^{5}(3k-1)\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna term nummer \\(k\\) med \\(a_n=a_1+(n-1)d\\)</p><p>Den första termen är 2 och differensen är 3.</p><div class=\"facit-matte\">\\[a_k=2+(k-1)\\cdot3=3k-1\\]</div></li><li><p class=\"facit-rubrik\">Ange det första och det sista värdet på \\(k\\)</p><p>Summan har 5 termer.</p><div class=\"facit-matte\">\\[\\sum_{k=1}^{5}(3k-1)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sum_{k=1}^{5}(3k-1)\\).</p></div>",
     "id": "2.106",
     "miniräknare": true,
     "geogebra": false,
@@ -12329,7 +12329,7 @@ window.BANKMATF1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Hitta ett uttryck för term nummer k och skriv summan som \\(\\sum\\) med rätt start- och slutindex.</p>",
+    "ledtrad": "<p>Hur mycket ökar termerna i varje steg? Skriv term nummer \\(k\\) med hjälp av \\(k\\).</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "talfoljder_sigma"
@@ -12342,7 +12342,7 @@ window.BANKMATF1 = [
     "typ": "dela upp och beräkna sigma",
     "poang": "2/0/0",
     "t": "<p>Beräkna</p><p>\\[\\sum_{k=1}^{20}(4k-3).\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Dela upp summan:</p></li><li><p>\\[4\\sum_{k=1}^{20}k-3\\sum_{k=1}^{20}1=4\\cdot\\frac{20\\cdot21}{2}-3\\cdot20.\\]</p></li><li><p>\\[=840-60=780.\\]</p></li><li><p><strong>780</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 780.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm den första och den sista termen</p><div class=\"facit-matte\">\\[k=1:\\quad4\\cdot1-3=1\\]</div><div class=\"facit-matte\">\\[k=20:\\quad4\\cdot20-3=77\\]</div><p>Termerna ökar med 4 i varje steg. Det är en aritmetisk talföljd med 20 termer.</p></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_{20}=\\frac{20(1+77)}{2}=780\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 780.</p></div>",
     "id": "2.107",
     "miniräknare": false,
     "geogebra": false,
@@ -12356,7 +12356,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Summan av en aritmetisk talföljd är antalet termer gånger medelvärdet av första och sista termen.</p>",
+    "ledtrad": "<p>Vilken är den första termen och vilken är den sista? Vilken sorts talföljd bildar termerna?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "talfoljder_sigma"
@@ -12369,7 +12369,7 @@ window.BANKMATF1 = [
     "typ": "ändra index",
     "poang": "2/0/0",
     "t": "<p>Beräkna \\(\\sum_{k=3}^{7}k\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sigma-notationen betyder att heltalen från 3 till och med 7 ska adderas:</p></li><li><p>\\[3+4+5+6+7=25.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv ut termerna i summan</p><p>Summan går från \\(k=3\\) till och med \\(k=7\\).</p><div class=\"facit-matte\">\\[3+4+5+6+7=25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25.</p></div>",
     "id": "2.128",
     "miniräknare": false,
     "geogebra": false,
@@ -12382,7 +12382,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skriv ut termerna från \\(k=3\\) till \\(k=7\\) och addera dem.</p>",
+    "ledtrad": "<p>Vilket är det första och vilket är det sista värdet på \\(k\\)?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "talfoljder_sigma"
@@ -12396,7 +12396,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "t": "<p>Beräkna \\(\\sum_{k=0}^{8}5\\cdot0{,}8^k\\).</p>",
     "kgInstruktion": "Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Det är en geometrisk summa med första term 5, kvot 0,8 och 9 termer.</p></li><li><p>\\[S_9=5\\frac{1-0{,}8^9}{1-0{,}8}\\approx21{,}64.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21,64.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm den första termen, kvoten och antalet termer</p><p>Den första termen är \\(5\\cdot0{,}8^0=5\\) och kvoten är 0,8. Från \\(k=0\\) till \\(k=8\\) är det 9 termer.</p></li><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>Byt tecken i täljaren och nämnaren eftersom kvoten är mindre än 1.</p><div class=\"facit-matte\">\\[S_9=\\frac{5(1-0{,}8^9)}{1-0{,}8}\\approx21{,}64\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 21,64.</p></div>",
     "id": "2.129",
     "miniräknare": true,
     "geogebra": false,
@@ -12409,7 +12409,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Summan innehåller nio termer, från \\(k=0\\) till \\(k=8\\), med kvoten 0,8.</p>",
+    "ledtrad": "<p>Hur många termer har summan när \\(k\\) börjar på 0? Vad multipliceras varje term med?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "talfoljder_sigma"
@@ -12422,7 +12422,7 @@ window.BANKMATF1 = [
     "typ": "teleskopsumma",
     "poang": "0/3/0",
     "t": "<p>För positiva heltal \\(n\\) betecknar \\(S_n\\) summan \\(\\displaystyle\\sum_{k=1}^{n}\\frac{1}{k(k+1)}\\).</p><ol type=\"a\"><li>Visa att \\(S_n=\\dfrac{n}{n+1}\\) genom att skriva varje term som en differens.</li><li>Bestäm \\(S_{99}\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Om varje term kan skrivas som en differens mellan två närliggande uttryck tar termerna ut varandra parvis.</p></li><li><p>En sådan summa kallas teleskopsumma.</p></li><li><p>Vi söker en uppdelning av formen</p></li><li><p>\\[\\frac{1}{k(k+1)}=\\frac1k-\\frac1{k+1}.\\]</p></li><li><p>Kontrollera genom att sätta på gemensam nämnare:</p></li><li><p>\\[\\frac1k-\\frac1{k+1}=\\frac{(k+1)-k}{k(k+1)}=\\frac{1}{k(k+1)}.\\]</p></li><li><p>Uppdelningen stämmer.</p></li><li><p>Summan blir därför</p></li><li><p>\\[\\sum_{k=1}^{n}\\left(\\frac1k-\\frac1{k+1}\\right)=\\left(\\frac11-\\frac12\\right)+\\left(\\frac12-\\frac13\\right)+\\cdots+\\left(\\frac1n-\\frac1{n+1}\\right).\\]</p></li><li><p>Varje negativ term möter en lika stor positiv term i nästa parentes.</p></li><li><p>Kvar blir bara den första och den sista:</p></li><li><p>\\[1-\\frac{1}{n+1}=\\frac{n+1-1}{n+1}=\\frac{n}{n+1}.\\]</p></li><li><p>För \\(n=99\\) fås</p></li><li><p>\\[\\frac{99}{100}=\\mathbf{0{,}99}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(S_n=1-\\dfrac{1}{n+1}=\\dfrac{n}{n+1}\\). b) \\(S_{99}=\\dfrac{99}{100}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Partialbråk: \\(\\frac{1}{k(k+1)}=\\frac1k-\\frac{1}{k+1}\\)</p><p>Kontrollera med gemensam nämnare.</p><div class=\"facit-matte\">\\[\\frac1k-\\frac{1}{k+1}=\\frac{k+1-k}{k(k+1)}=\\frac{1}{k(k+1)}\\]</div></li><li><p class=\"facit-rubrik\">Skriv ut termerna i summan</p><div class=\"facit-matte\">\\[S_n=\\left(1-\\frac12\\right)+\\left(\\frac12-\\frac13\\right)+\\ldots+\\left(\\frac1n-\\frac{1}{n+1}\\right)\\]</div></li><li><p class=\"facit-rubrik\">Termerna mellan den första och den sista tar ut varandra</p><div class=\"facit-matte\">\\[S_n=1-\\frac{1}{n+1}=\\frac{n+1-1}{n+1}=\\frac{n}{n+1}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(S_n=1-\\frac{1}{n+1}=\\frac{n}{n+1}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(n=99\\) i formeln</p><div class=\"facit-matte\">\\[S_{99}=\\frac{99}{99+1}=\\frac{99}{100}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(S_{99}=\\frac{99}{100}\\).</p></div></div></div>",
     "id": "2.153",
     "miniräknare": true,
     "geogebra": false,
@@ -12445,7 +12445,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Försök skriva \\(1/[k(k+1)]\\) som \\(1/k-1/(k+1)\\). Skriv sedan ut några termer och se vad som försvinner.</p>",
+    "ledtrad": "<p>Kan \\(\\frac{1}{k(k+1)}\\) skrivas som en differens av två enkla bråk? Skriv sedan ut de första termerna.</p>",
     "traningsniva": 4,
     "svarFormat": [
       null,
@@ -12461,7 +12461,7 @@ window.BANKMATF1 = [
       {
         "etikett": "a",
         "t": "<p>För positiva heltal \\(n\\) betecknar \\(S_n\\) summan \\(\\displaystyle\\sum_{k=1}^{n}\\frac{1}{k(k+1)}\\).</p><p>Visa att \\(S_n=\\dfrac{n}{n+1}\\) genom att skriva varje term som en differens.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Skriv</p><div class=\"facit-matte\">\\[\\frac1{k(k+1)}=\\frac1k-\\frac1{k+1}\\].</div></div></li><li><div class=\"facit-berakning\"><p>I summan tar alla mellanliggande termer ut varandra och kvar blir</p><div class=\"facit-matte\">\\[1-\\frac1{n+1}=\\frac n{n+1}\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(S_n=1-\\dfrac{1}{n+1}=\\dfrac{n}{n+1}\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Partialbråk: \\(\\frac{1}{k(k+1)}=\\frac1k-\\frac{1}{k+1}\\)</p><p>Kontrollera med gemensam nämnare.</p><div class=\"facit-matte\">\\[\\frac1k-\\frac{1}{k+1}=\\frac{k+1-k}{k(k+1)}=\\frac{1}{k(k+1)}\\]</div></li><li><p class=\"facit-rubrik\">Skriv ut termerna i summan</p><div class=\"facit-matte\">\\[S_n=\\left(1-\\frac12\\right)+\\left(\\frac12-\\frac13\\right)+\\ldots+\\left(\\frac1n-\\frac{1}{n+1}\\right)\\]</div></li><li><p class=\"facit-rubrik\">Termerna mellan den första och den sista tar ut varandra</p><div class=\"facit-matte\">\\[S_n=1-\\frac{1}{n+1}=\\frac{n+1-1}{n+1}=\\frac{n}{n+1}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(S_n=1-\\frac{1}{n+1}=\\frac{n}{n+1}\\).</p></div>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 4,
@@ -12470,7 +12470,7 @@ window.BANKMATF1 = [
       {
         "etikett": "b",
         "t": "<p>För positiva heltal \\(n\\) betecknar \\(S_n\\) summan \\(\\displaystyle\\sum_{k=1}^{n}\\frac{1}{k(k+1)}\\).</p><p>Använd formeln \\(S_n=\\dfrac{n}{n+1}\\) för att bestämma \\(S_{99}\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[\\frac{99}{99+1}=\\frac{99}{100}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(S_{99}=\\dfrac{99}{100}\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(n=99\\) i formeln</p><div class=\"facit-matte\">\\[S_{99}=\\frac{99}{99+1}=\\frac{99}{100}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(S_{99}=\\frac{99}{100}\\).</p></div>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3,
@@ -12489,7 +12489,7 @@ window.BANKMATF1 = [
     "typ": "summa med förskjutet startindex",
     "poang": "0/2/0",
     "t": "<p>Beräkna</p><p>\\[\\sum_{k=3}^{12}(2k-1).\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Metod:</strong> Dela upp summan i två enklare delar och använd formeln</p><div class=\"facit-matte\">\\[1+2+\\cdots+n=\\frac{n(n+1)}2\\].</div></div></li><li><p>Tänk på att summationen startar vid \\(k=3\\), inte vid \\(k=1\\).</p></li><li><p>\\[\\sum_{k=3}^{12}(2k-1)=2\\sum_{k=3}^{12}k-\\sum_{k=3}^{12}1.\\]</p></li><li><p>Den andra summan består av 10 ettor, alltså 10.</p></li><li><p>Den första får vi genom att ta hela summan från 1 och dra bort de termer som inte ska vara med:</p></li><li><p>\\[\\sum_{k=3}^{12}k=\\frac{12\\cdot13}{2}-(1+2)=78-3=75.\\]</p></li><li><p>Alltså</p></li><li><p>\\[\\sum_{k=3}^{12}(2k-1)=2\\cdot75-10=\\mathbf{140}.\\]</p></li><li><p><strong>Kontroll:</strong> termerna är \\(5,7,9,\\ldots,23\\), alltså 10 termer i en aritmetisk följd.</p></li><li><div class=\"facit-berakning\"><p>Summan blir</p><div class=\"facit-matte\">\\[\\frac{10(5+23)}2=140\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 140.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm den första och den sista termen</p><div class=\"facit-matte\">\\[k=3:\\quad2\\cdot3-1=5\\]</div><div class=\"facit-matte\">\\[k=12:\\quad2\\cdot12-1=23\\]</div><p>Termerna ökar med 2 i varje steg. Det är en aritmetisk talföljd.</p></li><li><p class=\"facit-rubrik\">Räkna termerna</p><div class=\"facit-matte\">\\[12-3+1=10\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_{10}=\\frac{10(5+23)}{2}=140\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 140.</p></div>",
     "id": "2.154",
     "miniräknare": true,
     "geogebra": false,
@@ -12503,7 +12503,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Summan av en aritmetisk talföljd är antalet termer gånger medelvärdet av första och sista termen. Räkna antalet termer från \\(k=3\\) till \\(k=12\\).</p>",
+    "ledtrad": "<p>Vilken är den första termen och vilken är den sista? Hur många termer är det från \\(k=3\\) till \\(k=12\\)?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "talfoljder_sigma"
@@ -12513,23 +12513,23 @@ window.BANKMATF1 = [
     "kap": 2,
     "omr": "inledning_talfoljder",
     "niva": "E",
-    "typ": "beräkna aritmetisk summa skriven med sigma",
+    "typ": "beräkna geometrisk summa skriven med sigma",
     "poang": "2/0/0",
-    "t": "<p>Beräkna \\(\\sum_{k=1}^{10}(2+3(k-1))\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Termerna är \\(2,5,8,\\ldots,29\\), alltså en aritmetisk följd med 10 termer.</p></li><li><p>\\[S=\\frac{10(2+29)}2=155.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 155.</p></div>",
+    "t": "<p>Beräkna \\(\\sum_{k=1}^{6}3\\cdot2^{k-1}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv ut termerna i summan</p><div class=\"facit-matte\">\\[3+6+12+\\ldots+3\\cdot2^5\\]</div><p>Termerna bildar en geometrisk talföljd med \\(a_1=3\\), kvoten 2 och 6 termer.</p></li><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><div class=\"facit-matte\">\\[S_6=\\frac{3(2^6-1)}{2-1}=3\\cdot63=189\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 189.</p></div>",
     "id": "2.430",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Talföljder och sigmanotation",
     "svarstyp": "numeriskt",
-    "rättSvar": 155,
+    "rättSvar": 189,
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Summan av en aritmetisk talföljd är antalet termer gånger medelvärdet av första och sista termen.</p>",
+    "ledtrad": "<p>Skriv ut de första termerna. Vilken sorts talföljd bildar de?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "talfoljder_sigma"
@@ -12569,7 +12569,7 @@ window.BANKMATF1 = [
     "typ": "skriva aritmetisk summa med sigma",
     "poang": "2/0/0",
     "t": "<p>Skriv summan</p><p>\\[4+7+10+\\cdots+31\\]</p><p>med sigma-notation.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Termen kan skrivas \\(3k+1\\).</p></li><li><p>När \\(k=1\\) fås 4 och när \\(k=10\\) fås 31.</p></li></ol><p class=\"facit-svar\"><strong>\\[\\sum_{k=1}^{10}(3k+1).\\]</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna term nummer \\(k\\) med \\(a_n=a_1+(n-1)d\\)</p><p>Den första termen är 4 och differensen är 3.</p><div class=\"facit-matte\">\\[a_k=4+(k-1)\\cdot3=3k+1\\]</div></li><li><p class=\"facit-rubrik\">Bestäm antalet termer</p><div class=\"facit-matte\">\\[3k+1=31\\]</div><div class=\"facit-matte\">\\[k=10\\]</div></li><li><p class=\"facit-rubrik\">Ange det första och det sista värdet på \\(k\\)</p><div class=\"facit-matte\">\\[\\sum_{k=1}^{10}(3k+1)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sum_{k=1}^{10}(3k+1)\\).</p></div>",
     "id": "2.190",
     "miniräknare": true,
     "geogebra": false,
@@ -12582,7 +12582,7 @@ window.BANKMATF1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Hitta ett uttryck för term nummer k och skriv summan som \\(\\sum\\) med rätt start- och slutindex. Hur många termer finns det?</p>",
+    "ledtrad": "<p>Hur mycket ökar termerna i varje steg? Hur många termer finns det?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "talfoljder_sigma"
@@ -12595,7 +12595,7 @@ window.BANKMATF1 = [
     "typ": "bestäm termer från explicit formel",
     "poang": "2/0/0",
     "t": "<p>En talföljd ges av \\(a_n=3n^2-1\\). Bestäm \\(a_1,a_2,a_3\\) och \\(a_4\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En explicit formel ger termen direkt från indexet.</p></li><li><p>Sätt in de efterfrågade indexvärdena ett i taget och behåll skillnaden mellan termnumret \\(n\\) och själva termvärdet \\(a_n\\).</p></li><li><p>\\[a_1=2,\\quad a_2=11,\\quad a_3=26,\\quad a_4=47.\\]</p></li></ol><p class=\"facit-svar\"><strong>Följden börjar \\(2,11,26,47,\\ldots\\)</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in termens nummer i formeln</p><div class=\"facit-matte\">\\[a_1=3\\cdot1^2-1=2\\]</div><div class=\"facit-matte\">\\[a_2=3\\cdot2^2-1=11\\]</div><div class=\"facit-matte\">\\[a_3=3\\cdot3^2-1=26\\]</div><div class=\"facit-matte\">\\[a_4=3\\cdot4^2-1=47\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_1=2\\), \\(a_2=11\\), \\(a_3=26\\) och \\(a_4=47\\).</p></div>",
     "id": "2.191",
     "miniräknare": false,
     "geogebra": false,
@@ -12623,7 +12623,7 @@ window.BANKMATF1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Sätt in n = 1, 2, 3 och 4 i formeln.</p>",
+    "ledtrad": "<p>Vad betyder \\(n\\) i formeln? Vilka värden ska du sätta in?</p>",
     "traningsniva": 2,
     "svarFormat": [
       "numeriskt",
@@ -12649,7 +12649,7 @@ window.BANKMATF1 = [
     "typ": "bestäm parameter i sigma-summa",
     "poang": "0/2/0",
     "t": "<p>Bestäm \\(a\\) om</p><p>\\[\\sum_{k=1}^{10}(ak+1)=230.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Dela upp summan:</p></li><li><p>\\[a\\sum_{k=1}^{10}k+\\sum_{k=1}^{10}1=230.\\]</p></li><li><p>\\[55a+10=230\\Rightarrow55a=220\\Rightarrow a=4.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: \\(a=4\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm den första och den sista termen</p><div class=\"facit-matte\">\\[k=1:\\quad a+1\\]</div><div class=\"facit-matte\">\\[k=10:\\quad10a+1\\]</div><p>Termerna ökar med \\(a\\) i varje steg. Det är en aritmetisk talföljd med 10 termer.</p></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[\\frac{10(a+1+10a+1)}{2}=230\\]</div><div class=\"facit-matte\">\\[5(11a+2)=230\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><div class=\"facit-matte\">\\[11a+2=46\\]</div><div class=\"facit-matte\">\\[a=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=4\\).</p></div>",
     "id": "2.192",
     "miniräknare": true,
     "geogebra": false,
@@ -12664,7 +12664,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Dela upp summan så att \\(a\\) kan brytas ut. Använd sedan en känd summaformel och lös den återstående ekvationen.</p>",
+    "ledtrad": "<p>Uttryck den första och den sista termen med \\(a\\). Vilken sorts talföljd bildar termerna?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "talfoljder_sigma"
@@ -12677,7 +12677,7 @@ window.BANKMATF1 = [
     "typ": "summa av udda tal med summaformel",
     "poang": "0/2/0",
     "t": "<p>Visa med summaformler att</p><p>\\[\\sum_{k=1}^{n}(2k-1)=n^2.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Separera summan:</p></li><li><p>\\[\\sum_{k=1}^{n}(2k-1)=2\\sum_{k=1}^{n}k-\\sum_{k=1}^{n}1.\\]</p></li><li><p>\\[=2\\cdot\\frac{n(n+1)}2-n=n(n+1)-n=n^2.\\]</p></li></ol><p class=\"facit-svar\"><strong>Alltså är summan av de \\(n\\) första udda talen \\(n^2\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp summan</p><div class=\"facit-matte\">\\[\\sum_{k=1}^{n}(2k-1)=2\\sum_{k=1}^{n}k-\\sum_{k=1}^{n}1\\]</div></li><li><p class=\"facit-rubrik\">Summan av de \\(n\\) första heltalen: \\(\\sum_{k=1}^{n}k=\\frac{n(n+1)}{2}\\)</p><p>Den andra summan består av \\(n\\) ettor.</p><div class=\"facit-matte\">\\[2\\cdot\\frac{n(n+1)}{2}-n\\]</div></li><li><p class=\"facit-rubrik\">Förenkla</p><div class=\"facit-matte\">\\[n(n+1)-n=n^2+n-n=n^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sum_{k=1}^{n}(2k-1)=n(n+1)-n=n^2\\).</p></div>",
     "id": "2.193",
     "miniräknare": true,
     "geogebra": false,
@@ -12689,7 +12689,7 @@ window.BANKMATF1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Dela upp summan i \\(2\\sum k-\\sum1\\) och använd att \\(\\sum_{k=1}^nk=\\frac{n(n+1)}{2}\\).</p>",
+    "ledtrad": "<p>Hur kan summan delas upp i två enklare summor? Vad är summan av \\(n\\) ettor?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "talfoljder_sigma"
@@ -12702,7 +12702,7 @@ window.BANKMATF1 = [
     "typ": "summa av de första heltalen",
     "poang": "2/0/0",
     "t": "<p>Beräkna</p><p>\\[\\sum_{k=1}^{20}k.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Använd formeln</p><div class=\"facit-matte\">\\[1+2+\\cdots+n=\\frac{n(n+1)}2\\].</div></div></li><li><p>\\[\\sum_{k=1}^{20}k=\\frac{20\\cdot21}{2}=210.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 210.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summan av de \\(n\\) första heltalen: \\(\\sum_{k=1}^{n}k=\\frac{n(n+1)}{2}\\)</p><div class=\"facit-matte\">\\[\\sum_{k=1}^{20}k=\\frac{20\\cdot21}{2}=210\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 210.</p></div>",
     "id": "2.194",
     "miniräknare": false,
     "geogebra": false,
@@ -12716,7 +12716,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Använd att \\(\\sum_{k=1}^nk=\\frac{n(n+1)}{2}\\).</p>",
+    "ledtrad": "<p>Para ihop det första talet med det sista, det andra med det näst sista och så vidare. Vad blir varje par?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "talfoljder_sigma"
@@ -12728,14 +12728,14 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "bestämma term i talföljd från mönster",
     "poang": "2/0/0",
-    "t": "<p>En talföljd börjar på 6 och ökar med 3 för varje steg. Vilket tal står på plats 17?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Följden är aritmetisk med differensen 3.</p></li><li><p>\\[a_n=6+3(n-1),\\qquad a_{17}=6+3\\cdot16=54.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 54.</p></div>",
+    "t": "<p>En talföljd börjar på 6 och ökar med 3 för varje steg. På vilken plats står talet 54?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aritmetisk talföljd: \\(a_n=a_1+(n-1)d\\)</p><div class=\"facit-matte\">\\[a_n=6+(n-1)\\cdot3\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen \\(a_n=54\\)</p><div class=\"facit-matte\">\\[6+(n-1)\\cdot3=54\\]</div><div class=\"facit-matte\">\\[n-1=\\frac{48}{3}=16\\]</div><div class=\"facit-matte\">\\[n=17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Plats 17.</p></div>",
     "id": "2.438",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Talföljder och sigmanotation",
     "svarstyp": "numeriskt",
-    "rättSvar": 54,
+    "rättSvar": 17,
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
@@ -12743,7 +12743,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skillnaden mellan termerna är konstant. Använd \\(a_n=a_1+(n-1)d\\).</p>",
+    "ledtrad": "<p>Teckna talet på plats \\(n\\). Vilken ekvation får du?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "talfoljder_sigma"
@@ -12756,7 +12756,7 @@ window.BANKMATF1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Bestäm det minsta heltal \\(N\\) som gör att</p><p>\\[\\sum_{n=1}^{N}\\frac{1}{n(n+1)}\\ge0{,}95.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Partialbråksuppdelning:</p><div class=\"facit-matte\">\\[\\frac{1}{n(n+1)}=\\frac1n-\\frac1{n+1}\\].</div></div></li><li><p>Summan teleskoperar:</p></li><li><p>\\[\\sum_{n=1}^{N}\\left(\\frac1n-\\frac1{n+1}\\right)=1-\\frac{1}{N+1}.\\]</p></li><li><div class=\"facit-matte\">\\[1-\\frac1{N+1}\\ge0{,}95\\Leftrightarrow\\frac1{N+1}\\le0{,}05\\Leftrightarrow N+1\\ge20\\Leftrightarrow N\\ge19\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(N=19\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Partialbråk: \\(\\frac{1}{n(n+1)}=\\frac1n-\\frac{1}{n+1}\\)</p><div class=\"facit-matte\">\\[\\frac1n-\\frac{1}{n+1}=\\frac{n+1-n}{n(n+1)}=\\frac{1}{n(n+1)}\\]</div></li><li><p class=\"facit-rubrik\">Skriv ut termerna i summan</p><div class=\"facit-matte\">\\[\\left(1-\\frac12\\right)+\\left(\\frac12-\\frac13\\right)+\\ldots+\\left(\\frac1N-\\frac{1}{N+1}\\right)\\]</div></li><li><p class=\"facit-rubrik\">Termerna mellan den första och den sista tar ut varandra</p><div class=\"facit-matte\">\\[\\sum_{n=1}^{N}\\frac{1}{n(n+1)}=1-\\frac{1}{N+1}\\]</div></li><li><p class=\"facit-rubrik\">Lös olikheten</p><div class=\"facit-matte\">\\[1-\\frac{1}{N+1}\\ge0{,}95\\]</div><div class=\"facit-matte\">\\[\\frac{1}{N+1}\\le0{,}05\\]</div><div class=\"facit-matte\">\\[N+1\\ge20\\]</div><div class=\"facit-matte\">\\[N\\ge19\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(N=19\\).</p></div>",
     "familj": "Talföljder och sigmanotation",
     "formaga": [
       "problemlösning",
@@ -12765,7 +12765,7 @@ window.BANKMATF1 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Skriv termen som en skillnad av två bråk. Vad händer när termerna summeras?</p>",
+    "ledtrad": "<p>Kan \\(\\frac{1}{n(n+1)}\\) skrivas som en differens av två enkla bråk? Vad händer när termerna summeras?</p>",
     "spel": true,
     "traningsniva": 5,
     "svarstyp": "numeriskt",
@@ -12780,7 +12780,7 @@ window.BANKMATF1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>En talföljd ges rekursivt av \\(a_1=2\\) och \\(a_{n+1}=2a_n-1\\).</p><p>Bestäm \\(a_{10}\\) och en sluten formel för \\(a_n\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>De första termerna: 2, 3, 5, 9, 17, 33, … Varje term är en tvåpotens plus 1.</p></li><li><div class=\"facit-berakning\"><p>Gissning:</p><div class=\"facit-matte\">\\[a_n=2^{n-1}+1\\].</div></div></li><li><p>Kontroll: \\(a_1=2^0+1=2\\), och \\(2a_n-1=2(2^{n-1}+1)-1=2^n+1=a_{n+1}\\).</p></li><li><p>Formeln stämmer för alla \\(n\\) (induktion).</p></li><li><div class=\"facit-matte\">\\[a_{10}=2^9+1=513\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_{10}=513\\) och \\(a_n=2^{n-1}+1\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna ut de första termerna</p><div class=\"facit-matte\">\\[2,\\quad3,\\quad5,\\quad9,\\quad17,\\quad33,\\quad\\ldots\\]</div></li><li><p class=\"facit-rubrik\">Jämför med potenserna 1, 2, 4, 8, 16 och 32</p><p>Varje term är 1 större än en potens av 2.</p><div class=\"facit-matte\">\\[a_n=2^{n-1}+1\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att formeln uppfyller villkoren</p><div class=\"facit-matte\">\\[a_1=2^0+1=2\\]</div><div class=\"facit-matte\">\\[2a_n-1=2(2^{n-1}+1)-1=2^n+1=a_{n+1}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(n=10\\)</p><div class=\"facit-matte\">\\[a_{10}=2^9+1=513\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_{10}=513\\) och \\(a_n=2^{n-1}+1\\).</p></div>",
     "familj": "Talföljder och sigmanotation",
     "formaga": [
       "problemlösning",
@@ -12789,7 +12789,7 @@ window.BANKMATF1 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Räkna ut de första termerna och jämför med tvåpotenser.</p>",
+    "ledtrad": "<p>Räkna ut de första termerna och jämför dem med potenser av 2.</p>",
     "spel": true,
     "traningsniva": 4,
     "svarstyp": "flera_delar",
@@ -12816,7 +12816,7 @@ window.BANKMATF1 = [
     "typ": "beräkna summor",
     "poang": "4/1/0",
     "t": "<p>Beräkna summan.</p><ol type=\"a\"><li>\\(\\displaystyle\\sum_{j=1}^{5}j^2\\)</li><li>\\(\\displaystyle\\sum_{k=1}^{6}(2k+3)\\)</li><li>\\(\\displaystyle\\sum_{i=1}^{7}(-3i)\\)</li><li>\\(\\displaystyle\\sum_{k=1}^{4}12\\)</li><li>\\(\\displaystyle\\sum_{k=0}^{4}\\frac{1}{k!}\\)</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[1+4+9+16+25=55\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 55</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[5+7+9+11+13+15=60\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[-3(1+2+\\dots+7)=-3\\cdot28=-84\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −84</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Summan har fyra termer som alla är 12:</p><div class=\"facit-matte\">\\[4\\cdot12=48\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[1+1+\\dfrac12+\\dfrac16+\\dfrac1{24}=\\dfrac{65}{24}\\approx2{,}708\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{65}{24}\\)</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv ut termerna i summan</p><div class=\"facit-matte\">\\[1^2+2^2+3^2+4^2+5^2=55\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 55.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv ut termerna i summan</p><div class=\"facit-matte\">\\[5+7+9+11+13+15=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut konstanten \\(-3\\)</p><div class=\"facit-matte\">\\[-3(1+2+3+4+5+6+7)=-3\\cdot28=-84\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-84\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje term är 12</p><p>Summan har 4 termer.</p><div class=\"facit-matte\">\\[4\\cdot12=48\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">e)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fakultet: \\(k!=k(k-1)\\cdot\\ldots\\cdot1\\) och \\(0!=1\\)</p><div class=\"facit-matte\">\\[\\frac{1}{0!}+\\frac{1}{1!}+\\frac{1}{2!}+\\frac{1}{3!}+\\frac{1}{4!}\\]</div></li><li><p class=\"facit-rubrik\">Addera bråken</p><div class=\"facit-matte\">\\[1+1+\\frac12+\\frac16+\\frac{1}{24}=\\frac{65}{24}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{65}{24}\\).</p></div></div></div>",
     "id": "2.697",
     "miniräknare": false,
     "geogebra": false,
@@ -12863,7 +12863,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "\\(\\displaystyle\\sum_{j=1}^{5}j^2\\)",
         "t": "<p>Beräkna summan.</p><p>\\(\\displaystyle\\sum_{j=1}^{5}j^2\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[1+4+9+16+25=55\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 55</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv ut termerna i summan</p><div class=\"facit-matte\">\\[1^2+2^2+3^2+4^2+5^2=55\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 55.</p></div>",
         "ledtrad": "<p>Skriv ut alla termer.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -12873,8 +12873,8 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "\\(\\displaystyle\\sum_{k=1}^{6}(2k+3)\\)",
         "t": "<p>Beräkna summan.</p><p>\\(\\displaystyle\\sum_{k=1}^{6}(2k+3)\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[5+7+9+11+13+15=60\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60</p></div>",
-        "ledtrad": "<p>Sätt in \\(k=1{,}2,\\dots,6\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv ut termerna i summan</p><div class=\"facit-matte\">\\[5+7+9+11+13+15=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60.</p></div>",
+        "ledtrad": "<p>Vilka värden ska \\(k\\) ha? Sätt in dem ett i taget.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -12883,7 +12883,7 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "\\(\\displaystyle\\sum_{i=1}^{7}(-3i)\\)",
         "t": "<p>Beräkna summan.</p><p>\\(\\displaystyle\\sum_{i=1}^{7}(-3i)\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[-3(1+2+\\dots+7)=-3\\cdot28=-84\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −84</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut konstanten \\(-3\\)</p><div class=\"facit-matte\">\\[-3(1+2+3+4+5+6+7)=-3\\cdot28=-84\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-84\\).</p></div>",
         "ledtrad": "<p>Bryt ut konstanten −3.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -12893,7 +12893,7 @@ window.BANKMATF1 = [
         "etikett": "d",
         "fraga": "\\(\\displaystyle\\sum_{k=1}^{4}12\\)",
         "t": "<p>Beräkna summan.</p><p>\\(\\displaystyle\\sum_{k=1}^{4}12\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Summan har fyra termer som alla är 12:</p><div class=\"facit-matte\">\\[4\\cdot12=48\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje term är 12</p><p>Summan har 4 termer.</p><div class=\"facit-matte\">\\[4\\cdot12=48\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48.</p></div>",
         "ledtrad": "<p>Hur många termer finns det, och vad är varje term?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -12903,14 +12903,14 @@ window.BANKMATF1 = [
         "etikett": "e",
         "fraga": "\\(\\displaystyle\\sum_{k=0}^{4}\\frac{1}{k!}\\)",
         "t": "<p>Beräkna summan.</p><p>\\(\\displaystyle\\sum_{k=0}^{4}\\frac{1}{k!}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[1+1+\\dfrac12+\\dfrac16+\\dfrac1{24}=\\dfrac{65}{24}\\approx2{,}708\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{65}{24}\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fakultet: \\(k!=k(k-1)\\cdot\\ldots\\cdot1\\) och \\(0!=1\\)</p><div class=\"facit-matte\">\\[\\frac{1}{0!}+\\frac{1}{1!}+\\frac{1}{2!}+\\frac{1}{3!}+\\frac{1}{4!}\\]</div></li><li><p class=\"facit-rubrik\">Addera bråken</p><div class=\"facit-matte\">\\[1+1+\\frac12+\\frac16+\\frac{1}{24}=\\frac{65}{24}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{65}{24}\\).</p></div>",
         "ledtrad": "<p>Kom ihåg att \\(0!=1\\).</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Skriv ut termerna eller använd räkneregler för summor.</p>",
+    "ledtrad": "<p>Vilka värden ska variabeln under summatecknet ha? Skriv ut termerna.</p>",
     "traningsniva": 3
   },
   {
@@ -12920,7 +12920,7 @@ window.BANKMATF1 = [
     "typ": "summa i modell",
     "poang": "0/2/0",
     "t": "<p>Ett företags årliga intäkter \\(a_n\\) miljoner kronor åren 2005–2009 beskrivs av \\(a_n=22{,}9+3{,}63n+2{,}657n^2\\), där \\(n=0\\) motsvarar 2005.</p><p>Beräkna de totala intäkterna 2005–2009, alltså \\(\\displaystyle\\sum_{n=0}^{4}a_n\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\displaystyle\\sum_{n=0}^4a_n=5\\cdot22{,}9+3{,}63\\sum_{n=0}^4n+2{,}657\\sum_{n=0}^4n^2=114{,}5+3{,}63\\cdot10+2{,}657\\cdot30\\].</div></li><li><div class=\"facit-matte\">\\[=114{,}5+36{,}3+79{,}71=230{,}51\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 231 miljoner kronor</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna intäkterna för varje år</p><table><tbody><tr><th>År</th><th>\\(n\\)</th><th>Intäkter (miljoner kronor)</th></tr><tr><td>2005</td><td>0</td><td>22,9</td></tr><tr><td>2006</td><td>1</td><td>29,187</td></tr><tr><td>2007</td><td>2</td><td>40,788</td></tr><tr><td>2008</td><td>3</td><td>57,703</td></tr><tr><td>2009</td><td>4</td><td>79,932</td></tr></tbody></table></li><li><p class=\"facit-rubrik\">Addera intäkterna</p><div class=\"facit-matte\">\\[22{,}9+29{,}187+40{,}788+57{,}703+79{,}932=230{,}51\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 230,5 miljoner kronor.</p></div>",
     "id": "2.698",
     "miniräknare": true,
     "geogebra": false,
@@ -12933,7 +12933,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Dela upp summan i tre summor och använd att \\(\\sum n=10\\) och \\(\\sum n^2=30\\) för \\(n=0,\\dots,4\\).</p>",
+    "ledtrad": "<p>Beräkna intäkterna ett år i taget. Vilka värden har \\(n\\)?</p>",
     "traningsniva": 3
   },
   {
@@ -12942,8 +12942,9 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "serieapproximation av exponentialfunktionen",
     "poang": "1/3/0",
-    "t": "<p>Det gäller att \\(e^x=\\displaystyle\\sum_{k=0}^{\\infty}\\frac{x^k}{k!}\\). Genom att ta med de första termerna får man en approximation \\(e^x\\approx\\displaystyle\\sum_{k=0}^{n}\\frac{x^k}{k!}\\).</p><ol type=\"a\"><li>Approximera \\(e^{1{,}3}\\) med \\(n=4\\). Avrunda till fyra decimaler.</li><li>Approximera \\(e^{1{,}3}\\) med \\(n=7\\) och bestäm det relativa felet jämfört med räknarens värde. Avrunda till två värdesiffror.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[1+1{,}3+\\dfrac{1{,}69}{2}+\\dfrac{2{,}197}{6}+\\dfrac{2{,}8561}{24}\\approx3{,}6302\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx3{,}6302\\)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Med \\(n=7\\) blir summan \\(\\approx3{,}66906\\).</p></li><li><p>Räknaren ger \\(e^{1{,}3}\\approx3{,}66930\\).</p></li><li><div class=\"facit-berakning\"><p>Relativt fel:</p><div class=\"facit-matte\">\\[\\dfrac{3{,}66930-3{,}66906}{3{,}66930}\\approx6{,}4\\cdot10^{-5}=0{,}0064\\,\\%\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 0,0064 %</p></li></ol></div>",
+    "t": "<p>Det gäller att \\(e^x=\\displaystyle\\sum_{k=0}^{\\infty}\\frac{x^k}{k!}\\). Genom att ta med de första termerna får man en approximation \\(e^x\\approx\\displaystyle\\sum_{k=0}^{n}\\frac{x^k}{k!}\\).</p><ol type=\"a\"><li>Approximera \\(e^{1{,}3}\\) med \\(n=4\\).</li><li>Approximera \\(e^{1{,}3}\\) med \\(n=7\\) och bestäm det relativa felet jämfört med räknarens värde.</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=1{,}3\\) och \\(k=0\\) till och med \\(k=4\\)</p><div class=\"facit-matte\">\\[1+1{,}3+\\frac{1{,}3^2}{2!}+\\frac{1{,}3^3}{3!}+\\frac{1{,}3^4}{4!}\\]</div><p>Fakulteterna är \\(2!=2\\), \\(3!=6\\) och \\(4!=24\\).</p><div class=\"facit-matte\">\\[1+1{,}3+\\frac{1{,}3^2}{2}+\\frac{1{,}3^3}{6}+\\frac{1{,}3^4}{24}\\approx3{,}6302\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(e^{1{,}3}\\approx3{,}6302\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=1{,}3\\) och \\(k=0\\) till och med \\(k=7\\)</p><div class=\"facit-matte\">\\[\\sum_{k=0}^{7}\\frac{1{,}3^k}{k!}\\approx3{,}669061\\]</div></li><li><p class=\"facit-rubrik\">Relativt fel: \\(\\frac{\\text{absolut fel}}{\\text{exakt värde}}\\)</p><p>Räknaren ger \\(e^{1{,}3}\\approx3{,}669297\\).</p><div class=\"facit-matte\">\\[\\frac{3{,}669297-3{,}669061}{3{,}669297}\\approx0{,}000064\\]</div><p>I procent är det 0,0064 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 0,0064 %.</p></div></div></div>",
+    "kgInstruktion": "a) Avrunda till fyra decimaler. b) Svara i procent. Avrunda till två värdesiffror.",
     "id": "2.699",
     "miniräknare": true,
     "geogebra": false,
@@ -12979,9 +12980,9 @@ window.BANKMATF1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "Approximera \\(e^{1{,}3}\\) med \\(n=4\\). Avrunda till fyra decimaler.",
-        "t": "<p>Det gäller att \\(e^x=\\displaystyle\\sum_{k=0}^{\\infty}\\frac{x^k}{k!}\\). Genom att ta med de första termerna får man en approximation \\(e^x\\approx\\displaystyle\\sum_{k=0}^{n}\\frac{x^k}{k!}\\).</p><p>Approximera \\(e^{1{,}3}\\) med \\(n=4\\). Avrunda till fyra decimaler.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[1+1{,}3+\\dfrac{1{,}69}{2}+\\dfrac{2{,}197}{6}+\\dfrac{2{,}8561}{24}\\approx3{,}6302\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx3{,}6302\\)</p></div>",
+        "fraga": "Approximera \\(e^{1{,}3}\\) med \\(n=4\\).",
+        "t": "<p>Det gäller att \\(e^x=\\displaystyle\\sum_{k=0}^{\\infty}\\frac{x^k}{k!}\\). Genom att ta med de första termerna får man en approximation \\(e^x\\approx\\displaystyle\\sum_{k=0}^{n}\\frac{x^k}{k!}\\).</p><p>Approximera \\(e^{1{,}3}\\) med \\(n=4\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=1{,}3\\) och \\(k=0\\) till och med \\(k=4\\)</p><div class=\"facit-matte\">\\[1+1{,}3+\\frac{1{,}3^2}{2!}+\\frac{1{,}3^3}{3!}+\\frac{1{,}3^4}{4!}\\]</div><p>Fakulteterna är \\(2!=2\\), \\(3!=6\\) och \\(4!=24\\).</p><div class=\"facit-matte\">\\[1+1{,}3+\\frac{1{,}3^2}{2}+\\frac{1{,}3^3}{6}+\\frac{1{,}3^4}{24}\\approx3{,}6302\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(e^{1{,}3}\\approx3{,}6302\\).</p></div>",
         "ledtrad": "<p>Beräkna termerna för \\(k=0,1,2,3,4\\) och summera.</p>",
         "niva": "E",
         "poang": "1/1/0",
@@ -12989,16 +12990,16 @@ window.BANKMATF1 = [
       },
       {
         "etikett": "b",
-        "fraga": "Approximera \\(e^{1{,}3}\\) med \\(n=7\\) och bestäm det relativa felet jämfört med räknarens värde. Avrunda till två värdesiffror.",
-        "t": "<p>Det gäller att \\(e^x=\\displaystyle\\sum_{k=0}^{\\infty}\\frac{x^k}{k!}\\). Genom att ta med de första termerna får man en approximation \\(e^x\\approx\\displaystyle\\sum_{k=0}^{n}\\frac{x^k}{k!}\\).</p><p>Approximera \\(e^{1{,}3}\\) med \\(n=7\\) och bestäm det relativa felet jämfört med räknarens värde. Avrunda till två värdesiffror.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Med \\(n=7\\) blir summan \\(\\approx3{,}66906\\).</p></li><li><p>Räknaren ger \\(e^{1{,}3}\\approx3{,}66930\\).</p></li><li><div class=\"facit-berakning\"><p>Relativt fel:</p><div class=\"facit-matte\">\\[\\dfrac{3{,}66930-3{,}66906}{3{,}66930}\\approx6{,}4\\cdot10^{-5}=0{,}0064\\,\\%\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 0,0064 %</p></div>",
+        "fraga": "Approximera \\(e^{1{,}3}\\) med \\(n=7\\) och bestäm det relativa felet jämfört med räknarens värde.",
+        "t": "<p>Det gäller att \\(e^x=\\displaystyle\\sum_{k=0}^{\\infty}\\frac{x^k}{k!}\\). Genom att ta med de första termerna får man en approximation \\(e^x\\approx\\displaystyle\\sum_{k=0}^{n}\\frac{x^k}{k!}\\).</p><p>Approximera \\(e^{1{,}3}\\) med \\(n=7\\) och bestäm det relativa felet jämfört med räknarens värde.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=1{,}3\\) och \\(k=0\\) till och med \\(k=7\\)</p><div class=\"facit-matte\">\\[\\sum_{k=0}^{7}\\frac{1{,}3^k}{k!}\\approx3{,}669061\\]</div></li><li><p class=\"facit-rubrik\">Relativt fel: \\(\\frac{\\text{absolut fel}}{\\text{exakt värde}}\\)</p><p>Räknaren ger \\(e^{1{,}3}\\approx3{,}669297\\).</p><div class=\"facit-matte\">\\[\\frac{3{,}669297-3{,}669061}{3{,}669297}\\approx0{,}000064\\]</div><p>I procent är det 0,0064 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 0,0064 %.</p></div>",
         "ledtrad": "<p>Lägg till termerna för \\(k=5,6,7\\).</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Varje term är \\(\\dfrac{x^k}{k!}\\).</p>",
+    "ledtrad": "<p>Vilka värden ska \\(k\\) ha? Vad ska du sätta in i stället för \\(x\\)?</p>",
     "traningsniva": 3
   },
   {
@@ -17258,7 +17259,7 @@ window.BANKMATF1 = [
     "typ": "beräkna term från rekursiv definition",
     "poang": "2/0/0",
     "t": "<p>Följden definieras av \\(a_0=3\\) och \\(a_{n+1}=2a_n+2\\).</p><p>Bestäm \\(a_{5}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Beräkna en term i taget:</p></li><li><p>\\[a_1=2\\cdot3+2=8,\\quad a_2=18,\\quad a_3=38,\\quad a_4=78,\\quad a_5=158.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_5=158\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[a_1=2\\cdot3+2=8\\]</div><div class=\"facit-matte\">\\[a_2=2\\cdot8+2=18\\]</div><div class=\"facit-matte\">\\[a_3=2\\cdot18+2=38\\]</div><div class=\"facit-matte\">\\[a_4=2\\cdot38+2=78\\]</div><div class=\"facit-matte\">\\[a_5=2\\cdot78+2=158\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_5=158\\).</p></div>",
     "id": "2.466",
     "miniräknare": true,
     "geogebra": false,
@@ -17271,7 +17272,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Starta med \\(a_0=3\\) och använd rekursionen fem gånger. Skriv gärna upp varje mellanliggande term.</p>",
+    "ledtrad": "<p>Vilken term får du när du sätter in \\(a_0\\) i formeln?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "rekursiva_talfoljder"
@@ -17284,7 +17285,7 @@ window.BANKMATF1 = [
     "typ": "skriva rekursiv formel",
     "poang": "3/0/0",
     "t": "<p>Skriv en rekursiv formel för talföljden \\(2,4,8,16,32,\\ldots\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En rekursiv formel bygger nästa term på tidigare termer.</p></li><li><p>Beräkna därför i rätt ordning: använd startvärdet för nästa term och använd sedan det nya värdet i följande steg.</p></li><li><p><strong>Metod:</strong> En rekursiv formel behöver både startvärde och en regel för hur nästa term fås.</p></li><li><p>Varje term är dubbelt så stor som föregående: <strong>\\(a_1=2,\\ a_{n+1}=2a_n\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_1=2,\\ a_{n+1}=2a_n\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En rekursiv formel har ett startvärde och en regel för nästa term</p><p>Varje term är dubbelt så stor som den föregående.</p><div class=\"facit-matte\">\\[a_1=2,\\qquad a_{n+1}=2a_n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_1=2\\) och \\(a_{n+1}=2a_n\\).</p></div>",
     "id": "2.08",
     "miniräknare": true,
     "geogebra": false,
@@ -17297,7 +17298,7 @@ window.BANKMATF1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>En rekursiv formel behöver både ett startvärde och en regel för nästa term. Här fördubblas varje term.</p>",
+    "ledtrad": "<p>Hur kommer man från en term till nästa? Vad behövs mer för att talföljden ska vara bestämd?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "rekursiva_talfoljder"
@@ -17311,7 +17312,7 @@ window.BANKMATF1 = [
     "poang": "0/2/0",
     "t": "<p>Följden ges av \\(a_0=55\\) och</p><p>\\[a_{n+1}=\\frac34a_n+\\frac{25}{4}.\\]</p><p>Bestäm \\(a_5\\).</p>",
     "kgInstruktion": "Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Jämviktsvärdet \\(L\\) uppfyller</p></li><li><p>\\[L=\\frac34L+\\frac{25}{4},\\]</p></li><li><div class=\"facit-berakning\"><p>så</p><div class=\"facit-matte\">\\[L=25\\].</div></div></li><li><p>Avvikelsen från 25 multipliceras därför med \\(\\frac34\\) i varje steg:</p></li><li><p>\\[a_n=25+(55-25)\\left(\\frac34\\right)^n.\\]</p></li><li><p>\\[a_5=25+30\\left(\\frac34\\right)^5\\approx32{,}12.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 32,12.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[a_1=\\frac34\\cdot55+\\frac{25}{4}=47{,}5\\]</div><div class=\"facit-matte\">\\[a_2=\\frac34\\cdot47{,}5+\\frac{25}{4}=41{,}875\\]</div><div class=\"facit-matte\">\\[a_3=\\frac34\\cdot41{,}875+\\frac{25}{4}\\approx37{,}656\\]</div><div class=\"facit-matte\">\\[a_4=\\frac34\\cdot37{,}656+\\frac{25}{4}\\approx34{,}492\\]</div><div class=\"facit-matte\">\\[a_5=\\frac34\\cdot34{,}492+\\frac{25}{4}\\approx32{,}12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_5\\approx32{,}12\\).</p></div>",
     "id": "2.467",
     "miniräknare": true,
     "geogebra": false,
@@ -17325,7 +17326,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Du kan räkna fem steg direkt, eller först hitta jämviktsvärdet och studera avvikelsen från det.</p>",
+    "ledtrad": "<p>Vilken term får du när du sätter in \\(a_0\\) i formeln?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "rekursiva_talfoljder"
@@ -17366,7 +17367,7 @@ window.BANKMATF1 = [
     "typ": "skriva rekursion från växande differenser",
     "poang": "0/2/0",
     "t": "<p>Talföljden \\(0,2,5,9,14,20,\\ldots\\) har successiva differenser \\(2,3,4,5,6,\\ldots\\). Skriv en rekursiv formel för följden.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> En rekursiv formel behöver både startvärde och en regel för hur nästa term fås.</p></li><li><p>Om \\(a_1=0\\), så ökar steget från 2 med 1 varje gång.</p></li><li><p>Från \\(a_n\\) till \\(a_{n+1}\\) adderas \\(n+1\\).</p></li><li><p>Alltså <strong>\\(a_1=0,\\ a_{n+1}=a_n+n+1\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_1=0,\\ a_{n+1}=a_n+n+1\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför differensen med termens nummer</p><table><tbody><tr><th>\\(n\\)</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><th>\\(a_n\\)</th><td>0</td><td>2</td><td>5</td><td>9</td><td>14</td></tr><tr><th>\\(a_{n+1}-a_n\\)</th><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td></tr></tbody></table><p>Differensen är \\(n+1\\).</p></li><li><p class=\"facit-rubrik\">En rekursiv formel har ett startvärde och en regel för nästa term</p><div class=\"facit-matte\">\\[a_1=0,\\qquad a_{n+1}=a_n+n+1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_1=0\\) och \\(a_{n+1}=a_n+n+1\\).</p></div>",
     "id": "2.14",
     "miniräknare": true,
     "geogebra": false,
@@ -17380,7 +17381,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Från \\(a_n\\) till \\(a_{n+1}\\) ökar tillägget med 1 för varje steg. Koppla tillägget till index \\(n\\).</p>",
+    "ledtrad": "<p>Vad adderas till \\(a_1\\), till \\(a_2\\) och till \\(a_3\\)? Hur hänger det ihop med termens nummer?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "rekursiva_talfoljder"
@@ -17393,7 +17394,7 @@ window.BANKMATF1 = [
     "typ": "beräkna term i rekursion av Fibonacci-typ",
     "poang": "2/0/0",
     "t": "<p>Följden definieras av \\(a_0=4\\), \\(a_1=5\\) och \\(a_{n+2}=a_{n+1}+a_n\\).</p><p>Bestäm \\(a_{10}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Bygg följden från startvärdena:</p></li><li><p>\\[4,5,9,14,23,37,60,97,157,254,411.\\]</p></li><li><p>Eftersom startvärdena är \\(a_0\\) och \\(a_1\\) är den sista visade termen \\(a_{10}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_{10}=411\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje ny term är summan av de två föregående</p><div class=\"facit-matte\">\\[a_2=5+4=9\\]</div><div class=\"facit-matte\">\\[a_3=9+5=14\\]</div><div class=\"facit-matte\">\\[a_4=14+9=23\\]</div><div class=\"facit-matte\">\\[a_5=23+14=37\\]</div><div class=\"facit-matte\">\\[a_6=37+23=60\\]</div><div class=\"facit-matte\">\\[a_7=60+37=97\\]</div><div class=\"facit-matte\">\\[a_8=97+60=157\\]</div><div class=\"facit-matte\">\\[a_9=157+97=254\\]</div><div class=\"facit-matte\">\\[a_{10}=254+157=411\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_{10}=411\\).</p></div>",
     "id": "2.469",
     "miniräknare": true,
     "geogebra": false,
@@ -17406,7 +17407,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Varje ny term är summan av de två föregående. Fortsätt tabellen fram till index 10.</p>",
+    "ledtrad": "<p>Vilka två termer behöver du för att beräkna \\(a_2\\)?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "rekursiva_talfoljder"
@@ -17446,7 +17447,7 @@ window.BANKMATF1 = [
     "typ": "analysera konvergens i linjär rekursion",
     "poang": "0/1/2",
     "t": "<p>En diskret modell ges av \\(P_0=20\\) och \\(P_{n+1}=0{,}75P_n+25\\).</p><ol type=\"a\"><li>Bestäm följdens gränsvärde.</li><li>Visa att följden konvergerar mot detta värde och förklara varför startvärdet inte påverkar gränsvärdet.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ett möjligt gränsvärde \\(L\\) måste uppfylla</p></li><li><p>\\[L=0{,}75L+25\\Rightarrow0{,}25L=25\\Rightarrow L=100.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Sätt</p><div class=\"facit-matte\">\\[Q_n=P_n-100\\].</div></div></li><li><p>Då</p></li><li><p>\\[Q_{n+1}=P_{n+1}-100=0{,}75P_n+25-100=0{,}75(P_n-100)=0{,}75Q_n.\\]</p></li><li><p>Alltså</p></li><li><p>\\[Q_n=Q_0\\cdot0{,}75^n.\\]</p></li><li><p>Eftersom \\(|0{,}75|&lt;1\\) gäller \\(0{,}75^n\\to0\\), och därmed \\(Q_n\\to0\\).</p></li><li><p>Följaktligen \\(P_n\\to100\\).</p></li><li><div class=\"facit-berakning\"><p>Startvärdet påverkar bara faktorn</p><div class=\"facit-matte\">\\[Q_0=P_0-100\\].</div></div></li><li><p>Den multipliceras med \\(0{,}75^n\\), som går mot 0, så gränsvärdet blir 100 för varje ändligt startvärde.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P_n-100=-80\\cdot0{,}75^n\\to0\\), så \\(P_n\\to100\\) oavsett startvärde.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränsvärdet ändras inte från ett steg till nästa</p><p>Kalla gränsvärdet \\(L\\).</p><div class=\"facit-matte\">\\[L=0{,}75L+25\\]</div><div class=\"facit-matte\">\\[0{,}25L=25\\]</div><div class=\"facit-matte\">\\[L=100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna avvikelsen från 100</p><p>Sätt \\(Q_n=P_n-100\\).</p><div class=\"facit-matte\">\\[Q_{n+1}=P_{n+1}-100=0{,}75P_n+25-100=0{,}75(P_n-100)=0{,}75Q_n\\]</div></li><li><p class=\"facit-rubrik\">Avvikelsen är en geometrisk talföljd med kvoten 0,75</p><div class=\"facit-matte\">\\[Q_n=Q_0\\cdot0{,}75^n\\]</div></li><li><p class=\"facit-rubrik\">När \\(n\\) växer går \\(0{,}75^n\\) mot 0</p><div class=\"facit-matte\">\\[Q_n\\to0\\quad\\text{och därför}\\quad P_n\\to100\\]</div></li><li><p class=\"facit-rubrik\">Startvärdet finns bara i \\(Q_0\\)</p><p>\\(Q_0=P_0-100\\) multipliceras med \\(0{,}75^n\\), som går mot 0. Gränsvärdet blir därför 100 för alla startvärden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avvikelsen från 100 är \\(Q_0\\cdot0{,}75^n\\). Den går mot 0 för alla startvärden, så \\(P_n\\to100\\).</p></div></div></div>",
     "id": "2.470",
     "miniräknare": true,
     "geogebra": false,
@@ -17470,7 +17471,7 @@ window.BANKMATF1 = [
       "numeriskt",
       null
     ],
-    "ledtrad": "<p>Hitta först jämviktsvärdet. Subtrahera sedan detta från rekursionen så att du får en geometrisk följd för avvikelsen.</p>",
+    "ledtrad": "<p>Vad gäller för \\(P_n\\) och \\(P_{n+1}\\) när talföljden har kommit fram till sitt gränsvärde?</p>",
     "traningsniva": 5,
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
@@ -17482,7 +17483,7 @@ window.BANKMATF1 = [
       {
         "etikett": "a",
         "t": "<p>En diskret modell ges av \\(P_0=20\\) och \\(P_{n+1}=0{,}75P_n+25\\).</p><p>Bestäm följdens gränsvärde.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sätt \\(P_{n+1}=P_n=L\\): \\(L=0{,}75L+25\\), vilket ger \\(L=100\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränsvärdet ändras inte från ett steg till nästa</p><p>Kalla gränsvärdet \\(L\\).</p><div class=\"facit-matte\">\\[L=0{,}75L+25\\]</div><div class=\"facit-matte\">\\[0{,}25L=25\\]</div><div class=\"facit-matte\">\\[L=100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3,
@@ -17491,7 +17492,7 @@ window.BANKMATF1 = [
       {
         "etikett": "b",
         "t": "<p>En diskret modell ges av \\(P_0=20\\) och \\(P_{n+1}=0{,}75P_n+25\\).</p><p>Visa att följden konvergerar mot 100 och förklara varför startvärdet inte påverkar gränsvärdet.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Sätt</p><div class=\"facit-matte\">\\[Q_n=P_n-100\\].</div></div></li><li><p>Då blir \\(Q_{n+1}=0{,}75Q_n\\), alltså \\(Q_n=Q_0\\cdot0{,}75^n\\to0\\).</p></li><li><p>Därför \\(P_n\\to100\\), oberoende av det ändliga startvärdet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P_n-100=(P_0-100)\\cdot0{,}75^n\\to0\\), så \\(P_n\\to100\\) oavsett startvärde.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna avvikelsen från 100</p><p>Sätt \\(Q_n=P_n-100\\).</p><div class=\"facit-matte\">\\[Q_{n+1}=P_{n+1}-100=0{,}75P_n+25-100=0{,}75(P_n-100)=0{,}75Q_n\\]</div></li><li><p class=\"facit-rubrik\">Avvikelsen är en geometrisk talföljd med kvoten 0,75</p><div class=\"facit-matte\">\\[Q_n=Q_0\\cdot0{,}75^n\\]</div></li><li><p class=\"facit-rubrik\">När \\(n\\) växer går \\(0{,}75^n\\) mot 0</p><div class=\"facit-matte\">\\[Q_n\\to0\\quad\\text{och därför}\\quad P_n\\to100\\]</div></li><li><p class=\"facit-rubrik\">Startvärdet finns bara i \\(Q_0\\)</p><p>\\(Q_0=P_0-100\\) multipliceras med \\(0{,}75^n\\), som går mot 0. Gränsvärdet blir därför 100 för alla startvärden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avvikelsen från 100 är \\(Q_0\\cdot0{,}75^n\\). Den går mot 0 för alla startvärden, så \\(P_n\\to100\\).</p></div>",
         "niva": "A",
         "poang": "0/0/2",
         "traningsniva": 5,
@@ -17538,7 +17539,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "id": "2.74",
     "t": "<p>En talföljd definieras av \\(a_1=2\\) och \\(a_{n+1}=a_n+5\\).</p><p>Bestäm \\(a_2\\), \\(a_3\\) och \\(a_4\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En rekursiv formel bygger nästa term på tidigare termer.</p></li><li><p>Beräkna därför i rätt ordning: använd startvärdet för nästa term och använd sedan det nya värdet i följande steg.</p></li><li><p>Vi använder rekursionsformeln steg för steg:</p></li><li><p>\\[a_2=a_1+5=2+5=7,\\]</p></li><li><p>\\[a_3=a_2+5=7+5=12,\\]</p></li><li><p>\\[a_4=a_3+5=12+5=17.\\]</p></li></ol><p class=\"facit-svar\"><strong>Alltså är \\(a_2=7\\), \\(a_3=12\\) och \\(a_4=17\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[a_2=2+5=7\\]</div><div class=\"facit-matte\">\\[a_3=7+5=12\\]</div><div class=\"facit-matte\">\\[a_4=12+5=17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_2=7\\), \\(a_3=12\\) och \\(a_4=17\\).</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Rekursiva talföljder och modeller",
@@ -17565,7 +17566,7 @@ window.BANKMATF1 = [
       "a₃",
       "a₄"
     ],
-    "ledtrad": "<p>Använd den givna rekursionen en gång i taget och låt varje nytt värde bli start för nästa steg.</p>",
+    "ledtrad": "<p>Vilken term får du när du sätter in \\(a_1\\) i formeln?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "rekursiva_talfoljder"
@@ -17578,7 +17579,7 @@ window.BANKMATF1 = [
     "typ": "beräkna rekursivt",
     "poang": "2/0/0",
     "t": "<p>En talföljd ges av \\(a_1=5\\) och \\(a_{n+1}=2a_n-1\\). Bestäm \\(a_2,a_3,a_4\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Rekursionen anger hur nästa term byggs av den föregående.</p></li><li><p>Vi måste därför räkna termerna i ordning.</p></li><li><p>Från \\(a_1=5\\) fås</p></li><li><p>\\[a_2=2\\cdot5-1=9.\\]</p></li><li><p>Fortsätt med det nya värdet:</p></li><li><p>\\[a_3=2\\cdot9-1=17,\\qquad a_4=2\\cdot17-1=33.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_2=9,\\ a_3=17,\\ a_4=33\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[a_2=2\\cdot5-1=9\\]</div><div class=\"facit-matte\">\\[a_3=2\\cdot9-1=17\\]</div><div class=\"facit-matte\">\\[a_4=2\\cdot17-1=33\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_2=9\\), \\(a_3=17\\) och \\(a_4=33\\).</p></div>",
     "id": "2.108",
     "miniräknare": true,
     "geogebra": false,
@@ -17606,7 +17607,7 @@ window.BANKMATF1 = [
       "a₃",
       "a₄"
     ],
-    "ledtrad": "<p>Beräkna termerna i indexordning. Hoppa inte direkt till den sökta termen.</p>",
+    "ledtrad": "<p>Vilken term får du när du sätter in \\(a_1\\) i formeln?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "rekursiva_talfoljder"
@@ -17619,7 +17620,7 @@ window.BANKMATF1 = [
     "typ": "skriva rekursion för aritmetisk följd",
     "poang": "2/0/0",
     "t": "<p>Skriv en rekursionsformel för talföljden \\(11,15,19,23,\\ldots\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En rekursiv formel bygger nästa term på tidigare termer.</p></li><li><p>Beräkna därför i rätt ordning: använd startvärdet för nästa term och använd sedan det nya värdet i följande steg.</p></li><li><p>Första termen är 11 och varje ny term fås genom att addera 4:</p></li><li><p><strong>\\(a_1=11,\\quad a_{n+1}=a_n+4\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_1=11,\\ a_{n+1}=a_n+4\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En rekursiv formel har ett startvärde och en regel för nästa term</p><p>Varje term är 4 större än den föregående.</p><div class=\"facit-matte\">\\[a_1=11,\\qquad a_{n+1}=a_n+4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_1=11\\) och \\(a_{n+1}=a_n+4\\).</p></div>",
     "id": "2.109",
     "miniräknare": true,
     "geogebra": false,
@@ -17632,7 +17633,7 @@ window.BANKMATF1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Bestäm först differensen mellan två efterföljande termer. En rekursion behöver också ett startvärde.</p>",
+    "ledtrad": "<p>Hur kommer man från en term till nästa? Vad behövs mer för att talföljden ska vara bestämd?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "rekursiva_talfoljder"
@@ -17645,7 +17646,7 @@ window.BANKMATF1 = [
     "typ": "rekursiv modell med procent och tillskott",
     "poang": "0/2/0",
     "t": "<p>Ett konto innehåller från början 10 000 kr. I slutet av varje år läggs först 3 % ränta till och därefter sätts 2 000 kr in. Låt \\(a_n\\) vara saldot efter \\(n\\) år.</p><ol type=\"a\"><li>Skriv en rekursionsformel för saldot \\(a_n\\).</li><li>Bestäm \\(a_3\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Startvärdet är</p><div class=\"facit-matte\">\\[a_0=10000\\].</div></div></li><li><p>Varje år multipliceras saldot först med 1,03 och därefter sätts 2000 kr in:</p></li><li><p>\\[a_{n+1}=1{,}03a_n+2000.\\]</p></li><li><p>Sedan</p></li><li><p>\\[a_1=12300,\\quad a_2=14669,\\quad a_3=17109{,}07.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_{n+1}=1{,}03a_n+2000\\), \\(a_0=10000\\), och \\(a_3=17109{,}07\\) kr.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En rekursiv formel har ett startvärde och en regel för nästa term</p><p>Räntan 3 % ger förändringsfaktorn 1,03. Därefter sätts 2 000 kr in.</p><div class=\"facit-matte\">\\[a_0=10\\,000,\\qquad a_{n+1}=1{,}03a_n+2\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_0=10\\,000\\) och \\(a_{n+1}=1{,}03a_n+2\\,000\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[a_1=1{,}03\\cdot10\\,000+2\\,000=12\\,300\\]</div><div class=\"facit-matte\">\\[a_2=1{,}03\\cdot12\\,300+2\\,000=14\\,669\\]</div><div class=\"facit-matte\">\\[a_3=1{,}03\\cdot14\\,669+2\\,000=17\\,109{,}07\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_3=17\\,109{,}07\\) kr.</p></div></div></div>",
     "id": "2.110",
     "miniräknare": true,
     "geogebra": false,
@@ -17669,7 +17670,7 @@ window.BANKMATF1 = [
       "modellering",
       "problemlösning"
     ],
-    "ledtrad": "<p>Räntan ger faktorn 1,03. Därefter läggs 2000 kr till. Ordningen ska synas i rekursionen.</p>",
+    "ledtrad": "<p>Vad händer med saldot under ett år? I vilken ordning händer det?</p>",
     "traningsniva": 3,
     "svarFormat": [
       null,
@@ -17685,7 +17686,7 @@ window.BANKMATF1 = [
       {
         "etikett": "a",
         "t": "<p>Ett konto innehåller från början 10 000 kr. I slutet av varje år läggs först 3 % ränta till och därefter sätts 2 000 kr in. Låt \\(a_n\\) vara saldot efter \\(n\\) år.</p><p>Skriv en rekursionsformel för saldot \\(a_n\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[a_0=10000,\\qquad a_{n+1}=1{,}03a_n+2000.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_0=10000,\\ a_{n+1}=1{,}03a_n+2000\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En rekursiv formel har ett startvärde och en regel för nästa term</p><p>Räntan 3 % ger förändringsfaktorn 1,03. Därefter sätts 2 000 kr in.</p><div class=\"facit-matte\">\\[a_0=10\\,000,\\qquad a_{n+1}=1{,}03a_n+2\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_0=10\\,000\\) och \\(a_{n+1}=1{,}03a_n+2\\,000\\).</p></div>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3,
@@ -17694,7 +17695,7 @@ window.BANKMATF1 = [
       {
         "etikett": "b",
         "t": "<p>Ett konto innehåller från början 10 000 kr. I slutet av varje år läggs först 3 % ränta till och därefter sätts 2 000 kr in. Låt \\(a_n\\) vara saldot efter \\(n\\) år.</p><p>Ett konto följer rekursionen \\(a_0=10000\\), \\(a_{n+1}=1{,}03a_n+2000\\). Bestäm \\(a_3\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_1=12300\\],</div></li><li><div class=\"facit-matte\">\\[a_2=14669\\],</div></li><li><div class=\"facit-matte\">\\[a_3=17109{,}07\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_3=17\\,109{,}07\\) kr.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[a_1=1{,}03\\cdot10\\,000+2\\,000=12\\,300\\]</div><div class=\"facit-matte\">\\[a_2=1{,}03\\cdot12\\,300+2\\,000=14\\,669\\]</div><div class=\"facit-matte\">\\[a_3=1{,}03\\cdot14\\,669+2\\,000=17\\,109{,}07\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_3=17\\,109{,}07\\) kr.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -17713,7 +17714,7 @@ window.BANKMATF1 = [
     "typ": "Fibonacci-liknande rekursion",
     "poang": "2/0/0",
     "t": "<p>En talföljd ges av \\(a_1=2\\), \\(a_2=3\\) och \\(a_{n+2}=a_{n+1}+a_n\\). Bestäm \\(a_3,a_4,a_5\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En rekursiv formel bygger nästa term på tidigare termer.</p></li><li><p>Beräkna därför i rätt ordning: använd startvärdet för nästa term och använd sedan det nya värdet i följande steg.</p></li><li><p>\\[a_3=3+2=5,\\quad a_4=5+3=8,\\quad a_5=8+5=13.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_3=5\\), \\(a_4=8\\) och \\(a_5=13\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje ny term är summan av de två föregående</p><div class=\"facit-matte\">\\[a_3=3+2=5\\]</div><div class=\"facit-matte\">\\[a_4=5+3=8\\]</div><div class=\"facit-matte\">\\[a_5=8+5=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_3=5\\), \\(a_4=8\\) och \\(a_5=13\\).</p></div>",
     "id": "2.130",
     "miniräknare": true,
     "geogebra": false,
@@ -17726,7 +17727,7 @@ window.BANKMATF1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Varje ny term är summan av de två föregående. Skriv upp termerna i en rad.</p>",
+    "ledtrad": "<p>Vilka två termer behöver du för att beräkna \\(a_3\\)?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "rekursiva_talfoljder"
@@ -17739,7 +17740,7 @@ window.BANKMATF1 = [
     "typ": "explicit formel från linjär rekursion",
     "poang": "0/2/0",
     "t": "<p>En talföljd uppfyller \\(a_1=4\\) och \\(a_{n+1}=3a_n\\).</p><ol type=\"a\"><li>Skriv en explicit formel för \\(a_n\\).</li><li>Bestäm \\(a_7\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En rekursiv formel bygger nästa term på tidigare termer.</p></li><li><p>Beräkna därför i rätt ordning: använd startvärdet för nästa term och använd sedan det nya värdet i följande steg.</p></li><li><p>Varje term fås genom multiplikation med 3.</p></li><li><p>Följden är geometrisk:</p></li><li><p>\\[a_n=4\\cdot3^{n-1}.\\]</p></li><li><p>\\[a_7=4\\cdot3^6=2916.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(a_n=4\\cdot3^{n-1}\\). b) \\(a_7=2916\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><p>Varje term är 3 gånger så stor som den föregående, så \\(k=3\\).</p><div class=\"facit-matte\">\\[a_n=4\\cdot3^{n-1}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_n=4\\cdot3^{n-1}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(n=7\\) i formeln</p><div class=\"facit-matte\">\\[a_7=4\\cdot3^{7-1}=4\\cdot729=2\\,916\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_7=2\\,916\\).</p></div></div></div>",
     "id": "2.131",
     "miniräknare": true,
     "geogebra": false,
@@ -17759,7 +17760,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Rekursionen visar att följden är geometrisk med kvoten 3. Använd det för att skriva \\(a_n\\).</p>",
+    "ledtrad": "<p>Hur kommer man från en term till nästa? Vilken sorts talföljd är det?</p>",
     "traningsniva": 3,
     "svarFormat": [
       "uttryck",
@@ -17775,7 +17776,7 @@ window.BANKMATF1 = [
       {
         "etikett": "a",
         "t": "<p>En talföljd uppfyller \\(a_1=4\\) och \\(a_{n+1}=3a_n\\).</p><p>Skriv en explicit formel för \\(a_n\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Följden är geometrisk med första term 4 och kvot 3, alltså</p><div class=\"facit-matte\">\\[a_n=4\\cdot3^{n-1}\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_n=4\\cdot3^{n-1}\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><p>Varje term är 3 gånger så stor som den föregående, så \\(k=3\\).</p><div class=\"facit-matte\">\\[a_n=4\\cdot3^{n-1}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_n=4\\cdot3^{n-1}\\).</p></div>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3,
@@ -17784,7 +17785,7 @@ window.BANKMATF1 = [
       {
         "etikett": "b",
         "t": "<p>En talföljd uppfyller \\(a_1=4\\) och \\(a_{n+1}=3a_n\\).</p><p>Följden har formeln \\(a_n=4\\cdot3^{n-1}\\). Bestäm \\(a_7\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[a_7=4\\cdot3^6=2916.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_7=2916\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(n=7\\) i formeln</p><div class=\"facit-matte\">\\[a_7=4\\cdot3^{7-1}=4\\cdot729=2\\,916\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_7=2\\,916\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -17803,7 +17804,7 @@ window.BANKMATF1 = [
     "typ": "sluten formel för rekursion och induktionsbevis",
     "poang": "0/1/3",
     "t": "<p>En talföljd definieras av</p><p>\\[a_1=2,\\qquad a_{n+1}=3a_n+4\\quad\\text{för }n\\ge1.\\]</p><ol type=\"a\"><li>Beräkna \\(a_2\\), \\(a_3\\) och \\(a_4\\).</li><li>Visa med induktion att \\(a_n=4\\cdot3^{\\,n-1}-2\\) för alla \\(n\\ge1\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Rekursionen ger</p></li><li><p>\\[a_2=3\\cdot2+4=10,\\qquad a_3=3\\cdot10+4=34,\\qquad a_4=3\\cdot34+4=106.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_2=10\\), \\(a_3=34\\) och \\(a_4=106\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Basfall.</strong> För \\(n=1\\) ger formeln \\(4\\cdot3^{0}-2=4-2=2\\), vilket stämmer med \\(a_1=2\\).</p></li><li><p><strong>Induktionsantagande.</strong> Anta att formeln gäller för något \\(n=k\\ge1\\), alltså att</p></li><li><p>\\[a_k=4\\cdot3^{\\,k-1}-2.\\]</p></li><li><p><strong>Induktionssteg.</strong> Använd rekursionen och sätt in antagandet:</p></li><li><p>\\[a_{k+1}=3a_k+4=3\\left(4\\cdot3^{\\,k-1}-2\\right)+4.\\]</p></li><li><p>Multiplicera in trean och förenkla:</p></li><li><p>\\[=4\\cdot3^{\\,k}-6+4=4\\cdot3^{\\,k}-2.\\]</p></li><li><p>Detta är precis formeln med \\(n=k+1\\), eftersom \\(4\\cdot3^{\\,(k+1)-1}-2=4\\cdot3^{\\,k}-2\\).</p></li><li><p>Basfallet gäller och steget för antagandet vidare från \\(k\\) till \\(k+1\\).</p></li><li><p>Enligt induktionsprincipen gäller formeln därför för alla \\(n\\ge1\\).</p></li><li><p><strong>Kontroll:</strong> \\(a_4=4\\cdot27-2=106\\), som i a).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Basfallet och induktionssteget gäller, så \\(a_n=4\\cdot3^{n-1}-2\\) för alla \\(n\\ge1\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[a_2=3\\cdot2+4=10\\]</div><div class=\"facit-matte\">\\[a_3=3\\cdot10+4=34\\]</div><div class=\"facit-matte\">\\[a_4=3\\cdot34+4=106\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_2=10\\), \\(a_3=34\\) och \\(a_4=106\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Visa att formeln gäller för \\(n=1\\)</p><div class=\"facit-matte\">\\[4\\cdot3^{1-1}-2=4-2=2=a_1\\]</div></li><li><p class=\"facit-rubrik\">Anta att formeln gäller för \\(n=p\\)</p><div class=\"facit-matte\">\\[a_p=4\\cdot3^{p-1}-2\\]</div></li><li><p class=\"facit-rubrik\">Visa att formeln då gäller för \\(n=p+1\\)</p><div class=\"facit-matte\">\\[a_{p+1}=3a_p+4=3\\left(4\\cdot3^{p-1}-2\\right)+4\\]</div><div class=\"facit-matte\">\\[a_{p+1}=4\\cdot3^p-6+4=4\\cdot3^p-2\\]</div><p>Det är formeln med \\(n=p+1\\).</p></li><li><p class=\"facit-rubrik\">Dra slutsatsen med induktionsprincipen</p><p>Formeln gäller för \\(n=1\\). Om den gäller för ett tal gäller den också för nästa. Därför gäller den för alla \\(n\\ge1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Formeln gäller för \\(n=1\\), och om den gäller för \\(n=p\\) gäller den för \\(n=p+1\\). Enligt induktionsprincipen är \\(a_n=4\\cdot3^{n-1}-2\\) för alla \\(n\\ge1\\).</p></div></div></div>",
     "id": "2.156",
     "miniräknare": true,
     "geogebra": false,
@@ -17827,7 +17828,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>I induktionssteget antar du formeln för \\(a_k\\) och sätter in den i \\(a_{k+1}=3a_k+4\\).</p>",
+    "ledtrad": "<p>Vad ska du visa för \\(n=1\\)? Vad får du anta när du visar formeln för nästa tal?</p>",
     "traningsniva": 5,
     "svarFormat": [
       [
@@ -17847,7 +17848,7 @@ window.BANKMATF1 = [
       {
         "etikett": "a",
         "t": "<p>En talföljd definieras av \\(a_1=2\\), \\(a_{n+1}=3a_n+4\\).</p><div class=\"spel-en-del\">Bestäm \\(a_2,a_3,a_4\\).</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_2=10\\],</div></li><li><div class=\"facit-matte\">\\[a_3=34\\],</div></li><li><div class=\"facit-matte\">\\[a_4=106\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_2=10\\), \\(a_3=34\\) och \\(a_4=106\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[a_2=3\\cdot2+4=10\\]</div><div class=\"facit-matte\">\\[a_3=3\\cdot10+4=34\\]</div><div class=\"facit-matte\">\\[a_4=3\\cdot34+4=106\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_2=10\\), \\(a_3=34\\) och \\(a_4=106\\).</p></div>",
         "niva": "E",
         "poang": "2/0/0",
         "traningsniva": 2,
@@ -17857,7 +17858,7 @@ window.BANKMATF1 = [
       {
         "etikett": "b",
         "t": "<p>En talföljd definieras av \\(a_1=2\\), \\(a_{n+1}=3a_n+4\\).</p><div class=\"spel-en-del\">Visa med induktion att \\(a_n=4\\cdot3^{n-1}-2\\) för alla \\(n\\ge1\\).</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Basfall: formeln ger 2 när</p><div class=\"facit-matte\">\\[n=1\\].</div></div></li><li><div class=\"facit-berakning\"><p>Antag</p><div class=\"facit-matte\">\\[a_k=4\\cdot3^{k-1}-2\\].</div></div></li><li><p>Då \\(a_{k+1}=3a_k+4=4\\cdot3^k-2\\), vilket är formeln för \\(k+1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Basfallet och induktionssteget gäller, så \\(a_n=4\\cdot3^{n-1}-2\\) för alla \\(n\\ge1\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Visa att formeln gäller för \\(n=1\\)</p><div class=\"facit-matte\">\\[4\\cdot3^{1-1}-2=4-2=2=a_1\\]</div></li><li><p class=\"facit-rubrik\">Anta att formeln gäller för \\(n=p\\)</p><div class=\"facit-matte\">\\[a_p=4\\cdot3^{p-1}-2\\]</div></li><li><p class=\"facit-rubrik\">Visa att formeln då gäller för \\(n=p+1\\)</p><div class=\"facit-matte\">\\[a_{p+1}=3a_p+4=3\\left(4\\cdot3^{p-1}-2\\right)+4\\]</div><div class=\"facit-matte\">\\[a_{p+1}=4\\cdot3^p-6+4=4\\cdot3^p-2\\]</div><p>Det är formeln med \\(n=p+1\\).</p></li><li><p class=\"facit-rubrik\">Dra slutsatsen med induktionsprincipen</p><p>Formeln gäller för \\(n=1\\). Om den gäller för ett tal gäller den också för nästa. Därför gäller den för alla \\(n\\ge1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Formeln gäller för \\(n=1\\), och om den gäller för \\(n=p\\) gäller den för \\(n=p+1\\). Enligt induktionsprincipen är \\(a_n=4\\cdot3^{n-1}-2\\) för alla \\(n\\ge1\\).</p></div>",
         "niva": "A",
         "poang": "0/1/3",
         "traningsniva": 5
@@ -17874,7 +17875,7 @@ window.BANKMATF1 = [
     "typ": "beräkna term ur rekursion",
     "poang": "2/0/0",
     "t": "<p>En talföljd definieras av \\(a_1=11\\) och \\(a_{n+1}=a_n-4\\).</p><p>Bestäm \\(a_6\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En rekursiv formel bygger nästa term på tidigare termer.</p></li><li><p>Beräkna därför i rätt ordning: använd startvärdet för nästa term och använd sedan det nya värdet i följande steg.</p></li><li><p>Beräkna termerna steg för steg:</p></li><li><p>\\[a_2=7,\\quad a_3=3,\\quad a_4=-1,\\quad a_5=-5,\\quad a_6=-9.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: \\(a_6=-9\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[a_2=11-4=7\\]</div><div class=\"facit-matte\">\\[a_3=7-4=3\\]</div><div class=\"facit-matte\">\\[a_4=3-4=-1\\]</div><div class=\"facit-matte\">\\[a_5=-1-4=-5\\]</div><div class=\"facit-matte\">\\[a_6=-5-4=-9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_6=-9\\).</p></div>",
     "id": "2.173",
     "miniräknare": true,
     "geogebra": false,
@@ -17888,7 +17889,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Subtrahera 4 för varje nytt index.</p>",
+    "ledtrad": "<p>Vilken term får du när du sätter in \\(a_1\\) i formeln?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "rekursiva_talfoljder"
@@ -17901,7 +17902,7 @@ window.BANKMATF1 = [
     "typ": "geometrisk rekursion",
     "poang": "2/0/0",
     "t": "<p>En talföljd ges av \\(a_1=4\\) och \\(a_{n+1}=4a_n\\).</p><p>Skriv de fem första termerna.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En rekursiv formel bygger nästa term på tidigare termer.</p></li><li><p>Beräkna därför i rätt ordning: använd startvärdet för nästa term och använd sedan det nya värdet i följande steg.</p></li><li><p>Varje term är fyra gånger den föregående:</p></li></ol><p class=\"facit-svar\"><strong>\\[4,\\ 16,\\ 64,\\ 256,\\ 1024.\\]</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[a_2=4\\cdot4=16\\]</div><div class=\"facit-matte\">\\[a_3=4\\cdot16=64\\]</div><div class=\"facit-matte\">\\[a_4=4\\cdot64=256\\]</div><div class=\"facit-matte\">\\[a_5=4\\cdot256=1\\,024\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4, 16, 64, 256 och 1 024.</p></div>",
     "id": "2.174",
     "miniräknare": true,
     "geogebra": false,
@@ -17935,7 +17936,7 @@ window.BANKMATF1 = [
       "term 4",
       "term 5"
     ],
-    "ledtrad": "<p>Multiplicera föregående term med 4 fyra gånger efter starttermen.</p>",
+    "ledtrad": "<p>Vilken term får du när du sätter in \\(a_1\\) i formeln?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "rekursiva_talfoljder"
@@ -17948,7 +17949,7 @@ window.BANKMATF1 = [
     "typ": "skriva rekursion för aritmetisk följd",
     "poang": "2/0/0",
     "t": "<p>Skriv en rekursiv formel för talföljden</p><p>\\[12,\\ 9,\\ 6,\\ 3,\\ 0,\\ldots\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En rekursiv formel bygger nästa term på tidigare termer.</p></li><li><p>Beräkna därför i rätt ordning: använd startvärdet för nästa term och använd sedan det nya värdet i följande steg.</p></li><li><p>Skillnaden mellan två efterföljande termer är alltid \\(-3\\).</p></li><li><p>En rekursiv beskrivning är därför</p></li></ol><p class=\"facit-svar\"><strong>\\[a_1=12,\\qquad a_{n+1}=a_n-3.\\]</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En rekursiv formel har ett startvärde och en regel för nästa term</p><p>Varje term är 3 mindre än den föregående.</p><div class=\"facit-matte\">\\[a_1=12,\\qquad a_{n+1}=a_n-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_1=12\\) och \\(a_{n+1}=a_n-3\\).</p></div>",
     "id": "2.175",
     "miniräknare": true,
     "geogebra": false,
@@ -17961,7 +17962,7 @@ window.BANKMATF1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Skillnaden är \\(-3\\). Ange både första termen och regeln för nästa term.</p>",
+    "ledtrad": "<p>Hur kommer man från en term till nästa? Vad behövs mer för att talföljden ska vara bestämd?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "rekursiva_talfoljder"
@@ -17974,7 +17975,7 @@ window.BANKMATF1 = [
     "typ": "skriva rekursion för geometrisk följd",
     "poang": "2/0/0",
     "t": "<p>Skriv en rekursiv formel för talföljden</p><p>\\[2,\\ 6,\\ 18,\\ 54,\\ldots\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En rekursiv formel bygger nästa term på tidigare termer.</p></li><li><p>Beräkna därför i rätt ordning: använd startvärdet för nästa term och använd sedan det nya värdet i följande steg.</p></li><li><p>Varje term fås genom att multiplicera föregående term med 3.</p></li><li><p>Alltså</p></li></ol><p class=\"facit-svar\"><strong>\\[a_1=2,\\qquad a_{n+1}=3a_n.\\]</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En rekursiv formel har ett startvärde och en regel för nästa term</p><p>Varje term är 3 gånger så stor som den föregående.</p><div class=\"facit-matte\">\\[a_1=2,\\qquad a_{n+1}=3a_n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_1=2\\) och \\(a_{n+1}=3a_n\\).</p></div>",
     "id": "2.176",
     "miniräknare": true,
     "geogebra": false,
@@ -17987,7 +17988,7 @@ window.BANKMATF1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Kvoten är 3. Ange både första termen och regeln för nästa term.</p>",
+    "ledtrad": "<p>Hur kommer man från en term till nästa? Vad behövs mer för att talföljden ska vara bestämd?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "rekursiva_talfoljder"
@@ -18000,7 +18001,7 @@ window.BANKMATF1 = [
     "typ": "rekursion av andra ordningen",
     "poang": "2/0/0",
     "t": "<p>En talföljd ges av \\(a_1=1\\), \\(a_2=2\\) och \\(a_{n+2}=2a_{n+1}+a_n\\).</p><p>Bestäm \\(a_6\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En rekursiv formel bygger nästa term på tidigare termer.</p></li><li><p>Beräkna därför i rätt ordning: använd startvärdet för nästa term och använd sedan det nya värdet i följande steg.</p></li><li><p>\\[a_3=2\\cdot2+1=5\\]</p></li><li><p>\\[a_4=2\\cdot5+2=12\\]</p></li><li><p>\\[a_5=2\\cdot12+5=29\\]</p></li><li><p>\\[a_6=2\\cdot29+12=70.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: \\(a_6=70\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje ny term fås av de två föregående</p><div class=\"facit-matte\">\\[a_3=2\\cdot2+1=5\\]</div><div class=\"facit-matte\">\\[a_4=2\\cdot5+2=12\\]</div><div class=\"facit-matte\">\\[a_5=2\\cdot12+5=29\\]</div><div class=\"facit-matte\">\\[a_6=2\\cdot29+12=70\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_6=70\\).</p></div>",
     "id": "2.177",
     "miniräknare": true,
     "geogebra": false,
@@ -18015,7 +18016,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Den nya termen beror på de två föregående, så räkna fram \\(a_3,a_4,a_5\\) innan \\(a_6\\).</p>",
+    "ledtrad": "<p>Vilka två termer behöver du för att beräkna \\(a_3\\)?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "rekursiva_talfoljder"
@@ -18028,7 +18029,7 @@ window.BANKMATF1 = [
     "typ": "rekursiv ekonomisk modell",
     "poang": "0/2/0",
     "t": "<p>Ett sparkonto innehåller 5000 kr. I slutet av varje år får kontot 4 % ränta och därefter sätts 1200 kr in.</p><p>Låt \\(S_n\\) vara saldot efter \\(n\\) år.</p><ol type=\"a\"><li>Skriv en rekursionsformel för saldot \\(S_n\\).</li><li>Bestäm \\(S_3\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Först multipliceras saldot med \\(1{,}04\\), sedan läggs 1200 kr till:</p></li><li><p>\\[S_0=5000,\\qquad S_{n+1}=1{,}04S_n+1200.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(S_0=5000,\\ S_{n+1}=1{,}04S_n+1200\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[S_1=6400\\]</p></li><li><p>\\[S_2=1{,}04\\cdot6400+1200=7856\\]</p></li><li><p>\\[S_3=1{,}04\\cdot7856+1200=9370{,}24.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(S_3=9370{,}24\\) kr.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En rekursiv formel har ett startvärde och en regel för nästa term</p><p>Räntan 4 % ger förändringsfaktorn 1,04. Därefter sätts 1 200 kr in.</p><div class=\"facit-matte\">\\[S_0=5\\,000,\\qquad S_{n+1}=1{,}04S_n+1\\,200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(S_0=5\\,000\\) och \\(S_{n+1}=1{,}04S_n+1\\,200\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[S_1=1{,}04\\cdot5\\,000+1\\,200=6\\,400\\]</div><div class=\"facit-matte\">\\[S_2=1{,}04\\cdot6\\,400+1\\,200=7\\,856\\]</div><div class=\"facit-matte\">\\[S_3=1{,}04\\cdot7\\,856+1\\,200=9\\,370{,}24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(S_3=9\\,370{,}24\\) kr.</p></div></div></div>",
     "id": "2.178",
     "miniräknare": true,
     "geogebra": false,
@@ -18061,14 +18062,14 @@ window.BANKMATF1 = [
       "rekursionsformel",
       "S₃"
     ],
-    "ledtrad": "<p>Varje år multipliceras det gamla saldot först med 1,04 och sedan adderas 1200 kr.</p>",
+    "ledtrad": "<p>Vad händer med saldot under ett år? I vilken ordning händer det?</p>",
     "traningsniva": 3,
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
         "etikett": "a",
         "t": "<p>Ett sparkonto innehåller 5000 kr. I slutet av varje år får kontot 4 % ränta och därefter sätts 1200 kr in.</p><p>Låt \\(S_n\\) vara saldot efter \\(n\\) år.</p><p>Skriv en rekursionsformel för saldot \\(S_n\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[S_0=5000,\\qquad S_{n+1}=1{,}04S_n+1200.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(S_0=5000,\\ S_{n+1}=1{,}04S_n+1200\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En rekursiv formel har ett startvärde och en regel för nästa term</p><p>Räntan 4 % ger förändringsfaktorn 1,04. Därefter sätts 1 200 kr in.</p><div class=\"facit-matte\">\\[S_0=5\\,000,\\qquad S_{n+1}=1{,}04S_n+1\\,200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(S_0=5\\,000\\) och \\(S_{n+1}=1{,}04S_n+1\\,200\\).</p></div>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3,
@@ -18077,7 +18078,7 @@ window.BANKMATF1 = [
       {
         "etikett": "b",
         "t": "<p>Ett sparkonto innehåller 5000 kr. I slutet av varje år får kontot 4 % ränta och därefter sätts 1200 kr in.</p><p>Låt \\(S_n\\) vara saldot efter \\(n\\) år.</p><p>Saldot följer \\(S_0=5000\\), \\(S_{n+1}=1{,}04S_n+1200\\). Bestäm \\(S_3\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[S_1=6400\\],</div></li><li><div class=\"facit-matte\">\\[S_2=7856\\],</div></li><li><div class=\"facit-matte\">\\[S_3=9370{,}24\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(S_3=9370{,}24\\) kr.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[S_1=1{,}04\\cdot5\\,000+1\\,200=6\\,400\\]</div><div class=\"facit-matte\">\\[S_2=1{,}04\\cdot6\\,400+1\\,200=7\\,856\\]</div><div class=\"facit-matte\">\\[S_3=1{,}04\\cdot7\\,856+1\\,200=9\\,370{,}24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(S_3=9\\,370{,}24\\) kr.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -18151,7 +18152,7 @@ window.BANKMATF1 = [
     "typ": "procentuell minskning rekursivt",
     "poang": "2/0/0",
     "t": "<p>En mängd beskrivs av \\(a_0=100\\) och \\(a_{n+1}=0{,}9a_n\\). Bestäm \\(a_3\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En rekursiv formel bygger nästa term på tidigare termer.</p></li><li><p>Beräkna därför i rätt ordning: använd startvärdet för nästa term och använd sedan det nya värdet i följande steg.</p></li><li><p>\\[a_1=90,\\qquad a_2=81,\\qquad a_3=72{,}9.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: \\(a_3=72{,}9\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[a_1=0{,}9\\cdot100=90\\]</div><div class=\"facit-matte\">\\[a_2=0{,}9\\cdot90=81\\]</div><div class=\"facit-matte\">\\[a_3=0{,}9\\cdot81=72{,}9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_3=72{,}9\\).</p></div>",
     "id": "2.201",
     "miniräknare": true,
     "geogebra": false,
@@ -18165,7 +18166,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>En minskning med samma procent varje steg ger en konstant förändringsfaktor.</p>",
+    "ledtrad": "<p>Vilken term får du när du sätter in \\(a_0\\) i formeln?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "rekursiva_talfoljder"
@@ -18178,7 +18179,7 @@ window.BANKMATF1 = [
     "typ": "rekursion med n beroende tillskott",
     "poang": "2/0/0",
     "t": "<p>En talföljd definieras av \\(a_1=2\\) och</p><p>\\[a_{n+1}=a_n+2n.\\]</p><p>Bestäm \\(a_5\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En rekursiv formel bygger nästa term på tidigare termer.</p></li><li><p>Beräkna därför i rätt ordning: använd startvärdet för nästa term och använd sedan det nya värdet i följande steg.</p></li><li><p>\\[a_2=2+2\\cdot1=4\\]</p></li><li><p>\\[a_3=4+2\\cdot2=8\\]</p></li><li><p>\\[a_4=8+2\\cdot3=14\\]</p></li><li><p>\\[a_5=14+2\\cdot4=22.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: 22.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in den föregående termen och dess nummer</p><div class=\"facit-matte\">\\[a_2=2+2\\cdot1=4\\]</div><div class=\"facit-matte\">\\[a_3=4+2\\cdot2=8\\]</div><div class=\"facit-matte\">\\[a_4=8+2\\cdot3=14\\]</div><div class=\"facit-matte\">\\[a_5=14+2\\cdot4=22\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_5=22\\).</p></div>",
     "id": "2.202",
     "miniräknare": true,
     "geogebra": false,
@@ -18192,7 +18193,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Här beror tillägget på index \\(n\\). Sätt in ett index i taget i den givna rekursionen.</p>",
+    "ledtrad": "<p>Vilket värde har \\(n\\) när du beräknar \\(a_2\\)?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "rekursiva_talfoljder"
@@ -18292,7 +18293,7 @@ window.BANKMATF1 = [
     "typ": "term långt fram via sluten formel",
     "poang": "1/0/0",
     "t": "<p>En talföljd ges av \\(a_{n+1}=a_n+6\\) och \\(a_1=4\\).</p><p>Bestäm \\(a_{1000}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Följden är aritmetisk med \\(d=6\\): \\(a_n=4+6(n-1)\\).</p></li><li><div class=\"facit-matte\">\\[a_{1000}=4+6\\cdot999=5\\,998\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 998</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aritmetisk talföljd: \\(a_n=a_1+(n-1)d\\)</p><p>Varje term är 6 större än den föregående, så \\(d=6\\).</p><div class=\"facit-matte\">\\[a_{1000}=4+(1\\,000-1)\\cdot6=5\\,998\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_{1000}=5\\,998\\).</p></div>",
     "id": "2.641",
     "miniräknare": true,
     "geogebra": false,
@@ -18306,7 +18307,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skriv om till en sluten formel först.</p>",
+    "ledtrad": "<p>Vilken sorts talföljd är det? Kan du komma fram till \\(a_{1000}\\) utan att räkna ut alla termer?</p>",
     "traningsniva": 2
   },
   {
@@ -18317,7 +18318,7 @@ window.BANKMATF1 = [
     "poang": "1/0/0",
     "t": "<p>En talföljd ges av \\(a_n=1{,}01\\cdot a_{n-1}\\) och \\(a_1=0{,}01\\).</p><p>Bestäm \\(a_{873}\\).</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Följden är geometrisk med kvoten 1,01:</p><div class=\"facit-matte\">\\[a_n=0{,}01\\cdot1{,}01^{n-1}\\].</div></div></li><li><div class=\"facit-matte\">\\[a_{873}=0{,}01\\cdot1{,}01^{872}\\approx58{,}6\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 58,6</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><p>Varje term är 1,01 gånger så stor som den föregående, så \\(k=1{,}01\\).</p><div class=\"facit-matte\">\\[a_{873}=0{,}01\\cdot1{,}01^{873-1}\\approx58{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_{873}\\approx58{,}6\\).</p></div>",
     "id": "2.642",
     "miniräknare": true,
     "geogebra": false,
@@ -18331,7 +18332,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vilken sorts talföljd är det? Skriv en sluten formel.</p>",
+    "ledtrad": "<p>Vilken sorts talföljd är det? Kan du komma fram till \\(a_{873}\\) utan att räkna ut alla termer?</p>",
     "traningsniva": 2
   },
   {
@@ -18341,7 +18342,7 @@ window.BANKMATF1 = [
     "typ": "rekursiv medlemsmodell med jämvikt",
     "poang": "1/3/0",
     "t": "<p>En musiktjänst har 50 000 medlemmar efter första året. Varje år därefter slutar 20 % av medlemmarna samtidigt som 5 000 nya tillkommer. Låt \\(a_n\\) vara antalet medlemmar efter \\(n\\) år, så att \\(a_1=50\\,000\\).</p><ol type=\"a\"><li>Hur många medlemmar har tjänsten efter 5 år?</li><li>Vilket antal medlemmar närmar sig tjänsten efter lång tid?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{n+1}=0{,}80a_n+5\\,000\\].</div></li><li><div class=\"facit-matte\">\\[a_2=45\\,000\\],</div></li><li><div class=\"facit-matte\">\\[a_3=41\\,000\\],</div></li><li><div class=\"facit-matte\">\\[a_4=37\\,800\\],</div></li><li><div class=\"facit-matte\">\\[a_5=35\\,240\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35 240 medlemmar</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{n+1}=0{,}80a_n+5\\,000\\].</div></li><li><p>Ett gränsvärde \\(N\\) uppfyller \\(N=0{,}80N+5\\,000\\iff0{,}20N=5\\,000\\iff N=25\\,000\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 000 medlemmar</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv en rekursiv formel</p><p>Varje år finns 80 % kvar och 5 000 tillkommer.</p><div class=\"facit-matte\">\\[a_1=50\\,000,\\qquad a_{n+1}=0{,}80a_n+5\\,000\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[a_2=0{,}80\\cdot50\\,000+5\\,000=45\\,000\\]</div><div class=\"facit-matte\">\\[a_3=0{,}80\\cdot45\\,000+5\\,000=41\\,000\\]</div><div class=\"facit-matte\">\\[a_4=0{,}80\\cdot41\\,000+5\\,000=37\\,800\\]</div><div class=\"facit-matte\">\\[a_5=0{,}80\\cdot37\\,800+5\\,000=35\\,240\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35 240 medlemmar.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränsvärdet ändras inte från ett steg till nästa</p><p>Kalla gränsvärdet \\(N\\).</p><div class=\"facit-matte\">\\[N=0{,}80N+5\\,000\\]</div><div class=\"facit-matte\">\\[0{,}20N=5\\,000\\]</div><div class=\"facit-matte\">\\[N=25\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 000 medlemmar.</p></div></div></div>",
     "id": "2.643",
     "miniräknare": true,
     "geogebra": false,
@@ -18376,7 +18377,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Hur många medlemmar har tjänsten efter 5 år?",
         "t": "<p>En musiktjänst har 50 000 medlemmar efter första året. Varje år därefter slutar 20 % av medlemmarna samtidigt som 5 000 nya tillkommer. Låt \\(a_n\\) vara antalet medlemmar efter \\(n\\) år, så att \\(a_1=50\\,000\\).</p><p>Hur många medlemmar har tjänsten efter 5 år?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{n+1}=0{,}80a_n+5\\,000\\].</div></li><li><div class=\"facit-matte\">\\[a_2=45\\,000\\],</div></li><li><div class=\"facit-matte\">\\[a_3=41\\,000\\],</div></li><li><div class=\"facit-matte\">\\[a_4=37\\,800\\],</div></li><li><div class=\"facit-matte\">\\[a_5=35\\,240\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35 240 medlemmar</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv en rekursiv formel</p><p>Varje år finns 80 % kvar och 5 000 tillkommer.</p><div class=\"facit-matte\">\\[a_1=50\\,000,\\qquad a_{n+1}=0{,}80a_n+5\\,000\\]</div></li><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[a_2=0{,}80\\cdot50\\,000+5\\,000=45\\,000\\]</div><div class=\"facit-matte\">\\[a_3=0{,}80\\cdot45\\,000+5\\,000=41\\,000\\]</div><div class=\"facit-matte\">\\[a_4=0{,}80\\cdot41\\,000+5\\,000=37\\,800\\]</div><div class=\"facit-matte\">\\[a_5=0{,}80\\cdot37\\,800+5\\,000=35\\,240\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35 240 medlemmar.</p></div>",
         "ledtrad": "<p>Skriv en rekursiv formel: vad händer med medlemmarna från ett år till nästa?</p>",
         "niva": "E",
         "poang": "1/1/0",
@@ -18386,14 +18387,14 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Vilket antal medlemmar närmar sig tjänsten efter lång tid?",
         "t": "<p>En musiktjänst har 50 000 medlemmar efter första året. Varje år därefter slutar 20 % av medlemmarna samtidigt som 5 000 nya tillkommer. Låt \\(a_n\\) vara antalet medlemmar efter \\(n\\) år, så att \\(a_1=50\\,000\\).</p><p>Vilket antal medlemmar närmar sig tjänsten efter lång tid?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{n+1}=0{,}80a_n+5\\,000\\].</div></li><li><p>Ett gränsvärde \\(N\\) uppfyller \\(N=0{,}80N+5\\,000\\iff0{,}20N=5\\,000\\iff N=25\\,000\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 000 medlemmar</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv en rekursiv formel</p><p>Varje år finns 80 % kvar och 5 000 tillkommer.</p><div class=\"facit-matte\">\\[a_1=50\\,000,\\qquad a_{n+1}=0{,}80a_n+5\\,000\\]</div></li><li><p class=\"facit-rubrik\">Gränsvärdet ändras inte från ett steg till nästa</p><p>Kalla gränsvärdet \\(N\\).</p><div class=\"facit-matte\">\\[N=0{,}80N+5\\,000\\]</div><div class=\"facit-matte\">\\[0{,}20N=5\\,000\\]</div><div class=\"facit-matte\">\\[N=25\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 000 medlemmar.</p></div>",
         "ledtrad": "<p>Om antalet stabiliseras är \\(a_{n+1}\\approx a_n\\). Sätt in det i den rekursiva formeln.</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Från ett år till nästa finns 80 % kvar och 5 000 tillkommer.</p>",
+    "ledtrad": "<p>Hur stor andel av medlemmarna finns kvar efter ett år? Hur många tillkommer?</p>",
     "traningsniva": 3
   },
   {
@@ -18403,7 +18404,7 @@ window.BANKMATF1 = [
     "typ": "rekursiv doseringsmodell",
     "poang": "1/3/0",
     "t": "<p>Stina sköter en pool. Efter första veckan finns 900 g klor i vattnet. Varje vecka försvinner 40 % av kloret, och samtidigt tillsätter hon 300 g. Låt \\(a_n\\) vara mängden klor i gram efter \\(n\\) veckor, så att \\(a_1=900\\).</p><ol type=\"a\"><li>Hur mycket klor finns i poolen efter 3 veckor?</li><li>Vilken mängd klor närmar sig poolen efter lång tid?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{n+1}=0{,}60a_n+300\\].</div></li><li><div class=\"facit-matte\">\\[a_2=0{,}60\\cdot900+300=840\\],</div></li><li><div class=\"facit-matte\">\\[a_3=0{,}60\\cdot840+300=804\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 804 g</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[N=0{,}60N+300\\iff0{,}40N=300\\iff N=750\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 750 g</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv en rekursiv formel</p><p>Varje vecka finns 60 % kvar och 300 g tillsätts.</p><div class=\"facit-matte\">\\[a_1=900,\\qquad a_{n+1}=0{,}60a_n+300\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[a_2=0{,}60\\cdot900+300=840\\]</div><div class=\"facit-matte\">\\[a_3=0{,}60\\cdot840+300=804\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 804 g.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränsvärdet ändras inte från ett steg till nästa</p><p>Kalla gränsvärdet \\(N\\).</p><div class=\"facit-matte\">\\[N=0{,}60N+300\\]</div><div class=\"facit-matte\">\\[0{,}40N=300\\]</div><div class=\"facit-matte\">\\[N=750\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 750 g.</p></div></div></div>",
     "id": "2.644",
     "miniräknare": true,
     "geogebra": false,
@@ -18442,7 +18443,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Hur mycket klor finns i poolen efter 3 veckor?",
         "t": "<p>Stina sköter en pool. Efter första veckan finns 900 g klor i vattnet. Varje vecka försvinner 40 % av kloret, och samtidigt tillsätter hon 300 g. Låt \\(a_n\\) vara mängden klor i gram efter \\(n\\) veckor, så att \\(a_1=900\\).</p><p>Hur mycket klor finns i poolen efter 3 veckor?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{n+1}=0{,}60a_n+300\\].</div></li><li><div class=\"facit-matte\">\\[a_2=0{,}60\\cdot900+300=840\\],</div></li><li><div class=\"facit-matte\">\\[a_3=0{,}60\\cdot840+300=804\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 804 g</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv en rekursiv formel</p><p>Varje vecka finns 60 % kvar och 300 g tillsätts.</p><div class=\"facit-matte\">\\[a_1=900,\\qquad a_{n+1}=0{,}60a_n+300\\]</div></li><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[a_2=0{,}60\\cdot900+300=840\\]</div><div class=\"facit-matte\">\\[a_3=0{,}60\\cdot840+300=804\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 804 g.</p></div>",
         "ledtrad": "<p>Hur stor andel av kloret finns kvar efter en vecka, och vad läggs till?</p>",
         "niva": "E",
         "poang": "1/1/0",
@@ -18452,14 +18453,14 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Vilken mängd klor närmar sig poolen efter lång tid?",
         "t": "<p>Stina sköter en pool. Efter första veckan finns 900 g klor i vattnet. Varje vecka försvinner 40 % av kloret, och samtidigt tillsätter hon 300 g. Låt \\(a_n\\) vara mängden klor i gram efter \\(n\\) veckor, så att \\(a_1=900\\).</p><p>Vilken mängd klor närmar sig poolen efter lång tid?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[N=0{,}60N+300\\iff0{,}40N=300\\iff N=750\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 750 g</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv en rekursiv formel</p><p>Varje vecka finns 60 % kvar och 300 g tillsätts.</p><div class=\"facit-matte\">\\[a_1=900,\\qquad a_{n+1}=0{,}60a_n+300\\]</div></li><li><p class=\"facit-rubrik\">Gränsvärdet ändras inte från ett steg till nästa</p><p>Kalla gränsvärdet \\(N\\).</p><div class=\"facit-matte\">\\[N=0{,}60N+300\\]</div><div class=\"facit-matte\">\\[0{,}40N=300\\]</div><div class=\"facit-matte\">\\[N=750\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 750 g.</p></div>",
         "ledtrad": "<p>Leta efter en mängd som inte ändras från vecka till vecka.</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Mängden följer en rekursiv formel av typen \\(a_{n+1}=ka_n+c\\).</p>",
+    "ledtrad": "<p>Hur stor andel av kloret finns kvar efter en vecka? Hur mycket tillsätts?</p>",
     "traningsniva": 3
   },
   {
@@ -18469,7 +18470,7 @@ window.BANKMATF1 = [
     "typ": "jämviktsvärde i rekursiv modell",
     "poang": "0/2/0",
     "t": "<p>I ett skogsprojekt i öknen finns 9 000 träd efter första året. Varje år dör 10 % av träden, samtidigt som 800 nya planteras.</p><p>Vilket antal träd närmar sig planteringen efter lång tid?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{n+1}=0{,}90a_n+800\\].</div></li><li><div class=\"facit-berakning\"><p>Jämvikt:</p><div class=\"facit-matte\">\\[N=0{,}90N+800\\iff N=8\\,000\\].</div></div></li><li><p>Antalet minskar alltså mot 8 000 träd.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 000 träd</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv en rekursiv formel</p><p>Varje år finns 90 % av träden kvar och 800 planteras.</p><div class=\"facit-matte\">\\[a_1=9\\,000,\\qquad a_{n+1}=0{,}90a_n+800\\]</div></li><li><p class=\"facit-rubrik\">Gränsvärdet ändras inte från ett steg till nästa</p><p>Kalla gränsvärdet \\(N\\).</p><div class=\"facit-matte\">\\[N=0{,}90N+800\\]</div><div class=\"facit-matte\">\\[0{,}10N=800\\]</div><div class=\"facit-matte\">\\[N=8\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 000 träd.</p></div>",
     "id": "2.645",
     "miniräknare": true,
     "geogebra": false,
@@ -18483,7 +18484,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skriv den rekursiva formeln och sök ett värde som inte ändras från år till år.</p>",
+    "ledtrad": "<p>Skriv en rekursiv formel. Vilket antal ändras inte från ett år till nästa?</p>",
     "traningsniva": 3
   },
   {
@@ -18494,7 +18495,7 @@ window.BANKMATF1 = [
     "poang": "1/1/0",
     "t": "<p>Harald lånar 150 000 kr till 4,0 % årsränta. I slutet av varje år läggs räntan till och han betalar sedan 8 675 kr. Låt \\(a_n\\) vara skulden efter \\(n\\) år, med \\(a_0=150\\,000\\).</p><p>Hur stor är skulden efter 3 år?</p>",
     "kgInstruktion": "Avrunda till hela kronor.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{n+1}=1{,}04a_n-8\\,675\\].</div></li><li><div class=\"facit-matte\">\\[a_1=147\\,325\\],</div></li><li><div class=\"facit-matte\">\\[a_2=144\\,543\\],</div></li><li><div class=\"facit-matte\">\\[a_3\\approx141\\,650\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 141 650 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv en rekursiv formel</p><p>Räntan 4,0 % ger förändringsfaktorn 1,04. Därefter betalar Harald 8 675 kr.</p><div class=\"facit-matte\">\\[a_0=150\\,000,\\qquad a_{n+1}=1{,}04a_n-8\\,675\\]</div></li><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[a_1=1{,}04\\cdot150\\,000-8\\,675=147\\,325\\]</div><div class=\"facit-matte\">\\[a_2=1{,}04\\cdot147\\,325-8\\,675=144\\,543\\]</div><div class=\"facit-matte\">\\[a_3=1{,}04\\cdot144\\,543-8\\,675\\approx141\\,650\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 141 650 kr.</p></div>",
     "id": "2.646",
     "miniräknare": true,
     "geogebra": false,
@@ -18508,7 +18509,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skriv en rekursiv formel: först växer skulden med räntan, sedan dras betalningen av.</p>",
+    "ledtrad": "<p>Vad händer med skulden under ett år? I vilken ordning händer det?</p>",
     "traningsniva": 2,
     "svarEnhet": "kr"
   },
@@ -18520,7 +18521,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "t": "<p>Ett lån på 2 000 kr har månadsräntan 0,75 %. I slutet av varje månad läggs räntan till och sedan betalas 91,37 kr.</p><p>Hur mycket återstår av lånet efter den andra betalningen?</p>",
     "kgInstruktion": "Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(a_{n+1}=1{,}0075a_n-91{,}37\\) med \\(a_0=2\\,000\\).</p></li><li><div class=\"facit-matte\">\\[a_1=2\\,015-91{,}37=1\\,923{,}63\\].</div></li><li><div class=\"facit-matte\">\\[a_2=1{,}0075\\cdot1\\,923{,}63-91{,}37\\approx1\\,846{,}69\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 846,69 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv en rekursiv formel</p><p>Räntan 0,75 % ger förändringsfaktorn 1,0075. Därefter betalas 91,37 kr.</p><div class=\"facit-matte\">\\[a_0=2\\,000,\\qquad a_{n+1}=1{,}0075a_n-91{,}37\\]</div></li><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[a_1=1{,}0075\\cdot2\\,000-91{,}37=1\\,923{,}63\\]</div><div class=\"facit-matte\">\\[a_2=1{,}0075\\cdot1\\,923{,}63-91{,}37\\approx1\\,846{,}69\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 1 846,69 kr.</p></div>",
     "id": "2.647",
     "miniräknare": true,
     "geogebra": false,
@@ -18534,7 +18535,7 @@ window.BANKMATF1 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Varje månad: först ränta, sedan betalning.</p>",
+    "ledtrad": "<p>Vad händer med skulden under en månad? I vilken ordning händer det?</p>",
     "traningsniva": 2,
     "svarEnhet": "kr"
   },
@@ -18545,7 +18546,7 @@ window.BANKMATF1 = [
     "typ": "rak amortering med ränta",
     "poang": "2/3/0",
     "t": "<p>Stina lånar 80 000 kr till 3,0 % årsränta. Lånet betalas av på 10 år med lika stora amorteringar på 8 000 kr i slutet av varje år, plus ränta på den skuld som fanns under året.</p><ol type=\"a\"><li>Hur mycket betalar Stina i slutet av år 3?</li><li>Hur stor är den sista betalningen?</li><li>Betalningarna bildar en aritmetisk talföljd. Hur mycket betalar Stina totalt under de 10 åren?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Under år 3 är skulden \\(80\\,000-2\\cdot8\\,000=64\\,000\\) kr.</p></li><li><div class=\"facit-matte\">\\[8\\,000+0{,}03\\cdot64\\,000=9\\,920\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 920 kr</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Under år 10 återstår 8 000 kr:</p><div class=\"facit-matte\">\\[8\\,000+0{,}03\\cdot8\\,000=8\\,240\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 240 kr</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Första betalningen: \\(8\\,000+0{,}03\\cdot80\\,000=10\\,400\\) kr.</p></li><li><p>Sista: 8 240 kr.</p></li><li><p>Betalningen minskar med \\(0{,}03\\cdot8\\,000=240\\) kr per år.</p></li><li><div class=\"facit-matte\">\\[S_{10}=\\dfrac{10(10\\,400+8\\,240)}{2}=93\\,200\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 93 200 kr</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm skulden under år 3</p><p>Då har Stina amorterat två gånger.</p><div class=\"facit-matte\">\\[80\\,000-2\\cdot8\\,000=64\\,000\\]</div></li><li><p class=\"facit-rubrik\">Betalningen är amortering plus ränta</p><div class=\"facit-matte\">\\[8\\,000+0{,}030\\cdot64\\,000=9\\,920\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 920 kr.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm skulden under år 10</p><p>Bara den sista amorteringen på 8 000 kr återstår.</p></li><li><p class=\"facit-rubrik\">Betalningen är amortering plus ränta</p><div class=\"facit-matte\">\\[8\\,000+0{,}030\\cdot8\\,000=8\\,240\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 240 kr.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm den första och den sista betalningen</p><div class=\"facit-matte\">\\[8\\,000+0{,}030\\cdot80\\,000=10\\,400\\]</div><div class=\"facit-matte\">\\[8\\,000+0{,}030\\cdot8\\,000=8\\,240\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_{10}=\\frac{10(10\\,400+8\\,240)}{2}=93\\,200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 93 200 kr.</p></div></div></div>",
     "id": "2.648",
     "miniräknare": true,
     "geogebra": false,
@@ -18588,7 +18589,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Hur mycket betalar Stina i slutet av år 3?",
         "t": "<p>Stina lånar 80 000 kr till 3,0 % årsränta. Lånet betalas av på 10 år med lika stora amorteringar på 8 000 kr i slutet av varje år, plus ränta på den skuld som fanns under året.</p><p>Hur mycket betalar Stina i slutet av år 3?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Under år 3 är skulden \\(80\\,000-2\\cdot8\\,000=64\\,000\\) kr.</p></li><li><div class=\"facit-matte\">\\[8\\,000+0{,}03\\cdot64\\,000=9\\,920\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 920 kr</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm skulden under år 3</p><p>Då har Stina amorterat två gånger.</p><div class=\"facit-matte\">\\[80\\,000-2\\cdot8\\,000=64\\,000\\]</div></li><li><p class=\"facit-rubrik\">Betalningen är amortering plus ränta</p><div class=\"facit-matte\">\\[8\\,000+0{,}030\\cdot64\\,000=9\\,920\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 920 kr.</p></div>",
         "ledtrad": "<p>Hur stor är skulden under år 3?</p>",
         "niva": "E",
         "poang": "1/1/0",
@@ -18598,7 +18599,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Hur stor är den sista betalningen?",
         "t": "<p>Stina lånar 80 000 kr till 3,0 % årsränta. Lånet betalas av på 10 år med lika stora amorteringar på 8 000 kr i slutet av varje år, plus ränta på den skuld som fanns under året.</p><p>Hur stor är den sista betalningen?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Under år 10 återstår 8 000 kr:</p><div class=\"facit-matte\">\\[8\\,000+0{,}03\\cdot8\\,000=8\\,240\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 240 kr</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm skulden under år 10</p><p>Bara den sista amorteringen på 8 000 kr återstår.</p></li><li><p class=\"facit-rubrik\">Betalningen är amortering plus ränta</p><div class=\"facit-matte\">\\[8\\,000+0{,}030\\cdot8\\,000=8\\,240\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 240 kr.</p></div>",
         "ledtrad": "<p>Hur mycket återstår av lånet under det sista året?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -18608,14 +18609,14 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "Betalningarna bildar en aritmetisk talföljd. Hur mycket betalar Stina totalt under de 10 åren?",
         "t": "<p>Stina lånar 80 000 kr till 3,0 % årsränta. Lånet betalas av på 10 år med lika stora amorteringar på 8 000 kr i slutet av varje år, plus ränta på den skuld som fanns under året.</p><p>Betalningarna bildar en aritmetisk talföljd. Hur mycket betalar Stina totalt under de 10 åren?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Första betalningen: \\(8\\,000+0{,}03\\cdot80\\,000=10\\,400\\) kr.</p></li><li><p>Sista: 8 240 kr.</p></li><li><p>Betalningen minskar med \\(0{,}03\\cdot8\\,000=240\\) kr per år.</p></li><li><div class=\"facit-matte\">\\[S_{10}=\\dfrac{10(10\\,400+8\\,240)}{2}=93\\,200\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 93 200 kr</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm den första och den sista betalningen</p><div class=\"facit-matte\">\\[8\\,000+0{,}030\\cdot80\\,000=10\\,400\\]</div><div class=\"facit-matte\">\\[8\\,000+0{,}030\\cdot8\\,000=8\\,240\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_{10}=\\frac{10(10\\,400+8\\,240)}{2}=93\\,200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 93 200 kr.</p></div>",
         "ledtrad": "<p>Bestäm första och sista betalningen och använd summaformeln.</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Räntan beräknas på den skuld som återstår.</p>",
+    "ledtrad": "<p>Hur stor är skulden under det år då räntan beräknas?</p>",
     "traningsniva": 3
   },
   {
@@ -18626,7 +18627,7 @@ window.BANKMATF1 = [
     "poang": "2/1/0",
     "t": "<p>Beräkna med den rekursiva formeln.</p><ol type=\"a\"><li>Mårten har ett lån på 3 000 kr med 15 % ränta per månad. Varje månad betalar han 200 kr. Skulden efter \\(n\\) månader är \\(B_n=1{,}15B_{n-1}-200\\), \\(B_0=3\\,000\\). Bestäm \\(B_3\\).</li><li>En damm har 2 000 öringar. Varje månad ökar beståndet med 3,0 %, och dessutom planteras 20 nya. \\(p_n=1{,}03p_{n-1}+20\\), \\(p_0=2\\,000\\). Hur många öringar finns efter 4 månader?</li></ol>",
     "kgInstruktion": "a) Avrunda till hela kronor. b) Avrunda till heltal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[B_1=3\\,250\\],</div></li><li><div class=\"facit-matte\">\\[B_2=3\\,537{,}50\\],</div></li><li><div class=\"facit-matte\">\\[B_3\\approx3\\,868\\].</div></li><li><p>Skulden växer, eftersom räntan (450 kr första månaden) är större än betalningen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 3 868 kr</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[p_1=2\\,080\\],</div></li><li><div class=\"facit-matte\">\\[p_2=2\\,162{,}4\\],</div></li><li><div class=\"facit-matte\">\\[p_3\\approx2\\,247{,}3\\],</div></li><li><div class=\"facit-matte\">\\[p_4\\approx2\\,334{,}7\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 2 335 öringar</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[B_1=1{,}15\\cdot3\\,000-200=3\\,250\\]</div><div class=\"facit-matte\">\\[B_2=1{,}15\\cdot3\\,250-200=3\\,537{,}50\\]</div><div class=\"facit-matte\">\\[B_3=1{,}15\\cdot3\\,537{,}50-200\\approx3\\,868\\]</div><p>Skulden växer eftersom räntan är större än betalningen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 3 868 kr.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[p_1=1{,}03\\cdot2\\,000+20=2\\,080\\]</div><div class=\"facit-matte\">\\[p_2=1{,}03\\cdot2\\,080+20=2\\,162{,}4\\]</div><div class=\"facit-matte\">\\[p_3=1{,}03\\cdot2\\,162{,}4+20\\approx2\\,247{,}3\\]</div><div class=\"facit-matte\">\\[p_4=1{,}03\\cdot2\\,247{,}3+20\\approx2\\,335\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2 335 öringar.</p></div></div></div>",
     "id": "2.700",
     "miniräknare": true,
     "geogebra": false,
@@ -18664,7 +18665,7 @@ window.BANKMATF1 = [
         "fraga": "Mårten har ett lån på 3 000 kr med 15 % ränta per månad. Varje månad betalar han 200 kr. Skulden efter \\(n\\) månader är \\(B_n=1{,}15B_{n-1}-200\\), \\(B_0=3\\,000\\). Bestäm \\(B_3\\).",
         "t": "<p>Beräkna med den rekursiva formeln.</p><p>Mårten har ett lån på 3 000 kr med 15 % ränta per månad. Varje månad betalar han 200 kr. Skulden efter \\(n\\) månader är \\(B_n=1{,}15B_{n-1}-200\\), \\(B_0=3\\,000\\). Bestäm \\(B_3\\).</p>",
         "kgInstruktion": "Avrunda till hela kronor.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[B_1=3\\,250\\],</div></li><li><div class=\"facit-matte\">\\[B_2=3\\,537{,}50\\],</div></li><li><div class=\"facit-matte\">\\[B_3\\approx3\\,868\\].</div></li><li><p>Skulden växer, eftersom räntan (450 kr första månaden) är större än betalningen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 3 868 kr</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[B_1=1{,}15\\cdot3\\,000-200=3\\,250\\]</div><div class=\"facit-matte\">\\[B_2=1{,}15\\cdot3\\,250-200=3\\,537{,}50\\]</div><div class=\"facit-matte\">\\[B_3=1{,}15\\cdot3\\,537{,}50-200\\approx3\\,868\\]</div><p>Skulden växer eftersom räntan är större än betalningen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 3 868 kr.</p></div>",
         "ledtrad": "<p>Räkna ett steg i taget.</p>",
         "niva": "E",
         "poang": "1/1/0",
@@ -18675,13 +18676,13 @@ window.BANKMATF1 = [
         "fraga": "En damm har 2 000 öringar. Varje månad ökar beståndet med 3,0 %, och dessutom planteras 20 nya. \\(p_n=1{,}03p_{n-1}+20\\), \\(p_0=2\\,000\\). Hur många öringar finns efter 4 månader?",
         "t": "<p>Beräkna med den rekursiva formeln.</p><p>En damm har 2 000 öringar. Varje månad ökar beståndet med 3,0 %, och dessutom planteras 20 nya. \\(p_n=1{,}03p_{n-1}+20\\), \\(p_0=2\\,000\\). Hur många öringar finns efter 4 månader?</p>",
         "kgInstruktion": "Avrunda till heltal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[p_1=2\\,080\\],</div></li><li><div class=\"facit-matte\">\\[p_2=2\\,162{,}4\\],</div></li><li><div class=\"facit-matte\">\\[p_3\\approx2\\,247{,}3\\],</div></li><li><div class=\"facit-matte\">\\[p_4\\approx2\\,334{,}7\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 2 335 öringar</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[p_1=1{,}03\\cdot2\\,000+20=2\\,080\\]</div><div class=\"facit-matte\">\\[p_2=1{,}03\\cdot2\\,080+20=2\\,162{,}4\\]</div><div class=\"facit-matte\">\\[p_3=1{,}03\\cdot2\\,162{,}4+20\\approx2\\,247{,}3\\]</div><div class=\"facit-matte\">\\[p_4=1{,}03\\cdot2\\,247{,}3+20\\approx2\\,335\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2 335 öringar.</p></div>",
         "ledtrad": "<p>Räkna ett steg i taget.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       }],
-    "ledtrad": "<p>Använd den rekursiva formeln steg för steg.</p>",
+    "ledtrad": "<p>Vad får du när du sätter in startvärdet i formeln?</p>",
     "traningsniva": 2
   },
   {
