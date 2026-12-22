@@ -1665,4 +1665,25 @@ För beslut: 2.722 och 2.475 har samma ekvation (\(\sqrt{2x+3}=x\)). De har olik
 
 Kontroller: KG 0 fel (19 kort) och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `rotekvationer` 2.1207–2.1216 och 2.1838–2.1869.
+Nästa: `rotekvationer` 2.1207–2.1216 och 2.1838–2.1869, se nedan.
+
+## `rotekvationer`, tredje delen: 2.1207–2.1216 och 2.1838–2.1849
+
+Den här delen omfattar 22 enkla rotekvationer (`tools/bygg-fas5-ma2-rotekvationer-c-2026-12-22.py`).
+
+Vad som var fel:
+- 2.1207–2.1213 saknade prövning.
+- 2.1215 hade ⇒ och gathered.
+- 2.1838–2.1849 hade samma mallrubrik med ⇒ i nästan varje facit.
+
+Vad som ändrades:
+- Facit har egna steg för att isolera roten, kvadrera, lösa och pröva med siffror.
+- Rubrikerna är skrivna för varje uppgift.
+- 2.1215 löses med \(t=\sqrt{x}\), så att ingen falsk rot uppstår.
+- 2.1216 svarar med ”cirka”.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade, och områdets test
+från 2026-12-09 går igenom.
+
+Nästa: `rotekvationer` 2.1850–2.1869 (2.1860, 2.1867 och 2.1869 ska enligt det äldre testet nämna ”pq-formeln”
+med litet p).

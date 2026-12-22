@@ -1132,3 +1132,17 @@ test('rotekvationer (2.604–6.13, 2.1119–2.1128): isolera, kvadrera och pröv
   assert.match(id('2.722').s, /\(x-3\)\(x\+1\)=0/);
   assert.match(id('2.1128').s, /cirka 44,2 m/);
 });
+
+test('rotekvationer (2.1207–2.1216, 2.1838–2.1849): egna rubriker och prövning, ingen mallrubrik med ⇒', () => {
+  const ids = [];
+  for (let n = 1207; n <= 1216; n++) ids.push('2.' + n);
+  for (let n = 1838; n <= 1849; n++) ids.push('2.' + n);
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'rotekvationer', x);
+    assert.ok((q.s.match(/facit-rubrik/g) || []).length >= 2, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|gathered|aligned|Ungefär|Alltid/, x);
+  }
+  assert.match(id('2.1215').s, /t=\\sqrt\{x\}/);
+  for (const x of ['2.1207', '2.1208', '2.1209', '2.1212', '2.1213']) assert.match(id(x).s, /Pröva/, x);
+});
