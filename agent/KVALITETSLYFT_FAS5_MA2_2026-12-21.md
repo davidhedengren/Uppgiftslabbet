@@ -1328,4 +1328,30 @@ Kontroller:
 
 Området `losningsformel_andragrad` är klart: 79 uppgifter, alla omskrivna.
 
-Nästa: `mer_om_andragradsekvationer`.
+Nästa: `mer_om_andragradsekvationer`, se nedan.
+
+## `mer_om_andragradsekvationer`, första delen: 2.30–2.486
+
+Byggskript: `tools/bygg-fas5-ma2-mer-andragrad-a-2026-12-22.py`. Området har 71 uppgifter. I den här delen är alla
+13 omskrivna, och svaren är omräknade och oförändrade.
+
+Vad som var fel:
+- Nio facit var lösa stycken utan rubriker.
+- Flera facit slutade innan värdet hade räknats ut. 2.103 visade två kvadrater men aldrig \(a\), och 2.159 kom
+  aldrig fram till \(a=12\).
+- 2.164 och 2.485 hade aligned-block med ⇒.
+- Fyra uppgifter om exakt en lösning hade nästan samma facit.
+
+Vad som ändrades:
+- Uppgifterna om exakt en lösning löses nu på tre sätt: med kvadreringsregeln (2.103), med rotuttrycket i
+  pq-formeln (2.131, 2.246 och 2.450) och med kvadratkomplettering (2.168 och 2.486).
+- 2.62 och 2.451 har samma faktorpar men kontrolleras på olika sätt.
+
+Kontroller:
+- `kg-fler.cjs` gav 0 fel (13 kort).
+- Alla kort visades på mobil och dator; inga rader är för breda.
+- Validatorn gav inga nya fynd.
+- Hela Ma2-sviten går igenom med samma kända fel. Det gäller också `ma2-mer-andragrad-2026-12-08`,
+  `ma2-pq-runda3-2026-11-04` och `ma2-felrapporter-2026-11-05-2156`.
+
+Nästa: `mer_om_andragradsekvationer` 2.487–6.20.

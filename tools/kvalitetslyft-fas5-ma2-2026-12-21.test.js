@@ -928,3 +928,19 @@ test('losningsformel_andragrad (2.1870–2.1901): p och q i eget steg, de två f
     assert.doesNotMatch(q.ledtrad, /med x\.|in x |framför x²/, x);
   }
 });
+
+test('mer_om_andragradsekvationer (2.30–2.486): rubrik på varje steg, värdet räknas ut, tre vägar till exakt en lösning', () => {
+  const ids = ['2.30', '2.62', '2.103', '2.131', '2.153', '2.159', '2.164', '2.168', '2.246', '2.450', '2.451', '2.485', '2.486'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'mer_om_andragradsekvationer', x);
+    const steg = q.s.split('<li>').length - 1;
+    assert.ok(steg >= 3, x);
+    assert.equal((q.s.match(/facit-rubrik/g) || []).length, steg, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\qquad|aligned|&gt;/, x);
+  }
+  assert.match(id('2.103').s, /a=8/);
+  assert.match(id('2.159').s, /a=12\\\]/);
+  assert.match(id('2.168').s, /Kvadratkomplettera/);
+  assert.match(id('2.246').s, /Pq-formeln/);
+});
