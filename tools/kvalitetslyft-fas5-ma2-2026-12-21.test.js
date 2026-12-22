@@ -1528,3 +1528,14 @@ test('potensregler (2.1781–2.1805) och hela området: en räkning per rad, ing
     assert.doesNotMatch(q.ledtrad || '', /Försök först skriva om/, q.id);
   }
 });
+
+test('potensekvationer (2.197–2.382): metoden i rubriken och en räkning per rad', () => {
+  for (const x of ['2.197', '2.198', '2.231', '2.233', '2.234', '2.235', '2.236', '2.242', '2.252', '2.265', '2.348',
+    '2.349', '2.350', '2.381', '2.382']) {
+    const q = id(x);
+    assert.equal(q.omr, 'potensekvationer', x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|aligned|\\q?quad|[Aa]lltså|Summan av rötterna/, x);
+  }
+  assert.match(id('2.233').s, /Här är \\\(p=-a\\\) och \\\(q=4\\\)/);
+});

@@ -2392,4 +2392,23 @@ Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten �
 Området är klart: 34 av 75 uppgifter är omskrivna. Ett områdestest låser rubrikerna, kravet på inga ⇒ och inga aligned, och att
 ledtråden ”Försök först skriva om …” inte kommer tillbaka.
 
-Nästa: `potensekvationer`.
+Nästa: `potensekvationer`, se nedan.
+
+## `potensekvationer`, första delen: 2.197–2.382
+
+Området har 77 uppgifter. Av dem behöver 49 arbete: de har ⇒, \quad, aligned, saknar rubriker eller har allmänna rubriker.
+
+Den här delen omfattar 15 uppgifter (`tools/bygg-fas5-ma2-potensekvationer-a-2026-12-22.py`).
+
+Vad som ändrades:
+- Rubrikerna skriver nu ut metoden: kvadratrotsmetoden \(x^2=a\) ger \(x=\pm\sqrt a\), kubikroten vid udda exponent och nollproduktmetoden efter utbrytning.
+- Varje rad har en räkning.
+- 2.236 saknade sista räkningen. Den är nu med.
+- 2.233 byggde på rötternas summa och slutade med ”Svar: Alltså gäller …”. Nu löses den med pq-formeln i \(u=x^2\): roten ska vara positiv och \(a\gt0\).
+- Tre ledtrådar har fått \(x\) och \(x^4\) i matematikläge.
+
+Uppgiftstexterna och svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `potensekvationer` 2.601–2.1261.
