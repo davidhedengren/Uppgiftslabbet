@@ -18,187 +18,23 @@ Nu:
 Figurerna står bara i facit. Uppgifterna prövar om eleven känner begreppen, och en figur i uppgiften skulle visa
 dem. Svaren är oförändrade.
 
+Figurerna ritas med `tools/fas5_geo_hjalp.py`.
+
 Kör: python3 tools/bygg-fas5-ma2-geometriska-begrepp-a-2026-12-22.py [--skriv]
 """
-import math
 import sys
 from pathlib import Path
 
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(Path(__file__).parent))
-from a_uppgifter_hjalp import (mt, p, li, facit, delad, svg, tt, linje, pil, polygon, cirkel,  # noqa: E402
-                               INK, BLA, ORA, GRA)
+from a_uppgifter_hjalp import mt, p, li, facit, delad, BLA, ORA  # noqa: E402
 from fas5_hjalp import enkel, delf, andringar, kor  # noqa: E402
 
 FIL, OMR = 'uppgifterma2.js', 'geometriska_begrepp_definitioner'
 
 
-# ---------------------------------------------------------------- figurhjälp
-
-def pkt(cx, cy, r, a):
-    """Punkt på avståndet r från (cx, cy) i riktningen a grader (moturs, y uppåt)."""
-    return cx + r * math.cos(math.radians(a)), cy - r * math.sin(math.radians(a))
-
-
-def bage(cx, cy, r, a1, a2, color=ORA, w=2.2):
-    x1, y1 = pkt(cx, cy, r, a1)
-    x2, y2 = pkt(cx, cy, r, a2)
-    stor = 1 if (a2 - a1) % 360 > 180 else 0
-    return (f'<path d="M{x1:.1f},{y1:.1f} A{r},{r} 0 {stor} 0 {x2:.1f},{y2:.1f}" fill="none" stroke="{color}" '
-            f'stroke-width="{w}"/>')
-
-
-def btext(cx, cy, r, a1, a2, s, color=ORA, size=15):
-    x, y = pkt(cx, cy, r, (a1 + a2) / 2)
-    return tt(x, y + 5, s, size, fill=color, bold=True, halo=True)
-
-
-def prick(x, y):
-    return cirkel(x, y, 3.8, fill=INK, stroke='none')
-
-
-def streck_mitt(x1, y1, x2, y2, n=1):
-    """Markering för lika långa sträckor: n korta tvärstreck mitt på sträckan."""
-    mx, my = (x1 + x2) / 2, (y1 + y2) / 2
-    L = math.hypot(x2 - x1, y2 - y1)
-    ux, uy = (x2 - x1) / L, (y2 - y1) / L
-    nx, ny = -uy * 7, ux * 7
-    ut = ''
-    for k in range(n):
-        o = (k - (n - 1) / 2) * 6
-        cx, cy = mx + ux * o, my + uy * o
-        ut += linje(cx - nx, cy - ny, cx + nx, cy + ny, INK, 2)
-    return ut
-
-
-def ratvinkel(x, y, a, s=12):
-    """Ruta för rät vinkel i hörnet (x, y) mellan riktningarna a och a + 90 grader."""
-    p1 = pkt(x, y, s, a)
-    p3 = pkt(x, y, s, a + 90)
-    p2 = (p1[0] + p3[0] - x, p1[1] + p3[1] - y)
-    return f'<polyline points="{p1[0]:.1f},{p1[1]:.1f} {p2[0]:.1f},{p2[1]:.1f} {p3[0]:.1f},{p3[1]:.1f}" fill="none" ' \
-           f'stroke="{INK}" stroke-width="1.6"/>'
-
-
-def fig_parallella(t, marks, label):
-    """Två parallella linjer och en transversal med vinkeln t mot linjerna. marks: (P1/P2, a1, a2, text, färg)."""
-    w, h = 320, 200
-    d = 40 / math.tan(math.radians(t))
-    P = {'P1': (160 + d, 60), 'P2': (160 - d, 140)}
-    ux, uy = math.cos(math.radians(t)), -math.sin(math.radians(t))
-    b = [linje(15, 60, 305, 60, INK, 2.4), linje(15, 140, 305, 140, INK, 2.4),
-         linje(P['P2'][0] - 62 * ux, 140 - 62 * uy, P['P1'][0] + 62 * ux, 60 + 62 * uy, BLA, 2.4),
-         tt(300, 52, 'L₁', 14, 'end', GRA), tt(300, 132, 'L₂', 14, 'end', GRA)]
-    for nyckel, a1, a2, s, farg in marks:
-        x, y = P[nyckel]
-        b.append(bage(x, y, 20, a1, a2, farg))
-        b.append(btext(x, y, 38, a1, a2, s, farg))
-    b += [prick(*P['P1']), prick(*P['P2'])]
-    return svg(w, h, ''.join(b), label)
-
-
-def fig_sidovinklar():
-    V = (160, 140)
-    b = [linje(20, 140, 300, 140, INK, 2.4), linje(*V, *pkt(*V, 115, 112), BLA, 2.4),
-         bage(*V, 24, 0, 112), btext(*V, 44, 0, 112, 'v'),
-         bage(*V, 32, 112, 180, BLA), btext(*V, 52, 112, 180, '68°', BLA), prick(*V)]
-    return svg(320, 165, ''.join(b), 'Sidovinklarna v och 68 grader på en rät linje')
-
-
-def fig_vertikal():
-    V = (160, 100)
-    b = [linje(20, 100, 300, 100, INK, 2.4), linje(*pkt(*V, 130, 227), *pkt(*V, 130, 47), INK, 2.4),
-         bage(*V, 26, 0, 47, BLA), btext(*V, 48, 0, 47, '47°', BLA),
-         bage(*V, 26, 180, 227), btext(*V, 48, 180, 227, 'v'), prick(*V)]
-    return svg(320, 200, ''.join(b), 'Två linjer som skär varandra, vertikalvinklarna 47 grader och v')
-
-
-def fig_likbent(topp, vanster, hoger, label):
-    A, B, C = (40, 175), (240, 175), (140, 40)
-    vA = math.degrees(math.atan2(A[1] - C[1], C[0] - A[0]))
-    b = [polygon([A, B, C], fill='#edf4f8'), streck_mitt(*A, *C), streck_mitt(*B, *C),
-         tt(A[0] - 12, A[1] + 6, 'A', 15), tt(B[0] + 12, B[1] + 6, 'B', 15), tt(C[0], C[1] - 10, 'C', 15)]
-    if vanster:
-        b += [bage(*A, 26, 0, vA), btext(*A, 46, 0, vA, vanster)]
-    if hoger:
-        b += [bage(*B, 26, 180 - vA, 180), btext(*B, 46, 180 - vA, 180, hoger)]
-    if topp:
-        b += [bage(*C, 24, 180 + vA, 360 - vA, BLA), btext(*C, 44, 180 + vA, 360 - vA, topp, BLA)]
-    return svg(280, 200, ''.join(b), label)
-
-
-def fig_bisektris(halva, total=70):
-    V = (30, 150)
-    b = [linje(*V, 260, 150, INK, 2.4), linje(*V, *pkt(*V, 140, total), INK, 2.4),
-         linje(*V, *pkt(*V, 215, total / 2), BLA, 2.4, '7 5'),
-         bage(*V, 52, 0, total / 2), bage(*V, 60, total / 2, total),
-         btext(*V, 80, 0, total / 2, halva), btext(*V, 86, total / 2, total, halva), prick(*V),
-         tt(*pkt(*V, 190, total / 2 - 8), 'bisektris', 14, 'start', BLA)]
-    return svg(280, 170, ''.join(b), 'En vinkel som delas av en bisektris i två lika stora vinklar')
-
-
-def fig_diagonal():
-    O = (130, 98)
-    H = [pkt(*O, 72, 90 + 72 * k) for k in range(5)]
-    b = [polygon(H, fill='#edf4f8'), linje(*H[0], *H[2], BLA, 3)]
-    for namn, k in zip('ABCDE', range(5)):
-        x, y = pkt(*O, 88, 90 + 72 * k)
-        b.append(tt(x, y + 5, namn, 15))
-    return svg(260, 190, ''.join(b), 'Femhörningen ABCDE med diagonalen AC')
-
-
-def fig_hojd():
-    A, B, C, H = (25, 160), (235, 160), (160, 35), (160, 160)
-    b = [polygon([A, B, C], fill='#edf4f8'), linje(*C, *H, BLA, 2.6, '7 5'), ratvinkel(*H, 90),
-         tt(168, 105, 'h', 16, 'start', BLA, bold=True, italic=True),
-         tt(A[0] - 10, A[1] + 6, 'A', 15), tt(B[0] + 12, B[1] + 6, 'B', 15), tt(C[0], C[1] - 10, 'C', 15),
-         tt(H[0], H[1] + 20, 'H', 15)]
-    return svg(260, 190, ''.join(b), 'Triangeln ABC med höjden h från C vinkelrätt mot AB')
-
-
-def fig_cirkel(vad):
-    O = (130, 100)
-    b = [f'<circle cx="{O[0]}" cy="{O[1]}" r="72" fill="#edf4f8" stroke="{INK}" stroke-width="2.4"/>', prick(*O),
-         tt(O[0] - 4, O[1] + 20, 'O', 15)]
-    if vad == 'korda':
-        P, Q = pkt(*O, 72, 205), pkt(*O, 72, 330)
-        b += [linje(*P, *Q, BLA, 3), prick(*P), prick(*Q), tt(P[0] - 12, P[1] + 8, 'P', 15),
-              tt(Q[0] + 12, Q[1] + 8, 'Q', 15)]
-    else:
-        R = pkt(*O, 72, 50)
-        D1, D2 = pkt(*O, 72, 165), pkt(*O, 72, 345)
-        b += [linje(*O, *R, ORA, 3), linje(*D1, *D2, BLA, 3), prick(*R), prick(*D1), prick(*D2),
-              tt(*pkt(*O, 50, 68), 'r', 16, fill=ORA, bold=True, italic=True),
-              tt(D1[0] - 12, D1[1] - 6, 'A', 15), tt(D2[0] + 12, D2[1] + 14, 'B', 15)]
-    return svg(260, 200, ''.join(b), {'korda': 'Cirkel med medelpunkten O och kordan PQ',
-                                      'radie': 'Cirkel med radien r och diametern AB genom O'}[vad])
-
-
-def fig_rand_medel():
-    O = (130, 112)
-    A, B, C = pkt(*O, 82, 220), pkt(*O, 82, 320), pkt(*O, 82, 90)
-    b = [f'<circle cx="{O[0]}" cy="{O[1]}" r="82" fill="#edf4f8" stroke="{INK}" stroke-width="2.4"/>',
-         linje(*C, *A, BLA, 2.6), linje(*C, *B, BLA, 2.6), linje(*O, *A, ORA, 2.6), linje(*O, *B, ORA, 2.6)]
-    a1 = math.degrees(math.atan2(-(A[1] - C[1]), A[0] - C[0])) % 360
-    a2 = math.degrees(math.atan2(-(B[1] - C[1]), B[0] - C[0])) % 360
-    b += [bage(*C, 26, a1, a2, BLA), btext(*C, 46, a1, a2, 'u', BLA),
-          bage(*O, 22, 220, 320), btext(*O, 40, 220, 320, 'v'),
-          prick(*A), prick(*B), prick(*C), prick(*O),
-          tt(A[0] - 12, A[1] + 12, 'A', 15), tt(B[0] + 12, B[1] + 12, 'B', 15), tt(C[0], C[1] - 10, 'C', 15),
-          tt(O[0] - 14, O[1] - 6, 'O', 15)]
-    return svg(260, 215, ''.join(b), 'Randvinkeln u vid C och medelpunktsvinkeln v vid O över samma båge AB')
-
-
-def fig_linjer(markerad):
-    farg = {k: (BLA if k == markerad else GRA) for k in ('linje', 'sträcka', 'stråle')}
-    b = [pil(130, 35, 20, 35, farg['linje'], 2.6, 10), pil(130, 35, 240, 35, farg['linje'], 2.6, 10),
-         tt(255, 40, 'linje', 15, 'start', farg['linje'], bold=markerad == 'linje'),
-         linje(40, 90, 210, 90, farg['sträcka'], 2.6), prick(40, 90), prick(210, 90),
-         tt(40, 78, 'A', 14), tt(210, 78, 'B', 14),
-         tt(255, 95, 'sträcka', 15, 'start', farg['sträcka'], bold=markerad == 'sträcka'),
-         pil(40, 145, 240, 145, farg['stråle'], 2.6, 10), prick(40, 145), tt(40, 133, 'A', 14),
-         tt(255, 150, 'stråle', 15, 'start', farg['stråle'], bold=markerad == 'stråle')]
-    return svg(330, 170, ''.join(b), 'En linje, en sträcka AB och en stråle från A')
+from fas5_geo_hjalp import (fig_parallella, fig_sidovinklar, fig_vertikal, fig_likbent, fig_bisektris,  # noqa: E402
+                            fig_diagonal, fig_hojd, fig_cirkel, fig_rand_medel, fig_linjer)
 
 
 # ---------------------------------------------------------------- uppgifterna

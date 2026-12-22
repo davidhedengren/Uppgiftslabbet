@@ -3085,4 +3085,35 @@ Kontroller:
 - `granska-svg` med Chromium ger 0 ERROR i Ma2. En etikett som låg utanför bilden i 3.224 är flyttad.
 - Varningen ANGLE_ARC_DIRECTION_MISMATCH på bisektrisfigurerna är en heuristik. Bågarna slutar på den streckade bisektrisen, och figuren är rätt.
 
-Nästa: `geometriska_begrepp_definitioner` 3.291–3.505 och 6.07.
+Nästa: `geometriska_begrepp_definitioner` 3.291–3.505 och 6.07, se nedan.
+
+## `geometriska_begrepp_definitioner`, andra delen: 3.291–3.2081 och 6.07
+
+Den här delen omfattar 25 uppgifter (`tools/bygg-fas5-ma2-geometriska-begrepp-b-2026-12-22.py`). Figurhjälpen ligger nu i `tools/fas5_geo_hjalp.py`. A-skriptet använder den också och ger samma bank som förut, vilket är kontrollerat med `cmp`.
+
+Vad som var fel:
+- Rubrikerna var allmänna: ”Definition”, ”Lös”, ”Kontroll”, ”Slutsats” och ”Känn igen höjden”.
+- 3.494–3.505 var löptext utan rubriker, och 3.494 hade lösa stycken som ”Kl.”.
+- Det fanns ⇔-kedjor (3.495), ⇒ (3.2074–3.2080) och `\qquad` (3.2079).
+- Ledtrådarna i 3.321 och 3.351 upprepade frågan.
+
+Vad som ändrades:
+- Rubrikerna visar regeln med uppgiftens vinklar, till exempel ”Vertikalvinklar är lika stora: \(4x-35=2x+15\)” eller ”Minutvisaren: \(6^\circ\) per minut”.
+- Nya figurer i facit:
+  - medianen
+  - parallellogram och parallelltrapets med pilar för de parallella sidorna
+  - höjden
+  - urtavlan kl. 3.40
+  - komplementvinklar
+  - en regelbunden sexhörning med vinkeln \(120^\circ\)
+  - en femhörning delad i tre trianglar
+  - triangeln med bisektrisen i 3.505
+- 3.496 löses med pq-formeln, med p = 3 och q = −180.
+
+Svaren är kontrollräknade och oförändrade.
+
+Kontroller:
+- KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+- `granska-svg` ger 0 ERROR. I 3.327 ger komplementvinkeln två heuristiska varningar, och figuren är rätt.
+
+Nästa: `geometriska_begrepp_definitioner` 3.2191–3.2209.

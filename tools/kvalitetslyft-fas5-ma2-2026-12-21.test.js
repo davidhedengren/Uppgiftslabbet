@@ -2000,3 +2000,21 @@ test('geometriska_begrepp_definitioner (3.01–3.224): stegfacit med figur, ledt
   assert.doesNotMatch(id('3.210').ledtrad, /begränsad i båda ändar/);
   assert.match(id('3.189').spelDelar[0].s, /Korda\./);
 });
+
+test('geometriska_begrepp_definitioner (3.291–3.2081, 6.07): stegfacit, nya figurer, inga ⇒', () => {
+  const ids = ['3.291', '3.303', '3.321', '3.327', '3.347', '3.351', '3.494', '3.495', '3.496', '3.505', '6.07', '3.2068',
+    '3.2069', '3.2070', '3.2071', '3.2072', '3.2073', '3.2074', '3.2075', '3.2076', '3.2077', '3.2078', '3.2079', '3.2080',
+    '3.2081'];
+  for (const x of ids) {
+    const q = id(x);
+    assert.equal(q.omr, 'geometriska_begrepp_definitioner', x);
+    assert.match(q.s, /facit-steglista/, x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|\\Leftrightarrow|\\q?quad|facit-rubrik">(Definition|Lös|Kontroll|Slutsats)</, x);
+  }
+  for (const x of ['3.321', '3.327', '3.351', '3.494', '3.505', '3.2069', '3.2070', '3.2071', '3.2073']) {
+    assert.match(id(x).s, /<svg/, x);
+  }
+  assert.match(id('3.496').s, /p=3/);
+  assert.doesNotMatch(id('3.494').s, /<p>Kl\.<\/p>/);
+});
